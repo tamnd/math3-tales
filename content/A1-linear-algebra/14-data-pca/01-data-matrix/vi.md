@@ -171,7 +171,7 @@ Quên quy tâm thì mọi việc sau này của chương sẽ hỏng theo cùng 
 **Cái bơm ở giữa.** Hãy dời cái bơm bằng ngón tay hoặc bằng hai thanh trượt. Mỗi bông hoa kéo cái bơm bằng một mũi tên mảnh, còn mũi tên đỏ đậm là tất cả lực kéo cộng lại. Hãy tìm chỗ mà mũi tên đỏ biến mất. Rồi bấm "Nhìn gần hơn", và bấm thêm lần nữa khi cái bơm đứng sai chỗ. Trên giấy: đánh dấu năm bông hoa lên giấy kẻ ô, cắm một cái kim vào chỗ trung bình rồi đo năm mũi tên. Bên trái và bên phải sẽ có cùng một tổng.
 :::
 
-## Thử ở nhà: bàn tay trung bình
+## Thử tại nhà: bàn tay trung bình
 
 Nhờ năm sáu người cho mượn bàn tay. Đo xem bàn tay dài bao nhiêu, từ cổ tay đến đầu ngón dài nhất, và rộng bao nhiêu, không kể ngón cái. Tính bàn tay trung bình. Có ai có bàn tay ấy không? Đo thêm số thứ ba là ngón cái, rồi tìm lại. Sau đó vẽ một dấu cộng ở giữa tờ giấy cho trung bình, và đánh dấu mỗi người theo phần khác biệt của họ, một mi-li-mét là một ô. Ai ngồi cạnh ai nào?
 
@@ -224,7 +224,7 @@ Năm 1950, Không quân Mỹ có số đo của 4.063 người. Nhiều người
 :::
 
 ::: card
-**Từ này ở đâu ra · Rắc rối trên biển**
+**Từ này ở đâu ra? · Rắc rối trên biển**
 
 Từ tiếng Anh "average", nghĩa là trung bình, xuất hiện khoảng năm 1500, đi theo những con tàu buôn trên Địa Trung Hải, và lúc đầu chẳng dính dáng gì đến chuyện ở giữa. Nó là một khoản thu đánh vào hàng hóa. Về sau nó chỉ khoản mất mát do hư hại trên biển, rồi chỉ cả cách chia đều mất mát ấy cho mọi người có hàng trên tàu. Từ phần chia công bằng, nó thành con số nhận được khi san bằng những thứ không bằng nhau. Nghĩa này gặp vào năm 1735 và 1755.
 

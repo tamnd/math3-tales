@@ -12,7 +12,7 @@ Tales.start('middle-pump', (box, lang) => {
   const button = (label, f) => el('button', { type: 'button', onclick: () => { f(); draw(); } }, label);
   const closer = button(T('Look closer', 'Nhìn gần hơn'), () => { near = !near; });
   const which = button(T('All 150 flowers', 'Cả 150 bông hoa'), () => { flowers = flowers === five ? all : five; });
-  const home = button(T('Back to the hedge', 'Về lại chỗ hàng rào'), () => { p = [0, 0]; near = false; });
+  const home = button(T('Back to the corner', 'Về lại góc bãi cỏ'), () => { p = [0, 0]; near = false; });
   function draw() {
     const u = near ? 145 : 54, at = q => near ? [W / 2 + u * (q[0] - p[0]), H / 2 - u * (q[1] - p[1])] : [16 + u * q[0], H - 22 - u * q[1]];
     const n = flowers.length, m = [0, 1].map(j => flowers.reduce((s, q) => s + q[j], 0) / n), d = [m[0] - p[0], m[1] - p[1]], far = Math.hypot(...d), done = far < 0.015;
