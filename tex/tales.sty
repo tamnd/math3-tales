@@ -54,6 +54,9 @@
   \ifdim\wd\pandocbox>\linewidth\resizebox{\linewidth}{!}{\usebox\pandocbox}\else\usebox\pandocbox\fi}
 \newcounter{none}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+% a crossed-out word or two; the text cannot break over a line
+\newsavebox\strikebox
+\providecommand{\st}[1]{\leavevmode\sbox\strikebox{#1}\rlap{\rule[.5ex]{\wd\strikebox}{.5pt}}\usebox\strikebox}
 \RequirePackage{enumitem}
 \setlist{topsep=4pt,parsep=1pt}
 

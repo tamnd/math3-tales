@@ -590,9 +590,14 @@ def plays(_):
     def dump(page):
         profile = BUILD / "chrome" / f"{page.parent.parent.name}-{page.parent.name}-{page.stem}"
         flags = ("--headless=new", "--disable-gpu", "--no-first-run", "--virtual-time-budget=2000", "--window-size=360,800")
-        run = subprocess.run([browser, *flags, f"--user-data-dir={profile}", "--dump-dom", page.as_uri()],
-                             capture_output=True, text=True, timeout=90, check=False)
-        return page, run.stdout
+        dom = ""
+        for _ in range(3):  # a busy computer can give an empty page
+            run = subprocess.run([browser, *flags, f"--user-data-dir={profile}", "--dump-dom", page.as_uri()],
+                                 capture_output=True, text=True, timeout=90, check=False)
+            dom = run.stdout
+            if 'class="play"' in dom:
+                break
+        return page, dom
 
     with ThreadPoolExecutor(WORKERS) as pool:
         for page, dom in pool.map(dump, pages):
