@@ -1,133 +1,224 @@
-"""The pictures of A1 10.3. The boards and the mast are the arrows of the tale, drawn in a slanted view."""
-from math import atan2, cos, degrees, hypot, sin
+"""The seven pictures of A1 10.3: the steep desk, the pencil, the fly and the four rooms."""
+from math import cos, hypot, radians, sin
 
-from kit import BLUE, GREEN, INK, RED, WOOD, arrow, cat, line, person, save, text
+from kit import cat
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import DOWN, EDGE, FLY, ON, PENCIL, on_the_desk
 
-WILLIAM = ('bernard', dict(coat='#b07a3c', hair='#6b4a2e'))
-ELEANOR = ('nell', dict(coat='#2b3350', hair='#3a2a22', h=132))
-RIGHT, BACK, MAST = (8, 0, 1), (0, 4, 1), (-1, -2, 8)
-SPRUCE, FLOOR, IRON = '#d8b071', '#efdcb8', '#5b6470'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{c}" {extra}/>'
-
-
-def bar(x1, y1, x2, y2, c, w):
-    return line(x1, y1, x2, y2, INK, w+3)+line(x1, y1, x2, y2, c, w)
-
-
-def add(*vs):
-    return tuple(map(sum, zip(*vs, strict=True)))
-
-
-def mul(a, v):
-    return tuple(a*x for x in v)
-
-
-class View:
-    """To the right is to the right, to the back is up and to the right, and up is up."""
-
-    def __init__(self, x, y, u):
-        self.x, self.y, self.u = x, y, u
-
-    def at(self, p):
-        return self.x+self.u*(p[0]+.62*p[1]), self.y-self.u*(p[2]+.42*p[1])
-
-    def seg(self, p, q, c, w=2, extra=''):
-        return line(*self.at(p), *self.at(q), c, w, extra)
-
-    def floor(self, a0, a1, b0, b1):
-        out = [poly([self.at(add(mul(a, RIGHT), mul(b, BACK))) for a, b in ((a0, b0), (a1, b0), (a1, b1), (a0, b1))], FLOOR, f'stroke="{INK}" stroke-width="1.5"')]
-        k = b0+.5
-        while k < b1:
-            out.append(self.seg(add(mul(a0, RIGHT), mul(k, BACK)), add(mul(a1, RIGHT), mul(k, BACK)), '#d9c08f', 1.5))
-            k += .5
-        return out
-
-    def board(self, v, c, w=9):
-        return bar(*self.at((0, 0, 0)), *self.at(v), c, w)
-
-    def corner(self, u, v, s=1.1):
-        """The iron square: the small corner between two arrows."""
-        a, b = (mul(s/sum(t*t for t in w)**.5, w) for w in (u, v))
-        (x1, y1), (x2, y2), (x3, y3) = self.at(a), self.at(add(a, b)), self.at(b)
-        return f'<path d="M{x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f} L{x3:.1f} {y3:.1f}" fill="none" stroke="{IRON}" stroke-width="4"/>'
-
-    def label(self, p, s, dx=0, dy=0, c=INK):
-        x, y = self.at(p)
-        return text(x+dx, y+dy, s, 24, c)
+GREEN, RED, WOOD, PEN = '#398d76', '#a65d5d', '#b08a5b', '#e0a63a'
+SLOPE = 48.19
+TEXT = {
+    'en': dict(
+        front='from the front', side='from the side', edge='bottom edge of the sheet', ok='90°', bad='not 90°', sheet='sheet', a='a, along the edge', b='b, across it',
+        pencil='pencil (1, 2, 2)', mix='3a − 2b', fly='fly (3, 3, 0)', on='(2, 1, −2) on the sheet', off='(1, 2, 2) along the pencil', W='W: the sheet', perp='W⊥: the pencil line',
+        neither='neither here nor there', back='back wall', wall='side wall', shared='this edge lies in both', out='complement of the back wall', floor='floor',
+        x='the fly', w='its part on the sheet', z='its pencil part', sep=', ', ask='A asks three questions', forget='A does not hear it',
+        row='row space', null='null space', col='column space', left='null space of Aᵀ', inp='arrows x, 3 dimensions', outp='answers b, 3 dimensions', dim='dim ',
+        road=[('Two tests', 'on crossing lines'), ('Complement', 'square to all of W'), ('One splitting', 'sheet and pencil'),
+              ('Dimensions', 'add up to n'), ('Four rooms', 'two square pairs')],
+        titles=['A pencil on a steep desk. From the front it makes a right angle with the edge, from the side it leans, and the cat Euclid looks at it',
+                'A sheet with two crossing lines and a pencil that is square to both, with a third line that is a mixture of the two',
+                'A sheet, the line of the pencil through it, and a fly that is on neither. The way to the fly goes along the sheet and then along the pencil direction',
+                'Two walls and a floor. The common edge of the walls is marked, and one arrow comes straight out of the back wall',
+                'The matrix gives 3, 3, 6 for the fly, 3, 3, 6 for its part on the sheet and 0, 0, 0 for its pencil part',
+                'Four rooms: row space and null space at a right angle on the left, column space and the null space of the transpose on the right',
+                'Five steps: two tests, complement, one splitting, dimensions, four rooms']),
+    'vi': dict(
+        front='nhìn từ phía trước', side='nhìn từ bên hông', edge='mép dưới tờ giấy', ok='90°', bad='không phải 90°', sheet='tờ giấy', a='a, dọc mép giấy', b='b, cắt ngang',
+        pencil='bút chì (1; 2; 2)', mix='3a − 2b', fly='ruồi (3; 3; 0)', on='(2; 1; −2) trên giấy', off='(1; 2; 2) dọc bút chì', W='W: tờ giấy', perp='W⊥: đường của bút chì',
+        neither='không ở trên cái nào', back='tường sau', wall='tường bên', shared='cạnh này nằm trong cả hai', out='phần bù của tường sau', floor='sàn',
+        x='con ruồi', w='phần trên tờ giấy', z='phần bút chì', sep='; ', ask='A hỏi ba câu', forget='A không nghe thấy',
+        row='không gian hàng', null='không gian không', col='không gian cột', left='không gian không của Aᵀ', inp='mũi tên x, 3 chiều', outp='câu trả lời b, 3 chiều', dim='số chiều ',
+        road=[('Hai lần thử', 'trên đường cắt nhau'), ('Phần bù', 'vuông góc với cả W'), ('Một cách tách', 'giấy và bút chì'),
+              ('Số chiều', 'cộng lại bằng n'), ('Bốn căn phòng', 'hai cặp vuông góc')],
+        titles=['Cây bút chì trên bàn dốc. Nhìn từ trước thì vuông góc với mép giấy, nhìn từ bên hông thì nghiêng, và mèo Euclid đang ngắm nó',
+                'Tờ giấy có hai đường cắt nhau và cây bút vuông góc với cả hai, cùng một đường thứ ba pha từ hai đường ấy',
+                'Tờ giấy, đường thẳng của cây bút xuyên qua nó, và con ruồi không ở trên cái nào. Đường tới con ruồi đi trên giấy rồi đi theo hướng cây bút',
+                'Hai bức tường và sàn nhà. Cạnh chung của hai bức tường được đánh dấu, và một mũi tên đi thẳng ra từ tường sau',
+                'Ma trận cho 3, 3, 6 với con ruồi, 3, 3, 6 với phần trên giấy và 0, 0, 0 với phần bút chì',
+                'Bốn căn phòng: bên trái là không gian hàng vuông góc với không gian không, bên phải là không gian cột và không gian không của ma trận chuyển vị',
+                'Năm bước: hai lần thử, phần bù, một cách tách, số chiều, bốn căn phòng']),
+}
 
 
-# ---- 1: straight for the string, askew for the floor (the stage from the side, the hall on the left)
-K, FX, FY = -.25, 420, 300                  # the floor goes up by one in four
+def pencil(s, x1, y1, x2, y2, wide=9):
+    """A pencil with its point at the first place."""
+    n = hypot(x2 - x1, y2 - y1)
+    c, e = (x2 - x1) / n, (y2 - y1) / n
+    def at(a, b):
+        return x1 + a * c - b * e, y1 + a * e + b * c
+    s.poly([at(16, -wide / 2), at(n, -wide / 2), at(n, wide / 2), at(16, wide / 2)], fill=PEN, stroke=INK, width=1.3)
+    s.poly([(x1, y1), at(16, -wide / 2), at(16, wide / 2)], fill='#f3dcb8', stroke=INK, width=1.3)
+    s.poly([(x1, y1), at(6, -wide / 5), at(6, wide / 5)], fill=INK)
+    s.poly([at(n - 9, -wide / 2), at(n, -wide / 2), at(n, wide / 2), at(n - 9, wide / 2)], fill=RED, stroke=INK, width=1.3)
 
 
-def fl(x):
-    return FY+K*(x-FX)
+def fly_at(s, x, y):
+    s.add(f'<g transform="translate({x:.1f} {y:.1f})"><ellipse cx="-7" cy="-7" rx="8" ry="4" transform="rotate(35 -7 -7)" fill="#dfe8ee" stroke="{INK}"/>'
+          f'<ellipse cx="7" cy="-7" rx="8" ry="4" transform="rotate(-35 7 -7)" fill="#dfe8ee" stroke="{INK}"/><ellipse rx="5" ry="8" fill="{INK}"/></g>')
 
 
-b = [rect(0, 0, 760, 430, '#efe3cf')]
-b += [poly([(210, fl(210)), (760, fl(760)), (760, 430), (210, 430)], '#d2b07c', f'stroke="{INK}" stroke-width="2"'), rect(0, 404, 212, 26, '#8d6b45', f'stroke="{INK}"')]
-b += [rect(60, 330, 10, 74, '#7c2b3a', f'stroke="{INK}"'), rect(60, 362, 60, 12, '#7c2b3a', f'stroke="{INK}"'), rect(110, 370, 8, 34, '#7c2b3a', f'stroke="{INK}"'), person('oliver', 92, 396, .95, 1, 10)]
-b += [line(FX, 40, 250, fl(250), '#9a8866', 2.5), line(FX, 40, 700, fl(700), '#9a8866', 2.5), bar(FX, 26, FX, FY, SPRUCE, 14)]
-n = (-.25/hypot(1, .25), -1/hypot(1, .25))
-b += [line(FX, FY, FX+270*n[0], FY+270*n[1], RED, 3, 'stroke-dasharray="8 7"')]
-b += [line(FX+34, 50, FX+34, fl(FX+34)-30, BLUE, 2.5), poly([(FX+27, fl(FX+34)-34), (FX+41, fl(FX+34)-34), (FX+34, fl(FX+34)-14)], BLUE, f'stroke="{INK}"')]
-t = (cos(atan2(.25, 1)), sin(atan2(.25, 1)))
-c0 = (FX-10, fl(FX-10)-3)
-b += [f'<path d="M{c0[0]-92*t[0]:.1f} {c0[1]+92*t[1]:.1f} L{c0[0]:.1f} {c0[1]:.1f} L{c0[0]-92*t[1]:.1f} {c0[1]-92*t[0]:.1f}" fill="none" stroke="{IRON}" stroke-width="8" stroke-linejoin="round"/>']
-b += [person(WILLIAM, 276, fl(276), 1, 1, 24), cat(352, fl(352), .7, INK, 1)]
-b += [rect(FX+72, fl(FX+92)-44, 44, 44, WOOD, f'stroke="{INK}"'), person('alice', FX+92, fl(FX+92)-44, 1, -1, -16)]
-b += [person(ELEANOR, 660, fl(660)-6, .9, -1, 14), rect(636, fl(660)-36, 48, 40, '#7c2b3a', f'stroke="{INK}"')]
-save('1-plumb.svg', 760, 430, b, 'The stage from the side. The floor goes up towards the back. A mast hangs exactly like the plumb line beside it. An iron square lies on the floor, and its other arm leans away from the mast')
+def desk(t, num):
+    s = Sheet(700, 330)
+    s.text(170, 26, t['front'], size=17, bold=True)
+    s.text(520, 26, t['side'], size=17, bold=True)
+    s.line(345, 14, 345, 316, PALE, 1.5)
+    # from the front: the sheet is seen from below, the pencil stands straight up on the edge line
+    s.poly([(50, 256), (290, 256), (290, 86), (50, 86)], fill='#fffdf7', stroke=INK, width=1.8)
+    s.rect(36, 258, 268, 14, WOOD, INK, 1.5, 3)
+    s.line(60, 222, 280, 222, BLUE, 3)
+    pencil(s, 170, 222, 170, 96)
+    s.poly([(174, 206), (190, 206), (190, 222)], stroke=INK, width=1.6, closed=False)
+    s.text(202, 212, t['ok'], GREEN, at='start', size=17, bold=True)
+    s.text(170, 296, t['edge'], BLUE, size=15)
+    # from the side
+    x0, y0, c, d = 420, 296, cos(radians(SLOPE)), sin(radians(SLOPE))
+    top = (x0 + 280 * c, y0 - 280 * d)
+    s.poly([(x0, y0), top, (top[0], y0)], fill=WOOD, stroke=INK, width=1.5, opacity=.55)
+    s.line(x0, y0, *top, '#fffdf7', 7)
+    s.line(x0, y0, *top, INK, 1.5)
+    s.rect(x0 - 12, y0 - 18, 13, 20, WOOD, INK, 1.5, 3)
+    px, py = x0 + 120 * c, y0 - 120 * d
+    pencil(s, px, py, px, py - 126)
+    s.arc(px, py, 34, SLOPE, 90, RED, 2.5)
+    s.text(px - 14, py - 60, t['bad'], RED, at='end', size=17, bold=True)
+    s.text(top[0] - 26, top[1] + 12, t['sheet'], at='end', size=15)
+    s.add(cat(388, 296, .95, look=1))
+    return s
 
-# ---- 2: one board, and the mast swings like a door
-V = View(300, 300, 26)
-b = [rect(0, 0, 700, 430, '#f6efdf'), *V.floor(-1, 1.4, -1.2, 1.3)]
-for y in (-7, -5.2, -3.6, 0, 1.8, 4):
-    s = 8.3/hypot(1, y, 8)
-    b += [f'<g opacity=".38">{V.board((-s, y*s, 8*s), SPRUCE, 8)}</g>']
-b += [V.board((9.6, 0, 1.2), '#c98f4a'), V.board(MAST, SPRUCE, 11), V.corner(RIGHT, MAST, 1.7), disc(*V.at((0, 0, 0)), 9, IRON, f'stroke="{INK}" stroke-width="2"')]
-x1, y1 = V.at((-1, -7, 8.6))
-x2, y2 = V.at((-1, 4, 8.4))
-b += [f'<path d="M{x1:.0f} {y1+20:.0f} Q {(x1+x2)/2-14:.0f} {y1-86:.0f} {x2+12:.0f} {y2+20:.0f}" fill="none" stroke="{RED}" stroke-width="3" stroke-dasharray="7 6"/>', V.label((9.6, 0, 1.2), '1', 22, 8)]
-save('2-door.svg', 700, 430, b, 'A sloping floor with one board. Seven masts start at the same foot, one strong and six pale, and all of them are square to the board')
 
-# ---- 3: the jump of Euclid
-V = View(190, 420, 30)
-crumb, jump = add(RIGHT, BACK), (7, 2, 10)
-b = [rect(0, 0, 700, 510, '#f6efdf'), *V.floor(-.45, 1.45, -.55, 1.55)]
-b += [arrow(*V.at((0, 0, 0)), *V.at(RIGHT), WOOD, 3, 12), arrow(*V.at(RIGHT), *V.at(crumb), WOOD, 3, 12)]
-b += [V.seg(MAST, jump, INK, 2, 'stroke-dasharray="4 7"'), V.seg(crumb, jump, INK, 2, 'stroke-dasharray="4 7"')]
-b += [arrow(*V.at((0, 0, 0)), *V.at(MAST), SPRUCE, 9, 24), arrow(*V.at((0, 0, 0)), *V.at(crumb), GREEN, 6, 20), arrow(*V.at((0, 0, 0)), *V.at(jump), BLUE, 6, 20), V.corner(crumb, MAST, 1.3)]
-x, y = V.at(crumb)
-b += [disc(x+3, y+2, 6, '#b7791f', f'stroke="{INK}"'), disc(*V.at((0, 0, 0)), 8, IRON, f'stroke="{INK}" stroke-width="2"')]
-x, y = V.at((5, .2, .7))
-b += [f'<g transform="rotate(-8 {x:.0f} {y:.0f})"><ellipse cx="{x:.0f}" cy="{y:.0f}" rx="13" ry="8" fill="#6b3f1d" stroke="{INK}"/>{line(x, y-8, x, y+8, INK, 1.5)}{disc(x+14, y, 5, INK)}{"".join(line(x+k, y+7, x+k-3, y+15, INK, 2) for k in (-8, 0, 8))}</g>']
-x, y = V.at(jump)
-b += [cat(x+34, y-2, 1, INK, 1)]
-save('3-jump.svg', 700, 510, b, 'A sloping floor with a mast. A green arrow lies in the floor and ends at a crumb, a beetle walks near it, and a blue arrow goes up to a cat. The blue arrow is the green one and the mast, put together')
+def look(v, x0, y0, k=46):
+    """A place of space on the picture: the sheet is drawn as a floor that one sees from above, the pencil goes up."""
+    a, b, h = on_the_desk(v)
+    return x0 + k * (a * .9 + b * .5), y0 + k * (a * .25 - b * .42) - k * .92 * h
 
-# ---- the still picture of the play
-V = View(270, 290, 25)
-A, B, T = (8, 4, 2), (8, -4, 0), (-3, 4.5, .75)
-b = [rect(0, 0, 640, 400, '#f6efdf'), *V.floor(-1, 1.25, -1.35, 1.4)]
-for v, s, dx, dy in ((A, 'A', 20, 4), (B, 'B', 20, 10)):
-    b += [V.board(v, '#c98f4a'), V.label(v, s, dx, dy)]
-b += [f'<g opacity=".6">{V.board(T, GREEN, 8)}</g>', V.label(T, '?', -6, -14)]
-tip = (2, 2.5, 8)
-b += [V.seg(tip, p, '#9a8866', 2.5) for p in ((-7, -4, -1.9), (9, 3, 1.9), (-5, 5, .6))]
-b += [V.board(tip, SPRUCE, 11), disc(*V.at((0, 0, 0)), 9, IRON, f'stroke="{INK}" stroke-width="2"')]
-x, y = V.at(tip)
-b += [f'<path d="M{x-16:.0f} {y-14:.0f} q -36 -16 -66 6 m4 -15 l-5 17 l17 1" fill="none" stroke="{RED}" stroke-width="4" stroke-linecap="round"/>']
-save('play-still.svg', 640, 400, b, 'A sloping floor with the boards A and B, a third board with a question mark, and a mast on three ropes that leans too far to the right')
-assert round(degrees(atan2(.25, 1))) == 14
+
+def floor(s, x0, y0, size, k=46):
+    def at(a, b):
+        return x0 + k * (a * .9 + b * .5), y0 + k * (a * .25 - b * .42)
+    s.poly([at(-size, -size), at(size, -size), at(size, size), at(-size, size)], fill='#fffdf7', stroke=INK, width=1.8)
+
+
+def small_corner(s, p, q, r, k=.16):
+    """A square corner at p on the picture, towards the places q and r."""
+    a = (k * (q[0] - p[0]), k * (q[1] - p[1]))
+    b = (k * (r[0] - p[0]), k * (r[1] - p[1]))
+    s.poly([(p[0] + a[0], p[1] + a[1]), (p[0] + a[0] + b[0], p[1] + a[1] + b[1]), (p[0] + b[0], p[1] + b[1])], stroke=INK, width=1.6, closed=False)
+
+
+def times(c, v):
+    return tuple(c * p for p in v)
+
+
+def two_lines(t, num):
+    s, x0, y0 = Sheet(700, 340), 340, 210
+    floor(s, x0, y0, 3.2)
+    o = (x0, y0)
+    for v, colour, name, m, place in ((EDGE, BLUE, t['a'], 1.7, (6, 8, 'start')), (DOWN, GREEN, t['b'], 2.6, (8, 0, 'start'))):
+        p, q = look(times(-m, v), x0, y0), look(times(m, v), x0, y0)
+        s.line(*p, *q, colour, 1.5, '6 5')
+        e = look(v, x0, y0)
+        s.arrow(x0, y0, *e, colour, 3)
+        s.text(q[0] + place[0], q[1] + place[1], name, colour, at=place[2], size=16, bold=True)
+    m = times(.36, (6, -5, 2))
+    s.arrow(x0, y0, *look(m, x0, y0), ORANGE, 2.5)
+    e = look(m, x0, y0)
+    s.text(e[0] - 26, e[1] + 24, t['mix'], ORANGE, at='middle', size=16, bold=True)
+    top = look(PENCIL, x0, y0)
+    pencil(s, x0, y0, *top, 10)
+    for v in (EDGE, DOWN):
+        small_corner(s, o, look(v, x0, y0), top)
+    s.text(top[0] + 16, top[1] + 14, t['pencil'], '#9a6a10', at='start', size=16, bold=True)
+    return s
+
+
+def fly(t, num):
+    s, x0, y0 = Sheet(700, 430), 290, 290
+    floor(s, x0, y0, 3.6)
+    down, up = look(times(-1, PENCIL), x0, y0), look(times(1.7, PENCIL), x0, y0)
+    s.line(x0, y0, *up, PEN, 2.5, '7 5')
+    s.line(down[0], y0 + 94, down[0], y0 + 134, PEN, 2.5, '7 5')
+    pencil(s, x0, y0, *look(PENCIL, x0, y0), 9)
+    foot, f = look(ON, x0, y0), look(FLY, x0, y0)
+    s.arrow(x0, y0, *foot, BLUE, 3)
+    s.arrow(*foot, *f, '#c08a1c', 3)
+    small_corner(s, foot, (x0, y0), f, .14)
+    fly_at(s, f[0], f[1] - 8)
+    s.text(f[0] + 20, f[1] - 8, t['fly'], at='start', size=17, bold=True)
+    s.text(f[0] + 20, f[1] + 14, t['neither'], '#666', at='start', size=15)
+    s.text(foot[0] - 40, foot[1] + 40, t['on'], BLUE, at='start', size=16, bold=True)
+    s.text(foot[0] + 12, (foot[1] + f[1]) / 2 + 20, t['off'], '#9a6a10', at='start', size=16, bold=True)
+    s.text(up[0] - 12, up[1] + 16, t['perp'], '#9a6a10', at='end', size=16, bold=True)
+    s.text(150, 290, t['W'], at='start', size=16, bold=True)
+    return s
+
+
+def walls(t, num):
+    s = Sheet(700, 340)
+    a, b = (300, 40), (300, 230)
+    s.poly([a, (610, 40), (610, 230), b], fill=BLUE, stroke=INK, width=1.5, opacity=.16)
+    s.poly([a, (130, 100), (130, 310), b], fill=GREEN, stroke=INK, width=1.5, opacity=.2)
+    s.poly([b, (610, 230), (440, 310), (130, 310)], fill=SAND, stroke=INK, width=1.5)
+    s.line(*a, *b, RED, 6)
+    s.text(314, 74, t['shared'], RED, at='start', size=16, bold=True)
+    s.text(520, 210, t['back'], BLUE, size=16, bold=True)
+    s.text(208, 120, t['wall'], GREEN, size=16, bold=True)
+    s.arrow(450, 150, 340, 195, ORANGE, 3.5)
+    s.dot(450, 150, INK, 4)
+    s.text(462, 146, t['out'], ORANGE, at='start', size=16, bold=True)
+    s.text(420, 290, t['floor'], '#666', size=15)
+    return s
+
+
+def machine(t, num):
+    s = Sheet(700, 290)
+    s.rect(300, 40, 130, 210, SAND, INK, 2, 12)
+    s.text(365, 150, 'A', size=40, bold=True)
+    s.text(365, 276, t['ask'], size=15)
+    q = t['sep']
+    for y, name, v, b, colour in ((75, t['x'], (3, 3, 0), (3, 3, 6), INK), (145, t['w'], (2, 1, -2), (3, 3, 6), BLUE), (215, t['z'], (1, 2, 2), (0, 0, 0), '#9a6a10')):
+        s.text(20, y - 8, name, colour, at='start', size=16, bold=True)
+        s.text(20, y + 14, f'({q.join(num(c) for c in v)})', colour, at='start', size=16)
+        s.arrow(190, y, 292, y, colour, 2.5)
+        s.arrow(438, y, 520, y, colour, 2.5, '6 5' if b == (0, 0, 0) else '')
+        s.text(532, y + 6, f'({q.join(num(c) for c in b)})', colour, at='start', size=19, bold=True)
+    s.text(532, 240, t['forget'], '#9a6a10', at='start', size=14)
+    s.path('M640 72C672 90 672 122 640 140', stroke=GREY, width=2)
+    s.text(676, 112, '=', size=20, bold=True)
+    return s
+
+
+def rooms(t, num):
+    s = Sheet(700, 360)
+    for x0, one, two, colour, words, a, b in ((200, t['row'], t['null'], BLUE, t['inp'], 2, 1), (545, t['col'], t['left'], GREEN, t['outp'], 2, 1)):
+        y0 = 205
+        turn = -18
+        s.add(f'<g transform="translate({x0} {y0}) rotate({turn})"><rect x="0" y="-130" width="118" height="130" fill="{colour}" opacity=".2" stroke="{colour}" stroke-width="2"/>'
+              f'<rect x="-58" y="0" width="58" height="66" fill="{PEN}" opacity=".3" stroke="{PEN}" stroke-width="2"/><path d="M0 -14H-14V0" fill="none" stroke="{INK}" stroke-width="1.600"/></g>')
+        s.dot(x0, y0, INK, 6)
+        s.text(x0 + 14, y0 + 18, '0', at='start', size=16, bold=True)
+        s.text(x0 + 32, 26, one, colour, size=16, bold=True)
+        s.text(x0 + 32, y0 - 75, t['dim'] + str(a), size=16)
+        s.text(x0 - 10, y0 + 96, two, '#9a6a10', size=16, bold=True)
+        s.text(x0 - 19, y0 + 47, b, size=16)
+        s.text(x0, 340, words, size=15)
+    s.path('M325 110C370 88 410 88 452 108', stroke=INK, width=2.5)
+    s.poly([(452, 108), (440, 96), (437, 109)], fill=INK)
+    s.text(388, 78, 'A', size=20, bold=True)
+    s.path('M200 262C290 300 440 250 532 213', stroke=GREY, width=2, extra='stroke-dasharray="6 5"')
+    s.poly([(536, 211), (522, 211), (526, 222)], fill=GREY)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((desk, two_lines, fly, walls, machine, rooms, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
