@@ -1,48 +1,53 @@
-"""Every number of A1 3.1 that a reader can check. A machine is its two columns: where (1, 0) and (0, 1) go."""
-from itertools import product
+"""The numbers of A1 3.1: the machine with four numbers, the gallery of the small house, and Edmund's scales."""
+from math import cos, isclose, radians, sin
+
+STRETCH = ((2, 0), (0, 1))
+A = ((2, -1), (1, 1))  # the machine of Figures 2, 3 and 4
+X = (3, 1)
+FLIP, LEAN, TURN, PRESS = ((0, 1), (1, 0)), ((1, 1), (0, 1)), ((0, -1), (1, 0)), ((1, 0), (0, 0))
+HOUSE = ((0, 0), (2, 0), (2, 1), (1, 2), (0, 1))
+SCALES = ((1, 2, 5), (4, 3, 2))  # kilograms and coins for one tin of tea, one bag of sugar, one sack of flour
+ORDER = (2, 1, 1)
+SLIDE = ((1, 0, 1), (0, 1, 0), (0, 0, 1))  # with the third number 1 it moves a point one step to the right
 
 
-def machine(a, b, c, d):
-    """The machine with the plate a b over c d."""
-    return lambda x, y: (a*x+b*y, c*x+d*y)
+def times(m, x):
+    if any(len(row) != len(x) for row in m):
+        raise ValueError('the sizes do not match')
+    return tuple(sum(a * b for a, b in zip(row, x, strict=True)) for row in m)
 
 
-# the stretcher and the house of Alice
-stretcher = machine(2, 0, 0, 1)
-assert stretcher(1, 1) == (2, 1) and stretcher(0, 1) == (0, 1)
-assert [stretcher(*p) for p in ((0, 0), (2, 0), (2, 2), (1, 3), (0, 2))] == [(0, 0), (4, 0), (4, 2), (2, 3), (0, 2)]
+def column(m, j):
+    return tuple(row[j] for row in m)
 
-# the worn plate: the list of Oliver
-worn = machine(2, 1, 1, 3)
-assert worn(1, 0) == (2, 1) and worn(0, 1) == (1, 3) and worn(1, 1) == (3, 4) and worn(2, 0) == (4, 2)
-assert worn(3, 1) == (7, 6) and worn(4, 2) == (10, 10)
-assert (4*2+2*1, 4*1+2*3) == (10, 10)
-assert worn(-1, 2) == (0, 5)
 
-# it is fair: sums go to sums, and multiples to multiples
-R = range(-3, 4)
-for p in product(R, repeat=2):
-    for q in product(R, repeat=2):
-        u, v, w = worn(*p), worn(*q), worn(p[0]+q[0], p[1]+q[1])
-        assert w == (u[0]+v[0], u[1]+v[1])
-    assert worn(5*p[0], 5*p[1]) == (5*worn(*p)[0], 5*worn(*p)[1])
+def turn(degrees):
+    c, s = cos(radians(degrees)), sin(radians(degrees))
+    return (c, -s), (s, c)
 
-# no four numbers move the corner, so no box can push a whole picture to the right
-assert all(machine(*m)(0, 0) == (0, 0) for m in product(R, repeat=4))
 
-# the shadow of a stick: three numbers in, two out. Sun that moves the shadow one to the right for each step up
-shadow = lambda x, y, z: (1*x+0*y+1*z, 0*x+1*y+0*z)          # noqa: E731
-assert shadow(1, 0, 0) == (1, 0) and shadow(0, 1, 0) == (0, 1) and shadow(0, 0, 1) == (1, 0) and shadow(2, 1, 3) == (5, 1)
-
-# puzzles
-assert machine(0, 1, 1, 0)(5, 2) == (2, 5)                   # 1: the plate 0 1 over 1 0
-assert machine(3, -1, 0, 2)(1, 0) == (3, 0) and machine(3, -1, 0, 2)(0, 1) == (-1, 2) and machine(3, -1, 0, 2)(2, 3) == (3, 6)
-f = machine(1, 2, 3, 0)                                       # 3: (1, 1) to (3, 3) and (1, 0) to (1, 3)
-assert f(1, 1) == (3, 3) and f(1, 0) == (1, 3) and f(0, 1) == (2, 0)
-
-# the jobs of the play, and the last one has no answer
-flag = ((0, 0), (2, 0), (2, 1), (1, 2), (0, 1))
-for m, goal in (((2, 0, 0, 1), ((0, 0), (4, 0), (4, 1), (2, 2), (0, 1))), ((1, 1, 0, 1), ((0, 0), (2, 0), (3, 1), (3, 2), (1, 1))),
-                ((0, -1, 1, 0), ((0, 0), (0, 2), (-1, 2), (-2, 1), (-1, 0)))):
-    assert tuple(machine(*m)(*p) for p in flag) == goal
-print('3.1 ok')
+if __name__ == '__main__':
+    assert [times(STRETCH, p) for p in HOUSE] == [(0, 0), (4, 0), (4, 1), (2, 2), (0, 1)]  # twice as wide, as tall as before
+    assert times(A, (1, 0)) == column(A, 0) == (2, 1)
+    assert times(A, (0, 1)) == column(A, 1) == (-1, 1)
+    assert times(A, X) == (5, 4) == tuple(3 * a + 1 * b for a, b in zip(column(A, 0), column(A, 1), strict=True))
+    assert (2 * 3 + -1 * 1, 1 * 3 + 1 * 1) == (5, 4)
+    assert times(A, (0, 0)) == (0, 0)
+    p, q = (1, 2), (2, -1)  # a sum and a multiple go through the machine
+    assert times(A, (3, 1)) == tuple(a + b for a, b in zip(times(A, p), times(A, q), strict=True))
+    assert times(A, (4, 8)) == tuple(4 * a for a in times(A, p))
+    assert A[0][1] == -1  # row 1, column 2
+    assert A[1][0] == 1  # row 2, column 1
+    assert times(FLIP, (2, 0)) == (0, 2)
+    assert times(LEAN, (1, 2)) == (3, 2)
+    assert times(TURN, (2, 1)) == (-1, 2)
+    assert times(PRESS, (1, 2)) == times(PRESS, (1, 0)) == (1, 0)
+    c, s = turn(30)[0][0], turn(30)[1][0]
+    assert round(c, 2) == .87 and isclose(s, .5)
+    assert all(isclose(a, b, abs_tol=1e-12) for r, t in zip(turn(90), TURN, strict=True) for a, b in zip(r, t, strict=True))
+    assert times(SCALES, ORDER) == (9, 13)
+    assert (1 * 2 + 2 * 1 + 5 * 1, 4 * 2 + 3 * 1 + 2 * 1) == (9, 13)
+    assert times(SCALES, (4, 2, 2)) == (18, 26)
+    assert times(SLIDE, (1, 2, 1)) == (2, 2, 1)
+    # answers: the zero matrix; a machine with columns (0, 2) and (1, 0); a machine that sends (1, 0) to (3, 1) and (1, 1) to (4, 3)
+    assert times(((3, 1), (1, 2)), (1, 0)) == (3, 1) and times(((3, 1), (1, 2)), (1, 1)) == (4, 3)

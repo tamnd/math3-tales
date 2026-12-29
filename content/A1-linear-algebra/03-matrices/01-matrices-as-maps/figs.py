@@ -1,104 +1,251 @@
-"""The pictures of A1 3.1. Each changed picture is computed with the four numbers on the plate."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+"""The nine pictures of A1 3.1, drawn from the numbers of the machine with four windows."""
+from math import cos, radians, sin
 
-BRICK, BRASS = '#a9553f', '#d2ad55'
-STRETCH, WORN = (2, 0, 0, 1), (2, 1, 1, 3)
-HOUSE = ((0, 0), (2, 0), (2, 2), (1, 3), (0, 2))
-DOOR = ((.75, 0), (1.25, 0), (1.25, 1), (.75, 1))
-WINDOW = ((.3, 1.2), (.8, 1.2), (.8, 1.7), (.3, 1.7))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import FLIP, HOUSE, LEAN, ORDER, PRESS, SCALES, STRETCH, TURN, A, X, column, times, turn
 
-
-def go(m, p):
-    """Send the point p through the machine with the plate m."""
-    return m[0]*p[0]+m[1]*p[1], m[2]*p[0]+m[3]*p[1]
-
-
-def shape(pts, ox, oy, u, fill, stroke=INK, w=2, extra=''):
-    p = ' '.join(f'{ox+u*x:.1f},{oy-u*y:.1f}' for x, y in pts)
-    return f'<polygon points="{p}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
-
-
-def paper(ox, oy, u, x0, x1, y0, y1):
-    """Squared paper with its two axes."""
-    b = [f'<rect x="{ox+u*x0:.1f}" y="{oy-u*y1:.1f}" width="{u*(x1-x0):.1f}" height="{u*(y1-y0):.1f}" fill="#fff" stroke="{SOFT}"/>']
-    b += [line(ox+u*x, oy-u*y0, ox+u*x, oy-u*y1, '#ddd8cb', 1) for x in range(x0, x1+1)]
-    b += [line(ox+u*x0, oy-u*y, ox+u*x1, oy-u*y, '#ddd8cb', 1) for y in range(y0, y1+1)]
-    return [*b, line(ox+u*x0, oy, ox+u*x1, oy, '#9a958a', 1.6), line(ox, oy-u*y0, ox, oy-u*y1, '#9a958a', 1.6)]
-
-
-def house(m, ox, oy, u):
-    return [shape([go(m, p) for p in q], ox, oy, u, c) for q, c in ((HOUSE, '#f1cf8a'), (DOOR, '#8a5a3a'), (WINDOW, '#9cc3d8'))]
-
-
-def machine(x, y, nums, s=1.0, c='#5f7f86'):
-    """A machine of the shed; (x, y) is the middle of its foot. Without numbers the plate is blank."""
-    b = [f'<g transform="translate({x} {y}) scale({s})">', f'<path d="M-46 0 L-42 -22 H42 L46 0 Z" fill="#4b4f55"/><rect x="-54" y="-92" width="108" height="72" rx="6" fill="{c}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [f'<rect x="-60" y="-64" width="12" height="26" rx="2" fill="{INK}"/><rect x="48" y="-64" width="12" height="26" rx="2" fill="{INK}"/>']
-    b += [f'<circle cx="0" cy="-44" r="15" fill="#4b4f55"/><circle cx="0" cy="-44" r="5" fill="{BRASS}"/>', line(0, -44, 20, -26, BRASS, 5), f'<circle cx="21" cy="-25" r="5.5" fill="{RED}"/>']
-    b += [f'<rect x="-33" y="-146" width="66" height="52" rx="3" fill="{BRASS if nums else "#f3e7bd"}" stroke="{INK}" stroke-width="1.6"/>']
-    for i, n in enumerate(nums or ()): b.append(text(-15+30*(i % 2), -124+22*(i//2), str(n).replace('-', '−'), 20, INK))
-    return ''.join([*b, '</g>'])
-
-
-# ---- 1: the house for a long cow
-b = [*paper(52, 236, 40, 0, 3, 0, 4), *house((1, 0, 0, 1), 52, 236, 40), machine(272, 256, STRETCH, 1.1)]
-b += [arrow(182, 196, 200, 196, INK, 3, 10), arrow(344, 196, 366, 196, INK, 3, 10), *paper(386, 236, 40, 0, 5, 0, 4), *house(STRETCH, 386, 236, 40)]
-save('1-house.svg', 620, 280, b, 'A small house on squared paper goes into a machine with the plate 2 0 over 0 1 and comes out twice as wide and just as high')
-
-# ---- 2: four of the one and two of the other
-b, u = [*paper(40, 330, 28, 0, 5, 0, 3)], 28
-for i in range(4): b.append(arrow(40+u*i, 330, 40+u*(i+1), 330, BLUE, 4, 10))
-for i in range(2): b.append(arrow(40+u*4, 330-u*i, 40+u*4, 330-u*(i+1), RED, 4, 10))
-b += [arrow(40, 330, 40+4*u, 330-2*u, INK, 2.5, 11), text(40+2.5*u, 330-3*u-12, '(4, 2)', 18)]
-b += [machine(264, 336, WORN, .92), arrow(194, 282, 206, 282, INK, 3, 9)]
-ox, oy, v = 352, 330, 28
-b += paper(ox, oy, v, 0, 11, 0, 11)
-for i in range(4): b.append(arrow(ox+v*2*i, oy-v*i, ox+v*2*(i+1), oy-v*(i+1), BLUE, 4, 10))
-for i in range(2): b.append(arrow(ox+v*(8+i), oy-v*(4+3*i), ox+v*(9+i), oy-v*(7+3*i), RED, 4, 10))
-b += [arrow(ox, oy, ox+10*v, oy-10*v, INK, 2.5, 11), text(ox+8.4*v, oy-10*v, '(10, 10)', 18), text(ox+2.8*v, oy-.5*v, '(2, 1)', 16, BLUE), text(ox+9.9*v, oy-5*v, '(1, 3)', 16, RED)]
-save('2-steps.svg', 690, 350, b, 'Four blue steps to the right and two red steps up lead to (4, 2); behind the machine four blue arrows (2, 1) and two red arrows (1, 3) lead to (10, 10)')
-
-# ---- 3: how to read a plate
-b = [f'<rect x="60" y="60" width="180" height="170" rx="8" fill="{BRASS}" stroke="{INK}" stroke-width="2.4"/>', *(f'<circle cx="{x}" cy="{y}" r="4.5" fill="#8d6f2c"/>' for x in (74, 226) for y in (74, 216))]
-b += [f'<rect x="84" y="82" width="56" height="126" rx="10" fill="{BLUE}" opacity=".18"/><rect x="160" y="82" width="56" height="126" rx="10" fill="{RED}" opacity=".18"/>']
-b += [text(x, y, n, 46, c) for x, y, n, c in ((112, 132, 2, BLUE), (112, 194, 1, BLUE), (188, 132, 1, RED), (188, 194, 3, RED))]
-b += [*paper(330, 236, 52, 0, 4, 0, 4), arrow(330, 236, 330+52, 236, '#9db4ea', 5, 12), arrow(330, 236, 330, 236-52, '#eab394', 5, 12)]
-b += [arrow(330, 236, 330+104, 236-52, BLUE, 5, 14), arrow(330, 236, 330+52, 236-156, RED, 5, 14), text(330+132, 236-56, '(2, 1)', 18, BLUE), text(330+82, 236-160, '(1, 3)', 18, RED)]
-save('3-plate.svg', 580, 270, b, 'A brass plate with 2 1 over 1 3; its left column is blue and belongs to the blue arrow (2, 1), its right column is red and belongs to the red arrow (1, 3)')
-
-# ---- 4: the crooked fish
-LEAN = (1, .55, 0, 1)
-body = [(.5, 2), (.9, 2.7), (1.7, 3.2), (2.6, 3.3), (3.5, 2.9), (4.3, 2.3), (5.3, 3.1), (5.1, 2), (5.3, .9), (4.3, 1.7), (3.5, 1.1), (2.6, .7), (1.7, .8), (.9, 1.3)]
-fin = [(2, 3.24), (2.5, 3.8), (3.3, 3.7), (3.2, 3.05)]
+TEXT = {
+    'en': dict(
+        before='before', after='after', first='first arrow', second='second arrow', origin='origin', x='to the right', y='up',
+        names=['reflection', 'shear', 'quarter turn', 'shadow'], start='the house', want='What Oliver wanted', get='What the dials can do',
+        nail='The nail: (0, 0) stays at (0, 0)', step='one square to the right', goods=['tea', 'sugar', 'flour'], order='order',
+        out=['weight', 'price'], units=['9 kg', '13 coins'], col1='column 1', col2='column 2',
+        road=[('Two short arrows', 'where do they land?'), ('Two columns', 'the matrix A'), ('A times x', 'keep the recipe'),
+              ('Two promises', 'sums and multiples'), ('Limits', 'the origin stays'), ('Any size', '3 numbers in, 2 out')],
+        titles=['A small house goes into a box with the numbers 2, 0, 0, 1 and comes out twice as wide and as tall as before',
+                'The arrow (1, 0) lands at (2, 1) and the arrow (0, 1) lands at (-1, 1)',
+                'The arrow (3, 1) is three first arrows and one second arrow, before the machine and after it, and it lands at (5, 4)',
+                'A net of squares becomes a net of equal leaning windows, and the origin stays',
+                'Five pictures of the same house: as it was, reflected, sheared, turned by a quarter, and pressed flat to its shadow',
+                'A circle with two short arrows that are turned by 30 degrees',
+                'On the left the house moves one square to the right. On the right two houses have changed, and their corner stays at the origin',
+                'The order 2, 1, 1 goes into a box with two rows and three columns, and 9 kilograms and 13 coins come out',
+                'Six steps: two short arrows, two columns, A times x, two promises, limits, any size']),
+    'vi': dict(
+        before='trước', after='sau', first='mũi tên thứ nhất', second='mũi tên thứ hai', origin='gốc', x='sang phải', y='lên trên',
+        names=['đối xứng', 'trượt', 'quay ¼ vòng', 'cái bóng'], start='ngôi nhà', want='Điều Oliver muốn', get='Điều núm vặn làm được',
+        nail='Cái đinh: (0, 0) vẫn ở (0, 0)', step='sang phải một ô', goods=['trà', 'đường', 'bột'], order='đơn hàng',
+        out=['khối lượng', 'giá'], units=['9 kg', '13 đồng xu'], col1='cột 1', col2='cột 2',
+        road=[('Hai mũi tên ngắn', 'dừng ở đâu?'), ('Hai cột', 'ma trận A'), ('A nhân x', 'giữ nguyên công thức'),
+              ('Hai lời hứa', 'cộng và kéo dài'), ('Giới hạn', 'gốc đứng yên'), ('Cỡ nào cũng được', 'vào 3 số, ra 2 số')],
+        titles=['Một ngôi nhà nhỏ đi vào chiếc hộp có các số 2, 0, 0, 1 rồi đi ra rộng gấp đôi và cao như cũ',
+                'Mũi tên (1, 0) dừng ở (2, 1), mũi tên (0, 1) dừng ở (-1, 1)',
+                'Mũi tên (3, 1) gồm ba mũi tên thứ nhất và một mũi tên thứ hai, trước và sau cỗ máy, và dừng ở (5, 4)',
+                'Lưới ô vuông trở thành lưới những khung cửa nghiêng bằng nhau, gốc đứng yên',
+                'Năm hình của cùng một ngôi nhà: ban đầu, đối xứng, trượt, quay một phần tư vòng, và bẹp thành cái bóng',
+                'Một đường tròn với hai mũi tên ngắn được quay 30 độ',
+                'Bên trái ngôi nhà dời sang phải một ô. Bên phải hai ngôi nhà đã biến dạng, góc nhà vẫn ở gốc tọa độ',
+                'Đơn hàng 2, 1, 1 đi vào hộp có hai hàng ba cột, ra 9 ki-lô-gam và 13 đồng xu',
+                'Sáu bước: hai mũi tên ngắn, hai cột, A nhân x, hai lời hứa, giới hạn, cỡ nào cũng được']),
+}
 
 
-def fish(m, ox, oy, u):
-    b = [line(*(v for q in ((x, 0), (x, 4)) for v in (ox+u*go(m, q)[0], oy-u*go(m, q)[1])), '#a9c0d6', 1.2) for x in range(7)]
-    b += [line(*(v for q in ((0, y), (6, y)) for v in (ox+u*go(m, q)[0], oy-u*go(m, q)[1])), '#a9c0d6', 1.2) for y in range(5)]
-    b += [shape([go(m, p) for p in fin], ox, oy, u, '#7fa3b8'), shape([go(m, p) for p in body], ox, oy, u, '#9cc3d8')]
-    e, g = go(m, (1.35, 2.35)), [go(m, p) for p in ((2, 2.8), (2.25, 2), (2, 1.2))]
-    b += [f'<circle cx="{ox+u*e[0]:.1f}" cy="{oy-u*e[1]:.1f}" r="6" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/><circle cx="{ox+u*e[0]:.1f}" cy="{oy-u*e[1]:.1f}" r="2.4" fill="{INK}"/>']
-    return [*b, *(line(ox+u*p[0], oy-u*p[1], ox+u*q[0], oy-u*q[1], INK, 1.8) for p, q in ((g[0], g[1]), (g[1], g[2])))]
+def machine(s, x, y, m, num, w=46, h=38):
+    """The wooden box with its windows. (x, y) is its left upper corner. It returns the width and the height."""
+    wide, high = len(m[0]) * (w + 8) + 22, len(m) * (h + 8) + 22
+    s.rect(x, y, wide, high, SAND, INK, 2, r=8)
+    for i, row in enumerate(m):
+        for j, v in enumerate(row):
+            s.rect(x + 15 + j * (w + 8), y + 15 + i * (h + 8), w, h, '#fff', INK, 1.5, r=4)
+            s.text(x + 15 + j * (w + 8) + w / 2, y + 15 + i * (h + 8) + h / 2 + 7, num(v), size=19, bold=True)
+    return wide, high
 
 
-b = [*fish((1, 0, 0, 1), 24, 196, 42), *fish(LEAN, 312, 196, 42)]
-save('4-fish.svg', 680, 216, b, 'A fish on a net of squares, and the same fish on a net whose upright lines lean to the right')
+def net(s, x0, y0, u, xs, ys):
+    """A sheet of squared paper with two thin axes. It returns the place of a point."""
+    (a, b), (c, d) = xs, ys
+    for i in range(a, b + 1):
+        s.line(x0 + i * u, y0 - c * u, x0 + i * u, y0 - d * u, GREY if i == 0 else PALE, 1.5 if i == 0 else 1)
+    for j in range(c, d + 1):
+        s.line(x0 + a * u, y0 - j * u, x0 + b * u, y0 - j * u, GREY if j == 0 else PALE, 1.5 if j == 0 else 1)
+    return lambda x, y: (x0 + x * u, y0 - y * u)
 
-# ---- 5: the clean square
-b = [f'<rect width="760" height="380" fill="{BRICK}"/>']
-for r in range(14):
-    b.append(line(0, 20*r, 760, 20*r, '#8f4534', 1.4))
-    b += [line(38*k+(19 if r % 2 else 0), 20*r, 38*k+(19 if r % 2 else 0), 20*r+20, '#8f4534', 1.4) for k in range(21)]
-b += ['<rect y="270" width="760" height="110" fill="#9b958a"/>', f'<rect x="560" y="36" width="120" height="104" fill="#dfeef2" stroke="{WOOD}" stroke-width="9"/>', line(620, 40, 620, 136, WOOD, 5), line(564, 88, 676, 88, WOOD, 5)]
-b += [f'<rect x="96" y="58" width="150" height="9" fill="{WOOD}"/><rect x="140" y="18" width="62" height="40" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>', *(f'<circle cx="{x}" cy="{y}" r="5" fill="{BRASS}" stroke="{INK}"/>' for x in (160, 182) for y in (30, 46))]
-b += [machine(80, 292, (1, 0, 0, -1), 1.05, '#7a6f58'), machine(238, 292, (1, 1, 0, 1), 1.05), machine(620, 292, None, 1.05, '#6b5b8c')]
-b += ['<polygon points="352,262 508,262 534,346 326,346" fill="#c9c3b6"/>', *(f'<ellipse cx="{x}" cy="{y}" rx="6" ry="3.4" fill="#2b2a27"/>' for x, y in ((366, 271), (494, 271), (516, 336), (344, 336)))]
-b += [cat(430, 322, 1.1), '<path d="M468 326 C476 312 492 314 498 324 C488 332 476 334 468 326 Z" fill="#6f7fc4" stroke="#4a5796"/>']
-b += [person('alice', 292, 372, 1.05, 1, 4), person('oliver', 716, 374, 1.05, -1, 20), person('abel', 562, 374, 1.02, -1, -20)]
-b += [line(690, 372, 676, 250, WOOD, 5)]
-save('5-square.svg', 760, 380, b, 'Inside the brick shed: between two machines there is a clean square on the dusty floor with four bolt holes; the cat sits in it beside a blue petal, and Alice, Oliver and the professor look at it')
 
-# ---- the play, standing still
-b = [*paper(210, 200, 30, -7, 7, -2, 6), shape([go((1, 1, 0, 1), p) for p in ((0, 0), (2, 0), (2, 1), (1, 2), (0, 1))], 210, 200, 30, 'none', INK, 2.4, 'stroke-dasharray="6 5"')]
-b += [shape(((0, 0), (2, 0), (2, 1), (1, 2), (0, 1)), 210, 200, 30, GOLD, INK, 2, 'fill-opacity=".45"'), arrow(210, 200, 240, 200, BLUE, 4, 11), arrow(210, 200, 210, 170, RED, 4, 11)]
-save('play-still.svg', 420, 270, b, 'Squared paper with a small house in the corner of the axes and the dashed outline of a leaning house; a blue arrow points to the right and a red one up')
+def house(s, p, m=((1, 0), (0, 1)), shift=(0, 0), colour=BLUE):
+    """The small house after the matrix m. The door shows which side is the left one."""
+    def at(q):
+        a, b = times(m, q)
+        return p(a + shift[0], b + shift[1])
+
+    s.poly([at(q) for q in HOUSE], colour, colour, 2, .22)
+    s.poly([at(q) for q in ((.3, 0), (.8, 0), (.8, .65), (.3, .65))], colour, colour, 1.5, .75)
+
+
+def first(t, num):
+    s = Sheet(700, 230)
+    for x0, word, m, b in ((60, t['before'], ((1, 0), (0, 1)), 3), (470, t['after'], STRETCH, 5)):
+        p = net(s, x0, 175, 38, (0, b), (0, 3))
+        house(s, p, m)
+        s.dot(*p(0, 0), INK, 4)
+        s.text(p(b / 2, 0)[0], 210, word, size=16, bold=True)
+    wide, high = machine(s, 250, 62, STRETCH, num)
+    s.arrow(182, 62 + high / 2, 243, 62 + high / 2, INK, 2.5)
+    s.arrow(250 + wide + 7, 62 + high / 2, 250 + wide + 66, 62 + high / 2, INK, 2.5)
+    return s
+
+
+def two_arrows(t, num):
+    s = Sheet(700, 300)
+    p = net(s, 70, 220, 46, (0, 3), (0, 3))
+    s.arrow(*p(0, 0), *p(1, 0), BLUE, 4)
+    s.arrow(*p(0, 0), *p(0, 1), ORANGE, 4)
+    s.text(p(1, 0)[0] + 8, 212, '(1, 0)', at='start')
+    s.text(p(0, 1)[0] + 9, p(0, 1)[1] - 6, '(0, 1)', at='start')
+    s.text(p(1.5, 0)[0], 276, t['before'], bold=True)
+    wide, high = machine(s, 262, 98, A, num)
+    for j, (colour, word) in enumerate(((BLUE, t['col1']), (ORANGE, t['col2']))):
+        s.rect(262 + 11 + j * 54, 108, 54, high - 20, 'none', colour, 3, r=7)
+        s.text(262 + (6 if j == 0 else 124), 84, word, at='start' if j == 0 else 'end', size=14)
+    s.arrow(214, 98 + high / 2, 254, 98 + high / 2)
+    s.arrow(262 + wide + 8, 98 + high / 2, 262 + wide + 48, 98 + high / 2)
+    q = net(s, 520, 220, 46, (-2, 3), (0, 3))
+    s.arrow(*q(0, 0), *q(*column(A, 0)), BLUE, 4)
+    s.arrow(*q(0, 0), *q(*column(A, 1)), ORANGE, 4)
+    s.text(q(2, 1)[0] + 8, q(2, 1)[1] - 6, '(2, 1)', at='start')
+    s.text(q(-1, 1)[0], q(-1, 1)[1] - 10, f'({num(-1)}, 1)')
+    s.text(q(.5, 0)[0], 276, t['after'], bold=True)
+    for z in (p, q):
+        s.dot(*z(0, 0), INK, 4)
+        s.text(z(0, 0)[0], 242, t['origin'], '#666', size=14)
+    return s
+
+
+def recipe(t, num):
+    s = Sheet(700, 330)
+    p = net(s, 40, 260, 46, (0, 4), (0, 3))
+    q = net(s, 370, 260, 46, (0, 6), (0, 5))
+    for z, a, b in ((p, (1, 0), (0, 1)), (q, column(A, 0), column(A, 1))):
+        for i in range(X[0]):
+            s.arrow(*z(i * a[0], i * a[1]), *z((i + 1) * a[0], (i + 1) * a[1]), BLUE, 4)
+        end = (X[0] * a[0], X[0] * a[1])
+        tip = (end[0] + b[0], end[1] + b[1])
+        s.arrow(*z(*end), *z(*tip), ORANGE, 4)
+        s.arrow(*z(0, 0), *z(*tip), INK, 2.5, '7 5')
+        s.dot(*z(0, 0), INK, 4)
+        s.text(z(*tip)[0] + (10 if z is p else 0), z(*tip)[1] - 11, f'({tip[0]}, {tip[1]})', bold=True)
+    s.arrow(256, 175, 336, 175, INK, 2.5)
+    s.text(296, 160, 'A', size=20, bold=True)
+    s.text(p(2, 0)[0], 288, t['before'], bold=True)
+    s.text(q(3, 0)[0], 288, t['after'], bold=True)
+    s.line(150, 312, 180, 312, BLUE, 4)
+    s.text(188, 317, '3 × ' + t['first'], at='start', size=15)
+    s.line(390, 312, 420, 312, ORANGE, 4)
+    s.text(428, 317, '1 × ' + t['second'], at='start', size=15)
+    return s
+
+
+def nets(t, num):
+    s = Sheet(700, 340)
+    for x0, y0, u, m, word in ((140, 165, 32, ((1, 0), (0, 1)), t['before']), (500, 165, 32, A, t['after'])):
+        def p(x, y, m=m, x0=x0, y0=y0, u=u):
+            a, b = times(m, (x, y))
+            return x0 + a * u, y0 - b * u
+        n = 2
+        for i in range(-n, n + 1):
+            s.line(*p(i, -n), *p(i, n), BLUE, 2.5 if i == 0 else 1.1)
+            s.line(*p(-n, i), *p(n, i), ORANGE, 2.5 if i == 0 else 1.1)
+        s.poly([p(0, 0), p(1, 0), p(1, 1), p(0, 1)], INK, INK, 2, .16)
+        s.dot(*p(0, 0), INK, 5)
+        s.text(x0, 330, word, bold=True)
+    s.arrow(235, 165, 295, 165, INK, 2.5)
+    s.text(265, 150, 'A', size=20, bold=True)
+    return s
+
+
+def gallery(t, num):
+    s, u = Sheet(700, 220), 32
+    places = [(30, ((1, 0), (0, 1)), t['start']), (162, FLIP, t['names'][0]), (294, LEAN, t['names'][1]),
+              (490, TURN, t['names'][2]), (558, PRESS, t['names'][3])]
+    for x0, m, word in places:
+        a = -2 if m is TURN else 0
+        b = 1 if m is TURN else 3
+        p = net(s, x0, 160, u, (a, b), (0, 4))
+        house(s, p, m)
+        if m is PRESS:
+            s.line(*p(0, 0), *p(2, 0), BLUE, 6)
+        s.dot(*p(0, 0), INK, 5)
+        s.text(p((a + b) / 2, 0)[0], 198, word, size=15, bold=True)
+    return s
+
+
+def rotation(t, num):
+    s, x0, y0, r, d = Sheet(700, 330), 330, 250, 190, 30
+    c, sn = cos(radians(d)), sin(radians(d))
+    s.line(x0 - r - 25, y0, x0 + r + 30, y0, GREY, 1.5)
+    s.line(x0, y0 + 25, x0, y0 - r - 25, GREY, 1.5)
+    s.arc(x0, y0, r, 0, 180, GREY, 1.5)
+    s.arrow(x0, y0, x0 + r, y0, BLUE, 2.5, '6 5')
+    s.arrow(x0, y0, x0, y0 - r, ORANGE, 2.5, '6 5')
+    s.arrow(x0, y0, x0 + r * c, y0 - r * sn, BLUE, 4)
+    s.arrow(x0, y0, x0 - r * sn, y0 - r * c, ORANGE, 4)
+    s.arc(x0, y0, 62, 0, d)
+    s.arc(x0, y0, 62, 90, 90 + d)
+    s.text(x0 + 82, y0 - 14, '30°')
+    s.text(x0 - 22, y0 - 78, '30°')
+    s.text(x0 + r * c + 12, y0 - r * sn - 4, '(cos 30°, sin 30°)', at='start')
+    s.text(x0 + r * c + 12, y0 - r * sn + 17, f'≈ ({num(turn(d)[0][0])}; {num(.5)})' if ',' in num(.5) else f'≈ ({num(turn(d)[0][0])}, {num(.5)})', at='start')
+    s.text(x0 - r * sn - 26, y0 - r * c - 14, f'({num(-1)[0]}sin 30°, cos 30°)', at='end')
+    s.text(x0 - r * sn - 26, y0 - r * c + 7, f'≈ ({num(-.5)}; {num(turn(d)[0][0])})' if ',' in num(.5) else f'≈ ({num(-.5)}, {num(turn(d)[0][0])})', at='end')
+    s.text(x0 + r + 6, y0 + 22, '(1, 0)')
+    s.text(x0 + 10, y0 - r - 12, '(0, 1)', at='start')
+    s.dot(x0, y0, INK, 5)
+    s.text(x0, y0 + 46, t['origin'], '#666', size=14)
+    return s
+
+
+def nail(t, num):
+    s = Sheet(700, 270)
+    p = net(s, 50, 200, 42, (0, 5), (0, 3))
+    house(s, p, colour=GREY)
+    house(s, p, shift=(1, 0), colour=ORANGE)
+    s.dot(*p(0, 0), INK, 5)
+    s.arrow(*p(0, 2.55), *p(1, 2.55), INK, 2.5)
+    s.text(p(1.2, 0)[0], p(0, 2.55)[1] + 5, t['step'], at='start', size=14)
+    s.text(p(2.5, 0)[0], 34, t['want'], bold=True)
+    q = net(s, 420, 200, 42, (0, 5), (0, 3))
+    house(s, q, ((1, 0), (0, 1)), colour=GREY)
+    house(s, q, ((1.5, 1), (0, 1)), colour=BLUE)
+    s.text(q(2.5, 0)[0], 34, t['get'], bold=True)
+    x, y = q(0, 0)
+    s.dot(x, y, INK, 7)
+    s.line(x, y, x - 16, y - 16, INK, 3)
+    s.text(q(2.4, 0)[0], 240, t['nail'], size=15)
+    s.line(x + 2, y + 9, x + 6, y + 26, INK, 1.2)
+    return s
+
+
+def scales(t, num):
+    s = Sheet(700, 250)
+    s.text(74, 30, t['order'], bold=True)
+    for i, (n, word) in enumerate(zip(ORDER, t['goods'], strict=True)):
+        s.cell(82, 52 + i * 46, 46, 38, num(n), BLUE, .2, bold=True)
+        s.text(74, 77 + i * 46, word, at='end', size=15)
+    x, y = 210, 74
+    wide, high = machine(s, x, y, SCALES, num)
+    for j, word in enumerate(t['goods']):
+        s.text(x + 38 + j * 54, y - 12, word, size=15)
+    s.arrow(140, y + high / 2, x - 8, y + high / 2, INK, 2.5)
+    s.arrow(x + wide + 8, y + high / 2, x + wide + 60, y + high / 2, INK, 2.5)
+    for i, word in enumerate(t['out']):
+        s.text(x + wide + 74, y + 40 + i * 46, f'{word}:', at='start', size=16)
+        s.text(x + wide + 164, y + 40 + i * 46, t['units'][i], at='start', size=17, bold=True)
+    total = times(SCALES, ORDER)
+    rows = [' + '.join(f'{num(a)} × {num(b)}' for a, b in zip(row, ORDER, strict=True)) + f' = {num(v)}' for row, v in zip(SCALES, total, strict=True)]
+    s.text(180, 220, rows[0], size=15)
+    s.text(520, 220, rows[1], size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [first, two_arrows, recipe, nets, gallery, rotation, nail, scales, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
