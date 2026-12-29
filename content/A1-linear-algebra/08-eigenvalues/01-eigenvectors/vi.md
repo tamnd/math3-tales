@@ -190,7 +190,7 @@ Tối hôm đó, Oliver rửa bát. Euclid được thưởng một con cá. Con
 
 Alice nhẩm lại trong đầu, và đúng là thế. Mũi tên nào không đổi phương thì mũi tên ngược với nó cũng không đổi phương. Cô hơi bực vì phải học được điều đó từ một bài hát rửa bát.
 
-Còn một điều nữa cứ làm cô nghĩ mãi. Hôm nay họ gặp may, vì có một dấu chân mèo ở đúng chỗ.
+Còn một điều nữa cứ làm cô nghĩ mãi. Hôm nay họ gặp may, vì có một dấu chân mèo ở đúng chỗ. Giáo sư đã chép một bài thơ vào trang đầu quyển sổ của cô, và bây giờ trông nó giống bài tập về nhà: *Gom ta cho đủ*, bài thơ viết thế.
 
 "Nếu không có con mèo thì sao?" cô hỏi. "Làm thế nào để tìm được những mũi tên ấy mà không phải thử từng hướng một?"
 
