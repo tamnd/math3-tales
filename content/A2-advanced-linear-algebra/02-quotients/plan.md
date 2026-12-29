@@ -90,10 +90,10 @@ A search of the web on 2026-12-29 found no person of a story with one of these n
 | Tale | Subjects |
 | --- | --- |
 | 2.1 | The giant on the Brocken; the word "coset" |
-| 2.2 | The index of the exchange in Vancouver, which lost half of itself by cutting off digits |
-| 2.3 | Otto Hölder, who said that his idea was neither new nor difficult |
-| 2.4 | The first digits of a postal code |
-| 2.5 | Adi Shamir and the shared secret |
+| 2.2 | The index of the exchange in Vancouver, which lost half of itself by cutting off digits; the word "quotient" |
+| 2.3 | Otto Hölder, who said that his idea was neither new nor difficult; metamers, which are different light that the eye sees as one colour |
+| 2.4 | The Phantasmagoria of Robertson, with ghosts on smoke; the first digits of a postal code |
+| 2.5 | Adi Shamir and the shared secret; the triple point of water |
 | 2.6 | Witold Hurewicz; a free book to read on |
 
 ## The verse for the long song
