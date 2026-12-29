@@ -51,7 +51,7 @@ A person who did not write the tale gives 1, 3 or 5 points. The first three rows
 - a number that `sums.py` finds wrong;
 - a folder whose name is not in the handbook.
 
-With `--build` it also makes the web pages and opens each play in Chrome.
+With `--build` it also makes the web pages and opens each play in Chrome. In a pull request, CI builds the books only for the volumes that change. It builds all volumes if a file outside the volumes changes, on the branch `main`, and for a release.
 
 The program cannot find a false sentence, a dull tale or an unclear picture. A person must look for these.
 
