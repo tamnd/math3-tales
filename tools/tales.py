@@ -9,6 +9,7 @@ uv run tools/tales.py check [A1/08 ...]     check every tale and every document,
 uv run tools/tales.py figs [A1/08/01 ...]   run the programs that draw the pictures and check the numbers
 uv run tools/tales.py build [A1 ...]        make the web edition, the EPUB and the PDF in build/
 uv run tools/tales.py plays                 open each web page in Chrome and check that its play starts
+uv run tools/tales.py look A1/08 ...        photograph all pictures of a tale on one sheet, build/look/A1-08-01.png
 uv run tools/tales.py notes                 write the table of the release notes from build/report.json
 uv run tools/tales.py handbook <checkout>   make handbook/*.tsv again from a checkout of math3-handbook
 uv run tools/tales.py atlas                 make docs/atlas.md again from world/places.tsv and handbook/volumes.tsv
@@ -37,9 +38,9 @@ BUILD = ROOT / "build"
 LANGS = ("en", "vi")
 WORKERS = min(4, os.cpu_count() or 2)
 WORDS = {
-    "en": dict(chapter="Chapter", tale="tale", aloud="To read aloud", contents="Contents", next="Next tale",
+    "en": dict(chapter="Chapter", tale="tale", workshop="the workshop", aloud="To read aloud", contents="Contents", next="Next tale",
                prev="Tale before", web="Open the play in the web edition.", version="Version"),
-    "vi": dict(chapter="Chương", tale="truyện", aloud="Người lớn đọc cho bé nghe", contents="Mục lục", next="Truyện tiếp theo",
+    "vi": dict(chapter="Chương", tale="truyện", workshop="xưởng thực hành", aloud="Người lớn đọc cho bé nghe", contents="Mục lục", next="Truyện tiếp theo",
                prev="Truyện trước", web="Mở trò chơi trong bản web.", version="Phiên bản"),
 }
 
@@ -97,6 +98,16 @@ class Tale:
     def title(self, lang):
         return self.text(lang)[0]["title"]
 
+    @property
+    def form(self):
+        """1 is the form of the first drafts. 2 is the form of docs/writing.md. The books can have both until the rewrite is done."""
+        return self.text("en")[0].get("form", 1) if self.source("en").exists() else 1
+
+    @property
+    def workshop(self):
+        """The last page of a chapter, with the laboratory and the puzzles. No section of the handbook belongs to it."""
+        return self.path.name.endswith("-workshop")
+
 
 @dataclass
 class Chapter:
@@ -142,6 +153,10 @@ class Volume:
     @cached_property
     def tales(self):
         return [t for c in self.chapters for t in c.tales]
+
+    @property
+    def workshops(self):
+        return sum(t.workshop for t in self.tales)
 
 
 def series():
@@ -270,16 +285,34 @@ HEADS = {
     "vi": dict(bend="Chỗ câu chuyện nói chưa thật", landing="Trên bến tàu", truth="Bí mật toán học",
                puzzles="Câu đố", rule="*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*", source="*Nguồn:"),
 }
+# The fixed headings of form 2, in their order. The story comes before the first one, with its own headings.
+PARTS = {
+    "tale": {
+        "en": ("The road so far", "The mathematical secret", "Alice's notebook", "Think about it", "History notes"),
+        "vi": ("Con đường đã đi", "Bí mật toán học", "Sổ tay của Alice", "Thử nghĩ xem", "Ghi chú lịch sử"),
+    },
+    "workshop": {
+        "en": ("The laboratory", "Puzzles", "The notebook of the chapter", "The next door"),
+        "vi": ("Phòng thí nghiệm", "Câu đố", "Sổ tay của cả chương", "Cánh cửa tiếp theo"),
+    },
+}
+OLD_BLOCKS = ("riddle", "sofar", "links", "card")
+SPEECH = 8  # the most pieces of speech in a story: a story describes and shows, and talks little
 
 
 def blocks(body, name):
     return re.findall(rf"^::: (?:{name}|\{{\.{name}[^}}]*\}})\n(.*?)^:::$", body, re.S | re.M)
 
 
+def images(body):
+    return re.findall(r"!\[[^\]]*\]\(([^)]+)\)", body)
+
+
 def shape(body):
     """What the two languages must have in common."""
     return {
-        "pictures": re.findall(r"!\[[^\]]*\]\(([^)]+)\)", body),
+        # a picture of form 2 has one file for each language: 01-en.svg and 01-vi.svg
+        "pictures": [re.sub(r"-(?:en|vi)\.svg$", ".svg", name) for name in images(body)],
         "blocks": re.findall(r"^::: \{?\.?(\w+)", body, re.M),
         "headings": len(re.findall(r"^## ", body, re.M)),
         "displays": len(re.findall(r"\$\$.+?\$\$", body, re.S)),
@@ -287,8 +320,54 @@ def shape(body):
     }
 
 
+def check_form2(tale, lang, body, faults):
+    """The parts of a tale or a workshop as docs/writing.md describes them."""
+    path = tale.source(lang)
+    heads = PARTS["workshop" if tale.workshop else "tale"][lang]
+
+    def fault(text):
+        faults.add(path, 1, text)
+
+    if re.match(r"\d+\.\d+", str(tale.title(lang))):
+        fault("the title has a number: the books and the site add it")
+    found = [h for h in re.findall(r"^## (.+)$", body, re.M) if h in heads]
+    if found != list(heads):
+        fault(f"the fixed headings are {found}, and they must be {list(heads)}")
+        return
+    if old := [name for name in OLD_BLOCKS if blocks(body, name)]:
+        fault(f"a block of the old form: {', '.join(old)}")
+    verses, pictures = blocks(body, "verse"), images(body)
+    if not 1 <= len(verses) <= 3:
+        fault(f"{len(verses)} verses: a page has one or two, and at most three")
+    if any(not re.search(r"^\*\*.+\*\*$", verse, re.M) for verse in verses):
+        fault("a verse has no title: its first line is **The title**")
+    if not blocks(body, "answers"):
+        fault("a block 'answers' is missing")
+    for image in pictures:
+        if (m := re.search(r"-(en|vi)\.svg$", image)) and m[1] != lang:
+            fault(f"the picture {image} is for the other language")
+    if tale.workshop:
+        if not blocks(body, "play"):
+            fault("a block 'play' is missing")
+        return
+    before, history = body.split(f"\n## {heads[1]}\n")[0], body.split(f"\n## {heads[-1]}\n")[1]
+    if not 6 <= len(pictures) <= 12:
+        fault(f"{len(pictures)} pictures: a tale has 6 to 12")
+    if (tables := shape(before)["tables"]) < 2:
+        fault(f"{tables} tables before the mathematical secret: a tale has two or more")
+    story = "\n".join(line for line in before.split("\n") if not line.startswith("|"))
+    speech = [q for q in re.findall(r'["\u201c]([^"\u201c\u201d\n]+)["\u201d]', story) if len(q.split()) >= 4]
+    if len(speech) > SPEECH:
+        fault(f"{len(speech)} pieces of speech, and {SPEECH} are the most: tell it, or show it in a picture or a table")
+    sources = [line for line in history.split("\n") if line.startswith(HEADS[lang]["source"])]
+    if not sources:
+        fault("the history notes have no line with a source")
+    if any("wikipedia" in line.lower() for line in sources):
+        fault("Wikipedia is not the source of a note, open a real source")
+
+
 def check_tale(tale, level, first, faults):
-    shapes = {}
+    shapes, form, seen = {}, tale.form, set()
     for lang in LANGS:
         path = tale.source(lang)
         if not path.exists():
@@ -301,15 +380,20 @@ def check_tale(tale, level, first, faults):
         shapes[lang] = shape(body)
         if len(re.findall(r"^:::+ *\S", body, re.M)) != len(re.findall(r"^:::+$", body, re.M)):
             faults.add(path, 1, "a block ':::' has no end, or an end too many")
-        need = {"verse": 1, "card": 1, "play": 1, "links": 1}
-        if level != "elementary":
+        seen.update(images(body))
+        need = {"verse": 1, "card": 1, "play": 1, "links": 1} if form == 1 else {}
+        if meta.get("form", 1) != form:
+            faults.add(path, 1, "the two languages do not have the same form")
+        if form == 2:
+            check_form2(tale, lang, body, faults)
+        elif level != "elementary":
             need |= {"sofar": 1, "answers": 1}
             for key in ("truth", "puzzles", "bend", "landing"):
                 if f"\n## {HEADS[lang][key]}\n" not in body:
                     faults.add(path, 1, f"the part '{HEADS[lang][key]}' is missing")
             if HEADS[lang]["rule"] not in body:
                 faults.add(path, 1, f"the line '{HEADS[lang]['rule']}' is missing")
-        if first and level != "elementary":
+        if first and form == 1 and level != "elementary":
             need["riddle"] = 1
         for name, least in need.items():
             if len(blocks(body, name)) < least:
@@ -323,7 +407,7 @@ def check_tale(tale, level, first, faults):
             for block in blocks(body, name):
                 if not re.search(r"^\| ", block, re.M):
                     faults.add(path, 1, f"the block '{name}' has no lines that start with '| '")
-        for image in shapes[lang]["pictures"]:
+        for image in images(body):
             if not (tale.path / image).exists():
                 faults.add(path, 1, f"the picture {image} is missing")
         titles = re.findall(r"^#+ +(.+)$", re.sub(r"^```.*?^```$", "", body, flags=re.S | re.M), re.M)
@@ -338,9 +422,8 @@ def check_tale(tale, level, first, faults):
         for key, value in shapes["en"].items():
             if value != shapes["vi"][key]:
                 faults.add(tale.source("vi"), 1, f"{key} differ: English has {value}, Vietnamese has {shapes['vi'][key]}")
-        used = set(shapes["en"]["pictures"])
         for svg in tale.path.glob("figs/*.svg"):
-            if f"figs/{svg.name}" not in used:
+            if f"figs/{svg.name}" not in seen:
                 faults.add(svg, 1, "no tale uses this picture")
     for name in ("figs.py",) + (() if level == "elementary" else ("sums.py",)):
         if not (tale.path / name).exists():
@@ -373,7 +456,10 @@ def check(args):
                 count += 1
                 folders.append(tale.path)
                 section = sections.get((volume.code, chapter.path.name, tale.path.name))
-                if section is None:
+                if tale.workshop:
+                    if tale.number != sum(k[:2] == (volume.code, chapter.path.name) for k in sections) + 1:
+                        faults.add(tale.path / "en.md", 1, "the workshop has the number after the last section of the chapter")
+                elif section is None:
                     faults.add(tale.path / "en.md", 1, "the handbook has no section with this name")
                 elif section[0] != volume.level:
                     faults.add(yml, 1, f"the level is {volume.level}, and the handbook says {section[0]}")
@@ -448,7 +534,8 @@ def tool(*args, stdin=None, cwd=ROOT):
 
 def kicker(tale, lang):
     w, v = WORDS[lang], tale.chapter.volume
-    parts = [v.code, v.meta["title"][lang], f"{w['chapter']} {tale.chapter.number}, {w['tale']} {tale.number}"]
+    here = w["workshop"] if tale.workshop else f"{w['tale']} {tale.number}"
+    parts = [v.code, v.meta["title"][lang], f"{w['chapter']} {tale.chapter.number}, {here}"]
     if v.level == "elementary":
         parts.append(w["aloud"])
     return " · ".join(parts)
@@ -488,6 +575,8 @@ def build_web(vols, version):
         var = {"kicker": kicker(tale, lang), "level": tale.chapter.volume.level, "contents": w["contents"], "code": tale.chapter.volume.code,
                "folder": folder, "page": tale.page, "other": "vi" if lang == "en" else "en",
                "other-name": "Tiếng Việt" if lang == "en" else "English"}
+        if (tale.path / "play.js").exists():
+            var["play"] = "1"
         if before:
             var |= {"prev": before.page, "prev-title": place(before, lang)}
         if after:
@@ -533,7 +622,7 @@ def tales_list(vols, version):
 
     return {"format": 1, "version": version, "title": series()["title"], "volumes": [
         {"code": v.code, "title": v.meta["title"], "about": v.meta["about"], "level": v.level, "handbook": v.meta["handbook"], "colour": v.meta["colour"],
-         "sections": sum(k[0] == v.code for k in handbook()), "cover": both(lambda lang: f"covers/{v.code}-{lang}.svg"),
+         "sections": sum(k[0] == v.code for k in handbook()) + v.workshops, "cover": both(lambda lang: f"covers/{v.code}-{lang}.svg"),
          "files": both(lambda lang: {ext: v.file(lang, ext) for ext in ("pdf", "epub")}),
          "chapters": [{"number": c.number, "title": c.meta["title"], "tales": [one(t) for t in c.tales]} for c in v.chapters if c.tales]}
         for v in vols]}
@@ -619,7 +708,7 @@ def build(args):
     kinds = args.only.split(",")
     if "web" in kinds:
         build_web(vols, args.version)
-    report = {v.code: {"title": v.meta["title"]["en"], "handbook": v.meta["handbook"], "level": v.level, "tales": len(v.tales),
+    report = {v.code: {"title": v.meta["title"]["en"], "handbook": v.meta["handbook"], "level": v.level, "tales": len(v.tales) - v.workshops,
                        "all": sum(k[0] == v.code for k in handbook()), "chapters": len(v.chapters), "pages": {}, "files": {}} for v in vols}
     jobs = [(k, v, lang) for k in ("pdf", "epub") if k in kinds for v in vols for lang in LANGS]
 
@@ -683,7 +772,7 @@ def plays(args):
             except subprocess.TimeoutExpired:  # one slow page must not stop the check of all others
                 continue
             dom = run.stdout
-            if 'class="play"' in dom:
+            if "data-checked=" in dom:
                 break
         return page, dom
 
@@ -691,12 +780,36 @@ def plays(args):
         for page, dom in pool.map(dump, pages):
             boxes, ready = len(re.findall(r'<div id="[\w-]+" class="play"', dom)), dom.count("data-ready=")
             wide = re.search(r'data-wide="(\d+)"', dom)
-            if not boxes or boxes != ready or wide:
+            quiet = "/play.js" not in dom  # a tale without a play is right when its page asks for no program
+            if "data-checked=" not in dom or bool(boxes) == quiet or boxes != ready or wide:
                 bad += 1
                 print(f"{page.relative_to(BUILD)}: {boxes} plays, {ready} started" + (f", {wide[1]} px too wide for a phone" if wide else ""))
     shutil.rmtree(BUILD / "chrome", ignore_errors=True)
     print(f"tales plays: {len(pages)} pages, {bad} bad")
     return bool(bad) or not pages
+
+
+def look(args):
+    """One photograph for each tale, with its pictures side by side: English on the left, Vietnamese on the right."""
+    browser, out = chrome(), BUILD / "look"
+    out.mkdir(parents=True, exist_ok=True)
+    turn = (Path(tempfile.gettempdir()) / "math3-tales-plays.lock").open("w")
+    fcntl.flock(turn, fcntl.LOCK_EX)
+    for tale in [t for v in volumes() for t in v.tales if chosen(t, args.names)]:
+        cells, high = [], 0
+        for svg in sorted(tale.path.glob("figs/*.svg")):
+            w, h = re.search(r'viewBox="0 0 (\S+) ([^"]+)"', svg.read_text(encoding="utf-8")).groups()
+            cells.append(f'<figure><img src="{svg.as_uri()}">{svg.name}</figure>')
+            high += 660 * float(h) / float(w) + 34
+        name = tale.id.replace("/", "-")
+        page = out / f"{name}.html"
+        page.write_text('<style>body{margin:8px;font:13px sans-serif;display:grid;grid-template-columns:660px 660px;gap:8px}figure{margin:0}'
+                        "img{width:658px;display:block;border:1px solid #ccc}</style>" + "".join(cells), encoding="utf-8")
+        tool(browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={out / 'chrome'}", "--hide-scrollbars",
+             f"--window-size=1344,{int(high / 2) + 60}", f"--screenshot={out / name}.png", page.as_uri())
+        print(f"build/look/{name}.png: {len(cells)} pictures")
+    shutil.rmtree(out / "chrome", ignore_errors=True)
+    return False
 
 
 # ---------------------------------------------------------------- handbook
@@ -796,6 +909,9 @@ def main():
     p = sub.add_parser("plays")
     p.add_argument("names", nargs="*", help="A1 for a volume, A1/09 for a chapter, A1/09-02 for a tale; no name for all pages")
     p.set_defaults(run=plays)
+    p = sub.add_parser("look")
+    p.add_argument("names", nargs="+", help="A1/09 for a chapter, A1/09-02 for a tale")
+    p.set_defaults(run=look)
     p = sub.add_parser("notes")
     p.add_argument("--version", required=True)
     p.set_defaults(run=notes)

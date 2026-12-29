@@ -14,7 +14,7 @@ $body$
 <nav class="way">$if(prev)$<a rel="prev" href="$prev$">← $prev-title$</a>$else$<span></span>$endif$$if(next)$<a rel="next" href="$next$">$next-title$ →</a>$endif$</nav>
 </main>
 <script src="../../kit/tales.js"></script>
-<script src="../../$code$/$folder$/play.js"></script>
-<script>Tales.done()</script>
+$if(play)$<script src="../../$code$/$folder$/play.js"></script>
+$endif$<script>Tales.done()</script>
 </body>
 </html>

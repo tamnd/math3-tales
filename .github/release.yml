@@ -5,7 +5,7 @@ changelog:
   categories:
     - title: Tales
       labels: [kind/tale, kind/plan]
-    - title: Pictures, plays, verses and cards
+    - title: Pictures, plays, poems and history notes
       labels: [kind/figure, kind/play, kind/verse, kind/card]
     - title: Corrections
       labels: [kind/fix]

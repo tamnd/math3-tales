@@ -1,6 +1,6 @@
 # The plays
 
-A play is a small machine in the web edition that the reader moves with a finger. It lets a reader make the wrong guess before the tale does. Each tale has at least one. A graduate or research tale can go without one if the pull request gives the reason.
+A play is a small machine in the web edition that the reader moves with a finger. It lets a reader try an idea by hand. Each [workshop](chapter.md) has at least one. A tale can have one too, if moving the thing explains more than a picture does. The old tales have a play in each tale. Many of them can move to a workshop.
 
 ## A good play
 
@@ -10,7 +10,7 @@ A play is a small machine in the web edition that the reader moves with a finger
 - **It says its state in words and numbers**, so that a person who cannot see the picture can play too.
 - **It works with a finger, a mouse and the keyboard.** Each thing that you can drag also has a slider or a button.
 - **It starts in a state that means something.**
-- **It belongs to the story.** It is "Professor Abel's laboratory" and not "Demo 3".
+- **It uses a thing from the tales of the chapter.** The reader already knows the boat or the garden.
 - **It needs no network, stores nothing and counts no readers.**
 
 Write the paper version first: a bean on each boat, a pile of cards, a game for two with a pencil. The PDF and the EPUB show a still picture and this paper version. If there is no paper version, the play is often only a toy.

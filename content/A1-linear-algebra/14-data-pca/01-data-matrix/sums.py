@@ -1,5 +1,5 @@
-"""The numbers of A1 14.1: five flowers, a hundred and fifty flowers, and the average that nobody has."""
-from math import dist
+"""The numbers of A1 14.1: five flowers, their distances, their average, and their variances."""
+from math import dist, sqrt
 
 # The iris data of Anderson and Fisher, as in scikit-learn: 150 flowers in the order setosa, versicolor, virginica.
 # Each has four numbers in tenths of a centimetre, with two digits for each number.
@@ -20,11 +20,12 @@ TEXT = (
     '74286119793864206428562263285115612656147730612363345624643155186030481869315421'
     '67315624693151235827511968325923673357256730522363255019653052206234542359305118')
 IRIS = [tuple(int(TEXT[8*i+2*j:8*i+2*j+2]) / 10 for j in range(4)) for i in range(150)]
+# Flowers 1, 2, 57, 105 and 150: sepal length, sepal width, petal length, petal width.
 FIVE = [IRIS[i - 1] for i in (1, 2, 57, 105, 150)]
 
 
 def mean(rows):
-    return tuple(sum(r[j] for r in rows) / len(rows) for j in range(len(rows[0])))
+    return tuple(sum(c) / len(rows) for c in zip(*rows, strict=True))
 
 
 def centred(rows):
@@ -32,21 +33,39 @@ def centred(rows):
     return [tuple(a - b for a, b in zip(r, m, strict=True)) for r in rows]
 
 
-assert FIVE == [(5.1, 3.5, 1.4, .2), (4.9, 3.0, 1.4, .2), (6.3, 3.3, 4.7, 1.6), (6.5, 3.0, 5.8, 2.2), (5.9, 3.0, 5.1, 1.8)]
-assert [round(x, 2) for x in mean(FIVE)] == [5.74, 3.16, 3.68, 1.2]
-C = [(round(r[0], 2), round(r[1], 2)) for r in centred(FIVE)]
-assert C == [(-.64, .34), (-.84, -.16), (.56, .14), (.76, -.16), (.16, -.16)]
-assert abs(sum(x for x, _ in C)) < 1e-9 and abs(sum(y for _, y in C)) < 1e-9
-assert round(.64 + .84, 2) == round(.56 + .76 + .16, 2) == 1.48 and round(.34 + .14, 2) == round(3 * .16, 2) == .48
-assert [round(x, 2) for x in mean(IRIS)] == [5.84, 3.06, 3.76, 1.2]
-near = sorted((dist(r, mean(IRIS)), r) for r in IRIS)
-assert near[0][1] == (5.6, 2.9, 3.6, 1.3) and round(near[0][0], 2) == .35            # nobody is nearer than this
-assert all(abs(sum(c)) < 1e-9 for c in zip(*centred(IRIS), strict=True))
-# at one step for a centimetre the five pebbles lie in a patch of 1.6 by 0.5 steps
-assert round(6.5 - 4.9, 1) == 1.6 and round(3.5 - 3.0, 1) == .5
-# puzzles
-assert mean([(1, 2), (3, 4), (4, 5), (5, 8), (7, 6)]) == (4, 5)
-assert centred([(1, 2), (3, 4), (4, 5), (5, 8), (7, 6)]) == [(-3, -3), (-1, -1), (0, 0), (1, 3), (3, 1)]
-assert round(6 * 6.0 - sum(r[0] for r in FIVE), 1) == 7.3
+def variances(rows):
+    return [sum(z * z for z in c) / (len(rows) - 1) for c in zip(*centred(rows), strict=True)]
+
+
+def distances(rows):
+    return [[dist(a, b) for b in rows] for a in rows]
+
+
 if __name__ == '__main__':
+    assert FIVE == [(5.1, 3.5, 1.4, .2), (4.9, 3.0, 1.4, .2), (6.3, 3.3, 4.7, 1.6), (6.5, 3.0, 5.8, 2.2), (5.9, 3.0, 5.1, 1.8)]
+    m, z, v, d = mean(FIVE), centred(FIVE), variances(FIVE), distances(FIVE)
+    assert [round(x, 2) for x in m] == [5.74, 3.16, 3.68, 1.2]
+    # alike means close together: the two groups of Figure 5
+    assert round(d[0][1], 2) == round(sqrt(.2 ** 2 + .5 ** 2), 2) == .54
+    inside = [d[0][1], d[2][3], d[2][4], d[3][4]]
+    across = [d[i][j] for i in (0, 1) for j in (2, 3, 4)]
+    assert max(inside) < 1.5 < 3 < min(across)
+    # the plank: what is missing on the left is what is over on the right, and no flower has a petal of 3.7
+    petal = [round(r[2], 2) for r in z]
+    assert petal == [-2.28, -2.28, 1.02, 2.12, 1.42]
+    assert round(-sum(p for p in petal if p < 0), 2) == round(sum(p for p in petal if p > 0), 2) == 4.56
+    assert min(abs(r[2] - m[2]) for r in FIVE) > 1
+    # centring
+    assert round(z[2][0], 2) == .56 and all(abs(sum(c)) < 1e-9 for c in zip(*z, strict=True))
+    assert all(abs(a - b) < 1e-9 for r, q in zip(distances(z), d, strict=True) for a, b in zip(r, q, strict=True))
+    # the variance of the petal length, line by line
+    assert [round(p * p, 2) for p in petal] == [5.2, 5.2, 1.04, 4.49, 2.02]
+    assert round(v[2] * 4, 2) == 17.95 and round(v[2], 2) == 4.49 and round(sqrt(v[2]), 2) == 2.12
+    assert min(v) == v[1] and round(v[1], 3) == .053
+    mm = variances([(a, 10 * b, c, e) for a, b, c, e in FIVE])
+    assert round(mm[1], 1) == 5.3 and max(mm) == mm[1]  # ten times as large, a variance a hundred times as large
+    # think about it: the worn ruler, the plank without flower 4
+    worn = centred([(r[2] + .1,) for r in FIVE])
+    assert all(abs(a[0] - b[2]) < 1e-9 for a, b in zip(worn, z, strict=True))
+    assert round(mean([r for i, r in enumerate(FIVE) if i != 3])[2], 2) == 3.15
     print('ok')

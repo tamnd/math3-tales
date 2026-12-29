@@ -4,38 +4,45 @@ This page gives the order of the work, the size of each stage and the rules for 
 
 ## The size
 
-The tales follow release v0.1.78 of the Math 3.0 handbook. It has 109 volumes, 1,310 chapters and 9,390 sections. One section becomes one tale, so the full work has 9,390 tales. Nobody finishes that soon. For this reason each chapter must be a complete adventure and each volume a complete book. The work can stop after any volume and still leave a shelf that is worth reading.
+The tales follow release v0.1.78 of the Math 3.0 handbook. It has 109 volumes, 1,310 chapters and 9,390 sections. One section becomes one tale. Nobody finishes that soon, so each chapter must be complete and worth reading alone.
+
+## The rewrite
+
+The releases up to v0.3.1 have 390 tales in 10 volumes. They are hard to follow: many words, and little knowledge in them. The page [quality.md](quality.md) says why. So we write all of them again, in the form of [writing.md](writing.md), and start with A1.
+
+An old tale stays in the books and on the site until the new chapter takes its place. Then no link breaks.
 
 ## The order
 
-The first year of university comes first. A reader who is afraid of mathematics usually lost the thread there or shortly before, and the other volumes stand on these nine. Then the school volumes, and then the later years.
+The first year of university comes first. A reader who is afraid of mathematics usually lost the thread there or shortly before. Then the school volumes, and then the later years.
 
-| Stage | Milestones | Volumes, in the order of the work | Chapters | Tales |
-| --- | --- | --- | --- | --- |
-| Foundation | v0.1.0 | One tale each from A1, G1 and S1 | | 3 |
-| Pilot | v0.2.0 | A1 Chapter 8 and G1 Chapter 5 | 2 | 14 |
-| Year one | v0.3.0 to v0.11.0 | A1, F1, N1, T1, D1, A2, N2, P1, D11 | 126 | 833 |
-| School | v0.12.0 to v0.14.0 | S1 to S24 | 272 | 1,280 |
-| Year two | v0.15.0 | A3, N3, A4, G1, F4, N5, D3, N4, G3, F2, D12, F3, C1, D2, P2, G2 | 191 | 1,339 |
-| Year three | v0.16.0 | N6, A6, G4, A5, F6, G5, N10, C4, F5, C3, F7, N7, P3, T4, A8, C5, D4 | 213 | 1,517 |
-| Year four | v0.17.0 | N8, A7, A9, G6, P4, C8, D5, C9, N9, G7, T2, C6 | 139 | 1,134 |
-| Graduate | v0.18.0 | The 31 graduate volumes in the handbook | 369 | 3,287 |
+| Milestone | Volumes | Chapters | Tales |
+| --- | --- | --- | --- |
+| v0.4.0 | A1 Linear algebra | 14 | 97 |
+| v0.5.0 | G1 Topology | 12 | 65 |
+| v0.6.0 | T1 Elementary number theory | 12 | 83 |
+| v0.7.0 | N1 Calculus | 17 | 115 |
+| v0.8.0 | F1 Proofs | 12 | 82 |
+| v0.9.0 | D1 Discrete mathematics | 16 | 103 |
+| v0.10.0 | P1 Probability | 13 | 91 |
+| v0.11.0 | A2 Advanced linear algebra | 14 | 95 |
+| v0.12.0 | N2 Multivariable calculus | 16 | 100 |
+| v0.13.0 | D11 Olympiad combinatorics | 12 | 67 |
+| v0.14.0 to v0.16.0 | S1 to S24, the school volumes | 272 | 1,280 |
+| v0.17.0 | Year two: A3, N3, A4, F4, N5, D3, N4, G3, F2, D12, F3, C1, D2, P2, G2 | 179 | 1,274 |
+| v0.18.0 | Year three: N6, A6, G4, A5, F6, G5, N10, C4, F5, C3, F7, N7, P3, T4, A8, C5, D4 | 213 | 1,517 |
+| v0.19.0 | Year four: N8, A7, A9, G6, P4, C8, D5, C9, N9, G7, T2, C6 | 139 | 1,134 |
+| v0.20.0 | The 31 graduate volumes in the handbook | 369 | 3,287 |
 
-The tales of the first two stages are also counted in the stages of their volumes.
-
-The order inside a stage follows the tracks of the [atlas](atlas.md): a volume comes after the volumes that it needs. The order can change when the handbook changes. Change this page and the milestone in the same week.
-
-The research volumes come when the handbook releases them.
+A volume comes after the volumes that it needs, as the tracks of the [atlas](atlas.md) show. G1 comes early because it has a draft by the author. It needs only sets and proofs, and a tale says again what it uses. The research volumes come when the handbook releases them.
 
 ## The work on one volume
 
-1. Read the volume in the handbook. Write one line for each chapter: the trouble, and what the chapter gives to the next one.
-2. Write the big question of the volume and choose the thing that the travellers look for from the first chapter to the last. Put this into the `plan.md` of the volume, with the first and the last scene of each chapter. Then several writers can work on the chapters at the same time.
-3. For each chapter, write `plan.md` as [the adventure](adventure.md) says. Merge the plan before the tales.
-4. Write the tales of the chapter in the order of reading. One pull request has one to four tales.
-5. Read the whole chapter in one sitting, in each language. Repair the joints.
-6. Make a patch release. Look at the pages of the new chapter in the PDF and in the EPUB.
-7. After the last chapter, read the first tale again. It must promise what the volume gives.
+1. Read the volume in the handbook, and the draft if there is one.
+2. Write the `plan.md` of the volume: the place, the guest and the question of each chapter. Then several writers can work at the same time, one on each chapter.
+3. Write each chapter as [chapter.md](chapter.md) says. One pull request has one chapter.
+4. Make a patch release after some chapters.
+5. After the last chapter, one person reads the whole volume in each language and repairs what does not fit. Then comes the minor release.
 
 ## The idea that comes back
 
@@ -62,9 +69,9 @@ The writer of a volume adds the ladder of the volume to its plan, and checks eac
 
 ## Releases
 
-- A patch release, for example v0.2.3, comes after some merged tales. The workflow also makes one each Monday if a tale changed.
-- A minor release, for example v0.3.0, comes when all lines of a milestone are ticked or moved to a later milestone with a reason.
-- Each release has a PDF and an EPUB of each volume in each language, and the web edition with the plays.
+- A patch release, for example v0.3.2, comes after some new chapters. The workflow also makes one each Monday if a tale changed.
+- A minor release, for example v0.4.0, comes when all lines of a milestone are ticked or moved to a later milestone with a reason.
+- Each release has a PDF and an EPUB of each volume in each language, and the web edition.
 - The notes of the release say what nobody has checked.
 
 ## When the handbook moves
@@ -80,11 +87,10 @@ The file `EDITION` names the release of the handbook that the tales follow. To g
 
 | Fault | How you see it | What to do |
 | --- | --- | --- |
-| All tales sound the same | A reader of ten tales can tell how the eleventh ends | Change the shape: a letter, a trial, a tale where Oliver is right |
-| A tale teaches something false | A reader tells the bend in the story as a fact | Repair the story first, and the section "Where the story is not quite true" second |
-| The tale is nice and empty | A reader names a moral and not a rule | Go back to the idea card |
-| The textbook comes back | The people stop to speak and the professor explains | Give the discovery to Alice, Oliver or an ordinary person |
-| A hard section gets a foggy tale | The tale says that everything is connected | Take one phenomenon only, or leave the section open with a written reason |
+| The plot hides the idea | A cold reader tells what the people did and not what the idea is | Take the plot out, and keep the scene that shows the idea |
+| The tale is nice and empty | An idea of the knowledge list is missing | Go back to the list |
+| The textbook comes back | A page has only formulas and no picture of anything | Go back to the scene |
+| A tale teaches something false | A sentence of the story disagrees with the handbook | Repair the story, and not only the mathematical secret |
+| All tales sound the same | A reader of ten tales can tell how the eleventh starts | Change the scene and the way in |
+| The Vietnamese sounds translated | A reader hears the English under it | Close the English file and write the paragraph again |
 | The tales fall behind the handbook | `scripts/ci.sh` reports a section that moved | Repair these tales before new ones |
-| The Vietnamese sounds translated | A reader hears the English under it | Close the English file and tell the tale again |
-| The later volumes are worse than the first | The scores in [quality.md](quality.md) fall | Stop and read. Fewer good tales are better |
