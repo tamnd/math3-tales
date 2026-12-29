@@ -79,3 +79,6 @@ The batons are the corner (9.1), the stamp (9.2), the candle (9.3), the crumbs o
 - The number of the stake is 256, and only the last scene of 9.6 says it.
 - Nobody is hurt, and nobody goes on the snow before the poles stand, except on a rope.
 - 10.1 begins on Monday in a meadow of the town. The clerk says so in 9.6.
+- The new signature of the pond is six centimetres: five for the two metres to the nearest pole, and one for the saw, because the copyist rounds up.
+- Below the second letter Alice has written: *We don't know yet. At least nothing, and at most all of it.* Chapter 10 may use it.
+- The stake 256 has stood beside the hut of the post since the autumn. She does not know who put it there.
