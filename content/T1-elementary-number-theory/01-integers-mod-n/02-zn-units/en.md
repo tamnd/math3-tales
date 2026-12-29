@@ -212,7 +212,7 @@ In Western music an octave is divided into twelve equal steps, the half-steps, a
 
 **Look back:** A1 3.3, *The Machine That Ran Backwards*, where a machine had a way back only if it was not a press.
 
-**A postcard from the station D1** (Combinatorics): *"Dear Alice, our guests take any coat in the dark. In about 368 evenings out of a thousand, nobody gets the right one. With five hundred guests it is the same 368. We sell labels. Edmund & Sons, Cloakroom Branch."*
+**A postcard from the station D2** (Combinatorics): *"Dear Alice, our guests take any coat in the dark. In about 368 evenings out of a thousand, nobody gets the right one. With five hundred guests it is the same 368. We sell labels. Edmund & Sons, Cloakroom Branch."*
 
 **A postcard from the station A7** (Commutative Algebra): *"Dear Oliver, here a number without a way back can apply for one. The office simply writes it under a line. Only for those with a hole there are difficulties. Edmund & Sons, Fraction Branch."*
 
