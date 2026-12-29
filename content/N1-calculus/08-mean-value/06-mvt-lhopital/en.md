@@ -34,7 +34,7 @@ They let the two animals go for one minute, and then they measured. The pony had
 
 "I asked about the first instant," said the judge, "and not about the first minute."
 
-So they went back to the line, and this time the clerk stamped after half a minute. The pony had gone thirteen metres and seventy-five, the mare eight and seventy-five. That was a bit more than one and a half times. After a tenth of a minute it was fifty-nine centimetres and thirty-one. And in the end he stamped after a hundredth of a minute. He did it so quickly that he had to sit down afterwards, for the first time in anybody's memory. On one strip there were six millimetres now, and on the other one three.
+So they went back to the line, and this time the clerk stamped after half a minute. The pony had gone thirteen metres and seventy-five, the mare eight and seventy-five. That was a bit more than one and a half times. After a tenth of a minute it was fifty-nine centimetres and thirty-one. And in the end he stamped after a hundredth of a minute. He did it so quickly that he had to sit down afterwards, for the third time this week. On one strip there were six millimetres now, and on the other one three.
 
 | After | the pony | the mare | how many times |
 |---|---|---|---|
