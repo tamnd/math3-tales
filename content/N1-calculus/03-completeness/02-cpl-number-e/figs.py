@@ -36,7 +36,7 @@ body = [f'<rect width="{W}" height="{H}" fill="{SNOW}"/>']
 
 def weights(x, parts, labels):
     c = [line(x-8, 170, x+252, 170, WOOD, 7)]
-    for i, (p, s) in enumerate(zip(parts, labels)):
+    for i, (p, s) in enumerate(zip(parts, labels, strict=True)):
         h, cx = p*230, x+28+i*64
         if p: c += [f'<path d="M{cx-22} 166 L{cx-18} {166-h:.1f} H{cx+18} L{cx+22} 166 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>', f'<circle cx="{cx}" cy="{166-h-7:.1f}" r="7" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>']
         else: c += [f'<rect x="{cx-21}" y="128" width="42" height="38" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="4 4"/>']
