@@ -11,7 +11,7 @@ D1, Chapter 2, sections 2.1 to 2.6. This page is for writers. It tells the end.
 | Rescue | 2.5. A knot makes a round table begin somewhere, and a knot makes two flags different that look alike |
 | Tool | Count the orders, then ask how often each thing has been counted. Divide only if it is the same number for each of them |
 | Door riddle | It is printed over 2.1. The answer is a signal and a crew: in one of them the order counts, and in the other one it does not |
-| Way out | 2.6. All 120 boats go by and each signal is read correctly. At the bottom of an empty drawer lies the page for the sixth flag. Then the town must choose a crew, and the votes are counted on the great stair. This opens Chapter 3 |
+| Way out | 2.6. All 120 boats go by and each signal is read correctly. The first crew and the last crew have the same best time, 9 minutes and 40 seconds, so one of them rows out and the other one rows home. In the last drawer at the bottom right lies the page for the sixth flag. Then the town needs a captain of the harbour. There are two names, and the ten votes of the council are counted on the great stair. This opens Chapter 3 |
 
 ## The rule of the office
 
@@ -27,7 +27,7 @@ Fendrisk decides nothing by himself before he has tried it. He tries things one 
 | Tuesday | 2.2 The Crew Has No Order | The boat of the mayor needs four rowers, and ten people want to row. To try all of them would take 35 days. Alice sees the same four people come back 24 times | so 35 days become 35 hours, and until Saturday a boat with four of the ten goes past in each scene |
 | Wednesday | 2.3 Sweets, and Matchsticks between Them | Three children carry flags and are paid with seven sweets. The tower must say who gets how many, and there is no signal left. Two movements of the arm are enough | so the carriers are happy, and the flags hang on 119 boats too early |
 | Thursday | 2.4 The Flag Word with Double Letters | The skipper of the Banana cannot spell her name, because three of her flags are the same. Oliver finds the count, and then he does the washing | so red and white are the same, and the parade is lost |
-| Friday | 2.5 Where Does a Round Table Begin? | Six captains want to sit at the top of a round table. It has none until the professor lays down his handkerchief with the knot | so Oliver ties a knot in each flag that was white |
+| Friday | 2.5 Where Does a Round Table Begin? | Six captains want to sit at the top of a round table. It has none until the clerk lays down the handkerchief of the professor, which has a knot | so Oliver ties a knot in each flag that was white |
 | Saturday | 2.6 Twelve Drawers | Fendrisk sorts all questions of the week into a cabinet with twelve drawers. The boats go by. One drawer was not empty | so there is a flag for a bridge that nobody knows, and there is a vote to count |
 
 ## Who finds what
@@ -38,7 +38,7 @@ Fendrisk decides nothing by himself before he has tried it. He tries things one 
 | 2.2 | Alice | Fendrisk, who counts the seats |
 | 2.3 | Alice | Oliver, who asks each sweet |
 | 2.4 | Oliver. The tale ends with the washing | Everybody who says "half" at the end |
-| 2.5 | Alice finds the turn, Oliver finds the knot | Fendrisk, who numbers the chairs |
+| 2.5 | Alice finds the turn, Oliver finds the knot | The clerk, who takes six turns for six plans, and the baker, who divides sixteen rings by four |
 | 2.6 | Both of them, with Fendrisk | The label on one drawer |
 
 ## Things that must agree
@@ -47,10 +47,10 @@ Fendrisk decides nothing by himself before he has tried it. He tries things one 
 - Alone on the mast, red means "stop", blue means "fish", yellow means "is anybody there", white means "good night", and black means "dinner".
 - On a rope there are three flags. 6 · 5 · 4 = 120 signals, and each flag is needed 60 times, so 360 flags are sewn.
 - 119 boats are on the list, and the boat of the mayor is number 120. It is always the last one, and it has always been empty.
-- The cabinet in the tower has twelve drawers. The flags are in the first one, and the others are empty. In 8.5 the last drawers are filled.
+- The cabinet in the tower has twelve drawers. The flags are in the first one, and the others are empty. Since 2.6 seven drawers have a rule, and five wait with their slips: one for Chapter 5 and four for Chapter 8. In 8.5 the last drawers are filled.
 - The ten people who want to row: Brennisk, Dallisk, the baker, the night watch, the row clerk, the column clerk, the pilot of the harbour, the clerk of the town hall, Edmund of the walnuts and Oliver.
 - After the washing, white is the same red as red. Of the 120 signals 72 can still be told apart. Since 2.5 a flag with a knot stands for white.
-- The old hand on the page of the sixth flag writes: "The bridge between the banks is shut". Nobody says in this chapter that there could be an eighth bridge.
+- The old hand on the page of the sixth flag writes: "The bridge between the banks is shut". The page now lies beside the flag in the first drawer. Nobody says in this chapter that there could be an eighth bridge.
 - Oliver still takes seven walnuts each day. He still has at least one left.
 
 ## New people
@@ -66,8 +66,8 @@ Fendrisk decides nothing by himself before he has tried it. He tries things one 
 | Tale | Subjects |
 | --- | --- |
 | 2.1 | The signal of Trafalgar, in which one word was changed to save flags; the substitute pennants of the International Code of Signals |
-| 2.2 | Plato and the 5,040 citizens |
+| 2.2 | Plato and the 5,040 citizens; the word crew |
 | 2.3 | Ehrenfest and Kamerlingh Onnes, who put strokes between the grains of energy; Bose and his letter to Einstein |
-| 2.4 | The anagram of Galileo and the wrong solution of Kepler |
+| 2.4 | The anagram of Galileo and the wrong solution of Kepler; the numbers with like digits of Bhaskara |
 | 2.5 | The round robin of the seamen; the knot in the flag |
 | 2.6 | The name of the twelvefold way; a free book to read on |
