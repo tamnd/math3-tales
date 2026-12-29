@@ -67,7 +67,7 @@ These people of the drafts return in several tales.
 | William | The builder of the village, for bricks and for wood |
 | Thomas | The postman, who counts roads |
 | Henry | The astronomer, whose observatory is on the north hill |
-| Clara | She makes lamps and drinks tea. Her sister Weyla is an architect in Topolia |
+| Clara | She makes all the lamps of the village and drinks tea at night from a blue glass cup, which does not leave her sight. She has a grey knot of hair, a plum dress and a leather apron. Her sister Weyla is an architect in Topolia |
 | Arthur | He chooses his way by the throw of a coin |
 | Margaret | The gardener on the far bank |
 | Nell | The sailmaker, with a pencil behind each ear. She trusts thread more than numbers |
