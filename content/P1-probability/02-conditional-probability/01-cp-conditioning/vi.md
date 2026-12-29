@@ -224,7 +224,7 @@ Không ai nói gì. Ông ở Sở Đèn chậm rãi gấp tờ giấy lại, kh�
 *Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
 
 ::: card
-**Từ này ở đâu ra · Vạch đứng nhỏ**
+**Từ này ở đâu ra? · Vạch đứng nhỏ**
 
 Vạch đứng trong $P(A \mid B)$ còn trẻ, và cái tên của nó cũng vậy. Trong bài luận của Thomas Bayes năm 1763, người ta vẫn đọc thấy "xác suất của biến cố thứ hai, giả sử biến cố thứ nhất xảy ra". Mãi đến thế kỷ 20 điều này mới có tên cố định. Năm 1933 Kolmogorov viết bằng tiếng Đức "die bedingte Wahrscheinlichkeit", và ghi điều kiện thành một chữ nhỏ bên dưới chữ P. Tên tiếng Anh "conditional probability" có trong sách báo từ năm 1937. Vạch đứng thì lâu hơn một chút. Harold Jeffreys dùng nó năm 1931, còn trước đó ông thử dùng hai dấu chấm, $P(p : q)$. Phải đến năm 1950, nhờ cuốn giáo trình của William Feller, nó mới phổ biến.
 
