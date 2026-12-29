@@ -1,103 +1,209 @@
-"""The pictures of A1 7.3. The barn has the edges (2, 1, 1), (2, 3, 1) and (2, 2, 4), as in sums.py."""
-from random import Random
+"""The eight pictures of A1 7.3, drawn from the two stores, the field and the race."""
+from math import factorial, log10
 
-from kit import BLUE, GREEN, INK, PAPER, RED, SOFT, arrow, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import BOX, FIELD, FIELD2, FIELD3, RACE, SECOND, SECOND1, SECOND2, SECOND3, STAIRS, STEP1, STEP2, STORE, TIDY, work
 
-GRASS, HILL, SKY, BRASS = '#cfe0b4', '#b9cf97', '#dfeaf2', '#c9a13b'
-BOARD = ('#d9a066', '#bb7f49', '#efc896')
-GWEN = ('nell', dict(coat='#5b6b8c', hair='#3a2a22'))
-GREGORY = ('edmund', dict(coat='#7c6a45', hair='#cbb58b'))
-
-
-def poly(points, fill, stroke=INK, w=1.6, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in points)}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
-
-
-def plate(x, y, s, size=17, w=40):
-    """A small brass plate with a number, held by two screws."""
-    return f'<rect x="{x-w/2:.1f}" y="{y-13:.1f}" width="{w}" height="26" rx="4" fill="{BRASS}" stroke="{INK}"/><circle cx="{x-w/2+5:.1f}" cy="{y:.1f}" r="1.6" fill="#7a5e1c"/><circle cx="{x+w/2-5:.1f}" cy="{y:.1f}" r="1.6" fill="#7a5e1c"/>'+text(x, y+6, s, size, INK)
-
-
-def goose(x, y, s=1.0, look=1):
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look:.2f} {s:.2f})"><path d="M-3 0 v8 M5 0 v8" stroke="#d97706" stroke-width="2.4"/><path d="M-20 -14 C-14 4 14 6 18 -8 C20 -18 6 -20 -4 -17 C-10 -16 -14 -16 -20 -14 Z" fill="#fffdf7" stroke="{INK}" stroke-width="1.4"/>'
-            f'<path d="M14 -9 C12 -22 13 -32 18 -36" fill="none" stroke="{INK}" stroke-width="8.4" stroke-linecap="round"/><path d="M14 -9 C12 -22 13 -32 18 -36" fill="none" stroke="#fffdf7" stroke-width="5.8" stroke-linecap="round"/><path d="M20 -39 L30 -35 L20 -33 Z" fill="#d97706"/><circle cx="19" cy="-37.4" r="1.3" fill="{INK}"/></g>')
-
-
-def crate(P, u, v, w, fills):
-    """The three faces of the box with the edges u, v, w that one can see, and the three hidden edges."""
-    add = lambda *ps: tuple(sum(c) for c in zip(*ps, strict=True))
-    O = (0, 0, 0)
-    g = [poly([P(*O), P(*u), P(*add(u, w)), P(*w)], fills[0]), poly([P(*u), P(*add(u, v)), P(*add(u, v, w)), P(*add(u, w))], fills[1]), poly([P(*w), P(*add(u, w)), P(*add(u, v, w)), P(*add(v, w))], fills[2])]
-    return g+[line(*P(*v), *P(*q), INK, 1.2, 'stroke-dasharray="4 4"') for q in (O, add(u, v), add(v, w))]
-
-
-def V(ox, oy, k=46):
-    """East goes to the right, north goes back into the picture, up is up."""
-    return lambda x, y, z: (ox+k*(x+.38*y), oy-k*(z+.42*y))
+GRASS, STRAW, GREEN = '#7fa65a', '#e3bd62', '#4f8a3c'
+TEXT = {
+    'en': dict(first='first edge', second='second edge', third='third edge', east='east', north='north', up='up', cart='one cart, 1 cubic metre', ask='How many carts?', area='area', carts='4 carts', two='2 carts',
+               row='row', price='the sign turns', swap='exchange', first2='rows 1 and 2', size='size', long='products in the long formula', short='steps of elimination', one='1', thousand='thousand', million='million', big=['10⁹', '10¹²', '10¹⁵', '10¹⁸'],
+               stairs='stairs', push='push', times=['1 push', '2 pushes', '3 pushes'],
+               road=[('Three edges', 'in three rows'), ('Push', 'to make zeros'), ('Exchange', 'only if a stair is 0'), ('Multiply', 'stair by stair'), ('The volume', 'with every price')],
+               titles=['A crooked store with the edges (2, 1, 1), (4, 3, 3) and (2, 2, 4), and a cart that holds one cubic metre',
+                       'A field with the sides (2, 1) and (1, 3), then with an upright second side, then a rectangle, 2 by 2.5. The area is 5 each time',
+                       'Three pushes change the matrix of the store into a matrix with zeros below the diagonal 2, 1, 2',
+                       'The store after no push, one push, three pushes and all pushes. The last one is an upright box, 2 by 1 by 2',
+                       'The store with the third edge (2, 2, 4) holds 4 carts. With the edge (1, 1, 2) it holds 2 carts',
+                       'Rows 1 and 2 of the second matrix change places and a minus sign appears. Two pushes give the stairs 1, 2, 2',
+                       'Bars for the sizes 3, 5, 10 and 20. The long formula grows from 6 to more than 10 to the power 18, elimination from 15 to 5,149',
+                       'Five steps: three edges, push, exchange only if a stair is 0, multiply, the volume']),
+    'vi': dict(first='cạnh thứ nhất', second='cạnh thứ hai', third='cạnh thứ ba', east='đông', north='bắc', up='cao', cart='một xe, 1 mét khối', ask='Mấy xe thóc?', area='diện tích', carts='4 xe', two='2 xe',
+               row='hàng', price='dấu đổi', swap='đổi chỗ', first2='hàng 1 và 2', size='cỡ', long='số tích trong công thức dài', short='số phép tính khi khử', one='1', thousand='nghìn', million='triệu', big=['10⁹', '10¹²', '10¹⁵', '10¹⁸'],
+               stairs='bậc thang', push='đẩy', times=['đẩy 1 lần', 'đẩy 2 lần', 'đẩy 3 lần'],
+               road=[('Ba cạnh', 'viết thành ba hàng'), ('Đẩy', 'để có số không'), ('Đổi chỗ', 'chỉ khi có bậc bằng 0'), ('Nhân', 'từng bậc thang'), ('Thể tích', 'tính đủ mọi giá')],
+               titles=['Kho thóc xiên có ba cạnh (2, 1, 1), (4, 3, 3) và (2, 2, 4), bên cạnh là chiếc xe chứa một mét khối',
+                       'Mảnh ruộng có hai cạnh (2, 1) và (1, 3), rồi cạnh thứ hai đứng thẳng, rồi thành hình chữ nhật 2 nhân 2,5. Diện tích luôn bằng 5',
+                       'Ba lần đẩy biến ma trận của kho thành ma trận có số không dưới đường chéo 2, 1, 2',
+                       'Kho lúc chưa đẩy, sau một lần, sau ba lần và sau mọi lần đẩy. Cuối cùng là cái hộp thẳng 2 nhân 1 nhân 2',
+                       'Kho có cạnh thứ ba (2, 2, 4) chứa 4 xe. Kho có cạnh thứ ba (1, 1, 2) chỉ chứa 2 xe',
+                       'Hàng 1 và hàng 2 của ma trận thứ hai đổi chỗ và hiện ra dấu trừ. Hai lần đẩy cho bậc thang 1, 2, 2',
+                       'Các thanh cho cỡ 3, 5, 10 và 20. Công thức dài tăng từ 6 lên hơn 10 mũ 18, phép khử từ 15 lên 5.149',
+                       'Năm bước: ba cạnh, đẩy, chỉ đổi chỗ khi có bậc bằng 0, nhân, thể tích']),
+}
 
 
-def rows(x, y, m, size=17, dx=26, dy=25, new=None):
-    """A table in which each row is one edge; the row with the number new has a bar beside it."""
-    n, k = len(m), len(m[0]); W, H = k*dx, n*dy
-    g = f'<path d="M{x-W/2+6:.1f} {y-H/2:.1f} h-8 v{H} h8 M{x+W/2-6:.1f} {y-H/2:.1f} h8 v{H} h-8" fill="none" stroke="{INK}" stroke-width="2"/>'
-    if new is not None: g += f'<rect x="{x-W/2+3:.1f}" y="{y+(new-(n-1)/2)*dy-dy/2+1:.1f}" width="{W-6}" height="{dy-2}" rx="4" fill="#f6e3b0"/>'
-    return g+''.join(text(x+(j-(k-1)/2)*dx, y+(i-(n-1)/2)*dy+6, m[i][j], size, (BLUE, RED, GREEN)[i]) for i in range(n) for j in range(k))
+def space(x0, y0, k):
+    """East goes to the right, north goes back, up goes up."""
+    return lambda x, y, z: (x0 + k * (x + .35 * float(y)), y0 - k * (z + .3 * float(y)))
 
 
-def edges(P, m, w=4):
-    return [arrow(*P(0, 0, 0), *P(*m[i]), (BLUE, RED, GREEN)[i], w, 10) for i in range(3)]
+def body(s, at, rows, width=3.5):
+    u, v, w = ([float(c) for c in r] for r in rows)
+
+    def p(i, j, k):
+        return at(*[i * a + j * b + k * c for a, b, c in zip(u, v, w, strict=True)])
+    for face in (((0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)), ((0, 0, 0), (1, 0, 0), (1, 0, 1), (0, 0, 1)), ((0, 0, 0), (0, 1, 0), (0, 1, 1), (0, 0, 1)),
+                 ((0, 0, 1), (1, 0, 1), (1, 1, 1), (0, 1, 1)), ((0, 1, 0), (1, 1, 0), (1, 1, 1), (0, 1, 1)), ((1, 0, 0), (1, 1, 0), (1, 1, 1), (1, 0, 1))):
+        s.poly([p(*c) for c in face], STRAW, INK, 1.2, .22)
+    for corner, colour in (((1, 0, 0), BLUE), ((0, 1, 0), ORANGE), ((0, 0, 1), GREEN)):
+        s.arrow(*p(0, 0, 0), *p(*corner), colour, width, head=12)
 
 
-# ---- 1: the pull
-b = [f'<rect width="760" height="400" fill="{SKY}"/><path d="M0 238 C200 190 500 176 760 206 V400 H0 Z" fill="{HILL}"/><path d="M0 344 C240 322 520 346 760 326 V400 H0 Z" fill="#a9c284"/>']
-P = V(116, 338, 37)
-b += crate(P, (2, 1, 1), (2, 3, 1), (2, 2, 4), BOARD)[:3]
-u, v, w = (2, 1, 1), (2, 3, 1), (2, 2, 4)
-mix = lambda a, c, d: P(*(a*u[i]+c*v[i]+d*w[i] for i in range(3)))
-b += [line(*mix(t/6, 0, 0), *mix(t/6, 0, 1), '#8a5a2c', 1.4) for t in range(1, 6)]+[line(*mix(1, t/6, 0), *mix(1, t/6, 1), '#7a4a22', 1.4) for t in range(1, 6)]
-b += [poly([mix(.36, 0, 0), mix(.64, 0, 0), mix(.64, 0, .5), mix(.36, 0, .5)], '#6b3f1f'), f'<path d="M{mix(.4, 0, .02)[0]:.1f} {mix(.4, 0, .02)[1]:.1f} q-24 -8 -30 8 q20 10 40 2 Z" fill="#e6c757" stroke="#a88a2c"/>']
-top = mix(1, 0, .97)
-b += [line(top[0], top[1], 548, 272, '#8a6a48', 4), line(548, 272, 690, 286, '#8a6a48', 4), f'<circle cx="{top[0]:.1f}" cy="{top[1]:.1f}" r="5" fill="{BRASS}" stroke="{INK}"/>']
-b += [person('boris', 566, 372, 1.02, -1, 4), person('magnus', 660, 376, 1.02, -1, 2), person('oliver', 470, 384, .98, -1, 48), person('alice', 70, 386, .98, 1, 30), person(GWEN, 724, 256, .62, -1, 10), goose(296, 372, .9, 1), goose(346, 388, .9, -1)]
-save('1-pull.svg', 760, 400, b, 'A wooden barn on a hill that leans to one side, to the back and up the slope; two giants pull on a rope at its upper corner, Oliver gives the sign, Alice stands beside the barn with her hand raised')
+def store(t, num):
+    s = Sheet(700, 360)
+    body(s, space(40, 335, 31), STORE, 4)
+    s.text(430, 34, t['ask'], bold=True, size=19, at='start')
+    for i, (row, colour, word) in enumerate(zip(STORE, (BLUE, ORANGE, GREEN), (t['first'], t['second'], t['third']), strict=True)):
+        s.rect(400, 62 + 28 * i, 16, 5, colour)
+        s.text(424, 69 + 28 * i, word, at='start', size=16)
+        s.text(560, 69 + 28 * i, f'({row[0]}, {row[1]}, {row[2]})', at='start', size=16)
+    x, y = 300, 330
+    at = space(x, y, 42)
+    for p, word, where in (((1, 0, 0), t['east'], 'start'), ((0, 1.6, 0), t['north'], 'start'), ((0, 0, 1), t['up'], 'middle')):
+        px, py = at(*p)
+        s.arrow(x, y, px, py, INK, 2, head=9)
+        s.text(px + (0 if where == 'middle' else 5), py + (-6 if where == 'middle' else 4), word, at=where, size=14)
+    s.rect(505, 225, 92, 52, STRAW, INK, 2, 3)
+    s.poly([(505, 225), (530, 205), (572, 205), (597, 225)], STRAW, INK, 2, .7)
+    s.line(597, 262, 650, 250, kit.WOOD, 5)
+    for cx in (528, 574):
+        s.ring(cx, 286, 15, 15, INK, 3, None)
+        s.dot(cx, 286, INK, 3)
+    s.text(551, 328, t['cart'], size=15)
+    s.add(kit.cat(455, 300, .7))
+    return s
 
-# ---- 2: three pulls
-steps = [([[2, 1, 1], [2, 3, 1], [2, 2, 4]], None), ([[2, 1, 1], [0, 2, 0], [2, 2, 4]], 1), ([[2, 1, 1], [0, 2, 0], [0, 1, 3]], 2), ([[2, 1, 1], [0, 2, 0], [0, 0, 3]], 2)]
-b = [f'<rect width="760" height="360" fill="{PAPER}"/>']
-for i, (m, new) in enumerate(steps):
-    x0 = (18, 246, 424, 600)[i]
-    P = V(x0, 250, 27)
-    b += [*crate(P, *m, BOARD), *edges(P, m, 3.4), rows((92, 306, 474, 654)[i], 306, m, new=new)]
-b += [arrow(x, 306, x+34, 306, SOFT, 3.4, 10) for x in (180, 372, 546)]
-save('2-pulls.svg', 760, 360, b, 'Four boxes in a row, each with its table of three edges; with each step one edge becomes shorter and straighter, and the box in the end stands upright on a floor that still slopes')
 
-# ---- 3: the drain
-R = Random(7)
-b = [f'<rect width="760" height="300" fill="{HILL}"/><path d="M0 0 H760 V70 C560 96 240 60 0 92 Z" fill="#a9c284"/>']
-b += [f'<path d="M470 0 L760 0 V120 L520 96 Z" fill="{BOARD[0]}" stroke="{INK}"/>', *(line(500+i*42, 0, 536+i*38, 98+3.4*i, '#8a5a2c', 1.6) for i in range(6))]
-b += ['<path d="M330 34 C360 150 300 200 190 300 H372 C452 210 470 130 440 34 Z" fill="#8d877b"/>', '<path d="M352 30 C382 150 322 206 224 300 H340 C416 206 440 128 416 30 Z" fill="#9cc7dc"/><ellipse cx="385" cy="34" rx="56" ry="30" fill="#2b2a28"/>']
-for t in (0, 1, 2, 3, 4):
-    b += [f'<ellipse cx="{328-t*30+6*(t%2)}" cy="{88+t*46}" rx="15" ry="10" fill="{("#b9b2a6", "#a8a196", "#c7c0b3")[t%3]}" stroke="#6b665c"/><ellipse cx="{452-t*21-3*(t%2)}" cy="{86+t*46}" rx="15" ry="10" fill="{("#a8a196", "#c7c0b3", "#b9b2a6")[t%3]}" stroke="#6b665c"/>']
-b += [f'<path d="M{372-14*t} {100+36*t} q14 -6 26 0" fill="none" stroke="#e7f3f8" stroke-width="2.4" stroke-linecap="round"/>' for t in range(5)]
-for x, y in ((388, 82), (372, 118), (400, 140), (352, 168), (374, 196), (322, 214), (300, 252), (338, 262), (268, 284)):
-    a = R.randint(0, 180)
-    b.append(f'<path d="M0 0 C6 -9 17 -9 22 0 C16 7 6 7 0 0 Z" fill="{R.choice(["#3b5bdb", "#4c6ef5", "#5c7cfa"])}" stroke="#26365e" stroke-width=".9" transform="translate({x} {y}) rotate({a})"/>')
-b += [person('alice', 130, 252, .95, 1, -36), person('oliver', 640, 268, .95, -1, -44), goose(560, 262, .9, -1)]
-save('3-drain.svg', 760, 300, b, 'An old stone channel under the corner of the barn; clear water runs out of a dark hole in the hill, and blue petals swim on it; Alice and Oliver bend over it')
+def field(t, num):
+    s, k = Sheet(700, 300), 46
+    names = ((40, FIELD, '(2, 1)', '(1, 3)'), (285, FIELD2, '(2, 1)', f'(0, {num(2.5)})'), (515, FIELD3, '(2, 0)', f'(0, {num(2.5)})'))
+    if num(2.5) == '2,5':
+        names = (names[0], (285, FIELD2, '(2; 1)', '(0; 2,5)'), (515, FIELD3, '(2; 0)', '(0; 2,5)'))
+    for x0, (u, v), a, b in names:
+        u, v = [float(c) for c in u], [float(c) for c in v]
 
-# ---- 4: two ways to lean
-b = [f'<rect width="760" height="250" fill="{PAPER}"/>']
-Q = lambda x0: (lambda x, y: (x0+x*17, 214-y*17))
-P = Q(40); b += [poly([P(0, 0), P(6, 0), P(6, 10), P(0, 10)], '#f0d9b0', INK, 2.4), text(*P(3, 4.6), 60, 22)]
-P = Q(250); s, c = 10*.5, 10*.866
-b += [arrow(176, 90, 226, 60, SOFT, 3.4, 10), poly([P(0, 0), P(6, 0), P(6+s, c), P(s, c)], '#f0d9b0', INK, 2.4), text(*P(5.5, 3.9), 52, 22), line(*P(-1, 10), *P(12, 10), SOFT, 1.6, 'stroke-dasharray="5 5"')]
-P = Q(520); b += [arrow(176, 150, 226, 170, 'none', 1, 1)]
-for i in range(10): b.append(poly([P(i*.58, i), P(6+i*.58, i), P(6+i*.58, i+1), P(i*.58, i+1)], ('#d9843b', '#e39a55')[i % 2], '#8a4a1c', 1))
-b += [f'<rect x="{P(5.6, 5)[0]-22:.1f}" y="{P(5.6, 5)[1]-15:.1f}" width="44" height="28" rx="6" fill="{PAPER}"/>', text(P(5.6, 5)[0], P(5.6, 5)[1]+7, 60, 22), line(*P(-1, 10), *P(13, 10), SOFT, 1.6, 'stroke-dasharray="5 5"'), line(486, 30, 486, 226, SOFT, 1.5)]
-save('4-frames.svg', 760, 250, b, 'A frame of 6 by 10 holds 60; the same frame pushed over is lower and holds only 52; a pile of ten slices that has slid is as high as before and holds 60')
+        def at(x, y, x0=x0):
+            return x0 + x * k, 232 - y * k
+        s.line(x0 - 12, 232, x0 + 3.2 * k, 232, GREY, 1.2)
+        s.line(x0, 244, x0, 232 - 4.1 * k, GREY, 1.2)
+        s.poly([at(0, 0), at(*u), at(u[0] + v[0], u[1] + v[1]), at(*v)], GRASS, GRASS, 1.5, .35)
+        s.arrow(*at(0, 0), *at(*u), BLUE, 4, head=13)
+        s.arrow(*at(0, 0), *at(*v), ORANGE, 4, head=13)
+        s.text(at(*u)[0] + 8, at(*u)[1] + (20 if u[1] else -10), a, at='start', size=15)
+        s.text(at(*v)[0] + (4 if v[0] else -8), at(*v)[1] - (12 if v[0] else 2), b, at='end', size=15)
+        s.text(x0 + 1.2 * k, 266, f"{t['area']} 5", bold=True)
+    for x in (222, 452):
+        s.arrow(x, 185, x + 38, 185, INK, 3.5, head=13)
+        s.text(x + 18, 173, t['push'], size=15)
+    for x, colour, word in ((180, BLUE, t['first']), (380, ORANGE, t['second'])):
+        s.rect(x, 286, 16, 5, colour)
+        s.text(x + 24, 293, word, at='start', size=15)
+    return s
 
-# ---- the still picture of the play
-b = ['<rect width="460" height="290" rx="12" fill="#efe3cb"/>']
-P = V(24, 262, 28); m = [[2, 1, 1], [2, 3, 1], [2, 2, 4]]
-b += [*crate(P, *m, BOARD), *edges(P, m), rows(388, 90, m, 20, 30, 30), plate(388, 190, '?', 22, 58)]
-save('play-still.svg', 460, 290, b, 'A leaning box with three coloured edges, a table with one row for each edge, and a brass plate with a question mark')
+
+def chain(s, mats, steps, y, w, gap, x=8, h=36, signs=(), first=()):
+    """Matrices in a row, with the step over each arrow. A sign may stand before a matrix."""
+    for i, m in enumerate(mats):
+        changed = first[i] if first else None
+
+        def fill(a, b, m=m, i=i, changed=changed):
+            if i == len(mats) - 1 and a == b:
+                return ORANGE, .35
+            if a > b and m[a][b] == 0 and changed is None:
+                return BLUE, .16
+            return ('#ffffff', 0) if changed is None or a not in changed else (STRAW, .5)
+        s.matrix(x, y, [[str(int(c)).replace('-', '−') for c in r] for r in m], w, h, fill)
+        x += 3 * w
+        if i < len(steps):
+            one, two = steps[i]
+            s.text(x + gap / 2, y - 34, one, size=15, bold=True)
+            s.text(x + gap / 2, y - 15, two, size=15)
+            minus = signs and signs[i]
+            s.arrow(x + 10, y + 1.5 * h, x + gap - (28 if minus else 10), y + 1.5 * h, INK, 3, head=11)
+            if minus:
+                s.text(x + gap - 16, y + 1.5 * h + 7, '−', size=22, bold=True)
+            x += gap
+
+
+def pushes(t, num):
+    s, r = Sheet(700, 230), t['row']
+    chain(s, (STORE, STEP1, STEP2, STAIRS), ((f'{r} 2', f'− 2 × {r} 1'), (f'{r} 3', f'− {r} 1'), (f'{r} 3', f'− {r} 2')), 66, 36, 72, 14)
+    s.text(620, 212, '2 × 1 × 2 = 4', bold=True, size=17)
+    s.rect(8, 198, 16, 16, BLUE, opacity=.16)
+    s.text(32, 212, '0', bold=True)
+    s.rect(500, 198, 16, 16, ORANGE, opacity=.35)
+    s.text(490, 212, t['stairs'], at='end', size=15)
+    return s
+
+
+def crooked(t, num):
+    s, k = Sheet(700, 310), 23
+    for x0, rows in ((10, STORE), (300, STEP1), (490, STAIRS), (628, BOX)):
+        body(s, space(x0, 265, k), rows, 3.5)
+        s.text(x0 + (90 if x0 < 100 else 40 if x0 < 590 else 28), 298, t['carts'], bold=True)
+    for x, word in zip((240, 436, 590), t['times'], strict=True):
+        s.arrow(x - 18, 225, x + 20, 225, INK, 3, head=11)
+        s.text(x, 212, word, size=14)
+    return s
+
+
+def halved(t, num):
+    s = Sheet(700, 330)
+    for x0, rows, word in ((20, STORE, t['carts']), (385, TIDY, t['two'])):
+        body(s, space(x0, 290, 27), rows, 4)
+        s.text(x0 + 150, 318, word, bold=True, size=18)
+    for x0, y, word in ((104, 158, '(2, 2, 4)'), (412, 218, '(1, 1, 2)')):
+        s.text(x0 - 12, y, word, at='end' if x0 < 300 else 'middle', size=15, colour=GREEN, bold=True)
+    s.arrow(315, 180, 370, 180, INK, 4, head=14)
+    s.text(342, 162, '× ½', size=17, bold=True)
+    s.rect(270, 306, 16, 5, GREEN)
+    s.text(294, 314, t['third'], at='start', size=15)
+    return s
+
+
+def second(t, num):
+    s, r = Sheet(700, 230), t['row']
+    chain(s, (SECOND, SECOND1, SECOND2, SECOND3), ((t['swap'], t['first2']), (f'{r} 3', f'− 2 × {r} 1'), (f'{r} 3', f'+ {r} 2')), 66, 36, 72, 14, signs=(1, 1, 1),
+          first=((0, 1), (0, 1), None, None))
+    s.text(158, 212, t['price'], size=15)
+    s.text(692, 212, 'det B = −(1 × 2 × 2) = −4', bold=True, size=17, at='end')
+    return s
+
+
+def race(t, num):
+    s, k, x0 = Sheet(700, 380), 28, 80
+    for e in range(0, 19, 3):
+        x = x0 + e * k
+        s.line(x, 30, x, 318, GREY, 1, '3 5')
+        s.text(x, 340, (t['one'], t['thousand'], t['million'], *t['big'])[e // 3], size=14)
+    for i, n in enumerate(RACE):
+        y = 38 + i * 70
+        s.text(66, y + 31, f"{t['size']} {n}" if i == 0 else str(n), at='end', bold=True, size=16)
+        for value, colour, dy in ((factorial(n), ORANGE, 0), (work(n), BLUE, 25)):
+            s.rect(x0, y + dy, log10(value) * k, 21, colour, opacity=.75)
+            word = f'{value:,}' if num(2.5) == '2.5' else f'{value:,}'.replace(',', '.')
+            if value > 1e15:
+                s.text(x0 + log10(value) * k - 10, y + dy + 16, word, at='end', size=15, bold=True, colour='#ffffff')
+            else:
+                s.text(x0 + log10(value) * k + 8, y + dy + 16, word, at='start', size=15)
+    for x, colour, word in ((80, ORANGE, t['long']), (400, BLUE, t['short'])):
+        s.rect(x, 358, 16, 12, colour, opacity=.75)
+        s.text(x + 24, 369, word, at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (store, field, pushes, crooked, halved, second, race, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

@@ -1,214 +1,186 @@
 ---
 title: Đo đất bằng cách làm cho nó đơn giản
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Trước trưa Chủ nhật, thửa ruộng của ông Gregory và bà Queenie phải được ghi vào giấy tờ. Ngọn đồi đã trượt, nhưng thửa ruộng vẫn nuôi được năm con ngỗng, vì trượt dọc theo bức tường thì đất chẳng thêm mà cũng chẳng mất. Oliver đã thua cược về chuyện này và phải vác dây xích cho cô Gwen. Trên ruộng còn có một nhà kho. Bà Queenie cất cỏ khô trong đó, còn ngỗng của ông Gregory thì ngủ trên cỏ.
+Kho thóc ấy do một ông không ưa góc vuông vẽ kiểu, và người thợ xây đã không dám hỏi vì sao. Chẳng bức tường nào đứng thẳng. Muốn mở cửa phải đẩy ngược lên dốc. Đặt quả bóng xuống nền thì nó tự lăn đi, và từ hôm đó chưa ai thấy lại quả bóng. Ông chủ kho chỉ cần biết một điều. Đến mùa gặt, kho chứa được mấy xe thóc?
+
+Mỗi xe thóc đầy đúng một mét khối. Vậy phải tính thể tích, và bác đo đất chui vào góc thấp nhất của kho. Ba cạnh bắt đầu từ góc ấy. Mỗi cạnh bác ghi thành ba con số: đi về phía đông bao nhiêu, về phía bắc bao nhiêu, lên cao bao nhiêu.
+
+![Hình 1. Kho thóc và ba cạnh bắt đầu từ góc thấp nhất.](figs/01-vi.svg)
+
+Viết ba cạnh thành ba hàng, ta được một ma trận. Thể tích của kho là độ lớn của **định thức**:
+
+$$A=\begin{pmatrix}2&1&1\\4&3&3\\2&2&4\end{pmatrix},\qquad \det A=\ ?$$
+
+Lần này các cạnh nằm theo hàng chứ không theo cột. Hai cách viết cho cùng một số. Lý do nằm ở truyện 7.4, còn ở đây ta viết theo hàng chỉ vì tính với hàng thuận tay hơn.
+
+## Thử với một mảnh ruộng trước
+
+Oliver đi tìm một công thức cho những cái hộp nghiêng, có đủ chín con số. Alice thì lật mặt sau tờ giấy và bắt đầu từ thứ nhỏ hơn: một mảnh ruộng có hai cạnh $(2,1)$ và $(1,3)$. Không cạnh nào nằm ngang, nên nhìn vào chưa đọc ngay được diện tích.
+
+Cô không đo mảnh ruộng. Cô đẩy nó. Khi một cạnh trượt theo phương của cạnh kia, chiều cao vẫn giữ nguyên, nên diện tích cũng giữ nguyên. Nói bằng số, đẩy là cộng vào một hàng một bội của hàng khác. Cô lấy hàng thứ hai trừ đi một nửa hàng thứ nhất:
+
+$$(1,3)-\tfrac12\,(2,1)=(0;\ 2{,}5)$$
+
+Cạnh thứ hai đã đứng thẳng. Rồi cô đẩy cạnh thứ nhất dọc theo cạnh thứ hai cho đến khi nó nằm ngang, và nó thành $(2,0)$.
+
+![Hình 2. Hai lần đẩy biến mảnh ruộng thành hình chữ nhật. Diện tích lúc nào cũng bằng 5.](figs/02-vi.svg)
+
+Mảnh ruộng giờ là một hình chữ nhật dài $2$, cao $2{,}5$, diện tích $5$. Đẩy làm đổi hình dạng mà không làm đổi diện tích, nên mảnh ruộng xiên lúc đầu cũng có diện tích $5$. Toàn bộ kế hoạch chỉ có thế: đừng đo cái khó. Hãy biến đổi nó, bằng những bước giữ nguyên thể tích, cho đến khi còn lại một thứ dễ đo.
+
+## Bậc thang
+
+Kho thóc có ba cạnh, nhưng vẫn đẩy được như vậy. Cho một cạnh trượt theo phương của một trong hai cạnh kia, mái kho vẫn cách nền như cũ, nên thể tích không đổi. Ta chọn những lần đẩy tạo ra số không ở phía dưới đường chéo. Đó là **phép khử Gauss**, chính là phép khử vẫn dùng để giải hệ phương trình.
+
+![Hình 3. Ba lần đẩy. Mỗi lần được thêm một số không, và cả bốn ma trận cùng một thể tích.](figs/03-vi.svg)
+
+Ở ma trận cuối, phía dưới đường chéo chỉ còn số không. Các số $2$, $1$, $2$ đi xuống như những bậc thang. Ma trận như thế gọi là **ma trận tam giác**, và định thức của nó chẳng cần tính gì thêm. Cứ nhân các bậc thang với nhau:
+
+$$\det A=2\times1\times2=4$$
+
+Nhưng ở góc trên của ma trận vẫn còn mấy số một. Sao lại được phép bỏ qua chúng? Vì chúng cũng đẩy đi được. Hàng cuối là $(0,0,2)$. Lấy mỗi hàng trên trừ đi một nửa hàng này, cột cuối sẽ sạch hết phía trên bậc thang mà các số khác vẫn y nguyên. Sau đó hàng thứ hai dọn cột thứ hai cũng theo cách ấy. Cuối cùng còn lại một cái hộp đứng thẳng, ba cạnh dài $2$, $1$ và $2$.
+
+![Hình 4. Cái kho xiên và cái hộp thẳng mà ta đẩy nó thành. Cả hai đều chứa 4 xe thóc.](figs/04-vi.svg)
+
+Nhìn hình thì cái kho to hơn cái hộp nhiều. Nó dài hơn thật, nhưng lại mỏng như một hàng rào: hai bức tường rộng nhất chỉ cách nhau chừng một phần ba mét. Hình vẽ cho thấy ngay chiều dài mà giấu mất chỗ mỏng, thế nên tin vào các con số vẫn hơn.
+
+Những lần đẩy sau cùng không chạm tới bậc thang nào, nên chẳng ai phải làm. Biết rằng có thể làm được là đủ.
+
+Nếu một bậc thang bằng $0$ thì sao? Khi đó tích bằng $0$ và kho bẹp dí. Bậc ấy thiếu chiều cao, mà các hàng bên dưới cũng không bù cho được. Cả ba cạnh nằm trong một mặt phẳng, và không hạt thóc nào vào lọt.
+
+## Mất nửa kho thóc
+
+Ông chủ kho đến nghe kết quả, và Oliver muốn đưa ông xem một trang giấy thật gọn. Ở hàng thứ ba của kho, cậu thấy $(2,2,4)$. Cả ba đều là số chẵn, viết thế thật phí mực. Cậu ghi lại thành $(1,1,2)$, tính từ đầu hết sức cẩn thận, rồi đọc to thể tích. Bằng $2$.
+
+Một giờ trước nó còn bằng $4$. Ông chủ kho tái mặt. Hai người được cử đi tìm chuột.
+
+![Hình 5. Một cạnh ngắn đi một nửa thì kho chỉ còn chứa được một nửa.](figs/05-vi.svg)
+
+::: {.verse}
+**Ai ăn mất thóc?**
+
+| Kho chứa bốn xe thóc,
+| Trưa còn có hai xe.
+| Người trèo lên nóc ngó,
+| Người soi đèn dưới khe.
+|
+| "Chuột đấy!" một người bảo.
+| "Kho thủng!" một người la.
+| Oliver đỏ mặt,
+| Gãi đầu rồi thú ra:
+|
+| "Cháu chia đôi một hàng
+| Cho con số đẹp thôi."
+| "Thì viết số hai ấy
+| Ra ngoài cửa, cháu ơi!"
 :::
 
-Nhà kho nghiêng sang đông. Nó nghiêng sang bắc. Nó lại còn nghiêng cả lên dốc, một việc mà không nhà kho nào được phép làm.
+Mỗi hàng là một cạnh của kho. Một cạnh ngắn đi một nửa thì thể tích mất một nửa. Như thế không có nghĩa là cấm làm bước ấy. Bước ấy có giá, và cái giá phải được ghi lại. Đáng lẽ Oliver phải viết thừa số $2$ ra phía trước:
 
-"Mỗi năm nó một tí, thành ra thế," ông Gregory nói, như đang kể về một bà cô già.
+$$\det\begin{pmatrix}2&1&1\\4&3&3\\2&2&4\end{pmatrix}=2\det\begin{pmatrix}2&1&1\\4&3&3\\1&1&2\end{pmatrix}=2\times2=4$$
 
-Người ta dựng nó mà không dùng một cái đinh nào. Những Người Đo Đất Đầu Tiên cứ xếp ván nằm lên ván, xếp đến tận mái, và khi ngọn đồi trượt thì ván cũng trượt theo. Từ một góc dưới đất có ba cạnh đi ra, chẳng cạnh nào nằm ngang, cũng chẳng cạnh nào thẳng đứng. Cô Gwen đã sơn màu cho khỏi lẫn. Cạnh xanh dương và cạnh đỏ chạy dọc theo sàn. Cạnh xanh lá là cây cột góc.
+Khi giải hệ phương trình, ta chia đôi một hàng lúc nào cũng được, vì nghiệm không đổi. Ở đây ta không tìm nghiệm. Ta tìm thể tích, nên bước nào cũng có giá.
 
-"Đo nhà thì dùng ô nhỏ hơn," cô nói. "Mỗi cạnh hai bước. Một khối lập phương nhỏ như thế chứa được một xe cỏ khô. Oliver, cho cô xin sợi xích."
+| Bước làm | Định thức thế nào | Vì sao |
+|---|---|---|
+| Cộng vào một hàng một bội của hàng khác | Giữ nguyên | Kho bị đẩy nghiêng, chiều cao như cũ |
+| Đổi chỗ hai hàng | Đổi dấu | Ba cạnh được gọi tên theo thứ tự khác |
+| Nhân một hàng với $c$ | Được nhân với $c$ | Một cạnh dài gấp $c$ lần |
 
-Sợi xích đang quấn quanh cổ Oliver, nên cậu phải tự gỡ mình ra đã. Họ đo mỗi cạnh ba lần, đi sang đông bao nhiêu, sang bắc bao nhiêu, lên cao bao nhiêu, còn Alice ghi lại, mỗi cạnh một hàng.
+## Cái kho không chịu bắt đầu
 
-$$\begin{matrix}\text{xanh dương}\\ \text{đỏ}\\ \text{xanh lá}\end{matrix}\quad\begin{pmatrix}2&1&1\\ 2&3&1\\ 2&2&4\end{pmatrix}$$
+Ông không ưa góc vuông còn xây một kho thứ hai. Cạnh đầu tiên của nó chẳng đi về phía đông chút nào:
 
-"Thế trong ấy chứa được bao nhiêu cỏ?" cô Gwen hỏi. "Giấy tờ cần biết chỗ đó."
+$$B=\begin{pmatrix}0&2&1\\1&1&1\\2&0&3\end{pmatrix}$$
 
-![Hình 1. Nhà kho sáng thứ Tư, ngay trước cú kéo đầu tiên. Lũ ngỗng đã được mời ra ngoài.](figs/1-pull.svg)
+Bậc thang đầu tiên là $0$. Không bội nào của hàng thứ nhất tạo được số không ở bên dưới, vì $0$ nhân với số nào cũng bằng $0$. Oliver sắp kết luận là kho này bẹp. Nhưng số không ấy chỉ đứng sai chỗ. Hàng thứ hai bắt đầu bằng số $1$, vậy cứ để hàng thứ hai lên trước. Đó là bước thứ hai trong bảng, giá của nó là một dấu trừ.
 
-## Sợi dây thừng
+![Hình 6. Hai hàng đầu đổi chỗ và dấu đổi theo. Sau đó chỉ cần hai lần đẩy là có bậc thang.](figs/06-vi.svg)
 
-Với thửa ruộng thì có thể vẽ một cái hộp bao quanh. Họ thử làm thế với nhà kho, và phải cần cái hộp chứa hai trăm mười sáu xe cỏ, cộng thêm tám loại mẩu thừa ở các góc. Alice gạch sạch.
+Các bậc thang là $1$, $2$ và $2$. Tích của chúng bằng $4$, tính cả giá của lần đổi chỗ thì $\det B=-4$. Kho chứa $4$ xe thóc. Dấu trừ chỉ cho biết ba cạnh đã được ghi theo thứ tự của bàn tay trái: ngón cái, ngón trỏ, ngón giữa.
 
-Oliver không vẽ. Cậu đang ăn lát mứt mộc qua cuối cùng, và ngắm nhà kho qua mép lát mứt.
+Cũng có khi đổi chỗ chẳng ích gì. Nếu từ bậc thang trở xuống cả cột toàn số $0$ thì không có hàng nào để đưa lên. Khi ấy kho bẹp thật, và định thức bằng $0$.
 
-"Đây là ổ mứt," cậu nói.
+## Cuộc đua
 
-"Đây là nhà kho," bà Queenie nói.
+Không đẩy cũng tính được. Có một công thức cộng và trừ các tích, giống như $ad-bc$ của mảnh ruộng. Với kho có ba cạnh, công thức ấy gồm $6$ tích. Với $n$ cạnh thì có $n!=1\times2\times\dots\times n$ tích. Alice và giáo sư cho hai cách chạy đua, ít nhất là trên giấy.
 
-"Là ổ mứt bị ai đó đẩy nghiêng. Mà đã đẩy đi được thì cũng đẩy về được ạ." Cậu mút ngón tay cái. "Hôm qua là bức tường. Mình lấy hàng rào bớt đi bức tường bao nhiêu lần cũng được, đất vẫn thế. Vậy thì mình lấy cạnh đỏ bớt đi cạnh xanh dương cũng được. Hay lấy cạnh xanh lá. Cạnh nào cũng được, miễn là bớt đi một cạnh *khác*. Cứ thế cho đến khi nhà kho thẳng đến mức em bé cũng đo được."
+| Cỡ ma trận | Số tích trong công thức dài | Số phép tính khi khử |
+|---:|---:|---:|
+| 3 | 6 | 15 |
+| 5 | 120 | 74 |
+| 10 | 3.628.800 | 624 |
+| 20 | 2.432.902.008.176.640.000 | 5.149 |
 
-Mọi người nhìn nhà kho. Rồi mọi người nhìn xuống bến cảng, nơi bác Boris và bác Magnus đang khiêng một chiếc thuyền lên bãi, vì làm thế nhanh hơn là dỡ hết đồ trong thuyền ra trước.
+![Hình 7. Mỗi vạch trên thang số lớn gấp một nghìn lần vạch trước.](figs/07-vi.svg)
 
-Hai người khổng lồ mất một khắc đồng hồ để lên tới nơi. Họ quấn dây thừng quanh nhà kho, và bác Magnus nhổ nước bọt vào lòng bàn tay.
+Với kho thóc này, công thức dài thắng. Đến cỡ $5$ nó đã thua. Đến cỡ $20$, một máy tính làm được một tỷ phép nhân mỗi giây sẽ phải chạy công thức ấy suốt $77$ năm. Phép khử cần khoảng $\tfrac23n^3$ phép tính khi ma trận lớn, và ở đây chỉ mất chưa tới một cái chớp mắt. Máy tính ngày nay tìm định thức chính bằng cách này.
 
-"Kéo hướng nào đây?" bác Boris hỏi.
+Nhưng máy cũng phải cẩn thận khi đọc đáp số. Lấy một cái máy ép $100$ phương, mỗi phương chỉ còn một phần mười. Định thức của nó là $0{,}1^{100}$, sau dấu phẩy có chín mươi chín số không rồi mới đến một chữ số khác. Trông như bằng không, vậy mà chẳng có gì bẹp cả, vì ta kéo mỗi phương dài ra gấp mười là được như cũ. Định thức nhỏ không có nghĩa là sắp bẹp. Có thể chỉ vì đơn vị đo quá lớn, hoặc vì có quá nhiều phương. Chỉ khi định thức đúng bằng $0$ thì mới hết đường quay lại.
 
-"Đỏ, bớt một lần xanh dương ạ," Oliver nói. Cậu tính nhẩm từng cột. *Hai bớt hai. Ba bớt một. Một bớt một.* "Không, hai, không."
+## Con đường đã đi
 
-Họ kéo thật chậm, lúc nào cũng theo đúng hướng của cạnh xanh dương. Những tấm ván lầm rầm rồi trượt đi. Khi bụi lắng xuống, cạnh đỏ chạy đúng hướng bắc và nằm ngang phẳng lặng.
+![Hình 8. Từ các cạnh đến thể tích. Chỉ phải đổi chỗ khi một bậc thang bằng 0.](figs/08-vi.svg)
 
-"Giờ đến xanh lá, bớt một lần xanh dương."
+Ông chủ kho đặt may bao cho bốn xe thóc. Trên cửa kho có một số $2$ sơn thật to mà chẳng ai muốn xóa. Alice ghim ngay bên cạnh bài hướng dẫn:
 
-*Hai bớt hai, hai bớt một, bốn bớt một.* Không, một, ba. Cây cột góc bật dậy. Nó gần đứng thẳng rồi, nhưng đầu vẫn gật gù về phía bắc, như người đang cố chống cơn buồn ngủ.
+::: {.verse}
+**Xuống thang**
 
-"Mà không rơi ra cọng cỏ nào," ông Gregory nói, vì nãy giờ ông vẫn canh cửa.
-
-![Hình 2. Ba cú kéo. Sau mỗi cú, chỉ có hàng nằm trên nền sáng là mới.](figs/2-pulls.svg)
-
-## Gấp đôi chỗ cỏ
-
-"Một cú nữa," Oliver nói. "Cạnh xanh lá đi sang bắc một, mà nó không được sang bắc chút nào. Cạnh đỏ sang bắc hai. Thế thì anh cần *một nửa* cạnh đỏ."
-
-"Em không thích một nửa," Alice nói. "Cứ có một nửa là em tính sai. Khoan đã. Để em nhân đôi hàng xanh lá trước, thế là chẵn."
-
-Cô ngồi xuống đống dây xích và viết. Không, một, ba thành không, hai, sáu. Cô bớt đi trọn một lần cạnh đỏ, không, hai, không. Còn lại không, không, sáu.
-
-"Xanh dương là hai," cô nói. "Đỏ là hai. Xanh lá là sáu. Hai nhân hai nhân sáu. Hai mươi bốn xe cỏ!"
-
-"*Hai mươi bốn*," bà Queenie nói, và bà nhìn nhà kho như nhìn một đứa cháu hóa ra học cũng giỏi.
-
-"Lạ nhỉ," ông Gregory nói. "Mùa thu rồi chính tôi khuân cỏ vào. Có mười hai xe thôi, mà đến xe thứ mười hai tôi phải lấy chân đạp mới vào."
-
-Từ đó đến nay chẳng ai mang thêm cỏ đến. Cũng chẳng ai lấy bớt đi, trừ lũ ngỗng. Trong các phép tính của Alice không có một lỗi nào. Bạn cứ dò lại mà xem. Mười hai xe kia đã vào bằng lối nào đó, và chúng không vào bằng cửa.
-
-Alice dò đi dò lại ba lần. Rồi cô đỏ mặt đến tận mang tai.
-
-"Em có kéo đâu," cô nói. "Em *xây thêm* đấy chứ! Điều luật thứ nhất. Một cạnh dài gấp đôi thì đất nhiều gấp đôi. Lúc nhân đôi hàng xanh lá, em đã chồng thêm một nhà kho nữa lên trên nhà kho này."
-
-"Thế thì là một nửa của hai mươi bốn," Oliver ôn tồn nói. "Em cứ việc nhân đôi. Chỉ cần nhớ là mình đã nhân thôi."
-
-"Mười hai," Alice nói.
-
-"Mười hai," ông Gregory nói. "Tính cả cái chân đạp."
-
-Vậy là họ làm với một nửa cạnh đỏ. Hai người khổng lồ kéo thêm lần nữa, chỉ một chút thôi. Cây cột góc đứng thẳng như cây nến, không, không, ba, và nghe được cỏ khô bên trong thở dài một cái rồi nằm yên.
-
-"Sàn vẫn dốc," bác Magnus nói.
-
-"Kệ nó ạ," Oliver nói. "Mình kéo cho sàn bằng cũng được, nhưng số hai, số hai với số ba vẫn thế thôi. Dọc hai, ngang hai, cao ba. Là mười hai."
-
-## Dưới nhà kho có gì
-
-Chỗ nhà kho trước kia ngả ra trên sườn dốc giờ lộ ra một dải đất sáu mươi năm chưa thấy mặt trời. Cỏ ở đó trắng bợt. Và trong cỏ có những hòn đá nằm cạnh nhau, thành hai hàng ngay ngắn.
-
-"Một đường cống thoát nước," cô Gwen nói. Cô xoay quyển sổ hết chiều này đến chiều kia. "Không bản vẽ nào có nó cả."
-
-Giữa hai hàng đá có nước chảy. Nước chảy ra từ một cái lỗ trong lòng đồi, không rộng hơn miệng xô, và nước trong đến nỗi chỉ chỗ nào nó vội thì mới nhìn ra. Alice quỳ xuống rửa vết mực trên ngón tay. Rồi cô rụt tay lại.
-
-Có gì đó vừa chạm vào cô. Đó là một cánh hoa, hẹp, nhọn và xanh biếc như vỏ chai. Cánh thứ hai theo sau nó từ trong bóng tối trôi ra, xoay một vòng rồi xuôi xuống chân đồi. Rồi một lúc năm cánh liền.
-
-"Ai trồng hoa xanh trên này thế ạ?" Oliver hỏi.
-
-"Không ai cả," bà Queenie nói. "Hoa mộc qua màu trắng, phơn phớt hồng."
-
-"Ngỗng thì không ra hoa," ông Gregory nói.
-
-Tất cả ngẩng lên nhìn ngọn đồi phía trên cái lỗ. Trên đó là cỏ, rồi lại cỏ, và trên cùng là tòa lâu đài với một trăm mái nhà.
-
-![Hình 3. Đường cống không có trên bản vẽ nào.](figs/3-drain.svg)
-
-Giáo sư cũng lên đồi để xem hai người khổng lồ kéo. Ông vớt một cánh hoa khỏi mặt nước, ngắm nó thật lâu rồi kẹp vào giữa hai trang sổ tay. Chỉ thế thôi. Khi Alice hỏi đó là cái gì, ông đáp: "Ướt."
-
-::: {.play #barn}
-![](figs/play-still.svg)
-
-**Kéo cho thẳng.** Mỗi hàng là một cạnh của nhà kho. Hãy lấy một hàng trừ đi vài lần một hàng khác, rồi nhìn nhà kho và con số bằng đồng. Mục tiêu là phía dưới đường chéo chỉ còn toàn số không. Có hai nút không phải là kéo, và con số biết ngay. Có ba nhà kho. Chơi trên giấy thì một người viết ra bảng ba hàng, người kia chỉ được nói "lấy hàng này trừ đi mấy lần hàng kia".
+| Viết ba cạnh xuống ba hàng,
+| Số nằm phía dưới nhẹ nhàng xóa đi.
+| Đẩy hàng chẳng mất hạt gì,
+| Đổi hai hàng, dấu tức thì đổi theo.
+| Chia đôi hàng, thóc bay vèo,
+| Số hai phải giữ, chớ gieo mất rồi.
+| Xong xuôi còn bậc thang thôi,
+| Nhân từng bậc một, đến hồi ra kho.
+| Gặp không một bậc thì lo:
+| Kho đà bẹp dí, chỗ cho chuột nằm!
 :::
+
+Giáo sư đã thắng cuộc đua nhờ phép khử, nhưng ông cứ nhìn mãi cột đầu của cái bảng. Sáu tích ấy ở đâu ra, và sao lại đúng sáu? Ông bảo chuyện này tùy ở ai ngồi ghế nào, tốt nhất là mời vài vị khách đến ăn tối.
 
 ## Bí mật toán học
 
-Nếu phía dưới đường chéo của một ma trận vuông chỉ toàn số không, hoặc phía trên chỉ toàn số không, thì định thức của nó bằng tích các số trên đường chéo. Ma trận như thế gọi là **ma trận tam giác**. Những số còn lại chỉ cho biết nhà kho nghiêng ra sao, mà nghiêng thì không tốn cỏ.
+> **Ma trận tam giác.** Nếu mọi phần tử nằm dưới đường chéo chính của $U$ đều bằng $0$ thì $\det U=u_{11}u_{22}\cdots u_{nn}$. Điều đó cũng đúng khi mọi phần tử nằm trên đường chéo chính đều bằng $0$.
+>
+> **Các phép biến đổi hàng.** Cộng vào một hàng một bội của hàng khác thì định thức không đổi. Đổi chỗ hai hàng thì định thức đổi dấu. Nhân một hàng với $c$ thì định thức được nhân với $c$.
+>
+> **Tính định thức bằng phép khử.** Giả sử $s$ lần đổi chỗ hai hàng và một số lần đẩy biến $A$ thành ma trận tam giác $U$. Khi đó $\det A=(-1)^s\,u_{11}u_{22}\cdots u_{nn}$.
+>
+> **Số phép tính.** Với ma trận $n\times n$ cỡ lớn, cách này cần khoảng $\tfrac23n^3$ phép tính.
 
-Và ma trận vuông nào cũng đưa được về dạng tam giác. Đó là **phép khử** ở Chương 2, khi ông Percy và hai anh em dùng nó để hỏi cung từng ẩn số một. Cái mới duy nhất là phải có người ghi sổ.
+Số $u_{22}$ nằm ở hàng $2$, cột $2$. Các số $u_{11},u_{22},\dots$ làm thành đường chéo chính, tức là những bậc thang của ta. Dấu $(-1)^s$ bằng $+1$ nếu số lần đổi chỗ $s$ là số chẵn, bằng $-1$ nếu $s$ lẻ. Nếu từ bậc thang trở xuống cả cột toàn số $0$ thì bậc ấy bằng $0$, và $\det A$ cũng bằng $0$.
 
-| Bạn làm gì với các hàng | Con số làm gì | Cuối cùng bạn phải làm gì |
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Lấy một hàng trừ đi một bội của hàng khác | Giữ nguyên | Không gì cả |
-| Đổi chỗ hai hàng | Đổi dấu | Đổi dấu trở lại |
-| Nhân một hàng với $c$ khác 0 | Được nhân với $c$ | Chia cho $c$ |
+| Đẩy | Kho bớt nghiêng mà vẫn chứa chừng ấy | Tạo số không mà thể tích vẫn nguyên |
+| Ma trận tam giác | Các con số xếp thành bậc thang | Đọc định thức bằng một phép nhân |
+| Thừa số của một hàng | Số 2 sơn trên cửa kho | Giữ lại phần bị bước làm gọn lấy đi |
+| Đổi chỗ | Hàng thứ hai lên trước | Bắt đầu được dù bậc đầu tiên bằng 0 |
+| Phép khử | Cái kho xiên thành cái hộp thẳng | Tính nhanh định thức của ma trận lớn |
+| Định thức nhỏ | Một trăm phương, mỗi phương còn một phần mười | Không nhầm một số nhỏ với cái kho bẹp |
 
-Cả nhà kho nằm gọn trong một dòng:
+## Thử nghĩ xem
 
-$$\begin{vmatrix}2&1&1\\2&3&1\\2&2&4\end{vmatrix}=\begin{vmatrix}2&1&1\\0&2&0\\2&2&4\end{vmatrix}=\begin{vmatrix}2&1&1\\0&2&0\\0&1&3\end{vmatrix}=\begin{vmatrix}2&1&1\\0&2&0\\0&0&3\end{vmatrix}=2\cdot2\cdot3=12$$
+1. Một ma trận có các hàng $(3,5,7)$, $(0,2,9)$ và $(0,0,4)$. Định thức bằng bao nhiêu, và các số $5$, $7$, $9$ có ảnh hưởng gì không?
+2. Một cái kho có ba cạnh $(1,2,3)$, $(2,4,6)$ và $(5,1,1)$. Hãy tìm thể tích chỉ bằng một lần đẩy.
+3. Oliver tính định thức của $\begin{pmatrix}1&2\\3&4\end{pmatrix}$. Cậu nhân hàng thứ hai với $2$, rồi đẩy một lần, và được $-4$. Cậu đã quên gì, và đáp số đúng là bao nhiêu?
 
-Đôi khi có số không nằm đúng chỗ ta cần một số để kéo. Khi ấy ta tìm một hàng khá hơn ở phía dưới rồi đổi chỗ hai hàng. Nếu chẳng có hàng nào thì trên đường chéo sẽ còn lại một số không, và định thức bằng 0. Nhà kho như thế dẹt như tờ giấy.
-
-Cách này lại còn nhanh. Bảng 20 hàng chỉ cần chưa đến 3.000 phép nhân và chia. Còn một cách khác, ngày mai hai anh em sẽ gặp. Với 20 hàng, cách ấy đòi nhiều tích đến nỗi một cái máy mỗi giây tính được một tỷ tích cũng phải làm suốt 77 năm.
-
-## Thử tại nhà: hai kiểu nghiêng
-
-Lấy một hộp ngũ cốc cũ, cắt bỏ nắp và đáy, chỉ còn lại cái khung. Đặt nó lên khay, đổ đậu khô vào cho đầy rồi gạt bằng miệng. Bây giờ đẩy khung nghiêng sang bên. Các vách vẫn dài như cũ, thế mà đậu tràn ra ngoài. Với khung 6 nhân 10, nghiêng 30 độ thì tràn mất khoảng một phần tám, nghiêng 60 độ thì mất một nửa.
-
-Sau đó hãy đẩy nghiêng một chồng bài hoặc một chồng miếng lót cốc. Lần này chẳng mất gì. Mép dài ra, còn chiều cao vẫn thế.
-
-![Hình 4. Cái khung bị đẩy nghiêng thì thấp xuống và chứa ít đi. Chồng bài trượt nghiêng thì vẫn cao như cũ.](figs/4-frames.svg)
-
-Cú kéo theo nghĩa của ba điều luật luôn là kiểu thứ hai.
-
-## Câu đố
-
-1. Hãy kéo thẳng nhà kho này. Nó chứa được mấy xe cỏ? $\begin{pmatrix}1&1&0\\1&3&2\\2&2&5\end{pmatrix}$
-2. Ở nhà kho này, đúng chỗ bạn muốn bắt đầu lại là số không. Bạn làm gì, và con số là bao nhiêu? $\begin{pmatrix}0&3&1\\2&1&1\\0&0&4\end{pmatrix}$
-3. Một người lái buôn rao bán nhà kho có các cạnh $(1,0,2)$, $(0,1,1)$ và $(2,3,7)$. "Gần như chưa dùng!" anh ta nói. Bà Queenie có nên mua không?
-
-::: answers
-**1.** Đỏ bớt một lần xanh dương là $(0,2,2)$. Xanh lá bớt hai lần xanh dương là $(0,0,5)$. Trên đường chéo có 1, 2 và 5, vậy là mười xe. **2.** Đổi chỗ hai hàng đầu. Khi ấy đường chéo là 2, 3, 4, tích bằng 24, nhưng ta đã đổi chỗ một lần, nên định thức là $-24$. Nhà kho chứa 24 xe, và các cạnh của nó được viết theo thứ tự mà bà Queenie sẽ chọn. **3.** Không. Xanh lá bớt hai lần xanh dương là $(0,3,3)$, bớt thêm ba lần đỏ là $(0,0,0)$. Cạnh thứ ba nằm trong mặt phẳng của hai cạnh kia. Không nhét nổi một cọng cỏ, bảo sao mà chưa dùng.
+::: {.answers}
+**Lời giải.** 1. Định thức bằng $3\times2\times4=24$. Các số $5$, $7$, $9$ không ảnh hưởng gì, vì có thể đẩy chúng đi mà không chạm tới bậc thang. 2. Lấy hàng thứ hai trừ đi hai lần hàng thứ nhất, hàng thứ hai thành $(0,0,0)$. Một cạnh dài bằng không thì thể tích bằng $0$. Hai cạnh đầu vốn nằm trên cùng một đường thẳng. 3. Cậu quên cái giá của bước đầu. Con số của cậu có độ lớn gấp đôi, vậy định thức là $-4:2=-2$. Thử lại: $1\times4-2\times3=-2$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Nhà kho thật là một cái khung chứ không phải một chồng ván. Có người kéo thì cột của nó cũng không dài ra hay ngắn lại. Vì thế khi nghiêng, nó chứa được ít hơn thật, và khi được kéo thẳng lên, nó lại chứa được nhiều hơn. Chỉ nhà kho xếp bằng những tấm ván rời, tấm nọ trượt trên tấm kia, mới kéo được theo kiểu của ba điều luật, và tôi thì chẳng dám ngủ trong đó, dù tôi có là ngỗng. Hai người khổng lồ với một sợi dây thừng còn phải kéo mỗi tấm ván đi xa đúng bằng mức mà độ cao của nó đòi hỏi. Bác Boris và bác Magnus bảo chuyện ấy là do quen tay.
+**Những que tính trên bàn.** Sách *Cửu chương toán thuật* của Trung Hoa có một chương nói về cách tính với những bảng số hình vuông. Chương này giải mười tám bài toán, bài lớn nhất có sáu phương trình với sáu ẩn. Các số của mỗi phương trình xếp thành một cột. Người ta lấy cột này trừ đi bội của cột kia cho đến khi chỉ còn một tam giác số, và dùng cả số âm trên đường đi. Sách dùng tam giác ấy để tìm ẩn chứ không để tính thể tích, nhưng các bước thì đúng là các bước của Alice.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Nine Chapters on the Mathematical Art", MacTutor.*
 
-"Tôi không tin," bà Queenie đã nói thế lúc chia tay, và ông Gregory đã gật đầu, chuyện bao năm nay chưa từng có.
+**Lời dặn trong sách hướng dẫn của máy.** NumPy là một thư viện chương trình được nhiều nhà khoa học sử dụng. Sách hướng dẫn ghi rằng định thức được tính bằng phân tích $LU$, tức là phép khử có ghi lại từng bước. Với ma trận có hai hàng $(1,2)$ và $(3,4)$, sách in đáp số $-2.0$ kèm lời dặn rằng kết quả có thể hơi khác. Máy tính làm tròn số, và không phải máy nào cũng làm tròn như nhau. Với định thức rất nhỏ hoặc rất lớn, NumPy có một lệnh thứ hai, trả về dấu và lôgarit của độ lớn. Nhờ vậy một trăm phương còn một phần mười không biến thành số không giả.
 
-"Đúng là mười hai mà," Oliver đã bảo họ. "Chính ông cũng đếm được mười hai."
-
-"Tôi đếm *cỏ*," ông Gregory đã đáp. "Còn cháu lôi con số từ một sợi *dây thừng* ra. Ai biết hai bác ấy đã kéo những gì? Kéo theo thứ tự khác thì biết đâu lại ra mười ba."
-
-"Con số phải từ trong bảng mà ra," bà Queenie nói, "bảng để thế nào thì tính thế ấy, không ai được lôi kéo gì hết. Tối mai các cháu đến ăn tối nhé. Nhà tôi có bốn cái ghế. Ta bày mấy con số lên bàn rồi để yên cho chúng."
-
-Và giờ thì hai anh em ngồi trên bến, thả chân đung đưa trên mặt nước.
-
-::: verse
-| Kéo cho thẳng cột thẳng sàn,
-| cỏ trong kho vẫn vẹn toàn bấy nhiêu.
-| Nhân đôi thì nhớ một điều:
-| ghi vào sổ kẻo cỏ nhiều gấp hai.
-:::
-
-"Alice này," lát sau Oliver nói. "Đường cống ấy chảy ra chỗ nào nhỉ?"
-
-Cô chỉ tay. Ngay cạnh bậc đá cuối cùng, ngọn đồi rót một dòng nước mảnh xuống bến cảng. Trước giờ cô chưa từng để ý. Một cánh hoa xanh nổi trên mặt nước mặn. Rồi một con sóng ập đến, và nó biến mất.
-
-"Chắc nó từ *bên trong* mà ra," cô nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Ngày nay người ta dùng · Âm hai, xê xích chút đỉnh**
-
-NumPy là một thư viện miễn phí để tính toán với các bảng số trong ngôn ngữ Python. Trang viết về định thức cho biết máy tính nó bằng cách nào, và đó chính là cách của Oliver: tính qua phép phân tích LU. Đó là phép khử, với các cú kéo được ghi lại trong một bảng thứ hai. Ví dụ trên trang ấy là bảng có hai hàng 1, 2 và 3, 4. Đáp số in ra là -2.0, và bên cạnh có lời chú "may vary", nghĩa là có thể xê xích. Khi chia, máy tính phải làm tròn, nên trên máy khác, mấy chữ số cuối có thể ra hơi khác. Với bảng lớn, con số có thể quá to hoặc quá nhỏ đối với máy, và trang ấy khuyên dùng một hàm chị em, hàm này trả về cái dấu và logarit.
-
-*Nguồn: tài liệu tham khảo của NumPy, các trang về hàm numpy.linalg.det và numpy.linalg.slogdet.*
-:::
-
-::: card
-**Có thật đấy · Ngọn tháp chẳng ai kéo**
-
-Tháp Pisa nghiêng về phía nam. Đầu năm 1990, nó đóng cửa không cho khách vào. Năm 1993, các kỹ sư đặt 600 tấn chì ở phía bắc làm đối trọng, về sau tăng lên 900 tấn. Nhưng không ai lấy dây kéo nó về. Từ năm 1999 đến 2001, họ lấy bớt đất dưới phía bị nhấc lên, mỗi lần một ít, và ngọn tháp lún dần vào chỗ trống. Cuối cùng nó bớt nghiêng nửa độ, tức khoảng một phần mười. Họ chỉ muốn một thay đổi nhỏ đến mức mắt không thấy. Từ tháng 12 năm 2001, khách lại được trèo lên. Nó vẫn nghiêng, và đã là tháp nghiêng thì phải thế.
-
-*Nguồn: J. B. Burland, M. B. Jamiolkowski, C. Viggiani, "Leaning Tower of Pisa: Behaviour after Stabilization Operations", International Journal of Geoengineering Case Histories, tập 1, số 3.*
-:::
-
-::: links
-**Truyện sau:** 7.4, *Bữa tiệc đổi chỗ của những con số*, nơi bốn người ngồi nhầm ghế và chỉ được đứng dậy từng đôi một.
-
-**Quay lại:** 2.2, *Vị thám tử thích loại trừ*. Ở đó Oliver cho hai tờ giấy đối chất với nhau đến khi chỉ còn một nghi phạm. Hồi ấy chưa ai hỏi một cú kéo làm gì với nhà kho.
-
-**Bưu thiếp từ ga S7** (Xưởng gạch lát): *"Oliver thân mến, tuần trước chúng tôi đẩy cả một hàng gạch trượt sang bên. Sàn vẫn rộng như cũ, nhưng con mèo đã dọn đi. Edmund & Sons, chi nhánh Gạch Lát."*
-
-**Bưu thiếp từ ga C1** (Xưởng sai số nhỏ): *"Alice thân mến, gấp đôi thì không phải là sai số nhỏ. Nó thuộc về cửa hàng bên cạnh. Dù vậy chúng tôi vẫn cất giữ giúp cháu. Edmund & Sons, chi nhánh Sai Số."*
-
-**Trong Math3 Handbook:** A1, mục 7.3, mệnh đề `prop:triangular-det`, định lý `thm:det-elimination` và thuật toán `alg:det-elimination`. Hai mươi bốn xe cỏ là lỗi `pit:scaled-rows`.
-:::
+*Nguồn: Sách hướng dẫn NumPy, bản 2.5, các mục "numpy.linalg.det" và "numpy.linalg.slogdet".*
