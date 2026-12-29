@@ -1,252 +1,188 @@
 ---
 title: A Question with Endless Answers
+form: 2
 ---
 
-::: sofar
-**The story so far.** The rain has washed out all the prices in Edmund's shop, and they must be found again before the market on Saturday. Alice and Oliver now have a form for it, with squares for numbers and three fair steps. It has just told them the weight of sugar, salt and coffee. Then the woman from the stall on the corner came in, with two crumpled receipts. She sells two sorts of cake, and Oliver has promised to be done before the tea is cold.
+The baker had never put a price on anything, because in her opinion a person who had to ask was not hungry enough. She had a stall at the corner of the market, between the umbrellas and the goose. If you wanted a cake, you pointed. She packed it, named a sum for everything together, and wrote the sum on a receipt.
+
+Oliver had pointed twice that morning. In his pocket were two receipts and some crumbs.
+
+| Receipt | In the box | Together |
+|---|---|---:|
+| First | 1 apple cake, 1 pear cake | 10 coins |
+| Second | 2 apple cakes, 2 pear cakes | 20 coins |
+
+He wanted to know the price of an apple cake and the price of a pear cake, without asking. He was sure that he could find them out, for he had eliminated ginger that week. There were two unknowns and there were two receipts. What do the receipts say about the prices?
+
+![Figure 1. The two receipts. A is an apple cake, and P is a pear cake.](figs/01-en.svg)
+
+## Nought is nought
+
+Let $x$ be the price of an apple cake and $y$ the price of a pear cake. Oliver took away the first receipt two times from the second one. The apple cakes went, as they should. The pear cakes went too, which they should not. The coins also went.
+
+$$\left[\begin{array}{cc|c}1&1&10\\2&2&20\end{array}\right]\;\longrightarrow\;\left[\begin{array}{cc|c}1&1&10\\0&0&0\end{array}\right]$$
+
+The second row now said $0=0$. Oliver looked for his mistake, first on the paper and then under it. But there was none. The sentence $0=0$ is true. It only tells us nothing about cakes. The second box was the first box packed two times, so its receipt could only repeat the first receipt in a louder voice.
+
+Oliver did not give up. If two receipts were not enough, he would collect more. He bought another box with one apple cake and one pear cake, ate both, and wrote down $10$ coins. He did this four times. After eight cakes he had four new receipts, they were all alike, and he had to sit down.
+
+![Figure 2. Every new receipt for the same pair becomes a row of zeros. The rank stays 1.](figs/02-en.svg)
+
+A hundred such receipts would not help either. The number of receipts does not count. What counts is the rank, that is, the number of receipts that say something new. Here the rank is $1$.
+
+::: {.verse}
+**The Research of Oliver**
+
+| One apple and one pear: that's ten.
+|     He ate them, and he wrote it down.
+| He bought the very same again,
+|     The keenest scholar in the town.
+|
+| Again it's ten. Again he chewed.
+|     His notes grew long, his belt grew tight.
+| No man had ever eaten food
+|     So scientifically right.
+|
+| Eight cakes had gone. What had he learned?
+|     Not what they cost, the one, the other,
+| But that a fact, though four times earned,
+|     Is still one fact, and not another.
 :::
 
-The tea was cold.
+## All the answers at the same time
 
-It had been cold for an hour. Oliver sat in front of the form with his chin on his fists, and the form had eaten his second line.
+So there is only one equation left, $x+y=10$. If the pear cake costs $3$ coins, the apple cake costs $7$. If the pear cake costs $5$, the apple cake costs $5$. We may choose the price of the pear cake as we like, and then the price of the apple cake is fixed. An unknown that we may choose is called a **free variable**.
 
-It had begun so well. On the large receipt stood *2 buns and 2 tarts, 20 coins*. On the small one stood *1 bun and 1 tart, 10 coins*. That was two sorts and two notes, as he had said. He had put the small receipt on top and the large one below it, and then he had taken the first row twice away from the second. That is a fair step with a return ticket. And this was what he got.
+To show that we choose it, we give it a new letter, $t$. It stands for any number, and we call it a **parameter**. Then every answer has the form
 
-$$\left[\begin{array}{cc|c}1&1&10\\2&2&20\end{array}\right]\quad\longrightarrow\quad\left[\begin{array}{cc|c}1&1&10\\0&0&0\end{array}\right]$$
+$$y=t,\qquad x=10-t.$$
 
-"Nought buns and nought tarts cost nought coins," Alice read. "Well, yes."
+| We choose $t$ (pear) | Apple cake $10-t$ | First box | Second box |
+|---:|---:|---:|---:|
+| 0 | 10 | 10 | 20 |
+| 3 | 7 | 10 | 20 |
+| 5 | 5 | 10 | 20 |
+| 10 | 0 | 10 | 20 |
 
-"I did it wrong," said Oliver.
+There are infinitely many answers, but they are not just any numbers. Together they form a straight line. If the pear cake becomes one coin dearer, the apple cake becomes one coin cheaper. One short formula names them all, and this formula is the **general solution**. For a system like this one, the general solution is the complete answer. Whoever writes only "five and five" has picked one point of the line and has forgotten the rest.
 
-"No, *I* did it wrong," said Alice, for she had called out the numbers. She did it again. She took half the large receipt away from the small one, and then the small one had gone. She swapped the rows. She did it from right to left. She did it once with her eyes shut. Each time one row was left, and the other was swept clean like a plate.
+![Figure 3. Every point on the line is a price list that fits both receipts.](figs/03-en.svg)
 
-Percy bent over the form with his book under his arm. "The form is in order," he said. "Nought is nought. I have nothing against it."
+## Not a single answer, or one
 
-"But what does a bun cost?" asked the woman.
+Behind Oliver stood a lady with two receipts of her own. The first one was the same as his. On the second one, two apple cakes and two pear cakes cost $21$ coins. She also wanted to know the prices. Alice did the subtraction for her and got a last row that said $0=1$.
 
-Nobody answered. The flame of the lamp leaned to one side and stood up again.
+This is not the same as $0=0$. No price in the world makes nought equal to one. So no price list fits both receipts, and the system has **no solution**. That is an answer too, and a useful one: the baker has made a mistake in adding, or she has changed her prices between the two boxes. We learn it without knowing a single price.
 
-## Three witnesses
+A third customer had bought a different second box, with two apple cakes and only one pear cake, for $16$ coins. Here the last row became $-y=-4$. There is a pivot for each unknown, nothing is left to choose, and the only answer is $6$ coins for apple and $4$ for pear.
 
-On Thursday morning they went to the stall, because Percy held that one must see the scene. It stood on the corner behind the shop, and it smelled of warm sugar. The board above it was as white as milk. In front of it there was already a quarrel.
+| Second box | Last row after elimination | Solutions |
+|---|---|---|
+| 2 apple, 1 pear, 16 coins | $-y=-4$ | exactly one |
+| 2 apple, 2 pear, 20 coins | $0=0$ | infinitely many |
+| 2 apple, 2 pear, 21 coins | $0=1$ | none |
 
-"Five and five," said William the builder. "Ten coins, two things. What else can it be?"
+## Why never exactly two
 
-"Seven for the bun and three for the tart," said Eleanor, who edits the newspaper. "It was in the paper, on page four, and I read each page twice."
+None, one, or infinitely many: Oliver missed something in this list. He wished to discover a system with exactly two solutions, and he hoped that it would be named after him.
 
-"Six and four," said Thomas the postman. "I've had my breakfast here for eleven years."
+He took his two receipts again. Alice wrote a price list that fitted them, $7$ for apple and $3$ for pear. He wrote another one, $2$ and $8$. Two solutions! Now they only had to make sure that there was no third one.
 
-"And who remembers what he paid?" asked Percy, and he already had his pencil in his hand.
+The professor laid the two lists beside each other and took the middle of the prices: $4.5$ for apple and $5.5$ for pear. This list fitted too. It could not be different. With the list of Alice each box costs the right sum, and with the list of Oliver it costs the same right sum. If every price is mixed half and half from both lists, then the sum of the box is also mixed half and half from both sums. But both sums are $10$, and half of ten and half of ten is ten.
 
-It turned out that all three always bought a bun and a tart together, gave ten coins, and did not think any further.
+![Figure 4. Two price lists that fit, and the list in the middle. It fits too.](figs/04-en.svg)
 
-![Figure 1. Three witnesses and an empty board. Each of them has a price for the bun and a price for the tart, and each of them is quite sure.](figs/1-stall.svg)
+The same is true for a mixture of one third and two thirds, and for every other mixture of the two. So if a linear system has two solutions, it also has the whole line through them. The system named after Oliver does not exist. This holds only for linear equations. The equation $x^2=9$ has exactly two solutions, $3$ and $-3$.
 
-"Three witnesses, three statements," said Percy. "In chapter eleven it was the same. Two of them were lying, and the third one was the gardener."
+## Who is free?
 
-"Then let's see who is lying," said Oliver. "We've got the receipts."
+The baker had watched them for some time. She now packed a box that was meant kindly, with a third kind of cake in it, the plum cake. One apple, one pear and one plum cake cost $15$ coins. She packed another box with one apple, one pear and two plum cakes, and it cost $20$. Let $z$ be the price of a plum cake.
 
-He laid them on the counter of the stall, between the buns and the tarts, and he smoothed them out with his thumb. How do you find the liar with these two receipts? Which of the three prices is the right one? Try it before you read on.
+Oliver already knew how it would end. There were three unknowns and two equations, so the last unknown would be free, and he wrote $z=t$ before he had even begun. Then he subtracted, and the second row said $z=5$. The plum cake was not free at all.
 
-::: {.play #endless}
-![](figs/play-still.svg)
+![Figure 5. Pivots in columns 1 and 3. The second column has no pivot, so the pear cake is free.](figs/05-en.svg)
 
-**The two receipts.** Each line is one receipt. Push the slider, and a pair of prices walks along the first line. The green dots stay behind wherever both receipts agree. Then take another second receipt and search again. How many answers can you find? On paper, draw a line through all pairs with the sum 10 and mark on it what the second receipt allows.
+The staircase has a long step here. Under the second column there is no pivot. The rule is this: an unknown whose column has a pivot is fixed by a row, as soon as the free ones are chosen. An unknown whose column has no pivot is free, for there is no row that could fix it. So here $y=t$ is free, $z=5$, and $x=15-t-5=10-t$. In one line this is
+
+$$\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}10\\0\\5\end{pmatrix}+t\begin{pmatrix}-1\\1\\0\end{pmatrix}.$$
+
+The first column is one answer, the one with $t=0$. The second column says how we slide from this answer to all the others: apple one coin down, pear one coin up, plum stays.
+
+Each unknown has either a pivot or freedom. So with $n$ unknowns and rank $r$ there are $n-r$ free ones, provided that there is an answer at all. Here this is $3-2=1$. From this a useful fact follows. If there are fewer equations than unknowns, there cannot be a pivot for each unknown, and then there is never exactly one answer.
+
+## What the world cuts off
+
+The formula also accepts $t=12$. Then the pear cake costs $12$ coins and the apple cake minus $2$, and the baker would have to pay everybody who took one. She said that this was out of the question. Prices must not be below zero, so $t$ lies between $0$ and $10$. The endless line becomes a piece with two ends. And if there are no half coins, only eleven price lists remain.
+
+![Figure 6. The prices must not be below zero, and there are only whole coins. Eleven points remain.](figs/06-en.svg)
+
+These conditions are not in the equations. We add them at the end, because we know what the letters mean. Freedom of this kind is useful, too. An engineer who finds a free variable in a plan may choose it as he likes, for example so that the thing becomes cheap or light.
+
+## The road so far
+
+![Figure 7. What the staircase tells us. First look for a contradiction, then count the pivots.](figs/07-en.svg)
+
+::: {.verse}
+**Look at the Last Row**
+
+| If nought is one, then go back home:
+|     No list of prices fits.
+| If nought is nought, then let it be,
+|     And count the stairs, my wits.
+|
+| Each unknown has a stair to hold
+|     Or freedom, one of two.
+| The free ones may be what you like.
+|     The rest depend on you.
 :::
 
-Oliver tried William first. One bun and one tart made ten, and two of each made twenty. That was right. So William was not the liar. He tried Eleanor. Seven and three made ten, and fourteen and six made twenty. He tried Thomas, and it was the same.
+Oliver could have collected receipts for the pair until winter. What he needed was a receipt that did *not* follow from the first one. A single apple cake was enough. So Alice went to the stall and asked what an apple cake cost. Six, said the baker. She was astonished that nobody had asked her before.
 
-"They're all telling the truth," said Percy, and he sounded a little hurt.
-
-"No," said Oliver. He had taken the two receipts in his hand, and he laid the small one on the large one, and then beside it, and then on it again. "They're all telling the *same*. And the receipts are too. Look. Here somebody has bought one of each. And there somebody has bought one of each, and then he came back and did it again. That's not two receipts. That's one receipt, and it has been said twice!"
-
-"So I didn't do anything wrong?" asked Alice.
-
-"You did everything right. That's what the noughts were trying to tell us. The first receipt already knew what the second one said, and when you take away what you already know, nothing is left." He turned to Percy. "It's like two witnesses, and then it turns out that one of them has only heard it from the other."
-
-Percy crossed something out in his notebook. "One witness," he said.
-
-"And one witness isn't enough for two sorts," said Oliver. "If the bun costs six, the tart costs four. If the bun costs six and a half, the tart costs three and a half. You can choose whatever you like for the bun, and then there's always a tart that goes with it."
-
-"Whatever I like?" asked the woman. "Twelve as well?"
-
-"Then the tart costs two coins less than nothing," said Oliver, and he thought about it. "I'd like twenty tarts, please."
-
-## The change that nobody notices
-
-Alice had said nothing for a while. She had sat down on an upturned box and drawn a line on squared paper. There were all the pairs that make ten together, and she had put a dot on it for each witness.
-
-"They're standing in a queue," she said. "And it's always the same step from one to the next. One coin more for the bun, one coin less for the tart. Neither of the receipts notices anything."
-
-"What does that step cost?" asked the professor. He had bought a bun, and he had paid for it with a coin of chocolate until the matter was cleared up.
-
-"Nothing. Plus one and minus one. It's a change that costs nought on every receipt."
-
-"And if you know one answer, and all the changes that cost nought?"
-
-Alice laid her pencil on the dot of the postman and pushed it up along the line, and then down.
-
-"Then I know all of them," she said. "I only need *one* that fits. It doesn't matter which one. All the others are that one, plus something that nobody notices."
-
-![Figure 2. Below, the changes that cost nought. They lie on a line through the point 0, 0. Above, the same line has been pushed to the postman's price, and it goes through all three witnesses.](figs/2-line.svg)
-
-"But perhaps there are only a few of them," said Oliver, who does not like it when there are more things than one can count. "Three, for example. Or two. There must be a question that has exactly two answers."
-
-"With such receipts?" asked the professor.
-
-"I bet there is."
-
-"What do you bet?"
-
-Oliver looked at Alice. She was looking at his hands, which were still a little wrinkled from the washing-up. "Nothing," he said. "I just say so."
-
-"Then give me your two answers."
-
-"Six and four. Seven and three."
-
-"Halfway between them," said the professor.
-
-Oliver calculated. Six and a half, three and a half. It fitted. He looked at it as one looks at a guest who has not been invited. Then he saw what was coming, because between six and a half and seven there was also something halfway, and it would never end. "If two of them fit," he said slowly, "then the step from one to the other costs nought. And then half a step costs nought too. And ten steps. As soon as there are two, there are endlessly many."
-
-"So how many answers can there be?"
-
-"One," said Oliver. "Or endlessly many. But not two, and not a thousand." He blew out his cheeks. "That's the oddest thing I've found out all week."
-
-## The third witness
-
-It was at this moment that a man in a hurry came round the corner. He was waving a piece of paper.
-
-"You're looking for receipts?" he called. "Here! From Friday! Two buns, two tarts, *twenty-one* coins!"
-
-Percy took it with two fingers and filled in the form on his knee. He took the small receipt twice away from the new one. On the left stood nought and nought. On the right stood one.
-
-"Nought equals one," said Percy, and for the first time that week he looked happy. "Now somebody *is* lying."
-
-They tried William, and he did not fit. They tried Eleanor and Thomas and twelve and minus two. They pushed the pencil along the whole queue, and there was nobody in it who would have paid twenty-one coins for twenty coins' worth of cake. The new line ran beside the old one, always at the same distance, and never touched it.
-
-![Figure 3. Three fates of two receipts. The lines cross in one point, or they run side by side and never meet, or they lie on each other.](figs/3-fates.svg)
-
-"One answer, none, or endlessly many," said Alice. "Those are all the fates there are."
-
-"And this one has none," said Oliver. "What do we do with a question that has no answer?"
-
-"One asks who has put it," said the professor. He held the receipt against the sun. Below the tarts there was a third line in ink, and the rain had washed it as pale as breath. It said: *1 paper bag, 1.*
-
-"Oh yes," said the man. "I had a bag."
-
-So nobody had lied. There had only been a third sort, and nobody had thought of it. Percy put his pencil away. He did not look quite so happy any more, but he wrote it down all the same.
-
-"And what do I put on my board now?" asked the woman.
-
-"What you like," said Oliver. "It's the first time that I can say that and it's *mathematics*. You choose the bun, and the tart follows. Nobody who has bought one of each can complain."
-
-She thought it over. She looked at the children who were standing at the stall, and who always counted their coins for the tarts. Then she took the chalk and wrote: *Bun 7. Tart 3.*
-
-"Before the rain it was six and four, by the way," she said.
-
-It became very quiet on the corner.
-
-"You *knew* that?" asked Percy.
-
-"Of course I knew. It's my stall. But you never asked me. You only asked the receipts."
-
-Thomas ate his bun and said nothing, and one could see how much it cost him.
+Thus the pear cake costs $4$ coins, and all of Oliver's receipts are right. But Alice kept thinking about the second column of the formula, one coin down and one coin up. When you slide like this, the prices change, and still not one box becomes dearer or cheaper. Where does such a direction come from, and can one find it without the receipts?
 
 ## The mathematical secret
 
-After elimination, each system of linear equations shows its fate. One only has to look at the last table.
+> Bring $[A\mid\mathbf b]$ to echelon form. Let $n$ be the number of unknowns and $r$ the rank of $A$.
+>
+> **No solution:** there is a row $0=c$ with $c\ne0$.
+>
+> **Exactly one solution:** there is no such row, and $r=n$.
+>
+> **Infinitely many solutions:** there is no such row, and $r<n$. The $n-r$ unknowns whose columns have no pivot are **free variables**. The other unknowns are expressed by them, and this is the **general solution**.
+>
+> **Never exactly two:** if $A\mathbf p=\mathbf b$ and $A\mathbf q=\mathbf b$, then for each number $t$
+>
+> $$A\big((1-t)\mathbf p+t\mathbf q\big)=(1-t)\mathbf b+t\mathbf b=\mathbf b.$$
 
-| What the last table shows | How many solutions |
-|---|---|
-| A row that says $0=1$ | None |
-| No such row, and a leading 1 in the column of each unknown | Exactly one |
-| No such row, and an unknown without a leading 1 | Infinitely many |
+The sign $<$ means "is less than". Here $\mathbf p$ and $\mathbf q$ are two price lists. With $t=0$ the mixture is $\mathbf p$, with $t=1$ it is $\mathbf q$, and with $t=\tfrac12$ it is the list in the middle.
 
-An unknown without a leading 1 is called **free**. One may choose it, and the others follow. For the buns, $x+y=10$ is all that is left. If we choose $y=t$, then $x=10-t$. Alice starts at the postman's price and writes the same line like this:
+## Alice's notebook
 
-$$\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}6\\4\end{bmatrix}+t\begin{bmatrix}1\\-1\end{bmatrix}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Row $0=0$ | The same box packed two times | Notice that a fact is only repeated |
+| Row $0=1$ | 20 coins and 21 coins for the same box | Find a contradiction before you calculate on |
+| Free variable | A column without a stair | See what we may choose |
+| General solution | One price list, and a slide along the line | Name infinitely many answers in one line |
+| None, one, or infinitely many | The mixture of two good lists is a good list | Know which results are possible at all |
+| Conditions from the world | Eleven whole points on a piece of line | Throw out answers that make no sense |
 
-The first part is **one** solution, no matter which. It is called a **particular solution**. The second part contains **all** solutions of the system in which each right-hand side has been replaced by nought. These are the changes that nobody notices, and that system is called **homogeneous**.
+## Think about it
 
-**Theorem.** If a system has a solution, then its solutions are exactly the sums of one particular solution and each solution of the homogeneous system.
+1. Find the general solution of $x+2y=8$, $3x+6y=24$. Which answer has $y=3$?
+2. The staircase of a system with four unknowns is $x_1+2x_2+x_4=4$ and $x_3+3x_4=5$. Which unknowns are free, and what are the others?
+3. A friend says that his linear system has exactly seven solutions. What do you answer him?
 
-The reason fits on a receipt. If two baskets cost the same, their difference costs nought. And if one adds something that costs nought, the price does not change. That is also why there are never exactly two answers, for a change that costs nought still costs nought when one takes it ten times or half a time.
-
-A row of noughts, by the way, does no harm and does not promise anything. It only says that one equation was superfluous. Whether there are many answers is decided by the free unknowns.
-
-You will meet this sentence again and again: *one answer, plus everything that nobody notices.* Whoever integrates a function finds one antiderivative and adds a constant. Whoever calculates a swing that is pushed finds one motion and adds all the motions of the swing without a push. It is the same theorem each time, and only the cakes are different.
-
-## Try it at home: the strip of paper
-
-Cut a strip of paper 10 centimetres long. With one cut, wherever you like, you get two pieces. The left one is the price of a bun, and the right one is the price of a tart. Each cut fits the small receipt, because the two pieces always make 10.
-
-Now make a second strip and cut it in the same place. Lay all four pieces in a row. They make 20, wherever you have cut. So the large receipt is right for each cut, and it tells you nothing. Then lay down only two left pieces and one right one, and search for the cut for which they make exactly 16. There is only one. And if somebody asks for a cut for which all four pieces make 21, give them the scissors and wish them good luck.
-
-## Puzzles
-
-1. *1 candle and 2 boxes of matches cost 5 coins. 3 candles and 6 boxes of matches cost 15 coins.* Write down all solutions. How many are there if each price is a whole number of coins and nothing is free of charge? Does this contradict Oliver, who says that there are never exactly two?
-2. The small receipt says *1 bun and 1 tart, 10 coins*. On a second one it says *3 buns and 3 tarts*, and the sum cannot be read. For which sum are there endlessly many answers, and for which none? Can there be exactly one?
-3. A form ends with this table. What are all the solutions? Find one of them that has no nought in it.
-
-$$\left[\begin{array}{ccc|c}1&0&2&5\\0&1&-1&3\\0&0&0&0\end{array}\right]$$
-
-::: answers
-**1.** The second receipt is three times the first. If a box of matches costs $t$ coins, a candle costs $5-2t$. In whole coins there are two answers, 3 and 1 or 1 and 2. That does not contradict Oliver, because halfway between them, at 2 and 1.5 coins, there is a third one, and it only fails because nobody can pay with half a coin. **2.** For 30 there are endlessly many, and for each other sum there are none. There is never exactly one, because the change of plus one and minus one costs nought on both receipts. **3.** The third unknown is free. With $z=t$ we have $x=5-2t$ and $y=3+t$. For $t=1$ we get 3, 4 and 1.
+::: {.answers}
+**Answers.** 1. The second row becomes $0=0$. With $y=t$ we get $x=8-2t$. For $y=3$ this is $x=2$. 2. The pivots are in columns 1 and 3, so $x_2=s$ and $x_4=t$ are free. Then $x_3=5-3t$ and $x_1=4-2s-t$. 3. He should look again. Two solutions are enough to get the whole line through them, so seven solutions are never alone. Perhaps he has only counted whole numbers.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Coins cannot be cut. If a price has to be a whole number and must not be below nought, then there are not endlessly many prices for a bun and a tart, but eleven, from 0 and 10 up to 10 and 0. The theorem speaks of all numbers with fractions, and of prices below nought as well. And there are strange worlds in which one counts only with 0 and 1, and there a system can have exactly two solutions. Also, real receipts seldom contradict each other so politely. With measured numbers two lines are hardly ever exactly parallel, and that will still give Percy a bad hour on Saturday.
+**A hundred birds for a hundred coins.** In the fifth century, Zhang Qiujian in China asked this question. A cock costs five coins, a hen costs three, and three chicks together cost one. For exactly a hundred coins you buy exactly a hundred birds. There are three unknowns and only two equations, so one unknown is free. But birds are whole, and only three answers have all three kinds: 4 cocks, 18 hens, 78 chicks; or 8, 11 and 81; or 12, 4 and 84. The book gives all three. We do not know whether he had a method.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Zhang Qiujian", MacTutor.*
 
-In the evening the professor's chocolate coin was lying on the counter of the stall, and the woman gave him three real ones back for it, because she did not have it any smaller.
+**Two equations that are one.** People had long believed that $n$ equations are always enough for $n$ unknowns. In a paper that appeared in 1748, Leonhard Euler gave a small example against this: $3x-2y=5$ and $4y=6x-10$. The second equation is only the first one, doubled and arranged differently. He needed this for a puzzle about curves that was called the paradox of Cramer. Oliver needed eight cakes for it.
 
-::: verse
-| Say it once or say it twice,
-| That alone won't fix the price.
-| Find one answer, then add nought
-| In all the ways it can be bought.
-:::
-
-"A change that nobody notices," said Edmund. He had come down to the landing without his apron, and that was a bad sign. "Can one do that with other things too? Not with prices. With *things*?"
-
-"What kind of things?" asked Alice.
-
-"Things in a basket." He rubbed his nose. "I've packed the gift baskets for the market. Each one is weighed, counted and sealed, and it's on the label what's in there. How many things, how heavy and how dear. And now I've counted the jam."
-
-"And?"
-
-"And I've promised more jam than there is," said Edmund.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · One hundred fowls**
-
-A Chinese textbook of the fifth century, by Zhang Qiujian, asks this. A cockerel costs 5 qian, a hen 3 qian, and three chickens cost 1 qian. Somebody buys 100 fowls for 100 qian. How many of each are there? Three unknowns and two equations leave one of them free, but fowls come whole. Zhang gives three answers: 4, 18 and 78, or 8, 11 and 81, or 12, 4 and 84. We do not know if he had a method or tried it out. From the year 656 his book was a text for the imperial examinations.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Zhang Qiujian", MacTutor, 2003.*
-:::
-
-::: card
-**How it happened · Nine points and a letter**
-
-On 30 September 1744 Gabriel Cramer wrote to Leonhard Euler about something that he could not explain. Nine points determine a curve of the third order. But two such curves can cross in nine points. So which of the two do these nine points determine? Euler answered with an article that was printed in 1748. One of his examples was as small as a receipt: $3x-2y=5$ and $4y=6x-10$. These are two equations, but they say the same thing. Nine equations can do that too, and then they do not determine one curve, but infinitely many.
-
-*Source: E. Sandifer, "Cramer's Paradox", How Euler Did It, MAA, August 2004.*
-:::
-
-::: links
-**Next tale:** 2.5, *The Secret of Nought*, where three jars of jam disappear and no label notices.
-
-**Look back:** 2.1, *Two Ways to See One Secret*. There two lines crossed in one point. Here they do what they like.
-
-**A postcard from the station C33** (Integer Programming): *"Dear Oliver, endlessly many answers? With us half a coin is not allowed, so there are eleven. We have counted them twice. It took a whole day. Edmund & Sons, Whole Number Branch."*
-
-**A postcard from the station S2** (Adding and Subtracting): *"Dear Alice, we carry apples from one basket to the other all day long, and in the evening there are as many as before. Is that a science now? Edmund & Sons, Two Baskets Branch."*
-
-**In the Math3 Handbook:** A1, section 2.4, theorem `thm:solution-structure` and corollary `cor:three-cases`.
-:::
+*Source: E. Sandifer, "Cramer's Paradox", How Euler Did It, Mathematical Association of America, August 2004.*
