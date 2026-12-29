@@ -1,266 +1,206 @@
 ---
-title: The Two Giants and the Statue
+title: Two Giants Pull the Ropes
+form: 2
 ---
 
-::: sofar
-**The story so far.** Euclid the cat has crossed the river and walked into a locked garden, in between the bars of its gate. From Saturday noon no rowing boat may go out. This morning, Tuesday, Oliver and Alice took him a fish. He came down the path, ate it on his own side of the bars, and went back up. After dark a lamp goes on and off behind the wall. There is only one place that is high enough to look over, and somebody made of stone is standing on it.
+The shouting in the square came from Boris and Magnus, the two strongest men of the village, whom everybody called the giants. Boris was dark and wore blue. Magnus was fair, wore orange, and had a moustache that he combed before anything important. They had promised to move the statue in the middle of the square to a drier place. It was a statue of somebody famous, but the rain had washed away the name, and now nobody could say how famous.
+
+Each giant had tied a rope to the statue. Each pulled with a strength of 1,000 newtons. The newton is the unit for pushes and pulls, and with 1,000 newtons a person can hold up a load of about 100 kilograms. A card on the base said that the statue would slide if the pull was more than 1,700 newtons. Oliver read the card, added 1,000 and 1,000, and told everybody to stand back.
+
+But the statue did not slide. Boris pulled to the east, as he had always done. Magnus pulled to the west, because he did not care to stand behind Boris. They had pulled like this since breakfast, and a pigeon was asleep on the statue's hat.
+
+![Figure 1. Two strong pulls in opposite directions.](figs/01-en.svg)
+
+::: {.verse}
+**The Pigeon on the Hat**
+
+| Big Boris took a rope and pulled
+|     As strongly as he could.
+| Big Magnus pulled the other way,
+|     And there the statue stood.
+|
+| They pulled through breakfast, pulled through lunch,
+|     Their faces both turned red.
+| The pigeon on the statue's hat
+|     Put one wing round its head.
+|
+| "I am as strong as you!" cried one.
+|     The other cried, "I know!"
+| And since the two were just as strong,
+|     The statue did not go.
+|
+| So if you have a friend to help
+|     And something big to shift,
+| First find out which way he will pull,
+|     Then thank him for the gift.
 :::
 
-The statue had been standing on a sledge for eleven years.
+"They are not lazy," said Oliver, "so where has all that strength gone?"
 
-It was a statue of one of the First Surveyors, who laid the old roads of this country before there were maps to lay them on. He wore a long stone cloak and held a measuring rod. The wind and the salt had taken his name away. He stood at the end of the quay, on the old watch platform, and there he stood in the one corner that was any use. On the far bank, behind the wall, there is a row of poplars, and in that row there is one gap. From this corner you look through the gap into the garden. From anywhere else you look at a poplar.
+## East goes with east
 
-"Then we only have to look past him," said Oliver.
+A pull has a strength and a direction. So it is a vector: an arrow that we can also write as a list of numbers. As at the river, the first entry says how much goes to the east, and the second says how much goes to the north. Boris pulled with $(1000,0)$. Magnus pulled with $(-1000,0)$, because west is the opposite of east.
 
-They looked past him on the left and saw poplars. They looked past him on the right and saw cloak. So Oliver climbed onto his shoulders, and for four seconds he saw a great deal.
+To **add** two vectors, we add the first entries, and then we add the second entries. We do so because the east in one rope can join only the east in the other rope. A pull to the east never turns into a pull to the north. For the two giants:
 
-"Nobody climbs on my statue!" said a large voice below. It was Sorrel, the harbour master.
+$$(1000,0)+(-1000,0)=(0,0)$$
 
-"What did you see?" whispered Alice, when he was down again.
+This is the **zero vector**, and we write it as $\mathbf 0$. No strength had gone away. Both ropes were as tight as before, but the sum of the two pulls was zero, and a statue obeys the sum.
 
-"Green," said Oliver. "May we move him, then?"
+Smaller numbers show better what happens. Alice took $\mathbf a=(3,1)$ and $\mathbf b=(1,2)$:
 
-Sorrel thought about it. She had notices about rowing, swimming, shouting and the drying of socks. "I have no notice about that," she said at last. "But for him you need Boris and Magnus. And you won't get them."
+$$\mathbf a+\mathbf b=(3+1,\ 1+2)=(4,\ 3)$$
 
-![Figure 1. The First Surveyor on his sledge. The two men who can move him are not on speaking terms.](figs/1-statue.svg)
+She drew $\mathbf a$ first, and then she drew $\mathbf b$ from the tip of $\mathbf a$. An arrow may start anywhere, so this was allowed. The two together end at $(4,3)$. Then she tried it the other way round, with $\mathbf b$ first and $\mathbf a$ after it. She came to the same end, because $3+1$ and $1+3$ are the same number.
 
-## Eleven years
+![Figure 2. Two ways round, and one end. The sum is the diagonal of the parallelogram.](figs/02-en.svg)
 
-Boris and Magnus were the two strongest men in the village, and everybody called them the giants. They had once been friends. Then the village had asked them to move the statue out of his corner and onto the stone base in the middle of the platform, because it wanted to put a bench in the corner. They got him onto the sledge. Now from the corner the base lies as far to the east as it lies to the north. So Boris took a rope and went east, and Magnus took a rope and went north, and that was fair. They pulled until the evening. The statue did not move by the width of a finger. The next morning they did not say good morning.
+The two ways enclose a parallelogram, and the sum is the diagonal that starts where both arrows start. The boat of yesterday had done just this. The river gave $(1,0)$, the oars gave $(0,2)$, and the boat went along the diagonal $(1,2)$.
 
-Oliver found Boris behind a stack of planks.
+## How much are 1,000 and 1,000?
 
-"He didn't pull," said Boris. "I can pull with a thousand newtons. So can he, on any other day. A thousand and a thousand is two thousand. The sledge starts at seventeen hundred, Sorrel had measured it with the winch. So what must it do?"
+Professor Abel asked the giants to begin again, this time both to the east. The statue moved at once. Then he asked Magnus to walk slowly round to the north with his rope, while Boris stayed where he was, and Alice wrote down what the two arrows gave.
 
-"It must move," said Oliver.
+| Angle between the ropes | Boris | Magnus | Sum | Length of the sum | Does the statue slide? |
+|---:|---|---|---|---:|---|
+| 0° | $(1000,0)$ | $(1000,0)$ | $(2000,0)$ | 2,000 | yes |
+| 60° | $(1000,0)$ | $(500,866)$ | $(1500,866)$ | 1,732 | yes |
+| 90° | $(1000,0)$ | $(0,1000)$ | $(1000,1000)$ | 1,414 | no |
+| 120° | $(1000,0)$ | $(-500,866)$ | $(500,866)$ | 1,000 | no |
+| 180° | $(1000,0)$ | $(-1000,0)$ | $(0,0)$ | 0 | no |
 
-"It must move. And it didn't. And I know that *I* pulled."
+The length comes from the rule of Pythagoras, as before. At a right angle, for example, it is $\sqrt{1000^2+1000^2}\approx1414$.
 
-Alice had found Magnus at the other end of the village. He told her the same story, down to the last word. Only the names had changed places.
+![Figure 3. The same two strengths at five angles. The thick arrow is the sum.](figs/03-en.svg)
 
-"I've been through the arithmetic," said Oliver, when they met on the quay. "A thousand and a thousand *is* two thousand. There is nothing wrong with it. So one of them is lying."
+So Oliver's 2,000 was right in one case only, when both ropes point in the same direction. In all other cases the length of the sum is smaller than the sum of the lengths. Figure 2 shows why. The way along $\mathbf a$ and then along $\mathbf b$ has a corner in it. The sum goes straight to the same end, and a straight way is shorter than a way with a corner. At 120° the three arrows are equally long, and two giants are worth exactly one. Magnus thought about this for some time. Then he offered to go home.
 
-"Or nobody is," said Alice, "and then it's a much better puzzle."
+## The same arrow, but more of it
 
-## Three dials
+If two pulls are the same arrow $\mathbf a=(3,1)$, their sum is $(3+3,\ 1+1)=(6,2)$. This is called $2\mathbf a$. In general, to **multiply** a vector by a number, we multiply each entry by this number. The arrow then changes its length and keeps its line:
 
-A rope dial is a brass box with a strong spring inside and a hand on the front. You tie it into a rope, and the hand shows how hard the rope is pulled. Sorrel had three of them, for testing the ropes of ships.
+$$2\mathbf a=(6,2),\qquad \tfrac12\mathbf a=(1.5,\ 0.5),\qquad -\mathbf a=(-3,-1)$$
 
-Getting the giants to come was easier than anybody had thought. Alice told Boris that Magnus would be there at four o'clock to prove that he had pulled. Oliver told Magnus the same thing about Boris. At a quarter to four both of them were there, with clean collars. So was half the village. The professor had brought his folding chair.
+![Figure 4. Multiples of one arrow. All of them lie on the dashed line, and some are drawn a little beside it so that we can see them. The minus sign turns the arrow round.](figs/04-en.svg)
 
-They tied both ropes to one iron ring, and the ring to the sledge. One dial went into the rope of Boris and one into the rope of Magnus. The third one was left over, and Alice did not like to leave a thing in its box. She put it between the ring and the sledge.
+The number in front is a **scalar**, because it changes the scale of the arrow. With $2$ the arrow becomes twice as long. With $\tfrac12$ it becomes half as long. With a negative number it also turns to the opposite direction. With $0$ nothing is left but $\mathbf 0$, the only vector that has the length 0 and no direction.
 
-Boris went east. Magnus went north. On the head of the statue sat a gull.
+The professor knew the zero vector well. Every Sunday he walked ten kilometres round the village and came back to his own front door. If one adds all the moves of this walk, the sum is $\mathbf 0$. His feet did not agree, for a sum of moves tells us only where the walk ends, and not how long it was.
 
-"Pull!" shouted Sorrel.
+## The missing rope
 
-The ropes sang. "Boris, one thousand!" called Oliver. The village murmured, and Magnus turned his head. "Magnus, one thousand!" called Alice, and Boris turned his. It was the first time in eleven years that they had looked at each other.
+The statue was still not in its place. The drier corner of the square was more to the north, and Alice measured the direction. The sum of the ropes, she said, must be $\mathbf w=(4,3)$, where 1 stands for 400 newtons. Boris had taken off his jacket and was already pulling with $\mathbf a=(3,1)$. What was left for Magnus?
 
-The statue stood where it was.
+We look for the arrow that brings us from $\mathbf a$ to $\mathbf w$. It is the **difference** $\mathbf w-\mathbf a$, and we find it entry by entry:
 
-"So you did pull," said Boris, to a paving stone quite near Magnus.
+$$\mathbf w-\mathbf a=(4-3,\ 3-1)=(1,\ 2)$$
 
-"So did you," said Magnus, to another one.
+![Figure 5. The difference is the missing arrow. It starts at the tip of a and ends at the tip of w.](figs/05-en.svg)
 
-That would have been the end of the matter, if somebody had told the statue. "But then where *is* it all?" asked Oliver. "A thousand goes in here, and a thousand goes in there!" He ran to the third dial, and he read it twice.
+This is once more the tip minus the tail. We can check it with a sum: $(3,1)+(1,2)=(4,3)$. So nobody has to guess the second rope if the goal and the first rope are known. The sum $(4,3)$ has the length $\sqrt{4^2+3^2}=5$, which is 2,000 newtons. That was more than the 1,700 on the card. The statue slid to its new place, and the pigeon woke up and complained.
 
-"One thousand four hundred and fourteen," he said. "Somebody is stealing newtons. Five hundred and eighty-six of them."
+## The rules that nobody has to learn
 
-He looked for the thief under the sledge. He looked behind the cloak. Then he and Alice took hold of the ring themselves and pulled towards the middle until their shoes slid. The hand went up to 1,560. It was an honest pull, and the gull shut one eye.
+Oliver was afraid that arrows would bring a new set of rules with them. They bring the old ones:
 
-![Figure 2. What the gull saw. Two thousand newtons go into the ring, and 1,414 come out at the sledge.](figs/2-dials.svg)
+| Rule | In words |
+|---|---|
+| $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ | The order of two arrows does not matter |
+| $(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$ | With three arrows, it does not matter which two we join first |
+| $\mathbf u+\mathbf 0=\mathbf u$ and $\mathbf u+(-\mathbf u)=\mathbf 0$ | Nothing changes nothing, and there and back is nothing |
+| $c(\mathbf u+\mathbf v)=c\mathbf u+c\mathbf v$ | Stretch the sum, or stretch the parts and then add |
+| $(c+d)\mathbf u=c\mathbf u+d\mathbf u$ | Two of an arrow and three of it are five of it |
+| $c(d\mathbf u)=(cd)\mathbf u$ and $1\mathbf u=\mathbf u$ | Twice three times an arrow is six times the arrow |
 
-## Twenty stones and fourteen
+The reason is the same in every line. An entry is a number, and numbers have obeyed these rules since we first met them. Look at the first entries alone, and each line of the table is a rule for numbers. The same is true for the second entries.
 
-The giants sat down to rest, each at the end of his own rope. Oliver could never sit when something was missing. He walked from the ring along the rope of Boris, and since the platform was paved with square stones, he counted them. It was ten stones long. There he turned to the left and walked on beside nothing at all, north, as Magnus had pulled, another ten. He was thinking about thieves.
+Two things are not in the table. We cannot add a list of two numbers and a list of three, such as $(1,2)$ and $(1,2,2)$, because the last number has no partner. And there is no rule here that multiplies one arrow by another. Tale 1.4 will find something to do with two arrows, and its result is not an arrow.
 
-Then he stopped, and he looked back at the ring.
+People add arrows wherever two things act on a third at the same time:
 
-"Professor? How far have I walked?"
+| What moves | One arrow | The other arrow |
+|---|---|---|
+| A boat | Its oars | The river |
+| An aeroplane | Its flight through the air | The wind |
+| A ship in a harbour | The first tug | The second tug |
 
-"Twenty stones," said the professor. "One sees very well from this chair."
+And how much are 1,000 and 1,000? For two arrows of these lengths the answer can be anything from 0 to 2,000. The angle between them decides.
 
-"And how far away am I?"
+## The road so far
 
-The professor did not say. He reached under the chair, where his fishing rod lay, and held out the end of the line.
+![Figure 6. From a tight rope to the sum of two arrows.](figs/06-en.svg)
 
-Oliver pulled the line tight from the ring to his shoes, straight across everything. Then he laid it along the paving and counted again. It was fourteen stones long, and a little more.
+In the evening the giants sat on the empty base and shared a pie. Alice sat between them and read them what she had written:
 
-"One stone is a hundred newtons," he said slowly. "Ten stones for Boris, that way. Ten for Magnus, *that* way. And I added them as if they were fish." He hit himself on the forehead. "It's yesterday! It's the river again! Two metres from me and one from the river, and it wasn't three!"
+::: {.verse}
+**How to Add an Arrow**
 
-"Then nobody has stolen anything," said Alice. "You've just gone the long way round." She wanted to be sure, so she walked it too, but first the ten stones of Magnus to the north and then the ten of Boris to the east. She came to stand on Oliver's foot.
-
-"The same stone," she said. "So it doesn't matter who begins."
-
-![Figure 3. Ten stones east and ten stones north, in either order. The straight way is only fourteen stones and a bit.](figs/3-stones.svg)
-
-"A thousand and a thousand is always two thousand," said Boris. He had been certain of it for eleven years, and he did not want to give it up in one afternoon.
-
-"For numbers, always," said the professor. "But a pull goes somewhere. You have to add the arrows."
-
-Oliver was already writing it into his notebook, east first and north second, in hundreds of newtons:
-
-$$(10,0)+(0,10)=(10,10)$$
-
-"East goes to east," he said, "and north goes to north. They only add up with their own kind."
-
-## Where you stand
-
-"Then I shall pull harder," said Boris.
-
-"Then I shall pull harder," said Magnus, at the same moment. But they had both shown the whole village what they could do, and it was a thousand.
-
-Oliver was not listening. He had laid the rope of Magnus on the paving in the place where he had walked, so that it began where the rope of Boris ended. Now he held its other end in his hand. It was ten stones long, and he could not change that. But he could walk about with it.
-
-He walked a little to the east. The end of the rope drew a piece of a circle. He looked back at the ring, and it was farther away than before. He walked on, and it was farther still. Then he turned round and went the other way, past the north and on to the west, and the ring came nearer and nearer until he trod on it.
-
-"It's not how hard they pull," he said. "It's where they *stand*."
-
-![Figure 4. The second rope is always ten stones long, but its end can be anywhere on the circle. The number is the distance from the ring, in newtons.](figs/4-swing.svg)
-
-"Side by side makes the whole two thousand," said Alice, "and back to back makes nothing."
-
-"Nothing at all," said Oliver. "Two strong people can work as hard as they can, all day long, and there's nothing to show for it."
-
-"That does not only happen with statues," said the professor.
-
-"So they just have to stand together!" cried Oliver.
-
-There was a silence. Boris looked at the sea. Magnus looked at the lighthouse.
-
-"How close?" asked Boris after a time.
-
-"Is it necessary?" asked Magnus.
-
-The sledge starts at 1,700. How close do they have to come? Try it before you read on.
-
-::: {.play #giants}
-![](figs/play-still.svg)
-
-**The watch platform.** Take hold of a giant and walk him round. The dial shows what arrives at the sledge, and the sledge slides if it is 1,700 or more. It goes the way of the green arrow. Bring it to the stone base. On paper, take squared paper with one square for a hundred newtons, and cut two strips that are ten squares long. The first strip begins at the ring. The second one begins where the first one ends. Measure from the ring to the end.
+| East goes to east and north to north,
+|     For each must keep its own.
+| Walk one, then two, or two, then one:
+|     Both end at the same stone.
+|
+| To double it, just take it twice.
+|     A minus turns it round.
+| Go out and then come home again,
+|     And nothing's what you've found.
+|
+| What rope is missing from the sum?
+|     You need not guess, my friend:
+| It starts just where the first one stops
+|     And goes where you must end.
+|
+| Two strong ones may make twice the pull,
+|     Or nothing, or between.
+| The angle of the ropes decides
+|     How much of them is seen.
 :::
 
-## Shoulder to shoulder
-
-"One step," said Oliver. Boris took one to the north, and Magnus took one to the east. "And one more, please. It's because of the wind."
-
-There was no wind. They took one more.
-
-"Pull!" shouted Sorrel. Fifteen hundred, said the dial. "One more step!" Sixteen hundred. The village had gone quiet. The two ropes stood like the sides of a slice of cake, and then like the sides of a smaller slice, with the same angle as in a triangle whose sides are all equal. The hand crept past 1,700 and stopped at 1,732.
-
-Under the sledge something groaned that had not said a word in eleven years. The gull stood up.
-
-Then the First Surveyor went on a journey. It was as long as a hand, and then it was as long as a foot. Grass came out from under the runners. A sledge that is moving needs less than a sledge that stands, and so the two men had a little breath left over.
-
-"You've got fat," said Boris.
-
-"You still pull to the left," said Magnus.
-
-After that it could not be stopped. There was a bet to be talked about, eleven years old, and a ladder that one of them had borrowed. Nobody told them to come any closer. But it is hard to quarrel properly over such a distance, and so they came closer all by themselves. They were still at it when the sledge bumped against the stone base, and they did not notice. They stood shoulder to shoulder and pulled, and the ladder had been returned with a rung missing, and Oliver bent over the dial and read 1,980.
-
-"Tell them that they can stop," said Sorrel.
-
-"You tell them," said Oliver.
-
-![Figure 5. Shoulder to shoulder. The gull has come along.](figs/5-together.svg)
+On the way home she looked at the evening sky and thought about paint. An arrow can be stretched by a number, and stretched arrows can be added. Suppose that somebody has only three arrows, and may stretch and add them as much as they like. Where can they get to? The professor said that he had three lamps in a box, and that they would answer this question in the dark.
 
 ## The mathematical secret
 
-To add two arrows, let the second one begin where the first one ends. The **sum** goes from the start of the first one to the end of the second one. If you swap the two, you walk round the other side of the same parallelogram, and the sum is its diagonal. In lists you add component by component.
+> Let $\mathbf u=(u_1,u_2)$ and $\mathbf v=(v_1,v_2)$ be vectors in $\mathbb R^2$, and let $c$ be a real number, a **scalar**.
+>
+> **Sum:** $\mathbf u+\mathbf v=(u_1+v_1,\ u_2+v_2)$.
+>
+> **Scalar multiple:** $c\mathbf u=(cu_1,\ cu_2)$, and $\|c\mathbf u\|=|c|\,\|\mathbf u\|$.
+>
+> **Difference:** $\mathbf u-\mathbf v=\mathbf u+(-1)\mathbf v=(u_1-v_1,\ u_2-v_2)$.
+>
+> **Zero vector:** $\mathbf 0=(0,0)$.
+>
+> In $\mathbb R^3$ the third entries follow the same rule. For all vectors of the same size, the rules in the table above are true.
 
-| Boris | Magnus | The sum | The dial |
-|---|---|---|---|
-| $(10,0)$ | $(0,10)$ | $(10,10)$ | $1{,}414$ |
-| $(8,6)$ | $(6,8)$ | $(14,14)$ | $1{,}980$ |
-| $(10,0)$ | $(-10,0)$ | $(0,0)$ | $0$ |
+The single bars in $|c|$ mean the size of the number without its sign, so $|-2|=2$. The double bars in $\|\mathbf u\|$ mean the length of the arrow. The line with both says that $-2\mathbf u$ is twice as long as $\mathbf u$, although it points the other way.
 
-The dial shows the length of the sum, by the theorem of Pythagoras. In the first row it is $\sqrt{10^2+10^2}$, about $14.14$ stones. The length of a sum is at most the sum of the lengths, and you only get so much if both arrows point the same way.
+## Alice's notebook
 
-And the 586 newtons? Each man pulled partly towards the middle and partly to the side. The two sideways parts were equally strong and opposite, so they ate each other up. Boris had always said that somebody was pulling against him. He was right, and so was Magnus.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Sum | One arrow after the other, or the diagonal of the parallelogram | Join two pulls or two motions |
+| Length of a sum | A straight way beside a way with a corner | Know that strengths do not always add |
+| Scalar multiple | Longer and shorter arrows on one line | Take more, less or the opposite of an arrow |
+| Zero vector | The Sunday walk that ends at home | Say that nothing is left of the sum |
+| Difference | The arrow from the tip of a to the tip of w | Find what is missing |
+| The rules | Each entry is a number | Calculate with arrows as with numbers |
 
-You can also stretch an arrow. If you multiply it by a number, you multiply each component. With a negative number it turns round:
+## Think about it
 
-$$2\cdot(3,1)=(6,2),\qquad (-1)\cdot(3,1)=(-3,-1)$$
+1. Boris pulls with 1,000 newtons and a child pulls with 100 newtons. What are the largest and the smallest strength that they can have together?
+2. Three equally strong people pull at one ring, and the angle between each two neighbours is 120°. What does the ring do?
+3. Can the sum of two arrows be longer than each of the two and still be shorter than both lengths together? Look for the answer in the table of the angles.
 
-An arrow and its opposite add up to $(0,0)$, the **zero vector**. This does not mean that nothing has happened. If somebody leaves home, wanders through the whole town and comes back to the front door, the arrow of the day is $(0,0)$. The feet will tell you something else.
-
-## Try it at home: the bag that beats two giants
-
-Hang a light bag from the middle of a rope. Two people take the ends, walk apart and pull, until the rope is straight. Do not wind the rope round your hand.
-
-![Figure 6. The flatter the rope, the harder you must pull to hold the same bag.](figs/6-bag.svg)
-
-You will not get it straight, and two giants would not either. The two pulls must add up to an arrow that points straight up and holds the bag. If the halves of the rope make an angle of 120 degrees, each person pulls with the full weight of the bag. At 170 degrees it is nearly six times the weight. If the rope were quite straight, the two arrows would only point left and right, and there would be nothing left that points up.
-
-## Puzzles
-
-1. Suppose that only Magnus had given way. Boris stays in the east at $(10,0)$, and Magnus stands at $(6,8)$. Does the sledge slide? Does it come to the stone base?
-2. The professor goes for a walk on the platform, stone by stone: $(3,1)$, then $(1,2)$, then $(-2,4)$. Which single arrow brings him back to his chair? What is different if he walks the three arrows in another order?
-3. On another day both giants pull with their full thousand, and the dial at the sledge also shows exactly a thousand. So two giants are worth one. How do they stand?
-
-::: answers
-**1.** The sum is $(16,8)$. Its length is $\sqrt{320}$, about $17.9$, so the dial shows some 1,790 and the sledge slides. But it goes two stones to the east for each stone to the north, and it misses the base. **2.** The three arrows add up to $(2,7)$, so $(-2,-7)$ brings him back. In another order he sees other parts of the platform, but he ends on the same stone and needs the same arrow. **3.** Lay the two arrows and their sum in a triangle. All three sides are ten stones long, so all its angles are 60 degrees. The second rope has turned away from the first by $180-60=120$ degrees, and that is the angle between the two ropes.
+::: {.answers}
+**Answers.** 1. The largest is 1,100 newtons, when both pull in the same direction. The smallest is 900, when the child pulls against Boris. The child alone cannot make the sum zero, because a sum is zero only if one arrow is exactly the opposite of the other. 2. It stays where it is. At 120° two of the people are worth one, and this one pulls exactly against the third. 3. Yes. At 60° and at 90° the sums are 1,732 and 1,414. Both are more than 1,000 and less than 2,000.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A sledge does not wait for exactly 1,700 newtons. How hard you must pull depends on the stone, on the rain and on the grass. Even a very strong man can hold a pull of a thousand newtons only for a short time, and only if his shoes do not slip. The hand of a rope dial is as thick as a match, and nobody but Oliver would read 1,414 from it. And be careful with Figure 3. It is a map of pulls and not a map of places. The green arrow says in which direction the statue is pulled and how hard. It does not say where he will stop.
+**The boat in Newton's book.** Isaac Newton put the parallelogram near the start of his *Principia*, as the first corollary to the laws of motion. In the English translation of 1729 it says: "A body by two forces conjoined will describe the diagonal of a parallelogram, in the same time that it would describe the sides, by those forces apart." His reason is the one that we saw at the river. The second force pushes the body along the far side, and not towards it. So it does not change the time in which the body gets there. It changes only the place. That is why Oliver needed 50 seconds with the river, and would have needed 50 seconds without it.
 
-## On the landing
+*Source: I. Newton, The Mathematical Principles of Natural Philosophy, translation of 1729, Axioms or Laws of Motion, Corollary I.*
 
-Late in the evening they went back to the platform with a lantern. On the way they met the giants, who were going home by the same road for the first time in eleven years. They were singing. It was their old song for pulling ropes, but they had had to change the words.
+**A book in Dutch.** A hundred years before Newton, Simon Stevin wrote about forces that keep each other in balance. He wrote in Dutch and not in Latin, and he gave his reasons for this choice. His book *De Beghinselen der Weeghconst*, "The Principles of the Art of Weighing", was printed in 1586. It is famous for the triangle of forces. Draw the forces one after the other, the tail of each at the tip of the last. If three forces are in balance, the arrows close to a triangle, and their sum is the zero vector.
 
-::: verse
-| Side by side, and one and one's two.
-| Back to back, and nothing comes through.
-| Corner to corner? Then count once more:
-| one and one is one point four.
-:::
-
-The corner was empty now. Where the sledge had stood, the paving was pale and clean, and in the middle of it lay a stone that was not like the others. There were letters in it. Alice knelt down and scrubbed them with Oliver's sleeve.
-
-"*Say what you want to the garden by night*," she read, "*not with a word but with dark and with light.*" There were two more lines. They were about counting in tens, and nobody could make anything of them.
-
-"He's been standing on it," said Oliver. "All this time he's been standing on the instructions."
-
-Then they looked up. There was the gap between the poplars, and in the gap there was the garden, very small and dark. They could see a piece of the path and the end of the hedge. Beside the hedge was the lamp, and there was nobody near it.
-
-It went red. It went dark. It went green, and went dark again. And then it stayed dark, like somebody who has asked a question and would like to have an answer.
-
-"What did it say?" asked Oliver.
-
-"I don't know," said Alice. "But I think it's our turn."
-
-Oliver lifted the lantern. It was yellow. It was the only colour they had.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Whose theorem is it? · Two hands on one body**
-
-In 1586 Simon Stevin published a book in Dutch about the art of weighing. It became famous for its theorem on the triangle of forces. A hundred and one years later Isaac Newton put the rule right behind his three laws of motion, as Corollary I. In the English translation of 1729 it says: "A body by two forces conjoined will describe the diagonal of a parallelogram, in the same time that it would describe the sides, by those forces apart." His reason is that of the river in our first tale. The one force does not change what the other one does.
-
-*Source: "Simon Stevin", MacTutor; I. Newton, The Mathematical Principles of Natural Philosophy, translation of 1729, Wikisource.*
-:::
-
-::: card
-**It really happened · The strength of a thousand**
-
-In the tomb of Thuthotep in Egypt, about 3,900 years old, a painting shows how a statue is moved. It was 13 cubits high, more than six metres, and it sits on a sledge. 172 men pull it, in four double rows on four ropes. A man on the knees of the statue beats time. The inscription says of the men: "Their arms grew strong; one of them put forth the strength of 1,000 men." At the front of the sledge somebody pours water on the ground. In 2014 physicists measured that a little water can make the friction on sand almost half as large.
-
-*Source: J. H. Breasted, Ancient Records of Egypt, volume 1, 1906, sections 696 to 699; A. Fall and others, Physical Review Letters 112, 2014.*
-:::
-
-::: links
-**Next tale:** 1.3, *The Three Lamps*, where three lamps are worth only two.
-
-**Look back:** 1.1, *Where Is the Boat Going?* The river and the oars were two giants too, and they also pulled at a right angle.
-
-**A postcard from the station S19** (Trigonometry): *"Dear Oliver, next time leave the fishing line at home. Tell us the two pulls and the angle between them, and our law of cosines tells you what the dial shows. Edmund & Sons, Tide Wheel Branch."*
-
-**A postcard from the station P4** (Stochastic Processes): *"Dear Alice, here people take a hundred steps, and chance chooses the direction of each one. The usual distance from the lamp post is then about ten steps. Edmund & Sons, Random Walkers' Branch."*
-
-**In the Math3 Handbook:** A1, section 1.2, definition `def:sum-and-multiple` and proposition `prop:vector-arithmetic`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Simon Stevin", MacTutor, University of St Andrews.*

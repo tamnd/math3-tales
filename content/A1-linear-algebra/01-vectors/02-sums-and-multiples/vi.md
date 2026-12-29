@@ -1,266 +1,201 @@
 ---
 title: Hai người khổng lồ kéo dây
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Con mèo Euclid đã qua sông và đi vào một khu vườn khóa kín, lách giữa hai chấn song của cánh cổng. Từ trưa thứ Bảy, không chiếc thuyền chèo nào được ra sông nữa. Sáng nay, thứ Ba, Oliver và Alice mang cho nó một con cá. Nó xuống tận nơi, ngồi ăn hết ở phía bên kia chấn song, rồi lại đi lên. Đêm đến, sau bức tường có một ngọn đèn cứ sáng rồi tắt. Cả làng chỉ có một chỗ đủ cao để nhìn qua tường, và ở đó đang có một người bằng đá đứng.
+Tiếng quát tháo ngoài quảng trường là của Boris và Magnus, hai người khỏe nhất làng, được cả làng gọi là hai người khổng lồ. Boris tóc đen, mặc áo xanh. Magnus tóc vàng, mặc áo cam, có bộ ria mép mà trước mỗi việc hệ trọng anh đều chải lại. Hai người đã nhận lời dời bức tượng ở giữa quảng trường sang một chỗ khô ráo hơn. Đó là tượng một nhân vật nổi tiếng, nhưng mưa đã rửa trôi mất cái tên, nên bây giờ không ai biết ông ấy nổi tiếng đến mức nào.
+
+Mỗi người buộc một sợi dây vào tượng và kéo với lực 1.000 niu-tơn. Niu-tơn là đơn vị đo lực đẩy và lực kéo. Có 1.000 niu-tơn thì nhấc giữ được một vật nặng khoảng 100 ki-lô-gam. Tấm biển dưới bệ ghi rằng phải kéo mạnh hơn 1.700 niu-tơn thì tượng mới trượt. Oliver đọc biển, lấy 1.000 cộng 1.000, rồi bảo mọi người đứng lùi ra.
+
+Nhưng bức tượng không trượt. Boris kéo sang phía đông, vì xưa nay anh vẫn kéo như thế. Magnus kéo sang phía tây, vì anh không muốn đứng sau lưng Boris. Họ kéo như vậy từ bữa sáng, còn trên mũ bức tượng, một con bồ câu đang ngủ.
+
+![Hình 1. Hai lực kéo rất mạnh, theo hai hướng ngược nhau.](figs/01-vi.svg)
+
+::: {.verse}
+**Con bồ câu trên mũ**
+
+| Boris cầm dây kéo,
+| Mặt đỏ tựa than hồng.
+| Magnus kéo ngược lại,
+| Tượng đứng im như không.
+|
+| Kéo qua bữa ăn sáng,
+| Kéo lấn bữa ăn trưa.
+| Bồ câu trên mũ tượng
+| Ngáp dài: "Xong hay chưa?"
+|
+| "Tôi khỏe bằng anh đấy!"
+| "Thì anh khỏe bằng tôi!"
+| Vì hai bên ngang sức
+| Nên tượng đứng yên thôi.
+|
+| Khi có vật nặng quá
+| Phải nhờ bạn kéo cùng,
+| Hỏi bạn kéo về đâu
+| Rồi hãy đem sức dùng.
 :::
 
-Bức tượng đã đứng trên xe trượt mười một năm nay.
+"Hai chú ấy có lười đâu," Oliver nói, "vậy bao nhiêu sức biến đi đâu hết?"
 
-Đó là tượng một trong những Nhà Đo Đạc Đầu Tiên, những người vạch ra các con đường cổ của xứ này từ khi chưa có bản đồ nào để mà vạch. Ông khoác áo choàng đá dài và cầm một cây thước đo. Gió và muối đã xóa mất tên ông. Ông đứng ở cuối bến cảng, trên đài quan sát cũ, mà lại đứng đúng vào cái góc duy nhất có ích. Bờ bên kia, sau bức tường, có một hàng bạch dương, và cả hàng cây chỉ hở một chỗ. Đứng ở góc này thì nhìn lọt qua chỗ hở ấy vào vườn. Đứng ở bất kỳ chỗ nào khác thì nhìn thấy một cây bạch dương.
+## Đông cộng với đông
 
-"Vậy mình chỉ cần nhìn vòng qua ông ấy thôi," Oliver nói.
+Lực kéo vừa có độ lớn vừa có hướng. Vậy lực kéo là một vector: một mũi tên, và cũng viết được thành một danh sách những con số. Như hôm ở bờ sông, thành phần thứ nhất cho biết phần về phía đông, thành phần thứ hai cho biết phần về phía bắc. Boris kéo $(1000;0)$. Magnus kéo $(-1000;0)$, vì tây ngược với đông.
 
-Họ nhìn vòng qua bên trái và thấy bạch dương. Họ nhìn vòng qua bên phải và thấy áo choàng. Thế là Oliver trèo lên vai ông, và trong bốn giây cậu nhìn thấy rất nhiều.
+Muốn **cộng** hai vector, ta cộng hai thành phần thứ nhất với nhau, rồi cộng hai thành phần thứ hai với nhau. Làm như vậy vì phần kéo sang đông của sợi dây này chỉ góp được với phần kéo sang đông của sợi dây kia. Kéo sang đông thì không bao giờ biến thành kéo lên bắc. Với hai người khổng lồ, ta có:
 
-"Không ai được trèo lên tượng của bác!" một giọng nói rất to vang lên bên dưới. Đó là bà Sorrel, trưởng bến cảng.
+$$(1000;0)+(-1000;0)=(0;0)$$
 
-"Anh thấy gì?" Alice thì thầm khi cậu đã xuống đất.
+Đây là **vector không**, viết là $\mathbf 0$. Không có chút sức nào biến mất. Hai sợi dây vẫn căng như cũ, nhưng tổng của hai lực bằng không, mà bức tượng thì chỉ nghe theo tổng.
 
-"Thấy màu xanh," Oliver nói. "Vậy chúng cháu dời ông ấy đi được không ạ?"
+Lấy những con số nhỏ hơn thì dễ thấy hơn. Alice chọn $\mathbf a=(3;1)$ và $\mathbf b=(1;2)$:
 
-Bà Sorrel ngẫm nghĩ. Bà có biển về chèo thuyền, về bơi, về la hét và về phơi tất. "Chuyện này thì bác không có biển," cuối cùng bà nói. "Nhưng muốn dời ông ấy, các cháu phải có Boris và Magnus. Mà hai người ấy thì các cháu không gọi được đâu."
+$$\mathbf a+\mathbf b=(3+1;\ 1+2)=(4;\ 3)$$
 
-![Hình 1. Nhà Đo Đạc Đầu Tiên trên chiếc xe trượt. Hai người dời nổi ông thì không nói chuyện với nhau.](figs/1-statue.svg)
+Cô vẽ $\mathbf a$ trước, rồi vẽ $\mathbf b$ bắt đầu từ ngọn của $\mathbf a$. Mũi tên muốn bắt đầu từ đâu cũng được, nên làm thế không sai. Đi hết hai mũi tên thì đến $(4;3)$. Sau đó cô làm ngược lại, vẽ $\mathbf b$ trước rồi mới đến $\mathbf a$. Cô vẫn đến đúng chỗ ấy, vì $3+1$ và $1+3$ là cùng một số.
 
-## Mười một năm
+![Hình 2. Hai lối đi, một nơi đến. Tổng là đường chéo của hình bình hành.](figs/02-vi.svg)
 
-Boris và Magnus là hai người khỏe nhất làng, và ai cũng gọi họ là hai người khổng lồ. Ngày xưa họ là bạn. Rồi một hôm, làng nhờ họ dời bức tượng khỏi góc đài, đưa về bệ đá ở giữa, vì làng muốn kê một chiếc ghế dài vào góc ấy. Họ đưa được ông lên xe trượt. Nhưng nhìn từ góc đài thì bệ đá nằm chếch về phía đông bao nhiêu cũng chếch về phía bắc bấy nhiêu. Thế là bác Boris cầm một sợi dây đi về phía đông, bác Magnus cầm một sợi dây đi về phía bắc, chia như vậy là công bằng. Họ kéo đến tối. Bức tượng không nhúc nhích lấy một đốt ngón tay. Sáng hôm sau, họ không chào nhau.
+Hai lối đi ấy vây thành một hình bình hành, và tổng là đường chéo xuất phát từ gốc chung của hai mũi tên. Sách giáo khoa gọi đây là **quy tắc hình bình hành**. Con thuyền hôm qua đã đi đúng như thế. Dòng sông cho $(1;0)$, mái chèo cho $(0;2)$, và thuyền đi theo đường chéo $(1;2)$.
 
-Oliver tìm thấy bác Boris sau một đống ván.
+## 1.000 với 1.000 là bao nhiêu?
 
-"Ông ấy không kéo," bác Boris nói. "Bác kéo được một nghìn newton. Ông ấy cũng thế, vào bất cứ ngày nào khác. Một nghìn cộng một nghìn là hai nghìn. Mà chiếc xe chỉ cần một nghìn bảy là trượt, bà Sorrel đã đo bằng tời rồi. Vậy thì nó phải làm sao?"
+Giáo sư Abel bảo hai người khổng lồ làm lại từ đầu, lần này cả hai cùng kéo sang phía đông. Bức tượng trượt đi ngay. Sau đó Boris đứng nguyên chỗ cũ, còn Magnus cầm dây đi vòng dần lên phía bắc. Alice ghi lại xem hai mũi tên cộng lại được gì.
 
-"Nó phải trượt ạ," Oliver nói.
+| Góc giữa hai sợi dây | Boris | Magnus | Tổng | Độ dài của tổng | Tượng có trượt không? |
+|---:|---|---|---|---:|---|
+| 0° | $(1000;0)$ | $(1000;0)$ | $(2000;0)$ | 2.000 | có |
+| 60° | $(1000;0)$ | $(500;866)$ | $(1500;866)$ | 1.732 | có |
+| 90° | $(1000;0)$ | $(0;1000)$ | $(1000;1000)$ | 1.414 | không |
+| 120° | $(1000;0)$ | $(-500;866)$ | $(500;866)$ | 1.000 | không |
+| 180° | $(1000;0)$ | $(-1000;0)$ | $(0;0)$ | 0 | không |
 
-"Nó phải trượt. Thế mà nó không trượt. Mà *bác* thì bác biết là bác có kéo."
+Độ dài vẫn tính theo định lý Pythagoras. Chẳng hạn khi hai dây vuông góc, độ dài là $\sqrt{1000^2+1000^2}\approx1414$.
 
-Alice tìm thấy bác Magnus ở tận đầu kia của làng. Bác kể cho cô đúng câu chuyện ấy, không sai một chữ. Chỉ có hai cái tên là đổi chỗ cho nhau.
+![Hình 3. Vẫn hai lực ấy, đặt ở năm góc khác nhau. Mũi tên dày là tổng.](figs/03-vi.svg)
 
-"Anh kiểm tra lại phép tính rồi," Oliver nói khi hai anh em gặp nhau trên bến cảng. "Một nghìn cộng một nghìn *đúng là* hai nghìn. Không sai chỗ nào. Vậy là có một người nói dối."
+Vậy con số 2.000 của Oliver chỉ đúng trong một trường hợp, là khi hai sợi dây cùng hướng. Trong mọi trường hợp khác, độ dài của tổng nhỏ hơn tổng hai độ dài. Hình 2 cho thấy vì sao. Đi hết $\mathbf a$ rồi đi tiếp $\mathbf b$ là đi một đường gấp khúc. Tổng thì đi thẳng đến cùng nơi ấy, mà đường thẳng bao giờ cũng ngắn hơn đường gấp khúc. Ở góc 120°, ba mũi tên dài bằng nhau, và hai người khổng lồ kéo chỉ bằng đúng một người. Magnus nghĩ về chuyện này khá lâu. Rồi anh xin phép về nhà.
 
-"Hoặc chẳng ai nói dối cả," Alice nói, "và thế thì câu đố này hay hơn nhiều."
+## Vẫn mũi tên ấy, nhưng nhiều hơn
 
-## Ba chiếc lực kế
+Nếu cả hai lực kéo đều là mũi tên $\mathbf a=(3;1)$ thì tổng là $(3+3;\ 1+1)=(6;2)$. Ta viết tổng này là $2\mathbf a$. Nói chung, muốn **nhân** một vector với một số, ta nhân từng thành phần với số đó. Mũi tên khi ấy đổi độ dài mà vẫn nằm trên đường thẳng cũ:
 
-Lực kế là một cái hộp bằng đồng, bên trong có lò xo khỏe, mặt ngoài có một chiếc kim. Người ta buộc nó vào giữa một sợi dây, và kim cho biết dây đang bị kéo mạnh bao nhiêu. Bà Sorrel có ba chiếc, để thử dây chão của tàu.
+$$2\mathbf a=(6;2),\qquad \tfrac12\mathbf a=(1{,}5;\ 0{,}5),\qquad -\mathbf a=(-3;-1)$$
 
-Gọi hai người khổng lồ đến hóa ra dễ hơn mọi người tưởng. Alice nói với bác Boris rằng bốn giờ chiều bác Magnus sẽ ra đài để chứng minh là mình có kéo. Oliver nói với bác Magnus đúng như thế về bác Boris. Bốn giờ kém mười lăm, cả hai đã có mặt, cổ áo sạch tinh. Nửa làng cũng có mặt. Giáo sư mang theo chiếc ghế gấp của ông.
+![Hình 4. Các bội của một mũi tên đều nằm trên đường đứt nét. Vài mũi tên được vẽ lệch ra một chút cho dễ nhìn. Dấu trừ quay mũi tên về hướng ngược lại.](figs/04-vi.svg)
 
-Họ buộc cả hai sợi dây vào một chiếc vòng sắt, rồi nối vòng sắt với xe trượt. Một lực kế mắc vào dây của bác Boris, một chiếc vào dây của bác Magnus. Còn thừa một chiếc, mà Alice thì không thích để một thứ gì nằm không trong hộp. Cô mắc nó vào giữa vòng sắt và xe trượt.
+Con số đứng trước gọi là **vô hướng**, vì nó không có hướng riêng, chỉ kéo dài hay thu ngắn mũi tên. Nhân với $2$ thì mũi tên dài gấp đôi. Nhân với $\tfrac12$ thì còn một nửa. Nhân với một số âm thì mũi tên còn quay ngược hướng. Nhân với $0$ thì chỉ còn $\mathbf 0$, vector duy nhất có độ dài bằng 0 và không có hướng xác định.
 
-Bác Boris đi về phía đông. Bác Magnus đi về phía bắc. Trên đầu bức tượng có một con hải âu đậu.
+Giáo sư Abel quen vector không từ lâu. Chủ nhật nào ông cũng đi bộ mười ki-lô-mét quanh làng rồi về đúng cửa nhà mình. Cộng tất cả các bước dời trong chuyến đi ấy lại thì được $\mathbf 0$. Hai bàn chân ông không đồng ý, vì tổng các bước dời chỉ cho biết chuyến đi kết thúc ở đâu, chứ không cho biết ông đã đi bao xa.
 
-"Kéo!" bà Sorrel hô.
+## Sợi dây còn thiếu
 
-Hai sợi dây kêu lên. "Bác Boris, một nghìn!" Oliver đọc to. Dân làng xì xào, và bác Magnus quay đầu lại. "Bác Magnus, một nghìn!" Alice đọc to, và bác Boris quay đầu lại. Đó là lần đầu tiên sau mười một năm họ nhìn nhau.
+Bức tượng vẫn chưa đến nơi. Góc khô ráo của quảng trường nằm chếch lên phía bắc, và Alice đã đo hướng đến đó. Cô bảo tổng hai lực phải là $\mathbf w=(4;3)$, với 1 ứng với 400 niu-tơn. Boris đã cởi áo khoác và đang kéo $\mathbf a=(3;1)$. Vậy phần Magnus là bao nhiêu?
 
-Bức tượng vẫn đứng nguyên chỗ cũ.
+Ta cần mũi tên đưa ta từ $\mathbf a$ đến $\mathbf w$. Đó là **hiệu** $\mathbf w-\mathbf a$, và ta tính theo từng thành phần:
 
-"Hóa ra ông có kéo," bác Boris nói với một viên đá lát khá gần chỗ bác Magnus.
+$$\mathbf w-\mathbf a=(4-3;\ 3-1)=(1;\ 2)$$
 
-"Ông cũng thế," bác Magnus nói với một viên khác.
+![Hình 5. Hiệu là mũi tên còn thiếu. Nó bắt đầu ở ngọn của a và kết thúc ở ngọn của w.](figs/05-vi.svg)
 
-Mọi chuyện đến đó là xong, giá có ai báo cho bức tượng biết. "Nhưng thế thì nó *đi đâu* hết rồi?" Oliver hỏi. "Một nghìn vào đằng này, một nghìn vào đằng kia!" Cậu chạy đến chiếc lực kế thứ ba, và cậu đọc nó hai lần.
+Đây lại là phép lấy ngọn trừ gốc. Thử lại bằng phép cộng: $(3;1)+(1;2)=(4;3)$. Vậy khi đã biết đích và sợi dây thứ nhất, ta không phải đoán sợi dây thứ hai. Tổng $(4;3)$ có độ dài $\sqrt{4^2+3^2}=5$, tức là 2.000 niu-tơn, lớn hơn con số 1.700 trên tấm biển. Bức tượng trượt về chỗ mới, còn con bồ câu tỉnh dậy, phàn nàn ầm ĩ.
 
-"Một nghìn bốn trăm mười bốn," cậu nói. "Có kẻ ăn trộm newton. Mất năm trăm tám mươi sáu cái."
+## Những quy tắc không ai phải học lại
 
-Cậu tìm tên trộm dưới gầm xe. Cậu tìm sau áo choàng. Rồi cậu và Alice cùng nắm lấy vòng sắt mà kéo về phía bệ đá, kéo đến khi giày trượt đi. Kim nhích lên 1.560. Hai anh em kéo thật lòng, và con hải âu nhắm một mắt lại.
+Oliver lo rằng có mũi tên thì lại phải học một loạt quy tắc mới. Hóa ra toàn quy tắc cũ:
 
-![Hình 2. Con hải âu nhìn thấy thế này. Hai nghìn newton đi vào vòng sắt, và 1.414 đi ra ở chỗ xe trượt.](figs/2-dials.svg)
+| Quy tắc | Nói bằng lời |
+|---|---|
+| $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ | Cộng mũi tên nào trước cũng được |
+| $(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$ | Có ba mũi tên thì gộp hai mũi tên nào trước cũng được |
+| $\mathbf u+\mathbf 0=\mathbf u$ và $\mathbf u+(-\mathbf u)=\mathbf 0$ | Thêm vector không thì không đổi gì, đi rồi quay lại thì bằng không |
+| $c(\mathbf u+\mathbf v)=c\mathbf u+c\mathbf v$ | Kéo dài tổng, hay kéo dài từng phần rồi cộng, đều như nhau |
+| $(c+d)\mathbf u=c\mathbf u+d\mathbf u$ | Hai lần rồi thêm ba lần là năm lần |
+| $c(d\mathbf u)=(cd)\mathbf u$ và $1\mathbf u=\mathbf u$ | Gấp ba rồi gấp đôi là gấp sáu |
 
-## Hai mươi viên đá và mười bốn viên
+Dòng nào cũng đúng vì cùng một lý do. Mỗi thành phần là một con số, mà các con số thì đã theo những quy tắc này từ ngày ta mới học tính. Nếu chỉ nhìn thành phần thứ nhất thì mỗi dòng trong bảng là một quy tắc của phép tính với số. Với thành phần thứ hai cũng vậy.
 
-Hai người khổng lồ ngồi xuống nghỉ, mỗi người ở đầu sợi dây của mình. Oliver thì không bao giờ ngồi yên được khi có cái gì bị thiếu. Cậu đi từ vòng sắt dọc theo dây của bác Boris, và vì mặt đài lát đá vuông, cậu đếm luôn các viên đá. Dây dài mười viên. Ở đó cậu rẽ trái và đi tiếp, bên cạnh chẳng còn dây nào cả, về phía bắc như bác Magnus đã kéo, thêm mười viên nữa. Cậu đang nghĩ về bọn trộm.
+Có hai điều không nằm trong bảng. Ta không cộng được một danh sách hai số với một danh sách ba số, chẳng hạn $(1;2)$ với $(1;2;2)$, vì số cuối cùng không có số nào để cộng với nó. Bảng cũng không có quy tắc nào nhân mũi tên này với mũi tên kia. Đến truyện 1.4 ta sẽ gặp một phép tính cho hai mũi tên, và kết quả của phép tính ấy không phải là mũi tên.
 
-Rồi cậu dừng lại và ngoái nhìn vòng sắt.
+Ở đâu có hai thứ cùng tác động lên một vật, ở đó người ta cộng mũi tên:
 
-"Giáo sư ơi, nãy giờ cháu đi được bao xa ạ?"
+| Vật chuyển động | Mũi tên thứ nhất | Mũi tên thứ hai |
+|---|---|---|
+| Con thuyền | Mái chèo | Dòng sông |
+| Máy bay | Chuyển động của máy bay trong không khí | Gió |
+| Con tàu vào cảng | Tàu kéo thứ nhất | Tàu kéo thứ hai |
 
-"Hai mươi viên," giáo sư nói. "Ngồi ghế này nhìn rõ lắm."
+Vậy 1.000 với 1.000 là bao nhiêu? Hai mũi tên dài như thế cộng lại có thể được bất cứ độ dài nào từ 0 đến 2.000. Góc giữa chúng quyết định.
 
-"Thế bây giờ cháu ở cách đấy bao xa?"
+## Con đường đã đi
 
-Giáo sư không trả lời. Ông thò tay xuống dưới ghế, chỗ ông để cần câu, và chìa ra đầu sợi dây câu.
+![Hình 6. Từ một sợi dây căng đến tổng của hai mũi tên.](figs/06-vi.svg)
 
-Oliver căng thẳng sợi dây câu từ vòng sắt đến mũi giày mình, băng qua tất cả. Rồi cậu đặt nó dọc theo hàng đá lát và đếm lại. Nó dài mười bốn viên, dư ra một chút.
+Buổi tối, hai người khổng lồ ngồi trên cái bệ trống, chia nhau một chiếc bánh nướng. Alice ngồi giữa, đọc cho họ nghe bài thơ cô vừa viết:
 
-"Mỗi viên là một trăm newton," cậu nói chậm rãi. "Mười viên của bác Boris, đằng này. Mười viên của bác Magnus, đằng *kia*. Thế mà cháu lại cộng như cộng cá." Cậu vỗ trán. "Là chuyện hôm qua! Lại là dòng sông! Hai mét của cháu, một mét của sông, mà có ra ba mét đâu!"
+::: {.verse}
+**Cách cộng hai mũi tên**
 
-"Vậy là chẳng ai ăn trộm gì cả," Alice nói. "Chỉ là anh đi đường vòng thôi." Cô muốn chắc chắn, nên cũng đi thử, nhưng cô đi mười viên của bác Magnus về phía bắc trước, rồi mới đến mười viên của bác Boris về phía đông. Đi hết, cô đứng lên đúng bàn chân Oliver.
-
-"Cùng một viên đá," cô nói. "Vậy là ai đi trước cũng được."
-
-![Hình 3. Mười viên về đông và mười viên về bắc, theo thứ tự nào cũng thế. Đi thẳng thì chỉ mười bốn viên và một chút.](figs/3-stones.svg)
-
-"Một nghìn cộng một nghìn luôn bằng hai nghìn," bác Boris nói. Bác đã tin chắc như thế mười một năm, và bác không muốn bỏ nó đi chỉ trong một buổi chiều.
-
-"Với những con số thì luôn luôn," giáo sư nói. "Nhưng một lực kéo thì đi về một phía nào đó. Phải cộng cả những mũi tên."
-
-Oliver đã ghi vào sổ rồi, đông viết trước, bắc viết sau, tính bằng trăm newton:
-
-$$(10,0)+(0,10)=(10,10)$$
-
-"Đông thì cộng với đông," cậu nói, "bắc thì cộng với bắc. Chúng chỉ chịu cộng với đồng loại của mình."
-
-## Chỗ đứng
-
-"Vậy tôi sẽ kéo mạnh hơn," bác Boris nói.
-
-"Vậy tôi sẽ kéo mạnh hơn," bác Magnus nói cùng một lúc. Nhưng cả hai vừa cho cả làng thấy mình kéo được bao nhiêu, và bấy nhiêu là một nghìn.
-
-Oliver không nghe. Cậu đã đem sợi dây của bác Magnus đặt xuống nền đá, đúng chỗ cậu vừa đi, sao cho nó bắt đầu ở nơi dây của bác Boris kết thúc. Bây giờ cậu cầm đầu kia của nó trong tay. Nó dài mười viên đá, chuyện ấy cậu không thay đổi được. Nhưng cầm nó mà đi loanh quanh thì được.
-
-Cậu đi một quãng về phía đông. Đầu dây vạch thành một đoạn vòng tròn. Cậu ngoái nhìn vòng sắt, và nó ở xa hơn lúc nãy. Cậu đi tiếp, nó lại càng xa. Rồi cậu quay người đi theo chiều ngược lại, qua phía bắc, sang tận phía tây, và vòng sắt gần lại, gần lại nữa, cho đến khi cậu giẫm lên nó.
-
-"Vấn đề không phải là hai bác kéo mạnh bao nhiêu," cậu nói. "Vấn đề là hai bác *đứng ở đâu*."
-
-![Hình 4. Sợi dây thứ hai lúc nào cũng dài mười viên đá, nhưng đầu của nó có thể ở bất cứ chỗ nào trên vòng tròn. Con số là khoảng cách đến vòng sắt, đổi ra newton.](figs/4-swing.svg)
-
-"Đứng cạnh nhau thì được cả hai nghìn," Alice nói, "còn quay lưng vào nhau thì chẳng được gì."
-
-"Chẳng được gì hết," Oliver nói. "Hai người khỏe mạnh có thể cùng làm việc vất vả cả ngày trời mà không ra được chút gì."
-
-"Điều đó không chỉ xảy ra với việc kéo tượng," giáo sư nói.
-
-"Vậy thì hai bác chỉ cần đứng cùng nhau!" Oliver reo lên.
-
-Mọi người im lặng. Bác Boris nhìn ra biển. Bác Magnus nhìn ngọn hải đăng.
-
-"Gần đến mức nào?" một lúc sau bác Boris hỏi.
-
-"Có cần thiết không?" bác Magnus hỏi.
-
-Xe trượt cần 1.700. Họ phải đứng gần nhau đến mức nào? Bạn thử đi đã, rồi hãy đọc tiếp.
-
-::: {.play #giants}
-![](figs/play-still.svg)
-
-**Đài quan sát.** Nắm lấy một người khổng lồ và dắt bác ấy đi vòng quanh. Lực kế cho biết cái gì đến được xe trượt, và xe sẽ trượt nếu con số ấy từ 1.700 trở lên. Nó đi theo mũi tên xanh lá. Hãy đưa nó về bệ đá. Trên giấy, bạn dùng giấy kẻ ô, mỗi ô là một trăm newton, và cắt hai dải giấy dài mười ô. Dải thứ nhất bắt đầu ở vòng sắt. Dải thứ hai bắt đầu ở chỗ dải thứ nhất kết thúc. Đo từ vòng sắt đến chỗ cuối cùng.
+| Đông thì cộng với bên đông,
+|     Bắc thì cộng bắc, chớ hòng lẫn nhau.
+| Mũi nào trước, mũi nào sau,
+|     Cuối đường vẫn gặp một đầu mũi tên.
+|
+| Nhân hai, độ lớn gấp lên,
+|     Số âm đứng trước, quay liền về sau.
+| Sợi dây còn thiếu ở đâu?
+|     Đích đem trừ sợi ban đầu là ra.
+|
+| Hai dây cùng một phía xa,
+|     Sức đem gộp lại mới là gấp đôi.
+| Góc càng mở rộng, than ôi,
+|     Tổng càng ngắn lại. Ngược rồi: bằng không.
 :::
 
-## Vai kề vai
-
-"Một bước thôi ạ," Oliver nói. Bác Boris bước một bước về phía bắc, bác Magnus bước một bước về phía đông. "Thêm một bước nữa ạ. Tại gió đấy ạ."
-
-Trời không có gió. Họ bước thêm một bước.
-
-"Kéo!" bà Sorrel hô. Lực kế chỉ một nghìn rưỡi. "Một bước nữa!" Một nghìn sáu. Cả làng im phăng phắc. Hai sợi dây dang ra như hai cạnh của một miếng bánh, rồi như hai cạnh của một miếng nhỏ hơn, với cái góc của một tam giác có ba cạnh bằng nhau. Chiếc kim bò qua số 1.700 và dừng lại ở 1.732.
-
-Dưới gầm xe, có cái gì đó rên lên một tiếng, cái gì đó đã mười một năm không nói một lời. Con hải âu đứng dậy.
-
-Rồi Nhà Đo Đạc Đầu Tiên lên đường. Chuyến đi dài một gang tay, rồi dài một bước chân. Cỏ lòi ra từ dưới hai thanh trượt. Một chiếc xe đang trượt thì cần ít lực hơn một chiếc xe đứng yên, nên hai người còn dư ra một chút hơi.
-
-"Dạo này ông béo ra đấy," bác Boris nói.
-
-"Ông vẫn cứ kéo lệch sang trái," bác Magnus nói.
-
-Từ đó trở đi thì không ai ngăn được nữa. Có một vụ cá cược cách đây mười một năm cần bàn cho ra lẽ, và một chiếc thang mà người này đã mượn của người kia. Không ai bảo họ đứng gần thêm. Nhưng cách nhau xa như thế thì khó mà cãi nhau cho tử tế, nên họ tự xích lại. Khi xe trượt đụng vào bệ đá, họ vẫn đang cãi dở và chẳng để ý. Họ đứng vai kề vai mà kéo, còn chiếc thang thì hóa ra lúc trả đã thiếu mất một bậc, và Oliver cúi xuống lực kế, đọc được 1.980.
-
-"Bảo hai ông ấy thôi được rồi," bà Sorrel nói.
-
-"Bác bảo đi ạ," Oliver nói.
-
-![Hình 5. Vai kề vai. Con hải âu cũng đi theo.](figs/5-together.svg)
+Trên đường về, cô ngắm bầu trời chiều và nghĩ đến màu vẽ. Mũi tên nào cũng nhân được với một số, và nhân xong lại cộng được với nhau. Giả sử ta chỉ có ba mũi tên, nhưng muốn nhân, muốn cộng bao nhiêu tùy ý. Ta sẽ đến được những đâu? Giáo sư bảo ông có ba chiếc đèn cất trong hộp, và muốn trả lời câu này thì phải vào chỗ tối.
 
 ## Bí mật toán học
 
-Muốn cộng hai mũi tên, bạn cho mũi tên thứ hai bắt đầu ở chỗ mũi tên thứ nhất kết thúc. **Tổng** của chúng đi từ chỗ bắt đầu của mũi tên thứ nhất đến chỗ kết thúc của mũi tên thứ hai. Nếu đổi thứ tự, bạn đi vòng theo hai cạnh kia của cùng một hình bình hành, và tổng là đường chéo của nó. Với danh sách thì cộng từng thành phần.
+> Cho $\mathbf u=(u_1;u_2)$ và $\mathbf v=(v_1;v_2)$ là hai vector trong $\mathbb R^2$, và $c$ là một số thực, gọi là **vô hướng**.
+>
+> **Tổng:** $\mathbf u+\mathbf v=(u_1+v_1;\ u_2+v_2)$.
+>
+> **Tích với một số:** $c\mathbf u=(cu_1;\ cu_2)$, và $\|c\mathbf u\|=|c|\,\|\mathbf u\|$.
+>
+> **Hiệu:** $\mathbf u-\mathbf v=\mathbf u+(-1)\mathbf v=(u_1-v_1;\ u_2-v_2)$.
+>
+> **Vector không:** $\mathbf 0=(0;0)$.
+>
+> Trong $\mathbb R^3$, thành phần thứ ba cũng theo đúng cách tính ấy. Với mọi vector có cùng số thành phần, các quy tắc trong bảng ở trên đều đúng.
 
-| Boris | Magnus | Tổng | Lực kế |
-|---|---|---|---|
-| $(10,0)$ | $(0,10)$ | $(10,10)$ | $1.414$ |
-| $(8,6)$ | $(6,8)$ | $(14,14)$ | $1.980$ |
-| $(10,0)$ | $(-10,0)$ | $(0,0)$ | $0$ |
+Hai vạch đơn trong $|c|$ là giá trị tuyệt đối, tức là độ lớn của con số khi bỏ dấu, nên $|-2|=2$. Hai vạch đôi trong $\|\mathbf u\|$ là độ dài của mũi tên. Dòng có cả hai loại vạch nói rằng $-2\mathbf u$ dài gấp đôi $\mathbf u$, dù chỉ về hướng ngược lại.
 
-Lực kế chỉ độ dài của tổng, theo định lý Pythagoras. Ở dòng đầu, độ dài ấy là $\sqrt{10^2+10^2}$, khoảng $14{,}14$ viên đá. Độ dài của tổng nhiều nhất là bằng tổng các độ dài, và chỉ được nhiều như thế khi hai mũi tên chỉ về cùng một phía.
+## Sổ tay của Alice
 
-Còn 586 newton kia? Mỗi người kéo một phần về phía bệ đá và một phần sang bên cạnh. Hai phần sang bên ấy mạnh bằng nhau và ngược chiều nhau, nên chúng ăn hết của nhau. Bác Boris vẫn bảo là có người kéo ngược lại mình. Bác nói đúng, và bác Magnus cũng thế.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổng | Mũi tên này nối tiếp mũi tên kia, hoặc đường chéo của hình bình hành | Gộp hai lực kéo hay hai chuyển động |
+| Độ dài của tổng | Đường thẳng bên cạnh đường gấp khúc | Biết rằng sức mạnh không phải lúc nào cũng cộng lại đủ |
+| Tích với một số | Mũi tên dài ngắn khác nhau trên cùng một đường thẳng | Lấy nhiều hơn, ít hơn hay ngược lại |
+| Vector không | Chuyến đi bộ ngày chủ nhật kết thúc ở cửa nhà | Nói rằng cộng lại không còn gì |
+| Hiệu | Mũi tên từ ngọn của a đến ngọn của w | Tìm phần còn thiếu |
+| Các quy tắc | Mỗi thành phần là một con số | Tính với mũi tên như tính với số |
 
-Mũi tên còn có thể kéo dài ra. Nhân nó với một con số thì từng thành phần được nhân với con số ấy. Nếu là số âm, mũi tên quay ngược lại:
+## Thử nghĩ xem
 
-$$2\cdot(3,1)=(6,2),\qquad (-1)\cdot(3,1)=(-3,-1)$$
+1. Boris kéo với lực 1.000 niu-tơn, một em bé kéo với lực 100 niu-tơn. Lực tổng cộng lớn nhất và nhỏ nhất là bao nhiêu?
+2. Ba người khỏe như nhau cùng kéo một chiếc vòng, hai người cạnh nhau cách nhau một góc 120°. Chiếc vòng sẽ thế nào?
+3. Tổng của hai mũi tên có thể dài hơn từng mũi tên mà vẫn ngắn hơn hai độ dài cộng lại không? Câu trả lời nằm trong bảng các góc.
 
-Một mũi tên cộng với mũi tên đối của nó thì được $(0,0)$, gọi là **vector không**. Như thế không có nghĩa là chẳng có chuyện gì xảy ra. Nếu có người rời khỏi nhà, lang thang khắp thành phố rồi trở về đúng cửa nhà mình, thì mũi tên của cả ngày hôm ấy là $(0,0)$. Đôi chân sẽ kể cho bạn nghe một chuyện khác.
-
-## Thử tại nhà: chiếc túi thắng hai người khổng lồ
-
-Treo một chiếc túi nhẹ vào giữa một sợi dây. Hai người cầm hai đầu, đi ra xa nhau và kéo cho đến khi sợi dây thẳng ra. Đừng quấn dây quanh bàn tay.
-
-![Hình 6. Dây càng ngang thì càng phải kéo mạnh mới giữ được cùng một chiếc túi.](figs/6-bag.svg)
-
-Bạn không kéo thẳng được đâu, mà hai người khổng lồ cũng không. Hai lực kéo phải cộng lại thành một mũi tên chỉ thẳng lên trời để giữ chiếc túi. Nếu hai nửa sợi dây làm thành góc 120 độ, mỗi người phải kéo bằng cả trọng lượng chiếc túi. Ở 170 độ thì gần bằng sáu lần. Còn nếu sợi dây thẳng hẳn, hai mũi tên chỉ còn chỉ sang trái và sang phải, và chẳng còn gì chỉ lên trên.
-
-## Câu đố
-
-1. Giả sử chỉ có bác Magnus chịu nhường. Bác Boris vẫn đứng phía đông, ở $(10,0)$, còn bác Magnus đứng ở $(6,8)$. Xe có trượt không? Nó có đến được bệ đá không?
-2. Giáo sư đi dạo trên đài, đếm theo viên đá: $(3,1)$, rồi $(1,2)$, rồi $(-2,4)$. Một mũi tên duy nhất nào đưa ông về lại ghế? Nếu ông đi ba mũi tên ấy theo thứ tự khác thì có gì khác?
-3. Một hôm khác, cả hai người khổng lồ đều kéo đủ một nghìn, mà lực kế ở xe trượt cũng chỉ đúng một nghìn. Vậy là hai người khổng lồ chỉ bằng một. Họ đứng thế nào?
-
-::: answers
-**1.** Tổng là $(16,8)$. Độ dài của nó là $\sqrt{320}$, khoảng $17{,}9$, nên lực kế chỉ chừng 1.790 và xe trượt. Nhưng cứ lên phía bắc một viên thì nó sang phía đông hai viên, nên nó trượt ra ngoài bệ đá. **2.** Ba mũi tên cộng lại thành $(2,7)$, vậy $(-2,-7)$ đưa ông về. Đi theo thứ tự khác, ông nhìn thấy những chỗ khác của đài, nhưng vẫn dừng ở cùng một viên đá và vẫn cần cùng một mũi tên để về. **3.** Xếp hai mũi tên và tổng của chúng thành một tam giác. Cả ba cạnh đều dài mười viên đá, nên góc nào cũng là 60 độ. Sợi dây thứ hai đã quay khỏi hướng của sợi thứ nhất $180-60=120$ độ, và đó là góc giữa hai sợi dây.
+::: {.answers}
+**Lời giải.** 1. Lớn nhất là 1.100 niu-tơn, khi cả hai kéo cùng hướng. Nhỏ nhất là 900, khi em bé kéo ngược hướng với Boris. Một mình em bé không làm cho tổng bằng không được, vì tổng chỉ bằng không khi mũi tên này đúng bằng mũi tên kia quay ngược lại. 2. Chiếc vòng đứng yên. Ở góc 120°, hai người kéo bằng một người, và lực ấy ngược hướng hoàn toàn với người thứ ba. 3. Có thể. Ở góc 60° và 90°, tổng dài 1.732 và 1.414, đều lớn hơn 1.000 và nhỏ hơn 2.000.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một chiếc xe trượt không chờ đến đúng 1.700 newton. Phải kéo mạnh bao nhiêu còn tùy vào đá, vào mưa và vào cỏ. Ngay cả một người rất khỏe cũng chỉ giữ được lực kéo một nghìn newton trong chốc lát, và chỉ khi giày không trượt. Kim của lực kế to bằng que diêm, và ngoài Oliver ra thì chẳng ai đọc được 1.414 từ nó. Bạn cũng nên cẩn thận với Hình 3. Đó là bản đồ của những lực kéo chứ không phải bản đồ của những địa điểm. Mũi tên xanh lá cho biết bức tượng bị kéo về phía nào và mạnh bao nhiêu. Nó không cho biết ông ấy sẽ dừng ở đâu.
+**Con thuyền trong sách của Newton.** Isaac Newton đặt quy tắc hình bình hành ở gần đầu cuốn *Principia*, làm hệ quả thứ nhất của các định luật chuyển động. Theo bản dịch tiếng Anh năm 1729, một vật chịu hai lực cùng lúc sẽ đi hết đường chéo của hình bình hành trong đúng khoảng thời gian mà nó đi hết từng cạnh, nếu mỗi lực tác động riêng. Lý do ông đưa ra chính là điều ta đã thấy ở bờ sông. Lực thứ hai đẩy vật chạy dọc theo cạnh bên kia chứ không đẩy vật lại gần cạnh ấy. Vì thế nó không làm thay đổi thời gian đến nơi, chỉ làm thay đổi chỗ đến. Cũng vì vậy Oliver mất 50 giây khi có dòng sông, và nếu nước đứng yên thì cậu vẫn mất 50 giây.
 
-## Trên bến tàu
+*Nguồn: I. Newton, The Mathematical Principles of Natural Philosophy, bản dịch năm 1729, Axioms or Laws of Motion, Corollary I.*
 
-Tối muộn, họ xách đèn lồng quay lại đài quan sát. Dọc đường họ gặp hai người khổng lồ đang đi về nhà, lần đầu tiên sau mười một năm đi cùng một con đường. Hai bác đang hát. Đó là bài hò kéo dây ngày trước, có điều họ đã phải sửa lại lời.
+**Một cuốn sách tiếng Hà Lan.** Trước Newton một trăm năm, Simon Stevin đã viết về những lực giữ cho nhau cân bằng. Ông viết bằng tiếng Hà Lan chứ không bằng tiếng Latinh, và có nêu rõ lý do vì sao chọn như thế. Cuốn *De Beghinselen der Weeghconst*, nghĩa là "Các nguyên lý của nghệ thuật cân", in năm 1586 và nổi tiếng nhờ tam giác lực. Ta vẽ các lực nối tiếp nhau, gốc của mũi tên sau đặt ở ngọn của mũi tên trước. Nếu ba lực cân bằng thì ba mũi tên khép thành một tam giác, và tổng của chúng là vector không.
 
-::: verse
-| Cùng đường, một một thành hai,
-| ngược đường, kéo suốt ngày dài vẫn không.
-| Một người kéo bắc, một đông,
-| mười thêm mười nữa chỉ mong mười tư.
-:::
-
-Góc đài bây giờ trống. Chỗ chiếc xe trượt vẫn đứng, đá lát nhạt màu và sạch sẽ, và ở chính giữa có một viên không giống những viên khác. Trên đó có khắc chữ. Alice quỳ xuống và cọ cho sạch bằng tay áo của Oliver.
-
-"*Đêm về hỏi khẽ khu vườn*," cô đọc, "*đừng dùng lời nói, hãy nhường ánh đèn.*" Còn hai dòng nữa. Hai dòng ấy nói gì đó về việc xếp thành từng hàng mười, và chẳng ai hiểu gì cả.
-
-"Ông ấy đứng đè lên nó," Oliver nói. "Suốt bao lâu nay ông ấy đứng đè lên tờ hướng dẫn."
-
-Rồi họ ngẩng lên. Kia là chỗ hở giữa hàng bạch dương, và trong chỗ hở ấy là khu vườn, rất nhỏ và tối. Họ nhìn thấy một đoạn lối đi và đầu hàng giậu. Bên cạnh hàng giậu là ngọn đèn, và chẳng có ai ở gần nó.
-
-Nó sáng lên màu đỏ. Nó tắt. Nó sáng lên màu xanh lá, rồi lại tắt. Và sau đó nó tối nguyên như thế, giống như một người vừa hỏi một câu và đang đợi câu trả lời.
-
-"Nó nói gì thế?" Oliver hỏi.
-
-"Em không biết," Alice nói. "Nhưng em nghĩ đến lượt mình rồi."
-
-Oliver giơ chiếc đèn lồng lên. Nó màu vàng. Họ chỉ có mỗi màu ấy.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Định lý này của ai? · Hai bàn tay trên một vật**
-
-Năm 1586, Simon Stevin in một cuốn sách bằng tiếng Hà Lan về nghệ thuật cân đo. Cuốn sách nổi tiếng vì có định lý về tam giác lực. Một trăm lẻ một năm sau, Isaac Newton đặt quy tắc ấy ngay sau ba định luật chuyển động của mình, gọi là Hệ quả I. Theo bản dịch tiếng Anh năm 1729: một vật chịu hai lực cùng tác dụng sẽ đi theo đường chéo của hình bình hành, trong cùng khoảng thời gian mà từng lực riêng rẽ đưa nó đi theo từng cạnh. Lý lẽ của ông chính là lý lẽ của dòng sông trong truyện đầu tiên. Lực này không làm thay đổi phần việc của lực kia.
-
-*Nguồn: "Simon Stevin", MacTutor; I. Newton, The Mathematical Principles of Natural Philosophy, bản dịch năm 1729, Wikisource.*
-:::
-
-::: card
-**Có thật đấy · Sức mạnh của một nghìn người**
-
-Trong lăng mộ của Thuthotep ở Ai Cập, xây cách đây khoảng 3.900 năm, có một bức tranh vẽ cảnh dời tượng. Bức tượng cao 13 cubit, tức hơn sáu mét, và ngồi trên một chiếc xe trượt. 172 người kéo nó, xếp thành bốn hàng đôi trên bốn sợi dây. Một người đứng trên đầu gối bức tượng để giữ nhịp. Dòng chữ khắc viết về những người kéo rằng cánh tay họ trở nên mạnh mẽ, một người trong số họ tỏa ra sức mạnh của 1.000 người. Phía trước xe trượt có người đổ nước xuống đất. Năm 2014, các nhà vật lý đo được rằng một chút nước có thể làm ma sát trên cát giảm gần một nửa.
-
-*Nguồn: J. H. Breasted, Ancient Records of Egypt, tập 1, 1906, mục 696 đến 699; A. Fall và cộng sự, Physical Review Letters 112, 2014.*
-:::
-
-::: links
-**Truyện sau:** 1.3, *Ba ngọn đèn kỳ diệu*, nơi ba ngọn đèn chỉ bằng hai.
-
-**Quay lại:** 1.1, *Con thuyền đi về đâu?* Dòng sông và mái chèo cũng là hai người khổng lồ, và họ cũng kéo vuông góc với nhau.
-
-**Bưu thiếp từ ga S19** (Lượng giác): *"Oliver thân mến, lần sau cháu cứ để dây câu ở nhà. Chỉ cần cho chúng tôi biết hai lực kéo và góc giữa chúng, định lý cosin của chúng tôi sẽ nói lực kế chỉ bao nhiêu. Edmund & Sons, chi nhánh Bánh Xe Thủy Triều."*
-
-**Bưu thiếp từ ga P4** (Quá trình ngẫu nhiên): *"Alice thân mến, ở đây người ta đi một trăm bước, và bước nào cũng để sự may rủi chọn hướng. Khi ấy khoảng cách thường gặp đến cột đèn là chừng mười bước. Edmund & Sons, chi nhánh phố Những Người Đi Lang Thang."*
-
-**Trong Math3 Handbook:** A1, mục 1.2, định nghĩa `def:sum-and-multiple` và mệnh đề `prop:vector-arithmetic`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Simon Stevin", MacTutor, Đại học St Andrews.*
