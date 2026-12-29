@@ -19,7 +19,7 @@ A1, Chapter 9, sections 9.1 to 9.6. This page is for writers. It tells the end.
 | --- | --- | --- | --- |
 | Sunday night and Monday | 9.1 The Traveller Who Chose His Road with a Coin | Oliver draws a tree with 1,024 branches for one night. Alice needs three numbers. On Saturday at noon each square has one third | but one third is no address |
 | Tuesday | 9.2 The Most Important Person in Town | The newspaper asks for the most important person. The points run from vote to vote and end in the hands of two giants who name each other. With the coin of Arthur, Rosamund wins. From her tower she sees all three squares | so somebody watches him, but the parcel lies on an island without a bridge |
-| Wednesday | 9.3 The Four Islands and Their Pipes | From the tower they see the flags on the four water tanks. The flags rest at 50, 50, 20 and 20, so the islands hang together in two pieces, and Rowan knows which bridge he must mend with his one rope | but the rope must go across in the slack water on Thursday at four |
+| Wednesday | 9.3 The Four Islands and Their Pipes | From the tower they see the flags on the four water tanks. The flags rest at 50, 50, 20 and 20, so no whole bridge leads from the first two islands to the other two. Alice doubts the bridge between the two at 20, because they stood at 20 before. A hose from Mill to Goat Island lifts the flag of Post Island too, so one rope to Goat Island is enough | but the rope must go across in the slack water on Thursday at four |
 | Thursday | 9.4 Two Teapots and the Hour That Stood Still | The town clock has stopped at three. Clara has a hot jar and a cold one on a copper rod, and Alice reads from them that it is half past three. The rope goes across. Arthur stands in Book Square and says that this is a long hour | so he stands still, but the whole town stands still too |
 | Friday | 9.5 The Clock That Knew Only the Next Step | A brass plate says where the tip of the hand must go next, and with one straight step after another the hand becomes too long. Each step needs a correction, and the correction needs one too. The clock strikes, and Arthur walks away | so on the last morning they have a third again |
 | Saturday | 9.6 The Bridge That Would Not Stand Still | The rope bridge swings more with each swing. Tight ropes do not help, and buckets in the water do. At eleven, Rosamund shows the square with a flag. Thomas arrives nineteen minutes before noon | so Eleanor opens the piano |
@@ -31,7 +31,7 @@ The batons are a question (8.8 to 9.1), a person who comes in with a problem (El
 | Name | Who it is |
 | --- | --- |
 | Rosamund | She keeps the clock tower in Clock Square, 211 steps high, and winds the town clock each morning. She sees all three squares and never says anything about it, because nobody has asked. A blue dress, white hair and a large watch without hands |
-| Rowan | The bridge engineer, young, with a plumb line round the neck. The word "should" makes him nervous |
+| Rowan | The bridge engineer, young, with a plumb line round the neck. The word "should" makes them nervous. They/them in all texts |
 
 The mayor, the baker and the bookseller have only their trades.
 
@@ -71,8 +71,8 @@ After the toss at ten o'clock on Sunday evening Arthur is in Clock Square. From 
 
 | What | Numbers |
 | --- | --- |
-| Votes in 9.2 | Eleven people. Five name the mayor. The mayor and the baker name Rosamund. The postman names the baker. Rosamund names the baker and Magnus. Magnus and Boris name each other. With the coin the points are 4 for Rosamund, 3½ for the mayor, 3⅓ for Magnus, 2⅔ for Boris, 2½ for the baker, 1 for each other person, 22 together |
-| Flags in 9.3 | Mill, Goat, Fort and Post Island. Each hour a tenth of a difference runs through each pipe. Filled at 80, 20, 20, 20 on Sunday evening. Whole network: 62, 26, 26, 26 after an hour, and 35 in the end. After the storm: 50 on Mill and Fort, 20 on Goat and Post |
+| Votes in 9.2 | Eleven people. Five name the mayor. The mayor and the baker name Rosamund. The postman names the baker. Rosamund names the baker and Magnus. Magnus and Boris name each other. Each has one strip of paper at the start. With the coin the strips are 2 for Rosamund, 1¾ for the mayor, 1⅔ for Magnus, 1⅓ for Boris, 1¼ for the baker, ½ for each other person, 11 together |
+| Flags in 9.3 | Mill, Goat, Fort and Post Island. Each hour a tenth of a difference runs through each pipe. Filled at 80, 20, 20, 20 on Sunday evening. Whole network: 62, 26, 26, 26 after an hour, and 35 in the end. After the storm: 50 on Mill and Fort, 20 on Goat and Post, because the bridges Mill to Goat, Mill to Post and Fort to Post are loose. With the hose from Mill to Goat on Wednesday: 47, 23, 50, 20 after an hour, 44.9, 25.1, 49.7, 20.3 after two, and all 35 on Saturday |
 | Jars in 9.4 | 80 and 20 degrees at three o'clock. The difference halves in ten minutes: 60, 30, 15, 7.5 |
 | Clock in 9.5 | One round in twelve straight steps makes the hand 4.28 times as long. With one correction it is 1.118, with two 0.966, with three 0.998 and with four 1.0003 |
 | Bridge in 9.6 | In a steady wind each swing is a tenth larger. With three buckets each swing is a fifth smaller |
