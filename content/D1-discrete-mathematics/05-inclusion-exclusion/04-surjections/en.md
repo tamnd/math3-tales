@@ -14,9 +14,9 @@ A queue stood before the bakery, and it had stood there for a long time, althoug
 
 "The sun is shining!" called somebody.
 
-The baker had seen the sun. He had looked out eleven times already. "At four the night watch goes by in his shirt," he said. "Nobody has gone by in his shirt. So it isn't four." And he shut the window, for he needed his sleep.
+The baker had seen the sun. He had looked out eleven times already. "At four the night watch goes by in the yellow coat and the fur hat," he said. "Nobody has gone by in a fur hat. So it isn't four." And he shut the window, for he needed his sleep.
 
-![Figure 1. Wednesday, at some time in the morning. The baker has looked out eleven times, and nobody has gone by in his shirt.](figs/4-bakery.svg)
+![Figure 1. Wednesday, at some time in the morning. The baker has looked out eleven times, and nobody has gone by in a fur hat.](figs/4-bakery.svg)
 
 "The night watch has left with the ferry," said the people in the queue. They all knew it. They had it from the ropemaker, and she had it from the postmaster, and he had it from Oliver. Oliver had it from himself. He became a little red and said nothing.
 
@@ -194,7 +194,7 @@ A lot of this kind is fair to the brothers and not to the letters. That each of 
 
 ## On the landing
 
-Towards noon there was bread. The baker had looked out a twelfth time, and the smallest brother had gone by in his shirt. He is a kind boy, and he was cold.
+Towards noon there was bread. The baker had looked out a twelfth time, and the pilot had gone by in a yellow raincoat and her grandfather's fur hat. She is a practical person, and she was hungry.
 
 Oliver's walnuts had also become fewer. He had handed out six, two for each brother. One was left. One always is.
 
