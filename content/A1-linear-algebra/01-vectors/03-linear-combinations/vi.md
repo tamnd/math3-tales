@@ -146,7 +146,7 @@ Vậy trong ba chiếc đèn có bao nhiêu màu? Có bao nhiêu danh sách ba s
 |     Đèn nào pha được từ nhau, gạt ngoài.
 :::
 
-Từ cửa sổ gác xép nhìn xuống thấy con đường làng. Một chiếc xe chở táo đứng đó, một bánh lọt xuống rãnh, và ba người đang kéo xe theo ba hướng khác nhau. Bây giờ Alice đã cộng được ba mũi tên của họ. Nhưng cô muốn biết một chuyện khác. Trong sức kéo của mỗi người, có bao nhiêu là dọc theo con đường mà chiếc xe phải đi?
+Từ cửa sổ gác xép nhìn xuống thấy con đường làng. Một chiếc xe chở táo đứng đó, một bánh lọt xuống rãnh, và ông chủ xe, con ngựa cùng một người dắt chó đang kéo xe theo ba hướng khác nhau. Bây giờ Alice đã biết cộng ba mũi tên ấy lại. Nhưng cô muốn biết một chuyện khác. Trong mỗi sức kéo, có bao nhiêu là dọc theo con đường mà chiếc xe phải đi?
 
 ## Bí mật toán học
 

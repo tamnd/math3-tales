@@ -149,7 +149,7 @@ At bedtime Euclid was still asleep on the blue lamp. Alice wrote her poem beside
 |     By mixing others' light.
 :::
 
-From the attic window they could see down into the lane. An apple cart stood there with one wheel in a rut, and three men pulled at it in three directions. Alice could add their three arrows now. But she wanted to know something else. How much of each man's pull goes along the road, where the cart has to go?
+From the attic window they could see down into the lane. An apple cart stood there with one wheel in a rut, and the owner, his horse and a man with a dog pulled at it in three directions. Alice could add their three arrows now. But she wanted to know something else. How much of each pull goes along the road, where the cart has to go?
 
 ## The mathematical secret
 
