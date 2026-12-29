@@ -1,0 +1,62 @@
+# Plan: The Cat on the Far Bank
+
+A1, Chapter 1, sections 1.1 to 1.7. This page is for writers. It tells the end.
+
+| Line | Answer |
+| --- | --- |
+| Trouble | Euclid the cat has crossed the river in the boat, has walked between the bars of a locked gate into the garden, and does not come out |
+| Clock | On Saturday at noon the mill opens its sluice. From then on the river runs at three metres each second, and no rowing boat may go out until the last day of summer. The chapter starts on Monday |
+| Mystery | Each night a lamp at the gate goes on and off. Nobody has seen the gate open for thirty years. And in the end the cat is at home, dry, and nobody has rowed |
+| Low point | 1.5. The two lines of sight cross on the map and do not cross in the air. Oliver has pointed at the evening star, and then the clouds come |
+| Rescue | 1.7. The hundred flashes, laid ten by ten, are one picture |
+| Tool | An arrow is a list. You may start it where you like |
+| Door riddle | It is printed over 1.1. In 1.2 it is found again, cut in the stone under the statue. The answer is a picture as a list of a hundred numbers |
+| Way out | The cat sleeps at the hearth with a petal of an iris on his back. On Monday Edmund asks for help with three pairs of scales, and behind his sacks there is a small door. This opens Chapter 2 |
+
+## The quest of the volume
+
+| Line | Answer |
+| --- | --- |
+| The wish on page one | To get into the garden on the far bank |
+| The locked door | The gate in 1.1, and from 2.1 on the small door without a handle in Edmund's shop |
+| What they carry | The notebook of Oliver, the maps of Alice, and from 5.3 on the red velvet box of keys |
+| Where the wish turns out to be another wish | In Chapter 14. They wanted to get in and see the garden. Margaret needs somebody who can see what is the same in a thousand flowers |
+| The way out | Oliver steers the boat home himself. A letter from the station N1 is waiting: the river that never stops |
+
+The river explains why they do not cross again in the chapters between. The notice of the harbour master holds until the last day of summer, and that is the day of 14.6.
+
+## The chain
+
+| Day | Tale | What happens | Then |
+| --- | --- | --- | --- |
+| Monday | 1.1 Where Is the Boat Going? | The boat misses the gate by fifty metres. An apple core shows why. Alice slides the arrow, they start at the willow, and they reach the gate. It is locked, and the cat walks in | so they must see over the wall, and only one place is high enough. A statue stands on it |
+| Tuesday | 1.2 The Two Giants and the Statue | Boris and Magnus have not spoken for years. Each pulls with 1,000 newtons, at a right angle, and that makes 1,414 and not 2,000. The sledge needs 1,500. Oliver brings the two ropes closer together. Under the statue there is a verse in the stone | so they stand there at night, and the lamp on the other side asks for colours |
+| Wednesday night | 1.3 The Three Lamps | With a red, a green and a yellow lamp they can answer only half of the questions, because yellow is red and green. They need the blue one of Clara. The right answer starts a message of a hundred flashes | but the harbour is too low to see where the lamp stands, so the lamps go up the north hill |
+| Thursday | 1.4 The Man Who Pulled for Nothing | The cart with the lamps is stuck. A strong sideways pull does nothing. Only the shadow of the pull on the road counts | so the cart arrives at the observatory at dusk |
+| Thursday night | 1.5 Roads That Meet in the Sky | From two windows they aim at the lamp. The two lines cross on the map and pass each other in the air. Oliver has aimed at a star. Then the clouds come | but Alice has written down the hundred flashes, and the professor needs a table for them |
+| Friday | 1.6 The Screw That Went the Wrong Way | The leg of the table has a left-handed screw. The two arrows of a turn make a third one, and it changes sides if you change the order | so the table stands |
+| Saturday | 1.7 A Creature with a Hundred Dimensions | Rain, noon, and the river is shut. Alice lays the flashes in rows of ten. It is a cat. The message of the second night is different in a few places, and Oliver sees that the tail has moved. Then the real one yawns | so somebody on the other side can draw, and somebody has a way across |
+
+The batons are a place (1.1), a person who comes in with a problem (Boris and Magnus, the carter), a thing (the notes of the flashes, the table), a question (the colours) and two changes in the world that nobody has explained yet (the lamp, the dry cat).
+
+## Who finds what
+
+| Tale | Who finds the idea | Who is wrong |
+| --- | --- | --- |
+| 1.1 | Alice | Oliver, who says that he did nothing else |
+| 1.2 | Oliver | Oliver first, who adds 1,000 and 1,000. Then Boris and Magnus, who each want to pull harder |
+| 1.3 | Alice | Oliver, who counts lamps |
+| 1.4 | Oliver | Alice, who thinks that a strong pull must help a little |
+| 1.5 | Alice sees that the lines miss each other | Oliver. The tale ends with a loss |
+| 1.6 | Oliver | Oliver and the professor, who both turn the wrong way for an hour |
+| 1.7 | Alice lays the rows, Oliver sees the tail | Nobody. The clock has run out, and they think that they have lost |
+
+## Things that must agree
+
+- East is down the river, towards the sea. North is across. The landing is at (0, 0), the gate at (0, 100), the willow at (−50, 0) and the reeds at (50, 100), in metres. The north hill is up the river on the side of the village, where the river turns.
+- The river runs at 1 metre each second until Saturday at noon and at 3 metres after that. Oliver rows at 2 metres each second.
+- The wall stands with its feet in the water. Nobody can walk along it.
+- The gate has a round lock, and somebody has put oil on it.
+- The lamp at the gate goes on for the first time on Monday evening.
+- The hundred flashes are long and short. Alice writes 1 and 0.
+- The gardener is Margaret. Nobody says her name before Chapter 14.

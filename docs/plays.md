@@ -22,7 +22,7 @@ Most plays belong to a family. Look at an earlier play of the same family before
 | Family | What the hand does | First tales |
 | --- | --- | --- |
 | The machine of the plane | Changes four numbers or an arrow, and the sheet moves | A1 3.1, 7.8, 8.1 |
-| Two arrows make a third | Stretches and adds arrows until they reach a goal | A1 1.2, 4.4, 5.1 |
+| Two arrows make a third | Stretches, moves and adds arrows until they reach a goal | A1 1.1, 1.2, 4.4, 5.1 |
 | The shadow | Turns a line and watches the shadow | A1 10.4, 14.3 |
 | Step by step | Presses "one more step" and guesses the end | A1 8.7, 8.8, 9.1 |
 | The mixer | Mixes light, sound or weights | A1 1.3, 4.2 |
