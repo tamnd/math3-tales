@@ -3,7 +3,7 @@ title: Những chiếc cân biết biến đổi
 ---
 
 ::: sofar
-**Chuyện đã qua.** Sổ giá của ông Edmund đã trôi hết mực, mấy chiếc cân tự nhúc nhích, và ông thanh tra Percy đã thu các quả cân sắt làm tang vật. Ba tờ phiếu của ga kể về đường, muối và cà phê. Oliver cho chúng đối chất, từng cái tên một rơi ra, và đáp số là 5, 3 và 4 kilôgam. Nhưng những tờ phiếu nằm trên bàn bây giờ lại là chữ của cậu, và ông Percy bảo cậu đã sửa tang vật.
+**Chuyện đã qua.** Sổ giá của ông Edmund đã trôi hết mực, mấy chiếc cân tự nhúc nhích, và ông thanh tra Percy đã thu các quả cân sắt làm tang vật. Ba tờ phiếu của ga kể về đường, muối và cà phê. Oliver cho chúng đối chất, từng cái tên một rơi ra, và đáp số là 5, 3 và 4 ki-lô-gam. Nhưng những tờ phiếu nằm trên bàn bây giờ lại là chữ của cậu, và ông Percy bảo cậu đã sửa tang vật.
 :::
 
 "Tôi không buộc tội ai cả," sáng thứ Tư ông Percy nói. "Tôi chỉ hỏi thôi."
@@ -102,7 +102,7 @@ Họ tìm tất cả những bước vừa có ích vừa có vé khứ hồi, v
 
 "Thế thì ta dùng được mẫu đơn rồi," ông Percy nói.
 
-Tờ mẫu đơn nằm trong lần lót áo khoác của ông ta, gấp làm tám. Trên đó kẻ toàn ô vuông. Có ba hàng, mỗi hàng bốn ô, trước ô cuối có một vạch dọc, rồi lại y như thế, cứ thế cho đến hết trang. Không có chỗ nào cho chữ. Không có đường, không có muối, không có dấu cộng và cũng chẳng có kilôgam.
+Tờ mẫu đơn nằm trong lần lót áo khoác của ông ta, gấp làm tám. Trên đó kẻ toàn ô vuông. Có ba hàng, mỗi hàng bốn ô, trước ô cuối có một vạch dọc, rồi lại y như thế, cứ thế cho đến hết trang. Không có chỗ nào cho chữ. Không có đường, không có muối, không có dấu cộng và cũng chẳng có ki-lô-gam.
 
 "Nó không biết người ta đang cân cái gì," ông Percy nói. "Như thế thì không ai mua chuộc được nó."
 

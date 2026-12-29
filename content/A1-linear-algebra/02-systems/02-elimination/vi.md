@@ -20,11 +20,11 @@ Có tất cả mười một quả, đều bằng sắt, từ quả mười cân
 
 Ông Edmund thức trắng đêm. Ông đã giải gần hết tập phiếu trên đinh, cứ hai tờ một, bằng những con đường của Oliver và những mũi tên của Alice, và ông tự hào lắm. Rồi ông gặp ba tờ phiếu đi liền với nhau. Chúng nói về đường, muối và cà phê, thế là thừa ra một loại. Loại hàng thứ ba đòi bức tranh phải có hướng thứ ba. Hướng ấy đâm thẳng ra khỏi bức tường, và ông đã va mũi vào nó.
 
-*1 đường, 1 muối, 1 cà phê. Tổng cộng 12 kilôgam.*
+*1 đường, 1 muối, 1 cà phê. Tổng cộng 12 ki-lô-gam.*
 
-*2 đường, 1 muối, 1 cà phê. Tổng cộng 17 kilôgam.*
+*2 đường, 1 muối, 1 cà phê. Tổng cộng 17 ki-lô-gam.*
 
-*1 đường, 2 muối, 3 cà phê. Tổng cộng 23 kilôgam.*
+*1 đường, 2 muối, 3 cà phê. Tổng cộng 23 ki-lô-gam.*
 
 "Ba nghi phạm," ông Percy nói, "và ba nhân chứng, mà ai cũng chỉ thấy họ đi cả nhóm." Nghe giọng thì biết ông ta khoái lắm. Ông ta ngồi xuống một cái thùng gỗ, đặt cuốn truyện lên bao hàng thấp nhất bên cạnh rồi vặn to ngọn đèn. "Ở chương cuối, thám tử bao giờ cũng gọi mọi người vào một phòng. Vậy ta cũng làm thế. Đường! Anh nặng bao nhiêu?"
 
@@ -142,12 +142,12 @@ Những người còn lại tìm xem mỗi phong bì có bao nhiêu cúc, tìm x
 
 ## Câu đố
 
-1. Ông Percy mang tới một vụ án ở làng khác. Nho khô, hạnh nhân và óc chó, mỗi thứ một bao, nặng 9 kilôgam. Thêm một bao hạnh nhân nữa thì được 13. Còn nếu có ba bao óc chó thay vì một thì được 15. Mỗi bao nặng bao nhiêu?
+1. Ông Percy mang tới một vụ án ở làng khác. Nho khô, hạnh nhân và óc chó, mỗi thứ một bao, nặng 9 ki-lô-gam. Thêm một bao hạnh nhân nữa thì được 13. Còn nếu có ba bao óc chó thay vì một thì được 15. Mỗi bao nặng bao nhiêu?
 2. Một quyển vở và hai cây bút chì giá 12 đồng. Hai quyển vở và ba cây bút chì giá 21 đồng. Ở đây không có hai tờ phiếu nào gần giống nhau. Bạn sẽ làm gì trước tiên?
-3. Một ông trưởng ga chỉ cân từng cặp. Đường và muối nặng 8 kilôgam, muối và cà phê nặng 7, đường và cà phê nặng 9. Bạn có tìm được ba trọng lượng mà không phải tính dài dòng không?
+3. Một ông trưởng ga chỉ cân từng cặp. Đường và muối nặng 8 ki-lô-gam, muối và cà phê nặng 7, đường và cà phê nặng 9. Bạn có tìm được ba trọng lượng mà không phải tính dài dòng không?
 
 ::: answers
-**1.** Tờ thứ hai hơn tờ thứ nhất một bao hạnh nhân và 4 kilôgam, vậy hạnh nhân nặng 4. Tờ thứ ba hơn tờ thứ nhất hai bao óc chó và 6 kilôgam, vậy óc chó nặng 3. Còn lại 2 kilôgam cho nho khô. **2.** Lấy tờ thứ nhất hai lần, được hai quyển vở và bốn cây bút chì giá 24 đồng. So với tờ thứ hai, nó hơn một cây bút và 3 đồng. Vậy một cây bút giá 3 đồng, một quyển vở giá $12-6=6$ đồng. **3.** Cộng cả ba tờ lại. Khi ấy bao nào cũng có mặt hai lần, và tổng cộng là 24. Vậy mỗi loại một bao thì nặng 12. Bớt đường và muối đi 8, còn cà phê nặng 4. Cũng như thế, đường nặng 5 và muối nặng 3.
+**1.** Tờ thứ hai hơn tờ thứ nhất một bao hạnh nhân và 4 ki-lô-gam, vậy hạnh nhân nặng 4. Tờ thứ ba hơn tờ thứ nhất hai bao óc chó và 6 ki-lô-gam, vậy óc chó nặng 3. Còn lại 2 ki-lô-gam cho nho khô. **2.** Lấy tờ thứ nhất hai lần, được hai quyển vở và bốn cây bút chì giá 24 đồng. So với tờ thứ hai, nó hơn một cây bút và 3 đồng. Vậy một cây bút giá 3 đồng, một quyển vở giá $12-6=6$ đồng. **3.** Cộng cả ba tờ lại. Khi ấy bao nào cũng có mặt hai lần, và tổng cộng là 24. Vậy mỗi loại một bao thì nặng 12. Bớt đường và muối đi 8, còn cà phê nặng 4. Cũng như thế, đường nặng 5 và muối nặng 3.
 :::
 
 ## Chỗ câu chuyện nói chưa thật

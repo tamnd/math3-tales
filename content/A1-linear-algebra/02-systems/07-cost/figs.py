@@ -1,4 +1,4 @@
-"""The pictures of A1 2.7: the contest on the square, the work as piles of sheets, the table before and after the scissors, the two flat lines, and the way of the draught."""
+"""The pictures of A1 2.7: the contest on the square, the work as piles of sheets, the table before and after the scissors, the way of the draught, and the two flat lines."""
 from math import cos, pi, sin
 from random import Random
 
@@ -79,22 +79,8 @@ b += [line(418+10*k, 12, 418+10*k, 20+20*k+8, INK, 2, 'stroke-dasharray="7 5"'),
 b += [arrow(354, 180, 404, 180, INK, 4, 14)]
 save('3-sorted.svg', 760, 360, b, 'Two square tables with twenty rows and twenty columns. On the left red and blue dots lie everywhere. On the right the red dots fill the upper left quarter and the blue dots the lower right quarter')
 
-# ---- 4: the two flat lines
-ox, oy, s = 62, 356, 1.6
-X, Y = (lambda x: ox+s*x), (lambda y: oy-s*y)
-b = [line(X(i), Y(0), X(i), Y(200), '#eee6d4', 1)+line(X(0), Y(i), X(200), Y(i), '#eee6d4', 1) for i in range(0, 201, 25)]
-b += [arrow(X(0), Y(0), X(212), Y(0), INK, 2), arrow(X(0), Y(0), X(0), Y(212), INK, 2)]
-b += [text(X(i), oy+22, i, 15) for i in (50, 100, 150, 200)]+[text(ox-10, Y(i)+5, i, 15, INK, 'end') for i in (50, 100, 150, 200)]
-b += [line(X(0), Y(200), X(200), Y(0), BLUE, 3), line(X(0), Y(2100/11), X(200), Y(100/11), SOFT, 5), line(X(0), Y(2150/11), X(200), Y(150/11), RED, 3)]
-b += [f'<circle cx="{X(100)}" cy="{Y(100)}" r="8" fill="{GREEN}" stroke="{PAPER}" stroke-width="2"/><circle cx="{X(50)}" cy="{Y(150)}" r="8" fill="{RED}" stroke="{PAPER}" stroke-width="2"/>']
-b += [f'<path d="M{X(100)-2} {Y(100)-16} Q{X(92)} {Y(140)} {X(62)} {Y(150)-4}" fill="none" stroke="{INK}" stroke-width="2.4" stroke-dasharray="6 5"/>', f'<path d="M{X(57)} {Y(150)-5} l13 -5 l-2 11 Z" fill="{INK}"/>']
-b += [text(X(100)-16, Y(100)+28, '(100, 100)', 19, GREEN, 'end'), text(X(50)+6, Y(150)-20, '(50, 150)', 19, RED, 'start')]
-b += [text(X(112), Y(168), '10x + 10y = 2000', 18, BLUE, 'start'), text(X(112), Y(150), '10x + 11y = 2100', 18, '#8d8672', 'start'), text(X(112), Y(132), '10x + 11y = 2150', 18, RED, 'start')]
-b += [text(X(207), oy-12, 'x', 19, extra='font-style="italic"'), text(ox+18, Y(206), 'y', 19, extra='font-style="italic"')]
-save('4-bags.svg', 500, 392, b, 'Two nearly parallel lines that cross at one hundred, one hundred. When one of them moves by a hair, the crossing jumps to fifty, one hundred and fifty')
 
-
-# ---- 5: the way of the draught
+# ---- 4: the way of the draught
 def sack(x, y, s=1.0, c='#cdb48a'):
     return (f'<g transform="translate({x} {y}) scale({s})"><path d="M-30 0 C-40 -24 -34 -54 -12 -66 L-16 -78 L16 -78 L12 -66 C34 -54 40 -24 30 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/>'
             '<path d="M-13 -66 H13" stroke="#7a4a2b" stroke-width="4"/></g>')
@@ -120,7 +106,21 @@ for y0, dy, x1 in ((312, 0, 540), (322, 8, 512), (334, 16, 478)):
     b.append(f'<path d="M{118+dy*3} {y0-6} C{150+dy*2} {y0+18} {170+dy} {346+dy} {230} {346+dy*1.6} S{380} {330+dy} {x1-20} {330+dy*.8}" fill="none" stroke="#fdfdf6" stroke-width="5" stroke-linecap="round" opacity=".9"/><path d="M{x1} {330+dy*.8} l-22 -9 l5 9 l-5 9 Z" fill="#fdfdf6"/>')
 b += [f'<path d="M{pans[0][0]+d} {pans[0][1]+50} q7 -11 0 -24" fill="none" stroke="#fdfdf6" stroke-width="5" stroke-linecap="round"/>' for d in (-24, 0, 24)]
 b += [sack(236, 398, 1.05, '#d8c49b'), line(406, 372, 432, 368, '#e8c25a', 3.4), cat(382, 394, .85, look=1), person('oliver', 646, 394, 1.0, -1, 12)]
-save('5-draught.svg', 760, 400, b, 'A low door with a star around its keyhole. White lines come out below the door, go between two sacks and along the floor, and rise below the left pan of the scales. The flame of a lamp leans over')
+save('4-draught.svg', 760, 400, b, 'A low door with a star around its keyhole. White lines come out below the door, go between two sacks and along the floor, and rise below the left pan of the scales. The flame of a lamp leans over')
+
+# ---- 5: the two flat lines
+ox, oy, s = 62, 356, 1.6
+X, Y = (lambda x: ox+s*x), (lambda y: oy-s*y)
+b = [line(X(i), Y(0), X(i), Y(200), '#eee6d4', 1)+line(X(0), Y(i), X(200), Y(i), '#eee6d4', 1) for i in range(0, 201, 25)]
+b += [arrow(X(0), Y(0), X(212), Y(0), INK, 2), arrow(X(0), Y(0), X(0), Y(212), INK, 2)]
+b += [text(X(i), oy+22, i, 15) for i in (50, 100, 150, 200)]+[text(ox-10, Y(i)+5, i, 15, INK, 'end') for i in (50, 100, 150, 200)]
+b += [line(X(0), Y(200), X(200), Y(0), BLUE, 3), line(X(0), Y(2100/11), X(200), Y(100/11), SOFT, 5), line(X(0), Y(2150/11), X(200), Y(150/11), RED, 3)]
+b += [f'<circle cx="{X(100)}" cy="{Y(100)}" r="8" fill="{GREEN}" stroke="{PAPER}" stroke-width="2"/><circle cx="{X(50)}" cy="{Y(150)}" r="8" fill="{RED}" stroke="{PAPER}" stroke-width="2"/>']
+b += [f'<path d="M{X(100)-2} {Y(100)-16} Q{X(92)} {Y(140)} {X(62)} {Y(150)-4}" fill="none" stroke="{INK}" stroke-width="2.4" stroke-dasharray="6 5"/>', f'<path d="M{X(57)} {Y(150)-5} l13 -5 l-2 11 Z" fill="{INK}"/>']
+b += [text(X(100)-16, Y(100)+28, '(100, 100)', 19, GREEN, 'end'), text(X(50)+6, Y(150)-20, '(50, 150)', 19, RED, 'start')]
+b += [text(X(112), Y(168), '10x + 10y = 2000', 18, BLUE, 'start'), text(X(112), Y(150), '10x + 11y = 2100', 18, '#8d8672', 'start'), text(X(112), Y(132), '10x + 11y = 2150', 18, RED, 'start')]
+b += [text(X(207), oy-12, 'x', 19, extra='font-style="italic"'), text(ox+18, Y(206), 'y', 19, extra='font-style="italic"')]
+save('5-bags.svg', 500, 392, b, 'Two nearly parallel lines that cross at one hundred, one hundred. When one of them moves by a hair, the crossing jumps to fifty, one hundred and fifty')
 
 # ---- the first moment of the play
 b = [pile(210, 226, 20, LARGE), text(210, 262, '5910', 26, BLUE), text(210, 288, '20', 18)]
