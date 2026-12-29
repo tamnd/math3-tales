@@ -2,7 +2,7 @@
 
 One section of the Math 3.0 handbook becomes one tale. This page says what a tale has in it, how it sounds and which files it needs. The page [chapter.md](chapter.md) says how to write a whole chapter. The page [quality.md](quality.md) says when a tale is done.
 
-Read the model first: [A1 14.1, The Secret of Margaret's Garden](../content/A1-linear-algebra/14-data-pca/01-data-matrix/en.md), and its [Vietnamese text](../content/A1-linear-algebra/14-data-pca/01-data-matrix/vi.md).
+Read the model first: [A1 14.1, The Notebook of a Thousand Flowers](../content/A1-linear-algebra/14-data-pca/01-data-matrix/en.md), and its [Vietnamese text](../content/A1-linear-algebra/14-data-pca/01-data-matrix/vi.md).
 
 The tales are being written again. A new tale has the line `form: 2` in its front matter, and this page is about these tales only. The older tales have another order of parts. They stay in the books until a new tale takes their place.
 
@@ -106,7 +106,7 @@ A tale is Markdown for pandoc. One paragraph is one line. The title has no numbe
 
 ```
 ---
-title: The Secret of Margaret's Garden
+title: The Notebook of a Thousand Flowers
 form: 2
 ---
 

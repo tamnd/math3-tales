@@ -21,7 +21,7 @@ At the end of a chapter there is a workshop with experiments, puzzles and a thin
 
 **Everything in a history note is true. Everything else is a tale.**
 
-[The Secret of Margaret's Garden](content/A1-linear-algebra/14-data-pca/01-data-matrix/en.md) is a good place to start.
+[The Notebook of a Thousand Flowers](content/A1-linear-algebra/14-data-pca/01-data-matrix/en.md) is a good place to start.
 
 The level of a tale is the level of its volume. A tale of a school volume is for a child and an adult. A tale of a university volume is for a reader who finished school.
 

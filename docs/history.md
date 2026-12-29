@@ -7,9 +7,9 @@ Each tale ends with one or two notes about real people, real words and real thin
 A note has 60 to 120 words and starts with some bold words. Its last sentence goes back to the idea of the tale. Then comes a line in italics with the source.
 
 ```
-**The man who drew the line first.** In 1901, Karl Pearson ...
+**These flowers are real.** The five rows in Margaret's notebook come from ...
 
-*Source: K. Pearson, On Lines and Planes of Closest Fit to Systems of Points in Space, 1901.*
+*Source: R documentation, "Edgar Anderson's Iris Data".*
 ```
 
 A good note answers one of these questions: Who was it? How did it happen? Where does the word come from? Where can I see it? Who needs this today? What was the error? What is still open, and on which date?
