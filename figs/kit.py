@@ -46,7 +46,8 @@ SKIN = '#f0cba8'
 def person(who, x, y, s=1.0, look=1, arm=None):
     """One of the cast, standing at (x, y). look is 1 (right) or -1 (left); arm is the angle of the front arm in degrees, 0 = forward."""
     C = dict(oliver=dict(h=118, coat='#2f6f8f', hair='#8a5a2b', legs='#4a4a55'), alice=dict(h=104, coat='#d9a41c', hair='#2f2320', legs='#7a4a2b'),
-             abel=dict(h=146, coat='#6b5b8c', hair='#e9e6de', legs='#3b3a36'), bernard=dict(h=134, coat='#7a3b2e', hair='#dcdcdc', legs='#3b3a36'))[who]
+             abel=dict(h=146, coat='#6b5b8c', hair='#e9e6de', legs='#3b3a36'), bernard=dict(h=134, coat='#7a3b2e', hair='#dcdcdc', legs='#3b3a36'),
+             nell=dict(h=136, coat='#2f6b5e', hair='#a8492e', legs='#3b3a36'))[who]
     h, k = C['h'], C['coat']; top = -h; hy = top+17; sh = top+36; hip = -h*.34 if who in ('oliver', 'alice') else -h*.14
     g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
     for dx in (-6, 7): g += f'<path d="M{dx} {hip-4:.1f} L{dx} -3 L{dx+6} -3" fill="none" stroke="{C["legs"]}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -61,10 +62,14 @@ def person(who, x, y, s=1.0, look=1, arm=None):
     g += f'<circle cx="0" cy="{hy:.1f}" r="15.5" fill="{SKIN}"/>'
     if who in ('oliver', 'alice'): g += f'<path d="M-16.5 {hy+3:.1f} C-20 {hy-20:.1f} 12 {hy-26:.1f} 15.5 {hy-4:.1f} C6 {hy-3:.1f} -2 {hy-8:.1f} -6 {hy-9:.1f} C-8 {hy-3:.1f} -11 {hy+2:.1f} -16.5 {hy+3:.1f} Z" fill="{C["hair"]}"/>'
     if who == 'oliver': g += f'<path d="M-4 {hy-18:.1f} l5 -8 l1 8 Z" fill="{C["hair"]}"/>'
+    if who == 'nell':
+        g += f'<path d="M-2 {sh+16:.1f} L12 {sh+16:.1f} L14 {hip-2:.1f} L-6 {hip-2:.1f} Z" fill="#f3ecd9"/><circle cx="-13" cy="{hy-14:.1f}" r="8" fill="{C["hair"]}"/>'
+        g += f'<path d="M-15.5 {hy+4:.1f} C-20 {hy-18:.1f} 12 {hy-24:.1f} 15 {hy-5:.1f} C6 {hy-6:.1f} -4 {hy-8:.1f} -15.5 {hy+4:.1f} Z" fill="{C["hair"]}"/>'
+        g += f'<line x1="-14" y1="{hy+2:.1f}" x2="6" y2="{hy-8:.1f}" stroke="{GOLD}" stroke-width="3" stroke-linecap="round"/>'
     if who == 'abel': g += f'<path d="M-15 {hy+6:.1f} C-26 {hy+2:.1f} -24 {hy-12:.1f} -15 {hy-12:.1f} C-10 {hy-22:.1f} 4 {hy-20:.1f} 6 {hy-14:.1f} C0 {hy-10:.1f} -8 {hy-8:.1f} -15 {hy+6:.1f} Z" fill="{C["hair"]}" stroke="#bdb8aa"/><path d="M2 {hy+7:.1f} q6 -4 12 1 q-6 3 -12 -1" fill="{C["hair"]}" stroke="#bdb8aa"/>'
     if who == 'bernard': g += f'<path d="M-13 {hy+4:.1f} C-12 {hy+22:.1f} -4 {hy+42:.1f} 4 {hy+44:.1f} C12 {hy+38:.1f} 16 {hy+18:.1f} 14 {hy+5:.1f} C8 {hy+9:.1f} -6 {hy+10:.1f} -13 {hy+4:.1f} Z" fill="{C["hair"]}" stroke="#b5b5b5"/>'
     g += f'<circle cx="4" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/>'
-    if who in ('oliver', 'alice'): g += f'<path d="M4 {hy+6:.1f} q4 3.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
+    if who in ('oliver', 'alice', 'nell'): g += f'<path d="M4 {hy+6:.1f} q4 3.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
     if who in ('abel', 'bernard'): g += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1:.1f}" r="4"/><circle cx="11.6" cy="{hy-1:.1f}" r="4"/></g>'
     return g+'</g>'
 

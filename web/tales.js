@@ -3,7 +3,7 @@ const Tales = {
   lang: document.documentElement.lang === 'vi' ? 'vi' : 'en',
   num(x, d = 1) { const s = (Math.abs(x) < 0.5 * 10 ** -d ? 0 : x).toFixed(d); return (Tales.lang === 'vi' ? s.replace('.', ',') : s).replace('-', '−'); },
   el(tag, attrs = {}, ...kids) {
-    const svg = ['svg','g','line','rect','circle','ellipse','path','polygon','text'].includes(tag);
+    const svg = ['svg','g','line','rect','circle','ellipse','path','polygon','polyline','text'].includes(tag);
     const e = svg ? document.createElementNS('http://www.w3.org/2000/svg', tag) : document.createElement(tag);
     for (const [k, v] of Object.entries(attrs)) k.startsWith('on') ? e.addEventListener(k.slice(2), v) : e.setAttribute(k, v);
     e.append(...kids); return e;
