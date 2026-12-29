@@ -1,151 +1,172 @@
-"""The pictures of A1 6.4: the old page and the card, the garlands, the machine on four bolts, the pins and the baskets."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, line, person, save, text
+"""The six pictures of A1 6.4, drawn from the numbers of sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import SLOPE, A, S, T, use
 
-STONE, JOINT, WALL, BRASS, CLOAK = '#f4f0e4', '#d9d2bf', '#e3dcc9', '#b98d3c', '#8d8c88'
-
-
-def path(pts, c, o=1.0, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" opacity="{o}" {extra}/>'
-
-
-def lantern(x, y):
-    return f'<path d="M{x-7} {y+6} q7 -12 14 0" fill="none" stroke="{INK}" stroke-width="2"/><rect x="{x-9}" y="{y+6}" width="18" height="22" rx="3" fill="#ffd95e" stroke="{INK}" stroke-width="2"/><path d="M{x-11} {y+6} h22 M{x-11} {y+28} h22" stroke="{INK}" stroke-width="3"/>'
-
-
-def keeper(x, y, s=1.0, look=1, glow=0, book=True):
-    """The keeper of the hall: a grey cloak with a hood, a book under one arm and the lantern in the other hand."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += f'<circle cx="46" cy="-74" r="{glow}" fill="#ffe9a8" opacity=".35"/><circle cx="46" cy="-74" r="{glow*.55:.0f}" fill="#ffe9a8" opacity=".45"/>' if glow else ''
-    g += '<path d="M-7 -8 V-2 h7 M8 -8 V-2 h7" fill="none" stroke="#4a4a55" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<path d="M-13 -100 C-22 -70 -26 -30 -27 -9 H25 C24 -36 20 -72 13 -100 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/><path d="M3 -98 C5 -64 6 -34 6 -9" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
-    g += f'<circle cx="1" cy="-118" r="15.5" fill="{SKIN}"/><path d="M9 -130 C2 -124 -4 -112 -8 -104 C-14 -108 -14 -128 -4 -133 Z" fill="#f2efe6"/>'
-    g += f'<path d="M13 -132 C2 -146 -24 -140 -23 -112 C-22 -100 -18 -96 -14 -92 L12 -96 C4 -99 -8 -102 -9 -114 C-9 -126 2 -132 13 -132 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/>'
-    g += f'<circle cx="6" cy="-119" r="1.7" fill="{INK}"/><circle cx="12.5" cy="-119" r="1.7" fill="{INK}"/><path d="M5 -110 h7" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    if book:
-        g += f'<path d="M-24 -72 L4 -78 L9 -42 L-19 -36 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/><path d="M-10 -92 C-20 -70 -14 -58 -4 -56" fill="none" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M-10 -92 C-20 -70 -14 -58 -4 -56" fill="none" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/>'
-    g += f'<path d="M8 -90 L40 -92" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M8 -90 L40 -92" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="-92" r="4.6" fill="{SKIN}"/>'
-    return g+lantern(46, -90)+'</g>'
-
-
-def nail(x, y):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
+BRASS = '#b58b45'
+TEXT = {
+    'en': dict(
+        inn='before the gate', out='after the gate', first='where (1, 0) lands', second='where (0, 1) lands', one='first number', two='second number',
+        take='take this column 4 times', take2='and this one 2 times', turn='Order 1: a quarter turn', same='Order 2: the same place twice', both='both at (2, 1)', brick=['1', 'x', 'x²'], slope=['0', '1', '2x'],
+        how=['how much of 1', 'how much of x'], T='T', S='stretch', orders=['first T, then stretch', 'first stretch, then T'], end='end',
+        road=[('A thick book', 'a line for each arrow'), ('A basis', 'keep only these lines'), ('Columns', 'where the basis lands'), ('Any arrow', 'mix the columns'), ('Two gates', 'move the columns again')],
+        titles=['The arrow (4, 2) made of four short arrows and two others, and after the gate the arrow (10, 10) made in the same way',
+                'The matrix with rows 1 3 and 2 1; its first column is where (1, 0) lands, its second where (0, 1) lands',
+                'The basis arrows and their sum before the gate, after a quarter turn, and after a gate that sends both to (2, 1)',
+                'The blocks 1, x and x² go into the slope gate and come out as 0, 1 and 2x, which fill the three columns of a matrix',
+                'The arrow (1, 0) goes through T and then the stretch gate to (2, 2), and in the other order to (2, 4)',
+                'The steps of the tale: thick book, basis, columns, any arrow, two gates']),
+    'vi': dict(
+        inn='trước cổng', out='sau cổng', first='chỗ (1, 0) rơi xuống', second='chỗ (0, 1) rơi xuống', one='số thứ nhất', two='số thứ hai',
+        take='lấy cột này 4 lần', take2='và cột này 2 lần', turn='Đơn 1: quay một phần tư vòng', same='Đơn 2: hai lần cùng một chỗ', both='cả hai ở (2, 1)', brick=['1', 'x', 'x²'], slope=['0', '1', '2x'],
+        how=['có bao nhiêu 1', 'có bao nhiêu x'], T='T', S='kéo giãn', orders=['T trước, kéo giãn sau', 'kéo giãn trước, T sau'], end='đích',
+        road=[('Cuốn sổ dày', 'mỗi mũi tên một dòng'), ('Cơ sở', 'chỉ giữ mấy dòng này'), ('Các cột', 'chỗ cơ sở rơi xuống'), ('Mũi tên khác', 'ghép từ các cột'), ('Hai cổng', 'biến đổi cột lần nữa')],
+        titles=['Mũi tên (4, 2) ghép từ bốn mũi tên ngắn và hai mũi tên khác; sau cổng, mũi tên (10, 10) cũng ghép như thế',
+                'Ma trận có hai hàng 1 3 và 2 1; cột đầu là chỗ (1, 0) rơi xuống, cột sau là chỗ (0, 1) rơi xuống',
+                'Hai mũi tên cơ sở và tổng của chúng trước cổng, sau khi quay một phần tư vòng, và sau cổng đưa cả hai tới (2, 1)',
+                'Ba viên 1, x và x² đi vào cổng tính độ dốc, ra thành 0, 1 và 2x, lấp đầy ba cột của ma trận',
+                'Mũi tên (1, 0) qua T rồi qua cổng kéo giãn thì tới (2, 2), theo thứ tự ngược lại thì tới (2, 4)',
+                'Các bước của truyện: cuốn sổ dày, cơ sở, các cột, mũi tên khác, hai cổng']),
+}
 
 
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w}" height="{h}" fill="{c}" {extra}/>'
+def arch(s, x, y, w=50, h=96, colour=BRASS):
+    r = w / 2
+    s.path(f'M{x-r} {y}V{y-h+r}A{r} {r} 0 0 1 {x+r} {y-h+r}V{y}', '#fbf3df', colour, 7)
+    s.line(x, y - 4, x, y - h + 6, colour, 1.5)
+    s.dot(x + 7, y - h * .42, colour, 3)
 
 
-def garland(cx, cy, p, x0, x1, kx, ky, n=11, c='#ffd95e'):
-    """Lamps on the curve p[0] + p[1]x + p[2]x^2 on a dark wall. The zero is at (cx, cy)."""
-    at = lambda x: (cx+kx*x, cy-ky*sum(q*x**i for i, q in enumerate(p)))
-    pts = [at(x0+(x1-x0)*i/40) for i in range(41)]
-    lamps = [at(x0+(x1-x0)*i/(n-1)) for i in range(n)]
-    return '<path d="M'+' L'.join(f'{a:.1f} {b:.1f}' for a, b in pts)+f'" fill="none" stroke="{SOFT}" stroke-width="1.6"/>'+''.join(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="9" fill="{c}" opacity=".25"/><circle cx="{a:.1f}" cy="{b:.1f}" r="4" fill="{c}"/>' for a, b in lamps)
+def pt(v):
+    return f'({", ".join(str(x) for x in v)})'.replace('-', '−')
 
 
-def dark(x, y, w, h, cx, cy, kx, ky):
-    """A piece of the dark wall with squares and its two axes."""
-    g = rect(x, y, w, h, NIGHT, 'rx="6"')
-    for i in range(-20, 21):
-        if x < cx+kx*i < x+w:
-            g += line(cx+kx*i, y, cx+kx*i, y+h, '#8f98b5' if i == 0 else '#4a5270', 1.1)
-        if y < cy-ky*i < y+h:
-            g += line(x, cy-ky*i, x+w, cy-ky*i, '#8f98b5' if i == 0 else '#4a5270', 1.1)
-    return g
+def chain(s, p, steps):
+    """Arrows one after the other: steps is a list of (vector, how many times, colour). It returns the end."""
+    x = y = 0
+    for (a, b), many, c in steps:
+        for _ in range(many):
+            s.arrow(*p(x, y), *p(x + a, y + b), c, 3, head=9)
+            x, y = x + a, y + b
+    return x, y
 
 
-def frame(x, y, w=34, h=74):
-    """A gate as narrow as a picture frame, with its foot at (x, y)."""
-    return rect(x-w/2, y-h, w, h, '#e7cf97', f'rx="4" stroke="{BRASS}" stroke-width="7"')
+def mixture(t, num):
+    s = Sheet(700, 400)
+    e1, e2 = (1, 0), (0, 1)
+    p = s.plane(40, 340, 42, (0, 5), (0, 3), num=num)
+    q = s.plane(400, 340, 26, (0, 10), (0, 11), step=2, num=num)
+    s.text(p(2.5, 0)[0], 26, t['inn'], size=16, bold=True)
+    s.text(q(5, 0)[0], 26, t['out'], size=16, bold=True)
+    arch(s, 318, 340, 46, 104)
+    s.text(318, 366, 'T', size=17, bold=True)
+    for plane, (a, b) in ((p, (e1, e2)), (q, (T(e1), T(e2)))):
+        end = (4 * a[0] + 2 * b[0], 4 * a[1] + 2 * b[1])
+        s.line(*plane(0, 0), *plane(*end), GREY, 1.6, dash='6 5')
+        assert chain(s, plane, [(a, 4, BLUE), (b, 2, ORANGE)]) == end
+        s.dot(*plane(*end), INK, 6)
+    s.text(p(4, 2)[0], p(4, 2)[1] - 14, pt((4, 2)), size=16, bold=True)
+    s.text(q(10, 10)[0] - 14, q(10, 10)[1] - 12, pt(T((4, 2))), size=16, bold=True)
+    s.text(p(2, 0)[0], 382, f'4 · {pt(e1)}', BLUE, size=16, bold=True)
+    s.text(p(4, 1)[0] + 12, p(4, 1)[1] + 6, f'2 · {pt(e2)}', ORANGE, at='start', size=16, bold=True)
+    s.text(q(3.9, 0)[0], q(0, 6.6)[1], f'4 · {pt(T(e1))}', BLUE, at='start', size=16, bold=True)
+    s.text(q(6, 0)[0], q(0, 9.5)[1], f'2 · {pt(T(e2))}', ORANGE, size=16, bold=True)
+    return s
 
 
-def plate(x, y, rows, cw=30, ch=30, blank=False):
-    """A brass plate with numbers. Its top left corner is at (x, y)."""
-    w, h = cw*len(rows[0])+16, ch*len(rows)+14
-    g = rect(x, y, w, h, '#e7cf97', f'rx="6" stroke="{BRASS}" stroke-width="3"')
-    if not blank:
-        g += ''.join(text(x+8+cw*(j+.5), y+7+ch*(i+.5)+7, str(v), 20, INK) for i, row in enumerate(rows) for j, v in enumerate(row))
-    return g
+def reading(t, num):
+    s = Sheet(700, 290)
+    s.matrix(280, 96, [[str(x) for x in row] for row in A], w=66, h=50, fill=lambda i, j: (ORANGE if j else BLUE, .28))
+    s.text(300, 34, t['first'], BLUE, at='end', size=16, bold=True)
+    s.arrow(304, 40, 311, 82, BLUE, 2.2)
+    s.text(396, 34, t['second'], ORANGE, at='start', size=16, bold=True)
+    s.arrow(392, 40, 385, 82, ORANGE, 2.2)
+    s.text(256, 127, t['one'], GREY, at='end', size=15)
+    s.text(256, 182, t['two'], GREY, at='end', size=15)
+    s.text(300, 266, t['take'], BLUE, at='end', size=16)
+    s.arrow(304, 254, 311, 216, BLUE, 2.2)
+    s.text(396, 266, t['take2'], ORANGE, at='start', size=16)
+    s.arrow(392, 254, 385, 216, ORANGE, 2.2)
+    s.text(450, 155, f'{pt((4, 2))} → {pt(T((4, 2)))}', at='start', size=17, bold=True)
+    return s
 
 
-def petal(x, y, s=1.0):
-    return f'<path transform="translate({x} {y}) scale({s})" d="M0 0 C-14 -10 -12 -30 2 -36 C14 -28 14 -8 0 0 Z M0 0 C1 -12 2 -22 2 -32" fill="#b9826b" stroke="{INK}" stroke-width="1.2"/>'
+def orders(t, num):
+    s = Sheet(700, 220)
+    u = 44
+    jobs = [(60, (0, 3), t['inn'], (1, 0), (0, 1)), (330, (-2, 2), t['turn'], (0, 1), (-1, 0)), (490, (0, 4), t['same'], (2, 1), (2, 1))]
+    for k, (x, xs, name, a, b) in enumerate(jobs):
+        p = s.plane(x, 170, u, xs, (0, 2), numbers=False, num=num)
+        mid = p((xs[0] + xs[1]) / 2, 0)[0]
+        s.text(mid, 30, name, size=15, bold=True)
+        total = (a[0] + b[0], a[1] + b[1])
+        s.arrow(*p(0, 0), *p(*total), INK, 2.4, dash='6 4')
+        s.arrow(*p(0, 0), *p(*b), ORANGE, 7 if k == 2 else 4, head=13)
+        s.arrow(*p(0, 0), *p(*a), BLUE, 3 if k == 2 else 4, head=8 if k == 2 else 13)
+        s.text(p(*total)[0] + (6 if k != 1 else -4), p(*total)[1] - 9, pt(total), size=14, bold=True)
+        if k == 0:
+            s.text(p(1, 0)[0], 194, pt(a), BLUE, size=14, bold=True)
+            s.text(p(0, 1)[0] - 10, p(0, 1)[1] + 6, pt(b), ORANGE, at='end', size=14, bold=True)
+        elif k == 1:
+            s.text(p(0, 1)[0] + 10, p(0, 1)[1] - 2, pt(a), BLUE, at='start', size=14, bold=True)
+            s.text(p(-1, 0)[0], 194, pt(b), ORANGE, size=14, bold=True)
+        else:
+            s.text(p(2, 1)[0] + 4, p(2, 1)[1] + 26, t['both'], ORANGE, at='start', size=14, bold=True)
+    return s
 
 
-NIGHT = '#262c45'
-faint = lambda g: f'<g opacity=".55">{g}</g>'
+def slope(t, num):
+    s = Sheet(700, 330)
+    arch(s, 348, 124, 150, 110)
+    for j in range(3):
+        y = 34 + 34 * j
+        s.rect(176, y - 17, 60, 28, SAND, GREY, r=5)
+        s.text(206, y + 3, t['brick'][j], size=17, bold=True)
+        s.arrow(240, y - 3, 266, y - 3, GREY, 2)
+        s.arrow(430, y - 3, 456, y - 3, GREY, 2)
+        s.rect(460, y - 17, 60, 28, ORANGE if j else 'none', GREY, r=5, opacity=.28 if j else 1)
+        s.text(490, y + 3, t['slope'][j], size=17, bold=True)
+    x = 254
+    s.matrix(x, 198, [[str(v) for v in row] for row in SLOPE], w=60, h=44, fill=lambda i, j: (ORANGE, .28) if SLOPE[i][j] else (SAND, 1))
+    for j in range(3):
+        s.text(x + 30 + 65 * j, 172, f"{t['brick'][j]} → {t['slope'][j]}", size=15, bold=True)
+        s.arrow(x + 30 + 65 * j, 178, x + 30 + 65 * j, 192, GREY, 1.6, head=7)
+    for i in range(2):
+        s.text(x + 212, 226 + 49 * i, t['how'][i], GREY, at='start', size=15)
+    return s
 
-if __name__ == '__main__':
-    # ---- 1: the page and the card
-    W, H, K = 760, 400, 25
-    b = [rect(0, 0, W, H, WALL)]
-    b += [f'<g transform="rotate(-2 190 200)">{rect(38+4*i, 26+3*i, 290, 340, PAPER, f"""stroke="{SOFT}" stroke-width="1" """)}</g>' for i in (4, 3, 2, 1, 0)]
-    go = lambda x, y: (2*x+y, x+3*y)
-    rods = [(1, 0), (3, 1), (0, 1), (2, 2), (4, 2), (5, 0), (1, 4), (3, 3), (2, 1), (0, 5), (6, 1)]
-    col = {(1, 0): BLUE, (0, 1): RED, (4, 2): GREEN}
-    for i, p in enumerate(rods):
-        y = 62+27*i
-        c = col.get(p, SOFT)
-        b += [f'<g transform="rotate(-2 190 200)">{text(112, y, f"({p[0]}, {p[1]})", 17, c)}{arrow(150, y-5, 186, y-5, c, 2, 8)}{text(240, y, f"({go(*p)[0]}, {go(*p)[1]})", 17, c)}</g>']
-    to = lambda x, y: (416+K*x, 340-K*y)
-    b += [rect(388, 34, 340, 334, PAPER, f'rx="10" stroke="{BRASS}" stroke-width="4"')]
-    b += [line(to(i, 0)[0], 60, to(i, 0)[0], 355, JOINT, 1.1) for i in range(12)]+[line(400, to(0, j)[1], 716, to(0, j)[1], JOINT, 1.1) for j in range(12)]
-    b += [arrow(*to(0, 0), *to(10, 10), GREEN, 3.4, 12)]
-    b += [faint(arrow(*to(2*i, i), *to(2*i+2, i+1), BLUE, 2.4, 10)) for i in range(1, 4)]+[arrow(*to(0, 0), *to(2, 1), BLUE, 4, 10)]
-    b += [faint(arrow(*to(8+i, 4+3*i), *to(9+i, 7+3*i), RED, 2.4, 10)) for i in range(2)]+[arrow(*to(0, 0), *to(1, 3), RED, 4, 10)]
-    b += [text(*to(2.1, .25), '(2, 1)', 16, BLUE, 'start'), text(*to(.5, 3.3), '(1, 3)', 16, RED), text(*to(9.6, 10.35), '(10, 10)', 16, GREEN, 'end'), plate(626, 268, ((2, 1), (1, 3))), nail(*to(0, 0))]
-    save('1-two-rods.svg', W, H, b, 'On the left a thick heap of pages with many lines, for example (4, 2) becomes (10, 10). On the right one card with squared paper: the arrows (2, 1) and (1, 3), and four of the first with two of the second reach (10, 10). In the corner the plate 2 1 over 1 3')
 
-    # ---- 2: the garlands
-    W, H = 760, 470
-    b = [rect(0, 0, W, H, PAPER)]
-    keys = (((1, 0, 0), (0, 0)), ((0, 1, 0), (1, 0)), ((0, 0, 1), (0, 2)))
-    for i, (p, q) in enumerate(keys):
-        x = 14+250*i
-        b += [dark(x, 34, 92, 150, x+46, 150, 20, 20), garland(x+46, 150, p, -1.6, 1.6, 20, 20, 9), frame(x+120, 148), dark(x+142, 34, 92, 150, x+188, 110, 20, 20), garland(x+188, 110, q, -2 if q[1] == 0 else -1.7, 2 if q[1] == 0 else 1.7, 20, 20, 9, '#9fd8ff')]
-        b += [text(x+46, 24, ('1', 'x', 'x²')[i], 18, INK), text(x+188, 24, ('0', '1', '2x')[i], 18, INK)]
-    b += [dark(110, 232, 200, 222, 210, 424, 60, 14), garland(210, 424, (5, 3, 4), -1.5, 1.1, 60, 14, 15), frame(380, 390, 48, 110), dark(450, 232, 200, 222, 550, 350, 60, 14), garland(550, 350, (3, 8), -1.25, .62, 60, 14, 13, '#9fd8ff')]
-    b += [text(210, 222, '5 + 3x + 4x²', 18, INK), text(550, 222, '3 + 8x', 18, INK), arrow(318, 340, 344, 340, INK, 2.4, 9), arrow(414, 340, 442, 340, INK, 2.4, 9)]
-    b += [text(120, 424-14*5+5, '5', 14, '#ffd95e', 'start'), text(460, 350-14*3+5, '3', 14, '#9fd8ff', 'start'), person('oliver', 56, 456, 1.2, 1, -10), person('alice', 704, 456, 1.2, -1, 20)]
-    save('2-garlands.svg', W, H, b, 'Above, three garlands of lamps on dark walls go through a narrow gate: 1 becomes 0, x becomes 1, and x squared becomes 2x. Below, the garland 5 + 3x + 4x squared becomes the straight garland 3 + 8x')
+def twice(t, num):
+    s = Sheet(700, 420)
+    u = 30
+    for row, gates in enumerate(('TS', 'ST')):
+        y = 180 + 200 * row
+        v = (1, 0)
+        s.text(16, y - 144, t['orders'][row], at='start', size=16, bold=True)
+        for k in range(3):
+            x = 40 + 250 * k
+            p = s.plane(x, y, u, (0, 3), (0, 4), step=1, numbers=True, num=num)
+            s.arrow(*p(0, 0), *p(*v), (INK, BLUE if gates[0] == 'T' else ORANGE, INK)[k], 4, head=12)
+            s.text(p(*v)[0] + 9, p(*v)[1] + (4 if v[1] else -9), pt(v), at='start', size=16, bold=True)
+            if k < 2:
+                g = gates[k]
+                arch(s, x + 176, y, 40, 84, BLUE if g == 'T' else ORANGE)
+                s.text(x + 176, y + 24, t[g], BLUE if g == 'T' else ORANGE, size=15, bold=True)
+                v = T(v) if g == 'T' else use(S, v)
+    return s
 
-    # ---- 3: the machine on four bolts
-    W, H, K = 760, 400, 44
-    b = [rect(0, 0, W, H, WALL), rect(0, 300, W, 100, STONE)]+[line(x, 300, 380+(x-380)*1.7, H, JOINT, 1.3) for x in range(-20, 800, 60)]
-    b += [rect(290, 90, 180, 236, '#5f7f68', f'rx="8" stroke="{INK}" stroke-width="2"'), rect(306, 326, 148, 14, '#4a6552', f'stroke="{INK}" stroke-width="1.4"')]
-    b += [rect(308, 214, 38, 70, INK, 'rx="4"'), rect(414, 214, 38, 70, INK, 'rx="4"'), plate(342, 116, ((2, 1), (1, 1)), 30, 30, True), line(352, 178, 370, 126, '#fff8dd', 6, 'opacity=".8"'), line(372, 178, 390, 126, '#fff8dd', 3, 'opacity=".8"')]
-    b += [f'<circle cx="{x}" cy="{y}" r="7" fill="{SOFT}" stroke="{INK}" stroke-width="1.6"/>'+line(x-4, y, x+4, y, INK, 1.6) for x, y in ((280, 334), (480, 334), (268, 360), (492, 360))]+[f'<path d="M290 322 L262 366 H498 L470 322" fill="none" stroke="{INK}" stroke-width="2"/>']
-    left, right = (lambda x, y: (92+K*x, 236-K*y)), (lambda x, y: (548+K*x, 236-K*y))
-    for to, x0, x1, a, c in ((left, -1, 3, (1, 0), (0, 1)), (right, 0, 4, (2, 1), (1, 1))):
-        b += [rect(to(x0, 0)[0]-12, 60, K*(x1-x0)+24, 208, PAPER, f'stroke="{SOFT}"')]+[line(to(i, 0)[0], 60, to(i, 0)[0], 268, JOINT, 1.2) for i in range(x0, x1+1)]+[line(to(x0, 0)[0]-12, to(0, j)[1], to(x1, 0)[0]+12, to(0, j)[1], JOINT, 1.2) for j in range(4)]
-        b += [arrow(*to(0, 0), *to(*a), BLUE, 4.4, 13), arrow(*to(0, 0), *to(*c), RED, 4.4, 13), nail(*to(0, 0))]
-    b += [text(*left(1.2, -.12), '(1, 0)', 16, BLUE, 'start'), text(*left(.15, 1.1), '(0, 1)', 16, RED, 'start'), text(*right(2.15, .9), '(2, 1)', 16, BLUE, 'start'), text(*right(.9, 1.3), '(1, 1)', 16, RED)]
-    b += [person('oliver', 66, 390, 1.15, 1, 30), person('alice', 150, 392, 1.15, 1, -10), keeper(690, 392, 1.1, -1, 10, False), f'<g transform="translate(588 352)"><path d="M0 0 Q-20 -10 -42 -2 V-30 Q-20 -38 0 -28 Q20 -38 42 -30 V-2 Q20 -10 0 0 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/><path d="M0 -28 V0" stroke="{SOFT}"/></g>', petal(592, 334, .95)]
-    save('3-machine.svg', W, H, b, 'A green machine stands on the white stones, held by four bolts. The brass plate on its front is blank. The arrow (1, 0) becomes (2, 1) and the arrow (0, 1) becomes (1, 1). The keeper stands beside a thin open book with a dry petal in it')
 
-    # ---- 4: the empty wall and the pins
-    W, H, K = 760, 400, 52
-    b = [rect(0, 0, W, H, '#cdc6b4'), rect(118, 20, 489, 252, '#fbf5df')]+[line(144+K*i, 20, 144+K*i, 272, JOINT, 1.4) for i in range(9)]+[line(118, 246-K*j, 607, 246-K*j, JOINT, 1.4) for j in range(5)]
-    b += [rect(0, 272, W, 128, STONE), line(0, 272, W, 272, INK, 1.6)]+[line(x, 272, 380+(x-380)*1.9, H, JOINT, 1.3) for x in range(-20, 800, 60)]+[line(0, 316, W, 316, JOINT, 1.3)]
-    for i in range(13):
-        x = 250+22*i+(9 if i > 8 else 0)
-        b += [line(x, 348, x+5, 372, '#6f6d66', 2.4), f'<circle cx="{x}" cy="346" r="4.6" fill="{RED if i % 3 else BLUE}" stroke="{INK}" stroke-width="1"/>']
-    b += [person('oliver', 206, 390, 1.3, 1, -50), person('alice', 330, 300, 1.05, 1, 52), keeper(668, 372, 1.25, -1, 60, False)]
-    save('4-pins.svg', W, H, b, 'The far wall with its squares is empty. Alice lays a hand on it. In front of it on the white stones lies a neat row of pins, and Oliver looks down at them. The keeper lifts the lantern')
+def road(t, num):
+    s = Sheet(700, 210)
+    s.road(t['road'])
+    return s
 
-    # ---- 5: the baskets
-    W, H = 760, 290
-    apple = lambda x, y: f'<circle cx="{x}" cy="{y}" r="15" fill="{RED}" stroke="{INK}" stroke-width="1.4"/><path d="M{x} {y-13} q2 -10 9 -11" fill="none" stroke="{INK}" stroke-width="2"/>'
-    egg = lambda x, y: f'<path d="M{x-12} {y+3} C{x-12} {y-22} {x+12} {y-22} {x+12} {y+3} C{x+12} {y+18} {x-12} {y+18} {x-12} {y+3} Z" fill="#fff" stroke="{INK}" stroke-width="1.4"/>'
-    bun = lambda x, y: f'<path d="M{x-20} {y+13} Q{x-24} {y-14} {x} {y-14} Q{x+24} {y-14} {x+20} {y+13} Z" fill="#d6a255" stroke="{INK}" stroke-width="1.4"/><path d="M{x-8} {y-6} l5 8 M{x+4} {y-7} l5 8" stroke="{INK}" stroke-width="1.4"/>'
-    b = [rect(0, 0, W, H, PAPER), rect(0, 214, W, 76, STONE), line(0, 214, W, 214, SOFT, 2)]
-    for x, (p, q) in ((110, (apple, egg)), (290, (egg, bun)), (470, (apple, bun))):
-        b += [f'<path d="M{x-46} 160 Q{x} 40 {x+46} 160" fill="none" stroke="{WOOD}" stroke-width="7"/>', p(x-21, 144), q(x+20, 144), f'<path d="M{x-58} 154 H{x+58} L{x+44} 222 H{x-44} Z" fill="#c9a77a" stroke="{INK}" stroke-width="1.8"/>']
-        b += [line(x-54+3*k, 171+17*k, x+54-3*k, 171+17*k, WOOD, 2) for k in range(3)]
-        b += [rect(x-34, 236, 68, 34, '#fff', f'rx="4" stroke="{SOFT}" stroke-width="1.6"'), text(x-14, 260, '?', 20, BLUE), text(x+14, 260, '?', 20, GREEN)]
-    b += [apple(596, 76), egg(642, 78), bun(692, 77), plate(570, 102, (('', '', ''), ('', '', '')), 48, 42, True)]+[rect(582+47*i, 113+42*j, 38, 34, '#fff8e4', f'rx="4" stroke="{BRASS}" stroke-width="1.4"') for i in range(3) for j in range(2)]
-    save('5-baskets.svg', W, H, b, 'Three baskets with bills on which the price and the weight are missing: an apple and an egg, an egg and a bun, an apple and a bun. Beside them is an empty plate with a column for the apple, the egg and the bun and with two rows')
 
-    # ---- the play
-    b = [rect(0, 0, 460, 292, PAPER), dark(12, 20, 180, 190, 102, 116, 40, 9), garland(102, 116, (1, 1, 2), -2, 1.8, 40, 9, 13), frame(230, 160, 46, 100), dark(268, 20, 180, 190, 358, 116, 40, 9), garland(358, 116, (5, 1), -2, 2, 40, 9, 13, '#9fd8ff'), plate(174, 218, (('?', '?', '?'), ('?', '?', '?')), 32, 27), text(230, 116, '?', 30, INK)]
-    save('play-still.svg', 460, 292, b, 'A bent garland of lamps on the left, a closed frame with a question mark in the middle, a straight garland on the right, and below a plate with six question marks')
+PICTURES = [mixture, reading, orders, slope, twice, road]
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
