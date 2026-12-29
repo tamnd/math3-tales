@@ -24,7 +24,7 @@ A1, Chapter 8, sections 8.1 to 8.8. This page is for writers. It tells the end.
 | Thursday, late | 8.5 When Many Secrets Have One Name | The equation says the number twice and the cards show the road once. Oliver loses. The winch of the second pier is a machine of this kind | but there is a machine that is worse than one road |
 | Friday | 8.6 The Arrow in the Imaginary World | The weathervane has no road at all until they allow a number whose square is −1. Its size is 1, so the turn does not grow and does not die. From the roof they see that the fence of the rabbit farm is down | so they run |
 | Saturday | 8.7 Edmund's Rabbits | Two numbers, 1.618 and −0.618. One arrow outgrows the other, and soon only one counts | so you need no plan of a machine if you can wait and watch who wins |
-| Saturday evening and Sunday | 8.8 The Arrow That Wins after a Thousand Times | The notes of Alice about the red boat show the strongest road of the old gate. They know where all the boats will be at noon | so what does a man with a coin do in the end? |
+| Saturday evening and Sunday | 8.8 The Arrow That Wins after a Thousand Times | The notes of Alice about the red boat show the strongest road of the old gate. They row along this road in the fog and find eleven boats. The *Button* had no share of the strongest road and lies at the post in the middle | so what does a man with a coin do in the end? |
 
 The batons are a question (8.1 to 8.2), a debt (the washing-up in 8.1 and 8.2, the bet in 8.4), a person who comes in with a problem (Nell, Edmund), a thing (the spool of Nell, the notebook of Alice) and two changes in the world that nobody has explained yet.
 
@@ -39,7 +39,7 @@ The batons are a question (8.1 to 8.2), a debt (the washing-up in 8.1 and 8.2, t
 | 8.5 | Alice | Oliver. The tale ends with a loss |
 | 8.6 | Oliver | Alice, who says that there is nothing to find |
 | 8.7 | Alice | Edmund, who has ordered too few cabbages |
-| 8.8 | Both | Nobody |
+| 8.8 | Oliver finds the road, Alice finds the twelfth boat | Both. They forget to ask the smallest crew |
 
 ## The numbers that must agree
 
@@ -52,6 +52,8 @@ The red boat lies on a chart with the old gate in the middle, in squares of the 
 | Wednesday | 4.5 | 1.5 |
 | Thursday | 4.25 | 1.75 |
 | Friday | 4.125 | 1.875 |
+| Saturday | 4.0625 | 1.9375 |
+| Sunday morning | 4.03125 | 1.96875 |
 | In the end | 4 | 2 |
 
-Alice writes one line of this table in each tale from 8.2 on. No tale before 8.8 says why she is right to do so.
+Alice writes one line of this table in each tale from 8.2 on. No tale before 8.8 says why she is right to do so. A square is a hundred steps wide. The *Button*, the twelfth boat, lay at $(-4,4)$ on Monday and lies at $(-\tfrac1{16},\tfrac1{16})$ on Sunday morning.

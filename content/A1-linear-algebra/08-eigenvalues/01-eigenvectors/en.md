@@ -188,7 +188,7 @@ That evening Oliver did the washing-up. Euclid was given a fish as a reward. It 
 
 Alice went over it in her head, and it was so. The opposite of an arrow that does not turn does not turn either. It annoyed her a little that she had learned this from a song about dishes.
 
-And something else would not leave her alone. They had been lucky today, because there had been a paw print in the right place.
+And something else would not leave her alone. They had been lucky today, because there had been a paw print in the right place. The professor had written a verse on the first page of her notebook, and it began to look like homework: *Find all of us*, it said.
 
 "What if there is no cat?" she said. "How do you find those arrows without trying every direction there is?"
 
