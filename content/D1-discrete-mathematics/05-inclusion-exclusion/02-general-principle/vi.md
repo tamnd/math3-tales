@@ -205,7 +205,7 @@ Có sáu cái đĩa, vì hai vị thư ký ở lại ăn tối.
 
 Trên tháp tín hiệu bên kia bến cảng, Fendrisk đang thu cờ. Buổi tối mặt nước yên lắm, nói câu nào cũng nghe thấy. Viên sĩ quan giữ cờ buông sợi dây, nghĩ một lát, rồi kéo hai lá cờ lên trở lại. Giờ thì Alice đã thuộc cuốn sổ tín hiệu.
 
-"*Không đồng ý*," cô đọc. "Chú Fendrisk bảo chẳng lá nào đúng chỗ. Chắc chắn không lá nào."
+"*Không đồng ý*," cô đọc. "Bác Fendrisk bảo chẳng lá nào đúng chỗ. Chắc chắn không lá nào."
 
 Lúc ấy trên chín mươi mốt bậc thang có tiếng chân, hay đúng hơn là không nghe thấy tiếng chân, và nhờ thế họ biết là ai. Người gác đêm đang đi lên. Dưới nách ông kẹp một cái gối nhỏ. "Cho chú chim non," ông thì thầm. "Nằm trên thư khó ngủ lắm." Đến cửa ông dừng lại. "Nghe nói trên này đang làm tính. Về mấy cái phong bì của tôi, phải không?"
 

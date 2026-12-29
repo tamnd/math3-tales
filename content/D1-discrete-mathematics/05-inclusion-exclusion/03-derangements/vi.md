@@ -12,7 +12,7 @@ Người ta ngồi thành hai dãy. Bên trái, sát tường, là phe Oliver. B
 
 "Thế nào cũng có một lá đúng," bên trái nói. "Một trăm sáu mươi lá thư là một trăm sáu mươi lần thử. Việc gì thử một trăm sáu mươi lần mà chẳng được một lần. Không thì thử để làm gì."
 
-"KHÔNG LÁ NÀO!" bên phải đáp. Bên phải chủ yếu là Fendrisk. Chú đứng tận dưới cùng, cạnh cửa ra vào, vì chỗ ấy xa mọi người nhất. "CÓ MỘT TRĂM SÁU MƯƠI PHONG BÌ. LÁ THƯ CHỈ CẦN MỘT CÁI. MỘT TRĂM NĂM MƯƠI CHÍN CÁI KIA ĐỀU SAI. HẾT."
+"KHÔNG LÁ NÀO!" bên phải đáp. Bên phải chủ yếu là Fendrisk. Ông đứng tận dưới cùng, cạnh cửa ra vào, vì chỗ ấy xa mọi người nhất. "CÓ MỘT TRĂM SÁU MƯƠI PHONG BÌ. LÁ THƯ CHỈ CẦN MỘT CÁI. MỘT TRĂM NĂM MƯƠI CHÍN CÁI KIA ĐỀU SAI. HẾT."
 
 ![Hình 1. Cầu thang bưu điện bồ câu sáng thứ Ba. Bên trái là những người nói ít nhất một lá đúng, bên phải là những người nói chẳng lá nào.](figs/3-stairs.svg)
 
@@ -38,7 +38,7 @@ Câu ấy chẳng bên nào thích.
 
 Bạn hãy dừng ở đây một lát và chọn một phe. Khi ngày càng nhiều lá thư được nhét vào phong bì trong bóng tối, khả năng để không lá nào đúng chỗ sẽ đi về đâu? Nó tụt dần về không như Oliver nói? Nó lên dần đến chắc chắn như Fendrisk nói? Hay nó dừng ở đâu đó quãng giữa?
 
-"Chưa thử thì chưa biết được," Fendrisk nói, và lần này chú nói rất khẽ. Thế là họ thử.
+"Chưa thử thì chưa biết được," Fendrisk nói, và lần này ông nói rất khẽ. Thế là họ thử.
 
 ## Bốn cái mũ và một bao thư
 
@@ -113,7 +113,7 @@ $$0, \quad 0.5, \quad 0.333, \quad 0.375, \quad 0.367, \quad 0.368$$
 
 "Thì cũng như mười lá," Oliver nói. "Mà cũng như mười nghìn lá. Nó không về không, cũng không lên đến chắc chắn. Nó đứng yên."
 
-Dưới cùng, cạnh cửa, Fendrisk nghe mà há hốc miệng. "THẾ LÀ HAI TA CÙNG THUA," chú nói, giọng khá vui, vì từ nay chú với một người khác có được một điểm chung.
+Dưới cùng, cạnh cửa, Fendrisk nghe mà há hốc miệng. "THẾ LÀ HAI TA CÙNG THUA," ông nói, giọng khá vui, vì từ nay ông với một người khác có được một điểm chung.
 
 "Giáo sư đọc to lên đi," Gurrisk nói. "Cho cả cầu thang cùng nghe."
 
