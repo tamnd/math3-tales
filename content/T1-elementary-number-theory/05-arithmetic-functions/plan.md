@@ -26,7 +26,7 @@ T1, Chapter 5, sections 5.1 to 5.8. This page is for writers. It tells the end. 
 | Day | Tale | What happens | Then |
 | --- | --- | --- | --- |
 | Monday, day 29 | 5.1 The Visitor with the Number 360 | Everybody in the office has a number and is called by it. Alice takes 12, for the twelve hills. Oliver takes 361, so that he is one more than the most popular visitor of the house, and has three divisors. They follow 360 from counter to counter. Alice sees that all the clerks could read their answer from one line, 2 times 2 times 2 times 3 times 3 times 5. The seventh window is shut | but the first counter tries every number from 1 up, and the queue does not move |
-| Tuesday, day 30 | 5.2 Ask the Parts, Then Multiply | The visitor 5,036 is there for the first time and stops the queue. Oliver takes a number apart into its smallest pieces and gets 8 divisors for the 12, which has 6. Alice sees which parts may be asked alone. The queue is gone by noon | so lines 1 to 4 are filled in, and line 5 has two windows |
+| Tuesday, day 30 | 5.2 Ask the Parts, Then Multiply | The visitor 5,036 is there for the first time and stops the queue. Oliver cuts the number into 2 and 2,518, asks these two and gets 8 divisors, but there are only 6. Alice cuts it into 4 and 1,259 and sees which parts may be asked alone. The queue is gone by noon | so lines 1 to 4 are filled in, and line 5 has two windows |
 | Wednesday, day 31 | 5.3 The Numbers That Are Their Own Sum | At the window for even numbers hang the pictures of 6, 28, 496 and 8,128. At the window for odd ones hangs an empty frame. Alice bets that odd numbers are always too small, and 945 is too large. Oliver finds the recipe behind the four pictures. Nobody finds an odd one, and they say so | so the clerk of the empty window trusts them and opens the archive |
 | Wednesday evening, day 31 | 5.4 Two Books, One Product | Two books are mixed divisor by divisor, and a third one comes out that was on the shelf already. The book of the sums is the lost book mixed with the book of ones | but nobody can take the ones out again, says Oliver, as nobody takes the sugar out of the tea |
 | Thursday, day 32 | 5.5 Plus, Minus, Nothing | The sixth counter is the book that takes the ones out. The own amount of 12 is 4,020. Alice tries it on a tray of cords with beads, and now she knows what the book counted | but a line can only be copied from a book that is on the shelf. The whole book is needed, a hundred pages |
@@ -41,7 +41,7 @@ The batons are a queue (5.1), a form (5.2), a trusted word (5.3), a defeat (5.4)
 | Tale | Who finds the idea | Who is wrong |
 | --- | --- | --- |
 | 5.1 | Alice | Oliver, who thinks that one more than 360 must have more divisors |
-| 5.2 | Alice | Oliver, who takes a 4 apart into two twos |
+| 5.2 | Alice | Oliver, who cuts between two twos |
 | 5.3 | Oliver | Alice, who thinks that an odd number is always too small |
 | 5.4 | Oliver, who mixes, and Alice, who sees where the lost book must sit | Oliver again, who says that the mixing cannot be undone |
 | 5.5 | Alice | The sixth clerk, who thinks that the counter is good for nothing |
