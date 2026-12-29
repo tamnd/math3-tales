@@ -37,7 +37,7 @@ This table is the truth about Saturday. All tales use it, and nobody knows it be
 
 The mean is eighteen. He drove exactly eighteen four times, at 10.02 and 40 seconds, at 10.11, at 10.17 and 40 seconds, and at 10.27 and 20 seconds. He passed the place of the letter at 10.11 and 16 seconds for the first time, so there he was driving at nearly sixteen.
 
-The left runner of the sledge sings when it goes at exactly twelve kilometres an hour, forwards or backwards. So it sang six times: at 1.78, 11.67, 13.89, 14.11, 16.78 and 28.22 minutes after ten. The two in the middle are close together, and the fourth one is soft, because then the sledge went backwards.
+The left runner of the sledge sings when it goes at exactly twelve kilometres an hour, forwards or backwards. So it sang six times: at 1.78, 11.67, 13.89, 14.11, 16.78 and 28.22 minutes after ten. The two in the middle are close together, and they are soft, because then the sledge went backwards.
 
 ## The fine
 
