@@ -1,243 +1,184 @@
 ---
-title: The Empty Hooks
+title: Three Owners for One Disc
+form: 2
 ---
 
-::: sofar
-**The story so far.** Both bolts of the last gate are open, and nobody pushes. The hall lies under the river, and the keeper sits before the gate until somebody *knows* what is behind it. On Saturday at six the hall closes for the year. Today is Friday. On Fridays the lamplighter comes, and she has worked down here for thirty-one years.
+Three people came for the same lump of clay, and all three could prove that it was theirs.
+
+It was the first morning of Oliver's new office. After the fair he had carried his stall into the red shed and hung up a sign: EVERYTHING RETURNED AS IT WAS. In the corner stood an old press with a large wheel. It had been bought for drying flowers, and it was the only machine in the shed whose work nobody had ever complained about. During the night three pieces of clay had been pressed in it. In the morning there were three discs, all alike, and Oliver had put them on the shelf.
+
+The schoolmaster wanted his ball back. The carpenter wanted a cylinder, as wide as the ball and twice as high. A small girl wanted a spinning top with a point at the bottom. Each of them laid his plan on the disc to show that it fitted, and it did fit, each time, to a hair.
+
+## What the press forgets
+
+A point of the clay has three numbers. Two of them say where it lies on the table, and the third is its height. The press keeps the first two and forgets the third. Its plate is
+
+$$P=\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix}$$
+
+and it makes $(x,y,z)$ into $(x,y)$. The upright direction is its null space, the room of the lost umbrella.
+
+![Figure 1. A ball, a cylinder and a top go under the press. The same disc comes out three times.](figs/01-en.svg)
+
+Oliver promised to build a machine for the way back. But what should it do with the disc? If it makes a ball, the carpenter goes home angry. If it makes a cylinder, the girl cries. A machine gives one answer to one disc, and it cannot know which of the three people is standing in front of it. No cleverness helps here, and no better gears. The height is not hidden in the disc, it is simply not there.
+
+::: {.verse}
+**The Disc Speaks**
+
+| I was a ball, and round and stout
+|     I rolled about the floor.
+| The press went down, a disc came out,
+|     And I am tall no more.
+|
+| You ask my height. I cannot tell,
+|     And neither can the press.
+| So write a nought, and write it well,
+|     And do not try to guess.
 :::
 
-"What's behind the last gate?" asked the lamplighter. "I know somebody who's seen it. Now hold the basket."
+## A nought for what one does not know
 
-She said it from the seventh rung, with her stick between her teeth, and at first they thought that they had not heard her properly.
+Oliver wanted to give everybody something of middling height. The professor asked him where he had got it from, and Oliver had to admit that he had got it from nowhere.
 
-"*Who?*" cried Alice.
+An honest machine goes back only as far as it can see. Think of the three machines on wheels. The turns can always be turned back. In the middle machine, a direction that was pulled by $5$ is divided by $5$, and one that was pulled by $2$ is divided by $2$. Only a direction that was pulled by $0$ cannot be divided by $0$, since every number becomes $0$ when it is pulled like this, and all of them would be right. There the honest machine sends $0$. This is not the result of a division. It is a decision, and it means: from here I bring nothing back.
 
-"Later. First the post." She came down, sat on the lowest rung and tipped out the basket. Forty letters slid over the floor of the dark room. They were all the same. "Once a year they write to me, the gates that forget. *Dear Madam, we regret that the way back has not come yet. It will come later.* Thirty-one years, and every time I've answered all of them. That takes till the evening. Whoever wants to talk to me today can lick stamps."
-
-Oliver looked along the wall. There hung the frames, each with its hum, and each of them was the way back of a gate in the hall. Between them were the hooks with nothing on them but dust. He counted forty.
-
-"And if the ways back *did* come?" he asked. "Today?"
-
-"Then I'd have nothing to answer," said the lamplighter. "And the whole afternoon to talk."
-
-![Figure 1. The dark room on a Friday. Forty hooks, forty letters, and somebody who has given up waiting.](figs/1-letters.svg)
-
-## Five and nought
-
-They began with the hook next to the curtain. Its gate stood right outside, and on the slate under the hook were its four numbers, 1 2 over 2 4.
-
-"I've got a bone to pick with that one," said the lamplighter. "In my first year I held my measuring rod up to it. Three to the right and one up, a good rod, from my mother. What came out was that thing there." In the corner leaned a pole that nearly reached the ceiling. "Five to the right and ten up. I've been waiting for thirty-one years for somebody to send it back."
-
-"We'll get your rod for you," said Alice, and she already had the chalk in her hand. She knew the rule for ways back from the shed. One exchanges two numbers, one writes two minus signs, and one divides by the brass number. One times four, take away two times two. She stopped.
-
-"Nought," said Oliver over her shoulder.
-
-"One can't divide by nought."
-
-"Then that's why it hasn't come," said the lamplighter, and she licked a stamp.
-
-Alice rubbed out her sum. She did not rub out the four numbers. On Tuesday they had learnt that every gate in the hall is three machines, a turn, two wheels and a turn. This gate too. She sent a spoke through it and turned it slowly. Along the line of one to the right and two up it came out five times as long. Square to that it did not come out at all.
-
-"A turn of sixty-three point four," she said. "Then the wheels, at five and at nought. Then the turn back. And if I want to go home, I do the last thing first. I undo the turn. I turn over the wheels. The five becomes a fifth." She wrote it down. "And the nought becomes..."
-
-It did not become anything. One divided by nought was still no better than before.
-
-"What if you take something very small instead?" said the professor. "A thousandth?"
-
-"Then the wheel stands at a *thousand*. And whatever is a hair beside the line flies over the roof."
-
-Oliver was sitting on the floor among the letters. He had not calculated along. He was thinking of a wheel without a tooth that he had listened to for a whole Wednesday.
-
-"Why do you want to turn it over?" he asked. "It isn't doing anything. Nothing ever came through there. So there's nothing to send home, either." He shrugged his shoulders. "Leave it alone. A nought stays a nought."
-
-Alice opened her mouth to say that this was not a rule. Then she thought about it, and wrote a nought beside the fifth.
-
-The lamplighter had stopped licking. She tapped the time on the ladder with her stick and hummed, and after a while there were words to it.
-
-::: verse
-| Take back the turn that it did last,
-| and turn each wheel about,
-| but one that stood while all went past
-| has nothing to give out.
-:::
-
-![Figure 2. The gate above and the way back below, each made of three machines. The large wheel is turned over. The nought is left alone.](figs/2-wheels.svg)
-
-In the corner under the ladder lay forty empty frames. They had been ordered thirty-one years ago, and they still had straw round them. Each of them had a dial, two little wheels and another dial. Oliver set the first one, sixty-three point four, a fifth and nought, sixty-three point four, and hung it on the hook.
-
-It hummed. It was not loud, but the lamplighter took the pencil from behind her ear and put it back again.
-
-"Fetch the pole," she said.
-
-## Not her rod
-
-They carried it over together, five to the right and ten up, and pushed it into the frame. What came out was short and neat. The lamplighter caught it before it touched the floor, and she held it up to a lamp.
-
-"One to the right and two up," she said. "That's not mine. Mine was three and one." She turned it over as if the other one might be on the back. "You've made it wrong."
-
-"Send it through the gate," said Alice.
-
-Oliver ran out through the curtain with it. One and twice two is five. Two and four times two is ten. He came back with a pole that nearly reached the ceiling. Now there were two of them, and one could not tell which was which.
-
-"The gate can't either," said Alice slowly. "It never knew which rod was yours. It only knew that five and ten came out." She knelt down. "Then how many are there?"
-
-She found four in a short time, and they laid them on the white floor before the curtain, all from the same nail.
-
-| Rod that goes in | What comes out | Its length |
+| The middle machine pulls by | On the way back it multiplies by | Why |
 |---|---|---|
-| (5, 0) | (5, 10) | 5 |
-| (3, 1), the lamplighter's | (5, 10) | 3.16 |
-| (1, 2), out of the frame | (5, 10) | 2.24 |
-| (−1, 3) | (5, 10) | 3.16 |
+| 5 | 1/5 | undoes the pull |
+| 2 | 1/2 | undoes the pull |
+| 0 | 0 | nothing is known, so nothing is added |
 
-If you like, lay them on squared paper and look at the four tips before you read on. There are more of these rods, as many as you want. Which of them would *you* send home, if you did not know the lamplighter? And why just that one?
+The new middle machine is written $\Sigma^+$, with a small plus sign. If $\Sigma$ takes three numbers and gives two, $\Sigma^+$ takes two and gives three. Put the two turns back in their places, in the opposite order as always, and you have the **pseudoinverse**
 
-::: {.play #empty-hook}
-![](figs/play-still.svg)
+$$A^+=V\,\Sigma^+\,U^{\mathsf T}$$
 
-**Answer a letter.** On the right a blue rod is waiting that somebody wants to send back. Choose with the two sliders which red rod went in on the left. The gate shows on the right where it comes out. First get as near to the blue rod as you can. Then look for the shortest rod that comes just as near. The third letter has a very short answer. On paper: the gate makes (x + 2y, 2x + 4y) out of (x, y). Try to reach (15, 5).
+"Pseudo" is Greek and means that something is not quite what it is called. If no singular value is $0$ and the table is square, there is nothing to be honest about, and $A^+$ is the ordinary inverse.
+
+![Figure 2. A middle machine that takes three numbers and gives two, and its honest way back.](figs/02-en.svg)
+
+Now Oliver could pay his debt from the fair. The machine with the plate 3 0 / 4 0 had sent out $(3,4)$. That is $5$ along the arm that comes out, divided by $5$ it is $1$, and this goes along the arm that went in: $(1,0)$. The guest behind the curtain had put in $(1,3)$. So the answer was not what he had put in. But it was the part of it that had gone through the machine, and it was wrong in nothing that could be known. Oliver paid half a gingerbread heart.
+
+![Figure 3. All arrows that end on the dashed line come out as (3, 4). The honest answer is the shortest of them.](figs/03-en.svg)
+
+## Six apples in two baskets
+
+Look at the picture once more. Of all the arrows that could have been put in, the machine names the shortest. This is no accident, and one sees it best with apples.
+
+There are six apples in two baskets. How many are in each? The machine that only adds has the plate 1 1, and its answer was $6$. For the way back there is a whole line of possibilities, and if you allow debts, even $(10,-4)$ is one of them.
+
+| First basket | Second basket | Sum | Length of the arrow |
+|---|---|---|---|
+| 6 | 0 | 6 | 6 |
+| 5 | 1 | 6 | 5.10 |
+| 3 | 3 | 6 | 4.24 |
+| 10 | −4 | 6 | 10.77 |
+
+The pseudoinverse says $(3,3)$. Every other answer is $(3,3)$ and something else along the lost direction, where one basket gains what the other loses. The pair $(5,1)$, for example, is $(3,3)$ and $(2,-2)$. The two parts are at a right angle, and so by Pythagoras the whole is longer than $(3,3)$ alone. The shortest answer is the one to which nothing has been added in the direction that nobody could see.
+
+![Figure 4. All pairs with the sum 6 lie on a line. The arrow to (3, 3) meets this line at a right angle.](figs/04-en.svg)
+
+This does not mean that there are three apples in each basket. Perhaps there are six in the first one. The shortest answer is modest, and it is useful wherever one is free to choose, for instance when a jointed arm can reach a cup in many ways and should move as little as possible. If you know something more about the baskets, then say so before the sum begins.
+
+## Two scales that quarrel
+
+It can also be the other way round, and there is no answer at all. The greengrocer weighed one small pear and two large ones, and the scale said $3$. Then he weighed two small ones and four large ones on another scale, exactly twice as much, and that scale said $1$. If $x$ is the weight of a small pear and $y$ of a large one, then $x+2y=3$ and $2x+4y=1$, and no pears in the world weigh that.
+
+The table is 1 2 / 2 4, and all that can come out of it lies on the line through $(1,2)$. The scales said $(3,1)$, which is beside the line. So one goes to the nearest place on the line, as in the chapter on right angles, and that is $(1,2)$.
+
+| What one believes | Then the scales should have said | They said | The miss |
+|---|---|---|---|
+| only the first scale | (3, 6) | (3, 1) | 5 |
+| only the second scale | (0.5, 1) | (3, 1) | 2.5 |
+| both a little | (1, 2) | (3, 1) | 2.24 |
+
+![Figure 5. What the scales said lies beside the line of possible answers. The shortest way to the line meets it at a right angle.](figs/05-en.svg)
+
+But $x+2y=1$ again has a whole line of solutions, and among them the pseudoinverse takes the shortest, $x=0.2$ and $y=0.4$. Here it does so without being asked twice. The turn back $U^{\mathsf T}$ sorts what was read into two parts, the part along $(1,2)$ and the part beside it. The part beside it meets a $0$ and disappears, and this is the step to the nearest point. For this table $A^+$ is just $A$ divided by $25$, so one can check it by hand: $(1\cdot3+2\cdot1)/25=0.2$ and $(2\cdot3+4\cdot1)/25=0.4$.
+
+![Figure 6. On the side of the pears there is a line of weights that all give (1, 2). The nearest of them to the origin is (0.2, 0.4).](figs/06-en.svg)
+
+So the rule has two steps, first the nearest, then the shortest. It is a fair rule if both scales are equally good. If you know that one of them has been used as a doorstop, do not believe it half.
+
+::: {.verse}
+**The Quarrel of the Scales**
+
+| Two scales fell out about a pear,
+|     And neither would give way.
+| The truth, if it was anywhere,
+|     Had not been weighed that day.
+|
+| So go as near as you can get,
+|     And if they stand in line,
+| The shortest answer of the set
+|     Will suit the pear just fine.
 :::
 
-The four tips lay on one straight line, as if somebody had drawn it with a ruler. Alice went along it with her finger. Far out the rods were long, then they became shorter, and then they became longer again.
+## There and back
 
-"There's only one place where it's shortest," she said. "Where the rod stands square on the line. That's yours out of the frame. And look, what's *between* that one and the lamplighter's? Two to the right, one down."
+The schoolmaster asked what would happen if he pressed the returned disc a second time. A disc would come out, and the way back would give a disc, and so on until supper. Once the height is gone, nothing more is lost. There and back is not the same as having stayed at home, but it changes things only once. In chapter 10 a machine of this kind was called a projection. $A^+A$ throws every arrow straight down on the row space, and $AA^+$ throws every reading straight on the column space.
 
-Oliver took a rod of two to the right and one down out through the curtain and came back with empty hands.
+![Figure 7. There and back once makes a disc of the ball. There and back again changes nothing.](figs/07-en.svg)
 
-"Swallowed," he said. "It didn't even hum."
+Could somebody else build another honest machine? No, if it obeys four laws. There, back and there again must be the same as there. Back, there and back again must be the same as back. And both round trips must throw straight, at a right angle, and not at a slant. Then the round trips can only be the two straight shadows, one on the row space and one on the column space. So the way back is settled for everything on the column space, and what lies beside it has the shadow $0$ and gets the answer $0$. Nothing is left to choose.
 
-"So your rod was two rods," said Alice to the lamplighter. "One that the gate noticed and one that it forgot. The frame gives you back everything that the gate ever knew of it. And it doesn't make up the rest."
+## A speck of dust
 
-![Figure 3. All these rods come out as the same pole. The shortest one stands square on the line of the tips, and it has nothing in it that the gate forgets.](figs/3-shortest.svg)
+In the afternoon the press jammed. A speck of dust had got under the plate, and since then the height was no longer multiplied by $0$ but by $0.000001$. Oliver was delighted. Strictly speaking nothing was lost any more, and one could divide.
 
-The lamplighter looked at the short rod for a long time. "My mother's was longer," she said. She did not say that it was their fault, and it was not. What a gate has forgotten nobody can calculate out of it, not even in thirty-one years.
+He measured how thick the next disc was, and his ruler slipped by $0.01$. On the way back the slip was divided by $0.000001$, and the ball for the schoolmaster, which should have been two wide and two high, was two wide and ten thousand high. It was a mountain, and it consisted entirely of a slip of the thumb.
 
-Then she put the short one into her belt, where the other one had been. It fitted quite well.
+![Figure 8. The factor on the way back, for each pull. It grows without end near 0, and at 0 itself it is 0.](figs/08-en.svg)
 
-## A letter that asks for too much
+A pull of $0$ is harmless, because one knows about it. A pull of nearly $0$ promises something that it cannot keep. So one sets a **threshold** before one begins. What is below it counts as $0$. With a ruler that is right to one part in a thousand, it makes no sense to believe a pull that is a thousand times weaker than the strongest. One loses something true with this, namely the little that did come through. In return the mountain disappears.
 
-At the second hook a letter was pinned, and this gate wanted to be very exact. It was a brother of the first and had the same four numbers. *Should anybody bring you a rod of fifteen to the right and five up, kindly send it home.*
+## The road so far
 
-"But that *never* came out of there," said Oliver. "Out of there come only things on the one line. One over and two up."
+![Figure 9. The way to an honest answer.](figs/09-en.svg)
 
-"Then we write that it's impossible," said Alice.
+The three owners each went home with a disc and a slip of paper on which stood "height unknown". Oliver took down his sign and wrote a new one, RETURNED AS FAR AS KNOWN, and complaints became rare. The girl was the only one who was pleased. She put a stick through the middle, and it was a top again.
 
-"I've been writing that for thirty-one years," said the lamplighter.
-
-They held the rod to the frame all the same, only to see what it would do. It did not jam, and it did not complain. Out came one to the right and two up.
-
-"Again?" said Oliver. "The same answer to a different question?"
-
-This time they did not take a pencil, they took a string. They tied it to the tip of the rod, to fifteen and five, and held the other end on the line of the gate. They moved it up and down until the string was as short as it could be. There it stood square on the line, and it stood at five and ten.
-
-"It doesn't say *no*," said Alice. "It says: I can't get there, but this is the nearest that I can get. And of all the rods that get so near, it takes the shortest."
-
-"Nearest first, then shortest," said Oliver, and he wrote it on the slate as if it were the opening hours.
-
-"For this one normally says *pseudoinverse*," said the professor, who had been licking stamps out of habit and had one on his thumb. "Pseudo means *not a real one*. I've always found that a little unfriendly."
-
-![Figure 4. The blue rod lies beside the line of the gate. The nearest place on the line is at the foot of the short string, and from there one can go home.](figs/4-nearest.svg)
-
-After that it went quickly. Alice called out the turns, Oliver set the wheels, and the professor hung. In some gates one wheel stood at nought and in some gates both, and that was the easiest work of all. One left them alone. At half past four frame number forty was on its hook. The whole wall hummed, forty voices more than in the morning, and the dust came down from the hooks.
-
-The lamplighter sat before forty letters that needed no answer. She did not know what to do with her hands.
-
-## The woman with the box
-
-"Well," she said. "It was thirty years ago. I'd been working all night, and in the morning I went up the north hill to see something that was *not* a lamp. And there stood a young woman with a box on three legs and a black cloth over her head. *Would you hold this?* she said, and I held the cloth. For an hour. The light had to be right."
-
-"A camera," said Oliver.
-
-"I was allowed to look in, too. There's a sheet of glass at the back, and on it was everything. The river, and the long wall, and over the wall, because it's so high up there. One can look right into it." She stopped. "But it was standing on its head. The river was at the top, and everything else hung down from it. I've tried for thirty years to turn it round. There was something *bright* behind the wall. And in the wall there was something with a round top. Or a round bottom."
-
-The keeper had come to the curtain and was holding the lantern very still. "Is that knowing?" asked the keeper.
-
-The lamplighter thought about it honestly. "No," she said. "That's remembering. Half of it's gone, and I won't make up the rest."
-
-"But there's the *photograph*!" cried Alice. "It hasn't forgotten anything! Who was she? What was she called?"
-
-"I didn't ask. She had other things on her mind. She hummed the whole time. I said, that's a nice tune, what is it? And she took her head out of the cloth and looked at me and said, *What tune?*"
-
-Alice and Oliver looked at each other. There is only one person in Red Roof Village who hums and does not know it.
-
-![Figure 5. The north hill, thirty years ago. In the glass everything stands on its head.](figs/5-north-hill.svg)
+Euclid had lain down on the press, and one had to admit that it was now warm and useful. Alice was still thinking about the threshold. They had thrown away a pull because it was tiny. That had been a rescue. But a pull of $1$ beside a pull of $20$ is not a speck of dust, and one might be tempted all the same. If one may leave out small things, how much may one leave out?
 
 ## The mathematical secret
 
-Every machine has a singular value decomposition $A=U\Sigma V^{\mathsf T}$, also one that forgets and one that is not square. If one turns over the wheels that turn, and leaves the noughts alone, one gets the **pseudoinverse**:
+> Let $A=U\Sigma V^{\mathsf T}$ have $m$ rows, $n$ columns and rank $r$. The table $\Sigma^+$ has $n$ rows and $m$ columns. On its diagonal stand $1/\sigma_1,\dots,1/\sigma_r$, and everything else is $0$.
+>
+> **Pseudoinverse:** $A^+=V\Sigma^+U^{\mathsf T}=\dfrac{1}{\sigma_1}\mathbf v_1\mathbf u_1^{\mathsf T}+\dots+\dfrac{1}{\sigma_r}\mathbf v_r\mathbf u_r^{\mathsf T}$.
+>
+> **What it finds:** $\mathbf x^+=A^+\mathbf b$ makes $\lVert A\mathbf x-\mathbf b\rVert$ as small as possible. Of all $\mathbf x$ that do so, it is the only one with the least length $\lVert\mathbf x\rVert$.
+>
+> **The four laws:** $AA^+A=A$, $\;A^+AA^+=A^+$, $\;(AA^+)^{\mathsf T}=AA^+$, $\;(A^+A)^{\mathsf T}=A^+A$. Only one matrix obeys all of them.
+>
+> **With a threshold** $\tau>0$: each $\sigma_i\le\tau$ counts as $0$.
 
-$$A^{+}=V\Sigma^{+}U^{\mathsf T}=\frac1{\sigma_1}\mathbf v_1\mathbf u_1^{\mathsf T}+\dots+\frac1{\sigma_r}\mathbf v_r\mathbf u_r^{\mathsf T}.$$
+Here $\mathbf b$ is what was read, $A\mathbf x$ is what should have been read if $\mathbf x$ were true, and the double lines measure the miss between them. The sign $\tau$ is the Greek letter tau. The third and the fourth law say that a round trip stays the same if you exchange rows and columns, and for a projection this is the same as throwing at a right angle.
 
-Here $r$ is the rank, the number of wheels that turn. For the first hook only one is left. Its spoke is $(1,2)$, made one hand long, and its wheel is 5:
+## Alice's notebook
 
-$$A=\begin{pmatrix}1&2\\2&4\end{pmatrix},\qquad A^{+}=\frac1{25}\begin{pmatrix}1&2\\2&4\end{pmatrix},\qquad A^{+}\begin{pmatrix}5\\10\end{pmatrix}=A^{+}\begin{pmatrix}15\\5\end{pmatrix}=\begin{pmatrix}1\\2\end{pmatrix}.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Lost direction | Ball, cylinder and top give one disc | Know when there is no true way back |
+| Pseudoinverse | Divide what was pulled, send 0 for the rest | Go back as far as one can see |
+| Shortest answer | The right angle at (3, 3) | Choose among many answers |
+| Nearest answer | From (3, 1) straight to the line | Answer when the readings quarrel |
+| There and back | The disc that stays a disc | Recognize a projection |
+| Threshold | The curve cut off before it climbs | Keep a small slip from becoming a mountain |
 
-**What it does.** For each $\mathbf b$, the arrow $\mathbf x^{+}=A^{+}\mathbf b$ makes the distance $\lVert A\mathbf x-\mathbf b\rVert$ as small as it can be. If several arrows do that, it is the shortest of them, and there is only one shortest.
+## Think about it
 
-**Why.** Turns do not change a length. So we may look at the wheels alone, and there the square of the distance is
+1. A machine has the plate 2 0 / 0 0. Somebody shows you $(6,4)$ and says that it has come out of it. What does the pseudoinverse answer, and which part of $(6,4)$ can the machine not have made?
+2. One small pear and two large ones weigh $10$ together. The plate is 1 2, and its pseudoinverse is the column with $1/5$ and $2/5$. Which weights does it name? Name another pair that is also right, and compare the lengths.
+3. A middle machine pulls by $8$, by $2$ and by $0.0005$. Your ruler is right to one part in a thousand. Which numbers stand on the way back?
 
-$$(\sigma_1y_1-c_1)^2+\dots+(\sigma_ry_r-c_r)^2+c_{r+1}^2+\dots+c_m^2.$$
-
-Here the $y_i$ are the numbers of $\mathbf x$ after the first turn, and the $c_i$ are those of $\mathbf b$ after the last turn is undone. One can make the first brackets nought with $y_i=c_i/\sigma_i$. This is the wheel that one turns over. One can do nothing about the rest, and the $y_i$ that belong to a dead wheel do not occur at all. Whoever wants a short arrow puts them to nought. This is the wheel that one leaves alone.
-
-If nothing is forgotten, then $A^{+}$ is the old way back $A^{-1}$. If a machine does forget, then $A^{+}A$ is not "do nothing". It is the shadow on the row space, and $AA^{+}$ is the shadow on the column space. And there and back and there again is the same as there: $AA^{+}A=A$.
-
-## Puzzles
-
-1. The three wheels of a gate stand at 4, at one half and at 0. At what do the wheels of its way back stand?
-2. The flat gate at the entrance to the hall makes (x, 0) out of (x, y). What does its pseudoinverse make out of (5, 0), and what out of (5, 3)? What kind of gate is it?
-3. A gate has the rows 1 1 and 1 1. Its way back has a quarter in each of the four places. Which rod does it send home for (4, 0)? And where does this rod come out, if one sends it through the gate again?
-
-::: answers
-**1.** At a quarter, at 2 and at 0. **2.** Both times (5, 0). It is the flat gate itself. One wheel stands at 1 and stays there, the other stands at 0 and stays there too. **3.** (1, 1), and it comes out as (2, 2). That is not (4, 0), but it is the nearest place on the rising line.
+::: {.answers}
+**Answers.** 1. It answers $(3,0)$, and $(3,0)$ gives $(6,0)$. The part $(0,4)$ cannot have come out, because nothing arrives in that direction. 2. $x=2$ and $y=4$, and $2+2\cdot4=10$. The pair $(10,0)$ is right too, but its length is $10$, and the length of $(2,4)$ is $\sqrt{20}\approx4.47$. 3. A thousandth of $8$ is $0.008$, and $0.0005$ is less. So the numbers are $1/8$, $1/2$ and $0$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-In the hall a wheel stands at nought or it does not. In a computer, where each number is rounded, a dead wheel often comes out as something like 0.0000000000000001. Turned over, it ruins everything. So one must decide beforehand how small a wheel must be to count as nought, and no theorem makes this decision for you.
+**Four laws and an impossible staircase.** Roger Penrose published the four equations in 1955, while he was at Cambridge, and showed that each matrix has exactly one partner that fulfils them all. A year before, at the congress of mathematicians in Amsterdam, he had seen an exhibition of the prints of M. C. Escher. With his father Lionel he then wrote about impossible objects, among them a staircase that always leads upwards, and Escher made a print of it. In 2020 Penrose received the Nobel Prize in Physics for his work on black holes. From a black hole there is no way back either, but that is another machine.
 
-And the shortest rod is not the likeliest one. It is only the one with nothing added. The lamplighter's rod was a different one, and she was right about it.
+*Source: J. J. O'Connor and E. F. Robertson, "Roger Penrose", MacTutor, University of St Andrews. Escher in The Palace, "Ascending and Descending", 2018.*
 
-## On the landing
+**Two names and a slip.** The machine of this tale is often called the Moore-Penrose pseudoinverse. In his history of the singular values, G. W. Stewart puts two years beside the name, 1920 for E. H. Moore and 1955 for Penrose, and explains in three lines how to calculate it: divide where the singular value is not $0$, and leave $0$ where it is. Then the printed formula puts $U$ in front and $V^{\mathsf T}$ behind, as on the way in. On the way back they must change places. If this can happen to a master of the subject, one may well say it to oneself again each time: the last machine is undone first.
 
-They ran, although one should not do that on a quay. In the office of the newspaper there was a light, and somebody was humming behind the door.
-
-"Did you take a photograph of the locked garden thirty years ago?" asked Alice, before she had got her breath back.
-
-Eleanor took a red pencil out of her hair. "Yes," she said. "Why? It was the only good one that I ever took."
-
-"Where is it?"
-
-"In the city, beyond the mountains. It hangs in the big telegraph office, over the counter." She looked from the one to the other. "It's two nights by train. Why are you making such faces?"
-
-It was ten minutes to seven on Friday. In twenty-three hours and ten minutes the hall would close.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A discovery that nobody could read**
-
-In April 1920 the American mathematician E. H. Moore spoke in Chicago about a way back for every matrix, even if it is not square. He called it the general reciprocal. For thirty years hardly anybody took notice of it. A book on the matter says why: "it was much too idiosyncratic and used unnecessarily complicated notation, making it illegible for all but very dedicated readers." So it had to be found again. Bjerhammar did it in 1951, while he was working on measurements of the earth, and Roger Penrose in 1955. Today it is called the Moore-Penrose inverse.
-
-*Source: A. Ben-Israel and T. N. E. Greville, Generalized Inverses: Theory and Applications, second edition, introduction and appendix A.*
-:::
-
-::: card
-**Who was it? · The student with the impossible stairs**
-
-Roger Penrose was a student in Cambridge when his paper on a way back for every matrix came out in 1955. The year before, he had seen pictures by M. C. Escher at an exhibition in Amsterdam, and then he began to draw things that cannot exist. His father helped him. In 1958 the two published an article with stairs that lead up for ever and always arrive where they began. They sent it to Escher, and in March 1960 he finished his famous print *Ascending and Descending*. In 2020 Penrose received a Nobel Prize in Physics for something else: black holes.
-
-*Source: Escher in The Palace, The Hague, "Ascending and Descending", 2018; MacTutor History of Mathematics, "Roger Penrose".*
-:::
-
-::: links
-**Next tale:** 13.6, *What the Wire Can Carry*, where a picture that weighs a million numbers has to go through a wire in one night.
-
-**Look back:** 6.6, *Two Worlds with One Secret*, where the lamplighter first told them about the empty hooks. And 10.7, where it comes out who hums.
-
-**A postcard from the station N40** (Inverse Problems): *"Dear Alice, we knock on walls here, listen, and draw what is behind them. Many rooms sound the same. We always send you the plainest one that fits. Edmund & Sons, Knocking Branch."*
-
-**In the Math3 Handbook:** A1, section 13.5, definition `def:pseudoinverse`, theorem `thm:pseudoinverse`, algorithm `alg:pinv`, remark `rem:penrose`.
-:::
+*Source: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, page 563.*

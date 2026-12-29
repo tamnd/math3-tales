@@ -1,69 +1,58 @@
-"""The numbers of A1 13.5: the way back for a gate that forgets, the shortest rod and the nearest rod."""
-from fractions import Fraction as F
-from math import atan, cos, degrees, hypot, isclose, radians, sin, sqrt
+"""The numbers of A1 13.5: a press that forgets the height, the way back, apples, two scales and a speck of dust."""
+from math import hypot, isclose, sqrt
 
-GATE = ((1, 2), (2, 4))
-BACK = tuple(tuple(F(a, 25) for a in r) for r in GATE)
+PRESS = ((1, 0, 0), (0, 1, 0))
+STALL, STALL_BACK = ((3, 0), (4, 0)), ((3 / 25, 4 / 25), (0, 0))
+WIDE, WIDE_BACK = ((5, 0, 0), (0, 2, 0)), ((1 / 5, 0), (0, 1 / 2), (0, 0))
+APPLES = ((6, 0), (5, 1), (3, 3), (10, -4))
+SUM, SUM_BACK = ((1, 1),), ((.5,), (.5,))
+C, READ = ((1, 2), (2, 4)), (3, 1)              # one small and two large pears, and then twice as many
+C_BACK = tuple(tuple(v / 25 for v in row) for row in C)
+NEAREST, SHORTEST = (1, 2), (.2, .4)
+DUST = .000001
+
+
+def mul(p, q):
+    return tuple(tuple(sum(a * b for a, b in zip(row, col, strict=True)) for col in zip(*q, strict=True)) for row in p)
 
 
 def go(m, p):
-    return tuple(sum(a*b for a, b in zip(r, p, strict=True)) for r in m)
+    return tuple(sum(a * x for a, x in zip(row, p, strict=True)) for row in m)
 
 
-def mul(m, n):
-    return tuple(tuple(sum(m[i][k]*n[k][j] for k in range(len(n))) for j in range(len(n[0]))) for i in range(len(m)))
+def near(p, q):
+    return all(isclose(a, b, abs_tol=1e-12) for r, s in zip(p, q, strict=True) for a, b in zip(r, s, strict=True))
 
 
-def flip(m):
-    return tuple(zip(*m, strict=True))
+def laws(a, b):
+    """The four laws of Penrose."""
+    there, back = mul(a, b), mul(b, a)
+    return near(mul(there, a), a) and near(mul(back, b), b) and near(there, tuple(zip(*there, strict=True))) and near(back, tuple(zip(*back, strict=True)))
 
 
-def turn(f):
-    c, s = cos(radians(f)), sin(radians(f))
-    return ((c, -s), (s, c))
-
-
-def near(m, n):
-    return all(isclose(a, b, abs_tol=1e-9) for r, s in zip(m, n, strict=True) for a, b in zip(r, s, strict=True))
-
-
-def penrose(a, x):
-    ax, xa = mul(a, x), mul(x, a)
-    return mul(ax, a) == a and mul(xa, x) == x and flip(ax) == ax and flip(xa) == xa
-
-
-# The brass number is nought, so the old rule for the way back divides by nought.
-assert 1*4-2*2 == 0
-# The three machines of the gate: 63.4 degrees to the right, wheels 5 and 0, and 63.4 degrees back to the left.
-f = degrees(atan(2))
-assert round(f, 1) == 63.4 and near(mul(turn(f), mul(((5, 0), (0, 0)), turn(-f))), GATE)
-assert near(mul(turn(f), mul(((1/5, 0), (0, 0)), turn(-f))), BACK)
-assert penrose(GATE, BACK)
-# The rod of the lamplighter, and what comes home.
-assert go(GATE, (3, 1)) == (5, 10) and go(BACK, (5, 10)) == (1, 2) and go(GATE, (1, 2)) == (5, 10)
-assert round(hypot(5, 10), 2) == 11.18
-# Four rods that the gate cannot tell from each other, and their lengths.
-for p, n in (((5, 0), 5), ((3, 1), 3.16), ((1, 2), 2.24), ((-1, 3), 3.16)):
-    assert go(GATE, p) == (5, 10) and round(hypot(*p), 2) == n
-assert go(GATE, (2, -1)) == (0, 0) and 1*2-2*1 == 0           # (3, 1) = (1, 2) + (2, -1), and the two are square
-assert all(hypot(1+2*t/10, 2-t/10) > hypot(1, 2) for t in range(-30, 31) if t)
-# The rod (15, 5) is not on the line of the gate. The nearest is (5, 10), and the gap is square to the line.
-assert go(BACK, (15, 5)) == (1, 2) and (15-5)*1+(5-10)*2 == 0 and round(hypot(10, 5), 2) == 11.18
-assert all(hypot(15-k/10, 5-k/5) > hypot(10, 5) for k in range(-50, 151) if k != 50)
-assert go(BACK, (10, -5)) == (0, 0)                           # the third letter in the play
-assert go(BACK, (-10, 15)) == (F(4, 5), F(8, 5))              # the fourth letter in the play
-# There and back is the shadow on the line through (1, 2).
-assert mul(BACK, GATE) == mul(GATE, BACK) == ((F(1, 5), F(2, 5)), (F(2, 5), F(4, 5)))
-# An invertible gate: the pseudoinverse is the old way back. The last gate, for example.
-last = ((3, 4), (0, 5))
-assert penrose(last, ((F(1, 3), F(-4, 15)), (0, F(1, 5))))
-# A wheel that is nearly nought: 1/0.00001.
-assert isclose(1/0.00001, 100000)
-# Puzzles: wheels 4, 1/2, 0; the flat gate of 6.1; the gate of ones.
-assert (F(1, 4), 1/F(1, 2)) == (F(1, 4), 2)
-flat = ((1, 0), (0, 0))
-assert penrose(flat, flat) and go(flat, (5, 0)) == go(flat, (5, 3)) == (5, 0)
-ones, quarter = ((1, 1), (1, 1)), ((F(1, 4),)*2,)*2
-assert penrose(ones, quarter) and go(quarter, (4, 0)) == (1, 1) and go(ones, (1, 1)) == (2, 2)
-assert near(mul(turn(45), mul(((2, 0), (0, 0)), turn(-45))), ones) and isclose(hypot(2, 2), hypot(2, -2)) and sqrt(4) == 2
-print('ok')
+if __name__ == '__main__':
+    # the height is lost
+    assert go(PRESS, (.6, .3, .7)) == go(PRESS, (.6, .3, -2)) == (.6, .3)
+    assert laws(PRESS, tuple(zip(*PRESS, strict=True)))
+    # the stall: out came (3, 4)
+    assert near([go(STALL_BACK, (3, 4))], [(1, 0)]) and laws(STALL, STALL_BACK)
+    assert hypot(3, 4) == 5 and near(mul(STALL_BACK, STALL), ((1, 0), (0, 0)))
+    assert near([go(mul(STALL_BACK, STALL), (1, 3))], [(1, 0)])
+    assert laws(WIDE, WIDE_BACK)
+    # apples
+    assert all(x + y == 6 for x, y in APPLES) and [round(hypot(*p), 2) for p in APPLES] == [6, 5.1, 4.24, 10.77]
+    assert near([go(SUM_BACK, (6,))], [(3, 3)]) and laws(SUM, SUM_BACK)
+    assert 5 * 5 + 1 == 26 and 3 * 3 + 3 * 3 + 2 * 2 + 2 * 2 == 26      # (5, 1) is (3, 3) and (2, -2), at a right angle
+    # two scales
+    misses = {w: hypot(w - 3, 2 * w - 1) for w in (3, .5, 1)}
+    assert {w: round(m, 2) for w, m in misses.items()} == {3: 5, .5: 2.5, 1: 2.24}
+    assert min(misses.values()) == min(hypot(k / 1000 - 3, 2 * k / 1000 - 1) for k in range(4001))
+    assert (3 - 1) * 1 + (1 - 2) * 2 == 0       # the miss is at a right angle to (1, 2)
+    assert near([go(C_BACK, READ)], [SHORTEST]) and near([go(C, SHORTEST)], [NEAREST]) and laws(C, C_BACK)
+    assert .2 + 2 * .4 == 1 and round(hypot(*SHORTEST), 2) == .45 and hypot(1, 0) == 1 and hypot(0, .5) == .5
+    # dust
+    assert round(1 / DUST) == 1000000 and round(.01 / DUST) == 10000
+    # think about it
+    assert laws(((2, 0), (0, 0)), ((.5, 0), (0, 0))) and near([go(((.5, 0), (0, 0)), (6, 4))], [(3, 0)]) and go(((2, 0), (0, 0)), (3, 0)) == (6, 0)
+    assert near([go(((1 / 5,), (2 / 5,)), (10,))], [(2, 4)]) and laws(((1, 2),), ((1 / 5,), (2 / 5,))) and 2 + 2 * 4 == 10
+    assert isclose(sqrt(2) ** 2, 2)

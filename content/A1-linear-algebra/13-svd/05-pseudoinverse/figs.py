@@ -1,152 +1,236 @@
-"""The pictures of A1 13.5: the dark room, the gate and its way back, many rods and one pole, the nearest place, and the north hill."""
-from math import cos, radians, sin, sqrt
+"""The nine pictures of A1 13.5: three owners for one disc, the honest way back, the shortest and the nearest answer, and a threshold."""
+from math import hypot
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import APPLES, NEAREST, READ, SHORTEST, STALL
 
-STONE, JOINT, BRASS, RIVER = '#f4f0e4', '#d9d2bf', '#b98d3c', '#a9cfdd'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def nail(x, y, r=5):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
-
-
-def field(x, y, w, h, cx, cy, k):
-    """A piece of the floor with squares of chalk and the nail at (cx, cy)."""
-    g = rect(x, y, w, h, STONE, f'rx="6" stroke="{SOFT}" stroke-width="1.4"')
-    n = int(max(w, h)/k)+2
-    for i in range(-n, n+1):
-        if x < cx+k*i < x+w: g += line(cx+k*i, y, cx+k*i, y+h, '#b9b19c' if i == 0 else JOINT, 1.1)
-        if y < cy-k*i < y+h: g += line(x, cy-k*i, x+w, cy-k*i, '#b9b19c' if i == 0 else JOINT, 1.1)
-    return g
-
-
-def wheel(x, y, r, at=0.0, teeth=16, gone=()):
-    """A brass wheel with teeth, spokes and a red mark on the rim; at is the angle of the mark, gone are the teeth that are missing."""
-    g = ''.join(f'<rect x="{-r*.09:.1f}" y="{-r*1.16:.1f}" width="{r*.18:.1f}" height="{r*.24:.1f}" fill="{BRASS}" stroke="{INK}" stroke-width="1.2" transform="rotate({360/teeth*i:.1f})"/>' for i in range(teeth) if i not in gone)
-    g += f'<circle r="{r}" fill="#e3c877" stroke="{INK}" stroke-width="1.8"/><circle r="{r*.72:.1f}" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>'
-    g += ''.join(f'<path d="M0 0 L{r*.72*cos(radians(a)):.1f} {-r*.72*sin(radians(a)):.1f}" stroke="{BRASS}" stroke-width="{r*.11:.1f}"/>' for a in range(30, 390, 60))
-    g += f'<circle r="{r*.17:.1f}" fill="{BRASS}" stroke="{INK}" stroke-width="1.2"/><circle cx="{r*.86*cos(radians(at)):.1f}" cy="{-r*.86*sin(radians(at)):.1f}" r="{r*.1:.1f}" fill="{RED}" stroke="{INK}" stroke-width="1"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f})">{g}</g>'
-
-
-EDGE = f'stroke="{INK}" stroke-width="1.6"'
-
-NIGHT = '#262c45'
-LAMP = ('clara', dict(coat='#5b4a66', hair='#d9d6ce'))
-YOUNG = ('nell', dict(coat='#2b3350', hair='#3a2a22', h=132))
-
-
-def lamps(x, y, w, h, n):
-    return [(x+w*i/n, y+h*i/n) for i in range(n+1)]
+DOUGH, CRUST = '#f0d9ae', '#8a5a24'
+TEXT = {
+    'en': dict(
+        comma=', ', things=['the ball', 'the cylinder', 'the top'], owners=['the schoolmaster', 'the carpenter', 'the girl'], disc='the same disc', wide='3 numbers in, 2 out',
+        back='2 numbers in, 3 out', inn='can go in', out='comes out', honest='the shortest', baskets=('first basket', 'second basket'), sum6='sum 6', lost='lost direction', scales=('first scale', 'second scale'),
+        can='can come out', said='the scales said', near='nearest', pears=('small pear', 'large pear'), gives='all give', once=['ball', 'disc', 'disc'], trip='there and back', nothing='height 0',
+        pull='pull σ', factor='factor on the way back', limit='threshold', below='a pull to the left of this line counts as 0',
+        road=[('Look at the σ', 'which pulls are 0?'), ('Set a threshold', 'what is below it is 0'), ('Undo the pulls', '1/σ, and 0 for the rest'), ('Turn back', 'V Σ⁺ Uᵀ'), ('The answer', 'first nearest, then shortest')],
+        titles=['A ball, a cylinder and a spinning top with a point at the bottom, each under the press, and three times the same flat disc',
+                'The middle machine 5 0 0 / 0 2 0 and the way back with 1/5, 1/2 and a row of noughts',
+                'The arrows (1, 0), (1, 1) and (1, 3) end on one dashed line and all give (3, 4). The shortest is (1, 0)',
+                'The line of all pairs with the sum 6, with (6, 0), (5, 1) and (3, 3). The arrow to (3, 3) stands at a right angle to the line',
+                'The point (3, 1) lies beside the line through (1, 2). The nearest point of the line is (1, 2)',
+                'The line x + 2y = 1 and its point nearest to the origin, (0.2, 0.4)',
+                'A ball becomes a disc on the first round trip and stays a disc on the second',
+                'The curve 1/σ climbs near 0. At 0 stands a point with the value 0, and below the threshold the curve is cut off',
+                'Five boxes: look at the σ, set a threshold, undo the pulls, turn back, the answer']),
+    'vi': dict(
+        comma='; ', things=['quả cầu', 'khối trụ', 'con quay'], owners=['thầy giáo', 'bác thợ mộc', 'cô bé'], disc='cùng một cái đĩa', wide='vào 3 số, ra 2 số',
+        back='vào 2 số, ra 3 số', inn='có thể đã đi vào', out='đi ra', honest='ngắn nhất', baskets=('giỏ thứ nhất', 'giỏ thứ hai'), sum6='tổng bằng 6', lost='hướng bị mất', scales=('cân thứ nhất', 'cân thứ hai'),
+        can='có thể đi ra', said='hai cân đã chỉ', near='gần nhất', pears=('quả nhỏ', 'quả to'), gives='đều cho ra', once=['quả cầu', 'cái đĩa', 'cái đĩa'], trip='đi rồi về', nothing='độ cao 0',
+        pull='lực kéo σ', factor='hệ số nhân trên đường về', limit='ngưỡng', below='lực kéo nằm bên trái đường này coi như 0',
+        road=[('Xem các σ', 'lực kéo nào bằng 0?'), ('Đặt ngưỡng', 'dưới ngưỡng coi như 0'), ('Trả lại lực kéo', '1/σ, còn lại là 0'), ('Xoay trở lại', 'V Σ⁺ Uᵀ'), ('Câu trả lời', 'gần nhất, rồi ngắn nhất')],
+        titles=['Quả cầu, khối trụ và con quay chân nhọn lần lượt nằm dưới máy ép, và ba lần ra cùng một cái đĩa dẹt',
+                'Máy giữa 5 0 0 / 0 2 0 và đường quay về với 1/5, 1/2 và một hàng số 0',
+                'Các mũi tên (1; 0), (1; 1) và (1; 3) có đầu trên cùng một đường nét đứt và đều cho ra (3; 4). Ngắn nhất là (1; 0)',
+                'Đường thẳng gồm mọi cặp số có tổng 6, với (6; 0), (5; 1) và (3; 3). Mũi tên đến (3; 3) vuông góc với đường thẳng',
+                'Điểm (3; 1) nằm ngoài đường thẳng qua (1; 2). Điểm gần nhất trên đường thẳng là (1; 2)',
+                'Đường thẳng x + 2y = 1 và điểm gần gốc tọa độ nhất trên đó, (0,2; 0,4)',
+                'Đi rồi về lần thứ nhất, quả cầu thành cái đĩa. Lần thứ hai, cái đĩa vẫn là cái đĩa',
+                'Đường cong 1/σ vọt lên khi gần 0. Ở số 0 có một điểm mang giá trị 0, và phần dưới ngưỡng bị cắt bỏ',
+                'Năm ô: xem các σ, đặt ngưỡng, trả lại lực kéo, xoay trở lại, câu trả lời']),
+}
 
 
-def hook(x, y):
-    return f'<circle cx="{x}" cy="{y-7}" r="3.4" fill="{BRASS}"/><path d="M{x} {y-6} v11 a6 6 0 0 0 12 0" fill="none" stroke="{BRASS}" stroke-width="3.4" stroke-linecap="round"/>'
+def point(t, num, p):
+    return f"({num(p[0])}{t['comma']}{num(p[1])})"
 
 
-def frame(x, y, w=34, h=74):
-    """A way back, as narrow as a picture frame, with its foot at (x, y)."""
-    return rect(x-w/2, y-h, w, h, '#e7cf97', f'rx="4" stroke="{BRASS}" stroke-width="6"')
+def square(s, p, q, cx, cy, d=12):
+    a, b = ((v[0] / hypot(*v) * d, -v[1] / hypot(*v) * d) for v in (p, q))
+    s.poly([(cx + a[0], cy + a[1]), (cx + a[0] + b[0], cy + a[1] + b[1]), (cx + b[0], cy + b[1])], stroke=INK, width=1.5, closed=False)
 
 
-def ladder(x, y, h):
-    g = ''.join(line(x+u, y, x+u*.7, y-h, WOOD, 6) for u in (-40, 40))
-    return g+''.join(line(x-40+12*i*36/h, y-20-i*36, x+40-12*i*36/h, y-20-i*36, WOOD, 5) for i in range(int((h-20)/36)+1))
+def clay(s, kind, x, y, r):
+    """A piece of clay that stands on the line y: the ball, the cylinder, the top or the flat disc."""
+    if kind == 0:
+        s.path(f'M{x - r} {y - r}a{r} {r} 0 1 0 {2 * r} 0a{r} {r} 0 1 0 {-2 * r} 0z', DOUGH, CRUST)
+        s.path(f'M{x - r} {y - r}a{r} {r * .3} 0 0 0 {2 * r} 0', 'none', CRUST, 1.2)
+    elif kind == 1:
+        h, e = 4 * r - r * .3, r * .3
+        s.path(f'M{x - r} {y - h}v{h - e}a{r} {e} 0 0 0 {2 * r} 0v{e - h}', DOUGH, CRUST)
+        s.path(f'M{x - r} {y - h}a{r} {e} 0 1 0 {2 * r} 0a{r} {e} 0 1 0 {-2 * r} 0z', DOUGH, CRUST)
+    elif kind == 2:
+        e = r * .3
+        s.path(f'M{x - r} {y - 1.2 * r}L{x} {y}L{x + r} {y - 1.2 * r}a{r} {e} 0 1 0 {-2 * r} 0a{r} {e} 0 0 0 {2 * r} 0', DOUGH, CRUST)
+        s.line(x, y - 1.2 * r, x, y - 2.1 * r, CRUST, 5)
+    else:
+        e = r * .3
+        s.path(f'M{x - r} {y - e - 4}v4a{r} {e} 0 0 0 {2 * r} 0v-4', DOUGH, CRUST)
+        s.path(f'M{x - r} {y - e - 4}a{r} {e} 0 1 0 {2 * r} 0a{r} {e} 0 1 0 {-2 * r} 0z', DOUGH, CRUST)
 
 
-def letter(x, y, a):
-    return f'<g transform="translate({x} {y}) rotate({a})"><rect x="-19" y="-11" width="38" height="22" fill="#fffdf7" {EDGE}/><path d="M-19 -11 L0 4 L19 -11" fill="none" stroke="{INK}" stroke-width="1.3"/></g>'
+def press(t, num):
+    s = Sheet(700, 370)
+    for k in range(3):
+        x, r = 120 + 230 * k, 30
+        s.text(x, 26, t['things'][k], bold=True)
+        s.line(x - 62, 228, x + 62, 228, INK, 5)
+        for d in (-56, 56):
+            s.line(x + d, 54, x + d, 228, GREY, 4)
+        s.rect(x - 62, 48, 124, 8, GREY, INK, 1.2)
+        s.line(x, 56, x, 78, INK, 5)
+        s.rect(x - 48, 78, 96, 14, GREY, INK, 1.5, 3)
+        clay(s, k, x, 225, r)
+        s.arrow(x, 240, x, 276, INK, 2.5)
+        clay(s, 3, x, 314, r)
+        s.text(x, 340, t['disc'], size=15)
+        s.text(x, 361, t['owners'][k], size=15, italic=True)
+    return s
 
 
-def dial(x, y, up, r=52):
-    """A dial that is set to 63.4 degrees, to the left (up = 1) or to the right (up = -1)."""
-    g = f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fffdf7" stroke="{BRASS}" stroke-width="7"/>'
-    g += ''.join(line(x+(r-9)*cos(radians(a)), y-(r-9)*sin(radians(a)), x+(r-16)*cos(radians(a)), y-(r-16)*sin(radians(a)), INK, 1.8) for a in range(0, 360, 30))
-    p, q = x+30*cos(radians(63.4)), y-up*30*sin(radians(63.4))
-    return g+line(x, y, x+30, y, SOFT, 3)+line(x, y, p, q, INK, 5)+f'<path d="M{x+18} {y} A18 18 0 0 {int(up < 0)} {x+18*cos(radians(63.4)):.1f} {y-up*18*sin(radians(63.4)):.1f}" fill="none" stroke="{RED}" stroke-width="3"/>'+nail(x, y, 4)
+def middle(t, num):
+    s, y = Sheet(700, 250), 70
+    s.text(170, 30, t['wide'], bold=True)
+    s.matrix(82, y + 24, [['5', '0', '0'], ['0', '2', '0']], fill=lambda i, j: ((ORANGE, BLUE)[i], .25) if i == j else (SAND, 1))
+    s.text(170, 222, 'Σ', bold=True, size=20)
+    s.arrow(312, y + 64, 404, y + 64, INK, 2.5)
+    s.text(530, 30, t['back'], bold=True)
+    s.matrix(472, y, [['1/5', '0'], ['0', '1/2'], ['0', '0']], fill=lambda i, j: ((ORANGE, BLUE)[i], .25) if i == j else ((GREY, .3) if i == 2 else (SAND, 1)))
+    s.text(530, 222, 'Σ⁺', bold=True, size=20)
+    return s
 
 
-def glass(x, y, w, h):
-    """The glass at the back of the camera: the river, the wall and the garden, all upside down and not sharp."""
-    g = rect(-w/2, -h/2, w, h, '#dfe6df')+rect(-w/2, -h/2, w, 74, '#c3d2d8')
-    g += ''.join(f'<circle cx="{u}" cy="{v}" r="{r}" fill="#8fa57c"/>' for u, v, r in ((-112, -30, 24), (-66, -44, 30), (98, -36, 28), (58, -50, 20)))
-    g += rect(-w/2, -14, w, 46, '#a7a399', f'stroke="{INK}" stroke-width="1.4"')+'<path d="M-16 32 V4 A16 16 0 0 1 16 4 V32 Z" fill="#5d5a55"/>'
-    g += '<ellipse cx="10" cy="-34" rx="30" ry="12" fill="#fff6cf"/>'+rect(-w/2, 32, w, h/2-32, RIVER)
-    g += ''.join(f'<path d="M{u} {v} q9 -7 18 0 t18 0" fill="none" stroke="#fff" stroke-width="2.4"/>' for u, v in ((-110, 62), (-20, 84), (70, 58), (40, 112), (-90, 112)))
-    return f'<g transform="translate({x+w/2} {y+h/2}) rotate(180)">{g}</g>'+rect(x, y, w, h, 'none', f'rx="3" stroke="{WOOD}" stroke-width="11"')
+def three(t, num):
+    s, u = Sheet(700, 270), 44
+    x, y = 110, 205
+    for i in range(4):
+        s.line(x + i * u, y, x + i * u, y - 4 * u, PALE if i else GREY, 1)
+    for j in range(5):
+        s.line(x, y - j * u, x + 3 * u, y - j * u, PALE if j else GREY, 1)
+    s.line(x + u, y + 8, x + u, y - 4 * u, INK, 1.5, '5 5')
+    for p, c in (((1, 3), BLUE), ((1, 1), GREY), ((1, 0), ORANGE)):
+        s.arrow(x, y, x + u, y - p[1] * u, c, 5 if c == ORANGE else 3.5)
+        s.text(x + u + 10, y - p[1] * u + (22 if p[1] == 0 else 6), point(t, num, p) + (f", {t['honest']}" if p[1] == 0 else ''), at='start', bold=c == ORANGE)
+    s.text(x + 1.5 * u, 256, t['inn'], size=15)
+    s.rect(330, 90, 78, 60, '#e8c766', INK, 1.5, 5)
+    for i, row in enumerate(STALL):
+        for j, v in enumerate(row):
+            s.text(354 + 30 * j, 115 + 25 * i, num(v), bold=True, size=17)
+    s.arrow(280, 120, 322, 120, INK, 2.5)
+    s.arrow(416, 120, 458, 120, INK, 2.5)
+    x = 490
+    for i in range(5):
+        s.line(x + i * u * .9, y, x + i * u * .9, y - 3.6 * u, PALE if i else GREY, 1)
+        s.line(x, y - i * u * .9, x + 3.6 * u, y - i * u * .9, PALE if i else GREY, 1)
+    s.arrow(x, y, x + 2.7 * u, y - 3.6 * u, INK, 5)
+    s.text(x + 2.7 * u - 8, y - 3.6 * u - 8, point(t, num, (3, 4)), bold=True)
+    s.text(x + 1.8 * u, 256, t['out'], size=15)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the dark room, forty hooks and forty letters
-    W, H = 760, 420
-    b = [rect(0, 0, W, H, NIGHT), rect(0, 340, W, 80, '#8a8594')]
-    b += [f'<circle cx="{u}" cy="{v}" r="46" fill="#ffd95e" opacity=".10"/><circle cx="{u}" cy="{v}" r="7" fill="#ffd95e"/>' for u, v in lamps(60, 38, 340, 26, 6)]
-    b += [line(40, 36.5, 420, 65.5, '#8f98b5', 1.6)]
-    for r in range(2):
-        for i in range(10):
-            u, v = 60+i*48, 108+r*104
-            b += [frame(u, v+66, 24, 56) if (i+r) % 4 == 1+r and i > 3*r else '', hook(u, v)]
-    b += [ladder(596, 392, 330)]
-    b += [person(LAMP, 596, 372, 1.36, -1, 26), f'<path d="M560 252 L528 236" stroke="{WOOD}" stroke-width="5" stroke-linecap="round"/>']
-    b += [letter(u, v, a) for u, v, a in ((250, 376, 8), (300, 392, -14), (352, 372, 20), (398, 396, -6), (444, 378, 12), (492, 398, -18), (214, 398, -10), (330, 404, 4), (424, 404, 30), (470, 366, -4), (520, 380, 9), (278, 362, -22), (384, 360, 6))]
-    b += [person('alice', 84, 400, 1.36, 1, 44), person('oliver', 158, 404, 1.42, 1, -20)]
-    save('1-letters.svg', W, H, b, 'A dark wall with a garland of lamps, a few narrow frames and many empty hooks. An old woman with a stick stands at a ladder, letters lie on the floor, and Alice and Oliver look up')
+def apples(t, num):
+    s = Sheet(700, 370)
+    p = s.plane(170, 310, 40, (0, 7), (0, 6), names=t['baskets'], num=num)
+    s.line(*p(-.4, 6.4), *p(6.6, -.6), INK, 2.5)
+    for q, c in ((APPLES[0], GREY), (APPLES[1], GREY), (APPLES[2], ORANGE)):
+        s.arrow(*p(0, 0), *p(*q), c, 5 if c == ORANGE else 3)
+        s.text(p(*q)[0] + 14, p(*q)[1] - 8, point(t, num, q), at='start', bold=c == ORANGE)
+    square(s, (-1, -1), (1, -1), *p(3, 3))
+    s.text(p(3, 3)[0] + 66, p(3, 3)[1] - 8, t['honest'], at='start', size=15)
+    s.text(p(1, 5)[0] + 14, p(1, 5)[1] - 6, t['sum6'], at='start', size=15)
+    s.arrow(480, 100, 540, 160, BLUE, 3)
+    s.arrow(480, 100, 440, 60, BLUE, 3)
+    s.text(530, 104, t['lost'], at='start', size=15)
+    return s
 
-    # ---- 2: the gate and its way back
-    W, H = 760, 372
-    b = [rect(0, 0, W, H, PAPER)]
-    for y, c, w, s in ((100, BLUE, ('5', '0'), 1), (278, RED, ('1/5', '0'), -1)):
-        b += [rect(20, y-80, 720, 160, STONE, f'rx="8" stroke="{SOFT}" stroke-width="1.4"')]
-        b += [dial(130, y, -s), dial(630, y, s), wheel(330, y-4, 46, 60), wheel(446, y-4, 46, 90, teeth=0)]
-        b += [f'<circle cx="{u}" cy="{y-4}" r="24" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>'+text(u, y+4, t, 23, INK) for u, t in zip((330, 446), w, strict=True)]
-        q = ((198, 268), (506, 562))
-        b += [arrow(u, y, v, y, c, 6, 16) if s > 0 else arrow(v, y, u, y, c, 6, 16) for u, v in q]
-    save('2-wheels.svg', W, H, b, 'Two rows of machines. Above, arrows go to the right through a dial, a wheel with 5, a wheel with 0 and a dial. Below, arrows go to the left, and the wheels show 1/5 and 0')
 
-    # ---- 3: many rods, one pole
-    W, H, k = 760, 420, 52
-    x, y = 84, 300
-    b = [rect(0, 0, W, H, PAPER), field(14, 14, 380, 392, x, y, k)]
-    b += [line(x-1.4*k, y-3.2*k, x+5.9*k, y+.45*k, SOFT, 2.4, 'stroke-dasharray="8 7"')]
-    b += [arrow(x, y, x+k*p, y-k*q, RED, 3.4, 13) for p, q in ((5, 0), (-1, 3))]+[arrow(x, y, x+3*k, y-k, GOLD, 6, 16), arrow(x, y, x+k, y-2*k, BLUE, 8, 18)]
-    ux, uy = k*.36/sqrt(5), k*.36/sqrt(5)
-    tx, ty = x+k, y-2*k
-    b += [f'<path d="M{tx-ux:.1f} {ty+2*uy:.1f} l{2*ux:.1f} {uy:.1f} l{ux:.1f} {-2*uy:.1f}" fill="none" stroke="{INK}" stroke-width="2"/>']
-    b += [arrow(x+k+4, y-2*k+2, x+3*k-5, y-k-9, INK, 2.6, 11), nail(x, y)]
-    b += [f'<path d="M424 330 V160 A46 46 0 0 1 516 160 V330" fill="#cdbb8f" stroke="{BRASS}" stroke-width="11"/>', field(546, 14, 200, 392, 572, 380, 31)]
-    b += [arrow(572, 380, 572+5*31, 380-10*31, BLUE, 8, 19), nail(572, 380)]
-    b += [line(392, 250, 412, 250, SOFT, 3), line(526, 250, 544, 250, SOFT, 3)]
-    save('3-shortest.svg', W, H, b, 'On the left four rods from one nail with their tips on one dashed line. The shortest is thick and stands square on the line. A thin black arrow goes along the line to the tip of the lamplighter\'s rod. On the right, behind a gate, there is one long pole')
+def scales(t, num):
+    s = Sheet(700, 400)
+    p = s.plane(190, 370, 50, (0, 4), (0, 6), names=t['scales'], num=num)
+    s.line(*p(0, 0), *p(3.2, 6.4), ORANGE, 4)
+    s.text(p(3.2, 6.4)[0] + 12, p(3.2, 6.4)[1] + 14, t['can'], at='start', size=15)
+    s.arrow(*p(*READ), *p(*NEAREST), BLUE, 3.5)
+    square(s, (-1, -2), (2, -1), *p(*NEAREST))
+    for q in ((3, 6), (.5, 1)):
+        s.line(*p(*READ), *p(*q), GREY, 1.5, '5 5')
+        s.dot(*p(*q), GREY, 6)
+    s.dot(*p(*READ), INK, 7)
+    s.dot(*p(*NEAREST), ORANGE, 8)
+    s.text(p(*READ)[0] + 14, p(*READ)[1] + 5, f"{point(t, num, READ)}  {t['said']}", at='start', bold=True)
+    s.text(p(3, 6)[0] + 14, p(3, 6)[1] + 26, point(t, num, (3, 6)), at='start')
+    s.text(*p(1.32, 2.12), f"{point(t, num, (1, 2))}  {t['near']}", at='start', bold=True)
+    s.text(*p(.55, .58), point(t, num, (.5, 1)), at='start')
+    s.text(*p(2.5, 1.5), num(hypot(2, 1), 2), size=15, bold=True)
+    s.text(p(3, 3.6)[0] + 10, p(3, 3.6)[1], '5', size=15, at='start')
+    s.text(*p(2.1, .68), num(2.5), size=15)
+    return s
 
-    # ---- 4: the nearest place
-    W, H, k = 760, 440, 38
-    x, y = 90, 404
-    b = [rect(0, 0, W, H, PAPER), field(14, 14, 732, 412, x, y, k)]
-    b += [line(x-.2*k, y+.4*k, x+5.1*k, y-10.2*k, BRASS, 15, 'opacity=".4"')]
-    b += [arrow(x, y, x+15*k, y-5*k, BLUE, 7, 18), arrow(x, y, x+5*k, y-10*k, RED, 5, 17)]
-    fx, fy, gx, gy = x+5*k, y-10*k, x+15*k, y-5*k
-    b += [line(fx, fy, gx, gy, WOOD, 4), f'<path d="M{fx-.36*k:.1f} {fy+.72*k:.1f} l{.72*k:.1f} {.36*k:.1f} l{.36*k:.1f} {-.72*k:.1f}" fill="none" stroke="{INK}" stroke-width="2.2"/>']
-    b += [line(x+a*k, y-2*a*k, gx, gy, WOOD, 1.6, 'stroke-dasharray="5 6"') for a in (2.6, 3.8)]
-    b += [arrow(x, y, x+k, y-2*k, INK, 8, 18), nail(x, y)]
-    save('4-nearest.svg', W, H, b, 'A broad line rises steeply from a nail. A long blue rod goes away flat to the right. Three strings go from its tip to the line, and the shortest one meets the line at a square corner')
 
-    # ---- 5: the north hill, thirty years ago
-    W, H = 760, 420
-    b = [rect(0, 0, W, H, '#f4dfc0'), '<circle cx="96" cy="74" r="34" fill="#ffd95e"/>', f'<path d="M0 330 Q250 214 470 330 T760 372 V420 H0 Z" fill="#a9b98a" stroke="{INK}" stroke-width="1.4"/>']
-    b += [f'<path d="M{u} 300 L{u-12} 402 M{u} 300 L{u+2} 402 M{u} 300 L{u+20} 398" stroke="{WOOD}" stroke-width="6" stroke-linecap="round" fill="none"/>' for u in (296,)]
-    b += [rect(266, 236, 62, 62, WOOD, EDGE), rect(328, 250, 22, 34, INK), f'<circle cx="353" cy="267" r="15" fill="#cfe0ee" {EDGE}/>']
-    b += [person(YOUNG, 228, 404, 1.36, 1, 60), f'<path transform="translate(100 0)" d="M100 214 Q122 184 168 222 L182 238 V300 Q160 286 158 262 Q124 250 98 268 Q88 238 100 214 Z" fill="#33323a" {EDGE}/>']
-    b += [person(LAMP, 134, 408, 1.36, 1, 34)]
-    b += [f'<path d="M328 236 L452 58 M328 298 L452 330" stroke="{SOFT}" stroke-width="1.6" stroke-dasharray="5 6"/>', glass(452, 58, 280, 272)]
-    save('5-north-hill.svg', W, H, b, 'On a hill a young woman stands under a black cloth behind a camera on three legs, and an older woman holds the cloth. Beside them the glass of the camera is shown large: the river is at the top, and a long wall and trees hang down upside down')
+def pears(t, num):
+    s, u = Sheet(700, 290), 280
+    x, y = 200, 240
+    s.arrow(x - 30, y, x + 1.25 * u, y, GREY, 1.5, head=8)
+    s.arrow(x, y + 20, x, y - .72 * u, GREY, 1.5, head=8)
+    s.text(x + 1.25 * u + 8, y + 5, t['pears'][0], at='start', size=15)
+    s.text(x, y - .72 * u - 10, t['pears'][1], size=15)
+    for v in (.2, 1):
+        s.line(x + v * u, y - 5, x + v * u, y + 5, GREY, 1.5)
+        s.text(x + v * u, y + 26, num(v), size=15)
+    s.line(x - 5, y - .4 * u, x + 5, y - .4 * u, GREY, 1.5)
+    s.text(x - 12, y - .4 * u + 5, num(.4), size=15, at='end')
+    s.line(x - .12 * u, y - .56 * u, x + 1.1 * u, y + .05 * u, INK, 2.5)
+    s.arrow(x, y, x + SHORTEST[0] * u, y - SHORTEST[1] * u, ORANGE, 5)
+    square(s, (-1, -2), (2, -1), x + .2 * u, y - .4 * u)
+    s.text(x + .2 * u + 12, y - .4 * u - 10, f"{point(t, num, SHORTEST)}  {t['honest']}", at='start', bold=True)
+    s.text(x + .66 * u, y - .17 * u - 22, f"x + 2y = 1,  {t['gives']} {point(t, num, NEAREST)}", at='start', size=15)
+    return s
 
-    # ---- the play
-    b = [rect(0, 0, 460, 270, PAPER), field(10, 10, 200, 210, 95, 130, 26), field(230, 10, 220, 210, 262, 190, 11)]
-    b += [arrow(95, 130, 95+3*26, 130-26, RED, 5, 14), nail(95, 130, 4), line(258, 198, 262+8.6*11, 190-17*11+6, SOFT, 7, 'opacity=".6"')]
-    b += [arrow(262, 190, 262+15*11, 190-55, BLUE, 5, 14), arrow(262, 190, 262+55, 190-110, RED, 5, 14), line(262+55, 80, 262+165, 135, INK, 2, 'stroke-dasharray="5 5"'), nail(262, 190, 4)]
-    b += [line(120, u, 340, u, SOFT, 5)+f'<circle cx="{v}" cy="{u}" r="9" fill="{BRASS}" stroke="{INK}" stroke-width="1.4"/>' for u, v in ((236, 260), (258, 216))]
-    save('play-still.svg', 460, 270, b, 'On the left a red rod. On the right the same rod after the gate, on a grey line, and a blue rod beside the line with a dashed gap. Below are two sliders')
+
+def trips(t, num):
+    s = Sheet(700, 172)
+    for k in range(3):
+        x = 90 + 260 * k
+        clay(s, 0 if k == 0 else 3, x, 112, 34)
+        s.text(x, 142, t['once'][k], bold=True)
+        if k:
+            s.text(x, 162, t['nothing'], size=15)
+        if k < 2:
+            s.arrow(x + 64, 86, x + 196, 86, INK, 2.5)
+            s.text(x + 130, 72, t['trip'], size=15)
+    return s
+
+
+def dust(t, num):
+    s = Sheet(700, 340)
+    p = s.plane(110, 290, 90, (0, 5), (0, 5), unit_y=44, num=num, names=(t['pull'], ''))
+    s.text(126, 40, t['factor'], at='start', size=15)
+    cut = .5
+    s.rect(p(0, 0)[0], p(0, 5)[1], cut * 90, 5 * 44, SAND, None, opacity=.8)
+    s.curve([p(v / 100, 100 / v) for v in range(20, 50)], GREY, 2)
+    s.curve([p(v / 100, 100 / v) for v in range(50, 501, 5)], ORANGE, 4)
+    s.line(*p(cut, 0), *p(cut, 5), INK, 1.5, '6 5')
+    s.line(*p(0, 0), *p(cut, 0), ORANGE, 4)
+    s.dot(*p(0, 0), ORANGE, 7)
+    s.text(p(cut, 4.4)[0] + 34, p(cut, 4.4)[1], t['limit'], at='start', bold=True)
+    s.line(p(cut, 4.4)[0] + 4, p(cut, 4.4)[1] - 5, p(cut, 4.4)[0] + 28, p(cut, 4.4)[1] - 5, INK, 1.5)
+    s.text(p(cut, 4.4)[0] + 34, p(cut, 4.4)[1] + 21, t['below'], at='start', size=15)
+    s.dot(*p(2, .5), ORANGE, 6)
+    s.text(p(2, .5)[0], p(2, .5)[1] - 14, '2 → 1/2', size=15)
+    s.dot(*p(5, .2), ORANGE, 6)
+    s.text(p(5, .2)[0], p(5, .2)[1] - 14, '5 → 1/5', size=15)
+    s.dot(*p(1, 1), ORANGE, 6)
+    s.text(p(1, 1)[0] + 14, p(1, 1)[1] - 8, '1 → 1', size=15, at='start')
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'], w=204)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (press, middle, three, apples, scales, pears, trips, dust, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
