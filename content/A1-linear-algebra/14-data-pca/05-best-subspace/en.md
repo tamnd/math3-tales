@@ -110,7 +110,7 @@ A rolled sheet of paper is worse, because it looks harmless.
 
 An ant on the paper would say that the two marks are far from each other. The map, which knows only straight distances, puts them side by side. The true shape has one direction, along the paper, but it is a curved one, and projection knows only flat things. There are methods that unroll such clouds, and they need more than one summer.
 
-So ask three questions before you trust a map. Is the cloud nearly flat, that is, are the left-out strengths small? Is there one point far away from all the others, whose square pulls the sheet to it? And do all features have a unit that makes their squares comparable? If one of the answers is no, the sheet is still the best sheet, but it may be a poor map.
+So ask three questions before you trust a map. Is the cloud nearly flat, that is, are the left-out strengths small? Is there one point far away from all the others, whose square pulls the sheet to it? And do all features have a unit that makes their squares comparable? If one of the answers worries you, the sheet is still the best sheet, but it may be a poor map.
 
 ## The road so far
 
