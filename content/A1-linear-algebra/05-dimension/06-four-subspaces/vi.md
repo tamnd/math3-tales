@@ -1,226 +1,181 @@
 ---
-title: Ngôi nhà bốn phòng
+title: Một cỗ máy, bốn căn phòng
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Sáu giờ ngày mai, nắp chiếc hộp nhung đỏ sẽ đóng lại. Làng cần chín chiếc chìa, mà chiếc hộp có tám chỗ lõm, và một trong tám chỗ ấy có hình ngôi sao, chỉ nhận chiếc chìa bạc chẳng mở được gì. Vậy là còn bảy. Oliver bảo phải có một chiếc chìa làm được việc của hai chiếc. Ông Edmund bảo có khi ông có một cái máy làm được việc ấy.
-:::
+Ba cần gạt, hai mặt đồng hồ, không có giấy hướng dẫn. Tấm ván cuối cùng của thùng gỗ được tháo ra, và trên bàn của trường chỉ có thế. Giáo sư Abel bới đống rơm tìm tờ hướng dẫn, không thấy, và mừng lắm.
 
-Chiếc chìa đầu tiên họ cắt bằng pho mát.
+Hội đồng nhà trường thì khó tính hơn. Thứ Sáu này ông thanh tra sẽ đến, mang theo một tờ mẫu. Trong mẫu có dòng: đã thấy cả hai mặt đồng hồ chỉ số 1, bên cạnh là một ô vuông nhỏ để đánh dấu. Oliver được giao việc chỉnh sẵn cho máy chỉ 1 và 1.
 
-Đó là ý của ông Edmund. Ông chỉ còn một phôi chìa, một thỏi đồng tốt duy nhất, và người ta không đem thứ ấy ra tập. Thế nên bốn giờ chiều thứ Sáu, có một miếng pho mát cứng nằm trong ngàm kẹp của máy cắt chìa, còn Oliver thì đứng bên mấy tay quay.
+Ăn sáng xong cậu ngồi vào máy. Cậu đẩy cần thứ nhất lên một nấc, hai kim nhảy tới 1 và 2. Cậu đẩy cần thứ hai, hai kim nhảy tới 2 và 4. Đến giờ uống trà, cậu đã ghi kín ba trang, mà vẫn chưa thấy 1 và 1 ở đâu. Cậu bèn lấy ngón tay cái giữ chiếc kim thứ hai lại. Cỗ máy rền lên một tiếng làm ai cũng khó chịu. Vì sao ba cần gạt mà chỉ đẩy được hai chiếc kim đi trên một đường thẳng?
 
-Cỗ máy ở cuối bến cảng, trong một ngôi nhà nhỏ của riêng nó. Mười một năm trước, ông Edmund mua nó của một người bán xong thì mừng ra mặt. Sau đó bác William dựng ngôi nhà bao quanh cỗ máy, trong một tuần, vì nó không chui lọt cánh cửa nào. Bên trái nó có ba tay quay, bên phải có hai lưỡi giũa. Mỗi lưỡi giũa cắt một răng. Trên tấm biển đồng có sáu con số.
+## Máy có thể cho ra những gì
+
+Trên nắp máy có một bảng số hai hàng ba cột.
 
 $$A=\begin{pmatrix}1&2&3\\2&4&6\end{pmatrix}$$
 
-"Tôi tính thế này," ông Edmund nói. "Răng thứ nhất dành cho một chiếc chìa, răng thứ hai dành cho một chiếc khác. Hai lưỡi giũa, hai răng, hai chiếc chìa. Chỉ có điều tất cả nằm trên một miếng đồng." Ông xoa tay. "Lạ là chẳng ai làm thế cả."
+Mỗi cột ứng với một cần gạt, mỗi hàng ứng với một mặt đồng hồ. Cột đầu cho biết đẩy cần thứ nhất một nấc thì chuyện gì xảy ra: kim thứ nhất đi thêm 1, kim thứ hai đi thêm 2. Cần gạt kéo lui được, và mặt đồng hồ có cả số âm.
 
-## Hai lưỡi giũa, một ý kiến
+![Hình 1. Cỗ máy. Đẩy một cần lên một nấc thì các số trong cột của nó được cộng vào hai mặt đồng hồ.](figs/01-vi.svg)
 
-Oliver quay tay thứ nhất một vòng. Lưỡi giũa trên hạ xuống một vạch, lưỡi giũa dưới hạ xuống hai vạch. Cậu thổi vụn pho mát đi. Một, hai.
+Khi ba cần ở nấc $x_1$, $x_2$ và $x_3$, mặt đồng hồ chỉ tổng của những gì cả ba cần đã làm. Đó là tích của bảng số với dãy số, viết là $A\mathbf x$:
 
-"Tốt," ông Edmund nói. "Giờ thì một, một. Cái ấy mới được việc."
+$$A\mathbf x=x_1\begin{pmatrix}1\\2\end{pmatrix}+x_2\begin{pmatrix}2\\4\end{pmatrix}+x_3\begin{pmatrix}3\\6\end{pmatrix}=(x_1+2x_2+3x_3)\begin{pmatrix}1\\2\end{pmatrix}$$
 
-Oliver quay tay thứ hai. Hai, bốn. Cậu quay tay thứ ba, ra ba, sáu. Cậu quay tay thứ nhất năm vòng tới, tay thứ hai một vòng lui và tay thứ ba hai vòng tới, làm một mạch, và pho mát bắn tới tận cửa sổ. Chín, mười tám.
+Vậy là bảng số nhận vào một dãy số rồi dùng dãy ấy làm hệ số cho các cột của mình. Ở đây cả ba cột cùng nằm theo hướng $(1,2)$, mà ba chiếc chìa cùng một hướng thì không làm được gì hơn một chiếc. Mặt đồng hồ thứ hai lúc nào cũng chỉ gấp đôi mặt thứ nhất. Cặp $(1,1)$ không nằm trên đường thẳng này, có kiên nhẫn đến mấy cũng không đưa kim tới đó được.
 
-"Cái dưới lúc nào cũng gấp đôi," Alice nói. Cô đã nhặt các mẩu pho mát và xếp thành một hàng. "Anh làm gì cũng thế. Có hai lưỡi giũa, mà chúng nó chỉ có một ý kiến."
+![Hình 2. Tất cả những gì hai mặt đồng hồ có thể cùng chỉ. Các chấm cam là số đọc được trên máy. Vòng tròn nằm ở 1 và 1.](figs/02-vi.svg)
 
-"Thế thì phải quay *khéo hơn*," Oliver nói.
+Tất cả những gì $A$ có thể cho ra họp thành **không gian cột**, viết là $C(A)$. Đó là một không gian con trong không gian các cặp số, và số chiều của nó gọi là **hạng** của $A$. Cỗ máy này có hạng $1$, dù nó có ba cần gạt và hai mặt đồng hồ.
 
-Cậu quay khéo hơn suốt một tiếng đồng hồ. Và trong lúc đó cậu để ý thấy một điều khác. Cậu quay tay thứ hai một vòng tới, tay thứ nhất hai vòng lui, rồi nhìn miếng pho mát. Chẳng có vết cắt nào. Cậu lấy ngón cái miết thử. Cậu đã quay thật, cậu cảm thấy các tay quay chuyển động, thế mà cỗ máy chẳng làm gì cả.
+## Khi kim nằm im
 
-Bạn nghĩ sao? Có thuyết phục được cỗ máy cắt một, một không? Và có bao nhiêu cách quay các tay quay mà không có gì xảy ra? Hãy thử trước khi đọc tiếp.
+Buổi chiều Oliver gặp một chuyện xem ra còn tệ hơn. Cậu đẩy cần thứ hai lên một nấc rồi kéo cần thứ nhất lui hai nấc. Hai cần đều đã chuyển, tay cậu cảm thấy rõ ràng, thế mà cả hai kim vẫn nằm ở số 0. Cậu đi báo là máy hỏng.
 
-::: {.play #rooms}
-![](figs/play-still.svg)
+Máy không hỏng. Cần thứ hai mang $(2,4)$ đến, cần thứ nhất lấy $2\cdot(1,2)$ đi mất. Cách gạt ấy là $(-2,1,0)$, và còn nhiều cách khác giống thế. Tất cả các cách gạt $\mathbf x$ có $A\mathbf x=\mathbf 0$ họp thành **không gian nghiệm** $N(A)$, còn gọi là hạt nhân. Ở đây chúng là các nghiệm của $x_1+2x_2+3x_3=0$. Ta được chọn $x_2$ và $x_3$ tùy ý, chọn xong thì $x_1$ không còn tự do nữa. Chọn $1,0$ rồi chọn $0,1$, ta được cơ sở gồm $(-2,1,0)$ và $(-3,0,1)$. Vậy không gian nghiệm có số chiều $2$.
 
-**Ba tay quay, hai lưỡi giũa.** Hãy quay các tay quay và xem hai lưỡi giũa cắt gì. Trước hết hãy thử cắt những hình ghi bên dưới cỗ máy. Sau đó tìm một cách quay mà tay quay thì xoay, còn lưỡi giũa đứng yên. Khi bạn đã tìm hết những gì có trong một căn phòng, bề rộng của nó sẽ hiện lên sàn. Hai cỗ máy kia có những căn phòng rộng hẹp khác. Trên giấy, bạn hãy chọn ba con số cho ba tay quay. Lưỡi giũa thứ nhất cắt một lần số thứ nhất, cộng hai lần số thứ hai, cộng ba lần số thứ ba. Lưỡi giũa thứ hai cắt gấp đôi.
+::: {.verse}
+**Hai chiếc kim nằm ngủ**
+
+| Cần hai đẩy một nấc,
+| Cần một kéo lui hai.
+| Hai chiếc kim nằm ngủ,
+| Chẳng buồn liếc nhìn ai.
+|
+| Cần ba đẩy một nấc,
+| Cần một kéo lui ba.
+| Kim vẫn im thin thít:
+| "Có gì đâu mà la?"
+|
+| Trộn hai cách ấy lại,
+| Nhiều ít cứ thong dong,
+| Kim vẫn nằm nguyên chỗ
+| Ở đúng vạch số không.
 :::
 
-![Hình 1. Ba tay quay, hai lưỡi giũa và một miếng pho mát. Những mẩu trước mặt Alice to nhỏ đủ cỡ, mà hình dạng thì giống hệt nhau.](figs/1-machine.svg)
+Ai chỉ nhìn thấy mặt đồng hồ thì phải để ý chuyện này. Số đọc $(6,12)$ có thể do cách gạt $(1,1,1)$, mà cũng có thể do $(6,0,0)$ hay $(0,3,0)$. Hai cách gạt cho cùng một số đọc đúng khi hiệu của chúng nằm trong không gian nghiệm, vì khi ấy hiệu của hai số đọc bằng $\mathbf 0$. Chỉ khi không gian nghiệm không có gì ngoài $\mathbf 0$ thì nhìn mặt đồng hồ mới đoán được các cần đang ở đâu.
 
-## Hai căn phòng
+## Máy nghe thấy gì
 
-"Có mấy căn phòng đấy," Alice bỗng nói. "Mấy tấm bảng của bác William cho dãy đèn, tấm nào cũng có hai phòng. Trong một phòng là mọi thứ ánh sáng mà bảng làm ra được. Trong phòng kia là mọi cách vặn mà không ai nhận ra."
+Bây giờ giáo sư Abel đọc bảng số theo hàng, không theo cột. Mặt thứ nhất tính $1x_1+2x_2+3x_3$, mặt thứ hai cũng tính y như thế rồi nhân đôi. Vậy là với mỗi cách gạt, cỗ máy không nghe thấy ba điều. Nó chỉ nghe thấy một con số. Các tổ hợp của những hàng họp thành **không gian hàng** của $A$. Đổi hàng thành cột thì được ma trận chuyển vị $A^{\mathsf T}$, và các hàng của $A$ là các cột của $A^{\mathsf T}$, nên không gian này viết là $C(A^{\mathsf T})$. Ở đây nó là đường thẳng đi qua $(1,2,3)$.
 
-Ngôi nhà này cũng có hai phòng như thế. Bác William đã dựng tường ở chỗ bản vẽ của cỗ máy đòi có tường, và bác không hỏi vì sao. Phía lưỡi giũa có một cánh cửa, sau đó là một hành lang rộng một bước chân. Dọc hành lang treo toàn chìa, chiếc nọ tiếp chiếc kia, ở đầu thì nhỏ bằng móng tay, ở cuối thì dài bằng cánh tay. Một, hai. Hai, bốn. Ba, sáu. Đó là tất cả những gì cỗ máy cắt được, và một, một thì không có ở đó.
+Lấy một hàng nhân với một cách gạt, từng chỗ một, rồi cộng lại, ta được đúng con số trên mặt đồng hồ. Với cách gạt nằm trong không gian nghiệm, mặt nào cũng chỉ $0$, mà tích vô hướng bằng $0$ nghĩa là vuông góc. Vậy không gian nghiệm gồm đúng những vector vuông góc với mọi hàng. Chẳng hạn $1\cdot(-2)+2\cdot1+3\cdot0=0$.
 
-Phía tay quay có cánh cửa thứ hai. Sau cánh cửa là một căn phòng rộng hai bước chân, và trong đó im phăng phắc. Trên tường ghi những cách vặn cho ba tay quay. *Trừ hai, một, không. Trừ ba, không, một.* Rồi đến các cách trộn của hai cách ấy, hàng trăm cách. Với cách nào người ta cũng có thể quay đến mỏi rã tay mà cỗ máy sẽ chẳng hề hay biết.
+Không gian hàng và không gian nghiệm chỉ có chung $\mathbf 0$, vì vector nào nằm trong cả hai thì phải vuông góc với chính mình. Do đó gộp một cơ sở của bên này với một cơ sở của bên kia, ta vẫn có một bộ độc lập. Ở đây bộ ấy có $1+2=3$ vector trong không gian $3$ chiều, nên nó là một cơ sở. Thế thì cách gạt nào cũng là tổng của hai phần, một phần máy nghe thấy và một phần máy không nghe thấy:
 
-"Chỉ có thế thôi à," Oliver nói, thất vọng.
+$$(3,1,3)=(1,2,3)+(2,-1,0)$$
 
-Cậu ngồi bệt xuống sàn căn phòng lặng. Rồi cậu lại đứng dậy và lấy bàn chân đo căn phòng. Cậu đi ra ngoài. Mọi người nghe cậu bước dọc bức tường này của ngôi nhà, rồi dọc bức tường kia. Lúc quay vào, trên mặt cậu có một vẻ mà Alice biết rõ. Sau vẻ mặt ấy thường là có thứ gì đó bị đập vỡ.
+![Hình 3. Một cách gạt x tách làm hai phần. Phần nằm trên đường thẳng thì máy nghe thấy, phần nằm trong mặt phẳng thì không. Đường thẳng vuông góc với mặt phẳng.](figs/03-vi.svg)
 
-"Có mấy tay quay?" cậu hỏi.
+Gạt theo vế trái, mặt đồng hồ chỉ $(14,28)$. Gạt theo riêng phần thứ nhất, nó cũng chỉ $(14,28)$.
 
-"Ba."
+## Cuốn sổ của ông thanh tra
 
-"Phía này ngôi nhà rộng ba bước. Anh vừa đi xong. Căn phòng lặng rộng hai bước." Cậu giơ một ngón tay. "Thiếu mất một bước. Còn phía bên kia có hai lưỡi giũa, nhà rộng hai bước, mà hành lang có một. Cũng thiếu một bước."
+Thứ Sáu ông thanh tra đến. Ông gạt cần suốt một giờ và ghi vào sổ năm lần đọc. Rồi ông hắt hơi, đánh rơi cuốn sổ, và khi nhặt lên thì không dám chắc mình đã chép đúng cả. Các cần gạt đã bị đẩy sang chỗ khác từ lâu. Giáo sư Abel mượn cuốn sổ, và chỉ xem nửa phút.
 
-Tất cả cùng nhìn bác William. Bác đến với cây thước gấp trong tay, vì nghe nói có người đang đo nhà của bác.
+| Lần đọc | Mặt thứ nhất | Mặt thứ hai | Mặt thứ hai trừ hai lần mặt thứ nhất |
+|---|---|---|---|
+| 1 | $1$ | $2$ | $0$ |
+| 2 | $4$ | $8$ | $0$ |
+| 3 | $3$ | $7$ | $1$ |
+| 4 | $-2$ | $-4$ | $0$ |
+| 5 | $5$ | $10$ | $0$ |
 
-"Ngôi nhà có hai phòng," bác William nói. "Bác xây mà."
+Lần đọc thứ ba không thể là của cỗ máy này. Muốn biết thế chẳng cần nhìn cần gạt, chỉ cần hai hệ số $-2$ và $1$ cho hai mặt đồng hồ. Với hai hệ số ấy, cột nào của $A$ cũng cho $0$, nên tổ hợp nào của các cột cũng cho $0$. Những dãy hệ số như vậy họp thành không gian thứ tư, **không gian nghiệm trái**. Một phép thử $\mathbf y$ thỏa mãn $A^{\mathsf T}\mathbf y=\mathbf 0$, vì vậy không gian này viết là $N(A^{\mathsf T})$. Có chữ "trái" vì phép thử cũng có thể viết ở bên trái bảng số, thành $\mathbf y^{\mathsf T}A=\mathbf 0^{\mathsf T}$.
 
-"Thế thì bác đã xây bốn phòng ạ," Oliver nói và gõ vào tường. Tiếng nghe rỗng.
+Số đọc nào qua được phép thử thì máy cho ra được. Các cặp số qua phép thử họp thành một không gian $1$ chiều, trong đó có đường thẳng của không gian cột, mà một đường thẳng thì không còn chỗ cho đường thứ hai. Với máy nào cũng đếm số chiều được như thế: một dãy số là đầu ra của máy đúng khi nó qua được mọi phép thử. Và vì phép thử với số đọc luôn cho tích bằng $0$, hai không gian sau cũng vuông góc với nhau. Người ta kiểm tra những bảng đo dài theo cách ấy, khi không ai đo lại được nữa.
 
-## Hai căn còn lại
+Còn tờ mẫu? Cặp $(1,1)$ cho $1-2=-1$. Bên cạnh ô vuông nhỏ, giáo sư Abel ghi rằng máy tốt, chỉ có tờ mẫu là hỏng.
 
-Bác William không nói gì khi tháo mấy tấm ván ra. Bác chỉ đặt chúng xuống hơi mạnh tay hơn mức cần thiết.
+## Một cỗ máy lớn hơn
 
-Oliver vào đầu tiên, lòng đầy hy vọng. Sau bức tường này là thứ mà cỗ máy vẫn giấu cho riêng nó. Có khi là cái ý kiến kia. Có khi là một, một.
+Trường vốn đã có một cỗ máy bốn cần gạt, ba mặt đồng hồ, và bác gác cổng muốn biết trong đó có bao nhiêu thứ dùng được.
 
-Đó là một căn phòng hẹp, rộng một bước chân. Trên tường có đúng một dòng: *Một, hai, ba.*
+$$B=\begin{pmatrix}1&3&0&2\\2&6&1&7\\1&3&2&8\end{pmatrix}$$
 
-"Nhưng cái này ghi trên tấm biển rồi mà," Oliver nói.
+Bốn cần, ba mặt, vậy tưởng như chỉ còn một lần được chọn tự do, vì $4-3=1$. Nhưng hàng thứ ba bằng hai lần hàng thứ hai trừ ba lần hàng thứ nhất, nghĩa là mặt thứ ba chẳng nói thêm điều gì mà hai mặt kia chưa nói. Chỉ có hai hàng đáng kể. Khi khử Gauss, hai cột có phần tử trụ, cột thứ nhất và cột thứ ba, và hai cột ấy là một cơ sở của không gian cột. Hai cần còn lại được gạt tùy ý, mỗi lần chọn cho một vector của không gian nghiệm. Vậy số chiều của không gian nghiệm là $4-2=2$.
 
-"Nó nghe theo cái ấy đấy," Alice nói. Cô quay lại chỗ mấy tay quay và thử. "Anh có ba tay quay. Nhưng nó đâu có nghe thấy ba điều. Nó lấy tay thứ nhất một lần, tay thứ hai hai lần, tay thứ ba ba lần, cộng hết lại, và nó chỉ nghe thấy mỗi con số đó. Phần còn lại đi vào căn phòng lặng."
+| Không gian | Gồm những | Số chiều | Với $A$ | Với $B$ |
+|---|---|---|---|---|
+| Không gian hàng $C(A^{\mathsf T})$ | cách gạt | $r$ | $1$ | $2$ |
+| Không gian nghiệm $N(A)$ | cách gạt | $n-r$ | $2$ | $2$ |
+| Không gian cột $C(A)$ | số đọc | $r$ | $1$ | $2$ |
+| Không gian nghiệm trái $N(A^{\mathsf T})$ | số đọc | $m-r$ | $1$ | $1$ |
 
-"Vậy là ba tay quay, nghe được một điều," Oliver nói chậm rãi. "Và hai lưỡi giũa, nói được một điều." Cậu nhìn căn phòng hẹp, rồi nhìn qua cánh cửa mở sang hành lang treo chìa. "Chúng rộng bằng nhau."
+Ở đây $m$ là số hàng, $n$ là số cột, $r$ là hạng. Bên nào cũng vậy, hai số chiều cộng lại thì đủ: bên cách gạt được $n$, bên số đọc được $m$.
 
-"Lúc nào cũng thế," giáo sư Abel nói. Ông đang ngồi trên vỏ máy và ăn chiếc chìa đầu tiên. "Máy nào cũng thế, dù to đến đâu. Điều đó đáng nhìn lại lần thứ hai, vì tay quay với lưỡi giũa chẳng dính dáng gì đến nhau. Nhưng nghe được gì ở bên này thì ra thứ ấy ở bên kia. Dọc đường không mất gì, cũng không thêm gì. Bề rộng của hai căn phòng này gọi là *hạng*."
+![Hình 4. Các căn phòng của hai cỗ máy, vẽ rộng đúng bằng số chiều. Trong mỗi cỗ máy, hai căn phòng màu xanh bao giờ cũng rộng bằng nhau.](figs/04-vi.svg)
 
-"Thế còn phòng thứ tư?" ông Edmund hỏi. Ông nghe không được kỹ lắm. Ông đang cầm thỏi đồng.
+## Vì sao một con số xuất hiện hai lần
 
-Phòng thứ tư là một cái tủ rộng một bước chân, ở phía lưỡi giũa. Trong tủ treo một chiếc thước đo có hai chân, bên dưới ghi: *Trừ hai, một.*
+Không gian cột có số chiều $r$, đó là định nghĩa. Không gian hàng cũng có số chiều $r$ thì lạ thật, vì hàng và cột dài ngắn khác nhau, lại ở trong hai không gian khác nhau. Lý do nằm trong một phép nhân. Đặt hai cột trụ của $B$ cạnh nhau thành một bảng gầy $C$, rồi ghi công thức làm ra cả bốn cột vào một bảng dẹt $R$.
 
-Chẳng ai biết dùng nó làm gì. Rồi bác William, lúc này đã nguôi nguôi, cầm nó lên như người ta cầm bất cứ dụng cụ nào, và đặt hai chân thước lên răng những chiếc chìa pho mát. Với một, hai, kim chỉ số không. Với ba, sáu, kim cũng chỉ số không, và với chín, mười tám cũng vậy.
+![Hình 5. Cỗ máy B là tích của một bảng gầy và một bảng dẹt. Ở giữa, cả hai cùng có số 2.](figs/05-vi.svg)
 
-![Hình 2. Ngôi nhà nhìn từ trên xuống. Bên trái là các tay quay, ở đó nhà rộng ba bước. Bên phải là các lưỡi giũa, ở đó nhà rộng hai bước. Không còn thiếu bước nào nữa.](figs/2-house.svg)
+Đọc theo cột, phép nhân này nói rằng mỗi cột của $B$ được làm từ hai cột của $C$. Nhưng cũng phép nhân ấy, ta đọc theo hàng được. Khi đó nó nói rằng mỗi hàng của $B$ được làm từ hai hàng của $R$. Chẳng hạn hàng thứ ba của $C$ là $(1,2)$, và hàng thứ ba của $B$ là $1\cdot(1,3,0,2)+2\cdot(0,0,1,3)=(1,3,2,8)$. Vậy hai hàng đã đủ sinh ra không gian hàng, và số chiều của nó nhiều nhất là $2$, tức là số cột ta đã cần.
 
-## Chín giờ rưỡi
+Với bảng nào cũng làm được như thế, nên số chiều của không gian hàng không bao giờ lớn hơn số chiều của không gian cột. Bây giờ lật bảng cho hàng thành cột và nói lại y như trên. Số chiều của không gian cột không bao giờ lớn hơn số chiều của không gian hàng. Vậy hai số bằng nhau.
 
-"Không có ở đây đâu ạ," Alice nói lúc chín giờ rưỡi. "Mình có đủ bốn phòng rồi. Chẳng còn chỗ nào để thứ gì trốn được nữa."
+## Con đường đã đi
 
-"Vẫn có thể đẩy," ông Edmund nói.
+![Hình 6. Bốn không gian và những câu hỏi mà chúng trả lời.](figs/06-vi.svg)
 
-Chưa ai kịp nói gì, ông đã kẹp thỏi đồng vào ngàm. Ông quay tay thứ nhất một vòng, và lưỡi giũa trên hạ xuống một vạch, đúng như phải thế. Lưỡi giũa dưới muốn xuống vạch hai. Ông Edmund đặt cả hai tay lên nó và ghì lại ở vạch một. Ông không to lớn, nhưng ông đã vác bao bột mì ba mươi mốt năm rồi. Có một thoáng trông như ông sắp làm được.
+Bác gác cổng đã sơn bốn tấm biển và treo lên bốn cánh cửa ngoài hành lang. Bác làm mà không vui, vì nghe nói phòng nào cũng rộng vô tận, mà người quét phòng là bác.
 
-Rồi có một tiếng kêu như tiếng một cái chuông rất nhỏ.
+::: {.verse}
+**Bốn cánh cửa**
 
-Khi ông Edmund bỏ tay ra, lưỡi giũa dưới nằm ở vạch hai, đúng chỗ của nó. Thỏi đồng nằm dưới sàn, thành hai mảnh. Đó là phôi chìa cuối cùng trong làng, và là một phôi tốt.
+| Cửa đầu: số hiện trên kim,
+| Cửa hai: gạt mãi vẫn im như tờ.
+| Cửa ba: điều máy vẫn chờ,
+| Cửa tư: phép thử, hễ ngờ thì soi.
+| Phòng ba, phòng một, đo coi:
+| Máy nào cũng vậy, hẳn hoi bằng nhau.
+:::
 
-Bác William vẫn cầm chiếc thước đo. Chẳng nghĩ ngợi gì, bác áp nó vào bản vẽ trên tường, bản vẽ có một răng dài một và răng kia cũng dài một. Kim nhảy sang trừ một.
-
-Bác nhìn nó một lúc. "Ra là để làm việc này," bác nói. "Nó báo cho mình từ trước. Kim không chỉ số không thì khỏi cần bắt đầu." Bác treo nó lại lên móc, khá nhẹ nhàng. "Nó treo trong ấy mười một năm rồi."
-
-Không ai nói gì với ông Edmund. Alice nhặt hai mảnh đồng lên, bỏ vào túi tạp dề của ông.
-
-![Hình 3. Những gì cỗ máy cắt được nằm trên một đường thẳng. Thứ ông Edmund muốn thì nằm bên cạnh. Chiếc thước đo cho biết lệch bao xa.](figs/3-gauge.svg)
-
-## Chín chiếc
-
-Thế là mười một giờ đêm, họ ngồi trong cửa hàng với chín chiếc chìa và một chiếc hộp.
-
-Họ đặt năm chiếc chìa bến cảng vào hộp, bốn chiếc bên trái và một chiếc bên phải. Còn lại hai chỗ lõm cho bốn chiếc chìa trên đồi. Họ lấy hết ra và bắt đầu từ ngọn đồi. Còn lại ba chỗ lõm cho năm chiếc chìa bến cảng.
-
-"Thế thì ít ra ngôi sao cũng vào được," Oliver nói. "Hôm thứ Tư nó nằm yên mà." Cậu lại đặt cả năm chiếc chìa bến cảng vào, rồi đặt chiếc chìa bạc vào chỗ lõm ở giữa, nơi nó vừa khít như quả trứng trong cốc đựng trứng.
-
-Lớp nhung đẩy nó ra.
-
-Cậu thử lại. Nó lại bị đẩy ra, rất dịu dàng, như người ta dời một con mèo đang ngủ khỏi ghế. Cậu dốc hết hộp ra, đặt bốn chiếc chìa trên đồi vào, rồi đặt chiếc chìa bạc. Ở đó nó cũng bị đẩy ra.
-
-"Hôm *thứ Tư* nó nằm yên mà," Oliver nói. Giọng cậu hơi cao quá.
-
-"Hôm thứ Tư trong hộp chỉ có hai chiếc," Alice nói.
-
-Không ai biết điều đó nghĩa là gì, và cô cũng không biết. Cô chỉ nhận ra là mình vừa nói ra câu ấy.
-
-Nửa đêm, ông Edmund tắt ngọn đèn trong tủ kính. Lần đầu tiên sau ba mươi mốt năm, ông không lên dây đồng hồ.
+Hai căn phòng bên phía cần gạt chỉ chạm nhau ở $\mathbf 0$, nhờ thế mà cộng số chiều dễ dàng. Trên cầu thang của trường có hai ông đại sứ đang ngồi đợi, và chuyện của họ không dễ như vậy. Hai nước của họ nằm cạnh nhau, và có một con đường chạy qua cả hai. Hai không gian có một phần chung thì sao?
 
 ## Bí mật toán học
 
-Một cỗ máy có $n$ tay quay và $m$ lưỡi giũa là một ma trận $A$ có $m$ hàng và $n$ cột. Nó có bốn phòng, và mỗi phòng tự nó là một không gian.
+> **Bốn không gian con.** Cho $A$ là ma trận có $m$ hàng, $n$ cột và hạng $r$.
+>
+> **Không gian cột** $C(A)$ trong $\mathbb R^m$ gồm mọi $A\mathbf x$. Số chiều của nó là $r$.
+>
+> **Không gian nghiệm** $N(A)$ trong $\mathbb R^n$ gồm mọi $\mathbf x$ có $A\mathbf x=\mathbf 0$. Số chiều của nó là $n-r$.
+>
+> **Không gian hàng** $C(A^{\mathsf T})$ trong $\mathbb R^n$ gồm mọi tổ hợp của các hàng. Số chiều của nó là $r$.
+>
+> **Không gian nghiệm trái** $N(A^{\mathsf T})$ trong $\mathbb R^m$ gồm mọi $\mathbf y$ có $A^{\mathsf T}\mathbf y=\mathbf 0$. Số chiều của nó là $m-r$.
+>
+> **Góc vuông.** Mỗi vector của $N(A)$ vuông góc với mọi vector của $C(A^{\mathsf T})$, và mỗi vector của $N(A^{\mathsf T})$ vuông góc với mọi vector của $C(A)$.
+>
+> **Định lý.** Hạng theo hàng bằng hạng theo cột.
 
-- **Không gian cột** chứa mọi thứ có thể ra được. Với máy của ông Edmund, đó là các bội của $(1,2)$.
-- **Không gian không** chứa những cách vặn mà không ai nhận ra. Ở đây $(-2,1,0)$ và $(-3,0,1)$ là một cơ sở.
-- **Không gian hàng** là những gì các hàng tạo ra. Đó là thứ cỗ máy lắng nghe. Ở đây là các bội của $(1,2,3)$.
-- **Không gian không trái** chứa những chiếc thước đo, tức là những $\mathbf y$ cho kết quả không trên mọi cột. Ở đây là các bội của $(-2,1)$.
+Ở đây $\mathbb R^m$ là không gian mọi dãy $m$ số, còn $A^{\mathsf T}$ là bảng $A$ đã đổi hàng thành cột. Chữ $C$ đứng trước một bảng số nghĩa là "tất cả những gì các cột làm ra được", chữ $N$ nghĩa là "tất cả những gì bị bảng số biến thành không".
 
-Nếu $r$ là hạng thì bề rộng của cả bốn phòng đều đã định.
+## Sổ tay của Alice
 
-| Phòng | Phía | Số chiều | Ở đây |
-|---|---|---:|---:|
-| Không gian hàng | tay quay | $r$ | 1 |
-| Không gian không | tay quay | $n-r$ | 2 |
-| Không gian cột | lưỡi giũa | $r$ | 1 |
-| Không gian không trái | lưỡi giũa | $m-r$ | 1 |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Không gian cột | Đường thẳng mà hai chiếc kim không rời ra được | Biết máy cho ra được những gì |
+| Không gian nghiệm | Cần gạt chuyển, kim nằm ngủ | Biết những cách gạt nào trông như nhau |
+| Không gian hàng | Con số duy nhất mà máy nghe thấy | Tìm phần có tác dụng trong một cách gạt |
+| Không gian nghiệm trái | Mặt thứ hai trừ hai lần mặt thứ nhất | Kiểm tra số đọc mà không cần đến máy |
+| Hạng | Bề rộng chung của bảng gầy và bảng dẹt | Từ một con số suy ra cả bốn số chiều |
 
-$$r+(n-r)=n,\qquad r+(m-r)=m$$
+## Thử nghĩ xem
 
-Việc $r$ ở hai phía là cùng một số là một định lý: **hạng theo hàng bằng hạng theo cột**. Cỗ máy tách mỗi cách vặn thành một phần nó nghe thấy và một phần lặng. Một cách vặn vừa nằm trong không gian hàng vừa lặng thì nhân với chính nó phải ra không, mà chỉ vectơ không mới như thế. Vì vậy hai cách vặn khác nhau trong không gian hàng không bao giờ cắt ra cùng một chiếc chìa. Mỗi hướng trong không gian hàng ứng với một hướng trong không gian cột, và ngoài ra không còn hướng nào khác.
+1. Một cỗ máy có $5$ mặt đồng hồ, $7$ cần gạt và hạng $3$. Bốn không gian của nó có số chiều bao nhiêu?
+2. Trong mỗi không gian của ma trận $\begin{pmatrix}1&1\\1&1\end{pmatrix}$, hãy tìm một vector khác $\mathbf 0$.
+3. Có người bán một cỗ máy $3$ cần gạt, $5$ mặt đồng hồ, và hứa rằng chỉnh cho các mặt chỉ năm số nào cũng được. Bạn có mua không?
 
-Và hai căn phòng cùng một phía thì vuông góc với nhau. Lấy điều cỗ máy nghe thấy nhân với điều nó không nghe thấy, từng chỗ một, rồi cộng lại thì được không: $1\cdot(-2)+2\cdot1+3\cdot0=0$.
-
-![Hình 4. Một cỗ máy lớn hơn với sáu tay quay, bốn lưỡi giũa và hạng 3. Hai căn phòng sáng rộng bằng nhau. Hai căn phòng tối nhận phần còn lại ở phía mình.](figs/4-widths.svg)
-
-Thế nên khi biết $m$, $n$ và $r$, bạn biết cả bốn phòng rộng bao nhiêu mà chưa cần mở cánh cửa nào.
-
-## Thử tại nhà: quầy tính tiền không nhận ra gì
-
-Hãy bày ra vài quả táo, vài cái bánh và vài miếng pho mát, hoặc những mẩu giấy ghi các từ ấy. Một quả táo giá 1, một cái bánh giá 2, một miếng pho mát giá 3. Cửa hàng này có hai quầy tính tiền, và quầy thứ hai tính gấp đôi, vì nó nằm trên phà.
-
-Một người xếp đồ vào giỏ. Người kia tính cả hai giá tiền. Bây giờ người thứ nhất được phép lén đổi đồ, nhưng phải đổi sao cho cả hai quầy đều không nhận ra. Chẳng hạn bỏ hai quả táo ra và cho một cái bánh vào. Hoặc bỏ ba quả táo ra và cho một miếng pho mát vào. Hãy tìm cách đổi thứ ba mà không quầy nào nhận ra, rồi xem làm sao ghép được nó từ hai cách đầu. Bạn sẽ không tìm được cách nào thật sự mới. Căn phòng lặng rộng hai bước.
-
-Rồi bạn hãy chỉ nhìn hai giá tiền. Giá thứ hai trừ hai lần giá thứ nhất lúc nào cũng bằng không. Đó chính là chiếc thước đo. Nếu ai đưa cho bạn một hóa đơn mà ở đó phép tính ấy không ra không, thì hóa đơn có chỗ sai, và để biết thế bạn chẳng cần biết trong giỏ có gì.
-
-## Câu đố
-
-1. Một cỗ máy có 7 tay quay và 5 lưỡi giũa, hạng của nó là 3. Bốn căn phòng của nó rộng bao nhiêu?
-2. Trên tấm biển ghi $\begin{pmatrix}1&1\\1&1\end{pmatrix}$. Hãy tìm cho mỗi căn phòng một vectơ nằm trong đó.
-3. Có người bán một cỗ máy có 3 tay quay và 5 lưỡi giũa, và hứa rằng nó cắt được mọi chiếc chìa năm răng. Bạn có mua không?
-
-::: answers
-**1.** Không gian hàng 3, không gian không 4, không gian cột 3, không gian không trái 2. **2.** Không gian hàng $(1,1)$, không gian không $(1,-1)$, không gian cột $(1,1)$, không gian không trái $(1,-1)$. **3.** Không. Với ba tay quay thì hạng nhiều nhất là 3, nên cái tủ đựng thước đo rộng ít nhất hai bước.
+::: {.answers}
+**Lời giải.** 1. Không gian hàng $3$, không gian nghiệm $7-3=4$, không gian cột $3$, không gian nghiệm trái $5-3=2$. 2. Không gian cột $(1,1)$, không gian nghiệm $(1,-1)$, không gian hàng $(1,1)$, không gian nghiệm trái $(1,-1)$. 3. Không. Ba cột chỉ sinh ra một không gian có số chiều nhiều nhất là $3$, mà các dãy năm số thì có số chiều $5$. Có ít nhất hai phép thử độc lập mà số đọc nào của máy cũng qua.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Phòng có tường thì gọn gàng hơn sự thật. Không gian không của cỗ máy này là một mặt phẳng, không gian hàng là một đường thẳng, cả hai kéo dài mãi không hết và gặp nhau ở điểm không. Và phần lớn các cách vặn chẳng nằm trong phòng nào trong hai phòng ấy. Mỗi cách vặn là tổng của một phần từ phòng hàng và một phần từ phòng lặng, giống như một nơi cách ta bấy nhiêu bước sang đông và bấy nhiêu bước lên bắc. Trong một ngôi nhà thật, mỗi lúc người ta chỉ đứng được trong một phòng.
+**Ba người đặt tên.** Chữ "hạng" xuất hiện trước tiên trong tiếng Đức. Georg Frobenius viết *Rang* năm 1879, trong một bài về phương trình vi phân, và khi ấy ông nói về hạng của một định thức. Năm 1884, James Joseph Sylvester viết bằng tiếng Anh về "nullity" của ma trận, tức là số chiều $n-r$ của căn phòng yên lặng. Cũng năm ấy Arthur Buchheim đặt tên cho chính căn phòng. Ông chứng minh một định luật của Sylvester, gom tất cả những điểm bị ma trận đưa về không, rồi viết: "I call this α-point the null space of A." Ông dùng chữ "α-point" để chỉ cái mà nay ta gọi là không gian có số chiều α. Vậy là hai chiếc kim đã ngủ từ lâu rồi mới có người treo biển lên cửa.
 
-## Trên bến tàu
-
-Mười hai giờ mười lăm đêm họ rửa bát, vì đằng nào cũng phải rửa. Thứ gì cũng dính pho mát. Oliver rửa, Alice lau, và không ai trong hai người ngân nga.
-
-::: verse
-| Nhà này hai mặt bốn phòng,
-| Đo đi đo lại, đo xong đủ rồi.
-| Đếm từng bước, hết thì thôi,
-| Mà sao chẳng có phòng tôi muốn tìm.
-:::
-
-"Buồn thế," Alice nói.
-
-"Chỉ là nói về thỏi đồng thôi," Oliver nói.
-
-Cửa hàng bên dưới tối om. Nhưng lúc đi ngang qua cửa, họ thấy vẫn còn người ngồi trong đó. Ông Edmund đã xếp chín chiếc chìa thành một hàng trên quầy, dưới ánh một que diêm, và đang đếm lại lần nữa. Biết đâu lại là tám.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Bốn phòng trong mọi cuốn giáo trình**
-
-Bức tranh về bốn căn phòng được biết đến nhiều nhất nhờ nhà toán học Mỹ Gilbert Strang, người đã dạy ở Học viện Công nghệ Massachusetts. Một bài viết của Strang mở đầu thế này: "Cụm từ 'Bốn không gian con cơ bản' đã trở nên quen thuộc với hàng nghìn sinh viên đại số tuyến tính." Cũng trong bài ấy, Strang xét những cỗ máy nhỏ nhất, có hai tay quay, hai lưỡi giũa và hạng một. Ở đó mỗi căn trong bốn phòng là một đường thẳng trong mặt phẳng. Strang viết rằng "có người sẽ bảo bốn đường thẳng ấy là tầm thường", rồi tìm thấy ở chúng đủ chuyện cho cả một bài báo.
-
-*Nguồn: Gilbert Strang, "The Four Fundamental Subspaces: 4 Lines", MIT.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Hạng và số khuyết**
-
-Bề rộng của hai căn phòng sáng được đặt tên bằng tiếng Đức. Năm 1879, Georg Frobenius gọi nó là *Rang* trong một bài báo về phương trình vi phân. Trong tiếng Anh, từ *rank* có trong một cuốn sách của T. J. Bromwich năm 1906. Còn bề rộng của căn phòng lặng thì được đặt tên bằng tiếng Anh. Năm 1884, James Joseph Sylvester cho in các bài giảng về thứ mà ông gọi là đại số phổ dụng, và ở đó ông nói đến *nullity*, số khuyết của một ma trận. Theo ông, ma trận gồm toàn số 0 mang "bậc khuyết cao nhất mà một ma trận có thể có". Vậy là hai căn phòng cạnh nhau được đặt tên ở hai nước, cách nhau năm năm.
-
-*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics".*
-:::
-
-::: links
-**Truyện sau:** 5.7, *Chiếc chìa khóa bạc*, vào thứ Bảy, khi đồng hồ đang chạy.
-
-**Quay lại:** 4.5, *Hai căn phòng bí mật của ma trận*, nơi có người vặn ba tay quay giữa đêm mà ánh đèn vẫn y nguyên. Hồi đó chẳng ai đếm bước chân.
-
-**Bưu thiếp từ ga C3** (Đại số tuyến tính số): *"Ông Edmund thân mến, chúng tôi đã nghe chuyện thỏi đồng. Máy của chúng tôi có một triệu tay quay, và trước khi cắt bất cứ thứ gì chúng tôi hỏi hạng đã. Thế rẻ hơn. Xin gửi cho chúng tôi ít pho mát. Edmund & Sons, chi nhánh Lò Rèn Ma Trận."*
-
-**Trong Math3 Handbook:** A1, mục 5.6, các định nghĩa `def:row-space` và `def:left-null-space`, và định lý `thm:row-rank-column-rank`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục N và R.*

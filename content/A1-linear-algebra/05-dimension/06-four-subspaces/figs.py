@@ -1,80 +1,188 @@
-"""The pictures of A1 5.6. The rooms, the gauge and the widths are drawn from the numbers of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+"""The six pictures of A1 5.6, drawn from the numbers in sums.py."""
+import math
 
-BRASS, CHEESE, NIGHT, LIGHT = '#d3a63c', '#f2cf63', '#5f7d97', '#fbe7a8'
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
+from sums import A, B, C, R
 
-
-def minus(s):
-    return str(s).replace('-', '−')
-
-
-def piece(x, y, t, u=5, c=CHEESE):
-    """A small key of cheese with two teeth of the lengths t and 2t; (x, y) is the middle of the bow."""
-    a, b = u*t, 2*u*t
-    return (f'<circle cx="{x}" cy="{y}" r="8" fill="none" stroke="{c}" stroke-width="5"/><circle cx="{x}" cy="{y}" r="11" fill="none" stroke="{INK}" stroke-width="1"/>'
-            f'<path d="M{x+10} {y-4} h42 v{8+b:.1f} h-10 v{-b:.1f} h-6 v{a:.1f} h-10 v{-a:.1f} h-16 Z" fill="{c}" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/>')
-
-
-# ---- 1: the machine
-b = ['<rect width="760" height="400" fill="#e9dfc8"/><rect y="318" width="760" height="82" fill="#b99a6e"/>', *(line(0, 318+20*j, 760, 318+20*j, '#a5875c', 1.5) for j in range(1, 5))]
-b += [f'<rect x="40" y="42" width="96" height="84" fill="#cfe2ea" stroke="{WOOD}" stroke-width="7"/>', line(88, 42, 88, 126, WOOD, 5), line(40, 84, 136, 84, WOOD, 5)]
-b += [f'<rect x="262" y="118" width="236" height="150" rx="10" fill="#7d8c86" stroke="{INK}" stroke-width="2.5"/><rect x="250" y="268" width="260" height="16" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><path d="M272 284 v72 h18 v-72 M470 284 v72 h18 v-72" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>']
-b += [f'<rect x="318" y="134" width="124" height="66" rx="5" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>', *(text(346+34*i, 160+28*j, v, 22) for j, row in enumerate(((1, 2, 3), (2, 4, 6))) for i, v in enumerate(row))]
-for i, y in enumerate((144, 192, 240)): b += [line(262, y, 238, y, '#4c5a61', 7), f'<circle cx="232" cy="{y}" r="17" fill="none" stroke="#4c5a61" stroke-width="6"/>', line(232, y, 232+17*(1, .5, -.8)[i], y-17*(0, .86, .6)[i], '#4c5a61', 4), f'<circle cx="{232+17*(1, .5, -.8)[i]:.1f}" cy="{y-17*(0, .86, .6)[i]:.1f}" r="6" fill="{(RED, BLUE, GREEN)[i]}" stroke="{INK}" stroke-width="1.5"/>']
-# two files over the clamp
-b += [f'<rect x="498" y="134" width="70" height="14" fill="#4c5a61" stroke="{INK}" stroke-width="1.5"/><rect x="516" y="148" width="11" height="58" fill="#b8c2c6" stroke="{INK}" stroke-width="1.5"/><rect x="544" y="148" width="11" height="78" fill="#b8c2c6" stroke="{INK}" stroke-width="1.5"/>', *(line(517, 154+8*k, 526, 151+8*k, '#7d8c86', 1.5) for k in range(6)), *(line(545, 154+8*k, 554, 151+8*k, '#7d8c86', 1.5) for k in range(9))]
-b += [f'<path d="M500 192 h16 v14 h11 v-14 h17 v34 h11 v-34 h13 v52 h-68 Z" fill="{CHEESE}" stroke="{INK}" stroke-width="2"/><circle cx="510" cy="232" r="4" fill="#d9ad3f"/><circle cx="534" cy="226" r="5" fill="#d9ad3f"/><path d="M498 244 h74 v14 h-74 Z" fill="#4c5a61" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<circle cx="{x}" cy="{y}" r="2.6" fill="{CHEESE}" stroke="{INK}" stroke-width=".7"/>' for x, y in ((520, 292), (548, 300), (566, 286), (590, 306), (532, 312), (600, 280))]
-b += [person('edmund', 74, 384, 1.16, 1, 34), person('oliver', 176, 384, 1.12, 1, 22)]
-b += [f'<rect x="590" y="136" width="158" height="112" rx="4" fill="#cdb084" stroke="{WOOD}" stroke-width="6"/>']
-b += [piece(608, 212, 1, 3.4), piece(676, 206, 2, 3.4), piece(608, 168, .5, 3.4), piece(676, 158, 3, 3.4), person('alice', 690, 386, 1.12, -1, 62)]
-save('1-machine.svg', 760, 400, b, 'Oliver stands at a machine with three handles on the left; on the right two files cut a piece of cheese, and the second file has gone down twice as far; Alice stands under a board with cheese keys, on each of them the second tooth is twice as long as the first; on the brass plate stand the numbers 1, 2, 3 and 2, 4, 6')
-
-# ---- 2: the plan of the house
-u = 72
-b = []
-
-
-def room(x, y, w, h, c):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}" stroke="{INK}" stroke-width="5"/>'
-
-
-b += [room(60, 24, 200, u, LIGHT), room(60, 24+u, 200, 2*u, NIGHT), room(380, 24, 200, u, LIGHT), room(380, 24+u, 200, u, NIGHT)]
-b += [f'<rect x="262" y="36" width="116" height="{u-24}" fill="{LIGHT}"/>', line(262, 34, 378, 34, INK, 4), line(262, 86, 378, 86, INK, 4), f'<rect x="286" y="44" width="68" height="34" rx="6" fill="#7d8c86" stroke="{INK}" stroke-width="2"/>', *(f'<circle cx="286" cy="{50+11*i}" r="4.5" fill="{c}" stroke="{INK}"/>' for i, c in enumerate((RED, BLUE, GREEN)))]
-b += [arrow(356, 61, 392, 61, INK, 4, 12), text(162, 69, '(1, 2, 3)', 25), text(160, 24+u+58, '(−2, 1, 0)', 23, PAPER), text(160, 24+u+112, '(−3, 0, 1)', 23, PAPER), text(486, 69, '(1, 2)', 25), text(480, 24+u+45, '(−2, 1)', 23, PAPER)]
-for x, n in ((34, 3), (606, 2)):
-    b += [line(x, 26, x, 22+n*u, INK, 2), *(line(x-7, 24+u*k, x+7, 24+u*k, INK, 2) for k in range(n+1))]
-b += [text(16, 24+1.5*u+8, 3, 24), text(626, 24+u+8, 2, 24)]
-save('2-house.svg', 642, 262, b, 'The plan of a house: on the left, three paces wide, a bright room with (1, 2, 3) and a dark room twice as wide with (−2, 1, 0) and (−3, 0, 1); in the middle the machine; on the right, two paces wide, a bright room with (1, 2) and a dark one with (−2, 1)')
-
-# ---- 3: the line and the gauge
-s, ox, oy = 46, 210, 252
+GREEN = '#398d76'
+BRASS = '#a8811f'
+TEXT = {
+    'en': dict(
+        lever='lever', dial='dial', example='lever 1 one notch up: the dials show 1 and 2',
+        first='first dial', second='second dial', wanted='1 and 1', line='column space',
+        row='row space', null='null space', heard='heard: (1, 2, 3)', lost='not heard: (2, −1, 0)', x='x = (3, 1, 3)',
+        settings='settings', readings='readings', rooms=['row space', 'null space', 'column space', 'left null'], machine='machine',
+        product=['B', 'C', 'R'], by=['3 rows, 4 columns', '3 rows, 2 columns', '2 rows, 4 columns'],
+        road=[('Column space, r', 'Which readings are possible?'), ('Null space, n − r', 'Which settings look the same?'),
+              ('Row space, r', 'Which part of a setting counts?'), ('Left null space, m − r', 'Which readings are false?')], rank='rank r'),
+    'vi': dict(
+        lever='cần', dial='mặt', example='cần 1 lên một nấc: hai mặt chỉ 1 và 2',
+        first='mặt thứ nhất', second='mặt thứ hai', wanted='1 và 1', line='không gian cột',
+        row='không gian hàng', null='không gian nghiệm', heard='nghe thấy: (1, 2, 3)', lost='không nghe: (2, −1, 0)', x='x = (3, 1, 3)',
+        settings='cách gạt', readings='số đọc', rooms=['hàng', 'nghiệm', 'cột', 'nghiệm trái'], machine='máy',
+        product=['B', 'C', 'R'], by=['3 hàng, 4 cột', '3 hàng, 2 cột', '2 hàng, 4 cột'],
+        road=[('Không gian cột, r', 'Máy cho ra được số nào?'), ('Không gian nghiệm, n − r', 'Cách gạt nào trông như nhau?'),
+              ('Không gian hàng, r', 'Phần nào có tác dụng?'), ('Không gian nghiệm trái, m − r', 'Số đọc nào là sai?')], rank='hạng r'),
+}
+TITLES = {
+    'en': ['A box with three levers on the left, a table of six numbers on the lid, and two dials on the right',
+           'A plane with one axis for each dial. The readings lie on a line, and the wanted pair 1 and 1 lies beside it',
+           'A plane with a line standing on it at a right angle. The arrow x is the sum of an arrow on the line and an arrow in the plane',
+           'For each machine a bar for the settings and a bar for the readings, each divided into two rooms',
+           'Three tables of numbers. The large one is the product of a thin one and a flat one',
+           'The rank in the middle, and the four spaces around it, each with the question that it answers'],
+    'vi': ['Một chiếc hộp có ba cần gạt bên trái, bảng sáu con số trên nắp và hai mặt đồng hồ bên phải',
+           'Mặt phẳng có hai trục ứng với hai mặt đồng hồ. Các số đọc nằm trên một đường thẳng, cặp 1 và 1 nằm bên cạnh',
+           'Một mặt phẳng và một đường thẳng vuông góc với nó. Mũi tên x là tổng của mũi tên trên đường thẳng và mũi tên trong mặt phẳng',
+           'Mỗi cỗ máy có một thanh cho cách gạt và một thanh cho số đọc, thanh nào cũng chia làm hai phòng',
+           'Ba bảng số. Bảng lớn là tích của một bảng gầy và một bảng dẹt',
+           'Hạng ở giữa, bốn không gian ở xung quanh, mỗi không gian ghi câu hỏi mà nó trả lời'],
+}
 
 
-def P(x, y):
-    return ox+s*x, oy-s*y
+def dial(s, x, y, v, words):
+    s.ring(x, y, 44, colour=INK, width=2.5, dash='')
+    for k in range(-6, 7):
+        a = math.radians(90 - 22 * k)
+        s.line(x + 38 * math.cos(a), y - 38 * math.sin(a), x + 44 * math.cos(a), y - 44 * math.sin(a), GREY, 1.5)
+        if k in (-6, -3, 0, 3, 6):
+            s.text(x + 28 * math.cos(a), y - 28 * math.sin(a) + 5, str(k).replace('-', '−'), size=14)
+    a = math.radians(90 - 22 * v)
+    s.arrow(x, y, x + 37 * math.cos(a), y - 37 * math.sin(a), ORANGE, 3, head=8)
+    s.dot(x, y, INK, 4)
+    s.text(x, y + 68, words, size=15, bold=True)
 
 
-b = [line(*P(i, -1), *P(i, 5.2), SOFT, 1.5) for i in range(-3, 6)]+[line(*P(-3.6, j), *P(5.6, j), SOFT, 1.5) for j in range(-1, 6)]
-b += [line(*P(-.5, -1), *P(2.6, 5.2), GOLD, 7), line(*P(2, -1), *P(-3.6, 1.8), NIGHT, 3)]
-b += [arrow(*P(0, 0), *P(-2, 1), NIGHT, 6, 16), line(*P(1, 1), *P(.6, 1.2), RED, 4)]
-b += [f'<circle cx="{P(x, 2*x)[0]}" cy="{P(x, 2*x)[1]}" r="8" fill="{CHEESE}" stroke="{INK}" stroke-width="2"/>' for x in (0, 1, 2)]
-b += [f'<circle cx="{P(1, 1)[0]}" cy="{P(1, 1)[1]}" r="8" fill="{RED}" stroke="{INK}" stroke-width="2"/>']
-b += [f'<rect x="{x-w/2}" y="{y-20}" width="{w}" height="28" rx="5" fill="{PAPER}" opacity=".92"/>'+text(x, y, t, 20, c) for x, y, w, t, c in ((P(1, 2)[0]+48, P(1, 2)[1]+8, 58, '(1, 2)', '#8a6414'), (P(2, 4)[0]+48, P(2, 4)[1]+8, 58, '(2, 4)', '#8a6414'), (P(1, 1)[0]+48, P(1, 1)[1]+8, 58, '(1, 1)', RED), (P(-2, 1)[0]-2, P(-2, 1)[1]-20, 76, '(−2, 1)', '#3d5a73'))]
-save('3-gauge.svg', 480, 306, b, 'Squared paper with a yellow line through (1, 2) and (2, 4); the red point (1, 1) lies beside the line; at a right angle to the yellow line lies a blue one with an arrow to (−2, 1)')
+def machine(t, num):
+    s = Sheet(700, 296)
+    s.rect(20, 20, 660, 224, SAND, INK, 2.5, r=14)
+    for k, x in enumerate((70, 132, 194)):
+        s.rect(x - 7, 62, 14, 124, '#fff', INK, 1.5, r=7)
+        for y in range(76, 180, 16):
+            s.line(x + 9, y, x + 15, y, GREY, 1.5)
+        y = 108 if k == 0 else 124
+        s.line(x, y, x - 16, y, INK, 4)
+        s.dot(x - 20, y, ORANGE if k == 0 else BLUE, 11)
+        s.text(x, 214, f'{t["lever"]} {k + 1}', size=15, bold=True)
+    s.arrow(222, 124, 262, 124, INK, 2)
+    for i, row in enumerate(A):
+        for j, v in enumerate(row):
+            s.rect(274 + 52 * j, 84 + 44 * i, 48, 40, '#f6d9bf' if j == 0 else '#fff', INK, 1.5, r=3)
+            s.text(298 + 52 * j, 110 + 44 * i, num(v), bold=True, size=18)
+    s.arrow(436, 124, 462, 124, INK, 2)
+    dial(s, 516, 122, 1, f'{t["dial"]} 1')
+    dial(s, 616, 122, 2, f'{t["dial"]} 2')
+    s.text(350, 276, t['example'], size=15)
+    return s
 
-# ---- 4: the widths for m = 4, n = 6, r = 3
-q = 40
-b = []
-for x, n in ((70, 6), (410, 4)):
-    for k in range(n): b.append(f'<rect x="{x}" y="{16+q*k}" width="140" height="{q}" fill="{LIGHT if k < 3 else NIGHT}" stroke="{INK}" stroke-width="{1.2}"/>')
-    b += [f'<rect x="{x}" y="16" width="140" height="{3*q}" fill="none" stroke="{INK}" stroke-width="4"/><rect x="{x}" y="{16+3*q}" width="140" height="{(n-3)*q}" fill="none" stroke="{INK}" stroke-width="4"/>', text(x+70, 86, 3, 32), text(x+70, 16+3*q+(n-3)*q/2+11, n-3, 32, PAPER)]
-b += [text(40, 146, 6, 30), text(582, 106, 4, 30), *(arrow(220, 36+q*k, 400, 36+q*k, GOLD, 4, 13) for k in range(3))]
-save('4-widths.svg', 620, 272, b, 'On the left a column of six stripes, three bright and three dark; on the right a column of four stripes, three bright and one dark; three arrows lead from the bright stripes on the left to the bright ones on the right')
 
-# ---- the play, standing still
-b = ['<rect width="420" height="250" fill="#e9dfc8"/>', f'<rect x="110" y="30" width="150" height="104" rx="8" fill="#7d8c86" stroke="{INK}" stroke-width="2"/><rect x="132" y="46" width="106" height="62" rx="4" fill="{BRASS}"/>', *(text(156+30*i, 72+26*j, v, 20) for j, row in enumerate(((1, 2, 3), (2, 4, 6))) for i, v in enumerate(row))]
-for i, (y, v) in enumerate(((46, 1), (82, 1), (118, 0))): b += [line(110, y, 84, y, '#4c5a61', 5), f'<circle cx="68" cy="{y}" r="15" fill="{PAPER}" stroke="{(RED, BLUE, GREEN)[i]}" stroke-width="4"/>', text(68, y+6, v, 18)]
-b += [f'<rect x="290" y="30" width="16" height="42" fill="#b8c2c6" stroke="{INK}"/><rect x="336" y="30" width="16" height="84" fill="#b8c2c6" stroke="{INK}"/>', text(298, 94, 3, 22), text(344, 136, 6, 22)]
-b += [f'<rect x="60" y="168" width="100" height="22" fill="{LIGHT}" stroke="{INK}" stroke-width="2"/><rect x="60" y="190" width="100" height="44" fill="{NIGHT}" stroke="{INK}" stroke-width="2"/><rect x="250" y="168" width="100" height="22" fill="{LIGHT}" stroke="{INK}" stroke-width="2"/><rect x="250" y="190" width="100" height="22" fill="{NIGHT}" stroke="{INK}" stroke-width="2"/>']
-save('play-still.svg', 420, 250, b, 'A machine with the handles at 1, 1 and 0; the files stand at 3 and 6; below it is the plan of the house with two bright rooms and two dark ones')
+def line_of_outputs(t, num):
+    s = Sheet(700, 330)
+    p = Plane(300, 208, 27)
+    for x in range(-5, 7):
+        s.line(*p(x, -4), *p(x, 7), '#e3e3e3', 1)
+    for y in range(-4, 8):
+        s.line(*p(-5, y), *p(6, y), '#e3e3e3', 1)
+    s.arrow(*p(-5.2, 0), *p(6.7, 0), INK, 1.5, head=8)
+    s.arrow(*p(0, -4.2), *p(0, 7.4), INK, 1.5, head=8)
+    s.line(*p(-2.1, -4.2), *p(3.5, 7), BLUE, 4)
+    for x, y in ((1, 2), (2, 4), (3, 6), (-2, -4), (0, 0), (-1, -2)):
+        s.dot(*p(x, y), ORANGE, 6)
+    s.ring(*p(1, 1), 8, colour=GREEN, width=3, dash='')
+    s.text(p(1, 1)[0] + 14, p(1, 1)[1] + 5, t['wanted'], at='start', bold=True, size=15)
+    s.text(p(6.7, 0)[0] + 6, p(0, 0)[1] + 5, t['first'], at='start', size=15)
+    s.text(p(0, 7)[0] - 12, p(0, 7)[1] + 4, t['second'], at='end', size=15)
+    s.text(p(3.5, 7)[0] + 12, p(3.5, 7)[1] + 16, t['line'], at='start', size=15, bold=True)
+    for v in (2, 4, -2, -4):
+        s.text(p(v, 0)[0], p(0, 0)[1] + 19, num(v), size=14)
+    for v in (2, 4, 6):
+        s.text(p(0, 0)[0] - 9, p(0, v)[1] + 5, num(v), size=14, at='end')
+    s.text(p(0, 0)[0] + 9, p(0, -2)[1] + 5, num(-2), size=14, at='start')
+    return s
+
+
+def two_parts(t, num):
+    s = Sheet(700, 330)
+    o, up, side = (330, 236), (0, -142), (118, 26)
+    s.poly([(70, 292), (566, 292), (690, 184), (230, 184)], '#eadfcf', INK, 1.5, opacity=.8)
+    s.line(o[0], o[1], o[0], 24, BLUE, 2.5)
+    s.line(o[0], 293, o[0], 318, BLUE, 2.5)
+    a, b = (o[0] + up[0], o[1] + up[1]), (o[0] + side[0], o[1] + side[1])
+    x = (a[0] + side[0], a[1] + side[1])
+    s.line(*a, *x, GREY, 2, dash='6 5')
+    s.line(*b, *x, GREY, 2, dash='6 5')
+    s.poly([(o[0], o[1] - 15), (o[0] + 15, o[1] - 12), (o[0] + 15, o[1] + 3)], stroke=INK, width=1.5, closed=False)
+    s.arrow(*o, *a, BLUE, 5, head=14)
+    s.arrow(*o, *b, ORANGE, 5, head=14)
+    s.arrow(*o, *x, INK, 4, head=13)
+    s.dot(*o, BRASS, 7)
+    s.text(a[0] - 14, a[1] + 40, t['heard'], at='end', bold=True, size=15)
+    s.text(b[0] + 10, b[1] - 8, t['lost'], at='start', bold=True, size=15)
+    s.text(x[0] + 12, x[1] + 2, t['x'], at='start', bold=True)
+    s.text(o[0] + 12, 34, t['row'], at='start', size=15)
+    s.text(120, 280, t['null'], at='start', size=15)
+    s.text(o[0] - 14, o[1] + 6, '0', at='end', bold=True)
+    return s
+
+
+def rooms(t, num):
+    s = Sheet(700, 268)
+    for k, (name, sizes) in enumerate((('A', (1, 2, 1, 1)), ('B', (2, 2, 2, 1)))):
+        y = 44 + 112 * k
+        s.text(16, y + 46, f'{t["machine"]} {name}', at='start', bold=True)
+        x = 112
+        for i, (n, colour) in enumerate(zip(sizes, ('#bcd3ee', '#eadfcf', '#bcd3ee', '#f3d7bf'), strict=True)):
+            if i == 2:
+                x = 444
+            w = 78 * n
+            s.rect(x, y, w, 72, colour, INK, 2, r=2)
+            for q in range(1, n):
+                s.line(x + 78 * q, y + 62, x + 78 * q, y + 72, INK, 1.5)
+            s.text(x + w / 2, y + 34, num(n), bold=True, size=20)
+            words = t['rooms'][i].split(' ') if n == 1 and len(t['rooms'][i]) > 9 else [t['rooms'][i]]
+            for q, word in enumerate(words):
+                s.text(x + w / 2, y + 54 + 15 * q - (3 if len(words) > 1 else 0), word, size=14)
+            x += w
+    s.text(112 + 156, 28, t['settings'], bold=True, size=15)
+    s.text(444 + 117, 28, t['readings'], bold=True, size=15)
+    return s
+
+
+def product(t, num):
+    s = Sheet(700, 246)
+
+    def table(x, y, m, colour, name, words):
+        for i, row in enumerate(m):
+            for j, v in enumerate(row):
+                s.rect(x + 46 * j, y + 40 * i, 46, 40, colour(i, j), INK, 1.5, r=0)
+                s.text(x + 46 * j + 23, y + 40 * i + 26, num(v), bold=True, size=17)
+        s.text(x + 23 * len(m[0]), 34, name, bold=True, size=20)
+        s.text(x + 23 * len(m[0]), 214, words, size=14)
+    light, blue, orange = '#fff', '#cfe0f3', '#f6d9bf'
+    table(20, 62, B, lambda i, j: blue if j in (0, 2) else light, t['product'][0], t['by'][0])
+    s.text(232, 130, '=', bold=True, size=24)
+    table(268, 62, C, lambda i, j: blue, t['product'][1], t['by'][1])
+    s.text(390, 130, '·', bold=True, size=30)
+    table(430, 82, R, lambda i, j: orange, t['product'][2], t['by'][2])
+    return s
+
+
+def road(t, num):
+    s, r = Sheet(700, 268), t['road']
+    for k, (x, y) in enumerate(((416, 14), (12, 186), (12, 14), (416, 186))):
+        s.rect(x, y, 272, 68, '#cfe0f3' if k in (0, 2) else SAND, INK, r=9)
+        s.text(x + 136, y + 29, r[k][0], bold=True, size=15)
+        s.text(x + 136, y + 51, r[k][1], size=14)
+    s.rect(284, 104, 132, 60, '#fff', INK, 2.5, r=9)
+    s.text(350, 140, t['rank'], bold=True, size=18)
+    for a, b in (((306, 102), (256, 85)), ((394, 102), (444, 85)), ((306, 166), (256, 183)), ((394, 166), (444, 183))):
+        s.arrow(*a, *b, INK, 2)
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((machine, line_of_outputs, two_parts, rooms, product, road), TITLES[lang], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
