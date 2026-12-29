@@ -40,7 +40,7 @@ end
 -- A table that is too wide for the page gets columns with a width, so that the text in it breaks into lines. All other
 -- tables get their natural width, also those with a long line in the source, to which pandoc gives equal columns.
 -- LINE is the number of letters of the small type that fit into one line, and GAP is the space between two columns.
-local LINE, GAP = 76, 2.6
+local LINE, GAP = 70, 2.9
 
 -- The length of a cell and of its longest word, in letters. A command of a formula counts as one letter.
 local function size(cell)

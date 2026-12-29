@@ -116,7 +116,7 @@ Còn ông thợ kim hoàn. Alice tự viết thư cho ông, vì cô là người
 
 Ta có thể đặt cho cả một dãy tập hợp cùng một tên, kèm theo số: $B_1, B_2, B_3,\dots$ Đó là một **họ** tập hợp, và các số ấy làm thành tập chỉ số của họ. **Hợp** của họ gồm mọi thứ nằm trong *ít nhất một* tập hợp. **Giao** của họ gồm mọi thứ nằm trong *tất cả* các tập hợp:
 
-$$x\in\bigcup_{n=1}^{\infty}B_n\iff\text{có một }n\text{ mà }x\in B_n,\qquad x\in\bigcap_{n=1}^{\infty}B_n\iff\text{với mọi }n\text{ ta có }x\in B_n.$$
+$$\begin{gathered}x\in\bigcup_{n=1}^{\infty}B_n\iff\text{có một }n\text{ mà }x\in B_n,\\x\in\bigcap_{n=1}^{\infty}B_n\iff\text{với mọi }n\text{ ta có }x\in B_n.\end{gathered}$$
 
 Dấu $\infty$ không có nghĩa là có một chiếc hộp cuối cùng. Nó chỉ nói rằng $n$ chạy qua mọi số $1,2,3,\dots$
 

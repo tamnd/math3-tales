@@ -116,7 +116,7 @@ There was still the jeweller. Alice wrote to him herself, because she had found 
 
 One can give a whole row of sets the same name with a number on it: $B_1, B_2, B_3,\dots$ This is a **family** of sets, and the numbers form its index set. The **union** of the family contains everything that lies in *at least one* of the sets. The **intersection** contains everything that lies in *all* of them:
 
-$$x\in\bigcup_{n=1}^{\infty}B_n\iff\text{there is an }n\text{ with }x\in B_n,\qquad x\in\bigcap_{n=1}^{\infty}B_n\iff\text{for all }n\text{ we have }x\in B_n.$$
+$$\begin{gathered}x\in\bigcup_{n=1}^{\infty}B_n\iff\text{there is an }n\text{ with }x\in B_n,\\x\in\bigcap_{n=1}^{\infty}B_n\iff\text{for all }n\text{ we have }x\in B_n.\end{gathered}$$
 
 The sign $\infty$ does not mean a last box. It only says that $n$ runs through all the numbers $1,2,3,\dots$
 

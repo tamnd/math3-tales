@@ -180,7 +180,7 @@ Những số viết được thành phân số của hai số nguyên gọi là 
 
 Cái lỗ này rất lạ, vì nó không có mép. Lấy một số hữu tỉ $q>0$ bất kỳ với $q^2<2$ rồi làm từ nó một số mới:
 
-$$q'=\frac{2q+2}{q+2}\qquad\text{Khi ấy}\qquad q'-q=\frac{2-q^2}{q+2}>0\qquad\text{và}\qquad (q')^2-2=\frac{2(q^2-2)}{(q+2)^2}<0$$
+$$\begin{gathered}q'=\frac{2q+2}{q+2}\\q'-q=\frac{2-q^2}{q+2}>0\qquad\text{và}\qquad(q')^2-2=\frac{2(q^2-2)}{(q+2)^2}<0\end{gathered}$$
 
 Vậy $q'$ gần hơn $q$ mà vẫn còn thiếu. Trong những vạch còn thiếu không có vạch cuối cùng. Cũng như thế, trong những vạch đã quá không có vạch đầu tiên. Bắt đầu từ $q=1$ thì được
 

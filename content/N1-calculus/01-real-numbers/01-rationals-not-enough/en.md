@@ -180,7 +180,7 @@ The numbers that you can write as a fraction of two whole numbers are the **rati
 
 The hole is a strange one, because it has no edge. Take any rational $q>0$ with $q^2<2$ and make a new number from it:
 
-$$q'=\frac{2q+2}{q+2}\qquad\text{Then}\qquad q'-q=\frac{2-q^2}{q+2}>0\qquad\text{and}\qquad (q')^2-2=\frac{2(q^2-2)}{(q+2)^2}<0$$
+$$\begin{gathered}q'=\frac{2q+2}{q+2}\\q'-q=\frac{2-q^2}{q+2}>0\qquad\text{and}\qquad(q')^2-2=\frac{2(q^2-2)}{(q+2)^2}<0\end{gathered}$$
 
 So $q'$ is nearer than $q$ and still too short. Among the marks that are too short there is no last one. In the same way there is no first one among the marks that are too far. Start with $q=1$ and you get
 
