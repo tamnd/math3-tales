@@ -230,7 +230,27 @@ def scene_d1(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'S1': scene_s1, 'T1': scene_t1}
+def scene_p1(colour):
+    """The town at nine in the evening: the gong, five gates with the same sign, fog, and a trail of large prints."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#4b3f72"/>', '<circle cx="930" cy="790" r="84" fill="#fdf0c4"/>', '<circle cx="930" cy="790" r="140" fill="#fdf0c4" opacity=".12"/>']
+    b += [f'<path d="M{x} 1300 V{y} L{x + w / 2} {y - r} L{x + w} {y} V1300 Z" fill="#352c57"/>' for x, y, w, r in ((-20, 1010, 190, 90), (180, 960, 130, 130), (760, 1000, 170, 70), (950, 940, 120, 150), (1080, 1020, 150, 80))]
+    b += [f'<rect x="{x}" y="{y}" width="24" height="34" fill="{GOLD}"/>' for x, y in ((50, 1050), (100, 1050), (232, 1010), (820, 1060), (996, 1000), (1130, 1070))]
+    b += [f'<path d="M440 1160 V770 H700 V1160" fill="none" stroke="{WOOD}" stroke-width="22" stroke-linejoin="round"/>', f'<path d="M415 770 C500 735 640 735 725 770" fill="none" stroke="{RED}" stroke-width="20" stroke-linecap="round"/>']
+    b += [line(525, 778, 520, 850, PAPER, 5), line(615, 778, 620, 850, PAPER, 5), f'<circle cx="570" cy="925" r="106" fill="{GOLD}" stroke="{INK}" stroke-width="6"/>', '<circle cx="570" cy="925" r="78" fill="none" stroke="#8a5a12" stroke-width="5"/>', '<circle cx="570" cy="925" r="28" fill="#8a5a12"/>']
+    b += [f'<path d="M{570 + s * r * .72:.0f} {925 - r * .7:.0f} Q{570 + s * r * 1.16:.0f} 925 {570 + s * r * .72:.0f} {925 + r * .7:.0f}" fill="none" stroke="#fdf0c4" stroke-width="6" stroke-linecap="round" opacity=".7"/>' for r in (145, 180) for s in (-1, 1)]
+    b += [f'<rect y="{y}" width="{W}" height="{h}" fill="#e9e4f3" opacity="{o}"/>' for y, h, o in ((1080, 420, .25), (1150, 350, .3), (1230, 270, .35))]
+    b += [f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#f3f0f9" opacity=".6"/>' for x, y, rx, ry in ((130, 1140, 240, 46), (520, 1180, 300, 50), (960, 1130, 290, 52), (760, 1240, 330, 46), (220, 1260, 280, 50))]
+    for k in range(5):
+        x = 130 + 235 * k
+        b += [line(x - 62, 1500, x - 62, 1275, WOOD, 13), line(x + 62, 1500, x + 62, 1275, WOOD, 13), f'<path d="M{x - 74} 1282 Q{x} 1210 {x + 74} 1282" fill="none" stroke="{WOOD}" stroke-width="13" stroke-linecap="round"/>']
+        b += [f'<rect x="{x - 48}" y="1290" width="96" height="72" rx="6" fill="{PAPER}" stroke="{colour}" stroke-width="5"/>', paw(x, 1331, 4.2, colour), line(x - 34, 1352, x + 34, 1300, RED, 6)]
+    b += [f'<rect y="1500" width="{W}" height="300" fill="#efe6d0"/>', f'<rect y="1494" width="{W}" height="14" fill="{WOOD}"/>']
+    b += [paw(x, y, 5.6, '#b48a4a') for x, y in ((520, 1560), (640, 1590), (770, 1552), (890, 1584), (1110, 1560))]
+    b += [person('oliver', 220, 1660, 2.4, 1, 20), person('alice', 380, 1665, 2.4, 1, 50), person('abel', 1010, 1660, 2.4, -1, 10), cat(690, 1690, 2.0)]
+    return b
+
+
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
