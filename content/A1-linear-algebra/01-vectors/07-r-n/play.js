@@ -1,4 +1,4 @@
-Tales.start('rows', (box, lang) => {
+Tales.start('button-table', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', W = 460, H = 320, INK = '#3b3a36';
   const WED = [...'0010001000001101100000111110000010101000001111100100011100010011111001011111110101111111100110110000'].map(Number);
   const NEW = [35, 40, 49, 50, 59, 60, 69, 70, 79], THU = WED.map((c, i) => NEW.includes(i) ? 1 - c : c);

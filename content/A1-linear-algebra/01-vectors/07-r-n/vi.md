@@ -189,7 +189,7 @@ Làm thế được là nhờ bất đẳng thức Cauchy-Schwarz ở truyện 1
 
 Có một thứ không đi theo được. Tích có hướng của chiếc đinh vít gỗ chỉ sống trong $\mathbb{R}^3$. Trong $\mathbb{R}^4$ có quá nhiều hướng vuông góc với hai mũi tên, và không ngón tay cái nào chọn nổi.
 
-::: {.play #rows}
+::: {.play #button-table}
 ![Hai danh sách, mỗi danh sách một trăm chiếc cúc](figs/play-still.svg)
 
 **Bàn cúc áo.** Hãy đổi độ dài của các hàng cho đến khi có ai đó nhìn bạn. Rồi đổi thứ Tư thành thứ Năm, mỗi lần một chiếc cúc, và để ý khoảng cách. Cuối cùng, cái bàn là của bạn. Trên giấy, bạn lấy giấy kẻ ô, đánh dấu mười nhân mười ô, và tô đen một ô cho mỗi tia chớp dài. Tin nhắn đêm thứ Tư nằm ở Hình 2, bạn đọc lần lượt từng hàng.

@@ -189,7 +189,7 @@ This works because the inequality of Cauchy and Schwarz from 1.4 is true for lis
 
 One thing does not come along. The cross product of the wooden screw lives in $\mathbb{R}^3$. In $\mathbb{R}^4$ there are too many directions that stand square to two arrows, and no thumb can choose between them.
 
-::: {.play #rows}
+::: {.play #button-table}
 ![Two lists of a hundred buttons](figs/play-still.svg)
 
 **The button table.** Change the length of the rows until somebody looks at you. Then change Wednesday into Thursday, one button at a time, and watch the distance. In the end the table is yours. On paper, take squared paper, mark ten times ten squares, and colour a square for each long flash. The message of Wednesday is in Figure 2. Read it row by row.
