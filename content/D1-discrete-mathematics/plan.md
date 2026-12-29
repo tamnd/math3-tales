@@ -2,21 +2,6 @@
 
 D1, 16 chapters, 103 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
 
-## The text of the volume
-
-There is no `volume.yaml` yet, because each volume with that file becomes a book in the next release, also when it has no tale. The first pull request with a tale of D1 adds the file with this text and puts the folder into `content/series.yaml`.
-
-| Field | Text |
-| --- | --- |
-| title, en | The City of Bridges |
-| title, vi | Thành phố của những cây cầu |
-| slug | the-city-of-bridges |
-| level | undergraduate |
-| handbook | Discrete Mathematics |
-| colour | "#15803d" |
-| about, en | Whoever walks over each bridge of the old town exactly once is mayor for a day. There are seven bridges, and nobody has done it for a hundred years. Oliver has good shoes. Alice wants to count the bridges first. |
-| about, vi | Ai đi qua mỗi cây cầu của khu phố cổ đúng một lần sẽ được làm thị trưởng một ngày. Có bảy cây cầu, và suốt một trăm năm nay chưa ai làm được. Oliver có đôi giày tốt. Alice thì muốn đếm lại số cầu trước đã. |
-
 ## The wish
 
 They want to walk over each bridge of the old town exactly once. Whoever does it is mayor for a day at the feast in November. The town has had no mayor for a hundred years. Each paper is signed "for the mayor, who is out for a walk".

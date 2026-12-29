@@ -2,21 +2,6 @@
 
 T1, 12 chapters, 83 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
 
-## The text of the volume
-
-There is no `volume.yaml` yet, because each volume with that file becomes a book in the next release, also when it has no tale. The first pull request with a tale of T1 adds the file with this text and puts the folder into `content/series.yaml`.
-
-| Field | Text |
-| --- | --- |
-| title, en | The Secret Life of Numbers |
-| title, vi | Đời sống bí mật của những con số |
-| slug | the-secret-life-of-numbers |
-| level | undergraduate |
-| handbook | Elementary Number Theory |
-| colour | "#b45309" |
-| about, en | Twelve hills, twelve bells, and each bell keeps its own count of days. Eleven of them will ring together on one evening of this summer. The twelfth is behind a door, and the door shows one long number. |
-| about, vi | Mười hai ngọn đồi, mười hai quả chuông, mỗi quả đếm ngày theo cách của riêng nó. Sẽ có một buổi tối mùa hè này mười một quả cùng ngân lên. Quả thứ mười hai nằm sau một cánh cửa, và trên cửa chỉ có một con số dài. |
-
 ## The wish
 
 They want to hear all the bells at once. At the source of the river, Oliver and Alice heard one bell far away. Alice counted the days until it rang again, and the number was always the same. In the Bell Hills they learn that there are eleven such bells and that each one has its own number of days. When will they all ring on one day? And who opens the door of the twelfth?

@@ -2,21 +2,6 @@
 
 N1, 17 chapters, 115 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
 
-## The text of the volume
-
-There is no `volume.yaml` yet, because each volume with that file becomes a book in the next release, also when it has no tale. The first pull request with a tale of N1 adds the file with this text and puts the folder into `content/series.yaml`.
-
-| Field | Text |
-| --- | --- |
-| title, en | The River That Never Stops |
-| title, vi | Dòng sông không bao giờ dừng |
-| slug | the-river-that-never-stops |
-| level | undergraduate |
-| handbook | Calculus |
-| colour | "#0369a1" |
-| about, en | Somebody has asked how fast the river flows at one instant, and has not signed the letter. Oliver and Alice walk up to the source to give the answer. Each week they cover half of the way that is left. |
-| about, vi | Có người viết thư hỏi: ngay trong một khoảnh khắc, dòng sông chảy nhanh bao nhiêu? Bức thư không ký tên. Oliver và Alice đi ngược dòng lên tận nguồn để trả lời, và mỗi tuần họ đi được một nửa quãng đường còn lại. |
-
 ## The wish
 
 They want to find the person who wrote the letter, and answer it. The letter says only: "How fast does it flow at one instant? I shall be at the source." From the station N1 to the source are 131,072 metres along the river.

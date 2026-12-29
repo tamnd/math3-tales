@@ -15,6 +15,7 @@ uv run tools/tales.py atlas                 make docs/atlas.md again from world/
 """
 
 import argparse
+import fcntl
 import html
 import json
 import os
@@ -22,6 +23,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from functools import cached_property
@@ -151,7 +153,8 @@ def volumes(codes=()):
     listed = series()["volumes"]
     if set(found) != set(listed):
         sys.exit(f"tales: content/series.yaml lists {sorted(listed)}, and content/ has {sorted(found)}")
-    return [Volume(found[c]) for c in listed if not codes or c in codes]
+    # a volume that has its text but no tale yet is not a book
+    return [Volume(found[c]) for c in listed if (not codes or c in codes) and any(found[c].glob("*/*/en.md"))]
 
 
 def handbook():
@@ -607,6 +610,8 @@ def plays(_):
     """Open each page of the web edition without a window. A play that starts marks its box with data-ready."""
     browser, bad = chrome(), 0
     pages = sorted((BUILD / "web").glob("??/*/*.html"))
+    turn = (Path(tempfile.gettempdir()) / "math3-tales-plays.lock").open("w")
+    fcntl.flock(turn, fcntl.LOCK_EX)  # several checkouts on one computer take turns
 
     def dump(page):
         profile = BUILD / "chrome" / f"{page.parent.parent.name}-{page.parent.name}-{page.stem}"
