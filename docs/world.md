@@ -85,18 +85,38 @@ Some people belong to one volume and go through all its chapters. A postcard may
 | Verity | A1 | The piano tuner in a green striped jersey, with a tuning key on a string round her neck |
 | Frederick | A1 | The potter, who is large and grey. He says nothing and writes a note |
 | Umber | A1 | She is sixteen, mixes the colours in Frederick's workshop and does the talking for him |
+| Rosamund | A1 | She keeps the clock tower in Clock Square, 211 steps high, and winds the town clock each morning. She has white hair, a blue dress and a large watch without hands |
+| Linnet | A1 | Librarian of the village for twenty-six years. She does not guess where a book belongs |
 | Kennax | F1 | The locksmith, with black hands and three files behind her belt |
+| Vernaxa | F1 | The guard of the train, who makes a hole in the ticket at each gate. She is short, has a long green coat and a whistle, and gives a true answer to each "Why?" |
+| Ponver | F1 | The bridge builder, with a pencil in his beard. He asks of each thing what it lies on |
+| Loxenn | F1 | He kept the cloakroom of the opera for fifty years. He is seventy-nine and has a white moustache |
+| Quonna | F1 | The packer, with a pencil behind each ear and a contract that she reads aloud |
 | Fenoth | N1 | The ferrywoman of the first landing. Do not lean on her lever |
 | Palsev | N1 | Pilot of the mail boat, in a yellow oilskin. She smokes a pipe without tobacco |
 | Kolumm | N1 | Keeper of the locks, a thin man with ink on both cuffs |
 | Dolsemm | N1 | The mason of the bridge. She sells by the flat stone |
+| Gelsoth | N1 | Keeper of the gauge for forty years. He writes down what he sees and no more |
+| Imsoll | N1 | The guide on the mountain path, an old man with a grey scarf who does one thing after the other |
+| Isselm | N1 | She keeps the hut in the next valley, a small woman with a big apron |
 | Domgrun | T1 | Cook in the tower of the Bell Hills. She cannot see a thing without dividing it |
+| Karrdom | T1 | He looks after the ropes of all the bells. He is broad and slow and has a belt with eleven knots |
+| Lennadom | T1 | Mistress of the dance school on the second hill, tall and straight |
+| Gunnakarr | T1 | The goatherd, long and thin, with a scarf that goes round his neck many times |
+| Pirrakarr | T1 | Keeper of the third hill, about sixty, who plaits rope and plants pears. He counts everything and believes what he sees |
+| Quennadom | T1 | Keeper of the fourth hill, across the valley from Pirrakarr. She has the bell |
 | Brennisk | D1 | Bridge master of the Archipelago, who knocks on each plank before she trusts it |
 | Dallisk | D1 | The ropemaker, large and calm |
 | Fendrisk | D1 | Officer of the flags. He shouts, because for forty years he has talked to people two miles away |
+| Gurrisk | D1 | Postmaster of the pigeons, small and gentle, with crumbs in all his pockets |
 | Dunmirra | A2 | Forewoman of the Dark Works, the halls under the Valley of Engines. She shuts her eyes when she listens to a machine |
+| Forsolk | A2 | The storekeeper of the Dark Works, a broad man who does not move, so that one can find him again |
+| Gerdisk and Gilmirk | A2 | The two first signallers of the boiler gallery. Gerdisk is thin and writes everything down. Gilmirk is round and says that near enough is good enough |
+| Gessolk | A2 | The stoker, a woman with a ladle, who says a thing in two sentences |
 | Sevlumma | N2 | Mapmaker in the mountains. She draws a thing only after she has stood beside it, so her maps have a lot of white |
+| Barsev | N2 | The mule driver, who starts each step from where he is. His mule is called Perhaps |
 | Murloda | P1 | Keeper of the gong in the Kingdom of Chance. She writes down each morning where the print of the tiger is |
+| Bodmur | P1 | The sad and friendly keeper of a hotel with more rooms than anyone |
 | Talbrisk | D11 | Host of the Contest Arcade. He announces everything three times |
 | The champion | D11 | A rival in a white suit without a name. A tale says "the champion" or "they" |
 

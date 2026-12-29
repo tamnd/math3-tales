@@ -142,7 +142,7 @@ Nó đứng tít bên phải, nơi các vạch nằm sát vào nhau. Oliver đ�
 
 Bodmur mở mắt ra. Nhìn là biết ông đã mong một con số lớn hơn. Nhưng ông biết cách thua. Ông đi ra tấm bảng, gỡ chiếc chìa số 12 xuống và lau nó vào ống tay áo.
 
-"Hai giường và một ghế dài," ông nói. "Từ mùa xuân chưa ai ngủ ở đó, nhưng tôi đã mở cửa sổ cho thoáng." Rồi ông chợt nghĩ ra điều gì. Ông nhìn cái ấm, và khuôn mặt buồn của ông dài thêm ra vì vui. "Các ngày khác nó cũng hát mà. Chỉ là chúng tôi chưa bao giờ để ý nghe. Mỗi sáng một chìa!"
+"Hai giường và một ghế sofa," ông nói. "Từ mùa xuân chưa ai ngủ ở đó, nhưng tôi đã mở cửa sổ cho thoáng." Rồi ông chợt nghĩ ra điều gì. Ông nhìn cái ấm, và khuôn mặt buồn của ông dài thêm ra vì vui. "Các ngày khác nó cũng hát mà. Chỉ là chúng tôi chưa bao giờ để ý nghe. Mỗi sáng một chìa!"
 
 "Mai bác sẽ rút," ông khách nói. "Để bác ngủ một đêm cho chắc đã. Cái ghế này rất tốt."
 

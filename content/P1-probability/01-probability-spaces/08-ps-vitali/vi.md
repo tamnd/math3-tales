@@ -3,7 +3,7 @@ title: Căn phòng không cân được
 ---
 
 ::: sofar
-**Chuyện đã qua.** Ấm nước đã hát, và cây kim đứng ở chìa số 12. Thế là có hai giường và một ghế dài. Một khoảnh khắc có xác suất bằng không, và cả một danh sách khoảnh khắc cũng vậy. Ông khách ở băng ghế thứ ba đã ghi điều ấy lại, kèm hai thìa đường. Hôm nay vẫn là Chủ nhật. Chỉ còn thiếu một thứ, là một tờ khai nhỏ màu xám có đúng một ô.
+**Chuyện đã qua.** Ấm nước đã hát, và cây kim đứng ở chìa số 12. Thế là có hai giường và một ghế sofa. Một khoảnh khắc có xác suất bằng không, và cả một danh sách khoảnh khắc cũng vậy. Ông khách ở băng ghế thứ ba đã ghi điều ấy lại, kèm hai thìa đường. Hôm nay vẫn là Chủ nhật. Chỉ còn thiếu một thứ, là một tờ khai nhỏ màu xám có đúng một ô.
 :::
 
 Tờ khai đã bị gập nhiều lần đến nỗi nó rã làm bốn mảnh ngay trên cầu thang. Oliver ghép các mảnh lại trên tờ báo của giáo sư.
@@ -229,7 +229,7 @@ Còn chuyện một vật đẩy đi chỗ khác vẫn nặng như cũ là đi�
 
 ## Trên bến tàu
 
-Phòng 12 có hai giường và một ghế dài. Giáo sư nhận cái ghế, vì từ đó ông với tới ngọn đèn. Cửa sổ nhìn ra một khu vườn, nhưng ngoài ấy tối, và chẳng thấy được gì mấy.
+Phòng 12 có hai giường và một ghế sofa. Giáo sư nhận cái ghế, vì từ đó ông với tới ngọn đèn. Cửa sổ nhìn ra một khu vườn, nhưng ngoài ấy tối, và chẳng thấy được gì mấy.
 
 Gần chín giờ, có một đốm sáng đi dọc chân tường bên dưới, chầm chậm. Đó là một ngọn đèn xách tay. Sau ngọn đèn là một chiếc áo khoác tím có hai túi to, và trong chiếc áo là một người đàn bà to ngang, bước nào ra bước nấy.
 
@@ -257,7 +257,7 @@ Rồi có ai đó cất tiếng hát sau một bức tường, thêm một ngư�
 *Chín giờ tối cả thành phố hát bài này. Bài hát còn nhiều khổ nữa, và không ai thuộc hết.*
 :::
 
-Và tiếng cồng vang lên. Suốt một tuần nó ở xa tít. Giờ nó gần đến nỗi họ nghe bằng giường nhiều hơn bằng tai. Ngọn đèn rung lên, cốc nước rung lên, cả cái ghế dài có giáo sư nằm trên cũng rung lên. Sau đó thì im lặng. Oliver nằm thức và lắng nghe. Cậu không nghe thấy gì, và cậu lắng nghe cái không gì ấy rất lâu.
+Và tiếng cồng vang lên. Suốt một tuần nó ở xa tít. Giờ nó gần đến nỗi họ nghe bằng giường nhiều hơn bằng tai. Ngọn đèn rung lên, cốc nước rung lên, cả cái ghế sofa có giáo sư nằm trên cũng rung lên. Sau đó thì im lặng. Oliver nằm thức và lắng nghe. Cậu không nghe thấy gì, và cậu lắng nghe cái không gì ấy rất lâu.
 
 Sáu giờ sáng có người gõ cửa, rồi đợi đúng bằng thời gian cần để tìm ra hai đôi giày.
 
