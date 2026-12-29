@@ -210,7 +210,7 @@ Bên trái, ta cần một quy tắc trả lời mỗi $d$ bằng một cặp. �
 
 Ô cửa sổ nhỏ không hẳn là bịa. Có những chương trình đọc một chứng minh, từng dòng một, rồi nói có hoặc không. Một chương trình như thế tên là **Lean**, và ở đó bức tường trông như sau:
 
-```
+```lean
 example {Key Door : Type}
   (opens : Key → Door → Prop)
   (hook : Door → Key)
@@ -229,7 +229,7 @@ $$\neg\,\exists k\;\forall d\;\,P(k,d)\quad\Longleftrightarrow\quad\forall k\;\e
 
 Một chữ "không" dành cho tờ thứ hai chỉ nói được rằng chiếc $k$ này chưa đúng. Còn dòng ở bên phải thì *chứng tỏ* được, bằng một quy tắc. Đây là quy tắc của Oliver:
 
-```
+```lean
 example {Key : Type}
   (tooth : Key → Nat)
   (opens : Key → Nat → Prop)
