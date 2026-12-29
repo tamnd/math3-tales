@@ -1,244 +1,197 @@
 ---
 title: The Secret of Nought
+form: 2
 ---
 
-::: sofar
-**The story so far.** On Saturday at noon is the market, and until then each price that the rain has washed out must be found again. The children have a form that does this. At the cake stall they have found out that some questions have endlessly many answers, and that these answers differ only by changes that nobody notices. Edmund has listened to that with great attention, for he has packed ten gift baskets, and he has promised more jam than there is.
+The scales in Professor Abel's garden were not standing on anything. They were a long light beam with three hooks, one at each end and one in the middle, and they hung in the air above the lettuces at the height of a table. A balloon at the middle hook carried the weight of the beam exactly, so that it had no reason to go up and no reason to come down.
+
+On the grass there was a box of little iron weights, all alike, and a box of little balloons. Each balloon pulled up just as strongly as one weight pulled down. The professor asked for one thing only. What can you hang on the hooks, so that the beam stays quite still?
+
+![Figure 1. The floating beam. On the left hook we hang x weights, on the right hook y, and in the middle z.](figs/01-en.svg)
+
+Oliver was the first with an answer. He hung nothing on the left, nothing on the right and nothing in the middle. The beam stayed still. He bowed to the lettuces. "It has no mistake in it," he said, "because it has nothing in it."
+
+## Two laws for a quiet beam
+
+Nobody could say that he was wrong. But a beam can lose its rest in two ways, and Alice wanted to have both of them on paper.
+
+It can **tip**. This happens when one end is heavier than the other. The middle hook cannot tip it, because it pulls at the point where the beam turns. So the two ends must carry the same: $x=y$, or $x-y=0$.
+
+It can also **rise or sink**. This happens when all the loads together are not nothing. So we need $x+y+z=0$. Here a balloon counts as $-1$, because it does the opposite of a weight.
+
+$$x-y=0,\qquad x+y+z=0.$$
+
+On the right side there is a nought each time. A system in which all the right sides are $0$ is called **homogeneous**. Such a system always has a solution, namely the one of Oliver: all the unknowns are $0$. It is called the **trivial solution**. It is always right, and it tells us nothing about the beam. The question is whether there is another one.
+
+Alice tried. She put a weight on the left, and the beam tipped. She put a second one on the right, and it became level, but it sank slowly towards the lettuces. Then she tied balloons to the middle.
+
+| Left $x$ | Right $y$ | Middle $z$ | $x-y$ | $x+y+z$ | What the beam does |
+|---:|---:|---:|---:|---:|---|
+| 1 | 0 | 0 | 1 | 1 | it tips and sinks |
+| 1 | 1 | 0 | 0 | 2 | it is level, and it sinks |
+| 1 | 1 | −1 | 0 | 1 | it is level, and it sinks more slowly |
+| 1 | 1 | −2 | 0 | 0 | it stays still |
+
+![Figure 2. Three trials. Only the last one gives nought in both equations.](figs/02-en.svg)
+
+The beam now carried two weights and two balloons, and it was as quiet as before. "All noughts on the right" does not mean "all noughts in the answer".
+
+The staircase would have told her beforehand. There are three unknowns and only two equations. So there are at most two pivots, and at least one unknown is free. We may choose it as we like, so we choose something that is not $0$. This is true for each homogeneous system with more unknowns than equations: it always has a solution besides the trivial one.
+
+![Figure 3. After one step there are pivots in the first two columns. The third unknown is free.](figs/03-en.svg)
+
+## As often as you like
+
+If one arrangement leaves the beam still, then the same arrangement two times also leaves it still. Two times nought is nought. So $(2,2,-4)$ is right, and $(3,3,-6)$, and even the opposite $(-1,-1,2)$, with a balloon at each end and two weights in the middle. All of them have the form
+
+$$\begin{pmatrix}x\\y\\z\end{pmatrix}=t\begin{pmatrix}1\\1\\-2\end{pmatrix}.$$
+
+Two different quiet arrangements may also be hung up together, for nought and nought make nought. To see this, the children put the beam between two posts. Now it could slide up and down like a window, but it could not tip. Only the second law remained, $x+y+z=0$. There is one pivot, so $y$ and $z$ are both free. We take them one at a time.
+
+| Choose | Then | What hangs there |
+|---|---|---|
+| $y=1$, $z=0$ | $x=-1$ | a weight on the right, a balloon on the left |
+| $y=0$, $z=1$ | $x=-1$ | a weight in the middle, a balloon on the left |
+
+These two are called **special solutions**. There is one for each free unknown. If you want $y=5$ and $z=2$, you hang up the first one five times and the second one two times, and $x$ comes out right by itself. In this way all solutions are built from $n-r$ special ones, where $n$ is the number of unknowns and $r$ is the rank.
+
+With the receipts of the baker it is different. The prices $7$ and $3$ fit the box for $10$ coins, and the prices $2$ and $8$ also fit it. Add them, and you get $9$ and $11$, and the box costs $20$. If the right side is not nought, it is added too. Only nought does not mind how often you take it.
+
+::: {.verse}
+**Nought**
+
+| Take ten away from ten, and I
+|     Am what is left for you.
+| Take me two times, or let me lie:
+|     I'm neither more nor new.
+|
+| Add me to me. I do not grow.
+|     Cut me in half: I'm whole.
+| I'm in the ring, as bakers know,
+|     The middle of the roll.
 :::
 
-The jam had no back row.
+## A walk that ends at home
 
-Edmund held the lamp up to the shelf, and they all looked. In front was a clean stripe where thirty jars had stood until the afternoon, shoulder to shoulder, like a choir. Behind it was only dust, and the dust was old. On Monday Edmund had counted the front row and multiplied it by two, because the shelf is two jars deep.
+The columns tell the same story in another way. Each hook has two numbers, one for tipping and one for sinking. A weight on the left hook does $(1,1)$, a weight on the right hook does $(-1,1)$, and a weight in the middle does $(0,1)$. We draw them as steps. The quiet arrangement takes the first step once, the second step once, and the third step two times backwards:
 
-"I ate the back row in the winter," he said. "One jar at a time. You don't notice it from the front."
+$$1\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}-1\\1\end{pmatrix}-2\begin{pmatrix}0\\1\end{pmatrix}=\begin{pmatrix}0\\0\end{pmatrix}.$$
 
-On the floor stood ten baskets, and all ten had a label. Five of them were full, with two candles, six jars of jam and one jar of honey in each. In the other five there was only straw. And they were already sold. The ten customers had paid on Wednesday, and each of them had the same label at home. Edmund laid the eleventh one on the counter. He had kept it for the window.
+![Figure 4. One step for the left hook, one for the right hook, and two steps back for the balloons. The walk ends where it began.](figs/04-en.svg)
 
-*The Surprise Basket. With jam. Nine things. 1.8 kilograms. 26 coins. What is in it, you will see.*
+So a solution of a homogeneous system is a recipe for a walk that comes home. If there is such a walk (standing still does not count), one of the hooks is not needed. A weight on the left and a weight on the right do together what two weights in the middle do.
 
-"What is on a label that has been paid for is a fact," said Percy. He sat on a crate and ate nuts out of a paper bag. He had bought two bags, and for each of them he had asked for a receipt.
+Without the middle hook there is no such walk. Then $x-y=0$ and $x+y=0$ remain, and both unknowns must be $0$. Here each column has a pivot, and Oliver's answer is the only one.
 
-"So you must take some jam out of the full ones," said Alice, "and put something in for it. And then there must still be nine things, and 1.8 kilograms, and 26 coins."
+## The hat
 
-"A change that nobody notices," said Edmund, full of hope.
+At noon the professor hung his hat on the left hook. It was heavy, because he kept his lunch in it, and it weighed as much as two weights. Now the beam was tipping and sinking, and the right sides were no longer nought:
 
-![Figure 1. Thursday night in the shop. Five baskets are full and five have only straw in them. The jam stood in one row, and behind it stood the winter.](figs/1-shelf.svg)
+$$x-y=-2,\qquad x+y+z=-2.$$
 
-## Nothing for nothing
+The children were to make it still again. Oliver tied two balloons to the hat, and this was enough. Alice hung two weights on the right and four balloons in the middle. This was right as well.
 
-The professor pushed the lamp into the middle of the counter, and Alice wrote down what each sort brings to the three lines of the label. The prices came from the form, and the weights stood on the jars.
+![Figure 5. Two ways to hold the hat. If we subtract one from the other, the hat is gone.](figs/05-en.svg)
 
-| | Things | Weight in 100 grams | Price in coins |
-|---|---|---|---|
-| A candle | 1 | 1 | 1 |
-| A jar of jam | 1 | 2 | 3 |
-| A jar of honey | 1 | 4 | 6 |
+| | Left | Right | Middle | Hat |
+|---|---:|---:|---:|---|
+| Alice | 0 | 2 | −4 | yes |
+| Oliver | −2 | 0 | 0 | yes |
+| Alice minus Oliver | 2 | 2 | −4 | no |
 
-"One jar of jam out, one candle in," said Oliver.
+Look at the last row. The hat was there both times, so in the difference it goes away. What remains is an arrangement for the empty beam, and in fact it is $(1,1,-2)$ taken two times. It must be so with any two solutions. Both have the same right side, and the same minus the same is nought.
 
-"Nine things," said Alice. "But the basket is too light, and too cheap as well."
+From this we get a rule for all systems that have a solution. Find *one* solution, no matter which. Then add all the solutions of the homogeneous system. You get no wrong ones, because nought is added on the right. And you miss none, because each other solution differs from yours by a homogeneous one. For the hat, all answers are
 
-"Two jars of jam out, a candle and a honey in."
+$$(-2,0,0)+t\,(1,1,-2).$$
 
-"Nine things. And now it's too heavy, and too dear."
+Now we also know where the baker's slide came from. If the box with one apple cake and one pear cake cost *nothing*, then we would have $x+y=0$, and the solutions would be $t(1,-1)$: as many coins up as down. These are the changes of price that no box notices. Add them to the price list $(5,5)$, and you have all the price lists.
 
-After that Oliver was quiet for a while, and one could see that he had an idea, because his ears went red. He went to the first full basket and took nothing out of it. He carried it carefully across the shop and put it on the shelf. Then he took nothing from the shelf, carried it back just as carefully and laid it into the basket.
+![Figure 6. The line for the box of 0 coins goes through nought. Moved by the arrow (5, 5), it becomes the line for the box of 10 coins.](figs/06-en.svg)
 
-"Nothing out," he said, "and nothing in. The number is right, the weight is right, the price is right. An exchange that nobody notices! It works with every basket and with every label. I sell it for one coin."
+## Nothing gets lost in the flame
 
-Percy checked it. "In order," he said. "Nought, nought and nought."
+The professor boiled water for tea on a small gas flame, and he said that the flame solved such a system as well. The gas is called methane. A small piece of it, a molecule, has one carbon atom and four hydrogen atoms. In the air there is oxygen, in pairs of atoms. The flame makes two new things from them: carbon dioxide, with one carbon and two oxygen atoms, and water, with two hydrogen atoms and one oxygen atom.
 
-"But there are still six jars in there," said Edmund, "and in that one over there are none."
+A flame arranges atoms in a new way, but it makes none and it loses none. Let $a$ pieces of gas and $b$ pairs of oxygen atoms give $c$ pieces of carbon dioxide and $d$ of water. For each kind of atom, what goes in minus what comes out must be nought:
 
-"It's an honest exchange," said the professor. "One always meets it first. It says good evening, and then one looks past it to see if anybody else is at home."
+| Atom | In | Out | Equation |
+|---|---:|---:|---|
+| Carbon | $a$ | $c$ | $a-c=0$ |
+| Hydrogen | $4a$ | $2d$ | $4a-2d=0$ |
+| Oxygen | $2b$ | $2c+d$ | $2b-2c-d=0$ |
 
-## One coin
+There are four unknowns and three equations, so there must be more than the trivial solution. (The trivial one is a flame that is out.) We choose $a=1$ and find $c=1$, $d=2$ and $b=2$. Every other solution is a multiple of $(1,2,1,2)$, and this is why a chemist may write one recipe for a small flame and for a large one.
 
-Alice had made two columns, one for *out* and one for *in*. Now she crossed out the word *out* and wrote a minus in its place. Then it was only one question, and she could say it in one breath. How many candles, how many jars of jam, how many jars of honey, so that each line of the label comes to nought?
+![Figure 7. One gas and two pairs of oxygen give one carbon dioxide and two waters. Each kind of atom occurs equally often on both sides.](figs/07-en.svg)
 
-"With minus for what goes out," she said. "All right. First only the number and the weight."
+## The road so far
 
-It went quickly. Three jars of jam out, and two candles and a jar of honey in. That was three things for three things, and six hundred grams for six hundred grams. Percy broke the first seal himself, because that is not a thing for private persons, and Edmund already had a jar in each hand.
+![Figure 8. From an equation with nought to all the solutions of any system.](figs/08-en.svg)
 
-"And the price?" asked Percy, and cracked a nut.
+::: {.verse}
+**The Hat and the Beam**
 
-Three jars of jam cost nine coins. Two candles and a jar of honey cost eight.
-
-"One coin," said Alice. "It's one coin too cheap."
-
-"I could put a coin into the straw," said Edmund.
-
-"Then it's ten things," said Percy.
-
-![Figure 2. Three jars go out, two candles and a jar of honey come in. The number agrees and the weight agrees, but the price is one coin short.](figs/2-short.svg)
-
-They tried it twice over, and then it was two coins too cheap. They tried it the other way round, and then it was one coin too dear. Oliver filled in the form, because the form never gets tired. It had nought in all three squares on the right, and at the end it looked like this.
-
-$$\left[\begin{array}{ccc|c}1&0&0&0\\0&1&0&0\\0&0&1&0\end{array}\right]$$
-
-"Candles nought, jam nought, honey nought," Oliver read, and he bowed. "Nothing for nothing! I told you so. There's no other exchange, and there never will be. It's one coin for the advice."
-
-Edmund put the two jars back into the basket. He laid them on top, so that it looked like more.
-
-## The fourth sort
-
-It was very quiet. One could hear only the straw, and Percy, who was looking for the last nuts at the bottom of the bag.
-
-Alice was looking at the bag.
-
-"What does a bag of nuts weigh?" she asked.
-
-"One hundred grams," said Edmund. "And it costs two coins. But they don't belong in the basket. It's always been candles, jam and honey."
-
-"It's not on the label what belongs in it," said Alice. "Then there's an exchange. There must be one now."
-
-"You haven't calculated it," said Percy.
-
-"No."
-
-"Then how do you know it?"
-
-"I don't know *which* one," said Alice. "I only know that there is one." And she looked almost as surprised as he did.
-
-Is she right? Can one know that there is an exchange before anybody has seen it? And which one is it? Try it before you read on.
-
-::: {.play #sealed-basket}
-![](figs/play-still.svg)
-
-**The sealed basket.** The basket starts as Edmund packed it. Take things out and put others in until all three lines of the label agree again. First do it with three sorts, and then with the bag of nuts as the fourth. How much jam can you save? On paper, write a plus for each thing that comes in, a minus for each thing that goes out, and add up each line on its own.
+| Find any way to hold the hat.
+|     A clumsy one will do.
+| Then add a load that leaves it flat,
+|     And you have number two.
+|
+| Take one from two, and hats are gone.
+|     The load is left alone.
+| So start from one, and add thereon:
+|     The other ways are known.
 :::
 
-"It's like the bun," said Alice. She drew three lines, and at the end of each line she drew a small hand. "Each line of the label can hold one sort fast. If I know all the other sorts, then the line tells me how many I must take of this one. Three lines, three hands. With candles, jam and honey each hand has somebody to hold, and nobody can move. But now there are four."
+"As often as you like" is a rule for numbers, and Oliver wished to see it with his own eyes. He hung forty weights on the left and forty on the right, and tied eighty balloons to the middle. The equations were satisfied. The string was not. It broke with a small sound, eighty-one balloons went over the garden wall towards the city, and the beam lay down among the lettuces with the hat, the lunch and all the iron.
 
-"And there's no hand left for the fourth," said Oliver slowly.
+The professor looked after the balloons for some time. "The equations promised that the loads would cancel," he said. "They promised nothing about the string."
 
-"So it's free. I can say *one bag of nuts*, just like that, and the other three have to follow. And one bag of nuts isn't nothing. So it's not your exchange, Oliver. It's another one."
-
-"And if it were soap?"
-
-"Then too. Four sorts and three lines. It doesn't matter what it is."
-
-Percy had stopped chewing. He turned to the end of his novel, looked at the number of the last page, and closed it again. "In a novel," he said, "nobody may know on page ninety that there is a murderer, and not know who it is." He thought. "Although, to be honest, one always knows it."
-
-"I'll find it first," said Oliver, and he began to take jars out and put nuts in. He was fast, and he was never right. But Alice was looking at the two things that had not worked. There was the exchange with the honey, which was one coin too cheap. And there was another small one that she had tried just to see what the nuts did: one candle out, one bag of nuts in. The number agreed and the weight agreed, and it was one coin too dear.
-
-"Both of them are wrong," she said. "By one coin. One in this direction and one in the other."
-
-She did them one after the other. Three jars of jam out, two candles and a honey in. Then one of the candles out again, and a bag of nuts in.
-
-![Figure 3. Two exchanges that are both wrong. One is a coin too cheap and one is a coin too dear, and together nobody notices them.](figs/3-both.svg)
-
-"Three jars of jam out," Alice read. "One candle, one honey and one bag of nuts in. Three things for three things. Six for six. Nine coins for nine coins."
-
-"Two suspects who give each other an alibi," said Percy, and he wrote it down.
-
-Edmund counted on his fingers. Three candles, three jars of jam, two jars of honey, one bag of nuts. Nine things. Three jars out of each full basket, and three into the empty one beside it. "It's enough," he whispered. "It's enough for all ten! It's exactly the front row!" And then something came into his eyes that they knew from the winter. "And if we do it *again*?"
-
-"Then it's right again," said Oliver. "Nought and nought is nought. Four candles, three jars of honey, two bags of nuts, and no jam at all."
-
-"And then there would be thirty jars left over for..."
-
-"*With jam*," said Percy, and he laid his finger on the label.
-
-Edmund sighed, and they began to pack.
-
-They packed until it struck eleven. Oliver carried, Alice counted, and the professor tied the bows, which nobody would have thought of him. When nine baskets were ready, there were no more nuts. Ten bags were needed, and on the shelf there had been nine.
-
-Nobody said anything. They only looked at the coat pocket of the inspector, and out of it looked the second bag.
-
-"It is unopened," said Percy stiffly. He laid it into the last basket himself, and then he asked for a receipt.
-
-In the straw of the lowest basket, close to the wall, something rustled. Everybody looked at Euclid. But Euclid was asleep on the counter, on the eleventh label.
+Alice was thinking about the walk that ends where it began. On paper it is a loop of arrows, and seen from outside it adds up to nothing. Can a real thing also go round and round like this, and nobody outside notices it?
 
 ## The mathematical secret
 
-A system of linear equations is called **homogeneous** if each right-hand side is nought. If $c$, $j$, $h$ and $n$ say how many candles, jars of jam, jars of honey and bags of nuts come in, and minus stands for what goes out, then Alice's question is this system.
+> A **homogeneous** system has the form $A\mathbf x=\mathbf 0$. It always has the **trivial solution** $\mathbf x=\mathbf 0$.
+>
+> **Multiples and sums:** if $A\mathbf u=\mathbf 0$ and $A\mathbf v=\mathbf 0$, then $A(s\mathbf u+t\mathbf v)=\mathbf 0$ for all numbers $s$ and $t$.
+>
+> **When is there more?** With $n$ unknowns and rank $r$, there are $n-r$ free unknowns, and each gives one **special solution**. If $r=n$, there is only the trivial solution. If there are more unknowns than equations, then $r<n$.
+>
+> **All the solutions of $A\mathbf x=\mathbf b$:** if $\mathbf p$ is one solution, then all the solutions are
+>
+> $$\mathbf x=\mathbf p+\mathbf h,\qquad A\mathbf h=\mathbf 0.$$
+>
+> For if $\mathbf q$ is another solution, then $A(\mathbf q-\mathbf p)=\mathbf b-\mathbf b=\mathbf 0$.
 
-$$\begin{aligned}c+j+h+n&=0\\c+2j+4h+n&=0\\c+3j+6h+2n&=0\end{aligned}$$
+The bold $\mathbf 0$ is a column in which each number is $0$. The letter $\mathbf p$ stands for a particular solution, one that holds the hat, and $\mathbf h$ stands for a homogeneous one, a load for the empty beam.
 
-Such a system always has a solution, because one can put nought for each unknown. This is Oliver's exchange, and it is called the **trivial solution**. So one never asks here *if* there is a solution. One asks if there is another one.
+## Alice's notebook
 
-What counts as nothing can be put together. If two exchanges are not noticed, then nobody notices both of them one after the other, and nobody notices the first one done twice, or the other way round.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Homogeneous system | A floating beam that must stay still | Ask which loads cancel |
+| Trivial solution | Three empty hooks | An answer that is always there |
+| A solution that is not 0 | One weight at each end, two balloons in the middle | Find what makes no difference |
+| Special solutions | One arrangement for each free unknown | Build all solutions from a few |
+| Solution as a recipe | A walk that ends where it began | See that one column is not needed |
+| One solution plus all homogeneous ones | The hat goes away when we subtract | Find all solutions from a single one |
 
-**Theorem.** Sums and multiples of solutions of a homogeneous system are solutions again. And if a homogeneous system has more unknowns than equations, then it always has a solution that is not the trivial one.
+## Think about it
 
-The reason for the second part is Alice's three hands. In the last table each equation has at most one leading 1, so it holds at most one unknown fast. If there are more unknowns than equations, one of them is left over and is free. We put 1 for it, and the others follow. In the shop the form ends like this, and the nuts are free.
+1. Find all solutions of $2x+3y=0$. One solution of $2x+3y=12$ is $(3,2)$. Find all the others.
+2. A homogeneous system has five unknowns and three equations. How many free unknowns does it have at least? Can it have none at all?
+3. Hydrogen has pairs of atoms, and so has oxygen. Together they burn to water, with two hydrogen atoms and one oxygen atom. How many of each do you need?
 
-$$\left[\begin{array}{cccc|c}1&0&0&-1&0\\0&1&0&3&0\\0&0&1&-1&0\end{array}\right]$$
-
-With $n=1$ we get $c=1$, $j=-3$ and $h=1$. That is the exchange of Thursday night, and all others are multiples of it.
-
-The theorem says that there is an exchange, and it does not say which one. That sounds like little. But whoever knows that something exists looks for it in another way. A chemist who balances a reaction looks for an exchange in which not one atom is lost. And in Chapter 5 you will measure with this theorem how large a space is.
-
-## Try it at home: four coins behind your back
-
-You need coins or slips of paper with the values 1, 2 and 5. Give somebody four coins of 2 and ask them to count and to add up. It is four coins, and together they make 8. Then take the coins back, turn round and exchange them in secret for three coins of 1 and one coin of 5. Give them back and let them count again. It is still four coins, and they still make 8.
-
-Now try to find another exchange that keeps the number and the sum. There are three sorts and two lines, so there must be one. But you will find only yours, and yours twice, and yours the other way round.
-
-## Puzzles
-
-1. On a pencil box it says how many things are in it and what they cost together. A pencil costs 1 coin, a rubber 3 coins and a sharpener 4 coins. Must there be an exchange that nobody notices? Find the smallest one in whole things.
-2. Oliver says: "Two sorts and three lines on the label, so there's only nothing for nothing." A label gives the number, the weight, and the weight together with the basket. In the basket are only candles and bags of nuts. Is Oliver right?
-3. Suppose that a bag of nuts costs 3 coins and not 2. Must there still be an exchange with candles, jam, honey and nuts? Find one with one bag of nuts, and say what Percy thinks of it.
-
-::: answers
-**1.** Yes, for there are three sorts and only two lines. One pencil and two sharpeners for three rubbers: three things for three things, and 9 coins for 9 coins. **2.** No. A candle and a bag of nuts both weigh 100 grams, so one candle for one bag of nuts is not noticed by any line. The third line says nothing new, because the basket always weighs the same. The number of lines alone does not help, they must also say different things. **3.** There must be one, whatever the nuts cost. For one bag of nuts, three candles and two jars of honey, six jars of jam go out: six things, 1,200 grams and 18 coins on both sides. Then the basket has five candles, no jam, three jars of honey and one bag of nuts, and Percy lays his finger on the label.
+::: {.answers}
+**Answers.** 1. The solutions of the first equation are $t(3,-2)$. So the solutions of the second one are $(3,2)+t(3,-2)$. 2. The rank is at most $3$, so there are at least $5-3=2$ free unknowns. It cannot have none. 3. With $a$ pieces of hydrogen, $b$ of oxygen and $c$ of water we get $2a-2c=0$ and $2b-c=0$. The smallest answer in whole numbers is $a=2$, $b=1$, $c=2$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The theorem promises an exchange in numbers, and numbers may be halves, or below nought, or very large. It does not promise that the exchange fits into a basket. With a cake of soap of 300 grams for 2 coins, one would have to take out five candles, and there are only two in there. And it is true only if nought stands on the right. A label that asks for something can have more sorts than lines and still be impossible, for example if it promises nine things on the first line and ten on the second. By the way, a real shop has to write nuts on the label, because there are people who get ill from them. Edmund wrote it on all ten baskets the next morning, and he asked at each door.
+**Nine coins against eleven.** In the Chinese book *Nine Chapters on the Mathematical Art* there is a problem with two piles of coins. Nine gold coins weigh the same as eleven silver ones. This sentence alone is a homogeneous equation, $9g-11s=0$, and it only tells us that $g$ and $s$ are $11t$ and $9t$ for some number $t$. But then one coin is exchanged from each pile, and the pile with most of the gold is now lighter by $13$ units. Now the right side is not nought any more, and a single answer remains: a gold coin weighs $35.75$ units and a silver coin $29.25$.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Nine Chapters on the Mathematical Art", MacTutor.*
 
-Down at the river it was dark, and the lamp at the landing drew a yellow road on the water. Oliver had honey up to his elbows.
+**Fortunes and debts.** In India, Brahmagupta gave rules for calculating with nought and with negative numbers about 1,400 years ago. He called a positive number a fortune and a negative number a debt. A debt minus zero is a debt, he wrote, and zero minus zero is zero. For nought divided by nought he also had a rule: it gives nought. Today we do not accept this rule. Every number $t$ satisfies $0\cdot t=0$, so the question "nought divided by nought" has no single answer.
 
-::: verse
-| Nought for nought is a trade that is fair,
-| For nobody notices nothing is there.
-| But bring one more sort than the lines that you guard,
-| And a real one is hiding, though finding is hard.
-:::
-
-"Is there any jam left for breakfast?" asked Alice.
-
-"No," said Edmund. "But I can offer you nothing, in exchange for nothing."
-
-Oliver laughed and went to the small fountain by the steps to wash his hands. He pressed the lever. The fountain coughed. It gave three drops, one after the other, and then it was silent.
-
-"Perhaps it's asleep," said Oliver.
-
-He pressed again. Deep under the square something gurgled, and it did not sound as if it was asleep.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Zero**
-
-In Sanskrit the sign for nothing was called *sunya*, which means empty. In Arabic it became *sifr*. In 1202 Leonardo of Pisa, whom we call Fibonacci, turned it into the Latin word *zephirum* in his book of calculation. In Italian books it then became *zeuro* and *zepiro*, and in manuscripts of the fourteenth century there is already *zero*. In print the word appears for the first time in Florence in 1491. The English word *cipher* comes from the same Sanskrit word.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (Z)", MacTutor.*
-:::
-
-::: card
-**Somebody was wrong · Fortunes and debts**
-
-In the seventh century the Indian mathematician Brahmagupta wrote down how one calculates with nought. He called positive numbers fortunes and negative numbers debts. "A debt minus zero is a debt," he says, and "A debt subtracted from zero is a fortune." These rules are still right today. Then he tried to divide by nought as well, and he wrote: "Zero divided by zero is zero." That one is wrong. But he is the first person we know of who tried to extend calculating to nought and to the numbers below it.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Brahmagupta" and "A history of Zero", MacTutor, 2000.*
-:::
-
-::: links
-**Next tale:** 2.6, *The City of Pipes*, where the water has to come out of somewhere.
-
-**Look back:** 2.4, *A Question with Endless Answers*. The change of plus one and minus one was an exchange too.
-
-**A postcard from the station S10** (Integers and Rational Numbers): *"Dear Alice, minus three jars of jam are no trouble. With us the shelves go on below nought. Please send a warm coat with the next minus. Edmund & Sons, Frost Cellar Branch."*
-
-**A postcard from the station D2** (Combinatorics): *"Dear Oliver, nine things of four sorts can be packed in 220 ways. Three of them fit your label, and one of the three has no jam. We looked into all of them. Edmund & Sons, Guild Branch."*
-
-**In the Math3 Handbook:** A1, section 2.5, proposition `prop:homogeneous-closed` and corollary `cor:more-unknowns`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "A history of Zero", MacTutor.*
