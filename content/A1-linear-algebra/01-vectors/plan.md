@@ -1,71 +1,60 @@
-# Plan: The Cat on the Far Bank
+# Plan: The Arrows That Told Stories
 
-A1, Chapter 1, sections 1.1 to 1.7. This page is for writers. It tells the end.
+A1, Chapter 1, sections 1.1 to 1.7, and the workshop. This page is for writers. The question of the chapter: how can an arrow and a list of numbers be the same thing, and what can one do with such things?
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Euclid the cat has crossed the river in the boat, has walked between the bars of a locked gate into the garden, and does not come out |
-| Clock | On Saturday at noon the mill opens its sluice. From then on the river runs at three metres each second, and no rowing boat may go out until the last day of summer. The chapter starts on Monday |
-| Mystery | Each night a lamp at the gate goes on and off. Nobody has seen the gate open for thirty years. And in the end the cat is at home, dry, and nobody has rowed |
-| Low point | 1.5. The two lines of sight cross on the map and do not cross in the air. Oliver has pointed at a star that rises behind the garden, and then a cloud sits down on the hill |
-| Rescue | 1.7. The hundred flashes, laid ten by ten, are one picture |
-| Tool | An arrow is a list. You may start it where you like |
-| Door riddle | It is printed over 1.1. In 1.2 it is found again, cut in the stone where the statue stood. The answer is a picture as a list of a hundred numbers |
-| Way out | The cat sleeps at the hearth with a petal of an iris on his back. On Monday Edmund asks for help with three pairs of scales, and behind his sacks there is a small door. This opens Chapter 2 |
+The place is Red Roof Village: the landing, the square with the statue, the attic, a road with a rut, the observatory on the north hill, the study of the professor and the fireside. The guests are the giants Boris and Magnus, in 1.2. This is the first chapter of the library, so 1.1 says who Alice, Oliver and Professor Abel are.
 
-## The quest of the volume
+## The knowledge list
 
-| Line | Answer |
-| --- | --- |
-| The wish on page one | To get into the garden on the far bank |
-| The locked door | The gate in 1.1, and from 2.1 on the small door without a handle in Edmund's shop |
-| What they carry | The notebook of Oliver, the maps of Alice, and from 5.3 on the red velvet box of keys |
-| Where the wish turns out to be another wish | In Chapter 14. They wanted to get in and see the garden. Margaret needs somebody who can see what is the same in a thousand flowers |
-| The way out | Oliver steers the boat home himself. A letter from the station N1 is waiting: the river that never stops |
-
-The river explains why they do not cross again in the chapters between. The notice of the harbour master holds until the last day of summer, and that is the day of 14.6.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 1.1 Where Is the Boat Going? | The boat misses the gate by fifty metres. An apple core shows why. Alice slides the arrow, they start at the willow, and they reach the gate. It is locked, and the cat walks in | so they must see over the wall, and only one place is high enough. A statue stands on it |
-| Tuesday | 1.2 The Two Giants and the Statue | Boris and Magnus have not spoken for eleven years, because each thinks that the other did not pull. Each pulls with 1,000 newtons, at a right angle, and that makes 1,414 and not 2,000. The sledge needs 1,700. Oliver brings the two ropes closer together. Where the statue stood there is a verse in the stone | so they stand there at night, and the lamp on the other side asks for colours |
-| Wednesday night | 1.3 The Three Lamps | With a red, a green and a yellow lamp they can answer only half of the questions, because yellow is red and green. No ship carries blue, so Clara gives the glass cup from which she drinks her tea. The answer white starts a message of a hundred flashes | but the harbour is too low to see where the lamp stands, so the lamps go up the north hill |
-| Thursday | 1.4 The Man Who Pulled for Nothing | The cart with the lamps is stuck. Ivo the carter has pulled for three hours with 500 newtons, square to the road, and that is nothing. Only the shadow of the pull on the road counts. He walks nine paces, and 850 is more than the 600 that the cart needs | so the cart arrives at the observatory at dusk |
-| Thursday night | 1.5 Roads That Meet in the Sky | From two windows, ten metres apart, they aim at the lamp. The two lines cross on the map at (20, 200), and there the line of Alice is 5 metres high and the line of Oliver 55. Oliver has aimed at the star Altair. Then the cloud comes | but Alice has written down the hundred flashes a second time. The two pages are different in nine places, and she thinks that she has made mistakes. The professor needs a large table to lay them out |
-| Friday | 1.6 The Screw That Went the Wrong Way | They lay the flashes with the black and white buttons of Clara. The table wobbles, and all the buttons slide to the floor. The leg is one large screw, and it has a left-handed thread. The two arrows of a turn make a third one, and it changes sides if you change the order | so the table stands, but one white button is missing |
-| Saturday | 1.7 A Creature with a Hundred Dimensions | Cloud on the water, then rain, noon, and the river is shut. By the fire Alice sees that a page is one arrow with a hundred numbers, and Oliver measures that the two pages are only 3 apart. In rows of twenty the flashes are a picnic with ants. In rows of ten they are a cat. The message of the second night is different in nine places. Oliver sees that eight of them are the tail, which has moved, and one is an eye that winks. Then the real one yawns | so somebody on the other side can draw, and somebody has a way across |
+| 1.1 | A motion has a size and a direction, and both numbers of the boat are necessary | 100 divided by 2 is 50, so the boat comes to the oak | Oliver rows to the north, the river goes to the east, and he comes to the reeds beside a heron |
+| 1.1 | An arrow is a list of entries, if we first agree on the axes, the order and the unit | The arrow and the list are two things | One second of the river as a corner of 1 metre and 2 metres |
+| 1.1 | The order and the sign of the entries matter. Two vectors are equal when all entries in the same places are equal | (1, 2) and (2, 1) are the same | Three boats that leave one landing |
+| 1.1 | A vector has no fixed place. A point says where, and a vector says how far and in which direction | An arrow in another place is another vector | The same arrow in three places on the river. From the buoy to the post: tip minus tail |
+| 1.1 | The length comes from Pythagoras | The speed is 1 + 2 = 3 | The triangle under the arrow. A gull with a third entry |
+| 1.1 | A scalar is one number. ℝ² and ℝ³ are the sets of all lists of two and of three numbers. (1, 2) and (1, 2, 0) are not the same list | A list may get a zero more | The gull above the boat |
+| 1.2 | Vectors are added entry by entry, because east joins east and north joins north | 1,000 and 1,000 is always 2,000 | Boris and Magnus pull the statue in the square |
+| 1.2 | The picture of a sum: tip to tail, or the diagonal of the parallelogram. The order does not matter | The long way round gives another end | Two paths across the square |
+| 1.2 | The length of a sum lies between the difference and the sum of the lengths | More strength gives more pull | A table of five angles between the ropes |
+| 1.2 | A scalar stretches, shrinks, or turns the arrow round. The zero vector has no direction | A walk of ten kilometres is far away | 2a, half of a, minus a. The walk that ends at home |
+| 1.2 | The difference w - a is the missing arrow from a to w | One must guess the second rope | The goal of the statue is known and one rope is missing |
+| 1.2 | The rules of numbers hold for vectors, since each entry is a number. Sizes must agree. There is no product in this list | There are new rules to learn by heart | The table of the rules |
+| 1.3 | A linear combination is a sum of multiples. The weights are the recipe | Three lamps make three colours, or eight | Three lamps with dials from 0 to 10 in the attic |
+| 1.3 | The span is the set of all combinations. It always has the zero vector | More vectors always give more | The yellow lamp takes the place of the blue one, and violet cannot be made |
+| 1.3 | A vector that is a combination of the others adds nothing. The vectors are then dependent | Three vectors always fill the space | Yellow is red and green |
+| 1.3 | Two vectors that are not parallel reach each point of the plane. Two parallel ones reach a line only | Two arrows are always enough | A crooked street map with the steps (2, 1) and (1, 3) |
+| 1.3 | Weights of vectors may be negative. A lamp allows only weights from 0 to 10, and paint does not add | Lamps, paint and vectors are the same | The limit of the lamps |
+| 1.4 | The dot product is a number that says how much two arrows agree | Much force gives much help | The professor pulls the cart sideways with all his strength |
+| 1.4 | Right angle and dot product 0 belong together, and the reason is Pythagoras | It is a definition that one must believe | The third side of a triangle |
+| 1.4 | The projection is the shadow of one arrow on the line of the other | The shadow is on the shorter arrow | The shadow of the rope on the road |
+| 1.4 | The dot product is the product of the lengths and the cosine. Thus Cauchy-Schwarz and the triangle inequality hold | They are two more rules | A shadow is never longer than its arrow. The long way round |
+| 1.4 | The zero vector has no angle. A unit vector has length 1 | Each vector has a direction | Divide the road by its length |
+| 1.5 | A line is a point and an arrow, p + tv, and v is not 0. t is a clock | A direction is enough | The trails of two aeroplanes above the observatory |
+| 1.5 | Two lines in space meet, are parallel, are the same or are skew | Trails that cross on the map cross in the air | A table of the two flights with times and heights |
+| 1.5 | A line in the plane has an equation, and its coefficients are the normal | The parametric form is the only one | A straight path with a post at a right angle |
+| 1.5 | A plane is a point and two arrows that are not parallel, or a point and a normal | One equation is always a line | A sheet with two pens, and then a pencil that stands on it |
+| 1.5 | The distance to a plane goes along the normal, and one divides by the length of the normal | The equation gives the distance immediately | The lamp under the glass roof |
+| 1.6 | In space, two arrows that are not parallel give a third at right angles to both. The right hand chooses the side | There is only one direction at right angles | A screw that goes in and comes out |
+| 1.6 | The length is the area of the parallelogram. Parallel arrows give 0 | The product is a number | The mat of the two arrows on the table |
+| 1.6 | The order changes the sign, and brackets cannot move | A product may be turned round | Oliver turns the screw the wrong way |
+| 1.6 | The triple product is a volume with a sign. 0 means a flat box | A box needs three right angles | The crooked box |
+| 1.6 | Torque is r × F. The handle is far from the hinge | Only the force counts | Oliver pushes the door beside the hinge |
+| 1.7 | ℝⁿ is the set of lists of n numbers. The dimension counts the entries and not directions in the room | The fourth dimension is behind the sofa | An apple as five numbers |
+| 1.7 | Sum, multiple, dot product and length keep their rules, since each proof used only rules of numbers | What one cannot draw one cannot measure | The week of shopping |
+| 1.7 | The angle in ℝⁿ is defined with the cosine, and Cauchy-Schwarz permits this | An angle needs a picture | Two shopping lists and a cosine |
+| 1.7 | Units change distances. One must choose them | The nearest apple is the nearest apple | Grams and kilograms |
+| 1.7 | One linear equation in ℝⁿ gives a hyperplane | A plane has two dimensions | All shopping lists that cost 10 |
+| 1.7 | The cross product does not come along | All rules go up | Three hands and one missing thumb |
+| Workshop | The ideas of the seven tales, with lamps, an ant, a pen and a torch | | The laboratory, the puzzles and the notebook |
 
-The batons are a place (1.1), a person who comes in with a problem (Boris and Magnus, the carter), a thing (the notes of the flashes, the table), a question (the colours) and two changes in the world that nobody has explained yet (the lamp, the dry cat).
+## What changes in the draft
 
-## Who finds what
+- The draft gives the lamps the values 0 to 255. These numbers are codes for a screen and are not in proportion to the light. The tale uses dials from 0 to 10.
+- The draft uses **b** for the blue lamp and b for a weight. The tale uses numbers for the weights first.
+- The draft has no span, no dependent vectors, no Cauchy-Schwarz, no normal of a plane, no distance to a plane and no triple product. The handbook has them, and the tales have them now.
+- Two aeroplanes on lines that cross meet only if they are at the crossing at the same time.
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 1.1 | Alice | Oliver, who says that he did nothing else |
-| 1.2 | Oliver | Oliver first, who adds 1,000 and 1,000. Then Boris and Magnus, who each want to pull harder |
-| 1.3 | Alice | Oliver, who counts lamps |
-| 1.4 | Oliver | Alice, who thinks that a strong pull must help a little |
-| 1.5 | Alice sees that the lines miss each other | Oliver. The tale ends with a loss |
-| 1.6 | Oliver | Oliver and the professor, who both turn the wrong way for an hour |
-| 1.7 | Alice lays the rows, Oliver sees the tail | Nobody. The clock has run out, and they think that they have lost |
+## The door
 
-## Things that must agree
-
-- East is down the river, towards the sea. North is across. The landing is at (0, 0), the gate at (0, 100), the willow at (−50, 0) and the reeds at (50, 100), in metres. The north hill is up the river on the side of the village, where the river turns.
-- The river runs at 1 metre each second until Saturday at noon and at 3 metres after that. Oliver rows at 2 metres each second.
-- The wall stands with its feet in the water. Nobody can walk along it.
-- The gate has a round lock, and somebody has put oil on it.
-- The lamp at the gate goes on for the first time on Monday evening.
-- The old watch platform is at the end of the quay. Only from one corner of it can you see into the garden, through the one gap in a row of poplars. The statue stood in that corner until Tuesday. From then on it stands on the stone base in the middle.
-- The second lamp is beside the hedge in the garden. It shows colours for the first time on Tuesday night. The children have one yellow lantern.
-- The hundred flashes are long and short. Alice writes 1 and 0.
-- The gardener is Margaret. Nobody says her name before Chapter 14.
-- The new person of this chapter is Ivo the carter, with a donkey called Madam. He is proud of his work and says "I know my cart". He has a brother-in-law.
-- The observatory is a round white house with a green cap. It has two small windows, left and right, with a brass tube on a hinge in each. Nobody may touch the telescope or breathe on it.
-- Henry the astronomer whispers. His telescope has three legs. The large table of the professor has four, "three and a half, to be exact".
-- The lamp sends its picture on Wednesday night and again on Thursday night. Both messages begin short, short, long, short. Black buttons are long flashes and white buttons are short ones. The picture of Wednesday has 50 black places and the picture of Thursday 51. The lists are in `sums.py` of 1.7.
-- Clara has exactly 50 white buttons. One rolls into the basket of the cat on Friday and falls out of his fur on Saturday. A peppermint takes its place for a while.
-- The basket stands beside the hearth. Oliver sits with his back to it, and nobody looks into it before Saturday at about five.
-- After Thursday the lamp in the garden stays dark. The rain of Saturday night finds a hole over the shop of Edmund.
+The workshop ends with the question of Chapter 2: if we know where the mixture is, can we find out how much of each arrow went into it?

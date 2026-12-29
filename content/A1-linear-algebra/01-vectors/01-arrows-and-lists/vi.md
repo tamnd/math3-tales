@@ -1,320 +1,200 @@
 ---
 title: Con thuyền đi về đâu?
+form: 2
 ---
 
-::: riddle
-| Đêm về hỏi khẽ khu vườn,
-| đừng dùng lời nói, hãy nhường ánh đèn.
-| Xếp mười hàng một cho quen,
-| trăm điều nho nhỏ gọi tên một điều.
+Về đến Làng Mái Đỏ thì Sông Dài đã đi xa lắm rồi, nên sông thấy chẳng việc gì phải vội ở quãng cuối cùng. Nước lững lờ qua ngọn hải đăng trắng, qua bến thuyền cũ bằng gỗ, rồi hòa vào biển.
 
-*Chương 1. Con mèo ở bờ bên kia*
+Trên bến, giáo sư Abel ngồi câu. Sáng nào ông cũng ra đấy câu cá, và chưa từng làm phiền một con cá nào. Mùa hè năm ấy nhà ông có hai người khách nhỏ. Oliver nhanh nhẹn, tốt bụng, lúc nào cũng tự tin, và thường trả lời trước khi người ta hỏi xong. Alice bé hơn, chậm rãi hơn, chuyện gì chưa hiểu thì cô vẽ ra cho đến khi hiểu. Tấm bản đồ treo trong phòng làm việc của giáo sư ghi rằng vùng quê quanh làng tên là Xứ sở của những mũi tên. Ngay hôm đầu tiên hai anh em đã đi lùng khắp nơi, và tìm được mười một con gà, không có mũi tên nào.
+
+"Cả buổi sáng hai cháu đi giữa chúng đấy thôi," giáo sư bảo. "Gió là một mũi tên, dòng sông là một mũi tên nữa."
+
+Oliver không còn nghe. Cậu vừa nhìn thấy một cây sồi lớn ở bờ bên kia, đối diện thẳng với bến, và muốn sang đó ngồi dưới gốc cây. Khúc sông ấy rộng 100 mét. Mỗi giây cậu chèo được 2 mét, vậy sang sông mất 50 giây. Alice cầm đồng hồ. Cậu hướng mũi thuyền thẳng vào cây sồi, chèo đúng 50 giây, rồi bước lên bờ giữa một bụi lau, cách cây sồi 50 mét.
+
+![Hình 1. Đường Oliver định đi và đường con thuyền đã đi. Sông chảy về phía đông, tức là về bên phải hình. Suốt chuyến đi, mũi thuyền vẫn chỉ sang bờ bên kia.](figs/01-vi.svg)
+
+Trong bụi lau có một con diệc. Nó đứng co một chân, nhìn Oliver như thể cậu đến trễ một cuộc hẹn mà ngay từ đầu nó đã chẳng muốn nhận lời. Oliver xin lỗi con diệc và đánh mất một chiếc giày. Từ trên bến, Alice thấy hết. Cậu chưa về đến nơi thì cô đã làm xong một bài thơ:
+
+::: {.verse}
+**Cuộc hẹn trong bụi lau**
+
+| Cây sồi bên kia nước
+| Đứng sừng sững, thấy rồi!
+| Cứ nhằm cho thật thẳng,
+| Chèo là đến gốc sồi.
+|
+| Năm mươi giây cắm cúi,
+| Cậu gò lưng mà chèo.
+| Dòng sông không lên tiếng,
+| Lặng lẽ cuốn thuyền theo.
+|
+| Trong lau, một chú diệc
+| Co chân đứng, nghiêng đầu:
+| "Cây sồi ở đằng ấy,
+| Anh lạc đến tận đâu?"
+|
+| "Tôi đếm đủ từng nhịp!"
+| Diệc đáp: "Đủ. Nhưng không
+| Ai nhắc anh đếm cả
+| Phần đường của dòng sông."
 :::
 
-::: sofar
-**Chuyện đã qua.** Chưa có chuyện gì cả. Chỉ có một ngôi làng mái đỏ, một ngọn hải đăng trắng, và một dòng sông rộng đúng một trăm mét ở chỗ nó chảy qua những ngôi nhà cuối cùng để ra biển. Oliver và Alice về đây nghỉ hè. Hôm nay là thứ Hai đầu tiên, vừa ăn sáng xong, và mọi thứ vẫn đang yên ổn.
+Phép chia của cậu không sai, và chiếc đồng hồ cũng nói thế: 100 chia 2 bằng 50. Con thuyền đã nghe lời mái chèo. Vậy khi không ai tính sai, con thuyền đi về đâu?
+
+## Hai chuyển động cùng một lúc
+
+"Oliver không tính sai," giáo sư Abel nói. "Cháu ấy chỉ quên rằng dòng sông cũng đang đi đâu đó." Ông bẻ một cành cây nhỏ thả xuống nước. Cành cây chẳng có mái chèo nào. Vậy mà sau một giây, nó đã sang phía đông 1 mét, vì nước chảy về phía ấy và mang theo mọi thứ nằm trên mặt nước, từ cành cây, chiếc lá cho đến Oliver.
+
+Con thuyền đã có hai chuyển động cùng một lúc. Mái chèo đưa thuyền lên phía bắc, dòng sông đưa thuyền sang phía đông. Dòng nước chảy ngang đường chèo của Oliver, không đẩy cậu về phía bờ bên kia mà cũng không giữ cậu lại. Bởi vậy thời gian cậu tính vẫn đúng. Dòng sông chỉ làm thay đổi nơi cập bến.
+
+| Sau | Sang đông, nhờ dòng sông | Lên bắc, nhờ mái chèo |
+|---:|---:|---:|
+| 10 giây | 10 m | 20 m |
+| 20 giây | 20 m | 40 m |
+| 30 giây | 30 m | 60 m |
+| 40 giây | 40 m | 80 m |
+| 50 giây | 50 m | 100 m |
+
+![Hình 2. Vị trí con thuyền sau mỗi mười giây. Bước nào cũng giống bước trước, nên năm vị trí nằm trên một đường thẳng.](figs/02-vi.svg)
+
+## Hai con số trong một dấu ngoặc
+
+Alice chỉ cần xem một giây của chuyến đi, vì mọi giây khác đều giống hệt giây ấy: sang đông 1 mét, lên bắc 2 mét. Cô vẽ giây ấy thành một mũi tên. Giáo sư viết giây ấy thành một danh sách:
+
+$$\mathbf v=(1;\ 2)$$
+
+Đây là một **vector**. Hai số $1$ và $2$ là các **thành phần** của vector. Chữ $\mathbf v$ in đậm để không ai nhầm nó với một con số. Khi viết tay, và trong sách giáo khoa phổ thông, người ta đặt một mũi tên nhỏ trên đầu: $\vec v$.
+
+![Hình 3. Một giây của con thuyền, vẽ thành mũi tên và viết thành danh sách.](figs/03-vi.svg)
+
+Mũi tên và danh sách nói cùng một điều, nhưng chỉ khi mọi người đã thống nhất hai chuyện. Chuyện thứ nhất là các hướng và thứ tự của chúng. Ở đây là hướng đông trước, hướng bắc sau. Hai hướng ấy gọi là hai **trục**. Chuyện thứ hai là đơn vị. Ở đây là mét trong mỗi giây. Danh sách có thể viết nằm ngang như trong bài, hoặc dựng đứng thành cột như ở Hình 3. Thống nhất xong, mỗi mũi tên cho đúng một danh sách, và mỗi danh sách cho đúng một mũi tên. Muốn nhìn thì ta dùng mũi tên, muốn tính thì ta dùng danh sách.
+
+Oliver nghĩ hai con số thì vẫn là hai con số ấy, số nào đứng trước cũng được. Cậu viết $(2;1)$, và Alice vẽ ra xem.
+
+![Hình 4. Ba vector khác nhau. Thứ tự và dấu của các thành phần đều quan trọng.](figs/04-vi.svg)
+
+| Vector | Chuyện xảy ra trong một giây | Thời gian qua 100 m | Nơi cập bờ |
+|---|---|---:|---|
+| $(1;2)$ | Sang đông 1 m, lên bắc 2 m | 50 giây | Cách cây sồi 50 m về phía đông |
+| $(2;1)$ | Sang đông 2 m, lên bắc 1 m | 100 giây | Cách cây sồi 200 m về phía đông |
+| $(-1;2)$ | Sang tây 1 m, lên bắc 2 m | 50 giây | Cách cây sồi 50 m về phía tây |
+
+Con thuyền thứ hai qua sông thì chậm mà trôi dọc sông thì nhanh, suýt nữa ra đến biển. Ở con thuyền thứ ba, dấu trừ nghĩa là hướng ngược lại: sang tây thay vì sang đông. Vậy hai vector chỉ **bằng nhau** khi thành phần thứ nhất bằng nhau và thành phần thứ hai cũng bằng nhau.
+
+## Mũi tên không có địa chỉ
+
+Ra đến giữa sông, con thuyền vẫn làm đúng như lúc mới rời bến: mỗi giây sang đông 1 mét, lên bắc 2 mét. Mũi tên vẫn là mũi tên ấy, dù bắt đầu từ một chỗ khác. Vector cho biết đi bao xa và theo hướng nào, chứ không cho biết đi từ đâu. Vì thế ta có thể trượt mũi tên đến bất cứ chỗ nào trên giấy. Miễn là không xoay, không kéo dài, không làm ngắn, thì đó vẫn là cùng một vector.
+
+![Hình 5. Một vector vẽ ở ba chỗ. Cả ba mũi tên đều là danh sách (1; 2).](figs/05-vi.svg)
+
+**Điểm** thì khác. Điểm là một nơi, còn vector là một bước dời từ nơi này đến nơi kia. Muốn ghi mỗi nơi bằng những con số, ta còn phải thống nhất chỗ bắt đầu đo. Ở đây ta bắt đầu từ bến thuyền. Bến là điểm $(0;0)$ và được gọi là **gốc tọa độ**. Cây sồi khi ấy là điểm $(0;100)$, và không ai trượt cây sồi đi đâu được. Điểm và vector đều viết bằng hai con số, nên khi viết phải nói rõ là điểm hay vector.
+
+Làm sao tìm được bước dời từ điểm này đến điểm kia? Trên sông có một chiếc phao đỏ ở điểm $(20;30)$ và một cây cọc ở điểm $(60;50)$. Từ $20$ đến $60$ là $40$ mét về phía đông. Từ $30$ đến $50$ là $20$ mét về phía bắc. Ta lấy các số của điểm cuối trừ đi các số của điểm đầu:
+
+$$(60-20;\ 50-30)=(40;\ 20)$$
+
+![Hình 6. Từ chiếc phao đến cây cọc: lấy ngọn trừ gốc.](figs/06-vi.svg)
+
+Làm như thế với cây sồi ở $(0;100)$ và bụi lau ở $(50;100)$, ta được bước dời $(50;0)$: sang đông $50$ mét, không lên bắc chút nào. Đây chính là phần mà phép tính của Oliver còn thiếu, và phần này do một mình dòng sông làm ra.
+
+## Con thuyền đi nhanh bao nhiêu?
+
+Hai mét nhờ mái chèo, một mét nhờ dòng sông, vậy mỗi giây đi được ba mét, Oliver nghĩ. Cậu thích con số này vì nó lớn hơn con số cũ. Nhưng hai mét kia và một mét này không cùng hướng. Chúng là hai cạnh góc vuông của một tam giác vuông, còn mũi tên là cạnh huyền. Theo định lý Pythagoras, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Vậy
+
+$$\|\mathbf v\|=\sqrt{1^2+2^2}=\sqrt5\approx2{,}24$$
+
+![Hình 7. Độ dài của mũi tên là cạnh huyền của một tam giác vuông.](figs/07-vi.svg)
+
+Hai vạch đôi ở hai bên chỉ **độ dài** của vector. Sách giáo khoa phổ thông viết là $|\vec v|$. Con thuyền đi được khoảng $2{,}24$ mét mỗi giây. Trong $50$ giây, nó đi được $111{,}8$ mét, đúng bằng chiều dài đường thẳng trong Hình 1.
+
+Một con số đứng riêng như $2{,}24$ gọi là một **vô hướng**. Độ ấm của nước sông là một vô hướng, vì cái ấm không chỉ về phía nào cả. Chuyển động của con thuyền thì cần một vector.
+
+Đúng lúc ấy, một con hải âu cất cánh từ bến. Mỗi giây nó sang đông 1 mét, lên bắc 2 mét và bay cao thêm 2 mét, nên lúc nào nó cũng ở ngay phía trên con thuyền. Nó cần một danh sách ba thành phần: $(1;2;2)$. Để tính độ dài, ta dùng định lý Pythagoras hai lần. Tam giác thứ nhất nằm trên mặt nước và cho $\sqrt5$. Tam giác thứ hai dựng đứng trên cạnh huyền ấy và cao 2 mét:
+
+$$\sqrt{(\sqrt5)^2+2^2}=\sqrt{1^2+2^2+2^2}=\sqrt9=3$$
+
+![Hình 8. Con thuyền đi trên mặt nước, con hải âu bay lên phía trên thuyền. Kẻ đi được 3 mét mỗi giây là con hải âu.](figs/08-vi.svg)
+
+Vậy là trên sông có kẻ đi được 3 mét mỗi giây thật, nhưng đó là con hải âu. Tất cả các danh sách gồm hai số làm thành tập hợp $\mathbb R^2$, tất cả các danh sách gồm ba số làm thành $\mathbb R^3$. Ta cũng có thể cho con thuyền một thành phần thứ ba và viết $(1;2;0)$, vì thuyền không bay lên. Danh sách này thuộc $\mathbb R^3$, còn $(1;2)$ thuộc $\mathbb R^2$. Đó là hai danh sách khác nhau, và muốn so con thuyền với con hải âu, ta phải viết cả hai bằng những danh sách dài như nhau.
+
+## Người ta cần vector để làm gì?
+
+Người đi tìm một vật trôi trên biển cần hai mũi tên, một cho dòng nước và một cho gió. Thứ gì có độ lớn và có hướng thì viết được thành một danh sách như thế:
+
+| Thứ cần ghi lại | Thành phần thứ nhất | Thành phần thứ hai |
+|---|---|---|
+| Gió | Tốc độ sang phía đông | Tốc độ lên phía bắc |
+| Một chuyến đi bộ trong phố | Số dãy nhà sang phía đông | Số dãy nhà lên phía bắc |
+| Cú đẩy một chiếc tủ | Lực sang bên phải | Lực vào phía trong |
+
+Vậy con thuyền đi về đâu? Mỗi giây nó đi thêm $(1;2)$, nên sau $t$ giây nó ở điểm $(t;2t)$. Bến và cây sồi có cùng số thứ nhất là $0$. Muốn đến đúng cây sồi, thành phần thứ nhất của con thuyền phải bằng $0$. Oliver phải chếch mũi thuyền sang phía tây một chút, để mỗi giây mái chèo trả lại đúng một mét mà dòng sông lấy đi. Cậu sẽ cần nhiều hơn 50 giây, vì lúc ấy mái chèo phải làm hai việc.
+
+"Giá mà cháu biết về vector từ trước," Oliver nói, "thì cháu vẫn còn đủ hai chiếc giày."
+
+"Toán học có ích ở chỗ ấy," giáo sư đáp. "Nó giúp người ta tránh được một số bụi lau trong đời."
+
+## Con đường đã đi
+
+![Hình 9. Từ chiếc giày ướt đến một vector.](figs/09-vi.svg)
+
+Buổi tối, chiếc giày còn lại nằm hong bên bếp lửa. Alice mở một cuốn sổ mới và viết lên trang đầu:
+
+::: {.verse}
+**Luật của thuyền và chim**
+
+| Đông ghi trước, bắc ghi sau,
+| Đổi ngôi hai số, còn đâu thuyền mình.
+| Dấu trừ quay ngược hành trình,
+| Độ dài vẫn thế, hướng thành ngược nhau.
+| Mũi tên trượt trước, trượt sau,
+| Không xoay, không giãn thì đâu khác gì.
+| Từ đây sang đó, muốn đi,
+| Ngọn đem trừ gốc mà ghi ra đường.
+| Đo dài, cộng các bình phương,
+| Khai căn tổng ấy, tỏ tường gần xa.
 :::
 
-Oliver tính rằng chèo sang bờ bên kia mất năm mươi giây, và cậu tính đúng. Bực mình là ở chỗ ấy.
-
-Chuyện bắt đầu ở cái bến cũ cuối làng, nơi giáo sư Abel ngồi câu cá. Sáng nào ông cũng ra đây, và hiếm khi ông mang được con cá nào về nhà. Phần lớn thời gian ông ngắm dòng nước, ghi chép vào một cuốn sổ nhỏ, và làm những việc mà dân làng cho là chẳng liên quan gì đến câu cá. Con mèo đen Euclid ngồi cạnh chiếc xô không. Về chuyện này, nó cùng ý kiến với dân làng.
-
-Sáng hôm ấy có sương trên sông. Rồi nắng lên, màn sương hé ra một khoảng, và Alice nhìn thấy bờ bên kia.
-
-Cô nhìn thấy một bức tường. Tường đá xám, cao gấp đôi người lớn, chạy dọc suốt bờ sông, chân tường ngâm trong nước. Cả bức tường dài như thế chỉ có một cánh cổng, nằm đúng đối diện bến thuyền. Sau những chấn song có cái gì đó màu xanh lam.
-
-"Hoa diên vĩ," Alice nói. "Có một khu vườn. Vườn của ai thế ạ?"
-
-"Ông câu cá ở đây ba mươi năm rồi," giáo sư nói, "mà chưa bao giờ thấy cánh cổng ấy mở."
-
-Đáng lẽ không ai nên nói một câu như thế với Oliver vào ngày thứ Hai đầu tiên của mùa hè. Cậu đã đang cởi dây thuyền rồi.
-
-"Sông rộng một trăm mét," cậu nói. "Mỗi giây anh chèo được hai mét. Vậy là năm mươi giây. Anh cứ hướng mũi thuyền thẳng sang bờ kia, đến giây thứ năm mươi thì anh ở ngay cổng và nhìn vào trong. Alice, em cầm đồng hồ nhé."
-
-"Anh có chắc là..."
-
-"Năm mươi," Oliver nói.
-
-Euclid không thích nước. Vậy mà nó đứng dậy, bước xuống thuyền và ngồi vào mũi thuyền, hệt như một vị khách đã mua vé.
-
-![Hình 1. Thứ Hai đầu tiên, vừa ăn sáng xong. Cánh cổng nằm đúng đối diện bến thuyền.](figs/1-gate.svg)
-
-## Năm mươi giây
-
-Alice vừa ăn xong một quả táo. Cô thả cái lõi xuống nước ngay cạnh thuyền, và tiếng "tõm" có nghĩa là bắt đầu.
-
-Người chèo thuyền ngồi quay lưng về phía mình đang tới. Cho nên cái Oliver nhìn thấy là bến thuyền, với Alice và giáo sư đứng trên đó, và hai người nhỏ dần đi, đúng như phải thế. Chỉ có một điều làm cậu ngạc nhiên. Hình như Alice đang bỏ đi, dọc theo bờ, về phía thượng lưu. Cậu nghĩ làm thế giữa lúc người ta đang thí nghiệm thì thật bất lịch sự.
-
-Alice không hề nhấc chân.
-
-"Năm mươi!" cô hô.
-
-Đúng lúc ấy, thuyền đâm vào cái gì đó kêu sột soạt. Oliver quay lại. Cậu đang ở giữa bụi lau, lau ngập đến khuỷu tay. Cánh cổng cách đó năm mươi mét, về phía thượng lưu.
-
-"Anh tính sai rồi!" Alice gọi với sang. Cô cười đến nỗi câu ấy mất một lúc mới qua được sông.
-
-"Không thể nào! Một trăm chia hai bằng năm mươi! Và đúng năm mươi giây là anh ở đây!"
-
-"Nhưng anh có ở *kia* đâu!"
-
-Cả hai đều nói đúng, nên chẳng ai dừng lại được.
-
-Không ai đi bộ được dọc một bức tường có chân ngâm trong nước. Oliver đành chèo về. Cậu lại hướng mũi thuyền thẳng sang bờ, và sau năm mươi giây nữa thì trèo lên bờ phía làng, cách bến một trăm mét về phía hạ lưu, rồi cầm dây kéo thuyền về. Euclid vẫn ngồi nguyên chỗ của nó.
-
-"Phép tính của cháu có gì sai không ạ?" Oliver hỏi.
-
-"Không sai chút nào," giáo sư nói. "Suốt lúc ấy cháu làm gì?"
-
-"Cháu chèo về hướng bắc."
-
-"Còn gì nữa không?"
-
-"Không còn gì nữa ạ."
-
-Giáo sư mở sổ. Ông thích ghi lại những điều mà người ta nói một cách chắc chắn. *Oliver không làm gì khác nữa*, ông viết.
-
-## Cái lõi táo
-
-"Vậy thì cháu sẽ chèo nhanh hơn," Oliver nói. "Nhanh hơn thì có ít thời gian hơn để mọi thứ trục trặc."
-
-Kế hoạch ấy không dở. Cậu chèo như chưa từng chèo bao giờ, mỗi giây hai mét rưỡi, và sang đến nơi sau bốn mươi giây. Cậu lại ở trong bụi lau. Lần này cánh cổng cách cậu bốn mươi mét.
-
-Nhưng trên bến đã xảy ra một chuyện khác. Mỗi lần thí nghiệm tốn một quả táo, nên Alice đã ăn quả thứ hai và thả cái lõi thứ hai xuống nước. Lần này giáo sư giữ đồng hồ, còn cô không có việc gì ngoài việc nhìn.
-
-"Ông nhìn cái lõi táo của cháu kìa," cô nói. "Nó có biết chèo đâu. Nó chẳng có kế hoạch gì cả. Thế mà nó ở đúng đối diện anh Oliver."
-
-Giáo sư nhìn theo. Cái lõi táo đang bập bềnh gần bờ phía làng, cách bến bốn mươi mét về phía hạ lưu. Ở bờ bên kia, cũng bốn mươi mét về phía hạ lưu, có người đang vật lộn với bụi lau.
-
-"Thế lúc bạn ấy ở giữa sông thì sao?" ông hỏi.
-
-"Lúc ấy nó cũng ở đối diện. *Lúc nào* nó cũng ở đối diện."
-
-Khi Oliver về đến nơi, giáo sư đặt cần câu sang một bên. Ông vạch hai đường dài trên cát ướt, mỗi đường là một bờ sông, và đặt một hòn sỏi vào chỗ bến thuyền. Rồi ông chìa cái que ra, không đưa cho riêng ai. Alice cầm lấy.
-
-Họ thả một cái lõi táo nữa để đo. Mỗi giây nó trôi được một mét. Thế là Alice quay lại chuyến đi đầu tiên, vẽ cái lõi táo và con thuyền sau mười giây: lõi táo trôi xuống mười mét, còn thuyền cũng xuống đúng từng ấy và sang ngang hai mươi mét. Cô làm như thế cho hai mươi giây, ba mươi, bốn mươi và năm mươi giây.
-
-![Hình 2. Chuyến đi đầu tiên, dưới mắt một con hải âu. Con thuyền lúc nào cũng ở đúng đối diện lõi táo, và những vị trí của nó nằm trên một đường thẳng.](figs/2-seconds.svg)
-
-Những dấu chéo của con thuyền xếp thành một hàng thẳng như kẻ. Chúng bắt đầu ở hòn sỏi và kết thúc trong bụi lau.
-
-Oliver nhìn chúng một lúc.
-
-"Vậy là cháu có làm một việc khác," cậu nói chậm rãi. "Cháu chèo về hướng bắc, và cháu cũng đi về hướng đông. Dòng sông đưa cháu đi mà cháu chẳng hề thấy gì."
-
-"Anh đã chèo hết cả chiều rộng rồi," Alice nói. "Năm mươi giây của anh không có gì sai cả. Chỉ là dòng sông cũng làm việc năm mươi giây của nó, cùng một lúc."
-
-"Và nếu anh chèo nhanh hơn thì nó chỉ có ít thời gian hơn thôi. Lúc nào nó cũng có một ít." Cậu nghĩ thêm. "Dù mỗi giây chèo mười mét, anh vẫn trượt."
-
-"Trượt mười mét," Alice nói.
-
-Giáo sư lật lại một trang trong cuốn sổ và gạch đi mấy chữ *không làm gì khác nữa*.
-
-## Hai con số đúng thứ tự
-
-"Cháu viết ra đi," ông nói, "sao cho khi thủy triều đã xóa hết mặt cát này, ông vẫn còn đọc được."
-
-Oliver viết: *100 và 50*.
-
-Giáo sư đưa cuốn sổ lại gần mắt, rồi lại đưa ra xa. "Một trăm mét về hướng đông," ông đọc, "và năm mươi mét về hướng bắc. Vậy là cháu đang ngồi giữa sông, và đường về nhà còn xa lắm."
-
-"Ngược lại chứ ạ! Hướng đông là năm mươi!"
-
-"Số nào đứng trước cũng được. Ông chỉ cần ngày mai nó vẫn đứng trước."
-
-Thế là họ thống nhất với nhau. Đông viết trước, bắc viết sau. Cả chuyến đi, Oliver viết là $(50,100)$. Một giây, cậu viết là $(1,2)$. Và vì giây nào cũng giống giây nào, cả chuyến đi chẳng qua là một giây ấy lặp lại năm mươi lần:
-
-$$(50,100)=50\cdot(1,2)$$
-
-Alice không viết gì. Cô vẽ một mũi tên dài đi qua tất cả những dấu chéo của mình, từ hòn sỏi đến bụi lau.
-
-"Nếu sáng nay cháu biết về những mũi tên này," Oliver nói, vừa nói vừa rút một mẩu lau ra khỏi cổ áo, "thì cháu đã không phải trèo qua bụi lau."
-
-"Đó là một trong những lợi ích khi học toán," giáo sư đáp. "Nó giúp người ta tránh được một số bụi lau trong cuộc đời."
-
-## Chiếc que trên cát
-
-"Nhưng anh vẫn chưa đến được cổng," Oliver nói. "Mũi tên này đi đến bụi lau. Nó cứ đi đến đấy thôi."
-
-Alice đang ngồi xổm trước hình vẽ. Cô đã tìm được một thanh gỗ trôi thẳng thớm, dài vừa đúng bằng mũi tên, và đặt nó nằm đè lên trên.
-
-"Danh sách của anh nói gì?" cô hỏi. "Anh đọc em nghe."
-
-"Năm mươi về đông và một trăm về bắc."
-
-"Tính từ đâu?"
-
-Oliver mở miệng định nói. Cậu nhìn hai con số. Rồi cậu ngậm miệng lại.
-
-"Nó không nói," Alice bảo. "Chẳng có chỗ nào nói cả."
-
-Cô đặt mỗi ngón tay vào một đầu thanh gỗ và đẩy nó trượt ngang trên cát, thật chậm, để nó không bị xoay. Cô dừng lại khi đầu mũi tên chạm vào cánh cổng. Vẫn là năm mươi về đông và một trăm về bắc. Rồi cả ba người cùng cúi xuống xem đầu kia nằm ở đâu.
-
-Nó nằm trên bờ phía làng, cách hòn sỏi năm mươi mét về phía thượng lưu.
-
-"Chỗ cây liễu," Oliver nói.
-
-![Hình 3. Cùng một mũi tên, vẽ hai lần. Hai con số của nó vẫn như cũ, chỉ có chỗ bắt đầu là khác.](figs/3-slide.svg)
-
-Bạn có tìm ra cây liễu không? Ở đây dòng sông có thể chảy nhanh hơn, và bạn cũng có thể chèo nhanh hơn.
-
-::: {.play #ferry}
-![](figs/play-still.svg)
-
-**Bến thuyền cũ.** Chọn chỗ cho thuyền xuất phát, rồi chèo. Mũi thuyền lúc nào cũng hướng thẳng sang bờ kia. Đích đến là cánh cổng. Trên giấy, bạn dùng giấy kẻ ô, mỗi ô là mười mét. Một người ra đề: sông chảy nhanh bao nhiêu, thuyền chèo nhanh bao nhiêu. Người kia đặt ngón tay vào chỗ xuất phát trước khi ai kịp tính. Sau đó vẽ từng giây một, hoặc mỗi lần mười giây.
-:::
-
-## Bức tường và cánh cổng
-
-Họ kéo thuyền ngược lên chỗ cây liễu. Lần này Alice cũng đi, vì thanh gỗ là của cô. Giáo sư ở lại với chiếc đồng hồ, còn Euclid thì nãy giờ có chịu xuống đâu.
-
-Oliver hướng mũi thuyền thẳng sang bờ, và đó mới là chỗ khó chịu nhất. Đối diện cây liễu không hề có cổng. Chẳng có gì ngoài đá xám.
-
-"Sai rồi," cậu nói. "Anh cảm thấy là sai. Anh đang chèo vào một bức tường."
-
-"Anh cứ chèo vào nó đi," Alice nói. Cô ngồi ở đuôi thuyền nên nhìn thấy phía trước. Bức tường gần lại, và vừa gần lại, nó vừa lặng lẽ trượt sang bên trái.
-
-"Ba mươi," cô đếm. "Bốn mươi. Anh đừng quay lại."
-
-Đến năm mươi, mũi thuyền chạm vào sắt.
-
-Cánh cổng cao, cũ và gỉ đỏ, trừ ổ khóa. Ổ khóa hình tròn, và có người đã tra dầu cho nó. Sau những chấn song, một lối đi trắng chạy lên giữa những bụi diên vĩ. Có đến mấy trăm bông, xanh như mực, mà chẳng thấy một bóng người. Lối đi vòng ra sau một hàng giậu, và từ đó trở đi thì không nhìn thấy gì nữa.
-
-"Có ai không ạ?" Alice gọi.
-
-Một con ong bay ra, rồi lại bay vào.
-
-Oliver lắc chấn song. Alice tìm xem có chuông không. Trong lúc hai người đang bận như thế, Euclid đứng dậy ở mũi thuyền, duỗi hai chân trước, duỗi hai chân sau, bước lên bậc đá và đi vào giữa hai chấn song, cứ như thể khoảng trống ấy được chừa sẵn cho nó. Nó đi lên lối nhỏ, đuôi dựng đứng. Đến hàng giậu, nó không ngoái lại. Rồi lối đi trống không.
-
-![Hình 4. Một cánh cổng có thể khóa với người này mà không khóa với người khác.](figs/4-inside.svg)
-
-"Đói là nó về ngay ấy mà," Oliver nói.
-
-Họ đợi cho đến khi chuông bên làng điểm mười hai tiếng. Nó không về.
+Cô chưa viết xong câu cuối thì ngoài quảng trường có tiếng quát. Hai người khổng lồ đang cùng kéo một bức tượng. Mỗi người kéo với một lực 1.000, và họ cãi nhau xem 1.000 với 1.000 là bao nhiêu. Đáng lẽ phải là 2.000. Nhưng cộng hai mũi tên thì được gì?
 
 ## Bí mật toán học
 
-Chọn hai hướng, ở đây là đông và bắc, và luôn gọi tên chúng theo cùng một thứ tự. Khi ấy một **vector** là một danh sách các con số, chẳng hạn $(50,100)$. Mỗi con số trong đó gọi là một **thành phần**. Bạn có thể vẽ vector thành một mũi tên: đi về đông chừng này, đi về bắc chừng này. Mũi tên có độ dài và có hướng, nhưng không có chỗ ở của riêng mình. Bạn muốn nó bắt đầu ở đâu cũng được.
+> Một **vector** trong $\mathbb R^2$ là một danh sách $\mathbf v=(v_1;v_2)$ gồm hai số thực theo thứ tự cố định. Một vector trong $\mathbb R^3$ là một danh sách $\mathbf v=(v_1;v_2;v_3)$ gồm ba số thực. Các số ấy là **thành phần** của vector.
+>
+> **Bằng nhau:** $\mathbf v=\mathbf w$ khi và chỉ khi $v_1=w_1$ và $v_2=w_2$, còn trong $\mathbb R^3$ thì thêm $v_3=w_3$.
+>
+> **Bước dời từ điểm này đến điểm kia:** nếu $P=(p_1;p_2)$ và $Q=(q_1;q_2)$ thì $\overrightarrow{PQ}=(q_1-p_1;\ q_2-p_2)$.
+>
+> **Độ dài:** $\|\mathbf v\|=\sqrt{v_1^2+v_2^2}$ trong $\mathbb R^2$, và $\|\mathbf v\|=\sqrt{v_1^2+v_2^2+v_3^2}$ trong $\mathbb R^3$.
 
-Một địa điểm trên bản đồ cũng có hai con số, tính từ bến thuyền. Đây là chỗ nên cẩn thận.
+Ký hiệu $\mathbb R$ chỉ tập hợp số thực, tức là mọi số trên trục số. Số $2$ nhỏ trong $\mathbb R^2$ cho biết mỗi danh sách có bao nhiêu số. Số nhỏ trong $v_1$ chỉ là số thứ tự: $v_1$ là thành phần thứ nhất, $v_2$ là thành phần thứ hai. Ký hiệu $\overrightarrow{PQ}$ là mũi tên có gốc ở $P$ và ngọn ở $Q$.
 
-| Cái gì | Danh sách của nó | Danh sách ấy nói gì |
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Cánh cổng | $(0,100)$ | Nó ở đây |
-| Cây liễu | $(-50,0)$ | Nó ở đây |
-| Bụi lau | $(50,100)$ | Nó ở đây |
-| Năm mươi giây trên thuyền | $(50,100)$ | Hãy đi như thế này, dù bạn đang đứng ở đâu |
+| Vector | Một giây của con thuyền: sang đông 1, lên bắc 2 | Nói cả độ lớn lẫn hướng cùng một lúc |
+| Thứ tự các thành phần | Ba con thuyền ở Hình 4 | Đổi mũi tên thành số và ngược lại |
+| Vector bằng nhau | Cùng một mũi tên ở ba chỗ trên sông | Trượt mũi tên đến chỗ cần dùng |
+| Ngọn trừ gốc | Mũi tên từ chiếc phao đến cây cọc | Tìm bước dời giữa hai nơi |
+| Độ dài | Cạnh huyền của tam giác có hai cạnh 1 và 2 | Biết xa bao nhiêu, nhanh bao nhiêu |
+| $\mathbb R^2$ và $\mathbb R^3$ | Con thuyền trên mặt nước, con hải âu phía trên | Biết danh sách cần mấy con số |
 
-Hai dòng cuối có cùng những con số, nhưng không nói cùng một điều. Một bên là một chỗ, bên kia là một cách đi. Hai bên chỉ gặp nhau khi bạn xuất phát từ bến thuyền.
+## Thử nghĩ xem
 
-Biết hai địa điểm thì tìm được mũi tên đi từ chỗ này đến chỗ kia. Lấy chỗ kết thúc trừ đi chỗ bắt đầu, thành phần nào trừ thành phần nấy. Từ cây liễu đến cánh cổng thì được
+1. Giả sử Oliver chèo nhanh gấp đôi, mỗi giây 4 mét, và vẫn hướng mũi thuyền thẳng vào cây sồi. Cậu có đến được cây sồi không?
+2. Alice và Oliver đứng ở hai đầu bến, và cả hai cùng thực hiện bước dời $(3;1)$. Họ có đến cùng một điểm không? Hai bước dời ấy có phải là một không?
+3. Một người bạn của giáo sư ghi hướng bắc trước, hướng đông sau, nên viết con thuyền của chúng ta là $(2;1)$. Ông ấy có sai không?
 
-$$(0,100)-(-50,0)=(50,100)$$
-
-và đó đúng là mũi tên mà con thuyền làm được.
-
-"Thế lúc ấy cháu đi nhanh bao nhiêu?" Oliver hỏi. "Hai mét của cháu, một mét của dòng sông. Vậy là mỗi giây ba mét."
-
-Không phải. Hai phần ấy vuông góc với nhau, nên ở đây phải hỏi định lý Pythagoras: mỗi giây con thuyền đi được $\sqrt{1^2+2^2}=\sqrt5$ mét, khoảng $2{,}24$. Có những thứ, như cân nặng của một con cá, chỉ là một con số, và cứ thế mà cộng. Thứ nào còn có cả hướng thì cần một danh sách. Cộng hai danh sách như thế nào, đó là truyện sau.
-
-## Thử tại nhà: dòng sông bằng giấy
-
-Đặt một dải giấy lên bàn và đặt một cây thước vắt ngang qua nó. Một người kẻ bút chì dọc theo mép thước, chậm và đều tay. Cùng lúc ấy, người kia kéo dải giấy sang bên trái, cũng thật đều. Cây thước phải đứng yên. Bút chì đi thẳng ngang qua. Trên giấy hiện ra cái gì?
-
-![Hình 5. Bút chì đi thẳng ngang qua, còn đường kẻ trên giấy thì ngả sang phải.](figs/5-paper.svg)
-
-Một đường xiên, giống những dấu chéo của Alice. Tờ giấy là mặt đất với hai bờ sông, còn cây thước là dòng nước mang con thuyền đi. Nếu đường kẻ bị cong, nghĩa là có người đã đổi tốc độ.
-
-## Câu đố
-
-1. Trong chuyến đầu tiên, có lúc con thuyền ở đúng chỗ $(20,40)$. Khi ấy đã qua bao nhiêu giây? Đúng lúc đó, Oliver ngừng tay mười giây để gãi mũi, rồi lại chèo như cũ. Cậu sẽ cập bờ ở đâu?
-2. Sau bữa trưa, cậu xuất phát từ cánh cổng và chèo thẳng về bờ phía làng, mỗi giây hai mét. Cậu cập bờ ở đâu? Con thuyền đã đi theo mũi tên nào, và mũi tên từ chỗ cập bờ về bến là mũi tên nào?
-3. Nếu không hướng mũi thuyền thẳng sang bờ kia, Oliver có thể xuất phát từ bến mà vẫn đến được cánh cổng không? Cậu phải hướng mũi thuyền về đâu để dòng sông lấy lại đúng bằng phần cậu bỏ ra?
-
-::: answers
-**1.** Hai mươi giây, vì $20\cdot(1,2)=(20,40)$. Trong lúc cậu gãi mũi, chỉ có dòng sông làm việc, và nó đưa cậu đến $(30,40)$. Sáu mươi mét còn lại mất ba mươi giây nữa, nên cậu cập bờ ở $(60,100)$, xa hơn trước mười mét. **2.** Con thuyền đi theo mũi tên $(50,-100)$. Từ $(0,100)$, mũi tên ấy kết thúc ở $(50,0)$, cách bến năm mươi mét về phía hạ lưu. Từ đó về bến là mũi tên $(0,0)-(50,0)=(-50,0)$, và đoạn này thì phải đi bộ. **3.** Được. Cậu phải chếch mũi thuyền về phía thượng lưu sao cho trong hai mét mỗi giây có một mét đi về hướng tây. Như thế là lệch 30 độ so với hướng thẳng sang bờ. Khi ấy theo chiều đông tây, dòng sông và mái chèo triệt tiêu nhau, còn lại $\sqrt3$, khoảng $1{,}73$ mét mỗi giây, để qua sông. Chuyến đi mất chừng 58 giây.
+::: {.answers}
+**Lời giải.** 1. Không, nhưng cậu cập bờ gần cây sồi hơn. Sang sông mất 25 giây, và trong thời gian đó dòng sông đưa cậu sang đông 25 mét. Chừng nào thành phần thứ nhất còn khác $0$ thì cậu còn lệch khỏi cây sồi. 2. Họ đến hai điểm khác nhau, vì bắt đầu từ hai điểm khác nhau. Bước dời thì là cùng một vector, vì cả hai thành phần đều bằng nhau. 3. Không. Ông ấy thống nhất thứ tự hai trục theo cách khác, và danh sách của ông đúng theo cách ấy. Nhưng ông phải nói cho ta biết, nếu không ta sẽ vẽ một con thuyền cập bờ cách cây sồi 200 mét.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Sông thật chảy ở giữa dòng nhanh hơn ở gần bờ, nên những dấu chéo của Alice sẽ nằm trên một đường cong. Thuyền thật cần vài giây mới đạt hết tốc độ, và chẳng ai chèo được đều đặn mỗi giây hai mét, kể cả Oliver. Vả lại, muốn đến một cánh cổng thì phần lớn mọi người sẽ hướng mũi thuyền vào cổng và cứ thế chỉnh dần. Trên dòng sông này, một con thuyền như vậy cũng đến nơi, nhưng nó vẽ một đường cong trên bản đồ, và mất khoảng 67 giây.
+**Kẻ mang đi.** Chữ "vector" bắt nguồn từ một động từ Latin nghĩa là "mang, chở". Chữ "vehicle", nghĩa là xe cộ trong tiếng Anh, cũng từ đó mà ra. Năm 1704, từ điển *Lexicon Technicum* của John Harris dùng chữ này trong thiên văn: đó là đường nối mà nhờ nó, hành tinh trông như được mang đi vòng quanh tâm. William Rowan Hamilton cho chữ ấy một đời sống mới trong toán học. Hai chữ "vector" và "scalar" (vô hướng) có trong bài viết về quaternion mà ông trình bày ở Viện Hàn lâm Hoàng gia Ireland tháng 11 năm 1844. Cái tên ấy rất hợp với dòng sông của chúng ta: mỗi giây, mũi tên $(1;2)$ lại mang Oliver từ điểm này sang điểm kế tiếp.
 
-## Trên bến tàu
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (V)", MacTutor, Đại học St Andrews.*
 
-Họ chèo về mà không có nó. Chẳng ai phải hỏi thuyền sẽ cập vào đâu. Đó là chỗ cách bến năm mươi mét về phía hạ lưu, và đúng chỗ ấy, một người nhỏ thó có giọng nói rất to đang đóng một tấm biển lên cột. Đó là bà Sorrel, trưởng bến cảng.
-
-*CẤM THUYỀN CHÈO*, tấm biển viết, *TỪ TRƯA THỨ BẢY ĐẾN HẾT NGÀY CUỐI CÙNG CỦA MÙA HÈ.*
-
-"Trưa thứ Bảy, nhà máy xay mở cửa cống," bà nói. "Từ lúc đó, sông chảy mỗi giây ba mét."
-
-"Vậy thì chỉ cần xuất phát lùi lên một trăm năm mươi mét," Oliver nói, vì hôm nay cậu vừa học được một điều.
-
-"Biển của bác không ghi là tính từ đâu," bà Sorrel nói. "Nó ghi là cấm."
-
-Chuyện là thế. Họ có thời gian đến trưa thứ Bảy để đưa một con mèo ra khỏi một khu vườn. Họ không có chìa khóa, còn con mèo thì xem chừng chẳng bận tâm.
-
-Buổi tối, họ ngồi trên bến với giáo sư. Không ai nhắc đến chỗ trống bên cạnh chiếc xô. Trên đường về, Alice đã đặt mấy câu để đếm nhịp chèo, vì sáng mai họ định mang một con cá sang, và sẽ có người phải dùng cả hai tay để giữ cá.
-
-::: verse
-| Nước trôi một, mái chèo hai,
-| năm mươi nhịp đếm là ngoài bến sông.
-| Lệch xuôi năm chục? Ngược dòng,
-| lùi lên năm chục là xong chuyến chèo.
-:::
-
-"Nhưng trước hết ông phải câu được cá đã," Oliver nói với giáo sư.
-
-Giáo sư nhìn vào chiếc xô và không nói gì.
-
-Trời đã gần tối hẳn. Bức tường bên kia chỉ còn là một vệt đen. Alice vẫn đang nhìn về phía ấy, nên cô là người trông thấy trước.
-
-"Có ánh đèn," cô nói.
-
-Nó ở ngay cánh cổng, nhỏ và vàng. Nó tắt. Nó lại sáng. Nó tắt, lần này tắt một lúc lâu, rồi lại sáng.
-
-"Bên ấy làm gì có ai," Oliver nói. "Giáo sư bảo thế mà. Ba mươi năm."
-
-"Ông chỉ bảo là chưa thấy cánh cổng mở," giáo sư nói.
-
-"Euclid có biết thắp đèn không ạ?"
-
-"Nó chưa nhắc đến chuyện ấy bao giờ."
-
-"Mình phải nhìn được qua bức tường kia," Alice nói. "Không có chỗ nào đủ cao sao ạ?"
-
-"Có một chỗ," giáo sư nói. Ông bắt đầu thu cần câu. "Ở cuối bến cảng. Có lần ông đã đo rồi. Nhưng ở đó đang có người đứng."
-
-"Thì mình nhờ người ấy tránh ra."
-
-"Các cháu cứ thử xem. Ông ấy đứng đó lâu lắm rồi, mà lại bằng đá."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Kẻ mang đi**
-
-Chữ *vector* đến từ tiếng Latin *vehere*, nghĩa là chở, mang đi, cùng họ với chữ *vehicle* (xe cộ) trong tiếng Anh. Các nhà thiên văn dùng nó trước tiên. Năm 1704, một cuốn từ điển của J. Harris giải thích đó là đường nối từ một hành tinh đến tâm quỹ đạo của nó, bởi vì hành tinh dường như được chính đường ấy mang đi vòng quanh tâm. Ngày 11 tháng 11 năm 1844, trong một bài gửi Viện Hàn lâm Hoàng gia Ireland, William Rowan Hamilton cho chữ ấy nghĩa mới. Ông thích họ từ này đến mức về sau đặt thêm *vehend*, *vectum* và *provector*. Cuối cùng chỉ có kẻ mang đi là ở lại.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ V, MacTutor.*
-:::
-
-::: card
-**Có thật đấy · 28.800 cái lõi táo**
-
-Ngày 10 tháng 1 năm 1992, một thùng hàng rơi xuống giữa Thái Bình Dương. Trong đó có 28.800 món đồ chơi thả bồn tắm: rùa, vịt, hải ly và ếch. Chúng không biết chèo. Vài tháng sau, hàng trăm con dạt vào bờ gần Sitka ở Alaska, cách đó 2.200 dặm, tức khoảng 3.500 km. Những người nhặt được chúng ghi lại nơi và lúc tìm thấy. Curtis Ebbesmeyer và Jim Ingraham đem đối chiếu với một mô hình máy tính về các dòng hải lưu. Nhiều con cứ đi vòng quanh phía bắc đại dương hết lượt này đến lượt khác, mỗi vòng khoảng ba năm.
+**Những con vịt không biết chèo.** Ngày 10 tháng 1 năm 1992, một thùng hàng chứa 28.800 con rùa, vịt, hải ly và ếch bằng nhựa rơi xuống giữa Thái Bình Dương. Tháng 8 và tháng 9 năm ấy, hàng trăm con dạt vào bờ gần Sitka, bang Alaska, sau khi trôi 2.200 dặm, tức khoảng 3.500 kilômét. Curtis Ebbesmeyer thu thập tin báo của những người nhặt được chúng trên bãi biển. Một mô hình máy tính về các dòng hải lưu cho kết quả khớp với những nơi ấy. Đồ chơi không có mái chèo, nên chúng chỉ cho thấy chuyển động thứ hai trong truyện này, chuyển động của dòng nước.
 
 *Nguồn: C. C. Ebbesmeyer, "Beachcombing Science from Bath Toys", Beachcombers' Alert.*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Hai người khổng lồ kéo dây*, nơi một với một không thành hai.
-
-**Quay lại:** Trước truyện này chưa có truyện nào. Nếu muốn tập đi trên một tấm bản đồ có cả những số dưới không, bạn hãy xuống căn hầm của tập S10.
-
-**Bưu thiếp từ ga S23** (Vector và số phức): *"Oliver thân mến, ở đây chúng tôi viết mũi tên của cháu thành một con số, $50+100i$. Khi ấy nó làm được một việc mà danh sách khó làm hơn: quay. Edmund & Sons, chi nhánh bến cảng."*
-
-**Bưu thiếp từ ga G8** (Hình học Riemann): *"Alice thân mến, may mà bãi cát của cháu phẳng. Trên quả địa cầu, có thể đẩy một mũi tên đi hết một vòng tam giác mà không hề xoay nó, vậy mà lúc về nó lại chỉ sang hướng khác. Edmund & Sons, chi nhánh miền núi."*
-
-**Trong Math3 Handbook:** A1, mục 1.1, định nghĩa `def:vector`.
-:::
