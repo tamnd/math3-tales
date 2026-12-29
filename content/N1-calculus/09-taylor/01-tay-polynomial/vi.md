@@ -12,7 +12,7 @@ title: Cả đường cong từ một điểm
 :::
 
 ::: sofar
-**Chuyện đã qua.** Vụ án đã khép lại. Oliver nộp mười hai cu-ron, vì hai mươi bảy ki-lô-mét một giờ và vì đã nói thật, và bây giờ túi tiền rỗng không. Cổng đã mở, bột mì đã vào, và thị trấn sau cổng tên là Sắp Đến. Hôm nay là Chủ nhật. Lò của ông thợ bánh cháy không nghỉ từ trưa hôm qua, vì cả một thị trấn đang đói. Trong túi áo Oliver có một góc của bức chân dung chuyến đi hôm nọ. Bác thư ký bảo chỉ cần một góc thôi, và người sao chép thì ở ngay trên tiệm bánh.
+**Chuyện đã qua.** Vụ án đã khép lại. Oliver nộp mười hai xu, vì hai mươi bảy ki-lô-mét một giờ và vì đã nói thật, và bây giờ túi tiền rỗng không. Cổng đã mở, bột mì đã vào, và thị trấn sau cổng tên là Sắp Đến. Hôm nay là Chủ nhật. Lò của ông thợ bánh cháy không nghỉ từ trưa hôm qua, vì cả một thị trấn đang đói. Trong túi áo Oliver có một góc của bức chân dung chuyến đi hôm nọ. Bác thư ký bảo chỉ cần một góc thôi, và người sao chép thì ở ngay trên tiệm bánh.
 :::
 
 Dưới tên thị trấn còn một dòng nữa, mà chỉ đứng ở trong mới đọc được.

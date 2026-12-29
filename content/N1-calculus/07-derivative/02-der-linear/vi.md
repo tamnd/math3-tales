@@ -44,7 +44,7 @@ Oliver đếm xem cái que nói gì. Sang phải một tấc thì lên một t�
 
 Có tiếng gõ cửa. Ngoài cửa là ông Edmund, hôm nay ông mang một cái hộp đen đựng ba tấm kính tròn. *Edmund & Sons*, trên nắp viết thế, *mắt tốt hơn, tính theo nửa giờ*.
 
-"Một tấm làm mọi thứ to gấp mười," ông nói, "một tấm gấp trăm, và một tấm gấp nghìn. Hai cu-ron. Kính càng mạnh thì cậu thấy càng ít."
+"Một tấm làm mọi thứ to gấp mười," ông nói, "một tấm gấp trăm, và một tấm gấp nghìn. Hai xu. Kính càng mạnh thì cậu thấy càng ít."
 
 "Càng *ít* ạ?" Oliver hỏi.
 

@@ -83,7 +83,7 @@ Alice đi dọc tấm ván. Hai vạch đầu gần nhau đến nỗi một chi�
 
 Ở xứ này, cần thế thì không bao giờ phải đợi lâu. Một người đang lội tuyết đi lên, và người ấy kêu tích tắc. *Edmund & Sons*, trên khay viết thế, *đồng hồ bấm giờ tính theo nửa giờ*.
 
-"Hai cu-ron cho mỗi nửa giờ đã bắt đầu," ông Edmund nói. "Đây là cái tốt nhất của chúng tôi. Nó chỉ đến một phần mười giây."
+"Hai xu cho mỗi nửa giờ đã bắt đầu," ông Edmund nói. "Đây là cái tốt nhất của chúng tôi. Nó chỉ đến một phần mười giây."
 
 Oliver quỳ xuống chỗ bánh xe trước kia đứng và đặt bàn tay lên tấm ván, chừa ra đúng một tấc. Cậu chỉ bấm giờ lúc nút bấc đi qua tấc ấy. Mười xăng-ti-mét, ngay tại chỗ. Bác thợ xay kéo cần rồi đếm, nút bấc lao tới, và cậu bấm hai cái, nhanh hết sức mình.
 
@@ -95,7 +95,7 @@ Cậu làm lại. Lần này nó chỉ *0,1*, tức là mỗi giây một mét, 
 
 "Nó chậm quá," Oliver nói. "Cái đồng hồ ấy."
 
-"Chúng tôi có cái bằng đồng chỉ đến một phần trăm," ông Edmund nói. "Bốn cu-ron."
+"Chúng tôi có cái bằng đồng chỉ đến một phần trăm," ông Edmund nói. "Bốn xu."
 
 "Thế thì cháu lấy một xăng-ti-mét," Oliver nói, "và nó lại chỉ không. Rồi cháu cần phần nghìn. Và một ngón tay gầy hơn." Cậu ngồi bệt xuống gót chân. "Mà trong *một khoảnh khắc* thì nút bấc làm gì? Nó chẳng đi đâu cả. Không mất thời gian, không được quãng đường nào. Không mét trong không giây. Không chia cho không là mấy?"
 

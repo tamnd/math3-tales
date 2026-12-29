@@ -40,21 +40,21 @@ Tales.start('wheel-and-finger', (box, lang) => {
   function go(n) {
     k = (n + rounds.length) % rounds.length; i = 0; bad = null; shown = false; say.textContent = '';
     const { a, e, boots } = q(), r = vi ? `Lượt ${k + 1}. ` : `Round ${k + 1}. `;
-    ask.textContent = r + (boots ? (vi ? `Tiền ủng ở phút ${a}. Alice nói: "Lệch chưa đến một cu-ron." Được sớm hay trễ mấy phút?` : `The bill for the boots at ${a} minutes. Alice says: "By less than one crown." How many minutes earlier or later may it be?`)
+    ask.textContent = r + (boots ? (vi ? `Tiền ủng ở phút ${a}. Alice nói: "Lệch chưa đến một xu." Được sớm hay trễ mấy phút?` : `The bill for the boots at ${a} minutes. Alice says: "By less than one crown." How many minutes earlier or later may it be?`)
       : vi ? `Cửa cống mở ${a} nấc. Alice nói: "Lệch chưa đến ${show1(e)} xăng-ti-mét." Oliver được vặn mấy nấc?` : `The gate is open by ${a} notches. Alice says: "By less than ${show1(e)} centimetres." How many notches may Oliver turn?`); draw();
   }
   const move = n => () => { i = Math.max(0, Math.min(q().d.length - 1, i + n)); bad = null; shown = false; say.textContent = ''; draw(); };
   function bet() {
     shown = true; bad = outside(); draw(); const { f, a, boots } = q();
     if (bad === null) say.textContent = (vi ? `Được. Trong vòng ${show1(d())}${unit()}, nét vẽ không chạm mép trên cũng không chạm mép dưới. ` : `It holds. Within ${show1(d())}${unit()} the line touches neither the upper edge nor the lower one. `) + (i && k < 4 ? (vi ? 'Ít hơn nữa thì càng được.' : 'Less would be good too.') : '');
-    else if (boots) say.textContent = vi ? `Mới trễ một chút, ${show1(Math.round((bad - a) * 1e6) / 1e6)} phút, mà tiền đã là ${num(f(bad), 0)} cu-ron.` : `Only ${show1(Math.round((bad - a) * 1e6) / 1e6)} minutes late, and the bill is ${num(f(bad), 0)} crowns.`;
+    else if (boots) say.textContent = vi ? `Mới trễ một chút, ${show1(Math.round((bad - a) * 1e6) / 1e6)} phút, mà tiền đã là ${num(f(bad), 0)} xu.` : `Only ${show1(Math.round((bad - a) * 1e6) / 1e6)} minutes late, and the bill is ${num(f(bad), 0)} crowns.`;
     else {
       const far = num(Math.max(f(a + d()) - f(a), f(a) - f(Math.max(0, a - d()))), 1);
       say.textContent = vi ? `Ra ngoài rồi, ở chỗ khoanh đỏ. Vặn đủ ${show1(d())}${unit()} thì nước lệch đến ${far} xăng-ti-mét. Vặn ít hơn đi.` : `Out, at the red ring. If he turns all of the ${show1(d())}${unit()}, the water is ${far} centimetres away. Turn it less.`;
     }
   }
   function none() {
-    say.textContent = q().boots ? (vi ? 'Đúng. Trễ nửa giây cũng tám cu-ron. Ở đây không số nào được, và đó là một bước nhảy.' : 'Right. Half a second late, and it is eight crowns. No number will do here, and that is a jump.')
+    say.textContent = q().boots ? (vi ? 'Đúng. Trễ nửa giây cũng tám xu. Ở đây không số nào được, và đó là một bước nhảy.' : 'Right. Half a second late, and it is eight crowns. No number will do here, and that is a jump.')
       : vi ? 'Có đấy. Cứ vặn ít đi nữa mà xem.' : 'There is one. Go on and turn it less.';
   }
   box.append(ask, svg, el('div', { class: 'row' }, button('−', move(1), vi ? 'vặn ít hơn' : 'turn less'), out, button('+', move(-1), vi ? 'vặn nhiều hơn' : 'turn more'), button(vi ? 'Cá!' : 'I bet', bet), button(vi ? 'Không số nào được' : 'No number will do', none)), say,

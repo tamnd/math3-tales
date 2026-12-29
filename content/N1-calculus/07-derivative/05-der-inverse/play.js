@@ -29,7 +29,7 @@ Tales.start('flour-from-behind', (box, lang) => {
     back = true; draw();
     if (n !== want) { say.textContent = (vi ? `Ở đây thì trên xe có ${sacks(n)}, mà phải là ${show(want)}.` : `Here ${sacks(n)} would be on the sledge, and it should be ${show(want)}.`) + (t === want ? (vi ? ` Bạn tìm số ${want} ở hàng giờ. Hãy tìm nó ở hàng bao.` : ` You looked for the ${want} among the hours. Look for it among the sacks.`) : ''); return; }
     if (!m) { say.textContent = vi ? 'Mặt trước: cái thước nằm bẹp, mỗi giờ 0 bao. Mặt sau: nó dựng đứng, và không có con số nào cả.' : 'From the front the ruler lies flat, 0 sacks an hour. From behind it stands upright, and there is no number.'; return; }
-    say.textContent = (vi ? `Mặt trước: mỗi giờ ${sacks(m)}. Mặt sau: mỗi bao 1/${show(m)} giờ, tức là ${show(min)} phút. ` : `From the front: ${sacks(m)} an hour. From behind: 1/${show(m)} of an hour for a sack, ${show(min)} minutes. `) + (min <= 10 ? (vi ? 'Xe đợi được, không mất tiền.' : 'The sledge may wait, and it costs nothing.') : vi ? 'Xe đến sớm quá, mất hai cu-ron.' : 'The sledge is too early. Two crowns.');
+    say.textContent = (vi ? `Mặt trước: mỗi giờ ${sacks(m)}. Mặt sau: mỗi bao 1/${show(m)} giờ, tức là ${show(min)} phút. ` : `From the front: ${sacks(m)} an hour. From behind: 1/${show(m)} of an hour for a sack, ${show(min)} minutes. `) + (min <= 10 ? (vi ? 'Xe đợi được, không mất tiền.' : 'The sledge may wait, and it costs nothing.') : vi ? 'Xe đến sớm quá, mất hai xu.' : 'The sledge is too early. Two crowns.');
   }
   function go(n) {
     k = (n + rounds.length) % rounds.length; t = r().s; back = false; say.textContent = ''; const w = r().n;

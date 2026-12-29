@@ -89,6 +89,8 @@ Some people belong to one volume and go through all its chapters. A postcard may
 | Linnet | A1 | Librarian of the village for twenty-six years. She does not guess where a book belongs |
 | Kennax | F1 | The locksmith, with black hands and three files behind her belt |
 | Vernaxa | F1 | The guard of the train, who makes a hole in the ticket at each gate. She is short, has a long green coat and a whistle, and gives a true answer to each "Why?" |
+| Grovexa | F1 | Mayor of the town at the sixth gate. She has a chain and a small bell on a stick, and she likes things that come out even. She says: "Everybody has a place. It is on the list." |
+| Gavonn | F1 | The night baker of the same town, in a nightshirt. He gets up when all the others go to bed, and the whole town took him for his brother |
 | Ponver | F1 | The bridge builder, with a pencil in his beard. He asks of each thing what it lies on |
 | Loxenn | F1 | He kept the cloakroom of the opera for fifty years. He is seventy-nine and has a white moustache |
 | Quonna | F1 | The packer, with a pencil behind each ear and a contract that she reads aloud |
@@ -99,17 +101,21 @@ Some people belong to one volume and go through all its chapters. A postcard may
 | Gelsoth | N1 | Keeper of the gauge for forty years. He writes down what he sees and no more |
 | Imsoll | N1 | The guide on the mountain path, an old man with a grey scarf who does one thing after the other |
 | Isselm | N1 | She keeps the hut in the next valley, a small woman with a big apron |
+| Jothsev | N1 | An old sledge driver, who sat in his sledge in the yard of the post for eleven years, until his case was closed |
+| Quilsev | N1 | The copyist, about fifty, with sleeve protectors. She gives each number with its largest mistake |
 | Domgrun | T1 | Cook in the tower of the Bell Hills. She cannot see a thing without dividing it |
 | Karrdom | T1 | He looks after the ropes of all the bells. He is broad and slow and has a belt with eleven knots |
 | Lennadom | T1 | Mistress of the dance school on the second hill, tall and straight |
 | Gunnakarr | T1 | The goatherd, long and thin, with a scarf that goes round his neck many times |
 | Pirrakarr | T1 | Keeper of the third hill, about sixty, who plaits rope and plants pears. He counts everything and believes what he sees |
 | Quennadom | T1 | Keeper of the fourth hill, across the valley from Pirrakarr. She has the bell |
+| Rennagrun | T1 | The floor layer. Loads of square tiles have to lie down as whole squares, and some never do |
 | Brennisk | D1 | Bridge master of the Archipelago, who knocks on each plank before she trusts it |
 | Dallisk | D1 | The ropemaker, large and calm |
 | Fendrisk | D1 | Officer of the flags. He shouts, because for forty years he has talked to people two miles away |
 | Gurrisk | D1 | Postmaster of the pigeons, small and gentle, with crumbs in all his pockets |
 | Dunmirra | A2 | Forewoman of the Dark Works, the halls under the Valley of Engines. She shuts her eyes when she listens to a machine |
+| Isolka | A2 | She wipes the gauges of the Dark Works and wishes each of them good morning. Thirteen of the four hundred stay with her |
 | Forsolk | A2 | The storekeeper of the Dark Works, a broad man who does not move, so that one can find him again |
 | Gerdisk and Gilmirk | A2 | The two first signallers of the boiler gallery. Gerdisk is thin and writes everything down. Gilmirk is round and says that near enough is good enough |
 | Gessolk | A2 | The stoker, a woman with a ladle, who says a thing in two sentences |

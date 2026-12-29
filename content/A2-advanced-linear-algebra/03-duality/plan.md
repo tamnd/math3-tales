@@ -93,7 +93,7 @@ I looked for both names on 2026-12-29 in Wikidata and in Wikipedia and found no 
 | 3.4 | The void in the pyramid of Khufu; Inge Lehmann and the inner core of the Earth |
 | 3.5 | Seppo Linnainmaa and the reverse mode; the word "transposed" |
 | 3.6 | The word "rank"; the rank of the multiplication of three by three matrices |
-| 3.7 | Kepler and the wine barrels; Thomas Simpson, weaver |
+| 3.7 | Thomas Simpson, weaver; Waring, sixteen years before Lagrange |
 
 ## The verse for the long song
 

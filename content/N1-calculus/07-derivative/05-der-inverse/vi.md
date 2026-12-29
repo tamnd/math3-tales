@@ -8,7 +8,7 @@ title: Người thợ xay đọc ngược
 
 Sáng thứ Sáu, một cỗ xe trượt hai ngựa đứng trong sân, và nó có đồng hồ. Đồng hồ treo trên cây cột cạnh ghế người đánh xe, ở chỗ không ai có thể không thấy. Bên dưới sơn dòng chữ: EDMUND & SONS, NHẬN ĐỢI.
 
-"Mười phút đầu không lấy tiền," ông Edmund nói từ dưới chiếc mũ lông, rồi vặn kim về số không. "Sau đó thì cứ mỗi nửa giờ đã bắt đầu là hai cu-ron."
+"Mười phút đầu không lấy tiền," ông Edmund nói từ dưới chiếc mũ lông, rồi vặn kim về số không. "Sau đó thì cứ mỗi nửa giờ đã bắt đầu là hai xu."
 
 Họ khiêng ra những gì còn lại từ trước hôm bánh xe gãy. Có ba bao, và chỉ mất một phút.
 

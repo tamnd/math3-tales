@@ -16,7 +16,7 @@ Con ngựa cái rẽ qua góc phố trước. Nó vừa to vừa tròn, và khô
 
 "Mười giờ con ngựa phải về toà," cụ Jothsev nói. "Từ lúc ấy xe đứng một mình, cho đến khi các cháu cưa cọc xong. Tức là một ngày một đêm." Cụ nhìn xuống con phố của Sắp Đến. Nó dốc, và nhẵn bóng như cái đĩa. "Có lần ta để xe ở một chỗ rồi nằm ngủ. Sáng ra ta ở chỗ khác, và mất mười một năm mới nói cho rõ được chuyện ấy. Lần này ta muốn biết trước."
 
-"Cụ cần một cái nêm chèn dưới càng xe," ông Edmund nói. Ông đang đứng tựa cột đèn, và có mang sẵn một cái. "Gỗ sồi. Nửa giờ một cu-ron."
+"Cụ cần một cái nêm chèn dưới càng xe," ông Edmund nói. Ông đang đứng tựa cột đèn, và có mang sẵn một cái. "Gỗ sồi. Nửa giờ một xu."
 
 Alice chẳng buồn lấy túi tiền ra.
 

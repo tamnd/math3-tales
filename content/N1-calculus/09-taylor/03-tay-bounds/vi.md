@@ -22,7 +22,7 @@ Mọi người nhìn giáo sư. Ông đã lấy cuốn bảng số ra, và đang
 
 Trên gác, người sao chép đang ngủ, trán gối lên khăn trải bàn, và không ai nỡ gọi bà dậy. Nhưng cạnh bà có một mẩu nến cắm trên cái đĩa, và bà còn kịp viết cho nó một cái nhãn. *Năm giờ. Sai nhiều nhất mười phút.*
 
-"Ánh đèn đây," có tiếng nói sau mấy cái cán chổi. "Nửa giờ một cu-ron." Ông Edmund mỗi tay cầm một ngọn đèn, cả hai đều chưa thắp. "Hoặc là mười chữ số làm sẵn. Tôi có mang theo. Xin bảo đảm."
+"Ánh đèn đây," có tiếng nói sau mấy cái cán chổi. "Nửa giờ một xu." Ông Edmund mỗi tay cầm một ngọn đèn, cả hai đều chưa thắp. "Hoặc là mười chữ số làm sẵn. Tôi có mang theo. Xin bảo đảm."
 
 "Bảo đảm đúng ạ?" Alice hỏi.
 
@@ -126,7 +126,7 @@ Rồi ngọn nến kêu *phụt*, sớm mười phút, đúng như đã hứa.
 
 Tối như trong ủng. Mười bốn con số nằm trên bàn, số nọ dưới số kia, mà không ai nhìn thấy.
 
-"Nửa cu-ron," tiếng ông Edmund nói. "Chỗ quen biết."
+"Nửa xu," tiếng ông Edmund nói. "Chỗ quen biết."
 
 "Hay là mở cửa lò?" Oliver thì thầm. Trong ấy có ánh sáng, bao nhiêu cũng có. Một sợi chỉ đỏ viền quanh cánh cửa.
 

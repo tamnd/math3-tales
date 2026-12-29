@@ -50,9 +50,9 @@ Bạn thì làm thế nào? Bạn có một giọt, và được để nó rơi 
 
 "Để ở sáu thì ai từ bên trái tới cũng vừa ý," Oliver nói. "Nhưng bên phải thì giận. Để ở tám thì ngược lại. Còn ở bảy..." Cậu cho giọt mực rơi vào số bảy, vì cậu muốn biết. Bây giờ có một cái bậc, và ở lưng chừng bậc lơ lửng một giọt mực chẳng của ai.
 
-"Cả hai bên đều biết mình đi đâu," Alice nói. "Bên trái đi về sáu, bên phải đi về tám. Chẳng qua hai bên không muốn cùng một thứ. Cái này đâu phải chấm nhầm. Cái này là hai cu-ron."
+"Cả hai bên đều biết mình đi đâu," Alice nói. "Bên trái đi về sáu, bên phải đi về tám. Chẳng qua hai bên không muốn cùng một thứ. Cái này đâu phải chấm nhầm. Cái này là hai xu."
 
-"Anh biết nó là hai cu-ron," Oliver nói. "Anh trả mà."
+"Anh biết nó là hai xu," Oliver nói. "Anh trả mà."
 
 Cô rút tờ giấy ra khỏi ngòi bút của cậu rồi lấy cái kéo. Cô cắt từ trên xuống dưới, đúng chỗ mười hai giờ mười lăm. Rồi cô đẩy nửa bên phải xuống, cho đến khi số tám nằm cạnh số sáu, và nét mực đi qua vết cắt cứ như xưa nay nó vẫn là một.
 

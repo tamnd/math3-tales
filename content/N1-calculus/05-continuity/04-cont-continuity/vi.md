@@ -20,7 +20,7 @@ Thế là ông Gelsoth nắm sợi dây kéo qua đầu. Nó mắc vào tai ông
 
 Đường lên hồ ngắn thôi, nhưng tuyết trên đường sâu hơn cổ giày của Oliver. May sao có người gõ cửa. Xứ này cũng có một ông Edmund, và ở xứ này ông đeo quanh cổ năm đôi ủng buộc dây vào nhau. *Edmund & Sons*, trên khay của ông viết thế, *ủng tính theo nửa giờ*.
 
-"Hai cu-ron mỗi nửa giờ," ông nói. "Nửa giờ nào đã bắt đầu thì tính là nửa giờ."
+"Hai xu mỗi nửa giờ," ông nói. "Nửa giờ nào đã bắt đầu thì tính là nửa giờ."
 
 "Thế nếu cháu trễ một phút ạ?" Oliver hỏi.
 
@@ -132,7 +132,7 @@ Thế là Alice bắt đầu từ tờ giấy. Cô vẽ một cây bút, bên c�
 
 Mười hai giờ mười lăm, Oliver ngồi trên bậc cửa mà kéo chiếc ủng trái. Nó không chịu ra. Đến lúc nó ra thì ông Edmund đã đứng trước mặt cậu, tay cầm đồng hồ, và lúc ấy là mười hai giờ mười sáu.
 
-"Tám cu-ron," ông Edmund nói.
+"Tám xu," ông Edmund nói.
 
 "Sáu chứ ạ!" Oliver nói. "Một tiếng rưỡi! Là ba lần nửa giờ!"
 
@@ -146,7 +146,7 @@ Mười hai giờ mười lăm, Oliver ngồi trên bậc cửa mà kéo chiếc
 
 "Cậu muốn đến gần bao nhiêu cũng được, cậu ạ," ông Edmund ân cần nói. "Quá một cái là tám."
 
-Oliver đếm tiền ra. Trong đầu, cậu nói một cu-ron, rồi đi tìm sau mười hai giờ mười lăm một quãng thời gian mà trong đó tiền ủng lệch chưa đến một cu-ron. Không có, quãng ngắn nhất cũng không. "Đấy," cậu bảo Alice, "đấy mới là bước nhảy."
+Oliver đếm tiền ra. Trong đầu, cậu nói một xu, rồi đi tìm sau mười hai giờ mười lăm một quãng thời gian mà trong đó tiền ủng lệch chưa đến một xu. Không có, quãng ngắn nhất cũng không. "Đấy," cậu bảo Alice, "đấy mới là bước nhảy."
 
 ::: {.play #wheel-and-finger}
 ![](figs/play-still.svg)
