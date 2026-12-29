@@ -3,7 +3,7 @@ title: Không phải xác suất mà là độ dày
 ---
 
 ::: sofar
-**Chuyện đã qua.** Để chờ con tàu hôm chủ nhật, người lái đò đã có một sợi dây cho biết *muộn bao nhiêu* và một cái cầu thang cho biết *bao nhiêu người*. Bà cảng trưởng đã lấy thước đồng đo một bậc cầu thang và thấy nó sạch sẽ. Bây giờ ban quản lý cảng cũng muốn Oliver và Alice cho một con số. Hôm nay thuyền thư phải đến lúc bốn giờ mười. Xác suất để nó đến đúng bốn giờ mười là bao nhiêu? Con số ấy phải treo ở cổng lúc tám giờ sáng. Hôm nay là thứ sáu.
+**Chuyện đã qua.** Để chờ con tàu hôm Chủ nhật, người lái đò đã có một sợi dây cho biết *muộn bao nhiêu* và một cái cầu thang cho biết *bao nhiêu người*. Bà cảng trưởng đã lấy thước đồng đo một bậc cầu thang và thấy nó sạch sẽ. Bây giờ ban quản lý cảng cũng muốn Oliver và Alice cho một con số. Hôm nay thuyền thư phải đến lúc bốn giờ mười. Xác suất để nó đến đúng bốn giờ mười là bao nhiêu? Con số ấy phải treo ở cổng lúc tám giờ sáng. Hôm nay là thứ Sáu.
 :::
 
 Tám giờ kém mười lăm, Oliver viết số không lên bảng.
@@ -26,7 +26,7 @@ Oliver há miệng ra rồi lại ngậm vào.
 
 Trong văn phòng cảng có treo một đường cong. Đó là *muộn nhất là chừng này* của thuyền thư, vẽ bằng mực và bằng một cây thước rất tốt. Thuyền thư chèo bằng tay. Nó chui được dưới sợi xích, nên nó có thể đến sớm, nhưng không bao giờ sớm quá nửa giờ, và cũng không bao giờ muộn quá nửa giờ. Đường cong ấy không có bậc ở chỗ nào cả. Nó bắt đầu gần như nằm ngang, rồi dốc lên, rồi lại gần như nằm ngang, giống một cái cầu trượt cho những người cẩn thận.
 
-"Không có bậc, tức là không khoảnh khắc nào có cột," Oliver nói. "Cái bát nào cũng rỗng. Từng khoảnh khắc một. Thế mà thứ sáu nào thuyền cũng đến."
+"Không có bậc, tức là không khoảnh khắc nào có cột," Oliver nói. "Cái bát nào cũng rỗng. Từng khoảnh khắc một. Thế mà thứ Sáu nào thuyền cũng đến."
 
 "Vậy thì không thể hỏi ở bốn giờ mười có bao nhiêu," Alice nói. "Ở đâu cũng là không. Trả lời thế thì chẳng ai dùng được."
 
@@ -124,7 +124,7 @@ Bốn giờ mười cả thành phố đứng trên bến, và thuyền không �
 
 "Thế mà nó vẫn xảy ra."
 
-"Khoảnh khắc nào cũng bằng không," Alice nói, "vậy mà thứ sáu nào cũng có một khoảnh khắc xảy ra. Chỉ là không đặt mua trước được thôi ạ."
+"Khoảnh khắc nào cũng bằng không," Alice nói, "vậy mà thứ Sáu nào cũng có một khoảnh khắc xảy ra. Chỉ là không đặt mua trước được thôi ạ."
 
 ## Bí mật toán học
 
@@ -205,7 +205,7 @@ Người ta cũng hay nói "cái" mật độ, dù thật ra có rất nhiều. 
 
 ## Trên bến tàu
 
-Chiều thứ sáu người lái đò trả tiền công. Ông đếm mười đồng xu lên ghế, từng đồng một, và mỗi lần đều đọc số thật to, như thể bên kia bờ có người muốn kiểm lại.
+Chiều thứ Sáu người lái đò trả tiền công. Ông đếm mười đồng xu lên ghế, từng đồng một, và mỗi lần đều đọc số thật to, như thể bên kia bờ có người muốn kiểm lại.
 
 "Đủ tiền cái đèn rồi!" Alice nói. Đúng bằng tiền cái đèn, không thừa không thiếu. Cô đếm lại lần nữa, chỉ vì thích quá.
 
