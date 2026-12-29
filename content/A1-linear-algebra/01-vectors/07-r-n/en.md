@@ -1,271 +1,198 @@
 ---
-title: A Creature with a Hundred Dimensions
+title: The Creature with a Hundred Dimensions
+form: 2
 ---
 
-::: sofar
-**The story so far.** The cat Euclid has been in a locked garden on the far bank since Monday. On two nights the lamp over there has sent a hundred flashes, long and short. Alice has two pages full of noughts and ones, and they are different in nine places. The professor's table stands at last. One white button is missing. It is Saturday, and at noon the river shuts until the last day of summer.
+Oliver had looked for the fourth dimension since supper, and he had already searched behind the sofa. Three numbers say where a thing is in a room: forwards, sideways and up. So a fourth number, he thought, must be a fourth way to go, and somebody had put it where one does not dust. He came out with a button, half a biscuit and the cat.
+
+He had a reason to hurry. Professor Abel had shaken hands that morning with a creature from a hundred dimensions, and it was still in the house. The professor had a sheet with its hundred numbers, and Alice read them aloud by the fire. Number 1 was 138, its height in centimetres. Number 2 was 34, its shoe size. Number 3 was 4, the pieces of cake at tea. Number 4 was 1, the tables overturned this week. Oliver turned slowly to the mirror over the fireplace.
+
+![Figure 1. The search behind the sofa, and the sheet with the hundred numbers.](figs/01-en.svg)
+
+::: {.verse}
+**Behind the Sofa**
+
+| He looked for the fourth one with lantern and stick,
+|     Behind and below and between.
+| He found there a biscuit, a button, a brick,
+|     The dustiest cat he had seen.
+|
+| He pointed up high and he pointed down low,
+|     To left, and to right, and to me.
+| "There's no other way for a finger to go,
+|     So where can the fourth of them be?"
+|
+| It is not in the corner, it's not in the hall,
+|     It's not where the spiders have spun.
+| It's only a number, the next of them all,
+|     That you write when the third one is done.
 :::
 
-On Saturday morning the river was gone.
+So the creature was Oliver. But if nobody can point in the fourth direction, what is it good for? And can one add, measure and compare arrows that nobody can draw?
 
-It had not gone far, because one could hear it. The cloud had come down from the hill in the night and lay on the water like a cat on a clean shirt. From the landing one saw the boat, the first two metres of rope, and then nothing.
+## A list with n places
 
-"Nobody rows to a gate that nobody can see," said Sorrel. She was the harbour master, and she sat down on the rope. "When it lifts."
+Alice took an apple from the bowl and described it with five numbers:
 
-They waited. Oliver had a fish in newspaper under his arm. At ten the cloud was still there. At eleven the fish had got through the newspaper. At noon it began to rain, a horn sounded up at the mill, and the river changed its voice. It had been talking to itself all week. Now it was talking to somebody else, and loudly.
+| | Weight in g | Width in cm | Sugar in g | Sourness, 0 to 10 | Redness, 0 to 100 |
+|---|---:|---:|---:|---:|---:|
+| The apple | 150 | 7 | 12 | 3 | 80 |
 
-Sorrel stood up, pulled the boat ashore and went home to her lunch.
+This is the list $(150,7,12,3,80)$. The set of all lists of $n$ real numbers in a fixed order is called $\mathbb R^n$, and $n$ is its **dimension**. The apple as we have described it is one point in $\mathbb R^5$. A sheet of paper is $\mathbb R^2$ and a room is $\mathbb R^3$, because there two or three numbers are enough to say where a point is.
 
-"Until the last day of summer," said Oliver.
+So the dimension only counts how many numbers a list has. In $\mathbb R^3$ of the room the three numbers are three ways to go. But the fourth number of the apple is its sourness, and nobody points at sourness with a finger. Oliver had searched for a place, and it was a place on a list.
 
-Alice took his other hand, the one without the fish.
+A small photograph with 100 rows of 100 dots, in black and white, gives a number for the brightness of each dot. That is one vector in $\mathbb R^{10000}$. The only condition is that all agree on the order of the dots.
 
-## The hearthrug
+![Figure 2. A picture of the cat with 8 rows of 8 dots is a list of 64 numbers.](figs/02-en.svg)
 
-In the afternoon they sat by the professor's fire. The rain ran down the windows. Oliver had put the fish on the shelf over the hearth, because he did not know what else to do with it, and he had sat down with his back to the corner where the basket was. Alice had her two pages on her knees and was looking for her nine mistakes. Nobody had touched the buttons.
+"Not every vector is an arrow," said Alice. "The arrow is only the first way we learn to see a vector."
 
-"Professor," said Oliver after a long time, "is there a world with four directions? Not only left and right, and forwards and back, and up and down. One more."
+## The shopping lists
 
-"With mathematics one can build one," said the professor.
+A list may be long, but does one calculate with it as with an arrow? The professor had his shopping lists for three days. Each is a vector in $\mathbb R^4$, and the order is always apples, loaves, cheeses, bottles of milk:
 
-"And there one could go *round* a river? And round a wall, even if it has no end?"
+| | Apples | Loaves | Cheeses | Milk | Cost |
+|---|---:|---:|---:|---:|---:|
+| Price of one | 0.50 | 2 | 4.50 | 1.25 | |
+| Monday | 4 | 1 | 2 | 3 | 16.75 |
+| Tuesday | 6 | 0 | 1 | 2 | 10.00 |
+| Wednesday | 3 | 2 | 2 | 5 | 20.75 |
+| Three days | 13 | 3 | 5 | 10 | 47.50 |
 
-"Without getting wet."
+One adds two lists entry by entry, and one takes a multiple by multiplying each entry. This is the same rule as for an arrow with two entries. The **dot product** also stays: multiply the entries in the same places and add everything. The price list with Monday's list gives
 
-"And with five?"
+$$0.50\cdot4+2\cdot1+4.50\cdot2+1.25\cdot3=16.75$$
 
-"With five as well."
+That is the bill for Monday. So a dot product is not only something about right angles. Each entry of one list says how much the same entry of the other list counts.
 
-"A hundred?"
+The three bills together are $16.75+10+20.75=47.50$. If one adds the lists first and then calculates the bill, one gets 47.50 as well. This is no accident. In each place stands the price times a sum of three numbers, and there one may multiply out as one always could. In the same way each old rule of adding, of multiples and of the dot product comes along to $\mathbb R^n$. Its proof looks at one entry after another and uses only rules for numbers. It never asks how many entries there are.
 
-"Nobody would stop us."
+![Figure 3. Three lists are added, place by place.](figs/03-en.svg)
 
-Oliver shut his eyes and looked for a direction that was not left or right, not forwards or back and not up or down. He made a great effort. When he opened his eyes again, he was lying on the hearthrug.
+## Length and angle without a picture
 
-"You were looking for it in this room," said the professor. He took an apple from his pocket and laid it on the table. "Alice, would you tell me this apple? But only in numbers."
+In the plane, the length of an arrow comes from Pythagoras. In a room one uses Pythagoras twice: first for the diagonal of the floor, then for this diagonal and the height. For four numbers nobody can draw the next triangle. So one takes the same rule and calls the result the **length**:
 
-Alice was glad to look at something else. She weighed the apple in her hand and put her ruler to it. She bit into it. "A hundred and fifty grams," she said. "Seven centimetres. Twelve grams of sugar, I think. Three out of ten for sour, and eighty out of a hundred for red." She wrote it down as she had written down everything since Monday, with brackets.
+$$\|\mathbf x\|=\sqrt{x_1^2+x_2^2+\dots+x_n^2}$$
 
-$$(150,\;7,\;12,\;3,\;80)$$
+The arrow $(1,1,1,1)$ has the length $\sqrt4=2$. The distance between two lists is the length of their difference.
 
-"On Monday two numbers were enough for the way to the gate," said the professor. "On Thursday it was three, for a road in the air."
+The **angle** comes from the dot product, as in the plane:
 
-"This is five," said Oliver from the rug. "But an apple hasn't got five directions! It's got three, like me."
+$$\cos\theta=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$$
 
-"The *apple* has three," said Alice slowly. "The *list* has five."
+Neither list may be $\mathbf 0$, for one cannot divide by 0. And there is one more care to take. A cosine is never larger than 1 and never smaller than −1, and nobody has promised this for a fraction of long lists. But the inequality of Cauchy and Schwarz promises it, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$. Its proof uses only that a sum of squares is never negative, and so it holds in each $\mathbb R^n$.
 
-![Figure 1. One number is a place on a line. Two are a place on a map, and three are a place in a room. After that the drawing stops, and the list goes on.](figs/1-dims.svg)
+For Monday and Wednesday the dot product is 33, and the squares of the lengths are 30 and 42. The cosine is $33/\sqrt{30\cdot42}\approx0.93$, and the angle is about 22°. A small angle says that the two days have nearly the same mixture, even if one basket is larger. The baskets $(4,0,2,0)$ and $(0,1,0,3)$ have nothing in common. Their dot product is 0, and they are orthogonal.
 
-After that it went quickly. The weather on one morning was a list of four, with the wind. A photograph with a hundred rows of a hundred dots was a list of ten thousand. And in a book one can count how often each word comes, which gives a very long list with a very large "and".
+A sum of two lists lies in one plane with them, however long they are. So one can still draw two arrows and their angle on paper:
 
-Then Alice stopped. She looked at the pages on her knees.
+![Figure 4. Monday and Wednesday, drawn in the plane that contains both.](figs/04-en.svg)
 
-"Oliver," she said. "It isn't a hundred flashes."
+But one must not trust the picture for everything. In a square the diagonal makes an angle of 45° with a side. In $\mathbb R^4$ the diagonal $(1,1,1,1)$ makes 60° with each edge, and in $\mathbb R^{100}$ about 84°. Each single edge is only a small part of the long diagonal there.
 
-"You counted them. Clara counted them."
+![Figure 5. The diagonal and one edge in 2, 3, 4 and 100 dimensions.](figs/05-en.svg)
 
-"It's *one*. One arrow, with a hundred numbers. It's one *thing*." She held up the pages, one in each hand. "And I've got two of them."
+## What is near?
 
-## Three
+Oliver wanted to know now which fruit in the bowl was most like his apple. Alice described two more fruits and calculated the distances:
 
-Oliver sat up. If they were arrows, one could do with them what one does with arrows.
+| | List | Distance from the apple | With the weight in kilograms |
+|---|---|---:|---:|
+| The apple | $(150,7,12,3,80)$ | 0 | 0 |
+| Another apple | $(220,8,12,3,75)$ | 70 | 5 |
+| A lemon | $(150,6,3,9,20)$ | 61 | 61 |
 
-"Then we can measure how far it is from one to the other," he said. "Like between two boats. Take one away from the other, square everything, add it up, and take the root."
+In grams, the lemon is nearer to the apple than the other apple is. Oliver bit into the lemon, to be sure, and for a while he said nothing. The calculation was right. But 70 grams more weight counted in it as much as 70 steps of redness. In kilograms the same weight counts only 0.07, and then the other apple is nearest.
 
-"A hundred times?"
+![Figure 6. The same three fruits with two units for the weight.](figs/06-en.svg)
 
-"Ninety-one times it's nought. You said so yourself! They're the same there. And in the nine places it's one, or minus one, and the square is one both times." He did not need the pencil. "Nine. The root of nine is three. Alice, they're *three* apart."
+A distance between lists depends on the units. Before one compares, one must decide how much each entry should count. Then the distance is useful. In this way a computer finds pictures, songs and texts that are like one another: each is a long list, and the computer looks for lists with a small distance or a small angle.
 
-"Is that a lot?"
+## The equation that is a wall, and the one that stays at home
 
-He did not know. So they measured how long the first page was by itself. There were fifty ones on it, and the root of fifty is a bit more than seven.
+Which baskets cost exactly 10? They are all $\mathbf x$ in $\mathbb R^4$ with
 
-For a while the professor had been throwing a coin into his hat. He wrote down a one or a nought each time, and now he pushed the page across the table. "Here is a third one," he said. "It comes from nobody."
+$$0.50\,x_1+2\,x_2+4.50\,x_3+1.25\,x_4=10$$
 
-Alice went along it with one finger on each page. "Fifty-two places," she said. "It's different in *fifty-two places*. That makes more than seven!"
+Tuesday's basket is one of them, and five loaves are another. In $\mathbb R^2$ one such equation gives a line, and in $\mathbb R^3$ a plane. In $\mathbb R^n$ the set is called a **hyperplane**. The price list is its normal, for if two baskets cost the same, their difference costs 0, and so it is orthogonal to the prices.
 
-"If I had only made a mess on Thursday," said Alice, "it would be over there, with the coin." She put the two pages on top of each other. "They belong together. It's nearly the same thing, twice."
+One thing does not come along. The cross product takes two arrows of $\mathbb R^3$ and gives one that is at right angles to both. Up to its length and its sign there is only one there. In $\mathbb R^4$ the arrows $(0,0,1,0)$ and $(0,0,0,1)$ are both at right angles to $(1,0,0,0)$ and to $(0,1,0,0)$, and so are all their mixtures. The two arrows no longer choose one direction.
 
-"But *what* thing?" said Oliver, and he tipped out the button box.
+## The road so far
 
-## Rows
+![Figure 7. From a list to a hyperplane.](figs/07-en.svg)
 
-Black was long and white was short. The table was as long as a boat, and it stood like a rock. Alice read out the page of Wednesday, and Oliver laid. He put twenty buttons in a row, because there was room for them. For the very last place there was no white button left.
+The cat had gone back behind the sofa. Alice wrote on the back of the sheet with the hundred numbers:
 
-![Figure 2. The message of Wednesday night, in rows of twenty. The last place is short too, and it stays empty.](figs/2-twenty.svg)
+::: {.verse}
+**What Comes Along**
 
-"A picnic," said Oliver when he had finished. "With ants."
-
-Do you see more than he did? The buttons are right, each one of them, and still something is wrong. You have been told what it is, on the first page of this chapter, before the first tale had even begun. Do you want to look it up before you read on?
-
-"Yesterday it had started to look like something," said Alice. "After twenty-three."
-
-"Yesterday *you* laid them. How long did you make the rows?"
-
-"Ten. One always counts in tens." She stopped with her mouth open.
-
-"*Count me in tens*," said Oliver, "*when the counting is done!*"
-
-They swept the picnic together and began again. Alice laid now, and Oliver read, ten at a time. After the second row he said that it was two towers. After the third it was a crown. After the fourth the crown had two holes in it, side by side, and Oliver began to read faster. For the last place the professor felt in his waistcoat and gave them a peppermint.
-
-Then they took a step back.
-
-![Figure 3. The same hundred buttons in rows of ten, with a peppermint for the button that is missing.](figs/3-cat.svg)
-
-It sat there and looked at them.
-
-"That's Euclid," whispered Alice.
-
-"*A hundred small answers*," said Oliver, "*will answer as one*."
-
-## Nine mistakes
-
-"And now your mistakes," said Oliver. "Read me the page of Thursday. I'll only change what's different."
-
-The first one was in the middle of the face. A white button had to go, and a black one took its place. "Now I've put his eye out," said Alice unhappily. But there was a white button left over, and so the peppermint was not needed any more. The professor ate it at once.
-
-In the next row there were two. At the right-hand edge a black button had to go, and at the left-hand edge a black one had to come. In the row below it was the same, and in the next one, and in the next.
-
-"And there goes his tail," said Alice. "I've *ruined* him."
-
-Oliver had put down the last button, and he did not take his finger away.
-
-"The tail," he said. "Alice, it's on the other side! You didn't make any mistakes. He's *moved* it!"
-
-![Figure 4. Wednesday and Thursday. The nine places have rings. Eight of them are the tail.](figs/4-nights.svg)
-
-"That's eight," said Alice. "And the eye?"
-
-They looked at the cat, and the cat looked at them, with one eye.
-
-"He's winking," said Oliver.
-
-It was quiet for a moment. Somebody had sat in that garden for two evenings, had looked at a black cat and had told him to the night, button by button.
-
-"So he's well," said Oliver. "That's good." His voice was not quite right. "That's very good. And I can go and see him on the last day of the summer." He turned away from the table quickly, so that nobody would see his face. And so it happened that he looked into the corner beside the hearth, for the first time that day.
-
-The basket looked back.
-
-Then it yawned. It was a long yawn, with all the teeth in it. A black cat stood up in the dark of the basket, stretched his front legs and then his back legs, and stepped out onto the rug. Something white fell out of his fur and rolled across the floor for a while. It was a button.
-
-![Figure 5. Saturday, about five. Nobody has rowed.](figs/5-hearth.svg)
-
-Nobody said a word. Alice knelt down and laid her hand on his back. The rain was running down the windows, the river was roaring behind the houses, and there was not a boat on it.
-
-"He's *dry*," she said.
-
-He was as dry as a biscuit. On his back lay the petal of an iris, as blue as ink.
-
-"How long has he been in there?" asked Oliver. Nobody knew. Nobody had looked. They all turned to the professor, and the professor looked at the door, which was shut, and at the window, which was shut too.
-
-"Hm," he said.
-
-Euclid sat down in front of the hearth and looked up at the shelf. It was about the fish.
+| A list may be long as a train in the night,
+|     With a hundred small wagons or more.
+| You add it by wagons, and it comes out right
+|     As it did when the wagons were four.
+|
+| You square all the numbers, you add, and you find
+|     The length, with a root at the end.
+| The dot and the angle have not stayed behind,
+|     And each of them still is a friend.
+|
+| The cross product only, which knew what to do
+|     When three was the number of ways,
+| Finds too many arrows stand upright on two,
+|     And so in its own room it stays.
+|
+| But look at the units before you compare.
+|     In grams, said the numbers, and then
+| The lemon was near. When the kilos were there,
+|     The lemon went far off again.
+:::
+
+Professor Abel shook hands with the creature once more, and the creature had still a little lemon on its fingers. Then he asked them to come to the attic in the morning. There were three lamps, an ant and a torch, and all that they had learned about arrows could be tried there with one's own hands. Was all of it true?
 
 ## The mathematical secret
 
-A **vector** with $n$ entries is a list of $n$ numbers in a fixed order. All such lists together are called $\mathbb{R}^n$. The map is $\mathbb{R}^2$, the room is $\mathbb{R}^3$, the apple of Alice lives in $\mathbb{R}^5$, and each of her pages is one single point in $\mathbb{R}^{100}$. Nobody needs a hundred directions for this. A hundred places on a page are enough.
+> **The space** $\mathbb R^n$ is the set of all lists $\mathbf x=(x_1,\dots,x_n)$ of $n$ real numbers. Its **dimension** is $n$.
+>
+> **Sum, multiple and dot product:** $\mathbf x+\mathbf y=(x_1+y_1,\dots,x_n+y_n)$, $c\,\mathbf x=(cx_1,\dots,cx_n)$ and $\mathbf x\cdot\mathbf y=x_1y_1+\dots+x_ny_n$. They have the same rules as in the plane.
+>
+> **Length, distance and angle:** $\|\mathbf x\|=\sqrt{\mathbf x\cdot\mathbf x}$, the distance is $\|\mathbf x-\mathbf y\|$, and $\cos\theta=\dfrac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$ for $\mathbf x\neq\mathbf 0$ and $\mathbf y\neq\mathbf 0$. This is allowed because of the **Cauchy-Schwarz inequality** $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$.
+>
+> **Hyperplane:** all $\mathbf x$ in $\mathbb R^n$ with $\mathbf n\cdot\mathbf x=d$, where the normal $\mathbf n$ is not $\mathbf 0$.
+>
+> **The cross product** of two vectors, as we know it, belongs to $\mathbb R^3$.
 
-Everything that we did with arrows in this chapter, place by place, goes on without a change:
+The letter $n$ stands for any whole number from 1 up. The three dots mean "and so on up to the last one". The thin $n$ is a number, and the thick $\mathbf n$ is a vector, the normal.
 
-$$\mathbf{a}+\mathbf{b}=(a_1+b_1,\ldots,a_n+b_n)$$
+## Alice's notebook
 
-$$\mathbf{a}\cdot\mathbf{b}=a_1b_1+a_2b_2+\cdots+a_nb_n$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\mathbb R^n$ | A train with n wagons | Describe an apple, a photograph or a person as one vector |
+| Dimension | How many numbers are on the list | Know that it is not a place in the room |
+| Dot product | A price list and a shopping list | Calculate a bill, or let entries count differently |
+| Length and angle | Pythagoras with more squares | Compare two lists |
+| Units | The lemon in grams and in kilograms | Decide first how much each entry counts |
+| Hyperplane | All baskets that cost 10 | See one equation as a set with a normal |
 
-The length is $\lVert\mathbf{a}\rVert=\sqrt{\mathbf{a}\cdot\mathbf{a}}$, and the distance of two lists is the length of their difference, $\lVert\mathbf{a}-\mathbf{b}\rVert$. In the plane we saw the angle first and found the formula later. In $\mathbb{R}^{100}$ there is nothing to see, and the formula has to say what an angle is:
+## Think about it
 
-$$\cos\theta=\frac{\mathbf{a}\cdot\mathbf{b}}{\lVert\mathbf{a}\rVert\,\lVert\mathbf{b}\rVert}$$
+1. A weather station writes down temperature, wind, rain and air pressure once in every hour of the day. In which $\mathbb R^n$ is the list of one whole day?
+2. Two shopping lists have the angle 0°. What do they have in common, and in what may they differ?
+3. How far is $(1,2,3,4)$ from $(1,2,3,9)$? Why can one see the answer without a root?
 
-This works because the inequality of Cauchy and Schwarz from 1.4 is true for lists of each length. The fraction never leaves the numbers from $-1$ to $1$.
-
-| | Wednesday $\mathbf{w}$ and Thursday $\mathbf{t}$ |
-|---|---|
-| Lengths | $\sqrt{50}\approx7.07$ and $\sqrt{51}\approx7.14$ |
-| Distance | $\sqrt{9}=3$ |
-| Dot product | 46, the places that are black on both nights |
-| Angle | $\cos\theta\approx0.911$, so about 24.4 degrees |
-
-![Figure 6. Nobody can draw a hundred dimensions. But two arrows always lie in one plane, and so this triangle is correct. Its sides are 7.07, 7.14 and 3.](figs/6-triangle.svg)
-
-One thing does not come along. The cross product of the wooden screw lives in $\mathbb{R}^3$. In $\mathbb{R}^4$ there are too many directions that stand square to two arrows, and no thumb can choose between them.
-
-::: {.play #button-table}
-![Two lists of a hundred buttons](figs/play-still.svg)
-
-**The button table.** Change the length of the rows until somebody looks at you. Then change Wednesday into Thursday, one button at a time, and watch the distance. In the end the table is yours. On paper, take squared paper, mark ten times ten squares, and colour a square for each long flash. The message of Wednesday is in Figure 2. Read it row by row.
+::: {.answers}
+**Answers.** 1. There are 4 numbers in each of 24 hours, so 96 numbers. The list is in $\mathbb R^{96}$, if the order is fixed. 2. One list is a positive multiple of the other. The mixture of goods is the same, but one basket may be larger, for example twice as large. 3. The distance is 5. The lists differ only in the last place, and the root of $5^2$ is 5.
 :::
 
-## Try it at home: a cat by telephone
+## History notes
 
-You need two people, two pencils and squared paper. Each one marks a field of ten times ten squares. The first one colours some of the squares black, so that they make a picture, and shows it to nobody. Then the first one reads it out, only as "one" and "nought", row by row from the top left. The second one writes down the numbers in one line, and tries to find the picture.
+**The baby with 30,976 numbers.** In 1957 Russell Kirsch and his colleagues at the National Bureau of Standards in the United States put a photograph into a computer. It showed Kirsch's son Walden, who was three months old. A machine with a turning drum read the picture dot after dot. There were 176 dots along each side, together $176\cdot176=30{,}976$. For the computer it was a list, and so the baby was one vector in a space with 30,976 dimensions.
 
-Then change five squares and read it out again. How large is the distance now? And can the other one say what has happened in the picture before anybody draws?
+*Source: National Institute of Standards and Technology, Fiftieth Anniversary of First Digital Image Marked, 2007.*
 
-## Puzzles
+**A list for somebody far away.** On 16 November 1974 the radio telescope at Arecibo sent a message towards a crowd of stars about 25,000 light-years away. It was one list with 1,679 entries, and each entry was 0 or 1. Whoever receives it has only the order. But $1{,}679=23\cdot73$, and both are prime numbers. So there are not many ways to lay the list out as a rectangle, and in rows of 23 it is a picture with a small human being in it. A picture had become a vector, and a vector can become a picture again.
 
-1. How long is $(1,-1,1,-1,2)$? And does $(1,2,-1,0)$ stand square to $(2,0,2,7)$?
-2. At Edmund's shop an apple costs 0.50, a loaf 2.00, a cheese 4.50 and a bottle of milk 1.25. On Monday he sells $(4,1,2,3)$ of them, in this order. How much money is in the till?
-3. In a square with the side 1, the way from one corner to the opposite one is $(1,1)$. In a cube it is $(1,1,1)$. How long is this way in four dimensions, and how long in a hundred? What angle does it make with an edge in a hundred dimensions?
-
-::: answers
-**1.** The squares give $1+1+1+1+4=8$, so the length is $\sqrt{8}\approx2.83$. The dot product is $2+0-2+0=0$, and so they are orthogonal. **2.** It is a dot product, prices times numbers: $2+2+9+3.75=16.75$. Two lists from $\mathbb{R}^4$ make one number. **3.** In four dimensions it is $\sqrt{4}=2$, and in a hundred it is $\sqrt{100}=10$. The cosine with an edge is $1/10$, and that is about 84.3 degrees. In the square it was 45. Nobody can picture this, but one can work it out.
-:::
-
-## Where the story is not quite true
-
-The distance of two pictures is not always what the eye would say. Push the whole cat one button to the left. Everybody sees the same cat, but the page is now different in 38 places, and the distance is more than 6. Programs that have to know a cat again need better lists than this. A list like that of the apple also has a catch. It mixes grams and centimetres, and if Alice had written the weight in kilograms, the distance between two apples would be another one. Before you measure with such a list, you have to bring its numbers to a common scale. And we do not know whether there is a room anywhere with more than three directions. The professor did not say that there is. He said that one can build one.
-
-## On the landing
-
-In the evening they stood on the landing after all, all four under one umbrella. Clara had her white button back and had looked at it on both sides. The river went by in the dark, very fast. The lamp in the garden did not come on, and it did not come on the next evening either.
-
-"So somebody over there can draw," said Alice.
-
-"And somebody has a way across," said Oliver. "Without a boat."
-
-They both looked at Euclid, who had come along in the professor's coat. He smelt of fish. He was looking the other way, to the square with the shops.
-
-::: verse
-| A hundred small buttons went marching in line,
-| as black as a boot and as white as a sign.
-| You look at them singly and don't see a thing.
-| You look at them longways, they're ants on a string.
-| But lay them in tens, and step back from the floor:
-| the hundred are one, and it looks at the door.
-:::
-
-Before she went to bed, Alice opened her notebook at the first page, where there was still some room above the river. She wrote: *Not every vector is an arrow. The arrow was only the first way in which we learnt to see one.*
-
-It rained all night, and rain is thorough. It tried every roof in the village, one after the other. Over Edmund's shop it found a hole.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A baby made of numbers**
-
-In 1957 the American computer pioneer Russell Kirsch asked what would happen if computers could look at pictures. With his colleagues he built a scanner with a turning drum for the computer SEAC, and the first picture that went through it was a photograph of his son Walden, who was three months old. The result was five centimetres wide and five centimetres high. It had 176 dots on each side, so it was a list of 30,976 numbers. It was the first digital picture that was made on a computer.
-
-*Source: National Institute of Standards and Technology, "Fiftieth Anniversary of First Digital Image Marked", 2007.*
-:::
-
-::: card
-**How it happened · 1,679 flashes**
-
-On 16 November 1974 the radio telescope of Arecibo in Puerto Rico sent a message to a cluster of stars. It was 1,679 noughts and ones long and took about three minutes. Whoever gets it has to find out how long the rows are. The number may help, because $1{,}679=23\cdot73$, and both of these are prime. With 73 rows of 23 one sees a human being, the Sun with its planets, and the telescope. The stars are about 25,000 light years away, and so an answer will take a little time.
-
-*Source: Bill Steele, Cornell Chronicle, 12 November 1999; SETI Institute, "Arecibo".*
-:::
-
-::: links
-**Next tale:** 2.1, *Two Ways to See One Secret*, where three pairs of scales breathe, and somebody sits in front of a small door.
-
-**Look back:** 1.1, *Where Is the Boat Going?*, where an arrow became a list. And 1.4, *The Man Who Pulled for Nothing*, where the dot product measured how much two lists agree.
-
-**A postcard from the station C5** (Data Analysis): *"Dear Alice, here every flower is a list of four numbers, and flowers of one family stand close together. We have a thousand of them. The smell got lost on the way. Edmund & Sons, Branch of Pressed Flowers."*
-
-**A postcard from the station P5** (Information Theory): *"Dear Oliver, on the second night your friend sent a hundred flashes to tell you nine things. With us one pays by the flash. Edmund & Sons, Branch for Short Telegrams."*
-
-**In the Math3 Handbook:** A1, section 1.7, with the week of a shop in `ex:shop-week`. The rules for lists of each length are in definition `def:dot-product`, definition `def:angle` and theorem `thm:cauchy-schwarz`.
-:::
+*Source: Cornell Chronicle, 12 November 1999, on the Arecibo message.*
