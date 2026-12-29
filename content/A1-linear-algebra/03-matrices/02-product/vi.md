@@ -1,227 +1,180 @@
 ---
-title: Hai cỗ máy không chịu đổi chỗ
+title: Tấm biển trước cửa hàng Edmund
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cây cầu kéo của lâu đài phía đông cứ đứng thẳng và không chịu nằm xuống, vì hai cỗ máy của nó đã rơi xuống hào. Một cỗ biết xoay, một cỗ biết kéo dài. Trong nhà kho của giáo sư có cả hai loại: máy xoay mang tấm biển 0 −1 và 1 0, máy kéo dài mang tấm biển 2 0 và 0 1. Thứ Bảy này bạn đọc đến. Oliver hỏi cỗ nào đi trước, và Alice bảo cỗ nào trước mà chẳng được.
+Ông Edmund cần treo một tấm biển, mà cả cửa hàng chỉ còn đúng một chỗ treo được. Đó là cây cột gỗ cạnh cửa ra vào, cao lêu nghêu và hẹp đến nỗi con mèo ngồi trước cột là che khuất cả chân cột. Hình vẽ thì đã có sẵn: một cây nến trên tấm bìa vuông. Ông vẽ lúc đêm khuya, cây nến nằm ngang, vì lúc ấy ông cũng đang nằm nghiêng.
+
+Bìa vuông mà treo lên cột hẹp thì trông như con tem dán vào cán chổi. Nhưng Alice và Oliver biết trong nhà kho có hai cỗ máy giúp được việc này. Một cỗ kéo mọi hình rộng gấp đôi, một cỗ quay mọi hình một phần tư vòng. Cho tấm bìa qua cỗ kéo rồi qua cỗ quay, cây nến sẽ dài ra, rồi đứng dậy.
+
+Các cỗ máy trong kho đứng trên một băng chuyền chạy từ phải sang trái. Không ai biết vì sao ngày xưa người ta lắp như thế, chỉ nghe giáo sư Abel bảo rằng nhờ vậy mà ông đỡ phải giảng rất nhiều. Alice đặt tấm bìa lên đầu bên phải. Ở đầu bên trái, một cây nến cao và thon hiện ra, ngọn lửa ở trên cùng, vừa khít cây cột như thể được vẽ riêng cho nó.
+
+![Hình 1. Băng chuyền chạy từ phải sang trái. Tấm bìa gặp máy kéo trước, máy quay sau.](figs/01-vi.svg)
+
+Việc gì ông Edmund cũng làm hai lần, nên ông xin thêm một tấm biển nữa cho cửa sau. Lần này Alice đứng nhìn hai cái hộp mà nghĩ. Hai cỗ máy, tám ô cửa sổ. Liệu một cỗ máy bốn ô có làm thay được việc của cả hai không?
+
+## Hai mũi tên đi băng chuyền
+
+Truyện trước đã cho ta biết cách đọc một cỗ máy: hai cột của ma trận là chỗ dừng của hai mũi tên ngắn $(1,0)$ và $(0,1)$. Thế là Alice không gửi tấm bìa nữa. Cô gửi hai mũi tên, rồi đứng xem mỗi mũi tên ra sao ở từng trạm.
+
+| Mũi tên | Sau cỗ máy thứ nhất, $S$ | Sau cỗ máy thứ hai, $R$ |
+|---|---|---|
+| Sang phải một ô, $(1,0)$ | $(2,0)$ | $(0,2)$ |
+| Đi lên một ô, $(0,1)$ | $(0,1)$ | $(-1,0)$ |
+
+![Hình 2. Hai mũi tên ngắn ở từng trạm của băng chuyền. Đọc từ phải sang trái.](figs/02-vi.svg)
+
+Cột cuối của bảng cho biết tất cả những gì ta cần. Hai chỗ dừng $(0,2)$ và $(-1,0)$ chính là hai cột của cỗ máy mới. Cỗ máy ấy gọi là **tích** của $R$ và $S$, viết là $RS$:
+
+$$RS=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}2&0\\0&1\end{pmatrix}=\begin{pmatrix}0&-1\\2&0\end{pmatrix}$$
+
+Hãy để ý thứ tự hai chữ cái. Mũi tên $\mathbf x$ luôn đứng bên phải cỗ máy, như trong $S\mathbf x$. Muốn $R$ làm việc tiếp với kết quả ấy thì phải viết $R$ vào bên trái: $R(S\mathbf x)$. Vậy cỗ máy đứng sát mũi tên làm trước, và ta đọc một tích từ phải sang trái, đúng chiều băng chuyền chạy.
+
+Hai ma trận $A$ và $B$ nào cũng theo quy tắc này. Mũi tên thứ nhất dừng ở cột thứ nhất của $B$, rồi $A$ đưa cột ấy đi tiếp. Do đó cột thứ nhất của $AB$ là $A$ nhân với cột thứ nhất của $B$, cột thứ hai là $A$ nhân với cột thứ hai, và cứ thế.
+
+## Oliver đi đường tắt
+
+Oliver thấy cho mũi tên đi băng chuyền chỉ để lấy bốn con số thì lâu la quá. Cậu đặt hai bảng chồng lên nhau rồi nhân từng số với số nằm ngay bên dưới: $0\cdot2$, rồi $-1\cdot0$, rồi $1\cdot0$, rồi $0\cdot1$. Cậu vặn núm theo các kết quả ấy, thả tấm bìa thứ hai vào và ra khay đứng chờ.
+
+Trên khay hiện ra một dấu chấm bé tí.
+
+Cả bốn kết quả của cậu đều bằng không, mà cỗ máy toàn số không thì đưa mọi điểm về gốc tọa độ. Nhân hai bảng theo từng ô như thế không phải là bị cấm, có nơi người ta vẫn dùng. Nhưng phép nhân ấy chẳng cho biết gì về hai cỗ máy đứng nối nhau. Một ô của $R$ không chờ con số nằm cùng ô trong $S$. Nó chờ cái mà cỗ máy trước thả vào khe.
+
+Lần thử thứ hai sai một cách thú vị hơn. Oliver khiêng hai cỗ máy thật ra cửa sau, đặt cạnh nhau dưới đất. Quen đọc sách, cậu bắt đầu từ bên trái. Thế là tấm bìa qua máy quay trước, máy kéo sau. Vẫn tấm bìa ấy, vẫn hai cỗ máy ấy.
+
+![Hình 3. Cửa hàng với hai tấm biển. Cả hai tấm bìa đều đi qua đúng hai cỗ máy như nhau.](figs/03-vi.svg)
+
+::: {.verse}
+**Cây nến và miếng phô mai**
+
+| Nến nằm, kéo trước cho dài,
+| Dựng lên một cái, treo ngoài cột hiên.
+| Khách qua cứ thấy là liền
+| Vào mua nến sáng, trả tiền, xách đi.
+|
+| Cây sau dựng trước, lạ kỳ!
+| Kéo ra mới thấy béo ì một cây.
+| Có bà ghé tiệm chiều nay:
+| "Phô mai ngon quá, gói ngay một cân!"
+|
+| Hai bên máy đứng tần ngần:
+| Chỉ sai thứ tự một lần mà thôi.
 :::
 
-"Tám ô," Alice nói và đặt thước xuống. "Vừa khít."
+Kéo lúc cây nến đang nằm thì nến dài ra. Kéo lúc nến đã đứng thì lực kéo đi ngang thân, và nến béo ra. Hai mũi tên kể lại chuyện ấy bằng số:
 
-Cái hào là cô mượn của mẹ. Nó là một cái khay nướng, bên trong có nước thật. Bên bờ phải là lâu đài, mà cho đến sáng hôm ấy vẫn còn là hộp bánh quy. Alice đã dán giấy ô vuông dưới đáy khay, và một ô là một mét.
+$$SR=\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}=\begin{pmatrix}0&-2\\1&0\end{pmatrix}$$
 
-Các số đo nằm ở mặt sau lá thư của Delia. Hào rộng tám mét. Cầu đứng ở cổng, cao bốn mét.
+Vậy $RS$ và $SR$ là hai cỗ máy khác nhau. Với số thường, $3\cdot5$ và $5\cdot3$ bằng nhau. Với ma trận thì **thứ tự có ý nghĩa**. Cũng có những cặp không bận tâm. Hai phép quay đổi chỗ cho nhau được, vì góc cộng theo thứ tự nào cũng thế. Kéo sang ngang và kéo lên cao cũng đổi chỗ được, vì mỗi phép lo một hướng riêng. Ta nói hai ma trận như vậy **giao hoán**. Nhưng đó là gặp may, lần nào cũng phải kiểm tra.
 
-"Thế thì nó ngắn quá," Oliver nói.
+## Hàng, cột và giỏ ăn sáng
 
-"Nó dài ra được mà. Bà ấy viết là nó làm bằng những tấm đồng lồng vào nhau, rút ra được như ống nhòm. Cỗ máy kéo dài là để làm việc ấy."
+Cho mũi tên đi băng chuyền thì dễ hiểu, nhưng gặp bảng lớn thì chậm. Cách tính nhanh nằm ngay trên quầy của ông Edmund. Ông bán hai loại giỏ, và ông biết trong mỗi giỏ có gì, mỗi món nặng bao nhiêu, giá bao nhiêu.
 
-Vậy cây cầu là một mũi tên. Lúc đứng, nó là $(0,4)$: không bước nào sang phải, bốn bước lên trên. Lúc nằm, nó phải là $(-8,0)$: tám bước sang trái, không bước nào lên trên. Alice đã cắt nó bằng giấy, một dải cao bốn ô. Cỗ xe ngựa của thư viện là một bao diêm lắp bốn cái cúc áo, bên trong có hai quả nho khô ngồi.
+| | Giỏ ăn sáng | Giỏ làm bánh |
+|---|---:|---:|
+| Hộp trà | 2 | 1 |
+| Túi đường | 1 | 2 |
+| Bao bột | 1 | 3 |
 
-Một dải băng chuyền bằng da chạy dọc giữa nhà kho. Cô của giáo sư thích làm việc theo dây chuyền. Đặt một thứ lên băng, nó chui vào cỗ này, rồi cái gì chui ra lại đi tiếp vào cỗ sau.
+Bảng này là một ma trận $B$. Đưa vào số giỏ, ta lấy ra lượng hàng. Mấy chiếc cân và bảng giá ở truyện trước là ma trận $A$: đưa vào lượng hàng, lấy ra khối lượng và giá tiền. Đặt nối nhau, chúng đổi thẳng số giỏ thành khối lượng và giá tiền:
 
-"Anh đẩy cỗ nào lên trước?" Oliver hỏi.
+$$AB=\begin{pmatrix}1&2&5\\4&3&2\end{pmatrix}\begin{pmatrix}2&1\\1&2\\1&3\end{pmatrix}=\begin{pmatrix}9&20\\13&16\end{pmatrix}$$
 
-Chuyện này Alice đã nghĩ từ lúc nằm trên giường. "Máy kéo dài. Cầu thì phải đủ dài rồi mới nằm xuống. Nằm xuống trước thì nó chỉ tới giữa hào, rồi ai ra tận đó mà kéo?"
+Số 20 ở đâu ra? Đó là khối lượng của một giỏ làm bánh. Hộp trà nặng 1 ki-lô-gam, có 1 hộp. Túi đường nặng 2, có 2 túi. Bao bột nặng 5, có 3 bao. Cộng lại được $1\cdot1+2\cdot2+5\cdot3=20$. Ta vừa đi dọc hàng thứ nhất của $A$, vừa đi xuống cột thứ hai của $B$, nhân từng cặp rồi cộng.
 
-Không ai cãi được. Lý do ấy nghe rất phải.
+![Hình 4. Một phần tử của tích. Đi dọc một hàng của ma trận thứ nhất và đi xuống một cột của ma trận thứ hai.](figs/04-vi.svg)
 
-## Hai quả nho khô
+Phần tử nào cũng tính như vậy: phần tử của $AB$ ở hàng $i$, cột $j$ là **hàng $i$ của $A$ nhân cột $j$ của $B$**. Chẳng ai bày ra quy tắc này để làm khổ học trò. Khối lượng của một giỏ là tổng theo mọi thứ nằm trong giỏ, còn hàng và cột là hai bản kê cần cho phép cộng ấy.
 
-Oliver dựng cây cầu giấy lên băng chuyền rồi quay cả hai tay quay. Nó chui vào máy kéo dài. Nó chui vào máy xoay. Cuối cùng nó chui ra, nằm ngang thật. Alice bưng nó đến cổng hộp bánh quy và gác lên mặt nước.
+Câu chuyện này cũng cho biết khi nào thì có tích. Hàng hóa đi ra từ $B$ rồi đi vào $A$, nên hai bảng phải nói về cùng ba mặt hàng. Tính bằng số thì số cột của $A$ phải bằng số hàng của $B$. Ma trận $m\times n$ nhân ma trận $n\times p$ được ma trận $m\times p$, và số $n$ ở giữa biến mất. Đem bảng giá và cân nhân với chính bảng ấy thì vô nghĩa, vì khe đang chờ trà, đường và bột, không ai nhét khối lượng với giá tiền vào đó được.
 
-Cầu bắt đầu ở lâu đài, ra đến giữa hào thì hết.
+![Hình 5. Kích thước của một tích. Thứ đi ra từ B phải đúng là thứ đi vào A.](figs/05-vi.svg)
 
-"Bốn ô," Oliver nói. Cậu vừa đếm xong.
+## Ba cỗ trên băng chuyền
 
-Nhưng bao diêm thì đã lăn bánh. Nó lăn rất êm. Nó lăn đến đầu cầu, và không dừng lại ở đó.
+Trên băng chuyền có ba cỗ máy $A$, $B$ và $C$. Ta có thể gộp $B$ với $C$ thành một, hoặc gộp $A$ với $B$. Oliver chờ xem rắc rối, vì cậu vừa được dặn rằng thứ tự có ý nghĩa. Nhưng ở đây không cỗ nào đổi chỗ. Tờ giấy vẫn qua $C$, rồi $B$, rồi $A$, cho dù hai cỗ nào nằm chung một hộp:
 
-![Hình 1. Kéo dài trước, xoay sau. Cây cầu nằm xuống, nhưng chỉ ra đến giữa hào.](figs/1-tin.svg)
+$$(AB)C=A(BC)$$
 
-Giáo sư mở cuốn sổ tay. Trang ghi tối thứ Hai chỉ có đúng một chữ, và chữ ấy là *Khăn*. Ông mang theo ba cái.
+![Hình 6. Hai cách xếp ba cỗ máy vào hộp. Tờ giấy vẫn đi qua ba cỗ máy ấy theo đúng thứ tự ấy.](figs/06-vi.svg)
 
-"Máy kéo dài hỏng rồi," Alice vừa lau một quả nho khô vừa nói.
+Vì thế tích của ba ma trận không cần dấu ngoặc. Kết quả không đổi, nhưng công sức thì có đổi. Nhân hai bảng 1000 hàng 1000 cột, mỗi phần tử tốn 1000 phép nhân, mà có một triệu phần tử, vậy là một tỉ phép nhân. Nếu chỉ có một mũi tên muốn đi, cứ để mũi tên đi: $A(B\mathbf x)$ chỉ tốn hai triệu.
 
-"Hôm qua nó còn chạy mà."
+Có nhiều mũi tên thì ngược lại. Một con rồng trong phim hoạt hình có thể có 100.000 đỉnh, và mỗi đỉnh phải quay, phải kéo, phải nghiêng, cứ cho là qua năm ma trận. Đi lần lượt thì tốn 2.000.000 phép nhân. Nếu nhân năm ma trận với nhau trước, hết 32 phép nhân, thì mỗi đỉnh chỉ còn phải qua một cỗ máy. Cả con rồng tốn 400.032 phép. Bức hình nào trong phim cũng phải tính lại một lượt, nên rất đáng công.
 
-"Thì hôm nay nó hỏng!" Cô cắt một dải thứ hai, chỉ cho đi qua máy kéo dài, rồi rút nó ra khỏi khe. Cô giơ nó cạnh dải thứ nhất. Cả hai đều cao bốn ô.
+Một cỗ máy cũng có thể đứng nhiều lần trên băng chuyền. Khi ấy ta viết lũy thừa: $R^2=RR$ là nửa vòng, còn $R^4$ là trọn một vòng, mọi thứ trở về như cũ. Ma trận không làm gì cả gọi là **ma trận đơn vị** $I$. Trên đường chéo từ góc trên bên trái xuống góc dưới bên phải là các số 1, mọi chỗ khác là số 0, vì mỗi mũi tên ngắn phải dừng đúng nơi xuất phát. Ma trận này đóng vai số 1: $AI=A$ và $IA=A$.
 
-Oliver đang ăn trứng luộc. Cậu nhìn hai dải giấy một lúc lâu.
+![Hình 7. Các lũy thừa của phép quay một phần tư vòng. Qua bốn lần, tấm bìa trở về như cũ.](figs/07-vi.svg)
 
-"Không giống nhau đâu," cậu nói. "Dải này béo."
+Còn một thói quen của số thường mà ta phải để lại ngoài cửa nhà kho. Tích của hai số bằng 0 thì phải có một số bằng 0. Nhưng hãy xem cỗ máy này. Nó lấy chiều cao của mỗi điểm, đặt nằm xuống phía bên phải, còn lại vứt hết:
 
-Nó béo thật. Dải mới không cao hơn dải cũ tí nào, nhưng dày gấp đôi.
+$$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=\begin{pmatrix}0&0\\0&0\end{pmatrix}$$
 
-"Lại là con bò," Oliver nói. "Ngôi nhà của con bò dài ấy. Nó rộng ra chứ có cao lên đâu." Cậu cầm dải giấy, dựng nó lên bàn, đặt nó nằm xuống, rồi lại dựng lên. "Cỗ này không làm cho cái gì *dài* ra cả. Nó chỉ biết kéo sang ngang. Mà cây cầu đang đứng thì làm gì có bề ngang. Nó chỉ có bề dày thôi."
+Qua lần thứ nhất, ngôi nhà chỉ còn là một vạch trên mặt đất. Vạch ấy không có chiều cao, nên qua lần thứ hai thì chẳng còn gì. Vậy mà $N$ đâu có bằng không. Cũng vì thế ta không được giản ước: từ $AB=AC$ không suy ra được $B=C$, bởi có thể $A$ đã vứt đi đúng cái phần mà $B$ và $C$ khác nhau.
 
-Hai cỗ máy đều đúng loại, và chẳng cỗ nào hỏng. Bạn sẽ làm gì với băng chuyền? Hãy đi theo mũi tên $(0,4)$ qua cả hai cỗ, và ghi lại từng chỗ nó dừng. Bạn thử đi đã, rồi hãy đọc tiếp.
+![Hình 8. Ngôi nhà đi qua N hai lần. Lần đầu thành một vạch, lần sau thành một điểm.](figs/08-vi.svg)
 
-## Đổi chỗ
+## Con đường đã đi
 
-Phải cả ba người với một cây xà beng mới đổi chỗ được hai cỗ máy. Rồi Oliver đặt một dải giấy mới lên băng.
+![Hình 9. Từ hai cỗ máy trên băng chuyền đến các quy tắc của phép nhân.](figs/09-vi.svg)
 
-Máy xoay trước. Dải giấy chui ra, nằm ngang, dài bốn ô, một cây cầu trông thật tội nghiệp. Alice cắn môi. Rồi băng chuyền đưa nó vào máy kéo dài, và máy kéo nó sang ngang. Lần này, cây cầu đang nằm đúng theo chiều ngang ấy.
+Một cỗ máy làm thay được việc của hai cỗ, và cỗ nào làm trước thì phải để ý. Cây cột cửa trước đã có cây nến thon của nó. Cây nến béo đến giờ vẫn treo ở cửa sau, và ông Edmund đã bắt đầu bán thêm phô mai.
 
-| | Lúc đầu | Sau cỗ thứ nhất | Sau cỗ thứ hai |
-|---|---|---|---|
-| kéo dài rồi xoay | $(0,4)$ | $(0,4)$ | $(-4,0)$ |
-| xoay rồi kéo dài | $(0,4)$ | $(-4,0)$ | $(-8,0)$ |
+::: {.verse}
+**Ba cỗ máy cãi nhau**
 
-Cầu nối từ cổng sang tận bờ bên kia. Bao diêm chạy qua, chở hai quả nho khô mới. Hai quả cũ thì Alice ăn rồi, đằng nào chúng cũng ướt.
-
-![Hình 2. Vẫn hai cỗ máy ấy. Ở hàng trên, máy kéo dài đi trước và chỉ kéo được bề dày của cầu. Ở hàng dưới, máy xoay đi trước.](figs/2-orders.svg)
-
-"Nhưng vẫn là hai cỗ máy ấy mà," Alice nói. "Hai nhân ba bằng ba nhân hai. Từ bé đến giờ em có bao giờ phải hỏi số nào đi trước đâu!"
-
-"Có lần ông bóc vỏ trứng xong rồi mới luộc," giáo sư nói.
-
-Oliver nhìn quả trứng của mình với vẻ kính trọng hẳn lên.
-
-Alice không chịu thua nhanh thế. Cô thử máy xoay với tấm gương, rồi thử tấm gương với máy kéo dài, xuôi một lần, ngược một lần, và lần nào trong tay cô cũng là hai ngôi nhà khác nhau. Trong ba cỗ, không hai cỗ nào chịu đổi chỗ. Cô xếp những ngôi nhà thành một hàng dài trên sàn. Sau đó cô không nhắc gì đến hai nhân ba nữa.
-
-## Một tấm biển cho cả hai
-
-"Vậy là mình cần hai chỗ trống trong bộ đồng hồ, một dải băng chuyền và một người cầm xà beng," Oliver nói. "Hay là để chiếc hộp làm?"
-
-Chiếc hộp gỗ bốn núm vẫn đứng trên kệ phía trên cửa.
-
-"Hộp là một cỗ máy," Alice nói, "còn đây là hai." Rồi cô dừng lại. "Chiếc hộp cần gì nhỉ?"
-
-"Bốn con số."
-
-"Thế khi nào một thứ có bốn con số? Khi nó công bằng. Máy xoay công bằng. Máy kéo dài công bằng. Đưa một thứ công bằng qua một thứ công bằng thì..." Cô với lấy viên phấn. "Thì lại chỉ cần hai mũi tên. Có điều em cho chúng đi qua *cả hai* cỗ."
-
-Và cô làm ngay trên sàn. Một bước sang phải chui vào máy xoay, ra thành $(0,1)$. Mũi ấy vào máy kéo dài thì chẳng có gì để kéo, nên vẫn là $(0,1)$. Một bước lên trên chui vào máy xoay, ra thành $(-1,0)$, rồi máy kéo dài biến nó thành $(-2,0)$. Cô viết hai câu trả lời từ trên xuống, cạnh nhau:
-
-$$\begin{pmatrix}0&-2\\1&0\end{pmatrix}$$
-
-Oliver vặn bốn núm. Cậu đút cây cầu giấy đang đứng vào khe trước của hộp, và nó chui ra ở khe sau, nằm ngang, dài tám ô. Băng chuyền chẳng nhúc nhích. Giáo sư gấp mấy cái khăn lại.
-
-![Hình 3. Cho hai mũi tên lần lượt đi qua hai cỗ máy. Nơi chúng đến chính là tấm biển của cỗ máy làm cả hai việc.](figs/3-one-plate.svg)
-
-"Lần nữa đi," Oliver nói. "Chọn hai cỗ khó chịu hơn." Cậu lấy cỗ thứ bảy, cỗ đẩy mọi thứ nghiêng đi, biển ghi 1 1 và 0 1. Sau nó, cậu đặt cỗ bên cửa sổ, biển ghi 2 1 và 1 3.
-
-Một bước sang phải qua cỗ đầu thì giữ nguyên, qua cỗ sau thì thành $(2,1)$. Một bước lên trên qua cỗ đầu thành $(1,1)$, và cỗ sau biến nó thành $(3,4)$.
-
-$$\begin{pmatrix}2&1\\1&3\end{pmatrix}\begin{pmatrix}1&1\\0&1\end{pmatrix}=\begin{pmatrix}2&3\\1&4\end{pmatrix}$$
-
-"Số 4 ở đâu ra?" cậu hỏi. "Anh muốn biết từng số ở đâu ra." Cậu đặt một ngón tay lên tấm biển của cỗ đi trước và lần xuống theo cột phải. 1, 1. Cậu đặt ngón tay kia lên tấm biển của cỗ đi sau và lần theo hàng dưới. 1, 3. "Một nhân một, rồi ba nhân một. Bốn! Chỉ có hàng này với cột này thôi, chẳng dính gì đến những số khác!"
-
-Họ thử với số 3. Hàng trên 2, 1 với cột phải 1, 1 ra đúng 3. Rồi họ thử nốt những số còn lại.
-
-![Hình 4. Hàng dưới của tấm biển trái, cột phải của tấm biển phải. Chúng gặp nhau ở góc dưới bên phải.](figs/4-row-column.svg)
-
-"Cỗ máy đi trước mà biển lại nằm bên *phải*," Alice nói. "Thế là ngược rồi."
-
-"Mũi tên đứng bên phải đấy chứ," giáo sư nói, và ông viết thêm một mũi tên vào sau cùng. "Nó gặp cỗ nào trước?"
-
-::: {.play #belt}
-![](figs/play-still.svg)
-
-**Băng chuyền.** Xếp các cỗ máy lên băng, cỗ nọ sau cỗ kia, cho đến khi cây cầu che khít cây cầu nét đứt. Băng đủ chỗ cho bốn cỗ, và một cỗ được dùng nhiều lần. Nếu bạn nghĩ rằng chẳng cách xếp nào làm được thì cứ nói thế. Trên giấy, bạn chơi bằng một dải giấy có cái móc ở một đầu. Một người lén cho nó đi qua hai hoặc ba cỗ máy và chỉ đưa ra hình cuối cùng. Người kia phải tìm ra băng chuyền.
+| Ba cỗ máy cãi nhau:
+| "Ghép hai ta trước nhé!"
+| "Không, ghép hai cỗ sau!"
+| Băng chuyền nghe khe khẽ:
+|
+| "Ghép cặp nào cũng được,
+| Giấy vẫn một đường qua.
+| Nhưng đứa nào đổi chỗ,
+| Ra gì, đừng hỏi ta!"
 :::
+
+Oliver thấy thương tấm bìa đã hóa thành phô mai. Cậu gỡ nó xuống, chìa vào khay, chỗ mà xưa nay đồ vật chỉ có *đi ra*, rồi hỏi liệu có bắt được cỗ máy trả lại thứ nó đã nhận hay không. Chuyện đó còn tùy cỗ máy, như ta sẽ thấy.
 
 ## Bí mật toán học
 
-Nếu vector $\mathbf{x}$ đi qua cỗ máy $B$, rồi đi qua cỗ máy $A$, thì cái chui ra là $A(B\mathbf{x})$. Cỗ máy làm cả hai việc trong một vòng quay là **tích** $AB$:
+> Cho $A$ là ma trận $m\times n$, và $B$ là ma trận $n\times p$ có các cột $\mathbf b_1,\dots,\mathbf b_p$.
+>
+> **Tích** $AB$ là ma trận $m\times p$ có các cột $A\mathbf b_1,\dots,A\mathbf b_p$. Nó làm việc của $B$ trước rồi việc của $A$ sau: $(AB)\mathbf x=A(B\mathbf x)$.
+>
+> **Từng phần tử:** $(AB)_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}+\dots+a_{in}b_{nj}$, tức là hàng $i$ của $A$ nhân cột $j$ của $B$.
+>
+> **Những quy tắc vẫn đúng,** khi các kích thước khớp nhau: $(AB)C=A(BC)$, $A(B+C)=AB+AC$, $(A+B)C=AC+BC$ và $AI=IA=A$.
+>
+> **Những quy tắc không còn đúng:** $AB$ và $BA$ thường khác nhau. Từ $AB=0$ không suy ra $A=0$ hoặc $B=0$. Từ $AB=AC$ không suy ra $B=C$.
 
-$$(AB)\,\mathbf{x}=A(B\mathbf{x})$$
+Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Muốn cộng hai ma trận cùng kích thước, ta cộng các phần tử ở cùng vị trí. Quy tắc $A(B+C)=AB+AC$ chính là lời hứa ở truyện trước, rằng cỗ máy giữ nguyên phép cộng, áp dụng lần lượt cho từng cột. Số $0$ đứng một mình ở đây chỉ ma trận gồm toàn số không.
 
-Hãy đọc từ vector đọc ra. Ma trận đứng sát vector làm việc trước, và đó là ma trận bên phải.
+## Sổ tay của Alice
 
-Mỗi số của $AB$ là một hàng của $A$ nhân với một cột của $B$. Bạn nhân từng cặp rồi cộng lại:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $AB$ | Một cỗ máy thay cho hai cỗ trên băng chuyền | Gom nhiều bước vào một ma trận |
+| Đọc từ phải sang | Băng chuyền chạy từ phải sang trái | Biết cỗ máy nào làm trước |
+| Hàng nhân cột | Khối lượng của giỏ làm bánh | Tính nhanh một phần tử |
+| Thứ tự có ý nghĩa | Một cây nến thon và một miếng phô mai | Không đổi chỗ khi chưa kiểm tra |
+| Kích thước | Giỏ, hàng hóa, khối lượng và giá tiền | Biết tích có tồn tại hay không |
+| $(AB)C=A(BC)$ | Ba cỗ máy, hai cỗ nào chung hộp cũng được | Chọn cặp nào đỡ tốn công |
+| $N^2=0$ | Ngôi nhà, một vạch, một điểm | Nhớ rằng không được giản ước |
 
-$$\begin{pmatrix}a&b\\c&d\end{pmatrix}\begin{pmatrix}e&f\\g&h\end{pmatrix}=\begin{pmatrix}ae+bg&af+bh\\ce+dg&cf+dh\end{pmatrix}$$
+## Thử nghĩ xem
 
-Quy tắc này trông như do ai đó bịa ra vào một ngày bực bội. Nhưng chẳng ai bịa cả. Cứ cho hai mũi tên của $B$ đi qua $A$ rồi ghi lại nơi chúng đến, bạn sẽ được đúng nó.
+1. Phép trượt $L=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ làm ngôi nhà xiêu đi. Hãy tính $L^2$ và $L^3$. $L^{10}$ sẽ là gì?
+2. Cho $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ và $B=\begin{pmatrix}2&0\\1&3\end{pmatrix}$. Tính $AB$ và $BA$.
+3. Có người đặt 3 giỏ ăn sáng và 2 giỏ làm bánh. Hãy tìm khối lượng và giá tiền theo hai cách: tính lượng hàng trước rồi mới cân và tính tiền, hoặc dùng ngay $AB$.
 
-Gọi $S$ là máy kéo dài và $Q$ là máy xoay, thì cả câu chuyện hôm nay nằm trong một dòng:
-
-$$SQ=\begin{pmatrix}0&-2\\1&0\end{pmatrix}\qquad\text{nhưng}\qquad QS=\begin{pmatrix}0&-1\\2&0\end{pmatrix}$$
-
-Với các con số thì $ab$ và $ba$ luôn bằng nhau. Với ma trận thì phần lớn là không. Người ta nói phép nhân ma trận không **giao hoán**. Cũng có những cặp hòa thuận. Hai cỗ máy cùng xoay quanh góc giấy thì chẳng bao giờ cãi nhau, còn cỗ máy không làm gì cả, với tấm biển 1 0 và 0 1, thì hợp với tất cả mọi người. Nó tên là ma trận **đơn vị**.
-
-Có một điều bạn vẫn được làm như với các con số. Khi ba cỗ máy đứng thành hàng, bạn có thể gộp hai cỗ bên trái thành một tấm biển trước, hoặc gộp hai cỗ bên phải trước. $(AB)C$ và $A(BC)$ là cùng một cỗ máy, vì mũi tên vẫn đi qua đúng ba cỗ ấy theo đúng thứ tự ấy. Dấu ngoặc thì được dời. Chỗ đứng thì không.
-
-## Thử tại nhà: cuốn sách không chịu làm lành
-
-Đặt một cuốn sách trước mặt, bìa trước ngửa lên, sao cho bạn đọc được tên sách. Bạn cần hai động tác.
-
-*Dựng:* cầm cạnh ở xa bạn, nhấc lên một phần tư vòng, cho đến khi sách đứng trên cạnh ở gần bạn.
-
-*Xoay:* xoay cả cuốn sách trên mặt bàn một phần tư vòng sang trái, như xoay một cái đĩa.
-
-Hãy *dựng* rồi *xoay*. Cuốn sách đứng thẳng, và bìa nhìn sang phải. Đặt nó lại như cũ. Bây giờ hãy *xoay* rồi *dựng*. Bìa nhìn thẳng vào bạn, còn tên sách thì nằm nghiêng.
-
-![Hình 5. Cùng một cuốn sách và cùng hai động tác. Hàng trên dựng rồi xoay, hàng dưới xoay rồi dựng.](figs/5-book.svg)
-
-Trên một tờ giấy phẳng, hai phép quay lúc nào cũng đổi chỗ được cho nhau. Với một cuốn sách trong phòng thì ngay cả hai phép quay cũng không.
-
-## Câu đố
-
-1. Mũi tên $(1,3)$ đi qua máy kéo dài rồi đi qua tấm gương có biển $\begin{pmatrix}0&1\\1&0\end{pmatrix}$. Nó đến đâu? Nếu tấm gương đi trước thì nó đến đâu?
-2. Hãy gộp hai tấm biển thành một: $\begin{pmatrix}1&2\\0&1\end{pmatrix}\begin{pmatrix}3&0\\1&2\end{pmatrix}$. Rồi kiểm tra câu trả lời bằng mũi tên $(1,1)$.
-3. Có bốn cỗ máy: cỗ kéo mọi thứ rộng gấp đôi, cỗ kéo mọi thứ cao gấp ba, máy xoay, và cỗ phóng to mọi thứ gấp đôi. Những cặp nào đổi chỗ mà không có gì khác đi? Có một cỗ hợp với cả ba cỗ kia. Vì sao?
-
-::: answers
-**1.** Máy kéo dài trước: $(2,3)$ rồi $(3,2)$. Tấm gương trước: $(3,1)$ rồi $(6,1)$. **2.** Tấm biển là $\begin{pmatrix}5&4\\1&2\end{pmatrix}$. Mũi $(1,1)$ qua cỗ bên phải thành $(3,3)$, rồi qua cỗ bên trái thành $(9,3)$. Tấm biển mới cho $5+4=9$ và $1+2=3$. **3.** Hai cỗ kéo đổi chỗ được cho nhau, vì một cỗ chỉ kéo sang ngang, cỗ kia chỉ kéo lên cao. Máy xoay thì không đổi chỗ được với cỗ kéo nào. Cỗ phóng to hợp với cả ba. Nó đối xử với mọi hướng như nhau, nên trước đó có ai xoay bức tranh hay chưa thì nó cũng chẳng bận tâm.
+::: {.answers}
+**Đáp án.** 1. Phần tử ở góc trên bên phải đếm số lần trượt: $L^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $L^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, còn $L^{10}$ có số 10 ở chỗ ấy. Mỗi lần trượt đẩy mũi tên $(0,1)$ sang phải thêm một ô. 2. $AB=\begin{pmatrix}4&6\\10&12\end{pmatrix}$ và $BA=\begin{pmatrix}2&4\\10&14\end{pmatrix}$, hai kết quả khác nhau. 3. Lượng hàng là $B(3,2)=(8,7,9)$, tức là 8 hộp trà, 7 túi đường và 9 bao bột. Đem cân và tính tiền được $A(8,7,9)=(67,71)$. Dùng ngay $AB$: $9\cdot3+20\cdot2=67$ ki-lô-gam và $13\cdot3+16\cdot2=71$ đồng xu.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một cây cầu thật không nhảy phắt từ chỗ này sang chỗ kia. Nó hạ từ từ, và đi qua mọi vị trí ở giữa. Tấm biển chỉ nói nó bắt đầu ở đâu và kết thúc ở đâu. Còn một cỗ máy kéo do người biết việc chế tạo thì sẽ kéo các tấm đồng ra và để yên bề dày. Cỗ trong nhà kho thì kéo tất cả những gì nằm theo chiều của nó, đúng như một ma trận.
+**Quy tắc mà Max Born không dứt ra được.** Mùa hè năm 1925, Werner Heisenberg, khi ấy là phụ tá của Max Born, bị sốt cỏ khô nên xin nghỉ ra biển. Ông để lại cho Born một bài báo, trong đó những bảng số hình vuông lấy từ bên trong nguyên tử được nhân với nhau theo một quy tắc lạ. Về sau Born kể rằng ông cứ nghĩ mãi về quy tắc ấy. Suy nghĩ và mò mẫm suốt một tuần, ông chợt nhớ ra điều từng học ở thầy Rosanes tại Breslau: các bảng kia là ma trận, còn quy tắc kia là phép nhân ma trận. Trong nền vật lý mới này, tích phụ thuộc vào thứ tự, y như trên băng chuyền có cây nến.
 
-## Trên bến tàu
-
-Đến tối, bao diêm đã qua hào mười chín lượt. Hai quả nho khô thuộc đường rồi.
-
-Oliver đi dọc băng chuyền xem nó kết thúc ở đâu. Nó kết thúc ở ô vuông sạch. Hai con lăn vẫn còn đó, và dải da vắt qua con lăn cuối, hơi mòn. Vậy là hồi cô của giáo sư còn làm việc, thứ gì đi qua nhà kho cũng chui vào cỗ máy thứ chín sau cùng.
-
-"Ai đến sau cùng thì quyết định nhiều nhất," Alice nói sau lưng cậu. "Hôm nay em biết rồi."
-
-Euclid nằm trên băng chuyền và để cho nó chở đi một đoạn. Gần đến ô vuông thì nó xuống.
-
-::: verse
-| Kéo rồi xoay, nửa hào thôi,
-| Hai hành khách nhỏ rơi rồi, ướt nhem.
-| Xoay rồi kéo, tới bên thềm,
-| Ai vào trước viết phải, em nhớ nghe.
-:::
-
-"Giờ thì kéo nó lên lại," Oliver nói, và cậu nắm tay quay của chiếc hộp để quay ngược.
-
-Nó không chịu quay ngược. Cậu thử máy xoay, rồi thử máy kéo dài. Mọi tay quay trong nhà kho đều chỉ quay được một chiều.
-
-"Thế tối thứ Bảy bà ấy kéo cầu lên bằng cách nào?" cậu hỏi. "Khi mọi người về hết rồi?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Một tuần nghĩ về một quy tắc**
-
-Mùa hè năm 1925, Werner Heisenberg đưa cho Max Born một bài báo về nguyên tử rồi ra biển, vì ông bị dị ứng phấn hoa. Trong bài ấy ông nhân các bảng số vuông theo một quy tắc do ông tự tìm ra. Born không sao dứt khỏi quy tắc đó. Sau "một tuần suy nghĩ và thử đi thử lại rất căng", ông chợt nhớ đến điều thầy Rosanes dạy mình ở Breslau. Các bảng số ấy là ma trận, và các nhà toán học biết quy tắc này từ lâu. Với vị trí và động lượng của một hạt, điều đó có nghĩa là tích phụ thuộc vào thứ tự. Sau này Born kể rằng ông xúc động như một thủy thủ thấy đất liền sau chuyến đi dài.
-
-*Nguồn: Max Born, "The Statistical Interpretation of Quantum Mechanics", diễn văn Nobel, ngày 11 tháng 12 năm 1954.*
-:::
-
-::: card
-**Chưa ai biết · Phải nhân bao nhiêu lần?**
-
-Lấy hàng nhân cột thì hai tấm biển bốn số cần tám phép nhân. Năm 1969, Volker Strassen chỉ ra rằng bảy phép là đủ, nếu chịu cộng thêm một chút. Với những bảng lớn, chỗ tiết kiệm ấy càng lúc càng nhiều. Hai bảng có $n$ hàng, làm theo lối hàng nhân cột, cần khoảng $n^3$ phép nhân. Từ Strassen trở đi, người ta kéo số mũ 3 xuống từng chút một. Bài báo của Josh Alman và năm người nữa đưa nó xuống 2,371339, và cuối năm 2026 phần tóm tắt của bài đã ghi một số còn nhỏ hơn, 2,371177. Nó không thể xuống dưới 2, vì ít ra cũng phải nhìn từng con số một lần. Còn có tới gần 2 bao nhiêu tùy ý được không thì chưa ai biết.
-
-*Nguồn: J. Alman và cộng sự, "More Asymmetry Yields Faster Matrix Multiplication", arXiv:2404.16349.*
-:::
-
-::: links
-**Truyện sau:** 3.3, *Cỗ máy quay ngược thời gian*, nơi ba số không làm được nhiều chuyện hơn mọi con số khác.
-
-**Quay lại:** 3.1, *Chiếc hộp chứa bốn con số*. Hôm ấy hai mũi tên là đủ cho một cỗ máy. Hôm nay hai mũi tên vẫn đủ cho hai cỗ máy đứng thành hàng.
-
-**Bưu thiếp từ ga A18** (Vành không giao hoán): *"Alice thân mến, ở phố chúng tôi, tích nào cũng có bên trái và bên phải, và hàng quán hai bên không giống nhau. Cháu nhớ gửi cây cầu vào từ đúng đầu phố. Edmund & Sons, chi nhánh Phố Một Chiều."*
-
-**Bưu thiếp từ ga A28** (Hạng của tensor): *"Oliver thân mến, một tấm biển bé tí mà tám phép nhân ư? Chúng tôi làm bằng bảy, và chưa bao giờ làm được bằng sáu. Có người đã chứng minh là khỏi phải tìm nữa. Edmund & Sons, chi nhánh Công Thức."*
-
-**Trong Math3 Handbook:** A1, mục 3.2, định nghĩa `def:matrix-product`, định lý `thm:product-composition`, và ví dụ `ex:composition-order`.
-:::
+*Nguồn: Max Born, "The Statistical Interpretation of Quantum Mechanics", bài giảng Nobel, ngày 11 tháng 12 năm 1954.*

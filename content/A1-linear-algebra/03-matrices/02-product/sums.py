@@ -1,65 +1,64 @@
-"""Every number of A1 3.2 that a reader can check. mul(A, B) is the plate of: first B, then A."""
-from itertools import product
+"""The numbers of A1 3.2: the two machines for the shop sign, the boxes of Edmund, and the work of a product."""
+STRETCH, TURN = ((2, 0), (0, 1)), ((0, -1), (1, 0))
+GOODS = ((1, 2, 5), (4, 3, 2))  # kilograms and coins for one tin of tea, one bag of sugar, one sack of flour
+BOXES = ((2, 1), (1, 2), (1, 3))  # tea, sugar and flour in one breakfast box and in one baking box
+LOSE = ((0, 1), (0, 0))
+SHADOW = ((1, 0), (0, 0))
+ONE = ((1, 0), (0, 1))
+CORNERS, STEPS = 100_000, 5  # the dragon of the film
 
 
-def go(m, p):
-    return m[0]*p[0]+m[1]*p[1], m[2]*p[0]+m[3]*p[1]
+def product(a, b):
+    if len(a[0]) != len(b):
+        raise ValueError('the inner sizes do not match')
+    return tuple(tuple(sum(a[i][k] * b[k][j] for k in range(len(b))) for j in range(len(b[0]))) for i in range(len(a)))
 
 
-def mul(a, b):
-    """Send the two arrows of b through a, and write where they land downwards."""
-    p, q = go(a, (b[0], b[2])), go(a, (b[1], b[3]))
-    return p[0], q[0], p[1], q[1]
+def times(m, x):
+    return tuple(sum(a * b for a, b in zip(row, x, strict=True)) for row in m)
 
 
-S, Q, M, L, W = (2, 0, 0, 1), (0, -1, 1, 0), (0, 1, 1, 0), (1, 1, 0, 1), (2, 1, 1, 3)
+def entrywise(a, b):
+    return tuple(tuple(x * y for x, y in zip(r, s, strict=True)) for r, s in zip(a, b, strict=True))
 
-# the bridge: stretch and turn, turn and stretch
-assert go(S, (0, 4)) == (0, 4) and go(Q, (0, 4)) == (-4, 0) and go(S, (-4, 0)) == (-8, 0)
-assert mul(Q, S) == (0, -1, 2, 0) and mul(S, Q) == (0, -2, 1, 0)
-assert go(mul(S, Q), (0, 4)) == (-8, 0) and go(mul(Q, S), (0, 4)) == (-4, 0)
-assert go(Q, (1, 0)) == (0, 1) and go(S, (0, 1)) == (0, 1) and go(Q, (0, 1)) == (-1, 0) and go(S, (-1, 0)) == (-2, 0)
 
-# no two of the stretcher, the turner and the mirror change places
-assert all(mul(a, b) != mul(b, a) for a, b in ((S, Q), (S, M), (Q, M)))
+GOOD, BAD = product(TURN, STRETCH), product(STRETCH, TURN)  # the sign for the pillar, and the fat candle
 
-# the leaner first and the machine at the window second, then the other way
-assert mul(W, L) == (2, 3, 1, 4) and mul(L, W) == (3, 4, 1, 3)
-assert go(L, (0, 1)) == (1, 1) and go(W, (1, 1)) == (3, 4) and 1*1+3*1 == 4
 
-# row times column is the same as following the two arrows, and the grouping does not matter
-R = range(-1, 2)
-for a in product(R, repeat=4):
-    for b in product(R, repeat=4):
-        assert mul(a, b) == (a[0]*b[0]+a[1]*b[2], a[0]*b[1]+a[1]*b[3], a[2]*b[0]+a[3]*b[2], a[2]*b[1]+a[3]*b[3])
-        assert mul(mul(a, b), W) == mul(a, mul(b, W))
-    assert mul(a, (1, 0, 0, 1)) == a == mul((1, 0, 0, 1), a)
-
-# the book: x to the right, y away from you, z up. Stand it up, and turn it a quarter to the left
-stand = lambda p: (p[0], -p[2], p[1])  # noqa: E731
-turn = lambda p: (-p[1], p[0], p[2])  # noqa: E731
-front, top = (0, 0, 1), (0, 1, 0)
-assert (turn(stand(front)), turn(stand(top))) == ((1, 0, 0), (0, 0, 1))   # the cover looks to the right, the title is upright
-assert (stand(turn(front)), stand(turn(top))) == ((0, -1, 0), (-1, 0, 0))  # the cover looks at you, the title lies on its side
-
-# puzzles
-assert go(M, go(S, (1, 3))) == (3, 2) and go(S, go(M, (1, 3))) == (6, 1) and mul(M, S) == (0, 1, 2, 0) and mul(S, M) == (0, 2, 1, 0)
-A, B = (1, 2, 0, 1), (3, 0, 1, 2)
-assert mul(A, B) == (5, 4, 1, 2) and go(B, (1, 1)) == (3, 3) and go(A, (3, 3)) == (9, 3) == go(mul(A, B), (1, 1))
-T, E = (1, 0, 0, 3), (2, 0, 0, 2)
-D = dict(S=S, T=T, Q=Q, E=E)
-pairs = {(m, n) for m in D for n in D if m < n and mul(D[m], D[n]) == mul(D[n], D[m])}
-assert pairs == {('S', 'T'), ('E', 'S'), ('E', 'T'), ('E', 'Q')}
-
-# the play: at most four machines on the belt; the shortest belts for each job
-belts = {}
-for n in range(1, 5):
-    for b in product('SQM', repeat=n):
-        m = (1, 0, 0, 1)
-        for k in b:
-            m = mul({'S': S, 'Q': Q, 'M': M}[k], m)
-        belts.setdefault(m, []).append(''.join(b))
-assert belts[(0, -2, 1, 0)][0] == 'QS' and belts[(1, 0, 0, 2)][0] == 'MSM'
-assert sorted(b for b in belts[(-2, 0, 0, -1)] if len(b) == 3) == ['QQS', 'SQQ']
-assert all(abs(m[0]*m[3]-m[1]*m[2]) in (1, 2, 4, 8, 16) for m in belts)  # nothing gets smaller, so half a bridge cannot be made
-print('3.2 ok')
+if __name__ == '__main__':
+    assert times(STRETCH, (1, 0)) == (2, 0) and times(TURN, (2, 0)) == (0, 2)
+    assert times(STRETCH, (0, 1)) == (0, 1) and times(TURN, (0, 1)) == (-1, 0)
+    assert GOOD == ((0, -1), (2, 0))
+    assert times(TURN, (1, 0)) == (0, 1) and times(STRETCH, (0, 1)) == (0, 1)
+    assert times(TURN, (0, 1)) == (-1, 0) and times(STRETCH, (-1, 0)) == (-2, 0)
+    assert BAD == ((0, -2), (1, 0)) != GOOD
+    assert entrywise(TURN, STRETCH) == ((0, 0), (0, 0))  # the sheet of Oliver
+    c = product(GOODS, BOXES)
+    assert c == ((9, 20), (13, 16))
+    assert (1 * 1 + 2 * 2 + 5 * 3, 4 * 1 + 3 * 2 + 2 * 3) == (20, 16)
+    assert times(c, (3, 2)) == (67, 71) == times(GOODS, times(BOXES, (3, 2)))  # three breakfast boxes and two baking boxes
+    assert times(BOXES, (3, 2)) == (8, 7, 9)
+    assert len(product(BOXES, GOODS)) == 3
+    try:
+        product(GOODS, GOODS)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError
+    tall = ((1, 0), (0, 3))
+    assert product(STRETCH, tall) == product(tall, STRETCH) == ((2, 0), (0, 3))
+    half = product(TURN, TURN)
+    assert half == ((-1, 0), (0, -1))
+    assert product(half, half) == ONE
+    assert product(product(TURN, STRETCH), LOSE) == product(TURN, product(STRETCH, LOSE))
+    assert product(LOSE, LOSE) == ((0, 0), (0, 0))
+    assert times(LOSE, (1, 2)) == (2, 0) and times(LOSE, (2, 0)) == (0, 0)
+    assert product(SHADOW, ONE) == product(SHADOW, ((1, 0), (0, 5)))  # the same shadow, two different sheets
+    assert STEPS * 4 * CORNERS == 2_000_000
+    assert (STEPS - 1) * 8 + 4 * CORNERS == 400_032
+    assert 1000 ** 3 == 10 ** 9 and 2 * 1000 ** 2 == 2_000_000
+    # answers
+    lean = ((1, 1), (0, 1))
+    assert product(lean, lean) == ((1, 2), (0, 1)) and product(product(lean, lean), lean) == ((1, 3), (0, 1))
+    a, b = ((1, 2), (3, 4)), ((2, 0), (1, 3))
+    assert product(a, b) == ((4, 6), (10, 12)) and product(b, a) == ((2, 4), (10, 14))

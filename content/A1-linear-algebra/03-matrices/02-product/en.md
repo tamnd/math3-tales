@@ -1,227 +1,179 @@
 ---
-title: Two Machines That Would Not Change Places
+title: A Sign for Edmund's Door
+form: 2
 ---
 
-::: sofar
-**The story so far.** The drawbridge of the castle in the east stands up and will not lie down, because two machines have fallen into the moat. One of them turned and the other one stretched. The professor has both kinds in his shed, the turner with the plate 0 −1 over 1 0, and the stretcher with the plate 2 0 over 0 1. On Saturday the readers come. Oliver asked which machine goes first, and Alice said that it does not matter.
+Edmund needed a sign for his shop, and there was only one place for it. That was the wooden pillar beside the door, which is tall and so narrow that a cat can sit in front of it and hide it. The picture for the sign was ready. It was a candle on a square card. He had painted it late at night, and the candle lay on its side, because he had been lying on his side as well.
+
+A square card on a narrow pillar looks like a stamp on a broomstick. But Alice and Oliver knew two machines that could help. The first of them makes everything twice as wide. The second one makes a quarter turn. If the card went through the first and then through the second, the candle would be long, and then it would stand.
+
+The machines in the shed stand on a belt that runs from right to left. Nobody knows why it was built like that, but Professor Abel says that it saves him a great deal of explaining. Alice put the card on the belt at the right end. It came out at the left end tall and slender, with the flame on top, as if it had been painted for the pillar.
+
+![Figure 1. The belt runs from right to left. The card meets the stretching machine first and the turning machine second.](figs/01-en.svg)
+
+Edmund does everything twice, so he wanted a second sign for the back door. This time Alice looked at the two boxes and wondered. Two machines, eight windows. Could one machine with four windows do the work of both?
+
+## Two arrows ride the belt
+
+We know how to read a machine from the last tale: its columns are the places where the two short arrows land, $(1,0)$ and $(0,1)$. So Alice did not send the card. She sent the two arrows, and she watched each of them at both stations.
+
+| The arrow | After the first machine, $S$ | After the second machine, $R$ |
+|---|---|---|
+| One square to the right, $(1,0)$ | $(2,0)$ | $(0,2)$ |
+| One square up, $(0,1)$ | $(0,1)$ | $(-1,0)$ |
+
+![Figure 2. The two short arrows at each station of the belt. Read from right to left.](figs/02-en.svg)
+
+The last column of the table holds all that we need. The places $(0,2)$ and $(-1,0)$ are the columns of the new machine. It is called the **product** of $R$ and $S$, and we write it $RS$:
+
+$$RS=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}2&0\\0&1\end{pmatrix}=\begin{pmatrix}0&-1\\2&0\end{pmatrix}$$
+
+Look at the order of the letters. An arrow $\mathbf x$ stands on the right of the machine, as in $S\mathbf x$. If $R$ is to work on that, it must come in from the left: $R(S\mathbf x)$. So the machine next to the arrow works first, and a product is read from right to left, just as the belt runs.
+
+The rule works for each pair $A$ and $B$. The first arrow lands at the first column of $B$, and then $A$ sends this column on. So the first column of $AB$ is $A$ times the first column of $B$, the second is $A$ times the second, and so on.
+
+## Oliver takes the short way
+
+Oliver thought that this was a lot of riding for four numbers. He laid the two tables on top of each other and multiplied each number by the number under it: $0\cdot2$, then $-1\cdot0$, then $1\cdot0$, then $0\cdot1$. He set the dials to the results, sent the second card through, and waited at the tray.
+
+What came out was a very small dot.
+
+All four of his results were zero, and a machine with four zeros sends each point to the origin. You *can* multiply two tables entry by entry, and there are places where people do it. But it tells you nothing about two machines in a row, because an entry of $R$ does not wait for the entry of $S$ in the same window. It waits for whatever the first machine puts down in its slot.
+
+The second attempt went wrong in a more interesting way. Oliver carried the two real machines to the back door and put them on the ground side by side. He is used to books, so he began at the left. The card went through the turning machine first and through the stretching machine second. It was the same card and the same two machines.
+
+![Figure 3. The shop with its two signs. Both cards went through the same two machines.](figs/03-en.svg)
+
+::: {.verse}
+**The Candle and the Cheese**
+
+| A candle that lay on its side for the night
+| Was pulled to a length that was slender and right,
+| Was stood on its end, and was hung by the door,
+| And people bought candles, and came back for more.
+|
+| Its brother was stood on its end at the start,
+| And afterwards pulled, and came out like a tart.
+| The card was the same, the machines were the same,
+| And only the order was left for the blame.
+|
+| A lady looked in, and she said, "If you please,
+| I noticed your picture. A pound of that cheese."
 :::
 
-"Eight squares," said Alice, and she put the ruler down. "It is just right."
+If the candle lies while it is pulled, it gets longer. If it already stands, the pull goes across it, and it gets fat. The two arrows say it in numbers:
 
-She had borrowed the moat from her mother. It was a roasting tin, and there was real water in it. On the right bank stood the castle, which had been a biscuit tin until that morning. On the squared paper that Alice had glued under the moat, one square was one metre.
+$$SR=\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}=\begin{pmatrix}0&-2\\1&0\end{pmatrix}$$
 
-The measures were on the back of Delia's letter. The moat is eight metres wide. The bridge stands up at the gate, and it is four metres high.
+So $RS$ and $SR$ are two different machines. For ordinary numbers, $3\cdot5$ and $5\cdot3$ are the same. For matrices, **the order matters**. There are pairs that do not mind. Two turns can change places, because the angles add up in either order. So can a stretch to the side and a stretch upwards, because each of them works in its own direction. We say that such a pair **commutes**. But this is luck and must be checked each time.
 
-"Then it's too short," said Oliver.
+## Rows, columns and breakfast
 
-"It can get longer. She writes that it is made of brass plates that slide out of each other, like a telescope. That's what the stretcher was for."
+Riding is good for understanding, and too slow for a large table. The quick rule came from Edmund's counter. He sells two kinds of box, and he knows what is in each kind and what each thing weighs and costs.
 
-So the bridge was an arrow. Standing up it was $(0,4)$, no steps to the right and four up. Lying down it had to be $(-8,0)$, eight steps to the left and none up. Alice had cut it out of paper, a strip four squares high. The coach of the library was a matchbox on four buttons, and in it sat two raisins.
+| | Breakfast box | Baking box |
+|---|---:|---:|
+| Tins of tea | 2 | 1 |
+| Bags of sugar | 1 | 2 |
+| Sacks of flour | 1 | 3 |
 
-A leather belt ran through the middle of the shed. The professor's aunt had liked to do things in a row. You put something on the belt, and it went into one machine, and what came out went into the next one.
+This table is a matrix $B$. It takes in a number of boxes and gives out goods. The scales of the last tale are a matrix $A$, which takes in goods and gives out weight and price. One after the other, they turn boxes into weight and price:
 
-"Which one shall I push to the front?" asked Oliver.
+$$AB=\begin{pmatrix}1&2&5\\4&3&2\end{pmatrix}\begin{pmatrix}2&1\\1&2\\1&3\end{pmatrix}=\begin{pmatrix}9&20\\13&16\end{pmatrix}$$
 
-Alice had thought about it in bed. "The stretcher. A bridge must be long before it lies down. If it lies down first, it ends in the middle of the moat, and who is going to go out there and pull?"
+Where does the 20 come from? It is the weight of one baking box. A tin of tea weighs 1 kilogram, and there is 1 tin. A bag of sugar weighs 2, and there are 2 bags. A sack of flour weighs 5, and there are 3 sacks. That makes $1\cdot1+2\cdot2+5\cdot3=20$. We went along the first row of $A$ and down the second column of $B$, multiplied in pairs, and added.
 
-Nobody had an answer to that. It was a good reason.
+![Figure 4. One entry of the product. Go along a row of the first matrix and down a column of the second one.](figs/04-en.svg)
 
-## The raisins
+That is the rule for each entry: the entry of $AB$ in row $i$ and column $j$ is **row $i$ of $A$ times column $j$ of $B$**. Nobody invented it to annoy schoolchildren. The weight of a box is a sum over everything that is in the box, and the row and the column are the two lists for this sum.
 
-Oliver put the paper bridge on the belt, standing up, and turned both cranks. It went into the stretcher. It went into the turner. At the end it came out lying down, and Alice carried it to the gate of the biscuit tin and laid it over the water.
+The same story shows when a product exists. The goods come out of $B$ and go into $A$, so both tables must speak of the same three goods. In numbers, the columns of $A$ and the rows of $B$ must be equally many. An $m\times n$ matrix times an $n\times p$ matrix is an $m\times p$ matrix, and the $n$ in the middle disappears. The scales times the scales is nonsense: weights and prices do not go into a slot that waits for tea, sugar and flour.
 
-It began at the castle, and it went to the middle of the moat, and there it stopped.
+![Figure 5. The sizes of a product. What comes out of B must be what goes into A.](figs/05-en.svg)
 
-"Four," said Oliver, who had counted squares.
+## Three on the belt
 
-But the matchbox was already rolling. It rolled very nicely. It came to the end of the bridge, and it did not stop there.
+With three machines on the belt, $A$, $B$ and $C$, we can replace $B$ and $C$ by one, or $A$ and $B$. Oliver expected trouble, because he had just been told that order matters. But nobody changes places here. The sheet goes through $C$, then $B$, then $A$, whichever two of them share a box:
 
-![Figure 1. First the stretcher, then the turner. The bridge lies down, and it ends in the middle of the moat.](figs/1-tin.svg)
+$$(AB)C=A(BC)$$
 
-The professor opened his notebook. On the page of Monday evening there was one word, and the word was *Towels*. He had brought three.
+![Figure 6. Two ways to put three machines into boxes. The sheet goes through the same three machines in the same order.](figs/06-en.svg)
 
-"The stretcher is broken," said Alice, while she dried a raisin.
+So a product of three needs no brackets. The result does not care, but the work does. To multiply two tables with 1000 rows and 1000 columns, you need 1000 multiplications for each of a million entries, which makes a thousand million. If only one arrow wants to ride, let it ride: $A(B\mathbf x)$ costs two million.
 
-"It worked yesterday."
+With many arrows it is the other way round. A dragon in an animated film may have 100,000 corners, and each corner is turned, stretched and tilted, let us say by five matrices. One by one, that is 2,000,000 multiplications. Multiply the five matrices first, for 32 multiplications, and each corner rides through one machine only. The whole dragon then costs 400,032. This has to happen again for each picture of the film, so it is worth the trouble.
 
-"Then it's broken today!" She cut out a second strip, put it through the stretcher alone, and pulled it from the slot. She held it next to the first one. They were both four squares high.
+One machine can also stand on the belt many times. Then we write powers: $R^2=RR$ is a half turn, and $R^4$ is a full turn, after which everything is as it was before. The matrix that does nothing is called the **identity matrix** $I$. It has 1 on the diagonal from the upper left to the lower right, and 0 in all other places, because each short arrow must land where it started. It plays the part of the number 1: $AI=A$ and $IA=A$.
 
-Oliver was eating an egg. He looked at the two strips for some time.
+![Figure 7. The powers of the quarter turn. After four of them the card is back.](figs/07-en.svg)
 
-"It isn't the same," he said. "It's fat."
+There is one more habit from ordinary numbers that we must leave outside the shed. If a product of numbers is 0, one of them is 0. Now look at this machine. It takes the height of each point, lays it down to the right, and throws the rest away:
 
-It was fat. The new strip was not a bit higher than the old one, but it was twice as thick.
+$$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=\begin{pmatrix}0&0\\0&0\end{pmatrix}$$
 
-"That's the cow again," said Oliver. "The house for the long cow. It got wider, and it didn't get higher." He took the strip and stood it on the table, and then he laid it down, and then he stood it up again. "This machine doesn't make things *long*. It only pulls to the side. And a bridge that stands up hasn't got a side. It's only got a thickness."
+The first run leaves the house as a line on the ground. The line has no height, so the second run leaves nothing. But $N$ is not zero. For the same reason we cannot cancel: from $AB=AC$ it does not follow that $B=C$, because $A$ may have thrown away just the thing in which $B$ and $C$ differ.
 
-The two machines are the right ones, and none of them is broken. What would you do with the belt? Follow the arrow $(0,4)$ through both machines, and write down each stop. Try it before you read on.
+![Figure 8. A house that goes through N twice. It becomes a line, and then a point.](figs/08-en.svg)
 
-## The other way round
+## The road so far
 
-It took all three of them and an iron bar to exchange the machines. Then Oliver put a new strip on the belt.
+![Figure 9. From two machines on a belt to the rules of the product.](figs/09-en.svg)
 
-First the turner. The strip came out lying down, four squares long, and it was a poor sort of bridge. Alice bit her lip. Then the belt took it into the stretcher, and the stretcher pulled it to the side. This time the side was where the bridge was.
+One machine can do the work of two, and which of them comes first does matter. The pillar has its slender candle. The fat one hangs at the back door to this day, and Edmund has started to sell cheese.
 
-| | At the start | After the first machine | After the second machine |
-|---|---|---|---|
-| stretch, then turn | $(0,4)$ | $(0,4)$ | $(-4,0)$ |
-| turn, then stretch | $(0,4)$ | $(-4,0)$ | $(-8,0)$ |
+::: {.verse}
+**Three on a Belt**
 
-It reached from the gate to the other bank. The matchbox drove over it with two new raisins. Alice had eaten the old ones, because they were wet anyway.
-
-![Figure 2. The same two machines. In the upper row the stretcher goes first, and it finds only the thickness of the bridge. In the lower row the turner goes first.](figs/2-orders.svg)
-
-"But they are the same two machines," said Alice. "Two times three is three times two. I have never in my life had to ask which one goes first!"
-
-"I once peeled an egg and then boiled it," said the professor.
-
-Oliver looked at his egg with new respect.
-
-Alice did not give up so quickly. She tried the turner with the mirror, and she tried the mirror with the stretcher, first one way and then the other, and each time she had two different houses in her hands. No two of the three would change places. She laid the houses in a long row on the floor. After that she did not say anything more about two times three.
-
-## One plate for both
-
-"Now we need two holes in the clockwork, a belt, and somebody with an iron bar," said Oliver. "Can't the box do it?"
-
-The wooden box with the four knobs stood on the shelf over the door.
-
-"The box is one machine," said Alice, "and this is two." Then she stopped. "What does the box need?"
-
-"Four numbers."
-
-"And when has a thing got four numbers? When it's fair. The turner is fair. The stretcher is fair. If I send something fair through something fair..." She got the chalk. "Then two arrows are enough again. I only send them through *both*."
-
-So she did it on the floor. One step to the right goes into the turner and comes out as $(0,1)$. That goes into the stretcher, and the stretcher has nothing to pull. It stays $(0,1)$. One step up goes into the turner and comes out as $(-1,0)$, and the stretcher makes $(-2,0)$ of it. She wrote the two answers downwards, side by side:
-
-$$\begin{pmatrix}0&-2\\1&0\end{pmatrix}$$
-
-Oliver turned the knobs. He pushed the paper bridge into the slot of the box, standing up, and it came out at the back lying down and eight squares long. No belt had moved. The professor folded his towels.
-
-![Figure 3. Send the two arrows through both machines, one machine after the other. Where they land is the plate of the machine that does both.](figs/3-one-plate.svg)
-
-"Again," said Oliver. "With two that are worse." He took the seventh machine, which leans things over and has the plate 1 1 over 0 1. After it he put the one at the window, with 2 1 over 1 3.
-
-One step to the right stayed as it was in the first machine, and in the second it became $(2,1)$. One step up became $(1,1)$ in the first, and the second made $(3,4)$ of it.
-
-$$\begin{pmatrix}2&1\\1&3\end{pmatrix}\begin{pmatrix}1&1\\0&1\end{pmatrix}=\begin{pmatrix}2&3\\1&4\end{pmatrix}$$
-
-"Where does the 4 come from?" he said. "I want to know where each one comes from." He put his finger on the plate of the first machine and went down the right column. 1, 1. He put another finger on the plate of the second machine and went along the lower row. 1, 3. "One times one, and three times one. That's four! It's that row and this column, and nothing else."
-
-They tried it with the 3. The upper row 2, 1 and the right column 1, 1 make 3. They tried it with all of them.
-
-![Figure 4. Lower row of the left plate, right column of the right plate. They meet in the lower right corner.](figs/4-row-column.svg)
-
-"The machine that goes first has its plate on the *right*," said Alice. "That's the wrong way round."
-
-"The arrow stands on the right," said the professor, and he wrote one behind it. "Which machine does it meet first?"
-
-::: {.play #belt}
-![](figs/play-still.svg)
-
-**The belt.** Put machines on the belt, one behind the other, until the bridge covers the dashed one. There is room for four, and you may use the same machine twice. If you think that no belt can do it, say so. On paper you can play it with a strip of paper that has a hook at one end. One player puts it through two or three machines in secret and shows only the last picture. The other one must find the belt.
+| Three boxes stood along a line,
+| And each was sure its work was fine.
+| "I'll join with him before we start!"
+| "No, join with me. Leave him apart."
+| "The pairs," the belt said, "are for you.
+| The sheet goes through, as sheets will do.
+| But change your places in the row,
+| And what comes out, I do not know."
 :::
+
+Oliver felt sorry for the card that had become a cheese. He took it down, held it out to the tray, where things come *out*, and asked whether a machine could be made to give back what it had been given. That depends on the machine, as we shall see.
 
 ## The mathematical secret
 
-If the vector $\mathbf{x}$ goes through the machine $B$ and then through the machine $A$, what comes out is $A(B\mathbf{x})$. The machine that does both in one turn is the **product** $AB$:
+> Let $A$ be an $m\times n$ matrix, and let $B$ be an $n\times p$ matrix with the columns $\mathbf b_1,\dots,\mathbf b_p$.
+>
+> **The product** $AB$ is the $m\times p$ matrix with the columns $A\mathbf b_1,\dots,A\mathbf b_p$. It does the work of $B$ first and of $A$ second: $(AB)\mathbf x=A(B\mathbf x)$.
+>
+> **Entry by entry:** $(AB)_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}+\dots+a_{in}b_{nj}$, which is row $i$ of $A$ times column $j$ of $B$.
+>
+> **Rules that hold,** if the sizes fit: $(AB)C=A(BC)$, $A(B+C)=AB+AC$, $(A+B)C=AC+BC$ and $AI=IA=A$.
+>
+> **Rules that fail:** $AB$ and $BA$ are often different. From $AB=0$ it does not follow that $A=0$ or $B=0$. From $AB=AC$ it does not follow that $B=C$.
 
-$$(AB)\,\mathbf{x}=A(B\mathbf{x})$$
+The sign $(AB)_{ij}$ means the entry of $AB$ in row $i$ and column $j$. To add two matrices of the same size, add the entries in the same places. The rule $A(B+C)=AB+AC$ is the promise of the last tale, that a machine keeps sums, used for one column after the other. A bare $0$ stands here for a matrix with only zeros.
 
-You read it from the vector outwards. The matrix next to the vector goes first, and that is the one on the right.
+## Alice's notebook
 
-Each number of $AB$ is a row of $A$ times a column of $B$. You multiply the pairs and add them up:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $AB$ | One machine in place of two on the belt | Put many steps into one matrix |
+| Read from the right | The belt that runs from right to left | Know which machine works first |
+| Row times column | The weight of a baking box | Find one entry quickly |
+| The order matters | A slender candle and a cheese | Never change places without a check |
+| Sizes | Boxes, goods, weight and price | See whether a product exists |
+| $(AB)C=A(BC)$ | Three machines, any two in one box | Choose the pair that costs less work |
+| $N^2=0$ | A house, a line, a point | Remember that we cannot cancel |
 
-$$\begin{pmatrix}a&b\\c&d\end{pmatrix}\begin{pmatrix}e&f\\g&h\end{pmatrix}=\begin{pmatrix}ae+bg&af+bh\\ce+dg&cf+dh\end{pmatrix}$$
+## Think about it
 
-This rule looks as if somebody had made it up on a bad day. But nobody made it up. It is what you get when you send the two arrows of $B$ through $A$ and write down where they land.
+1. The shear $L=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ makes the house lean. What are $L^2$ and $L^3$? What will $L^{10}$ be?
+2. Take $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ and $B=\begin{pmatrix}2&0\\1&3\end{pmatrix}$. Find $AB$ and $BA$.
+3. Somebody orders 3 breakfast boxes and 2 baking boxes. Find the weight and the price in two ways: first the goods and then the scales, and with $AB$ at once.
 
-With $S$ for the stretcher and $Q$ for the turner, the tale of today is one line:
-
-$$SQ=\begin{pmatrix}0&-2\\1&0\end{pmatrix}\qquad\text{but}\qquad QS=\begin{pmatrix}0&-1\\2&0\end{pmatrix}$$
-
-For numbers, $ab$ and $ba$ are always the same. For matrices they mostly are not. People say that matrices do not **commute**. Some pairs do. Two machines that both turn about the corner never quarrel, and the machine that does nothing, with the plate 1 0 over 0 1, gets on with everybody. It is called the **identity**.
-
-One thing you may still do as with numbers. If three machines stand in a row, you may first make one plate out of the left two or first out of the right two. $(AB)C$ and $A(BC)$ are the same machine, because the arrow goes through the same three machines in the same order. You may change the brackets. You may not change the places.
-
-## Try it at home: the book that will not say sorry
-
-Lay a book in front of you, with the front cover up, so that you can read the title. You need two moves.
-
-*Stand:* take the edge that is far from you and lift it a quarter turn, until the book stands on its near edge.
-
-*Turn:* turn the whole thing a quarter turn to the left on the table, as you would turn a plate.
-
-Do *stand* and then *turn*. The book stands upright, and the cover looks to the right. Lay it back as it was. Now do *turn* and then *stand*. The cover looks at you, and the title lies on its side.
-
-![Figure 5. The same book and the same two moves. In the upper row it stands and then turns, and in the lower row it turns and then stands.](figs/5-book.svg)
-
-On a flat sheet two turns can always change places. For a book in the room even two turns will not do it.
-
-## Puzzles
-
-1. The arrow $(1,3)$ goes through the stretcher and then through the mirror with the plate $\begin{pmatrix}0&1\\1&0\end{pmatrix}$. Where does it land? And where does it land if the mirror goes first?
-2. Make one plate out of two: $\begin{pmatrix}1&2\\0&1\end{pmatrix}\begin{pmatrix}3&0\\1&2\end{pmatrix}$. Then test your answer with the arrow $(1,1)$.
-3. Here are four machines: the stretcher that makes things twice as wide, a stretcher that makes things three times as high, the turner, and a machine that makes everything twice as large. Which pairs change places without a difference? One machine gets on with all the others. Why?
-
-::: answers
-**1.** Stretcher first: $(2,3)$ and then $(3,2)$. Mirror first: $(3,1)$ and then $(6,1)$. **2.** The plate is $\begin{pmatrix}5&4\\1&2\end{pmatrix}$. The arrow $(1,1)$ becomes $(3,3)$ in the right machine, and $(9,3)$ in the left one. The new plate gives $5+4=9$ and $1+2=3$. **3.** The two stretchers change places, because one pulls only to the side and the other pulls only up. The turner does not change places with any of them. The machine that makes everything twice as large gets on with all three. It treats each direction in the same way, so it does not care whether somebody has turned the picture before.
+::: {.answers}
+**Answers.** 1. The upper right entry counts the shears: $L^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $L^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, and $L^{10}$ has a 10 there. Each shear pushes the arrow $(0,1)$ one more square to the right. 2. $AB=\begin{pmatrix}4&6\\10&12\end{pmatrix}$ and $BA=\begin{pmatrix}2&4\\10&14\end{pmatrix}$. They are different. 3. The goods are $B(3,2)=(8,7,9)$, that is 8 tins, 7 bags and 9 sacks. The scales give $A(8,7,9)=(67,71)$. With $AB$ at once: $9\cdot3+20\cdot2=67$ kilograms and $13\cdot3+16\cdot2=71$ coins.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real bridge does not jump from one place to the next. It goes down slowly, and it passes through all the places between. The plate only tells you where it begins and where it ends. And a real stretcher, built by people with sense, would pull the brass plates apart and leave the thickness alone. The one in the shed pulls everything that lies in its direction, as a matrix does.
-
-## On the landing
-
-In the evening the matchbox had been over the moat nineteen times. The raisins knew the way.
-
-Oliver walked along the belt to see where it ended. It ended at the clean square. The two rollers were there, and the leather hung down over the last one, a little worn. So whatever had gone through the shed in the aunt's time had gone into the ninth machine last of all.
-
-"What comes last does the most," said Alice behind him. "I know that now."
-
-Euclid lay on the belt and let himself be driven a short way. Before the square he got off.
-
-::: verse
-| First long and then down, and the raisins got wet.
-| First down and then long, and they haven't sunk yet.
-| The same two machines, and the same water under.
-| Write first on the right, or prepare for a blunder.
-:::
-
-"Now up again," said Oliver, and he took hold of the crank of the box to turn it back.
-
-It would not turn back. He tried the turner, and he tried the stretcher. All the cranks in the shed went one way only.
-
-"And how does she get it up again on Saturday night?" he asked. "When everybody has gone home?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A week of thought about a rule**
-
-In the summer of 1925 Werner Heisenberg gave Max Born a paper about atoms and went to the sea, because he had hay fever. In the paper he multiplied square arrays of numbers by a rule that he had found himself. Born could not take his mind off the rule. After "a week of intensive thought and trial" he remembered what his teacher Rosanes had taught him in Breslau. The arrays were matrices, and mathematicians had known the rule for a long time. For the place and the momentum of a particle this meant that the product depends upon the order. Born was as excited, he said later, as a sailor who sees the longed-for land after a long voyage.
+**A rule that would not leave Max Born alone.** In the summer of 1925, Werner Heisenberg, who was then the assistant of Max Born, had hay fever and took leave to go to the sea. He left a paper with Born. In it, square tables of numbers from the inside of the atom were multiplied by a strange rule. Born said later that he could not take his mind off this rule. After a week of thinking and trying, he remembered something that he had once learned from his teacher Rosanes in Breslau: the tables were matrices, and the rule was the product of matrices. In this new physics a product depends on the order, as it does on the belt with the candles.
 
 *Source: Max Born, "The Statistical Interpretation of Quantum Mechanics", Nobel Lecture, 11 December 1954.*
-:::
-
-::: card
-**Nobody knows yet · How many multiplications?**
-
-Row times column costs eight multiplications for two plates with four numbers each. In 1969 Volker Strassen showed that seven are enough, if one adds a little more. For large tables this saves more and more. Row times column needs about $n^3$ multiplications for tables with $n$ rows. Since Strassen people have pushed the exponent 3 down, step by step. A paper by Josh Alman and five others brought it to 2.371339, and at the end of 2026 its summary names a still smaller number, 2.371177. It cannot go below 2, because one must at least look at each number. Whether it can come as close to 2 as one likes, nobody knows.
-
-*Source: J. Alman and others, "More Asymmetry Yields Faster Matrix Multiplication", arXiv:2404.16349.*
-:::
-
-::: links
-**Next tale:** 3.3, *The Machine That Ran Backwards*, where three noughts do more than all the other numbers.
-
-**Look back:** 3.1, *The Box with Four Numbers*. Two arrows were enough for one machine. Today they were enough for two machines in a row.
-
-**A postcard from the station A18** (Noncommutative Rings): *"Dear Alice, in our street each product has a left side and a right side, and the shops on the two sides are not the same. Please send the bridge from the correct end. Edmund & Sons, One-Way Branch."*
-
-**A postcard from the station A28** (Tensor Rank): *"Dear Oliver, eight multiplications for one small plate? We do it with seven and have never found a way with six. Somebody has proved that we can stop looking. Edmund & Sons, Recipe Branch."*
-
-**In the Math3 Handbook:** A1, section 3.2, definition `def:matrix-product`, theorem `thm:product-composition`, and the example `ex:composition-order`.
-:::
