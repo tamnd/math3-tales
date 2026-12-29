@@ -1,201 +1,190 @@
 ---
-title: Câu trả lời gần sự thật nhất
+title: Cách cân một con mèo không muốn bị cân
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Năm người thật thà đã đo ngôi sao mới trong năm đêm, và không đường thẳng nào đi qua đủ năm con số của họ. Alice lát lên mỗi sai số một ô vuông, còn Oliver tìm chỗ có mặt sàn nhỏ nhất. Với một thanh đồng nằm yên thì làm thế là xong. Nhưng ngôi sao thì đi, và đến tối thứ Sáu bác Henry phải biết thứ Bảy nó sẽ đứng ở đâu.
+Trên ngọn đồi phía bắc có một chiếc giỏ chạy bằng dây cáp, chuyên chở thư từ, xúp nóng và thú nhỏ lên đài quan sát. Người làm ra nó là một ông rất nghiêm. Khách nào muốn đi, ông đòi một lá thư ghi hai con số: khách nặng bao nhiêu, và chiếc giỏ khách ngồi nặng bao nhiêu. Vì thế sáng thứ ba, bác Henry gạt mấy tấm bản đồ sao sang một bên, đặt cái cân nhà bếp lên bàn, rồi kính cẩn mời mèo Euclid.
+
+Phải cân ba lần. Lần đầu, mèo đứng một mình trên cân, nhưng để lại cái đuôi và một chân sau ở ngoài bàn, phòng khi cần đến. Lần thứ hai cân chiếc giỏ không. Lần thứ ba thì mèo đã nằm vào giỏ và nhất định không ra nữa, đành cân cả hai, có Oliver giữ thành giỏ cho yên.
+
+| Trên bàn cân | Kim chỉ |
+|---|---:|
+| Mèo | 3 kg |
+| Giỏ | 4 kg |
+| Mèo nằm trong giỏ | 10 kg |
+
+![Hình 1. Ba lần cân. Ba cộng bốn không ra mười.](figs/01-vi.svg)
+
+::: {.verse}
+**Cân mèo**
+
+| Mèo bước lên bàn cân,
+| Quên cái đuôi ở ngoài.
+| Kim đọc to: "Ba ký!"
+| Đuôi ấy là đuôi ai?
+|
+| Cân cả mèo lẫn giỏ,
+| Cậu bé tì tay vào.
+| Kim nhảy lên mười ký,
+| Tay nặng đến nhường nào?
+|
+| Cân không hề nói dối,
+| Đặt gì nó báo ngay.
+| Chỉ quên không ghi chú:
+| "Có thêm một bàn tay."
 :::
 
-Sáng thứ Ba, trên tường nhà bác Henry có năm cái đinh.
+Oliver muốn viết luôn "mèo 3, giỏ 4" và quên hẳn lần cân thứ ba, vì lần ấy cậu bị cào. Bác Henry lắc đầu. "Trong ba lần, cháu định quên lần nào," bác hỏi, "và làm sao cháu biết đúng lần ấy là lần sai?"
 
-Chúng cắm trên tờ giấy có năm đêm, mỗi dấu một cái. Bác Henry nhìn chúng rất lâu. Tường là tường của bác, mà chẳng ai hỏi bác một câu. Rồi bác đi lấy thước, đo, nhổ cái đinh thứ ba lên và đóng lại, lệch sang trái nửa mi-li-mét.
+## Hai ẩn, ba lần cân
 
-"Bây giờ mới đúng," bác lạnh lùng nói.
+Gọi $c$ là cân nặng của mèo và $k$ là cân nặng của giỏ. Ba lần cân là ba phương trình:
 
-"Cảm ơn bác," giáo sư nói. "Mời bà Nell."
+$$c=3,\qquad k=4,\qquad c+k=10$$
 
-Bà Nell thợ may buồm giắt mỗi bên tai một cây bút chì, tay cầm năm sợi dây chun. Bà cắt cả năm từ cùng một cuộn, dài bằng nhau. Bà tin sợi chỉ hơn tin con số, và bà bảo vì thế mà buồm của bà chiếc nào ra khơi cũng quay về.
+Không cặp số nào thỏa mãn cả ba. Gặp trường hợp này, ta tìm lời giải **bình phương tối thiểu**: lấy các chỗ lệch bình phương lên rồi cộng lại, cặp số nào cho tổng nhỏ nhất thì chọn. Cứ thử hết cặp này đến cặp khác thì chắc ấm nước sôi cạn vẫn chưa xong. Truyện này có một cách nhanh hơn, tên là **phương trình chuẩn**. Chữ "chuẩn" dịch từ một từ cổ trong hình học, nghĩa là "vuông góc", giống chữ "pháp" trong "pháp tuyến".
 
-"Kéo nó càng dài thì nó càng kéo lại mạnh," bà nói. "Dài gấp đôi, mạnh gấp đôi. Cả năm sợi kéo theo cùng một hướng, thẳng lên hoặc thẳng xuống, không bao giờ kéo ngang. Chúng chỉ biết có thế. Nhưng chúng không biết nói dối."
+Trước hết, viết ba lần cân thành $A\mathbf x\approx\mathbf b$. Mỗi ẩn một cột, mỗi lần cân một hàng. Số $1$ nghĩa là "có trên cân", số $0$ nghĩa là "không có".
 
-Bà luồn mỗi sợi qua một cái vòng đồng nhỏ ở đầu đinh, để nó chỉ bắt đầu kéo khi bị lôi ra khỏi vòng. Đầu kia bà móc vào cây thước gỗ dài của bác William, mỗi đêm một móc. Alice giữ cây thước nằm ngang giữa tờ giấy, ở số năm.
+$$A=\begin{pmatrix}1&0\\0&1\\1&1\end{pmatrix},\qquad \mathbf x=\begin{pmatrix}c\\k\end{pmatrix},\qquad \mathbf b=\begin{pmatrix}3\\4\\10\end{pmatrix}$$
 
-"Còn kia là gì ạ?" Oliver hỏi. Có một sợi dây thứ sáu. Nó đi từ chính giữa cây thước lên cao, vắt qua một cái ròng rọc, và đầu kia treo một túi cát.
+Một chiếc cân hoàn hảo có thể chỉ những số nào? Mèo và giỏ nặng bao nhiêu cũng được, nhưng số thứ ba luôn bằng tổng hai số đầu. Mọi điểm $(c;k;c+k)$ hợp lại thành một mặt phẳng trong không gian, như một mặt bàn đặt nghiêng, rộng mãi không có mép. Đó là không gian cột của $A$, vì điểm nào ở đó cũng là $c$ lần cột thứ nhất cộng $k$ lần cột thứ hai. Còn ba số ta đọc được thì không nằm trên mặt bàn. Điểm ấy treo ở phía trên, vì $10$ lớn hơn $3+4$.
 
-"Cây thước nặng," bà Nell nói. "Nó muốn tụt xuống, mà có ai hỏi ý nó đâu. Túi cát nặng đúng bằng nó, thế là nó hết quyền bỏ phiếu."
+![Hình 2. Mọi điều mà hai cân nặng có thể nói là một mặt phẳng. Ba số đọc được là điểm b ở phía trên. Điểm gần nhất trên mặt phẳng là p, ghép từ hai cột.](figs/02-vi.svg)
 
-![Hình 1. Cây thước của bác William trên tờ giấy có năm đêm. Từ mỗi cái đinh, một sợi dây chun kéo nó lên hoặc xuống. Túi cát bên trái đỡ sức nặng của cây thước, nên chỉ năm sợi dây chun có tiếng nói. Các độ cao được vẽ lớn hơn thật.](figs/1-lath.svg)
+## Sợi dây trên mặt bàn
 
-## Alice giữ cho nó nằm ngang
+Vậy cả câu chuyện gom lại thành một câu hỏi: có ngọn đèn treo trên cao, chỗ nào trên mặt bàn gần nó nhất?
 
-Alice nhìn dọc cây thước. Đêm thứ Hai, cái đinh thấp hơn gỗ ba ngón rưỡi, đêm thứ Sáu thì cao hơn ba ngón rưỡi. Đêm thứ Ba thấp hơn nửa ngón, đêm thứ Năm cao hơn nửa ngón. Đêm thứ Tư cái đinh nằm đúng ngay cây thước, và sợi dây ở đó chẳng có việc gì làm.
+Giáo sư Abel buộc một sợi dây vào đèn, kéo dây xuống bàn, khi chỗ này, khi chỗ khác, mỗi lần lại bấm móng tay vào nơi dây chạm gỗ. Sợi dây ngắn nhất là sợi đứng thẳng góc với mặt bàn.
 
-"Trừ ba rưỡi, trừ nửa, không, nửa, ba rưỡi," cô nói. "Cộng lại bằng không. Lên với xuống mạnh như nhau. Vậy đây là đáp số rồi. Ngôi sao đứng yên ở số năm, và cả nhà mình mất toi một tuần."
+![Hình 3. Dây tới p vuông góc với mặt bàn. Dây tới một điểm q khác là cạnh huyền của một tam giác vuông.](figs/03-vi.svg)
 
-"Hôm qua số không cũng khen một, mười một với hai mươi mốt đấy," Oliver nói.
+Chẳng có gì tình cờ ở đây. Gọi $\mathbf p$ là chân của sợi dây đứng thẳng, $\mathbf q$ là một điểm khác bất kỳ trên bàn. Ngọn đèn, $\mathbf p$ và $\mathbf q$ làm thành một tam giác vuông tại $\mathbf p$. Dây tới $\mathbf q$ là cạnh huyền, mà cạnh huyền thì luôn dài hơn hai cạnh kia. Chỗ nào khác $\mathbf p$ cũng thua.
 
-"Nhưng đây có phải phép cộng trên giấy đâu. Dây chun thật mà. Lên với xuống mạnh như nhau thì cây thước phải nằm yên chứ." Trong tay cô, nó còn chẳng thấy nặng. Cô chắc lắm.
+Sợi dây đứng thẳng chính là phần dư $\mathbf r=\mathbf b-\mathbf p$, tức số đọc được trừ đi số mà lời giải đoán. Vậy khỏi phải dò tìm một tổng nhỏ nhất. Chỉ cần tìm một góc vuông, mà góc vuông thì thử được.
 
-Còn bạn, bạn có chắc không? Lát nữa cô sẽ mở tay ra.
+## Thử hai cạnh là đủ
 
-::: {.play #quiet-lath}
-![](figs/play-still.svg)
+Trên mặt bàn có vô số hướng. Chẳng lẽ phải thử sợi dây với từng hướng một? Cứ hỏi bác thợ mộc. Muốn biết chân bàn có vuông với mặt bàn không, bác áp thước vuông vào một cạnh, rồi áp vào cạnh kia, xong thì đi ăn trưa.
 
-**Cây thước muốn nằm yên.** Dời hai đầu thước cho đến khi cả hai cái cân cùng chỉ số không. Lúc ấy không còn gì kéo nó, cũng không còn gì xoay nó. Nút "Thả tay" cho bạn xem dây chun sẽ làm gì. Trên giấy: chọn độ cao của cây thước ở mỗi đêm trong năm đêm rồi tính năm sai số. Cộng chúng lại. Sau đó nhân mỗi sai số với đêm của nó, 0, 1, 2, 3 hoặc 4, rồi cộng lần nữa. Cả hai tổng phải bằng không.
+Bác làm đúng. Hai mũi tên vuông góc khi tích vô hướng của chúng bằng $0$. Nếu $\mathbf r$ có tích vô hướng bằng $0$ với cột thứ nhất và với cột thứ hai, thì với $c$ lần cột này cộng $k$ lần cột kia cũng bằng $0$, mà mọi mũi tên nằm trên mặt bàn đều có dạng như thế. Vậy mỗi cột thử một lần là đủ. Phần dư là $\mathbf r=(3-c;\ 4-k;\ 10-c-k)$, nên hai phép thử là:
+
+$$\begin{aligned}(1;0;1)\cdot\mathbf r&=(3-c)+(10-c-k)=0\\(0;1;1)\cdot\mathbf r&=(4-k)+(10-c-k)=0\end{aligned}$$
+
+Chuyển các ẩn sang một vế:
+
+$$\begin{aligned}2c+k&=13\\c+2k&=14\end{aligned}$$
+
+Hai phương trình, hai ẩn, và lần này chúng không cãi nhau: $c=4$, $k=5$. Lời giải tốt nhất là mèo $4$ ki-lô-gam, giỏ $5$ ki-lô-gam. Trong ba lần cân, kim chưa lần nào chỉ hai số ấy.
+
+| Oliver tin lần cân nào | Mèo | Giỏ | Phần dư | Tổng bình phương |
+|---|---:|---:|---:|---:|
+| Thứ nhất và thứ hai | 3 | 4 | 0; 0; 3 | 9 |
+| Thứ nhất và thứ ba | 3 | 7 | 0; −3; 0 | 9 |
+| Thứ hai và thứ ba | 6 | 4 | −3; 0; 0 | 9 |
+| Không tin hẳn lần nào | 4 | 5 | −1; −1; 1 | 3 |
+
+Lời giải tốt nhất đem chỗ lệch chia đều. Lần cân nào cũng nhường một ki-lô-gam, không lần nào phải gánh cả ba.
+
+## Viết gọn trong một dòng
+
+Ma trận làm được cả hai phép thử cùng lúc. Đặt các cột của $A$ nằm xuống thành hàng, ta được ma trận chuyển vị $A^{\mathsf T}$. Mỗi hàng của $A^{\mathsf T}$ bây giờ gặp phần dư một lần, và câu "phép thử nào cũng ra $0$" được viết là $A^{\mathsf T}(\mathbf b-A\hat{\mathbf x})=\mathbf 0$. Nói cách khác:
+
+$$A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$$
+
+Đó là **phương trình chuẩn** (đúng ra là một hệ, mỗi ẩn một phương trình). Chiếc mũ trên $\hat{\mathbf x}$ nhắc rằng đây là lời giải tốt nhất, chưa chắc là lời giải hoàn hảo.
+
+![Hình 4. Ba lần cân thu lại thành hai phương trình. Ma trận nhỏ đếm xem mỗi thứ lên cân mấy lần, và hai thứ lên cân cùng nhau mấy lần.](figs/04-vi.svg)
+
+Ở đây ma trận nhỏ có nghĩa rất đời thường. Mèo lên cân $2$ lần, trong đó $1$ lần cùng với giỏ, và những lần có mèo cộng lại được $13$. Có cân con mèo ấy với chiếc giỏ ấy một nghìn lần thì cũng chỉ ra hai phương trình. Số phương trình chuẩn bằng số ẩn, không phụ thuộc số lần đo.
+
+Một ẩn thì một phép thử. Khi ba chiếc thước bảo thanh đồng dài $10$, $12$ và $11$ xen-ti-mét, phương trình chuẩn là $3\hat x=33$, vậy $\hat x=11$, đúng bằng trung bình. Trung bình là trường hợp nhỏ nhất của phương trình chuẩn.
+
+## Con mèo không chịu ra khỏi giỏ
+
+Phương trình chuẩn có luôn cho đúng một lời giải không? Giả sử mèo không chịu dậy, và cả ba lần đều phải cân mèo lẫn giỏ, được $9$, $10$ và $8$. Hai cột của $A$ khi ấy đều là $(1;1;1)$, nên hai phép thử thật ra chỉ là một:
+
+$$3c+3k=27$$
+
+Ta biết tổng là $9$, ngoài ra không biết gì. Có thể mèo nặng $4$ trong chiếc giỏ nặng $5$, cũng có thể mèo nặng $8$ trong chiếc giỏ nặng $1$. Mặt bàn đã co lại thành một đường thẳng, vì cột thứ hai không mở thêm hướng nào mới.
+
+![Hình 5. Khi hai cột giống nhau, mỗi điểm của đường thẳng c + k = 9 là một lời giải tốt nhất. Giá trị khớp của chúng như nhau.](figs/05-vi.svg)
+
+Vậy phải có một điều kiện. Nếu các cột của $A$ **độc lập tuyến tính**, nghĩa là không cột nào ghép được từ những cột còn lại, thì có đúng một lời giải tốt nhất. Lý do như sau. Ma trận $A^{\mathsf T}A$ chỉ hỏng khi nó đưa một $\mathbf x\ne\mathbf 0$ nào đó về $\mathbf 0$. Nhưng $\mathbf x\cdot A^{\mathsf T}A\mathbf x$ chính là bình phương độ dài của $A\mathbf x$. Số ấy bằng $0$ thì $A\mathbf x$ đã bằng $\mathbf 0$, tức là các cột vốn không độc lập. Điều gì ba lần cân cho biết, ma trận nhỏ không làm mất. Và ngay cả khi có nhiều lời giải, giá trị khớp $A\hat{\mathbf x}$ vẫn chỉ có một, vì mặt bàn vẫn chỉ có một điểm gần nhất.
+
+## Chiếc máy làm ra bóng
+
+Tuần ấy còn mười một vị khách nữa muốn đi giỏ, vị nào cũng được cân ba lần đúng theo cách trên. Khi đó chỉ có số đọc được là đổi, còn $A$ giữ nguyên. Alice chẳng muốn giải mười hai hệ. Các cột đã độc lập tuyến tính, nên cô giải một lần dùng mãi: $\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$. Nhân thêm $A$ vào phía trước, ta có một ma trận đưa thẳng số đọc được tới giá trị khớp $A\hat{\mathbf x}$:
+
+$$P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}=\frac13\begin{pmatrix}2&-1&1\\-1&2&1\\1&1&2\end{pmatrix}$$
+
+Tên nó là **ma trận chiếu**, vì điểm nào cũng được thả thẳng góc xuống mặt bàn, như cái bóng giữa trưa. Bộ số $(3;4;10)$ rơi xuống $(4;5;9)$. Điểm nào đã nằm sẵn trên bàn thì nằm yên, nên chiếu hai lần cũng như chiếu một lần.
+
+![Hình 6. Ma trận chiếu đưa số đọc được tới giá trị khớp. Dùng thêm lần nữa thì không có gì thay đổi.](figs/06-vi.svg)
+
+Oliver chê công thức dài. Cậu mở ngoặc, viết $A^{-1}(A^{\mathsf T})^{-1}$, gạch hết những thứ giống nhau, rồi kết luận $P$ chẳng làm gì cả. Nói vậy thì số đo nào cũng hoàn hảo sẵn, kể cả khi cái đuôi còn nằm ngoài bàn. Cậu sai ngay từ bước đầu. $A$ có ba hàng, hai cột, mà chỉ ma trận vuông mới có thể có nghịch đảo. Riêng $A$ thì không đảo được, chỉ $A^{\mathsf T}A$ mới đảo được.
+
+Số đo gộp nhiều ẩn vào một không hề hiếm. Khi bệnh viện chụp cắt lớp, mỗi tia X đi xuyên qua người rồi mang về một con số chung cho mọi thứ nó gặp trên đường, y như chiếc cân báo chung cả mèo lẫn giỏ. Có nhiều phương pháp để tách từng phần ra khỏi những con số chung ấy, và bình phương tối thiểu là một trong số đó.
+
+## Con đường đã đi
+
+![Hình 7. Từ số đọc được đến lời giải tốt nhất, đi qua một góc vuông.](figs/07-vi.svg)
+
+Bác Henry viết thư cho người làm giỏ: mèo 4, giỏ 5.
+
+::: {.verse}
+**Sợi dây và mặt bàn**
+
+| Đèn treo lơ lửng trên cao,
+| Dây nào ngắn nhất? Dây nào đứng ngay.
+| Thước vuông áp cạnh bên này,
+| Áp thêm cạnh nọ, buông tay được rồi.
+| Cột nào cũng một câu thôi,
+| Nghìn trang số đọc, mấy lời là xong.
+| Chỉ khi hai cột song song,
+| Tổng thì biết chắc, riêng không biết gì.
 :::
 
-Cô mở tay ra. Bác Henry hít vào một hơi, vì cây thước ở ngay gần cái đèn của bác.
-
-Cây thước không đi lên, cũng không đi xuống. Nó *xoay*. Đầu phải bật lên, đầu trái tụt xuống, nó vọt quá đà, quay lại, rung rung như kim la bàn rồi nằm im. Bây giờ nó nằm chéo, từ dưới bên trái lên trên bên phải.
-
-"Có ai đụng vào nó đâu," Alice nói. "Thế là ăn gian!" Cô ghé mắt nhìn ngang. "Lên với xuống đã bằng nhau rồi mà!"
-
-## Hai người trên một tấm ván
-
-Oliver nghiêng đầu. Cậu đang nhìn hai sợi dây ở hai đầu.
-
-"Thứ Sáu kéo lên," cậu nói, "thứ Hai kéo xuống, mà chúng ở *hai đầu đối nhau*. Giống hai người đẩy một cái cửa quay. Hai người đẩy mạnh như nhau, người đẩy bên này, người đẩy bên kia, và cái cửa có đi đâu mất đâu. Nó quay." Cậu đi dọc cây thước. "Mà cũng không phải chỉ kéo mạnh hay nhẹ. Còn kéo ở chỗ nào nữa. Trên cầu bập bênh, một thằng bé ngồi tít đầu ván cũng được việc bằng một ông béo ngồi gần giữa."
-
-"Vậy một sức kéo đáng giá bao nhiêu?" giáo sư hỏi.
-
-"Sức kéo, nhân với chỗ nó đứng xa bao nhiêu ạ." Cậu cầm phấn. "Cứ coi như nó quay quanh thứ Hai. Thế thì thứ Hai không đáng gì, nó ngồi ngay trên bản lề. Thứ Ba cách một đêm, thứ Tư hai, thứ Năm ba, thứ Sáu bốn."
-
-Cậu viết ra những gì Alice vừa cầm trong tay. Không nhân trừ ba rưỡi. Một nhân trừ nửa. Hai nhân không. Ba nhân nửa. Bốn nhân ba rưỡi.
-
-"Mười lăm," cậu nói. "Tất cả chừng ấy xoay nó, mà em không thấy, vì em giữ cả hai đầu."
-
-"Thế bây giờ ạ?" Alice nói. "Khi nó nằm yên rồi?"
-
-Hai anh em đọc lại các sai số. Đêm thứ Hai cái đinh thấp hơn cây thước nửa ngón. Đêm thứ Ba cao hơn một ngón. Cái đinh đêm thứ Tư vẫn nằm đúng ngay gỗ. Đêm thứ Năm thấp hơn một, và đêm thứ Sáu cao hơn nửa ngón.
-
-"Trừ nửa, một, không, trừ một, nửa," Oliver nói. "Bằng không. Nó không bị nâng. Còn nhân với đêm thì... không, một, không, trừ ba, hai. Cũng không! Nó cũng không bị xoay." Cậu đặt phấn xuống. "Nó nằm yên khi *cả hai* đều bằng không. Một cây thước chỉ làm được hai việc. Nó lên xuống, và nó nghiêng. Cho nên phải có hai số không."
-
-![Hình 2. Hai cách đặt cây thước. Bên trái nó nằm ngang, lên với xuống mạnh như nhau nhưng nó bị xoay. Bên phải nó nằm như dây chun muốn. Năm sai số nhỏ hơn, không gì nâng nó và không gì xoay nó.](figs/2-rest.svg)
-
-Alice đi lấy hộp gạch, vì cô muốn biết cho rõ. Cây thước nằm ngang tốn hai mươi lăm viên. Cây thước nằm chéo tốn một, một, một phần tư và một phần tư. Hai viên rưỡi.
-
-"Dây chun làm hộ mình việc hôm qua rồi," cô nói chậm rãi. "Chúng tìm ra mặt sàn nhỏ nhất. Mà chúng có biết đếm đâu."
-
-"Kéo một sợi dài gấp đôi thì tốn công gấp bốn," bà Nell nói. "Cứ hỏi hai cánh tay bà thì biết. Chúng rũ bớt được bao nhiêu công thì rũ, rồi chúng ngủ."
-
-## Nghìn cái đinh của bác Henry
-
-Cây thước bắt đầu ở số hai vào thứ Hai, và mỗi đêm lên một rưỡi. Bác Henry lấy kính lúp ra đọc rồi ghi lại. Sau đó bác kéo một ngăn tủ. Trong ngăn toàn giấy là giấy.
-
-"Sao chổi năm kia đây," bác nói. "Một nghìn lẻ bốn lần quan sát. Chắc các cháu hiểu là bác không muốn có một nghìn cái đinh trên tường."
-
-"Bác có cần cái nào đâu ạ," Oliver nói. "Mình không phải *đợi* đến lúc nó nằm yên. Mình biết nằm yên nghĩa là gì rồi." Cậu viết $a$ cho độ cao đêm thứ Hai, và $b$ cho mỗi bước từ đêm này sang đêm sau. "Năm cái đinh cộng lại cao hai mươi lăm. Cây thước có năm lần $a$, còn các đêm không, một, hai, ba, bốn cộng thành mười lần $b$. Không gì nâng nó tức là hai bên bằng nhau."
-
-$$5a+10b=25$$
-
-"Còn chuyện xoay," Alice nói, "thì đêm nào cách bao xa sẽ được tính bấy nhiêu lần." Cô tính ngay lên mép tờ giấy của bác Henry. Bác Henry nhìn thấy mà không nói gì, và điều đó làm bác tốn sức lắm.
-
-$$10a+30b=65$$
-
-"Lấy cái dưới trừ hai lần cái trên," Oliver nói. "Mười $b$ là mười lăm. Một rưỡi. Vậy $a$ là hai. Y như cây thước!"
-
-"Với sao chổi thì công việc cũng vậy," giáo sư nói. "Cháu cộng một nghìn dòng, và cái nhận được vẫn là hai phương trình cho hai con số. Một nghìn nhân chứng đi vào, hai câu hỏi đi ra. Nếu đường đi của nó cần sáu con số thì cháu được sáu câu hỏi, có bao nhiêu đinh cũng thế. Người ta gọi chúng là phương trình chuẩn."
-
-"Chuẩn ở chỗ nào ạ?" Alice hỏi.
-
-"Trong đó có một góc vuông," giáo sư nói. "Nó nằm ở đâu nhỉ?"
-
-Alice nghĩ đến hình vẽ hôm thứ Hai, có cái thang. Năm con số là một mũi tên, dù chẳng ai vẽ được năm con phố. Ở xứ ấy họ được dùng hai mũi tên. Một mũi là (1, 1, 1, 1, 1), nó nâng cây thước lên. Mũi kia là (0, 1, 2, 3, 4), nó làm cây thước nghiêng đi. "Tất cả các cách đặt thước họp thành một cái sàn," cô nói. "Sàn phẳng, có hai con phố này trong đó. Còn mấy cái đinh là một điểm lơ lửng bên trên. Mình thả một cái thang xuống. Thang phải vuông góc với *mặt sàn*, vậy là nó phải vuông góc với cả phố này lẫn phố kia. Vuông góc nghĩa là nhân từng cặp rồi cộng lại thì bằng không. Đúng rồi! Đấy chính là hai số không của anh."
-
-Lúc cầm cây thước trong tay thì cô sai, còn bây giờ nhắm mắt lại thì cô đúng.
-
-![Hình 3. Mọi cách đặt cây thước họp thành một cái sàn có hai con phố, một để nâng và một để nghiêng. Năm cái đinh là một điểm ở phía trên. Sai số là cái thang, và nó vuông góc với cả hai con phố.](figs/3-floor.svg)
-
-"Được," bác Henry nói. "Thế còn thứ Bảy?"
-
-Thứ Bảy là đêm mười hai. Hai, cộng mười hai lần một rưỡi. Oliver viết số 20 lên tờ giấy và khoanh tròn lại.
+Mèo chẳng đợi thư trả lời. Nó tự đi bộ về bằng bốn chân của mình, ngang qua cái cây nhỏ bác Henry trồng dưới cửa sổ đài quan sát. Tuần nào bác cũng đo cây. Các con số cứ lớn dần, nhưng lớn không đều. Nếu thứ phải tìm không phải là một cân nặng mà là cả một đường thẳng thì làm thế nào? Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 
-Ta tìm các số $\mathbf x$ sao cho $A\mathbf x$ đến gần $\mathbf b$ nhất. Trong truyện này mỗi đêm là một hàng, và
+> Cho ma trận $A$ có $m$ hàng, $n$ cột, và vector $\mathbf b$ gồm $m$ số.
+>
+> **Định lý (phương trình chuẩn).** $\hat{\mathbf x}$ làm cho $\lVert\mathbf b-A\mathbf x\rVert$ nhỏ nhất khi và chỉ khi $A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$. Điều này có nghĩa là $\mathbf r=\mathbf b-A\hat{\mathbf x}$ vuông góc với mọi cột của $A$.
+>
+> **Khi nào có một lời giải.** $A^{\mathsf T}A$ khả nghịch khi và chỉ khi các cột của $A$ độc lập tuyến tính. Khi ấy $\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$ là lời giải tốt nhất duy nhất.
+>
+> **Khi nào có nhiều lời giải.** Nếu các cột phụ thuộc tuyến tính thì mọi lời giải tốt nhất có dạng $\hat{\mathbf x}+\mathbf z$ với $A\mathbf z=\mathbf 0$. Chúng có chung một giá trị khớp.
+>
+> **Phép chiếu.** Nếu các cột độc lập tuyến tính thì $P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ đưa $\mathbf b$ tới giá trị khớp $\mathbf p=A\hat{\mathbf x}$. Ta có $P^2=P$ và $P^{\mathsf T}=P$.
 
-$$A=\begin{pmatrix}1&0\\1&1\\1&2\\1&3\\1&4\end{pmatrix}\qquad\mathbf b=\begin{pmatrix}1{,}5\\4{,}5\\5\\5{,}5\\8{,}5\end{pmatrix}\qquad\mathbf x=\begin{pmatrix}a\\b\end{pmatrix}$$
+Ký hiệu $\lVert\mathbf v\rVert$ là độ dài của $\mathbf v$, $A^{\mathsf T}$ là ma trận $A$ có các cột đặt nằm xuống thành hàng, còn $M^{-1}$ là ma trận làm ngược lại việc của $M$. Phần chứng minh đã nằm trong truyện: góc vuông cho đường ngắn nhất, và mỗi cột thử một lần thì biết chắc có góc vuông.
 
-Các cột của $A$ là những gì bạn còn thay đổi được. Sai số ngắn nhất $\mathbf b-A\hat{\mathbf x}$ vuông góc với từng cột. Muốn thử, bạn nhân sai số với từng cột rồi xem có ra không hay không. Bảng làm việc ấy cho tất cả các cột cùng một lúc chính là $A$ đặt nằm nghiêng, $A^{\mathsf T}$:
+## Sổ tay của Alice
 
-$$A^{\mathsf T}(\mathbf b-A\hat{\mathbf x})=\mathbf 0\qquad\text{hay}\qquad A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Không gian cột của hai ẩn | Mặt bàn đặt nghiêng | Thấy mọi điều hai cân nặng có thể nói |
+| Góc vuông | Sợi dây đứng thẳng | Biết điểm gần nhất mà không phải dò |
+| Mỗi cột một phép thử | Bác thợ mộc áp thước vào hai cạnh | Có số phương trình bằng số ẩn |
+| Phương trình chuẩn | Đếm xem ai lên cân cùng ai | Tính ra lời giải tốt nhất |
+| Các cột độc lập tuyến tính | Mèo ra khỏi giỏ để cân riêng | Chắc chắn chỉ có một lời giải |
+| Ma trận chiếu | Cái bóng giữa trưa | Đưa thẳng số đo tới giá trị khớp |
 
-Đó là **phương trình chuẩn**. Ở đây $A^{\mathsf T}A=\begin{pmatrix}5&10\\10&30\end{pmatrix}$ và $A^{\mathsf T}\mathbf b=\begin{pmatrix}25\\65\end{pmatrix}$. Bảng $A$ có thể có một nghìn hàng, nhưng số phương trình chuẩn chỉ bằng số ẩn.
+## Thử nghĩ xem
 
-Chúng lúc nào cũng có nghiệm. Nếu không cột nào của $A$ pha được từ các cột khác thì nghiệm là duy nhất, và $A^{\mathsf T}A$ có nghịch đảo. Thanh đồng hôm qua là ví dụ nhỏ nhất: chỉ có một cột $(1,1,1)$, phương trình là $3x=33$, và kết quả là trung bình cộng.
+1. Mèo được cân riêng thêm một lần, và lần này đủ cả đuôi lẫn chân. Những số nào trong $A^{\mathsf T}A$ thay đổi?
+2. Kim chỉ $3$, $4$ và $7$. Bây giờ $\mathbf b$ nằm ở đâu, và phần dư là gì?
+3. Oliver bảo lời giải tốt nhất phải có ít nhất một phần dư bằng $0$, vì thế nào cũng có một lần cân đúng. Bạn sẽ cho cậu xem gì?
 
-## Thử tại nhà: ai đáng giá hơn?
-
-Đặt một cái thước nằm thăng bằng trên cây bút chì. Đặt một đồng xu cách bút chì mười xăng-ti-mét. Giờ đặt *hai* đồng xu cùng loại lên phía bên kia và dịch chúng cho đến khi thước thăng bằng trở lại. Chúng sẽ cách bút chì chừng năm xăng-ti-mét. Hai nhân năm bằng một nhân mười. Cây thước gỗ và mấy sợi dây chun cũng làm đúng phép tính ấy.
-
-## Câu đố
-
-1. Bà Nell đẩy cây thước sao cho nó bắt đầu ở 3 và mỗi đêm lên 1. Có gì nâng nó không? Có gì xoay nó không? Mặt sàn cần mấy viên gạch?
-2. Ba cái đinh đóng ở các đêm 0, 1, 2, cao 1, 2 và 6. Cây thước treo trên ba sợi dây chun sẽ nằm yên ở đâu?
-3. Cả năm nhân chứng nhầm lẫn, cùng đến một đêm, nên năm cái đinh thẳng một hàng dọc. Bây giờ cây thước sẽ làm gì? Và phương trình chuẩn nói gì?
-
-::: answers
-**1.** Các sai số là $-1{,}5$, $0{,}5$, $0$, $-0{,}5$ và $1{,}5$. Cộng lại bằng không, nên không gì nâng nó. Nhân với đêm thì được $0{,}5-1{,}5+6=5$, nên nó vẫn bị xoay, đầu phải đi lên. Sàn cần 5 viên, gấp đôi mặt sàn tốt nhất. **2.** Hai phương trình là $3a+3b=9$ và $3a+5b=14$. Vậy $b=2{,}5$ và $a=0{,}5$, còn các sai số là $0{,}5$, $-1$ và $0{,}5$. **3.** Nó đến độ cao trung bình của đêm ấy, nhưng quay tự do như cánh quạt, và độ dốc nào cũng tốt như nhau. Hai cột của $A$ là bội của nhau, $A^{\mathsf T}A$ không có nghịch đảo, và phương trình có vô số nghiệm. Chỉ nhìn một đêm thì không biết được một vật đi nhanh hay chậm.
+::: {.answers}
+**Lời giải.** 1. Chỉ số đếm mèo với chính nó đổi từ $2$ thành $3$. Giỏ không lên cân nên các số khác giữ nguyên. 2. Điểm ấy đã nằm sẵn trên mặt bàn, vì $3+4=7$. Phần dư là $(0;0;0)$, và lời giải tốt nhất chính là nghiệm bình thường: mèo $3$, giỏ $4$. 3. Cho cậu xem phần dư trong truyện này, $(-1;-1;1)$. Lời giải tốt nhất không chọn ra một lần cân thắng cuộc. Nó để mỗi lần nhường một ít.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Dây chun chỉ nghe lời bà Nell khi ta không kéo nó quá dài. Và khi cây thước nghiêng đi, mấy cái móc cũng dịch ngang một chút, nên dây không còn thẳng đứng hẳn. Trên tờ giấy của bác Henry, một đêm rộng bằng cẳng tay, còn một ngón chỉ cao bằng móng tay, nên mắt không nhận ra. Thước mà dốc thì sẽ thấy ngay. Tên truyện nói "gần sự thật nhất", nói thế cũng hơi quá lời. Cây thước nằm gần các *nhân chứng* nhất. Các nhân chứng có ở gần sự thật không thì lại là chuyện khác, và dây chun không hỏi chuyện ấy.
+**Vì sao gọi là "chuẩn"?** Gauss dùng tên này vào năm 1822, bằng một từ mà trong hình học có nghĩa là "vuông góc". Từ ấy ở lại trong sách vở đã hai trăm năm, và hợp với sợi dây treo trên mặt bàn của chúng ta. Nhưng ta không biết lúc đặt tên Gauss có nghĩ đến sợi dây nào không. Hai nhà nghiên cứu lịch sử thống kê, William Kruskal và Stephen Stigler, đã xem xét nhiều cách giải thích mà không thấy cách nào thỏa đáng. Góc vuông giải thích được phương trình, chứ chưa chứng minh được cái tên từ đâu mà ra.
 
-## Trên bến tàu
-
-"Em đã *chắc* lắm," Alice nói. Hai anh em ngồi ở lưng chừng cầu thang, bên dưới là cây thước trong ánh đèn. "Hai tay em cảm thấy rõ ràng là đúng."
-
-"Chính thế đấy," Oliver nói. "Em có những hai tay. Em thả ra thì nó mới xoay."
-
-Cô nghĩ về điều đó một lúc. Rồi cô mượn cây bút chì.
-
-::: verse
-| Giữ ngang cây thước nằm êm,
-| kéo lên kéo xuống chẳng thêm chút nào.
-| Buông tay nó mới xoay ào,
-| hai đầu hai sức thấp cao một vòng.
-|
-| Nâng lên, xoay lại, đều không,
-| năm sai số nhỏ nằm trong lặng lờ.
-| Dây chun chẳng tính bao giờ,
-| mà tìm đúng chỗ ta chờ đã lâu.
-:::
-
-Dưới chân cầu thang có tiếng ho khẽ. Là cô Yarrow. Cô mang đến một chậu cây xanh cho bậu cửa sổ của bác Henry, và cô đã đứng nhìn cây thước một lúc rồi.
-
-"Đường kẻ đẹp đấy," cô nói. Từ trước đến giờ hai đứa trẻ chưa nghe cô nói câu nào dài đến thế, mà cô vẫn chưa nói xong. "Nhưng sao nó thẳng?"
-
-"Vì bác William bào nó ạ," Oliver nói.
-
-"À," cô Yarrow nói. Cô đặt chậu cây xuống và nhìn cái cây bên trong, nó có hai chỗ cong và một cái mắt. "Cô chưa thấy cái cây nào lớn lên như thế cả."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Một thế cân bằng**
-
-Trang in đầu tiên về bình phương tối thiểu ra đời năm 1805. Adrien-Marie Legendre, người Pháp, đặt nó ở cuối một cuốn sách về đường đi của sao chổi. Ông không viết về cây thước gỗ, nhưng ông cũng nghĩ đến một cái cân. Làm cho tổng bình phương nhỏ nhất, ông nói, thì "giữa các sai số có một thế cân bằng", và nó không để "những sai số ở hai đầu có ảnh hưởng quá đáng". Bốn năm sau, Carl Friedrich Gauss viết rằng ông đã dùng chính phương pháp ấy từ năm 1795. Legendre bị tổn thương, và ông đấu tranh để người ta công nhận ông là người đầu tiên.
-
-*Nguồn: A.-M. Legendre, phụ lục về phương pháp bình phương tối thiểu, 1805, theo bản dịch tiếng Anh của H. A. Ruger và H. M. Walker; MacTutor History of Mathematics, mục "Adrien-Marie Legendre".*
-:::
-
-::: card
-**Từ này ở đâu ra? · Chuẩn, mà không ai biết vì sao**
-
-Gauss đưa tên "phương trình chuẩn" vào bình phương tối thiểu năm 1822. Trong tiếng Anh, từ "normal" ấy cũng chỉ một đường thẳng đứng vuông góc, mà ở đây sai số đúng là đứng vuông góc. Nghe thế ai cũng nghĩ đó là lý do. Nhưng hai nhà nghiên cứu lịch sử thống kê, William Kruskal và Stephen Stigler, đã xem xét nhiều cách giải thích và không thấy cách nào thật thỏa đáng. Giáo sư vẫn cứ nghĩ đến góc vuông, vì như thế dễ nhớ hơn. Nhưng đó là mẹo để nhớ, không phải lịch sử.
-
-*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", vần N, thuật lại bài "Normative Terminology" của Kruskal và Stigler.*
-:::
-
-::: links
-**Truyện sau:** 11.3, *Đường thẳng đi qua những sai lầm*. Một cây liễu non có năm vạch trên cái que, và Oliver tìm được một đường cong chạm vào cả năm.
-
-**Quay lại:** 11.1, *Một thanh đồng, ba chiều dài*, nơi cây thước gỗ còn dựng bên tường, và 10.4, *Cái bóng của ngọn tháp*, nơi cái thang lần đầu đứng vuông góc.
-
-**Bưu thiếp từ ga C4** (Tối ưu hóa): *"Oliver thân mến, chúng tôi đi tìm chỗ thấp nhất, mà lại tìm trong sương mù. Luật của chúng tôi cũng như của cháu: đưa chân dò mọi hướng, không hướng nào xuống nữa là đến nơi. Edmund & Sons, Chi nhánh Thung lũng."*
-
-**Trong Math3 Handbook:** A1, mục 11.2, định lý `thm:normal-equations`, `thm:ata-invertible` và `thm:least-squares-unique`, định nghĩa `def:normal-equations`.
-:::
+*Nguồn: Jeff Miller, trang về những lần dùng sớm nhất của các từ toán học, vần N, trên MacTutor, dẫn nghiên cứu của Kruskal và Stigler về từ "normal".*

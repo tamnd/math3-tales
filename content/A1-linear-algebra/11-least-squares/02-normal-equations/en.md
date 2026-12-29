@@ -1,203 +1,187 @@
 ---
-title: The Answer Nearest to the Truth
+title: How to Weigh a Cat Who Does Not Wish It
+form: 2
 ---
 
-::: sofar
-**The story so far.** Five honest people have measured the new light on five nights, and no straight line goes through their five numbers. Alice lays a square on each error, and Oliver looks for the place with the smallest floor. That works for a brass rod, which lies still. But the light walks, and by Friday night Henry must know where it will stand on Saturday.
+The basket lift on the north hill carried parcels, soup and small animals up to the observatory, and its maker was a strict man. He wanted a letter with two numbers: the weight of every passenger, and the weight of every basket that a passenger might sit in. So on Tuesday morning Henry pushed the star maps aside, put his kitchen scales on the table, and asked the cat Euclid to be so kind.
+
+They weighed three times. First the cat stood on the scales alone, but he had left his tail and one hind leg on the table, where he might need them. Then they weighed the empty basket. Then the cat lay down in the basket and could not be moved, so they weighed both together, with Oliver holding on to the edge to keep the peace.
+
+| On the scales | Reading |
+|---|---:|
+| The cat | 3 kg |
+| The basket | 4 kg |
+| The cat in the basket | 10 kg |
+
+![Figure 1. The three weighings. Three and four do not make ten.](figs/01-en.svg)
+
+::: {.verse}
+**On the Scales**
+
+| There once was a cat on a scale
+| Who left on the table his tail.
+|     The pointer said "Three,"
+|     But as far as I see,
+| It had weighed him without that detail.
+|
+| They weighed him again in his bed
+| With a boy leaning over his head.
+|     The pointer said "Ten!"
+|     That was wrong once again,
+| But it only can say what it's fed.
 :::
 
-On Tuesday morning there were five nails in Henry's wall.
+Oliver wanted to write "cat 3, basket 4" and to forget the third weighing, which had scratched him. Henry shook his head. "Which of the three would you like to forget," he asked, "and how do you know that it is the bad one?"
 
-They stuck in the sheet with the five nights, one on each mark. Henry looked at them for a long time. It was his wall, and he had not been asked. Then he fetched a ruler, measured, pulled out the third nail and put it back half a millimetre further to the left.
+## Two numbers for three readings
 
-"Now they are right," he said coldly.
+Let $c$ be the weight of the cat and $k$ the weight of the basket. The three readings are three equations:
 
-"Thank you," said the professor. "Nell, please."
+$$c=3,\qquad k=4,\qquad c+k=10$$
 
-Nell the sailmaker had a pencil behind each ear and five pieces of elastic cord in her hand. She had cut them from one roll, all to the same length. She trusts thread more than numbers, and she says that this is why her sails come back.
+No pair of numbers obeys all three. In such a case we look for the **least squares** answer: the one whose misses, squared and added, make the smallest sum. We could try pairs until the kettle boils. This tale has a quicker way, and its name is the **normal equations**. "Normal" is an old word of geometry. It means "at a right angle".
 
-"Each one pulls the harder the further you stretch it," she said. "Twice as far, twice as hard. And all five pull along the same direction, straight up or straight down, and never to the side. That's all they can do. But they never lie."
+First we write the readings as $A\mathbf x\approx\mathbf b$. Each unknown has one column, and each weighing has one row. A $1$ says "was on the scales", and a $0$ says "was not".
 
-She led each cord through a small brass ring at its nail, so that it began to pull only when it was drawn out of the ring. The other ends she hooked into William's long lath, one at each night. Alice held the lath level across the middle of the sheet, at five.
+$$A=\begin{pmatrix}1&0\\0&1\\1&1\end{pmatrix},\qquad \mathbf x=\begin{pmatrix}c\\k\end{pmatrix},\qquad \mathbf b=\begin{pmatrix}3\\4\\10\end{pmatrix}$$
 
-"And that?" asked Oliver. There was a sixth cord. It ran from the middle of the lath up over a wheel, and at its end hung a bag of sand.
+What can the scales say if they are perfect? Whatever the two weights are, the third reading is the sum of the first two. All the points $(c,k,c+k)$ together form a flat plane in space, like a tilted table that goes on for ever. This is the column space of $A$, because each of its points is $c$ times the first column plus $k$ times the second. Our readings are not on this table. They hang above it, because $10$ is more than $3+4$.
 
-"The lath is heavy," said Nell. "It wants to go down, and nobody has asked it. The bag is just as heavy as the lath, so now it has no vote."
+![Figure 2. All that two weights can say is a plane. The three readings are a point b above it. The nearest point of the plane is p, which is made from the two columns.](figs/02-en.svg)
 
-![Figure 1. The lath of William on the sheet with the five nights. From each nail one elastic cord pulls it up or down. The bag of sand on the left holds the weight of the lath, so that only the five cords have a say. The heights are drawn larger than they are.](figs/1-lath.svg)
+## The cord above the table
 
-## Alice holds it level
+So here is the whole question: which point of a table is nearest to a lamp that hangs above it?
 
-Alice looked along the lath. On Monday night the nail was three and a half fingers below the wood, and on Friday night three and a half above it. On Tuesday it was half a finger below, and on Thursday half a finger above. On Wednesday the nail was exactly at the lath, and the cord there had nothing to do.
+Professor Abel tied a cord to the lamp and pulled it down to the table, now here, now there. Each time he pinched the cord where it touched the wood. The shortest cord was the one that stood straight up from the table.
 
-"Minus three and a half, minus a half, nought, a half, three and a half," she said. "That adds up to nothing. Down and up are equally strong. So this is the answer. The light stands still at five, and all of us have wasted a week."
+![Figure 3. The cord to p stands at a right angle to the table. The cord to any other point q is the long side of a right triangle.](figs/03-en.svg)
 
-"Zero praised the one, eleven and twenty-one yesterday too," said Oliver.
+One can see why it must be so. Let $\mathbf p$ be the foot of the straight cord and $\mathbf q$ any other point of the table. The lamp, $\mathbf p$ and $\mathbf q$ form a triangle with a right angle at $\mathbf p$. The cord to $\mathbf q$ is the long side of this triangle, and the long side is always longer than the other two. Every other place loses.
 
-"But this isn't a sum on paper. These are cords. If up and down are equally strong, the lath stays where it is." It did not even feel heavy in her hands. She was sure.
+The straight cord is the residual $\mathbf r=\mathbf b-\mathbf p$, that is, what was read minus what the answer says. So we do not need to search for a small number any more. We need a right angle, and a right angle can be tested.
 
-Are you? In a moment she will open her fingers.
+## Two edges are enough
 
-::: {.play #quiet-lath}
-![](figs/play-still.svg)
+But a table has directions without end. Must the cord be tested against each of them? Ask a carpenter. To see whether a leg stands square to a table, he holds his square against one edge and then against another, and goes to lunch.
 
-**The lath that wants to rest.** Move the two ends until both balances stand at nought. Then nothing pulls the lath any more, and nothing turns it. The button "Let go" shows what the cords would do. On paper: choose the height of the lath on each of the five nights and take the five errors. Add them. Then multiply each error by its night, 0, 1, 2, 3 or 4, and add again. Both sums must be nought.
+He is right. Two arrows stand at a right angle when their dot product is $0$. If $\mathbf r$ has the dot product $0$ with the first column and with the second column, then it has the dot product $0$ with $c$ times the first plus $k$ times the second, and that is every arrow in the table. One test for each column is enough. The residual is $\mathbf r=(3-c,\ 4-k,\ 10-c-k)$, so the tests are:
+
+$$\begin{aligned}(1,0,1)\cdot\mathbf r&=(3-c)+(10-c-k)=0\\(0,1,1)\cdot\mathbf r&=(4-k)+(10-c-k)=0\end{aligned}$$
+
+Put the unknowns on one side:
+
+$$\begin{aligned}2c+k&=13\\c+2k&=14\end{aligned}$$
+
+Two equations for two unknowns, and they agree with each other: $c=4$ and $k=5$. The best answer is a cat of $4$ kilograms in a basket of $5$. Nobody had read either of these numbers on the scales.
+
+| Which readings Oliver trusts | Cat | Basket | Residual | Sum of squares |
+|---|---:|---:|---:|---:|
+| The first and the second | 3 | 4 | 0, 0, 3 | 9 |
+| The first and the third | 3 | 7 | 0, −3, 0 | 9 |
+| The second and the third | 6 | 4 | −3, 0, 0 | 9 |
+| None of them completely | 4 | 5 | −1, −1, 1 | 3 |
+
+The best answer shares the trouble out. Each reading gives way by one kilogram, and nobody has to carry all three.
+
+## The equations in one line
+
+A matrix can do both tests at once. Lay the columns of $A$ down as rows. This is the transpose, $A^{\mathsf T}$. Each row of $A^{\mathsf T}$ now meets the residual, and "all tests give $0$" is written $A^{\mathsf T}(\mathbf b-A\hat{\mathbf x})=\mathbf 0$. In other words:
+
+$$A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$$
+
+These are the **normal equations**. The hat on $\hat{\mathbf x}$ says "the best answer, not a perfect one".
+
+![Figure 4. Three readings become two equations. The matrix counts how often each thing was on the scales, and how often two things were there together.](figs/04-en.svg)
+
+The small matrix has a plain meaning here. The cat was on the scales $2$ times, together with the basket $1$ time, and the readings with a cat in them add up to $13$. A thousand weighings of the same cat and the same basket would still give two equations. The size depends on the number of unknowns and not on the number of readings.
+
+For one unknown there is one test. When three rulers say that a rod is $10$, $12$ and $11$ centimetres long, the normal equation is $3\hat x=33$, so $\hat x=11$, the mean. The mean is the smallest member of this family.
+
+## The cat who never leaves the basket
+
+Do the normal equations always have one answer? Suppose the cat refuses to get up, and they weigh cat and basket together three times: $9$, $10$ and $8$. Both columns of $A$ are now $(1,1,1)$, and both tests are the same test:
+
+$$3c+3k=27$$
+
+The total is $9$, and that is all we know. It can be a cat of $4$ in a basket of $5$, or a cat of $8$ in a basket of $1$. The table has shrunk to a single line, because the second column shows no new direction.
+
+![Figure 5. When both columns are the same, each point of the line c + k = 9 is a best answer. The fit is the same for all of them.](figs/05-en.svg)
+
+So there is a condition. If the columns of $A$ are **independent**, which means that none of them can be built from the others, there is exactly one best answer. Here is the reason. The matrix $A^{\mathsf T}A$ fails only if it sends some $\mathbf x\ne\mathbf 0$ to $\mathbf 0$. But $\mathbf x\cdot A^{\mathsf T}A\mathbf x$ is the squared length of $A\mathbf x$. If it is $0$, then $A\mathbf x$ itself is $\mathbf 0$, and the columns were not independent. The small matrix is blind only where the readings were blind already. And even then the fit $A\hat{\mathbf x}$ is one and the same, because the table still has only one nearest point.
+
+## A machine for shadows
+
+Eleven more passengers wanted to use the lift that week, each with a basket, and each was weighed by the same plan. Only the readings change then, and $A$ stays. Alice did not want to solve twelve systems. With independent columns she could solve them once and for all: $\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$. Put $A$ in front of this, and one matrix leads from the readings straight to the fit $A\hat{\mathbf x}$:
+
+$$P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}=\frac13\begin{pmatrix}2&-1&1\\-1&2&1\\1&1&2\end{pmatrix}$$
+
+It is called a **projection matrix**, because it drops every point straight down on the table, like a shadow at noon. The readings $(3,4,10)$ fall on $(4,5,9)$. A point that is already on the table stays where it is, so to use $P$ twice is the same as to use it once.
+
+![Figure 6. The projection matrix sends the readings to the fit. Used again, it changes nothing.](figs/06-en.svg)
+
+Oliver found this formula much too long. He opened the bracket, wrote $A^{-1}(A^{\mathsf T})^{-1}$, let everything cancel, and found that $P$ does nothing at all. That would mean that all readings are always perfect, even with a tail on the table. His mistake is in the first step. $A$ has three rows and two columns. Only a square matrix can have an inverse, and $A$ cannot be turned back alone. Only $A^{\mathsf T}A$ can.
+
+Readings that contain several unknowns at once are common. When a hospital looks into a body with X-rays, each ray brings back one total for all that it passed through, as the scales bring back cat and basket together. There are many methods to find the parts from such totals, and least squares is one of them.
+
+## The road so far
+
+![Figure 7. From the readings to the best answer, by way of a right angle.](figs/07-en.svg)
+
+Henry wrote to the lift maker: cat 4, basket 5.
+
+::: {.verse}
+**The Cord and the Table**
+
+| The shortest cord from lamp to wood
+| Stands up as table legs have stood.
+| It's square to this edge, square to that,
+| And so to all that lies there flat.
+| Each column asks one thing of you,
+| So columns two ask only two.
+| But if both columns say the same,
+| You know the sum, and not each name.
 :::
 
-She opened her fingers. Henry breathed in, because it was near his lamp.
-
-The lath did not go up and it did not go down. It *turned*. The right end jumped up and the left end dropped, it swung past, came back, trembled like a compass needle and was still. Now it ran at a slant, from the bottom left to the top right.
-
-"Nobody touched it," said Alice.
-
-"But it isn't fair!" She looked at it from the side. "Up and down were the same!"
-
-## Two people on a plank
-
-Oliver had his head to one side. He was looking at the two cords at the ends.
-
-"Friday pulled up," he said, "and Monday pulled down, and they're at *opposite ends*. That's like two people who push a revolving door. They push equally hard, one this way and one that way, and the door doesn't go away. It goes round." He walked along the lath. "And it isn't only how hard you pull. It's where. On a seesaw, a small boy at the end is worth as much as a fat uncle near the middle."
-
-"So how much is a pull worth?" asked the professor.
-
-"The pull, times how far out it is." He took the chalk. "Say it turns round Monday. Then Monday is worth nothing, it sits on the hinge. Tuesday is one night out, Wednesday two, Thursday three, and Friday four."
-
-He wrote down what Alice had held in her hands. Nought times minus three and a half. One times minus a half. Two times nought. Three times a half. Four times three and a half.
-
-"Fifteen," he said. "All of that turned it, and you couldn't feel it, because you held both ends."
-
-"And now?" said Alice. "Now that it's still?"
-
-They read the errors again. On Monday the nail was half a finger below the lath. On Tuesday it was one above it. Wednesday's nail was once more exactly at the wood. On Thursday the nail was one below, and on Friday half a finger above.
-
-"Minus a half, one, nought, minus one, a half," said Oliver. "Nought. It isn't lifted. And with the nights... nothing, one, nothing, minus three, two. Nought! It isn't turned either." He put the chalk down. "It lies still when *both* are nothing. A lath can only do two things. It can go up and down and it can tilt. So it needs two noughts."
-
-![Figure 2. Two places of the lath. On the left it is level, and the pulls up and down are equally strong, but they turn it. On the right it lies as the cords want it. The five errors are smaller, and nothing lifts it and nothing turns it.](figs/2-rest.svg)
-
-Alice fetched the box with the tiles, because she wanted to know. For the level lath she needed twenty-five. For the slanted one she needed one, one, a quarter and a quarter. Two and a half.
-
-"The cords have done our work from yesterday," she said slowly. "They've found the smallest floor. And they can't even count."
-
-"A cord that is stretched twice as far has cost four times the work," said Nell. "Ask my arms. They get rid of as much of it as they can, and then they sleep."
-
-## Henry's thousand nails
-
-The lath started at two on Monday and rose by one and a half each night. Henry read it off with a magnifying glass and wrote it down. Then he opened a drawer. It was full of paper.
-
-"The comet of the year before last," he said. "One thousand and four observations. You'll understand that I don't want a thousand nails in my wall."
-
-"You don't need any," said Oliver. "We don't have to *wait* until it lies still. We know what lying still means." He wrote $a$ for the height on Monday and $b$ for the step from night to night. "The five nails together are twenty-five high. The lath has five times $a$, and the nights nought, one, two, three and four make ten times $b$. If nothing lifts it, the two are equal."
-
-$$5a+10b=25$$
-
-"And with the turning," said Alice, "each night counts as often as it's far out." She worked it out on the edge of Henry's sheet, and Henry saw it and said nothing, which cost him a lot.
-
-$$10a+30b=65$$
-
-"Take the first one away twice," said Oliver. "Ten $b$ are fifteen. One and a half. And $a$ is two. The same as the lath!"
-
-"And for the comet it is the same work," said the professor. "You add up a thousand lines, and what comes out is still two equations for two numbers. A thousand witnesses go in and two questions come out. If you want six numbers for its path, you get six questions, however many nails you have. They are called the normal equations."
-
-"What's normal about them?" asked Alice.
-
-"There is a right angle in them," said the professor. "Where is it?"
-
-Alice thought of Monday's drawing, with the ladder. Five numbers are an arrow, even though nobody can draw five streets. In that country there are two arrows that they may use. One of them is (1, 1, 1, 1, 1), and that is lifting. The other one is (0, 1, 2, 3, 4), and that is tilting. "All the laths together are a floor," she said. "A flat one, with these two streets in it. And the nails are a point in the air above it. We let down a ladder. It has to stand square to the *floor*, and so it has to be square to the one street and to the other. Square means that the sum of the products is nought. That's it! Those are the two noughts."
-
-She had been wrong with the lath in her hands, and now she was right with her eyes shut.
-
-![Figure 3. All places of the lath make a floor with two streets in it, one for lifting and one for tilting. The five nails are one point above it. The error is the ladder, and it stands square to both streets.](figs/3-floor.svg)
-
-"So," said Henry. "And Saturday?"
-
-Saturday is night twelve. Two, and twelve times one and a half. Oliver wrote a 20 on the sheet, and he drew a circle round it.
+The cat did not wait for the answer. He walked home on his own four legs, past the small tree that Henry had planted under the window of the observatory. Henry measures it every week, and the numbers climb, but they do not climb evenly. What do we do when the thing that we look for is not a weight but a straight line? That is the next story.
 
 ## The mathematical secret
 
-We want numbers $\mathbf x$ for which $A\mathbf x$ comes as near to $\mathbf b$ as possible. In this tale each night has a row, and
+> Let $A$ have $m$ rows and $n$ columns, and let $\mathbf b$ have $m$ numbers.
+>
+> **Theorem (normal equations).** $\hat{\mathbf x}$ makes $\lVert\mathbf b-A\mathbf x\rVert$ as small as possible exactly when $A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$. This says that $\mathbf r=\mathbf b-A\hat{\mathbf x}$ is at a right angle to each column of $A$.
+>
+> **One answer.** $A^{\mathsf T}A$ has an inverse exactly when the columns of $A$ are independent. Then $\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$ is the only best answer.
+>
+> **Many answers.** If the columns are dependent, all best answers are $\hat{\mathbf x}+\mathbf z$ with $A\mathbf z=\mathbf 0$. They all have the same fit.
+>
+> **Projection.** If the columns are independent, $P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ sends $\mathbf b$ to the fit $\mathbf p=A\hat{\mathbf x}$. It has $P^2=P$ and $P^{\mathsf T}=P$.
 
-$$A=\begin{pmatrix}1&0\\1&1\\1&2\\1&3\\1&4\end{pmatrix}\qquad\mathbf b=\begin{pmatrix}1.5\\4.5\\5\\5.5\\8.5\end{pmatrix}\qquad\mathbf x=\begin{pmatrix}a\\b\end{pmatrix}$$
+Read $\lVert\mathbf v\rVert$ as "the length of $\mathbf v$", $A^{\mathsf T}$ as "$A$ with its columns laid down as rows", and $M^{-1}$ as "the matrix that undoes $M$". The proof is in the story: a right angle gives the shortest way, and one test for each column proves the right angle.
 
-The columns of $A$ are what you can still change. The shortest error $\mathbf b-A\hat{\mathbf x}$ stands square to each of them. To test this, multiply the error by each column and look for nought. The table that does this for all columns at once is $A$ on its side, $A^{\mathsf T}$:
+## Alice's notebook
 
-$$A^{\mathsf T}(\mathbf b-A\hat{\mathbf x})=\mathbf 0\qquad\text{or}\qquad A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Column space of two unknowns | The tilted table | See all that two weights can say |
+| Right angle | The straight cord | Know the nearest point without a search |
+| One test for each column | The carpenter and two edges | Make as many equations as unknowns |
+| Normal equations | How often together on the scales | Calculate the best answer |
+| Independent columns | The cat gets out of the basket | Be sure that there is one answer |
+| Projection matrix | The shadow at noon | Send any readings straight to their fit |
 
-These are the **normal equations**. Here $A^{\mathsf T}A=\begin{pmatrix}5&10\\10&30\end{pmatrix}$ and $A^{\mathsf T}\mathbf b=\begin{pmatrix}25\\65\end{pmatrix}$. There may be a thousand rows in $A$, but there are only as many normal equations as there are unknown numbers.
+## Think about it
 
-They always have a solution. If no column of $A$ is a mixture of the others, there is exactly one, and $A^{\mathsf T}A$ has an inverse. And yesterday's rod is the smallest example: the only column is $(1,1,1)$, the equation is $3x=33$, and out comes the mean.
+1. They weigh the cat alone once more, and this time all of him is on the scales. Which entries of $A^{\mathsf T}A$ change?
+2. The readings are $3$, $4$ and $7$. Where is $\mathbf b$ now, and what is the residual?
+3. Oliver says that the best answer always has at least one residual equal to $0$, because one of the readings must be right. What do you show him?
 
-## Try it at home: who is worth more?
-
-Lay a ruler across a pencil so that it balances. Put one coin ten centimetres from the pencil. Now put *two* coins of the same kind on the other side and move them until the ruler balances again. They will be about five centimetres from the pencil. Two times five is one times ten. The lath does the same sum with its cords.
-
-## Puzzles
-
-1. Nell pushes the lath so that it starts at 3 and rises by 1 each night. Does anything lift it? Does anything turn it? How many tiles does the floor need?
-2. Three nails stand on the nights 0, 1 and 2 at the heights 1, 2 and 6. Where does a lath on three cords come to rest?
-3. All five witnesses have come on the same night by mistake, so all five nails are above each other. What does the lath do now? And what do the normal equations say?
-
-::: answers
-**1.** The errors are $-1.5$, $0.5$, $0$, $-0.5$ and $1.5$. They add up to nought, so nothing lifts it. With the nights you get $0.5-1.5+6=5$, so it still turns, and the right end goes up. The floor has 5 tiles, and that is twice as many as the best one. **2.** The equations are $3a+3b=9$ and $3a+5b=14$. So $b=2.5$ and $a=0.5$, and the errors are $0.5$, $-1$ and $0.5$. **3.** It goes to the mean height on that night, but it can turn freely like a propeller, and each slope is as good as the others. The two columns of $A$ are multiples of each other, $A^{\mathsf T}A$ has no inverse, and the equations have infinitely many solutions. One night does not tell you how fast something walks.
+::: {.answers}
+**Answers.** 1. Only the count of the cat with itself: it goes from $2$ to $3$. The basket was not on the scales, so the other entries stay. 2. It is on the table already, because $3+4=7$. The residual is $(0,0,0)$, and the best answer is the ordinary solution, cat $3$ and basket $4$. 3. The residual of this story, $(-1,-1,1)$. The best answer does not pick a winner among the readings. It lets each of them give way a little.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A cord obeys Nell's rule only as long as you do not stretch it too far. And when the lath tilts, its hooks move a little to the side, so the cords do not hang quite straight. On Henry's sheet a night is as wide as a forearm and a finger is as high as a fingernail, so one does not see it. With a steep lath one would. The title of the tale also says "nearest to the truth", and that is a little bold. The lath is nearest to the *witnesses*. Whether they are near the truth is another question, and the cords do not ask it.
+**Why "normal"?** Gauss used the name "normal equation" in 1822, so the word has been in the books for two hundred years. In geometry a line is called normal to a plane when it stands at a right angle to it, and this fits our cord above the table very well. But we do not know that Gauss was thinking of the cord. Two historians of statistics, William Kruskal and Stephen Stigler, looked at several explanations and did not find any of them satisfactory. The right angle explains the equation. It does not prove where the name comes from.
 
-## On the landing
-
-"I was so *sure*," said Alice. They sat half way up the stairs, and below them the lath hung in the lamplight. "I could feel in both hands that it was right."
-
-"That's just it," said Oliver. "You had two hands. It only turned when you let go."
-
-She thought about that for a while. Then she asked for the pencil.
-
-::: verse
-| Hold it level, hold it tight,
-| up and down are just the same.
-| Open both your hands tonight:
-| see it turn, and take its aim.
-|
-| Nought to lift it, nought to turn,
-| five small errors, side by side.
-| That is all there is to learn
-| from five cords that never lied.
-:::
-
-Somebody coughed at the foot of the stairs. It was Yarrow. She had brought a pot with something green for Henry's window sill, and she had been looking at the lath for some time.
-
-"It's a good line," she said. It was the longest speech that they had heard from her so far, and it was not over yet. "But why is it straight?"
-
-"Because William planed it," said Oliver.
-
-"Ah," said Yarrow. She put down the pot and looked at the thing in it, which had two bends and a knot. "Nothing that I know grows like that."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A sort of equilibrium**
-
-The first printed page about least squares is from 1805. The Frenchman Adrien-Marie Legendre put it at the end of a book on the paths of comets. He did not write of laths, but he also thought of a balance. By making the sum of the squares as small as possible, he says, "there is established among the errors a sort of equilibrium", and it keeps "the extremes from exerting an undue influence". Four years later Carl Friedrich Gauss wrote that he had used the same method since 1795. Legendre was hurt, and he fought for his right to have been the first.
-
-*Source: A.-M. Legendre, "Sur la Méthode des moindres quarrés", 1805, translated by H. A. Ruger and H. M. Walker; MacTutor History of Mathematics, "Adrien-Marie Legendre".*
-:::
-
-::: card
-**Where the word comes from · Normal, and nobody knows why**
-
-Gauss brought the name "normal equation" into least squares in 1822. In geometry a "normal" is a line that stands at a right angle, and the error does stand at a right angle here. So one would think that this is the reason. But two historians of statistics, William Kruskal and Stephen Stigler, looked at several explanations of the word and found none that satisfied them. The professor thinks of the right angle all the same, because one remembers it better. But it is a help for the memory, and it is not history.
-
-*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter N, which reports on Kruskal and Stigler, "Normative Terminology".*
-:::
-
-::: links
-**Next tale:** 11.3, *The Line through the Errors*. A young willow has five marks on a stick, and Oliver finds a curve that touches them all.
-
-**Look back:** 11.1, *One Rod, Three Lengths*, where the lath still leaned against the wall, and 10.4, *The Shadow of the Tower*, where the ladder first stood square.
-
-**A postcard from the station C4** (The Valley Finders): *"Dear Oliver, we look for the lowest place, and we do it in fog. Our rule is the same as yours: feel with your foot in each direction, and if nothing goes down, you have arrived. Edmund & Sons, Valley Branch."*
-
-**In the Math3 Handbook:** A1, section 11.2, theorems `thm:normal-equations`, `thm:ata-invertible` and `thm:least-squares-unique`, definition `def:normal-equations`.
-:::
+*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter N, at MacTutor, which reports on Kruskal and Stigler, "Normative Terminology".*
