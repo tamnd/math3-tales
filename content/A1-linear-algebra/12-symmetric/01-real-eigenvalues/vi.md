@@ -1,271 +1,201 @@
 ---
 title: Những mũi tên không cần số ảo
+form: 2
 ---
 
-::: riddle
-| Tôi lay bác, bác lay tôi,
-| kẻ co, người kéo, một đôi cân nhau.
-| Hai đường giấu tận nơi đâu,
-| cắt nhau ngay ngắn như đầu khung tranh?
+Ông thợ gốm Frederick không nói câu nào từ một hôm thứ ba, và chẳng ai còn nhớ là thứ ba của năm nào. Ông to lớn, tóc bạc, không giận ai cả. Chỉ là ông nhận thấy đất sét nghe lời đôi tay hơn là nghe lời nói, và ông quyết định đối xử với người ta cũng như vậy. Khi thật cần nói điều gì, ông viết lên một mẩu giấy.
 
-*Chương 12. Cái bát và quả trứng*
+Trong xưởng của ông, kệ gỗ cao đến tận trần, kệ nào cũng đầy bát, trứng đá và hũ có nắp. Alice và Oliver mang đến một câu hỏi về ma trận. Ông Frederick đọc câu hỏi, nghĩ một lát, rồi dẫn hai đứa đến một đường ray nhỏ bên cửa sổ. Trên ray có hai chiếc xe con, mỗi xe chở một ấm trà, một ấm nâu và một ấm xanh, men còn ướt. Hai ấm mà chạm vào nhau thì sẽ dính nhau cả đời. Vì thế ông đặt một chiếc lò xo ở giữa hai xe, và nối mỗi xe với bức tường bên cạnh bằng một chiếc lò xo nữa.
+
+![Hình 1. Hai chiếc xe và ba lò xo giống hệt nhau. Khi cả hai ấm đứng đúng vạch, không lò xo nào bị kéo hay bị nén.](figs/01-vi.svg)
+
+Oliver đẩy thử ấm nâu sang phải một bước. Ấm xanh cũng nhúc nhích, dù không ai đụng đến. Cậu đẩy ấm xanh thì đến lượt ấm nâu nhúc nhích. Ông Frederick viết một mẩu giấy, đặt lên đường ray: "Đẩy thế nào thì được trả lời thẳng?"
+
+## Lò xo trả lời ra sao
+
+Muốn trả lời thì phải có số. Alice dùng hai tay giữ hai xe, dời chúng từng bước một, và để ý xem mỗi tay phải đẩy mạnh bao nhiêu. Lò xo dài hơn hay ngắn hơn bình thường một bước thì kéo hoặc đẩy với một lực bằng $1$. Lực hướng sang phải mang dấu cộng, sang trái mang dấu trừ.
+
+Đầu tiên cô chỉ dời ấm nâu sang phải một bước. Lò xo bên trái bị kéo dài, lò xo ở giữa bị nén ngắn. Cả hai đều muốn đưa ấm nâu về chỗ cũ, nên tay cô phải đẩy một lực bằng $2$. Lò xo ở giữa còn ép sang ấm xanh. Muốn ấm xanh đứng yên trên vạch, tay kia phải đẩy nó về bên trái, tức là một lực bằng $-1$.
+
+Rồi cô chỉ dời ấm xanh, và gặp lại đúng những số ấy, có điều đổi chỗ: $-1$ ở ấm nâu và $2$ ở ấm xanh. Hai lần thử ấy cho hai cột của một ma trận:
+
+$$K=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$$
+
+Nếu ấm nâu dời $x_1$ bước và ấm xanh dời $x_2$ bước, tay Alice cần hai lực $K\mathbf x$, với $\mathbf x=(x_1;x_2)$. Ta gọi chúng là lời đáp của cú đẩy. Còn các lò xo thì kéo lại mạnh đúng bằng thế, theo chiều ngược lại.
+
+Oliver đã đoán khác. Ấm nâu là kẻ bị đẩy, hẳn nó phải tác động đến ấm xanh nhiều hơn ấm xanh tác động đến nó. Nhưng hãy nhìn hai số $-1$. Cả hai đều do chiếc lò xo ở giữa mà ra, và lò xo thì có hai đầu, không thiên vị đầu nào. Nó ép ấm bên trái mạnh bao nhiêu thì ép ấm bên phải mạnh bấy nhiêu.
+
+## Hai bên đường chéo giống hệt nhau
+
+Hai số $2$ nằm trên **đường chéo chính** của $K$, là đường đi từ góc trên bên trái xuống góc dưới bên phải. Gấp ma trận theo đường này, số nào cũng úp lên một số bằng nó. Viết bằng ký hiệu: $a_{ij}=a_{ji}$, trong đó $a_{ij}$ là số ở hàng $i$, cột $j$. Một ma trận vuông như vậy gọi là **ma trận đối xứng**.
+
+![Hình 2. Bên trái: ma trận của lò xo. Ở giữa: một ma trận đối xứng cỡ 3 × 3, các ô cùng màu thì bằng nhau. Bên phải: một ma trận không đối xứng.](figs/02-vi.svg)
+
+Còn một cách nói ngắn hơn. Viết các hàng của $A$ thành cột, ta được **ma trận chuyển vị** $A^{\mathsf T}$. Ma trận đối xứng là ma trận chuyển vị xong vẫn y như cũ: $A^{\mathsf T}=A$.
+
+Ta gặp ma trận đối xứng mỗi khi mô tả một điều mà chiều đi và chiều về như nhau. Những điều như thế không hiếm:
+
+| Con số của một cặp | Vì sao hai chiều bằng nhau |
+|---|---|
+| Lực giữa hai chiếc xe | Lò xo tác động lên hai đầu như nhau |
+| Khoảng cách giữa hai thị trấn | Đường về dài bằng đường đi |
+| Tích vô hướng của hai cột | $\mathbf a\cdot\mathbf b=\mathbf b\cdot\mathbf a$ |
+| Số tiền người đầu bếp này nợ người kia | Hai chiều không bằng nhau, nên ma trận này không đối xứng |
+
+Dòng thứ ba trả lời câu hỏi mà Alice mang đến. Ở chương trước, câu trả lời tốt nhất được tính từ ma trận $A^{\mathsf T}A$. Số ở hàng $i$, cột $j$ của ma trận ấy là tích vô hướng của cột $i$ và cột $j$ trong $A$. Trong tích vô hướng, mũi tên nào đứng trước cũng được, nên $A^{\mathsf T}A$ lúc nào cũng đối xứng.
+
+## Những cú đẩy được trả lời thẳng
+
+Giờ đến câu hỏi trên mẩu giấy. Mỗi cú đẩy là một mũi tên $(x_1;x_2)$, và lời đáp cũng là một mũi tên. Lời đáp gọi là thẳng nếu nó nằm trên cùng một đường thẳng với cú đẩy.
+
+| Cú đẩy | Lời đáp | Cùng đường thẳng? |
+|---|---|---|
+| $(1;0)$ | $(2;-1)$ | không |
+| $(0;1)$ | $(-1;2)$ | không |
+| $(2;1)$ | $(3;0)$ | không |
+| $(1;1)$ | $(1;1)$ | có, gấp $1$ lần cú đẩy |
+| $(1;-1)$ | $(3;-3)$ | có, gấp $3$ lần cú đẩy |
+
+![Hình 3. Một cú đẩy được đáp lệch, và hai cú đẩy được đáp thẳng. Mũi tên cam là số bước, mũi tên xanh là lực của đôi tay giữ xe ở đó.](figs/03-vi.svg)
+
+Khi hai ấm cùng sang phải một bước, lò xo ở giữa vẫn dài như cũ nên không làm gì cả. Mỗi xe chỉ còn chịu lò xo nối với tường. Khi hai ấm tiến lại gần nhau, mỗi ấm một bước, lò xo ở giữa ngắn đi hai bước. Mỗi xe chịu lực $2$ từ lò xo ấy và lực $1$ từ phía tường.
+
+Một phương được trả lời thẳng gọi là **vector riêng** của ma trận, và con số nhân với nó gọi là **giá trị riêng**. Vậy $K$ có vector riêng $(1;1)$ với giá trị riêng $1$, và vector riêng $(1;-1)$ với giá trị riêng $3$. Alice vẽ cả hai lên một tờ giấy, cùng vài cú đẩy khác, và thấy hai đường thẳng ấy cắt nhau thành một góc vuông.
+
+![Hình 4. Mỗi mũi tên cam là một cú đẩy, mũi tên xanh chỉ phương của lời đáp. Chỉ trên hai đường đứt nét chúng mới trùng nhau, và hai đường ấy vuông góc.](figs/04-vi.svg)
+
+Còn hai cái ấm thì kể lại chuyện này như sau:
+
+::: {.verse}
+**Ấm Nâu và ấm Xanh**
+
+| Nâu vừa nhích một bước,
+| Xanh đã giữ chặt tay:
+| "Cậu đẩy tôi chừng ấy,
+| Tôi trả cậu chừng này!"
+|
+| "Ta cùng sang phải nhé?"
+| Hai ấm bước song song.
+| Lò xo giữa không dãn,
+| Nằm ngủ, chẳng bận lòng.
+|
+| "Hay mỗi người một ngả?"
+| Mỗi bên một bước thôi.
+| Lò xo liền rít lớn,
+| Vì phải dãn gấp đôi.
 :::
 
-::: sofar
-**Chuyện đã qua.** Cả làng đã nhìn thấy ngôi sao mới, chỉ lệch chừng một ngón tay so với chỗ mà Alice và Oliver đã chỉ. Những trang ghi chép rõ ràng nhất là của ông Frederick thợ gốm. Ông cho mượn suốt một tuần mà không nói lời nào về chúng. Đến đêm thứ bảy ông mới nói một câu, và bây giờ ông muốn được trả công: hai đôi tay, cho đến khi lò nung được nhóm lửa.
-:::
+## Cỗ máy không có đường nào như thế
 
-Trong đêm có bốn cái cốc nhảy từ trên tấm ván xuống đất, mà chẳng ai đẩy chúng cả.
+Oliver chưa tin góc vuông ấy, cũng chưa tin hai số nguyên đẹp đẽ kia. Cậu từng gặp một cỗ máy quay mọi mũi tên đi một phần tư vòng:
 
-"Lần nào cũng bốn, năm cái," cô gái cầm chổi nói. "Lần nào cũng ban đêm, và cứ có người nhìn thì không cái nào rơi. Chào hai em. Coi chừng chân đấy."
+$$R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
 
-Chị mười sáu tuổi, tên là Umber, trên mũi có một vệt màu xanh lam. Trong xưởng của ông Frederick, chị lo việc pha màu. Chị lo cả việc nói chuyện.
+Cỗ máy này chẳng trả lời thẳng ai bao giờ. Giá trị riêng của nó là $i$ và $-i$, mà $i$ là số ảo có bình phương bằng $-1$. Với hai ấm trà thì mọi chuyện êm đẹp. Nhưng nếu có năm mươi ấm và đủ loại lò xo, biết đâu một chữ $i$ lại lọt vào?
 
-"Mỗi ngày ông ấy nói một câu," chị giải thích, trong lúc các mảnh vỡ rơi lách cách vào xô. "Không có gì buồn đâu, hai em đừng làm cái mặt ấy. Xưa nay ông ấy vẫn thế. Ông ấy nghĩ suốt bữa sáng, nên câu nào nói ra cũng đáng nghe. Phần còn lại thì để chị."
+![Hình 5. Phép quay một phần tư vòng làm mũi tên nào cũng lệch đi một góc vuông, nên không mũi tên nào giữ được đường của mình. Các lò xo thì giữ được hai đường.](figs/05-vi.svg)
 
-Ông Frederick đứng sau bàn xoay, to lớn, râu tóc hoa râm, đất sét bám đến khuỷu tay. Ông gật đầu chào hai đứa trẻ. Một cái gật đầu hiền lành.
+Với những chiếc lò xo, đó là tin xấu. Khi tay buông ra, các giá trị riêng quyết định hai xe dao động thế nào. Một giá trị riêng có lẫn $i$ nghĩa là có một kiểu dao động tự nó cứ rộng ra mãi, cho đến lúc ấm trà nằm dưới sàn. Ông Frederick có năm mươi cái ấm. Ông muốn biết chuyện đó từ trước hơn là từ sau.
 
-Xưởng là ngôi nhà cuối cùng trước khi đến hố đất sét. Ở góc trong là lò nung, to bằng một cỗ xe ngựa, có cánh cửa sắt. Trên cửa có hàng chữ phấn: *Một cái đĩa lớn. Bốn mươi cái bát. Cốc đựng trứng. Thứ bảy, lúc rạng đông.*
+Giáo sư Abel mở nắp bút. "Năm mươi cái thì thử không xuể," ông nói. "Ta cần một lý do đúng với bao nhiêu ấm cũng được."
 
-"Lúc ấy là nhóm lửa," chị Umber nói. "Tối thứ sáu mà thứ gì chưa xong thì đành nằm ngoài. Vì vậy cái cốc nào cũng quý. Thế mà đêm nào mấy tấm ván cũng lấy của nhà này vài cái."
+## Ma trận được phép đổi bên
 
-Hai tấm ván treo bằng dây dài trên xà nhà, nằm thẳng một hàng, trên mặt xếp kín cốc đang phơi. Để chúng không đập vào tường và không đập vào nhau, ông Frederick mắc thêm ba cái lò xo: một cái giữa tường bên trái và tấm ván thứ nhất, một cái giữa hai tấm ván, một cái giữa tấm ván thứ hai và tường bên phải. Ba lò xo giống hệt nhau.
-
-"Thế vì sao cốc rơi ạ?" Oliver hỏi.
-
-Cả xưởng im lặng. Chị Umber ngừng quét. Ông Frederick lau tay, thong thả, từng ngón một.
-
-"Chạm vào một cái," ông nói, "rồi nhìn cái kia."
-
-"Hết phần hôm nay rồi đấy," chị Umber nói.
-
-![Hình 1. Xưởng của ông Frederick sáng thứ hai. Hai tấm ván treo trên dây, ba lò xo nối thành một hàng: tường, ván, ván, tường.](figs/1-workshop.svg)
-
-## Oliver viết chữ *i* lên tường
-
-Oliver chạm vào một cái. Cậu kéo tấm ván thứ nhất sang bên một gang tay rồi buông ra.
-
-Nó đung đưa trở về. Nhưng tấm thứ hai, chẳng ai đụng đến, cũng bắt đầu nhúc nhích. Rồi tấm thứ nhất chậm lại ngay giữa đường, như thể vừa sực nhớ ra điều gì. Tấm thứ hai đuổi theo, và quay về quá sớm. Chúng lại gần nhau, xa nhau, rồi lại gần nhau, và không nhịp nào giống nhịp trước.
-
-Oliver ngắm suốt một phút, càng ngắm càng vui.
-
-"Cái này anh biết," cậu nói. "Nó chẳng bao giờ làm lại đúng một việc. Đấy là cỗ máy không có con đường nào. Lại là cái chong chóng gió đây mà!"
-
-Vào tuần có bão, mũi tên trên mái nhà giáo sư đã quay suốt năm ngày. Trong cả cỗ máy ấy không có con đường nào, cho đến khi Oliver tìm ra một con đường mà không chiếc giày nào đi được. Con số của nó là $i$, số có bình phương bằng âm một, và đến giờ cậu vẫn còn tự hào.
-
-"Trong hai tấm ván này có một số $i$," cậu nói. "Anh cược món tráng miệng. Cả tuần luôn."
-
-"Món tráng miệng gì thế?" chị Umber hỏi, có vẻ quan tâm.
-
-Cậu lấy viên phấn, viết một chữ $i$ thật to lên bức tường cạnh cửa, để lát nữa cần là có ngay.
-
-## Hai trang trong quyển sổ
-
-Alice không ngắm hai tấm ván đung đưa. Cô đã nhìn tấm thứ hai.
-
-"Mình đã biết cỗ máy này đâu," cô nói. "Mình mới chỉ biết là nó lắc lư. Muốn giữ hai tấm ván ở đúng chỗ mình thích thì phải kéo mạnh chừng nào?"
-
-Trên cái đinh có treo một chiếc cân lò xo để cân đất sét, trên mặt có các vạch. Alice đẩy tấm ván thứ nhất sang phải một đốt ngón tay, còn Oliver giữ tấm thứ hai đứng nguyên tại chỗ. Rồi hai anh em đọc xem mỗi người phải kéo mấy vạch.
-
-"Hai vạch sang phải," Alice nói. "Em phải chống lại hai cái lò xo, cái ở tường và cái ở giữa."
-
-"Một vạch sang *trái*," Oliver nói. "Tấm của anh cứ muốn chạy theo tấm của em."
-
-Cô ghi lại: tấm thứ nhất đi một đốt thì tốn $(2,-1)$.
-
-"Bây giờ đến tấm kia," Oliver nói. "Sẽ ra số khác cho xem. Tấm ấy mới hơn, mà cốc trên đó cũng nhiều hơn."
-
-Hai anh em đổi chỗ. Tấm thứ hai đi sang phải một đốt, tấm thứ nhất phải ở nhà. Alice đọc cân của mình, rồi đọc lại lần nữa.
-
-$$\begin{pmatrix}1\\0\end{pmatrix}\mapsto\begin{pmatrix}2\\-1\end{pmatrix}\qquad\begin{pmatrix}0\\1\end{pmatrix}\mapsto\begin{pmatrix}-1\\2\end{pmatrix}\qquad K=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$$
-
-![Hình 2. Hai trang trong sổ của Alice. Tấm thứ nhất đi một đốt thì phải giữ tấm thứ hai bằng một vạch. Tấm thứ hai đi một đốt thì cũng phải giữ tấm thứ nhất bằng đúng một vạch.](figs/2-two-pages.svg)
-
-"Bằng nhau," cô nói. "Tấm của em làm gì tấm của anh, thì tấm của anh cũng làm đúng như thế với tấm của em."
-
-"Tình cờ thôi," Oliver nói.
-
-"Không đâu." Cô đặt tay lên cái lò xo ở giữa và bóp nhẹ. Cả hai bàn tay cùng thấy nó cựa, bên phải cũng như bên trái. "Có *một* cái lò xo thôi. Nó kéo ở cả hai đầu. Nó không thể kéo đầu này mạnh hơn đầu kia, vì nó có biết đầu nào là đầu nào đâu."
-
-Oliver há miệng định nói. Rồi cậu nhìn chữ $i$ của mình, và nhớ đến bốn con số khác, trên bàn gió dưới mái nhà. Ở đó, hai thanh sắt cũng đẩy việc sang cho nhau. Nhưng một thanh đưa sang số một, mà nhận về số *âm* một.
-
-## Chữ *i* ngồi chơi
-
-Hai anh em tìm các con số theo cách vẫn làm. Con đường là mũi tên mà cỗ máy chỉ kéo dài ra hay thu ngắn lại, còn số $\lambda$ cho biết dài ngắn bao nhiêu lần.
-
-$$\det(K-\lambda I)=(2-\lambda)^2-1=0\qquad(2-\lambda)^2=1$$
-
-"Một số nhân với chính nó thì bằng một," Alice đọc. "Tuần có bão thì là *âm* một."
-
-Vậy $2-\lambda$ bằng 1 hoặc $-1$, và hai con số là 1 và 3. Chẳng có gì là ảo cả. Đếm trên đầu ngón tay cũng được.
-
-"Đấy là với *mấy* cái lò xo này," Oliver nói, trong đầu nghĩ đến món tráng miệng. "Lò xo khác thì số khác. Anh chỉ cần tìm cho đúng loại."
-
-Cậu ngồi lên một cái xô úp ngược và bắt đầu bịa ra các xưởng gốm. Cậu lấy lò xo dày cho tường bên trái, lò xo mảnh cho tường bên phải. Cậu lấy lò xo toa tàu mắc vào giữa. Xưởng nào cậu cũng để hai góc bằng nhau, vì cậu tin lời Alice về cái lò xo không biết đầu nào là đầu nào. Thành ra mỗi xưởng chỉ có ba con số được chọn, và cậu đặt tên cho chúng:
-
-$$\begin{pmatrix}a&b\\b&c\end{pmatrix}\qquad\lambda=\frac{a+c\pm\sqrt{(a-c)^2+4b^2}}{2}$$
-
-"Mọi chuyện là ở cái nằm dưới dấu căn," cậu lẩm bẩm. "Nó chỉ cần tụt xuống dưới không một lần thôi. Thế là anh có số $i$."
-
-Với 3, 0 và 7, dưới dấu căn là 16. Với 1, 5 và 1 là 100. Với 6, 2 và 1 là 41.
-
-Cứ thế này thì cậu ngồi được đến thứ bảy. Liệu cậu có thắng không? Bốn con số ở ngay đây, kèm một cái khóa giữ cho hai góc bằng nhau. Bạn thử đi đã, rồi hãy đọc tiếp.
-
-::: {.play #lost-roads}
-![](figs/play-still.svg)
-
-**Cỗ máy không có đường.** Làm ba việc được giao, và nếu bạn nghĩ có việc không làm nổi thì bấm nút. Trên giấy: viết bốn số thành hình vuông. Dưới dấu căn là (hiệu hai số trên đường chéo) × (hiệu hai số trên đường chéo) + 4 × (góc này) × (góc kia). Nếu nó nhỏ hơn không thì không mũi tên nào giữ được đường.
-:::
-
-"Hai bình phương," Alice nói. Nãy giờ cô vẫn đọc qua vai anh. "Anh nhìn xem anh viết gì này. Một số nhân với chính nó, rồi bốn lần một số nhân với chính nó. Ở giữa là dấu cộng. Làm sao mà tụt xuống dưới không được?"
-
-Oliver nhìn hồi lâu.
-
-"Cái chong chóng thì tụt được đấy thôi," cậu nói.
-
-"Ở đó hai góc là một và *âm* một. Nhân hai số ấy với nhau thì ra số âm. Còn hai góc bằng nhau thì nhân lại thành bình phương."
-
-Oliver đứng dậy, đến trước bức tường, đứng ngắm chữ $i$ của mình. Chữ viết đẹp, cái chấm tròn trịa. Cậu để nó ở đó, và vẽ bên dưới một cái ghế cho nó ngồi nghỉ.
-
-"Chị thích kem trứng," chị Umber nói.
-
-## Dấu chéo
-
-Vẫn còn phải tìm hai con đường. Số 1 cần một mũi tên vào thế nào ra thế ấy, và đó là $(1,1)$. Số 3 thuộc về $(1,-1)$.
-
-"Nhưng trông nó *ra làm sao*?" chị Umber hỏi. Thế là hai anh em làm cho chị xem. Alice giữ một tấm ván, Oliver giữ tấm kia. Thoạt đầu cả hai cùng đẩy sang phải một đốt. Nhẹ tênh: mỗi người một vạch. Cái lò xo ở giữa ngủ yên, chẳng ai kéo nó cũng chẳng ai ép nó. Rồi hai anh em đẩy ngược nhau, một đốt sang phải, một đốt sang trái. Lần này mỗi người ba vạch, và cái lò xo ở giữa kêu cót két.
-
-"Cùng nhau, hoặc ngược nhau," chị Umber nói. "Giống chị với em gái chị. Hai chị em chẳng biết làm gì khác."
-
-Alice đưa chuyện ấy lên bản đồ. Tấm thứ nhất đi bao nhiêu thì vẽ sang đông, tấm thứ hai đi bao nhiêu thì vẽ lên bắc. *Cùng nhau* thành một đường thẳng dốc lên. *Ngược nhau* thành một đường thẳng dốc xuống. Trông như dấu gạch chéo mà thầy giáo ghi bên cạnh bài toán sai.
-
-Cô lấy trên giá một viên gạch vuông, đặt lên dấu chéo. Góc viên gạch vừa khít, như có người cắt sẵn cho chỗ này.
-
-"Tấm cao su cũng thế," cô nói chậm rãi. "Hồi tuần có bão ấy. Hai con đường của nó cũng vuông vức như vậy. Em cứ tưởng là gặp may."
-
-"Mà hai góc của nó cũng bằng nhau," giáo sư nói. Ông đến mua một cái bình, và đang đứng ở cửa. "Hai và một, một và hai. Để ông nói vì sao nhé?"
-
-"Đừng ạ!" hai đứa trẻ cùng kêu.
-
-## Sức kéo của em trên đường của anh
-
-Giúp được hai anh em là cái xe kéo của bác Ivo. Ngay tuần đầu tiên, trên đồi phía bắc, họ đã học được rằng kéo một đường mà đi một nẻo thì sức kéo đáng giá bao nhiêu. Nhân hai mũi tên với nhau từng chỗ một, rồi cộng lại. Nếu hướng kéo vuông góc với hướng đi thì công kéo bằng không.
-
-Alice viết ra hai chỗ đứng bất kỳ của hai tấm ván. Nếu chúng đứng ở $(3,1)$ thì phải kéo $(5,-1)$ mới giữ được. Nếu chúng đứng ở $(1,2)$ thì phải kéo $(0,3)$. Cô đưa trang thứ nhất cho Oliver, còn mình giữ trang thứ hai.
-
-"Sức kéo của anh trên đường của em," cô nói, "rồi đường của anh với sức kéo của em."
-
-$$\begin{pmatrix}5\\-1\end{pmatrix}\cdot\begin{pmatrix}1\\2\end{pmatrix}=5-2=3\qquad\begin{pmatrix}3\\1\end{pmatrix}\cdot\begin{pmatrix}0\\3\end{pmatrix}=0+3=3$$
-
-Họ thử hai chỗ khác, rồi hai chỗ khác nữa. Lần nào hai bên cũng ra cùng một số. Lại là cái lò xo không biết đầu nào là đầu nào.
-
-"Thế thì lấy luôn hai con đường xem," Oliver nói. Cậu bắt đầu đi đi lại lại. "Trên con đường thứ nhất, sức kéo bằng đúng quãng đi. Một lần. Trên con đường thứ hai, sức kéo gấp *ba* quãng đi. Vậy khi nhân hai con đường với nhau thì được một số, chưa biết là số nào. Tính từ phía em, anh có nó một lần. Tính từ phía anh, anh có nó ba lần. Mà hai bên phải *bằng nhau*."
-
-Cậu đứng lại.
-
-"Số nào," cậu hỏi, "lấy một lần hay lấy ba lần cũng vẫn thế?"
-
-Chị Umber nói ra đầu tiên. "Số không," chị nói.
-
-"*Số không!*" Oliver reo lên. "Là số không! Thế thì chúng vuông góc với nhau! Chúng *phải* vuông góc! Chẳng phải gặp may, cũng chẳng phải nhờ mấy cái lò xo. Cứ hai con số khác nhau là được!"
-
-Mấy cái cốc trên ván khẽ kêu lanh canh. Euclid đi cùng giáo sư đến, và bây giờ nó đang nằm giữa tấm ván thứ nhất và tấm ván thứ hai. Nó mở một mắt.
-
-Giáo sư đặt cái bình xuống, viết lên tường, ngay dưới cái ghế có chữ $i$ đang ngồi:
-
-> *Nếu tôi làm gì cho bạn, bạn cũng làm đúng như thế cho tôi, thì cỗ máy của chúng ta có những con đường thực, và chúng cắt nhau vuông vức như hai cạnh khung cửa.*
-
-## Bí mật toán học
-
-Một ma trận gọi là **đối xứng** nếu soi nó qua đường chéo thì nó vẫn y nguyên: $A^{\mathsf T}=A$. Số ở hàng 1 cột 2 khi ấy bằng số ở hàng 2 cột 1, và mọi cặp khác cũng thế. Nếu mọi số trong ma trận đều là số thực thì có hai điều luôn đúng, dù là hai tấm ván hay hai nghìn tấm:
-
-1. Mọi trị riêng đều là số thực.
-2. Hai vector riêng ứng với hai trị riêng *khác nhau* thì vuông góc với nhau.
-
-Tất cả đến từ quy tắc của Alice. Trong một tích vô hướng, ma trận đối xứng có thể chuyển từ bên này sang bên kia:
+Lý do ấy là một quy tắc nhỏ. Lấy hai mũi tên $\mathbf x$ và $\mathbf y$. Cho ma trận tác động lên $\mathbf x$ rồi nhân vô hướng với $\mathbf y$. Hoặc cho ma trận tác động lên $\mathbf y$ rồi nhân vô hướng với $\mathbf x$. Nếu $A$ đối xứng, hai cách cho cùng một số:
 
 $$(A\mathbf x)\cdot\mathbf y=\mathbf x\cdot(A\mathbf y)$$
 
-Điều thứ hai chính là điều Oliver vừa reo lên. Nếu $A\mathbf x=\lambda\mathbf x$ và $A\mathbf y=\mu\mathbf y$ thì
+![Hình 6. Cùng hai mũi tên, nhân theo hai cách. Với lò xo, cả hai cách đều cho 3. Với một ma trận không đối xứng, ta được 14 và 9.](figs/06-vi.svg)
 
-$$\lambda\,(\mathbf x\cdot\mathbf y)=(A\mathbf x)\cdot\mathbf y=\mathbf x\cdot(A\mathbf y)=\mu\,(\mathbf x\cdot\mathbf y)$$
+Quy tắc đúng là nhờ nếp gấp. Nhân hết ra, vế trái là tổng của mọi mảnh $a_{ij}x_jy_i$. Ở vế phải, vẫn hai số $x_j$ và $y_i$ ấy nhưng lại gặp số $a_{ji}$. Trong ma trận đối xứng, hai số $a$ này bằng nhau, nên từng mảnh bằng nhau. Chỉ cần một cặp số trong ma trận không bằng nhau là đã có hai mũi tên làm quy tắc sai. Vì thế quy tắc này là của riêng các ma trận đối xứng.
 
-Khi $\lambda$ và $\mu$ khác nhau, chỉ còn một khả năng: $\mathbf x\cdot\mathbf y=0$.
+## Vì sao không chữ i nào lọt vào được
 
-Với điều thứ nhất, ta cứ mở cửa cho các số ảo vào, xem có số nào ở lại được không. Giả sử $\lambda=a+bi$ là một trị riêng, với mũi tên $\mathbf x$ có thể gồm những số phức. Ta gạch một vạch trên đầu con số khi đổi $i$ thành $-i$. Cỗ máy chỉ gồm số thực, nên $\bar\lambda=a-bi$ cũng là trị riêng, với mũi tên $\bar{\mathbf x}$. Bây giờ dùng quy tắc cho $\bar{\mathbf x}$ và $\mathbf x$, tính cùng một thứ từ hai phía:
+Giả sử có một giá trị riêng $\lambda$ lẫn $i$, cùng một vector riêng $\mathbf v$: $A\mathbf v=\lambda\mathbf v$. Hãy thay mỗi $i$ bằng $-i$. Kết quả gọi là **số phức liên hợp**, ký hiệu bằng một gạch ngang trên đầu. Đó là ảnh của con số trong một tấm gương đặt dọc theo trục các số thực. Ma trận không chứa $i$ nên không đổi, và ta được $A\bar{\mathbf v}=\bar\lambda\bar{\mathbf v}$.
 
-$$\bar\lambda\,(\bar{\mathbf x}\cdot\mathbf x)=\lambda\,(\bar{\mathbf x}\cdot\mathbf x)\qquad\bar{\mathbf x}\cdot\mathbf x=|x_1|^2+\dots+|x_n|^2>0$$
+![Hình 7. Một con số và ảnh trong gương của nó. Chỉ trên trục số thực, hai số ấy mới bằng nhau.](figs/07-vi.svg)
 
-Lần này, số trong ngoặc không phải là số không. Vậy $\bar\lambda$ và $\lambda$ phải bằng nhau, nghĩa là $b=0$. Phần ảo chẳng có việc gì ở đây, nó đành ra ghế ngồi.
+Đặt ma trận vào giữa $\bar{\mathbf v}$ và $\mathbf v$ rồi dùng quy tắc. Cho nó tác động lên $\mathbf v$, ta được $\lambda\,(\bar{\mathbf v}\cdot\mathbf v)$. Cho nó tác động lên $\bar{\mathbf v}$, ta được $\bar\lambda\,(\bar{\mathbf v}\cdot\mathbf v)$. Hai kết quả phải là một, vậy
 
-![Hình 3. Hai mươi bốn mũi tên xếp đều như nan hoa, và ba cỗ máy. Chong chóng gió đưa phía đông lên phía bắc, và không giữ con đường nào. Cỗ máy ở giữa giữ hai con đường, cắt nhau 45 độ. Hai tấm ván có hai góc bằng nhau, và hai con đường của chúng vuông góc.](figs/3-three-machines.svg)
+$$\lambda\,(\bar{\mathbf v}\cdot\mathbf v)=\bar\lambda\,(\bar{\mathbf v}\cdot\mathbf v)$$
 
-Đừng đọc ngược câu ấy. Cỗ máy ở giữa Hình 3, $\begin{pmatrix}2&1\\0&1\end{pmatrix}$, có hai con số thực là 2 và 1, thế mà nó không đối xứng. Hai góc bằng nhau thì chắc chắn có đường thực, nhưng có những cỗ máy chẳng cần thế mà vẫn có đường thực. Những con đường ấy muốn cắt nhau góc nào cũng được.
+Số trong ngoặc khác $0$. Nó là tổng của những tích như $(2-3i)(2+3i)=2^2+3^2=13$, mỗi thành phần của $\mathbf v$ góp một tích. Không tích nào âm, và ít nhất một tích dương. Vậy ta được phép chia cho nó, và $\lambda=\bar\lambda$. Giá trị riêng bằng chính ảnh của nó trong gương, mà chỉ số thực mới như thế.
 
-## Câu đố
+**Mọi giá trị riêng của một ma trận đối xứng gồm các số thực đều là số thực.** Không ai phải đếm ấm trà cả.
 
-1. Tìm hai con số và hai con đường của $\begin{pmatrix}1&3\\3&1\end{pmatrix}$. Một trong hai số nhỏ hơn không. Cỗ máy làm gì với những mũi tên trên con đường ấy?
-2. Cỗ máy $\begin{pmatrix}5&2\\2&2\end{pmatrix}$ giữ con đường của $(2,1)$. Con đường kia chạy về đâu? Hãy trả lời trước khi làm bất cứ phép tính nào với cỗ máy.
-3. Ba tấm ván treo thành một hàng. Cỗ máy của chúng đối xứng, $(1,2,2)$ thuộc về số 5 còn $(2,a,-1)$ thuộc về số 2. Số $a$ là bao nhiêu?
-4. Oliver viết $\begin{pmatrix}1&4\\1&1\end{pmatrix}$ lên tường và nói: "Hai góc không bằng nhau. Vậy là nó có số $i$." Cậu nói có đúng không?
+## Vì sao có góc vuông
 
-::: answers
-**1.** $(1-\lambda)^2=9$, nên hai số là 4 và $-2$. Đường của số 4 là $(1,1)$, đường của số $-2$ là $(1,-1)$. Mũi tên trên đường này ra khỏi máy dài gấp đôi, và quay về phía ngược lại. **2.** Nó phải vuông góc với $(2,1)$, nên chạy theo $(1,-2)$. Cỗ máy biến $(2,1)$ thành $(12,6)$ và biến $(1,-2)$ thành $(1,-2)$, nên hai số là 6 và 1. **3.** Hai mũi tên vuông góc với nhau, nên $2+2a-2=0$ và $a=0$. **4.** Không. Dưới dấu căn là $0+4\cdot4\cdot1=16$, và hai số là 3 và $-1$. Hai góc không bằng nhau *có thể* đem đến số $i$, nhưng chỉ khi tích của chúng nhỏ hơn không.
+Góc vuông cũng từ quy tắc ấy mà ra. Cho $\mathbf u$ và $\mathbf v$ là hai vector riêng, với giá trị riêng $\lambda$ và $\mu$. Đặt ma trận vào giữa chúng. Đứng về bên này nó biến thành $\lambda$, đứng về bên kia nó biến thành $\mu$:
+
+$$\lambda\,(\mathbf u\cdot\mathbf v)=\mu\,(\mathbf u\cdot\mathbf v)$$
+
+Nếu $\lambda$ và $\mu$ khác nhau, điều này chỉ xảy ra khi $\mathbf u\cdot\mathbf v=0$. **Hai vector riêng ứng với hai giá trị riêng khác nhau thì vuông góc với nhau.** Hai chữ "khác nhau" không bỏ được. Nếu hai giá trị riêng bằng nhau, dòng trên chẳng cho biết điều gì, và truyện sau sẽ phải xem xét trường hợp đó.
+
+Có quy tắc trong tay, Oliver muốn dùng nó theo chiều ngược lại. Cậu bảo giá trị riêng đã là số thực thì ma trận phải đối xứng. Nhưng hãy xem $B=\begin{pmatrix}2&1\\0&1\end{pmatrix}$. Hai giá trị riêng là $2$ và $1$, thực như hai cái ấm trà, mà ma trận thì không đối xứng. Thứ nó thiếu là góc vuông.
+
+![Hình 8. Ma trận B có hai giá trị riêng thực, nhưng hai đường của nó cắt nhau 45 độ. Giá trị riêng thực chưa đủ để ma trận đối xứng.](figs/08-vi.svg)
+
+| Ma trận | Giá trị riêng | Góc giữa hai đường |
+|---|---|---|
+| $K$, đối xứng | $1$ và $3$ | góc vuông |
+| $B$, không đối xứng | $1$ và $2$ | 45 độ |
+| $R$, quay một phần tư vòng | $-i$ và $i$ | không có đường nào |
+
+## Con đường đã đi
+
+![Hình 9. Một quy tắc cho cả hai kết quả. Dòng đầu mỗi ô là sự vật, dòng sau là điều ta biết về nó.](figs/09-vi.svg)
+
+Oliver viết câu trả lời lên một mẩu giấy của chính ông Frederick. Những cú đẩy được trả lời thẳng là $(1;1)$ và $(1;-1)$. Có năm mươi ấm thì các giá trị riêng vẫn là số thực, và những cú đẩy có giá trị riêng khác nhau vẫn vuông góc. Sẽ không ấm nào tự lắc đến mức văng khỏi ray. Mặt sau mẩu giấy là bài thơ này:
+
+::: {.verse}
+**Nếp gấp**
+
+| Gấp theo đường chéo mà xem,
+| Số nào cũng gặp anh em của mình.
+| Nhân bên nào cũng phân minh,
+| Tích không đổi, dẫu đổi mình đổi ta.
+| Số riêng soi bóng gương nhà,
+| Thấy y nguyên nó, vậy là thực thôi.
+| Hai phương hai số khác rồi,
+| Ắt vuông góc cả, chẳng đôi nào nghiêng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Ông Frederick đọc cả hai mặt, gấp mẩu giấy theo đường chéo rồi cất vào túi tạp dề. Sau đó ông buông tay khỏi hai chiếc xe. Hai ấm trà chạy tới chạy lui, lúc cùng nhau, lúc ngược nhau, rối đến mức không mắt nào theo kịp. Khi không còn ai giữ, chúng đang làm gì vậy? Đó là câu chuyện tiếp theo.
 
-Lò xo thật chỉ kéo mạnh đúng gấp đôi khi dài thêm gấp đôi, nếu ta không kéo quá tay, và chẳng có hai cái lò xo nào giống hệt nhau. Hai tấm ván treo trên dây còn bị sức nặng của chính mình kéo về một chút, như mọi con lắc. Điều đó làm hai con số lớn hơn một ít, còn hai góc thì vẫn bằng nhau. Cái cân cũng sẽ lẫn vào một chút ma sát. Nhưng có một điều đúng mà không cần chữ "gần": lý lẽ của Alice. Lò xo kéo ở hai đầu mạnh như nhau.
+## Bí mật toán học
 
-## Trên bến tàu
+> Cho $A$ là ma trận vuông gồm các số thực. $A$ là **ma trận đối xứng** nếu $A^{\mathsf T}=A$, tức là $a_{ij}=a_{ji}$ với mọi $i$ và $j$.
+>
+> **Quy tắc đổi bên.** $A$ đối xứng khi và chỉ khi $(A\mathbf x)\cdot\mathbf y=\mathbf x\cdot(A\mathbf y)$ với mọi $\mathbf x$ và $\mathbf y$.
+>
+> **Giá trị riêng thực.** Nếu $A$ đối xứng thì mọi giá trị riêng của $A$ đều là số thực, và mỗi giá trị riêng có một vector riêng gồm các số thực.
+>
+> **Góc vuông.** Nếu $A$ đối xứng, $A\mathbf u=\lambda\mathbf u$, $A\mathbf v=\mu\mathbf v$ và $\lambda\ne\mu$, thì $\mathbf u\cdot\mathbf v=0$.
 
-Buổi tối, họ ngồi trên bến nhỏ của ông Frederick, nơi thuyền chở đất sét vẫn buộc dây. Chị Umber mang theo một bát kem trứng, và chị đã ăn luôn phần của Oliver.
+$\lambda$ và $\mu$ là hai chữ cái Hy Lạp, đọc là lam-đa và muy, ở đây chỉ các giá trị riêng. "Khi và chỉ khi" nghĩa là từ vế này suy ra được vế kia và ngược lại. Hai mệnh đề còn lại chỉ đi một chiều. Chúng cần cả hai điều kiện: ma trận gồm các số thực và ma trận đối xứng. Phép quay một phần tư vòng gồm toàn số thực, nhưng không đối xứng.
 
-"Em muốn viết cái gì đó cho cái lò xo ở giữa," Alice nói. "Nó làm việc cả ngày mà chẳng ai cảm ơn." Cô xé một dải giấy trong sổ, và trước khi về nhà, cô buộc vào lò xo mấy câu này:
+## Sổ tay của Alice
 
-::: verse
-| Tôi đi một bước bên này,
-| bên kia bạn thấy sức lay của mình.
-| Giữa hai ta một lò xo,
-| đầu nào cũng kéo sao cho bằng đầu.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Ma trận đối xứng | Hình vuông gấp theo đường chéo | Mô tả tác động hai chiều như nhau |
+| Vector riêng của lò xo | Hai ấm trà bước cùng nhau | Tìm những cú đẩy được trả lời thẳng |
+| Quy tắc đổi bên | Ma trận đứng giữa hai mũi tên | Chứng minh cả hai định lý |
+| Giá trị riêng thực | Con số gặp chính mình trong gương | Biết rằng không có $i$ làm dao động tự lớn lên |
+| Vector riêng vuông góc | Hai đường cắt nhau thành góc vuông | Có những trục không quấy rầy nhau |
+
+## Thử nghĩ xem
+
+1. Một bảng ghi số lá thư mà mỗi người trong năm người bạn đã viết cho từng người khác trong năm ngoái. Khi nào ma trận này đối xứng?
+2. Không cần tính: ma trận $\begin{pmatrix}1&4\\4&1\end{pmatrix}$ có thể vừa có vector riêng $(1;1)$ với giá trị riêng $5$, vừa có vector riêng $(1;0)$ với một giá trị riêng khác không?
+3. Một ma trận có hai giá trị riêng thực là $1$ và $2$, và hai đường của nó cắt nhau $45$ độ. Bạn biết gì về ma trận ấy?
+
+::: {.answers}
+**Lời giải.** 1. Chỉ khi trong mỗi cặp bạn, hai người viết cho nhau số thư bằng nhau. Bảng này đếm một việc có chiều đi chiều về, nên không có lý do gì buộc nó phải đối xứng. 2. Không. Ma trận này đối xứng, nên hai vector riêng ứng với hai giá trị riêng khác nhau phải vuông góc, mà $(1;1)\cdot(1;0)=1$. Vector riêng thứ hai là $(1;-1)$, với giá trị riêng $-3$. 3. Ma trận ấy không đối xứng. Nếu nó đối xứng thì hai giá trị riêng khác nhau đã cho một góc vuông.
 :::
 
-"Hay thì hay rồi," chị Umber nói. "Nhưng vì sao cốc lại *rơi*?"
+## Ghi chú lịch sử
 
-Họ nhìn nhau. Họ đã tìm được hai con số, hai con đường và một góc vuông, mà mấy tiếng đồng hồ liền chẳng ai nhớ đến mấy cái cốc.
+**Các hành tinh có ở yên không?** Các hành tinh hút lẫn nhau, giống như hai ấm trà kéo nhau qua chiếc lò xo, và dần dần làm quỹ đạo của nhau thay đổi. Lagrange nghiên cứu chuyện này bằng một phương trình mà ngày nay ta gọi các nghiệm của nó là giá trị riêng. Với những hành tinh ông tính, các nghiệm đều thực và khác nhau. Nhưng khối lượng các hành tinh thì ông chỉ biết gần đúng. Năm 1784 ông viết rằng với những khối lượng khác, "có thể xuất hiện nghiệm bằng nhau hoặc nghiệm ảo". Đó cũng là nỗi lo của Oliver về năm mươi cái ấm. Năm 1829, Cauchy công bố điều mà theo cách nhìn ngày nay là chứng minh tổng quát đầu tiên rằng giá trị riêng của ma trận đối xứng là số thực. Lúc ấy ông đang nghĩ về trục của các đường và mặt bậc hai, và ông nhận ra đó cũng chính là phương trình của các hành tinh.
 
-Trong xưởng, ông Frederick đã thắp đèn. Ông ngồi vào bàn xoay, như mọi buổi tối, vì ông thích nặn cốc khi việc trong ngày đã xong và đất sét đã mát. Họ nghe tiếng bàn xoay bắt đầu quay. Họ nghe tiếng chân ông đạp, bình thản và đều đều.
-
-Một lát sau, họ nghe thấy một tiếng khác.
-
-*Choang.*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Các hành tinh có ở lại không?**
-
-Hành tinh nào cũng kéo những hành tinh khác, nên đường đi của chúng thay đổi chầm chậm, qua hàng nghìn năm. Lagrange và Laplace viết những thay đổi ấy thành một phương trình. Nếu nó có nghiệm ảo thì một đường đi có thể lệch mãi, không có giới hạn. Lagrange đã tính nghiệm cho bốn hành tinh, và chúng đều là số thực. Nhưng khối lượng các hành tinh chưa được biết rõ, và năm 1784 ông viết rằng với những khối lượng khác "có lẽ sẽ xuất hiện nghiệm bằng nhau hoặc nghiệm ảo". Ông mong có một chứng minh tổng quát. Năm 1829, Cauchy công bố một chứng minh, trong bài viết "về phương trình xác định những biến đổi dài hạn của các hành tinh". Ngoài đầu đề ra, trong bài hầu như không có hành tinh nào. Ngày nay ta coi đó là chứng minh tổng quát đầu tiên rằng trị riêng của ma trận đối xứng là số thực.
-
-*Nguồn: F. Brechenmacher, bài về cuộc tranh luận năm 1874 giữa Jordan và Kronecker, arXiv 0712.2566, lời Lagrange theo bản dịch của T. Hawkins.*
-:::
-
-::: card
-**Lời của chính họ · Ngón tay và hòn đá**
-
-Isaac Newton viết bằng tiếng Latinh. Đây là định luật thứ ba của ông về chuyển động, dịch từ bản tiếng Anh của Andrew Motte: "Với mỗi tác dụng luôn có một phản tác dụng bằng nó: hay là, tác dụng của hai vật lên nhau luôn bằng nhau, và hướng về hai phía ngược nhau." Rồi ông giải thích bằng những thứ gặp trên đường: "Nếu bạn lấy ngón tay ấn hòn đá, thì ngón tay cũng bị hòn đá ấn lại. Nếu con ngựa kéo hòn đá buộc vào sợi dây, thì con ngựa (nếu có thể nói thế) cũng bị kéo ngược về phía hòn đá mạnh như vậy". Vì thế mà Alice đọc được cùng một số trên cả hai cái cân. Cái lò xo giữa hai tấm ván chính là sợi dây, chỉ khó nói bên nào là con ngựa.
-
-*Nguồn: I. Newton, "Principia", định luật III, bản dịch của A. Motte, in năm 1846.*
-:::
-
-::: links
-**Truyện sau:** 12.2, *Bản hòa tấu của những phương vuông góc*. Một cái que, một khay đất sét ướt, và một nét vẽ nguệch ngoạc có khung.
-
-**Quay lại:** 8.6, *Mũi tên bước vào thế giới số ảo*, nơi số $i$ bận rộn suốt buổi chiều, và 1.4, *Người kéo xe vô ích*, nơi kéo vuông góc với đường đi thì công bằng không.
-
-**Bưu thiếp từ ga C32** (Phòng cấp chứng nhận): *"Alice thân mến, hai bình phương nối nhau bằng dấu cộng thì không xuống dưới không được. Cả ngày chúng tôi đóng dấu cho những tổng như thế, có tổng dài đến một nghìn bình phương. Edmund & Sons, chi nhánh Con Dấu."*
-
-**Trong Math3 Handbook:** A1, mục 12.1, định lý `thm:symmetric-real-eigenvalues`.
-:::
+*Nguồn: F. Brechenmacher, bài arXiv:0712.2566, trong đó có lời Lagrange theo bản dịch tiếng Anh của T. Hawkins.*

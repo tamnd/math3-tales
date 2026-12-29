@@ -1,89 +1,266 @@
-"""The pictures of A1 12.1: the workshop with the two boards, two pages of a notebook, three machines."""
-from kit import *
+"""The nine pictures of A1 12.1: two teapots on springs, and what a symmetric matrix does to arrows."""
+from math import atan2, cos, hypot, pi, sin
 
-FRED = ('bernard', dict(coat='#5f7480', hair='#8d8a86'))
-UMBER = ('clara', dict(coat='#a8492e', hair='#2f2320'))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import A3, TURN, B, K, X, Y, dot, times
+
+BROWN, SKY, STEP = '#a5744f', '#6f9bbd', 58
+TEXT = {
+    'en': dict(
+        brown='brown', blue='blue', one='spring 1', two='spring 2', three='spring 3', wall='wall', mark='mark', diagonal='diagonal',
+        same='symmetric', not_same='not symmetric', push='push', answer='answer', crooked='crooked', straight='straight', steps='steps', forces='forces of the hands',
+        right='right angle', turn='the quarter turn', springs='the springs', none='no arrow keeps its line', two_lines='two lines stay', dots='two ways to multiply',
+        equal='equal', differ='not equal', real='real numbers', i='numbers with i', mirror='mirror image', own='its own mirror image', comma=',', x1='steps of the brown teapot', x2='steps of the blue teapot',
+        boxes=[('Symmetric matrix', 'the same both ways'), ('Rule of two sides', 'A may change sides'), ('Real eigenvalues', 'no i can get in'), ('Right angles', 'if eigenvalues differ')],
+        titles=['Two walls, two carts with teapots, and three springs between them',
+                'Three matrices: two are symmetric about the diagonal, and one is not',
+                'Three pushes of the two carts: steps 1 and 0 need the forces 2 and −1, steps 1 and 1 need 1 and 1, steps 1 and −1 need 3 and −3',
+                'Sixteen pushes in a circle with the direction of their answers. Two perpendicular dashed lines show where both agree',
+                'Two cards: the quarter turn has no line that stays, and the springs have two',
+                'Two arrows x and y and four products: 3 and 3 for the symmetric matrix, 14 and 9 for the other',
+                'The plane of complex numbers with a number, its mirror image below the real axis, and a real number on the axis',
+                'Two lines of the matrix B that cross at 45 degrees',
+                'From the symmetric matrix to the rule, and from the rule to real eigenvalues and to right angles']),
+    'vi': dict(
+        brown='nâu', blue='xanh', one='lò xo 1', two='lò xo 2', three='lò xo 3', wall='tường', mark='vạch', diagonal='đường chéo chính',
+        same='đối xứng', not_same='không đối xứng', push='cú đẩy', answer='lời đáp', crooked='lệch', straight='thẳng', steps='số bước', forces='lực của đôi tay',
+        right='góc vuông', turn='quay một phần tư vòng', springs='các lò xo', none='không mũi tên nào giữ đường của mình', two_lines='hai đường được giữ', dots='nhân theo hai cách',
+        equal='bằng nhau', differ='khác nhau', real='trục số thực', i='các số có i', mirror='ảnh trong gương', own='trùng với ảnh của mình', comma=';', x1='số bước của ấm nâu', x2='số bước của ấm xanh',
+        boxes=[('Ma trận đối xứng', 'hai chiều như nhau'), ('Quy tắc đổi bên', 'A đứng bên nào cũng được'), ('Giá trị riêng thực', 'không có i'), ('Góc vuông', 'nếu giá trị riêng khác nhau')],
+        titles=['Hai bức tường, hai chiếc xe chở ấm trà và ba lò xo nối giữa chúng',
+                'Ba ma trận: hai ma trận đối xứng qua đường chéo chính, một ma trận không đối xứng',
+                'Ba cú đẩy hai chiếc xe: bước 1 và 0 cần lực 2 và −1, bước 1 và 1 cần lực 1 và 1, bước 1 và −1 cần lực 3 và −3',
+                'Mười sáu cú đẩy xếp thành vòng tròn cùng phương của lời đáp. Hai đường đứt nét vuông góc là nơi chúng trùng nhau',
+                'Hai tấm thẻ: phép quay một phần tư vòng không giữ đường nào, các lò xo giữ hai đường',
+                'Hai mũi tên x và y cùng bốn tích: 3 và 3 với ma trận đối xứng, 14 và 9 với ma trận kia',
+                'Mặt phẳng số phức có một số, ảnh của nó ở phía dưới trục thực, và một số thực nằm trên trục',
+                'Hai đường của ma trận B cắt nhau 45 độ',
+                'Từ ma trận đối xứng đến quy tắc, rồi từ quy tắc đến giá trị riêng thực và góc vuông']),
+}
 
 
-def spring(x1, x2, y, c=INK, n=7, h=9, w=2.4):
-    d = (x2 - x1 - 12) / n
-    p = [(x1, y), (x1 + 6, y)] + [(x1 + 6 + d * (i + .5), y + (h if i % 2 else -h)) for i in range(n)] + [(x2 - 6, y), (x2, y)]
-    return f'<polyline points="{" ".join(f"{a:.1f},{b:.1f}" for a, b in p)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
+def teapot(s, x, y, colour, k=1.0):
+    """A teapot that stands on the point (x, y)."""
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">'
+          f'<path d="M22 -14C36 -16 34 -34 45 -37" fill="none" stroke="{INK}" stroke-width="9"/><path d="M22 -14C36 -16 34 -34 45 -37" fill="none" stroke="{colour}" stroke-width="6"/>'
+          f'<path d="M-24 -30C-46 -34 -44 -4 -22 -10" fill="none" stroke="{INK}" stroke-width="7"/><path d="M-24 -30C-46 -34 -44 -4 -22 -10" fill="none" stroke="{colour}" stroke-width="4"/>'
+          f'<path d="M-14 0C-34 -6 -32 -38 -12 -40H12C32 -38 34 -6 14 0z" fill="{colour}" stroke="{INK}" stroke-width="1.6"/>'
+          f'<path d="M-13 -40C-10 -50 10 -50 13 -40z" fill="{colour}" stroke="{INK}" stroke-width="1.6"/><circle cx="0" cy="-51" r="4" fill="{colour}" stroke="{INK}" stroke-width="1.6"/></g>')
 
 
-def cup(x, y, s=1.0, c='#d9b48a'):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-9 -18 L9 -18 L7 0 L-7 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 -14 q8 1 6 7 q-2 4 -7 2" fill="none" stroke="{INK}" stroke-width="1.8"/></g>'
+def spring(s, x1, x2, y, n=9):
+    step, points = (x2 - x1 - 16) / n, [(x1, y), (x1 + 8, y)]
+    points += [(x1 + 8 + step * (i + .5), y + (8 if i % 2 else -8)) for i in range(n)]
+    s.curve([*points, (x2 - 8, y), (x2, y)], '#777', 2)
 
 
-def shards(x, y):
-    return f'<path d="M{x-16} {y} l4 -11 l9 3 l-2 8 Z M{x+2} {y} l3 -8 l10 2 l1 6 Z M{x-6} {y-1} l5 -5 l6 5 Z" fill="#d9b48a" stroke="{INK}" stroke-width="1.4" stroke-linejoin="round"/>'
+def rail(s, y, moved=(0, 0), names=None):
+    """The rail with its three springs. The marks are at 240 and 460. Returns the places of the two carts."""
+    marks, places = (240, 460), tuple(m + STEP * d for m, d in zip((240, 460), moved, strict=True))
+    for x in (30, 658):
+        s.rect(x, y - 52, 12, 66, '#d8cfba', INK, 1.2)
+    s.line(42, y + 14, 658, y + 14, INK, 2)
+    for x in marks:
+        s.line(x, y + 14, x, y + 26, INK, 1.5)
+    a, b = places
+    for x1, x2 in ((42, a - 30), (a + 30, b - 30), (b + 30, 658)):
+        spring(s, x1, x2, y - 8)
+    for x, colour in ((a, BROWN), (b, SKY)):
+        s.rect(x - 30, y - 16, 60, 18, '#e9dcc0', INK, 1.4, 3)
+        for dx in (-16, 16):
+            s.dot(x + dx, y + 8, INK, 6)
+        teapot(s, x, y - 16, colour)
+    if names:
+        for x, name in zip(places, names, strict=True):
+            s.text(x, y - 82, name, bold=True, size=15)
+    return places
 
 
-# ---- 1. the workshop
-b = ['<rect width="760" height="430" fill="#f1e6d2"/>', '<rect y="350" width="760" height="80" fill="#cdb48d"/>']
-b += ['<rect width="26" height="350" fill="#a9825a"/><rect x="734" width="26" height="350" fill="#a9825a"/>', '<rect x="26" y="26" width="708" height="16" fill="#8d6b43"/>']
-b += [f'<path d="M{x} 350 l{8} -6" stroke="#b39a72" stroke-width="2"/>' for x in range(40, 730, 90)]
-Y = 176
-for x1, x2 in ((26, 116), (330, 430), (644, 734)): b += [spring(x1, x2, Y + 6, INK, 9)]
-for x1, x2, cups in ((116, 330, 4), (430, 644, 6)):
-    b += [line(x1 + 18, 42, x1 + 18, Y, '#9a7b4f', 3), line(x2 - 18, 42, x2 - 18, Y, '#9a7b4f', 3), f'<rect x="{x1}" y="{Y}" width="{x2-x1}" height="13" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>']
-    b += [cup(x1 + 46 + (x2 - x1 - 88) / (cups - 1) * i, Y, .95) for i in range(cups)]
-# the kiln with the iron door
-b += [f'<path d="M560 350 L560 262 C560 214 716 214 716 262 L716 350 Z" fill="#b5674a" stroke="{INK}" stroke-width="2.5"/>', f'<rect x="600" y="262" width="76" height="88" fill="#4a4a50" stroke="{INK}" stroke-width="2"/>']
-b += [line(612, 282 + 14 * i, 612 + w, 282 + 14 * i, '#e9e6de', 2.2) for i, w in enumerate((44, 52, 36, 48))]
-# the potter at his wheel
-b += [person(FRED, 456, 394, 1.24, -1, -24), f'<rect x="372" y="342" width="56" height="9" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><rect x="395" y="351" width="9" height="36" fill="#8d6b43"/><ellipse cx="400" cy="392" rx="46" ry="9" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', cup(398, 342, 1.25, '#c99a6b')]
-# the girl with the broom, the children
-b += [person(UMBER, 222, 404, 1.05, -1, -30), line(200, 306, 160, 398, '#8d6b43', 5), '<path d="M168 384 L150 408 L176 410 Z" fill="#c79a2b"/>', shards(128, 408), shards(96, 398), shards(142, 392)]
-b += [person('oliver', 296, 412, 1.0, -1, 40), person('alice', 338, 418, 1.0, -1, -50)]
-save('1-workshop.svg', 760, 430, b, 'A workshop. Two boards with cups hang on ropes, with a spring at the left wall, one between the boards and one at the right wall. A large man with a grey beard sits at a wheel, a girl sweeps up pieces of cups, and two children watch her. At the back stands a kiln with an iron door')
+def carts(t, num):
+    s = Sheet(700, 210)
+    rail(s, 120, names=(t['brown'], t['blue']))
+    for x, name in ((126, t['one']), (350, t['two']), (574, t['three'])):
+        s.text(x, 92, name, size=14)
+    for x in (240, 460):
+        s.text(x, 166, t['mark'], '#666', size=14)
+    s.text(62, 172, t['wall'], '#666', size=14)
+    s.text(640, 172, t['wall'], '#666', size=14)
+    s.arrow(300, 190, 400, 190, INK, 1.5, head=9)
+    s.text(290, 195, '+', at='end', size=17, bold=True)
+    return s
 
-# ---- 2. two pages from the notebook
-b = []
-for k, (dx1, dx2, p1, p2) in enumerate(((40, 0, 2, -1), (0, 40, -1, 2))):
-    y0 = 20 + 172 * k; y = y0 + 84
-    b += [f'<rect x="14" y="{y0-8}" width="672" height="156" rx="8" fill="#fff" stroke="{SOFT}" stroke-width="2"/>', f'<rect x="24" y="{y-40}" width="10" height="80" fill="#a9825a"/><rect x="486" y="{y-40}" width="10" height="80" fill="#a9825a"/>']
-    a1, a2 = 124 + dx1, 304 + dx2
-    b += [spring(34, a1, y, INK), spring(a1 + 100, a2, y, GOLD, 7, 10, 3.2), spring(a2 + 100, 486, y, INK)]
-    for x, d, p, c in ((a1, dx1, p1, BLUE), (a2, dx2, p2, RED)):
-        if d: b += [f'<rect x="{x-d}" y="{y-13}" width="100" height="26" rx="4" fill="none" stroke="{WOOD}" stroke-width="1.6" stroke-dasharray="5 5"/>', line(x - d + 50, y + 26, x - d + 50, y + 38, INK, 1.4), line(x + 50, y + 26, x + 50, y + 38, INK, 1.4), arrow(x - d + 51, y + 32, x + 49, y + 32, INK, 2, 8), text(x + 63, y + 38, '1', 17)]
-        b += [f'<rect x="{x}" y="{y-13}" width="100" height="26" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>']
-        s = 1 if p > 0 else -1
-        b += [arrow(x + 50 - s * 18 * abs(p), y - 32, x + 50 + s * 18 * abs(p), y - 32, c, 5, 13), text(x + 50, y - 46, f'{p}'.replace('-', '−'), 21, c)]
-    b += [text(548, y + 14, '(', 58, SOFT), text(672, y + 14, ')', 58, SOFT), text(585, y + 7, f'{p1}'.replace('-', '−'), 26, BLUE), text(607, y + 7, ',', 26), text(638, y + 7, f'{p2}'.replace('-', '−'), 26, RED)]
-save('2-two-pages.svg', 700, 360, b, 'Above: the first board has moved by one. The pulls are 2 and minus 1. Below: the second board has moved by one. The pulls are minus 1 and 2')
 
-# ---- 3. three machines
-U = 26
-b = []
-MACH = (((0, -1), (1, 0)), ((2, 1), (0, 1)), ((2, -1), (-1, 2)))
-for k, m in enumerate(MACH):
-    ox, oy = 118 + 236 * k, 132
-    b += [f'<rect x="{ox-108}" y="{oy-112}" width="216" height="224" fill="#fff" stroke="{SOFT}"/>']
-    if k: b += [line(ox - 104, oy, ox + 104, oy, BLUE, 2.6)] if k == 1 else [line(ox - 94, oy + 94, ox + 94, oy - 94, BLUE, 2.6)]
-    if k: b += [line(ox - 100, oy - 100, ox + 100, oy + 100, RED, 2.6)]
-    b += [f'<circle cx="{ox}" cy="{oy}" r="{U}" fill="none" stroke="{SOFT}" stroke-width="1.5"/>']
-    G = 1.5537  # no end of an arrow falls on a half pixel, so each computer rounds in the same way
-    for i in range(24):
-        t = radians(15 * i); x, y = round(cos(t), 9), round(sin(t), 9)
-        p, q = m[0][0] * x + m[0][1] * y, m[1][0] * x + m[1][1] * y
-        if k and abs(x * q - y * p) < 1e-9:  # this arrow keeps its road
-            b += [arrow(ox, oy, ox + U * G * p, oy - U * G * q, BLUE if i % 12 == (0 if k == 1 else 3) else RED, 4, 10)]
-        else: b += [arrow(ox, oy, ox + U * G * p, oy - U * G * q, '#8a8780', 1.3, 6)]
-    if not k:  # one arrow goes in to the east and comes out to the north
-        b += [line(ox, oy, ox + 74, oy, GOLD, 3, 'stroke-dasharray="6 5"'), arrow(ox, oy, ox, oy - 74, GOLD, 4, 11), f'<path d="M{ox+74} {oy-7} A74 74 0 0 0 {ox+13} {oy-73}" fill="none" stroke="{GOLD}" stroke-width="2"/>', f'<path d="M{ox+8} {oy-74} l11 -4 l-2 9 Z" fill="{GOLD}"/>']
-    if k == 2: b += [f'<path d="M{ox+11} {oy-11} L{ox+22} {oy} L{ox+11} {oy+11}" fill="none" stroke="{INK}" stroke-width="2"/>']
-    for i in (0, 1):
-        for j in (0, 1): b += [text(ox - 16 + 34 * j, 276 + 26 * i, f'{m[i][j]}'.replace('-', '−'), 21, GOLD if i != j else INK)]
-    b += [f'<path d="M{ox-34} 256 q-10 26 0 52 M{ox+36} 256 q10 26 0 52" fill="none" stroke="{INK}" stroke-width="1.8"/>']
-save('3-three-machines.svg', 708, 322, b, 'Three times twenty-four arrows. The first machine turns every arrow. The second keeps two lines that cross at 45 degrees. The third keeps two lines that cross at a right angle')
+def folded(t, num):
+    s = Sheet(700, 316)
+    pairs = ['#8fbf8a', '#e2b45c', '#b79bd0']
 
-# ---- the still picture of the play
-b = [f'<rect x="14" y="14" width="252" height="252" fill="#fff" stroke="{SOFT}"/>', line(24, 256, 256, 24, BLUE, 3), line(24, 24, 256, 256, RED, 3), f'<path d="M152 128 L164 140 L152 152" fill="none" stroke="{INK}" stroke-width="2"/>']
-for i in range(24):
-    t = radians(15 * i); x, y = round(cos(t), 9), round(sin(t), 9); p, q = 1 * x + 3 * y, 3 * x + 1 * y
-    b += [arrow(140, 140, 140 + 27 * p, 140 - 27 * q, '#8a8780', 1.3, 6)]
-for i in (0, 1):
-    for j in (0, 1): b += [f'<rect x="{318+82*j}" y="{54+74*i}" width="66" height="58" rx="8" fill="#fff" stroke="{GOLD if i != j else INK}" stroke-width="2.4"/>', text(351 + 82 * j, 92 + 74 * i, '3' if i != j else '1', 28, GOLD if i != j else INK)]
-b += [f'<rect x="379" y="112" width="24" height="18" rx="4" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M384 112 v-6 a7 7 0 0 1 14 0 v6" fill="none" stroke="{INK}" stroke-width="2.4"/>', text(391, 232, '0 · 0 + 4 · 3 · 3 = 36', 20)]
-save('play-still.svg', 500, 280, b, 'A machine with the numbers 1, 3, 3, 1 and a lock between the two equal corners. Its two roads cross at a right angle, and under the root stands 36')
+    def colour(m):
+        def fill(i, j):
+            if i == j:
+                return '#8d8d8d', .22
+            k = {(0, 1): 0, (0, 2): 1, (1, 2): 2}[min(i, j), max(i, j)]
+            return (pairs[k], .6) if m[i][j] == m[j][i] else ((ORANGE, .5) if i < j else (BLUE, .4))
+        return fill
+
+    for x, m, w, word in ((40, K, 58, t['same']), (258, A3, 58, t['same']), (530, B, 58, t['not_same'])):
+        rows = [[num(v, 0) for v in r] for r in m]
+        y = 66 + (3 - len(m)) * 32
+        wide, high = s.matrix(x, y, rows, w, 58, fill=colour(m))
+        s.line(x - 14, y - 14, x + wide + 14, y + high + 14, INK, 1.6, '6 5')
+        for i, r in enumerate(rows):
+            s.dot(x + w / 2 + i * (w + 5), y + 29 + i * 63, '#f1f1f1', 15)
+            s.text(x + w / 2 + i * (w + 5), y + 34 + i * 63, r[i])
+        s.text(x + wide / 2, 34, word, bold=True)
+    s.line(40, 288, 90, 288, INK, 1.6, '6 5')
+    s.text(100, 293, t['diagonal'], at='start', size=14)
+    return s
+
+
+def three_pushes(t, num):
+    s = Sheet(700, 560)
+    for r, push in enumerate(((1, 0), (1, 1), (1, -1))):
+        y, force = 140 + 170 * r, times(K, push)
+        places = rail(s, y, push)
+        word = t['crooked'] if r == 0 else t['straight']
+        c = t['comma']
+        s.text(30, y - 104, f"{t['push']} ({num(push[0], 0)}{c} {num(push[1], 0)}), {t['answer']} ({num(force[0], 0)}{c} {num(force[1], 0)}): {word}", at='start', bold=True, size=15)
+        for mark, x, d, f in zip((240, 460), places, push, force, strict=True):
+            if d:
+                s.arrow(mark, y + 32, x, y + 32, ORANGE, 3, head=10)
+            length = 24 * f
+            s.arrow(x - length / 2, y - 80, x + length / 2, y - 80, BLUE, 4, head=11)
+            s.text(x + (length / 2 + 14 if f > 0 else -length / 2 + 14), y - 75, num(f, 0), BLUE, 'start', bold=True)
+    s.arrow(200, 548, 240, 548, ORANGE, 3, head=10)
+    s.text(250, 553, t['steps'], at='start', size=14)
+    s.arrow(370, 548, 410, 548, BLUE, 4, head=11)
+    s.text(420, 553, t['forces'], at='start', size=14)
+    return s
+
+
+def card(s, cx, cy, r, m, lines=(), n=16, tail=.42):
+    """Arrows all round, each with the direction of its answer at the tip."""
+    for a in lines:
+        x, y = cos(a) * r * 1.62, sin(a) * r * 1.62
+        s.line(cx - x, cy + y, cx + x, cy - y, INK, 1.6, '7 6')
+    for i in range(n):
+        a = 2 * pi * i / n
+        x, y = cos(a), sin(a)
+        u, v = times(m, (x, y))
+        long = hypot(u, v)
+        s.arrow(cx, cy, cx + r * x, cy - r * y, ORANGE, 2, head=8)
+        s.arrow(cx + r * x, cy - r * y, cx + r * (x + tail * u / long), cy - r * (y + tail * v / long), BLUE, 3, head=9)
+
+
+def compass(t, num):
+    s, cx, cy, r = Sheet(700, 470), 300, 235, 130
+    card(s, cx, cy, r, K, (pi / 4, 3 * pi / 4))
+    s.arrow(60, cy, 556, cy, GREY, 1, head=8)
+    s.arrow(cx, 462, cx, 8, GREY, 1, head=8)
+    s.text(694, cy + 26, t['x1'], '#666', 'end', size=14)
+    s.text(cx + 12, 18, t['x2'], '#666', 'start', size=14)
+    c = t['comma']
+    s.text(476, 74, f"(1{c} 1): {t['answer']} = {t['push']}", at='start', bold=True, size=15)
+    s.text(476, 416, f"(1{c} −1): {t['answer']} = 3 × {t['push']}", at='start', bold=True, size=15)
+    s.arrow(560, 330, 600, 330, ORANGE, 2, head=8)
+    s.text(610, 335, t['push'], at='start', size=14)
+    s.arrow(560, 356, 600, 356, BLUE, 3, head=9)
+    s.text(610, 361, t['answer'], at='start', size=14)
+    return s
+
+
+def turn_and_springs(t, num):
+    s = Sheet(700, 370)
+    for cx, m, lines, name, word in ((180, TURN, (), t['turn'], t['none']), (520, K, (pi / 4, 3 * pi / 4), t['springs'], t['two_lines'])):
+        card(s, cx, 185, 85, m, lines, n=12 if m is TURN else 16)
+        s.text(cx, 24, name, bold=True)
+        s.text(cx, 358, word, size=15)
+    s.line(350, 40, 350, 330, PALE, 2)
+    return s
+
+
+def change_sides(t, num):
+    s, c = Sheet(700, 300), t['comma']
+    p = s.plane(36, 218, 46, (0, 4), (0, 3), numbers=False)
+    for v, name, colour in ((X, 'x', ORANGE), (Y, 'y', BLUE)):
+        s.arrow(*p(0, 0), *p(*v), colour, 3.5)
+        q = p(*v)
+        s.text(q[0] + 14, q[1] - 6, f"{name} = ({v[0]}{c} {v[1]})", colour, 'start', bold=True, size=15)
+    for r, (m, name, fine) in enumerate(((K, 'K', t['same']), (B, 'B', t['not_same']))):
+        y0 = 24 + r * 146
+        s.text(300, y0 + 2, f"{name}: {fine}", at='start', bold=True, size=15)
+        one, two = times(m, X), times(m, Y)
+        for i, (left, a, b) in enumerate(((f'{name}x · y', one, Y), (f'x · {name}y', X, two))):
+            y = y0 + 14 + 40 * i
+            sums = [p * q for p, q in zip(a, b, strict=True)]
+            s.rect(300, y, 386, 34, '#f3efe6', '#cbbf9f', 1.2, 6)
+            s.text(312, y + 22, left, at='start', size=15, bold=True)
+            v = f"({num(a[0], 0)}{c} {num(a[1], 0)}) · ({num(b[0], 0)}{c} {num(b[1], 0)}) = {num(sums[0], 0)} {'+' if sums[1] >= 0 else '−'} {num(abs(sums[1]), 0)} ="
+            s.text(640, y + 22, v, at='end', size=15)
+            s.text(662, y + 22, num(dot(a, b), 0), '#2f7d4f' if m is K else ORANGE, bold=True, size=18)
+        s.text(686, y0 + 112, t['equal'] if m is K else t['differ'], '#2f7d4f' if m is K else ORANGE, 'end', bold=True, size=15)
+    return s
+
+
+def mirror(t, num):
+    s = Sheet(700, 340)
+    ox, oy, u = 180, 170, 62
+    s.rect(40, 160, 600, 20, '#dfe8ee', None, r=0, opacity=.8)
+    s.arrow(40, oy, 650, oy, INK, 1.8)
+    s.arrow(ox, 330, ox, 12, GREY, 1.5, head=9)
+    s.text(645, oy + 32, t['real'], at='end', size=15, bold=True)
+    s.text(ox - 12, 24, t['i'], '#666', 'end', size=14)
+    x, y = ox + 2 * u, oy - 1.7 * u
+    s.line(x, y, x, 2 * oy - y, BLUE, 1.6, '6 5')
+    s.dot(x, y, ORANGE, 8)
+    s.dot(x, 2 * oy - y, BLUE, 8)
+    s.text(x + 18, y + 6, 'λ', ORANGE, 'start', bold=True, size=20)
+    s.text(x + 18, 2 * oy - y + 6, 'λ', BLUE, 'start', bold=True, size=20)
+    s.line(x + 17, 2 * oy - y - 13, x + 30, 2 * oy - y - 13, BLUE, 2)
+    s.text(x + 42, 2 * oy - y + 5, t['mirror'], BLUE, 'start', size=15)
+    x = ox + 5 * u
+    s.dot(x, oy, ORANGE, 8)
+    s.ring(x, oy, 15, 15, BLUE, 2.2, None)
+    s.text(x, oy - 28, t['own'], size=15)
+    for k, name in ((1, 'i'), (-1, '−i')):
+        s.dot(ox, oy - k * u, INK, 5)
+        s.text(ox - 14, oy - k * u + 5, name, at='end', bold=True)
+    return s
+
+
+def slanted(t, num):
+    s, cx, cy, r = Sheet(700, 380), 400, 190, 105
+    card(s, cx, cy, r, B, (0, -pi / 4))
+    points = [(cx + 178 * cos(a * pi / 180), cy + 178 * sin(a * pi / 180)) for a in range(2, 44)]
+    s.curve(points, INK, 2)
+    s.text(cx + 200, cy + 84, '45°', at='start', bold=True, size=18)
+    c = t['comma']
+    s.text(cx - 184, cy - 12, f"(1{c} 0): {t['answer']} = 2 × {t['push']}", at='end', bold=True, size=15)
+    s.text(cx - 132, cy - 118, f"(1{c} −1): {t['answer']} = {t['push']}", at='end', bold=True, size=15)
+    s.arrow(560, 330, 600, 330, ORANGE, 2, head=8)
+    s.text(610, 335, t['push'], at='start', size=14)
+    s.arrow(560, 356, 600, 356, BLUE, 3, head=9)
+    s.text(610, 361, t['answer'], at='start', size=14)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 200)
+    spots = [(12, 66), (246, 66), (480, 14), (480, 118)]
+    for (x, y), (title, line) in zip(spots, t['boxes'], strict=True):
+        s.rect(x, y, 208, 66, '#f3efe6', INK, 1.5, 8)
+        s.text(x + 104, y + 28, title, bold=True)
+        s.text(x + 104, y + 50, line, size=14)
+    s.arrow(220, 99, 244, 99, INK, 2)
+    s.arrow(454, 90, 478, 56, INK, 2)
+    s.arrow(454, 108, 478, 142, INK, 2)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (carts, folded, three_pushes, compass, turn_and_springs, change_sides, mirror, slanted, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+assert round(atan2(1, 1) / pi, 2) == .25
+both(draw, TEXT)
