@@ -12,6 +12,10 @@ Thank you for helping. A short issue is enough for an error, for a sentence that
 6. Add the labels that fit and the milestone.
 7. The pull request is merged with a squash merge. Then tick the line in the tracking issue.
 
+## Before you write a tale
+
+Read [how to write a tale](docs/writing.md) and [when a tale is done](docs/quality.md). The other pages in [docs](docs) are about the world, the cards, the adventure, the verses, the plays and the plan.
+
 ## The language of this repository
 
 - Write plain English in the style of ASD-STE100: short sentences, one idea in each sentence, one meaning for each word, the active voice.
