@@ -1,91 +1,231 @@
-"""The pictures of A1 2.1: the shop, the two drawings and the small door."""
-from math import cos, pi, sin
+"""The nine pictures of A1 2.1, drawn from the two weighings."""
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import SOLUTION, A, B, solve
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, paw, person, save, text
+TEA, CIN = '#398d76', '#b0683a'  # each sack also has its letter
+TEXT = {
+    'en': dict(
+        tea='T', cin='C', first='First weighing', second='Second weighing', x='kilograms of tea', y='kilograms of cinnamon', right='1 right', down='1 down',
+        oliver='x + y = 10', alice='2x + y = 16', x2='first weighing (kg)', y2='second weighing (kg)', target='target', onetea='1 kg of tea',
+        onecin='1 kg of cinnamon', sixtea='6 × tea', fourcin='4 × cinnamon', row='along a row: 2x + 1y = 16', col='down a column: the arrow of the tea',
+        rows='rows', cols='columns', heads=['2 T + 1 C = 16 kg', '2 T + 2 C = 21 kg', '2 T + 2 C = 20 kg'],
+        ends=['one solution', 'no solution', 'infinitely many'], both='both arrows', corner='common point', floor='third plane', wall1='first plane',
+        wall2='second plane', edge='common line of the first two planes', sep=',',
+        road=[('The slip', 'two weighings'), ('Two equations', 'letters for unknowns'), ('Row picture', 'lines that cross'),
+              ('Column picture', 'a walk with arrows'), ('Solution', 'tea 6, cinnamon 4')],
+        titles=['Two pairs of scales: one tea sack and one cinnamon sack balance 10 kilograms, two tea sacks and one cinnamon sack balance 16 kilograms',
+                'The line x + y = 10 with the points (5, 5), (6, 4) and (7, 3) and a step of one right and one down',
+                'Two lines that cross at the point (6, 4)', 'The arrows (1, 2) and (1, 1) at the origin, and the target (10, 16)',
+                'Six arrows (1, 2) and then four arrows (1, 1) from the origin to (10, 16)',
+                'The matrix with the rows 1 1 and 2 1. One row and one column have a frame',
+                'Three pairs of small pictures: crossing lines, parallel lines, and one line, with their arrows below',
+                'Two walls and a floor that meet in one point',
+                'A map: the slip, two equations, then the row picture or the column picture, and the solution']),
+    'vi': dict(
+        tea='T', cin='Q', first='Lần thứ nhất', second='Lần thứ hai', x='ki-lô-gam trà', y='ki-lô-gam quế', right='sang phải 1', down='xuống 1',
+        oliver='x + y = 10', alice='2x + y = 16', x2='lần cân thứ nhất (kg)', y2='lần cân thứ hai (kg)', target='đích', onetea='1 kg trà',
+        onecin='1 kg quế', sixtea='6 × trà', fourcin='4 × quế', row='đọc ngang một hàng: 2x + 1y = 16', col='đọc dọc một cột: mũi tên của trà',
+        rows='hàng', cols='cột', heads=['2 T + 1 Q = 16 kg', '2 T + 2 Q = 21 kg', '2 T + 2 Q = 20 kg'],
+        ends=['một nghiệm', 'vô nghiệm', 'vô số nghiệm'], both='cả hai mũi tên', corner='điểm chung', floor='mặt thứ ba', wall1='mặt thứ nhất',
+        wall2='mặt thứ hai', edge='đường chung của hai mặt đầu', sep=';',
+        road=[('Mảnh giấy', 'hai lần cân'), ('Hai phương trình', 'chữ cái là ẩn'), ('Tranh theo hàng', 'hai đường cắt nhau'),
+              ('Tranh theo cột', 'đi bằng mũi tên'), ('Nghiệm', 'trà 6, quế 4')],
+        titles=['Hai chiếc cân: một bao trà và một bao quế nặng 10 ki-lô-gam, hai bao trà và một bao quế nặng 16 ki-lô-gam',
+                'Đường x + y = 10 với các điểm (5; 5), (6; 4), (7; 3) và một bước sang phải, một bước xuống',
+                'Hai đường thẳng cắt nhau tại điểm (6; 4)', 'Hai mũi tên (1; 2) và (1; 1) đặt ở gốc, và đích (10; 16)',
+                'Sáu mũi tên (1; 2) rồi bốn mũi tên (1; 1) đi từ gốc đến (10; 16)',
+                'Ma trận có hai hàng 1 1 và 2 1. Một hàng và một cột được đóng khung',
+                'Ba cặp hình nhỏ: hai đường cắt nhau, hai đường song song, hai đường trùng nhau, bên dưới là các mũi tên',
+                'Hai bức tường và sàn nhà gặp nhau tại một điểm',
+                'Bản đồ: mảnh giấy, hai phương trình, rồi bức tranh theo hàng hoặc theo cột, và nghiệm']),
+}
 
-WALL, FLOOR, TEAL = '#efe2c8', '#a98a63', '#2f7f79'
+
+def sack(s, x, y, letter, colour, k=1.0):
+    """A sack that stands at (x, y)."""
+    s.add(f'<g transform="translate({x} {y}) scale({k})"><path d="M-17 0q-9 -20 6 -36l-6 -10h34l-6 10q15 16 6 36z" fill="{colour}" stroke="{INK}" '
+          'stroke-width="1.5" stroke-linejoin="round"/></g>')
+    s.text(x, y - 10 * k, letter, '#fff', bold=True)
 
 
-def sack(x, y, s=1.0, c='#cdb48a', mark=''):
-    """A full sack; (x, y) is the middle of its base."""
-    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M-30 0 C-40 -24 -34 -54 -12 -66 L-16 -78 L16 -78 L12 -66 C34 -54 40 -24 30 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/>'
-            f'<path d="M-13 -66 H13" stroke="#7a4a2b" stroke-width="4"/>{mark}</g>')
+def scales(s, x, sacks, words, title):
+    """A balance that is level. The sacks are on the left, the iron weight is on the right."""
+    s.text(x, 26, title, bold=True)
+    s.line(x, 62, x, 226, INK, 4)
+    s.poly([(x - 34, 236), (x, 220), (x + 34, 236)], fill=INK)
+    s.line(x - 92, 70, x + 92, 70, INK, 4)
+    s.dot(x, 70, INK, 7)
+    for side in (-92, 92):
+        s.line(x + side, 70, x + side - 56, 176, GREY, 1.5)
+        s.line(x + side, 70, x + side + 56, 176, GREY, 1.5)
+        s.path(f'M{x + side - 62} 176h124q-14 18 -62 18t-62 -18z', SAND, INK, 1.5)
+    start = x - 92 - (len(sacks) - 1) * 19
+    for i, (letter, colour) in enumerate(sacks):
+        sack(s, start + i * 38, 176, letter, colour, .86)
+    s.poly([(x + 60, 176), (x + 68, 132), (x + 116, 132), (x + 124, 176)], fill='#5b6470', stroke=INK)
+    s.text(x + 92, 161, words, '#fff', size=15, bold=True)
 
 
-def scales(x, y, L=70, tilt=0, drop=150, c='#7d6a3a'):
-    """A pair of hanging scales with its hook at (x, y). Returns the drawing and the middles of the two pans."""
-    t = tilt*pi/180; ends = [(x-L*cos(t), y+30+L*sin(t)), (x+L*cos(t), y+30-L*sin(t))]
-    b = [line(x, y-14, x, y+30, INK, 2.5), line(*ends[0], *ends[1], c, 7), f'<circle cx="{x}" cy="{y+30}" r="6" fill="{GOLD}" stroke="{INK}"/>']
-    for ex, ey in ends:
-        b += [line(ex, ey, ex-38, ey+drop, INK, 1.3), line(ex, ey, ex+38, ey+drop, INK, 1.3), f'<path d="M{ex-44:.1f} {ey+drop:.1f} H{ex+44:.1f} C{ex+34:.1f} {ey+drop+15:.1f} {ex-34:.1f} {ey+drop+15:.1f} {ex-44:.1f} {ey+drop:.1f} Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.3"/>']
-    return ''.join(b), [(ex, ey+drop) for ex, ey in ends]
+def weighings(t, num):
+    s = Sheet(700, 250)
+    tea, cin = (t['tea'], TEA), (t['cin'], CIN)
+    scales(s, 180, [tea, cin], f'{B[0]} kg', t['first'])
+    scales(s, 520, [tea, tea, cin], f'{B[1]} kg', t['second'])
+    return s
 
 
-def iron(x, y, s=1.0):
-    return f'<path d="M{x-10*s} {y} L{x-8*s} {y-19*s} H{x+8*s} L{x+10*s} {y} Z" fill="#59606c" stroke="{INK}"/><circle cx="{x}" cy="{y-23*s}" r="{4.5*s}" fill="none" stroke="#59606c" stroke-width="{3*s}"/>'
+def first_line(t, num):
+    s = Sheet(700, 440)
+    p = s.plane(150, 385, 34, (0, 11), (0, 10), names=(t['x'], t['y']))
+    s.line(*p(0, 10), *p(10, 0), BLUE, 3)
+    for x in (5, 6, 7):
+        s.dot(*p(x, 10 - x), BLUE, 6)
+        s.text(p(x, 0)[0] + 12, p(0, 10 - x)[1] - 8, f"({x}{t['sep']} {10 - x})", at='start', size=15)
+    s.arrow(*p(2, 8), *p(3, 8), INK, 2, head=8)
+    s.arrow(*p(3, 8), *p(3, 7), INK, 2, head=8)
+    s.text(p(2.2, 0)[0], p(0, 8)[1] - 10, t['right'], at='start', size=15)
+    s.text(p(3, 0)[0] + 10, p(0, 7.5)[1] + 5, t['down'], at='start', size=15)
+    s.text(p(8.6, 0)[0] + 16, p(0, 1.6)[1], t['oliver'], at='start', bold=True)
+    return s
 
 
-def room(w=760, h=400, floor=330):
-    b = [f'<rect width="{w}" height="{h}" fill="{WALL}"/>', *(line(0, y, w, y, '#e4d4b4', 2) for y in range(80, floor, 50)), f'<rect y="{floor}" width="{w}" height="{h-floor}" fill="{FLOOR}"/>']
-    return b+[line(0, y, w, y, '#94764f', 1.5) for y in range(floor+22, h, 24)]+[f'<rect width="{w}" height="26" y="22" fill="{WOOD}" stroke="{INK}"/>']
+def row_picture(t, num):
+    s = Sheet(700, 440)
+    p = s.plane(150, 385, 34, (0, 11), (0, 10), names=(t['x'], t['y']))
+    s.line(*p(0, 10), *p(10, 0), BLUE, 3)
+    s.line(*p(3, 10), *p(8, 0), ORANGE, 3)
+    x, y = SOLUTION
+    s.line(*p(x, 0), *p(x, y), GREY, 1.5, '5 5')
+    s.line(*p(0, y), *p(x, y), GREY, 1.5, '5 5')
+    s.dot(*p(x, y), INK, 7)
+    s.text(p(x, 0)[0] + 14, p(0, y)[1] - 6, f"({x}{t['sep']} {y})", at='start', size=17, bold=True)
+    s.text(p(8.6, 0)[0] + 16, p(0, 1.6)[1], t['oliver'], at='start', bold=True)
+    s.text(p(3.6, 0)[0] + 10, p(0, 9.2)[1], t['alice'], bold=True, at='start')
+    s.add(person('oliver', 590, 210, 1.0, -1), person('alice', 648, 210, 1.0, -1))
+    s.line(572, 226, 608, 226, BLUE, 4)
+    s.line(630, 226, 666, 226, ORANGE, 4)
+    return s
 
 
-# ---- 1: the shop
-b = room()
-b += ['<path d="M596 0 L612 22 L640 22 L650 0 Z" fill="#bcd3e0"/>', *(line(624, y, 624, y+11, '#5b8fb0', 3) for y in (60, 96))]
-s, pans = scales(150, 60, 74, 7, 182); b.append(s)
-(px, py), (qx, qy) = pans
-b += [sack(px, py, .8), iron(qx-20, qy), iron(qx+4, qy, 1.2), iron(qx+24, qy, .8)]
-s, pans = scales(352, 60, 58, -4, 120); b.append(s)
-b += [f'<path d="M{pans[0][0]-60:.0f} {pans[0][1]+30:.0f} q6 -9 0 -18 M{pans[0][0]+60:.0f} {pans[0][1]+30:.0f} q6 -9 0 -18" fill="none" stroke="#8a7a5a" stroke-width="2.5" stroke-linecap="round"/>']
-b += [f'<rect x="508" y="284" width="238" height="14" fill="#8a5a34" stroke="{INK}"/><rect x="520" y="298" width="214" height="86" fill="{WOOD}" stroke="{INK}"/>', *(line(x, 298, x, 384, '#8a5a34', 2) for x in (573, 627, 681))]
-b += [f'<path d="M590 280 C602 268 616 270 624 278 C634 270 648 268 660 280 L660 284 H590 Z" fill="#86aee0" stroke="{INK}"/>', line(624, 278, 624, 284, INK, 1.5), '<path d="M656 284 C664 300 658 318 664 336 L672 336 C674 312 668 298 670 284 Z" fill="#3f6fc4"/>']
-b += [f'<path d="M640 342 L646 390 H694 L700 342 Z" fill="#9aa3ad" stroke="{INK}" stroke-width="1.5"/><ellipse cx="670" cy="342" rx="30" ry="7" fill="#1d4ed8" stroke="{INK}"/>']
-b += [f'<circle cx="710" cy="116" r="4" fill="{INK}"/>', *(f'<g transform="rotate({a} 710 116)"><rect x="690" y="118" width="40" height="56" fill="#fffdf4" stroke="{INK}"/>{line(696, 134, 722, 134, SOFT, 2)}{line(696, 146, 724, 146, SOFT, 2)}{line(696, 158, 716, 158, SOFT, 2)}</g>' for a in (16, -12, 3))]
-b += [person('abel', 296, 392, 1.02, -1, -8), person('alice', 556, 392, 1.05, 1, 50), person('oliver', 452, 392, 1.05, 1, -20), person('edmund', 372, 392, 1.05, -1, 34)]
-save('1-shop.svg', 760, 400, b, 'A shop with large hanging scales: a sack hangs lower than the iron weights; Edmund, Professor Abel and Oliver look on; Alice points at slips of paper on a nail; a wet book lies on the counter and blue ink runs into a bucket')
+def second_plane(s, t):
+    return s.plane(120, 400, 34, (0, 11), (0, 17), step=2, unit_y=20, names=(t['x2'], t['y2']))
 
-# ---- 2: the streets
-ox, oy, k = 56, 336, 24
-X, Y = (lambda x: ox+k*x), (lambda y: oy-k*y)
-b = [line(X(i), Y(0), X(i), Y(13), '#eee6d4', 1) for i in range(14)]+[line(X(0), Y(i), X(13), Y(i), '#eee6d4', 1) for i in range(14)]
-b += [arrow(X(0), Y(0), X(13.6), Y(0), INK, 2), arrow(X(0), Y(0), X(0), Y(13.6), INK, 2)]
-b += [text(X(i), oy+22, i, 14) for i in range(2, 13, 2)]+[text(ox-10, Y(i)+5, i, 14, INK, 'end') for i in range(2, 13, 2)]
-b += [line(X(0), Y(10), X(10), Y(0), BLUE, 9, 'opacity=".25"'), line(X(1.75), Y(12.5), X(8), Y(0), RED, 9, 'opacity=".25"'), line(X(0), Y(10), X(10), Y(0), BLUE, 3), line(X(1.75), Y(12.5), X(8), Y(0), RED, 3)]
-b += [f'<circle cx="{X(x)}" cy="{Y(y)}" r="4.5" fill="{PAPER}" stroke="{c}" stroke-width="2.5"/>' for x, y, c in ((9, 1, BLUE), (5, 5, BLUE), (2, 8, BLUE), (7, 2, RED), (5, 6, RED), (3, 10, RED))]
-b += [line(X(6), Y(0), X(6), Y(4), INK, 1.4, 'stroke-dasharray="4 4"'), line(X(0), Y(4), X(6), Y(4), INK, 1.4, 'stroke-dasharray="4 4"'), f'<circle cx="{X(6)}" cy="{Y(4)}" r="8" fill="{GREEN}" stroke="{PAPER}" stroke-width="2"/>']
-b += [text(X(6)+14, Y(4)-8, '(6, 4)', 18, GREEN, 'start'), text(X(3.6), Y(11.4), '2x + y = 16', 17, RED, 'start'), text(X(8.8), Y(2), 'x + y = 10', 17, BLUE, 'start'), text(X(13.3), oy-10, 'x', 18), text(ox+16, Y(13)-2, 'y', 18)]
-save('2-streets.svg', 440, 372, b, 'Two straight lines on squared paper, one for x plus y equals ten and one for two x plus y equals sixteen; they cross in the point six, four')
 
-# ---- 3: the arrows
-ox, oy, k = 50, 360, 19.5
-X, Y = (lambda x: ox+k*x), (lambda y: oy-k*y)
-b = [line(X(i), Y(0), X(i), Y(17), '#eee6d4', 1) for i in range(13)]+[line(X(0), Y(i), X(12), Y(i), '#eee6d4', 1) for i in range(18)]
-b += [arrow(X(0), Y(0), X(12.5), Y(0), INK, 2), arrow(X(0), Y(0), X(0), Y(17.8), INK, 2)]
-b += [text(X(i), oy+22, i, 14) for i in range(2, 13, 2)]+[text(ox-10, Y(i)+5, i, 14, INK, 'end') for i in range(2, 17, 2)]
-b += [arrow(X(i), Y(2*i), X(i+1), Y(2*i+2), BLUE, 4, 12) for i in range(6)]+[arrow(X(6+i), Y(12+i), X(7+i), Y(13+i), GOLD, 4, 12) for i in range(4)]
-b += [f'<circle cx="{X(10)}" cy="{Y(16)}" r="13" fill="none" stroke="{GREEN}" stroke-width="3.5"/>', f'<circle cx="{X(0)}" cy="{Y(0)}" r="5" fill="{INK}"/>', text(X(10)+20, Y(16)+6, '(10, 16)', 18, GREEN, 'start')]
-b += [text(X(3)+16, Y(6)+20, '6 · (1, 2)', 18, BLUE, 'start'), text(X(8)+14, Y(14)+14, '4 · (1, 1)', 18, '#8f6b12', 'start')]
-save('3-arrows.svg', 360, 394, b, 'Six blue arrows one to the right and two up, then four golden arrows one to the right and one up; they lead from nought to the point ten, sixteen')
+def two_arrows(t, num):
+    s = Sheet(700, 440)
+    p = second_plane(s, t)
+    s.arrow(*p(0, 0), *p(1, 2), TEA, 3.5)
+    s.arrow(*p(0, 0), *p(1, 1), CIN, 3.5)
+    s.text(p(1, 0)[0] + 2, p(0, 2)[1] - 8, t['onetea'], at='start', size=15)
+    s.text(p(1, 0)[0] + 10, p(0, 1)[1] + 4, t['onecin'], at='start', size=15)
+    s.ring(*p(*B), 11, 11, INK, 2, '')
+    s.dot(*p(*B), INK, 4)
+    s.text(p(10, 0)[0] + 18, p(0, 16)[1] + 5, f"{t['target']} ({B[0]}{t['sep']} {B[1]})", at='start', bold=True)
+    return s
 
-# ---- 4: the small door
-b = room(620, 380, 312)[:-1]
-b += [f'<path d="M226 316 V150 H394 V316 Z" fill="#cbb692" stroke="{INK}" stroke-width="2"/>', f'<rect x="242" y="164" width="136" height="148" fill="#5f3f28" stroke="{INK}" stroke-width="2"/>', *(line(x, 166, x, 311, '#4a2f1d', 2.5) for x in (276, 310, 344))]
-b += [f'<rect x="242" y="{y}" width="136" height="9" fill="#3a3f47"/>' for y in (184, 282)]
-star = ' '.join(f'{310+r*sin(pi*i/8):.1f},{236-r*cos(pi*i/8):.1f}' for i in range(16) for r in ((27 if i % 2 == 0 else 13),))
-b += [f'<polygon points="{star}" fill="{GOLD}" stroke="{INK}" stroke-width="1.5"/>', f'<circle cx="310" cy="236" r="7.5" fill="#17120e" stroke="{INK}"/>', '<rect x="244" y="312" width="132" height="4" fill="#17120e"/>']
-b += [sack(66, 362, 1.75), sack(168, 372, 1.5, '#bfa071'), sack(560, 366, 1.8), sack(486, 376, 1.2, '#d8c49b')]
-b.append(cat(330, 360, 1.05))
-b += [paw(x, y, .42, BLUE) for x, y in ((216, 366), (242, 352), (268, 366), (292, 352))]
-save('4-door.svg', 620, 380, b, 'Between big sacks a low dark door without a handle; it has a round keyhole with a golden star around it; the black cat sits in front of it, and blue paw marks lead to him')
 
-# ---- the play, standing still
-b = [f'<rect width="420" height="300" fill="{PAPER}"/>']
-k = 13
-b += [line(24+k*i, 60, 24+k*i, 216, '#eee6d4', 1) for i in range(13)]+[line(24, 60+k*i, 180, 60+k*i, '#eee6d4', 1) for i in range(13)]
-b += [line(24, 216-130, 24+130, 216, BLUE, 3), line(24+13*2, 60, 24+13*8, 216, RED, 3), f'<circle cx="{24+13*5}" cy="{216-13*5}" r="7" fill="{GOLD}" stroke="{INK}"/>', line(24, 216, 180, 216, INK, 2), line(24, 60, 24, 216, INK, 2)]
-u, v = 14.5, 9.6
-b += [line(232, 216, 404, 216, INK, 2), line(232, 60, 232, 216, INK, 2), arrow(232, 216, 232+5*u, 216-10*v, BLUE, 4, 13), arrow(232+5*u, 216-10*v, 232+10*u, 216-15*v, GOLD, 4, 13), f'<circle cx="{232+10*u}" cy="{216-16*v}" r="11" fill="none" stroke="{GREEN}" stroke-width="3"/>']
-b += [text(102, 40, '5, 5', 20), text(318, 40, '10, 15', 20)]
-b += [line(60, y, 360, y, SOFT, 5)+f'<circle cx="{x}" cy="{y}" r="9" fill="{c}" stroke="{INK}"/>' for y, x, c in ((250, 185, BLUE), (280, 185, GOLD))]
-save('play-still.svg', 420, 300, b, 'On the left two lines and a point beside their crossing; on the right a walk of a blue and a golden arrow that ends one step below the goal; below are two sliders')
+def walk(t, num):
+    s = Sheet(700, 440)
+    p = second_plane(s, t)
+    for i in range(6):
+        s.arrow(*p(i, 2 * i), *p(i + 1, 2 * i + 2), TEA, 3.5)
+    for i in range(4):
+        s.arrow(*p(6 + i, 12 + i), *p(7 + i, 13 + i), CIN, 3.5)
+    s.ring(*p(*B), 11, 11, INK, 2, '')
+    s.text(p(2.6, 0)[0] - 8, p(0, 7)[1], t['sixtea'], at='end', bold=True)
+    s.text(p(8, 0)[0] + 6, p(0, 13)[1], t['fourcin'], at='start', bold=True)
+    s.text(p(6, 0)[0] + 12, p(0, 12)[1] + 22, f"(6{t['sep']} 12)", at='start', size=15)
+    s.text(p(10, 0)[0] + 18, p(0, 16)[1] + 5, f"({B[0]}{t['sep']} {B[1]})", at='start', size=15)
+    return s
+
+
+def table(t, num):
+    s = Sheet(700, 270)
+    x, y = 250, 74
+    s.matrix(x, y, A, 62, 46)
+    s.text(x - 34, y + 54, 'A =', size=18, bold=True, at='end')
+    s.rect(x - 1, y - 1, 64, 99, 'none', TEA, 3, r=6)
+    s.rect(x - 4, y + 47, 137, 52, 'none', BLUE, 3, r=6)
+    s.text(x + 31, y - 14, t['tea'], TEA, bold=True)
+    s.text(x + 98, y - 14, t['cin'], CIN, bold=True)
+    s.matrix(x + 176, y, [['x'], ['y']], 46, 46)
+    s.text(x + 252, y + 54, '=', size=20, bold=True)
+    s.matrix(x + 288, y, [[v] for v in B], 56, 46)
+    s.text(x + 20, 222, t['col'], bold=True, size=15, at='start')
+    s.arrow(x + 31, 204, x + 31, y + 104, TEA, 2, head=8)
+    s.text(200, 256, t['row'], bold=True, size=15, at='start')
+    s.path(f'M{190} 250H{160}V{y + 73}H{x - 20}', stroke=BLUE, width=2)
+    s.arrow(x - 30, y + 73, x - 13, y + 73, BLUE, 2, head=8)
+    return s
+
+
+def fates(t, num):
+    s = Sheet(700, 470)
+    for k, (coeff, right) in enumerate((((2, 1), 16), ((2, 2), 21), ((2, 2), 20))):
+        x0 = 82 + k * 216
+        s.text(x0 + 80, 24, t['heads'][k], size=15, bold=True)
+        p = s.plane(x0, 212, 13, (0, 12), (0, 12), grid=False, numbers=False)
+        s.line(*p(0, 10), *p(10, 0), BLUE, 7 if k == 2 else 3)
+        a, b = coeff
+        if k == 0:
+            s.line(*p(2.2, 11.6), *p(8, 0), ORANGE, 3)
+            s.dot(*p(*solve(((1, 1), coeff), (10, right))), INK, 6)
+        else:
+            s.line(*p(0, right / b), *p(right / a, 0), ORANGE, 3)
+        q = s.plane(x0, 412, 13, (0, 12), (0, 22), grid=False, numbers=False, unit_y=7)
+        if k:
+            s.line(*q(0, 0), *q(11.4, 22.8), GREY, 1.5, '4 4')
+        s.arrow(*q(0, 0), *q(1, 2), TEA, 3, head=8)
+        s.arrow(*q(0, 0), *q(1, coeff[1]), CIN if k == 0 else TEA, 3, head=8)
+        if k:
+            s.text(q(1, 0)[0] + 18, q(0, 2)[1] + 4, t['both'], at='start', size=14)
+        else:
+            s.text(q(1, 0)[0] - 2, q(0, 2)[1] - 10, t['tea'], TEA, size=15, bold=True)
+            s.text(q(1, 0)[0] + 12, q(0, 1)[1] + 5, t['cin'], CIN, size=15, bold=True)
+        s.dot(*q(10, right), INK, 4.5)
+        s.text(q(10, 0)[0] - 10, q(0, right)[1] + 2, f"(10{t['sep']} {right})", at='end', size=14)
+        s.text(x0 + 80, 450, t['ends'][k], bold=True)
+    s.text(10, 130, t['rows'], size=14, colour='#666', at='start')
+    s.text(10, 336, t['cols'], size=14, colour='#666', at='start')
+    return s
+
+
+def corner(t, num):
+    s = Sheet(700, 360)
+    cx, cy = 340, 220
+    s.poly([(cx, cy), (cx, 30), (130, 80), (130, 300)], BLUE, INK, 1.5, .18)
+    s.poly([(cx, cy), (cx, 30), (560, 80), (560, 300)], ORANGE, INK, 1.5, .18)
+    s.poly([(cx, cy), (130, 300), (350, 350), (560, 300)], TEA, INK, 1.5, .22)
+    s.line(cx, cy, cx, 30, INK, 4)
+    s.dot(cx, cy, INK, 8)
+    s.text(230, 160, t['wall1'], bold=True)
+    s.text(455, 160, t['wall2'], bold=True)
+    s.text(350, 312, t['floor'], bold=True)
+    s.text(cx, 20, t['edge'], size=15)
+    s.line(cx + 10, cy + 4, 580, cy + 4, INK, 1.2)
+    s.text(588, cy + 9, t['corner'], at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s, w, h = Sheet(700, 230), 150, 68
+    boxes = [(8, 80), (184, 80), (368, 14), (368, 146), (542, 80)]
+    for (x, y), (title, line) in zip(boxes, t['road'], strict=True):
+        s.rect(x, y, w, h, SAND, INK, r=9)
+        s.text(x + w / 2, y + 29, title, bold=True)
+        s.text(x + w / 2, y + 51, line, size=14)
+    for a, b in (((160, 114), (182, 114)), ((336, 104), (366, 62)), ((336, 124), (366, 166)), ((520, 62), (546, 78)), ((520, 166), (546, 150))):
+        s.arrow(*a, *b, INK, 2, head=9)
+    return s
+
+
+PICTURES = [weighings, first_line, row_picture, two_arrows, walk, table, fates, corner, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

@@ -1,249 +1,200 @@
 ---
 title: Hai cách nhìn cùng một bí mật
+form: 2
 ---
 
-::: riddle
-| Không chìa vẫn lách qua khe,
-| Chẳng cân nào nổi, mà đè lệch cân.
-| Bao dời, ta lại đến gần,
-| Hương hoa còn đó, dấu chân thì không.
+Ông Edmund cân thứ gì cũng hai lần. Trà cân hai lần, quế cân hai lần. Có hôm trong tiệm chẳng còn gì, ông đem con mèo ra cân, cũng hai lần, rồi buồn mất cả tuần vì lần sau con mèo nặng hơn lần trước. Tiệm của ông nằm ở góc quảng trường, dưới tấm biển gỗ đề *Edmund và các con. Gia vị, trà và hàng phương xa.* Chưa ai nhìn thấy các con ông bao giờ.
 
-*Chương 2. Cánh cửa sau những bao hàng*
+Sáng hôm ấy, ông ngồi bệt giữa đống bao hàng, hai vế ria mép rủ xuống như hai đĩa cân không có gì bên trên. Ông đánh mất cuốn sổ ghi khối lượng hàng hóa. Muốn cân lại cũng không được, vì các quả cân đang nằm ở lò rèn chờ sửa, mà cân không có quả cân thì chỉ biết nhún vai. Trưa nay tàu đến lấy hàng, và thuyền trưởng cần biết một bao trà nặng bao nhiêu, một bao quế nặng bao nhiêu.
+
+Ông chỉ còn một mảnh giấy từ tối hôm trước, trên đó ghi hai lần cân. Ông đưa nó cho giáo sư Abel. Giáo sư chưa bao giờ giữ một câu đố cho riêng mình, nên đưa ngay cho Alice và Oliver.
+
+| Lần cân | Trên cân có | Tổng cộng |
+|---|---|---:|
+| Thứ nhất | 1 bao trà và 1 bao quế | 10 kg |
+| Thứ hai | 2 bao trà và 1 bao quế | 16 kg |
+
+Bao trà nào cũng nặng như nhau, bao quế nào cũng nặng như nhau. Vậy mỗi loại một bao nặng bao nhiêu?
+
+![Hình 1. Hai lần cân. T là bao trà, Q là bao quế.](figs/01-vi.svg)
+
+## Đoán thì phải vừa lòng cả hai lần cân
+
+Oliver đọc dòng đầu rồi dừng lại, vì tưởng thế là xong. Hai bao, mười ki-lô-gam. Từ bé cậu đã được dạy là chia phần thì phải công bằng, nên cậu chia cho mỗi bao năm ki-lô-gam. Khớp quá. Alice bèn bắt cậu đọc nốt dòng thứ hai: hai bao trà và một bao quế sẽ nặng $5+5+5=15$ ki-lô-gam, mà trên giấy ghi $16$.
+
+Muốn nói về một con số chưa biết, ta đặt cho nó một chữ cái. Gọi $x$ là số ki-lô-gam của một bao trà, $y$ là số ki-lô-gam của một bao quế. Những chữ như thế gọi là **ẩn**. Mỗi lần cân bây giờ trở thành một phương trình:
+
+$$\begin{aligned}x+y&=10\\2x+y&=16\end{aligned}$$
+
+Nhiều phương trình phải đúng cùng một lúc thì gọi là một **hệ phương trình**. **Nghiệm** của hệ là cặp số làm cho mọi phương trình đều đúng. Alice thử năm cặp.
+
+| Trà $x$ | Quế $y$ | Lần thứ nhất, phải ra 10 | Lần thứ hai, phải ra 16 | Là nghiệm? |
+|---:|---:|---:|---:|---|
+| 5 | 5 | 10 | 15 | không |
+| 7 | 3 | 10 | 17 | không |
+| 7 | 2 | 9 | 16 | không |
+| 8 | 0 | 8 | 16 | không |
+| 6 | 4 | 10 | 16 | đúng |
+
+Hãy nhìn cột của lần cân thứ nhất. Đã có ba cặp khớp, và còn nhiều cặp khác nữa. Một phương trình đứng riêng thì ai cũng cho vào, đông như hội. Đến phương trình thứ hai, phần lớn phải ra về.
+
+Có thể bạn đã nhìn ra đáp số: lần thứ hai chỉ hơn lần thứ nhất đúng một bao trà, và nặng hơn $6$ ki-lô-gam. Mẹo ấy hay, truyện sau sẽ biến nó thành một phương pháp. Nhưng $(6;4)$ là nghiệm duy nhất, hay chỉ là nghiệm đầu tiên ta gặp? Thử từng cặp thì không trả lời được câu này. Giáo sư cầm một viên phấn, dẫn mọi người ra sân.
+
+## Bức tranh theo hàng
+
+Sân sau của tiệm lát đá vuông. Giáo sư kẻ hai vạch phấn làm hai trục. Bước sang phải một bước là bao trà nặng thêm một ki-lô-gam, bước lên một bước là bao quế nặng thêm một ki-lô-gam. Thế là mỗi chỗ trên sân ứng với một cặp số để đoán. Sang phải năm bước, lên năm bước, là chỗ của cặp số Oliver vừa đoán.
+
+Rồi giáo sư giao luật. Oliver chỉ được đứng ở những chỗ mà lần cân thứ nhất đúng, tức là $x+y=10$. Alice chỉ được đứng ở những chỗ mà lần cân thứ hai đúng, tức là $2x+y=16$.
+
+Oliver nhận ra ngay mình phải đi thế nào. Mỗi lần sang phải một bước, trà nặng thêm $1$ ki-lô-gam, nên quế phải nhẹ đi $1$ ki-lô-gam, và cậu phải lùi xuống một bước. Đứng ở đâu cũng vậy, thành ra mọi chỗ của cậu nằm trên một đường thẳng. Cậu cũng có thể đứng lưng chừng giữa hai viên đá, chẳng hạn ở $6{,}5$ và $3{,}5$.
+
+![Hình 2. Mọi chỗ mà lần cân thứ nhất đúng. Cứ sang phải một bước thì phải xuống một bước.](figs/02-vi.svg)
+
+Lần cân của Alice có hai bao trà. Cô sang phải một bước thì cả hai bao cùng nặng thêm, nên cô phải xuống hai bước. Các chỗ của cô cũng nằm trên một đường thẳng, nhưng dốc hơn.
+
+Hai đứa đi lại gần nhau, mắt đứa nào cũng dán vào vạch phấn của mình, như mọi người cẩn thận vẫn làm. Có tiếng "cốp". Ông Edmund ở trong tiệm nghe thấy, và theo thói quen, ông chỉ tiếc là không được nghe thêm một lần nữa cho chắc.
+
+![Hình 3. Bức tranh theo hàng. Chỗ duy nhất cả hai cùng được đứng là giao điểm, 6 cho trà và 4 cho quế.](figs/03-vi.svg)
+
+::: {.verse}
+**Chạm trán ngoài sân**
+
+| Cậu đi theo đường cậu,
+| Tổng mười, chẳng hề sai.
+| Cô đi theo đường cô,
+| Mười sáu, chẳng nhìn ai.
+|
+| Cậu qua một, xuống một,
+| Cô qua một, xuống hai.
+| Mắt dán vào vạch phấn,
+| Bước ngắn rồi bước dài.
+|
+| Cốp! Hai vầng trán đụng.
+| "Chỗ của tớ đây mà!"
+| "Đây cũng là chỗ tớ!"
+| Sáu và bốn hiện ra.
 :::
 
-::: sofar
-**Chuyện đã qua.** Con mèo Euclid ở cả tuần trong khu vườn khóa kín bên kia sông. Trưa thứ Bảy trời đổ mưa, và từ đó đến ngày cuối cùng của mùa hè, không chiếc thuyền nhỏ nào được ra sông. Thế mà ngay tối hôm ấy con mèo đã nằm ở nhà, khô như bánh quy, trên lưng dính một cánh hoa diên vĩ. Chẳng ai chèo thuyền cả.
+Đây là **bức tranh theo hàng**. Mỗi phương trình là một hàng của hệ, và mỗi hàng vẽ ra một đường thẳng. Nghiệm là điểm nằm trên cả hai đường. Điều mà cách thử từng cặp không nói được, giờ ta đã biết: hai đường thẳng khác hướng thì cắt nhau tại đúng một điểm. Vậy hệ có đúng một nghiệm, bao trà nặng $6$ ki-lô-gam, bao quế nặng $4$ ki-lô-gam.
+
+## Bức tranh theo cột
+
+Giáo sư xóa sạch sân rồi hỏi một câu khác. Lúc nãy ta hỏi lần cân này cho phép những cặp số nào. Bây giờ ta hỏi: một ki-lô-gam trà thì làm được gì?
+
+Giả sử bao trà nào cũng nặng thêm $1$ ki-lô-gam. Lần cân thứ nhất có một bao trà, nên kết quả tăng $1$. Lần cân thứ hai có hai bao trà, nên kết quả tăng $2$. Ta vẽ điều ấy thành một mũi tên, sang phải $1$ và lên $2$. Còn nếu bao quế nào cũng nặng thêm $1$ ki-lô-gam thì cả hai lần cân đều tăng $1$, và đó là mũi tên sang phải $1$, lên $1$.
+
+Vẫn cái sân ấy, nhưng các bước chân đã đổi nghĩa, ta đừng lẫn với lúc nãy. Sang phải một bước là lần cân thứ nhất tăng một ki-lô-gam. Lên một bước là lần cân thứ hai tăng một ki-lô-gam. Chỗ cần đến nằm ở bên phải $10$ bước và phía trên $16$ bước. Phải đi mấy mũi tên trà, mấy mũi tên quế thì tới?
+
+$$x\begin{pmatrix}1\\2\end{pmatrix}+y\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}10\\16\end{pmatrix}$$
+
+![Hình 4. Một ki-lô-gam trà, một ki-lô-gam quế, và cái đích.](figs/04-vi.svg)
+
+Alice đi thử. Sáu mũi tên trà đưa cô đến $(6;12)$, rồi bốn mũi tên quế đưa cô từ đó đến $(10;16)$. Nếu đi một số mũi tên khác, cô đã dừng ở một chỗ khác.
+
+![Hình 5. Bức tranh theo cột. Sáu mũi tên trà và bốn mũi tên quế dừng đúng tại đích.](figs/05-vi.svg)
+
+Đây là **bức tranh theo cột**. Vẽ được như vậy là vì ki-lô-gam nào cũng làm việc như nhau: ki-lô-gam trà thứ sáu cũng thêm vào đúng mũi tên mà ki-lô-gam thứ nhất đã thêm. Lấy mỗi mũi tên một số lần rồi cộng lại, ta được một **tổ hợp tuyến tính** của các mũi tên.
+
+| | Bức tranh theo hàng | Bức tranh theo cột |
+|---|---|---|
+| Ta vẽ | Mỗi lần cân một đường thẳng | Mỗi loại bao một mũi tên |
+| Sang phải một bước là | Bao trà nặng thêm 1 kg | Lần cân thứ nhất tăng 1 kg |
+| Lên một bước là | Bao quế nặng thêm 1 kg | Lần cân thứ hai tăng 1 kg |
+| Nghiệm là | Điểm mà hai đường cắt nhau | Số lần dùng mỗi mũi tên |
+
+## Một bảng số cho cả hai bức tranh
+
+Bỏ hết chữ trên mảnh giấy, chỉ giữ lại số bao, ta còn một bảng số nhỏ. Bảng số như thế gọi là **ma trận**. Mỗi hàng là một lần cân, mỗi cột là một loại bao.
+
+![Hình 6. Ma trận A có hai cách đọc. Đọc ngang được một phương trình, đọc dọc được một mũi tên.](figs/06-vi.svg)
+
+Cả hệ được viết gọn là $A\mathbf x=\mathbf b$. Trong đó $A$ là bảng ghi số bao, $\mathbf x$ là cặp ẩn, $\mathbf b$ là cặp kết quả trên cân. Một dòng ngắn ấy chứa cả hai bức tranh. Đọc $A$ theo hàng thì được hai phương trình. Đọc $A$ theo cột thì được đường đi bằng mũi tên.
+
+## Khi hai đường không cắt nhau
+
+Ông Edmund thích quá, bèn đặt luôn một quy tắc: hai loại bao, hai lần cân, một đáp số. Giáo sư lắc đầu và sửa lần cân thứ hai thành $2$ bao trà, $2$ bao quế.
+
+Bây giờ cứ sang phải một bước thì Alice cũng xuống một bước, hệt như Oliver. Nếu cân chỉ $20$ ki-lô-gam thì hai đường trùng nhau, và chỗ nào trên đó cũng là nghiệm. Nếu cân chỉ $21$ ki-lô-gam thì hai đường chạy song song, chẳng bao giờ gặp nhau, và hệ không có nghiệm nào. Khi ấy ít nhất một lần cân đã sai.
+
+Bức tranh theo cột cũng cho thấy chuyện rắc rối này, theo cách riêng. Mũi tên trà là $(1;2)$, mũi tên quế cũng là $(1;2)$. Ai chỉ có hai mũi tên cùng hướng ấy thì cả đời chỉ đi được trên một con đường. Đích $(10;20)$ nằm trên đường, và có rất nhiều cách đi tới. Đích $(10;21)$ nằm ngoài đường, nên đi cách nào cũng không tới.
+
+![Hình 7. Một nghiệm, vô nghiệm, hoặc vô số nghiệm. Hàng trên là bức tranh theo hàng, hàng dưới là bức tranh theo cột.](figs/07-vi.svg)
+
+Vậy đếm số lần cân thì chưa đủ. Điều quyết định là lần cân thứ hai có cho biết thêm điều gì mới không, và có trái với lần thứ nhất không. Truyện 2.4 sẽ xem kỹ chuyện này.
+
+## Nhiều loại bao hơn, và chữ "tuyến tính"
+
+Có ba loại bao thì có ba ẩn, và mỗi lần đoán là một điểm trong không gian. Khi ấy một phương trình không vẽ ra đường thẳng nữa mà vẽ ra một **mặt phẳng**. Hãy nhìn vào góc phòng. Hai bức tường gặp nhau ở một cạnh, và sàn nhà cắt cạnh ấy tại một điểm. Ba mặt phẳng ở vị trí thông thường cũng gặp nhau tại một điểm như thế.
+
+![Hình 8. Ba mặt phẳng và điểm chung của chúng, giống như ở góc phòng.](figs/08-vi.svg)
+
+Có một trăm ẩn thì không ai vẽ nổi nữa, nhưng lời nói vẫn như cũ: nghiệm phải khớp với mọi hàng, và nghiệm cho biết phải lấy mỗi cột bao nhiêu lần. Máy chụp cắt lớp ở bệnh viện làm việc với hàng nghìn ẩn. Máy chiếu những tia mảnh xuyên qua cơ thể, và sau một phép tính, mỗi tia cho một con số tổng của mọi ô nhỏ nằm trên đường đi. Mỗi tia là một lần cân, mỗi ô nhỏ là một bao hàng.
+
+Muốn làm được vậy, các phương trình phải cùng một kiểu. Trong phương trình **tuyến tính**, còn gọi là phương trình bậc nhất, mỗi ẩn chỉ được nhân với một số cố định, rồi các kết quả được cộng lại. Vì thế $3x-2y=5$ là tuyến tính. Còn $xy=24$, $x^2+y=10$ và $\sin x+y=1$ thì không. Đồ thị của chúng là đường cong, mà đường cong có thể cắt một đường thẳng tại hai điểm: $xy=24$ cắt đường của Oliver ở $(4;6)$, rồi lại cắt lần nữa ở $(6;4)$.
+
+## Con đường đã đi
+
+![Hình 9. Từ mảnh giấy đến đáp số, theo hai lối.](figs/09-vi.svg)
+
+Buổi trưa tàu nhổ neo, giấy tờ ghi đúng khối lượng từng bao. Ông Edmund mở một cuốn sổ mới, và số nào ông cũng ghi hai lần.
+
+::: {.verse}
+**Đọc ngang, đọc dọc**
+
+| Mỗi hàng vẽ một đường ngay,
+| Số nào hợp, đứng đường này thẳng băng.
+| Hai đường gặp chỗ công bằng,
+| Đứng nơi ấy, cả hai đằng cùng ưng.
+| Cột là một bước, xin đừng
+| Quên xem mấy bước thì dừng đúng nơi.
+| Đủ trà, đủ quế, đủ rồi,
+| Mũi tên đến đích, ta ngồi nghỉ chân.
+| Đọc ngang, đọc dọc, một lần,
+| Bảng này kể hết hai phần chuyện cân.
 :::
 
-Sáng thứ Hai, ông Edmund đặt cuốn sổ giá của mình lên bàn ăn nhà giáo sư, và cuốn sổ chảy tràn ra đĩa bơ.
-
-Đó là một cuốn sổ rất dày, ghi trọng lượng và giá tiền của mọi thứ trong cửa hàng ông. Cơn mưa hôm thứ Bảy đã dột qua mái nhà. Cả cửa hàng chỉ có một cái kệ để đúng một cuốn sổ, và mưa dột đúng vào chỗ ấy. Bây giờ các trang giấy xanh biếc từ mép này sang mép kia, đẹp như bầu trời, và không còn lấy một con số.
-
-"Hai mươi năm trời," ông Edmund nói. "Các con số thì tôi vẫn còn đủ. Chúng ở trong xô ấy."
-
-## Không lần cân nào giống lần cân nào
-
-Cửa hàng của ông Edmund nằm ở góc quảng trường. Trên cửa treo tấm biển gỗ sồi khắc hình một chiếc cân, dưới chiếc cân là dòng chữ: *Edmund & Sons. Gia vị, trà và hàng hóa phương xa.* Món gì ông cũng cân hai lần rồi mới bán. Hai lần mà không khớp nhau thì ông cân lần thứ ba, và buồn đến tận tối.
-
-"Thế thì bác cân lại hết đi ạ," Oliver nói.
-
-"Cháu xem này," ông Edmund nói.
-
-Trên xà nhà treo ba chiếc cân lớn, đĩa cân lơ lửng cách sàn một gang tay. Ông đặt một bao đậu lên đĩa bên này, xếp quả cân sắt lên đĩa bên kia cho đến khi hai đĩa ngang nhau. Rồi tất cả đứng quanh và nín thở.
-
-Thoạt đầu chẳng có gì xảy ra. Rồi, không ai đứng gần cả, đĩa cân có bao đậu khẽ nhô lên, như lồng ngực của người đang ngủ. Nó hạ xuống, rồi lại nhô lên.
-
-"Chín cân hơn," ông Edmund nói. "Mà trước bữa sáng nó là chín cân kém. Từ đêm thứ Bảy đến giờ cứ thế, cả ba chiếc. Tại mấy quả cân đấy. Chúng bị ướt, mà sắt thì uống nước." Ông hạ giọng. "Trưa thứ Bảy này là phiên chợ. Cả thung lũng đổ về. Món nào cũng phải có tấm nhãn ghi đúng trọng lượng, đúng giá tiền. Không có nhãn thì không có chợ."
-
-Giáo sư cúi xuống, nhìn đĩa cân từ phía dưới lên và nói: "Hừm."
-
-Alice không nhìn mấy chiếc cân. Trên tường có một cái đinh, và cái đinh xiên một tập phiếu nhỏ. Phiếu cũng ướt, nhưng chữ thì vẫn còn.
-
-"Bút chì không nhòe," cô nói.
-
-Đó là phiếu của ga hàng, nơi chuyến hàng nào cũng được cân trước khi chất lên xe. Khổ nỗi người ở ga không cân từng bao. Họ xếp tất cả lên chiếc bàn cân lớn rồi ghi lại con số. Alice đặt hai tờ đầu tiên lên quầy.
-
-*1 bao trà, 1 bao quế. Tổng cộng 10 ki-lô-gam.*
-
-*2 bao trà, 1 bao quế. Tổng cộng 16 ki-lô-gam.*
-
-"Và các bao cùng loại thì nặng như nhau," ông Edmund nói. "Chuyện này tôi dám đem bộ ria ra cược."
-
-![Hình 1. Cửa hàng sáng thứ Hai. Mực của cuốn sổ giá nằm cả trong xô.](figs/1-shop.svg)
-
-"Năm và năm," Oliver nói.
-
-Ông Edmund vớ ngay lấy bút chì và một tấm nhãn.
-
-"Thế thì tờ thứ hai phải là mười lăm," Alice nói. "Ở đây ghi mười sáu."
-
-Oliver xem lại hai tờ phiếu, hết tờ này đến tờ kia. Chuyến thứ hai chính là chuyến thứ nhất cộng thêm một bao trà. "Sáu!" cậu reo lên. "Bao trà nặng sáu cân! Vậy thì..."
-
-"Quế bốn cân," Alice nói.
-
-Ông Edmund thử lại. Sáu với bốn là mười. Sáu với sáu với bốn là mười sáu. Ông thử thêm lần nữa, vì ông là ông Edmund, rồi ông ôm chầm lấy một bao hàng.
-
-"Trên đinh còn bốn mươi tờ nữa," ông nói, "có mấy tờ khó chịu lắm. Tối nay tôi sẽ tự làm, nếu có cháu nào chỉ cho tôi cách làm. Vẽ ra cho tôi. Một bức thật rõ, để tôi treo lên tường." Ông nhìn quanh. "*Một* bức thôi nhé. Tôi chỉ có một cái đinh."
-
-## Hai con đường và hai mũi tên
-
-Ông trải một tờ giấy gói hàng lên quầy và chép hai tờ phiếu ra thật to, bỏ hết chữ:
-
-$$\begin{array}{cc|c}1&1&10\\2&1&16\end{array}$$
-
-Oliver tì tay vào cạnh dài của quầy. Alice ngồi trên một chiếc thùng ở cạnh ngắn, vì cạnh dài đã đầy Oliver.
-
-Oliver đọc những gì nằm trước mặt mình, hết dòng này đến dòng kia. Dòng thứ nhất là một điều luật. Trà nặng bao nhiêu cũng được, quế nặng bao nhiêu cũng được, miễn cộng lại bằng mười. Cậu vẽ trọng lượng trà sang phải, trọng lượng quế lên trên. Mười và không thì được. Chín và một thì được, năm và năm cũng được. Đánh dấu đủ nhiều rồi thì các điểm ấy đứng thẳng hàng, như đèn dọc một con đường. Dòng thứ hai là một điều luật khác, và nó cho một con đường khác, dốc hơn: tám và không, bảy và hai, năm và sáu.
-
-"Ai theo phiếu thứ nhất thì ở đường thứ nhất," cậu nói. "Ai theo phiếu thứ hai thì ở đường thứ hai. Còn mình thì tìm người theo cả hai." Cậu chấm một chấm to vào góc đường duy nhất, chỗ hai con đường gặp nhau. Nó nằm sang phải sáu và lên trên bốn.
-
-![Hình 2. Tranh của Oliver. Mỗi tờ phiếu là một con đường, và chỉ có một điểm nằm trên cả hai.](figs/2-streets.svg)
-
-Alice thì không đọc nổi các dòng. Nhìn từ chỗ cô ngồi, dòng nào cũng dựng đứng. Trước mặt cô là các *cột*. Một số một rồi đến số hai, tiếp theo là một rồi một, rồi mười và mười sáu.
-
-"Một rồi hai," cô lẩm bẩm. "Chỗ này toàn là trà."
-
-Cô nghĩ một lúc. Nếu mỗi bao trà nặng thêm một cân thì phiếu thứ nhất tăng một, phiếu thứ hai tăng hai. Nếu mỗi bao quế nặng thêm một cân thì cả hai phiếu đều tăng một. Vậy trà là một mũi tên, sang phải một và lên hai. Quế cũng là một mũi tên, sang phải một và lên một. Còn có ai đó đang đứng ở số không và muốn đi đến chỗ mười, mười sáu.
-
-Cả tuần trước cô đã đi như thế rồi. Cô bước sáu bước trà, bước nọ nối bước kia, rồi thêm bốn bước quế, và cô tới nơi.
-
-![Hình 3. Tranh của Alice. Mỗi loại hàng là một mũi tên. Sáu mũi thứ nhất và bốn mũi thứ hai dẫn tới đích.](figs/3-arrows.svg)
-
-Rồi mỗi người xoay bức tranh của mình lại cho người kia chiêm ngưỡng.
-
-"Cái gì thế này?" Oliver hỏi. "Đường đâu?"
-
-"Mũi tên đâu?" Alice hỏi. "Mười sáu đâu? Trong tranh anh chẳng có số mười sáu nào cả."
-
-"Trong tranh em cũng có số sáu nào đâu!"
-
-"Anh phải đếm bước chứ."
-
-Ông Edmund đứng giữa, mỗi tay một bức, nhìn hết bức này sang bức kia. Ở bức này, đáp số là một góc đường, sang phải sáu và lên trên bốn. Ở bức kia, nó là một chuyến đi và kết thúc ở mười, mười sáu, mà đúng chỗ ấy trong bức này thì chẳng có gì hết.
-
-"Vậy bức nào đúng?" ông hỏi. "Tôi chỉ có mỗi một cái đinh."
-
-Cả hai cùng đúng được không? Bạn hãy lấy lần đoán đầu tiên của Oliver, năm và năm, rồi tìm nó trong từng bức tranh. Thử đi rồi hãy đọc tiếp.
-
-::: {.play #two-pictures}
-![](figs/play-still.svg)
-
-**Một cặp trọng lượng, hai bức tranh.** Hãy kéo hai thanh trượt. Bên trái, cặp số của bạn là một điểm. Bên phải, nó là một chuyến đi. Hãy tìm trọng lượng cho từng chuyến hàng. Ở chuyến cuối, có một bao hàng rơi trúng bức tranh bên trái. Nếu chơi trên giấy, hãy vẽ cả hai bức lên giấy kẻ ô, đặt ngón tay lên một điểm trong bức thứ nhất, rồi để người khác đi chuyến đi của nó trong bức thứ hai.
-:::
-
-"Anh nói sai một cái đi," Alice bảo.
-
-"Để làm gì?"
-
-"Vì sai thì nhìn được nhiều hơn."
-
-"Năm và năm," Oliver nói. Cậu chẳng tự hào gì về nó. Cậu đặt ngón tay lên năm và năm. Nó nằm trên con đường thứ nhất, và bên ngoài con đường thứ hai.
-
-Alice bước năm bước trà và năm bước quế. "Mười và mười lăm," cô nói. Cô đang đứng ngay dưới đích, thấp hơn đúng một nấc. "Số thứ nhất đúng, số thứ hai sai."
-
-Hai anh em nhìn nhau.
-
-"Bảy và hai," Oliver nói nhanh, và dời ngón tay sang đó. "Bây giờ anh ở trên đường thứ hai, chứ không ở trên đường thứ nhất."
-
-"Chín và mười sáu. Số thứ hai đúng." Alice quên cả dỗi. "Cứ khi nào anh đứng trên một con đường thì em có một số đúng. Đường thứ nhất thì luôn là số thứ nhất, đường thứ hai thì luôn là số thứ hai. Còn ở góc đường của anh..."
-
-"...thì cả hai số đều đúng," Oliver nói. "Anh đứng ở góc đường là em tới đích. Cùng một chuyện mà! Anh chỉ nhìn theo phiếu, còn em nhìn theo loại hàng."
-
-"Em vẫn thích tranh hơn," Alice nói.
-
-"Anh cũng thế," Oliver nói. "Ý anh là tranh của anh."
-
-"Đó là một hệ phương trình tuyến tính," giáo sư nói. Từ nãy đến giờ ông vẫn đang cầm hộ cái xô. "Bức này gọi là cách nhìn theo hàng, bức kia gọi là cách nhìn theo cột. Người ta viết những cuốn sách dày, lúc dùng bức này, lúc dùng bức kia, mà chẳng mấy cuốn báo cho người đọc biết là giữa chừng đã đổi tranh."
-
-Ông Edmund không nghe. Ông úp hai tờ giấy vào lưng nhau, đục một lỗ xuyên qua cả hai, rồi buộc dây treo lên cái đinh duy nhất. Hai bức tranh quay chầm chậm ở đó, lúc thì hiện ra những con đường, lúc thì hiện ra những mũi tên, rồi lại những con đường, dù mọi cửa sổ đều đóng.
-
-## Sau những bao hàng
-
-"Euclid đâu rồi?" Alice hỏi.
-
-Nó đã đi theo họ đến đây. Dấu chân nó vẫn còn trên sàn, màu xanh. Vệt chân đi một vòng quanh cái xô, qua mấy chiếc cân, rồi lách vào giữa những bao hàng lớn ở cuối cửa hàng. Đêm thứ Bảy, ông Edmund đã kéo các bao ra khỏi bức tường cho khỏi ướt mưa, nên phía sau bây giờ có một lối đi, vừa đủ cho một con mèo hoặc cho Alice.
-
-Euclid ngồi ở cuối lối ấy, hai chân trước chụm lại. Nó không rình chuột. Nó đang nhìn một cánh cửa.
-
-Cánh cửa không cao quá vai Alice. Nó bằng gỗ sẫm màu và không có tay nắm. Nó chỉ có một lỗ khóa. Lỗ khóa hình tròn, và quanh lỗ khóa ai đó đã khắc một ngôi sao.
-
-"À, cái đó," ông Edmund nói khi mọi người đã chen được vào. "Nó ở đây từ trước khi có cửa hàng. Cụ tôi xếp các bao hàng che nó đi, rồi cứ thế để đấy. Tôi đã chữa một nghìn cái khóa, cha tôi chữa hai nghìn, mà cả hai cha con chưa ai mở được cái này. Làm gì có cái chìa nào tròn." Ông lấy tay áo lau ngôi sao, như người ta lau mũi cho trẻ con. "Tôi còn chẳng biết đằng sau nó có gì. Bên ngoài, về phía ấy, chỉ có quả đồi thôi."
-
-![Hình 4. Cánh cửa nhỏ sau những bao hàng. Euclid đã tìm ra nó, hoặc nó đã tìm ra Euclid.](figs/4-door.svg)
-
-Ở đó có mùi hạt tiêu, mùi cà phê và mùi dây thừng cũ. Nhưng Alice hếch mũi lên, rồi Oliver cũng hếch mũi lên.
-
-"Hoa diên vĩ," Oliver nói. "Tại con mèo đấy. Hôm thứ Bảy nó tha về một cánh hoa mà."
-
-Alice mở cuốn sổ. Cánh hoa được ép giữa hai trang giấy, giờ đã mỏng và nâu như vỏ hành. Cô giơ nó dưới mũi Oliver. Nó chẳng còn mùi gì nữa.
-
-Họ nhìn con mèo, còn con mèo nhìn cánh cửa. Ria mép nó rung rung.
+Dưới mảnh giấy ấy còn một mảnh nữa, ghi tới ba loại bao. Nhìn hình vẽ trong không gian mà đọc ra con số thì khó, còn bốn loại bao thì chẳng có hình nào để vẽ. Có cách nào tìm ra đáp số mà không cần vẽ gì cả không?
 
 ## Bí mật toán học
 
-Một **phương trình tuyến tính** với hai ẩn $x$ và $y$ nói rằng một số nhân $x$ cộng một số nhân $y$ thì bằng một số cho trước. Nhiều phương trình cùng phải đúng một lúc làm thành một **hệ phương trình tuyến tính**. **Nghiệm** của hệ là một cách chọn các con số sao cho phương trình nào cũng đúng. Cùng một hệ ấy, bạn đọc được theo hai hướng:
+> **Hệ $m$ phương trình tuyến tính** với các ẩn $x_1,\dots,x_n$ là
+>
+> $$a_{i1}x_1+a_{i2}x_2+\cdots+a_{in}x_n=b_i\qquad(i=1,\dots,m).$$
+>
+> **Dạng ma trận:** $A\mathbf x=\mathbf b$. Ma trận $A$ có số $a_{ij}$ ở hàng $i$, cột $j$.
+>
+> **Bức tranh theo hàng:** nếu $n=2$ và các hệ số của một hàng không cùng bằng $0$, hàng ấy là một đường thẳng. Nếu $n=3$, đó là một mặt phẳng. Nghiệm là điểm nằm trên tất cả.
+>
+> **Bức tranh theo cột:** $x_1\mathbf a_1+x_2\mathbf a_2+\cdots+x_n\mathbf a_n=\mathbf b$, trong đó $\mathbf a_j$ là cột $j$ của $A$. Hệ có nghiệm khi và chỉ khi $\mathbf b$ là một tổ hợp tuyến tính của các cột.
 
-$$\left.\begin{array}{r}x+y=10\\2x+y=16\end{array}\right\}\qquad\Longleftrightarrow\qquad x\begin{pmatrix}1\\2\end{pmatrix}+y\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}10\\16\end{pmatrix}$$
+Số $a_{ij}$ mang hai con số nhỏ ở chân. Con số đầu cho biết phương trình thứ mấy, con số sau cho biết ẩn thứ mấy. Trong mảnh giấy của ông Edmund, $a_{21}=2$: ở lần cân thứ hai có hai bao thuộc loại thứ nhất.
 
-| | Nhìn theo hàng | Nhìn theo cột |
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Bạn đọc | Ngang, từng phương trình một | Dọc, từng ẩn một |
-| Một phương trình là | Một đường thẳng | Một tọa độ của các mũi tên |
-| Một ẩn là | Một hướng trên tờ giấy | Số bước đi theo một mũi tên |
-| Bạn hỏi | Điểm nào nằm trên mọi đường? | Mỗi mũi tên lấy bao nhiêu thì tới đích? |
-| Nghiệm là | Chỗ các đường gặp nhau | Công thức của chuyến đi |
+| Hệ phương trình và nghiệm | Một cặp số vừa lòng cả hai lần cân | Nói nhiều điều cùng một lúc |
+| Bức tranh theo hàng | Hai vạch phấn và một cú cụng trán | Xem có nghiệm không, có mấy nghiệm |
+| Bức tranh theo cột | Sáu bước trà, bốn bước quế | Xem kết quả nào có thể đạt được |
+| Dạng ma trận | Một bảng số, đọc ngang hoặc đọc dọc | Viết gọn một hệ lớn |
+| Tuyến tính | Ki-lô-gam nào cũng thêm cùng một mũi tên | Biết khi nào được dùng đường thẳng và mũi tên |
 
-Câu hỏi thứ hai chính là câu hỏi trên gác xép, chỗ mấy ngọn đèn. Cái đích có phải là một tổ hợp tuyến tính của các cột không, và với những con số nào? Vì thế một hệ có nghiệm đúng khi vế phải của nó nằm trong bao tuyến tính của các cột.
+## Thử nghĩ xem
 
-Với ba ẩn, mỗi phương trình là một mặt phẳng trong không gian. Ba mặt phẳng thì khó vẽ, nhìn cho ra còn khó hơn. Các cột thì vẫn như cũ, vài mũi tên và một cái đích. Bởi vậy tranh của Alice sẽ còn trở lại nhiều lần trong tập này. Tranh của Oliver thì trở lại mỗi khi ai đó có một danh sách điều kiện và muốn biết có gì thỏa mãn được tất cả hay không. Đó có thể là dòng điện trong một mạch, thời khóa biểu của một trường học hay khẩu phần của một phi hành gia.
+1. Ông Edmund phát hiện lần cân thứ nhất là $11$ ki-lô-gam chứ không phải $10$. Đường nào trong Hình 3 phải dời đi? Khối lượng bao trà thay đổi, hay bao quế, hay cả hai?
+2. Trong bức tranh theo cột, nếu Alice đi hết các mũi tên quế trước rồi mới đến các mũi tên trà thì cô có tới đích không?
+3. Có thêm lần cân thứ ba: $2$ bao trà và $3$ bao quế nặng $25$ ki-lô-gam. Bây giờ bức tranh theo hàng trông thế nào?
 
-## Thử tại nhà: hai cái nĩa và một cái thìa
-
-Bạn cần một chiếc cân nhà bếp và vài cái nĩa, cái thìa cùng một bộ. Cân chung một nĩa với một thìa. Rồi cân chung hai nĩa với một thìa. Ghi lại hai con số, và đừng đặt riêng cái nĩa lên cân, dù nó có nhìn bạn đi nữa. Bây giờ hãy tính xem một cái nĩa nặng bao nhiêu, một cái thìa nặng bao nhiêu, và vẽ cả hai bức tranh.
-
-Sau đó bạn mới được cân riêng từng cái. Bạn tính có đúng không? Nếu lệch một hai gam thì không phải lỗi của bạn. Hãy nghĩ xem mấy gam ấy đi đâu mất, và giữ câu trả lời đến cuối tuần này.
-
-## Câu đố
-
-1. Trong sân có gà và thỏ, bảy cái đầu và hai mươi hai cái chân. Mỗi loại có mấy con? Trong tranh của Alice, hai mũi tên và cái đích là gì?
-2. Hai số có tổng là 15 và hiệu là 3. Hãy tìm chúng bằng hai con đường. Trong tranh theo cột, các mũi tên chỉ về hướng nào?
-3. Ông Edmund tìm thấy tờ phiếu thứ ba: *1 bao trà, 2 bao quế. Tổng cộng 15 ki-lô-gam.* Trong tranh của Oliver, nó trông ra sao? Các mũi tên của Alice thì thế nào?
-
-::: answers
-**1.** Ba con gà và bốn con thỏ. Con gà là mũi tên $(1,2)$, một đầu và hai chân. Con thỏ là $(1,4)$. Cái đích là $(7,22)$. **2.** Đó là 9 và 6. Mũi tên thứ nhất là $(1,1)$, chỉ lên phía phải. Mũi tên thứ hai là $(1,-1)$, chỉ xuống phía phải, vì số thứ hai làm cho hiệu nhỏ đi. **3.** Một con đường thứ ba, và nó không đi qua góc đường, vì $6+2\cdot 4=14$ chứ không phải 15. Vậy chẳng ai ở trên cả ba con đường. Mỗi mũi tên của Alice có thêm một số thứ ba, thành $(1,2,1)$ và $(1,1,2)$. Hai mũi tên ấy làm ra một tờ giấy phẳng trong không gian, và cái đích $(10,16,15)$ không nằm trên đó. Phải có một tờ phiếu ghi sai.
+::: {.answers}
+**Lời giải.** 1. Chỉ đường của Oliver dời lên một bước. Giao điểm trượt dọc theo đường của Alice đến $(5;6)$, nên cả hai khối lượng đều đổi, dù chỉ sai một con số. 2. Có. Cô đi qua những chỗ khác, nhưng cộng các mũi tên theo thứ tự nào thì tổng vẫn vậy. 3. Đường thứ ba không đi qua $(6;4)$, vì $2\cdot6+3\cdot4=24$. Vậy không có điểm nào nằm trên cả ba đường, và hệ vô nghiệm. Ít nhất một lần cân đã sai, nhưng hệ không cho biết là lần nào.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trên đời này không có hai bao hàng nào nặng đúng bằng nhau. Nếu bạn vẽ hai con đường bằng bút chì thì chúng dày bằng nét chì, và góc đường chỉ ở gần sáu và bốn thôi. Đường thẳng cũng không dừng lại ở cửa hàng. Nó đi tiếp đến chỗ trà mười hai cân và quế trừ hai cân, và phương trình chẳng thấy có gì lạ. Một bao hàng không thể nhẹ hơn không. Điều ấy thì bạn biết, còn phương trình thì không. Đĩa cân biết thở là có lý do, nhưng không phải vì sắt uống nước. Sắt ướt chỉ nặng thêm phần nước bám và phần gỉ, chứ không phập phồng như một lồng ngực.
-
-## Trên bến tàu
-
-Buổi tối, Oliver trả đợt đầu tiên của món nợ một tháng rửa bát. Alice lau khô, và trong đầu hai anh em, hai bức tranh của ông Edmund vẫn còn quay.
-
-::: verse
-| Đọc ngang: hai lối gặp nhau,
-| nghiệm là chỗ gặp, trước sau một nhà.
-| Đọc dọc: từng mũi tên ra,
-| lấy bao nhiêu mỗi mũi là tới nơi.
-:::
-
-"Cánh hoa có còn mùi gì đâu," Alice nói. "Mà sau cánh cửa ấy là quả đồi."
-
-"Và chẳng có cái chìa nào tròn," Oliver nói.
-
-Chuyến tàu tối vào ga. Thứ Hai thì thường chẳng có ai xuống. Hôm nay lại có. Đó là một người đàn ông cao, mặc áo khoác xám dài, kẹp dưới nách một chiếc hộp nhỏ niêm phong bằng sáp đỏ cả sáu mặt. Ông ta vừa đi vừa đọc, và chỉ rời mắt khỏi cuốn sách khi đã đứng ngay trước mặt họ. Bìa sách vẽ một cái mũ, một cái tẩu và một giọt máu.
-
-"Chào hai cháu," ông ta nói. "Tôi tìm cửa hàng của một người tên là Edmund. Có đơn khiếu nại. Tối thứ Bảy có người mua ở đó nửa cân trà, Chủ nhật mua thêm nửa cân nữa, mà hai nửa cân ấy lại không bằng nhau." Ông ta kẹp ngón tay vào giữa hai trang sách. "Đừng cho tôi biết ai là thủ phạm. Tôi mới đọc đến trang chín mươi."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Hai vạch bằng nhau**
-
-Dấu $=$ được in lần đầu năm 1557, trong cuốn *The Whetstone of Witte* của Robert Recorde, một thầy thuốc và nhà toán học xứ Wales. Ông chọn "một cặp đường song song, hay hai đường sinh đôi cùng độ dài", vì "không có hai vật nào bằng nhau hơn thế". Hai vạch của ông dài hơn của ta bây giờ, và chúng không thắng ngay. Theo những gì ta biết, mãi đến năm 1618 dấu ấy mới lại xuất hiện trên một trang in.
-
-*Nguồn: "Robert Recorde", MacTutor; J. Miller, "Earliest Uses of Symbols of Relation".*
-:::
-
-::: card
-**Có thật đấy · Quả cân trong hầm**
-
-Suốt hơn một thế kỷ, có một vật nặng đúng một ki-lô-gam, vì nó nặng bao nhiêu thì một ki-lô-gam là bấy nhiêu. Đó là một khối trụ nhỏ được đánh bóng, làm bằng platin và iridi, đúc năm 1879. Nó nằm trong một căn hầm gần Paris, sau ba lần khóa, và có biệt danh là *Le Grand K*. Mọi quả cân trên thế giới đều phải so với nó, hoặc với bản sao của một bản sao. Tháng 11 năm 2018, các nước bỏ phiếu cho nó nghỉ. Bây giờ ki-lô-gam dựa vào một hằng số của tự nhiên.
+**Quả cân trong hầm.** Suốt hơn một trăm năm, trên đời có một vật nặng đúng một ki-lô-gam, vì người ta định nghĩa ki-lô-gam chính là khối lượng của vật ấy. Đó là một khối trụ nhỏ, nhẵn bóng, bằng platin và iridi, đúc năm 1879, cất trong một căn hầm ba lần khóa ở ngoại ô Paris. Người ta gọi nó là *Le Grand K*, nghĩa là K Lớn. Mọi quả cân khác đều phải so với nó. Tháng 11 năm 2018, giới khoa học quốc tế biểu quyết định nghĩa lại ki-lô-gam mà không cần đến nó nữa. Trước ngày ấy, chiếc cân nào cũng trả lời cho cùng một ẩn số: vật này nặng gấp mấy lần K Lớn?
 
 *Nguồn: "Kilogram: Introduction", National Institute of Standards and Technology.*
-:::
 
-::: links
-**Truyện sau:** 2.2, *Vị thám tử thích loại trừ*, nơi ba nghi phạm đều nói thật mà chẳng ai hiểu họ nói gì.
+**Hai vạch cho chữ "bằng".** Dấu $=$ được in lần đầu năm 1557, trong cuốn *The Whetstone of Witte* của Robert Recorde. Ông chọn hai đoạn thẳng song song dài bằng nhau, vì theo ông, không có hai vật nào bằng nhau hơn thế. Hai vạch của ông dài hơn dấu bằng ngày nay. Mãi đến năm 1618, dấu ấy mới lại xuất hiện trên sách in. Trong Hình 7, hai đường song song cho biết hệ vô nghiệm. Còn trong mỗi phương trình của truyện này, hai vạch song song cho biết hai bên nặng như nhau.
 
-**Quay lại:** 1.3, *Ba ngọn đèn kỳ diệu*. Ở đó bạn hỏi từ vài mũi tên thì làm ra được những gì. Ở đây bạn đã biết mình muốn gì, và hỏi mỗi mũi tên cần bao nhiêu.
-
-**Bưu thiếp từ ga S11** (Biểu thức và phương trình): *"Ông Edmund thân mến, chúng tôi bán những chiếc hộp kín, trên nắp có một chữ cái. Ông bây giờ có hai chữ cái, vậy ông cần hai chiếc cân. Chiếc thứ ba chúng tôi cũng có, nhưng nó chỉ biết nhắc lại. Edmund & Sons, chi nhánh Hộp Kín."*
-
-**Bưu thiếp từ ga S14** (Hàm số bậc nhất): *"Oliver thân mến, đường phố ở đây đều thẳng, và hai đường bất kỳ gặp nhau đúng một lần, trừ khi chúng song song. Chuyện đó thì chúng tôi không nói trước mặt khách. Edmund & Sons, chi nhánh Con Dốc Dài."*
-
-**Trong Math3 Handbook:** A1, mục 2.1, định nghĩa `def:linear-system` và ví dụ `ex:matrix-vector`.
-:::
+*Nguồn: J. Miller, "Earliest Uses of Symbols of Relation", MacTutor.*

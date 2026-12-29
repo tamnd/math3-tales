@@ -1,249 +1,200 @@
 ---
 title: Two Ways to See One Secret
+form: 2
 ---
 
-::: riddle
-| I have no key, and still I pass the door.
-| I have no weight, and still I tip the scale.
-| You moved the sacks, so I came in once more.
-| I smell of summer, and I leave no trail.
+Mr Edmund weighed everything twice. He weighed the tea twice and the cinnamon twice, and once, when nothing else was left in the shop, he had weighed the cat twice, and it had upset him for a week that the cat had been heavier the second time. His shop stood at the corner of the square, under a wooden sign that said *Edmund & Sons. Spices, tea and goods from afar.* Nobody had ever seen the sons.
 
-*Chapter 2. The Door behind the Sacks*
+On this particular morning he sat on the floor between his sacks, and his moustache hung down on both sides like a pair of scales with nothing in either pan. He had lost the notebook with the weight of everything. He could not weigh the sacks again, because all his iron weights were away at the smith's to be repaired, and a pair of scales without weights can only shrug. The ship came for the sacks at noon, and the captain wanted to know how heavy one sack of tea was, and one sack of cinnamon.
+
+All that Mr Edmund had left was a slip of paper from the evening before, with two weighings on it. He gave it to Professor Abel, and the professor, who never kept a riddle to himself, gave it to Alice and Oliver.
+
+| Weighing | On the scales | Weight |
+|---|---|---:|
+| First | 1 sack of tea and 1 sack of cinnamon | 10 kg |
+| Second | 2 sacks of tea and 1 sack of cinnamon | 16 kg |
+
+All the sacks of tea have the same weight, and so do all the sacks of cinnamon. How heavy is one sack of each?
+
+![Figure 1. The two weighings. T is a sack of tea, and C is a sack of cinnamon.](figs/01-en.svg)
+
+## A guess must please both weighings
+
+Oliver read the first line and stopped there, because he thought that he had finished. There were two sacks, and there were ten kilograms. He had been brought up to share fairly, so he gave five to each. It fitted perfectly. Then Alice made him read the second line: two sacks of tea and one of cinnamon would be $5+5+5=15$ kilograms, and the slip said $16$.
+
+To speak about a number that we do not know yet, we give it a letter. Let $x$ be the kilograms in one sack of tea, and let $y$ be the kilograms in one sack of cinnamon. Such a letter is called an **unknown**. Now each weighing becomes an equation:
+
+$$\begin{aligned}x+y&=10\\2x+y&=16\end{aligned}$$
+
+Several equations that must hold at the same time are called a **system**. A **solution** is a pair of numbers that makes all of them true. Alice tested five pairs.
+
+| Tea $x$ | Cinnamon $y$ | First weighing, must be 10 | Second weighing, must be 16 | Solution? |
+|---:|---:|---:|---:|---|
+| 5 | 5 | 10 | 15 | no |
+| 7 | 3 | 10 | 17 | no |
+| 7 | 2 | 9 | 16 | no |
+| 8 | 0 | 8 | 16 | no |
+| 6 | 4 | 10 | 16 | yes |
+
+Look at the column of the first weighing. Three different pairs fit it, and there are many more. One equation alone lets in a whole crowd of guesses. The second equation sends most of them home.
+
+Perhaps you have seen the answer already: the second weighing has one sack of tea more than the first, and it is $6$ kilograms heavier. That is a good trick, and the next tale makes a method out of it. But is $(6,4)$ the only solution, or only the first one that we met? A list of guesses cannot say. The professor took a piece of chalk and led everybody out into the yard.
+
+## The picture of the rows
+
+The yard behind the shop was paved with square stones. The professor drew two chalk lines as axes. A step to the right meant one kilogram more in the sack of tea, and a step up meant one kilogram more in the sack of cinnamon. So every place in the yard was a guess. Five steps to the right and five steps up stood the guess of Oliver.
+
+Then he gave the children two rules. Oliver was allowed to stand only where the first weighing was right, where $x+y=10$. Alice was allowed to stand only where the second weighing was right, where $2x+y=16$.
+
+Oliver soon noticed how he had to walk. If he took one step to the right, the tea became $1$ kilogram heavier, so the cinnamon had to become $1$ kilogram lighter, and he had to take one step down. It was the same everywhere, so all his places lay on one straight line. He could also stop between the stones, for example at $6.5$ and $3.5$.
+
+![Figure 2. All the places where the first weighing is right. One step to the right always costs one step down.](figs/02-en.svg)
+
+Alice had two sacks of tea in her weighing. When she took one step to the right, both became heavier, so she had to go down two steps. Her places lay on a straight line too, but a steeper one.
+
+They walked towards each other, and both looked only at the chalk, as careful people do. There was a bump. Mr Edmund heard it from the shop, and from sheer habit he would have liked to hear it a second time.
+
+![Figure 3. The row picture. The only place where both children may stand is the crossing, 6 for tea and 4 for cinnamon.](figs/03-en.svg)
+
+::: {.verse}
+**The Meeting in the Yard**
+
+| He only stood where ten was right,
+|     She only where sixteen.
+| They kept their eyes upon the chalk
+|     And never looked between.
+|
+| One step across, one step straight down,
+|     Went Oliver with care.
+| One step across and two steps down,
+|     Came Alice. Who was there?
+|
+| "Excuse me, this is mine!" said he.
+|     "It's also mine," said she.
+| And so they found, with two sore heads,
+|     Where both of them could be.
 :::
 
-::: sofar
-**The story so far.** The cat Euclid has spent a week in a locked garden on the far bank. On Saturday at noon it began to rain, and the river was shut for all small boats until the last day of summer. On the same evening the cat was at home, as dry as a biscuit, with the petal of an iris on his back. Nobody had rowed.
+This is the **row picture**. Each equation is one row of the system, and it draws one line. A solution is a point that lies on both lines. And now we know what the list of guesses could not say. Two straight lines in different directions cross in exactly one point, so there is exactly one solution: tea $6$ kilograms, cinnamon $4$ kilograms.
+
+## The picture of the columns
+
+The professor wiped the yard clean and asked another question. It was no longer "Which guesses does this weighing allow?" It was "What does one kilogram of tea do?"
+
+Suppose that every sack of tea becomes $1$ kilogram heavier. The first weighing has one sack of tea, so it goes up by $1$. The second weighing has two sacks of tea, so it goes up by $2$. We can write this as an arrow, $1$ to the right and $2$ up. In the same way, one kilogram more in every sack of cinnamon adds $1$ to both weighings, and this is the arrow $1$ to the right and $1$ up.
+
+The yard has a new meaning now, and we must not mix it up with the old one. A step to the right is a kilogram on the scales in the first weighing. A step up is a kilogram in the second weighing. The place that we want to reach is $10$ to the right and $16$ up. How many tea arrows and how many cinnamon arrows take us there?
+
+$$x\begin{pmatrix}1\\2\end{pmatrix}+y\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}10\\16\end{pmatrix}$$
+
+![Figure 4. One kilogram of tea, one kilogram of cinnamon, and the target.](figs/04-en.svg)
+
+Alice walked it. Six tea arrows took her to $(6,12)$, and four cinnamon arrows took her from there to $(10,16)$. With another number of arrows she would have ended somewhere else.
+
+![Figure 5. The column picture. Six arrows of tea and four arrows of cinnamon end exactly at the target.](figs/05-en.svg)
+
+This is the **column picture**. It works because every kilogram does the same as the one before it: the sixth kilogram of tea adds the same arrow as the first. A sum of multiples of arrows like this one is called a **linear combination** of the arrows.
+
+| | Row picture | Column picture |
+|---|---|---|
+| What we draw | One line for each weighing | One arrow for each kind of sack |
+| A step to the right means | 1 kg more in a sack of tea | 1 kg more in the first weighing |
+| A step up means | 1 kg more in a sack of cinnamon | 1 kg more in the second weighing |
+| The solution is | The point where the lines cross | How many of each arrow we use |
+
+## One table for both
+
+Take the words away from the slip, and keep only the numbers of the sacks. What remains is a small table, a **matrix**. Each row is a weighing, and each column is a kind of sack.
+
+![Figure 6. The matrix A, read in two ways. Along a row we get an equation. Down a column we get an arrow.](figs/06-en.svg)
+
+We write the whole system as $A\mathbf x=\mathbf b$. Here $A$ is the table of the numbers of sacks, $\mathbf x$ is the pair of unknowns, and $\mathbf b$ is the pair of results from the scales. The short line means both pictures at the same time. If you read $A$ by rows, you get the two equations. If you read it by columns, you get the walk with the arrows.
+
+## When the lines do not cross
+
+Mr Edmund was so pleased that he made a rule on the spot: two kinds of sacks, two weighings, one answer. The professor shook his head and changed the second weighing. This time there were $2$ sacks of tea and $2$ sacks of cinnamon.
+
+Now the line of Alice goes down one step for each step to the right, just as the line of Oliver does. If the scales show $20$ kilograms, the two lines are the same line, and every place on it is a solution. If the scales show $21$ kilograms, the lines run side by side and never meet, and there is no solution. One of the weighings must be wrong.
+
+The column picture shows the same trouble in its own way. The arrow of the tea is $(1,2)$, and the arrow of the cinnamon is $(1,2)$ too. Whoever has only these two arrows can never leave one straight street. The target $(10,20)$ lies on that street, and many walks go there. The target $(10,21)$ lies beside it, and no walk ever reaches it.
+
+![Figure 7. One solution, no solution, or infinitely many. Above are the rows, and below are the columns.](figs/07-en.svg)
+
+So the number of weighings does not decide. What decides is whether the second weighing says something new, and whether it contradicts the first one. Tale 2.4 will look at this closely.
+
+## More sacks, and what "linear" means
+
+With three kinds of sacks there are three unknowns, and a guess is a point in space. An equation is then no longer a line but a **plane**, a flat surface without an end. Look into a corner of the room. Two walls meet in an edge, and the floor cuts the edge in one point. Three planes usually do the same, and then they have one common point.
+
+![Figure 8. Three planes and their common point, as in the corner of a room.](figs/08-en.svg)
+
+With a hundred unknowns nobody can draw a picture, but the words stay the same: a solution fits all the rows, and it says how much of each column to take. A scanner in a hospital uses thousands of unknowns. It sends thin rays through the body, and after a calculation each ray gives one total for all the small cubes on its way. Each ray is a weighing, and each small cube is a sack.
+
+All this needs equations of one kind. In a **linear** equation, each unknown is only multiplied by a fixed number, and the results are added. So $3x-2y=5$ is linear. The equations $xy=24$ and $x^2+y=10$ and $\sin x+y=1$ are not. Their pictures are curves, and a curve can meet a line in two points and not in one: $xy=24$ meets the line of Oliver at $(4,6)$ and again at $(6,4)$.
+
+## The road so far
+
+![Figure 9. From the slip of paper to the answer, by two ways.](figs/09-en.svg)
+
+The ship left at noon with the right weights in its papers. Mr Edmund began a new notebook, and he wrote every number in it twice.
+
+::: {.verse}
+**Across and Down**
+
+| Each row draws one straight line of chalk,
+| Where every guess that fits may walk.
+| And where the lines cross, there you'll find
+| The guess that fits both rows combined.
+| Each column is a step to take:
+| How many of each kind will make
+| The walk that ends, no less, no more,
+| Exactly at the target's door?
+| One table holds them both, you see:
+| Read it across, or down. They agree.
 :::
 
-On Monday morning Edmund put his price book on the professor's breakfast table, and it ran out over the butter.
-
-It was a thick book, and it had held the weight and the price of everything in his shop. The rain of Saturday had come through the roof. In the whole shop there was one shelf with one book on it, and that was where it came through. Now the pages were blue from edge to edge, as pretty as a sky, and there was not one number left on them.
-
-"Twenty years," said Edmund. "I have the numbers. They're in the bucket."
-
-## Nothing weighs the same twice
-
-Edmund keeps the shop on the corner of the square. Over the door hangs an oak board with a pair of scales cut into it, and under the scales one can read: *Edmund & Sons. Spices, tea and goods from far away.* He weighs everything twice before he sells it. If the two results do not agree, he weighs it a third time and is unhappy until the evening.
-
-"Then weigh it all again," said Oliver.
-
-"Watch," said Edmund.
-
-Three pairs of scales hung from the beam of the shop, large ones, with pans that floated a hand above the floor. He laid a sack of beans on one side and put iron weights on the other until the two pans were level. Then they all stood round it and held their breath.
-
-For a moment nothing happened. Then, with nobody near it, the pan with the beans rose a little, like the chest of somebody who sleeps. It sank, and it rose again.
-
-"Nine kilograms and a bit," said Edmund. "Before breakfast it was nine less a bit. It's been like that since Saturday night, with all three of them. It's the weights. They got wet, and iron drinks." He lowered his voice. "On Saturday at noon is the market. The whole valley comes. Each thing must have its ticket, with its right weight and its right price, and without tickets there is no market."
-
-The professor bent down, looked at the pan from below and said "Hm".
-
-Alice was not looking at the scales. On the wall there was a nail, and on the nail there was a bundle of slips of paper. They were wet too, but there was writing on them.
-
-"Pencil doesn't run," she said.
-
-They were the notes from the goods station, where every delivery is weighed before it goes on the cart. Unhappily the people at the station do not weigh the sacks one by one. They put everything on the big platform together and write down what it says. Alice laid the first two slips on the counter.
-
-*1 sack of tea, 1 sack of cinnamon. Together 10 kilograms.*
-
-*2 sacks of tea, 1 sack of cinnamon. Together 16 kilograms.*
-
-"And all the sacks of one sort weigh the same," said Edmund. "On that I'd bet my moustache."
-
-![Figure 1. The shop on Monday morning. The ink of the price book is in the bucket.](figs/1-shop.svg)
-
-"Five and five," said Oliver.
-
-Edmund took a pencil and a ticket at once.
-
-"Then the second one would be fifteen," said Alice. "It says sixteen."
-
-Oliver looked at the slips again, first at one and then at the other. The second delivery was the first one with one more sack of tea in it. "Six!" he said. "The tea is six! And then..."
-
-"Four for the cinnamon," said Alice.
-
-Edmund tried it out. Six and four make ten. Six and six and four make sixteen. He tried it out a second time, because he is Edmund, and then he embraced a sack.
-
-"There are forty more slips on that nail," he said, "and some of them are nasty. I'll do them tonight, if one of you shows me how it goes. Draw it for me. A clear drawing, that I can hang on the wall." He looked round. "*One* drawing. I have only one nail."
-
-## Two streets and two arrows
-
-He spread a sheet of wrapping paper over the counter and copied the slips on it in large figures, without the words:
-
-$$\begin{array}{cc|c}1&1&10\\2&1&16\end{array}$$
-
-Oliver leaned on the long side of the counter. Alice sat on the short side, on a barrel, because the long side was full of Oliver.
-
-Oliver read what lay in front of him, one line after the other. The first line was a rule. Whatever the tea weighs and whatever the cinnamon weighs, together it must be ten. He drew the weight of the tea to the right and the weight of the cinnamon upwards. Ten and nought was allowed. Nine and one was allowed, and so was five and five. When he had marked enough of them, they lay in a row, like the lamps along a street. The second line was another rule, and it made another street, a steeper one: eight and nought, seven and two, five and six.
-
-"If you obey the first note, you live in the first street," he said. "If you obey the second one, you live in the second. And we want somebody who obeys them both." He put a fat dot on the only corner where the two streets met. It was six to the right and four up.
-
-![Figure 2. Oliver's drawing. Each note is a street, and only one point lies in both.](figs/2-streets.svg)
-
-Alice could not read the lines at all. From where she sat they stood on end. What *she* had in front of her were the columns. There was a one with a two behind it, and then a one with a one, and then a ten with a sixteen.
-
-"One and two," she murmured. "That's all tea."
-
-She thought about it for a while. If each sack of tea weighed one kilogram more, the first note would grow by one and the second note by two. If each sack of cinnamon weighed one kilogram more, both notes would grow by one. So the tea was an arrow, one to the right and two up, and the cinnamon was an arrow, one to the right and one up. And somebody was standing at nought and wanted to get to ten and sixteen.
-
-She had walked like that all through the last week. She took six steps of tea, one behind the other, and four steps of cinnamon at the end of them, and she arrived.
-
-![Figure 3. Alice's drawing. Each sort is an arrow. Six of the first and four of the second lead to the goal.](figs/3-arrows.svg)
-
-Then each of them turned the drawing round, so that the other could admire it.
-
-"What's that supposed to be?" asked Oliver. "Where are the streets?"
-
-"Where are the arrows?" asked Alice. "And where is the sixteen? There's no sixteen in it anywhere."
-
-"There's no six in yours!"
-
-"You must count the steps."
-
-Edmund stood between them with a drawing in each hand and looked from one to the other. In the one the answer was a corner, six to the right and four up. In the other it was a walk, and it ended at ten and sixteen, where in the first one there was nothing at all.
-
-"So which one is right?" he asked. "I have only the one nail."
-
-Can they both be right? Take Oliver's first guess, five and five, and find it in each of the two drawings. Try it before you read on.
-
-::: {.play #two-pictures}
-![](figs/play-still.svg)
-
-**One pair of weights, two drawings.** Move the two sliders. On the left your pair of weights is a point, and on the right it is a walk. Find the weights for each delivery. In the last one a sack has fallen on the left drawing. On paper, draw both pictures on squared paper, put a finger on a point in the first one, and let somebody else walk it in the second.
-:::
-
-"Say something wrong," said Alice.
-
-"Why?"
-
-"Because then one can see more."
-
-"Five and five," said Oliver. He was not proud of it. He put his finger on five and five. It lay in the first street, and beside the second one.
-
-Alice made five steps of tea and five of cinnamon. "Ten and fifteen," she said. She was standing exactly under the goal, one step too low. "The first number is right, and the second one isn't."
-
-They looked at each other.
-
-"Seven and two," said Oliver quickly, and he put his finger there. "Now I'm in the second street, and not in the first."
-
-"Nine and sixteen. The second number is right." Alice forgot to be offended. "Whenever you are in a street, one of my numbers is right. In your first street it's always the first number, and in your second street it's the second. And at your corner..."
-
-"...they're both right," said Oliver. "You arrive when I'm at the corner. It's the same thing! I only look at the notes, and you look at the sorts."
-
-"I like mine better," said Alice.
-
-"So do I," said Oliver. "Mine, I mean."
-
-"That was a system of linear equations," said the professor, who had been holding the bucket all this time. "The one drawing is called its row picture, and the other one is called its column picture. People have written thick books in which they use the one or the other, and only a few of them say that they have changed over in the middle."
-
-Edmund did not listen. He laid the two sheets back to back, made one hole through both of them and hung them on a string from his only nail. And there they turned, slowly, first the streets and then the arrows and then the streets again, although all the windows were shut.
-
-## Behind the sacks
-
-"Where's Euclid?" asked Alice.
-
-He had come with them. One could still see his feet on the floor, in blue. The trail went once round the bucket, past the scales, and between the big sacks at the back of the shop. On Saturday night Edmund had pulled them away from the wall to save them from the rain, and now there was a passage behind them, just wide enough for a cat or for Alice.
-
-Euclid was sitting at the end of it with his paws together. He was not looking at a mouse. He was looking at a door.
-
-It was not higher than Alice's shoulder. It was made of dark wood, and it had no handle. It had nothing but a keyhole. The keyhole was round, and around it somebody had cut a star.
-
-"Oh, that," said Edmund, when they had all squeezed in. "That was here before the shop. My great-grandfather put the sacks in front of it, and there they stayed. I've mended a thousand locks, and my father mended two thousand, and neither of us has ever opened this one. There's no key that is round." He wiped the star with his sleeve, as one wipes the nose of a child. "I don't even know what's behind it. Outside, on that side, there's only the hill."
-
-![Figure 4. The small door behind the sacks. Euclid has found it, or it has found him.](figs/4-door.svg)
-
-It smelled of pepper there, and of coffee and old rope. But Alice lifted her nose, and then Oliver did.
-
-"Irises," said Oliver. "That's the cat. He brought a petal home on Saturday."
-
-Alice opened her notebook. The petal lay between two pages, where she had pressed it, as thin and brown as onion skin. She held it under Oliver's nose. It did not smell of anything any more.
-
-They looked at the cat, and the cat looked at the door. His whiskers trembled.
+Under the slip lay another one, and this one had three kinds of sacks on it. A drawing in space is a poor tool for reading off a number, and a drawing with four kinds of sacks does not exist. Is there a way to the answer that needs no picture at all?
 
 ## The mathematical secret
 
-A **linear equation** in the unknowns $x$ and $y$ says that a number times $x$ plus a number times $y$ is a given number. Several of them that must hold at the same time are a **system of linear equations**. A **solution** is a choice of numbers that obeys all of them. You can read one system in two directions:
+> A **system of $m$ linear equations** in the unknowns $x_1,\dots,x_n$ is
+>
+> $$a_{i1}x_1+a_{i2}x_2+\cdots+a_{in}x_n=b_i\qquad(i=1,\dots,m).$$
+>
+> **Matrix form:** $A\mathbf x=\mathbf b$. The matrix $A$ has the number $a_{ij}$ in row $i$ and column $j$.
+>
+> **Row picture:** if $n=2$ and the coefficients of a row are not all $0$, the row is a line. If $n=3$, it is a plane. A solution is a point that lies on all of them.
+>
+> **Column picture:** $x_1\mathbf a_1+x_2\mathbf a_2+\cdots+x_n\mathbf a_n=\mathbf b$, where $\mathbf a_j$ is column $j$ of $A$. The system has a solution exactly when $\mathbf b$ is a linear combination of the columns.
 
-$$\left.\begin{array}{r}x+y=10\\2x+y=16\end{array}\right\}\qquad\Longleftrightarrow\qquad x\begin{pmatrix}1\\2\end{pmatrix}+y\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}10\\16\end{pmatrix}$$
+The number $a_{ij}$ has two small numbers at its foot. The first one says which equation, and the second one says which unknown. In the slip, $a_{21}=2$: in the second weighing there are two sacks of the first kind.
 
-| | The row picture | The column picture |
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| You read | Across, one equation at a time | Down, one unknown at a time |
-| An equation is | A line | One coordinate of the arrows |
-| An unknown is | A direction on the paper | A number of steps along an arrow |
-| You ask | Which point lies on all the lines? | How much of each arrow takes me to the goal? |
-| The solution is | The place where they meet | The recipe of the walk |
+| System and solution | A guess that pleases both weighings | Say many facts at the same time |
+| Row picture | Two chalk lines and a bump | See if there is an answer, and how many |
+| Column picture | Six steps of tea, four steps of cinnamon | See which results can be reached at all |
+| Matrix form | One table, read across or down | Write a large system in a short way |
+| Linear | Every kilogram adds the same arrow | Know when lines and arrows may be used |
 
-The second question is the question from the attic with the lamps. Is the goal a linear combination of the columns, and with which numbers? So a system has a solution exactly when its right-hand side lies in the span of its columns.
+## Think about it
 
-With three unknowns, each equation is a plane in space, and three planes are hard to draw and harder to see. The columns stay what they were, some arrows and a goal. That is why Alice's picture will come back often in this volume. Oliver's picture comes back whenever somebody has a list of conditions and wants to know whether anything obeys them all. It may be the currents in a circuit, the timetable of a school or the food of an astronaut.
+1. Mr Edmund finds out that the first weighing was $11$ kilograms and not $10$. Which of the two lines in Figure 3 moves? Does the weight of the tea change, or of the cinnamon, or of both?
+2. In the column picture, Alice first walks all the cinnamon arrows and then all the tea arrows. Does she still arrive?
+3. A third weighing, $2$ sacks of tea and $3$ sacks of cinnamon, shows $25$ kilograms. What does the row picture look like now?
 
-## Try it at home: two forks and a spoon
-
-You need a kitchen scale and some forks and spoons of one set. Weigh one fork and one spoon together. Then weigh two forks and one spoon together. Write down the two numbers, and do not put a fork alone on the scale, even if it looks at you. Now calculate how much one fork weighs and how much one spoon weighs, and make both drawings.
-
-Then you may weigh them alone. Were you right? If you are wrong by a gram or two, it is not your fault. Think about where the grams have gone, and keep the answer until the end of this week.
-
-## Puzzles
-
-1. In a yard there are hens and rabbits, seven heads and twenty-two legs. How many of each are there? What are the two arrows and the goal in Alice's picture?
-2. Two numbers have the sum 15 and the difference 3. Find them with two streets. In which directions do the arrows of the column picture point?
-3. Edmund finds a third slip: *1 sack of tea, 2 sacks of cinnamon. Together 15 kilograms.* What does it look like in Oliver's drawing? What happens to Alice's arrows?
-
-::: answers
-**1.** Three hens and four rabbits. A hen is the arrow $(1,2)$, one head and two legs. A rabbit is $(1,4)$. The goal is $(7,22)$. **2.** The numbers are 9 and 6. The first arrow is $(1,1)$ and points up to the right. The second one is $(1,-1)$, because the second number makes the difference smaller, and it points down to the right. **3.** A third street, and it misses the corner, because $6+2\cdot 4=14$ and not 15. So nobody lives in all the three streets. Each of Alice's arrows gets a third number, $(1,2,1)$ and $(1,1,2)$. The two of them make a flat sheet in space, and the goal $(10,16,15)$ is not in it. One of the slips must be wrong.
+::: {.answers}
+**Answers.** 1. Only the line of Oliver moves, one step up. The crossing slides along the line of Alice to $(5,6)$, so both weights change, although only one number was wrong. 2. Yes. She passes other places, but the sum of the arrows is the same in any order. 3. The third line does not go through $(6,4)$, because $2\cdot6+3\cdot4=24$. So no point lies on all three lines, and the system has no solution. At least one weighing is wrong, but the system does not say which one.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No two sacks in the world weigh exactly the same. If you draw your streets with a pencil, they are as thick as a pencil, and then the corner is only near six and four. A line does not stop at the edge of the shop either. It goes on to a tea of twelve kilograms and a cinnamon of minus two, and the equation has nothing against it. That a sack cannot weigh less than nothing is something that you know and that the equation does not. There is a reason for the pan that breathes, but it is not that iron drinks. Wet iron gets heavier only by the water on it and by its rust, and it does not go up and down like a chest.
-
-## On the landing
-
-In the evening Oliver paid the first instalment of his month of washing-up. Alice dried, and Edmund's drawings were still going round in their heads.
-
-::: verse
-| Read across: each note's a street,
-| and what you want is where they meet.
-| Read down: each sort's an arrow too.
-| How much of each will take you through?
-:::
-
-"The petal didn't smell," said Alice. "And there's a hill behind that door."
-
-"And no key is round," said Oliver.
-
-The evening train came in. On most Mondays nobody gets out of it. Today somebody did. It was a tall man in a long grey coat, with a small box under his arm that was sealed with red wax on all six sides. He was reading while he walked, and he did not look up from his book until he stood in front of them. On the cover of the book there was a hat, a pipe and a drop of blood.
-
-"Good evening," he said. "I am looking for the shop of a certain Edmund. There has been a complaint. Somebody bought a pound of tea there on Saturday evening and another pound on Sunday, and the two pounds were not the same pound." He put his finger between the pages. "Don't tell me who did it. I'm only on page ninety."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Two lines that are equal**
-
-The sign $=$ was put into print in 1557 by Robert Recorde, a Welsh doctor and mathematician, in *The Whetstone of Witte*. He chose "a paire of parralles, or Gemowe lines of one lengthe", because "noe 2, thynges, can be moare equalle". Gemowe means twin. His twins were longer than ours, and they did not win at once. As far as we know, the sign was not printed again until 1618.
-
-*Source: "Robert Recorde", MacTutor; J. Miller, "Earliest Uses of Symbols of Relation".*
-:::
-
-::: card
-**It really happened · The weight in the vault**
-
-For more than a century there was one thing that weighed exactly one kilogram, because a kilogram was whatever it weighed. It was a small polished cylinder of platinum and iridium, cast in 1879. It lay in a vault near Paris behind three locks, and it had the nickname *Le Grand K*. All the weights of the world had to be compared with it, or with a copy of a copy. In November 2018 the countries voted to give it up. Now the kilogram rests on a constant of nature.
+**The weight in the vault.** For more than a hundred years, there was one thing in the world that weighed exactly one kilogram, because the kilogram was defined as the mass of this thing. It was a small polished cylinder of platinum and iridium, cast in 1879, and it was kept in a vault with three locks on the outskirts of Paris. Its nickname was *Le Grand K*, the Big K. All other weights depended on a comparison with it. In November 2018, the international scientific community voted to define the kilogram without it. Until then, every pair of scales gave an answer in the same unknown: how many times as heavy as the Big K?
 
 *Source: "Kilogram: Introduction", National Institute of Standards and Technology.*
-:::
 
-::: links
-**Next tale:** 2.2, *The Detective Who Liked to Eliminate*, where three suspects all tell the truth, and nobody can understand them.
+**Two lines for "equal".** The sign $=$ appeared in print for the first time in 1557, in *The Whetstone of Witte* by Robert Recorde. He chose two parallel lines of the same length, he wrote, "bicause noe 2, thynges, can be moare equalle". His lines were longer than ours. The sign did not appear in print again until 1618. In Figure 7, two parallel lines mean that a system has no solution. In every equation of this tale, they mean that the two sides weigh the same.
 
-**Look back:** 1.3, *The Three Lamps*. There you asked what you can make from some arrows. Here you know what you want, and you ask how much of each.
-
-**A postcard from the station S11** (Expressions and Equations): *"Dear Edmund, we sell closed boxes with one letter on the lid. You have two letters now. Then you need two pairs of scales. We can offer you a third pair, but it only repeats things. Edmund & Sons, Closed Box Branch."*
-
-**A postcard from the station S14** (Linear Functions): *"Dear Oliver, all our streets are straight, and any two of them meet once, unless they are parallel. About that we do not speak in front of customers. Edmund & Sons, Long Ramp Branch."*
-
-**In the Math3 Handbook:** A1, section 2.1, definition `def:linear-system` and example `ex:matrix-vector`.
-:::
+*Source: J. Miller, "Earliest Uses of Symbols of Relation", MacTutor.*
