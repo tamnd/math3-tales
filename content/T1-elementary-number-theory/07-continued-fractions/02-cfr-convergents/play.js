@@ -6,7 +6,7 @@ Tales.start('cellar-stairs', (box, lang) => {
   const say = el('p', { class: 'say', 'aria-live': 'polite' }), miss = el('p', { 'aria-live': 'polite' });
   const btn = (label, f, name) => { const q = el('button', { type: 'button', onclick: f }, label); if (name) q.setAttribute('aria-label', name); return q; };
   const rows = () => { let p = [1, a[0]], q = [0, 1]; const out = [[a[0], 1]]; for (const k of a.slice(1)) { p = [p[1], k * p[1] + p[0]]; q = [q[1], k * q[1] + q[0]]; out.push([p[1], q[1]]); } return out; };
-  const minus = el('div', { class: 'row' }), plus = el('div', { class: 'row' });
+  const five = { style: 'display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:0 1.4%' }, minus = el('div', five), plus = el('div', five);
   function set(i, d) { if (a[i] + d < 1 || a[i] + d > 12) return; a[i] += d; tried++; draw(); }
   function draw() {
     const f = rows(), n = a.length, w = 350 / 5, kids = [];
