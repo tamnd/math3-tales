@@ -633,10 +633,13 @@ def chrome():
     sys.exit("tales: Chrome is not installed. Set CHROME to its path.")
 
 
-def plays(_):
+def plays(args):
     """Open each page of the web edition without a window. A play that starts marks its box with data-ready."""
     browser, bad = chrome(), 0
     pages = sorted((BUILD / "web").glob("??/*/*.html"))
+    if args.names:  # "A1" is a volume, "A1/09" is a chapter, "A1/09-02" is a tale
+        starts = tuple(n.lower() + ("" if "/" in n else "/") for n in args.names)
+        pages = [p for p in pages if f"{p.parent.name}/{p.stem}".lower().startswith(starts)]
     turn = (Path(tempfile.gettempdir()) / "math3-tales-plays.lock").open("w")
     fcntl.flock(turn, fcntl.LOCK_EX)  # several checkouts on one computer take turns
 
@@ -645,8 +648,11 @@ def plays(_):
         flags = ("--headless=new", "--disable-gpu", "--no-first-run", "--virtual-time-budget=2000", "--window-size=360,800")
         dom = ""
         for _ in range(3):  # a busy computer can give an empty page
-            run = subprocess.run([browser, *flags, f"--user-data-dir={profile}", "--dump-dom", page.as_uri()],
-                                 capture_output=True, text=True, timeout=90, check=False)
+            try:
+                run = subprocess.run([browser, *flags, f"--user-data-dir={profile}", "--dump-dom", page.as_uri()],
+                                     capture_output=True, text=True, timeout=90, check=False)
+            except subprocess.TimeoutExpired:  # one slow page must not stop the check of all others
+                continue
             dom = run.stdout
             if 'class="play"' in dom:
                 break
@@ -756,7 +762,9 @@ def main():
     p.add_argument("--only", default="web,epub,pdf")
     p.add_argument("--version", default="draft")
     p.set_defaults(run=build)
-    sub.add_parser("plays").set_defaults(run=plays)
+    p = sub.add_parser("plays")
+    p.add_argument("names", nargs="*", help="A1 for a volume, A1/09 for a chapter, A1/09-02 for a tale; no name for all pages")
+    p.set_defaults(run=plays)
     p = sub.add_parser("notes")
     p.add_argument("--version", required=True)
     p.set_defaults(run=notes)
