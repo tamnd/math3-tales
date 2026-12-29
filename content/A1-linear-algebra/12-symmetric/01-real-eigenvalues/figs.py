@@ -63,9 +63,9 @@ for k, m in enumerate(MACH):
     if k: b += [line(ox - 104, oy, ox + 104, oy, BLUE, 2.6)] if k == 1 else [line(ox - 94, oy + 94, ox + 94, oy - 94, BLUE, 2.6)]
     if k: b += [line(ox - 100, oy - 100, ox + 100, oy + 100, RED, 2.6)]
     b += [f'<circle cx="{ox}" cy="{oy}" r="{U}" fill="none" stroke="{SOFT}" stroke-width="1.5"/>']
-    G = 1.55
+    G = 1.5537  # no end of an arrow falls on a half pixel, so each computer rounds in the same way
     for i in range(24):
-        t = radians(15 * i); x, y = cos(t), sin(t)
+        t = radians(15 * i); x, y = round(cos(t), 9), round(sin(t), 9)
         p, q = m[0][0] * x + m[0][1] * y, m[1][0] * x + m[1][1] * y
         if k and abs(x * q - y * p) < 1e-9:  # this arrow keeps its road
             b += [arrow(ox, oy, ox + U * G * p, oy - U * G * q, BLUE if i % 12 == (0 if k == 1 else 3) else RED, 4, 10)]
@@ -81,7 +81,7 @@ save('3-three-machines.svg', 708, 322, b, 'Three times twenty-four arrows. The f
 # ---- the still picture of the play
 b = [f'<rect x="14" y="14" width="252" height="252" fill="#fff" stroke="{SOFT}"/>', line(24, 256, 256, 24, BLUE, 3), line(24, 24, 256, 256, RED, 3), f'<path d="M152 128 L164 140 L152 152" fill="none" stroke="{INK}" stroke-width="2"/>']
 for i in range(24):
-    t = radians(15 * i); x, y = cos(t), sin(t); p, q = 1 * x + 3 * y, 3 * x + 1 * y
+    t = radians(15 * i); x, y = round(cos(t), 9), round(sin(t), 9); p, q = 1 * x + 3 * y, 3 * x + 1 * y
     b += [arrow(140, 140, 140 + 27 * p, 140 - 27 * q, '#8a8780', 1.3, 6)]
 for i in (0, 1):
     for j in (0, 1): b += [f'<rect x="{318+82*j}" y="{54+74*i}" width="66" height="58" rx="8" fill="#fff" stroke="{GOLD if i != j else INK}" stroke-width="2.4"/>', text(351 + 82 * j, 92 + 74 * i, '3' if i != j else '1', 28, GOLD if i != j else INK)]
