@@ -75,4 +75,4 @@ The Edmund of the Paving Branch is the Edmund of the shop in Chapters 1 to 5.
 | 6.3 | The car that stops at once; the book *Concrete Mathematics* and the notes in its margin |
 | 6.4 | A backup plan that is a tower of discs; a strip of paper folded twelve times |
 | 6.5 | What the golden ratio did not do; the 657 sunflowers |
-| 6.6 | Stones that sing; the 3x+1 question |
+| 6.6 | Stones that sing; the rule that has a formula after all |
