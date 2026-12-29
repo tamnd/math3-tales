@@ -80,10 +80,10 @@ The batons are a bill (1.1), a missing rule (1.2), a promise with a date (1.3), 
 
 - The marks are fractions, and the ferry has a shoe of iron that bites only at a mark.
 - The square on the rope to the landing has the area two. The children know from F1 that no fraction has the square two.
-- Twelve nails, eleven rules. The twelfth nail is bare until 1.8. The List of Wishes from F1 hangs beside the board from 1.2 on.
+- Twelve nails, eleven rules. The twelfth nail has no rule until 1.8. Fenoth hangs her cap on it. The List of Wishes from F1 hangs beside the board from 1.2 on.
 - The vase on the table of the ferry house is a jug for exactly five litres, from the gate in F1. On Saturday Fenoth gives it to the steamer, and there it is a flower vase as well.
-- The way of Monday was 162.01 metres out, with all the zigzag, and 141.42 metres back. Fenoth charges by the whole metre: 162 out and 141 back, together 303.
-- Cat steps are 25 centimetres. After 565 steps the cat is at 141.25 metres, and after 566 at 141.50. The tar lies from 71.10 to 71.40 metres, and step 285, at 71.25, goes into it.
+- The way of Monday was 162.01 metres out, with all the zigzag, and 141.42 metres back. Fenoth charges by the whole metre: 162 out and 141 back, together 303. Oliver pays with tar, one metre of rope for each metre.
+- Cat steps are 25 centimetres. After 565 steps the cat is at 141.25 metres, and after 566 at 141.50. The tar lies from 71.10 to 71.40 metres, because Oliver spills the pot there on Tuesday, and step 285, at 71.25, goes into it.
 - The new rope is ready on Saturday morning. The makers do not sell halves.
 - The professor says "I have taught it for forty years" once, in 1.1. He does not know the ferry, and he asks real questions here.
 - Nobody guesses in this chapter what 65,536 means. Alice writes it down.
