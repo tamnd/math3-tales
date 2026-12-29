@@ -68,7 +68,7 @@ The batons are a bell (2.1), the goat (2.2), the post (2.3), the salt that is go
 | --- | --- |
 | 2.1 | A ball without its skin, René Baire 1899 · To whom does the line belong, in football and in basketball |
 | 2.2 | The bell of a ship at anchor in fog · Lawrence Bragg, who listened for guns |
-| 2.3 | Maurice Fréchet, who forgot why he said "compact" · one more, see the tale |
+| 2.3 | Maurice Fréchet, who forgot why he said "compact" · The holes of Swiss cheese in the law, and a cheese that is blind |
 | 2.4 | A sentence of Cauchy that Genocchi and Peano put right in 1884 · Scott on tracks that stand up out of the snow |
 | 2.5 | The highest place of Connecticut is on a slope · one more, see the tale |
 | 2.6 | Two-Ocean Pass, where a trout can cross the mountains · The bridges for crabs on Christmas Island |
