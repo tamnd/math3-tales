@@ -1,91 +1,116 @@
-"""Every number of A1 9.3 that a reader can check."""
-from fractions import Fraction as F
-from itertools import combinations
+"""The numbers of A1 9.3: four baths, five bridges, and three ways to join six islands."""
+from math import sqrt
 
-MILL, GOAT, FORT, POST = range(4)
-ALL = [(MILL, GOAT), (MILL, FORT), (MILL, POST), (GOAT, POST), (FORT, POST)]
-WHOLE = [(MILL, FORT), (GOAT, POST)]
-HOSE = WHOLE + [(MILL, GOAT)]
-
-
-def laplace(pipes, n=4):
-    m = [[0]*n for _ in range(n)]
-    for i, j in pipes:
-        m[i][i] += 1; m[j][j] += 1; m[i][j] -= 1; m[j][i] -= 1
-    return m
+FOUR = (4, [(0, 1), (0, 2), (0, 3), (1, 3), (2, 3)])  # Anchor, Bell, Clover, Duck
+TRIANGLES = (6, [(0, 1), (0, 2), (1, 2), (3, 4), (3, 5), (4, 5)])
+LINE = (6, [(i, i + 1) for i in range(5)])
+JOINED = (6, [*TRIANGLES[1], (2, 3)])
+RING = (6, [(i, (i + 1) % 6) for i in range(6)])
+ALL = (6, [(i, j) for i in range(6) for j in range(i + 1, 6)])
+STEP = .1  # in one round this part of a difference goes over each bridge
 
 
-def times(m, u):
-    return tuple(sum(a*x for a, x in zip(r, u, strict=True)) for r in m)
+def adjacency(graph):
+    n, edges = graph
+    return [[int((i, j) in edges or (j, i) in edges) for j in range(n)] for i in range(n)]
 
 
-def hours(u, pipes, k=1):
-    """In an hour a tenth of the difference runs through each pipe."""
-    u = tuple(F(x) for x in u); m = laplace(pipes)
+def degree(graph):
+    return [sum(row) for row in adjacency(graph)]
+
+
+def laplacian(graph):
+    a, d = adjacency(graph), degree(graph)
+    return [[d[i] if i == j else -a[i][j] for j in range(len(d))] for i in range(len(d))]
+
+
+def incidence(graph):
+    """One row for each bridge, with 1 at its first end and -1 at its second."""
+    n, edges = graph
+    return [[(k == i) - (k == j) for k in range(n)] for i, j in edges]
+
+
+def apply(m, u):
+    return [sum(a * b for a, b in zip(row, u, strict=True)) for row in m]
+
+
+def rounds(graph, u, k, step=STEP):
+    m, out = laplacian(graph), [list(u)]
     for _ in range(k):
-        u = tuple(x-F(1, 10)*d for x, d in zip(u, times(m, u), strict=True))
-    return u
+        out.append([a - step * b for a, b in zip(out[-1], apply(m, out[-1]), strict=True)])
+    return out
 
 
-def unrest(u, pipes):
-    return sum((u[i]-u[j])**2 for i, j in pipes)
+def grumble(graph, u):
+    return [(u[i] - u[j]) ** 2 for i, j in graph[1]]
 
 
-L = laplace(ALL)
-assert L == [[3, -1, -1, -1], [-1, 2, 0, -1], [-1, 0, 2, -1], [-1, -1, -1, 3]]
-FULL = (80, 20, 20, 20)
-assert times(L, FULL) == (180, -60, -60, -60) and times(L, (1, 1, 1, 1)) == (0, 0, 0, 0)
-assert hours(FULL, ALL) == (62, 26, 26, 26) and sum(FULL) == 140 and 140/4 == 35
-assert unrest(FULL, ALL) == 10800 == sum(a*b for a, b in zip(FULL, times(L, FULL), strict=True))
-assert all(abs(x-35) < F(1, 100) for x in hours(FULL, ALL, 24))
-# with the broken bridges: Sunday at eight in the evening to Wednesday at nine are 61 hours
-assert 3*24-11 == 61
-rest = hours(FULL, WHOLE, 61)
-assert max(abs(x-y) for x, y in zip(rest, (50, 20, 50, 20), strict=True)) < F(1, 1000)
-assert unrest((50, 20, 50, 20), WHOLE) == 0 and unrest((50, 20, 50, 20), ALL) == 3*900
-# Goat and Post Island at 20 say nothing about the bridge between them
-assert hours(FULL, [(MILL, FORT)], 61) == hours(FULL, WHOLE, 61)
-# each other set of whole bridges that explains 50, 20, 50, 20 has Mill to Fort in it
-good = []
-for k in range(6):
-    for s in combinations(ALL, k):
-        if max(abs(x-y) for x, y in zip(hours(FULL, s, 400), (50, 20, 50, 20), strict=True)) < F(1, 100): good.append(set(s))
-assert good == [{(MILL, FORT)}, set(WHOLE)]
-# the hose from Mill to Goat Island, from one o'clock
-now = (50, 20, 50, 20)
-assert hours(now, HOSE) == (47, 23, 50, 20)
-assert [float(x) for x in hours(now, HOSE, 2)] == [44.9, 25.1, 49.7, 20.3]
-assert [round(float(x), 1) for x in hours(now, HOSE, 3)] == [43.4, 26.6, 49.2, 20.8]
-assert hours(now, [(MILL, FORT), (MILL, GOAT)], 70)[POST] == 20
-# Wednesday at one to Saturday at eleven are 70 hours
-assert 2*24+22 == 70 and max(abs(x-35) for x in hours(now, HOSE, 70)) < F(3, 10)
-# puzzle 1: the second hour of the whole network
-assert hours(FULL, ALL, 2) == (F(256, 5), F(148, 5), F(148, 5), F(148, 5))
-# puzzle 2: only one set of whole bridges brings 80, 20, 20, 20 to 40, 40, 40, 20
-fit = [s for k in range(6) for s in combinations(ALL, k) if max(abs(x-y) for x, y in zip(hours(FULL, s, 200), (40, 40, 40, 20), strict=True)) < F(1, 100)]
-assert fit == [((MILL, GOAT), (MILL, FORT))]
-# puzzle 4: five more marks everywhere change no flow
-assert times(L, tuple(x+5 for x in FULL)) == times(L, FULL)
-# Mill to Goat and Fort to Post are broken, and still all flags end at 35
-two = [(MILL, FORT), (MILL, POST), (GOAT, POST)]
-assert max(abs(x-35) for x in hours(FULL, two, 200)) < F(1, 100)
-# two pieces: the vectors that are constant on each piece give zero
-assert times(laplace(WHOLE), (1, 0, 1, 0)) == (0, 0, 0, 0) == times(laplace(WHOLE), (0, 1, 0, 1))
-# the play: 10, 20, 40 and 80 marks poured into the four tanks tell all pieces apart
-POUR = (10, 20, 40, 80)
+def eigen(m):
+    """Eigenvalues and eigenvectors of a symmetric matrix by Jacobi's turns, the smallest first."""
+    n = len(m)
+    a, v = [[float(x) for x in row] for row in m], [[float(i == j) for j in range(n)] for i in range(n)]
+    for _ in range(60):
+        for p in range(n):
+            for q in range(p + 1, n):
+                if abs(a[p][q]) < 1e-15:
+                    continue
+                th = (a[q][q] - a[p][p]) / (2 * a[p][q])
+                t = (1 if th >= 0 else -1) / (abs(th) + sqrt(th * th + 1))
+                c = 1 / sqrt(t * t + 1)
+                s = t * c
+                for k in range(n):
+                    a[k][p], a[k][q] = c * a[k][p] - s * a[k][q], s * a[k][p] + c * a[k][q]
+                for k in range(n):
+                    a[p][k], a[q][k] = c * a[p][k] - s * a[q][k], s * a[p][k] + c * a[q][k]
+                for k in range(n):
+                    v[k][p], v[k][q] = c * v[k][p] - s * v[k][q], s * v[k][p] + c * v[k][q]
+    order = sorted(range(n), key=lambda i: a[i][i])
+    return [a[i][i] for i in order], [[v[k][i] for k in range(n)] for i in order]
 
 
-def pieces(pipes):
-    who = list(range(4))
-    for _ in range(4):
-        for i, j in pipes: who[i] = who[j] = min(who[i], who[j])
-    return tuple(who)
+def second(graph):
+    return eigen(laplacian(graph))[0][1]
 
 
-seen = {}
-for k in range(6):
-    for s in combinations(ALL, k):
-        p = pieces(s)
-        ends = tuple(F(sum(POUR[j] for j in range(4) if p[j] == p[i]), sum(q == p[i] for q in p)) for i in range(4))
-        assert seen.setdefault(ends, p) == p
-print('fine', len(seen), 'ways to fall into pieces')
+def until(graph, limit=1):
+    """The rounds until the warmest and the coldest bath differ by less than one degree, when one bath starts at 80 and the others at 20."""
+    u, m, k = [80] + [20] * (graph[0] - 1), laplacian(graph), 0
+    while max(u) - min(u) >= limit:
+        u = [a - STEP * b for a, b in zip(u, apply(m, u), strict=True)]
+        k += 1
+        if k > 5000:
+            return None
+    return k
+
+
+START = [80, 20, 20, 20]
+SHOWN = (0, 1, 2, 5, 10)
+TABLE = [[round(v, 1) for v in rounds(FOUR, START, 10)[k]] for k in SHOWN]
+MAPS = [TRIANGLES, LINE, JOINED, RING, ALL]
+
+if __name__ == '__main__':
+    m = laplacian(FOUR)
+    assert degree(FOUR) == [3, 2, 2, 3] and m == [[3, -1, -1, -1], [-1, 2, 0, -1], [-1, 0, 2, -1], [-1, -1, -1, 3]]
+    assert apply(m, START) == [180, -60, -60, -60] and TABLE[1] == [62, 26, 26, 26]
+    assert TABLE == [[80, 20, 20, 20], [62, 26, 26, 26], [51.2, 29.6, 29.6, 29.6], [38.5, 33.8, 33.8, 33.8], [35.3, 34.9, 34.9, 34.9]]
+    assert all(abs(sum(u) - 140) < 1e-9 for u in rounds(FOUR, START, 10)) and sum(START) / 4 == 35
+    # one round is a stochastic matrix, if the step is not too large
+    one = [[(i == j) - STEP * m[i][j] for j in range(4)] for i in range(4)]
+    assert all(x >= 0 for row in one for x in row) and all(abs(sum(row[j] for row in one) - 1) < 1e-12 for j in range(4))
+    assert rounds(FOUR, START, 1, step=1)[1][0] == -100
+    # the bridges
+    assert grumble(FOUR, START) == [3600, 3600, 3600, 0, 0]
+    assert sum(grumble(FOUR, START)) == 10800 == sum(a * b for a, b in zip(START, apply(m, START), strict=True))
+    assert round(sum(grumble(FOUR, rounds(FOUR, START, 1)[1]))) == 3888
+    b = incidence(FOUR)
+    assert [[sum(r[i] * r[j] for r in b) for j in range(4)] for i in range(4)] == m
+    assert [round(x, 6) for x in eigen(m)[0]] == [0, 2, 4, 4]
+    # six islands
+    assert [len(g[1]) for g in MAPS] == [6, 5, 7, 6, 15]
+    assert [round(x, 6) for x in eigen(laplacian(TRIANGLES))[0]] == [0, 0, 3, 3, 3, 3]
+    assert [sum(abs(x) < 1e-9 for x in eigen(laplacian(g))[0]) for g in MAPS] == [2, 1, 1, 1, 1]
+    assert [round(abs(second(g)), 2) for g in MAPS] == [0, .27, .44, 1, 6] and [until(g) for g in MAPS] == [None, 134, 73, 36, 5]
+    assert abs(second(JOINED) - (5 - sqrt(17)) / 2) < 1e-9 and abs(second(LINE) - (2 - sqrt(3))) < 1e-9
+    weak = eigen(laplacian(JOINED))[1][1]
+    assert [round(abs(x), 2) for x in weak] == [.46, .46, .26, .26, .46, .46] and weak[0] * weak[1] > 0 > weak[2] * weak[3]
+    assert [round(x) for x in rounds(TRIANGLES, [80] + [20] * 5, 60)[-1]] == [40, 40, 40, 20, 20, 20]

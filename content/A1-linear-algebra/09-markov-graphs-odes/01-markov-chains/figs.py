@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         names=['Clock Square', 'Fountain Square', 'Book Square'], short=['Clock', 'Fountain', 'Book'], stay='stays', on='goes on',
         hour='hour {}', ends='The road ends in', door='the door', from_='from', to='to', sum='sum', y='chance of Clock Square', x='hours',
-        coins=['True coin', 'Two tails', 'Two heads'], start='start in', 
+        coins=['True coin', 'Two tails', 'Two heads'], start='start in',
         road=[('The coin', 'the rule of one hour'), ('Matrix P', 'columns add to 1'), ('Powers of P', 'k hours ahead'),
               ('A power without 0?', 'then the start is forgotten'), ('Steady state', 'out = in'), ('Where to wait', 'at the largest heap')],
         titles=['Three squares in a ring. From each square one half of the chance stays and one half goes on to the next',
@@ -25,7 +25,7 @@ TEXT = {
     'vi': dict(
         names=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], short=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], stay='ở lại', on='đi tiếp',
         hour='sau {} giờ', ends='Nhánh kết thúc ở', door='cửa quán', from_='từ', to='đến', sum='tổng', y='khả năng ở Đồng Hồ', x='số giờ',
-        coins=['Đồng xu thật', 'Hai mặt sấp', 'Hai mặt ngửa'], start='bắt đầu ở', 
+        coins=['Đồng xu thật', 'Hai mặt sấp', 'Hai mặt ngửa'], start='bắt đầu ở',
         road=[('Đồng xu', 'quy tắc của một giờ'), ('Ma trận P', 'mỗi cột có tổng 1'), ('Lũy thừa của P', 'nhìn trước k giờ'),
               ('Lũy thừa hết số 0?', 'nơi xuất phát bị quên'), ('Trạng thái dừng', 'ra = vào'), ('Chỗ đợi', 'nơi có đống to nhất')],
         titles=['Ba quảng trường nối thành vòng. Từ mỗi nơi, một nửa khả năng ở lại và một nửa sang nơi kế tiếp',

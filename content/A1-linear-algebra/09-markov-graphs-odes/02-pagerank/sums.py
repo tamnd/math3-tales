@@ -1,92 +1,86 @@
-"""Every number of A1 9.2 that a reader can check."""
+"""The numbers of A1 9.2: a poll in the city, a walk from door to door, and twenty marbles."""
 from fractions import Fraction as F
+from math import ceil, log
 
-VOTES = dict(edmund=['mayor'], nell=['mayor'], sorrel=['mayor'], clara=['mayor'], bookseller=['mayor'], thomas=['baker'], mayor=['rosamund'],
-             baker=['rosamund'], rosamund=['baker', 'magnus'], magnus=['boris'], boris=['magnus'])
-TOWN = list(VOTES)
-assert len(TOWN) == 11
-
-
-def hand_on(x, votes=VOTES):
-    """Each person shares out all that he holds among the people whom he has named."""
-    y = dict.fromkeys(votes, F(0))
-    for who, named in votes.items():
-        for q in named:
-            y[q] += x[who]/len(named)
-    return y
+ALPHA = F(17, 20)
+FOUR = {0: [1, 3], 1: [3], 2: [0], 3: [2]}  # Astronomer, Baker, Captain, Doctor: who names whom
+SISTERS = {0: [1, 3], 1: [3], 2: [0], 3: [2, 4], 4: [5], 5: [4]}  # the Doctor names a sister too, and the sisters name each other
+SILENT = {0: [1, 3], 1: [3], 2: [0], 3: []}
+COUSINS = {**FOUR, **{i: [1] for i in range(4, 16)}}  # twelve cousins name the Baker
 
 
-def with_coin(x, votes=VOTES, follow=F(1, 2)):
-    """A part goes by the votes. The rest goes into the hat, and the hat gives the same to everybody."""
-    y, hat = hand_on(x, votes), (1-follow)*sum(x.values())/len(votes)
-    return {p: follow*y[p]+hat for p in votes}
+def matrix(names, repair=True):
+    """Column j divides the rank of j between the persons that j names. A silent person names everybody, if repair is true."""
+    n = len(names)
+    m = [[F(0)] * n for _ in range(n)]
+    for j, out in names.items():
+        out = out or (range(n) if repair else [])
+        for i in out:
+            m[i][j] += F(1, len(out))
+    return m
 
 
-count = {p: sum(p in named for named in VOTES.values()) for p in TOWN}
-assert {p: n for p, n in count.items() if n} == dict(mayor=5, baker=2, rosamund=2, magnus=2, boris=1) and sum(count.values()) == 12
-# the rounds with the strips of paper
-x = dict.fromkeys(TOWN, F(1)); rounds = []
-for _ in range(60):
-    x = hand_on(x); rounds.append({p: v for p, v in x.items() if v})
-    assert sum(x.values()) == 11
-assert rounds[0] == dict(mayor=5, baker=F(3, 2), rosamund=2, magnus=F(3, 2), boris=1)
-assert rounds[1] == dict(baker=1, rosamund=F(13, 2), magnus=2, boris=F(3, 2))
-assert rounds[2] == dict(baker=F(13, 4), rosamund=1, magnus=F(19, 4), boris=2)
-assert rounds[3] == dict(baker=F(1, 2), rosamund=F(13, 4), magnus=F(5, 2), boris=F(19, 4))
-assert rounds[4] == dict(baker=F(13, 8), rosamund=F(1, 2), magnus=F(51, 8), boris=F(5, 2))
-assert [round(float(rounds[n][g]), 4) for n in (58, 59) for g in ('magnus', 'boris')] in ([3, 8, 8, 3], [8, 3, 3, 8])
-# with the coin
-END = dict(rosamund=F(2), mayor=F(7, 4), magnus=F(5, 3), boris=F(4, 3), baker=F(5, 4))
-END |= dict.fromkeys(('edmund', 'nell', 'sorrel', 'clara', 'bookseller', 'thomas'), F(1, 2))
-assert with_coin(END) == END and sum(END.values()) == 11
-x = dict.fromkeys(TOWN, F(1))
-for n in range(1, 13):
-    x = with_coin(x)
-    if n == 12:
-        assert max(abs(x[p]-END[p]) for p in TOWN) < F(1, 1000)
-# all strips with Clara at the start, the same end
-x = {p: F(11 if p == 'clara' else 0) for p in TOWN}
-for _ in range(20):
-    x = with_coin(x)
-assert max(abs(x[p]-END[p]) for p in TOWN) < F(1, 10000)
-# without the hat there is an end with the giants alone
-assert hand_on(dict.fromkeys(TOWN, F(0)) | dict(magnus=F(11, 2), boris=F(11, 2)))['boris'] == F(11, 2)
+def rounds(names, alpha, k, repair=True, start=None):
+    n, m = len(names), [[float(v) for v in row] for row in matrix(names, repair)]
+    r = start or [1 / n] * n
+    out = [r]
+    for _ in range(k):
+        r = [float(alpha) * sum(m[i][j] * r[j] for j in range(n)) + (1 - float(alpha)) / n * (sum(r) if alpha != 1 else 0) for i in range(n)]
+        out.append(r)
+    return out
 
 
-def end(votes, follow):
-    x = dict.fromkeys(votes, 1.0)
-    for _ in range(300):
-        x = with_coin(x, votes, follow)
-    return sorted(((v, p) for p, v in x.items()), reverse=True)
+def rank(names, alpha=ALPHA):
+    return rounds(names, alpha, 3000)[-1]
 
 
-# with 0.85 the giants win again
-web = {p: round(v, 2) for v, p in end(VOTES, .85)}
-assert web['magnus'] == 3.53 and web['boris'] == 3.15 and web['rosamund'] == 1.65
+def percent(r, digits=1):
+    return [round(100 * float(v), digits) for v in r]
 
 
-# the play: with two more votes the baker can win, with one he cannot
-def more(*new):
-    v = {p: list(q) for p, q in VOTES.items()}
-    for a, b in new:
-        if b not in v[a]: v[a].append(b)
-    return end(v, .5)
+VOTES = [sum(i in out for out in COUSINS.values()) for i in range(4)]
+SHOWN = (0, 1, 2, 5, 10, 20, 40)
+TABLE = [percent(rounds(FOUR, ALPHA, 40)[k]) for k in SHOWN]
 
-
-pairs = [(a, b) for a in TOWN for b in TOWN if a != b]
-assert not [e for e in pairs if (r := more(e))[0][1] == 'baker' and r[0][0]-r[1][0] > .005]
-for giant in ('magnus', 'boris'):
-    r = more(('mayor', 'baker'), (giant, 'baker'))
-    assert r[0][1] == 'baker' and r[0][0]-r[1][0] > .02
-small = more(*((p, 'baker') for p in ('edmund', 'nell', 'sorrel')))
-assert small[0][1] != 'baker'
-# puzzle 1: A names B and D, B names D, C names A, D names C
-four = dict(a=['b', 'd'], b=['d'], c=['a'], d=['c'])
-rest = dict(a=F(8, 7), b=F(4, 7), c=F(8, 7), d=F(8, 7))
-assert hand_on(rest, four) == rest and sum(rest.values()) == 4
-# puzzle 2: somebody who names nobody loses paper
-assert F(1, 2)+F(1, 2)*(5*F(1, 2)) == F(7, 4)
-# puzzle 3: each of three friends names the other two
-three = dict(p=['q', 'r'], q=['p', 'r'], r=['p', 'q'])
-assert with_coin(dict.fromkeys('pqr', F(1)), three) == dict.fromkeys('pqr', F(1))
-print('fine')
+if __name__ == '__main__':
+    assert VOTES == [1, 13, 1, 2] and sum(VOTES) == 17
+    # the circle closes: 2, 1, 2, 2
+    m = matrix(FOUR)
+    r = [F(2, 7), F(1, 7), F(2, 7), F(2, 7)]
+    assert [sum(m[i][j] * r[j] for j in range(4)) for i in range(4)] == r
+    assert m == [[0, 0, 1, 0], [F(1, 2), 0, 0, 0], [0, 0, 0, 1], [F(1, 2), 1, 0, 0]]
+    assert percent(r) == [28.6, 14.3, 28.6, 28.6]
+    # three faults
+    silent = rounds(SILENT, 1, 4, repair=False)
+    assert [round(sum(x), 3) for x in silent] == [1, .75, .375, .125, 0]
+    trap = rounds(SISTERS, 1, 40)
+    assert percent(trap[10]) == [2.6, 1.4, 2.2, 3.3, 45.7, 44.8] and max(trap[40][:4]) < 1e-3
+    two = {0: [1], 1: [0]}
+    assert [x[0] for x in rounds(two, 1, 4, start=[1, 0])] == [1, 0, 1, 0, 1]
+    # the marbles
+    assert ALPHA == F(85, 100) and (1 - ALPHA) / 4 == F(375, 10000)
+    assert percent(rank(FOUR), 2) == [27.67, 15.51, 28.14, 28.69] and TABLE[-1] == percent(rank(FOUR)) == [27.7, 15.5, 28.1, 28.7]
+    assert percent(rank(SISTERS)) == [8.8, 6.2, 7.4, 11.5, 34.3, 31.7]
+    assert TABLE == [[25, 25, 25, 25], [25, 14.4, 25, 35.6], [25, 14.4, 34, 26.6], [26.2, 14.9, 29.1, 29.9], [28.1, 15.4, 28.1, 28.3], [27.7, 15.5, 28.2, 28.7],
+                     [27.7, 15.5, 28.1, 28.7]]
+    # the error: at most alpha times as large in each round, whatever the two starts are
+    a, b = rounds(FOUR, ALPHA, 30, start=[1, 0, 0, 0]), rounds(FOUR, ALPHA, 30, start=[0, 0, 0, 1])
+    for x, y, u, v in zip(a, b, a[1:], b[1:], strict=False):
+        assert sum(abs(p - q) for p, q in zip(u, v, strict=True)) <= .85 * sum(abs(p - q) for p, q in zip(x, y, strict=True)) + 1e-12
+    assert [ceil(log(1e-6) / log(x)) for x in (.5, .85, .99)] == [20, 86, 1375]
+    assert percent(rank(FOUR, F(1, 2))) == [25.9, 19, 26.7, 28.4] and percent(rank(FOUR, 0)) == [25] * 4
+    # the front page: thirteen votes, and still the last of the four
+    page = rank(COUSINS)
+    assert percent(page[:5]) == [20.5, 19.2, 23, 26, .9] and max(page) == page[3]
+    # each cousin also helps the Doctor, because the Baker names the Doctor: the Doctor stays before him with any number of cousins
+    for c in (0, 12, 100):
+        q = rounds({**FOUR, **{i: [1] for i in range(4, 4 + c)}}, ALPHA, 60)[-1]
+        assert max(q) == q[3] > q[1]
+    e = F(1275, 10000)  # the share that comes from the cousins when there are very many of them
+    a = F(17, 20) ** 2  # the Astronomer gets this part of the Doctor's rank
+    doctor = ALPHA * e / (1 - ALPHA * a / 2 - ALPHA ** 2 * a / 2)
+    baker = e + ALPHA * a / 2 * doctor
+    assert doctor == ALPHA * a / 2 * doctor + ALPHA * baker and doctor > baker
+    # if he names a cousin and not the Doctor, he wins: the method can be cheated
+    cheat = rank({**COUSINS, 1: [4]})
+    assert percent(cheat[:5]) == [3.5, 43.2, 3, 2.4, 37.6] and max(cheat) == cheat[1], percent(cheat[:5])

@@ -1,116 +1,170 @@
-"""The pictures of A1 9.3: the whole network, the flags at rest, the hose, the four flags hour by hour, the still of the play."""
-from kit import BLUE, GOLD, INK, RED, arrow, cat, line, person, save, text
+"""The seven pictures of A1 9.3, drawn from the bridges and the baths in sums.py."""
+from math import hypot
 
-ROWAN = ('oliver', dict(coat='#d08a2e', hair='#8c3f22', h=128))
-GOATHERD = ('nell', dict(coat='#6d7a4a', hair='#d9d2c0'))
-NAMES = ('mill', 'goat', 'fort', 'post')
-PIPES = (('mill', 'goat'), ('mill', 'fort'), ('mill', 'post'), ('goat', 'post'), ('fort', 'post'))
-TINT = dict(mill='#c2410c', goat='#5d8f4a', fort='#8a6bb0', post='#2f6fae')
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import FOUR, JOINED, LINE, START, TRIANGLES, adjacency, degree, eigen, grumble, laplacian, rounds
 
-
-def isle(x, y, rx):
-    return f'<ellipse cx="{x}" cy="{y+7}" rx="{rx}" ry="{rx*.3:.1f}" fill="#b7a27a"/><ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{rx*.28:.1f}" fill="#9db982"/>'
-
-
-def gauge(x, y, v, k=.9, scale=True):
-    """A tank with water and a flag on a pole with marks. v is the height of the flag, y the ground."""
-    top = y-26-80*k
-    g = [line(x-15, y, x-12, y-26, INK, 3), line(x+15, y, x+12, y-26, INK, 3), f'<rect x="{x-20}" y="{top:.1f}" width="40" height="{80*k:.1f}" rx="4" fill="#f4f1e8" stroke="{INK}" stroke-width="2"/>',
-         f'<rect x="{x-18}" y="{y-26-v*k:.1f}" width="36" height="{v*k-2:.1f}" fill="#7fb0cf"/>']
-    if scale: g += [line(x+20, y-26-m*k, x+27, y-26-m*k, INK, 1.4) for m in range(0, 81, 10)]
-    fy = y-26-v*k
-    return ''.join(g) + line(x, fy, x, fy-30, INK, 2.4) + f'<path d="M{x} {fy-31:.1f} l24 8 l-24 8 Z" fill="{RED}"/>' + text(x-26, fy+5, str(v), 19, anchor='end')
-
-
-def bridge(x1, y1, x2, y2, whole=True):
-    """The planks and the pipe under them. A broken bridge hangs down on both sides."""
-    if whole: return line(x1, y1, x2, y2, '#8a6a45', 11) + line(x1, y1+9, x2, y2+9, '#5b6b73', 5)
-    a = [(x1+(x2-x1)*t, y1+(y2-y1)*t) for t in (.3, .7)]
-    return ''.join(line(px, py, qx, qy, c, w) for px, py, qx, qy, c, w in ((x1, y1, *a[0], '#8a6a45', 11), (x2, y2, *a[1], '#8a6a45', 11), (*a[0], a[0][0]+4, a[0][1]+22, '#8a6a45', 9), (*a[1], a[1][0]-4, a[1][1]+22, '#8a6a45', 9)))
-
-
-def sea(w, h):
-    waves = ''.join(f'<path d="M{x} {y} q9 -6 18 0 q9 6 18 0" fill="none" stroke="#b9d2da" stroke-width="2.4"/>' for x, y in ((60, 60), (300, 40), (620, 90), (90, 300), (560, 330), (680, 220), (330, 250), (40, 190)) if y < h-30)
-    return f'<rect width="{w}" height="{h}" fill="#8fb6c6"/>' + waves
-
-
-AT = dict(mill=(380, 380), goat=(150, 262), fort=(610, 262), post=(380, 168))
-END = {('mill', 'goat'): (300, 350, 212, 288), ('mill', 'fort'): (460, 350, 548, 288), ('mill', 'post'): (418, 352, 418, 182), ('goat', 'post'): (205, 240, 318, 178), ('fort', 'post'): (555, 240, 442, 178)}
-
-
-def islands(v, whole):
-    b = [sea(760, 440)]
-    b += [bridge(*END[p], p in whole) for p in PIPES if p != ('mill', 'post')] + [bridge(*END['mill', 'post'], ('mill', 'post') in whole)]
-    b += [isle(*AT['post'], 76), isle(*AT['goat'], 80), isle(*AT['fort'], 80), '<path d="M340 392 L300 440 H470 L426 392 Z" fill="#cbbfa6"/>', isle(*AT['mill'], 104)]
-    return b + [gauge(AT[n][0]-(24 if n in ('mill', 'post') else 0), AT[n][1]+4, x) for n, x in zip(NAMES, v, strict=True)]
+WATER = '#cfe3f3'
+TEXT = {
+    'en': dict(
+        isles=['Anchor', 'Bell', 'Clover', 'Duck'], river='the river', one='drawing 1', two='drawing 2',
+        start='start', after=['after 1 round', 'after 5 rounds'], mean='mean 35', y='temperature, degrees',
+        noise=['start: 10,800 in all', 'after 1 round: 3888 in all'], hum='number on a bridge: how loud it grumbles',
+        parts=['6 bridges, 2 parts', '5 bridges, 1 part'], pos='positive', neg='negative', weak='the weak bridge',
+        road=[('Map', 'who is joined to whom'), ('L = D − A', 'bridges minus neighbours'), ('Row of Lu', 'sum of the differences'),
+              ('Noise uᵀLu', 'sum of the squares'), ('Eigenvalue 0', 'once for each part'), ('Eigenvalue λ₂', 'how well it holds')],
+        titles=['A river with four islands and five bridges, and two drawings of four dots and five lines that have the same joins',
+                'Three matrices: D with 3, 2, 2, 3 on the diagonal, A with a 1 for each bridge, and their difference L',
+                'Four baths as columns: 80, 20, 20, 20 at the start, then 62 and 26, then 38.5 and 33.8. The mean stays 35',
+                'The map twice. At the start three bridges grumble 3600 each and two are silent. One round later the three grumble 1296 each',
+                'Two rings of three islands with no bridge between them, and six islands in a row with five bridges',
+                'Two rings joined by one bridge. The numbers are 0.46, 0.46, 0.26 on one side and minus 0.26, minus 0.46, minus 0.46 on the other',
+                'Six steps: map, L, differences, noise, eigenvalue zero, second eigenvalue']),
+    'vi': dict(
+        isles=['Neo', 'Chuông', 'Cỏ', 'Vịt'], river='dòng sông', one='cách vẽ 1', two='cách vẽ 2',
+        start='lúc đầu', after=['sau 1 lượt', 'sau 5 lượt'], mean='trung bình 35', y='nhiệt độ, độ',
+        noise=['lúc đầu: tổng 10.800', 'sau 1 lượt: tổng 3888'], hum='số trên cầu: tiếng càu nhàu của cầu ấy',
+        parts=['6 cây cầu, 2 phần', '5 cây cầu, 1 phần'], pos='số dương', neg='số âm', weak='cây cầu yếu',
+        road=[('Bản đồ', 'ai nối với ai'), ('L = D − A', 'số cầu trừ hàng xóm'), ('Hàng của Lu', 'tổng các độ chênh'),
+              ('Tiếng ồn uᵀLu', 'tổng các bình phương'), ('Trị riêng 0', 'mỗi phần một lần'), ('Trị riêng λ₂', 'gắn chắc hay lỏng')],
+        titles=['Dòng sông có bốn hòn đảo và năm cây cầu, cùng hai cách vẽ bốn chấm năm nét nối giống hệt nhau',
+                'Ba ma trận: D có 3, 2, 2, 3 trên đường chéo, A có số 1 cho mỗi cây cầu, và hiệu L của hai ma trận ấy',
+                'Bốn bể nước vẽ thành cột: lúc đầu 80, 20, 20, 20, rồi 62 và 26, rồi 38,5 và 33,8. Trung bình vẫn là 35',
+                'Hai lần bản đồ. Lúc đầu ba cây cầu càu nhàu 3600 mỗi cầu, hai cầu im lặng. Sau một lượt ba cầu ấy càu nhàu 1296 mỗi cầu',
+                'Hai vòng ba đảo không có cầu nối với nhau, và sáu hòn đảo thành một hàng với năm cây cầu',
+                'Hai vòng nối nhau bằng một cây cầu. Một bên là các số 0,46; 0,46; 0,26, bên kia là các số ấy với dấu trừ',
+                'Sáu bước: bản đồ, L, độ chênh, tiếng ồn, trị riêng bằng không, trị riêng thứ hai']),
+}
 
 
-# ---- 1. the whole network on Sunday evening
-b = islands((80, 20, 20, 20), PIPES)
-for x1, y1, x2, y2, tx, ty in ((286, 324, 222, 276, 224, 352), (474, 324, 538, 276, 522, 352), (438, 316, 438, 236, 456, 280)):
-    b += [arrow(x1, y1, x2, y2, BLUE, 5, 15), text(tx, ty, '6', 24, BLUE)]
-save('1-before.svg', 760, 440, b, 'Four islands with a water tank on each. The front island has 80 marks and the others have 20. Five whole bridges with pipes join them, and an arrow with the number 6 leaves the front island along each of its three pipes')
-
-# ---- 2. the flags at rest: all four on one ground, so that the heights can be compared
-b = ['<rect width="760" height="400" fill="#dfe9ea"/>', '<rect y="330" width="760" height="70" fill="#8fb6c6"/>']
-X = dict(fort=90, mill=290, goat=490, post=680)
-for p, q, whole in (('fort', 'mill', True), ('mill', 'goat', False), ('goat', 'post', None)):
-    x1, x2 = X[p]+50, X[q]-50
-    if whole is None:
-        b += [f'<path d="M{x1} 322 H{x2}" stroke="#8a6a45" stroke-width="11" stroke-dasharray="14 9" opacity=".55"/>', text((x1+x2)/2, 300, '?', 46, RED)]
-    else: b.append(bridge(x1, 322, x2, 322, whole))
-for n, v in (('fort', 50), ('mill', 50), ('goat', 20), ('post', 20)):
-    b += [isle(X[n], 334, 66), gauge(X[n], 336, v, 2.2)]
-b += [f'<path d="M390 304 q-9 -14 -20 -11 q10 3 16 14 q-10 8 2 11 q14 3 20 -7 l9 -2 l-8 -4 q-3 -5 -9 -3 q6 -12 18 -14 q-14 -5 -22 8 Z" fill="#fdfdfb" stroke="{INK}" stroke-width="1.8" transform="translate(0 -40)"/>']
-b = ['<g transform="translate(0 -80)">', *b, '</g>']
-save('2-rest.svg', 760, 320, b, 'Fort Island and Mill Island with flags at 50 and a whole bridge between them. Mill Island and Goat Island with a broken bridge and a gull above the gap. Goat Island and Post Island with flags at 20 and a question mark on the bridge between them')
+def bridge(s, a, b, ra, rb, colour=INK, width=2.5, dash=''):
+    d = hypot(b[0] - a[0], b[1] - a[1])
+    ux, uy = (b[0] - a[0]) / d, (b[1] - a[1]) / d
+    s.line(a[0] + ux * ra, a[1] + uy * ra, b[0] - ux * rb, b[1] - uy * rb, colour, width, dash)
 
 
-# ---- 3. the hose
-def goat(x, y, s=1, c='#f3efe4', look=1):
-    legs = ''.join(line(d, -16, d, 0, INK, 3.4) for d in (-13, -7, 8, 14))
-    return (f'<g transform="translate({x} {y}) scale({s*look} {s})">{legs}<rect x="-19" y="-32" width="38" height="19" rx="9" fill="{c}" stroke="{INK}" stroke-width="1.8"/><path d="M-19 -28 l-6 -7" stroke="{INK}" stroke-width="3"/>'
-            f'<path d="M14 -30 L22 -46 L36 -40 L34 -34 L24 -30 L20 -22 Z" fill="{c}" stroke="{INK}" stroke-width="1.8"/><path d="M22 -46 q-3 -11 -10 -11 M26 -45 q0 -12 -6 -14" fill="none" stroke="{INK}" stroke-width="2.4"/><path d="M31 -34 l0 9" stroke="{INK}" stroke-width="2"/><circle cx="27" cy="-40" r="1.6" fill="{INK}"/></g>')
+def graph(s, at, edges, r=17, labels=None, fill=BLUE):
+    for i, j in edges:
+        bridge(s, at[i], at[j], r, r)
+    for k, (x, y) in enumerate(at):
+        s.dot(x, y, fill, r, labels[k] if labels else None)
 
 
-b = ['<rect width="760" height="430" fill="#dfe6e4"/>', '<rect y="270" width="760" height="160" fill="#8fb6c6"/>'] + [f'<path d="M{x} {y} q9 -6 18 0 q9 6 18 0" fill="none" stroke="#b9d2da" stroke-width="2.4"/>' for x, y in ((380, 300), (440, 340), (360, 390), (470, 400), (410, 365))]
-b += ['<path d="M0 330 H322 Q344 334 340 360 L330 430 H0 Z" fill="#cbbfa6"/>', '<path d="M508 330 Q530 306 760 304 V430 H520 Q500 380 508 330 Z" fill="#9db982"/>', line(318, 330, 350, 334, '#8a6a45', 11), line(350, 334, 356, 372, '#8a6a45', 9), line(524, 318, 496, 330, '#8a6a45', 11), line(496, 330, 492, 366, '#8a6a45', 9)]
-b += [goat(652, 320, .7, '#d8c6a4', -1), goat(590, 324, .75, '#cfc9bd')]
-b += [gauge(62, 330, 50, 1.6, False), gauge(704, 318, 20, 1.6, False)]
-b += ['<path d="M80 298 C130 330 200 250 262 196 C360 120 470 160 560 300 C590 334 650 322 686 288" fill="none" stroke="#3f5e4a" stroke-width="8" stroke-linecap="round"/>']
-b += [person('boris', 232, 400, 1.32, 1, 60), person(ROWAN, 118, 404, 1.12, 1, 30), person('alice', 316, 402, 1.02, 1, 34)]
-b += [line(112, 316, 112, 352, INK, 1.6), '<path d="M107 352 h10 l-5 13 Z" fill="#c79a2b" stroke="#3b3a36" stroke-width="1.4"/>']
-b += [person(GOATHERD, 612, 402, 1.05, -1, 40), goat(536, 408, 1.15, '#f3efe4', -1), goat(690, 414, 1.25, '#bfb6a4', -1), cat(60, 412, 1, '#22211f', 1)]
-save('3-hose.svg', 760, 430, b, 'Boris stands on the quay and has thrown a long green hose over the gap of the broken bridge to an island full of goats. The hose joins the tank on the left, whose flag is high, to the tank on the right, whose flag is low. Rowan with a plumb line, Alice and the cat are watching, and the goatherd holds the other end')
+def maps(t, num):
+    s = Sheet(700, 310)
+    s.path('M12 40Q170 10 330 44V262Q170 296 12 262z', WATER)
+    at = [(96, 92), (244, 86), (92, 214), (246, 214)]
+    size = [(44, 27), (34, 24), (36, 22), (40, 28)]
+    for i, j in FOUR[1]:
+        (x1, y1), (x2, y2) = at[i], at[j]
+        s.line(x1, y1, x2, y2, '#8d5a43', 9)
+        s.line(x1, y1, x2, y2, '#c9a878', 5)
+    for k, (x, y) in enumerate(at):
+        s.add(f'<ellipse cx="{x}" cy="{y}" rx="{size[k][0]}" ry="{size[k][1]}" fill="#c5d6a4" stroke="{INK}" stroke-width="1.5"/>')
+        s.text(x, y + 5, t['isles'][k], size=14, bold=True)
+    s.text(170, 302, t['river'], size=15)
+    for x0, place, words in ((362, [(20, 56), (124, 56), (20, 214), (124, 214)], t['one']), (538, [(76, 128), (76, 56), (20, 226), (132, 226)], t['two'])):
+        pts = [(x0 + x, y) for x, y in place]
+        graph(s, pts, FOUR[1], labels=[n[0] if n != 'Cỏ' else 'C' for n in t['isles']] if t['isles'][0] == 'Anchor' else ['N', 'Ch', 'C', 'V'])
+        s.text(x0 + 74, 302, words, size=15)
+    return s
 
-# ---- 4. the flags hour by hour
-u = [50.0, 20.0, 50.0, 20.0]
-rows = [tuple(u)]
-for _ in range(70):
-    d = [0.0]*4
-    for i, j in ((0, 2), (1, 3), (0, 1)):
-        f = (u[i]-u[j])/10; d[i] -= f; d[j] += f
-    u = [a+c for a, c in zip(u, d, strict=True)]; rows.append(tuple(u))
-x0, y0, sx, sy = 70, 380, 9.1, 10.2
-b = [line(x0, 30, x0, y0, INK, 2.4), line(x0, y0, 726, y0, INK, 2.4)]
-for v in (20, 30, 40, 50): b += [line(x0-6, y0-(v-15)*sy, x0, y0-(v-15)*sy, INK, 2), text(x0-12, y0-(v-15)*sy+6, str(v), 18, anchor='end')]
-b.append(f'<path d="M{x0} {y0-20*sy} H720" stroke="{GOLD}" stroke-width="3" stroke-dasharray="8 7"/>' + text(728, y0-20*sy-10, '35', 20, '#a5781a', anchor='end'))
-for h in range(0, 71, 10): b += [line(x0+h*sx, y0, x0+h*sx, y0+6, INK, 2), text(x0+h*sx, y0+26, str(h), 17)]
-for i, n in enumerate(NAMES):
-    b.append('<path d="M' + ' L'.join(f'{x0+h*sx:.1f} {y0-(r[i]-15)*sy:.1f}' for h, r in enumerate(rows)) + f'" fill="none" stroke="{TINT[n]}" stroke-width="4.5" stroke-linejoin="round"/>')
-    at = dict(mill=9, fort=12, goat=9, post=9)[n]
-    x, y = x0+at*sx, y0-(rows[at][i]-15)*sy
-    b.append(f'<path d="M{x:.1f} {y:.1f} v-34 l24 8 l-24 8" fill="{TINT[n]}" stroke="{TINT[n]}" stroke-width="2.6" stroke-linejoin="round"/>')
-    b.append(dict(mill=f'<g transform="translate({x0+28} {y0-23*sy:.0f})"><circle r="4" fill="{INK}"/>' + ''.join(f'<path d="M0 0 L-5 -17 L5 -17 Z" fill="#c9b696" stroke="{INK}" stroke-width="1.3" transform="rotate({a})"/>' for a in (15, 105, 195, 285)) + '</g>',
-                 goat=goat(x0+30, y0-15.3*sy, .8), fort=f'<path d="M{x+36:.0f} {y-6:.0f} v-28 h7 v7 h7 v-7 h7 v7 h7 v-7 h7 v28 Z" fill="#c9b696" stroke="{INK}" stroke-width="1.6"/>',
-                 post=f'<rect x="{x+38:.0f}" y="{y+2:.0f}" width="38" height="25" rx="2" fill="#fffdf7" stroke="{INK}" stroke-width="1.8"/><path d="M{x+38:.0f} {y+2:.0f} l19 14 l19 -14" fill="none" stroke="{INK}" stroke-width="1.8"/>')[n])
-save('4-hours.svg', 760, 420, b, 'Four curves over seventy hours. Two begin at 50 and two at 20. The curve of the mill falls at once and the curve of the goats rises at once, the other two start later, and all four meet at 35')
 
-# ---- the still of the play
-b = [sea(640, 400)]
-P = dict(mill=(320, 350), goat=(130, 236), fort=(510, 236), post=(320, 130))
-FOG = dict(mill='#e8c44c', fort='#e8c44c', goat='#7fb77a', post='#7fb77a')
-b += [f'<ellipse cx="{(P[p][0]+P[q][0])/2}" cy="{(P[p][1]+P[q][1])/2}" rx="86" ry="42" fill="#eef1f0" opacity=".85"/>' for p, q in PIPES]
-b += [f'<ellipse cx="{x}" cy="{y}" rx="68" ry="20" fill="{FOG[n]}" stroke="{INK}" stroke-width="2"/>' for n, (x, y) in P.items()]
-b += [gauge(P[n][0], P[n][1]+4, v, .8) for n, v in (('post', 45), ('goat', 45), ('fort', 30), ('mill', 30))]
-save('play-still.svg', 640, 400, b, 'Four islands with tanks. Fog lies over all the bridges between them. Two islands are yellow with flags at 30, and two are green with flags at 45')
+def matrices(t, num):
+    s, d = Sheet(700, 210), degree(FOUR)
+    tables = [[[d[i] if i == j else 0 for j in range(4)] for i in range(4)], adjacency(FOUR), laplacian(FOUR)]
+    for k, (m, name, x0) in enumerate(zip(tables, 'DAL', (20, 256, 492), strict=True)):
+        def fill(i, j, m=m):
+            return (ORANGE, .3) if m[i][j] > 1 else (BLUE, .25) if m[i][j] else (SAND, 1)
+        s.matrix(x0, 44, [[num(v) for v in row] for row in m], 43, 32, fill)
+        s.text(x0 + 94, 26, name, size=20, bold=True, italic=True)
+        if k < 2:
+            s.text(x0 + 212, 124, '−='[k], size=26, bold=True)
+    return s
+
+
+def baths(t, num):
+    s, base, u = Sheet(700, 290), 224, 2.1
+    s.text(14, 22, t['y'], at='start', size=15)
+    for p, (k, words) in enumerate(((0, t['start']), (1, t['after'][0]), (5, t['after'][1]))):
+        x0, v = 18 + p * 230, rounds(FOUR, START, 5)[k]
+        for i in range(4):
+            x = x0 + i * 52
+            s.rect(x, base - v[i] * u, 44, v[i] * u, ORANGE if i == 0 else BLUE, opacity=.6)
+            s.path(f'M{x} {base - 176}V{base}H{x + 44}V{base - 176}', stroke=INK, width=2)
+            s.text(x + 22, base - v[i] * u - 7, num(v[i]) if round(v[i], 1) == round(v[i]) else num(v[i], 1), size=14)
+            s.text(x + 22, base + 20, t['isles'][i], size=14)
+        s.line(x0 - 6, base - 35 * u, x0 + 206, base - 35 * u, INK, 1.5, '6 5')
+        s.text(x0 + 100, base + 44, words, size=15, bold=True)
+    s.line(270, 281, 306, 281, INK, 1.5, '6 5')
+    s.text(314, 286, t['mean'], at='start', size=14)
+    return s
+
+
+def noise(t, num):
+    s = Sheet(700, 330)
+    for p in (0, 1):
+        x0, u = 20 + p * 350, rounds(FOUR, START, 1)[p]
+        at = [(x0 + 50, 84), (x0 + 250, 84), (x0 + 50, 244), (x0 + 250, 244)]
+        for (i, j), g in zip(FOUR[1], grumble(FOUR, u), strict=True):
+            bridge(s, at[i], at[j], 30, 30, ORANGE if g > 1 else GREY, 1.5 + (g / 3600) ** .5 * 9, '' if g > 1 else '3 7')
+            mx, my = (at[i][0] + at[j][0]) / 2, (at[i][1] + at[j][1]) / 2
+            dx, dy, a = {(0, 1): (0, -14, 'middle'), (0, 2): (-14, 5, 'end'), (0, 3): (16, -4, 'start'), (1, 3): (14, 5, 'start'), (2, 3): (0, 26, 'middle')}[i, j]
+            s.text(mx + dx, my + dy, round(g), at=a, size=15, bold=True)
+        for k, (x, y) in enumerate(at):
+            s.add(f'<circle cx="{x}" cy="{y}" r="28" fill="{ORANGE if k == 0 else BLUE}" fill-opacity=".25" stroke="{INK}" stroke-width="2"/>')
+            s.text(x, y + 6, num(u[k]), size=16, bold=True)
+            s.text(x, y - 36 if k < 2 else y + 46, t['isles'][k], size=14)
+        s.text(x0 + 150, 26, t['noise'][p], size=16, bold=True)
+    s.text(350, 322, t['hum'], size=14)
+    return s
+
+
+RINGS = [(0, 0), (0, 130), (104, 65), (214, 65), (318, 0), (318, 130)]
+
+
+def plans(t, num):
+    s = Sheet(700, 250)
+    graph(s, [(36 + x * .82, 44 + y) for x, y in RINGS], TRIANGLES[1], 15)
+
+    row = [(388 + k * 56, 109 + (26 if k % 2 else -26)) for k in range(6)]
+    graph(s, row, LINE[1], 15, fill=ORANGE)
+    for x, y, w, h in ((10, 18, 138, 182), (185, 18, 138, 182), (360, 56, 336, 106)):
+        s.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="26" fill="none" stroke="{GREY}" stroke-width="1.5" stroke-dasharray="6 5"/>')
+    s.text(166, 238, t['parts'][0], size=16, bold=True)
+    s.text(528, 238, t['parts'][1], size=16, bold=True)
+    return s
+
+
+def weak(t, num):
+    s, v = Sheet(700, 280), eigen(laplacian(JOINED))[1][1]
+    if v[0] < 0:
+        v = [-x for x in v]
+    at = [(140 + x * 1.32, 56 + y * 1.12) for x, y in RINGS]
+    for i, j in JOINED[1]:
+        w = (i, j) == (2, 3)
+        bridge(s, at[i], at[j], 34, 34, INK, 7 if w else 2.5)
+    for (x, y), a in zip(at, v, strict=True):
+        s.add(f'<circle cx="{x}" cy="{y}" r="32" fill="{ORANGE if a > 0 else BLUE}" fill-opacity=".28" stroke="{ORANGE if a > 0 else BLUE}" stroke-width="2.5"/>')
+        s.text(x, y + 6, num(a, 2), size=16, bold=True)
+    mx = (at[2][0] + at[3][0]) / 2
+    s.line(mx, at[2][1] + 10, mx, at[2][1] + 62, GREY, 1.5)
+    s.text(mx, at[2][1] + 82, t['weak'], size=15)
+    s.line(mx, 16, mx, at[2][1] - 14, GREY, 2, '6 5')
+    s.text(70, 134, t['pos'], size=15)
+    s.text(642, 134, t['neg'], size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((maps, matrices, baths, noise, plans, weak, road)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

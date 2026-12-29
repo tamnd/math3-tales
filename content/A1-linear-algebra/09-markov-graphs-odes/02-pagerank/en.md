@@ -1,259 +1,209 @@
 ---
-title: The Most Important Person in Town
+title: Who Is the Most Famous Person in the City?
+form: 2
 ---
 
-::: sofar
-**The story so far.** Arthur lets a coin choose his road through the three squares of the town. Thomas has a parcel for him and may try only once, before noon on Saturday. By then each square has one third, and one third is no address. On Monday evening, Eleanor of the newspaper calls the children in. She has eleven letters, and every one of them is an insult.
+The newspaper asked its readers who was the most famous person in the city, and by nine o'clock in the evening three people had already won. The Baker had won because everybody eats bread. The Captain of the ferry had won because everybody wants to reach the other bank. The Astronomer had won some years before, he said, but nobody had noticed.
+
+Eleanor, who edits the newspaper, put the ballot box on her desk. She had once been a pianist, and she had stopped because she heard every wrong note. Now she heard one in the numbers. There were only seventeen papers in the box, and on thirteen of them stood the name of the Baker.
+
+| Name on the paper | How many times | Written by |
+|---|---:|---|
+| Baker | 13 | The Astronomer and twelve cousins of the Baker |
+| Doctor | 2 | The Astronomer and the Baker |
+| Astronomer | 1 | The Captain |
+| Captain | 1 | The Doctor |
+
+The cousins had each been given a warm bun. Nobody in the city had ever heard of them, and nobody had written down one of their names. (The Astronomer had not been able to decide, and had written two names on two papers.)
+
+If every vote counts the same, fame costs one bun. Eleanor wanted a better way to count. When Alice came in with a poem, she found her walking up and down.
+
+## A circle that closes
+
+Alice said what the bookseller had told her: important is a person whom important people name. Oliver laughed. It was like a dictionary that says "cat: see kitten" and "kitten: see cat". To know whether the Doctor is important, you must first know whether the Baker is important, and for that you must know about the Astronomer, and then about the Captain, and he was named by the Doctor.
+
+The cousins had gone home when the buns were finished, so Alice began with the four others. She drew an arrow from each person to everybody whom he or she had named.
+
+![Figure 1. Four people and their votes. An arrow goes from the person who names to the person who is named.](figs/01-en.svg)
+
+Then she made the rule exact. Each person has a certain weight. Each person divides this weight equally among the people whom he or she names. And the weight of a person is the sum of the parts that arrive.
+
+Suppose that the Baker has the weight $1$. It came from the Astronomer, who gave the Baker only a half, so the Astronomer has $2$. All of that came from the Captain, so the Captain has $2$, and in the same way the Doctor has $2$. Now go round to the end of the circle: the Doctor gets a half of the Astronomer's $2$ and the whole $1$ of the Baker. That makes $2$, just as we had said.
+
+![Figure 2. The weights 2, 1, 2, 2 agree with themselves. What arrives at each person is what that person hands on.](figs/02-en.svg)
+
+The circle closes. A dictionary with circles says nothing, but here each arrow carries a number, and only one set of proportions fits all of them. Divided by their sum, the weights are $\tfrac27,\tfrac17,\tfrac27,\tfrac27$.
+
+Look at the Baker and the Captain. Without the cousins, each of them has just one vote. Yet the Captain weighs twice as much, because he was the Doctor's only choice, and the Baker was one of the Astronomer's two. A vote counts for more if it comes from a person with weight, and if that person does not give away many.
+
+## Oliver goes from door to door
+
+Is there a way to find these weights without any cleverness? Oliver had none to spare that day, so he was the right person to try. He went to a door and asked: "Whom should I visit?" If the person had written two names, he took one of them at random. Then he went to that door and asked again.
+
+He did not know it, but he was now Arthur of the last tale, who goes from square to square and asks his coin. The four doors are the places. The table of his chances is a matrix whose columns add up to $1$, and we call it $M$. The column of each person says where Oliver goes from there.
+
+![Figure 3. The matrix M. The Astronomer named two people, so each of them gets a half.](figs/03-en.svg)
+
+If Oliver goes on for long enough, his share of visits at each door settles, and the shares satisfy
+
+$$M\,\mathbf r=\mathbf r.$$
+
+This is the same sentence as Alice's: the weight of a person is the sum of the parts that arrive. So the steady state of the walk is the list of weights, and in $700$ visits Oliver rings at the Astronomer, the Captain and the Doctor about $200$ times each, and at the Baker about $100$ times. A door is important if a visitor without any plan is often in front of it.
+
+This method is called **PageRank**. It was made for the World Wide Web, where the people are pages and the votes are links. The visitor who follows links at random is called the **random surfer**.
+
+## Nine cups of tea
+
+It went well until he left those four streets. At the bottom of his paper the Doctor had added a second name in pencil, a Miss Fay Plum, and Oliver went to see her.
+
+::: {.verse}
+**The Misses Plum**
+
+| "And who is worth a visit, ma'am?"
+|     "My sister May," said Fay.
+| He had some tea, some bread and jam,
+|     And went along to May.
+|
+| "And who is worth a visit, ma'am?"
+|     "My sister Fay," said May.
+| He had more tea, more bread and jam,
+|     And so went back to Fay.
+|
+| From Fay to May, from May to Fay,
+|     Nine cups, and each one strong,
+| And no one else across the way
+|     Was famous all day long.
 :::
 
-They didn't look like insults. They were small slips of paper, and Eleanor had pinned them to the wall of the printing room, one below the other, like laundry.
+When they found him, he had a jar of jam under each arm. The two sisters named only each other, so there was a way in and no way out. In the long run Oliver's visits are all theirs, and the rest of the city has the weight $0$.
 
-"I asked the town one question," she said. "*Who is the most important person here?* The winner goes on the front page on Saturday. Eleven people have answered. Every slip names one person, or two, and so it tells all the others that they are not important. I've had four complaints since lunch, and nothing is printed yet."
+This was not the only door of that kind. The Clock Mender had written nothing at all, because he never recommends anybody. A visitor who asks him gets no answer and stands on the step until it is dark. In the sum this is a column of zeros, and the weight that arrives there falls out of the city.
 
-She took one of the red pencils from behind her ear, looked at a sheet on the table, and moved a comma by the width of a hair. Eleanor had been a pianist once. She had stopped because she heard every wrong note. In a newspaper a wrong note can be put right the next morning, and she had slept much better since.
+| Fault | In the city | What happens in the sum |
+|---|---|---|
+| A person who names nobody | The Clock Mender | Weight is lost in each round, and in the end all of it is gone |
+| A closed group | Fay and May | The group collects all of the weight |
+| A cycle | Fay and May, seen alone | The weight jumps to and fro and never settles |
 
-"So count them," she said.
+The last fault is the coin with two tails from the last tale. If Oliver starts at Fay's door, he is there at each even visit and never at an odd one.
 
-## Eleven insults
+![Figure 4. Three faults. A walk can stop, it can be caught, or it can turn for ever.](figs/04-en.svg)
 
-Oliver read the slips aloud, and Alice made strokes.
+## Three black marbles
 
-Edmund had written *The mayor, I suppose.* Nell had written *The mayor. Who else is there?* Sorrel had chosen the mayor because he signed her notices, and Clara because he said good morning to her lamps. The bookseller had chosen him because he bought a book each winter and brought it back in spring.
+Professor Abel cured all of this with a small bag. He put in $17$ white marbles and $3$ black ones. At each door Oliver must take one marble without looking, and then put it back. If it is white, he follows a name, as before. If it is black, he forgets the names, opens the list of all the people in the city, and goes to a door that he picks at random. At the Clock Mender's he does not need a marble. There he always uses the list.
 
-Thomas had written *The baker. We are the only two who are awake at four.* The baker had written *Rosamund. I get up by her.* And the mayor himself had written *Rosamund. Without her I would be late for everything.*
+So with the chance $\alpha=\tfrac{17}{20}=0.85$ he follows a vote, and with the chance $0.15$ he jumps. With $n$ people in the city, the new table is
 
-"Who's Rosamund?" asked Oliver.
+$$G=\alpha M+(1-\alpha)\,\frac{J}{n},$$
 
-"I had to look it up," said Eleanor. "She winds the town clock."
+where $J$ is a table full of ones. The first part is the votes. The second part gives the same small number to everybody.
 
-Rosamund had put two names on her slip. *The baker sends me a loaf every morning, up the outside, in a basket on a rope. And Magnus once carried the great weight of the clock up all my stairs, and never spoke of it.*
+Now there is no zero left in $G$. From each door there is some chance to reach every other door in one step. We know from Arthur what this means: there is exactly one steady state, and the walk goes to it from every start. Three black marbles were enough to repair all three faults, and they did it for the same reason.
 
-There were two slips left, and they came from the two giants. Boris had written *Magnus. When I had to pull, he came.* Magnus had written *Boris. He came too.*
+![Figure 5. The city with the sisters. Without black marbles they take everything. With them, the others are on the map again.](figs/05-en.svg)
 
-"Five for the mayor," said Alice. "Two for the baker, two for Rosamund, two for Magnus and one for Boris. The mayor has won."
+The sisters still get more than most people would give them, $34$ and $32$ per cent. The marbles open the trap, but they do not make it small.
 
-![Figure 1. The eleven slips as arrows. Each arrow goes from the person who wrote the slip to the person who is named on it.](figs/1-votes.svg)
+## Round and round
 
-Eleanor made a face as if somebody had closed a piano on it. "The mayor always wins. People name him because he comes to mind. Ask yourselves who *named* them! Rosamund has only two votes, but one of them comes from the mayor. Isn't that worth more than one from somebody who couldn't think of anybody else?"
+For four people one can find the steady state with a pencil. The Web has millions of pages, and nobody wants to solve a million equations. But nobody has to. Give everybody the same weight at first, and multiply by $G$ again and again, as Alice did with the sugar.
 
-"How much more?" asked Oliver.
+| Round | Astronomer | Baker | Captain | Doctor |
+|---:|---:|---:|---:|---:|
+| 0 | 25.0 | 25.0 | 25.0 | 25.0 |
+| 1 | 25.0 | 14.4 | 25.0 | 35.6 |
+| 2 | 25.0 | 14.4 | 34.0 | 26.6 |
+| 5 | 26.2 | 14.9 | 29.1 | 29.9 |
+| 10 | 28.1 | 15.4 | 28.1 | 28.3 |
+| 20 | 27.7 | 15.5 | 28.2 | 28.7 |
+| 40 | 27.7 | 15.5 | 28.1 | 28.7 |
 
-"As much as the mayor is important."
+The numbers are per cent. This is called the **power method**. A round is cheap, because one only has to go once along the arrows and then add the same small number to everybody.
 
-"And how important is the mayor?"
+How many rounds are enough? In each round, $15$ per cent of the weight is laid in the same way for every start, so at most $85$ per cent of the error remains. That is $\alpha$. It would be faster to take more black marbles. But then Oliver listens less to the votes, and with nothing but black marbles everybody is equally famous.
 
-"That depends on who has named him, doesn't it? A person is important if important people say so."
+![Figure 6. More white marbles hear the votes better, but the start is forgotten more slowly.](figs/06-en.svg)
 
-Oliver laughed so loudly that a sheet slid from the table. "That's a circle! You have to know the answer before you can work it out!"
+| $\alpha$ | What the ranks say | Rounds until less than a millionth of the start remains |
+|---:|---|---:|
+| 0 | Everybody has the same | 1 |
+| 0.5 | The votes, rather weakly | 20 |
+| 0.85 | The usual choice | 86 |
+| 0.99 | Almost only the votes | 1375 |
 
-"The ring road is a circle too," said Eleanor. "And people get home on it. I print on Friday night."
+## The front page
 
-## Strips of paper
+By midnight Eleanor could go back to her first question. The Doctor rubbed out his note in pencil, the Misses Plum were left to their tea, and she did the sum with the twelve cousins and the first four, sixteen people in all. The Baker had thirteen of the seventeen votes. He came last of the four.
 
-On Tuesday morning, Alice was in the printing room before the ink was dry. There was a box under the table with the strips that are cut from the edges of the newspaper. She took eleven strips of equal length and laid one on the floor below each name.
+![Figure 7. The poll counted in two ways. Nobody names the cousins, so their votes weigh almost nothing.](figs/07-en.svg)
 
-"We don't know who's important," she said. "So we say that everybody is, and all the same. Then everyone hands his strip on to the person he has named. If he has named two, he cuts it in half."
+The cousins do help him a little, from $15.5$ to $19.2$ per cent, because the marbles sometimes send Oliver to a cousin. But the Baker had named the Doctor, so he hands on nearly all of this help. With twelve cousins, or a hundred, the Doctor stays before him.
 
-They did it, and it was only the count again. The mayor had five strips.
+The Baker looked at the sum for some time, and then asked what would happen if he named a cousin instead. The answer is that he and this cousin would be a pair like the Misses Plum, and he would win. So the method can still be cheated by a closed group, and those who use it must look for such groups. There is another thing that it cannot do. It says who is recommended, and not who is good. A page can be first and wrong.
 
-"And now he hands them on," said Alice. "All five. To Rosamund."
+## The road so far
 
-This was new. After the second round the mayor had nothing, and Rosamund, whom nobody could remember, had six strips and a half. After the third round the baker had more than three, and Magnus nearly five. Now it went quickly. The scissors never rested.
+![Figure 8. From a pile of votes to a list. The jump is the step that makes the answer certain.](figs/08-en.svg)
 
-| Round | Mayor | Baker | Rosamund | Magnus | Boris |
-|---|---|---|---|---|---|
-| 1 | $5$ | $1\tfrac12$ | $2$ | $1\tfrac12$ | $1$ |
-| 2 | $0$ | $1$ | $6\tfrac12$ | $2$ | $1\tfrac12$ |
-| 3 | $0$ | $3\tfrac14$ | $1$ | $4\tfrac34$ | $2$ |
-| 4 | $0$ | $\tfrac12$ | $3\tfrac14$ | $2\tfrac12$ | $4\tfrac34$ |
-| 5 | $0$ | $1\tfrac58$ | $\tfrac12$ | $6\tfrac38$ | $2\tfrac12$ |
+The paper came out at five in the morning. The Doctor was on the front page and did not like it. At the bottom there was a small poem:
 
-"It'll come to rest," said Alice. "The three squares did." She was on her knees among scraps of paper as thin as noodles.
+::: {.verse}
+**The Recipe for Fame**
 
-At eleven o'clock she sat up. The whole floor was clean except in two places. Boris had eight strips and Magnus had three. She did one more round. Then Magnus had eight and Boris had three. She did another one. Euclid lay between the two heaps and turned his head from left to right like a cat at a tennis match.
-
-![Figure 2. Tuesday at eleven. All the paper has gone to the two giants, and they give it to each other for ever.](figs/2-strips.svg)
-
-"Where can a strip go from there?" asked the professor. He had come to fetch his newspaper, and he stood on one leg, because the rest of the floor was in use.
-
-"To Boris," said Alice.
-
-"And from Boris?"
-
-"To Magnus."
-
-"And from Magnus?"
-
-Alice opened her mouth and shut it again. "The giants are the most important people in town," she said slowly. "Only the giants. And everybody else is worth nothing at all."
-
-"Because they are polite," said Eleanor. She had not even looked up from her commas. "He names *him*, and he names *him*. Whatever gets in there never comes out again."
-
-"Can't we tell them to name somebody else?"
-
-"I don't tell people what to think. I only tell them where the comma goes."
-
-What would you do here? The giants may keep their slips, and nobody is rude to them. But the paper must be able to come out again.
-
-## What Arthur would do
-
-Oliver had stopped cutting some time ago. He lay on his stomach and pushed one scrap of paper with his finger, from the mayor to Rosamund, from Rosamund to the baker, back to Rosamund, then to Magnus. To Boris, to Magnus, to Boris, to Magnus. He let it go.
-
-"It's like a man who asks for the way," he said. "He goes to somebody and asks *who is important here?*, and then he goes to that person and asks again. And when he comes to the giants, he walks to and fro between them until he dies." He rolled onto his back and looked at the ceiling. "That would never happen to Arthur."
-
-"Why not?" asked Alice.
-
-"Because Arthur doesn't do what people tell him! They'd say *Boris!*, and he would take out his coin first." He sat up. There was a strip of paper in his hair. "That's it. He tosses. With the iris, he does what the slip says. With the number, he takes *any* name out of a hat, and he goes there. Nobody can keep a man like that."
-
-"But we aren't walking. We are cutting paper."
-
-"Then half of everything goes where the slip says, and the other half goes into the hat!" He was already looking for a hat. "And in each round the hat gives the same to everybody, because it doesn't know anybody."
-
-Eleanor's red pencil had stopped. "Who is Arthur?" she asked.
-
-"The man with the coin. He goes round the three squares with a brown suitcase."
-
-"What sort of a brown suitcase?"
-
-"An old one," said Alice. "With brass corners. He says it isn't his."
-
-Eleanor sat quite still, with her head a little to one side, as people sit when they listen for one instrument out of many. "There are a great many brown suitcases," she said at last. She bent over her sheet again and crossed out a comma. It had been a perfectly good comma.
-
-They laid out eleven new strips. Half by the slips, half into the hat, and a small equal piece for everybody out of the hat. After the fourth round the heaps changed only a little. After the twelfth, the scissors had nothing more to cut that anybody could see.
-
-::: {.play #eleven-slips}
-![](figs/play-still.svg)
-
-**Eleven slips.** Press "one round" and watch the paper run, first without the coin and then with it. Then help the baker. He would like to win, and you can write new slips for him in the name of anybody in town. With the coin in the game, how few new slips are enough, and whose names must be on them? On paper: write the eleven names in a ring, draw the arrows, and give each name sixteen beans. In each round, half of the beans go along the arrows, and the other half go into a hat and come back in equal parts.
+| Give each of them an equal share,
+| Then let them pass it on with care.
+| Each cuts the share in equal parts,
+| One for each name, and so it starts.
+| If one is silent, share it wide.
+| If two keep all the fame inside,
+| Take three black marbles, white the rest,
+| And jump when black comes from the chest.
+| Go round again, and round, until
+| The numbers in the list stand still.
 :::
 
-"Rosamund," said Oliver.
-
-"Rosamund two, mayor one and three quarters," said Alice. "Then Magnus, Boris and the baker. The other six have half a strip each, and that is only what comes out of the hat." She sat back on her heels. "She has two votes, and he has five. But his five come from people with half a strip."
-
-"And one of her two comes from him," said Oliver. "He makes her important himself."
-
-![Figure 3. The end with the coin. Rosamund has two strips. The six at the bottom have half a strip each, because nobody has named them.](figs/3-ranks.svg)
-
-Alice was suspicious. She took all the paper together, gave the whole lot to Clara, who had not a single vote, and began again. It took a few rounds more, and it ended in the same heaps.
-
-"It's the three squares," she said. "It's the same thing, only with eleven squares. The heaps say where he is, if he walks from slip to slip for ever."
-
-"Good," said Eleanor. "Then somebody must climb up there and tell her."
-
-## Two hundred and eleven steps
-
-Alice counted 211. Oliver counted 209, but he had stopped twice to breathe and did not want to talk about it. At the top there was a room full of slow wheels. In front of the wheels stood a woman with white hair, in a blue dress. She wore a large watch, and it had no hands.
-
-"I know what time it is," she said when she saw them looking.
-
-Oliver told her that she was the most important person in town, and that it had been proved. Rosamund thought about this for a while. "Would I have to come down for it?" she asked.
-
-"Only to the front page."
-
-"Then I don't mind." She gave them each a piece of the baker's loaf and pointed to the window seat. "You're the first who have come up since the clock weight. Look out if you like. Most people would, I think. But I can't be sure."
-
-They looked. The whole town lay below them like something that had been emptied out of a drawer. They saw the marble rim of the fountain. They saw the bookstalls, and on a bench between them they saw a long grey coat, a hat and something small and brown.
-
-"There he is!" cried Oliver. "You can see *all three* squares!"
-
-"For Clock Square I have to lean out," said Rosamund. "He looks up at me then, when it strikes. He's the only one who does."
-
-"But then you always know where he is!"
-
-"Since the day he came."
-
-"Thomas has asked for a year," said Alice faintly. "He has a book with more than eight thousand lines. Why didn't you tell him?"
-
-"Nobody has ever asked me what I see," said Rosamund. "They ask me what time it is."
-
-> *Not only how many have named you counts, but also who. And if you follow what people say, sometimes take a name out of the hat. If you don't, you will never get away from those who praise only each other.*
+The printer had wanted to put Alice's drawing beside it, but he had only straight lines in his box, and no arrowheads. So the picture showed who was connected with whom, and not in which direction. A young engineer who bought the paper thought that it was a map of bridges, and was delighted with it. What can one learn from a map that has only places and lines?
 
 ## The mathematical secret
 
-The slips are a matrix. Each person has a column, and in it stands how he shares out his strip. The column of Rosamund has ½ in the row of the baker and ½ in the row of Magnus. No number is negative, and each column adds up to 1. So the matrix $M$ is stochastic, like the coin of Arthur in the last tale, and Alice was right to expect a rest. But Boris and Magnus form a **trap**: paper goes in and never comes out. Inside the trap it swings to and fro, and so it does not even come to rest there.
+> **Link matrix $M$:** if person $j$ names $d_j$ people, column $j$ has $1/d_j$ in the row of each of them and $0$ elsewhere. If $d_j=0$, the whole column is $1/n$.
+>
+> **Damped matrix:** $G=\alpha M+(1-\alpha)J/n$ with $0<\alpha<1$, where $J$ is the $n\times n$ matrix of ones.
+>
+> **PageRank:** the only probability vector $\mathbf r$ with $G\mathbf r=\mathbf r$, that is, $\mathbf r=\alpha M\mathbf r+\dfrac{1-\alpha}{n}\mathbf 1$.
+>
+> **Power method:** $\mathbf r_{k+1}=\alpha M\mathbf r_k+\dfrac{1-\alpha}{n}\mathbf 1$. The sum of all errors after $k$ rounds is at most $\alpha^k$ times the sum of the errors at the start.
 
-The hat repairs both. If a share $\alpha$ follows the slips and the rest goes through the hat, then the shares $\mathbf x$ of the $n$ people come to rest where
+The sign $\mathbf 1$ is a column of ones, so the last term gives everybody the same amount. The short formula is right because the numbers in $\mathbf r$ add up to $1$. In the language of the last chapter, $\mathbf r$ is an eigenvector of $G$ with the eigenvalue $1$, and all the other eigenvalues have a size of at most $\alpha$.
 
-$$\mathbf x=\alpha M\mathbf x+(1-\alpha)\,\frac1n\begin{pmatrix}1\\ \vdots\\ 1\end{pmatrix}.$$
+## Alice's notebook
 
-On the right side stands one single stochastic matrix, and none of its numbers is zero, because the hat can send anybody anywhere. For such a matrix there is exactly one steady state, and each start leads to it. And it's quick: in each round, what is still wrong shrinks at least by the factor $\alpha$. This was a half, so twelve rounds were enough.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Weight of a vote | A half from the Astronomer, a whole from the Doctor | Count who votes, and not only how many |
+| PageRank as a steady state | The circle with 2, 1, 2, 2 | Make sense of a definition in a circle |
+| Random surfer | Oliver in front of a door | See a rank as a share of visits |
+| Closed group, silent person, cycle | Two sisters and nine cups of tea | Know where a walk without jumps fails |
+| Damping $\alpha$ | A bag with three black marbles | Have one answer from every start |
+| Power method | A table whose rows stop changing | Rank millions of pages |
 
-You can check the winner by hand. Everybody gets half a strip out of the hat. Rosamund also gets half of what the mayor has and half of what the baker has:
+## Think about it
 
-$$\tfrac12+\tfrac12\left(1\tfrac34+1\tfrac14\right)=2$$
+1. Somebody names twenty people. Is this better for each of them than to be named by a person who names only two?
+2. In the city with the jump, can anybody have the rank $0$?
+3. Why does it not help the Baker if each cousin writes his name a hundred times?
 
-So the circle does no harm. "Important is he whom important people name" is not a definition that bites its own tail. It is an equation with an eigenvector as its answer.
-
-When this is done with web pages, it is called **PageRank**. The slips are the links, the strips are the attention of a reader who clicks from page to page, and the hat is the moment when the reader gets bored.
-
-## Try it at home: who has the best book?
-
-Ask six or more friends, or your family, to write down in secret whose taste in books they trust, one name or two. Count the votes first. Then do it in the manner of Oliver, with sixteen beans for each person, a hat and about six rounds. If you can't share the beans equally, let the hat keep the rest until the next round. Is the winner the same? Then find the vote that did it.
-
-## Puzzles
-
-1. Four children: Ann names Ben and Dora, Ben names Dora, Carl names Ann, and Dora names Carl. There is no trap here, and no hat is needed. Where does the paper come to rest, if each of them starts with one strip?
-2. Boris is modest. He tears up his slip and names nobody, and the paper that he gets goes into the stove. What happens to the eleven strips in the first count, the one without a coin?
-3. Three friends stand alone in a town, and each names the other two. Who is the most important of them, with any coin?
-4. Somebody writes ninety slips with ninety false names, and all of them name the bookseller. Why does this help him, and why does it help him less than he had hoped?
-
-::: answers
-**1.** Ann, Carl and Dora have $\tfrac87$ each, and Ben has $\tfrac47$. Hand it on once and see that nothing changes. **2.** All of it ends in the stove, because each road leads to the giants sooner or later. A page without links is the second fault that the hat has to mend: whoever finds no name there takes one from the hat. **3.** All three have one strip, and nobody can change that. **4.** Each false person gets a little paper out of the hat and hands half of it on, so ninety of them carry a heap. But nobody names them, so each is worth as little as a person can be. One slip from Rosamund does much more than one of theirs. People who want to push up a web page have tried this, and search engines look for such crowds.
+::: {.answers}
+**Answers.** 1. That depends on the weight of the person. If both have the same weight, a name on the short list gets ten times as much. But a twentieth of a very large weight can still be more than a half of a small one. 2. No. The black marbles bring at least $(1-\alpha)/n$ to every door. 3. A cousin divides one weight among all the names on his paper. A hundred times the same name is still one weight for one person, and that weight is small, because nobody names the cousin.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Oliver took a fair coin, and with a fair coin Rosamund wins. The coin of the web follows the links more often: in the paper of 1998 the number is about 0.85. If you do the count of the town with 0.85, then the giants win again, Magnus with 3.5 strips, Boris with 3.2 and Rosamund with 1.7. The hat weakens a trap, but it does not take it away. How often one should toss for the hat is a choice, and different choices can give different winners. A search engine today looks at a great many other things too. And whether a person is important is, of course, not in the paper at all. It can only say who has been named by whom.
-
-## On the landing
-
-The stairs of the tower have a landing at step 120, with a window that looks out on the harbour. On the way down they stopped there, because of Oliver's legs.
-
-::: verse
-| They asked who mattered in the town.
-| Five wrote the mayor's title down.
-| The mayor wrote, before he slept,
-| the name of her by whom time's kept.
-:::
-
-"If the parcel were *here*," said Alice, "then she could look out of the window, and Thomas could run. It wouldn't matter at all where Arthur goes next week."
-
-"But it's *there*," said Oliver.
-
-Out on the water lay the four islands, with their bridges closed. On each island stood a water tank, and on each tank a float carried a small red flag up and down on a pole. Oliver looked, and then he wiped the window and looked again.
-
-"Alice," he said. "Why are two of them up and two of them down?"
-
-![Figure 4. The view from the tower. In front the three squares, behind them the four islands with the flags on their tanks.](figs/4-tower.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The bored surfer**
-
-In 1998, Sergey Brin and Lawrence Page described a new search engine for the web. They had chosen its name, Google, because it is a common spelling of googol, the number with a one and a hundred zeros. Their collection had at least 24 million pages. To put the pages in order, they thought of a "random surfer" who clicks on one link after another, never goes back, "but eventually gets bored and starts on another random page". How often he comes to a page is its PageRank. That is the hat in this tale.
+**A surfer who gets bored.** In 1998 Sergey Brin and Lawrence Page described a search engine for the Web, with at least $24$ million pages in it. They explained the rank of a page with a "random surfer", who is given a page at random and keeps clicking on links, but "eventually gets bored and starts on another random page". The probability that the surfer visits a page is its PageRank. They usually set the damping factor to $0.85$. Oliver's bag with its three black marbles has the same number, and it does the work of the boredom.
 
 *Source: S. Brin and L. Page, "The Anatomy of a Large-Scale Hypertextual Web Search Engine", 1998.*
-:::
 
-::: card
-**Whose theorem is it? · Popular with the popular**
+**Children who choose children.** The circle is older than the Web. In 1949 John R. Seeley thought about a group of children in which each child chooses others. He saw that it is not enough to add up the choices, because this does not say how popular the choosers are. So the popularity of a child had to depend on the popularity of those who chose the child, in an "indefinitely repeated reflection". He wrote this as linear equations and solved them. In 1976 Gabriel Pinski and Francis Narin used the same circle for scientific journals. All of them count votes as Alice does, by the weight of the voter.
 
-The circle that made Oliver laugh is older than the web. In 1949, John R. Seeley studied how children in a group choose other children. He noticed that it is not enough to count the choices, because this forgets how popular the chooser is. So he said that the popularity of a child depends on the popularity of those who chose the child. In 1976, Gabriel Pinski and Francis Narin used the same idea for scientific journals that refer to each other. An economist, Wassily Leontief, had used a related one for the parts of an economy in 1941.
-
-*Source: M. Franceschet, "PageRank: Standing on the Shoulders of Giants", 2010, arXiv:1002.2858.*
-:::
-
-::: links
-**Next tale:** 9.3, *The Four Islands and Their Pipes*. Two flags are up, two are down, and one engineer has only one rope.
-
-**Look back:** 9.1, *The Traveller Who Chose His Road with a Coin*, for the coin, and 1.2, for the day when the giants said good morning again.
-
-**A postcard from the station D9** (The Voting House): *"Dear Oliver, here three friends voted on three cakes, and each cake lost against another one. We have eaten all of them. Edmund & Sons, Ballot Box Branch."*
-
-**A postcard from the station D16** (The Counterfeit Coins): *"Dear Alice, one of our coins only pretends to be random. We have tossed it for a year and can't say which one it is. Edmund & Sons, Small Change Branch."*
-
-**In the Math3 Handbook:** A1, section 9.2, examples `ex:mk-four-pages` and `ex:mk-four-damped`, proposition `prop:mk-pagerank-rate`, and algorithm `alg:pagerank`.
-:::
+*Source: M. Franceschet, "PageRank: Standing on the Shoulders of Giants", arXiv:1002.2858.*
