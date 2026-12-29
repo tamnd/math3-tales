@@ -36,7 +36,7 @@ def second(x, y): return 0 if x == y == 0 else x*x*y/(x*x+y*y)
 
 def mix(a, b, t):
     u, v = (tuple(int(c[i:i+2], 16) for i in (1, 3, 5)) for c in (a, b))
-    return '#'+''.join(f'{round(p+(q-p)*t):02x}' for p, q in zip(u, v, strict=True))
+    return '#'+''.join(f'{round(p+(q-p)*t+1e-6):02x}' for p, q in zip(u, v, strict=True))
 
 
 class Model:
@@ -46,7 +46,7 @@ class Model:
 
     def P(self, x, y, z=None):
         z = self.f(x, y) if z is None else z
-        return self.cx+self.s*(x+.22*y), self.cy-self.s*(self.tilt*y+self.up*z)
+        return self.cx+self.s*(x+.22*y)+1e-6, self.cy-self.s*(self.tilt*y+self.up*z)+1e-6   # so that a tie is rounded in the same way on each computer
 
     def ray(self, d, r=50, z=None): return self.P(r*cos(d*pi/180), r*sin(d*pi/180), z)
 
@@ -66,7 +66,7 @@ class Model:
                 gx, gy = along*cos(m)-turn*sin(m), along*sin(m)+turn*cos(m)
                 n = (.45*-gx+.35*gy+1)/hypot(gx, gy, 1)/1.15             # the light comes from the upper left
                 t = min(1, max(0, 1-n)*self.light)
-                out.append((-rm*sin(m), self.poly([self.P(*q, h) for q, h in zip(c, z, strict=True)], mix('#ffffff', '#8f8878', t*.95))))
+                out.append((round(-rm*sin(m), 6), self.poly([self.P(*q, h) for q, h in zip(c, z, strict=True)], mix('#ffffff', '#8f8878', t*.95))))
         for a in range(180, 360, da):                                   # the outer wall
             t = abs(a+da/2-250)/110
             out.append((60, self.poly([self.ray(a), self.ray(a+da), self.ray(a+da, 50, self.base), self.ray(a, 50, self.base)], mix('#e6dfcf', '#b5ac99', min(1, t)))))
