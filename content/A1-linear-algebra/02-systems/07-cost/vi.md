@@ -178,7 +178,7 @@ Oliver không nghe. Cậu đang nằm, mũi dí vào khe cửa. "Hoa diên vĩ,"
 
 Lý do nằm ở chồng giấy của Alice. Nếu bên dưới còn $m$ dòng thì mỗi dòng cần một phép chia, rồi một phép nhân và một phép trừ cho mỗi số trong $m+1$ số còn lại. Đó là một tờ giấy có $m(2m+3)$ bước, và ta cộng các tờ lại:
 
-$$\sum_{m=1}^{n-1}m(2m+3)=2\left(1^2+2^2+\dots+(n-1)^2\right)+3\left(1+2+\dots+(n-1)\right)=\frac{(n-1)n(4n+7)}{6}$$
+$$\begin{aligned}\sum_{m=1}^{n-1}m(2m+3)&=2\left(1^2+2^2+\dots+(n-1)^2\right)\\&\quad+3\left(1+2+\dots+(n-1)\right)=\frac{(n-1)n(4n+7)}{6}\end{aligned}$$
 
 | Số mặt hàng | Số bước, cả đi lẫn về | Ông Percy, 5 giây một bước | Máy một tỉ bước mỗi giây |
 |---|---|---|---|

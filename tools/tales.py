@@ -600,6 +600,10 @@ def build_pdf(volume, lang, version):
     log = (work / "book.log").read_text(encoding="utf-8", errors="replace")
     if missing := sorted(set(re.findall(r"Missing character: There is no (.+?) in font", log))):
         raise RuntimeError(f"{volume.code} {lang}: the fonts have no {', '.join(missing)}")
+    lines = (work / "book.tex").read_text(encoding="utf-8").split("\n")
+    for points, where in re.findall(r"Overfull \\hbox \((\d+)\.\d+pt too wide\)[^\n]*?lines? (\d+)", log):
+        if int(points) > 10:
+            print(f"{volume.code} {lang}: {points} points too wide for the page: {lines[int(where) - 1][:120]}")
     pages = re.search(r"Output written on .*?\((\d+) page", log.replace("\n", ""))
     target = BUILD / volume.file(lang, "pdf")
     shutil.copy(work / "book.pdf", target)
