@@ -1,235 +1,177 @@
 ---
-title: Vương quốc của những thứ bị quên
+title: Những thứ biến mất khi qua cổng
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Dưới tiệm của Edmund có một gian sảnh với một trăm mười hai cánh cổng đồng. Hôm Chủ nhật Oliver đứng chắn trước ngọn đèn, và cái bóng của cậu rơi qua một cánh cổng đỏ, hiện ra lệch một bước bên chân cậu, buông ra rồi chạy mất. Trên đường chạy nó còn đi qua một cánh cổng nữa. Cánh nào thì không ai biết. Sáu giờ tối thứ Bảy, người giữ sảnh sẽ tắt đèn.
-:::
+Oliver muốn đòi lại cái ô. Cậu đã dựng nó đứng thẳng trước cánh cổng chuyên ép bẹp đồ vật, đã đẩy nó qua, và phía bên kia chỉ thấy một dấu chấm đen trên nền đá trắng.
 
-Sáng thứ Hai, họ tìm thấy một vệt.
+Ông Edmund bảo ba mươi năm nay ở cửa hàng này không mất thứ gì. Oliver đáp rằng thì đúng là cậu đã nhận về cái không. Ông Edmund bèn đề nghị bán lại dấu chấm cho cậu, giảm nửa giá.
 
-Nó nằm trên nền đá trắng, sau một cánh cổng rất to, mảnh như sợi tóc và sẫm như một cái bóng. Nó bắt đầu ở cái đinh đồng. Nó dừng ở ba ô về bên phải.
+Oliver mượn luôn cái ô của ông Edmund, đặt nằm xuống sàn trước cổng rồi đẩy lần nữa. Lần này cái ô ra nguyên vẹn, dài đúng như cũ, còn cả cái cán cong. Vẫn cánh cổng ấy. Vậy cổng nuốt những gì, và cho những gì đi qua?
 
-Một lúc lâu chẳng ai nói gì.
+## Cánh cổng chỉ hỏi hai câu
 
-"Nó không có chân," cuối cùng Alice nói. "Cũng không có đầu."
+Gian sảnh là một căn phòng chứ không phải tờ giấy, nên một mũi tên trong đó cần ba số: mấy bước sang phải, mấy bước lên trước, mấy bước lên cao. Cổng ép bẹp ghi lại hai số đầu, còn số thứ ba thì không hỏi đến.
 
-"Hay là nó nằm nghiêng," Oliver nói.
+$$T(x,y,z)=(x,y)$$
 
-"Bóng thì làm gì có bề nghiêng."
+Cái ô dài hai bước nằm dọc sàn là mũi tên $(2,0,0)$. Qua cổng được $(2,0)$, chẳng thiếu thứ gì. Cái ô dựng đứng là mũi tên $(0,0,2)$. Nó chỉ có mỗi chiều cao, mà chiều cao thì cổng không hỏi. Thế là ra $(0,0)$.
 
-Oliver cúi xuống và nhìn cái vệt từ phía đầu mút. Cậu thấy một chấm. Đi tìm cái bóng của mình mà lại gặp một thứ xỏ được qua lỗ kim thì chẳng dễ chịu gì.
+![Hình 1. Hai cái ô dài bằng nhau. Nằm thì qua được cả cái, đứng thì chỉ còn một dấu chấm.](figs/01-vi.svg)
 
-## Cánh cổng chỉ hỏi một câu
+Alice lập danh sách những thứ đi ra thành vector không: cây nến, cột cờ, sợi dây thả xuống giếng, và cái ô dài ngắn thế nào cũng được, miễn là đứng thật thẳng. Danh sách ấy là cả đường thẳng đứng đi qua chiếc đinh, gồm mọi mũi tên $(0,0,z)$. Đó là **hạt nhân** của cánh cổng, viết là $\ker T$. Hạt nhân gồm tất cả những gì đi vào mà đi ra thành số không.
 
-Cánh cổng trông như một khung cửa sổ không có nhà. Trong khung buông một tấm màn từ trên xuống tận sàn, sáng mờ mờ như bầu trời sau mây. Người giữ sảnh đẩy qua một thanh đồng đi ba ô sang phải và một ô lên trên. Bên kia hiện ra một thanh đi ba ô sang phải và không đi đâu nữa.
+Rồi cô sang phía bên kia và hỏi những gì có thể đi ra. Ở đây là cả mặt sàn, vì vật nằm ở $(x,y)$ thì đi ra ngay ở $(x,y)$. Tất cả những gì đi ra được gọi là **ảnh**, viết là $\operatorname{im}T$.
 
-"Nó mất phần lên rồi," Oliver nói.
+Oliver cứ tưởng hạt nhân là một cái kho sau cổng, nên chạy ra đó tìm ô. Nhưng hạt nhân nằm ở phía đi vào, gồm những cái ô còn nguyên chưa ai đẩy. Phía bên kia cổng chỉ có ảnh thôi.
 
-Họ lấy một thanh đi ba ô sang phải và *năm* ô lên trên. Nó ra y như thanh đầu. Oliver muốn biết cho thật chắc. Trên sàn này, lên là ra xa mình, xuống là về phía mình, mà sàn thì còn dài lắm. Cậu lấy một cuộn dây thay cho thanh đồng, rồi cầm đầu dây đi lùi một trăm ô, gần đến chân cầu thang. Người giữ sảnh đẩy sợi dây qua.
-
-Ba ô sang phải.
-
-"Thanh nào dựng thẳng lên," người giữ sảnh nói, "thì đi ra thành không có gì. Cổng này hỏi: sang phải bao xa. Ngoài ra nó không hỏi gì nữa, mà cái gì nó không hỏi thì nó quên."
-
-Alice nhìn cái vệt dưới sàn. "Thế nếu cháu chỉ có món ở bên này," cô nói, "mà cháu muốn biết ở bên kia nó cao bao nhiêu thì sao ạ?"
-
-"Thì phải đi hỏi người khác," người giữ sảnh nói. "Không ai hỏi được cánh cổng về cái nó đã quên. Nó quên rồi mà."
-
-![Hình 1. Ba thứ đi vào cổng cửa sổ, và cùng một thứ đi ra. Sợi dây dài một trăm ô nên không vừa trong hình.](figs/1-window.svg)
-
-Nếu cái vệt chính là cái bóng thì hết đường về. Bây giờ ai cũng biết thế, và không ai muốn là người nói ra. May sao, có tiếng gọi giúp với.
-
-## Ba trăm gam
-
-Đó là ông Edmund. Ông đứng ở một cánh cổng phía trong, vẫn đeo tạp dề, bên cạnh là một chùm mười quả bóng bay đang giật giật sợi dây. Bóng này để mừng sinh nhật ai đó ngoài cảng.
-
-"Cái cân ở tiệm đem đi sửa rồi," ông nói, "nên ông mang hàng xuống đây cân. Cánh cổng này hay lắm. Nhìn này: hai đĩa cân, một cái kim. Ông đặt trà của Clara lên đĩa trái, gừng của Thomas lên đĩa phải, đặt cùng một lúc cho nhanh. Ba trăm gam! Ông gói lại rồi cho thằng bé mang đi. Giờ ông viết hóa đơn."
-
-Ông giơ bút chì lên và không viết.
-
-"Trà nặng bao nhiêu ạ?" Alice hỏi.
-
-"Ông đang hỏi *cháu* đấy," ông Edmund nói.
-
-Cánh cổng đã cho ông biết đĩa trái và đĩa phải cộng lại nặng bao nhiêu. Ngoài ra nó chẳng nói gì. Oliver đoán 100 gam trà và 200 gam gừng. Ông Edmund bảo rất có thể. Alice đoán mỗi thứ 150, và ông Edmund bảo cũng rất có thể.
-
-| Trà, bên trái | Gừng, bên phải | Kim chỉ |
+| | Hạt nhân | Ảnh |
 |---|---|---|
-| 100 g | 200 g | 300 g |
-| 150 g | 150 g | 300 g |
-| 180 g | 120 g | 300 g |
-| 250 g | 50 g | 300 g |
+| Ở phía nào? | Trước cổng | Sau cổng |
+| Gồm những gì? | Mọi mũi tên đi ra thành $\mathbf 0$ | Mọi mũi tên có thể đi ra |
+| Với cổng này | Đường thẳng đứng, $(0,0,z)$ | Cả mặt sàn, $(x,y)$ |
 
-"Phải có cái gì mà nó *không thể* là chứ," ông Edmund nói.
+![Hình 2. Hạt nhân là một đường thẳng trong căn phòng trước cổng. Ảnh là mặt sàn phía sau cổng.](figs/02-vi.svg)
 
-"Cháu chỉ chắc được một điều," Alice nói. "Nếu kim chỉ số không thì trong đĩa chẳng có gì. Chỉ có không có gì mới không nặng gì." Cô nói chắc như đinh đóng cột, vì sáng nay cô đang cần có một điều để mà chắc.
+Hai thứ này không phải những đống lộn xộn. Nếu hai mũi tên cùng ra $\mathbf 0$ thì tổng của chúng ra $\mathbf 0+\mathbf 0=\mathbf 0$, còn kéo dài một mũi tên trong đó thì số không cũng chỉ được kéo dài thành số không. Vậy cứ cộng và kéo dài trong hạt nhân thì không bao giờ ra khỏi hạt nhân. Nói cách khác, hạt nhân là một không gian con: một đường thẳng, một mặt phẳng hay một không gian lớn hơn đi qua chiếc đinh, hoặc chỉ riêng chiếc đinh. Ảnh cũng là không gian con. Hai vật đã đi ra được thì tổng của chúng cũng đi ra được, chỉ cần đẩy tổng hai vật ban đầu. Cả hai lý do đều dựa vào hai điều ở truyện 6.1, nên cổng nào không giữ hai điều ấy thì không chắc được như vậy.
 
-Cô nói có đúng không? Có khi nào kim chỉ số không mà cả hai đĩa đều có đồ không? Bạn được dùng mọi thứ đã gặp trong chương này. Bạn thử đi đã, rồi hãy đọc tiếp.
+## Con mèo trên nóc tủ
 
-::: {.play #streets}
-![](figs/play-still.svg)
+Cách đinh ba bước sang phải và một bước lên trước có một cái tủ cao. Euclid ngủ trên nóc tủ, cách sàn năm bước. Ngay phía dưới, trên sàn, một con chuột đang gặm vụn bánh, và nó có đủ lý do để gặm thật khẽ. Ở ngăn giữa có một cái đèn. Oliver đẩy cả cái tủ qua cổng. Mèo, đèn và chuột ra cùng một chỗ, bên nào cũng ngượng.
 
-**Còn gì đi ra giống thế nữa?** Hãy chọn một cánh cổng. Nó vừa cho cái gì đó đi qua, và bạn chỉ thấy cái đi ra. Hãy tìm trên bảng mọi thứ đi ra giống như vậy, và để ý xem các dấu nằm ở đâu. Có một cánh cổng khiến bạn xong việc sớm hơn bạn muốn. Trên giấy kẻ ô, bạn đánh dấu mọi điểm có hai số cộng lại thành 3, rồi mọi điểm có hai số cộng lại thành 0.
+![Hình 3. Mèo, đèn và chuột ở ba độ cao khác nhau. Sau cổng, cả ba cùng nằm ở (3, 1).](figs/03-vi.svg)
+
+::: {.verse}
+**Mèo và chuột**
+
+| Mèo ngủ trên nóc tủ,
+| Chuột gặm bánh dưới nhà.
+| Cổng kêu lên một tiếng,
+| Cả hai cùng đi ra.
+|
+| Đi ra cùng một chỗ,
+| Mèo nhìn chuột ngẩn ngơ.
+| Lúc nãy ai cao thấp,
+| Cổng có hỏi bao giờ.
+|
+| Sang phải: cổng có ghi.
+| Lên trước: cổng có ghi.
+| Còn cao bao nhiêu nhỉ?
+| Trang ấy chẳng có gì.
 :::
 
-## Mười quả bóng bay
+Con mèo ở $(3,1,5)$ và con chuột ở $(3,1,0)$ khác nhau cái gì? Lấy hiệu thì được $(0,0,5)$, một mũi tên thẳng đứng, thuộc hạt nhân. Những vật đi ra giống nhau thì bao giờ cũng thế. Nếu $T(\mathbf u)=T(\mathbf v)$ thì $T(\mathbf u-\mathbf v)=T(\mathbf u)-T(\mathbf v)=\mathbf 0$, tức là phần chênh giữa hai vật biến mất ở cổng. Ngược lại, phần chênh biến mất thì hai vật đi ra giống nhau.
 
-Oliver không nhìn cái kim. Cậu nhìn chùm bóng bay.
+Vậy hạt nhân cho biết cổng mù trước cái gì. Muốn tìm mọi vật rơi vào chỗ $(3,1)$, ta lấy một vật đã rơi vào đó, chẳng hạn con chuột, rồi cộng thêm từng mũi tên của hạt nhân. Kết quả là cả đường thẳng đứng đi qua con chuột.
 
-"Chùm này nặng bao nhiêu ạ?" cậu hỏi.
+## Ông Edmund cân hai quả táo
 
-"Hỏi gì mà ngốc thế," ông Edmund nói. "Người ta phải *giữ* nó xuống chứ. Không buộc nó vào cái gì nặng một trăm gam là nó bay mất."
+Ông Edmund có một cái cân một đĩa. Ông đặt hai quả táo lên, kim chỉ $300$ gam. Ông cân lại lần nữa, kim vẫn chỉ $300$ gam. Bây giờ ông muốn biết mỗi quả nặng bao nhiêu.
 
-Oliver lấy một trăm gam trà đặt lên đĩa trái. Kim chạy đến 100. Cậu buộc mười quả bóng vào đĩa phải. Cái đĩa nhún lên một chút, kim quay ngược lại, qua số 50, qua số 20, rồi dừng.
+Cái cân cũng là một cánh cổng. Hai số đi vào, một số đi ra, $S(x,y)=x+y$, và hai điều đều được giữ. Oliver bảo hai quả $300$ gam thì mỗi quả $150$, và đã cầm bút định ghi. Nhưng chiếc kim đâu có nói thế:
 
-Nó chỉ số không.
+| Quả thứ nhất | Quả thứ hai | Kim chỉ | Chênh so với $(150,150)$ |
+|---:|---:|---:|---|
+| $150$ | $150$ | $300$ | $(0,0)$ |
+| $100$ | $200$ | $300$ | $(-50,50)$ |
+| $180$ | $120$ | $300$ | $(30,-30)$ |
+| $250$ | $50$ | $300$ | $(100,-100)$ |
 
-"Nhưng cả hai đĩa đều đầy mà!" Alice nói.
+Hãy nhìn cột cuối. Quả này thêm bao nhiêu thì quả kia bớt bấy nhiêu. Những phần chênh ấy là các mũi tên $(t,-t)$, và chúng làm thành hạt nhân của cái cân, vì $t-t=0$. (Không quả táo nào nặng âm ba mươi gam, nhưng phần chênh thì có thể âm.) Vậy mọi nghiệm của $x+y=300$ là một nghiệm cộng với hạt nhân:
 
-"Bên trái một trăm, bên phải trừ một trăm," Oliver nói. "Nó không phải là không có gì. Nó chỉ *đi ra* thành không có gì thôi. Cánh cổng không hề nhìn thấy nó."
+$$(150,150)+t\,(1,-1)$$
 
-![Hình 2. Bên trái là trà, bên phải là mười quả bóng bay, và kim chỉ số không. Có những đĩa đầy mà cánh cổng này tưởng là đĩa rỗng.](figs/2-balloons.svg)
+![Hình 4. Những cặp cân ra cùng một số nằm trên cùng một con phố. Các con phố song song với nhau, và hạt nhân là con phố mang số 0.](figs/04-vi.svg)
 
-Biết phải tìm gì rồi thì cậu tìm được thêm. Hai trăm gam và hai mươi quả bóng. Ba mươi gam ở bên *phải* và ba quả bóng ở bên trái. Đặt hai món như thế lên đĩa cùng nhau, kim không nhúc nhích. Lấy một món như thế ba lần, kim cũng không nhúc nhích. Chúng đông lắm, vậy mà bên kia cánh cổng chưa ai từng nghe nói đến chúng.
+Trong hình, mỗi số trên cân có một con phố riêng. Cái cân phân biệt được phố này với phố kia, nhưng không phân biệt được hai nhà cùng phố. Cân thêm lần thứ ba cũng vô ích. Phải hỏi thêm một câu khác. Nếu ông Edmund nhấc quả thứ nhất ra và kim tụt xuống $120$ thì ông biết quả thứ hai, thế là biết cả hai quả. Hai số đọc được, $(x+y,\ y)$, hợp thành một cánh cổng có hạt nhân chỉ gồm $(0,0)$, vì nếu $y=0$ và $x+y=0$ thì $x=0$.
 
-"Một vương quốc," Oliver nói. "Vương quốc của những thứ bị quên. Có luật pháp hẳn hoi. Ai đã ở trong đó thì cứ ở trong đó."
+## Khi không lẫn vật nào, khi không sót chỗ nào
 
-"Và cái không có gì cũng ở trong đó," Alice nói. Cô vừa sai nên giờ ít nhất cũng muốn nói cho đủ. "Ý em là cái không có gì *thật*. Vương quốc nào cũng có nó."
+Cổng gọi là **đơn ánh** nếu hai vật khác nhau luôn đi ra khác nhau. Với một ánh xạ bất kỳ, muốn biết điều đó phải so từng cặp một. Với ánh xạ tuyến tính thì chỉ cần nhìn một chỗ: ánh xạ là đơn ánh đúng khi hạt nhân bằng $\{\mathbf 0\}$. Lý do ta đã thấy rồi. Hai vật đi ra giống nhau thì chênh nhau một mũi tên của hạt nhân, mà mũi tên duy nhất trong đó là $\mathbf 0$, nên hai vật ấy vốn là một.
 
-Rồi Oliver nhìn lại cái bảng của ông Edmund.
+Hạt nhân không bao giờ rỗng cả. Chiếc đinh đi vào thì bao giờ cũng đi ra là chiếc đinh. Hạt nhân chỉ có mỗi $\mathbf 0$ là hạt nhân nhỏ nhất, và gặp nó là một tin mừng.
 
-"Từ dòng một sang dòng hai," cậu nói chậm rãi, "bên trái thêm năm mươi, bên phải bớt năm mươi. Đó là một món trong vương quốc! Còn từ dòng một sang dòng ba, thêm tám mươi và bớt tám mươi. Cũng trong vương quốc. Đây không phải là bốn câu trả lời. Đây là *một* câu trả lời, cộng thêm một thứ mà cánh cổng đã quên."
+Cổng gọi là **toàn ánh** nếu mọi vật trong không gian đích đều có thể đi ra, nghĩa là ảnh bằng cả không gian đích. Một chữ nói về phía trước cổng, một chữ nói về phía sau, nên có thể được cái này mà không được cái kia:
 
-"Thế nếu có hai câu trả lời chẳng dính dáng gì đến nhau?" giáo sư hỏi.
+| Cổng | Hạt nhân | Đơn ánh? | Ảnh | Toàn ánh? |
+|---|---|---|---|---|
+| Ép bẹp, $(x,y,z)\mapsto(x,y)$ | Đường thẳng đứng | Không | Cả mặt sàn | Có |
+| Cái cân, $(x,y)\mapsto x+y$ | Đường thẳng của $(1,-1)$ | Không | Mọi số | Có |
+| Trải bức vẽ xuống sàn, $(x,y)\mapsto(x,y,0)$ | Chỉ có $\mathbf 0$ | Có | Mặt sàn, không phải cả phòng | Không |
+| Kéo giãn, $(x,y)\mapsto(2x,y)$ | Chỉ có $\mathbf 0$ | Có | Cả mặt phẳng | Có |
 
-Oliver nghĩ. "Không có đâu ạ. Hai thứ cùng nặng 300 thì cháu lấy thứ này bớt đi thứ kia. Đi ra sẽ là 300 trừ 300. Vậy phần còn lại là thứ bị quên."
+Chỉ với cổng cuối cùng, mũi tên nào ở phía bên kia cũng lần ngược về được. Không đơn ánh thì không biết vật gì đã đi vào. Không toàn ánh thì có những chỗ chẳng vật nào đi ra tới.
 
-Cậu vẽ lên giấy kẻ ô. Trà đi sang phải, gừng đi lên trên. Mọi thứ nặng bằng không nằm trên một con phố xiên đi qua cái đinh. Mọi thứ nặng 300 cũng nằm trên một con phố, và nó chạy ngay bên cạnh con phố kia, không gần thêm cũng không xa thêm.
+## Độ dốc quên mất điều gì
 
-![Hình 3. Mỗi con phố là một con số trên mặt cân. Con phố đi qua số không là vương quốc của những thứ bị quên, các phố khác chạy song song với nó.](figs/3-streets.svg)
+Ở trường bạn đã gặp một hạt nhân rồi. Cánh cổng nhận một đường cong và trả lại độ dốc tại từng chỗ là cổng tuyến tính. Hai đường $y=x^2$ và $y=x^2+3$ ở đâu cũng dốc như nhau, đều là $2x$. Đó là cùng một cái dốc, một lần đặt trên mặt đất, một lần kê lên chiếc bàn cao ba bước. Độ dốc không hỏi cái dốc được kê cao bao nhiêu.
 
-"Vậy ông viết gì vào hóa đơn đây?" ông Edmund hỏi.
+![Hình 5. Cùng một đường cong vẽ hai lần. Tại mỗi chỗ hai đường dốc như nhau, và luôn cách nhau đúng 3.](figs/05-vi.svg)
 
-"Cánh cổng không nói cho ông được đâu," Alice nói. "Ông hỏi nó câu khác đi. Hoặc hỏi cô Clara."
+Hai đường cong có độ dốc như nhau ở mọi chỗ thì hiệu của chúng có độ dốc bằng $0$ ở mọi chỗ, tức là một đường nằm ngang, một hằng số. Các hằng số ấy chính là hạt nhân. Vì vậy khi đi ngược từ đạo hàm về hàm số, ta phải viết $+C$: một nghiệm cộng với hạt nhân, hệt như với hai quả táo.
 
-Ông Edmund viết 150 lên cả hai tờ. Dưới mỗi tờ ông thêm một dòng chữ nhỏ: *Xin lỗi một trong hai vị.*
+Phim X-quang cũng do một cánh cổng kiểu này làm ra. Một chấm xám trên phim cho biết tia sáng đã gặp bao nhiêu thứ trên cả quãng đường xuyên qua cơ thể, chứ không cho biết gặp ở sâu hay nông. Bác sĩ mắc đúng cái khó của ông Edmund, và cũng gỡ bằng đúng cách ấy: hỏi lại từ một phía khác.
 
-## Cái vệt không phải là gì
+## Con đường đã đi
 
-Oliver đã quay trở lại từ lúc nào.
+![Hình 6. Tóm tắt cả truyện. Những vật chênh nhau một mũi tên của hạt nhân thì đi ra cùng một chỗ, và tất cả những chỗ ấy làm thành ảnh.](figs/06-vi.svg)
 
-Cậu dừng ở cổng cửa sổ và nhìn cái vệt. "Cái nó quên là lên với xuống," cậu nói. "Ngoài ra không quên gì hết! Hai thứ mà ở sau này trông giống nhau thì chỉ khác nhau ở phần lên. Còn phải với trái thì nó đúng đến từng sợi tóc."
+Còn cái ô thì sao? Nhìn dấu chấm thì không ai dựng lại được nó. Cây nến cũng để lại một dấu chấm như thế, cột cờ cũng vậy. Cánh cổng hỏi hai câu, mà cái ô dựng đứng chỉ trả lời được câu thứ ba. Rốt cuộc Oliver cũng mua dấu chấm với nửa giá, còn Alice viết lên tờ biên nhận:
 
-"Đến từng sợi tóc *kia*," Alice nói.
+::: {.verse}
+**Hai câu hỏi**
 
-"Vậy thứ đã làm ra cái vệt này bắt đầu ở cái đinh và kết thúc ở số ba. Nó cao bao nhiêu thì anh không biết. Anh không thể biết. Nhưng chừng ấy thì anh biết." Cậu cầm một viên phấn. "Giờ đến bóng của anh. Sau cổng đỏ, chân nó ở số một. Đầu ở ngay trên chân, vậy cũng là số một. Bàn tay ở số hai. Anh duỗi tay ra rồi đấy, anh chỉ đến thế là hết. Nếu *nó* rơi qua đây thì phải có một vệt từ một đến hai."
+| Câu đầu: cổng nuốt những gì?
+| Hạt nhân giữ hết từ khi chưa vào.
+| Câu sau: cổng trả thứ nào?
+| Ảnh là tất cả, đón chào đằng xa.
+| Hai đầu vào, một đầu ra,
+| Hiệu hai đầu ấy thuộc nhà hạt nhân.
+:::
 
-Cậu vẽ nó bên cạnh vệt kia. Nó ngắn, và nó bắt đầu sai chỗ. Đằng trước thừa ra một mẩu khuỷu tay, cậu vẽ thêm vào cho trung thực.
-
-"Đây không phải là anh," Alice nói. Cô nói rất nhanh.
-
-![Hình 4. Vệt sẫm đi từ 0 đến 3. Cái bóng thì sẽ để lại vệt phấn. Ở đây không thấy được một vật cao bao nhiêu, nhưng thấy được nó rộng bao nhiêu.](figs/4-not-him.svg)
-
-"Thế nó là cái gì?" Oliver hỏi. "Ai mà đứng trên cái đinh và với tới ba ô về bên phải?"
-
-"Tôi chịu," người giữ sảnh nói. "Nó nằm đấy mười một năm nay rồi. Tôi vẫn quét vòng quanh nó."
-
-Im lặng.
-
-"Mười một *năm*?" Alice nói. "Sao bác không nói với bọn cháu?"
-
-"Các cháu hỏi nhau xem nó có chân không," người giữ sảnh nói. "Có ai hỏi tôi nó bao nhiêu tuổi đâu."
+Nãy giờ ông Edmund vẫn bấm đốt ngón tay. Qua cổng này, ba chiều đi vào, hai chiều đi ra, một chiều biến mất. Cộng lại vẫn là ba, ông ưng lắm. Qua cái cân, hai chiều đi vào, một đi ra, một biến mất. Ông đi lấy một quyển sổ cái thật dày. Có phải cổng nào tính sổ cũng khớp như thế?
 
 ## Bí mật toán học
 
-Cho $T$ là một ánh xạ tuyến tính. Những thứ mà nó đưa về số không gọi là **hạt nhân** của nó:
+> **Hạt nhân và ảnh.** Với ánh xạ tuyến tính $T:V\to W$,
+>
+> $$\ker T=\{\mathbf v\in V: T(\mathbf v)=\mathbf 0\},\qquad \operatorname{im}T=\{T(\mathbf v):\mathbf v\in V\}.$$
+>
+> Hạt nhân là không gian con của $V$, ảnh là không gian con của $W$.
+>
+> **Đơn ánh.** $T$ là đơn ánh khi và chỉ khi $\ker T=\{\mathbf 0\}$. **Toàn ánh.** $T$ là toàn ánh khi và chỉ khi $\operatorname{im}T=W$.
+>
+> **Mọi nghiệm.** Nếu $T(\mathbf x_0)=\mathbf b$ thì các nghiệm của $T(\mathbf x)=\mathbf b$ là đúng những vector $\mathbf x_0+\mathbf k$ với $\mathbf k\in\ker T$. Nếu $\mathbf b$ không thuộc ảnh thì phương trình vô nghiệm.
 
-$$\ker T=\{\mathbf{v}:T(\mathbf{v})=\mathbf{0}\}$$
+Dấu $\in$ đọc là "thuộc". Cặp ngoặc nhọn chứa một tập hợp, dấu hai chấm trong đó đọc là "sao cho" hoặc "với". Tập thứ nhất gồm mọi $\mathbf v$ thuộc $V$ sao cho $T(\mathbf v)$ bằng $\mathbf 0$. Tập thứ hai gồm mọi kết quả $T(\mathbf v)$ với $\mathbf v$ thuộc $V$. Nhiều sách tiếng Việt gọi hạt nhân là "nhân" hoặc "hạch" của ánh xạ.
 
-Những thứ có thể đi ra gọi là **ảnh** của nó. Hạt nhân nằm ở phía đi vào, còn ảnh nằm ở phía đi ra.
+## Sổ tay của Alice
 
-| Cánh cổng | Bị quên, tức hạt nhân | Có thể đi ra, tức ảnh |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Cửa sổ, $(x,y)\mapsto(x,0)$ | mọi $(0,y)$, một con phố dựng đứng | mọi $(x,0)$, một con phố nằm ngang |
-| Cân, $(x,y)\mapsto x+y$ | mọi $(t,-t)$, một con phố xiên | mọi con số |
-| Xô nghiêng, $(x,y)\mapsto(x+y,y)$ | chỉ $(0,0)$ | mọi thứ |
+| Hạt nhân | Mọi thứ đứng thật thẳng | Biết cổng mù trước cái gì |
+| Ảnh | Mặt sàn nơi mọi vật rơi xuống | Biết kết quả nào có thể có |
+| Cùng kết quả | Mèo và chuột, con trên con dưới | Phần chênh thuộc hạt nhân |
+| Mọi nghiệm | Một con phố song song với hạt nhân | Có một nghiệm là có tất cả |
+| Đơn ánh | Chỉ chiếc đinh đi ra ở chiếc đinh | Biết được vật gì đã đi vào |
+| Toàn ánh | Phía bên kia không chỗ nào trống | Biết phương trình nào cũng có nghiệm |
 
-Cả hai đều là vương quốc theo đúng cái luật Oliver tìm ra. Tổng và bội của những thứ bị quên cũng bị quên, tổng và bội của những thứ đi ra được cũng đi ra được. Nói bằng lời của Chương 5 thì chúng là các không gian con.
+## Thử nghĩ xem
 
-Còn đây là điều cậu thấy trong cái bảng:
+1. Có người bảo bạn rằng sau một cánh cổng tuyến tính, chỉ duy nhất mũi tên $(1,2)$ rơi vào chỗ $(5,5)$. Bạn biết được gì về những chỗ khác?
+2. Cổng $N(x,y)=(y,0)$ là tuyến tính. Hạt nhân của cổng là gì, ảnh là gì? Đẩy một mũi tên qua cổng hai lần thì sao?
+3. Vì sao không có cổng tuyến tính nào có hạt nhân là đường thẳng $y=1$?
 
-$$T(\mathbf{u})=T(\mathbf{v})\qquad\text{đúng khi}\qquad\mathbf{u}-\mathbf{v}\in\ker T$$
-
-Vậy muốn biết một cánh cổng lẫn lộn những gì, ta không cần xem từng kết quả. Ta chỉ xem số không. Nếu chỉ có số không đi về số không thì cánh cổng chẳng lẫn lộn gì cả, và từ mỗi kết quả ta tìm lại được đúng cái đã đi vào. Ánh xạ như thế gọi là **đơn ánh**. Những cánh cổng giữ hai điều lạ ở chỗ đó: xem chúng đối xử với cái không có gì thế nào là biết chúng đối xử với mọi thứ thế nào.
-
-## Thử tại nhà: điều cái bóng không kể
-
-Vào một ngày nắng, hoặc dưới một ngọn đèn treo cao, bạn cầm bút chì chĩa đúng về phía ánh sáng. Bóng của nó là một chấm. Bạn vừa tìm ra cái hướng mà ánh sáng quên, và đó là cả một vương quốc, vì cây bút dài gấp đôi cũng thành một chấm.
-
-![Hình 5. Cây bút chĩa về phía ánh sáng có bóng là một chấm. Ba cây bút còn lại khác nhau mà bóng thì như nhau.](figs/5-pencils.svg)
-
-Giờ bạn kẻ trên giấy một đoạn dài năm xentimét. Đặt một đầu bút chì ở đầu đoạn thẳng rồi nghiêng nó cho đến khi bóng của nó che vừa khít đoạn ấy. Làm lại với một cây bút dài hơn. Rồi lại cầm cây bút cũ theo một kiểu khác. Những cây bút ấy chỉ khác nhau một khúc chĩa về phía ánh sáng. Đưa tờ giấy cho một người không nhìn thấy tay bạn, và hỏi xem cây bút dài bao nhiêu.
-
-## Câu đố
-
-1. Một cánh cổng nhận hai số và cho ra số thứ nhất trừ số thứ hai. Hãy kể ba thứ đi ra thành 5. Cánh cổng này quên cái gì?
-2. Một ngọn đèn treo ngay trên sàn, và $(x,y,z)$ thành $(x,y)$, trong đó $z$ là độ cao. Hạt nhân là gì? Một cái hộp và một cái tháp cùng đứng trên một viên gạch vuông và che vừa hết viên gạch. Cái sàn biết gì về chúng?
-3. Một cánh cổng giữ hai điều, ngoài ra bạn không biết gì thêm. Bạn thấy $(1,2)$ và $(4,3)$ đi ra ở cùng một chỗ. Hãy kể một thứ mà nó quên, không tính cái không có gì. Rồi kể thêm hai thứ nữa cũng đi ra ở đúng chỗ ấy.
-
-::: answers
-**1.** Ví dụ $(5,0)$, $(6,1)$ và $(12,7)$. Nó quên mọi thứ có hai số bằng nhau, tức là con phố của $(1,1)$. **2.** Hạt nhân là mọi $(0,0,z)$, đường thẳng đứng đi lên ngọn đèn. Cái sàn biết rằng cả hai cùng che viên gạch này. Nó không biết rằng một trong hai là cái tháp. **3.** Hiệu của chúng, $(3,1)$, bị quên. Cộng nó thêm một lần nữa thì được $(7,4)$, còn bớt nó khỏi $(1,2)$ thì được $(-2,1)$. Bạn chưa thấy cánh cổng mà đã biết cả một con phố của nó.
+::: {.answers}
+**Lời giải.** 1. Những vật rơi vào cùng một chỗ là một vật trong số đó cộng với cả hạt nhân. Nếu chỉ có một vật thì hạt nhân là $\{\mathbf 0\}$. Vậy cổng là đơn ánh, và không chỗ nào nhận quá một mũi tên. Có thể có chỗ không nhận được mũi tên nào. 2. Hạt nhân gồm mọi $(x,0)$, ảnh gồm mọi $(y,0)$, tức là cùng một đường thẳng, một lần ở trước cổng, một lần ở sau cổng. Lần đẩy đầu đưa mọi mũi tên về đường thẳng này, lần thứ hai đưa cả đường thẳng về không. 3. Đường $y=1$ không đi qua $(0,0)$, mà cổng tuyến tính nào cũng đưa vector không về vector không. Đường này cũng không phải không gian con: $(0,1)+(0,1)=(0,2)$ không nằm trên đó.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai đặt được lên đĩa cân một thứ ít hơn không có gì, và trà thì chẳng bao giờ nặng âm một trăm gam. Chùm bóng bay giúp được, vì không khí đẩy nó lên mạnh hơn trái đất kéo nó xuống, mà cái cân thì chỉ cho thấy phần chênh lệch. Nhưng muốn con phố chạy mãi về cả hai phía thì ta cần mọi con số, kể cả số âm. Trong một cửa tiệm thật, con phố 300 gam chỉ là một đoạn ngắn từ $(300,0)$ đến $(0,300)$, còn với 0 gam mà không có bóng bay thì Alice nói đúng.
+**Hỏi từ nhiều phía.** Thông cáo của Giải Nobel Y học năm 1979 viết rằng trên phim X-quang "chiều sâu bị mất", và mọi chi tiết nằm trên đường đi của tia đều chồng lên nhau. Giải năm ấy trao cho Allan Cormack và Godfrey Hounsfield vì phép chụp cắt lớp có máy tính hỗ trợ. Theo cách làm của họ, tia quét qua một lát cắt mỏng của cơ thể theo nhiều hướng, rồi máy tính dựng lại lát cắt bằng cách giải rất nhiều phương trình với bấy nhiêu ẩn số. Chỉ chụp một hướng thì hạt nhân rất lớn. Chụp nhiều hướng thì chẳng còn mấy thứ trốn được.
 
-## Trên bến tàu
+*Nguồn: "Giải Nobel Sinh lý học hoặc Y học năm 1979", thông cáo báo chí ngày 11 tháng 10 năm 1979, NobelPrize.org.*
 
-Cả buổi chiều Oliver ngồi trong bóng râm của nhà thuyền. Cậu bảo là tại trời nóng.
+**Hai hạt nhân trong một thứ tiếng.** Trong tiếng Anh, chữ *kernel* vốn chỉ phần nhân bên trong hạt. Năm 1903, Ivar Fredholm dùng chữ tiếng Pháp cùng nghĩa, *noyau*, để gọi một hàm số nằm trong phương trình tích phân, và một năm sau David Hilbert viết *Kern* bằng tiếng Đức. Hạt nhân trong truyện này có vẻ không dính dáng đến hạt nhân của hai ông. Lev Pontrjagin dùng chữ ấy trong đại số năm 1931, và bản tiếng Anh sau này của sách ông viết rằng đó là tập hợp mọi phần tử "đi vào phần tử đơn vị". Với các mũi tên, phần tử đơn vị của phép cộng là $\mathbf 0$, và thế là ta trở lại dấu chấm trên sàn.
 
-Cô Clara đi chợ về, đặt cái giỏ xuống cạnh cậu. Cô nhìn vào giỏ rất lâu. "Lúc đi trong đầu cô có ba món," cô nói, "mà trong này có hai." Rồi cô lục hết các túi tạp dề. Việc ấy cũng mất một lúc, nên cô vừa lục vừa hát.
-
-::: verse
-| Chợ về có chỉ, có đèn,
-| còn thêm thứ nữa lỡ quên dọc đường.
-| Thứ mua trong giỏ tỏ tường,
-| thứ quên nào biết mà thương, mà tìm.
-:::
-
-"Biết *được* chứ ạ," Alice nói. Miếng táo của cô dừng lại giữa đường lên miệng. "Lúc đi cô có ba. Lúc về cô có hai. Vậy là mất một, dù cô không biết đó là cái gì."
-
-"Thế thì giúp gì được cho cô," cô Clara nói.
-
-"Giúp được cháu ạ," Alice nói. Cô nhìn Oliver. "Người giữ sảnh có quyển sách ấy. Em muốn biết trong đó viết gì."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Cái nhân trong quả**
-
-Tiếng Anh gọi hạt nhân của ánh xạ là "kernel", tức là cái nhân nằm trong vỏ hạt. Năm 1931, trên tạp chí Mathematische Annalen, nhà tô pô học Lev Pontryagin dùng từ này bằng tiếng Đức cho những thứ mà một ánh xạ đưa về phần tử không. Lúc đầu người ta nói vậy về các nhóm. Bản dịch tiếng Anh năm 1946 cuốn sách của Pontryagin về nhóm tô pô có viết "the kernel of this homomorphism". Cũ hơn thế là cái nhân của phương trình tích phân, mà Ivar Fredholm gọi là "noyau" năm 1903 và David Hilbert gọi là "Kern" năm 1904. Có vẻ như hai cái nhân này chẳng liên quan gì đến nhau, ngoài cái tên.
-
-*Nguồn: "Earliest Known Uses of Some of the Words of Mathematics (K)", MacTutor History of Mathematics Archive.*
-:::
-
-::: card
-**Có thật đấy · Tấm ảnh không có chiều sâu**
-
-Tấm phim X quang thông thường đưa một cơ thể ba chiều xuống một tờ phim hai chiều. Khi giải Nobel Y học được công bố ngày 11 tháng 10 năm 1979, thông cáo báo chí nói rõ cái gì bị mất: "the dimension of depth", chiều sâu. Mọi chi tiết nằm trước sau nhau trên đường đi của tia đều chồng lên nhau. Giải được trao cho Allan Cormack và Godfrey Hounsfield vì một lối thoát. Một tấm ảnh thì đã quên chiều sâu, nhưng ta có thể chụp nhiều tấm từ nhiều phía, rồi một máy tính suy ra cái gì nằm ở đâu.
-
-*Nguồn: Thông cáo báo chí, The Nobel Prize in Physiology or Medicine 1979, nobelprize.org.*
-:::
-
-::: links
-**Truyện sau:** 6.3, *Quyển sổ kế toán của những cánh cổng*. Bên cạnh mỗi cánh cổng có ba con số, và cái bóng được nhìn thấy, méo mó mà còn nguyên.
-
-**Quay lại:** 6.1, *Cánh cổng giữ hai điều*. Ở đó ta biết rằng không có gì thì luôn đi về không có gì. Giờ ta biết còn ai cùng đi về đó.
-
-**Bưu thiếp từ ga N40** (Bài toán ngược): *"Oliver thân mến, chúng tôi gõ vào tường rồi vẽ căn phòng phía sau. Mỗi lần gõ thì có nhiều căn phòng cùng khớp. Thế là chúng tôi gõ chỗ khác, rồi lại chỗ khác nữa, cho đến khi chỉ còn một căn phòng. Nhớ mang theo bánh quy. Edmund & Sons, chi nhánh Sau Bức Tường."*
-
-**Trong Math3 Handbook:** A1, mục 6.2, các định nghĩa `def:kernel` và `def:image`, các mệnh đề `prop:kernel-image-subspaces`, `prop:kernel-injective` và `prop:fibers`.
-:::
+*Nguồn: Jeff Miller và các cộng tác viên, "Những lần dùng sớm nhất của một số từ toán học (K)", kho tư liệu lịch sử toán học MacTutor.*
