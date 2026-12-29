@@ -12,7 +12,7 @@ title: Một nửa, rồi một nửa của một nửa
 :::
 
 ::: sofar
-**Chuyện đã qua.** Oliver và Alice đang đi ngược một dòng sông không bao giờ ngừng, vì có ai đó ở đầu nguồn đã hỏi họ: "Tại một khoảnh khắc, nước chảy nhanh bao nhiêu?" Con tàu cuối cùng của mùa đông đã đưa họ qua mười một cửa âu, lên tới bến trú đông. Từ đây trở lên sông quá hẹp với tàu. Vậy là họ đi bộ. Lại một cái cọc nữa đứng bên đường, cái thứ ba rồi, trên có một con số và ngoài ra không có gì. Còn trước mặt họ là một cây cầu hết ngay giữa sông.
+**Chuyện đã qua.** Oliver và Alice đang đi ngược một dòng sông không bao giờ ngừng, vì có ai đó ở đầu nguồn đã hỏi họ: "Tại một khoảnh khắc, nước chảy nhanh bao nhiêu?" Con tàu cuối cùng của mùa đông đã đưa họ qua mười một cửa âu, lên tới bến mùa đông. Từ đây trở lên sông quá hẹp với tàu. Vậy là họ đi bộ. Lại một cái cọc nữa đứng bên đường, cái thứ ba rồi, trên có một con số và ngoài ra không có gì. Còn trước mặt họ là một cây cầu hết ngay giữa sông.
 :::
 
 Hết thì hết, chứ đấy vẫn là một cây cầu tử tế. Nó có thành cầu, có đèn, có cả tấm biển *Xin đừng phi ngựa*. Nó rời bờ, rộng, xám, đầy tin tưởng, đi ra đến tảng đá cuối cùng dưới sông. Đến đấy thì nó dừng, như thể vừa có người gọi vào ăn cơm.
