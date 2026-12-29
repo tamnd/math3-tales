@@ -28,12 +28,12 @@ def room(w, h, fl):
 def day(x, y, s=1.0):
     """The brass figure Day: a skirt and a sun for a head. (x, y) is the point under her feet."""
     rays = ''.join(f'<line x1="{12*cos(k*pi/5):.1f}" y1="{-50+12*sin(k*pi/5):.1f}" x2="{18*cos(k*pi/5):.1f}" y2="{-50+18*sin(k*pi/5):.1f}" stroke="#c98a12" stroke-width="3"/>' for k in range(10))
-    return f'<g transform="translate({x} {y}) scale({s})">{rays}<path d="M-15 0 L-5 -38 H5 L15 0 Z" fill="#f2c84b" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><circle cx="0" cy="-50" r="11" fill="#ffd95e" stroke="{INK}" stroke-width="2"/></g>'
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})">{rays}<path d="M-15 0 L-5 -38 H5 L15 0 Z" fill="#f2c84b" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><circle cx="0" cy="-50" r="11" fill="#ffd95e" stroke="{INK}" stroke-width="2"/></g>'
 
 
 def night(x, y, s=1.0):
     """The brass figure Night: a long blue cloak and a crescent for a head."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-13 0 L-9 -36 Q0 -44 9 -36 L13 0 Z" fill="#3d5a80" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><path d="M4 -64 A13 13 0 1 0 12 -44 A11 11 0 0 1 4 -64 Z" fill="#dfe6ee" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/></g>'
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-13 0 L-9 -36 Q0 -44 9 -36 L13 0 Z" fill="#3d5a80" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><path d="M4 -64 A13 13 0 1 0 12 -44 A11 11 0 0 1 4 -64 Z" fill="#dfe6ee" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/></g>'
 
 
 def frac(x, y, a, b, size=36, c=INK):
