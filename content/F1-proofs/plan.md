@@ -2,21 +2,6 @@
 
 F1, 12 chapters, 82 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
 
-## The text of the volume
-
-There is no `volume.yaml` yet, because each volume with that file becomes a book in the next release, also when it has no tale. The first pull request with a tale of F1 adds the file with this text and puts the folder into `content/series.yaml`.
-
-| Field | Text |
-| --- | --- |
-| title, en | The Kingdom of Why |
-| title, vi | Vương quốc Vì Sao |
-| slug | the-kingdom-of-why |
-| level | undergraduate |
-| handbook | Proofs |
-| colour | "#7c3aed" |
-| about, en | Twelve gates stand on the only railway line to the river, and none of them takes money. Each gate opens for a reason, and for nothing else. Oliver has many opinions. Alice has a piece of chalk. |
-| about, vi | Trên tuyến đường sắt duy nhất dẫn tới dòng sông có mười hai cánh cổng, và không cổng nào nhận tiền. Mỗi cổng chỉ mở khi nghe được một lý do. Oliver có rất nhiều ý kiến. Alice có một mẩu phấn. |
-
 ## The wish
 
 A letter without a name came on the last day of summer, at the end of A1: "How fast does it flow at one instant?" It has the stamp of the station N1. Oliver and Alice want to go there. There is only one line to N1, and it goes through the Kingdom of Why. Twelve gates stand across the rails. At each gate the traveller must give a new kind of reason, and then the guard punches the ticket.
