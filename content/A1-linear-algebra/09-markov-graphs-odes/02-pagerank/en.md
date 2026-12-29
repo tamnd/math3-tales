@@ -18,7 +18,7 @@ She took one of the red pencils from behind her ear, looked at a sheet on the ta
 
 Oliver read the slips aloud, and Alice made strokes.
 
-Edmund had written *The mayor, I suppose.* Nell had written *The mayor. Who else is there?* Sorrel had chosen the mayor because he signed her notices, and Clara because he said good morning to her clocks. The bookseller had chosen him because he bought a book each winter and brought it back in spring.
+Edmund had written *The mayor, I suppose.* Nell had written *The mayor. Who else is there?* Sorrel had chosen the mayor because he signed her notices, and Clara because he said good morning to her lamps. The bookseller had chosen him because he bought a book each winter and brought it back in spring.
 
 Thomas had written *The baker. We are the only two who are awake at four.* The baker had written *Rosamund. I get up by her.* And the mayor himself had written *Rosamund. Without her I would be late for everything.*
 
