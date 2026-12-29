@@ -178,7 +178,7 @@ Bác làm lại lần nữa, dù chẳng cần. Lần thứ ba thì bác hát.
 
 "Còn hai ngày," ông thợ bánh xe nói. Ông vẫn còn mười chiếc cánh phải bào.
 
-"Mà Chủ nhật thì dưới kia hết bánh mì," bác thợ xay nói. "Mai xe trượt đến lấy, có bao nhiêu lấy bấy nhiêu. Cái ông ấy đợi mười phút. Quá mười phút là ông ấy tính tiền, mà tính thì phải biết!"
+"Mà Chủ nhật thì cả thị trấn hết bánh mì," bác thợ xay nói. "Mai xe trượt đến lấy, có bao nhiêu lấy bấy nhiêu. Cái ông ấy đợi mười phút. Quá mười phút là ông ấy tính tiền, mà tính thì phải biết!"
 
 Ai cũng biết ông ấy là ai.
 
