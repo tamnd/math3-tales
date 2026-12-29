@@ -33,7 +33,7 @@ The copy with the corner of sheet one, and within five centimetres.
 | Lines in the copy | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Up to the power | 1 | 3 | 5 | 7 | 9 | 11 | 13 |
-| Good for so many metres, by the promise | 26 | 57 | 88 | 118 | 149 | 179 | 210 |
+| Good for so many metres, by the promise | 26 | 57 | 88 | 118 | 149 | 180 | 210 |
 
 Each further line buys about thirty metres. For 188 metres one needs seven lines, and then the promise is one centimetre: $4.7^{15}/15!=0.0092$.
 
