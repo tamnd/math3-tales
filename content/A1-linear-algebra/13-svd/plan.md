@@ -17,7 +17,7 @@ A1, Chapter 13, sections 13.1 to 13.7. This page is for writers. It tells the en
 
 The last gate gives everything back. There is a gap under the door, as high as a thumb, and there are two brass nails before it. What one pushes under the door from the left nail comes back at the right nail, changed. So one can find out what the gate does while it is still shut.
 
-In the floor before the gate there are three pairs of holes. A small gate can stand in each pair. When three machines stand there that do together what the gate does, the bolts slide. There are two bolts. The long one lies behind the steep line and the short one lies behind the flat line.
+In the floor before the gate there are three pairs of holes. A small gate can stand in each pair. When three machines stand there that do together what the gate does, the bolts slide. There are two bolts. The long one lies behind the line that rises to the right and the short one lies behind the line that falls.
 
 The three machines are of brass, and each has a frame that is as high as Alice. Two of them turn, and each has one wheel with the degrees on it. The middle one stretches, and it has two wheels, one for left and right and one for up and down. For forty years the keeper has dried cloths on them. They stay in the hall and come back in A2, C3, C5 and P8.
 
@@ -65,12 +65,12 @@ The professor draws squares of chalk on the floor, each as wide as a hand, round
 
 | What | Numbers |
 | --- | --- |
-| The gate | Rows 3 0 and 4 5. One step to the right comes out as (3, 4), one step up as (0, 5). The brass number is 15 |
-| The cross | (1, 1) comes out as (3, 9), and (−1, 1) comes out as (−3, 1). The long line of the door goes along (1, 3), and that is 71.6 degrees. The other line goes along (−3, 1) |
-| The angles of the cross | At the start 36.9 degrees between the two rods that come out, after a quarter turn 143.1 degrees, and half-way 90 degrees |
+| The gate | Rows 3 4 and 0 5. One step to the right comes out as (3, 0), one step up as (4, 5). The brass number is 15. The handbook has the same gate with rows and columns exchanged |
+| The cross | (1, 3) comes out as (15, 15), and (−3, 1) comes out as (−5, 5). The two lines of the door are the diagonals (1, 1) and (−1, 1), as in the picture of 6.7. The long way lies on the line that rises to the right |
+| The angles of the cross | At the start 51.3 degrees between the two rods that come out. It falls to 37.1 degrees, and after a quarter turn it is 128.7. It is square when the cross is turned by 71.6 degrees |
 | The wheels | The long one 3√5, about 6.71, and the short one √5, about 2.24. The long one is exactly three times the short one, and together they make 15 |
-| The turns | First 45 degrees to the right, last 71.6 degrees to the left |
-| The two halves | Rows 1.5 1.5 and 4.5 4.5 for the strong half, rows 1.5 −1.5 and −0.5 0.5 for the weak half |
+| The turns | First 71.6 degrees to the right, last 45 degrees to the left |
+| The two halves | Rows 1.5 4.5 and 1.5 4.5 for the strong half, rows 1.5 −0.5 and −1.5 0.5 for the weak half |
 | The mistakes of William, in hundredths | First machine: 3 0 over 0 2. Second machine: 2 2 over 2 2. The worst spoke of the first is wrong by 3, that of the second by 4. The bolt allows 3.5 |
 | Gate 88 in 13.4 | Rows 1 1 and 1 1.01. The ratio of its wheels is about 402 |
 | The gate that forgets in 13.5 | Rows 1 2 and 2 4. It has the wheels 5 and 0. The rod (3, 1) came out as (5, 10), and the way back gives (1, 2) |

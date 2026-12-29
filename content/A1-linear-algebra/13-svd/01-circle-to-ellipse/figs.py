@@ -1,10 +1,10 @@
 """The pictures of A1 13.1: the egg under the door, the wrong rods, three crosses, the holes, and the shadow of a ring."""
-from math import cos, pi, radians, sin
+from math import atan2, cos, degrees, pi, radians, sin
 
 from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, SOFT, arrow, cat, line, person, save, text
 
 STONE, JOINT, WALL, BRASS, CLOAK, CLAY = '#f4f0e4', '#d9d2bf', '#e3dcc9', '#b98d3c', '#8d8c88', '#e9d3b4'
-GATE = ((3, 0), (4, 5))
+GATE = ((3, 4), (0, 5))
 
 
 def go(p, m=GATE):
@@ -40,15 +40,9 @@ def lastgate(x, y, s=1.0):
     """The last gate, 330 high at s = 1, with two lines that meet at a square corner, a gap under the door, writing and a black number."""
     g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-128 0 V-210 A128 128 0 0 1 128 -210 V0 H104 V-210 A104 104 0 0 0 -104 -210 V0 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>'
     g += f'<path d="M-104 -10 V-210 A104 104 0 0 1 104 -210 V-10 Z" fill="#cdbb8f" stroke="{INK}" stroke-width="1.6"/><rect x="-104" y="-10" width="208" height="10" fill="{INK}"/>'
-    c, k = (0, -160), 46
-    g += g_lines(c, k)
+    g += line(-104, -56, 94, -254, INK, 2.2)+line(104, -56, -94, -254, INK, 2.2)
     g += ''.join(f'<path d="M{116*cos(radians(a)):.1f} {-210-116*sin(radians(a)):.1f} l{7*sin(radians(a)):.1f} {7*cos(radians(a)):.1f}" stroke="{INK}" stroke-width="2.4"/>' for a in range(8, 176, 7))
     return g+'</g>'
-
-
-def g_lines(c, k):
-    """The steep line along (1, 3) and the flat line along (-3, 1), across the whole door."""
-    return line(c[0]-k*1.05, c[1]+3.15*k, c[0]+k*1.05, c[1]-3.15*k, INK, 2.2)+line(c[0]+2.24*k, c[1]+2.24*k/3, c[0]-2.24*k, c[1]-2.24*k/3, INK, 2.2)
 
 
 CAT = ('<circle cx="0" cy="-.28" r=".3" fill="#6f7d8c"/><path d="M-.29 -.36 L-.27 -.76 L-.05 -.54 Z M.05 -.54 L.27 -.76 L.29 -.36 Z" fill="#6f7d8c"/><path d="M-.36 .62 C-.44 .16 -.2 -.02 0 -.02 C.2 -.02 .44 .16 .36 .62 Z" fill="#6f7d8c"/>'
@@ -87,21 +81,21 @@ if __name__ == '__main__':
 
     # ---- 2: the wrong rods
     W, H = 760, 430
-    b = [rect(0, 0, W, H, PAPER), field(20, 40, 300, 350, 170, 215, 22), field(400, 20, 340, 400, 590, 305, 14)]
-    b += [plate(170, 215, 22, GATE).replace(CAT, ''), plate(590, 305, 14, GATE).replace(CAT, '')]
-    for (x, y, k, f) in ((170, 215, 22, lambda p: p), (590, 305, 14, go)):
-        for p, c, w in (((1, 3), BLUE, 6), ((-3, 1), RED, 3.6)):
+    b = [rect(0, 0, W, H, PAPER), field(10, 40, 280, 350, 150, 215, 18), field(334, 20, 412, 400, 418, 320, 15)]
+    b += [plate(150, 215, 18, GATE).replace(CAT, ''), plate(418, 320, 15, GATE).replace(CAT, '')]
+    for (x, y, k, f) in ((150, 215, 18, lambda p: p), (418, 320, 15, go)):
+        for p, c, w in (((3, 3), BLUE, 6), ((-3, 3), RED, 3.6)):
             q = f(p)
             b += [arrow(x, y, x+k*q[0], y-k*q[1], c, w, 15)]
         b += [nail(x, y)]
-    b += [text(262, 132, '1, 3', 21, BLUE), text(68, 184, '−3, 1', 21, RED), text(684, 50, '3, 19', 21, BLUE), text(446, 356, '−9, −7', 21, RED)]
-    b += [arrow(336, 220, 384, 220, INK, 3.4, 13)]
-    save('2-wrong-rods.svg', W, H, b, 'On the left the egg with two rods along its axes, 1, 3 and minus 3, 1, at a right angle. On the right the same egg and what the gate makes of the rods: 3, 19, which is far too steep, and minus 9, minus 7, which points down to the left')
+    b += [text(262, 182, '3, 3', 21, BLUE), text(62, 160, '−3, 3', 21, RED), text(660, 98, '21, 15', 21, BLUE), text(506, 100, '3, 15', 21, RED)]
+    b += [arrow(296, 215, 328, 215, INK, 3.4, 13)]
+    save('2-wrong-rods.svg', W, H, b, 'On the left the egg with two rods along its axes, 3, 3 and minus 3, 3, at a right angle. On the right the same egg and what the gate makes of the rods: 21, 15, which is too flat, and 3, 15, which leans to the same side')
 
     # ---- 3: three crosses
     W, H = 760, 480
     b = [rect(0, 0, W, H, PAPER)]
-    for i, (f, lab) in enumerate(((0, '36.9°'), (45, '90°'), (90, '143.1°'))):
+    for i, (f, lab) in enumerate(((0, '51.3°'), (degrees(atan2(3, 1)), '90°'), (90, '128.7°'))):
         x0 = 14+250*i
         b += [field(x0, 14, 232, 150, x0+116, 89, 40), field(x0, 212, 232, 254, x0+116, 339, 17.5)]
         b += [f'<circle cx="{x0+116}" cy="89" r="40" fill="{CLAY}" opacity=".7" stroke="{INK}" stroke-width="1.4"/>', plate(x0+116, 339, 17.5, GATE).replace(CAT, '')]
@@ -112,7 +106,7 @@ if __name__ == '__main__':
             b += [line(x0+116, 339, x0+116-17.5*q[0], 339+17.5*q[1], c, w*.55, 'opacity=".45"'), arrow(x0+116, 339, x0+116+17.5*q[0], 339-17.5*q[1], c, w, 13)]
         b += [nail(x0+116, 89), nail(x0+116, 339), arrow(x0+116, 170, x0+116, 205, INK, 3, 12)]
         b += [rect(x0+148, 428, 76, 30, '#fffdf7', f'rx="6" stroke="{INK}" stroke-width="1.4"'), text(x0+186, 450, lab, 20)]
-    save('3-three-crosses.svg', W, H, b, 'Three times a round plate with a cross above, and below it the egg with the cross that comes out. At first the corner between the blue and the red rod is 36.9 degrees, with the cross turned by 45 degrees it is 90 degrees and lies along the axes of the egg, and after a quarter turn it is 143.1 degrees')
+    save('3-three-crosses.svg', W, H, b, 'Three times a round plate with a cross above, and below it the egg with the cross that comes out. At first the corner between the blue and the red rod is 51.3 degrees, with the cross turned by 71.6 degrees it is 90 degrees and lies along the axes of the egg, and after a quarter turn it is 128.7 degrees')
 
     # ---- 4: three pairs of holes
     W, H = 760, 360
@@ -158,5 +152,5 @@ if __name__ == '__main__':
     for p, c, w in (((cos(f), sin(f)), BLUE, 5), ((-sin(f), cos(f)), RED, 3)):
         q = go(p)
         b += [arrow(97, 135, 97+52*p[0], 135-52*p[1], c, w, 13), arrow(326, 136, 326+17*q[0], 136-17*q[1], c, w, 13)]
-    b += [nail(97, 135), nail(326, 136), text(400, 240, '46°', 20)]
-    save('play-still.svg', 460, 270, b, 'On the left a round plate with a cross of a blue and a red rod, a little turned. On the right the egg with the two rods that come out, and the corner between them is 46 degrees')
+    b += [nail(97, 135), nail(326, 136), text(400, 240, '37°', 20)]
+    save('play-still.svg', 460, 270, b, 'On the left a round plate with a cross of a blue and a red rod, a little turned. On the right the egg with the two rods that come out, and the corner between them is 37 degrees')

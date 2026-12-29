@@ -4,7 +4,7 @@ One square on the floor is as wide as a hand. The first number goes to the right
 """
 from math import acos, atan2, cos, degrees, hypot, isclose, pi, radians, sin, sqrt
 
-GATE = ((3, 0), (4, 5))  # the rows
+GATE = ((3, 4), (0, 5))  # the rows
 
 
 def go(p, m=GATE):
@@ -24,28 +24,28 @@ def cross(f, m=GATE):
 # The egg: walk round the plate and measure the half length and the half width.
 ring = [go((cos(t*pi/3600), sin(t*pi/3600))) for t in range(3600)]
 long, short = max(ring, key=lambda p: hypot(*p)), min(ring, key=lambda p: hypot(*p))
-assert isclose(hypot(*long), 3*sqrt(5)) and isclose(hypot(*short), sqrt(5))
+assert isclose(hypot(*long), 3*sqrt(5), abs_tol=1e-5) and isclose(hypot(*short), sqrt(5), abs_tol=1e-5)
 assert round(3*sqrt(5), 2) == 6.71 and round(sqrt(5), 2) == 2.24 and 13.4 < 6*sqrt(5) < 13.5 and 4.4 < 2*sqrt(5) < 4.5
-assert isclose(3*sqrt(5)*sqrt(5), 15) and 3*5-0*4 == 15
-assert isclose(long[1]/long[0], 3) and isclose(short[0]/short[1], -3)
-assert round(degrees(atan2(3, 1)), 1) == 71.6
+assert isclose(3*sqrt(5)*sqrt(5), 15) and 3*5-4*0 == 15
+assert isclose(long[1]/long[0], 1, abs_tol=.02) and isclose(short[0]/short[1], -1, abs_tol=.02)
 
 # Oliver sends the two lines of the door.
-assert go((1, 3)) == (3, 19) and go((-3, 1)) == (-9, -7)
-assert round(between((3, 19), (-9, -7))) == 137 and round(hypot(3, 19)) == 19
+assert go((3, 3)) == (21, 15) and go((-3, 3)) == (3, 15)
+assert round(between((21, 15), (3, 15))) == 43 and int(hypot(21, 15)) == 25
 
 # Alice turns the cross.
-assert go((1, 0)) == (3, 4) and go((0, 1)) == (0, 5) and go((-1, 0)) == (-3, -4)
+assert go((1, 0)) == (3, 0) and go((0, 1)) == (4, 5) and go((-1, 0)) == (-3, 0)
 print([(f, round(between(*cross(f)), 1)) for f in range(0, 91, 15)])
-assert round(between(*cross(0)), 1) == 36.9 and round(between(*cross(90)), 1) == 143.1
+assert round(between(*cross(0)), 1) == 51.3 and round(between(*cross(90)), 1) == 128.7
 angles = [between(*cross(f)) for f in range(91)]
-assert all(a < b for a, b in zip(angles, angles[1:], strict=False)) and isclose(angles[45], 90)
-assert go((1, 1)) == (3, 9) and go((-1, 1)) == (-3, 1) and 3*-3+9*1 == 0
+assert [round(angles[f], 1) for f in range(0, 91, 15)] == [51.3, 39.2, 37.1, 43.2, 62.4, 99.1, 128.7]
+assert angles[71] < 90 < angles[72] and round(degrees(atan2(3, 1)), 1) == 71.6 and round(angles[22]) == 37
+assert go((1, 3)) == (15, 15) and go((-3, 1)) == (-5, 5) and 15*-5+15*5 == 0
 
 # The secret: the table that is made of the gate and its mirror image.
 AtA = [[sum(GATE[k][i]*GATE[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
-assert AtA == [[25, 20], [20, 25]] and go((1, 1), AtA) == (45, 45) and go((-1, 1), AtA) == (-5, 5)
-assert go((1, -2)) == (3, -6) and go((0, 1)) == (0, 5)  # the arrows that keep their direction, with 3 and 5
+assert AtA == [[9, 12], [12, 41]] and go((1, 3), AtA) == (45, 135) and go((-3, 1), AtA) == (-15, 5)
+assert go((1, 0)) == (3, 0) and go((2, 1)) == (10, 5)  # the arrows that keep their direction, with 3 and 5
 
 # Puzzles. 1: a gate with the rows 0 2 and 3 0. 2: a quarter turn and twice as large. 3: the slide.
 assert go((1, 0), ((0, 2), (3, 0))) == (0, 3) and go((0, 1), ((0, 2), (3, 0))) == (2, 0) and 0*0-2*3 == -6

@@ -27,7 +27,7 @@ Euclid was there already. He had been in the shop when they left, and he sat in 
 
 "I know what the number means now," said Oliver. "It tells how many times larger the egg is than the round thing. And I've brought the egg."
 
-He took Frederick's long plate out of his bag and leaned it against the door, with its middle on the place where the two fine lines met. It lay there as if it had been cut out for it. The long way of the plate ran along the steep line, and the short way ran along the flat one.
+He took Frederick's long plate out of his bag and leaned it against the door, with its middle on the place where the two fine lines met. It lay there as if it had been cut out for it. The long way of the plate ran along the line that rises to the right, and the short way ran along the one that falls.
 
 They waited. The keeper held up the lantern. A cloth dripped.
 
@@ -57,7 +57,7 @@ Something scraped inside. Then, at the right nail, something slid out from under
 
 "The gate has laid an egg," said Oliver.
 
-They lifted it, the four of them, and took care not to turn it. Then they held it against the door. The long way lay on the steep line, and the short way lay on the flat one.
+They lifted it, the four of them, and took care not to turn it. Then they held it against the door. The long way lay on the rising line, and the short way lay on the falling one.
 
 "*Round as a penny you come to my door*," said Alice. "It does what it says! You give it something, and it gives you back what it makes of it. It works while it's shut!"
 
@@ -65,9 +65,9 @@ They lifted it, the four of them, and took care not to turn it. Then they held i
 
 Then the gate could be asked, and one could ask with rods. The professor drew squares on the floor with chalk, each of them as wide as a hand, round the left nail and round the right one. The keeper brought a bundle of brass rods.
 
-A rod that went one hand to the right went in, and it came out as (3, 4), three to the right and four up. A rod that went one hand up, to the door, came out as (0, 5).
+A rod that went one hand to the right went in, and it came out as (3, 0), three to the right and none up. A rod that went one hand up, to the door, came out as (4, 5).
 
-"Then we have the whole gate," said the professor, and he wrote its four numbers in his notebook. "Three, nought, four, five."
+"Then we have the whole gate," said the professor, and he wrote its four numbers in his notebook. "Three, four, nought, five."
 
 But the gate stayed shut.
 
@@ -75,25 +75,25 @@ But the gate stayed shut.
 
 "There's nothing to find," said Oliver. "They're on the door! It was like that with Frederick. We put a line in along the long way of the egg, and it came out along the same line, only longer. So I send the two lines, and they'll come back as the two lines."
 
-He put a rod along the steep line, one hand to the right and three up. It took a while. Then out of the gap came the end of a rod, and more rod, and it ran across the chalk and over the floor for nineteen hands, until it hit the professor on the shoe. It had come out as (3, 19). That was much too steep.
+He put a rod along the rising line, three hands to the right and three up. It took a while. Then out of the gap came the end of a rod, and more rod, and it ran across the chalk and over the floor for twenty-five hands, until it hit the professor on the shoe. It had come out as (21, 15). That was too flat.
 
 "And the other," said Oliver, a little less loudly.
 
-The other one, (−3, 1), came out as (−9, −7) and pointed at the washing. Between the two there was no square corner. There was not even anything that wanted to be one.
+The other one, (−3, 3), came out as (3, 15). It ought to have pointed to the left, and it pointed to the right as well. Between the two there was no square corner. There was not even anything that wanted to be one.
 
 ![Figure 2. The same egg twice. On the left are the two lines of the door, and on the right is what the gate makes of them.](figs/2-wrong-rods.svg)
 
-"The pots of Frederick pulled each other evenly," said the professor. "What the first did to the second, the second did to the first. Look at this one. It pulls the right-hand rod up by four. And the other rod? How far does it pull that to the right?"
+"The pots of Frederick pulled each other evenly," said the professor. "What the first did to the second, the second did to the first. Look at this one. It pulls the upright rod to the right by four. And the other rod? How far does it pull that up?"
 
-"Not at all," said Oliver. He pulled his nineteen hands of rod out of the way. "So this gate is lopsided. What comes out along the lines has gone in somewhere else."
+"Not at all," said Oliver. He pulled his twenty-five hands of rod out of the way. "So this gate is lopsided. What comes out along the lines has gone in somewhere else."
 
 "Yes," said Alice. "But where?"
 
 ## A cross on a nail
 
-She laid two rods across each other and tied them with string, so that they made a square corner. That was a cross with four spokes, and the middle of it went on the left nail. If one spoke pointed to the right, the next one pointed to the door. The gate had already told them what became of these two: (3, 4) and (0, 5). It was a thin corner. The professor held his half circle of brass against it.
+She laid two rods across each other and tied them with string, so that they made a square corner. That was a cross with four spokes, and the middle of it went on the left nail. If one spoke pointed to the right, the next one pointed to the door. The gate had already told them what became of these two: (3, 0) and (4, 5). It was a thin corner. The professor held his half circle of brass against it.
 
-"Thirty-seven degrees," he said. "A little less."
+"Fifty-one degrees," he said. "A little more."
 
 Alice wrote it down and turned the cross by a quarter, just to be thorough. Then she laughed.
 
@@ -101,7 +101,7 @@ Alice wrote it down and turned the cross by a quarter, just to be thorough. Then
 
 "No, it isn't," said Oliver. "I mean, it is. But look what comes out."
 
-Now the first spoke pointed to the door, and it came out as (0, 5). The second one pointed to the left, and it came out as (−3, −4). It was a wide corner, a hundred and forty-three degrees.
+Now the first spoke pointed to the door, and it came out as (4, 5). The second one pointed to the left, and it came out as (−3, 0). It was a wide corner, a hundred and twenty-nine degrees.
 
 The cross was the same one. The first corner had been much too narrow, and the second one was much too wide. Alice looked at the two numbers in her notebook, and she stopped laughing.
 
@@ -110,24 +110,28 @@ What does she know now, before she has sent anything else through the gate? Say 
 ::: {.play #cross-turner}
 ![](figs/play-still.svg)
 
-**The cross on the nail.** Turn the cross on the left until the two rods that come out on the right have a square corner. Then press the button. There are four gates to try, and one of them will surprise you. On paper: draw the crosses (1, 0) with (0, 1), (2, 1) with (−1, 2), and (1, 1) with (−1, 1), send all of them through the gate with the rows 3 0 and 4 5, and measure the corners.
+**The cross on the nail.** Turn the cross on the left until the two rods that come out on the right have a square corner. Then press the button. There are four gates to try, and one of them will surprise you. On paper: draw the crosses (1, 0) with (0, 1), (1, 1) with (−1, 1), and (1, 3) with (−3, 1), send all of them through the gate with the rows 3 4 and 0 5, and measure the corners.
 :::
 
-"It doesn't jump," said Alice. "If I turn the cross a little, then what comes out turns a little too. It begins at thirty-seven and ends at a hundred and forty-three. So on the way it *must* go past ninety. There is a square one, and I needn't even look for it to know that."
+"It doesn't jump," said Alice. "If I turn the cross a little, then what comes out turns a little too. It begins at fifty-one and ends at a hundred and twenty-nine. So on the way it *must* go past ninety. There is a square one, and I needn't even look for it to know that."
 
 "I'd still look for it," said Oliver.
 
-They turned the cross by fifteen degrees at a time, and he measured.
+They turned the cross by fifteen degrees at a time, and he measured. After the first turn the corner had thirty-nine degrees, and after the second one thirty-seven.
+
+"It's getting *narrower*," said Oliver. "It's going the wrong way."
+
+"It may go where it likes," said Alice. "It has to be at a hundred and twenty-nine in the end. Turn."
 
 | Cross turned by | 0° | 15° | 30° | 45° | 60° | 75° | 90° |
 |---|---|---|---|---|---|---|---|
-| Corner that comes out | 36.9° | 40.9° | 56.3° | 90° | 123.7° | 139.1° | 143.1° |
+| Corner that comes out | 51.3° | 39.2° | 37.1° | 43.2° | 62.4° | 99.1° | 128.7° |
 
-It was half-way. The spoke (1, 1) went in, and it came out as (3, 9). The spoke (−1, 1) went in, and it came out as (−3, 1).
+Between sixty and seventy-five it had run past ninety. So Oliver went back and turned by one degree at a time, and he stopped where the first spoke went one hand to the right for each three that it went up. The spoke (1, 3) went in, and it came out as (15, 15). The spoke (−3, 1) went in, and it came out as (−5, 5).
 
-"Three times minus three is minus nine," said Oliver, who had learned that from Verity. "Nine times one is nine. Together nought. It's square, and not only nearly."
+"Fifteen times minus five is minus seventy-five," said Oliver, who had learned that from Verity. "Fifteen times five is seventy-five. Together nought. It's square, and not only nearly."
 
-The long rod lay along the steep line of the door, and the short one lay along the flat line.
+The long rod lay along the rising line of the door, and the short one lay along the falling line.
 
 ![Figure 3. The cross goes in three times, and three times it comes out differently. Look at the corner between the blue rod and the red one.](figs/3-three-crosses.svg)
 
@@ -141,7 +145,7 @@ Nothing opened. But somewhere behind the door something clicked, once, like a to
 
 "There's still the number," said Oliver. He climbed on the shoulders of the professor with a wet cloth in his hand. Under the first black there was some more black. Then there was a one, and beside it a five.
 
-"Fifteen! Three times five less four times nought. That's right too." He looked down at the egg, which was leaning against the wall with its offended cat. The professor laid his ruler on it. The plate had gone in with one hand from the middle to the rim. Along the steep line the egg now had six hands and seven tenths, and along the flat line it had two and a quarter, or a hair less.
+"Fifteen! Three times five less four times nought. That's right too." He looked down at the egg, which was leaning against the wall with its offended cat. The professor laid his ruler on it. The plate had gone in with one hand from the middle to the rim. Along the rising line the egg now had six hands and seven tenths, and along the falling line it had two and a quarter, or a hair less.
 
 "Six point seven one times two point two four," said Oliver. "That makes fifteen as well."
 
@@ -172,17 +176,17 @@ Then a drop fell on the notebook of the professor, right on the nought. They all
 
 A gate sends each vector $\mathbf x$ to a vector $A\mathbf x$. If $\mathbf x$ runs round the circle with radius 1, then $A\mathbf x$ runs round an ellipse. The gate of the tale has
 
-$$A=\begin{pmatrix}3&0\\4&5\end{pmatrix},\qquad A\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}3\\9\end{pmatrix},\qquad A\begin{pmatrix}-1\\1\end{pmatrix}=\begin{pmatrix}-3\\1\end{pmatrix}.$$
+$$A=\begin{pmatrix}3&4\\0&5\end{pmatrix},\qquad A\begin{pmatrix}1\\3\end{pmatrix}=\begin{pmatrix}15\\15\end{pmatrix},\qquad A\begin{pmatrix}-3\\1\end{pmatrix}=\begin{pmatrix}-5\\5\end{pmatrix}.$$
 
 Two directions at a right angle go in, and two directions at a right angle come out. They are the axes of the ellipse. Half its length and half its width are called the **singular values** of $A$, and here they are $\sigma_1=3\sqrt5\approx6.71$ and $\sigma_2=\sqrt5\approx2.24$.
 
 One can find them without a protractor. The square of a length is a product of a vector with itself, so
 
-$$\lVert A\mathbf x\rVert^2=(A\mathbf x)\cdot(A\mathbf x)=\mathbf x\cdot(A^{\mathsf T}A\,\mathbf x),\qquad A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}.$$
+$$\lVert A\mathbf x\rVert^2=(A\mathbf x)\cdot(A\mathbf x)=\mathbf x\cdot(A^{\mathsf T}A\,\mathbf x),\qquad A^{\mathsf T}A=\begin{pmatrix}9&12\\12&41\end{pmatrix}.$$
 
-The table $A^{\mathsf T}A$ pulls evenly, even when $A$ is lopsided. Its number in the corner above is the same as the one in the corner below. So it is a table for Frederick, and it has perpendicular directions of its own: $(1,1)$ with the number 45, and $(-1,1)$ with the number 5. These are the two spokes, and the singular values are $\sqrt{45}$ and $\sqrt5$. They work for each table with real numbers, also in space and beyond it, and there the circle is a ball.
+The table $A^{\mathsf T}A$ pulls evenly, even when $A$ is lopsided. Its number in the corner above is the same as the one in the corner below. So it is a table for Frederick, and it has perpendicular directions of its own: $(1,3)$ with the number 45, and $(-3,1)$ with the number 5. These are the two spokes, and the singular values are $\sqrt{45}$ and $\sqrt5$. The handbook takes the same gate with its rows and columns exchanged. That one has other spokes, but the same two singular values. They work for each table with real numbers, also in space and beyond it, and there the circle is a ball.
 
-They are not the eigenvalues of Chapter 8. This gate has two arrows that keep their direction, $(0,1)$ with the number 5 and $(1,-2)$ with the number 3. They are not perpendicular, and neither of them is stretched the most.
+They are not the eigenvalues of Chapter 8. This gate has two arrows that keep their direction, $(1,0)$ with the number 3 and $(2,1)$ with the number 5. They are not perpendicular, and neither of them is stretched the most.
 
 ## Try it at home: the shadow of a cross
 
@@ -196,7 +200,7 @@ Turn the ring like a steering wheel, without changing the slant. The corner in t
 
 1. A gate sends the rod $(1,0)$ to $(0,3)$ and the rod $(0,1)$ to $(2,0)$. How long and how wide is the egg that it makes of a plate with radius 1? What does its brass number say?
 2. There is a gate from which *each* cross comes out square, however one turns it. It is not the gate that leaves everything alone. What does its egg look like?
-3. The slide sends $(1,0)$ to $(1,0)$ and $(0,1)$ to $(1,1)$. Alice's cross comes out with 45 degrees at first and with 135 after a quarter turn. Is it square exactly half-way?
+3. The slide sends $(1,0)$ to $(1,0)$ and $(0,1)$ to $(1,1)$. Alice's cross comes out with 45 degrees at first and with 135 after a quarter turn. The one is as much too narrow as the other is too wide. So is it square exactly half-way?
 
 ::: answers
 **1.** These two rods are square before and after, so they are the spokes. The egg is 6 long and 4 wide, and it stands upright. The number is $0\cdot0-2\cdot3=-6$, because the gate also turns the plate over. **2.** It is a circle. A gate that turns everything by a quarter and makes it twice as large is one of them. **3.** No. Half-way, the spokes are $(1,1)$ and $(-1,1)$. They come out as $(2,1)$ and $(0,1)$, and that is only 63.4 degrees. One has to turn a little further, to 58.3 degrees. There must be a square place, but nobody has promised that it lies in the middle.

@@ -1,8 +1,8 @@
 Tales.start('cross-turner', (box, lang) => {
   const { el, num, arrow } = Tales, vi = lang === 'vi', T = (e, v) => vi ? v : e, rad = Math.PI / 180;
   const gates = [
-    { m: [3, 0, 4, 5], name: T('The last gate', 'Cánh cổng cuối cùng'), why: T('The two spokes lie on the axes of the egg, and so on the two lines of the door.', 'Hai căm nằm đúng trên hai trục của quả trứng, tức là trên hai đường khắc của cánh cổng.') },
-    { m: [1, 1, 0, 1], name: T('The slide', 'Cổng trượt'), why: T('It was not half-way this time. There is always a square place, but it need not lie in the middle.', 'Lần này không phải ở chính giữa. Lúc nào cũng có một chỗ vuông, nhưng nó chẳng cần nằm ở giữa.') },
+    { m: [3, 4, 0, 5], name: T('The last gate', 'Cánh cổng cuối cùng'), why: T('The two spokes lie on the axes of the egg, and so on the two lines of the door.', 'Hai căm nằm đúng trên hai trục của quả trứng, tức là trên hai đường khắc của cánh cổng.') },
+    { m: [1, 1, 0, 1], name: T('The slide', 'Cổng trượt'), why: T('It is too narrow at the start by just as much as it is too wide at the end, and still the square place is not in the middle.', 'Lúc đầu thiếu bao nhiêu thì lúc cuối thừa bấy nhiêu, thế mà chỗ vuông vẫn không nằm ở chính giữa.') },
     { m: [0, -2, 2, 0], name: T('A gate with a round egg', 'Cổng có quả trứng tròn'), why: T('And here is the surprise: each place is right. This gate turns and makes larger, its egg is a circle, and a circle has no longest way.', 'Bất ngờ là ở đây: chỗ nào cũng đúng. Cổng này xoay và phóng to, quả trứng của nó là hình tròn, mà hình tròn thì không có chiều nào dài nhất.') },
     { m: [1, 2, 3, 1], name: T('A gate that turns the plate over', 'Cổng lật úp cái đĩa'), why: T('The plate has been turned over: red and blue have changed places. Two square spokes are there all the same.', 'Cái đĩa bị lật úp: đỏ và xanh đổi bên cho nhau. Vậy mà hai căm vuông vẫn có.') }];
   let g = 0, turn = 0;

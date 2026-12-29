@@ -27,7 +27,7 @@ Euclid đã ở đó rồi. Lúc họ đi thì nó còn trong tiệm, thế mà 
 
 "Bây giờ cháu biết con số ấy nói gì rồi," Oliver nói. "Nó bảo quả trứng rộng gấp mấy lần cái thứ tròn. Mà cháu có mang quả trứng đi đây."
 
-Cậu lấy trong túi ra cái đĩa dài của ông Frederick và dựng vào cánh cổng, tâm đĩa đặt đúng chỗ hai đường khắc gặp nhau. Vừa như đo mà cắt. Chiều dài của đĩa chạy theo đường dốc, chiều ngắn chạy theo đường thoải.
+Cậu lấy trong túi ra cái đĩa dài của ông Frederick và dựng vào cánh cổng, tâm đĩa đặt đúng chỗ hai đường khắc gặp nhau. Vừa như đo mà cắt. Chiều dài của đĩa chạy theo đường đi lên về bên phải, chiều ngắn chạy theo đường đi xuống.
 
 Họ đợi. Người giữ sảnh giơ đèn lồng lên. Một tấm khăn nhỏ nước tong tong.
 
@@ -57,7 +57,7 @@ Bên trong có tiếng gì sột soạt. Rồi ở chỗ cái đinh bên phải,
 
 "Cánh cổng đẻ trứng rồi," Oliver nói.
 
-Cả bốn người cùng khiêng nó lên, cẩn thận không để nó xoay đi chút nào. Rồi họ áp nó vào cánh cổng. Chiều dài nằm trên đường dốc, chiều ngắn nằm trên đường thoải.
+Cả bốn người cùng khiêng nó lên, cẩn thận không để nó xoay đi chút nào. Rồi họ áp nó vào cánh cổng. Chiều dài nằm trên đường đi lên, chiều ngắn nằm trên đường đi xuống.
 
 "*Đồng xu tròn trịa vào đây*," Alice đọc. "Nó nói sao làm vậy! Mình đưa nó thứ gì, nó trả lại mình đúng thứ mà nó làm ra. Cổng đóng mà nó vẫn chạy!"
 
@@ -65,9 +65,9 @@ Cả bốn người cùng khiêng nó lên, cẩn thận không để nó xoay �
 
 Vậy là có thể hỏi cánh cổng, và hỏi bằng thanh đồng. Giáo sư lấy phấn kẻ ô lên sàn, mỗi ô rộng bằng một bàn tay, quanh cái đinh bên trái và quanh cái đinh bên phải. Người giữ sảnh mang ra một bó thanh đồng.
 
-Thanh đi sang phải một ô thì vào, rồi ra thành (3, 4), sang phải ba, lên trên bốn. Thanh đi lên một ô, về phía cổng, thì ra thành (0, 5).
+Thanh đi sang phải một ô thì vào, rồi ra thành (3, 0), sang phải ba, chẳng lên ô nào. Thanh đi lên một ô, về phía cổng, thì ra thành (4, 5).
 
-"Thế là ta có trọn cánh cổng rồi," giáo sư nói và ghi bốn con số của nó vào sổ. "Ba, không, bốn, năm."
+"Thế là ta có trọn cánh cổng rồi," giáo sư nói và ghi bốn con số của nó vào sổ. "Ba, bốn, không, năm."
 
 Nhưng cánh cổng vẫn đóng.
 
@@ -75,25 +75,25 @@ Nhưng cánh cổng vẫn đóng.
 
 "Việc gì phải tìm," Oliver nói. "Chúng nằm sờ sờ trên cổng kia kìa! Ở chỗ ông Frederick cũng thế thôi. Mình đưa vào một đường dọc theo chiều dài quả trứng thì nó ra vẫn đúng đường ấy, chỉ dài hơn. Bây giờ anh đưa hai đường khắc vào, và nó sẽ trả lại hai đường khắc."
 
-Cậu đặt một thanh dọc theo đường dốc, sang phải một ô, lên trên ba. Phải chờ một lúc. Rồi từ khe hở thò ra một đầu thanh đồng, rồi thêm một khúc, thêm khúc nữa, nó chạy qua hết ô phấn, chạy tiếp trên sàn, mười chín ô cả thảy, cho đến lúc húc vào mũi giày của giáo sư. Nó ra thành (3, 19). Dốc quá mức.
+Cậu đặt một thanh dọc theo đường đi lên, sang phải ba ô, lên trên ba. Phải chờ một lúc. Rồi từ khe hở thò ra một đầu thanh đồng, rồi thêm một khúc, thêm khúc nữa, nó chạy qua hết ô phấn, chạy tiếp trên sàn, hai mươi lăm ô cả thảy, cho đến lúc húc vào mũi giày của giáo sư. Nó ra thành (21, 15). Thoải quá mức.
 
 "Còn thanh kia," Oliver nói, nhỏ hơn lúc nãy một chút.
 
-Thanh kia, (−3, 1), ra thành (−9, −7) và chỉ về phía đống khăn đang phơi. Giữa hai thanh không có góc vuông nào. Đến một góc có ý muốn vuông cũng không có.
+Thanh kia, (−3, 3), ra thành (3, 15). Đáng lẽ phải chỉ sang trái thì nó cũng chỉ sang phải nốt. Giữa hai thanh không có góc vuông nào. Đến một góc có ý muốn vuông cũng không có.
 
 ![Hình 2. Vẫn quả trứng ấy, vẽ hai lần. Bên trái là hai đường khắc trên cổng, bên phải là thứ mà cánh cổng làm ra từ chúng.](figs/2-wrong-rods.svg)
 
-"Đồ gốm của Frederick kéo nhau rất công bằng," giáo sư nói. "Cái thứ nhất làm gì cái thứ hai thì cái thứ hai làm lại đúng thế. Cháu nhìn cổng này xem. Thanh nằm ngang bị nó kéo lên bốn ô. Còn thanh kia? Thanh kia bị kéo sang ngang mấy ô?"
+"Đồ gốm của Frederick kéo nhau rất công bằng," giáo sư nói. "Cái thứ nhất làm gì cái thứ hai thì cái thứ hai làm lại đúng thế. Cháu nhìn cổng này xem. Thanh đứng bị nó kéo sang phải bốn ô. Còn thanh kia? Thanh nằm ngang bị kéo lên mấy ô?"
 
-"Không ô nào ạ," Oliver nói. Cậu lôi thanh đồng mười chín ô sang một bên cho khỏi vướng. "Vậy là cổng này thiên vị. Thứ đi ra theo hai đường khắc thì lúc vào phải nằm ở chỗ khác."
+"Không ô nào ạ," Oliver nói. Cậu lôi thanh đồng hai mươi lăm ô sang một bên cho khỏi vướng. "Vậy là cổng này thiên vị. Thứ đi ra theo hai đường khắc thì lúc vào phải nằm ở chỗ khác."
 
 "Đúng rồi," Alice nói. "Nhưng ở chỗ nào?"
 
 ## Chữ thập trên cái đinh
 
-Cô đặt hai thanh bắt chéo nhau rồi lấy dây buộc lại cho thành góc vuông. Vậy là có một chữ thập bốn căm, và tâm của nó đặt lên cái đinh bên trái. Khi một căm chỉ sang phải thì căm tiếp theo chỉ về phía cổng. Hai căm ấy thành gì thì cánh cổng đã nói rồi: (3, 4) và (0, 5). Một góc hẹp. Giáo sư áp cái thước nửa vòng tròn bằng đồng của ông vào.
+Cô đặt hai thanh bắt chéo nhau rồi lấy dây buộc lại cho thành góc vuông. Vậy là có một chữ thập bốn căm, và tâm của nó đặt lên cái đinh bên trái. Khi một căm chỉ sang phải thì căm tiếp theo chỉ về phía cổng. Hai căm ấy thành gì thì cánh cổng đã nói rồi: (3, 0) và (4, 5). Một góc hẹp. Giáo sư áp cái thước nửa vòng tròn bằng đồng của ông vào.
 
-"Ba mươi bảy độ," ông nói. "Kém một chút."
+"Năm mươi mốt độ," ông nói. "Hơn một chút."
 
 Alice ghi lại, rồi xoay chữ thập đi một phần tư vòng, cho đủ lệ bộ thôi. Rồi cô bật cười.
 
@@ -101,7 +101,7 @@ Alice ghi lại, rồi xoay chữ thập đi một phần tư vòng, cho đủ l
 
 "Không phải," Oliver nói. "À, thì đúng là nó. Nhưng em nhìn cái đi ra kìa."
 
-Bây giờ căm thứ nhất chỉ về phía cổng, và nó ra thành (0, 5). Căm thứ hai chỉ sang trái, và nó ra thành (−3, −4). Một góc rộng, một trăm bốn mươi ba độ.
+Bây giờ căm thứ nhất chỉ về phía cổng, và nó ra thành (4, 5). Căm thứ hai chỉ sang trái, và nó ra thành (−3, 0). Một góc rộng, một trăm hai mươi chín độ.
 
 Chữ thập thì vẫn thế. Góc thứ nhất hẹp quá nhiều, góc thứ hai rộng quá nhiều. Alice nhìn hai con số trong sổ, và cô thôi cười.
 
@@ -110,24 +110,28 @@ Lúc này cô đã biết điều gì, dù chưa đưa thêm thứ gì qua cổn
 ::: {.play #cross-turner}
 ![](figs/play-still.svg)
 
-**Chữ thập trên cái đinh.** Hãy xoay chữ thập bên trái cho đến khi hai thanh đi ra bên phải làm thành góc vuông. Rồi bấm nút. Có bốn cánh cổng để thử, và một cánh sẽ làm bạn bất ngờ. Trên giấy: hãy vẽ ba chữ thập (1, 0) với (0, 1), (2, 1) với (−1, 2), và (1, 1) với (−1, 1), đưa cả ba qua cánh cổng có hàng 3 0 và hàng 4 5, rồi đo các góc.
+**Chữ thập trên cái đinh.** Hãy xoay chữ thập bên trái cho đến khi hai thanh đi ra bên phải làm thành góc vuông. Rồi bấm nút. Có bốn cánh cổng để thử, và một cánh sẽ làm bạn bất ngờ. Trên giấy: hãy vẽ ba chữ thập (1, 0) với (0, 1), (1, 1) với (−1, 1), và (1, 3) với (−3, 1), đưa cả ba qua cánh cổng có hàng 3 4 và hàng 0 5, rồi đo các góc.
 :::
 
-"Nó không nhảy cóc," Alice nói. "Em xoay chữ thập một tí thì cái đi ra cũng xoay một tí. Nó bắt đầu ở ba mươi bảy và kết thúc ở một trăm bốn mươi ba. Vậy trên đường đi nó *phải* qua chín mươi. Có một chỗ vuông, và chẳng cần tìm em cũng biết là có."
+"Nó không nhảy cóc," Alice nói. "Em xoay chữ thập một tí thì cái đi ra cũng xoay một tí. Nó bắt đầu ở năm mươi mốt và kết thúc ở một trăm hai mươi chín. Vậy trên đường đi nó *phải* qua chín mươi. Có một chỗ vuông, và chẳng cần tìm em cũng biết là có."
 
 "Anh thì anh vẫn cứ tìm," Oliver nói.
 
-Họ xoay chữ thập mỗi lần mười lăm độ, và cậu đo.
+Họ xoay chữ thập mỗi lần mười lăm độ, và cậu đo. Xoay lần thứ nhất, góc còn ba mươi chín độ. Xoay lần thứ hai, còn ba mươi bảy.
+
+"Nó *hẹp* lại kìa," Oliver nói. "Nó đi ngược đường rồi."
+
+"Nó thích đi đâu thì đi," Alice nói. "Đằng nào cuối cùng nó cũng phải có mặt ở một trăm hai mươi chín. Anh xoay tiếp đi."
 
 | Chữ thập xoay đi | 0° | 15° | 30° | 45° | 60° | 75° | 90° |
 |---|---|---|---|---|---|---|---|
-| Góc đi ra | 36,9° | 40,9° | 56,3° | 90° | 123,7° | 139,1° | 143,1° |
+| Góc đi ra | 51,3° | 39,2° | 37,1° | 43,2° | 62,4° | 99,1° | 128,7° |
 
-Nó ở đúng giữa đường. Căm (1, 1) đi vào, và ra thành (3, 9). Căm (−1, 1) đi vào, và ra thành (−3, 1).
+Giữa sáu mươi và bảy mươi lăm nó đã chạy qua chín mươi. Oliver bèn quay lại, xoay từng độ một, và cậu dừng ở chỗ căm thứ nhất cứ sang phải một ô thì lên trên ba ô. Căm (1, 3) đi vào, và ra thành (15, 15). Căm (−3, 1) đi vào, và ra thành (−5, 5).
 
-"Ba nhân trừ ba là trừ chín," Oliver nói, cái này cậu học của cô Verity. "Chín nhân một là chín. Cộng lại bằng không. Vuông, mà vuông thật chứ không phải gần vuông."
+"Mười lăm nhân trừ năm là trừ bảy mươi lăm," Oliver nói, cái này cậu học của cô Verity. "Mười lăm nhân năm là bảy mươi lăm. Cộng lại bằng không. Vuông, mà vuông thật chứ không phải gần vuông."
 
-Thanh dài nằm theo đường dốc của cánh cổng, thanh ngắn nằm theo đường thoải.
+Thanh dài nằm theo đường đi lên của cánh cổng, thanh ngắn nằm theo đường đi xuống.
 
 ![Hình 3. Chữ thập đi vào ba lần, và ba lần đi ra một khác. Bạn hãy nhìn góc giữa thanh xanh và thanh đỏ.](figs/3-three-crosses.svg)
 
@@ -141,7 +145,7 @@ Chẳng có gì mở ra. Nhưng đâu đó sau cánh cổng có tiếng tách, m
 
 "Còn con số nữa," Oliver nói. Cậu trèo lên vai giáo sư, tay cầm miếng khăn ướt. Dưới lớp đen thứ nhất là một lớp đen nữa. Rồi hiện ra số một, và bên cạnh là số năm.
 
-"Mười lăm! Ba nhân năm trừ bốn nhân không. Thế là cũng đúng nốt." Cậu nhìn xuống quả trứng đang dựng ở tường, có con mèo mặt dỗi trên đó. Giáo sư đặt thước lên. Lúc đi vào, từ tâm đĩa ra mép là một ô. Bây giờ, dọc đường dốc, quả trứng có sáu ô bảy phần mười, còn dọc đường thoải thì hai ô một phần tư, kém một sợi tóc.
+"Mười lăm! Ba nhân năm trừ bốn nhân không. Thế là cũng đúng nốt." Cậu nhìn xuống quả trứng đang dựng ở tường, có con mèo mặt dỗi trên đó. Giáo sư đặt thước lên. Lúc đi vào, từ tâm đĩa ra mép là một ô. Bây giờ, dọc đường đi lên, quả trứng có sáu ô bảy phần mười, còn dọc đường đi xuống thì hai ô một phần tư, kém một sợi tóc.
 
 "Sáu phẩy bảy mốt nhân hai phẩy hai tư," Oliver nói. "Cũng ra mười lăm."
 
@@ -172,17 +176,17 @@ Họ hạ đèn xuống xem. Có bụi, và dưới lớp bụi có một cái l
 
 Cánh cổng đưa mỗi vector $\mathbf x$ đến vector $A\mathbf x$. Khi $\mathbf x$ chạy quanh đường tròn bán kính 1 thì $A\mathbf x$ chạy quanh một hình elip. Cánh cổng trong truyện là
 
-$$A=\begin{pmatrix}3&0\\4&5\end{pmatrix},\qquad A\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}3\\9\end{pmatrix},\qquad A\begin{pmatrix}-1\\1\end{pmatrix}=\begin{pmatrix}-3\\1\end{pmatrix}.$$
+$$A=\begin{pmatrix}3&4\\0&5\end{pmatrix},\qquad A\begin{pmatrix}1\\3\end{pmatrix}=\begin{pmatrix}15\\15\end{pmatrix},\qquad A\begin{pmatrix}-3\\1\end{pmatrix}=\begin{pmatrix}-5\\5\end{pmatrix}.$$
 
 Hai hướng vuông góc đi vào, hai hướng vuông góc đi ra. Hai hướng đi ra là hai trục của elip. Nửa chiều dài và nửa chiều rộng của nó gọi là các **giá trị kỳ dị** của $A$, và ở đây chúng là $\sigma_1=3\sqrt5\approx6{,}71$ và $\sigma_2=\sqrt5\approx2{,}24$.
 
 Không có thước đo góc cũng tìm được chúng. Bình phương của độ dài là tích của một vector với chính nó, nên
 
-$$\lVert A\mathbf x\rVert^2=(A\mathbf x)\cdot(A\mathbf x)=\mathbf x\cdot(A^{\mathsf T}A\,\mathbf x),\qquad A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}.$$
+$$\lVert A\mathbf x\rVert^2=(A\mathbf x)\cdot(A\mathbf x)=\mathbf x\cdot(A^{\mathsf T}A\,\mathbf x),\qquad A^{\mathsf T}A=\begin{pmatrix}9&12\\12&41\end{pmatrix}.$$
 
-Bảng $A^{\mathsf T}A$ kéo rất công bằng, kể cả khi $A$ thiên vị. Con số ở góc trên bằng đúng con số ở góc dưới. Vậy nó là một bảng dành cho ông Frederick, và nó có những hướng riêng vuông góc với nhau: $(1,1)$ với con số 45, và $(-1,1)$ với con số 5. Đó chính là hai cái căm, và các giá trị kỳ dị là $\sqrt{45}$ và $\sqrt5$. Với bảng số thực nào cũng làm được như thế, trong không gian và cả xa hơn nữa, chỉ khác là khi ấy đường tròn thành quả bóng.
+Bảng $A^{\mathsf T}A$ kéo rất công bằng, kể cả khi $A$ thiên vị. Con số ở góc trên bằng đúng con số ở góc dưới. Vậy nó là một bảng dành cho ông Frederick, và nó có những hướng riêng vuông góc với nhau: $(1,3)$ với con số 45, và $(-3,1)$ với con số 5. Đó chính là hai cái căm, và các giá trị kỳ dị là $\sqrt{45}$ và $\sqrt5$. Trong sổ tay Handbook, cánh cổng này được đổi hàng thành cột. Hai cái căm khi ấy khác đi, nhưng hai giá trị kỳ dị thì vẫn thế. Với bảng số thực nào cũng làm được như thế, trong không gian và cả xa hơn nữa, chỉ khác là khi ấy đường tròn thành quả bóng.
 
-Chúng không phải là các trị riêng của Chương 8. Cánh cổng này có hai mũi tên giữ nguyên hướng, $(0,1)$ với con số 5 và $(1,-2)$ với con số 3. Hai mũi tên ấy không vuông góc, và chẳng mũi tên nào bị kéo dài nhất.
+Chúng không phải là các trị riêng của Chương 8. Cánh cổng này có hai mũi tên giữ nguyên hướng, $(1,0)$ với con số 3 và $(2,1)$ với con số 5. Hai mũi tên ấy không vuông góc, và chẳng mũi tên nào bị kéo dài nhất.
 
 ## Thử tại nhà: cái bóng của chữ thập
 
@@ -196,7 +200,7 @@ Hãy xoay cái vòng như xoay vô lăng, và giữ nguyên độ nghiêng. Góc
 
 1. Có cánh cổng đưa thanh $(1,0)$ đến $(0,3)$ và đưa thanh $(0,1)$ đến $(2,0)$. Từ cái đĩa bán kính 1, nó làm ra quả trứng dài bao nhiêu, rộng bao nhiêu? Con số bằng đồng của nó là mấy?
 2. Có cánh cổng mà chữ thập *nào* đi qua cũng ra vuông, xoay kiểu gì cũng thế. Nó không phải là cánh cổng để yên mọi thứ. Quả trứng của nó trông thế nào?
-3. Phép trượt đưa $(1,0)$ đến $(1,0)$ và đưa $(0,1)$ đến $(1,1)$. Chữ thập của Alice lúc đầu ra góc 45 độ, xoay một phần tư vòng thì ra 135 độ. Vậy đúng giữa đường nó có vuông không?
+3. Phép trượt đưa $(1,0)$ đến $(1,0)$ và đưa $(0,1)$ đến $(1,1)$. Chữ thập của Alice lúc đầu ra góc 45 độ, xoay một phần tư vòng thì ra 135 độ. Bên này thiếu bao nhiêu thì bên kia thừa bấy nhiêu. Vậy đúng giữa đường nó có vuông không?
 
 ::: answers
 **1.** Hai thanh này trước vuông, sau cũng vuông, vậy chúng chính là hai cái căm. Quả trứng dài 6, rộng 4, và nó đứng dựng. Con số là $0\cdot0-2\cdot3=-6$, vì cánh cổng còn lật úp cái đĩa. **2.** Nó là hình tròn. Cánh cổng xoay mọi thứ đi một phần tư vòng và phóng to gấp đôi là một cánh như thế. **3.** Không. Ở giữa đường, hai căm là $(1,1)$ và $(-1,1)$. Chúng ra thành $(2,1)$ và $(0,1)$, và góc ấy chỉ có 63,4 độ. Phải xoay thêm chút nữa, đến 58,3 độ. Chỗ vuông thì chắc chắn có, nhưng chẳng ai hứa rằng nó nằm ở chính giữa.
