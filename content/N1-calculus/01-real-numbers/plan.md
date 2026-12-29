@@ -74,6 +74,8 @@ The batons are a bill (1.1), a missing rule (1.2), a promise with a date (1.3), 
 
 - **Fenoth**, the ferrywoman. Her cap says FERRYMAN. It hung on the hook when she came, and it is warm. She says little, counts everything and is fair. The name is made from *fen* and *oth*, "never". A search of the web on 2026-12-29 found one figure of a private game with this name and no book or film.
 - **The two rope makers**, a married couple. They have only their trade and no names. They have one shed and two doors. She works with a knife, and he works with boxes.
+- **The boy with the sledge**. He brings the orders and the messages of the shed. He is paid by the errand.
+- **The lamp keeper**. He lives at the landing on the other side and fries fish each evening at six.
 - The Edmund of this land rents out boots by the half hour. He sold the rope with the guarantee "a mark for every fraction", and the guarantee is true.
 
 ## Things that must agree
