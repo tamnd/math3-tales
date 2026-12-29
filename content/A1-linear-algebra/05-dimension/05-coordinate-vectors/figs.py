@@ -1,5 +1,5 @@
 """The pictures of A1 5.5. The maps, the list and the curve are drawn from the numbers of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, arrow, line, person, save, text
 
 BRASS, VELVET = '#d3a63c', '#a3243b'
 THOMAS = ('officer', {'coat': '#2f5a86', 'hair': '#b9b4a8'})
@@ -21,7 +21,7 @@ def duck(x, y, s=1, d=1):
 # ---- 1: the pond at night
 b = ['<rect width="760" height="400" fill="#33455c"/><circle cx="630" cy="70" r="30" fill="#f6ebc4"/><circle cx="643" cy="62" r="26" fill="#33455c"/>']
 b += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f6ebc4"/>' for x, y, r in ((70, 60, 2), (150, 110, 1.6), (250, 46, 2.2), (330, 96, 1.5), (430, 54, 2), (520, 118, 1.7), (720, 130, 2), (560, 36, 1.5))]
-b += [f'<path d="M0 220 C160 190 420 206 760 186 V400 H0 Z" fill="#53684f"/>', *(house(x, y, h, '#8f8574') for x, y, h in ((60, 214, 46), (112, 210, 40), (690, 194, 42)))]
+b += ['<path d="M0 220 C160 190 420 206 760 186 V400 H0 Z" fill="#53684f"/>', *(house(x, y, h, '#8f8574') for x, y, h in ((60, 214, 46), (112, 210, 40), (690, 194, 42)))]
 b += ['<ellipse cx="500" cy="318" rx="236" ry="66" fill="#6f8fa8" stroke="#3d4f42" stroke-width="5"/><path d="M590 292 q22 6 44 0 M600 304 q14 4 30 0" stroke="#f6ebc4" stroke-width="3" fill="none"/>']
 b += [f'<path d="M{x} {y} q-3 -34 {d} -58" stroke="#7f9a5c" stroke-width="4" fill="none"/><ellipse cx="{x+d}" cy="{y-62}" rx="4" ry="11" fill="#6b4a2f"/>' for x, y, d in ((700, 352, 8), (716, 344, 14), (684, 362, -4))]
 b += [duck(430, 306, 1.15, -1), duck(560, 340, 1.15, -1), '<path d="M392 318 q40 10 78 0 M520 354 q40 10 80 0" stroke="#dfe9ee" stroke-width="2" fill="none"/>']
