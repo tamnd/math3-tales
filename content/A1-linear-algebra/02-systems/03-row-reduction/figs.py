@@ -1,85 +1,197 @@
-"""The pictures of A1 2.3: the poured scales, a step with a way back and one without, and the film of the form."""
-from math import cos, pi, sin
+"""The eight pictures of A1 2.3, drawn from the notes and their row operations."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import FOURTH, NOTES, OLIVER, TIDY, TRIANGLE, reduced, stairs
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
-
-WALL, FLOOR, DONE = '#efe2c8', '#a98a63', '#cfe0c0'
-
-
-def scales(x, y, L=70, tilt=0, drop=150, c='#7d6a3a'):
-    """A pair of hanging scales with its hook at (x, y). Returns the drawing and the middles of the two pans."""
-    t = tilt*pi/180; ends = [(x-L*cos(t), y+30+L*sin(t)), (x+L*cos(t), y+30-L*sin(t))]
-    b = [line(x, y-14, x, y+30, INK, 2.5), line(*ends[0], *ends[1], c, 7), f'<circle cx="{x}" cy="{y+30}" r="6" fill="{GOLD}" stroke="{INK}"/>']
-    for ex, ey in ends:
-        b += [line(ex, ey, ex-38, ey+drop, INK, 1.3), line(ex, ey, ex+38, ey+drop, INK, 1.3), f'<path d="M{ex-44:.1f} {ey+drop:.1f} H{ex+44:.1f} C{ex+34:.1f} {ey+drop+15:.1f} {ex-34:.1f} {ey+drop+15:.1f} {ex-44:.1f} {ey+drop:.1f} Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.3"/>']
-    return ''.join(b), [(ex, ey+drop) for ex, ey in ends]
-
-
-def apple(x, y):
-    return f'<path d="M{x-11} {y-10} C{x-13} {y-22} {x-3} {y-22} {x} {y-18} C{x+3} {y-22} {x+13} {y-22} {x+11} {y-10} C{x+9} {y+1} {x-9} {y+1} {x-11} {y-10} Z" fill="{RED}" stroke="{INK}"/>'+line(x, y-18, x+3, y-26, INK, 2)
-
-
-def pear(x, y):
-    return f'<path d="M{x-10} {y-9} C{x-10} {y-18} {x-4} {y-18} {x-4} {y-25} C{x-3} {y-31} {x+3} {y-31} {x+4} {y-25} C{x+4} {y-18} {x+10} {y-18} {x+10} {y-9} C{x+9} {y+1} {x-9} {y+1} {x-10} {y-9} Z" fill="#b7c36a" stroke="{INK}"/>'+line(x, y-29, x+3, y-36, INK, 2)
-
-
-def stone(x, y):
-    return f'<path d="M{x-18} {y} L{x-20} {y-16} L{x-10} {y-24} L{x+14} {y-22} L{x+20} {y-8} L{x+17} {y} Z" fill="#9aa3ad" stroke="{INK}" stroke-width="1.3"/>'
-
-
-def brick(x, y):
-    return f'<rect x="{x-17}" y="{y-26}" width="34" height="26" fill="#b5533a" stroke="{INK}" stroke-width="1.3"/>'+line(x-17, y-13, x+17, y-13, '#8d3d2a', 2)
-
-
-# ---- 1: one pair of scales is poured into the other
-b = [f'<rect width="760" height="400" fill="{WALL}"/>', *(line(0, y, 760, y, '#e4d4b4', 2) for y in range(80, 330, 50)), f'<rect y="330" width="760" height="70" fill="{FLOOR}"/>', *(line(0, y, 760, y, '#94764f', 1.5) for y in (352, 376)), f'<rect width="760" height="26" y="22" fill="{WOOD}" stroke="{INK}"/>']
-for x, left, right in ((118, [apple, pear], [stone]), (342, [pear]*3, [brick]), (640, [apple, *[pear]*4], [stone, brick])):
-    s, pans = scales(x, 60, 56, 0, 180); b.append(s)
-    for (px, py), things in zip(pans, (left, right), strict=True):
-        n = len(things); gap = 23 if n < 4 else 17.5
-        if right == [stone, brick] and n == 2: gap = 38
-        b += [f(px+(i-(n-1)/2)*gap, py) for i, f in enumerate(things)]
-b += [text(230, 200, '+', 44), arrow(462, 180, 520, 180, GREEN, 6, 16)]
-b += [person('abel', 494, 392, 1.02, 1, 60), person('alice', 238, 392, 1.0, 1, -40)]
-save('1-scales.svg', 760, 400, b, 'Two level pairs of scales, one with an apple and a pear against a stone, one with three pears against a brick; on the right the same things together on one pair of scales, which is level too; the professor and Alice stand below')
+PIVOT, HOT = (BLUE, .45), (ORANGE, .35)
+TEXT = {
+    'en': dict(
+        three=['everything × 3', 'add another pair', 'swap'], added='added', old='old notes', new='changed notes',
+        down='row 2 − 2 × row 1', back='row 2 + 2 × row 1', truth='true stays true', any='x, y, z: any numbers', nowback='no way back', times='× 0',
+        panels=['x + y = 10, 2x + y = 16', 'x + y = 10, y = 4', 'x = 6, y = 4'], x='tea', y='cinnamon',
+        ops=['the staircase', 'row 2 × (−1)', 'row 2 − row 3', 'row 1 − row 3 − row 2'], pivot='pivot', alice='Alice starts with note 1',
+        oliver='Oliver starts with note 3', same='the same reduced form', note='note', sum='note 4 = note 1 + note 2', r='rank 3',
+        road=[('Old notes', 'three weighings'), ('Row operations', 'each has a way back'), ('Staircase', 'depends on the route'),
+              ('Rank', 'count the pivots'), ('Reduced form', 'only one'), ('Answer', 'the same as before')],
+        titles=['Three pictures of level scales: all blocks three times, blocks from another pair added, and two pairs that change places',
+                'The old notes on the left and the changed notes on the right, with an arrow in each direction',
+                'A note times 0 becomes 0 = 0. The arrow back is crossed out',
+                'Three small pictures of two lines. The lines turn, and the crossing stays at (6, 4)',
+                'Four tables, from the staircase to the reduced form with 5, 3 and 4 in the last column',
+                'Two different staircases with arrows to the same reduced table',
+                'A table with four rows becomes a staircase with three pivots and a row of zeros',
+                'Six steps: old notes, row operations, staircase, rank, reduced form, answer']),
+    'vi': dict(
+        three=['tất cả nhân 3', 'thêm một chiếc cân khác', 'đổi chỗ'], added='phần thêm vào', old='phiếu cũ', new='phiếu đã sửa',
+        down='hàng 2 − 2 × hàng 1', back='hàng 2 + 2 × hàng 1', truth='đúng thì vẫn đúng', any='x, y, z: số nào cũng được', nowback='không có đường về',
+        times='× 0', panels=['x + y = 10, 2x + y = 16', 'x + y = 10, y = 4', 'x = 6, y = 4'], x='trà', y='quế',
+        ops=['bậc thang', 'hàng 2 × (−1)', 'hàng 2 − hàng 3', 'hàng 1 − hàng 3 − hàng 2'], pivot='phần tử trụ', alice='Alice bắt đầu từ phiếu 1',
+        oliver='Oliver bắt đầu từ phiếu 3', same='cùng một dạng rút gọn', note='phiếu', sum='phiếu 4 = phiếu 1 + phiếu 2', r='hạng 3',
+        road=[('Phiếu cũ', 'ba lần cân'), ('Biến đổi hàng', 'bước nào cũng có về'), ('Bậc thang', 'tùy lối đi'),
+              ('Hạng', 'đếm phần tử trụ'), ('Dạng rút gọn', 'chỉ có một'), ('Đáp số', 'vẫn như trước')],
+        titles=['Ba hình cân thăng bằng: mọi khối nhân ba, thêm khối của một chiếc cân khác, và hai chiếc cân đổi chỗ',
+                'Phiếu cũ ở bên trái, phiếu đã sửa ở bên phải, có mũi tên đi cả hai chiều',
+                'Tờ phiếu nhân 0 thành 0 = 0. Mũi tên quay về bị gạch chéo',
+                'Ba hình nhỏ vẽ hai đường thẳng. Các đường quay, giao điểm vẫn ở (6; 4)',
+                'Bốn bảng số, từ bậc thang đến dạng rút gọn có 5, 3 và 4 ở cột cuối',
+                'Hai bậc thang khác nhau, có mũi tên cùng chỉ đến một bảng rút gọn',
+                'Bảng bốn hàng trở thành bậc thang có ba phần tử trụ và một hàng toàn số 0',
+                'Sáu bước: phiếu cũ, biến đổi hàng, bậc thang, hạng, dạng rút gọn, đáp số']),
+}
 
 
-# ---- 2: with a way back and without one
-def note(x, y, nums, c, mark=()):
-    g = f'<rect x="{x-6}" y="{y-6}" width="180" height="48" rx="6" fill="#fffdf4" stroke="{c}" stroke-width="3"/>'
-    for i, v in enumerate(nums): g += (f'<rect x="{x+i*42}" y="{y}" width="40" height="36" fill="{DONE}"/>' if i in mark else '')+text(x+20+i*42+(2 if i == 3 else 0), y+25, str(v).replace('-', '−'), 20)
-    return g+line(x+125, y-2, x+125, y+38, INK, 2)
+def table(s, x, y, rows, num, w=40, h=34, fill=None):
+    """An augmented matrix. It returns its width."""
+    n = len(rows[0]) - 1
+    for i, row in enumerate(rows):
+        for j, v in enumerate(row):
+            colour, opacity = (fill or {}).get((i, j), (SAND, 1))
+            whole = v == int(v)
+            words = num(int(v)) if whole else f'{num(int(v.numerator))}/{v.denominator}'
+            s.cell(x + j * (w + 4) + (12 if j == n else 0), y + i * (h + 4), w, h, words, colour, opacity)
+    wide, high = (n + 1) * (w + 4) + 8, len(rows) * (h + 4) - 4
+    s.line(x + n * (w + 4) + 4, y - 3, x + n * (w + 4) + 4, y + high + 3, INK, 1.5)
+    for side, turn in ((x - 6, 6), (x + wide + 6, -6)):
+        s.path(f'M{side + turn} {y - 5}H{side}V{y + high + 5}H{side + turn}', stroke=INK, width=2)
+    return wide
 
 
-b = [f'<rect width="640" height="430" fill="{PAPER}"/>', '<rect x="8" y="8" width="624" height="198" rx="14" fill="#eef3e6"/>', '<rect x="8" y="222" width="624" height="200" rx="14" fill="#f6e4dc"/>']
-b += [note(40, 40, (1, 1, 1, 12), BLUE), note(40, 130, (2, 1, 1, 17), RED), note(430, 40, (1, 1, 1, 12), BLUE), note(430, 130, (1, 0, 0, 5), RED)]
-b += [arrow(238, 92, 396, 92, GREEN, 6, 17), arrow(396, 138, 238, 138, GREEN, 6, 17), text(317, 78, '− 1 ×', 20, GREEN), text(317, 166, '+ 1 ×', 20, GREEN)]
-b += [note(40, 254, (1, 1, 1, 12), BLUE), note(40, 346, (2, 1, 1, 17), RED), note(430, 254, (-1, 0, 0, -5), BLUE), note(430, 346, (1, 0, 0, 5), RED)]
-b += [arrow(238, 296, 396, 296, RED, 6, 17), line(396, 356, 238, 356, SOFT, 6, 'stroke-dasharray="10 10"'), line(300, 339, 334, 373, RED, 6), line(334, 339, 300, 373, RED, 6)]
-save('2-back.svg', 640, 430, b, 'Above: two rows of numbers become two others, the first row stays, and arrows go there and back. Below: both rows are changed at once, an arrow goes there, and the way back is crossed out')
+def pivots(rows):
+    return {(i, next(j for j, v in enumerate(r[:-1]) if v)): PIVOT for i, r in enumerate(rows) if any(r[:-1])}
 
-# ---- 3: the film of the form
-FRAMES = [([(1, 1, 1, 12), (2, 1, 1, 17), (1, 2, 3, 23)], set()), ([(1, 1, 1, 12), (0, 1, 1, 7), (0, 0, 1, 4)], {(1, 0), (2, 0), (2, 1), (0, 0), (1, 1), (2, 2)}),
-          ([(1, 1, 1, 12), (0, 1, 0, 3), (0, 0, 1, 4)], {(1, 0), (2, 0), (2, 1), (0, 0), (1, 1), (2, 2), (1, 2)}), ([(1, 0, 0, 5), (0, 1, 0, 3), (0, 0, 1, 4)], {(i, j) for i in range(3) for j in range(3)})]
-b = [f'<rect width="760" height="230" fill="{INK}"/>', *(f'<rect x="{x}" y="{y}" width="14" height="14" rx="3" fill="{PAPER}"/>' for x in range(14, 750, 30) for y in (12, 204))]
-for f, (m, done) in enumerate(FRAMES):
-    x0 = 14+f*186
-    b.append(f'<rect x="{x0}" y="38" width="174" height="154" rx="4" fill="#fffdf4"/>')
-    for i, r in enumerate(m):
-        for j, v in enumerate(r):
-            x, y = x0+8+j*39+(4 if j == 3 else 0), 50+i*44
-            b += [f'<rect x="{x}" y="{y}" width="36" height="40" fill="{DONE if (i, j) in done else "#f1ead8"}" stroke="#b9b09c"/>', text(x+18, y+27, v, 20, GREEN if f == 3 and j == 3 else INK)]
-    b.append(line(x0+126.5, 46, x0+126.5, 182, INK, 2))
-save('3-film.svg', 760, 230, b, 'A strip of film with four frames; in each a table of three rows and four columns; more and more squares are green, until in the last frame there are ones on the diagonal and 5, 3, 4 on the right')
 
-# ---- the play, standing still
-b = [f'<rect width="420" height="300" fill="{PAPER}"/>']
-for i, r in enumerate(((1, 1, 1, 12), (0, 1, 1, 7), (1, 2, 3, 23))):
-    for j, v in enumerate(r):
-        x, y = 90+j*58+(6 if j == 3 else 0), 18+i*52
-        b += [f'<rect x="{x}" y="{y}" width="54" height="46" fill="{DONE if v == 0 else "#f1ead8"}" stroke="#b9b09c"/>', text(x+27, y+31, v, 23)]
-b += [line(265, 12, 265, 174, INK, 2.5), f'<rect x="84" y="118" width="246" height="54" rx="6" fill="none" stroke="{RED}" stroke-width="4"/><rect x="84" y="14" width="246" height="54" rx="6" fill="none" stroke="{BLUE}" stroke-width="4"/>']
-b += [f'<path d="M340 42 C376 60 376 120 344 142" fill="none" stroke="{GREEN}" stroke-width="4"/>', arrow(352, 137, 338, 146, GREEN, 4, 13)]
-b += [f'<rect x="{x}" y="196" width="52" height="36" rx="8" fill="{c}" stroke="{INK}"/>'+text(x+26, 221, s, 19, k) for x, s, c, k in ((58, '−2', PAPER, INK), (122, '−1', INK, PAPER), (186, '½', PAPER, INK), (250, '2', PAPER, INK), (314, '0', PAPER, INK))]
-b += [f'<path d="M190 274 C190 252 230 252 230 270" fill="none" stroke="{INK}" stroke-width="4"/>', arrow(193, 266, 189, 280, INK, 4, 13)]
-save('play-still.svg', 420, 300, b, 'A table of three rows and four columns, one row framed in blue and one in red, an arrow from the blue row to the red one; below are buttons with numbers and an arrow that turns back')
+def scales(s, x, y, left, right, k=1.0):
+    """A level balance. left and right are the colours of the blocks, from the bottom to the top."""
+    s.line(x, y, x, y + 118 * k, INK, 3)
+    s.poly([(x - 20 * k, y + 124 * k), (x, y + 112 * k), (x + 20 * k, y + 124 * k)], fill=INK)
+    s.line(x - 62 * k, y, x + 62 * k, y, INK, 3)
+    for side, blocks in ((-62 * k, left), (62 * k, right)):
+        for d in (-30, 30):
+            s.line(x + side, y, x + side + d * k, y + 84 * k, GREY, 1.2)
+        s.line(x + side - 34 * k, y + 85 * k, x + side + 34 * k, y + 85 * k, INK, 3)
+        for i, (colour, wide) in enumerate(blocks):
+            s.rect(x + side - wide * k / 2, y + (66 - 19 * i) * k, wide * k, 17 * k, colour, INK, 1, r=2)
+
+
+def allowed(t, num):
+    s = Sheet(700, 230)
+    grey = '#b9b9b9'
+    for k in range(3):
+        s.text((116, 350, 584)[k], 24, f"{k + 1}. {t['three'][k]}", bold=True)
+    scales(s, 116, 56, [('#398d76', 34), (grey, 34), (grey, 34)], [('#5b6470', 34), (grey, 34), (grey, 34)], 1.05)
+    scales(s, 350, 56, [('#398d76', 34), (grey, 22)], [('#5b6470', 34), (grey, 22)], 1.05)
+    scales(s, 521, 96, [('#398d76', 34)], [('#5b6470', 34)], .58)
+    scales(s, 639, 96, [(ORANGE, 34)], [(ORANGE, 34)], .58)
+    s.path('M521 82Q580 48 634 77', stroke=INK, width=2)
+    s.arrow(629, 74, 640, 82, INK, 2, head=9)
+    s.path('M639 180Q580 212 526 185', stroke=INK, width=2)
+    s.arrow(531, 188, 520, 180, INK, 2, head=9)
+    s.rect(180, 206, 18, 14, grey, INK, 1, r=2)
+    s.text(206, 219, t['added'], at='start', size=15)
+    return s
+
+
+def there_and_back(t, num):
+    s = Sheet(700, 210)
+    s.text(116, 30, t['old'], bold=True)
+    s.text(584, 30, t['new'], bold=True)
+    table(s, 24, 56, NOTES, num, fill={(1, j): HOT for j in range(4)})
+    table(s, 492, 56, [NOTES[0], [0, -1, -1, -7], NOTES[2]], num, fill={(1, j): HOT for j in range(4)})
+    s.arrow(232, 92, 468, 92, INK, 2.5)
+    s.text(350, 80, t['down'], bold=True, size=15)
+    s.arrow(468, 134, 232, 134, INK, 2.5)
+    s.text(350, 158, t['back'], bold=True, size=15)
+    s.text(350, 119, t['truth'], size=15)
+    return s
+
+
+def nought(t, num):
+    s = Sheet(700, 190)
+    for i, word in enumerate(('x + y + z = 12', '2x + y + z = 17', 'x + 2y + 3z = 23')):
+        s.rect(30, 24 + i * 50, 190, 40, SAND, GREY, 1.2, r=5)
+        s.text(125, 50 + i * 50, word)
+        s.rect(450, 24 + i * 50, 80, 40, SAND, GREY, 1.2, r=5)
+        s.text(490, 50 + i * 50, '0 = 0')
+    s.arrow(236, 66, 436, 66, INK, 2.5)
+    s.text(336, 54, t['times'], bold=True)
+    s.arrow(436, 120, 236, 120, GREY, 2.5, '7 6')
+    s.line(324, 106, 348, 134, ORANGE, 5)
+    s.line(348, 106, 324, 134, ORANGE, 5)
+    s.text(336, 160, t['nowback'], size=15)
+    s.text(616, 92, t['any'].split(': ')[0], bold=True)
+    s.text(616, 114, t['any'].split(': ')[1], size=14)
+    return s
+
+
+def turning(t, num):
+    s = Sheet(700, 270)
+    for k in range(3):
+        x0 = 40 + k * 228
+        s.text(x0 + 90, 22, t['panels'][k], bold=True, size=15)
+        p = s.plane(x0, 232, 15, (0, 11), (0, 11), step=2, names=('', ''))
+        s.text(x0 + 160, 225, t['x'], at='start', size=14)
+        s.text(x0 + 8, 52, t['y'], at='start', size=14)
+        s.line(*(p(6, 0) if k == 2 else p(0, 10)), *(p(6, 10.4) if k == 2 else p(10, 0)), BLUE, 3)
+        s.line(*(p(2.8, 10.4) if k == 0 else p(0, 4)), *(p(8, 0) if k == 0 else p(10.6, 4)), ORANGE, 3)
+        s.dot(*p(6, 4), INK, 6)
+    return s
+
+
+def tidy(t, num):
+    s = Sheet(700, 390)
+    for k, rows in enumerate(TIDY):
+        x, y = (70, 440)[k % 2], (46, 226)[k // 2]
+        s.text(x + 96, y - 18, f"{k}. {t['ops'][k]}" if k else t['ops'][k], bold=True, size=15)
+        table(s, x, y, rows, num, fill=pivots(rows))
+    s.arrow(290, 101, 410, 101, INK, 2)
+    s.path('M536 168V182H166V186', stroke=INK, width=2)
+    s.arrow(166, 182, 166, 194, INK, 2, head=8)
+    s.arrow(290, 281, 410, 281, INK, 2)
+    s.rect(290, 360, 20, 20, PIVOT[0], opacity=PIVOT[1], r=3)
+    s.text(318, 376, t['pivot'], at='start', size=15)
+    return s
+
+
+def routes(t, num):
+    s = Sheet(700, 370)
+    s.text(150, 26, t['alice'], bold=True)
+    table(s, 56, 48, TRIANGLE, num, fill=pivots(TRIANGLE))
+    s.text(540, 26, t['oliver'], bold=True)
+    table(s, 426, 48, OLIVER, num, 50, fill=pivots(OLIVER))
+    s.arrow(150, 172, 250, 262, INK, 2.5)
+    s.arrow(540, 172, 450, 262, INK, 2.5)
+    last = reduced(NOTES)
+    table(s, 258, 226, last, num, fill=pivots(last))
+    s.text(350, 362, t['same'], bold=True)
+    return s
+
+
+def fourth(t, num):
+    s = Sheet(700, 230)
+    four = [*NOTES, FOURTH]
+    done = stairs(four)
+    for i in range(4):
+        s.text(82, 43 + i * 38, f"{t['note']} {i + 1}", at='end', size=15)
+    table(s, 100, 20, four, num)
+    s.arrow(306, 94, 440, 94, INK, 2.5)
+    table(s, 466, 20, done, num, fill={**pivots(done), **{(3, j): HOT for j in range(4)}})
+    s.text(192, 204, t['sum'], bold=True, size=15)
+    s.rect(466, 189, 20, 20, PIVOT[0], opacity=PIVOT[1], r=3)
+    s.text(494, 205, f"{t['pivot']}: {t['r']}", at='start', size=15, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+PICTURES = [allowed, there_and_back, nought, turning, tidy, routes, fourth, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

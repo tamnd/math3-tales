@@ -1,212 +1,187 @@
 ---
 title: The Scales That Could Change
+form: 2
 ---
 
-::: sofar
-**The story so far.** Edmund's price book is washed out, his scales move by themselves, and the inspector Percy has taken his iron weights away as evidence. Three notes from the station told of sugar, salt and coffee. Oliver has set them against each other until one name after the other dropped out, and the answer was 5, 3 and 4 kilograms. But the notes on the table are now in his own handwriting, and Percy says that he has altered the evidence.
-:::
+Mr Edmund did not sleep that night, because somebody had subtracted one of his notes from another. At three in the morning he came down into the shop in his nightshirt, lit a candle, and laid the old notes on the left side of the counter and the changed ones on the right.
 
-"I accuse nobody," said Percy on Wednesday morning. "I only ask."
+| | Old notes | | Changed notes |
+|---|---|---|---|
+| 1 | $x+y+z=12$ | 1 | $x+y+z=12$ |
+| 2 | $2x+y+z=17$ | 2 | $-y-z=-7$ |
+| 3 | $x+2y+3z=23$ | 3 | $z=4$ |
 
-He had laid two rows of paper on Edmund's counter. In the upper row lay the three notes from the station. In the lower row lay Oliver's three, and they did not look like relatives.
+The day before, the children had found the weights from the notes on the right: ginger $x=5$, pepper $y=3$, coffee $z=4$. They had even asked the old notes, and the old notes had agreed. This comforted Mr Edmund until about midnight. Then he thought of something worse. What if the old notes had *two* answers, and one of them had been lost on the way? Or what if the changed notes let in an answer that the old ones would have sent home?
 
-"These here are weighed," said Percy, "and those there are made. You solved the ones that you made. And now I shall stamp a price book for the whole valley, because you like them better?"
-
-"But they're right," said Oliver. "Five, three, four. Put it into the old ones. It fits."
-
-"It fits," said Percy. "I tried it last night, twice. But does nothing else fit? You found one answer to your notes. Perhaps mine had two, and you have lost one on the way. That happens. In chapter seven they lost a witness between the station and the hotel."
-
-Oliver wanted to answer, but he noticed in time that he had no answer.
+When the professor and the children arrived for breakfast, he was still standing there, and the candle had gone out by itself. How can one change every note and be sure that the answers stay exactly the same?
 
 ## What the scales allow
 
-The professor hung up his coat. He asked Edmund for two pairs of scales and for some things that did not matter. In a shop this is a rude question, but Edmund gave him apples and pears, a paving stone and half a brick.
+The professor did not begin with an answer. He began with a pair of scales whose beam was level, and he asked them all what one may do to such scales so that the beam stays level.
 
-The professor tried this and that until both beams were level. On the first pair of scales lay an apple and a pear on the left and the stone on the right. On the second there were three pears on the left and the half brick on the right. They breathed a little, as they did all week, but they breathed around the level.
+Oliver proposed to make everything three times as much, on the left and on the right. The beam stayed level. Alice took a second pair of scales, which was level too, and emptied its left pan into the left pan of the first one, and its right pan into the right. The beam sighed and stayed level, because equal weights had come to both sides. Mr Edmund, who trusted nobody, only let the two pairs of scales change places. This was allowed too.
 
-"Each of them is a note," he said. "Left is as heavy as right. Now watch, and tell me when I do something that is not allowed."
+![Figure 1. Three things that leave the beam level. The grey blocks are what was added.](figs/01-en.svg)
 
-He took everything from the left pan of the second scales and put it on the left pan of the first. Then he put the half brick beside the stone. The beam groaned, and it swung, and it stopped at the level.
+These are the three **row operations**: multiply a row by a number, add a multiple of another row to a row, and swap two rows. To take away a row two times is the second operation with the multiple $-2$. All the steps of the detective were of these three kinds.
 
-"Level and level is level," said Alice.
+So a true note stays true. Whatever fits all the old notes also fits all the new ones, and no answer was lost on the way. The first fear of Mr Edmund was gone, and he sat down. The second fear was still standing.
 
-"And if I put three times as much on both sides? Or half?"
+## The way back
 
-"Then it's level too."
+Could an answer have come in from outside? The professor took the changed notes and asked whether the old ones could be made out of them again. Alice tried. From note 2 she had taken away note 1 two times, so she added note 1 two times. The old note 2 lay on the counter, with all its numbers.
 
-"So the scales have changed," said the professor, "and they have remained true. A true note gives a true note."
+| Operation | Example | The way back |
+|---|---|---|
+| Multiply a row by $k$, where $k\ne0$ | row 2 times $3$ | row 2 times $\tfrac13$ |
+| Add $k$ times another row | row 2 minus $2$ times row 1 | row 2 plus $2$ times row 1 |
+| Swap two rows | row 2 and row 3 | the same swap again |
 
-![Figure 1. The professor pours one pair of scales into the other. Both beams were level, and they stay level.](figs/1-scales.svg)
+Now the same argument runs in the other direction. The way back consists of the same three operations, and they too leave true notes true. So whatever fits the changed notes also fits the old ones. Both lists of answers contain each other, and therefore they are the same list. Two systems like these are called **equivalent**.
 
-"That is one half," said Percy.
+![Figure 2. Each step has a way back. So the old and the new notes have the same solutions.](figs/02-en.svg)
 
-They all looked at him.
+Mr Edmund ate an egg. It was his first meal since the subtraction.
 
-"I believe you that whatever fits the old notes fits the new ones as well. The right weights do not get lost. But perhaps the new notes let somebody in whom the old ones would have stopped at the door. Who guards *that* side?" He turned the lamp a little, and one could see that he had slept badly. "I will give you an example. I throw away all three notes and write *nought is nought*. That is true. The sugar fits it, and so do I."
+## Oliver makes every note true
 
-## Two at the same time
+Oliver had listened to the first half of all this and not to the second. True notes stay true, he thought, and the shortest true note must be the best one. While the others were at breakfast, he multiplied every note by $0$. Then he read them aloud with great satisfaction: $0=0$, $0=0$ and $0=0$. Nobody has ever written notes that were so correct.
 
-"Then we must do something where nothing gets thrown away," said Oliver. "We only took one note away from another. The first from the second. Look, I can do it even faster." He is always at his most dangerous after this sentence. "I take the first from the second, and *at the same time* I take the second from the first. Two steps in one!"
+Then Mr Edmund wanted to look up the ginger in them. The notes had no objection to $5$ kilograms. They had no objection to $500$ either. A sack of ginger was allowed to be as heavy as a whale, and a sack of pepper could weigh less than nothing.
 
-He wrote it down. The second without the first was one sugar and five kilograms. The first without the second was one sugar too few and five kilograms too few. He left the third note as it was.
+![Figure 3. Zero times a note is true, but it has no way back. Nobody can see what was in it.](figs/03-en.svg)
 
-"Sugar is five," he said proudly. "See? It's still there."
+Nothing false had happened. But from $0=0$ no road leads back to $x+y+z=12$, for whatever we multiply zero by, zero remains. The old answer is still allowed, and with it everything else is allowed too. That is why the first operation has the condition $k\ne0$.
 
-Alice put in 5, 3 and 4, and it fitted. Then she stopped. "Five, nine and nought," she said slowly.
+For the same reason the second operation says *another* row. If a row is taken away from itself, it also becomes $0=0$, and it is gone.
 
-"What?"
+::: {.verse}
+**The Whale in the Sack**
 
-"It fits too. Sugar five. Salt nine, coffee nought. Five and eighteen is twenty-three. It fits all your three notes. But one of each would be fourteen kilograms, and the station says twelve."
-
-"Somebody has come in," said Percy, almost kindly. "Who opened the door?"
-
-They looked for the fault as one looks for a dropped coin, on hands and knees. Each of the two steps was good. Oliver had done the same thing yesterday, and nothing had happened. What was the matter with doing both? How can you see it in a step whether it lets somebody in? Try it before you read on.
-
-::: {.play #row-steps}
-![](figs/play-still.svg)
-
-**Percy's form.** Touch the row that helps (blue), and then the row that shall change (red). Choose a number, and carry out a step. Bring the three columns on the left into the shape 1, 0, 0 and 0, 1, 0 and 0, 0, 1. Then the answer stands on the right. Each step tells you its way back. Also try the steps that have none. On paper, use a pencil and never rub anything out.
+| Three notes lay on the counter,
+|     All difficult and new,
+| So Oliver took nought times each,
+|     And each of them was true.
+|
+| "Now may I be a feather?"
+|     The ginger asked. "You may."
+| "And may I be an elephant?"
+|     "The notes have naught to say."
+|
+| A whale came in from Tuesday's sea
+|     And said: "I'm ginger too."
+| They looked it up. They had to nod,
+|     For nought is nought. It's true.
 :::
 
-Alice had laid the notes aside and was only watching the professor. He was clearing up. He took the three pears out of the first scales and put them back on the second, and after them he moved the half brick. Now everything was as it had been before breakfast.
+## The point that does not move
 
-"You could do that because you knew what you had put in," she said.
+It helps to see the steps in a picture. With three unknowns this is difficult, so Alice took the slip with the tea and the cinnamon from the first morning: $x+y=10$ and $2x+y=16$. Its two lines cross at $(6,4)$.
 
-"Yes, indeed," said the professor, and he stopped with a pear in his hand.
+She took away row 1 two times from row 2 and got $-y=-4$, that is, $y=4$. This is a level line. Then she took away the new row 2 from row 1 and got $x=6$, an upright line.
 
-"And because the second scales had it written on them. I mean, if they'd been emptied into something else in the meantime, you wouldn't know any more what to take out." She turned round to Percy. "I know how you guard the other side. You ask if you can go *back*!"
+![Figure 4. The lines change, but their crossing stays at tea 6, cinnamon 4.](figs/04-en.svg)
 
-"Back where?"
+In each step only one line turns, and it turns round the crossing, as a door turns round its hinge. It cannot do anything else. The crossing fits both old rows, so it fits every mixture of them, and the new line is such a mixture. At the end one line is upright and the other one is level, and the answer can be read from the axes.
 
-"From the new notes to the old ones. If Oliver takes the first note away from the second, then I still have the first. So I can add it again, and there's the second one, as it was. Whatever fits the new ones fits the old ones, because the old ones are made of the new ones. It's the same thing with the scales, only backwards. Nobody can come in, and nobody gets lost."
+## The tidy table
 
-"And with my double step?" asked Oliver.
+The last step was so pleasant that Alice wanted it for the three sacks too. After elimination the notes had the shape of a staircase. The exact name for this shape is **echelon form**: each row begins further to the right than the row above it, and rows with only zeros stand at the bottom. The first number other than zero in a row is its pivot.
 
-"With that one you've *changed the helper*. You have taken the first note away from the second, but in the same moment the first one was gone as well. What you've got left is twice the same thing, once with a plus and once with a minus. Now make the salt out of that."
+Now she went on, from the bottom to the top. First she made each pivot a $1$. Then she used the pivots to remove the numbers *above* them.
 
-Oliver tried. There was no salt in it anywhere.
+![Figure 5. From the staircase to the reduced form. In the last step, row 3 and then row 2 are taken away from row 1.](figs/05-en.svg)
 
-"One after the other would be all right," he said after a while. "Then the helper stands still while the other one changes."
+The result is the **reduced echelon form**: every pivot is $1$, and it is alone in its column. This table needs no back substitution any more. It says $x=5$, $y=3$, $z=4$ and nothing else.
 
-"A step with a return ticket," said Percy. He took out his notebook, and then he did something that he had never done in his whole time in office. He wrote down a sentence that somebody else had said first. *Every step must have a way back.*
+## Two routes and one table
 
-![Figure 2. Above, a step with a way back, because the first note has stayed as it was. Below, both notes have been changed at the same time, and no way leads back.](figs/2-back.svg)
+Oliver had to make up for the whale, so he solved the notes once more, but in his own order. He put note 3 at the top. His numbers were different from the beginning, and at the end there were even thirds in them. Alice was sure that he had made a mistake, and he was sure that she had. They compared their staircases, and not one row was the same, apart from the zeros.
 
-They looked for all the steps that are good for something and have a return ticket, and they found three. You can swap two notes, and the way back is to swap them again. You can take a note several times, and the way back is to divide. You may not take it nought times, because from nought you cannot get back to anything. And you can add a multiple of one note to another, and the way back is to take it away again.
+![Figure 6. Two staircases from the same notes. Below them, both routes end in the same reduced form.](figs/06-en.svg)
 
-"Only three?" asked Edmund.
+Nobody had made a mistake. The staircase depends on the route, because we may choose which row goes to the top. But both children worked with allowed operations, so both tables still have the same solution as the first notes. And the last table does nothing but name this solution. That is why it had to be the same for both.
 
-"I couldn't think of any more," said Alice, "and we haven't needed any more."
+This is true in general, also for systems that have many solutions: a matrix has many echelon forms, but only one reduced echelon form. It is useful for people who check each other. If two reduced forms are different, somebody has made a mistake.
 
-## The form
+## The note that knew nothing new
 
-"Then we can use the form," said Percy.
+Under the candle lay a fourth note, which nobody had looked at: $3$ ginger, $2$ pepper and $2$ coffee, $29$ kilograms. Mr Edmund was delighted, because four notes surely know more than three. The children put it under the others and climbed down the stairs once more.
 
-It came out of the lining of his coat, and it was folded eight times. It was a sheet with squares on it. There were three rows with four squares each, a line in front of the last one, and then the same again and again, down to the bottom of the page. There was no room for words. There was no sugar in it, no salt, no plus and no kilogram.
+The fourth row became $0=0$. This time no one had multiplied by zero. The note itself was the reason. If you add note 1 and note 2, you get exactly $3x+2y+2z=29$. It only repeated what two others had said already, and elimination had found it out.
 
-"It does not know what is being weighed," said Percy. "That is so that nobody can bribe it."
+![Figure 7. Four notes, but only three pivots. The fourth note is the sum of the first two.](figs/07-en.svg)
 
-So they filled in only the numbers. A place always meant the same sort, and where a sort was missing there was a nought. Oliver called out the step, Alice called out the way back, and Percy wrote both of them on the margin. Seven times they did it. First they went down the stairs, as on the day before, until there were noughts below. But then Oliver did not climb up again with his head. He went on with the same three steps and made noughts above as well. And when they had done the seventh step, this was the last table:
+The number of pivots is called the **rank**. It says how many notes tell us something new. Because every route ends in the same reduced form, the rank does not depend on the route. Here it is $3$, and there are three unknowns, so nothing is left open. A fifth and a sixth note could only repeat what is known, or contradict it. If the fourth weighing had shown $30$, the last row would have been $0=1$, and one of the notes would have been wrong.
 
-$$\left[\begin{array}{ccc|c}1&1&1&12\\2&1&1&17\\1&2&3&23\end{array}\right]\quad\longrightarrow\quad\cdots\quad\longrightarrow\quad\left[\begin{array}{ccc|c}1&0&0&5\\0&1&0&3\\0&0&1&4\end{array}\right]$$
+| What we see in the staircase | What it tells us |
+|---|---|
+| A row with a pivot | This note says something new |
+| A row $0=0$ | This note follows from the others |
+| A row $0=1$ | The notes contradict each other |
 
-"One sugar is five," Alice read aloud. "One salt is three. One coffee is four. Now they're notes again, but the shortest ones there can be."
+So the row operations do more than find answers. They test a pile of notes before anybody believes it. A land surveyor does this with his measurements, and a bank does it with its books.
 
-"It says it all by itself," said Oliver.
+## The road so far
 
-![Figure 3. The film of the form. The green squares are finished. In the last picture one only has to read.](figs/3-film.svg)
+![Figure 8. The road from the old notes to the tidy table. Each step can also be walked backwards.](figs/08-en.svg)
 
-Percy did not say anything. He took a new form, turned his back to them and began from the beginning, but in another way. He put the third note on top, for no reason, and got thirds after the fourth step, and wiped his forehead. Edmund made tea. After the ninth step Percy laid his last table next to theirs. They were alike in all the twelve squares.
+::: {.verse}
+**There and Back**
 
-"Other steps," he said, "and the same end. If that is an accident, I shall eat my hat." Then he went the whole way back from the bottom to the top with the notes on the margin, and at the top he found the three notes from the station.
+| A row may grow to three times three,
+|     But never shrink to nought.
+| A row may lend to other rows
+|     Whatever it has brought.
+|
+| Two rows may trade their places, too.
+|     And if each step you take
+| Can be walked back, the answer stays,
+|     Whatever change you make.
+:::
 
-He breathed on his green stamp and pressed it down. Beside him the flame of the lamp leaned a little to one side, as if it had heard something behind the sacks. Nobody had opened a window.
+Mr Edmund went to bed at ten in the morning, with the shutters closed. He was sure of his notes now, but one thought still followed him up the stairs. The fourth note had turned into $0=0$, and it had done no harm, because three good notes were there without it. What if there had been only two notes, and one of them had said nothing new? What could one know then about the weights?
 
 ## The mathematical secret
 
-The form is called the **augmented matrix** of the system. It has one row for each equation and one column for each unknown, and the right-hand sides stand behind a line. The steps with a way back are the three **row operations**.
+> **Row operations:** (1) multiply a row by a number $k\ne0$; (2) add a multiple of *another* row to a row; (3) swap two rows.
+>
+> **Theorem.** Each row operation can be undone by a row operation. So systems that come from each other by row operations are **equivalent**: they have the same solutions.
+>
+> **Echelon form:** the pivot of each row stands to the right of the pivot above it, and rows of zeros stand at the bottom. **Reduced:** also, each pivot is $1$ and is the only number other than $0$ in its column. Each matrix has exactly one reduced echelon form.
+>
+> **Rank** $r$ of a matrix: the number of its pivots. For our notes,
+>
+> $$\left[\begin{array}{ccc|c}1&1&1&12\\2&1&1&17\\1&2&3&23\end{array}\right]\;\longrightarrow\;\left[\begin{array}{ccc|c}1&0&0&5\\0&1&0&3\\0&0&1&4\end{array}\right],\qquad r=3.$$
 
-| The step | Written as | The way back |
+The sign $\ne$ means "is not equal to". The arrow means "becomes, after some row operations". The two tables are not equal, but they have the same solution. We count the pivots of $A$ in front of the fence.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| Swap two rows | $R_i\leftrightarrow R_j$ | The same swap |
-| Multiply a row by a number $c\neq 0$ | $R_i\to cR_i$ | $R_i\to\tfrac1cR_i$ |
-| Add a multiple of another row | $R_i\to R_i+cR_j$, with $j\neq i$ | $R_i\to R_i-cR_j$ |
+| Row operation | Two level pairs of scales stay level together | Change notes without making them false |
+| The way back | Old notes on the left, new ones on the right, arrows in both directions | Be sure that no answer is lost and none is added |
+| Equivalent systems | The lines turn, the crossing stays | Solve the easy system in place of the difficult one |
+| Reduced echelon form | Two routes, one last table | Read the answer, and compare two calculations |
+| Rank | The fourth note repeats the first two | Count how many notes say something new |
 
-**Theorem.** Row operations do not change the solutions of a system.
+## Think about it
 
-The reason is the one that Alice found. Whatever solves the old equations also solves the new ones, because the new ones are put together from the old ones. And because there is a way back, the old ones are also put together from the new ones. So none is lost, and none is added.
+1. A pupil replaces row 1 by row 1 plus row 2, and then row 2 by row 2 plus the *new* row 1. Can both steps be undone? How?
+2. Which of these are allowed: row 2 times $-1$, row 3 minus row 3, row 1 plus $\tfrac12$ times row 2, row 1 times $0$?
+3. The three notes are $x+2y=5$, $2x+4y=10$ and $3x+6y=15$. What is the rank, and what do you learn about $x$ and $y$?
 
-The last table is in **reduced echelon form**. In each row that is not all noughts, the first number that is not nought is a 1, all other numbers in its column are noughts, and these leading ones move to the right from row to row. Rows with nothing but noughts stand at the bottom. Every matrix can be brought into this form, and Percy keeps his hat. There is only one such form for each matrix, whichever steps you take. The method that makes noughts above and below is called Gauss-Jordan elimination.
-
-It is worth a lot that the form does not know what it is counting. The same squares serve for sacks of salt, for the voltages in a circuit and for the light in a tomograph. What has been proved for the squares is proved for all of them.
-
-## Try it at home: a letter with a return ticket
-
-Write a word of twelve letters or less into three rows of four squares, and turn each letter into a number, with A = 1, B = 2 and so on. Put 0 into empty squares. Now do four or five fair steps with the rows, for example "add row 1 twice to row 3", and write each step on a list. Give somebody the table and the list, but not the word.
-
-They must begin with the last step and undo one after the other, and at the top the word appears. Then do it once more, and smuggle one step into it that has no way back. Multiply a row by nought, for example. Now even you cannot help them any more.
-
-## Puzzles
-
-1. What is the way back for each of these? Swap row 1 and row 3. Take row 2 three times. Add twice row 1 to row 3. Take row 2 nought times.
-2. Two notes for the form: *1 leek and 2 cabbages, 7 coins. 3 leeks and 5 cabbages, 18 coins.* Bring the table to the shape where one only has to read.
-3. Oliver does four steps with two rows, one after the other: add row 2 to row 1, take row 1 away from row 2, add row 2 to row 1, multiply row 2 by $-1$. What has he done in all? Which of the three steps could one do without, then?
-
-::: answers
-**1.** Swap row 1 and row 3 again. Divide row 2 by 3. Take twice row 1 away from row 3. The last one has no way back, because nought says nothing about what was there before. **2.** Take three times the first row away from the second. That leaves $0,-1$ and $-3$. Multiply it by $-1$, and one cabbage costs 3 coins. Take the second row twice from the first, and one leek costs 1 coin. **3.** He has swapped the two rows, and it was a very long way round. So one could do without the swap, but nobody does, because the swap is the only step for which one need not calculate.
+::: {.answers}
+**Answers.** 1. Yes, in the opposite order. First take the row 1 of now away from row 2, then take row 2 away from row 1. 2. The first and the third. The other two make a row of zeros and have no way back. 3. The rank is $1$, because the second note is two times the first one, and the third is three times the first one. We only learn $x+2y=5$, and many pairs fit that.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A pair of scales understands three pears, but not a pear too few. In the form there was a row with $-1,-1$ and $-7$, and no shop in the world could weigh it. The scales only give you the idea, and the numbers go on alone. The way back is also not quite as safe as Alice says when a machine calculates. A machine rounds a little at each step, and if you walk back you do not always arrive exactly where you started, but only close to it. And on Percy's form there was a spot of tea in the end.
+**Two men called Jordan.** The method that goes on to the reduced form is called Gauss-Jordan elimination. This Jordan is not the famous mathematician Camille Jordan. He is the surveyor Wilhelm Jordan, and the method stands in the third edition of his handbook, of 1888. In the same year a man named Clasen described it too. In 1964 A. S. Householder wrote that the name of Jordan was an error, because this edition had been prepared after his death. In 1987 two others looked again. Jordan had been very much alive in 1888, and the germ of the idea was already in his second edition of 1877. Like Mr Edmund, they had gone back to the old notes.
 
-## On the landing
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor, on Althoen and McLaughlin, 1987.*
 
-In the evening the green ink dried on three tickets. Sugar 5. Salt 3. Coffee 4.
-
-::: verse
-| Two steps forward? Two steps back.
-| Swap the rows, and swap once more.
-| Double, halve it. Keep the track.
-| Nought's a room without a door.
-:::
-
-"Three tickets," said Oliver, and he looked along the shelves. They went up to the ceiling. He was still counting when somebody knocked, although the shop had long been closed and the door stood open.
-
-It was the woman who sells buns and tarts at the stall on the corner. She had flour on her sleeves, and she held two crumpled receipts in her hand.
-
-"I hear that there's a form here," she said, "that tells you the prices all by itself. The rain has washed my board clean as well. I've only got two sorts." She laid the receipts under the lamp. "That will be quick, I suppose?"
-
-"Two sorts and two notes," said Oliver. "That's done before the tea is cold."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Broken bones**
-
-The word algebra comes from the Arabic *al-jabr*, "the reunion of broken parts". It stood in the title of a book by al-Khwarizmi, together with *al-muqabala*. The word came to Spain as well, and there an *algebrista* was somebody who set broken bones. One of them appears in *Don Quixote*, where he looks after the unlucky Samson. At one time it was not unusual to read *Algebrista y Sangrador*, bonesetter and bloodletter, over the entrance to a barber shop.
+**The bone-setter.** The word *algebra* comes from an Arabic word for putting broken pieces together again. In Spain an *algebrista* was a person who set broken bones. In the second part of *Don Quixote*, one of them looks after the unlucky Samson. Over the door of a barber one could once read "Algebrista y Sangrador", which means bone-setter and bloodletter. Our row operations also take a system apart, and the way back puts the pieces together again.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (A)", MacTutor.*
-:::
-
-::: card
-**Somebody was wrong · The other Jordan**
-
-For a long time people wondered which Jordan the Gauss-Jordan method belongs to. Many took him for Camille Jordan, a famous French mathematician. But he was Wilhelm Jordan (1842 to 1899), a geodesist, that is, somebody who measures the earth. The method stands in his handbook of surveying. A certain Clasen published it as well, in 1888, and one historian of the matter, A. S. Householder, even believed that Jordan's name had got there only by an error.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor.*
-:::
-
-::: links
-**Next tale:** 2.4, *A Question with Endless Answers*, where the tea gets cold.
-
-**Look back:** 2.2, *The Detective Who Liked to Eliminate*. There you made the steps. Here you know why you were allowed to.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, your sentence hangs over our door too. We dance only such steps as one can dance backwards. A certain Nought has applied, but we could not take him. Edmund & Sons, Dance Hall Branch."*
-
-**A postcard from the station D5** (Coding Theory): *"Dear Oliver, your letter reached us completely mixed up, together with the list. We read it from the back. It says: BRING SOAP. Is that the secret text? Edmund & Sons, Telegraph Branch."*
-
-**In the Math3 Handbook:** A1, section 2.3, method `alg:gauss-jordan` and theorem `thm:rref-unique`.
-:::

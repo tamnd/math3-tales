@@ -1,212 +1,186 @@
 ---
 title: Những chiếc cân biết biến đổi
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Sổ giá của ông Edmund đã trôi hết mực, mấy chiếc cân tự nhúc nhích, và ông thanh tra Percy đã thu các quả cân sắt làm tang vật. Ba tờ phiếu của ga kể về đường, muối và cà phê. Oliver cho chúng đối chất, từng cái tên một rơi ra, và đáp số là 5, 3 và 4 ki-lô-gam. Nhưng những tờ phiếu nằm trên bàn bây giờ lại là chữ của cậu, và ông Percy bảo cậu đã sửa tang vật.
+Đêm ấy ông Edmund không ngủ được, vì có người đã đem một tờ phiếu của ông trừ đi một tờ khác. Ba giờ sáng, ông mặc nguyên áo ngủ xuống tiệm, thắp nến, rồi xếp phiếu cũ ở bên trái quầy, phiếu đã sửa ở bên phải.
+
+| | Phiếu cũ | | Phiếu đã sửa |
+|---|---|---|---|
+| 1 | $x+y+z=12$ | 1 | $x+y+z=12$ |
+| 2 | $2x+y+z=17$ | 2 | $-y-z=-7$ |
+| 3 | $x+2y+3z=23$ | 3 | $z=4$ |
+
+Hôm trước, hai đứa trẻ đã dựa vào phiếu bên phải mà tìm ra khối lượng: gừng $x=5$, tiêu $y=3$, cà phê $z=4$. Chúng còn hỏi lại phiếu cũ, và phiếu cũ cũng gật đầu. Ông Edmund yên lòng được đến khoảng nửa đêm. Rồi ông nghĩ ra một chuyện còn đáng sợ hơn. Nhỡ phiếu cũ có *hai* đáp số, và một cái đã rơi mất dọc đường thì sao? Hoặc nhỡ phiếu đã sửa lại nhận thêm một đáp số mà phiếu cũ không bao giờ chịu thì sao?
+
+Lúc giáo sư và hai đứa trẻ đến ăn sáng, ông vẫn đứng đó, còn ngọn nến đã cháy hết từ bao giờ. Làm sao sửa hết mọi tờ phiếu mà vẫn chắc rằng các đáp số giữ nguyên, không thiếu cái nào và không thừa cái nào?
+
+## Cân cho phép làm gì
+
+Giáo sư chưa trả lời ngay. Ông đặt lên bàn một chiếc cân đang thăng bằng, rồi hỏi mọi người được làm gì với nó mà đòn cân vẫn nằm ngang.
+
+Oliver đề nghị tăng mọi thứ lên gấp ba, cả bên trái lẫn bên phải. Đòn cân vẫn nằm ngang. Alice lấy thêm một chiếc cân khác, cũng đang thăng bằng, rồi trút đĩa trái của nó vào đĩa trái chiếc cân kia, đĩa phải vào đĩa phải. Đòn cân kẽo kẹt một tiếng rồi vẫn nằm ngang, vì hai bên được thêm hai lượng nặng bằng nhau. Ông Edmund chẳng tin ai, nên chỉ cho hai chiếc cân đổi chỗ. Việc ấy cũng được phép.
+
+![Hình 1. Ba việc không làm cân lệch. Những khối xám là phần được thêm vào.](figs/01-vi.svg)
+
+Đó là ba **phép biến đổi hàng**: nhân một hàng với một số, cộng vào một hàng một bội của hàng khác, và đổi chỗ hai hàng. Trừ đi hai lần một hàng cũng là phép thứ hai, với bội là $-2$. Các bước của chàng thám tử hôm trước đều thuộc ba loại này.
+
+Vậy phiếu đúng thì sửa xong vẫn đúng. Bộ số nào khớp mọi phiếu cũ thì cũng khớp mọi phiếu mới, và không có đáp số nào rơi mất dọc đường. Nỗi sợ thứ nhất của ông Edmund tan đi, và ông chịu ngồi xuống ghế. Nỗi sợ thứ hai thì vẫn còn.
+
+## Đường về
+
+Liệu có đáp số nào từ ngoài lọt vào không? Giáo sư cầm mấy tờ phiếu đã sửa và hỏi: từ đây có làm lại được phiếu cũ không? Alice thử. Lúc trước cô đã lấy hàng 2 trừ hai lần hàng 1, nên bây giờ cô cộng vào hàng 2 hai lần hàng 1. Phiếu 2 cũ hiện ra trên quầy, đủ từng con số.
+
+| Phép biến đổi | Ví dụ | Đường về |
+|---|---|---|
+| Nhân một hàng với $k$, trong đó $k\ne0$ | hàng 2 nhân $3$ | hàng 2 nhân $\tfrac13$ |
+| Cộng $k$ lần một hàng khác | hàng 2 trừ $2$ lần hàng 1 | hàng 2 cộng $2$ lần hàng 1 |
+| Đổi chỗ hai hàng | hàng 2 và hàng 3 | đổi chỗ thêm lần nữa |
+
+Giờ thì lý lẽ khi nãy chạy được theo chiều ngược lại. Đường về cũng chỉ gồm ba phép ấy, và chúng cũng giữ cho phiếu đúng vẫn đúng. Vậy bộ số nào khớp phiếu đã sửa thì cũng khớp phiếu cũ. Danh sách đáp số bên này nằm trong danh sách bên kia, và ngược lại, nên hai danh sách là một. Hai hệ như thế gọi là **tương đương**.
+
+![Hình 2. Bước nào cũng có đường về. Vì thế phiếu cũ và phiếu mới có cùng các nghiệm.](figs/02-vi.svg)
+
+Ông Edmund ăn một quả trứng. Đó là bữa đầu tiên của ông kể từ khi có phép trừ kia.
+
+## Oliver làm cho phiếu nào cũng đúng
+
+Oliver nghe được nửa đầu câu chuyện, còn nửa sau thì không. Phiếu đúng sửa xong vẫn đúng, cậu nghĩ, vậy tờ phiếu đúng nào ngắn nhất ắt là hay nhất. Trong lúc mọi người ăn sáng, cậu đem nhân tất cả các phiếu với $0$. Rồi cậu đọc to lên, vô cùng đắc ý: $0=0$, $0=0$, $0=0$. Từ xưa đến nay chưa ai viết được những tờ phiếu đúng đến thế.
+
+Sau đó ông Edmund muốn tra xem bao gừng nặng bao nhiêu. Phiếu không phản đối $5$ ki-lô-gam. Phiếu cũng không phản đối $500$ ki-lô-gam. Một bao gừng được phép nặng bằng con cá voi, còn một bao tiêu có nhẹ hơn cả không khí thì cũng chẳng sao.
+
+![Hình 3. Nhân phiếu với 0 thì phiếu vẫn đúng, nhưng không còn đường về. Chẳng ai biết trong đó từng có gì.](figs/03-vi.svg)
+
+Không có điều gì sai cả. Chỉ có điều, từ $0=0$ không còn lối nào quay lại $x+y+z=12$, vì nhân $0$ với số nào thì cũng vẫn là $0$. Đáp số cũ vẫn được nhận, nhưng mọi thứ khác cũng được nhận theo. Vì thế phép thứ nhất phải có điều kiện $k\ne0$.
+
+Cũng vì lẽ ấy mà phép thứ hai nói rõ là hàng *khác*. Lấy một hàng trừ chính nó thì nó cũng thành $0=0$, thế là mất luôn.
+
+::: {.verse}
+**Con cá voi trong bao gừng**
+
+| Ba tờ phiếu trên quầy,
+| Đọc hoài mà chưa hiểu.
+| Oliver nhân không,
+| Thế là đúng hết phiếu.
+|
+| Gừng hỏi: "Tôi nhẹ tênh,
+| Như lông gà, được chứ?"
+| "Được." "Nặng bằng con voi?"
+| "Chẳng thấy ai cấm thử."
+|
+| Cá voi ngoài khơi xa
+| Bơi vào: "Tôi cũng gừng!"
+| Tra phiếu, không bằng không,
+| Đành gật đầu: "Xin mừng."
 :::
 
-"Tôi không buộc tội ai cả," sáng thứ Tư ông Percy nói. "Tôi chỉ hỏi thôi."
+## Điểm đứng yên
 
-Ông ta đã bày hai hàng giấy lên quầy của ông Edmund. Hàng trên là ba tờ phiếu của ga. Hàng dưới là ba tờ của Oliver, và trông chúng chẳng có vẻ gì là họ hàng với nhau.
+Xem bằng hình thì dễ hiểu hơn. Có ba ẩn thì khó vẽ, nên Alice lấy lại mảnh giấy trà và quế của buổi sáng đầu tiên: $x+y=10$ và $2x+y=16$. Hai đường thẳng của nó cắt nhau tại $(6;4)$.
 
-"Những tờ này là cân được," ông Percy nói, "còn những tờ kia là làm ra. Cháu giải những tờ cháu tự làm ra. Rồi tôi phải đóng dấu vào sổ giá cho cả thung lũng, chỉ vì cháu thích mấy tờ ấy hơn à?"
+Cô lấy hàng 2 trừ hai lần hàng 1, được $-y=-4$, tức là $y=4$. Đó là một đường nằm ngang. Rồi cô lấy hàng 1 trừ hàng 2 mới, được $x=6$, một đường thẳng đứng.
 
-"Nhưng chúng đúng mà," Oliver nói. "Năm, ba, bốn. Bác cứ thay vào mấy tờ cũ xem. Khớp hết."
+![Hình 4. Các đường thay đổi, nhưng giao điểm vẫn ở trà 6, quế 4.](figs/04-vi.svg)
 
-"Khớp," ông Percy nói. "Tối qua tôi đã thử rồi, hai lần. Nhưng ngoài nó ra không còn gì khớp nữa sao? Cháu tìm được một đáp số cho mấy tờ của cháu. Biết đâu mấy tờ của tôi có hai, và cháu đánh rơi một cái dọc đường. Chuyện ấy vẫn xảy ra. Ở chương bảy, người ta làm lạc mất một nhân chứng giữa nhà ga và khách sạn."
+Mỗi bước chỉ có một đường quay, và nó quay quanh giao điểm, như cánh cửa quay quanh bản lề. Nó không thể làm khác. Giao điểm khớp cả hai hàng cũ, nên cũng khớp mọi hàng được trộn từ hai hàng ấy, mà đường mới chính là một hàng trộn như thế. Cuối cùng còn một đường đứng và một đường ngang, và đáp số đọc được ngay trên hai trục.
 
-Oliver định trả lời, nhưng may mà cậu kịp nhận ra mình không có câu trả lời.
+## Bảng số gọn gàng
 
-## Chiếc cân cho phép làm gì
+Bước cuối dễ chịu quá, nên Alice muốn làm như vậy cả với ba loại bao. Sau khi khử, các phiếu có dáng cầu thang. Dáng ấy có tên chính thức là **dạng bậc thang**: hàng dưới bắt đầu lùi sang phải so với hàng trên, còn những hàng toàn số $0$ nằm dưới cùng. Số khác $0$ đầu tiên của mỗi hàng là phần tử trụ của hàng ấy.
 
-Giáo sư treo áo khoác lên. Ông xin ông Edmund hai chiếc cân và vài món không quan trọng. Trong một cửa hàng, hỏi như thế là khiếm nhã, nhưng ông Edmund vẫn đưa cho ông mấy quả táo, mấy quả lê, một viên đá lát đường và nửa viên gạch.
+Giờ cô đi tiếp, từ dưới lên trên. Trước hết cô làm cho mỗi phần tử trụ thành số $1$. Rồi cô dùng chúng để khử các số ở *phía trên*.
 
-Giáo sư thử tới thử lui cho đến khi cả hai đòn cân đều ngang bằng. Ở chiếc thứ nhất, bên trái là một quả táo và một quả lê, bên phải là viên đá. Ở chiếc thứ hai, bên trái là ba quả lê, bên phải là nửa viên gạch. Hai chiếc cân vẫn thở khe khẽ, như suốt cả tuần nay, nhưng chúng thở quanh chỗ ngang bằng.
+![Hình 5. Từ bậc thang đến bậc thang rút gọn. Ở bước cuối, lấy hàng 1 trừ hàng 3, rồi trừ tiếp hàng 2.](figs/05-vi.svg)
 
-"Mỗi chiếc là một tờ phiếu," ông nói. "Bên trái nặng bằng bên phải. Bây giờ các cháu nhìn nhé, khi nào ông làm điều gì không được phép thì bảo ông."
+Kết quả là **dạng bậc thang rút gọn**: phần tử trụ nào cũng bằng $1$ và là số khác $0$ duy nhất trong cột của mình. Có bảng này rồi thì khỏi cần thế ngược. Nó nói $x=5$, $y=3$, $z=4$, ngoài ra không nói gì thêm.
 
-Ông nhấc hết mọi thứ ở đĩa trái của chiếc thứ hai, đặt sang đĩa trái của chiếc thứ nhất. Rồi ông đặt nửa viên gạch xuống cạnh viên đá. Đòn cân kêu kẽo kẹt, lắc lư, rồi dừng lại ở chỗ ngang bằng.
+## Hai lối đi, một bảng số
 
-"Bằng cộng với bằng thì vẫn bằng," Alice nói.
+Oliver muốn chuộc lỗi vụ cá voi, nên giải lại từ đầu, nhưng theo thứ tự của cậu. Cậu đặt phiếu 3 lên trên cùng. Các con số của cậu khác ngay từ bước đầu, đến cuối còn có cả phần ba. Alice chắc chắn cậu tính sai, còn cậu chắc chắn là cô. Hai đứa đem cầu thang ra so, và trừ những số $0$ ra thì chẳng hàng nào giống hàng nào.
 
-"Thế nếu ông tăng cả hai bên lên ba lần? Hay chỉ lấy một nửa?"
+![Hình 6. Hai cầu thang dựng từ cùng một bộ phiếu. Bên dưới là dạng rút gọn, đi lối nào cũng tới.](figs/06-vi.svg)
 
-"Thì cũng vẫn bằng ạ."
+Không ai sai cả. Cầu thang tùy vào lối đi, vì hàng nào đứng đầu là do ta chọn. Nhưng cả hai đứa chỉ dùng những phép được phép, nên hai bảng vẫn có cùng nghiệm với phiếu ban đầu. Mà bảng cuối cùng thì chỉ làm mỗi một việc là đọc tên nghiệm ấy ra. Vì thế nó phải giống nhau.
 
-"Vậy là chiếc cân đã đổi," giáo sư nói, "mà nó vẫn nói thật. Từ phiếu thật thì ra phiếu thật."
+Điều này đúng cả trong trường hợp chung, kể cả khi hệ có nhiều nghiệm: một ma trận có nhiều dạng bậc thang, nhưng chỉ có một dạng bậc thang rút gọn. Hai người muốn kiểm tra bài của nhau thì điều ấy rất tiện. Nếu hai dạng rút gọn khác nhau, chắc chắn có người tính sai.
 
-![Hình 1. Giáo sư dồn chiếc cân này sang chiếc cân kia. Cả hai vốn ngang bằng, và chúng vẫn ngang bằng.](figs/1-scales.svg)
+## Tờ phiếu không biết gì mới
 
-"Đó mới là một nửa," ông Percy nói.
+Dưới chân nến còn một tờ phiếu thứ tư mà chưa ai để ý: $3$ bao gừng, $2$ bao tiêu, $2$ bao cà phê, $29$ ki-lô-gam. Ông Edmund mừng lắm, vì bốn tờ phiếu chắc phải biết nhiều hơn ba tờ. Hai đứa trẻ viết nó xuống dưới ba tờ kia rồi khử lại lần nữa.
 
-Mọi người nhìn ông ta.
+Hàng thứ tư thành $0=0$. Lần này chẳng ai nhân với số không. Lý do nằm ngay trong tờ phiếu. Cộng phiếu 1 với phiếu 2, ta được đúng $3x+2y+2z=29$. Nó chỉ nhắc lại điều hai tờ kia đã nói, và phép khử đã phát hiện ra.
 
-"Cái gì khớp với phiếu cũ thì khớp với phiếu mới, điều đó tôi tin. Trọng lượng đúng thì không bị lạc. Nhưng biết đâu phiếu mới lại cho lọt vào một kẻ mà phiếu cũ đã chặn ngoài cửa. *Phía ấy* thì ai canh?" Ông ta xoay ngọn đèn một chút, và mọi người thấy đêm qua ông ta ngủ không ngon. "Để tôi lấy ví dụ. Tôi vứt cả ba tờ phiếu đi và viết *không bằng không*. Đúng quá còn gì. Bao đường khớp, và tôi cũng khớp."
+![Hình 7. Có bốn phiếu nhưng chỉ có ba phần tử trụ. Phiếu 4 là tổng của phiếu 1 và phiếu 2.](figs/07-vi.svg)
 
-## Hai việc cùng một lúc
+Số phần tử trụ gọi là **hạng**. Hạng cho biết có bao nhiêu tờ phiếu nói thêm được điều mới. Đi lối nào cũng đến cùng một dạng rút gọn, nên hạng không phụ thuộc vào lối đi. Ở đây hạng là $3$, số ẩn cũng là $3$, nên không còn gì để ngỏ. Có thêm phiếu thứ năm, thứ sáu thì chúng cũng chỉ nhắc lại chuyện đã biết, hoặc nói ngược lại. Giả sử lần cân thứ tư chỉ $30$, hàng cuối sẽ là $0=1$, và ít nhất một tờ phiếu đã ghi sai.
 
-"Thế thì mình phải làm sao để không vứt đi cái gì," Oliver nói. "Bọn cháu chỉ lấy tờ này trừ tờ kia thôi mà. Tờ thứ hai trừ tờ thứ nhất. Bác xem này, cháu còn làm nhanh hơn được nữa." Mỗi lần nói xong câu ấy là lúc cậu nguy hiểm nhất. "Cháu lấy tờ hai trừ tờ một, và *cùng lúc đó* lấy tờ một trừ tờ hai. Hai bước gộp làm một!"
+| Ta thấy gì trong bậc thang | Điều đó cho biết |
+|---|---|
+| Hàng có phần tử trụ | Phiếu này nói điều mới |
+| Hàng $0=0$ | Phiếu này suy ra được từ các phiếu kia |
+| Hàng $0=1$ | Các phiếu mâu thuẫn với nhau |
 
-Cậu viết ra. Tờ hai trừ tờ một còn lại một đường và năm cân. Tờ một trừ tờ hai thì thiếu một đường và thiếu năm cân. Tờ thứ ba cậu để nguyên.
+Vậy các phép biến đổi hàng không chỉ để tìm đáp số. Chúng còn kiểm tra cả chồng phiếu trước khi người ta tin vào đó. Người đo đất làm thế với các số đo của mình, nhà băng làm thế với sổ sách.
 
-"Đường nặng năm," cậu nói, giọng đầy tự hào. "Thấy chưa? Vẫn còn đó."
+## Con đường đã đi
 
-Alice thay 5, 3 và 4 vào, và khớp. Rồi cô khựng lại. "Năm, chín và không," cô nói chậm rãi.
+![Hình 8. Đường từ phiếu cũ đến bảng số gọn gàng. Bước nào cũng quay lại được.](figs/08-vi.svg)
 
-"Cái gì cơ?"
+::: {.verse}
+**Có đi có về**
 
-"Bộ này cũng khớp. Đường năm. Muối chín, cà phê không. Năm với mười tám là hai mươi ba. Khớp với cả ba tờ của anh. Nhưng mỗi loại một bao thì thành mười bốn cân, mà ga lại ghi mười hai."
-
-"Có kẻ lọt vào rồi," ông Percy nói, gần như trìu mến. "Ai đã mở cửa?"
-
-Họ tìm chỗ sai như tìm một đồng xu rơi, bò cả ra sàn. Từng bước một thì đều đúng. Hôm qua Oliver cũng làm y như vậy, và có chuyện gì đâu. Vậy làm cả hai cùng lúc thì hỏng ở chỗ nào? Nhìn một bước biến đổi, làm sao biết nó có để ai lọt vào hay không? Bạn thử đi rồi hãy đọc tiếp.
-
-::: {.play #row-steps}
-![](figs/play-still.svg)
-
-**Tờ mẫu đơn của ông Percy.** Hãy chạm vào hàng đứng ra giúp (xanh), rồi chạm vào hàng cần đổi (đỏ). Chọn một con số và bước một bước. Hãy đưa ba cột bên trái về dạng 1, 0, 0 rồi 0, 1, 0 rồi 0, 0, 1. Khi ấy đáp số hiện ra ở bên phải. Bước nào cũng cho bạn biết đường về của nó. Hãy thử cả những bước không có đường về. Nếu chơi trên giấy, hãy dùng bút chì và đừng bao giờ tẩy.
+| Nhân hàng, nhớ tránh số không,
+| Nhân không là mất, đừng mong quay về.
+| Cộng thêm bội của hàng kề,
+| Đem hàng trừ nó, chẳng hề còn chi.
+| Đổi hàng thì cứ đổi đi,
+| Đổi thêm lần nữa, tức thì như xưa.
+| Bước nào cũng có đường đưa
+| Về nơi xuất phát, nghiệm chưa đổi gì.
 :::
 
-Alice đã bỏ mấy tờ phiếu sang một bên và chỉ nhìn giáo sư. Ông đang dọn dẹp. Ông lấy ba quả lê khỏi chiếc cân thứ nhất, đặt chúng về chiếc thứ hai, rồi chuyển nửa viên gạch theo sau. Bây giờ mọi thứ lại y như trước bữa sáng.
-
-"Ông làm lại được là vì ông biết mình đã bỏ thêm những gì," cô nói.
-
-"Đúng thế," giáo sư nói, và ông dừng tay, một quả lê còn cầm trên tay.
-
-"Và vì chiếc thứ hai cho ông biết. Cháu muốn nói là, nếu trong lúc ấy có người dồn chiếc thứ hai đi chỗ khác mất rồi, thì ông không còn biết phải lấy ra những gì nữa." Cô quay sang ông Percy. "Cháu biết canh phía bên kia bằng cách nào rồi. Phải hỏi xem mình có *quay về* được không!"
-
-"Về đâu?"
-
-"Từ phiếu mới về phiếu cũ. Nếu anh Oliver lấy tờ hai trừ tờ một, thì tờ một vẫn còn. Cháu cộng nó vào là lại có tờ hai như cũ. Cái gì khớp với phiếu mới thì khớp với phiếu cũ, vì phiếu cũ cũng làm ra được từ phiếu mới. Y như chuyện mấy chiếc cân, chỉ là đi ngược lại. Không ai lọt vào được, và không ai bị lạc."
-
-"Thế còn bước đôi của anh?" Oliver hỏi.
-
-"Ở bước ấy anh đã *đổi luôn cả người giúp*. Anh lấy tờ hai trừ tờ một, nhưng đúng lúc ấy tờ một cũng biến mất. Anh còn lại hai tờ nói cùng một chuyện, một tờ dấu cộng, một tờ dấu trừ. Giờ anh thử làm ra muối từ đó xem."
-
-Oliver thử. Chẳng có hạt muối nào trong đó cả.
-
-"Làm lần lượt từng bước thì được," một lúc sau cậu nói. "Khi ấy người giúp đứng yên, còn người kia thì đổi."
-
-"Một bước đi có vé khứ hồi," ông Percy nói. Ông ta lấy sổ tay ra, và làm một việc mà từ ngày nhận chức đến giờ ông ta chưa từng làm. Ông ta chép lại một câu do người khác nói trước. *Bước nào cũng phải có đường về.*
-
-![Hình 2. Phía trên là một bước có đường về, vì tờ thứ nhất vẫn giữ nguyên. Phía dưới, cả hai tờ cùng đổi một lúc, và không còn lối nào quay lại.](figs/2-back.svg)
-
-Họ tìm tất cả những bước vừa có ích vừa có vé khứ hồi, và tìm được ba. Bạn được đổi chỗ hai tờ phiếu, và đường về là đổi chỗ lần nữa. Bạn được nhân một tờ lên mấy lần, và đường về là chia ra. Nhưng không được nhân với không, vì từ số không thì chẳng quay về đâu được. Và bạn được cộng một bội của tờ này vào tờ kia, đường về là trừ đi đúng bội ấy.
-
-"Có ba thôi à?" ông Edmund hỏi.
-
-"Cháu không nghĩ ra thêm được nữa," Alice nói, "mà cũng chưa cần thêm."
-
-## Tờ mẫu đơn
-
-"Thế thì ta dùng được mẫu đơn rồi," ông Percy nói.
-
-Tờ mẫu đơn nằm trong lần lót áo khoác của ông ta, gấp làm tám. Trên đó kẻ toàn ô vuông. Có ba hàng, mỗi hàng bốn ô, trước ô cuối có một vạch dọc, rồi lại y như thế, cứ thế cho đến hết trang. Không có chỗ nào cho chữ. Không có đường, không có muối, không có dấu cộng và cũng chẳng có ki-lô-gam.
-
-"Nó không biết người ta đang cân cái gì," ông Percy nói. "Như thế thì không ai mua chuộc được nó."
-
-Vậy là họ chỉ điền các con số. Mỗi chỗ luôn dành cho cùng một loại hàng, và loại nào vắng mặt thì ghi số không. Oliver hô bước đi, Alice hô đường về, còn ông Percy ghi cả hai ra lề. Họ làm bảy lần. Đầu tiên là đi xuống cầu thang như hôm trước, cho đến khi phía dưới toàn số không. Nhưng lần này Oliver không nhẩm trong đầu mà leo trở lên. Cậu cứ dùng ba loại bước ấy và làm cho phía trên cũng thành số không. Xong bước thứ bảy, cái bảng cuối cùng hiện ra thế này:
-
-$$\left[\begin{array}{ccc|c}1&1&1&12\\2&1&1&17\\1&2&3&23\end{array}\right]\quad\longrightarrow\quad\cdots\quad\longrightarrow\quad\left[\begin{array}{ccc|c}1&0&0&5\\0&1&0&3\\0&0&1&4\end{array}\right]$$
-
-"Một đường là năm," Alice đọc to. "Một muối là ba. Một cà phê là bốn. Nó lại thành phiếu rồi, mà là những tờ phiếu ngắn nhất trần đời."
-
-"Nó tự nói ra hết," Oliver bảo.
-
-![Hình 3. Cuốn phim của tờ mẫu đơn. Những ô xanh là đã xong. Đến hình cuối thì chỉ việc đọc.](figs/3-film.svg)
-
-Ông Percy không nói gì. Ông ta lấy một tờ mẫu mới, quay lưng lại và làm từ đầu, nhưng theo lối khác. Chẳng vì lý do gì, ông ta đưa tờ thứ ba lên trên cùng, đến sau bước thứ tư thì gặp toàn phân số một phần ba, và phải lau trán. Ông Edmund đi pha trà. Sau bước thứ chín, ông Percy đặt bảng cuối của mình bên cạnh bảng của hai anh em. Chúng giống nhau ở cả mười hai ô.
-
-"Đường khác nhau," ông ta nói, "mà đích thì một. Nếu đây là tình cờ, tôi xin ăn cái mũ của tôi." Rồi theo những ghi chú bên lề, ông ta đi ngược cả đoạn đường từ dưới lên trên, và ở trên cùng ông ta gặp lại ba tờ phiếu của ga.
-
-Ông ta hà hơi vào con dấu màu xanh rồi ấn xuống. Bên cạnh, ngọn lửa trong đèn khẽ ngả sang một bên, như thể nó nghe thấy gì đó sau những bao hàng. Chẳng ai mở cửa sổ cả.
+Mười giờ sáng, ông Edmund đóng cửa chớp đi ngủ. Ông đã yên tâm về mấy tờ phiếu, nhưng một ý nghĩ vẫn theo ông lên tận cầu thang. Tờ phiếu thứ tư biến thành $0=0$ mà không hại gì, vì vẫn còn ba tờ phiếu tốt. Nhưng nếu chỉ có hai tờ, mà một tờ chẳng nói được điều gì mới thì sao? Khi ấy còn biết được gì về khối lượng các bao?
 
 ## Bí mật toán học
 
-Tờ mẫu đơn ấy gọi là **ma trận mở rộng** của hệ. Mỗi phương trình có một hàng, mỗi ẩn có một cột, và các vế phải đứng sau vạch dọc. Những bước có đường về là ba **phép biến đổi hàng**.
+> **Phép biến đổi hàng:** (1) nhân một hàng với một số $k\ne0$; (2) cộng vào một hàng một bội của một hàng *khác*; (3) đổi chỗ hai hàng.
+>
+> **Định lý.** Mỗi phép biến đổi hàng đều có một phép biến đổi hàng đưa trở lại. Vì vậy các hệ nhận được từ nhau bằng những phép này là **tương đương**: chúng có cùng tập nghiệm.
+>
+> **Dạng bậc thang:** phần tử trụ của mỗi hàng nằm về bên phải phần tử trụ của hàng trên, các hàng toàn số $0$ nằm dưới cùng. **Rút gọn:** thêm điều kiện mỗi phần tử trụ bằng $1$ và là số khác $0$ duy nhất trong cột của nó. Mỗi ma trận có đúng một dạng bậc thang rút gọn.
+>
+> **Hạng** $r$ của ma trận: số phần tử trụ. Với các phiếu của ta,
+>
+> $$\left[\begin{array}{ccc|c}1&1&1&12\\2&1&1&17\\1&2&3&23\end{array}\right]\;\longrightarrow\;\left[\begin{array}{ccc|c}1&0&0&5\\0&1&0&3\\0&0&1&4\end{array}\right],\qquad r=3.$$
 
-| Bước đi | Cách viết | Đường về |
+Dấu $\ne$ đọc là "khác". Mũi tên đọc là "sau vài phép biến đổi hàng thì thành". Hai bảng không bằng nhau, nhưng có cùng nghiệm. Ở đây ta đếm phần tử trụ của $A$, tức là phần đứng trước vạch ngăn.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Đổi chỗ hai hàng | $R_i\leftrightarrow R_j$ | Đổi chỗ lần nữa |
-| Nhân một hàng với số $c\neq 0$ | $R_i\to cR_i$ | $R_i\to\tfrac1cR_i$ |
-| Cộng thêm một bội của hàng khác | $R_i\to R_i+cR_j$, với $j\neq i$ | $R_i\to R_i-cR_j$ |
+| Phép biến đổi hàng | Hai chiếc cân thăng bằng gộp lại vẫn thăng bằng | Sửa phiếu mà không làm phiếu sai |
+| Đường về | Phiếu cũ bên trái, phiếu mới bên phải, mũi tên đi cả hai chiều | Chắc rằng nghiệm không mất và không thêm |
+| Hệ tương đương | Đường quay, giao điểm đứng yên | Giải hệ dễ thay cho hệ khó |
+| Bậc thang rút gọn | Hai lối đi, một bảng cuối | Đọc ngay đáp số, so hai bài tính |
+| Hạng | Phiếu 4 nhắc lại phiếu 1 và phiếu 2 | Đếm xem mấy phiếu nói điều mới |
 
-**Định lý.** Các phép biến đổi hàng không làm thay đổi nghiệm của hệ.
+## Thử nghĩ xem
 
-Lý do chính là điều Alice đã tìm ra. Cái gì là nghiệm của hệ cũ thì cũng là nghiệm của hệ mới, vì hệ mới được ghép từ hệ cũ. Và vì có đường về nên hệ cũ cũng được ghép từ hệ mới. Vậy không nghiệm nào bị mất, cũng không nghiệm nào thêm vào.
+1. Một bạn thay hàng 1 bằng hàng 1 cộng hàng 2, rồi thay hàng 2 bằng hàng 2 cộng hàng 1 *mới*. Có quay lại được không, và quay lại thế nào?
+2. Phép nào được phép: hàng 2 nhân $-1$, hàng 3 trừ hàng 3, hàng 1 cộng $\tfrac12$ lần hàng 2, hàng 1 nhân $0$?
+3. Có ba phiếu $x+2y=5$, $2x+4y=10$ và $3x+6y=15$. Hạng bằng bao nhiêu, và ta biết được gì về $x$ và $y$?
 
-Bảng cuối cùng ở **dạng bậc thang rút gọn**. Ở mỗi hàng có số khác không, số khác không đầu tiên là 1, mọi số khác trong cột của nó đều là 0, và các số 1 đứng đầu ấy lùi dần sang phải từ hàng trên xuống hàng dưới. Hàng nào toàn số không thì nằm dưới cùng. Ma trận nào cũng đưa được về dạng này, và ông Percy được giữ lại cái mũ: mỗi ma trận chỉ có đúng một dạng như thế, dù bạn đi theo những bước nào. Cách làm cho cả phía dưới lẫn phía trên thành số không gọi là phép khử Gauss-Jordan.
-
-Tờ mẫu đơn không biết mình đang đếm thứ gì, và đó là một món lợi lớn. Vẫn những ô vuông ấy dùng được cho bao muối, cho điện áp trong mạch điện, cho tia sáng trong máy chụp cắt lớp. Đã chứng minh cho các ô vuông thì là chứng minh cho tất cả.
-
-## Thử tại nhà: bức thư có vé khứ hồi
-
-Hãy viết một từ không quá mười hai chữ cái, không dấu, vào ba hàng, mỗi hàng bốn ô, rồi đổi mỗi chữ cái thành số thứ tự của nó, A = 1, B = 2 và cứ thế. Ô trống thì ghi 0. Bây giờ bạn làm bốn hay năm bước công bằng với các hàng, chẳng hạn "cộng hai lần hàng 1 vào hàng 3", và ghi từng bước vào một danh sách. Đưa cái bảng và danh sách cho một người khác, nhưng đừng nói từ ấy ra.
-
-Người ấy phải bắt đầu từ bước cuối cùng, gỡ ngược từng bước một, và lên tới đầu danh sách thì từ kia hiện ra. Rồi chơi lại lần nữa, và lần này lén chen vào một bước không có đường về, chẳng hạn nhân một hàng với không. Bây giờ thì đến bạn cũng không giúp họ được nữa.
-
-## Câu đố
-
-1. Đường về của mỗi bước sau là gì? Đổi chỗ hàng 1 và hàng 3. Nhân hàng 2 với ba. Cộng hai lần hàng 1 vào hàng 3. Nhân hàng 2 với không.
-2. Hai tờ phiếu cho tờ mẫu đơn: *1 củ cải và 2 bắp cải, 7 đồng. 3 củ cải và 5 bắp cải, 18 đồng.* Hãy đưa cái bảng về dạng chỉ việc đọc.
-3. Oliver làm bốn bước với hai hàng, bước nọ sau bước kia: cộng hàng 2 vào hàng 1, lấy hàng 2 trừ hàng 1, cộng hàng 2 vào hàng 1, nhân hàng 2 với $-1$. Rốt cuộc cậu đã làm gì? Vậy trong ba loại bước, loại nào có thể bỏ đi?
-
-::: answers
-**1.** Đổi chỗ hàng 1 và hàng 3 lần nữa. Chia hàng 2 cho 3. Lấy hàng 3 trừ hai lần hàng 1. Bước cuối cùng không có đường về, vì số không chẳng cho biết trước đó là gì. **2.** Lấy hàng thứ hai trừ ba lần hàng thứ nhất. Còn lại $0,-1$ và $-3$. Nhân với $-1$ thì được một bắp cải giá 3 đồng. Lấy hàng thứ nhất trừ hai lần hàng thứ hai thì được một củ cải giá 1 đồng. **3.** Cậu đã đổi chỗ hai hàng, bằng một đường vòng rất dài. Vậy có thể bỏ phép đổi chỗ, nhưng chẳng ai bỏ, vì đó là bước duy nhất không phải tính gì.
+::: {.answers}
+**Lời giải.** 1. Được, nhưng phải làm theo thứ tự ngược lại. Trước hết lấy hàng 2 trừ hàng 1 hiện có, rồi lấy hàng 1 trừ hàng 2. 2. Phép thứ nhất và phép thứ ba. Hai phép còn lại biến cả hàng thành số $0$ và không có đường về. 3. Hạng bằng $1$, vì phiếu thứ hai là hai lần phiếu đầu, phiếu thứ ba là ba lần phiếu đầu. Ta chỉ biết $x+2y=5$, mà rất nhiều cặp số khớp với điều đó.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chiếc cân hiểu ba quả lê, chứ không hiểu một quả lê còn thiếu. Trong tờ mẫu đơn từng có một hàng gồm $-1,-1$ và $-7$, và chẳng cửa hàng nào trên đời cân được nó. Mấy chiếc cân chỉ gợi cho bạn ý tưởng, còn sau đó các con số tự đi tiếp. Đường về cũng không chắc chắn như Alice nói khi máy tính làm việc. Bước nào máy cũng làm tròn một chút, nên khi đi ngược lại, không phải lúc nào bạn cũng về đúng chỗ xuất phát, mà chỉ về gần đó. Ngoài ra, tờ mẫu của ông Percy cuối cùng có dính một vết trà.
+**Hai người cùng tên Jordan.** Phương pháp đi đến tận dạng rút gọn mang tên Gauss và Jordan. Jordan này không phải nhà toán học nổi tiếng Camille Jordan, mà là nhà trắc địa Wilhelm Jordan. Phương pháp nằm trong cuốn cẩm nang của ông, bản in lần thứ ba, năm 1888. Cùng năm ấy một người tên là Clasen cũng mô tả nó. Năm 1964, A. S. Householder viết rằng gọi tên Jordan là nhầm, vì bản in này được soạn sau khi ông mất. Năm 1987, hai người khác tra lại. Năm 1888 Jordan vẫn sống khỏe, và mầm mống của ý tưởng đã có trong bản in thứ hai năm 1877. Cũng như ông Edmund, họ đã quay về xem phiếu cũ.
 
-## Trên bến tàu
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor, dẫn theo Althoen và McLaughlin, 1987.*
 
-Tối đến, mực xanh khô dần trên ba tấm nhãn. Đường 5. Muối 3. Cà phê 4.
-
-::: verse
-| Đổi hàng, đổi lại, như xưa.
-| Nhân lên thì lại chia vừa, bằng nhau.
-| Cộng vào, trừ lại như đầu.
-| Nhân không là xuống giếng sâu, hết về.
-:::
-
-"Ba tấm nhãn," Oliver nói, và cậu nhìn dọc theo mấy cái kệ. Kệ cao lên tận trần. Cậu còn đang đếm thì có người gõ cửa, dù cửa hàng đóng từ lâu và cánh cửa thì đang mở.
-
-Đó là cô bán bánh mì sữa và bánh nhân mứt ở quầy góc phố. Tay áo cô dính bột mì, và cô cầm hai tờ biên lai nhàu nát.
-
-"Nghe nói ở đây có tờ mẫu đơn nào tự nói ra giá tiền," cô nói. "Mưa cũng rửa sạch cái bảng giá của tôi rồi. Tôi chỉ có hai loại bánh thôi." Cô đặt hai tờ biên lai xuống dưới ngọn đèn. "Chắc là nhanh thôi nhỉ?"
-
-"Hai loại bánh, hai tờ biên lai," Oliver nói. "Trà chưa kịp nguội là xong ạ."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Những chiếc xương gãy**
-
-Từ "đại số" trong nhiều thứ tiếng là *algebra*, gốc là từ Ả Rập *al-jabr*, "sự ghép lại những phần bị gãy". Nó nằm trong tên một cuốn sách của al-Khwarizmi, bên cạnh từ *al-muqabala*. Từ ấy cũng sang đến Tây Ban Nha, và ở đó *algebrista* là người nắn xương gãy. Trong truyện *Don Quixote* có một người như thế, ông chăm sóc chàng Samson kém may mắn. Có thời, trên cửa tiệm cắt tóc người ta vẫn thường thấy dòng chữ *Algebrista y Sangrador*, nắn xương và trích máu.
+**Người nắn xương.** Trong nhiều thứ tiếng, môn đại số được gọi bằng một từ gốc Ả Rập, vốn có nghĩa là ghép lại những mảnh đã gãy. Ở Tây Ban Nha ngày trước, *algebrista* là người nắn xương. Trong phần hai của *Don Quixote*, một người như thế đã chăm sóc chàng Samson xấu số. Trên cửa tiệm cắt tóc có khi còn treo biển "Algebrista y Sangrador", nghĩa là nắn xương và trích máu. Các phép biến đổi hàng của chúng ta cũng tháo hệ ra, rồi đường về ghép các mảnh lại như cũ.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (A)", MacTutor.*
-:::
-
-::: card
-**Có người đã nhầm · Ông Jordan kia**
-
-Phương pháp Gauss-Jordan là của ông Jordan nào? Người ta đã lẫn lộn khá lâu. Nhiều người tưởng đó là Camille Jordan, nhà toán học Pháp nổi tiếng. Thật ra đó là Wilhelm Jordan (1842 đến 1899), một nhà trắc địa, tức là người đo đạc trái đất. Phương pháp ấy nằm trong cuốn sổ tay trắc địa của ông. Một người tên Clasen cũng công bố nó vào năm 1888, và A. S. Householder thậm chí còn cho rằng tên của Jordan có mặt ở đó chỉ vì một sự nhầm lẫn.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 2.4, *Một câu hỏi có vô số câu trả lời*, nơi trà nguội mất.
-
-**Quay lại:** 2.2, *Vị thám tử thích loại trừ*. Ở đó bạn đi từng bước. Ở đây bạn biết vì sao mình được phép đi.
-
-**Bưu thiếp từ ga A3** (Nhóm): *"Alice thân mến, câu nói của cháu cũng treo trên cửa nhà chúng tôi. Ở đây chỉ nhảy những bước nhảy ngược lại được. Có anh Số Không đến xin vào, nhưng chúng tôi đành từ chối. Edmund & Sons, chi nhánh Phòng Khiêu Vũ."*
-
-**Bưu thiếp từ ga D5** (Lý thuyết mã): *"Oliver thân mến, thư của cháu đến nơi thì rối tung, kèm theo một danh sách. Chúng tôi đọc từ dưới lên. Thư viết: NHO MUA XA PHONG. Đó có phải là mật thư không? Edmund & Sons, chi nhánh Điện Tín."*
-
-**Trong Math3 Handbook:** A1, mục 2.3, phương pháp `alg:gauss-jordan` và định lý `thm:rref-unique`.
-:::
