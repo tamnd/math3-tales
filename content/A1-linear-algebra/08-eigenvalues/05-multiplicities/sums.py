@@ -1,45 +1,87 @@
-"""Every number of A1 8.5 that a reader can check."""
-from fractions import Fraction as F
+"""Numbers of A1 8.5: two crates with one label, chairs and guests, two arrows that close, and a door."""
+from fractions import Fraction
+from math import exp
+
+TWICE = ((2, 0), (0, 2))
+SLANT = ((2, 1), (0, 2))
+HIDDEN = ((3, 1), (-1, 1))
+DOOR = ((0, 1), (-1, -2))
 
 
-def winch(v, right=2):
-    """One turn after the storm: the left drum doubles and takes what is on the right, the right drum winds `right` times."""
-    return (2 * v[0] + v[1], right * v[1])
+def go(m, v):
+    return tuple(sum(a * b for a, b in zip(r, v, strict=True)) for r in m)
 
 
-def turns(v, n):
-    out = [v]
-    for _ in range(n):
-        out.append(winch(out[-1]))
-    return out
+def mul(m, n):
+    return tuple(zip(*(go(m, c) for c in zip(*n, strict=True)), strict=True))
 
 
-# before the storm, and the table with one foot on each drum
-assert [6 * 2**n for n in range(3)] == [6, 12, 24]
-table = turns((1, 1), 4)
-assert table == [(1, 1), (3, 2), (8, 4), (20, 8), (48, 16)]
-assert [F(a, 2**n) for n, (a, _) in enumerate(table)] == [1, F(3, 2), 2, F(5, 2), 3]
-assert all(b == 2**n for n, (_, b) in enumerate(table))
+def label(m):
+    """Trace and determinant of a machine with two rows: together they are its polynomial."""
+    return m[0][0] + m[1][1], m[0][0] * m[1][1] - m[0][1] * m[1][0]
 
-# the power of the winch
-for n in range(1, 12):
-    for v in ((1, 0), (0, 1), (3, 5)):
-        assert turns(v, n)[-1] == (2**n * v[0] + n * 2 ** (n - 1) * v[1], 2**n * v[1])
 
-# the strip of cloth: 2 + 1/k for k = 10, 100, 1000
-for k in (10, 100, 1000):
-    r = 2 + F(1, k)
-    assert winch((k, 1), r) == (r * k, r) and (k - (k - 1), 1) == (1, 1)
-assert winch((10, 1), F(21, 10)) == (21, F(21, 10))
-assert 40 * F(1, 1000) < F(1, 4)  # two streets under one shoe at the end of a pier of forty paces
+def rank(m):
+    m, r = [[Fraction(x) for x in row] for row in m], 0
+    for c in range(len(m[0])):
+        p = next((i for i in range(r, len(m)) if m[i][c]), None)
+        if p is None:
+            continue
+        m[r], m[p] = m[p], m[r]
+        for i in range(r + 1, len(m)):
+            f = m[i][c] / m[r][c]
+            m[i] = [a - f * b for a, b in zip(m[i], m[r], strict=True)]
+        r += 1
+    return r
 
-# the sail
-assert turns((0, 6), 2) == [(0, 6), (6, 12), (24, 24)]
-ways = [(a, b, n) for a in range(25) for b in range(25) for n in range(1, 5) if turns((a, b), n)[-1] == (24, 24)]
-assert ways == [(0, 6, 2), (6, 12, 1)]
-assert winch(winch((F(-3, 2), 3))) == (6, 12) and winch((6, 12)) == (24, 24)
 
-# the puzzles
-assert (3 + 1, 3 * 1 - 1 * -1) == (4, 4)
-assert (3 * 1 + 1 * -1, -1 * 1 + 1 * -1) == (2, -2)
-assert 6 + 12 == 18
+def guests(m, x):
+    """Geometric multiplicity of the number x."""
+    n = len(m)
+    return n - rank([[m[i][j] - x * (i == j) for j in range(n)] for i in range(n)])
+
+
+def path(k):
+    """(0, 1) after k passes through the slanting machine."""
+    v = (0, 1)
+    for _ in range(k):
+        v = go(SLANT, v)
+    return v
+
+
+def door(c, t, dt=1e-3):
+    """Angle of a door with x'' = -x - c x', opened to 1 and let go, after the time t."""
+    x, v = 1.0, 0.0
+    for _ in range(round(t / dt)):
+        a = -x - c * v
+        xm, vm = x + v * dt / 2, v + a * dt / 2
+        x, v = x + vm * dt, v + (-xm - c * vm) * dt
+    return x
+
+
+if __name__ == '__main__':
+    assert label(TWICE) == label(SLANT) == label(HIDDEN) == (4, 4)
+    assert go(TWICE, (1, 0)) == go(SLANT, (1, 0)) == (2, 0)
+    assert go(TWICE, (0, 1)) == (0, 2) and go(SLANT, (0, 1)) == (1, 2)
+    assert [guests(m, 2) for m in (TWICE, SLANT, HIDDEN)] == [2, 1, 1] and go(HIDDEN, (1, -1)) == (2, -2)
+    # the machines with three rows of the table
+    three = [((3, 0, 0), (0, 3, 0), (0, 0, 3)), ((3, 1, 0), (0, 3, 0), (0, 0, 3)), ((3, 1, 0), (0, 3, 1), (0, 0, 3))]
+    assert [guests(m, 3) for m in three] == [3, 2, 1]
+    purses = ((2, 1, 1), (1, 2, 1), (1, 1, 2))
+    assert guests(purses, 1) == 2 and guests(purses, 4) == 1 and sum(purses[i][i] for i in range(3)) == 1 + 1 + 4
+    # two arrows that close
+    for e in (1, Fraction(1, 2), Fraction(1, 10), Fraction(1, 100)):
+        near = ((2, 1), (0, 2 + e))
+        assert go(near, (1, 0)) == (2, 0) and go(near, (1, e)) == (2 + e, (2 + e) * e)
+    # the hidden machine is the slanting one, seen from (1, -1) and (1, 0)
+    p, back = ((1, 1), (-1, 0)), ((0, -1), (1, 1))
+    assert mul(p, back) == ((1, 0), (0, 1)) and mul(mul(back, HIDDEN), p) == SLANT
+    assert [path(k) for k in range(6)] == [(0, 1), (1, 2), (4, 4), (12, 8), (32, 16), (80, 32)]
+    assert all(path(k) == (Fraction(k * 2 ** k, 2), 2 ** k) for k in range(30)) and path(20)[0] / path(20)[1] == 10
+    # the door
+    assert label(DOOR) == (-2, 1) and guests(DOOR, -1) == 1 and go(DOOR, (1, -1)) == (-1, 1)
+    assert all(abs(door(2, t) - (1 + t) * exp(-t)) < 1e-4 for t in (1, 3, 6)) and round((1 + 4) * exp(-4), 2) == .09
+    assert min(door(.4, t / 5) for t in range(60)) < -.4 and round(door(5, 4), 2) == .45
+    # questions
+    assert guests(((3, 1, 0), (0, 3, 0), (0, 0, 3)), 3) == 2 and guests(((1, 7), (0, 4)), 1) == guests(((1, 7), (0, 4)), 4) == 1
+    print('ok')
