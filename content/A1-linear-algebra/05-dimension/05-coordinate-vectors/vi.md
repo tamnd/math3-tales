@@ -1,230 +1,178 @@
 ---
-title: Người đưa thư có hai tấm bản đồ
+title: Một ngôi nhà, hai địa chỉ
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Sáu giờ thứ Bảy, cả làng sẽ đóng vài chiếc chìa vào một chiếc hộp lót nhung đỏ, và từ đó không ổ khóa nào còn nghe theo chiếc chìa nào khác. Phía bến cảng cần năm chiếc, ngọn đồi cần bốn, mà chiếc hộp có tám chỗ lõm. Chưa ai nghĩ ra cách gì. Bây giờ là tối thứ Năm, và ông Thomas đưa thư vừa đi giao một chiếc bánh nướng. Ông bảo mười phút nữa sẽ về.
+Trên gói hàng có hai địa chỉ, vì Oliver viết một cái, Alice viết một cái, và chẳng ai chịu để cái của mình bị gạch đi. Nét chữ tròn vo của Oliver ghi "4, 1". Bên dưới, nét chữ nhỏ của Alice ghi "2, 1". Người nhận là ông chủ tủ chổi, nhà có cửa màu xanh.
+
+Bác đưa thư Thomas mang gói hàng đi suốt buổi sáng. Theo bác, mỗi ngôi nhà có một con số cũng như mỗi người có một cái mũi, đã có đến hai thì phải có một cái giả. Bác quyết tìm cho ra cái giả ấy. Bác tra tấm bản đồ ở bưu điện, tìm chỗ có hai số 2 và 1, đi đến nơi, và thấy trước mặt là một cái ao, trong ao có một con ngỗng. Thế là rõ, bác nghĩ. Alice viết sai.
+
+Bác tra tiếp 4 và 1, và đúng là gặp cánh cửa xanh. Nhưng cạnh chuông có một tấm biển tráng men đã treo ở đó sáu mươi năm, chữ số trắng rành rành: 2, 1. Làm sao cả hai địa chỉ cùng đúng được?
+
+## Thị trấn có hai tấm bản đồ
+
+Thị trấn này được xây hai lần. Lần đầu là một ông công tước mê đường thẳng. Từ tòa thị chính, phố của ông chạy sang đông và lên bắc, còn bản đồ của ông thì ghi phải đi mấy dãy nhà sang đông, mấy dãy nhà lên bắc. Về sau dân chài đến, họ cần ra bến cảng cho nhanh. Họ mở những con phố chạy chéo và vẽ một tấm bản đồ riêng.
+
+![Hình 1. Một thị trấn và một cánh cửa xanh. Đi theo phố của công tước thì hết 4 dãy nhà rồi 1 dãy nhà. Đi theo phố của dân chài thì hết 2 dãy nhà rồi 1 dãy nhà.](figs/01-vi.svg)
+
+Đi hết một dãy nhà trên phố chéo thứ nhất, phố Cá Trích, thì theo cách nói của công tước là sang đông một, lên bắc một. Đi hết một dãy nhà trên phố chéo thứ hai, phố Dây Chão, là sang đông hai, xuống nam một. Viết thành vector:
+
+$$\mathbf c_1=(1,1),\qquad \mathbf c_2=(2,-1)$$
+
+Bây giờ ta xuất phát từ tòa thị chính và đi theo địa chỉ của Alice: hai dãy nhà phố Cá Trích, rồi một dãy nhà phố Dây Chão. Ta được $2(1,1)+1(2,-1)=(4,1)$. Trước mặt là cánh cửa xanh. Alice chép địa chỉ từ tấm biển tráng men, Oliver chép từ bản đồ bưu điện, và hai người dẫn đến cùng một cái chuông.
+
+| Bản đồ | Phố thứ nhất | Phố thứ hai | Địa chỉ của cánh cửa xanh |
+|---|---|---|---|
+| Của công tước | $\mathbf e_1=(1,0)$ | $\mathbf e_2=(0,1)$ | $4$ và $1$ |
+| Của dân chài | $\mathbf c_1=(1,1)$ | $\mathbf c_2=(2,-1)$ | $2$ và $1$ |
+
+## Con số không phải là ngôi nhà
+
+Địa chỉ không phải là cái dấu đóng trên ngôi nhà. Nó là lời chỉ đường: đi mấy dãy nhà theo phố này, mấy dãy nhà theo phố kia. Đổi phố thì lời chỉ đường đổi theo, còn ngôi nhà vẫn đứng yên.
+
+Hai con phố của một tấm bản đồ là một **cơ sở** của thị trấn. Đi theo chúng thì đến được mọi chỗ, và đến mỗi chỗ chỉ có một công thức. Các hệ số trong công thức ấy là **tọa độ** của chỗ đó trong cơ sở đang dùng. Gọi $\mathbf x$ là vector của cánh cửa xanh và $\mathcal C=(\mathbf c_1,\mathbf c_2)$ là cơ sở của dân chài, ta viết
+
+$$[\mathbf x]_{\mathcal C}=\begin{pmatrix}2\\1\end{pmatrix}$$
+
+Dấu ngoặc vuông nói "địa chỉ của", chữ nhỏ bên dưới nói theo tấm bản đồ nào. Ai chỉ viết $(2,1)$ là đã bỏ mất đúng cái nửa mà bác Thomas cần.
+
+::: {.verse}
+**Cánh cửa xanh**
+
+| Một nhà, hai lá thư,
+| Hai con số khác nhau.
+| Bác Thomas đi mãi,
+| Chân mỏi, trời ngả màu.
+|
+| Hỏi thăm một con ngỗng,
+| Ngỗng nhìn, cứ làm thinh.
+| Bác nghĩ: "Đều đúng cả
+| Thì số cũng linh tinh!"
+|
+| Nhà vẫn y chỗ cũ,
+| Chẳng dời đi phân nào.
+| Trước cửa xanh, khói bếp
+| Vẫn thong thả lên cao.
 :::
 
-Chín giờ mười lăm thì chiếc bánh quay về. Ông Thomas bưng nó, bánh đã nguội, và một chiếc giày của ông ướt sũng.
+## Tìm địa chỉ bằng cách nào
 
-"Không có ai ở nhà," ông nói. "Mà cũng chẳng có nhà. Ở đó là cái ao."
+Bác Thomas còn nhiều gói hàng nữa, gói nào cũng ghi số của công tước, trong khi mấy ông chài già chỉ đọc được số của mình. Bác đành phải học cách đổi. Từ bản đồ phố chéo sang bản đồ phố thẳng thì dễ, cứ đi là đến. Chiều ngược lại thì phải giải bài toán. Hai số $a$ và $b$ nào dẫn đến $(4,1)$?
 
-Ông ngồi xuống bên bàn bếp của ông Edmund. Suốt bao năm làm bưu điện, ông chưa từng phải mang thứ gì về. Ông đã đi đến đúng địa chỉ, và ở đó có nước, trên nước có hai con vịt. Ông xem lại địa chỉ. Rồi ông đứng đợi nửa tiếng đồng hồ, vì địa chỉ là địa chỉ, và biết đâu chính ngôi nhà mới là kẻ đến muộn.
+$$a\begin{pmatrix}1\\1\end{pmatrix}+b\begin{pmatrix}2\\-1\end{pmatrix}=\begin{pmatrix}4\\1\end{pmatrix}\qquad\text{tức là}\qquad\begin{aligned}a+2b&=4\\a-b&=1\end{aligned}$$
 
-![Hình 1. Sang đông ba, lên bắc một. Ông Thomas đứng đúng địa chỉ, và địa chỉ ấy ướt.](figs/1-pond.svg)
+Lấy phương trình trên trừ phương trình dưới, còn $3b=3$. Vậy $b=1$, suy ra $a=2$. Hai phố là một cơ sở, nên hệ như thế này luôn có nghiệm và không bao giờ có hai nghiệm.
 
-Alice mở mảnh giấy buộc trên chiếc bánh. *Ba, một,* nét chữ của cô Clara ghi thế, và bên dưới: *Gửi ông thợ bánh. Ông ấy sẽ hiểu vì sao.*
+Bác Thomas nghĩ dùng thước kẻ thì nhanh hơn. Từ ngôi nhà, bác kẻ một đường vuông góc xuống phố Cá Trích, y như vẫn làm trên bản đồ của công tước, và bác đọc được $2\tfrac12$ chứ không phải $2$.
 
-"Gửi *ông thợ bánh*?" ông Edmund hỏi. "Cô ấy gửi bánh cho một ông thợ bánh à?"
+![Hình 2. Đường kẻ về phố thứ nhất phải song song với phố thứ hai, khi ấy nó gặp số 2. Đường kẻ vuông góc gặp số hai rưỡi, và đó không phải là địa chỉ.](figs/02-vi.svg)
 
-"Hôm thứ Ba chìa của ông ấy bị trả lại trước mặt cả chợ," Alice nói. "Với lại chắc chẳng bao giờ có ai nướng bánh cho ông ấy."
+Trên bản đồ của công tước, kẻ vuông góc là đúng, chỉ vì các phố ở đó cắt nhau vuông góc. Nói chung, từ ngôi nhà phải lùi về dọc theo phố *kia*, vì lúc đến người ta đã đi bằng đường ấy.
 
-## Hai tấm bản đồ, một tấm sai
+Thứ tự cũng quan trọng. Có người đọc địa chỉ của dân chài thành $1$ và $2$, đáng lẽ là $2$ và $1$. Một dãy nhà phố Cá Trích với hai dãy nhà phố Dây Chão thì ra $(5,-1)$, giữa bến cảng. Vì vậy, khi dùng để ghi địa chỉ, cơ sở phải là một danh sách có thứ tự: phố nào trước, phố nào sau.
 
-Ông Thomas rút từ trong túi ra hai tấm bản đồ. Ông đặt một tấm lên bàn, còn tấm kia cầm trong tay. Phải một lúc sau ông mới nói.
+## Bản đồ nào cũng cộng được
 
-"Ông có hai tấm," ông nói. "Ông có hai tấm đã hai mươi sáu năm nay. Chúng không khớp nhau, và ông chưa kể với ai. Ông dùng tấm của bưu điện."
+Từ cánh cửa xanh bác Thomas đi tiếp đến trường học, cách đó ba dãy nhà về phía đông. Công tước tính $(4,1)+(3,0)=(7,1)$. Còn dân chài thì sao?
 
-Trên tấm bản đồ của bưu điện, phố xá chạy như ở khu chợ, thẳng sang đông và thẳng lên bắc. Mỗi nơi là hai con số. Đầu tiên đếm số bước sang đông, rồi đếm số bước lên bắc, và bắt đầu từ bưu điện. Cái ao nằm ở ba, một.
+| Quãng đường | Số của công tước | Số của dân chài |
+|---|---|---|
+| Tòa thị chính đến cửa xanh | $(4,1)$ | $(2,1)$ |
+| Từ đó đến trường học | $(3,0)$ | $(1,1)$ |
+| Cả hai quãng | $(7,1)$ | $(3,2)$ |
 
-Tấm kia thì có sẵn trong túi từ hồi ông nhận việc. Nó cũ hơn, và trên đó chẳng có phố nào chạy sang đông. Nó vẽ những con ngõ phía sau bến cảng, nơi cô Clara ở. Ngõ ở đó có hai loại, loại nào cũng chéo. Các Ngõ Trên đi chếch lên về bên phải, các Ngõ Dưới đi chếch xuống về bên phải. Trên tấm bản đồ này, cạnh nhà ông thợ bánh có vẽ một chiếc lò nhỏ, và cạnh chiếc lò ghi *3, 1*.
+Dân chài cũng cộng, và cũng đến đúng trường học. Tất phải thế. Quãng đầu là $2\mathbf c_1+\mathbf c_2$, quãng sau là $\mathbf c_1+\mathbf c_2$, gộp lại được $3\mathbf c_1+2\mathbf c_2$, vì các dãy nhà trên cùng một phố thì đếm chung được.
 
-"Còn trên tấm kia ạ?" Oliver hỏi.
+![Hình 3. Hai quãng đường trên cả hai bản đồ. Đường gạch đứt cũng đi từng ấy dãy nhà nhưng theo thứ tự khác, hết phố Cá Trích rồi mới sang phố Dây Chão, và vẫn đến trường học.](figs/03-vi.svg)
 
-Ông Thomas lấy ngón tay dò tìm nhà ông thợ bánh. "Bốn, hai."
+Tương tự, đi một quãng dài gấp đôi thì các con số cũng gấp đôi.
 
-"Vậy là có một tấm sai," Oliver nói. "Một ngôi nhà không thể ở hai nơi."
+Từ đây suy ra một điều lớn. Chọn xong một cơ sở có $n$ vector thì mỗi vector thành một dãy $n$ số, không có hai vector nào cùng một dãy (dãy số đã nói trọn quãng đường, cùng một dãy thì đến cùng một chỗ), tổng của vector thành tổng của dãy số, và nhân vector với một số cũng là nhân dãy với số ấy. Muốn biết gì về các tổ hợp, ta cứ hỏi các dãy số. Một không gian $n$ chiều có thể gồm những quãng đường, những bức ảnh hay những đa thức, mà vẫn tính toán được như trong $\mathbb R^n$.
 
-"Hai mươi sáu năm nay ông cũng nghĩ thế," ông Thomas rầu rĩ nói. "Ông chỉ không muốn biết là tấm nào."
+## Một đa thức, ba địa chỉ
 
-Alice không nói gì. Cô đặt lọ tiêu lên chỗ bưu điện. Rồi cô lấy một chiếc nĩa đặt dọc theo Ngõ Trên, một lần, hai lần, ba lần, sau đó đặt một lần dọc theo Ngõ Dưới. Cô giữ ngón tay ở chỗ chiếc nĩa dừng lại, còn tay kia cô giơ ngọn đèn lên trên tấm bản đồ thứ nhất.
+Lấy đa thức $p=3+2x+x^2$. Nó ở trong không gian $\mathcal P_2$ có số chiều $3$, nên địa chỉ của nó gồm ba số. Theo tấm bản đồ quen dùng, cơ sở $1,x,x^2$, địa chỉ là $(3,2,1)$.
 
-"Nó đâu có ở hai nơi," cô nói. "Nó ở một nơi. Cô Clara đi đến đó bằng các ngõ, còn bưu điện đi đến đó bằng các phố. Ba lên một xuống, là chỗ này. Sang bốn lên hai, cũng là chỗ này."
+Ta đổi sang cơ sở $1$, $x+1$, $(x+1)^2$. Vì $(x+1)^2=x^2+2x+1$ nên $p=2+(x+1)^2$, và địa chỉ bây giờ là $(2,0,1)$. Đa thức vẫn là đa thức ấy, nhưng địa chỉ này nói ra một điều mà địa chỉ trước giữ kín. Bình phương không bao giờ nhỏ hơn $0$, vậy $p$ không bao giờ nhỏ hơn $2$, và nó bằng đúng $2$ khi $x=-1$.
 
-Ông Thomas nhìn tấm này rồi nhìn tấm kia. Ông nhìn như thế ba lần. Rồi ông đặt tấm thứ hai xuống bàn, bên cạnh tấm thứ nhất, rất nhẹ nhàng, như người ta đặt xuống một vật mình đã mang quá lâu.
+![Hình 4. Đa thức có ba địa chỉ. Điểm thấp nhất ở x = -1, tại đó giá trị là 2. Tại 0, 1 và 2 các giá trị là 3, 6 và 11.](figs/04-vi.svg)
 
-"Cả hai đều đúng," ông nói.
+Tấm bản đồ thứ ba có những con phố khá lạ. Ba đa thức của cơ sở là $\ell_0,\ell_1,\ell_2$. Mỗi đa thức có giá trị $1$ tại một trong ba chỗ $0,1,2$ và giá trị $0$ tại hai chỗ còn lại.
 
-![Hình 2. Một ngôi nhà và hai tấm bản đồ. Bên trái là người đi theo phố, bên phải là người đi theo ngõ. Ngôi nhà không hề nhúc nhích.](figs/2-maps.svg)
+![Hình 5. Ba đa thức của cơ sở thứ ba. Tại mỗi chỗ 0, 1 và 2, một đa thức có giá trị 1, hai đa thức kia có giá trị 0.](figs/05-vi.svg)
 
-## Oliver đi giao bánh
+Tọa độ của $p$ ở đây là gì? Tại $x=0$ chỉ mình $\ell_0$ lên tiếng, nên hệ số của nó phải là $p(0)=3$. Cũng vậy, hai hệ số kia là $p(1)=6$ và $p(2)=11$. Địa chỉ của $p$ là $(3,6,11)$, chính là dãy các giá trị của nó.
 
-"Đưa cháu," Oliver nói lúc bảy giờ sáng thứ Sáu. "Cháu đi nhanh lắm."
+| Cơ sở của $\mathcal P_2$ | Địa chỉ của $3+2x+x^2$ | Nhìn vào thấy ngay |
+|---|---|---|
+| $1,\ x,\ x^2$ | $(3,2,1)$ | Giá trị và độ dốc tại $0$ |
+| $1,\ x+1,\ (x+1)^2$ | $(2,0,1)$ | Giá trị nhỏ nhất, và nó ở đâu |
+| $\ell_0,\ \ell_1,\ \ell_2$ | $(3,6,11)$ | Giá trị tại $0$, $1$ và $2$ |
 
-Cậu cầm chiếc bánh, cầm mảnh giấy, còn tấm bản đồ thứ hai thì cậu đã thuộc. Cậu biết phải đi theo ngõ chứ không theo phố. Một lần, và ba lần. Cậu đi lên một, đi xuống ba, rồi gõ cửa. Cánh cửa ấy nhỏ, và phía sau nó xôn xao lắm. Khi cửa mở, cậu thấy mình đang nhìn một con gà mái.
+Cơ sở thứ ba rất tiện cho những người đo đạc. Có người đọc nhiệt kế lúc mười hai giờ, một giờ và hai giờ, rồi muốn vẽ một đường cong đi qua ba điểm. Dùng cơ sở này thì không phải giải gì cả, ba số đọc được chính là ba hệ số. Không có cơ sở nào tốt cho mọi việc. Người ta chọn tấm bản đồ nào làm cho câu hỏi dễ đi.
 
-Cậu nhìn lại mảnh giấy. *Ba, một.* Cậu đã lấy một số một và một số ba, đã đi hai loại ngõ, và những điều ấy đều đúng. Chỉ có điều cậu đưa số ba cho nhầm ngõ.
+## Thừa phố, thiếu phố
 
-"Mấy con số chẳng nói số nào là của ai cả," cậu nói với con gà. Trông nó có vẻ không phải lần đầu nghe câu ấy.
+Tại sao các phố phải là một cơ sở? Hội đồng thị trấn muốn công bằng với mọi người, bèn đề nghị in một tấm bản đồ ba phố: hai phố của công tước và phố Cá Trích. Khi đó cánh cửa xanh là $4\mathbf e_1+\mathbf e_2$, mà cũng là $3\mathbf e_1+\mathbf c_1$. Bác Thomas lại cầm một gói hàng hai địa chỉ, lần này ngay trên cùng một tấm bản đồ. Còn nếu bản đồ chỉ có phố Cá Trích thì cánh cửa xanh không có địa chỉ nào cả. Tính độc lập giúp ta tránh rắc rối thứ nhất. Tính chất sinh ra cả không gian giúp ta tránh rắc rối thứ hai.
 
-Còn bạn thì sao? Nếu người ta chỉ nói cho bạn mấy con số, bạn có tìm được đường không? Trước khi đọc tiếp, hãy thử đi theo phố, rồi theo ngõ, rồi theo ngõ với thứ tự đổi ngược.
+## Con đường đã đi
 
-::: {.play #maps}
-![](figs/play-still.svg)
+![Hình 6. Một vector, một cơ sở, và dãy số ứng với cả hai.](figs/06-vi.svg)
 
-**Hai tấm bản đồ.** Hãy chọn một ngôi nhà, rồi chọn thứ bạn muốn đi theo. Chỉnh hai con số cho đến khi đường đi của bạn dừng ở cửa. Sau đó đổi bản đồ và tìm lại đúng ngôi nhà ấy. Nút cuối cùng đổi thứ tự của hai loại ngõ. Trên giấy, bạn hãy lấy giấy kẻ ô và chấm một điểm làm bưu điện. Một bước theo phố đi dọc một cạnh của ô vuông. Một bước theo ngõ đi theo đường chéo của ô vuông, lên hoặc xuống.
+Từ hôm ấy, trên gói hàng nào bác Thomas cũng ghi thêm tên tấm bản đồ. Tấm biển tráng men đúng, bản đồ bưu điện cũng đúng. Chỉ có câu hỏi "Nhà này số mấy?" là sai, vì nó không nói theo bản đồ nào.
+
+::: {.verse}
+**Lời dặn người viết thư**
+
+| Số suông thì chẳng nên câu,
+| Phải xem phố trước, phố sau là gì.
+| Phố này rồi phố kia đi,
+| Đếm từng bước một mà ghi thành hàng.
+| Đổi sang lưới khác, dễ dàng:
+| Số thay, nhà vẫn đàng hoàng đứng yên.
+| Hai đường cộng lại làm nên
+| Một đường, thì số hai bên cộng vào.
 :::
 
-Ông thợ bánh ra mở cửa, vẫn đeo tạp dề. Ông nhìn Oliver, nhìn chiếc lông gà trên tay áo cậu, rồi nhìn chiếc bánh.
-
-"Cái gì đây?" ông hỏi.
-
-"Bánh nướng ạ," Oliver nói. "Của cô Clara. Nó đã ra ao và vào chuồng gà rồi."
-
-Ông thợ bánh đỡ lấy bằng cả hai tay. Ông làm bánh đã ba mươi năm, đêm nào cũng dậy từ hai giờ, và chưa một lần nào có ai đặt vào tay ông một thứ đã nướng sẵn. Ông bẻ một miếng vỏ bánh và đứng đó mà ăn. Ông nhai rất lâu, mắt nhìn qua vai Oliver vào bức tường.
-
-"Nhiều bơ quá," cuối cùng ông nói. Giọng ông nghe không được bình thường cho lắm. "Bảo cô ấy là vừa ngon."
-
-## Nửa theo tấm này, nửa theo tấm kia
-
-Đến chín giờ thì ông Thomas đã thành người khác. Ông mang theo cả hai tấm bản đồ, mỗi tay một tấm, và muốn dùng cả hai.
-
-"Ông đang ở nhà ông thợ bánh," ông nói. "Ba, một, theo ngõ. Ông còn tờ báo phải đưa tới tòa báo của cô Eleanor. Trên bản đồ có ghi cách đi từ đây tới đó. Theo ngõ thì lùi lại một ngõ lên và đi thêm một ngõ xuống. Trừ một, một."
-
-"Vậy tòa báo ở hai, hai," Oliver nói. "Chỉ việc cộng thôi ạ. Ba với trừ một, một với một."
-
-Đúng thế thật. Trên bản đồ phố cũng ổn y như vậy. Nhà ông thợ bánh ở bốn, hai, và từ đó phải đi hai bước xuống nam. Thành ra bốn, không. Vẫn là cánh cửa xanh ấy, và cô Eleanor đã đứng sẵn ở cửa, đợi tờ báo của mình để tìm lỗi.
-
-"Làm toán được với nhà cửa cơ đấy!" ông Thomas nói. Ông thích quá, bèn quay lại đi lần thứ ba mà không nhìn cho kỹ. Ba, một, ông đọc trên tấm này. Không, trừ hai, ông đọc trên tấm kia. Cộng lại thành ba, trừ một. Ông đi tới một bức tường.
-
-"Ông tính theo ngõ cũng được," Alice nói khi họ đã đi tìm ông về, "ông tính theo phố cũng được. Đằng nào cũng ra đúng. Chỉ là không được đổi giữa chừng."
-
-"Thế rốt cuộc địa chỉ *là gì*?" ông Thomas hỏi. "Lúc thì ba, một, lúc thì bốn, hai?"
-
-Alice nghĩ một lúc. "Ngôi nhà là ngôi nhà," cô nói. "Nó chẳng có con số nào cả, nó chỉ đứng đó thôi. Mấy con số là đường đi tới nó. Mà đã là đường đi thì phải nói là đi theo cái gì." Cô cầm lấy bút chì của ông, và bên cạnh *ba, một* cô viết: *Theo ngõ. Lên trước, xuống sau.* "Giờ thì nó mới là địa chỉ."
-
-Giáo sư Abel đang ngồi trên chiếc ghế dài trước tòa báo. Ông đọc sách ở đó từ tám giờ, và đã khá lâu ông chưa lật trang.
-
-"Những con số ấy gọi là *tọa độ*," ông nói, "còn thứ ta đi theo là một cơ sở. Chọn cơ sở nào cũng được. Chỉ cần nói rõ đó là cơ sở nào. Một nửa số vụ cãi nhau mà tôi biết là do có người đã không nói."
-
-"Còn nửa kia?" ông Thomas hỏi.
-
-"Là do thứ tự ạ," Oliver nói. Trên áo cậu vẫn còn dính một mẩu lông gà.
-
-## Danh sách trong nắp hộp
-
-Buổi trưa họ lau chùi chiếc hộp, vì thứ Bảy nó phải trông cho đàng hoàng. Alice chải lớp nhung trong nắp, và lớp nhung bung ra ở một góc. Dưới nó là một tấm đồng, và trên tấm đồng có một danh sách.
-
-![Hình 3. Danh sách trong nắp hộp. Phía trước là những cái tên viết bằng thứ chữ không còn ai đọc được. Sau mỗi cái tên có tám con số.](figs/3-list.svg)
-
-Các Nhà Đo Đạc Đầu Tiên đã làm ra nó. Đầu mỗi dòng có một cái tên, nhưng chữ cổ đến nỗi ngay cả giáo sư cũng chỉ lắc đầu. Sau cái tên là tám con số.
-
-"Bốn số, một khoảng trống, một số, một khoảng trống, rồi ba số," Oliver nói. "Là mấy chỗ lõm! Bốn chỗ bên trái, ngôi sao, ba chỗ bên phải. Đây là các địa chỉ. Nó ghi phải vặn mỗi chiếc chìa mấy vòng thì mở được cửa." Cậu kéo ngọn đèn lại gần. "Đây này, chỗ thứ hai một vòng, chỗ thứ ba một vòng. Cánh cửa này chỉ cần có thế. Vậy ta chỉ việc..."
-
-Cậu ngừng lại.
-
-"Chỉ việc biết trong chỗ thứ hai là chiếc chìa nào," Alice nói.
-
-Họ nhìn lớp nhung đỏ. Nó trống trơn, và cạnh các chỗ lõm chẳng có dấu hiệu gì. Các Nhà Đo Đạc Đầu Tiên đã chép lại biết bao địa chỉ, ngay ngắn đâu ra đấy. Họ chỉ quên nói là đi theo phố nào.
-
-"Lại là cái ao rồi," ông Thomas nói, giọng ảo não.
-
-Oliver vẫn cứ thử. Cậu thử đến ba giờ chiều, xếp chín chiếc chìa theo thứ tự này rồi thứ tự kia, và nhận ra rằng có nhiều thứ tự hơn cậu tưởng. Rồi cậu đẩy ngọn đèn ra.
-
-Alice vẫn nhìn dòng cuối cùng. Nó nằm hơi tách khỏi các dòng khác. Đầu dòng không có tên. Ở đó có một ngôi sao nhỏ. Và sau ngôi sao là không, không, không, không, rồi một, rồi không, không, không.
-
-"Dòng này thì đọc được," cô nói chậm rãi. "Nó không dùng tới những chỗ mà mình không biết. Nó chỉ dùng chỗ ở giữa. Mà chỗ ở giữa là chỗ duy nhất mình *biết* là chiếc chìa nào."
-
-Ông Edmund lấy chiếc chìa bạc trong hộp ra đặt lên bàn. Tất cả cùng nhìn nó. Một vòng của chiếc này, ngoài ra không gì cả. Rồi tất cả cùng nghĩ đến một điều, và tất cả cùng quay đầu lại, vì trong nhà này còn một ngôi sao nữa. Nó nằm quanh một lỗ khóa, trên cánh cửa nhỏ phía sau mấy bao bột mì.
-
-Phải bốn người mới dịch được mấy bao bột. Chiếc chìa bạc trượt vào ổ khóa như thể nó vẫn ở đó xưa nay. Alice nín thở và vặn một vòng.
-
-Chìa xoay rất êm. Không có gì xảy ra.
-
-Cô vặn lui rồi thử lại. Phía sau cánh cửa vẫn im như mọi khi.
-
-"Tôi đã bảo mà," ông Edmund nói, nghe gần như nhẹ cả người. "Nó không mở gì hết. Tôi cân rồi."
-
-Họ đẩy mấy bao bột về chỗ cũ. Alice là người đi ra sau cùng. Cô đang nghĩ rằng không, không, không, không, một là một địa chỉ theo các chỗ lõm, mà một địa chỉ chỉ đúng khi mọi thứ nó dựa vào đều có mặt. Trong hộp vẫn còn bảy chỗ trống.
+Món cuối cùng trên xe hàng chiều hôm đó là một thùng gỗ nặng gửi cho trường. Trong thùng là một cỗ máy có ba cần gạt và hai mặt đồng hồ, trên nắp có một bảng số hai hàng ba cột. Ba số đi vào ở cần gạt, hai số đi ra ở mặt đồng hồ. Một bảng số làm gì với dãy số được đưa vào nó?
 
 ## Bí mật toán học
 
-Cho $\mathcal B=(\mathbf b_1,\dots,\mathbf b_n)$ là một cơ sở với thứ tự cố định. Khi đó mỗi vectơ được trộn từ cơ sở ấy theo đúng một cách, và các con số trong cách trộn đó là **tọa độ** của nó trong cơ sở $\mathcal B$.
+> **Tọa độ.** Cho $\mathcal B=(\mathbf b_1,\dots,\mathbf b_n)$ là một cơ sở có thứ tự của $V$. Mỗi $\mathbf v$ trong $V$ viết được thành $\mathbf v=c_1\mathbf b_1+\dots+c_n\mathbf b_n$ với đúng một dãy hệ số, và
+>
+> $$[\mathbf v]_{\mathcal B}=\begin{pmatrix}c_1\\\vdots\\c_n\end{pmatrix}$$
+>
+> gọi là **vector tọa độ** của $\mathbf v$ trong cơ sở $\mathcal B$.
+>
+> **Định lý.** $[\mathbf v+\mathbf w]_{\mathcal B}=[\mathbf v]_{\mathcal B}+[\mathbf w]_{\mathcal B}$ và $[c\,\mathbf v]_{\mathcal B}=c\,[\mathbf v]_{\mathcal B}$. Mỗi dãy số trong $\mathbb R^n$ là vector tọa độ của đúng một $\mathbf v$.
+>
+> Nếu $V=\mathbb R^n$ và $B$ là ma trận có các cột $\mathbf b_1,\dots,\mathbf b_n$ thì $B\,[\mathbf v]_{\mathcal B}=\mathbf v$.
 
-$$\mathbf x=c_1\mathbf b_1+\dots+c_n\mathbf b_n\quad\text{được viết là}\quad[\mathbf x]_{\mathcal B}=(c_1,\dots,c_n)$$
+Ký hiệu $[\mathbf v]_{\mathcal B}$ đọc là "tọa độ của $\mathbf v$ trong cơ sở $\mathcal B$". Dòng cuối chính là hệ phương trình mà bác Thomas phải giải: vế phải là vector đã biết, còn địa chỉ là ẩn.
 
-Chữ nhỏ ở chân dấu ngoặc chính là thứ còn thiếu trên mảnh giấy của cô Clara. Với nhà ông thợ bánh, các phố $\mathcal E$ và các ngõ $\mathcal B$ gồm $\mathbf b_1=(1,1)$ và $\mathbf b_2=(1,-1)$ cho hai địa chỉ.
+## Sổ tay của Alice
 
-$$3\,(1,1)+1\,(1,-1)=(4,2),\qquad[\mathbf p]_{\mathcal E}=(4,2),\qquad[\mathbf p]_{\mathcal B}=(3,1)$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tọa độ | Mấy dãy nhà phố này, mấy dãy nhà phố kia | Đổi một vector thành các con số |
+| Đổi cơ sở | Một cánh cửa xanh trên hai tấm bản đồ | Đổi con số mà không đổi vector |
+| Giải để tìm tọa độ | Từ ngôi nhà lùi về dọc theo phố kia | Tìm địa chỉ trên bản đồ phố chéo |
+| Thứ tự | Bến cảng, nơi $2,1$ bị đọc thành $1,2$ | Nói rõ vector nào đứng trước |
+| Tổng vẫn là tổng | Hai quãng đường, bản đồ nào cũng cộng được | Tính trong mọi không gian như trong $\mathbb R^n$ |
+| Cơ sở hợp việc | Ba số đọc trên nhiệt kế đã là ba hệ số | Làm cho câu hỏi dễ đi |
 
-Những phép tính của ông Thomas luôn đúng, miễn là ở yên trong một cơ sở. Địa chỉ của một tổng là tổng các địa chỉ, và địa chỉ của một bội là bội của địa chỉ.
+## Thử nghĩ xem
 
-$$[\mathbf x+\mathbf y]_{\mathcal B}=[\mathbf x]_{\mathcal B}+[\mathbf y]_{\mathcal B},\qquad[c\,\mathbf x]_{\mathcal B}=c\,[\mathbf x]_{\mathcal B}$$
+1. Trên bản đồ của dân chài có ngôi nhà ghi $(3,-1)$. Trên bản đồ của công tước, nhà ấy ở đâu?
+2. Trên bản đồ của công tước có ngôi nhà ghi $(0,3)$. Dân chài ghi thế nào?
+3. Vector nào có tọa độ như nhau trong mọi cơ sở?
 
-Nhờ thế có thể làm toán với cả những thứ không ai đi bộ tới được. Lấy đa thức $3+2x+x^2$. Đi theo $1$, $x$, $x^2$ thì địa chỉ của nó là $(3,2,1)$. Đi theo $1$, $x+1$, $(x+1)^2$ thì địa chỉ của nó là $(2,0,1)$, vì nó cũng chính là $2+(x+1)^2$.
-
-![Hình 4. Một đường cong và hai chữ thập làm mốc đo. Từ chữ thập dưới thì cần cả ba con số. Từ chữ thập trên thì đường cong bắt đầu ngay ở điểm thấp nhất, và số ở giữa bằng không.](figs/4-curve.svg)
-
-Địa chỉ thứ hai có một số không, và nhìn vào là thấy ngay điểm thấp nhất nằm ở đâu. Người ta đổi cơ sở là vì thế. Vật vẫn như cũ, nhưng một địa chỉ khéo chọn sẽ nói ngay điều mình muốn biết.
-
-## Thử tại nhà: ngôi nhà nghiêng
-
-Cần hai người và giấy kẻ ô. Mỗi người chấm một điểm ở giữa giấy và vẽ bên cạnh hai mũi tên, mũi tên thứ nhất và mũi tên thứ hai. Một người dùng hai mũi tên bình thường, một ô sang phải và một ô lên trên. Người kia dùng hai mũi tên lệch, chẳng hạn hai ô sang phải, và một ô sang phải rồi một ô lên trên. Không ai cho ai xem mũi tên của mình.
-
-Bây giờ người thứ nhất vẽ một ngôi nhà nhỏ có năm góc và đọc to năm cặp số. Người thứ hai đánh dấu năm điểm ấy theo mũi tên của mình rồi nối lại. Sau đó đặt hai tờ giấy cạnh nhau.
-
-Ngôi nhà thứ hai nghiêng như đang gặp bão, nhưng nó vẫn là một ngôi nhà. Đường thẳng vẫn thẳng, và những bức tường song song vẫn song song. Hãy đọc thêm cả hai mũi tên, và người thứ hai sẽ vẽ lại được ngôi nhà đầu không sai một nét.
-
-## Câu đố
-
-1. Một ngôi nhà đứng ở $(3,3)$ trên bản đồ phố. Địa chỉ của nó theo ngõ là gì?
-2. Địa chỉ của $x^2$ trong cơ sở $1$, $x+1$, $(x+1)^2$ là gì?
-3. Có người ghi các ngõ theo thứ tự khác, Ngõ Dưới trước rồi mới đến Ngõ Trên. Khi ấy địa chỉ nhà ông thợ bánh là gì?
-
-::: answers
-**1.** $(3,0)$. Lên ba bước theo Ngõ Trên là tới. **2.** $(1,-2,1)$, vì $1-2(x+1)+(x+1)^2=x^2$. **3.** $(1,3)$. Ngôi nhà không nhúc nhích, nhưng hai con số đã đổi chỗ. Với địa chỉ này thì Oliver đã tìm được nhà.
+::: {.answers}
+**Lời giải.** 1. Ở $3(1,1)-(2,-1)=(1,4)$. 2. Từ $a+2b=0$ và $a-b=3$ ta có $3b=-3$, vậy $b=-1$ và $a=2$. Họ ghi $(2,-1)$. 3. Vector không. Muốn đến đó thì đừng đi đâu cả, nên trên bản đồ nào mọi hệ số cũng bằng $0$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Lần nào ông Thomas cũng tới cửa sau một số nguyên bước. Với các ngõ thì điều đó không phải lúc nào cũng xảy ra. Ngôi nhà ngay cạnh bưu điện, cách một bước về phía đông, có địa chỉ $(\tfrac12,\tfrac12)$ theo ngõ, và phải rẽ ở giữa ngõ. Điều đó chẳng làm hại gì các tọa độ, vì chúng có thể là số bất kỳ. Trong một ngôi làng thật thì ở chỗ rẽ ấy còn có cả hàng rào.
+**Cái tên đến sau.** Nhắc đến tọa độ là người ta nghĩ đến René Descartes, nhưng ông không dùng từ này. Người đưa từ "coordinate" vào toán học là Gottfried Wilhelm Leibniz. Từ ấy có trong một bài ông in năm 1692, và về sau người ta còn tìm thấy nó trong một bản thảo của ông từ năm 1673. Gần hai thế kỷ sau bản thảo ấy, Hermann Grassmann đi tiếp đến đúng câu hỏi làm bác Thomas vất vả. Ông tìm ra công thức cho biết tọa độ thay đổi thế nào khi đổi từ cơ sở này sang cơ sở khác. Đó là công thức dành cho một ngôi nhà có hai địa chỉ.
 
-## Trên bến tàu
-
-Trưa thứ Sáu họ rửa bát, một lần hiếm hoi giữa ban ngày. Oliver rửa. Ông Thomas ở lại lau, và lau cái đĩa nào ông cũng hỏi địa chỉ của nó.
-
-::: verse
-| Ba lên một xuống tới nhà,
-| Đi đông rồi bắc cũng ra cửa này.
-| Số suông thì chớ đưa ngay,
-| Không ghi đường ngõ, bánh bay xuống hồ.
-:::
-
-"Chín chiếc chìa," Alice nói vào chiếc khăn lau. "Tám chỗ lõm. Mà một trong tám chỗ ấy chỉ nhận ngôi sao."
-
-"Vậy là bảy," Oliver nói. Cậu đặt chiếc bàn chải xuống. "Phải có một chiếc chìa làm được việc của hai chiếc."
-
-Ông Edmund lau mãi một cái tách từ nãy đến giờ. Ông nhìn xuống sàn, hay đúng hơn là nhìn xuyên qua sàn.
-
-"Có khi tôi có một cái máy làm được việc ấy," ông nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Bảo tàng ở C4,12**
-
-Khu trung tâm cũ của Mannheim, nước Đức, không cần đến tên phố. Thay vào đó, mỗi khối nhà có một chữ cái và một con số. Nhìn từ lâu đài, các chữ từ A đến K nằm ở nửa phía tây, các chữ từ L đến U nằm ở nửa phía đông. Những khối mang số 1 nằm dọc theo trục giữa, chạy từ lâu đài về phía sông Neckar. Ở đó có một bảo tàng mang địa chỉ "C4,12". Thứ tự ở đây cũng quan trọng: phía tây của trục, số nhà chạy vòng quanh khối ngược chiều kim đồng hồ, còn phía đông thì chạy theo chiều kim đồng hồ.
-
-*Nguồn: "Quadrate-ABC", Reiss-Engelhorn-Museen, Mannheim.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Số không nằm ở đâu?**
-
-Kinh độ được đếm từ một đường, và phải có người chọn đường ấy. Tháng 10 năm 1884, một hội nghị ở Washington bỏ phiếu về đường đi qua Greenwich. Danh sách ghi 21 nước thuận, một nước chống là San Domingo, và hai nước không bỏ phiếu là Pháp và Brazil. Đại biểu của Salvador hôm ấy bị ốm, hôm sau mới bỏ thêm phiếu của mình. Năm 1911 người Pháp chỉnh đồng hồ theo giờ Greenwich, nhưng họ gọi đó là giờ trung bình của Paris, chậm lại chín phút 21 giây. Giấy tờ đi biển của họ thì đến năm 1914 mới đổi theo. Suốt thời gian ấy không thành phố nào nhúc nhích.
-
-*Nguồn: "International Conference Held at Washington", 1884, Project Gutenberg; "International Meridian Conference (1884)", The Greenwich Meridian.*
-:::
-
-::: links
-**Truyện sau:** 5.6, *Ngôi nhà bốn phòng*, nơi một cỗ máy bị đòi hỏi quá nhiều.
-
-**Quay lại:** 5.3, *Chiếc hộp lót nhung đỏ*. Ở đó mỗi cánh cửa có đúng một tấm thẻ, và chính vì thế mỗi vật có đúng một địa chỉ.
-
-**Bưu thiếp từ ga C6** (Xử lý tín hiệu): *"Ông Thomas thân mến, ở chỗ chúng tôi mỗi giai điệu có hai địa chỉ. Một địa chỉ nói lúc nào vang lên âm nào, địa chỉ kia nói trong đó có những nốt gì. Giai điệu thì vẫn là một. Nếu gửi bánh thì chúng tôi khuyên dùng địa chỉ thứ nhất. Edmund & Sons, chi nhánh Phòng Vọng Âm."*
-
-**Trong Math3 Handbook:** A1, mục 5.5, định nghĩa `def:coordinates` và mệnh đề `prop:coordinates-linear`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục C, và "Hermann Grassmann", MacTutor.*
