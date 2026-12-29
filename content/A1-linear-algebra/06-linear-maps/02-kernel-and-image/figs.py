@@ -129,7 +129,7 @@ def shelf(t, num):
 def streets(t, num):
     s = Sheet(700, 372)
     u = .72
-    p = s.plane(90, 310, u, (0, 420), (0, 340), step=100)
+    p = s.plane(90, 310, u, (0, 420), (0, 340), step=100, num=num)
     s.text(p(210, 0)[0], 354, t['a'], GREY, size=14)
     s.text(p(0, 340)[0] + 10, p(0, 340)[1] - 16, t['b'], GREY, at='start', size=14)
     for total, c, w in ((100, GREY, 2), (300, BLUE, 4), (500, GREY, 2)):
@@ -154,7 +154,7 @@ def streets(t, num):
 
 def hills(t, num):
     s = Sheet(700, 330)
-    p = s.plane(300, 280, 62, (-2, 2), (0, 7), step=1, unit_y=33)
+    p = s.plane(300, 280, 62, (-2, 2), (0, 7), step=1, unit_y=33, num=num)
     s.text(300, 322, t['x'], GREY, size=14)
     s.text(312, p(0, 7)[1] - 16, t['y'], GREY, at='start', size=14)
     xs = [x / 20 for x in range(-38, 39)]

@@ -71,8 +71,8 @@ def three_gates(t, num):
     return s
 
 
-def floor(s, x0, y0, unit, xs, ys, name, t, step=1):
-    p = s.plane(x0, y0, unit, xs, ys, step=step)
+def floor(s, x0, y0, unit, xs, ys, name, t, num, step=1):
+    p = s.plane(x0, y0, unit, xs, ys, step=step, num=num)
     s.text((p(xs[0], 0)[0] + p(xs[1], 0)[0]) / 2, y0 + 42, t['right'], GREY, size=14)
     s.text((p(xs[0], 0)[0] + p(xs[1], 0)[0]) / 2, p(0, ys[1])[1] - 46, name, size=16, bold=True)
     s.text(x0 + 10, p(0, ys[1])[1] - 18, t['fwd'], GREY, at='start', size=14)
@@ -82,8 +82,8 @@ def floor(s, x0, y0, unit, xs, ys, name, t, step=1):
 
 def stretch(t, num):
     s = Sheet(700, 272)
-    p = floor(s, 82, 212, 34, (-1, 4), (0, 4), t['inn'], t)
-    q = floor(s, 420, 212, 34, (-2, 7), (0, 4), t['out'], t)
+    p = floor(s, 82, 212, 34, (-1, 4), (0, 4), t['inn'], t, num)
+    q = floor(s, 420, 212, 34, (-2, 7), (0, 4), t['out'], t, num)
     arch(s, 292, 212, 60, 130)
     s.text(292, 238, 'T', size=18, bold=True)
     for v, c, dx in (((3, 2), BLUE, 22), ((-1, 4), ORANGE, 0), ((0, 3), INK, 26)):
@@ -130,8 +130,8 @@ def two_roads(t, num):
 
 def rule_two(t, num):
     s = Sheet(700, 262)
-    p = floor(s, 40, 204, 32, (0, 7), (0, 4), t['inn'], t)
-    q = floor(s, 372, 204, 24, (0, 13), (0, 4), t['out'], t)
+    p = floor(s, 40, 204, 32, (0, 7), (0, 4), t['inn'], t, num)
+    q = floor(s, 372, 204, 24, (0, 13), (0, 4), t['out'], t, num)
     arch(s, 312, 204, 50, 100)
     s.text(312, 230, 'T', size=18, bold=True)
     for f, w in ((p, W), (q, T(W))):
@@ -150,7 +150,7 @@ def rule_two(t, num):
 
 def red_gate(t, num):
     s = Sheet(700, 312)
-    p = floor(s, 60, 248, 46, (0, 7), (0, 4), t['out'], t)
+    p = floor(s, 60, 248, 46, (0, 7), (0, 4), t['out'], t, num)
     a, b, one = F(U), F(V), F(add(U, V))
     two = add(a, b)
     s.arrow(*p(0, 0), *p(*a), BLUE)
@@ -177,8 +177,8 @@ def red_gate(t, num):
 
 def bending(t, num):
     s = Sheet(700, 280)
-    p = floor(s, 150, 224, 29, (-4, 4), (0, 4), t['inn'], t)
-    q = floor(s, 530, 224, 29, (-4, 4), (0, 4), t['out'], t)
+    p = floor(s, 150, 224, 29, (-4, 4), (0, 4), t['inn'], t, num)
+    q = floor(s, 530, 224, 29, (-4, 4), (0, 4), t['out'], t, num)
     arch(s, 340, 224, 56, 118)
     s.text(340, 250, 'B', size=18, bold=True)
     s.line(*p(-4, 0), *p(4, 0), ORANGE, 7)

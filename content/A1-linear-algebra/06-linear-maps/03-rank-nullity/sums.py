@@ -1,65 +1,59 @@
-"""Check the numbers of A1 6.3: the machine with three slots, the two boxes, the shadow on the wall, the play and the puzzles."""
-from fractions import Fraction as F
-from itertools import combinations
+"""The numbers of A1 6.3: what went in, what vanished, what came out."""
+from fractions import Fraction
+
+
+def Q(v):
+    """The gate that packs: three directions in, two out."""
+    return (v[0] + v[1], v[2])
+
+
+def D(v):
+    """The gate at the window: two directions in, a whole plane on the far side, but only one direction comes out."""
+    return (v[0] + v[1], 2 * v[0] + 2 * v[1])
+
+
+# name: went in, vanished, came out, size of the far side
+LEDGER = dict(flat=(3, 1, 2, 2), scales=(2, 1, 1, 1), floor=(2, 0, 2, 3), window=(2, 1, 1, 2))
+
+P = (1, -3, 2)  # 1 - 3x + 2x^2
+POINTS = [(0, 1), (1, 0), (2, 3)]
+
+
+def value(p, x):
+    return sum(c * x ** k for k, c in enumerate(p))
 
 
 def rank(rows):
-    m, r = [[F(v) for v in row] for row in rows], 0
-    for c in range(len(m[0]) if m else 0):
-        p = next((i for i in range(r, len(m)) if m[i][c]), None)
-        if p is None:
+    rows, r = [[Fraction(x) for x in row] for row in rows], 0
+    for c in range(len(rows[0])):
+        best = next((i for i in range(r, len(rows)) if rows[i][c]), None)
+        if best is None:
             continue
-        m[r], m[p] = m[p], m[r]
-        m[r] = [v/m[r][c] for v in m[r]]
-        m = [row if i == r else [a-row[c]*b for a, b in zip(row, m[r], strict=True)] for i, row in enumerate(m)]
+        rows[r], rows[best] = rows[best], rows[r]
+        rows[r] = [x / rows[r][c] for x in rows[r]]
+        rows = [row if i == r else [a - row[c] * b for a, b in zip(row, rows[r], strict=True)] for i, row in enumerate(rows)]
         r += 1
     return r
 
 
-T = lambda x, y, z: (x+y, z)
-assert T(2, 3, 7) == T(4, 1, 7) == (5, 7)
-assert all(T(a, 0, b) == (a, b) for a in range(-9, 10) for b in range(-9, 10))
-one = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
-two = [(1, -1, 0), (1, 0, 0), (0, 0, 1)]
-assert rank(one) == rank(two) == 3
-assert [T(*k) for k in one] == [(1, 0), (1, 0), (0, 1)] and [T(*k) for k in two] == [(0, 0), (1, 0), (0, 1)]
-# in the first box nobody is forgotten, but only two of the three things that come out are needed
-assert all(any(T(*k)) for k in one) and rank([T(*k) for k in one]) == 2
-# Alice's walk through the second box: (2, 3, 7) = -3(1, -1, 0) + 5(1, 0, 0) + 7(0, 0, 1)
-assert tuple(-3*a+5*b+7*c for a, b, c in zip(*two, strict=True)) == (2, 3, 7)
-
-# the shadow on the wall is not on one line through its feet, so two numbers come out
-feet, head, hand = (2, 1), (5, 4), (6, 4)
-h, a = (head[0]-feet[0], head[1]-feet[1]), (hand[0]-feet[0], hand[1]-feet[1])
-assert h == (3, 3) and a == (4, 3) and h[0]*a[1]-h[1]*a[0] == -3
-
-# the page of the book: in, out, forgotten
-page = [
-    ('window', [(1, 0), (0, 0)], 2, 1, 1), ('balance', [(1, 1)], 2, 1, 1), ('leaning gate', [(1, 1), (0, 1)], 2, 2, 0),
-    ('three slots', [(1, 1, 0), (0, 0, 1)], 3, 2, 1), ('bricked up', [(0, 0), (0, 0)], 2, 0, 2),
-]
-for _, m, n, r, k in page:
-    assert len(m[0]) == n and rank(m) == r and n == r+k
-
-# the play: each gate has a true box in the rack, and there is a false one that looks good
-rack = [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, -1, 0), (0, 1, -1), (1, 1, 1), (1, 1, 0), (2, -1, -1)]
-gates = [(lambda x, y, z: (x+y, z), 2), (lambda x, y, z: (x-y, y-z), 2), (lambda x, y, z: (x+y+z, 0), 1)]
-for g, r in gates:
-    true = false = 0
-    for box in combinations(rack, 3):
-        if rank(box) < 3:
-            continue
-        out = [g(*k) for k in box if any(g(*k))]
-        assert rank([g(*k) for k in box]) == r
-        if len(out) == rank(out) if out else True:
-            assert 3-len(out) == 3-r
-            true += 1
-        else:
-            false += 1
-    assert true and false, (true, false)
-
-# puzzles
-assert 100-30 == 70 and 5-3 == 2
-S = [(1, 2), (2, 4)]
-assert rank(S) == 1 and 2-1 == 1
-print('6.3 ok')
+if __name__ == '__main__':
+    assert D((1, 0)) == D((0, 1)) == (1, 2) and D((3, 1)) == (4, 8) and D((2, 0)) == (2, 4) and D((1, -1)) == (0, 0)
+    assert Q((1, -1, 0)) == (0, 0) and Q((1, 0, 0)) == Q((0, 1, 0)) == (1, 0) and Q((0, 0, 1)) == (0, 1)
+    assert Q((2, 3, 7)) == Q((4, 1, 7)) == (5, 7)
+    assert rank([[1, 1, 0], [0, 0, 1]]) == 2 and rank([[1, 1], [2, 2]]) == 1 and rank([[1, 0], [0, 1], [0, 0]]) == 2 and rank([[1, 1]]) == 1
+    assert rank([[1, 0, 0], [0, 1, 0]]) == 2
+    assert all(a == b + c and c <= d for a, b, c, d in LEDGER.values())
+    # (2, 3, 7) = -3 (1, -1, 0) + 5 (1, 0, 0) + 7 (0, 0, 1)
+    assert tuple(-3 * a + 5 * b + 7 * c for a, b, c in zip((1, -1, 0), (1, 0, 0), (0, 0, 1), strict=True)) == (2, 3, 7)
+    assert [value(P, x) for x, _ in POINTS] == [y for _, y in POINTS]
+    assert rank([[1, x, x * x] for x, _ in POINTS]) == 3
+    assert 100 - 30 == 70
+    # slope of slope: cubics are lists of four numbers; each step pushes one more direction to zero
+    def slope(p):
+        return [k * c for k, c in enumerate(p)][1:] + [0]
+    basis, line = [[int(i == k) for i in range(4)] for k in range(4)], []
+    for _ in range(4):
+        basis = [slope(p) for p in basis]
+        line.append(rank(basis))
+    assert line == [3, 2, 1, 0]
+    print('A1 6.3: all sums are right')
