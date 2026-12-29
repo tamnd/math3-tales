@@ -1,240 +1,232 @@
 ---
-title: Bốn góc của bãi cỏ
+title: Những đặc điểm thường đi cùng nhau
+form: 2
 ---
 
-::: riddle
-| Bãi ta chia bốn phần đều,
-| Hai phần nói *có*, hai chiều nói *không*.
-| Đứng xa, tiếng dội ngoài đồng,
-| Đứng gần, tiếng nhỏ như trong chén trà.
-| Ai ngồi trên lối đi qua,
-| Kêu to đến mấy cũng là số không.
+Hai vị khách cùng đến trễ bữa trà một hôm thì đó là chuyện tình cờ. Nhưng nếu suốt mùa hè, hễ người này trễ là người kia cũng trễ, thì phải có ai đó hỏi xem họ đã ở đâu. Alice bắt đầu nghĩ như thế về những bông diên vĩ. Trong sổ của bà Margaret, bông nào cánh dài thì đài cũng dài, bông nào cánh ngắn thì đài cũng ngắn, cứ như hai chiều dài ấy đã hẹn nhau từ trước.
+
+"Diên vĩ thì cháu có hỏi cả ngày chúng cũng chẳng nói," bà Margaret bảo. "Hỏi mấy cây bí ấy. Bí thật thà lắm." Bà là chủ khu vườn, đã tự tay đo từng bông hoa ở đây, nên cây nào đáng tin bà đều biết.
+
+Trong nhà kính có năm cây bí non, gieo lần lượt, cây sau cách cây trước một tuần. Alice chọn ở mỗi cây chiếc lá to nhất, đo một lần theo chiều ngang và một lần từ cuống tới ngọn lá. Nhìn chung, lá nào rộng thì cũng dài. Nhưng "nhìn chung" chưa phải là một con số. Hai số đo đi cùng nhau chặt đến mức nào, và liệu một con số có nói được điều đó không?
+
+## Năm chiếc lá bí
+
+![Hình 1. Năm chiếc lá, vẽ lại từ số đo theo cùng một tỉ lệ.](figs/01-vi.svg)
+
+Oliver ngắm lá 5, thấy bề ngang hơn bề dài. Cậu ngắm sang lá 4, thấy bề dài lại hơn bề ngang. Cậu kết luận rằng chiều rộng và chiều dài đang giận nhau.
+
+Cậu đã so nhầm thứ. Không ai hỏi chiều rộng có *bằng* chiều dài hay không. Điều cần hỏi là một chiếc lá rộng *hơn những lá khác* thì có dài *hơn những lá khác* hay không. Vì vậy, trước hết phải so mỗi số đo với trung bình của chính cột ấy. Chiều rộng trung bình là $4$ xen-ti-mét, chiều dài trung bình là $5$ xen-ti-mét. Trừ đi, ta được hai cột chênh lệch. Bước này gọi là **định tâm**.
+
+| Lá | Rộng | Dài | Rộng − 4 | Dài − 5 | Tích |
+|---|---:|---:|---:|---:|---:|
+| 1 | 1 | 2 | −3 | −3 | 9 |
+| 2 | 3 | 4 | −1 | −1 | 1 |
+| 3 | 4 | 5 | 0 | 0 | 0 |
+| 4 | 5 | 8 | +1 | +3 | 3 |
+| 5 | 7 | 6 | +3 | +1 | 3 |
+| **Tổng** | | | **0** | **0** | **16** |
+
+Bây giờ lá 5 kể một chuyện khác hẳn. So với cả nhóm, nó vừa rộng hơn, vừa dài hơn.
+
+## Dấu của tích cho biết hai số đứng về phía nào
+
+Cột cuối của bảng nhân hai chênh lệch với nhau. Lá nào lớn hơn cả hai trung bình thì hai chênh lệch đều dương, nên tích dương. Lá nào nhỏ hơn cả hai trung bình thì âm nhân âm, tích vẫn dương. Tích chỉ âm khi chiếc lá hơn trung bình ở số đo này mà kém trung bình ở số đo kia. Trên hình vẽ, độ lớn của tích là diện tích hình chữ nhật nằm giữa điểm và hai đường trung bình.
+
+![Hình 2. Mỗi chiếc lá tạo với hai đường trung bình một hình chữ nhật, diện tích của nó chính là tích. Lá 3 đúng bằng trung bình nên không có hình nào.](figs/02-vi.svg)
+
+Sao không cộng hai chênh lệch cho nhanh? Vì cộng thì lá 1 được $-6$, lá 5 được $+4$, trong khi cả hai lá đều nói cùng một điều: rộng thì đi với dài.
+
+Tổng các tích là $16$. Chia cho $5-1=4$, ta được $4$. Đó là **hiệp phương sai** của chiều rộng và chiều dài. Ta chia cho số lá bớt đi một, đúng như khi tính phương sai ở truyện 14.1 và cũng vì lý do ấy: hai trung bình được tính từ chính năm chiếc lá này. Sách Toán phổ thông thường chia phương sai cho $n$. Chia cách nào thì dấu vẫn thế, chỉ khác nhau một thừa số chung.
+
+Hiệp phương sai dương nghĩa là hai đặc điểm thường nằm cùng phía so với trung bình. Hiệp phương sai âm nghĩa là chúng thường nằm khác phía.
+
+Nếu đem chiều rộng nhân với chính nó thì mỗi tích là một bình phương, và kết quả là $(9+1+0+1+9)/4=5$. Đó chính là **phương sai** của chiều rộng. Vậy phương sai là hiệp phương sai của một đặc điểm với chính nó. Tính tương tự, chiều dài cũng có phương sai $5$.
+
+## Chiếc lá dưới cuốn từ điển
+
+Oliver tin ngay, và lần này cậu tin quá đà. Lá rộng thì dài, cậu bảo, vậy cứ làm cho lá rộng ra là nó sẽ dài thêm. Cậu ngắt chiếc lá nhỏ nhất, kẹp dưới cuốn từ điển của bà Margaret, rồi ngồi lên cuốn từ điển đến tận giờ đi ngủ.
+
+Sáng hôm sau, chiếc lá phẳng phiu không chê vào đâu được. Nó thoang thoảng mùi giấy cũ, và vẫn dài đúng $2$ xen-ti-mét.
+
+::: {.verse}
+**Chiếc lá trong từ điển**
+
+| "Lá nào rộng cũng dài,
+| Vậy thì dễ quá thôi!
+| Ép cho chiếc này rộng,
+| Mai nó dài gấp đôi."
+|
+| Cậu kẹp vào từ điển,
+| Ngồi lên mấy trăm trang,
+| Rồi đi ngủ, mơ thấy
+| Quả bí to bằng làng.
+|
+| Sáng ra, cậu mở sách:
+| Lá dẹt như tờ giấy,
+| Đo đi rồi đo lại,
+| Vẫn hai phân như vậy.
+|
+| Rộng với dài là bạn,
+| Không ai dắt ai đi.
+| Ngày tháng nuôi cả hai,
+| Từ điển nuôi được gì?
 :::
 
-::: sofar
-**Chuyện đã qua.** Hai đứa trẻ ở lại trong khu vườn bên kia sông đến thứ Bảy. Bà làm vườn Margaret đã đo hoa diên vĩ suốt ba mươi năm, mỗi sáng một bông. Hôm Chủ nhật, Alice đặt trung bình vào chỗ cái bơm giữa bãi cỏ, và từ đó mỗi viên sỏi chỉ kể phần khác biệt. Hôm nay có năm cây con phải vào chậu. Bà Margaret nghĩ rằng cây nào to thì cây ấy cao, nhưng bà chưa bao giờ nhìn hai cây cùng một lúc.
+Lá 1 vừa hẹp vừa ngắn vì cây của nó non nhất. Cây càng nhiều tuần tuổi, lá càng rộng, và cũng càng dài. Hiệp phương sai cho biết hai đặc điểm đi cùng nhau, nhưng không bao giờ cho biết vì sao. Có thể đặc điểm này gây ra đặc điểm kia, có thể một nguyên nhân thứ ba gây ra cả hai, cũng có thể chỉ là ngẫu nhiên, nhất là khi mới đo có năm chiếc lá.
+
+## Khi kết quả bằng không
+
+Nếu các tích dương và tích âm bù hết cho nhau, hiệp phương sai bằng $0$. Oliver định bụng hiểu là "hai thứ chẳng liên quan gì đến nhau". Bà Margaret bèn lật cho cậu xem một trang sổ cũ, ghi chuyện năm chậu đậu được tưới những lượng nước khác nhau.
+
+| Số cốc nước mỗi tuần | Cao thêm (cm) | Số cốc − 3 | Cao thêm − 4 | Tích |
+|---:|---:|---:|---:|---:|
+| 1 | 2 | −2 | −2 | 4 |
+| 2 | 5 | −1 | +1 | −1 |
+| 3 | 6 | 0 | +2 | 0 |
+| 4 | 5 | +1 | +1 | 1 |
+| 5 | 2 | +2 | −2 | −4 |
+| **Tổng** | | **0** | **0** | **0** |
+
+Hiệp phương sai bằng $0$. Oliver đặt bình tưới xuống, nhẹ cả người. Rồi cậu đọc lại trang sổ: chậu đầu khát khô, chậu cuối úng nước. Đậu lớn được hay không là nhờ nước cả đấy chứ.
+
+![Hình 3. Bốn đám mây và hiệp phương sai của chúng. Hai đám dưới đều có hiệp phương sai 0, nhưng các chậu đậu nằm trên một đường cong.](figs/03-vi.svg)
+
+Tưới đến ba cốc thì càng nhiều nước cây càng lớn. Quá ba cốc thì càng tưới càng hại, và hai nửa ấy bù hết cho nhau. Hiệp phương sai chỉ tìm một xu hướng thẳng, đi lên hoặc đi xuống. Nó bằng $0$ nghĩa là không có xu hướng thẳng nào, còn đường cong thì vẫn có thể có. Vì thế, nên vẽ các điểm ra xem trước khi tin con số.
+
+## Mọi cặp trong một bảng
+
+Mỗi bông diên vĩ trong sổ có bốn số đo, mà bốn đặc điểm thì ghép được sáu cặp. Tính riêng sáu lần thì mất toi một buổi chiều. Nhưng hãy nhìn bảng đã định tâm của năm chiếc lá và gọi nó là $Z$. Chép thêm một bản rồi đặt nằm ngang, để cột biến thành hàng. Bản chép ấy ký hiệu là $Z^{\mathsf T}$, gọi là ma trận chuyển vị của $Z$. Bây giờ đem nhân hai bảng. Nhân ma trận nghĩa là lấy từng hàng bên trái nhân với từng cột bên phải rồi cộng lại, đúng cái việc ta vừa làm bằng tay.
+
+![Hình 4. Một phép nhân tìm ra mọi tổng các tích. Chia cho 4, ta được ma trận hiệp phương sai.](figs/04-vi.svg)
+
+Đem kết quả chia cho $n-1$, ta được **ma trận hiệp phương sai**
+
+$$S=\frac1{n-1}Z^{\mathsf T}Z=\begin{bmatrix}5&4\\4&5\end{bmatrix}.$$
+
+Ở đây $n$ là số chiếc lá. Các phương sai nằm trên đường chéo, từ góc trên bên trái xuống góc dưới bên phải. Các hiệp phương sai nằm hai bên, mỗi số xuất hiện hai lần, vì rộng với dài hay dài với rộng thì cũng là một. Ma trận có hai nửa soi gương qua đường chéo như vậy gọi là **ma trận đối xứng**.
+
+Có bảng ấy trong tay, Alice quay lại với năm bông diên vĩ đầu tiên của cuốn sổ. Bảng định tâm của chúng có năm hàng và bốn cột, nên $S$ có bốn hàng và bốn cột.
+
+![Hình 5. Ma trận hiệp phương sai của năm bông diên vĩ. Các phương sai được in đậm.](figs/05-vi.svg)
+
+Chiều dài cánh hoa và chiều dài đài hoa có hiệp phương sai $1{,}45$, một số dương. Riêng chiều rộng đài hoa thì ngang bướng. Hiệp phương sai của nó với ba đặc điểm kia đều âm, nghĩa là trong năm bông này, đài càng rộng thì cánh thường càng ngắn.
+
+## Bảng số trả lời cả những câu chưa ai hỏi
+
+Mỗi chiếc lá có chiều rộng $w$ và chiều dài $l$. Sao phải dừng ở đó? Alice ghép chúng thành hai đặc điểm mới. Tổng $w+l$ lớn khi lá to, nên nó đo cỡ lá. Hiệu $w-l$ lớn khi lá bè ngang và nhỏ khi lá thon dài, nên nó đo dáng lá.
+
+| Lá | Cỡ $w+l$, đã định tâm | Dáng $w-l$, đã định tâm |
+|---|---:|---:|
+| 1 | −6 | 0 |
+| 2 | −2 | 0 |
+| 3 | 0 | 0 |
+| 4 | +4 | −2 |
+| 5 | +4 | +2 |
+| **Phương sai** | **18** | **2** |
+
+Thật ra cô chẳng cần lập bảng. Bình phương của một tổng là $(a+b)^2=a^2+b^2+2ab$. Vì vậy phương sai của cỡ lá bằng phương sai này cộng phương sai kia, cộng thêm hai lần hiệp phương sai: $5+5+2\cdot4=18$. Với dáng lá thì phần cuối đổi dấu: $5+5-2\cdot4=2$. Mọi con số ấy đã nằm sẵn trong $S$.
+
+![Hình 6. Hai cách ghép từ cùng hai đặc điểm. Năm chiếc lá khác nhau nhiều về cỡ và chỉ khác chút ít về dáng.](figs/06-vi.svg)
+
+Ghép cách nào cũng thế. Cứ nhân mỗi đặc điểm với một hệ số tùy ý rồi cộng lại, $S$ sẽ cho biết phương sai của kết quả.
+
+Phương sai ấy không bao giờ âm, vì nó là một tổng bình phương chia cho một số dương. Do đó không phải bảng nào cũng dùng được. Ma trận có số $1$ trên đường chéo và số $3$ ở hai bên trông rất hiền lành, nhưng hiệu của hai đặc điểm sẽ có phương sai $1+1-2\cdot3=-4$. Không có đám lá nào trên đời cho ra ma trận hiệp phương sai như vậy. Ma trận đối xứng không bao giờ cho kết quả âm gọi là **nửa xác định dương**, và ma trận hiệp phương sai nào cũng có tính chất ấy.
+
+## Con số không cần xen-ti-mét
+
+Hiệp phương sai bằng $4$ là chặt hay lỏng? Thử ghi chiều rộng bằng mi-li-mét. Mỗi chiều rộng lớn gấp $10$ lần, và hiệp phương sai thành $40$. Lá thì vẫn nguyên đó. Vậy độ lớn của hiệp phương sai phụ thuộc vào chiếc thước, nên tự nó không nói được chặt hay lỏng.
+
+Cách chữa vẫn là cách của truyện 14.1: chia cho hai độ lệch chuẩn, tức căn bậc hai của hai phương sai. Đổi đơn vị thì cả tử và mẫu cùng tăng như nhau, nên đơn vị biến mất. Kết quả gọi là **hệ số tương quan**:
+
+$$r=\frac{4}{\sqrt5\cdot\sqrt5}=0{,}8,\qquad\text{tính bằng mi-li-mét}\qquad r=\frac{40}{\sqrt{500}\cdot\sqrt5}=0{,}8.$$
+
+![Hình 7. Đổi đơn vị làm hình giãn ra và hiệp phương sai thay đổi. Hệ số tương quan vẫn giữ nguyên.](figs/07-vi.svg)
+
+Hệ số tương quan luôn nằm từ $-1$ đến $1$, và hai cách ghép lúc nãy cho biết vì sao. Chia mỗi đặc điểm cho độ lệch chuẩn của nó thì cả hai có phương sai $1$ và hiệp phương sai $r$. Khi đó tổng của chúng có phương sai $2+2r$, hiệu có phương sai $2-2r$. Hai số này không thể âm, nên $r$ không xuống dưới $-1$ và không vượt quá $1$. Nếu $r=1$ thì phương sai của hiệu bằng $0$, và mọi điểm nằm trên một đường thẳng đi lên. Nếu $r=-1$, chúng nằm trên một đường thẳng đi xuống.
+
+| Dùng | Khi nào |
+|---|---|
+| Hiệp phương sai | Các đặc điểm cùng đơn vị, và ta muốn đặc điểm phân tán nhiều có tiếng nói lớn hơn |
+| Hệ số tương quan | Đơn vị khác nhau, hoặc ta chỉ cần biết xu hướng thẳng chặt đến đâu |
+
+Dùng hệ số tương quan cũng phải trả giá như khi chuẩn hóa: đặc điểm gần như không chênh lệch vẫn lên tiếng to bằng đặc điểm chênh lệch rất nhiều. Hệ số ấy cũng không cho biết xu hướng dốc nhiều hay ít. Còn nếu một đặc điểm giống hệt nhau ở mọi vật thì không có hệ số tương quan, vì không chia được cho $0$.
+
+![Hình 8. Ma trận tương quan của năm bông diên vĩ.](figs/08-vi.svg)
+
+Vậy hoa có biết hẹn nhau không? Chiều dài cánh và chiều dài đài có hệ số tương quan $0{,}958$. Đúng như Alice ngờ, chúng đi cùng nhau gần như đều bước. Ai xếp đặt chuyện ấy thì các con số không nói. Lề cuốn sổ có một gợi ý: bông 1 và bông 2 thuộc cùng một loài, ba bông còn lại thuộc hai loài khác có hoa lớn hơn. Chiều dài và chiều rộng cánh hoa còn đạt tới $0{,}999$. Biết số này là đoán gần trúng số kia, nên có lẽ khu vườn không cần đến bốn cột.
+
+## Con đường đã đi
+
+![Hình 9. Từ hai cột số đến một con số, rồi đến bảng của mọi cặp. Bước cuối dành cho những đặc điểm khác đơn vị.](figs/09-vi.svg)
+
+Alice chép các quy tắc vào mặt trong bìa cuốn từ điển, chỗ Oliver thế nào cũng nhìn thấy:
+
+::: {.verse}
+**Bài vè đi đôi**
+
+| Cùng hơn, tích đứng phía dương,
+| Hai bên kém cả, cũng đường ấy thôi.
+| Một hơn, một kém, lệch đôi,
+| Tích âm chen đến, tổng vơi ít nhiều.
+| Tổng bằng không, chớ nói liều:
+| Đường cong còn giấu bao điều bấy lâu.
+| Muốn quên cây thước đi mau,
+| Chia hai độ lệch, trước sau một lời.
 :::
 
-Sáng thứ Hai, trên bàn trong nhà kính có năm cái chậu không, cái nào cũng buộc sẵn một cây que. Chậu rộng nhất có que dài nhất, chậu rộng thứ nhì có que dài thứ nhì, cứ thế cho đến cái chậu bé như chén đựng trứng, với cây que bằng cái bút chì. Mấy nút buộc ấy đã ba mươi tuổi.
-
-"Thế cho đỡ phải nghĩ," bà Margaret bảo ấm trà. "Cây to thì cần chậu rộng. Cho nó cái chậu rộng, là que cũng vừa luôn."
-
-"Lúc nào cũng vừa ạ?" Oliver hỏi.
-
-"Bà *nghĩ* thế. Bà đã bao giờ lùi lại mà nhìn đâu."
-
-![Hình 1. Năm cái chậu, năm cây que và năm cây con. Que dài đi với chậu rộng, và nút buộc thì đã cũ.](figs/1-sticks.svg)
-
-Bà đã đo chúng từ hôm Chủ nhật, bằng ngón tay. Ngón út của bà rộng đúng một xăng-ti-mét, và bà đi đâu cũng mang nó theo.
-
-| Cây con | 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|---|
-| To | 1 | 3 | 4 | 5 | 7 |
-| Cao | 2 | 4 | 5 | 8 | 6 |
-
-"Thế thì không đúng rồi," Oliver nói. "Cây 5 to nhất, mà cây 4 mới cao nhất."
-
-"Nhưng *gần* đúng mà," Alice nói.
-
-"Gần là gần bao nhiêu?"
-
-Hai anh em nhìn giáo sư. Giáo sư nhìn Euclid. Euclid đang ngủ trong cái chậu của cây số 3, và nó cũng không biết.
-
-## Hai mảnh nói có, hai mảnh nói không
-
-Họ mang năm viên sỏi ra bãi cỏ. Cây con trung bình to 4 ngón và cao 5 ngón, nên cái bơm là chỗ của nó, còn các cây khác chỉ đi phần nào khác. Cây số 1 đứng cách bơm ba bước về phía xa sông, vì nó gầy hơn, rồi ba bước sang phải, vì nó thấp hơn. Cây số 4 đứng một bước về phía sông và ba bước sang trái.
-
-Có hai lối đi xén cỏ cắt nhau ở chỗ cái bơm. Một lối chạy xuống sông, và càng đi thì cây càng to. Lối kia chạy ngang, và càng đi sang trái thì cây càng cao. Thứ Bảy nào bà Margaret cũng xén hai lối ấy, từ ngày bà đến đây, mà không biết chúng dùng được vào việc gì.
-
-Oliver trèo lên ghế vải. Giáo sư vẫn đang ngồi trong ghế.
-
-"Hai lối đi cắt bãi cỏ thành bốn mảnh!" cậu gọi. "Ở mảnh này thì to hơn *và* cao hơn trung bình. Ở mảnh tít đằng kia thì gầy hơn *và* thấp hơn. Hai chuyện khác nhau, nhưng cùng nói một điều. Chúng nói *cùng nhau*. Còn hai mảnh kia thì to mà thấp, hoặc gầy mà cao. Chúng nói *ngược nhau*." Cậu đếm. "Mà xem chúng nó đứng ở đâu kìa! Hai cây đây, hai cây kia, còn mấy mảnh *ngược nhau* thì vắng tanh. Cây số 3 ngồi ngay trên bơm nên không nói gì. Bốn không!"
-
-![Hình 2. Bãi cỏ nhìn từ trên xuống. Ở mảnh xanh, hai phần khác biệt đi cùng nhau, ở mảnh đỏ thì chúng đi ngược nhau.](figs/2-fields.svg)
-
-"Hừm," Alice nói. Cô đang đứng cạnh cây số 2, và từ đó với tay là chạm vào cái bơm. "Cây này gần như chẳng ra khỏi chỗ giữa. Còn cây số 1 thì ở tận bụi hồng. Một cây thì thầm, một cây hét toáng lên. Thế mà anh cho mỗi cây một phiếu."
-
-"Trong hội đồng làng," giáo sư nói từ dưới chân Oliver, "người hét to cũng có một phiếu."
-
-"Thảo nào họp lâu thế," bà Margaret nói.
-
-Vậy là cây nào cũng được tính, nhưng không cây nào bằng cây nào. Đứng xa thì tính nhiều, đứng sát bơm thì tính ít. Lại còn chuyện này nữa. Một viên sỏi nằm rất xa, nhưng nằm đúng trên một lối đi thì sao? Nó to hơn trung bình nhiều, và cao vừa đúng bằng trung bình. Nó nói *cùng nhau* hay *ngược nhau*? Bạn sẽ cho nó bao nhiêu?
-
-Alice đi lấy cuộn dây vẫn dùng để căng giàn đậu. Từ viên sỏi số 1, cô kéo dây thẳng sang lối đi này, rồi kéo thẳng sang lối đi kia. Cùng với hai lối đi, sợi dây làm thành một hình chữ nhật, và cái bơm nằm ở một góc.
-
-"Nó được tính bằng chỗ cỏ ở trong," cô nói. "Xa cả hai phía thì được mảnh to. Gần bơm thì được mảnh nhỏ. Còn ngồi trên lối đi thì hình chữ nhật bẹp dí, chẳng có ngọn cỏ nào. Có hét đến khản cổ cũng thế thôi."
-
-Ba bước nhân ba bước là 9. Cây số 2 được 1, cây 4 và cây 5 mỗi cây được 3, còn cây số 3 ngồi trên bơm thì chẳng được gì.
-
-"Thế có ai đứng ở mảnh đỏ thì sao?" Oliver hỏi.
-
-"Thì mình lấy lại chỗ cỏ của nó."
-
-"Nhưng em có cần *nhớ* điều đó đâu," Oliver nói. Cậu đã bắt đầu viết. "Cây số 1 là âm ba và âm ba, nhân lại thành dương chín. Gầy mà cao thì một âm một dương, nhân lại ra âm. Nó tự trừ lấy nó!"
-
-![Hình 3. Mỗi cây được tính bằng chỗ cỏ nằm giữa nó và hai lối đi: 9, 1, 0, 3 và 3.](figs/3-rectangles.svg)
-
-Cộng lại là 16 ô cỏ, mỗi ô dài một bước, rộng một bước. Oliver đem chia cho 4.
-
-"Có năm cây cơ mà," Alice nói.
-
-"Nhưng cây thứ năm có nói được gì mới đâu. Hai bên phải hòa nhau, em nhớ không? Biết bốn cây đi thế nào là anh biết cây cuối phải đứng ở đâu." Cậu viết số 4 rồi gạch chân. "Chúng nó đi cùng nhau, *bốn*."
-
-## Bốn hay bốn trăm
-
-Alice thích cái gì cũng phải chính xác. Cô quay vào nhà kính, lấy cây thước nhỏ vẫn đo hoa diên vĩ, đo lại cả năm cây theo mi-li-mét, rồi ngồi tính ngay trên bàn. Lúc trở ra, trông cô rất hài lòng.
-
-"Chúng nó cùng nhau hơn anh tưởng nhiều," cô nói. "Những bốn *trăm*."
-
-"Bốn."
-
-"Bốn trăm. Anh tính sai rồi."
-
-"*Em* mới sai. Anh đi từng bước hẳn hoi!"
-
-Hai anh em ngồi quay lưng vào nhau mà tính lại, và chẳng ai sai cả. Mãi cũng không ai chịu nói ra điều ấy, rồi cả hai cùng nói một lúc.
-
-"Bốn *gì* cơ?" giáo sư hỏi, giọng rất hiền.
-
-Oliver nhìn trang giấy. "Bốn ô cỏ ạ," cậu nói. "À, ô ngón tay. Dài một ngón, rộng một ngón."
-
-"Ô của em dài một mi-li-mét, rộng một mi-li-mét," Alice chậm rãi nói. "Một ô của anh chứa được một trăm ô của em." Cô ngồi xuống cỏ. "Vẫn là *đúng mảnh cỏ ấy* thôi. Thế thì con số này có nói được là gần đúng đến đâu đâu. Em mà đo bằng gang tay thì lại ra số khác nữa, còn mấy cái cây thì mặc kệ."
-
-Bà Margaret nhìn hết người này sang người kia. "Thế bốn là nhiều hay ít?" bà hỏi.
-
-Không ai trả lời được bà. Con mèo đi tới, ngồi vào hình chữ nhật của cây số 1, vừa khít.
-
-Chính Oliver tìm ra lối thoát, mà cậu nghĩ ra là nhờ con mèo. "Nếu *đúng hẳn* thì nó to bằng nào?" cậu nói. "Nếu cây nào cũng cao hơn trung bình đúng bằng nó to hơn trung bình ấy? Thì toàn là hình vuông!"
-
-Cậu đặt lại mấy cây con lần nữa, to đi với to. Các hình vuông là 9, 1, 0, 1 và 9, cộng lại được 20. Cao đi với cao là 9, 1, 0, 9 và 1, cũng lại 20.
-
-"Mười sáu trên hai mươi," Oliver nói.
-
-"Một nghìn sáu trên hai nghìn," Alice nói, vì cô tính theo mi-li-mét. Hai trang giấy được đặt cạnh nhau. "Tám phần mười. Đây cũng tám phần mười."
-
-![Hình 4. Cái đang có, và cái nhiều nhất có thể có: 16 trên 20. Tính theo mi-li-mét là 1.600 trên 2.000, và phần ấy vẫn thế.](figs/4-share.svg)
-
-"Sáng nay các cháu tìm ra hai thứ," giáo sư nói. "Thứ nhất gọi là **hiệp phương sai**. Nó bằng 4, và lúc nào cũng phải nói rõ bốn gì. Thứ hai gọi là **hệ số tương quan**. Nó bằng 0,8, và ai cầm thước cũng thế. Nếu nó bằng 1 thì chúng luôn đi cùng nhau, không sai một li. Nếu nó bằng −1 thì chúng luôn đi ngược nhau."
-
-"Còn 0,8?" bà Margaret hỏi.
-
-Oliver nhìn dọc dãy chậu. "Nghĩa là bà chỉ phải cởi hai cái nút thôi ạ," cậu nói. "Que dài đang buộc vào chậu của cây 5, mà đáng ra phải ở cây 4. Còn lại đúng hết."
-
-Bà cởi hai cái nút ấy. Mất đến tận bữa trưa.
+Cỡ lá có phương sai $18$, còn dáng lá chỉ có $2$. Có cách ghép tách các chiếc lá ra thật xa, có cách ghép khiến chúng gần như giống hệt nhau. Vậy cách ghép nào tách giỏi nhất? Và làm sao tìm ra mà không phải thử hết mọi cách?
 
 ## Bí mật toán học
 
-Lấy hai cột của một bảng đã quy tâm. Hàng thứ $i$ có phần khác biệt $a_i$ ở cột thứ nhất và $b_i$ ở cột thứ hai. Nhân chúng với nhau, cộng hết lại, rồi chia cho số hàng bớt đi một. Đó là **hiệp phương sai** của hai cột:
+> Cho $Z$ là ma trận dữ liệu đã định tâm của $n\ge2$ vật với $d$ đặc điểm. Phần tử $z_{ij}$ là đặc điểm $j$ của vật $i$, trừ đi trung bình của đặc điểm ấy.
+>
+> **Hiệp phương sai của đặc điểm $j$ và đặc điểm $k$:** $s_{jk}=\dfrac1{n-1}\displaystyle\sum_{i=1}^n z_{ij}z_{ik}$. Khi $j=k$, đó là phương sai $s_j^2$.
+>
+> **Ma trận hiệp phương sai:** $S=\dfrac1{n-1}Z^{\mathsf T}Z$. Nó có $d$ hàng, $d$ cột, và $S^{\mathsf T}=S$.
+>
+> **Tổ hợp với các hệ số $\mathbf w$:** các số $Z\mathbf w$ có phương sai $\mathbf w^{\mathsf T}S\mathbf w=\dfrac{\lVert Z\mathbf w\rVert^2}{n-1}\ge0$.
+>
+> **Hệ số tương quan:** $r_{jk}=\dfrac{s_{jk}}{s_js_k}$ khi $s_j\ne0$ và $s_k\ne0$, và $-1\le r_{jk}\le1$.
 
-$$s_{ab}=\frac{a_1b_1+a_2b_2+\dots+a_Nb_N}{N-1}\qquad\text{ở đây là}\qquad\frac{9+1+0+3+3}{4}=4$$
+Dấu $\sum$ có $i=1$ ở dưới và $n$ ở trên đọc là: làm như vậy với từng vật, từ vật thứ nhất đến vật cuối cùng, rồi cộng lại. Hai cặp gạch đứng trong $\lVert Z\mathbf w\rVert$ chỉ độ dài của một dãy số, tức căn bậc hai của tổng các bình phương. Như ở truyện 14.1, trong công thức $\mathbf w$ đứng thẳng thành cột, còn $\mathbf w^{\mathsf T}$ là dãy số ấy đặt nằm ngang. Với cỡ lá thì $\mathbf w=(1;1)$, và $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$.
 
-Mỗi tích là một hình chữ nhật trên bãi cỏ, và dấu của nó là màu của mảnh ruộng. Nếu lấy một cột đi với chính nó thì mọi hình chữ nhật đều là hình vuông. Đó là **phương sai** của cột ấy. Cột *to* có phương sai 5, cột *cao* cũng 5. Gộp tất cả các số này lại, ta được một bảng, gọi là **ma trận hiệp phương sai**:
+## Sổ tay của Alice
 
-$$S=\frac{1}{N-1}X_c^{\mathsf T}X_c=\frac14\begin{pmatrix}-3&-1&0&1&3\\-3&-1&0&3&1\end{pmatrix}\begin{pmatrix}-3&-3\\-1&-1\\0&0\\1&3\\3&1\end{pmatrix}=\begin{pmatrix}5&4\\4&5\end{pmatrix}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hiệp phương sai | Hình chữ nhật giữa một điểm và hai đường trung bình | Biết hai đặc điểm có cùng tăng hay không |
+| Hiệp phương sai bằng 0 | Chậu đậu thiếu nước và chậu đậu úng nước | Nhớ rằng chỉ thiếu xu hướng thẳng |
+| Ma trận hiệp phương sai | Bảng số nhân với bản chép đặt nằm | Giữ mọi cặp ở một chỗ |
+| Tổ hợp | Cỡ và dáng của chiếc lá | Tạo đặc điểm mới và biết phương sai của nó |
+| Hệ số tương quan | Hình giãn ra mà vẫn là 0,8 | So sánh những cặp khác đơn vị |
+| Chưa phải nguyên nhân | Cây thêm tuổi thì lá vừa rộng vừa dài | Nhắc ta hỏi tiếp vì sao |
 
-- **Nó là tấm gương của chính nó.** To đi với cao cũng như cao đi với to, nên $S^{\mathsf T}=S$. Những bảng như thế đã có riêng một chương, chương mười hai, và ta sẽ cần đến điều chương ấy nói.
-- **Nó không bao giờ xuống dưới số không.** Với mọi mũi tên $\mathbf w$, số $\mathbf w^{\mathsf T}S\,\mathbf w$ bằng $\lVert X_c\mathbf w\rVert^2/(N-1)$, tức là một tổng các bình phương. Ngày mai, con số này sẽ là bề rộng của một cái bóng.
-- **Vì sao lại $N-1$?** Các phần khác biệt cộng lại bằng 0. Biết bốn phần thì biết luôn phần thứ năm. Có sách lại chia cho $N$. Trước khi so hai con số, bạn nên xem sách chia cho gì.
+## Thử nghĩ xem
 
-**Hệ số tương quan** thì chia cho đơn vị đo để nó mất đi:
+1. Trong một giỏ lá to nhỏ khác nhau, lá nào cũng có chiều dài đúng bằng hai lần chiều rộng. Hệ số tương quan của hai chiều là bao nhiêu? Có nói được hiệp phương sai là bao nhiêu không?
+2. Thước của bà Margaret bị mòn, nên chiều rộng nào cũng bị ghi dư $0{,}5$ xen-ti-mét. Những số nào trong ma trận hiệp phương sai thay đổi?
+3. Giả sử trong một năm, số que kem bán ra mỗi ngày và số người cháy nắng có hệ số tương quan dương và lớn. Điều gì có thể gây ra cả hai? Cấm bán kem thì có bớt người cháy nắng không?
 
-$$r=\frac{s_{ab}}{\sqrt{s_{aa}}\,\sqrt{s_{bb}}}=\frac{4}{\sqrt5\,\sqrt5}=0{,}8$$
-
-Bạn đã gặp nó rồi. Nếu coi cả một cột là một mũi tên, thì đây là côsin của góc giữa hai cột, như trong mục 10.1. Vì thế nó không thể lớn hơn 1 hay nhỏ hơn −1.
-
-Có một điều phải dặn thêm. Hệ số tương quan bằng 0 không nói rằng hai thứ chẳng liên quan gì đến nhau. Nó chỉ nói rằng cỏ ở mảnh xanh và cỏ ở mảnh đỏ bằng nhau. Câu đố 3 có năm cây con mà với chúng, ai hiểu nhầm điều này sẽ sai to.
-
-::: verse
-| To thì cao, nhỏ thì lùn,
-| Hai lời khớp lại, cùng hùn một bên.
-| To mà thấp, nhỏ mà lên,
-| Thì đem trừ bớt, chớ nên nể vì.
-| Càng xa càng nặng, nhớ ghi,
-| Ngồi trên lối cỏ, lấy gì mà đong.
+::: {.answers}
+**Lời giải.** 1. Hệ số tương quan bằng $1$, vì mọi điểm nằm trên một đường thẳng đi lên. Hiệp phương sai còn tùy các lá to nhỏ khác nhau bao nhiêu và tùy đơn vị, nên chưa thể nói được. 2. Không số nào cả. Từng chiều rộng và chiều rộng trung bình cùng dư một lượng như nhau, nên phần dư mất đi khi ta trừ. 3. Những ngày nắng to có thể gây ra cả hai. Cấm bán kem thì người cháy nắng vẫn chừng ấy, chỉ có niềm vui là bớt đi.
 :::
 
-::: {.play #four-fields}
-![Năm viên sỏi trong bốn mảnh ruộng](figs/play-still.svg)
+## Ghi chú lịch sử
 
-**Bốn mảnh ruộng.** Hãy dời các viên sỏi bằng ngón tay, hoặc chọn một viên rồi dùng các nút mũi tên. Các hình chữ nhật đổi theo, còn cái bơm thì tự chạy về chỗ trung bình. Bạn có làm cho hệ số tương quan bằng 1 được không? Có làm cho nó bằng 0 được không, khi chẳng viên nào nằm trên lối đi? Chỉ dời *một* viên thôi thì bạn làm được gì với nó? Sau đó đổi từ ngón tay sang mi-li-mét, và xem con số nào để ý. Trên giấy: vẽ hai lối đi lên giấy kẻ ô, đặt năm đồng xu xuống rồi đếm ô trong các hình chữ nhật.
-:::
+**Cánh tay và cái đầu.** Năm 1888, Francis Galton viết về những số đo "cùng biến thiên" (co-relation). Ông có số đo của khoảng 350 người đàn ông, lấy tại phòng đo của ông ở South Kensington. Một trong các số đo là khoảng từ khuỷu tay đến đầu ngón giữa, tiếng Anh gọi là cubit. Trước hết ông viết mỗi chênh lệch so với số đứng giữa theo một đơn vị riêng, hợp với từng loại số đo, rồi mới đem so sánh.
 
-## Thử tại nhà: chân dài thì mũ có to không?
+| Hai số đo | Con số của Galton |
+|---|---:|
+| Ngón giữa và cubit | 0,85 |
+| Chiều cao và cubit | 0,8 |
+| Chiều cao và ngón giữa | 0,7 |
+| Dài đầu và rộng đầu | 0,45 |
+| Chiều cao và dài đầu | 0,35 |
 
-Bạn đo càng nhiều người càng tốt, một lần dọc bàn chân, một lần vòng quanh đầu. Đánh dấu mỗi người lên giấy kẻ ô, rồi vẽ hai lối đi qua chỗ trung bình. Phần lớn mọi người đứng ở mảnh nào? Tính hệ số tương quan. Sau đó làm lại với hai thứ mà bạn nghĩ là chẳng dính dáng gì đến nhau, ví dụ chữ số cuối của số điện thoại và chiều cao. Hiếm khi bạn được đúng số 0. Nếu có năm người, có khi tình cờ lại ra một số khá lớn.
+Ông lấy số đứng giữa, còn ta lấy trung bình, nhưng ý tưởng vẫn là một: bỏ chiếc thước đi trước, rồi mới xem hai số đo đi cùng nhau chặt đến đâu.
 
-## Câu đố
+*Nguồn: F. Galton, "Co-relations and their Measurement, chiefly from Anthropometric Data", Proceedings of the Royal Society of London, tập 45, 1888.*
 
-1. Hãy làm với năm bông diên vĩ hôm Chủ nhật, chiều dài và chiều rộng của cánh rủ. Nhìn từ cái bơm, tính bằng mi-li-mét, chúng ở $(-6{,}4;\;3{,}4)$, $(-8{,}4;\;-1{,}6)$, $(5{,}6;\;1{,}4)$, $(7{,}6;\;-1{,}6)$ và $(1{,}6;\;-1{,}6)$. Mấy bông đứng ở mảnh xanh, mấy bông ở mảnh đỏ? Tổng mang dấu gì?
-2. Oliver tính hệ số tương quan của *to* với *to*. Rồi Alice tính hệ số tương quan của *to* với *còn thiếu mấy ngón thì đủ mười*. Bạn có nói được cả hai số mà không cần tính không?
-3. Có năm cây con khác đứng ở $(-2;4)$, $(-1;1)$, $(0;0)$, $(1;1)$ và $(2;4)$. Ở đây số thứ hai luôn là bình phương của số thứ nhất. Hiệp phương sai bằng bao nhiêu?
+**Đơn vị không ai kiểm tra.** Ngày 23 tháng 9 năm 1999, tàu vũ trụ Mars Climate Orbiter tới Sao Hỏa rồi mất tích. Ban điều tra phát hiện một chương trình đã ghi số liệu theo hệ đơn vị Anh, tính lực bằng pound, trong khi chương trình nhận số liệu lại tưởng đó là niu-tơn. Một pound lực bằng $4{,}45$ niu-tơn. Mỗi lần chỉ sai một chút, nhưng chuyến bay dài chín tháng, và khi tới nơi con tàu bay thấp hơn dự định khoảng 170 ki-lô-mét. Con số nào còn phụ thuộc vào chiếc thước thì chỉ dùng được khi mọi người đều biết đó là thước nào.
 
-::: answers
-**1.** Hai bông xanh (bông thứ hai và thứ ba), ba bông đỏ. Các hình chữ nhật là $-21{,}8+13{,}4+7{,}8-12{,}2-2{,}6=-15{,}2$ sau khi làm tròn. Tổng âm, nhưng không nhiều. Bạn nhớ lấy điều này cho tối nay. **2.** Là 1 và −1. Cặp thứ hai đi ngược nhau không sai một li. **3.** Trung bình là $(0;2)$, nên nhìn từ bơm chúng ở $(-2;2)$, $(-1;-1)$, $(0;-2)$, $(1;-1)$, $(2;2)$. Các tích là $-4+1+0-1+4=0$. Hiệp phương sai bằng 0, dù biết số thứ nhất là biết chính xác số thứ hai.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Năm cây con thì quá ít để chắc chắn điều gì. Nếu bạn bốc năm con số từ trong mũ ra, bốc hai lần, thỉnh thoảng cũng được 0,8. Hai cột ở đây có cùng phương sai cũng là may, hoặc là do người viết. Nếu không thì hai tổng 20 trong bức tranh hình vuông sẽ khác nhau, và ta phải lấy căn của tích hai tổng ấy. Hệ số tương quan cũng không nói *vì sao*. Có thể cây to thì mọc cao vì nó to. Cũng có thể cả hai đều do được đứng gần cửa sổ hơn.
-
-## Trên bến tàu
-
-Dĩ nhiên họ không ở trên bến tàu. Buổi tối, họ nhìn thấy nó từ cửa nhà kính, một vệt đen dưới những ngọn đèn của bến cảng.
-
-"Có một trăm ngọn," bà Margaret nói với con mèo. "Hôm bên ấy có hội, bà đã đếm. Một trăm ngọn, cháy hết cả. Trông cứ thiếu thiếu. Thế là bà thắp thêm ngọn của bà."
-
-"Ngọn ấy là *bà* ạ?" Oliver nói.
-
-"Chỉ là một ngọn đèn thôi mà," bà Margaret nói, rồi đi đổ thêm nước vào ấm.
-
-Alice để những dòng đã chép lên đầu gối. Cô muốn xem trong cuốn sổ cái gì đi với cái gì, và cô bắt đầu từ đầu, với chiều dài và chiều rộng của cánh rủ. Đó là tổng của một trăm năm mươi hình chữ nhật. Sáu mươi ba hình nằm ở mảnh xanh, tám mươi bảy hình ở mảnh đỏ.
-
-"Âm không phẩy không bốn," cô đọc to. "Không nhiều. Nhưng mà *ngược nhau*. Cánh ấy càng dài thì càng hẹp."
-
-![Hình 5. Tất cả các cặp trong cuốn sổ. Xanh là đi cùng nhau, đỏ là đi ngược nhau, còn vàng là mỗi câu hỏi với chính nó. Số có khung là số Alice vừa đọc.](figs/5-notebook.svg)
-
-Bà Margaret đặt ấm trà xuống.
-
-"Không phải," bà nói.
-
-"Cháu tính hai lần rồi ạ."
-
-"Bà dí mũi vào chúng ba mươi năm nay. Cánh nào dài thì cánh ấy rộng. Trẻ con cũng thấy. Số của cháu sai rồi."
-
-Bà nói câu ấy với Alice, nói thẳng vào mặt cô, chứ không nói với cái ấm nào hết. Oliver cầm lấy trang giấy và tính lại lần thứ ba. Trời tối dần, đến hai mươi dòng cuối cậu phải nhờ tới ngọn đèn.
-
-"Thế nào?" bà Margaret hỏi.
-
-"Đúng ạ," Oliver nói. "Con số đúng."
-
-"Bà cũng đúng," bà Margaret nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Từ khuỷu tay đến đầu ngón tay**
-
-Tháng 12 năm 1888, Francis Galton trình bày trước Hội Hoàng gia ở London cách đo xem hai thứ "liên quan với nhau" đến mức nào. Ông có số đo của khoảng 350 người đàn ông. Một trong các cặp ông xét là chiều cao và độ dài từ khuỷu tay đến đầu ngón tay. Tính bằng inch thì hai thứ có cỡ khác nhau. Vì vậy ông đo mỗi thứ bằng một đơn vị riêng, lấy từ độ tản mát của chính nó. Khi ấy, ai hơn mức giữa 1 đơn vị ở thứ này thì trung bình hơn 0,8 đơn vị ở thứ kia. Tính theo chiều ngược lại cũng vậy.
-
-*Nguồn: F. Galton, bài về các đại lượng tương quan và cách đo chúng, Kỷ yếu Hội Hoàng gia London, 1888.*
-:::
-
-::: card
-**Có người đã nhầm · Thấp hơn một trăm bảy mươi ki-lô-mét**
-
-Ngày 23 tháng 9 năm 1999, tàu Mars Climate Orbiter bay ra sau sao Hỏa rồi không bao giờ có tin tức nữa. Nó đã đến thấp hơn dự tính khoảng 170 ki-lô-mét. Một chương trình dưới mặt đất ghi những cú đẩy nhỏ của động cơ theo pound lực nhân giây. Chương trình tiếp theo lại đọc các số ấy như thể chúng tính theo niutơn nhân giây. Một pound lực bằng khoảng 4,45 niutơn, nên mọi cú đẩy đều bị coi là quá nhỏ. Cả hai chương trình đều tính đúng. Chỉ là không ai hỏi: "Bốn gì cơ?"
-
-*Nguồn: Ban điều tra sự cố Mars Climate Orbiter, báo cáo giai đoạn I, tháng 11 năm 1999.*
-:::
-
-::: links
-**Truyện sau:** 14.3, *Cái bóng rộng nhất*, nơi tấm nhãn chỉ đủ chỗ cho một con số, và có kẻ không phải cây con cũng nhập bọn với mấy cây con.
-
-**Quay lại:** 14.1, *Bông hoa không ai có*, nơi cái bơm tìm được chỗ đứng. Cả 10.1, nơi hai danh sách có góc với nhau.
-
-**Bưu thiếp từ ga P2** (Thống kê): *"Alice thân mến, hôm nào bán được nhiều kem thì hôm ấy lắm người ngã xuống cảng. Ông thị trưởng định cấm kem. Edmund & Sons, chi nhánh Cân đo và Ngờ vực."*
-
-**Trong Math3 Handbook:** A1, mục 14.2, định nghĩa `def:sample-covariance`, định lý `thm:covariance-psd`. Năm cây con nằm trong `ex:pca-five-covariance`.
-:::
+*Nguồn: Mars Climate Orbiter Mishap Investigation Board, Phase I Report, NASA, ngày 10 tháng 11 năm 1999.*

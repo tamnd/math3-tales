@@ -1,153 +1,211 @@
-"""The pictures of A1 14.2: sticks and pots, four fields, five rectangles, and sixteen of twenty."""
-import runpy
-from pathlib import Path
+"""The nine pictures of A1 14.2, drawn from the numbers of the tale."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import AGAINST, FIVE, LEAVES, NONE, WATER, centred, corr, cov
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
-
-S = runpy.run_path(str(Path(__file__).with_name('sums.py')))
-C = S['C']
-GLASS, LAWN, LAWN2, BRICK, VIOLET, WATER = '#e4eee6', '#cfe0b8', '#c2d6a8', '#c98f6f', '#6a62b7', '#bcd3e6'
-
-
-def margaret(x, y, s=1.0, look=1, arm=None):
-    """The gardener: a green coat with pockets, grey hair, a straw hat and thick spectacles."""
-    g = person(('clara', dict(coat='#4d7448', hair='#b9b4a8')), x, y, s, look, arm)
-    g += f'<g transform="translate({x} {y}) scale({s*look} {s})"><ellipse cx="0" cy="-119" rx="27" ry="5.5" fill="#e2c37a" stroke="{INK}" stroke-width="1.2"/><path d="M-14 -120 C-13 -137 13 -137 14 -120 Z" fill="#e2c37a" stroke="{INK}" stroke-width="1.2"/><path d="M-14 -122 L14 -122" stroke="{RED}" stroke-width="3"/>'
-    g += f'<circle cx="3.5" cy="-108" r="5.2" fill="#fff" fill-opacity=".75" stroke="{INK}" stroke-width="2"/><circle cx="13" cy="-108" r="5.2" fill="#fff" fill-opacity=".75" stroke="{INK}" stroke-width="2"/><circle cx="4" cy="-108" r="2.4" fill="{INK}"/><circle cx="13" cy="-108" r="2.4" fill="{INK}"/>'
-    return g+'<rect x="-11" y="-52" width="10" height="11" rx="2" fill="none" stroke="#2f4a2c" stroke-width="1.6"/><rect x="-12" y="-34" width="11" height="12" rx="2" fill="none" stroke="#2f4a2c" stroke-width="1.6"/></g>'
-
-
-def pot(x, y, s=1.0):
-    return f'<path d="M{x-12*s} {y-20*s} L{x-8*s} {y} L{x+8*s} {y} L{x+12*s} {y-20*s} Z" fill="#c8703f" stroke="{INK}" stroke-width="1.3"/><rect x="{x-14*s}" y="{y-25*s}" width="{28*s}" height="{6*s}" rx="1.5" fill="#d98352" stroke="{INK}" stroke-width="1.3"/>'
-
-
-def tomato(x, top):
-    g = line(x, 318, x, top, '#8a6a3a', 3)+f'<path d="M{x} 318 C{x-7} 270 {x+8} 220 {x} {top}" fill="none" stroke="{GREEN}" stroke-width="4"/>'
-    for k, y in enumerate(range(int(top)+10, 300, 26)):
-        d = 1 if k % 2 else -1
-        g += f'<path d="M{x} {y} q{d*16} -12 {d*28} 3 q{-d*14} 10 {-d*28} -3" fill="{GREEN}"/>'
-        if k % 2 == 0: g += f'<circle cx="{x+d*11}" cy="{y+15}" r="8" fill="#cf3f2b"/>'
-    return g
-
-
-def pump_top(x, y, r=9):
-    return f'<rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r}" fill="#fffdf7" stroke="{INK}" stroke-width="2"/><path d="M{x-r} {y-r} L{x+r} {y+r} M{x+r} {y-r} L{x-r} {y+r}" stroke="{WOOD}" stroke-width="2"/>'
-
-
-def pebble(x, y, r=8, c='#8f8b80'):
-    return f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{r}" ry="{r*.8:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.4"/>'
+LEAF = '#4f8a4c'
+TEXT = {
+    'en': dict(
+        leaf='Leaf', width='width', length='length', scale='1 cm', x='leaf width (cm)', y='leaf length (cm)', av='averages: 4 and 5', plus='same side of both averages: +', minus='different sides: −',
+        four=['Rise together', 'One rises, one falls', 'No trend', 'A bend'], cov='covariance', f=['Sepal length', 'Sepal width', 'Petal length', 'Petal width'],
+        short=['width', 'length'], turned='centred table on its side', table='centred table', products='sums of products', s='divided by 4: S',
+        neg='negative', pos='positive', big='width + length', small='width − length', var='variance', smallest='Leaf 1', largest='Leaf 5', broad='broad', narrow='narrow',
+        cm='width in cm', mm='width in mm', r='correlation', water='cups of water in a week', one='one feature', two='another feature', pp='product positive', pm='product negative', pz='product 0', grow='growth (cm)', weeks=['1 week', '2 weeks', '3 weeks', '4 weeks', '5 weeks'],
+        road=[('Centre', 'minus the average'), ('Multiply', 'same side: plus'), ('Covariance', 'sum over n − 1'), ('Matrix S', 'all the pairs'), ('Correlation', 'if the units differ')],
+        titles=['Five pumpkin leaves drawn at the same scale, with their widths and lengths', 'Five points and the lines of the averages. Each point makes a rectangle with the averages: all rectangles are positive',
+                'Four clouds: one rises, one falls, one has no trend, and one is bent. Their covariances are 4, minus 5, 0 and 0',
+                'The centred table on its side times the centred table gives 20, 16, 16, 20, and division by 4 gives 5, 4, 4, 5',
+                'The covariance matrix of the five irises with orange cells for positive numbers and blue cells for negative numbers',
+                'Bars: the variance of width plus length is 18, and the variance of width minus length is 2',
+                'The same five leaves with the width in centimetres and in millimetres. The covariance is 4 and 40, the correlation is 0.8 both times',
+                'The correlation matrix of the five irises, with ones on the diagonal', 'Five steps: centre, multiply, covariance, matrix S, correlation']),
+    'vi': dict(
+        leaf='Lá', width='rộng', length='dài', scale='1 cm', x='chiều rộng lá (cm)', y='chiều dài lá (cm)', av='trung bình: 4 và 5', plus='cùng phía so với hai trung bình: +', minus='khác phía: −',
+        four=['Cùng tăng', 'Một tăng, một giảm', 'Không có xu hướng', 'Đường cong'], cov='hiệp phương sai', f=['Đài: dài', 'Đài: rộng', 'Cánh: dài', 'Cánh: rộng'],
+        short=['rộng', 'dài'], turned='bảng định tâm đặt nằm', table='bảng định tâm', products='tổng các tích', s='chia cho 4: S',
+        neg='số âm', pos='số dương', big='rộng + dài', small='rộng − dài', var='phương sai', smallest='Lá 1', largest='Lá 5', broad='bè ngang', narrow='thon dài',
+        cm='chiều rộng tính bằng cm', mm='chiều rộng tính bằng mm', r='hệ số tương quan', water='số cốc nước mỗi tuần', one='đặc điểm này', two='đặc điểm kia', pp='tích dương', pm='tích âm', pz='tích bằng 0', grow='cao thêm (cm)', weeks=['1 tuần', '2 tuần', '3 tuần', '4 tuần', '5 tuần'],
+        road=[('Định tâm', 'trừ trung bình'), ('Nhân từng cặp', 'cùng phía: dương'), ('Hiệp phương sai', 'tổng chia n − 1'), ('Ma trận S', 'đủ mọi cặp'), ('Hệ số tương quan', 'khi khác đơn vị')],
+        titles=['Năm chiếc lá bí vẽ theo cùng một tỉ lệ, kèm chiều rộng và chiều dài', 'Năm điểm và hai đường trung bình. Mỗi điểm tạo với hai đường ấy một hình chữ nhật, hình nào cũng mang dấu dương',
+                'Bốn đám mây: một đám đi lên, một đám đi xuống, một đám không có xu hướng, một đám uốn cong. Hiệp phương sai lần lượt là 4, âm 5, 0 và 0',
+                'Bảng định tâm đặt nằm nhân với bảng định tâm được 20, 16, 16, 20, chia cho 4 được 5, 4, 4, 5',
+                'Ma trận hiệp phương sai của năm bông diên vĩ, ô màu cam là số dương, ô màu xanh là số âm',
+                'Hai thanh: phương sai của rộng cộng dài là 18, phương sai của rộng trừ dài là 2',
+                'Năm chiếc lá ấy khi chiều rộng tính bằng xen-ti-mét và bằng mi-li-mét. Hiệp phương sai là 4 và 40, hệ số tương quan đều là 0,8',
+                'Ma trận tương quan của năm bông diên vĩ, trên đường chéo toàn số 1', 'Năm bước: định tâm, nhân, hiệp phương sai, ma trận S, hệ số tương quan']),
+}
+BESIDE = [(14, 18), (14, 18), (14, 20), (12, -10), (14, -8)]
 
 
-def seedling(x, y, wide, tall, s=9.0):
-    """A plant with its foot at (x, y): the stem is as wide and the plant as tall as the numbers say."""
-    w, h = 1.1*wide+1.5, s*tall
-    g = f'<path d="M{x-w} {y} L{x-w*.6} {y-h} L{x+w*.6} {y-h} L{x+w} {y} Z" fill="#7da35f" stroke="{INK}" stroke-width="1"/>'
-    for k in range(int(tall/1.6)+1):
-        d, t = (1 if k % 2 else -1), y-h+6+k*13
-        if t < y-4: g += f'<path d="M{x} {t} q{d*13} -13 {d*25} -2 q{-d*12} 10 {-d*25} 2" fill="{GREEN}" stroke="{INK}" stroke-width=".7"/>'
-    return g+f'<path d="M{x} {y-h} q-9 -9 -3 -17 q9 5 3 17 q2 -13 11 -13 q1 10 -11 13" fill="{GREEN}" stroke="{INK}" stroke-width=".7"/>'
+def leaf(s, x, y, w, h):
+    """A pumpkin leaf that is w wide and h long. (x, y) is the end of its stalk, and the leaf hangs from it."""
+    a, b = w / 2, h
+    s.path(f'M0 {b*.16:.1f}C{-a*.15:.1f} {-b*.06:.1f} {-a*.75:.1f} {-b*.04:.1f} {-a*.86:.1f} {b*.22:.1f}C{-a*1.04:.1f} {b*.42:.1f} {-a*1.04:.1f} {b*.56:.1f} {-a*.72:.1f} {b*.72:.1f}'
+           f'C{-a*.45:.1f} {b*.82:.1f} {-a*.2:.1f} {b*.92:.1f} 0 {b:.1f}C{a*.2:.1f} {b*.92:.1f} {a*.45:.1f} {b*.82:.1f} {a*.72:.1f} {b*.72:.1f}'
+           f'C{a*1.04:.1f} {b*.56:.1f} {a*1.04:.1f} {b*.42:.1f} {a*.86:.1f} {b*.22:.1f}C{a*.75:.1f} {-b*.04:.1f} {a*.15:.1f} {-b*.06:.1f} 0 {b*.16:.1f}z',
+           LEAF, LEAF, width=1.5, opacity=.35, extra=f'transform="translate({x:.1f} {y:.1f})"')
+    s.line(x, y + b * .14, x, y + b * .88, LEAF, 1.5)
+    for t in (-1, 1):
+        s.line(x, y + b * .2, x + t * a * .7, y + b * .34, LEAF, 1.2)
+        s.line(x, y + b * .42, x + t * a * .6, y + b * .62, LEAF, 1.2)
 
 
-def lawn(w, h, X, Y):
-    """The lawn from above with the two mown paths."""
-    b = [f'<rect width="{w}" height="{h}" fill="{LAWN}"/>']+[f'<rect x="{x}" width="38" height="{h}" fill="{LAWN2}"/>' for x in range(0, w, 76)]
-    return b+[f'<rect x="0" y="{Y-9}" width="{w}" height="18" fill="#ecf1dc"/>', f'<rect x="{X-9}" y="0" width="18" height="{h}" fill="#ecf1dc"/>']
+def five_leaves(t, num):
+    s, k, y = Sheet(700, 310), 23, 74
+    for i, (w, h) in enumerate(LEAVES):
+        x = [62, 180, 306, 436, 592][i]
+        leaf(s, x, y, w * k, h * k)
+        s.text(x, 22, f"{t['leaf']} {i + 1}", bold=True)
+        s.text(x, 48, f"{num(w)} × {num(h)} cm", size=15)
+    s.size(60, 290, 60 + k, 290)
+    s.text(94, 296, t['scale'], at='start', size=15)
+    s.text(660, 296, f"{t['width']} × {t['length']}", at='end', size=15)
+    return s
 
 
-# ---- 1: pots, sticks, seedlings
-b = [f'<rect width="760" height="380" fill="{GLASS}"/>']+[line(x, 0, x, 300, '#fff', 5) for x in range(40, 760, 97)]+[line(0, 60, 760, 60, '#fff', 5)]
-b += [f'<rect y="300" width="760" height="12" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/>', '<rect y="312" width="760" height="68" fill="#cdb78f"/>']
-for k, (w, _) in enumerate(S['SEEDLINGS']):
-    x, s = 76+100*k, .62+.17*w
-    stick = (34, 78, 110, 140, 182)[k]
-    b += [line(x+13*s+3, 298, x+13*s+3, 298-stick, '#a9854e', 5), pot(x, 300, s), f'<path d="M{x+13*s-4} {300-16*s} q8 -7 14 0 q-7 7 -14 0" fill="none" stroke="{RED}" stroke-width="2.4"/>']
-for k, (w, t) in enumerate(S['SEEDLINGS']):
-    x = 82+100*k
-    b += [seedling(x, 368, w, t, 5.2), text(x+34, 372, f'{k+1}', 17, INK)]
-b += [cat(276, 270, .62), margaret(700, 366, 1.25, -1, 30), person('oliver', 600, 370, 1.2, -1, -12)]
-save('1-sticks.svg', 760, 380, b, 'Five pots in a row, from a tiny one to a wide one, and a stick tied to each: the wider the pot, the longer the stick. In front of them five seedlings. The fourth is the tallest, the fifth is the thickest. Oliver and Margaret look at them, and the cat sleeps in a pot')
-
-# ---- 2: four fields
-U, X, Y = 52, 330, 200
-b = lawn(760, 400, X, Y)
-for x, y, w, h, c in ((X+9, 0, 760-X-9, Y-9, GREEN), (0, Y+9, X-9, 400-Y-9, GREEN), (0, 0, X-9, Y-9, '#d9603a'), (X+9, Y+9, 760-X-9, 400-Y-9, '#d9603a')):
-    b.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}" opacity="{.2 if c == GREEN else .36}"/>')
-b += [f'<rect x="716" y="0" width="20" height="400" fill="{BRICK}" stroke="{INK}" stroke-width="1.2"/>', f'<rect x="736" y="0" width="24" height="400" fill="{WATER}"/>']+[line(716, y, 736, y, '#a96f50', 1.2) for y in range(14, 400, 14)]
-b += [arrow(500, Y, 706, Y, '#7a8a62', 2.6, 13), arrow(X, 130, X, 6, '#7a8a62', 2.6, 13)]
-b += [seedling(596, Y-16, 1, 2.4, 9), seedling(664, Y-16, 7, 2.4, 9), seedling(X-34, 176, 2, 2, 9), seedling(X-34, 90, 2, 6, 9)]
-for k, (x, y) in enumerate(C):
-    px, py = X+U*x, Y-U*y
-    if k != 2: b += [pebble(px, py, 11), text(px+19, py-9, f'{k+1}', 18)]
-b += [pump_top(X, Y, 15), pebble(X, Y, 9), text(X+24, Y-14, '3', 18)]
-for sx, sy, x, y in ((1, 1, 480, 40), (-1, -1, 290, 350), (-1, 1, 56, 60), (1, -1, 520, 350)):
-    c = GREEN if sx == sy else RED
-    b += [arrow(x, y, x+34*sx, y, c, 4, 12), arrow(x, y, x, y-(30*sy), c, 4, 12)]
-b += [person('oliver', 610, 388, 1, -1, 40), person('alice', 70, 330, .9, 1, 8)]
-save('2-fields.svg', 760, 400, b, 'The lawn from above. Two mown paths cross at the pump and cut it into four fields. The field at the top right and the one at the bottom left are green, the other two are red. Pebbles 1 and 2 lie in one green field, 4 and 5 in the other, and 3 lies on the pump')
-
-# ---- 3: the rectangles
-U, X, Y = 56, 380, 205
-b = lawn(760, 410, X, Y)
-for k in (3, 4, 0, 1):
-    x, y = C[k]; px, py = X+U*x, Y-U*y
-    b.append(f'<rect x="{min(px, X)}" y="{min(py, Y)}" width="{abs(px-X)}" height="{abs(py-Y)}" fill="{GREEN}" fill-opacity=".3" stroke="{GREEN}" stroke-width="2.6"/>')
-for x, y, s, n in ((-2.3, -2.2, '9', 40), (-.5, -.62, '1', 24), (.5, 2.1, '3', 30), (2.15, .42, '3', 30)):
-    b.append(text(X+U*x, Y-U*y+8, s, n, INK))
-for k, (x, y) in enumerate(C):
-    if k != 2: b += [pebble(X+U*x, Y-U*y, 11), text(X+U*x+(20 if x > 0 else -20), Y-U*y+6, f'{k+1}', 17, INK)]
-b += [pump_top(X, Y, 14), person('alice', 150, 350, 1.05, 1, 6), person('oliver', 640, 372, 1.05, -1, -10)]
-save('3-rectangles.svg', 760, 410, b, 'The same lawn. From each pebble a rectangle goes to the two paths, with the pump in one corner. The areas are 9, 1, 3 and 3, and the pebble on the pump has none')
-
-# ---- 4: sixteen of twenty
-b = [f'<rect width="760" height="330" fill="{PAPER}"/>']
-u = 30
+def rectangles(t, num):
+    s = Sheet(700, 450)
+    p = s.plane(110, 380, 50, (0, 8), (0, 9), num=num, unit_y=36, names=('', t['y']))
+    s.text(p(4, 0)[0], 420, t['x'], size=15)
+    cx, cy = p(4, 5)
+    for (a, b) in reversed(LEAVES):
+        x, y = p(a, b)
+        s.rect(min(x, cx), min(y, cy), abs(x - cx), abs(y - cy), ORANGE, ORANGE, 1.2, opacity=.16)
+    s.line(cx, p(0, 0)[1], cx, p(0, 9)[1], INK, 1.5, '6 5')
+    s.line(p(0, 0)[0], cy, p(8, 0)[0], cy, INK, 1.5, '6 5')
+    for i, (a, b) in enumerate(LEAVES):
+        x, y = p(a, b)
+        s.dot(x, y, r=6)
+        s.text(x + (BESIDE[i][0] if i != 0 else -14), y + BESIDE[i][1], i + 1, bold=True)
+    for words, (a, b) in (('9', (2.0, 3.0)), ('3', (4.5, 6.3)), ('3', (6.2, 5.3))):
+        s.text(*p(a, b), words, size=17)
+    s.text(p(3.5, 4.38)[0] + 0, p(0, 4.38)[1], '1', size=17)
+    s.text(545, 110, t['av'], at='start', size=14)
+    s.rect(545, 140, 16, 16, ORANGE, r=3, opacity=.4)
+    for i, line in enumerate(split(t['plus'], 17)):
+        s.text(568, 153 + 19 * i, line, at='start', size=14)
+    s.text(p(8, 5)[0] + 6, cy + 5, '5', at='start', size=14)
+    s.text(cx, p(0, 9)[1] - 8, '4', size=14)
+    return s
 
 
-def row(x0, y0, sizes, c):
-    g, x = [], x0
-    for w, h, n in sizes:
-        g += [f'<rect x="{x}" y="{y0-u*h}" width="{u*w}" height="{u*h}" fill="{c}" fill-opacity=".35" stroke="{c}" stroke-width="2.2"/>']
-        g += [line(x+u*i, y0-u*h, x+u*i, y0, c, .7) for i in range(1, w)]+[line(x, y0-u*i, x+u*w, y0-u*i, c, .7) for i in range(1, h)]
-        g += [text(x+u*w/2, y0+24, f'{n}', 18)]
-        x += u*w+14
-    return g
+def split(words, most):
+    lines = ['']
+    for w in words.split():
+        if len(lines[-1]) + len(w) + 1 > most:
+            lines.append('')
+        lines[-1] = (lines[-1] + ' ' + w).strip()
+    return lines
 
 
-b += row(34, 130, [(3, 3, 9), (1, 1, 1), (1, 3, 3), (3, 1, 3)], GREEN)
-b += [text(334, 98, '= 16', 30, GREEN, 'start'), text(334, 252, '= 20', 30, BLUE, 'start')]
-b += row(34, 284, [(3, 3, 9), (1, 1, 1), (1, 1, 1), (3, 3, 9)], BLUE)
-x0, y0 = 470, 252
-for k in range(20):
-    b.append(f'<rect x="{x0+50*(k//4)}" y="{y0-50*(k % 4)-50}" width="46" height="46" rx="3" fill="{GREEN if k < 16 else "#fffdf7"}" fill-opacity="{.75 if k < 16 else 1}" stroke="{INK}" stroke-width="1.4"/>')
-b += [text(595, 290, '16 : 20', 24)]
-save('4-share.svg', 760, 330, b, 'Above, the four rectangles 9, 1, 3 and 3, together 16. Below, the four squares 9, 1, 1 and 9, together 20. On the right twenty tiles, and sixteen of them are green')
+def four_clouds(t, num):
+    s = Sheet(700, 552)
+    for k, rows in enumerate((LEAVES, AGAINST, NONE, WATER)):
+        x0, y0 = 60 + 350 * (k % 2), 210 + 256 * (k // 2)
+        ux, uy = (30, 17) if k < 3 else (40, 21)
+        mx, my = (sum(c) / 5 for c in zip(*rows, strict=True))
+        right = 8 * 30
+        s.arrow(x0, y0, x0 + right + 14, y0, GREY, 1.5, head=8)
+        s.arrow(x0, y0, x0, y0 - 158, GREY, 1.5, head=8)
+        s.line(x0 + mx * ux, y0, x0 + mx * ux, y0 - 150, GREY, 1.2, '5 5')
+        s.line(x0, y0 - my * uy, x0 + right, y0 - my * uy, GREY, 1.2, '5 5')
+        if k == 3:
+            s.curve([(x0 + (.7 + .1 * i) * ux, y0 - uy * (6 - (.7 + .1 * i - 3) ** 2 * 1.0)) for i in range(47)], PALE, 5)
+        for a, b in rows:
+            x, y = x0 + a * ux, y0 - b * uy
+            s.dot(x, y, ORANGE if (a - mx) * (b - my) > 0 else BLUE if (a - mx) * (b - my) < 0 else GREY, 6)
+        s.text(x0 + right / 2, y0 - 188, t['four'][k], bold=True)
+        s.text(x0 + right / 2, y0 - 168, f"{t['cov']} {num(cov(rows)[0][1])}", size=15)
+        if k == 3:
+            s.text(x0 + right / 2, y0 + 20, t['water'], size=14)
+            s.text(x0 + 6, y0 - 146, t['grow'], at='start', size=14)
+        else:
+            s.text(x0 + right / 2, y0 + 20, t['x'] if k == 0 else t['one'], size=14)
+            s.text(x0 + 6, y0 - 146, t['y'] if k == 0 else t['two'], at='start', size=14)
+    for x, colour, word in ((70, ORANGE, t['pp']), (290, BLUE, t['pm']), (510, GREY, t['pz'])):
+        s.dot(x, 530, colour, 6)
+        s.text(x + 14, 535, word, at='start', size=14)
+    return s
 
-# ---- 5: the notebook
-T = S['covariance'](S['IRIS'])
-b = [f'<rect width="760" height="400" fill="{PAPER}"/>']
-X, Y, q = 250, 82, 76
+
+def product(t, num):
+    s, y, h = Sheet(700, 330), 112, 34
+    z = centred(LEAVES)
+    fill = lambda i, j: (SAND, 1)
+    sg = lambda v: num(v, 0, sign=False)
+    s.matrix(16, y + 40, [[sg(z[i][j]) for i in range(5)] for j in range(2)], 34, h, fill)
+    s.text(110, y + 156, t['turned'], size=14)
+    s.text(224, y + 84, '×', size=20)
+    s.matrix(248, y - 20, [[sg(a), sg(b)] for a, b in z], 34, h, fill)
+    s.text(285, y + 199, t['table'], size=14)
+    s.text(343, y + 84, '=', size=20)
+    s.matrix(368, y + 40, [['20', '16'], ['16', '20']], 50, h, lambda i, j: (ORANGE, .3))
+    s.text(420, y + 156, t['products'], size=14)
+    s.arrow(486, y + 77, 540, y + 77, INK, 2)
+    s.matrix(560, y + 40, [['5', '4'], ['4', '5']], 50, h, lambda i, j: (ORANGE, .3))
+    s.text(613, y + 156, t['s'], size=14)
+    for j in range(2):
+        s.text(585 + 55 * j, y + 24, t['short'][j], size=14)
+        s.text(265 + 39 * j, y - 34, t['short'][j], size=14)
+    return s
 
 
-def leaf(x, y, k):
-    g = f'<path d="M{x-14} {y-12} q26 0 28 26" fill="none" stroke="{VIOLET}" stroke-width="12" stroke-linecap="round"/>' if k < 2 else f'<path d="M{x} {y+18} q-18 -18 0 -40 q18 22 0 40" fill="#8f88d6" stroke="{INK}" stroke-width="1.2"/>'
-    return g+(line(x+22, y-18, x+22, y+18, INK, 2.4)+line(x+17, y-18, x+27, y-18, INK, 2)+line(x+17, y+18, x+27, y+18, INK, 2) if k % 2 == 0 else line(x-13, y+27, x+13, y+27, INK, 2.4)+line(x-13, y+22, x-13, y+32, INK, 2)+line(x+13, y+22, x+13, y+32, INK, 2))
-
-
-for i in range(4):
-    b += [leaf(X+q*i+q/2-6, 40, i), leaf(X-48, Y+q*i+q/2-4, i)]
+def heat(t, num, m, most, digits):
+    s, x0, y0, w, h = Sheet(700, 290), 150, 46, 126, 42
     for j in range(4):
-        x, y, v = X+q*j, Y+q*i, T[i][j]
-        c = RED if v < 0 else (GOLD if i == j else GREEN)
-        r = max(3, 19.5*abs(v)**.5)
-        b += [f'<rect x="{x}" y="{y}" width="{q}" height="{q}" fill="#fffdf7" stroke="#cfc6b2" stroke-width="1.4"/>', f'<circle cx="{x+q/2}" cy="{y+q/2-4}" r="{r:.1f}" fill="{c}" fill-opacity=".6" stroke="{c}" stroke-width="1.6"/>']
-        b.append(text(x+q-6, y+q-6, f'{v:.2f}'.replace('-', '−'), 14, INK, 'end'))
-b += [f'<rect x="{X+q}" y="{Y}" width="{q}" height="{q}" fill="none" stroke="{RED}" stroke-width="4"/>', margaret(650, 384, 1.35, -1, 40), person('alice', 90, 384, 1.25, 1, 20)]
-save('5-notebook.svg', 760, 400, b, 'A table with four rows and four columns, one for each question of the notebook. Green and gold circles show the positive numbers and red ones the negative numbers. The first number beside the corner is −0.04 and has a red frame. Margaret points at it')
+        s.text(x0 + j * (w + 6) + w / 2, y0 - 14, t['f'][j], size=15)
+        s.text(x0 - 12, y0 + j * (h + 6) + 27, t['f'][j], at='end', size=15)
+        for k in range(4):
+            v = m[j][k]
+            s.cell(x0 + k * (w + 6), y0 + j * (h + 6), w, h, '1' if digits == 3 and j == k else num(v, digits), ORANGE if v > 0 else BLUE, .08 + .62 * abs(v) / most, bold=j == k)
+    for x, colour, word in ((240, BLUE, t['neg']), (430, ORANGE, t['pos'])):
+        s.rect(x, 256, 16, 16, colour, r=3, opacity=.6)
+        s.text(x + 24, 270, word, at='start', size=15)
+    return s
 
-# ---- the play
-b = lawn(460, 270, 230, 135)
-for x, y in ((2, 1.6), (-2.4, -1.8), (-1.3, 1.5), (2.6, -.6), (-.9, -.7)):
-    px, py, c = 230+48*x, 135-48*y, GREEN if x*y > 0 else RED
-    b += [f'<rect x="{min(px, 230)}" y="{min(py, 135)}" width="{abs(px-230)}" height="{abs(py-135)}" fill="{c}" fill-opacity=".3" stroke="{c}" stroke-width="2"/>', pebble(px, py, 8)]
-b += [pump_top(230, 135, 11)]
-save('play-still.svg', 460, 270, b, 'A lawn with a pump and two paths. Green rectangles go to pebbles in two of the fields and red ones to pebbles in the other two')
+
+def mixtures(t, num):
+    s = Sheet(700, 300)
+    for k, (name, v, a, b, wa, wb) in enumerate(((t['big'], 18, (1, 2), (7, 6), t['smallest'], t['largest']), (t['small'], 2, (5, 8), (7, 6), t['narrow'], t['broad']))):
+        y = 26 + 140 * k
+        s.text(20, y + 26, name, at='start', bold=True, size=17)
+        s.bar(20, y + 40, v * 17, 22, ORANGE, .75)
+        s.text(30 + v * 17, y + 57, f"{t['var']} {num(v)}", at='start')
+        for (w, h), word, x in ((a, wa, 520), (b, wb, 630)):
+            leaf(s, x, y + 2, w * 12, h * 12)
+            s.text(x, y + 118, word, size=14)
+    return s
+
+
+def rulers(t, num):
+    s = Sheet(700, 330)
+    for k, (name, wide, c) in enumerate(((t['cm'], 7, 4), (t['mm'], 38, 40))):
+        x0, y0 = 60 + 260 * k, 210
+        u = wide if k else 13
+        s.arrow(x0, y0, x0 + (120 if k == 0 else 300) + 12, y0, GREY, 1.5, head=8)
+        s.arrow(x0, y0, x0, y0 - 150, GREY, 1.5, head=8)
+        for a, b in LEAVES:
+            s.dot(x0 + a * u, y0 - b * 15, r=6)
+        s.text(x0 + 7 * u, y0 + 20, num(70 if k else 7), GREY, size=14)
+        s.line(x0 + 7 * u, y0 - 4, x0 + 7 * u, y0 + 4, GREY, 1.5)
+        middle = x0 + (60 if k == 0 else 150)
+        s.text(middle, 30, name, bold=True)
+        s.text(middle, y0 + 40, t['x'].split(' (')[0], size=14)
+        s.text(middle, y0 + 72, f"{t['cov']}: {num(c)}")
+        s.text(middle, y0 + 98, f"{t['r']}: {num(.8)}", bold=True)
+    s.text(48, 52, t['length'], size=14, at='start')
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (five_leaves, rectangles, four_clouds, product, lambda t, num: heat(t, num, cov(FIVE), 4.49, 2), mixtures, rulers, lambda t, num: heat(t, num, corr(FIVE), 1, 3), road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

@@ -1,238 +1,234 @@
 ---
-title: Four Corners of a Lawn
+title: Features That Walk Together
+form: 2
 ---
 
-::: riddle
-| Two of my fields say *yes*, and the two others *no*.
-| Out by the hedge they shout, by the pump they talk low.
-| Whoever is sitting on one of my ways
-| is heard by nobody, whatever he says.
+If two guests are late for tea on the same day, it is an accident. If they are late on the same days all summer, somebody ought to ask where they have been. Alice had begun to think this way about petals. In Margaret's notebook, the irises with long petals had long sepals too, and the irises with short petals had short sepals, as if the two lengths had come to some arrangement.
+
+"You won't get a word out of an iris," said Margaret. "Try the pumpkins. They have no secrets." Margaret owned the garden and had measured every flower in it, so she knew who could be trusted.
+
+In her greenhouse stood five young pumpkin plants, sown one after another, a week apart. Alice measured the largest leaf of each, once across and once from top to tip. On the whole the wide leaves were also the long ones. But "on the whole" is not a number. How strongly do two measurements go together, and can one number say it?
+
+## Five pumpkin leaves
+
+![Figure 1. The five leaves, drawn from their measurements at the same scale.](figs/01-en.svg)
+
+Oliver looked at leaf 5, which was wider than it was long, and at leaf 4, which was longer than it was wide. He concluded that width and length were not on speaking terms.
+
+He was comparing the wrong things. Nobody asks whether the width *equals* the length. The question is whether a leaf that is wide *for a leaf* is also long *for a leaf*. So each measurement must first be compared with its own average. The average width is $4$ centimetres and the average length is $5$. When we subtract them, we get two columns of differences. This step is called **centring**.
+
+| Leaf | Width | Length | Width − 4 | Length − 5 | Product |
+|---|---:|---:|---:|---:|---:|
+| 1 | 1 | 2 | −3 | −3 | 9 |
+| 2 | 3 | 4 | −1 | −1 | 1 |
+| 3 | 4 | 5 | 0 | 0 | 0 |
+| 4 | 5 | 8 | +1 | +3 | 3 |
+| 5 | 7 | 6 | +3 | +1 | 3 |
+| **Sum** | | | **0** | **0** | **16** |
+
+Now leaf 5 tells a different story. It is wide for a leaf, and it is long for a leaf as well.
+
+## The product knows which side you are on
+
+The last column of the table multiplies the two differences. If a leaf is above both averages, both differences are positive, and so is the product. If a leaf is below both, minus times minus is again positive. The product is negative only when the leaf is above one average and below the other. In a picture, the product is the area of a rectangle between the point and the two averages.
+
+![Figure 2. Each leaf makes a rectangle with the two averages, and its area is the product. Leaf 3 is exactly average, so it has no rectangle.](figs/02-en.svg)
+
+A sum of the two differences would not do. For leaf 1 it is $-6$ and for leaf 5 it is $+4$, although both leaves agree that wide goes with long.
+
+The products add up to $16$. We divide by $5-1=4$ and get $4$. This is the **covariance** of the width and the length. We divide by one less than the number of leaves for the same reason as with the variance in tale 14.1: the averages were taken from these same leaves. (Some school books divide by $n$. The sign is the same either way.)
+
+A positive covariance says that the two features tend to be on the same side of their averages. A negative one says that they tend to be on opposite sides.
+
+If you multiply the width by the width itself, each product is a square. The result is $(9+1+0+1+9)/4=5$, the **variance** of the width. So variance is the covariance of a feature with itself, and here the length has variance $5$ as well.
+
+## The leaf under the dictionary
+
+Oliver was won over at once, and he went too far in the other direction. If wide leaves are long, he said, then a leaf that is made wider must become longer. He cut the smallest leaf, laid it under Margaret's dictionary, and sat on the dictionary until bedtime.
+
+In the morning the leaf was perfectly flat. It smelled faintly of old paper, and it was exactly $2$ centimetres long.
+
+::: {.verse}
+**The Leaf under the Dictionary**
+
+| "The wide are long," said Oliver,
+|     "So this is what I'll do:
+| I'll press this little leaf out wide,
+|     And it will lengthen too."
+|
+| He shut it in the dictionary
+|     And sat on A to Z.
+| He thought of pumpkins ten feet long
+|     And took himself to bed.
+|
+| At breakfast time he let it out.
+|     It had not grown at all.
+| It lay beside the marmalade,
+|     Extremely flat and small.
+|
+| For Wide and Long go side by side,
+|     But neither leads the way.
+| It's Time that walks between the two
+|     And feeds them, day by day.
 :::
 
-::: sofar
-**The story so far.** The children stay in the garden on the far bank until Saturday. Margaret, the gardener, has measured irises for thirty years, one each morning. On Sunday Alice put the average at the pump in the middle of the lawn, and now each pebble shows only what is different. Today five seedlings have to go into pots. Margaret thinks that the thick ones are the tall ones, but she has never looked at two at a time.
+Leaf 1 was small in both directions because its plant was the youngest. Age made the leaves wide, and age made them long. A covariance tells us that two features go together. It never tells us why. One may cause the other, or a third thing may cause both, or it may be chance, especially when there are only five leaves.
+
+## When the number is nothing
+
+If the positive and the negative products cancel, the covariance is $0$. Oliver was inclined to read this as "they have nothing to do with each other". Margaret showed him an old page about five pots of beans. Each pot had been given a different amount of water.
+
+| Cups of water in a week | Growth (cm) | Cups − 3 | Growth − 4 | Product |
+|---:|---:|---:|---:|---:|
+| 1 | 2 | −2 | −2 | 4 |
+| 2 | 5 | −1 | +1 | −1 |
+| 3 | 6 | 0 | +2 | 0 |
+| 4 | 5 | +1 | +1 | 1 |
+| 5 | 2 | +2 | −2 | −4 |
+| **Sum** | | **0** | **0** | **0** |
+
+The covariance is $0$. Oliver put down the watering can with some relief. Then he saw what the page said: the first pot had been thirsty and the last had been drowned. Water had everything to do with it.
+
+![Figure 3. Four clouds with their covariances. The last two both have covariance 0, but the beans follow a curve.](figs/03-en.svg)
+
+Up to three cups, more water helps. After that it harms, and the two halves cancel. The covariance looks for one straight trend, up or down. When it is $0$, there is no straight trend. There can still be a curve, so it is wise to draw the points before you trust the number.
+
+## All pairs in one table
+
+An iris in the notebook has four measurements, and four features make six pairs. Six separate calculations would be a dull afternoon. But look at the centred table of the leaves, and call it $Z$. Lay a copy of it on its side, so that its columns become rows. The copy is written $Z^{\mathsf T}$. Now multiply the two. A matrix product multiplies each row on the left with each column on the right and adds up, and that is just what we did by hand.
+
+![Figure 4. One multiplication finds all the sums of products. Divided by 4, they form the covariance matrix.](figs/04-en.svg)
+
+The result, divided by $n-1$, is the **covariance matrix**
+
+$$S=\frac1{n-1}Z^{\mathsf T}Z=\begin{bmatrix}5&4\\4&5\end{bmatrix}.$$
+
+Here $n$ is the number of leaves. The variances stand on the diagonal, from the top left to the bottom right. The covariances stand beside it, and each comes twice, because width with length is the same as length with width. A matrix like this, equal to its own mirror image in the diagonal, is called **symmetric**.
+
+With this tool Alice went back to the first five irises of the notebook. Their centred table has five rows and four columns, so $S$ has four rows and four columns.
+
+![Figure 5. The covariance matrix of the five irises. The variances are in bold type.](figs/05-en.svg)
+
+Petal length and sepal length have the covariance $1.45$, which is positive. The sepal width is a contrary creature. All its covariances are negative, so in these five flowers a wide sepal tends to go with a short petal.
+
+## The table answers questions that nobody asked
+
+A leaf has a width $w$ and a length $l$. But why stop there? Alice invented two more features. The sum $w+l$ is large for a large leaf, so it measures the size. The difference $w-l$ is large for a broad leaf and small for a narrow one, so it measures the shape.
+
+| Leaf | Size $w+l$, centred | Shape $w-l$, centred |
+|---|---:|---:|
+| 1 | −6 | 0 |
+| 2 | −2 | 0 |
+| 3 | 0 | 0 |
+| 4 | +4 | −2 |
+| 5 | +4 | +2 |
+| **Variance** | **18** | **2** |
+
+She could have saved herself the table. When we square a sum, $(a+b)^2=a^2+b^2+2ab$. So the variance of the size is one variance, plus the other, plus twice the covariance: $5+5+2\cdot4=18$. For the shape the last part changes its sign: $5+5-2\cdot4=2$. All these numbers were already in $S$.
+
+![Figure 6. Two mixtures of the same two features. The leaves differ much in size and only a little in shape.](figs/06-en.svg)
+
+It works for every mixture. Give the features any weights, and $S$ knows the variance of the result.
+
+The answer is never negative, since a variance is a sum of squares divided by a positive number. This is a real restriction on the table. The matrix with $1$ on the diagonal and $3$ beside it looks innocent, but the difference would have the variance $1+1-2\cdot3=-4$. No leaves in the world have such a covariance matrix. A symmetric matrix that never gives a negative answer is called **positive semidefinite**, and every covariance matrix is one.
+
+## A number without centimetres
+
+Is a covariance of $4$ strong or weak? Write the widths in millimetres. Each width becomes $10$ times as large, and the covariance becomes $40$. The leaves have not moved. So the size of a covariance depends on the ruler, and by itself it cannot say "strong".
+
+The cure is the one from tale 14.1. We divide by the two standard deviations, which are the square roots of the variances. They grow with the unit in the same way, so the unit drops out. The result is the **correlation**:
+
+$$r=\frac{4}{\sqrt5\cdot\sqrt5}=0.8,\qquad\text{in millimetres}\qquad r=\frac{40}{\sqrt{500}\cdot\sqrt5}=0.8.$$
+
+![Figure 7. A new unit stretches the picture and changes the covariance. The correlation stays the same.](figs/07-en.svg)
+
+The correlation always lies between $-1$ and $1$, and the two mixtures show why. If we divide each feature by its standard deviation, both have variance $1$ and their covariance is $r$. Then their sum has the variance $2+2r$ and their difference has $2-2r$. Neither can be negative, so $r$ cannot go below $-1$ or above $1$. If $r=1$, the difference has no spread at all, and all points lie on one rising line. If $r=-1$, they lie on one falling line.
+
+| Use | When |
+|---|---|
+| Covariance | The features have the same unit, and a larger spread should count for more |
+| Correlation | The units differ, or only the strength of the straight trend matters |
+
+Correlation has the same price as standardizing: a feature that hardly varies speaks as loudly as one that varies a great deal. It does not say how steep the trend is, either. If a feature does not vary at all, there is no correlation, because we cannot divide by $0$.
+
+![Figure 8. The correlation matrix of the five irises.](figs/08-en.svg)
+
+So, do flowers make arrangements? Petal length and sepal length have the correlation $0.958$. The two walk together almost in step, as Alice had suspected. The numbers do not say who arranged it. The margin of the notebook gives a hint: flowers 1 and 2 belong to one species, and the other three belong to two larger ones. Petal length and petal width reach $0.999$. If you know one of them, you can very nearly guess the other, so four columns may be more than the garden needs.
+
+## The road so far
+
+![Figure 9. From two columns to one number, and to a table for all pairs. The last step is for features with different units.](figs/09-en.svg)
+
+Alice wrote the rules inside the cover of the dictionary, where Oliver would be sure to find them:
+
+::: {.verse}
+**A Rule for Walking in Pairs**
+
+| Both over average? That's a plus.
+| Both under? That's a plus for us.
+| But when one's over, one below,
+| A minus makes the sum sink low.
+| And if the sum comes out at nought,
+| There may be more than you have caught:
+| It only says, no line runs through.
+| A curve may still have work to do.
+| Divide by both the spreads, and then
+| No ruler spoils the sum again.
 :::
 
-On Monday morning five empty pots stood on the table in the greenhouse, and a stick was tied to each of them. The widest pot had the longest stick, the next one had the next one, and so on down to a pot like an egg cup with a stick like a pencil. The knots were thirty years old.
-
-"It saves thinking," Margaret told the teapot. "A thick seedling wants a wide pot. So it gets one, and then the stick's the right length already."
-
-"Always?" asked Oliver.
-
-"I *think* so. I've never stood back to look."
-
-![Figure 1. Five pots, five sticks and five seedlings. The long stick belongs to the wide pot, and the knots are old.](figs/1-sticks.svg)
-
-She had measured them on Sunday, in fingers. Her little finger is one centimetre wide, and she has it with her at all times.
-
-| Seedling | 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|---|
-| Thick | 1 | 3 | 4 | 5 | 7 |
-| Tall | 2 | 4 | 5 | 8 | 6 |
-
-"Then it isn't true," said Oliver. "Number 5 is the thickest, and number 4 is the tallest."
-
-"But it's *nearly* true," said Alice.
-
-"How much is nearly?"
-
-They looked at the professor. The professor looked at Euclid. Euclid was asleep in the pot for number 3, and he did not know either.
-
-## Two say yes, two say no
-
-They took five pebbles out to the lawn. The average seedling was 4 fingers thick and 5 tall, so she got the pump, and the others walked only what was different. Number 1 stood three steps back from the pump, away from the river, because it was thinner, and three to the right, because it was shorter. Number 4 stood one step towards the river and three to the left.
-
-Two mown paths crossed at the pump. One ran down to the river, and on it things got thicker. The other ran across, and on it, towards the left, things got taller. Margaret had mown them each Saturday since she came, and she had never known that they were good for anything.
-
-Oliver climbed on the deck chair. The professor was still in it.
-
-"The paths cut the lawn into four fields!" he called. "In this one you're thicker than the average *and* taller. In that one over there you're thinner *and* shorter. That's two different things, but they both say the same. They say *together*. And in the other two you're thick and short, or thin and tall. They say *against*." He counted. "And look where they are! Two here, two there, and in the *against* fields there's nobody. Number 3 is sitting on the pump, so she says nothing. That's four to nothing!"
-
-![Figure 2. The lawn from above. In the green fields the two differences go together, in the red ones they go against each other.](figs/2-fields.svg)
-
-"Hm," said Alice. She was standing beside number 2, and she could touch the pump from there. "This one's hardly out of the middle at all. And number 1 is right over by the roses. One of them's whispering and the other one's shouting. And you've given them one vote each."
-
-"In the village council," said the professor from under Oliver, "the man who shouts has one vote as well."
-
-"That's why it takes so long," said Margaret.
-
-So each seedling should count, but not each as much as the next. Far out it should count for a lot, and close to the pump for little. And there was something else. What about a pebble that lies far out, but right on one of the paths? It is much thicker than the average, and just as tall as the average. Does it say *together* or *against*? What would you give it?
-
-Alice fetched the string for the beans. She laid it from pebble number 1 straight over to the one path, and straight over to the other path. With the two paths this made a rectangle, and the pump was in one of its corners.
-
-"It counts as much as the grass inside," she said. "If you're far out both ways, you get a big one. Near the pump you get a small one. And if you sit on a path, the rectangle is flat. There's no grass in it. You can shout as loud as you like."
-
-Three steps by three steps is 9. Number 2 got 1, numbers 4 and 5 got 3 each, and number 3, on the pump, got nothing.
-
-"And if somebody's in a red field?" asked Oliver.
-
-"Then we take her grass away again."
-
-"But you don't have to *remember* that," said Oliver. He had begun to write. "Number 1 is minus three and minus three, and if you multiply them, it's plus nine. Thin and tall would be a minus and a plus, and that's a minus. It takes itself away!"
-
-![Figure 3. Each seedling counts as much as the grass between it and the two paths: 9, 1, 0, 3 and 3.](figs/3-rectangles.svg)
-
-It was 16 squares of grass in all, each one step long and one step wide. Oliver shared them out by 4.
-
-"There are five of them," said Alice.
-
-"But the fifth one can't say anything new. It comes out even, you remember? If I know how four of them walked, I know where the last one has to be." He wrote a 4 and drew a line under it. "They're together, *four*."
-
-## Four or four hundred
-
-Alice liked to have things exactly. She went back to the greenhouse with the small ruler for the irises, measured all five again in millimetres, and did the sum at the table. When she came out she looked pleased.
-
-"They're much more together than you think," she said. "It's four *hundred*."
-
-"It's four."
-
-"Four hundred. You've made a mistake."
-
-"*You've* made a mistake. I walked it!"
-
-They did both sums again, back to back, and nobody had made a mistake. It took a while until one of them would say so, and then they said it both at once.
-
-"Four *what*?" asked the professor mildly.
-
-Oliver looked at his page. "Squares of grass," he said. "Well, of fingers. A finger long and a finger wide."
-
-"Mine are a millimetre long and a millimetre wide," said Alice slowly. "A hundred of those go into one of yours." She sat down in the grass. "It's the *same piece of lawn*. Then the number doesn't say how nearly true it is at all. If I measure in inches, I get another one, and the seedlings don't care."
-
-Margaret had looked from one to the other. "So is it a lot?" she asked. "Four?"
-
-Nobody could tell her. The cat came, sat down in the rectangle of number 1, and filled it well.
-
-It was Oliver who thought of the way out, and he thought of it because of the cat. "How big would it be if it were *quite* true?" he said. "If each of them were just as far out in tall as it is in thick? Then they'd all be squares!"
-
-He put the seedlings down once more, thick against thick. The squares were 9, 1, 0, 1 and 9, and that made 20. Tall against tall was 9, 1, 0, 9 and 1, and that was 20 as well.
-
-"Sixteen of twenty," said Oliver.
-
-"Sixteen hundred of two thousand," said Alice, who had done it in millimetres. They put their pages side by side. "Eight tenths. And eight tenths."
-
-![Figure 4. What there is, and what there could be at the most: 16 of 20. In millimetres it is 1,600 of 2,000, and the share is the same.](figs/4-share.svg)
-
-"You have found two things this morning," said the professor. "The first is called the **covariance**. It is 4, and one must always say in what. The second is called the **correlation**. It is 0.8, and it does not matter in the least who held the ruler. If it is 1, they always go together, to the hair. If it is −1, they always go against each other."
-
-"And 0.8?" asked Margaret.
-
-Oliver looked along the pots. "It means you only have to undo two knots," he said. "The long stick is on the pot for number 5, and it should be on number 4. All the others are right."
-
-She undid them. It took until lunch.
+The size of the leaves had the variance $18$ and the shape only $2$. Some mixtures spread the leaves far apart, and others hardly tell them from one another. Is there a mixture that does it best? And how can one find it without trying them all?
 
 ## The mathematical secret
 
-Take two columns of a centred table. Each row has a difference $a_i$ in the first column and a difference $b_i$ in the second. Multiply them, add, and divide by one less than the number of rows. This is the **covariance** of the two columns:
+> Let $Z$ be the centred data matrix of $n\ge2$ objects with $d$ features. Its entry $z_{ij}$ is feature $j$ of object $i$, minus the average of that feature.
+>
+> **Covariance of the features $j$ and $k$:** $s_{jk}=\dfrac1{n-1}\displaystyle\sum_{i=1}^n z_{ij}z_{ik}$. For $j=k$ it is the variance $s_j^2$.
+>
+> **Covariance matrix:** $S=\dfrac1{n-1}Z^{\mathsf T}Z$. It has $d$ rows and $d$ columns, and $S^{\mathsf T}=S$.
+>
+> **Mixture with the weights $\mathbf w$:** the numbers $Z\mathbf w$ have the variance $\mathbf w^{\mathsf T}S\mathbf w=\dfrac{\lVert Z\mathbf w\rVert^2}{n-1}\ge0$.
+>
+> **Correlation:** $r_{jk}=\dfrac{s_{jk}}{s_js_k}$ when $s_j\ne0$ and $s_k\ne0$, and $-1\le r_{jk}\le1$.
 
-$$s_{ab}=\frac{a_1b_1+a_2b_2+\dots+a_Nb_N}{N-1}\qquad\text{here}\qquad\frac{9+1+0+3+3}{4}=4$$
+The sign $\sum$ with $i=1$ below and $n$ above means: do this for each object, from the first to the last, and add. The bars in $\lVert Z\mathbf w\rVert$ mean the length of a list of numbers, the square root of the sum of the squares. As in tale 14.1, $\mathbf w$ stands upright as a column in a formula, and $\mathbf w^{\mathsf T}$ is the same list laid down as a row. For the size of the leaves, $\mathbf w=(1,1)$, and $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$.
 
-Each product is a rectangle on the lawn, and its sign is the colour of the field. If a column is taken with itself, all the rectangles are squares. That is the **variance** of the column. It is 5 for *thick* and 5 for *tall*. All these numbers together make one table, the **covariance matrix**:
+## Alice's notebook
 
-$$S=\frac{1}{N-1}X_c^{\mathsf T}X_c=\frac14\begin{pmatrix}-3&-1&0&1&3\\-3&-1&0&3&1\end{pmatrix}\begin{pmatrix}-3&-3\\-1&-1\\0&0\\1&3\\3&1\end{pmatrix}=\begin{pmatrix}5&4\\4&5\end{pmatrix}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Covariance | Rectangles between a point and the two averages | See if two features rise together |
+| Covariance 0 | Beans with too little and too much water | Know that only a straight trend is missing |
+| Covariance matrix | A table times its copy on its side | Keep all pairs in one place |
+| Mixture | Size and shape of a leaf | Find new features and their variance |
+| Correlation | A stretched picture with the same 0.8 | Compare pairs with different units |
+| No cause | A plant that grows older makes both numbers larger | Remember to ask why |
 
-- **It is its own mirror.** Thick with tall is the same as tall with thick, so $S^{\mathsf T}=S$. Tables like this had their own chapter, the twelfth, and we shall need what it says.
-- **It never goes below nothing.** For any arrow $\mathbf w$ the number $\mathbf w^{\mathsf T}S\,\mathbf w$ is $\lVert X_c\mathbf w\rVert^2/(N-1)$, a sum of squares. Tomorrow this number will be the width of a shadow.
-- **Why $N-1$?** The differences come to 0 together. If four are known, the fifth is known too. Some books divide by $N$. Look before you compare two numbers.
+## Think about it
 
-The **correlation** divides the unit out:
+1. Every leaf in a basket is exactly twice as long as it is wide, and the leaves have different sizes. What is the correlation of width and length? Can you say what the covariance is?
+2. Margaret's ruler is worn, so she writes each width $0.5$ centimetres too large. Which numbers of the covariance matrix change?
+3. Suppose that ice cream and sunburn have a large positive correlation over the days of a year. What may cause both? Would it help to forbid ice cream?
 
-$$r=\frac{s_{ab}}{\sqrt{s_{aa}}\,\sqrt{s_{bb}}}=\frac{4}{\sqrt5\,\sqrt5}=0.8$$
-
-You have met it before. If you read a whole column as one arrow, then this is the cosine of the angle between the two columns, as in *The Angle between Two Tunes*. So it cannot be more than 1 or less than −1.
-
-One warning belongs to it. A correlation of 0 does not say that two things have nothing to do with each other. It says only that the green grass and the red grass are equal. Puzzle 3 has five seedlings for which this goes thoroughly wrong.
-
-::: verse
-| Thick with tall and thin with small,
-| that's a yes from one and all.
-| Thin and tall or thick and small,
-| that's a no, so let it fall.
-| Out by the hedge you count for more,
-| and on the path not at all.
+::: {.answers}
+**Answers.** 1. The correlation is $1$, because all points lie on one rising line. The covariance depends on how much the sizes differ and on the unit, so we cannot say. 2. None. Each width and the average width become too large by the same amount, and the error cancels when we subtract. 3. Sunny days can cause both. Without ice cream there would be as much sunburn as before, and less joy.
 :::
 
-::: {.play #four-fields}
-![Five pebbles in four fields](figs/play-still.svg)
+## History notes
 
-**Four fields.** Move the pebbles with a finger, or choose one and use the arrow buttons. The rectangles change with them, and the pump always goes to the average by itself. Can you make the correlation 1? Can you make it 0 although no pebble lies on a path? What can you do to the correlation by moving only *one* pebble? Then change from fingers to millimetres, and see which number minds. On paper, draw two paths on squared paper, put five coins down and count the squares in the rectangles.
-:::
+**An arm and a head.** In 1888 Francis Galton wrote about "co-relations". He had measurements of about 350 men from his laboratory in South Kensington. Among them was the cubit, the distance from the elbow to the tip of the middle finger. First he expressed each difference from the middle value in a unit that fitted that measurement, and only then did he compare them.
 
-## Try it at home: does a long foot need a large hat?
+| Two measurements | Galton's number |
+|---|---:|
+| Middle finger and cubit | 0.85 |
+| Height and cubit | 0.8 |
+| Height and middle finger | 0.7 |
+| Head length and head breadth | 0.45 |
+| Height and head length | 0.35 |
 
-Measure as many people as you can, once along the foot and once round the head. Put each of them on squared paper and draw the two paths through the average. In which fields do most of them stand? Work out the correlation. Then do it once more with two things that you think have nothing to do with each other, such as the last figure of the telephone number and the height. You will hardly ever get exactly 0. With five people you may get something large by accident.
+He used the middle value where we use the average, but the idea is the same: first remove the ruler, and then see how closely two things vary together.
 
-## Puzzles
+*Source: F. Galton, "Co-relations and their Measurement, chiefly from Anthropometric Data", Proceedings of the Royal Society of London, 45, 1888.*
 
-1. Do it for Sunday's five irises, the length and the width of the hanging leaf. From the pump they are, in tenths of a centimetre, $(-6.4,\,3.4)$, $(-8.4,\,-1.6)$, $(5.6,\,1.4)$, $(7.6,\,-1.6)$ and $(1.6,\,-1.6)$. How many stand in green fields and how many in red ones? What is the sign of the sum?
-2. Oliver works out the correlation of *thick* with *thick*. Then Alice works out the correlation of *thick* with *how many fingers are missing to ten*. Can you say both numbers without a sum?
-3. Five other seedlings stand at $(-2,4)$, $(-1,1)$, $(0,0)$, $(1,1)$ and $(2,4)$. Here the second number is always the square of the first. What is the covariance?
+**The unit that nobody checked.** On 23 September 1999 the spacecraft Mars Climate Orbiter reached Mars and was lost. The board that looked into it found that one program had given its numbers in English units, with pounds of force, while another program expected newtons. One pound of force is $4.45$ newtons. The errors were small each time, but they added up over a journey of nine months. The spacecraft came in about 170 kilometres lower than planned. A number that depends on the ruler is safe only while everybody knows which ruler it was.
 
-::: answers
-**1.** Two are green (the second and the third) and three are red. The rectangles are $-21.8+13.4+7.8-12.2-2.6=-15.2$ after rounding. The sum is negative, but not by much. Keep that in mind for this evening. **2.** 1 and −1. The second pair goes against each other to the hair. **3.** The average is $(0,2)$, so from the pump they are $(-2,2)$, $(-1,-1)$, $(0,-2)$, $(1,-1)$, $(2,2)$. The products are $-4+1+0-1+4=0$. The covariance is 0, although the first number tells you the second one exactly.
-:::
-
-## Where the story is not quite true
-
-Five seedlings are too few to be sure of anything. If you pull five numbers out of a hat twice, you will sometimes get 0.8 as well. It is also luck, or the author, that both columns have the same variance here. In the picture with the squares the two sums of 20 would otherwise be different, and one takes the root of their product. And a correlation does not say *why*. Perhaps thick seedlings grow tall because they are thick. Perhaps both come from standing nearer to the window.
-
-## On the landing
-
-They were not on the landing, of course. They saw it from the greenhouse door in the evening, as a dark line under the lamps of the harbour.
-
-"There are a hundred of them," said Margaret to the cat. "When they had their feast over there, I counted. A hundred, in rows, all burning. It looked unfinished. So I lit mine."
-
-"That was *you*?" said Oliver.
-
-"It was only a lamp," said Margaret, and she went to fill the teapot.
-
-Alice had the copied lines on her knees. She wanted to see how things went together in the notebook, and she had begun at the front, with the length and the width of the hanging leaf. It was a sum of a hundred and fifty rectangles. Sixty-three lay in green fields and eighty-seven in red ones.
-
-"Minus nought point nought four," she read out. "It's not much. But it's *against*. The longer that leaf is, the narrower it is."
-
-![Figure 5. All the pairs of the notebook. Green goes together, red goes against each other, and the gold ones are each question with itself. The number with the frame is the one that Alice read out.](figs/5-notebook.svg)
-
-Margaret put the teapot down.
-
-"No," she said.
-
-"I've done it twice."
-
-"I've had my nose in them for thirty years. If it's long, it's wide. A child can see it. Your number's wrong."
-
-She had said it to Alice, straight to her face, and not to any teapot at all. Oliver took the page and did the sum a third time. It got dark, and he needed the lamp for the last twenty.
-
-"Well?" said Margaret.
-
-"It's right," said Oliver. "The number's right."
-
-"So am I," said Margaret.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · From the elbow to the fingertip**
-
-In December 1888 Francis Galton told the Royal Society in London how one can measure that two things "co-relate". He had the measurements of about 350 grown men. One of his pairs was the height and the cubit, which is the length from the elbow to the tip of the finger. In inches the two have different sizes. So he measured each of them in a unit of its own, taken from its own spread. Then a man who was 1 unit above the middle in one was on average 0.8 units above it in the other. It was the same in both directions.
-
-*Source: F. Galton, "Co-relations and their Measurement, chiefly from Anthropometric Data", Proceedings of the Royal Society, 1888.*
-:::
-
-::: card
-**Somebody was wrong · A hundred and seventy kilometres too low**
-
-On 23 September 1999 the Mars Climate Orbiter flew behind Mars and was never heard of again. It had come about 170 kilometres lower than planned. One program on the ground wrote down the small pushes of its engines in pounds of force times seconds. The next program took the numbers for newtons times seconds. One pound of force is about 4.45 newtons, so all these pushes were taken for too small. Both programs did their sums. Nobody had asked "four what?"
-
-*Source: Mars Climate Orbiter Mishap Investigation Board, Phase I Report, November 1999.*
-:::
-
-::: links
-**Next tale:** 14.3, *The Widest Shadow*, where a label has room for one number only, and somebody joins the seedlings who is not a seedling.
-
-**Look back:** 14.1, *The Flower That Nobody Has*, where the pump got its place. And 10.1, *The Angle between Two Tunes*, where two lists had an angle.
-
-**A postcard from the station P2** (Statistics): *"Dear Alice, on days when many ice creams are sold, more people fall into the harbour. The mayor wants to forbid ice cream. Edmund & Sons, Branch for Weights and Doubts."*
-
-**In the Math3 Handbook:** A1, section 14.2, definition `def:sample-covariance`, theorem `thm:covariance-psd`. The five seedlings are in `ex:pca-five-covariance`.
-:::
+*Source: Mars Climate Orbiter Mishap Investigation Board, Phase I Report, NASA, 10 November 1999.*
