@@ -1,219 +1,187 @@
 ---
 title: Ba điều luật của người đo đất
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Ông Gregory nuôi ngỗng và bà Queenie trồng mộc qua có chung một thửa ruộng, và trước trưa Chủ nhật, diện tích của nó phải được ghi vào giấy tờ. Một con số bằng đồng trên bản vẽ cũ cho biết điều ấy. Đó là năm ô đất, đủ cho năm con ngỗng. Nếu đi vòng quanh ruộng theo chiều ngược lại thì ta đọc được âm năm. Nhưng bản vẽ đã sáu mươi tuổi, và ngọn đồi thì đã dịch chuyển.
+Cứ thứ Hai đầu tháng, bác đo đất phân xử chuyện tranh chấp ruộng đất, và người đang tức nhau thì chẳng bao giờ đến muộn. Mới chín giờ, sân nhà bác đã đầy những láng giềng không thèm chào nhau. Bác đo đất đứng lên một cái thùng gỗ. Alice giữ danh sách. Oliver giữ cái chuông, và được dặn là chỉ rung một lần thôi.
+
+Vụ thứ nhất là về một thửa ruộng nhỏ nằm nghiêng. Ông thợ bánh đi một vòng quanh ruộng, đo hàng rào, bảo là $10{,}8$. Ông thợ may nhân hai cạnh với nhau, bảo là $7{,}07$. Ông chủ cối xay thì đo gì cũng bằng bò, cứ hai ô cỏ là một con bò, nên ông bảo là hai con bò rưỡi. Người nào cũng đo cẩn thận, người nào cũng tin chắc mình đúng.
+
+![Hình 1. Một thửa ruộng và ba người cẩn thận. Hai cạnh của ruộng là (3, 1) và (1, 2).](figs/01-vi.svg)
+
+"Ba người thật thà đã ra ba con số," ông thợ bánh nói, "thì thêm một người thật thà nữa để làm gì?"
+
+## Tấm bảng ngoài sân
+
+Bác đo đất chẳng đo gì cả. Bác tự tay rung chuông, làm Oliver hơi tủi, rồi chỉ lên tấm bảng treo trên tường. Trên bảng có ba điều luật. Bảng không dạy cách đo ruộng. Bảng chỉ nói một cách đo tử tế thì phải thế nào.
+
+Thửa ruộng có hai cạnh xuất phát từ một góc. Ta gọi hai cạnh ấy là $\mathbf u$ và $\mathbf v$, mỗi cạnh là một mũi tên. Con số của thửa ruộng viết là $\det(\mathbf u,\mathbf v)$. Đó là **định thức** của ma trận có hai cột là hai mũi tên ấy.
+
+| Điều luật | Nói bằng lời | Viết bằng ký hiệu |
+|---|---|---|
+| Thứ nhất | Giữ yên một cạnh. Cạnh kia dài gấp $k$ lần thì con số cũng gấp $k$ lần. Cạnh kia gồm hai mũi tên nối đuôi nhau thì con số bằng tổng hai con số của hai thửa | $\det(\mathbf u,k\mathbf v)=k\det(\mathbf u,\mathbf v)$ và $\det(\mathbf u,\mathbf v+\mathbf w)=\det(\mathbf u,\mathbf v)+\det(\mathbf u,\mathbf w)$ |
+| Thứ hai | Hai cạnh trùng nhau (cùng một mũi tên) thì con số là $0$ | $\det(\mathbf u,\mathbf u)=0$ |
+| Thứ ba | Hình vuông có hai cạnh $(1,0)$ và $(0,1)$ mang con số $1$ | $\det(\mathbf e_1,\mathbf e_2)=1$ |
+
+Điều thứ nhất áp dụng cho cạnh nào cũng được, miễn là cạnh còn lại đứng yên. Ta nói con số ấy **tuyến tính** theo từng cạnh.
+
+Nửa đầu của điều này không ai cãi. Kéo một cạnh dài gấp ba, ta được ba thửa y hệt nằm sát nhau. Nửa sau thì phải nhìn mới thấy. Hai thửa ruộng cùng dựng trên cạnh $(3,0)$. Một thửa ngả tới $(0{,}5;\ 1)$, diện tích $3$. Thửa kia ngả tới $(1;\ 1{,}5)$, diện tích $4{,}5$. Bây giờ đặt mũi tên thứ hai nối vào đầu mũi tên thứ nhất. Thửa mới cao bằng hai thửa cũ cộng lại, nên diện tích là $7{,}5$.
+
+![Hình 2. Hai thửa ruộng trên cùng một cạnh. Nối đuôi nhau thì chiều cao cộng lại, diện tích cũng cộng lại.](figs/02-vi.svg)
+
+Điều thứ hai nói về thửa ruộng nằm giữa một bờ giậu và chính bờ giậu ấy. Chưa ai trồng được gì ở đó. Điều thứ ba trông hiển nhiên đến mức chẳng đáng viết lên bảng, nhưng bác đo đất đã có lần cần đến nó. Cách đếm bò của ông chủ cối xay theo rất đúng hai điều đầu. Không có điều nào quy định thế nào là $1$ thì chẳng ai bắt bẻ được ông.
+
+## Oliver viết hóa đơn
+
+Vụ thứ nhất tạm gác lại, vì có bác nông dân đang vội. Ruộng của bác có hai cạnh $(3,1)$ và $(1,2)$, tức là năm ô vuông, và bác vừa nới cho cả hai cạnh dài gấp đôi. Tiền thuê tính theo ô. Oliver vốn giỏi nhân đôi. Chưa ai nhờ, cậu đã viết xong hóa đơn mười ô, và bác nông dân cất nó vào túi nhanh lạ thường.
+
+![Hình 3. Cả hai cạnh dài gấp đôi, và thửa cũ xếp vừa bốn lần.](figs/03-vi.svg)
+
+Bác đo đất đếm được hai mươi. Điều luật thứ nhất mỗi lần chỉ cho động vào một cạnh. Nhân đôi cạnh thứ nhất, năm ô thành mười. Rồi nhân đôi cạnh thứ hai, mười thành hai mươi. Trong không gian có ba cạnh, nhân đôi cả ba thì thể tích gấp $2\times2\times2=8$ lần. Với $n$ cạnh thì gấp $2^n$ lần.
+
+Còn một cái bẫy cùng loại. Cộng hai ma trận tức là động vào cả hai cạnh cùng lúc, mà luật không hề nói gì về việc đó. Thử cộng hình vuông đơn vị vào mảnh ruộng, cột với cột. Hai cạnh thành $(4,1)$ và $(1,3)$, con số là $11$, trong khi $5+1$ chỉ có $6$. Người ta gọi bác nông dân để xin lại tờ hóa đơn. Bác đã đi mất rồi, bằng lối tắt.
+
+## Con mèo trên chồng thẻ
+
+Bác đo đất giữ danh thiếp của tất cả những người từng nhờ bác phân xử. Chúng xếp thành một chồng cao trên bàn, và Euclid ngủ trên đó, vì trong phòng không chỗ nào ấm hơn. Bác áp cây thước vào chồng thẻ rồi đẩy thật chậm. Các tấm thẻ trượt lên nhau, cả chồng ngả về phía đông, con mèo cũng đi theo mà không hề thức giấc.
+
+![Hình 4. Chồng thẻ trước và sau khi đẩy. Mặt trước vẫn rộng như cũ, cao như cũ, nên diện tích không đổi.](figs/04-vi.svg)
+
+Không tấm thẻ nào rộng ra hay dày lên, cũng không ai thêm tấm nào. Vậy mặt trước của chồng thẻ vẫn có diện tích như trước. Nói theo tấm bảng thì đẩy nghĩa là cộng thêm vài lần cạnh đáy $\mathbf u$ vào cạnh $\mathbf v$, và hai điều luật đầu cho biết chuyện gì xảy ra:
+
+$$\det(\mathbf u,\mathbf v+k\mathbf u)=\det(\mathbf u,\mathbf v)+k\det(\mathbf u,\mathbf u)=\det(\mathbf u,\mathbf v)$$
+
+Phần cuối là thửa ruộng giữa bờ giậu và chính bờ giậu ấy, nên chẳng đáng gì. Đẩy cạnh thứ hai của mảnh ruộng từ $(1,2)$ sang $(4,3)$, tức là $(1,2)+(3,1)$, con số là $3\times3-4\times1=5$, vẫn như cũ. Phải đẩy dọc theo cạnh kia, không chếch lên cũng không chếch xuống. Đẩy mà nhấc thẻ lên thì chiều cao khác đi, và diện tích cũng khác.
+
+::: {.verse}
+**Con mèo trên chồng thẻ**
+
+| Một chồng thẻ giấy xếp ngay,
+| Trên cao mèo ngủ giữa ngày ấm êm.
+| Thước đưa một cái thật mềm,
+| Chồng nghiêng, chẳng tấm nào thêm, chẳng gầy.
+| Mèo đi một quãng như bay,
+| Ngủ thêm giấc nữa, nào hay chuyện gì.
+| Tỉnh ra, mèo hỏi thầm thì:
+| "Nhà ta ai dám dời đi thế này?"
 :::
 
-Đồi không chạy như xe bò. Đồi chạy như cháo. Bạn có thể ngồi trên đó cả đời mà chẳng thấy gì, chỉ thỉnh thoảng lại có một cánh cổng bỗng không đóng được nữa.
+## Khi hai cạnh đổi chỗ
 
-Sáng thứ Ba, tất cả theo cô Gwen lên đồi, mang theo sợi xích. Bức tường vẫn ở chỗ xưa nay của nó, vì nó nằm trên đá. Hòn đá góc cũng vẫn ở chỗ xưa nay. Rồi họ nhìn lên dọc theo hàng rào, Oliver giơ bản vẽ cũ ra bên cạnh, và cậu nói: "Ôi."
+Tấm bảng không nói chuyện gì xảy ra nếu $\mathbf u$ và $\mathbf v$ đổi chỗ cho nhau. Alice hỏi có phải ai đó quên mất điều thứ tư không. Bác đo đất không đáp, chỉ đưa cho cô cây bút chì.
 
-Trên bản vẽ, hàng rào đi *một đông, hai bắc*. Đó là một hàng rào ngắn, dốc và biết điều. Còn hàng rào trên đồi thì ngả hẳn sang phải, cứ như nó muốn ngó sang thung lũng bên cạnh.
+Lấy thửa ruộng có cả hai cạnh đều là $\mathbf u+\mathbf v$. Theo điều thứ hai, con số của nó là $0$. Theo điều thứ nhất, ta được phép tách mỗi cạnh thành hai mũi tên, và một thửa thành bốn.
 
-"Xuân nào tôi cũng phải trồng thêm mấy bụi vào hàng rào ấy," bà Queenie nói chậm rãi. "Lúc nào cũng có chỗ hổng. Mẹ tôi bảo tại thỏ."
+![Hình 5. Thửa ruộng có hai cạnh trùng nhau, tách làm bốn. Cả bốn cộng lại bằng 0, trong đó hai thửa đã bằng 0 sẵn.](figs/05-vi.svg)
 
-Cô Gwen móc đầu dây xích vào bụi cây cuối cùng rồi đọc số ô. "Bốn đông," cô nói. "Ba bắc."
+Hai trong bốn thửa có hai cạnh trùng nhau, nên bằng $0$. Vậy hai thửa còn lại phải triệt tiêu nhau:
 
-![Hình 1. Thửa ruộng hôm thứ Ba. Đường chấm là hàng rào trên bản vẽ cũ. Những bụi màu nhạt là những bụi bà Queenie đã trồng vào chỗ hổng.](figs/1-hill.svg)
+$$\det(\mathbf v,\mathbf u)=-\det(\mathbf u,\mathbf v)$$
 
-## Vụ cá cược
+Không cần điều luật thứ tư. Dấu buộc phải đổi, nếu không thì hai điều luật đầu sẽ mâu thuẫn với nhau. Cũng vì thế mà bác đo đất chấp nhận cả số âm. Trên cạnh $(3,0)$, đặt một mũi tên đi lên rồi nối một mũi tên đi xuống: $(1,2)$ và $(1,-1)$. Hai mũi tên đưa ta tới $(2,1)$.
 
-Hàng rào cũ dài bốn mươi lăm bước. Hàng rào này đúng một trăm. Oliver bước đi bước lại hai lần để đếm.
+![Hình 6. Mũi tên thứ hai đi xuống. Thửa 3 ô nằm dưới đường đáy phải trừ đi: 6 − 3 = 3.](figs/06-vi.svg)
 
-"Dài hơn gấp đôi!" bà Queenie nói, và bà đứng thẳng lưng lên. "Mà toàn tay tôi trồng cả. Ông Gregory này, ai làm cho ruộng rộng ra thì người ấy phải được nửa to hơn chứ."
+Thửa lớn có $6$ ô, thửa ở dưới có $3$ ô, còn thửa ta cần chỉ có $3$. Cộng cho đúng thì thửa ở dưới phải tính là $-3$. Vậy dấu cho biết thửa ruộng nằm ở phía nào của $\mathbf u$. Ai không chịu dấu trừ thì phải bỏ luôn điều luật thứ nhất.
 
-"Rộng ra?" ông Gregory nói. "Nó *gầy* đi thì có. Bà nhìn xem. Trông như cái xúc xích. Tôi nhét ngỗng vào chỗ nào bây giờ?"
+## Không ai được chọn
 
-Cô Gwen nhìn hai anh em. "Thế nào?" cô nói. "Nó nuôi được nhiều ngỗng hơn trước, hay ít hơn?"
+Giờ đến câu hỏi của ông thợ bánh. Giả sử có một người giữ đúng ba điều luật. Ta không cần biết ông ta đo bằng cách nào. Cứ đưa cho ông ta mảnh ruộng có hai cạnh $(3,1)$ và $(1,2)$, rồi ta sẽ nói trước đáp số của ông ta.
 
-"Nhiều hơn ạ," Oliver đáp ngay. "Hàng rào dài hơn thì bên trong phải nhiều hơn. Không đúng thì cháu xin vác dây xích cả tuần."
+Gọi $\mathbf e_1$ là một bước sang đông, $\mathbf e_2$ là một bước lên bắc. Cạnh thứ nhất là $3\mathbf e_1+\mathbf e_2$, cạnh thứ hai là $\mathbf e_1+2\mathbf e_2$. Điều luật thứ nhất tách mảnh ruộng thành bốn phần.
 
-Sợi xích có bốn mươi mắt bằng đồng, và ngoài cô Gwen ra chưa ai từng xung phong vác nó.
+| Lấy từ cạnh thứ nhất | Lấy từ cạnh thứ hai | Phần | Con số |
+|---|---|---|---:|
+| $3$ bước đông | $1$ bước đông | $3\times1\times\det(\mathbf e_1,\mathbf e_1)$ | 0 |
+| $3$ bước đông | $2$ bước bắc | $3\times2\times\det(\mathbf e_1,\mathbf e_2)$ | 6 |
+| $1$ bước bắc | $1$ bước đông | $1\times1\times\det(\mathbf e_2,\mathbf e_1)$ | −1 |
+| $1$ bước bắc | $2$ bước bắc | $1\times2\times\det(\mathbf e_2,\mathbf e_2)$ | 0 |
+| **Mảnh ruộng** | | | **5** |
 
-"Được," Alice nói.
+Suốt phép tính ấy, không có chỗ nào ông ta được chọn. Thay bốn số bằng bốn chữ, cũng những bước đó cho ra $ad-bc$. Vậy hai người cùng giữ ba điều luật thì bao giờ cũng ra một con số. Công thức không phải là mẹo ai đó tình cờ nghĩ ra. Nó là thứ duy nhất mà tấm bảng cho phép.
 
-Cô không nói mình nghĩ *gì*, vì cô chưa chắc. Có thể nhiều hơn, có thể ít hơn, cũng có thể vẫn thế. Còn bạn nghĩ sao? Hai thửa ruộng ấy đang đợi bạn ở vòng đầu của trò chơi.
+Với ba cạnh hay ba mươi cạnh cũng vậy: ba điều luật chỉ chừa chỗ cho một con số. Còn con số ấy có tồn tại hay không lại là chuyện khác. Với hai cạnh thì có, vì $ad-bc$ giữ đúng cả ba điều. Với nhiều cạnh hơn, phải có người viết ra một công thức rồi kiểm tra, và truyện 7.4 sẽ làm việc đó.
 
-::: {.play #laws}
-![](figs/play-still.svg)
+Bây giờ thì vụ thứ nhất xử xong trong bốn phút.
 
-**Cá cược trên đồi.** Có hai thửa ruộng nằm cạnh nhau. Hãy nói thửa nào nhiều đất hơn, hoặc cả hai bằng nhau. Có sáu vòng, và vòng cuối dành cho người đã thắng tất cả các vòng trước. Chơi trên giấy thì một người vẽ hai thửa ruộng nghiêng lên giấy kẻ ô. Người kia phải cá trước khi ai đó bắt đầu đếm.
+| Người đo | Con số cho thửa ruộng | Phạm điều nào |
+|---|---:|---|
+| Ông thợ bánh, theo hàng rào | 10,8 | Thứ nhất. Nhân đôi một cạnh, ông được 17,1 chứ không phải 21,6 |
+| Ông thợ may, cạnh nhân cạnh | 7,07 | Thứ hai. Giữa bờ giậu và chính bờ giậu ấy, ông tìm ra 10 ô |
+| Ông chủ cối xay, theo bò | 2,5 | Thứ ba. Một ô vuông chỉ được nửa con bò |
+| Tấm bảng | 5 | Không phạm điều nào |
+
+Ông chủ cối xay gần đúng nhất. Con số nào giữ đúng hai điều đầu thì cũng là định thức nhân với một hệ số cố định, nên ông chỉ việc nhân số bò với hai. Ông thợ bánh và ông thợ may có đo thật, đo kỹ là khác, nhưng thứ họ đo không phải là đất. Tấm bảng có ích là ở chỗ ấy. Có ai mang đến một cách đo mới, không cần đem ra thử trên từng thửa ruộng. Chỉ cần hỏi nó có giữ đúng ba điều luật hay không.
+
+## Con đường đã đi
+
+![Hình 7. Bắt đầu từ ba điều luật. Những điều còn lại đều suy ra từ đó.](figs/07-vi.svg)
+
+Khi sân đã vắng, Alice chép tấm bảng vào sổ. Có vần thì dễ nhớ hơn:
+
+::: {.verse}
+**Tấm bảng ngoài sân**
+
+| Kéo một bờ gấp ba,
+| Ruộng cũng lên ba lần.
+| Chặt một bờ làm hai,
+| Cộng lại đủ hai phần.
+|
+| Hai bờ trùng làm một,
+| Ở giữa chẳng có gì.
+| Một ô vuông là một,
+| Không ai được bớt đi.
+|
+| Ba luật sinh luật khác:
+| Đẩy nghiêng, ruộng vẫn nguyên.
+| Hai bờ mà đổi chỗ,
+| Dấu trừ liền hiện lên.
+|
+| Ai theo đủ ba luật,
+| Đo trước hay đo sau,
+| Dẫu cãi nhau cả buổi
+| Cũng ra số như nhau.
 :::
 
-## Ba điều luật trong lều
-
-Ở đầu trên của thửa ruộng có một túp lều chỉ lớn hơn cái tủ áo một chút, ngày xưa Những Người Đo Đất Đầu Tiên cất cọc ở đó. Trời bắt đầu mưa, nên cả nhà chui vào, trừ lũ ngỗng. Mặt trong cánh cửa có khắc ba dòng.
-
-*Một cạnh thay đổi thì đất đổi theo.*
-
-*Hai cạnh mà là một thì không có đất.*
-
-*Ô vuông trong sổ là một.*
-
-"Đấy là luật của Những Người Đo Đất Đầu Tiên," cô Gwen nói. "Mọi thứ trên ngọn đồi này đều đo bằng ba điều ấy. Không có điều thứ tư."
-
-"Điều thứ ba thì dễ rồi," Oliver nói. "Một ô, một ngỗng. Điều thứ hai thì có trên thước. *Hai bờ chồng khít, ta câm.* Nếu bức tường và hàng rào chạy cùng một hướng thì ở giữa chẳng có gì." Cậu gí mũi vào dòng đầu tiên. "Nhưng dòng này thì có nói gì đâu. *Đổi theo.* Đổi theo thế nào ạ?"
-
-"Đổi cho công bằng," cô Gwen nói. "Nếu một cạnh dài gấp ba mà cạnh kia để nguyên, thì đất nhiều gấp ba. Còn nếu cháu đi dọc một cạnh làm hai chặng, hết mũi tên này đến mũi tên kia, thì cháu được hai thửa ruộng. Cháu cứ tính từng thửa một rồi cộng lại."
-
-"Nhưng chỉ một cạnh thôi ạ," Alice nói.
-
-"Một cạnh thôi. Trong lúc ấy, cạnh kia phải đứng yên."
-
-![Hình 2. Ba điều luật. Ở điều thứ nhất, một cạnh được ghép từ hai mũi tên. Hai thửa ruộng cộng lại bằng đúng thửa bên phải, vì hình tam giác mất đi ở dưới lại hiện ra ở trên.](figs/3-laws.svg)
-
-Mưa gõ lộp bộp trên mái lều. Bà Queenie lấy trong áo khoác ra một cái gói, bên trong là một ổ mứt mộc qua đóng bánh, màu cam, chắc nịch, đã cắt sẵn thành lát. Bà chia cho mỗi người một lát.
-
-Alice chưa ăn lát của mình. Cô đang nhìn mấy con số. *Bốn, ba.* Hàng rào cũ là *một, hai*. Từ cái này làm sao đi đến cái kia?
-
-"Anh Oliver," cô nói, "bốn bớt một là mấy?"
-
-"Ba."
-
-"Thế ba bớt hai?"
-
-"Một. Sao cơ?"
-
-"Ba, một," Alice nói. "Đấy là *bức tường*!"
-
-## Trượt thì không mất gì
-
-Cô lấy ngón tay ướt vẽ lên cánh cửa, để lát nữa nó tự biến mất.
-
-"Bây giờ hàng rào đi làm hai chặng," cô nói. "Chặng đầu là hàng rào cũ, đi đến chỗ ngày xưa nó hết. Từ đó nó đi tiếp đúng bằng một bức tường nữa. *Hàng rào cũ cộng bức tường.* Thế là mình có hai thửa ruộng, và mình cộng lại. Bức tường với hàng rào cũ."
-
-"Năm," ông Gregory nói.
-
-"Rồi bức tường với bức tường."
-
-Trong lều im đến nỗi nghe được cả tiếng ngỗng suy nghĩ.
-
-"Nhưng thế thì chẳng có gì," Oliver nói. "Điều thứ hai mà. Hai cạnh mà là một." Cậu nhìn Alice. "Năm với không. Vẫn là năm. Là *năm*, mà hàng rào thì dài một trăm bước!"
-
-"Ba nhân ba là chín," cô Gwen nói, "bốn nhân một là bốn. Chín bớt bốn. Tôi nói ngay cũng được, nhưng thế thì tiếc."
-
-"Vậy là chẳng ai làm cho nó rộng ra cả," ông Gregory nói, hài lòng.
-
-"Cũng chẳng ai làm cho nó gầy đi," bà Queenie nói.
-
-Oliver vẫn chưa thông hẳn. Một điều luật trên cửa là một chuyện, còn một hàng rào dài thêm năm mươi lăm bước lại là chuyện khác. Cậu nhìn ổ mứt trên lòng bà Queenie. Cậu áp bàn tay vào mặt bên của nó rồi đẩy.
-
-Các lát mứt trượt đi. Lát dưới cùng đứng yên, lát kế trên nhích đi một chút, lát trên nữa nhích xa hơn chút nữa, và ổ mứt nằm đó, ngả nghiêng y như hàng rào.
-
-"Nó đã làm *thế này* đây," cậu nói. "Ngọn đồi trượt đi, lát nọ trên lát kia, mà lúc nào cũng dọc theo bức tường. Mứt không nhiều hơn. Cũng không ít hơn. Chỉ có mép bên này là dài ra." Cậu lấy ngón cái đo. "Dài ra nhiều."
-
-"Từ sáng đến giờ đã có ai nấu thêm mứt đâu," bà Queenie nói, và đó là câu dễ thương nhất bà nói trong hai ngày nay.
-
-![Hình 3. Một ổ mứt mộc qua, trước và sau khi bị đẩy. Mép nghiêng bây giờ dài hơn.](figs/4-cheese.svg)
-
-![Hình 4. Thửa ruộng cũng làm đúng như thế. Dải nào cũng trượt dọc theo bức tường, dải trên trượt xa hơn dải dưới.](figs/2-slide.svg)
-
-"Thế nếu nó cứ trượt mãi thì sao ạ?" Alice hỏi. "Đến khi hàng rào dài cả dặm?"
-
-"Thì nó là một hàng rào rất dài," cô Gwen nói, "và năm con ngỗng xếp hàng một."
+Trên bàn chỉ còn một tờ giấy. Có một kho thóc do một ông không ưa góc vuông xây nên, và chủ kho muốn biết nó chứa được bao nhiêu thóc. Tách kho ra từng phần như đã tách mảnh ruộng thì được hai mươi bảy phần. Nhưng con mèo vừa được dời đi cả một quãng mà chồng giấy không hao tấm nào. Liệu có thể đẩy cho cái kho đứng thẳng lên không?
 
 ## Bí mật toán học
 
-Định thức nhận các cạnh của một thửa ruộng, hay của một cái hộp, rồi trả lại một con số. Ba điều luật trói chặt nó.
+> **Định thức theo ba điều luật.** Với mỗi $n$, có đúng một quy tắc gán cho mỗi ma trận $n\times n$ có các cột $\mathbf a_1,\dots,\mathbf a_n$ một số $\det(\mathbf a_1,\dots,\mathbf a_n)$ thỏa mãn ba điều:
+>
+> 1. Tuyến tính theo từng cột khi các cột khác giữ nguyên.
+> 2. Bằng $0$ nếu có hai cột bằng nhau.
+> 3. $\det I=1$.
+>
+> **Những điều suy ra.** Đổi chỗ hai cột thì định thức đổi dấu. Cộng vào một cột một bội của cột khác thì định thức không đổi. Có một cột bằng không thì định thức bằng $0$.
+>
+> **Những điều không suy ra được.** $\det(cA)=c^n\det A$, còn $\det(A+B)$ nói chung khác $\det A+\det B$.
 
-1. Nó **tuyến tính theo từng cạnh**, trong khi các cạnh khác đứng yên. Nhân một cạnh với $c$ thì con số được nhân với $c$. Nếu một cạnh là tổng của hai mũi tên thì con số là tổng của hai con số.
-2. Nếu có hai cạnh bằng nhau thì con số là 0.
-3. Các cạnh của ô vuông đơn vị, hay của khối lập phương đơn vị, cho số 1.
+Chữ $n$ là số cột, và $\mathbf a_1$ là cột thứ nhất. $I$ là ma trận đơn vị, các cột của nó là những bước đơn vị, chẳng hạn trong mặt phẳng là $(1,0)$ và $(0,1)$. Khung trên nói "có đúng một". Truyện này cho thấy với $n=2$ thì không thể có hai. Với $n$ lớn hơn, truyện 7.3 tìm ra con số ấy từng bước một, còn truyện 7.4 cho thấy nó tồn tại. Nhiều sách lấy việc đổi dấu khi đổi chỗ hai cột làm điều luật thứ hai. Với các số thông thường, hai cách nói ấy như nhau.
 
-Chỉ có đúng một cách gán cho mỗi ma trận vuông một con số sao cho cả ba điều luật đều đúng. Như vậy, ba điều luật không chỉ mô tả định thức. Chúng *chính là* định thức, và chúng cũng dùng được cho mười cạnh, khi chẳng ai còn vẽ nổi thửa ruộng.
+## Sổ tay của Alice
 
-Mọi chuyện hôm qua đều từ đây mà ra. Cái dấu thì sao? Hãy lấy cạnh $\mathbf{u}+\mathbf{v}$ hai lần. Theo điều thứ hai, kết quả là không, còn theo điều thứ nhất, ta được phép tách nó ra làm bốn:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Điều thứ nhất | Hai thửa nối đuôi nhau trên một cạnh | Tách thửa ruộng thành những phần dễ tính |
+| Điều thứ hai | Ruộng giữa bờ giậu và chính bờ giậu ấy | Nhận ra ngay định thức bằng 0 |
+| Điều thứ ba | Một ô là một, không phải nửa con bò | Quy định đơn vị |
+| Đẩy nghiêng | Chồng thẻ ngả sang một bên | Làm thửa ruộng đơn giản hơn mà giữ nguyên diện tích |
+| Đổi chỗ | Bốn phần cộng lại bằng 0 | Biết khi nào dấu phải đổi |
+| Chỉ một con số | Bốn người láng giềng, một tấm bảng | Xét một cách đo mới mà không phải thử trên mọi thửa ruộng |
 
-$$0=\det(\mathbf{u}+\mathbf{v},\mathbf{u}+\mathbf{v})=\underbrace{\det(\mathbf{u},\mathbf{u})}_{0}+\det(\mathbf{u},\mathbf{v})+\det(\mathbf{v},\mathbf{u})+\underbrace{\det(\mathbf{v},\mathbf{v})}_{0}$$
+## Thử nghĩ xem
 
-Hai số ở giữa phải khử nhau, vậy $\det(\mathbf{v},\mathbf{u})=-\det(\mathbf{u},\mathbf{v})$. Dấu trừ của bà Queenie đã nằm sẵn trong luật từ đầu. Còn đây là điều Alice tìm ra trong lều:
+1. Tính định thức của ma trận có hai cột $(0,2)$ và $(3,0)$. Chỉ dùng ba điều luật và những điều suy ra từ đó.
+2. Bác đo đất đẩy mảnh vườn mười lần dọc theo cạnh thứ nhất. Cạnh thứ hai thành $(1,2)+10\,(3,1)=(31,12)$, dài tới $33{,}2$ đơn vị. Trước kia vườn cần năm bao hạt, bây giờ cần mấy bao?
+3. Một căn phòng có ba cạnh, cạnh thứ ba bằng tổng hai cạnh kia. Thể tích của nó là bao nhiêu, vì sao?
 
-$$\det(\mathbf{u},\,\mathbf{v}+k\,\mathbf{u})=\det(\mathbf{u},\mathbf{v})+k\det(\mathbf{u},\mathbf{u})=\det(\mathbf{u},\mathbf{v})$$
-
-| Chuyện xảy ra với các cạnh | Chuyện xảy ra với con số |
-|---|---|
-| Một cạnh được nhân với $c$ | Nó được nhân với $c$ |
-| Hai cạnh đổi chỗ cho nhau | Nó đổi dấu |
-| Cộng một bội của cạnh này vào cạnh khác | Không có gì |
-| Cả $n$ cạnh đều được nhân với $c$ | Nó được nhân với $c^n$ |
-
-Hãy dừng lại ở dòng cuối một chút. Nếu cả hai cạnh của thửa ruộng cùng dài gấp đôi thì đất không gấp đôi. Đất gấp bốn, vì điều luật thứ nhất đã được dùng hai lần.
-
-## Thử tại nhà: tòa tháp đồng xu
-
-Xếp chồng khoảng mười lăm đồng xu giống nhau, hoặc bánh quy, hoặc miếng lót cốc. Áp thước vào chồng xu và đo mép của nó. Giờ lấy thước đẩy cho chồng xu nghiêng đi thành một đường thẳng, nhưng đừng để nó đổ. Đo lại mép, dọc theo đường dốc.
-
-Mép dài ra. Chồng xu vẫn cao như trước, và vẫn có chừng ấy đồng. Chẳng ai tựa vào chồng xu mà có thêm được đồng thứ mười sáu, dù đã có người thử làm thế với ruộng đất. Một trong số họ đang nằm trong ngăn kéo phía dưới.
-
-## Câu đố
-
-1. Ngọn đồi trượt tiếp năm trăm năm nữa. Cuối cùng, hàng rào bằng hàng rào cũ cộng với *mười* lần bức tường. Cô Gwen sẽ đọc được hai số nào trên dây xích, hàng rào dài chừng bao nhiêu ô, và thửa ruộng nuôi được mấy con ngỗng?
-2. Một người hàng xóm giàu có làm lại y thửa ruộng cũ. Nhưng ông cho xây tường dài gấp đôi, và trồng hàng rào dài gấp ba. Ông nuôi được mấy con ngỗng?
-3. Oliver nói: "Thế thì anh cộng được cả ruộng với ruộng! Ô vuông trong sổ là một, ruộng của mình là năm. Cộng tường với tường, cộng hàng rào với hàng rào, anh được sáu." Cậu nói có đúng không?
-
-::: answers
-**1.** Mười bức tường là $(30,10)$, thêm hàng rào cũ nữa là $(31,12)$. Hàng rào dài khoảng 33 ô, tức là hơn 660 bước. Thửa ruộng nuôi được năm con ngỗng, con nọ sau con kia. **2.** Hai nhân ba nhân năm là ba mươi. Mỗi cạnh được tính riêng. **3.** Không. Bây giờ hai cạnh là $(4,1)$ và $(1,3)$, và ta được $4\cdot 3-1\cdot 1=11$. Điều luật thứ nhất chỉ cho phép mỗi lần tách một cạnh, trong khi cạnh kia đứng yên.
+::: {.answers}
+**Lời giải.** 1. Hai cột là $2\mathbf e_2$ và $3\mathbf e_1$. Điều thứ nhất cho đưa thừa số $2\times3=6$ ra ngoài. Còn lại $\det(\mathbf e_2,\mathbf e_1)=-1$, vì hai bước đơn vị đã đổi chỗ. Đáp số là $-6$. 2. Vẫn năm bao. Cạnh thì dài ra, nhưng mảnh vườn cũng mỏng đi, và mỗi lần đẩy dọc theo cạnh thứ nhất đều giữ nguyên diện tích. 3. Bằng $0$. Theo điều thứ nhất, $\det(\mathbf u,\mathbf v,\mathbf u+\mathbf v)=\det(\mathbf u,\mathbf v,\mathbf u)+\det(\mathbf u,\mathbf v,\mathbf v)$, mà phần nào cũng có hai cạnh trùng nhau. Cạnh thứ ba nằm ngay trên nền, nên căn phòng không có chiều cao.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không có ngọn đồi nào trượt gọn gàng đến mức dải nào cũng đi xa hơn dải bên dưới một chút mà chẳng rách chỗ nào. Sườn đồi thật thì phồng lên, nứt ra và mang cây cối đi trong tư thế xiêu vẹo. Trên những cánh đồng cạnh chỗ đất trượt, người ta gặp cả hàng rào bị kéo dài lẫn những chỗ hổng. Nó trượt đúng bằng một bức tường là nó tử tế đấy, chứ không thì trong bài tính đã có phân số. Năm con ngỗng thì cũng chẳng bận tâm. Và Những Người Đo Đất Đầu Tiên đã không tìm ra ba điều luật trên một ngọn đồi. Từ những bảng số đầu tiên đến bản danh sách ngắn ngủi này, người ta mất chừng hai trăm năm.
+**Chia đất theo hàng rào.** Khoảng 1.500 năm trước, triết gia Proclus viết một cuốn sách bình chú Euclid. Ông nhận xét rằng có người đánh giá thành phố lớn hay nhỏ bằng độ dài tường thành. Ông còn kể về những người cùng thời sống chung và chia nhau ruộng đất. Có kẻ nhường cho bạn mảnh đất có chu vi dài hơn, còn mình giữ mảnh có diện tích lớn hơn. Thế mà họ còn được khen là thật thà. Ông thợ bánh trong sân cũng đo theo kiểu ấy. Chu vi dài hơn không có nghĩa là nhiều đất hơn.
 
-## Trên bến tàu
-
-Đã cá là phải chịu. Sợi xích nặng bằng một con chó nhỏ, và nó kêu loảng xoảng theo từng bước chân, suốt quãng đường xuống bến cảng.
-
-"Rồi nó sẽ nhẹ dần," Alice nói. "Anh chỉ phải vác đến thứ Bảy thôi mà."
-
-::: verse
-| Đẩy nghiêng ổ mứt mà xem,
-| bờ dài thêm đấy, chẳng thêm lát nào.
-| Hàng rào cứ chạy ra sao,
-| năm con ngỗng vẫn đứng vào vừa in.
-:::
-
-"Anh muốn biết một chuyện," Oliver nói, và cậu chuyển sợi xích sang vai kia. "Cái lều to to ở trên ấy là cái gì? Cái trông như vừa có ai ngồi lên ấy."
-
-"Đấy là nhà kho," Alice nói. "Cũng của hai người, mỗi người một nửa. Bà Queenie chứa cỏ khô trong đó cho ngỗng của ông Gregory, còn ngỗng của ông Gregory thì ngủ trên cỏ."
-
-"Nó có được ghi vào giấy tờ không?"
-
-Hai anh em dừng lại. Họ ngoái nhìn lên đồi. Trong chút nắng cuối ngày, nhà kho đứng ở góc trên của thửa ruộng. Nó nghiêng sang đông, nó nghiêng sang bắc, và không hiểu sao nó còn nghiêng cả lên dốc.
-
-"Cô Gwen sẽ muốn biết trong ấy chứa được bao nhiêu," Alice nói.
-
-"Vẽ cái hộp quanh *cái đó* kiểu gì đây?" Oliver nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Rào dài hơn mà đất ít hơn**
-
-Proclus dạy học ở Athens vào thế kỷ thứ năm. Trong sách của mình về Euclid, ông viết rằng nhiều người đoán một mảnh đất to hay nhỏ theo độ dài đường đi quanh nó. Ông biết có những người cùng thời, chung đất với người khác, đã lợi dụng điều ấy. Họ nhường cho bạn mình những mảnh có bờ dài hơn, và giữ lại những mảnh nhiều đất hơn. Thế là họ được phần hoa lợi lớn hơn, lại còn được tiếng là rộng rãi. Mệnh đề của Euclid mà ông kể chuyện này bên cạnh nói rằng hai thửa ruộng nghiêng có chung đáy và cao bằng nhau thì rộng bằng nhau.
-
-*Nguồn: T. L. Heath, "The Thirteen Books of Euclid's Elements", tập 1, chú giải các mệnh đề I.35 đến I.37.*
-:::
-
-::: card
-**Có thật đấy · Ngọn đồi chưa chịu dừng**
-
-Gần Lake City ở bang Colorado, khoảng 800 hoặc 900 năm trước, một sườn đồi đổ xuống và chặn ngang một con sông. Cái hồ phía sau nó đến nay vẫn còn, tên là hồ San Cristobal. Một phần của khối đất trượt Slumgullion chưa bao giờ nằm yên. Người đo đất cắm mốc lên đó và năm này qua năm khác quay lại xem. Từ 1958 đến 1968, ở chỗ hẹp nhất, mặt đất đi được khoảng sáu mét mỗi năm, ở giữa nhanh nhất và ở hai mép chậm hơn. Đầu dưới của nó là một mặt dốc cao 40 mét, mỗi năm tiến lên khoảng một mét.
-
-*Nguồn: "The Slumgullion Earth Flow: A Large-Scale Natural Laboratory", U.S. Geological Survey Bulletin 2130, chương 1 và 7.*
-:::
-
-::: links
-**Truyện sau:** 7.3, *Đo đất bằng cách làm cho nó đơn giản*, nơi Alice tìm ra gấp đôi chỗ cỏ khô có thật.
-
-**Quay lại:** 1.4, *Người kéo xe vô ích*. Ở đó, đẩy ngang thì không sinh công. Ở đây, đẩy ngang thì không sinh đất.
-
-**Bưu thiếp từ ga F1** (Vương quốc Vì Sao): *"Alice thân mến, ba điều luật và không có điều thứ tư, chúng tôi thích thế. Luật của chúng tôi cũng khắc trên cửa. Ai hỏi lý do đằng sau luật thì chúng tôi mời ra cửa sau. Edmund & Sons, chi nhánh Vương Quốc Vì Sao."*
-
-**Bưu thiếp từ ga S5** (Tiệm bánh ngọt): *"Oliver thân mến, vâng, được phép đẩy bánh trước khi cắt. Không, bánh không vì thế mà nhiều hơn. Chúng tôi đã phải treo biển. Edmund & Sons, chi nhánh Bánh Ngọt."*
-
-**Trong Math3 Handbook:** A1, mục 7.2, định nghĩa `def:determinant`, mệnh đề `prop:axiom-consequences` và định lý `thm:det-unique`. Chỗ nhầm trong câu đố 3 là `pit:det-sum`, còn chỗ nhầm về cả hai cạnh là `pit:det-scalar`.
-:::
+*Nguồn: T. L. Heath, "The Thirteen Books of Euclid's Elements", tập 1, chú thích cho Mệnh đề I.37, trang 332 và 333.*
