@@ -1,54 +1,58 @@
-"""Every number of A1 2.2 that a reader can check. The three sorts are sugar, salt and coffee, in kilograms."""
+"""The numbers of A1 2.2: three notes, the staircase, two subtractions at the same moment, and another delivery."""
 from fractions import Fraction as F
-from itertools import permutations
 
-NOTES = ((1, 1, 1, 12), (2, 1, 1, 17), (1, 2, 3, 23))
-SACKS = (5, 3, 4)
-
-
-def less(a, b, k=1, m=1):
-    """m times the note a without k times the note b, square by square."""
-    return tuple(m * p - k * q for p, q in zip(a, b, strict=True))
+NOTES = [[1, 1, 1, 12], [2, 1, 1, 17], [1, 2, 3, 23]]
+OTHER = [[1, 1, 1, 12], [1, 1, 2, 16], [1, 2, 3, 23]]
+WEIGHTS = (5, 3, 4)  # ginger, pepper, coffee
 
 
-def fits(notes, x):
-    return all(sum(p * q for p, q in zip(n, x, strict=False)) == n[-1] for n in notes)
+def add(rows, i, k, j):
+    """Row i becomes row i + k times row j."""
+    new = [list(r) for r in rows]
+    new[i] = [a + k * b for a, b in zip(rows[i], rows[j], strict=True)]
+    return new
 
 
-def solve(notes):
-    """Elimination and the way back, with exact fractions."""
-    a, n = [[F(v) for v in r] for r in notes], len(notes)
-    for i in range(n):
-        p = next(r for r in range(i, n) if a[r][i])
-        a[i], a[p] = a[p], a[i]
-        for r in range(i + 1, n):
-            a[r] = less(a[r], a[i], a[r][i] / a[i][i])
-    x = [F(0)] * n
-    for i in reversed(range(n)):
-        x[i] = (a[i][n] - sum(a[i][j] * x[j] for j in range(i + 1, n))) / a[i][i]
-    return tuple(x)
+def fits(rows, x=WEIGHTS):
+    return all(sum(a * b for a, b in zip(r, x, strict=False)) == r[-1] for r in rows)
 
 
-assert fits(NOTES, SACKS) and solve(NOTES) == SACKS
-assert less(NOTES[1], NOTES[0]) == (1, 0, 0, 5)               # Oliver covers what stands in both notes
-two = [(b, c, s - a * 5) for a, b, c, s in NOTES]             # sugar goes home and takes its five kilograms along
-assert two == [(1, 1, 7), (1, 1, 7), (2, 3, 18)]
-assert less(two[2], two[0], 2) == (0, 1, 4) and 7 - 4 == 3
-assert less(two[2], two[0]) == (1, 2, 11)                     # once is not enough: nobody goes home
+def stairs(rows):
+    """All tables on the way to the triangle. There is no swap: each pivot must be different from 0."""
+    steps = [rows]
+    for j in range(len(rows)):
+        for i in range(j + 1, len(rows)):
+            if steps[-1][i][j]:
+                steps.append(add(steps[-1], i, -F(steps[-1][i][j], steps[-1][j][j]), j))
+    return steps
 
-second = less(NOTES[0], NOTES[1], 1, 2)                       # the staircase of the secret
-third = less(NOTES[2], NOTES[0])
-assert second == (0, 1, 1, 7) and third == (0, 1, 2, 11) and less(third, second) == (0, 0, 1, 4)
-assert all(solve(p) == SACKS for p in permutations(NOTES))
 
-assert solve(((1, 1, 1, 9), (1, 2, 1, 13), (1, 1, 3, 15))) == (2, 4, 3)     # puzzle 1
-assert solve(((1, 2, 12), (2, 3, 21))) == (6, 3)                            # puzzle 2
-assert solve(((1, 1, 0, 8), (0, 1, 1, 7), (1, 0, 1, 9))) == SACKS           # puzzle 3
-assert solve(((1, 1, 1, 12), (2, 1, 1, 16), (1, 2, 1, 17))) == (4, 5, 3)    # the envelopes
+STEPS = stairs(NOTES)
 
-# the three cases of the play: k times the first note away from m times the second
-assert solve(((1, 1, 7), (2, 3, 18))) == (3, 4)
-assert solve(((1, 2, 13), (3, 4, 31))) == (5, 4)
-assert solve(((2, 3, 21), (3, 2, 19))) == (3, 5)
-assert less((3, 2, 19), (2, 3, 21), 3, 2) == (0, -5, -25)
-assert solve(((3, 2, 1, 39), (2, 3, 1, 34), (1, 2, 3, 26))) == (F(37, 4), F(17, 4), F(11, 4))    # the card
+if __name__ == '__main__':
+    assert fits(NOTES)
+    # the lucky trick: the pepper and the coffee are in both notes
+    assert add(NOTES, 1, -1, 0)[1] == [1, 0, 0, 5]
+    assert add(NOTES, 2, -1, 0)[2] == [0, 1, 2, 11]
+    # the staircase
+    assert STEPS[1][1] == [0, -1, -1, -7] and STEPS[2][2] == [0, 1, 2, 11] and STEPS[3][2] == [0, 0, 1, 4]
+    assert len(STEPS) == 4 and all(fits(s) for s in STEPS)
+    # from the bottom to the top: coffee, pepper, ginger
+    z = 4
+    y = (-7 + z) / -1
+    x = 12 - y - z
+    assert (x, y, z) == WEIGHTS
+    # the check in the first notes
+    assert (5 + 3 + 4, 2 * 5 + 3 + 4, 5 + 2 * 3 + 3 * 4) == (12, 17, 23)
+    # two subtractions at the same moment: two notes that say the same thing
+    one, two = add(NOTES, 0, -1, 1)[0], add(NOTES, 1, -1, 0)[1]
+    assert one == [-1, 0, 0, -5] and two == [1, 0, 0, 5] and [-a for a in one] == two
+    assert fits([one, two, NOTES[2]], (5, 9, 0)) and not fits(NOTES, (5, 9, 0))
+    # the other delivery: a zero in the place of the second pivot
+    late = add(add(OTHER, 1, -1, 0), 2, -1, 0)
+    assert late == [[1, 1, 1, 12], [0, 0, 1, 4], [0, 1, 2, 11]] and fits(late)
+    # the multiplier when the pivot is 2 and the number below it is 3
+    assert add([[2, 4, 10], [3, 1, 9]], 1, -F(3, 2), 0)[1] == [0, -5, -6]
+    # think about it: x + y = 7 and 3x + y = 15; and the notes 2x + y = 11, 4x + y = 17
+    assert add([[1, 1, 7], [3, 1, 15]], 1, -3, 0)[1] == [0, -2, -6] and fits([[1, 1, 7], [3, 1, 15]], (4, 3))
+    print('ok')

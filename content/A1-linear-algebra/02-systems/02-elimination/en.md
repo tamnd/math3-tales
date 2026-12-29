@@ -1,206 +1,200 @@
 ---
 title: The Detective Who Liked to Eliminate
+form: 2
 ---
 
-::: sofar
-**The story so far.** The rain has washed the ink out of Edmund's price book, and since Saturday night his scales do not give the same answer twice. He has only the notes from the goods station, and on Saturday at noon is the market. Alice and Oliver have found two ways to read such notes. Now an inspector has come with the evening train. He has a sealed box, a detective novel and a complaint.
+On the day Oliver became a detective, he arrested a sack of ginger. He tied a string round its neck, sat it on a chair and turned the lamp on it, for he had read somewhere that this was how one learned the truth. The ginger said nothing. Oliver wrote in his notebook that this was suspicious.
+
+The trouble had begun with the second slip in the shop of Mr Edmund. It spoke of three kinds of goods, and the weight of one sack was unknown for each of them. There were three weighings.
+
+| Note | On the scales | Weight |
+|---|---|---:|
+| 1 | 1 ginger, 1 pepper, 1 coffee | 12 kg |
+| 2 | 2 ginger, 1 pepper, 1 coffee | 17 kg |
+| 3 | 1 ginger, 2 pepper, 3 coffee | 23 kg |
+
+"Three witnesses," said Oliver, "and every one of them saw the suspects only in company."
+
+He was right about that. No note tells us the weight of one sack alone. How can we get a single sack out of its company, without a drawing and without luck?
+
+![Figure 1. The three notes. G is ginger, P is pepper, and C is coffee.](figs/01-en.svg)
+
+## Round and round
+
+Let $x$, $y$ and $z$ be the kilograms of one sack of ginger, pepper and coffee. Oliver asked the ginger first. According to note 1, the ginger weighs what is left of $12$ when pepper and coffee have gone:
+
+$$x=12-y-z.$$
+
+So he had to know the pepper. He asked the pepper, and looked at note 1 again, and learned that the pepper weighs $12-x-z$. He put this into his line for the ginger:
+
+$$x=12-(12-x-z)-z=x.$$
+
+The ginger weighs as much as the ginger. Oliver underlined it twice before he noticed that he had known it at breakfast. He had put note 1 into note 1, and a witness who is asked the same thing twice only repeats himself. Something new can come only from comparing two *different* notes.
+
+::: {.verse}
+**The Ginger Under the Lamp**
+
+| "What do you weigh?" he asked the sack.
+|     It gave no sign, it made no sound.
+| He wrote: *It will not answer back.*
+|     And walked around it, round and round.
+|
+| "The pepper knows!" The pepper said:
+|     "I weigh what ginger leaves for me."
+| The ginger shook its knotted head:
+|     "Go, ask the pepper. Ask all three."
+|
+| So round it went from ten to two,
+|     From sack to sack, from chair to chair,
+| Till all he knew was what he knew
+|     Before he put the ginger there.
 :::
 
-On Tuesday morning the inspector arrested the weights.
+## The same company goes away
 
-There were eleven of them, all of iron, from the big ten to the small one that is always missing and always under the counter. He put them into a sack one by one, tied it with a cord, dripped red wax on the knot and pressed his thumb into the wax.
+Alice laid note 1 below note 2. She crossed out one pepper on both, then one coffee on both, and then one ginger on both. Nothing was left of note 1. On note 2 one single sack of ginger was still standing there.
 
-"Evidence," he said. He had a quiet voice, and he said everything as if it were already written down. His name was Percy. He was the inspector of weights and measures for the whole valley, and for eleven villages behind it.
+![Figure 2. Note 2 without note 1. What is on both notes is crossed out, and only one sack of ginger is left over.](figs/02-en.svg)
 
-"But then I can't weigh anything!" cried Edmund.
+The last ginger had the pepper and the coffee for company. The same company is on note 1, and it weighs the same there, although nobody knows how much. If we take note 1 away from note 2, on the left side and on the right side, the company goes away and one ginger is left: $17-12=5$ kilograms.
 
-"From what I hear," said Percy, "you couldn't before."
+This is allowed because a true equation says that its two sides are equal. If we take equal amounts away from equal amounts, equal amounts are left. To make an unknown disappear in this way is called **elimination**.
 
-## Everybody in one room
+But here we were lucky. Ginger was the only difference between the two notes. If Alice takes note 1 away from note 3, the ginger goes, but one pepper and two coffees stay, and they weigh $23-12=11$ kilograms together. No sack is alone. Luck will not help us with a hundred notes, so we need a plan that works each time.
 
-Edmund had not slept. In the night he had worked his way through most of the slips on the nail, two by two, with Oliver's streets and with Alice's arrows, and he was very proud. Then he had come to three slips that belonged together. They spoke of sugar, salt and coffee, and that was one sort too many. For the third sort the drawing needed a third direction. It came straight out of the wall, and he had hit his nose on it.
+## The table with a line in it
 
-*1 sugar, 1 salt, 1 coffee. Together 12 kilograms.*
+The plan needs a clean sheet. Alice left out the words and the letters, and she kept each unknown in its own column. Behind a line she put what the scales had shown. This table is called the **augmented matrix**, which only means "the matrix with one more column".
 
-*2 sugar, 1 salt, 1 coffee. Together 17 kilograms.*
+![Figure 3. The augmented matrix of the three notes. Each row is a note, and the last column is the weight on the scales.](figs/03-en.svg)
 
-*1 sugar, 2 salt, 3 coffee. Together 23 kilograms.*
+The last column must take part in everything that we do. Whoever takes three sacks from the left pan and forgets the right pan has a false note.
 
-"Three suspects," said Percy, "and three witnesses who saw them only in company." One could hear that he liked it. He sat down on a crate, put his novel on the lowest sack beside him and turned up the lamp. "In the last chapter the detective calls everybody into one room. So let us do that. Sugar! What do you weigh?"
+Now the plan. Row 1 has the task of removing $x$ from all the rows below it. In row 2 stands a $2$ in front of $x$, and in row 1 stands a $1$. So we take away row 1 two times. Such a number, here the $2$, is called the **multiplier**. In row 3 stands a $1$, so there we take away row 1 one time.
 
-The sugar said nothing. It was a sack.
+| | ginger | pepper | coffee | weight |
+|---|---:|---:|---:|---:|
+| Row 2 | 2 | 1 | 1 | 17 |
+| 2 times row 1 | 2 | 2 | 2 | 24 |
+| New row 2 | 0 | −1 | −1 | −7 |
 
-"It's what is left of the twelve when the salt and the coffee have gone," said Alice, because somebody had to answer.
+A sack of minus one pepper cannot be bought in any shop, not even in this one. But the new note is still a true sentence. We took away one pepper and one coffee more than there were, and together they weigh $7$ kilograms. That is all it says.
 
-"Good. And the salt?"
+Row 1 is finished, and nobody touches it again. Row 2 now does the same work for $y$. Below its $-1$ stands a $1$, so we add row 2 to row 3, and the $y$ disappears there too.
 
-"What's left of the twelve when the sugar and the coffee have gone."
+![Figure 4. Three steps to the triangle. The dark number is the one that removes the numbers below it.](figs/04-en.svg)
 
-"And the sugar, again?"
+The number that does the removing in its column is called the **pivot**, after the pin on which a pair of scales turns. The pivots here are $1$, $-1$ and $1$. The multiplier is always the number that we want to remove, divided by the pivot. With a pivot $2$ and a $3$ below it, we take away the row of the pivot $\tfrac32$ times.
 
-"What's left when... no, wait." Alice wrote it down. In the place of the salt she put what she had just said about the salt, and in the end there stood on her paper: *twelve is twelve*.
+## Down the stairs and up again
 
-"That is true," said Percy. "But I knew it before."
+What remains has the shape of a staircase, with only zeros below the steps. Read the last row: $0x+0y+1z=4$. The coffee stands alone at last. It weighs $4$ kilograms.
 
-They began again with the coffee, and then with the salt. Each sack spoke of the two others, and each question ran once round the room and came back to the chair where it had started. After half an hour the lamp was hot, and nobody was guilty.
+Now we go up. The second row says $-y-z=-7$. We know $z$, so $-y=-3$, and the pepper weighs $3$ kilograms. The first row says $x+y+z=12$, so the ginger weighs $12-3-4=5$ kilograms. This way back is called **back substitution**. At each step only one unknown is still missing, because the rows below have already given us all the others.
 
-![Figure 1. Everybody in one room. The suspects do not deny anything.](figs/1-room.svg)
+![Figure 5. Back substitution, from the bottom to the top. Each answer is put into the row above.](figs/05-en.svg)
 
-"All three witnesses tell the truth," said Percy. "That is the worst thing about them. In a novel there is always one who lies, and then one has something to hold on to."
+Oliver was not satisfied. In his opinion, a case without a confession was not closed. So they asked the witnesses one last time, and they asked the *first* notes, not the changed ones:
 
-He reached for his book. It lay open on the sack, but not at page ninety. It had turned to page ninety-four.
+$$5+3+4=12,\qquad 2\cdot5+3+4=17,\qquad 5+2\cdot3+3\cdot4=23.$$
 
-"Who has read on?" he asked sharply.
+This check costs almost nothing, and it finds a mistake in the calculation. It does not find a mistake of the scales. If Mr Edmund wrote $23$ where the scales showed $24$, all our work fits perfectly with a wrong note.
 
-Nobody had. He turned back without looking, with his hand over the text, and laid a coffee spoon across the page.
+## Two at the same moment
 
-## Two fingers
+Oliver untied the ginger, which was now cleared of all suspicion, and offered to make the method faster. Two people can subtract at the same moment! Alice took note 1 away from note 2, and he took note 2 away from note 1. Both worked from the old notes, and both finished in the time that one of them would have needed. They laid their results on the counter.
 
-Oliver had not listened for some time. He does not like it when a question goes round in a circle, because he is always the first to be back. He was looking at the slips, and because he was bored he laid one finger on each slip, on the coffee. Then he moved both of them to the salt.
+![Figure 6. Two subtractions at the same moment. The two new notes say the same thing, and one witness is lost.](figs/06-en.svg)
 
-"They were both there," he said.
+Alice had: one ginger weighs $5$. Oliver had: minus one ginger weighs minus $5$. The pepper and the coffee had disappeared from both notes. The professor looked over their shoulders and asked them how heavy the pepper was.
 
-"Who?" asked Percy.
+They searched for a long time. Two witnesses had copied from each other, and what the notes had said about the sum of pepper and coffee was gone for good. Now a pepper of $9$ kilograms and a coffee of $0$ would fit all three notes on the counter, although it does not fit the old note 1. So we do one step at a time, and each step uses the rows as they are *now*. The row that we subtract stays in the table unchanged. It keeps what it knew.
 
-"The salt and the coffee. One salt and one coffee on the first note, and one salt and one coffee on the second. It's the same people on both evenings. There's only one more sugar." He covered the salt and the coffee on both slips with his hands. What was left of the first one was a sugar, and of the second one two sugars. "And it's five kilograms more. They couldn't have done it. They were there both times!"
+## A zero in the wrong place
 
-Percy put down his pencil.
+The next slip looked just like this one, but its second weighing had $1$ ginger, $1$ pepper and $2$ coffees, and $16$ kilograms. Alice removed the ginger from rows 2 and 3, and then she stopped. Row 2 should now remove the pepper from row 3, and it had no pepper at all. There was a $0$ in the place of the pivot.
 
-![Figure 2. The first note and the second one. Whoever stands on both of them has nothing to do with the difference.](figs/2-twice.svg)
+A zero cannot remove anything. We may take it away once or a thousand times, and the number below stays as it was. But row 3 has a pepper. The order of the notes on the counter means nothing, so Alice let the two rows change places. After this **row swap**, the triangle was ready.
 
-"Seventeen without twelve," said Alice. "The sugar weighs five!"
+![Figure 7. A zero in the place of the pivot. The two lower rows change places.](figs/07-en.svg)
 
-"Then it can go home," said Oliver, and he carried the sugar out of the lamplight and put it down behind the counter. It was heavy, and he found that five was about right. "And it takes its five kilograms along, from every note it was on."
+What if there is no row below with a number other than zero in this column? Then no swap helps, and we do not get a single answer. What happens in that case is a tale of its own, and it is told in 2.4.
 
-Alice crossed it out. The first note had only a salt and a coffee left, and seven kilograms. The second note had two sugars to lose, which makes ten, and there were a salt and a coffee and seven kilograms again. So the first two notes now said the same thing, and one of them could go home too. The third note had two salts and three coffees left, and eighteen kilograms.
+| Trouble | What to do | Why |
+|---|---|---|
+| The pivot is not $1$ | Divide by the pivot to get the multiplier | Then the two numbers cancel exactly |
+| The pivot is $0$ | Swap with a row below | A zero removes nothing |
+| Only zeros below, too | Stop, and read 2.4 | There is no single answer |
+| Two steps change each other's rows | Do them one after the other | Else one note is lost |
 
-$$\begin{array}{r}\text{salt}+\text{coffee}=7\phantom{0}\\2\,\text{salt}+3\,\text{coffee}=18\end{array}$$
+This plan does not ask how many sacks there are. With five kinds of goods the staircase has five steps, and with a hundred kinds it has a hundred. That is why people gave it to machines. An engineer who wants to know the forces in the beams of a bridge writes one equation for each joint, and a computer builds the staircase.
 
-"Two suspects," said Percy. "It is the same story, but the book is thinner."
+![Figure 8. The staircase for five unknowns. The dots are any numbers, the dark cells are pivots, and below them are only zeros.](figs/08-en.svg)
 
-"Now I cover them again," said Oliver, and he took the short note away from the long one. He took away one salt and one coffee and seven kilograms. But then there remained a salt and two coffees, and eleven kilograms. Nobody had gone home.
+## The road so far
 
-The trick had worked because the two notes were nearly alike. These were not. Is the trick finished then, or can you do something to the short note first? Try it before you read on.
+![Figure 9. The road from the notes to the checked answer.](figs/09-en.svg)
 
-::: {.play #two-notes}
-![](figs/play-still.svg)
+The ginger went back to its shelf. It never spoke about the matter.
 
-**Send one of them home.** Two notes, two sorts. With the sliders you choose how many times you take the second note, and how many times you take the first note away from it. As soon as one sort has gone, the other one stands alone in the light, and you know its weight. A hollow sack is one that you have taken away although it was not there. On paper, play with buttons of two colours, and write the weight beside each row.
+::: {.verse}
+**The Rule of the Stairs**
+
+| Take from each note, on left and right,
+| The same amount, and it stays right.
+| The top note clears the first sack out,
+| The next one turns the next about,
+| And so you go from stair to stair
+| Till one last sack is sitting there.
+| Then up you climb, and, one by one,
+| You name the rest, and you are done.
+| But ask the *first* notes, old and plain,
+| If what you found fits them again.
 :::
 
-Oliver walked round the counter once. That helps him.
-
-"If somebody delivers it twice," he said.
-
-"Delivers what?"
-
-"The short note. A salt and a coffee are seven. Then two salts and two coffees are fourteen. Nobody has weighed that, but it must be so. And *now* I take it away!" He covered two salts here and two salts there. He covered two coffees, and one coffee was left. "Eighteen without fourteen."
-
-"Four," said Alice.
-
-"The coffee goes home," said Oliver.
-
-And after it the salt could go too, for in the short note only the salt was left, and seven without four is three. The lamp shone on an empty floor, and in the middle of it sat Euclid, who had not been asked.
-
-"Five, three and four," said Alice. "Together twelve. Twice five and three and four are seventeen. Five and twice three and three times four are twenty-three."
-
-"I should like to see the face of the author," said Percy. He opened his notebook and wrote slowly: *Do not ask everybody at once. Set two witnesses against each other, so that one name drops out. Then again. When only one is left, he cannot talk about the others any more.* He thought for a moment. "My detective says the same, you know. He always sends home everybody who can't have done it, and then he looks who is still sitting there. In this book it is going rather slowly."
-
-"And if there are ten suspects?" asked Edmund. "Or a hundred?"
-
-"Then I do it ninety-nine times," said Oliver, "and then I know one of them."
-
-"And the ninety-nine others?" asked Alice.
-
-Oliver opened his mouth. Then he saw it. "They come by themselves! The last one tells me about the one before, and those two tell me about the one before that. It's like a staircase. I go down all the way in the dark, and somebody lights a lamp at the bottom, and then I come up again and it gets light on every step."
-
-![Figure 3. Oliver's staircase. On each step there is one suspect fewer, and at the bottom only one is left. The light comes from below.](figs/3-stairs.svg)
+Mr Edmund had watched everything, and he had become pale. The notes on the counter were no longer his notes. There were zeros in them, and sacks of less than nothing, and not one of these three weighings had ever stood on his scales. The answer had come out of the changed notes. How can we be sure that the change of the notes has not changed the answer?
 
 ## The mathematical secret
 
-Oliver has found the method that is called **elimination**. You have several linear equations with several unknowns. You keep the first equation, and with its help you remove the first unknown from all the others. You do that by taking a multiple of the first equation away from each of them, and the multiple is chosen so that the unknown just disappears. The others are now a smaller system, with one equation and one unknown fewer. With the smaller system you do the same again. In our case, with $x$ for the sugar, $y$ for the salt and $z$ for the coffee, it looks like this:
+> **Augmented matrix:** the table $[A\mid\mathbf b]$, that is, $A$ with the right side $\mathbf b$ as one more column.
+>
+> **One step of elimination:** if the pivot $p$ stands in row $j$ and the number $q$ stands below it in row $i$, replace
+>
+> $$\text{row }i\;\longrightarrow\;\text{row }i-\frac qp\cdot\text{row }j.$$
+>
+> This makes a $0$ in the place of $q$. If $p=0$, first swap with a row below that has a number other than $0$ in this column.
+>
+> **Triangle:** if all $n$ pivots of a system with $n$ equations and $n$ unknowns are different from $0$, back substitution from the last row to the first gives exactly one solution.
 
-$$\begin{array}{r}x+y+z=12\\2x+y+z=17\\x+2y+3z=23\end{array}\quad\longrightarrow\quad\begin{array}{r}x+y+z=12\\y+z=7\phantom{0}\\y+2z=11\end{array}\quad\longrightarrow\quad\begin{array}{r}x+y+z=12\\y+z=7\phantom{0}\\z=4\phantom{0}\end{array}$$
+The arrow means "becomes". In our notes, the first step had $p=1$ and $q=2$ with $j=1$ and $i=2$: row 2 became row 2 minus two times row 1. The line in $[A\mid\mathbf b]$ is only a fence, so that we do not take the weights for sacks.
 
-The second equation of the middle box is twice the first one less the second one of the left box, and the third is the third less the first. Oliver did it a little differently, because he saw the sugar at once. There are always several ways, and in the end they agree.
+## Alice's notebook
 
-A system in this shape is called triangular, and it is easy to read from below. The last line gives $z=4$. With that, the line above gives $y=7-4=3$, and the first line gives $x=12-3-4=5$. This way back is called **back substitution**.
-
-| | Down the stairs | Up the stairs |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| You | Remove one unknown at each step | Find one unknown at each step |
-| You use | Two equations at a time | One equation, and what you know already |
-| At the end | One equation with one unknown | All the unknowns |
+| Elimination | The same company goes from both notes | Remove an unknown whose value we do not know |
+| Augmented matrix | The table with a fence before the weights | Work without letters, and never forget the right side |
+| Pivot and multiplier | One row clears the column below it | Know which row to take away, and how many times |
+| Back substitution | Down the stairs, then up again | Find all unknowns, one after the other |
+| Row swap | Two notes change places on the counter | Get rid of a zero in the place of the pivot |
+| Check | Ask the first witnesses | Find mistakes of the calculation |
 
-The method does not ask what the unknowns are. It works for sacks, and also for the currents in a circuit, the prices on a bill or the parts of a mixture. It does not ask how many there are either, but you will pay for each of them. How much you will pay is another story, and it will be told on Saturday.
+## Think about it
 
-## Try it at home: three envelopes
+1. Solve $x+y=7$, $3x+y=15$ with one step of elimination and back substitution. What is the multiplier?
+2. Oliver takes 2 times note 1 away from note 2, but he forgets the last column. What does his new note say about the pepper and the coffee, and how do you see that it is false?
+3. In the triangle of Figure 4, Mr Edmund changes the $12$ in the first row to $13$. Which weights change?
 
-One person takes three envelopes, marks them with 1, 2 and 3 and puts some buttons into each of them. Nobody else may look. Then this person says three sums aloud: envelope 1 and 2 and 3 together, then the same with envelope 1 counted twice, then the same with envelope 2 counted twice. If the envelopes hold 4, 5 and 3 buttons, the sums are 12, 16 and 17.
-
-Now the others find out what is in each envelope, and only then may they open it. Change places after each round. When it has become too easy, choose harder sums. But you must choose them in such a way that they can be solved, and that is a riddle too. What happens if the third sum is only the first one, counted twice?
-
-## Puzzles
-
-1. Percy brings a case from another village. Raisins, almonds and walnuts, one sack of each, weigh 9 kilograms together. With a second sack of almonds it is 13, and with three sacks of walnuts instead of one it is 15. What do they weigh?
-2. One notebook and two pencils cost 12 coins. Two notebooks and three pencils cost 21 coins. No two notes are nearly alike here. What will you do first?
-3. A station master weighs only pairs. Sugar and salt are 8 kilograms together, salt and coffee are 7, and sugar and coffee are 9. Can you find the three weights without a long calculation?
-
-::: answers
-**1.** The second note has one sack of almonds more than the first and 4 kilograms more, so almonds weigh 4. The third note has two sacks of walnuts more than the first and 6 kilograms more, so walnuts weigh 3. Then 2 kilograms are left for the raisins. **2.** Take the first note twice, which gives two notebooks and four pencils for 24 coins. Compared with the second note there is one pencil more and there are 3 coins more. So a pencil costs 3 coins, and a notebook costs $12-6=6$. **3.** Add all the three notes. Then each sack is there twice, and together they weigh 24. So one of each weighs 12. Without sugar and salt, 8, the coffee is left with 4. In the same way the sugar is 5 and the salt is 3.
+::: {.answers}
+**Answers.** 1. The multiplier is $3$. The second row becomes $0x-2y=-6$, so $y=3$ and $x=4$. 2. It says $-y-z=17$, so pepper and coffee would weigh minus $17$ kilograms together. The last column shows that he forgot: two times $12$ was never taken away. 3. Only the ginger, which becomes $6$. In back substitution the first row is used last, so the coffee and the pepper are already known.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Percy says that all three witnesses tell the truth. The method believes it too, and that is dangerous. If one note is wrong, elimination does not notice anything. It goes down and up the stairs just as calmly and gives you three wrong weights. That is why Alice put the numbers back into all three notes in the end. And if the notes are only a little wrong, as real notes are, then the small errors go along on the stairs, and sometimes they grow. Our numbers came out whole because the storyteller chose them. In life you will meet a coffee of 3.87.
+**Rods on a counting board.** The method of this tale is in the eighth of the *Nine Chapters on the Mathematical Art*, a Chinese book that is about two thousand years old. The unknowns there are not sacks but sheaves of good, middle and poor grain. The numbers were laid with small counting rods on a table with squares, and each column was one equation. Then a multiple of one column was taken away from another, until a triangle was left. It is our staircase, turned on its side.
 
-## On the landing
+*Source: J. F. Grcar, "How Ordinary Elimination Became Gaussian Elimination", Historia Mathematica 38, 2011.*
 
-They ate their supper outside. Percy had been invited, and he had brought his own salt spoon, which he had tested.
+**A bee and a wrong name.** Around 1670, Isaac Newton noted that the textbooks of algebra had left this rule out: "Though this bee omitted by all that have writ introductions to this Art, yet I judge it very propper & necessary to make an introduction compleate." The "bee" means "be", and it is no insect. Today the method is called Gaussian elimination. Gauss himself called it the common elimination, for it was old when he was young. His name came to it only after the Second World War, by a misunderstanding. The ginger is not the only one who was suspected of something that he did not do.
 
-::: verse
-| Three sacks sat in a ring and spoke
-| the truth, and no one understood.
-| We sent them home, one at a stroke.
-| The last one had to talk, and could.
-:::
-
-"It is a good method," said Percy. He laid the three slips beside his plate, and next to them the sheet with Oliver's calculation. He looked from one to the other for a long time, and he became quieter and quieter, which was not easy for him.
-
-"This note here," he said. "Two salts and two coffees, fourteen kilograms. Who weighed that?"
-
-"Nobody," said Oliver. "I made it."
-
-"You made it." Percy took out his red wax. "These were three notes from the station, with a stamp. And now there are three others, in your handwriting. Young man, you have altered the evidence."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Rods on a table**
-
-More than 2,000 years ago, a problem in China asked for the grain from three kinds of paddies. Three bundles of the best, two of the middle and one of the poorest gave 39 dou, and there were two more notes of this sort. It stands in the *Nine Chapters on the Mathematical Art*. The numbers were laid with counting rods into the squares of a table, and each note was a column, not a row. Then the columns were set against each other in pairs, until one kind of grain was left alone. It is the same method that Oliver found.
-
-*Source: J. F. Grcar, "Mathematicians of Gaussian Elimination", Notices of the AMS 58, 2011.*
-:::
-
-::: card
-**Whose theorem is it? · Not quite Gauss**
-
-The method is called Gaussian elimination, but Gauss himself called it common elimination in 1809. Newton had written it down around 1670. He noted that it was "omitted by all that have writ introductions to this Art", and he judged it necessary. Later schoolbooks followed him. Gauss invented a clever way of writing for the professionals. In 1953 George Forsythe gave him the credit for the school method as well, by mistake, and the name has stayed.
-
-*Source: J. F. Grcar, "Mathematicians of Gaussian Elimination", Notices of the AMS 58, 2011.*
-:::
-
-::: links
-**Next tale:** 2.3, *The Scales That Could Change*, where an inspector wants to know who allowed all this.
-
-**Look back:** 2.1, *Two Ways to See One Secret*. Three sorts are hard to draw, but it is no trouble to cross them out.
-
-**A postcard from the station F2** (Logic): *"Dear Percy, your three witnesses have arrived, and all of them tell the truth. The judge is delighted. The lawyers have nothing to do and are playing cards. Edmund & Sons, Branch at the Court of Exact Words."*
-
-**A postcard from the station C3** (Numerical Linear Algebra): *"Dear Oliver, we send home a million suspects before supper, and always one after the other. Please shut the door behind each of them. There is a draught. Edmund & Sons, Forge Branch."*
-
-**In the Math3 Handbook:** A1, section 2.2, example `ex:elimination-three` and method `alg:back-substitution`.
-:::
+*Source: J. F. Grcar, "How Ordinary Elimination Became Gaussian Elimination", Historia Mathematica 38, 2011.*
