@@ -1,258 +1,174 @@
 ---
-title: Chiếc chìa khóa bạc
+title: Con đường bị tính tiền hai lần
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm nay là thứ Bảy, và đúng sáu giờ nắp chiếc hộp nhung đỏ sẽ đóng lại. Phía bến cảng cần năm chiếc chìa, phía đồi cần bốn, mà chiếc hộp có tám chỗ lõm. Chỗ ở giữa chỉ nhận chiếc chìa bạc có ngôi sao, và chiếc ấy chẳng mở được gì. Phôi chìa cuối cùng đã gãy. Và đêm thứ Sáu, lớp nhung đẩy ra cả chiếc chìa bạc, tuy hôm thứ Tư nó vẫn giữ.
+Hai ông đại sứ mắc kẹt ở cửa tiệm của bác Edmund. Không ông nào chịu vào sau, nên hai ông cùng vào một lúc, và bây giờ giáo sư Abel phải đẩy từ ngoài phố, còn Oliver với Alice kéo từ trong nhà. Hai ông bật vào nghe như tiếng mở nút chai, rồi cúi chào nhau, tỏ ra là chưa có chuyện gì.
+
+Một ông đến từ nước Bằng. Nước ấy phẳng như mặt bàn, trải ra mãi về đông tây nam bắc. Ông kia đến từ nước Dốc. Nước ấy dựng đứng như bức tường, cũng kéo dài mãi, lên trên, xuống dưới, và dọc theo chân tường. Hai nước giáp nhau, và chỗ giáp nhau là một con đường.
+
+Mỗi ông có một danh sách gồm hai chiếc chìa. Với hai chiếc ấy, chốt đồng đi được đến mọi chỗ trong nước của ông, và không đến chỗ nào khác. Nay hai nước muốn mua chung một bộ chìa, nhưng phải là bộ ít chìa nhất. Hai với hai là bốn, bác Edmund ghi số bốn. Ghi xong bác liếc lên bảng giá của chính mình. Trên đó viết rằng cả một vũ trụ, với mọi thứ trong ấy, chỉ mất ba chiếc. Hai nước cần chung bao nhiêu chìa?
+
+## Hai nước, một con đường
+
+Ta cho cái chốt xuất phát từ một hòn đá trên đường. Số thứ nhất cho biết nó đi dọc đường về phía đông bao xa, số thứ hai là lên phía bắc bao xa, số thứ ba là lên cao bao nhiêu. Khi đó nước Bằng $U$ gồm mọi chỗ $(x,y,0)$, nước Dốc $W$ gồm mọi chỗ $(x,0,z)$. Cả hai đều là mặt phẳng đi qua hòn đá.
+
+![Hình 1. Nước Bằng nằm, nước Dốc đứng. Con đường thuộc cả hai nước.](figs/01-vi.svg)
+
+Con đường gồm các chỗ $(x,0,0)$. Nó nằm trong $U$ và cũng nằm trong $W$. Phần nằm trong cả hai không gian gọi là **giao** của chúng, viết là $U\cap W$. Giao lại là một không gian. Hai vector đã nằm trong cả $U$ lẫn $W$ thì tổ hợp của chúng không ra khỏi nước nào được, nên cũng nằm trong cả hai. Vector không, tức hòn đá, lúc nào cũng có mặt ở đó. Hai nước chẳng có gì chung thì ít ra cũng chung nhau hòn đá ấy.
+
+Nhìn danh sách thì hai ông đại sứ không thấy con đường đâu. Bây giờ cả hai cùng thấy, và ông nào cũng giảng giải rằng đường ấy xưa nay là của nước mình. Thật ra cả hai ông đều đúng.
+
+::: {.verse}
+**Con đường của ai**
+
+| Nước Bằng nói: "Của tôi!
+| Đường nằm trên đất phẳng."
+| Nước Dốc cãi: "Thôi thôi,
+| Đường ngay chân núi thẳng."
+|
+| Bác Edmund cộng sổ:
+| Hai với hai là tư.
+| Con đường tính hai chỗ,
+| Thành một chìa bị dư.
+|
+| Bớt một, còn ba chiếc,
+| Đủ mở khắp hai bên.
+| Ai cũng gật, hơi tiếc,
+| Rồi trả tiền, đứng lên.
 :::
 
-Không ai biết bây giờ là mấy giờ.
+## Gộp lại thì rộng hơn cả hai
 
-Đồng hồ trong cửa hàng của ông Edmund đã chết từ bốn giờ kém mười sáng, vì không ai lên dây, mà cả làng thì lấy giờ theo chiếc đồng hồ ấy. Thế nên mọi người đứng trước cửa hàng, hỏi nhau còn bao lâu nữa thì đến sáu giờ. Bác William lấy thước gấp đo bóng nắng. Bà Sorrel tính theo nước triều, và hai người lệch nhau một tiếng. Cuối cùng cứu được cả làng là đường sắt. Chuyến tàu nào đi qua đường ngang trên đồi cũng kéo một hồi còi, và ông Thomas có bảng giờ tàu trong túi.
+Khoan hãy tin bài thơ, ta phải biết hai nước muốn mua cái gì đã. Oliver tưởng chỉ cần đến được mọi chỗ trong nước này và mọi chỗ trong nước kia là đủ. Nhưng bộ chìa thì không biết dừng ở biên giới. Có một chiếc đưa chốt lên bắc một bước, đến $(0,1,0)$, có một chiếc đưa chốt lên cao một bước, đến $(0,0,1)$, thế nào cũng có người vặn chiếc này rồi vặn tiếp chiếc kia. Chốt đến $(0,1,1)$, mà chỗ ấy không thuộc nước nào.
 
-Có tiếng còi. "Mười giờ bốn mươi," ông Thomas nói.
+![Hình 2. Một bước lên bắc trong nước này, một bước lên cao trong nước kia. Chốt đến một chỗ không thuộc nước nào.](figs/02-vi.svg)
 
-Sau đó ai cũng nói nhỏ đi một chút.
+Vậy đem hai nước để cạnh nhau thì chưa thành một không gian. Không gian nhỏ nhất chứa cả hai gồm mọi chỗ đến được bằng một vector $\mathbf u$ của $U$ rồi một vector $\mathbf w$ của $W$. Nó gọi là **tổng** $U+W$. Ở đây tổng là tất cả, vì $(x,y,z)=(x,y,0)+(0,0,z)$. Bởi vậy số chìa phải khớp với giá của cả một vũ trụ.
 
-Trên quầy là chín chiếc chìa. Một chiếc phải ở ngoài, có khi là hai, và những cánh cửa cần đến nó sẽ đóng mãi mãi. Chiếc nào cũng có chủ, và người chủ nào cũng có lý do rất chính đáng. Họ kể cho nhau nghe các lý do ấy đến tận chuyến mười hai giờ lẻ bốn. Rồi cửa mở, và ông thợ bánh bước vào, chính là người hôm thứ Ba bị trả lại chìa trước mặt cả chợ. Ông xách một giỏ bốn mươi chiếc bánh mì.
+## Lo con đường trước
 
-"Cãi nhau thì cũng phải ăn chứ," ông nói, rồi đặt giỏ bánh xuống giữa quầy.
+Bác Edmund gạt hai danh sách sang bên và bắt đầu từ con đường. Riêng con đường thì cần một chiếc, $(1,0,0)$. Một bộ độc lập bao giờ cũng bổ sung được cho thành cơ sở. Bác bổ sung cho nước Bằng chiếc $(0,1,0)$, rồi quay lại con đường, bổ sung cho nước Dốc chiếc $(0,0,1)$. Trên quầy có một chiếc cho con đường, thêm một chiếc cho nước thứ nhất, thêm một chiếc cho nước thứ hai.
 
-## Tám ngón tay
-
-Chỉ có cô Eleanor là đang làm việc. Cô muốn in chín chiếc chìa lên trang nhất tờ báo, đủ từng chiếc răng, để sau này mọi người biết mình đã mất những gì.
-
-"Đọc cho cô đi," cô nói, và Oliver đọc. Cậu bắt đầu từ phía đồi. Một, ba, không, hai, một, một, không, không.
-
-Cô không ghi. Cô gõ. Ngày trước cô Eleanor từng đi biểu diễn, và đến giờ muốn thuộc cái gì cô vẫn học bằng ngón tay. Chìa có tám răng. Cô dùng cả năm ngón của bàn tay trái và ba ngón của bàn tay phải, răng ghi bao nhiêu thì ngón ấy gõ bấy nhiêu cái. Ngón thứ nhất gõ một cái, ngón thứ hai gõ ba cái, ngón thứ ba nằm im.
-
-"Cánh đồng ạ," Oliver nói. "Một, ba, không, hai, một. Không, một, không."
-
-Cô gõ. "Tiếp đi."
-
-"Căn lều. Trừ một, trừ ba..." Cậu dừng lại. "Làm sao gõ trừ ba cái được ạ."
-
-"Gõ từ dưới lên," cô Eleanor nói. Cô luồn tay xuống dưới mặt quầy và gõ vào gỗ từ phía bên kia.
-
-Alice đang phết bơ lên bánh. Cô quay lưng về phía họ nên không nhìn thấy những ngón tay. Cô chỉ nghe thấy. Cô đặt con dao xuống.
-
-"Cô gõ lại đi ạ," cô nói. "Nhưng chỉ tay trái thôi."
-
-Cô Eleanor gõ phần tay trái của chiếc chìa cô gác chắn. *Cốc. Cốc cốc cốc.* Nghỉ. *Cốc cốc. Cốc.* Cô gõ phần tay trái của cánh đồng. Rồi cô gõ của căn lều, từ dưới lên. Tiếng nghe đục hơn, nhưng vẫn là nó.
-
-"Cùng một điệu," Alice nói. "Ba lần, mà chỉ có một điệu."
-
-Ông Edmund ngẩng đầu lên. Ông ngồi trên mấy bao bột mì từ sáng, cả ngày chưa nói câu nào. "Điệu ấy tôi biết," ông nói. "Điệu ấy tôi cân rồi." Ông gỡ chiếc chìa bạc khỏi cái đinh sau ngăn kéo tiền, nơi nó lại được treo từ lúc nửa đêm, và giơ răng nó lên trước ánh sáng. Một, ba, không, hai, một, còn ba răng cuối giũa phẳng.
-
-![Hình 1. Theo bảng giờ tàu là mười hai giờ lẻ bốn, theo đồng hồ là bốn giờ kém mười. Cô Eleanor học một chiếc chìa bằng ngón tay, và Alice nghe ra nó mà không cần nhìn.](figs/1-counter.svg)
-
-## Phía đồi làm ra được gì
-
-"Còn chìa của bác Henry thì sao ạ?" Alice hỏi.
-
-Cô Eleanor đặt bàn tay trái lên đùi. Ba ngón của bàn tay phải mỗi ngón gõ một cái.
-
-"Thế thì cháu biết rồi," Alice nói. Cô đẩy bánh sang một bên và xếp ba chiếc chìa phía đồi thành một hàng, đường ngang, cánh đồng, căn lều. "Cả ba cùng vặn, mỗi chiếc một vòng. Tay trái chơi điệu ấy một lần, thêm một lần nữa, rồi một lần từ dưới lên. Còn lại đúng một lần. Còn tay phải thì chơi một, một, một." Cô đặt chìa của bác Henry xuống bên cạnh. "Mà một, một, một là bác ấy. Vậy cả ba gộp lại là bác Henry *với* điệu ấy. Vặn lui bác Henry đi, thế là còn lại điệu ấy."
-
-Cửa hàng lặng đi. Ai cũng nhìn chiếc chìa bạc.
-
-"Phía đồi làm ra được nó," Alice nói. "Vì thế lớp nhung mới đẩy nó ra."
-
-"Nhưng để cạnh mấy chiếc bến cảng nó cũng bị đẩy ra mà," Oliver nói, và lúc ấy trong tay cậu đã có bút chì. Chìa bến cảng chỉ có răng ở phần đầu, cả năm chiếc đều chỉ có tay trái. Cậu viết, gạch đi, viết lại, và ăn hết hai chiếc bánh lúc nào không hay. Chuyến hai rưỡi chạy qua. Rồi cậu đọc to. "Ba vòng của ông Thomas. Năm vòng của bác William. Một vòng của cô Nell. Vặn *lui* hai vòng của cô Eleanor. Ba vòng của bà Sorrel."
-
-Cô Eleanor gõ chậm rãi, hết chiếc này đến chiếc khác, lúc từ trên xuống, lúc từ dưới lên. Cuối cùng còn lại một tiếng cốc, rồi ba tiếng, một quãng nghỉ, hai tiếng, và một tiếng.
-
-"Hôm thứ Tư trong hộp chỉ có hai chiếc," Alice nói. Bây giờ thì cô biết đêm qua mình định nói gì. "Hai chiếc ấy không làm được. Nhưng cả năm chiếc thì được. Và cả bốn chiếc phía đồi cũng được. *Cả hai* bên đều là nhà của nó."
-
-![Hình 2. Mỗi chiếc chìa một dòng, mỗi ngón tay một chỗ. Từ trên xuống là đường ngang, cánh đồng, căn lều, bác Henry và chiếc chìa bạc. Gõ từ trên là chấm nằm trên vạch, gõ từ dưới là chấm nằm dưới vạch. Ở phần tay trái lúc nào cũng là một điệu ấy.](figs/2-tune.svg)
-
-"Mình đi tìm một chiếc chìa làm được việc của hai chiếc," Oliver nói. Cậu nói rất cẩn thận, như người đang bưng một cốc nước đầy. "Mà hôm thứ Hai chính mình treo nó lên cái đinh sau ngăn kéo tiền."
-
-"Mười một gam," ông Edmund nói.
-
-Nếu có một chiếc chìa thuộc về cả hai bên thì cần mấy chỗ lõm? Và những chiếc nào được ở nhà? Hãy thử trước khi đọc tiếp.
-
-::: {.play #silver-star}
-![](figs/play-still.svg)
-
-**Mười chiếc chìa, tám chỗ lõm.** Chạm vào một chiếc chìa thì nó vào hộp. Nếu những chiếc nằm sẵn trong đó đã làm ra được nó, lớp nhung sẽ đẩy nó ra và cho bạn biết cách làm. Chạm vào một chiếc trong hộp để lấy nó ra. Chỗ ở giữa chỉ nhận chiếc chìa bạc. Cả hai cánh cửa phía trên phải cùng mở. Trước hết hãy đặt các chìa bến cảng rồi đến ngôi sao, như Oliver làm hôm thứ Sáu. Sau đó hãy bắt đầu bằng ngôi sao. Trên giấy, bạn viết mỗi chiếc chìa với tám con số của nó lên một mẩu giấy. Ba chiếc phía đồi gộp lại, bớt đi chiếc của bác Henry, thì ra ngôi sao.
-:::
-
-## Ngôi sao vào trước
-
-Từ trước đến giờ, lần nào họ cũng đặt ngôi sao vào sau cùng. Alice dốc hết hộp ra và đặt nó vào đầu tiên.
-
-Rồi đến phía bến cảng, bên trái. Cô Nell đặt chìa của mình vào, và nó nằm yên. Chìa của cô Eleanor nằm yên. Chìa của bà Sorrel nằm yên. Bên ấy còn một chỗ, mà người thì còn hai, và ai trong cửa hàng cũng biết đếm. Người đến sau sẽ bị đẩy ra.
-
-Hôm thứ Hai, ông Thomas và bác William đã cãi nhau suốt một buổi chiều xem chìa của ai là bản sao. Bây giờ hai người đứng cạnh nhau, và mỗi người nhìn chiếc chìa của mình.
-
-"Anh đặt đi," ông Thomas nói. "Tôi mang hai tấm bản đồ hai mươi sáu năm rồi. Bớt được một chiếc chìa càng nhẹ người." Ông bỏ chìa của mình vào túi áo rồi cài khuy lại.
-
-Bác William đặt chìa của mình vào chỗ còn trống, và lớp nhung giữ lấy nó. Xong rồi bác cứ đứng đó, chẳng biết để tay vào đâu. Rồi bác nhấc chiếc túi thư của ông Thomas lên, chiếc túi nặng lắm, và khoác nó lên vai mình.
-
-Có tiếng còi. Chẳng ai phải hỏi. "Năm giờ lẻ chín," ông Thomas nói.
-
-Bên phải có ba chỗ cho bốn chiếc. Cô gác chắn đặt chìa của mình vào. Rồi đến cánh đồng, rồi đến căn lều. Tất cả nằm yên. Và lúc ấy mọi người đều nhìn ra cửa, vì bác Henry, nhà thiên văn, đang đứng đó, tay nắm chặt. Bác Henry không cho ai mượn gì bao giờ. Đến cây bút chì bác cũng chưa từng cho mượn. Làm sao nói với một người như thế rằng chìa của bác phải ở ngoài?
-
-"Bác Henry ơi," Alice nói, "bọn cháu không cần chìa của bác ạ."
-
-"Cháu bảo sao?"
-
-"Ngôi sao với ba chiếc kia làm ra được nó rồi. Chìa của bác ở ngoài ạ."
-
-Bác Henry ngẫm nghĩ. "Thế nghĩa là bác được *giữ* nó à?"
-
-"Vâng ạ."
-
-"Giữ luôn à?"
-
-"Vâng ạ."
-
-"Thế sao chẳng ai nói sớm," bác Henry nói. Bác đút nắm tay vào túi áo khoác và lấy một chiếc bánh.
-
-Bên trái bốn, ở giữa một, bên phải ba. Oliver mở hết các cánh cửa trong danh sách của mình, trên giấy, từng cánh một. Cửa của ông thợ bánh mở, cái giá có hai mươi bảy cánh cửa cũng mở, cửa của ông Thomas cũng mở, tuy với cửa ấy phải vặn ngôi sao một phần ba vòng. Không thiếu cánh nào.
-
-![Hình 3. Chiếc hộp đã đầy. Những gì mở được phía bến cảng nằm trong vòng bên trái, những gì mở được phía đồi nằm trong vòng bên phải. Ngôi sao nằm trong cả hai vòng và được đếm hai lần, vì vậy hai chiếc chìa được ở ngoài.](figs/3-box.svg)
-
-## Sáu giờ kém một phút
-
-Nắp hộp không đóng.
-
-Nó hé ra bằng bề rộng một ngón tay. Alice ấn xuống, nó lại nảy lên. Cô nhìn từng chỗ lõm. Chiếc nào cũng nằm đúng chỗ.
-
-"Phải đẩy thôi," bác William nói và nhìn ông Edmund.
-
-"Tôi thì thôi," ông Edmund nói. "Hôm qua tôi đẩy rồi."
-
-Rồi từ trên đồi vọng xuống một hồi còi, một hồi dài. Ông Thomas không nhìn bảng giờ tàu. "Chuyến năm giờ năm mươi chín đấy," ông nói rất khẽ. "Chuyến ấy chưa trễ bao giờ."
-
-Ông thợ bánh chùi tay vào tạp dề. Ba mươi năm nay, đêm nào ông cũng dậy lúc hai giờ để tì cả người lên một thứ mềm mềm cứ nảy lên lại. Ông đặt hai lòng bàn tay lên nắp hộp và đẩy như người ta nhào bột, không mạnh, nhưng thật lâu.
-
-Cạch.
-
-Tiếng ấy rất nhỏ. Sau nó là một tiếng nữa từ cửa ra vào. Rồi một tiếng ở nhà bên, hai tiếng ở bên kia đường, rồi nó chạy dọc phố Dưới, chạy quanh chợ, chạy lên đồi, hết cửa này sang cửa khác, hai trăm mười hai ổ khóa, cho đến khi xa tít phía căn lều còn một tiếng cạch nhỏ cuối cùng. Trong mọi ổ khóa của làng, các chốt đã về chỗ.
-
-Ông Thomas chạy sang bên kia đường, quên cả túi thư. Ông tra chìa của mình vào cửa nhà mình, chính chiếc chìa trong túi áo, và vặn. Cửa mở. Ông đóng lại rồi mở ra. Rồi ông làm thế lần thứ ba.
-
-"Ổ khóa nghe theo mọi thứ mà tám chiếc kia làm ra được," Alice nói. "Mà tám chiếc ấy thì làm ra được mọi chiếc chìa trong làng."
-
-"Anh viết hai trăm mười hai tấm thẻ," Oliver nói, "thế mà chẳng ai cần tấm nào." Cậu nghĩ một lúc. Rồi cậu gấp vài tấm lại và chèn xuống dưới cái chân bàn xưa nay vẫn khập khiễng.
-
-Ông Edmund đứng trước chiếc hộp, hai tay chắp sau lưng. "Năm," ông nói. "Với bốn. Là chín. Thế mà vẫn là *tám*."
-
-"Ông đếm ngôi sao hai lần rồi," giáo sư Abel nói. "Nó là một trong năm chiếc, và cũng là một trong bốn chiếc. Vậy phải bớt nó đi một lần. Những gì hai bên cùng nhau làm ra được gọi là *tổng* của chúng. Những gì bên nào một mình cũng làm ra được gọi là *giao* của chúng."
-
-"Năm với bốn, bớt một," ông Edmund nói chậm rãi. Đó là phép tính đầu tiên trong cả tuần ấy ra đúng. Ông lấy chiếc chìa lên dây trên cái đinh phía trên cửa và lên dây đồng hồ.
-
-## Bí mật toán học
-
-Cho $U$ và $W$ là hai không gian con của cùng một không gian. **Tổng** $U+W$ của chúng chứa mọi thứ làm ra được từ một vectơ của $U$ và một vectơ của $W$. **Giao** $U\cap W$ của chúng chứa những gì nằm trong cả hai. Số chiều của chúng tuân theo một quy tắc.
+Hai không gian nào cũng làm được như thế, và ta có một quy tắc. Các chìa của phần chung có mặt trong số chìa của $U$, lại có mặt trong số chìa của $W$. Cộng hai số lại thì chúng bị đếm hai lần, vậy phải bớt đi một lần:
 
 $$\dim(U+W)=\dim U+\dim W-\dim(U\cap W)$$
 
-Trong làng, $U$ là phía bến cảng, số chiều 5, còn $W$ là phía đồi, số chiều 4. Giao là đường thẳng của chiếc chìa bạc, số chiều 1. Vậy ta được $5+4-1=8$.
+Với hai nước láng giềng thì $2+2-1=3$.
 
-Cách Alice xếp hộp cũng chính là chứng minh. Bắt đầu bằng một cơ sở của giao. Thêm vào cho đủ một cơ sở của $U$, rồi lại thêm vào cho đủ một cơ sở của $W$. Bây giờ các chìa của giao nằm trong hộp một lần chứ không phải hai lần, và mọi chiếc còn lại đều thật sự mới. Giả sử có một cách trộn các chìa phía đồi ở bên phải mà cũng ra một chiếc chìa bến cảng, thì chiếc ấy nằm trong giao, mà giao thì đã ở giữa hộp rồi.
+Nhưng bộ chìa của bác Edmund có chắc là không thừa chiếc nào không? Biết đâu một chìa của nước thứ hai lại làm được từ các chìa kia, và ba chiếc cũng vẫn là nhiều. Giả sử có một chuyến đi vòng, tức là một tổ hợp của cả bộ đưa chốt về lại hòn đá. Ta chuyển các chìa thêm vào cho nước thứ hai sang một vế. Việc chúng làm chung với nhau thì các chìa của nước thứ nhất cũng làm được. Vậy tổ hợp của chúng nằm trong cả hai nước, và ở đó chỉ dùng chìa của con đường là làm ra nó. Nhưng các chìa của con đường cùng với các chìa thêm vào cho nước thứ hai là một cơ sở của $W$, mà với một cơ sở thì không gì có hai công thức. Vậy các chìa thêm vào ấy không hề được vặn. Còn lại là một chuyến đi vòng với cơ sở của $U$, và ở đó cũng không chiếc nào được vặn. Bộ chìa độc lập.
 
-Trong không gian quanh ta cũng thấy được điều ấy. Sàn nhà $U=\operatorname{span}(\mathbf e_1,\mathbf e_2)$ và một bức tường $W=\operatorname{span}(\mathbf e_1,\mathbf e_3)$ đều có hai chiều. Chúng có chung mép tường $\mathbf e_1$. Vì vậy cả hai gộp lại có $2+2-1=3$ chiều, và đó là cả căn phòng.
+Sau đó hai chính phủ đặt chìa cho kho bạc. Ổ khóa kho bạc có mười chốt, nên mỗi chiếc chìa là một dãy mười số. Kho bên này cần năm chiếc, kho bên kia cần bốn chiếc, phần mà cả hai bộ cùng mở được cần hai chiếc.
 
-![Hình 4. Sàn nhà và một bức tường. Mép tường thuộc về cả hai, và ta chỉ đếm nó một lần.](figs/4-planes.svg)
+![Hình 3. Năm chiếc và bốn chiếc, trong đó hai chiếc có mặt ở cả hai bên. Cần bảy chiếc.](figs/03-vi.svg)
 
-| Hai không gian con | Phần chung | Gộp lại |
-|---|---|---:|
-| Cùng một đường thẳng, hai lần | một đường thẳng | $1+1-1=1$ |
-| Hai đường thẳng khác nhau | chỉ có điểm không | $1+1-0=2$ |
-| Một mặt phẳng và một đường thẳng không nằm trong nó | chỉ có điểm không | $2+1-0=3$ |
+Lần này bác Edmund viết ngay $5+4-2=7$, và nhìn hai ông đại sứ như thể từ xưa đến nay bác vẫn tính như vậy.
 
-Nếu hai bên chỉ có chung điểm không thì chẳng phải bớt gì, và tổng ấy gọi là **tổng trực tiếp**. Ta viết $U\oplus W$.
+## Hai danh sách không có chìa nào chung
 
-Quy tắc này dùng theo chiều ngược lại cũng được, và khi ấy nó làm được một việc hơi lạ. Giả sử có hai không gian con, mỗi cái bảy chiều, nằm trong một không gian mười chiều. Gộp lại chúng không thể có mười bốn chiều. Vậy chúng phải có phần chung, và ta nói được phần ấy ít nhất là bao nhiêu mà chẳng cần biết gì về hai không gian con kia.
+"Thế nhìn danh sách thì làm sao tôi biết được?" bác Edmund hỏi, vì bác không thích bị chính bảng giá của mình sửa lưng. Bác đặt hai danh sách cạnh nhau.
 
-$$\dim(U\cap W)\ge7+7-10=4$$
+| Nước Bằng | Nước Dốc |
+|---|---|
+| $\mathbf u_1=(1,1,0)$ | $\mathbf w_1=(1,0,1)$ |
+| $\mathbf u_2=(1,-1,0)$ | $\mathbf w_2=(1,0,-1)$ |
 
-## Thử tại nhà: hai tấm bưu thiếp không tránh nhau được
+Không có chiếc nào nằm trong cả hai danh sách. So hai danh sách với nhau thì chẳng thấy gì để bớt. Nhưng một nước không phải là danh sách chìa của nó. Nước ấy là tất cả những gì bộ chìa làm được. Muốn tìm phần chung, phải hỏi những chỗ nào cả hai bộ cùng đến được:
 
-Bạn cần hai tấm bưu thiếp, một cây bút chì và một cái kéo. Đánh dấu điểm giữa của mỗi tấm. Cắt mỗi tấm từ mép vào đến điểm giữa, rồi lồng hai tấm vào nhau theo vết cắt, sao cho hai điểm giữa trùng nhau. Bây giờ hãy xoay chúng thế nào để chúng chỉ chạm nhau ở điểm giữa, ngoài ra không chạm ở đâu nữa.
+$$a\mathbf u_1+b\mathbf u_2=c\mathbf w_1+d\mathbf w_2$$
 
-Không được đâu. Nghiêng kiểu gì thì hai tấm cũng gặp nhau dọc theo cả một đường thẳng, trừ khi chúng nằm bẹp lên nhau, mà khi ấy phần chung còn nhiều hơn. Hai mặt phẳng trong căn phòng ba chiều có phần chung ít nhất là $2+2-3=1$ chiều.
+Số thứ hai của các vector cho $a-b=0$, số thứ ba cho $0=c-d$, số thứ nhất cho $a+b=c+d$. Vậy bốn hệ số bằng nhau, và ta được chọn tự do một lần. Chọn hệ số $1$ thì hai vế cùng là $(2,0,0)$, một chỗ trên con đường.
 
-Rồi bạn lấy hai cây bút chì và cho chúng bắt chéo nhau ở một điểm. Việc này thì dễ ngay. Với hai đường thẳng, quy tắc cho $1+1-3$, nhỏ hơn không, nên nó chẳng hứa điều gì. Trong không gian bốn chiều thì ngay cả hai mặt phẳng cũng có thể gặp nhau ở đúng một điểm, nhưng trên bàn bếp thì không.
+![Hình 4. Chìa của hai danh sách, mỗi chiếc vặn một vòng. Hai danh sách không có chìa nào chung, vậy mà chúng gặp nhau trên đường.](figs/04-vi.svg)
 
-## Câu đố
+Vậy hoặc là ta tìm một cơ sở của phần chung, hoặc là ta xếp cả bốn chiếc vào một ma trận rồi đếm phần tử trụ. Ở đây có ba phần tử trụ, và chiếc thứ tư làm được từ ba chiếc kia: $\mathbf w_2=\mathbf u_1+\mathbf u_2-\mathbf w_1$.
 
-1. Một vòng có năm chiếc chìa, một vòng khác có bốn. Hai chiếc trong số đó được treo ở cả hai vòng. Có tất cả bao nhiêu chiếc chìa khác nhau? Và chuyện này liên quan gì đến câu chuyện?
-2. Hai không gian con, mỗi cái bốn chiều, nằm trong một không gian sáu chiều. Phần chung của chúng ít nhất là mấy chiều?
-3. Một mặt phẳng do $(1,0,0)$ và $(0,1,1)$ tạo ra, một mặt phẳng khác do $(1,1,1)$ và $(0,0,1)$ tạo ra. Hãy tìm một hướng nằm trong cả hai.
+## Khi nào hai không gian buộc phải gặp nhau
 
-::: answers
-**1.** Bảy, vì $5+4-2=7$. Cái gì đã đếm hai lần thì bớt đi một lần. **2.** Ít nhất là 2, vì $4+4-6=2$. **3.** Chẳng hạn $(1,1,1)$. Mặt phẳng thứ nhất làm ra nó từ hai mũi tên của mình, mỗi mũi tên một lần. Đó là hướng duy nhất, vì $2+2-3=1$ và hai mặt phẳng này khác nhau.
+Quy tắc ấy còn đọc ngược lại được. Trong không gian quanh ta, hai mặt phẳng gộp lại không thể có số chiều lớn hơn $3$. Vậy phần chung của chúng có số chiều ít nhất là $2+2-3=1$. Hai mặt phẳng đi qua cùng một điểm thì luôn chung nhau cả một đường thẳng. Bạn cứ lấy hai tấm bìa mà thử, xoay cách nào cũng không làm cho chúng chỉ chung một điểm.
+
+| Hai không gian | $\dim U$, $\dim W$ | Phần chung | Gộp lại |
+|---|---|---|---|
+| Hai lần cùng một đường thẳng | $1$, $1$ | $1$ | $1$ |
+| Hai đường thẳng khác nhau | $1$, $1$ | $0$ | $2$ |
+| Một mặt phẳng và một đường thẳng không nằm trong nó | $2$, $1$ | $0$ | $3$ |
+| Hai mặt phẳng khác nhau trong không gian | $2$, $2$ | $1$ | $3$ |
+| Hai mặt phẳng trong không gian $4$ chiều | $2$, $2$ | ít nhất $0$ | nhiều nhất $4$ |
+
+![Hình 5. Hai đường thẳng, một mặt phẳng và một đường thẳng, hai mặt phẳng. Phần chung tô màu cam.](figs/05-vi.svg)
+
+Ở dòng cuối, quy tắc không bắt buộc điều gì cả. Trong không gian bốn chiều, mặt phẳng gồm mọi $(x,y,0,0)$ và mặt phẳng gồm mọi $(0,0,z,w)$ chỉ có chung vector không. Không ai bày được cảnh ấy lên bàn, nhưng tính toán với nó thì được.
+
+Những không gian lớn thì gặp nhau dù chẳng ai sắp đặt. Có hai đài quan trắc, ngày nào cũng ghi lại thành một dãy mười số. Mọi ngày của đài này đều là tổ hợp của bảy mẫu độc lập, mọi ngày của đài kia là tổ hợp của bảy mẫu độc lập khác. Khi ấy hai không gian chung nhau ít nhất $7+7-10=4$ chiều, và ta biết thế dù chưa nhìn thấy một mẫu nào.
+
+Nếu phần chung chỉ có $\mathbf 0$ thì chẳng phải bớt gì, và tổng ấy gọi là **tổng trực tiếp**, viết là $U\oplus W$. Khi đó mỗi vector của tổng chỉ viết thành $\mathbf u+\mathbf w$ theo một cách. Hai cách khác nhau thì chênh nhau một vector nằm trong cả hai không gian, mà ở đó chỉ có $\mathbf 0$. Các cách gạt của cỗ máy ở trường cũng thế, với phần máy nghe thấy và phần máy không nghe thấy. Hai nước của chúng ta thì khác, vì $(1,1,1)$ là $(1,1,0)+(0,0,1)$ mà cũng là $(0,1,0)+(1,0,1)$. Bước đi dọc con đường thì bước trên đất nước nào cũng được.
+
+## Ông đại sứ thứ ba
+
+Đang đếm dở thì một ông đại sứ thứ ba bước lên thềm, và Oliver lập tức trừ cho cả ba. Với ba chùm chìa thì làm như vậy được: cộng cả ba, bớt phần chung của từng cặp, rồi thêm lại phần chung của cả ba. Với không gian thì sai. Lấy ba con đường qua hòn đá, cùng nằm trong nước Bằng: một đường sang đông, một đường lên bắc, một đường về hướng đông bắc. Hai đường nào cũng chỉ chung nhau hòn đá. Vậy là chẳng có gì để bớt, và đếm ra $1+1+1=3$. Thế nhưng cả ba đường nằm trong một mặt phẳng, hai chiếc chìa là đủ.
+
+![Hình 6. Ba con đường đi qua một điểm. Hai đường nào cũng chỉ chung nhau điểm ấy, mà cả ba cùng nằm trong một mặt phẳng.](figs/06-vi.svg)
+
+Đường thứ ba không gặp riêng đường nào trong hai đường kia, nhưng nó nằm trong tổng của chúng, và so từng cặp thì không thể thấy điều đó. Phải đi từng bước. Trước hết gộp hai đường đầu thành một không gian, sau đó dùng quy tắc cho không gian này và đường thứ ba: $2+1-1=2$.
+
+## Con đường đã đi
+
+![Hình 7. Cách đếm số chìa cho hai không gian.](figs/07-vi.svg)
+
+Hai ông đại sứ trả tiền ba chiếc chìa, riêng con đường thì mỗi ông trả một nửa. Lúc về, hai ông ra cửa lần lượt từng người. Alice đã nghĩ ra cách mời các ông cúi chào ngay trên ngưỡng cửa, mà ai đang cúi chào thì phải đứng lại.
+
+::: {.verse}
+**Cách đếm hai nước**
+
+| Đất chung thì đếm đầu tiên,
+| Rồi thêm cho đủ hai miền đất riêng.
+| Nếu còn nước nữa láng giềng,
+| Gộp hai nước trước thành miền mới tinh,
+| Rồi thì đếm lại phân minh:
+| Đất chung trước đã, kẻo mình đếm hai.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Con đường ra khỏi hai nước thì gặp một cánh cổng, bên cổng có trạm hải quan. Bác Edmund kể rằng ai đi qua cổng cũng bị biến đổi, người cao người thấp, đất bằng đất dốc, tất cả theo cùng một quy tắc. Khi cả một vũ trụ đi qua cánh cổng thì điều gì xảy ra với nó?
 
-Hai vòng chìa và hai không gian con thì đếm giống nhau. Đến ba là hết giống. Hãy lấy ba đường thẳng khác nhau đi qua điểm không trong một mặt phẳng. Hai đường nào cũng chỉ có chung điểm không, và cả ba cũng chỉ có chung điểm không. Đếm như đếm vòng chìa thì được $1+1+1=3$. Nhưng cả ba đường đều nằm trong mặt phẳng, và gộp lại chúng chỉ có 2 chiều. Không gian con không phải là cái túi. Hai cái gộp lại có thể làm ra thứ mới, và thứ mới ấy có thể nằm trong cái thứ ba.
+## Bí mật toán học
 
-## Trên bến tàu
+> **Tổng và giao.** Cho $U$ và $W$ là hai không gian con của không gian $V$. Khi đó hai tập sau cũng là không gian con:
+>
+> $$U+W=\{\mathbf u+\mathbf w:\mathbf u\in U,\ \mathbf w\in W\},\qquad U\cap W=\{\mathbf v:\mathbf v\in U\text{ và }\mathbf v\in W\}$$
+>
+> **Định lý.** Nếu $U$ và $W$ hữu hạn chiều thì
+>
+> $$\dim(U+W)=\dim U+\dim W-\dim(U\cap W)$$
+>
+> **Hệ quả.** Nếu $V$ có số chiều $n$ thì $\dim(U\cap W)\ge\dim U+\dim W-n$.
+>
+> Nếu $U\cap W=\{\mathbf 0\}$ thì tổng gọi là **tổng trực tiếp**, viết là $U\oplus W$, và mỗi vector trong đó viết được thành $\mathbf u+\mathbf w$ theo đúng một cách.
 
-Tối hôm ấy có mười một người ăn tối mà có bốn mươi cái đĩa, và không ai giải thích được vì sao. Oliver rửa. Alice lau. Chiếc hộp nhung đỏ đứng trên kệ, cạnh mấy cái tách, và nó đã đóng.
+Ký hiệu $\in$ nghĩa là "nằm trong", còn cặp ngoặc nhọn có dấu hai chấm nghĩa là "tất cả những cái có tính chất ấy". Trong hệ quả có dấu $\ge$ vì $U+W$ có thể nhỏ hơn cả $V$, và khi đó phần chung lớn hơn.
 
-::: verse
-| Năm phương bến, bốn phương đồi,
-| Hộp kia tám chỗ, ai ngồi ai không?
-| Một chìa hai phía cùng mong,
-| Treo sau quầy đó mà không ai ngờ.
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Giao | Con đường thuộc cả hai nước | Tìm phần chung của hai không gian |
+| Tổng | Một bước lên bắc rồi một bước lên cao | Không gian nhỏ nhất chứa cả hai |
+| Công thức | Chìa của con đường trước, rồi mới đến phần còn thiếu của từng nước | Đếm mà không đếm trùng |
+| So không gian, đừng so danh sách | Hai cặp chìa gặp nhau trên đường | Tìm phần chung mà danh sách không cho thấy |
+| Buộc phải gặp nhau | Hai tấm bìa qua cùng một điểm | Biết chắc là có phần chung |
+| Ba không gian | Ba con đường trong một mặt phẳng | Nhớ đi từng bước một |
+
+## Thử nghĩ xem
+
+1. Hai không gian $4$ chiều nằm trong một không gian $6$ chiều. Phần chung có số chiều ít nhất là bao nhiêu?
+2. Một mặt phẳng sinh bởi $(1,0,0)$ và $(0,1,1)$, một mặt phẳng khác sinh bởi $(1,1,1)$ và $(0,0,1)$. Hãy tìm một vector khác $\mathbf 0$ nằm trong cả hai.
+3. Khi nào $U+W$ không lớn hơn $U$? Khi đó công thức nói gì?
+
+::: {.answers}
+**Lời giải.** 1. Ít nhất là $4+4-6=2$. 2. Chẳng hạn $(1,1,1)$, tổng của hai chiếc chìa đầu. Hai mặt phẳng khác nhau nên chúng chỉ có chung đường thẳng qua vector này. 3. Khi cả $W$ nằm trong $U$. Lúc ấy $U\cap W=W$, và công thức cho $\dim U+\dim W-\dim W=\dim U$.
 :::
 
-Hôm thứ Sáu, Oliver đã chép danh sách trong nắp hộp vào mặt sau một cái túi giấy. Bây giờ cậu đọc lại lần nữa. Chỗ thứ hai một vòng, chỗ thứ ba một vòng. "Cô Nell với cô Eleanor," cậu nói. "Thế là ra ba, hai, một." Cậu quay lại. "Đấy là cửa của *ông*," cậu nói với ông thợ bánh. "Các Nhà Đo Đạc Đầu Tiên đã ghi ông vào danh sách ngay từ đầu."
+## Ghi chú lịch sử
 
-Ông thợ bánh cầm một cái đĩa đã khô lên và lau nó thật lâu.
+**Một Alice khác.** Alicia Boole sinh năm 1860 ở Cork, bạn bè gọi bà là Alice. Bà không được học hành chính quy. Năm bà khoảng mười tám tuổi, Howard Hinton, người về sau là anh rể bà, mang đến nhà rất nhiều khối gỗ nhỏ hình lập phương, và từ mấy khối gỗ ấy bà bắt đầu nghĩ về không gian bốn chiều. Bà tìm ra rằng trong đó có đúng sáu khối đều. Bà theo dõi hình dạng một khối thay đổi ra sao khi nó đi xuyên qua không gian của chúng ta, rồi làm các lát cắt ấy bằng bìa cứng. Năm 1895, khi đã là bà Stott, bà gửi ảnh chụp các mô hình cho Pieter Schoute, người cũng đang nghiên cứu những lát cắt ấy, và sau đó hai người làm việc cùng nhau gần hai mươi năm. Công thức trong truyện này đã có trong công trình của Hermann Grassmann. Trong không gian bốn chiều của bà Alice, chính nó cho biết vì sao hai mặt phẳng có thể chỉ chung nhau một điểm.
 
-Alice đang nhìn dòng cuối cùng, dòng có ngôi sao. *Không, không, không, không, một.* Hôm thứ Sáu trong hộp còn bảy chỗ trống. Cô nhấc chiếc hộp trên kệ xuống, và lúc ấy cô nhìn thấy. Ở mép trước, trong thớ gỗ, có một cái lỗ nhỏ. Cả tuần nay ai cũng tưởng là lỗ mọt. Bây giờ từ trong lỗ ló ra một đầu chìa bằng bạc, có tám răng. Chính nắp hộp đã đẩy nó ra.
-
-"Cánh cửa nhỏ không có tay nắm," cô nói.
-
-"Nó chưa bao giờ có," ông Edmund nói. "Cả đời tôi vẫn thắc mắc chuyện ấy."
-
-"Cháu nghĩ là cái này ạ," Alice nói và giơ chiếc hộp lên.
-
-Phải bốn người mới dịch được mấy bao bột. Trước cánh cửa nhỏ, bột mì vương trên sàn, và từ hôm thứ Sáu chưa ai bước qua đó. Nhưng trên lớp bột có một dãy dấu chân, nhỏ và tròn, mỗi bàn chân bốn ngón. Nó dẫn đến cánh cửa. Nó không dẫn trở ra.
-
-"Euclid đang ngủ trong bếp mà," Oliver nói. "Cháu vừa bước qua nó xong."
-
-Không ai nói gì. Alice đặt đầu chìa bạc vào lỗ khóa có ngôi sao, hai tay giữ chiếc hộp và xoay nó một vòng.
-
-Phía sau cánh cửa có thứ gì đó trượt sang bên, một thứ đã rất lâu không nhúc nhích. Cửa hé ra bằng một bàn tay. Sau cửa là cầu thang bằng đá trắng, đi xuống. Có mùi đồng thau và mùi nước lạnh. Và từ bên dưới vọng lên một tiếng ngân, không to và không hẳn đúng nốt, như thể dưới ấy có rất nhiều thứ đang đợi người ta hỏi đến mình.
-
-Trong cửa hàng, đồng hồ điểm chuông. Nó chậm vài phút, nhưng nó đang chạy.
-
-![Hình 5. Cánh cửa nhỏ tối thứ Bảy. Chiếc hộp là tay nắm.](figs/5-door.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Một Alice quen thuộc với bốn chiều**
-
-Alicia Boole Stott sinh ở Cork năm 1860, và bạn bè gọi bà là Alice. Bà không được học hành chính quy. Khi bà khoảng mười tám tuổi, có người mang về nhà rất nhiều khối gỗ lập phương nhỏ, và với chúng bà bắt đầu nghĩ về không gian bốn chiều. Bà tìm ra rằng ở đó có đúng sáu khối đều. Để làm việc này, bà theo dõi một khối như thế thay đổi ra sao khi nó đi qua không gian của chúng ta, từng lát một, và bà làm các lát ấy bằng bìa cứng. Năm 1895 bà gửi ảnh các mô hình cho nhà toán học Pieter Schoute ở Hà Lan. Ông sang Anh, và hai người làm việc cùng nhau gần hai mươi năm.
-
-*Nguồn: "Alicia Boole Stott", MacTutor.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Ổ khóa trong tủ kính**
-
-Năm 1790, thợ khóa Joseph Bramah ở London đặt một ổ khóa móc vào tủ kính cửa hàng mình. Bên cạnh có ghi: "Người thợ nào làm được dụng cụ để nạy hay mở ổ khóa này sẽ nhận 200 guinea ngay khi đưa ra dụng cụ ấy." Tấm biển đứng đó hơn sáu mươi năm. Mùa hè năm 1851, thợ khóa người Mỹ Alfred Hobbs thử sức. Hobbs làm một mình, với những dụng cụ chế riêng cho ổ khóa này, hơn 51 tiếng trong 16 ngày. Rồi khóa mở, và người ta cãi nhau xem như thế có công bằng không. Hãng Bramah trả tiền, cải tiến ổ khóa rồi lại treo thưởng 200 guinea. Hobbs không thử lần nữa.
-
-*Nguồn: Daniel Lucian, "Bramah's 'Challenge Lock'"; "Joseph Bramah", Linda Hall Library.*
-:::
-
-::: links
-**Truyện sau:** 6.1, *Cánh cổng giữ hai điều*, vào sáng Chủ nhật, dưới chân cầu thang.
-
-**Quay lại:** 5.1, *Ba chiếc chìa, thừa một chiếc*. Ở đó có một chiếc chìa bạc còn lại trên quầy, và ông Edmund treo nó lên cái đinh dành cho những thứ mà sau này ông sẽ hiểu.
-
-**Bưu thiếp từ ga S11** (Biểu thức và phương trình): *"Alice thân mến, hộp ở chỗ chúng tôi cũng đóng kín cả, và trên mỗi chiếc có một chữ cái. Chúng tôi không bao giờ mở. Chúng tôi đặt chúng lên cân rồi hỏi. Làm sao mà cô lại có được cả cánh cửa đi kèm với hộp của mình? Edmund & Sons, chi nhánh Hộp Đóng Kín."*
-
-**Trong Math3 Handbook:** A1, mục 5.7, định lý `thm:dimension-of-sum` và công thức `eq:intersection-bound`.
-:::
+*Nguồn: "Alicia Boole Stott" và "Hermann Grassmann", MacTutor.*
