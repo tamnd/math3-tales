@@ -14,9 +14,9 @@ Trước tiệm bánh có một hàng người, và họ đã đứng đấy lâ
 
 "Mặt trời lên rồi!" có người gọi.
 
-Mặt trời thì bác thợ bánh có thấy. Bác đã ngó ra mười một lần rồi. "Bốn giờ là lúc ông gác đêm mặc áo ngủ đi qua," bác nói. "Đã có ai mặc áo ngủ đi qua đâu. Vậy là chưa bốn giờ." Rồi bác đóng cửa sổ lại, vì bác còn phải ngủ cho đủ giấc.
+Mặt trời thì bác thợ bánh có thấy. Bác đã ngó ra mười một lần rồi. "Bốn giờ là lúc ông gác đêm mặc áo vàng, đội mũ lông đi qua," bác nói. "Đã có cái mũ lông nào đi qua đâu. Vậy là chưa bốn giờ." Rồi bác đóng cửa sổ lại, vì bác còn phải ngủ cho đủ giấc.
 
-![Hình 1. Sáng thứ Tư, không rõ mấy giờ. Bác thợ bánh đã ngó ra mười một lần, và chẳng có ai mặc áo ngủ đi qua.](figs/4-bakery.svg)
+![Hình 1. Sáng thứ Tư, không rõ mấy giờ. Bác thợ bánh đã ngó ra mười một lần, và chẳng có cái mũ lông nào đi qua.](figs/4-bakery.svg)
 
 "Ông gác đêm đi phà mất rồi," những người trong hàng bảo nhau. Ai cũng biết chuyện ấy. Họ nghe bác thợ bện thừng nói, bác thợ bện thừng nghe ông trưởng bưu điện nói, ông trưởng bưu điện nghe Oliver nói. Còn Oliver thì nghe chính Oliver nói. Cậu hơi đỏ mặt và không nói gì.
 
@@ -190,7 +190,7 @@ Bốc thăm kiểu này công bằng ở chỗ ai cũng có khả năng như ai.
 
 ## Trên bến tàu
 
-Gần trưa thì có bánh mì. Bác thợ bánh ngó ra lần thứ mười hai, và vừa lúc ấy cậu út khoác áo ngủ đi qua. Cậu tốt bụng, và cậu đang rét.
+Gần trưa thì có bánh mì. Bác thợ bánh ngó ra lần thứ mười hai, và vừa lúc ấy bà hoa tiêu đi qua, mình khoác áo mưa vàng, đầu đội cái mũ lông của ông nội. Bà là người thực tế, và bà đang đói.
 
 Óc chó của Oliver cũng vơi đi. Cậu đã chia sáu quả, mỗi người hai quả. Còn một. Lúc nào cũng còn một.
 
