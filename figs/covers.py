@@ -22,6 +22,12 @@ def lines_of(text, width):
     return out
 
 
+def title_lines(text, width=16):
+    """The title in as few lines as `width` permits, and the lines as equal as possible."""
+    count = len(lines_of(text, width))
+    return next(out for out in (lines_of(text, w) for w in range(1, width + 1)) if len(out) == count)
+
+
 def scene_a1(colour):
     """The rubber sheet as a hill of arrows, with the cat on the one arrow that does not turn."""
     b = [f'<rect y="1290" width="{W}" height="510" fill="#efe6d0"/>']
@@ -64,11 +70,117 @@ def scene_s1(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'G1': scene_g1, 'S1': scene_s1}
+def scene_f1(colour):
+    """The twelve gates on the only line, one behind the other, with a reason in chalk under the first."""
+    b = [f'<rect y="1230" width="{W}" height="570" fill="#efe6d0"/>', f'<rect y="620" width="{W}" height="610" fill="#ece8f3"/>']
+    cx, eye = 600, 1170
+    b.append(f'<path d="M{cx - 6} {eye + 20} L{cx - 250} 1640 L{cx + 250} 1640 L{cx + 6} {eye + 20} Z" fill="#dccfb2"/>')
+    for k in range(16, -1, -1):
+        s = 0.8 ** k
+        y = eye + 20 + 430 * s
+        b.append(line(cx - 235 * s, y, cx + 235 * s, y, WOOD, 26 * s + 1))
+    b += [line(cx - 4, eye + 20, cx - 175, 1640, INK, 9), line(cx + 4, eye + 20, cx + 175, 1640, INK, 9)]
+    for k in range(11, -1, -1):
+        s = 0.77 ** k
+        foot, half, thick, spring = eye + 330 * s, 400 * s, 62 * s, eye - 150 * s
+        outer, inner = half, half - thick
+        fill = colour if k in (0, 11) else ('#a78bda' if k % 2 else '#c4b1e6')
+        b.append(f'<path d="M{cx - outer:.1f} {foot:.1f} V{spring:.1f} A{outer:.1f} {outer * .8:.1f} 0 0 1 {cx + outer:.1f} {spring:.1f} V{foot:.1f} H{cx + inner:.1f} '
+                 f'V{spring:.1f} A{inner:.1f} {inner * .76:.1f} 0 0 0 {cx - inner:.1f} {spring:.1f} V{foot:.1f} Z" fill="{fill}" stroke="{INK}" stroke-width="{1 + 2 * s:.1f}"/>')
+    b += [person('abel', 1010, 1650, 2.5, -1, 10), person('oliver', 190, 1650, 2.6, 1, 60), person('alice', 350, 1660, 2.6, 1, 30)]
+    b += [cat(800, 1660, 2.0)]
+    return b
+
+
+def scene_n1(colour):
+    """The river from its source, and a stake at each half of the way that is left."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#e9f1f6"/>']
+    b += [f'<path d="M{x - w} 960 L{x} {top} L{x + w} 960 Z" fill="#b9c7d3"/><path d="M{x - w * .3:.0f} {top + (960 - top) * .3:.0f} L{x} {top} L{x + w * .3:.0f} {top + (960 - top) * .3:.0f} L{x + w * .1:.0f} {top + (960 - top) * .22:.0f} L{x - w * .1:.0f} {top + (960 - top) * .34:.0f} Z" fill="#fff"/>'
+          for x, top, w in ((210, 720, 280), (980, 700, 300), (620, 660, 330))]
+    b.append(f'<path d="M0 960 Q600 880 {W} 960 V1800 H0 Z" fill="#f6f4ea"/>')
+
+    def middle(r):
+        return 580 - 210 * r * sin(4.2 * r), 930 + 700 * r
+
+    left, right = [], []
+    for i in range(61):
+        r = 1.25 * i / 60
+        x, y = middle(r)
+        left.append(f'{x - 4 - 190 * r:.1f} {y:.1f}')
+        right.append(f'{x + 4 + 190 * r:.1f} {y:.1f}')
+    b.append(f'<path d="M{" L".join(left + right[::-1])} Z" fill="{colour}" opacity=".8"/>')
+    for r, dx in ((1.0, -.3), (.86, .35), (.7, -.2), (.55, .3), (.4, -.1)):
+        x, y = middle(r)
+        b.append(f'<path d="M{x + dx * 190 * r - 40 * r:.1f} {y:.1f} q{20 * r:.1f} {-16 * r:.1f} {40 * r:.1f} 0 t{40 * r:.1f} 0" fill="none" stroke="#fff" stroke-width="{7 * r:.1f}" stroke-linecap="round"/>')
+    for k in range(8):
+        r = .8 * .5 ** k
+        x, y = middle(r)
+        x += 14 + 225 * r
+        b += [line(x, y, x, y - 14 - 240 * r, WOOD, 2 + 18 * r), f'<path d="M{x:.1f} {y - 14 - 240 * r:.1f} l{8 + 90 * r:.1f} {4 + 26 * r:.1f} l{-8 - 90 * r:.1f} {4 + 26 * r:.1f} Z" fill="{RED}"/>']
+    b += [person('oliver', 130, 1640, 2.6, 1, 50), person('alice', 285, 1655, 2.6, 1, 20), person('abel', 1110, 1660, 2.4, -1, 10)]
+    b += [cat(450, 1665, 1.9)]
+    return b
+
+
+def bell(x, y, s, c):
+    """A bell that hangs from the point (x, y)."""
+    return (f'<path d="M{x} {y} c{-16 * s:.1f} 0 {-20 * s:.1f} {14 * s:.1f} {-20 * s:.1f} {28 * s:.1f} q0 {14 * s:.1f} {-9 * s:.1f} {20 * s:.1f} h{58 * s:.1f} q{-9 * s:.1f} {-6 * s:.1f} {-9 * s:.1f} {-20 * s:.1f} '
+            f'c0 {-14 * s:.1f} {-4 * s:.1f} {-28 * s:.1f} {-20 * s:.1f} {-28 * s:.1f} Z" fill="{c}" stroke="{INK}" stroke-width="{2 * s:.1f}"/><circle cx="{x}" cy="{y + 53 * s:.1f}" r="{5.5 * s:.1f}" fill="{INK}"/>')
+
+
+def scene_t1(colour):
+    """Twelve hills in the evening: eleven bells in the open, and one door with a long number."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#fbead0"/>', '<circle cx="930" cy="790" r="74" fill="#f2b45f"/>']
+    rows = [(930, .8, '#cdbf9a', (110, 350, 600, 850, 1090)), (1130, 1.05, '#b9b183', (220, 480, 740, 1000)), (1330, 1.35, '#a3a56f', (130, 1070))]
+    for top, s, c, xs in rows:
+        for x in xs:
+            w = 230 * s
+            b.append(f'<path d="M{x - w:.0f} 1560 C{x - w * .55:.0f} 1560 {x - w * .5:.0f} {top} {x} {top} S{x + w * .55:.0f} 1560 {x + w:.0f} 1560 Z" fill="{c}" stroke="#8a8456" stroke-width="2"/>')
+            h = 96 * s
+            b += [line(x - 36 * s, top + 8, x - 36 * s, top - h, WOOD, 7 * s), line(x + 36 * s, top + 8, x + 36 * s, top - h, WOOD, 7 * s),
+                  f'<path d="M{x - 52 * s:.0f} {top - h:.0f} L{x} {top - h - 36 * s:.0f} L{x + 52 * s:.0f} {top - h:.0f} Z" fill="{colour}" stroke="{INK}" stroke-width="2"/>', bell(x, top - h + 2, s, GOLD)]
+    b.append(f'<path d="M250 1560 C390 1560 400 1190 600 1190 S810 1560 950 1560 Z" fill="#8d935c" stroke="#6f7446" stroke-width="3"/>')
+    b += [f'<path d="M500 1560 V1370 A100 100 0 0 1 700 1370 V1560 Z" fill="{WOOD}" stroke="{INK}" stroke-width="5"/>', line(600, 1272, 600, 1560, INK, 3),
+          f'<rect x="512" y="1366" width="176" height="56" rx="6" fill="{PAPER}" stroke="{INK}" stroke-width="3"/>', f'<text x="600" y="1406" font-size="37" text-anchor="middle" fill="{INK}">2021027</text>']
+    b.append(f'<rect y="1545" width="{W}" height="255" fill="#efe6d0"/>')
+    b += [person('oliver', 210, 1660, 2.5, 1, 60), person('alice', 380, 1665, 2.5, 1, 20), person('abel', 960, 1660, 2.5, -1, 20)]
+    b += [cat(790, 1668, 2.0)]
+    return b
+
+
+def scene_d1(colour):
+    """The town from the air: four parts, seven bridges on the map, the eighth one, and twenty outer islands."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#cfe3e8"/>']
+    for k in range(20):
+        a = radians(18 * k + 9)
+        x, y = 600 + 520 * cos(a), 1030 - 355 * sin(a)
+        b.append(f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="42" ry="25" fill="#dfe7bf" stroke="#7d8a55" stroke-width="3"/>')
+        b.append(f'<path d="M{x - 13:.0f} {y + 5:.0f} v-20 l13 -14 l13 14 v20 Z" fill="{(RED, GOLD, BLUE, GREEN)[k % 4]}" stroke="{INK}" stroke-width="2"/>')
+    parts = {'market': (500, 1040, 125, 62), 'upper': (560, 830, 220, 58), 'lower': (560, 1250, 220, 58), 'garden': (850, 1040, 95, 72)}
+    walks = [(440, 990, 440, 878), (560, 990, 560, 885), (440, 1090, 440, 1202), (560, 1090, 560, 1195), (615, 1040, 765, 1040), (720, 862, 815, 982), (720, 1218, 815, 1098)]
+    for x1, y1, x2, y2 in walks:
+        b += [line(x1, y1, x2, y2, INK, 30), line(x1, y1, x2, y2, '#e2c48f', 22)]
+    b.append(f'<path d="M352 852 C190 940 190 1140 352 1228" fill="none" stroke="{colour}" stroke-width="16" stroke-dasharray="26 16"/>')
+    for name, (x, y, rx, ry) in parts.items():
+        b.append(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="{"#b7cf8e" if name == "garden" else "#efe6d0"}" stroke="{WOOD}" stroke-width="5"/>')
+        n = max(2, rx // 42)
+        for i in range(n):
+            hx = x + (i - (n - 1) / 2) * 62
+            if name == 'garden':
+                b += [line(hx, y + 26, hx, y, WOOD, 7), f'<circle cx="{hx:.0f}" cy="{y - 16}" r="26" fill="{GREEN}"/>']
+            else:
+                b.append(f'<path d="M{hx - 20:.0f} {y + 26} v-34 l20 -24 l20 24 v34 Z" fill="{(RED, BLUE, GOLD)[i % 3]}" stroke="{INK}" stroke-width="2.5"/>')
+    b += [f'<rect y="1500" width="{W}" height="300" fill="#efe6d0"/>', f'<rect y="1494" width="{W}" height="14" fill="{WOOD}"/>']
+    b += [person('oliver', 220, 1660, 2.4, 1, 50), person('alice', 380, 1665, 2.4, 1, 20), person('abel', 1000, 1660, 2.4, -1, 10)]
+    b += [cat(640, 1665, 2.0)] + [paw(x, y, 2.2) for x, y in ((730, 1700), (790, 1672), (850, 1700))]
+    return b
+
+
+SCENES = {'A1': scene_a1, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'S1': scene_s1, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
-    colour, title = meta['colour'], lines_of(meta['title'][lang], 16)
+    colour, title = meta['colour'], title_lines(meta['title'][lang])
     b = [f'<rect width="{W}" height="{H}" fill="{PAPER}"/>'] + SCENES[code](colour)
     b += [f'<rect width="{W}" height="26" fill="{colour}"/>', f'<text x="90" y="150" font-size="44" fill="{colour}">{series["title"][lang]} · {code}</text>']
     b += [f'<text x="90" y="{290 + 118 * i}" font-size="112" font-weight="bold" fill="{INK}">{t}</text>' for i, t in enumerate(title)]
