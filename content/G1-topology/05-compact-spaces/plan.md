@@ -7,7 +7,7 @@ G1, Chapter 5, sections 5.1 to 5.6. This page is for writers. It tells the end.
 | Trouble | The palace of compact worlds in the north has asked the library for one packed suitcase. Whatever does not close properly is lost on the way |
 | Clock | The last coach leaves on Thursday evening. The chapter starts on Tuesday |
 | Mystery | A suitcase on the top shelf shuts and opens again by itself. It has done this for forty years |
-| Low point | 5.4. Oliver has bought a cheaper suitcase, and it opens. Then he turns over the letter of the palace. On the back it asks for Topolia itself, and Topolia has no end |
+| Low point | 5.4. Oliver has bought a cheaper suitcase, and it opens. Then Alice turns over the letter of the palace. On the back it asks for Topolia itself, and Topolia has no end |
 | Rescue | 5.5. Alice adds one single point that is far away on all sides |
 | Tool | Out of infinitely many, keep a few |
 | Door riddle | It is printed over 5.1. The answer is a compact space |
