@@ -25,6 +25,8 @@ The gate opens for people. For the hall it stays what it is, and the keeper shut
 
 New person: **Zita**, who works the telegraph in the city beyond the mountains (vi: cô Zita). Nobody sees her. She speaks only in telegrams, and she counts each word. She is the only new name.
 
+New thing: the grey board in the back room of the post office. It has an arm with chalk, which makes a dot lighter, and an arm with coal, which makes it darker. In winter it draws the weather maps. Thomas the postman works the telegraph, because he never loses count.
+
 People who come back: the keeper of the hall (6), who has no name and is never "he" or "she". The lamplighter of the dark room (6.6), an old woman who comes on Fridays. William the builder. Eleanor, who took the photograph. Frederick the potter (12) gives the round plate and the long plate of 13.1.
 
 ## The chain
@@ -36,8 +38,8 @@ People who come back: the keeper of the hall (6), who has no name and is never "
 | Wednesday | 13.3 One Wheel Turns, One Does Not | With one dead wheel all things come out as a stick. Oliver reads the machine like a repair man. The gate is two flat gates that work at the same time, and only one half of it is missing | so William must build a new middle machine |
 | Thursday | 13.4 The Worst Spoke | William brings two machines, and none of them is right. The one with the smaller mistakes on paper is the worse one. Both bolts slide | but a drop falls on the empty page. They are under the river, and nobody knows what is behind the gate |
 | Friday | 13.5 The Empty Hooks | The lamplighter knows who has seen the other bank, but she has forty letters to answer from gates that forget. Oliver and Alice make the ways back that cannot exist, as good as they can be | so she tells them about a young woman with a camera on the north hill, thirty years ago. It was Eleanor |
-| Friday night | 13.6 What the Wire Can Carry | The photograph is in the city. It has a million numbers, and the wire carries two in a second. Zita takes a small card apart to try it out, and nobody can beat the two heaviest pieces | so she takes the big picture apart in the night |
-| Saturday | 13.7 A Million Numbers | Piece after piece, the picture comes out of the wire. At first it looks like water. Then there is a wall, and in the wall is an arch with two lines. In the grass there is a small spot, and for that they ask for one small square | the gate opens on the garden |
+| Friday night | 13.6 What the Wire Can Carry | The photograph is in the city. It has a million numbers, and the wire carries two in a second. Zita takes a small card apart to try it out, and nobody can beat the two heaviest pieces. Twenty pieces of the big picture can come by 16:33, but on foot the picture would reach the gate at 18:03 | so they follow the cable. It goes in at Edmund's cellar window and runs along the ceiling of the hall, where the keeper dries dusters on it |
+| Saturday | 13.7 A Million Numbers | They carry the grey board and the telegraph into the hall and clamp them to the cable. Piece after piece, the picture comes out of the wire. At first it looks like water. Then there is a wall, and in the wall is an arch with two lines. In the grass there is a small spot, and for that they ask for one small square | the gate opens on the garden |
 
 The batons are a thing (the rod in the hole), a loss (the wheel), a debt (the work of William), a danger (the drop), a clue (the ladder) and a promise (Zita works at night).
 
