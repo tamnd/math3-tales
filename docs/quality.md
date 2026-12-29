@@ -74,6 +74,14 @@ The tale passes if four of five can say on the next day why the first guess fail
 
 Report a reading with the [reading form](https://github.com/tamnd/math3-tales/issues/new?template=reading.yml).
 
-## State of the first tales
+## What the pilot taught
 
-The tales of v0.1.0 passed the program and the eyes of their writer. No other person has given them scores, and no reader has tested them. The release notes say this until it changes.
+These faults came up while the 14 tales of the pilot chapters were written. The program cannot find the first two. Look for them in each new tale.
+
+- **More on the card than in the source.** A card had the night of a test run, and another had the month of a paper. The sources did not give them. Read the finished card again with the source open beside it.
+- **A label on top of a thing.** Letters covered a face, a number lay on a house, and an axis ran through the name of a room. Look at each picture, and look at each play in its first state, its last state and one state between.
+- **Too long.** The first tale of each pilot chapter has about 2,300 words, and the last ones have 3,500 and 4,500. A longer tale is not a better tale. See the lengths in [writing.md](writing.md).
+
+## State of the tales
+
+All tales passed the program and the eyes of their writer. No other person has given them scores, and no reader has tested them. The release notes say this until it changes. The readings that we still need are in the issues with the label [kind/reading](https://github.com/tamnd/math3-tales/labels/kind%2Freading).

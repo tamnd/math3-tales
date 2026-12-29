@@ -13,11 +13,11 @@ The reader is afraid of formal mathematics, or left it at school and was glad to
 | Elementary, S1 to S8 | A child of 5 to 10, and an adult who reads aloud | 250 to 500 |
 | Middle, S9 to S14 | A pupil of 11 to 14 | 500 to 900 |
 | High, S15 to S24 | A pupil of 15 to 18 | 800 to 1,300 |
-| Undergraduate | An adult who finished school | 900 to 2,000 |
-| Graduate | A reader of the undergraduate volumes | 1,300 to 2,100 |
-| Research | A reader who wants to see the edge of the map | 1,300 to 2,200 |
+| Undergraduate | An adult who finished school | 1,500 to 3,000 |
+| Graduate | A reader of the undergraduate volumes | 1,500 to 3,000 |
+| Research | A reader who wants to see the edge of the map | 1,500 to 3,000 |
 
-The numbers are a guide. No program checks them.
+The numbers are a guide. No program checks them. The tales of the pilot chapters have 2,300 to 4,500 words in the whole file. Read them for the parts and not for the length. If a tale is longer than 3,000 words, look for the scene that you can cut.
 
 ## The idea
 
