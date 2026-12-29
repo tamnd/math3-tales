@@ -139,7 +139,7 @@ def scene_t1(colour):
             h = 96 * s
             b += [line(x - 36 * s, top + 8, x - 36 * s, top - h, WOOD, 7 * s), line(x + 36 * s, top + 8, x + 36 * s, top - h, WOOD, 7 * s),
                   f'<path d="M{x - 52 * s:.0f} {top - h:.0f} L{x} {top - h - 36 * s:.0f} L{x + 52 * s:.0f} {top - h:.0f} Z" fill="{colour}" stroke="{INK}" stroke-width="2"/>', bell(x, top - h + 2, s, GOLD)]
-    b.append(f'<path d="M250 1560 C390 1560 400 1190 600 1190 S810 1560 950 1560 Z" fill="#8d935c" stroke="#6f7446" stroke-width="3"/>')
+    b.append('<path d="M250 1560 C390 1560 400 1190 600 1190 S810 1560 950 1560 Z" fill="#8d935c" stroke="#6f7446" stroke-width="3"/>')
     b += [f'<path d="M500 1560 V1370 A100 100 0 0 1 700 1370 V1560 Z" fill="{WOOD}" stroke="{INK}" stroke-width="5"/>', line(600, 1272, 600, 1560, INK, 3),
           f'<rect x="512" y="1366" width="176" height="56" rx="6" fill="{PAPER}" stroke="{INK}" stroke-width="3"/>', f'<text x="600" y="1406" font-size="37" text-anchor="middle" fill="{INK}">2021027</text>']
     b.append(f'<rect y="1545" width="{W}" height="255" fill="#efe6d0"/>')
