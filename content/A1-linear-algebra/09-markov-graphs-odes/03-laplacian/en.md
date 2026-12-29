@@ -74,11 +74,11 @@ They all looked up. The flag above their heads stood at fifty. So did the flag o
 
 It was the first time that anybody saw Rowan smile. "Equal flags, whole bridge," they said. "Unequal flags, broken bridge. I'll paint that on a board. And Goat and Post are equal too, twenty and twenty, so that bridge is whole as well, and if I could only get to Goat Island, I would be ..."
 
-"What time is it?" asked Alice.
+"How many apples have you got in your pocket?" asked Alice.
 
-Rowan looked at their watch. "Twenty past nine."
+Rowan looked. "Two."
 
-"I've got twenty past nine too," said Alice. "Is there a pipe between us?"
+"I've got two as well," said Alice. "Is there a pipe between us?"
 
 Nobody spoke. The wind turned a page in the professor's book, and he let it.
 
