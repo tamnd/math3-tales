@@ -463,7 +463,28 @@ def build_web(vols, version):
             text = text.replace("{{" + key + "}}", value)
         (out / lang / "index.html").write_text(text, encoding="utf-8")
     (out / "index.html").write_text((ROOT / "web/start.html").read_text(encoding="utf-8"), encoding="utf-8")
+    (out / "covers").mkdir()
+    for volume in vols:
+        for lang in LANGS:
+            shutil.copy(cover(volume, lang, "svg"), out / "covers")
+    (out / "tales.json").write_text(json.dumps(tales_list(vols, version), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"web: {len(jobs)} pages")
+
+
+def tales_list(vols, version):
+    """The list of the volumes, chapters and tales for other programs, for example the site math3.tamnd.com."""
+    def both(make):
+        return {lang: make(lang) for lang in LANGS}
+
+    def one(t):
+        return {"number": t.number, "page": t.page, "title": both(t.title), "play": (t.path / "play.js").exists()}
+
+    return {"format": 1, "version": version, "title": series()["title"], "volumes": [
+        {"code": v.code, "title": v.meta["title"], "about": v.meta["about"], "level": v.level, "handbook": v.meta["handbook"], "colour": v.meta["colour"],
+         "sections": sum(k[0] == v.code for k in handbook()), "cover": both(lambda lang: f"covers/{v.code}-{lang}.svg"),
+         "files": both(lambda lang: {ext: v.file(lang, ext) for ext in ("pdf", "epub")}),
+         "chapters": [{"number": c.number, "title": c.meta["title"], "tales": [one(t) for t in c.tales]} for c in v.chapters if c.tales]}
+        for v in vols]}
 
 
 def assemble(volume, lang, pictures):

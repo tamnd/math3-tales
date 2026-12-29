@@ -26,7 +26,7 @@ The level of a tale is the level of its volume. A tale of a school volume is for
 
 ## Read
 
-The [latest release](https://github.com/tamnd/math3-tales/releases/latest) has a PDF and an EPUB of each volume, in English and in Vietnamese. It also has the web edition as a zip file. Open `index.html` in a browser to use the plays. The web edition needs no network.
+The [latest release](https://github.com/tamnd/math3-tales/releases/latest) has a PDF and an EPUB of each volume, in English and in Vietnamese. It also has the web edition as a zip file. Open `index.html` in a browser to use the plays. The web edition needs no network. Its file `tales.json` lists the volumes, the chapters and the tales, and `covers/` has the covers. The site [math3.tamnd.com](https://math3.tamnd.com) uses them to show the tales online.
 
 ## State
 
