@@ -53,7 +53,7 @@ It is cut in the step before the gate, and one can read it only when the lantern
 | --- | --- | --- |
 | 13.1 | Alice. A cross that is turned by a quarter comes out too narrow at the start and too wide at the end, so it was square in between | Oliver, who sends the two lines of the door through, because that was right for the plate of Frederick |
 | 13.2 | Alice finds the three machines | Oliver, who has the right egg with a cat that stands on its head. The tale ends with a loss, and it is his fault |
-| 13.3 | Oliver | Alice, who looks for the missing half in a gate that has it already |
+| 13.3 | Oliver | Alice, who sends one half after the other. That is times and not plus |
 | 13.4 | Oliver. A door does not take the average | Alice and William, who look at the four numbers and not at the spokes |
 | 13.5 | Oliver leaves the nought alone, Alice finds the shortest rod | The lamplighter, who wants her own rod back and cannot get it |
 | 13.6 | Alice | Oliver, who thinks that a mixture must be better than two of five |
@@ -71,7 +71,8 @@ The professor draws squares of chalk on the floor, each as wide as a hand, round
 | The wheels | The long one 3√5, about 6.71, and the short one √5, about 2.24. The long one is exactly three times the short one, and together they make 15 |
 | The turns | First 71.6 degrees to the right, last 45 degrees to the left |
 | The two halves | Rows 1.5 4.5 and 1.5 4.5 for the strong half, rows 1.5 −0.5 and −1.5 0.5 for the weak half |
-| The mistakes of William, in hundredths | First machine: 3 0 over 0 2. Second machine: 2 2 over 2 2. The worst spoke of the first is wrong by 3, that of the second by 4. The bolt allows 3.5 |
+| The mistakes of William, in pages. A page is a thousandth of a hand | First machine: 6 0 over 0 6. Second machine: 4 4 over 4 4. The worst spoke of the first is wrong by 6, that of the second by 8. Seven pages fit beside the bolt. So wheels of 6.71 and 2.24 pass, and 6.7 and 2.2 do not (13.2) |
+| The way through the hall | 13 stretches, more than ten thousand paces. The end is 140 paces straight across from the stairs, under the river or just behind it. The river is 100 metres wide |
 | Gate 88 in 13.4 | Rows 1 1 and 1 1.01. The ratio of its wheels is about 402 |
 | The gate that forgets in 13.5 | Rows 1 2 and 2 4. It has the wheels 5 and 0. The rod (3, 1) came out as (5, 10), and the way back gives (1, 2) |
 | The card in 13.6 | Five pieces with the weights 20, 10, 4, 2 and 1. The two heaviest hold 500 of 521 parts |
