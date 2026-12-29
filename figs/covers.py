@@ -148,6 +148,34 @@ def scene_n1(colour):
     return b
 
 
+def crane(x, y, s, flip=1):
+    """A crane in flight; (x, y) is the middle of its body."""
+    g = f'<g transform="translate({x} {y}) scale({s * flip} {s})" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round">'
+    g += '<path d="M-14 1 L-44 7 M-14 3 L-43 11" fill="none"/><path d="M-16 0 C-6 -8 8 -8 16 -3 L44 -9 L46 -7 L17 3 C6 9 -8 8 -16 0 Z" fill="#fff"/>'
+    g += f'<path d="M44 -9 L58 -10 L46 -6 Z" fill="{GOLD}"/><circle cx="43" cy="-9" r="3.4" fill="{RED}" stroke="none"/>'
+    return g + '<path d="M-9 -4 C-18 -26 -34 -40 -52 -44 C-34 -20 -20 -8 8 -4 Z" fill="#fff"/><path d="M-6 -4 C0 -26 14 -42 32 -48 C28 -28 20 -12 12 -4 Z" fill="#fff"/><path d="M-52 -44 L-40 -30 M32 -48 L27 -32" stroke-width="4"/></g>'
+
+
+def scene_n2(colour):
+    """The ridge around the white patch with its eight stones, a cloud inside, and a crane on its way there."""
+    b = [f'<rect y="560" width="{W}" height="1240" fill="#dcecf2"/>', '<path d="M0 960 L170 740 L300 880 L470 650 L640 860 L800 690 L960 880 L1100 730 L1200 840 V1300 H0 Z" fill="#a9c1cf"/>']
+    b += [f'<path d="M{x} {y} l{-w} {h} l{w * .5} {-h * .25} l{w * .45} {h * .3} l{w * .5} {-h * .3} l{w * .45} {h * .2} Z" fill="#fff"/>' for x, y, w, h in ((170, 740, 52, 66), (470, 650, 62, 84), (800, 690, 62, 74), (1100, 730, 56, 66))]
+    b.append('<path d="M0 1110 C160 1000 260 960 420 930 C560 905 760 905 880 940 C1010 975 1110 1020 1200 1090 V1520 H0 Z" fill="#7fa389"/>')
+    b.append(f'<ellipse cx="600" cy="1160" rx="452" ry="196" fill="#b98f5e"/><ellipse cx="600" cy="1148" rx="430" ry="178" fill="#e9dcc0" stroke="{colour}" stroke-width="7" stroke-dasharray="22 14"/>')
+    b.append('<ellipse cx="600" cy="1156" rx="372" ry="138" fill="#fff"/>')
+    b += [f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="{c}"/>' for x, y, rx, ry, c in ((420, 1130, 150, 74, '#eef4f7'), (590, 1098, 190, 92, '#f7fafb'), (770, 1130, 156, 76, '#eef4f7'), (520, 1180, 200, 70, '#fff'), (700, 1186, 190, 66, '#fff'))]
+    for k in range(8):
+        a = radians(45 * k - 90 + 12)
+        x, y = 600 + 430 * cos(a), 1148 - 178 * sin(a)
+        b.append(f'<path d="M{x - 17:.0f} {y + 12:.0f} L{x - 12:.0f} {y - 40:.0f} Q{x:.0f} {y - 56:.0f} {x + 12:.0f} {y - 40:.0f} L{x + 17:.0f} {y + 12:.0f} Z" fill="#8a8f98" stroke="{INK}" stroke-width="3.5"/>')
+    b += [f'<path d="{d}" fill="none" stroke="#4f9fc4" stroke-width="{w}" stroke-linecap="round"/>' for d, w in (('M250 1290 C220 1360 260 1400 200 1500', 13), ('M620 1334 C660 1390 600 1430 640 1500', 16), ('M960 1284 C1010 1350 960 1410 1010 1500', 13))]
+    b += [crane(790, 800, 2.6, -1), crane(960, 690, 1.5, -1)]
+    b += [f'<rect y="1500" width="{W}" height="300" fill="#efe6d0"/>', f'<rect y="1494" width="{W}" height="14" fill="{WOOD}"/>']
+    b += [person('oliver', 220, 1660, 2.4, 1, 50), person('alice', 380, 1665, 2.4, 1, 20), person('abel', 1000, 1660, 2.4, -1, 10)]
+    b += [cat(640, 1665, 2.0)] + [paw(x, y, 2.2) for x, y in ((730, 1700), (790, 1672), (850, 1700))]
+    return b
+
+
 def bell(x, y, s, c):
     """A bell that hangs from the point (x, y)."""
     return (f'<path d="M{x} {y} c{-16 * s:.1f} 0 {-20 * s:.1f} {14 * s:.1f} {-20 * s:.1f} {28 * s:.1f} q0 {14 * s:.1f} {-9 * s:.1f} {20 * s:.1f} h{58 * s:.1f} q{-9 * s:.1f} {-6 * s:.1f} {-9 * s:.1f} {-20 * s:.1f} '
@@ -202,7 +230,7 @@ def scene_d1(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'S1': scene_s1, 'T1': scene_t1}
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'S1': scene_s1, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
