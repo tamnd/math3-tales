@@ -5,6 +5,7 @@ Each picture is an SVG file that is drawn from the numbers of the tale. Run: uv 
 import os
 import sys
 from math import atan2, cos, hypot, radians, sin
+from xml.parsers import expat
 
 INK, BLUE, RED, GREEN, GOLD = '#3b3a36', '#1d4ed8', '#c2410c', '#4d7c5a', '#c79a2b'
 PAPER, SOFT, WOOD = '#fffdf7', '#d8d2c2', '#b08a5b'
@@ -12,6 +13,7 @@ PAPER, SOFT, WOOD = '#fffdf7', '#d8d2c2', '#b08a5b'
 def save(name, w, h, body, title):
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
          f'font-family="Libertinus Serif, Georgia, serif"><title>{title}</title><rect width="{w}" height="{h}" fill="{PAPER}"/>{"".join(body)}</svg>\n')
+    expat.ParserCreate().Parse(s, True)  # a picture that is not correct XML must fail here, not in the reader's browser
     folder = os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), 'figs')
     os.makedirs(folder, exist_ok=True)
     with open(os.path.join(folder, name), 'w', encoding='utf-8') as out:
