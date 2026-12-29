@@ -224,7 +224,7 @@ Có bao nhiêu cách đặt một thứ tự bộ phận lên một nhóm ngư�
 :::
 
 ::: links
-**Truyện sau:** 6.7, *Bậc thấp nhất trong những bậc cao*. Năm cán cờ dựa vào một cầu thang. Phải treo một vòng hoa cao hơn tất cả, nhưng không được cao thừa một bậc nào.
+**Truyện sau:** 6.7, *Bậc thấp nhất trong những bậc cao*. Năm cán cờ dựa vào một cầu thang. Phải treo một vòng lá cao hơn tất cả, nhưng không được cao thừa một bậc nào.
 
 **Quay lại:** 5.7, *Người thư ký đọc những tấm vé*. Ở đó hai bà cụ lần đầu đứng trước một cánh cửa. Và 6.2, nơi cửa sau từng mở ra mà không ai bước vào.
 
