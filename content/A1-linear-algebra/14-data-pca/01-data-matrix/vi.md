@@ -7,7 +7,7 @@ Muốn sang vườn của bà Margaret, phải đi qua một cây cầu gỗ h�
 
 Diên vĩ là loài hoa vội vàng. Chúng nở vào buổi sáng, và chỉ vài hôm sau đã tàn. Bởi vậy sáng nào cũng thế, trước khi tưới cây, bà Margaret mang một chiếc thước nhỏ và một cuốn sổ ra vườn, cúi xuống từng bông hoa mới nở rồi ghi lại kích thước của nó, cẩn thận như thợ may đo áo cho một vị khách quý. Hoa thì tàn, còn những con số thì không biết tàn. Đến mùa xuân này, trong sổ đã có một nghìn bông.
 
-Oliver mở sổ ra, định bụng sẽ gặp một khu vườn. Cậu chỉ gặp những con số. Chúng đứng thành hàng ngay ngắn từ trang này sang trang khác, như một đội lính đã đứng nghiêm lâu đến mức chẳng còn ai nhớ là để làm gì.
+Oliver mở sổ ra, cứ ngỡ sẽ gặp cả một khu vườn. Cậu chỉ gặp những con số. Chúng đứng thành hàng ngay ngắn từ trang này sang trang khác, như một đội lính đã đứng nghiêm lâu đến mức chẳng còn ai nhớ là để làm gì.
 
 "Cháu tưởng đây là sổ về hoa," cậu nói, giọng hơi thất vọng.
 
@@ -31,7 +31,7 @@ Alice chép ra năm bông. Mọi số đo đều tính bằng xen-ti-mét.
 | 4 | 6,5 | 3,0 | 5,8 | 2,2 |
 | 5 | 5,9 | 3,0 | 5,1 | 1,8 |
 
-Rồi cô gọt bút chì và gọi từng bông hoa trở lại. Số bảo dài bao nhiêu, cô vẽ dài bấy nhiêu. Năm bông hoa đã tàn từ lâu lần lượt hiện ra trên giấy, đúng với kích thước ngày chúng nở.
+Rồi cô gọt bút chì và gọi từng bông hoa trở lại. Số bảo dài rộng bao nhiêu, cô vẽ đúng bấy nhiêu. Năm bông hoa đã tàn từ lâu lần lượt hiện ra trên giấy, đúng với kích thước ngày chúng nở.
 
 ![Hình 2. Một đài hoa và một cánh hoa của mỗi bông, vẽ lại từ các số đo theo cùng một tỉ lệ.](figs/02-vi.svg)
 
@@ -43,13 +43,13 @@ Bốn số đo của một bông hoa, viết theo đúng thứ tự, tạo thàn
 
 $$\mathbf x_1=(5{,}1;\ 3{,}5;\ 1{,}4;\ 0{,}2)$$
 
-Alice xếp năm vector chồng lên nhau, mỗi bông một hàng. Khu vườn, với cả ong bướm và mùi đất ẩm, thu lại thành một bảng số nhỏ nằm gọn trong lòng bàn tay. Bảng ấy gọi là **ma trận dữ liệu**, ký hiệu là $X$.
+Alice xếp năm vector chồng lên nhau, mỗi bông một hàng. Khu vườn, với cả ong bướm và mùi đất ẩm, thu lại thành một bảng số nhỏ nằm gọn trong lòng bàn tay. Mỗi cột trong bảng là một **đặc điểm**, tức là một thứ được đo theo cùng một cách ở mọi bông hoa. Cả bảng gọi là **ma trận dữ liệu**, ký hiệu là $X$.
 
 ![Hình 3. Ma trận dữ liệu của năm bông hoa. Đọc theo hàng thì gặp một bông hoa, đọc theo cột thì gặp một đặc điểm.](figs/03-vi.svg)
 
 Đây là một trang sách kỳ quặc, vì đọc ngang hay đọc dọc đều ra chuyện. Đọc ngang hàng 3, ta nghe trọn tiểu sử của bông số 3. Đọc dọc cột 3, ta nghe chuyện về chiều dài cánh hoa, do cả năm bông lần lượt kể.
 
-Tên loài thì phải đứng ngoài. Nó là một cái nhãn, không phải một số đo, và chẳng ai biết cộng "setosa" với "virginica" thì được gì. Bà Margaret để nó ở bên lề, như người ta giữ tấm thiệp đề tên khách, để sau này kiểm tra xem các con số có tự xếp hoa vào đúng nhóm hay không.
+Tên loài thì phải đứng ngoài. Đó là cái nhãn chứ không phải số đo, và chẳng ai biết cộng "setosa" với "virginica" thì được gì. Bà Margaret ghi tên loài ở bên lề, như người ta giữ tấm thiệp đề tên khách, để sau này kiểm tra xem các con số có tự xếp hoa vào đúng nhóm hay không.
 
 Nếu có $n$ vật và mỗi vật có $d$ đặc điểm, ma trận dữ liệu có $n$ hàng và $d$ cột. Cả cuốn sổ là một ma trận $1000\times4$. Không chỉ hoa mới chịu xếp hàng như vậy:
 
@@ -61,7 +61,7 @@ Nếu có $n$ vật và mỗi vật có $d$ đặc điểm, ma trận dữ liệ
 | Một thành phố | Dân số, diện tích, lượng mưa |
 | Một bản nhạc | Độ mạnh của từng tần số |
 
-Khi đã đứng vào hàng, hành tinh và bông hoa được đối xử như nhau. Điều gì ta sắp làm với hoa, ta cũng làm được với hành tinh.
+Khi đã đứng vào hàng, hành tinh và bông hoa được đối xử như nhau. Làm được gì với hoa thì cũng làm được y như thế với hành tinh.
 
 ## Giống nhau nghĩa là gần nhau
 
@@ -71,25 +71,27 @@ Alice chọn hai đặc điểm, kẻ hai trục, rồi chấm mỗi bông hoa t
 
 Hai bông hoa có số đo gần bằng nhau thì hai điểm nằm gần nhau. Hai nhóm hiện ra ngay, mỗi nhóm một góc trời.
 
-Nhưng mỗi bông hoa có tới bốn số đo, nên chỗ ở thật sự của nó là một không gian bốn chiều. Không ai vẽ được không gian ấy, kể cả giáo sư Abel, dù ông từng làm hỏng khá nhiều giấy để thử. May thay, ta không cần nhìn thấy một nơi mới đo được đường đi trong đó. Quy tắc vẫn như trên mặt giấy: lấy hiệu của từng số đo, bình phương, cộng lại, rồi lấy căn bậc hai. Từ bông 1 đến bông 2:
+Nhưng mỗi bông hoa có tới bốn số đo, nên chỗ ở thật sự của nó là một không gian bốn chiều. Không ai vẽ được không gian ấy, kể cả giáo sư Abel, dù ông từng làm hỏng khá nhiều giấy để thử. May thay, ta không cần nhìn thấy một nơi mới đo được khoảng cách trong đó. Trên mặt giấy, việc này có định lí Pythagoras lo: hai hiệu số là hai cạnh góc vuông, khoảng cách là cạnh huyền. Số đo thứ ba đứng vuông góc với cả tờ giấy, thế là lại dùng Pythagoras được lần nữa, và đến số đo thứ tư thì thêm một lần nữa. Mỗi lần như vậy chỉ cộng thêm một bình phương. Vậy cứ lấy hiệu của từng số đo, bình phương, cộng lại, rồi lấy căn bậc hai. Từ bông 1 đến bông 2:
 
 $$\sqrt{0{,}2^2+0{,}5^2+0^2+0^2}\approx0{,}54$$
 
-Làm như vậy với mọi cặp, ta được một bảng đường đi giữa năm bông hoa.
+Làm như vậy với mọi cặp, ta được bảng khoảng cách giữa năm bông hoa.
 
 ![Hình 5. Khoảng cách giữa các bông hoa, tính bằng cả bốn số đo. Ô càng nhạt thì hai bông càng giống nhau.](figs/05-vi.svg)
 
-Những ô nhạt rủ nhau tụ lại thành hai khối: bông 1 với bông 2, và bông 3, 4, 5 với nhau. Đó chính là hai nhóm trong Hình 2. Lần này không ai phải nhìn hoa cả. Câu hỏi của bà Margaret, bà hỏi bằng tiếng của hoa, đã được dịch sang tiếng của những con số: điểm nào nằm gần điểm nào?
+Những ô nhạt rủ nhau tụ lại thành hai khối: bông 1 với bông 2, và bông 3, 4, 5 với nhau. Đó chính là hai nhóm trong Hình 2. Lần này chính những con số đã tìm ra. Nói cho công bằng, chúng cũng gặp may, vì hoa cùng nhóm vốn đã đứng ở những hàng cạnh nhau. Xếp theo thứ tự khác thì khoảng cách vẫn thế, nhưng các ô nhạt sẽ nằm tản mát khắp bảng. Bà Margaret hỏi bằng tiếng của hoa. Giờ câu hỏi ấy đã sang tiếng của những con số: điểm nào nằm gần điểm nào?
+
+Nhưng ngoài lề ghi ba loài, mà trong bảng chỉ có hai khối. Bông 5 là virginica, vậy mà lại ở gần bông 3, một bông versicolor, hơn là gần bông 4 cùng họ với mình. Khoảng cách biết ai ở gần ai chứ không biết tên ai cả, và với năm bông hoa này, nhìn khoảng cách thì chưa tách được hai loài sau.
 
 ## Bông hoa trung bình không tồn tại
 
-Mỗi bông hoa một điểm, nên một nghìn bông là cả một đám mây. Muốn nói đám mây ở đâu, không cần chỉ từng giọt nước, chỉ cần chỉ vào giữa. Alice thử với năm bông của mình. Cô lấy trung bình từng cột và được một bông hoa mới, một bông chưa ai trồng bao giờ:
+Mỗi bông hoa một điểm, nên một nghìn bông là cả một đám mây. Muốn nói đám mây ở đâu, chẳng ai trỏ từng giọt nước, người ta trỏ vào giữa. Alice thử với năm bông của mình. Cô lấy trung bình từng cột và được một bông hoa mới, một bông chưa ai trồng bao giờ:
 
 $$\mathbf m=(5{,}74;\ 3{,}16;\ 3{,}68;\ 1{,}20)$$
 
 Oliver lập luận rất chặt chẽ. Trung bình nghĩa là bình thường. Bình thường nghĩa là ở đâu cũng có. Vậy thì bông hoa trung bình ở đâu cũng có, và người nào có thước sẽ tìm ra nó trước bữa trà. Cậu cầm thước chạy đi.
 
-Cậu quay về khi trà đã nguội, đầu gối lấm đất. Bông nào vừa đài thì lệch cánh. Bông nào vừa cánh thì lệch đài. Thứ duy nhất trong vườn dài đúng $3{,}7$ xen-ti-mét mà chịu nằm yên cho cậu đo là một con ốc sên, nhưng nó không có đài hoa. Suốt bữa trà, Alice viết bài thơ này lên mép khăn giấy:
+Cậu quay về khi trà đã nguội, đầu gối lấm đất. Bông nào vừa đài thì lệch cánh. Bông nào vừa cánh thì lệch đài. Thứ duy nhất trong vườn dài đúng $3{,}7$ xen-ti-mét mà chịu nằm yên cho cậu đo là một con ốc sên, mà ốc sên thì chẳng có đài cũng chẳng có cánh. Suốt bữa trà, Alice viết bài thơ này lên mép khăn giấy:
 
 ::: {.verse}
 **Nàng Trung Bình**
@@ -104,24 +106,24 @@ Cậu quay về khi trà đã nguội, đầu gối lấm đất. Bông nào v�
 | Cánh vừa thì đài lệch,
 | Có bông nào khớp đâu!
 |
-| Chỉ có bà ốc nhỏ
+| Chỉ có chú ốc sên
 | Dài đúng cỡ, nằm im.
-| Nhưng ốc không có cánh,
-| Cậu lại đứng dậy tìm.
+| Nhưng ốc làm gì có
+| Cánh hoa cho cậu tìm.
 |
 | "Nàng ở đâu, hỡi gió?"
 | Gió cười, khẽ đung đưa:
-| "Nàng là nơi cân lại
-| Kẻ thiếu với người thừa."
+| "Ở nơi ván nằm thẳng,
+| Bên thiếu cân bên thừa."
 :::
 
 Ngọn gió trong bài thơ nói đúng. Hãy tưởng tượng chiều dài cánh hoa được khắc dọc một tấm ván, và mỗi bông hoa là một quả bóng đặt đúng vào vạch của mình. Năm quả bóng nặng như nhau.
 
 ![Hình 6. Trung bình là điểm tựa giữ cho tấm ván thăng bằng. Trong năm bông hoa, không bông nào đứng ở đó.](figs/06-vi.svg)
 
-Đó là chỗ duy nhất có thể đặt điểm tựa mà tấm ván không nghiêng. Tổng các phần kém ở bên trái bằng đúng tổng các phần hơn ở bên phải. Điểm tựa rơi vào khoảng trống giữa hai nhóm, nơi không có quả bóng nào.
+Đó là chỗ duy nhất có thể đặt điểm tựa mà tấm ván không nghiêng. Bên trái, mỗi bông thiếu một ít so với trung bình; bên phải, mỗi bông thừa một ít. Tổng phần thiếu bằng đúng tổng phần thừa. Điểm tựa rơi vào khoảng trống giữa hai nhóm, nơi không có quả bóng nào.
 
-Trọng tâm của một chiếc nhẫn cũng vậy. Nó nằm giữa lỗ tròn, nơi không có lấy một chút vàng. Trung bình chỉ cho ta tâm của đám mây. Nó không hứa rằng có ai đang ở nhà.
+Trọng tâm của một chiếc nhẫn cũng vậy. Trọng tâm ấy nằm giữa lỗ tròn, nơi không có lấy một chút vàng. Trung bình cho ta biết tâm của đám mây, chứ chẳng hứa ở đó có bông hoa nào. Trung bình còn rất dễ bị lôi kéo. Giả sử bà Margaret quên một dấu phẩy và ghi cánh của bông 5 dài $51$, điểm tựa sẽ chạy theo mỗi quả bóng ấy, và cánh hoa trung bình sẽ dài $12{,}86$ xen-ti-mét, dài hơn mọi cánh hoa thật trong sổ.
 
 ## Di chuyển khu vườn về gốc tọa độ
 
@@ -131,27 +133,27 @@ Alice lấy từng bông hoa trừ đi trung bình:
 
 $$\mathbf z_i=\mathbf x_i-\mathbf m$$
 
-Việc này gọi là **định tâm** dữ liệu. Các hàng mới tạo thành ma trận $Z$.
+Việc này gọi là **định tâm** dữ liệu. Các hàng mới tạo thành ma trận $Z$. Riêng bông hoa trung bình thì thành $(0;\ 0;\ 0;\ 0)$. Điểm mà mọi số đo đều bằng $0$ gọi là **gốc tọa độ**. Vậy là cả khu vườn đã dời chỗ, và tâm của khu vườn bây giờ nằm ngay ở gốc.
 
 ![Hình 7. Ma trận đã định tâm. Màu cho biết mỗi số đo lớn hơn hay nhỏ hơn trung bình, và chênh lệch nhiều hay ít.](figs/07-vi.svg)
 
-Bây giờ con số nào cũng biết nói. Đài hoa của bông số 3 thưa rằng nó dài hơn trung bình $0{,}56$ xen-ti-mét. Ở cột chiều dài cánh hoa, hai bông đầu xanh đậm như chiều muộn, ba bông sau ửng màu cam, và hai nhóm lại hiện ra. Mỗi cột có tổng bằng $0$, vì tấm ván vẫn thăng bằng.
+Bây giờ con số nào cũng biết nói. Đài hoa của bông số 3 thưa rằng mình dài hơn trung bình $0{,}56$ xen-ti-mét. Ở cột chiều dài cánh hoa, hai bông đầu xanh như trời vừa tối, ba bông sau ửng màu cam, và hai nhóm lại hiện ra. Mỗi cột có tổng bằng $0$, vì tấm ván vẫn thăng bằng.
 
 Nhưng Oliver thấy lo. Mọi con số đều đã đổi, không còn số nào như cũ. Liệu những bông hoa vốn giống nhau có trở thành xa lạ?
 
-Giáo sư Abel đang đọc báo dưới gốc sồi. Ông không giải thích gì, chỉ đẩy tờ báo từ chỗ nắng sang chỗ râm. Cả trang báo đã sang chỗ khác, vậy mà chữ nào ở cạnh chữ nào vẫn ở nguyên cạnh chữ ấy.
+Giáo sư Abel đang đọc báo dưới gốc sồi. Ông không giải thích gì, chỉ đẩy tờ báo từ chỗ nắng sang chỗ râm. Cả trang báo đã sang chỗ khác, vậy mà chữ nào vẫn cạnh chữ nấy.
 
 ![Hình 8. Định tâm đẩy cả đám mây về gốc tọa độ. Hình dạng của đám mây không đổi.](figs/08-vi.svg)
 
-Đám mây cũng thế. Mọi điểm cùng dời đi một đoạn như nhau, nên khoảng cách giữa chúng vẫn giữ nguyên. Khi so sánh hai bông hoa, phần $\mathbf m$ đã trừ ở cả hai lặng lẽ triệt tiêu:
+Đám mây cũng thế. Mọi điểm cùng dời đi một đoạn như nhau theo cùng một hướng, nên khoảng cách giữa chúng vẫn giữ nguyên. Khi so sánh hai bông hoa, phần $\mathbf m$ đã trừ ở cả hai lặng lẽ triệt tiêu:
 
 $$(\mathbf x_i-\mathbf m)-(\mathbf x_j-\mathbf m)=\mathbf x_i-\mathbf x_j$$
 
-"Ta không cần biết khu vườn nằm ở đâu," giáo sư nói, mắt vẫn không rời tờ báo. "Ta cần biết những bông hoa khác nhau như thế nào." Định tâm bỏ đi điều thứ nhất và giữ nguyên vẹn điều thứ hai.
+"Chúng ta không cần biết khu vườn nằm ở đâu," giáo sư nói, mắt vẫn không rời tờ báo. "Chúng ta cần biết những bông hoa khác nhau thế nào." Định tâm quên chỗ ở của khu vườn, chỉ giữ lại chỗ khác nhau giữa các bông hoa.
 
-## Đặc điểm nào thay đổi nhiều nhất?
+## Đặc điểm nào chênh lệch nhiều nhất?
 
-Nhìn lại Hình 7, cột chiều dài cánh hoa rực rỡ nhất, còn cột chiều rộng đài hoa nhợt nhạt như sương. Làm sao nói điều đó bằng một con số? Cộng cả cột thì vô ích, vì tổng lúc nào cũng bằng $0$: bên hơn và bên kém xóa sạch công của nhau. Muốn chúng thôi xóa nhau, ta bình phương từng độ lệch trước khi cộng. Bình phương rồi thì không còn số nào âm nữa.
+Nhìn lại Hình 7, cột chiều dài cánh hoa rực rỡ nhất, còn cột chiều rộng đài hoa nhợt nhạt như sương. Làm sao nói điều đó bằng một con số? Cộng cả cột thì vô ích, vì tổng lúc nào cũng bằng $0$: phần thừa và phần thiếu xóa sạch lẫn nhau. Muốn chúng thôi xóa nhau, ta bình phương từng độ lệch trước khi cộng. Bình phương rồi thì không còn số nào âm nữa. Cứ tẩy dấu trừ đi cũng được. Nhưng bình phương mới là thứ Pythagoras đem cộng, nên dùng bình phương thì độ phân tán của đám mây và khoảng cách trong đám mây được đo theo cùng một cách.
 
 | Bông hoa | Dài cánh hoa | Lệch so với trung bình | Bình phương |
 |---|---:|---:|---:|
@@ -162,52 +164,66 @@ Nhìn lại Hình 7, cột chiều dài cánh hoa rực rỡ nhất, còn cột 
 | 5 | 5,1 | +1,42 | 2,02 |
 | **Tổng** | | **0** | **17,95** |
 
-Chia tổng ấy cho $5-1=4$, ta được khoảng $4{,}49$. Đó là **phương sai** của chiều dài cánh hoa. Căn bậc hai của nó, khoảng $2{,}12$ xen-ti-mét, là **độ lệch chuẩn**. Nó cho biết một bông hoa thường đi lạc khỏi trung bình chừng bao xa.
+Chia tổng ấy cho $5-1=4$, ta được khoảng $4{,}49$. Đó là **phương sai** của chiều dài cánh hoa. Có năm bông, sao lại chia cho $4$? Năm độ lệch có tổng bằng $0$, nên biết bốn số thì số thứ năm hết đường lựa chọn. Chỉ có bốn số thật sự cho ta biết điều gì mới. Sách toán phổ thông chia cho $5$ và được $3{,}59$; số chia cho $n-1$ như ở đây còn được gọi là phương sai hiệu chỉnh. Căn bậc hai của phương sai, khoảng $2{,}12$ xen-ti-mét, là **độ lệch chuẩn**, cho biết một bông hoa thường đi lạc khỏi trung bình chừng bao xa.
 
-Chiều rộng đài hoa có phương sai bé nhất, chỉ $0{,}053$. Oliver thấy thương nó, bèn ghi lại riêng cột ấy bằng mi-li-mét. Chỉ một nét bút, mọi số trong cột lớn gấp $10$ lần, và phương sai lớn gấp $100$ lần. Đặc điểm khiêm tốn nhất khu vườn phồng lên như con ếch muốn to bằng con bò.
+Chiều rộng đài hoa có phương sai bé nhất, chỉ $0{,}053$. Oliver thấy thương, bèn ghi lại riêng cột ấy bằng mi-li-mét. Chỉ một nét bút, mọi số trong cột lớn gấp $10$ lần, và phương sai lớn gấp $100$ lần. Đặc điểm khiêm tốn nhất khu vườn phồng lên như con ếch muốn to bằng con bò.
 
 ![Hình 9. Phương sai của bốn đặc điểm. Đổi đơn vị của một cột làm thay đổi thứ tự, dù các bông hoa vẫn như cũ.](figs/09-vi.svg)
 
-Kẻ ít thay đổi nhất bỗng thành kẻ thay đổi nhiều nhất. Vậy mà ngoài vườn, không một bông hoa nào hay biết. Chúng vẫn y nguyên. Chỉ có chiếc thước đã đổi.
+Đặc điểm ít chênh lệch nhất bỗng thành đặc điểm chênh lệch nhiều nhất. Vậy mà ngoài vườn, không một bông hoa nào hay biết. Chỉ có chiếc thước đã đổi.
 
-Vì vậy, trước khi so sánh các cột, phải xem chúng có cùng đơn vị hay không. Nếu một cột tính bằng xen-ti-mét còn cột kia tính bằng gam, ta chia mỗi cột cho độ lệch chuẩn của chính nó. Việc này gọi là **chuẩn hóa**. Sau đó mọi cột đều có phương sai bằng $1$, như ở phần cuối của Hình 9, và con ếch nào cũng trở lại làm ếch.
+Alice thấy có gì không ổn, bèn tính lại khoảng cách từ bông 1.
+
+| Từ bông 1 đến bông | 2 | 3 | 4 | 5 | Gần nhất là |
+|---|---:|---:|---:|---:|---|
+| Tất cả bằng xen-ti-mét | 0,54 | 3,79 | 5,06 | 4,14 | bông 2 |
+| Rộng đài hoa bằng mi-li-mét | 5,00 | 4,28 | 7,09 | 6,47 | bông 3 |
+| Đã chuẩn hóa | 2,19 | 2,87 | 4,18 | 3,45 | bông 2 |
+
+Ở dòng thứ hai, bông 1 đã bỏ bông 2, người bạn giống mình như đúc bấy lâu, để kết thân với bông 3. Bà Margaret hỏi những bông nào giống nhau, vậy mà câu trả lời lại tùy vào cây bút của một cậu bé thương một cột số.
+
+Cách chữa nằm ở dòng thứ ba. Ta chia mỗi cột cho độ lệch chuẩn của chính cột ấy. Việc này gọi là **chuẩn hóa**. Đơn vị có mặt cả trong số đo lẫn trong độ lệch chuẩn, nên khi chia thì mất đi, và dù đo bằng xen-ti-mét hay mi-li-mét ta cũng được đúng một bảng như nhau. Cột nào có độ lệch chuẩn $2{,}12$ thì chia xong còn $2{,}12:2{,}12=1$, nên mọi cột đều có phương sai bằng $1$, như ở phần cuối của Hình 9.
+
+Nếu một cột tính bằng xen-ti-mét còn cột kia tính bằng gam, ta phải chuẩn hóa trước khi so sánh. Nếu mọi cột cùng một đơn vị thì tùy ta chọn, và chọn chuẩn hóa thì phải trả giá: đặc điểm gần như không chênh lệch cũng lên tiếng to bằng đặc điểm chênh lệch rất nhiều, và hai nhóm hoa không còn cách xa nhau như trước.
 
 ## Con đường đã đi
 
-![Hình 10. Từ cuốn sổ đến câu trả lời. Bước chuẩn hóa cần thiết khi các cột có đơn vị khác nhau.](figs/10-vi.svg)
+![Hình 10. Từ cuốn sổ đến câu trả lời. Chỉ cần chuẩn hóa khi các cột có đơn vị khác nhau.](figs/10-vi.svg)
 
 Chiều xuống, bà Margaret gấp sổ lại. Bà bảo rằng nếu áp tai vào bìa và biết cách nghe, ta sẽ nghe thấy những con số hát khe khẽ:
 
 ::: {.verse}
 **Bài hát của cuốn sổ**
 
-| Mỗi hàng giữ một bông hoa,
-| Cột nào cũng kể nét ta muốn tìm.
-| Giống nhau, hai điểm nằm im
-| Bên nhau một góc, như chim một bầy.
-| Trung bình là chỗ ván này
-| Thôi không nghiêng nữa, dù đầy hay vơi.
-| Dời vườn về gốc thảnh thơi,
-| Gần xa vẫn giữ như thời chưa đi.
-| Thước dài, thước ngắn, lo gì,
-| Chia cho độ lệch, tức thì bằng nhau.
+| Mỗi hàng kể một bông hoa,
+| Cột nào cột nấy đo ra rõ ràng.
+| Giống nhau thì ở chung làng,
+| Khác nhau thì ở hai đàng cách xa.
+| Trung bình có thể vắng hoa,
+| Mà hai đầu ván thật thà cân nhau.
+| Dời vườn đi tận nơi đâu,
+| Gần xa vẫn thế, trước sau một lòng.
+| Thước dài thước ngắn lòng vòng,
+| Chia cho độ lệch chuẩn xong lại đều.
 :::
 
-Alice nghe, nhưng mắt cô còn để ở Hình 4. Những bông có cánh dài thì đài cũng dài, như thể hai đặc điểm ấy đã hẹn nhau từ trước. Hoa có biết hẹn nhau không? Đó là câu chuyện tiếp theo.
+Alice nghe, nhưng mắt vẫn dán vào Hình 4. Những bông có cánh dài thì đài cũng dài, như thể hai đặc điểm ấy đã hẹn nhau từ trước. Hoa có biết hẹn nhau không? Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 
-> Cho $n$ quan sát, mỗi quan sát có $d$ đặc điểm (còn gọi là đặc trưng). **Ma trận dữ liệu** $X\in\mathbb R^{n\times d}$ có hàng thứ $i$ là $\mathbf x_i$.
+> Cho $n$ vật (trong thống kê gọi là $n$ quan sát), mỗi vật có $d$ đặc điểm (còn gọi là đặc trưng). **Ma trận dữ liệu** $X\in\mathbb R^{n\times d}$ có hàng thứ $i$ là $\mathbf x_i$.
 >
 > **Trung bình:** $\mathbf m=\dfrac1n\displaystyle\sum_{i=1}^n\mathbf x_i$.
 >
-> **Dữ liệu định tâm:** $Z=X-\mathbf 1\mathbf m^{\mathsf T}$, trong đó $\mathbf 1$ là cột gồm $n$ số $1$. Mỗi cột của $Z$ có tổng bằng $0$.
+> **Dữ liệu định tâm** (đưa trung bình về $0$)**:** $Z=X-\mathbf 1\mathbf m^{\mathsf T}$, trong đó $\mathbf 1$ là cột gồm $n$ số $1$. Mỗi cột của $Z$ có tổng bằng $0$.
 >
 > **Phương sai và độ lệch chuẩn của cột $j$:** $s_j^2=\dfrac1{n-1}\displaystyle\sum_{i=1}^n z_{ij}^2$ và $s_j=\sqrt{s_j^2}$.
 >
 > **Chuẩn hóa:** thay $z_{ij}$ bằng $z_{ij}/s_j$, khi $s_j\ne0$.
 
-Ta chia cho $n-1$ thay vì $n$ vì trung bình được tính từ chính những bông hoa này. Chúng thường nằm quanh trung bình của mình gần hơn một chút so với trung bình thật của cả loài, và số chia nhỏ hơn bù lại phần thiếu ấy.
+Cách đọc các kí hiệu: $X\in\mathbb R^{n\times d}$ nghĩa là $X$ là một bảng số thực có $n$ hàng và $d$ cột. Dấu $\sum$ nghĩa là "cộng tất cả lại", ở đây với $i=1$, $2$ và cứ thế đến $n$. Số $z_{ij}$ nằm ở hàng $i$, cột $j$ của $Z$. Chữ $\mathsf T$ nhỏ đặt cột $\mathbf m$ nằm ngang thành một hàng, còn $\mathbf 1\mathbf m^{\mathsf T}$ là bảng có $n$ hàng, hàng nào cũng là hàng ấy.
+
+Chia cho $n-1$ còn một lí do nữa. Năm bông hoa nói thay cho cả cuốn sổ, nhưng ta không biết trung bình của cả cuốn sổ, đành đo từ trung bình của chính năm bông. Đo từ đó thì tổng các bình phương nhỏ hơn khi đo từ bất kì điểm nào khác, nên thường hơi thiếu. Số chia nhỏ hơn bù lại chỗ thiếu ấy.
 
 ## Sổ tay của Alice
 
@@ -217,8 +233,8 @@ Ta chia cho $n-1$ thay vì $n$ vì trung bình được tính từ chính nhữn
 | Khoảng cách | Hai khối ô nhạt | Tìm những vật giống nhau |
 | Trung bình | Điểm tựa của tấm ván | Biết đám mây nằm ở đâu |
 | Định tâm | Đẩy đám mây về gốc | Chỉ giữ lại sự khác biệt |
-| Phương sai | Cột màu đậm hay nhạt | Biết đặc điểm nào thay đổi nhiều |
-| Chuẩn hóa | Oliver đổi sang mi-li-mét | Không phụ thuộc vào đơn vị |
+| Phương sai | Cột màu đậm hay nhạt | Biết đặc điểm nào chênh lệch nhiều |
+| Chuẩn hóa | Bông 2 lại ở gần bông 1 nhất | So sánh các cột khác đơn vị |
 
 ## Thử nghĩ xem
 
@@ -232,7 +248,7 @@ Ta chia cho $n-1$ thay vì $n$ vì trung bình được tính từ chính nhữn
 
 ## Ghi chú lịch sử
 
-**Người phi công trung bình.** Năm 1950, Không quân Mỹ có số đo của 4.063 người. Nhiều người nghĩ rằng chỉ cần làm đồ dùng vừa với người trung bình. Gilbert Daniels thử đi tìm người ấy. Ở mỗi số đo, ông coi khoảng 30 phần trăm ở giữa là trung bình, rồi giữ lại những người vẫn còn trung bình sau từng bước.
+**Người phi công trung bình.** Năm 1950, Không quân Mỹ có số đo của 4.063 người. Nhiều người nghĩ rằng chỉ cần làm đồ dùng vừa với người trung bình. Gilbert Daniels thử đi tìm người ấy. Ở mỗi số đo, ông chọn một khoảng quanh mức giữa, và ai lọt vào khoảng ấy thì được tính là trung bình. Riêng chiều cao, cứ bốn người thì chừng một người lọt vào. Sau mỗi bước, ông chỉ giữ lại những người vẫn còn trung bình.
 
 | Trung bình ở | Số người còn lại |
 |---|---:|
