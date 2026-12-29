@@ -1,86 +1,68 @@
-# Plan: The Piano That Heard Everything
+# Plan: The Roads at Right Angles
 
-A1, Chapter 10, sections 10.1 to 10.7. This page is for writers. It tells the end.
+A1, Chapter 10, sections 10.1 to 10.7 and the workshop. This page is for writers. The scenes come from the draft of the author. The numbers of the draft were computed again.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Eleanor opens the big piano in the concert hall for the first time in years. The hall, the stage and the piano are all a little askew, and she hears it |
-| Clock | On Saturday at eight in the evening the town comes to hear her, if the hall is right by then |
-| Mystery | In the pencil numbers of her last concert there are two tunes and a third one that is in no sheet. They call it the Stranger. Eleanor heard it each evening, a little louder, and that is why she stopped |
-| Low point | 10.6. Oliver reads the number 1 on a machine and thinks that it changes nothing. The machine keeps each area and breaks eleven strings. Verity has ten |
-| Rescue | 10.7. A board that works like a mirror sends the sound to the last row. The silent key stays silent, and Eleanor plays |
-| Tool | Two things at a right angle do not disturb each other, so you can ask for one without asking for the other |
-| Door riddle | It is printed over 10.1. Multiply us and add, and nothing is left. The answer is two arrows at a right angle |
-| Way out | In the pause of the concert Henry comes running. He has measured something for five nights, and his five numbers do not agree with each other. This opens Chapter 11 |
+The chapter answers one question: what does a right angle give us? The answer is the same in each tale. Two things at a right angle do not disturb each other, so we can ask for one without a look at the other.
 
-The Stranger is Eleanor. She hums when she plays, and she never knew it. Arthur knew it for years, and he thought that everybody could hear it. The tune of the humming stands at a right angle to the two tunes of her hands, so it took nothing from them.
+## The knowledge list
 
-## The sheet in the lid
-
-Inside the lid of the piano is a sheet of paper with the title "How this piano must stand". The grandmother of William built the hall and wrote it. Each day of the week has one line of it.
-
-| Line | Day | Tale |
-| --- | --- | --- |
-| Three along the one strip and four along the other | Monday | 10.2 |
-| The mast square to the floor | Tuesday | 10.3 |
-| The board is in the loft | Wednesday | 10.4 |
-| Three arms, each square to the other two | Thursday | 10.5 |
-| Move the piano, and change no distance in it | Friday | 10.6 |
-| Turn the board until the last row hears what the first row hears | Saturday | 10.7 |
+| Section | Idea | Wrong belief | Scene |
+| --- | --- | --- | --- |
+| 10.1 | Multiply place by place and add: the result is 0 exactly when two arrows are at a right angle | An angle needs a corner that one can see | Oliver holds a protractor against a sheet of music |
+| 10.1 | A tone is a list of readings, so the same sum works for tones. With all moments the sum is an integral | Tones are not vectors | Two tuning forks, eight readings, then the areas |
+| 10.1 | An inner product keeps three promises: symmetry, linearity, and a positive answer for each thing with itself | Any rule that makes one number from two things is good | The rule of Oliver hears only the first beat, and a brass band has length 0 |
+| 10.1 | Length, distance and angle come from the product, and the inequality of Cauchy and Schwarz lets the angle exist | The formula for the angle always works by luck | The fan of tones: 0, 45, 90 and 180 degrees |
+| 10.1 | What is orthogonal depends on the product | A right angle is a fact about the two things only | Two arrows, first with equal weights, then with weights 2 and 3 |
+| 10.1 | One product takes one part out of a chord. It fails when the parts lean on each other | One must listen to the whole chord at once | Eleanor hears 3 and 5 |
+| 10.2 | Three and four make five only at a right angle | Three and four always make five | A plank of five metres falls into the duck pond |
+| 10.2 | Orthonormal means length 1 and right angles, all in one table of products | A good ruler is only a ruler of the right length | Two rulers of William, each with a certificate |
+| 10.2 | A coordinate is one product. The slanted pair counts a part twice | To find coordinates one must always solve a system | Two shadows on the turned rulers, and two wrong shadows on the slanted pair |
+| 10.2 | Nonzero orthogonal vectors are independent | A list of many vectors can hide a useless one | The question to each ruler gives 0 for all the others |
+| 10.2 | The squares of the coordinates add to the square of the length | Pythagoras is only for the plane | The box of 1, 2 and 2 with the diagonal 3 |
+| 10.2 | The matrix with these columns has Q transpose times Q equal to I | The table of products is a new thing | The table of William is a matrix product |
+| 10.3 | The orthogonal complement: all arrows square to each arrow of the world W | One test in one direction is enough | A pencil that leans, and a cat |
+| 10.3 | It is enough to test the arrows that build W | One must test infinitely many arrows | Two pencil lines on the paper |
+| 10.3 | W and its complement meet only in 0, and their dimensions add to n | Two walls of a room are complements | The corner where two walls meet |
+| 10.3 | Each arrow is a part in W and a part outside, in one way only | The splitting is a matter of taste | The arrow of the paper boat, (3, 3, 0) |
+| 10.3 | The null space is the complement of the row space | The four rooms of a matrix are not related | Two clerks who ask each arrow one question |
+| 10.4 | The shadow on a line: its place comes from one condition, the rest is square to the line | The shadow must be found by trial | Oliver tries stones along a road |
+| 10.4 | The shadow is the nearest point, by Pythagoras | The nearest place is straight below | The ladder table: 0.8 plus something |
+| 10.4 | On a plane, the rest must be square to both beams: the normal equations | One adds the shadows on the beams | Oliver counts the common part twice |
+| 10.4 | The matrix P has P times P equal to P, is symmetric, and cannot be undone | A shadow tells what made it | The shadow of a shadow, and two towers with one shadow |
+| 10.4 | The light must come square to the road | Each shadow is a projection of this kind | The evening shadow |
+| 10.5 | Gram-Schmidt: keep the first, take from each next one its shadows on those that are ready | One may take the shadows on the old slanted bars | The three bars of William |
+| 10.5 | At each step the new bars reach the same places as the old ones | Straightening loses something | The two frames for one plane |
+| 10.5 | Nothing left means that the bar was dependent | A mistake was made | The fourth bar vanishes |
+| 10.5 | The order changes the result | The straight frame is unique | The same two bars, the other one first |
+| 10.5 | The receipts form an upper triangle, and A = QR | The old bars are lost | The receipts of the workshop |
+| 10.6 | An orthogonal matrix keeps lengths and angles, because Q transpose times Q is I | A machine with determinant 1 keeps the shape | Three machines and a gingerbread man |
+| 10.6 | The way back is the transpose | An inverse always costs much work | The brass machine runs backwards |
+| 10.6 | In the plane there are two kinds: turns and flips | A flip is also a turn | The gingerbread man lifts the other hand |
+| 10.6 | Square columns are not enough, they need length 1 | Orthogonal columns make an orthogonal matrix | The second machine makes him larger |
+| 10.6 | Errors do not grow in such a machine | Each step makes an error worse | A crumb of a thousandth after a thousand turns |
+| 10.7 | A mirror changes one direction only: take the part along its normal away twice | A mirror changes left and right | Oliver argues with the mirror in the corridor |
+| 10.7 | H is symmetric, and twice the mirror is no mirror | Only a turn keeps all lengths | Two mirrors after each other |
+| 10.7 | A mirror can send an arrow to any arrow of the same length: the normal is the difference | One must turn the arrow through an angle | The signpost that points at the ceiling |
+| 10.7 | Of the two mirrors take the one that is far away | Both are equally good for a computer | An arrow that is nearly level |
+| 10.7 | Mirrors clear a matrix column by column: a second way to QR, with columns that stay square | Gram-Schmidt is enough for a computer | A staircase of zeros |
 
 ## The chain
 
-| Day | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Sunday | 10.1 The Angle between Two Tunes | The piano answers the cat. Alice finds that two tunes can stand at a right angle, and each share can be read alone. A third tune is left over. In the corner of the hall the low note counts double, and there the two tunes lean | so the piano must come out of the corner |
-| Monday | 10.2 The Perfect Rulers | The place is three along one brass strip and four along the other, and five metres of cable must reach it. They do not reach it. The strips have slipped. With a cord of three, four and five the strips are square again, and then a shadow on each strip is the address | so the place is marked, and the mast can go up |
-| Tuesday | 10.3 The World outside a World | The stage slopes, so a plumb line is no help. Two boards that point in two directions are enough to test the whole floor | but the board for the mast is in the loft, and the stairs of the loft have fallen down |
-| Wednesday | 10.4 The Shadow of the Tower | From the window of the clock tower a ladder of 1.8 metres must reach the roof. It reaches at one place only, and there it stands square to the roof and does not slip | so they have the board, but the iron arms that hold it are bent together |
-| Thursday | 10.5 Straightening the Slanted Roads | Three slanted arms become three square ones. Each new arm loses its shadow on those that are ready, and not on the old slanted ones | so all is ready for the piano |
-| Friday | 10.6 The Machine That Kept Every Distance | The wrong machine breaks eleven strings. The right machine is made of the two rulers of Monday, side by side. One key stays silent | but the hall is sold out, and Eleanor has gone home |
-| Saturday | 10.7 The Mirror of Mr Householder | Oliver folds a programme and finds the place of the mirror. Alice prefers the mirror that is far away from the arrow. The concert, the Stranger, and a sound in the place of the silent key | so what does one do with five honest numbers that do not agree? |
-
-The batons are a debt (the piano must leave the corner), a thing (the sheet in the lid, the cord with three, four and five), a loss (10.6), a person who comes in with a problem (Verity, Henry) and a change in the world that nobody explains (the shears).
-
-## New people
-
-| Name | Who it is |
-| --- | --- |
-| Verity | The piano tuner. She hears one string at a time and nothing else, and she says that this is a great help. Short dark hair, a green striped jersey and a tuning key on a string round her neck. First tale: 10.1 |
-
-The grandmother of William has no name. Rosamund of the clock tower comes back from Chapter 9 for one morning. The person who holds the office of householder of the town is only a joke about a word, and nobody meets Mr Householder. A card in 10.7 says who the real one was.
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
+| Tale | Place and people | The question at the end |
 | --- | --- | --- |
-| 10.1 | Alice | Oliver, who thinks that the opposite tune is the most different one |
-| 10.2 | Oliver. His five metres were right, and the strips were wrong | Alice, who trusts the brass more than the cable |
-| 10.3 | Oliver | Alice, who sets the mast with a plumb line |
-| 10.4 | Alice | Oliver, who adds two shadows |
-| 10.5 | Alice, after her own mistake | Alice, who takes the shadows on the old arms |
-| 10.6 | Oliver, too late | Oliver. The tale ends with a loss |
-| 10.7 | Oliver finds the mirror, Alice finds the better one | Nobody |
+| 10.1 | The small theatre on the west square. Eleanor | Why did the plank not reach? |
+| 10.2 | The yard of William the builder. William | What is there outside a sheet of paper? |
+| 10.3 | The library of the professor. The cat Euclid | Which point of the road is nearest to the tower? |
+| 10.4 | The clock tower, the old road and a roof. The cat Euclid | Can one straighten slanted beams? |
+| 10.5 | The workshop of William. William | What does a machine do that is made of straight columns? |
+| 10.6 | The kitchen of the professor. No guest | What does one do with a signpost that points at the ceiling? |
+| 10.7 | The corridor in the house of the professor. No guest | The workshop |
+| 10.8 | The workshop, and then the first page of Chapter 11 | Which answer is the nearest one, if no answer fits? |
 
-## The hints about the Stranger
+## What the draft had to change
 
-She hums, and nobody takes notice. 10.2: somebody hums while the cable is measured. 10.3: Eleanor sews a button on and hums. 10.5: she reads the newspaper and hums. In 10.6 she does not hum. In 10.1 Arthur wants to say something, and then the clock strikes. No tale before 10.7 says what this means.
-
-## The garden
-
-The one sign is in 10.7. A key of the piano is silent, and in the quiet between two notes one can hear a pair of garden shears, in time. Nobody can explain it. No other tale of the chapter names it.
-
-## The numbers that must agree
-
-All lengths are in metres. On the stage, the brass nail in the middle is the place $(0,0)$. The first number goes along the front wall and the second goes to the back.
-
-| What | Numbers |
+| Draft | Here |
 | --- | --- |
-| The tunes in 10.1 | Wave (1, 1, −1, −1), March (1, −1, 1, −1), Stranger (1, −1, −1, 1). The pencil row of Arthur is (10, −6, −4, 0), and that is 2 of the Wave, 3 of the March and 5 of the Stranger. In the corner the first beat counts double, and Wave and March have the angle 78.5 degrees |
-| The strips in 10.2 | The fast strip has the direction (3/5, 4/5). The loose strip had slipped to (1, 0). Three along the loose one and four along the fast one was then a place at 6.28 from the nail. With the loose strip at (4/5, −3/5) it is the place (4.8, 1.4), at 5 from the nail |
-| The mast in 10.3 | The floor rises by one in eight to the right and by one in four to the back: (8, 0, 1) and (0, 4, 1). The mast goes along (−1, −2, 8). The jump of Euclid is (7, 2, 10) |
-| The roof in 10.4 | Rafters (1, 1, 0) and (0, 1, 1), the end of the plank from the tower window at (2, 2, 3), the place on the roof (1, 3, 2), the ladder 1.73 |
-| The arms in 10.5 | (1, 1, 0), (1, 0, 1) and (0, 1, 1) become (1, 1, 0), (1, −1, 2) and (−1, 1, 1), each cut to one metre |
-| The machines in 10.6 | The piano stands in the corner at (3, 4). The bad machine has the columns (0.8, −0.6) and (1, 0.5) and the number 1. The good one has the columns (0.8, −0.6) and (0.6, 0.8), the number 1 too, and it moves (3, 4) to (4.8, 1.4) |
-| The mirror in 10.7 | Folding takes (3, 4) to (5, 0) with the arrow (−2, 4), or to (−5, 0) with the arrow (8, 4) |
-| The strings | Eleven are broken, ten are new. One key is silent |
+| The shadow used the angle 27 degrees for the road of (2, 1), so the picture had (4.39, 2.24) | The place is exactly (4.4, 2.2), and the distance is about 0.894 |
+| The arrow (3, 4) goes to (5, 0), and a computer does the same | The tale shows both mirrors, and says that a computer takes (−5, 0) |
+| The three rules of an inner product had no example that fails | Each rule has its reason, and two rules that fail |

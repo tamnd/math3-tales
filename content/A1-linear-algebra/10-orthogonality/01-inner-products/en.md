@@ -1,288 +1,199 @@
 ---
 title: The Angle between Two Tunes
+form: 2
 ---
 
-::: riddle
-| Multiply us and add, and nothing is left.
-| Yet neither of us is small.
-| You can take one away, and the other won't mind,
-| and between us we hold up the wall.
+Oliver had owned a protractor for three weeks, and there was hardly a corner left in the village that he had not measured. He had done the church roof, a slice of cheese, and the nose of Professor Abel, who kept still for it. On Sunday he carried the thing up to the second floor of the small theatre on the west square, where a window stood open and somebody was playing the piano.
 
-*Chapter 10. The Piano That Heard Everything*
+It was Eleanor. She used to give concerts, until her ears became so good that she heard every wrong note in the hall, including the coughs, and had to stop. Two short tunes lay on her desk, one for a low voice and one for a high voice. She wanted both of them sung at the same moment at the harvest supper, and she was afraid that one would get in the way of the other.
+
+"What you need is the angle between them," said Oliver. "Things only get in each other's way when they point in nearly the same direction." And he put his protractor down on the music.
+
+| What Oliver measured | Angle | Whose angle it was |
+|---|---:|---|
+| The corner of the first sheet | 90° | The paper's |
+| The stem of a note and the line below it | 90° | The ink's |
+| The first sheet and the second sheet | 35° | The desk's |
+| The same two sheets, after a breath of wind | 52° | The wind's |
+
+![Figure 1. Oliver measures the sheets. The angle belongs to the paper, and it changes when somebody opens a window.](figs/01-en.svg)
+
+He had four angles, and none of them belonged to a tune. The same tunes could have been printed on round paper. A tune is not in the paper at all, it is in the air, and Oliver did try there too. He stood on a chair and held the protractor up while Eleanor played, but there was no corner to lay it against.
+
+Alice had not brought a protractor. She had brought a pencil, and she remembered from her first lessons with arrows that you can find an angle without seeing it, if you have the numbers.
+
+## A corner made of numbers
+
+On the back of an old concert bill she drew two pairs of arrows. For each pair she multiplied the first numbers together, multiplied the second numbers together, and added. This sum is called the **dot product**.
+
+| The two arrows | Place by place | Sum | Angle on the paper |
+|---|---|---:|---:|
+| (3, 1) and (1, 2) | 3 · 1 + 1 · 2 | 5 | 45° |
+| (2, 1) and (−1, 2) | 2 · (−1) + 1 · 2 | 0 | 90° |
+
+The second pair makes a right angle, and its sum is $0$. To see that this is no accident, join the tips of the two arrows. Now there is a triangle, and its third side is the arrow $\mathbf u-\mathbf v$. Write $\|\mathbf u\|$ for the length of $\mathbf u$. A squared length is a sum of squares, so we can square $u_1-v_1$ and $u_2-v_2$, add, and sort the pieces:
+
+$$\|\mathbf u-\mathbf v\|^2=\|\mathbf u\|^2+\|\mathbf v\|^2-2\,(u_1v_1+u_2v_2)$$
+
+![Figure 2. The same calculation for two pairs of arrows. The third side obeys Pythagoras only when the sum of products is 0.](figs/02-en.svg)
+
+Pythagoras says that a corner is square exactly when the square of the third side is the sum of the other two squares. So the corner is square exactly when the last bracket is $0$. If the bracket is positive, the third side is too short for a right angle, and the arrows lean towards each other. If it is negative, they lean apart. For the angle itself, divide the sum by the two lengths. The first pair gives $5/(\sqrt{10}\cdot\sqrt5)\approx0.707$, which is the cosine of $45°$.
+
+This rule needs no eye and no corner. It needs two lists of numbers that are equally long, and it does not care how long they are.
+
+## The forks give eight readings
+
+Eleanor owned two tuning forks. When you strike a fork, its arm swings out and back and pushes the air, and the air pushes your ear. In the time in which the low fork swings once, the high fork swings twice. Alice wrote down how far each arm was from its place of rest at eight equal moments, with $1$ for the farthest it ever goes.
+
+| Moment | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Low fork | 0 | 0.71 | 1 | 0.71 | 0 | −0.71 | −1 | −0.71 | |
+| High fork | 0 | 1 | 0 | −1 | 0 | 1 | 0 | −1 | |
+| Product | 0 | 0.71 | 0 | −0.71 | 0 | −0.71 | 0 | 0.71 | **0** |
+
+![Figure 3. One swing of the low fork and two swings of the high fork, with the eight readings of each.](figs/03-en.svg)
+
+A list of eight numbers is an arrow in a space with eight dimensions. Nobody can draw that space, but the calculation with the third side has only become longer, with eight products in the bracket and not two. The bracket is $0$, so the two tones are at a right angle. We say that they are **orthogonal**, which is the word for "at a right angle" when there may be no corner to look at.
+
+But the forks do not stop between the readings. Alice took sixteen readings, and then she thought of a thousand. If each product is multiplied by the short time until the next reading, the sum comes closer and closer to an area, the area between the curve of products and the middle line. What lies below the line counts as negative. Such a sum over all moments is an **integral**:
+
+$$\langle f,g\rangle=\int_0^{2\pi}f(t)\,g(t)\,dt$$
+
+Here $f(t)$ and $g(t)$ are the readings of two tones at the moment $t$, and the low fork needs the time $2\pi$ for one swing.
+
+![Figure 4. The products at all moments. The two areas above the line are as large as the two areas below it.](figs/04-en.svg)
+
+The areas cancel for a good reason. In the second quarter of its swing, the low fork goes back through the same places, while the high fork does the opposite of what it did before. So each product of the first quarter comes back with a minus sign, and in the second half of the swing the same thing happens again.
+
+## The band that was not there
+
+Oliver was delighted. If a rule could make a number out of two tunes, he could make a quicker one. His rule was to multiply the two first readings, forget the rest, and go to tea.
+
+It was bad luck for this rule that the village brass band came round the corner just then. Their march begins with a rest of one beat, and its readings are $0,5,5,5$. Oliver multiplied the band by itself and got $0\cdot0=0$. A length is the square root of such a product, so the band had length $0$, and by his rule there was nobody in the square. The nobody went by under the window for several minutes.
+
+![Figure 5. The rule of Oliver hears the first beat only. It gives the length 0 to a whole brass band.](figs/05-en.svg)
+
+::: {.verse}
+**The Band That Was Not There**
+
+| The band came marching round the square
+|     As loud as loud could be.
+| "I've done the sum, there's no one there,"
+|     Said Oliver to me.
+|
+| "They start by resting for a beat,
+|     And nought times nought is nought."
+| The nothing stamped along the street,
+|     Much louder than it ought.
+|
+| A proper rule will wait and hear
+|     Each beat from first to last,
+| And only say, "There's no one here,"
+|     When no one has gone past.
 :::
 
-::: sofar
-**The story so far.** The man with the coin was Arthur, and he used to turn the pages for Eleanor when she still gave concerts. On Saturday the postman brought him a parcel. In it were the sheets of music from her last evening. Eleanor looked at them for a long time. Then she asked who had the key of the concert hall.
+A rule that gives lengths and angles has to keep three promises. A rule that keeps them is called an **inner product**. Its value for $\mathbf u$ and $\mathbf v$ is written $\langle\mathbf u,\mathbf v\rangle$, as we did for the forks.
+
+| Promise | In words | Why we need it |
+|---|---|---|
+| Symmetry | Change the places of the two things, and the number stays the same | The angle from one to the other is also the angle back |
+| Linearity | A tone twice as strong gives twice the number, and a sum of tones gives the sum of the numbers | We can ask about a chord one part at a time |
+| Positivity | A thing with itself gives a number above 0, unless the thing is zero in every place | The square root of this number is the length |
+
+Then the length is $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$, the distance is the length of $\mathbf u-\mathbf v$, and the cosine of the angle is $\langle\mathbf u,\mathbf v\rangle$ divided by the two lengths.
+
+One danger is left. A cosine is never above $1$ or below $-1$. If the division gave $1.3$, there would be no angle at all. Alice drew the shadow of $\mathbf v$ on the line of $\mathbf u$. What is left of $\mathbf v$ after we take the shadow away is square to $\mathbf u$, so Pythagoras holds: shadow squared plus rest squared is $\|\mathbf v\|^2$. The square of the rest is never negative, so the shadow is never longer than $\mathbf v$. And the shadow has the length $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. Therefore
+
+$$|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$$
+
+![Figure 6. The shadow of an arrow is at most as long as the arrow. This is the whole reason for the inequality.](figs/06-en.svg)
+
+This is the **inequality of Cauchy and Schwarz**. It used only the three promises, so with every inner product, for things that are not zero, there is an angle.
+
+## Whose right angle?
+
+There is more than one good rule. Suppose the first of two readings stands for $2$ seconds and the second for $3$ seconds. Then it is fair to count the first product twice and the second three times. The numbers $2$ and $3$ are called **weights**. Take $(1,1)$ and $(3,-2)$. With equal weights the sum is $3-2=1$, and with the weights $2$ and $3$ it is $6-6=0$. The same two lists are orthogonal for one rule and not for the other. So whoever says "at a right angle" should also say by which rule. Only the weights must be positive: with a weight of $0$, the brass band disappears again.
+
+With the integral as the rule, Alice could now measure what Oliver's protractor could not. She kept the low fork as the first arm of the angle and compared other tones with it.
+
+![Figure 7. Angles between tones, measured from the low fork. Both forks together lie halfway, at 45 degrees.](figs/07-en.svg)
+
+## One question to a chord
+
+Eleanor told Oliver to shut his eyes. She made a sound with $3$ parts of the low tone and $5$ parts of the high tone, and Alice wrote down its readings $s$. How can she find the $3$ again, if she has only the readings of the whole? She asks one question of $s$: its inner product with the low tone. By linearity the answer has two parts,
+
+$$\langle s,\text{low}\rangle=3\,\langle\text{low},\text{low}\rangle+5\,\langle\text{high},\text{low}\rangle$$
+
+and the second part is $0$, because the two tones are orthogonal. However loud the high tone is, it does not say a word. Divide by $\langle\text{low},\text{low}\rangle$, which is $\pi$, and out comes $3$. The same question with the high tone gives $5$.
+
+![Figure 8. Above, each question gets one answer, because the tones are orthogonal. Below, the second tone leans on the first, and the answer is wrong.](figs/08-en.svg)
+
+This fails when the parts are not orthogonal. Mix $1$ part of the low tone with $1$ part of "both together", the tone at $45°$. The question with the low tone now gives $2$, because the leaning tone answers too.
+
+## The road so far
+
+![Figure 9. From two lists to an angle, and from the right angle to the parts of a chord.](figs/09-en.svg)
+
+Eleanor took the readings of her two tunes, multiplied them, added them up, and got $0$. So the angle that Oliver had looked for on a chair was $90°$. That does not make two tunes pretty together. It means that neither has any part in the direction of the other, so that each of them can be found again, complete, inside the sound of both. That was all she wanted to know, and she put them on the programme.
+
+::: {.verse}
+**What the Forks Were Asked**
+
+| Ask the low fork, and only the low will reply.
+| Ask the high fork, and nothing comes back but the high.
+| They are square to each other: call either by name,
+| And the other one sits there as if no one came.
+| But if two lean together, you'll find to your cost
+| That they both answer "Here!" and the counting is lost.
 :::
 
-Nobody had the key, because nobody had locked it. The concert hall on Clock Square had been open for years, and no one had gone in.
-
-It was Sunday. The light fell through a dusty window on nine hundred empty chairs, on a stage that sloped a little, and on a black thing in the corner that was as long as a boat.
-
-"There was a piano at the feast," said Oliver. "You played that one."
-
-"That was a small one, and everybody was looking at the lamps," said Eleanor. "This one listens."
-
-She said it as if she were speaking of a dog that bites.
-
-Somebody was already lying under it. Two boots stuck out, and then a person in a green striped jersey came out after them, with a tuning key on a string round her neck. This was Verity. She had been tuning since six o'clock.
-
-"All two hundred and thirty strings are right," she said. "I have heard each of them alone."
-
-"And together?" asked Eleanor.
-
-"I can't hear them together. I hear one string at a time and nothing else. It's a great help."
-
-Eleanor heard everything at the same time, and it had never been a help. She sat down, played four beats with both hands, and took her hands away as if the keys were hot.
-
-"There," she said. "It's still there. Something leans."
-
-Arthur put his brown suitcase down very carefully. Alice looked at the piano. It did lean a little, but everything on that stage did. She did not think that this was what Eleanor meant.
-
-## What the cat said
-
-Euclid had walked along the wall, over the lid and in under it, because it was the only place in the building without dust. Now he stood on the strings.
-
-"Pedal," said Verity.
-
-Eleanor put her foot on the pedal. Inside the piano, two hundred and thirty small felt cushions rose from the strings, and all of them were free to swing. Euclid felt the floor go soft under his paws. He said what he thought of it.
-
-*Miaow.*
-
-He was quiet. But the piano was not. Out of the strings, softly and a little late, came the same word: *miaow*.
-
-Euclid left the piano in one jump, and for the rest of the day he sat in the last row.
-
-"It *answered* him," said Alice.
-
-"Each string took its own share out of the miaow," said Verity, "and it left the rest for the others. Then all of them gave their shares back. That is all a string can do."
-
-![Figure 1. Each string swings only with its own share of the sound. All the shares together are the miaow again.](figs/1-hall.svg)
-
-"But how does a string know which share is its own?" asked Oliver. "It gets the whole cat."
-
-The professor, who had been looking for a chair without dust, stopped looking.
-
-"That," he said, "would be worth a week."
-
-## Four numbers in pencil
-
-Arthur had opened the last sheet of the last concert. Under the music, in pencil, stood four small numbers.
-
-"I had to know where she was," he said. "So I wrote down how loud each beat was. Nought is the usual. Plus is louder, minus is softer. This is the very last line she played."
-
-$$(10,\ -6,\ -4,\ 0)$$
-
-"And what did you play?" asked the professor.
-
-"Two tunes," said Eleanor. "I have two hands. The left one had the Wave. It goes loud, loud, soft, soft. The right one had the March, and that goes loud, soft, loud, soft." She wrote them down, and she used $1$ for loud and $-1$ for soft.
-
-$$\text{Wave}=(1,1,-1,-1)\qquad \text{March}=(1,-1,1,-1)$$
-
-"So the four numbers are some Wave and some March, one on top of the other," said Oliver. "How much of each?"
-
-"That is what I should like to know," said Eleanor. "It was the last thing I ever played on that stage. That evening I heard something wrong, and I have never found out what it was."
-
-Oliver looked at the $10$. On the first beat both tunes were loud, so there was some of both in it. It was as if somebody had poured two kinds of milk into one glass.
-
-"One needs a string that takes the Wave and leaves the March alone," said Alice.
-
-"Good. Then first tell me something else," said the professor. "Which tune is the most *different* from the Wave?"
-
-Think about it before you read on. It can be any tune with four beats.
-
-"The opposite," said Oliver at once. "Soft, soft, loud, loud. It is wrong at every single beat."
-
-Everybody thought that this was a good answer, except Arthur. He had turned pages for eleven years.
-
-"If she had played me the opposite," he said, "I should have known where she was the whole time. When it is soft, the Wave is loud. That tells me *everything* about the Wave."
-
-"So the opposite is the same tune, seen from behind," said Alice slowly. "Then the most different one is the one that tells you nothing."
-
-She laid the Wave and the March on the lid, one under the other. Where the Wave was loud, the March was once loud and once soft. Where the Wave was soft, it was again once loud and once soft. You could listen to the March all night, and you would still have to guess about the Wave.
-
-"Give a point when they agree and take one away when they don't," she said. "That is what multiplying does. Then add up."
-
-| Beat | 1 | 2 | 3 | 4 | Sum |
-|---|---|---|---|---|---|
-| Wave | 1 | 1 | −1 | −1 | |
-| March | 1 | −1 | 1 | −1 | |
-| Multiplied | 1 | −1 | −1 | 1 | **0** |
-
-"Nought," said Oliver. "Like the man who pulled the cart to the side, and nothing came of it. But that was at a *right angle*." He looked at the two tunes, and then at his own two hands. "Where is the angle here?"
-
-"In exactly the same place," said the professor. "You have never seen an angle between two lists. But you have a way to multiply them. It says nought, so the angle is right."
-
-![Figure 2. The two tunes, beat by beat: W is the Wave and M is the March. Two products are plus one and two are minus one, and the sum is nought.](figs/2-beats.svg)
-
-## The Wave string
-
-Now Alice had her string. She took Arthur's row, multiplied it by the Wave, beat by beat, and added.
-
-$$10\cdot1+(-6)\cdot1+(-4)\cdot(-1)+0\cdot(-1)=8$$
-
-"The Wave with itself gives $4$," she said. "So there are *two* Waves in it."
-
-"And the March?" said Oliver. "The March is in there too. It must have spoiled your sum."
-
-"It couldn't. Its share in the sum is nought, however loud it is. That is what the right angle is *for*."
-
-Oliver did the March himself, to see if it was true: $10+6-4-0=12$, and that is three times $4$. Two Waves and three Marches. It had taken one minute, and he had not solved a single equation. He wrote it all down once more, to have the pleasure of seeing it come out right.
-
-$$2\cdot(1,1,-1,-1)+3\cdot(1,-1,1,-1)=(5,\ -1,\ 1,\ -5)$$
-
-It did not come out right. Arthur's row was $(10,-6,-4,0)$.
-
-"You wrote it down wrong," said Oliver to Arthur, as politely as he could.
-
-"I did not," said Arthur.
-
-Alice took the one row from the other. What was left was $(5,-5,-5,5)$, and that was not a mistake of the pencil. It was much too tidy. It was loud, soft, soft, loud, and five times over. She held it against the Wave and got nought. She held it against the March, and got nought again.
-
-"There is a third tune," she said. "It isn't on any sheet. It stands at a right angle to both of the others, and it is the loudest of the three."
-
-Nobody spoke. Eleanor had taken the red pencils out from behind her ears, first one and then the other.
-
-"So it *was* there," she said. "Each night it was a little louder. I thought that I was going mad, so I stopped."
-
-They called it the Stranger, because it had to have some name. Arthur opened his mouth to say something. Then the clock on the square struck eleven, and it took its time, and when it was finished he had shut his mouth again.
-
-![Figure 3. Arthur's row is two Waves, three Marches and five times the Stranger. Each beat is the sum of the three bars under it.](figs/3-shares.svg)
-
-## The corner
-
-"But that was years ago," said Oliver. "Today you played only four beats, and you said that something leans. Was that the Stranger too?"
-
-Eleanor played the four beats again and listened with her head on one side. "No. That's the other thing. These are the two tunes themselves."
-
-"They can't lean. We have just worked it out. It's nought."
-
-"I can only tell you what I hear."
-
-Verity was called. She went to the last row of chairs and listened to one string, and then to the next, and it was an hour before she came back.
-
-"The deep string is too loud," she said. "It isn't the string. It's the corner. A deep note that starts in a corner has walls on three sides, and all of it comes out at the front. The deep string plays only on the first beat. So the first beat counts double in here."
-
-"In here," said the professor, "that is how one must multiply."
-
-Oliver took a clean page. The first beat double, and the others as before:
-
-$$2\cdot1\cdot1+1\cdot(-1)+(-1)\cdot1+(-1)\cdot(-1)=1$$
-
-It was one, and not nought. Two tunes that stood at a right angle on paper did not stand at a right angle in the corner. The professor worked out the angle. It was 78.5 degrees.
-
-![Figure 4. The Wave and the March on paper, and the same two tunes in the corner of the hall.](figs/4-angles.svg)
-
-"I have told people for years that something leans," said Eleanor. "They looked at the picture frames."
-
-"So the Wave string would hear a little bit of the March," said Alice. "And the March string a little bit of the Wave. Both shares come out wrong."
-
-"Then the piano must come out of the corner," said Oliver. He looked for the wheels.
-
-Arthur said that there was a rule for the multiplying, and it was easy to remember. He had used it while he waited for the pages.
-
-::: verse
-| Beat by beat I lay them side by side,
-| multiply, and add along the row.
-| If the sum is nothing, they stand square:
-| what the one does, the other does not show.
-:::
-
-Now you may have the piano to yourself. You can write a tune of your own, and you can push the piano into the corner and out of it.
-
-::: {.play #third-tune}
-![](figs/play-still.svg)
-
-**The third tune.** Find a tune that stands at a right angle to the Wave and to the March, and is not silent. Then push the piano into the corner and look again. On paper: write four numbers under the Wave, multiply beat by beat, and add. In the corner, count the first beat twice.
-:::
+On the way home there was a loud splash from the yard of William the builder. A plank of five metres had fallen into the duck pond. William had measured the place for it with two new rulers, and each ruler came with a certificate that said it was exactly one metre long. Then why was the plank too short?
 
 ## The mathematical secret
 
-Alice has made an **inner product**. It is a rule that takes two things and gives one number, and we write that number as $\langle u,v\rangle$. In a flat hall it is
+> An **inner product** gives a real number $\langle\mathbf u,\mathbf v\rangle$ for each pair of vectors of a space, with three rules for all $\mathbf u,\mathbf v,\mathbf w$ and all numbers $a,b$:
+>
+> **Symmetry:** $\langle\mathbf u,\mathbf v\rangle=\langle\mathbf v,\mathbf u\rangle$.
+>
+> **Linearity:** $\langle a\mathbf u+b\mathbf v,\mathbf w\rangle=a\langle\mathbf u,\mathbf w\rangle+b\langle\mathbf v,\mathbf w\rangle$.
+>
+> **Positivity:** $\langle\mathbf v,\mathbf v\rangle>0$ when $\mathbf v\ne\mathbf 0$.
+>
+> **Length and angle:** $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$ and $\cos\theta=\dfrac{\langle\mathbf u,\mathbf v\rangle}{\|\mathbf u\|\,\|\mathbf v\|}$ for $\mathbf u,\mathbf v\ne\mathbf 0$.
+>
+> **Orthogonal:** $\langle\mathbf u,\mathbf v\rangle=0$. We write $\mathbf u\perp\mathbf v$.
+>
+> **Cauchy and Schwarz:** $|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$.
 
-$$\langle u,v\rangle=u_1v_1+u_2v_2+u_3v_3+u_4v_4$$
+The pointed brackets hold the two things that the rule compares, and the answer is one number. The double bars are a length, the letter $\theta$ (theta) is the angle, and $\mathbf 0$ is the vector with zeros only. The dot product and the integral are two examples, with $\mathbf u,\mathbf v$ as lists or as functions.
 
-and in the corner it is $2u_1v_1+u_2v_2+u_3v_3+u_4v_4$. Both are allowed. A rule of this kind must keep only three promises.
+## Alice's notebook
 
-| Promise | In the hall |
-|---|---|
-| $\langle u,v\rangle=\langle v,u\rangle$ | It does not matter which tune you put on top |
-| $\langle u,\,v+cw\rangle=\langle u,v\rangle+c\,\langle u,w\rangle$ | You can take a mixture to pieces, and ask each piece alone |
-| $\langle v,v\rangle>0$, if $v$ is not zero | A tune that is not silent has a length |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Sum of products | The third side of the triangle | Find an angle from two lists |
+| Tones as vectors | Eight readings of a fork | Use lengths and angles for sounds |
+| Integral | Equal areas above and below the line | Use every moment of a tone |
+| Three promises | A rule that hears the band to the end | Know which rules give lengths and angles |
+| Cauchy and Schwarz | A shadow that is no longer than its arrow | Be sure that the angle exists |
+| Orthogonal parts | One question and one answer | Take a chord apart |
 
-The length is $\lVert v\rVert=\sqrt{\langle v,v\rangle}$. The angle comes from the same rule:
+## Think about it
 
-$$\cos\theta=\frac{\langle u,v\rangle}{\lVert u\rVert\,\lVert v\rVert}$$
+1. A second low fork is struck a quarter of a swing later than the first. Its eight readings are 1, 0.71, 0, −0.71, −1, −0.71, 0, 0.71. Is it orthogonal to the low fork? What does this say about "orthogonal" and "a different pitch"?
+2. Oliver offers a new rule: $u_1v_1-u_2v_2$. Which promise does it break? Try $(1,1)$ with itself.
+3. A sound $s$ has $\langle s,\text{low}\rangle=4\pi$ and $\langle s,\text{high}\rangle=-2\pi$, and it is made of these two tones only. What is $s$?
 
-In the corner this is $\frac{1}{\sqrt5\cdot\sqrt5}=\frac15$, and so 78.5 degrees. If the number is nought, we say that $u$ and $v$ are **orthogonal**. Whether two things are orthogonal is not a question about the two things alone. It is also a question about the rule.
-
-The rule of Alice works because of the second promise. If a row is $a\cdot\text{Wave}+b\cdot\text{March}$, then with the Wave it gives $4a+0\cdot b$. The unknown $b$ is gone before you have to look for it.
-
-A sound in the air has not four beats. It has a value at each moment, so the sum becomes an integral: $\langle f,g\rangle=\int_0^{2\pi}f(t)\,g(t)\,dt$. With this rule $\sin t$ and $\sin 2t$ are orthogonal, and a pure note and its octave are two walls of the same house.
-
-## Try it at home: the string that answers
-
-You need a real piano. Press the right pedal and keep it down. Sing one note, loudly, towards the strings, and stop. The piano goes on with your note. Now sing the same note once with *ah* and once with *oo*. The piano knows the difference. If you have no piano, use a guitar: tune two strings to the same note, lay a scrap of paper over one of them and pluck the other. The paper jumps.
-
-## Puzzles
-
-1. Arthur finds one more row: $(7,3,-3,-7)$. How much Wave and how much March is in it? Is the Stranger in it?
-2. Find a tune that has no minus in it and still stands at a right angle to the Wave and to the March.
-3. Edmund sells a cheap listening box that cannot hear the first beat. It works with the rule $u_2v_2+u_3v_3+u_4v_4$. Which of the three promises does it break?
-4. The piano is in the corner. Find a tune that is orthogonal to both others *there*.
-
-::: answers
-**1.** With the Wave it gives $20$, so there are five Waves. With the March it gives $8$, so there are two Marches. Five Waves and two Marches are the whole row, so there is no Stranger. **2.** For example $(1,1,1,1)$, or $(3,1,1,3)$: the first and the last beat must be equal, and so must the two in the middle. **3.** The third. The tune $(1,0,0,0)$ is not silent, but for the box it has the length nought. **4.** For example $(1,0,0,2)$. The first beat counts double, so the last one must be twice as big.
+::: {.answers}
+**Answers.** 1. Yes, the products add up to $0$. But both forks have the same pitch. So "orthogonal" does not mean "of a different pitch". It means that the sum of products is $0$. 2. Positivity. For $(1,1)$ with itself it gives $1-1=0$, although the arrow is not zero. For $(0,1)$ it even gives $-1$. 3. Divide each answer by $\pi$: $s=4\,\text{low}-2\,\text{high}$. The minus sign means that the high fork starts its swing in the opposite direction.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No corner makes one beat exactly twice as loud. But it is true that deep notes sound stronger if their source stands in a corner, and people who set up loudspeakers know it. A real tune has many more than four beats, and nobody writes loudness in whole numbers. And each piano string also takes a little of the notes close to its own, so the shares in a real piano are not perfectly clean.
+**The piano that says "ah".** Hermann von Helmholtz described this experiment in his book on the sensations of tone. Lift the dampers of a piano, so that all the strings can move freely, and sing the vowel "ah" loudly to a note. The strings answer with the same vowel. Each string swings with only those parts of the voice that suit it, and together they give the vowel back. Alice put the question to a chord with a sum of products. A piano string puts the same kind of question with its own swing.
 
-## On the landing
+*Source: H. Helmholtz, "On the Sensations of Tone", English translation by A. J. Ellis.*
 
-When they closed the lid that evening, a sheet of paper was stuck to the inside of it. It was old, and the ink was brown. *How this piano must stand*, it said, and below were six lines.
+**A word for corners.** "Orthogonal" came into English for corners that you can see: in 1571 a book by Thomas Digges named three kinds of angles, the "Orthogonall", the "Obtuse" and the "Acute". For functions the word is much younger. The mathematician Maxime Bôcher reported that Felix Klein first used it so in his lectures at Göttingen in the summer of 1889. In three hundred years the corner had gone and the right angle had stayed.
 
-"That is the hand of my grandmother," said William, the builder, whom they had fetched for the wheels. "She built this hall. She always said that nobody would read it."
-
-The first line was short: *Three along the one strip and four along the other.*
-
-"Along which strip?" said Oliver.
-
-On the wall outside hung a new poster, and the paste was still wet. Edmund had been quick, and he had been honest.
-
-> *SATURDAY, EIGHT O'CLOCK. ELEANOR PLAYS. (If the hall is right by then.)*
-
-"Who told him that I would?" said Eleanor. But she did not take it down. Alice pulled up a corner of the dusty carpet in the middle of the stage. In the wood below was a brass nail, and from the nail two thin brass strips ran away into the dark.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A man sings into a piano**
-
-Hermann von Helmholtz was a doctor and a physicist, and he wanted to know what a vowel is made of. In his book on the sensations of tone he tells the reader what to do: "Raise the dampers of a pianoforte so that all the strings can vibrate freely, then sing the vowel *a* in *father*, *art*, loudly to any note of the piano, directing the voice to the sounding-board". The strings, he says, then distinctly give the same *a* back. The piano takes the voice apart, and each string keeps the part that is its own.
-
-*Source: H. L. F. Helmholtz, On the Sensations of Tone, translated by A. J. Ellis, in the part on sympathetic resonance (Internet Archive).*
-:::
-
-::: card
-**Where the word comes from · Orthogonal**
-
-In English the word is old. In 1571 Thomas Digges wrote in *Pantometria*: "Of straight lined angles there are three kindes, the Orthogonall, the Obtuse and the Acute Angle." At that time it was a word for corners. More than three hundred years later it was used for functions too. The mathematician Maxime Bôcher reported who said it first: Felix Klein, in lectures at Göttingen in the summer of 1889. Since then two curves can stand at a right angle to each other without having a corner anywhere.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter O, MacTutor.*
-:::
-
-::: links
-**Next tale:** 10.2, *The Perfect Rulers*. Two brass strips, five metres of cable, and a place that will not be reached.
-
-**Look back:** 1.4, *The Man Who Pulled for Nothing*, where the product of two arrows is nought for the first time, and 4.2, *When a Song Became a Vector*.
-
-**A postcard from the station N8** (Fourier Analysis): *"Dear Alice, we have a string for each note there is, and that is a lot of strings. Each one takes its share and leaves the rest. The cat is welcome. Edmund & Sons, Pure Notes Branch."*
-
-**A postcard from the station S7** (The Tile Yard): *"Dear Oliver, you have found a right angle in a tune. We have two hundred of them in the yard, in red and in blue, and they are cheaper by the dozen. Edmund & Sons, Corner Tiles."*
-
-**In the Math3 Handbook:** A1, section 10.1, definition `def:inner-product`, proposition `prop:orth-pythagoras`, theorem `thm:orth-cauchy-schwarz` and the pitfall `pit:orth-depends-on-product`.
-:::
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter O, MacTutor, University of St Andrews.*
