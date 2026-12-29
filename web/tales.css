@@ -2,6 +2,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.68 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
 main{max-width:41rem;margin:0 auto;padding:3rem 1.25rem 5rem}
+html[lang=vi] body{font-family:Georgia,"Noto Serif","Times New Roman",serif}
 body.elementary{font-size:25px;line-height:1.6}
 header .kicker{color:var(--soft);font-size:.8rem;margin:0}
 h1{font-size:2.15rem;line-height:1.15;margin:.3rem 0 2rem;font-weight:600}
