@@ -1,0 +1,4 @@
+rules:
+  # actionlint 1.7.12 rejects the syntax "$/path". The syntax "./path" stays until it accepts it.
+  self-repository:
+    ignore: [ci.yml, release.yml]

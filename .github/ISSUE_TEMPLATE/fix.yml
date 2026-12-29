@@ -1,0 +1,37 @@
+name: Fix
+description: Report an error in a tale, a picture, a play, a verse or a card.
+title: "Fix: <tale or place>"
+labels: ["kind/fix"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The tale, the language and the release, as "A1 8.1, English, v0.1.0".
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: What is wrong. Quote the text.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix
+      description: The correct text, if you know it. For a card, give the source.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of error
+      options:
+        - Mathematics
+        - History on a card
+        - Language
+        - Picture
+        - Play
+        - File or layout
+    validations:
+      required: true

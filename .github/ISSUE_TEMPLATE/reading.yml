@@ -1,0 +1,34 @@
+name: Reading report
+description: Tell us how a tale went, when you read it or read it to somebody.
+title: "Reading: <tale>"
+labels: ["kind/reading"]
+body:
+  - type: input
+    id: tale
+    attributes:
+      label: Tale
+      description: The number and the language, as "A1 8.1, English".
+    validations:
+      required: true
+  - type: textarea
+    id: stop
+    attributes:
+      label: Where did you stop?
+      description: Quote the sentence where you or your listener stopped, read again or lost interest.
+    validations:
+      required: true
+  - type: textarea
+    id: retell
+    attributes:
+      label: The tale in your words
+      description: Tell the main idea in two or three sentences, without the book. Errors help us most.
+  - type: dropdown
+    id: reader
+    attributes:
+      label: Who read it?
+      options:
+        - A child with an adult
+        - A pupil
+        - An adult who does not like mathematics
+        - An adult who likes mathematics
+        - A teacher or a mathematician

@@ -1,0 +1,80 @@
+name: Build
+
+# Builds the books. ci.yml calls it for each pull request, and release.yml calls it for a release.
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: The version that is printed on the second page
+        type: string
+        default: draft
+  workflow_dispatch:
+    inputs:
+      version:
+        description: The version that is printed on the second page
+        type: string
+        default: draft
+
+permissions: {}
+
+# The run id is in the group, so a build never stops the build of a different caller.
+concurrency:
+  group: build-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  books:
+    name: Books
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+          enable-cache: false
+      - name: Install the tools
+        run: |
+          scripts/install-tools.sh pandoc tectonic epubcheck
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends librsvg2-bin fonts-libertinus
+      - name: Cache the Tectonic bundle
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/Tectonic
+          key: tectonic-${{ hashFiles('EDITION', 'tex/**') }}
+          restore-keys: tectonic-
+      - name: Build the web edition, the EPUB and the PDF
+        run: uv run tools/tales.py build --version "$VERSION"
+        env:
+          VERSION: ${{ inputs.version }}
+      - name: Open each play in Chrome
+        run: uv run tools/tales.py plays
+      - name: Check the EPUB files
+        run: |
+          for book in build/*.epub; do
+            java -jar /opt/epubcheck/epubcheck.jar --quiet --failonwarnings "$book"
+          done
+      - name: Zip the web edition
+        run: cd build/web && zip -q -r ../math3-tales-web.zip .
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: books
+          path: |
+            build/*.pdf
+            build/*.epub
+            build/*.zip
+            build/report.json
+          if-no-files-found: error
+          retention-days: 14
+      - name: Keep the LaTeX files of a failed build
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tex
+          path: build/tex
+          retention-days: 3

@@ -1,0 +1,17 @@
+# The groups of the list of changes in a release.
+changelog:
+  exclude:
+    labels: [skip-notes]
+  categories:
+    - title: Tales
+      labels: [kind/tale, kind/plan]
+    - title: Pictures, plays, verses and cards
+      labels: [kind/figure, kind/play, kind/verse, kind/card]
+    - title: Corrections
+      labels: [kind/fix]
+    - title: Documents
+      labels: [kind/docs]
+    - title: Tools
+      labels: [kind/tool, kind/ci]
+    - title: Other changes
+      labels: ["*"]
