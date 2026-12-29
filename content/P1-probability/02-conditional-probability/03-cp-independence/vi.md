@@ -202,7 +202,7 @@ Sau một vụ cướp ở Los Angeles năm 1964, một cặp vợ chồng phả
 ::: links
 **Truyện sau:** 2.4, *Người chơi trụ được bao lâu?*, nơi một trò chơi công bằng có cánh cửa xanh lá và bà Corlod có bốn đồng xu.
 
-**Quay lại:** 2.2, *Có lẽ là một chiếc taxi vàng*, để gặp nhân chứng thứ nhất và ba mươi buổi tối của ông.
+**Quay lại:** 2.2, *Taxi màu vàng, có lẽ thế*, để gặp nhân chứng thứ nhất và ba mươi buổi tối của ông.
 
 **Bưu thiếp từ ga C9** (Mật mã học): *"Alice thân mến, chiếc cốc của em là mẹo cổ nhất của bọn anh. Một đồng xu là lá thư, đồng kia là chìa khóa, và bọn anh chỉ gửi đi cái vòng. Ai đọc trộm dọc đường cũng chẳng biết được gì. Nhưng em đừng kể với bác đầu bếp nhé."*
 
