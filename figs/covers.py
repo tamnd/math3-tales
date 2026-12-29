@@ -42,6 +42,32 @@ def scene_a1(colour):
     return b
 
 
+def scene_a2(colour):
+    """The hall of Number Eight: eight dials come out of the dark where the lamp shines, and the rest stays dark."""
+    b = [f'<rect y="640" width="{W}" height="1160" fill="#1e1b3a"/>']
+    b += [f'<path d="M{x} 640 v{d} l14 22 l14 -22 v-{d} Z" fill="#2b2752"/>' for x, d in ((70, 60), (330, 34), (640, 80), (905, 44), (1090, 70))]
+    b.append(f'<path d="M150 1500 V980 C150 700 1050 700 1050 980 V1500 Z" fill="#2b2752" stroke="{colour}" stroke-width="6" opacity=".9"/>')
+    b += [f'<circle cx="420" cy="1490" r="{r}" fill="#f7e7b0" opacity=".07"/>' for r in (150, 290, 420, 560)]
+    turns = (90, 90, 90, 90, 0, 90, -30, 210)
+    for k in range(8):
+        x, y = 270 + 220 * (k % 4), 950 + 250 * (k // 4)
+        lit = k in (0, 1, 2, 4, 5, 6)
+        face, ink = ('#fdf6df', INK) if lit else ('#4a4580', '#1e1b3a')
+        b.append(f'<circle cx="{x}" cy="{y}" r="88" fill="{face}" stroke="{GOLD if lit else "#5d5796"}" stroke-width="10"/>')
+        for j in range(12):
+            a = radians(30 * j)
+            b.append(line(x + 66 * cos(a), y - 66 * sin(a), x + 76 * cos(a), y - 76 * sin(a), ink, 5))
+        a = radians(turns[k])
+        b += [line(x, y, x + 56 * cos(a), y - 56 * sin(a), RED if lit else ink, 9), f'<circle cx="{x}" cy="{y}" r="10" fill="{ink}"/>']
+    b += [f'<path d="M600 640 V730" stroke="{GOLD}" stroke-width="5"/>', f'<rect x="545" y="728" width="110" height="112" fill="#fdf6df" stroke="{GOLD}" stroke-width="5"/>', f'<rect x="545" y="728" width="110" height="28" fill="{RED}"/>']
+    b += [f'<circle cx="{567 + 22 * (j % 4)}" cy="{775 + 20 * (j // 4)}" r="5" fill="{INK}"/>' for j in range(11)]
+    b += [f'<rect y="1500" width="{W}" height="300" fill="#efe6d0"/>', f'<rect y="1494" width="{W}" height="14" fill="{WOOD}"/>']
+    b += [person('oliver', 200, 1660, 2.4, 1, 20), person('alice', 350, 1665, 2.4, 1, 50), person('abel', 1010, 1660, 2.4, -1, 10)]
+    b += [f'<path d="M403 1476 h34 l8 46 h-50 Z" fill="#fff3b8" stroke="{INK}" stroke-width="4"/>', f'<path d="M405 1476 C405 1450 435 1450 435 1476" fill="none" stroke="{INK}" stroke-width="5"/>', '<circle cx="420" cy="1500" r="9" fill="#f59e0b"/>']
+    b += [cat(650, 1665, 2.0)] + [paw(x, y, 2.2) for x, y in ((740, 1700), (800, 1672), (860, 1700))]
+    return b
+
+
 def scene_g1(colour):
     """The suitcase on the platform, the four worlds inside it, and the last coach under a hill of rugs."""
     b = [f'<rect y="1290" width="{W}" height="510" fill="#efe6d0"/>']
@@ -176,7 +202,7 @@ def scene_d1(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'S1': scene_s1, 'T1': scene_t1}
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'S1': scene_s1, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):

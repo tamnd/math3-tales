@@ -76,6 +76,12 @@ These people of the drafts return in several tales.
 
 Each resident has a wish. Nobody stands there only to explain a theorem. A person who is in the way keeps to the rules too: the dealer who sells suitcases that are "nearly the same" says exactly what he sells, and Oliver does not listen.
 
+Some people belong to one volume and go through all its chapters. A postcard may name them.
+
+| Person | Volume | Who |
+| --- | --- | --- |
+| Dunmirra | A2 | Forewoman of the Dark Works, the halls under the Valley of Engines. She shuts her eyes when she listens to a machine |
+
 Some residents of the drafts have the name of a real mathematician, such as Möbius the tailor. They are invented, and a card says who the real person was. See [cards.md](cards.md).
 
 ## New names
@@ -128,6 +134,8 @@ An object stands for one concept in all volumes. A new object goes into this tab
 | The red velvet box of keys | Basis | A1 5.3 | A2, A5, A6, N7 |
 | The arrow that would not turn | Eigenvector | A1 8.1 | A2, N4, N12, C14 |
 | The three machines of Alice | Singular value decomposition | A1 13.2 | A2, C3, C5, P8 |
+| Number Eight, a machine with eight dials | Operator on a space that nobody can draw | A2 1.2 | A6, N4 |
+| The stairs of Edmund | Jordan block | A2 6.3 | A6, N4 |
 | The suitcase | Compact space | G1 5.1 | N7, G4, G5 |
 | The scissors and glue of Möbius | Quotient space | G1 3.3 | G4, G5, G6 |
 | The ruler | Metric space | N3 | G1 10, N6, N7 |
