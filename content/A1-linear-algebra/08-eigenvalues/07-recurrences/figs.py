@@ -1,78 +1,148 @@
-"""The pictures of A1 8.7: the ring round the farm, the herds as arrows, the quotients, the still of the play."""
-from math import sqrt
+"""Pictures of A1 8.7: six months of rabbits, doubling against adding, one turn of the machine, quotients, two farms and the road."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import PHI, F, farm, run
 
-from kit import *
-
-PHI = (1+sqrt(5))/2
-FIB = [1, 1]
-while len(FIB) < 24: FIB.append(FIB[-1]+FIB[-2])
-
-
-def rabbit(x, y, s=1.0, c='#cdb89a', look=1):
-    """A sitting rabbit; (x, y) is the middle of its base."""
-    return (f'<g transform="translate({x} {y}) scale({s*look} {s})"><g fill="{c}" stroke="{INK}" stroke-width="1.6">'
-            '<ellipse cx="11" cy="-41" rx="4" ry="13" transform="rotate(-14 11 -41)"/><ellipse cx="19" cy="-41" rx="4" ry="13" transform="rotate(10 19 -41)"/>'
-            '<ellipse cx="-4" cy="-13" rx="18" ry="14"/><circle cx="15" cy="-23" r="10.5"/></g>'
-            f'<circle cx="-22" cy="-11" r="5.5" fill="#fff" stroke="{INK}" stroke-width="1.2"/><circle cx="19" cy="-25" r="1.8" fill="{INK}"/></g>')
-
-
-def lantern(x, y):
-    return f'<circle cx="{x}" cy="{y}" r="15" fill="#ffd977" opacity=".35"/><circle cx="{x}" cy="{y}" r="5.5" fill="#ffe9a8" stroke="{INK}" stroke-width="1.2"/>'
-
-# ---- 1. Friday night on the hill
-b = ['<rect width="760" height="430" fill="#33486b"/>', '<circle cx="650" cy="66" r="25" fill="#f6ecc4"/>'] + [f'<circle cx="{x}" cy="{y}" r="1.6" fill="#f6ecc4"/>' for x, y in ((60, 40), (150, 82), (250, 30), (410, 52), (520, 24), (590, 110), (714, 130), (330, 96))]
-b += ['<path d="M0 178 C180 120 560 112 760 172 L760 430 L0 430 Z" fill="#6f8a5c"/>']
-b += [f'<path d="M120 128 L170 88 L220 128 Z" fill="#a8492e" stroke="{INK}" stroke-width="2"/>', f'<rect x="128" y="128" width="84" height="54" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', '<rect x="154" y="142" width="32" height="40" fill="#5b4127"/>']
-ring = [(262, 158, 'n'), (300, 152, 's'), (338, 149, 'n'), (376, 147, 'c'), (414, 147, 's'), (452, 149, 'n'), (490, 153, 'c'), (528, 158, 's'), (566, 165, 'n')]
-for (x, y, _), (u, v, _) in zip(ring, ring[1:], strict=False): b.append(line(x+9, y-22, u-9, v-22, INK, 3))
-for x, y, k in ring:
-    c = dict(n='#5a7fa8', s='#b5533a', c='#c9a24a')[k]
-    b.append(f'<path d="M{x-8} {y} L{x-6} {y-30} L{x+6} {y-30} L{x+8} {y} Z" fill="{c}" stroke="{INK}" stroke-width="1.4"/><circle cx="{x}" cy="{y-38}" r="8" fill="{SKIN if k != "c" else "#b98058"}" stroke="{INK}" stroke-width="1.2"/>' + lantern(x+19, y-18))
-for x in range(34, 250, 36): b.append(f'<g transform="translate({x} {232+x*.05:.0f}) rotate({72 if x < 200 else 20})">{line(0, 0, 0, -44, WOOD, 7)}</g>')
-b += [line(40, 226, 236, 238, WOOD, 4)]
-for i, (x, y, s) in enumerate(((236, 292, .7), (352, 206, .5), (410, 212, .56), (466, 204, .5), (520, 218, .56), (580, 210, .5), (640, 226, .6), (380, 262, .68), (520, 276, .72), (590, 262, .68), (700, 270, .7), (450, 262, .66), (330, 390, .95), (470, 404, .95), (532, 356, .9))): b.append(rabbit(x, y, s, ('#cdb89a', '#f3efe6', '#8d7a68')[i % 3], -1 if x > 400 else 1))
-for x, y in ((372, 398), (416, 398), (394, 360)):
-    b.append(f'<rect x="{x-21}" y="{y-30}" width="42" height="30" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/>' + line(x-21, y-15, x+21, y-15, INK, 1.2) + ''.join(f'<circle cx="{x+d}" cy="{y-33}" r="8" fill="#9ccb7a" stroke="{INK}" stroke-width="1.2"/>' for d in (-12, 1, 13)))
-b += [person('edmund', 290, 330, 1, 1, 62), '<g transform="translate(316 222) rotate(12)">' + f'<rect x="-15" y="-19" width="30" height="38" fill="#fff" stroke="{INK}" stroke-width="2"/>' + ''.join(line(-9, d, 9, d, INK, 1.2) for d in (-9, -1, 7)) + '</g>']
-b += [person('oliver', 96, 404, 1.02, 1, 20), person('alice', 160, 406, 1.02, 1, 40), cat(664, 392, .95, '#22211f', -1), rabbit(700, 394, .52, '#f3efe6', -1)]
-save('1-ring.svg', 760, 430, b, 'Night on the hill: thirty crews with lanterns hold hands in a ring, the fence lies down, Edmund holds up a notebook beside crates of cabbages, rabbits come from all sides, and a small one leans on the black cat')
-
-# ---- 2. the herds as arrows
-b = []; X, Y, u = 60, 330, 72
-for i in range(10): b.append(line(X+u*i, 20, X+u*i, Y, SOFT, 1))
-for i in range(5): b.append(line(X, Y-u*i, 740, Y-u*i, SOFT, 1))
-b += [line(X, Y, 740, Y, INK, 1.8), line(X, Y, X, 20, INK, 1.8), line(X, Y, X+u*6.95, Y-u*6.95/PHI, GOLD, 5, 'stroke-dasharray="1 9"')]
-herd = [(0, 1), (1, 0), (1, 1), (2, 1), (3, 2), (5, 3)]
-for g, s in reversed(herd):
-    c = BLUE if g < PHI*s else RED
-    b.append(arrow(X, Y, X+u*g, Y-u*s, c, 3.2, 13))
-for i, (dx, dy) in enumerate(((-22, 4), (4, 24), (-4, -14), (14, 18), (-6, -14), (20, 12))):
-    g, s = herd[i]; b.append(text(X+u*g+dx, Y-u*s+dy, i+1, 19, BLUE if g < PHI*s else RED))
-b += [text(X+u*7.3, Y-u*7/PHI+16, '1.618', 21, '#8a6a12')]
-for x, y, s in ((716, 318, 1), (690, 318, 1)): b.append(rabbit(x-6, y+2, .62, '#cdb89a', s))
-b += [rabbit(26, 44, .42, '#f3efe6'), rabbit(26, 72, .42, '#f3efe6')]
-save('2-needle.svg', 760, 360, b, 'A chart with the grown pairs to the east and the small pairs to the north. The herds of the first six months are six arrows. They lie on one side and the other of a dotted road, nearer each time')
-
-# ---- 3. the quotients
-b = []; X, Y, w = 70, 300, 60
+TEXT = {
+    'en': dict(months=['March', 'April', 'May', 'June', 'July', 'August'], pairs=['1 pair', '1 pair', '2 pairs', '3 pairs', '5 pairs', '8 pairs'],
+               young='a young pair', grown='a grown pair', month='month', number='pairs', double='doubling', add='this month + last month',
+               this='this month', last='last month', before='before', after='after one turn', top='the sum: 3 + 2', copy='the old top',
+               quotient='each month divided by the month before', edmund="Edmund's farm", other="the neighbour's farm", line='line of (φ, 1)',
+               road=[('Recurrence', 'this month + last month'), ('Two in one arrow', 'the rule is a matrix'), ('Eigenvalues φ and ψ', 'even growth, small hops'),
+                     ('A formula', 'month 100 in one step'), ('In the long run', 'only φ is left')],
+               titles=['Six months of rabbits, one row for each month', 'Doubling and adding from month 1 to month 8',
+                       'The arrow of month 4 becomes the arrow of month 5', 'The quotients jump to and fro across the golden ratio',
+                       'The points of two farms come close to one line', 'The road from the recurrence to the formula']),
+    'vi': dict(months=['tháng Ba', 'tháng Tư', 'tháng Năm', 'tháng Sáu', 'tháng Bảy', 'tháng Tám'], pairs=['1 đôi', '1 đôi', '2 đôi', '3 đôi', '5 đôi', '8 đôi'],
+               young='một đôi non', grown='một đôi trưởng thành', month='tháng thứ', number='số đôi', double='gấp đôi', add='tháng này + tháng trước',
+               this='tháng này', last='tháng trước', before='lúc đầu', after='sau một vòng', top='tổng: 3 + 2', copy='số trên lúc trước',
+               quotient='mỗi tháng chia cho tháng liền trước', edmund='trại của bác Edmund', other='trại của ông hàng xóm', line='đường thẳng của (φ; 1)',
+               road=[('Hệ thức truy hồi', 'tháng này + tháng trước'), ('Hai số, một mũi tên', 'hệ thức thành ma trận'), ('Trị riêng φ và ψ', 'tăng đều, nhảy nhỏ'),
+                     ('Công thức', 'đi thẳng đến tháng 100'), ('Về lâu dài', 'chỉ còn lại φ')],
+               titles=['Sáu tháng của đàn thỏ, mỗi tháng một hàng', 'Gấp đôi và cộng, từ tháng thứ 1 đến tháng thứ 8',
+                       'Mũi tên của tháng thứ 4 thành mũi tên của tháng thứ 5', 'Các thương số nhảy qua nhảy lại hai bên tỷ lệ vàng',
+                       'Các điểm của hai trại thỏ kéo về gần một đường thẳng', 'Con đường từ hệ thức truy hồi đến công thức']),
+}
 
 
-def h(r): return Y-(r-.9)*230
+def rabbit(s, x, y, grown):
+    """One rabbit that stands on the line y and stands for a pair."""
+    k, fill = (1, '#a9825c') if grown else (.62, '#e3cfae')
+    s.add(f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="{1.4 / k:.2f}" fill="{fill}">'
+          '<ellipse cx="12" cy="-33" rx="4" ry="13" transform="rotate(-12 12 -33)"/><ellipse cx="19" cy="-33" rx="4" ry="13" transform="rotate(10 19 -33)"/>'
+          '<ellipse cx="-3" cy="-13" rx="18" ry="13"/><circle cx="15" cy="-19" r="9"/><circle cx="-22" cy="-14" r="5" fill="#fff"/>'
+          f'<circle cx="18" cy="-21" r="1.4" fill="{INK}"/></g>')
 
 
-for r in (1, 1.5, 2): b += [line(X, h(r), 740, h(r), SOFT, 1), text(X-12, h(r)+6, f'{r:g}', 18, INK, 'end')]
-b += [line(X, h(PHI), 740, h(PHI), GOLD, 3.5), text(X-12, h(PHI)+4, '1.618', 18, '#8a6a12', 'end')]
-q = [FIB[k]/FIB[k-1] for k in range(1, 12)]; pts = [(X+34+w*i, h(r)) for i, r in enumerate(q)]
-b.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="{BLUE}" stroke-width="2.4"/>')
-b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="{RED if i == 2 else BLUE}"/>' for i, (x, y) in enumerate(pts)]
-b += [f'<circle cx="{pts[2][0]:.1f}" cy="{pts[2][1]:.1f}" r="13" fill="none" stroke="{RED}" stroke-width="2"/>']
-b += [text(x, Y+24, i+2, 17) for i, (x, _) in enumerate(pts)]
-save('3-quotients.svg', 760, 340, b, 'The quotients of the herd from month 2 to month 12: 1, 2, 1.5, 1.667, 1.6 and so on. They jump above and below a golden line at 1.618, and the jumps become smaller. The value 1.5 has a red ring')
+def months(t, num):
+    s = Sheet(700, 420)
+    for i, (young, grown) in enumerate(farm(6)):
+        y = 58 + 56 * i
+        s.line(150, y, 598, y, '#d8d8d8', 1.2)
+        s.text(132, y - 8, f'{i + 1}. {t["months"][i]}', at='end', bold=True)
+        for j in range(grown + young):
+            rabbit(s, 182 + 55 * j, y, j < grown)
+        s.text(612, y - 8, t['pairs'][i], at='start')
+    rabbit(s, 170, 410, False)
+    s.text(196, 404, t['young'], at='start')
+    rabbit(s, 380, 410, True)
+    s.text(414, 404, t['grown'], at='start')
+    return s
 
-# ---- the still of the play: 1.500 in the box
-b = [f'<rect x="230" y="14" width="180" height="50" fill="#fff" stroke="{INK}" stroke-width="2.5"/>', text(320, 48, '× 1.500', 28), '<rect x="30" y="166" width="580" height="16" fill="#cfe3c4"/>', line(30, 174, 610, 174, GREEN, 3)]
-for n in range(1, 13):
-    r = 144*1.5**n/FIB[11+n]; v = 120*sqrt(1-r); x = 30+(n-1)*49
-    b += [f'<rect x="{x+6}" y="174" width="36" height="{v:.1f}" fill="{RED}" opacity=".85"/>', text(x+24, 160, n, 17)]
-b += [rabbit(560, 72, .7), rabbit(604, 72, .7, '#f3efe6', -1)]
-save('play-still.svg', 640, 310, b, 'A form with the number 1.500, a green line, and twelve red bars below it that become longer: each month more pairs have no cabbage')
+
+def two_rules(t, num):
+    s = Sheet(700, 360)
+    x0, y0, u, v = 80, 310, 62, 2
+    for j in range(0, 129, 32):
+        s.line(x0, y0 - v * j, x0 + 8.4 * u, y0 - v * j, '#e6e6e6', 1)
+        s.text(x0 - 10, y0 - v * j + 5, num(j), GREY, at='end', size=14)
+    s.line(x0, y0, x0 + 8.4 * u, y0, GREY, 1.5)
+    s.line(x0, y0, x0, y0 - 270, GREY, 1.5)
+    s.text(x0, 28, t['number'])
+    for k in range(1, 9):
+        s.text(x0 + u * k, y0 + 21, num(k), GREY, size=14)
+    s.text(x0 + 8.4 * u + 8, y0 + 21, t['month'], at='start', size=15)
+    for values, colour in (([2 ** (k - 1) for k in range(1, 9)], GREY), (F[1:9], ORANGE)):
+        pts = [(x0 + u * k, y0 - v * a) for k, a in enumerate(values, 1)]
+        s.curve(pts, colour, 2)
+        for x, y in pts:
+            s.dot(x, y, colour, 5)
+        s.text(pts[-1][0] + 12, pts[-1][1] + 5, num(values[-1]), at='start', bold=True)
+    s.text(x0 + 6.6 * u, y0 - v * 82, t['double'], at='end', bold=True)
+    s.text(694, y0 - v * 43, t['add'], at='end', bold=True)
+    return s
+
+
+def handle(t, num):
+    s = Sheet(700, 250)
+    for x, top, low, word in ((190, 3, 2, 'before'), (430, 5, 3, 'after')):
+        for y, value, blue in ((62, top, True), (142, low, False)):
+            s.rect(x, y, 80, 60, BLUE if blue else SAND, INK, r=8, opacity=.2 if blue else 1)
+            s.text(x + 40, y + 39, num(value), bold=True, size=24)
+        s.text(x + 40, 40, t[word], bold=True)
+    s.text(176, 98, t['this'], at='end')
+    s.text(176, 178, t['last'], at='end')
+    s.text(524, 98, t['top'], at='start')
+    s.text(524, 178, t['copy'], at='start')
+    s.arrow(276, 86, 424, 86, ORANGE, 3)
+    s.arrow(276, 166, 424, 104, ORANGE, 3)
+    s.arrow(276, 98, 424, 170, BLUE, 3)
+    s.text(350, 226, '(3, 2)  →  (5, 3)' if num(.5) == '0.5' else '(3; 2)  →  (5; 3)', bold=True, size=18)
+    return s
+
+
+def quotients(t, num):
+    s = Sheet(700, 356)
+    x0, u = 80, 62
+
+    def at(k, q):
+        return x0 + u * k, 300 - 210 * (q - .9)
+
+    s.line(x0, 300, x0 + 9.3 * u, 300, GREY, 1.5)
+    s.line(x0, 300, x0, 52, GREY, 1.5)
+    for q in (1, 1.5, 2):
+        s.line(x0 - 5, at(0, q)[1], x0 + 5, at(0, q)[1], GREY, 1.5)
+        s.text(x0 - 12, at(0, q)[1] + 5, num(q), GREY, at='end', size=14)
+    s.text(24, 34, t['quotient'], at='start')
+    s.line(*at(0, PHI), *at(9.3, PHI), BLUE, 2, '7 5')
+    s.text(at(9.3, PHI)[0] + 8, at(9, PHI)[1] + 5, 'φ', bold=True, size=19, at='start')
+    pts = [at(k, F[k] / F[k - 1]) for k in range(2, 10)]
+    s.curve(pts, ORANGE, 1.5)
+    for k, (x, y) in enumerate(pts, 2):
+        s.dot(x, y, ORANGE, 6)
+        s.text(x, 321, num(k), GREY, size=14)
+        s.text(x - (30 if k == 2 else 0), y + (5 if k == 2 else -14 if k % 2 else 25), f'{num(F[k])}:{num(F[k - 1])}', size=14)
+    s.text(x0 + 9.3 * u, 344, t['month'], at='end', size=15)
+    return s
+
+
+def farms(t, num):
+    s = Sheet(700, 430)
+    p = s.plane(66, 372, 45, xs=(0, 12), ys=(0, 7), names=('', t['last']), num=num)
+    s.text(690, 420, t['this'], at='end', size=15)
+    s.line(*p(0, 0), *p(12, 12 / PHI), GREY, 2, '7 5')
+    s.text(p(10.4, 0)[0], p(0, 7.25)[1], t['line'], at='end')
+    other = run(1, 1, 1, 3, 5)
+    for values, colour in ((F[1:7], BLUE), (other, ORANGE)):
+        pairs = list(zip(values[1:], values, strict=False))
+        for a, b in pairs:
+            s.dot(*p(a, b), colour, 7)
+    for i, (word, colour) in enumerate((('edmund', BLUE), ('other', ORANGE))):
+        s.rect(384, 262 + 30 * i, 262, 26, '#fff')
+        s.dot(400, 275 + 30 * i, colour, 7)
+        s.text(424, 280 + 30 * i, t[word], at='start', bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = months, two_rules, handle, quotients, farms, road
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
