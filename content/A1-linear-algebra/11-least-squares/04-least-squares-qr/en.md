@@ -148,7 +148,7 @@ When a statistics program lays a line through ten thousand patients, it usually 
 | Will, by whichever road, remain.
 :::
 
-Henry oiled the crank as an apology. Alice was still thinking about the middle Sunday, where the right angle had come without any work. Were there other columns that stand at right angles by themselves, not two of them but as many as one likes? Professor Abel said that there were, and that she had heard them that very morning, when Oliver sang in the bath.
+Henry oiled the crank as an apology. Alice was still thinking about the middle Sunday, where the right angle had come without any work. Were there other columns that stand at right angles by themselves, not two of them but as many as one likes? Professor Abel said that there were, and that Alice had heard them that very morning, when Oliver sang in the bath.
 
 ## The mathematical secret
 

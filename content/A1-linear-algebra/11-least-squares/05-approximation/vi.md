@@ -1,241 +1,188 @@
 ---
-title: Cái bánh xe gần tròn
+title: Mái vòm giá ba xu
+form: 2
 ---
 
-::: riddle
-| Tròn mà chẳng thật là tròn,
-| lỗ không chính giữa, vành còn méo đi.
-| Thêm hai đĩa lệch nữa thì
-| cả ba cái lệch, chỉ gì cũng ngay.
+Đánh điện cho bác thợ đồ chơi thì mỗi con số mất một xu, mà một mái nhà thì có biết bao nhiêu là con số. Bác Henry nghiệm ra điều ấy vào đúng tuần đài quan sát tròn ba mươi tuổi. Bác muốn có một mô hình bằng gỗ nho nhỏ để bày trong tiệc mừng, nhưng người thợ duy nhất bác tin tay nghề lại ở tận cuối đường dây thép. Mô hình phải giống ở hai chỗ. Đài quan sát có mái vòm tròn, mở ra được cho ống kính. Và nó có một bức tường răng lược, cứ nhô lên, đi ngang, thụt xuống, lại đi ngang, vì lý do gì thì chẳng ai còn nhớ.
+
+![Hình 1. Đài quan sát với mái vòm và bức tường răng lược, cùng tờ mẫu điện tín.](figs/01-vi.svg)
+
+Oliver cầm thước trèo lên, cứ mỗi xen-ti-mét lại ghi một chiều cao của mái. Cậu viết kín ba tờ điện tín rồi giáo sư Abel mới hỏi ai sẽ trả tiền. Cần ít nhất bao nhiêu con số để bác thợ dựng được một thứ mà ai nhìn cũng nhận ra?
+
+## Mái nhà ghép từ các khối
+
+Alice chỉ đo mái ở năm chỗ. Đơn vị là nửa bề rộng của mái, còn $x$ cho biết chỗ đo cách chính giữa bao xa.
+
+| Chỗ đo $x$ | −1 | −0,5 | 0 | 0,5 | 1 |
+|---|---:|---:|---:|---:|---:|
+| Chiều cao | 0 | 0,866 | 1 | 0,866 | 0 |
+
+Mái là nửa đường tròn nên các chiều cao là $\sqrt{1-x^2}$. Nhưng không có công thức cũng chẳng sao. Năm chiều cao đọc trên thước là một dãy năm số, mà một dãy năm số là một mũi tên trong một không gian ta đã quen.
+
+Thợ mộc cưa những hình đơn giản. Hãy đưa bác ấy ba hình: tấm ván phẳng $1$, con dốc $x$ và cái bát $x^2$. Đo ở đúng năm chỗ ấy thì mỗi hình cũng thành một cột. **Xấp xỉ** mái vòm nghĩa là pha ba hình lại, $c_0+c_1x+c_2x^2$, sao cho tổng bình phương các chỗ lệch nhỏ nhất:
+
+$$\begin{bmatrix}1&-1&1\\1&-0{,}5&0{,}25\\1&0&0\\1&0{,}5&0{,}25\\1&1&1\end{bmatrix}\begin{bmatrix}c_0\\c_1\\c_2\end{bmatrix}\approx\begin{bmatrix}0\\0{,}866\\1\\0{,}866\\0\end{bmatrix}$$
+
+Đây vẫn là bài toán cây táo, chỉ thay áo mới. Một đường cong đã thành một cột, các hình khối cũng thành cột, và các lượng cần tìm đứng riêng từng chữ ở phía trước.
+
+Mái vòm bên trái giống bên phải, còn con dốc thì không. Tích vô hướng của con dốc với mái bằng $0$, với tấm ván và cái bát cũng bằng $0$, nên $c_1=0$. Còn lại hai phương trình chuẩn:
+
+$$\begin{aligned}5c_0+2{,}5c_2&=2{,}732\\2{,}5c_0+2{,}125c_2&=0{,}433\end{aligned}$$
+
+Giải ra $c_0=1{,}08$ và $c_2=-1{,}07$. Bức điện ghi "1,08; 0; −1,07" và mất ba xu. Người nhận điện tính tiền cả số $0$. Ông bảo: không có gì thì cũng vẫn là một con số.
+
+![Hình 2. Ba hình và lượng của mỗi hình. Dấu trừ lật úp cái bát lại.](figs/02-vi.svg)
+
+| Chỗ đo | −1 | −0,5 | 0 | 0,5 | 1 |
+|---|---:|---:|---:|---:|---:|
+| Mái vòm | 0 | 0,866 | 1 | 0,866 | 0 |
+| $1{,}08-1{,}07x^2$ | 0,013 | 0,813 | 1,080 | 0,813 | 0,013 |
+| Lệch | −0,013 | 0,053 | −0,080 | 0,053 | −0,013 |
+
+## Gần, nhưng gần ở đâu?
+
+Đó mới là năm chỗ. Chưa ai hỏi giữa năm chỗ ấy thì mái mới ra sao, mà ở khoảng giữa, hai vai của nó bị xệ. Nếu cần giống cả mái thì phải đo ở nhiều chỗ hơn, rồi nhiều hơn nữa, cho đến khi mái được cắt thành những lát mỏng bao nhiêu tùy thích. Mỗi lát được tính theo bề rộng của nó. Tổng kiểu ấy gọi là tích phân, viết bằng một chữ S kéo dài:
+
+$$\int_{-1}^{1}\bigl(\text{mái}-\text{hỗn hợp}\bigr)^2\,dx$$
+
+Quy tắc vẫn y như trước. Phần còn dư phải vuông góc với từng hình, chỉ khác là tích vô hướng của hai đường cong bây giờ là $\int f(x)g(x)\,dx$. Nhưng các lượng tốt nhất thì khác: $1{,}03-0{,}74x^2$.
+
+| | Tổng bình phương ở năm chỗ | Bình phương tính trên cả mái |
+|---|---:|---:|
+| $1{,}08-1{,}07x^2$ | **0,012** | 0,030 |
+| $1{,}03-0{,}74x^2$ | 0,175 | **0,003** |
+
+Mái nào cũng thắng ở cuộc thi mà nó được làm ra để thi. Với năm chỗ đo, hai chân mái chiếm hai lá phiếu trên năm. Với cả mái, chúng chỉ là hai điểm chẳng có bề rộng nào, nên mái thứ hai cứ việc kết thúc ở độ cao $0{,}29$, hở hẳn khỏi chỗ tựa. Phải nói trước mình cần giống ở đâu. Bác Henry không muốn dưới mép mái có khe hở, nên bác giữ mái thứ nhất.
+
+![Hình 3. Mái vòm và hai cách xấp xỉ. Một cách tốt nhất ở năm chấm, cách kia tốt nhất trên cả bề rộng.](figs/03-vi.svg)
+
+## Người nhận điện phát tài
+
+Thật ra trước đó đã có một bức điện. Bác Henry tính tiết kiệm, nên lần đầu chỉ gửi một con số. Tấm ván phẳng tốt nhất cao đúng bằng chiều cao trung bình, $0{,}55$, và bác thợ gửi lại bản vẽ một cái hộp đựng mũ. Lần sau mới có cái bát. Giờ Oliver muốn thêm cả $x^4$, vì có nó thì các chỗ lệch ở năm chỗ đo đều bằng $0$. Nhưng hãy nhìn các con số:
+
+| Các hình | Các lượng (bỏ bớt những số không) | Số cũ nào dùng lại được? |
+|---|---|---|
+| $1$ | $0{,}55$ | chưa có số cũ |
+| $1$ và $x^2$ | $1{,}08$ và $-1{,}07$ | không số nào |
+| $1$, $x^2$ và $x^4$ | $1{,}00$; $-0{,}38$ và $-0{,}62$ | không số nào |
+
+Cứ thêm một hình là mọi lượng cũ đều sai. Bác thợ phải bỏ hết những gì đã cưa, còn người nhận điện lại bán từng con số thêm lần nữa. Nguyên nhân là các hình không vuông góc với nhau. Tấm ván và cái bát có chỗ trùng nhau, là phần phẳng, nên cái bát vào thì tấm ván phải nhường bớt.
+
+Giá mà các cột vuông góc với nhau thì lượng nào tìm riêng lượng ấy. Khi đó cột mới đến không đụng gì tới các cột cũ.
+
+## Những con sóng dọc bức tường
+
+Đến bức tường, giáo sư Abel chọn những hình khác, và ông lấy chúng từ nhà tắm của Oliver: một nốt nhạc ngân lên là một con sóng của không khí. Tường răng lược cứ lặp đi lặp lại, nên chỉ cần xét một đoạn, từ chân răng này tới chân răng kế. Gọi đoạn ấy là một vòng, $t$ đi từ $0$ đến $2\pi$. Nửa đầu tường nhô lên, bằng $1$, nửa sau thụt xuống, bằng $-1$. Các hình là $\sin t$, $\sin 3t$ và $\sin 5t$, trong đoạn ấy lên xuống lần lượt một, ba và năm lượt.
+
+Mọi người đo ở mười hai chỗ cách đều nhau. Đây là sáu chỗ đầu. Ở sáu chỗ sau, cả hai sóng cùng đổi dấu, nên các tích lặp lại y như cũ.
+
+| Chỗ đo | 1 | 2 | 3 | 4 | 5 | 6 | Tổng |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| $\sin t$ | 0,26 | 0,71 | 0,97 | 0,97 | 0,71 | 0,26 | |
+| $\sin 3t$ | 0,71 | 0,71 | −0,71 | −0,71 | 0,71 | 0,71 | |
+| Tích | 0,18 | 0,50 | −0,68 | −0,68 | 0,50 | 0,18 | **0** |
+
+Tích vô hướng bằng $0$, và với hai sóng khác nhau nào ở đây cũng vậy. Có lý do cả. Theo công thức biến tích thành tổng, $\sin t\cdot\sin3t$ bằng nửa hiệu của hai sóng khác, $\cos2t$ và $\cos4t$. Mà một con sóng đo ở những chỗ cách đều nhau, trọn vòng, thì các số của nó luôn có tổng bằng $0$. Cứ nghĩ tới một đám trẻ đứng cách đều quanh chiếc đu quay và cùng kéo ra ngoài, đứa nào cũng mạnh như nhau. Đu quay đứng yên, vì chẳng có hướng nào hơn hướng nào. Các số của một con sóng chính là độ cao của đám trẻ ấy so với tâm, tính cả dấu, nên cộng lại cũng bằng $0$.
+
+![Hình 4. Mười hai lực kéo bằng nhau quanh một vòng tròn triệt tiêu nhau. Vì thế các số của một con sóng có tổng bằng 0.](figs/04-vi.svg)
+
+Vậy các sóng đôi một vuông góc, và mỗi lượng chỉ là một tích vô hướng, chia cho tích vô hướng của sóng với chính nó, ở đây là $6$. Với sóng thứ nhất, ta được $7{,}73/6=1{,}29$. Lượng như thế gọi là **hệ số Fourier**. Những sóng lên xuống hai hay bốn lượt, và cả các sóng côsin, đều có lượng bằng $0$ trên bức tường này.
+
+| Điện tín | Số mới | Bình phương còn lại | Các số cũ |
+|---|---:|---:|---|
+| chưa gửi gì | | 12 | |
+| $\sin t$ | 1,29 | 2,05 | |
+| $\sin3t$ | 0,47 | 0,71 | giữ nguyên |
+| $\sin5t$ | 0,35 | 0 | giữ nguyên |
+
+Mỗi sóng cắt khúc riêng của mình trên dải ruy băng và để yên các khúc khác: $12-6\cdot1{,}29^2$ vào khoảng $2$. Bác thợ có thể bắt tay vào cưa ngay sau đồng xu đầu tiên. Có người thấy ông nhận điện thở dài.
+
+![Hình 5. Một, hai rồi ba con sóng. Mười hai chấm là các chỗ đo.](figs/05-vi.svg)
+
+::: {.verse}
+**Dựng nhà qua dây thép**
+
+| Tin đầu: mái bằng phẳng.
+| Bác thợ cưa xong ngay.
+| Tin sau: xin bỏ hết,
+| Có hai số mới đây.
+|
+| Tin ba: bỏ cả nhé,
+| Ba số khác thay vào.
+| Bác quét đống mùn gỗ,
+| Thở dài: biết làm sao!
+|
+| Rồi sóng về từng số,
+| Số mới đứng cạnh thôi.
+| Bao nhiêu tấm đã xẻ
+| Cứ để yên, bác ơi.
 :::
 
-::: sofar
-**Chuyện đã qua.** Mái vòm của đài quan sát đã có quy tắc và đang nhích dần tới chỗ ngôi sao mới sẽ đứng tối thứ Bảy. Nhưng mái vòm chỉ là cái lỗ trên mái nhà. Ba chân của kính thiên văn đứng trên một bánh xe sắt lớn, và tối thứ Năm bác Henry phát hiện kính chỉ lệch khỏi một ngôi sao bảy phần mười ngón. Mái vòm thì đúng, bác bảo. Chính cái bánh xe không tròn.
+## Cặp sừng và bánh xe
+
+Ở mười hai chỗ đo, chỗ lệch bằng $0$, nhưng giữa các chỗ ấy bức tường vẫn dập dềnh như mặt biển. Vậy lấy thêm chỗ đo và thêm sóng. Khi đó bình phương tính trên cả bức tường nhỏ tới mức nào cũng được. Chỉ có một thứ không chịu mất. Cạnh mỗi chỗ tường nhảy bậc, tổng các sóng vọt quá đỉnh, và dù thêm bao nhiêu sóng, chỗ cao nhất vẫn quanh quẩn ở $1{,}18$, trong khi tường chỉ cao $1$. Không con sóng nào có bậc nhảy cả. Một tổng các sóng muốn leo vách đứng thì phải lấy đà thật nhanh, và không dừng ngay lại được. Cặp sừng hẹp dần mà không thấp đi. Bình phương tối thiểu chẳng để ý, vì nó tính diện tích, mà cái sừng mảnh thì gần như không có diện tích. Những thứ như thế, bác thợ đã có giấy nhám.
+
+![Hình 6. Ba con sóng và hai mươi lăm con sóng. Cặp sừng hẹp lại nhưng vẫn cao.](figs/06-vi.svg)
+
+Rắc rối thứ hai là của Oliver. Để đỡ mất công, cậu chỉ nhìn sóng $\sin3t$ bốn lần trong một vòng, và ghi được $0;-1;0;1$. Đó cũng chính là các số của $-\sin t$, một con sóng chậm chạy theo chiều ngược lại. Chỉ nhìn bốn lần thì không ai phân biệt nổi hai sóng ấy. Bánh xe trong phim cũng vậy: giữa hai tấm hình nó quay được ba phần tư vòng, mắt lại tưởng nó lùi một phần tư vòng, nên ta thấy xe chạy tới mà bánh quay lui. Hiện tượng này gọi là **chồng phổ**: con sóng nhanh đi lại dưới cái tên của con sóng chậm. Muốn tránh thì trong mỗi lượt lên xuống của con sóng nhanh nhất phải nhìn hơn hai lần. Vì thế mười hai chỗ đo dùng được cho các sóng tới năm lượt, chứ không tới sáu.
+
+![Hình 7. Nhìn bốn lần trong một vòng. Sóng nhanh và sóng chậm đi qua cùng những chấm ấy.](figs/07-vi.svg)
+
+Người ta gửi một bài hát qua điện thoại, hay một bức ảnh qua dây dẫn, cũng theo cách này. Âm thanh được đo hàng chục nghìn lần mỗi giây, đủ cho con sóng nhanh nhất mà tai nghe được. Rồi người ta tính lượng của từng sóng, giữ những lượng lớn và bỏ những lượng nhỏ. Nhờ dải ruy băng, họ biết chính xác mình đã bỏ đi bao nhiêu.
+
+## Con đường đã đi
+
+![Hình 8. Từ một đường cong đến vài con số.](figs/08-vi.svg)
+
+::: {.verse}
+**Ghép sóng thành tường**
+
+| Đường cong đo đạc từng nơi,
+| Chọn vài viên gạch mà chơi xếp hình.
+| Gạch nào vuông góc phân minh,
+| Lượng riêng tự tính một mình cũng ra.
+| Chỗ tường nhảy, sóng vượt qua,
+| Cái sừng có hẹp vẫn là cao thôi.
 :::
 
-"Bảy," bác Henry gọi.
-
-Hôm ấy là thứ Sáu, trời còn chưa sáng. Bác ngồi ở đầu nhỏ của kính thiên văn, mặc áo ngủ và đội chiếc mũ đẹp nhất. Cái bánh xe lớn có sáu cái nan. Khi nan số một đứng dưới cây đinh đồng trên sàn, bác tìm một ngôi sao quen rồi gọi to xem kính lệch khỏi nó bao nhiêu phần mười ngón. Sau đó Oliver và bác William đẩy bánh xe tới nan tiếp theo.
-
-"Hai," bác Henry gọi. "Trừ hai. Trừ một. Trừ hai. Hai." Thế là hết một vòng. "Rồi lại bảy. Trung thành như chó giữ nhà."
-
-| Nan | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Lệch, tính bằng phần mười ngón | 7 | 2 | −2 | −1 | −2 | 2 |
-
-"Bốn trăm người," bác Henry nói từ trên cao, "mỗi người chín giây. Họ làm gì có thì giờ mà *tìm*. Nó phải ở sẵn đấy."
-
-![Hình 1. Cái bánh xe lớn dưới kính thiên văn, và sáu con số bác Henry đã gọi.](figs/1-wheel.svg)
-
-## Hết nan này đến nan khác
-
-"Có sáu con số thôi mà," Oliver nói. "Mình chữa từng cái một."
-
-Bác William đã mang theo một hộp nêm và một cái búa. Oliver đóng một cái nêm vào dưới vành ở nan số một, chỗ lệch nhiều nhất, cho đến khi bác Henry gọi "Không!" Ai cũng vui. Rồi họ đẩy bánh xe đi tiếp để chữa cái sau.
-
-"Năm," bác Henry gọi.
-
-"Lúc nãy là *hai* cơ mà!"
-
-"Giờ là năm."
-
-Vành sắt thì cứng. Ấn nó xuống ở một chỗ, nó sẽ nhô lên một chút ở cả hai bên chỗ ấy. Thế là Oliver chữa nan số hai. Hai nan bên cạnh lại bị nâng lên, mà một trong hai nan ấy là nan số một.
-
-| Nan | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Cái nêm thứ nhất | 0 | 5 | −2 | −1 | −2 | 5 |
-| Cái nêm thứ hai | 2 | 0 | 0 | −1 | −2 | 5 |
-
-"Nan số một lại có số hai rồi kìa," bác William nói.
-
-"Thì cháu chữa lại nan số một."
-
-Cậu cầm búa đi hết vòng này đến vòng khác quanh cái bánh xe, mặt trời lên, và cậu vừa ghé chỗ nào thì chỗ ấy có số không, nhưng số không nào cũng chẳng ở lại lâu. Ông Frederick thợ gốm đã vào từ lúc nào, ngồi trên thùng củi. Ông ngắm cái bánh xe quay qua. Có vẻ ông thích.
-
-"Đóng bao nhiêu nêm rồi ạ?" một tiếng sau Oliver hỏi.
-
-"Mười chín," bác William nói. "Tệ hơn lúc đầu."
-
-## Alice nghe thấy gì trên cầu thang
-
-Họ gõ cả mười chín cái ra. Vì thế khi Alice bưng trà lên, bác Henry đang gọi lại sáu con số cũ, vòng này sang vòng khác. Trên cầu thang tối cô chỉ nghe thấy tiếng bác, lúc nào cũng sáu số ấy, hết số cuối lại đến số đầu. *Bảy, hai, trừ hai, trừ một, trừ hai, hai. Bảy, hai, trừ hai...*
-
-Cô dừng ở chiếu nghỉ. Cô giậm chân tại chỗ một lúc theo nhịp ấy, và mấy cái tách cũng giậm theo.
-
-"Đấy không phải là một thứ," lên đến nơi cô nói. "Hai thứ cơ. Giống tờ nhạc của cô Eleanor, hai tay cùng nằm trong bốn con số."
-
-"Đây là *bánh xe*," Oliver nói, miệng còn ngậm một cái nêm.
-
-"Anh nghe đi. Ở nan số một nó cao, sang phía bên kia bánh xe thì nó thấp. Vậy có một cái chậm, lên xuống một lần. Nhưng nếu chỉ có thế thì nan số bốn phải thấp đúng bằng nan số một cao. Trừ bảy, hay gần gần như vậy. Mà nó chỉ *trừ một*. Có cái gì đang nâng nó lên."
-
-"Cái gì?"
-
-"Một cái nhanh. Nó lên xuống *hai* lần trong lúc cái chậm đi một lần. Ở nan số một cả hai cùng lên. Ở nan số bốn thì cái chậm đi xuống, còn cái nhanh lại lên."
-
-Bạn hãy tự đọc to sáu con số ấy, đọc vài vòng. Trong đó có bao nhiêu phần của cái chậm, bao nhiêu phần của cái nhanh?
-
-## Mỗi cái một câu hỏi
-
-"Cả hai chung một dòng," Oliver nói. "Gỡ ra kiểu gì?"
-
-"Như tối ở chỗ cô Eleanor ấy. Mình hỏi một cái, và cái kia không được biết." Cô ngồi xuống sàn, viết ba hàng. Hàng đầu chỗ nào cũng cao bằng nhau. Hàng thứ hai đi một vòng, hàng thứ ba đi hai vòng.
-
-| Nan | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Đều | 1 | 1 | 1 | 1 | 1 | 1 |
-| Chậm | 2 | 1 | −1 | −2 | −1 | 1 |
-| Nhanh | 2 | −1 | −1 | 2 | −1 | −1 |
-
-"Chúng có biết nhau không?" giáo sư hỏi.
-
-Cô nhân hàng chậm với hàng nhanh, từng nan một, rồi cộng hết lại. Bốn, trừ một, một, trừ bốn, một, trừ một. "Bằng không. Chúng vuông góc với nhau. Mà cả hai đều vuông góc với hàng đều."
-
-"Vậy thì cháu được phép cân riêng từng cái."
-
-Thế là cô cân sáu con số của bác Henry với hàng chậm. Mười bốn với hai, với hai, với hai, với hai, với hai. Được 24. Hàng chậm cân với chính nó thì được 12. "Vậy nó có mặt *hai* lần." Cân với hàng nhanh, các số của bác Henry cho 12, mà hàng nhanh cân với chính nó cũng được 12. "Một lần." Còn hàng đều thì chỉ là trung bình cộng. Cả sáu số cộng lại bằng 6, nên nan nào cũng cao hơn 1.
-
-| Nan | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Đều, một lần | 1 | 1 | 1 | 1 | 1 | 1 |
-| Chậm, hai lần | 4 | 2 | −2 | −4 | −2 | 2 |
-| Nhanh, một lần | 2 | −1 | −1 | 2 | −1 | −1 |
-| Cộng lại | 7 | 2 | −2 | −1 | −2 | 2 |
-
-Oliver dò lại hàng cuối, rồi dò thêm lần nữa từ đầu bên kia. Không thiếu gì cả, cũng không thừa lấy một phần mười ngón.
-
-![Hình 2. Sáu chấm là những gì bác Henry đã gọi. Sóng chậm, sóng nhanh và đường đều cộng lại thành ra chúng.](figs/2-waves.svg)
-
-"Nhưng sóng của *cái gì*?" cậu hỏi. "Ai lại để sóng trong bánh xe?"
-
-Bác William nằm ngửa ra, nhìn cái bánh xe từ bên dưới, và mất hút một hồi.
-
-"Trục không đi qua chính giữa," tiếng bác nói. "Chưa bao giờ đi qua. Nên lúc nào cũng có một bên cao." Nghe tiếng bác gõ gõ. "Mà vành cũng bị bóp méo. Không nhiều. Nhưng thế là có hai bên cao, hai bên thấp."
-
-"Một lần mỗi vòng," Alice nói, "và hai lần mỗi vòng."
-
-## Hai cái đĩa lệch
-
-"Thế thì phải thay cái mới," bác Henry nói. "Bánh xe cỡ này! Phải chở từ tận ngoài biển vào."
-
-Lúc ấy ông Frederick đứng dậy khỏi thùng củi. Ông lấy trong túi đồ của bác William ra một cái đĩa gỗ có lỗ ở giữa, đặt xuống sàn. Cạnh cái lỗ, chứ không phải ở chính giữa, ông ấn ngón tay cái xuống.
-
-Ông nhìn Alice. Rồi ông ngồi xuống lại.
-
-Phải một lúc mọi người mới hiểu. Cục đất đặt lệch trên bàn xoay thì cứ mỗi vòng nó đẩy bàn tay ra một lần rồi lại nhả vào. Cả đời ông Frederick chỉ lo nắn cho đất hết lệch. Lần này người ta có thể cố ý làm cho lệch.
-
-![Hình 3. Cái đĩa thứ nhất có lỗ lệch bốn mi-li-mét và quay cùng bánh xe lớn. Cái thứ hai lệch hai mi-li-mét và quay nhanh gấp đôi. Mỗi cái đẩy kính thiên văn lùi lại đúng bằng chỗ bánh xe làm sai.](figs/3-discs.svg)
-
-Bác William khoan hai cái lỗ, một lỗ lệch bốn mi-li-mét so với chính giữa, lỗ kia hai mi-li-mét. Cái đĩa thứ nhất lắp vào trục, bánh xe lớn quay một vòng thì nó quay một vòng. Cái thứ hai có một bánh răng nhỏ riêng, nên nó quay hai vòng. Trên mỗi đĩa gác một thanh đẩy, đẩy kính thiên văn lùi lại, cứ một mi-li-mét là một phần mười ngón. Còn dư một phần mười, phần đều, thì họ dời cây đinh đồng đi là xong.
-
-Lúc đầu họ chỉ lắp cái đĩa thứ nhất.
-
-"Hai," bác Henry gọi. "Trừ một. Trừ một. Hai. Trừ một. Trừ một."
-
-"Cái nhanh đấy," Alice nói, "còn mình nó thôi."
-
-"Thế lắp cái đĩa thứ hai vào," Oliver nói, "nó có làm cái thứ nhất sai lại không?" Cậu đã nghĩ về mấy cái nêm khá lâu rồi.
-
-"Mấy cái nêm của anh cứ kéo lẫn nhau," Alice nói. "Hai cái này thì không thể. Số không lúc nãy là để biết điều ấy."
-
-Cái đĩa thứ hai được lắp vào. Họ đẩy bánh xe đi một vòng, từng nan một.
-
-"Không," bác Henry gọi. "Không. Không." Bác bỏ mũ ra. "Không! Không! *Không!*" Bác xin họ đẩy thêm vòng nữa, vì gọi như thế thích quá.
-
-"Cái bánh xe bị lệch," Oliver nói chậm rãi, "mà mình chữa nó bằng hai cái nữa cũng lệch."
-
-"Có lỗi thì làm thế là hay nhất đấy," bác William nói, vừa đếm nêm cho vào hộp. "Làm thêm một cái nữa, ngược lại."
-
-::: {.play #two-discs}
-![](figs/play-still.svg)
-
-**Hai cái đĩa lệch.** Hãy chỉnh cây đinh, cái đĩa chậm và cái đĩa nhanh, sao cho cả sáu thanh về không. Bắt đầu từ cái nào cũng được. Chỗ tốt nhất của cái đĩa chậm lúc nào cũng là một chỗ, dù hai thứ kia đang ở đâu. Trên giấy: viết sáu con số thành vòng tròn rồi trừ đi hai lần hàng chậm. Giờ đi một vòng thì bạn thấy gì?
-:::
+Mô hình tới đúng sáng hôm tiệc. Mái không có khe hở nào mắt nhìn ra được, cặp sừng đã được chà nhẵn, và Euclid là kẻ đầu tiên ngồi lên nóc. Cùng chuyến thư ấy có một lá thư cho bác Henry, của một người bạn ở bên kia núi. Bác cầm lá thư ở một góc, như người ta cầm con cua. Trong thư chỉ có một lỗi nho nhỏ thôi, bác bảo, và chính nó làm bác sợ. Nhưng lỗi nhỏ thì vẫn cứ nhỏ, chẳng phải thế sao?
 
 ## Bí mật toán học
 
-Con sóng lên xuống $j$ lần mỗi vòng có hình $\cos jt$ hoặc $\sin jt$, trong đó $t$ là góc. Lấy độ cao của nó ở $N$ chỗ cách đều nhau trên vòng tròn, ta được một cột $N$ số. Cột của đường đều và các cột của mọi con sóng có $j<N/2$ đều vuông góc với nhau. Vậy bảng $A$ của bài toán bình phương tối thiểu này có các cột vuông góc ngay từ đầu, không ai phải nắn chúng. Nhờ thế mỗi trọng số chưa biết có một phương trình của riêng nó:
+> **Xấp xỉ tại các chỗ đo.** Đo một đường cong $f$ và các hình $\varphi_1,\dots,\varphi_n$ ở cùng những chỗ như nhau. Các hình đo được là các cột của $A$, đường cong đo được là $\mathbf f$. Nếu các cột độc lập tuyến tính thì có đúng một bộ lượng tốt nhất, là nghiệm của $A^{\mathsf T}A\hat{\mathbf c}=A^{\mathsf T}\mathbf f$. Với cả đường cong trên đoạn $[a;b]$, thay mỗi tích vô hướng bằng $\int_a^bf(x)g(x)\,dx$.
+>
+> **Các hình vuông góc.** Nếu các cột $\mathbf a_1,\dots,\mathbf a_n$ khác không và đôi một vuông góc thì
+> $$\hat c_j=\frac{\mathbf a_j\cdot\mathbf f}{\mathbf a_j\cdot\mathbf a_j},$$
+> và không lượng nào thay đổi khi thêm một cột mới vuông góc với tất cả các cột ấy.
+>
+> **Các sóng.** Cho $N\ge3$ chỗ đo chia đều một vòng. Khi đó $1$, $\cos jt$ và $\sin jt$, với mọi số nguyên $j$ thỏa mãn $1\le j<N/2$, cho những cột đôi một vuông góc. Tích vô hướng của mỗi cột với chính nó là $N$ đối với $1$ và $N/2$ đối với mỗi sóng.
 
-$$\text{trọng số của }\mathbf v=\frac{\mathbf f\cdot\mathbf v}{\mathbf v\cdot\mathbf v}$$
+Chữ $\varphi$ là chữ f của người Hy Lạp, ở đây chỉ một hình. $[a;b]$ là mọi chỗ từ $a$ đến $b$. Dòng cuối cho biết cách tìm lượng của một sóng: nhân đường cong với sóng ở từng chỗ, cộng lại, rồi chia cho $N/2$. Lượng của $1$ là trung bình của $\mathbf f$.
 
-Với cái bánh xe thì $\mathbf f=(7;2;-2;-1;-2;2)$, và tổng tốt nhất gồm một đường đều với hai con sóng là
+## Sổ tay của Alice
 
-$$p(t)=1+4\cos t+2\cos2t$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đường cong là một cột | Năm chiều cao đọc trên thước | Dùng bình phương tối thiểu cho hình dạng |
+| Các hình để ghép | Tấm ván, con dốc, cái bát trên bàn thợ | Nói được nhiều bằng ít con số |
+| Gần, nhưng ở đâu? | Hai chân mái chiếm hai phiếu trên năm | Quyết định cần khớp chỗ nào trước khi tính |
+| Các hình trùng nhau một phần | Người nhận điện bán lại từng con số | Biết vì sao các lượng cũ thay đổi |
+| Sóng vuông góc | Đám trẻ kéo chiếc đu quay | Tìm mỗi lượng bằng một tích vô hướng |
+| Cặp sừng ở bậc nhảy | Con sóng leo vách không dừng ngay được | Đừng chờ một góc vuông hoàn hảo |
+| Chồng phổ | Bánh xe trong phim quay lui | Nhìn hơn hai lần trong mỗi lượt lên xuống |
 
-Những trọng số ấy gọi là **hệ số Fourier**. Đường $p$ thì uốn lượn, nhưng các trọng số đứng trong đó như những thừa số bình thường, nên đây vẫn là bài toán hôm thứ Ba: nghe mọi nhân chứng, và làm cho tổng các bình phương nhỏ hết mức.
+## Thử nghĩ xem
 
-Các bình phương cũng có sổ chi tiêu của chúng. Sáu con số của bác Henry có tổng bình phương 66. Đường đều nhận 6, sóng chậm nhận 48, sóng nhanh nhận 12, và không còn dư. Nếu chỉ dời đinh và lắp cái đĩa thứ nhất thì dư đúng 12. Con sóng mới chỉ lấy được từ chỗ còn dư, và không động đến những trọng số đã có. Với các cột $1,t,t^2$ của hôm thứ Tư thì không như vậy. Ở đó, thêm một cột là mọi đáp số cũ đều đổi.
+1. Một đường cong được đo ở bốn chỗ chia đều một vòng, $t=0$, một phần tư, một nửa và ba phần tư vòng, được các chiều cao $1;2;3;2$. Hãy tìm lượng của $1$, $\cos t$ và $\sin t$.
+2. Bác thợ đánh mất phần cuối của một bức điện. Trong hai mẩu còn lại, mẩu nào vẫn dùng được: "1,29" của bức tường, hay "1,08" của mái vòm?
+3. Một cuốn phim chiếu $24$ hình mỗi giây. Một bánh xe có một nan hoa sơn trắng quay $23$ vòng mỗi giây. Ta nhìn thấy gì?
 
-Càng nhiều sóng, bạn càng đến gần được cả những thứ trông chẳng giống sóng chút nào. Lấy một tín hiệu nhảy qua nhảy lại giữa 1 và −1, mỗi vòng nhìn nó 32 lần. Con sóng tốt nhất để lại tổng bình phương 4,23, hai con để lại 1,51, và bốn con để lại 0,27.
-
-::: verse
-| Sóng to một lượt một vần,
-| sóng con một lượt hai lần nhấp nhô.
-| Nghe chung thì cứ ồn ồ,
-| như ai xỏ ủng chạy xô xuống thềm.
-| Cân riêng từng đứa mà xem,
-| đứa này được hỏi, đứa kèm lặng im.
-| Vuông nhau, chẳng phải đi tìm,
-| đứa nào cân nấy, chẳng chìm vào nhau.
+::: {.answers}
+**Lời giải.** 1. Trung bình là $2$. Ở bốn chỗ ấy $\cos t$ là $1;0;-1;0$, nên lượng của nó là $(1-3)/2=-1$. Còn $\sin t$ là $0;1;0;-1$, nên lượng của nó là $(2-2)/2=0$. Đường cong $2-\cos t$ đi qua đủ bốn điểm. 2. Mẩu "1,29". Đó là lượng tốt nhất của sóng thứ nhất, dù phía sau có thêm sóng nào hay không. Còn tấm ván cao $1{,}08$ thì cao hơn cả mái; nếu chỉ có một tấm ván, chiều cao tốt nhất là $0{,}55$. 3. Cứ sang một hình, chiếc nan hoa lại thiếu $1/24$ vòng mới tới chỗ cũ. Bánh xe trông như đang quay lui, mỗi giây một vòng.
 :::
 
-## Thử tại nhà: cái đĩa biết gật đầu
+## Ghi chú lịch sử
 
-Cắt một hình tròn bằng bìa, đâm bút chì qua, lệch khỏi chính giữa một chút. Cầm bút chì nằm ngang cho cái đĩa quay được, rồi gác một cây thước lên trên đĩa. Xoay bút chì. Mỗi vòng cây thước nhô lên hạ xuống một lần.
+**Một hội đồng không hài lòng.** Joseph Fourier viết về sự truyền nhiệt, và trong công trình ấy ông ghép các hàm số từ sin và côsin. Bản luận của ông được đọc trước Viện Paris ngày 21 tháng 12 năm 1807. Hội đồng xem xét gồm Lagrange, Laplace, Monge và Lacroix. Năm 1808, Lagrange và Laplace phản đối đúng những tổng sóng ấy, và Fourier giải thích thêm cũng không thuyết phục được họ. Khi Viện lấy sự truyền nhiệt làm đề tài giải thưởng năm 1811, Fourier gửi bản luận cũ cùng phần viết thêm và đoạt giải, dù bản nhận xét vẫn còn chê. Ngày nay những tổng như thế gọi là chuỗi Fourier, và mỗi lượng trong đó là một tích vô hướng, như những đồng xu trả cho bức tường.
 
-Giờ bóp hơi bẹp một cái ống bìa và xoay nó dưới cây thước như thế. Bạn đếm thử xem.
-
-## Câu đố
-
-1. Một bánh xe khác có các sai số 5, 1, −1, 1, −1, 1. Trong đó có bao nhiêu phần đều, bao nhiêu phần chậm, bao nhiêu phần nhanh?
-2. Một bánh xe bốn nan có các sai số 1, 2, 3, 2. Các hàng bây giờ là $(1;1;1;1)$, $(1;0;-1;0)$ và $(0;1;0;-1)$. Con sóng nào đi một vòng trong bánh xe này, và nó cao ở phía nào?
-3. Bánh xe thứ ba có vành lên xuống *năm* lần mỗi vòng, như $\cos5t$. Bác Henry vẫn chỉ đo ở sáu cái nan. Bác sẽ gọi những số nào? Cái đĩa chậm có giúp được không?
-
-::: answers
-**1.** Mỗi thứ một lần: $1+2+2=5$, $1+1-1=1$, $1-1-1=-1$, và cứ thế. **2.** Phần đều là 2. Hàng thứ hai cho $(1-3)/2=-1$, hàng thứ ba cho 0, nên các sai số là $2-\cos t$. Nan số ba cao. **3.** Bác gọi 1; 0,5; −0,5; −1; −0,5; 0,5, y như với con sóng chậm. Ở sáu cái nan thì cái đĩa sửa được hết, còn ở giữa các nan nó làm mọi thứ tệ hơn. Sáu chỗ không phân biệt nổi năm lần với một lần mỗi vòng.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Alice gặp may, vì cả hai con sóng đều có đỉnh đúng ở nan số một. Ở bánh xe thật thì chúng bắt đầu từ đâu cũng được, và khi ấy mỗi con sóng cần hai trọng số, một cho côsin và một cho sin. Sáu cái nan cũng là ít. Người thợ cẩn thận sẽ đo cả ở giữa, và câu đố thứ ba cho biết vì sao. Cái đĩa có lỗ lệch chỉ cho ra đúng một côsin khi thanh gác trên nó có mặt phẳng.
-
-## Trên bến tàu
-
-Buổi chiều, ở chiếu nghỉ cầu thang, cây liễu có một cái lá mới, hay ít ra là có một chỗ đang định ra lá. Ai đi lên cũng được Oliver kể cho nghe.
-
-"Vậy là giờ mình bảo nó chỉ đâu, nó chỉ đấy," cậu nói.
-
-"Vâng," Alice nói. Trên lòng cô là cả hai sợi tơ của tuần này, sợi thứ nhất và sợi thứ hai. "*Đúng* chỗ mình bảo."
-
-Ông Frederick ngồi trên hai đứa hai bậc. Ông lại mở tờ giấy gấp của mình ra, để cạnh quyển sổ đang mở. Ông nhìn bên này rồi nhìn bên kia, rồi nhìn lại bên này.
-
-Rồi ông ho một tiếng.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem · Cỗ máy cộng các con sóng**
-
-Cuối thế kỷ 19, người ta làm những cỗ máy gồm bánh răng, lò xo và đòn bẩy, có thể tách một đường cong thành các con sóng, và ghép các con sóng thành một đường cong. Năm 1898, nhà vật lý Albert Michelson mô tả một máy dùng cho tám mươi con sóng. Một máy nhỏ hơn bị bỏ quên trong tủ kính ở Đại học Illinois, cho đến khi kỹ sư Bill Hammack cùng nhóm của mình tìm thấy nó và quay phim cách nó chạy. Bảo tàng Khoa học ở London có một máy lớn tám mươi con sóng. Lúc chở đến, nó đã vỡ nát, và xưởng của bảo tàng đã sửa lại.
-
-*Nguồn: engineerguy.com, trang về máy phân tích sóng của Albert Michelson; Bảo tàng Khoa học London, hiện vật 1904-75.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Kính thiên văn học thuộc lỗi của mình**
-
-Kính thiên văn gắn động cơ phải quay chậm như bầu trời. Các bánh răng quay nó không bao giờ hoàn hảo, nên nó chạy hơi nhanh rồi lại hơi chậm, cứ lặp đi lặp lại y như thế sau mỗi vòng của một bánh răng nhỏ. Nhiều giá đỡ cho người chơi nghiệp dư học được điều này. Bạn tự tay giữ một ngôi sao ở chính giữa trong trọn một vòng của bánh răng ấy, và giá đỡ ghi nhớ các lần bạn sửa. Từ đó trở đi nó tự làm lại những lần sửa ấy. Người ta gọi đó là sửa sai số tuần hoàn.
-
-*Nguồn: hãng Celestron, các trang trợ giúp về sửa sai số tuần hoàn.*
-:::
-
-::: links
-**Truyện sau:** 11.6, *Con số nhỏ*. Kính thiên văn chỉ đúng chỗ mình bảo, và hai sợi tơ bảo nó cùng một điều hai lần.
-
-**Quay lại:** 10.1, *Góc giữa hai điệu nhạc*, nơi tay trái và tay phải của cô Eleanor cùng nằm trong bốn con số, và 11.4, *Con đường ngắn hơn*, nơi hai cột phải nắn mới vuông góc.
-
-**Bưu thiếp từ ga N9** (Cái trống và hơi nóng): *"Alice thân mến, cái trống của chúng tôi có nhiều sóng đến mức không đếm xuể, và chúng tôi cân từng con y như cách của cháu. Mấy con chậm ở lại lâu nhất. Edmund & Sons, chi nhánh Trống."*
-
-**Trong Math3 Handbook:** A1, mục 11.5, mệnh đề `prop:discrete-fourier`, định nghĩa `def:fourier-coefficient`, định lý `thm:lsq-best-trigonometric`, và cái bẫy trong câu đố thứ ba, `pit:lsq-aliasing`.
-:::
+*Nguồn: MacTutor History of Mathematics, "Jean Baptiste Joseph Fourier".*

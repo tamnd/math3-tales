@@ -1,5 +1,5 @@
 """The seven pictures of A1 11.3: the apple tree, two lines, the pin, and a curve that leaves the garden."""
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import BEST, MEAN, NEXT, ONE_DAY, SILL, TALL, TOUCHES, WEEKS, area, curve, residual, value
 
 GREEN = '#5b8a3c'
