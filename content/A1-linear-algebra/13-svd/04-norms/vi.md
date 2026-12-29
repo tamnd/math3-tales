@@ -172,7 +172,7 @@ Cậu không nói tiếp. Một giọt nữa rơi xuống.
 
 Không ai lùi lại, nhưng cũng không còn ai đứng tựa vào cánh cổng nữa.
 
-"Biết đâu đây đã là bờ bên kia rồi," Alice nói. "Đến tường vườn là một trăm mét. Nếu bước của em ngắn thì mình đến nơi rồi. Nếu bước em dài thì sau cánh cửa này là giữa lòng sông."
+"Biết đâu đây đã là bờ bên kia rồi," Alice nói. "Đến tường vườn là một trăm mét. Nếu bước của em dài thì mình đến nơi rồi. Nếu bước em ngắn thì sau cánh cửa này là giữa lòng sông."
 
 Người giữ sảnh gập sổ lại cho khỏi ướt thêm. Rồi người giữ sảnh cầm cây đèn, đi qua mặt họ đến bên cánh cổng, quay lại, và ngồi bệt xuống sàn, lưng tựa vào cửa, đúng chỗ hai đường khắc cắt nhau.
 

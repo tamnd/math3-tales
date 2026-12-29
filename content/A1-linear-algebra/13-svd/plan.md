@@ -39,7 +39,7 @@ People who come back: the keeper of the hall (6), who has no name and is never "
 | Thursday | 13.4 The Worst Spoke | William brings two machines, and none of them is right. The one with the smaller mistakes on paper is the worse one. Both bolts slide | but a drop falls on the empty page. They are under the river, and nobody knows what is behind the gate |
 | Friday | 13.5 The Empty Hooks | The lamplighter knows who has seen the other bank, but she has forty letters to answer from gates that forget. Oliver and Alice make the ways back that cannot exist, as good as they can be | so she tells them about a young woman with a camera on the north hill, thirty years ago. It was Eleanor |
 | Friday night | 13.6 What the Wire Can Carry | The photograph is in the city. It has a million numbers, and the wire carries two in a second. Zita takes a small card apart to try it out, and nobody can beat the two heaviest pieces. Twenty pieces of the big picture can come by 16:33, but on foot the picture would reach the gate at 18:03 | so they follow the cable. It goes in at Edmund's cellar window and runs along the ceiling of the hall, where the keeper dries dusters on it |
-| Saturday | 13.7 A Million Numbers | They carry the grey board and the telegraph into the hall and clamp them to the cable. Piece after piece, the picture comes out of the wire. At first it looks like water. Then there is a wall, and in the wall is an arch with two lines. In the grass there is a small spot, and for that they ask for one small square | the gate opens on the garden |
+| Saturday | 13.7 A Million Numbers | They carry the grey board and the telegraph into the hall and clamp them to the cable. Piece after piece, the picture comes out of the wire. At first it looks like water. Then there is a wall, and in the wall is an arch. What slants does not come: the two lines on the arch and the handle of the pump. So they ask for one small square, dot for dot. It shows the two lines, and what looked like a post is a person with a watering can | the gate opens on the garden |
 
 The batons are a thing (the rod in the hole), a loss (the wheel), a debt (the work of William), a danger (the drop), a clue (the ladder) and a promise (Zita works at night).
 
@@ -59,7 +59,7 @@ It is cut in the step before the gate, and one can read it only when the lantern
 | 13.4 | Oliver. A door does not take the average | Alice and William, who look at the four numbers and not at the spokes |
 | 13.5 | Oliver leaves the nought alone, Alice finds the shortest rod | The lamplighter, who wants her own rod back and cannot get it |
 | 13.6 | Alice | Oliver, who thinks that a mixture must be better than two of five |
-| 13.7 | Oliver asks for the small square | Oliver, at first. He takes the grass for the river |
+| 13.7 | Alice finds why slanting lines come last. Oliver asks for the small square | Oliver, at first. He takes the grass for the river |
 
 ## The numbers that must agree
 
@@ -80,16 +80,16 @@ The professor draws squares of chalk on the floor, each as wide as a hand, round
 | The card in 13.6 | Five pieces with the weights 20, 10, 4, 2 and 1. The two heaviest hold 500 of 521 parts |
 | The photograph | 1,000 rows of 1,000 grey numbers. One piece costs 2,001 numbers, 20 pieces cost 40,020. The wire carries 2 numbers in a second: the whole picture needs 5 days and 19 hours, 20 pieces need 5 hours, 33 minutes and 30 seconds |
 | The small square | 40 rows of 40 numbers, 1,600 numbers, 13 minutes and 20 seconds |
-| Saturday | The wire starts at eleven. Piece 20 is complete at 16:33. The small square is there at 16:52. The gate opens at 17:52 |
+| Saturday | The wire starts at eleven. Piece 20 is complete at 16:33. The wire then belongs to another customer, who congratulates an aunt, until 17:31. The small square is there at 17:45. The gate opens at 17:52 |
 
 The hall opens at nine and closes at six. The walk from the stairs to the last gate takes an hour and a half. Euclid needs less, and nobody knows how.
 
 ## The garden
 
-The sign is the photograph. It is thirty years old, and it shows the garden. It is named for the first time at the end of 13.5. In 13.7 a person with a watering can is in the picture, and the person behind the gate stands at the same place. The tale gives no name for this person, and the person does not say who was expected. That belongs to 14.1.
+The sign is the photograph. It is thirty years old, and it shows the garden. It is named for the first time at the end of 13.5. In 13.7 a person with a watering can is in the picture, and the person behind the gate stands at the same place. Alice has a copy of the picture in her pocket for Eleanor. She made it with her sandwich paper on the board, and 14.5 needs it. The arch is in the back wall of the garden, and the picture shows its inner side. The tale gives no name for this person, and the person does not say who was expected. That belongs to 14.1.
 
 A drop falls from the ceiling in 13.1 and in 13.4. This is the river and not a sign from the garden.
 
 ## The joint to Chapter 14
 
-Alice, Oliver, the professor and Euclid stand on the grass on Saturday at six. The keeper has stayed inside and has shut the gate from the other side. The long wall of the garden has an old gate of its own that has not been open for thirty years. Nobody has asked yet how one gets home.
+Alice, Oliver, the professor and Euclid stand on the grass on Saturday at six. The keeper has stayed inside and has shut the gate from the other side. Thomas and William are inside too and go home through Edmund's shop. The long wall of the garden has an old gate of its own that has not been open for thirty years. Nobody has asked yet how one gets home.
