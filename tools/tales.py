@@ -10,7 +10,8 @@ uv run tools/tales.py figs [A1/08/01 ...]   run the programs that draw the pictu
 uv run tools/tales.py build [A1 ...]        make the web edition, the EPUB and the PDF in build/
 uv run tools/tales.py plays                 open each web page in Chrome and check that its play starts
 uv run tools/tales.py notes                 write the table of the release notes from build/report.json
-uv run tools/tales.py handbook <checkout>   make handbook/sections.tsv again from a checkout of math3-handbook
+uv run tools/tales.py handbook <checkout>   make handbook/*.tsv again from a checkout of math3-handbook
+uv run tools/tales.py atlas                 make docs/atlas.md again from world/places.tsv and handbook/volumes.tsv
 """
 
 import argparse
@@ -340,6 +341,9 @@ def check(_):
         for link in re.findall(r"\]\((?!https?:|#|mailto:)([^)#\s]+)", re.sub(r"^```.*?^```$", "", path.read_text(encoding="utf-8"), flags=re.S | re.M)):
             if not (path.parent / link).exists():
                 faults.add(path, 1, f"the link {link} goes nowhere")
+    page = ROOT / "docs/atlas.md"
+    if not page.exists() or page.read_text(encoding="utf-8") != atlas_text():
+        faults.add(page, 1, "the page is out of date: run 'uv run tools/tales.py atlas'")
     for script in [ROOT / "web/tales.js", *CONTENT.rglob("play.js")]:
         run = subprocess.run(["node", "--check", script], capture_output=True, text=True, check=False)
         if run.returncode:
@@ -615,7 +619,64 @@ def sections(args):
                 name = front_matter(path.read_text(encoding="utf-8"))[0]["title"]
                 out.append("\t".join([code, meta["title"], meta["level"], str(meta.get("year") or ""), chapter, title, path.stem, str(name)]))
     (ROOT / "handbook/sections.tsv").write_text("\n".join(out) + "\n", encoding="utf-8")
-    print(f"tales handbook: {len(out)} sections")
+    rows = ["\t".join([v["code"], v["title"], v["level"], " ".join(v["prerequisites"])]) for v in load(root.parent / "roadmap.yaml")["volumes"]]
+    (ROOT / "handbook/volumes.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    print(f"tales handbook: {len(out)} sections, {len(rows)} volumes")
+    return False
+
+
+# ---------------------------------------------------------------- atlas
+
+LANDS = {
+    "S": ("Red Roof Village", "The village by the sea with the white lighthouse. Professor Abel lives here."),
+    "F": ("The Kingdom of Why", "The land of reasons and exact words."),
+    "A": ("The Valley of Engines", "The land of machines, moves and symmetries. Vectoria is the town at its gate."),
+    "N": ("The Long River", "The land of nearness without an end. The river rises at N1, crosses the mountains of N2 and ends in the ocean of N7."),
+    "G": ("The Land without Rulers", "The land of shape. Its capital is Topolia."),
+    "T": ("The Bell Hills", "The land of whole numbers. There is a bell on each hill, and people listen for the bells that ring together."),
+    "D": ("The Archipelago of Bridges", "The land of separate things: islands, guests, roads and games."),
+    "P": ("The Kingdom of Chance", "The land of what we can expect from things that we cannot know."),
+    "C": ("The Workshop Quarter", "The land where ideas are put to work, and where an answer has a cost."),
+    "X": ("The Frontier of Fog", "The land whose maps are not finished. Each tale here gives the date of its map."),
+}
+
+
+def table(path):
+    return [line.split("\t") for line in (ROOT / path).read_text(encoding="utf-8").splitlines()]
+
+
+def atlas_text():
+    """The atlas: one place for each volume of the roadmap, and one track for each direct prerequisite."""
+    places = {code: (name, sight) for code, name, sight in table("world/places.tsv")}
+    vols = [(code, title, level, needs.split()) for code, title, level, needs in table("handbook/volumes.tsv")]
+    if set(places) != {v[0] for v in vols} or len({name for name, _ in places.values()}) != len(places):
+        raise RuntimeError("world/places.tsv: each volume of handbook/volumes.tsv needs one place, and no two places have the same name")
+    leaves = {v[0]: [w[0] for w in vols if v[0] in w[3]] for v in vols}
+    tracks = [(a, v[0]) for v in vols for a in v[3]]
+    out = [
+        "# The atlas",
+        "This page is made by a program. Do not edit it. Change `world/places.tsv` and run `uv run tools/tales.py atlas`.",
+        f"Each of the {len(vols)} volumes in the roadmap of the handbook has a place in the world of the tales. A track goes from a volume to "
+        f"each volume that needs it. There are {len(tracks)} tracks, and {sum(a[0] != b[0] for a, b in tracks)} of them cross from one land to "
+        "another. No train runs on a track that is not in the roadmap.",
+        "The first sight is the first odd thing that a traveller sees at the place. It is a proposal for the writer of the volume. The writer "
+        "checks it against the handbook before the first tale uses it.",
+        "| Land | Shelf | Stations | What it is |\n| --- | --- | --- | --- |\n"
+        + "\n".join(f"| {n} | {s} | {sum(v[0][0] == s for v in vols)} | {t} |" for s, (n, t) in LANDS.items()),
+    ]
+    busy = sorted(leaves, key=lambda c: -len(leaves[c]))[:12]
+    out.append("The stations with the most departures are " + ", ".join(f"{c} ({len(leaves[c])})" for c in busy) + ".")
+    for shelf, (name, _) in LANDS.items():
+        rows = [f"| {c} | {t} | {places[c][0]} | {lv} | {places[c][1]} | {', '.join(needs) or 'the start'} | {', '.join(leaves[c]) or 'no track yet'} |"
+                for c, t, lv, needs in vols if c[0] == shelf]
+        out += [f"## {name}", "| Station | Volume | Place | Level | First sight | Tracks from | Tracks to |\n| --- | --- | --- | --- | --- | --- | --- |\n"
+                + "\n".join(rows)]
+    return "\n\n".join(out) + "\n"
+
+
+def atlas(_):
+    (ROOT / "docs/atlas.md").write_text(atlas_text(), encoding="utf-8")
+    print("tales atlas: docs/atlas.md")
     return False
 
 
@@ -639,6 +700,7 @@ def main():
     p = sub.add_parser("handbook")
     p.add_argument("checkout")
     p.set_defaults(run=sections)
+    sub.add_parser("atlas").set_defaults(run=atlas)
     args = parser.parse_args()
     try:
         sys.exit(1 if args.run(args) else 0)

@@ -2,3 +2,5 @@
 *.otf binary
 handbook/sections.tsv linguist-generated=true
 content/**/figs/*.svg linguist-generated=true
+handbook/volumes.tsv linguist-generated=true
+docs/atlas.md linguist-generated=true
