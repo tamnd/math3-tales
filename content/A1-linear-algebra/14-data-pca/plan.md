@@ -94,6 +94,9 @@ The river, the landing and the gate are as in Chapter 1.
 | The notebook on Wednesday | The four variances along its own directions are 4.23, 0.24, 0.08 and 0.02. The shares are 92.5, 5.3, 1.7 and 0.5 of 100. Two directions hold 97.8 |
 | The odd number | Length and width of the hanging leaf: −0.04. Inside each of the three kinds it is +0.10, +0.09 and +0.09 |
 | The island | 50 flowers with a first score from −3.22 to −2.20. The mainland is 100 flowers from −0.91 to 3.80 |
+| The crate | It held a hundred and fifty roots in three layers of fifty, with straw between them. The rest of the thousand are their children. So lines 1 to 50 are the island, and 51 to 100 and 101 to 150 are the two kinds of the mainland. This is the order of the lines in the real data |
+| The border of Alice | At 1.15 on the long wheel. Eight flowers are on the wrong side of it, and no upright border has fewer. Lines 71 and 139 are one centimetre apart on the paper and belong to two kinds |
+| Heaps on Monday | −0.04 for all, +0.10 for the island, +0.12 for the mainland |
 | The way home | From the gate to the landing it is 100 metres. The river runs at 1 metre each second again, and Oliver rows at 2. He points the bow 30 degrees up the river, at a place 58 metres above the landing. That is a little above the willow |
 
 ## What stays open
