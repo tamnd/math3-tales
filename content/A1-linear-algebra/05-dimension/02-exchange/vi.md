@@ -1,238 +1,180 @@
 ---
-title: Chiếc chìa ai cũng muốn giữ
+title: Một chiếc vào, một chiếc ra
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Những ổ khóa cũ trong làng chỉ còn nghe chùm chìa khóa trên vòng, và đến sáu giờ thứ Bảy, một vài chiếc chìa tốt phải nằm trong một cái hộp mà chưa ai nhìn thấy. Hôm thứ Hai, ba chiếc chìa của phố Dưới hóa ra thừa mất một, và chủ nào cũng giận. Bây giờ đến lượt khu chợ. Khuya hôm trước cả chợ đã đến trước cửa nhà ông Edmund, xếp thành hàng, và ai trong hàng cũng có một chiếc chìa dứt khoát không được vứt đi.
+Cửa hàng bác Edmund có một điều lệ còn nhiều tuổi hơn cả bác. Trong tủ lớn treo một tấm bảng gỗ, bảng có ba cái móc, mỗi móc một chiếc chìa, và trên cùng có dòng chữ sơn: "Một chiếc vào, một chiếc ra". Ai muốn treo thêm chìa mới thì phải gỡ một chiếc cũ xuống. Không ai biết người sơn dòng chữ ấy là ai, chỉ đoán rằng người ấy nhiều chìa mà tủ thì chật.
+
+Sáng phiên chợ đầu tiên, một bà khách đặt lên quầy một chiếc chìa mới toanh. Bà không lấy tiền, chỉ muốn đổi lấy một chiếc cũ, chiếc nào cũng được. Bác Edmund đang mải đi tìm kính nên Oliver đứng ra tiếp khách. Cậu ngắm ba cái móc một lượt rồi đưa cho bà chiếc chìa bé nhất, vì trông nó rẻ tiền nhất.
+
+Đến trưa thì người ta xếp hàng dài trước cửa, ai cũng ôm một chiếc hộp không mở được. Vậy khi nhận một chiếc chìa mới, phải trả lại chiếc cũ nào mới đúng?
+
+## Tấm bảng mở được mọi chiếc hộp
+
+Hộp bán ở phiên chợ này có nắp nâng lên được. Trên nắp có một cái chốt đồng, chìa vặn thì chốt đi: sang đông, lên bắc, hoặc lên cao. Một vòng chìa đẩy chốt đi đúng một mũi tên của chìa ấy, nửa vòng thì nửa mũi tên, vặn ngược thì chốt lùi lại. Chốt đến đúng chỗ đã hẹn thì hộp mở.
+
+![Hình 1. Tấm bảng trước khi đổi. Mỗi móc một chiếc chìa, bên cạnh ghi ba số: mấy ô sang đông, mấy ô lên bắc, mấy bậc lên cao.](figs/01-vi.svg)
+
+Chìa $\mathbf e_1=(1,0,0)$ đẩy sang đông, chìa $\mathbf e_2=(0,1,0)$ đẩy lên bắc, chìa $\mathbf e_3=(0,0,1)$ đẩy lên cao. Có ba chiếc này thì chốt đi đâu cũng được. Muốn đến $(3,5,1)$, ta vặn $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$. Tổng như thế là một **tổ hợp tuyến tính** của các chìa; ở cửa hàng, ta gọi nó là một công thức. Số vòng của mỗi chìa là **hệ số** của chìa ấy.
+
+Khi mọi chỗ đều có công thức ghép từ các chìa trên bảng, ta nói các chìa ấy **sinh ra** cả không gian, hay chúng là một **bộ sinh**. Bác Edmund không hứa với khách rằng chìa của bác đẹp. Bác chỉ hứa rằng chỗ nào chúng cũng đến được.
+
+## Chìa mới ghép từ chìa cũ
+
+Chiếc chìa mới là $\mathbf w=(2,1,0)$. Trông nó lạ hoắc, nhưng một vòng của nó cũng chỉ đưa chốt đến một chỗ, mà chỗ nào thì cũng có công thức. Vậy là tấm bảng biết nó từ trước rồi:
+
+$$\mathbf w=2\mathbf e_1+1\,\mathbf e_2+0\,\mathbf e_3$$
+
+![Hình 2. Một vòng chìa mới làm công việc của hai vòng chìa đông và một vòng chìa bắc. Chìa lên cao không góp gì vào đó.](figs/02-vi.svg)
+
+Bây giờ hãy đọc dòng ấy theo chiều ngược lại. Trong $\mathbf w$ có phần của chìa bắc, nên ta có thể lấy chìa bắc trở ra: từ $\mathbf w$ bớt đi hai vòng đông thì còn đúng một vòng bắc, tức là $\mathbf e_2=\mathbf w-2\mathbf e_1$. Muốn lấy chìa đông thì bớt đi một vòng bắc rồi chia cho $2$. Còn chìa lên cao thì không có gì để lấy ra. Hệ số của nó là $0$, mà không ai chia được cho $0$.
+
+| Chìa cũ | Hệ số trong $\mathbf w$ | Ghép lại từ $\mathbf w$ và các chìa kia | Cho đi được không? |
+|---|---:|---|---|
+| $\mathbf e_1$, sang đông | $2$ | $\mathbf e_1=\tfrac12\mathbf w-\tfrac12\mathbf e_2$ | Được |
+| $\mathbf e_2$, lên bắc | $1$ | $\mathbf e_2=\mathbf w-2\mathbf e_1$ | Được |
+| $\mathbf e_3$, lên cao | $0$ | Không ghép được | Không |
+
+Cho chìa bắc đi thì không mất chỗ nào. Trong công thức cũ, hễ gặp $\mathbf e_2$ ta viết $\mathbf w-2\mathbf e_1$ thay vào. Chỗ $(3,5,1)$ trước đây có công thức $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$, nay có công thức $-7\mathbf e_1+5\mathbf w+\mathbf e_3$. Chốt đi đường khác, nhưng vẫn đến chỗ ấy.
+
+Quy tắc đổi chìa là thế này. **Chiếc chìa cũ nào có hệ số khác $0$ trong công thức của chìa mới thì cho đi được.** Đổi xong, tấm bảng mới vẫn sinh ra cả không gian.
+
+## Oliver đã làm gì
+
+Oliver đã đưa cho bà khách chiếc $\mathbf e_3$. Trên bảng còn lại chìa đông, chìa bắc, và một chiếc pha trộn giữa đông với bắc.
+
+![Hình 3. Sau vụ đổi của Oliver, cả ba chiếc chìa đều nằm bẹp trên mặt nắp. Vặn cách nào chốt cũng không lên được chỗ phía trên.](figs/03-vi.svg)
+
+Vẫn ba chiếc chìa trên ba cái móc, ba chiếc khác hẳn nhau. Nhưng chiếc nào cũng chỉ đẩy chốt chạy trên mặt nắp, và cộng bao nhiêu cú đẩy như thế thì chốt vẫn ở trên mặt nắp. Lúc ăn sáng, đưa chốt lên một bậc là chuyện dễ. Đến trưa thì không còn cách nào.
+
+::: {.verse}
+**Chiếc chìa bé nhất**
+
+| "Chiếc này trông bé nhất!"
+| Cậu đổi, chẳng đắn đo.
+| Chốt sang đông, lên bắc
+| Vẫn chạy nhảy tự do.
+|
+| Nhưng chỉ cao sợi tóc
+| Cũng xa tựa chân trời.
+| Nó kiễng chân, nó nhảy,
+| Rồi nó gọi: "Chìa ơi!"
+|
+| Muốn đổi, xem chìa mới
+| Có phần của những ai.
+| Chiếc nào từng góp sức
+| Thì đổi đi, không sai.
 :::
 
-Trước giờ Alice chưa từng được trông quầy. Sáu giờ sáng, ông Edmund bảo ông chỉ chợp mắt một tí, và bây giờ ông đang nằm trên đống bao bột, mũ úp lên mặt.
+Bác Edmund tìm thấy kính, chạy theo bà khách, xin lại chìa lên cao và đưa cho bà chìa bắc. Bà bảo ngay từ đầu bà đã nói chiếc nào cũng được mà.
 
-"Đơn giản lắm," ông đã dặn cô như thế. "Ổ khóa ở chợ dùng ba cái chốt, cái thứ ba, thứ tư và thứ năm. Ba chiếc chìa này mở được hết. Tôi tìm ra lúc nửa đêm." Trên quầy là ba chiếc chìa cũ buộc ruy băng. Chiếc đỏ đẩy chốt thứ nhất trong ba chốt đi một nấc, ngoài ra không làm gì khác. Chiếc xanh lam làm như thế với chốt thứ hai, chiếc xanh lá với chốt cuối. "Ai muốn đưa chìa của mình vào thì một trong ba chiếc phải ra. Cái hộp nó không to thêm đâu."
+## Ba lần đổi
 
-"Chiếc nào ra ạ?"
+Trong tuần có thêm hai người mang chìa mới đến. Bác Edmund thích chìa mới, nên bác định chỉ cho đi chìa cũ thôi. Lần nào Alice cũng viết công thức của chiếc vừa đến trước đã, ghép từ những chiếc đang treo trên bảng vào đúng lúc ấy.
 
-Nhưng ông đã ngủ mất rồi.
+![Hình 4. Tấm bảng qua ba lần đổi. Lần nào chiếc chìa cũ ra đi cũng có hệ số khác 0 trong công thức của chiếc mới. Chìa mới có màu cam.](figs/04-vi.svg)
 
-Thế là Alice mở cửa, và người đứng đầu hàng là cô Nell.
+Gọi chìa mới đầu tiên, $(2,1,0)$, là $\mathbf w_1$. Chiếc thứ hai là $\mathbf w_2=(1,1,1)$, công thức là $-\mathbf e_1+\mathbf w_1+\mathbf e_3$. Cả hai chiếc cũ đều có hệ số khác $0$, nên cho chiếc nào đi cũng được. Lần này đến lượt chìa lên cao, vì chính chiếc mới đã biết đẩy lên cao. Hôm trước $\mathbf e_3$ phải ở lại, đâu phải vì nó quý hơn những chiếc khác. Điều đó tùy ở chiếc chìa mới.
 
-## Chiếc chìa xấu nhất
+Rồi có người đưa đến một chiếc $(0,1,2)$, và chuyện bắt đầu rắc rối. Công thức của nó là $-\mathbf w_1+2\mathbf w_2$, còn chiếc cũ duy nhất, $\mathbf e_1$, có hệ số $0$. Không chiếc cũ nào đổi được cho nó.
 
-Chìa của cô Nell là $(2,1,0)$. Nó đẩy chốt thứ nhất hai nấc và chốt thứ hai một nấc. Cô đặt nó xuống quầy bên cạnh mấy chiếc kia, tay vẫn để nguyên trên đó.
+![Hình 5. Hai chiếc chìa cùng muốn cái móc cũ cuối cùng. Chiếc trên chỉ ghép từ chìa mới, hệ số ở chìa đông bằng 0. Chiếc dưới cần đến chìa đông nên thế chỗ được.](figs/05-vi.svg)
 
-"Phải có một chiếc cũ đi ra," Alice nói. Cô nhìn chiếc đỏ, nó gần như còn thẳng. Cô nhìn chiếc xanh lam, đã có lần ai đó đánh bóng nó. Chiếc xanh lá thì cong. Nó gỉ đến mức để lại một vệt trên mặt gỗ, và trông như một chiếc chìa chẳng ai buồn nhớ. Alice lấy hai ngón tay nhấc nó lên, thả vào xô, nằm trên một trăm bảy mươi hai chiếc kia.
+Lỗi là ở chiếc chìa ấy. Nó được ghép từ hai chiếc mới đã có sẵn, nên cùng với hai chiếc đó, nó làm thành một bộ **phụ thuộc tuyến tính**: trong bộ có một chiếc ghép được từ các chiếc kia. Bộ nào không có chiếc nào ghép được từ các chiếc kia thì gọi là **độc lập tuyến tính**. Người khách ấy ra về, người khác mang đến chiếc $\mathbf w_3=(0,1,1)$. Công thức của nó là $-\mathbf e_1+\mathbf w_2$. Chìa đông ra đi, và trên bảng bây giờ treo ba chiếc mới.
 
-"Mời người tiếp theo ạ," cô nói.
+Vậy khi các chìa mới độc lập với nhau, lần nào cũng có một chiếc cũ để đổi. Vì giả sử mọi chiếc cũ đều có hệ số $0$, thì chiếc vừa đến chỉ ghép từ những chiếc mới khác, mà trong một bộ độc lập không có chiếc nào như vậy.
 
-Sau đó mọi việc nhanh lắm. Cô Nell cầm ba chiếc chìa đi một vòng quanh quảng trường xem mọi thứ còn mở được không. Xưởng may buồm mở được, hiệu bán khuy áo cũng thế, nhà máy bơm cũng thế. Alice còn chưa ghi xong vào sổ thì cô đã về.
+## Người khách thứ tư
 
-Rồi có tiếng kêu ngoài phố, và đó là ông thợ bánh.
+Oliver tin rằng mình đã nắm được nghề. Cứ gom chìa độc lập với nhau, gom mãi cũng được. Cậu thức khuya nghĩ ra một chiếc với những con số xấu nhất có thể, để chắc chắn nó không họ hàng với ai: $(7,-4,9)$.
 
-Ông ra sân lấy củi, như sáng nào ông cũng ra lúc bảy giờ kém mười lăm, và cánh cửa sập lại sau lưng ông. Ô kính trên cửa chỉ mỗi chốt một nấc, $(1,1,1)$. Sau cánh cửa là lò, trong lò là bốn mươi ổ bánh mì.
+Nhưng lấy chiếc nào mà đổi cho nó? Bảng có ba móc, mỗi lần đổi một chiếc cũ ra đi, đổi ba lần thì hết sạch chìa cũ. Ba chiếc mới trên bảng sinh ra cả không gian, nên chiếc thứ tư cũng phải ghép được từ chúng:
 
-Alice cầm chìa chạy sang. Cô vặn đỏ một vòng, xanh lam một vòng, và hai chốt đã đứng đúng chỗ. Chốt thứ ba đứng ở số 0. Cô vặn trả lại, thử chìa của cô Nell rồi vặn lui đỏ một vòng, vẫn hai cái chốt ấy, vẫn số 0 ấy. Cô thử hết những gì ba chiếc chìa làm được. Cái chốt cuối cùng cứ nằm đó như con mèo trên bờ tường ấm.
+$$(7,-4,9)=-13\,\mathbf w_1+33\,\mathbf w_2-24\,\mathbf w_3$$
 
-Từ dưới khe cửa, một làn khói xanh mỏng bay ra.
+Thay bằng chiếc khác, với những con số khác, thì cũng thế. Ở đây không thể có bốn chiếc chìa độc lập, vì đến lần đổi thứ ba chiếc cũ cuối cùng đã đi rồi.
 
-![Hình 1. Bốn mươi ổ bánh sau cánh cửa. Chốt cuối chưa nhúc nhích, và nó sẽ không nhúc nhích.](figs/1-loaves.svg)
+![Hình 6. Mỗi chiếc chìa độc lập đuổi đi một chiếc trong bộ sinh. Hàng dưới hết thì hàng trên cũng phải dừng.](figs/06-vi.svg)
 
-"Chiếc xanh lá," Alice nói, rồi chạy ngược về.
+Lập luận này không cần gì đến con số ba. Lấy một bộ độc lập, và một bộ khác sinh ra chính không gian ấy, thì bộ thứ nhất không bao giờ dài hơn bộ thứ hai. Đó là **định lý thay thế**, còn mỗi lần đổi trong chứng minh gọi là **bổ đề thay thế** Steinitz. Giả sử một không gian có $n$ vector vừa độc lập vừa sinh ra cả không gian, như tấm bảng có ba chiếc. Khi đó ta biết ngay hai điều.
 
-Tìm một chiếc chìa gỉ trong một xô có một trăm bảy mươi ba chiếc chìa gỉ thì không dễ. Tìm được rồi, chỉ cần đúng một vòng. Cửa mở, và ai cũng nhìn thấy mấy ổ bánh. Về sau ông Edmund có đem cân một ổ, cân hai lần. Ông bảo to như thế mà nhẹ thật.
+| Số vector | Điều chắc chắn | Lý do |
+|---|---|---|
+| Nhiều hơn $n$ | Phụ thuộc | Bộ độc lập không dài hơn bộ $n$ vector sinh ra không gian |
+| Ít hơn $n$ | Không sinh ra cả không gian | Bộ sinh không ngắn hơn bộ $n$ vector độc lập |
 
-"Bốn mươi ổ," ông thợ bánh nói. Ông không phải người la lối lâu. "Bốn mươi." Ông ngồi xuống bậc cửa nhà mình, rồi cứ ngồi đó, hai tay đen đến khuỷu, nghĩ về ổ khóa.
+Có đúng $n$ vector thì chưa chắc được điều gì. Hôm phiên chợ, Oliver để lại đúng ba chiếc trên ba cái móc, vậy mà chúng không sinh ra cả không gian.
 
-## Ai có phần trong đó
+## Bốn màu từ ba lọ
 
-Bây giờ trên quầy có bốn chiếc chìa, đỏ, xanh lam, xanh lá và chiếc của cô Nell, vậy là thừa một chiếc.
+Cạnh nhà bác Edmund có hàng sơn, trong hàng chỉ có ba lọ: đỏ, vàng, lam. Người thợ pha một phần đỏ với một phần vàng, rồi pha tiếp mấy màu nữa, pha gì đều ghi vào sổ.
 
-"Đáng lẽ em phải bỏ một chiếc đẹp," Alice nói.
+| Màu pha | Đỏ | Vàng | Lam |
+|---|---:|---:|---:|
+| Cam | 1 | 1 | 0 |
+| Lục | 0 | 1 | 1 |
+| Tím | 1 | 0 | 1 |
+| Nâu | 1 | 1 | 1 |
 
-"Trong chìa của cô Nell có những gì?" Oliver hỏi.
+Bốn màu là bốn vector, mỗi vector ba số. Chưa cần tính, ta đã biết chúng phụ thuộc: có một màu viết được theo các màu kia. Ở đây nâu bằng nửa phần cam, nửa phần lục và nửa phần tím. Ở ví dụ khác, hệ số có thể âm; phép tính trên giấy vẫn đúng, chỉ có điều không ai rót được một lượng sơn âm.
 
-"Trong nó là sao cơ?"
+Bốn đa thức dạng $a+bx+cx^2$ cũng vậy, vì chúng đều ghép từ $1$, $x$ và $x^2$. Phương trình cũng thế. Ba phương trình bốn ẩn, vế phải toàn số $0$, thì luôn có một nghiệm không phải toàn số $0$, vì bốn cột hệ số đứng trước các ẩn là bốn vector, mỗi vector ba số.
 
-Cậu xoay cuốn sổ lại. Cậu ghi cứ như công thức nấu ăn. *Nell: hai vòng đỏ, một vòng xanh lam, không có xanh lá.*
+## Con đường đã đi
 
-"Chiếc chìa ấy làm như thế đấy," cậu nói. "Nó là hai đỏ và một lam. Nếu em có chìa của cô Nell mà mất chiếc xanh lam thì em vẫn làm ra xanh lam được. Em lấy chìa cô Nell, vặn lui đỏ hai vòng, còn lại là lam. Nhưng nó không làm ra xanh lá cho em được. Trong nó làm gì có xanh lá."
+![Hình 7. Cách trả cho một chiếc chìa mới, và vì sao các lần đổi có lúc phải dừng.](figs/07-vi.svg)
 
-Muốn nhận chìa của cô Nell thì được bỏ chiếc cũ nào? Và sau cô, ai vào được nữa? Bạn thử đi đã, rồi hãy đọc tiếp.
+Vậy lẽ ra Oliver có thể đưa cho bà khách chìa đông hoặc chìa bắc, chỉ trừ chiếc bé nhất. Chìa to hay nhỏ, đắt hay rẻ đều không quan trọng. Chỉ cần xem hệ số của nó trong chiếc mới.
 
-::: {.play #counter}
-![](figs/play-still.svg)
+::: {.verse}
+**Điều lệ của ba cái móc**
 
-**Quầy của ông Edmund hôm thứ Ba.** Trên quầy có ba chiếc chìa, và có người mang đến chiếc thứ tư. Con số bên cạnh mỗi chiếc cho biết trong chiếc mới có bao nhiêu vòng của nó. Bạn hãy bỏ đi một chiếc rồi nhìn ba cánh cửa. Chiếc nào có chủ đứng ngay bên cạnh thì phải ở lại. Nếu chiếc mới không vào được, hãy nói ra. Trên giấy thì chỉ cần các công thức. Gạch đi một dòng, rồi tự hỏi xem có còn làm ra được chiếc chìa ở dòng ấy không.
+| Hỏi chìa vừa mới bước vào
+| Đã nhờ tay những chìa nào góp công.
+| Chìa nào có góp vào trong
+| Thì cho ra cửa, bảng không thiệt gì.
+| Chìa nào chẳng góp chút chi
+| Phải treo ở lại, cho đi được đâu.
+| Những chìa mới chẳng nhờ nhau
+| Thì chìa cũ cứ trước sau nhường dần.
+| Nhường cho đến lúc hết phần,
+| Chìa sau chỉ ghép từ ngần ấy thôi.
 :::
 
-"Vậy là chỉ được bỏ chiếc nào có phần trong chiếc mới," Alice nói chậm rãi. "Đỏ hoặc xanh lam."
-
-"Xanh lam đi," Oliver nói. "Bỏ đỏ thì phải vặn nửa vòng mới lấy lại được, mà ông Edmund không thích nửa vòng."
-
-"Tôi ghét lắm," cái mũ trên đống bao bột nói.
-
-Chiếc xanh lam đi ra. Lần này Alice không thả nó vào xô. Cô treo nó lên móc, kèm một mẩu bìa ghi tên. Rồi cô cầm đỏ, xanh lá và chìa của cô Nell đi khắp khu chợ, thử từng cánh cửa, riêng lò bánh thì thử hai lần.
-
-![Hình 2. Bên trái là đỏ, xanh lam và chìa của cô Nell. Chúng nằm trên cùng một mặt sàn, còn cửa lò bánh ở phía trên. Bên phải, xanh lá đã trở lại và xanh lam đã đi ra.](figs/2-floor.svg)
-
-## Hàng người
-
-Tiếp theo là cô Eleanor ở tòa báo. Chìa của cô là $(1,1,1)$, và cô bảo nó có cá tính.
-
-Trên quầy không còn xanh lam nữa. Vì thế Oliver phải viết công thức của cô bằng những chiếc đang nằm ở đó, và cậu mất một lúc. Một vòng của cô Nell, một vòng xanh lá, và một vòng đỏ vặn *lui*:
-
-$$(1,1,1)=(2,1,0)+(0,0,1)-(1,0,0)$$
-
-"Cả ba chiếc đều có phần," cậu nói. "Chiếc nào đi cũng được."
-
-Cô Nell đặt tay lên chìa của mình. Đỏ đi ra và được một cái móc riêng.
-
-Rồi một cái bóng đổ xuống quầy, và có mùi vỏ bánh cháy. Đó là ông thợ bánh. Ông đã nghĩ đủ lâu rồi. Ông cũng có một chiếc chìa, ông nói, ông thích nó, và sau chuyện sáng nay chắc chẳng ai tiếc gì với ông. Nó là $(3,2,1)$.
-
-Quả thật không ai tiếc. Oliver viết rất cẩn thận. Rồi cậu viết lại lần nữa. Vẫn thế.
-
-"Nó là một vòng của cô Nell và một vòng của cô Eleanor," cậu nói. "Không có xanh lá."
-
-"Thì bỏ xanh lá đi," ông thợ bánh nói.
-
-"Sáng nay cháu đã làm thế đấy ạ," Alice nói lí nhí.
-
-Ông thợ bánh nhìn cô Nell. Cô Nell nhìn trần nhà. Ông nhìn cô Eleanor, và cô bỗng dưng chăm chú đọc báo của chính mình. Một trong hai người này phải đi, ngoài ra không ai thay được, vì chìa của ông làm từ đúng hai chiếc ấy chứ không từ gì khác.
-
-"Giá anh đến trước tôi," cô Eleanor dịu dàng nói, "thì anh đã được vào, còn tôi đang đứng ở chỗ anh."
-
-"Lúc ấy tôi đang *nướng bánh*," ông thợ bánh nói.
-
-Ông đi về, mang theo cả chiếc chìa. Sau ông là bà Sorrel cảng trưởng với chiếc $(0,1,1)$. Trong chiếc này thì có xanh lá, một vòng vặn lui, thêm hai vòng của cô Eleanor và một vòng lui của cô Nell. Vậy là rốt cuộc chiếc chìa cũ xấu xí cũng được đi. Lần này Alice gói nó vào giấy trước đã.
-
-![Hình 3. Những gì nằm trên quầy hôm thứ Ba. Mỗi bước một chiếc cũ đi ra, và chiếc mới vào chỗ của nó.](figs/3-swaps.svg)
-
-## Chiếc thứ tư
-
-Còn chưa đến mười giờ. Trên quầy là chìa của cô Nell, cô Eleanor và bà Sorrel, chiếc nào cũng là chiếc yêu quý, mà hàng người vẫn dài đến tận máy bơm nước.
-
-"Tốt rồi," Alice nói. "Mời người tiếp theo ạ."
-
-Người tiếp theo là bác William. Bác đã có một chiếc ở phố Dưới, nhưng bác tìm được chiếc thứ hai mà bác thấy mến. Nó là $(7,-4,9)$. Trông nó như chiếc lược bị ai ngồi lên. "Trên đời chẳng có chiếc nào giống nó," bác nói. "Mấy đứa đừng hòng làm ra nó từ *mấy chiếc kia*."
-
-Oliver cắn bút chì. Hàng người đợi. Ông Edmund bỏ mũ khỏi mặt để xem.
-
-"Vặn lui mười ba vòng của cô Nell," cuối cùng Oliver nói. "Ba mươi ba vòng của cô Eleanor. Vặn lui hai mươi tư vòng của bà Sorrel."
-
-Họ thử ở nhà máy bơm, và bác William vặn mất mười phút. Mấy cái chốt đứng ở bảy, ở trừ bốn và ở chín.
-
-"Nhưng làm sao cháu *biết*?" bác William hỏi. Bác đang xoa cổ tay.
-
-"Cháu có biết đâu," Oliver nói. "Cháu chỉ biết là thế nào nó cũng phải ra." Cậu nhìn dọc theo hàng người, ai cũng cầm chìa của mình, và bỗng nhiên cậu thấy thương họ. "Mọi người nghe này," cậu nói. "Lúc đầu có ba chiếc cũ, và chúng mở được hết. Ai vào mà không phải là bản sao của những người trước thì đẩy một chiếc cũ ra. Cô Nell đẩy xanh lam. Cô Eleanor đẩy đỏ. Bà Sorrel đẩy xanh lá. Bây giờ thì không còn chiếc cũ nào để đẩy nữa. Ba chiếc trên quầy mở được mọi thứ. Vậy thì mọi người mang gì đến cũng thế, nó làm được từ ba chiếc này. Không phải tại chìa của mọi người. Chìa nào cũng đẹp cả. Chỉ là *không thể có chiếc thứ tư*."
-
-"Thế nếu bọn tôi xếp hàng theo thứ tự khác thì sao?" ai đó ở cuối hàng hỏi.
-
-"Thì người khác được vào," Alice nói. "Nhưng vẫn là ba người."
-
-Im lặng một lúc. Rồi hàng người bắt đầu tan, chậm chậm, như khi chiếc bánh cuối cùng đã bán mất. Chỉ có một người ở lại, là ông Thomas.
-
-## Chờ người đến lấy
-
-"Tôi không có chiếc nào yêu quý cả," ông Thomas nói. "Ở chợ thì không. Tôi đến vì cái tủ."
-
-Trong bưu điện, sau quầy bán tem, có một cái tủ âm tường. Nó đã khóa từ thời cha ông. Người ta bảo cha ông là chìa ở chỗ thợ khóa, và bảo thợ khóa là chìa ở bưu điện. Dưới lỗ khóa có một ô kính nhỏ, và sau lớp kính các vạch đứng ở hai, ở không và ở trừ một.
-
-"Một vòng của cô Nell," Oliver nói, "rồi vặn lui một vòng của bà Sorrel."
-
-Cửa tủ kêu cót két. Bên trong chẳng có gì ngoài bụi và một gói giấy nâu buộc dây. Trên giấy có người viết, cùng kiểu chữ nhỏ như ở mặt trong của vòng chìa:
-
-*Gửi người có chiếc vòng. Chờ người đến lấy.*
-
-"Thì có người đến lấy rồi đây," ông Edmund nói và đưa tay ra.
-
-Ông Thomas đặt tay lên cái gói. Ông mở ngăn kéo, lấy ra một tờ đơn. "Bốn mươi sáu năm lưu kho," ông nói, "mỗi ngày một xu." Ông bắt đầu tính. Ông tính đến chỗ các năm nhuận thì nhìn thấy mặt mọi người, và ông đẩy cái gói sang.
-
-Alice gỡ dây. Vào tay ông Edmund thì ông đã cắt. Dưới lớp giấy là một chiếc hộp gỗ, không dài hơn một ổ bánh mì, và cô hé nắp lên bằng bề ngang một ngón tay. Bên trong màu đỏ.
+Tối ấy bác Edmund lau tấm bảng, trên đó không móc nào trống, cũng không chiếc chìa nào thừa. Có một ông khách ở xa vừa gửi thư đặt đúng một bộ như thế, đóng vào hộp, và muốn được chắc chắn là bộ chìa đầy đủ. Làm sao biết trong hộp không thiếu chiếc nào mà cũng không thừa chiếc nào?
 
 ## Bí mật toán học
 
-Có mấy chiếc chìa nằm trên quầy, và một chiếc mới làm được từ chúng:
+> **Bổ đề thay thế.** Cho $\mathbf v_1,\dots,\mathbf v_n$ sinh ra $V$ và $\mathbf w=c_1\mathbf v_1+\dots+c_n\mathbf v_n$ với $c_j\ne0$. Nếu thay $\mathbf v_j$ bằng $\mathbf w$ thì bộ mới vẫn sinh ra $V$.
+>
+> **Định lý.** Nếu $\mathbf w_1,\dots,\mathbf w_m$ độc lập tuyến tính trong $V$, và $\mathbf v_1,\dots,\mathbf v_n$ sinh ra $V$, thì $m\le n$.
+>
+> **Hệ quả.** Trong $\mathbb R^n$, nhiều hơn $n$ vector thì luôn phụ thuộc, ít hơn $n$ vector thì không bao giờ sinh ra cả $\mathbb R^n$.
 
-$$\mathbf{w}=c_1\mathbf{v}_1+c_2\mathbf{v}_2+\cdots+c_n\mathbf{v}_n$$
+$V$ là không gian đang xét, còn $\mathbb R^n$ là không gian gồm mọi bộ $n$ số. Điều kiện $c_j\ne0$ nói rằng chiếc chìa thứ $j$ có góp phần vào chiếc mới. Chứng minh định lý chính là câu chuyện vừa kể: lần lượt đưa từng $\mathbf w$ vào. Nhờ tính độc lập, bước nào cũng có một $\mathbf v$ cũ mang hệ số khác $0$ để cho ra. Nếu $m$ lớn hơn $n$ thì sẽ có một bước không còn $\mathbf v$ cũ nào.
 
-Khi đó $\mathbf{w}$ được phép thế chỗ bất kỳ $\mathbf{v}_j$ nào **có con số $c_j$ khác 0**, và mọi thứ trước đây bạn làm được thì bây giờ vẫn làm được. Lý do rất ngắn. Vì $c_j$ khác 0, bạn chuyển $\mathbf{v}_j$ sang một vế rồi chia cho $c_j$. Vậy là chiếc cũ làm được từ chiếc mới và những chiếc ở lại. Còn nếu $c_j$ bằng 0 thì chiếc cũ không có phần nào trong chiếc mới, và bạn có thể mất một thứ mà không ai mang trả lại được.
+## Sổ tay của Alice
 
-Bây giờ hãy để một hàng chìa độc lập lần lượt đi vào. Không chiếc mới nào là bản sao của những chiếc mới trước nó, nên lúc nào cũng có một chiếc *cũ* có phần trong nó, và chiếc cũ ấy đi ra. Mỗi chiếc mới cần một chiếc cũ để đẩy. Đó là **bổ đề thay thế** (tiếng Anh là exchange lemma), và từ đó suy ra những điều sau.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Sinh ra không gian | Tấm bảng mà chỗ nào cũng có công thức | Biết là không thiếu gì |
+| Thay thế | Một chiếc vào, một chiếc có góp phần đi ra | Có bộ mới mà không mất chỗ nào |
+| Hệ số 0 | Chìa lên cao không góp gì vào một chiếc chìa nằm bẹp | Biết chiếc nào không được cho đi |
+| Các chìa mới độc lập | Chiếc nào cũng tìm được một chiếc cũ để thế chỗ | Biết việc đổi không bị tắc giữa chừng |
+| $m\le n$ | Hàng dưới hết thì hàng trên dừng | Chưa tính đã biết là quá nhiều vector |
 
-| Bạn có | Bạn biết |
-|---|---|
-| $n$ vector làm ra được mọi thứ | Có bao nhiêu chỗ |
-| $m$ vector độc lập trong cùng không gian | $m\le n$ |
-| Bốn dãy, mỗi dãy ba số | Chúng phụ thuộc, dù trong đó là những số gì |
+## Thử nghĩ xem
 
-Dòng cuối đáng để nhìn lại lần nữa. Ai đó cứ viết ra bốn dãy ba số, muốn lộn xộn thế nào cũng được. Thế nào cũng có một dãy làm được từ những dãy kia, và bạn biết điều ấy từ khi chưa nhìn thấy con số nào.
+1. Trên bảng có $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$, và có một chiếc $(0,0,5)$ mới đến. Cho chiếc cũ nào đi được?
+2. Trong công thức của một chiếc chìa mới, cả ba chiếc cũ đều có hệ số khác $0$. Đổi một lần thì có thể được bao nhiêu tấm bảng khác nhau?
+3. Có người bảo rằng trong một không gian nọ, năm vector đã sinh ra tất cả, mà lại có sáu vector độc lập. Em trả lời thế nào?
 
-## Thử tại nhà: quân mã trên giấy kẻ ô
-
-Lấy một tờ giấy kẻ ô và một chiếc cúc áo. Chiếc cúc được đi sang phải một ô, lên trên một ô, và đi ngược lại. Như thế nó đến được mọi ô. Bây giờ bạn bỏ bước đi lên, và cho nó bước nhảy của quân mã thay vào, hai ô sang phải và một ô lên trên. Nó có còn đến được mọi ô không?
-
-![Hình 4. Một bước lên là một bước nhảy và hai bước lùi. Còn nếu chỉ có bước nhảy và bước lên thì cứ cách một cột lại hụt một cột.](figs/4-knight.svg)
-
-Có, vì bước đi lên có phần trong bước nhảy. Một bước nhảy rồi hai bước sang trái chính là một bước lên. Bây giờ làm ngược lại. Giữ bước đi lên, bỏ bước sang phải. Bước sang phải cũng có phần trong bước nhảy, nhưng con số của nó là 2 chứ không phải 1. Vậy là bạn cần nửa bước nhảy. Nếu chiếc cúc không được phép làm thế, nó sẽ mãi mãi chỉ ở trên những cột cách nhau một cột.
-
-## Câu đố
-
-1. Đỏ, xanh lam và xanh lá lại nằm trên quầy. Có người mang đến chiếc $(0,3,-1)$. Chiếc cũ nào được đi, và chiếc nào phải ở lại?
-2. Một người bán hàng mời bạn mua bốn chiếc chìa cho các ổ khóa ở chợ. Người ấy thề là không chiếc nào thừa. Bạn biết gì về người ấy, khi còn chưa nhìn thấy chìa?
-3. Với một ổ khóa hai chốt, bạn có hai chiếc $(1,2)$ và $(3,1)$, và chúng mở được mọi thứ. Bây giờ bạn được thêm chiếc $(1,0)$. Bạn được bỏ chiếc nào trong hai chiếc?
-
-::: answers
-**1.** Xanh lam hoặc xanh lá được đi. Chúng có con số 3 và $-1$. Đỏ có con số 0, và thiếu nó thì chốt thứ nhất sẽ không bao giờ chuyển động nữa. **2.** Rằng người ấy nhầm, hoặc tệ hơn thế. Ba chiếc đã mở được cả chợ, nên không bao giờ có quá ba chiếc độc lập. **3.** Chiếc nào cũng được. Chiếc mới bằng trừ một phần năm chiếc thứ nhất cộng hai phần năm chiếc thứ hai, và không con số nào bằng 0. Số vòng vặn sẽ lẻ, nhưng ổ khóa vẫn chịu được.
+::: {.answers}
+**Lời giải.** 1. Chỉ có $\mathbf e_3$. Chiếc mới là $5\mathbf e_3$, còn hệ số của $\mathbf e_1$ và $\mathbf e_2$ đều bằng $0$. 2. Ba. Cho chiếc nào trong ba chiếc cũ đi cũng được, và cả ba tấm bảng đều vẫn sinh ra cả không gian. 3. Người ấy nhầm ở đâu đó. Bộ độc lập không bao giờ dài hơn bộ sinh, mà $6$ thì lớn hơn $5$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Ông Edmund gặp may khi có sẵn ba chiếc chìa mở được cả chợ. Quy tắc này chỉ đếm được khi so với một bộ đã làm ra được mọi thứ, và trước hết phải có ai tìm ra một bộ như thế. Với mấy chiếc buộc ruy băng thì nhìn là thấy ngay, vì mỗi chiếc chỉ đẩy một chốt. Ngoài đời, người ta thay đồ này lấy đồ kia không phải vì có hàng người đang đợi. Có bộ tiện hơn bộ khác, và bổ đề thay thế hứa rằng bạn được đi từ bộ này sang bộ kia từng bước một, dọc đường không mất cánh cửa nào. Còn mấy chiếc yêu quý của cô Nell, cô Eleanor và bà Sorrel tiện đến đâu thì cổ tay bác William biết rõ.
+**Phép đổi có trước tên gọi.** Định lý thay thế mang tên Ernst Steinitz (1871 đến 1928), người công bố nó năm 1913. Nhà sử học Desmond Fearnley-Sander viết rằng Hermann Grassmann đã chứng minh định lý này từ trước đó rất lâu, trong lý thuyết ông công bố năm 1844 rồi viết lại thành một cuốn sách năm 1862. Grassmann dạy học ở Stettin, và năm 1842 ông đã in hai cuốn sách giáo khoa, một cuốn về tiếng Đức nói, một cuốn về tiếng Latinh. Các nhà toán học cùng thời ít ai đọc lý thuyết của ông. Còn Steinitz thì mê nhạc suốt đời, người ta kể rằng ông chơi được các bản sonata cho piano của Beethoven mà không cần nhìn bản nhạc. Hai người cùng tìm ra một phép đổi, và tên gọi thuộc về người đến sau.
 
-## Trên bến tàu
-
-Họ đã mang chiếc hộp về nhà, và chưa ai mở nắp thêm chút nào. Còn phải rửa bát đã. Alice rửa, vì bốn mươi ổ bánh. Cô bảo cô muốn có cái gì để nhớ, phòng lần sau lại được trông quầy.
-
-::: verse
-| Chìa mới muốn được vào đây,
-| Thì chìa cũ phải đến ngày ra đi.
-| Nhưng xem công thức đã ghi:
-| Số không thì giữ, khác đi thì thay.
-:::
-
-"Trong đó không có ông thợ bánh," Oliver nói.
-
-"Trong hộp cũng không có ông ấy," Alice nói. Cô nghĩ một lúc. Rồi cô lau khô tay, viết lên một tấm bìa *Một chỗ trong hàng, để dùng lần sau*, và đem luồn nó qua khe cửa lò bánh.
-
-Khi cô về, ông Edmund đã đặt chiếc hộp gỗ lên cân. Nó nặng một cân hai lạng. Ông cân lại. Rồi ông xoay nó về phía ngọn đèn, và họ cùng nhau nhấc nắp lên.
-
-Bên trong lót nhung đỏ. Trên nhung có tám chỗ lõm, chỗ nào cũng dài bằng một chiếc chìa. Bốn chỗ nằm bên trái. Ba chỗ nằm bên phải. Còn ở giữa, đứng riêng một mình, có một chỗ mà phía trên mang hình ngôi sao.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Định lý này của ai? · Người chơi đàn từ Laurahütte**
-
-Nhiều cuốn sách gọi phép thay thế này theo tên Ernst Steinitz. Ông sinh năm 1871 ở Laurahütte, vùng Silesia, và suốt mười ba năm ông còn học đàn piano ở nhạc viện. Phép thay thế nằm trong một bài báo năm 1913. Bài ấy nói về những tổng vô hạn mà cộng theo thứ tự khác thì ra giá trị khác, và ở đó nó chỉ là một công cụ. Nhưng Hermann Grassmann, thầy giáo ở Stettin, đã chứng minh đúng định lý ấy trước đó nửa thế kỷ, trong cuốn sách năm 1862. Cuốn sách hầu như không ai đọc. Thế là định lý mang tên người thứ hai tìm ra nó.
-
-*Nguồn: "Ernst Steinitz" và "Hermann Grassmann", MacTutor.*
-:::
-
-::: card
-**Người ấy là ai? · Người leo núi hỏi còn lại gì**
-
-Năm 1929, Hassler Whitney vẫn còn là sinh viên. Cùng người anh em họ Bradley Gilman, ông leo một sống núi cao 700 feet trên núi Cannon ở New Hampshire. Trước đó chưa ai leo nó, và nó mang tên hai người. Sáu năm sau, ông đặt một câu hỏi về vector. Nếu quên hết các mũi tên và các con số, chỉ giữ lại danh sách những bộ nào độc lập, thì còn lại gì? Mẫu của ông là các cột của một bảng số. Thứ ông giữ lại chỉ là một tập hữu hạn và danh sách những phần độc lập của nó, và chừng ấy đủ cho cả một lý thuyết. Ông đặt cho nó một cái tên mới, *matroid*. Từ đó đến nay vẫn có người nghiên cứu nó.
-
-*Nguồn: "Hassler Whitney", MacTutor; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ M.*
-:::
-
-::: links
-**Truyện sau:** 5.3, *Chiếc hộp lót nhung đỏ*, trong đó hai người cùng viết ra câu trả lời đúng rồi cãi nhau vì nó.
-
-**Quay lại:** 5.1, *Ba chiếc chìa, thừa một chiếc*. Ở đó chiếc nào trong ba chiếc đi cũng được, vì trong chuyến đi không có con số nào bằng 0.
-
-**Bưu thiếp từ ga F3** (Lý thuyết tập hợp): *"William thân mến, ở nhà chúng tôi lúc nào cũng còn chỗ cho thêm một người. Không ai phải đi cả. Chúng tôi chỉ nhờ tất cả khách dịch lên một phòng. Đổi lại, chúng tôi không có phòng cuối cùng. Edmund & Sons, chi nhánh Khách Sạn."*
-
-**Trong Math3 Handbook:** A1, mục 5.2, định lý `thm:exchange` và ví dụ `ex:exchange-run`.
-:::
+*Nguồn: "Hermann Grassmann" và "Ernst Steinitz", MacTutor.*
