@@ -30,7 +30,7 @@ T1, Chapter 6, sections 6.1 to 6.6. This page is for writers. It tells the end. 
 | Wednesday, day 38 | 6.3 Two Good Loads Make a Good One | The Sixty-fives are five houses of 13 people. The piper wants a floor of one tile, and the brass band wants sixteen. Both can have it. Oliver finds how two good loads are crossed. Alice finds that a bad prime must come twice. Now they can read each label | so they must tell five villages that it will never work. The five drive away. This is the loss of the chapter |
 | Thursday, day 39 | 6.4 Numbers with a Street and a Lane | They look for the five villages in the market town, where the number of a house is made from its street and its lane. There is no house with the number 3 or 7. The horse of the post goes in slanting steps and comes to 5, and no slanting step comes to 3. All who cannot find their house are sent to the well | and at the well sit the five villages, and a girl asks why there must be two floors |
 | Friday, day 40 | 6.5 Four Squares Are Always Enough | With four floors all twelve loads lie down. Rennagrun wants a promise for all loads that will ever come. The kiln burns three trays for the choir of forty-three, and Oliver learns to get from three trays to one | so each load of the world is good, but each floor needs a lamp |
-| Saturday, day 41 | 6.6 The Loads That Need a Fourth | Oliver has bought three lamps for each village. Alice counts by eight and sees that three are not enough for 7, 15 and 28. Edmund has only two lamps left. Then a baby is born to the Twenty-eights. The girl asks the same with cubes of sugar. The old floor is laid and the paper is valid | at midnight the clock of the seventh hill strikes a quarter too early |
+| Saturday, day 41 | 6.6 The Loads That Need a Fourth | Oliver has bought three lamps for each load, on one cord that nobody may cut. Alice counts by eight and sees that three are not enough for 7, 15 and 28. Edmund has only two single lamps. The girl asks the same with cubes of sugar. All help with the old floor, the paper is valid, and the bells are heard on the fifth hill. At night a baby is born to the Twenty-eights | at midnight the clock of the seventh hill strikes a quarter too early |
 
 The batons are a pile that stays (6.1), a promise (6.2), a list with five names (6.3), a question (6.4), a bill for lamps (6.5) and a clock (6.6).
 
@@ -59,4 +59,8 @@ The batons are a pile that stays (6.1), a promise (6.2), a list with five names 
 - In the market town the number of a house is street times street plus lane times lane, counted from the well.
 - The choir of forty-three comes from the market town. Three trays are 129 tiles, laid with the sides 10, 5, 2 and 0. One tray is laid with 5, 4, 1 and 1.
 - The Twenty-eights are twenty-nine people from Saturday evening on, and 29 is 25 and 4.
+- There are thirteen loads on Saturday, the twelve villages and the choir, and so thirty-nine lamps: sun, moon and star on one cord. One lamp is too many in the end, and it stands in the grass.
+- With three squares the choir is laid with 5, 3 and 3.
+- The cake with the words *For next year* stands on the fence from Wednesday to Saturday. The girl eats the last two words, and they cut it.
+- The clock of the seventh hill strikes midnight at a quarter to twelve. Rennagrun says that the gear cutter blames the year.
 - The deep bell strikes eight times, on Saturday evening after ten. Alice writes an 8. Nobody explains it.
