@@ -10,3 +10,5 @@ tectonic: "0.17.0"
 tectonic_sha256: 8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7
 epubcheck: "5.4.0"
 epubcheck_sha256: 33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c
+libertinus: "7.051"         # the font of the text in the pictures
+libertinus_sha256: 4d9be29b5cb380c35af8ba967abcc752ad1e07be1f738a9789c33e0dd7478c92

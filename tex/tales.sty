@@ -101,7 +101,11 @@
 \urlstyle{same}
 
 % ---- first pages
-\newcommand\talescover[1]{\frontmatter\thispagestyle{empty}\begingroup
-  \newgeometry{margin=0pt}\noindent\includegraphics[width=\paperwidth,height=\paperheight]{#1}\restoregeometry\endgroup\clearpage}
+% The cover is the background of an empty page, so it does not change the size of the text area.
+\newcommand\talescover[1]{\frontmatter\thispagestyle{empty}%
+  \AddToHookNext{shipout/background}{\put(0,-\paperheight){\includegraphics[width=\paperwidth,height=\paperheight]{#1}}}%
+  \null\clearpage}
 \newcommand\talestitle[5]{\thispagestyle{empty}\vspace*{1.6in}\begin{center}{\Huge\bfseries #1\par}\vspace{14pt}{\large #2\par}\vspace{40pt}{\large #3\par}\end{center}\vfill{\small\color{soft}\noindent #4. #5.\par}\clearpage}
-\newcommand\talescontents[1]{\renewcommand\contentsname{#1}\tableofcontents\clearpage}
+% The text starts on a right page. The left page before it can be empty, with no header and no number.
+\newcommand\talescontents[1]{\renewcommand\contentsname{#1}\tableofcontents\clearpage
+  \ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi}

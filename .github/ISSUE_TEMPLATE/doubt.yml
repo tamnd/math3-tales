@@ -1,0 +1,24 @@
+name: Doubt
+description: A question about the mathematics or the history that needs a second person.
+title: "Doubt: <tale or place>"
+labels: ["doubt"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The file and the sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: doubt
+    attributes:
+      label: Doubt
+      description: What the text says, and why you think that it may be wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: What the sources say, with the page.
