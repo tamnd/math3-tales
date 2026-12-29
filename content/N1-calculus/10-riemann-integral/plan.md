@@ -40,12 +40,14 @@ The *doubt* is the outside measure less the inside one. For $n$ equal strips it 
 - **The hump (10.6).** The seed bed along the road is 30 metres long, and its ground is $1+x-0.3x^2$ metres above the river, with $x$ in tens of metres. That is 1, 1.7, 1.8 and 1.3. Level it is 1.6. The ground has this height already at 7.85 and at 25.49 metres.
 - **The bare corner (10.7).** The last strip goes from 80 to 100, and Oliver measures it at 80. So he counts 1,680 square metres for $2026\frac23$. There is no seed for $346\frac23$ of them.
 
+- **The posts of Edmund (10.2).** They stand at 18, 36, 54, 63, 72, 81 and 90 metres. His rod says one metre at 90 centimetres, so on his paper they are at 20, 40, 60, 70, 80, 90 and 100. An honest rod gives 4,778.3 from inside and 5,959.74 from outside. All 15 posts together give 4,958.32 and 5,730.68.
+
 ## The chain
 
 | Day | Tale | What happens | Then |
 | --- | --- | --- | --- |
 | Monday | 10.1 From Inside and from Outside | The clerk lays boards that stay in the meadow, and Ulsemm spreads cloths that cover it. Oliver takes the middle, and nobody can say how wrong that is. Alice sees that both of them are right, and that narrower strips bring the two together | so there are two numbers, 4,850 and 5,850. The seed is enough for 5,400 |
-| Tuesday | 10.2 The Fence Posts | Edmund sells Ulsemm a paper: 5,900 square metres, from inside. His posts stand at other places than theirs. Oliver puts all the posts into one fence, and the paper falls | so no price from inside is ever above a price from outside |
+| Tuesday | 10.2 The Fence Posts | Edmund sells Ulsemm a paper: at least 5,899 square metres, from inside. His posts stand at other places than theirs. Oliver puts all the posts into one fence, and the paper falls. Then Alice finds that the rod of Edmund is ten centimetres too short | so no price from inside is ever above a price from outside |
 | Wednesday | 10.3 The Two Prices Meet | The judge names a doubt, and the children name the posts. Alice throws out one number after the other, and one stays | so the contract has its number, if the river keeps to the rule of the eleven posts |
 | Thursday morning | 10.4 The Staircase and the Hill | The judge asks who has told the river the rule. Oliver must put the waste of the cloth into a narrow cupboard, and it fills exactly one strip | so a side that only rises needs no rule. "Granted" |
 | Thursday afternoon | 10.5 The Meadow Is Cut and Sold | Three families share the meadow. Oliver finds the piece in the middle without measuring it. The piece below the road counts as a debt, and the one who walks home gets the opposite of everything | so the price is 149 crowns and a loaf |
