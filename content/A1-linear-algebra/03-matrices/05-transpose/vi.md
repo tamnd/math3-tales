@@ -1,219 +1,190 @@
 ---
-title: Tấm gương của những con số
+title: Hai người thư ký
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Thứ Bảy này cây cầu kéo của lâu đài phải nằm xuống. Hai đứa trẻ không khuân nổi những cỗ máy lớn, nhưng ba lần trượt bằng dụng cụ trong hộp xì gà làm nên một lần xoay, còn máy kéo dài thì nằm gọn trong lòng bàn tay. Thế là họ gửi hai tấm biển cho bà Delia, người giữ cầu, để bà thử trên mô hình. Oliver đã ép dẹp bản vẽ duy nhất của bà, và cậu chưa nói với bà điều đó. Sáu giờ chiều thứ Năm, thư trả lời đến, và nó có mùi hành.
+Ông Edmund làm gì cũng làm hai lần, thành ra ông có hai thư ký. Họ ngồi chung một bàn, mặt đối mặt, ở giữa là một ngọn nến và một lọ mực. Mỗi người giữ một cuốn sổ, mà cả hai cuốn đều ghi về cùng hai gói hàng. Cửa hàng bán một loại gói nhỏ và một loại gói lớn. Ông coi kệ cần biết phải lấy bao nhiêu thứ từ mỗi kệ. Ông coi gói cần biết phải bỏ những gì vào mỗi gói.
+
+Khi Alice và Oliver đến trả chiếc hộp xì gà ông Edmund bỏ quên, hai ông thư ký đã không nói với nhau câu nào từ bữa sáng.
+
+| Sổ của ông coi kệ | Gói nhỏ | Gói lớn |
+|---|---:|---:|
+| Trà | 1 | 2 |
+| Đường | 2 | 3 |
+| Nến | 0 | 4 |
+
+| Sổ của ông coi gói | Trà | Đường | Nến |
+|---|---:|---:|---:|
+| Gói nhỏ | 1 | 2 | 0 |
+| Gói lớn | 2 | 3 | 4 |
+
+"Sổ ông ấy nằm nghiêng," ông thứ nhất nói với ngọn nến. "Sổ ông *ấy* mới nằm nghiêng," ông thứ hai nói với lọ mực. Sáu con số thì y như nhau. Có cuốn nào sai không? Còn nếu không cuốn nào sai thì cần gì đến hai cuốn?
+
+## Tấm gương đặt trên đường chéo
+
+Không cuốn nào sai cả. Hàng trong cuốn này là cột trong cuốn kia. Alice lấy chiếc gương bỏ túi, đặt lên bảng thứ nhất, từ góc trên bên trái chéo xuống, đi qua những ô có số hàng bằng số cột. Đường chéo ấy gọi là **đường chéo chính**. Số nào nằm trên đường này thì ở yên. Các số còn lại đổi bên: số đang ở hàng 3, cột 2 chuyển sang hàng 2, cột 3.
+
+Bảng mới gọi là **ma trận chuyển vị** của bảng cũ. Nếu ma trận ban đầu là $K$, ta viết $K^{\mathsf T}$, thêm một chữ T nhỏ:
+
+$$K=\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}\qquad K^{\mathsf T}=\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}$$
+
+Bảng 3 hàng 2 cột thành bảng 2 hàng 3 cột. Chuyển vị hai lần thì bảng trở về như cũ. Thật ra ta đã gặp một cặp như thế: hai phép trượt ông Edmund tháo ra từ cỗ máy, một sang phải và một lên trên, là chuyển vị của nhau.
+
+![Hình 1. Đường chéo chính đi qua số 1 và số 3, hai số này ở yên. Hàng của trà thành một cột, các hàng khác cũng vậy.](figs/01-vi.svg)
+
+::: {.verse}
+**Hai ông một ngọn nến**
+
+| Hai ông thư ký ngồi chung
+| Một bàn, một nến, một thùng mực đen.
+| Ông này viết dọc đã quen,
+| Ông kia ngang ngược lại khen mình tài.
+| Đếm trà, đếm nến, đếm hoài,
+| Đếm luôn cả chuột chạy ngoài gầm kho.
+| Cộng xong đều khớp, hết lo,
+| Rồi hai ông lại bày trò cãi nhau.
 :::
 
-*Hai cháu thân mến,* bức thư viết. *Bà đã thử hai tấm biển của các cháu trên mô hình. Cây cầu không nằm xuống bắc qua hào. Nó đổ vào trong, rồi nó dài ra. Bữa tối của bà để ở đấy. Có lẽ bà cầm biển sai chiều. Bà vốn kém khoản bảng số của người khác. Delia.*
+## Bốn mươi mốt gói nhỏ
 
-"Bà ấy xin lỗi kìa," Alice nói. "Mà xúp là xúp của *bà ấy*."
+Chỉ có thế thôi sao, một cái bảng xoay lại? Oliver nghĩ phải còn gì hơn nữa. Sổ của ông thứ nhất là một cỗ máy: đưa số gói vào thì ra số hàng cần lấy. Một đơn đặt 5 gói nhỏ và 2 gói lớn cho ra
 
-Oliver nhìn ra ngoài cửa sổ.
+$$\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}\begin{pmatrix}5\\2\end{pmatrix}=\begin{pmatrix}9\\16\\8\end{pmatrix}$$
 
-Họ thử lại trong cái khay nướng. Cây cầu xoay sang trái, dài ra, và nằm vắt qua hào, đúng như phải thế. Hai tấm biển chẳng sai chỗ nào.
+tức là 9 hộp trà, 16 túi đường và 8 cây nến. Cuốn thứ hai thì nhận trà, đường, nến rồi cho ra gói. Vậy đây hẳn là đường về, Oliver kết luận, là cái cần gạt TRỞ LẠI viết dưới dạng sổ. Cậu đưa 9, 16 và 8 vào bảng chuyển vị, chép kết quả ra phiếu rồi gửi cho người đóng gói.
 
-"Vậy là bà ấy làm sai," Oliver nói, nhưng cậu nói rất hiền, vì lần này người sai là người khác, và cậu thấy nhẹ cả người.
+Một tiếng sau, gói nhỏ chất đầy quầy, đầy cầu thang, và chất lên cả ông coi kệ. Tờ phiếu ghi 41 gói nhỏ và 98 gói lớn.
 
-Dưới tên mình, bà Delia có viết lại phép tính. Nó ngay ngắn, và họ chưa thấy cái gì như thế bao giờ.
+![Hình 2. Đơn hàng đi qua bảng, rồi đi qua bảng chuyển vị. Nó không về được chỗ cũ.](figs/02-vi.svg)
 
-$$\begin{pmatrix}0&4\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}=\begin{pmatrix}4&0\end{pmatrix}$$
+Sai ở đâu? Hãy xem số 41 từ đâu ra: $1\cdot9+2\cdot16+0\cdot8$. Nghĩa là lấy trà nhân với trà, đường nhân với đường. Muốn mở gói ra thì có ai đem hộp trà nhân với hộp trà bao giờ. Chuyển vị không xóa được việc gì cả. Nó chỉ cho hàng và cột đổi chỗ. Muốn có nghịch đảo thì trước hết bảng phải vuông, mà ngay cả khi bảng vuông, chuyển vị và nghịch đảo thường vẫn khác nhau: phép trượt sang phải được xóa bằng phép trượt sang trái, chứ không phải phép trượt lên trên.
 
-"Mũi tên đang nằm," Alice nói.
+## Hàng đi ra, giá đi về
 
-"Mà nó đứng trước tấm biển. Ai lại đi vào từ đằng trước!"
+Vậy cuốn sổ thứ hai dùng để làm gì? Giáo sư Abel trả lời bằng cách đưa vào đó một thứ khác. Ông gỡ bảng giá trên tường xuống. Một hộp trà giá 4 đồng xu, một túi đường 1 đồng, một cây nến 2 đồng. Gói nhỏ giá bao nhiêu? Một trà, hai đường, không có nến, tức là $4+2+0=6$. Gói lớn giá $8+3+8=19$. Muốn tính như vậy, ta phải biết mọi thứ nằm trong cùng một gói, và đó chính là một hàng trong cuốn sổ thứ hai:
 
-"Bà ấy đi đấy thôi."
+$$\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}\begin{pmatrix}4\\1\\2\end{pmatrix}=\begin{pmatrix}6\\19\end{pmatrix}$$
 
-![Hình 1. Thứ Năm, năm giờ mười lăm, trong bếp của lâu đài.](figs/1-soup.svg)
+Cuốn thứ nhất đổi số gói thành số món hàng. Cuốn thứ hai đổi giá món hàng thành giá gói. Món hàng đi một chiều, giá tiền đi chiều ngược lại, và cả hai chiều đều dùng chung sáu con số ấy.
 
-## Trứng, nến, hành
+Bây giờ hóa đơn có hai cách tính.
 
-Bức thư viết ở mặt sau một tờ giấy đi chợ. Alice lật nó lại, vì cô không nhịn được.
+| Ai tính | Nhân những gì | Hóa đơn |
+|---|---|---:|
+| Ông coi kệ | Số món hàng với giá món hàng: $9\cdot4+16\cdot1+8\cdot2$ | 68 |
+| Ông coi gói | Số gói với giá gói: $5\cdot6+2\cdot19$ | 68 |
 
-| | Thứ Hai | Thứ Ba |
-| --- | ---: | ---: |
-| Trứng | 12 | 10 |
-| Nến | 8 | 14 |
-| Hành | 15 | 9 |
+![Hình 3. Phía trên, đơn hàng đổi thành số món hàng. Phía dưới, giá món hàng đổi thành giá gói. Hai đường cho cùng một hóa đơn.](figs/03-vi.svg)
 
-"Cái này anh biết," Oliver nói. "Tuần nào ông Edmund chẳng gói hàng theo nó. Nhưng trong sổ của ông thì nó nằm kiểu khác. Thứ Hai là một dòng. Mười hai, tám, mười lăm. Thứ Ba là dòng tiếp theo." Cậu viết sang bên cạnh.
+Không thể khác được. Hai ông cộng cùng một đống tiền. Một ông đi dọc theo các kệ, ông kia đi từ gói này sang gói khác.
 
-| | Trứng | Nến | Hành |
-| --- | ---: | ---: | ---: |
-| Thứ Hai | 12 | 8 | 15 |
-| Thứ Ba | 10 | 14 | 9 |
+Một hóa đơn như thế là một **tích vô hướng**: nhân những số đi với nhau rồi cộng lại. Nhờ chuyển vị, ta viết được nó thành phép nhân ma trận. Một danh sách số là bảng có một cột, chuyển vị của nó là một hàng, và một hàng nhân một cột thì ra một số:
 
-Vẫn là sáu con số ấy. Không củ hành nào bị mất. Nhưng cái gì với ông Edmund là hàng thì với bà Delia là cột.
+$$\begin{pmatrix}4&1&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+1\cdot16+2\cdot8=68$$
 
-"Họ đọc *từ trên xuống*," Alice nói. "Ở lâu đài người ta đọc xuống! Mình thì đọc ngang. Mình lấy mũi tên, đi dọc theo hàng trên, không với âm một, và được số thứ nhất. Còn bà ấy lấy mũi tên rồi đi xuống theo cột thứ nhất." Cô lấy ngón tay làm thử. "Không nhân không, cộng bốn nhân một. Bốn. Sang bên phải. Vào đĩa xúp."
+Nhớ giữ đúng thứ tự. Nếu lấy cột nhân hàng thì ra cả một bảng chín số, chứ không phải một số.
 
-"Vậy là bà ấy làm đúng," Oliver nói.
+## Qua gương, thứ tự đảo ngược
 
-"Bà ấy làm đúng, mình cũng làm đúng. Cùng một tấm biển mà là hai cỗ máy."
+Các gói hàng còn phải đem cân. Trên tấm thẻ cạnh cái cân có cỗ máy thứ hai, đổi số món hàng thành khối lượng và giá tiền. Nếu $K$ làm trước và tấm thẻ $C$ làm sau thì $CK$ cho ngay khối lượng và giá của từng loại gói:
 
-![Hình 2. Một tấm biển, hai cách đọc. Đọc ngang thì nó xoay cầu sang trái. Đọc xuống thì nó xoay cầu sang phải.](figs/2-two-ways.svg)
+$$CK=\begin{pmatrix}1&2&1\\4&1&2\end{pmatrix}\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}=\begin{pmatrix}5&12\\6&19\end{pmatrix}$$
 
-Giáo sư tìm được một mẩu đầu ổ bánh mì và đang đứng ăn bên chậu rửa. "Hồi còn đi học," ông nói, "ông có một quyển sách đọc ngang và một ông thầy đọc xuống. Kỳ thi ấy ông trượt theo cả hai chiều."
+Ông coi gói muốn có bảng này theo kiểu của mình, tức là bảng chuyển vị. Chuyển vị từng bảng rồi nhân với nhau có được không? Nếu giữ nguyên thứ tự, ông sẽ được một bảng ba hàng ba cột, trong khi chỉ có hai loại gói. Cách đúng là
 
-## Tấm gương trên đường chéo
+$$(CK)^{\mathsf T}=K^{\mathsf T}C^{\mathsf T}$$
 
-"Vậy mình viết thế nào để cái *xuống* của bà ấy là cái *ngang* của mình," Alice nói. "Hàng nào cũng phải thành cột."
+và lý do nằm ngay trong từng con số. Số 19 là do hàng "giá tiền" của $C$ nhân với cột "gói lớn" của $K$. Trong phép nhân, hàng lấy từ bảng bên trái, cột lấy từ bảng bên phải. Sau khi chuyển vị, "gói lớn" thành hàng còn "giá tiền" thành cột. Vậy bây giờ bảng có "gói lớn" phải đứng bên trái, mà đó là $K^{\mathsf T}$.
 
-Cô gỡ chiếc gương cạo râu khỏi cái đinh và dựng nó lên tấm biển. Thoạt tiên cô dựng bên cạnh các con số. Trái thành phải, chẳng được việc gì. Cô dựng nó phía dưới. Trên thành dưới, cũng chẳng được việc gì. Rồi cô đặt nó chéo, từ góc trên bên trái đến góc dưới bên phải. Cái gì ở trên gương thì xuống dưới, cái gì ở dưới thì lên trên. Những số nằm ngay trên gương ở yên tại chỗ.
+![Hình 4. Số 19 trước và sau khi chuyển vị. Hàng đã thành cột, nên hai bảng đổi chỗ cho nhau.](figs/04-vi.svg)
 
-$$\begin{pmatrix}0&-1\\1&0\end{pmatrix}\quad\longrightarrow\quad\begin{pmatrix}0&1\\-1&0\end{pmatrix}$$
+Oliver vẫn ngồi giữa đống gói hàng. Đến đây cậu chợt hiểu vì sao hai hóa đơn phải bằng nhau mà không cần đếm đồng xu nào. Số món hàng là $K\mathbf x$, trong đó $\mathbf x$ là đơn hàng, còn giá là $\mathbf p$. Hóa đơn thứ nhất là $(K\mathbf x)^{\mathsf T}\mathbf p$. Chuyển vị tích trong ngoặc thì được $\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p$, và đó là hóa đơn thứ hai. Lần này cậu đúng, và cậu đi báo cho từng ông thư ký một.
 
-"Giờ thì *xuống* là *ngang* lúc nãy," cô nói.
+## Những bảng giống hệt ảnh trong gương
 
-Đến lượt máy kéo dài. Cô đặt gương lên rồi nhấc ra. Cô lại đặt lên.
+Ông Edmund có ba cửa hàng. Hai ông thư ký giữ một bảng ghi đường đi giữa ba nơi, tính bằng ki-lô-mét.
 
-"Gương hỏng rồi," cô nói. "Chẳng có gì xảy ra cả."
+| Từ, đến | Làng | Cối xay | Bến cảng |
+|---|---:|---:|---:|
+| Làng | 0 | 3 | 5 |
+| Cối xay | 3 | 0 | 4 |
+| Bến cảng | 5 | 4 | 0 |
 
-"Đằng kia có số hai, đằng này có số một," Oliver nói, "còn hai bên toàn số không. Nhìn từ bên nào của gương nó cũng thế. Vì vậy nó đâu có làm bậy trong đĩa xúp. Nó chỉ làm cầu dài thêm."
+Đây là trang duy nhất họ chưa từng cãi nhau. Đường đi dài bao nhiêu thì đường về dài bấy nhiêu, nên soi gương cũng chẳng có gì thay đổi: $R^{\mathsf T}=R$. Ma trận như thế gọi là **ma trận đối xứng**. Nó phải vuông, nếu không thì chuyển vị xong đã khác kích thước. Giả sử bảng ghi thời gian đi bộ, mà cối xay lại nằm trên đồi, thì lúc lên lâu hơn lúc xuống, và hai ông lại có chuyện để cãi.
 
-![Hình 3. Tấm gương trên đường chéo. Hàng của bảng thứ nhất là cột của bảng thứ hai, còn máy kéo dài là ảnh trong gương của chính nó.](figs/3-diagonal.svg)
+![Hình 5. Đường đi và đường về dài như nhau. Hai ô cùng màu là cùng một con đường.](figs/05-vi.svg)
 
-Vậy là có hai tấm biển cho lâu đài. Lần này Oliver muốn mình là người viết thiếp. Dòng của ngôi làng vẫn còn trên sàn: máy kéo dài bên trái, máy xoay bên phải, sát mũi tên, vì máy xoay đi trước. Cậu chép từ trái sang phải, đúng như nó đang đứng, và soi gương từng tấm:
+Nhân hai ma trận đối xứng thì chưa chắc được ma trận đối xứng, vì qua gương thứ tự bị đảo và $AB$ thành $BA$. Một phép kéo và một phép lật cho thấy điều đó:
 
-$$\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$$
+$$\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}0&2\\1&0\end{pmatrix}$$
 
-"Mình thử trước khi bác Thomas chạy đi," Alice nói. "Thử theo kiểu lâu đài."
+Nhưng có một tích lúc nào cũng đối xứng, dù bắt đầu từ bảng nào: chuyển vị của bảng nhân với chính bảng ấy. Trong $(K^{\mathsf T}K)^{\mathsf T}$, hai thừa số đổi chỗ và mỗi thừa số được chuyển vị, nên cuối cùng lại ra $K^{\mathsf T}K$. Với hai loại gói hàng, ta có
 
-Họ đặt $\begin{pmatrix}0&4\end{pmatrix}$ ở đằng trước và đọc xuống. Tấm thứ nhất chẳng làm gì cả. Tấm thứ hai xoay cầu sang trái. Cầu dài bốn, và bao diêm dừng lại ngay trên giữa hào. Hai quả nho khô nhìn xuống. Chỗ này hôm thứ Ba chúng đã đến rồi.
+$$K^{\mathsf T}K=\begin{pmatrix}5&8\\8&29\end{pmatrix}$$
 
-"Nhưng biển đúng mà!" Oliver nói. "Anh soi gương cả hai. Em đứng nhìn còn gì."
+Mỗi số ở đây là tích vô hướng của hai gói. Hãy coi một gói là một mũi tên, có bao nhiêu hộp trà thì đi bấy nhiêu bước theo hướng "trà", đường và nến cũng thế. Khi ấy 5 và 29 là bình phương độ dài của hai mũi tên, còn số 8 cho biết góc giữa chúng: cô-sin của góc là $\frac{8}{\sqrt5\,\sqrt{29}}$, tức là khoảng $48^\circ$. Nếu hai gói không có món nào chung thì ở chỗ số 8 sẽ là số 0, và hai mũi tên vuông góc. Vậy cái bảng nhỏ này giữ được mọi độ dài và mọi góc. Ta sẽ cần đến nó khi đi tìm lời giải tốt nhất cho một bài toán không có lời giải.
 
-Cả hai tấm đều đúng. Chỉ có hai tấm thôi, và có một chỗ sai. Bạn sẽ đổi gì trên tấm thiếp? Bạn thử đi đã, rồi hãy đọc tiếp.
+![Hình 6. Hai gói hàng là hai mũi tên, vẽ trên tờ giấy chứa cả hai. Bảng các tích vô hướng cho biết độ dài và góc.](figs/06-vi.svg)
 
-## Tấm gương làm gì với cả một dòng
+## Con đường đã đi
 
-Oliver tìm xem có dấu nào sai. Cậu tìm hai lần. Alice không nhìn vào hai tấm biển nữa. Cô đang cầm chiếc gương, và cô dựng nó xuống sàn, ở cuối dòng, chỉ để xem nó làm gì.
+![Hình 7. Từ hai cuốn sổ đến cái bảng giống hệt ảnh của mình trong gương.](figs/07-vi.svg)
 
-Dòng ở trong gương chạy ngược lại. Mũi tên vừa nãy là thứ cuối cùng ở bên phải, giờ là thứ đầu tiên ở bên trái.
+Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho hàng đi ra, một cuốn cho giá đi về. Ở những nơi lớn hơn nhiều cũng thế. Khi một chương trình máy tính học, các con số chạy tới qua những ma trận của nó, còn phần sửa sai chạy lui qua các ma trận chuyển vị.
 
-"Anh Oliver," cô nói. "Với mình thì mũi tên đứng ở đâu?"
+::: {.verse}
+**Sáu mươi tám đồng xu**
 
-"Bên phải. Tấm nào cạnh nó thì đi trước."
-
-"Còn với bà ấy?"
-
-"Bên trái." Cậu ngừng lại. "Ở đằng trước."
-
-"Vậy là bà ấy bắt đầu từ *phía bên kia*. Và ở đấy cũng thế, tấm nào cạnh nó thì đi trước. Mũi tên mà chuyển từ cuối lên đầu thì mọi người khác cũng phải quay lại hết. Như đang xếp hàng mà người ta mở cái cửa bên kia ấy."
-
-Cậu lấy tay áo xóa hai tấm biển và viết lại.
-
-$$\begin{pmatrix}0&4\end{pmatrix}\begin{pmatrix}0&1\\-1&0\end{pmatrix}\begin{pmatrix}2&0\\0&1\end{pmatrix}=\begin{pmatrix}-8&0\end{pmatrix}$$
-
-Nằm xuống, vắt qua hào. Hai quả nho khô sang đến bờ.
-
-![Hình 4. Một dòng biển đứng trước gương. Ở trên, Oliver soi từng tấm mà để nguyên thứ tự. Ở dưới, thứ tự cũng đã quay lại.](figs/4-order.svg)
-
-Alice muốn biết đi đường tắt thì có ra như thế không. Hôm thứ Ba họ đã gộp hai tấm làm một, 0 −2 rồi 1 0. Cô đặt gương lên đường chéo của nó, sau đó cô nhân hai tấm đã soi gương theo thứ tự mới. Cả hai lần cô đều được 0 1 rồi −2 0.
-
-"Phải thế thôi," cô nói. "Soi gương trước khi nấu hay sau khi nấu thì cũng như nhau chứ."
-
-"Với đĩa xúp thì không như nhau," Oliver nói.
-
-::: {.play #mirror}
-![](figs/play-still.svg)
-
-**Tấm thiếp cho lâu đài.** Ở trên là dòng do ngôi làng viết, mũi tên ở cuối. Ở dưới là dòng cho lâu đài, mũi tên ở đầu. Hãy soi gương các tấm biển, hoặc cho chúng đổi chỗ, cho đến khi lâu đài nhận được đúng cỗ máy ấy. Có một bài mà bác Thomas đã dán biển vào thiếp mất rồi, nên chúng không đổi chỗ được. Nếu bạn nghĩ bài nào không làm được thì có một cái nút để nói.
+| Sáng, hàng ra khỏi cửa,
+| Nào nến, đường, nào trà.
+| Chiều, tiền về một bọc
+| Kêu xủng xoẻng trong nhà.
+|
+| Ông cộng từ kệ xuống,
+| Ông cộng từ gói lên.
+| Cùng ra sáu mươi tám,
+| Buồn thiu cả hai bên.
 :::
+
+Ông Edmund muốn dứt điểm chuyện cãi vã này. Ông đã đặt làm một cỗ máy lớn, làm luôn việc của cả hai thư ký lẫn cái cân. Ngay chiều hôm ấy, xe chở nó đến, và Alice với Oliver đi theo xe về nhà kho gạch đỏ, nơi các cỗ máy ở. Cỗ máy rộng hơn cửa. Phải làm sao với một ma trận không lọt qua cửa?
 
 ## Bí mật toán học
 
-Nếu các hàng của ma trận $A$ trở thành các cột của một ma trận mới, ma trận mới ấy gọi là **chuyển vị** của $A$, viết là $A^{\mathsf T}$. Ma trận có $m$ hàng và $n$ cột thì được $n$ hàng và $m$ cột. Ai làm hai lần thì có lại ma trận cũ.
+> **Ma trận chuyển vị** $A^{\mathsf T}$ của ma trận $A$ có các cột là các hàng của $A$. Nếu $A$ có $m$ hàng, $n$ cột thì $A^{\mathsf T}$ có $n$ hàng, $m$ cột, và $(A^{\mathsf T})^{\mathsf T}=A$.
+>
+> **Tích vô hướng:** với hai cột $\mathbf x$ và $\mathbf y$ có cùng số phần tử, $\mathbf x\cdot\mathbf y=\mathbf x^{\mathsf T}\mathbf y$.
+>
+> **Tích ma trận:** $(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}$, thứ tự bị đảo ngược. Vì thế $(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)$.
+>
+> **Ma trận đối xứng:** ma trận vuông có $A^{\mathsf T}=A$. Với mọi ma trận $A$, tích $A^{\mathsf T}A$ là ma trận đối xứng, và các số trong đó là tích vô hướng của các cột của $A$.
+>
+> **Khác với nghịch đảo:** nói chung $A^{\mathsf T}$ không xóa được việc của $A$.
 
-$$\begin{pmatrix}12&8&15\\10&14&9\end{pmatrix}^{\mathsf T}=\begin{pmatrix}12&10\\8&14\\15&9\end{pmatrix}$$
+Chữ T viết trên cao không phải là số mũ. Chữ ấy bảo ta lật bảng qua đường chéo chính. Dấu chấm giữa hai danh sách nghĩa là "nhân từng cặp rồi cộng". Có thể đọc $\mathbf x$ là đơn hàng và $\mathbf p$ là bảng giá.
 
-Phép chuyển vị quay ngược thứ tự của một tích:
+## Sổ tay của Alice
 
-$$(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chuyển vị $A^{\mathsf T}$ | Hai cuốn sổ, một cuốn nằm nghiêng | Đổi hàng thành cột |
+| $(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)$ | Hàng đi ra, giá đi về | Tính một hóa đơn theo hai cách |
+| $\mathbf x^{\mathsf T}\mathbf y$ | Một hàng giá, một cột món hàng | Viết tích vô hướng thành tích ma trận |
+| $(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}$ | "Giá tiền" trước là hàng, giờ là cột | Chuyển vị một tích cho đúng |
+| Ma trận đối xứng | Đường đi và đường về dài như nhau | Ghi khoảng cách và những gì có tính hai chiều |
+| $A^{\mathsf T}A$ | Hai gói hàng có gì chung | Đọc độ dài và góc từ một bảng |
 
-Ma trận nào là ảnh trong gương của chính nó, $A^{\mathsf T}=A$, thì gọi là ma trận **đối xứng**. Máy kéo dài là một ma trận như thế. Nhưng cẩn thận: tích của hai ma trận đối xứng thường không đối xứng, vì ảnh trong gương của nó có thứ tự ngược lại.
+## Thử nghĩ xem
 
-Một mũi tên đứng là ma trận có một cột, và chuyển vị của nó là một hàng. Một hàng nhân một cột là một con số, và đó là người quen từ tuần đầu tiên, tích vô hướng:
+1. Hãy viết ma trận chuyển vị của $\begin{pmatrix}1&0&2\\3&-1&4\end{pmatrix}$. Những số nào ở yên?
+2. Cỗ máy $\begin{pmatrix}2&1\\1&1\end{pmatrix}$ đối xứng, và nghịch đảo của nó là $\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$ cũng đối xứng. Có phải ma trận đối xứng khả nghịch nào cũng vậy không?
+3. Oliver muốn tách $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ thành tổng của một bảng đối xứng và một bảng mà khi chuyển vị thì mọi số đổi dấu. Có làm được không?
 
-$$\begin{pmatrix}2\\3\end{pmatrix}^{\mathsf T}\begin{pmatrix}4\\5\end{pmatrix}=\begin{pmatrix}2&3\end{pmatrix}\begin{pmatrix}4\\5\end{pmatrix}=2\cdot4+3\cdot5=23$$
-
-## Thử tại nhà: hình vuông bằng chữ
-
-Viết một cái bảng lên giấy mỏng, chẳng hạn tờ giấy đi chợ của ông Edmund. Cầm tờ giấy ở góc trên bên trái và góc dưới bên phải, lật nó lại, rồi soi lên đèn mà nhìn từ mặt sau. Bây giờ hàng đã thành cột. (Chữ số thì bị ngược. Ai cũng phải chịu khổ một chút.)
-
-Có những hình vuông làm thế mà không thay đổi. Viết BAN, ANH và NHA chồng lên nhau, mỗi ô một chữ cái. Giờ hãy đọc từ trên xuống. Thêm dấu vào thì đó là BẠN, ANH và NHÀ. Bạn có tìm được ba từ cho một hình vuông của riêng mình không? Chữ đầu của từ thứ hai phải là chữ thứ hai của từ thứ nhất, và cứ thế. Bốn từ là khó lắm rồi, còn năm từ thì nằm trong ngăn kéo của giáo sư.
-
-Người đưa thư cũng có một hình vuông kiểu ấy. Đây là tấm bảng treo trên hộp thư của bác Thomas, ghi số ki-lô-mét giữa quảng trường, khu rừng, cối xay và lâu đài:
-
-![Hình 5. Tấm bảng của bác Thomas. Số xanh dương và số xanh lá là ảnh trong gương của nhau, vì đường đi bao xa thì đường về bấy nhiêu.](figs/5-roads.svg)
-
-"Trên giấy là thế," bác Thomas nói.
-
-## Câu đố
-
-1. Bốn tấm biển trong nhà kho là $\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $\begin{pmatrix}3&-1\\0&2\end{pmatrix}$, $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ và $\begin{pmatrix}2&1\\1&3\end{pmatrix}$. Tấm nào có thể để nguyên mà gửi đến lâu đài? Hãy soi gương những tấm còn lại.
-2. Bà Delia muốn một tấm biển duy nhất cho "xoay trước, đẩy nghiêng sau". Với chúng ta, máy đẩy nghiêng là $\begin{pmatrix}1&1\\0&1\end{pmatrix}$. Tấm biển cho lâu đài phải ghi gì? Hãy thử nó với $\begin{pmatrix}2&3\end{pmatrix}$.
-3. Lấy $A=\begin{pmatrix}1&2&3\\4&5&6\end{pmatrix}$ và nhân nó với ảnh trong gương của chính nó, $AA^{\mathsf T}$. Kết quả là một ma trận đối xứng. Có phải là may không?
-
-::: answers
-**1.** Tấm thứ nhất, thứ ba và thứ tư, vì chúng đối xứng. Tấm thứ hai trở thành $\begin{pmatrix}3&0\\-1&2\end{pmatrix}$. **2.** Máy xoay phải ở cạnh mũi tên, nên nó đứng bên trái: $\begin{pmatrix}0&1\\-1&0\end{pmatrix}\begin{pmatrix}1&0\\1&1\end{pmatrix}=\begin{pmatrix}1&1\\-1&0\end{pmatrix}$. Ở lâu đài $\begin{pmatrix}2&3\end{pmatrix}$ thành $\begin{pmatrix}-1&2\end{pmatrix}$, và ở làng $(2,3)$ cũng thành $(-1,2)$. **3.** Bạn được $\begin{pmatrix}14&32\\32&77\end{pmatrix}$. Không phải may. Tấm gương quay ngược thứ tự và soi cả hai, nên $AA^{\mathsf T}$ lại thành $AA^{\mathsf T}$.
+::: {.answers}
+**Đáp án.** 1. $\begin{pmatrix}1&3\\0&-1\\2&4\end{pmatrix}$. Các số trên đường chéo chính ở yên, đó là 1 và $-1$. 2. Phải. Lấy $AA^{-1}=I$ rồi chuyển vị cả hai vế. Thứ tự bị đảo, còn $I$ đối xứng, nên $(A^{-1})^{\mathsf T}A^{\mathsf T}=I$. Nghĩa là chuyển vị của nghịch đảo xóa được việc của $A^{\mathsf T}$. Nếu $A^{\mathsf T}=A$ thì nó xóa được việc của $A$, vậy nó chính là $A^{-1}$. 3. Được. Ở hai ô có số 4 và 2, bảng thứ nhất nhận số trung bình là 3, bảng thứ hai nhận phần còn lại là 1 và $-1$: $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. Trên đường chéo chính của bảng thứ hai phải là số 0, vì chỉ số 0 mới bằng số đối của chính nó.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Gương cạo râu còn làm ngược cả chữ số, mà phép chuyển vị thì không. Nó chỉ đổi chỗ các con số. Và muốn cãi nhau kiểu này thì chẳng cần đến lâu đài. Trong sách thật, phần lớn người ta để mũi tên đứng và viết ma trận bên trái nó. Có người để nó nằm và viết ma trận bên phải, còn chương trình máy tính thì làm cả hai kiểu. Không ai sai cả. Bạn chỉ cần hỏi cho ra là kiểu nào, trước bữa tối.
+**Ô chữ trên bức tường đỏ.** Năm 1868, ở Cirencester nước Anh, người ta tìm thấy một mảnh vữa tường sơn đỏ. Vào thế kỷ thứ hai, ai đó đã vạch lên đấy năm từ La-tinh, từ này dưới từ kia: ROTAS, OPERA, TENET, AREPO, SATOR. Có thể hiểu đại khái là "Người gieo hạt Arepo cẩn thận giữ những bánh xe". Cái tên Arepo thì chưa ai gặp ở nơi nào khác. Ô chữ ấy còn được tìm thấy ở Pompeii. Đọc theo hàng hay đọc theo cột thì vẫn là năm từ đó. Người học toán sẽ bảo bảng chữ này đối xứng, và hai ông thư ký có thể ngồi đọc chung mà không cãi nhau.
 
-## Trên bến tàu
-
-Bác Thomas đã đội mũ sẵn. "Bảy cây số," bác nói. "Rồi bảy cây số về. Trên giấy là thế."
-
-Alice đưa bác tấm thiếp với hai tấm biển, máy xoay bên trái. Oliver cầm bút chì. Cậu đọc lại câu bà Delia viết. *Có lẽ bà cầm biển sai chiều.*
-
-Rồi cậu xé một trang giấy sạch.
-
-*Bà Delia kính mến,* cậu viết. *Bà không làm sai gì cả. Tại bảng của bọn cháu. Với lại cháu đã cho bản vẽ của bà vào máy ép, vì nó có nếp gấp. Giờ nó là một cái vạch. Cháu làm chứ không phải giáo sư. Cháu xin lỗi bà. Oliver.*
-
-Mười một giờ đêm có tiếng gõ cửa. Bác Thomas thở không ra hơi, và dưới nách bác kẹp một cuộn giấy to bằng cái ống khói lò sưởi.
-
-::: verse
-| Làng ta đọc số theo hàng,
-| Lâu đài đọc cột, xúp càng bắn xa.
-| Đem gương soi thử cả nhà:
-| Ai vừa đứng cuối nay là đứng đầu.
-:::
-
-*Oliver thân mến,* mẩu giấy kèm theo viết. *Bà giận mất nửa tiếng. Bác Thomas làm chứng. Rồi bà nhớ ra rằng em gái cụ cố bà cũng chẳng tin bản vẽ của mình, nên đã ghi lại cả các con số. Chúng ở đây hết. Có một trăm bốn mươi tư số. Delia.*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem · Hình vuông đọc chiều nào cũng được**
-
-Trong bảo tàng Corinium ở Cirencester, nước Anh, có một mảnh vữa đỏ lấy từ bức tường La Mã, cao 19 xăng-ti-mét. Người ta tìm thấy nó năm 1868. Ai đó đã khắc lên đó năm từ, từ nọ dưới từ kia: ROTAS, OPERA, TENET, AREPO, SATOR. Đọc ngang hay đọc dọc, đọc xuôi hay đọc ngược, bạn đều được đúng những từ ấy. Câu này có thể nghĩa là "người gieo hạt Arepo giữ các bánh xe cẩn thận", nhưng không ai gặp cái tên Arepo ở nơi nào khác. Hình vuông này từng được nhiều người thích. Nó còn được tìm thấy ở Pompeii, nơi nó phải có từ trước năm 79, và ở Dura Europos, nơi nó thuộc thế kỷ thứ ba.
-
-*Nguồn: Roman Inscriptions of Britain, RIB 2447.20, romaninscriptionsofbritain.org.*
-:::
-
-::: card
-**Có người đã nhầm · Nửa cái bảng là đủ**
-
-Năm 1625 John Norden in một quyển sách chỉ đường cho người đi lại trong nước Anh. Hạt nào cũng có một bảng khoảng cách, và bảng ấy là hình tam giác, vì nửa kia chỉ nói lại đúng những điều ấy. Trang bìa ghi rằng ông đã "sáng chế và sưu tập" nó, và nhiều quyển sách gọi ông là người phát minh. Năm 2001 Peter H. Meurer cho thấy ý tưởng này có từ trước. Matthäus Nefe đã vẽ một tam giác như thế cho vùng Silesia năm 1565, còn David Seltzlin cho in chúng trên bản đồ Swabia năm 1572 và Franconia năm 1576. Chính Norden cũng nhờ độc giả gửi cho mình những chỗ cần sửa.
-
-*Nguồn: P. H. Meurer, "The early history of the distance triangle", Cartographica Helvetica 24 (2001), bản tóm tắt; Old Hampshire Mapped, "Norden's Guide for Travellers, 1625".*
-:::
-
-::: links
-**Truyện sau:** 3.6, *Nhà máy được chia thành nhiều phòng*. Một trăm bốn mươi tư con số cần một cái sàn rộng.
-
-**Quay lại:** 3.2, *Hai cỗ máy không chịu đổi chỗ*. Ở đó, máy nào cạnh mũi tên thì đi trước. Bây giờ vẫn thế, chỉ có điều mũi tên đã dọn nhà.
-
-**Bưu thiếp từ ga S3** (Phép nhân và phép chia): *"Alice thân mến, người ta mất ba hàng trứng, mỗi hàng bốn quả, và tìm được bốn hàng, mỗi hàng ba quả. Ông cảnh sát hỏi đây có phải cùng một vụ không. Edmund & Sons, chi nhánh Chợ Trứng."*
-
-**Bưu thiếp từ ga F14** (Phạm trù monoid): *"Oliver thân mến, chúng tôi xâu hạt bên cửa sổ, và người ở nhà đối diện thấy hạt cuối cùng trước tiên. Chúng tôi thôi không vẫy tay chỉ dẫn nữa. Edmund & Sons, chi nhánh Dây."*
-
-**Trong Math3 Handbook:** A1, mục 3.5, định nghĩa `def:transpose`, các mệnh đề `prop:transpose-rules` và `prop:transpose-product`, và định nghĩa `def:symmetric-matrix`.
-:::
+*Nguồn: Roman Inscriptions of Britain, RIB 2447.20.*
