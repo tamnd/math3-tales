@@ -86,7 +86,7 @@ Some residents of the drafts have the name of a real mathematician, such as Möb
 4. In the other lands, a name is made from two old roots that belong to the land. The names of a land then sound as if they belong together, as they do in the old sagas.
 5. In one volume, no two people have the same first letter. People of the drafts keep their names, also if they break this rule. Boris and Bernard never meet in a tale, and Magnus and Margaret do not either.
 6. Take no name from another book. Search for the name before you use it.
-7. A new name goes into this page in the same pull request.
+7. The plan of the chapter names each new person. If the person comes back in another chapter, the name also goes into this page.
 
 | Land | Sound | Roots | Examples |
 | --- | --- | --- | --- |

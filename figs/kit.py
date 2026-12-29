@@ -46,13 +46,16 @@ def cat(x, y, s=1.0, c=INK, look=1):
 
 SKIN = '#f0cba8'
 def person(who, x, y, s=1.0, look=1, arm=None):
-    """One of the cast, standing at (x, y). look is 1 (right) or -1 (left); arm is the angle of the front arm in degrees, 0 = forward."""
+    """One of the cast, standing at (x, y). look is 1 (right) or -1 (left); arm is the angle of the front arm in degrees, 0 = forward.
+
+    who can also be a pair, for a person of one chapter: ('clara', dict(coat='#446', hair='#222')) is drawn like Clara in other colours."""
+    who, other = who if isinstance(who, tuple) else (who, {})
     C = dict(oliver=dict(h=118, coat='#2f6f8f', hair='#8a5a2b', legs='#4a4a55'), alice=dict(h=104, coat='#d9a41c', hair='#2f2320', legs='#7a4a2b'),
              abel=dict(h=146, coat='#6b5b8c', hair='#e9e6de', legs='#3b3a36'), bernard=dict(h=134, coat='#7a3b2e', hair='#dcdcdc', legs='#3b3a36'),
              nell=dict(h=136, coat='#2f6b5e', hair='#a8492e', legs='#3b3a36'), sorrel=dict(h=120, coat='#26365e', hair='#26211f', legs='#3b3a36'),
              edmund=dict(h=130, coat='#4a5560', hair='#7b4b2a', legs='#4a4a55'), dealer=dict(h=132, coat='#8a7a55', hair='#5a4632', legs='#5a4632'),
              officer=dict(h=128, coat='#55753a', hair='#8d8a86', legs='#3b3a36'), boris=dict(h=158, coat='#2d4f9e', hair='#26211f', legs='#3b3a36'),
-             magnus=dict(h=162, coat='#b8501e', hair='#d9b25a', legs='#4a4a55'), clara=dict(h=124, coat='#7a4a72', hair='#a9a39a', legs='#3b3a36'))[who]
+             magnus=dict(h=162, coat='#b8501e', hair='#d9b25a', legs='#4a4a55'), clara=dict(h=124, coat='#7a4a72', hair='#a9a39a', legs='#3b3a36'))[who] | other
     skin = '#b98058' if who == 'sorrel' else SKIN
     h, k = C['h'], C['coat']; top = -h; hy = top+17; sh = top+36; hip = -h*.34 if who in ('oliver', 'alice') else -h*.14
     g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
