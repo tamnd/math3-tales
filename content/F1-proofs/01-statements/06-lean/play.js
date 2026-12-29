@@ -26,10 +26,10 @@ Tales.start('clerk-steps', (box, lang) => {
   const head = el('p', { class: 'say' }), want = el('p', { class: 'say' }), list = el('div', {}), clerk = el('p', { class: 'say', 'aria-live': 'polite' }), say = el('p', { class: 'say', 'aria-live': 'polite' }), cards = el('div', { class: 'row' });
   want.style.cssText = `font-weight:bold;background:#e8dcc0;color:${INK};border:2px solid ${INK};border-radius:4px;padding:.5em .7em;text-align:center`;
   clerk.style.cssText = 'font-weight:bold;font-size:1.5em;text-align:center;min-height:1.4em;margin:.3em 0';
-  const never = el('button', { type: 'button', onclick: () => { if (can(jobs[job])) note = L('Somebody can. Keep writing.', 'Có người viết được đấy. Viết tiếp đi.'); else { done = true; note = L('Right. The lines at the top fit a night with platform 1 and also a night with another platform. No clerk can say yes to that.', 'Đúng vậy. Những dòng ở trên hợp với một đêm tàu ở sân số 1, và cũng hợp với một đêm tàu ở sân khác. Không ai nói "Được" cho tờ này được.'); } word = ''; draw(); } }, L('Nobody can write this paper', 'Không ai viết được tờ này'));
+  const never = el('button', { type: 'button', onclick: () => { if (can(jobs[job])) note = L('Somebody can. Keep writing.', 'Có người viết được đấy. Viết tiếp đi.'); else { done = true; note = L('Right. The lines at the top fit a night with platform 1 and also a night with another platform. No clerk can say yes to that.', 'Đúng vậy. Những dòng ở trên hợp với một đêm tàu ở sân số 1, và cũng hợp với một đêm tàu ở sân khác. Không ai nói "Có" cho tờ này được.'); } word = ''; draw(); } }, L('Nobody can write this paper', 'Không ai viết được tờ này'));
   const next = el('button', { type: 'button', onclick: () => { job = (job + 1) % jobs.length; start(); draw(); } }, '');
   function hand(c) {
-    const ok = holds(paper, c, jobs[job].all); word = ok ? L('Yes.', 'Được.') : L('No.', 'Không.'); note = '';
+    const ok = holds(paper, c, jobs[job].all); word = ok ? L('Yes.', 'Có.') : L('No.', 'Không.'); note = '';
     if (ok) paper.push(c); else noes += 1;
     if (ok && c === jobs[job].goal) { done = true; note = L(`Stamped. Your own lines: ${paper.length - jobs[job].given.length}. Times the clerk said no: ${noes}.`, `Đã đóng dấu. Số dòng bạn tự viết: ${paper.length - jobs[job].given.length}. Số lần nghe "Không": ${noes}.`); }
     draw();

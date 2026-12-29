@@ -151,7 +151,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 1.4 | Two Small Dials, One Large One | Hai mặt số nhỏ, một mặt số lớn | Who knows the place on 3 and the place on 4 knows the place on 12. Four bells give one day out of 420 |
 | 1.5 | No More Guests Than Chairs | Khách không nhiều hơn ghế | On a prime table a question of degree three has at most three answers. On eight chairs four guests come for two |
 | 1.6 | From Seven to Forty-Nine | Từ bảy lên bốn mươi chín | An answer that is right to the sevens is made right to the forty-nines, and then nothing can stop it |
-| 1.7 | Doubling Instead of Walking | Nhân đôi thay vì đi bộ | Oliver wants to multiply a thousand times. Alice squares ten times and is at tea before him |
+| 1.7 | Doubling Instead of Walking | Nhân đôi thay vì đi bộ | Oliver wants to multiply a thousand times. Alice squares nine times, multiplies by three five times, and is at tea before him |
 | 1.8 | The Chairs That Form a Club | Những chiếc ghế lập hội | The steps that can be undone stay among themselves. In the night a bell strikes that belongs to no hill |
 
 ### Chapter 2: The Dance around the Dial | Điệu nhảy quanh mặt số

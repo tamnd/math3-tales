@@ -52,7 +52,7 @@ Họ làm đúng việc đã làm suốt tuần. Họ đi tìm một đêm làm 
 
 "Nó đứng vững ạ," Oliver nói. Nói xong cậu chỉ muốn rút lại.
 
-"Phải," bác Dovenn nói. "Ô cửa nhỏ cũng bảo thế. Bảy giờ tối nào tôi cũng đưa tờ này vào đó, và có một giọng nói *Được* cho từng dòng." Bác gấp tờ giấy lại theo những nếp cũ. "Tôi chỉ nghĩ biết đâu có người tìm ra chỗ nào."
+"Phải," bác Dovenn nói. "Ô cửa nhỏ cũng bảo thế. Bảy giờ tối nào tôi cũng đưa tờ này vào đó, và có một giọng nói *Có* cho từng dòng." Bác gấp tờ giấy lại theo những nếp cũ. "Tôi chỉ nghĩ biết đâu có người tìm ra chỗ nào."
 
 "Người quen của bác làm thế bao lâu rồi ạ?" Alice hỏi.
 
@@ -62,7 +62,7 @@ Họ làm đúng việc đã làm suốt tuần. Họ đi tìm một đêm làm 
 
 "Ông ấy nói thật với cô ấy," bác Dovenn nói. Bác đội mũ và đi ra ngoài.
 
-*Được,* giọng nói vang lên trong sương mù. *Được.* Rồi: *Được.*
+*Có,* giọng nói vang lên trong sương mù. *Có.* Rồi: *Có.*
 
 Họ nghe thấy nó từ hôm thứ Hai. Bây giờ họ biết nó là gì, và biết rồi cũng chẳng thấy dễ chịu hơn. Giáo sư đặt một ngón tay lên bàn, đúng vào chỗ lúc nãy là dòng đầu tiên trong ba dòng. "Hừm," ông nói.
 

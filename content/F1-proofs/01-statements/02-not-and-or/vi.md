@@ -186,7 +186,7 @@ Một cái ghế đổ xuống. Bác Dovenn vừa đứng bật dậy.
 
 "Có ai bảo thế đâu ạ," Alice nói.
 
-Bác Dovenn dựng cái ghế lên. Rồi bác lấy mũ trên móc và đi ra ngoài, dù mới bảy giờ kém mười. Họ ngồi yên lắng nghe. Một lúc sau, giọng nói ấy lại vang lên ngoài sương mù. *Được,* nó nói. *Được.* Rồi: *Được.*
+Bác Dovenn dựng cái ghế lên. Rồi bác lấy mũ trên móc và đi ra ngoài, dù mới bảy giờ kém mười. Họ ngồi yên lắng nghe. Một lúc sau, giọng nói ấy lại vang lên ngoài sương mù. *Có,* nó nói. *Có.* Rồi: *Có.*
 
 "Lại ba tiếng," Oliver nói.
 
