@@ -1,233 +1,199 @@
 ---
-title: The Widest Shadow
+title: The Direction That Tells the Most
+form: 2
 ---
 
-::: riddle
-| I am flat, and I'm made by a lamp and a wall.
-| I am narrow or wide, and you've not changed at all.
-| So walk with the lamp till I'm widest, and then
-| you'll know what to write with the point of your pen.
+Seen from the gate, Margaret's longest flower bed had exactly one flower in it. Oliver had been sent to count the irises, because each of them needed a cupful of water. He looked over the gate, counted to one, and came back with a cup.
+
+Margaret took him by the shoulders and led him round to the path at the side. There were thirty-one. They had been planted in a single row that ran straight away from the gate, and the first one, being tall, had hidden all the others behind its back.
+
+![Figure 1. One row of irises, seen from two places. The bed is the same.](figs/01-en.svg)
+
+::: {.verse}
+**The View from the Gate**
+
+| He stood at the gate and he counted to one,
+|     And he said, "That was quick, and my counting is done."
+| But the bees in that bed made a noise like a crowd,
+|     And one single flower does not hum so loud.
+| So he walked round the side, by the pump and the pear,
+|     And the one became thirty and one, standing there.
+| They had not been hiding. They stood as they grew.
+|     It was only the boy who had chosen the view.
 :::
 
-::: sofar
-**The story so far.** Until Saturday Alice and Oliver live in Margaret's greenhouse on the far bank of the river. On Monday they laid out five seedlings as pebbles, with the average at the pump and two mown paths, one for *thick* and one for *tall*. The two things go together in eight parts of ten. But a number in the big notebook says something that Margaret knows to be wrong, and nobody has found a mistake in it.
+Alice was still thinking about the pumpkin leaves of the day before. They were a cloud of points too, and a cloud can be looked at from many sides. From which side do the points stand farthest apart? And must one walk all the way round to find out?
+
+## One number for each leaf
+
+Here are the five leaves again, centred. The two numbers say how much wider and how much longer than average each leaf is.
+
+| Leaf | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Width − 4 | −3 | −1 | 0 | 1 | 3 |
+| Length − 5 | −3 | −1 | 0 | 3 | 1 |
+
+Suppose that there is room for only one number on the label of each leaf. Oliver would write the width. Alice would write the length. Both have the variance $5$, so neither is better at telling the leaves apart.
+
+There are many more choices. Draw any line through the origin, and go from each point to the line at a right angle. The place where you arrive is the shadow of the point on the line. Its distance from the origin, with a plus on one side and a minus on the other, is the **score** of that leaf.
+
+![Figure 2. The shadows of the five leaves on three lines. On the slanting line they lie farthest apart.](figs/02-en.svg)
+
+To calculate a score, describe the line by an arrow $\mathbf w$ of length $1$. We met this shadow in Chapter 10: multiply each number of the leaf by the number of the arrow that belongs to it, and add. For the arrow $(0.6,\ 0.8)$, leaf 4 has the score $1\cdot0.6+3\cdot0.8=3$. So a score is a mixture of the features, like the size and the shape in the last tale, and the arrow holds the weights.
+
+Why must the length be $1$? An arrow twice as long would double every score, and the variance would be four times as large, though the leaves are no farther apart. With arrows of any length, the best one would always be a longer one. Length $1$ makes the contest fair.
+
+A direction in which the scores have the largest variance is the first **principal direction** of the cloud.
+
+## Turning the line
+
+Alice laid her ruler across the middle of the picture and turned it little by little. At each angle she calculated the variance of the five scores.
+
+![Figure 3. The variance of the scores when the line turns. The angle is counted from the axis of the width.](figs/03-en.svg)
+
+| Angle | 0° | 45° | 90° | 135° | 180° |
+|---|---:|---:|---:|---:|---:|
+| Variance | 5 | 9 | 5 | 1 | 5 |
+
+The best line stands at 45°, halfway between width and length. There the five shadows are spread as widely as they can be. At 135° they huddle together, as the irises did from the gate. The best line and the worst line are exactly a quarter turn apart, and that is suspicious.
+
+Turning a ruler is good enough for two features. An iris has four, and in a space with four dimensions there is no end to the ways in which one can turn. We need a better method than trying.
+
+## Arrows that will not turn
+
+It lies in the covariance matrix $S$. We can multiply an arrow by $S$, and usually the arrow that comes out points in another direction. The arrow $(1,\ 0)$ becomes $(5,\ 4)$. But two arrows keep their line:
+
+$$\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}9\\9\end{bmatrix}=9\begin{bmatrix}1\\1\end{bmatrix},\qquad\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-1\\1\end{bmatrix}.$$
+
+![Figure 4. The matrix S turns the first arrow. The other two only become longer or stay as they are.](figs/04-en.svg)
+
+An arrow that a matrix does not turn away from its line is an **eigenvector**, and the number by which it is stretched is the **eigenvalue**. We know them from Chapter 8. Here the first arrow lies at 45° and its eigenvalue is $9$. The second lies at 135° and its eigenvalue is $1$. These are the two lines that Alice found with her ruler, and the two variances.
+
+This is no accident. Take any other arrow of length $1$. To reach its tip, go a distance $c$ along the first eigenvector and then a distance $s$ along the second. The two are at a right angle, so Pythagoras says that $c^2+s^2=1$. The matrix stretches the first part by $9$ and the second by $1$, and the variance along the arrow comes out as
+
+$$9c^2+1s^2,\qquad\text{with}\qquad c^2+s^2=1.$$
+
+This is an average of $9$ and $1$, in which $c^2$ and $s^2$ say how much each of them counts. An average is never larger than the larger number. To reach $9$ you must put all the weight on it, and that means $c^2=1$: the arrow must lie along the first eigenvector itself. The axis of the width is halfway between the two, so $c^2=s^2=\tfrac12$, and the average is $5$, just as it should be.
+
+The argument needs only that the eigenvectors stand at right angles to each other and that there are enough of them. Chapter 12 promised both for every symmetric matrix, and a covariance matrix is always symmetric. With four features there are four eigenvectors. The one with the largest eigenvalue is the first principal direction, and nobody has to walk round anything.
+
+## What the second direction adds
+
+A second number on the label should tell something new. So we look for the best line among those at a right angle to the first one. By the same argument it is the eigenvector with the second largest eigenvalue. In our picture only one line is left, the one at 135°.
+
+![Figure 5. The five leaves on their new axes, drawn from their measurements.](figs/05-en.svg)
+
+Along the first direction, width and length get the same weight, so the first score measures the size of a leaf. Along the second, length counts for and width against, so the score measures the shape: slender leaves are above the line, broad ones below. In the last tale Alice invented size and shape because she felt like it. Now the cloud has chosen them. The variance is $9$ here and was $18$ there, because the weights $(1,\ 1)$ make an arrow that is $\sqrt2$ long, and that doubles each square.
+
+Width and length went together, with the covariance $4$. The two new scores have the covariance $0$. As far as straight trends go, the second number repeats nothing that the first has said.
+
+Has the new pair made more spread than there was? No. Before, the variances were $5+5=10$, and now they are $9+1=10$. The total measures how far the points lie from the middle, and for that it does not matter how the axes are turned. Only the shares are different.
+
+![Figure 6. The total variance stays the same. The new axes share it out less equally, and that is their use.](figs/06-en.svg)
+
+The first score alone holds $9/10$ of the total. This is its **explained variance**, 90 per cent. If you can live without the rest, you may leave the second number out. If you have many features, you can take directions one after another until the sum of the shares is large enough for your work.
+
+## One number for an iris
+
+Alice did the same with the five irises. Their matrix $S$ has four eigenvalues: $5.844$, $0.070$, $0.013$ and $0.001$. The first alone holds 98.6 per cent of the total, so one number for each flower tells nearly everything that the four measurements tell.
+
+![Figure 7. The five irises on their first principal direction, and the recipe for the score.](figs/07-en.svg)
+
+The weights are a recipe that one can read. The petal length has by far the largest part, and the sepal width hardly takes part at all. A flower with a large score has long petals, wide petals and long sepals. Flowers 1 and 2 are far to the left and the other three on the right, so the two groups of Margaret's garden can be seen on a single line.
+
+Another person, or another computer, may get the same recipe with every sign turned round. Then flowers 1 and 2 are on the right. That is not a mistake, since the arrow and its opposite lie on the same line.
+
+## When the widest view is the wrong one
+
+Oliver had learned his lesson about gates. When he was sent to look at the sweet peas, he went straight to the side of the bed and reported that they were red. They were red and white. There were two rows, and the red one stood in front. This time the gate was the place where one saw both.
+
+![Figure 8. Three clouds that make trouble. In the second, one width is 14 in place of 4.](figs/08-en.svg)
+
+| The cloud | What happens | What to do |
+|---|---|---|
+| A ring, equally wide all round | Every line has the same variance, so no direction is the first | Draw it, and do not trust the arrow |
+| One wrong number | The arrow runs after one point. It drops from 45° to about 11° | Look for points far from all others, and check them |
+| Two long rows | 91 per cent of the spread is along the bed, but the colours differ across it | Look at the small directions too |
+
+The second row is an old acquaintance: squares make a distant point heavy, as they did with the average in tale 14.1. The third row is the most important. The method finds what differs *much*. It cannot know what *matters* to you.
+
+The method also inherits the trouble with units. If the features have different units, first standardize the columns.
+
+## The road so far
+
+![Figure 9. How to find the principal directions. The last step is for the eyes.](figs/09-en.svg)
+
+Alice wrote this on the backs of seventeen plant labels, one line on each, with the first one for the title:
+
+::: {.verse}
+**How to Find the Way**
+
+| From every point go straight across
+|     Until you meet the line.
+| The place you reach is called the score,
+|     A number and a sign.
+|
+| Now ask which arrows S will stretch
+|     And will not turn aside.
+| The one it stretches most of all
+|     Has scores that lie most wide.
+|
+| The next one stands across the first
+|     And tells you something new.
+| Add up the stretches, if you like:
+|     They make the spread you knew.
+|
+| But if a pen has slipped, or if
+|     The thing you seek is small,
+| The widest view in all the world
+|     May miss it after all.
 :::
 
-The label was made of zinc and had the size of a thumb. One scratched it with a nail, and there was room for a minus and one figure.
-
-"A hundred and twenty," Margaret told the box in which they lay. "One for each pot."
-
-The pots stood in a long row at the glass, from the stove to the door, with a seedling in each of them. The nights were getting cold. The small ones had to go to the stove and the strong ones to the door, where it was draughty, and all the others in between, in order. So each needed a number that said how much of a plant it was. In Margaret's book there were two numbers for each, how thick and how tall.
-
-"Which one do I scratch in?" she asked Oliver's boots. It was not quite Oliver, but it was no longer a teapot.
-
-"How thick it is," said Oliver.
-
-"How tall," said Alice.
-
-What would you put on the label? You may have one number for each plant, and it is the only thing that anybody will read.
-
-"What if they were all equally thick?" said Alice. "Then you'd write the same number a hundred and twenty times. You could save the nail."
-
-"So we take the one in which they *differ* most," said Oliver. "That's the one that tells you something!" He turned the pages back to Monday. *Thick* had 5 and *tall* had 5. It was a draw. He looked at the two fives for a while. "But who says that it has to be thick or tall?" he said. "On the lawn there's a whole lot of room in *between*!"
-
-![Figure 1. A hundred and twenty pots between the stove and the door, and a label with room for one number.](figs/1-label.svg)
-
-## Eighteen times round
-
-He took the longest bean pole out to the lawn. If the pole lay along the one path, each pebble could walk straight across to it, by the shortest way, and the place where it arrived said how thick it was. If the pole lay along the other path, the place said how tall. But a pole can lie as it likes. If it lies slantwise, the place says a bit of both. He only had to turn the pole until the pebbles arrived as far apart as possible.
-
-The five pebbles still lay where they had left them. There were six.
-
-"Is there one more?" he called.
-
-Margaret was cutting the hedge on the river side. Her shears went *clip, clip, clip* and had a rest, and *clip, clip, clip*.
-
-"There's usually one more than you think," she told the hedge. "I keep time with the piano over there. It's company. One day last month the left hand was a little slow."
-
-Oliver did not ask about the piano. He was counting steps. The new one lay far out and all by itself. Ten fingers thick, and nought tall.
-
-"That's a root," he told Alice, who had come out with the string. "It hasn't come up yet."
-
-Alice was going to say something, but then the professor needed somebody to help him out of the deck chair.
-
-Six are not five, so Oliver did the average again, as one should. It came to 5 thick and a little over 4 tall. There he stuck the rake into the lawn, a step and a bit from the pump, and against the rake he laid the pole. Six pebbles walked to it. He counted how far from the rake each one arrived, squared it and added. Then he turned the pole by ten degrees and did it all again. Along the path for *thick* the sum was 50, and along the path for *tall* it was 41. He did it eighteen times, and the grass round the rake was quite flat. The largest sum was 56. For that the pole pointed thirty degrees to the right of the river path, to where things are thick and *short*.
-
-"Fat and low," said Oliver. "That's what counts with irises. Who'd have thought it?"
-
-![Figure 2. Oliver's pole in its best place. Six pebbles walk straight across to it, and what he writes down is how far from the rake they arrive.](figs/2-pole.svg)
-
-Now he had a rule for all of them. One took most of what a plant was thicker than the average, and took away half of what it was taller. The five from Monday got −2, −2, −1, −2 and 1, and the sixth got a 6. Then he sat down in front of the hundred and twenty pots, with the nail. He measured each of them twice. He forgot to have lunch. When he scratched the last minus, Margaret was lighting the lamp.
-
-## Which one is the six?
-
-Margaret took the pots by their labels and put them in a row. She did not look at the plants. She trusted the labels, because he had been so careful.
-
-"Minus one," she read. "Minus two. Minus two. Minus one. Minus one." She took off her spectacles, cleaned them, and read on. More than half of them were −1 or −2. "They all say the same thing, near enough."
-
-Then she put her nose to the plants. At the stove stood number 1, the one that fits into an egg cup. Beside it, pot against pot, stood number 4, the tallest of the five. Both of them had −2.
-
-![Figure 3. Two neighbours at the stove with the same label.](figs/3-labels.svg)
-
-"And there's one here for the door, a strong one," she said. "Number six, with a 6. I haven't got a number six."
-
-"It's on the lawn," said Oliver. "It hasn't come up yet."
-
-They took the lamp and went out. The grass was wet. Pebbles 1 to 5 lay in their places. Where the sixth had been there was nothing, and from there a thin silver line ran over the lawn, quite straight, towards the lettuce.
-
-"Oh," said Alice.
-
-"That's no root," said Margaret. "That's the one who *eats* them."
-
-Nobody laughed, though the professor had to look at the moon for a moment. A snail sits still the whole day if the sun shines. In the evening it walks. It had pulled the pole over to its own side. For five of them that pole was nearly the worst that one could find. And after that he had done everything right, a hundred and twenty times.
-
-Oliver put the nail into his pocket. He did not say anything at all.
-
-## The sheet
-
-"I'll do it again," he said after a time. "Without him. Eighteen times." He looked at the dark lawn. "I can't even see the pebbles."
-
-So Alice stuck a bean stick into the grass beside each pebble. They could at least find them then. She was at the fifth when Margaret came across the lawn with the lamp to say that there was soup.
-
-It had been washing day. Behind the pump, on the line, a bed sheet still hung, and on the sheet stood five long shadows. As Margaret walked, they moved. They drew together, like the fingers of a hand that shuts, and then they opened again.
-
-"Go on walking," she said. "Please. Go round! Oliver, *look*. It's your pole!"
-
-"It's a sheet."
-
-"It's *both*! You made them walk across to the pole, one after the other. The light does that for all five at once. Each stick goes straight across to the sheet, and there it is. And the shadows are as far apart as your places were!"
-
-They took the sheet off the line. Alice held one end and Oliver the other, on one side of the lawn, and Margaret stood with the lamp on the other side, as far off as the garden let her. "Always straight across from us," said Alice. "The sheet must look the lamp in the face." And then all three walked slowly round the pump, sideways, like people who carry a wardrobe through a dark house. The professor walked behind them with the soup.
-
-What do you think? Where will the shadows be closest together, and how far must one walk from there until they are widest?
-
-At one place there were only three shadows. The first three sticks stood one behind the other, and one shadow did for all. The other two stood close to it, one on each side.
-
-"There they have hardly anything to say," said Oliver. "And that's not far from where I had my pole."
-
-They walked on. The shadows went apart, and further apart, and then they began to draw together again. "Back!" called Alice. "A bit more. *There*."
-
-The sheet now ran slantwise over the lawn, exactly between the two paths, from the field where one is thin and short to the field where one is thick and tall. At one end stood the shadow of number 1. At the other end stood number 4 and number 5, one in front of the other.
-
-"Small ones that side and big ones this side," said Oliver slowly. "It's the *size*. Not thick and not tall. Just how much of a plant there is." He paced out the grass between the two places where they had stood. "That's a quarter turn. From the narrowest to the widest, it's a quarter turn to the hair."
-
-![Figure 4. The lawn from above, twice. On the left the lamp looks along the row, and the shadows huddle together. On the right the sheet has gone on by a quarter turn, and they are as wide as they can be. What the numbers 1 and 9 measure is told in the secret.](figs/4-sheet.svg)
-
-"One calls it the first **principal direction**," said the professor, and handed him the soup. "And the place where a plant has its shadow, counted from the middle, is its **score**. That is what goes on your label."
-
-By the light of the lamp Oliver turned five labels over. Zinc has two sides, but no more than two. He scratched in −4, −1, 0, 3 and 3.
-
-"And the others?" asked Alice.
-
-"Tomorrow," said Oliver. "All of them." He weighed the box in his hand. "There's just this one side left."
+From which side do the points stand farthest apart? Along the arrow that $S$ stretches most, and one need not walk round to find it. But one must first make $S$, by multiplying the whole table by its own copy. Margaret has a thousand flowers. Can we get the directions out of the table itself?
 
 ## The mathematical secret
 
-Take a centred table $X_c$ and an arrow $\mathbf w$ of length 1. The shadow of a row on the line of $\mathbf w$ is its dot product with $\mathbf w$, the **score**. All the scores together are $X_c\mathbf w$. They add up to 0, and their variance is
+> Let $Z$ be a centred data matrix with $n\ge2$ rows and $d$ columns, and $S=\frac1{n-1}Z^{\mathsf T}Z$.
+>
+> **Scores along a unit vector $\mathbf w$:** $Z\mathbf w$. Their average is $0$ and their variance is $\mathbf w^{\mathsf T}S\mathbf w$.
+>
+> **Eigenvectors:** since $S$ is symmetric, there are unit vectors $\mathbf w_1,\dots,\mathbf w_d$ at right angles to each other with $S\mathbf w_k=\lambda_k\mathbf w_k$ and $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_d\ge0$.
+>
+> **Principal directions:** the largest variance along any unit vector is $\lambda_1$, along $\mathbf w_1$. Among the unit vectors at right angles to $\mathbf w_1,\dots,\mathbf w_{k-1}$, the largest is $\lambda_k$, along $\mathbf w_k$.
+>
+> **Shares:** $\lambda_1+\dots+\lambda_d$ is the total variance. If it is not $0$, direction $k$ explains the share $\lambda_k/(\lambda_1+\dots+\lambda_d)$. Scores along different $\mathbf w_k$ have covariance $0$.
 
-$$\frac{\lVert X_c\mathbf w\rVert^2}{N-1}=\mathbf w^{\mathsf T}S\,\mathbf w.$$
+The letter $\lambda$, a Greek l, is called lambda. The sign $\lambda_1\ge\lambda_2$ says that the first is larger than the second or equal to it. If two eigenvalues are equal, as for the ring, their two directions are not fixed, and any pair at a right angle in the same plane will do. For the leaves, $\mathbf w_1=(1,\ 1)/\sqrt2$, because the arrow $(1,\ 1)$ has length $\sqrt2$ and we need length $1$.
 
-So the covariance matrix $S$ from yesterday knows the width of the shadow in *each* direction. If the sheet stands at the angle $\theta$ to the path for *thick*, then $\mathbf w=(\cos\theta,\sin\theta)$, and the five seedlings give
+Why is the covariance of two scores $0$? It is $\mathbf w_1^{\mathsf T}S\mathbf w_2=\lambda_2\,\mathbf w_1^{\mathsf T}\mathbf w_2$, and the last product is $0$ because the arrows are at a right angle.
 
-$$\mathbf w^{\mathsf T}\begin{pmatrix}5&4\\4&5\end{pmatrix}\mathbf w=5+4\sin2\theta.$$
+## Alice's notebook
 
-This is 5 along both paths. It is largest at 45°, where it is 9, and smallest at 135°, where it is 1.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Score | The shadow of a point on a line | Give each object one number |
+| First principal direction | The path beside the bed, with all flowers in view | See the points as far apart as possible |
+| Eigenvector of $S$ | An arrow that is stretched but not turned | Find the direction without trying them all |
+| Second direction | Slender leaves above, broad ones below | Add what the first number does not say |
+| Share of the variance | Two bars of the same length | Decide how many numbers to keep |
+| A warning | Red flowers that hide the white ones | Remember that large is not the same as important |
 
-![Figure 5. The width of the shadow all the way round. In each direction the curve is as far from the pump as the variance is large. It has the shape of a peanut, and the two marked lines cross at a right angle.](figs/5-peanut.svg)
+## Think about it
 
-Must one try them all, then? No. Look at what $S$ does to the two best-known arrows of the night:
+1. In another garden the leaves have $S=\begin{bmatrix}3&0\\0&7\end{bmatrix}$, with the width first. Which one number would you put on the label, and what share does it hold?
+2. A new pumpkin leaf is $6$ centimetres wide and $9$ centimetres long. Use the old averages $4$ and $5$, and find its two scores. Is it large? Is it slender?
+3. All the points of a cloud lie on one slanting line. What are the eigenvalues when there are two features?
 
-$$S\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}9\\9\end{pmatrix}=9\begin{pmatrix}1\\1\end{pmatrix}\qquad S\begin{pmatrix}-1\\1\end{pmatrix}=\begin{pmatrix}-1\\1\end{pmatrix}$$
-
-They are the arrows that do not turn, the **eigenvectors** of $S$, and the variances are their eigenvalues. This holds for every table. $S$ is its own mirror, and we know from Chapter 12 that such a matrix has a full set of eigenvectors at right angles to each other. Sort them by their eigenvalues, $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_d$. Along $\mathbf w_1$ the variance is the largest that there is, and it is $\lambda_1$. Among all directions at a right angle to $\mathbf w_1$, the largest is $\lambda_2$ along $\mathbf w_2$, and so on.
-
-- **Nothing gets lost, it is only shared out differently.** $9+1$ is the same as $5+5$. The first direction holds $9/10$ of all the variance, so one number on the label tells 90 per cent. This is its **explained variance** as a share.
-- **The new numbers do not repeat each other.** The scores on $\mathbf w_1$ and on $\mathbf w_2$ have covariance 0. *Thick* and *tall* had 4.
-- **The arrow has no front.** With $-\mathbf w_1$ each score gets the other sign, and that is just as right. If two programs disagree about the signs, nobody has made a mistake.
-
-::: verse
-| If only one number will go on the tin,
-| then ask where they differ, and scratch that one in.
-| Go round with the lamp till the shadows stand wide.
-| A quarter turn on they all huddle and hide.
-| But look at your pebbles before you begin:
-| one snail, far out, and the whole line will spin.
+::: {.answers}
+**Answers.** 1. The length. The matrix stretches $(1,\ 0)$ by $3$ and $(0,\ 1)$ by $7$, so the axes themselves are the principal directions. The share is $7/10$. 2. The differences are $2$ and $4$. The first score is $(2+4)/\sqrt2\approx4.24$ and the second is $(4-2)/\sqrt2\approx1.41$. It is larger than all five leaves, and a little slender. 3. The second is $0$, because there is no spread across the line. The first is the total variance.
 :::
 
-::: {.play #widest-shadow}
-![Five sticks and their shadows on a sheet](figs/play-still.svg)
+## History notes
 
-**The widest shadow.** Turn the sheet with the slider, and find the place where the shadows are widest and the place where they huddle. How far is it from the one to the other? Which numbers would go on the labels? Then let the snail in and look for the widest place again. On paper, draw the five pebbles on squared paper, cut a strip with a straight edge, lay it across the middle, and mark on it where each pebble arrives.
-:::
+**The mule called Dynamite.** Harold Hotelling gave this method its name in 1933, in a paper about many measurements that hang together. In it he wrote: "This we shall call the method of principal components." He nearly did not come to it. In the First World War the army decided that he was best suited to look after mules. One of them, a mule called Dynamite, kicked him and broke his leg, so he was not sent on active service, and in February 1919 he left the army. His method looks for the side from which a cloud of measurements is best seen.
 
-## Try it at home: a potato in the lamplight
+*Source: "Harold Hotelling", MacTutor History of Mathematics Archive; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter P.*
 
-Cut a potato in half and stick five or six toothpicks into the flat side, upright and in a slanting row, but not too tidy. Put a lamp at the far end of the room and hold a sheet of paper behind the potato. Now turn the potato slowly. Mark on the paper where the shadows stand when they are widest and when they are narrowest. Then stick one more toothpick in right at the edge, and see what it does to the rest.
+**When some numbers are wrong.** A few slips of the pen can turn the principal directions round. In 2009 Emmanuel Candès, Xiaodong Li, Yi Ma and John Wright asked whether a table can be repaired when some of its entries are badly wrong and nobody knows which. They proved that, under suitable conditions, one can split it exactly into two tables: one that needs only a few directions, and one that is $0$ nearly everywhere and holds the errors. One of their examples is a film from a camera that watches a place. The background goes into the first table, and what moves in front of it goes into the second.
 
-## Puzzles
-
-1. In another garden the covariance matrix of *thick* and *tall* is $\begin{pmatrix}3&0\\0&7\end{pmatrix}$. What goes on the label there, and what share of the variance does it hold?
-2. Alice and Oliver were tired and held the sheet not quite right, along $(3,4)$ and not along $(1,1)$. How wide was the shadow then? Was it bad?
-3. Somebody takes the arrow $(-1,-1)/\sqrt2$ for the first direction. What is on the five labels now, and what must Margaret know before she puts the pots in a row?
-
-::: answers
-**1.** The height. The matrix has its eigenvectors along the two paths, and the larger number is 7. The share is $7/10$. **2.** With $\mathbf w=(3,4)/5$ it is $(5\cdot9+2\cdot4\cdot12+5\cdot16)/25=8.84$. The most is 9, so nearly nothing was lost. Close to the top the curve is flat. **3.** 4, 1, 0, −3 and −3. It is the same row the other way round, and she must know which end is the stove.
-:::
-
-## Where the story is not quite true
-
-A lamp at the end of a garden sends its light out like a fan, so the shadows on a real sheet stand a little further apart than the sticks. Only from very far away do the rays run side by side. Oliver was also unlucky. With a hundred and twenty pebbles one snail would have pulled much less. But it would still have pulled, because distances are squared. And one must not throw out a point only because it is in the way. Oliver's sixth was no seedling, and they had seen where it went. Sometimes the odd one is the discovery.
-
-## On the landing
-
-They could see the landing from the greenhouse step, where they ate the soup. Behind them Margaret put the lamp on the table and opened the notebook.
-
-"Do you light that every night?" asked Oliver.
-
-"I have to see what I'm writing."
-
-"For *thirty years*?" He put down his spoon. "There's somebody in the observatory who's got you in his book! He's called Henry. A small light, every night, and he can't find out what it is. He only knows that it isn't in the sky."
-
-"No," said Margaret. "It's on the table."
-
-She found the snail in the lettuce, where she had expected it. She did not throw it over the wall. Oliver went and fetched one label from the box, the one with the 6, and stuck it into the earth beside it. "It's the only one that's right," he said.
-
-Alice had the notebook on her knees again. "The lawn has two directions," she said. "One can walk round it with a sheet. But the irises have *four* numbers. Which way do I walk with four?"
-
-The professor moved the lamp a little and pushed a heap of old paper aside. On top lay a sheet full of small squares, a hundred of them, and some were black. Under it lay another one, and another, and another.
-
-"What are those?" asked Alice.
-
-"Oh, that," said Margaret. "That's only the cat."
-
-"But there are *four*. We only ever got two!"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The mule called Dynamite**
-
-Harold Hotelling was born in 1895 in Fulda, Minnesota, where his father sold hay. Then came the automobile, and nobody wanted hay any more. The son studied to be a journalist. In the First World War the army gave him mules to look after. One of them, called Dynamite, kicked him and broke his leg, and so he was not sent to France with his division. A teacher, E. T. Bell, talked him into mathematics. In 1933 Hotelling wrote a paper on how to make a few new numbers out of many that hang together. In it he says: "This we shall call the method of principal components."
-
-*Source: "Harold Hotelling", MacTutor History of Mathematics Archive, and J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter P.*
-:::
-
-::: card
-**At work today · Taking out the snail**
-
-A few wrong numbers can turn the principal directions round. In 2009 four researchers, Candès, Li, Ma and Wright, asked if one can find the directions all the same, even if a part of the entries in the table is spoilt and nobody knows which. They showed that one often can. The table is split into two. One part needs only few directions, and the other part is nearly everywhere 0. They tried it on the film of a camera that watches a place. The background, which stays the same, went into the first part. What moved in front of it went into the second.
-
-*Source: E. J. Candès, X. Li, Y. Ma and J. Wright, paper on principal components with spoilt entries, arXiv 0912.3599, 2009.*
-:::
-
-::: links
-**Next tale:** 14.4, *Four Evenings of a Cat*, where a table of numbers turns out to be a gate, and the cat has two half tails.
-
-**Look back:** 14.2, *Four Corners of a Lawn*, where the numbers 5, 4 and 5 come from. And 10.4, *The Shadow of the Tower*, where a shadow was the nearest that one could get.
-
-**A postcard from the station P7** (Mathematical Statistics): *"Dear Oliver, the judges have struck your snail off the list. The snail has asked for a new trial. It says that it was there first. Edmund & Sons, Branch for Second Opinions."*
-
-**In the Math3 Handbook:** A1, section 14.3, theorem `thm:pca-variance`, definitions `def:principal-direction` and `def:explained-variance`. The five seedlings are in `ex:pca-five-directions`.
-:::
+*Source: E. J. Candès, X. Li, Y. Ma and J. Wright, "Robust Principal Component Analysis?", arXiv 0912.3599, 2009.*
