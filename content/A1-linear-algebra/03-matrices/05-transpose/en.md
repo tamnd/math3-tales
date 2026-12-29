@@ -184,7 +184,7 @@ It was eleven o'clock when somebody knocked. Thomas was out of breath, and under
 | that the one at the front is the last one behind.
 :::
 
-*Dear Oliver,* said the note on it. *I was cross for half an hour. Thomas can tell you. Then I remembered that she did not trust her own drawings, and wrote down the numbers as well. Here they all are. There are a hundred and forty-four. Delia.*
+*Dear Oliver,* said the note on it. *I was cross for half an hour. Thomas can tell you. Then I remembered that my great-grandmother's sister did not trust her own drawings, and wrote down the numbers as well. Here they all are. There are a hundred and forty-four. Delia.*
 
 ## Two cards from the professor's drawer
 

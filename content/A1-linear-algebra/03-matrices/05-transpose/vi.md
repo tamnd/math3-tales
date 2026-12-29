@@ -184,7 +184,7 @@ Mười một giờ đêm có tiếng gõ cửa. Bác Thomas thở không ra hơ
 | Ai vừa đứng cuối nay là đứng đầu.
 :::
 
-*Oliver thân mến,* mẩu giấy kèm theo viết. *Bà giận mất nửa tiếng. Bác Thomas làm chứng. Rồi bà nhớ ra rằng cô ấy cũng chẳng tin bản vẽ của mình, nên đã ghi lại cả các con số. Chúng ở đây hết. Có một trăm bốn mươi tư số. Delia.*
+*Oliver thân mến,* mẩu giấy kèm theo viết. *Bà giận mất nửa tiếng. Bác Thomas làm chứng. Rồi bà nhớ ra rằng em gái cụ cố bà cũng chẳng tin bản vẽ của mình, nên đã ghi lại cả các con số. Chúng ở đây hết. Có một trăm bốn mươi tư số. Delia.*
 
 ## Hai tấm thẻ trong ngăn kéo của giáo sư
 
