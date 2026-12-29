@@ -50,7 +50,7 @@ def person(who, x, y, s=1.0, look=1, arm=None):
     C = dict(oliver=dict(h=118, coat='#2f6f8f', hair='#8a5a2b', legs='#4a4a55'), alice=dict(h=104, coat='#d9a41c', hair='#2f2320', legs='#7a4a2b'),
              abel=dict(h=146, coat='#6b5b8c', hair='#e9e6de', legs='#3b3a36'), bernard=dict(h=134, coat='#7a3b2e', hair='#dcdcdc', legs='#3b3a36'),
              nell=dict(h=136, coat='#2f6b5e', hair='#a8492e', legs='#3b3a36'), sorrel=dict(h=120, coat='#26365e', hair='#26211f', legs='#3b3a36'),
-             edmund=dict(h=130, coat='#4a5560', hair='#7b4b2a', legs='#4a4a55'))[who]
+             edmund=dict(h=130, coat='#4a5560', hair='#7b4b2a', legs='#4a4a55'), dealer=dict(h=132, coat='#8a7a55', hair='#5a4632', legs='#5a4632'))[who]
     skin = '#b98058' if who == 'sorrel' else SKIN
     h, k = C['h'], C['coat']; top = -h; hy = top+17; sh = top+36; hip = -h*.34 if who in ('oliver', 'alice') else -h*.14
     g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
@@ -78,6 +78,11 @@ def person(who, x, y, s=1.0, look=1, arm=None):
         g += f'<path d="M0 {sh+12:.1f} L12 {sh+12:.1f} L15 {hip-1:.1f} L-4 {hip-1:.1f} Z" fill="#f3ecd9"/>'
         g += f'<path d="M-15 {hy+7:.1f} C-21 {hy-2:.1f} -18 {hy-11:.1f} -11 {hy-12:.1f} C-9 {hy-5:.1f} -10 {hy+2:.1f} -15 {hy+7:.1f} Z" fill="{C["hair"]}"/>'
         g += f'<path d="M7 {hy+4:.1f} C2 {hy+3:.1f} -2 {hy+7:.1f} -5 {hy+12:.1f} C1 {hy+12:.1f} 5 {hy+9:.1f} 8 {hy+7:.1f} C11 {hy+9:.1f} 16 {hy+12:.1f} 20 {hy+11:.1f} C18 {hy+6:.1f} 13 {hy+3:.1f} 7 {hy+4:.1f} Z" fill="{C["hair"]}"/>'
+    if who == 'dealer':  # the man with the suitcases: a waistcoat, a hat and a thin moustache
+        g += f'<path d="M0 {sh-2:.1f} L11 {sh-2:.1f} L14 {hip-14:.1f} L-4 {hip-14:.1f} Z" fill="#9b2f3f"/>'+''.join(f'<circle cx="6" cy="{sh+d:.1f}" r="1.8" fill="{GOLD}"/>' for d in (10, 24, 38))
+        g += f'<path d="M-15 {hy+4:.1f} C-19 {hy-3:.1f} -16 {hy-9:.1f} -9 {hy-10:.1f} C-8 {hy-4:.1f} -10 {hy+1:.1f} -15 {hy+4:.1f} Z" fill="{C["hair"]}"/>'
+        g += f'<path d="M-13 {hy-8:.1f} L-10 {hy-27:.1f} C-4 {hy-31:.1f} 8 {hy-31:.1f} 12 {hy-26:.1f} L13 {hy-8:.1f} Z" fill="{C["hair"]}"/><path d="M-13 {hy-12:.1f} L13 {hy-12:.1f}" stroke="{GOLD}" stroke-width="4"/><path d="M-23 {hy-8:.1f} L23 {hy-8:.1f}" stroke="{C["hair"]}" stroke-width="4.5" stroke-linecap="round"/>'
+        g += f'<path d="M0 {hy+8:.1f} C3 {hy+3:.1f} 6 {hy+4:.1f} 8 {hy+6:.1f} C10 {hy+4:.1f} 14 {hy+3:.1f} 18 {hy+7:.1f}" fill="none" stroke="{C["hair"]}" stroke-width="2.6" stroke-linecap="round"/>'
     if who == 'abel': g += f'<path d="M-15 {hy+6:.1f} C-26 {hy+2:.1f} -24 {hy-12:.1f} -15 {hy-12:.1f} C-10 {hy-22:.1f} 4 {hy-20:.1f} 6 {hy-14:.1f} C0 {hy-10:.1f} -8 {hy-8:.1f} -15 {hy+6:.1f} Z" fill="{C["hair"]}" stroke="#bdb8aa"/><path d="M2 {hy+7:.1f} q6 -4 12 1 q-6 3 -12 -1" fill="{C["hair"]}" stroke="#bdb8aa"/>'
     if who == 'bernard': g += f'<path d="M-13 {hy+4:.1f} C-12 {hy+22:.1f} -4 {hy+42:.1f} 4 {hy+44:.1f} C12 {hy+38:.1f} 16 {hy+18:.1f} 14 {hy+5:.1f} C8 {hy+9:.1f} -6 {hy+10:.1f} -13 {hy+4:.1f} Z" fill="{C["hair"]}" stroke="#b5b5b5"/>'
     g += f'<circle cx="4" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/>'
