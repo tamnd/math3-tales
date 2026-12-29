@@ -247,7 +247,7 @@ Nếu đẩy cho cỗ bài trượt đi, nó thành nghiêng, nhưng vẫn chi�
 
 **Bưu thiếp từ ga F1** (Vương quốc Vì Sao): *"Oliver thân mến, chúng tôi có một cái kệ dành cho những câu bắt đầu bằng chữ Mọi. Phần lớn quay về với một chữ bị gạch. Câu của cậu có nhiều bạn lắm. Edmund & Sons, chi nhánh Ngã Tư."*
 
-**Bưu thiếp từ ga A2** (Những chiều không nhìn thấy): *"Alice thân mến, cái tên ở trang cuối đang đợi cô ở đây. Nó đi kèm một bộ cầu thang nhỏ, và không hai căn phòng nào có bộ giống nhau. Edmund & Sons, chi nhánh Gác Mái."*
+**Bưu thiếp từ ga A2** (Những chiều không gian vô hình): *"Alice thân mến, cái tên ở trang cuối đang đợi cô ở đây. Nó đi kèm một bộ cầu thang nhỏ, và không hai căn phòng nào có bộ giống nhau. Edmund & Sons, chi nhánh Gác Mái."*
 
 **Trong Math3 Handbook:** A1, mục 8.5, định nghĩa `def:algebraic-multiplicity` và `def:geometric-multiplicity`, định lý `thm:multiplicity-bound` và nhận xét `rem:eig-jordan`.
 :::

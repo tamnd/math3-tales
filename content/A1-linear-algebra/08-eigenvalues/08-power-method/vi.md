@@ -250,7 +250,7 @@ Năm 1929, Hilda Geiringer và Richard von Mises mô tả phương pháp này tr
 
 **Bưu thiếp từ ga S19** (Bánh xe thủy triều): *"Alice thân mến, cái bánh xe của chúng tôi lên xuống theo biển, và trong nó chẳng có gì nhỏ đi bao giờ. Vì thế chúng tôi không bao giờ biết ai thắng. Chúng tôi thích thế. Edmund & Sons, chi nhánh Bờ Biển."*
 
-**Bưu thiếp từ ga P1** (Vương quốc của may rủi): *"Oliver thân mến, ông khách xách va li là khách quen của chúng tôi. Ông ấy không biết đêm nay ngủ ở đâu. Chúng tôi thì biết, tính trung bình. Edmund & Sons, chi nhánh Đồng Xu."*
+**Bưu thiếp từ ga P1** (Vương quốc May Rủi): *"Oliver thân mến, ông khách xách va li là khách quen của chúng tôi. Ông ấy không biết đêm nay ngủ ở đâu. Chúng tôi thì biết, tính trung bình. Edmund & Sons, chi nhánh Đồng Xu."*
 
 **Trong Math3 Handbook:** A1, mục 8.8, định nghĩa `def:eig-rayleigh`, thuật toán `alg:power-method` và mệnh đề `prop:power-method`.
 :::

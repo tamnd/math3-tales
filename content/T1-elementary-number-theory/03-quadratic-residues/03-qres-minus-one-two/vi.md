@@ -208,7 +208,7 @@ Lấy 2 nhân với chính nó mấy lần rồi bớt một: với 2, 3, 5 và 
 
 **Quay lại:** T1 2.4, *Những mặt số không có vũ công ấy*, ở đó Oliver cũng thử bảy lượt liền một việc không thể thành.
 
-**Bưu thiếp từ ga T3** (Lý thuyết số giải tích): *"Oliver thân mến, tối nào văn phòng chúng tôi cũng đếm hai đội. Đội số ba dẫn trước, như mọi khi. Chúng tôi không nói cho đội kia biết. Edmund & Sons, chi nhánh Điều Tra."*
+**Bưu thiếp từ ga T3** (Số học giải tích): *"Oliver thân mến, tối nào văn phòng chúng tôi cũng đếm hai đội. Đội số ba dẫn trước, như mọi khi. Chúng tôi không nói cho đội kia biết. Edmund & Sons, chi nhánh Điều Tra."*
 
 **Bưu thiếp từ ga F12** (Lịch sử toán học): *"Alice thân mến, chúng tôi có một căn phòng cho mọi thứ có trên bản đồ mà ngoài đời không phải thế. Đó là phòng lớn nhất. Dùng xong thì cháu mang tấm của cháu đến nhé. Edmund & Sons, chi nhánh Kho Lưu Trữ Cũ."*
 
