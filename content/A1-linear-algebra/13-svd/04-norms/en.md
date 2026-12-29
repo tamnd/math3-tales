@@ -172,7 +172,7 @@ He did not go on. Another drop fell.
 
 Nobody took a step back, but nobody was leaning on the gate any more, either.
 
-"Perhaps it's already the other side," said Alice. "It's a hundred metres to the garden wall. If my paces are short, we're there. If they're long, then behind this door there's the middle of the river."
+"Perhaps it's already the other side," said Alice. "It's a hundred metres to the garden wall. If my paces are long, we're there. If they're short, then behind this door there's the middle of the river."
 
 The keeper shut the book, so that no more would fall into it. Then the keeper picked up the lantern, walked past them to the gate, turned round, and sat down on the floor, back against the door, just where the two lines cross.
 
