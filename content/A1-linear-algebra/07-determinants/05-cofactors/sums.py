@@ -1,69 +1,52 @@
-"""The numbers of A1 7.5: the barn with its lease, 24 cupboards, and the table of the hill with ten rows."""
-from fractions import Fraction as F
+"""The numbers of A1 7.5."""
 from math import factorial
+
+TOWER = [[2, 0, 1], [3, 4, 0], [1, 2, 5]]
+CASTLE = [[2, 0, 1, 0], [3, 4, 0, 0], [1, 2, 5, 0], [7, 8, 9, 3]]
+
+
+def rest(m, i, j):
+    """The matrix without row i and column j, counted from 0."""
+    return [[*r[:j], *r[j + 1:]] for k, r in enumerate(m) if k != i]
+
+
+def det(m):
+    return m[0][0] if len(m) == 1 else sum((-1) ** j * a * det(rest(m, 0, j)) for j, a in enumerate(m[0]))
 
 
 def minor(m, i, j):
-    """The table without row i and column j."""
-    return [[x for t, x in enumerate(r) if t != j] for s, r in enumerate(m) if s != i]
+    return det(rest(m, i, j))
 
 
-def doors(m, row=0):
-    """The determinant by the doors along one row."""
-    if not m:
-        return 1
-    return sum((-1)**(row+j)*x*doors(minor(m, row, j)) for j, x in enumerate(m[row]) if x)
+def parts(m, row=None, col=None, signs=True):
+    """The summands of the expansion along one row or one column."""
+    cells = [(row, k) if col is None else (k, col) for k in range(len(m))]
+    return [((-1) ** (i + j) if signs else 1) * m[i][j] * minor(m, i, j) for i, j in cells]
 
 
-def pulls(m):
-    """The determinant by elimination, and how many multiplications and divisions it takes."""
-    m, d, n, ops = [[F(x) for x in r] for r in m], F(1), len(m), 0
-    for k in range(n):
-        p = next((i for i in range(k, n) if m[i][k]), None)
-        if p is None:
-            return F(0), ops
-        if p != k:
-            m[k], m[p], d = m[p], m[k], -d
-        d *= m[k][k]
-        for i in range(k+1, n):
-            c = m[i][k]/m[k][k]
-            m[i] = [x-c*y for x, y in zip(m[i], m[k], strict=True)]
-            ops += n-k
-    return d, ops+n-1
+def work(n):
+    """The multiplications of the complete method, the last one by one step included."""
+    return 0 if n == 0 else n * work(n - 1) + n
 
 
-# ---- the barn with its lease: years, east, north, up
-lease = [[0, 2, 1, 1], [0, 2, 3, 1], [0, 2, 2, 4], [5, 3, 1, 2]]
-barn = [[2, 1, 1], [2, 3, 1], [2, 2, 4]]
-assert minor(lease, 3, 0) == barn and doors(barn) == 12 and (-1)**(3+0) == -1
-assert doors(lease) == pulls(lease)[0] == -60 == -5*12
-assert all(doors(lease, r) == -60 for r in range(4))
-# three exchanges bring the last row to the top
-top = [lease[3], lease[0], lease[1], lease[2]]
-assert doors(top) == 60
-assert 4*3*2*1 == factorial(4) == 24
-
-# ---- the table of the hill
-hill = [[-5, -4, 1, -2, -1, 2, -4, 1, -1, -1], [4, 5, 2, -2, -1, -3, 3, -2, 4, -2], [5, 5, 3, -3, -1, -4, 3, -2, 5, -3],
-        [-4, -6, -2, 4, 3, 4, 1, -1, -5, 4], [3, 2, 1, -2, -1, -3, -2, 1, 1, -3], [-2, -6, -2, 2, 2, 2, -4, 3, -4, 1],
-        [2, -2, 1, 3, 3, -1, 3, -3, -2, -1], [-2, 1, 1, -1, -1, 2, 3, -1, 4, 2], [1, -2, -2, 1, 3, 1, 2, -1, -2, 4],
-        [-5, -4, -3, 4, 2, 5, 2, F(-3, 2), -5, 6]]
-assert all(x for r in hill for x in r) and sum(len(r) for r in hill) == 100
-assert pulls(hill) == (-3, 339)
-assert factorial(10) == 3628800 == 42*24*3600
-
-# ---- the table of the experiment: each row and each column gives 42
-small = [[2, 0, 1], [3, 4, 0], [1, 2, 5]]
-side = [list(c) for c in zip(*small, strict=True)]
-assert {doors(small, r) for r in range(3)} == {doors(side, r) for r in range(3)} == {42}
-assert [doors(minor(small, 0, j)) for j in range(3)] == [20, 15, 2] and 2*20+1*2 == 42
-
-# ---- the puzzles
-p = [[1, 2, 7], [0, 3, 0], [2, 5, 4]]
-assert doors(p) == 3*(1*4-7*2) == -30
-q = [[2, 1, 0, 0], [5, 3, 0, 0], [9, 8, 1, 2], [7, 7, 3, 4]]
-assert doors(q) == (2*3-1*5)*(1*4-2*3) == -2
-assert factorial(5) == 120 and factorial(6) == 720
-
-# ---- the tables of the play
-assert doors([[1, 2, 0, 3], [0, 1, 0, 2], [4, 1, 2, 1], [2, 0, 0, 1]]) == 2*doors([[1, 2, 3], [0, 1, 2], [2, 0, 1]]) == 6
+if __name__ == '__main__':
+    assert [minor(TOWER, 0, j) for j in range(3)] == [20, 15, 2] and parts(TOWER, row=0) == [40, 0, 2]
+    assert [minor(TOWER, i, 0) for i in range(3)] == [20, -2, -4] and parts(TOWER, col=0) == [40, 6, -4]
+    assert parts(TOWER, col=0, signs=False) == [40, -6, -4] and 40 - 6 - 4 == 30
+    assert parts(TOWER, row=1) == [6, 36, 0] and parts(TOWER, row=2) == [-4, 6, 40]
+    assert parts(TOWER, col=1) == [0, 36, 6] and parts(TOWER, col=2) == [2, 0, 40]
+    assert det([[2, 0, 0], *TOWER[1:]]) == 40 and det([[0, 0, 1], *TOWER[1:]]) == 2 and det(TOWER) == 42
+    assert parts(CASTLE, col=3) == [0, 0, 0, 126] == [0, 0, 0, 3 * 42]
+    assert round(2 / (20 ** 2 + 15 ** 2 + 2 ** 2) ** .5, 2) == .08  # the thickness of the second tower: its widest walls have the area 25
+    pushed = [[a - 2 * c, b, c] for a, b, c in TOWER]
+    assert pushed == [[0, 0, 1], [3, 4, 0], [-9, 2, 5]] and 3 * 2 - 4 * -9 == 42 == det(pushed)
+    assert [factorial(n) // 2 for n in (3, 4, 5, 10)] == [3, 12, 60, 1814400]
+    assert round(work(20) / 1e18, 1) == 6.6 and round(work(20) / 1e9 / 3600 / 24 / 365.25) in range(205, 215)
+    for t in (0, 2 ** .5, -2 ** .5, 3):
+        assert abs(det([[t, 1, 0], [1, t, 1], [0, 1, t]]) - (t ** 3 - 2 * t)) < 1e-9
+    assert abs((2 ** .5) ** 3 - 2 * 2 ** .5) < 1e-12
+    # the questions and the note on condensation
+    m = [[1, 2, 3], [4, 5, 6], [7, 8, 10]]
+    assert minor(m, 1, 2) == -6 and parts([[5, 0, 0], [1, 2, 3], [4, 0, 1]], row=0) == [10, 0, 0] and minor([[5, 0, 0], [1, 2, 3], [4, 0, 1]], 0, 0) == 2
+    small = [[det([[TOWER[i][j], TOWER[i][j + 1]], [TOWER[i + 1][j], TOWER[i + 1][j + 1]]]) for j in (0, 1)] for i in (0, 1)]
+    assert small == [[8, -4], [2, 20]] and det(small) == 168 and 168 / 4 == 42
