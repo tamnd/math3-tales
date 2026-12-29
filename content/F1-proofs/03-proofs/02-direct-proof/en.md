@@ -132,7 +132,7 @@ It held the seven and the nine. It held eleven and fifteen pairs with their two.
 
 The words *even* and *odd* are planks that lie on rock. They are **definitions**:
 
-$$n\text{ is even: } n=2k\text{ for a whole number }k\qquad n\text{ is odd: } n=2k+1\text{ for a whole number }k$$
+$$\begin{gathered}n\text{ is even: } n=2k\text{ for a whole number }k\\n\text{ is odd: } n=2k+1\text{ for a whole number }k\end{gathered}$$
 
 Whoever wants to show that a number is even has to say how many pairs there are. That is all, and it cannot be done with less.
 

@@ -132,7 +132,7 @@ Tấm ván chịu được bảy và chín. Nó chịu được mười một c�
 
 Chữ *chẵn* và chữ *lẻ* là những tấm ván nằm trên đá. Đó là những **định nghĩa**:
 
-$$n\text{ chẵn: } n=2k\text{ với một số nguyên }k\qquad n\text{ lẻ: } n=2k+1\text{ với một số nguyên }k$$
+$$\begin{gathered}n\text{ chẵn: } n=2k\text{ với một số nguyên }k\\n\text{ lẻ: } n=2k+1\text{ với một số nguyên }k\end{gathered}$$
 
 Ai muốn chứng tỏ một số là chẵn thì phải nói được có bao nhiêu cặp. Chỉ cần thế, và không thể cần ít hơn thế.
 
