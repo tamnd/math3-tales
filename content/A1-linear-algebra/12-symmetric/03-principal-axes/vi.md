@@ -1,253 +1,177 @@
 ---
 title: Quả trứng thích nằm theo hướng nào?
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Từ nay đến thứ bảy, ngày nhóm lửa lò nung, Alice và Oliver phụ việc cho ông Frederick thợ gốm. Cốc không rơi nữa, vì ông Frederick đã đạp bàn xoay theo một bài hát chậm hơn. Vậy là ông làm được cái đĩa lớn cho buổi tối mở lò. Cái đĩa cũ đã vỡ. Ông chỉ còn giữ một mẩu giấy, trên đó có đúng một dòng.
-:::
-
-Sáng thứ tư không có cái cốc nào rơi. Chị Umber cầm chổi đứng giữa xưởng mà không biết quét gì. Cuối cùng chị quét chỗ mọi ngày vẫn có mảnh vỡ. Vệt màu trên mũi chị hôm nay là màu vàng.
-
-"Đọc lại chị nghe nào," chị nói.
-
-Alice đưa mẩu giấy ra trước cửa sổ.
+Quả trứng được gửi đến bằng đường bưu điện, chỉ thiếu mỗi quả trứng. Thùng gỗ to như cái tủ, bên trong đầy rơm, và dưới đáy lớp rơm có một tấm thiếp. Một bảo tàng ở xa có quả trứng bằng đá, quý đến mức không dám cho đi đường. Thế là họ chỉ gửi phương trình của nó, kèm lời đặt làm một chiếc hộp:
 
 $$5x^2+6xy+5y^2=8$$
 
-"Quả Trứng đấy hả?"
+Mặt sau tấm thiếp ghi rằng quả trứng nằm trên bàn, $x$ tính sang phải, $y$ tính lên phía trên tờ giấy, đơn vị là một gang tay. Trứng này không giống trứng gà có một đầu nhọn. Hai đầu nó tròn như nhau.
 
-"Trứng nào ạ?" Oliver hỏi.
+Ông Frederick từng đóng hộp cho nhiều thứ, nhưng lần nào món đồ cũng ở ngay trước mặt. Ông đưa tấm thiếp cho Alice và trải một tờ giấy lớn ra sàn. Quả trứng này dài bao nhiêu, rộng bao nhiêu, và nằm theo hướng nào?
 
-"Cái đĩa ấy. Cả làng gọi nó là Quả Trứng, vì nó giống hệt quả trứng. Vừa dài vừa tròn." Chị dang tay cho xem nó dài chừng nào. Nó dài hơn cả sải tay chị. "Có lần một ông khách mang thước đo đường ăn xong mới thấy mình hết tiền. Ông ấy bèn đo cái đĩa, viết ra giấy, bảo rằng tờ giấy này đáng giá hơn một bữa tối. Ông Frederick múc cho ông ấy thêm bát nữa."
+## Mỗi điểm một con số
 
-"Sao ông ấy không vẽ ra?" Oliver nói.
+Một phương trình như thế là câu hỏi mà ta đem hỏi điểm nào cũng được. Thay $x$ và $y$ của điểm ấy vào vế trái rồi xem ra bao nhiêu. Ra đúng $8$ thì điểm nằm trên vành quả trứng. Nhỏ hơn $8$ thì điểm ở bên trong, lớn hơn $8$ thì ở bên ngoài.
 
-"Ông ấy bảo là vẽ rồi đấy."
+| Điểm | $5x^2+6xy+5y^2$ | Nằm ở đâu |
+|---|---|---|
+| $(0;0)$ | $0$ | bên trong, ngay chính giữa |
+| $(1;0)$ | $5$ | bên trong |
+| $(0;1)$ | $5$ | bên trong |
+| $(1;1)$ | $16$ | bên ngoài |
+| $(1;-1)$ | $4$ | bên trong |
 
-Giáo sư ngồi trên cái ghế dưới chữ *i*, trước mặt là quả trứng luộc trong cái chén nhỏ. Dạo này sáng nào ông cũng sang đây ăn, vì cái ghế ấy.
+![Hình 1. Giá trị của biểu thức tại một số điểm trên giấy. Điểm xanh ở trong quả trứng, điểm cam ở ngoài.](figs/01-vi.svg)
 
-"Ta đặt quả trứng này lên bàn," ông nói, "thì ai cũng thấy ngay nó dài theo hướng nào. Nhưng nếu không nhìn thấy quả trứng, trong tay chỉ có dòng chữ kia thì sao? Các cháu có tìm ra được nó thích nằm theo hướng nào không?" Nói rồi ông gõ thìa cho vỡ đầu quả trứng, và từ lúc đó thì ông bận.
+Đến dòng thứ ba thì Oliver ngừng tính. Sang phải được năm, lên trên cũng được năm, cậu bảo, vậy quả trứng phía nào cũng rộng như nhau, cứ lấy hộp đựng mũ là vừa. Alice vẫn tính tiếp dòng thứ tư và thứ năm. Theo đường chéo lên góc phải, đi mỗi phía một bước là giá trị đã vọt lên $16$. Theo đường chéo xuống góc phải, giá trị mới chỉ đến $4$. Vậy quả trứng phải vươn về phía dưới bên phải xa hơn nhiều. Hai đường mà Oliver đem ra hỏi là hai đường của tờ giấy, còn quả trứng thì đâu có biết chúng.
 
-## Súp và sàn nhà
+Hãy nhìn ba số hạng của biểu thức. Số hạng nào cũng có hai tọa độ nhân với nhau: $x$ với $x$, $x$ với $y$, hoặc $y$ với $y$. Một biểu thức như vậy gọi là **dạng toàn phương**. Cứ đi xa gấp đôi theo cùng một hướng thì cả hai thừa số cùng gấp đôi, nên giá trị gấp bốn.
 
-Họ lấy phấn vẽ một dấu thập to trên sàn. Một đường chạy về phía lò nung, đó là $x$. Đường kia chạy về phía cửa sổ, đó là $y$. Họ đo bằng bàn chân, bàn chân của ông Frederick.
+## Chỗ của số sáu
 
-"Mỗi chỗ trên sàn được một con số," Oliver nói. "Đi về phía lò một bàn chân, về phía cửa sổ không bàn nào. Năm nhân một, còn lại bằng không. Năm." Cậu viết số 5 xuống sàn. "Còn mép đĩa là những chỗ ra số tám."
+Bây giờ đến lượt ma trận. Lấy mũi tên $\mathbf x=(x;y)$, cho ma trận $A$ tác động lên nó, rồi nhân vô hướng kết quả với chính $\mathbf x$. Ta được một con số, $\mathbf x\cdot A\mathbf x$. Hai số $5$ đứng trên đường chéo chính của ma trận, một cho $x$ với $x$, một cho $y$ với $y$. Riêng số hạng chứa $xy$ có đến hai chỗ: $x$ với $y$, và $y$ với $x$. Số sáu được chia đều cho cả hai chỗ:
 
-"Thế năm là gì?" chị Umber hỏi.
+$$5x^2+6xy+5y^2=\mathbf x\cdot A\mathbf x\qquad\text{với}\qquad A=\begin{pmatrix}5&3\\3&5\end{pmatrix}$$
 
-"Năm nhỏ hơn tám. Tức là ở trong đĩa. Chỗ ấy có súp."
+![Hình 2. Bốn chỗ của ma trận. Hai chỗ dành cho số hạng chứa xy chia nhau số 6.](figs/02-vi.svg)
 
-Cậu thử đi hai bàn chân về phía lò, được hai mươi. "Sàn nhà," cậu nói. Ngay giữa dấu thập thì được không, và ở đó súp sâu nhất.
+Oliver thì định dồn cả số sáu vào một chỗ và viết số không vào chỗ kia. Giá trị tính ra vẫn thế. Nhưng ma trận sẽ không đối xứng, mà mọi điều ta biết về những góc vuông đều chỉ đúng với ma trận đối xứng. Viết thành hai số ba thì ta được dùng tất cả những điều ấy.
 
-Đi về phía cửa sổ một bàn chân lại được năm, đi hai bàn chân lại được hai mươi. Chị Umber nhìn số 5 này rồi nhìn số 5 kia.
+Thế là có câu trả lời cho ngón tay cái của ông Frederick. Một bảng số đối xứng có hình dáng thật: đó là đường cong gồm mọi điểm mà $\mathbf x\cdot A\mathbf x$ bằng một giá trị chọn trước.
 
-"Hướng này với hướng kia như nhau," chị nói. "Thế thì nó tròn! Mà chị nói cho hai đứa biết là nó không tròn. Chị rửa nó suốt."
+## Trục của quả trứng
 
-![Hình 1. Sàn xưởng gốm. Mỗi chỗ được một con số. Nhỏ hơn tám là chỗ có súp. Lớn hơn tám là sàn nhà. Mép đĩa đi qua mọi chỗ có số tám.](figs/1-floor.svg)
+Ma trận đối xứng có những phương vuông góc mà dọc theo đó nó chỉ kéo giãn. Ở đây là $(1;1)$ với giá trị riêng $8$, và $(1;-1)$ với giá trị riêng $2$. Alice vẽ hai đường thẳng ấy qua chính giữa tờ giấy, rồi đo dọc theo chúng, không đo theo $x$ và $y$ nữa. Gọi $u$ là khoảng đi được dọc theo đường thứ nhất, $v$ là khoảng đi được dọc theo đường thứ hai. Biểu thức dài ngoằng kia trở thành
 
-"Còn khúc ở giữa nữa," Alice nói. "Sáu $xy$. Đứng trên hai đường phấn thì không thấy nó đâu, vì lúc nào cũng có một trong hai số bằng không. Phải đi cả hai hướng một lúc thì nó mới lên tiếng."
+$$5x^2+6xy+5y^2=8u^2+2v^2$$
 
-"Vậy nó là của chung," Oliver nói, "và hai đứa phải chia nhau. Đứa này ba, đứa kia ba." Rồi, vì hôm thứ hai vừa thấy một thứ tương tự, cậu viết nó thành cỗ máy:
+Số hạng chứa tích biến mất. Vì sao? Tách $\mathbf x$ thành hai cái bóng trên hai đường ấy. Ma trận nhân một cái bóng với $8$, cái kia với $2$. Sau đó ta nhân vô hướng với $\mathbf x$. Mỗi cái bóng gặp lại chính nó, cho $8u^2$ và $2v^2$. Hai cái bóng cũng gặp nhau, nhưng chúng vuông góc, nên chỉ cho số $0$.
 
-$$\begin{pmatrix}5&3\\3&5\end{pmatrix}$$
+Hai đường ấy là hai **trục chính** của quả trứng. Số hạng $6xy$ chưa bao giờ là chuyện của quả trứng. Nó chỉ báo rằng quả trứng không nằm dọc theo mép giấy. Xoay tờ giấy đi là hết số hạng ấy, trong khi quả trứng vẫn nằm yên.
 
-Cậu ngồi bệt ra. "Hai góc này *bằng nhau*. Đã chia đôi thì muốn khác cũng chẳng được. Cái đĩa nào cũng là một cỗ máy có quy tắc của cái lò xo! Thế thì nó có hai con đường thực, và hai đường ấy vuông góc. Cái này anh nhẩm được."
+![Hình 3. Bên trái: quả trứng trên giấy, với hai trục của tờ giấy. Bên phải: vẫn quả trứng ấy, nhưng tờ giấy đã xoay. Phương trình không còn số hạng chứa tích.](figs/03-vi.svg)
 
-Cậu đi nhẩm thật, đi tới đi lui giữa bàn xoay và bể đất. Trong lúc đó Alice chọn cách chậm hơn.
+## Chiếc hộp
 
-## Tay cầm
+Oliver vừa nhìn thấy số $8$ và số $2$ là đã cầm cưa. Tám lớn hơn hai, nên cậu đóng hộp thật dài theo phương $(1;1)$ và hẹp theo phương $(1;-1)$. Rồi hai đứa cắt một quả trứng bằng bìa để ướm thử. Quả trứng thò ra cả hai bên, như người khách bị xếp nằm ngang trên giường.
 
-Ông Frederick không bao giờ làm cái lớn khi chưa làm thử cái nhỏ. Ông đã cán một miếng đất trên bàn, dày bằng ngón tay cái, và với miếng này thì một bàn chân chỉ dài bằng một bàn tay.
+Sai ở chỗ nào? Hãy đi từ chính giữa ra dọc theo đường thứ nhất. Ở đó giá trị là $8u^2$. Nó tăng rất dốc, mới đi một gang, $u=1$, đã đến $8$. Trên đường kia giá trị là $2v^2$. Nó tăng thoai thoải, phải đi hai gang, $v=2$, mới đến $8$. Giá trị riêng lớn nghĩa là đường dốc, mà đường dốc thì chóng đến vành.
 
-Alice cầm cây kim. Chỗ nào ra số tám thì cô chích một lỗ, rồi đi tìm chỗ tiếp theo. Việc này rất lâu. Lỗ đầu tiên nằm ở bảy phần mười về phía lò và bảy phần mười về phía cửa sổ. Chưa đúng hẳn tám, nhưng với đất sét thì thế là đủ.
+![Hình 4. Giá trị khi đi từ giữa ra, dọc theo hai trục. Đường dốc đến 8 sau 1 gang, đường thoải đến 8 sau 2 gang.](figs/04-vi.svg)
 
-Chị Umber ngồi bên cạnh, mỗi tay một cái tay cầm. Hai cái tay cầm mập mạp, còn mềm. Chị nặn chúng trước tiên, vì chị thích nặn tay cầm.
+Khoảng cách từ tâm đến vành, đo dọc theo một trục, gọi là **bán trục**. Nếu vành ứng với giá trị $c$ thì $\lambda r^2=c$, suy ra
 
-"Chị phải biết gắn chúng vào đâu," chị nói. "Phải gắn lúc đất còn ướt. Mười lăm phút nữa là chúng thành bánh quy mất."
+$$r=\sqrt{\frac c\lambda}$$
 
-"Ra rồi!" Oliver gọi từ phía bể đất. "Cỗ máy giữ nguyên hướng một-một, tức là hướng chếch giữa lò và cửa sổ. Con số ở đó là tám. Nó còn giữ hướng một-trừ-một, tức là đường chéo bên kia, và con số ở đó chỉ có hai thôi."
+| Trục | Giá trị riêng $\lambda$ | Bán trục $\sqrt{8/\lambda}$ | Cả bề ngang quả trứng |
+|---|---|---|---|
+| $(1;1)$ | $8$ | $1$ gang | $2$ gang |
+| $(1;-1)$ | $2$ | $2$ gang | $4$ gang |
 
-"Thế đường nào dài?"
+![Hình 5. Bên trái: hộp của Oliver dài theo phương có số lớn hơn. Bên phải: hộp vừa khít, dài 4 gang và rộng 2 gang.](figs/05-vi.svg)
 
-"Thì tám lớn hơn hai mà chị."
+::: {.verse}
+**Quả trứng than phiền**
 
-Chị Umber nhìn miếng đất. Trên đường chếch giữa lò và cửa sổ, Alice đã chích sẵn một lỗ, và một lỗ nữa ở đúng phía đối diện. Chị thấm nước vào hai cái tay cầm rồi ấn xuống, bên này một cái, bên kia một cái, cái nào cũng in dấu ngón cái của chị, trông như chiếc lá.
-
-Trước khi chích tiếp, Alice nhìn hai đường chéo, rồi nhìn hai cái tay cầm. Cô thấy có gì đó không ổn mà chưa biết là gì.
-
-Nếu là bạn, bạn có gắn vào đó không? Bạn thử được đấy, với một cái đĩa mà bạn không nhìn thấy.
-
-::: {.play #hidden-dish}
-![](figs/play-still.svg)
-
-**Cái đĩa dưới tấm vải.** Có một cái đĩa nằm dưới tấm vải. Chạm vào chỗ nào thì chỗ ấy cho biết con số của nó. Nhỏ hơn số ở mép là chỗ có súp, lớn hơn là sàn nhà. Hãy tìm xem đĩa dài theo đường nào, hỏi càng ít càng tốt, rồi gắn tay cầm vào đó. Có ba cái đĩa. Trên giấy: thay hai số của một chỗ vào $5x^2+6xy+5y^2$, đánh dấu những chỗ ra số nhỏ hơn tám, rồi xem các dấu ấy nằm dài theo hướng nào.
+| Số lớn làm chiều dài?
+| Các cậu nhầm mất rồi.
+| Hộp thế này chật lắm,
+| Nằm chẳng được, đành ngồi.
+|
+| Số lớn thì dốc đứng,
+| Một bước đã đến đây.
+| Số bé thì thoai thoải,
+| Hai bước mới tới, này!
+|
+| Xoay chiếc hộp lại nhé,
+| Lót thêm ít rơm vàng.
+| Suốt từ sáng đến giờ
+| Bắt người ta nằm ngang!
 :::
 
-Alice đi tiếp dọc mép đĩa, hết lỗ này đến lỗ khác. Cô cứ nghĩ sắp vòng về rồi. Nhưng không. Mép đĩa đi ra xa, rồi xa nữa, đến mức cô phải dịch cả ghế. Cuối cùng cô cầm dao cắt từ lỗ này sang lỗ kia.
+Trục nằm đúng ở giữa $x$ và $y$, có phải do may mắn không? Đúng vậy. Ấy là vì hai số trên đường chéo chính bằng nhau, đều là $5$. Bảo tàng còn gửi tấm thiếp của quả trứng thứ hai, $5x^2+4xy+2y^2=6$. Ma trận của nó là $\begin{pmatrix}5&2\\2&2\end{pmatrix}$, có giá trị riêng $6$ trên $(2;1)$ và giá trị riêng $1$ trên $(-1;2)$. Hai bán trục là $\sqrt{6/6}=1$ và $\sqrt{6/1}\approx2{,}45$. Quả trứng này nằm nghiêng một góc chẳng ai đoán nổi. Vậy mà hai trục của nó vẫn vuông góc.
 
-Rồi mọi người cùng nhìn cái đĩa nhỏ.
+## Không phải phương trình nào cũng là quả trứng
 
-Đó là một quả trứng rất đẹp. Nó nằm chếch, dài gấp đôi bề rộng. Và ở chính giữa hai cạnh dài, đúng chỗ hẹp nhất, có hai cái tay cầm. Trông nó như người cười nhiều quá phải ôm bụng.
+Giáo sư Abel ngó vào thùng rơm và bảo rằng bảo tàng gặp may. Có những tấm thiếp cũng viết kiểu ấy mà không ai đóng nổi hộp.
 
-![Hình 2. Cái đĩa nhỏ với hai cái tay cầm của Oliver. Chỗ một-một có số 16, chỗ một-trừ-một có số 4. Hai chỗ ấy cách tâm xa bằng nhau.](figs/2-handles.svg)
+Đo theo hai trục của mình, dạng toàn phương nào cũng là $\lambda_1u^2+\lambda_2v^2$. Vì thế chỉ dấu của hai giá trị riêng quyết định đường cong thuộc loại nào. Cả hai dương thì đi phía nào giá trị cũng tăng, và vành khép kín: đó là **đường elip**, hoặc đường tròn nếu hai số bằng nhau. Nếu một trong hai số là số âm thì dọc theo trục của số ấy, giá trị cứ giảm mãi. Đường cong đi luôn không về, và gồm hai nhánh: đó là **đường hypebol**. Nếu một trong hai số bằng $0$ thì dọc theo trục của số ấy, giá trị không thay đổi, và ta được hai đường thẳng song song. Còn nếu cả hai đều âm thì không điểm nào có giá trị dương.
 
-Ông Frederick rời bàn xoay, lau tay. Ông đi quanh cái bàn một vòng. Rồi ông nắm hai tay cầm nhấc cái đĩa lên, và hai đầu đĩa rũ xuống như tai thỏ. Ông đặt nó lại lên bàn, nhẹ hết sức.
+![Hình 6. Năm ma trận đối xứng và những điểm mà dạng toàn phương bằng 1, phía dưới là hai giá trị riêng. Tờ cuối cùng để trống.](figs/06-vi.svg)
 
-"Tay cầm thì gắn ở hai đầu dài," ông nói.
+Nhiều khi không cần tính giá trị riêng cũng biết dấu của chúng. Với ma trận cỡ $2\times2$, **định thức** $ac-b^2$ của $\begin{pmatrix}a&b\\b&c\end{pmatrix}$ bằng tích hai giá trị riêng, còn $a+c$ bằng tổng của chúng.
 
-## Dốc
+| $ac-b^2$ | Dấu của hai giá trị riêng | Đường cong ứng với một giá trị dương |
+|---|---|---|
+| lớn hơn $0$, và $a+c>0$ | cùng dương | đường elip hoặc đường tròn |
+| lớn hơn $0$, và $a+c<0$ | cùng âm | không có điểm nào |
+| nhỏ hơn $0$ | một dương, một âm | đường hypebol |
+| bằng $0$, và $a+c>0$ | một dương, một bằng $0$ | hai đường thẳng song song |
 
-"Nhưng tám *lớn* hơn hai thật mà," Oliver nói. Cậu nói với cái đĩa.
+Với quả trứng, ta có $5\cdot5-3^2=16$ và $5+5=10$. Đó là một đường elip, và ông Frederick có thể biết điều này từ trước khi mua gỗ.
 
-"Vâng," Alice nói. "Nhưng tám cái gì?"
+Còn một chỗ dễ nhầm nữa. Ta cũng có thể dùng $A$ như một cỗ máy dời các điểm, và cỗ máy ấy cũng biến đường tròn thành đường elip. Nhưng đường elip đó dài theo phương $(1;1)$, vì ở phương ấy cỗ máy kéo dài gấp $8$. Quả trứng của ta lại ngắn theo phương này. Một hình cho biết các điểm đi đến đâu. Hình kia cho biết những điểm nào có giá trị $8$. Hai hình chung trục, nhưng tỉ lệ thì ngược nhau.
 
-Cô chích thêm hai lỗ chẳng liên quan gì đến mép đĩa. Một lỗ ở một-một, trên đường có tay cầm. Lỗ kia ở một-trừ-một, trên đường còn lại, cách tâm xa đúng bằng lỗ thứ nhất.
+![Hình 7. Một ma trận, hai cách dùng. Bên trái: nơi nó đưa các điểm của một đường tròn đến, vẽ thu nhỏ. Bên phải: những điểm có giá trị 8.](figs/07-vi.svg)
 
-"Anh tính lỗ kia, em tính lỗ này," cô nói.
+Quả trứng đá thật còn có chiều cao. Khi ấy $\mathbf x$ có ba tọa độ, ma trận có ba hàng, và có ba trục đôi một vuông góc, trục nào cũng có bán trục $\sqrt{c/\lambda}$ của mình. Thêm bao nhiêu chiều thì quy tắc vẫn vậy. Nhờ thế, người ta dùng nó cả ở những nơi không ai vẽ nổi hình nữa. Trong Chương 14, cả một đám hoa đã đo đạc cũng sẽ có trục chính theo cách này.
 
-"Năm cộng sáu cộng năm. Mười sáu."
+## Con đường đã đi
 
-"Năm *trừ* sáu cộng năm. Bốn."
+![Hình 8. Từ phương trình đến chiếc hộp. Dòng đầu mỗi ô là sự vật, dòng sau là việc cần làm với nó.](figs/08-vi.svg)
 
-"Mười sáu là ở ngoài đĩa," Oliver nói chậm rãi. "Gấp đôi số ở mép rồi. Anh đi quá từ lâu. Còn em mới được bốn, vẫn ngồi trong bát súp." Cậu nhìn lỗ này rồi nhìn lỗ kia. "Vậy con số không nói nó dài bao xa. Nó nói đi về hướng ấy thì *lên nhanh* thế nào."
+Chiếc hộp lên đường đến bảo tàng: dài $4$ gang, rộng $2$ gang, trên nắp có mũi tên chỉ từ góc trên bên trái xuống góc dưới bên phải. Quả trứng này thích nằm như vậy. Oliver viết bản hướng dẫn đi kèm.
 
-"Như cái dốc," Alice nói. "Mép đĩa cao tám. Đường lên mà dốc thì chẳng mấy chốc đã tới đỉnh, thế nên đường ấy *ngắn*."
+::: {.verse}
+**Hình dáng của một bảng số**
 
-"Vậy số lớn là đường ngắn."
+| Bảng kia bốn số nằm im,
+| Bên trong quả trứng lim dim ngủ say.
+| Muốn tìm trục trứng, nhớ ngay:
+| Phương riêng hai phía, thẳng tay mà dò.
+| Số to, trục ngắn co ro,
+| Riêng con số bé duỗi cho thật dài.
+| Số âm thì chạy ra ngoài,
+| Đường cong đi mãi, chẳng ai đón về.
+:::
 
-"Số lớn là đường dốc," Alice nói.
-
-Giờ đã hiểu mình đang tính gì, Oliver ngồi tính lại. Trên đường dốc của cậu, đi một bàn chân là được tám. Trên đường kia, đi một bàn chân được hai. Đi hai bàn chân thì không phải bốn mà là tám, vì quãng đường được tính hai lần, như với mọi bình phương. "Bên này một bàn chân," cậu nói, "bên kia hai bàn chân. Thế nên nó mới dài gấp đôi bề rộng. Có đủ hết cả rồi! Anh chỉ hiểu ngược thôi." Và cậu đỏ đến tận mang tai.
-
-![Hình 3. Hai đường đi từ giữa đĩa ra mép. Mép đĩa ở độ cao tám. Trên đường có số 8, đi một bàn chân là tới. Trên đường có số 2, phải đi hai bàn chân.](figs/3-steep.svg)
-
-"Chị là người ấn chúng xuống," chị Umber nói. "Thế là hai chị em mình cùng sai. Liệu có gỡ ra được không nhỉ?"
-
-Không gỡ ra được. Tay cầm chị Umber làm chắc lắm.
-
-## Xoay dấu thập
-
-Cho cái đĩa lớn, trên sàn đã có sẵn một miếng đất to bằng cánh cửa. Alice nhìn cây kim của mình và nghĩ đến bao nhiêu là lỗ.
-
-Ông Frederick cũng đang nghĩ. Ông đến bên cái kệ, thò tay ra sau mấy hũ men, lôi ra một cái giá gỗ hình chữ thập, mỗi nhánh có một rãnh, và một thanh nẹp có hai cái chốt với một mũi kim ở đầu. Ông thổi bụi. Hai cái chốt chạy trong rãnh, mỗi cái một rãnh, và khi đẩy thanh nẹp đi một vòng thì mũi kim vẽ theo một đường khép kín, một mạch là xong.
-
-"Hóa ra nó để làm *việc ấy*!" chị Umber nói. "Chị toàn lấy nó khuấy men."
-
-Hai cái chốt dịch được. Nhưng trên thanh nẹp chẳng có gì cho biết phải dịch đến đâu. Ông Frederick nhún vai, đặt cái giá lên dấu thập bằng phấn, một rãnh về phía lò, một rãnh về phía cửa sổ, rồi nhìn Oliver.
-
-Oliver đẩy thử vài vòng. "Nó chỉ vẽ được những quả trứng nằm ngay ngắn," cậu nói. "Dọc theo tay của nó. Mà trứng của mình nằm chếch."
-
-"Thì xoay quả trứng đi," chị Umber nói.
-
-"Không xoay quả trứng được. Trứng nằm đâu thì nằm đấy rồi." Cậu im một lúc. Rồi cậu lấy cái giẻ ướt, lau sạch cả dấu thập trên sàn. "Nhưng có ai bắt mình phải vẽ *dấu thập* ở chỗ này đâu."
-
-Cậu vẽ một dấu thập mới. Một đường chạy theo hướng dốc, cậu gọi là $u$. Đường kia chạy theo hướng thoải, đó là $v$. Vẫn cái sàn ấy, vẫn quả trứng ấy nằm trên. Nhưng bây giờ mỗi đường chỉ có con số của riêng mình, chẳng còn gì phải chia nhau:
-
-$$8u^2+2v^2=8$$
-
-"Số sáu biến mất rồi," Alice nói.
-
-"Làm gì có số sáu nào," Oliver nói. "Nó ở đấy chỉ vì mình đứng lệch thôi."
-
-Cậu đặt cái giá gỗ lên hai đường mới. Chốt thứ nhất cách mũi kim một bàn chân, chốt thứ hai cách mũi kim hai bàn chân. Rồi cậu đẩy thanh nẹp, và cả xưởng nín thở. Mũi kim đi một vòng, trở về đúng chỗ nó bắt đầu.
-
-![Hình 4. Cái đĩa lớn. Giá chữ thập nằm dọc theo hai con đường. Một chốt cách mũi kim một bàn chân, chốt kia cách hai bàn chân, và mũi kim vẽ mép đĩa một mạch là xong.](figs/4-lath.svg)
-
-Lần này tự tay cậu gắn hai cái tay cầm. Cậu gắn ở hai đầu dài, và ấn mạnh đến nỗi thứ bảy vẫn còn thấy dấu.
-
-Giáo sư đã ăn xong quả trứng. Ông úp cái vỏ rỗng xuống chén, lau tay, rồi viết lên tường:
-
-> *Số lớn là đường dốc, mà đường dốc thì chóng tới mép. Đĩa dài theo hướng có con số nhỏ.*
+Ngay trong tuần ấy bảo tàng gửi thêm một thùng nữa. Lần này họ đặt một chiếc đĩa để múc xúp, và trong rơm vẫn chỉ có một tấm thiếp. Alice tính ra hai giá trị riêng. Một số là $3$, số kia mang dấu trừ. Ông Frederick đã đặt đất sét lên bàn xoay mất rồi. Một dấu trừ thì gây ra chuyện gì cho đĩa xúp?
 
 ## Bí mật toán học
 
-Biểu thức như $5x^2+6xy+5y^2$, trong đó số hạng nào cũng có bậc hai, gọi là **dạng toàn phương**. Mỗi dạng toàn phương ứng với đúng một ma trận đối xứng. Hệ số của $x^2$ và $y^2$ nằm trên đường chéo, còn hệ số của $xy$ chia đều cho hai góc:
+> **Dạng toàn phương** hai biến là $ax^2+2bxy+cy^2=\mathbf x\cdot A\mathbf x$ với ma trận đối xứng $A=\begin{pmatrix}a&b\\b&c\end{pmatrix}$. Với $n$ biến, đó là $\mathbf x\cdot A\mathbf x=\mathbf x^{\mathsf T}A\mathbf x$, trong đó $A$ là ma trận đối xứng cỡ $n\times n$.
+>
+> **Trục chính.** Cho $\mathbf q_1,\dots,\mathbf q_n$ là các vector riêng của $A$, độ dài $1$, đôi một vuông góc, với các giá trị riêng $\lambda_1,\dots,\lambda_n$, và đặt $u_i=\mathbf q_i\cdot\mathbf x$. Khi đó
+> $$\mathbf x\cdot A\mathbf x=\lambda_1u_1^2+\dots+\lambda_nu_n^2$$
+>
+> **Bán trục.** Nếu mọi $\lambda_i>0$ và $c>0$ thì các điểm thỏa mãn $\mathbf x\cdot A\mathbf x=c$ tạo thành một đường elip (khi $n=2$) hoặc một mặt elipxôit (khi $n=3$). Bán trục theo phương $\mathbf q_i$ dài $\sqrt{c/\lambda_i}$.
 
-$$q(\mathbf x)=\mathbf x^{\mathsf T}A\mathbf x=\begin{pmatrix}x&y\end{pmatrix}\begin{pmatrix}5&3\\3&5\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}$$
+$u_i$ là tọa độ của điểm dọc theo trục thứ $i$, vậy $u_1$ và $u_2$ chính là $u$ và $v$ trong truyện. Số $2$ đứng trước $b$ là lý do ta phải chia đôi con số đứng trước $xy$. Trong $\mathbf x^{\mathsf T}A\mathbf x$, mũi tên được viết một lần thành hàng, một lần thành cột.
 
-Định lý phổ ở truyện 12.2 cho $A=Q\Lambda Q^{\mathsf T}$. Lấy tọa độ mới $\mathbf y=Q^{\mathsf T}\mathbf x$, đếm dọc theo các con đường. Với cái đĩa thì đó là $u=(x+y)/\sqrt2$ và $v=(x-y)/\sqrt2$. Khi đó
+## Sổ tay của Alice
 
-$$\mathbf x^{\mathsf T}A\mathbf x=(Q^{\mathsf T}\mathbf x)^{\mathsf T}\Lambda\,(Q^{\mathsf T}\mathbf x)=\lambda_1y_1^2+\lambda_2y_2^2+\dots+\lambda_ny_n^2$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Dạng toàn phương | Mỗi điểm trên giấy có một con số | Mô tả quả trứng, chiếc bát hay một khoản chi phí |
+| Ma trận đối xứng của dạng | Hai chỗ chia nhau số sáu | Dùng được mọi điều đã biết về ma trận đối xứng |
+| Trục chính | Tờ giấy xoay, quả trứng nằm yên | Bỏ được số hạng chứa tích |
+| Bán trục $\sqrt{c/\lambda}$ | Đường dốc là đường ngắn | Tìm chiều dài và chiều rộng |
+| Dấu của giá trị riêng | Kệ hàng có quả trứng, hai nhánh cong, hai đường thẳng | Biết loại đường cong trước khi vẽ |
 
-Mọi số hạng hỗn hợp đều biến mất. Các con đường ấy gọi là **trục chính** của dạng toàn phương. Phép đổi từ $\mathbf x$ sang $\mathbf y$ giữ nguyên mọi độ dài và mọi góc, nên quả trứng không hề thay đổi. Chỉ có dấu thập xoay đi.
+## Thử nghĩ xem
 
-Nếu mọi con số đều dương thì đường $q(\mathbf x)=c$ là một elip, còn trong không gian là một ellipsoid. Trên trục thứ $k$ chỉ còn lại một số hạng, $\lambda_ky_k^2=c$. Vậy nửa trục ấy dài
+1. Một quả trứng có phương trình $3x^2-2xy+3y^2=8$. Ma trận của nó là gì, nó nằm theo hướng nào, hai bán trục dài bao nhiêu?
+2. $x^2+6xy+y^2=1$ là loại đường cong nào? Không cần tính giá trị riêng.
+3. Bảo tàng viết thư đính chính: phương trình của quả trứng trong truyện là $5x^2+6xy+5y^2=32$. Chiếc hộp phải thay đổi ra sao?
 
-$$r_k=\sqrt{\frac{c}{\lambda_k}}$$
-
-Với cái đĩa thì đó là $\sqrt{8/8}=1$ và $\sqrt{8/2}=2$. Số lớn cho trục *ngắn*. Điều này ngược với lúc cỗ máy gửi từng mũi tên của một đường tròn đi nơi khác: khi ấy số lớn kéo đường tròn dài ra. Lần nào cũng được một elip, và lần nào cũng vẫn những trục ấy. Nhưng một câu hỏi là "các mũi tên đi đến đâu?", còn câu kia là "đi được bao xa thì con số lên tới $c$?".
-
-Có bao nhiêu chiều cũng vẫn thế. Một dạng toàn phương có một triệu biến thì không ai nhìn thấy quả trứng của nó. Nhưng cứ đọc danh sách con số và con đường là biết nó nằm theo hướng nào.
-
-## Câu đố
-
-1. Một cái đĩa khác có mép là $3x^2-2xy+3y^2=8$. Hãy chia đôi con số ở giữa, tìm hai con số của cỗ máy, và cho biết phải gắn tay cầm vào đâu.
-2. Cái đĩa $5x^2+4xy+2y^2=6$ có hai con số không bằng nhau là 5 và 2, nên nó không nằm dọc theo hướng một-một. Cỗ máy của nó giữ nguyên hướng $(2,1)$. Con số ở đó là bao nhiêu? Con đường kia là đường nào, và hai nửa trục dài bao nhiêu?
-3. Ông khách mang thước còn để lại một mẩu giấy nữa, ghi $x^2+6xy+y^2=8$. Chị Umber muốn làm cái đĩa ấy. Hãy thử hai chỗ $(1,1)$ và $(1,-1)$. Súp trong đĩa sẽ ra sao?
-4. Ông Frederick muốn một Quả Trứng dài gấp đôi và rộng gấp đôi. Trên mẩu giấy chỉ được sửa số 8. Phải viết số mấy?
-
-::: answers
-**1.** Cỗ máy là $\begin{pmatrix}3&-1\\-1&3\end{pmatrix}$. Nó giữ hướng $(1,1)$ với con số 2 và hướng $(1,-1)$ với con số 4. Vậy hai nửa trục dài $\sqrt{8/2}=2$ và $\sqrt{8/4}=\sqrt2$, còn tay cầm gắn trên đường của $(1,1)$. **2.** $(2,1)$ thành $(12,6)$, nên con số là 6 và nửa trục dài 1. Con đường kia vuông góc với nó, là $(-1,2)$, con số là 1 và nửa trục dài $\sqrt6\approx2{,}45$. **3.** $(1,1)$ cho 8, nằm ngay trên mép. $(1,-1)$ cho $-4$, và càng đi tiếp càng nhỏ. Đi theo đường này thì không bao giờ gặp mép đĩa. Đường cong là một hypebol, và súp chảy ra hai phía. **4.** Đi xa gấp đôi thì con số nào cũng lớn gấp bốn, nên mép đĩa ở số $4\cdot8=32$. Không phải 16, vì quãng đường được tính hai lần.
+::: {.answers}
+**Lời giải.** 1. Ma trận là $\begin{pmatrix}3&-1\\-1&3\end{pmatrix}$, có giá trị riêng $2$ trên $(1;1)$ và giá trị riêng $4$ trên $(1;-1)$. Quả trứng dài theo phương $(1;1)$, hai bán trục là $\sqrt{8/2}=2$ và $\sqrt{8/4}\approx1{,}41$. 2. Đường hypebol, vì $1\cdot1-3^2=-8$ là số âm, nên hai giá trị riêng trái dấu. 3. Giá trị gấp bốn nên mọi khoảng cách gấp đôi. Hộp phải dài $8$ gang và rộng $4$ gang. Hướng nằm vẫn như cũ.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Miếng đất dày như thế không thể khô từ thứ tư đến thứ bảy. Thợ gốm thật sẽ chờ vài tuần, nếu không thì vào lò nó nứt. Cái đĩa của chúng ta cũng phẳng, chỉ có gờ chạy quanh mép. Cái dốc của Alice không phải là hình dạng của đất sét. Nó chỉ là con số ở từng chỗ, vẽ ra thành độ cao. Nhưng thanh nẹp có hai cái chốt thì có thật. Thợ mộc đã dùng nó từ lâu, và bạn có thể tự làm một cái bằng cây thước với hai cái ghim.
+**Trái Đất nằm thế nào?** Trái Đất có phải là một khối elipxôit dẹt ở hai cực không? Newton và Huygens cho là phải. Năm 1736, Viện Hàn lâm Paris cử một đoàn đến Lapland để đo một độ kinh tuyến. Maupertuis dẫn đầu, và trong đoàn có Alexis Clairaut, lúc lên đường chưa tròn 23 tuổi. Mùa hè họ bị côn trùng tấn công, mùa đông họ chịu rét, và trên đường về họ bị đắm tàu ở biển Baltic. Các bản ghi số đo thì vẫn còn nguyên. Ngày 20 tháng 8 năm 1737, Maupertuis báo cáo trước Viện Hàn lâm rằng Trái Đất quả là dẹt. Năm 1743, Clairaut công bố phần lý thuyết trong một cuốn sách về hình dạng Trái Đất.
 
-## Trên bến tàu
-
-Cái đĩa lớn nằm dưới mấy lớp khăn ướt, tạm thời chưa ai được khiêng đi đâu. Chị Umber ngồi ngoài bến với cây cọ và hũ men xanh. Chị viết gì đó lên thanh nẹp, dọc từ đầu này đến đầu kia, chữ nhỏ li ti. Chị bảo để dành cho người nào sau này lại định lấy nó khuấy men.
-
-::: verse
-| Tám thì dốc đứng như tường,
-| một bàn chân đã hết đường, tới nơi.
-| Hai thì thoai thoải như đồi,
-| hai bàn chân bước mới ngồi trên cao.
-:::
-
-"Còn cái nhỏ thì làm gì bây giờ?" Alice hỏi.
-
-Họ quay lại tìm. Cái đĩa nhỏ không còn trên bàn. Có ai đó đã kéo nó xuống đống bao tải cạnh bức tường ấm, không làm vỡ, rồi chui vào. Euclid đã xoay ba vòng, như mọi con mèo, và đến vòng thứ ba thì nó tìm được thứ nó cần. Mũi ở đầu này, đuôi ở đầu kia. Nó chẳng cần phương trình nào hết.
-
-Oliver nắm một tay cầm, chị Umber nắm tay cầm bên kia, hai bên bụng con mèo, và họ khiêng nó ra ngoài nắng.
-
-![Hình 5. Cái đĩa duy nhất trên đời có tay cầm gắn như thế mà lại đúng chỗ.](figs/5-bed.svg)
-
-"Với *nó*," chị Umber nói, "thì gắn thế là chuẩn."
-
-Alice đứng lại ở cửa. Trên tấm ván thứ ba có bốn mươi cái bát, tròn như trăng rằm. Đó là việc của ngày mai.
-
-"Bát thì chỉ cần được một việc," chị Umber ngoái lại nói. "Hạt đậu cuối cùng phải lăn về giữa. Có thế người ta mới ăn hết."
-
-"Vậy là phải dốc," Oliver nói. "Dốc hướng này *và* dốc hướng kia. Dễ mà. Để em thử từng cái cho chị."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Trái Đất dài theo hướng nào?**
-
-Trái Đất dẹt ở hai cực như quả quýt, hay thuôn dài về hai cực như quả chanh? Jacques Cassini từng góp sức đo nước Pháp từ bắc xuống nam, và ông bảo là thuôn dài. Cả đời ông giữ ý ấy. Thế là Viện Hàn lâm ở Paris cử hai đoàn đi đo, một đoàn sang Peru, một đoàn lên Lapland. Tháng 5 năm 1736, Maupertuis xuống tàu lên phía bắc. Mùa hè đoàn của ông bị côn trùng đốt, mùa đông thì rét khủng khiếp, trên đường về còn bị đắm tàu. Nhưng họ cứu được sổ ghi chép. Tháng 8 năm 1737, ông báo cáo trước Viện: Trái Đất dẹt ở hai cực. Đường dài là đường vòng quanh bụng.
-
-*Nguồn: Kho tư liệu lịch sử toán học MacTutor, bài "Pierre Louis Moreau de Maupertuis" và bài "Jacques Cassini".*
-:::
-
-::: card
-**Đến mà xem · Cái hộp không chịu xoay**
-
-Lấy một hộp khăn giấy rỗng, loại có ba cạnh dài ngắn khác nhau, buộc một sợi dây chun quanh hộp. Tung nó lên cho nó xoay quanh đường dài nhất. Nó xoay êm. Tung cho nó xoay bẹt như cái đĩa. Cũng êm. Giờ thử đường thứ ba, đường ở giữa. Tung khéo đến mấy, cái hộp vẫn lộn nhào giữa không trung. Vật nào cũng có ba trục chính để xoay, đôi một vuông góc, và chúng là các con đường của một cỗ máy đối xứng có ba hàng. Trục có con số lớn nhất và trục có con số nhỏ nhất thì yên ổn. Trục ở giữa thì không.
-
-*Nguồn: Đại học Colorado Boulder, phòng thí nghiệm vật lý cho sinh viên, thí nghiệm 1Q60.40 "Tumbling Box".*
-:::
-
-::: links
-**Truyện sau:** 12.4, *Chiếc bát luôn đưa viên bi về đáy*. Bốn mươi cái bát, hai đường thử, và một con mèo biết đường thứ ba.
-
-**Quay lại:** 12.2, *Bản hòa tấu của những phương vuông góc*, nơi hai con đường là hai cạnh của một cái khung, và 8.4, *Cỗ máy trở nên đơn giản*, nơi một dấu thập mới làm cỗ máy khó hóa dễ.
-
-**Bưu thiếp từ ga C8** (Cơ học cổ điển): *"Alice thân mến, những mặt trăng chúng tôi treo lên trời cũng là trứng, chỉ hơi hơi thôi. Đầu dài lúc nào cũng chỉ về phía hành tinh. Treo ngang thì nó đung đưa mãi đến khi nằm đúng hướng. Edmund & Sons, chi nhánh Mặt Trăng."*
-
-**Trong Math3 Handbook:** A1, mục 12.3, định nghĩa `def:quadratic-form` và hệ quả `cor:principal-axes`.
-:::
+*Nguồn: MacTutor, Đại học St Andrews, tiểu sử Pierre Louis Maupertuis và Alexis Clairaut.*
