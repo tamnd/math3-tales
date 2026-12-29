@@ -1,58 +1,52 @@
-"""Every number of A1 8.6 that a reader can check."""
-from cmath import phase
-from fractions import Fraction as F
-from math import atan2, degrees, hypot, sqrt
+"""Numbers of A1 8.6: a gate that turns, two arrows that change places, three spirals and a swing."""
+from math import atan2, degrees, hypot, isclose, sqrt
+
+GATE = ((0, -1), (1, 0))
+OUT = ((1, -1), (1, 1))
+ROUND = ((.8, -.6), (.6, .8))
+IN = ((.6, -.6), (.6, .6))
+LEAN = ((1, -2), (1, -1))
+SWING = ((0, -.95), (.95, 0))
 
 
-def tick(v, a, b):
-    """One tick of the clockwork with `a` straight and `b` across."""
-    return (a * v[0] - b * v[1], b * v[0] + a * v[1])
+def go(m, v):
+    return tuple(sum(a * b for a, b in zip(r, v, strict=True)) for r in m)
 
 
-def ticks(v, a, b, n):
+def path(m, v, k):
     out = [v]
-    for _ in range(n):
-        out.append(tick(out[-1], a, b))
+    for _ in range(k):
+        out.append(go(m, out[-1]))
     return out
 
 
-# the last gust of the storm goes round in four ticks, and two ticks turn it straight round
-assert ticks((1, 0), 0, 1, 4) == [(1, 0), (0, 1), (-1, 0), (0, -1), (1, 0)]
-assert all(ticks(v, 0, 1, 2)[2] == (-v[0], -v[1]) for v in ((1, 0), (0, 1), (3, 5)))
+def roots(m):
+    """The two eigenvalues of a machine with two rows, the one with +i first."""
+    half, det = (m[0][0] + m[1][1]) / 2, m[0][0] * m[1][1] - m[0][1] * m[1][0]
+    d = half * half - det
+    r = sqrt(abs(d))
+    return (half + r, half - r) if d >= 0 else (complex(half, r), complex(half, -r))
 
-# the road of i and the road of -i
-assert tick((1, -1j), 0, 1) == (1j, 1) and (1j * 1, 1j * -1j) == (1j, 1)
-assert tick((1, 1j), 0, 1) == (-1j * 1, -1j * 1j)
 
-# the screws at 0.8 and 0.6, and the screws at 0 and 0.6
-assert F(8, 10) ** 2 + F(6, 10) ** 2 == 1
-home = ticks((F(1), F(0)), F(0), F(6, 10), 5)
-assert [float(max(abs(x), abs(y))) for x, y in home] == [1, .6, .36, .216, .1296, .07776]
-assert home[5][0] == 0 and float(home[5][1]) == .07776
-
-# the play: which settings of the screws bring the button into the small ring in five ticks
-good = {(a, b) for a in range(11) for b in range(6, 11) if hypot(a / 10, b / 10) ** 5 < .1}
-assert good == {(0, 6), (1, 6)}
-
-# the table of the secret
-assert round(hypot(.9, .6), 2) == 1.08
-assert round(degrees(atan2(.6, .8))) == 37 and round(degrees(atan2(.6, .9))) == 34
-
-# puzzle 1, puzzle 2 and puzzle 3
-assert ticks((1, 0), 0, 1, 99)[99] == (0, -1) and 99 == 4 * 24 + 3
-lam = 1 + 2j
-assert 3 + -1 == 2 and 3 * -1 - -2 * 4 == 5 and lam ** 2 - 2 * lam + 5 == 0
-assert round(sqrt(5), 2) == 2.24 and round(.42 * sqrt(5), 2) == .94
-assert [a for a in range(11) if F(a, 10) ** 2 + F(36, 100) < 1] == list(range(8))
-
-# a steady wind (1, 0) with the screws at 0 and 0.6: the button rests at 1/(1 - 0.6i)
-rest = 1 / (1 - .6j)
-assert round(degrees(phase(rest))) == 31 and abs(rest - (1 + .6j * rest)) < 1e-12
-
-# the red boat on Friday
-boat = (F(6), F(0))
-days = [boat]
-for _ in range(4):
-    x, y = days[-1]
-    days.append(((5 * x + 2 * y) / 6, (x + 4 * y) / 6))
-assert days[4] == (4 + F(1, 8), 1 + F(7, 8)) and days[3][0] - days[4][0] == F(1, 8) and days[2][0] - days[3][0] == F(1, 4)
+if __name__ == '__main__':
+    assert roots(GATE) == (1j, -1j) and [1j ** k for k in range(5)] == [1, 1j, -1, -1j, 1]
+    assert path(GATE, (0, 1), 4) == [(0, 1), (-1, 0), (0, -1), (1, 0), (0, 1)]
+    for m in (GATE, OUT, ROUND, IN):  # all these have the arrows (1, -i) and (1, i)
+        z = roots(m)[0]
+        assert all(abs(a - z * b) < 1e-12 for a, b in zip(go(m, (1, -1j)), (1, -1j), strict=True))
+        assert all(abs(a - z.conjugate() * b) < 1e-12 for a, b in zip(go(m, (1, 1j)), (1, 1j), strict=True))
+    p, q = (1, 0), (0, -1)
+    assert go(GATE, p) == (0, 1) and go(GATE, q) == p
+    facts = [(m, round(abs(roots(m)[0]), 3), round(degrees(atan2(roots(m)[0].imag, roots(m)[0].real)), 1)) for m in (OUT, ROUND, IN)]
+    assert [f[1:] for f in facts] == [(1.414, 45.0), (1.0, 36.9), (.849, 45.0)]
+    assert [round(hypot(*path(m, (1, 0), 8)[-1]), 2) for m in (OUT, ROUND, IN)] == [16, 1, .27]
+    assert (3 + 2j) * 1j == -2 + 3j and (1 + 1j) * (1 + 1j) == 2j
+    assert path(LEAN, (1, 0), 4) == [(1, 0), (1, 1), (-1, 0), (-1, -1), (1, 0)] and roots(LEAN) == (1j, -1j)
+    assert all(isclose(x * x - 2 * x * y + 2 * y * y, 1) for x, y in path(LEAN, (1, 0), 4))
+    assert abs(roots(SWING)[0] - .95j) < 1e-12 and round(.95 ** 4, 2) == .81 and .95 ** 13 > .5 > .95 ** 14
+    space = ((0, -1, 0), (1, 0, 0), (0, 0, 1))
+    assert go(space, (0, 0, 1)) == (0, 0, 1)
+    # questions
+    m = ((3, -2), (4, -1))
+    assert roots(m) == (1 + 2j, 1 - 2j) and round(abs(roots(m)[0]), 2) == 2.24
+    print('ok')
