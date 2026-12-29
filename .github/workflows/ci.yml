@@ -59,6 +59,8 @@ jobs:
     uses: ./.github/workflows/build.yml
     permissions:
       contents: read
+    with:
+      changed-only: ${{ github.event_name == 'pull_request' }}
 
   # The one check that the rules of the branch main ask for.
   done:
