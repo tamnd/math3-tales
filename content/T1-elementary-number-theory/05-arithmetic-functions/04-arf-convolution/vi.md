@@ -183,7 +183,7 @@ Cô bé bưng trà ngồi xuống bậc thấp nhất. Cô bé khe khẽ hát. G
 
 "Lại mất một quyển nữa à?" Oliver hỏi.
 
-"Không mất," cô bé bưng trà nói. "Chỉ là chú thư ký thứ sáu đang gối đầu lên nó. Chú ấy bảo nó cao vừa đúng."
+"Không mất," cô bé bưng trà nói. "Chỉ là ông thư ký thứ sáu đang gối đầu lên nó. Ông ấy bảo nó cao vừa đúng."
 
 ## Hai tấm thẻ trong ngăn kéo của giáo sư
 
