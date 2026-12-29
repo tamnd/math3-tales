@@ -9,7 +9,7 @@ P1, Chapter 3, sections 3.1 to 3.7. This page is for writers. It tells the end.
 | Mystery | How can one prepare for an evening that has not happened yet? |
 | Low point | 3.6. Oliver and Alice choose the better of two harbour fees, with a chance of nearly two thirds, and the salt boat comes 57 minutes early. They lose five of their ten coins |
 | Rescue | 3.7. Alice does not throw a time but a height, and reads the curve backwards. So they can rehearse the evening twenty times before it happens |
-| Tool | The curve "at most this late", first as a rope on eleven pegs |
+| Tool | The curve "at most this late", first as a rope on seven pegs |
 | Door riddle | It is printed over 3.1. The answer is "a random variable": the rule is fixed, and only the story is open. The reader can find it when Oliver says that the number is a perhaps |
 | Way out | The barge was not needed, and the ferryman would tow it again. The hotel has its lamp, and half of the bill is paid. The ferryman wants to know what a crossing is worth, and on the hill hangs a new sign of Edmund & Sons |
 
