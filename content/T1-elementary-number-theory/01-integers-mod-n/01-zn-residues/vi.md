@@ -221,7 +221,7 @@ Trời sập tối. Dưới sườn đồi, sợi dây đầu đỏ nằm trong 
 
 Ngày 31 tháng 3 năm 1887, tạp chí Nature in một bức thư chỉ cách nhẩm ra thứ trong tuần của một ngày bất kỳ. Quy tắc làm nên cả phương pháp rất ngắn: "Khi một số hạng hay một tổng vượt quá 7, hãy chia cho 7 và chỉ giữ lại phần dư." Cuối cùng hiện ra thứ trong tuần, "0" là Chủ nhật, "1" là thứ Hai, cứ thế, đúng như những chiếc ghế trong truyện này. Người viết nói thêm: "Bản thân tôi không phải người tính nhanh, và vì thời gian trung bình tôi cần cho một câu hỏi như thế là chừng 20 giây, tôi hầu như không nghi ngờ rằng một người tính nhanh sẽ không cần đến 15." Ông là Lewis Carroll, người cũng từng viết về một cô bé Alice.
 
-*Nguồn: Lewis Carroll, "To Find the Day of the Week for Any Given Date", Nature, 31 tháng 3 năm 1887, trên trang The (almost really) Complete Works of Lewis Carroll.*
+*Nguồn: Lewis Carroll, "To Find the Day of the Week for Any Given Date", Nature, 31 tháng 3 năm 1887, trên một trang web in lại toàn bộ tác phẩm của Lewis Carroll.*
 :::
 
 ::: card

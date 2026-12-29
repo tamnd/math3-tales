@@ -235,9 +235,9 @@ Camille Jordan sinh năm 1838 ở Lyon. Ông học để làm kỹ sư và đã 
 ::: card
 **Chuyện xảy ra thế nào? · Vải và sách**
 
-Nếu đẩy cho cỗ bài trượt đi, nó thành nghiêng, nhưng vẫn là từng ấy lá bài. Vậy nó vẫn chiếm đúng từng ấy chỗ. Bonaventura Cavalieri, người dạy toán ở Bologna, đã dựng cả một phương pháp trên những ý nghĩ như thế. Năm 1647, năm ông mất, ông mời người đọc hãy coi các hình phẳng như tấm vải dệt bằng những sợi chỉ song song, và các vật thể như quyển sách làm bằng những trang giấy song song. Ông biết hình ảnh ấy chưa đúng ở chỗ nào, và ông nói ra ngay: chỉ thật và giấy thật thì có bề dày, và chỉ có một số hữu hạn. Ở Trung Quốc, Tổ Xung Chi và con trai đã dùng chính ý ấy để tính thể tích quả cầu từ hơn một nghìn năm trước đó.
+Nếu đẩy cho cỗ bài trượt đi, nó thành nghiêng, nhưng vẫn chiếm đúng từng ấy chỗ. Bonaventura Cavalieri ở Bologna đã dựng cả một phương pháp trên ý nghĩ ấy. Năm 1647, năm ông mất, ông mời người đọc hãy coi các hình phẳng như tấm vải dệt bằng những sợi chỉ song song, và các vật thể như quyển sách làm bằng những trang giấy song song. Ông nói ngay hình ảnh ấy chưa đúng ở đâu: chỉ thật và giấy thật thì có bề dày, và chỉ có một số hữu hạn. Ở Trung Quốc, Tổ Hằng đã dùng một nguyên lý như thế để tính thể tích quả cầu từ hơn một nghìn năm trước đó.
 
-*Nguồn: Cavalieri, Exercitationes geometricae sex, 1647, trang 3 và 4, theo bản dịch; Wikipedia, "Cavalieri's principle".*
+*Nguồn: Cavalieri, Exercitationes geometricae sex, 1647, trang 3 và 4, theo bản dịch; MacTutor, "Zu Geng".*
 :::
 
 ::: links

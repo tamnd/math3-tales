@@ -235,9 +235,9 @@ Camille Jordan was born in Lyon in 1838. He was trained as an engineer and worke
 ::: card
 **How it happened · Cloth and books**
 
-If you push a pack of cards so that it slides, it becomes crooked, but it still has the same cards. So it still takes up the same amount of space. Bonaventura Cavalieri, who taught mathematics in Bologna, built a whole method on thoughts of this kind. In 1647, the year in which he died, he asked his readers to think of flat figures as cloth that is woven of parallel threads, and of solid bodies as books that are made of parallel pages. He knew what was wrong with the picture, and he said so at once: real threads and pages have some thickness, and there is only a finite number of them. In China, Zu Chongzhi and his son had used the same idea for the volume of a ball more than a thousand years earlier.
+If you push a pack of cards so that it slides, it becomes crooked, but it still takes up the same amount of space. Bonaventura Cavalieri of Bologna built a whole method on thoughts of this kind. In 1647, the year of his death, he asked his readers to think of flat figures as cloth that is woven of parallel threads, and of solid bodies as books that are made of parallel pages. He said at once what was wrong with the picture: real threads and pages have some thickness, and there is only a finite number of them. In China, Zu Geng had used such a principle for the volume of a ball more than a thousand years earlier.
 
-*Source: Cavalieri, Exercitationes geometricae sex, 1647, pages 3 and 4, in translation; Wikipedia, "Cavalieri's principle".*
+*Source: Cavalieri, Exercitationes geometricae sex, 1647, pages 3 and 4, in translation; MacTutor, "Zu Geng".*
 :::
 
 ::: links

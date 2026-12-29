@@ -80,9 +80,9 @@ Giáo sư nhìn vào xô.
 ::: card
 **Một tấm thẻ cho người lớn · Đến mà xem**
 
-Trong Bảo tàng Khoa học Tự nhiên ở Brussels có một mẩu xương dài khoảng 10 cm, tìm thấy ở Ishango, nước Congo. Nó gần 20.000 năm tuổi, và có người đã khắc lên đó những vạch xếp thành nhóm. Để đếm ngày, đếm những đêm trăng, hay chỉ để cầm cho khỏi trơn? Không ai biết. *(Điều gì viết trên thẻ đều có thật. Còn lại là truyện.)*
+Trong Bảo tàng Khoa học Tự nhiên ở Brussels có một mẩu xương dài khoảng 10 cm, tìm thấy ở Ishango, nước Congo. Nó gần 20.000 năm tuổi, trên đó có những vạch khắc dường như xếp thành nhóm, chẳng hạn ba và sáu, hay bốn và tám. Có phải ai đó đã đếm bằng chúng, và đếm cái gì? Không ai biết. *(Điều gì viết trên thẻ đều có thật. Còn lại là truyện.)*
 
-*Nguồn: Viện Khoa học Tự nhiên, Brussels, "The Ishango Bone", naturalsciences.be. Về chuyện cầm cho khỏi trơn: Wikipedia, "Ishango bone".*
+*Nguồn: Viện Khoa học Tự nhiên, Brussels, "The Ishango Bone", naturalsciences.be.*
 :::
 
 ::: {.links}

@@ -196,9 +196,9 @@ NumPy is a free library for calculating with tables of numbers in the language P
 ::: card
 **Go and see · The tower that nobody pulled**
 
-The tower of Pisa leans to the south. In January 1990 it was closed to visitors, because it leaned too far. Cables were put round its third level for safety, and 870 tonnes of lead served as a weight on the other side. But nobody pulled it back with a rope. Engineers took soil away from under the raised side, 38 cubic metres in all, and the tower settled into the gap. In the end it had lost about one tenth of its lean and stood as it had stood in 1838. Since December 2001 people may go up again. It still leans, and for a leaning tower that is as it should be.
+The tower of Pisa leans to the south. Early in 1990 it was closed to visitors. In 1993 engineers put 600 tonnes of lead on the north side as a weight, and later 900. But nobody pulled the tower back with a rope. From 1999 to 2001 they took soil away from under the raised side, a little at a time, and the tower settled into the gaps. In the end it had lost half a degree, about one tenth of its lean. The engineers had wanted a change that is too small to see. Since December 2001 people may go up again. It still leans, and for a leaning tower that is as it should be.
 
-*Source: J. B. Burland, M. Jamiolkowski, C. Viggiani, "Leaning Tower of Pisa: Behaviour after Stabilization Operations", International Journal of Geoengineering Case Histories, volume 1; Wikipedia, "Leaning Tower of Pisa".*
+*Source: J. B. Burland, M. B. Jamiolkowski, C. Viggiani, "Leaning Tower of Pisa: Behaviour after Stabilization Operations", International Journal of Geoengineering Case Histories, volume 1, issue 3.*
 :::
 
 ::: links

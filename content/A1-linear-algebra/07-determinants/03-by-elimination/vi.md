@@ -196,9 +196,9 @@ NumPy là một thư viện miễn phí để tính toán với các bảng số
 ::: card
 **Có thật đấy · Ngọn tháp chẳng ai kéo**
 
-Tháp Pisa nghiêng về phía nam. Tháng 1 năm 1990, nó bị đóng cửa vì nghiêng quá. Người ta quấn cáp quanh tầng thứ ba để giữ an toàn, và đặt 870 tấn chì làm đối trọng ở phía bên kia. Nhưng không ai lấy dây kéo nó về. Các kỹ sư lấy bớt đất dưới phía bị nhấc lên, tất cả 38 mét khối, và ngọn tháp lún dần vào chỗ trống. Cuối cùng nó bớt nghiêng được khoảng một phần mười, và đứng đúng như hồi năm 1838. Từ tháng 12 năm 2001, khách lại được trèo lên. Nó vẫn nghiêng, và đã là tháp nghiêng thì phải thế.
+Tháp Pisa nghiêng về phía nam. Đầu năm 1990, nó đóng cửa không cho khách vào. Năm 1993, các kỹ sư đặt 600 tấn chì ở phía bắc làm đối trọng, về sau tăng lên 900 tấn. Nhưng không ai lấy dây kéo nó về. Từ năm 1999 đến 2001, họ lấy bớt đất dưới phía bị nhấc lên, mỗi lần một ít, và ngọn tháp lún dần vào chỗ trống. Cuối cùng nó bớt nghiêng nửa độ, tức khoảng một phần mười. Họ chỉ muốn một thay đổi nhỏ đến mức mắt không thấy. Từ tháng 12 năm 2001, khách lại được trèo lên. Nó vẫn nghiêng, và đã là tháp nghiêng thì phải thế.
 
-*Nguồn: J. B. Burland, M. Jamiolkowski, C. Viggiani, "Leaning Tower of Pisa: Behaviour after Stabilization Operations", International Journal of Geoengineering Case Histories, tập 1; Wikipedia, "Leaning Tower of Pisa".*
+*Nguồn: J. B. Burland, M. B. Jamiolkowski, C. Viggiani, "Leaning Tower of Pisa: Behaviour after Stabilization Operations", International Journal of Geoengineering Case Histories, tập 1, số 3.*
 :::
 
 ::: links

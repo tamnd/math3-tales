@@ -215,9 +215,9 @@ Before he put out the lamp, he looked into his trouser pocket once more. The mag
 ::: card
 **At work today · Sixty-four patterns**
 
-Many photographs on a telephone or in the internet are JPEG files. The method cuts the picture into small blocks of eight by eight points. For each block it does not write down the points themselves. It writes down how much one needs of each of 64 fixed patterns, and these patterns are called *basis functions*. The eye is not good at seeing the finest patterns, and so their numbers may be rough. That saves the space. Nasir Ahmed proposed the calculation behind it in 1972, to compress pictures. He published it in January 1974 with T. Natarajan and K. R. Rao. The JPEG standard followed in 1992.
+A JPEG file is a photograph that takes little space. The method cuts the picture into small blocks of eight by eight points. For each block it does not write down the points themselves. It writes down how much one needs of each of 64 fixed patterns, the *basis signals*. Then it rounds these numbers, and only what the eye would hardly miss is lost. Nasir Ahmed asked for money to study the calculation behind it in 1972. He did not get it: one reviewer found the idea "too simple". He worked on it all the same, with T. Natarajan and K. R. Rao, and it was printed in January 1974. The JPEG standard followed in 1992.
 
-*Source: "JPEG" and "Discrete cosine transform", Wikipedia.*
+*Source: N. Ahmed, "How I Came Up with the Discrete Cosine Transform", Digital Signal Processing 1, 1991; G. K. Wallace, "The JPEG Still Picture Compression Standard", 1991; jpeg.org.*
 :::
 
 ::: card

@@ -190,17 +190,17 @@ Trước lúc hai anh em ra về, cô Gwen đã ghé vào với một trang gi�
 ::: card
 **Có người đã nhầm · Một nghìn đô la cho một lần đổi lẻ**
 
-Năm 1880, cả nước Mỹ mê mẩn một cái hộp dẹt có mười lăm quân đánh số và một ô trống. Người chơi phải đẩy các quân về đúng thứ tự. Tương truyền người nghĩ ra nó là một ông trưởng bưu điện tên Noyes Chapman. Về sau, nhà làm câu đố Sam Loyd nói đó là sáng kiến của mình, và điều ấy không đúng. Ông treo giải 1.000 đô la cho ai bắt đầu với chỉ hai quân 14 và 15 bị ngược mà xếp lại được. Tiền của ông chẳng mất đi đâu. Ngay từ 1879, hai nhà toán học Johnson và Story đã chứng minh rằng không thể làm được, và họ đã đếm chẵn lẻ.
+Năm 1880, cả nước Mỹ mê mẩn một cái hộp dẹt có mười lăm quân đánh số và một ô trống. Người chơi phải đẩy các quân về đúng thứ tự. Người nghĩ ra nó là Noyes Chapman, trưởng bưu điện ở Canastota. Về sau, nhà làm câu đố Sam Loyd nói đó là sáng kiến của mình, và điều ấy không đúng. Ông kể có giải 1.000 đô la cho ai bắt đầu với chỉ hai quân 14 và 15 bị ngược mà xếp lại được, và chưa ai lĩnh giải. Tiền ấy rất an toàn. Từ 1879, Johnson đã chứng minh rằng đổi lẻ thì không thể, còn Story chứng minh rằng đổi chẵn thì luôn được.
 
-*Nguồn: Wikipedia, "15 puzzle", dẫn Johnson và Story (1879) cùng Slocum và Sonneveld.*
+*Nguồn: Edward Winter, "Samuel Loyd", chesshistory.com, có thư của Jerry Slocum; Aaron Archer, "A Modern Treatment of the 15 Puzzle", 1999; MathWorld, "15 Puzzle".*
 :::
 
 ::: card
 **Có thật đấy · Mọi cách ngồi của tám quả chuông**
 
-Trong nhiều tháp chuông nhà thờ ở Anh, người ta không rung chuông theo giai điệu. Họ rung các hoán vị. Mỗi quả chuông đánh một tiếng, rồi tất cả đánh lại theo một thứ tự mới, và mỗi quả chỉ được dịch đi một chỗ, vì nó nặng và cứ đung đưa theo ý nó. Rung mỗi thứ tự đúng một lần thì gọi là một "extent". Với sáu chuông có 720 thứ tự, mất chừng nửa giờ. Với tám chuông có 40.320. Trên chuông tháp, việc ấy mới làm được một lần, ở Loughborough năm 1963, và mất gần mười tám giờ. Với mười hai chuông thì phải mất hơn ba mươi năm.
+Ở nhiều nhà thờ Anh, người ta không rung chuông theo giai điệu. Họ rung các hoán vị. Mỗi quả chuông đánh một tiếng, rồi tất cả đánh lại theo thứ tự mới, và mỗi quả chỉ được dịch đi một chỗ, vì nó nặng và cứ đung đưa theo ý nó. Rung mỗi thứ tự đúng một lần thì gọi là một "extent". Mỗi thứ tự mất chừng hai giây. Vậy sáu chuông với 720 thứ tự cần chưa đến nửa giờ. Tám chuông có 40.320 thứ tự. Mỗi người một chuông thì việc ấy mới làm được một lần, ở Loughborough tháng 7 năm 1963, mất 17 giờ 58 phút. Mười hai chuông thì cần khoảng ba mươi năm.
 
-*Nguồn: Wikipedia, "Change ringing" và "Method ringing".*
+*Nguồn: Burkard Polster và Marty Ross, "Ringing the changes", Plus Magazine; Loughborough Bellfoundry Trust, "James Barham: 300 years".*
 :::
 
 ::: links

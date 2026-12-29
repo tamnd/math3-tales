@@ -244,9 +244,9 @@ Jamshid al-Kashi worked in Samarkand, at the observatory of Ulugh Beg, who was a
 ::: card
 **Go and see · A ship that came up in small steps**
 
-On 10 August 1628 the Swedish warship *Vasa* sailed for the first time. After about 1,300 metres she sank, in 32 metres of water. In 1956 Anders Franzén found her. Divers dug six tunnels through the mud under the ship, and steel cables went through the tunnels. In 1959 she was lifted eighteen times, a little each time, and each time she was carried into water that was less deep. On 24 April 1961, a few minutes after nine in the morning, she came up into the air. She stands in a museum in Stockholm.
+On 10 August 1628 the Swedish warship *Vasa* sailed for the first time. After about 1,300 metres she sank, in 32 metres of water. In 1956 Anders Franzén found her. Divers dug six tunnels through the mud under the ship, and steel cables went through the tunnels. In August and September 1959 she was lifted and moved in 18 stages, until she lay in only 17 metres of water. On 24 April 1961, a few minutes after nine in the morning, she came up into the air. She stands in a museum in Stockholm.
 
-*Source: Vasa Museum, "When was Vasa salvaged?"; Wikipedia, "Vasa (ship)".*
+*Source: Vasa Museum, "Vasa's timeline" and "The Salvage", vasamuseet.se.*
 :::
 
 ::: links
