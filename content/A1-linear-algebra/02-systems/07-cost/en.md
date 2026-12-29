@@ -178,7 +178,7 @@ The **cost** of a method is the number of steps that it needs, written with the 
 
 The reason is Alice's pile. If there are still $m$ rows below, each of them needs one division, and then a multiplication and a subtraction for each of the $m+1$ numbers that remain. That is one sheet with $m(2m+3)$ steps, and one adds up the sheets:
 
-$$\sum_{m=1}^{n-1}m(2m+3)=2\left(1^2+2^2+\dots+(n-1)^2\right)+3\left(1+2+\dots+(n-1)\right)=\frac{(n-1)n(4n+7)}{6}$$
+$$\begin{aligned}\sum_{m=1}^{n-1}m(2m+3)&=2\left(1^2+2^2+\dots+(n-1)^2\right)\\&\quad+3\left(1+2+\dots+(n-1)\right)=\frac{(n-1)n(4n+7)}{6}\end{aligned}$$
 
 | Goods | Steps, there and back | Percy, 5 seconds a step | A machine with a billion steps a second |
 |---|---|---|---|
