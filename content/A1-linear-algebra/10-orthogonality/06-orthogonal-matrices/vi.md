@@ -1,249 +1,177 @@
 ---
-title: Cỗ máy không làm thay đổi khoảng cách
+title: Cỗ máy giữ nguyên khoảng cách
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cột đã đứng, tấm ván đã treo trên ba cánh tay vuông góc. Chỉ còn cây đàn vẫn ở trong góc, chỗ mà các nốt trầm kêu to quá. Dòng thứ năm trong nắp đàn viết: *Dời cây đàn đi, mà không làm thay đổi khoảng cách nào trong nó.* Ngoài cửa hậu có một cái thùng của ông Edmund, trên thùng ghi một con số được bảo đảm.
+Cái khuôn thiếc trong bếp giáo sư Abel già hơn cả giáo sư, và ngần ấy năm nó chưa một lần nhìn nhầm người bánh gừng. Bánh nướng xong, người ta úp khuôn lên. Vừa khít thì là người bánh gừng. Không vừa thì là bánh quy.
+
+Chiều nay mười một người bánh đã nằm ngay ngắn trên khay, chỉ người thứ mười hai không còn chỗ, vì cậu ta nằm ngang. Phải xoay cậu ta lại. Nhưng bánh còn mềm, ai lấy ngón tay đẩy bánh mềm thì được bánh quy. Đúng việc này thì bây giờ đã có máy: bác William vừa đóng xong, bằng chỗ đồng thau còn thừa từ cái lán.
+
+Máy có một mặt gỗ sồi kẻ ô, phía trước là hai cây kim đồng muốn chỉ đi đâu cũng được. Điểm giữa mặt gỗ bao giờ cũng ở yên. Kim thứ nhất cho biết chỗ $(1;0)$ sẽ đi đâu, kim thứ hai cho biết chỗ $(0;1)$ sẽ đi đâu. Chỉ chỉnh được có thế, và thế là đủ. Chỗ $(3;4)$ cách điểm giữa ba bước theo hướng này và bốn bước theo hướng kia, nên nó sẽ đến ba lần kim thứ nhất cộng bốn lần kim thứ hai. Một cỗ máy như vậy là một ma trận, và hai cây kim là hai cột của nó.
+
+"Các cháu cứ chỉnh tùy thích," giáo sư nói. "Miễn là lúc ra cậu ta y như lúc vào, chỉ xoay đi thôi."
+
+Cái khuôn thiếc sẽ làm trọng tài. Khuôn vừa khi khoảng cách giữa hai chỗ bất kỳ trên người bánh vẫn như trước. Phải để hai cây kim thế nào mới được như vậy?
+
+![Hình 1. Mặt gỗ kẻ ô, hai cây kim đồng và người bánh gừng. Rốn cậu ta là một hạt nho khô, nằm đúng điểm giữa.](figs/01-vi.svg)
+
+## Không mất một vụn bánh nào
+
+Oliver biết một con số nghe như sinh ra cho việc này. Định thức cho biết diện tích lớn lên bao nhiêu lần. Cậu không muốn có gì thay đổi, nên cậu muốn định thức bằng $1$. Cậu để yên kim thứ nhất ở $(1;0)$ và đặt kim thứ hai ở $(1;1)$:
+
+$$S=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad\det S=1\cdot1-0\cdot1=1$$
+
+Người bánh chui ra xiêu vẹo, như đang đi ngược gió. Giáo sư đặt cậu ta lên cân, không mất một vụn nào. Nhưng khuôn không vừa.
+
+![Hình 2. Máy thứ nhất. Bột vẫn nhiều như trước, nhưng người bánh ngả ra ngoài khuôn.](figs/02-vi.svg)
+
+Định thức chỉ đếm bột bánh. Khoảng cách thì nó không biết, mà trong các khoảng cách, cái đã dài ra, cái đã ngắn lại. Hai chỗ $(1;1)$ và $(-1;1)$ trước đó cách hạt nho khô bằng nhau. Bây giờ chỗ thứ nhất nằm ở tổng của hai cây kim, chỗ thứ hai nằm ở hiệu của chúng. Tổng và hiệu chỉ dài bằng nhau khi hai cây kim vuông góc, mà hai cây kim này thì không.
+
+## Vuông góc rồi mà vẫn quá to
+
+Thế là hai cây kim được chuyển tới $(1;1)$ và $(-1;1)$. Tích của chúng là $-1+1=0$. Lần này người bánh xoay đi $45$ độ, tay chân đâu ra đấy, chỉ có điều to kềnh. Cái khuôn nằm gọn trên bụng cậu ta như con tem trên phong bì.
+
+![Hình 3. Máy thứ hai. Mọi khoảng cách dài ra cùng một số lần, và cậu ta nặng gấp đôi.](figs/03-vi.svg)
+
+Giáo sư khen cỗ máy này rất hợp với những hôm đông khách. Nhưng nó vẫn sai. Kim nào cũng dài $\sqrt2\approx1{,}41$, nên mũi tên nào cũng dài gấp $1{,}41$ lần. Chỗ $(1;0)$ sẽ tới đầu kim thứ nhất. Muốn nó vẫn cách hạt nho khô đúng $1$ thì kim phải dài $1$, và kim thứ hai cũng vậy.
+
+Vậy có hai điều kiện: dài $1$ và vuông góc. Đó chính là những cây thước hoàn hảo bên bờ ao vịt. Alice đặt hai cây kim ở $(\tfrac35;\tfrac45)$ và $(-\tfrac45;\tfrac35)$:
+
+$$Q=\frac15\begin{pmatrix}3&-4\\4&3\end{pmatrix}$$
+
+Người bánh ra, xoay đi khoảng $53$ độ. Cái khuôn úp xuống, kêu tách một tiếng.
+
+| Khoảng cách từ hạt nho khô tới | lúc đầu | máy thứ nhất | máy thứ hai | máy thứ ba |
+|---|---:|---:|---:|---:|
+| (1; 0) | 1 | 1 | 1,41 | 1 |
+| mũi, (0; 1) | 1 | 1,41 | 1,41 | 1 |
+| bàn tay giơ lên, (1; 1) | 1,41 | 2,24 | 2 | 1,41 |
+| (−1; 1) | 1,41 | 1 | 2 | 1,41 |
+
+![Hình 4. Máy thứ ba. Hai cây kim là hai cây thước hoàn hảo, và khuôn vừa khít.](figs/04-vi.svg)
+
+## Vì sao chỗ nào khuôn cũng vừa
+
+Bốn chỗ đâu phải là tất cả. Oliver đã có lần tin vào ba tảng đá, nên cậu hỏi ngay những chỗ còn lại thì sao. Lý do cũng ở bờ ao. Mũi tên $(x_1;x_2)$ đi tới $x_1\mathbf q_1+x_2\mathbf q_2$. Đo bằng những cây thước hoàn hảo thì bình phương các tọa độ cộng lại bằng bình phương độ dài, nên bình phương độ dài của mũi tên mới là $x_1^2+x_2^2$. Mũi tên cũ cũng đúng như thế.
+
+Điều này đúng cho mọi mũi tên, kể cả mũi tên nối cái mũi với bàn tay giơ lên, vì máy đưa hiệu tới hiệu. Vậy mọi khoảng cách đều giữ nguyên. Các góc cũng giữ nguyên theo, vì tam giác đã biết ba cạnh thì không còn được chọn góc nào nữa. Mà khoảng cách và góc đều như cũ thì khuôn phải vừa.
+
+Một ma trận vuông có các cột là những cây thước hoàn hảo, nghĩa là các cột trực chuẩn, được gọi là **ma trận trực giao**. Cái tên hơi khiêm tốn. Nó chỉ nhắc tới góc vuông, nhưng độ dài $1$ cũng là điều bắt buộc. Cả hai điều kiện nằm gọn trong bảng các tích, và bảng ấy phải là ma trận đơn vị:
+
+$$Q^{\mathsf T}Q=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I$$
+
+Với máy thứ nhất, bảng các tích có hai hàng $(1;1)$ và $(1;2)$, với máy thứ hai là $(2;0)$ và $(0;2)$. Nhìn bảng là biết ngay điều mà cái khuôn đã phát hiện.
+
+## Đường về
+
+Người bánh đã bị xoay sang trái, còn chỗ trống trên khay lại cần cậu ta xoay sang phải. Vậy trước hết phải đưa cậu ta về như cũ. Đưa về nghĩa là cần một cỗ máy làm ngược lại máy kia, mà từ những chương trước ta đã biết, tìm một ma trận nghịch đảo có khi mất cả buổi tối.
+
+Ở đây thì không mất gì. Hãy đọc lại dòng công thức trên: làm $Q$ rồi làm $Q^{\mathsf T}$ thì như chưa làm gì. Vậy cỗ máy cho đường về chính là $Q^{\mathsf T}$, chỉ cần đổi hàng thành cột. Hai cây kim lúc ấy chỉ tới $(\tfrac35;-\tfrac45)$ và $(\tfrac45;\tfrac35)$. Với máy thứ nhất, mẹo này hỏng, vì đường về của máy ấy có hai kim $(1;0)$ và $(-1;1)$, không phải là $S^{\mathsf T}$.
+
+Với ma trận vuông, làm theo thứ tự kia cũng được, $QQ^{\mathsf T}=I$, nên các hàng cũng là những cây thước hoàn hảo. Với ma trận không vuông thì phải cẩn thận. Giáo sư để bánh nguội trên một cái giá nghiêng, và có một cỗ máy đặt bánh lên đó. Nó có hai cây kim, mỗi kim ba con số, $\tfrac13(2;-2;1)$ và $\tfrac13(1;2;2)$, và đó cũng là hai cây thước hoàn hảo. Lên giá, người bánh vẫn giữ mọi khoảng cách, và $Q^{\mathsf T}$ đưa cậu ta về được. Nhưng một con ruồi đang bay giữa bếp thì không: cho nó đi qua $Q^{\mathsf T}$ rồi qua $Q$, nó sẽ đậu trên giá, ở đúng hình chiếu của mình. Vì vậy chỉ ma trận vuông mới được mang tên "trực giao".
+
+![Hình 5. Cỗ máy có hai cây kim trong không gian đặt người bánh lên giá nghiêng. Dáng người vẫn y nguyên, nhưng không tới được chỗ nào ngoài mặt giá.](figs/05-vi.svg)
+
+## Bàn tay bên kia
+
+Trên mặt gỗ có bao nhiêu cỗ máy trực giao? Kim thứ nhất muốn chỉ đi đâu cũng được, miễn là dài $1$. Giả sử nó chỉ tới $(\tfrac35;\tfrac45)$. Kim thứ hai phải vuông góc với nó và cũng dài $1$, nên chỉ còn đúng hai chỗ.
+
+![Hình 6. Đặt xong kim thứ nhất, kim thứ hai chỉ còn hai chỗ để chọn.](figs/06-vi.svg)
+
+Một chỗ thì ta biết rồi. Alice thử chỗ kia, $(\tfrac45;-\tfrac35)$. Mọi khoảng cách đều đúng, vậy mà xoay kiểu gì khuôn cũng không vừa. Từ trước đến giờ người bánh vẫn giơ tay trái, còn bây giờ cậu ta giơ tay phải.
+
+Cô nghĩ một lát, lật ngửa cái khuôn lại, và nó vừa khít.
+
+![Hình 7. Máy thứ tư lật người bánh qua đường đứt nét. Bây giờ cậu ta giơ tay bên kia.](figs/07-vi.svg)
+
+Máy này không xoay mà **lật**. Đường thẳng theo hướng $(2;1)$ ở yên, còn mọi thứ khác sang phía bên kia của nó, như trong gương. Định thức nhận ra ngay điều đó. Ma trận trực giao giữ nguyên mọi diện tích, nên định thức chỉ có thể là $1$ hoặc $-1$, và dấu của nó cho biết người bánh đang ngửa hay sấp.
+
+| | phép quay | phép lật |
+|---|---|---|
+| Kim thứ hai | quay kim thứ nhất sang trái một góc vuông | quay kim thứ nhất sang phải một góc vuông |
+| Định thức | 1 | −1 |
+| Cái khuôn | vừa | lật khuôn lại mới vừa |
+| Chỗ nào ở yên | chỉ có điểm giữa, trừ khi không quay chút nào | cả một đường thẳng, là tấm gương |
+| Làm hai lần | góc quay gấp đôi | như chưa làm gì |
+
+Trên mặt gỗ không có loại thứ ba, và quay mãi cũng không thành lật. Muốn lật thì phải nhấc người bánh lên khỏi bàn. Với một quả táo thì hơi khác. Hãy xoay quả táo quanh tâm của nó, hướng này rồi hướng kia, bao nhiêu lần cũng được. Cuối cùng thế nào cũng có một đường thẳng qua tâm mà mọi điểm trên đó nằm đúng chỗ lúc đầu. Có thể xiên một cái que đan theo đường ấy, rồi chỉ quay một lần quanh que là được đúng kết quả kia.
+
+::: {.verse}
+**Lời phán của cái khuôn**
+
+| Xoay xuôi xoay ngược mặc lòng,
+| Khuôn đem ướm lại vẫn không lệch gì.
+| Có khi úp mặt nằm ì,
+| Chỉ cần lật cả khuôn đi là vừa.
+| Đẩy nghiêng, kéo dãn thì chừa:
+| Bánh kia khuôn nọ chẳng ưa nhau nào.
 :::
 
-Mười một giờ trưa thứ sáu, nhà hát hết sạch vé. Chín trăm người đã mua vé nghe một cây đàn còn đứng sai chỗ. Ai mua cũng hỏi có kịp không, và bác William đã đáp "Kịp, kịp" đúng chín trăm lần.
+## Một vụn bánh, một nghìn lần
 
-Cô Eleanor nghe đủ cả chín trăm. Cô ngồi ở hàng ghế đầu, áo khoác vẫn mặc trên người.
+Không làm bánh thì cỗ máy này dùng để làm gì? Để dùng ở mọi chỗ mà một vật phải xoay đi xoay lại: tấm ảnh trên màn hình, cánh tay rô-bốt, một phép tính dài. Không máy nào chính xác tuyệt đối. Giả sử một vụn bánh nằm lệch chỗ đúng của nó một phần nghìn đơn vị. Máy coi mũi tên nhỏ ấy như mọi mũi tên khác. Máy trực giao giữ nguyên độ dài của nó, kể cả sau một nghìn lần, còn hai máy kia thì không.
 
-## Hai chiếc kim đồng
+| Số lần chạy | vụn bánh trong máy thứ nhất | trong máy thứ hai | trong máy thứ ba |
+|---:|---:|---:|---:|
+| 0 | 0,001 | 0,001 | 0,001 |
+| 20 | 0,020 | 1,024 | 0,001 |
+| 1000 | 1,000 | lớn hơn cả căn bếp | 0,001 |
 
-Trong thùng là một cái sàn. Sàn thấp, rộng bằng cả căn phòng, ghép bằng những nan gỗ hẹp xếp cạnh nhau. Nan nào cũng trượt được dọc theo nan bên cạnh, còn cả cái sàn thì xoay được. Đằng trước có hai chiếc kim đồng. Người ta quay được kim, kéo dài nó ra, và đẩy nó ngắn lại.
+![Hình 8. Một sai số nhỏ, sau hai mươi lần chạy thì ra sao. Chỉ trong máy thứ ba nó vẫn nhỏ như lúc đầu.](figs/08-vi.svg)
 
-"Kim này cho biết một bước sang phải sẽ đi về đâu," ông Edmund nói. "Kim kia cho biết một bước ra sau sẽ đi về đâu. Mọi thứ khác cứ thế mà theo."
+Mỗi lần chạy có thể thêm sai số mới, nhưng không sai số cũ nào bị phóng to. Vì thế, hễ được chọn thì máy tính chọn ma trận trực giao.
 
-"*Mọi* thứ ạ?" Alice hỏi.
+## Con đường đã đi
 
-"Cây đàn đứng cách cái đinh ba bước sang phải và bốn bước ra sau. Vậy nó sẽ tới chỗ ba lần kim này cộng bốn lần kim kia. Chứ còn tới đâu được nữa?"
+![Hình 9. Từ một người bánh xiêu vẹo đến cỗ máy chạy ngược lại được.](figs/09-vi.svg)
 
-Không ai nghĩ ra chỗ nào khác. Dưới hai chiếc kim có tấm biển đồng, mỗi kim một cột:
+Vậy đó là việc của một cỗ máy có các cột là những cây thước hoàn hảo: nó đưa mọi vật đi chỗ khác mà không làm vật nào đổi hình dạng. Người bánh thứ mười hai được xoay về đúng chiều và nằm cùng hàng với các bạn cho tới bốn giờ. Người bánh xiêu vẹo ăn cũng ngon y như vậy.
 
-$$\begin{bmatrix}0{,}8&1\\-0{,}6&0{,}5\end{bmatrix}$$
-
-Oliver biết cách lấy một con số ra khỏi tấm biển như thế. Cậu nhân chéo ngay trên nắp thùng. "Không phẩy tám nhân một nửa, trừ đi một nhân âm không phẩy sáu. Là không phẩy bốn với không phẩy sáu. Một!"
-
-"Thì tôi sơn trên thùng rồi còn gì," ông Edmund nói.
-
-"Con số này mình gặp hồi đo mảnh đất rồi," Oliver giảng cho cả nhà. "Nó cho biết một vật to lên bao nhiêu lần. Mà đây là một. Vậy chẳng có gì to ra, cũng chẳng có gì nhỏ đi. Không có gì thay đổi hết!"
-
-"Tôi đã thử với chuồng thỏ," ông Edmund nói. "Thử xong, sàn chuồng vẫn rộng như cũ, không sai một phân vuông. Lũ thỏ không phàn nàn gì."
-
-Cô Verity, như mọi khi, đang nằm dưới gầm đàn. "Thế còn dây của tôi?" giọng cô vọng ra.
-
-"Nó giữ nguyên *mọi thứ* cô ạ," Oliver nói. "Số một mà."
-
-Alice nhìn mấy nan gỗ. "Nếu không có gì thay đổi," cô nói, "thì sao nan lại phải trượt?"
-
-"Để chạy cho êm," ông Edmund đáp.
-
-Bây giờ bạn biết đúng bằng Oliver lúc ấy: hai chiếc kim, và một số một. Bạn có đặt cây đàn lên không?
-
-Họ đã đặt. Phải tám người và hai tấm ván mới đưa nổi nó lên, rồi vành đàn đen bóng được kẹp chặt khắp xung quanh.
-
-![Hình 1. Cây đàn trên sàn nan gỗ. Hai chiếc kim đồng đằng trước cho biết một bước sang phải và một bước ra sau sẽ đi về đâu.](figs/1-slats.svg)
-
-## Mười một
-
-Ông Edmund kéo cần.
-
-Không một tiếng động. Các nan bắt đầu bò đi, nan phía sau bò xa hơn nan phía trước một chút, như cỗ bài bị ta lấy một ngón tay đẩy cho xô đi. Nắp đàn khẽ rên.
-
-Rồi một tiếng nổ như súng.
-
-Tiếng thứ hai theo liền, rồi nhiều tiếng quá, không ai đếm kịp. Có cái gì rít qua không khí và vạch một đường lên tấm màn nhung. Ông Edmund lấy cả người đè lên cần. Các nan đứng lại. Chúng mới đi được chừng một gang tay hẹp.
-
-"Lùi lại," cô Verity nói, rất khẽ.
-
-Nó lùi lại. Những dây còn sống vẫn cùng nhau ngân, và mãi lâu sau mới im. Cô Verity chui đầu vào dưới nắp và đếm thành tiếng. Đến mười một thì cô dừng.
-
-Cô Eleanor đã đứng bật dậy từ tiếng nổ đầu tiên. Cô bước tới mép sân khấu, nhìn vào trong cây đàn của mình, như người ta nhìn một người đang ốm.
-
-"Thôi," cô nói, rất lịch sự, "thế là xong."
-
-Cô cài nốt chiếc cúc áo trên cùng rồi đi ra, giữa chín trăm chiếc ghế trống. Người ta nghe rõ từng bước chân cô, và không nghe gì khác.
-
-## Số một đã hứa điều gì
-
-Oliver không dám nhìn ai, nên cậu nhìn xuống sàn. Cậu lấy phấn vẽ một ô vuông, mỗi cạnh một mét, rồi vẽ bên cạnh cái hình mà hai chiếc kim sẽ biến nó thành.
-
-"Vẫn rộng như cũ," một lúc sau cậu nói. "Cái đó đúng. Bằng chằn chặn."
-
-Rồi cậu đo chéo, từ góc này sang góc kia. Trong ô vuông, cả hai đường chéo đều dài 1,41 mét. Trong hình bên cạnh, một đường dài 1,80, còn đường kia 1,12.
-
-Cô Verity đặt một sợi dây đứt xuống bên cạnh. "Dây trầm là dây dài nhất," cô nói. "Để thẳng thì không vừa, nên nó phải nằm chéo, gác lên trên những dây khác. Cứ hai bước ra sau thì một bước sang phải."
-
-Oliver tính, dù chẳng muốn chút nào.
-
-$$1\cdot(0{,}8;\,-0{,}6)+2\cdot(1;\,0{,}5)=(2{,}8;\;0{,}4)$$
-
-Nó đang dài 2,24, và nó sẽ phải dài 2,83.
-
-"Dây trong đàn đã căng hết sức chịu rồi," cô Verity nói. "Thêm một phần trăm là nó đi. Cháu đòi nó thêm hơn một phần tư."
-
-![Hình 2. Một ô vuông cạnh một mét, và cái hình mà hai chiếc kim biến nó thành. Mặt sàn vẫn rộng như cũ. Một đường chéo dài ra, đường chéo kia ngắn lại.](figs/2-square.svg)
-
-"Con số ấy chỉ nói về mặt sàn thôi," Oliver nói. "Cháu hỏi có gì thay đổi không, còn nó trả lời là *diện tích* có thay đổi không. Nó không nói dối. Tại cháu không nghe xem nó đang nói chuyện gì."
-
-Chưa bao giờ ông Edmund im lâu đến thế. Ông cầm cây cọ sơn, đi ra chỗ cái thùng, và viết thêm vào sau con số bảo đảm: *về diện tích*.
-
-Cô Verity mở hòm đồ, xếp ra tất cả số dây trầm mà cô có. Cô xếp đi xếp lại hai lần, cũng chẳng thêm được sợi nào.
-
-"Mười," cô nói.
-
-"Mua thêm ở đâu được?" bác William hỏi.
-
-"Trên thành phố. Thứ hai."
-
-## Dọc ba bước, dọc bốn bước
-
-Tối đến, mọi người sang bác thợ bánh mì ăn xúp. Oliver bảo cậu không đói. Cậu ngồi trên sân khấu, cạnh cái đinh đồng, tì cằm lên đầu gối.
-
-*Không làm thay đổi khoảng cách nào trong nó.* Nhưng kiểm tra kiểu gì bây giờ? Từ con ốc này đến con ốc kia là một khoảng cách, từ dây nào đến phím nào cũng là một khoảng cách.
-
-Cậu nhìn hai thanh đồng dưới sàn, vì chúng nằm ngay đó. Hôm thứ hai họ đã chỉnh cho chúng vuông góc. Ba bước dọc thanh này, bốn bước dọc thanh kia, tới dấu thập phấn, cách cái đinh năm mét. Cậu nhìn cây đàn trong góc. Ba bước dọc tường, bốn bước ra sau, cũng thành năm.
-
-Ba bước, rồi bốn bước. *Ba bước, rồi bốn bước.*
-
-"Nó ở dưới sàn," Oliver nói, chẳng với ai cả.
-
-Cậu chạy băng qua quảng trường Đồng Hồ, quên cả áo khoác. Lúc quay lại, cậu kéo theo cả nhà, thêm cả bác thợ bánh mì, tay vẫn còn cầm thìa.
-
-"Chúng không phải chỉ là thước đâu!" cậu hét lên khi mọi người còn chưa qua hết cửa. "Chúng là *hai chiếc kim*! Bà cụ đã gắn hai chiếc kim của cỗ máy xuống sàn!"
-
-Rồi cậu nói lại cho có đầu có đuôi. Lấy một quãng đường bất kỳ trong cây đàn, sang phải chừng này, ra sau chừng kia. Dời xong, nó vẫn đi đúng chừng này dọc theo kim thứ nhất và chừng kia dọc theo kim thứ hai. Nếu mỗi kim dài đúng một, và hai kim vuông góc với nhau, thì phép tính với các bình phương vẫn là phép tính cũ. Vậy quãng đường vẫn dài như cũ. Quãng nào cũng thế.
-
-"Nghĩa là đo kim này," cô Clara nói chậm rãi, "đo kim kia, rồi đo cái góc ở giữa. Ba thứ. Thế là đúng cho mọi con ốc, mọi sợi dây?"
-
-"Cho tất cả ạ. Mình còn chẳng cần biết có bao nhiêu cái."
-
-Ông Edmund cầm đèn quỳ xuống. Kim thứ nhất nằm đúng theo hướng thanh đồng của nó. Từ đầu nó đã đúng rồi. Chỉ có kim thứ hai là dài quá và ngả đi.
-
-"Tôi thấy để thế trông nó nhanh hơn," ông Edmund nói.
-
-Ông đặt nó nằm dọc theo thanh đồng kia và đẩy vào cho đến khi còn đúng một mét. Tấm biển mới ghi:
-
-$$\begin{bmatrix}0{,}8&0{,}6\\-0{,}6&0{,}8\end{bmatrix}$$
-
-Oliver nhân chéo. Lần này cậu không vội. "Không phẩy sáu tư với không phẩy ba sáu," cậu nói. "Lại là một."
-
-"Nhỡ lại hỏng thì sao?" cô Verity hỏi. "Làm thế nào cho nó quay về?"
-
-"Đặt tấm biển nằm nghiêng ra," giáo sư nói. "Cho hàng thành cột. Đó là hai chiếc kim của đường về." Họ thử với dấu thập phấn ở chỗ $(4{,}8;\,1{,}4)$, và nó về đúng trong góc, chỗ ba và bốn. "Cỗ máy khác bắt mình tính toát mồ hôi mới cho biết đường về," giáo sư nói. "Cỗ này cho không."
-
-::: verse
-| Ô vuông bị đẩy xiên ra,
-| Sàn nhà vẫn rộng như là hôm qua.
-| Số rằng: "Chẳng có chi mà!"
-| Mà dây mười một sợi đà đứt ngang.
-|
-| Đo xem hai chiếc kim vàng:
-| Cùng dài một mét, hai đàng vuông nhau.
-| Đẩy đi, khoảng cách trước sau
-| Vẫn nguyên như thế, cần đâu phải dò.
-:::
-
-(Khuya hôm ấy ông Edmund sơn mấy câu này lên thùng. Thùng còn khối chỗ.)
-
-Oliver chỉ xin một thứ. Cậu lấy sợi chỉ trong hộp kim chỉ của cô Eleanor, vẫn nằm ở hàng ghế đầu, buộc chéo qua lòng đàn đang mở, căng hết mức. Rồi cậu gật đầu.
-
-Các nan không nhúc nhích. Cả mặt sàn xoay đi liền một khối, chậm như một con tàu, và cây đàn ngồi trên đó y như đã ngồi trong góc. Sợi chỉ còn không buồn rung. Khi đồng hồ trên tháp điểm chín giờ, cây đàn đã đứng trên dấu thập, cách cái đinh năm mét, như trước.
-
-![Hình 3. Sân khấu nhìn từ trên xuống. Cây đàn đi từ trong góc ra dấu thập. Trước thì ba và bốn tính theo tường, sau thì ba và bốn tính theo hai thanh đồng, lần nào cũng cách cái đinh năm mét.](figs/3-stage.svg)
-
-Bây giờ hai chiếc kim là của bạn, và bạn muốn làm đứt bao nhiêu dây cũng được.
-
-::: {.play #two-hands}
-![](figs/play-still.svg)
-
-**Hai chiếc kim.** Kim thứ nhất đã đúng. Bạn đặt kim thứ hai, rồi nhìn con số và dây đàn. Có chỗ nào mà con số là 1 và dây nào cũng nguyên không? Còn một chỗ nữa dây nào cũng nguyên, mà con số lại không phải 1. Chỗ ấy có gì không ổn? Trên giấy: vẽ lên giấy kẻ ô một hình vuông với hai đường chéo, chọn xem hai cạnh sẽ đi về đâu, rồi đo lại hai đường chéo.
-:::
+Lúc ra về, Alice và Oliver đi ngang tấm biển chỉ đường ngoài hành lang. Trên biển ghi "Lối ra vườn", nhưng từ ngày bác William treo lên, nó cứ chỉ thẳng lên trần nhà. Chắc chắn có một cỗ máy xoay được nó về nằm ngang, nhưng muốn đặt hai cây kim thì phải biết góc. Ngoài hành lang không có thước đo góc, chỉ có một tấm gương cao. Một tấm gương có đưa được tấm biển về nằm ngang không?
 
 ## Bí mật toán học
 
-Một bảng số vuông $Q$ được gọi là **trực giao** nếu các cột của nó là những cây thước hoàn hảo: cột nào cũng dài một, hai cột nào cũng vuông góc với nhau. Tất cả gói được trong một dòng. Tích vô hướng của các cột chính là các số trong $Q^{\mathsf T}Q$, cho nên
+> **Ma trận trực giao** là ma trận vuông $Q$ có các cột trực chuẩn. Viết gọn: $Q^{\mathsf T}Q=I$. Khi đó
+>
+> $$\langle Q\mathbf x,Q\mathbf y\rangle=\langle\mathbf x,\mathbf y\rangle,\qquad\|Q\mathbf x\|=\|\mathbf x\|,\qquad Q^{-1}=Q^{\mathsf T}$$
+>
+> với mọi $\mathbf x,\mathbf y$. Tích của hai ma trận trực giao cũng là ma trận trực giao, và $\det Q=\pm1$.
+>
+> **Trong mặt phẳng** có đúng hai loại:
+>
+> $$\begin{pmatrix}c&-s\\s&c\end{pmatrix}\ \text{(quay)},\qquad\begin{pmatrix}c&s\\s&-c\end{pmatrix}\ \text{(lật)},\qquad c^2+s^2=1$$
+>
+> **Nếu $Q$ có số hàng nhiều hơn số cột** và $Q^{\mathsf T}Q=I$ thì nó vẫn giữ nguyên độ dài, nhưng $QQ^{\mathsf T}\ne I$. Tích này là phép chiếu lên không gian cột.
 
-$$Q^{\mathsf T}Q=I.$$
+$Q^{-1}$ là cỗ máy cho đường về, còn $\pm1$ nghĩa là "$1$ hoặc $-1$". Cặp số $(c;s)$ là kim thứ nhất. Công thức đầu tiên nói rằng tích trong không đổi, mà độ dài và góc đều tính ra từ tích trong.
 
-Ở đây $Q^{\mathsf T}$ là bảng số đặt nằm nghiêng, còn $I$ là bảng số chẳng làm thay đổi gì. Vậy đường về không tốn công: $Q^{-1}=Q^{\mathsf T}$. Bây giờ lấy một mũi tên $(x;y)$ bất kỳ và hai chiếc kim $\mathbf q_1$, $\mathbf q_2$:
+## Sổ tay của Alice
 
-$$\lVert x\,\mathbf q_1+y\,\mathbf q_2\rVert^2=x^2\,(\mathbf q_1\cdot\mathbf q_1)+2xy\,(\mathbf q_1\cdot\mathbf q_2)+y^2\,(\mathbf q_2\cdot\mathbf q_2)=x^2+y^2$$
+| Ý chính | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Ma trận trực giao | Cái khuôn úp xuống kêu tách một tiếng | Đưa vật đi mà không làm đổi hình dạng |
+| $Q^{\mathsf T}Q=I$ | Hai cây kim đồng vuông góc, dài $1$ | Kiểm tra máy mà không cần thử mọi chỗ |
+| $Q^{-1}=Q^{\mathsf T}$ | Người bánh về lại chỗ cũ | Làm ngược lại mà không mất công |
+| $\det Q=1$ | Cậu ta vẫn giơ tay ấy | Nhận ra phép quay |
+| $\det Q=-1$ | Phải lật cái khuôn | Nhận ra phép lật |
+| $\lVert Q\mathbf e\rVert=\lVert\mathbf e\rVert$ | Vụn bánh vẫn chỉ là vụn bánh | Yên tâm tính những phép tính dài |
 
-Độ dài nào cũng giữ nguyên. Mà độ dài nào cũng giữ nguyên thì tam giác nào cũng giữ nguyên, và góc nào cũng thế. Chiều ngược lại cũng đúng: bảng số nào giữ nguyên mọi độ dài thì phải trực giao.
+## Thử nghĩ xem
 
-Còn con số của Oliver, định thức ấy? Từ $Q^{\mathsf T}Q=I$ suy ra bình phương của nó bằng một. Vậy bảng số trực giao có định thức $1$ hoặc $-1$. Nhưng không được đọc ngược câu ấy, và đọc ngược thì mất mười một sợi dây.
+1. Máy nào sau đây trực giao? Máy thứ nhất có hai kim $(\tfrac5{13};\tfrac{12}{13})$ và $(-\tfrac{12}{13};\tfrac5{13})$, máy thứ hai $(2;0)$ và $(0;\tfrac12)$, máy thứ ba $(0;1)$ và $(1;0)$.
+2. Máy thứ nhất ở câu 1 đã đưa một vụn bánh tới $(13;26)$. Trước đó vụn bánh nằm ở đâu?
+3. Lật người bánh một lần, rồi lật lần nữa theo một đường thẳng khác. Có phải lật khuôn không?
 
-| Kim thứ hai, khi kim thứ nhất ở $(0{,}8;\,-0{,}6)$ | Con số | Diện tích | Khoảng cách |
-| --- | --- | --- | --- |
-| $(1;\,0{,}5)$, như lúc mới mở thùng | $1$ | giữ nguyên | thay đổi |
-| $(0{,}6;\,0{,}8)$, dọc theo thanh đồng | $1$ | giữ nguyên | giữ nguyên |
-| $(-0{,}6;\,-0{,}8)$, dọc theo thanh đồng nhưng chỉ về phía kia | $-1$ | giữ nguyên | giữ nguyên, nhưng mọi thứ như trong gương |
-
-Trong mặt phẳng thì hết, không còn loại nào khác: bảng số trực giao hoặc là một phép quay, hoặc là một tấm gương. Gương cũng giữ nguyên từng sợi dây. Có điều soi gương xong, nốt trầm nằm bên phải.
-
-## Thử ở nhà: một cỗ bài
-
-Đặt cỗ bài lên bàn và lấy bút chì vẽ một hình vuông lên cạnh bên của nó, vẽ cả hai đường chéo. Rồi đẩy cho cỗ bài xô đi, lá trên trượt một chút so với lá dưới. Số lá bài vẫn thế, nên mặt bên vẫn rộng như cũ. Nhưng nhìn hai đường chéo mà xem. Một đường đã dài ra, đường kia đã co lại. Bây giờ xếp cỗ bài cho ngay ngắn rồi xoay cả cỗ, không để lá nào trượt. Hình vuông vẫn là hình vuông.
-
-## Câu đố
-
-1. Ông Edmund còn ba tấm biển nữa. Hai kim của tấm thứ nhất ở $(0;1)$ và $(-1;0)$, của tấm thứ hai ở $(1;1)$ và $(1;-1)$, của tấm thứ ba ở $(0{,}6;\,0{,}8)$ và $(0{,}8;\,-0{,}6)$. Tấm nào được phép chạm vào đàn? Con số của mỗi tấm là bao nhiêu?
-2. "Đẩy một lần thì hỏng," ông Edmund nói, "vậy ta đẩy ba lần." Lần đẩy thứ nhất có hai kim ở $(1;0)$ và $(\frac13;1)$. Lần thứ hai có hai kim ở $(1;-\frac35)$ và $(0;1)$. Lần thứ ba giống lần thứ nhất. Hãy cho một bước sang phải và một bước ra sau đi qua cả ba lần. Chúng tới đâu?
-3. Một kim ở $(\frac5{13};\frac{12}{13})$. Kim kia có thể ở đâu, nếu mọi khoảng cách phải giữ nguyên? Có hai chỗ.
-
-::: answers
-**1.** Tấm thứ nhất thì được. Nó xoay một phần tư vòng, và con số của nó là 1. Tấm thứ ba cũng được, nhưng nó là một tấm gương, con số là −1. Tấm thứ hai thì không. Hai kim của nó vuông góc với nhau, nhưng mỗi kim dài $\sqrt2$, nên dây nào cũng dài gấp $\sqrt2$ lần. Con số của nó là −2. **2.** Tới $(0{,}8;\,-0{,}6)$ và $(0{,}6;\,0{,}8)$. Chính là cỗ máy tốt! Đẩy lần nào cũng làm khoảng cách thay đổi, mà cả ba lần gộp lại thì không thay đổi gì. Chỉ xin đừng dừng giữa chừng. **3.** Ở $(-\frac{12}{13};\frac5{13})$ thì được một phép quay, còn ở $(\frac{12}{13};-\frac5{13})$ thì được một tấm gương.
+::: {.answers}
+**Lời giải.** 1. Máy thứ nhất và máy thứ ba. Máy thứ hai có góc vuông và định thức $1$, nhưng hai kim dài $2$ và $\tfrac12$. Máy thứ ba là phép lật. 2. Đường về là $Q^{\mathsf T}$, nên ta lấy tích với từng kim: $5+24=29$ và $-12+10=-2$. Vụn bánh nằm ở $(29;-2)$, và $29^2+2^2=13^2+26^2=845$. 3. Không. Định thức là $(-1)\cdot(-1)=1$, nên kết quả là một phép quay.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Đàn đại dương cầm thật có khung bằng gang, vì các dây của nó kéo với sức nặng của mấy con voi. Cái khung ấy chẳng để ai đẩy xiên, và cỗ máy của ông Edmund sẽ hỏng trước. Người chuyển đàn cũng không cho đàn trượt trên nan gỗ. Họ tháo chân ra rồi khiêng nó nằm nghiêng. Còn dây mới thì mấy ngày liền cứ chùng dần và sai tiếng, nên chẳng người lên dây nào muốn mắc mười sợi vào tối trước buổi hòa nhạc. Cô Verity cũng không muốn.
+**Đường thẳng trong quả cầu.** Quả táo và cái que đan là một định lý của Leonhard Euler. Ông viết ra năm 1775, và năm sau nó được in trong tập kỷ yếu của Viện Hàn lâm Petersburg. Theo ông, dù quay một quả cầu quanh tâm theo cách nào, bao giờ cũng tìm được một đường kính mà ở vị trí mới vẫn giữ hướng như ở vị trí cũ. Nói theo lối của ta: mỗi ma trận trực giao $3\times3$ có định thức $1$ là một phép quay quanh một trục. Đã quay bao nhiêu lần để tới đó thì cũng vậy.
 
-## Trên bến tàu
+*Nguồn: L. Euler, "Formulae generales pro translatione quacunque corporum rigidorum" (E478), Novi Commentarii academiae scientiarum Petropolitanae 20 (1776), 189 đến 207.*
 
-Cô làm đến một rưỡi sáng. Mắc xong mỗi dây, cô chờ, lắng nghe, rồi vặn khóa thêm chừng một sợi tóc. Ông Arthur cầm đèn. Khi dây thứ mười đã vào chỗ, cô ngồi thụp xuống gót chân.
+**Có tên trước khi có định nghĩa.** Charles Hermite dùng cụm từ "ma trận trực giao" năm 1854. Mãi đến năm 1878 Georg Frobenius mới công bố một định nghĩa chặt chẽ. Như vậy cái tên đã được in ra hai mươi tư năm trước khi có bài báo nói rõ nó nghĩa là gì. Ngày nay định nghĩa ấy chỉ là một dòng ngắn, $Q^{\mathsf T}Q=I$. Viết nó ra là đáng công, vì cái tên chỉ nhắc tới góc vuông mà không nói gì về độ dài $1$.
 
-"Một phím sẽ không có dây," cô nói. "Phím nào thì tôi chọn được. Nhưng tôi không biết bản nhạc thiếu phím nào thì đỡ tiếc nhất."
-
-"Eleanor thì biết," ông Arthur nói.
-
-Mọi người nhìn về phía chiếc ghế đàn. Rồi cô Verity chọn một phím, tít bên trái, và ấn xuống. Không có nốt nào. Chỉ có một tiếng cộc nhỏ, rồi đến tiếng im của cả nhà hát.
-
-"Anh tìm ra lúc bảy giờ tối," Oliver nói. "Đáng lẽ anh tìm ra được từ mười một giờ trưa."
-
-"Vâng," Alice nói. Cô ngồi xuống cạnh cậu ở mép sân khấu, và cứ ngồi đấy.
-
-Trong nắp đàn còn dòng cuối cùng. *Xoay tấm ván cho đến khi hàng ghế cuối nghe được điều hàng ghế đầu nghe.* Nhưng chẳng ai nói được là ai sẽ đàn.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Hai mươi tấn mà không ai thấy**
-
-Cây đàn hòa nhạc lớn nhất của hãng Steinway & Sons, kiểu D, dài 274 xentimét và nặng 483 ki-lô-gam. Thế vẫn còn ít so với sức kéo của dây. Tính cả cây đàn, hãng ghi sức căng là 45.373 pound, tức là hơn hai mươi tấn. Sức kéo ấy có mặt cả ngày lẫn đêm, kể cả khi không ai đàn. Thùng đàn bằng gỗ không phải chịu nó. Đó là việc của một tấm khung bằng gang xám nằm dưới các dây. Sợi dây dài nhất dài 201 xentimét, tính giữa hai điểm giữ nó.
-
-*Nguồn: trang của hãng Steinway & Sons về đàn kiểu D, đọc ngày 29 tháng 12 năm 2026.*
-:::
-
-::: card
-**Có thật đấy · Cây đàn trong gương**
-
-Nghệ sĩ dương cầm Christopher Seed thuận tay trái, mà phần lớn nhạc cho dương cầm lại giao giai điệu cho tay phải. Thế là ông đặt đóng một cây đàn như soi trong gương: nốt cao ở bên trái, nốt trầm ở bên phải, bàn đạp cũng đảo lại. Bản nhạc thì để nguyên. Hai người thợ Poletti và Tuinman ở Hà Lan làm cây đàn ấy, theo mẫu một cây đàn của Conrad Graf từ khoảng năm 1826, và nó xong vào mùa hè năm 1998. Trước đó ông đã thử ý tưởng này trên đàn điện tử. "Tôi tưởng phải mất nhiều năm tập lại, thế mà chỉ trong một ngày tôi đã đọc Mozart theo chiều ngược."
-
-*Nguồn: bài của Dalya Alberge trên báo The Times ngày 10 tháng 3 năm 1997, và trang của nghệ sĩ, lefthandedpiano.co.uk.*
-:::
-
-::: links
-**Truyện sau:** 10.7, *Tấm gương của ông Householder*. Một tờ chương trình gấp đôi, một phím đàn câm, và một người vẫn ở đó từ đầu đến giờ.
-
-**Quay lại:** 10.2, *Những cây thước hoàn hảo*, nơi hai thanh đồng vuông góc trở lại, và 7.1, *Mảnh đất biến thành hình bình hành*, nơi con số của Oliver học nói về diện tích.
-
-**Bưu thiếp từ ga G16** (Xứ sở của diện tích): *"Alice thân mến, ở đây chẳng ai giữ độ dài, và ai cũng giữ diện tích. Chiếc quần của tôi cũng giữ đúng diện tích của nó. Giờ nó dài chín mét. Edmund & Sons, chi nhánh may đo."*
-
-**Trong Math3 Handbook:** A1, mục 10.6, định nghĩa `def:orthogonal-matrix`, các mệnh đề `prop:orthogonal-matrix`, `prop:orth-matrix-group` và `prop:orth-two-by-two`, cùng các cạm bẫy `pit:orth-det-not-enough` và `pit:orth-columns-orthonormal`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục chữ O, MacTutor, Đại học St Andrews.*

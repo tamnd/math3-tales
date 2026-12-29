@@ -1,81 +1,67 @@
-"""The numbers of A1 10.6. Each number in the tale, the puzzles and the play is checked here."""
+"""The numbers of A1 10.6: three machines for a gingerbread man, a slanted shelf and one crumb."""
 from fractions import Fraction as F
-from math import hypot, isclose, sqrt
+from math import atan2, degrees, hypot, isclose, sqrt
+
+LEAN, LARGE = ((1, 1), (0, 1)), ((1, -1), (1, 1))                    # the first and the second machine, by rows
+TURN = ((F(3, 5), F(-4, 5)), (F(4, 5), F(3, 5)))
+FLIP = ((F(3, 5), F(4, 5)), (F(4, 5), F(-3, 5)))
+SHELF = ((F(2, 3), F(1, 3)), (F(-2, 3), F(2, 3)), (F(1, 3), F(2, 3)))
+PLACES = (1, 0), (0, 1), (1, 1), (-1, 1)
 
 
-def run(m, v):
-    """A machine is its two hands. It takes v[0] times the first and v[1] times the second."""
-    (a, c), (b, d) = m
-    return a*v[0]+b*v[1], c*v[0]+d*v[1]
+def put(m, v):
+    return tuple(sum(a * b for a, b in zip(row, v, strict=True)) for row in m)
 
 
-def number(m):
-    (a, c), (b, d) = m
-    return a*d-b*c
+def turned(m):
+    """Rows and columns exchanged."""
+    return tuple(zip(*m, strict=True))
 
 
-def after(m, n):
-    """First n, then m."""
-    return run(m, n[0]), run(m, n[1])
+def times(a, b):
+    return tuple(zip(*(put(a, column) for column in turned(b)), strict=True))
 
 
-def dot(u, v):
-    return u[0]*v[0]+u[1]*v[1]
+def det(m):
+    return m[0][0] * m[1][1] - m[0][1] * m[1][0]
 
 
-def keeps(m):
-    return dot(m[0], m[0]) == 1 and dot(m[1], m[1]) == 1 and dot(*m) == 0
+def crumb(m, n, e=(0, .001)):
+    """The length of a crumb of a thousandth after n runs of the machine m."""
+    for _ in range(n):
+        e = put(m, e)
+    return hypot(*e)
 
 
-bad = ((F(4, 5), F(-3, 5)), (F(1), F(1, 2)))
-good = ((F(4, 5), F(-3, 5)), (F(3, 5), F(4, 5)))
-mirror = ((F(4, 5), F(-3, 5)), (F(-3, 5), F(-4, 5)))
-back = ((F(4, 5), F(3, 5)), (F(-3, 5), F(4, 5)))
-
-# all three have the number 1 or -1, and only two of them keep the distances
-assert number(bad) == number(good) == 1 and number(mirror) == -1
-assert keeps(good) and keeps(mirror) and keeps(back) and not keeps(bad)
-
-# the square of one metre and its diagonals under the bad machine
-assert isclose(hypot(*bad[0]), 1) and round(hypot(*bad[1]), 2) == 1.12
-assert run(bad, (1, 1)) == (F(9, 5), F(-1, 10)) and round(hypot(*run(bad, (1, 1))), 2) == 1.80
-assert run(bad, (1, -1)) == (F(-1, 5), F(-11, 10)) and round(hypot(*run(bad, (1, -1))), 2) == 1.12
-assert round(sqrt(2), 2) == 1.41
-
-# a deep string runs one to the right for two to the back, and it would become more than a quarter longer
-assert run(bad, (1, 2)) == (F(14, 5), F(2, 5)) and round(sqrt(5), 2) == 2.24 and round(hypot(2.8, .4), 2) == 2.83
-assert isclose(hypot(2.8, .4)/sqrt(5), sqrt(1.6)) and 1.26 < sqrt(1.6) < 1.27
-
-# the bad machine is a push of the rows by a half, and then the good machine
-push = ((1, 0), (F(1, 2), 1))
-assert after(good, push) == bad
-
-
-# at the start of the push a slanted string is in danger long before a straight one
-def longer(v, s):
-    return hypot(v[0]+s*v[1], v[1])/hypot(*v)-1
-
-
-# the width of a hand, 0.1 metres, at the end of a piano of 2.74 metres
-assert longer((1, 2), .1/2.74) > .014 and longer((0, 1), .1/2.74) < .001
-
-# the piano goes from the corner to the cross of Monday, five metres from the nail, and back
-assert run(good, (3, 4)) == (F(24, 5), F(7, 5)) and hypot(4.8, 1.4) == hypot(3, 4) == 5
-assert run(back, (F(24, 5), F(7, 5))) == (3, 4) and after(back, good) == ((1, 0), (0, 1))
-assert 11-10 == 1
-
-# puzzle 1
-a, b, c = ((0, 1), (-1, 0)), ((1, 1), (1, -1)), ((F(3, 5), F(4, 5)), (F(4, 5), F(-3, 5)))
-assert keeps(a) and number(a) == 1 and not keeps(b) and number(b) == -2 and dot(*b) == 0 and keeps(c) and number(c) == -1
-assert all(dot(run(b, v), run(b, v)) == 2*dot(v, v) for v in ((1, 0), (2, 3), (-1, 4)))
-# puzzle 2: three pushes make a turn, and none of them keeps the distances
-row, column = ((1, 0), (F(1, 3), 1)), ((1, F(-3, 5)), (0, 1))
-assert after(row, after(column, row)) == good and number(row) == number(column) == 1 and not keeps(row) and not keeps(column)
-# puzzle 3
-first = (F(5, 13), F(12, 13))
-turn, flip = (F(-12, 13), F(5, 13)), (F(12, 13), F(-5, 13))
-assert keeps((first, turn)) and keeps((first, flip)) and number((first, turn)) == 1 and number((first, flip)) == -1
-
-# the card: 45,373 pounds are more than twenty tonnes
-assert 20 < 45373*.45359237/1000 < 21
-print('A1 10.6: all numbers agree')
+if __name__ == '__main__':
+    one, plane = ((1, 0), (0, 1)), [(x, y) for x in range(-5, 6) for y in range(-5, 6)]
+    assert (det(LEAN), det(LARGE), det(TURN), det(FLIP)) == (1, 2, 1, -1)
+    assert [round(hypot(*put(LEAN, p)), 2) for p in PLACES] == [1, 1.41, 2.24, 1]
+    assert [round(hypot(*put(LARGE, p)), 2) for p in PLACES] == [1.41, 1.41, 2, 2]
+    assert [round(hypot(*p), 2) for p in PLACES] == [1, 1, 1.41, 1.41] == [round(hypot(*put(TURN, p)), 2) for p in PLACES]
+    assert put(TURN, (1, 1)) == (F(-1, 5), F(7, 5)) and put(LEAN, (1, 1)) == (2, 1) and put(LEAN, (-1, 1)) == (0, 1)
+    # the tables of products
+    assert times(turned(LEAN), LEAN) == ((1, 1), (1, 2)) and times(turned(LARGE), LARGE) == ((2, 0), (0, 2))
+    assert times(turned(TURN), TURN) == one == times(TURN, turned(TURN)) == times(turned(FLIP), FLIP)
+    assert all(sum(c * c for c in put(m, p)) == p[0] ** 2 + p[1] ** 2 for m in (TURN, FLIP, SHELF) for p in plane)
+    assert round(degrees(atan2(4, 3))) == 53
+    # the way back
+    assert times(((1, -1), (0, 1)), LEAN) == one and turned(LEAN) != ((1, -1), (0, 1))
+    # the shelf
+    assert times(turned(SHELF), SHELF) == one
+    assert put(turned(SHELF), (0, 0, 3)) == (1, 2) and put(SHELF, (1, 2)) == (F(4, 3), F(2, 3), F(5, 3))
+    # the flip: its line is that of (2, 1), and twice is nothing
+    assert put(FLIP, (2, 1)) == (2, 1) and put(FLIP, (-1, 2)) == (1, -2) and times(FLIP, FLIP) == one
+    assert put(FLIP, (1, 1)) == (F(7, 5), F(1, 5))
+    # an apple: each axis takes the place of the next one
+    apple = ((0, 0, 1), (1, 0, 0), (0, 1, 0))
+    assert put(apple, (1, 1, 1)) == (1, 1, 1) and put(apple, (1, 0, 0)) == (0, 1, 0)
+    # one crumb: lengths in thousandths
+    assert isclose(crumb(TURN, 1000, (0, .001)), .001, rel_tol=1e-9) and round(crumb(LEAN, 20), 3) == .02 and round(crumb(LEAN, 1000), 3) == 1
+    assert round(crumb(LARGE, 20), 3) == 1.024
+    # think about it
+    assert times(turned(FLIP), TURN) != one and det(times(FLIP, FLIP)) == 1
+    small = ((F(5, 13), F(-12, 13)), (F(12, 13), F(5, 13)))
+    assert times(turned(small), small) == one and put(turned(small), (13, 26)) == (29, -2)
+    assert 29 ** 2 + 2 ** 2 == 13 ** 2 + 26 ** 2 and round(sqrt(845), 1) == 29.1
+    print('ok')

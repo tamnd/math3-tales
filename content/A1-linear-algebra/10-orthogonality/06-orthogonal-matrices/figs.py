@@ -1,109 +1,241 @@
-"""The pictures of A1 10.6. The slats, the piano and the squares are drawn from the two hands of the machine."""
-from kit import BLUE, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+"""The nine pictures of A1 10.6: a gingerbread man, his tin and four machines."""
+from math import cos, pi, sin
 
-BAD, GOOD = ((.8, -.6), (1, .5)), ((.8, -.6), (.6, .8))
-SAME = ((1, 0), (0, 1))
-BRASS, BLACK = '#d9a92e', '#2f2e33'
-NAIL = f'stroke="{INK}" stroke-width="2.5"'
-RIM = [(0, 0), (1, 0), (1, .55), (.96, .78), (.76, 1), (.66, 1.3), (.52, 1.48), (.24, 1.54), (.03, 1.46), (0, 1.3)]
-STRAIGHT = [((x, .24), (x, y)) for x, y in ((.44, 1.42), (.54, 1.36), (.63, 1.22), (.72, .98), (.82, .86), (.92, .74))]
-DEEP = [((.06+.07*k, .24), (.42+.07*k, .96)) for k in range(5)]
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import FLIP, LARGE, LEAN, SHELF, TURN, crumb, put
 
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-class Machine:
-    """Seen from above. The place o goes to (x, y) of the picture, and one metre is u wide."""
-
-    def __init__(self, m, x, y, u, o=(0, 0)):
-        self.m, self.x, self.y, self.u, self.o = m, x, y, u, o
-
-    def at(self, p):
-        (a, c), (b, d) = self.m
-        s, t = p[0]-self.o[0], p[1]-self.o[1]
-        return self.x+self.u*(a*s+b*t), self.y-self.u*(c*s+d*t)
-
-    def seg(self, p, q, c, w=2, extra=''):
-        return line(*self.at(p), *self.at(q), c, w, extra)
-
-    def shape(self, pts, c, extra=''):
-        return f'<polygon points="{" ".join("{:.1f},{:.1f}".format(*self.at(p)) for p in pts)}" fill="{c}" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round" {extra}/>'
-
-    def slats(self, x0, y0, x1, y1, n):
-        h = (y1-y0)/n
-        return [self.shape([(x0, y0+k*h), (x1, y0+k*h), (x1, y0+k*h+h), (x0, y0+k*h+h)], '#d9bd8a' if k % 2 else '#e6d0a4', 'style="stroke-width:1"') for k in range(n)]
-
-    def piano(self, strings=True):
-        out = [self.shape(RIM, BLACK), self.shape([(.04, .03), (.96, .03), (.96, .17), (.04, .17)], '#fbf8ef')]
-        out += [self.seg((.04+.92*k/8, .03), (.04+.92*k/8, .17), INK, 1.2) for k in range(1, 8)]
-        if strings:
-            out += [self.seg(p, q, '#d8d4c8', 1.6) for p, q in STRAIGHT]+[self.seg(p, q, BRASS, 3) for p, q in DEEP]
-        return out
+GREEN, RED, DOUGH, TIN = '#398d76', '#a65d5d', '#c98f56', '#5a6a7a'
+ONE = ((1, 0), (0, 1))
+TEXT = {
+    'en': dict(
+        first='hand 1', second='hand 2', before='before', tin='the tin', m1='machine 1', m2='machine 2', m3='machine 3', m4='machine 4', turnedtin='the tin, turned over', line='stays', turn='turn', flip='flip',
+        plate='the plate', shelf='the shelf', runs='runs', error='error',
+        road=[('The tin', 'every distance as before'), ('Determinant 1?', 'counts only the dough'), ('Perfect rulers', 'square, length 1'), ('QᵀQ = I', 'one table for all'), ('Qᵀ', 'the way back'), ('Turn or flip', 'determinant 1 or −1')],
+        titles=['A plate with squares, two brass hands and a gingerbread man, with Alice and Oliver beside it',
+                'The first machine makes the man lean, and the tin does not fit',
+                'The second machine turns the man and makes him larger than the tin',
+                'The third machine turns the man, and the tin fits',
+                'A machine with two hands in the room lays the man on a slanted shelf',
+                'The second hand is square to the first, so there are two places for it on the circle',
+                'The fourth machine flips the man along the line of (2, 1), and he raises the other hand',
+                'An error of a thousandth grows in the first and second machine and stays the same in the third',
+                'Six steps: the tin, the determinant, perfect rulers, one table, the way back, turn or flip']),
+    'vi': dict(
+        first='kim 1', second='kim 2', before='lúc đầu', tin='cái khuôn', m1='máy thứ nhất', m2='máy thứ hai', m3='máy thứ ba', m4='máy thứ tư', turnedtin='cái khuôn đã lật', line='ở yên', turn='quay', flip='lật',
+        plate='mặt gỗ', shelf='giá nghiêng', runs='số lần chạy', error='sai số',
+        road=[('Cái khuôn', 'mọi khoảng cách như cũ'), ('Định thức bằng 1?', 'chỉ đếm bột bánh'), ('Thước hoàn hảo', 'vuông góc, dài 1'), ('QᵀQ = I', 'một bảng là đủ'), ('Qᵀ', 'đường về'), ('Quay hay lật', 'định thức 1 hoặc −1')],
+        titles=['Mặt gỗ kẻ ô, hai cây kim đồng và người bánh gừng, Alice và Oliver đứng bên cạnh',
+                'Máy thứ nhất làm người bánh xiêu vẹo, khuôn không vừa',
+                'Máy thứ hai xoay người bánh và làm cậu ta to hơn khuôn',
+                'Máy thứ ba xoay người bánh, và khuôn vừa khít',
+                'Cỗ máy có hai cây kim trong không gian đặt người bánh lên giá nghiêng',
+                'Kim thứ hai vuông góc với kim thứ nhất, nên trên đường tròn chỉ có hai chỗ cho nó',
+                'Máy thứ tư lật người bánh qua đường thẳng của (2; 1), và cậu ta giơ tay bên kia',
+                'Sai số một phần nghìn lớn lên trong máy thứ nhất và máy thứ hai, còn trong máy thứ ba thì đứng yên',
+                'Sáu bước: cái khuôn, định thức, thước hoàn hảo, một bảng, đường về, quay hay lật']),
+}
 
 
-# ---- 1: the piano on the floor of slats (a scene on the stage)
-b = [rect(0, 0, 780, 440, '#efe3cf'), f'<path d="M0 0 H86 C66 90 70 170 42 246 H0 Z M780 0 H694 C714 90 710 170 738 246 H780 Z" fill="#9b2f3f" stroke="{INK}"/>']
-b += [f'<path d="M0 246 H780 V440 H0 Z" fill="#d2b07c" stroke="{INK}"/>']
-n = 9
-for k in range(n):                        # the slats, from the back to the front
-    y0, y1 = 262+k*10, 272+k*10
-    s0, s1 = (y0-262)*.42, (y1-262)*.42
-    b.append(f'<path d="M{236-s0:.1f} {y0} L{566+s0:.1f} {y0} L{566+s1:.1f} {y1} L{236-s1:.1f} {y1} Z" fill="{"#c9a15f" if k % 2 else "#e2c48c"}" stroke="{INK}" stroke-width="1.5"/>')
-b += [f'<path d="M198.200 352 H603.800 V366 H198.200 Z" fill="#8c6a3a" stroke="{INK}" stroke-width="2"/>']
-b += [line(x, 236, x, y, BLACK, 11) for x, y in ((300, 330), (512, 330), (420, 290))]
-b += [f'<path d="M268 176 H536 C552 176 556 190 556 206 V240 H268 Z" fill="{BLACK}" stroke="{INK}" stroke-width="2"/>', f'<path d="M284 176 L330 62 C410 50 500 78 540 176 Z" fill="#46454c" stroke="{INK}" stroke-width="2.5"/>']
-b += [rect(256, 206, 44, 12, '#fbf8ef', f'stroke="{INK}" stroke-width="1.5"')]
-b += [rect(x, 232, 14, 26, BRASS, f'rx="3" stroke="{INK}" stroke-width="2"')+line(x+7, 258, x+7, 300, '#7c7a75', 4) for x in (352, 452, 532)]
-b += [arrow(400, 384, 466, 423, INK, 13, 28), arrow(400, 384, 486, 350, INK, 13, 28), arrow(401, 384, 461, 420, BRASS, 7, 18), arrow(401, 384, 481, 352, BRASS, 7, 18), disc(400, 384, 9, BRASS, NAIL)]
-b += [line(612, 360, 640, 306, INK, 7), disc(640, 304, 8, RED, NAIL), person('edmund', 692, 402, 1.0, -1, 30)]
-b += [rect(60, 226, 96, 80, WOOD, f'stroke="{INK}" stroke-width="2.5"'), text(108, 283, '1', 50, '#fff'), person('oliver', 206, 424, .95, 1, 24), person('alice', 128, 416, .95, 1, 6), cat(108, 226, .75, INK, 1)]
-save('1-slats.svg', 780, 440, b, 'A black grand piano stands on a low floor of narrow slats and is held by clamps. At the front are two brass hands. A trader holds a lever, two children look on, and on a crate is the number 1')
+def outline():
+    """The edge of the man, with the raisin at (0, 0), the nose at (0, 1) and the raised hand at (1, 1)."""
+    head = [(.46 * cos(a), 1 + .46 * sin(a)) for a in (k * pi / 12 for k in range(-3, 16))]
+    left = [(-.42, .52), (-.8, .28), (-1.08, -.02), (-1.2, -.22), (-1.05, -.4), (-.82, -.3), (-.42, .02), (-.4, -.5), (-.66, -1.2), (-.76, -1.5), (-.5, -1.68), (-.26, -1.5), (-.08, -.9)]
+    right = [(.08, -.9), (.26, -1.5), (.5, -1.68), (.76, -1.5), (.66, -1.2), (.4, -.5), (.42, .1), (.72, .5), (.86, .8), (.92, 1.08), (1.1, 1.14), (1.2, .96), (1.1, .68), (.8, .3)]
+    right = right[:7] + [(.84, .74), (.88, 1.06), (1.08, 1.16), (1.2, .98), (1.12, .66), (.86, .42)][::-1] + [(.42, .56)]
+    return smooth(head + left + right)
 
-# ---- 2: the square and what the two hands make of it
-b = [rect(0, 0, 720, 440, PAPER)]
-for m, x in ((SAME, 190), (BAD, 536)):
-    M = Machine(m, x, 170, 190, (.5, .5))
-    b += M.slats(0, 0, 1, 1, 10)+[M.shape([(0, 0), (1, 0), (1, 1), (0, 1)], 'none', 'style="stroke-width:4"')]
-    b += [M.seg((0, 0), (1, 1), RED, 7), M.seg((0, 1), (1, 0), BLUE, 6, 'stroke-dasharray="13 9"')]
-    (a, c), (d, e) = m
-    one, two = ((a+d)**2+(c+e)**2)**.5*150, ((a-d)**2+(c-e)**2)**.5*150
-    b += [line(x-140, 366, x-140+one, 366, RED, 9), line(x-140, 398, x-140+two, 398, BLUE, 9, 'stroke-dasharray="16 9"')]
-b += [arrow(306, 170, 348, 170, INK, 4, 14), line(40, 334, 680, 334, INK, 1.5)]
-save('2-square.svg', 720, 440, b, 'On the left a square of slats with two diagonals of the same length. On the right the square is pushed over and turned. One diagonal has become longer and the other shorter, as two bars below show')
 
-# ---- 3: the stage from above
-S = Machine(SAME, 230, 330, 54)
-wall = [(-3.7, 5.4), (4.3, 5.4), (8.6, -2.9), (-3.7, -2.9)]
-b = [rect(0, 0, 720, 510, '#cbb7a0'), S.shape(wall, '#ead6b2', 'style="stroke-width:5"')]
-b += [f'<circle cx="230" cy="330" r="{5*54}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="4 9"/>']
-for d, a in ((GOOD[0], 4.3), (GOOD[1], 4.8)):
-    b += [S.seg((0, 0), (a*d[0], a*d[1]), INK, 12), S.seg((0, 0), (a*d[0], a*d[1]), BRASS, 9)]
-    for k in range(1, 5):
-        x, y = S.at((k*d[0], k*d[1]))
-        b.append(line(x+d[1]*6, y+d[0]*6, x-d[1]*6, y-d[0]*6, INK, 2.5))
-b += [S.seg((0, 0), (3, 0), INK, 3, 'stroke-dasharray="4 8"'), S.seg((3, 0), (3, 4), INK, 3, 'stroke-dasharray="4 8"'), S.seg((2.4, -1.8), (4.8, 1.4), INK, 3, 'stroke-dasharray="4 8"')]
-for m, p, faint in ((SAME, (3, 4), .45), (GOOD, (4.8, 1.4), 1)):
-    M = Machine(m, *S.at(p), 66, (.5, .75))
-    b += [f'<g opacity="{faint}">', *M.slats(-.12, -.12, 1.12, 1.66, 9), *M.piano(), '</g>']
-    x, y = S.at(p)
-    b += [disc(x, y, 7, GREEN, f'stroke="{PAPER}" stroke-width="3"')]
-b += [f'<path d="M{S.at((4.0, 3.9))[0]:.0f} {S.at((4.0, 3.9))[1]:.0f} C486 122 505 146 507 172 m-11 -13 l11 14 l9 -15" fill="none" stroke="{RED}" stroke-width="5" stroke-linecap="round"/>']
-b += [disc(230, 330, 9, BRASS, NAIL)]
-for p, s, dx, dy in (((1.5, 0), '3', 0, -8), ((3, 2), '4', 18, -10), ((1.2, -.9), '3', -18, 24), ((3.6, -.2), '4', 20, 18)):
-    x, y = S.at(p)
-    b += [text(x+dx, y+dy, s, 26, INK)]
-b += [text(230, 80, '5', 28, BLUE)]
-save('3-stage.svg', 720, 510, b, 'The stage from above with a nail and two brass strips. A pale piano stands in the corner, three to the right and four to the back. The same piano, turned, stands three along the one strip and four along the other. Both are on a circle of radius 5')
+def smooth(points):
+    """A closed curve through the points."""
+    n, out = len(points), []
+    for i in range(n):
+        a, b, c, d = (points[(i + k) % n] for k in (-1, 0, 1, 2))
+        for s in (0, .25, .5, .75):
+            out.append(tuple(.5 * (2 * b[j] + (c[j] - a[j]) * s + (2 * a[j] - 5 * b[j] + 4 * c[j] - d[j]) * s * s + (3 * b[j] - a[j] - 3 * c[j] + d[j]) * s ** 3) for j in (0, 1)))
+    return out
 
-# ---- the still picture of the play
-M = Machine(BAD, 330, 205, 150, (.5, .75))
-b = [rect(0, 0, 640, 410, '#efe9dc')]+M.slats(-.12, -.12, 1.12, 1.66, 12)+M.piano(False)
-b += [M.seg(p, q, RED, 3.5, 'stroke-dasharray="26 16"') for p, q in STRAIGHT+DEEP]
-b += [disc(84, 330, 8, BRASS, NAIL), arrow(84, 330, 84+.8*90, 330+.6*90, BRASS, 7, 18), arrow(84, 330, 84+90, 330-.5*90, RED, 7, 18), text(560, 370, '1', 56, INK)]
-save('play-still.svg', 640, 410, b, 'A piano on a floor of slats from above, pushed over, with broken red strings. Beside it are the two hands and the number 1')
+
+MAN = outline()
+
+
+def man(s, at, m=ONE, faint=False):
+    """The man after the machine m. The function at sends a place to the sheet."""
+    see = lambda p: at(put(m, p))  # noqa: E731
+    s.poly([see(p) for p in MAN], fill=DOUGH, stroke='#7a4f25', width=2, opacity=.3 if faint else 1)
+    if faint:
+        return
+    round_ = lambda c, r: [see((c[0] + r * cos(k * pi / 8), c[1] + r * sin(k * pi / 8))) for k in range(16)]  # noqa: E731
+    for x in (-.16, .16):
+        s.poly(round_((x, 1.12), .055), fill=INK)
+    s.poly([see((.24 * cos(a), .96 + .2 * sin(a))) for a in (k * pi / 10 for k in range(12, 19))], stroke='#ffffff', width=2.5, closed=False)
+    s.poly(round_((0, 1), .04), fill='#7a4f25')
+    for y in (.35, -.35):
+        s.poly(round_((0, y), .07), fill='#ffffff')
+    s.poly(round_((0, 0), .1), fill='#4b2f3f')
+
+
+def tin(s, at, m=ONE, colour=TIN):
+    ring = [at(put(m, p)) for p in MAN]
+    s.poly(ring, stroke=colour, width=3)
+
+
+def squares(s, at, a, b, c, d):
+    for x in range(a, b + 1):
+        s.line(*at((x, c)), *at((x, d)), PALE, 1.2)
+    for y in range(c, d + 1):
+        s.line(*at((a, y)), *at((b, y)), PALE, 1.2)
+
+
+def flat(x0, y0, u):
+    return lambda p: (x0 + u * float(p[0]), y0 - u * float(p[1]))
+
+
+def hands(s, at, m, t, d1, d2, names=True):
+    o = at(put(m, (0, 0)))
+    for v, colour, name, d in (((1, 0), BLUE, t['first'], d1), ((0, 1), GREEN, t['second'], d2)):
+        e = at(put(m, v))
+        s.arrow(*o, *e, colour, 5)
+        if names:
+            s.text(e[0] + d[0], e[1] + d[1], name, colour, size=16, bold=True)
+
+
+def kitchen(t, num):
+    s = Sheet(700, 400)
+    s.rect(150, 14, 400, 372, fill='#efe0c4', stroke='#8d6a3c', width=3, r=10)
+    at = flat(350, 214, 92)
+    squares(s, at, -2, 2, -1, 2)
+    man(s, at)
+    hands(s, at, ONE, t, (32, 30), (-84, 0))
+    s.text(at((1, 0))[0] + 22, at((1, 0))[1] + 6, '(1, 0)' if t['first'] == 'hand 1' else '(1; 0)', BLUE, at='start', size=15)
+    s.add(person('alice', 76, 380, 1.2), person('oliver', 628, 380, 1.2, look=-1))
+    return s
+
+
+def machine(name, m, tinned, u, high, middle, d1, d2, note):
+    """Before on the left, after on the right, with the tin on both."""
+    def picture(t, num):
+        s = Sheet(700, high)
+        y = middle
+        left, right = flat(150, y, u), flat(480, y, u)
+        squares(s, left, -1, 1, -1, 1)
+        man(s, left)
+        tin(s, left)
+        s.text(150, high - 14, t['before'], size=16, bold=True)
+        s.arrow(275, y, 325, y, GREY, 3)
+        man(s, right, m)
+        tin(s, right, tinned, RED if note else TIN)
+        hands(s, right, m, t, d1, d2)
+        s.text(480, high - 14, t[name], size=16, bold=True)
+        s.line(590, high - 19, 616, high - 19, RED if note else TIN, 3)
+        s.text(624, high - 14, t['tin'], RED if note else TIN, at='start', size=15)
+        return s
+    return picture
+
+
+def shelf(t, num):
+    s = Sheet(700, 390)
+    left = flat(150, 200, 70)
+    squares(s, left, -2, 2, -2, 2)
+    man(s, left)
+    s.text(150, 374, t['plate'], size=16, bold=True)
+    s.arrow(300, 200, 350, 200, GREY, 3)
+
+    def room(v):
+        x, y, z = (float(c) for c in v)
+        return 500 + 82 * (.832 * x - .555 * y), 190 - 82 * (.239 * x + .358 * y + .902 * z)
+
+    def at(p):
+        return room(put(SHELF, p))
+    s.poly([at(p) for p in ((-1.6, -1.9), (1.6, -1.9), (1.6, 1.7), (-1.6, 1.7))], fill='#efe0c4', stroke='#8d6a3c', width=2)
+    for k in (-1, 0, 1):
+        s.line(*at((k, -1.9)), *at((k, 1.7)), '#d9c49c', 1.2)
+        s.line(*at((-1.6, k)), *at((1.6, k)), '#d9c49c', 1.2)
+    man(s, room, tuple(tuple(r) for r in SHELF))
+    hands(s, room, SHELF, t, (16, 28), (-78, -4))
+    s.text(500, 374, t['shelf'], size=16, bold=True)
+    return s
+
+
+def places(t, num):
+    s = Sheet(700, 360)
+    at = flat(350, 180, 135)
+    q, a, b = (.6, .8), (-.8, .6), (.8, -.6)
+    s.ring(*at((0, 0)), 135, colour=GREY, width=1.5)
+    o = at((0, 0))
+    s.arrow(*o, *at(q), BLUE, 5)
+    s.arrow(*o, *at(a), GREEN, 5)
+    s.arrow(*o, *at(b), GREEN, 5)
+    m = .13
+    s.poly([at((m * q[0], m * q[1])), at((m * (q[0] + a[0]), m * (q[1] + a[1]))), at((m * a[0], m * a[1]))], stroke=INK, width=1.8, closed=False)
+    s.poly([at((m * q[0], m * q[1])), at((m * (q[0] + b[0]), m * (q[1] + b[1]))), at((m * b[0], m * b[1]))], stroke=INK, width=1.8, closed=False)
+    s.dot(*o, INK, 5)
+    semi = '; ' if t['first'] == 'kim 1' else ', '
+
+    def pair(x, y):
+        return f'({num(x)}{semi}{num(y)})'
+    s.text(at(q)[0] + 12, at(q)[1] - 12, f"{t['first']}  {pair(.6, .8)}", BLUE, at='start', size=17, bold=True)
+    s.text(at(a)[0] - 28, at(a)[1] - 20, f"{t['second']}  {pair(-.8, .6)}", GREEN, at='end', size=17, bold=True)
+    s.text(at(a)[0] - 28, at(a)[1] + 4, t['turn'], '#555', at='end', size=16)
+    s.text(at(b)[0] + 32, at(b)[1] + 10, f"{t['second']}  {pair(.8, -.6)}", GREEN, at='start', size=17, bold=True)
+    s.text(at(b)[0] + 32, at(b)[1] + 34, t['flip'], '#555', at='start', size=16)
+    return s
+
+
+def over(t, num):
+    s = Sheet(700, 400)
+    left, right = flat(150, 190, 78), flat(480, 190, 78)
+    for at in (left, right):
+        s.line(*at((-1.8, -.9)), *at((1.8, .9)), ORANGE, 2.5, '9 6')
+    man(s, left)
+    tin(s, left)
+    man(s, right, FLIP)
+    tin(s, right, FLIP)
+    hands(s, right, FLIP, t, (22, -10), (82, 16))
+    s.arrow(295, 190, 335, 190, GREY, 3)
+    e = right((1.8, .9))
+    s.text(e[0] + 8, e[1] - 6, t['line'], ORANGE, at='start', size=16, bold=True)
+    s.text(150, 382, t['before'], size=16, bold=True)
+    s.text(480, 382, f"{t['m4']}: {t['turnedtin']}", size=16, bold=True)
+    return s
+
+
+def growing(t, num):
+    s = Sheet(700, 360)
+    x0, y0, ux, uy = 90, 300, 26, 11
+    s.arrow(x0, y0, x0 + 20 * ux + 40, y0, GREY, 1.5)
+    s.arrow(x0, y0, x0, 34, GREY, 1.5)
+    for n in (0, 5, 10, 15, 20):
+        s.line(x0 + n * ux, y0, x0 + n * ux, y0 + 5, GREY)
+        s.text(x0 + n * ux, y0 + 22, str(n), size=15)
+    for k in (.005, .01, .015, .02):
+        s.line(x0, y0 - 1000 * k * uy, x0 + 20 * ux, y0 - 1000 * k * uy, PALE, 1)
+        s.text(x0 - 10, y0 - 1000 * k * uy + 5, num(k, 3), at='end', size=15)
+    s.text(x0 + 20 * ux + 40, y0 + 42, t['runs'], at='end', size=16, bold=True)
+    s.text(x0 + 10, 28, t['error'], at='start', size=16, bold=True)
+    for m, colour, last in ((LEAN, RED, 20), (LARGE, ORANGE, 9), (TURN, GREEN, 20)):
+        s.curve([(x0 + n * ux, y0 - 1000 * crumb(m, n) * uy) for n in range(last + 1)], colour, 3)
+        for n in range(last + 1):
+            s.dot(x0 + n * ux, y0 - 1000 * crumb(m, n) * uy, colour, 4)
+    s.text(x0 + 9 * ux + 14, 62, t['m2'], ORANGE, at='start', size=16, bold=True)
+    s.text(x0 + 15 * ux + 6, y0 - 14.5 * uy + 34, t['m1'], RED, at='start', size=16, bold=True)
+    s.text(x0 + 15 * ux + 6, y0 - 28, t['m3'], GREEN, at='start', size=16, bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+PICTURES = (kitchen, machine('m1', LEAN, ONE, 74, 330, 150, (24, 24), (84, 46), True), machine('m2', LARGE, ((.7071, -.7071), (.7071, .7071)), 74, 420, 205, (30, -8), (-98, -6), True),
+            machine('m3', TURN, TURN, 74, 340, 160, (30, -8), (-80, -4), False), shelf, places, over, growing, way)
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
