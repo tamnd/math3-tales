@@ -253,9 +253,9 @@ In 1957 the American computer pioneer Russell Kirsch asked what would happen if 
 ::: card
 **How it happened · 1,679 flashes**
 
-On 16 November 1974 the radio telescope of Arecibo in Puerto Rico sent a message to a cluster of stars. It was 1,679 noughts and ones long and took less than three minutes. Whoever gets it has to find out how long the rows are. The number helps, because $1{,}679=23\cdot73$, and both of these are prime. With 73 rows of 23 one sees a human being, the Sun with its planets, and the telescope. With 23 rows of 73 one sees a jumble. The stars are about 25,000 light years away, and so an answer will take a little time.
+On 16 November 1974 the radio telescope of Arecibo in Puerto Rico sent a message to a cluster of stars. It was 1,679 noughts and ones long and took about three minutes. Whoever gets it has to find out how long the rows are. The number may help, because $1{,}679=23\cdot73$, and both of these are prime. With 73 rows of 23 one sees a human being, the Sun with its planets, and the telescope. The stars are about 25,000 light years away, and so an answer will take a little time.
 
-*Source: Wikipedia, "Arecibo message".*
+*Source: Bill Steele, Cornell Chronicle, 12 November 1999; SETI Institute, "Arecibo".*
 :::
 
 ::: links

@@ -190,17 +190,17 @@ Before they left, Gwen had come in with a page of the deed. *One barn, twelve lo
 ::: card
 **Somebody was wrong · A thousand dollars for an odd exchange**
 
-In 1880 America was mad about a flat box with fifteen numbered blocks and one gap. One had to push them into order. A postmaster called Noyes Chapman is said to have thought of it. Later the puzzle maker Sam Loyd said that it had been his idea, and that was not so. He offered 1,000 dollars to anybody who could start with only the 14 and the 15 the wrong way round and put them right. His money was safe. Two mathematicians, Johnson and Story, had shown as early as 1879 that it is impossible, and they had counted odd and even.
+In 1880 America was mad about a flat box with fifteen numbered blocks and one gap. One had to push them into order. The inventor was Noyes Chapman, the postmaster of Canastota. Later the puzzle maker Sam Loyd said that it had been his idea, and that was not so. He wrote of a prize of 1,000 dollars for anybody who starts with only the 14 and the 15 the wrong way round and puts them right. Nobody, he wrote, had ever claimed it. The money was safe. Johnson had shown as early as 1879 that an odd exchange is impossible, and Story had shown that each even one can be done.
 
-*Source: Wikipedia, "15 puzzle", with the references to Johnson and Story (1879) and to Slocum and Sonneveld.*
+*Source: Edward Winter, "Samuel Loyd", chesshistory.com, with a letter of Jerry Slocum; Aaron Archer, "A Modern Treatment of the 15 Puzzle", 1999; MathWorld, "15 Puzzle".*
 :::
 
 ::: card
 **It really happened · All the seatings of eight bells**
 
-In many English church towers people do not ring tunes. They ring permutations. Each bell strikes once, then all of them strike again in a new order, and a bell may move by one place only, because it is heavy and swings as it likes. If one rings each order just once, that is called an extent. With six bells there are 720 orders, about half an hour. With eight there are 40,320. On tower bells that has been done once, in Loughborough in 1963, and it took just under eighteen hours. With twelve bells it would take more than thirty years.
+In many English church towers people do not ring tunes. They ring permutations. Each bell strikes once, then all of them strike again in a new order, and a bell may move by one place only, because it is heavy and swings as it likes. If one rings each order just once, that is called an extent. One order takes about two seconds. So six bells with their 720 orders need less than half an hour. Eight bells have 40,320 orders. With one ringer for each bell that has been done once, in Loughborough in July 1963, and it took 17 hours and 58 minutes. Twelve bells would need about thirty years.
 
-*Source: Wikipedia, "Change ringing" and "Method ringing".*
+*Source: Burkard Polster and Marty Ross, "Ringing the changes", Plus Magazine; Loughborough Bellfoundry Trust, "James Barham: 300 years".*
 :::
 
 ::: links

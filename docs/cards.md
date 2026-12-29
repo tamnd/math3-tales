@@ -30,7 +30,7 @@ The cards come after the story and after the mathematics, and never in the middl
 
 1. Start with the history notes of the section in the handbook. They name their sources.
 2. Then use the biographies and the word pages of [MacTutor](https://mathshistory.st-andrews.ac.uk/), then the original paper or a history that names it.
-3. Wikipedia helps you to find a source. It is not the source of a card.
+3. Wikipedia helps you to find a source. It is not the source of a card, and also not its second source. `tales.py check` reports a source line that names it.
 4. Open the source yourself on the day when you write the card. The short text in the result of a search is not enough.
 5. A quotation is exact, letter by letter, and the card says where it stands.
 6. If nobody can trace a story, write "it is said", or leave it out.
@@ -55,3 +55,4 @@ Some people of the tales have the name of a real mathematician. When such a pers
 - [ ] The card belongs to the idea of the tale.
 - [ ] No sentence gives an invented act to a real person.
 - [ ] The Vietnamese card says the same as the English card.
+- [ ] The Vietnamese card has no English word from the list `site` in [style/banned.yaml](../style/banned.yaml), also not in a title or a quotation. Give the author and the place of the source, and say in Vietnamese what its title is.

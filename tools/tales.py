@@ -26,7 +26,7 @@ import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
-from functools import cached_property
+from functools import cache, cached_property
 from pathlib import Path
 
 import yaml
@@ -186,10 +186,28 @@ def banned(kind):
             yield re.compile(rf"(?<!\w){re.escape(entry['phrase'])}(?!\w)", re.I), entry
 
 
+@cache
+def site_words():
+    """One pattern for the English words that the check of math3.tamnd.com refuses on a Vietnamese page, matched as that check does."""
+    phrases = [r"[\s-]+".join(map(re.escape, re.split(r"[\s-]+", p))) for p in load(ROOT / "style/banned.yaml")["site"]]
+    pattern = re.compile(rf"(?<![\w'\u2019-])(?:{'|'.join(phrases)})(?![\w'\u2019-])", re.I)
+    return [(pattern, {"use": "the check of the site refuses this English word on a Vietnamese page, so write it in Vietnamese"})]
+
+
+def heading_id(text):
+    """The id that pandoc gives to a heading: its own {#id}, or its text in lower case with hyphens."""
+    if own := re.search(r"\{[^}]*#([^\s}]+)[^}]*\}\s*$", text):
+        return own[1]
+    text = re.sub(r"\s*\{[^}]*\}\s*$", "", text)
+    text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"[^\w\s.-]", "", re.sub(r"(?<!\w)_|_(?!\w)", "", text)).lower()
+    return re.sub(r"^[\W\d_]+", "", re.sub(r"\s+", "-", text.strip())) or "section"
+
+
 def check_text(path, lang, kind, faults):
     """The marks, the words and the shape of the paragraphs."""
     lines = path.read_text(encoding="utf-8").split("\n")
-    words = list(banned(kind)) if lang == "en" else []
+    words = list(banned(kind)) if lang == "en" else site_words()
     code = math = head = False
     before = ""
     for n, line in enumerate(lines, 1):
@@ -198,6 +216,8 @@ def check_text(path, lang, kind, faults):
             continue
         if head:
             head = line != "---"
+            if lang == "vi" and (m := site_words()[0][0].search(line)):
+                faults.add(path, n, f"the word '{m[0]}': {site_words()[0][1]['use']}")
             continue
         for mark, name in (("\u2014", "an em dash"), ("\u2013", "an en dash"), ("\u2026", "an ellipsis character")):
             if mark in line:
@@ -218,8 +238,9 @@ def check_text(path, lang, kind, faults):
             continue
         if math:
             continue
+        clean = prose(line)
         for pattern, entry in words:
-            text = prose(line)
+            text = clean
             for phrase in entry.get("allow", []):
                 text = text.replace(phrase, " ")
             if m := pattern.search(text):
@@ -290,6 +311,8 @@ def check_tale(tale, level, first, faults):
         for card in blocks(body, "card"):
             if HEADS[lang]["source"] not in card:
                 faults.add(path, 1, f"a card has no source: {card.strip().splitlines()[0]}")
+            if any(HEADS[lang]["source"] in line and "wikipedia" in line.lower() for line in card.splitlines()):
+                faults.add(path, 1, f"Wikipedia is not the source of a card, open a real source: {card.strip().splitlines()[0]}")
         for name in ("verse", "riddle"):
             for block in blocks(body, name):
                 if not re.search(r"^\| ", block, re.M):
@@ -297,7 +320,11 @@ def check_tale(tale, level, first, faults):
         for image in shapes[lang]["pictures"]:
             if not (tale.path / image).exists():
                 faults.add(path, 1, f"the picture {image} is missing")
+        titles = re.findall(r"^#+ +(.+)$", re.sub(r"^```.*?^```$", "", body, flags=re.S | re.M), re.M)
+        ids = {heading_id(title): title for title in titles}
         for play in re.findall(r"^::: \{\.play #([\w-]+)\}", body, re.M):
+            if play in ids:
+                faults.add(path, 1, f"the play '{play}' has the id of the heading '{ids[play]}': give the play a name of two words")
             source = tale.path / "play.js"
             if not source.exists() or f"Tales.start('{play}'" not in source.read_text(encoding="utf-8"):
                 faults.add(path, 1, f"play.js does not start the play '{play}'")

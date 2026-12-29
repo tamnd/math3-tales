@@ -253,9 +253,9 @@ Năm 1957, nhà tiên phong về máy tính người Mỹ Russell Kirsch hỏi: 
 ::: card
 **Có thật đấy · 1.679 tia chớp**
 
-Ngày 16 tháng 11 năm 1974, kính thiên văn vô tuyến Arecibo ở Puerto Rico gửi một tin nhắn đến một cụm sao. Tin nhắn dài 1.679 số không và số một, phát chưa đến ba phút. Ai nhận được thì phải tự tìm xem mỗi hàng dài bao nhiêu. Chính con số ấy giúp họ, vì $1{.}679=23\cdot73$, và cả hai số này đều là số nguyên tố. Xếp thành 73 hàng, mỗi hàng 23, người ta thấy một con người, Mặt Trời cùng các hành tinh, và chiếc kính thiên văn. Xếp thành 23 hàng, mỗi hàng 73, người ta thấy một mớ lộn xộn. Cụm sao ấy cách ta khoảng 25.000 năm ánh sáng, nên câu trả lời còn phải đợi một chút.
+Ngày 16 tháng 11 năm 1974, kính thiên văn vô tuyến Arecibo ở Puerto Rico gửi một tin nhắn đến một cụm sao. Tin nhắn dài 1.679 số không và số một, phát trong khoảng ba phút. Ai nhận được thì phải tự tìm xem mỗi hàng dài bao nhiêu. Chính con số ấy có thể giúp họ, vì $1{.}679=23\cdot73$, và cả hai số này đều là số nguyên tố. Xếp thành 73 hàng, mỗi hàng 23, người ta thấy một con người, Mặt Trời cùng các hành tinh, và chiếc kính thiên văn. Cụm sao ấy cách ta khoảng 25.000 năm ánh sáng, nên câu trả lời còn phải đợi một chút.
 
-*Nguồn: Wikipedia, "Arecibo message".*
+*Nguồn: Bill Steele, Cornell Chronicle, ngày 12 tháng 11 năm 1999; Viện SETI, "Arecibo".*
 :::
 
 ::: links

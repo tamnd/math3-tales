@@ -210,9 +210,9 @@ In 1838 the astronomer Friedrich Wilhelm Bessel announced how far away a star is
 ::: card
 **Go and see · Two aeroplanes on one spot**
 
-Look up on a clear day. Sometimes two white trails cross in the sky, and on a map the two aeroplanes sit almost on the same spot. The third number keeps them apart. When one aeroplane passes above another, there must be at least 1,000 feet between them, about 300 metres. High up the rule used to be 2,000 feet. Where the aeroplanes have better instruments for their height, 1,000 feet are allowed up to 41,000 feet.
+Look up on a clear day. Sometimes two white trails cross in the sky, and on a map the two aeroplanes sit almost on the same spot. The third number keeps them apart. In the United States the rule for the controllers says how far one aeroplane must be above another when both fly by their instruments. It is 1,000 feet, about 300 metres, up to a height of 41,000 feet. Above that it is 2,000 feet. An aeroplane that is not approved for the narrow steps needs 2,000 feet from 29,000 feet upwards.
 
-*Source: "Separation (aeronautics)", Wikipedia.*
+*Source: Federal Aviation Administration, Order JO 7110.65, "Air Traffic Control", chapter 4, section 5.*
 :::
 
 ::: links

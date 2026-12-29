@@ -215,9 +215,9 @@ Trước khi tắt đèn, ông thò tay vào túi quần lần nữa. Thỏi nam
 ::: card
 **Có thật đấy · Sáu mươi tư mẫu hình**
 
-Nhiều bức ảnh trong điện thoại hay trên mạng là tệp JPEG. Cách nén này cắt bức ảnh thành những khối nhỏ, mỗi khối tám nhân tám điểm. Với mỗi khối, nó không ghi lại chính các điểm. Nó ghi cần bao nhiêu phần của từng mẫu trong 64 mẫu hình cố định, và các mẫu ấy được gọi là *các hàm cơ sở*. Mắt người nhìn những mẫu mịn nhất không giỏi, nên con số của chúng được phép ghi thô. Nhờ thế mà đỡ tốn chỗ. Phép tính đằng sau do Nasir Ahmed đề xuất năm 1972 để nén ảnh. Ông công bố nó tháng 1 năm 1974 cùng T. Natarajan và K. R. Rao. Chuẩn JPEG ra đời năm 1992.
+Tệp JPEG là một bức ảnh nén cho đỡ tốn chỗ. Ảnh được cắt thành những khối tám nhân tám điểm. Người ta không ghi chính các điểm, mà ghi cần bao nhiêu phần của từng mẫu trong 64 mẫu hình cố định, gọi là *các tín hiệu cơ sở*. Rồi các con số ấy được làm tròn, và chỉ mất đi những gì mắt khó nhận ra. Năm 1972, Nasir Ahmed xin tiền để nghiên cứu phép tính đằng sau. Ông không được cấp, và một người thẩm định chê ý ấy "quá đơn giản". Ông vẫn làm, cùng T. Natarajan và K. R. Rao, và bài báo ra tháng 1 năm 1974. Chuẩn JPEG ra đời năm 1992.
 
-*Nguồn: "JPEG" và "Discrete cosine transform", Wikipedia.*
+*Nguồn: N. Ahmed, "How I Came Up with the Discrete Cosine Transform", Digital Signal Processing 1, 1991; G. K. Wallace, "The JPEG Still Picture Compression Standard", 1991; jpeg.org.*
 :::
 
 ::: card

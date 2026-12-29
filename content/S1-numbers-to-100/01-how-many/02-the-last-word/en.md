@@ -76,9 +76,9 @@ The professor looks into his bucket.
 ::: card
 **A card for the grown-up · Go and see**
 
-In the Museum of Natural Sciences in Brussels lies a bone about 10 cm long, from Ishango in the Congo. It is almost 20,000 years old, and somebody cut notches into it, in groups. Did they count days, or the nights of the moon, or did they only want a better grip? Nobody knows. *(Everything on a card is true. Everything else is a tale.)*
+In the Museum of Natural Sciences in Brussels lies a bone about 10 cm long, from Ishango in the Congo. It is almost 20,000 years old, and it has notches that seem to stand in groups, for example three and six, or four and eight. Did somebody count with them, and what? Nobody knows. *(Everything on a card is true. Everything else is a tale.)*
 
-*Source: Institute of Natural Sciences, Brussels, "The Ishango Bone", naturalsciences.be. For the better grip: Wikipedia, "Ishango bone".*
+*Source: Institute of Natural Sciences, Brussels, "The Ishango Bone", naturalsciences.be.*
 :::
 
 ::: {.links}

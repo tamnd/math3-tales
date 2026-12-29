@@ -54,4 +54,6 @@ Tales.start('rubber-sheet', (box, lang) => {
 
 `web/tales.js` has the shared parts: `el` makes an HTML or SVG element, `num` writes a number in the manner of the language, and `arrow` draws an arrow. The line that says the state is `el('p', { class: 'say', 'aria-live': 'polite' })`, and a row of controls is `el('div', { class: 'row' }, ...)`. Each control has a name.
 
+The name of the play, here `rubber-sheet`, is its id in the book. It has two words, because one word is often also the id that pandoc makes from a heading of the tale: the heading "Rows" gets the id `rows`. Two equal ids on one page stop the EPUB. `tales.py check` reports a play with the id of a heading, in English and in Vietnamese.
+
 `scripts/ci.sh --build` opens each page in Chrome and checks that the play starts without an error and that the page is not wider than a phone. It does not move the controls. Do that yourself: move each control from its first value to its last.

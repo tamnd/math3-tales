@@ -45,6 +45,9 @@ A person who did not write the tale gives 1, 3 or 5 points. The first three rows
 - an English tale and a Vietnamese tale with different pictures, blocks, headings, formulas or tables;
 - a line break inside a paragraph, a dash, or a word from [style/banned.yaml](../style/banned.yaml);
 - a picture that is different from the one that its program draws;
+- a card whose source line names Wikipedia;
+- a play whose id is also the id of a heading of the tale;
+- an English word in a Vietnamese tale that the check of the site refuses;
 - a number that `sums.py` finds wrong;
 - a folder whose name is not in the handbook.
 

@@ -244,9 +244,9 @@ Jamshid al-Kashi làm việc ở Samarkand, tại đài thiên văn của Ulugh 
 ::: card
 **Đến mà xem · Con tàu đi lên từng chút một**
 
-Ngày 10 tháng 8 năm 1628, chiến hạm *Vasa* của Thụy Điển ra khơi lần đầu. Đi được khoảng 1 300 mét thì nó chìm, ở chỗ nước sâu 32 mét. Năm 1956, Anders Franzén tìm thấy nó. Thợ lặn đào sáu đường hầm xuyên qua lớp bùn dưới con tàu, rồi luồn dây cáp thép qua những đường hầm ấy. Năm 1959, người ta nhấc nó lên mười tám lần, mỗi lần một ít, và mỗi lần lại đưa nó đến chỗ nước nông hơn. Ngày 24 tháng 4 năm 1961, chín giờ sáng hơn vài phút, nó nhô lên khỏi mặt nước. Ngày nay nó đứng trong một bảo tàng ở Stockholm.
+Ngày 10 tháng 8 năm 1628, chiến hạm *Vasa* của Thụy Điển ra khơi lần đầu. Đi được khoảng 1 300 mét thì nó chìm, ở chỗ nước sâu 32 mét. Năm 1956, Anders Franzén tìm thấy nó. Thợ lặn đào sáu đường hầm xuyên qua lớp bùn dưới con tàu, rồi luồn dây cáp thép qua những đường hầm ấy. Tháng 8 và tháng 9 năm 1959, người ta nhấc nó lên và dời đi qua 18 chặng, cho đến khi nó nằm ở chỗ nước chỉ sâu 17 mét. Ngày 24 tháng 4 năm 1961, chín giờ sáng hơn vài phút, nó nhô lên khỏi mặt nước. Ngày nay nó đứng trong một bảo tàng ở Stockholm.
 
-*Nguồn: Bảo tàng Vasa, "When was Vasa salvaged?"; Wikipedia, "Vasa (ship)".*
+*Nguồn: Bảo tàng Vasa, "Vasa's timeline" và "The Salvage", vasamuseet.se.*
 :::
 
 ::: links

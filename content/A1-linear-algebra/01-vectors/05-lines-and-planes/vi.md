@@ -210,9 +210,9 @@ Năm 1838, nhà thiên văn Friedrich Wilhelm Bessel công bố khoảng cách �
 ::: card
 **Có thật đấy · Hai chiếc máy bay ở cùng một chỗ**
 
-Hôm nào trời quang, bạn hãy nhìn lên. Đôi khi có hai vệt trắng cắt nhau trên trời, và trên bản đồ thì hai chiếc máy bay gần như nằm cùng một chỗ. Chính con số thứ ba giữ chúng cách xa nhau. Khi chiếc này bay qua phía trên chiếc kia, giữa hai chiếc phải có ít nhất 1.000 feet, khoảng 300 mét. Ở trên cao, quy định trước đây là 2.000 feet. Nơi nào máy bay có thiết bị đo độ cao tốt hơn, người ta cho phép 1.000 feet lên đến độ cao 41.000 feet.
+Hôm nào trời quang, bạn hãy nhìn lên. Đôi khi có hai vệt trắng cắt nhau trên trời, và trên bản đồ thì hai chiếc máy bay gần như nằm cùng một chỗ. Chính con số thứ ba giữ chúng cách xa nhau. Ở Mỹ, quy định cho kiểm soát viên không lưu ghi rõ hai chiếc bay bằng thiết bị phải cách nhau bao nhiêu theo chiều cao. Đó là 1.000 feet, khoảng 300 mét, cho đến độ cao 41.000 feet. Trên nữa thì là 2.000 feet. Chiếc nào không được phép bay theo những bậc hẹp thì phải cách 2.000 feet ngay từ độ cao 29.000 feet.
 
-*Nguồn: "Separation (aeronautics)", Wikipedia.*
+*Nguồn: Cục Hàng không Liên bang Mỹ (FAA), Order JO 7110.65, "Air Traffic Control", chương 4, mục 5.*
 :::
 
 ::: links

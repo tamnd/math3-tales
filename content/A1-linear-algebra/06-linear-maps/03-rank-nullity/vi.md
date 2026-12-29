@@ -250,7 +250,7 @@ Oliver không nghe. Từ lúc ở sảnh về cậu cứ im lặng, mà không p
 ::: card
 **Lời của chính họ · Quà Giáng sinh là một cái vòng**
 
-Ngày 20 tháng 7 năm 1969, hơn hai tiếng sau khi con người đáp xuống Mặt Trăng lần đầu, Houston báo cho Michael Collins, lúc ấy một mình trong khoang bay quanh Mặt Trăng, rằng ông đang ở "very close to gimbal lock". Bệ dẫn đường của ông treo trong ba cái vòng lồng vào nhau. Khi hai vòng cùng quay quanh một đường thẳng thì ba vòng chỉ làm được hai kiểu quay, và một hướng bị mất. Collins đáp: "How about sending me a fourth gimbal for Christmas." Nghĩa là: gửi cho tôi cái vòng thứ tư làm quà Giáng sinh nhé. Tàu Gemini đời trước có bốn vòng.
+Ngày 20 tháng 7 năm 1969, hơn hai tiếng sau khi con người đáp xuống Mặt Trăng lần đầu, Houston báo cho Michael Collins, lúc ấy một mình trong khoang bay quanh Mặt Trăng, rằng con tàu của ông đang xoay đến "rất gần chỗ khóa vòng". Bệ dẫn đường của ông treo trong ba cái vòng lồng vào nhau. Khi hai vòng cùng quay quanh một đường thẳng thì ba vòng chỉ làm được hai kiểu quay, và một hướng bị mất. Collins đáp: "How about sending me a fourth gimbal for Christmas." Nghĩa là: gửi cho tôi cái vòng thứ tư làm quà Giáng sinh nhé. Tàu Gemini đời trước có bốn vòng.
 
 *Nguồn: E. M. Jones và P. Fjeld, "Gimbal Angles, Gimbal Lock, and a Fourth Gimbal for Christmas", Apollo Lunar Surface Journal.*
 :::

@@ -187,7 +187,7 @@ Không ai trả lời. Trên lối mòn sau lưng họ có người vừa đi v�
 
 Năm 1514, Albrecht Dürer khắc một bức tranh tên là *Melencolia I*. Trên bức tường sau lưng thiên thần có treo một hình vuông với mười sáu con số. Mỗi hàng, mỗi cột và cả hai đường chéo đều có tổng là 34. Ở giữa hàng dưới cùng là 15 và 14, tức là năm làm tranh. Nếu cộng hai hình vuông như thế, số nào với số nấy, bạn lại được một hình vuông cùng loại. Vậy những hình vuông này là một vương quốc, miễn là bạn chỉ đòi các tổng *bằng nhau*. Nếu đòi tổng phải là 34 thì bạn mắc lỗi của ông trưởng làng.
 
-*Nguồn: "Dürer's Magic Square", MathWorld; "Albrecht Dürer", MacTutor.*
+*Nguồn: MathWorld, bài về hình vuông kỳ ảo của Dürer; MacTutor, "Albrecht Dürer".*
 :::
 
 ::: card
