@@ -1,47 +1,77 @@
-"""Every number of A1 12.2 that a reader can check."""
-from math import cos, isclose, sqrt
+"""The numbers of A1 12.2: two tunes in one muddle, the three steps, a ring of three teapots, and the sum of two shadows."""
+from math import acos, cos, degrees, hypot, isclose, sqrt
 
-K = ((2, -1), (-1, 2))
+K = [[2, -1], [-1, 2]]
+B = [[2, 1], [0, 1]]  # its lines cross at 45 degrees
+RING = [[3, -1, -1], [-1, 3, -1], [-1, -1, 3]]  # three teapots in a ring, each with a spring of its own as well
+START = (1, 0)
+X = (3, 1)
+P1 = [[.5, .5], [.5, .5]]  # the shadow on the line of (1, 1)
+P2 = [[.5, -.5], [-.5, .5]]  # the shadow on the line of (1, -1)
+Q = [[1 / sqrt(2), 1 / sqrt(2)], [1 / sqrt(2), -1 / sqrt(2)]]
 
 
-def times(m, v): return tuple(sum(a * b for a, b in zip(r, v, strict=True)) for r in m)
-def dot(u, v): return sum(a * b for a, b in zip(u, v, strict=True))
+def times(m, v):
+    return tuple(sum(a * b for a, b in zip(row, v, strict=True)) for row in m)
 
 
-# the split of the start: half the sum and half the difference
-for (x, y), (s, d) in {(3, 1): (2, 1), (1, 5): (3, -2), (2, 0): (1, 1)}.items():
-    assert ((x + y) / 2, (x - y) / 2) == (s, d) and (s + d, s - d) == (x, y)
-assert times(K, (3, 1)) == (5, -1) == (2 * 1 + 1 * 3, 2 * 1 - 1 * 3)
+def product(m, n):
+    return [[sum(a * b for a, b in zip(row, col, strict=True)) for col in zip(*n, strict=True)] for row in m]
 
-# the scribble stays in the frame, starts in its corner, and comes close to every side
-P = [(2 * cos(t / 50), cos(sqrt(3) * t / 50)) for t in range(20000)]
-assert P[0] == (2, 1) and max(abs(p) for p, _ in P) <= 2 and max(abs(q) for _, q in P) <= 1
-assert min(p for p, _ in P) < -1.99 and min(q for _, q in P) < -.99
-assert max(p + q for p, q in P) <= 3
-# the two boards really move like this: the pull back is K times the place
-h = 1e-4
-for t in (0.3, 1.7, 4.0):
-    f = [lambda t, s=s: 2 * cos(t) + s * cos(sqrt(3) * t) for s in (1, -1)]
-    back = [-(g(t + h) - 2 * g(t) + g(t - h)) / h ** 2 for g in f]
-    assert all(abs(a - b) < 1e-5 for a, b in zip(back, times(K, [g(t) for g in f]), strict=True))
 
-# the beats: 30 and 52 in a minute
-assert round(30 * sqrt(3)) == 52 and round(52 / 30, 2) == 1.73 and round((52 / 30) ** 2, 2) == 3.0 and 30 < 40 < 52
+def dot(a, b):
+    return sum(p * q for p, q in zip(a, b, strict=True))
 
-# three boards
-T = ((2, -1, 0), (-1, 2, -1), (0, -1, 2))
-R = [((1, sqrt(2), 1), 2 - sqrt(2)), ((1, 0, -1), 2), ((1, -sqrt(2), 1), 2 + sqrt(2))]
-for v, n in R: assert all(isclose(a, n * b, abs_tol=1e-12) for a, b in zip(times(T, v), v, strict=True))
-assert all(abs(dot(R[i][0], R[j][0])) < 1e-12 for i in range(3) for j in range(i))
-assert [round(30 * sqrt(n), 1) for _, n in R] == [23.0, 42.4, 55.4]
 
-# K is the sum of its two pieces
-assert K == tuple(tuple(int(1 * .5 + 3 * (.5 if i == j else -.5)) for j in range(2)) for i in range(2))
+def shadow(x, v):
+    """The shadow of x on the line of v."""
+    k = dot(x, v) / dot(v, v)
+    return tuple(k * c for c in v)
 
-# puzzle 2: ten rounds of the machine with 4 and -2
-v = (2, 0)
-for _ in range(10): v = times(((1, 3), (3, 1)), v)
-assert v == (4 ** 10 + 2 ** 10, 4 ** 10 - 2 ** 10) == (1049600, 1047552)
-# puzzle 3
-A = ((-1, 2), (2, 2))
-assert times(A, (1, 2)) == (3, 6) and times(A, (2, -1)) == (-4, 2)
+
+def tunes(t):
+    """The slow tune and the quick tune, for the start (1, 0)."""
+    return cos(t) / 2, cos(sqrt(3) * t) / 2
+
+
+def places(t):
+    slow, quick = tunes(t)
+    return slow + quick, slow - quick
+
+
+def close(a, b):
+    return all(isclose(p, q, abs_tol=1e-9) for r, s in zip(a, b, strict=True) for p, q in zip(r, s, strict=True))
+
+
+if __name__ == '__main__':
+    # the teapots really move like this: the push of the springs is minus K times the place
+    h = 1e-4
+    for t in (.3, 1.7, 5.2):
+        before, now, after = places(t - h), places(t), places(t + h)
+        bend = [(a - 2 * b + c) / h ** 2 for a, b, c in zip(before, now, after, strict=True)]
+        assert all(abs(p + q) < 1e-5 for p, q in zip(bend, times(K, now), strict=True))
+    assert places(0) == START and round(sqrt(3), 2) == 1.73
+    # the shadows, the stretch and the sum
+    assert shadow(X, (1, 1)) == (2, 2) and shadow(X, (1, -1)) == (1, -1)
+    assert times(K, (2, 2)) == (2, 2) and times(K, (1, -1)) == (3, -3) and times(K, X) == (5, -1)
+    # shadows on slanted lines count something twice
+    assert shadow(X, (1, 0)) == (3, 0) and shadow(X, (1, -1)) == (1, -1)
+    # the three steps
+    lam, qt = [[1, 0], [0, 3]], [list(r) for r in zip(*Q, strict=True)]
+    assert close(product(product(Q, lam), qt), K) and close(product(qt, Q), [[1, 0], [0, 1]])
+    # the ring
+    assert times(RING, (1, 1, 1)) == (1, 1, 1)
+    for v in ((1, -1, 0), (1, 0, -1), (1, 1, -2), (2, -1, -1)):
+        assert times(RING, v) == tuple(4 * c for c in v) and sum(v) == 0
+    assert dot((1, -1, 0), (1, 0, -1)) == 1 and round(degrees(acos(1 / hypot(1, 1) ** 2))) == 60
+    assert dot((1, -1, 0), (1, 1, -2)) == 0
+    # the sum of two shadows
+    assert [[1 * a + 3 * b for a, b in zip(r, s, strict=True)] for r, s in zip(P1, P2, strict=True)] == K
+    assert product(P1, P1) == P1 and product(P2, P2) == P2 and product(P1, P2) == [[0, 0], [0, 0]]
+    power = [[1, 0], [0, 1]]
+    for _ in range(10):
+        power = product(power, K)
+    assert power == [[29525, -29524], [-29524, 29525]] and 3 ** 10 == 59049 and (59049 + 1) / 2 == 29525
+    # think about it
+    assert shadow((4, 2), (1, 1)) == (3, 3) and shadow((4, 2), (1, -1)) == (1, -1) and times(K, (4, 2)) == (6, 0)
+    print('ok')
