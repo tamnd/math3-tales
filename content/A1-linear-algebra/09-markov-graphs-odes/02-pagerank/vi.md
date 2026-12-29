@@ -18,7 +18,7 @@ Cô rút một cây bút chì đỏ sau tai, nhìn một tờ giấy trên bàn,
 
 Oliver đọc to từng phiếu, Alice gạch từng gạch.
 
-Ông Edmund viết: *Chắc là ông thị trưởng.* Bà Nell viết: *Ông thị trưởng. Còn ai vào đây nữa?* Bà Sorrel chọn ông thị trưởng vì ông ký các tấm biển của bà, cô Clara chọn vì ông biết chào buổi sáng mấy cái đồng hồ của cô. Bác bán sách chọn ông vì mùa đông nào ông cũng mua một quyển sách, rồi mùa xuân mang trả.
+Ông Edmund viết: *Chắc là ông thị trưởng.* Bà Nell viết: *Ông thị trưởng. Còn ai vào đây nữa?* Bà Sorrel chọn ông thị trưởng vì ông ký các tấm biển của bà, cô Clara chọn vì ông biết chào buổi sáng mấy cái đèn của cô. Bác bán sách chọn ông vì mùa đông nào ông cũng mua một quyển sách, rồi mùa xuân mang trả.
 
 Ông Thomas viết: *Bác thợ bánh. Bốn giờ sáng chỉ có hai chúng tôi thức.* Bác thợ bánh thì viết: *Bà Rosamund. Tôi dậy được là nhờ bà.* Còn chính ông thị trưởng viết: *Bà Rosamund. Không có bà thì việc gì tôi cũng đến muộn.*
 
