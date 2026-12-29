@@ -260,7 +260,7 @@ Trên bức tường bên ngoài có một tờ áp phích mới, hồ dán còn
 *Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
 
 ::: card
-**Nguyên văn · Một người hát vào đàn piano**
+**Lời của chính họ · Một người hát vào đàn piano**
 
 Hermann von Helmholtz vừa là bác sĩ vừa là nhà vật lý, và ông muốn biết một nguyên âm được làm bằng gì. Trong cuốn sách về cảm giác âm thanh, ông bảo người đọc thử thế này: nhấc bộ chặn tiếng của đàn piano lên cho mọi dây được rung tự do, rồi hát thật to nguyên âm *a* ở một nốt nào đó của đàn, hướng giọng vào tấm cộng hưởng. Ông viết rằng dây đàn sẽ vọng lại rõ ràng đúng tiếng *a* ấy. Cây đàn tháo giọng hát ra, và mỗi dây giữ phần của mình.
 
@@ -268,7 +268,7 @@ Hermann von Helmholtz vừa là bác sĩ vừa là nhà vật lý, và ông mu�
 :::
 
 ::: card
-**Chữ này ở đâu ra · Orthogonal**
+**Từ này ở đâu ra? · Orthogonal**
 
 Trong tiếng Anh, chữ *orthogonal*, nghĩa là trực giao, đã có từ lâu. Năm 1571, Thomas Digges viết trong cuốn *Pantometria* rằng góc tạo bởi các đường thẳng có ba loại: "the Orthogonall, the Obtuse and the Acute Angle", tức là vuông, tù và nhọn. Hồi đó nó là chữ dành cho góc. Hơn ba trăm năm sau, người ta dùng nó cho cả hàm số. Nhà toán học Maxime Bôcher kể lại ai nói trước tiên: Felix Klein, trong một khóa giảng ở Göttingen mùa hè năm 1889. Từ đó hai đường cong có thể vuông góc với nhau mà chẳng có cái góc nào cả.
 
