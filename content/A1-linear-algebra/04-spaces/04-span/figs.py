@@ -1,114 +1,195 @@
-"""The pictures of A1 4.4. The path, the garlands and the coins use the numbers of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of A1 4.4, drawn from the numbers in sums.py."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CURVES, ORDINARY, STAIRS, TARGET, WELL, U, V, arc, combine
 
-BROWN, RUST = '#9a6b3f', '#b8452e'
-WILLIAM = ('bernard', dict(coat='#8a6a3a', hair='#6b4a2b'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{c}" {extra}/>'
-
-
-def at(p, x): return sum(c*x**k for k, c in enumerate(p))
-
-
-def minus(n): return str(n).replace('-', '−')
-
-
-# ---- 1: the path. Forward is up, one foot is U
-U, OX, OY = 46, 90, 318
-
-
-def brick(a, b, kind, back=False):
-    """A crooked brick from corner (a, b): flat (2, 1) or steep (1, 2); a brick laid backwards goes the other way."""
-    (p, q), c = ((2, 1), '#d08a5b') if kind == 'flat' else ((1, 2), '#b9a06a')
-    s = -1 if back else 1
-    x0, y0, x1, y1 = OX+U*a, OY-U*b, OX+U*(a+s*p), OY-U*(b+s*q)
-    w = (0, 13) if kind == 'flat' else (13, 0)
-    pts = [(x0-w[0], y0-w[1]), (x1-w[0], y1-w[1]), (x1+w[0], y1+w[1]), (x0+w[0], y0+w[1])]
-    return poly(pts, c, f'stroke="{INK}" stroke-width="1.8"'+(' stroke-dasharray="7 4"' if back else ''))+arrow(x0, y0, x1, y1, INK, 2.2, 9)
+WILLIAM = ('bernard', dict(coat='#4d7c5a', hair='#5a4632'))
+P0, P1, P2 = (0, 0), (0.15, 3), (3.4, 3.2)  # the three points of an arc
+TEXT = {
+    'en': dict(
+        box='toolbox', well='well', line='all multiples of u', right='steps to the right', up='steps up', first='one step along u', second='two steps along v',
+        same='one of each: u + v', brick='the brick (3, 3)', scale='nothing new, only weight', none='no brick', one='one brick', two='two bricks',
+        spans=['only the point 0', 'a line', 'the plane'], usual='with 1, x, x²', stairs='with 1, 1 + x, 1 + x + x²', sum='sum', curve='the arc', much='how much of each point', start='start', end='end',
+        road=[('One brick', 'builds a line'), ('Two bricks', 'can build a plane'), ('In the span?', 'solve a system'),
+              ('In it already', 'adds nothing'), ('The span', 'smallest subspace'), ('Another list', 'the same world')],
+        titles=['A path of one brick (2, 1) and two bricks (1, 2) from the toolbox to the well', 'A leaning grid made of two arrows, with the well at one of its corners',
+                'The arrow (3, 3) goes to the same place as the two old arrows one after the other', 'Three drawings: the point zero, a line, and the whole plane',
+                'Two tables that add coefficients and give 3, minus 2 and 5', 'Six steps from one brick to another list for the same world',
+                'Left: an arc drawn from three points. Right: three curves that say how much each point counts']),
+    'vi': dict(
+        box='hòm đồ nghề', well='giếng', line='mọi bội của u', right='số bước sang phải', up='số bước lên trên', first='một bước theo u', second='hai bước theo v',
+        same='mỗi loại một viên: u + v', brick='viên (3; 3)', scale='không có gì mới, chỉ nặng thêm', none='không viên nào', one='một viên', two='hai viên',
+        spans=['chỉ điểm 0', 'một đường thẳng', 'cả mặt phẳng'], usual='với 1, x, x²', stairs='với 1, 1 + x, 1 + x + x²', sum='tổng', curve='đoạn cong', much='mỗi điểm góp bao nhiêu', start='đầu', end='cuối',
+        road=[('Một viên gạch', 'xây một đường thẳng'), ('Hai viên gạch', 'có thể thành mặt phẳng'), ('Có thuộc không?', 'giải một hệ'),
+              ('Đã có sẵn', 'không thêm gì'), ('Không gian sinh bởi', 'không gian con nhỏ nhất'), ('Bộ gạch khác', 'vẫn thế giới ấy')],
+        titles=['Lối đi gồm một viên (2; 1) và hai viên (1; 2) từ hòm đồ nghề đến giếng', 'Tấm lưới nghiêng làm từ hai mũi tên, giếng nằm ở một mắt lưới',
+                'Mũi tên (3; 3) đi đến cùng một chỗ với hai mũi tên cũ nối nhau', 'Ba hình vẽ: điểm không, một đường thẳng, và cả mặt phẳng',
+                'Hai bảng cộng các hệ số và cùng ra 3, trừ 2 và 5', 'Sáu bước từ một viên gạch đến một bộ gạch khác của cùng thế giới',
+                'Bên trái: đoạn cong vẽ từ ba điểm. Bên phải: ba đường cong cho biết mỗi điểm góp bao nhiêu']),
+}
 
 
-b = [rect(0, 0, 640, 360, '#e9dfc4')]
-b += [line(OX+U*i, 20, OX+U*i, 340, '#cfc19c', 1) for i in range(-1, 8)]+[line(30, OY-U*j, 430, OY-U*j, '#cfc19c', 1) for j in range(7)]
-b += [brick(0, 0, 'flat'), brick(2, 1, 'steep'), brick(3, 3, 'steep')]
-b += [brick(2, 1, 'flat'), brick(4, 2, 'steep', True)]
-px, py = OX+4*U, OY-5*U
-b += [rect(px-11, py-34, 22, 46, '#7d8a92', f'stroke="{INK}"'), f'<path d="M{px} {py-34} q0 -18 22 -12 l8 14" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>', line(px-11, py-18, px-27, py-8, INK, 5)]
-lx, ly = OX+3*U, OY
-b += [line(lx+12, ly+4, lx+12, ly-52, INK, 5), disc(lx+12, ly-58, 11, '#ffcf5a', f'stroke="{INK}" stroke-width="2"')]
-b += [disc(OX, OY, 7, RED), person(WILLIAM, 510, 336, 1.25, -1, 40), person('alice', 594, 338, 1.2, -1, -60)]
-b += [poly([(438, 330), (478, 330), (490, 316), (450, 316)], '#d08a5b', f'stroke="{INK}" stroke-width="1.5"')]
-save('1-path.svg', 640, 360, b, 'A yard with a net of lines. From a red point one flat brick and two steep bricks lead to a pump; two flat bricks and one steep brick laid backwards lead to a lamp post. The builder points at them, and Alice looks on')
+def pair(num, v):
+    return '(' + ('; ' if num(.5) == '0,5' else ', ').join(num(x) for x in v) + ')'
 
 
-# ---- the garland in its gate
-def garland(x, y, p, w=200, h=150, c=GOLD, u=None, frame=True, r=7.5):
-    """Nine lamps on strings from a beam; (x, y) is the point of the beam over the lamp in the middle, height 0 is y+h/2."""
-    dx, u = w/2/2.35, u or h/2/6
-    g = rect(x-w/2, y, w, h, '#eef4f6', f'stroke="{SOFT}"') if frame else ''
-    g += line(x-w/2, y+h/2, x+w/2, y+h/2, SOFT, 1.5, 'stroke-dasharray="5 4"')
-    pts = [(x+dx*i/2, y+h/2-u*at(p, i/2)) for i in range(-4, 5)]
-    g += ''.join(line(a, y, a, d, '#9aa3ab', 1) for a, d in pts)
-    g += '<polyline points="'+' '.join(f'{x+dx*i/10:.1f},{y+h/2-u*at(p, i/10):.1f}' for i in range(-20, 21))+f'" fill="none" stroke="{WOOD}" stroke-width="1.6"/>'
-    g += ''.join(disc(a, d, r, c, f'stroke="{INK}" stroke-width="1.4"') for a, d in pts)
-    return g+rect(x-w/2-6, y-9, w+12, 10, WOOD, f'stroke="{INK}"')
+def add(u, v):
+    return u[0] + v[0], u[1] + v[1]
 
 
-b = []
-for i, (p, s) in enumerate((((1, 0, 0), '1'), ((0, 1, 0), 'x'), ((0, 0, 1), 'x²'))): b += [garland(118+228*i, 20, p), text(118+228*i, 200, s, 24)]
-b += [text(150, 330, '3 · 1  +  2 · x  −  x²', 26), text(300, 330, '=', 30), garland(480, 226, (3, 2, -1), 300, 190, u=14)]
-b += [text(480+300/4.7*k, 440, minus(k), 16, '#6b655a') for k in range(-2, 3)]
-save('2-garlands.svg', 692, 452, b, 'Three gates with nine lamps each: level, sloping up to the right, and a bowl. Below them a sum of the three and a gate with an arch whose top is right of the middle')
+def path(t, num):
+    s = Sheet(700, 420)
+    p = s.plane(70, 350, 56, (0, 7), (0, 5))
+    s.text(p(3.5, 0)[0], 398, t['right'], size=15)
+    s.text(20, 28, t['up'], at='start', size=15)
+    s.line(*p(0, 0), *p(7, 3.5), BLUE, 3, '3 7')
+    s.text(p(6.6, 0)[0], p(0, 3.72)[1], t['line'], at='end', size=15)
+    one, two = U, add(U, V)
+    s.arrow(*p(0, 0), *p(*one), BLUE, 5, head=16)
+    s.arrow(*p(*one), *p(*two), ORANGE, 5, head=16)
+    s.arrow(*p(*two), *p(*WELL), ORANGE, 5, head=16)
+    x, y = p(*WELL)
+    s.ring(x, y, 11, colour=INK, width=3, dash='')
+    s.text(x + 20, y - 4, f"{t['well']} {pair(num, WELL)}", at='start', bold=True)
+    s.text(p(.9, 0)[0], p(0, .75)[1], f'u = {pair(num, U)}', size=15, bold=True)
+    s.text(p(2.42, 0)[0], p(0, 2.2)[1], f'v = {pair(num, V)}', at='end', size=15, bold=True)
+    s.text(p(3.72, 0)[0], p(0, 3.95)[1], 'v', at='start', size=15, bold=True)
+    s.rect(x0 := p(0, 0)[0] - 16, p(0, 0)[1] - 9, 32, 18, '#b58b5a', INK, 1.5, 3)
+    s.text(x0 - 2, p(0, 0)[1] + 40, t['box'], at='start', size=14)
+    s.add(kit.person(WILLIAM, 610, 330, 1.5, -1, 15))
+    return s
 
 
-# ---- 3: the two boards
-def board(x, y, vals, names, c):
-    g = rect(x, y, 230, 108, c, f'rx="10" stroke="{INK}" stroke-width="2"')
-    for i, (v, n) in enumerate(zip(vals, names, strict=True)):
-        cx = x+42+73*i
-        g += disc(cx, y+42, 24, PAPER, f'stroke="{INK}" stroke-width="2"')+text(cx, y+50, minus(v), 22)+rect(cx-33, y+76, 66, 22, PAPER, 'rx="5"')+text(cx, y+92, n, 13)
-    return g
+def grid(t, num):
+    s, u = Sheet(700, 400), 48
+    x0, y0 = 250, 276
+
+    def at(a, b):
+        return x0 + u * (a * U[0] + b * V[0]), y0 - u * (a * U[1] + b * V[1])
+
+    s.add('<clipPath id="c"><rect x="10" y="10" width="680" height="380"/></clipPath><g clip-path="url(#c)">')
+    for k in range(-9, 10):
+        s.line(*at(k, -9), *at(k, 9), '#f0c79c' if k else ORANGE, 1.5)
+        s.line(*at(-9, k), *at(9, k), '#b5cde8' if k else BLUE, 1.5)
+    s.add('</g>')
+    s.arrow(x0, y0, *at(1, 0), BLUE, 5, head=16)
+    s.arrow(*at(1, 0), *at(1, 1), ORANGE, 5, head=16)
+    s.arrow(*at(1, 1), *at(1, 2), ORANGE, 5, head=16)
+    s.dot(x0, y0, INK, 7)
+    s.text(x0 - 12, y0 + 24, pair(num, (0, 0)), at='end', size=15, bold=True)
+    s.ring(*at(1, 2), 11, colour=INK, width=3, dash='')
+    for x, y, words, bold in ((at(1, 2)[0] + 18, at(1, 2)[1] - 6, f"{t['well']} {pair(num, WELL)}", True), (at(1, 0)[0] - 8, at(1, 0)[1] + 46, t['first'], False),
+                              (at(1, 1)[0] + 16, at(1, 1)[1] + 6, t['second'], False)):
+        s.rect(x - 4, y - 16, 8.6 * len(words) + 8, 22, '#ffffff', opacity=.92)
+        s.text(x, y, words, at='start', size=16, bold=bold)
+    return s
 
 
-b = [board(20, 26, (3, 2, -1), ('1', 'x', 'x²'), BROWN), board(20, 172, (1, 3, -1), ('1', '1+x', '1+x+x²'), RUST)]
-b += [arrow(258, 84, 318, 122, INK, 3, 12), arrow(258, 222, 318, 184, INK, 3, 12), garland(462, 54, (3, 2, -1), 260, 200, u=15), person('alice', 640, 300, 1.15, -1, -40), cat(690, 300, .8, '#3a3a40')]
-save('3-boards.svg', 730, 310, b, 'A brown board with the handles 3, 2, −1 and a red board with the handles 1, 3, −1; from both of them an arrow leads to the same garland, an arch right of the middle')
+def nothing_new(t, num):
+    s, u = Sheet(700, 290), 66
+    x0, y0 = 90, 246
+
+    def at(p):
+        return x0 + u * p[0], y0 - u * p[1]
+
+    for i in range(4):
+        s.line(*at((i, 0)), *at((i, 3.2)), PALE, 1)
+        s.line(*at((0, i)), *at((3.4, i)), PALE, 1)
+    s.arrow(*at((0, 0)), *at((3, 3)), INK, 6, head=18)
+    s.arrow(*at((0, 0)), *at(U), BLUE, 4, head=14)
+    s.arrow(*at(U), *at((3, 3)), ORANGE, 4, head=14)
+    s.text(at((1.35, .4))[0], at((0, .35))[1], 'u', bold=True, size=18)
+    s.text(at((2.72, 0))[0], at((0, 1.8))[1], 'v', bold=True, size=18)
+    s.dot(*at((0, 0)), INK, 6)
+    for y, colours, words in ((92, (INK,), t['brick']), (136, (BLUE, ORANGE), t['same'])):
+        for k, colour in enumerate(colours):
+            s.line(374 + 26 * k, y - 5, 374 + 26 * k + (48 if len(colours) == 1 else 22), y - 5, colour, 6)
+        s.text(436, y, words, at='start', size=17)
+    s.text(374, 190, t['scale'], at='start', size=17, bold=True)
+    return s
 
 
-# ---- 4: twice, and three times
-def plot(x, y, p, c, marks, w=280, u=17):
-    g = rect(x-w/2, y-95, w, 190, '#fbf6e8', f'stroke="{SOFT}"')+line(x-w/2, y, x+w/2, y, INK, 2)
-    pts = [(x+54*i/20, y-u*at(p, i/20)) for i in range(-52, 53)]
-    g += '<polyline points="'+' '.join(f'{a:.1f},{d:.1f}' for a, d in pts if abs(d-y) < 95)+f'" fill="none" stroke="{c}" stroke-width="5"/>'
-    return g+''.join(disc(x+54*m, y, 9, 'none', f'stroke="{RED}" stroke-width="3.5"') for m in marks)
+def growing(t, num):
+    s = Sheet(700, 270)
+    for k in range(3):
+        x0, y0 = 120 + 230 * k, 130
+        s.rect(x0 - 100, y0 - 90, 200, 180, BLUE if k == 2 else '#ffffff', GREY, 1.5, 4, .25 if k == 2 else 1)
+        if k == 1:
+            s.line(x0 - 100, y0 + 50, x0 + 100, y0 - 50, BLUE, 6)
+        if k:
+            s.arrow(x0, y0, x0 + 64, y0 - 32, INK, 3.5)
+            s.text(x0 + 58, y0 - 44 if k == 1 else y0 - 8, 'u', bold=True)
+        if k == 2:
+            s.arrow(x0, y0, x0 + 32, y0 - 64, INK, 3.5)
+            s.text(x0 + 22, y0 - 70, 'v', bold=True)
+        s.dot(x0, y0, INK, 7)
+        s.text(x0, 28, (t['none'], t['one'], t['two'])[k], bold=True)
+        s.text(x0, 250, t['spans'][k], size=16)
+    return s
 
 
-b = [plot(158, 110, (4, 0, -1), GREEN, (-2, 2)), plot(478, 110, (0, -4, 0, 1), BLUE, (-2, 0, 2)), text(158, 234, '2', 24), text(478, 234, '3', 24)]
-save('4-wave.svg', 636, 244, b, 'An arch that meets a level line at two places, and a wave that meets it at three places')
+def two_lists(t, num):
+    s = Sheet(700, 300)
+    names = (['1', 'x', 'x²'], ['1 + x + x²', '1 + x', '1'])
+    lists = ((TARGET, ORDINARY), ((5, -7, 5), STAIRS[::-1]))
+    for k, (numbers, bricks) in enumerate(lists):
+        x0 = 14 + 350 * k
+        s.text(x0 + 168, 26, (t['usual'], t['stairs'])[k], bold=True)
+        for j, head in enumerate(('1', 'x', 'x²')):
+            s.text(x0 + 164 + 66 * j, 60, head, size=17, italic=True)
+        for i, (c, b) in enumerate(zip(numbers, bricks, strict=True)):
+            y = 72 + 48 * i
+            s.text(x0 + 126, y + 26, f'{num(c)} · ({names[k][i]})' if k and i < 2 else f'{num(c)} · {names[k][i]}', at='end', size=16)
+            for j in range(3):
+                v = c * b[j]
+                s.cell(x0 + 136 + 66 * j, y, 58, 40, num(v), BLUE if v > 0 else ORANGE if v < 0 else '#eeeeee', .18 if v else 1, bold=bool(v))
+        s.line(x0 + 60, 220, x0 + 330, 220, INK, 2)
+        s.text(x0 + 126, 256, t['sum'], at='end', bold=True)
+        for j, v in enumerate(combine(numbers, bricks)):
+            s.cell(x0 + 136 + 66 * j, 230, 58, 40, num(v), SAND, 1, bold=True)
+    s.line(350, 14, 350, 280, PALE, 2)
+    return s
 
 
-# ---- 5: the coins
-def piles(x, y, hs, c):
-    g, d, t = line(x-14, y, x+5*58-4, y, INK, 3), [b-a for a, b in zip(hs, hs[1:], strict=False)], lambda n: ('+' if n > 0 else '')+minus(n)
-    for i, h in enumerate(hs):
-        g += ''.join(rect(x+58*i, y-15*(k+1), 38, 13, GOLD, f'rx="4" stroke="{INK}" stroke-width="1.3"') for k in range(h))+text(x+58*i+19, y+22, h, 17)
-    g += ''.join(text(x+58*i+48, y+50, t(n), 17, BLUE) for i, n in enumerate(d))
-    return g+''.join(text(x+58*i+77, y+80, t(q-p), 19, c) for i, (p, q) in enumerate(zip(d, d[1:], strict=False)))
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
 
 
-b = [piles(30, 130, (0, 3, 4, 3, 0), GREEN), piles(366, 130, (3, 6, 3, 0, 3), RED)]
-b += [rect(76, 194, 178, 28, 'none', f'rx="8" stroke="{GREEN}" stroke-width="2"'), rect(412, 194, 178, 28, 'none', f'rx="8" stroke="{RED}" stroke-width="2" stroke-dasharray="6 4"')]
-save('5-coins.svg', 676, 236, b, 'Five piles of 0, 3, 4, 3, 0 coins, below them the steps +3, +1, −1, −3 and the changes −2, −2, −2; and five piles of 3, 6, 3, 0, 3 coins with the steps +3, −3, −3, +3 and the changes −6, 0, +6')
+def letter(t, num):
+    s, u = Sheet(700, 330), 76
 
-# ---- the play, standing still
-b = [garland(210, 16, (0, 1, 0), 340, 190, u=14, r=9), *(disc(210+340/4.7*i/2, 111-14*at((3, 2, -1), i/2), 13, 'none', f'stroke="{RED}" stroke-width="3" stroke-dasharray="5 3"') for i in range(-4, 5)), text(400, 112, '?', 34, RED)]
-save('play-still.svg', 420, 220, b, 'Nine lamps on strings in a sloping line, nine rings in an arch, and a question mark')
+    def at(p):
+        return 60 + u * p[0], 280 - u * p[1]
+
+    points = (P0, P1, P2)
+    s.poly([at(p) for p in points], stroke=GREY, width=1.5, closed=False)
+    s.curve([at(arc(points, k / 60)) for k in range(61)], INK, 9)
+    colours = (BLUE, '#5b8c3a', ORANGE)
+    for k, p in enumerate(points):
+        s.dot(*at(p), colours[k], 13, k + 1)
+    s.text(at((1.9, 0))[0], at((0, 2.1))[1], t['curve'], at='start', bold=True)
+    x0, y0, wide, high = 410, 270, 250, 200
+    s.arrow(x0, y0, x0 + wide + 18, y0, GREY, 1.5, head=8)
+    s.arrow(x0, y0, x0, y0 - high - 22, GREY, 1.5, head=8)
+    s.text(x0 - 8, y0 - high + 5, 1, at='end', size=14)
+    s.text(x0 - 8, y0 + 5, 0, at='end', size=14)
+    s.text(x0, y0 + 24, t['start'], size=14)
+    s.text(x0 + wide, y0 + 24, t['end'], size=14)
+    s.text(x0 + 125, 28, t['much'], bold=True)
+    for k, brick in enumerate(CURVES):
+        s.curve([(x0 + wide * q / 50, y0 - high * sum(c * (q / 50) ** n for n, c in enumerate(brick))) for q in range(51)], colours[k], 3)
+    for k, q in enumerate((.12, .5, .88)):
+        v = sum(c * q ** n for n, c in enumerate(CURVES[k]))
+        s.dot(x0 + wide * q, y0 - high * v, colours[k], 13, k + 1)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [path, grid, nothing_new, growing, two_lists, road, letter]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

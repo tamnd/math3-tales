@@ -59,9 +59,9 @@ def atlas(t, num):
     s.rect(262, 148, 72, 60, '#fff', INK, r=4)
     s.path('M286 176l0 -14l7 7l5 -10l5 10l7 -7l0 14z', '#e2b23b', INK, 1.5)
     s.dot(298, 188, '#f0cba8', 9)
-    s.line(338, 162, 430, 236, INK, 1.5, '4 4')
-    s.text(436, 244, t['page'][0], at='start', size=15)
-    s.text(436, 263, t['page'][1], at='start', size=15)
+    s.line(338, 162, 406, 214, INK, 1.5, '4 4')
+    s.text(412, 226, t['page'][0], at='start', size=15)
+    s.text(412, 245, t['page'][1], at='start', size=15)
     return s
 
 
