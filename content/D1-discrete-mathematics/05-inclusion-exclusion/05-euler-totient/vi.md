@@ -26,7 +26,7 @@ Họ xuống sân, người mặc áo ngủ, người khoác áo choàng ngoài 
 
 ## Mỗi người một tấm thẻ
 
-Trong Phòng hồ sơ ước số không ai có tên. Người ta gọi nhau bằng số, hay bằng số quầy, mà người thư ký này ngồi quầy thứ ba, quầy của những người lạ. Vậy tên ông là Quầy Ba. Ông nói thì thào, vì trong phòng hồ sơ ai cũng thì thào, và ông mang theo thứ mà hễ đến chỗ đông người là ông mang: một túi đầy thẻ thiếc. Mỗi người lấy một tấm. Có 360 tấm, vừa khít.
+Trong Phòng hồ sơ ước số không ai có tên. Người ta gọi nhau bằng số, hay bằng số quầy, mà người thư ký này ngồi quầy thứ ba, quầy của những người lạ, mỗi khi cô ở quầy ấy được nghỉ. Vậy tên ông cũng là Quầy Ba. Ông nói thì thào, vì trong phòng hồ sơ ai cũng thì thào, và ông mang theo thứ mà hễ đến chỗ đông người là ông mang: một túi đầy thẻ thiếc. Mỗi người lấy một tấm. Có 360 tấm, vừa khít.
 
 "Với số 360 thì lúc nào cũng vừa," ông thì thào.
 
@@ -60,7 +60,7 @@ Trông ông không có vẻ gì ngạc nhiên. "Thiếu mười hai người," �
 
 "ĐỪNG!" 360 người cùng kêu lên.
 
-"Chuyện này vẫn xảy ra," Quầy Ba thì thào. "Mùa hè vừa rồi, chỗ tôi có một ngăn kéo cũng bị như thế. Nó thiếu mười hai tấm thẻ mất mấy ngày. Sau có người chữa được, nhưng hôm ấy là thứ Năm, mà thứ Năm thì tôi đi rung chuông."
+"Chuyện này vẫn xảy ra," Quầy Ba thì thào. "Mùa hè vừa rồi, chỗ tôi có một ngăn kéo cũng bị như thế. Nó thiếu mười hai tấm thẻ. Sau có người chữa được, nhưng hôm ấy là thứ Bảy, mà thứ Bảy thì tôi đi rung chuông."
 
 "Vậy bác cứ làm trước đi, đừng tính trên giấy vội," Alice nói. "Bác gọi thôi. Mình xem ai đi."
 
@@ -263,7 +263,7 @@ Với một số nguyên tố $p$, mọi số nhỏ hơn đều là người l�
 ::: links
 **Truyện sau:** 5.6, *Đủ dùng trước giờ tàu chạy*, với một tổng dài 161 số hạng và một tờ khai chỉ có chỗ cho ba chữ số.
 
-**Quay lại:** 5.1, *Ướt, rách, hoặc cả hai*, nơi các mẩu giấy cũng phải trả lại. Và T1 5.1, *Vị khách số 360*, cho ai muốn gặp Quầy Ba ở đúng quầy của ông.
+**Quay lại:** 5.1, *Ướt, rách, hoặc cả hai*, nơi các mẩu giấy cũng phải trả lại. Và T1 5.1, *Vị khách số 360*, cho ai muốn nhìn thấy quầy thứ ba giữa ban ngày.
 
 **Bưu thiếp từ ga T3** (Số học giải tích): *"Oliver thân mến, ngoài phố chúng tôi hỏi từng cặp số lớn xem chúng có phải người lạ không. Khoảng sáu trong mười cặp nói phải. Đứng bao lâu thì vẫn là sáu trong mười. Đằng sau chuyện này có một đường tròn. Edmund & Sons, chi nhánh Số Nguyên Tố."*
 
