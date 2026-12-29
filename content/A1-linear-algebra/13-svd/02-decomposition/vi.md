@@ -1,275 +1,183 @@
 ---
-title: Ba cái giá phơi khăn
+title: Ba cỗ máy thay cho một nghìn
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cánh cổng cuối cùng đóng, nhưng nó vẫn làm việc. Nó biến cái đĩa tròn thành quả trứng, và có hai căm đi vào vuông góc thì đi ra vẫn vuông góc. Trước cổng, trên sàn có ba cặp lỗ. Trên bậc đá khắc một câu đố về ba đứa đứng sát vách một hàng: đứa đầu xoay, đứa cuối xoay, đứa giữa thì kéo.
-:::
+Cỗ máy thứ mười ba không nhét vừa nhà kho.
 
-"Cái này vốn là miếng giẻ lau," người giữ sảnh nói.
+Người ta đành để nó ngoài bãi cỏ ướt, tấm biển đồng úp vào tường. Sau lưng nó, ngay giữa lối đi, là cỗ máy thứ mười bốn. Cỗ thứ mười lăm đang nằm trên xe bò, còn cách nhà giáo sư Abel một con dốc. Cả làng nghe tiếng mấy cỗ máy nên ai cũng muốn đặt một cái. Bác thợ bánh cần máy kéo bánh mì cho dài ra. Ông thợ may cần máy làm mọi thứ ngả sang trái. Mỗi người mang đến bốn con số của riêng mình, và cứ có bốn con số mới, giáo sư lại mua sắt về đóng một cỗ máy mới.
 
-Hôm ấy là thứ Ba, và phải thu khăn vào, vì trần nhà đã bắt đầu nhỏ nước xuống khăn. Người giữ sảnh đứng sau một trong ba cái giá đồng, tay giơ lên một tấm vải đủ quấn kín một con ngựa.
+Alice phải trèo qua cỗ thứ mười bốn mới vào được cửa. Trên bàn vẫn còn túi giấy đựng bánh hôm trước, ghi bốn thứ: chữ thập đi vào, chữ thập đi ra, và hai độ dài. Cô nhìn nhà kho, nhìn khu vườn, rồi nhìn chiếc xe bò đang leo dốc. Nếu biết bốn thứ ấy là biết hết về một cỗ máy thì cần gì đến một nghìn cỗ máy. Chỉ cần một thứ có thể chỉnh theo chữ thập nào cũng được, độ dài nào cũng được.
 
-"Tôi phơi lên ở đằng trước thì nó là miếng giẻ lau," người giữ sảnh nói. "Tôi rút ra ở đằng sau thì nó thành thế này. Cái giá này lúc nào cũng vậy. Có gì nhỏ tôi phơi ở đây, đỡ phải mua đồ lớn."
+## Hai máy xoay, một máy kéo
 
-"Thế còn hai cái kia ạ?" Alice hỏi.
+Ba người làm hết buổi sáng, và tháo dùng gần hết cỗ máy thứ mười ba. Cuối cùng, giữa nhà kho có ba cỗ máy nhỏ đứng trên bánh xe. Mỗi máy chỉ biết làm một việc, và cái hay nằm ở chính chỗ đó.
 
-"Hai cái kia ngoan. Khăn chỉ hơi bị vẹo thôi. Phơi lên thì ngay ngắn, đến chiều thì xiêu. Tôi vẫn đổ tại gió lùa."
-
-Alice đang ôm một đống khăn ướt. Cô buông tay cho nó rơi.
-
-"Một cái kéo," cô nói. "Hai cái xoay! Chúng đứng sát vách, chúng có ba đứa, mà bác thì phơi khăn lên câu đố bốn mươi năm nay!"
-
-Người giữ sảnh nhìn ba cái giá một lúc lâu.
-
-"Có ai bảo tôi đâu," người giữ sảnh nói.
-
-![Hình 1. Đằng trước phơi lên một miếng giẻ lau, đằng sau rút ra một tấm khăn tắm.](figs/1-washing.svg)
-
-## Cạch, cạch, cạch
-
-Hết khăn rồi thì mới thấy chúng là cái gì. Mỗi giá có một khung đồng cao bằng Alice, đi xuyên qua được, như một cái khung cửa không có nhà. Đẩy vật gì vào đằng trước thì nó ra ở đằng sau. Hai giá có một bánh xe lớn ở bên hông, quanh vành khắc các độ. Giá thứ ba có hai bánh. Một bánh lo chiều ngang, một bánh lo chiều dọc, và quanh mỗi bánh là các số từ không đến chín.
-
-Dưới mỗi khung có hai cái chân, và ở mỗi chân có một cái chốt.
-
-Oliver đẩy giá thứ nhất đến trên cặp lỗ thứ nhất. *Cạch.* Giá thứ hai vào sau nó. *Cạch.* Giá thứ ba đứng ngay trước cổng. *Cạch.* Nghe như có người vừa đặt ba cái cốc lên bàn.
-
-"Có gì xảy ra đâu," Oliver nói.
-
-"Chúng phải làm đúng cái việc của cánh cổng," Alice nói. "Cả ba cùng làm. Có thế cửa mới đành mở ra."
-
-"Thế thì dễ," Oliver xoa hai tay vào nhau. "Hôm qua mình biết hết rồi còn gì. Nửa chiều dài quả trứng là sáu phẩy bảy, nửa chiều ngắn là hai phẩy hai, vậy đặt hai số ấy lên hai bánh ở giữa. Lúc ấy quả trứng nằm ngang trên sàn. Mà nó phải nằm theo đường đi lên. Thì cái giá cuối xoay nó sang trái, bốn mươi lăm độ."
-
-Cậu đặt hai bánh ở giữa, rồi đặt bánh cuối. Rồi cậu ngồi xuống.
-
-"Còn cái đầu tiên?" Alice hỏi.
-
-"Để sao cũng được! Cái đi vào là đĩa tròn. Đĩa tròn thì em cứ xoay thoải mái, nó vẫn là đĩa tròn. Đứa đầu tiên có mặt ở đấy cho thơ nó vần thôi."
-
-Nghe rất phải. Đến giáo sư cũng gật đầu, rồi ông khựng lại và lục tìm cây bút chì.
-
-## Sai con mèo
-
-Ông Frederick đã gửi sang cả một thùng đĩa tròn, cái nào cũng vẽ một con mèo, và trên nắp thùng ông viết câu nói của mình cho ngày thứ Ba. *Nhớ trả lại đĩa tròn.* Alice đẩy cái đĩa thứ nhất vào dưới cánh cổng để có cái mà so. Quả trứng quen thuộc trườn ra. Cô đặt nó lên các ô phấn, y nguyên như lúc nó ra.
-
-Cái đĩa thứ hai đi qua ba cái giá. Ở giá giữa nó bị kéo đến nỗi cái khung rên lên, ở giá cuối nó bị xoay, rồi nó trượt đến sát cổng. Một quả trứng, sáu phẩy bảy với hai phẩy hai, nằm đúng theo đường đi lên. Đem so hai quả, không lệch nhau một sợi tóc.
-
-Cánh cổng chẳng nhúc nhích gì.
-
-"Sao lại thế?" Oliver kêu lên. "Cùng một quả trứng mà!"
-
-Euclid đã ngồi vào giữa hai cái đĩa. Nó nhìn con mèo bên trái. Con này dài và mảnh, ngả sang phải như đứng giữa bão. Nó nhìn con mèo bên phải. Con này bè ra như cái trường kỷ, thấp như chiếc dép, và đang ngã ngửa về đằng sau.
-
-"Cùng một quả trứng," Alice nói. "Nhưng không cùng một con mèo."
-
-![Hình 2. Bên trái là cái đĩa cánh cổng làm ra, bên phải là cái đĩa từ ba cái giá của Oliver. Viền thì giống hệt nhau.](figs/2-two-cats.svg)
-
-"Cánh cổng đâu chỉ định chỗ cho cái viền," giáo sư nói. "Nó định chỗ cho *từng điểm*."
-
-"Vậy là có một bánh cháu đặt sai," Oliver nói. "Nhưng viền thì đúng rồi. Giờ đụng vào bánh nào thì viền cũng hỏng mất."
-
-Có đúng thế không? Có bốn cái bánh. Xoay bánh nào thì quả trứng vẫn nguyên, và phải xoay bao nhiêu? Bạn hãy nhớ lại hai căm hôm qua, (1, 3) và (−3, 1), rồi tự tay đặt bánh.
-
-::: {.play #three-racks}
-![](figs/play-still.svg)
-
-**Xoay, kéo, xoay.** Đặt bốn cái bánh sao cho con mèo của bạn nằm khớp lên quả trứng nét đứt. Chỉ khớp cái viền thì chưa đủ. Có bốn cánh cổng, và với vài cổng thì không chỉ có một cách đúng. Trên giấy: vẽ hai căm (1, 3) và (−3, 1). Xoay chúng sang phải cho đến khi máy giữa nắm được căm thứ nhất theo chiều kéo dài của nó. Kéo căm này dài ra 6,7 lần, căm kia 2,2 lần, rồi xoay cả hai sang trái 45 độ. Bạn phải đến được (15, 15) và (−5, 5).
-:::
-
-"Đứa ở giữa nó khờ lắm," Alice nói. "Nó chỉ biết kéo ngang với kéo dọc. Cái gì nằm xiên thì nó cũng mặc kệ, cứ thế mà kéo. Nên mình phải đặt sẵn cho ngay ngắn trước mặt nó."
-
-"Đặt cái gì?"
-
-"Cái căm! Cái căm cần dài ra nhiều nhất ấy. Cánh cổng thì kéo dài nhất căm (1, 3), mà căm ấy chỉ lên tận trên kia, gần như chỉ thẳng vào cửa. Còn máy giữa của anh thì lại kéo cái căm chỉ sang *phải*. Vậy giá đầu tiên phải xoay căm (1, 3) cho đến khi nó chỉ sang phải."
-
-"Bảy mươi mốt phẩy sáu độ," Oliver nói, vì con số ấy có sẵn trong sổ của cậu. "Sang phải. Căm kia thì đi theo, vì hai căm vuông góc, và lúc ấy nó chỉ thẳng lên, đúng chỗ cái bánh thứ hai kéo." Cậu nhìn cái giá đầu tiên bằng con mắt khác hẳn. "Nó không đứng đấy cho thơ có vần. Nó đứng đấy vì con mèo."
-
-![Hình 3. Chữ thập đi qua ba cỗ máy. Máy đầu đặt nó cho ngay, máy giữa kéo, máy cuối đặt nó lên hai đường khắc của cánh cổng.](figs/3-three-steps.svg)
-
-Cậu xoay bánh đến bảy mươi mốt phẩy sáu. Cái đĩa thứ ba đi qua. Ba cái giá xoay nó, kéo nó, lại xoay nó, và nó nằm xuống các ô phấn với một con mèo dài và mảnh giữa cơn bão.
-
-"Rồi anh cũng tìm ra thôi," Oliver nói.
-
-"Em biết," Alice nói. "Nhưng con mèo thì phải bực mình lâu hơn."
-
-## Thế những cổng kia để làm gì?
-
-Suốt lúc ấy người giữ sảnh ngồi trên bậc đá với một giỏ đầy kẹp phơi.
-
-"Đấy là cánh cổng này," người giữ sảnh nói. "Nó vốn dĩ đã kỳ quặc. Các cháu đừng bảo tôi là mấy cái giá này làm được cả việc của những cổng khác. Tôi còn một trăm mười một cổng nữa, mỗi cổng có tài riêng của nó."
-
-"Bác ra đề đi ạ," Alice nói.
-
-"Cổng xô nghiêng. Nó chẳng xoay gì, cũng chẳng kéo gì. Nó chỉ xô mọi thứ sang bên, như gió. Xoay với kéo thì làm sao ra được cái ấy."
-
-Nói thế là trúng, và Oliver gãi đầu. Cổng xô nghiêng đưa một bước sang phải thành (1, 0) và một bước lên trên thành (1, 1). Nhưng đĩa tròn đi qua nó cũng thành quả trứng, như ở mọi cổng, mà quả trứng nào cũng có chiều dài và chiều ngắn. Họ mang một cái đĩa sang đó, tìm chữ thập vuông, và đo. Cuối cùng các bánh đứng thế này: 58,3 độ sang phải, rồi 1,618 và 0,618, rồi 31,7 độ sang trái. Cái đĩa đi qua ba giá. Nó ra, bị xô sang bên, ngoài ra không sao cả.
-
-"Một phẩy sáu một tám," Alice nói. "Số này em quen! Đấy là đàn thỏ của ông Edmund. Nó làm gì *ở đây* vậy?"
-
-"Nó hay đi đây đi đó lắm," giáo sư nói.
-
-Thế là thành trò chơi. Người giữ sảnh xướng tên cổng, bọn trẻ đặt bánh.
-
-| Cổng | Giá đầu | Giá giữa | Giá cuối |
+| Vị trí | Việc phải làm | Chỉnh bằng gì | Ký hiệu |
 |---|---|---|---|
-| Cổng kéo dài | 0° | 2 và 1 | 0° |
-| Cổng xô nghiêng | 58,3° sang phải | 1,618 và 0,618 | 31,7° sang trái |
-| Cổng xoay một góc vuông | 0° | 1 và 1 | 90° sang trái |
-| Cổng dẹt | 0° | 1 và 0 | 0° |
+| Máy đầu | Xoay mọi thứ, không kéo gì cả | Một góc | $V^{\mathsf T}$ |
+| Máy giữa | Kéo theo chiều ngang và chiều dọc, không bao giờ kéo xiên | Hai độ dài | $\Sigma$ |
+| Máy cuối | Xoay mọi thứ, không kéo gì cả | Một góc | $U$ |
 
-"Cái góc vuông ấy thì đặt hai mươi với bảy mươi cũng được," Oliver nói. "Khi đứa giữa kéo đều hai chiều thì hai đứa kia chia nhau xoay thế nào chẳng xong."
+Máy xoay giữ nguyên mọi độ dài và mọi góc vuông. Ký hiệu $\Sigma$ là chữ xích-ma viết hoa, vì hai độ dài trên máy giữa chính là hai giá trị kỳ dị.
 
-"Còn cổng gương?" người giữ sảnh hỏi, như người đánh ra lá bài cuối. "Nó úp mặt mọi thứ xuống sàn."
+![Hình 1. Ba cỗ máy trên bánh xe, chỉnh để thay cho máy 3 0 / 4 5. Vật đi vào từ bên trái và đi ra ở bên phải.](figs/01-vi.svg)
 
-Họ tìm thấy một cái cần nhỏ bên hông mỗi giá xoay. Gạt cần thì cái đĩa bị lật úp trên đường đi. Nó không vì thế mà dài ra hay ngắn đi. Vậy đấy cũng là một kiểu xoay, và chẳng ai phải kéo gì cả.
+Kế hoạch là thế này. Chữ thập đặc biệt của cỗ máy đã làm hỏng bữa trưa đi vào với tư thế nghiêng $45$ độ. Máy giữa thì quá đơn giản, chỉ biết nắm vật nằm ngang hoặc đứng thẳng. Vậy máy đầu phải xoay chữ thập $45$ độ sang phải, cho một cánh nằm ngang, một cánh đứng thẳng. Bây giờ máy giữa kéo cánh nằm thành $6{,}71$ và cánh đứng thành $2{,}24$. Cuối cùng, máy thứ ba xoay cả hai cánh về đúng chỗ. Cánh dài phải chỉ theo hướng $(1;3)$, tức là xoay $71{,}6$ độ sang trái.
 
-![Hình 4. Cổng xô nghiêng, làm bằng ba cỗ máy. Cuối cùng là một hình vuông chỉ bị xô sang bên.](figs/4-leaning.svg)
+![Hình 2. Chữ thập đặc biệt đi qua ba cỗ máy: máy đầu xoay cho ngay ngắn, máy giữa kéo, máy cuối đưa về đúng chỗ.](figs/02-vi.svg)
 
-Người giữ sảnh lặng lẽ thả từng cái kẹp vào giỏ.
+Như vậy hai cánh của chữ thập đến đúng nơi mà cỗ máy cũ đưa chúng tới. Còn các mũi tên khác thì sao? Mũi tên nào cũng pha từ hai cánh này, và loại máy này giữ nguyên cách pha. Mũi tên đi vào gồm hai phần cánh thứ nhất và một phần cánh thứ hai thì mũi tên đi ra cũng gồm hai phần cánh thứ nhất đã kéo và một phần cánh thứ hai đã kéo. Vì thế, chỉ cần đúng ở hai cánh là đúng ở mọi mũi tên.
 
-"Vậy là ba cái này làm được việc của tất cả," người giữ sảnh nói. "Thế tôi đánh bóng một trăm mười một cái kia để làm gì?"
+## Oliver bỏ bớt một máy
 
-Không ai trả lời được. Alice thấy là phải có một câu trả lời mới phải.
+Oliver đã khiêng gần hết chỗ sắt nên có quyền ngồi nghĩ. Cậu nhìn máy đầu hồi lâu. Đi vào là một hình tròn. Máy đầu xoay hình tròn ấy. Mà hình tròn xoay xong thì thành hình gì? Cậu đẩy luôn cỗ máy ra bãi cỏ rồi ngồi lên trên.
 
-"Những cổng kia thuộc lòng con số của mình," mãi sau cô nói. "Còn ba đứa này thì lần nào cũng phải có người nhắc."
+"Tớ vừa đỡ cho cả nhóm một phần ba công việc," cậu nói.
 
-"Ừ nhỉ," người giữ sảnh nói, và ngồi thẳng lưng lên.
+Thoạt nhìn thì đúng là không có gì sai. Alice cho một chiếc bánh quy tròn đi qua hai máy còn lại, một chiếc nữa đi qua cỗ máy cũ, rồi đặt hai chiếc bánh chồng lên nhau. Hai đường viền trùng khít.
 
-::: verse
-| Phơi lên một miếng giẻ lau,
-| lấy xuống thì đã dài sao là dài.
-| Bốn mươi năm chẳng hỏi ai,
-| tưởng đâu khăn vải lớn hoài thế thôi.
+Khổ nỗi đây là bánh của bác thợ bánh, mà bác ấy lại quý Euclid, nên chiếc nào bác cũng vẽ một con mèo bằng đường đen. Từ cỗ máy cũ chui ra một con mèo cao, gầy, chúi về phía trước như vừa thấy chim. Từ hai cỗ máy của Oliver chui ra một con mèo nằm ngửa, bề ngang rộng đến mức chưa con mèo nào từng dám.
+
+![Hình 3. Cùng một chiếc bánh quy, đi qua cỗ máy cũ và đi qua hai cỗ máy của Oliver. Đường viền giống nhau, con mèo thì không.](figs/03-vi.svg)
+
+::: {.verse}
+**Lời hình tròn**
+
+| Xoay tôi từ sáng đến trưa,
+| Ai vào cũng bảo vẫn chưa xoay gì.
+| Vẽ tai, vẽ mũi đen sì,
+| Vẽ ria thật vểnh, xoay đi một phần.
+| Ria mà hơi lệch một phân,
+| Cả nhà đã biết xoay gần hay xa.
 :::
 
-## Cái bánh nhỏ
+Hình tròn xoay rồi trông vẫn y nguyên, nhưng từng điểm trên đó đã đổi chỗ. Chính máy đầu quyết định mũi tên nào được kéo mạnh nhất. Ở cỗ máy cũ, đó là mũi tên nghiêng $45$ độ. Bỏ máy đầu đi, mũi tên được kéo mạnh nhất lại là mũi tên nằm ngang, thế nên con mèo của Oliver bị kéo bè sang hai bên. Nếu chỉ cần đường viền thì cứ để máy đầu ngoài bãi cỏ. Cần nhiều hơn thế thì không được. Oliver đứng dậy, đẩy cỗ máy vào nhà.
 
-Ba giờ chiều, họ lại đặt bánh cho cánh cổng cuối cùng, 71,6 rồi 6,7 rồi 2,2 rồi 45. Lần này họ không cho đĩa đi qua để ngắm. Họ để nó đi tiếp, đến tận cánh cổng.
+## Ai đứng trước, ai đứng sau
 
-Và cánh cổng bắt đầu ngân.
+Muốn thấy cả ba máy làm việc, chỉ cần theo dõi một mũi tên. Bảng dưới đây có hai mũi tên Oliver đã khía lên ổ bánh, cùng với mũi tên chéo $(1;1)$.
 
-Trước nay nó chưa từng ngân. Người giữ sảnh đứng bật dậy, kẹp phơi lăn đầy sàn. Mọi cổng trong sảnh đều ngân, mỗi cổng một nốt, và chúng vẫn biết là thiếu mất cánh này. Sau đường đi lên có một vật nặng bắt đầu trượt, sau đường đi xuống có một vật nhẹ. Hai cái then! Chúng trượt, chậm dần, rồi dừng.
+| Đi vào | Sau máy đầu | Sau máy giữa | Sau máy cuối |
+|---|---|---|---|
+| (1; 0) | (0,71; −0,71) | (4,74; −1,58) | (3; 4) |
+| (0; 1) | (0,71; 0,71) | (4,74; 1,58) | (0; 5) |
+| (1; 1) | (1,41; 0) | (9,49; 0) | (3; 9) |
 
-"Chưa hẳn," giáo sư nói, tai áp vào cửa. "Theo ông thì khoảng nửa đường. Cả hai."
+Cột cuối đúng như tấm biển đã khắc: $(1;0)$ đi đến $(3;4)$ và $(0;1)$ đi đến $(0;5)$. Dòng thứ ba cho thấy vì sao nên xoay trước. Mũi tên chéo được xoay cho nằm ngang, và máy giữa chỉ còn phải nhân đúng một số.
 
-"Sáu phẩy bảy là chưa đúng," Oliver nói. "Sáu phẩy bảy và một tí nữa cơ." Cậu giở sổ ra xem. "Sáu phẩy bảy mốt." Cậu nắm bánh lớn bằng cả hai tay và nhích nó đi một nét bút chì. *Kẹt.* Cái then dài trượt tiếp, chậm và nặng, rồi dừng với một tiếng thịch dội lên tận bàn chân.
+![Hình 4. Mũi tên (1; 0) trên đường đi qua ba cỗ máy.](figs/04-vi.svg)
 
-"Được một!" Oliver nói.
+Viết ra giấy thì ba cỗ máy lại đứng theo thứ tự ngược:
 
-"Bây giờ hai phẩy hai mươi tư," giáo sư nói.
+$$A=U\,\Sigma\,V^{\mathsf T}$$
 
-"Số ấy có đúng hẳn không ạ?"
+Mũi tên $\mathbf x$ viết ở tận cùng bên phải, như trong $A\mathbf x$, nên máy đứng sát nó làm trước. Công thức này phải đọc từ phải sang trái. Đổi thứ tự thì thành cỗ máy khác, giống như đi giày rồi mới xỏ tất.
 
-"Không. Đúng hẳn là căn bậc hai của năm. Hai phẩy hai ba sáu, rồi không, sáu, bảy..."
+![Hình 5. Bốn con số của cỗ máy cũ được tháo ra thành ba ma trận. Mũi tên đi vào từ đầu bên phải.](figs/05-vi.svg)
 
-"Thế thì cháu lấy căn của năm," Oliver nói. "Hôm nay cháu sai một lần rồi. Lần này phải *đúng*."
+Những con số trong Hình 5 cũng không có gì lạ. Các cột của $U$ là hai cánh đi ra $\mathbf u_1$ và $\mathbf u_2$, đã co lại cho dài $1$. Các hàng của $V^{\mathsf T}$ là hai cánh đi vào $\mathbf v_1$ và $\mathbf v_2$. Ma trận có các cột là $\mathbf v_1$ và $\mathbf v_2$ thì gọi là $V$. Nó xoay mũi tên nằm ngang và mũi tên đứng thẳng thành chữ thập nghiêng. Ta lại cần chiều ngược lại, từ nghiêng về ngay ngắn. Với một phép xoay, muốn quay ngược lại chỉ cần đổi hàng thành cột, và chữ $\mathsf T$ nhỏ ở trên nói đúng điều đó.
 
-Cái bánh nhỏ rít lắm. Cậu xoay đến hai phẩy hai mươi tư, thế là hơi quá, cậu xoay lại, thế lại quá phía bên kia. Sau đường đi xuống, cái then ngắn thò ra, thụt vào, lại thò ra. Hai phẩy hai ba. Hai phẩy hai ba bảy. Cậu lấy một thanh đồng, luồn vào giữa các nan bánh, rồi tì cả người lên.
+Muốn chỉnh máy theo một tấm biển bất kỳ thì làm ba bước. Bảng đối xứng $A^{\mathsf T}A$ của truyện trước cho hai cánh $\mathbf v_1$, $\mathbf v_2$ và bình phương hai độ dài. Lấy căn thì được hai độ dài. Sau đó cho hai cánh đi qua máy rồi chia cho độ dài: $\mathbf u_1=A\mathbf v_1/\sigma_1$, với $\mathbf u_2$ cũng làm như vậy. Bước cuối này chỉ làm được khi độ dài khác $0$. Nếu $\sigma_2=0$, cánh thứ hai mất hẳn, và ta lấy làm $\mathbf u_2$ một mũi tên dài $1$ bất kỳ vuông góc với $\mathbf u_1$. Đằng nào nó cũng bị nhân với $0$.
 
-"Anh Oliver," Alice nói.
+## Khách từ khắp nơi
 
-"Một sợi tóc nữa thôi."
+Giờ thì khách cứ việc đến. Ông thợ may nhận được cỗ máy làm nghiêng, dù trông nó chẳng xoay mà cũng chẳng kéo:
 
-"Nó không có *chỗ hết* đâu cháu," giáo sư nói. "Căn của năm làm gì có chữ số cuối..."
+| Biển của máy | Máy đầu xoay sang phải | Máy giữa kéo | Máy cuối xoay sang trái |
+|---|---:|---:|---:|
+| 3 0 / 4 5 | 45° | 6,71 và 2,24 | 71,6° |
+| 1 2 / 0 1 | 67,5° | 2,41 và 0,41 | 22,5° |
+| 0 −1 / 1 0 | 0° | 1 và 1 | 90° |
+| 2 0 / 0 0 | 0° | 2 và 0 | 0° |
 
-Rắc. Tiếng không to. Một cái răng đồng bắn đi trên nền phấn, cái bánh nhỏ quay ngược, qua số hai, qua số một, và dừng ở số không.
+Máy 0 −1 / 1 0 chỉ làm một việc là xoay một góc vuông. Oliver tìm ra cách khác: xoay $20$ độ sang phải rồi xoay $110$ độ sang trái. Cũng đúng. Khi hai độ dài bằng nhau, chữ thập nào cũng vẫn là chữ thập, nên muốn chọn chữ thập nào thì chọn. Ngay cả khi hai độ dài khác nhau, ta vẫn có thể cho cả $\mathbf v_1$ lẫn $\mathbf u_1$ quay đầu lại, và thứ chui ra khỏi máy cuối không hề thay đổi. Chỉ có hai độ dài là không chọn được. Ai tính cũng ra đúng hai số ấy.
 
-Sau đường đi xuống, cái then ngắn rơi về chỗ cũ.
+Một ông khách ở bưu điện cần máy 0 1 / 1 0 để lật sấp mọi lá thư. Xoay kiểu gì cũng không lật được. Thế là máy xoay có thêm một cái cần gạt bên hông để lật mặt đồ vật, giống như soi gương. Các nhà toán học xếp phép lật này chung với phép xoay, vì nó cũng không kéo gì cả. Khi định thức âm thì phải gạt cần một lần.
 
-Tiếng ngân tắt.
+Rồi đến lượt một cô làm nghề nặn tượng. Máy của cô nhận vào hai số và trả ra ba số:
 
-![Hình 5. Cái bánh nhỏ đứng ở số không. Nó gãy mất một răng.](figs/5-broken.svg)
+$$B=\begin{pmatrix}1&1\\0&1\\1&0\end{pmatrix}$$
 
-Không ai nói gì. Thế mới khổ. Oliver quỳ xuống tìm cái răng. Tìm được rồi, cậu áp nó vào chỗ gãy, như thể biết đâu nó lại mọc liền vào.
+Cho vào một bức vẽ phẳng, bức vẽ đi ra đứng nghiêng giữa phòng, như chiếc đĩa dựng trên giá. Ba cỗ máy cũng làm được việc này. Máy đầu xoay bức vẽ $45$ độ trên mặt bàn. Máy giữa kéo $\sqrt3\approx1{,}73$ lần và $1$ lần, rồi viết thêm số thứ ba vào sau mỗi cặp số. Đó là độ cao, và nó luôn bằng $0$. Máy cuối nhấc chiếc đĩa còn đang nằm bẹt trên bàn và xoay nó trong không gian.
 
-"Hai phẩy hai mươi tư là đủ rồi," cậu nói với sàn nhà.
+![Hình 6. Cỗ máy của cô nặn tượng. Hình tròn được xoay và kéo trên mặt bàn, sau đó máy cuối xoay nó trong không gian.](figs/06-vi.svg)
 
-Alice không bảo phải, cũng không bảo không. Cô lấy một cái đĩa trong thùng và đẩy qua ba cái giá, vì cô phải làm một việc gì đó. Nó bị xoay, nó bị kéo. Cái trượt đến trước cổng không còn là quả trứng nữa. Nó là một cái que, dài mười ba ô, nằm dọc theo đường đi lên, và ở đâu đó trong que phải có một con mèo.
+Mũi tên nào cũng có độ cao bằng $0$, vì vậy hàng số $0$ trong $\Sigma$ và cột thứ ba của $U$ chẳng làm gì. Gạch chúng đi, ta được phân tích **rút gọn**, viết ngắn hơn. Giữ chúng lại, ta có phân tích **đầy đủ**, và khi đó $U$ là một phép xoay thật sự của cả căn phòng.
 
-Euclid ngửi cái que từ đầu này đến đầu kia. Rồi nó đi lại ngồi xuống cạnh Oliver.
+![Hình 7. Phân tích đầy đủ và phân tích rút gọn của máy nặn tượng. Phần màu xám bị nhân với 0.](figs/07-vi.svg)
+
+## Cách tháo máy đã học từ trước
+
+"Nhưng bọn mình đã biết tháo máy rồi mà," Oliver nói. Cậu nói đúng, đó là ở chương 8, với các vector riêng. Khi ấy cỗ máy được viết thành $A=PDP^{-1}$, và các mũi tên trong $P$ dùng cho cả lối vào lẫn lối ra. Cách này rất hợp khi máy phải chạy một trăm lần liên tiếp, vì lối ra của lần này và lối vào của lần sau triệt tiêu nhau. Nhưng các mũi tên trong $P$ có thể xiên xẹo, và có những máy, chẳng hạn 1 2 / 0 1, không có đủ mũi tên như thế. Ba cỗ máy thì cần tới hai chữ thập. Đổi lại, góc nào cũng vuông và không tấm biển nào bị từ chối.
+
+Còn một lời dặn cho ai nhờ máy tính làm hộ. Thử lấy tấm biển 1 1 / 0 0,00001 và một chiếc máy tính chỉ giữ tám chữ số sau dấu phẩy. Trong $A^{\mathsf T}A$ có số $1+0{,}0000000001$, và máy tính ghi là $1$. Kết quả là giá trị kỳ dị thứ hai thành $0$, trong khi đúng ra phải là khoảng $0{,}000007$. Nó quá nhỏ, bình phương lên thì mất hút. Vì vậy các chương trình tốt tìm hai chữ thập mà không tính $A^{\mathsf T}A$ trước. Còn tính tay trên giấy thì cách trên là đúng cách.
+
+## Con đường đã đi
+
+![Hình 8. Cách chỉnh ba cỗ máy theo một tấm biển bất kỳ.](figs/08-vi.svg)
+
+Chiều tối, xe bò chở lũ nhỏ sang nhà một bác nông dân đang cần vật nặng để chặn đống rơm. Chỉ có cỗ máy làm hỏng bữa trưa được ở lại. Giáo sư vỗ vỗ vào nó, và lúc ấy mọi người đều nhìn đi chỗ khác. Bức tường bỗng trống trơn, Alice bèn viết lên đó mấy dòng nội quy:
+
+::: {.verse}
+**Nội quy nhà kho**
+
+| Máy đầu chỉ biết xoay,
+| Máy giữa chỉ biết kéo,
+| Máy cuối lại biết xoay:
+| Bánh tròn thành bánh méo.
+|
+| Đừng gọi nhầm thứ tự,
+| Đừng đuổi đứa đầu hàng,
+| Kẻo mèo nhà giáo sư
+| Ra mặt dài, thân ngang.
+:::
+
+Nhà kho chưa bao giờ gọn đến thế. Trong đó chỉ có ba cỗ máy, việc của mỗi máy đứa trẻ nào cũng hiểu, vậy mà ghép lại thì thành cỗ máy nào cũng được. Oliver cứ đi vòng quanh chúng mãi. Cậu ngờ rằng chúng còn giấu điều gì. Một cỗ máy đã tháo rời, từng phần bày ra trước mắt, thì còn đọc được gì ở nó nữa?
 
 ## Bí mật toán học
 
-Cánh cổng nào cũng làm được bằng ba cỗ máy. Với bất kỳ bảng số thực $A$ nào cũng có một phép xoay $V^{\mathsf T}$, một phép kéo dọc theo các trục $\Sigma$ và một phép xoay nữa $U$ sao cho
+> **Phân tích giá trị kỳ dị (SVD):** mọi ma trận thực $A$ có $m$ hàng và $n$ cột đều viết được thành
+>
+> $$A=U\Sigma V^{\mathsf T}$$
+>
+> **$U$ và $V$** là hai ma trận trực giao, có $m$ cột và $n$ cột: các cột dài $1$ và đôi một vuông góc, nên $U^{\mathsf T}U=I$ và $V^{\mathsf T}V=I$.
+>
+> **$\Sigma$** có $m$ hàng và $n$ cột. Trên đường chéo là $\sigma_1\ge\sigma_2\ge\dots\ge0$, mọi vị trí khác là $0$.
+>
+> **Cách tìm:** các cột của $V$ là vector riêng của $A^{\mathsf T}A$, các $\sigma_i$ là căn bậc hai của những giá trị riêng tương ứng, và $\mathbf u_i=A\mathbf v_i/\sigma_i$ nếu $\sigma_i>0$. Các cột còn lại của $U$ được bổ sung bằng những mũi tên dài $1$, vuông góc với các cột đã có và với nhau.
+>
+> **Điều gì là duy nhất:** các giá trị kỳ dị. Các cột của $U$ và $V$ thì không.
 
-$$A=U\,\Sigma\,V^{\mathsf T}.$$
+Chữ $I$ là cỗ máy không làm thay đổi gì cả, nên $U^{\mathsf T}U=I$ có nghĩa là $U^{\mathsf T}$ làm ngược lại đúng việc $U$ vừa làm. Từ "trực giao" chỉ chung các phép xoay và các phép xoay có kèm lật gương.
 
-Ta đọc từ phải sang, vì cỗ máy đứng bên phải làm trước. Đây là **phân tích giá trị kỳ dị**, tiếng Anh viết tắt là SVD. Với cánh cổng cuối cùng thì nó là
+## Sổ tay của Alice
 
-$$\begin{pmatrix}3&4\\0&5\end{pmatrix}=\frac1{\sqrt2}\begin{pmatrix}1&-1\\1&1\end{pmatrix}\begin{pmatrix}3\sqrt5&0\\0&\sqrt5\end{pmatrix}\frac1{\sqrt{10}}\begin{pmatrix}1&3\\-3&1\end{pmatrix}.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $A=U\Sigma V^{\mathsf T}$ | Ba cỗ máy nhỏ trên bánh xe | Dựng và hiểu mọi cỗ máy bằng những việc đơn giản |
+| Máy đầu $V^{\mathsf T}$ | Chữ thập nghiêng được xoay cho ngay ngắn | Quyết định mũi tên nào được kéo mạnh nhất |
+| Máy giữa $\Sigma$ | Chỉ biết kéo ngang và kéo dọc | Giữ các giá trị kỳ dị |
+| Máy cuối $U$ | Chữ thập đã kéo được đưa về đúng chỗ | Đặt kết quả vào nơi nó phải đến |
+| Từ phải sang trái | Xỏ tất trước, đi giày sau | Đọc công thức đúng thứ tự |
+| Dạng rút gọn | Gạch bỏ độ cao luôn bằng 0 | Viết ngắn hơn |
 
-Các hàng của $V^{\mathsf T}$ là hai căm $\mathbf v_1,\mathbf v_2$ đi vào, đã rút về độ dài 1. Các cột của $U$ là hai phương $\mathbf u_1,\mathbf u_2$ đi ra. Vậy cả công thức chỉ là điều ta đã thấy hôm thứ Hai, viết một lượt cho cả hai căm: $A\mathbf v_1=\sigma_1\mathbf u_1$ và $A\mathbf v_2=\sigma_2\mathbf u_2$.
+## Thử nghĩ xem
 
-Vì sao cổng *nào* cũng được? Bảng $A^{\mathsf T}A$ kéo cân hai bên, và Chương 12 đã chứng tỏ rằng bảng như thế luôn có những phương riêng vuông góc với nhau. Đó là các $\mathbf v$. Ta gửi chúng qua cổng, và những gì đi ra lại vuông góc. Bảng không cần vuông, cũng không cần có nghịch đảo. Đó là chỗ nó khác dạng chéo ở Chương 8, thứ mà có những cỗ máy không có.
+1. Máy đầu đặt ở $0$ độ, máy giữa kéo $3$ lần và $2$ lần, máy cuối xoay $90$ độ sang trái. Cỗ máy ghép lại có tấm biển thế nào? Các mũi tên $(1;0)$ và $(0;1)$ đi đến đâu?
+2. Giả sử Oliver bỏ máy cuối chứ không bỏ máy đầu. Chiếc bánh quy sai ở đâu: hình dạng đường viền, hướng của nó, hay con mèo?
+3. Có người tính được $\sigma_1=4$ và $\sigma_2=4$ cho một cỗ máy bốn con số. Cỗ máy ấy làm gì với hình vẽ một con mèo?
 
-"Xoay" ở đây nghĩa là không làm thay đổi độ dài nào. Bảng làm được thế gọi là bảng *trực giao*, và nó còn được phép lật úp mọi thứ như tấm gương. Cái cần nhỏ chính là chuyện ấy.
-
-Hai con số trên bánh của máy giữa thì cánh cổng đã định sẵn, chỉ thứ tự là đổi được. Các góc xoay thì không. Thêm nửa vòng vào cả máy đầu *lẫn* máy cuối thì chẳng có gì thay đổi. Chỉ thêm vào máy đầu thì mọi thứ đi ra đều ngược dấu. Vì vậy người ta không đi tìm $U$ và $V$ riêng từng cái. Người ta lấy $\mathbf v_1$, gửi nó qua cổng, và để cổng nói cho biết $\mathbf u_1$ là gì.
-
-## Thử tại nhà: cổng xô nghiêng trong cỗ bài
-
-Lấy một cỗ bài, hoặc một xấp giấy ghi chú dày, đặt lên bàn. Tìm một đồng xu rộng chừng bằng bề dày cỗ bài. Vẽ quanh đồng xu lên *cạnh bên* cỗ bài, vắt qua mép của tất cả các lá. Rồi xô cỗ bài cho nghiêng đều, đến khi lá trên cùng lệch sang bên một đoạn đúng bằng bề dày cỗ bài.
-
-Bạn vừa làm ra cổng xô nghiêng. Hình tròn đã thành quả trứng. Đo chiều dài nhất và chiều ngắn nhất của nó, rồi chia cả hai cho bề rộng đồng xu. Bạn sẽ được khoảng 1,6 và 0,6. Đó là $1{,}618$ và $0{,}618$, hai bánh của giá giữa, dù chẳng ai xoay hay kéo gì cả.
-
-## Câu đố
-
-1. Một cánh cổng có các hàng 0 −2 và 3 0. Nó đưa (1, 0) đến (0, 3) và (0, 1) đến (−2, 0). Bạn đặt ba cái giá thế nào?
-2. Giá đầu xoay 30 độ sang phải, hai bánh giữa cùng ở số 2, giá cuối xoay 50 độ sang trái. Cả ba cùng làm thì ra việc gì? Giờ có người mang giá đầu đi mất. Hai giá còn lại có làm được việc ấy không?
-3. Có ai đó đã đổi chỗ hai bánh ở giữa. Bây giờ nó kéo ngang 2,24 lần và kéo dọc 6,71 lần. Nếu được đặt lại giá đầu và giá cuối, bạn có làm ra cánh cổng cuối cùng được nữa không?
-
-::: answers
-**1.** Giá đầu để ở 0, giá giữa 3 và 2, giá cuối xoay 90 độ sang trái. **2.** Nó xoay mọi thứ 20 độ sang trái và phóng to gấp đôi. Được: đặt giá cuối ở 20. Khi hai bánh bằng nhau thì giá đầu chẳng có gì phải đặt cho ngay. **3.** Được. Bây giờ căm (1, 3) phải chỉ *lên trên* khi đến máy giữa, nên giá đầu xoay 18,4 độ sang trái. Sau đó chiều dài chỉ lên trên, và giá cuối xoay 45 độ sang phải.
+::: {.answers}
+**Lời giải.** 1. Mũi tên $(1;0)$ thành $(3;0)$ rồi thành $(0;3)$. Mũi tên $(0;1)$ thành $(0;2)$ rồi thành $(-2;0)$. Đó là hai cột, nên tấm biển là 0 −2 / 3 0. 2. Đường viền có hình dạng và kích thước đúng, nhưng nằm sai hướng. Con mèo được kéo đúng cách, chỉ cần xoay cả chiếc bánh là xong. 3. Hình vẽ rộng gấp bốn và cao gấp bốn, có thể bị xoay hoặc bị lật mặt. Con mèo giữ nguyên hình dáng, vì được kéo đều theo mọi hướng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Vải không lớn lên trên giá phơi, bốn mươi năm cũng không. Và một khung đồng với một cái bánh chỉ xoay được vật phẳng. Trong không gian, một phép xoay cần nhiều hơn một bánh, còn trong thế giới có một nghìn con số thì cần nhiều vô kể. Cỗ máy thì vẫn là ba. Ở những thế giới ấy, máy giữa còn có thể có số lối ra nhiều hơn hoặc ít hơn số lối vào.
+**Một bài viết cho sinh viên.** Eugenio Beltrami công bố phân tích đầu tiên thuộc loại này năm 1873, trên một tạp chí dành cho sinh viên các trường đại học Ý. Ông muốn khuyến khích sinh viên làm quen với dạng song tuyến tính, một cách khác để viết một bảng số. Ông chỉ xét những bảng vuông có nghịch đảo và có các giá trị kỳ dị đôi một khác nhau. Năm sau, Camille Jordan công bố công trình của mình, độc lập với Beltrami và đầy đủ hơn. Vậy là trong hai năm, ba cỗ máy được tìm ra hai lần, và lần đầu là để cho sinh viên tập làm quen.
 
-Câu chuyện cũng giấu đi chuyện ai làm phần tính toán. Với bốn con số thì có thể tìm các bánh bằng chữ thập và thước đo góc. Với bảng lớn thì máy tính làm, và nó không đi đường vòng qua $A^{\mathsf T}A$, vì làm tròn số ở đó gây hại. Nó xoay từng đôi cột một, cho đến khi cột nào cũng vuông góc với nhau.
+*Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 551 đến 566.*
 
-## Trên bến tàu
+**Ma trận trên tàu Enterprise.** Năm 1976, Cleve Moler cùng nhóm làm phim của phòng thí nghiệm Los Alamos dựng một cuốn phim máy tính dài sáu phút, tên là "Matrices and Their Singular Values" (Ma trận và các giá trị kỳ dị). Trong mấy năm đầu, phim chỉ được chiếu vài chục lần. Năm 1979 nó ra rạp cùng bộ phim Star Trek đầu tiên: trên đài chỉ huy tàu Enterprise, màn hình của sĩ quan khoa học đang chiếu cuốn phim ấy. Chắc rất ít người trong rạp biết mình đang nhìn một ma trận. Ai từng đẩy ba cỗ máy có bánh xe qua bãi cỏ thì sẽ biết nên nhìn vào đâu.
 
-Cô Clara đã để phần súp còn nóng. Oliver đặt cái răng bánh xe lên bàn, cạnh đĩa của mình, và không ăn.
-
-"Bây giờ cỗ máy của cháu làm được gì?" cô Clara hỏi.
-
-"Nó làm ra que ạ."
-
-"Lúc nào cũng vậy à?"
-
-"Lúc nào cũng vậy. Cho gì vào cũng thế." Cậu lấy thìa đẩy cái răng qua lại. Rồi cậu dừng tay. "Một cái then vẫn mở," cậu nói. "Cái dài. Cháu nghe cái ngắn rơi xuống, nhưng cháu không nghe cái dài rơi."
-
-"Đấy," cô Clara nói. "Thế thì trong ấy vẫn còn cái gì đúng chứ."
-
-Oliver nhìn cô. Rồi cậu nhìn đĩa súp, như thể vừa mới có ai đặt nó xuống đó.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Hai người không đợi nhau**
-
-Eugenio Beltrami (1835 đến 1899) công bố phép phân tích này năm 1873, trên một tờ báo toán của Ý dành cho sinh viên các trường đại học. Ông muốn khuyến khích họ làm quen với loại biểu thức ấy. Ông chỉ viết về những bảng vuông có thể đảo ngược, và bỏ qua trường hợp hai trong số các giá trị bằng nhau. Camille Jordan (1838 đến 1921) công bố cách của mình một năm sau, không hề biết đến bài của Beltrami, và ông trình bày trọn vẹn. Không ai trong hai người viết bằng ma trận. Phần lớn các phép phân tích kinh điển có trước khi ma trận được dùng rộng rãi.
-
-*Nguồn: G. W. Stewart, On the Early History of the Singular Value Decomposition, SIAM Review 35 (1993), trang 551 đến 566.*
-:::
-
-::: card
-**Có thật đấy · Ba cỗ máy trên đài chỉ huy**
-
-Năm 1976, Cleve Moler và Charlie Barnett, thuộc nhóm làm phim ở Los Alamos, làm một bộ phim dài sáu phút. Phim dùng hình động vẽ bằng máy tính để cho thấy một chương trình tìm các giá trị kỳ dị của ma trận như thế nào. Vài năm sau, những người làm bộ phim Star Trek đầu tiên hỏi xin Los Alamos hình máy tính cho các màn hình trên đài chỉ huy tàu Enterprise. Họ chọn đúng bộ phim về ma trận, và nó chạy trên màn hình của sĩ quan khoa học. Phim ra rạp năm 1979.
-
-*Nguồn: C. Moler, 1976 Matrix Singular Value Decomposition Film, blog "Cleve's Corner", MathWorks, 10 tháng 12 năm 2012.*
-:::
-
-::: links
-**Truyện sau:** 13.3, *Bánh quay, bánh không quay*, trong đó Oliver lắng nghe xem cái gì vẫn còn đúng.
-
-**Quay lại:** 8.7, *Đàn thỏ của nhà toán học Fibonacci*, nơi 1,618 là con số của một đàn thỏ. Và ở 3.2, *Hai cỗ máy không chịu đổi chỗ*, bạn đọc được vì sao thứ tự các giá lại quan trọng.
-
-**Bưu thiếp từ ga P8** (Xác suất nhiều chiều): *"Alice thân mến, ba cái giá đồng đã đến nơi. Chúng tôi dùng chúng để hỏi chuyện những bảng dữ liệu có một nghìn cột. Có ai để quên một cái kẹp phơi trên đó. Của cháu à? Edmund & Sons, chi nhánh Đại Sảnh Cao."*
-
-**Trong Math3 Handbook:** A1, mục 13.2, định lý `thm:svd`, định nghĩa `def:svd`, thuật toán `alg:svd-jacobi`.
-:::
+*Nguồn: C. Moler, "1976 Matrix Singular Value Decomposition Film", Cleve's Corner, MathWorks, 10 tháng 12 năm 2012.*
