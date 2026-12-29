@@ -1,0 +1,302 @@
+S1	The Landing	Boats come home and wait to be counted
+S2	Two Baskets Lane	Apples move from one basket to the other, and the number of apples stays
+S3	The Egg Market	Everything stands in rows, and a row can become a column
+S4	The Lighthouse Stairs	Ten steps make a turn, ten turns make a floor
+S5	The Cake Shop	One cake, many knives, and an argument about who got more
+S6	The Penny Bridge	The toll is counted in tenths and hundredths
+S7	The Tile Yard	Floors, boxes and biscuits, and which shape fits back on itself
+S8	The Fence Painters' Street	A pattern runs along the fence, and somebody must say what comes next
+S9	The Syrup Mill	Two parts to five, in a cup or in a barrel
+S10	The Frost Cellar	The stairs go on below zero
+S11	The Shop of Closed Boxes	A box on the scales has a letter on it and a number in it
+S12	The Mapmaker's Attic	Maps slide, turn and flip, and one pin sometimes stays put
+S13	The Weather Porch	Every morning is written down, and every evening somebody bets
+S14	The Long Ramp	It rises by the same amount at each step
+S15	The Fountain Square	Each jet of water draws the same family of curves
+S16	The Surveyor's Garden	A string, two pegs, and reasons for everything
+S17	The Lift House	You press a button and one floor answers, always the same one
+S18	The Bread Room	The dough doubles, and somebody asks when it began
+S19	The Tide Wheel	A wheel turns and its shadow goes up and down
+S20	The Endless Staircase	The steps get smaller, and the top is nearer than you think
+S21	The Masked Ball	How many ways to dress, and who meets whom
+S22	The Counting House of Guesses	A spoon of soup speaks for the pot
+S23	The Harbour Compass	An arrow and a turn, written as one number
+S24	The Railway Station	All the school streets end here, and two trains wait
+F1	The Kingdom of Why	A gate opens only for a reason
+F2	The Court of Exact Words	The judge hears what was said and not what was meant
+F3	The Hotel without End	It is full, and there is always a room
+F4	The Clockwork Notary	It signs nothing that it has not checked itself
+F5	The Tireless Clerk	It follows any list of orders, and nobody can say if it will stop
+F6	The Town of Arrows between Things	Nobody has a face, and all are known by their roads
+F7	The Lock and Label Works	No pipe joins another unless the labels agree
+F8	The Twin Kingdoms	Two lands obey the same laws and are not the same land
+F9	The Valley of Added Truths	A new thing arrives, and the old laws still hold
+F10	The Province of Local Truth	What is true depends on where you stand, in an orderly way
+F11	The Path Makers' Guild	To say that two things are the same is to show a path
+F12	The Old Archive	Letters, mistakes and dates, with sources
+F13	The Ladder of Proofs	How strong is a proof, and how high must it climb
+F14	The String Workshop	Diagrams of strings are pulled straight, and the sum does not change
+F15	The New Archive	The shelves of the last two hundred years, and some are still wet
+F16	The Towers That Outgrow Every List	Each tower sees all the smaller ones
+F17	The Library of Describable Sets	Every set here comes with instructions for its making
+F18	The Tame Coast	Every shape here has finitely many pieces
+F19	The Country of Few Kinds	It counts how many kinds of people a law allows
+F20	The Scales of Axioms	Which law did this theorem need, no more and no less
+F21	The Coin That No One Can Predict	A list of heads and tails that has no pattern to sell
+F22	The Mine under the Proofs	Old proofs are dug, and numbers come out
+F23	The New Ground Floor	A house is lifted, and another foundation is put under it
+F24	The Great Copying Hall	The library is rewritten in a hand that a machine can check
+F25	The Loom of Fusion	Two threads meet, and the ways to meet are counted
+A1	The Land of Arrows	Vectoria, where every machine moves arrows
+A2	The Invisible Dimensions	Machines that no one can see whole, taken apart into blocks
+A3	The Dance of Symmetries	Each step can be undone, and two steps make a step
+A4	The Twin Mills of Plus and Times	Sums and products live in one house and keep its rules
+A5	The Duel at Dawn	Which equations can be opened, and what their hidden dancers say
+A6	The Arrow Workshops without Division	Arrows are for sale, but nobody can halve one
+A7	The Garden of Common Zeros	Each curve in the garden has a ring that remembers it
+A8	The Theatre of Masks	A group is known by the parts that it can play
+A9	The Quiet Turns	Turns so small that they add, almost
+A10	The Repair Yard of Broken Sequences	What fails to fit is measured and kept
+A11	The Shapes That Multiply	A garden that is also a dance
+A12	The Stage behind the Garden	The actors live on the shapes that they came from
+A13	The Exchange of Receipts	Things are traded for symbols until only the balance is left
+A14	The Upstairs-Downstairs House	Any two rooms have a landing above and a landing below
+A15	The Atoms of Symmetry	Every finite dance is built from dances that cannot be split
+A16	The Level Gardens	Depth and height agree here, and it is worth a volume to say why
+A17	The Matrix Inequality Market	Machines are compared, and larger has to be defined first
+A18	The Street of One-Way Products	Left times right is not right times left
+A19	The Pipe Diagrams	Boxes, pipes, and which plumbing cannot be simplified
+A20	The Mirrors That Never Close	Reflections go on for ever in an orderly hall
+A21	The Actors on the Branching Tree	The theatre of a world where near means divisible
+A22	The Rule Puzzle Hall	Which sets of rules can be solved fast, and what the rules share
+A23	The Queue That Survives Every Push	The whole dance stands in line, and a step does not break the order
+A24	The Growth Fields	How fast does a group fill its own map
+A25	The Thin Triangle Country	All triangles are thin, and cubes hold up the roads
+A26	The Finite Theatres	The masks of matrices over a finite field, read from geometry
+A27	The Wall of Old Questions	Questions about gardens, and some have been answered
+A28	The Shortest Recipe for a Block	In how few strokes can a block of numbers be made
+A29	The Gardens That Do Not Commute	A curve has a ring that forgets how to swap
+A30	The Swapping Seeds	One seed is exchanged, and the fractions cancel by themselves
+A31	The Bent Mirrors	A dance with a dial, and at one setting it is the old one
+A32	The Land Where Only Repairs Exist	Two gardens differ and have the same repairs
+A33	The Circle of Traces	A receipt is followed round a circle to find out what it was for
+N1	The River That Never Stops	How fast does it flow at one instant
+N2	The Mountains of Change	At each point there is a steepest way up
+N3	The Valley of Exact Promises	Name any closeness, and somebody must keep to it
+N4	The Mill That Runs by Itself	The rule gives the next moment, and the whole day follows
+N5	The Plane of Turning Numbers	Know a small patch, and you know the land
+N6	The Weighing House of Clouds	Everything gets a size, and a few things refuse
+N7	The Ocean of Functions	Each fish is a whole curve
+N8	The Hall of Pure Notes	Each sound is a sum of simple ones
+N9	The Drum and the Heat	Waves, warmth and still water obey three laws
+N10	The Clock of Repetitions	Do it again, and ask where it goes
+N11	The Still Water	The edge decides the middle
+N12	The Room of All Tones	Some machines have no arrow of their own, and still have a spectrum
+N13	The Sieve of Waves	Sounds are split by pitch and put together again
+N14	The Algebra of Machines	Machines are studied by the company that they keep
+N15	The Shores That Extend Themselves	A function given on the shell fills the inside
+N16	The Fair Wanderer	The time spent in a place is the share of the place
+N17	The Lazy Path Office	Nature applies here for the cheapest path
+N18	The Waves That Hold Together	Spreading and steepening pull against each other
+N19	The Point and the Direction	A sharp corner is found by where it is and where it looks
+N20	The Soap Film Museum	Surfaces with corners are weighed all the same
+N21	The Sand Movers	A hill becomes a castle at the lowest cost
+N22	The Evening Heat	What was rough at noon is smooth by dusk
+N23	The Street of Named Curves	Bessel, Airy and others, and what they do far away
+N24	The Memory Mill	Today depends on the sum of all the days before
+N25	The Walk round a Bad Point	You come back to the same place with another answer
+N26	The Notes of Every Group	The hall of notes, for dances that do not commute
+N27	The Stretching Horseshoe	It stretches and folds, and near friends part
+N28	The Count That Shape Decides	The form of the land tells how many solutions there are
+N29	The Almost Round Maps	Circles become ovals, and not too thin ones
+N30	The Unruly River	Can smooth water break by itself? In three dimensions this is an open question
+N31	The Crowd of Particles	From collisions to a wind
+N32	The Smoothing Theorems	How rough can a solution be, and only there
+N33	The Melting Edge	The ice moves its own border
+N34	The Mountain Pass of Surfaces	Drag a film over a sphere, and look at the highest moment
+N35	The Crowd That Plans	Each walker answers the crowd that all the walkers make
+N36	The Needle Turners' Square	Turn a needle in as little room as you can
+N37	The Return of the Sum	Do the notes give the curve back at each point
+N38	The Equations with Tidy Poles	New curves that no old curve can write
+N39	The Fractions That Copy Curves	One curve divided by another does better than a sum
+N40	The Room behind the Wall	Knock, listen, and draw what you cannot see
+N41	The Filigree Islands	One small rule, repeated, draws a coast without end
+N42	The Rigid Flow	So orderly that a small likeness makes a full one
+N43	The Recurring Pattern	Every set that is thick enough meets itself again
+N44	The Register of Quiet Algebras	Two machines' companies are the same if their numbers agree
+N45	The Continuous Dimension	Rooms whose size can be any number from 0 to 1
+N46	The Round Slices	A slice of a spiky body in many dimensions is nearly a ball
+N47	The Disordered Crystal	Notes that stay in one place
+N48	The Billiard Hall of Waves	The ball is chaotic, and the wave listens
+N49	The Space without Points	Only the algebra is left, and it still has a shape
+N50	The Land of Many Complex Hills	Heights that bend up along every complex line
+N51	The Restless and the Calm	Some dances have an almost still guest, and some cannot
+N52	The First Shore a Drunkard Touches	Where a random walk lands tells how rough the shore is
+G1	The World That Would Not Tear	Topolia, where nobody measures
+G2	The Garden of Euclid and His Rivals	Parallels meet, or do not, by the law of the garden
+G3	The Potter's Hills	An ant can find the curve of the ground without leaving it
+G4	The Atlas Makers	Each page is flat, and the book is a globe
+G5	The Counting of Holes	A rope is thrown round a hole and does not come home
+G6	The Winding Staircases	The square root gets a floor of its own
+G7	The Castle of Equations	Shapes that are cut out by sums and products
+G8	The Straightest Roads	Walk straight ahead in a bent land
+G9	The Smooth Shadow Land	How maps fold, and what no small push can remove
+G10	The Loops upon Loops	Spheres wrap spheres in ways that nobody would guess
+G11	The Twisted Ribbons	How badly does the hair on a ball have to stand up
+G12	The Dances That Flow	A dance with no steps in it, only motion
+G13	The Castle with Hidden Rooms	Points inside points, and numbers as places
+G14	The Tower of Local Plans	Each plan is right, and together they fail to be one
+G15	The Coloured Metal Hills	Length, angle and complex number agree
+G16	The Country of Areas	Nobody keeps lengths here, and everybody keeps area
+G17	The Map of a Dance	A group is drawn as a town and seen from far away
+G18	The Knot Harbour	Which ropes come undone, and how you prove that one does not
+G19	The Lamps over Prime Towns	Holes are counted in places that have no holes to see
+G20	The Land That Irons Itself	Bumps cool down like heat
+G21	The Field Gardens	Solutions of an equation tell two lands apart
+G22	The Pruning School	A shape is simplified, and there is a last shape
+G23	The Map of All Shapes	Each point of this map is itself a shape, with its symmetries
+G24	The Contest Meadow	A hard figure and one line that was missing
+G25	The Honeycomb Buildings	Points and lines only, and which meets which
+G26	The Quarter without Dents	The straight road between two houses stays in the quarter
+G27	The Wild Museum	A curve that fills a square, a continuum that cannot be split
+G28	The Cutters and Sewers	A handle is cut out, and another is sewn in
+G29	The Sharp Points Quarry	A small sphere round a corner tells the story of the corner
+G30	The Unbendable Lattices	Know the grid, and you know the land that it sits in
+G31	The Knot's Own Hills	Take a knot out of space, and hyperbolic hills are left
+G32	The Knot Census	A polynomial turns out to be a count of something finer
+G33	The Wriggling Worlds	All the ways to move a world without tearing it
+G34	The Table with Gaps	A table of numbers that is still being filled
+G35	The Symmetric Spheres	Holes are counted while a dance goes on
+G36	The Flow between Loops	From one loop to another by the steepest way
+G37	The Fine Grain of Holes	Holes come in kinds, and equations know which
+G38	The Counting of Curves	How many curves pass through these points
+G39	The Paper Skeletons	Curves become straight sticks and keep their counts
+G40	The Balanced Shapes	A shape has its best metric if no push makes it topple
+G41	The Triangle Inspectors	Fat triangles and thin ones, in lands with corners
+G42	The Spiky Bodies	In many dimensions, most of an orange is peel
+G43	The Museum Whose Exhibits Depend on the Law	Whether the piece exists depends on the axioms
+G44	The Films in Heavy Space	A film of soap measures the mass of a world
+T1	The Secret Life of Numbers	The Bell Hills, where bells meet at common multiples
+T2	The Broken Factor Mine	Six can be split in two ways, until ideals come to help
+T3	The Census of Primes	Nobody knows the next prime, and everybody knows about how many
+T4	The Curve That Adds	Two points on a curve make a third
+T5	The Town Where Near Means Divisible	1, 10, 100, 1000 come closer and closer to 0
+T6	The Office of Commuting Symmetries	The town's own books list all its orderly extensions
+T7	The Folded Half Plane	Patterns so symmetric that few exist, and their numbers know sums
+T8	The Near Misses	How close can a fraction come to a number that is none
+T9	The Leaking Sieve	It lets twins through, or so we hope
+T10	The Many-Holed Curves That Add	Whole tori with points that add
+T11	The Symphony of Primes	Each prime plays a note in one chord
+T12	The Hidden Dancers of the Primes	A symmetry of all the numbers, seen through a small window
+T13	The Search for Whole Solutions	Every town says that it may exist, and it does not
+T14	The Bridge between Two Kinds of Near	Holes are compared in the town of divisibility
+T15	The Infinite Tower of Numbers	Growth on each floor follows one rule
+T16	The Curve's Full Account	Two groups in one account, and nobody has shown that the second is always finite
+T17	The Chord Machine	Two chords go in, and a function comes out
+T18	The Line of Zeros	All the zeros that were computed lie on one line, and a proof is wanted
+T19	The Ring Road of Waves	Count the sums on a circle, near the simple fractions
+T20	The Average Curve	One curve is a mystery, and a million have an average
+T21	The Coincidences That Should Not Happen	When they happen too often, there is a reason
+T22	The Numbers That No Equation Holds	Pi and its relations, and what a relation would mean
+D1	The City of Bridges	Can you cross each bridge once
+D2	The Arrangers' Guild	Count it in two ways
+D3	The Web of Roads	Dots, lines, and guests who quarrel
+D4	The Coin Tosser's Proof	Toss coins, and a thing that nobody has seen must exist
+D5	The Noisy Telegraph	The word arrives broken and is read right
+D6	The Counting Theatre	Tables of boxes speak for the masks
+D7	The Party That Is Too Big	Enough guests, and three know each other or three do not
+D8	The Sum of Two Crowds	If the sums are few, the crowd has a structure
+D9	The Voting House	How much does one vote matter
+D10	The Roads Seen from Above	Forbid one small map, and all the others take a shape
+D11	The Contest Arcade	A game, a board, and one thing that never changes
+D12	The Sorting Yard	Not if it can be done, but in how many steps
+D13	The Ranks and the Wardrobe	Who is before whom, and what independent means
+D14	The Locksmiths' Dispute	A lock that is easy to check and, it seems, hard to open
+D15	The Lucky Workshops	A coin makes the work short
+D16	The Counterfeit Coins	A coin that is not random and that nobody can tell
+D17	The Unavoidable Pattern	Paint as you like, and a pattern of one colour appears
+D18	The Night the Roads Joined Up	When there is about one road for two towns, a giant group of towns appears
+D19	The Schedule for Everybody	Each pair meets exactly once
+D20	The Queues That Agree with the Boss	How many queues respect all the orders
+D21	The Curved Notes	Patterns that the pure notes cannot hear
+D22	The Well-Mixed Map	Few roads, and no neighbourhood is cut off
+D23	The Points on Low Curves	A curve through all the points tells how many there can be
+D24	The Proof That Must Be Long	To show that no short way exists is the hard part
+D25	The Judge Who Reads Three Letters	A proof is checked at three places
+D26	The Last Second	Can the cube be shaved, or does everything stand on it
+P1	The Kingdom of Chance	The gong sounds, and the tiger is probably not there
+P2	The Weights and Doubts Office	How sure is a sample
+P3	The Weighing House of Chance	Chance is a measure, and the average keeps its word
+P4	The Random Walkers' Street	It forgets how it came here
+P5	The Price of a Surprise	News has a size, and it is measured in questions
+P6	The Trembling Path	It has no speed at any moment, and it has a calculus
+P7	The Judges' School	What is the best guess, and best for whom
+P8	The High Halls	In many rooms at once, chance becomes nearly certain
+P9	The Machine of Random Numbers	Fill a table by chance, and its tones keep their distance
+P10	The Coffee Filter	Open each hole by chance, and at one value the water runs through
+P11	The Trembling Sheet	Noise at each point, and what it means to multiply it
+P12	The Random Coast	A curve is grown by one trembling number
+P13	The Traffic of Particles	One lane, no passing, and trembles that grow like the cube root of time
+P14	The Seven Shuffles	When is a pack of cards mixed
+P15	The Needle in Many Haystacks	More questions than answers, and few that matter
+P16	The Two Roads Not Taken	What would have been, if
+P17	The Restaurant with Endless Tables	New guests join a full table, or start one
+P18	The Honest Interval	It promises coverage and asks little of the data
+P19	The Edge of the Channel	As fast as the noise permits, and no faster
+C1	The Workshop of Small Errors	Every number is cut off somewhere
+C3	The Great Matrix Forge	A million rows before supper
+C4	The Valley Finders	Where is the lowest point, and how do you know
+C5	The Herbarium	A thousand flowers and four measurements
+C6	The Echo Room	Listen at equal moments, and nothing is lost, if the notes are low
+C7	The Travelling Merchant	The best round trip, and nearly the best in time
+C8	The Clockwork Sky	One function of place and speed, and everything moves by it
+C9	The Whispering Gallery	Everybody hears, and only one understands
+C10	The Net over the Lake	The water is cut into triangles
+C12	The Pupil Machine	It learns the examples, and we ask about the next one
+C13	The Dart Throwers	Throw enough darts, and you know an area
+C14	The House of Allowed Notes	An atom sings only certain notes
+C15	The Bent Clockwork	Straight ahead, in a time that is bent
+C16	The Sum over All Paths	It works, and the mathematics is still being built
+C17	The Dual Market	Each price problem has a twin
+C18	The Bending Beams	Steel as a smooth thing, and what its insides feel
+C19	The Hot and the Cold Crowd	Many small rules, and suddenly ice
+C20	The Weather Tower	The sky, the sea, and how far ahead one can see
+C21	The Players' Hall	What I do depends on what you do
+C22	The Fair Price Exchange	A price such that nobody can win for nothing
+C23	The Spots of the Leopard	Two things that spread make a pattern
+C24	The Broom Balancers	Look, correct, look again
+C25	The Tidy Mesh	A net that keeps the holes right
+C26	The Sketching Forge	A random shadow of a table is good enough
+C27	The Doubtful Bridge	The input is unsure, so how unsure is the bridge
+C28	The Pupil in the Laboratory	A machine learns a law of nature, and is tested
+C29	The Deep Machine	It has more dials than data, and it works, and why
+C30	The Shape of a Cloud of Points	Holes that last are holes
+C31	The Downhill Clerks	Only the slope is known, and it must be enough
+C32	The Certificate Office	A sum of squares cannot be negative
+C33	The Whole Number Market	Half a ship cannot be ordered
+C34	The Honest Auction	Rules under which the truth pays
+C35	The Rough Exchange	The price trembles more than the model
+C36	The Family Trees	From the leaves of today back to the root
+C37	The Dog and the Biscuit	Which of the last hundred steps earned the biscuit
+C38	The Machine of Many Notes at Once	It computes with waves and must cancel the wrong answers
+C39	The Frozen Choir	More singers than anybody can count, and one lowest note
+C40	The Ringing Black Hole	Push it, and does it calm down
+C41	The Crystal Wardrobe	A metal that remembers its shape
+C42	The Light Pipes	A crystal in which one colour cannot live
+C43	The Planet Office	Three bodies, and no formula for all time
+C44	The Turning Sea	Thin water on a ball that turns
+X1	The Stairs That Never End	Paths, paths between paths, and so on
+X2	The Castle with Memory	When walls meet badly, the castle remembers how
+X3	The Great Dictionary	Two languages, and most pages are still blank
+X4	The Dictionary over Curves	The same dictionary, written in shapes
+X5	The Two Looking-Glasses	Counting here is measuring there
+X6	The Solid and the Liquid	A new way to be close, made from dust
+X7	The Time Machine of Shapes	A shape goes in, a number comes out, and cutting is allowed
+X8	The Arrow That Fills the Land	A flow in a folded land, and where its path may lie
+X9	The Common Ancestor	Many ways to count holes, and one family face
+X10	The Colours of Spheres	The table with gaps, seen through one filter at a time
+X11	The Garden without Ground	There is no shape, and its laws hold all the same
+X12	The Knotted Clock	Knots, roots of one, and a guess about volume
+X13	The Second Reader	A machine proposes, and somebody must check
+X14	The Drum of Whole Numbers	A drum made by arithmetic, and how evenly it sounds
+X15	The Monster's Music	196,884 is 196,883 and one
