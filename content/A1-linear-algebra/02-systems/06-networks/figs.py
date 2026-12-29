@@ -1,106 +1,192 @@
-"""The pictures of A1 2.6: the hole in front of the post office, Oliver's seven turns, the map with its letters, and the water that goes round the ring."""
-from math import hypot
+"""The eight pictures of A1 2.6, drawn from the flows in the city."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import GATES, RING, flow
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+GREEN = '#4c8a5a'
+TEXT = {
+    'en': dict(
+        bed="the mayor's bed", unknown='?', houses='houses', on='on to C', come='from A', square='square B', meter='meter', new='tells us t', old='repeats 60',
+        minus='minus', night='15 pails go round', battery='10 volts', lamp=['2 ohms', '2 ohms', '4 ohms'], amp='ampere', node='node',
+        road=[('A map', 'nodes and pipes'), ('In = out', 'one equation per node'), ('0 = 0', 'one is a repetition'),
+              ('A ring', 'one free flow'), ('A minus sign', 'against the arrow'), ('One meter', 'on the ring')],
+        titles=['Three squares A, B, C joined by three pipes; 100 pails come in at A, 40 leave at B and 60 at C; a bed stands above the pipe z',
+                'The square B: x comes in from A, 40 go to the houses, z goes on to C',
+                'Three maps with t = 0, 25 and 60 and the same numbers at the gates',
+                'The second map minus the first map leaves a ring of 25 pails from A to B to C and back to A',
+                'A meter at the gate of C and a meter on the pipe x',
+                'The night map: 115 in x, 75 in z, and 15 in y against its arrow',
+                'A battery and three lamps: 3 amperes divide into 2 and 1',
+                'Six boxes from a map to one meter on the ring']),
+    'vi': dict(
+        bed='giường thị trưởng', unknown='?', houses='các nhà', on='sang C', come='từ A', square='quảng trường B', meter='đồng hồ', new='cho biết t', old='nhắc lại 60',
+        minus='trừ', night='15 thùng chạy vòng quanh', battery='10 vôn', lamp=['2 ôm', '2 ôm', '4 ôm'], amp='ampe', node='nút',
+        road=[('Bản đồ', 'gồm nút và ống'), ('Vào = ra', 'mỗi nút một phương trình'), ('0 = 0', 'một điều nhắc lại'),
+              ('Vòng kín', 'một lưu lượng tự do'), ('Dấu trừ', 'chảy ngược mũi tên'), ('Một đồng hồ', 'trên vòng kín')],
+        titles=['Ba quảng trường A, B, C nối nhau bằng ba ống; 100 thùng vào ở A, 40 thùng ra ở B, 60 thùng ra ở C; chiếc giường nằm trên ống z',
+                'Quảng trường B: x thùng từ A đến, 40 thùng cho các nhà, z thùng chảy tiếp sang C',
+                'Ba bản đồ với t = 0, 25 và 60, số đo ở các cổng như nhau',
+                'Bản đồ thứ hai trừ bản đồ thứ nhất còn lại một vòng 25 thùng từ A đến B, đến C rồi về A',
+                'Một đồng hồ ở cổng C và một đồng hồ trên ống x',
+                'Bản đồ ban đêm: ống x 115, ống z 75, ống y 15 thùng chảy ngược mũi tên',
+                'Một bộ pin và ba bóng đèn: 3 ampe chia thành 2 và 1',
+                'Sáu ô từ tấm bản đồ đến một đồng hồ trên vòng kín']),
+}
 
-PERCY = ('dealer', dict(coat='#6b7280', hair='#4b5563', h=146))
-PETRA = ('nell', dict(coat='#0f766e', hair='#b45309'))
-WATER, STONE = '#5b9fc9', '#d9d2c0'
+
+def pipe(s, a, b, colour=BLUE, width=4, dash='', back=False, room=24):
+    """An arrow from node a to node b that keeps away from both of them."""
+    if back:
+        a, b = b, a
+    d = ((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2) ** .5
+    u, v = (b[0] - a[0]) / d, (b[1] - a[1]) / d
+    s.arrow(a[0] + room * u, a[1] + room * v, b[0] - room * u, b[1] - room * v, colour, width, dash, head=5 + 2 * width)
 
 
-def pipe(p, q, w, c=WATER, gap=0, head=0):
-    """A pipe of width w from p to q, with a dark edge; gap keeps it off the corners, head draws the direction of the water."""
-    d = hypot(q[0]-p[0], q[1]-p[1])
-    ux, uy = (q[0]-p[0])/d, (q[1]-p[1])/d
-    a, b = (p[0]+ux*gap, p[1]+uy*gap), (q[0]-ux*gap, q[1]-uy*gap)
-    g = line(*a, *b, INK, w+3)+line(*a, *b, c, w)
-    if head:
-        m = ((a[0]+b[0])/2, (a[1]+b[1])/2)
-        g += arrow(m[0]-ux*head, m[1]-uy*head, m[0]+ux*head, m[1]+uy*head, PAPER if w > 8 else INK, 3, head*.9)
-    return g
+def city(s, cx, cy, k=1., words=('x', 'y', 'z'), gates=True, back=(), dry=(), colour=BLUE, size=17):
+    """The map: A on the left, B at the top right, C at the bottom right. It returns the places of the nodes."""
+    a, b, c = (cx - 130 * k, cy), (cx + 70 * k, cy - 95 * k), (cx + 70 * k, cy + 95 * k)
+    r = 13 + 5 * k
+    for name, (p, q) in {'x': (a, b), 'y': (a, c), 'z': (b, c)}.items():
+        if name in dry:
+            pipe(s, p, q, GREY, 1.5, '4 5', room=r + 4)
+        else:
+            pipe(s, p, q, ORANGE if name in back else colour, 4, back=name in back, room=r + 4)
+    s.text(cx - 38 * k, cy - 55 * k - 8, words[0], size=size, bold=True)
+    s.text(cx - 38 * k, cy + 55 * k + 20, words[1], size=size, bold=True, colour='#a35408' if 'y' in back else INK)
+    s.text(b[0] + 12, cy + 6, words[2], at='start', size=size, bold=True)
+    if gates:
+        s.arrow(a[0] - r - 48 * k, a[1], a[0] - r - 4, a[1], GREEN, 3)
+        s.arrow(b[0] + r + 4, b[1], b[0] + r + 48 * k, b[1], GREEN, 3)
+        s.arrow(c[0] + r + 4, c[1], c[0] + r + 48 * k, c[1], GREEN, 3)
+        s.text(a[0] - r - 26 * k, a[1] - 12, GATES[0], colour=GREEN, bold=True, size=size - 1)
+        s.text(b[0] + r + 24 * k, b[1] - 12, GATES[1], colour=GREEN, bold=True, size=size - 1)
+        s.text(c[0] + r + 24 * k, c[1] + 26, GATES[2], colour=GREEN, bold=True, size=size - 1)
+    for name, (x, y) in zip('ABC', (a, b, c), strict=True):
+        s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')
+        s.text(x, y + 6, name, bold=True)
+    return a, b, c
 
 
-def corner(p, name, c, r=16):
-    return f'<circle cx="{p[0]}" cy="{p[1]}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'+text(p[0], p[1]+r*.36, name, r*1.05, '#fff', extra='font-weight="bold"')
+def meter(s, x, y, colour):
+    s.add(f'<circle cx="{x}" cy="{y}" r="17" fill="#fff" stroke="{colour}" stroke-width="3.5"/>')
+    s.line(x, y, x + 8, y - 8, INK, 2.5)
+    s.dot(x, y, INK, 2.5)
 
 
-def rest(x, y, z):
-    return 100-x-y, x-z-40, y+z-60
+def plan(t, num):
+    s = Sheet(700, 310)
+    city(s, 340, 155, 1.2, ('x = ?', 'y = ?', ''))
+    s.text(500, 150, 'z = ?', at='start', size=17, bold=True)
+    x, y = 365, 128
+    s.rect(x - 4, y - 2, 126, 50, '#fff')
+    s.path(f'M{x} {y + 44}v-44M{x} {y + 34}h118M{x + 118} {y + 44}v-26', stroke='#7a5230', width=5)
+    s.rect(x + 4, y + 15, 112, 18, '#9ec1e6', INK, 1.2, r=5)
+    s.rect(x + 6, y + 6, 30, 12, '#fff', INK, 1.2, r=4)
+    s.text(500, 174, t['bed'], at='start', size=15)
+    return s
 
 
-def spanner(x, y, a, n):
-    return f'<g transform="translate({x} {y}) rotate({a})"><rect x="-4" y="{-n}" width="8" height="{n}" rx="3" fill="#8b8f96" stroke="{INK}"/><path d="M-12 {-n-16} L-12 {-n+4} H12 L12 {-n-16} L5 {-n-16} L5 {-n-6} H-5 L-5 {-n-16} Z" fill="#8b8f96" stroke="{INK}"/></g>'
+def one_node(t, num):
+    s = Sheet(700, 240)
+    b = (350, 85)
+    s.arrow(120, 85, 308, 85, BLUE, 5, head=15)
+    s.arrow(392, 85, 580, 85, GREEN, 5, head=15)
+    s.arrow(350, 127, 350, 205, BLUE, 5, head=15)
+    s.add(f'<circle cx="{b[0]}" cy="{b[1]}" r="34" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')
+    s.text(350, 92, 'B', size=20, bold=True)
+    s.text(210, 68, 'x', size=20, bold=True, italic=True)
+    s.text(210, 116, t['come'], size=15)
+    s.text(490, 68, '40', size=20, bold=True, colour=GREEN)
+    s.text(490, 116, t['houses'], size=15)
+    s.text(372, 164, 'z', size=20, bold=True, italic=True, at='start')
+    s.text(372, 188, t['on'], size=15, at='start')
+    s.text(350, 34, t['square'], size=15)
+    s.text(160, 200, 'x = 40 + z', size=19, bold=True)
+    return s
 
 
-# 1. the hole in the pavement
-b = ['<rect width="760" height="290" fill="#dfeaf0"/>', f'<rect y="290" width="760" height="110" fill="{STONE}"/>']
-b += [line(0, 290+k*36, 760, 290+k*36, '#c2b9a2', 1.2) for k in range(4)]
-b += [line(k*95+(47 if r % 2 else 0), 290+r*36, k*95+(47 if r % 2 else 0), 326+r*36, '#c2b9a2', 1.2) for r in range(3) for k in range(9)]
-b += [f'<rect x="30" y="86" width="250" height="204" fill="#e9c98f" stroke="{INK}" stroke-width="1.5"/><path d="M14 88 L155 26 L296 88 Z" fill="#b5472f" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<rect x="126" y="196" width="58" height="94" fill="#7a5230" stroke="{INK}"/><circle cx="174" cy="246" r="3" fill="{GOLD}"/>']
-b += [f'<rect x="{x}" y="196" width="50" height="50" fill="#cfe4ee" stroke="{INK}"/>'+line(x+25, 196, x+25, 246)+line(x, 221, x+50, 221) for x in (52, 208)]
-b += [f'<rect x="120" y="110" width="70" height="46" fill="#fffdf4" stroke="{INK}" stroke-width="2"/><path d="M120 110 L155 138 L190 110" fill="none" stroke="{INK}" stroke-width="2"/><circle cx="155" cy="140" r="6" fill="{RED}"/>']
-b += [f'<rect x="420" y="130" width="150" height="160" fill="#d8dcc4" stroke="{INK}" stroke-width="1.5"/><path d="M408 132 L495 78 L582 132 Z" fill="#b5472f" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<rect x="{x}" y="162" width="36" height="46" fill="#cfe4ee" stroke="{INK}"/>' for x in (442, 512)]
-b += [f'<path d="M600 290 L612 236 H708 L720 290 Z" fill="#c9c4b6" stroke="{INK}" stroke-width="1.5"/><rect x="650" y="180" width="20" height="56" fill="#c9c4b6" stroke="{INK}" stroke-width="1.5"/><path d="M670 192 H690 V204" fill="none" stroke="{INK}" stroke-width="5"/><path d="M690 212 C686 220 686 226 690 226 C694 226 694 220 690 212 Z" fill="{WATER}"/>']
-b += [f'<ellipse cx="322" cy="352" rx="46" ry="15" fill="#2b2a28" stroke="{INK}" stroke-width="2"/><ellipse cx="216" cy="372" rx="44" ry="14" fill="#8b8f96" stroke="{INK}" stroke-width="2"/>']
-b += [line(216-30, 372, 216+30, 372, INK, 1.2), line(216-24, 366, 216+24, 366, INK, 1.2), line(216-24, 378, 216+24, 378, INK, 1.2), text(216, 354, 'A', 16)]
-b += [person(PERCY, 74, 372, 1.0, 1), person(PETRA, 400, 368, 1.05, -1, 8)]
-b += ['<path d="M384 342 h10 v24 h-20 v-8 h10 Z M400 342 h10 v24 h-20 v-8 h10 Z" fill="#d9a41c"/>', line(392, 226, 412, 232, GOLD, 4), line(388, 238, 374, 230, GOLD, 4)]
-b += [f'<path d="M452 338 L590 338 L612 388 L440 388 Z" fill="#f3e6c4" stroke="{INK}" stroke-width="1.5"/>', line(470, 366, 540, 348, BLUE, 3), line(470, 366, 556, 381, BLUE, 3), line(540, 348, 556, 381, BLUE, 3)]
-b += [f'<circle cx="{x}" cy="{y}" r="4" fill="{RED}"/>' for x, y in ((470, 366), (540, 348), (556, 381))]
-b += [cat(588, 378, .72, look=-1), person('oliver', 660, 386, 1.05, -1, 20), spanner(622, 390, 0, 118), person('alice', 716, 384, 1.05, -1)]
-save('1-lids.svg', 760, 400, b, 'A woman in rubber boots beside a hole in the pavement, with a map of three pipes, and the children with a long spanner')
+def three_maps(t, num):
+    s = Sheet(700, 230)
+    for cx, k in ((130, 0), (362, 25), (594, 60)):
+        flows = flow(k)
+        city(s, cx, 110, .52, tuple(num(v) for v in flows), dry=[n for n, v in zip('xyz', flows, strict=True) if v == 0], size=15)
+        s.text(cx - 10, 215, f't = {k}', bold=True)
+    return s
 
-# 2. the seven turns of Oliver
-x = y = z = 0
-b = []
-for k in range(7):
-    if k % 3 == 0: x = 40+z
-    if k % 3 == 1: z = 60-y
-    if k % 3 == 2: y = 100-x
-    ox, oy = 26+(k % 4)*186, 34+(k//4)*200
-    A, B, C = (ox+18, oy+86), (ox+128, oy+22), (ox+128, oy+150)
-    ok = [r == 0 for r in rest(x, y, z)]
-    b.append(text(ox, oy+8, f'{k+1}.', 18, INK, 'start', 'font-weight="bold"'))
-    for i, (p, q, v, at) in enumerate(((A, B, x, (-14, -10)), (B, C, z, (24, 5)), (A, C, y, (-14, 22)))):
-        b.append(pipe(p, q, 11 if (k % 3) == i else 3+v/25, WATER if v else SOFT))
-        b.append(text((p[0]+q[0])/2+at[0], (p[1]+q[1])/2+at[1], v, 17, INK if (k % 3) != i else BLUE, extra='font-weight="bold"' if (k % 3) == i else ''))
-    b += [corner(p, n, GREEN if o else RED, 13) for p, n, o in zip((A, B, C), 'ABC', ok, strict=True)]
-b += [person('oliver', 668, 396, 1.0, -1, 14), f'<g transform="translate(626 326) rotate(-28)"><path d="M-14 0 H14 V-9 H2 L-2 -18 H-14 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/></g>']
-b += [f'<path d="M612 334 C606 350 608 366 606 388" fill="none" stroke="{WATER}" stroke-width="4" stroke-linecap="round"/><ellipse cx="606" cy="392" rx="24" ry="5" fill="{WATER}"/>']
-save('2-turns.svg', 760, 410, b, 'Seven small maps with the numbers of the three pipes; the seventh map is the same as the first one')
 
-# 3. the map with its letters
-A, B, C = (210, 170), (450, 66), (450, 274)
-b = [f'<path d="M40 16 H640 V330 H40 Z" fill="#f3e6c4" stroke="{INK}" stroke-width="1.5"/><path d="M340 16 V330" stroke="#ddcba0" stroke-width="2"/><path d="M640 330 L596 330 L640 286 Z" fill="#d6c190" stroke="{INK}" stroke-width="1.5"/>']
-b += [pipe(A, B, 14, head=22), pipe(A, C, 14, head=22), pipe(B, C, 14, head=22)]
-b += [arrow(84, 170, 184, 170, BLUE, 5, 18), arrow(476, 66, 576, 66, BLUE, 5, 18), arrow(476, 274, 576, 274, BLUE, 5, 18)]
-b += [corner(p, n, INK, 21) for p, n in ((A, 'A'), (B, 'B'), (C, 'C'))]
-b += [text(130, 152, '100', 24), text(530, 50, '40', 24), text(530, 258, '60', 24)]
-b += [text(314, 98, 'x', 30, extra='font-style="italic"'), text(314, 262, 'y', 30, extra='font-style="italic"'), text(480, 180, 'z', 30, extra='font-style="italic"')]
-b.append(cat(96, 322, .8))
-save('3-map.svg', 680, 346, b, 'A map with the corners A, B and C, the pipes x, y and z, and the numbers 100, 40 and 60 at the edge')
+def ring(t, num):
+    s = Sheet(700, 220)
+    more, less = flow(25), flow(0)
+    rest = [a - b for a, b in zip(more, less, strict=True)]
+    city(s, 118, 110, .52, tuple(num(v) for v in more), size=15)
+    city(s, 362, 110, .52, tuple(num(v) for v in less), dry='z', size=15)
+    assert rest == [25 * r for r in RING]
+    city(s, 612, 110, .52, tuple(num(abs(v)) for v in rest), gates=False, back='y', colour=ORANGE, size=15)
+    s.text(238, 118, '−', size=32, bold=True)
+    s.text(492, 118, '=', size=32, bold=True)
+    return s
 
-# 4. the easy answer, the ring, and the answer with a minus
-b = []
-for ox, (x, y, z) in ((28, (40, 60, 0)), (420, (30, 70, -10))):
-    A, B, C = (ox+58, 190), (ox+226, 84), (ox+226, 296)
-    b += [pipe(A, B, x/4, WATER if x == 30 else '#d98b6a', head=20), pipe(A, C, y/4, head=20)]
-    b.append(pipe(C, B, 5, '#2f7fb0', head=22) if z < 0 else pipe(B, C, 4, SOFT))
-    b += [arrow(ox-14, 190, ox+34, 190, BLUE, 4, 13), arrow(ox+248, 84, ox+298, 84, BLUE, 4, 13), arrow(ox+248, 296, ox+298, 296, BLUE, 4, 13)]
-    b += [corner(p, n, GREEN, 18) for p, n in ((A, 'A'), (B, 'B'), (C, 'C'))]
-    b += [text(ox+6, 174, 100, 19), text(ox+272, 70, 40, 19), text(ox+272, 282, 60, 19)]
-    b += [text(ox+122, 118, x, 25, RED if x > 30 else INK, extra='font-weight="bold"'), text(ox+122, 278, y, 25, extra='font-weight="bold"'), text(ox+(262 if z >= 0 else 270), 198, z if z >= 0 else '−10', 25, extra='font-weight="bold"')]
-for x, y in ((104, 74), (140, 48), (178, 30)):
-    b.append(f'<ellipse cx="{x}" cy="{y+22}" rx="7" ry="5" fill="{RED}" transform="rotate(-18 {x} {y+22})"/>'+line(x+6, y+20, x+6, y-6, RED, 2.4)+f'<path d="M{x+6} {y-6} C{x+16} {y-2} {x+16} {y+6} {x+12} {y+12}" fill="none" stroke="{RED}" stroke-width="2.4"/>')
-b += [arrow(566, 178, 532, 199, RED, 3, 11), arrow(532, 208, 566, 229, RED, 3, 11), arrow(604, 222, 604, 160, RED, 3, 11), text(576, 211, '10', 19, RED)]
-save('4-ring.svg', 760, 370, b, 'Two answers of the three pipes: 40, 60, 0 with a singing pipe, and 30, 70, minus 10 without one')
 
-# the first moment of the play
-A, B, C = (96, 150), (290, 60), (290, 240)
-b = [pipe(A, B, 13, head=18), pipe(A, C, 3, SOFT), pipe(B, C, 3, SOFT)]
-b += [arrow(24, 150, 72, 150, BLUE, 4, 13), arrow(316, 60, 370, 60, BLUE, 4, 13), arrow(316, 240, 370, 240, BLUE, 4, 13)]
-b += [corner(p, n, c, 20) for p, n, c in ((A, 'A', RED), (B, 'B', GREEN), (C, 'C', RED))]
-b += [text(46, 134, 100, 20), text(343, 46, 40, 20), text(343, 226, 60, 20), text(180, 88, 40, 24), text(180, 222, 0, 24), text(314, 156, 0, 24)]
-save('play-still.svg', 420, 300, b, 'Three corners and three pipes; only the corner B is right')
+def meters(t, num):
+    s = Sheet(700, 310)
+    a, b, c = city(s, 340, 145, 1.1)
+    x, y = a[0] + .68 * (b[0] - a[0]), a[1] + .68 * (b[1] - a[1])
+    meter(s, x, y, GREEN)
+    s.text(x - 24, y - 24, t['new'], bold=True, at='end')
+    meter(s, c[0] + 108, c[1], ORANGE)
+    s.text(c[0] + 134, c[1] + 6, t['old'], bold=True, at='start')
+    return s
+
+
+def night(t, num):
+    s = Sheet(700, 290)
+    city(s, 330, 140, 1.1, tuple(num(abs(v)) for v in flow(75)), back='y')
+    s.path('M318 112a34 34 0 1 1 -14 24', stroke=ORANGE, width=3)
+    s.poly([(296, 140), (304, 126), (313, 139)], ORANGE)
+    s.text(332, 146, '15', bold=True, colour='#a35408')
+    s.text(250, 268, t['night'], bold=True, colour='#a35408')
+    return s
+
+
+def lamp(s, x, y, word, side):
+    s.add(f'<circle cx="{x}" cy="{y}" r="17" fill="#ffe9a8" stroke="{INK}" stroke-width="2"/>')
+    s.path(f'M{x - 12} {y - 12}l24 24M{x + 12} {y - 12}l-24 24', stroke=INK, width=1.5)
+    s.text(x + (26 if side == 'start' else 0), y + (5 if side == 'start' else -28), word, at=side, size=15)
+
+
+def circuit(t, num):
+    s = Sheet(700, 310)
+    s.path('M150 170V60H540V250H150V198M370 60V250', stroke=INK, width=2.5)
+    s.line(126, 170, 174, 170, INK, 3)
+    s.line(136, 182, 164, 182, INK, 6)
+    s.line(150, 182, 150, 200, INK, 2.5)
+    s.text(116, 184, t['battery'], at='end', size=15)
+    lamp(s, 260, 60, t['lamp'][0], 'middle')
+    lamp(s, 370, 155, t['lamp'][1], 'start')
+    lamp(s, 540, 155, t['lamp'][2], 'start')
+    s.dot(370, 60, INK, 6)
+    s.text(370, 42, t['node'], size=15)
+    for x1, y1, x2, y2, word, tx, ty in ((300, 60, 340, 60, '3', 322, 48), (370, 84, 370, 122, '2', 390, 108), (430, 60, 480, 60, '1', 455, 48)):
+        s.arrow(x1, y1, x2, y2, BLUE, 5, head=13)
+        s.text(tx, ty, word, colour=BLUE, bold=True, size=18)
+    for cx, cy, word in ((255, 160, '2·3 + 2·2 = 10'), (455, 200, '2·2 = 4·1')):
+        s.text(cx, cy + 5, word, bold=True, size=15)
+    s.text(345, 290, f"1, 2, 3: {t['amp']}", colour=BLUE, size=15)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+PICTURES = [plan, one_node, three_maps, ring, meters, night, circuit, way]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

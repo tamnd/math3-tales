@@ -1,264 +1,194 @@
 ---
 title: The City of Pipes
+form: 2
 ---
 
-::: sofar
-**The story so far.** The market is on Saturday at noon, and the book of prices is nearly complete again. The children can now solve a whole table of notes with the form of the inspector. They have found out that some questions have endlessly many answers, and that these answers differ by an exchange that nobody notices. On Thursday night Oliver wanted to wash the honey off his hands. But the fountain gave three drops, and then something gurgled under the square.
+The mayor had mislaid some water. He knew quite well how much came into his city, and he knew quite well how much came out at the taps. But one of the pipes ran below his bedroom, and at night it hummed. He wished to know how much water was going through under his bed, and by whose permission.
+
+So he had sent for the water engineer. She was a woman with rubber boots and a map, and she had the look of a person who has been asked about beds before. The professor had come to see the city, and the children had come to see the boots.
+
+![Figure 1. The engineer's map. The numbers are pails of water per minute. The pipe z runs below the mayor's bed.](figs/01-en.svg)
+
+All the water came in at the square $A$, $100$ pails per minute. At the square $B$ the houses took $40$ pails, and at the square $C$ they took $60$. Between the squares there were three pipes, deep under the street. How much ran through each of them, nobody had written down. The builder had been in a hurry, and he had put the street on top.
+
+## A hundred ducks
+
+"We shall look," said Oliver.
+
+From the toy shop he fetched a hundred wooden ducks, and at $A$ he let them all into the pipe, in good order, one minute long. A little later forty ducks came out at $B$ and sixty at $C$. They were wet and cheerful. Oliver counted them two times and wrote down everything he had learned, and it was exactly what the engineer had told him before.
+
+::: {.verse}
+**The Hundred Ducks**
+
+| A hundred ducks went underground.
+|     Not one was heard to quack.
+| At $B$, two score of them were found.
+|     At $C$ the rest came back.
+|
+| "And by which pipe," asked Oliver,
+|     "Did each of you come through?"
+| The ducks were wet. They did not stir.
+|     They said not even "Moo!"
+|
+| Who enters here and who goes out
+|     Is all the gates can say.
+| The pipes between remain in doubt:
+|     A duck won't tell the way.
 :::
 
-Oliver came down to breakfast with his pillow.
+But the ducks had shown one thing. None was lost on the way, and none was added. What runs into a square must also run out of it, for a square is only a place where pipes meet and it cannot keep any water. This is called **conservation**, and a place where pipes meet is called a **node**.
 
-He had not planned it. He had gone to bed with honey on his hands, and in the night the pillow had made up its mind. Alice held it, and Edmund pulled Oliver, and when the feathers had settled, Thomas the postman stood in the door with a letter. It had a red seal as large as a tart.
+So each square gives an equation. Let $x$ be the flow from $A$ to $B$, $y$ the flow from $A$ to $C$, and $z$ the flow from $B$ to $C$, that is, under the bed.
 
-*To the Professor. The water of our town does not come out any more. We do not know where it is. We cannot dig up all the streets to look for it. The market is tomorrow. Yours, the Mayor. P.S. I have cleaned my teeth with lemonade.*
+| Square | Runs in | Runs out | Equation |
+|---|---:|---:|---|
+| $A$ | $100$ | $x+y$ | $x+y=100$ |
+| $B$ | $x$ | $40+z$ | $x-z=40$ |
+| $C$ | $y+z$ | $60$ | $y+z=60$ |
 
-"Can one do that?" asked Oliver, full of interest.
+![Figure 2. At the square B, x pails run in. Of these, 40 go to the houses, and z go on to C.](figs/02-en.svg)
 
-"Not twice," said Thomas. "I've seen the mayor."
+## Three equations, two pieces of news
 
-## Three lids
+Three unknowns and three equations: Oliver already took out his pencil to write down the mayor's answer. Alice did the elimination.
 
-In front of the post office there was a hole in the pavement, and next to it lay an iron lid. First two pencils came out of the hole. Then came the ears that the pencils belonged to, and then a woman in rubber boots with a map below her arm.
+$$\left[\begin{array}{ccc|c}1&1&0&100\\1&0&-1&40\\0&1&1&60\end{array}\right]\;\longrightarrow\;\left[\begin{array}{ccc|c}1&1&0&100\\0&-1&-1&-60\\0&0&0&0\end{array}\right]$$
 
-"Petra," she said. "Waterworks. Have you brought dry socks? No? Nobody ever does."
+The last row is $0=0$. One of the three equations was not news. We can see which one by adding the equations of $B$ and $C$. The $z$ goes away, because the same water leaves $B$ and arrives at $C$. What remains is $x+y=100$, and this is the equation of $A$. If you have watched two squares, you know the third one without going there.
 
-She spread the map out on the pavement, and Euclid sat down on the harbour. The map was older than Petra. It showed three corners and three pipes.
+So the rank is $2$, and $3-2=1$ unknown is free. We choose $z=t$ and get
 
-"The spring on the hill sends us a hundred buckets a minute," she said. "They arrive here, under the post office, at the corner A. The small fountain on the landing hangs on the corner B, and it needs forty. The big one on the market square hangs on the corner C, and it needs sixty."
+$$x=40+t,\qquad y=60-t,\qquad z=t.$$
 
-"That makes a hundred," said Percy. He had come because a bucket is a measure.
+This is a pity for the mayor. His pipe is the very one that may be chosen.
 
-"It does. But how much must go through which pipe? The man who had the waterworks before me set the valves by heart, and then he retired and took his heart with him. For eleven years I didn't touch them. Then the mayor wanted more water in the small fountain for the market, forty and not thirty. Last night I turned one valve, and a cellar filled up. Now everything is closed, and I've three pipes and not one number."
+If the numbers do not fit, elimination notices that too. Suppose that only $55$ pails were counted at $C$. Then $B$ and $C$ together give $x+y=95$, and $A$ gives $x+y=100$. The last row is $0=-5$, and there is no solution. No arrangement of the water can explain these numbers. Somewhere five pails per minute are running away, and the engineer puts on her boots.
 
-Each pipe had a dial, and one could set on it how many buckets a minute the pipe should carry. One did it from above, through a small hole in the pavement, with a spanner as long as Oliver.
+## Water that goes round
 
-"And if one sets it wrong?" asked Alice.
+Alice drew three maps, one each for $t=0$, $t=25$ and $t=60$. From outside all three looked alike.
 
-"Then at some corner more comes in than goes out," said Petra. "And the rest comes up through the lid."
+| Under the bed, $z=t$ | $x$ | $y$ | In at $A$ | Out at $B$ | Out at $C$ |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 40 | 60 | 100 | 40 | 60 |
+| 25 | 65 | 35 | 100 | 40 | 60 |
+| 60 | 100 | 0 | 100 | 40 | 60 |
 
-![Figure 1. Friday morning in front of the post office. The spanner is as long as Oliver, and the map is older than Petra.](figs/1-lids.svg)
+![Figure 3. Three ways in which the water may run. The numbers at the gates are the same each time.](figs/03-en.svg)
 
-## Oliver runs
+What is the difference between the first map and the second one? She subtracted, pipe by pipe: $25$ more in $x$, $25$ less in $y$, $25$ more in $z$. But $25$ less from $A$ to $C$ is the same as $25$ more from $C$ to $A$. So the difference is water that runs from $A$ to $B$, from $B$ to $C$, and from $C$ back to $A$. It runs in a ring.
 
-"One corner after the other," said Oliver, and he took the spanner. "At each corner I turn one valve until the corner is right. Three corners, three valves. I'll be ready in five minutes."
+$$\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}40\\60\\0\end{pmatrix}+t\begin{pmatrix}1\\-1\\1\end{pmatrix}$$
 
-He began at the small fountain. It needed forty, so he set the old pipe from A to B to forty. Corner B was right.
+The first column is one possible map. The second column is a solution of the homogeneous system, in which nothing comes in and nothing goes out. Here the walk that ends where it began has become a pipe. Water in a ring enters each square and leaves it again, so no square complains, and at the gates nothing is seen of it.
 
-He ran to the market square. The big fountain needed sixty, so he set the cross pipe from B to C to sixty. Corner C was right.
+This is true for each network. In each closed ring of pipes one flow may be chosen, as long as nobody looks inside. If the network hangs together, there are as many independent rings as there are pipes, minus the nodes, plus one. Here this is $3-3+1=1$. In a network without rings, such as a tree, nothing is free, and the numbers at the gates tell you everything.
 
-He ran to the post office. A hundred came in there, and forty went away to B, so he set the long pipe from A to C to sixty. Corner A was right.
+![Figure 4. The second map minus the first map. Only a ring of 25 pails remains.](figs/04-en.svg)
 
-"Ready!" shouted Oliver, and Petra opened the spring just a crack, to test it. He was standing on the lid of B at that moment, for he wanted to see the small fountain run. It did not run. Forty came in at B, and sixty were now supposed to leave it for C.
+## The hum in the night
 
-"I see," said Oliver, and he set the old pipe to a hundred. Now B was right. But at C there were sixty too many, so he closed the cross pipe, and C was right. But at A there were sixty too many on the list, so he closed the long pipe, and A was right. Then he looked at B. There were a hundred coming in, forty going out, and nobody else to take any.
+If all the pipes had flaps, so that water could run only in the direction of the arrows, then no flow could be negative. From $y=60-t$ it would follow that $t$ is at most $60$, and the mayor would at least have a limit: between $0$ and $60$ pails. But the city had no flaps. It had been a question of flaps or a brass band.
 
-He set the old pipe to forty.
+So they needed one more measurement. The mayor offered his best water meter and wanted to screw it to the gate at $C$, where it was easy to reach. The engineer shook her head. A meter at a gate would only say $60$ once more. It must sit on a pipe of the ring. Then it does not matter which one, for $t$ occurs in all three of them, and from one flow the two others follow.
 
-"You've had that already," said Alice from the edge of the square. She had drawn it all in chalk. "That was your first turn. You've run round twice, and everything is as it was."
+![Figure 5. A meter at a gate repeats a known number. A meter on any pipe of the ring gives all the flows.](figs/05-en.svg)
 
-"Not everything," said Oliver, and he poured the water out of his left shoe.
+They opened the street at the pipe $x$, which had the fewest flower beds above it, and waited for the night. At eleven o'clock the hum began. The meter showed $115$.
 
-![Figure 2. Oliver's seven turns. The thick pipe is the one he has just set, the green corner is the one that is right now, and the red ones are wrong. The seventh picture is the first one.](figs/2-turns.svg)
+"It is broken," said Oliver. "Only a hundred come into the whole city."
 
-## Both ends of a pipe
+But Alice calculated. From $x=40+t=115$ it follows that $t=75$, and then $y=60-75=-15$. In an exercise about cakes she would have crossed that out. Here a minus sign is a direction. The arrow of $y$ was drawn from $A$ to $C$, and the water ran from $C$ to $A$. Fifteen pails per minute were going round and round below the city, and for this reason more ran through the pipe $x$ than came in at the gate.
 
-Petra lent them the back of the map. Alice wrote $x$ for the old pipe from A to B, $y$ for the long pipe from A to C, and $z$ for the cross pipe from B to C. On the map each pipe had an arrow, and they went by the arrows. At each corner, what comes in must go out.
+![Figure 6. The night map. The water in the pipe y runs against its arrow, and 15 pails go round.](figs/06-en.svg)
 
-![Figure 3. The back of the map. Three corners, three pipes, and what comes in and goes out at the edge. The arrows are only a guess.](figs/3-map.svg)
+Then the engineer remembered an old pump in the pipe $z$, exactly under the bed. Somebody had once switched it on for a parade.
 
-$$\begin{aligned}\text{A}:\quad x+y&=100\\\text{B}:\quad x-z&=40\\\text{C}:\quad y+z&=60\end{aligned}$$
+## The same law in a wire
 
-"Three equations and three unknowns," said Oliver. "This time there's only one answer. This time I'm sure."
+Electric current obeys the law of the ducks as well. What runs into a node of wires runs out again. Take a battery of $10$ volts and three lamps. The current $i_1$ goes through the first lamp and then divides into $i_2$ and $i_3$. The node says $i_1=i_2+i_3$, and again something is free.
 
-He filled in Percy's form on his knees. It took four minutes, and at the end there was a row at the bottom that they knew.
+But a wire has a second law. The push that drives the current is called **voltage**. In a lamp some of it is used up, and the amount is resistance times current. Now follow a closed ring: what the battery gives must be used up on the way, no more and no less. With resistances of $2$, $2$ and $4$ ohms, the ring through the battery gives $2i_1+2i_2=10$. The ring of the second and third lamp has no battery. Both lamps lie between the same two points, so they use up the same: $2i_2=4i_3$.
 
-"Nought equals nought," Percy read. "One of the three witnesses has told us nothing new. Which one?"
+Three equations, three pivots, one answer: $i_1=3$, $i_2=2$, $i_3=1$ ampere. The law of the ring replaces the meter.
 
-Alice looked at A, then at B, then at C. None of them looked like somebody who tells nothing new.
+![Figure 7. The currents 3, 2 and 1. Each ring gives one more equation.](figs/07-en.svg)
 
-Oliver did not look at the equations. He looked at the street. He had run along each of these pipes, there and back, and his feet knew something that he did not know yet.
+| Network | What runs | What the node says |
+|---|---|---|
+| Water pipes | pails per minute | in = out |
+| Streets | cars per hour | in = out, if nobody parks |
+| Wires | amperes | in = out |
+| Accounts | coins | in = out, if everything is written down |
 
-"Each of them," he said slowly. "Or none. It depends on whom you ask last. A pipe has two ends! What goes in at one end comes out at the other end. So each pipe is written down two times, once at the corner where it goes away, and once at the corner where it arrives." He jumped from lid to lid. "If A is right and B is right, then C *must* be right. The water has no other place to go. I don't need to look."
+## The road so far
 
-"I never need to look at the last corner?" said Petra. "I've looked at it every morning for eleven years."
+![Figure 8. From the ducks to a single measurement.](figs/08-en.svg)
 
-"So one pipe is free," said Alice. "We take the cross pipe and call it $t$."
+::: {.verse}
+**The Ring**
 
-$$x=40+t,\qquad y=60-t,\qquad z=t$$
-
-"And what is it, this $t$?" asked the professor. It was the first thing that he said that morning. He was sitting on the rim of the big fountain, which was the driest place in the town.
-
-Oliver thought of the honey, and of the jam that nobody had missed. It had to be something that no corner notices. Ten more from A to B, ten more from B to C, and ten less from A to C. That was the same as ten buckets that go from A to B, and from B to C, and from C back to A, and then again.
-
-"It's *me*," he said. "It's somebody who runs round in a circle! At each corner he comes in and goes out again, and no corner notices him. Only his shoes do."
-
-Petra took one of the pencils from behind her ear. "I've ordered three meters," she said. "One for each pipe. They cost ninety coins each."
-
-"Send two of them back," said Alice. "If you know one pipe, you know all three."
-
-"Which one do I have to measure?"
-
-"The one with the driest cellar," said Oliver.
-
-## The pipe that sang
-
-They took the easiest answer, with nothing in the cross pipe. Forty through the old pipe, sixty through the long one. Petra opened the spring, and this time she opened it completely.
-
-The small fountain coughed twice, and then it ran. On the market square the big one shot up so high that the professor had to look for another driest place. People came out of the houses with jugs. Oliver bowed to each side.
-
-Then a window opened above them, and Eleanor the pianist looked out.
-
-"Who is singing below my house?" she asked. "It's meant to be a G. And it's too low."
-
-Everybody was quiet. It came out of the ground, long and sad, along the line of the old pipe from the post office to the landing.
-
-Petra turned the map over and opened a corner that had been folded for so long that the fold had gone brown. There stood, in very small writing: *Old pipe, A to B. 30, not more! At 40 it sings. At 50 it cries.*
-
-"So that was the leak," she said. "Thirty. But the small fountain needs forty, and this is the only pipe that goes there."
-
-"It's the only pipe with an arrow that goes there," said Alice. She had crouched down at the valve of the cross pipe and wiped the dial with her sleeve. The two other dials began with nought on the left. On this one the nought was in the middle, and the half on the left was full of rust, because nobody had ever needed it.
-
-What must the dials show, so that both fountains get their water and the old pipe carries thirty and not more? Try it before you read on.
-
-::: {.play #three-valves}
-![](figs/play-still.svg)
-
-**The three valves.** Set the three pipes until all three corners are green. A corner is green if as much goes out as comes in. Then send some water round the ring and look at the corners. At last switch on the old pipe and find an answer in which it does not sing. On paper, draw the triangle, write a number on each pipe, and check two corners. You do not need to check the third.
+| Whatever enters leaves again.
+|     This law is good for towns,
+| For water, motor cars and men,
+|     For kings without their crowns.
+|
+| But add a little round the ring,
+|     And nobody will know.
+| The gates report the selfsame thing,
+|     However fast you go.
+|
+| One meter in the ring, no more,
+|     And every pipe is known.
+| A meter at the city's door
+|     Repeats what you were shown.
 :::
 
-"Ten fewer round the ring," said Oliver. "So $t$ isn't ten or twenty. It's *minus* ten."
+So the mayor had his answer. By day the water runs as it likes, and one look at the meter tells how. At night it was $75$ pails per minute, and the permission was his own, for he had ordered the parade. The pump was switched off. The next morning he complained that he had not slept at all, because it was so quiet.
 
-Thirty through the old pipe. Seventy through the long one. And minus ten through the cross pipe.
-
-"There is no minus ten of water," said Percy. "I've measured a lot of water."
-
-"It's ten," said Alice, "but from C to B. The big fountain gets ten too many and sends them over to the small one."
-
-"Against the arrow?" Percy bent over the map. "This is an official arrow. It has a stamp."
-
-"The water hasn't seen the stamp," said Petra. "I draw the arrow before I know anything. It's a question. If the answer has a minus, then the water runs the other way. That's no mistake. It would be a mistake to turn the arrow round now at one corner and forget it at the other."
-
-![Figure 4. On the left the easy answer, and the old pipe sings. On the right ten buckets fewer go round the ring, and in the cross pipe the water runs against its arrow.](figs/4-ring.svg)
-
-It took two of them to turn the dial to the left. The rust cracked. For the time of one breath nothing at all could be heard. Then the small fountain ran, and the big one ran, and below Eleanor's house it was so quiet that she closed the window and played the G herself, to show how it should be.
-
-Oliver washed his hands for a quarter of an hour.
-
-## The stamp
-
-At six in the evening everything was ready. Twenty goods stood on twenty shelves with twenty tickets, and Edmund had put a clean cushion below the price book, so that the stamp would have it soft. Everybody was there. Percy opened his box. His own weights lay in it, sealed and polished, in a bed of green velvet.
-
-"I weigh each thing once more," he said. "It's only a formality."
-
-He put the sugar on the scales. The ticket said five kilograms. He put his own five kilograms on the other pan, and waited, and added a small weight, and then another one.
-
-"Five kilograms and fifty grams," he said.
-
-"It can't be!" said Edmund. "The notes are from the goods station. We've calculated it. It comes out!"
-
-Percy took everything off and began again. Now it was twenty grams too few. He weighed the salt. He weighed the coffee. He weighed the sugar for the third time, and he got a third answer. He held his breath while he did it. A straw slid slowly over the floor, away from the wall, and stopped below the left pan. Euclid put his paw on it. Nobody else had seen it.
-
-"Somebody is lying here," said Percy at last. "It may be the scales. It may be the tickets. I've known you for five days, and I don't believe that it's you. But what I believe has no square on the form."
-
-He closed the price book. Then he put the stamp back into its box, and the lid went *click*. That is the sound that a stamp makes when it does not stamp.
-
-"Tonight I'll have twenty new loads weighed at the station," he said. "All twenty goods, mixed in another way. The cart will be here tomorrow at eight. Calculate everything again from the beginning. If the same weights come out, then it's the scales that lie. If not..." He did not end the sentence. He put on his hat and went out, and he shut the door very gently, and that was worse than if he had banged it.
-
-Twenty goods. That was twenty unknowns. For three of them they had needed a whole morning on Tuesday.
-
-"The market is at noon," said Edmund. He was still holding the cushion.
+The engineer rolled up her map. It was only a small one, she said, for visitors. The map of the whole country hung in her office. It had a hundred thousand pipes and very nearly as many equations. Alice had needed two steps for three pipes. How long does one need for a hundred thousand?
 
 ## The mathematical secret
 
-A **network** has corners, and pipes that join them. For each pipe we choose a direction, and for each pipe there is one unknown, the **flow**. If nothing is stored at a corner and nothing leaks, then what comes in equals what goes out. This is called the **balance** of the corner, and it is one linear equation.
+> **Conservation.** At each node of a network, the sum of the flows in equals the sum of the flows out. This gives one linear equation for each node.
+>
+> **Dependence.** In a connected network the equations of all the nodes together say one thing twice. With $k$ nodes the rank is $k-1$. If the total inflow and the total outflow differ, there is no solution.
+>
+> **Free flows.** With $p$ pipes and $k$ nodes there are $p-k+1$ free unknowns, one for each independent ring. The general solution is
+>
+> $$\text{one possible flow}+\text{flows in rings}.$$
+>
+> A negative flow runs against the arrow. A measurement helps only if the free unknown occurs in it.
 
-**Theorem.** If one adds up the balances of all corners, then all pipes cancel. What is left says only that as much comes in at the edge as goes out there. If this is so, then one of the balances always follows from the others, and in a network that hangs together, with $p$ pipes and $k$ corners, exactly $p-k+1$ flows are free.
+The pipes are the unknowns, and the nodes are the equations. "Connected" means that you can get from each node to each other one through the pipes. The gates do not count as pipes, because their flows are known.
 
-The first part is what Oliver's feet knew. A pipe leaves one corner and arrives at another one, so in the sum it occurs once with minus and once with plus. For the second part we lay the pipes one by one. To join $k$ corners one needs $k-1$ pipes, and with them there is no ring yet. Each further pipe closes a new ring, and round each ring one can send as much water as one likes. In the town there are three pipes and three corners, and $3-3+1=1$.
+## Alice's notebook
 
-So the answers have the form that we know from Thursday. One flow that works, plus what goes round.
-
-$$\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}40\\60\\0\end{bmatrix}+t\begin{bmatrix}1\\-1\\1\end{bmatrix}$$
-
-The equations did not tell Petra what flows in her pipes. But they told her how much she did not know. It was one number, and not three. This is often the most useful thing that one can hear before one starts to dig.
-
-What we say here of water is true for everything that does not get lost on the way.
-
-| Network | Corner | What flows |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| Water pipes | A branch of the pipes | Water |
-| An electric circuit | A place where wires meet | Current |
-| A town | A crossing | Cars |
-| A computer network | A device that passes messages on | Data |
-| A railway | A goods station | Crates |
+| Conservation at a node | As many ducks out as in | Make an equation from a map |
+| One equation too many | Two squares watched, and the third one is known | Not take a repetition for news |
+| $0=-5$ | 100 pails in and only 95 out | Find a leak without digging |
+| Free flow | Water that runs in a ring | Know what cannot be seen from outside |
+| Negative flow | An arrow the wrong way round | Read a direction from a sign |
+| A useful measurement | The meter on a pipe of the ring | Open the street in the right place |
 
-## Try it at home: the ring of saucers
+## Think about it
 
-Put three saucers on the table as a triangle and call them A, B and C. Put ten beans into A. Now turn round and ask somebody to push the beans from saucer to saucer, one after the other, as they like, also there and back again. At the end there must be four beans in B and six in C. They count only one thing, which is how many beans have gone from B to C. If a bean goes from C to B, they take one away again.
+1. Two streets lead into a crossing, with $80$ cars per hour together. Two streets lead out of it, and on one of them there are $35$ cars per hour. How many are on the other one?
+2. In the city of this tale, the meter on the pipe $y$ shows $70$. How much runs in $x$ and in $z$, and in which direction?
+3. A network has four squares and five pipes, and it is connected. How many meters do you need at least?
 
-They tell you this one number, and you tell them the two others. If it is $z$, then $4+z$ beans have gone from A to B and $6-z$ from A to C, and here too a bean that goes back is taken away. If they send a bean three times round the ring to confuse you, it does not help them.
-
-## Puzzles
-
-1. Petra sets the cross pipe to 25 buckets a minute with the arrow, from B to C. What do the two other pipes carry, and what does the old pipe do?
-2. Four one-way streets go round the market in a ring, from A to B, from B to C, from C to D and from D to A. Each hour 2 carts more come in from outside at A than go out there. At B, 4 more go out than come in. At C and at D, 1 more comes in than goes out. The mayor wants to close the street from D to A. Is that possible?
-3. If hydrogen burns, water is made: $x_1\,\mathrm{H_2}+x_2\,\mathrm{O_2}\to x_3\,\mathrm{H_2O}$. Here it is atoms that do not get lost. Write one balance for hydrogen and one for oxygen, and find the smallest whole numbers.
-
-::: answers
-**1.** Here $t=25$, so the old pipe carries 65 and the long one 35. The old pipe cries. **2.** No. If $t$ carts go from D to A, then $t+2$ go from A to B, $t-2$ from B to C and $t-1$ from C to D. With $t=0$ two carts would have to go the wrong way down a one-way street. At least 2 carts an hour must go from D to A. **3.** Hydrogen gives $2x_1=2x_3$, and oxygen gives $2x_2=x_3$. These are two equations for three unknowns, so there must be an answer that is not nought. The smallest one is $x_1=2$, $x_2=1$, $x_3=2$.
+::: {.answers}
+**Answers.** 1. $80-35=45$ cars per hour, if nobody parks in the crossing. 2. From $60-t=70$ it follows that $t=-10$. So $x=30$, and in the pipe $z$ there are $10$ pails per minute, from $C$ to $B$. 3. There are $5-4+1=2$ free flows. You need two meters, and they must not sit where the second one only repeats what the first one says.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real valve has no dial on which one sets the buckets. It only makes the pipe narrower, and then the water decides for itself how it divides. For this it follows a second law, which speaks of pressure, friction and height, and this law picks one answer out of the endlessly many. If the old pipe is much narrower than the long one, the water runs from C to B all by itself, without anybody asking the arrow. Real water networks also have thousands of pipes, and they leak. An engineer therefore does not believe that what comes in goes out. They measure both, and the difference tells them how much is lost.
-
-## On the landing
-
-They sat by the small fountain. It ran, evenly and softly, forty buckets a minute, as if there had never been anything wrong with it. That evening everything in the town ran, and only the stamp was dry.
-
-::: verse
-| What comes to a corner must leave it once more,
-| By the alley, the street or the crack in the floor.
-| But a stream that keeps running around in a ring
-| Goes past every corner, and none sees a thing.
-:::
-
-"Perhaps we've made a mistake somewhere," said Alice.
-
-"In twenty tickets?" said Oliver. He washed his hands again, although they were clean. "We'll do it once more. Twenty goods aren't so many. I've run round this town twice today."
-
-"Yes," said Alice. "And then you were where you had started."
-
-The professor said nothing. He was looking up to the village, where a light still burned in the shop, and one could see through the window how Edmund put the cushion back on the chair.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The laws of a student**
-
-Gustav Kirchhoff was born in Königsberg in 1824. From 1843 to 1846 he went to the seminar for mathematics and physics that Franz Neumann and Carl Jacobi had founded there. While he was still studying, in 1845, he announced two laws for electric circuits. The first law says that the currents into a corner add up to the currents out of it. The second one is about the voltages round a ring. Together they turn a circuit with many rings into a system of equations. Later he and Robert Bunsen discovered two new elements, caesium and rubidium.
+**A student and the currents.** Gustav Robert Kirchhoff announced his two laws in 1845, while he was still a student in Königsberg. The first one says that the currents into a node are together as large as the currents out of it. The second one is about closed loops. The driving forces in a loop equal the sum of the voltages that are used up in it. With these laws, the calculation of the currents becomes the solving of algebraic equations.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Gustav Robert Kirchhoff", MacTutor.*
-:::
 
-::: card
-**In their own words · Wrong, and then better**
+**Seven bridges.** Another network in the same city came into mathematics a century earlier. Königsberg had seven bridges. Can one cross each of them exactly once in a single walk? In 1736, Leonhard Euler published a paper which shows that it is impossible. In this question the distances do not matter. What matters is how many bridges meet at each place. Our equations for the squares are of the same kind: they do not ask how long a pipe is.
 
-In November 1936 Hardy Cross, a professor of structural engineering at the University of Illinois, published a method for the water in a network of pipes. One first guesses the flows so that each corner is right. Then one goes from ring to ring and corrects the water that runs round it, again and again, until the pressure is right as well. He called these "methods of successive corrections". And he wrote: "Perhaps the greatest value of the methods is in training and assisting the judgment."
-
-*Source: H. Cross, "Analysis of Flow in Networks of Conduits or Conductors", University of Illinois Engineering Experiment Station, Bulletin 286, 1936.*
-:::
-
-::: links
-**Next tale:** 2.7, *The Contest of the Two Calculators*, with twenty unknowns and four hours.
-
-**Look back:** 2.5, *The Secret of Nought*. The water that goes round the ring is an exchange that no corner notices.
-
-**A postcard from the station D3** (Graph Theory): *"Dear Oliver, twelve roads join our nine villages, and on each road sat a man who counted carts. By your rule four are enough. The other eight have opened an inn. Edmund & Sons, Signpost Branch."*
-
-**A postcard from the station N11** (Elliptic Equations): *"Dear Alice, you knew the edge and still not the middle. In our pond the edge is enough, for here no water runs in rings. It's very quiet. Edmund & Sons, Lily Pond Branch."*
-
-**In the Math3 Handbook:** A1, section 2.6, figure `fig:traffic-network` and pitfall `pit:sign-convention`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "A history of Topology", MacTutor.*
