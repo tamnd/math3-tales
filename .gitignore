@@ -1,0 +1,13 @@
+# Output of the builder
+build/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Editor and system files
+.DS_Store
+*.swp
+*~

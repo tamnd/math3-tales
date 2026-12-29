@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.otf binary
+handbook/sections.tsv linguist-generated=true
+content/**/figs/*.svg linguist-generated=true
