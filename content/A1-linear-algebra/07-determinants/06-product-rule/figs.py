@@ -1,96 +1,234 @@
-"""The pictures of A1 7.6. The board is the square of the book, and the gates are A = (2 0; 0 3) and B = (1 1; 0 2) as in sums.py."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, arrow, line, person, save, text
+"""The eight pictures of A1 7.6, drawn from the turf and the two gates."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import AB, BA, A, B, times
 
-BRASS, STONE, WATER = '#c9a13b', '#cfc8ba', '#9cc3d1'
-GWEN = ('nell', dict(coat='#5b6b8c', hair='#3a2a22'))
-CLERK = ('abel', dict(coat='#4a4458', hair='#d8d2c4'))
-A, B, ONE, FLAT = ((2, 0), (0, 3)), ((1, 1), (0, 2)), ((1, 0), (0, 1)), ((1, 1), (1, 1))
-
-
-def poly(points, fill, stroke=INK, w=1.6, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in points)}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
-
-
-def plate(x, y, s, size=17, w=40):
-    """A small brass plate with a number, held by two screws."""
-    return f'<rect x="{x-w/2:.1f}" y="{y-13:.1f}" width="{w}" height="26" rx="4" fill="{BRASS}" stroke="{INK}"/><circle cx="{x-w/2+5:.1f}" cy="{y:.1f}" r="1.6" fill="#7a5e1c"/><circle cx="{x+w/2-5:.1f}" cy="{y:.1f}" r="1.6" fill="#7a5e1c"/>'+text(x, y+6, s, size, INK)
-
-
-def candle(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><ellipse cx="0" cy="-34" rx="26" ry="26" fill="#ffe9a8" opacity=".55"/><rect x="-4" y="-22" width="8" height="22" fill="{PAPER}" stroke="{INK}"/><path d="M0 -40 C7 -32 5 -24 0 -23 C-5 -24 -7 -32 0 -40 Z" fill="{GOLD}"/><path d="M-12 0 h24 l-3 5 h-18 Z" fill="{BRASS}" stroke="{INK}"/></g>'
-
-
-def mul(p, q):
-    return tuple(tuple(sum(p[i][t]*q[t][j] for t in (0, 1)) for j in (0, 1)) for i in (0, 1))
-
-
-def board(ox, oy, k, m, w=2.2, back=WATER, bird='#fffdf7'):
-    """The painted square of the book after the table m. The corner stone lies at (ox, oy)."""
-    q = [(ox+k*(m[0][0]*x+m[0][1]*y), oy-k*(m[1][0]*x+m[1][1]*y)) for x, y in ((0, 0), (1, 0), (1, 1), (0, 1))]
-    goose = (f'<path d="M.40 .30 V.12 H.36 V.08 H.48 V.12 H.44 V.30 Z M.54 .30 V.12 H.50 V.08 H.62 V.12 H.58 V.30 Z" fill="#d9843b"/><ellipse cx=".45" cy=".4" rx=".28" ry=".17" fill="{bird}"/>'
-             f'<path d="M.24 .5 L.06 .62 L.2 .34 Z M.56 .4 L.61 .8 L.75 .8 L.73 .4 Z" fill="{bird}"/><circle cx=".68" cy=".8" r=".09" fill="{bird}"/><path d="M.75 .85 L.93 .78 L.75 .74 Z" fill="#d9843b"/><circle cx=".7" cy=".82" r=".018" fill="{INK}"/>')
-    t = ' '.join(f'{v:.3f}' for v in (k*m[0][0], -k*m[1][0], k*m[0][1], -k*m[1][1], ox, oy))
-    return poly(q, back, INK, w)+f'<g transform="matrix({t})">{goose}</g>'
+GRASS, GREEN, RED, EARTH = '#7fa65a', '#4f8a3c', '#b8442f', '#a9825a'
+UNIT = [[1, 0], [0, 1]]
+TEXT = {
+    'en': dict(tray='1 square metre', place='a place for 8', area='area', first='first', second='then', out='out', home='home', start='from above', once='one mirror', twice='two mirrors', grass='the grass', roots='the roots',
+               hall='the hall: 32 m by 32 m', times='doublings', times2='area', m='m²', sheet='on the sheet', space='in space', lost='The thickness is lost.', same='Nothing is lost.', side1='first side', side2='second side',
+               road=[('One gate', 'has one number'), ('Two gates', 'multiply the numbers'), ('Other order', 'same area, new shape'), ('Way home', 'one over the number'), ('Zero', 'no way home')],
+               titles=['Oliver with a square of turf on a tray, two gates with the numbers 6 and 2, and a place for eight squares',
+                       'A square of area 1, a rectangle of six squares, and a leaning field of six pieces with area 2, together 12',
+                       'Two parallelograms with area 12: sides (2, 0) and (3, 6), and sides (2, 0) and (2, 6)', 'The square goes out through a gate with 6 and becomes a rectangle, and it comes home through a gate with 1/6',
+                       'The turf from above, after one mirror with the roots up, and after a second mirror with the grass up and a quarter turn', 'Rectangles that double ten times inside the square of the hall, up to 1,024 square metres',
+                       'Drawing, space, drawing gives the number 1. Block, sheet, flat block gives the number 0', 'Five steps: one gate, two gates, other order, way home, zero']),
+    'vi': dict(tray='1 mét vuông', place='khoảnh đất 8 ô', area='diện tích', first='qua', second='rồi qua', out='đi ra', home='trở về', start='nhìn từ trên', once='một tấm gương', twice='hai tấm gương', grass='mặt cỏ', roots='mặt rễ',
+               hall='sảnh: 32 m × 32 m', times='số lần', times2='diện tích', m='m²', sheet='trên giấy', space='trong không gian', lost='Mất bề dày.', same='Không mất gì.', side1='cạnh thứ nhất', side2='cạnh thứ hai',
+               road=[('Một cánh cổng', 'có một con số'), ('Hai cánh cổng', 'nhân hai con số'), ('Đổi thứ tự', 'hình khác, đất bằng'), ('Đường về', 'một chia cho số ấy'), ('Số không', 'không có đường về')],
+               titles=['Oliver bê khay có tấm cỏ vuông, hai cánh cổng đề số 6 và số 2, và khoảnh đất cho tám ô',
+                       'Ô vuông diện tích 1, hình chữ nhật sáu ô, và mảnh nghiêng gồm sáu miếng diện tích 2, tất cả là 12',
+                       'Hai hình bình hành diện tích 12: cạnh (2, 0) và (3, 6), cạnh (2, 0) và (2, 6)', 'Ô vuông đi ra qua cổng số 6 thành hình chữ nhật, rồi trở về qua cổng số 1/6',
+                       'Tấm cỏ nhìn từ trên, sau một tấm gương thì rễ ngửa lên, sau tấm gương thứ hai thì cỏ lại ngửa lên và quay một phần tư vòng', 'Các hình chữ nhật gấp đôi mười lần trong hình vuông của sảnh, đến 1.024 mét vuông',
+                       'Hình vẽ, không gian, hình vẽ cho số 1. Khối đất, tờ giấy, khối bẹp cho số 0', 'Năm bước: một cánh cổng, hai cánh cổng, đổi thứ tự, đường về, số không']),
+}
 
 
-def seams(ox, oy, k, m, nx, ny, c=INK):
-    """The lines that cut the board into nx times ny pieces, after the table m."""
-    f = lambda x, y: (ox+k*(m[0][0]*x+m[0][1]*y), oy-k*(m[1][0]*x+m[1][1]*y))
-    return ''.join(line(*f(i/nx, 0), *f(i/nx, 1), c, 1.6, 'stroke-dasharray="5 4"') for i in range(1, nx))+''.join(line(*f(0, j/ny), *f(1, j/ny), c, 1.6, 'stroke-dasharray="5 4"') for j in range(1, ny))
+def go(m, p):
+    return tuple(sum(a * b for a, b in zip(r, p, strict=True)) for r in m)
 
 
-def gate(x, y, s, number=None):
-    """A wooden gate with its brass plate; y is the ground."""
-    g = f'<path d="M{x-38*s} {y} V{y-92*s} a{38*s} {30*s} 0 0 1 {76*s} 0 V{y} h{-10*s} V{y-90*s} a{28*s} {22*s} 0 0 0 {-56*s} 0 V{y} Z" fill="#8a5a34" stroke="{INK}" stroke-width="{1.6*s:.1f}"/>'
-    return g+(plate(x, y-140*s, number, 17*s, 40*s) if number is not None else '')
+def grid(x0, y0, k):
+    return lambda x, y: (x0 + k * x, y0 - k * y)
 
 
-# ---- 1: the cellar with the ten springs
-b = ['<rect width="760" height="380" fill="#57505f"/><rect y="300" width="760" height="80" fill="#3d3745"/>']
-b += [f'<path d="M{x} 300 V120 a{58} {70} 0 0 1 116 0 V300 Z" fill="#6b6373"/>' for x in range(20, 700, 122)]
-b += ['<circle cx="196" cy="214" r="118" fill="#f6dc92" opacity=".22"/>']
-for i, n in enumerate((1, 1, 2, 1, -1, 1, 1, '½', 3, 1)):
-    b.append(gate(352+i*42, 318-i*3, .52-.008*i, n))
-b += [board(24, 326, 74, ONE), person(CLERK, 238, 326, 1.05, 1, 24), candle(284, 262, 1.0), person('alice', 302, 352, .86, 1, 24), person('oliver', 134, 336, .92, 1, -20), person(GWEN, 184, 342, .95, 1, 10)]
-save('1-cellar.svg', 760, 380, b, 'A long cellar with ten wooden gates in a row, each with a brass number above it, the clerk with a candle, the children, Gwen, and a square board with a painted goose')
+def turf(s, at, m, cells=(1, 1), arrows=True, fill=GRASS):
+    """The image under m of the field with the given cells, each cell drawn."""
+    for i in range(cells[0]):
+        for j in range(cells[1]):
+            s.poly([at(*go(m, p)) for p in ((i, j), (i + 1, j), (i + 1, j + 1), (i, j + 1))], fill, INK, 1.3, .5)
+    if arrows:
+        for p, colour in (((cells[0], 0), BLUE), ((0, cells[1]), ORANGE)):
+            s.arrow(*at(0, 0), *at(*go(m, p)), colour, 4, head=11)
 
-# ---- 2: one square, six squares, twelve
-b = [f'<rect width="760" height="400" fill="{PAPER}"/>']
-k = 56
-b += [board(26, 372, k, ONE), plate(26+k/2, 296, 1, 20, 46), arrow(98, 344, 164, 344, SOFT, 4, 12), plate(131, 314, 6, 18, 42)]
-b += [board(196, 372, k, A), seams(196, 372, k, A, 2, 3), plate(196+k, 180, 6, 20, 46), arrow(330, 344, 396, 344, SOFT, 4, 12), plate(363, 314, 2, 18, 42)]
-b += [board(430, 372, k, mul(B, A)), seams(430, 372, k, mul(B, A), 2, 3), plate(430+2.5*k+62, 344, 12, 20, 52)]
-for x0, m in ((196, A), (430, mul(B, A))):
-    f = lambda x, y, x0=x0, m=m: (x0+k*(m[0][0]*x+m[0][1]*y), 372-k*(m[1][0]*x+m[1][1]*y))
-    b.append(poly([f(0, 0), f(.5, 0), f(.5, 1/3), f(0, 1/3)], '#f3cf6b', RED, 3, 'fill-opacity=".55"'))
-save('2-twelve.svg', 760, 400, b, 'The goose board as one square, then two wide and three high in six squares, then leaning and twice as high in six leaning pieces; one of the six pieces is marked, and it has become two squares big')
 
-# ---- 3: the two gates in both orders
-b = [f'<rect width="760" height="340" fill="{PAPER}"/>', line(380, 20, 380, 320, SOFT, 2)]
-k = 44
-for x0, m, p, q in ((150, mul(B, A), 6, 2), (530, mul(A, B), 2, 6)):
-    b += [board(x0, 310, k, m), gate(x0-104, 310, .66, p), gate(x0-46, 310, .66, q), plate(x0+190 if x0 > 400 else x0+186, 290, 12, 20, 52)]
-save('3-orders.svg', 760, 340, b, 'On the left the goose after the gates six and two, on the right after the gates two and six; the two leaning boards have different shapes, and both have the number twelve')
+def gate(s, x, y, number, name, w=64, h=120):
+    s.path(f'M{x} {y} v-{h - w / 2} a{w / 2} {w / 2} 0 0 1 {w} 0 v{h - w / 2}', 'none', INK, 5)
+    s.text(x + w / 2, y - h - 10, number, bold=True, size=22)
+    if name:
+        s.text(x + w / 2, y - h / 2 + 8, name, GREY, bold=True, size=20)
 
-# ---- 4: the gate with the chain
-b = ['<rect width="760" height="300" fill="#efe5d0"/>']
-k = 84
-b += [board(60, 250, k, ONE), arrow(168, 210, 236, 210, SOFT, 4, 12), gate(310, 262, 1.15, 0)]
-b += [f'<g fill="none" stroke="#6d6a66" stroke-width="4">{"".join(f"<ellipse cx={chr(34)}{276+i*11.5:.1f}{chr(34)} cy={chr(34)}{196+(3-abs(i-3))*5}{chr(34)} rx={chr(34)}7{chr(34)} ry={chr(34)}4.5{chr(34)}/>" for i in range(7))}</g>']
-b += [arrow(384, 210, 452, 210, SOFT, 4, 12), line(500, 250, 500+2*k, 250-2*k, INK, 6), line(503, 247, 497+2*k, 253-2*k, WATER, 3)]
-c = (500+k, 250-k)
-b += [f'<circle cx="{c[0]}" cy="{c[1]}" r="8" fill="{RED}"/>', plate(690, 236, 0, 20, 46), f'<circle cx="{60+k}" cy="250" r="7" fill="{RED}"/><circle cx="60" cy="{250-k}" r="7" fill="{RED}"/>']
-save('4-flat.svg', 760, 300, b, 'The goose board goes through a gate with a chain and the number nought and comes out as a thin slanting stroke; two red corners of the board have become one single red point')
 
-# ---- 5: folding
-b = [f'<rect width="760" height="260" fill="{PAPER}"/>']
-b += [f'<rect x="30" y="40" width="240" height="180" fill="#fffdf7" stroke="{INK}" stroke-width="2"/>', line(150, 40, 150, 220, BLUE, 2.4, 'stroke-dasharray="8 6"'), arrow(290, 130, 340, 130, SOFT, 4, 12)]
-b += [f'<rect x="{360+3*i}" y="{40-3*i}" width="120" height="180" fill="#fffdf7" stroke="{INK}" stroke-width="2"/>' for i in (1, 0)]
-b += [line(360, 100, 480, 100, RED, 2.4, 'stroke-dasharray="8 6"'), line(360, 160, 480, 160, RED, 2.4, 'stroke-dasharray="8 6"'), arrow(500, 130, 550, 130, SOFT, 4, 12)]
-b += [f'<rect x="{580+3*i}" y="{112-3*i}" width="120" height="60" fill="{"#fbf3df" if i % 2 else "#fffdf7"}" stroke="{INK}" stroke-width="1.6"/>' for i in range(5, -1, -1)]
-b += [text(424, 244, 2, 20), text(640, 244, '2 · 3', 20), text(150, 244, 1, 20)]
-save('5-fold.svg', 760, 260, b, 'A sheet of paper, the same sheet folded in two, and then folded in three; the packet at the end has six layers')
+def start(t, num):
+    s = Sheet(700, 250)
+    s.line(20, 210, 680, 210, GREY, 1.5)
+    s.add(kit.person('oliver', 70, 205, 1, 1))
+    s.poly([(112, 130), (172, 130), (190, 112), (130, 112)], GRASS, INK, 1.5, .8)
+    s.rect(112, 130, 60, 8, EARTH, INK, 1.5)
+    s.line(100, 141, 186, 141, INK, 4)
+    s.text(152, 98, t['tray'], size=15)
+    gate(s, 235, 210, '6', 'A')
+    gate(s, 345, 210, '2', 'B')
+    for i in range(4):
+        for j in range(2):
+            s.rect(455 + 40 * i, 118 + 40 * j, 40, 40, EARTH, INK, 1.2, opacity=.35)
+    s.text(535, 104, t['place'], size=16)
+    s.text(655, 170, '?', bold=True, size=40, colour=RED)
+    s.text(350, 238, '6 + 2 = 8 ?', bold=True, size=18)
+    return s
 
-# ---- the still picture of the play
-b = ['<rect width="460" height="280" rx="12" fill="#e9dfc9"/>', board(30, 230, 46, ONE), gate(130, 236, .9, 6), gate(214, 236, .9, 2), board(282, 236, 32, mul(B, A)), plate(420, 200, '?', 18, 40)]
-save('play-still.svg', 460, 280, b, 'The goose board in front of two gates with the numbers six and two, and the large leaning board behind them with a question mark')
+
+def twice(t, num):
+    s = Sheet(700, 330)
+    k, y = 40, 276
+    turf(s, grid(40, y, k), UNIT)
+    turf(s, grid(230, y, k), A, (1, 1), False)
+    turf(s, grid(230, y, k), UNIT, (2, 3))
+    turf(s, grid(460, y, k), B, (2, 3))
+    at = grid(460, y, k)
+    s.poly([at(*go(B, p)) for p in ((0, 0), (1, 0), (1, 1), (0, 1))], ORANGE, INK, 1.3, .35)
+    s.rect(230, y - k, k, k, ORANGE, INK, 1.3, opacity=.35)
+    for p, colour in (((2, 0), BLUE), ((0, 3), ORANGE)):
+        s.arrow(*at(0, 0), *at(*go(B, p)), colour, 4, head=11)
+        s.arrow(230, y, 230 + k * p[0], y - k * p[1], colour, 4, head=11)
+    for x1, x2, word in ((108, 200, 'A'), (332, 430, 'B')):
+        s.arrow(x1, 210, x2, 210, INK, 2.5, head=11)
+        s.text((x1 + x2) / 2, 198, word, bold=True, size=20)
+        s.text((x1 + x2) / 2, 234, '× 6' if word == 'A' else '× 2', size=17)
+    for x, v in ((60, '1'), (270, '6'), (520, '12')):
+        s.text(x, 312, f"{t['area']} {v}", bold=True, size=17)
+    s.text(605, 180, '6 × 2 = 12', at='start', size=17, bold=True)
+    s.rect(605, 204, 18, 18, ORANGE, INK, 1.3, opacity=.4)
+    s.text(630, 219, '1 → 2', at='start', size=16)
+    return s
+
+
+def order(t, num):
+    s, k, y = Sheet(700, 320), 40, 270
+    for x, m, names in ((60, BA, 'AB'), (400, AB, 'BA')):
+        turf(s, grid(x, y, k), m)
+        a, b = m[0][1], m[1][1]
+        s.text(x + k * (a + 1) - 40, 306, f"{t['area']} 12", bold=True, size=17)
+        s.text(x + 2 * k + 14, y + 4, '(2, 0)', BLUE, at='start', size=16)
+        s.text(x + k * a - 12, y - k * b + 8, f'({a}, {b})', ORANGE, at='end', size=16)
+        for n, (name, word) in enumerate(zip(names, (t['first'], t['second']), strict=True)):
+            s.text(x + k * (a + 2) + 18, y - 110 + 26 * n, f'{word} {name}', at='start', size=17)
+    return s
+
+
+def home(t, num):
+    s, k, y = Sheet(700, 250), 44, 200
+    turf(s, grid(120, y, k), UNIT)
+    turf(s, grid(500, y, k), UNIT, (2, 3), False)
+    turf(s, grid(500, y, k), A, (1, 1))
+    s.text(142, 232, f"{t['area']} 1", bold=True, size=17)
+    s.text(544, 232, f"{t['area']} 6", bold=True, size=17)
+    s.arrow(200, 90, 470, 90, INK, 3, head=12)
+    s.arrow(470, 160, 200, 160, INK, 3, head=12)
+    s.text(335, 78, f"{t['out']}: A, × 6", size=18)
+    s.text(335, 148, f"{t['home']}: A⁻¹, × 1/6", size=18)
+    s.text(335, 204, '6 × 1/6 = 1', bold=True, size=18)
+    return s
+
+
+def mirrors(t, num):
+    s = Sheet(700, 270)
+    first, second = [[-1, 0], [0, 1]], [[0, 1], [1, 0]]
+    k = 92
+    for x, y, m, up, word in ((40, 170, UNIT, True, 'start'), (350, 170, first, False, 'once'), (500, 78, times(second, first), True, 'twice')):
+        at = grid(x, y, k)
+        s.poly([at(*go(m, p)) for p in ((0, 0), (1, 0), (1, 1), (0, 1))], GRASS if up else EARTH, INK, 1.5, .5)
+        for px, py in ((.3, .62), (.68, .78), (.72, .3)):
+            cx, cy = at(*go(m, (px, py)))
+            if up:
+                s.path(f'M{cx - 5} {cy} q1 -8 -3 -13 M{cx} {cy} v-15 M{cx + 5} {cy} q-1 -8 3 -13', 'none', GREEN, 2)
+            else:
+                s.path(f'M{cx} {cy - 12} q6 6 0 12 q-6 6 0 12 M{cx} {cy} l8 6 M{cx} {cy + 2} l-8 5', 'none', '#6d4c2f', 2)
+        for p, colour in (((1, 0), BLUE), ((0, 1), ORANGE)):
+            s.arrow(*at(0, 0), *at(*go(m, p)), colour, 4.5, head=12)
+        cx = at(*go(m, (.5, .5)))[0]
+        s.text(cx, 206, t[word], bold=True, size=16)
+        s.text(cx, 230, t['grass'] if up else t['roots'], size=16)
+        s.text(cx, 256, {'start': '1', 'once': '−1', 'twice': '(−1) × (−1) = 1'}[word], bold=True, size=18)
+    s.line(196, 70, 196, 176, INK, 2, '7 5')
+    s.arrow(164, 122, 230, 122, INK, 2.5, head=10)
+    s.line(385, 166, 473, 78, INK, 2, '7 5')
+    s.arrow(392, 122, 466, 122, INK, 2.5, head=10)
+    for y, colour, word in ((34, BLUE, t['side1']), (58, ORANGE, t['side2'])):
+        s.rect(20, y - 8, 16, 5, colour)
+        s.text(44, y, word, at='start', size=15)
+    return s
+
+
+def big(n, num):
+    words = f'{2 ** n:,}'
+    return words.replace(',', '.') if num(2.5) == '2,5' else words
+
+
+def hall(t, num):
+    s, k, x0, y0 = Sheet(700, 370), 10, 40, 345
+    w, h = 1, 1
+    shapes = []
+    for n in range(11):
+        shapes.append((n, w, h))
+        w, h = (2 * w, h) if n % 2 == 0 else (w, 2 * h)
+    for n, w, h in reversed(shapes):
+        s.rect(x0, y0 - h * k, w * k, h * k, '#dfead2' if n % 2 == 0 else '#bcd3a0', INK, 1.2)
+    for n, w, h in shapes[5:]:
+        if n % 2:
+            s.text(x0 + w * k - 12, y0 - h * k + 24, str(2 ** n), at='end', bold=True, size=17)
+        else:
+            s.text(x0 + 12, y0 - h * k + 24, big(n, num), at='start', bold=True, size=17)
+    s.rect(x0, y0 - 320, 320, 320, 'none', INK, 5)
+    s.text(410, 40, t['hall'], at='start', bold=True, size=17)
+    s.text(500, 84, t['times'], GREY, at='end', size=16)
+    s.text(640, 84, t['times2'], GREY, at='end', size=16)
+    s.line(410, 94, 640, 94, GREY, 1)
+    for i, n in enumerate((0, 1, 2, 3, 5, 8, 10)):
+        s.text(500, 120 + 32 * i, str(n), at='end', size=17, bold=n == 10)
+        s.text(640, 120 + 32 * i, f"{big(n, num)} {t['m']}", at='end', size=17, bold=n == 10)
+    return s
+
+
+def block(s, x, y, w, d, h, fill, opacity=.6):
+    dx, dy = d * .7, d * .45
+    s.poly([(x, y), (x + w, y), (x + w + dx, y - dy), (x + dx, y - dy)], fill, INK, 1.4, opacity)
+    if h:
+        s.poly([(x, y), (x + w, y), (x + w, y - h), (x, y - h)], EARTH, INK, 1.4, .6)
+        s.poly([(x + w, y), (x + w + dx, y - dy), (x + w + dx, y - dy - h), (x + w, y - h)], EARTH, INK, 1.4, .8)
+        s.poly([(x, y - h), (x + w, y - h), (x + w + dx, y - dy - h), (x + dx, y - dy - h)], fill, INK, 1.4, opacity)
+
+
+def narrow(t, num):
+    s = Sheet(700, 330)
+
+    def sheet(x, y):
+        s.rect(x, y, 104, 84, '#ffffff', INK, 1.5)
+        s.rect(x + 22, y + 14, 60, 56, GRASS, INK, 1.4, opacity=.45)
+        s.text(x + 52, y + 106, t['sheet'], size=15)
+
+    def solid(x, y, h):
+        block(s, x, y + 78, 70, 50, h, GRASS)
+        s.text(x + 52, y + 106, t['space'], size=15)
+    for y, names, last, word, value in ((14, 'DC', sheet, t['same'], 'det(CD) = 1'), (178, 'CD', None, t['lost'], 'det(DC) = 0')):
+        if last:
+            sheet(20, y)
+            solid(210, y, 0)
+            sheet(400, y)
+        else:
+            solid(20, y, 40)
+            sheet(210, y)
+            solid(400, y, 0)
+        for x, name in ((140, names[0]), (332, names[1])):
+            s.arrow(x, y + 46, x + 52, y + 46, INK, 2.5, head=11)
+            s.text(x + 24, y + 34, name, bold=True, size=19)
+        s.text(530, y + 38, word, at='start', size=16)
+        s.text(530, y + 68, value, at='start', bold=True, size=18)
+    s.line(20, 152, 680, 152, GREY, 1)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (start, twice, order, home, mirrors, hall, narrow, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
