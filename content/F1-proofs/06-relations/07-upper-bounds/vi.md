@@ -12,9 +12,9 @@ title: Bậc thấp nhất trong những bậc cao
 
 Cái then không nhúc nhích.
 
-"Vòng hoa," cô Vernaxa nói, lấy còi chỉ lên phiến đá phía trên hàng song sắt. Trên đó có khắc chữ, nhưng dây thường xuân phủ dày đến mức phải thuộc sẵn mới đọc được.
+"Vòng lá," cô Vernaxa nói, lấy còi chỉ lên phiến đá phía trên hàng song sắt. Trên đó có khắc chữ, nhưng dây thường xuân phủ dày đến mức phải thuộc sẵn mới đọc được.
 
-**VÒNG HOA CAO HƠN MỌI LÁ CỜ, NHƯNG KHÔNG CAO HƠN MỨC CẦN.**
+**VÒNG LÁ CAO HƠN MỌI LÁ CỜ, NHƯNG KHÔNG CAO HƠN MỨC CẦN.**
 
 "Sao phải cao hơn mọi lá cờ ạ?" Oliver hỏi.
 
@@ -28,7 +28,7 @@ Cái then không nhúc nhích.
 
 ## Cho chắc ăn
 
-Vòng hoa kết bằng cành thông và bánh mì tròn. "Ai đi sau tất cả mọi người thì được treo," bà thị trưởng nói. Tức là Quầy Hàng. Nhưng người của Quầy Hàng hai tay đầy bánh cắm que, ai cũng lắc đầu.
+Vòng lá kết bằng cành thông và bánh mì tròn. "Ai đi sau tất cả mọi người thì được treo," bà thị trưởng nói. Tức là Quầy Hàng. Nhưng người của Quầy Hàng hai tay đầy bánh cắm que, ai cũng lắc đầu.
 
 "Vậy thì lấy phường đi cuối, không kể họ," bà thị trưởng nói. "Tức là ..."
 
@@ -36,9 +36,9 @@ Vòng hoa kết bằng cành thông và bánh mì tròn. "Ai đi sau tất cả 
 
 "Bánh Xe," ông trưởng phường Bánh Xe nói. "Sau chúng tôi chẳng còn ai, trừ Quầy Hàng."
 
-Cả hai đều đúng, vì giữa thợ bánh và thợ đóng xe cũng không có mũi tên nào. Bà thị trưởng nhắm mắt một lát. Rồi bà đưa vòng hoa cho người này và cái thang cho người kia.
+Cả hai đều đúng, vì giữa thợ bánh và thợ đóng xe cũng không có mũi tên nào. Bà thị trưởng nhắm mắt một lát. Rồi bà đưa vòng lá cho người này và cái thang cho người kia.
 
-Cạnh cái then có một cửa hẹp dành cho vòng hoa. Đoàn tàu thì không chui lọt. Hai vị trưởng phường vào cửa ấy và bắt đầu lên cầu thang. Trên mỗi bậc có một ngọn đèn, chẳng ngọn nào cháy. Ông trưởng phường Bánh Xe mang theo cái thước gấp, và ngọn cán nào ông cũng đo hai lần.
+Cạnh cái then có một cửa hẹp dành cho vòng lá. Đoàn tàu thì không chui lọt. Hai vị trưởng phường vào cửa ấy và bắt đầu lên cầu thang. Trên mỗi bậc có một ngọn đèn, chẳng ngọn nào cháy. Ông trưởng phường Bánh Xe mang theo cái thước gấp, và ngọn cán nào ông cũng đo hai lần.
 
 | Lá cờ | Ngọn cán cao hơn bậc |
 | --- | --- |
@@ -52,7 +52,7 @@ Cạnh cái then có một cửa hẹp dành cho vòng hoa. Đoàn tàu thì kh�
 
 "Bậc sáu mươi," ông trưởng phường Bánh Xe nói. "Cho chắc ăn."
 
-Bà treo vòng hoa ở bậc sáu mươi. Cao ra phết. Dưới quảng trường, 240 người ngửa cổ đến rơi cả mũ, và cô Vernaxa thổi còi. Có tiếng cổ ai kêu rắc. Cái then không nhúc nhích.
+Bà treo vòng lá ở bậc sáu mươi. Cao ra phết. Dưới quảng trường, 240 người ngửa cổ đến rơi cả mũ, và cô Vernaxa thổi còi. Có tiếng cổ ai kêu rắc. Cái then không nhúc nhích.
 
 "Sáu mươi cao hơn mọi lá cờ," ông trưởng phường Bánh Xe nói, có phần tự ái. "Tôi đo rồi."
 
@@ -72,17 +72,17 @@ Cậu nhìn đầu kia. Ở đó thì hết thật. Trong tất cả những b�
 
 "Bốn mốt," Oliver nói. "Nó chẳng phải bậc cao nhất của cái gì cả. Nó là bậc thấp nhất trong những bậc cao."
 
-Thế là bà trưởng phường Lò Bánh ôm vòng hoa đi xuống mười chín bậc, và treo nó ở bậc bốn mốt. Ai cũng nhìn vòng hoa, chẳng ai nhìn cái bậc.
+Thế là bà trưởng phường Lò Bánh ôm vòng lá đi xuống mười chín bậc, và treo nó ở bậc bốn mốt. Ai cũng nhìn vòng lá, chẳng ai nhìn cái bậc.
 
-![Hình 1. Năm cán cờ trên cầu thang, và vòng hoa nằm ngay trên cán cao nhất. Cán của Lò Bánh là cái nhìn xuyên qua được.](figs/1-stairs.svg)
+![Hình 1. Năm cán cờ trên cầu thang, và vòng lá nằm ngay trên cán cao nhất. Cán của Lò Bánh là cái nhìn xuyên qua được.](figs/1-stairs.svg)
 
 ## Một nửa chỗ còn lại
 
 "Đặt tay lên then," cô Vernaxa nói. Cô đã ngậm còi vào miệng thì có người bật cười.
 
-Euclid đang ngồi dưới chân cầu thang, trên gờ đá rộng chạy dọc theo các bậc. Nó nhìn vòng hoa. Từ vòng hoa buông xuống hai đầu dải ruy băng, đang phất phơ trong gió.
+Euclid đang ngồi dưới chân cầu thang, trên gờ đá rộng chạy dọc theo các bậc. Nó nhìn vòng lá. Từ vòng lá buông xuống hai đầu dải ruy băng, đang phất phơ trong gió.
 
-Nó làm đúng như mèo vẫn làm. Nó rón rén chạy lên, sát mặt đá, rồi ở đúng chính giữa mặt đất và vòng hoa thì ngồi xuống liếm chân, như thể xưa nay vẫn ngồi đấy. Rồi nó rón rén đi tiếp, một nửa chỗ còn lại, lại ngồi xuống, lại liếm chân.
+Nó làm đúng như mèo vẫn làm. Nó rón rén chạy lên, sát mặt đá, rồi ở đúng chính giữa mặt đất và vòng lá thì ngồi xuống liếm chân, như thể xưa nay vẫn ngồi đấy. Rồi nó rón rén đi tiếp, một nửa chỗ còn lại, lại ngồi xuống, lại liếm chân.
 
 "Hai mươi rưỡi," thầy ký tay dài nói. Cái gì thầy cũng ghi. "Ba mươi và ba phần tư. Ba mươi lăm và bảy phần tám."
 
@@ -92,17 +92,17 @@ Nó làm đúng như mèo vẫn làm. Nó rón rén chạy lên, sát mặt đá
 
 Nó không thôi. Nó vượt qua ngọn cờ Lò Rèn, rồi ngọn cờ Quầy Hàng. Lần nào nó cũng đi một nửa chỗ còn lại, và lần nào cũng vẫn còn lại một chỗ. Đến lần ngồi thứ bảy thì nó đã ở trên mọi lá cờ.
 
-"Phải treo cao lên nữa!" ông trưởng phường Bánh Xe kêu. "Nó đang lên, mà nó cứ lên mãi. Chỗ nào rồi cũng có chỗ cao hơn! Loáng cái là nó ở trên vòng hoa, và mọi người sẽ nhìn *con mèo* hết!"
+"Phải treo cao lên nữa!" ông trưởng phường Bánh Xe kêu. "Nó đang lên, mà nó cứ lên mãi. Chỗ nào rồi cũng có chỗ cao hơn! Loáng cái là nó ở trên vòng lá, và mọi người sẽ nhìn *con mèo* hết!"
 
 "Cao lên bao nhiêu?" bà trưởng phường Lò Bánh hỏi, vì người phải vác là bà.
 
 "Ai mà biết được? Nó có bao giờ xong đâu! Sáu mươi. Cho chắc ăn."
 
-Bạn thấy sao? Con mèo cứ đi mãi, và chỗ ngồi nào cũng cao hơn chỗ trước. Nó có lên quá bậc bốn mốt không? Còn nếu không, liệu có thể treo vòng hoa thấp hơn bốn mốt một chút, mà nó vẫn không vượt qua được không?
+Bạn thấy sao? Con mèo cứ đi mãi, và chỗ ngồi nào cũng cao hơn chỗ trước. Nó có lên quá bậc bốn mốt không? Còn nếu không, liệu có thể treo vòng lá thấp hơn bốn mốt một chút, mà nó vẫn không vượt qua được không?
 
 ![Hình 2. Những chỗ Euclid ngồi. Bên trái là cả cầu thang, bên phải là hai bậc cuối, phóng to lên nhiều.](figs/2-halves.svg)
 
-"Nó lên cao mãi," Oliver nói chậm rãi. "Nhưng lần nào nó cũng chỉ đi *một nửa*. Lúc nó ngồi xuống, trước mặt nó còn đúng bằng quãng nó vừa đi. Vậy là nó chẳng bao giờ tới vòng hoa. Mà ở trên vòng hoa thì lại càng không."
+"Nó lên cao mãi," Oliver nói chậm rãi. "Nhưng lần nào nó cũng chỉ đi *một nửa*. Lúc nó ngồi xuống, trước mặt nó còn đúng bằng quãng nó vừa đi. Vậy là nó chẳng bao giờ tới vòng lá. Mà ở trên vòng lá thì lại càng không."
 
 "Đi đến tận Giáng sinh cũng không à?" ông trưởng phường Bánh Xe hỏi.
 
@@ -112,7 +112,7 @@ Bạn thấy sao? Con mèo cứ đi mãi, và chỗ ngồi nào cũng cao hơn c
 
 Họ nhìn con mèo. Nó vừa ngồi xuống lần thứ chín.
 
-"Không được ạ," Alice nói. "Chỗ ấy nó qua mất rồi." Cô giơ hai bàn tay lên, sát vào nhau. "Bác cứ nói bác muốn thấp hơn bao nhiêu. Một đốt ngón tay nhé? Nó lấy một nửa chỗ còn lại, rồi lại một nửa, đến lúc nào đó chỗ còn lại ngắn hơn một đốt ngón tay. Thế là nó ngồi trên vòng hoa của bác. Bác bớt ít đến đâu cũng vậy thôi. Chỗ *nào* thấp hơn bốn mốt nó cũng vượt qua."
+"Không được ạ," Alice nói. "Chỗ ấy nó qua mất rồi." Cô giơ hai bàn tay lên, sát vào nhau. "Bác cứ nói bác muốn thấp hơn bao nhiêu. Một đốt ngón tay nhé? Nó lấy một nửa chỗ còn lại, rồi lại một nửa, đến lúc nào đó chỗ còn lại ngắn hơn một đốt ngón tay. Thế là nó ngồi trên vòng lá của bác. Bác bớt ít đến đâu cũng vậy thôi. Chỗ *nào* thấp hơn bốn mốt nó cũng vượt qua."
 
 "Nhưng nó không tới được bốn mốt," Oliver nói.
 
@@ -122,9 +122,9 @@ Giáo sư không nói gì. Ông chỉ ghi vài chữ lên cổ tay áo, và ph�
 
 ## Tất cả cùng nâng
 
-Trời đã tối. Bác gác đêm giơ đèn lên, và ánh đèn rọi vào vòng hoa. "Đặt tay lên then," cô Vernaxa nói.
+Trời đã tối. Bác gác đêm giơ đèn lên, và ánh đèn rọi vào vòng lá. "Đặt tay lên then," cô Vernaxa nói.
 
-Đầu bên trái cái then là thợ rèn, đầu bên phải là người của Lò Bánh. Bốn tấm vải cờ treo giữa họ và cầu thang. Đứng bên phải thì đáng lẽ chỉ nhìn thấy toàn vải, nếu không thiếu mất một lá cờ. Thế là ba mươi sáu người nhìn qua khoảng giữa hai cái cán, dưới một thanh ngang có bốn cái vòng, và ngay chính giữa, như trong khung ảnh, là vòng hoa.
+Đầu bên trái cái then là thợ rèn, đầu bên phải là người của Lò Bánh. Bốn tấm vải cờ treo giữa họ và cầu thang. Đứng bên phải thì đáng lẽ chỉ nhìn thấy toàn vải, nếu không thiếu mất một lá cờ. Thế là ba mươi sáu người nhìn qua khoảng giữa hai cái cán, dưới một thanh ngang có bốn cái vòng, và ngay chính giữa, như trong khung ảnh, là vòng lá.
 
 "Lá cờ ấy cũng không đến nỗi nào," bà trưởng phường Lò Bánh nói.
 
@@ -134,7 +134,7 @@ Tiếng còi vang lên.
 
 Không ai hò hét. Chỉ nghe 240 người cùng hít vào. Rồi có tiếng như ai mở một cái tủ rất cũ, gỉ sắt rơi lên 478 chiếc giày và hai bàn chân trần, và cái then nhấc lên. Nó lên đến đầu gối. Nó lên đến thắt lưng, rồi đến cằm những người thấp nhất, rồi rơi vào hai cái móc vẫn chờ nó ở hai bên, chẳng ai biết từ bao giờ.
 
-Tiếng động to đến nỗi Euclid quên cả một nửa. Nó nhảy. Nó phóng một cái qua vòng hoa, lên cầu thang, và mất hút trong bóng tối.
+Tiếng động to đến nỗi Euclid quên cả một nửa. Nó nhảy. Nó phóng một cái qua vòng lá, lên cầu thang, và mất hút trong bóng tối.
 
 "Cái ấy thì hơn một nửa rồi," Oliver nói.
 
@@ -155,16 +155,16 @@ Ta được phép tìm ở đâu cũng là chuyện quan trọng. Trong mọi đ
 
 Không thể có hai cận trên nhỏ nhất. Cái này sẽ $\preceq$ cái kia và ngược lại, và câu hỏi thứ hai ở cửa sau bảo rằng chúng là một.
 
-Nếu thứ tự không toàn phần thì cần thêm một từ nữa. Trong $\{2,3,4,6\}$ với quan hệ chia hết, không có gì ở trên 4 và cũng không có gì ở trên 6. Cả hai đều **tối đại**. Nhưng không số nào ở trên số kia, nên không có phần tử lớn nhất. Đó là hai vị trưởng phường với một vòng hoa. Trong các số nguyên dương, cận trên nhỏ nhất của 4 và 6 là 12, bội chung nhỏ nhất. Với hai tập hợp thì đó là $S\cup T$.
+Nếu thứ tự không toàn phần thì cần thêm một từ nữa. Trong $\{2,3,4,6\}$ với quan hệ chia hết, không có gì ở trên 4 và cũng không có gì ở trên 6. Cả hai đều **tối đại**. Nhưng không số nào ở trên số kia, nên không có phần tử lớn nhất. Đó là hai vị trưởng phường với một vòng lá. Trong các số nguyên dương, cận trên nhỏ nhất của 4 và 6 là 12, bội chung nhỏ nhất. Với hai tập hợp thì đó là $S\cup T$.
 
-![Hình 4. Các ước của 60. Vòng hoa treo ở số thấp nhất nằm trên cả 4 và 6.](figs/4-sixty.svg)
+![Hình 4. Các ước của 60. Vòng lá treo ở số thấp nhất nằm trên cả 4 và 6.](figs/4-sixty.svg)
 
 Cận trên nhỏ nhất cũng có khi không có. Hãy lấy mọi phân số có bình phương nhỏ hơn 2. Số 2 là một cận trên, 1,5 và 1,42 cũng thế. Nhưng phân số nào đủ cao thì cũng có một phân số thấp hơn mà vẫn đủ cao. Ở chỗ đáng lẽ là số thấp nhất thì có một cái lỗ. Các số thực được dựng lên sao cho không còn cái lỗ nào, và tập sách về giải tích bắt đầu từ đó.
 
 ::: {.play #two-banners}
 ![](figs/play-still.svg)
 
-**Hai lá cờ, một vòng hoa.** Trong mạng các ước của 60 có hai số đang cắm cờ. Hãy treo vòng hoa ở số thấp nhất nằm trên cả hai. Số này ở trên số kia nếu có đường nối đi từ số kia lên nó. Sau đó thử mạng thứ hai, ở đó có chuyện trục trặc. Trên giấy thì bạn tô đỏ mọi số nằm trên số thứ nhất, tô xanh mọi số nằm trên số thứ hai. Ở chỗ có cả hai màu, hãy tìm số thấp nhất.
+**Hai lá cờ, một vòng lá.** Trong mạng các ước của 60 có hai số đang cắm cờ. Hãy treo vòng lá ở số thấp nhất nằm trên cả hai. Số này ở trên số kia nếu có đường nối đi từ số kia lên nó. Sau đó thử mạng thứ hai, ở đó có chuyện trục trặc. Trên giấy thì bạn tô đỏ mọi số nằm trên số thứ nhất, tô xanh mọi số nằm trên số thứ hai. Ở chỗ có cả hai màu, hãy tìm số thấp nhất.
 :::
 
 ## Thử tại nhà: dải giấy dùng mãi không hết
@@ -183,11 +183,11 @@ Hãy cắt một dải giấy dài 32 cm, và kẻ một đoạn thẳng 32 cm l
 
 ## Chỗ câu chuyện nói chưa thật
 
-Chẳng con mèo nào đi một nửa chỗ còn lại đến một trăm lần. Sau lần thứ chín, trước mặt Euclid chỉ còn tám phần trăm của một bậc, ngắn hơn một bàn chân mèo. Mèo thật có kích thước, vòng hoa thật cũng có. Đi mãi không hết là các *chỗ ngồi*, mà chỗ ngồi là số chứ không phải mèo. Với lại, một cái then cần đúng 240 người là một cái then dở. Kỹ sư giỏi sẽ làm nó cho 200 người thôi, cho chắc ăn.
+Chẳng con mèo nào đi một nửa chỗ còn lại đến một trăm lần. Sau lần thứ chín, trước mặt Euclid chỉ còn tám phần trăm của một bậc, ngắn hơn một bàn chân mèo. Mèo thật có kích thước, vòng lá thật cũng có. Đi mãi không hết là các *chỗ ngồi*, mà chỗ ngồi là số chứ không phải mèo. Với lại, một cái then cần đúng 240 người là một cái then dở. Kỹ sư giỏi sẽ làm nó cho 200 người thôi, cho chắc ăn.
 
 ## Trên bến tàu
 
-Họ ăn vòng hoa. Lệ này có từ lâu, chỉ là trước nay chưa bao giờ có dịp. Không, không ăn hết. Cành thông được treo lại ở bậc bốn mốt, cùng dải ruy băng, để sang năm còn tìm ra cái bậc.
+Họ ăn vòng lá. Lệ này có từ lâu, chỉ là trước nay chưa bao giờ có dịp. Không, không ăn hết. Cành thông được treo lại ở bậc bốn mốt, cùng dải ruy băng, để sang năm còn tìm ra cái bậc.
 
 Chín rưỡi tối, bác Gavonn đội mũ lên. "Tôi phải đi đây," bác nói. "Còn mẻ bột." Cả thị trấn đang đứng trên quảng trường, ai cũng sắp về đi ngủ. Và 239 người nói: "Chào buổi sáng, bác Gavonn."
 
@@ -202,7 +202,7 @@ Cô Vernaxa bấm cái lỗ thứ sáu lên tấm vé. Các cán cờ được r
 
 "Euclid ơi!" Alice gọi. Chỉ có tiếng gió đáp lại.
 
-Họ nhìn lên. Bậc này nối bậc kia, ngọn đèn này nối ngọn đèn kia, chẳng ngọn nào cháy. Sau vòng hoa, cầu thang đi tiếp, lên cao nữa nó vẫn đi tiếp, rồi đến một đám mây.
+Họ nhìn lên. Bậc này nối bậc kia, ngọn đèn này nối ngọn đèn kia, chẳng ngọn nào cháy. Sau vòng lá, cầu thang đi tiếp, lên cao nữa nó vẫn đi tiếp, rồi đến một đám mây.
 
 "Có bao nhiêu bậc ạ?" Oliver hỏi.
 

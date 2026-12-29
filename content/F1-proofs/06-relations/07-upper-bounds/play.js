@@ -7,7 +7,7 @@ Tales.start('two-banners', (box, lang) => {
     { t: vi ? 'Mạng thứ hai' : 'The second net', p: { a: [140, 200], b: [280, 200], c: [140, 116], d: [280, 116], e: [210, 36] }, e: [['a', 'c'], ['a', 'd'], ['b', 'c'], ['b', 'd'], ['c', 'e'], ['d', 'e']], r: [['a', 'b'], ['c', 'd'], ['a', 'c']] },
   ];
   let k = 0, i = 0, at = null, seen = false;
-  const svg = el('svg', { viewBox: '0 0 420 236', role: 'img', 'aria-label': vi ? 'Mạng các đường với hai lá cờ và một vòng hoa' : 'A net with two banners and one wreath' }), say = el('p', { class: 'say', 'aria-live': 'polite' }), task = el('p', {}), who = el('div', { class: 'row' }), tools = el('div', { class: 'row' }), nets = el('div', { class: 'row' });
+  const svg = el('svg', { viewBox: '0 0 420 236', role: 'img', 'aria-label': vi ? 'Mạng các đường với hai lá cờ và một vòng lá' : 'A net with two banners and one wreath' }), say = el('p', { class: 'say', 'aria-live': 'polite' }), task = el('p', {}), who = el('div', { class: 'row' }), tools = el('div', { class: 'row' }), nets = el('div', { class: 'row' });
   const btn = (t, f, on) => el('button', { type: 'button', onclick: f, 'aria-pressed': on ? 'true' : 'false' }, t);
   const le = (x, y) => x === y || NETS[k].e.some(e => String(e[0]) === x && le(String(e[1]), y));
   const pair = () => NETS[k].r[i].map(String), keys = () => Object.keys(NETS[k].p), up = () => keys().filter(x => pair().every(s => le(s, x)));
@@ -24,12 +24,12 @@ Tales.start('two-banners', (box, lang) => {
     }
     svg.replaceChildren(...kids);
     task.textContent = vi ? `${N.t}, lượt ${i + 1} trên ${N.r.length}: cờ cắm ở ${s} và ${t}.` : `${N.t}, round ${i + 1} of ${N.r.length}: the banners stand at ${s} and ${t}.`;
-    who.replaceChildren(el('span', {}, vi ? 'Vòng hoa ở:' : 'Wreath at:'), ...keys().map(x => btn(x, () => hang(x), x === at)));
+    who.replaceChildren(el('span', {}, vi ? 'Vòng lá ở:' : 'Wreath at:'), ...keys().map(x => btn(x, () => hang(x), x === at)));
     tools.replaceChildren(btn(vi ? 'Tô màu phía trên mỗi lá cờ' : 'Colour what is above each banner', () => { seen = !seen; draw(); }, seen), btn(vi ? 'Không có chỗ thấp nhất' : 'There is no lowest one', none), btn(vi ? 'Cặp cờ tiếp theo' : 'Next two banners', () => go(k, (i + 1) % N.r.length)));
     nets.replaceChildren(el('span', {}, vi ? 'Mạng:' : 'Net:'), ...NETS.map((m, j) => btn(m.t, () => go(j, 0), j === k)));
   }
   function go(n, r) { k = n; i = r; at = null; seen = false; draw(); hello(); }
-  const hello = () => { say.textContent = vi ? 'Treo vòng hoa ở đâu để nó cao hơn hoặc ngang cả hai lá cờ, mà không cao thừa?' : 'Where does the wreath hang so that it is at or above both banners, and no higher than it must?'; };
+  const hello = () => { say.textContent = vi ? 'Treo vòng lá ở đâu để nó cao hơn hoặc ngang cả hai lá cờ, mà không cao thừa?' : 'Where does the wreath hang so that it is at or above both banners, and no higher than it must?'; };
   function hang(x) {
     at = x; const [s, t] = pair(), low = lowest(), miss = [s, t].filter(y => !le(y, x));
     if (miss.length) { draw(); say.textContent = vi ? `${x} không ở trên ${miss.join(', cũng không ở trên ')}. Không có đường nào đi từ đó lên ${x}.` : `${x} is not above ${miss.join(', and not above ')}. No way leads up from there to ${x}.`; return; }
