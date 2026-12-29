@@ -26,7 +26,7 @@ They came down in nightshirts, in coats over nightshirts, and one in a bath towe
 
 ## A tag for each one
 
-In the Office of Divisors nobody has a name. One is called by one's number, or by one's counter, and this clerk sat at the third counter, the one for strangers. So he was called Counter Three. He whispered, because in the office everybody whispers, and he had brought what he always takes with him when he goes among people: a bag full of tin tags. Everybody took one. There were 360 tags, and they were just enough.
+In the Office of Divisors nobody has a name. One is called by one's number, or by one's counter, and this clerk sat at the third counter, the one for strangers, whenever the lady there had her day off. So he was called Counter Three too. He whispered, because in the office everybody whispers, and he had brought what he always takes with him when he goes among people: a bag full of tin tags. Everybody took one. There were 360 tags, and they were just enough.
 
 "They always are, with 360," he whispered.
 
@@ -60,7 +60,7 @@ He did not look surprised. "Twelve people too few," he whispered.
 
 "NO!" shouted 360 people.
 
-"It happens," whispered Counter Three. "At ours a drawer had this trouble in the summer. It was twelve cards short for days. Somebody put it right, but that was on a Thursday, and on Thursdays I'm out with the bell."
+"It happens," whispered Counter Three. "At ours a drawer had this trouble in the summer. It was twelve cards short. Somebody put it right, but that was on a Saturday, and on Saturdays I'm out with the bell."
 
 "Then do it without the paper first," said Alice. "Just call them. We'll see who goes."
 
@@ -263,7 +263,7 @@ For a prime $p$ all smaller numbers are strangers, so $\varphi(p) = p - 1$. For 
 ::: links
 **Next tale:** 5.6, *Good Enough before the Boat Leaves*, with a sum of 161 pieces and a form that has room for three digits.
 
-**Look back:** 5.1, *Wet or Torn or Both*, where the slips were also given back. And T1 5.1, *The Visitor with the Number 360*, for whoever wants to see Counter Three at his own counter.
+**Look back:** 5.1, *Wet or Torn or Both*, where the slips were also given back. And T1 5.1, *The Visitor with the Number 360*, for whoever wants to see the third counter by day.
 
 **A postcard from the station T3** (Analytic Number Theory): *"Dear Oliver, on the street we ask pairs of large numbers if they are strangers. About six pairs in ten say yes. It stays at six in ten, however long we stand here. There is a circle behind it. Edmund & Sons, Branch for Primes."*
 
