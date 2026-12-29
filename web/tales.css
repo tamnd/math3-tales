@@ -1,0 +1,47 @@
+:root{--paper:#fbf7ec;--card:#fffdf7;--ink:#2e2d29;--soft:#6d6a60;--rule:#ddd5c1;--blue:#1d4ed8;--red:#c2410c;--green:#3f6f4d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.68 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+main{max-width:41rem;margin:0 auto;padding:3rem 1.25rem 5rem}
+body.elementary{font-size:25px;line-height:1.6}
+header .kicker{color:var(--soft);font-size:.8rem;margin:0}
+h1{font-size:2.15rem;line-height:1.15;margin:.3rem 0 2rem;font-weight:600}
+h2{font-size:1.3rem;margin:2.6rem 0 .6rem;font-weight:600}
+p{margin:.75rem 0}
+figure{margin:1.8rem 0}
+figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--rule);background:var(--card)}
+figcaption{font-size:.82rem;line-height:1.45;color:var(--soft);margin-top:.5rem}
+blockquote{margin:1.6rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:4px solid var(--blue);font-size:1.12rem}
+table{border-collapse:collapse;margin:1.2rem 0;font-size:.92rem;width:100%}
+th,td{border-bottom:1px solid var(--rule);padding:.35rem .6rem;text-align:left}
+math[display=block]{margin:1rem 0;font-size:1.1em}
+.play{margin:1.8rem 0;padding:1rem 1.1rem 1.1rem;background:var(--card);border:2px solid var(--ink);border-radius:14px}
+.play img,.play svg{display:block;width:100%;height:auto;max-width:30rem;margin:0 auto;touch-action:none}
+.play p{font-size:.85rem;line-height:1.45}
+.play .say{font-size:1rem;min-height:3.1em;margin:.6rem 0 .2rem}
+.play .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.55rem 0;font-size:.88rem}
+.play button,.play select{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:9px;padding:.45rem .8rem;min-height:44px;cursor:pointer}
+.play button[aria-pressed=true]{background:var(--ink);color:#fff}
+.play button:focus-visible,.play input:focus-visible,.play select:focus-visible,.play [tabindex]:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.play input[type=range]{flex:1 1 10rem;min-height:32px;accent-color:var(--blue)}
+.answers{font-size:.92rem;color:var(--soft);border-top:1px dashed var(--rule);border-bottom:1px dashed var(--rule);padding:.3rem 0}
+.links{margin-top:1.8rem;padding:.6rem 1.1rem;border:1px solid var(--rule);border-radius:12px;background:var(--card);font-size:.88rem}
+.riddle{margin:0 0 1.6rem;text-align:center;color:var(--soft)}
+.riddle .line-block{display:inline-block;text-align:left;font-style:italic;color:var(--ink)}
+.riddle p{font-size:.85rem;margin:.6rem 0 0}
+.sofar{margin:0 0 2rem;padding:.1rem 0 .1rem 1rem;border-left:2px solid var(--rule);font-size:.88rem;color:var(--soft)}
+.verse{margin:1.5rem 0 1.5rem 1.4rem;font-style:italic}
+.line-block{white-space:normal}
+.card{margin:1.2rem 0;padding:.7rem 1.1rem .8rem;background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--red);border-radius:4px;box-shadow:0 2px 5px #0001;font-size:.92rem;line-height:1.6rem}
+.card p{margin:0 0 .6rem}
+.card p:last-child{font-size:.78rem;color:var(--soft);margin:0}
+@media (max-width:30rem){body{font-size:18px}h1{font-size:1.75rem}}
+nav.top,nav.way{display:flex;justify-content:space-between;gap:1rem;font-size:.85rem}
+nav.top{max-width:41rem;margin:0 auto;padding:1rem 1.25rem 0;color:var(--soft)}
+nav.way{margin-top:2.5rem;border-top:1px solid var(--rule);padding-top:1rem}
+nav.way a:last-child{text-align:right}
+a{color:var(--blue)}
+.index h1:not(:first-child){font-size:1.3rem;margin:2.6rem 0 .6rem}
+.index h3{font-size:1rem;margin:1.2rem 0 .3rem}
+.index ul{list-style:none;margin:0;padding:0}
+.index li{margin:.3rem 0}
+math[display=block],table{max-width:100%;overflow-x:auto}

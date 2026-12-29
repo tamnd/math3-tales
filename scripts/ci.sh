@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# The checks of math3-tales. CI runs this script, and each author runs it before a pull request.
+#
+# Usage: scripts/ci.sh [--build]
+#   --build   also make the web edition and open each play in Chrome (needs pandoc and Chrome)
+#
+# The PDF and the EPUB are made by the workflow .github/workflows/build.yml.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+step() { printf '\n== %s\n' "$*"; }
+
+step "programs: style"
+uvx ruff@0.17.8 check --quiet tools figs content
+
+step "pictures and sums"
+uv run tools/tales.py figs --check
+
+step "tales and documents"
+uv run tools/tales.py check
+
+if [ "${1:-}" = "--build" ]; then
+  step "web edition"
+  uv run tools/tales.py build --only web
+  step "plays"
+  uv run tools/tales.py plays
+fi
+
+printf '\nci: all checks passed\n'

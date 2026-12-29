@@ -1,0 +1,11 @@
+line-length = 160
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "PLW1510"]
+# S603, S607: the builder starts pandoc and other tools by name. S101: a program sums.py is a list of asserts. S311: no security here.
+ignore = ["S101", "S603", "S607", "S311", "E701", "E702", "E731", "E741", "B023"]
+
+[lint.per-file-ignores]
+"content/**/figs.py" = ["F403", "F405", "E501", "S101"]
+"figs/*.py" = ["E501"]

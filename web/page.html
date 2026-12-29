@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="$lang$">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$title$</title>
+<link rel="stylesheet" href="../../kit/tales.css">
+</head>
+<body class="$level$">
+<nav class="top"><a href="../index.html">$contents$</a><a href="../../$other$/$code$/$page$" hreflang="$other$">$other-name$</a></nav>
+<main>
+<header><p class="kicker">$kicker$</p><h1>$title$</h1></header>
+$body$
+<nav class="way">$if(prev)$<a rel="prev" href="$prev$">← $prev-title$</a>$else$<span></span>$endif$$if(next)$<a rel="next" href="$next$">$next-title$ →</a>$endif$</nav>
+</main>
+<script src="../../kit/tales.js"></script>
+<script src="../../$code$/$folder$/play.js"></script>
+<script>Tales.done()</script>
+</body>
+</html>

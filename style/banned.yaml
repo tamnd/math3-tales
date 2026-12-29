@@ -1,0 +1,78 @@
+# The words that a text must not have. `tales.py check` reports each one: whole words, any case, outside mathematics, code and links.
+# where: all    in the tales and in the documents
+#        docs   only in the documents. In a tale a person may say "very" or "of course".
+# The dashes and the ellipsis character are faults in every text and in both languages. The check has them in its code.
+
+entries:
+  # hype
+  - {phrase: "elegant", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "powerful", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "remarkable", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "striking", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "stunning", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "profound", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "magical", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "amazing", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "crucial", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "vital", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "pivotal", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "robust", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "seamless", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "key idea", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "key point", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "key insight", where: all, use: "say what the thing does, or delete"}
+  - {phrase: "key result", where: all, use: "say what the thing does, or delete"}
+  # false ease
+  - {phrase: "clearly", where: all, use: "say the step, or delete"}
+  - {phrase: "obviously", where: all, use: "say the step, or delete"}
+  - {phrase: "trivially", where: all, use: "say the step, or delete"}
+  - {phrase: "it is easy to see", where: all, use: "say the step, or delete"}
+  - {phrase: "it is straightforward", where: all, use: "say the step, or delete"}
+  - {phrase: "needless to say", where: all, use: "say the step, or delete"}
+  # machine style
+  - {phrase: "delve", where: all, use: "write the plain word"}
+  - {phrase: "dive into", where: all, use: "write the plain word"}
+  - {phrase: "deep dive", where: all, use: "write the plain word"}
+  - {phrase: "unpack", where: all, use: "write the plain word"}
+  - {phrase: "leverage", where: all, use: "write the plain word"}
+  - {phrase: "tapestry", where: all, use: "write the plain word"}
+  - {phrase: "embark", where: all, use: "write the plain word"}
+  - {phrase: "foster", where: all, use: "write the plain word"}
+  - {phrase: "underscore", where: all, use: "write the plain word"}
+  - {phrase: "showcase", where: all, use: "write the plain word"}
+  - {phrase: "intricate", where: all, use: "write the plain word"}
+  - {phrase: "nuanced", where: all, use: "write the plain word"}
+  - {phrase: "multifaceted", where: all, use: "write the plain word"}
+  - {phrase: "holistic", where: all, use: "write the plain word"}
+  - {phrase: "synergy", where: all, use: "write the plain word"}
+  - {phrase: "testament", where: all, use: "write the plain word"}
+  - {phrase: "in today's world", where: all, use: "write the plain word"}
+  - {phrase: "it is worth noting", where: all, use: "write the plain word"}
+  - {phrase: "it is important to note", where: all, use: "write the plain word"}
+  - {phrase: "let us explore", where: all, use: "write the plain word"}
+  # docs hype
+  - {phrase: "beautiful", where: docs, use: "say what the thing does, or delete"}
+  - {phrase: "magic", where: docs, use: "say what the thing does, or delete"}
+  - {phrase: "unlock", where: docs, use: "say what the thing does, or delete"}
+  - {phrase: "harness", where: docs, use: "say what the thing does, or delete"}
+  - {phrase: "journey", where: docs, use: "say what the thing does, or delete"}
+  - {phrase: "landscape", where: docs, use: "say what the thing does, or delete"}
+  - {phrase: "realm", where: docs, use: "say what the thing does, or delete"}
+  - {phrase: "navigate", where: docs, use: "say what the thing does, or delete"}
+  # filler
+  - {phrase: "simply", where: docs, use: "delete"}
+  - {phrase: "of course", where: docs, use: "delete"}
+  - {phrase: "basically", where: docs, use: "delete"}
+  - {phrase: "essentially", where: docs, use: "delete"}
+  - {phrase: "actually", where: docs, use: "delete"}
+  - {phrase: "really", where: docs, use: "delete"}
+  - {phrase: "very", where: docs, use: "delete"}
+  - {phrase: "quite", where: docs, use: "delete", allow: ["not quite true"]}
+  - {phrase: "in order to", where: docs, use: "delete"}
+  - {phrase: "due to the fact that", where: docs, use: "delete"}
+  - {phrase: "at this point in time", where: docs, use: "delete"}
+  - {phrase: "a number of", where: docs, use: "delete"}
+  # vague time
+  - {phrase: "currently", where: docs, use: "give the date or the version"}
+  - {phrase: "recently", where: docs, use: "give the date or the version"}
+  - {phrase: "nowadays", where: docs, use: "give the date or the version"}

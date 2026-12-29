@@ -1,0 +1,69 @@
+"""The drawing kit: lines, arrows, the cat and the people of the tales. A program figs.py of a tale imports it.
+
+Each picture is an SVG file that is drawn from the numbers of the tale. Run: uv run tools/tales.py figs
+"""
+import os
+import sys
+from math import atan2, cos, hypot, radians, sin
+
+INK, BLUE, RED, GREEN, GOLD = '#3b3a36', '#1d4ed8', '#c2410c', '#4d7c5a', '#c79a2b'
+PAPER, SOFT, WOOD = '#fffdf7', '#d8d2c2', '#b08a5b'
+
+def save(name, w, h, body, title):
+    s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
+         f'font-family="Libertinus Serif, Georgia, serif"><title>{title}</title><rect width="{w}" height="{h}" fill="{PAPER}"/>{"".join(body)}</svg>\n')
+    folder = os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), 'figs')
+    os.makedirs(folder, exist_ok=True)
+    with open(os.path.join(folder, name), 'w', encoding='utf-8') as out:
+        out.write(s)
+
+def line(x1, y1, x2, y2, c=INK, w=1.5, extra=''):
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{c}" stroke-width="{w}" stroke-linecap="round" {extra}/>'
+def text(x, y, s, size=13, c=INK, anchor='middle', extra=''):
+    return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{c}" text-anchor="{anchor}" {extra}>{s}</text>'
+def arrow(x1, y1, x2, y2, c=INK, w=2, head=8):
+    L = hypot(x2-x1, y2-y1)
+    if L < .01: return ''
+    a = atan2(y2-y1, x2-x1); head = min(head, L*.6)
+    bx, by = x2-head*.8*cos(a), y2-head*.8*sin(a)
+    p = [(x2, y2)] + [(x2-head*cos(a+s*.42), y2-head*sin(a+s*.42)) for s in (1, -1)]
+    return line(x1, y1, bx, by, c, w) + f'<polygon points="{" ".join(f"{u:.1f},{v:.1f}" for u, v in p)}" fill="{c}"/>'
+def paw(x, y, s=1.0, c=INK):
+    t = f'<ellipse cx="{x:.1f}" cy="{y+2*s:.1f}" rx="{4.6*s:.1f}" ry="{3.8*s:.1f}" fill="{c}"/>'
+    for dx, dy in ((-5.4, -2.2), (-2, -5), (2, -5), (5.4, -2.2)):
+        t += f'<ellipse cx="{x+dx*s:.1f}" cy="{y+dy*s:.1f}" rx="{1.7*s:.1f}" ry="{2.2*s:.1f}" fill="{c}"/>'
+    return t
+def cat(x, y, s=1.0, c=INK, look=1):
+    """A sitting cat; (x, y) is the middle of its base."""
+    g = f'<g transform="translate({x} {y}) scale({s*look} {s})" fill="{c}">'
+    g += '<path d="M-14 0 C-20 -22 -8 -34 0 -36 C10 -34 18 -18 14 0 Z"/><circle cx="2" cy="-43" r="11"/>'
+    g += '<path d="M-7 -49 L-6 -62 L2 -53 Z M4 -53 L11 -61 L11 -48 Z"/>'
+    g += f'<path d="M-12 -3 C-34 -2 -34 -20 -26 -26" fill="none" stroke="{c}" stroke-width="5" stroke-linecap="round"/>'
+    g += f'<circle cx="6" cy="-44" r="1.6" fill="{PAPER}"/></g>'
+    return g
+
+SKIN = '#f0cba8'
+def person(who, x, y, s=1.0, look=1, arm=None):
+    """One of the cast, standing at (x, y). look is 1 (right) or -1 (left); arm is the angle of the front arm in degrees, 0 = forward."""
+    C = dict(oliver=dict(h=118, coat='#2f6f8f', hair='#8a5a2b', legs='#4a4a55'), alice=dict(h=104, coat='#d9a41c', hair='#2f2320', legs='#7a4a2b'),
+             abel=dict(h=146, coat='#6b5b8c', hair='#e9e6de', legs='#3b3a36'), bernard=dict(h=134, coat='#7a3b2e', hair='#dcdcdc', legs='#3b3a36'))[who]
+    h, k = C['h'], C['coat']; top = -h; hy = top+17; sh = top+36; hip = -h*.34 if who in ('oliver', 'alice') else -h*.14
+    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
+    for dx in (-6, 7): g += f'<path d="M{dx} {hip-4:.1f} L{dx} -3 L{dx+6} -3" fill="none" stroke="{C["legs"]}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
+    if who == 'alice': g += f'<path d="M-9 {sh-2:.1f} L9 {sh-2:.1f} L22 {hip+8:.1f} L-20 {hip+8:.1f} Z" fill="{k}" stroke="{k}" stroke-width="5" stroke-linejoin="round"/>'
+    else: g += f'<path d="M-11 {sh:.1f} L11 {sh:.1f} L{15 if who != "oliver" else 12} {hip:.1f} L{-15 if who != "oliver" else -12} {hip:.1f} Z" fill="{k}" stroke="{k}" stroke-width="6" stroke-linejoin="round"/>'
+    if who == 'oliver': g += ''.join(f'<line x1="-12" x2="12" y1="{sh+d:.1f}" y2="{sh+d:.1f}" stroke="#fff" stroke-width="3" opacity=".75"/>' for d in (9, 20, 31))
+    if who == 'abel': g += f'<line x1="3" y1="{sh:.1f}" x2="4" y2="{hip:.1f}" stroke="#fff" stroke-width="1.5" opacity=".6"/>'
+    a = radians(arm if arm is not None else -62); L = 34 if who in ('oliver', 'alice') else 42
+    ax, ay = 7+L*cos(a), sh+6-L*sin(a)
+    g += f'<line x1="7" y1="{sh+6:.1f}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><line x1="7" y1="{sh+6:.1f}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{k}" stroke-width="8" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
+    if who == 'alice': g += f'<path d="M-12 {hy-4:.1f} C-26 {hy+6:.1f} -20 {hy+26:.1f} -24 {hy+38:.1f}" fill="none" stroke="{C["hair"]}" stroke-width="8" stroke-linecap="round"/><circle cx="-22" cy="{hy+28:.1f}" r="4" fill="{RED}"/>'
+    g += f'<circle cx="0" cy="{hy:.1f}" r="15.5" fill="{SKIN}"/>'
+    if who in ('oliver', 'alice'): g += f'<path d="M-16.5 {hy+3:.1f} C-20 {hy-20:.1f} 12 {hy-26:.1f} 15.5 {hy-4:.1f} C6 {hy-3:.1f} -2 {hy-8:.1f} -6 {hy-9:.1f} C-8 {hy-3:.1f} -11 {hy+2:.1f} -16.5 {hy+3:.1f} Z" fill="{C["hair"]}"/>'
+    if who == 'oliver': g += f'<path d="M-4 {hy-18:.1f} l5 -8 l1 8 Z" fill="{C["hair"]}"/>'
+    if who == 'abel': g += f'<path d="M-15 {hy+6:.1f} C-26 {hy+2:.1f} -24 {hy-12:.1f} -15 {hy-12:.1f} C-10 {hy-22:.1f} 4 {hy-20:.1f} 6 {hy-14:.1f} C0 {hy-10:.1f} -8 {hy-8:.1f} -15 {hy+6:.1f} Z" fill="{C["hair"]}" stroke="#bdb8aa"/><path d="M2 {hy+7:.1f} q6 -4 12 1 q-6 3 -12 -1" fill="{C["hair"]}" stroke="#bdb8aa"/>'
+    if who == 'bernard': g += f'<path d="M-13 {hy+4:.1f} C-12 {hy+22:.1f} -4 {hy+42:.1f} 4 {hy+44:.1f} C12 {hy+38:.1f} 16 {hy+18:.1f} 14 {hy+5:.1f} C8 {hy+9:.1f} -6 {hy+10:.1f} -13 {hy+4:.1f} Z" fill="{C["hair"]}" stroke="#b5b5b5"/>'
+    g += f'<circle cx="4" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/>'
+    if who in ('oliver', 'alice'): g += f'<path d="M4 {hy+6:.1f} q4 3.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
+    if who in ('abel', 'bernard'): g += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1:.1f}" r="4"/><circle cx="11.6" cy="{hy-1:.1f}" r="4"/></g>'
+    return g+'</g>'
