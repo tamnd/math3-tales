@@ -72,7 +72,7 @@ The Edmund of the Paving Branch is the Edmund of the shop in Chapters 1 to 5.
 | --- | --- |
 | 6.1 | The poems with 1, 1, 2, 3, 5 and 8 syllables; the question of Wall, Sun and Sun that is still open |
 | 6.2 | Ernst Jacobsthal; the toy that could spell |
-| 6.3 | The door that does not slam; the book *Concrete Mathematics* and the notes in its margin |
-| 6.4 | Professor N. Claus of Siam; a backup plan that is a tower of discs |
+| 6.3 | The car that stops at once; the book *Concrete Mathematics* and the notes in its margin |
+| 6.4 | A backup plan that is a tower of discs; a strip of paper folded twelve times |
 | 6.5 | What the golden ratio did not do; the 657 sunflowers |
 | 6.6 | Stones that sing; the 3x+1 question |
