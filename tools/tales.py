@@ -5,7 +5,7 @@
 # ///
 """The builder and the checks of Math 3.0 Tales.
 
-uv run tools/tales.py check                 check every tale and every document
+uv run tools/tales.py check [A1/08 ...]     check every tale and every document, or only the named ones
 uv run tools/tales.py figs [A1/08/01 ...]   run the programs that draw the pictures and check the numbers
 uv run tools/tales.py build [A1 ...]        make the web edition, the EPUB and the PDF in build/
 uv run tools/tales.py plays                 open each web page in Chrome and check that its play starts
@@ -157,6 +157,12 @@ def volumes(codes=()):
     return [Volume(found[c]) for c in listed if (not codes or c in codes) and any(found[c].glob("*/*/en.md"))]
 
 
+def chosen(tale, names):
+    """Is the tale named? "A1" is a volume, "A1/09" is a chapter, "A1/09/02" and "A1/09-02" are one tale. No name is all tales."""
+    starts = [n.upper().replace("-", "/") + ("" if "/" in n else "/") for n in names]
+    return not starts or tale.id.startswith(tuple(starts))
+
+
 def handbook():
     """The sections of the handbook: (volume, chapter slug, section slug) -> (level, title)."""
     rows = [r.split("\t") for r in (ROOT / "handbook/sections.tsv").read_text(encoding="utf-8").splitlines()]
@@ -180,10 +186,10 @@ def prose(line):
     return re.sub(r"\]\([^)]*\)|<[^>]*>|https?://\S+", "] ", line)
 
 
+@cache
 def banned(kind):
-    for entry in load(ROOT / "style/banned.yaml")["entries"]:
-        if entry["where"] in ("all", kind):
-            yield re.compile(rf"(?<!\w){re.escape(entry['phrase'])}(?!\w)", re.I), entry
+    return [(re.compile(rf"(?<!\w){re.escape(e['phrase'])}(?!\w)", re.I), e)
+            for e in load(ROOT / "style/banned.yaml")["entries"] if e["where"] in ("all", kind)]
 
 
 @cache
@@ -207,7 +213,7 @@ def heading_id(text):
 def check_text(path, lang, kind, faults):
     """The marks, the words and the shape of the paragraphs."""
     lines = path.read_text(encoding="utf-8").split("\n")
-    words = list(banned(kind)) if lang == "en" else site_words()
+    words = banned(kind) if lang == "en" else site_words()
     code = math = head = False
     before = ""
     for n, line in enumerate(lines, 1):
@@ -341,23 +347,31 @@ def check_tale(tale, level, first, faults):
             faults.add(tale.path / name, 1, "the file is missing")
 
 
-def check(_):
+def check(args):
     faults = Faults()
     sections = handbook()
     names = {(v, c) for v, c, _ in sections}
-    count = 0
+    count, folders = 0, []
     for volume in volumes():
+        if not any(chosen(t, args.names) for t in volume.tales):
+            continue
+        folders.append(volume.path)
         yml = volume.path / "volume.yaml"
         for key in ("title", "slug", "level", "handbook", "about"):
             if key not in volume.meta:
                 faults.add(yml, 1, f"the key '{key}' is missing")
         for chapter in volume.chapters:
+            tales = [t for t in chapter.tales if chosen(t, args.names)]
+            if args.names and not tales:
+                continue
+            folders.append(chapter.path)
             if (volume.code, chapter.path.name) not in names:
                 faults.add(chapter.path / "chapter.yaml", 1, "the handbook has no chapter with this name")
             if set(chapter.meta.get("title", {})) != set(LANGS):
                 faults.add(chapter.path / "chapter.yaml", 1, "the title must be in English and in Vietnamese")
-            for tale in chapter.tales:
+            for tale in tales:
                 count += 1
+                folders.append(tale.path)
                 section = sections.get((volume.code, chapter.path.name, tale.path.name))
                 if section is None:
                     faults.add(tale.path / "en.md", 1, "the handbook has no section with this name")
@@ -366,6 +380,10 @@ def check(_):
                 check_tale(tale, volume.level, tale.number == 1, faults)
     documents = [p for p in ROOT.glob("*.md")] + [p for d in ("docs", ".github", "content/front") for p in (ROOT / d).rglob("*.md")]
     documents += [*CONTENT.glob("*/plan.md"), *CONTENT.glob("*/*/plan.md")]
+    scripts = [ROOT / "web/tales.js", *CONTENT.rglob("play.js")]
+    if args.names:
+        documents = [p for p in documents if p.parent in folders]
+        scripts = [p for p in scripts if p.parent in folders]
     for path in sorted(documents):
         check_text(path, "vi" if path.name == "vi.md" else "en", "docs", faults)
         for link in re.findall(r"\]\((?!https?:|#|mailto:)([^)#\s]+)", re.sub(r"^```.*?^```$", "", path.read_text(encoding="utf-8"), flags=re.S | re.M)):
@@ -374,20 +392,24 @@ def check(_):
     page = ROOT / "docs/atlas.md"
     if not page.exists() or page.read_text(encoding="utf-8") != atlas_text():
         faults.add(page, 1, "the page is out of date: run 'uv run tools/tales.py atlas'")
-    for script in [ROOT / "web/tales.js", *CONTENT.rglob("play.js")]:
-        run = subprocess.run(["node", "--check", script], capture_output=True, text=True, check=False)
-        if run.returncode:
-            faults.add(script, 1, run.stderr.strip().splitlines()[0])
+
+    def parse(script):
+        return script, subprocess.run(["node", "--check", script], capture_output=True, text=True, check=False)
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for script, run in pool.map(parse, scripts):
+            if run.returncode:
+                faults.add(script, 1, run.stderr.strip().splitlines()[0])
     print("\n".join(sorted(faults.items)))
     print(f"tales check: {count} tales, {len(documents)} documents, {len(faults.items)} faults")
-    return bool(faults.items)
+    return bool(faults.items) or (bool(args.names) and not count)
 
 
 # ---------------------------------------------------------------- pictures and numbers
 
 
 def figs(args):
-    tales = [t for v in volumes() for t in v.tales if not args.names or any(t.id.startswith(n) for n in args.names)]
+    tales = [t for v in volumes() for t in v.tales if chosen(t, args.names)]
     env = os.environ | {"PYTHONPATH": str(ROOT / "figs"), "PYTHONDONTWRITEBYTECODE": "1"}
     programs = [t.path / n for t in tales for n in ("figs.py", "sums.py") if (t.path / n).exists()]
     if not args.names:
@@ -752,7 +774,9 @@ def atlas(_):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(required=True)
-    sub.add_parser("check").set_defaults(run=check)
+    p = sub.add_parser("check")
+    p.add_argument("names", nargs="*", help="A1 for a volume, A1/09 for a chapter, A1/09-02 for a tale; no name for all tales and documents")
+    p.set_defaults(run=check)
     p = sub.add_parser("figs")
     p.add_argument("names", nargs="*")
     p.add_argument("--check", action="store_true", help="a picture that changes is a fault")
