@@ -19,7 +19,7 @@ Chuyện bé tí mà kéo dài mãi. Người đàn ông chỉ tung đồng xu k
 
 "Ông ấy lúc nào cũng đi vòng theo một chiều," Alice nói. "Quảng trường Đồng Hồ, Quảng trường Đài Phun, Quảng trường Sách, rồi lại Quảng trường Đồng Hồ. Hoặc là ông ấy ở lại."
 
-"Vậy một mặt đồng xu bảo ở, mặt kia bảo đi," Oliver nói. "Nửa nọ nửa kia." Quyển sổ đang nằm trên đầu gối cậu. "Anh sẽ tính xem tám giờ sáng mai ông ấy ở đâu. Rồi mình ra đó mà hỏi ông ấy."
+"Vậy một mặt đồng xu bảo ở, mặt kia bảo đi," Oliver nói. "Nửa nọ nửa kia." Quyển sổ đang nằm trên đầu gối cậu. "Tớ sẽ tính xem tám giờ sáng mai ông ấy ở đâu. Rồi mình ra đó mà hỏi ông ấy."
 
 "Đồng xu thì tính làm sao được," Alice nói.
 
