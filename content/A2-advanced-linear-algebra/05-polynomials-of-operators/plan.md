@@ -70,7 +70,7 @@ The cake from the village comes on the shortest day. The calendar over the table
 
 ## Things that must agree
 
-- The breath: 300 turns. 5.2 takes 3, so 297 are left. 5.3 takes 200 and 4, so 93 are left. Only four, because the slips 0 to 3 of the first start were paid for on 22 December, and Dunmirra sets the dials back to slip 3 with a key. 5.5 takes 6 for a second start, so 87 are left. 5.7 takes 6, so 81 are left. The shift wipes them off.
+- The breath: 300 turns. 5.2 takes 3, so 297 are left. 5.3 takes 200 and 4, so 93 are left. Only four, because the slips 0 to 3 of the first start were paid for on 22 December, and Dunmirra sets the dials back to slip 3 with a key. 5.5 takes 6, three with the first room alone and three with the third room alone, so 87 are left. 5.7 takes 6, so 81 are left. The shift wipes them off.
 - The recipe for Number Eight is t⁷ + t⁶ + 2t⁵ + t⁴ + t³. The characteristic one is t times this: t⁸ + t⁷ + 2t⁶ + t⁵ + t⁴.
 - The cracked gauge, from slip 0 on: 7, 1, −4, 0, 4, −2, −1, 1, −1, 2, 0, −4. The recipe at slip 0: 1 − 1 + 2·(−2) + 4 + 0 = 0.
 - The three rooms of the gauge at slip 0: 7 = 4 + 2 + 1. Slips 3, 4 and 5 together give the quarter room, here 2. Slips 3, 4, 5 and 6 together give the third room, here 1. What is left is the first room, here 4.
