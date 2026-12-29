@@ -1,160 +1,228 @@
-"""The pictures of A1 6.7: the village in the glass, the pack of cards, the boy one square too high, the last gate, and the sheet with the dots."""
-from math import cos, pi, sin
+"""The seven pictures of A1 6.7, drawn from the numbers of sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import AWAY, FALLEN, GATES, HOUSE, LYING, POSTS, SHIFT, TOWER, TURN, WIDE, use
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, line, person, save, text
-
-STONE, JOINT, WALL, BRASS, SHADE, CLOAK = '#f4f0e4', '#d9d2bf', '#e3dcc9', '#b98d3c', '#55524b', '#8d8c88'
-
-
-def path(pts, c, o=1.0, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" opacity="{o}" {extra}/>'
-
-
-def body(n=20):
-    """The shadow of Oliver as flat pieces, in steps: feet at (0, 0), head up to (0, 3), the raised hand at (1, 2)."""
-    head = [(.34*cos(2*pi*k/n), 2.64+.36*sin(2*pi*k/n)) for k in range(n)]
-    return [head, [(-.09, 2.05), (.09, 2.05), (.09, 2.4), (-.09, 2.4)], [(-.36, 2.12), (.36, 2.12), (.3, .95), (-.3, .95)],
-            [(-.29, 1.0), (-.03, 1.0), (-.06, 0), (-.27, 0)], [(.03, 1.0), (.29, 1.0), (.27, 0), (.06, 0)],
-            [(.25, 2.12), (.3, 1.88), (1.0, 1.92), (1.0, 2.08)], [(-.36, 2.12), (-.2, 2.0), (-.44, 1.1), (-.58, 1.14)]]
-
-
-def shade(to, f=lambda x, y: (x, y), c=SHADE, o=.8, extra=''):
-    """The shadow after the gate f, drawn with the view to, which takes steps to places in the picture."""
-    d = ' '.join('M'+' L'.join('{:.1f} {:.1f}'.format(*to(*f(*p))) for p in part)+' Z' for part in body())
-    return f'<path d="{d}" fill="{c}" opacity="{o}" {extra}/>'
-
-
-def arch(x, y, s=1.0, c=BRASS, inner='#fbf8ee'):
-    """A gate that stands at (x, y). At s = 1 it is 170 high."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-58 0 V-112 A58 58 0 0 1 58 -112 V0 H44 V-112 A44 44 0 0 0 -44 -112 V0 Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
-    g += f'<path d="M-44 0 V-112 A44 44 0 0 1 44 -112 V0 Z" fill="{inner}" opacity=".75"/><rect x="-64" y="-8" width="26" height="9" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.4"/><rect x="38" y="-8" width="26" height="9" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.4"/>'
-    return g+''.join(f'<path d="M{-30+20*k} -150 q5 -7 0 -14 q-5 -7 0 -14" fill="none" stroke="{c}" stroke-width="2"/>' for k in range(4))+'</g>'
-
-
-def lantern(x, y):
-    return f'<path d="M{x-7} {y+6} q7 -12 14 0" fill="none" stroke="{INK}" stroke-width="2"/><rect x="{x-9}" y="{y+6}" width="18" height="22" rx="3" fill="#ffd95e" stroke="{INK}" stroke-width="2"/><path d="M{x-11} {y+6} h22 M{x-11} {y+28} h22" stroke="{INK}" stroke-width="3"/>'
-
-
-def keeper(x, y, s=1.0, look=1, glow=0, book=True):
-    """The keeper of the hall: a grey cloak with a hood, a book under one arm and the lantern in the other hand."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += f'<circle cx="46" cy="-74" r="{glow}" fill="#ffe9a8" opacity=".35"/><circle cx="46" cy="-74" r="{glow*.55:.0f}" fill="#ffe9a8" opacity=".45"/>' if glow else ''
-    g += '<path d="M-7 -8 V-2 h7 M8 -8 V-2 h7" fill="none" stroke="#4a4a55" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<path d="M-13 -100 C-22 -70 -26 -30 -27 -9 H25 C24 -36 20 -72 13 -100 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/><path d="M3 -98 C5 -64 6 -34 6 -9" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
-    g += f'<circle cx="1" cy="-118" r="15.5" fill="{SKIN}"/><path d="M9 -130 C2 -124 -4 -112 -8 -104 C-14 -108 -14 -128 -4 -133 Z" fill="#f2efe6"/>'
-    g += f'<path d="M13 -132 C2 -146 -24 -140 -23 -112 C-22 -100 -18 -96 -14 -92 L12 -96 C4 -99 -8 -102 -9 -114 C-9 -126 2 -132 13 -132 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/>'
-    g += f'<circle cx="6" cy="-119" r="1.7" fill="{INK}"/><circle cx="12.5" cy="-119" r="1.7" fill="{INK}"/><path d="M5 -110 h7" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    if book:
-        g += f'<path d="M-24 -72 L4 -78 L9 -42 L-19 -36 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/><path d="M-10 -92 C-20 -70 -14 -58 -4 -56" fill="none" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M-10 -92 C-20 -70 -14 -58 -4 -56" fill="none" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/>'
-    g += f'<path d="M8 -90 L40 -92" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M8 -90 L40 -92" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="-92" r="4.6" fill="{SKIN}"/>'
-    return g+lantern(46, -90)+'</g>'
+ROOF = '#c2410c'
+LIGHT = '#c79a2b'
+TEXT = {
+    'en': dict(
+        right='steps to the right', up='steps up', before='before', after='after the turn', lamp='lamp post',
+        gates=['turn', 'stretch', 'lean', 'mirror', 'flatten'],
+        rows=[['the tower', 'first stretch', 'then turn'], ['the tower', 'first turn', 'then stretch']], thick='twice as thick', long='twice as long',
+        cards=['before the push', 'after the push'], card='card',
+        steps=['the foot at (2, 0)', 'shift the foot to (0, 0)', 'turn', 'shift back'],
+        eye='eye', glass='the glass', depth='depth', height='height', tall='2 steps high',
+        road=[('Corners', 'five lists make a tower'), ('Small gates', 'four numbers each'), ('Product', 'the first on the right'), ('Pack of cards', 'a third number, 1 or 0'), ('Own foot', 'shift, turn, shift'), ('Glass', 'divide at the end')],
+        titles=['A village with a lamp post at the origin, the tower at its place, and the tower after the turn, two steps up in the air at the left',
+                'A small house after each of the five gates turn, stretch, lean, mirror and flatten',
+                'The tower stretched and then turned is twice as thick, turned and then stretched it is twice as long',
+                'A pack of three see-through cards before and after the push, with a village on card 1',
+                'Four steps: the tower, its foot at the origin, the turned tower, and the tower on the ground',
+                'Two lamp posts of height 2 at the depths 4 and 8, seen from the side through a pane at the depth 2, with the heights 1 and 0.5',
+                'The steps of the tale: corners, small gates, product, pack of cards, own foot, glass']),
+    'vi': dict(
+        right='số bước sang phải', up='số bước lên cao', before='trước', after='sau khi quay', lamp='cột đèn',
+        gates=['quay', 'kéo giãn', 'xô nghiêng', 'soi gương', 'ép bẹp'],
+        rows=[['ngọn tháp', 'kéo giãn trước', 'quay sau'], ['ngọn tháp', 'quay trước', 'kéo giãn sau']], thick='dày gấp đôi', long='dài gấp đôi',
+        cards=['trước khi xô', 'sau khi xô'], card='lá',
+        steps=['chân tháp ở (2, 0)', 'dời chân về (0, 0)', 'quay', 'dời trở lại'],
+        eye='mắt', glass='tấm kính', depth='độ sâu', height='chiều cao', tall='cao 2 bước',
+        road=[('Các góc', 'năm cặp số là một ngọn tháp'), ('Cổng nhỏ', 'mỗi cổng bốn con số'), ('Tích', 'cổng trước ở bên phải'), ('Cỗ bài', 'thêm số thứ ba, 1 hoặc 0'), ('Quanh chân tháp', 'dời, quay, dời lại'), ('Tấm kính', 'chia ở bước cuối')],
+        titles=['Ngôi làng có cột đèn ở gốc tọa độ, ngọn tháp ở chỗ cũ, và ngọn tháp sau khi quay nằm lơ lửng bên trái, cách mặt đất hai bước',
+                'Một ngôi nhà nhỏ sau từng cổng: quay, kéo giãn, xô nghiêng, soi gương và ép bẹp',
+                'Tháp kéo giãn rồi quay thì dày gấp đôi, quay rồi kéo giãn thì dài gấp đôi',
+                'Cỗ bài ba lá trong suốt trước và sau khi xô, trên lá 1 có một ngôi làng',
+                'Bốn bước: ngọn tháp, chân tháp ở gốc tọa độ, tháp đã quay, và tháp nằm trên mặt đất',
+                'Hai cột đèn cao 2 ở độ sâu 4 và 8, nhìn từ bên cạnh qua tấm kính ở độ sâu 2, với chiều cao 1 và 0,5',
+                'Các bước của truyện: các góc, cổng nhỏ, tích, cỗ bài, quanh chân tháp, tấm kính']),
+}
 
 
-def nail(x, y):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
+def tower(s, p, corners, colour=BLUE, dash=''):
+    """The five corners as a wall with a roof: foot, foot, edge, top, edge."""
+    q = [p(*c) for c in corners]
+    if dash:
+        for a, b in zip(q, q[1:] + q[:1], strict=True):
+            s.line(*a, *b, GREY, 1.5, dash='5 4')
+        return
+    s.poly([q[0], q[1], q[2], q[4]], fill=colour, stroke=colour, width=2, opacity=.35)
+    s.poly([q[2], q[3], q[4]], fill=ROOF, stroke=ROOF, width=2, opacity=.75)
 
 
-GLASS, SEA, ROOF = '#e9f1fb', '#9cc3dd', '#c8553d'
+def lamp(s, p, h=1.0):
+    x, y = p(0, 0)
+    top = p(0, h)[1]
+    s.line(x, y, x, top, INK, 3)
+    s.dot(x, top - 4, LIGHT, 6)
+    s.ring(x, top - 4, 6, colour=INK, width=1.3)
 
 
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w}" height="{h}" fill="{c}" {extra}/>'
+def village(t, num):
+    s = Sheet(700, 372)
+    p = s.plane(330, 318, 46, (-6, 7), (0, 6), num=num)
+    s.text(690, 366, t['right'], GREY, at='end', size=15)
+    s.text(342, 30, t['up'], GREY, at='start', size=15)
+    for x, w, h in ((-5, 1.6, 1), (-2.8, 1.4, .8), (4.6, 1.5, 1.1)):
+        s.poly([p(x, 0), p(x + w, 0), p(x + w, h), p(x, h)], fill=SAND, stroke=GREY)
+        s.poly([p(x - .15, h), p(x + w + .15, h), p(x + w / 2, h + .6)], fill=ROOF, stroke=ROOF, opacity=.75)
+    tower(s, p, TOWER)
+    tower(s, p, FALLEN, ORANGE)
+    for v in (TOWER[2], FALLEN[2]):
+        s.dot(*p(*v), INK, 4.5)
+    s.text(p(3, 4)[0] + 10, p(3, 4)[1] + 5, '(3, 4)', at='start', size=17, bold=True)
+    s.text(p(-4, 3)[0], p(-4, 3)[1] - 12, '(−4, 3)', size=17, bold=True)
+    s.arc(*p(0, 0), 46 * 5, 57, 137, GREY, 1.5)
+    s.text(p(2.5, 5)[0], p(2.5, 5)[1] - 10, t['before'], BLUE, size=16, bold=True)
+    s.text(p(-2, 2.38)[0], p(-2, 2.38)[1], t['after'], INK, size=16, bold=True)
+    lamp(s, p, 1.1)
+    s.rect(p(0, 0)[0] + 9, p(0, 0)[1] - 44, 76, 20, '#ffffff', opacity=.9)
+    s.text(p(0, 0)[0] + 12, p(0, 0)[1] - 29, t['lamp'], at='start', size=15)
+    return s
 
 
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
+def five(t, num):
+    s = Sheet(700, 164)
+    u = 23
+    for k, (gate, name, x0) in enumerate(zip(GATES, t['gates'], (88, 168, 316, 516, 612), strict=True)):
+        def p(x, y, x0=x0):
+            return x0 + u * x, 104 - u * y
+        lo, hi = [(-3, 2), (0, 4), (0, 4), (-2, 2), (0, 2)][k]
+        s.line(*p(lo - .2, 0), *p(hi + .2, 0), GREY, 1.5)
+        q = [p(*c) for c in HOUSE]
+        for a, b in zip(q, q[1:] + q[:1], strict=True):
+            s.line(*a, *b, GREY, 1.4, dash='4 4')
+        r = [p(*use(gate, c)) for c in HOUSE]
+        if name == t['gates'][4]:
+            s.line(*r[0], *r[1], BLUE, 6)
+        else:
+            s.poly([r[0], r[1], r[2], r[4]], fill=BLUE, stroke=BLUE, width=2, opacity=.35)
+            s.poly([r[2], r[3], r[4]], fill=ROOF, stroke=ROOF, width=2, opacity=.75)
+        s.dot(*p(0, 0), INK, 4)
+        s.text(p((lo + hi) / 2, 0)[0], 142, name, size=17, bold=True)
+    return s
 
 
-def church(to, o=1.0):
-    """The church from above: the nave from (1, 0) to (3, 1), a ridge, and the tower with its door on the left side. It is drawn through the view to."""
-    e = f'stroke="{INK}" stroke-width="2" stroke-linejoin="round"'
-    g = poly([to(1, 0), to(3, 0), to(3, 1), to(1, 1)], '#d98b5f', e)+line(*to(1.7, .5), *to(3, .5), INK, 1.6)
-    g += poly([to(1, .15), to(1.7, .15), to(1.7, .85), to(1, .85)], '#8d94a3', e)+line(*to(1, .15), *to(1.7, .85), INK, 1.4)+line(*to(1, .85), *to(1.7, .15), INK, 1.4)
-    g += poly([to(.94, .36), to(1.04, .36), to(1.04, .64), to(.94, .64)], GOLD, f'stroke="{INK}" stroke-width="1.4"')
-    return f'<g opacity="{o}">{g}</g>'
+def order(t, num):
+    s = Sheet(700, 292)
+    u = 13.5
+    for r, gates in enumerate(((WIDE, TURN), (TURN, WIDE))):
+        shape, base = TOWER, 104 + 140 * r
+        spots = (40, 230, 430) if r == 0 else (40, 270, 560)
+        for k, x0 in enumerate(spots):
+            if k:
+                shape = [use(gates[k - 1], c) for c in shape]
+            def p(x, y, x0=x0, base=base):
+                return x0 + u * x, base - u * y
+            xs = [x for x, _ in shape] + [0]
+            s.line(*p(min(xs) - .6, 0), *p(max(xs) + .6, 0), GREY, 1.5)
+            tower(s, p, shape, ORANGE if k == 2 else BLUE)
+            lamp(s, p, .8)
+            corner = p(*shape[2])
+            s.dot(*corner, INK, 4)
+            label = f'({num(shape[2][0])}, {num(shape[2][1])})'.replace('-', '−')
+            if shape[2][0] > 0:
+                s.text(corner[0] + 8, corner[1] + 5, label, at='start', size=15)
+            else:
+                s.text(corner[0], corner[1] - 9, label, size=15)
+            middle = p((min(xs) + max(xs)) / 2, 0)[0]
+            s.text(middle, base + 22, t['rows'][r][k], size=16, bold=k > 0)
+        s.text(692, base - 28 if r == 0 else base + 22, t['thick'] if r == 0 else '', ORANGE, at='end', size=16, bold=True)
+        s.text(692, base - 28, t['long'] if r else '', ORANGE, at='end', size=16, bold=True)
+    s.line(20, 140, 680, 140, GREY, 1, dash='4 6')
+    s.arrow(130, 80, 180, 80, INK, 2.2)
+    s.arrow(330, 80, 352, 80, INK, 2.2)
+    s.arrow(130, 220, 180, 220, INK, 2.2)
+    s.arrow(296, 220, 402, 220, INK, 2.2)
+    return s
 
 
-def roof(x, y, w, h, c=ROOF):
-    """A house from above, with its ridge."""
-    r = min(w, h)/2
-    a, b = ((x+r, y+h/2), (x+w-r, y+h/2)) if w > h else ((x+w/2, y+r), (x+w/2, y+h-r))
-    g = rect(x, y, w, h, c, f'stroke="{INK}" stroke-width="1.4"')+line(*a, *b, INK, 1.2)
-    return g+''.join(line(*p, *q, INK, 1.2) for p, q in (((x, y), a), ((x, y+h), a if w > h else b), ((x+w, y), b if w > h else a), ((x+w, y+h), b)))
+def pack(t, num):
+    s = Sheet(700, 336)
+    u = 21
+    for side, x0 in enumerate((74, 366)):
+        dx, dy = SHIFT if side else (0, 0)
+
+        def p(x, y, k, x0=x0, dx=dx, dy=dy):
+            """The place (x, y) on card k. A card lies flat, so its second direction goes up to the right."""
+            x, y = x + k * dx, y + k * dy
+            return x0 + u * x + .5 * u * y, 290 - .5 * u * y - 84 * k
+        for k in range(3):
+            s.poly([p(x, y, k) for x, y in ((-2, -1), (6, -1), (6, 5), (-2, 5))], fill=SAND if k == 1 else '#eef1f6', stroke=GREY, width=1.5, opacity=.8)
+            if k == 1:
+                def q(x, y, p=p):
+                    return p(x, y, 1)
+                tower(s, q, [(2, 0), (3, 0), (3, 3), (2.5, 4), (2, 3)])
+            if side:
+                s.text(p(6, -1, k)[0] - 4, p(6, -1, k)[1] + 18, f"{t['card']} {k}", at='end', size=15, bold=k == 1)
+            else:
+                s.text(p(-2, -1, k)[0] + 4, p(-2, -1, k)[1] + 18, f"{t['card']} {k}", at='start', size=15, bold=k == 1)
+        s.line(*p(0, 0, 0), *p(0, 0, 2), INK, 2, dash='6 5')
+        for k in range(3):
+            s.dot(*p(0, 0, k), LIGHT if k == 1 else INK, 6 if k == 1 else 4.5)
+        s.ring(*p(0, 0, 1), 6, colour=INK, width=1.3)
+        s.text((180, 510)[side], 22, t['cards'][side], size=17, bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the village from above, and the church that lands in the harbour
-    W, H, K = 760, 430, 74
-    to = lambda x, y: (250+K*x, 330-K*y)
-    turn = lambda x, y: to(-y, x)
-    b = [rect(0, 0, W, H, '#5b5f6b'), rect(24, 20, 712, 390, GLASS, f'rx="10" stroke="{BRASS}" stroke-width="7"')]
-    b += [f'<path d="M28 30 V400 Q28 406 34 406 H250 V24 H34 Q28 24 28 30 Z" fill="{SEA}"/>', ''.join(f'<path d="M{x} {y} q8 -7 16 0 q8 7 16 0" fill="none" stroke="#fff" stroke-width="2"/>' for x, y in ((50, 70), (96, 150), (46, 240), (110, 350), (60, 380), (130, 50)))]
-    b += [line(*to(i, -.94), *to(i, 4.1), '#c9d6e6', 1.2) for i in range(1, 7)]+[line(*to(0, j), *to(6.5, j), '#c9d6e6', 1.2) for j in range(5)]
-    b += [rect(192, 366, 58, 14, WOOD, f'stroke="{INK}" stroke-width="1.2"'), line(250, 24, 250, 406, INK, 3)]
-    b += [roof(x, y, w, h) for x, y, w, h in ((268, 44, 60, 40), (346, 40, 38, 58), (404, 52, 66, 38), (268, 118, 40, 62), (330, 128, 56, 36), (500, 116, 40, 60), (560, 40, 60, 38), (500, 286, 62, 40), (590, 270, 40, 60), (280, 356, 64, 36), (376, 352, 40, 48), (450, 356, 60, 38), (646, 44, 46, 60))]
-    b += [f'<path d="M730 190 C690 180 640 210 560 206" fill="none" stroke="{SEA}" stroke-width="24"/>', rect(622, 176, 26, 52, '#b9b3a5', f'rx="2" stroke="{INK}" stroke-width="1.6"')]
-    b += [church(to, .32), church(turn), nail(*to(0, 0))]
-    b += [f'<path d="M{to(2, 1.15)[0]:.1f} {to(2, 1.15)[1]:.1f} A{K*2.3:.1f} {K*2.3:.1f} 0 0 0 {to(.12, 2.3)[0]:.1f} {to(.12, 2.3)[1]:.1f}" fill="none" stroke="{RED}" stroke-width="4" stroke-dasharray="9 7"/>', arrow(*to(.3, 2.28), *to(.02, 2.3), RED, 4, 14)]
-    save('1-village.svg', W, H, b, 'The village from above, in a glass top with a brass edge: red roofs, a stone bridge, and the sea on the left. The pale church stands on the land near a brass nail. After the turn about the nail the church lies in the sea')
+def foot(t, num):
+    s = Sheet(700, 220)
+    u = 19.5
+    moved = [use(AWAY, (*c, 1))[:2] for c in TOWER]
+    turned = [use(TURN, c) for c in moved]
+    for k, (shape, x0) in enumerate(zip((TOWER, moved, turned, LYING), (34, 228, 456, 638), strict=True)):
+        def p(x, y, x0=x0):
+            return x0 + u * x, 156 - u * y
+        lo, hi = [(-1, 4), (-3, 2), (-5.5, 1), (-3.6, 2.8)][k]
+        s.line(*p(lo, 0), *p(hi, 0), GREY, 1.6)
+        lamp(s, (lambda x, y, p=p: p(x - 2, y)) if k in (1, 2) else p, 1.5)
+        tower(s, p, shape, ORANGE if k == 3 else BLUE)
+        s.dot(*p(*shape[0]), INK, 5)
+        s.text(p((lo + hi) / 2, 0)[0], 202, t['steps'][k], size=15, bold=k > 0)
+        s.text(p(*shape[0])[0], 174, '(0, 0)' if k in (1, 2) else '(2, 0)', size=14)
+    return s
 
-    # ---- 2: the pack of cards with the nail below
-    W, H = 760, 400
-    b = [rect(0, 0, W, H, WALL), rect(0, 100, W, 300, STONE)]
-    at = lambda x, y, z: (300+62*x+34*y, 352-26*y-112*z)
-    b += [line(*at(i, -1.6, 0), *at(i, 9, 0), JOINT, 1.3) for i in range(-10, 9)]+[line(0, 352-26*j, W, 352-26*j, JOINT, 1.3) for j in range(-1, 10)]
-    for z, c in ((0, '#fffdf7'), (1, '#fff'), (2, '#fff')):
-        q = lambda x, y, z=z: at(x-z, y, z)
-        b += [poly([q(-.6, -.6), q(4.6, -.6), q(4.6, 2.6), q(-.6, 2.6)], c, f'opacity="{.95 if z == 0 else .88}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"')]
-        b += [line(*q(i, -.6), *q(i, 2.6), '#e2dccb', 1.1) for i in range(5)]+[line(*q(-.6, j), *q(4.6, j), '#e2dccb', 1.1) for j in range(3)]
-        if z:
-            b += [poly([at(*p, z) for p in ((1, .5), (3, .5), (3, 1.5), (1, 1.5))], 'none', f'stroke="{SOFT}" stroke-width="2" stroke-dasharray="6 5"'), church(lambda x, y, q=q: q(x, y+.5))]
-            b += [arrow(at(0, 0, z)[0], at(0, 0, z)[1], at(-z, 0, z)[0]+5, at(0, 0, z)[1], RED, 4.5, 14)]
-    b += [line(*at(0, 0, 0), *at(0, 0, 2.3), GOLD, 2, 'stroke-dasharray="4 6"'), nail(*at(0, 0, 0))]
-    b += [f'<circle cx="668" cy="{a:.0f}" r="18" fill="#fffdf7" stroke="{INK}" stroke-width="1.6"/>'+text(668, a+7, str(z), 21, INK) for z, a in ((0, 330), (1, 218), (2, 106))]
-    save('2-pack.svg', W, H, b, 'Three cards float one above the other over the white floor. The lowest one, number 0, lies on the brass nail and has not moved. The church on card 1 has gone one step to the left, and the church on card 2 two steps')
 
-    # ---- 3: the boy hangs one square above the nail
-    W, H, K = 760, 420, 56
-    b = [rect(0, 0, W, H, '#5b5f6b'), rect(20, 18, 720, 384, GLASS, f'rx="10" stroke="{BRASS}" stroke-width="7"')]
-    to = lambda x, y: (170+K*x, 340-K*y)
-    b += [line(to(i, 0)[0], 24, to(i, 0)[0], 396, '#8f9cab' if i == 0 else '#c9d6e6', 1.6) for i in range(-2, 11)]+[line(26, to(0, j)[1], 734, to(0, j)[1], '#8f9cab' if j == 0 else '#c9d6e6', 1.6) for j in range(0, 6)]
-    b += [shade(to, lambda x, y: (2*(x+1)+y, x+1+y), SHADE, .35), shade(to, lambda x, y: (x, y), 'none', 1, f'stroke="{INK}" stroke-width="1.6" stroke-dasharray="5 4"'), shade(to, lambda x, y: (x, y+1), SHADE, .85)]
-    b += [arrow(to(-.75, 1)[0], to(0, .95)[1], to(-.75, 1)[0], to(0, .06)[1], RED, 4.5, 14), nail(*to(0, 0))]
-    b += [f'<circle cx="{to(*p)[0]}" cy="{to(*p)[1]}" r="6.5" fill="{c}" stroke="#fff" stroke-width="1.8"/>' for ps in (((2, 1), (5, 4), (6, 4)), ((0, 1), (0, 4), (1, 3))) for p, c in zip(ps, (INK, BLUE, RED), strict=True)]
-    save('3-hover.svg', W, H, b, 'A glass top with squares. On the right lies the long slanted shadow. On the left stands the straight shadow of a boy with one hand up, and it hangs one square above the brass nail. A dashed outline shows where it should be')
+def glass(t, num):
+    s = Sheet(700, 292)
+    u, x0, base = 72, 58, 220
 
-    # ---- 4: the last gate
-    W, H = 760, 460
-    b = [rect(0, 0, W, H, '#cfc7b3'), f'<path d="M0 392 H{W} V{H} H0 Z" fill="{STONE}"/>', line(0, 392, W, 392, SOFT, 1.6)]
-    b += [line(x, 392, 400+(x-400)*1.7, H, JOINT, 1.4) for x in range(-40, 820, 62)]
-    b += ['<circle cx="206" cy="292" r="190" fill="#ffe9a8" opacity=".28"/><circle cx="206" cy="292" r="110" fill="#ffe9a8" opacity=".35"/>']
-    b += [f'<path d="M270 392 V190 A130 130 0 0 1 530 190 V392 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>', f'<path d="M298 392 V190 A102 102 0 0 1 502 190 V392 Z" fill="#d8b76a" stroke="{INK}" stroke-width="1.8"/>']
-    ray = lambda a, r: f'{400+r*cos(a):.1f} {190-r*sin(a):.1f}'
-    b += [f'<path d="M{ray(a, 110)} L{ray(a+(.03 if k % 3 else 0), 122 if k % 3 else 118)}'+(f' M{ray(a-.03, 115)} L{ray(a+.03, 115)}' if k % 4 == 1 else '')+f'" stroke="{INK}" stroke-width="2.2" stroke-linecap="round"/>' for k in range(38) for a in [.06+k*(pi-.12)/37]]
-    b += [line(330, 116, 502, 288, INK, 2.2), line(470, 116, 298, 288, INK, 2.2), f'<path d="M386 200 L400 214 L414 200" fill="none" stroke="{INK}" stroke-width="1.8"/>']
-    b += [rect(586, 54, 58, 74, '#2e2b27', f'rx="5" stroke="{INK}" stroke-width="2"'), '<circle cx="615" cy="63" r="3.2" fill="#77706a"/><circle cx="615" cy="119" r="3.2" fill="#77706a"/><ellipse cx="615" cy="91" rx="14" ry="17" fill="#39352f"/>']
-    b += [person('abel', 78, 436, 1.35, 1, -10), keeper(148, 430, 1.3, 1, 60), person('oliver', 582, 436, 1.25, -1, 30), person('alice', 654, 438, 1.2, -1, -36)]
-    b += ['<g transform="translate(400 420)"><path d="M-17 0 C-22 -26 -12 -38 0 -40 C12 -38 22 -26 17 0 Z" fill="#3f4048"/><circle cx="0" cy="-48" r="12" fill="#3f4048"/><path d="M-11 -54 L-10 -68 L-2 -59 Z M11 -54 L10 -68 L2 -59 Z" fill="#3f4048"/><path d="M15 -3 q22 2 18 -16" fill="none" stroke="#3f4048" stroke-width="6" stroke-linecap="round"/></g>']
-    save('4-last-gate.svg', W, H, b, 'A tall closed gate of brass with two fine lines across it that cross at a square corner, and small signs all round the arch. High on the wall beside it hangs a small black plate. The keeper with the lantern, the professor and the two children look at it, and a cat sits in front of the gate')
+    def p(z, y):
+        return x0 + u * z, base - u * y
+    s.arrow(*p(0, 0), *p(8.7, 0), GREY, 1.6, head=9)
+    s.text(692, base + 26, t['depth'], GREY, at='end', size=15)
+    s.arrow(*p(0, 0), *p(0, 2.5), GREY, 1.6, head=9)
+    s.text(14, 28, t['height'], GREY, at='start', size=15)
+    s.rect(p(2, 0)[0] - 4, p(0, 2.4)[1], 8, u * 2.4, BLUE, opacity=.3)
+    s.text(p(2, 0)[0], p(0, 2.4)[1] - 8, t['glass'], BLUE, size=16, bold=True)
+    for z in (2, *POSTS):
+        s.text(p(z, 0)[0], base + 22, str(z), GREY, size=15)
+    for z, colour in zip(POSTS, (ORANGE, INK), strict=True):
+        s.line(*p(0, 0), *p(z, 2), colour, 1.6, dash='6 5')
+        s.line(*p(z, 0), *p(z, 2), INK, 5)
+        s.dot(*p(z, 2), LIGHT, 8)
+        s.ring(*p(z, 2), 8, colour=INK, width=1.4)
+        s.text(p(z, 0)[0] + (12 if z == POSTS[0] else -12), p(z, .35)[1], t['tall'], at='start' if z == POSTS[0] else 'end', size=15)
+        h = 2 * 2 / z
+        s.dot(*p(2, h), colour, 6)
+        s.rect(p(2, h)[0] - 44, p(2, h)[1] - 22, 32, 20, '#ffffff', opacity=.9)
+        s.text(p(2, h)[0] - 28, p(2, h)[1] - 6, num(h if h % 1 else int(h)), colour, size=17, bold=True)
+    s.dot(*p(0, 0), INK, 7)
+    s.text(p(0, 0)[0], base + 24, t['eye'], size=16, bold=True)
+    return s
 
-    # ---- 5: the dots, turned a little and pushed
-    W, H = 760, 380
-    b = [rect(0, 0, W, H, PAPER), rect(30, 20, 700, 340, '#fffdf7', f'stroke="{SOFT}" stroke-width="1.6"')]
-    n, t, (cx, cy) = 7, .05, (450, 180)
-    for i in range(44):
-        for j in range(21):
-            n = (n*16807) % 2147483647
-            x, y = 38+16*(i+(n % 997)/997), 26+16*(j+(n % 1009)/1009)
-            u, v = cx+(x-cx)*cos(t)-(y-cy)*sin(t), cy+(x-cx)*sin(t)+(y-cy)*cos(t)
-            b += [f'<circle cx="{p:.1f}" cy="{q:.1f}" r="1.9" fill="{c}"/>' for p, q, c in ((x, y, INK), (u, v, BLUE)) if 34 < p < 726 and 24 < q < 356]
-    save('5-dots.svg', W, H, b, 'A sheet full of black dots, and the same dots once more in blue, turned a little and pushed. The pairs of dots seem to run in rings round one point to the right of the middle')
 
-    # ---- the play
-    W, H, K = 460, 300, 26
-    to = lambda x, y: (70+K*x, 200-K*y)
-    b = [rect(0, 0, W, H, PAPER), rect(14, 14, 262, 272, GLASS, f'rx="6" stroke="{BRASS}" stroke-width="3"')]
-    b += [line(to(i, 0)[0], 16, to(i, 0)[0], 284, '#8f9cab' if i == 0 else '#c9d6e6', 1.2) for i in range(-2, 8)]+[line(16, to(0, j)[1], 274, to(0, j)[1], '#8f9cab' if j == 0 else '#c9d6e6', 1.2) for j in range(-3, 8)]
-    b += [shade(to, lambda x, y: (2*(x+1)+y, x+1+y), SHADE, .7), shade(to, lambda x, y: (x, y), 'none', 1, f'stroke="{INK}" stroke-width="1.4" stroke-dasharray="4 3"'), nail(*to(0, 0))]
-    b += [rect(296, 74, 148, 148, '#e7cf97', f'rx="8" stroke="{BRASS}" stroke-width="3"')]
-    b += [f'<circle cx="{324+46*j}" cy="{102+46*i}" r="17" fill="#fffdf7" stroke="{INK}" stroke-width="1.6"/>'+text(324+46*j, 109+46*i, '001'[j] if i == 2 else '?', 19, INK if i == 2 else RED) for i in range(3) for j in range(3)]
-    save('play-still.svg', W, H, b, 'On the left the long slanted shadow on the glass and the dashed outline of a boy above the nail. On the right a plate with nine holes: six question marks, and 0 0 1 in the lowest row')
+def road(t, num):
+    s = Sheet(700, 210)
+    s.road(t['road'])
+    return s
+
+
+PICTURES = [village, five, order, pack, foot, glass, road]
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

@@ -1,278 +1,189 @@
 ---
 title: The Village inside the Screen
+form: 2
 ---
 
-::: sofar
-**The story so far.** On Friday the shadow of Oliver had its right shape again, but it stood one step beside him. No gate in the hall under Edmund's shop can bring it over this one step, because each of them leaves the nought where it is. The hall closes at six this evening. At its very end there is a bluish light, and somebody there moves a church.
+The bell tower of Red Roof Village fell over shortly after four, and nobody in the village noticed.
+
+It was Alice's village, and it stood on a screen. The screen was the front of a wooden box with a keyboard, which Edmund had once taken in payment for two keys and a padlock. All afternoon Alice had typed in the corners of her houses. Each corner was a list of two numbers, the steps to the right and the steps up, counted from the foot of the lamp post in the square. The box drew the lines from corner to corner. Then she went to fetch some tea, and Oliver sat down at the keys. He had always wanted to see a tower fall. There was a gate called *quarter turn*, and he sent the tower through it.
+
+| Corner of the tower | Before | After |
+|---|---|---|
+| Foot on the left | $(2,0)$ | $(0,2)$ |
+| Foot on the right | $(3,0)$ | $(0,3)$ |
+| Edge of the roof on the right | $(3,4)$ | $(-4,3)$ |
+| Top | $(2.5,5)$ | $(-5,2.5)$ |
+| Edge of the roof on the left | $(2,4)$ | $(-4,2)$ |
+
+The tower did lie on its side now. But it lay on the other side of the lamp post, two steps up in the air, and nothing held it there. Euclid, the black cat, walked round the box and looked behind it.
+
+![Figure 1. The village before and after. The tower has fallen, but it lies in the air on the other side of the lamp post.](figs/01-en.svg)
+
+What had the gate done to the tower? And how do you make a tower fall so that it lies on the ground afterwards?
+
+## Only the corners
+
+Oliver had not moved a single stone. He had sent five lists of numbers through a linear gate. Such a gate takes the points of a straight line to points of a straight line, or crushes them all into one dot. So it is enough to send the corners and to draw the lines again on the far side. A wall has more points than anyone can type, but the box only needs its two ends.
+
+The card of the gate is a matrix, as at Edmund's: the first column says where $(1,0)$ goes, and the second says where $(0,1)$ goes. In a quarter turn against the clock, the arrow to the right becomes the arrow up, and the arrow up becomes the arrow to the left.
+
+$$R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
+
+The corner $(3,4)$ therefore goes to $3(0,1)+4(-1,0)=(-4,3)$. It works in the same way for every other angle $\theta$. The columns are then $(\cos\theta,\sin\theta)$ and $(-\sin\theta,\cos\theta)$, because $\cos\theta$ and $\sin\theta$ are by definition the steps to the right and up of an arrow of length $1$ at the angle $\theta$, and the second arrow is a quarter turn further on.
+
+There were more keys. Alice had tried them all on a small house.
+
+| Gate | Matrix | What becomes of the house |
+|---|---|---|
+| Turn | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | It lies on its side |
+| Stretch | $\begin{pmatrix}2&0\\0&1\end{pmatrix}$ | It is twice as wide |
+| Lean | $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | Each point goes to the right by its own height |
+| Mirror | $\begin{pmatrix}-1&0\\0&1\end{pmatrix}$ | Right and left are exchanged |
+| Flatten | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | Only the line on the ground is left |
+
+![Figure 2. The same small house after each of the five gates. The dashed house is the one that went in.](figs/02-en.svg)
+
+You can build none of these gates that bends a wall. A round tower cannot be made from a square one with four numbers.
+
+::: {.verse}
+**The Tower**
+
+| The tower lies flat with its bell in the sky,
+| And no one has noticed, and no one asks why.
+| Its corners are numbers, and numbers can't fall.
+| They walk through a gate and come out, that is all.
+| So turn it back once, and the tower will stand.
+| It needs no new stone and no mason at hand,
+| For nothing was broken and nothing was lost:
+| One turn and one turning back, that's what it cost.
 :::
 
-On Saturday morning the shadow was crooked again.
+## One card for many gates
 
-Oliver noticed it when he reached for the jam. His hand went to the jam, and the shadow of his hand went over the edge of the table and up the wall as far as the clock.
+Alice came back with the tea, looked at the screen, and turned the tower back. She did not scold him. She was already wondering what happens when one uses two gates.
 
-"Of course," said the keeper, when they came down the stairs at nine. "Yesterday you called it out and drew it. What is drawn like that keeps as long as the lamps burn, and the lamps burn for one night. Only what has gone through a gate keeps."
+Oliver thought that the order made no difference, as with sugar and milk. She let him try. First stretch the tower and then turn it: $(3,4)$ goes to $(6,4)$ and then to $(-4,6)$. The tower lies there, and it is twice as thick. First turn it and then stretch it: $(3,4)$ goes to $(-4,3)$ and then to $(-8,3)$. The tower lies there, and it is twice as long. The stretch always pulls to the right and left. What it finds in that direction depends on what came before.
 
-"Then we call the lamplighter," said Alice.
+![Figure 3. Above: first stretch, then turn. Below: first turn, then stretch.](figs/03-en.svg)
 
-"On Friday," said the keeper.
+Two gates in a row are one gate, and its matrix is the product. The gate that comes first stands on the right. With $S$ for the stretch,
 
-So the feet of the shadow were at $(2,1)$ once more, two to the right and one up from the nail, and the rest of it lay across the floor like something that one has dropped from a ladder. And they could not go to the bluish light at once. Without the lantern there is no shadow, and the keeper had to go round with it first, because on Saturdays each gate gets a cloth over it. That made a hundred and eleven cloths, now that the red one was gone.
+$$RS=\begin{pmatrix}0&-1\\2&0\end{pmatrix}\qquad\text{and}\qquad SR=\begin{pmatrix}0&-2\\1&0\end{pmatrix}$$
 
-It was after four when they stood before the last door but one.
+This is why the box is so quick. If a village has a million corners and is to go through ten gates, the box does not do ten million multiplications by a matrix. It multiplies the ten cards into one, and then it uses this one card a million times.
 
-## A church in the harbour
+A turn can be undone, and so can a stretch. Oliver believed that it was so with every gate. He flattened the tower and then pressed all the other keys, one after another, to get it back. But flattening sends the corners $(3,0)$ and $(3,4)$ to the same place $(3,0)$. On the far side nobody can know which of the two it was. Every arrow that points straight up lies in the kernel. So Oliver had to type in the tower again.
 
-Behind the door was a workshop, and nothing in it hummed. It buzzed. In the middle stood a table with a top of glass, as high as one square of the floor is wide. A blue light came up through it. And in the glass, small and sharp, seen from above as a pigeon sees it, lay the village. There were the red roofs. There was the stone bridge, and there the jetty, and Alice found Edmund's shop by its crooked chimney.
+## The lamp post and the pack of cards
 
-"Don't lean on it," said a man with a pencil behind each ear. "I've just got the church out of the water."
+Now Alice wanted to move the whole village, three steps to the right and one step up, to make room for a pond. She found no gate for it. The lamp post stands at $(0,0)$, the **origin**, and each matrix sends $(0,0)$ to $(0,0)$. You may turn, stretch and lean as much as you like, and the lamp post stays where it is. A shift is not linear. It is Edmund's red gate over again.
 
-He was an engineer, and he had been moving the church for three weeks. The organist sat in the draught. The church door looked to the left, where the sea is, and the wind blew in at the door and down the organist's neck. So now the people of the village wanted to see how it would look if one turned the church by a quarter, with the door away from the sea.
+One could add the three and the one by hand after each gate. But then it is no longer a matter of multiplying cards. For every step the box would need a card and a note beside it.
 
-"Look here," said the engineer. "I've got a gate for turning." He pulled a lever. The church turned, neatly and with all its corners. It also flew over a street, and it came down in the harbour.
+It was Edmund who helped, and he did it with a pack of see-through cards. He laid one card on the table and numbered it $0$. The next one on top was number $1$, and then came number $2$. "Draw your village on card number one," he said, "and then push the pack crooked."
 
-![Figure 1. The village in the table. The church has turned, and it has not stayed where it was.](figs/1-village.svg)
+He pushed it in such a way that each card moved three steps to the right and one step up over the card below it. Card $0$ stayed where it was. Card $1$ moved by $(3,1)$, card $2$ by twice as much. This is no shift but a lean, with the number of the card as the height, and a lean is linear. The dot that must stay is on card $0$, under the village. On card $1$ everything moves, and everything by the same amount. The lamp post goes along with it.
 
-"It turns about the nail," said Alice at once. The nail was under the glass, in the floor, at the corner of the quay. "Gates always do that. The church stands beside it, so it swings round."
+![Figure 4. The pack before and after the push. Card 0 stays, and the village on card 1 moves with its lamp post.](figs/04-en.svg)
 
-"So I push it to the nail first, with its corner on it. That's one step to the left. Then I turn it. Then I push it back." He sighed. "Turning takes a moment. The gate does all the corners at one go. But I haven't got a gate that pushes. Nobody has. So I do it by hand. The church has two hundred and fourteen corners. From each of them I take one away, then I turn, and then I add one to each of them. Then the organist comes and says that it was better before."
+So each place gets a third number, the number of its card. The place $(x,y)$ is written $(x,y,1)$. These are its **homogeneous coordinates**, and the shift now has a matrix.
 
-Oliver looked at his feet, and then he looked at the place, two squares away, where the feet of his shadow were.
+$$\begin{pmatrix}1&0&3\\0&1&1\\0&0&1\end{pmatrix}\begin{pmatrix}x\\y\\1\end{pmatrix}=\begin{pmatrix}x+3\\y+1\\1\end{pmatrix}$$
 
-"We need a gate that pushes, too," he said.
+The old gates fit into the pack too. Their four numbers stand at the upper left, the shift stands at the upper right, and below is always $0\ 0\ 1$, so that the village stays on card $1$. A linear map followed by a shift is called an **affine map**. All affine maps of the plane are now matrices, and any number of them can again be multiplied into one.
 
-"Then you'll have to queue," said the engineer. "I've been waiting for eleven years."
+And what is drawn on card $0$? A weathercock on the tower points to the east, in the direction $(1,0)$. When the village moves, the tower has another place, but east is still in the same direction. The push must not change it. On card $0$ nothing moves, so directions belong there: $(1,0,0)$ stays $(1,0,0)$. Only a turn or a stretch can change them, because the four numbers at the upper left still act on card $0$. A third number $1$ means a place, and a third number $0$ means a direction. This fits with subtraction. The way from one place to another is their difference, and $1-1=0$.
 
-## The column of ones
+## The tower falls again
 
-On the wall hung the list. It had a line for each corner of the village, nine thousand four hundred and twelve lines.
+Alice now saw what had gone wrong at four o'clock. The gate turns everything about the lamp post, since that is the one place that stays. But a tower falls about its own foot, $(2,0)$. So she shifted the village until the foot stood at the lamp post's place, turned the tower, and shifted everything back.
 
-"That's the church," said the engineer, and he ran his pencil down four of them.
+![Figure 5. Shift the foot to the origin, turn, and shift back.](figs/05-en.svg)
 
-| Corner of the church | right | up | ? |
-|---|---|---|---|
-| by the door | 1 | 0 | 1 |
-| by the organ | 3 | 0 | 1 |
-| behind the organ | 3 | 1 | 1 |
-| by the bell rope | 1 | 1 | 1 |
+These are three matrices, and they make one:
 
-"Three to the right, nought up," read Oliver. "And what's the last one?"
+$$\begin{pmatrix}1&0&2\\0&1&0\\0&0&1\end{pmatrix}\begin{pmatrix}0&-1&0\\1&0&0\\0&0&1\end{pmatrix}\begin{pmatrix}1&0&-2\\0&1&0\\0&0&1\end{pmatrix}=\begin{pmatrix}0&-1&2\\1&0&-2\\0&0&1\end{pmatrix}$$
 
-"One."
+The foot $(2,0,1)$ goes to $(2,0,1)$ and does not move. The edge of the roof, $(2,4,1)$, goes to $(-2,0,1)$, and that is on the ground. The tower fell as a tower should. It fell on the lamp post, and Oliver was very pleased.
 
-"Yes, but what is it?"
+## Two posts and a pane of glass
 
-"It's always one. All the way down." The engineer scratched his head with the pencil that he was not using. "I think that it counts. One corner, one corner, one corner. It was there when I came."
+Up to now the village was as flat as paper. Alice gave each corner one number more, the depth: how many steps it lies ahead of the eye. With the $1$ for places, a corner is now $(x,y,z,1)$. The screen should show what one sees through a pane of glass that stands two steps in front of the eye.
 
-"And the plates?" asked the professor, who had put on his glasses and was bending over the lever. "Why do they have nine holes?"
+Two lamp posts, both $2$ steps high, stand $4$ and $8$ steps away. From the side one sees two similar triangles. The height on the glass is to $2$ as the height of the post is to its depth. So the near post is $2\cdot\frac24=1$ step high on the glass, and the far one $2\cdot\frac28=\frac12$. Twice as far away means half as high.
 
-They did have nine, in three rows. Four of them held the numbers of the turn, 0 −1 over 1 0. The others were filled with a one down on the right and with noughts. "Otherwise it rattles," said the engineer.
+![Figure 6. The view from the side. On the glass, the far lamp post is half as high as the near one.](figs/06-en.svg)
 
-The professor said "Aha", like somebody who has found a third sock.
+The corner $(x,y,z)$ thus appears at $\left(\frac{2x}{z},\frac{2y}{z}\right)$. This is not linear, and no longer affine either: double all three numbers, and you get the same dot on the glass and not one twice as far out. No matrix divides. But a matrix can prepare everything for the division.
 
-## The lowest card
+$$\begin{pmatrix}2&0&0&0\\0&2&0&0\\0&0&1&0\end{pmatrix}\begin{pmatrix}1\\2\\4\\1\end{pmatrix}=\begin{pmatrix}2\\4\\4\end{pmatrix}$$
 
-Alice had sat down on the floor with her back against the leg of the table. She had brought the old pack of cards from the shed, in case Oliver needed cheering up, and he did not look as if cards would help. She laid the pack on the floor and pushed it with her finger, from the top, as one does when one is thinking. It leaned over to the left. She put it straight and pushed it again.
+At the very end the box divides by the last number: $\left(\frac24,\frac44\right)=\left(\frac12,1\right)$. For a place on card $1$ that changes nothing, so all of Alice's older pictures are still right. The division has to wait until the end, because it cannot be multiplied into a card. And it needs a depth greater than $0$. A corner behind the eye would be divided by a negative number and would appear on the glass upside down, so the box leaves such corners out.
 
-Then she stopped, and she bent down until her nose was almost on the floor.
+Directions can be sent through the same gate. Straight ahead is $(0,0,1,0)$. It comes out as $(0,0,1)$, which is the dot $(0,0)$ in the middle of the glass. In that dot the two rails of a straight railway meet, although they meet nowhere in the world. The rail one step to the right appears at $\frac2z$, and that comes as close to $0$ as you like when $z$ grows.
 
-"Oliver," she said. "What does the lowest card do?"
+## The road so far
 
-"Nothing. It lies there."
+![Figure 7. From the corners to the pane of glass.](figs/07-en.svg)
 
-"And the next one?"
+A film with towns and spaceships does what Alice's box did, only with many more corners. It turns, shifts and looks through the glass with cards of this kind, and it divides at the end.
 
-"It goes over a bit. And the one above goes over two bits. Alice, we *know* this one, it's the slide, it makes things crooked, and I'm crooked already."
+::: {.verse}
+**The Lamp Post**
 
-"It makes them crooked if you look at them from the side," said Alice. "But if you're a picture *on* a card! Then you don't get crooked at all. All of the card goes over by the same bit." She pulled a card out, and it was the seven of hearts. "All the seven hearts take one step to the left. And underneath the nought lies on the floor, and nobody has touched it."
-
-"The slide is a gate," said Oliver slowly. "It keeps the two rules. It keeps the nought."
-
-"It *can't* move the nought. It needn't! We've wanted to push the nought away all the time. But we only have to stop standing on it. We have to go one floor up."
-
-![Figure 2. The pack is pushed to the left. The lowest card lies on the nail and stays. The picture on the first floor has gone one step, and the one on the second floor two.](figs/2-pack.svg)
-
-"One floor up," said the engineer. He looked at his list, at all the ones, from the top down to where it curled up on the floor. "It doesn't count," he said. "It's the *floor*."
-
-And he took a handful of screws and a plate with nine holes. One step to the left, for everything that is one floor up:
-
-$$\begin{pmatrix}1&0&-1\\0&1&0\\0&0&1\end{pmatrix}\begin{pmatrix}3\\1\\1\end{pmatrix}=\begin{pmatrix}2\\1\\1\end{pmatrix}$$
-
-"Three less one *times the floor*," said Alice. "On the ground floor that's three less nothing. That's why it never worked out there in the hall. We've been on the ground floor all week."
-
-The church slid one step to the left, all two hundred and fourteen corners of it, and the engineer had not taken away anything from anything. He had to sit down.
-
-## Two plates and one hole
-
-It was ten past five.
-
-"We need two of them," said Oliver, who could suddenly talk fast. "One that puts it straight, that's yesterday's plate, 1 −1 over −1 2, with noughts and a one around it. And one that goes one step to the left. We send my shadow through the one, and then through the other."
-
-"Through *one*," said the engineer. "It takes a quarter of an hour to warm up for a thing that isn't in the list. You close at six. And I have to do the church."
-
-"Then we multiply them into one plate," said Alice. "One can do that. The turner and the stretcher, in the shed."
-
-"All right. It doesn't matter which one you take first," said Oliver. "They're quite different things. The one only makes it straight and the other one only pushes. It's like a hat and gloves."
-
-Alice opened her mouth, and then she looked at him and gave him the pencil. He put the step first and the straightening second. He worked it out neatly, and the engineer tried it in the glass, where it costs nothing.
-
-In the glass there appeared a small grey boy, with straight legs and a proper head and with one hand up. He was exactly over the nail, neither to the right nor to the left. And he hung in the air, one whole square above it.
-
-"It's the right shape," said Oliver after a while.
-
-![Figure 3. The step first and then the straightening. The boy is all right, but he has not come down.](figs/3-hover.svg)
-
-The feet of the shadow are at $(2,1)$, the head is at $(5,4)$ and the hand at $(6,4)$. They must come to $(0,0)$, $(0,3)$ and $(1,2)$. Which of the two jobs has to be done first, and what went wrong with Oliver's plate? And what stands on the one plate that does both? Try it before you read on.
-
-::: {.play #nine-holes}
-![](figs/play-still.svg)
-
-**Nine holes.** Turn the six numbers of the plate until the grey picture lies exactly on the dashed one. The lowest row stays 0 0 1. There are three jobs: push the church one step, turn it on the spot, and bring the shadow home. The first two columns say where a step to the right and a step up go. Find out what the third one says. On paper, send the three corners through your plate, and do not forget the 1.
+| Turn the village, make it lean,
+| Stretch the houses and the green:
+| In the middle, all the same,
+| Stands the lamp post with its flame.
+|
+| Lift it up by just one card,
+| Lean the pack, it isn't hard:
+| Lamp and tower move away.
+| Only winds and headings stay.
 :::
 
-"Look at the feet," said Alice. "You take a step to the left first. Then they're at one, one. That's fine. But then comes the straightening, and that doesn't know that you're finished. It takes *everything* that it gets, and your step as well. It has made a bit of up out of your left."
-
-"So it's not a hat and gloves," said Oliver. "It's a sock and a boot." He turned the paper over. "The red gate was first. Then the green one. So the green one has to come off first, and the red one last. Straighten: two and one go to one and nought. Then the step: nought and nought." He wrote it down, with the first job on the right, where it belongs.
-
-$$\begin{pmatrix}1&0&-1\\0&1&0\\0&0&1\end{pmatrix}\begin{pmatrix}1&-1&0\\-1&2&0\\0&0&1\end{pmatrix}=\begin{pmatrix}1&-1&-1\\-1&2&0\\0&0&1\end{pmatrix}$$
-
-"In mine there was a one where the nought is now," he said. "At the end of the second row. That was the square that I was too high."
-
-## Nine minutes to six
-
-The engineer screwed in nine numbers. The plate had to get warm, and they stood round it and looked at it, which has never yet made anything warmer.
-
-At eight minutes to six by the professor's watch, which is one minute fast, there was a click.
-
-"Up," said the engineer. "One floor up. Shoes off."
-
-Oliver climbed on the glass in his socks and stood over the nail. The shadow came after him, because it had to, first an endless arm and then the rest. For a moment it lay all over the village, from the bridge to the hill. Then it ran together from all sides like water in a sink. There were a head and a hand, and there were two feet, and they stood against his feet, heel to heel.
-
-He lifted one foot. The shadow let go of it and took hold of it again when it came down. He turned round very suddenly, to see if it had moved off. It was there.
-
-"Hello," said Oliver. And because everybody was looking at him: "I only wanted to know if it hears me."
-
-Behind them the engineer was already unscrewing. To the nail, turn, and back again, three jobs on one plate: 0 −1 1, then 1 0 −1, then 0 0 1. He pulled the lever once. The church turned on the spot. Its corner by the door did not move by a hair, and nothing fell into the harbour.
-
-"Now I need something for the rest of the year," said the engineer.
-
-## The last gate
-
-They had a few minutes left, and the end of the hall was only thirty steps away.
-
-The last gate was taller than all the others, and it did not hum. It was shut. Oliver looked for a handle and Alice looked for a keyhole, and there was neither. Two fine lines were cut across the whole of the door, and where they met, they made a corner as square as that of a book. Round the arch ran some writing. The keeper held the lantern up, and Alice read it out.
-
-::: verse
-| Round as a penny you come to my door,
-| and long as an egg you go through.
-| Two of your spokes that were square before
-| are square when I've finished with you.
-:::
-
-"Who has the key?" asked Oliver.
-
-"There has never been a key," said the keeper. "There has been a verse."
-
-Euclid sat down in front of the gate, under the place where the two lines met, as if he had ordered something.
-
-"There's something else up there," said the professor.
-
-High beside the arch, where other gates have nothing at all, something was screwed to the wall. It was not a plate with four numbers and not one with nine. It was a single number, of brass, and it was black with age. The light of the lantern did not reach it. Alice climbed on Oliver's shoulders, and with the tips of her fingers she could just feel two screws.
-
-"Perhaps it's the number of the gate," said Oliver from below. "Like on a house."
-
-"Nobody counts here," said the keeper. "It was black when I came. I have never met anyone who could read it, or who knew what it is the number *of*."
-
-"But what can it say about the gate?" asked Alice. "Four numbers say everything about a gate. What is there left for *one* to say?"
-
-The keeper opened the book, turned to the last page, and turned the book round so that they could see it. The page was empty except for the verse. Then it struck six. The keeper turned the lantern down until it was only a spark, and by this spark they walked home, an hour and a half, eight feet and eight shadows of feet.
-
-![Figure 4. The last gate. It has two lines, one verse and one number, and no keyhole.](figs/4-last-gate.svg)
+In the evening Alice painted the walls on the screen red, and the box showed how much paint she used. The house that leaned needed exactly as much as before. The one that was stretched needed twice as much, and the flattened one needed none. She looked at the matrices. There are four numbers on each card, and none of them says anything about paint. How can one see from them how much larger or smaller a gate makes a wall?
 
 ## The mathematical secret
 
-A step to the side is not a linear map of the plane, because it moves the zero. But write each point $(x,y)$ as $(x,y,1)$. These are its **homogeneous coordinates**. The plane now lies one floor above the zero of a larger space, and there a slide does the step:
+> **Plane pictures.** A $2\times2$ matrix moves each corner. Turning by the angle $\theta$ has the matrix $\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$. If $A$ comes first and then $B$, the matrix is $BA$.
+>
+> **Homogeneous coordinates.** A place $\mathbf v$ is written $(\mathbf v,1)$, and a direction $\mathbf v$ is written $(\mathbf v,0)$. A list $(\mathbf y,w)$ with $w\neq0$ stands for the place $\mathbf y/w$.
+>
+> **Affine maps.** The map $\mathbf v\mapsto A\mathbf v+\mathbf t$ has the matrix $\begin{pmatrix}A&\mathbf t\\\mathbf 0&1\end{pmatrix}$. A product of two such matrices belongs to one map after the other.
+>
+> **Perspective.** With the eye at the origin and the glass at depth $d$, the point $(x,y,z)$ with $z>0$ is seen at $\left(\frac{dx}{z},\frac{dy}{z}\right)$. The matrix gives $(dx,dy,z)$, and then one divides by $z$.
 
-$$\begin{pmatrix}1&0&a\\0&1&b\\0&0&1\end{pmatrix}\begin{pmatrix}x\\y\\1\end{pmatrix}=\begin{pmatrix}x+a\\y+b\\1\end{pmatrix}$$
+In the large matrix, $A$ stands for four numbers, $\mathbf t$ for the column of the shift, and $\mathbf 0$ for a row of two zeros. The arrow $\mapsto$ is read "goes to".
 
-A linear map $A$ followed by a step $\mathbf t$ is called an **affine map**. It fits on one plate too, and two such plates are put together by an ordinary product:
+## Alice's notebook
 
-$$M=\begin{pmatrix}A&\mathbf t\\0&1\end{pmatrix}\qquad\text{sends}\qquad\begin{pmatrix}\mathbf v\\1\end{pmatrix}\quad\text{to}\quad\begin{pmatrix}A\mathbf v+\mathbf t\\1\end{pmatrix}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Move the corners | Five corners, and the lines drawn again | Move a whole picture with few numbers |
+| Product of gates | Ten cards multiplied into one | Many steps at the price of one |
+| No way back | Two corners that land in one dot | Know what cannot be undone |
+| Homogeneous coordinates | A village on card 1 of a leaning pack | Shift with a matrix too |
+| Third number $0$ | A weathercock that keeps its direction | Tell directions from places |
+| Turn about a place | Go to the lamp post, turn, go back | Turn about any point |
+| Perspective | Two lamp posts behind a pane of glass | Draw depth on a flat screen |
 
-In the last column one can read where the point above the nail goes. The job that is done first stands on the right. An arrow from one corner to another gets the last number $1-1=0$. It lies on the ground floor, and so a step does nothing to it: when a church is moved, its walls do not get longer.
+## Think about it
 
-A program that shows a scene in space needs four numbers for each corner and plates with sixteen holes. It multiplies all the jobs into one plate, once. After that each corner goes through one gate only, and it does not matter if there are four corners or four million.
+1. Send the corner $(3,4)$ twice through the gate that leans. Which matrix does both steps at once?
+2. A half turn about the place $(1,2)$: which matrix does it, and where does $(3,2)$ go?
+3. Which place of the plane does the list $(6,9,3)$ stand for? Why does $(6,9,0)$ stand for no place?
 
-## Try it at home: the point that stays
-
-Take two sheets of thin paper. On the first one make a hundred dots with a pen, all over the place. Lay the second one on it and trace all the dots. Now turn the upper sheet a little, by the width of a finger at the edge, and push it wherever you like.
-
-![Figure 5. The same dots twice, the second time turned a little and pushed. Look for the place where nothing has moved.](figs/5-dots.svg)
-
-You see rings. They run round a point, and this point has stayed where it was, although you have pushed the sheet. Push it again, and the point walks off to somewhere else, but there is always one, on the paper or beside it. A turn and a step together are a turn again, about another nail. Only if you push without turning is there no such point, and no rings.
-
-## Puzzles
-
-1. Which plate with nine numbers moves everything two to the right and three down? Where does $(4,5)$ go? Which plate undoes it?
-2. The engineer wants to turn Edmund's shop by a quarter to the left, about its corner $(2,1)$, which must stay where it is. What does the plate look like?
-3. The organist wants a bigger church. One plate makes everything twice as large, seen from the nail, and another one goes one step to the right. The engineer makes one plate of the two, once in the one order and once in the other. Do both churches stand in the same place?
-
-::: answers
-**1.** The rows are 1 0 2, then 0 1 −3, then 0 0 1. The point goes to $(6,2)$. The way back has 1 0 −2, then 0 1 3, then 0 0 1. **2.** Go to the nail, turn, and go back: 0 −1 3, then 1 0 −1, then 0 0 1. Test: $(2,1,1)$ goes to $(2,1,1)$. **3.** No. If one enlarges first, the last column is 1, 0, 1. If one takes the step first, it is enlarged as well, and the last column is 2, 0, 1. The second church stands one step further to the right.
+::: {.answers}
+**Answers.** 1. $(3,4)$ goes to $(7,4)$ and then to $(11,4)$. The product is $\begin{pmatrix}1&2\\0&1\end{pmatrix}$, and $3+2\cdot4=11$. 2. Shift by $(-1,-2)$, turn both numbers into their opposites, and shift back. The result is $\begin{pmatrix}-1&0&2\\0&-1&4\\0&0&1\end{pmatrix}$. So $(3,2)$ goes to $(-3+2,-2+4)=(-1,2)$, which is as far from $(1,2)$ on the left as it was on the right. The place $(1,2)$ stays. 3. It stands for $(2,3)$, since we divide by $3$. One cannot divide by $0$. The list $(6,9,0)$ stands for the direction of the arrow $(6,9)$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real screens do not have a glass floor, but the extra number is there, in each graphics card. It is also not always 1. If you double all three numbers of a point, we agree that it is still the same point, and one gets back to it by dividing by the last number. The programs use this to make far things small, and that dividing is no longer a linear map. And the step itself has not become linear. In the plane it never will be. It is a slide, seen from the first floor.
+**The astronomer without students.** August Ferdinand Möbius held a chair of astronomy in Leipzig. It seems that he was not a good lecturer, and he had to announce his courses as free of charge before students thought them worth taking. In 1827 he published *Der barycentrische Calcul*, on geometry with numbers. In it he introduced homogeneous coordinates and discussed transformations, among them the projective ones, the kind that we needed for the pane of glass. His extra number was there long before any screen.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "August Ferdinand Möbius", MacTutor History of Mathematics Archive.*
 
-On the jetty Clara let Oliver walk up and down in front of her twice. Thomas said good evening only once, and it was meant for both.
+**The teapot from the department store.** In 1975 Martin Newell at the University of Utah took a teapot as the model for a set of coordinates. It was a Melitta pot that he had bought in a department store. He worked out the first coordinates by hand, on graph paper, and from the numbers came a teapot of wire on the screen. For 20 years programmers used this pot to try out light, shade and colour. Like Alice's tower, it had become a list of numbers, and one could turn it without spilling any tea.
 
-Oliver sat down on the edge. The shadow sat down too, in the same place and at the same time.
-
-::: verse
-| My shadow is home, and it sits where I sit.
-| There isn't a gap in between.
-| The cat has walked round us and looked for a bit,
-| and now he won't even be seen.
-:::
-
-"I'd still like to know what the number says," said Alice. "One number, for a whole gate."
-
-The professor had written that in his notebook, with a question mark behind it. From the hill behind the village one could hear two old people who were shouting at each other. The wind carried only one word down to the water, again and again, and a goose joined in.
-
-"What are they shouting?" asked Alice.
-
-Oliver held his hand to his ear. So did his shadow.
-
-"Five," he said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was that? · The astronomer with the dagger**
-
-August Möbius was the son of a dancing teacher. His family wanted him to study law, and in the middle of the first year he changed to what he liked. When somebody wanted to draft him into the Prussian army, he wrote that this was "the most horrible idea I have heard of", and that nobody who dared to propose it would be "safe from my dagger". He became professor of astronomy in Leipzig, and he had to offer his lectures free of charge to get listeners. In 1827 he published *Der barycentrische Calcul*, and in this book he introduced homogeneous coordinates. No screen was waiting for them.
-
-*Source: J. J. O'Connor and E. F. Robertson, "August Ferdinand Möbius", MacTutor.*
-:::
-
-::: card
-**It really exists · A teapot made of numbers**
-
-Martin Newell, a researcher at the University of Utah, bought a teapot in a department store. In 1975 he turned it into a list of numbers. He worked out the first coordinates by hand, on graph paper. For twenty years programmers used his teapot to try out light, shade and colour. A professor at the same laboratory, Ivan Sutherland, offered his Volkswagen Beetle to be measured. The students covered it with a grid of tape. The Computer History Museum shows the teapot, Newell's drawing and the car with the students in its exhibition on the internet.
-
-*Source: "The Utah Teapot", exhibition Revolution, Computer History Museum, computerhistory.org.*
-:::
-
-::: links
-**Next tale:** 7.1, *The Field That Became a Parallelogram*, where somebody is owed five geese and a single number stands in brass.
-
-**Look back:** 3.4, *The Three Tools in the Cigar Box*. There a pack of cards made a house lean. Here it moves a house and leaves it straight, because the picture lies on the card.
-
-**A postcard from the station G9** (Differential Topology): *"Dear Oliver, here all things are soft, and so are their shadows. If you push one, it gives way a little. But where a shadow is folded, there is a crease, and no small push will take it out. We have tried it with an iron. Edmund & Sons, Smooth Shadow Land Branch."*
-
-**In the Math3 Handbook:** A1, section 6.7, definition `def:homogeneous-coordinates`, proposition `prop:affine-matrix`.
-:::
+*Source: "The Utah Teapot", in Revolution, online exhibition of the Computer History Museum, computerhistory.org.*

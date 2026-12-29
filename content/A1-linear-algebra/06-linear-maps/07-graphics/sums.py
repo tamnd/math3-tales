@@ -1,77 +1,76 @@
-"""Check the numbers of tale 6.7: the church that turns on the spot, the pack of cards, and the one plate that brings the shadow home."""
+"""The numbers of A1 6.7: a village of corners goes through small matrices."""
+from math import cos, isclose, radians, sin
 
-
-def mul(m, n):
-    return tuple(tuple(sum(a*b for a, b in zip(r, c, strict=True)) for c in zip(*n, strict=True)) for r in m)
+TOWER = [(2, 0), (3, 0), (3, 4), (2.5, 5), (2, 4)]  # the corners of the bell tower, seen from the lamp post
+HOUSE = [(0, 0), (2, 0), (2, 2), (1, 3), (0, 2)]  # the small house for the table of gates
+FOOT = (2, 0)  # the lower left corner of the tower, about which it falls
+TURN = [[0, -1], [1, 0]]  # a quarter turn against the clock
+WIDE = [[2, 0], [0, 1]]  # twice as wide
+LEAN = [[1, 1], [0, 1]]  # each point goes to the right by its own height
+MIRROR = [[-1, 0], [0, 1]]
+FLAT = [[1, 0], [0, 0]]
+GATES = [TURN, WIDE, LEAN, MIRROR, FLAT]
+SHIFT = (3, 1)  # the village moves three steps to the right and one up
+SEE = [[2, 0, 0, 0], [0, 2, 0, 0], [0, 0, 1, 0]]  # the eye at the origin, the pane at the depth 2
+POSTS = (4, 8)  # the depths of two lamp posts, both 2 steps high
 
 
 def use(m, v):
-    return tuple(sum(a*b for a, b in zip(r, v, strict=True)) for r in m)
+    return tuple(sum(a * b for a, b in zip(row, v, strict=True)) for row in m)
 
 
-def add(u, v):
-    return tuple(a+b for a, b in zip(u, v, strict=True))
+def times(a, b):
+    """The product a b: the gate b comes first."""
+    return [[sum(x * y for x, y in zip(row, column, strict=True)) for column in zip(*b, strict=True)] for row in a]
 
 
-def flat(m, p):
-    """The point p of the plane, one floor up, through the plate m."""
-    x, y, w = use(m, (*p, 1))
-    assert w == 1
-    return x, y
+def card(m, t):
+    """First the gate m, then the shift by t, as one matrix for the card with the number 1."""
+    return [[*m[0], t[0]], [*m[1], t[1]], [0, 0, 1]]
 
 
-def step(a, b):
-    return (1, 0, a), (0, 1, b), (0, 0, 1)
+def divide(v):
+    return tuple(x / v[-1] for x in v[:-1])
 
 
-def wide(m):
-    return (*m[0], 0), (*m[1], 0), (0, 0, 1)
+ONE = [[1, 0], [0, 1]]
+AWAY = card(ONE, (-FOOT[0], -FOOT[1]))
+BACK = card(ONE, FOOT)
+FALL = times(BACK, times(card(TURN, (0, 0)), AWAY))
+FALLEN = [use(TURN, p) for p in TOWER]  # Oliver's tower, that hangs in the air
+LYING = [use(FALL, (*p, 1))[:2] for p in TOWER]  # the tower that falls about its own foot
 
-
-# the pack of cards: the card on floor 0 stays, floor 1 goes one step, floor 2 goes two steps, and the two rules hold
-left = step(-1, 0)
-assert [use(left, (3, 2, z)) for z in range(3)] == [(3, 2, 0), (2, 2, 1), (1, 2, 2)]
-assert use(left, (0, 0, 0)) == (0, 0, 0) and use(left, (0, 0, 1)) == (-1, 0, 1)
-P = [(x, y, z) for x in range(-2, 3) for y in range(-2, 3) for z in range(3)]
-assert all(use(left, add(u, v)) == add(use(left, u), use(left, v)) for u in P for v in P)
-assert all(use(left, tuple(3*a for a in u)) == tuple(3*a for a in use(left, u)) for u in P)
-
-# the church: its corners seen from above, a quarter turn about the nail, and a quarter turn about its own corner (1, 0)
-quarter = wide(((0, -1), (1, 0)))
-church = [(1, 0), (3, 0), (3, 1), (1, 1)]
-assert [flat(quarter, p) for p in church] == [(0, 1), (0, 3), (-1, 3), (-1, 1)]                # in the harbour, where x < 0
-spot = mul(step(1, 0), mul(quarter, step(-1, 0)))
-assert spot == ((0, -1, 1), (1, 0, -1), (0, 0, 1))
-assert [flat(spot, p) for p in church] == [(1, 0), (1, 2), (0, 2), (0, 0)]
-
-# the shadow: slant and step in one plate, and the same two in the wrong order
-G, red = wide(((2, 1), (1, 1))), step(1, 0)
-back = wide(((1, -1), (-1, 2)))
-boy = [(0, 0), (0, 3), (1, 2)]
-wall = [flat(mul(G, red), p) for p in boy]
-assert wall == [(2, 1), (5, 4), (6, 4)] and mul(back, G) == step(0, 0)
-one, wrong = mul(left, back), mul(back, left)
-assert one == ((1, -1, -1), (-1, 2, 0), (0, 0, 1)) and wrong == ((1, -1, -1), (-1, 2, 1), (0, 0, 1))
-assert [flat(one, p) for p in wall] == boy and [flat(wrong, p) for p in wall] == [(0, 1), (0, 4), (1, 3)]
-assert [flat(left, p) for p in wall] == [(1, 1), (4, 4), (5, 4)] and flat(back, (1, 1)) == (0, 1)
-assert flat(back, (2, 1)) == (1, 0) and flat(left, (1, 0)) == (0, 0)
-assert use(one, (3, 3, 0)) == (0, 3, 0)                                                     # from the feet to the head: no step
-
-# 9412 corners, each one with three steps by hand, or with one plate
-assert 112-1 == 111 and 3*214 == 642
-
-# puzzles
-assert flat(step(2, -3), (4, 5)) == (6, 2) and mul(step(-2, 3), step(2, -3)) == step(0, 0) and mul(step(2, -3), step(1, 1)) == step(3, -2)
-about = mul(step(2, 1), mul(quarter, step(-2, -1)))
-assert about == ((0, -1, 3), (1, 0, -1), (0, 0, 1)) and flat(about, (2, 1)) == (2, 1)
-twice = wide(((2, 0), (0, 2)))
-assert mul(step(1, 0), twice) == ((2, 0, 1), (0, 2, 0), (0, 0, 1)) and mul(twice, step(1, 0)) == ((2, 0, 2), (0, 2, 0), (0, 0, 1))
-
-# the sheet with the dots at home: turn by a quarter and push by (4, 2): exactly one point stays
-turn = mul(step(4, 2), quarter)
-assert [(x, y) for x in range(-9, 10) for y in range(-9, 10) if flat(turn, (x, y)) == (x, y)] == [(1, 3)]
-
-# the last gate turns a circle into an egg and leaves two spokes square: for example 2 1 over 1 2
-E, s, t = ((2, 1), (1, 2)), (1, 1), (1, -1)
-assert sum(a*b for a, b in zip(s, t, strict=True)) == 0 == sum(a*b for a, b in zip(use(E, s), use(E, t), strict=True))
-print('sums of 6.7: ok')
+if __name__ == '__main__':
+    assert FALLEN == [(0, 2), (0, 3), (-4, 3), (-5, 2.5), (-4, 2)]
+    assert use(TURN, (3, 4)) == tuple(3 * a + 4 * b for a, b in ((0, -1), (1, 0)))
+    r = radians(30)
+    assert isclose(cos(r + radians(90)), -sin(r)) and isclose(sin(r + radians(90)), cos(r))
+    # the order
+    assert times(TURN, WIDE) == [[0, -1], [2, 0]] and use(times(TURN, WIDE), (3, 4)) == (-4, 6)
+    assert times(WIDE, TURN) == [[0, -2], [1, 0]] and use(times(WIDE, TURN), (3, 4)) == (-8, 3)
+    assert use(WIDE, (3, 4)) == (6, 4) and use(WIDE, (-4, 3)) == (-8, 3)
+    assert use(FLAT, (3, 4)) == use(FLAT, (3, 0)) == (3, 0) and use(FLAT, (0, 1)) == (0, 0)
+    assert all(use(g, (0, 0)) == (0, 0) for g in GATES)
+    # the pack of cards
+    s = card(ONE, SHIFT)
+    assert s == [[1, 0, 3], [0, 1, 1], [0, 0, 1]]
+    assert use(s, (0, 0, 1)) == (3, 1, 1) and use(s, (2, 0, 1)) == (5, 1, 1) and use(s, (1, 0, 0)) == (1, 0, 0) and use(s, (0, 0, 2)) == (6, 2, 2)
+    # the tower falls about its own foot
+    assert FALL == [[0, -1, 2], [1, 0, -2], [0, 0, 1]]
+    assert LYING == [(2, 0), (2, 1), (-2, 1), (-3, .5), (-2, 0)]
+    assert use(TURN, FOOT) == (0, 2) and use(FALL, (*FOOT, 1)) == (*FOOT, 1)
+    # perspective
+    assert use(SEE, (1, 2, 4, 1)) == (2, 4, 4) and divide((2, 4, 4)) == (.5, 1)
+    assert use(SEE, (1, 2, 8, 1)) == (2, 4, 8) and divide((2, 4, 8)) == (.25, .5)
+    assert divide(use(SEE, (2, 4, 8, 1))) == (.5, 1)  # everything doubled: the same dot on the pane, so not linear
+    assert use(SEE, (0, 0, 1, 0)) == (0, 0, 1) and divide((0, 0, 1)) == (0, 0)
+    assert [divide(use(SEE, (1, 0, z, 1)))[0] for z in (4, 8, 100)] == [.5, .25, .02]
+    # think about it
+    assert times(LEAN, LEAN) == [[1, 2], [0, 1]] and use(times(LEAN, LEAN), (3, 4)) == (11, 4)
+    half = [[-1, 0], [0, -1]]
+    assert times(TURN, TURN) == half
+    m = times(card(ONE, (1, 2)), times(card(half, (0, 0)), card(ONE, (-1, -2))))
+    assert m == [[-1, 0, 2], [0, -1, 4], [0, 0, 1]] and use(m, (1, 2, 1)) == (1, 2, 1)
+    assert use(m, (3, 2, 1)) == (-1, 2, 1)
+    assert divide((6, 9, 3)) == (2, 3)
+    print('A1 6.7: all sums are right')
