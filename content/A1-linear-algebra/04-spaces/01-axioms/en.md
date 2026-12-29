@@ -1,238 +1,200 @@
 ---
 title: The Laws of a World
+form: 2
 ---
 
-::: riddle
-| Ask me once and I say yes.
-| Ask me twice and I say no.
-| One of me will light the feast.
-| Two of me, and home you go.
+The clock in Professor Abel's library called like a bird on the hour. Nobody had ever told it which bird it was, so it tried a different one each time, and at ten o'clock on Sunday it was an owl. Under the clock stood a long table, and on the table the professor had laid out five things: a map with arrows on it, a notebook of temperatures, a page of algebra, a box of paints and a sheet of music. A magnifying glass lay on top, to stop the papers from rolling up.
 
-*Chapter 4. The Feast of Lamps*
+"Which of these are vectors?" he asked.
+
+Oliver did not need long. All summer a vector had been an arrow, or the two or three numbers that describe an arrow. The map was full of arrows, and nothing else on the table had a point at the end. So he drew the map towards him and pushed the rest politely away, as one does with somebody else's soup.
+
+Alice did not push anything yet. An arrow is one kind of vector. She wanted to know what the word means when there is no arrow to look at. What must a thing be able to do, to be a vector?
+
+![Figure 1. The five things on the table, and the glass. At the start, Oliver is sure about one of them.](figs/01-en.svg)
+
+## Two things that we do with arrows
+
+Think of what we do with an arrow once we have it. We do two things. We **add**: the second arrow starts where the first one ends, and the sum goes from the start to the end. And we **multiply by a number**: two times an arrow is twice as long, half an arrow is half as long, and minus one times an arrow is the same arrow turned round.
+
+Now look into the notebook. Every evening the professor writes down how many degrees warmer or colder it has been than on the day before, in the morning, at noon and in the evening.
+
+| Change | Morning | Noon | Evening |
+|---|---:|---:|---:|
+| From Monday to Tuesday | +2 | −1 | 0 |
+| From Tuesday to Wednesday | +1 | +3 | −2 |
+| From Monday to Wednesday | +3 | +2 | −2 |
+
+The third row is the sum of the first two. There is no arrow anywhere, and still it makes sense to add: first comes one change, and then the other. It makes sense to multiply too. There is a change that is three times as large, $(+6,-3,0)$, and there is a change that takes everything back, $(-2,+1,0)$.
+
+![Figure 2. Adding and multiplying, on the left with arrows and on the right with changes of temperature.](figs/02-en.svg)
+
+So the professor does not ask what a vector looks like. He asks how it behaves. He took a clean sheet and wrote across the top: *The Constitution of a World*.
+
+## Ten laws
+
+Take a collection $V$ of things of any kind. Suppose that we have a way to add two of its members, and a way to multiply a member by a real number, which is any number on the number line. If the ten laws below hold, the collection is called a **vector space**, and its members are called **vectors**. That is the whole meaning of the word. A thing is a vector because of the world that it lives in.
+
+In the table, $\mathbf u$, $\mathbf v$ and $\mathbf w$ are any members of $V$, and $a$ and $b$ are any numbers. The fat zero $\mathbf 0$ is a member of $V$, and not a number.
+
+| Law | In words | In signs |
+|---:|---|---|
+| 1 | Nobody is thrown out for adding | $\mathbf u+\mathbf v$ is in $V$ |
+| 2 | It does not matter who comes first | $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ |
+| 3 | It does not matter which two begin | $(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$ |
+| 4 | One member, called zero, changes nobody | $\mathbf v+\mathbf 0=\mathbf v$ |
+| 5 | Everybody has an opposite | $\mathbf v+(-\mathbf v)=\mathbf 0$ |
+| 6 | Nobody is thrown out for being multiplied | $a\mathbf v$ is in $V$ |
+| 7 | Two multiplications can be done as one | $a(b\mathbf v)=(ab)\mathbf v$ |
+| 8 | The number 1 changes nobody | $1\mathbf v=\mathbf v$ |
+| 9 | Multiply a sum, or multiply its parts and add | $a(\mathbf u+\mathbf v)=a\mathbf u+a\mathbf v$ |
+| 10 | Add two numbers first, or add the results | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ |
+
+Read the list once more and look for what is not there. No law asks for a length. No law asks for a direction, and none of them mentions a point at the end.
+
+![Figure 3. Three of the laws, drawn with arrows. Each picture reaches the same place by two different ways.](figs/03-en.svg)
+
+The changes of temperature pass all ten. The reason is that a change is three ordinary numbers, and each law is already true for ordinary numbers. In the notebook it is used three times over, for the morning, for noon and for the evening. The zero of this world is the day on which nothing changed, $(0,0,0)$.
+
+## Worlds that fail
+
+A law is easiest to understand where it is broken. Take a bookshelf that is exactly one step above the floor, and all the arrows that start in the corner on the floor and end on that shelf. The arrow $(2,1)$ goes two steps to the right and one up. The arrow $(1,1)$ goes one to the right and one up. Both end on the shelf. Their sum is $(3,2)$, and that is the next shelf. So law 1 fails. Law 4 fails too, because the zero arrow stays in the corner, on the floor.
+
+Next take only the arrows with whole numbers, such as $(1,0)$ and $(4,-7)$. Adding two of them always gives another one, and the zero arrow is there. But half of $(1,0)$ is $(\tfrac12,0)$, which is not a pair of whole numbers. Nine laws hold, and law 6 fails.
+
+![Figure 4. Left: two arrows end on the first shelf, and their sum ends on the second. Right: half of an arrow with whole numbers falls between the points.](figs/04-en.svg)
+
+Laws 1 and 6 are promises about the size of a world. It must be so large that no sum and no multiple ever leads out of it.
+
+## Oliver saves ink
+
+Ten laws seemed a lot to Oliver, and he suspected that some of them were only there to make the number round. Law 8 above all. Anybody can see that one times a thing is the thing. Who needs a law for it? He struck it out, and since he had the pen in his hand, he also invented a cheaper way to multiply. To multiply a pair of numbers, Oliver multiplies the first number and writes $0$ for the second:
+
+$$5\cdot(3,2)=(15,0)$$
+
+Adding stays as it was. Alice went down the list and tried to catch him out. Multiply by $5$ and then by $2$, and you get $(30,0)$. Multiply by $10$, and you get $(30,0)$ again. Law 7 is content. Laws 9 and 10 are content as well, because they hold for the first number, and in the second place both sides are $0$.
+
+But then came $1\cdot(3,2)=(3,0)$. Somebody asks to be left exactly as they are, and loses half of themselves.
+
+![Figure 5. Oliver's way to multiply passes nine laws. Only law 8 sees that a number has gone.](figs/05-en.svg)
+
+This is the work of law 8. It ties the result of a multiplication to the vector that went in. Without it, a multiplication may forget a part of each vector, and the nine other laws never notice. Alice wrote this at the bottom of Oliver's sheet:
+
+::: {.verse}
+**The Law That Slept**
+
+| "That law is idle," Oliver said.
+|     "It hasn't work to do,
+| For one times three is always three,
+|     And one times two is two."
+|
+| He struck it out and dipped his pen
+|     And tried a quicker way,
+| And three-and-two, when told *Stay put*,
+|     Lost half itself that day.
+|
+| Nine laws looked on and found no fault
+|     And wrote a good report.
+| The eighth, which seemed to be asleep,
+|     Got up and went to court.
 :::
 
-::: sofar
-**The story so far.** Oliver and Alice are in the village for the summer. The river is closed, and nobody has got into the garden on the far bank yet. On Saturday they came home from the castle in the east with a book from its library. It is called *The Laws of a World*, and it is due back in a week. In a week there is also the feast of lamps. Clara, who makes all the lamps in the village, has promised something new for it, and since Thursday nobody has seen her at the baker's.
+## The drawer with the glasses
+
+The professor's eyes were not what they had been, and he had a whole drawer of magnifying glasses. One made everything $2$ times as large, another $3$ times, and there was every strength between. In this story, if you look through two glasses at the same time, their strengths multiply. The glasses $2$ and $3$ together make things $6$ times as large.
+
+Alice asked herself if the glasses were a world. To "add" two glasses is to use them together. She drew a ring round the plus sign, so that nobody would take it for the usual one: $2\oplus3=6$. To "multiply a glass by $3$" is to use it three times, and this makes the strength $2\cdot2\cdot2=2^3=8$. The members of this world are all positive numbers.
+
+Where is the zero? The number $0$ is not even in the drawer. But law 4 does not ask for the number $0$. It asks for a member that changes nobody, and that is the glass with strength $1$: a plain piece of window glass. The opposite of the glass $2$ is the glass $\tfrac12$, which makes things half as large, because $2\cdot\tfrac12=1$.
+
+| | Changes of temperature | Glasses |
+|---|---|---|
+| Adding | $(2,-1,0)+(1,3,-2)=(3,2,-2)$ | $2\oplus3=2\cdot3=6$ |
+| The zero | $(0,0,0)$ | $1$ |
+| An opposite | of $(2,-1,0)$: $(-2,1,0)$ | of $2$: $\tfrac12$ |
+| Three times | $(2,-1,0)$ gives $(6,-3,0)$ | $2$ gives $2^3=8$ |
+| Law 10 says | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ | $x^{a+b}=x^a\cdot x^b$ |
+
+All ten laws hold. In the world of glasses they are the rules for powers that one learns at school. So "zero" is the name of a job and not of a number. In each world it is done by whichever member changes nobody.
+
+![Figure 6. The world of the glasses. A step to the right makes things twice as large, and the zero of this world is at 1.](figs/06-en.svg)
+
+## What the laws give for nothing
+
+Could a world have two zeros? Suppose that two glasses, $\mathbf 0$ and $\mathbf 0'$, both say that they change nobody. Then use them together. Because $\mathbf 0'$ changes nobody, the result is $\mathbf 0$. Because $\mathbf 0$ changes nobody, the result is $\mathbf 0'$. There is only one result, so the two are the same.
+
+![Figure 7. Two members both claim to be the zero. Their sum has to be each of them, so they are one.](figs/07-en.svg)
+
+Nothing in this argument is about glass. It uses laws 2 and 4 and nothing more, so it is true in each world that keeps the laws. Two other facts come in the same way.
+
+- **Zero times anything is the zero.** By law 10, $0\mathbf v=(0+0)\mathbf v=0\mathbf v+0\mathbf v$. Take $0\mathbf v$ away on both sides, which law 5 allows, and what is left is $\mathbf 0=0\mathbf v$.
+- **Minus one times a vector is its opposite.** By laws 8 and 10, $\mathbf v+(-1)\mathbf v=(1+(-1))\mathbf v=0\mathbf v=\mathbf 0$.
+
+This is why it is worth the trouble to have laws. Somebody proves a thing once, from the laws, and it is true for arrows, for temperatures, for glasses, and for worlds that nobody has thought of yet. The methods in the rest of this book are of that kind.
+
+Now the table can be cleared. The arrows on the map are vectors, and so are the changes in the notebook. The page of algebra passes too, because $1+2x$ and $3-x$ have a sum, $4+x$, and multiples, and tale 4.2 checks the laws for it. Even the magnifying glass passes, although it was only there to hold the papers down. The box of paints does not. Red and blue make purple, but no paint, added to the purple, brings the empty plate back. Paint has no opposite, and law 5 fails.
+
+## The road so far
+
+![Figure 8. From five things on a table to laws that hold for all of them.](figs/08-en.svg)
+
+The professor hung the constitution on the library door, and under it Alice pinned a notice for visitors who do not like long lists:
+
+::: {.verse}
+**Notice on the Door**
+
+| You need not have a tip or tail,
+| Nor weigh an ounce on any scale.
+| But two of you must make a third
+| Who lives here too. We want your word.
+| And stretched by any number, you
+| Must still be found a member too.
+| There must be one whom we can add
+| And still have only what we had.
+| One times yourself must still be you,
+| And each must have another who
+| Undoes whatever it can do.
+| Keep these, and five small laws beside,
+| And, shape or no shape, step inside.
 :::
 
-On the first page of the book there were ten sentences, and none of them was about anything.
-
-Oliver had read them twice in the coach. With such a title he had hoped for a map at least. "It says that if you have two of them, you can add them," he said. "Two of *what?* It doesn't say!"
-
-So on Sunday morning they carried the book to the person who knows what books are about. Linnet has kept the library of the village for twenty-six years. It is one room, with shelves up to the ceiling, a ladder on wheels, and an old clock that sings like a blackbird when the hour is full. Everything in this room has its place, and at each place there is a label in small, upright letters. That is to say, everything but five things.
-
-The five things lay on the long table under the window. There was a map of the bay with an arrow for each wind. There was a paint box. There was a sheet of music. There was a copybook in which somebody had written down how warm it was on each morning of a year. And there was a piece of paper with algebra on it, which had been left in a cookery book.
-
-"Nine years," said Linnet. She pointed to an empty shelf, and on the label stood *Vectors*. "They told me that some of these five belong up there. They did not tell me which. I don't guess. If a thing stands in the wrong place, it is lost, and it is lost in good order, and that's the worst way."
-
-It took Oliver four seconds. He had pushed, pulled and rowed arrows since the beginning of the summer. He picked up the map. "This one," he said. "A vector is an arrow. The rest is rubbish." He saw Linnet's face. "The rest is something else," he said.
-
-Alice had not picked up anything. She had the book open at the page about nothing.
-
-"Where does it say *arrow?*" she asked.
-
-## Ten sentences
-
-It did not say *arrow*. It did not say *length* or *direction* either. It said, for example, that the sum of two of them is again one of them, and that the order does not matter. There is one that changes nothing when you add it. For each of them there is an opposite one, and the two together make that nothing. If you multiply one of them by a number, the result is again one of them.
-
-"It's like the rules of a game," said Oliver, "and they've forgotten to say what the pieces are."
-
-"Perhaps they haven't forgotten," said Professor Abel. He was standing at the top of the ladder, because from below he had seen a book about trout.
-
-Alice pulled the copybook over. "Take a week," she said. "Seven mornings, seven numbers. Can I add two weeks?"
-
-"What for?" said Oliver.
-
-"It doesn't ask what for. It asks if I can."
-
-She could. Monday to Monday, Tuesday to Tuesday, and there were seven numbers again. There was a week that changed nothing, and it had seven noughts. In January the copybook went below nought without any help, so each week had an opposite one. They went through the ten sentences with a finger, and the copybook obeyed them all. Then they took the piece of paper with the algebra. On it stood $1+2x$ and $3-x$, and the sum was $4+x$, which was algebra again.
-
-The paint box fell at the fourth sentence. There was no jar in it that changes nothing. Then it fell at the fifth. If you have put green into the red, no colour in the world will take it out again. "It comes out brown," said Oliver, "like a cow. We've tried."
-
-"Crafts," said Linnet, and she carried the box to another shelf. The map, the copybook and the algebra she put under *Vectors*, one beside the other. She looked at them for a while. In nine years she had not had a morning like this one.
-
-![Figure 1. The library on Sunday. Three things stand on the shelf for vectors, and the sheet of music still lies on the table.](figs/1-library.svg)
-
-"They have nothing to do with each other," said Oliver.
-
-"They behave the same," said Alice. "Nobody asks them what they *are*."
-
-"And the music?" asked Linnet. They all looked at the sheet of music. How do you add two songs? Nobody knew. "Then it stays on the table," she said, "until somebody does."
-
-The clock on the wall sang eleven times. At the last note the door flew open.
-
-## A hole in the middle
-
-It was Clara. She had on the apron of Thursday, and she carried a flat box under her arm. "I need a book about disobedience," she said.
-
-For the feast the village hangs lanterns in the square. It has done so for as long as anybody can remember. This year it would be electric lamps, a hundred of them, ten rows of ten on wires over the square, because the big wheel at the mill has been running since the sluice is open, and it can turn a dynamo. Each lamp has a handle that goes from nought, which is dark, up to ten. With a hundred lamps you can draw a picture. The children knew this better than anybody.
-
-"And one picture must turn into the next one while people are watching," said Clara. "So I lay the second one on top of the first, and then I take the first one away. That's all I want of them! And they don't do it."
-
-She opened the box. It was her practice board, with nine small lamps in three rows. She set five handles to six, and there was a plus sign. She turned them back and set five others to seven, and there was a cross. Each of the two was as it should be.
-
-"And now watch," said Clara. She made the plus sign again. She laid the cross on it, and turned each of its five handles up by seven. All nine lamps were burning, and the one in the middle, which belongs to both pictures, so brightly that they had to look away. Then she took the cross off again. She turned the same five handles down by seven.
-
-There was the plus sign. In the middle it had a hole. The lamp there was burning at three.
-
-![Figure 2. The practice board four times: the plus sign, the cross, both together, and the plus sign after the cross has been taken away. The number is the place of the handle.](figs/2-hole.svg)
-
-"It was at six," said Clara. "I put seven on it, and I took seven off. I've changed the bulb four times. I've spoken to it."
-
-Linnet pushed the book across the table to her without a word.
-
-There are ten laws on the page, and the little lamp has broken one of them. It has even broken several. Which one was the first? You know everything that they knew: a six, a seven, and a handle that stops at ten. Think about it before you read on.
-
-::: {.play #laws}
-![](figs/play-still.svg)
-
-**Linnet's table.** Choose a world. Try sums and multiples in it, and then say if it belongs on the shelf. If a law is broken, you must have seen it break. On paper, two can play it. One of you thinks of a world, for example the whole numbers from 0 to 20, and says how one adds in it. The other one asks for sums and multiples, and looks for one that falls out of the world.
-:::
-
-Alice wrote a six on the back of her hand, and a seven under it. "That makes thirteen," she said. "Where's thirteen on the handle?"
-
-Clara looked at the handle. After the ten came the wood.
-
-"So it stopped at ten," said Alice, "and the three were gone. Then you took off seven. Ten less seven is three." She looked at the small lamp almost with pity. "It isn't disobedient. It's *full*."
-
-"The sum of two of them is again one of them," read Linnet. She had taken back the book. "Six is a lamp. Seven is a lamp. Thirteen is not a lamp. And I see no opposite either, because nothing is darker than dark." She looked at the box over her glasses, like at somebody who wants to borrow a book and has no card. "This is not a world," she said. "It does not go on the shelf."
-
-Clara sat down on the lowest step of the ladder. She was very tired. "Then I can't add pictures," she said, "and on Saturday there'll be a hundred lamps up there, and I can say good evening with them."
-
-## First reckon
-
-For a time one heard only the clock. Alice was rubbing the sum off her hand with her thumb. Then she stopped.
-
-"It's still there," she said.
-
-"What is?"
-
-"The thirteen. On my hand. The lamp lost the three, but my hand didn't." She was already looking for the pencil. "Clara, you're adding *lamps*. Don't. Add the numbers! Numbers don't stop at ten. You do it all on paper, as big as it wants to be, and below nought too. The lamps don't have to know about it. They only come in at the end, and they show what they can."
-
-![Figure 3. The lamp in the middle. On the left the handle: it stops at ten, and the three are lost. On the right the paper: it goes up to thirteen and comes back to six.](figs/3-paper.svg)
-
-They tried it at once, with Alice at the paper and Clara at the handles. The plus sign, and the cross on top. On the paper stood thirteen, and the lamp showed ten, which was as much as it had. They took off the cross. On the paper stood six, and Clara set the lamp to six.
-
-There was no hole.
-
-Clara looked at the plus sign for a while. "Six," she said, in the voice in which one says the name of somebody who has come home late.
-
-The professor had climbed down. There was a small blackboard at the door, on which Linnet writes who owes her a book. He asked if he might, and he wrote under it: *First reckon, then shine.*
-
-"A list of a hundred numbers," said Linnet, and she wrote a new label. "*That* goes on the shelf. Beside the copybook. The lamps are only its spectacles."
-
-Oliver had not said anything for some time. He had the book now, and he was reading the sentence about multiplying for the third time.
-
-"*By a number*," he said. "What sort of number? Halves? Minus two? The root of something? It says you need numbers, and it doesn't say which!"
-
-They turned the page, and they looked at the back. It did not say.
-
-"What would you have expected?" asked the professor.
-
-"Well, the ordinary ones. All of them, I suppose."
-
-"You *suppose*," said Linnet. She took a slip of paper, wrote *Which numbers?* on it, and laid it in the book. "In this library a question is put where the answer is missing," she said. "Then somebody will find it."
+One thing was left on the table, and that was the sheet of music. The clock had just tried to be a nightingale, and it had not gone well. It would be useful to be able to add something to a song, or to take something away. But how does one add a song to another song?
 
 ## The mathematical secret
 
-A **vector space** is a set $V$ of things that you can add to each other and multiply by numbers, so that ten laws hold for all $\mathbf{u},\mathbf{v},\mathbf{w}$ in $V$ and all numbers $a,b$. A **vector** is a thing that lives in a vector space, and there is no other test.
+> **Definition.** A **real vector space** is a set $V$ with a sum $\mathbf u+\mathbf v\in V$ for all $\mathbf u,\mathbf v\in V$ and a multiple $a\mathbf v\in V$ for all $a\in\mathbb R$, $\mathbf v\in V$, such that for all $\mathbf u,\mathbf v,\mathbf w\in V$ and all $a,b\in\mathbb R$:
+>
+> $\mathbf u+\mathbf v=\mathbf v+\mathbf u$, $\quad(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$, $\quad a(b\mathbf v)=(ab)\mathbf v$, $\quad1\mathbf v=\mathbf v$, $\quad a(\mathbf u+\mathbf v)=a\mathbf u+a\mathbf v$, $\quad(a+b)\mathbf v=a\mathbf v+b\mathbf v$,
+>
+> there is a $\mathbf 0\in V$ with $\mathbf v+\mathbf 0=\mathbf v$ for all $\mathbf v\in V$, and for each $\mathbf v\in V$ there is a $-\mathbf v\in V$ with $\mathbf v+(-\mathbf v)=\mathbf 0$.
+>
+> **Theorem.** In each vector space the zero is unique, each vector has only one opposite, $0\mathbf v=\mathbf 0$, $a\mathbf 0=\mathbf 0$ and $(-1)\mathbf v=-\mathbf v$.
 
-| Law | In signs | In words |
+How to read the signs: $\mathbb R$ is the set of all real numbers, and $\in$ means "is a member of", so $\mathbf v\in V$ says that $\mathbf v$ lives in $V$. Many books, and our handbook, count eight laws and put laws 1 and 6 into the first sentence, as it is done here. The laws are the same.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| 1 | $\mathbf{u}+\mathbf{v}$ is in $V$ | A sum does not fall out of the world |
-| 2 | $\mathbf{u}+\mathbf{v}=\mathbf{v}+\mathbf{u}$ | The order does not matter |
-| 3 | $(\mathbf{u}+\mathbf{v})+\mathbf{w}=\mathbf{u}+(\mathbf{v}+\mathbf{w})$ | With three, start where you like |
-| 4 | $\mathbf{u}+\mathbf{0}=\mathbf{u}$ | There is a nothing |
-| 5 | $\mathbf{u}+(-\mathbf{u})=\mathbf{0}$ | Each one has an opposite |
-| 6 | $a\mathbf{u}$ is in $V$ | A multiple does not fall out either |
-| 7 | $a(b\mathbf{u})=(ab)\mathbf{u}$ | Twice and then half is once |
-| 8 | $1\mathbf{u}=\mathbf{u}$ | Once is no change |
-| 9 | $a(\mathbf{u}+\mathbf{v})=a\mathbf{u}+a\mathbf{v}$ | Multiply the sum or the parts |
-| 10 | $(a+b)\mathbf{u}=a\mathbf{u}+b\mathbf{u}$ | Two and three of it are five of it |
+| Vector space | The list of laws on the library door | Say what vectors are without a drawing |
+| Laws 1 and 6 | A sum stays on its shelf | Know that no result leaves the world |
+| Law 8 | $(3,2)$ goes in and comes out whole | Stop a multiplication that forgets |
+| The zero | A plain window glass | Know who changes nobody |
+| The opposite | The glass $\tfrac12$ behind the glass $2$ | Take back what was added |
+| A proof from the laws | One argument for all worlds | Do the work once |
 
-Arrows obey the laws. So do lists of seven numbers or of a hundred, and so do polynomials like $1+2x$. What follows from the laws alone is true for all of them at once, and you need to prove it once only. For example, nought times anything is nothing. Law 10 gives
+## Think about it
 
-$$0\,\mathbf{u}=(0+0)\,\mathbf{u}=0\,\mathbf{u}+0\,\mathbf{u}$$
+1. Can a world have only one member?
+2. Oliver improves his method. Now he writes $0$ for both numbers, whatever he multiplies: $5\cdot(3,2)=(0,0)$. Which laws are broken this time?
+3. In some world there is a vector $\mathbf v$ with $5\mathbf v=\mathbf 0$. Can $\mathbf v$ be anything other than the zero?
 
-and if you take $0\,\mathbf{u}$ away on both sides, there remains $\mathbf{0}=0\,\mathbf{u}$. Nobody asked in this proof if $\mathbf{u}$ was an arrow, a week in January or a picture of a cat.
-
-To show that something is not a vector space, one case is enough. The lamps have six and seven.
-
-## Try it at home: the telephone that forgets
-
-Take a telephone and find out how loud it can get. Then go down three steps from the top. That is your six. Now press *louder* five times and *softer* five times. Up by five and down by five should be nothing at all.
-
-![Figure 4. Five steps up and five steps down. The dashed steps do not exist, so the way down starts too low.](figs/4-steps.svg)
-
-It ends two steps lower than it began. Two of your five presses met the ceiling. Nobody counted them, and on the way down they are missing. Do it with a friend who does not know why, and ask them to find the thief.
-
-## Puzzles
-
-1. Take only the polynomials of degree exactly 2, such as $x+x^2$ and $1-x^2$. Linnet does not let them on the shelf. Which law do these two break together?
-2. Take only the arrows with two whole numbers, such as $(1,0)$ and $(-3,5)$. The numbers in front may be any numbers. The sum of two of them is always one of them, and there is a nothing and an opposite. Which law fails?
-3. A money changer has a world of his own. In it live the numbers above nought. To "add" two of them, he multiplies them, so 2 and 5 make 10. To "take $u$ three times" means $u\cdot u\cdot u$ for him. All ten laws hold. Who is the nothing in this world? Who is the opposite of 5? What is three times 2?
-
-::: answers
-**1.** The first law. The sum is $1+x$, and its degree is 1. The nothing is missing as well, because nought has no $x^2$ in it. **2.** The sixth. Half of $(1,0)$ is $(\tfrac12,0)$, and that is not in the world. If only whole numbers were allowed in front, it would be a different question, and Oliver has just asked it. **3.** The nothing is 1, because it changes no number when you multiply by it. The opposite of 5 is $\tfrac15$, because the two make 1. Three times 2 is 8.
+::: {.answers}
+**Answers.** 1. Yes, if that member is the zero. Then $\mathbf 0+\mathbf 0=\mathbf 0$ and $a\mathbf 0=\mathbf 0$, so nothing leads out, and each law says only that $\mathbf 0=\mathbf 0$. The empty collection is not a world, because law 4 asks for a member. 2. Only law 8 again. In the laws 7, 9 and 10 both sides are $(0,0)$, and only $1\cdot(3,2)=(3,2)$ goes wrong. 3. No. Multiply by $\tfrac15$. On the right, $\tfrac15\mathbf 0=\mathbf 0$. On the left, laws 7 and 8 give $\tfrac15(5\mathbf v)=1\mathbf v=\mathbf v$. So $\mathbf v=\mathbf 0$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-You do not need all ten laws. The second one can be proved from the others, if you work out $(1+1)(\mathbf{u}+\mathbf{v})$ in two ways, but nearly every book keeps it for the sake of the reader. Some books count eight laws, because they put the first and the sixth into the first sentence and do not number them. A real lamp at ten does not look twice as bright as one at five, because the eye has its own opinion. And a list of temperatures is a vector only if somebody has a use for the sum of two weeks. The laws do not ask for the use. What one gets from them is the right to reckon.
+**A book ahead of its readers.** In 1888 Giuseppe Peano, who taught in Turin, published a book with laws for what he called a linear system. He did not say what its members are. He wrote only "objects", and he named earlier ideas that had led him there, among them those of Hermann Grassmann from 1844. The laws are nearly the ones on the library door, and one of them is $1a=a$, the law that Oliver struck out. For many years the book had little influence. In 1920 the doctoral thesis of Stefan Banach again built such spaces from laws. Peano also counted functions among his objects, and a function has no more of a point at the end than a song has.
 
-## On the landing
-
-Oliver washed the plates of Sunday, because there were still twelve days left of his month, and Alice dried them. He tried to say the laws by heart. There were ten of them, and by the time he had the seventh he had lost the third.
-
-"You need only the four that somebody can break by accident," said Alice.
-
-::: verse
-| Add any two and you stay in the land.
-| Stretch one, and you're in it still.
-| One does nothing, and each has a twin
-| who'll undo it whenever you will.
-:::
-
-"And which was the one with the lamp?" asked Oliver.
-
-"The first line. And then the last."
-
-She hung up the cloth. The evening was so quiet that one could hear the river. Then they heard something else.
-
-It came from the square. It was a low, flat tone, like a bumblebee as large as a horse, and it did not stop. The windows began to hum with it. Somewhere a dog joined in.
-
-"What's *that?*" said Oliver.
-
-"The mayor has bought two horns for his speech," said the professor. He did not turn his head. "He said that this year he wants to be heard."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · An early book**
-
-In 1888 Giuseppe Peano, who taught in Turin, published a book on geometry. In its ninth chapter he wrote down the laws of a linear space, for things that he called only "objects". He gave the credit to others, above all to Hermann Grassmann, whose book of 1844 had been too dark for most readers. Peano's laws are nearly the ones that students learn today. For many years hardly anybody took any notice. It was the doctoral thesis of Stefan Banach, in 1920, that worked with such laws from the ground up again.
-
-*Source: "Abstract linear spaces" and "Giuseppe Peano", MacTutor.*
-:::
-
-::: card
-**Go and see · The library in chains**
-
-Linnet is strict, but her books may move about. In the cathedral of Hereford, in England, there is a library of the 17th century in which each book has a chain at its front cover. The other end of the chain runs on a rod along the shelf. You can take the book down and read it at the desk, and you cannot take it away. The books stand with their backs to the wall, so that no chain gets twisted when somebody opens them. It is the largest library of its kind that still has all its chains, rods and locks.
-
-*Source: "Chained Library", Hereford Cathedral.*
-:::
-
-::: links
-**Next tale:** 4.2, *When a Song Became a Vector*, where somebody adds two noises and gets silence.
-
-**Look back:** 1.7, *A Creature with a Hundred Dimensions*. There a list of a hundred numbers was a picture. Here one may add two of them.
-
-**A postcard from the station F20** (Foundations): *"Dear Linnet, we weigh laws here. One of your ten weighs nothing, because the other nine carry it. Please do not take it out. The readers have grown fond of it. Edmund & Sons, Scales Branch."*
-
-**A postcard from the station S10** (School): *"Dear Alice, below nought it is cool and dry, and things keep well. Whoever says that nothing is darker than dark has never been in our cellar. Edmund & Sons, Frost Cellar Branch."*
-
-**In the Math3 Handbook:** A1, section 4.1, definition `def:vector-space`, propositions `prop:zero-unique` and `prop:scalar-rules`, and example `ex:not-spaces`.
-:::
+*Source: "Abstract linear spaces" and "Giuseppe Peano", MacTutor History of Mathematics Archive.*
