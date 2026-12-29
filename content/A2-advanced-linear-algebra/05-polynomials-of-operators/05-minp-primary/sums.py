@@ -49,7 +49,7 @@ assert mul(T3, D) == quarter and mul(T3, Q) == [0, 0, 0, 1, 0, 1] and rest(mul(T
 for r, own in ((first, T3), (quarter, Q), (third, D)):
     for f in (T3, Q, D):
         assert rest(r, f) == [int(f is own and i == 0) for i in range(len(f)-1)]
-s = [a+b+c for a, b, c in zip(first, quarter+[0], third)]
+s = [a+b+c for a, b, c in zip(first, quarter+[0], third, strict=True)]
 assert s == [1, 0, 0, 0, 0, 0, 0]
 # the same with an own model, and after a change of the axes, so that no room lies on the dials
 B = [[0]*8 for _ in range(8)]
