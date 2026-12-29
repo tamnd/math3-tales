@@ -250,7 +250,34 @@ def scene_p1(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'T1': scene_t1}
+def scene_d11(colour):
+    """The door of the arcade on the pier: twelve lamps with only the fifth one dark, ten levers, and a board with a stripe of paint."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#2c2350"/>', '<circle cx="1010" cy="700" r="46" fill="#fdf0c4"/>']
+    b += [f'<circle cx="{x}" cy="{y}" r="4" fill="#fdf0c4" opacity=".8"/>' for x, y in ((90, 690), (210, 660), (330, 712), (860, 668), (1120, 800), (60, 850), (1150, 930))]
+    b += [f'<path d="M0 {y} q50 -22 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V1500 H0 Z" fill="{c}"/>' for y, c in ((1280, '#27406f'), (1340, '#1f3460'))]
+    b += [f'<path d="M130 1500 V860 Q600 640 1070 860 V1500 Z" fill="{colour}"/>', f'<path d="M100 872 Q600 640 1100 872" fill="none" stroke="{GOLD}" stroke-width="18" stroke-linecap="round"/>']
+    b += [f'<path d="M{160 + 160 * k} 1500 V1130 H{240 + 160 * k} V1500 Z" fill="#fff" opacity=".12"/>' for k in range(6)]
+    b += [f'<rect x="150" y="868" width="900" height="96" rx="14" fill="{INK}"/>']
+    for k in range(12):
+        x = 194 + 74 * k
+        if k == 4:
+            b += [f'<circle cx="{x}" cy="916" r="25" fill="#3b3b52" stroke="#8b8ba0" stroke-width="4"/>']
+        else:
+            b += [f'<circle cx="{x}" cy="916" r="38" fill="#ffd866" opacity=".28"/>', f'<circle cx="{x}" cy="916" r="25" fill="#ffd866" stroke="#fff3c4" stroke-width="4"/>']
+    for k in range(10):
+        x = 268 + 74 * k
+        b += [line(x, 1040, x + (14 if k % 2 else -14), 988, '#d8d3e6', 8), f'<circle cx="{x + (14 if k % 2 else -14)}" cy="986" r="11" fill="{RED}"/>', f'<rect x="{x - 15}" y="1034" width="30" height="16" rx="5" fill="{INK}"/>']
+    b += ['<path d="M430 1500 V1200 Q600 1090 770 1200 V1500 Z" fill="#ffe9b0"/>', line(600, 1146, 600, 1500, '#e2c57a', 5)]
+    b += [f'<rect x="800" y="1130" width="220" height="220" rx="10" fill="{PAPER}" stroke="{WOOD}" stroke-width="10"/>']
+    b += [line(830, y, x, y, INK, 9) for y, x in ((1170, 985), (1204, 940))]
+    b += [f'<path d="M812 1244 H1008 V1326 q-24 18 -40 0 t-50 2 t-56 -2 t-50 0 Z" fill="{BLUE}"/>', line(1020, 1350, 1020, 1500, WOOD, 12), line(800, 1350, 800, 1500, WOOD, 12)]
+    b += [f'<rect y="1500" width="{W}" height="300" fill="#efe6d0"/>', f'<rect y="1494" width="{W}" height="14" fill="{WOOD}"/>']
+    b += [line(x, 1508, x - (600 - x) * .35, 1800, '#d9caa6', 5) for x in range(30, 1200, 114)]
+    b += [person('oliver', 220, 1660, 2.4, 1, 60), person('alice', 380, 1665, 2.4, 1, 20), person('abel', 1010, 1660, 2.4, -1, 10), cat(690, 1690, 2.0)]
+    return b
+
+
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
