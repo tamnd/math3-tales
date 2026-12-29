@@ -1,120 +1,279 @@
-"""The pictures of A1 10.2. The strips, the steps and the shadows are drawn from the numbers of the tale."""
-from math import cos, hypot, pi, sin
+"""The nine pictures of A1 10.2: the duck pond, the rulers and the frog."""
+from math import cos, hypot, radians, sin
 
-from kit import BLUE, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import B2, BOX, FROG, HOUSE, Q1, Q2, plank
 
-WILLIAM = ('bernard', dict(coat='#b07a3c', hair='#6b4a2e'))
-FAST, SLIPPED, MENDED = (.6, .8), (1, 0), (.8, -.6)
-BRASS = '#d9a92e'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-class Plan:
-    """The stage from above: the nail is at (x, y) of the picture, and one metre is u wide."""
-
-    def __init__(self, x, y, u):
-        self.x, self.y, self.u = x, y, u
-
-    def at(self, p):
-        return self.x+self.u*p[0], self.y-self.u*p[1]
-
-    def seg(self, p, q, c, w=2, extra=''):
-        return line(*self.at(p), *self.at(q), c, w, extra)
-
-    def strip(self, d, a, b, c=BRASS):
-        """A strip in the direction d from a to b metres, with a notch at each metre."""
-        out = [self.seg((a*d[0], a*d[1]), (b*d[0], b*d[1]), INK, 13), self.seg((a*d[0], a*d[1]), (b*d[0], b*d[1]), c, 10)]
-        for k in range(1, int(b)+1):
-            x, y = self.at((k*d[0], k*d[1]))
-            out.append(line(x+d[1]*6, y+d[0]*6, x-d[1]*6, y-d[0]*6, INK, 2.5))
-        return out
-
-    def dot(self, p, r, c, extra=''):
-        return disc(*self.at(p), r, c, extra)
-
-    def cross(self, p, c=RED, s=9):
-        x, y = self.at(p)
-        return line(x-s, y-s, x+s, y+s, c, 5)+line(x-s, y+s, x+s, y-s, c, 5)
-
-    def label(self, p, s, dx=0, dy=0, size=22, c=INK):
-        x, y = self.at(p)
-        return text(x+dx, y+dy, s, size, c)
+GREEN, RED, WATER, WOOD = '#398d76', '#a65d5d', '#cfe3ea', '#b08a5b'
+TEXT = {
+    'en': dict(
+        first='first ruler', second='second ruler', post='post', house='duck house', plank='the plank: 5 m', short='1.08 m are missing', sep=', ', m=' m',
+        fits=['60°: too short', '90°: it fits', '120°: too long'], way='the way: ', board='5 m plank', key='orange: a plank of 5 m, laid along the way',
+        bad='the rulers of William', good='a pair that one can trust', q=['b₁', 'b₂'], p=['q₁', 'q₂'], length='grey: the length of each ruler', angle='beside it: the angle between the two',
+        east='east', north='north', frog='frog', c1='2 along q₁', c2='1 backwards along q₂', true='true: 3 and 4', wrong='shadows: 5 and 5.5',
+        floor='floor: 1² + 2² = 5', stick='stick: 5 + 2² = 9 = 3²', table='the table of the certificate', ask='all questions at once',
+        five='5 along the bank', out='3.46 over the water', new='√37 ≈ 6.08 m', bank='bank',
+        road=[('Two rulers', 'each 1 metre long'), ('Third part', 'the angle counts'), ('Orthonormal', 'length 1, angle 90°'),
+              ('Ask each ruler', 'one product'), ('Coordinates', 'no equations'), ('Pythagoras', 'the true length')],
+        titles=['A pond from above: a way of 3 and 4 metres at 60 degrees round the pond, and a plank of 5 metres that ends before the duck house',
+                'Three triangles with the sides 3 and 4 at 60, 90 and 120 degrees. The third side is 6.08, 5 and 3.61',
+                'Two tables of products: 1, one half, one half, 1 for the leaning rulers, and 1, 0, 0, 1 for the orthonormal pair',
+                'A frog at (2, 1) and a crooked cross of two rulers. The shadows are 2 and minus 1',
+                'Two leaning rulers: the shadows 5 and 5.5 are longer than the true numbers 3 and 4',
+                'A box with the sides 1, 2 and 2, the diagonal of its floor and the long diagonal',
+                'The product of Q transpose and Q is the identity matrix, and Q transpose times the frog is (2, minus 1)',
+                'The duck house at 5 along the bank and 3.46 over the water, with a plank of 6.08 metres',
+                'Six steps: two rulers, the third part, orthonormal, ask each ruler, coordinates, Pythagoras']),
+    'vi': dict(
+        first='thước thứ nhất', second='thước thứ hai', post='cọc', house='nhà vịt', plank='tấm ván: 5 m', short='hụt 1,08 m', sep='; ', m=' m',
+        fits=['60°: ván hụt', '90°: vừa khít', '120°: ván thừa'], way='đường đi: ', board='ván 5 m', key='màu cam: tấm ván 5 m đặt dọc theo đường đi',
+        bad='hai thước của bác William', good='cặp thước tin được', q=['b₁', 'b₂'], p=['q₁', 'q₂'], length='ô xám: độ dài của từng thước', angle='ô bên cạnh: góc giữa hai thước',
+        east='đông', north='bắc', frog='ếch', c1='2 theo q₁', c2='lùi 1 theo q₂', true='đúng: 3 và 4', wrong='bóng: 5 và 5,5',
+        floor='đáy: 1² + 2² = 5', stick='gậy: 5 + 2² = 9 = 3²', table='bảng trong giấy chứng nhận', ask='hỏi mọi câu cùng lúc',
+        five='5 dọc theo bờ', out='3,46 ra mặt nước', new='√37 ≈ 6,08 m', bank='bờ ao',
+        road=[('Hai chiếc thước', 'đều dài 1 mét'), ('Phần thứ ba', 'góc cũng phải tính'), ('Trực chuẩn', 'dài 1, góc 90°'),
+              ('Hỏi từng thước', 'một phép tích'), ('Tọa độ', 'không cần giải hệ'), ('Pythagoras', 'độ dài đúng')],
+        titles=['Ao vịt nhìn từ trên: đường vòng 3 mét và 4 mét ở góc 60 độ, và tấm ván 5 mét không tới nhà vịt',
+                'Ba tam giác có hai cạnh 3 và 4 ở góc 60, 90 và 120 độ. Cạnh thứ ba là 6,08, 5 và 3,61',
+                'Hai bảng tích: 1, một phần hai, một phần hai, 1 cho hai thước nằm nghiêng, và 1, 0, 0, 1 cho cặp trực chuẩn',
+                'Con ếch ở (2; 1) và chữ thập gồm hai thước đặt xoay. Hai cái bóng là 2 và trừ 1',
+                'Hai thước nằm nghiêng: hai cái bóng 5 và 5,5 dài hơn hai số đúng 3 và 4',
+                'Chiếc thùng có cạnh 1, 2 và 2, đường chéo đáy và đường chéo dài',
+                'Tích của Q chuyển vị và Q là ma trận đơn vị, và Q chuyển vị nhân với con ếch là (2; trừ 1)',
+                'Nhà vịt ở 5 dọc theo bờ và 3,46 ra mặt nước, với tấm ván 6,08 mét',
+                'Sáu bước: hai chiếc thước, phần thứ ba, trực chuẩn, hỏi từng thước, tọa độ, Pythagoras']),
+}
 
 
-def mix(a, u, b, v):
-    return a*u[0]+b*v[0], a*u[1]+b*v[1]
+def corner(s, x, y, a, b, r=14):
+    p, q = (r * cos(radians(a)), -r * sin(radians(a))), (r * cos(radians(b)), -r * sin(radians(b)))
+    s.poly([(x + p[0], y + p[1]), (x + p[0] + q[0], y + p[1] + q[1]), (x + q[0], y + q[1])], stroke=INK, width=1.5, closed=False)
 
 
-def boards(w, h, step=44):
-    return [rect(0, 0, w, h, '#ead6b2')]+[line(0, y, w, y, '#d3b98c', 1.5) for y in range(step, h, step)]
+def ruler(s, x0, y0, d, k, colour, first=0, last=1, wide=11):
+    """A ruler of one metre with ten marks, from (x0, y0) in the direction d."""
+    n = hypot(*d)
+    c, e = d[0] / n, d[1] / n
+    def at(a, b):
+        return x0 + a * k * c - b * e, y0 - a * k * e - b * c
+    s.poly([at(first, 0), at(last, 0), at(last, wide), at(first, wide)], fill=colour, stroke=INK, width=1.2, opacity=.85)
+    for i in range(1, 10):
+        s.line(*at(first + (last - first) * i / 10, 0), *at(first + (last - first) * i / 10, wide * (.75 if i == 5 else .45)), INK, 1)
 
 
-NAIL = f'stroke="{INK}" stroke-width="2.5"'
-STOOL = f'stroke="{PAPER}" stroke-width="3"'
+def duck(s, x, y, k=1.0, look=1):
+    s.add(f'<g transform="translate({x} {y}) scale({k * look} {k})"><path d="M-14 -8C-8 -2 6 -2 9 -10L9 -14C2 -10 -8 -16 -17 -15Z" fill="#fff" stroke="{INK}" stroke-width="1.4"/>'
+          f'<circle cx="10" cy="-19" r="6" fill="#fff" stroke="{INK}" stroke-width="1.4"/><path d="M15 -20l8 2l-8 2z" fill="{ORANGE}"/><circle cx="12" cy="-20.500" r="1.200" fill="{INK}"/></g>')
 
-# ---- 1: the cable is too short (a scene on the stage)
-b = [rect(0, 0, 760, 390, '#efe3cf'), f'<path d="M0 0 H92 C70 90 74 170 46 236 H0 Z M760 0 H668 C690 90 686 170 714 236 H760 Z" fill="#9b2f3f" stroke="{INK}"/>']
-b += [f'<path d="M0 236 H760 V390 H0 Z" fill="#d2b07c" stroke="{INK}"/>', *(line(380+(x-380)*.8, 236, x, 390, '#b38f5a', 1.5) for x in range(-60, 860, 92))]
-nail = (150, 356)
-f3 = (nail[0]+3*92, nail[1])
-s4 = (f3[0]+4*40, f3[1]-4*25)
-b += [line(*nail, 600, 356, INK, 12), line(*nail, 600, 356, BRASS, 9), line(*nail, nail[0]+4.4*40, nail[1]-4.4*25, INK, 11), line(*nail, nail[0]+4.4*40, nail[1]-4.4*25, BRASS, 8)]
-b += [line(nail[0]+k*92, 350, nail[0]+k*92, 362, INK, 2.5) for k in range(1, 5)]+[line(nail[0]+k*40, nail[1]-k*25-6, nail[0]+k*40, nail[1]-k*25+6, INK, 2.5) for k in range(1, 5)]
-b += [line(*f3, *s4, WOOD, 3, 'stroke-dasharray="3 8"'), line(s4[0]-11, s4[1]-7, s4[0]+11, s4[1]+7, '#fff', 6), line(s4[0]-11, s4[1]+7, s4[0]+11, s4[1]-7, '#fff', 6)]
-end = (nail[0]+(s4[0]-nail[0])*.80, nail[1]+(s4[1]-nail[1])*.80-32)
-b += [person('oliver', end[0]-34, 330, 1.0, 1, -4), f'<path d="M{nail[0]} {nail[1]} C220 300 380 330 {end[0]+9:.0f} 257" fill="none" stroke="{BLUE}" stroke-width="5"/>']
-b += [disc(*nail, 9, BRASS, NAIL), person('alice', 330, 262, .8, 1, 8), person(WILLIAM, 650, 330, 1.0, -1, 20), person('clara', 88, 340, 1.0, 1, 14), cat(700, 262, .8, INK, -1)]
-save('1-short.svg', 760, 390, b, 'A stage with two strips of brass that start at a nail. A chalk cross is on the boards. A boy holds the end of a blue cable, and it does not reach the cross')
 
-# ---- 2: the cable is the judge
-P = Plan(330, 300, 48)
-b = boards(660, 480)
-b += [f'<circle cx="330" cy="300" r="{5*48}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="4 9"/>']
-pts = []
-for k in range(41):
-    a = -k/40*pi
-    d = (cos(a*.2048), sin(a*.2048))      # from 0 to −36.87 degrees
-    pts.append(P.at(mix(3, d, 4, FAST)))
-b += [f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="{RED}" stroke-width="3" stroke-dasharray="7 7"/>']
-b += P.strip(FAST, 0, 4.5)
-b += [f'<g opacity=".4">{"".join(P.strip(SLIPPED, 0, 3.4))}</g>', *P.strip(MENDED, 0, 3.4), f'<g opacity=".4">{"".join(P.strip((-.8, .6), 0, 3.4))}</g>']
-q, p, r = mix(3, MENDED, 4, FAST), mix(3, SLIPPED, 4, FAST), mix(3, (-.8, .6), 4, FAST)
-b += [P.seg((2.4, -1.8), q, INK, 2.5, 'stroke-dasharray="3 7"'), P.seg((0, 0), q, BLUE, 5), P.cross(p, '#a08c6c'), P.cross(q), P.cross(r, '#a08c6c')]
-b += [P.dot((0, 0), 9, BRASS, NAIL), P.label((1.2, -.9), '3', -20, 26, 26), P.label((3.6, -.2), '4', 22, 20, 26), P.label((2.4, .7), '5', -14, -10, 28, BLUE)]
-b += [f'<path d="M{330+48*.45*.6+0:.1f} {300-48*.45*.8:.1f} l{48*.45*.8:.1f} {48*.45*.6:.1f} l{-48*.45*.6:.1f} {48*.45*.8:.1f}" fill="none" stroke="{INK}" stroke-width="2.5"/>']
-save('2-swing.svg', 660, 480, b, 'The stage from above. A loose strip turns about a nail, and a chalk cross moves with it along a dashed curve. A circle of radius 5 goes round the nail. The cross meets the circle where the strips are square')
+def house(s, x, y, name):
+    s.rect(x - 24, y - 24, 48, 48, SAND, INK, 2, 3)
+    s.line(x - 24, y, x + 24, y, INK, 1.5)
+    s.text(x, y - 32, name, size=16, bold=True)
 
-# ---- 3: the shadows of the stool
-b = boards(760, 430)
-for x0, d, steps in ((70, SLIPPED, (2, 2)), (430, MENDED, (1, 2))):
-    P = Plan(x0+(0 if d == SLIPPED else 6), 270, 92)
-    s = (2, 1)
-    b += P.strip(FAST, 0, 2.55)+P.strip(d, 0, 2.7 if d == SLIPPED else 1.6)
-    for e, n, dx, dy in ((d, steps[0], 0, 34), (FAST, steps[1], -30, -4)):
-        t = (n*e[0], n*e[1])
-        b += [P.seg(s, t, INK, 2.5, 'stroke-dasharray="3 7"'), P.dot(t, 6, INK), P.label(t, str(n), dx if d == SLIPPED or e is FAST else -26, dy if d == SLIPPED or e is FAST else 26, 26)]
-    m = (steps[0]*d[0], steps[0]*d[1])
-    z = mix(steps[0], d, steps[1], FAST)
-    b += [arrow(*P.at((0, 0)), *P.at(m), RED, 4, 14), arrow(*P.at(m), *P.at(z), RED, 4, 14)]
-    b += [P.dot(s, 13, GREEN, STOOL), P.dot((0, 0), 9, BRASS, NAIL)]
-    if d == SLIPPED:
-        b += [P.cross(z, RED, 8)]
-b += [line(396, 20, 396, 410, INK, 2)]
-save('3-stool.svg', 760, 430, b, 'Twice the same green stool. On strips that lean, the shadows are 2 and 2, and two steps and two steps lead past the stool. On square strips the shadows are 1 and 2, and these steps lead to the stool')
 
-# ---- the still picture of the play
-P = Plan(230, 250, 44)
-b = boards(640, 400)+[f'<circle cx="230" cy="250" r="{5*44}" fill="none" stroke="{BLUE}" stroke-width="2.5" stroke-dasharray="4 9"/>']
-b += P.strip(FAST, 0, 5)+P.strip(SLIPPED, 0, 6)
-z = mix(3, SLIPPED, 4, FAST)
-u = (z[0]/hypot(*z)*5, z[1]/hypot(*z)*5)
-b += [P.seg((3, 0), z, INK, 2.5, 'stroke-dasharray="3 7"'), P.seg((0, 0), u, BLUE, 5), P.cross(z), P.dot((0, 0), 9, BRASS, NAIL), P.label((1.5, 0), '3', 0, 34, 26), P.label((4.2, 1.6), '4', 30, 14, 26), P.label(u, '5', -34, 6, 26, BLUE), P.label(z, '?', 34, 10, 34)]
-b += [f'<path d="M{230+5.4*44:.0f} 285 a60 60 0 0 1 -24 50 m2 -16 l-3 16 l16 2" fill="none" stroke="{RED}" stroke-width="4" stroke-linecap="round"/>']
-save('play-still.svg', 640, 400, b, 'The stage from above with two strips. The blue cable ends before the cross, and a red arrow shows that the loose strip can turn')
+def pond(t, num):
+    s, k, x0, y0 = Sheet(700, 395), 76, 120, 330
+    s.path(f'M30 {y0}C10 200 60 60 250 40C420 20 660 50 680 180C690 260 670 {y0} 620 {y0}Z', WATER, '#8fb4c0', 1.5)
+    s.rect(0, y0, 700, 65, '#dfe6cf')
+    hx, hy = x0 + HOUSE[0] * k, y0 - HOUSE[1] * k
+    turn = x0 + 3 * k
+    s.line(x0, y0, turn, y0, INK, 3, '7 5')
+    s.line(turn, y0, hx, hy, INK, 3, '7 5')
+    ruler(s, x0, y0, (1, 0), k, BLUE, wide=-11)
+    ruler(s, x0, y0, B2, k, GREEN)
+    d = hypot(*HOUSE)
+    ex, ey = x0 + HOUSE[0] / d * 5 * k, y0 - HOUSE[1] / d * 5 * k
+    s.line(x0, y0, ex, ey, WOOD, 11)
+    house(s, hx, hy, t['house'])
+    s.line(ex + 4, ey - 3, hx - 26, hy + 18, RED, 2.5, '3 5')
+    s.text(ex + 30, ey - 52, t['short'], RED, at='end', size=16, bold=True)
+    s.text(x0 + 150, y0 - 128, t['plank'], '#7a5b33', at='end', size=16, bold=True)
+    s.dot(x0, y0, INK, 8)
+    s.text(x0 - 14, y0 - 10, t['post'], at='end', size=16, bold=True)
+    s.text(x0 + 1.1 * k, y0 + 32, t['first'], BLUE, size=15)
+    s.text(x0 + 30, y0 - 84, t['second'], GREEN, at='end', size=15)
+    s.text(x0 + 2.2 * k, y0 + 54, '3' + t['m'], size=17, bold=True)
+    s.text((turn + hx) / 2 + 18, (y0 + hy) / 2 + 24, '4' + t['m'], at='start', size=17, bold=True)
+    s.text(x0 + 46, y0 - 14, '60°', at='start', size=15)
+    for x, y, look in ((560, 230, -1), (610, 280, -1), (250, 90, 1), (180, 130, 1), (590, 130, -1)):
+        duck(s, x, y, 1, look)
+    return s
+
+
+def three(t, num):
+    s = Sheet(700, 270)
+    for i, (deg, x0) in enumerate(((60, 30), (90, 300), (120, 535))):
+        k, y0 = 40, 205
+        bx = x0 + 3 * k
+        cx, cy = bx + 4 * k * cos(radians(deg)), y0 - 4 * k * sin(radians(deg))
+        d = plank(deg)
+        ux, uy = (cx - x0) / d / k, (cy - y0) / d / k
+        s.line(x0, y0, x0 + ux * 5 * k, y0 + uy * 5 * k, ORANGE, 9)
+        s.line(x0, y0, cx, cy, INK, 2, '6 4')
+        s.line(x0, y0, bx, y0, BLUE, 3)
+        s.line(bx, y0, cx, cy, GREEN, 3)
+        s.dot(cx, cy, INK, 6)
+        s.text((x0 + bx) / 2, y0 + 20, 3, BLUE, size=16, bold=True)
+        s.text((bx + cx) / 2 + 12, (y0 + cy) / 2 + 6, 4, GREEN, at='start', size=16, bold=True)
+        s.text((x0 + bx) / 2 + 10, 246, t['fits'][i], size=16, bold=True)
+        s.text((x0 + cx) / 2 - 14, (y0 + cy) / 2 - 10, num(d, 0 if deg == 90 else 2) + t['m'], at='end', size=15)
+    s.text(350, 266, t['key'], '#9a5a10', size=14)
+    return s
+
+
+def tables(t, num):
+    s = Sheet(700, 250)
+    for x0, names, rows, words, colour in ((95, t['q'], [[1, .5], [.5, 1]], t['bad'], RED), (445, t['p'], [[1, 0], [0, 1]], t['good'], GREEN)):
+        s.text(x0 + 80, 30, words, colour, size=17, bold=True)
+        for j in range(2):
+            s.text(x0 + 40 + j * 82, 66, names[j], size=18, italic=True)
+            s.text(x0 - 16, 108 + j * 62, names[j], at='end', size=18, italic=True)
+            for i in range(2):
+                s.cell(x0 + j * 82, 76 + i * 62, 78, 58, num(rows[i][j]), GREY if i == j else ('#fff' if not rows[i][j] else RED), .35 if i == j else .3, bold=True)
+                s.rect(x0 + j * 82, 76 + i * 62, 78, 58, stroke=INK, width=1.2, r=4)
+    s.text(350, 234, f"{t['length']}, {t['angle']}", size=15)
+    return s
+
+
+def frog(t, num):
+    s, k, x0, y0 = Sheet(700, 420), 130, 270, 300
+    s.arrow(x0 - 150, y0, x0 + 380, y0, GREY, 1.5)
+    s.arrow(x0, y0 + 80, x0, y0 - 275, GREY, 1.5)
+    s.text(x0 + 380, y0 + 22, t['east'], '#666', at='end', size=14)
+    s.text(x0 + 10, y0 - 262, t['north'], '#666', at='start', size=14)
+    def at(v):
+        return x0 + v[0] * k, y0 - v[1] * k
+    s.line(*at((-.75 * Q1[0], -.75 * Q1[1])), *at((2.25 * Q1[0], 2.25 * Q1[1])), PALE, 2)
+    s.line(*at((-1.2 * Q2[0], -1.2 * Q2[1])), *at((1.4 * Q2[0], 1.4 * Q2[1])), PALE, 2)
+    ruler(s, x0, y0, Q1, k, BLUE)
+    ruler(s, x0, y0, Q2, k, GREEN, wide=11)
+    a, b, f = at((2 * Q1[0], 2 * Q1[1])), at((-Q2[0], -Q2[1])), at(FROG)
+    s.line(x0, y0, *a, BLUE, 4)
+    s.line(x0, y0, *b, GREEN, 4)
+    s.line(*a, *f, GREY, 2, '6 5')
+    s.line(*b, *f, GREY, 2, '6 5')
+    corner(s, *a, 233.13, -36.87)
+    corner(s, *b, 143.13, 53.13)
+    s.dot(*a, BLUE, 6)
+    s.dot(*b, GREEN, 6)
+    s.add(f'<g transform="translate({f[0]:.1f} {f[1]:.1f})"><ellipse rx="17" ry="11" cy="2" fill="#6f9a4f" stroke="{INK}"/><circle cx="-7" cy="-8" r="5" fill="#6f9a4f" stroke="{INK}"/><circle cx="7" cy="-8" r="5" fill="#6f9a4f" stroke="{INK}"/><circle cx="-7" cy="-8" r="1.800"/><circle cx="7" cy="-8" r="1.800"/></g>')
+    s.text(f[0] + 24, f[1] + 8, f"{t['frog']} (2{t['sep']}1)", at='start', size=17, bold=True)
+    s.text(a[0] - 6, a[1] - 14, t['c1'], BLUE, size=16, bold=True)
+    s.text(b[0] + 14, b[1] + 22, t['c2'], GREEN, at='start', size=16, bold=True)
+    s.text(x0 + 30, y0 - 118, 'q₁', BLUE, at='end', size=18, italic=True)
+    s.text(x0 - 60, y0 - 76, 'q₂', GREEN, at='end', size=18, italic=True)
+    return s
+
+
+def leaning(t, num):
+    s, k, x0, y0 = Sheet(700, 410), 72, 110, 365
+    def at(v):
+        return x0 + v[0] * k, y0 - v[1] * k
+    h = at(HOUSE)
+    s.line(x0, y0, x0 + 6.4 * k, y0, PALE, 2)
+    s.line(x0, y0, *at((5.6 * .5, 5.6 * B2[1])), PALE, 2)
+    s.poly([(x0, y0), at((3, 0)), h, at((2, 4 * B2[1]))], fill=SAND, stroke=GREY, width=1.5, opacity=.6)
+    s.line(x0, y0, *at((3, 0)), BLUE, 8)
+    s.line(x0, y0, *at((2, 4 * B2[1])), GREEN, 8)
+    s5, s55 = at((5, 0)), at((5.5 * .5, 5.5 * B2[1]))
+    s.line(h[0], h[1], *s5, GREY, 2, '6 5')
+    s.line(h[0], h[1], *s55, GREY, 2, '6 5')
+    corner(s, *s5, 90, 180)
+    corner(s, *s55, 240, 330)
+    s.dot(*s5, RED, 7)
+    s.dot(*s55, RED, 7)
+    s.dot(*h, INK, 7)
+    s.text(h[0] + 14, h[1] + 6, t['house'], at='start', size=16, bold=True)
+    s.text(at((3, 0))[0], y0 + 26, 3, BLUE, size=18, bold=True)
+    s.text(s5[0], y0 + 26, 5, RED, size=18, bold=True)
+    s.text(at((2, 4 * B2[1]))[0] - 14, at((2, 4 * B2[1]))[1] + 2, 4, GREEN, at='end', size=18, bold=True)
+    s.text(s55[0] - 14, s55[1] + 4, num(5.5), RED, at='end', size=18, bold=True)
+    s.text(x0 + .5 * k, y0 + 24, 'b₁', BLUE, size=17, italic=True)
+    s.text(x0 + 6, y0 - 60, 'b₂', GREEN, at='end', size=17, italic=True)
+    s.text(690, 40, t['true'], BLUE, at='end', size=16, bold=True)
+    s.text(690, 66, t['wrong'], RED, at='end', size=16, bold=True)
+    return s
+
+
+def box(t, num):
+    s, k, x0, y0 = Sheet(700, 320), 100, 120, 270
+    def at(x, y, z):  # y goes to the right, x to the back
+        return x0 + y * k * 1.05 + x * 62, y0 - z * k * .95 - x * 40
+    w, d, h = BOX
+    c = {(x, y, z): at(x * w, y * d, z * h) for x in (0, 1) for y in (0, 1) for z in (0, 1)}
+    s.poly([c[0, 0, 0], c[0, 1, 0], c[1, 1, 0], c[1, 0, 0]], fill=SAND, stroke=None)
+    for p in c:
+        for i in range(3):
+            q = tuple(1 if j == i else v for j, v in enumerate(p))
+            if q != p:
+                back = p[0] == 1 and p[1] == 0 or q[0] == 1 and q[1] == 0 or (p == (0, 0, 0) and False)
+                hidden = (1, 0, 0) in (p, q)
+                s.line(*c[p], *c[q], GREY if hidden else INK, 1.5 if hidden or back else 2, '5 5' if hidden else '')
+    s.line(*c[0, 0, 0], *c[1, 1, 0], BLUE, 3, '8 4')
+    s.line(*c[0, 0, 0], *c[1, 1, 1], ORANGE, 4)
+    a, b = c[0, 0, 0], c[0, 1, 0]
+    s.text((a[0] + b[0]) / 2, y0 + 24, 2, size=17, bold=True)
+    s.text((b[0] + c[1, 1, 0][0]) / 2 + 12, (b[1] + c[1, 1, 0][1]) / 2 + 14, 1, size=17, bold=True)
+    s.text(c[1, 1, 0][0] + 14, (c[1, 1, 0][1] + c[1, 1, 1][1]) / 2, 2, at='start', size=17, bold=True)
+    s.text(440, 215, t['floor'], BLUE, at='start', size=17, bold=True)
+    s.text(440, 110, t['stick'], ORANGE, at='start', size=17, bold=True)
+    return s
+
+
+def product(t, num):
+    s = Sheet(700, 290)
+    up, down = [[num(v) for v in Q1], [num(v) for v in Q2]], [[num(Q1[0]), num(Q2[0])], [num(Q1[1]), num(Q2[1])]]
+    def rows(i, j):
+        return (BLUE, .2) if i == 0 else (GREEN, .2)
+    def cols(i, j):
+        return (BLUE, .2) if j == 0 else (GREEN, .2)
+    for y, right, answer, words in ((40, down, [['1', '0'], ['0', '1']], t['table']), (182, [['2'], ['1']], [['2'], ['−1']], t['ask'])):
+        s.matrix(40, y, up, w=52, h=38, fill=rows)
+        s.text(176, y + 45, '×', size=20)
+        w, _ = s.matrix(202, y, right, w=52, h=38, fill=cols if len(right[0]) == 2 else None)
+        s.text(202 + w + 26, y + 45, '=', size=20)
+        s.matrix(202 + w + 52, y, answer, w=52, h=38, fill=(lambda i, j: (GREY, .35) if i == j else ('#fff', .1)) if len(right[0]) == 2 else rows)
+        s.text(690, y + 45, words, at='end', size=15)
+    s.text(92, 26, 'Qᵀ', size=17, bold=True)
+    s.text(256, 26, 'Q', size=17, bold=True)
+    s.text(420, 26, 'I', size=17, bold=True)
+    s.text(92, 168, 'Qᵀ', size=17, bold=True)
+    s.text(228, 168, 'v', size=17, bold=True)
+    return s
+
+
+def new_plank(t, num):
+    s, k, x0, y0 = Sheet(700, 380), 76, 120, 320
+    s.path(f'M30 {y0}C10 200 60 60 250 40C420 20 660 50 680 180C690 260 670 {y0} 620 {y0}Z', WATER, '#8fb4c0', 1.5)
+    s.rect(0, y0, 700, 60, '#dfe6cf')
+    hx, hy = x0 + HOUSE[0] * k, y0 - HOUSE[1] * k
+    s.line(x0, y0, hx, hy, WOOD, 11)
+    s.line(x0, y0, hx, y0, BLUE, 3, '7 5')
+    s.line(hx, y0, hx, hy, GREEN, 3, '7 5')
+    ruler(s, x0, y0, (1, 0), k, BLUE, wide=-11)
+    ruler(s, x0, y0, (0, 1), k, GREEN)
+    corner(s, hx, y0, 90, 180)
+    house(s, hx, hy, t['house'])
+    s.dot(x0, y0, INK, 8)
+    s.text(x0 - 14, y0 + 24, t['post'], at='end', size=16, bold=True)
+    s.text((x0 + hx) / 2 + 40, y0 + 34, t['five'], BLUE, size=16, bold=True)
+    s.text(hx + 12, (y0 + hy) / 2 + 40, t['out'], GREEN, at='start', size=15, bold=True)
+    s.text(x0 + 130, y0 - 150, t['new'], '#7a5b33', size=17, bold=True)
+    for f in (.3, .48, .66):
+        duck(s, x0 + (hx - x0) * f, y0 - (y0 - hy) * f - 2, 1.05)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((pond, three, tables, frog, leaning, box, product, new_plank, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
