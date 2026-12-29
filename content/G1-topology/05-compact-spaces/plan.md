@@ -22,7 +22,7 @@ G1, Chapter 5, sections 5.1 to 5.6. This page is for writers. It tells the end.
 | Wednesday morning | 5.3 Joining the Wonderful Suitcases | Two strings make a square. If a rug covers one thread of it, it covers a whole strip, and a few strips are enough | so Oliver wants infinitely many. That is Chapter 9 |
 | Wednesday, late | 5.4 Suitcases That Are Nearly the Same | A dealer has cheaper ones. In each world with a ruler they are as good. The world of the dealer has none. Oliver loses | but the letter has a back, and there it says Topolia |
 | Thursday morning | 5.5 A Small Tidy World round Every House | From the tower, Topolia goes on without end. Round each house there is a piece that can be packed. One more point, and the whole land closes like a ball | so it can go on the coach, if the machines at the border do not spoil it |
-| Thursday evening | 5.6 The Gate That Keeps the Suitcase Shut | At the customs gate a packed thing goes in and an endless one comes out. They must find the gate that gives back a packed world for each packed world. The coach leaves | the letter with the wax arrives |
+| Thursday evening | 5.6 The Gate That Keeps the Suitcase Shut | At the customs house a packed thing goes in and an endless one comes back. Oliver sends the button through each gate. If Far goes to Far, the gate gives back a packed world for each packed one. The coach leaves without the professor, because nobody has to bring bad news any more | a letter with the print of a key in its wax arrives. The palace asks for a directory |
 
 ## Who finds what
 
