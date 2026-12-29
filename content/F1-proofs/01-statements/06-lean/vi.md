@@ -240,7 +240,7 @@ Người thư ký nói "Không" nghĩa là: dòng này không suy ra được t�
 
 Có một chương trình làm đúng công việc của người thư ký. Tên nó là **Lean**. Từ đây đến phần câu đố, chỗ nào trông lạ mắt quá thì bạn cứ bỏ qua. Tàu vẫn chạy như thường. Đây là tờ giấy của Oliver trong Lean:
 
-```lean
+```
 theorem night_train
     (Lamp Stuck Two : Prop)
     (sign : Stuck → Lamp)
@@ -253,7 +253,7 @@ Sau chữ `theorem` là một cái tên. `Prop` là chữ của Lean cho một �
 
 Còn đây là làn khói của Oliver buổi chiều hôm ấy:
 
-```lean
+```
 theorem smoke
     (One Stove : Prop)
     (sign : One → Stove)
