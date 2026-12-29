@@ -78,6 +78,7 @@ It has the heading "Ask for the most". 4.1: *the tallest: look at the neighbours
 - Heights in cushions above the floor: F 20, E 17, S 11, C 18, M 19, P 16, H 17, O 14, T 15, L 13. For equal heads one needs 3, 9, 2, 1, 4, 3, 6, 5 and 7 cushions, and that makes 40.
 - The order at six o'clock, and on the first trial at seven, is F, E, S, C, M, P, H, O, T, L. It has six quarrels.
 - The rope of 4.2 is E, M, S, C, O, F, T, H. The ring is M, S, C, O, F, T, H. Left over are E, P and L. The shortest rope that can get stuck has six people.
+- At nine o'clock, in 4.4, the order is S, M, E, P, O, F, T, C, H, L, with two quarrels, H and L, and L and S.
 - At the beginning of 4.5 the order is E, M, S, P, O, F, T, C, H, L, with one quarrel, H and L. The part L, E, M, S turned round gives S, M, E, L, P, O, F, T, C, H, with no quarrel.
 - The paper of the champion has F, E, P, T, H, M, L, O, C, S. No two people who are neighbours there are neighbours in the seating of the children.
 - There are 181,440 ways round the bench. It is the same number as in 2.5. In 622 of them there is no quarrel.
@@ -114,5 +115,5 @@ In Vietnamese:
 ## For the next chapter
 
 - Only lamp 5 is lit.
-- The photograph hangs over the door from now on. Nobody pulls a face on it, and one person is on it twice.
+- The photograph hangs over the door from now on. Nobody pulls a face on it, and Edmund is on it twice.
 - The woman with the feather hat wants to hang up what is left of her hat, and in the next hall there is no hook free.
