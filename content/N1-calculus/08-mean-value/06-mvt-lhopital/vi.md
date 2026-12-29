@@ -34,7 +34,7 @@ Họ cho hai con ngựa đi một phút rồi đo. Con ngựa của bác thợ x
 
 "Tôi hỏi khoảnh khắc đầu tiên," bà thẩm phán nói, "chứ không hỏi phút đầu tiên."
 
-Thế là họ quay về vạch, và lần này nửa phút thì bác thư ký đóng dấu. Con ngựa đi được mười ba mét bảy mươi lăm, con ngựa cái tám mét bảy mươi lăm. Thế là hơn một lần rưỡi một chút. Sau một phần mười phút là năm mươi chín xăng-ti-mét và ba mươi mốt. Cuối cùng bác đóng dấu sau một phần trăm phút. Bác đóng nhanh đến nỗi sau đó phải ngồi xuống, lần đầu tiên từ khi mọi người biết bác. Trên băng giấy này là sáu mi-li-mét, trên băng giấy kia là ba.
+Thế là họ quay về vạch, và lần này nửa phút thì bác thư ký đóng dấu. Con ngựa đi được mười ba mét bảy mươi lăm, con ngựa cái tám mét bảy mươi lăm. Thế là hơn một lần rưỡi một chút. Sau một phần mười phút là năm mươi chín xăng-ti-mét và ba mươi mốt. Cuối cùng bác đóng dấu sau một phần trăm phút. Bác đóng nhanh đến nỗi sau đó phải ngồi xuống, lần thứ ba trong tuần này. Trên băng giấy này là sáu mi-li-mét, trên băng giấy kia là ba.
 
 | Sau | con ngựa | con ngựa cái | gấp mấy lần |
 |---|---|---|---|
