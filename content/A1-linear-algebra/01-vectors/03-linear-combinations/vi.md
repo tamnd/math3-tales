@@ -1,239 +1,193 @@
 ---
-title: Ba ngọn đèn kỳ diệu
+title: Con mèo nằm trên đèn xanh lam
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Con mèo Euclid đang ở trong một khu vườn khóa kín bên kia sông, và trưa thứ Bảy thì sông cấm thuyền. Bức tượng đã rời khỏi góc đài quan sát cũ, nên bây giờ người ta nhìn lọt được qua chỗ hở giữa hàng bạch dương vào trong vườn. Khuya thứ Ba, ngọn đèn bên hàng giậu sáng màu đỏ, rồi màu xanh lá, rồi nó đợi. Oliver giơ chiếc đèn lồng lên. Nó màu vàng, vì họ chẳng có chiếc nào khác.
+Alice có bốn mươi mốt lọ màu, mà không lọ nào có màu của bầu trời chiều hôm qua. Cô đã thử pha. Pha xong trông giống bát canh. Vì thế tối hôm sau, khi giáo sư Abel bảo rằng ông làm được màu ấy bằng ba chiếc đèn mà không cần chút màu vẽ nào, cô là người đầu tiên chạy lên gác xép.
+
+Gác xép là căn phòng tối nhất trong nhà. Trên bàn có một đèn đỏ, một đèn xanh lá và một đèn xanh lam, cả ba cùng chiếu lên một tấm vải trắng. Mỗi đèn có một núm vặn với các vạch từ 0 đến 10. Vặn về 0 thì đèn tắt. Vặn đến 10 thì đèn sáng hết cỡ, đến 5 thì sáng bằng một nửa như thế. "Trong ba chiếc đèn có bao nhiêu màu?" giáo sư hỏi.
+
+![Hình 1. Ba chiếc đèn, ba núm vặn và một tấm vải trắng. Chỗ nào có hai ánh sáng cùng chiếu vào thì chúng cộng lại.](figs/01-vi.svg)
+
+Oliver đã đếm xong. Đèn nào cũng chỉ có bật hoặc tắt, ba đèn thì được $2\cdot2\cdot2=8$ màu, kể cả màu tối đen. Cậu viết số 8 vào một mẩu giấy rồi gấp lại, để lát nữa đem ra khoe.
+
+## Công thức pha gồm ba con số
+
+Ánh sáng rất dễ ghi thành danh sách. Thành phần thứ nhất cho biết có bao nhiêu ánh sáng đỏ chiếu tới tấm vải, thành phần thứ hai là ánh sáng xanh lá, thành phần thứ ba là ánh sáng xanh lam. Mỗi vạch trên núm vặn cho một đơn vị. Vậy ba chiếc đèn là ba vector trong $\mathbb R^3$, tập hợp các danh sách gồm ba số:
+
+$$\mathbf r=(1;0;0),\qquad \mathbf g=(0;1;0),\qquad \mathbf b=(0;0;1)$$
+
+Các chữ này lấy từ tên màu trong tiếng Anh, là *red*, *green* và *blue*. Vặn một núm tức là nhân chiếc đèn ấy với một số. Cho cả ba đèn chiếu lên một tấm vải tức là cộng lại. Alice vặn đèn đỏ đến 7, đèn xanh lá đến 3, đèn xanh lam đến 9, và bầu trời chiều hôm qua hiện ra:
+
+$$7\mathbf r+3\mathbf g+9\mathbf b=(7;\ 3;\ 9)$$
+
+Nhân mỗi vector với một số rồi cộng tất cả lại, ta được một **tổ hợp tuyến tính** của các vector ấy. Những số đứng trước, ở đây là $7$, $3$ và $9$, gọi là các **hệ số**. Có thể nghĩ đến một công thức nấu ăn. Các vector là những thứ có sẵn trong tủ bếp, còn hệ số cho biết lấy mỗi thứ bao nhiêu. Hệ số cũng có thể bằng 0, nếu ta không cần đến chiếc đèn ấy.
+
+| Màu | Núm đỏ | Núm xanh lá | Núm xanh lam | Ánh sáng trên vải |
+|---|---:|---:|---:|---|
+| Vàng | 10 | 10 | 0 | $(10;10;0)$ |
+| Cam | 10 | 4 | 0 | $(10;4;0)$ |
+| Tím | 5 | 0 | 9 | $(5;0;9)$ |
+| Bầu trời chiều hôm qua | 7 | 3 | 9 | $(7;3;9)$ |
+| Trắng | 10 | 10 | 10 | $(10;10;10)$ |
+| Tối đen | 0 | 0 | 0 | $(0;0;0)$ |
+
+![Hình 2. Công thức pha màu trời chiều. Mỗi núm vặn có một hệ số riêng.](figs/02-vi.svg)
+
+Oliver mở mẩu giấy ra nhìn số 8. Chỉ tính các vạch nguyên thôi, mỗi núm đã có 11 vị trí, vậy là có $11\cdot11\cdot11=1331$ công thức. Mà giữa hai vạch bao giờ cũng còn vặn được vào một chỗ nữa. Cậu cất mẩu giấy vào túi.
+
+Ai hay pha màu vẽ sẽ không tin bảng này, vì màu vẽ đỏ trộn với màu vẽ xanh lá không ra màu vàng. Đèn thì thêm ánh sáng vào tấm vải tối. Màu vẽ thì bớt ánh sáng của tờ giấy trắng. Bát canh của Alice là từ đó mà ra, và trong truyện này ta chỉ cộng ánh sáng.
+
+## Euclid đi ngủ
+
+Chín giờ tối, cửa hé mở và Euclid bước vào. Euclid là con mèo của giáo sư. Nó đen tuyền và không quan tâm đến màu sắc. Nhưng đèn thì ấm.
+
+::: {.verse}
+**Tối nay không có màu tím**
+
+| Euclid lên gác xép,
+| Dạo một vòng xem qua.
+| Đèn đỏ: không buồn ngó,
+| Đèn xanh lá: tránh xa.
+|
+| Đèn xanh lam ấm áp,
+| Lại đủ rộng để nằm.
+| Chú xoay mình ba lượt,
+| Khoanh tròn như trăng rằm.
+|
+| Ai cần pha màu tím
+| Cho bức tranh tối nay
+| Nhớ khép cửa cho kỹ
+| Kẻo mèo đến nằm ngay.
 :::
 
-Chiếc đèn lồng vàng là câu trả lời đúng. Người ngạc nhiên nhất là Oliver, người đang cầm nó.
+Trong nhà này chưa ai dời được Euclid đi đâu, nên tối ấy coi như mất đèn xanh lam. Giáo sư lục trong hộp và tìm thấy một chiếc đèn nữa. Đèn này màu vàng, mỗi vạch cho $\mathbf y=(1;1;0)$, với chữ y trong *yellow*. Oliver yên tâm. Lúc nãy có ba chiếc đèn, bây giờ vẫn có ba chiếc đèn.
 
-Bên kia sông, ngọn đèn sáng tắt hai cái thật nhanh, như một người gật đầu. Rồi nó hỏi tiếp. Đỏ, đỏ, đỏ, xanh lá. Và nó lại đợi trong bóng tối.
+Alice muốn có màu tím $(5;0;9)$. Cô vặn cả ba núm suốt mười lăm phút. Tấm vải hết màu cam lại sang màu vàng chanh, rồi màu xanh như quả táo non, nhưng không lúc nào thành màu tím. Nhìn vào danh sách thì thấy lý do. Ba hệ số $x$, $y$, $z$ có là số nào đi nữa, tổng vẫn là
 
-Oliver giơ đèn lồng lên lần thứ hai, đầy tự tin. Không có gì xảy ra. Cậu giơ cao hơn. Cậu đung đưa nó. Cậu cầm lộn ngược nó cho đến khi nó tắt. Cứ mười lăm phút, ngọn đèn trong vườn lại hỏi đúng câu ấy, đỏ, đỏ, đỏ, xanh lá, kiên nhẫn như một cô giáo, và đến nửa đêm thì nó thôi.
+$$x\,(1;0;0)+y\,(0;1;0)+z\,(1;1;0)=(x+z;\ y+z;\ 0)$$
 
-"Lần đầu nó bảo đỏ với xanh lá, thì vàng là đúng," Oliver nói trên đường về. "Lần sau nó cũng bảo đỏ với xanh lá, thì vàng lại sai. Chẳng ra làm sao cả."
+Thành phần thứ ba luôn bằng 0. Cả ba đèn đều không có chút xanh lam nào, nên không cách pha nào có được xanh lam.
 
-"Lần sau nó nói đỏ ba lần cơ mà," Alice nói.
+![Hình 3. Con mèo nằm trên đèn xanh lam. Đèn vàng vào thay, nhưng thành phần xanh lam của mọi màu pha ra vẫn bằng 0.](figs/03-vi.svg)
 
-## Màu của con bò ướt
+Tệ hơn nữa, chiếc đèn vàng chẳng đem đến điều gì mới. Bản thân màu vàng pha được từ hai đèn kia: $\mathbf y=\mathbf r+\mathbf g$. Vậy ba chiếc đèn này làm được màu gì thì chỉ hai đèn đỏ và xanh lá cũng làm được. Chẳng hạn, $6\mathbf r+0\mathbf g+4\mathbf y$ và $10\mathbf r+4\mathbf g$ là hai công thức cho cùng một màu cam $(10;4;0)$.
 
-Trên gác xép, Alice có ba mươi mốt lọ màu, và chẳng bao giờ có đúng lọ cô cần. Sáng thứ Tư, cô lấy lọ đỏ và lọ xanh lá. Cô múc mỗi thứ một thìa ra đĩa, trộn lên, rồi hai anh em nhìn cái đĩa một lúc.
+Khi trong một nhóm có vector nào đó là tổ hợp tuyến tính của các vector còn lại, ta nói nhóm ấy **phụ thuộc tuyến tính**. Cho vector đó về nghỉ, ta không mất màu nào. Khi không vector nào là tổ hợp của các vector còn lại, nhóm ấy **độc lập tuyến tính**, và vector nào cũng cần. Đỏ, xanh lá và xanh lam độc lập tuyến tính, vì mỗi đèn có một thứ ánh sáng mà hai đèn kia không có.
 
-"Thế này mà là vàng à?" Oliver hỏi.
+![Hình 4. Ba vector trong không gian. Mũi tên vàng nằm trong mặt phẳng của đỏ và xanh lá, còn mũi tên xanh lam chỉ ra ngoài mặt phẳng ấy.](figs/04-vi.svg)
 
-Nó màu nâu. Đúng cái màu nâu của một con bò vừa đứng ngoài mưa.
+Hình 4 cho thấy cùng điều đó bằng mũi tên. Mọi màu pha từ đỏ và xanh lá nằm trong một mặt phẳng. Mũi tên vàng cũng nằm trong mặt phẳng này. Chỉ có mũi tên xanh lam đi ra khỏi đó.
 
-"Đấy, đã bảo là *chẳng* ra làm sao mà," Oliver nói, và cậu có vẻ khá hài lòng.
+## Hai mũi tên trên giấy
 
-Giáo sư vừa lên để hỏi xem nhà có bữa sáng không. Ông cũng nhìn cái đĩa. "Trong hai thứ này, khu vườn gửi cho các cháu thứ nào?" ông hỏi. "Màu đỏ hay màu xanh?"
+Gác xép lúc này sặc mùi mèo ấm, nên cả nhà xuống bàn bếp làm tiếp. Trên giấy kẻ ô, Alice vẽ hai mũi tên $\mathbf u=(2;1)$ và $\mathbf v=(1;3)$. Chỉ đi theo hai hướng này thì có đến được mọi chỗ trên tờ giấy không? Oliver chọn điểm $(8;9)$, vì trông nó có vẻ khó.
 
-"Khu vườn có gửi lọ màu nào đâu ạ," Oliver nói. "Nó gửi cho chúng cháu..." Và cậu đã ở dưới cầu thang rồi.
+Lấy 3 lần mũi tên thứ nhất và 2 lần mũi tên thứ hai là đến:
 
-Ở bến cảng, muốn tìm ánh sáng có màu thì không phải đi xa. Tàu nào cũng mang một ngọn đèn đỏ bên mạn trái và một ngọn đèn xanh lá bên mạn phải, để trong đêm người ta biết nó đang đi về đâu. Bà Sorrel có cả một giá đầy. Bà cho hai anh em mượn mỗi màu một ngọn đến hết thứ Năm, và dặn khi trả thì màu phải còn nguyên.
+$$3\mathbf u+2\mathbf v=(6;3)+(2;6)=(8;9)$$
 
-Họ đóng cửa chớp gác xép và vắt một tấm khăn trải giường lên dây. Ngọn đèn đỏ vẽ lên đó một vòng tròn đỏ. Ngọn đèn xanh vẽ một vòng tròn xanh. Alice đẩy hai vòng tròn lại gần nhau cho đến khi chúng chồng lên nhau một nửa, và ở chỗ chồng lên nhau, tấm khăn có màu vàng.
+![Hình 5. Hai mũi tên giăng một tấm lưới xiên trên giấy. Ba bước u và hai bước v dẫn đến (8; 9).](figs/05-vi.svg)
 
-Chẳng ai mang màu vàng vào phòng cả. Oliver thò tay vào chỗ sáng xem nó từ đâu ra. Rồi cậu đi lấy chiếc đèn lồng soi vào ngay bên cạnh, và không tài nào phân biệt được màu vàng này với màu vàng kia.
+Đến được đó không phải do may mắn. Đứng ở bất cứ chỗ nào trên giấy, hãy đi theo hướng của $\mathbf v$, tiến hoặc lùi. Đường thẳng chứa $\mathbf u$ có hướng khác, nên thế nào ta cũng gặp nó ở một chỗ nào đó. Đoạn từ gốc tọa độ đến chỗ gặp là một bội của $\mathbf u$. Đoạn còn lại là một bội của $\mathbf v$. Bắt đầu ở đâu cũng làm được như thế, nên hai mũi tên là đủ cho cả tờ giấy. Còn tính hai hệ số ấy bằng cách nào thì phải đợi đến chương sau.
 
-"Màu vẽ thì lấy bớt ánh sáng đi," Alice nói chậm rãi. "Màu đỏ ăn một ít, màu xanh ăn thêm một ít nữa, nên mình được con bò. Còn đèn thì chỉ *mang* ánh sáng đến thôi. Đỏ đến, rồi xanh lá cũng đến, thì trông như thế này."
+Với mũi tên, ta được phép làm nhiều hơn với đèn. Hệ số có thể là số âm, và khi ấy ta đi lùi. Còn chiếc đèn phát ra $-2$ vạch ánh sáng đỏ thì chưa ai làm được.
 
-![Hình 1. Ba ngọn đèn và một tấm khăn trên gác xép. Trong đĩa cũng là hỗn hợp ấy, nhưng bằng màu vẽ.](figs/1-attic.svg)
+Nhưng lập luận trên có một điều kiện: hai hướng phải khác nhau. Oliver lấy $(1;2)$ và $(2;4)$. Mũi tên thứ hai chỉ là hai lần mũi tên thứ nhất, nên mọi tổ hợp $x\,(1;2)+y\,(2;4)$ đều bằng $(x+2y)\,(1;2)$. Ta cứ đi tới đi lui trên một đường thẳng, còn cả phần giấy bên ngoài thì không đến được.
 
-Mỗi ngọn đèn có một cửa chớp mười lá, muốn mở mấy lá thì mở. Họ thử từng ngọn. Một lá của chiếc đèn lồng sáng đúng bằng và vàng đúng bằng một lá đỏ cộng một lá xanh. Còn ba lá đỏ với một lá xanh thì ra màu cam, ấm như ruột quả bí ngô.
+![Hình 6. Hai mũi tên cùng nằm trên một đường thẳng thì chỉ đi được trên đường thẳng ấy. Không đến được điểm (4; 3).](figs/06-vi.svg)
 
-"Tối nay nó muốn cái ấy đấy," Alice nói. "Nó đọc công thức, còn mình phải đưa ra cái bánh."
+## Bao tuyến tính
 
-## Khu rừng mùa thu
+Lấy mọi tổ hợp tuyến tính của một nhóm vector, với mọi hệ số có thể có, ta được **bao tuyến tính** của nhóm ấy. Bao tuyến tính trả lời câu hỏi ta đến được những đâu:
 
-Buổi tối, họ căng tấm khăn giữa hai mái chèo, ở góc đài quan sát. Từ sáng nay, ở đó đã có chiếc ghế dài mà cả làng đợi mười một năm. Ba ngọn đèn đứng thành hàng trên ghế, đỏ, xanh lá và vàng.
+| Ta có | Bao tuyến tính là |
+|---|---|
+| Chỉ có vector không | Một điểm, $\mathbf 0$ |
+| Một mũi tên khác $\mathbf 0$ | Đường thẳng qua $\mathbf 0$ theo mũi tên ấy |
+| Hai mũi tên trên cùng một đường thẳng qua $\mathbf 0$ | Vẫn đường thẳng ấy, không thêm gì |
+| Hai mũi tên khác phương | Cả mặt phẳng chứa $\mathbf 0$ và hai mũi tên |
+| Thêm mũi tên thứ ba nằm trong mặt phẳng ấy, như màu vàng | Vẫn mặt phẳng ấy |
+| Thêm mũi tên thứ ba chỉ ra ngoài mặt phẳng, như màu xanh lam | Cả không gian $\mathbb R^3$ |
 
-"Có một ngọn mà mình còn trả lời đúng được một lần," Oliver nói. "Có ba ngọn thì muốn màu nào mình cũng làm được. Không thì anh rửa bát một tháng."
+Sách giáo khoa nói hai vector **cùng phương** khi chúng nằm trên một đường thẳng hoặc trên hai đường thẳng song song, dù chỉ cùng hướng hay ngược hướng. Nếu không thì hai vector khác phương.
 
-"Đồng ý," Alice nói.
+Bao tuyến tính nào cũng chứa vector không, vì ta được phép cho mọi hệ số bằng 0. Vậy một đường thẳng không đi qua gốc tọa độ không phải là bao tuyến tính của nhóm vector nào cả. Dòng cuối của bảng đúng vì cùng một lý do như lúc nãy. Từ bất cứ chỗ nào trong không gian, ta đi theo mũi tên thứ ba cho đến khi gặp mặt phẳng, mà trong mặt phẳng thì hai mũi tên là đủ.
 
-Mười giờ, khu vườn hỏi. Đỏ, đỏ, đỏ, xanh lá. Họ trả lời bằng màu cam, và ngọn đèn gật đầu.
+Vậy chỉ đếm số vector thì chưa biết ta đi được đến đâu. Mỗi khi thêm một vector mới, phải hỏi xem các vector cũ có pha ra được nó không.
 
-Xanh lá, xanh lá, đỏ. Họ trả lời bằng màu xanh của quả táo non, và nó gật đầu.
+Ở đâu cộng được mọi thứ với nhau, ở đó người ta pha trộn theo cách này:
 
-Đỏ, xanh lam.
+| Ai pha trộn | Các vector | Các hệ số |
+|---|---|---|
+| Màn hình | Đèn nhỏ màu đỏ, xanh lá và xanh lam trong mỗi điểm sáng | Mỗi đèn sáng đến mức nào |
+| Người nuôi ngựa | Các chất có trong một ki-lô-gam yến mạch, cỏ khô hay ngô | Lấy mỗi thứ bao nhiêu ki-lô-gam |
+| Đàn ống | Âm của từng ống | Mỗi ống kêu to đến mức nào |
 
-"Xanh lam á?" Oliver nói.
+Vậy trong ba chiếc đèn có bao nhiêu màu? Có bao nhiêu danh sách ba số từ 0 đến 10 thì có bấy nhiêu, tức là nhiều vô hạn. Chỉ tính số nguyên thì có 1.331. Nhưng nếu có một con mèo nằm trên đèn xanh lam thì chỉ còn những danh sách kết thúc bằng số 0.
 
-Cậu nhìn dọc chiếc ghế, như thể có một ngọn đèn thứ tư vừa ngồi xuống đó. Rồi cậu xoa tay. "Chỉ là chuyện pha cho khéo thôi," cậu nói, và bắt đầu gạt các lá chớp. Cậu pha ra màu đỏ sẫm và màu vàng nhạt. Cậu pha ra gỉ sắt, mật ong, đồng, rêu và vỏ chanh. Tấm khăn đi qua đủ mọi màu của một khu rừng tháng Mười, màu này nối màu kia, còn hai anh em ngồi trước nó với hai khuôn mặt màu cam. Cậu ghi công thức kín hai trang sổ. Mười giờ mười lăm khu vườn lại hỏi, rồi mười rưỡi lại hỏi.
+## Con đường đã đi
 
-Cậu có làm được không? Cậu có ba ngọn đèn, mỗi ngọn mười lá chớp, và cả một đêm. Bạn thử đi đã, rồi hãy đọc tiếp.
+![Hình 7. Từ ba núm vặn đến bao tuyến tính.](figs/07-vi.svg)
 
-::: {.play #lamps}
-![](figs/play-still.svg)
+Đến giờ đi ngủ, Euclid vẫn nằm trên đèn xanh lam. Alice ngồi cạnh nó, viết bài thơ dưới ánh đèn vàng:
 
-**Chiếc ghế trên đài.** Mở các lá chớp cho đến khi nửa tấm khăn của bạn giống nửa bên kia, rồi cho khu vườn xem. Nếu bạn nghĩ là không thể làm được thì cứ nói thế. Trên giấy, bạn chơi bằng hạt đậu với ba chiếc đĩa, cho màu đỏ, xanh lá và xanh lam. Một lá của đèn đỏ bỏ một hạt vào đĩa đỏ, một lá của đèn xanh lá bỏ một hạt vào đĩa xanh lá. Một lá của đèn vàng bỏ vào mỗi đĩa ấy một hạt. Một người bày đậu của một màu. Người kia nói phải mở mấy lá, hoặc nói vì sao không có cách nào.
+::: {.verse}
+**Vài mũi tên đi được đến đâu**
+
+| Một mũi tên kéo dài ra,
+|     Thu vào, quay ngược, vẫn là một đường.
+| Có thêm một mũi khác phương,
+|     Chỗ nào trên giấy cũng đường tới nơi.
+|
+| Cùng phương thì dẫu thêm mười
+|     Vẫn trên đường cũ, chẳng dời đi đâu.
+| Đếm đèn xin chớ đếm mau:
+|     Đèn nào pha được từ nhau, gạt ngoài.
 :::
 
-Alice đã thôi nhìn tấm khăn từ lâu. Cô đang nhìn cuốn sổ.
-
-"Anh pha cho em một màu đi," cô nói. "Màu gì cũng được. Dùng cả ba ngọn nhé."
-
-Oliver pha một màu. Hai lá đỏ, một lá xanh, ba lá vàng. Đó là màu vàng của một quả lê chín.
-
-Alice treo chiếc khăn tay của mình bên cạnh tấm khăn lớn. Cô mượn trên giá ở phòng trưởng bến một ngọn đèn đỏ và một ngọn đèn xanh lá nữa, mở năm lá ngọn này, bốn lá ngọn kia. Rồi cô mới cho cậu nhìn.
-
-Có hai quả lê.
-
-"Màu nữa," Oliver nói. Cậu đóng hẳn đèn xanh lá, mở một lá đỏ và bốn lá vàng. Alice chẳng buồn chạm vào đèn của mình. Vẫn là quả lê ấy.
-
-"Anh pha nó hai lần," cô nói, "rồi anh ghi lại thành hai thứ khác nhau. Một lá vàng là một lá đỏ với một lá xanh, có thế thôi. Anh làm gì với nó thì không có nó em cũng làm được. Oliver ơi, mình không có ba ngọn đèn đâu. Mình có hai ngọn, và một ngọn chỉ nhắc lại lời hai ngọn kia."
-
-![Hình 2. Bên trái ba ngọn đèn, bên phải hai ngọn. Lá sáng là lá đang mở. Hai bên cho cùng một ánh sáng.](figs/2-pears.svg)
-
-Oliver lấy lại cuốn sổ. Cậu viết mỗi ngọn đèn thành một danh sách, trước là phần đỏ trong nó, rồi phần xanh lá, rồi phần xanh lam. Ngọn đỏ là $(1,0,0)$, ngọn xanh lá là $(0,1,0)$, còn chiếc đèn lồng là $(1,1,0)$. Rồi cậu viết quả lê của mình:
-
-$$2\,(1,0,0)+1\,(0,1,0)+3\,(1,1,0)=(5,4,0)$$
-
-Cậu nhìn mãi vào đầu bên phải của nó.
-
-"Không, không, rồi lại không," cậu nói. "Anh có gạt lá chớp đến Giáng Sinh, có thêm cả trăm cái đèn lồng nữa, thì số cuối cùng vẫn là số không." Cậu đặt bút chì xuống. "Phải có ai làm được màu xanh lam cơ."
-
-"Còn anh thì phải có tạp dề," Alice nói.
-
-## Chiếc tách
-
-Chẳng con tàu nào mang đèn xanh lam. Chẳng gian bếp nào có cả. "Ánh sáng xanh lam làm người ta trông như chết đuối," cô Clara nói. Mọi ngọn đèn trong làng đều do cô làm ra. "Chín năm nay chưa ai đặt cô miếng kính xanh lam nào."
-
-Đã gần mười một giờ. Cửa sổ nhà cô là cửa sổ cuối cùng còn sáng, vì không có một tách trà thì cô không ngủ được, mà uống rồi cô cũng không ngủ được. Cô có kính đỏ, kính xanh lá, kính vàng và kính trắng đục. Cô không có lấy một mảnh xanh lam.
-
-Rồi chẳng ai nói gì nữa, vì cả ba đang nhìn vào cùng một thứ. Đó là một chiếc tách thủy tinh, dày và cũ, xanh như mười lăm phút cuối cùng trước khi trời tối hẳn. Cô đang uống trà bằng nó.
-
-"Không được," cô Clara nói.
-
-Cô nhìn chiếc tách. Cô nhìn Alice, mà Alice thì chưa nói gì cả. Rồi cô uống một hơi hết sạch, nhanh đến bỏng cả lưỡi, lật úp tách xuống và chụp nó lên một ngọn lửa.
-
-"Nhưng cô cũng đi," cô nói. "Tách của cô đi đâu, cô đi đấy."
-
-Mười một giờ mười lăm. Đỏ, xanh lam. Trên tấm khăn, hai vòng tròn trượt lên nhau, và ra màu hoa sim. Cả một buổi tối tháng Mười không có màu nào như thế. Ngọn đèn trong vườn gật đầu ngay. Có cảm giác như nó vui lắm.
-
-![Hình 3. Hai ngọn đèn đầu tiên trải ra một tấm màu phẳng, và ngọn đèn vàng nằm trong tấm ấy. Ngọn đèn xanh lam đứng thẳng lên, ra khỏi nó.](figs/3-floor.svg)
-
-Rồi nó hỏi câu cuối cùng. Đỏ, xanh lá, xanh lam. Mỗi màu một lần.
-
-"Cả ba," Oliver nói, và cậu mở mỗi ngọn một lá. Ba vòng tròn gặp nhau trên tấm khăn, một đỏ, một xanh lá, một xanh lam. Ở chính giữa, nơi cả ba chồng lên nhau, chẳng còn màu nào cả. Tấm khăn chỉ trông như một tấm khăn, như vào buổi sáng, khi có ai đó đã kéo rèm ra.
-
-"Nó tắt mất rồi," Oliver nói.
-
-"Không," cô Clara nói, người đã làm đèn ba mươi năm nay. "Nó sáng lên đấy."
-
-![Hình 4. Chiếc tách của cô Clara là ngọn đèn thứ ba. Ở chỗ cả ba vòng tròn gặp nhau, tấm khăn màu trắng.](figs/4-cup.svg)
+Từ cửa sổ gác xép nhìn xuống thấy con đường làng. Một chiếc xe chở táo đứng đó, một bánh lọt xuống rãnh, và ba người đang kéo xe theo ba hướng khác nhau. Bây giờ Alice đã cộng được ba mũi tên của họ. Nhưng cô muốn biết một chuyện khác. Trong sức kéo của mỗi người, có bao nhiêu là dọc theo con đường mà chiếc xe phải đi?
 
 ## Bí mật toán học
 
-Lấy vài vector, nhân mỗi vector với một con số, rồi cộng lại. Kết quả gọi là một **tổ hợp tuyến tính** của các vector ấy:
+> Cho $\mathbf v_1,\ldots,\mathbf v_k$ là các vector có cùng số thành phần.
+>
+> **Tổ hợp tuyến tính:** vector $c_1\mathbf v_1+c_2\mathbf v_2+\cdots+c_k\mathbf v_k$. Các số thực $c_1,\ldots,c_k$ là các **hệ số**.
+>
+> **Bao tuyến tính:** tập hợp mọi tổ hợp tuyến tính của $\mathbf v_1,\ldots,\mathbf v_k$. Nó luôn chứa $\mathbf 0$.
+>
+> **Phụ thuộc tuyến tính:** có một vector là tổ hợp tuyến tính của các vector còn lại, hoặc cả nhóm chỉ có một vector là $\mathbf 0$. Nếu không như vậy, các vector **độc lập tuyến tính**.
+>
+> Trong $\mathbb R^2$, bao tuyến tính của hai vector là cả mặt phẳng đúng khi không vector nào là bội của vector kia.
 
-$$c_1\mathbf{v}_1+c_2\mathbf{v}_2+\cdots+c_n\mathbf{v}_n$$
+Các số nhỏ viết dưới chân chữ chỉ dùng để đếm: $\mathbf v_1$ là vector thứ nhất, $c_1$ là hệ số đi với nó. Chữ $k$ cho biết có bao nhiêu vector, còn các dấu chấm thay cho những vector ở giữa. Với ba chiếc đèn thì $k$ bằng 3.
 
-Các vector là những thứ đứng trên ghế. Các con số là công thức pha. Tập hợp tất cả những gì bạn pha ra được theo cách ấy gọi là **bao tuyến tính** của các vector.
+## Sổ tay của Alice
 
-| Trên ghế | Pha ra được | Trông như |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Đỏ | $(a,0,0)$ | Một đường thẳng |
-| Đỏ, xanh lá | $(a,b,0)$ | Một mặt phẳng |
-| Đỏ, xanh lá, vàng | $(a,b,0)$ | Vẫn mặt phẳng ấy |
-| Đỏ, xanh lá, xanh lam | $(a,b,c)$ | Cả không gian |
+| Tổ hợp tuyến tính | Ba núm vặn và một tấm vải | Pha một vector từ những vector khác |
+| Hệ số | Con số ở núm vặn | Cho biết lấy mỗi thứ bao nhiêu |
+| Bao tuyến tính | Tấm lưới xiên trên giấy | Biết mọi chỗ ta đến được |
+| Phụ thuộc | Vàng là đỏ và xanh lá | Tìm ra vector không cần thiết |
+| Độc lập | Đèn nào cũng có ánh sáng của riêng mình | Biết rằng không vector nào thừa |
 
-Đừng đếm vector. Hãy hỏi từng vector xem có thể pha nó từ những vector còn lại không. Nếu có, nó chẳng thêm được gì vào bao tuyến tính, và bạn sẽ nhận ra thêm một điều. Khi ấy mỗi màu có nhiều hơn một công thức. Với đỏ, xanh lá và xanh lam thì mỗi màu có đúng một.
+## Thử nghĩ xem
 
-Không nhất thiết phải là ánh sáng. Người chơi nhạc ghép một âm thanh từ những âm đơn, và một chuyển động ghép từ những cú đẩy. Một chấm trên màn hình là danh sách ba con số, chẳng hạn
+1. Có một đèn đỏ, một đèn xanh lam và một đèn cho ánh sáng $(1;0;1)$. Thành phần nào luôn bằng 0? Hãy kể một màu trong bảng đầu tiên không thể pha được.
+2. Tìm điểm ta đến được với $2\mathbf u-1\mathbf v$, khi $\mathbf u=(2;1)$ và $\mathbf v=(1;3)$. Vì sao đèn không làm được như thế?
+3. Một đường thẳng đi qua hai điểm $(0;1)$ và $(1;2)$. Vì sao nó không phải là bao tuyến tính của nhóm vector nào?
 
-$$255\,(1,0,0)+180\,(0,1,0)+60\,(0,0,1)=(255,180,60)$$
-
-là một màu cam ấm. Một bức ảnh là vài triệu danh sách như thế. Rất nhiều điều trong tập này mọc lên từ một câu hỏi. Nếu trong tay bạn chỉ có những thứ này, bạn làm ra được những gì?
-
-## Thử tại nhà: một giọt nước trên màn hình
-
-Tìm một màn hình đang hiện một mảng màu vàng, hoặc tự tô lấy một mảng. Nhúng ướt ngón tay và để một giọt thật nhỏ rơi lên mặt kính, không to hơn đầu đinh ghim. Giọt nước là một chiếc kính lúp. Hãy ghé sát mắt mà nhìn vào nó.
-
-![Hình 5. Một mảng vàng trên màn hình, và những gì giọt nước cho thấy. Các sọc xanh lam đang tắt.](figs/5-drop.svg)
-
-Trong đó không có màu vàng nào cả. Chỉ có những ngọn đèn đỏ bé xíu và những ngọn đèn xanh lá bé xíu, đứng cạnh nhau, còn màu vàng là do mắt bạn làm ra. Bây giờ hãy thử với một mảng trắng, rồi một mảng xám. Xong thì lau khô màn hình.
-
-## Câu đố
-
-1. Bà Sorrel đòi lại đèn xanh lá, trên ghế chỉ còn đèn đỏ và đèn vàng. Bạn còn pha được màu cam $(3,1,0)$ không? Còn màu quả táo non $(1,2,0)$ thì sao?
-2. Một chiếc thuyền đồ chơi trên ao chỉ biết hai kiểu đi, $(2,1)$ và $(1,3)$. Mỗi kiểu nó đi bao nhiêu lần cũng được, đi lùi cũng được. Làm sao nó đi từ $(0,0)$ đến $(8,9)$? Có người dạy nó kiểu thứ ba, $(3,4)$. Bây giờ nó có đến được chỗ nào mà trước đây nó không đến được không?
-3. Cô Clara làm ba ngọn đèn mới từ những thứ còn thừa. Chúng sáng với $(1,0,1)$, $(0,1,1)$ và $(1,1,2)$. Chúng có pha ra màu trắng được không?
-
-::: answers
-**1.** Màu cam là hai lá đỏ và một lá vàng. Còn quả táo thì cần hai lá vàng và *trừ một* lá đỏ. Mũi tên thì quay ngược lại được, nhưng đèn không thể tối hơn cả bóng tối, nên trên ghế không làm được. **2.** Ba lần kiểu thứ nhất và hai lần kiểu thứ hai. Đi theo thứ tự nào cũng được. Kiểu thứ ba chỉ là kiểu thứ nhất và kiểu thứ hai gộp lại, nên nó đỡ mất công mà không mở ra chỗ nào mới. **3.** Không. Ngọn thứ ba là tổng của hai ngọn kia, nên trên ghế lại chỉ có hai ngọn đèn thôi. Trong mọi hỗn hợp, phần xanh lam luôn bằng phần đỏ và phần xanh lá cộng lại. Mà trong màu trắng thì nó phải bằng từng phần ấy.
+::: {.answers}
+**Lời giải.** 1. Thành phần thứ hai, xanh lá, luôn bằng 0. Vì thế không pha được màu cam, vàng, trắng và màu trời chiều, còn màu tím và tối đen thì được. 2. $(4;2)-(1;3)=(3;-1)$. Có một hệ số âm, mà không đèn nào lấy bớt được ánh sáng trên tấm vải. 3. Bao tuyến tính nào cũng chứa $\mathbf 0=(0;0)$, vì mọi hệ số đều có thể bằng 0. Đường thẳng này cắt trục đứng ở 1, không đi qua gốc tọa độ.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chẳng có chiếc đèn lồng nào ngoan đến mức màu vàng của nó đúng bằng một phần đỏ và một phần xanh lá. Kính xanh lam của một chiếc tách chỉ cho lọt qua một ít ánh sáng, nên cô Clara phải có ngọn lửa to hơn nhiều. Những màu đậm nhất mà mắt bạn thấy được thì không ba ngọn đèn nào pha ra nổi, vì ở đó cần ít hơn cả không có gì của một ngọn. Ba con số là đủ, nhưng đó không phải là luật của ánh sáng. Nó đến từ mắt chúng ta, vì mắt có ba loại tế bào nhìn màu. Cũng có thứ ánh sáng vàng chẳng pha từ cái gì cả. Lăng kính phân biệt được hai màu vàng ấy, còn bạn thì không. Và khi màn hình ghi 128 thay vì 255, nó không cho một nửa ánh sáng mà chỉ chừng một phần năm. Những con số ấy đi theo mắt chứ không đi theo đèn.
+**Ba chiếc đèn chiếu và một dải ruy băng.** Ngày 17 tháng 5 năm 1861, James Clerk Maxwell giảng về màu sắc tại Viện Hoàng gia ở London. Người ta đã chụp một dải ruy băng nhiều màu ba lần, qua một chất lỏng màu đỏ, một màu xanh lá và một màu xanh lam. Sau đó ba đèn chiếu ba tấm ảnh chồng lên một màn, mỗi tấm qua đúng chất lỏng của nó, và dải ruy băng hiện ra có màu. Chính Maxwell nói rằng hình chưa hoàn hảo, vì hai tấm ảnh đỏ và xanh lá nhạt hơn tấm xanh lam. Màn hình ngày nay vẫn dùng cách pha ấy. Mỗi điểm sáng có ba đèn nhỏ, và mỗi màu là một danh sách ba hệ số.
 
-## Trên bến tàu
+*Nguồn: J. C. Maxwell, "On the Theory of Three Primary Colours", 1861, trong The Scientific Papers of James Clerk Maxwell, tập 1, 1890.*
 
-Cô Clara nhất định không rời chiếc tách, thế là Oliver bắt đầu tháng rửa bát của mình ngay tại chỗ, với một cái xô, trên chiếc ghế dài. Alice lau khô. Cậu bảo chuyện này có vần thì mới nhớ được.
+**Một thầy giáo ở Stettin.** Ý tưởng về bao tuyến tính có từ lâu trước khi nhiều người biết đến. Hermann Grassmann dạy học ở Stettin. Năm 1844 ông in một cuốn sách lớn về những đại lượng làm nên từ các hướng độc lập, bằng cách cộng và kéo dài. Hầu như không ai đọc. Chín năm sau, ông viết về một chuyện mà nhiều người từng thấy tận mắt hơn, là cách pha màu, và ở đó ông cũng suy nghĩ theo lối ấy. Cộng hai ánh sáng thì được một ánh sáng mới, cũng như cộng hai mũi tên thì được một mũi tên mới.
 
-::: verse
-| Đỏ, xanh lá: sáng màu vàng,
-| hai xanh gặp gỡ, mênh mang biển trời.
-| Đỏ, xanh lam: tím hoa tươi,
-| ba đèn cùng sáng rạng ngời trắng tinh.
-:::
-
-"Nó chưa gật đầu," Alice bỗng nói.
-
-Đúng là chưa. Nhưng nó cũng chưa tắt. Họ đã nói màu trắng, và nó đứng yên bên kia sông, như đang nghĩ ngợi. Rồi nó bắt đầu nói.
-
-Bây giờ nó không dùng màu nữa. Chỉ có ánh sáng trắng, ngắn, ngắn, dài, ngắn, và nó không đợi ai trả lời. Alice vồ lấy cuốn sổ và cây bút chì. Không kịp nghĩ ra cách nào hay hơn, cô viết 0 cho cái ngắn và 1 cho cái dài, thành một hàng duy nhất, chạy dọc theo mép giấy, vòng qua góc rồi ngược lên phía bên kia. Cô Clara lẩm nhẩm đếm.
-
-Nó ngừng. Đêm tối như bên trong một cái mũ.
-
-"Một trăm," cô Clara nói.
-
-"*Trăm điều nho nhỏ*," Oliver nói. "Trên viên đá có viết mà!"
-
-Họ đọc hàng số từ đầu đến cuối, rồi đọc từ cuối lên đầu. Họ gọi bà Sorrel dậy, bà mặc áo ngủ và đội mũ trưởng bến, mà bà thì thuộc mọi tín hiệu của mọi con tàu. Bà lần ngón tay theo những số không và số một, đi hết một vòng quanh trang giấy, rồi lắc đầu. "Đây không phải là tàu," bà nói.
-
-"Có người mang ngọn đèn đi," Alice nói. "Nó không ở chỗ hôm qua nữa. Nhưng hàng giậu che mất rồi. Từ đây mình thấy ánh đèn mà không bao giờ thấy bàn tay."
-
-"Thế thì mình phải lên chỗ cao hơn," Oliver nói.
-
-Chỉ có một chỗ cao hơn. Đó là đài thiên văn trên đồi bắc. Bác Henry ở đó có một chiếc kính viễn vọng không cho ai mượn, và từ thứ Hai đến giờ bác liên tục viết thư cho trưởng bến, phàn nàn về một ánh đèn làm phiền các vì sao của bác.
-
-"Nhìn kìa," cô Clara nói. Cô vẫn đang quay mặt ra sông.
-
-Trong chỗ hở, ở dưới thấp, cạnh lối đi, có thêm hai đốm sáng. Chúng nhỏ, màu xanh lá, nằm sát nhau, và chẳng ai hỏi xin chúng cả. Chúng tắt, cả hai cùng một lúc, rồi lại sáng lên.
-
-"Cái đó," Alice nói, "là một con mèo."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Đường chéo của một màu**
-
-Hermann Grassmann là thầy giáo ở Stettin. Năm 1844 ông viết một trong những cuốn sách đầu tiên về thứ mà nay ta gọi là đại số tuyến tính, và hầu như chẳng ai đọc. Năm 1853 ông đem nó dùng cho ánh sáng. Ông vẽ hai màu thành hai đoạn thẳng từ cùng một điểm, ánh sáng mạnh bao nhiêu thì đoạn dài bấy nhiêu. Rồi ông dựng "tổng hình học, tức là đường chéo của hình bình hành có hai cạnh là hai đoạn ấy", và đường chéo này "sẽ biểu diễn màu của hỗn hợp". Hai người khổng lồ mà nghe thì hiểu ngay.
-
-*Nguồn: H. Grassmann, "On the Theory of Compound Colours", Philosophical Magazine 7, 1854, trang 254 đến 264; "Hermann Grassmann", MacTutor.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Ba chiếc đèn chiếu ở London**
-
-Ngày 17 tháng 5 năm 1861, James Clerk Maxwell bày ba chiếc đèn chiếu trước cử tọa ở Viện Hoàng gia. Trước đèn là những bình thủy tinh đựng chất lỏng màu đỏ, xanh lá và xanh lam. Ông có ba tấm ảnh chụp cùng một dải ruy băng nhiều màu, mỗi tấm chụp qua một chất lỏng. Khi ông chiếu cả ba chồng lên nhau, dải ruy băng hiện ra có màu. Chính ông nói rằng tấm đỏ và tấm xanh lá chưa tốt bằng tấm xanh lam. Ông còn nói rằng trong bốn màu bất kỳ, luôn có một hỗn hợp của vài màu bằng một hỗn hợp của những màu còn lại. Đó là cả truyện này gói trong một câu.
-
-*Nguồn: J. C. Maxwell, "On the Theory of Three Primary Colours", Scientific Papers, tập 1, 1890, trang 445 đến 450.*
-:::
-
-::: links
-**Truyện sau:** 1.4, *Người kéo xe vô ích*, nơi có người làm việc rất vất vả mà chỉ được tính là số không.
-
-**Quay lại:** 1.2, *Hai người khổng lồ kéo dây*. Ở đó bạn cộng hai mũi tên. Ở đây bạn còn được chọn mỗi mũi tên lấy bao nhiêu.
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Oliver thân mến, hai mươi lần pha hỏng thì cũng chỉ là hai mươi lần. Một số không ở cuối danh sách thì là tất cả mọi lần. Cổng của chúng tôi chỉ mở cho loại lý do thứ hai. Edmund & Sons, chi nhánh Vương quốc Vì Sao."*
-
-**Bưu thiếp từ ga N1** (Giải tích): *"Alice thân mến, với mắt cháu thì ba ngọn đèn là đủ. Với một đường cong thì phải có vô số, nhưng lần lượt từng ngọn một, và cháu được dừng khi đã đủ giống. Edmund & Sons, chi nhánh Dòng Sông."*
-
-**Trong Math3 Handbook:** A1, mục 1.3, định nghĩa `def:linear-combination` và `def:span`, cùng mệnh đề `prop:span-closed`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Günter Grassmann", MacTutor, Đại học St Andrews.*
