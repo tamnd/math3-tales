@@ -406,6 +406,11 @@ def place(tale, lang):
     return f"{tale.chapter.number}.{tale.number} {tale.title(lang)}"
 
 
+def whole_numbers(text):
+    """Keep a number with a decimal comma in one piece: MathML puts a space after a comma that stands alone."""
+    return re.sub(r"(\d+)\{,\}(\d+)", r"\\text{\1,\2}", text)
+
+
 def build_web(vols, version):
     out = BUILD / "web"
     shutil.rmtree(out, ignore_errors=True)
@@ -438,7 +443,7 @@ def build_web(vols, version):
         extra = [x for k, v in var.items() for x in ("--variable", f"{k}={v}")]
         tool("pandoc", "--from", "markdown", "--to", "html5", "--math-method=mathml", "--template", ROOT / "web/page.html",
              "--metadata", f"pagetitle={tale.title(lang)}", "--metadata", f"title={tale.title(lang)}", "--metadata", f"lang={lang}",
-             *extra, "--output", target, stdin=body)
+             *extra, "--output", target, stdin=whole_numbers(body))
 
     with ThreadPoolExecutor(WORKERS) as pool:
         list(pool.map(page, jobs))
@@ -498,7 +503,7 @@ def build_epub(volume, lang, version):
     text = assemble(volume, lang, lambda t, name: (t.path / "figs" / name).relative_to(ROOT))
     tool("pandoc", "--from", "markdown", "--to", "epub3", "--math-method=mathml", "--css", "web/epub.css", "--toc", "--toc-depth=2",
          "--split-level=2", "--epub-cover-image", cover(volume, lang, "png"), *metadata(volume, lang, version),
-         "--metadata", f"identifier=https://github.com/tamnd/math3-tales/{volume.code}/{lang}", "--output", target, stdin=text)
+         "--metadata", f"identifier=https://github.com/tamnd/math3-tales/{volume.code}/{lang}", "--output", target, stdin=whole_numbers(text))
     return target
 
 

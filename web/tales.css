@@ -46,3 +46,4 @@ a{color:var(--blue)}
 .index ul{list-style:none;margin:0;padding:0}
 .index li{margin:.3rem 0}
 math[display=block],table{max-width:100%;overflow-x:auto}
+@media (max-width:640px){table{display:block;width:max-content;font-size:.82rem}th,td{padding-left:.3rem;padding-right:.3rem}}

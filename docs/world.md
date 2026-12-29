@@ -70,6 +70,7 @@ These people of the drafts return in several tales.
 | Arthur | He chooses his way by the throw of a coin |
 | Margaret | The gardener on the far bank |
 | Nell | The sailmaker, with a pencil behind each ear. She trusts thread more than numbers |
+| Sorrel | The harbour master, a small person with a large voice. She wants every boat home |
 
 Each resident has a wish. Nobody stands there only to explain a theorem. A person who is in the way keeps to the rules too: the dealer who sells suitcases that are "nearly the same" says exactly what he sells, and Oliver does not listen.
 
