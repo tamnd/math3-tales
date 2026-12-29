@@ -76,6 +76,8 @@ if __name__ == '__main__':
     assert all(abs(x - 1) < 1e-9 for x in variances(standardized(FIVE)))
     # flower 5 is nearer to flower 3 of another species than to flower 4 of its own
     assert d[4][2] < d[4][3]
+    near = distances(standardized(FIVE))[4]
+    assert min(near[:4]) == near[3]  # standardized, its own species is the nearest
     # one lost decimal point, the divisor 5, and the men of average height
     assert round((sum(r[2] for r in FIVE) - 5.1 + 51) / 5, 2) == 12.86 > max(r[2] for r in IRIS)
     assert round(v[2] * 4 / 5, 2) == 3.59 and .24 < 1055 / 4063 < .27
