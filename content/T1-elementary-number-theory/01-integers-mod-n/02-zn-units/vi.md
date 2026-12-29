@@ -212,7 +212,7 @@ Trong âm nhạc phương Tây, một quãng tám chia thành mười hai bướ
 
 **Quay lại:** A1 3.3, *Cỗ máy quay ngược thời gian*, nơi một cỗ máy chỉ có đường về nếu nó không phải là máy ép.
 
-**Bưu thiếp từ ga D1** (Tổ hợp): *"Alice thân mến, khách của chúng tôi lấy bừa áo trong bóng tối. Cứ một nghìn buổi tối thì chừng 368 buổi không ai lấy đúng áo mình. Năm trăm khách cũng vẫn 368. Chúng tôi bán nhãn áo. Edmund & Sons, chi nhánh Phòng Treo Áo."*
+**Bưu thiếp từ ga D2** (Tổ hợp): *"Alice thân mến, khách của chúng tôi lấy bừa áo trong bóng tối. Cứ một nghìn buổi tối thì chừng 368 buổi không ai lấy đúng áo mình. Năm trăm khách cũng vẫn 368. Chúng tôi bán nhãn áo. Edmund & Sons, chi nhánh Phòng Treo Áo."*
 
 **Bưu thiếp từ ga A7** (Đại số giao hoán): *"Oliver thân mến, ở đây số nào không có đường về thì làm đơn xin. Văn phòng chỉ việc viết nó xuống dưới một gạch ngang. Số nào có lỗ thì hơi rắc rối. Edmund & Sons, chi nhánh Phân Số."*
 
