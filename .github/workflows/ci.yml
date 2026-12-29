@@ -12,6 +12,7 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
+# The rules of the branch main ask for the checks "Tales and documents" and "Build / Books". A job more is a wait more in the queue of the runners.
 jobs:
   check:
     name: Tales and documents
@@ -31,20 +32,6 @@ jobs:
             EDITION
             tools/tales.py
       - run: scripts/ci.sh
-
-  workflows:
-    name: Workflows
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    permissions:
-      contents: read
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
-        with:
-          python-version: "3.14"
       - name: actionlint
         run: uvx --from actionlint-py==1.7.12.25 actionlint
       - name: zizmor
@@ -54,23 +41,12 @@ jobs:
       - name: shellcheck
         run: shellcheck scripts/*.sh
 
+  # A pull request builds the volumes that it changes, and a release builds all of them, so a push to main builds nothing.
   build:
     name: Build
+    if: github.event_name != 'push'
     uses: ./.github/workflows/build.yml
     permissions:
       contents: read
     with:
       changed-only: ${{ github.event_name == 'pull_request' }}
-
-  # The one check that the rules of the branch main ask for.
-  done:
-    name: All checks
-    if: always()
-    needs: [check, workflows, build]
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions: {}
-    steps:
-      - run: test "$RESULTS" = "success success success"
-        env:
-          RESULTS: ${{ join(needs.*.result, ' ') }}
