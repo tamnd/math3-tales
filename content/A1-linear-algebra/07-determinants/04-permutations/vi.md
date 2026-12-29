@@ -1,216 +1,177 @@
 ---
 title: Bữa tiệc đổi chỗ của những con số
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Nhà kho trên thửa ruộng chứa được mười hai xe cỏ khô. Hai anh em biết thế nhờ lấy dây thừng kéo nó cho thẳng. Nhưng ông Gregory và bà Queenie, hai người chủ chung của nó, không tin một con số lôi ra từ sợi dây. Theo họ, con số phải tự trong bảng mà ra, bảng để thế nào thì tính thế ấy, không ai được lôi kéo. Tối thứ Năm, họ mời cơm để bàn chuyện này, và quanh bàn có bốn cái ghế.
+Thiệp mời ghi rằng bảy giờ ăn tối, và không ai được ngồi yên một chỗ. Có ba vị khách và ba cái ghế, khách và ghế đều mang số. Alice số 1, Oliver số 2, bác đo đất số 3. Giáo sư Abel nấu sáu món, và trước mỗi món khách phải ngồi lại theo một thứ tự chưa dùng lần nào. Ông muốn biết sáu tích trong cái bảng của mình từ đâu mà ra, và ông tin rằng cứ ăn như thế thì sẽ rõ.
+
+Giữa bàn có một đồng xu. Mặt ngửa sáng, khắc dấu cộng. Mặt sấp tối, khắc dấu trừ. Lúc đầu đồng xu nằm ngửa. Giáo sư chỉ đặt ra một luật: cứ hai người đổi ghế cho nhau thì phải lật đồng xu một lần.
+
+![Hình 1. Món đầu tiên. Ai ngồi ghế nấy, và đồng xu hiện dấu cộng.](figs/01-vi.svg)
+
+## Sáu món ăn
+
+Sáu món là vừa đủ. Ghế 1 có ba người để chọn. Ghế 2 còn hai người, và người cuối cùng ngồi ghế cuối cùng. Vậy có $3\times2\times1=6$ thứ tự. Với $n$ khách thì có $n\times(n-1)\times\dots\times1$ thứ tự, và tích này được viết là $n!$ (đọc là $n$ giai thừa).
+
+Mỗi cách xếp thứ tự các số từ $1$ đến $n$ gọi là một **hoán vị**. Ta lần lượt ghi số của người ngồi ghế 1, ghế 2, ghế 3. Hoán vị $3\ 1\ 2$ nghĩa là bác đo đất ngồi ghế 1, Alice ngồi ghế 2, Oliver ngồi ghế 3.
+
+Lạ nhất là đồng xu. Từ $1\ 2\ 3$ sang $3\ 1\ 2$, có thể chỉ mất hai lần đổi ghế, có thể mất bốn lần, cũng có thể mất rất nhiều lần nếu cả bàn thích đi vòng. Giáo sư quả quyết rằng lần nào đồng xu cũng hiện dấu cộng. Dường như nó biết ai đang ngồi đâu, còn khách đã đổi chỗ những lượt nào thì nó quên hết.
+
+Oliver không tin một đồng xu lại giỏi thế.
+
+::: {.verse}
+**Đồng xu bướng bỉnh**
+
+| "Đổi thêm một lượt nữa thôi,
+| Ai về ghế nấy mình ngồi như xưa,
+| Mà xu vẫn sấp, cược chưa?"
+| Hai người kia đáp: "Xin thưa, cứ làm."
+|
+| Thử ba, phải bốn, vẫn ham,
+| Chín lần hóa chục, ai làm cho xong?
+| Khăn rơi, súp nguội, ghế long,
+| Mèo no bánh ngọt nằm cong dưới bàn.
+|
+| Cứ khi yên chỗ cả đoàn,
+| Đồng xu lại ngửa, bình an mỉm cười.
 :::
 
-Bếp nhà bà Queenie thơm đến nỗi chẳng ai để ý mình ngồi xuống chỗ nào. Trên tường treo chảo đồng, ngoài cửa sổ có một con ngỗng, và trên bàn là bốn đĩa súp bí đỏ. Ai nấy đã cầm thìa lên rồi thì bà Queenie nói: "Khoan."
+## Vì sao không lừa được đồng xu
 
-Trước mỗi đĩa có một tấm thẻ nhỏ ghi số.
+Alice lấy ra một cuộn dây. Từ mỗi ghế, cô căng một sợi đến cái ghế mang đúng số của người đang ngồi. Nếu ai cũng ngồi đúng chỗ thì các sợi dây buông song song. Với $3\ 1\ 2$, một sợi cắt ngang hai sợi kia.
 
-"Số một là Alice," bà Queenie nói. "Thìa nhỏ. Số hai là ông Gregory, không hành. Số ba là tôi, cạnh bếp. Số bốn là Oliver, suất gấp đôi. Ở bàn nhà tôi, thẻ để đâu thì ngồi đấy."
+![Hình 2. Sáu thứ tự. Từ mỗi ghế ở trên có một sợi dây nối xuống đúng số của người ngồi. Số chỗ cắt chẵn thì được dấu cộng, lẻ thì dấu trừ.](figs/02-vi.svg)
 
-Mọi người nhìn xuống thẻ. Chính bà Queenie đang ngồi ở số một. Alice ngồi số hai, Oliver số ba, còn ông Gregory số bốn. Không ai ngồi đúng cả.
+Hai sợi dây cắt nhau đúng khi số lớn ngồi trước số nhỏ. Một cặp như thế gọi là một **nghịch thế**. Trong $3\ 1\ 2$ có hai nghịch thế là $3,1$ và $3,2$, ngoài ra không còn cặp nào.
 
-$$3\qquad 1\qquad 4\qquad 2$$
+Bây giờ cho hai người ngồi cạnh nhau đổi ghế. Chỉ có thứ tự của riêng cặp ấy là khác đi. Đang ngược thì thành xuôi, đang xuôi thì thành ngược. Vậy số nghịch thế tăng một hoặc giảm một. Số chẵn thành số lẻ, số lẻ thành số chẵn. Đồng xu cũng lật đúng như thế.
 
-![Hình 1. Bữa tối thứ Năm. Trước mỗi đĩa là số của vị khách đáng lẽ phải ngồi ở đó.](figs/1-supper.svg)
+Nếu hai người ngồi xa nhau thì sao? Ta chia lần đổi ghế ấy thành nhiều bước nhỏ. Cho người ở ghế 1 và người ở ghế 4 đổi chỗ. Khách số 1 đi sang phải, lần lượt vượt qua ba người. Khách số 4 đi sang trái thì chỉ còn phải vượt qua hai người. Cả thảy là $3+2=5$ lần đổi ghế cạnh nhau, và những người khác lại ngồi đúng chỗ cũ. Với hai ghế cách nhau $k$ bước thì cần $k+(k-1)=2k-1$ lần, bao giờ cũng là số lẻ. Vậy lần đổi chỗ nào, gần hay xa, cũng biến chẵn thành lẻ và lẻ thành chẵn.
 
-## Có đi có lại
+![Hình 3. Đổi chỗ hai người cách nhau ba ghế cũng bằng năm lần đổi chỗ hai người ngồi cạnh nhau.](figs/03-vi.svg)
 
-"Thì đổi chỗ," ông Gregory nói. "Hai người đứng dậy, người này ngồi vào ghế người kia. Một loáng là xong."
+Thế là đồng xu chỉ cho biết số nghịch thế chẵn hay lẻ, mà số ấy chỉ tùy ở chuyện ai đang ngồi đâu. Khi mọi người ngồi đúng chỗ thì không có nghịch thế nào. Dù đi đường nào về thứ tự ấy, đồng xu cũng không thể nằm sấp. Oliver đành chịu, mà dù sao bánh ngọt cũng hết rồi.
 
-"Thế ai bảo hai người nào đứng dậy?" bà Queenie hỏi.
+| Thứ tự | Những cặp ngồi ngược | Số cặp | Đồng xu |
+|:---:|---|:---:|:---:|
+| 1 2 3 | không có | 0 | + |
+| 1 3 2 | 3 trước 2 | 1 | − |
+| 2 1 3 | 2 trước 1 | 1 | − |
+| 2 3 1 | 2 trước 1, 3 trước 1 | 2 | + |
+| 3 1 2 | 3 trước 1, 3 trước 2 | 2 | + |
+| 3 2 1 | 3 trước 2, 3 trước 1, 2 trước 1 | 3 | − |
 
-Hóa ra chuyện này hệ trọng. Nếu ông Gregory bảo thì bà Queenie bị sai khiến ngay trong bếp nhà mình. Nếu bà Queenie bảo thì lại y như mọi khi. Cuối cùng họ thỏa thuận theo lối của những người đã chung nhau một nhà kho cả đời. Ông Gregory gọi một lần đổi chỗ, rồi đến bà Queenie, rồi lại ông Gregory, rồi lại bà Queenie. Và chỉ được dừng khi hai người đã gọi số lần bằng nhau.
+Dấu mà đồng xu cho biết là **dấu của hoán vị**. Với hoán vị $\sigma$ (chữ xích-ma trong bảng chữ cái Hy Lạp), ta viết $\operatorname{sgn}\sigma$, và nó bằng $+1$ hoặc $-1$.
 
-"Có đi có lại," ông Gregory nói.
+## Kho thóc đến ăn tối
 
-"Được một lần," bà Queenie nói.
+Đến món thứ tư, giáo sư đặt một tờ giấy cạnh mấy cái đĩa. Trên đó là kho thóc ở truyện 7.3, ba cạnh viết thành ba hàng:
 
-Thế là bắt đầu. Ông Gregory gọi một lần, bà Queenie gọi một lần. Vẫn chưa đúng. Ông Gregory gọi một lần. "*Giờ* thì gần đúng rồi," Oliver nói. Nhưng bà Queenie cũng phải gọi, thế là lại sai. Họ thử nghĩ cho khéo, rồi họ thử làm cho nhanh. Có lần cả bốn người đều ngồi đúng, và Oliver đã ngậm thìa trong miệng, nhưng đó là lượt của ông Gregory, bà Queenie vẫn còn một lượt.
+$$A=\begin{pmatrix}2&1&1\\4&3&3\\2&2&4\end{pmatrix}$$
 
-"Đứng dậy!" bà Queenie nói.
+Cạnh thứ nhất đi $2$ về phía đông, $1$ về phía bắc và $1$ lên cao. Vậy nó là tổng của ba cạnh ngắn, mỗi cạnh chỉ theo một phương. Hai hàng kia cũng thế. Ở truyện 7.2 ta đã thấy định thức tách ra được theo từng cạnh. Tách theo cả ba cạnh, cái kho xiên thành $3\times3\times3=27$ cái hộp. Mỗi hộp lấy một số từ mỗi hàng.
 
-Sau vòng thứ mười một, súp đã nổi váng.
+Phần lớn những hộp ấy chẳng đựng được gì. Nếu hai hàng cùng chọn một cột thì hộp có hai cạnh cùng phương, và nó bẹp. Chỉ còn lại những cách chọn ba cột khác nhau. Mà ba hàng chọn ba cột khác nhau thì cũng như ba cái ghế đón ba người khách. Trong $27$ hộp chỉ còn $6$ hộp.
 
-Nếu cứ kiên nhẫn thì rốt cuộc có làm được không? Bạn hãy lấy bốn đồng xu hay bốn cái cúc áo và thử trước khi đọc tiếp. Hoặc chơi trò chơi dưới đây. Trước hết là *Bữa tối*, sau đó là *Công bằng*.
+![Hình 4. Tất cả 27 cách chọn một cột cho mỗi hàng. Ở những ô màu xám có cột bị chọn hai lần, và hộp bẹp.](figs/04-vi.svg)
 
-::: {.play #party}
-![](figs/play-still.svg)
+Mỗi hộp trong sáu hộp ấy đứng thẳng, độ lớn bằng tích ba số của nó. Thứ tự $2\ 3\ 1$ lấy số thứ hai ở hàng 1, số thứ ba ở hàng 2, số thứ nhất ở hàng 3, được $1\times3\times2=6$. Dấu thì do đồng xu quyết định. Muốn xếp các cạnh theo thứ tự đông, bắc, cao thì phải đổi chỗ chúng, và mỗi lần đổi chỗ định thức lại đổi dấu.
 
-**Bốn khách, bốn ghế.** Chọn hai vị khách, họ sẽ đổi chỗ cho nhau. Có một sợi len nối mỗi vị khách với đúng ghế của mình. Ở *Bữa tối*, bạn chỉ cần xếp cho ai cũng ngồi đúng. Ở *Công bằng*, ông Gregory và bà Queenie thay nhau gọi, và số lần gọi phải bằng nhau. Ở *Chẵn hay lẻ*, bạn đoán trước khi các sợi len hiện ra. Chơi trên giấy thì cần bốn cái cúc đánh số và một tờ giấy có bốn ô.
+![Hình 5. Sáu cái hộp của kho thóc. Mỗi hộp lấy một số ở mỗi hàng và mỗi cột.](figs/05-vi.svg)
+
+$$\det A=24+6+8-6-16-12=4$$
+
+Vẫn là bốn xe thóc. Lần này chẳng ai phải đẩy gì.
+
+## Công thức
+
+Với $n$ cạnh cũng làm y như vậy. Ứng với mỗi thứ tự $\sigma$, ta lấy một số ở mỗi hàng, nhân lại, để đồng xu chọn dấu, rồi cộng tất cả. Ta viết $a_{12}$ cho số ở hàng 1, cột 2, và $\sigma(1)$ cho người khách ngồi ghế 1. Thế là cả buổi tối gói gọn trong một dòng:
+
+$$\det A=\sum_{\sigma}\operatorname{sgn}\sigma\; a_{1\sigma(1)}\,a_{2\sigma(2)}\cdots a_{n\sigma(n)}$$
+
+Dấu $\sum$ to tướng nghĩa là cộng theo tất cả $n!$ hoán vị. Đây là **công thức Leibniz**.
+
+Ở truyện 7.2, ba điều luật chỉ cho phép một con số duy nhất. Nhưng ở cỡ nào cũng có con số ấy thì lúc đó mới là lời hứa, vì luật cũng có thể cấm hết thảy. Công thức này giữ được lời hứa, bởi ta kiểm tra được rằng nó tuân theo cả ba điều luật.
+
+| Điều luật | Vì sao công thức tuân theo |
+|---|---|
+| Một hàng dài gấp đôi thì kết quả gấp đôi, một hàng là tổng thì các kết quả cộng lại | Mỗi tích chứa đúng một số của hàng ấy |
+| Hai hàng trùng nhau thì được 0 | Các tích đi thành từng đôi, bằng nhau mà trái dấu, nên triệt tiêu |
+| Hộp đơn vị thì được 1 | Chỉ có thứ tự 1 2 3 không gặp số 0, và tích của nó bằng 1 |
+
+Còn một người khách đang đợi câu trả lời. Bác đo đất xưa nay vẫn ghi các cạnh theo cột, Alice thì ghi theo hàng. Sao hai người lại ra cùng một số? Cứ lộn ngược chùm dây lại. Sợi dây đi từ ghế 1 đến số 2 giờ đi từ 2 về 1, nghĩa là hàng và cột đã đổi vai cho nhau. Nhưng không chỗ cắt nào mất đi, cũng không có thêm chỗ nào. Tích nào vẫn giữ dấu ấy, nên tổng như cũ. Đó là $\det A^{\mathsf T}=\det A$, trong đó $A^{\mathsf T}$ là ma trận chuyển vị, tức là $A$ với các hàng viết lại thành cột.
+
+![Hình 6. Lộn ngược chùm dây của 2 3 1 thì được chùm dây của 3 1 2. Vẫn có hai chỗ cắt.](figs/06-vi.svg)
+
+## Dùng được việc gì, không dùng được việc gì
+
+Nhiều người nhớ sáu tích ấy bằng những đường chéo: ba đường đi xuống mang dấu cộng, ba đường đi lên mang dấu trừ. Đó là quy tắc Sarrus, và ở cỡ 3 thì quy tắc này đúng. Sang cỡ 4, vẽ đường chéo kiểu ấy chỉ được $8$ tích, trong khi công thức cần $4!=24$. Thiếu như thế là sai thật. Hãy lấy cái hộp đơn vị trong không gian bốn chiều rồi đổi chỗ hai cạnh đầu. Định thức của nó là $-1$. Không đường chéo nào đi qua đủ bốn số một, nên quy tắc cho kết quả $0$, cứ như cái hộp đã bẹp.
+
+![Hình 7. Bên trái, các đường chéo cho kết quả đúng. Bên phải, không đường chéo nào đi qua cả bốn số một.](figs/07-vi.svg)
+
+Đừng ai dùng công thức dài này để tính một định thức lớn. Ở cỡ $20$, thóc đã thành bụi mà nó vẫn chưa tính xong. Nó có ích ở chỗ cho ta thấy nhiều điều mà không phải tính. Trong công thức chỉ có nhân, cộng và trừ, nên ma trận toàn số nguyên thì định thức cũng là số nguyên, dù lúc khử có thể gặp phân số. Các phần tử chỉ xê dịch chút ít thì định thức cũng chỉ xê dịch chút ít. Và nếu phía dưới đường chéo toàn số không thì hàng cuối buộc phải lấy số cuối, hàng ngay trên nó phải lấy số áp cuối, cứ thế lên đến hàng đầu. Chỉ còn lại một tích, vì vậy những bậc thang ở truyện 7.3 mới đọc được ngay.
+
+## Con đường đã đi
+
+![Hình 8. Từ những cái ghế đến công thức.](figs/08-vi.svg)
+
+Đến món thứ sáu, con mèo leo lên ngồi ghế số 2, và không ai biết phải lật đồng xu mấy lần. Alice đọc to tờ thực đơn. Cô đã viết nó ở mặt sau tờ giấy của giáo sư.
+
+::: {.verse}
+**Thực đơn**
+
+| Mỗi hàng chọn lấy một người,
+| Không ai được chọn hai nơi một lần.
+| Nhân ba con số vừa phân,
+| Buộc dây rồi đếm mấy lần cắt nhau.
+| Lẻ, xu lật sấp, trừ mau,
+| Chẵn, xu vẫn ngửa, trước sau cộng liền.
+| Lộn dây cho dưới thành trên,
+| Bao nhiêu chỗ cắt vẫn nguyên bấy nhiêu.
+| Gom cho đủ cả, chớ liều,
+| Ra ngay kho chứa bao nhiêu xe đầy.
 :::
 
-## Những sợi len
-
-Alice đã thôi góp ý từ lâu. Cô tìm thấy giỏ len của bà Queenie, và cô căng một sợi len từ mỗi người đến đúng cái ghế của người ấy, vắt ngang cả bàn, len lỏi giữa các đĩa.
-
-"Em làm cho rối thêm thì có," Oliver nói, trên mũi cậu là một sợi len đỏ.
-
-"Em đang đếm xem chúng cắt nhau mấy chỗ," Alice nói. "Lúc đầu là ba chỗ. Giờ mọi người làm tiếp đi ạ. Một lần đổi thôi."
-
-Hai chỗ.
-
-"Một lần nữa ạ."
-
-Ba. Rồi hai, rồi năm, rồi bốn. Cô ghi tất cả lên mép tờ báo, rồi nhìn hàng số ấy lâu đến nỗi bà Queenie phải nhấc nồi khỏi bếp.
-
-"Lẻ, chẵn, lẻ, chẵn," cô nói. "*Lúc nào* cũng thế. Nếu hai người ngồi cạnh nhau đổi chỗ thì chỉ có mỗi chỗ cắt giữa hai người ấy là hiện ra hoặc biến mất. Những chỗ khác vẫn còn nguyên. Còn nếu hai người đổi chỗ mà ngồi xa nhau thì cũng như một loạt người cạnh nhau lần lượt đổi chỗ, và tính ra bao giờ cũng là một số lẻ lần."
-
-"Thì sao?" ông Gregory hỏi.
-
-"Thì mỗi lần đổi, lẻ thành chẵn, chẵn thành lẻ. Lúc đầu là ba. Ông gọi một lần, bà gọi một lần, lại thành lẻ. Hai lần sau cũng thế. Một trăm vòng nữa cũng vẫn lẻ. Mà khi ai cũng ngồi đúng thì chẳng còn chỗ cắt nào." Cô đặt bút chì xuống. "Không là số chẵn. Ông bà có đổi đến bữa sáng cũng vậy thôi. *Không thể* được đâu ạ."
-
-Trong bếp im phăng phắc. Con ngỗng ngoài cửa sổ nghiêng đầu.
-
-"Con bé nói đúng," mãi sau bà Queenie mới nói. "Thế đây là sáng kiến của ai?"
-
-"Của bà," ông Gregory nói. "Và của tôi."
-
-![Hình 2. Ba lần đổi chỗ là đủ để cả bốn người ngồi đúng. Bên dưới là số chỗ cắt.](figs/2-threads.svg)
-
-## Hai cái ghế đẩu
-
-"Ba lần là đủ," Oliver nói. "Cháu nhìn ra rồi. Ông Gregory hai, bà Queenie một. Chỉ thiếu một lần của bà Queenie. Giá mà có thứ gì để bà đổi chỗ, mà đổi rồi vẫn y như chưa đổi!"
-
-Cậu nhìn quanh. Cạnh bếp có hai cái ghế đẩu dùng để ngồi vắt sữa. Chúng cùng một cây gỗ, cùng một bác thợ mộc và cùng một ngày mà ra, đến bà Queenie cũng chẳng biết cái nào là cái nào.
-
-"Đây rồi," Oliver nói.
-
-Cậu đặt chúng ở cuối bàn. Ông Gregory gọi, bà Queenie gọi, ông Gregory gọi, và ai nấy đã ngồi đúng chỗ. Lúc ấy bà Queenie đứng dậy, thẳng người, và nói: "Ghế đẩu bên trái đổi với ghế đẩu bên phải."
-
-Oliver đổi chỗ hai cái ghế. Gian bếp trông y hệt như trước.
-
-"Mỗi người hai lần," bà Queenie nói, và cuối cùng thì họ được ăn.
-
-"Đấy là mẹo," ông Gregory nói, miệng đầy súp.
-
-"Đấy là luật chứ ạ," Alice chậm rãi nói. "Là điều luật *thứ hai*. Khi có hai thứ giống hệt nhau thì không phân biệt được chẵn với lẻ nữa. Cách ngồi nào cũng vừa chẵn vừa lẻ. Thảo nào hai cạnh giống nhau thì không có đất!"
-
-## Sáu lối đi qua nhà kho
-
-Khi đĩa đã sạch, họ bày nhà kho lên bàn. Chín tấm thẻ nằm trên khăn thành ba hàng, đúng như lúc đo, và không ai được phép xê dịch chúng.
-
-"Cạnh nào cũng đi một ít sang đông, một ít sang bắc và một ít lên cao," Alice nói. "Theo điều luật thứ nhất thì mình được tách ra. Thế là nhà kho được ghép từ rất nhiều cái hộp nhỏ. Mỗi cạnh mình lấy một phần."
-
-"Ba nhân ba nhân ba," Oliver nói. "Hai mươi bảy cái hộp!"
-
-"Nhưng nếu có hai phần cùng đi sang đông thì cái hộp dẹt lép. Cho nên mỗi cạnh phải chọn một hướng khác nhau. Đây là xếp chỗ ngồi mà anh. Ba cạnh, ba hướng, không ai ngồi chung ghế với ai."
-
-Có sáu cách xếp như vậy. Với mỗi cách, họ nhân ba con số với nhau, còn Alice tìm các chỗ cắt. Nếu số chỗ cắt chẵn, ông Gregory nhận một mẩu giấy ghi tích ấy. Nếu lẻ thì bà Queenie nhận.
-
-Ông Gregory có 24, 2 và 4. Bà Queenie có 4, 8 và 6.
-
-"Ba mươi," ông Gregory nói.
-
-"Mười tám," bà Queenie nói. "Và phần tôi thì phải trừ đi chứ gì. Lúc nào cũng là phần tôi." Bà đếm trên ngón tay, một lần xuôi, một lần ngược. Rồi bà làm một việc không ai ngờ. Bà bật cười.
-
-"Mười hai," bà nói. "Mà chẳng ai phải kéo cái gì hết!"
-
-![Hình 3. Sáu lối đi qua nhà kho. Lối nào cũng có đúng một số ở mỗi hàng và một số ở mỗi cột. Đường chấm nối hai số đứng ngược thứ tự.](figs/3-six.svg)
+Vậy sáu tích là sáu cách ngồi quanh một cái bàn. Nếu có bốn khách, giáo sư sẽ phải kê bàn to hơn và nấu $24$ món. Ông nhìn vào bếp và không nói gì. Hay là làm từng phần, trước hết chỉ cần định xem ai ngồi ghế 1?
 
 ## Bí mật toán học
 
-Một cách xếp $n$ vị khách vào $n$ cái ghế gọi là một **hoán vị**. Hai vị khách ngồi ngược thứ tự làm thành một **nghịch thế**, đó chính là một chỗ hai sợi len cắt nhau. Nếu số nghịch thế chẵn thì hoán vị có dấu $+1$. Nếu lẻ thì nó có dấu $-1$. Mỗi lần hai vị khách đổi chỗ là dấu đổi, vì thế không ai đi được từ một cách ngồi lẻ đến một cách ngồi chẵn bằng một số chẵn lần đổi chỗ.
+> **Định nghĩa.** Một hoán vị $\sigma$ của $1,2,\dots,n$ là một dãy $\sigma(1),\dots,\sigma(n)$ trong đó mỗi số xuất hiện đúng một lần. Một nghịch thế là một cặp vị trí $i<j$ mà $\sigma(i)>\sigma(j)$. Dấu $\operatorname{sgn}\sigma$ bằng $+1$ nếu số nghịch thế chẵn, bằng $-1$ nếu số nghịch thế lẻ.
+>
+> **Đổi chỗ.** Đổi chỗ hai số bất kỳ trong dãy thì dấu của hoán vị đổi.
+>
+> **Công thức Leibniz.** Với mọi ma trận $n\times n$, $\displaystyle\det A=\sum_{\sigma}\operatorname{sgn}\sigma\;a_{1\sigma(1)}\cdots a_{n\sigma(n)}$, tổng lấy theo tất cả $n!$ hoán vị. Con số này tuân theo ba điều luật của định thức, và chỉ có nó tuân theo cả ba.
+>
+> **Chuyển vị.** Với mọi ma trận vuông, $\det A^{\mathsf T}=\det A$.
 
-Nhờ đó ta viết được định thức mà không cần dây thừng. Với ba hàng, có sáu tích:
+Nói bằng lời: $a_{1\sigma(1)}$ là số mà hàng 1 chọn, và số ấy nằm ở cột $\sigma(1)$. Như vậy mỗi tích dùng mỗi hàng một lần, mỗi cột một lần, giống như khách và ghế.
 
-$$\begin{vmatrix}a&b&c\\ d&e&f\\ g&h&i\end{vmatrix}=aei+bfg+cdh-ceg-bdi-afh$$
+## Sổ tay của Alice
 
-Và với cỡ nào cũng vậy:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hoán vị | Ba người khách trên ba cái ghế | Liệt kê mọi cách lấy một số ở mỗi hàng, mỗi cột |
+| Nghịch thế | Hai sợi dây cắt nhau | Đếm xem có bao nhiêu cặp ngồi ngược |
+| Dấu của hoán vị | Đồng xu quên mất đường đi | Chọn dấu cộng hay dấu trừ |
+| Công thức Leibniz | 27 cái hộp, trong đó 21 cái bẹp | Biết chắc có định thức, và chứng minh các tính chất của nó |
+| Chuyển vị | Chùm dây lộn ngược | Điều gì đúng với hàng thì dùng được cho cột |
 
-$$\det A=\sum_{\sigma}\operatorname{sgn}(\sigma)\,a_{1\sigma(1)}\,a_{2\sigma(2)}\cdots a_{n\sigma(n)}$$
+## Thử nghĩ xem
 
-Chữ $\Sigma$ to bảo ta: hãy đi qua mọi cách ngồi $\sigma$, nhân những số mà nó chọn, rồi cộng tất cả lại với đúng dấu. Nếu lật nghiêng cái bảng để hàng thành cột thì các sợi len chạy từ dưới lên trên, nhưng số chỗ cắt vẫn thế. Vì vậy định thức không đổi.
+1. Bốn người khách ngồi theo thứ tự $2\ 4\ 1\ 3$. Những cặp nào là nghịch thế, và đồng xu hiện dấu gì?
+2. Một ma trận có các hàng $(0,5,0)$, $(0,0,2)$ và $(3,0,0)$. Hãy tìm định thức bằng công thức.
+3. Oliver bảo trong $24$ thứ tự của bốn người khách có lẽ chỉ mười thứ tự mang dấu cộng. Hãy ghép các thứ tự thành từng đôi một cách khéo léo để thấy phải là $12$.
 
-Với ba hàng, có một hình vẽ lâu đời giúp ta dễ nhớ. Đi theo ba đường chéo xuống bên phải, rồi ba đường chéo xuống bên trái. **Cách này chỉ đúng với ba hàng.** Với bốn hàng thì có $4!=24$ tích, mà các đường chéo chỉ cho bạn tám.
-
-| Số hàng | Số cách ngồi |
-|---|---|
-| 3 | 6 |
-| 4 | 24 |
-| 5 | 120 |
-| 10 | 3.628.800 |
-| 20 | 2.432.902.008.176.640.000 |
-
-Dòng cuối chính là cái máy hôm qua, với 77 năm của nó. Công thức cho thấy định thức *là* gì. Còn để tính thì hãy dùng dây thừng.
-
-## Thử tại nhà: lá bài không nhìn thấy
-
-Xếp năm lá bài thành hàng, từ 1 đến 5. Bạn quay lưng lại. Một người bạn đổi chỗ hai lá tùy ý, nói "hốp", rồi làm tiếp bao nhiêu lần cũng được. Bạn đếm số lần "hốp". Sau đó người kia úp hai lá xuống, và bạn được quay lại nhìn.
-
-![Hình 4. Sau bốn lần "hốp", các lá bài nằm như thế này. Lá nào là số 2?](figs/4-cards.svg)
-
-Còn thiếu số 2 và số 3, và chỉ có hai cách đặt chúng vào. Một cách có số nghịch thế chẵn, cách kia lẻ. Bốn lần "hốp" là chẵn. Nếu số 2 nằm bên trái thì hàng bài là 4, 5, 2, 1, 3, có bảy nghịch thế. Đó là số lẻ, vậy phải ngược lại. Số 3 ở bên trái và số 2 ở bên phải.
-
-Lần đầu hãy làm chậm thôi. Sau mười ván, bạn sẽ đủ nhanh để biểu diễn ở tiệc sinh nhật.
-
-## Câu đố
-
-1. Hàng 4 3 2 1 là chẵn hay lẻ? Cần ít nhất mấy lần đổi chỗ để xếp lại cho đúng?
-2. Bảng này có sáu tích. Bao nhiêu tích khác không, và định thức bằng bao nhiêu? $\begin{pmatrix}1&0&2\\0&3&1\\2&1&0\end{pmatrix}$
-3. Ai cũng dịch lên một ghế, còn người ngồi đầu bàn đi vòng xuống cuối bàn. Với bốn vị khách, ta được 2 3 4 1. Với năm vị, ta được 2 3 4 5 1. Dịch lên như thế là chẵn hay lẻ?
-
-::: answers
-**1.** Cặp nào cũng đứng ngược, vậy có sáu nghịch thế. Hàng này chẵn. Hai lần đổi là đủ, 4 với 1 và 3 với 2. **2.** Chỉ có hai tích khác không: $1\cdot1\cdot1$ mang dấu trừ và $2\cdot3\cdot2$ mang dấu trừ. Định thức bằng $-1-12=-13$. **3.** Số 1 ở cuối có tất cả mọi người đứng trước nó. Với bốn vị khách, đó là ba nghịch thế, lẻ. Với năm vị là bốn, chẵn. Nó tùy vào số khách, và chủ nhà nào cũng nên biết điều này.
+::: {.answers}
+**Lời giải.** 1. Các nghịch thế là $2,1$; $4,1$ và $4,3$. Có ba cặp, số lẻ, nên đồng xu hiện dấu trừ. 2. Chỉ có thứ tự $2\ 3\ 1$ không gặp số không. Nó có hai nghịch thế nên mang dấu cộng, và định thức bằng $5\times2\times3=30$. 3. Ghép mỗi thứ tự với thứ tự có được khi người ở ghế 1 và người ở ghế 2 đổi chỗ. Hai thứ tự trong một đôi trái dấu nhau, và mỗi thứ tự thuộc đúng một đôi. Vậy số dấu cộng bằng số dấu trừ, mỗi loại $12$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chủ nhà thật thì sẽ bưng mấy tấm thẻ đi quanh bàn chứ không bắt khách chạy. Mà làm thế cũng chẳng ích gì. Đổi chỗ hai tấm thẻ cũng biến lẻ thành chẵn. Và len căng trên bàn thật, giữa những cái đĩa thật, không chịu cắt nhau gọn gàng từng đôi một. Nếu ba sợi gặp nhau ở một điểm, bạn phải gạt nhẹ một sợi sang bên rồi mới đếm được. Còn súp thì vẫn ngon, kể cả khi đã nổi váng.
+**Mười tám giờ chuông.** Người kéo chuông ở nước Anh không chơi thành bài. Họ gióng cả dàn chuông theo một thứ tự, rồi theo một thứ tự khác, và không lặp lại thứ tự nào. Từ lượt này sang lượt sau, mỗi quả chuông chỉ được dời nhiều nhất một vị trí, nên chỉ những quả đứng cạnh nhau đổi chỗ. Với tám quả chuông thì có $8!=40.320$ thứ tự. Nếu mỗi người kéo một quả, hình như mới chỉ có một lần người ta gióng đủ cả, ở xưởng đúc chuông Loughborough năm 1963. Họ bắt đầu từ sáng sớm, quá nửa đêm mới xong, mất gần mười tám giờ. Bữa tiệc của giáo sư chỉ có sáu thứ tự mà ai cũng thấy dài.
 
-## Trên bến tàu
+*Nguồn: B. Polster và M. Ross, "Ringing the changes", Plus Magazine.*
 
-Oliver còn nợ một tháng rửa bát. Tối nay cậu vừa trả được một ngày, và mấy đầu ngón tay vẫn còn nhăn nheo.
+**Trò xếp hình không có lời giải.** Năm 1880, rất nhiều người ở Mỹ và châu Âu mải mê đẩy mười lăm miếng vuông mang số trong một cái hộp có một ô trống. Mỗi lần đẩy là một miếng đổi chỗ với ô trống. Nếu cuối cùng ô trống về chỗ cũ thì nó đã đi một số chẵn bước, tức là số lần đổi chỗ là chẵn. Vì vậy không bao giờ tới được một thứ tự có số nghịch thế lẻ. W. W. Johnson chứng minh điều này năm 1879, còn W. E. Story chứng minh rằng thứ tự chẵn nào cũng tới được. Một cái hộp chỉ có 14 và 15 đổi chỗ thì đẩy mãi cũng vô ích, hệt như Oliver với đồng xu.
 
-"Ông Gregory mang đĩa của bà Queenie ra chậu rửa đấy," Alice nói. "Anh có thấy không?"
-
-"Đấy cũng là một lần đổi," Oliver nói. "Giờ đến lượt bà ấy."
-
-::: verse
-| Đổi một lần, lẻ hóa ra chẵn,
-| đổi lần sau, chẵn hẳn về lẻ thôi.
-| Hai chiếc ghế giống nhau rồi,
-| đổi đi đổi lại vẫn ngồi như xưa.
-:::
-
-Trước lúc hai anh em ra về, cô Gwen đã ghé vào với một trang giấy tờ. *Một nhà kho, mười hai xe cỏ.* Ông Gregory đã ký, bà Queenie cũng đã ký, ngay cạnh nhau, chẳng ai nói câu nào về chuyện ai ký trước.
-
-"Thế là xong," Oliver nói.
-
-"Chưa đâu," Alice nói. "Cô Gwen bảo con số chưa đóng dấu thì chưa tính. Mà chỉ có một con dấu thôi." Cô ngoảnh lại. Tít trên cao, phía trên những mái nhà cuối cùng, là tòa lâu đài. Một ô cửa sổ sáng đèn, rồi ô bên cạnh sáng lên, rồi ô đầu tối đi, như thể có ai đang cầm nến đi qua hết phòng này đến phòng khác để tìm thứ gì.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Một nghìn đô la cho một lần đổi lẻ**
-
-Năm 1880, cả nước Mỹ mê mẩn một cái hộp dẹt có mười lăm quân đánh số và một ô trống. Người chơi phải đẩy các quân về đúng thứ tự. Người nghĩ ra nó là Noyes Chapman, trưởng bưu điện ở Canastota. Về sau, nhà làm câu đố Sam Loyd nói đó là sáng kiến của mình, và điều ấy không đúng. Ông kể có giải 1.000 đô la cho ai bắt đầu với chỉ hai quân 14 và 15 bị ngược mà xếp lại được, và chưa ai lĩnh giải. Tiền ấy rất an toàn. Từ 1879, Johnson đã chứng minh rằng đổi lẻ thì không thể, còn Story chứng minh rằng đổi chẵn thì luôn được.
-
-*Nguồn: Edward Winter, "Samuel Loyd", chesshistory.com, có thư của Jerry Slocum; Aaron Archer, "A Modern Treatment of the 15 Puzzle", 1999; MathWorld, "15 Puzzle".*
-:::
-
-::: card
-**Có thật đấy · Mọi cách ngồi của tám quả chuông**
-
-Ở nhiều nhà thờ Anh, người ta không rung chuông theo giai điệu. Họ rung các hoán vị. Mỗi quả chuông đánh một tiếng, rồi tất cả đánh lại theo thứ tự mới, và mỗi quả chỉ được dịch đi một chỗ, vì nó nặng và cứ đung đưa theo ý nó. Rung mỗi thứ tự đúng một lần thì gọi là một "extent". Mỗi thứ tự mất chừng hai giây. Vậy sáu chuông với 720 thứ tự cần chưa đến nửa giờ. Tám chuông có 40.320 thứ tự. Mỗi người một chuông thì việc ấy mới làm được một lần, ở Loughborough tháng 7 năm 1963, mất 17 giờ 58 phút. Mười hai chuông thì cần khoảng ba mươi năm.
-
-*Nguồn: Burkard Polster và Marty Ross, "Ringing the changes", Plus Magazine; Loughborough Bellfoundry Trust, "James Barham: 300 years".*
-:::
-
-::: links
-**Truyện sau:** 7.5, *Chia lâu đài thành những mảnh nhỏ*, nơi sau mỗi cánh cửa lại có thêm nhiều cánh cửa.
-
-**Quay lại:** 3.2, *Hai cỗ máy không chịu đổi chỗ*. Ở đó, cỗ máy nào đi trước là chuyện quan trọng. Ở đây chỉ cần biết đã đổi chỗ bao nhiêu lần.
-
-**Bưu thiếp từ ga S21** (Vũ hội hóa trang): *"Alice thân mến, chúng tôi có mười vị khách và mười cái mặt nạ, và tối nay chúng tôi muốn thử hết mọi cách. Nhờ cháu báo ở nhà là có thể về muộn. Edmund & Sons, chi nhánh Mặt Nạ."*
-
-**Bưu thiếp từ ga A3** (Vũ điệu của những phép đối xứng): *"Oliver thân mến, một nửa số điệu nhảy của chúng tôi là chẵn, và chúng chơi riêng với nhau. Những điệu lẻ thì không làm thế được. Hai điệu lẻ gộp lại thành một điệu chẵn. Edmund & Sons, chi nhánh Khiêu Vũ."*
-
-**Trong Math3 Handbook:** A1, mục 7.4, định nghĩa `def:permutation-sign`, bổ đề `lem:sign-exchange`, định lý `thm:det-formula` và mệnh đề `prop:det-transpose`. Đường chéo trong bảng bốn hàng là lỗi `pit:sarrus`.
-:::
+*Nguồn: E. W. Weisstein, "15 Puzzle", MathWorld.*

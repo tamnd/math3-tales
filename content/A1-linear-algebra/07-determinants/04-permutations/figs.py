@@ -1,93 +1,183 @@
-"""The pictures of A1 7.4. The supper starts with 3 1 4 2 on the chairs 1 to 4; the six products belong to the barn of 7.3."""
-from itertools import combinations, permutations
+"""The eight pictures of A1 7.4, drawn from the six orders and the grain store."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import FAR, ORDERS, STORE, SWAPPED, back, sign, term, wrong
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, line, person, save, text
-
-BRASS, WALL, CLOTH = '#c9a13b', '#ecdcc0', '#f7f1e3'
-GREGORY = ('edmund', dict(coat='#7c6a45', hair='#cbb58b'))
-QUEENIE = ('clara', dict(coat='#a8503a', hair='#e6dfd0'))
-WHO = {1: 'alice', 2: GREGORY, 3: QUEENIE, 4: 'oliver'}
-WOOL = {1: '#e0a21b', 2: '#7c6a45', 3: '#c0392b', 4: '#2b7394'}
-
-
-def goose(x, y, s=1.0, look=1):
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look:.2f} {s:.2f})"><path d="M-3 0 v8 M5 0 v8" stroke="#d97706" stroke-width="2.4"/><path d="M-20 -14 C-14 4 14 6 18 -8 C20 -18 6 -20 -4 -17 C-10 -16 -14 -16 -20 -14 Z" fill="#fffdf7" stroke="{INK}" stroke-width="1.4"/>'
-            f'<path d="M14 -9 C12 -22 13 -32 18 -36" fill="none" stroke="{INK}" stroke-width="8.4" stroke-linecap="round"/><path d="M14 -9 C12 -22 13 -32 18 -36" fill="none" stroke="#fffdf7" stroke-width="5.8" stroke-linecap="round"/><path d="M20 -39 L30 -35 L20 -33 Z" fill="#d97706"/><circle cx="19" cy="-37.4" r="1.3" fill="{INK}"/></g>')
-
-
-def cross(p, q):
-    """Where two threads from the upper row to the lower row meet: a height between 0 and 1."""
-    (a, b), (c, d) = p, q
-    return (c-a)/((b-a)-(d-c)) if (a-c)*(b-d) < 0 else None
-
-
-def threads(x, y, p, dx=30, h=86, r=11, colors=None, dots=True):
-    """The numbers of p above, 1 to n below, a thread from each number to its own place, a dot on each crossing."""
-    n, g = len(p), []; X = lambda i: x+(i-(n-1)/2)*dx; way = [(i, v-1) for i, v in enumerate(p)]
-    col = lambda v: (colors or WOOL)[v]
-    for i, j in way: g.append(line(X(i), y+r, X(j), y+h-r, col(j+1), 3.2))
-    for a, b in combinations(way, 2):
-        t = cross(a, b)
-        if dots and t is not None: g.append(f'<circle cx="{X(a[0])+t*(a[1]-a[0])*dx:.1f}" cy="{y+r+t*(h-2*r):.1f}" r="4.6" fill="{INK}"/>')
-    for i, v in enumerate(p):
-        g += [f'<circle cx="{X(i):.1f}" cy="{y}" r="{r}" fill="{PAPER}" stroke="{col(v)}" stroke-width="2.4"/>', text(X(i), y+5, v, 14, INK)]
-        g += [f'<rect x="{X(i)-r:.1f}" y="{y+h-r}" width="{2*r}" height="{2*r}" rx="4" fill="{PAPER}" stroke="{col(i+1)}" stroke-width="2.4"/>', text(X(i), y+h+5, i+1, 14, INK)]
-    return ''.join(g)
+DARK = '#4a4a55'
+GOLD = '#f0c75e'
+TEXT = {
+    'en': dict(names=['Alice', 'the surveyor', 'Oliver'], chair='chair', coin='the coin', chairs='chairs', numbers='numbers', cross='crossings', start='at the start', step='exchange', one='passes to the right', four='passes to the left',
+               row1='row 1 chooses column', row2='row 2', row3='row 3', flat='flat: 21 boxes', left='upright: 6 boxes', turned='upside down', good='size 3: 6 of 6 products', bad='size 4: 8 of 24 products', plus='plus', minus='minus',
+               road=[('Order', 'who sits where'), ('Crossings', 'count wrong pairs'), ('Sign', 'even + and odd −'), ('Products', 'one per row, column'), ('Add all', 'this is det A')],
+               titles=['A table with the chairs 1, 2, 3. Alice, Oliver and the surveyor sit in order, and a coin shows plus',
+                       'Six orders as strings with 0, 1, 1, 2, 2 and 3 crossings', 'Five exchanges of neighbours lead from 1 2 3 4 to 4 2 3 1',
+                       'Three tables with 9 choices each. 6 of the 27 are coloured, 21 are grey', 'Six copies of the matrix with three marked numbers each: 24, -12, -16, 6, 8, -6',
+                       'The strings of 2 3 1 and the same strings upside down, which belong to 3 1 2', 'Diagonals through a matrix of size 3 and of size 4. The four ones of the second matrix are on no common diagonal',
+                       'Five steps: order, crossings, sign, products, add all']),
+    'vi': dict(names=['Alice', 'bác đo đất', 'Oliver'], chair='ghế', coin='đồng xu', chairs='ghế', numbers='số', cross='chỗ cắt', start='lúc đầu', step='lần', one='đi sang phải', four='đi sang trái',
+               row1='hàng 1 chọn cột', row2='hàng 2', row3='hàng 3', flat='bẹp: 21 hộp', left='đứng thẳng: 6 hộp', turned='lộn ngược', good='cỡ 3: 6 trong 6 tích', bad='cỡ 4: 8 trong 24 tích', plus='cộng', minus='trừ',
+               road=[('Thứ tự', 'ai ngồi ghế nào'), ('Chỗ cắt', 'đếm cặp ngồi ngược'), ('Dấu', 'chẵn + và lẻ −'), ('Tích', 'mỗi hàng, cột một số'), ('Cộng hết', 'được det A')],
+               titles=['Bàn tiệc có ba ghế 1, 2, 3. Alice, Oliver và bác đo đất ngồi đúng thứ tự, đồng xu hiện dấu cộng',
+                       'Sáu thứ tự vẽ bằng dây, có 0, 1, 1, 2, 2 và 3 chỗ cắt', 'Năm lần đổi chỗ cạnh nhau đưa 1 2 3 4 thành 4 2 3 1',
+                       'Ba bảng, mỗi bảng 9 cách chọn. Trong 27 cách có 6 ô tô màu và 21 ô xám', 'Sáu bản của ma trận, mỗi bản đánh dấu ba số: 24, -12, -16, 6, 8, -6',
+                       'Chùm dây của 2 3 1 và chính chùm dây ấy lộn ngược, thành của 3 1 2', 'Các đường chéo trong ma trận cỡ 3 và cỡ 4. Bốn số một của ma trận thứ hai không cùng nằm trên một đường chéo',
+                       'Năm bước: thứ tự, chỗ cắt, dấu, tích, cộng hết']),
+}
 
 
-def chair(x, y, h=150):
-    return f'<path d="M{x-34} {y} V{y-h} Q{x} {y-h-20} {x+34} {y-h} V{y}" fill="#c99a63" stroke="#7a4a22" stroke-width="3"/>' + ''.join(line(x+d, y-h+4, x+d, y, '#7a4a22', 2) for d in (-17, 0, 17))
+def coin(s, x, y, r, way):
+    s.dot(x, y, INK, r + 2)
+    s.dot(x, y, GOLD if way > 0 else DARK, r)
+    s.text(x, y + r * .42, '+' if way > 0 else '−', INK if way > 0 else '#ffffff', size=max(14, 1.35 * r), bold=True)
 
 
-# ---- 1: the supper
-b = [f'<rect width="760" height="370" fill="{WALL}"/><rect y="300" width="760" height="70" fill="#b98d5a"/>']
-b += ['<rect x="318" y="22" width="124" height="86" rx="5" fill="#33466b" stroke="#7a4a22" stroke-width="6"/><circle cx="412" cy="46" r="10" fill="#f6e7a8"/>', line(380, 22, 380, 108, '#7a4a22', 4), goose(352, 104, .8, 1)]
-b += [f'<path d="M{x} 24 v26 q-12 4 -12 18 q0 16 14 16 q14 0 14 -16 q0 -14 -12 -18" fill="{GOLD}" stroke="#8a6a1a" stroke-width="1.4"/>' for x in (90, 134, 178, 582, 626, 670)]
-xs = (130, 296, 462, 628); seat = (3, 1, 4, 2)
-b += [chair(x, 290) for x in xs]
-b += [person(WHO[v], x, 318 if v in (2, 3) else 296, 1.04 if v in (2, 3) else 1, 1 if x < 380 else -1, 6 if v in (1, 4) else -8) for x, v in zip(xs, seat, strict=True)]
-b += [f'<path d="M40 252 H720 L744 330 H16 Z" fill="{CLOTH}" stroke="{INK}" stroke-width="1.6"/><path d="M16 330 H744 V350 H16 Z" fill="#e6dcc4" stroke="{INK}" stroke-width="1.6"/>']
-for i, x in enumerate(xs):
-    X = 380+(x-380)*1.02
-    b += [f'<ellipse cx="{X:.0f}" cy="276" rx="40" ry="11" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/><ellipse cx="{X:.0f}" cy="274" rx="28" ry="6.5" fill="#d98b3a"/><path d="M{X-8:.0f} 262 q-6 -8 0 -15 q6 -7 0 -14 M{X+9:.0f} 262 q-6 -8 0 -15 q6 -7 0 -14" fill="none" stroke="{PAPER}" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>']
-    b += [f'<path d="M{X-20:.0f} 322 l5 -26 h30 l5 26 Z" fill="{PAPER}" stroke="{WOOL[i+1]}" stroke-width="3"/>', text(X, 316, i+1, 18, INK)]
-save('1-supper.svg', 760, 370, b, 'Four people behind a long table with four plates of steaming soup; the cards in front of them have the numbers one to four, but Queenie sits at one, Alice at two, Oliver at three and Gregory at four; a goose looks in at the window')
+def strings(s, x, y, order, w=52, h=78, size=16):
+    """Strings from the chairs above to the numbers below."""
+    for i, c in enumerate(order):
+        a, b, colour = x + i * w, x + (c - 1) * w, (BLUE, ORANGE, '#4f8a3c', INK)[c - 1]
+        if order == (3, 2, 1) and c == 2:
+            s.path(f'M{a} {y} C{a + 34} {y + h * .4} {a + 34} {y + h * .6} {b} {y + h}', 'none', colour, 3.5)
+        else:
+            s.line(a, y, b, y + h, colour, 3.5)
+    for i, c in enumerate(order):
+        s.text(x + i * w, y - 9, str(c), size=size, bold=True)
+        s.text(x + i * w, y + h + 19, str(i + 1), GREY, size=size)
 
-# ---- 2: threads and crossings
-b = [f'<rect width="760" height="214" fill="{PAPER}"/>']
-for i, p in enumerate(((3, 1, 4, 2), (1, 3, 4, 2), (1, 2, 4, 3), (1, 2, 3, 4))):
-    x = 100+i*187
-    b += [threads(x, 34, p, 36, 104, 13), f'<rect x="{x-20}" y="172" width="40" height="30" rx="6" fill="{("#f0c9b8", "#cfe0b4")[i % 2]}"/>', text(x, 193, 3-i, 19, INK)]
-    if i < 3: b.append(f'<path d="M{x+76} 86 h30 m-9 -7 l9 7 l-9 7" fill="none" stroke="{SOFT}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>')
-save('2-threads.svg', 760, 214, b, 'Four pictures of threads between the numbers above and the chairs below; after each exchange the crossings are counted: three, two, one, none')
 
-# ---- 3: the six products
-barn, tint = [[2, 1, 1], [2, 3, 1], [2, 2, 4]], (BLUE, RED, GREEN)
-b = [f'<rect width="760" height="330" fill="{PAPER}"/>']
-order = sorted(permutations(range(3)), key=lambda p: sum(u > v for u, v in combinations(p, 2)) % 2)
-for t, p in enumerate(order):
-    odd = t > 2; x0, y0 = 40+(t % 3)*244, 22+(t//3)*158
-    b.append(f'<rect x="{x0-16}" y="{y0-10}" width="224" height="140" rx="10" fill="{"#f7dfd4" if odd else "#e4efcf"}"/>')
-    pts = [(x0+18+p[i]*36, y0+20+i*38) for i in range(3)]
-    for u, v in combinations(range(3), 2):
-        if p[u] > p[v]: b.append(f'<path d="M{pts[u][0]} {pts[u][1]} L{pts[v][0]} {pts[v][1]}" stroke="{INK}" stroke-width="1.8" stroke-dasharray="2 5" fill="none"/>')
+def table(t, num):
+    s = Sheet(700, 320)
+    for i, (who, name) in enumerate((('alice', t['names'][0]), ('oliver', t['names'][2]), ('edmund', t['names'][1]))):
+        x = 130 + 220 * i
+        s.rect(x - 36, 78, 72, 140, SAND, kit.WOOD, 4, 10)
+        s.add(kit.person(who, x, 226, 1.3, 1 if i < 2 else -1))
+        s.text(x, 28, name, bold=True)
+        s.text(x, 306, f"{t['chair']} {i + 1}", size=16)
+    s.rect(52, 214, 596, 66, '#ffffff', INK, 1.5)
+    s.rect(40, 200, 620, 22, SAND, INK, 2, 6)
     for i in range(3):
-        for j in range(3):
-            on = p[i] == j; X, Y = x0+18+j*36, y0+20+i*38
-            if on: b.append(f'<circle cx="{X}" cy="{Y}" r="15" fill="{PAPER}" stroke="{tint[i]}" stroke-width="2.6"/>')
-            b.append(text(X, Y+6, barn[i][j], 18, tint[i] if on else '#b3ab9b'))
-    val = barn[0][p[0]]*barn[1][p[1]]*barn[2][p[2]]
-    b.append(text(x0+162, y0+66, f'{"−" if odd else "+"} {val}', 27, INK))
-save('3-six.svg', 760, 330, b, 'The table of the barn six times; each time three numbers are ringed, one in each row and one in each column; the products are plus 24, plus 2, plus 4, minus 4, minus 8 and minus 6')
+        x = 130 + 220 * i
+        s.rect(x - 15, 206, 30, 26, '#ffffff', INK, 1.5, 3)
+        s.text(x, 225, str(i + 1), bold=True, size=17)
+    coin(s, 240, 180, 16, 1)
+    s.text(240, 152, t['coin'], size=15)
+    return s
 
-# ---- 4: the cards of the trick
-b = [f'<rect width="760" height="180" fill="{BRASS}" fill-opacity=".25"/>']
-for i, v in enumerate((4, 5, None, 1, None)):
-    x = 140+i*120
-    if v: b += [f'<rect x="{x-38}" y="36" width="76" height="108" rx="9" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(x, 106, v, 46, INK)]
-    else: b += [f'<rect x="{x-38}" y="36" width="76" height="108" rx="9" fill="#4a6a8a" stroke="{INK}" stroke-width="1.8"/><rect x="{x-29}" y="45" width="58" height="90" rx="5" fill="none" stroke="#dfeaf2" stroke-width="2"/>', *(line(x-26, 62+k*18, x+26, 52+k*18, '#dfeaf2', 1.6) for k in range(5))]
-save('4-cards.svg', 760, 180, b, 'Five cards in a row: four, five, a card face down, one, a card face down')
 
-# ---- the still picture of the play
-b = [f'<rect width="460" height="250" rx="12" fill="{WALL}"/>', threads(230, 60, (3, 1, 4, 2), 84, 130, 24)]
-save('play-still.svg', 460, 250, b, 'Four guests above, four chairs below, a thread from each guest to the right chair, and a dot where two threads cross')
+def six(t, num):
+    s = Sheet(700, 350)
+    for n, p in enumerate(ORDERS):
+        x, y = 76 + (n % 3) * 222, 36 + (n // 3) * 170
+        strings(s, x, y, p, 44)
+        coin(s, x + 134, y + 26, 14, sign(p))
+        s.text(x + 134, y + 66, f"{len(wrong(p))} {t['cross']}" if len(wrong(p)) != 1 or t['cross'] != 'crossings' else '1 crossing', size=14)
+    s.text(14, 27, t['chairs'], at='start', size=14, colour=GREY)
+    return s
+
+
+def far(t, num):
+    s = Sheet(700, 330)
+    for n, p in enumerate(FAR):
+        y = 12 + n * 52
+        s.text(150, y + 25, t['start'] if n == 0 else f"{t['step']} {n}", at='end', size=15)
+        for i, c in enumerate(p):
+            s.cell(180 + i * 70, y, 52, 36, str(c), *((BLUE, .45) if c == 1 else (ORANGE, .45) if c == 4 else (PALE, 1)), bold=c in (1, 4))
+        if n:
+            coin(s, 490, y + 18, 13, (-1) ** n)
+        else:
+            coin(s, 490, y + 18, 13, 1)
+    s.line(520, 70, 520, 206, BLUE, 3)
+    s.text(530, 143, f"1 {t['one']}", at='start', size=15)
+    s.line(520, 226, 520, 310, ORANGE, 3)
+    s.text(530, 273, f"4 {t['four']}", at='start', size=15)
+    return s
+
+
+def boxes(t, num):
+    s = Sheet(700, 330)
+    for a in (1, 2, 3):
+        x0 = 78 + (a - 1) * 212
+        s.text(x0 + 87, 24, f"{t['row1']} {a}", bold=True, size=15)
+        for c in (1, 2, 3):
+            s.text(x0 + (c - 1) * 58 + 29, 50, str(c), size=15, colour=GREY)
+        for b in (1, 2, 3):
+            if a == 1:
+                s.text(66, 58 + (b - 1) * 58 + 34, str(b), size=15, colour=GREY, at='end')
+            for c in (1, 2, 3):
+                order = (a, b, c)
+                alive = len({a, b, c}) == 3
+                s.cell(x0 + (c - 1) * 58, 58 + (b - 1) * 58, 54, 54, f'{a} {b} {c}', (GOLD if sign(order) > 0 else DARK) if alive else GREY, (1 if sign(order) > 0 else .85) if alive else .18,
+                       '#ffffff' if alive and sign(order) < 0 else INK if alive else GREY, alive)
+    s.text(34, 50, t['row2'] + ' ↓', size=14, colour=GREY)
+    s.text(690, 254, t['row3'] + ' →', size=14, colour=GREY, at='end')
+    for x, colour, o, word in ((78, GREY, .3, t['flat']), (270, GOLD, 1, t['left'] + ', ' + t['plus']), (510, DARK, .85, t['minus'])):
+        s.rect(x, 292, 18, 18, colour, opacity=o)
+        s.text(x + 26, 307, word, at='start', size=15)
+    return s
+
+
+def products(t, num):
+    s = Sheet(700, 380)
+    for n, p in enumerate(ORDERS):
+        x, y = 40 + (n % 3) * 230, 42 + (n // 3) * 188
+        s.matrix(x, y, [[str(c) for c in r] for r in STORE], 42, 34, lambda i, j, p=p: ((GOLD, .9) if sign(p) > 0 else (DARK, .35)) if p[i] == j + 1 else ('#ffffff', 0))
+        s.text(x + 63, y - 14, ' '.join(map(str, p)), bold=True, size=16)
+        a, b, c = (STORE[i][p[i] - 1] for i in range(3))
+        s.text(x + 60, y + 134, f'{a} × {b} × {c} = {term(STORE, p)}', size=15)
+        coin(s, x + 166, y + 51, 15, sign(p))
+    return s
+
+
+def upside(t, num):
+    s = Sheet(700, 200)
+    p = (2, 3, 1)
+    strings(s, 110, 45, p, 60, 95, 18)
+    q = back(p)
+    x0 = 470
+    for i, c in enumerate(q):
+        s.line(x0 + i * 60, 45, x0 + (c - 1) * 60, 140, (BLUE, ORANGE, '#4f8a3c')[i], 3.5)
+        s.text(x0 + i * 60, 36, str(c), bold=True, size=18)
+        s.text(x0 + i * 60, 160, str(i + 1), GREY, size=18)
+    s.arrow(285, 92, 410, 92, INK, 4, head=14)
+    s.text(347, 78, t['turned'], size=16)
+    for x in (170, 530):
+        s.text(x, 188, f"2 {t['cross']}", size=16)
+    s.text(48, 36, t['chairs'], size=14, colour=GREY)
+    s.text(48, 160, t['numbers'], size=14, colour=GREY)
+    return s
+
+
+def rule(t, num):
+    s, w = Sheet(700, 330), 44
+    for x0, n, m, word in ((20, 3, STORE, t['good']), (345, 4, SWAPPED, t['bad'])):
+        y0 = 60 if n == 3 else 40
+        for d in range(n):
+            for y1, y2, colour in ((y0 + .1 * w, y0 + (n - .1) * w, ORANGE), (y0 + (n - .1) * w, y0 + .1 * w, BLUE)):
+                s.path(f'M{x0 + (d + .1) * w:.1f} {y1:.1f} L{x0 + (d + n - .1) * w:.1f} {y2:.1f}', 'none', colour, 9, 1, 'stroke-opacity=".28"')
+        for i in range(n):
+            for j in range(2 * n - 1):
+                one = n == 4 and j < 4 and m[i][j] == 1
+                s.text(x0 + (j + .5) * w, y0 + (i + .5) * w + 6, str(m[i][j % n]), INK if j < n else GREY, bold=one, size=18)
+                if one:
+                    s.ring(x0 + (j + .5) * w, y0 + (i + .5) * w, 17, 17, INK, 2.5, None)
+        s.line(x0 + n * w, y0, x0 + n * w, y0 + n * w, GREY, 1.5, '2 4')
+        s.text(x0 + (n - .5) * w, y0 + n * w + 36, word, bold=True, size=16)
+    for x, colour in ((200, ORANGE), (380, BLUE)):
+        s.path(f'M{x} 300 L{x + 36} 300', 'none', colour, 9, 1, 'stroke-opacity=".28"')
+    s.text(246, 305, t['plus'], at='start')
+    s.text(426, 305, t['minus'], at='start')
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (table, six, far, boxes, products, upside, rule, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
