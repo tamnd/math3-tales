@@ -68,7 +68,7 @@ The volume plan has no sign for this chapter. The calendar in the gallery hangs 
 - Holes on the slat 3: (3,0), (5,1), (7,2), (9,3). On the slat 4: (4,0), (6,1), (8,2). On the slat 2: (2,0), (4,1), (6,2), (8,3). On the slat 0: (0,0), (2,1), (4,2), (6,3), (8,4). Sixty holes and twenty slats.
 - The boiler blew because Gilmirk left out a quarter turn in each hour for five days: 120 hours, 30 turns.
 - The box of the draught: the first flap shows lever one and lever two together, and the second flap shows lever two and lever three together. Each lever goes from 0 to 3. There are 64 settings and 37 results. What it forgets is one up, one down, one up.
-- Monday: the ring sits on a pin in the hole $(x,y)$ at the height $z$. Through the first curtain it is $(x-z,y)$, and through both it is $x-2y-z$. Three directions, then two, then one.
+- Monday: the ring sits on a needle in the hole $(x,y)$ on the notch $z$, from 0 to 3. On the net of the first curtain its shadow is at $(x-2y,z)$. Gilmirk puts his pin into the same hole of a second table, and through both curtains it is $x-2y-2z$. Three directions, then two, then one. The net is made of the string of 2.3.
 - Tuesday: the hours are 0, 1, 2 and 3, from nine to noon. The recipe is $6+t-t^2$, and the valve goes 6, 6, 4, 0. The two signals are 6 and 1.
 - The halls have 2, 5, 4 and 1 on their doors. What goes from hall to hall is 2, then 3, then 1.
 - Alice reads the plate of Number Eight under the cover and finds two directions that it forgets. The tale prints no number of the plate and no number of a dial. Chapter 4 chooses the plate.
