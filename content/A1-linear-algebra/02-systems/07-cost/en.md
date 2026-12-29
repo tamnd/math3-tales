@@ -1,271 +1,199 @@
 ---
 title: The Contest of the Two Calculators
+form: 2
 ---
 
-::: sofar
-**The story so far.** For a week Alice and Oliver have calculated all the numbers that the rain washed out of Edmund's price book. On Friday evening the inspector weighed everything again, and nothing agreed. Now twenty new loads are coming from the station, and the children must begin again. If the same weights come out, the scales are lying. If not, there is no market.
+Oliver thought that twice as much work took twice as long, and he was a generous boy, so he offered Alice exactly twice the time.
+
+The professor had prepared two piles of equations for them. Oliver's pile had ten equations with ten unknowns. Alice's pile had twenty equations with twenty unknowns. In every place there was a number, and none of the numbers was friendly. In those days a **calculator** was a person who calculated, and each of the two got a sharp pencil and a plate of biscuits.
+
+The rules were quickly made. One **step** is one addition, one subtraction, one multiplication or one division. Each of them does ten steps in a minute. When Oliver is ready, the clock is read. Alice wins if she needs no more than twice as long.
+
+It seemed fair to everybody except the clock.
+
+## Counting before calculating
+
+Alice did not begin at once. She counted first, and she began with a very small pile: two equations with two unknowns.
+
+To make one nought she needs one division, which gives the multiplier. Then come one multiplication and one subtraction for the next number in the row, and the same again for the right side. That is $5$ steps. Back substitution takes $4$ more. In total this is $9$.
+
+With three equations it is $28$. For the first unknown there are now two rows to clean, and each of the rows is longer. Twice as many equations were not in sight yet, and the work had already tripled.
+
+| Equations | Elimination | Back substitution | Together | At 10 steps a minute |
+|---:|---:|---:|---:|---|
+| 2 | 5 | 4 | 9 | not quite a minute |
+| 3 | 19 | 9 | 28 | about 3 minutes |
+| 10 | 705 | 100 | 805 | 80 and a half minutes |
+| 20 | 5,510 | 400 | 5,910 | 9 hours and 51 minutes |
+
+![Figure 1. The steps for 10 and for 20 equations. The narrow part at the end of each bar is the back substitution.](figs/01-en.svg)
+
+Alice looked at the last line, and then she looked at the biscuits. Twice Oliver's time was $161$ minutes. She would need almost ten hours.
+
+## The tower of tiles
+
+Why does it grow so fast? The professor had no blackboard with him, but the kitchen had a box of tiles.
+
+With ten equations, the first pivot changes all the rows below it, and in each of them all the numbers to the right. That is a square of nine by nine numbers. So he laid a square of $9\times9$ tiles. The second pivot has one row less and one column less, so a square of $8\times8$ tiles came on top. Then came $7\times7$, and so on, up to a single tile. The work of the elimination is a tower.
+
+![Figure 2. Each pivot changes a square of numbers, and each square is smaller than the one before. Together they are a tower.](figs/02-en.svg)
+
+If the tower is large and we do not mind the small stairs, it is a pyramid. A pyramid fills one third of the box with the same base and the same height. The box is $n$ long, $n$ wide and $n$ high, so it holds $n^3=n\cdot n\cdot n$ tiles, and the tower has about $\tfrac13n^3$. Every tile costs two steps, one multiplication and one subtraction. Therefore elimination needs about
+
+$$\tfrac23\,n^3\ \text{steps}.$$
+
+What we have left out are the divisions, the right side and the back substitution. All of these are only flat layers, about as large as a square. For large $n$ they hardly count.
+
+Now we see what doubling does. The tower becomes twice as long, twice as wide and twice as high. So it takes not twice as many tiles, but $2\cdot2\cdot2=8$ times as many. For small piles the factor is a little smaller, because there the flat layers still count: from $805$ to $5{,}910$ it is about $7.3$.
+
+![Figure 3. Double the length, the width and the height, and eight small boxes fit into the large one.](figs/03-en.svg)
+
+::: {.verse}
+**Twice as Many**
+
+| For twice the guests bake twice the bread:
+|     That's how a kitchen's run.
+| But twice the unknowns in your head
+|     Are eight times what you've done.
+|
+| There's twice the rows from top to floor,
+|     And twice the length of each,
+| And twice the rounds, and what is more,
+|     The end is out of reach.
 :::
 
-At eight o'clock on Saturday Madam stopped in front of Edmund's shop, with ten crates behind her and no interest in any of them. The first ten already stood on the pavement.
+## The second pile is cheap
 
-"Twenty," said Ivo the carter. "And each one with a slip."
+After eighty minutes Oliver was still calculating, and Alice was still on her first unknown. The professor came in with a new sheet for her. The twenty equations on it were the same, only the numbers on the right side were others. Perhaps, he said, she would like to do this one as well, as she was sitting there anyhow.
 
-Percy took the slips and shuffled them three times, because he was fair. Then he read them aloud, and all three of them wrote. *Two sugar, one pepper, three tea, one mustard.* On each slip stood ten of the twenty goods, and below them stood what the whole crate weighed.
+She did not throw the biscuits at him, because she had understood the tower. The tower belongs to the left side. Whoever has written down the multipliers does not have to build it again. For a new right side we only repeat what happens to the *one* column on the right, and then we substitute back. For $20$ equations this is $780$ steps and not $5{,}910$.
 
-"I shall calculate it too," said Percy. "Nobody looks across. If two calculations agree and do not know each other, that is evidence."
+This is useful wherever the same scales weigh many orders. The bridge stays the same, and only the lorries on it change.
 
-"So it's a contest!" said Oliver.
+## Leave the noughts in peace
 
-"It is a procedure," said Percy. But by a quarter past eight half the village stood in the square, and Eleanor had her pencil on the paper.
+And what about the engineer with her hundred thousand pipes? By the tower this gives about $667$ million million steps. Even a machine that does a thousand million steps per second would need more than seven days.
 
-## Twice as many
+But the engineer's table is nearly empty. Each square of the city meets only a few pipes. All other places in its row are $0$, and a nought below the pivot costs nothing, because it is a nought already. Such a table is called **sparse**. Take a long street, in which each house is connected only with its two neighbours. Each pivot meets just one row below it, and in that row only one number and the right side change. A hundred thousand houses then need $799{,}993$ steps. The machine does this in less than a thousandth of a second.
 
-"Will you be ready by noon?" she asked.
+There is one danger. During the elimination, a nought may be filled by a number. This is called **fill-in**. Suppose that one house in the middle of a star is connected with all the others. If we begin with this house, its row is subtracted from all the rows, and the whole table is filled. If we take it last, every nought stays a nought. The equations are the same both times. Only the order is different.
 
-"Long before," said Oliver. "On Wednesday I did ten goods with the form, all alone, and it took me two hours and a quarter. Now there are twice as many goods. That's twice the time. But there are two of us, so it's the same again. Two hours and a quarter."
+![Figure 4. The same star with six unknowns. Middle first: all 36 places are filled. Middle last: 16 places remain.](figs/04-en.svg)
 
-William bet a cheese on it.
+## Three digits
 
-At the other table Percy wrote like a sewing machine. He made a step every five seconds, and he did not hurry at all.
+Then the professor wanted to see how careful they were, and he gave Oliver two small equations in between.
 
-![Figure 1. Saturday morning, a quarter past eight. Only Madam has nothing to do until noon.](figs/1-square.svg)
+$$0.0001\,x+y=1,\qquad x+y=2.$$
 
-"Oliver," said the professor, "how long is a row?"
+Oliver was in a hurry, so he kept only the first three digits of every number. That is called **rounding**, and every machine does it too, only with more digits. The pivot is $0.0001$, so the multiplier is $10{,}000$. In the second row he got $-9{,}999\,y=-9{,}998$. With three digits both numbers are $-10{,}000$. So $y=1$. From the first equation he then got $0.0001\,x=0$, and thus $x=0$.
 
-"Twenty numbers. On Wednesday it was..." said Oliver, and stopped.
+He put it into the second equation: $0+1=2$. Even in a hurry this was hard to believe.
 
-"It isn't only that there are twice as many rows," said Alice. "Each row is twice as long as well."
+Alice changed the two rows first. Now the pivot is $1$ and the multiplier is only $0.0001$. In the second row she got $0.9999\,y=0.9998$, with three digits $1.00\,y=1.00$, and so $y=1$ and $x=1$. The exact answer is $x=1.00010\ldots$ and $y=0.99989\ldots$ To three digits she was right.
 
-They counted it on the edge of the newspaper. To throw the first good out of one row, Oliver needed one division, and then one multiplication and one subtraction for each number that was left in the row. On Wednesday that had been 9 rows with 21 steps in each, which makes 189. Now it was 19 rows with 41 steps in each.
+![Figure 5. A small pivot gives a large multiplier, and the small numbers of the other row are lost in the rounding.](figs/05-en.svg)
 
-"Seven hundred and seventy-nine," said Alice. "That's four times as much. And that was only the sugar. On Wednesday you threw out nine goods, one after the other. Today it's nineteen."
+Both had rounded in the same way. But when Oliver multiplied by $10{,}000$, the first row became so large that the numbers of the second row were lost beside it. The $2$ on the right was simply gone. It is as if one weighed a letter together with a horse.
 
-Twice as many rows, twice as long, and twice as often. Alice drew it. For each good that goes out she laid a sheet on the pile, a little smaller than the one below it. Ten goods made a small stepped pyramid. For twenty goods it was twice as wide, and twice as deep, and twice as high.
+Hence the rule. A pivot must not be $0$, this we know. But it should also not be tiny when a larger one stands below it. Before each step we look down the column, take the number that is farthest from $0$, and swap its row to the top. Then no multiplier is greater than $1$ or smaller than $-1$. This is called **pivoting**.
 
-![Figure 2. The work as a pile of sheets. Each good that goes out is one sheet, and nearly eight of the small piles fit into the large one.](figs/2-piles.svg)
+## Two pencil lines
 
-"Eight," said Oliver in a small voice. "Not two. About eight."
+It does not help against everything. On the last sheet there was this:
 
-They added up all the sheets, and then the way back from the bottom to the top. It was 5,910 steps. Oliver needed ten seconds for a step, and Alice did too. If they shared the work fairly, it would take eight hours and twelve minutes. They would be ready at half past four.
+$$x+y=2,\qquad x+1.01\,y=2.01.$$
 
-"And Percy?"
+The answer is $x=1$, $y=1$. Then the professor changed the last number from $2.01$ to $2.02$, which on kitchen scales nobody would notice. Now the answer is $x=0$, $y=2$.
 
-"He's twice as fast as one of us, but he's only one," said Alice. "Half past four."
+Nobody had made a mistake. The two equations are two lines, and the lines run almost side by side. If one of them moves by a hair, the point where they cross runs far away. Such a system is called **ill-conditioned**. No swap helps here, and no care, because the trouble is in the question and not in the calculation. You must ask something else: put quite different amounts into the sacks, and weigh again.
 
-"Then it's a draw," said Oliver. "We both lose."
+![Figure 6. Left, two lines that cross steeply: a small shift moves the crossing a little. Right, two lines that are nearly parallel: the same shift moves it far.](figs/06-en.svg)
 
-William asked quietly what kind of cheese it had to be.
+| Trouble | How you notice it | What helps |
+|---|---|---|
+| Too many steps | The tower is too high | Keep the multipliers, use the noughts |
+| Small pivot | Large multipliers | Swap the rows |
+| Nearly parallel lines | Small change, large effect | Better measurements |
 
-## The tea has never met the nails
+## The road so far
 
-Nobody told Percy. He was at row five, and he looked happy.
+![Figure 7. What to think of before a large calculation.](figs/07-en.svg)
 
-Oliver began, as fast as he could. Alice did not. She held the big sheet with all twenty rows a little farther away, and then she squinted.
+::: {.verse}
+**Advice to a Pivot**
 
-"What are you doing with all the noughts?" she asked.
-
-"What one does with noughts. Nought times three is nought. Nought minus nought is nought." He wrote it down. "That was twenty seconds."
-
-There were ten goods in each crate, so in each row there were ten noughts as well. They lay all over the sheet like crumbs. Alice drew a red ring around *tea*, and then around everything that shared a crate with tea. Sugar. Pepper. Rice. Then she took the crates with rice, and there came the salt. She went on until nothing new came.
-
-"Ten," she said. "Oliver, the tea has never met the nails."
-
-"Why should it?"
-
-"No, look! Ten goods only travel with each other, and the other ten only with each other. Percy has shuffled them, that's all."
-
-She took the scissors and cut the sheet into strips, one for each crate, with tea on the top and nails below. Then she cut it the other way as well and put tea and its friends on the left.
-
-![Figure 3. The same table two times. Each dot is a number, and each empty square is a nought. Percy has shuffled the left one, and Alice has sorted the right one.](figs/3-sorted.svg)
-
-"Oh, that," said Ivo. "That's the north train and the south train. Tea and that lot come from the north. Nails come from the south. They never go into the same crate." He scratched Madam between the ears. "Nobody asked me."
-
-So it was not one table with twenty goods. It was two tables with ten goods.
-
-What do they save by that? Try it before you read on.
-
-::: {.play #counting-steps}
-![](figs/play-still.svg)
-
-**The bill.** Choose how many goods are in the table and who calculates. The pile shows the work, and the clock shows when it is done if one begins at a quarter past eight. Then cut the table in two. Which is the largest table that Percy can finish before noon? On paper, use the rule from the secret below for 6 goods, and then for two times 3.
+| A pivot tiny as a flea
+|     Makes multipliers tall,
+| And smaller numbers, two or three,
+|     Are never seen at all.
+|
+| So look below you for a row
+|     With something bigger there,
+| And swap the two before you go.
+|     It costs a little care.
+|
+| But if two lines run side by side
+|     And hardly ever meet,
+| No swap can help. Then step outside
+|     And try another street.
 :::
 
-"Half," said Oliver. Then he looked at the piles. "No. A table that is half as large is an *eighth* of the work. And we have two of them. Two eighths. That's a quarter!"
+After $80$ and a half minutes Oliver put down his pencil. All ten unknowns were $1$. He bowed, took the last biscuit, and offered Alice a chair for the remaining nine hours.
 
-"A little more than a quarter," said Alice, who had calculated it. "805 steps for each half. One for you and one for me."
+Alice looked at his ten ones for a while. A person who thinks up ten equations with the answer $1,1,1,\dots$, so that he can check them comfortably, might well have thought up twenty in the same way. To find an answer is a tower. To test one is only a flat square. She put a $1$ in place of each unknown, and then nothing had to be multiplied: in each row she added twenty numbers and compared the sum with the right side. This took $38$ minutes. All the twenty sums were right. The professor confirmed that there was a pivot for each unknown, so there was no second answer.
 
-"And ten seconds for each step." Oliver looked up. "That's two hours and a quarter. *I said so!*"
+"But she didn't calculate it!" said Oliver. "She only guessed it."
 
-"You did," said the professor. "Now you even know why."
+"She guessed for a second and tested for thirty-eight minutes," said the professor. "I have known people who did it the other way round."
 
-## Two pencils
-
-By then it was twenty to nine. Alice took the north train, and Oliver took the south train. At six minutes to eleven both of them put down their pencils, and the whole square clapped.
-
-Percy looked up as if he had been in another country. He had made 1,910 steps, and he was busy with the third good of nineteen.
-
-"That is impossible," he said. "You are not faster than I am."
-
-"We're much slower," said Alice. "We only had less to do."
-
-She showed him the strips. Then he read his own form. There was no sugar in row five at all. He had thrown it out all the same, in 41 steps, in his most beautiful handwriting.
-
-"I shall not take your word for it," he said. He put the twenty weights into the twenty slips, one after the other, and that was only 380 steps. It is much quicker to check an answer than to find one. At twenty-six minutes past eleven he laid down his pencil.
-
-"It is correct," he said. "To the gram. And they are the same weights that were on the tickets yesterday."
-
-William had won his bet, and Percy got the first piece of the cheese.
-
-## The last suspect
-
-So it was the scales. Percy put the sugar on them once more. The ticket said five kilograms.
-
-"Five kilograms and fifty grams," he said.
-
-"Can't one write that on the form?" asked Edmund. "*More or less fifty grams?* It's half past eleven!"
-
-"Fifty grams can make mustard three times as heavy as pepper," said Percy, and he closed the lid over the green stamp. How they can do that stands in the secret below.
-
-He wrote five names on a new form, and he threw them out one after the other: the weights, the scales, the tickets, the arithmetic and his own hand.
-
-"Nobody," said Edmund. "So it's nought equals nought."
-
-"No," said Oliver. "On the left there's nothing, but on the right there's still something. Nought equals *fifty grams*. We've had that, with the..."
-
-"With the paper bag!" said Alice. "We aren't missing a mistake. We're missing a name."
-
-The form was full, so Percy opened the wet price book at the back. Then he became very stiff.
-
-"I have never done that before," he said. "I have looked at the last page."
-
-There was something on it in pencil. "That's my great-grandfather's writing," said Edmund, and Percy read it aloud.
-
-*I have no key, and still I pass the door. I have no weight, and still I tip the scale. You moved the sacks, so I came in once more. I smell of summer, and I leave no trail.*
-
-It was so quiet that one could hear a page turn. On the counter lay Percy's novel, open, and nobody was standing near it. A page stood up, thought about it, and lay down on the other side.
-
-"Page ninety-four," said Percy. "As on Tuesday. I believed that it was the suspense."
-
-Behind him the flame of the lamp leaned over. On the floor sat Euclid with his paw on a straw. He lifted the paw. The straw slid away from the wall and stopped below the left pan, and the pan rose a little, like the chest of somebody who is asleep.
-
-Percy wet his finger and held it down there. On one side it was cold.
-
-"A *draught*," he said.
-
-He lay down in his long grey coat and crawled against the wind, between the big sacks, and Alice and Oliver crawled after him. At the small door, between the wood and the stone, there was a gap as wide as a finger. It blew out of it, evenly and softly, and the keyhole with the star hummed on one note.
-
-![Figure 4. The way of the last suspect. It comes below the small door and goes between the sacks to the pans.](figs/4-draught.svg)
-
-"When did you move these sacks?" asked Percy from the floor.
-
-"On Saturday night," said Edmund. "Because of the rain. My great-grandfather put them there..." He looked at the pencil writing.
-
-"So that it would be quiet," said Alice.
-
-Oliver was not listening. He was lying with his nose at the gap. "Irises," he said. "It *still* smells of irises. Alice, that isn't the cat. That comes from behind."
-
-"There's only the hill behind it," said Edmund.
-
-It was ten to twelve, and they all took hold. When the last sack stood against the wall, the lamp flame stood as straight as a soldier.
-
-Percy put the sugar on the scales. Five kilograms. Then he breathed on his stamp, and it could be heard as far as the church. The church answered with twelve strokes.
+On the way out they passed the laboratory. The door stood open, and on the table there were kitchen scales with nothing on them yet.
 
 ## The mathematical secret
 
-The **cost** of a method is the number of steps that it needs, written with the size $n$ of the problem. Here a step is one division, one multiplication or one subtraction, and $n$ is the number of equations and also of unknowns.
+> **Steps.** Elimination with $n$ equations and $n$ unknowns, all places filled, needs about $\tfrac23n^3$ steps. With the right side and the back substitution it is exactly
+>
+> $$\frac{(n-1)\,n\,(4n+7)}{6}+n^2.$$
+>
+> **Doubling.** For large $n$, twice as many unknowns need about $8$ times as many steps.
+>
+> **New right side.** With the multipliers kept, each further right side needs only $2n^2-n$ steps.
+>
+> **Sparse systems** need far fewer steps, if the order of the unknowns keeps the noughts.
+>
+> **Pivoting.** In each column, take the entry with the largest distance from $0$ as the pivot. This keeps the rounding errors small in most cases.
+>
+> **Conditioning.** If a small change of the numbers changes the solution a lot, no way of calculating can repair it.
 
-**Theorem.** If no number in the table is nought and none becomes nought by accident, elimination down to the staircase takes $\frac{(n-1)n(4n+7)}{6}$ steps, and the way back takes $n^2$ steps. For a large $n$ that is about $\frac23n^3$ steps, of which $\frac13n^3$ are multiplications. So a table that is twice as large costs about eight times as much.
+The sign $n^3$ means $n\cdot n\cdot n$, a cube of tiles, and $n^2$ means $n\cdot n$, a flat square. The first formula counts each addition, subtraction, multiplication and division as one step.
 
-The reason is Alice's pile. If there are still $m$ rows below, each of them needs one division, and then a multiplication and a subtraction for each of the $m+1$ numbers that remain. That is one sheet with $m(2m+3)$ steps, and one adds up the sheets:
+## Alice's notebook
 
-$$\begin{aligned}\sum_{m=1}^{n-1}m(2m+3)&=2\left(1^2+2^2+\dots+(n-1)^2\right)\\&\quad+3\left(1+2+\dots+(n-1)\right)=\frac{(n-1)n(4n+7)}{6}\end{aligned}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\tfrac23n^3$ steps | A tower of square layers of tiles | Know beforehand how long it takes |
+| Doubling | Eight small boxes in a large one | Not promise anybody only twice the time |
+| New right side | The tower stands, only one column changes | Solve many orders with the same scales |
+| Sparse system | A street in which only neighbours meet | Calculate with a hundred thousand unknowns |
+| Pivoting | Bring the largest number of the column to the top | Do not lose small numbers when rounding |
+| Ill-conditioned system | Two pencil lines, almost side by side | Notice that the measurement must be better |
 
-| Goods | Steps, there and back | Percy, 5 seconds a step | A machine with a billion steps a second |
-|---|---|---|---|
-| 10 | 805 | 1 hour 7 minutes | At once |
-| 20 | 5,910 | 8 hours 13 minutes | At once |
-| 40 | 45,020 | 62 hours 32 minutes | At once |
-| 1,000 | 668,165,500 | 106 years without sleep | 0.7 seconds |
+## Think about it
 
-If only the growth matters, one leaves out the $\frac23$ and all the smaller parts and writes $O(n^3)$, "big O of $n$ cubed".
+1. A machine needs $2$ seconds for a large system in which all places are filled. About how long does it need for twice as many unknowns, and for ten times as many?
+2. Solve $0.001x+y=2$, $x+y=3$ with three digits, once without swapping and once with swapping. Which answer fits both equations?
+3. A hundred equations with a hundred unknowns have been eliminated, and the multipliers were kept. What does one more right side cost?
 
-Alice's scissors save so much because the cost grows faster than the table. Two halves cost $2\cdot805=1610$ steps, and the whole costs 5,910. This works only if no crate holds goods from both trains. But large tables from real life are nearly always full of noughts, and whoever solves them thinks first about the order.
-
-The second bill is the small error. A bag of pepper and a bag of mustard weigh 100 grams each. Ten and ten weigh 2,000 grams, and ten and *eleven* weigh 2,100. But let the scales be wrong by fifty grams, only the second time:
-
-$$\begin{aligned}10x+10y&=2000\\10x+11y&=2150\end{aligned}$$
-
-The difference says that a bag of mustard weighs 150 grams, and then only 50 are left for a bag of pepper. The two equations say nearly the same, so their lines are nearly parallel, and a small error in the measurement becomes a large error in the answer. A faster machine does not help. One must ask a better question.
-
-![Figure 5. Two lines that are nearly parallel. If one of them moves by the width of a pencil, the place where they cross runs away.](figs/5-bags.svg)
-
-## Try it at home: your own bill
-
-You need a watch with a second hand. Solve Edmund's first notes with the form, and write down each step: $x+y=10$ and $2x+y=16$. That is 9 steps. Now say *before* you begin how long you will need for three goods, with $x+y+z=12$, $2x+y+z=17$ and $x+2y+3z=23$. It is 28 steps.
-
-## Puzzles
-
-1. How many working days of eight hours does Percy need for 40 goods in one table?
-2. Ivo tells you that there are four trains and not two, and that each brings five of the twenty goods. How many steps are there now, and how long does one child need alone?
-3. The scales are still wrong by 50 grams in the second weighing. This time ten bags of pepper and ten of mustard weigh 2,000 grams, and then *five* of pepper and ten of mustard weigh 1,550 grams. What comes out for one bag? Why is it so much better than the example in the secret?
-
-::: answers
-**1.** He needs 45,020 steps. That is 62 and a half hours, or nearly eight working days. **2.** A table of five costs $90+25=115$ steps, and four of them cost 460. At ten seconds a step that is 1 hour, 16 minutes and 40 seconds. **3.** The difference is $5x=450$, so the pepper weighs 90 grams and the mustard 110. The error of 50 grams has been shared out among five bags, and in the secret one bag had to carry it alone.
+::: {.answers}
+**Answers.** 1. About $8\cdot2=16$ seconds, and about $1{,}000\cdot2=2{,}000$ seconds, which is more than half an hour. 2. Without swapping, the multiplier is $1{,}000$, and $-999y=-1{,}997$ becomes $-999y=-2{,}000$, so $y=2.00$ and $x=0$. This does not fit, for $0+2$ is not $3$. With swapping we get $y=2.00$ and $x=1.00$, and this fits, up to the rounding. 3. $2\cdot100^2-100=19{,}900$ steps, instead of $681{,}550$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A draught that lifts fifty grams is no gentle draught. But the danger is real. Fine scales in a laboratory stand in a small glass house with doors, because otherwise somebody's breath is weighed too. And a machine does not only count steps. It also loses time when it fetches the numbers from its memory, and it cuts off each number after some sixteen digits.
+**One man, one week, 41 equations.** From 1873 to 1911, Myrick Hascall Doolittle calculated for the United States Coast and Geodetic Survey. In 1878 he reported that he had solved a system of $41$ equations in one week, with paper and pencil. For comparison: in 1946 four mathematicians, one of them Alan Turing, needed about two weeks for $18$ equations, with calculating machines on their desks. Doolittle was not a wonder at mental arithmetic. A colleague did the same calculation in the same time, as a check. Grcar explains the speed by the way in which Doolittle had arranged the work for calculation by hand.
 
-## On the landing
+*Source: J. F. Grcar, "How ordinary elimination became Gaussian elimination", Historia Mathematica 38 (2011).*
 
-The market lasted until the lamps were lit. *Contest undecided,* said Eleanor's special edition. *Scales innocent. Weather fine.*
+**Can it be done with fewer steps?** For a long time the tower seemed to be the least that is possible. In 1969 Volker Strassen found a new way to multiply two tables of numbers, and with it he showed that elimination is not the best possible method. For very large full tables one can manage with fewer steps. The tower is a good way, but it is not the last word.
 
-In the evening they all sat at the landing. Percy had his sealed box under his arm and waited for his train.
-
-::: verse
-| Each row is now double, and double the rows,
-| And double the rounds that the pencil then goes.
-| That's eight times the work. But before you begin,
-| Look whether two smaller ones hide there within.
-:::
-
-"I take my table with me," said Percy. "There are exactly 4,000 steps left. The journey lasts six hours. It will do."
-
-"But we know the answer!" said Oliver.
-
-"You know it," said Percy. Then he lifted his hat to each of them, and to Euclid last and a little longer.
-
-When the train had gone, Oliver was already thinking further. "Suppose there are a *thousand* goods," he said. "All from one train." His lips moved. "Two hundred and twelve years. Without lunch."
-
-"For that one takes a machine," said the professor. "I've got some, in the red brick shed behind my house. They do it with four numbers."
-
-"A thousand goods with *four* numbers?"
-
-"Good night," said the professor.
-
-They looked after him. Up in the village the shop was dark. But Alice had her nose in her sleeve, the one with which she had crawled along the floor, and she was not thinking of numbers at all.
-
-"Oliver," she said. "Hills don't smell of irises."
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Eighteen equations by hand**
-
-After the war a system of 18 equations arrived at the National Physical Laboratory in England. James Wilkinson had already solved one with 12. "A system of 18 is surprisingly formidable," he wrote, and so they did it together, with desk machines. "The operation was manned by Fox, Goodwin, Turing, and me." Alan Turing was not very enthusiastic, partly because "he was convinced that it would be a failure". But when they checked it, what was left over was only of the order of $10^{-10}$.
-
-*Source: J. H. Wilkinson, "Some Comments from a Numerical Analyst", Journal of the ACM 18, 1971, pages 144 and 145.*
-:::
-
-::: links
-**Next tale:** 3.1, *The Box with Four Numbers*. On Monday the professor looks for the key of the red brick shed.
-
-**Look back:** 2.4, *A Question with Endless Answers*. There two lines never met.
-
-**A postcard from the station S4** (Big Numbers): *"Dear Oliver, we have counted your steps for a thousand goods. There are 668,165,500. We did it on the stairs, and now nobody wants to go down again. Edmund & Sons, Lighthouse Branch."*
-
-**In the Math3 Handbook:** A1, section 2.7, theorem `prop:elimination-count`, figure `fig:elimination-cost` and pitfall `pit:exact-is-not-true`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Volker Strassen", MacTutor.*
