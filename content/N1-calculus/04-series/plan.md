@@ -75,6 +75,7 @@ The batons are a slip of paper (4.1, opened in 4.7), a pile that must go (4.2), 
 ## Things that must agree
 
 - Oliver loses on Monday and walks in the wheel of the crane for the whole week. He owes Edmund on Thursday and pays with work. When the chapter ends, he has no debt.
+- On Tuesday the pile of the master is taken down. The stone with "One more will do." lies on a sack beside the bridge, and Dolsemm says: "That one goes up last." It goes up in 4.6.
 - Nobody says the number 8,192 before the last scene of 4.7. On Monday Oliver writes it on a slip of paper, and the tale does not tell the number.
 - The number on a stake is the way to the source in metres. This is said for the first time in 4.1. The whole way from the station is 131,072 metres. Nobody asks in this chapter when they will arrive. That question belongs to Chapter 9.
 - The contract of 4.3 has only pluses, and it cannot change its mind. The bill of 4.6 is another sheet, for the years after.
