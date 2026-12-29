@@ -196,4 +196,4 @@ Vì sao hiệp phương sai của hai tọa độ bằng $0$? Vì nó bằng $\m
 
 **Khi vài con số bị sai.** Chỉ vài lần lỡ bút là đủ làm các phương chính quay đi hướng khác. Năm 2009, Emmanuel Candès, Xiaodong Li, Yi Ma và John Wright hỏi liệu có sửa được một bảng số khi vài ô bị sai nặng mà không ai biết là ô nào. Họ chứng minh rằng, với những điều kiện thích hợp, có thể tách đúng bảng ấy thành hai bảng: một bảng chỉ cần vài hướng, và một bảng gần như toàn số $0$, chứa các chỗ sai. Một ví dụ của họ là đoạn phim từ chiếc máy quay canh một nơi nào đó. Phông nền vào bảng thứ nhất, còn những gì chuyển động phía trước vào bảng thứ hai.
 
-*Nguồn: E. J. Candès, X. Li, Y. Ma và J. Wright, "Robust Principal Component Analysis?", arXiv 0912.3599, 2009.*
+*Nguồn: E. J. Candès, X. Li, Y. Ma và J. Wright, bài báo về các thành phần chính của một bảng có ô sai, arXiv 0912.3599, 2009.*

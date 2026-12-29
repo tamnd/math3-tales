@@ -196,4 +196,4 @@ Why is the covariance of two scores $0$? It is $\mathbf w_1^{\mathsf T}S\mathbf 
 
 **When some numbers are wrong.** A few slips of the pen can turn the principal directions round. In 2009 Emmanuel Candès, Xiaodong Li, Yi Ma and John Wright asked whether a table can be repaired when some of its entries are badly wrong and nobody knows which. They proved that, under suitable conditions, one can split it exactly into two tables: one that needs only a few directions, and one that is $0$ nearly everywhere and holds the errors. One of their examples is a film from a camera that watches a place. The background goes into the first table, and what moves in front of it goes into the second.
 
-*Source: E. J. Candès, X. Li, Y. Ma and J. Wright, "Robust Principal Component Analysis?", arXiv 0912.3599, 2009.*
+*Source: E. J. Candès, X. Li, Y. Ma and J. Wright, paper on principal components of a table with wrong entries, arXiv 0912.3599, 2009.*
