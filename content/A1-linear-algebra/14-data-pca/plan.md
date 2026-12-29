@@ -87,7 +87,7 @@ The river, the landing and the gate are as in Chapter 1.
 | The average of the 150 | (5.84, 3.06, 3.76, 1.20) |
 | The five flowers of 14.1 | (5.1, 3.5, 1.4, 0.2), (4.9, 3.0, 1.4, 0.2), (6.3, 3.3, 4.7, 1.6), (6.5, 3.0, 5.8, 2.2), (5.9, 3.0, 5.1, 1.8). They are lines 1, 2, 57, 105 and 150. Their average is (5.74, 3.16, 3.68, 1.20). From the pump, the first two numbers are (−0.64, 0.34), (−0.84, −0.16), (0.56, 0.14), (0.76, −0.16), (0.16, −0.16) |
 | The five seedlings of 14.2, 14.3 and 14.5 | Width and height in fingers: (1, 2), (3, 4), (4, 5), (5, 8), (7, 6). The average is (4, 5). From the pump: (−3, −3), (−1, −1), (0, 0), (1, 3), (3, 1). The rectangles are 9, 1, 0, 3, 3, so 16, and by 4 it is 4. Both variances are 5. Correlation 0.8 |
-| The snail | It sat at (10, 0) from the pump. With it the best direction is 31.5 degrees below the path. Without it, 45 degrees above the path |
+| The snail | It sat where a seedling of ten fingers thick and nought tall would be, six steps towards the river and five to the right. With it the best direction is 31.5 degrees below the path. Without it, 45 degrees above the path |
 | The spread along a direction | 5 + 4 sin 2θ. The most is 9 at 45 degrees, the least is 1 at 135 degrees. The first direction holds 90 of 100 parts |
 | Kept and lost | 36 and 4 of 40 along the best line. The line of Chapter 11 through the same five has the slope 0.8, with a sum of upright squares of 7.2 |
 | The cat | Monday: tail on the left, both eyes open. Tuesday: right, one eye shut. Wednesday: right, open. Thursday: left, one eye shut. The tail is 8 places, the eye is 1. The wheels are √8 and 1. Shares 8/9 and 1/9. Wednesday and Thursday are the pages of 1.7 |
