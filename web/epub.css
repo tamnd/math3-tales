@@ -1,0 +1,14 @@
+body{line-height:1.5}
+h1,h2,h3{line-height:1.2;text-align:left}
+figure{margin:1.2em 0;text-align:center}
+img{max-width:100%}
+figcaption{font-size:.85em;margin-top:.4em}
+blockquote{margin:1em 0;padding-left:.8em;border-left:3px solid #1d4ed8}
+table{border-collapse:collapse;margin:1em 0}
+th,td{border-bottom:1px solid #999;padding:.3em .5em;text-align:left}
+.riddle,.verse{margin:1em 1.4em;font-style:italic}
+.sofar{margin:0 0 1.4em;padding-left:.8em;border-left:2px solid #999;font-size:.9em}
+.play{margin:1.2em 0;padding:.8em;border:2px solid #333;border-radius:.6em}
+.card{margin:1.2em 0;padding:.6em .9em;border:1px solid #999;border-top:4px solid #c2410c}
+.answers{font-size:.9em;border-top:1px dashed #999;border-bottom:1px dashed #999}
+.links{margin-top:1.4em;padding:.5em .9em;border:1px solid #999;font-size:.9em}

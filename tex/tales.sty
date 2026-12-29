@@ -1,0 +1,107 @@
+% The page of a volume of Math 3.0 Tales: 6 by 9 inches, Libertinus type, and one box for each block of a tale.
+% XeLaTeX through Tectonic, with the open fonts of the TeX Live bundle.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tales}[2026/12/29 Math 3.0 Tales]
+
+% ---- page
+\RequirePackage[paperwidth=6in,paperheight=9in,inner=0.8in,outer=0.7in,top=0.85in,bottom=0.9in,headsep=0.25in,footskip=0.4in]{geometry}
+
+% ---- type
+\RequirePackage{amsmath}
+\RequirePackage{mathtools}
+\RequirePackage{fontspec}
+\RequirePackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}
+\defaultfontfeatures{Ligatures=TeX}
+% Libertinus Serif Bold Italic has no Ơ, ơ, Ư and ư. The semibold italic in this folder has them.
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-SemiboldItalic,Numbers=Proportional]
+\setsansfont{LibertinusSans}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-Bold]
+\setmonofont{DejaVuSansMono}[Extension=.ttf,Scale=0.8,Ligatures=TeXOff]
+\setmathfont{LibertinusMath-Regular.otf}
+\linespread{1.08}
+\RequirePackage[protrusion=true,expansion=false]{microtype}
+\setlength{\emergencystretch}{3em}
+\tolerance=1500
+\hbadness=3000
+\vbadness=10000
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt plus 1pt}
+\frenchspacing
+\widowpenalty=3000
+\clubpenalty=3000
+\raggedbottom
+
+% ---- colour
+\RequirePackage{xcolor}
+\definecolor{ink}{HTML}{2E2D29}
+\definecolor{soft}{HTML}{6D6A60}
+\definecolor{rule}{HTML}{DDD5C1}
+\definecolor{paper}{HTML}{FBF7EC}
+\definecolor{blue}{HTML}{1D4ED8}
+\definecolor{red}{HTML}{C2410C}
+\color{ink}
+
+% ---- pictures and tables
+\RequirePackage{graphicx}
+\RequirePackage{float}
+\floatplacement{figure}{H}
+\RequirePackage[font={small,color=soft},labelformat=empty,labelsep=none,skip=5pt]{caption}
+\RequirePackage{booktabs,longtable,array,calc,etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\renewcommand{\arraystretch}{1.15}
+\newsavebox\pandocbox
+\newcommand\pandocbounded[1]{%
+  \sbox\pandocbox{#1}%
+  \ifdim\wd\pandocbox>\linewidth\resizebox{\linewidth}{!}{\usebox\pandocbox}\else\usebox\pandocbox\fi}
+\newcounter{none}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\RequirePackage{enumitem}
+\setlist{topsep=4pt,parsep=1pt}
+
+% ---- headings: the number is a part of the text
+\setcounter{secnumdepth}{-2}
+\setcounter{tocdepth}{1}
+\RequirePackage[explicit]{titlesec}
+\titleformat{\chapter}[block]{\sffamily\bfseries\color{red}\raggedright\Large}{}{0pt}{#1}
+\titlespacing*{\chapter}{0pt}{0.5in}{0.3in}
+\titleformat{\section}[block]{\bfseries\raggedright\LARGE}{}{0pt}{#1}
+\titlespacing*{\section}{0pt}{0pt}{14pt}
+\titleformat{\subsection}[block]{\bfseries\raggedright\large}{}{0pt}{#1}
+\titlespacing*{\subsection}{0pt}{16pt plus 4pt}{5pt}
+% each tale starts on a new page, and the first one stays under the title of its chapter
+\newif\iffirsttale
+\pretocmd{\chapter}{\global\firsttaletrue}{}{}
+\pretocmd{\section}{\iffirsttale\global\firsttalefalse\else\clearpage\fi}{}{}
+\RequirePackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{#1}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\fancyhead[LE]{\footnotesize\color{soft}\leftmark}
+\fancyhead[RO]{\footnotesize\color{soft}\rightmark}
+\fancyfoot[C]{\footnotesize\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\footnotesize\thepage}}
+
+% ---- blocks
+\RequirePackage[most]{tcolorbox}
+\newenvironment{taleriddle}{\begin{center}\begin{minipage}{0.86\linewidth}\itshape\color{soft}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}}{\end{minipage}\end{center}\medskip}
+\newenvironment{taleverse}{\par\smallskip\begin{quote}\itshape\setlength{\parindent}{0pt}}{\end{quote}\par\smallskip}
+\newtcolorbox{talesofar}{blanker,breakable,borderline west={2pt}{0pt}{rule},left=10pt,before skip=8pt,after skip=14pt,fontupper=\small\color{soft}}
+\newtcolorbox{taleplay}{breakable,colback=paper,colframe=ink,boxrule=0.8pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\centering},parbox=false}
+\newtcolorbox{talecard}{breakable,colback=paper,colframe=rule,boxrule=0.5pt,arc=1pt,borderline north={3pt}{0pt}{red},left=10pt,right=10pt,top=9pt,bottom=7pt,before skip=10pt,after skip=10pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
+\newtcolorbox{talelinks}{breakable,colback=white,colframe=rule,boxrule=0.5pt,arc=4pt,left=9pt,right=9pt,top=7pt,bottom=7pt,before skip=14pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
+\newenvironment{taleanswers}{\par\medskip\begingroup\small\color{soft}\noindent\ignorespaces}{\par\endgroup}
+\renewenvironment{quote}{\list{}{\leftmargin=1.4em\rightmargin=1em}\item\relax}{\endlist}
+
+% ---- links
+\RequirePackage{xurl}
+\RequirePackage{bookmark}
+\RequirePackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=blue,pdfdisplaydoctitle=true,unicode=true,bookmarksopen=true}
+\urlstyle{same}
+
+% ---- first pages
+\newcommand\talescover[1]{\frontmatter\thispagestyle{empty}\begingroup
+  \newgeometry{margin=0pt}\noindent\includegraphics[width=\paperwidth,height=\paperheight]{#1}\restoregeometry\endgroup\clearpage}
+\newcommand\talestitle[5]{\thispagestyle{empty}\vspace*{1.6in}\begin{center}{\Huge\bfseries #1\par}\vspace{14pt}{\large #2\par}\vspace{40pt}{\large #3\par}\end{center}\vfill{\small\color{soft}\noindent #4. #5.\par}\clearpage}
+\newcommand\talescontents[1]{\renewcommand\contentsname{#1}\tableofcontents\clearpage}

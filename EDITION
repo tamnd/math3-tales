@@ -1,0 +1,12 @@
+# The pins of this repository. A change of a pin is its own pull request.
+# scripts/install-tools.sh reads the versions and the checksums from here.
+
+handbook_tag: v0.1.78        # the release of math3-handbook that handbook/sections.tsv comes from
+python: "3.14"
+
+pandoc: "3.15"
+pandoc_sha256: b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac
+tectonic: "0.17.0"
+tectonic_sha256: 8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7
+epubcheck: "5.4.0"
+epubcheck_sha256: 33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c

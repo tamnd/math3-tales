@@ -1,0 +1,648 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.12"
+# dependencies = ["pyyaml==6.0.5"]
+# ///
+"""The builder and the checks of Math 3.0 Tales.
+
+uv run tools/tales.py check                 check every tale and every document
+uv run tools/tales.py figs [A1/08/01 ...]   run the programs that draw the pictures and check the numbers
+uv run tools/tales.py build [A1 ...]        make the web edition, the EPUB and the PDF in build/
+uv run tools/tales.py plays                 open each web page in Chrome and check that its play starts
+uv run tools/tales.py notes                 write the table of the release notes from build/report.json
+uv run tools/tales.py handbook <checkout>   make handbook/sections.tsv again from a checkout of math3-handbook
+"""
+
+import argparse
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field
+from functools import cached_property
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content"
+BUILD = ROOT / "build"
+LANGS = ("en", "vi")
+WORKERS = min(4, os.cpu_count() or 2)
+WORDS = {
+    "en": dict(chapter="Chapter", tale="tale", aloud="To read aloud", contents="Contents", next="Next tale",
+               prev="Tale before", web="Open the play in the web edition.", version="Version"),
+    "vi": dict(chapter="Chương", tale="truyện", aloud="Người lớn đọc cho bé nghe", contents="Mục lục", next="Truyện tiếp theo",
+               prev="Truyện trước", web="Mở trò chơi trong bản web.", version="Phiên bản"),
+}
+
+
+# ---------------------------------------------------------------- content
+
+
+class UniqueLoader(yaml.SafeLoader):
+    """A YAML loader that refuses a key that comes twice."""
+
+
+def _mapping(loader, node):
+    keys = [loader.construct_object(k) for k, _ in node.value]
+    if twice := {k for k in keys if keys.count(k) > 1}:
+        raise yaml.YAMLError(f"the key comes twice: {', '.join(map(str, twice))}")
+    return yaml.SafeLoader.construct_mapping(loader, node, deep=True)
+
+
+UniqueLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _mapping)
+
+
+def load(path):
+    return yaml.load(path.read_text(encoding="utf-8"), UniqueLoader) or {}  # noqa: S506, a subclass of SafeLoader
+
+
+def front_matter(text):
+    if m := re.match(r"---\n(.*?)\n---\n", text, re.S):
+        return yaml.load(m[1], UniqueLoader) or {}, text[m.end() :]  # noqa: S506
+    return {}, text
+
+
+@dataclass
+class Tale:
+    chapter: "Chapter"
+    path: Path
+
+    @property
+    def number(self):
+        return int(self.path.name[:2])
+
+    @property
+    def id(self):
+        return f"{self.chapter.volume.code}/{self.chapter.path.name[:2]}/{self.path.name[:2]}"
+
+    @property
+    def page(self):
+        return f"{self.chapter.path.name[:2]}-{self.path.name[:2]}.html"
+
+    def source(self, lang):
+        return self.path / f"{lang}.md"
+
+    def text(self, lang):
+        return front_matter(self.source(lang).read_text(encoding="utf-8"))
+
+    def title(self, lang):
+        return self.text(lang)[0]["title"]
+
+
+@dataclass
+class Chapter:
+    volume: "Volume"
+    path: Path
+
+    @cached_property
+    def meta(self):
+        return load(self.path / "chapter.yaml")
+
+    @property
+    def number(self):
+        return int(self.path.name[:2])
+
+    @cached_property
+    def tales(self):
+        return [Tale(self, p) for p in sorted(self.path.glob("[0-9][0-9]-*")) if p.is_dir()]
+
+
+@dataclass
+class Volume:
+    path: Path
+    meta: dict = field(default_factory=dict)
+
+    def __post_init__(self):
+        self.meta = load(self.path / "volume.yaml")
+
+    @property
+    def code(self):
+        return self.path.name.split("-")[0]
+
+    @property
+    def level(self):
+        return self.meta["level"]
+
+    def file(self, lang, ext):
+        return f"{self.code}-{self.meta['slug']}{'' if lang == 'en' else '-' + lang}.{ext}"
+
+    @cached_property
+    def chapters(self):
+        return [Chapter(self, p) for p in sorted(self.path.glob("[0-9][0-9]-*")) if p.is_dir()]
+
+    @cached_property
+    def tales(self):
+        return [t for c in self.chapters for t in c.tales]
+
+
+def series():
+    return load(CONTENT / "series.yaml")
+
+
+def volumes(codes=()):
+    found = {p.name.split("-")[0]: p for p in CONTENT.iterdir() if (p / "volume.yaml").exists()}
+    listed = series()["volumes"]
+    if set(found) != set(listed):
+        sys.exit(f"tales: content/series.yaml lists {sorted(listed)}, and content/ has {sorted(found)}")
+    return [Volume(found[c]) for c in listed if not codes or c in codes]
+
+
+def handbook():
+    """The sections of the handbook: (volume, chapter slug, section slug) -> (level, title)."""
+    rows = [r.split("\t") for r in (ROOT / "handbook/sections.tsv").read_text(encoding="utf-8").splitlines()]
+    return {(r[0], r[4], r[6]): (r[2], r[7]) for r in rows}
+
+
+# ---------------------------------------------------------------- check
+
+
+class Faults:
+    def __init__(self):
+        self.items = []
+
+    def add(self, path, line, text):
+        self.items.append(f"{path.relative_to(ROOT)}:{line}: {text}")
+
+
+def prose(line):
+    """The line without mathematics, code, links and attributes, for the check of words."""
+    line = re.sub(r"\$\$.*?\$\$|\$[^$]+\$|`[^`]*`", " ", line)
+    return re.sub(r"\]\([^)]*\)|<[^>]*>|https?://\S+", "] ", line)
+
+
+def banned(kind):
+    for entry in load(ROOT / "style/banned.yaml")["entries"]:
+        if entry["where"] in ("all", kind):
+            yield re.compile(rf"(?<!\w){re.escape(entry['phrase'])}(?!\w)", re.I), entry
+
+
+def check_text(path, lang, kind, faults):
+    """The marks, the words and the shape of the paragraphs."""
+    lines = path.read_text(encoding="utf-8").split("\n")
+    words = list(banned(kind)) if lang == "en" else []
+    code = math = head = False
+    before = ""
+    for n, line in enumerate(lines, 1):
+        if n == 1 and line == "---":
+            head = True
+            continue
+        if head:
+            head = line != "---"
+            continue
+        for mark, name in (("\u2014", "an em dash"), ("\u2013", "an en dash"), ("\u2026", "an ellipsis character")):
+            if mark in line:
+                faults.add(path, n, f"{name}: use a comma, a colon, a full stop or brackets")
+        if line.startswith("```"):
+            code = not code
+            before = ""
+            continue
+        if code:
+            continue
+        if line != line.rstrip():
+            faults.add(path, n, "a space at the end of the line")
+        if "\t" in line:
+            faults.add(path, n, "a tab")
+        if line.count("$$") == 1:
+            math = not math
+            before = ""
+            continue
+        if math:
+            continue
+        for pattern, entry in words:
+            text = prose(line)
+            for phrase in entry.get("allow", []):
+                text = text.replace(phrase, " ")
+            if m := pattern.search(text):
+                faults.add(path, n, f"the word '{m[0]}': {entry['use']}")
+        plain = line and not re.match(r"\s*([-*+] |\d+\. |\||>|:::|#|!\[|<|---$)", line)
+        item = re.match(r"\s*([-*+] |\d+\. )", before)
+        if plain and before and (plain_line(before) or item):
+            faults.add(path, n, "a line break inside a paragraph: write one paragraph on one line")
+        before = line
+    if math or code:
+        faults.add(path, len(lines), "a block of mathematics or code has no end")
+
+
+def plain_line(line):
+    return bool(line) and not re.match(r"\s*([-*+] |\d+\. |\||>|:::|#|!\[|<|---$)", line)
+
+
+HEADS = {
+    "en": dict(bend="Where the story is not quite true", landing="On the landing", truth="The mathematical secret",
+               puzzles="Puzzles", rule="*Everything on a card is true. Everything else is a tale.*", source="*Source:"),
+    "vi": dict(bend="Chỗ câu chuyện nói chưa thật", landing="Trên bến tàu", truth="Bí mật toán học",
+               puzzles="Câu đố", rule="*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*", source="*Nguồn:"),
+}
+
+
+def blocks(body, name):
+    return re.findall(rf"^::: (?:{name}|\{{\.{name}[^}}]*\}})\n(.*?)^:::$", body, re.S | re.M)
+
+
+def shape(body):
+    """What the two languages must have in common."""
+    return {
+        "pictures": re.findall(r"!\[[^\]]*\]\(([^)]+)\)", body),
+        "blocks": re.findall(r"^::: \{?\.?(\w+)", body, re.M),
+        "headings": len(re.findall(r"^## ", body, re.M)),
+        "displays": len(re.findall(r"\$\$.+?\$\$", body, re.S)),
+        "tables": len(re.findall(r"^\|[-| :]+\|$", body, re.M)),
+    }
+
+
+def check_tale(tale, level, first, faults):
+    shapes = {}
+    for lang in LANGS:
+        path = tale.source(lang)
+        if not path.exists():
+            faults.add(path, 1, "the file is missing: each tale is in English and in Vietnamese")
+            continue
+        meta, body = tale.text(lang)
+        if not meta.get("title"):
+            faults.add(path, 1, "the front matter has no title")
+        check_text(path, lang, "tales", faults)
+        shapes[lang] = shape(body)
+        if len(re.findall(r"^:::+ *\S", body, re.M)) != len(re.findall(r"^:::+$", body, re.M)):
+            faults.add(path, 1, "a block ':::' has no end, or an end too many")
+        need = {"verse": 1, "card": 1, "play": 1, "links": 1}
+        if level != "elementary":
+            need |= {"sofar": 1, "answers": 1}
+            for key in ("truth", "puzzles", "bend", "landing"):
+                if f"\n## {HEADS[lang][key]}\n" not in body:
+                    faults.add(path, 1, f"the part '{HEADS[lang][key]}' is missing")
+            if HEADS[lang]["rule"] not in body:
+                faults.add(path, 1, f"the line '{HEADS[lang]['rule']}' is missing")
+        if first and level != "elementary":
+            need["riddle"] = 1
+        for name, least in need.items():
+            if len(blocks(body, name)) < least:
+                faults.add(path, 1, f"a block '{name}' is missing")
+        for card in blocks(body, "card"):
+            if HEADS[lang]["source"] not in card:
+                faults.add(path, 1, f"a card has no source: {card.strip().splitlines()[0]}")
+        for name in ("verse", "riddle"):
+            for block in blocks(body, name):
+                if not re.search(r"^\| ", block, re.M):
+                    faults.add(path, 1, f"the block '{name}' has no lines that start with '| '")
+        for image in shapes[lang]["pictures"]:
+            if not (tale.path / image).exists():
+                faults.add(path, 1, f"the picture {image} is missing")
+        for play in re.findall(r"^::: \{\.play #([\w-]+)\}", body, re.M):
+            source = tale.path / "play.js"
+            if not source.exists() or f"Tales.start('{play}'" not in source.read_text(encoding="utf-8"):
+                faults.add(path, 1, f"play.js does not start the play '{play}'")
+    if len(shapes) == 2:
+        for key, value in shapes["en"].items():
+            if value != shapes["vi"][key]:
+                faults.add(tale.source("vi"), 1, f"{key} differ: English has {value}, Vietnamese has {shapes['vi'][key]}")
+        used = set(shapes["en"]["pictures"])
+        for svg in tale.path.glob("figs/*.svg"):
+            if f"figs/{svg.name}" not in used:
+                faults.add(svg, 1, "no tale uses this picture")
+    for name in ("figs.py",) + (() if level == "elementary" else ("sums.py",)):
+        if not (tale.path / name).exists():
+            faults.add(tale.path / name, 1, "the file is missing")
+
+
+def check(_):
+    faults = Faults()
+    sections = handbook()
+    names = {(v, c) for v, c, _ in sections}
+    count = 0
+    for volume in volumes():
+        yml = volume.path / "volume.yaml"
+        for key in ("title", "slug", "level", "handbook", "about"):
+            if key not in volume.meta:
+                faults.add(yml, 1, f"the key '{key}' is missing")
+        for chapter in volume.chapters:
+            if (volume.code, chapter.path.name) not in names:
+                faults.add(chapter.path / "chapter.yaml", 1, "the handbook has no chapter with this name")
+            if set(chapter.meta.get("title", {})) != set(LANGS):
+                faults.add(chapter.path / "chapter.yaml", 1, "the title must be in English and in Vietnamese")
+            for tale in chapter.tales:
+                count += 1
+                section = sections.get((volume.code, chapter.path.name, tale.path.name))
+                if section is None:
+                    faults.add(tale.path / "en.md", 1, "the handbook has no section with this name")
+                elif section[0] != volume.level:
+                    faults.add(yml, 1, f"the level is {volume.level}, and the handbook says {section[0]}")
+                check_tale(tale, volume.level, tale.number == 1, faults)
+    documents = [p for p in ROOT.glob("*.md")] + [p for d in ("docs", ".github", "content/front") for p in (ROOT / d).rglob("*.md")]
+    for path in sorted(documents):
+        check_text(path, "vi" if path.name == "vi.md" else "en", "docs", faults)
+        for link in re.findall(r"\]\((?!https?:|#|mailto:)([^)#\s]+)", path.read_text(encoding="utf-8")):
+            if not (path.parent / link).exists():
+                faults.add(path, 1, f"the link {link} goes nowhere")
+    for script in [ROOT / "web/tales.js", *CONTENT.rglob("play.js")]:
+        run = subprocess.run(["node", "--check", script], capture_output=True, text=True, check=False)
+        if run.returncode:
+            faults.add(script, 1, run.stderr.strip().splitlines()[0])
+    print("\n".join(sorted(faults.items)))
+    print(f"tales check: {count} tales, {len(documents)} documents, {len(faults.items)} faults")
+    return bool(faults.items)
+
+
+# ---------------------------------------------------------------- pictures and numbers
+
+
+def figs(args):
+    tales = [t for v in volumes() for t in v.tales if not args.names or any(t.id.startswith(n) for n in args.names)]
+    env = os.environ | {"PYTHONPATH": str(ROOT / "figs"), "PYTHONDONTWRITEBYTECODE": "1"}
+    programs = [t.path / n for t in tales for n in ("figs.py", "sums.py") if (t.path / n).exists()]
+    if not args.names:
+        programs.append(ROOT / "figs/covers.py")
+
+    def pictures():
+        return {p: p.read_bytes() for d in (CONTENT, ROOT / "figs") for p in d.rglob("*.svg")}
+
+    def run(program):
+        return program, subprocess.run([sys.executable, program], cwd=program.parent, env=env, capture_output=True, text=True, check=False)
+
+    bad, old = 0, pictures()
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for program, result in pool.map(run, programs):
+            if result.returncode:
+                bad += 1
+                print(f"{program.relative_to(ROOT)}: failed\n{result.stderr}")
+    changed = sorted(p for p, data in pictures().items() if old.get(p) != data)
+    for path in changed:
+        print(f"{path.relative_to(ROOT)}: drawn again")
+    print(f"tales figs: {len(programs)} programs, {bad} failed, {len(changed)} pictures changed")
+    return bool(bad) or (args.check and bool(changed))
+
+
+# ---------------------------------------------------------------- build
+
+
+def tool(*args, stdin=None, cwd=ROOT):
+    result = subprocess.run([str(a) for a in args], input=stdin, cwd=cwd, capture_output=True, text=True, check=False)
+    if result.returncode:
+        raise RuntimeError(f"{args[0]} failed:\n{(result.stderr or result.stdout)[-4000:]}")
+    if args[0] == "pandoc" and result.stderr.strip():
+        print(result.stderr.strip(), file=sys.stderr)
+    return result.stdout
+
+
+def kicker(tale, lang):
+    w, v = WORDS[lang], tale.chapter.volume
+    parts = [v.code, v.meta["title"][lang], f"{w['chapter']} {tale.chapter.number}, {w['tale']} {tale.number}"]
+    if v.level == "elementary":
+        parts.append(w["aloud"])
+    return " · ".join(parts)
+
+
+def place(tale, lang):
+    return f"{tale.chapter.number}.{tale.number} {tale.title(lang)}"
+
+
+def build_web(vols, version):
+    out = BUILD / "web"
+    shutil.rmtree(out, ignore_errors=True)
+    (out / "kit").mkdir(parents=True)
+    for name in ("tales.css", "tales.js"):
+        shutil.copy(ROOT / "web" / name, out / "kit" / name)
+    jobs = []
+    for volume in vols:
+        for i, tale in enumerate(volume.tales):
+            for lang in LANGS:
+                around = (volume.tales[i - 1] if i else None, volume.tales[i + 1] if i + 1 < len(volume.tales) else None)
+                jobs.append((tale, lang, around))
+            shutil.copytree(tale.path / "figs", out / volume.code / tale.page[:-5] / "figs")
+            if (tale.path / "play.js").exists():
+                shutil.copy(tale.path / "play.js", out / volume.code / tale.page[:-5] / "play.js")
+
+    def page(job):
+        tale, lang, (before, after) = job
+        w, folder = WORDS[lang], tale.page[:-5]
+        body = tale.text(lang)[1].replace("](figs/", f"](../../{tale.chapter.volume.code}/{folder}/figs/")
+        target = out / lang / tale.chapter.volume.code / tale.page
+        target.parent.mkdir(parents=True, exist_ok=True)
+        var = {"kicker": kicker(tale, lang), "level": tale.chapter.volume.level, "contents": w["contents"], "code": tale.chapter.volume.code,
+               "folder": folder, "page": tale.page, "other": "vi" if lang == "en" else "en",
+               "other-name": "Tiếng Việt" if lang == "en" else "English"}
+        if before:
+            var |= {"prev": before.page, "prev-title": place(before, lang)}
+        if after:
+            var |= {"next": after.page, "next-title": place(after, lang)}
+        extra = [x for k, v in var.items() for x in ("--variable", f"{k}={v}")]
+        tool("pandoc", "--from", "markdown", "--to", "html5", "--math-method=mathml", "--template", ROOT / "web/page.html",
+             "--metadata", f"pagetitle={tale.title(lang)}", "--metadata", f"title={tale.title(lang)}", "--metadata", f"lang={lang}",
+             *extra, "--output", target, stdin=body)
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        list(pool.map(page, jobs))
+    for lang in LANGS:
+        w, s, rows = WORDS[lang], series(), []
+        for v in vols:
+            rows.append(f'<section><h2>{v.code} · {html.escape(v.meta["title"][lang])}</h2><p>{html.escape(v.meta["about"][lang])}</p>')
+            for c in v.chapters:
+                items = "".join(f'<li><a href="{v.code}/{t.page}">{html.escape(place(t, lang))}</a></li>' for t in c.tales)
+                rows.append(f"<h3>{w['chapter']} {c.number}. {html.escape(c.meta['title'][lang])}</h3><ul>{items}</ul>")
+            rows.append("</section>")
+        body = tool("pandoc", "--from", "markdown", "--to", "html5", stdin=front_matter((CONTENT / f"front/{lang}.md").read_text(encoding="utf-8"))[1])
+        other = "vi" if lang == "en" else "en"
+        text = (ROOT / "web/index.html").read_text(encoding="utf-8")
+        for key, value in {"lang": lang, "title": s["title"][lang], "front": body, "rows": "".join(rows), "other": other,
+                           "other-name": "Tiếng Việt" if lang == "en" else "English", "version": f"{w['version']} {version}"}.items():
+            text = text.replace("{{" + key + "}}", value)
+        (out / lang / "index.html").write_text(text, encoding="utf-8")
+    (out / "index.html").write_text((ROOT / "web/start.html").read_text(encoding="utf-8"), encoding="utf-8")
+    print(f"web: {len(jobs)} pages")
+
+
+def assemble(volume, lang, pictures):
+    """The whole volume as one Markdown text: a chapter is a heading 1, a tale is a heading 2."""
+    w = WORDS[lang]
+    parts = [front_matter((CONTENT / f"front/{lang}.md").read_text(encoding="utf-8"))[1]]
+    for chapter in volume.chapters:
+        parts.append(f"# {w['chapter']} {chapter.number}. {chapter.meta['title'][lang]}\n")
+        for tale in chapter.tales:
+            body = tale.text(lang)[1]
+            body = re.sub(r"^(#+ )", r"#\1", body, flags=re.M)
+            body = re.sub(r"\]\(figs/([^)]+)\)", lambda m, t=tale: f"]({pictures(t, m[1])})", body)
+            parts.append(f"## {place(tale, lang)} {{#{tale.id.replace('/', '-')}}}\n\n{body}")
+    return "\n\n".join(parts)
+
+
+def cover(volume, lang, ext):
+    target = BUILD / "covers" / f"{volume.code}-{lang}.{ext}"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    source = ROOT / "figs/covers" / f"{volume.code}-{lang}.svg"
+    size = ["--width", "1400"] if ext == "png" else []
+    tool("rsvg-convert", "--format", ext, *size, "--output", target, source)
+    return target
+
+
+def metadata(volume, lang, version):
+    s = series()
+    return ["--metadata", f"title={volume.meta['title'][lang]}", "--metadata", f"lang={lang}", "--metadata", f"author={s['author']}",
+            "--metadata", f"rights={s['license']}", "--metadata", f"subtitle={volume.code} · {s['title'][lang]}",
+            "--variable", f"version={version}", "--variable", f"contents={WORDS[lang]['contents']}",
+            "--variable", f"version-word={WORDS[lang]['version']}"] + (["--variable", "large=1"] if volume.level == "elementary" else [])
+
+
+def build_epub(volume, lang, version):
+    target = BUILD / volume.file(lang, "epub")
+    text = assemble(volume, lang, lambda t, name: (t.path / "figs" / name).relative_to(ROOT))
+    tool("pandoc", "--from", "markdown", "--to", "epub3", "--math-method=mathml", "--css", "web/epub.css", "--toc", "--toc-depth=2",
+         "--split-level=2", "--epub-cover-image", cover(volume, lang, "png"), *metadata(volume, lang, version),
+         "--metadata", f"identifier=https://github.com/tamnd/math3-tales/{volume.code}/{lang}", "--output", target, stdin=text)
+    return target
+
+
+def build_pdf(volume, lang, version):
+    work = BUILD / "tex" / f"{volume.code}-{lang}"
+    shutil.rmtree(work, ignore_errors=True)
+    work.mkdir(parents=True)
+
+    def picture(tale, name):
+        out = work / f"{tale.id.replace('/', '-')}-{Path(name).stem}.pdf"
+        tool("rsvg-convert", "--format", "pdf", "--output", out, tale.path / "figs" / name)
+        return out.name
+
+    text = assemble(volume, lang, picture)
+    for extra in (ROOT / "tex").glob("*.[os]t[fy]"):
+        shutil.copy(extra, work)
+    shutil.copy(cover(volume, lang, "pdf"), work / "cover.pdf")
+    tool("pandoc", "--from", "markdown", "--to", "latex", "--top-level-division=chapter", "--lua-filter", ROOT / "tex/blocks.lua",
+         "--template", ROOT / "tex/book.tex", *metadata(volume, lang, version), "--output", work / "book.tex", stdin=text, cwd=work)
+    tool("tectonic", "--keep-logs", "book.tex", cwd=work)
+    log = (work / "book.log").read_text(encoding="utf-8", errors="replace")
+    if missing := sorted(set(re.findall(r"Missing character: There is no (.+?) in font", log))):
+        raise RuntimeError(f"{volume.code} {lang}: the fonts have no {', '.join(missing)}")
+    pages = re.search(r"Output written on .*?\((\d+) page", log.replace("\n", ""))
+    target = BUILD / volume.file(lang, "pdf")
+    shutil.copy(work / "book.pdf", target)
+    return target, int(pages[1]) if pages else 0
+
+
+def build(args):
+    vols = volumes(args.names)
+    BUILD.mkdir(exist_ok=True)
+    kinds = args.only.split(",")
+    if "web" in kinds:
+        build_web(vols, args.version)
+    report = {v.code: {"title": v.meta["title"]["en"], "handbook": v.meta["handbook"], "level": v.level, "tales": len(v.tales),
+                       "all": sum(k[0] == v.code for k in handbook()), "chapters": len(v.chapters), "pages": {}, "files": {}} for v in vols}
+    jobs = [(k, v, lang) for k in ("pdf", "epub") if k in kinds for v in vols for lang in LANGS]
+
+    def one(job):
+        kind, volume, lang = job
+        if kind == "epub":
+            return job, build_epub(volume, lang, args.version), 0
+        return job, *build_pdf(volume, lang, args.version)
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for (kind, volume, lang), path, pages in pool.map(one, jobs):
+            report[volume.code]["files"][f"{lang}.{kind}"] = path.name
+            if kind == "pdf":
+                report[volume.code]["pages"][lang] = pages
+            print(f"{path.name}: {path.stat().st_size // 1024} KB" + (f", {pages} pages" if pages else ""))
+    (BUILD / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
+    return False
+
+
+def notes(args):
+    report = json.loads((BUILD / "report.json").read_text(encoding="utf-8"))
+    base = f"https://github.com/tamnd/math3-tales/releases/download/{args.version}"
+    print("| Volume | Handbook | Tales | Pages | English | Vietnamese |\n| --- | --- | --- | --- | --- | --- |")
+    for code, r in report.items():
+        links = [" · ".join(f"[{k.upper()}]({base}/{r['files'][f'{lang}.{k}']})" for k in ("pdf", "epub") if f"{lang}.{k}" in r["files"]) for lang in LANGS]
+        print(f"| {code} {r['title']} | {r['handbook']} | {r['tales']} of {r['all']} | {r['pages'].get('en', '')} | {links[0]} | {links[1]} |")
+    print(f"\nThe web edition, with the plays: [math3-tales-web.zip]({base}/math3-tales-web.zip). Unzip it and open `index.html`. It needs no network.\n")
+    print("These tales are drafts. The numbers are checked by programs. No second person and no test reader has read them yet. "
+          "If a sentence stops you, please open an issue.")
+    return False
+
+
+# ---------------------------------------------------------------- plays
+
+
+def chrome():
+    for name in (os.environ.get("CHROME", ""), "google-chrome", "chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"):
+        if name and (path := shutil.which(name)):
+            return path
+    sys.exit("tales: Chrome is not installed. Set CHROME to its path.")
+
+
+def plays(_):
+    """Open each page of the web edition without a window. A play that starts marks its box with data-ready."""
+    browser, bad = chrome(), 0
+    pages = sorted((BUILD / "web").glob("??/*/*.html"))
+
+    def dump(page):
+        profile = BUILD / "chrome" / f"{page.parent.parent.name}-{page.parent.name}-{page.stem}"
+        flags = ("--headless=new", "--disable-gpu", "--no-first-run", "--virtual-time-budget=2000", "--window-size=360,800")
+        run = subprocess.run([browser, *flags, f"--user-data-dir={profile}", "--dump-dom", page.as_uri()],
+                             capture_output=True, text=True, timeout=90, check=False)
+        return page, run.stdout
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for page, dom in pool.map(dump, pages):
+            boxes, ready = len(re.findall(r'<div id="[\w-]+" class="play"', dom)), dom.count("data-ready=")
+            wide = re.search(r'data-wide="(\d+)"', dom)
+            if not boxes or boxes != ready or wide:
+                bad += 1
+                print(f"{page.relative_to(BUILD)}: {boxes} plays, {ready} started" + (f", {wide[1]} px too wide for a phone" if wide else ""))
+    shutil.rmtree(BUILD / "chrome", ignore_errors=True)
+    print(f"tales plays: {len(pages)} pages, {bad} bad")
+    return bool(bad) or not pages
+
+
+# ---------------------------------------------------------------- handbook
+
+
+def sections(args):
+    """One line for each numbered section: volume, title, level, year, chapter, title, section, title."""
+    root, out = Path(args.checkout) / "content", []
+    folders = {p.name.split("-")[0]: p for p in root.iterdir() if p.is_dir()}
+    for code in load(root / "series.yaml")["volumes"]:
+        meta = load(folders[code] / "volume.yaml")
+        for chapter in meta["chapters"]:
+            folder = folders[code] / chapter
+            if not (folder / "chapter.yaml").exists():
+                continue
+            title = load(folder / "chapter.yaml").get("title", "")
+            for path in sorted(folder.glob("[0-9][0-9]-*.md")):
+                name = front_matter(path.read_text(encoding="utf-8"))[0]["title"]
+                out.append("\t".join([code, meta["title"], meta["level"], str(meta.get("year") or ""), chapter, title, path.stem, str(name)]))
+    (ROOT / "handbook/sections.tsv").write_text("\n".join(out) + "\n", encoding="utf-8")
+    print(f"tales handbook: {len(out)} sections")
+    return False
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(required=True)
+    sub.add_parser("check").set_defaults(run=check)
+    p = sub.add_parser("figs")
+    p.add_argument("names", nargs="*")
+    p.add_argument("--check", action="store_true", help="a picture that changes is a fault")
+    p.set_defaults(run=figs)
+    p = sub.add_parser("build")
+    p.add_argument("names", nargs="*")
+    p.add_argument("--only", default="web,epub,pdf")
+    p.add_argument("--version", default="draft")
+    p.set_defaults(run=build)
+    sub.add_parser("plays").set_defaults(run=plays)
+    p = sub.add_parser("notes")
+    p.add_argument("--version", required=True)
+    p.set_defaults(run=notes)
+    p = sub.add_parser("handbook")
+    p.add_argument("checkout")
+    p.set_defaults(run=sections)
+    args = parser.parse_args()
+    try:
+        sys.exit(1 if args.run(args) else 0)
+    except RuntimeError as error:
+        sys.exit(f"tales: {error}")
+
+
+if __name__ == "__main__":
+    main()
