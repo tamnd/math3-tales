@@ -210,7 +210,7 @@ On the left you need a rule that answers each $d$ with a pair. This is the wall 
 
 The small window is not quite invented. There are programs that read a proof line by line and say yes or no. One of them is called **Lean**, and this is how the wall looks there:
 
-```
+```lean
 example {Key Door : Type}
   (opens : Key → Door → Prop)
   (hook : Door → Key)
@@ -229,7 +229,7 @@ $$\neg\,\exists k\;\forall d\;\,P(k,d)\quad\Longleftrightarrow\quad\forall k\;\e
 
 A "no" to the second paper can only say that this $k$ was not the right one. The line on the right can be *shown*, by a rule. This one is Oliver's:
 
-```
+```lean
 example {Key : Type}
   (tooth : Key → Nat)
   (opens : Key → Nat → Prop)

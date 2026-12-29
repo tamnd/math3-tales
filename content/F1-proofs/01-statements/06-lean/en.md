@@ -240,7 +240,7 @@ A "no" of the clerk means: this line does not follow from what is above it. It d
 
 There is a program that does the work of the clerk. It is called **Lean**, and from here to the puzzles you may skip everything that looks strange. The train leaves all the same. This is Oliver's paper in Lean:
 
-```
+```lean
 theorem night_train
     (Lamp Stuck Two : Prop)
     (sign : Stuck → Lamp)
@@ -253,7 +253,7 @@ After `theorem` comes a name. `Prop` is Lean's word for something that is true o
 
 And this was Oliver's smoke in the afternoon:
 
-```
+```lean
 theorem smoke
     (One Stove : Prop)
     (sign : One → Stove)

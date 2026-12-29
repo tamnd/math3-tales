@@ -27,3 +27,12 @@ function Blocks(blocks)
   end
   return out
 end
+
+-- Program text, for example Lean: always black, in one piece. A coloured block needs macros that book.tex does not have.
+function CodeBlock(block)
+  return pandoc.RawBlock('latex', '\\begin{talecode}\n\\begin{verbatim}\n' .. block.text .. '\n\\end{verbatim}\n\\end{talecode}')
+end
+
+function Code(code)
+  return pandoc.Code(code.text)
+end
