@@ -1,262 +1,182 @@
 ---
-title: The Machine Becomes Simple
+title: The Clerk Who Multiplied by One
+form: 2
 ---
 
-::: sofar
-**The story so far.** The storm of Sunday night bent the machines of Red Roof Village. The children know how to ask a machine for its numbers, and how to find the roads that it does not turn. Each number has a drawer, and in the drawer lies a road, or a whole wall. On Wednesday evening Alice wrote something down and did not know what it was. Then the great winch began to scream.
+The clerk at the second window had the best place in the whole factory, because it was his duty to multiply everything by one. He had done it without a mistake for thirty years. The clerk at the first window multiplied by three. He was thin, and he had no time for a newspaper.
+
+The two of them had been put behind the counter on Monday, when the green machine went away to be repaired. The green machine takes an arrow, which is a pair of numbers, and gives back another one:
+
+$$A=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x+y\\x+2y\end{pmatrix}$$
+
+It uses four numbers, and it mixes everything with everything. Each number that comes out depends on both numbers that went in. And now, said a notice on the counter, *orders will be carried out by the clerks as usual*.
+
+![Figure 1. The counter. A parcel is opened on the left, the two clerks do their work, and the parcel is tied up again on the right.](figs/01-en.svg)
+
+Oliver thought that this was impudent. How can two clerks who do not speak to each other, and who know only "times three" and "times one", do the work of a machine that mixes everything?
+
+## Taking an arrow apart
+
+Two arrows have been good friends of the green machine for a long time. It sends $\mathbf v_1=(1,1)$ to $(3,3)$ and $\mathbf v_2=(1,-1)$ to $(1,-1)$. Neither of them is turned. Such arrows are called eigenvectors, and the factors, here $3$ and $1$, are their eigenvalues.
+
+Most arrows are not like that. Oliver put $(3,1)$ on the counter, a perfectly ordinary arrow. At the first desk a girl with a small knife looked at it from two sides and cut it into two parts. One part ran along $\mathbf v_1$, the other along $\mathbf v_2$:
+
+$$\begin{pmatrix}3\\1\end{pmatrix}=2\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}1\\-1\end{pmatrix}$$
+
+There were two pieces of the first kind and one of the second. The first clerk took the $2$, puffed, and wrote down $6$. The second clerk took the $1$, considered it from every side, and wrote down $1$. At the last desk the parts were tied together again:
+
+$$6\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}1\\-1\end{pmatrix}=\begin{pmatrix}7\\5\end{pmatrix}$$
+
+The green machine gives $2\cdot3+1=7$ and $3+2\cdot1=5$. It is the same arrow.
+
+![Figure 2. The arrow (3, 1) is two steps along the first friend and one step along the second. The machine multiplies the first part by 3 and leaves the second.](figs/02-en.svg)
+
+It has to be the same. A machine of this kind does to a sum what it does to the parts, so we may cut the arrow first and stretch afterwards. And on its own line, each part meets a machine that is only a number. The mixing was never inside the machine. It came from describing the arrow by steps to the east and to the north, when it would rather be described by steps along $\mathbf v_1$ and $\mathbf v_2$.
+
+::: {.verse}
+**The Second Window**
+
+| The first clerk puffs, the first clerk groans,
+|     He triples all day long.
+| The second clerk, in gentle tones,
+|     Is humming him a song.
+|
+| He takes an arrow, gives a nod,
+|     And lays it on the tray.
+| "Once is itself. You find it odd?
+|     I've done it all the day."
+|
+| "And are there no more clerks than two?"
+|     We asked. He wiped his pen.
+| "What else is there for one to do?
+|     Good day. Do come again."
 :::
 
-By Thursday evening the great winch had stopped screaming, and that was all that anyone could say for it.
+## Three desks in a row
 
-It stood at the end of the first pier, and two ropes ran down from it into black water. On the other end of the ropes lay the barge *Patience* with nine thousand roof tiles. She had gone down in the storm, straight across the mouth of the harbour, and as long as she lay there, no boat could come in and no boat could go out.
+What the girl does at the first desk, and what is done at the last one, can be written as matrices too. Put the two friends into the columns of a matrix $P$. Then $P$ ties a parcel: it turns "two of the first, one of the second" into the arrow $(3,1)$. Its inverse $P^{-1}$ cuts a parcel open. Between them stand the clerks, and since they never speak to each other, their matrix $D$ has zeros everywhere except on the diagonal:
 
-"There is water enough to float her off at high tide," said Sorrel. "High tide is at midnight. Tomorrow's is a foot lower, and so on down until next week." Sorrel was the harbour master. She was a small person with a large voice, and she had not slept since Sunday. "So it is tonight, or there is no regatta."
+$$P=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad D=\begin{pmatrix}3&0\\0&1\end{pmatrix},\qquad A=PDP^{-1}$$
 
-"Then turn the winch," said Oliver.
+We read this from the right, because the arrow stands on the right in $A\mathbf x=PDP^{-1}\mathbf x$, and the matrix beside it is the first to touch it. First $P^{-1}$ opens the parcel, then $D$ stretches, and at last $P$ ties it up.
 
-"I don't turn it. *That* turns it." She pointed up. In the tower over the winch hung a stone as large as a cart. If you let it go, it sank down its shaft and turned the winch exactly a hundred times, and then it lay at the bottom. "There was a brake. It's in the bay. Once the stone is off, nobody stops it, and it takes four horses and a day to pull it up again."
+![Figure 3. The three desks in the order of the formula. The arrow comes in from the right and leaves on the left.](figs/03-en.svg)
 
-![Figure 1. The great winch on Thursday evening. One rope holds the bow of the barge and the other holds the stern. The stone in the tower will turn both drums a hundred times.](figs/1-winch.svg)
+A matrix that can be written in this way is called **diagonalizable**, and to write it so is to **diagonalize** it. The word is long, but the idea is short: look at the machine from the directions of its own eigenvectors, and it does nothing but stretch.
 
-There were two drums, one for the bow rope and one for the stern rope. On the bow drum were thirty feet, and on the stern drum ten, because the barge lay crooked in the mud. Between the drums sat two small wheels. In a healthy winch they gave each drum a little more rope at every turn, a hundredth of what it already had, so that a full drum pulled faster than an empty one. But the storm had thrown the wheels across. Now each drum got a hundredth of what was on *the other*.
+Why is the formula right? Compare $AP$ with $PD$, column by column. In $AP$ the machine is applied to $\mathbf v_1$ and to $\mathbf v_2$. In $PD$ these columns are multiplied by $3$ and by $1$. For eigenvectors that is the same thing, so $AP=PD$. Multiply both sides by $P^{-1}$ on the right, and there is $A=PDP^{-1}$.
 
-"At the end," said Sorrel, "each rope must have at least fifty-four feet on its drum, or that end of her stays in the mud. And neither may have more than sixty, or the hook goes into the wheel and tears out. So before I let that stone go, I should like to know where it stops."
+On Tuesday the clerks changed seats for the sake of the view, and nobody told the girl with the knife. The $2$ was now multiplied by $1$ and the $1$ by $3$, so $(3,1)$ came out as $(5,-1)$, and the customers complained. The clerks may sit as they like, but each column of $P$ must stand in the same place as its number in $D$. The length of the columns is free. If we used $(5,5)$ in the place of $(1,1)$, the girl would count fewer pieces, and the result would not change.
 
-## A hundred lines
+## Ten machines for the price of one
 
-It was eight o'clock. Oliver sat down on a coil of rope, licked his pencil and began.
+On Wednesday a customer wanted his arrow sent through the machine ten times. The thin clerk went pale. But look at what happens when the three desks are set up again and again:
 
-| Turn | Bow drum | Stern drum |
-| --- | --- | --- |
-| 0 | 30 | 10 |
-| 1 | 30.1 | 10.3 |
-| 2 | 30.203 | 10.601 |
-| 3 | 30.30901 | 10.90303 |
+$$A^3=PD\,P^{-1}P\,D\,P^{-1}P\,D\,P^{-1}=PD^3P^{-1}$$
 
-It was not difficult. It was only long. In line seven the bow drum had 30.7633605212101 feet, and Oliver had to turn the notebook sideways.
+Between two rounds the parcel is tied up, carried to the first desk, and cut open at once. That is all for nothing, and we leave it out. Only the first cut and the last knot remain, and the clerks do all their work in between.
 
-"You could leave out the small ones," said the professor.
+![Figure 4. Three rounds. Every tying that is followed at once by a cutting is crossed out.](figs/04-en.svg)
 
-"Then it's still three minutes for each line," said Oliver. "Three hundred minutes. That's five hours, and high tide is in four." He looked at the stone. "And if it comes out wrong, I must begin again with other numbers."
+| Rounds | First clerk | Second clerk | The arrow, tied up |
+|---:|---:|---:|---:|
+| 0 | 2 | 1 | (3, 1) |
+| 1 | 6 | 1 | (7, 5) |
+| 2 | 18 | 1 | (19, 17) |
+| 3 | 54 | 1 | (55, 53) |
+| 10 | 118,098 | 1 | (118,099, 118,097) |
 
-"Then it is not a hundred lines," said Sorrel. "It is a hundred lines for every question."
+For ten rounds the first clerk needs only $2\cdot3^{10}=118{,}098$. In general $A^k=PD^kP^{-1}$, and to raise $D$ to a power you raise each number on its diagonal. The table also shows where the arrow is going. The second part stays as small as it was while the first one grows, so the arrow comes closer and closer to the line of $\mathbf v_1$.
 
-Alice did not help. She was writing down where the red boat lay, because she did that every evening before it got dark. It was at four and a quarter squares east and one and three quarters north. Once more it had gone half as far as the day before. She closed the book, and then she opened it again, one page earlier.
+## When there are not enough friends
 
-*Each part does what is written on its drawer.*
+Oliver now wanted to replace every machine in the shed by clerks. It would be quieter. But the first desk can only cut an arrow into pieces if there are enough directions for all arrows. A machine with $n$ rows works on arrows with $n$ numbers, and so it needs $n$ independent eigenvectors, that is, $n$ of them of which none can be made from the others. If there are fewer, some arrows cannot be reached. Then $P$ is not a square matrix with an inverse, and there is no first desk.
 
-She had written that yesterday without knowing what for.
+| Machine | Its eigenvectors | Clerks possible? | Can it be undone? |
+|---|---|---|---|
+| Green machine | two lines, for 3 and 1 | yes | yes |
+| Doubles every arrow | all arrows, for 2 | yes | yes |
+| Shadow at noon $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | two lines, for 1 and 0 | yes | no |
+| Sideways push $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | one line, for 1 | no | yes |
+| Quarter turn $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | none with real numbers | no | yes |
 
-## Straight and crooked
+If a machine has $n$ different eigenvalues, all is well, because eigenvectors with different eigenvalues are always independent. Two of them cannot share a line, since no line is stretched by two different numbers at once, and for more of them the same reason works step by step. But this is not necessary. The machine that doubles everything has only one eigenvalue, and yet it needs no cutting at all.
 
-"Stop counting," she said. "What if both drums had the same?"
+The last two columns are there because people mix them up. To be undone, a machine must not have the eigenvalue $0$. To be done by clerks, it must have enough eigenvectors. The table shows that one has nothing to do with the other. A clerk who multiplies by zero is still a clerk, and an idle one.
 
-"They don't."
+## Two rooms and a door
 
-"But if. Twenty and twenty."
+On Thursday the stove in the front office went out, and the clerks found some work of their own. The front office had $26$ degrees and the back office $10$. The door between them stood open, and in each hour a fifth of the air changed sides:
 
-"Then each gets a fifth of a foot. Twenty point two and twenty point two." Oliver looked up. "They stay equal. It's a road. Its number is 1.01."
+$$M=\begin{pmatrix}0.8&0.2\\0.2&0.8\end{pmatrix}$$
 
-"And ten more on the bow, and ten less on the stern?"
+The two temperatures pull at each other, and it seems hard to follow them. But the eigenvectors are the old friends. If both rooms are equally warm, as in $(1,1)$, nothing changes, so $\lambda=1$. If one room is as much above zero as the other is below, as in $(1,-1)$, the numbers shrink to $0.8-0.2=0.6$ of what they were. So one clerk looks after the average, $18$ degrees, and leaves it alone. The other looks after the distance from the average, $8$ degrees, and multiplies it by $0.6$ every hour:
 
-"You can't have ten feet less than nothing on a drum."
+$$\begin{pmatrix}26\\10\end{pmatrix}=18\begin{pmatrix}1\\1\end{pmatrix}+8\begin{pmatrix}1\\-1\end{pmatrix},\qquad\text{after }k\text{ hours: }\ 18\pm8\cdot0.6^k$$
 
-"It isn't rope," said Alice. "It's a difference. Do the sum."
+![Figure 5. The temperatures of the two rooms. The average stays, and the distance from it is multiplied by 0.6 each hour.](figs/05-en.svg)
 
-He did it. The ten lost a tenth, because the other one was minus ten. The minus ten gained a tenth. So the difference was nine point nine on both sides, one up and one down, and it had kept its road too. Its number was 0.99.
+After one hour the rooms have $22.8$ and $13.2$ degrees, and after five hours $18.6$ and $17.4$. This is what people diagonalize for. Two things that are tangled together become an average and a difference that do not know each other, and each of them is easy. Engineers do the same with the swaying parts of a bridge or the currents in a net of wires.
 
-$$\begin{pmatrix}20\\20\end{pmatrix}\longmapsto1.01\begin{pmatrix}20\\20\end{pmatrix}\qquad\begin{pmatrix}10\\-10\end{pmatrix}\longmapsto0.99\begin{pmatrix}10\\-10\end{pmatrix}$$
+## The road so far
 
-"Now put them together," said Alice.
+![Figure 6. How to put clerks in the place of a machine.](figs/06-en.svg)
 
-$$\begin{pmatrix}30\\10\end{pmatrix}=20\begin{pmatrix}1\\1\end{pmatrix}+10\begin{pmatrix}1\\-1\end{pmatrix}$$
+On Friday the green machine came back, and the thin clerk was allowed to sit down. On the counter somebody had left a slip of paper:
 
-"Twenty straight and ten crooked," said Oliver slowly. "That's our barge."
+::: {.verse}
+**Rules of the Three Desks**
 
-"And the two parts do not know about each other. The winch makes the straight part larger, every turn, by one in a hundred. It makes the crooked part smaller, every turn, by one in a hundred. That's *all* it does. It never did anything else. It only looks like a muddle because we ask it about the bow and the stern."
-
-She took the chalk. On the boards of the pier the harbour people had long ago drawn a net of squares, so many feet for the bow this way, so many feet for the stern that way. Alice drew new streets across it, along the two roads. The old net was still there, underneath, and the barge was at the same spot as before. But now it had another address. It did not live at thirty and ten any more. It lived at twenty and ten.
-
-![Figure 2. One winch and two maps. On the left, both numbers change at each turn and each needs the other. On the right are the streets that Alice drew. Along one street everything grows and along the other everything shrinks, and neither needs to ask the other.](figs/2-maps.svg)
-
-## Sixteen instead of two hundred
-
-"So after a hundred turns," said Oliver, "it's twenty, times 1.01, times 1.01, times 1.01..." He stopped. "Alice, that's still a hundred times. And then another hundred for the crooked part."
-
-It was twenty minutes to nine. For a moment there was only the water.
-
-Then Oliver bent over the paper again, because this was a kind of question that he liked.
-
-"One turn is 1.01," he said. "If I multiply that by itself, I have two turns. If I multiply *that* by itself, I have four. I don't need three. Nobody asked me for three."
-
-| Turns | 1 | 2 | 4 | 8 | 16 | 32 | 64 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Straight | 1.01 | 1.0201 | 1.0406 | 1.0829 | 1.1726 | 1.3749 | 1.8905 |
-| Crooked | 0.99 | 0.9801 | 0.9606 | 0.9227 | 0.8515 | 0.7250 | 0.5256 |
-
-"And sixty-four and thirty-two and four make a hundred." He used six decimals and wrote down four. That was eight multiplications for each street, and sixteen for both. The professor did the crooked ones, and Sorrel held the lantern.
-
-$$1.01^{100}\approx2.7048\qquad0.99^{100}\approx0.3660$$
-
-The rest took one minute. Twenty straight became 54.1. Ten crooked became 3.66. The bow had the sum of the two and the stern had the difference.
-
-$$\begin{pmatrix}30\\10\end{pmatrix}\ \longmapsto\ 54.1\begin{pmatrix}1\\1\end{pmatrix}+3.66\begin{pmatrix}1\\-1\end{pmatrix}\approx\begin{pmatrix}57.8\\50.4\end{pmatrix}$$
-
-"The bow is good," said Sorrel. "The stern stays in the mud, and she breaks in the middle." She sat down on a bollard. "It's half past nine. Now you'll tell me that you must begin again."
-
-## The second question
-
-"No," said Alice. "The two big numbers stay. They belong to the winch and not to the barge. You can ask as many questions as you like."
-
-With four people at the bars, the drums could be turned by hand, on or off, at a quarter of an hour for each foot. So there was time for eight or nine feet, and no more.
-
-"Two feet on the stern," said Sorrel. "Ten to twelve."
-
-"Twenty-one straight, nine crooked," said Oliver. It took him less than a minute. "Sixty point one and fifty-three and a half."
-
-Now the bow was too high, *and* the stern was still too low.
-
-What would you do? You have the winch in your hands here. Don't look at the end of the tale.
-
-::: {.play #hundred-turns}
-![](figs/play-still.svg)
-
-**A hundred turns.** Wind rope on or off by hand, and then let the stone go. Both ropes must end between 54 and 60 feet, and there is only time for nine feet of work by hand. Can you do it with six? On paper: write down half the sum and half the difference of your two ropes. Multiply the first by 2.7048 and the second by 0.366. Their sum is the bow, and their difference is the stern.
+| The first desk cuts, the second grows,
+| The third one ties with ribbon bows.
+| And read it backwards, if you please:
+| The right-hand letter holds the keys.
+| A hundred rounds? The outer two
+| Stay as they are. The clerks will do
+| Their hundred sums, each on his own,
+| And leave the neighbour's part alone.
+| But if too few good friends you find,
+| No desk can serve you of this kind.
 :::
 
-"Take some *off* the bow," said Alice.
-
-"Off?" said Sorrel. "I want her up, child, and not down."
-
-"You want her straight. If you only wind on the stern, the straight part grows with it, and then the bow goes through the roof. Two off the bow, four on the stern. Twenty-one straight, seven crooked."
-
-$$21\cdot2.7048\approx56.8\qquad7\cdot0.366\approx2.6$$
-
-Oliver added and took away. "Fifty-nine point four. Fifty-four point two." He did it again, from the back to the front. "They're both in!"
-
-Sorrel looked at the two numbers. Then she stood up, and her voice went over the whole harbour. Four people came running to the bars, and because one winds better with a song, they had one:
-
-::: verse
-| Two from the bow, and let her go,
-| and four on the stern, and wind her:
-| the straight will grow and the crook will slow,
-| and the tide comes up behind her.
-:::
-
-Six feet, an hour and a half. At seven minutes past eleven the last bar dropped into its hole. After that there was nothing to do but wait, and that was worse than counting.
-
-At midnight Sorrel knocked out the wedge.
-
-The stone sank. The drums turned, groaning, both at once, and everyone on the pier counted, and Euclid went and sat behind the professor. At sixty the water over the barge became brown. At eighty the bow came up like the back of a cow, and at ninety the stern. At a hundred the stone touched the bottom, so softly that they felt it only in their feet.
-
-The hook hung a hand under the wheel. Down in the lantern light, the stern of the *Patience* turned slowly on the tide. There were not quite three inches between her and the mud.
-
-Nobody said anything until she had drifted clear. Then everybody did.
-
-Later, when the tiles were being counted, the professor wrote one sentence in Alice's notebook:
-
-> *The winch has not changed. You have changed your map.*
+So the clerks can do the work of the machine, because it is not a mixture when you see it along its own arrows. Only the sideways push still troubled Alice. The push and the machine that doubles everything have one eigenvalue each. One of them has arrows in plenty, and the other has too few. If the number does not tell them apart, what does?
 
 ## The mathematical secret
 
-Look at what Alice did. It has three steps. First she read the new address from the old one, then she stretched along each street, and then she went back to the old address.
+> An $n\times n$ matrix $A$ is **diagonalizable** if $A=PDP^{-1}$ with a diagonal matrix $D$ and an invertible matrix $P$.
+>
+> **When:** exactly when $A$ has $n$ linearly independent eigenvectors. They are the columns of $P$, and their eigenvalues stand on the diagonal of $D$ in the same order.
+>
+> **Enough, but not necessary:** if $A$ has $n$ different eigenvalues, it is diagonalizable.
+>
+> **Powers:** $A^k=PD^kP^{-1}$. If $\mathbf x=c_1\mathbf v_1+\dots+c_n\mathbf v_n$, then $A^k\mathbf x=c_1\lambda_1^k\mathbf v_1+\dots+c_n\lambda_n^k\mathbf v_n$.
 
-![Figure 3. The long way takes a hundred steps. The short way changes the map, does two multiplications and changes the map back.](figs/3-steps.svg)
+Read $PDP^{-1}$ from right to left: cut into parts, stretch each part, tie together. A diagonal matrix has zeros everywhere except on the diagonal, so each number in it works alone.
 
-Write the two roads as the columns of a matrix $P$, and write their numbers, in the same order, down the slope of a matrix $D$:
+## Alice's notebook
 
-$$P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}\qquad D=\begin{pmatrix}1.01&0\\0&0.99\end{pmatrix}\qquad P^{-1}=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Parts along eigenvectors | The girl with the knife | Turn one hard machine into easy ones |
+| $D$ | Two clerks who do not speak | One multiplication for each part |
+| $A=PDP^{-1}$ | Three desks, read from the right | Write the whole work in one line |
+| Order of the columns | The clerks change seats | Keep each number with its own arrow |
+| $A^k=PD^kP^{-1}$ | A knot that is cut at once | Find a hundredth power without a hundred products |
+| Not enough eigenvectors | No first desk for the sideways push | Know when the method fails |
+| Average and difference | Two rooms and a door | Pull apart things that are tangled |
 
-The matrix $P$ turns a new address into an old one, and $P^{-1}$ turns an old one into a new one. The machine does to each column of $P$ what its number says, so $AP=PD$. If you can undo $P$, then
+## Think about it
 
-$$A=PDP^{-1}$$
+1. A machine doubles $(1,0)$ and makes $(1,1)$ five times as long. What does it do to $(3,1)$?
+2. Why does the second clerk matter at all, if he only multiplies by $1$?
+3. A matrix with two rows has the eigenvalues $0$ and $4$. Is it diagonalizable? Is it invertible?
 
-This is called **diagonalization**, because $D$ has numbers only on its diagonal. Now let the machine work twice. In the middle, Alice goes back to the old map and at once to the new one again. She can save herself the trip:
-
-$$A^2=PD\,(P^{-1}P)\,DP^{-1}=PD^2P^{-1}\qquad A^n=PD^nP^{-1}$$
-
-And to take a power of $D$, you only take the power of each number on its slope.
-
-Monday's machine has the same two roads, with the numbers 3 and 1. So a hundred trips through it are the numbers $3^{100}$ and $1$. The first has 48 digits, but you know everything about it without one line of the long way.
-
-When does a machine have such a map? It needs enough roads. In the plane there must be two that are not on one line, and in a space of $n$ directions there must be $n$ that do not depend on each other. If the machine has $n$ different real numbers, then you are safe, because each brings its own road. Wednesday's drum has only two numbers, 1 and 4. But the wall gives two roads and the line gives one, and that makes three.
-
-## Puzzles
-
-1. The bent board of Nell gives $(1,1)$ five times its length and $(1,-2)$ twice its length. Where does $(2,-1)$ go after five trips? The new address of $(2,-1)$ is one and one.
-2. Sorrel says: "If I had twenty feet on each drum, she would come up perfectly straight." Is she right? And why did she not do it?
-3. A machine has a map on which its numbers are 1 and −1. What does it do after a hundred trips? And after a hundred and one?
-4. Oliver writes the roads of the winch in the right order, but he writes the numbers as 0.99 and 1.01. Which winch has he described?
-
-::: answers
-**1.** To $5^5(1,1)+2^5(1,-2)=(3125+32,\,3125-64)=(3157,3061)$. **2.** Yes. Then there is no crooked part, and both ropes end at 54.1 feet. But it costs ten feet off the bow and ten on the stern, and that is five hours at the bars. **3.** After a hundred trips everything is where it was, because $1^{100}$ and $(-1)^{100}$ are both 1. After a hundred and one trips it has done what it does in one. **4.** A winch in which the straight part shrinks and the crooked part grows. Each drum *loses* a hundredth of what is on the other. The barge would lie in the mud, more crooked at each turn.
+::: {.answers}
+**Answers.** 1. Cut it first: $(3,1)=2(1,0)+1(1,1)$. After the machine we have $4(1,0)+5(1,1)=(9,5)$. 2. His part of the arrow must not get lost. Without it, $(3,1)$ would come out as $(6,6)$ and not as $(7,5)$. 3. It is diagonalizable, because its two eigenvalues are different. It is not invertible, because $0$ is one of them.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real rope gets longer under a heavy barge, and three inches are not much to trust it with. A drum winds faster when it is full, but not by a rule as clean as ours. And Oliver's trick with the doubling does not need the new map. You can also multiply the whole box by itself, eight times, but then each step costs eight multiplications and not two. The map wins again when the second question comes, because its two large numbers are ready. Last, not every machine has a map like this. In this tale somebody says that it does.
+**Before there were matrices.** In 1826 Augustin Louis Cauchy worked on expressions with squares, such as $2x^2+2xy+2y^2$. He looked for new directions in which the mixed term $xy$ would vanish, and so he found eigenvalues and could diagonalize what he called a "tableau", a table of numbers. He also proved that a real table with the same numbers on both sides of its diagonal can always be treated in this way. According to the historians of MacTutor, neither he nor Jacques Sturm saw how general these ideas were. Arthur Cayley's memoir on the theory of matrices followed in 1858. So the clerks were at work for more than thirty years before anybody had properly described the machine.
 
-## On the landing
-
-It was half past twelve. Nobody wanted to go to bed.
-
-"On Sunday," said Sorrel, "somebody pulls the pin, and the starting sail comes down, and that's the regatta. It has always been the harbour master. This year it's one of you two. Decide it between yourselves."
-
-They both looked very politely at the sea.
-
-Oliver opened his notebook. On a new page he drew a frame with a ruler, and in it he wrote what he had learned, in ink:
-
-::: verse
-| Take the roads that will not turn
-| for the streets upon your map:
-| then a hundred turns are two numbers grown,
-| and the wheels can take a nap.
-:::
-
-Under it he wrote: *Every machine has such a map.*
-
-"Every one?" said Alice.
-
-"You ask it for its numbers. The numbers give you the roads. The roads give you the map." He blew on the ink. "Every one."
-
-"It's only that the riddle over the door says *find all of us*. If you always could, it wouldn't have to say it."
-
-"I'll bet you the pin," said Oliver.
-
-It was out before he had thought about it. Alice held out her hand, and he shook it.
-
-The professor was looking for something in his coat. He took out Monday's pack of cards, the one with the star on its side, put it on the bollard and pushed it a little, so that it slid. He did not say a word.
-
-"By the way," said Sorrel, "there's a second winch. On the second pier. That one's worse."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The man who did not want the powers between**
-
-Jamshid al-Kashi worked in Samarkand, at the observatory of Ulugh Beg, who was a ruler and an astronomer. In 1427 he finished a large book about calculation, *The Key to Arithmetic*. One of its rules is for a person who wants a large power of a number "without finding the consecutive powers between them". You multiply the number by itself, and the answer by itself, and so on, and you keep the ones that you need. That is what Oliver did on the pier. For powers of two, the idea is much older. It is in the rules of the Indian scholar Pingala, who counted the patterns of long and short syllables in a poem.
-
-*Source: "On the History of the Square and Multiply Algorithm", arXiv 2606.00958.*
-:::
-
-::: card
-**Go and see · A ship that came up in small steps**
-
-On 10 August 1628 the Swedish warship *Vasa* sailed for the first time. After about 1,300 metres she sank, in 32 metres of water. In 1956 Anders Franzén found her. Divers dug six tunnels through the mud under the ship, and steel cables went through the tunnels. In August and September 1959 she was lifted and moved in 18 stages, until she lay in only 17 metres of water. On 24 April 1961, a few minutes after nine in the morning, she came up into the air. She stands in a museum in Stockholm.
-
-*Source: Vasa Museum, "Vasa's timeline" and "The Salvage", vasamuseet.se.*
-:::
-
-::: links
-**Next tale:** 8.5, *When Many Secrets Have One Name*. The second winch says one number twice, and the pin of the starting sail is the price.
-
-**Look back:** 6.5, *Two People Who Draw Two Different Maps*, where one machine has two descriptions, and 5.5, *The Address of Invisible Things*, where the postman has two maps.
-
-**A postcard from the station S18** (The Bread Room): *"Dear Oliver, our dough grows by one part in a hundred each minute. After a hundred minutes it is not twice as large but 2.7 times. We have moved the shelf. Edmund & Sons, Bakery Branch."*
-
-**A postcard from the station N1** (The River That Never Stops): *"Dear Alice, try a thousand turns of one in a thousand. You get 2.7169. The more turns, the nearer you come to a number with a name. Edmund & Sons, River Branch."*
-
-**In the Math3 Handbook:** A1, section 8.4, definition `def:diagonalizable`, theorem `thm:diagonalizable-criterion` and equation `eq:eig-powers`.
-:::
+*Source: MacTutor, "Matrices and determinants".*
