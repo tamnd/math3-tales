@@ -74,11 +74,11 @@ Tất cả ngẩng lên nhìn. Lá cờ trên đầu họ ở vạch năm mươi
 
 Lần đầu tiên người ta thấy chú Rowan cười. "Cờ bằng nhau, cầu lành," chú nói. "Cờ khác nhau, cầu gãy. Chú sẽ kẻ câu ấy lên một tấm biển. Mà Dê với Bưu Điện cũng bằng nhau, hai mươi với hai mươi, vậy cây cầu ấy cũng lành, và nếu chú sang được Đảo Dê thì chú sẽ ..."
 
-"Mấy giờ rồi ạ?" Alice hỏi.
+"Trong túi chú có mấy quả táo ạ?" Alice hỏi.
 
-Chú Rowan nhìn đồng hồ. "Chín giờ hai mươi."
+Chú Rowan thò tay vào xem. "Hai."
 
-"Đồng hồ cháu cũng chín giờ hai mươi," Alice nói. "Thế giữa chú với cháu có ống nước không ạ?"
+"Cháu cũng có hai quả," Alice nói. "Thế giữa chú với cháu có ống nước không ạ?"
 
 Không ai nói gì. Gió lật một trang trong quyển sách của giáo sư, và ông để mặc cho gió lật.
 
