@@ -1,240 +1,252 @@
 ---
-title: The Flower That Nobody Has
+title: The Notebook of a Thousand Flowers
+form: 2
 ---
 
-::: riddle
-| I am made out of all of you. None of you's me.
-| I stand in the middle, where nobody need be.
-| I know what is common, and that's all I do.
-| So take me away, and what's left will be you.
+To reach Margaret's garden you had to cross a wooden bridge, which was so narrow that two polite people could never get past each other, since each of them would stop to let the other go first. On the far side, small paths wandered among the flower beds as if they had forgotten where they meant to go. In spring the whole garden was full of irises, and if you stood still for long enough you could hear them open, with a sound like the turning of a page.
 
-*Chapter 14. The Garden on the Far Bank*
+The iris is a flower in a hurry. It opens in the morning, and a few days later it is gone. So every day, before she watered the plants, Margaret went out with a small ruler and a notebook, bent down to each new flower, and wrote down its size as carefully as a tailor who measures a very important customer. Flowers fade, but numbers do not know how to. By this spring there were a thousand flowers in the notebook.
+
+Oliver opened it and expected to find a garden. He found only numbers. They stood in straight rows on page after page, like soldiers who have stood to attention for so long that nobody can remember what it was for.
+
+"I thought this was a book about flowers," he said, rather sadly.
+
+"So it is," said Margaret. "But the flowers in there speak in numbers, and I am too old to follow them all at once. I should like to know which of them are alike, and whether they keep together in groups."
+
+It was too late to ask the flowers. Most of those in the notebook had dropped their petals in other springs. If anybody was going to answer Margaret, they would have to learn the language of the numbers.
+
+## Four measurements of one flower
+
+An iris has three large sepals, which spread out like the skirts of a coat, and three smaller petals that grow between them. Margaret measured the length and the width of one sepal, and then the length and the width of one petal. So each flower left four numbers behind it in the world.
+
+![Figure 1. The four measurements of an iris. This is flower 3 in the table below.](figs/01-en.svg)
+
+Alice copied out five of the flowers. All the measurements are in centimetres.
+
+| Flower | Sepal length | Sepal width | Petal length | Petal width |
+|---|---:|---:|---:|---:|
+| 1 | 5.1 | 3.5 | 1.4 | 0.2 |
+| 2 | 4.9 | 3.0 | 1.4 | 0.2 |
+| 3 | 6.3 | 3.3 | 4.7 | 1.6 |
+| 4 | 6.5 | 3.0 | 5.8 | 2.2 |
+| 5 | 5.9 | 3.0 | 5.1 | 1.8 |
+
+Then she sharpened her pencil and called the flowers back. However long the number said, she drew exactly that long. One after another, five flowers that had faded long ago appeared on the paper, with the sizes they had on the day they opened.
+
+![Figure 2. One sepal and one petal of each flower, drawn from the measurements at the same scale.](figs/02-en.svg)
+
+The petals of flowers 1 and 2 were short and very narrow, like a slip of the pen. The petals of the other three were long and wide and altogether more dignified. With only five flowers, the eye could already see two groups. But there were a thousand in the notebook, and the pencil would very likely run out before the flowers did. The numbers would have to learn to do this work by themselves.
+
+## The garden becomes a matrix
+
+The four measurements of a flower, written in their proper order, form a vector. The first flower is:
+
+$$\mathbf x_1=(5.1,\ 3.5,\ 1.4,\ 0.2)$$
+
+Alice stacked the five vectors, one flower to a row. The garden, with all its bees and its smell of wet earth, folded itself up into a small table of numbers that you could cover with your hand. This table is called the **data matrix**, and its name is $X$.
+
+![Figure 3. The data matrix of the five flowers. Read along a row to meet one flower. Read down a column to meet one feature.](figs/03-en.svg)
+
+It is a curious sort of page, because it makes sense in both directions. Read along row 3, and you have the whole life story of flower 3. Read down column 3, and you have the story of the petal length, told by all five flowers in turn.
+
+The name of the species has to wait outside. It is a label and not a measurement, and nobody knows what you get when you add "setosa" to "virginica". Margaret kept it in the margin, like a card with a guest's name on it, so that she could check later whether the numbers had put the flowers into the right groups.
+
+If there are $n$ objects with $d$ features each, the data matrix has $n$ rows and $d$ columns. The whole notebook is a $1000\times4$ matrix. And flowers are not the only things that will stand in line like this:
+
+| Each row is | The columns can be |
+|---|---|
+| A flower | Length and width of the sepals and petals |
+| A planet | Mass, radius, temperature |
+| A photograph | Brightness of each pixel |
+| A city | Population, area, rainfall |
+| A piece of music | Strength of each frequency |
+
+Once they are in line, a planet and a flower are treated just the same. Whatever we are about to do to the flowers, we can do to the planets too.
+
+## Alike means close together
+
+Alice chose two of the features, drew two axes, and made each flower into a point. The points came down on the paper like birds on a field, where those that know each other settle side by side.
+
+![Figure 4. Each flower is a point. This picture uses only two of the four measurements.](figs/04-en.svg)
+
+When two flowers have nearly the same measurements, their points are close together. The two groups appeared at once, each in its own corner of the sky.
+
+But a flower has four measurements, so its true home is a space with four dimensions. Nobody can draw that space, not even Professor Abel, who had spoiled a good deal of paper in trying. Fortunately, you need not see a place in order to measure the distances in it. The rule is the same as on paper: take the difference of each measurement, square it, add the squares, and take the square root. From flower 1 to flower 2:
+
+$$\sqrt{0.2^2+0.5^2+0^2+0^2}\approx0.54$$
+
+Do this for every pair, and you have a table of all the journeys between the five flowers.
+
+![Figure 5. The distances between the flowers, calculated from all four measurements. The lighter the cell, the more alike the two flowers are.](figs/05-en.svg)
+
+The light cells had gathered into two blocks: flowers 1 and 2, and flowers 3, 4 and 5. These were the two groups of Figure 2, and this time nobody had needed to look at a flower at all. Margaret had asked her question in the language of flowers. Now it was translated into the language of numbers: which points are close to which?
+
+## The average flower does not exist
+
+Every flower is a point, so a thousand flowers make a cloud. To show somebody where a cloud is, you do not point at every drop. You point at the middle. Alice tried this with her five flowers. She took the average of each column, and the result was a new flower, one that nobody had ever planted:
+
+$$\mathbf m=(5.74,\ 3.16,\ 3.68,\ 1.20)$$
+
+Oliver reasoned as follows. Average means ordinary. Ordinary things are everywhere. Therefore the average flower was everywhere, and anybody with a ruler could find one before tea. He took the ruler and ran.
+
+When he came back the tea was cold and there was earth on both his knees. The flowers with the right sepals had the wrong petals, and the flowers with the right petals had the wrong sepals. The only thing in the garden that was just $3.7$ centimetres long, and willing to lie still for him, was a snail, and it had no sepals whatever. During tea Alice wrote this on the edge of a paper napkin:
+
+::: {.verse}
+**The Average Flower**
+
+| There is a flower, so they say,
+|     And Average is her name.
+| They laid a place for her at tea,
+|     But still she never came.
+|
+| He looked behind the potting shed,
+|     He looked beside the gate.
+| Where petals fitted, sepals failed,
+|     And, goodness, it was late!
+|
+| He met a snail of proper length,
+|     Who did not mind at all,
+| But had no petals to be shown,
+|     And went on up the wall.
+|
+| "Where is she, then?" he asked the wind.
+|     The wind said, "Don't you see?
+| She's where the long ones and the short
+|     Would balance perfectly."
 :::
 
-::: sofar
-**The story so far.** All summer Alice and Oliver have wanted to get into the garden on the far bank. On Saturday at eight minutes to six the last gate in the hall under the river opened, and there it was. The gate was shut behind them for the year. The river is shut to small boats until next Saturday, the last day of summer. And on the grass stood somebody with a watering can.
+The wind in the poem was right. Imagine that the petal length is marked along a wooden plank, and that each flower is a ball which sits at its own mark. All five balls have the same weight.
+
+![Figure 6. The average is the support that keeps the plank level. None of the five flowers is there.](figs/06-en.svg)
+
+The average is the one place for the support where the plank does not tip. The total amount below the average, on the left, is equal to the total amount above it, on the right. And the support falls in the gap between the two groups, where there is no ball at all.
+
+The centre of gravity of a ring is like this too. It is in the middle of the hole, where there is not a speck of gold. The average shows us the centre of the cloud. It does not promise that anybody is at home.
+
+## Moving the garden to the origin
+
+The sepals of flower 3 are $6.3$ centimetres long. Is that long or short? A number by itself cannot say, just as a person who lives alone on an island cannot say whether they are tall. There must be somebody to compare with. The average flower did not exist, but for this work she was perfect.
+
+Alice subtracted the average from each flower:
+
+$$\mathbf z_i=\mathbf x_i-\mathbf m$$
+
+This is called **centring** the data. The new rows form the matrix $Z$.
+
+![Figure 7. The centred matrix. The colour shows whether each measurement is above or below the average, and by how much.](figs/07-en.svg)
+
+Now every number could speak for itself. The sepals of flower 3 announced that they were $0.56$ centimetres longer than average. In the petal length column, the first two flowers were as blue as a late evening and the other three glowed orange, so there were the two groups again. Each column added up to $0$, because the plank was still level.
+
+But Oliver was uneasy. Not one number was the same as before. Suppose the flowers that used to be alike had become strangers?
+
+Professor Abel was reading a newspaper under the oak tree. He did not explain anything. He only slid the newspaper out of the sun and into the shade. The whole page was now in a different place, and yet every word still had the same neighbours.
+
+![Figure 8. Centring moves the whole cloud to the origin. The shape of the cloud does not change.](figs/08-en.svg)
+
+It is the same with the cloud. All the points move by the same amount in the same direction, so the distances between them stay as they were. When we compare two flowers, the $\mathbf m$ that was subtracted from both of them quietly cancels:
+
+$$(\mathbf x_i-\mathbf m)-(\mathbf x_j-\mathbf m)=\mathbf x_i-\mathbf x_j$$
+
+"We don't need to know where the garden is," said the professor, without looking up from his newspaper. "We need to know how the flowers differ." Centring throws the first away and keeps every bit of the second.
+
+## Which feature changes the most?
+
+Look at Figure 7 again. The petal length column is the brightest, and the sepal width column is as pale as mist. How can we say that with one number? It is no use to add up the column, because the sum is always $0$: whatever one side does, the other side undoes. To stop this, we square each difference before we add. After that, no number is negative any more.
+
+| Flower | Petal length | Difference from average | Square |
+|---|---:|---:|---:|
+| 1 | 1.4 | −2.28 | 5.20 |
+| 2 | 1.4 | −2.28 | 5.20 |
+| 3 | 4.7 | +1.02 | 1.04 |
+| 4 | 5.8 | +2.12 | 4.49 |
+| 5 | 5.1 | +1.42 | 2.02 |
+| **Sum** | | **0** | **17.95** |
+
+We divide this sum by $5-1=4$ and get about $4.49$. This is the **variance** of the petal length. Its square root, about $2.12$ centimetres, is the **standard deviation**. It tells us roughly how far a flower usually strays from the average.
+
+The sepal width had the smallest variance of all, only $0.053$. Oliver felt sorry for it, so he wrote that one column again in millimetres. At a stroke of the pen every number in it became $10$ times as large, and its variance became $100$ times as large. The most modest feature in the garden puffed itself up like the frog who wanted to be as big as an ox.
+
+![Figure 9. The variance of the four features. A new unit in one column changes the order, although the flowers are the same.](figs/09-en.svg)
+
+The feature that changed the least was suddenly the one that changed the most. Yet out in the garden not one flower had noticed anything. They were just as they had been. Only the ruler was different.
+
+So before we compare columns, we must check whether they use the same unit. If one column is in centimetres and another is in grams, we divide each column by its own standard deviation. This is called **standardizing**. After that, every column has variance $1$, as in the last part of Figure 9, and every frog is a frog again.
+
+## The road so far
+
+![Figure 10. From the notebook to the answer. We need to standardize when the columns have different units.](figs/10-en.svg)
+
+Evening came, and Margaret closed the notebook. She said that if you put your ear to the cover, and knew how to listen, you could hear the numbers singing very softly:
+
+::: {.verse}
+**The Notebook's Song**
+
+| A row for every flower that grew,
+| A column for each thing we knew.
+| And those alike, as you will find,
+| Lie close together, kind by kind.
+| The average keeps the plank from tilting,
+| Though nothing blooms there, fresh or wilting.
+| Then slide the garden where you will:
+| The near are near, the far far still.
+| And should the ruler play a trick,
+| Divide by spread, and mend it quick.
 :::
 
-There were two cups in the greenhouse. The brown one had a handle that had been glued twice. The white one had a blue rim, and it was as clean as on the day when it was bought, because nobody had ever drunk from it.
-
-"Not that one," said the gardener on Sunday morning, when Oliver put out his hand. "That one's taken."
-
-So Oliver had his tea out of a flower pot. He had to keep a thumb on the hole.
-
-They had slept between the tomatoes. The gardener's name was Margaret. She had told them so on Saturday night, after some thought, like somebody who looks in a drawer for a thing that is not often used. She wore a green coat with too many pockets, and her spectacles were as thick as the bottom of a bottle. She was not used to people. When she had something to say to Alice, she said it to the teapot. Only with the cat she talked like an old friend, and she called him Radish.
-
-"Because that's what I found him in," she told the teapot.
-
-"I have fished over there for thirty years," said the professor kindly, "and I have never seen your gate open."
-
-"I've seen *you*," said Margaret. "You never catch anything."
-
-"Hm," said the professor.
-
-![Figure 1. Breakfast in the greenhouse. The white cup on the shelf is taken.](figs/1-cups.svg)
-
-After breakfast she showed them how a cat gets home dry. At the foot of the garden wall, beside the arch through which they had come, there was a bed of rhubarb. Behind the rhubarb there was a hole. In the hole sat a mouse, and it did not move over for anybody.
-
-"That goes down into the hall!" said Oliver. "He walked *under* the river. He had a petal on his back, and he hadn't even got wet feet."
-
-"I empty my apron down there. And what's left in the can," said Margaret. "The mouse likes a drop in the evening."
-
-Alice had kept the biggest question for last. She had carried it since the first week of the summer. "The lamp," she said. "A hundred flashes, two nights running. Why did you do that?"
-
-Margaret took off her spectacles and cleaned them for a long time.
-
-"It was a question," she said. "I wanted to know if there's somebody over there who can read a list of numbers as a picture. I can't, you see. And I've got rather a lot of them."
-
-She put a notebook on the table. It was as thick as a loaf.
-
-## A thousand lines
-
-Thirty years ago a crate had come, full of roots. There was no label in it. Margaret had planted them all in one long bed, and in spring they were irises. Since then, while they were in flower, she had measured one of them each morning. She knelt in front of it with a small ruler, as near as a bee, and wrote down four numbers in centimetres. An iris has leaves that hang down and leaves that stand up. First came the hanging leaf, how long and how wide, and then the standing one, how long and how wide.
-
-![Figure 2. One flower is four numbers. This is the first line in the notebook: 5.1, 3.5, 1.4 and 0.2.](figs/2-flower.svg)
-
-"There's more than a thousand now," she said. "And every winter some of them die. Not all. *Some*. There's a dry bed at the top and a wet bed at the bottom, and I don't know who wants which. On Saturday they have to go into pots, because after that the river comes in at the lower end. The flowers are over. A root looks like a root." She turned the notebook round, so that it lay in front of the children. It was the first time that anybody had seen it from that side. "If I only knew what they have in common. Then I'd know what they are."
-
-"What they have in *common*," said Oliver. "But that's the average flower!"
-
-He had learnt it from Eleanor's three lengths and from the five people with their star. You add them up, and you divide. He took five lines from five different pages to try it out.
-
-| | Hanging, long | Hanging, wide | Standing, long | Standing, wide |
-|---|---|---|---|---|
-| Line 1 | 5.1 | 3.5 | 1.4 | 0.2 |
-| Line 2 | 4.9 | 3.0 | 1.4 | 0.2 |
-| Line 57 | 6.3 | 3.3 | 4.7 | 1.6 |
-| Line 105 | 6.5 | 3.0 | 5.8 | 2.2 |
-| Line 150 | 5.9 | 3.0 | 5.1 | 1.8 |
-| **Average** | **5.74** | **3.16** | **3.68** | **1.20** |
-
-"That's her," he said. "The most iris of all the irises. Now we only have to find her, and then we ask her where she wants to live!" And he was gone, with the notebook under his arm.
-
-## The cat sits on it
-
-Alice stayed on the lawn. *Read a list of numbers as a picture*, the gardener had said. With a hundred buttons that had meant rows of ten. Here there were four numbers in each row, and rows of four are no picture of anything.
-
-But two numbers were a place. She knew that from the first week.
-
-In the middle of the lawn stood a wooden pump, painted white, with a verse on it. Alice put her heel against it. For each flower she took only the first two numbers. She walked one step towards the river for each centimetre that the leaf was long, and one step to the left for each centimetre that it was wide, and there she laid a pebble. Then she went back to the pump and did the next one.
-
-When she had finished, five pebbles lay more than six steps from the pump, all in one heap. The whole heap was not two steps long. Euclid came across the grass, looked at it and sat down.
-
-"Now it's a cat," said Alice crossly.
-
-![Figure 3. One step for a centimetre. The pump is far away, and five flowers fit under one cat.](figs/3-heap.svg)
-
-"One must look closer," said the professor from his deck chair.
-
-Alice had thought of that already. If a centimetre were *ten* steps, no cat could sit on it. So she went back to the pump and took fifty-one steps for line 1, towards the river. After thirty there was the wall.
-
-She stood with her nose to the bricks and did the rest in her head. The heap was in the water now, somewhere near the reeds, and it was as large as a lawn. The lawn itself was empty. What would you do in her place? The five may not come closer together, and the garden cannot grow.
-
-Alice turned round. From the wall the pump looked small, and nobody was standing near it.
-
-"The numbers aren't too *big*," she said slowly. "They've all got the same thing in them. They're all five-and-something long. I walk five steps for each of them before anything *happens*." She began to run. "It isn't the flowers that are in the wrong place. It's the *pump*!"
-
-## Nobody has it
-
-At noon Oliver came back, with grass on his knees. He had been through a hundred and fifty lines, and he had copied each one of them, to be fair.
-
-"Nobody has it," he said. "Nobody! There's one with 5.7 and one with 5.8, but she's got 5.74. That isn't even *on* the ruler. And if the first one's nearly right, then the last one's wrong."
-
-"Did you do the average again, with all hundred and fifty?"
-
-"5.84, 3.06, 3.76 and 1.20. She's *worse*. There are a hundred and fifty of them, and not one of them is the one that they are all like." He sat down on the grass. "It's as if somebody had invented a flower."
-
-"Good," said Alice. "Then nobody minds if we stand on her."
-
-She pulled him up and put him with his back to the pump. "This is the average flower. She's *here*. We don't walk to her at all. For everybody else we only walk what's *different*. Ten steps for a centimetre. Line 1!"
-
-Oliver took the average away from line 1. That left −0.64 for the length and 0.34 for the width. It was six and a half small steps, away from the river this time, because this leaf was shorter than the average, and three and a half to the left. Line 2 went away from the river as well. Line 57 went the other way.
-
-![Figure 4. The same five flowers from the pump, ten steps for a centimetre. The average stands where nobody stands, and the five arrows pull in all directions.](figs/4-pump.svg)
-
-They stood at the pump and turned round once. There were five pebbles on the lawn, each in a place of its own, and there was a lot of grass between them. Lines 1 and 2 lay on one side and lines 57 and 105 on the other, and line 150 was nearly at home.
-
-"They've got room!" said Oliver. He walked round the pump and counted under his breath. "Away from the river it's six point four and eight point four. That's fourteen point eight. Towards the river it's five point six, seven point six and one point six." He stopped. "That's fourteen point eight as well. Alice, it comes out *even*. Nobody wins!"
-
-"It has to," said Alice. "If one side won, the pump would be in the wrong place."
-
-Euclid walked from one pebble to the next. He tried to sit on all of them, and he could not.
-
-"It is called **centring**," said the professor, who had got up out of his deck chair for it. "One takes away from each what all of them share. It does not change the flowers in the least. Each is as far from its neighbours as before. Only now one is standing in the right place to look."
-
-Margaret had come up with her watering can. She bent down over a pebble until her nose nearly touched it, and then over the next one.
-
-"For thirty years I've asked what they have in common," she said.
-
-Alice pointed at the pump. "That," she said. "Five point seven four, and so on."
-
-"That's no use to me."
-
-"No," said Alice. "I think it's the part that you have to take *away*."
+Alice listened, but her eyes were still on Figure 4. The flowers with long petals had long sepals too, as if the two features had arranged it between themselves. Can flowers make arrangements? That is the next story.
 
 ## The mathematical secret
 
-Write each flower as a row. $N$ flowers with $d$ numbers each make a table $X$ with $N$ rows and $d$ columns, and it is called a **data matrix**. A row is one flower, and it is a point in $\mathbb{R}^d$. A column is one question that was put to all the flowers. The notebook lives in $\mathbb{R}^4$, so Alice had to leave two questions out to lay it on a lawn.
+> Take $n$ samples with $d$ features each. The **data matrix** $X\in\mathbb R^{n\times d}$ has $\mathbf x_i$ as its row $i$.
+>
+> **Mean:** $\mathbf m=\dfrac1n\displaystyle\sum_{i=1}^n\mathbf x_i$.
+>
+> **Centred data:** $Z=X-\mathbf 1\mathbf m^{\mathsf T}$, where $\mathbf 1$ is a column of $n$ ones. Each column of $Z$ adds up to $0$.
+>
+> **Variance and standard deviation of column $j$:** $s_j^2=\dfrac1{n-1}\displaystyle\sum_{i=1}^n z_{ij}^2$ and $s_j=\sqrt{s_j^2}$.
+>
+> **Standardizing:** replace $z_{ij}$ by $z_{ij}/s_j$, when $s_j\ne0$.
 
-The average of each column makes one row $\mathbf{m}^{\mathsf T}$, the **mean**. To **centre** the table is to take this row away from each row:
+We divide by $n-1$ and not by $n$ because the average comes from these same flowers. They are usually a little closer to their own average than to the true average of the species, and the smaller divisor makes up for this.
 
-$$X_c=X-\mathbf{1}\,\mathbf{m}^{\mathsf T}$$
+## Alice's notebook
 
-Here $\mathbf{1}$ is a column of ones, so $\mathbf 1\,\mathbf m^{\mathsf T}$ is a table with the same row $\mathbf{m}^{\mathsf T}$ again and again. For the first two questions of the five flowers this is
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Data matrix | A row is a flower, a column is a feature | Describe many objects in the same way |
+| Distance | Two blocks of light cells | Find objects that are alike |
+| Average | The support under the plank | Know where the cloud is |
+| Centring | The cloud moves to the origin | Keep only the differences |
+| Variance | A column with strong or pale colours | See which feature changes a lot |
+| Standardizing | Oliver changes to millimetres | Make the units not matter |
 
-$$\begin{pmatrix}5.1&3.5\\4.9&3.0\\6.3&3.3\\6.5&3.0\\5.9&3.0\end{pmatrix}-\begin{pmatrix}5.74&3.16\\5.74&3.16\\5.74&3.16\\5.74&3.16\\5.74&3.16\end{pmatrix}=\begin{pmatrix}-0.64&0.34\\-0.84&-0.16\\0.56&0.14\\0.76&-0.16\\0.16&-0.16\end{pmatrix}$$
+## Think about it
 
-Three things are worth keeping.
+1. Margaret finds out that her ruler is worn, so every petal length in the notebook is $0.1$ centimetres too large. Does Figure 7 change?
+2. In Figure 6, which way must the support move if we take flower 4 away?
+3. A column has variance $0$. What does this tell us about the flowers? Can we standardize that column?
 
-- **Each column of $X_c$ adds up to 0.** If you take the average $m$ away $N$ times, you take $Nm$ away, and that is the whole sum. This is what Oliver counted on the lawn.
-- **Nobody moves.** The difference of two rows is the same before and after, because $\mathbf{m}$ is taken away from both. All distances stay as they were.
-- **The average is the best place to stand.** For no other place is the sum of the squares of the distances to the flowers as small.
-
-If one forgets to centre, all that comes in this chapter goes wrong in the same way. Seen from the old pump, the largest thing about the five flowers is that they are all over there.
-
-![Figure 5. All hundred and fifty lines, question by question. The gold mark is the average. The ring is the flower that comes nearest to it in all four together: 5.6, 2.9, 3.6, 1.3.](figs/5-strips.svg)
-
-::: verse
-| "Which flower is most like them all?" he said.
-| He looked through the notebook, he looked through the bed.
-| He found the short, the tall, the wide,
-| and nobody there with the mean inside.
-| So put up a pump where the mean would be,
-| and turn round once, and then you'll see.
+::: {.answers}
+**Answers.** 1. No. If every number in the column is $0.1$ too large, the average is $0.1$ too large as well, and the two errors cancel when we subtract. 2. To the left. The right side loses a ball, so the support must move towards the two flowers with short petals. The new average is $3.15$. 3. All the flowers have the same value for that feature. We cannot standardize it, because we cannot divide by $0$. The column does not help us tell the flowers apart, so we can leave it out.
 :::
 
-::: {.play #middle-pump}
-![Pebbles and a pump](figs/play-still.svg)
+## History notes
 
-**The pump in the middle.** Move the pump with a finger or with the sliders. Each flower pulls the pump with a thin arrow, and the thick red arrow is all the pulls together. Find the place where the red arrow is gone. Then press "look closer", and press it once more with the pump in a wrong place. On paper, mark the five flowers on squared paper, stick a needle in at the average and measure the five arrows. To the left and to the right you get the same sum.
-:::
+**The average pilot.** In 1950, the United States Air Force had the measurements of 4,063 men. Many people thought that equipment only had to fit the average man. Gilbert Daniels tried to find him. For each measurement, he counted about 30 per cent of the men, those in the middle, as average. After each step he kept only the men who were still average.
 
-## Try it at home: the average hand
+| Average in | Men who are left |
+|---|---:|
+| Height | 1,055 |
+| and chest | 302 |
+| and arms | 143 |
+| and legs | 73 |
+| and five more measurements, one by one | 28, 12, 6, 3, 2 |
+| and the tenth measurement | 0 |
 
-Ask five or six people for a hand. Measure how long it is, from the wrist to the tip of the longest finger, and how wide it is without the thumb. Work out the average hand. Does anybody have it? Measure a third thing, the thumb, and look again. Then draw a cross for the average in the middle of a sheet and mark each person by what is different, one square for a millimetre. Who sits next to whom?
-
-## Puzzles
-
-1. Margaret has five seedlings in the greenhouse. She has measured how thick and how tall they are, in fingers: $(1,2)$, $(3,4)$, $(4,5)$, $(5,8)$ and $(7,6)$. Where does the pump go, and where do the five stand when they are seen from it? What is odd about one of them?
-2. Oliver centres the table a second time, to be on the safe side. What happens?
-3. A sixth flower comes to the five in the table. Now the average length of the hanging leaf is 6.0 and not 5.74. How long is the hanging leaf of the sixth?
-
-::: answers
-**1.** The average is $(4,5)$. From there the five are $(-3,-3)$, $(-1,-1)$, $(0,0)$, $(1,3)$ and $(3,1)$. The third one *is* the average. It can happen that somebody has it, but it does not need to. **2.** Nothing. The average of each column is 0 already, and he takes 0 away. **3.** Six flowers have $6\cdot6.0=36$ together, and the five have $28.7$. So it is $7.3$ centimetres long.
-:::
-
-## Where the story is not quite true
-
-The hundred and fifty lines are real. They were measured on real irises, and you can find more about them in the last tale of this chapter. The crate, the thousand and the deaths in winter are invented. In a few flowers with one or two numbers each, somebody often comes close to the average. The more numbers each has, the lonelier the average gets, because one must be in the middle in all of them at once. And the average can hide something. If a bed has two kinds of flowers in it, it may stand between the two, in a place where nothing grows at all. Keep this in mind until Friday.
-
-## On the landing
-
-In the evening they went down to the old gate in the wall. From this side it had no lock, only a bolt. Through the bars they saw their own landing, a hundred metres away. It was smaller than they had thought. The professor's fishing stool stood on it.
-
-"So one could have opened it all the time?" asked Oliver. "From in here?"
-
-"One could," said Margaret. "I do oil the lock. But when I come down to look, there's never anybody in front of it."
-
-When it was dark she lent them the lamp, and they told Clara's window in long and short flashes that they were well and that nobody needed to swim. Then they washed up. It was one brown cup, three flower pots and a jam jar.
-
-"I've got five seedlings to pot tomorrow," Margaret told the jam jar. "I *think* the thick ones are the tall ones. But I've only ever looked at one at a time."
-
-At the end she took the white cup down from the shelf and dried it. It was dry already.
-
-"Who's it for?" asked Alice.
-
-"For somebody who's late."
-
-"Very late?"
-
-Margaret held it up to the lamp. "Thirty years," she said, and put it back.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The average pilot**
-
-In 1950 the United States Air Force had the measurements of 4,063 men. Many thought that things for airmen should be made to fit the average man. Gilbert Daniels looked for him. For ten measurements he called a man average if he belonged to about the middle 30 per cent. In height that was 1,055 of them. Of these, 302 also had an average chest. After the arms 143 were left, after the legs 73, and then 28, 12, 6, 3 and 2. After the tenth measurement nobody was left. There was no average man.
+Like Oliver in the garden, Daniels found that the average can be a place where there is nobody at all.
 
 *Source: G. S. Daniels, "The 'Average Man'?", Technical Note, Wright Air Development Center, December 1952.*
-:::
 
-::: card
-**Where the word comes from · Trouble at sea**
+**These flowers are real.** The five rows in Margaret's notebook come from a famous table of 150 irises of three species: setosa, versicolor and virginica. The botanist Edgar Anderson collected the data, and R. A. Fisher printed the table in 1936. Since then, a great many students of statistics and machine learning have started with these same flowers. We will meet the whole garden in tale 14.6.
 
-"Average" came into English around the year 1500, with the trade by ship in the Mediterranean, and at first it had nothing to do with the middle. It was a charge on goods. Later it meant a loss from damage at sea, and also the fair way to share such a loss among all who had something on board. From the fair share it became the number that comes out when unequal things are made equal. That meaning is found in 1735 and 1755.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter A, after the Oxford English Dictionary and H. M. Walker.*
-:::
-
-::: links
-**Next tale:** 14.2, *Four Corners of a Lawn*, where the thick ones are the tall ones, and one number in the notebook has the wrong sign.
-
-**Look back:** 1.7, *A Creature with a Hundred Dimensions*, where a list became a picture for the first time. And 11.1, *One Rod, Three Lengths*, where the average was the answer.
-
-**A postcard from the station S13** (Data and Chance): *"Dear Oliver, on our porch the average day last year had 0.4 storms and half a rainbow. Nobody can remember it. Edmund & Sons, Weather Branch."*
-
-**In the Math3 Handbook:** A1, section 14.1, definition `def:centred-data`. The five seedlings are in `ex:pca-five-points`.
-:::
+*Source: R documentation, "Edgar Anderson's Iris Data"; UCI Machine Learning Repository, "Iris".*

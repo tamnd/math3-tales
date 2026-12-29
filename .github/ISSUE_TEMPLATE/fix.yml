@@ -1,5 +1,5 @@
 name: Fix
-description: Report an error in a tale, a picture, a play, a verse or a card.
+description: Report an error in a tale, a picture, a play, a poem or a history note.
 title: "Fix: <tale or place>"
 labels: ["kind/fix"]
 body:
@@ -21,14 +21,14 @@ body:
     id: fix
     attributes:
       label: Fix
-      description: The correct text, if you know it. For a card, give the source.
+      description: The correct text, if you know it. For a history note, give the source.
   - type: dropdown
     id: kind
     attributes:
       label: Kind of error
       options:
         - Mathematics
-        - History on a card
+        - History note
         - Language
         - Picture
         - Play

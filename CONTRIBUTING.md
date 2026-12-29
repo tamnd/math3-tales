@@ -5,8 +5,8 @@ Thank you for helping. A short issue is enough for an error, for a sentence that
 ## The workflow of a pull request
 
 1. Look at the open [milestone](https://github.com/tamnd/math3-tales/milestones) and its tracking issue. Take one line of its list.
-2. Make a branch from `main`, named `<kind>/<slug>`, as `tale/A1-08-02` or `fix/A1-08-01-angle`.
-3. Keep one pull request to one subject: one tale, one chapter plan, one tool or one fix.
+2. Make a branch from `main`, named `<kind>/<slug>`, as `tale/A1-08` or `fix/A1-08-01-angle`.
+3. Keep one pull request to one subject: one chapter, one tool or one fix.
 4. Run `scripts/ci.sh`. It must end with 0 faults.
 5. Fill in the pull request template. Say what you checked and what you did not check.
 6. Add the labels that fit and the milestone.
@@ -14,7 +14,7 @@ Thank you for helping. A short issue is enough for an error, for a sentence that
 
 ## Before you write a tale
 
-Read [how to write a tale](docs/writing.md) and [when a tale is done](docs/quality.md). The other pages in [docs](docs) are about the [world](docs/world.md), the [cards](docs/cards.md), the [adventure](docs/adventure.md) of a chapter, the [verses](docs/verses.md), the [plays](docs/plays.md) and the [plan](docs/plan.md). The [atlas](docs/atlas.md) shows all volumes as places on one map.
+Read [how to write a tale](docs/writing.md), [how to write a chapter](docs/chapter.md) and [when a tale is done](docs/quality.md). The other pages in [docs](docs) are about the [history notes](docs/history.md), the [poems](docs/verses.md), the [plays](docs/plays.md), the [world](docs/world.md) and the [plan](docs/plan.md). The [atlas](docs/atlas.md) shows all volumes as places on one map.
 
 ## The language of this repository
 

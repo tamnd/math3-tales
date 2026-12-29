@@ -2,6 +2,8 @@
 
 All tales take place in one world. This page says what is fixed, so that a tale in one volume does not contradict a tale in another. Most of it comes from the drafts of the author for A1 and G1.
 
+The new tales use this world as a place where scenes happen. A reader needs to know nothing on this page: each tale says who a person is and what a place looks like. The new tales have no postcards, no riddles and no plot that runs through a chapter. Some people and signs on this page belong to the old tales, and they go when the old tales go.
+
 ## Red Roof Village
 
 The village lies where the Long River meets the sea. Each volume starts here or comes back here.
@@ -120,7 +122,7 @@ Some people belong to one volume and go through all its chapters. A postcard may
 | Talbrisk | D11 | Host of the Contest Arcade. He announces everything three times |
 | The champion | D11 | A rival in a white suit without a name. A tale says "the champion" or "they" |
 
-Some residents of the drafts have the name of a real mathematician, such as Möbius the tailor. They are invented, and a card says who the real person was. See [cards.md](cards.md).
+Some residents of the drafts have the name of a real mathematician, such as Möbius the tailor. They are invented, and a history note says who the real person was. See [history.md](history.md).
 
 ## New names
 
@@ -150,17 +152,9 @@ The railway of the world is the graph of prerequisites of the handbook. A track 
 
 - The children travel only along the tracks, so a reader who follows them is always ready for the next place.
 - A tale can use only what is known at a station behind it.
-- A look ahead comes by post. A postcard asks nothing of the reader, so it can come from any station.
+- A tale can name a later station, but the reader does not need to know anything about it.
 
-A tale uses these links:
-
-| Link | In the tale | How often |
-| --- | --- | --- |
-| Next tale | The last scene leaves a question or a thing for it | Each tale |
-| Look back | A thing from an earlier tale is used again | Each tale after the first |
-| Postcard | At most 40 words from another station. It says one true thing about its volume | One or two in a tale |
-| Souvenir | An object from another land is needed again | One or two in a chapter |
-| Visitor | A person from another volume brings a problem | One in a volume |
+The end of a tale opens the next one with a question. When a tale uses an idea from an earlier one, it says the idea again in one sentence.
 
 ## Objects that return
 
@@ -193,4 +187,4 @@ These things go through all volumes:
 
 ## Many countries read this
 
-The food, the weather and the work belong to the village and the lands, and not to a real country. No real people, no body, no origin and no poverty is a joke. No tale uses a living religion as its machinery. The cards bring in the real world, and they bring in all of it: Baghdad, Kerala, Bugia, Edo, Istanbul and Göttingen.
+The food, the weather and the work belong to the village and the lands, and not to a real country. No real people, no body, no origin and no poverty is a joke. No tale uses a living religion as its machinery. The history notes bring in the real world, and they bring in all of it: Baghdad, Kerala, Bugia, Edo, Istanbul and Göttingen.

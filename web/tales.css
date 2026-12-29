@@ -32,7 +32,8 @@ math[display=block]{margin:1rem 0;font-size:1.1em}
 .riddle .line-block{display:inline-block;text-align:left;font-style:italic;color:var(--ink)}
 .riddle p{font-size:.85rem;margin:.6rem 0 0}
 .sofar{margin:0 0 2rem;padding:.1rem 0 .1rem 1rem;border-left:2px solid var(--rule);font-size:.88rem;color:var(--soft)}
-.verse{margin:1.5rem 0 1.5rem 1.4rem;font-style:italic}
+.verse{margin:1.8rem auto;width:fit-content;max-width:100%;font-style:italic}
+.verse p{margin:0 0 .6rem;font-style:normal}
 .line-block{white-space:normal}
 .card{margin:1.2rem 0;padding:.7rem 1.1rem .8rem;background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--red);border-radius:4px;box-shadow:0 2px 5px #0001;font-size:.92rem;line-height:1.6rem}
 .card p{margin:0 0 .6rem}

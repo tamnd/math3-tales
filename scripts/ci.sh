@@ -13,11 +13,13 @@ step() { printf '\n== %s\n' "$*"; }
 step "programs: style"
 uvx ruff@0.17.8 check --quiet tools figs content
 
-step "pictures and sums"
-uv run tools/tales.py figs --check
-
-step "tales and documents"
-uv run tools/tales.py check
+# These two do not depend on each other, so they run at the same time.
+step "pictures and sums, tales and documents"
+uv run tools/tales.py figs --check &
+figs=$!
+uv run tools/tales.py check || fault=1
+wait "$figs" || fault=1
+[ -z "${fault:-}" ] || exit 1
 
 if [ "${1:-}" = "--build" ]; then
   step "web edition"
