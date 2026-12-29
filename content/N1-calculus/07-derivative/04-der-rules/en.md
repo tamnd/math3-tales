@@ -179,7 +179,7 @@ She did it again, though it was not needed. The third time she sang.
 
 "Two days," said the wheelwright. He had ten paddles still to plane.
 
-"And on Sunday they'll have no bread down there," said the miller. "Tomorrow the sledge comes for whatever I've got. The man waits for ten minutes. If I'm not ready then, he charges, and how he charges!"
+"And on Sunday they'll have no bread in the town," said the miller. "Tomorrow the sledge comes for whatever I've got. The man waits for ten minutes. If I'm not ready then, he charges, and how he charges!"
 
 Everybody knew who that was.
 
