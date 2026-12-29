@@ -67,3 +67,33 @@ def person(who, x, y, s=1.0, look=1, arm=None):
     if who in ('oliver', 'alice'): g += f'<path d="M4 {hy+6:.1f} q4 3.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
     if who in ('abel', 'bernard'): g += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1:.1f}" r="4"/><circle cx="11.6" cy="{hy-1:.1f}" r="4"/></g>'
     return g+'</g>'
+
+# ---- the harbour of Red Roof Village
+HULL = ['#c2410c', '#1d4ed8', '#c79a2b', '#4d7c5a', '#7c3aed', '#be185d']   # red, blue, yellow, green, purple, pink
+def boat(x, y, c, s=1.0, flip=1):
+    return (f'<g transform="translate({x} {y}) scale({s*flip} {s})"><path d="M-30 0 L30 0 L20 16 L-20 16 Z" fill="{c}"/>'
+            f'<line x1="0" y1="0" x2="0" y2="-44" stroke="{INK}" stroke-width="3"/><path d="M3 -42 L3 -7 L25 -7 Z" fill="#fff" stroke="{INK}" stroke-width="1.5"/>'
+            f'<path d="M-3 -34 L-3 -7 L-19 -7 Z" fill="{c}" opacity=".35"/></g>')
+def sea():
+    b = ['<rect width="620" height="230" fill="#e6f1f5"/><rect y="118" width="620" height="112" fill="#a9cfdd"/>']
+    b += ['<path d="M0 118 C30 96 70 92 96 118 Z" fill="#bcd0a4"/><path d="M520 118 C550 90 600 88 620 100 L620 118 Z" fill="#bcd0a4"/>']
+    b += [f'<path d="M34 100 L38 36 L54 36 L58 100 Z" fill="#fff" stroke="{INK}"/><rect x="37" y="60" width="18" height="12" fill="{RED}"/><rect x="38" y="24" width="16" height="12" fill="{GOLD}" stroke="{INK}"/><path d="M34 24 L46 12 L58 24 Z" fill="{RED}"/>']
+    b += [f'<rect x="575" y="62" width="9" height="36" fill="{WOOD}"/><circle cx="579" cy="46" r="24" fill="{GREEN}"/><circle cx="562" cy="56" r="14" fill="{GREEN}"/><circle cx="597" cy="56" r="14" fill="{GREEN}"/>']
+    b += [f'<path d="M{x} {y} q8 -6 16 0 t16 0" fill="none" stroke="#fff" stroke-width="2"/>' for x, y in ((40, 212), (200, 218), (300, 134), (406, 222), (560, 208), (120, 136))]
+    return b
+
+# ---- the suitcase of Bernard in Topolia
+def suitcase(x, y, sx=1.0, sy=1.0):
+    """The open suitcase with a ring, a marble, a sheet and a string; its box is 460 wide and 250 high."""
+    B = '#7a4a2b'
+    c = [f'<path d="M190 34 C190 8 270 8 270 34" fill="none" stroke="{B}" stroke-width="9"/>',
+         f'<rect x="60" y="34" width="340" height="92" rx="10" fill="{B}"/>', '<rect x="72" y="44" width="316" height="74" rx="6" fill="#e9d9bd"/>',
+         f'<rect x="50" y="126" width="360" height="118" rx="10" fill="{B}"/>', '<rect x="64" y="134" width="332" height="96" rx="6" fill="#f4e8d0"/>']
+    c += [f'<rect x="{x}" y="118" width="26" height="20" rx="3" fill="{GOLD}"/>' for x in (112, 322)]
+    c += [f'<circle cx="112" cy="182" r="30" fill="none" stroke="{GOLD}" stroke-width="7"/>',
+          '<circle cx="190" cy="184" r="27" fill="#9cc3d8"/><circle cx="181" cy="174" r="7" fill="#fff" opacity=".8"/>',
+          f'<rect x="238" y="156" width="54" height="54" fill="#fff" stroke="{INK}" stroke-width="1.5"/>',
+          f'<path d="M314 200 C326 160 338 214 350 180 C356 166 366 170 376 164" fill="none" stroke="{RED}" stroke-width="3.5"/>',
+          f'<circle cx="314" cy="200" r="6" fill="{GOLD}"/><circle cx="376" cy="164" r="6" fill="{GOLD}"/>',
+          text(314, 221, '0', 13), text(376, 152, '1', 13)]
+    return f'<g transform="translate({x} {y}) scale({sx} {sy})">{"".join(c)}</g>'
