@@ -1,228 +1,192 @@
 ---
 title: Roads That Meet in the Sky
+form: 2
 ---
 
-::: sofar
-**The story so far.** It is Thursday, after dark. At last the cart is at the top of the north hill, with three lamps, five baskets of apples and Clara's cup. Below lies the whole of the locked garden where Euclid the cat lives now, and somebody is carrying a lamp along the hedge. Henry the astronomer does not need his two small windows before midnight, and in each of them is a brass tube for aiming. On Saturday at noon the river shuts.
+Oliver wore a saucepan on his head, because two aeroplanes were about to fall on the village. He had seen their white trails run towards each other over the chimney. Now he ran up the north hill to the observatory with the saucepan and an umbrella. Alice ran behind him with her notebook, and Professor Abel walked, for he had looked at the trails too.
+
+On the top Oliver climbed on a tree stump and waved the umbrella at the sky. "They are going to meet!" he shouted. The trails crossed. Nothing fell down, except a drop of rain that had been on the umbrella since April.
+
+![Figure 1. Oliver on the stump, and the two trails.](figs/01-en.svg)
+
+::: {.verse}
+**Oliver Warns the Sky**
+
+| He waved his umbrella, he jumped, and he cried,
+|     "Turn round, or you'll meet with a bump!"
+| A sheep on the hillside stepped quickly aside
+|     And looked at the boy on the stump.
+|
+| The first was at nine and the second at ten,
+|     The second came one minute late.
+| They drew a great cross on the evening, and then
+|     Flew on to their supper at eight.
+|
+| So when you see two lines that cross in the sky,
+|     Before you run up any tower,
+| Just ask of each line, is it low, is it high,
+|     And ask it the minute and hour.
 :::
 
-"One tube tells you which way," said Henry. "Two tubes tell you where. It's how one finds a ship." He whispered, because he always whispered near the telescope.
+Two roads that cross on the ground have a crossing. These two had crossed on the sky and had none. How does one write down a road in the sky so exactly that one can see this?
 
-Alice ran to the left window and climbed on a box. Oliver ran to the right one. Down in the dark the lamp swung along the hedge, came to its end and stopped. Then it began to blink. Short, short, long, short.
+## A place, an arrow and a clock
 
-"It's doing it again!" cried Alice. She put her tube on the lamp, turned the screw tight and grabbed the notebook. Nought, nought, one, nought.
+The observatory had a radio, and each pilot gave his place and his motion. The professor wrote down three numbers for each: kilometres to the east, kilometres to the north, and the height in kilometres. The observatory is the origin, and the time $t$ is in minutes.
 
-"I've got it too!" called Oliver from the other side. He had it already, small and yellow and right in the middle of his tube. "It's flickering like mad!"
+$$A:\ (0,0,9)+t\,(12,5,0)\qquad\qquad B:\ (9,-26,10)+t\,(5,12,0)$$
 
-"How many so far?" asked Clara.
+In each line, the first list is a **point**. It says where the aeroplane is at the time 0. The second list is a vector, the **direction**. It says what is added in each minute. After $t$ minutes the aeroplane has made this move $t$ times. If $t$ runs through all real numbers, forwards and backwards, we get every point of the line. So a line without an end needs only a point and an arrow:
 
-"I've lost count!" said Oliver. He did not mind. His screw was tight, and he had been faster than Alice.
+$$\mathbf x=\mathbf p+t\,\mathbf v,\qquad \mathbf v\neq\mathbf 0$$
 
-![Figure 1. Two windows, ten metres apart, and in each of them a light. The windows are 45 metres above the river.](figs/1-windows.svg)
+The arrow must not be $\mathbf 0$, for then the aeroplane would hang in the air for ever, and we would have one point and no line. The number $t$ is called the **parameter**. Here it is a clock.
 
-## A cross in the white
+| Time | Aeroplane A | Aeroplane B |
+|---:|---|---|
+| 0 min | $(0,0,9)$ | $(9,-26,10)$ |
+| 1 min | $(12,5,9)$ | $(14,-14,10)$ |
+| 2 min | $(24,10,9)$ | $(19,-2,10)$ |
+| 3 min | $(36,15,9)$ | $(24,10,10)$ |
+| 4 min | $(48,20,9)$ | $(29,22,10)$ |
 
-Under each tube were two brass rulers, one that lay flat and one that stood up. When the lamp had finished, Henry held the candle to the left ones and then to the right ones, and he read them out as other people read the weather.
+![Figure 2. The map from above. The numbers beside the dots are minutes.](figs/02-en.svg)
 
-"Left," he said. "One to the right, ten forwards, two down. Right. One to the right, twenty forwards, and one."
+On the map, both trails go through the place 24 to the east and 10 to the north. But A is there after 2 minutes and B after 3 minutes. So they do not come at the same time. And they are not at the same height either, for A flies at 9 kilometres and B at 10. Oliver had looked at the map of the sky, and a map has no heights. In the whole flight the two are never nearer to each other than 12 kilometres.
 
-Oliver wrote it all down, in metres, to the right first, then forwards and then up:
+![Figure 3. The same flight from the side. One trail passes above the other.](figs/03-en.svg)
 
-$$\text{left: }(1,10,-2)\qquad\text{right: }(1,20,1)$$
+These are two different questions, and one must not mix them. Do the two *lines* have a common point? For this we give each line its own clock, $t$ and $s$, and look for any two times that give the same place. East and north agree only for $t=2$ and $s=3$, and then the heights are 9 and 10. So there is no common point. Do the two *aeroplanes* meet? For this they would need a common point at the same time. That is much more to ask.
 
-The professor had put the map on the table. It showed the hill, the river and the wall, and inside the wall was a big white hole, because in thirty years nobody had been in there to draw it.
+## How two lines can lie
 
-"I start at my window," said Alice, "and I go one to the right and ten forwards. Then again. And again." She made a dot for each step. Nobody had to tell the dots to stand in line. Oliver started ten metres further to the right and went one to the right and twenty forwards. His dots were further apart.
+Two lines in space that have different directions and no common point are called **skew**. A road and a bridge over it are skew. On a flat sheet this cannot happen, because there lines with different directions always cross. There are four cases:
 
-After twenty of her steps and ten of his, the two pencils bumped into each other.
+| Two lines | Directions | Common points | Example |
+|---|---|---|---|
+| They cross | Different | One | Two streets at a corner |
+| Parallel | Multiples of each other | None | The two rails of a railway |
+| The same line | Multiples of each other | All | One road with two names |
+| Skew, only in space | Different | None | A road and the bridge above it |
 
-"There!" said Oliver. He made a big red cross in the white. It was twenty metres to the right and two hundred metres forwards, and it was the first thing that anybody had put into that garden for thirty years. They both danced round the table, and Henry walked behind them and asked them not to breathe so much.
+![Figure 4. Four ways for two lines. The fourth needs space.](figs/04-en.svg)
 
-![Figure 2. The map. Each dot is one step of a road, and the page is stretched to the side to make room. The roads cross at (20, 200).](figs/2-map.svg)
+The third row needs a warning. The line of A can also be written as $(24,10,9)+t\,(24,10,0)$. This is another starting point and an arrow twice as long, and yet it is the same line. The clock only starts at another time and runs differently. So two descriptions that look different may be one line.
 
-The professor was peeling an apple. "And how high is it?" he asked.
+## A line that is an equation
 
-"How high is what?" said Oliver.
+On the sheet with the map there was also the straight path to the observatory, $(1,3)+t\,(2,-1)$. Here $x=1+2t$ and $y=3-t$. Alice added the first number and twice the second, and the clock went away:
 
-"Your cross."
+$$x+2y=(1+2t)+2\,(3-t)=7$$
 
-"It's on a map," said Oliver. "Crosses on maps aren't high."
+So the points of this path are exactly the points with $x+2y=7$. The left side is the dot product of $\mathbf n=(1,2)$ with $(x,y)$. The dot product of two arrows is 0 if they make a right angle, and here $\mathbf n\cdot(2,-1)=2-2=0$. So a step along the path does not change $x+2y$, and it stays 7 for ever. The arrow $\mathbf n$ stands at a right angle to the path and is called a **normal** of it.
 
-"No," said the professor. "They aren't." And he went on peeling.
+![Figure 5. The path x + 2y = 7 and its normal (1, 2).](figs/05-en.svg)
 
-Do the two roads meet? Both windows are 45 metres above the river, and you know the three numbers of each step. Walk along both roads to the cross and see. Then read on.
+## A sheet with a pencil on it
 
-::: {.play #roads}
-![](figs/play-still.svg)
+Then the first real rain began, and they went in. Over the stairs of the observatory there was a sloping glass roof, as flat as a sheet of paper. It ended at the wall, but one can think it larger and larger. A flat sheet without an edge is called a **plane**.
 
-**The two roads.** Push a lamp along each road, and choose from where you look. Do they meet on the map? Do they meet from the side? On paper, you make a table for each road with the three numbers after 0, 5, 10, 15 and 20 steps. Each step of Alice adds (1, 10, −2), and each step of Oliver adds (1, 20, 1). Then look for a line that is in both tables.
+One can describe a plane with two pens. Put them on a sheet of paper from one point $\mathbf p$, in different directions $\mathbf u$ and $\mathbf v$. With $\mathbf p+s\,\mathbf u+t\,\mathbf v$ one comes to every point of the sheet. If the pens lie along one line, one comes only to the points of this line.
+
+But one pencil is enough, if it stands upright on the sheet. All arrows in the sheet make a right angle with it. This is the normal $\mathbf n$ of the plane, and a point $\mathbf x$ is in the plane exactly when the arrow from $\mathbf p$ to $\mathbf x$ is orthogonal to $\mathbf n$:
+
+$$\mathbf n\cdot(\mathbf x-\mathbf p)=0$$
+
+![Figure 6. Two ways to hold a plane: two pens in it, or one pencil upright on it.](figs/06-en.svg)
+
+The glass roof rested on the three points $(3,0,0)$, $(0,2,0)$ and $(0,0,1)$, in metres. It is the plane
+
+$$2x+3y+6z=6$$
+
+Each of the three points fits: $2\cdot3=6$, $3\cdot2=6$ and $6\cdot1=6$. The three numbers in front, $(2,3,6)$, are a normal. Two arrows in the roof are $(-3,2,0)$ and $(-3,0,1)$, and their dot products with $(2,3,6)$ are $-6+6=0$ and $-6+6=0$.
+
+In space, one such equation is always a plane and never a line. Even $x+2y=7$ is a plane in space. The height $z$ is not mentioned, so it may be anything, and a wall stands on the path. To get a line in space, we need two such equations at the same time: two planes that cut each other.
+
+## How far is it to the glass?
+
+A lamp hung above the roof at the point $(1,1,1)$. Oliver wanted to know its distance from the glass, because he still had the umbrella in his hand. He put the point into the equation. On the left he got $2+3+6=11$, and the roof has 6. So he said that the lamp was 5 metres away.
+
+Everybody could see that it was less than one metre. The equation of the roof can also be written as $4x+6y+12z=12$, and then the same sum gives 10. So the 5 cannot be the distance. It depends on the length of the normal.
+
+The shortest way from the lamp to the glass goes along the normal, for every other way is the longest side of a right triangle. So we need the shadow on the normal of the arrow from a point of the roof to the lamp. From $(3,0,0)$ this arrow is $(-2,1,1)$. The length of the shadow is its dot product with $(2,3,6)$, divided by the length of $(2,3,6)$:
+
+$$\frac{2\cdot(-2)+3\cdot1+6\cdot1}{\sqrt{2^2+3^2+6^2}}=\frac{5}{7}\approx0.71$$
+
+![Figure 7. The roof in space and from the side. The distance goes along the normal.](figs/07-en.svg)
+
+The lamp was 71 centimetres from the glass, and the 5 was right after all, if one divides it by the 7. With the doubled equation we get $10/14$, which is the same.
+
+Lines and planes work together in every picture that a computer makes of a room. A ray of light is a line, a wall is a plane, and the computer calculates the $t$ at which the ray comes to the wall. And in the control towers of airports, people and computers ask the lines of all aeroplanes the two questions of this tale, where and when.
+
+## The road so far
+
+![Figure 8. From two trails to the distance from a roof.](figs/08-en.svg)
+
+The rain drummed on the glass, and Oliver used the saucepan for a leak. Alice read to them over the noise:
+
+::: {.verse}
+**How to Hold a Line**
+
+| A place to begin and an arrow to go,
+|     And a clock that runs forward and back:
+| No more do you need, if you ever would know
+|     The whole of an endless white track.
+|
+| Two lines on a map may seem friendly and near
+|     And yet in the air never meet.
+| They are not parallel, and they cross nowhere here:
+|     They are skew, like a bridge and a street.
+|
+| A plane is a sheet. Put two pens on it, crossed,
+|     And go with them just as you please.
+| Or stand up one pencil, and nothing is lost:
+|     It shows how it tips, by degrees.
+|
+| How far is the lamp from the glass of the roof?
+|     Go straight, as the pencil would do.
+| And then, if you want an arithmetic proof,
+|     Divide by its length, and you're through.
 :::
 
-## Fifty metres of ladder
-
-Alice was the first to stop dancing. She was looking at the notebook, at the last number of each step, which nobody had used.
-
-"Mine goes down," she said. "Two metres in each step. That's twenty steps, so forty down, and I started at forty-five. I arrive five metres above the river. That's good. That's a hedge on a bit of a slope." She put her finger on the other one. "And yours goes *up*."
-
-"Only by one," said Oliver.
-
-"Ten times by one. Fifty-five." She looked at him. "Oliver, your lamp is ten metres higher than we are. It's fifty metres above mine!"
-
-"Then the gardener has a ladder," said Oliver.
-
-"Fifty metres?"
-
-"A long one," said Oliver, but he said it more quietly. Then he hit the map with his finger. "But they cross! Look at them! They're both *there*!"
-
-Alice took the two pencils off the map. She held one under the candle, and a good way above it she held the other, askew. They did not touch. She could have pulled a whole apple through between them. But on the paper lay two shadows, and the shadows made a cross.
-
-"It's your wall again," she said. "From this afternoon! The wall only showed what goes along the road. The map only shows what goes along the ground. Its light comes from straight above, and whatever goes up gets dropped. On a map nearly all roads cross. It doesn't mean that they *meet*."
-
-![Figure 3. The same two roads with the third number. Their shadows on the map cross, and between the roads there are 50 metres of air.](figs/3-space.svg)
-
-Oliver went back to the right window and looked along his tube.
-
-The light was still there. It was still flickering like mad. But the lamp in the garden had said its hundred and had gone out a quarter of an hour ago. And something else was not right. His screw was tight, nobody had touched the tube, and the light no longer sat in the middle. It had climbed out at the top.
-
-"Henry," said Oliver, "is there anybody up there with a lamp?"
-
-Henry bent down to the tube. He held his breath, out of habit.
-
-"That's Altair," he said. "It's rising. It does that every night." He thought that this needed something friendly. "It's a very good star. You've aimed quite beautifully."
-
-"How far is it?"
-
-"If you run like light? Nearly seventeen years."
-
-Oliver sat down on the box.
-
-"So the line isn't wrong," he said after a while. "It goes over the garden, and then it just doesn't stop."
-
-## The hen
-
-They got one more try, because down by the white path the lamp went on again.
-
-"Down!" cried Alice. "More! To the left of the big tree, do you see it? It isn't a star, it's *walking*!"
-
-Oliver turned his tube down, one notch, two notches, three. He found the wall. He found the hedge. He found something yellow that went up and down. "Hold still," he told it, "please hold still," and he put his hand on the screw.
-
-Then the window went grey.
-
-A cloud had come up the valley, a low, fat one that smelt of rain. It sat down on the north hill as a hen sits on an egg. There was no lamp any more, and no garden and no river. When Oliver put his arm out of the window, there was no hand at the end of it.
-
-![Figure 4. A quarter past eleven on Thursday night.](figs/5-cloud.svg)
-
-They waited until midnight, and they waited until one. Henry closed the roof and wiped the telescope with a soft cloth, although nobody had breathed on it. Then he wrote "cloud" into a large book, and it was not the only one on that page.
-
-Oliver took the eraser. He rubbed the red cross out of the white hole, and after that he rubbed out the whole blue road.
-
-"Leave mine," said Alice. "Mine's all right. The lamp was somewhere on it."
-
-"*Somewhere*," said Oliver. "It's a line. It has no end. That's as good as nothing."
-
-"It's less than everywhere," said Alice. But it was late, and it did not sound like much.
+On the way down Alice was still thinking about the pencil. If somebody gives us the two pens on the sheet, there must be a pencil that stands upright on both of them. We can see it. But how do we calculate it? The professor said that he would need a screwdriver for that, and that the table in his study had been waiting for one since Easter.
 
 ## The mathematical secret
 
-For a **line** one needs a point where it starts and an arrow for its direction. Take one step, two steps, half a step or a step backwards. Each number $t$ of steps gives a point of the line:
+> **Line** in $\mathbb R^2$ or $\mathbb R^3$: all points $\mathbf x=\mathbf p+t\,\mathbf v$, where $\mathbf v\neq\mathbf 0$ and $t$ runs through all real numbers.
+>
+> **Two lines** cross, are parallel, are the same line, or, in $\mathbb R^3$, are **skew**.
+>
+> **Plane** in $\mathbb R^3$: all points $\mathbf p+s\,\mathbf u+t\,\mathbf v$, where neither of $\mathbf u$ and $\mathbf v$ is a multiple of the other.
+>
+> **Plane with a normal:** all points $\mathbf x$ with $\mathbf n\cdot(\mathbf x-\mathbf p)=0$, where $\mathbf n\neq\mathbf 0$. Written out, this is $ax+by+cz=d$ with $\mathbf n=(a,b,c)$ and $d=\mathbf n\cdot\mathbf p$. In $\mathbb R^2$, $ax+by=d$ is a line.
+>
+> **Distance** from a point $\mathbf q$ to this plane: $\dfrac{|\mathbf n\cdot\mathbf q-d|}{\|\mathbf n\|}$.
 
-$$\mathbf{x}=\mathbf{p}+t\,\mathbf{d}$$
+The letter $\mathbf x$ stands for any point of the line or of the plane, and $\mathbf p$ for one point that we know. The double bars mean the length of an arrow. The single bars take away a minus sign, which appears if $\mathbf q$ is on the other side of the plane. Many school books bring $d$ to the left side and write $ax+by+cz+d=0$. Their $d$ has the opposite sign.
 
-| Step | Alice, $(0,0,45)+t(1,10,-2)$ | Oliver, $(10,0,45)+s(1,20,1)$ |
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| $-1$ | $(-1,-10,47)$ | $(9,-20,44)$ |
-| $0$ | $(0,0,45)$ | $(10,0,45)$ |
-| $1$ | $(1,10,43)$ | $(11,20,46)$ |
-| $10$ | $(10,100,25)$ | $(20,200,55)$ |
-| $20$ | $(20,200,5)$ | $(30,400,65)$ |
+| Line | A place, an arrow and a clock | Write a whole road in two lists |
+| Skew lines | A road and the bridge above it | Know that a crossing on a map may be none in space |
+| Plane with two arrows | Two pens on a sheet | Reach every point of the plane |
+| Normal | The pencil that stands upright | Hold a plane with one arrow and test points |
+| Distance to a plane | The straight way along the pencil | Measure from a point to a plane, and remember to divide by the length of the normal |
 
-At step 0 one stands at the window. At step $-1$ one stands somewhere behind it, for a line goes backwards too. Each road counts its own steps, and that is why there are two letters, $t$ and $s$. Two lines meet if one point is on both, and then *all* its numbers must agree. Here two of three agree.
+## Think about it
 
-On paper two different lines either meet or run side by side for ever. In space there is something more. Two lines can miss each other without running side by side. Such lines are called **skew**. A road on a bridge does it all day long with the road below.
+1. Is the point $(7,0,1)$ on the line $(1,3,1)+t\,(2,-1,0)$? And is the point $(3,3,1)$ on it?
+2. Suppose that both aeroplanes fly at 9 kilometres and nothing else changes. Do their lines cross then? Do the aeroplanes hit each other?
+3. Two planes have the normals $(1,2,2)$ and $(2,4,4)$. How do they lie?
 
-A **plane** needs a point and two arrows that do not lie along one line. With $s$ steps of one arrow and $t$ of the other you get to every place on it:
-
-$$\mathbf{x}=\mathbf{p}+s\,\mathbf{a}+t\,\mathbf{b}$$
-
-It is the recipe for the colours from 1.3, with a starting point. There is a second way, and it needs only one arrow, a flagpole $\mathbf{n}$ that stands square on the floor. An arrow lies along the floor exactly if its dot product with the pole is nought. This turns a whole floor into one short line of writing, $\mathbf{n}\cdot\mathbf{x}=c$. For the pole $(0,0,1)$ and the number 5 it says that the height is 5, and that is a flat garden.
-
-## Try it at home: the cross that isn't there
-
-You need two pencils, a sheet of paper and a lamp above it. Hold one pencil a hand's width over the paper, and the other one a hand's width over the first, askew.
-
-![Figure 5. The shadows cross. The pencils do not.](figs/4-pencils.svg)
-
-Bring the shadows together until they make a cross, but do not let the pencils touch. Now move one pencil up and down under the lamp. How long does the cross stay? Then close one eye and look down on the pencils from straight above. They cross again! Open the other eye, or move your head a little to the side. An eye is a window, and with two of them you can tell where things are.
-
-## Puzzles
-
-1. A boat starts at $(1,3)$ and moves by $(2,-1)$ each hour. Where is it after two hours, and where was it an hour before the start? For each of these places work out $x+2y$. What do you notice, and why does it have to be so?
-2. Two boats leave at the same moment and go straight on. The first starts at $(0,0)$ and moves by $(2,1)$ each minute. The second starts at $(6,1)$ and moves by $(0,1)$ each minute. Do their roads cross? Do the boats crash?
-3. Suppose that Henry had known for certain that the whole garden lies flat, 5 metres above the river. How many tubes would they have needed then?
-
-::: answers
-**1.** After two hours at $(5,1)$, and an hour before the start at $(-1,4)$. It is always 7. A step changes $x+2y$ by $2-2=0$, because the arrow $(1,2)$ stands square to the direction of the boat. **2.** The roads cross at $(6,3)$. But the second boat is there after two minutes, and the first one comes after three. For a crash the place has to agree, and the time as well. **3.** One. Alice's road is 5 metres high only once, after 20 steps, and there it goes through the ground. A line and a floor meet in one point, if the line does not run along level with the floor. But nobody in the village knows how the garden goes up and down, and so they needed the second window.
+::: {.answers}
+**Answers.** 1. The first point is, with $t=3$: $1+2\cdot3=7$, $3-3=0$, and the height stays 1. The second is not. The first entry would need $t=1$, but then the second entry is 2. 2. The lines cross at $(24,10,9)$. The aeroplanes do not hit each other, because A is there after 2 minutes and B after 3. 3. The second normal is twice the first, so both pencils point in the same direction. The planes are parallel, or they are the same plane.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Two windows ten metres apart are very close together if the lamp is two hundred metres away. If one of the tubes is off by half a degree, the cross jumps by about thirty metres. Henry's rulers are better than any that you can buy, and even he would have liked his windows further apart. The 50 metres in Figure 3 are measured straight up. The shortest way from one road to the other goes askew and is just under ten metres, and in 1.6 you will find the arrow that points along it. Altair is a real star at a real distance. Near the horizon it does look yellow, and it flickers, because we see it through a lot of air. But whether you can see it rise from a north hill in summer depends on where the hill is, and that is not in any atlas.
+**A thousand feet of air.** The people who watch over the sky do not wait until two aeroplanes are at the same point. The handbook for air traffic controllers in the United States says how much height must lie between two aeroplanes on instrument flights whose ways may cross. Up to 41,000 feet this height is as a rule 1,000 feet, which is about 300 metres. Above this height it is 2,000 feet. So one trail passes over the other, and on the map we see a cross. The two ways are then skew lines: they have different directions and no common point.
 
-## On the landing
-
-The real landing was far below in the cloud. But the observatory has a landing too, half way up the stairs, and there they sat with a candle and the rest of the apples. Clara had made up a verse against the silence.
-
-::: verse
-| Two roads went out walking, as straight as could be,
-| and met on the map, at the foot of a tree.
-| "Good evening!" said one, when it came to the spot.
-| It looked all around, and the other was not.
-| For one had gone low, and the other went by
-| a long way above, with its feet in the sky.
-:::
-
-Nobody laughed, but Oliver took another apple.
-
-Alice had two pages on her knees, last night's noughts and ones and tonight's. Both began short, short, long, short. She went along them with a finger on each. Then she went along them again, and her face grew longer.
-
-"It was the same message," she said. "I'm sure it was the same. And I've got it wrong. They're different in nine places."
-
-"Then you have ninety-one right," said Clara.
-
-"But I don't know *which*," said Alice. "It goes round the corner of the page and up the side. I can't see anything in it."
-
-"One would have to lay it out," said the professor, "on something large. I have a large table at home." He thought about the table. "It has four legs. Three and a half, to be exact."
-
-"My telescope has three," said Henry. "Three legs always find the floor. With four there is always one that has its own opinion."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Two windows very far apart**
-
-In 1838 the astronomer Friedrich Wilhelm Bessel announced how far away a star is. The star was 61 Cygni. Two windows in one house are not enough for this. Bessel used the road of the Earth round the Sun. In half a year it carries a telescope about 300 million kilometres to the other side, and then a near star seems to have moved a tiny bit. He gave the angle as 0.314 of a second of arc, and a second is a degree cut into 3,600 parts. This made about 10 light years. Today's angle is 0.292.
-
-*Source: "Friedrich Wilhelm Bessel", MacTutor.*
-:::
-
-::: card
-**Go and see · Two aeroplanes on one spot**
-
-Look up on a clear day. Sometimes two white trails cross in the sky, and on a map the two aeroplanes sit almost on the same spot. The third number keeps them apart. In the United States the rule for the controllers says how far one aeroplane must be above another when both fly by their instruments. It is 1,000 feet, about 300 metres, up to a height of 41,000 feet. Above that it is 2,000 feet. An aeroplane that is not approved for the narrow steps needs 2,000 feet from 29,000 feet upwards.
-
-*Source: Federal Aviation Administration, Order JO 7110.65, "Air Traffic Control", chapter 4, section 5.*
-:::
-
-::: links
-**Next tale:** 1.6, *The Screw That Went the Wrong Way*, where a table leg does the opposite of what it is told.
-
-**Look back:** 1.4, *The Man Who Pulled for Nothing*. The white wall there and the map here do the same thing.
-
-**A postcard from the station G4** (Manifolds): *"Dear Oliver, here every road bends, and no map is larger than one page. On a small page we draw each road as a point and an arrow. Then we turn over and start again. Edmund & Sons, Atlas Makers' Branch."*
-
-**A postcard from the station S16** (Euclidean Geometry): *"Dear Alice, on our paper two roads meet, or they run side by side, and there is no third way. Please do not send us any bridges. Edmund & Sons, Surveyors' Branch."*
-
-**In the Math3 Handbook:** A1, section 1.5, definitions `def:line` and `def:plane`, and proposition `prop:point-plane-distance` about the distance from a point to a plane.
-:::
+*Source: Federal Aviation Administration, Order JO 7110.65, Air Traffic Control, chapter 4, section 5.*
