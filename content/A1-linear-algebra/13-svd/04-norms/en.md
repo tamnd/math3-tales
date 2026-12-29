@@ -1,288 +1,167 @@
 ---
-title: The Worst Spoke
+title: Room for One Number
+form: 2
 ---
 
-::: sofar
-**The story so far.** The last gate in the hall is two flat gates that work at the same time. Three brass racks can do what it does, but Oliver broke the one in the middle, and its two bolts fell back. The other two racks are well. William the builder had one night, and he said that he would build two new ones, because then one of them would be the better one.
+At the village fair there are prizes for the longest turnip, for the loudest rooster and for the straightest furrow, and this year two farmers wanted one for the strongest machine.
+
+They stood on both sides of a trestle table and did not look at each other. The farmer had brought the machine that had eaten his umbrella. His neighbour had polished the plate of his own until one could shave in it. Between them stood Eleanor. She had once played the piano in large halls, and she could still hear a wrong note through two closed doors. Now she edited the newspaper of Red Roof Village, and on page three, under the turnip, she had left a line for the winner, with room for one number.
+
+She compared the two brass plates and began to laugh. On both of them stood a 3, a 4, and two times 0. The farmer's plate said 3 0 / 4 0, and his neighbour's said 0 3 / 4 0. They had quarrelled for a week over the same four numbers.
+
+## Two machines with the same numbers
+
+Alice let a disc go through each of them. The columns of a plate tell where the arrows $(1,0)$ and $(0,1)$ arrive. In the farmer's machine they are $(3,4)$ and $(0,0)$, so the disc becomes a stick, and the singular values are $5$ and $0$. In the neighbour's machine they are $(0,4)$ and $(3,0)$. These two are already at right angles, so they are the arms of the last cross, and the singular values are $4$ and $3$.
+
+![Figure 1. The same four numbers in different places. One machine makes a stick, the other makes an ellipse.](figs/01-en.svg)
+
+It was decided to have three judges, as is the custom with cakes. Oliver, Professor Abel and Alice each took a pencil and went to a different corner of the tent.
+
+## Three judges
+
+Oliver wanted to see things fly. He took sticks of length $1$, pushed them in at every slant he could think of, and wrote down the longest thing that came out. That was $5$ for the farmer and $4$ for the neighbour. It is the largest singular value, and he could have read it from the dial, but he would not have missed the flying. Such a number for the size of a table is called a **norm**, and this one is the **operator norm**. It is a promise. No arrow comes out more than $5$ times as long as it went in, and one who builds a shelf behind the machine knows how long it must be.
+
+Professor Abel did not touch the machines. He squared all numbers on the plate, added them, and took the root, just as one finds the length of an arrow. That was $\sqrt{9+16}=5$, and $5$ again for the other plate. This is the **Frobenius norm**. It needs no cross and no dial. But it is not the length of anything that comes out. For the lunch machine 3 0 / 4 5 it gives $\sqrt{50}\approx7.07$, and we know that no arrow of length $1$ gets longer there than $6.71$.
+
+Alice wanted to know how much was pulled altogether, in all directions, and she added the singular values. That was $5+0$ and $4+3$. This sum is the **nuclear norm**. The farmer's machine and his neighbour's have the same Frobenius norm, but in the first all the strength lies in one direction, and the sum notices this. So people look for a table with a small nuclear norm if they want one with few players.
+
+| Judge | What is measured | Farmer (5 and 0) | Neighbour (4 and 3) | The prize goes to |
+|---|---|---|---|---|
+| Oliver | the longest pull | 5 | 4 | the farmer |
+| Professor Abel | all squares on the plate, then the root | 5 | 5 | both |
+| Alice | the sum of the pulls | 5 | 7 | the neighbour |
+
+![Figure 2. Lay the two singular values at a right angle. Oliver takes the longer side, the professor the slanted side, and Alice walks along both.](figs/02-en.svg)
+
+The picture shows why the three numbers always stand in this order. The slanted side of a triangle is at least as long as each of the other two, and it is never longer than the way round. Only for the farmer, whose second side is $0$, are all three the same.
+
+Yet why should the professor's number have anything to do with singular values? He had only looked at the plate. The reason is that a turn does not change it. If you turn a whole machine, the numbers on the plate become different, but each column is an arrow, and turning keeps the length of an arrow. So the sum of all squares stays. This holds for the turn before the stretch too, because the same can be said of the rows. Take both turns away, and only the middle machine is left, with the two singular values on its plate. Hence the squares on the old plate add up to $\sigma_1^2+\sigma_2^2$.
+
+![Figure 3. The lunch machine before and after a turn. The numbers change, the lengths of the two columns stay 5, and the sum of the squares stays 50.](figs/03-en.svg)
+
+::: {.verse}
+**The Prize for Strength**
+
+| One judge admired the longest pull,
+|     One weighed the numbers, squared,
+| One counted every pull in full,
+|     And then the three compared.
+|
+| Their numbers would not all agree,
+|     Yet none of them was wrong.
+| They asked three different things, you see,
+|     And each one called it "strong".
 :::
 
-William had not slept, and he had it in writing.
+Eleanor had three verdicts and one line. "And which of them is right?" she asked. It depended on the use, said the professor. If you want to pull one cart in one direction, take the farmer's machine. If nothing may be lost, take the other one. If you want to compare two whole tables, number by number, his own judgement was the handiest. The two farmers thought this over. It was the first thing in a week that they both disliked, and they began to talk about it.
 
-Two racks stood at the foot of the stairs on Thursday at nine, each under a cloth with a sheet of paper pinned to it. He had also combed his hair, because this time he was coming along.
+## Oliver's guessing stall
 
-So they were five who rolled, and one who rode. Nobody talks much on such a way. Only at gate eighty-eight did the keeper stop. A rope with a red rag hung across the path.
+Beside the turnips Oliver had opened a stall. You put an arrow into his machine, secretly, behind a curtain. He saw only what came out. Then he went the way back, as in the affair of the umbrella, and told you what you had put in. The wrong answer cost him a gingerbread heart.
 
-"Round the outside, please," said the keeper. "That one's honest. You can go through it as often as you like. But you can't come home through it."
+His machine had the plate 10 0 / 0 0.1. Eleanor put in $(1,0)$, and out came $(10,0)$. But the finest mark on Oliver's ruler was $0.01$, and his thumb slipped by one mark, so he read $(10,0.01)$. A slip of $0.01$ beside a length of $10$ is one part in a thousand. He divided the first number by $10$ and the second by $0.1$, and announced $(1,0.1)$. Now the slip was $0.1$ beside a length of $1$. One part in a thousand had become one part in ten, and Eleanor winced as if somebody had sat down on the keys.
 
-"Why not?" asked Oliver.
+![Figure 4. On the way out the slip is hardly visible. On the way back it grows a hundred times against the arrow. The slips are drawn larger than they are.](figs/04-en.svg)
 
-The keeper laid two rods on the floor before the gate, from the same nail. One went two hands to the right, and the other went one to the right and one up. Between their tips one could have put a loaf of bread. Then the keeper pushed them through. On the far side one saw only one rod. One had to kneel down to see that it was two.
+He had made no mistake in the sums. The arrow lay along the strong arm, and the way back divided it by $10$. The slip lay along the weak arm, and there the way back divides by $0.1$, which makes everything ten times larger. Compared with the arrow, the slip grew $10/0.1=100$ times.
 
-"A visitor went through there in spring," said the keeper. "They stood quite still on the other side, and then they sneezed. It moved them by ten pages of my book, not more. Then they came back, and they stood nearly a hand and a half beside their own hat."
+This is the **condition number**, the largest singular value divided by the smallest. It is written $\kappa$, the Greek letter kappa. On the way back a relative error, which is an error compared with the length of the thing itself, can grow at most $\kappa$ times. It need not. If the arrow lies along the weak arm and the slip along the strong one, the error even gets smaller. But who can order his slips?
 
-![Figure 1. Gate eighty-eight. Two rods that lie far apart go in on the left, and on the right one has to look twice.](figs/1-eighty-eight.svg)
+| Middle machine | κ | A slip of 1 in 1,000 becomes at most | What you may think of the answer |
+|---|---|---|---|
+| 1 and 1 | 1 | 1 in 1,000 | as good as the ruler |
+| 4 and 2 | 2 | 2 in 1,000 | nearly as good |
+| 10 and 0.1 | 100 | 1 in 10 | only the first figure is worth reading |
+| 10 and 0.0001 | 100,000 | 100 times the arrow itself | nothing |
 
-## Six is more than four
+![Figure 5. The ellipses of four machines, drawn so that all long arms are equal. The thinner the ellipse, the larger κ.](figs/05-en.svg)
 
-At the last gate he unpinned his two sheets and laid them beside each other on the step.
+Whoever calculates a way back should look at $\kappa$ first. If it is $100$, you lose about two figures of your measurement, and if it is $100{,}000$, about five. A better pencil does not help against this, but a finer ruler does.
 
-"First," he said, "the wheels. I can't do two point two three six and so on. I've cut diagonals. The long one is the diagonal of three squares by six. The short one is the diagonal of one square by two. They've got no numbers after them. They *stop*."
+::: {.verse}
+**What Eleanor Heard**
 
-Oliver opened his mouth and shut it again. He had broken a wheel for this.
-
-"Second," said William. "It was one night. So they're both wrong. I've sent a rod of one hand to the right and a rod of one hand up, and I've measured by how much they come out beside the place. In pages." He had borrowed an old book of the keeper's for that. A page is a thousandth of a hand thick, and if one wants to know how wide a gap is, one can push pages in and count them.
-
-| The rod that goes in | First machine is wrong by | Second machine is wrong by |
-|---|---|---|
-| one to the right | 6 to the right, 0 up | 4 to the right, 4 up |
-| one up | 0 to the right, 6 up | 4 to the right, 4 up |
-
-"And how wrong may it be?" asked the professor.
-
-William went to the door and felt along the edge with his thumb. Beside each bolt there was a little air. Seven pages went in, and the eighth did not.
-
-"Seven," he said. "They'll both do. The second one's better. Four is less than six."
-
-"Wait," said Alice. "Four to the right *and* four up! That's not four, it's a diagonal." She worked it out. "Five point seven. It's still less than six."
-
-"I'd make one long list of it," said the professor. "Four numbers, all squared, added up, and the root of that. Then the first machine is eight and a half pages wrong, and the second is eight." He put his pencil behind his ear. "So everything speaks for the second."
-
-They lifted the second machine into the holes. *Plink.* Oliver set the outer racks, to 71.6 and to 45. And the gate began to hum, a little rough, like somebody who has a cold and is singing all the same. Behind both lines the bolts slid out, side by side. They slid, and slid, and stopped.
-
-A finger's breadth was missing.
-
-"Push," said William.
-
-"No," said Oliver. "I don't do that any more."
-
-## Which rods did you send?
-
-They sat down on the step in a row, and for a while one could hear Euclid washing.
-
-"It's four pages wrong," said William. "Seven are allowed."
-
-"What did you send through?" asked Oliver.
-
-"One to the right and one up. That's what one sends."
-
-"Two rods tell you everything about a gate," said Alice. "We've known that for ages."
-
-"They tell you everything," said Oliver slowly. "But they don't say it out *loud*. You still have to ask." He looked at the door. "On Tuesday I had the right egg with the wrong cat, and the gate noticed. It looks at each point. So it won't only look at your two rods, William. It'll look at *all* the spokes. All the way round."
-
-Now you can overtake them. The sheet of mistakes is a table like any other. Take a spoke that is one hand long and points half-way between right and up, so it is about (0.7, 0.7). By how many pages is it wrong in the first machine, and in the second? And which spoke in the second machine is the best of all?
-
-::: {.play #worst-spoke}
-![](figs/play-still.svg)
-
-**The worst spoke.** Here are four machines, each with its sheet of mistakes in pages. Turn the spoke once round. The red arrow is the mistake that this spoke makes, and the dashed circle lies seven pages from the nail. Then say if the machine fits. Two of the sheets are nearly the same, and still only one of them fits. On paper: with the rows 4 4 and 4 4, the spoke (x, y) is wrong by 4x + 4y to the right and by 4x + 4y up. Try (1, 0), (0, 1), (0.7, 0.7) and (−0.7, 0.7).
+| I played one note a hair too flat,
+|     And nobody looked round.
+| But backwards through a box like that
+|     It made a dreadful sound.
+|
+| The tune came back no louder, though,
+|     The slip came back a roar.
+| If pulls are far apart, go slow,
+|     And measure twice before.
 :::
 
-They took a rod of one hand, laid it on the left nail and turned it bit by bit. Oliver pushed, and William counted pages.
+## Small numbers do no harm
 
-With the first machine it was dull. Six. Six. Six. Each spoke was wrong by six pages, and none of them more.
+Oliver now distrusted everything small. On a shelf stood a machine with the plate 0.1 0 / 0 0.1, which made ten-centimetre soldiers into soldiers of one centimetre. Its determinant is $0.01$, and it looked as if it might flatten something at any moment. But its two pulls are equal, and so $\kappa=1$. The way back makes the soldier ten times larger and the slip ten times larger too, and between them nothing changes.
 
-With the second one it began at five point seven. A little further it was six and a half, and then seven and a half. Half-way between right and up William pushed in the eighth page, and it fitted.
+The guessing machine, on the other hand, has the determinant $10\cdot0.1=1$, which looks as healthy as can be. The determinant only says what happens to areas, and one large pull can hide a small one there. A table that divides a hundred numbers by ten has a determinant with $99$ zeros after the point before the first $1$ appears, and it is perfectly harmless.
 
-"There," said Oliver.
+![Figure 6. A small determinant with κ = 1, and a determinant of 1 with κ = 100. The second machine is the dangerous one.](figs/06-en.svg)
 
-They went on turning, and the pages came out again one after the other. Five, three, one. On the falling side, half-way between up and left, William held a single page to the gap and could not get it in.
+## One stroke of a file
 
-"This spoke isn't wrong at all," he said. In that voice he usually speaks about cheese. "It's *perfect*. I built that."
+So how far is a machine from ruin, from being one that flattens? The neighbour asked it, because his grandson had a file. If he files down the pull of $3$, he gets an ellipse with the arms $4$ and $2$, then $4$ and $1$, and after a loss of $3$ there is only a stick. For Oliver's machine a loss of $0.1$ is enough, and then his plate says 10 0 / 0 0.
 
-![Figure 2. What the mistakes of all the spokes look like, put together. The first machine makes a circle of six pages. The second one makes a stick, and its ends stand out over the seven.](figs/2-mistakes.svg)
+![Figure 7. The neighbour's machine loses its weaker pull bit by bit. The distance to the stick is 3, the smallest singular value.](figs/07-en.svg)
 
-Alice counted on her fingers. "But then the second one *is* better! It beats the first one at more than half of the spokes. And if you take all of them together, it's better too. That's what the professor's list said."
+Cleverer damage does not get there sooner. The machine pulls every arrow of length $1$ to at least $3$. A damage with an operator norm less than $3$ changes the end of each such arrow by less than $3$, so it cannot bring any of them to $0$. The smallest singular value is therefore the distance to the nearest machine that flattens, if you measure as Oliver does.
 
-"On average," said the professor.
+## The road so far
 
-"But a door doesn't take the average," said Oliver. He put his hand to his forehead, where one could still see something yellow. "Do you know the door of William's workshop? It's high at the left. You could walk through it there with a hat on. And on the right the beam has come down. On average there's plenty of room. I've been there twice, and I only ever met the beam."
+![Figure 8. Five numbers that one can ask of a machine, and the question that belongs to each.](figs/08-en.svg)
 
-William nodded. It is cut into the wood there, at the low end, and he sang it, because it has a tune.
+Eleanor left out the chess problem and printed the whole table of the judges, with the questions in front. The prize was a ham, and the two farmers cut it down the middle. As they ate, the farmer pushed his machine across to Oliver's stall. For this one the ratio is $5$ divided by $0$, and that is no number at all. Mathematicians write $\kappa=\infty$ and shake their heads.
 
-::: verse
-| It's high at the left and it's high in the middle,
-| there's room for a hat and a head.
-| It's only one place where it hangs down a little,
-| and that's what you think of in bed.
-:::
-
-![Figure 3. The door of the workshop. The dashed line is how high it is on average.](figs/3-beam.svg)
-
-## A mistake is a machine
-
-Alice was still looking at the second sheet. Four and four, over four and four.
-
-"I know you," she told it. "You're a *flat* one! It doesn't matter what one puts in, it comes out on the rising line." She took the pencil from behind the professor's ear. "The mistake is a machine too. So it's got two wheels. And in this one, everything that's wrong is on one wheel. Eight, and nought. In the other one the wheels stand at six and six."
-
-"And the large wheel is the worst spoke," said Oliver.
-
-"Always," said the professor. "That's how one says how large a machine is. One doesn't ask what it does with most of the spokes. One asks what it does with the one that gets the most. It's called the *norm*." He looked at his own sum, the root of all the squares, and drew a friendly line round it. "This here is one as well. It's quicker, and it never says too little. It said eight and a half for the first, though, and that one we would have thrown away."
-
-They lifted out the second machine and put in the first. *Plink.* The gate hummed, and this time it did not have a cold. The bolts slid. The long one stopped with a thump that one could feel in one's feet. The short one stopped with a click, and that was hardly louder than a teaspoon.
-
-They all waited for one of them to fall back again.
-
-Neither did.
-
-"Two," said Oliver very quietly.
-
-## Is it one like eighty-eight?
-
-The gate hummed. All that one had to do now was push. Oliver had already put out his hand.
-
-"Stop!" said Alice. "We'll want to come *back*. What if this is one like eighty-eight?"
-
-The professor sat down on the step and set out the wheels of gate eighty-eight. The large one stood at two and a little, and the small one at 0.005. The large one is four hundred and two times the small one.
-
-"The way through makes a spoke longer with the large wheel," said Alice. "And the way back makes it longer with the *small* one, because one turns the wheels over. So a mistake that lies on the small wheel over there is a giant when it comes home."
-
-"Up to four hundred and two times as large, compared with the spoke," said the professor. "A sneeze."
-
-"And this one?" asked Oliver.
-
-They had known these numbers since Monday, but nobody had ever divided them. Six point seven one by two point two four. William did not need to divide. He looked at his two diagonals, three by six and one by two, and laid one along the other, once and twice and three times.
-
-"Three," he said. "Dead on."
-
-"If we're one step in a hundred out over there, then at home it's three at most," said Alice. "You can live with that. One finds one's hat again."
-
-"I've always said that it's a good gate," said the keeper. "I'll write that down. *Both bolts open. Good-natured.*" The keeper opened the book at the last page, where there was one line from Wednesday and nothing else, and licked the pencil.
-
-A drop fell on the page.
-
-It fell exactly where the keeper had wanted to begin. It made a round grey spot, and the spot grew.
-
-## The drawing on the back
-
-They all looked up. This time there was no washing in the way.
-
-"It's been dripping here since Monday," said Alice. "It doesn't drip by the stairs."
-
-She turned William's second sheet over. On the way she had counted. The hall does not run straight. It goes to and fro like a ribbon in a drawer, and in four days she had learnt the turns by heart. Now she drew them, one arrow for each stretch, tip to tail. Twelve were long, and they almost cancelled each other out, and the thirteenth was short. It was more than ten thousand paces. When she laid her ruler from the first tail to the last tip, it was a hundred and forty.
-
-"A hundred and forty paces from the stairs," she said. "That's all. Straight across from Edmund's shop."
-
-"But there's nothing straight across from Edmund's shop," said Oliver. "There's only the..."
-
-He did not go on. Another drop fell.
-
-"We're under the river," said the professor.
-
-![Figure 4. The way through the hall, stretch by stretch. The red arrow is what is left of ten thousand paces.](figs/4-ribbon.svg)
-
-Nobody took a step back, but nobody was leaning on the gate any more, either.
-
-"Perhaps it's already the other side," said Alice. "It's a hundred metres to the garden wall. If my paces are long, we're there. If they're short, then behind this door there's the middle of the river."
-
-The keeper shut the book, so that no more would fall into it. Then the keeper picked up the lantern, walked past them to the gate, turned round, and sat down on the floor, back against the door, just where the two lines cross.
-
-"Nobody pushes," said the keeper.
-
-"But it's *open*!" cried Oliver. "It's taken us four days! It closes on Saturday!"
-
-"In autumn the water comes up through the floor," said the keeper. "It comes slowly, and it's as high as a hand, and it goes again. That's a visitor. I know it. If it comes through a door, that's something else. Then it goes to the four flat ones and to the leaning one and to all the others. They can't run away." The lantern burned quite steadily. "I've got a hundred and eleven of them. If somebody knows what's behind this one, I'll push with you. Not if somebody thinks so. If somebody *knows*."
-
-William put his big hand flat on the brass, high above the keeper's hood, and left it there for a while.
-
-"And?" asked the professor.
-
-"Cold," said William.
-
-That could be anything.
-
-![Figure 5. The bolts are open, and nobody pushes.](figs/5-nobody-pushes.svg)
+But the curtain was drawn, somebody had put in an arrow, and out came $(3,4)$. It might have been $(1,0)$, or $(1,3)$, or an umbrella. Oliver looked at his last gingerbread heart. What should an honest guesser say, if the smallest singular value is $0$?
 
 ## The mathematical secret
 
-How large is a machine? There are two good answers. The first one asks for the worst spoke. This is the **spectral norm**, the greatest number of times that $A$ makes anything longer:
+> Let $A$ have the singular values $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
+>
+> **Operator norm:** $\lVert A\rVert=\sigma_1$, and $\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$ for each $\mathbf x$.
+>
+> **Frobenius norm:** $\lVert A\rVert_F=\sqrt{\text{sum of the squares of all entries}}=\sqrt{\sigma_1^2+\dots+\sigma_p^2}$.
+>
+> **Nuclear norm:** $\lVert A\rVert_*=\sigma_1+\dots+\sigma_p$.
+>
+> No turn changes these numbers, and $\lVert A\rVert\le\lVert A\rVert_F\le\lVert A\rVert_*$.
+>
+> **Condition number:** if $A$ is square and $\sigma_n>0$, then $\kappa(A)=\dfrac{\sigma_1}{\sigma_n}\ge1$. If $A\mathbf x=\mathbf b$ and $A\hat{\mathbf x}=\hat{\mathbf b}$, with $\mathbf b\ne\mathbf 0$, then $\dfrac{\lVert\hat{\mathbf x}-\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\dfrac{\lVert\hat{\mathbf b}-\mathbf b\rVert}{\lVert\mathbf b\rVert}$.
+>
+> **Distance to ruin:** if $A$ is square, the nearest matrix that flattens is $\sigma_n$ away, measured in the operator norm.
 
-$$\lVert A\rVert=\max_{\mathbf x\ne\mathbf 0}\frac{\lVert A\mathbf x\rVert}{\lVert\mathbf x\rVert}=\sigma_1.$$
+The double lines are the sign for a length or a size, and the small letter behind them says which judge has measured. The hat marks what comes from a slip: $\hat{\mathbf b}$ is what was read, and $\hat{\mathbf x}$ is what one calculates from it. The letter $p$ is the smaller of the numbers of rows and columns.
 
-It is the large wheel, because the first turn and the last turn make nothing longer. The second answer takes the table as one long list of numbers and measures it with Pythagoras. This is the **Frobenius norm**:
+## Alice's notebook
 
-$$\lVert A\rVert_F=\sqrt{\sum_{i,j}a_{ij}^2}=\sqrt{\sigma_1^2+\sigma_2^2+\dots+\sigma_p^2}.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Operator norm | The longest stick that flies out | Promise how long a thing can become |
+| Frobenius norm | The slanted side of the triangle | Compare tables number by number |
+| Nuclear norm | The way along both sides | Look for tables with few players |
+| Turning | Columns that keep their length 5 | Know that a norm belongs to the machine and not to the paper |
+| Condition number | The tune stays soft, the slip roars | Know how much a relative error can grow |
+| Determinant | An area with a thin side and a long one | Not for this. It gives no warning |
+| Smallest singular value | What the file must take away | Know how far the ruin is |
 
-It is quick to work out, and it is never smaller than the first. For the last gate, $\sqrt{9+16+0+25}=\sqrt{50}\approx7.07$, and $\sigma_1^2+\sigma_2^2=45+5$ is 50 again. The large wheel is 6.71.
+## Think about it
 
-| Mistakes in pages | Largest number | Frobenius norm | Spectral norm, the worst spoke |
-|---|---|---|---|
-| $\begin{pmatrix}6&0\\0&6\end{pmatrix}$ | 6 | 8.49 | **6** |
-| $\begin{pmatrix}4&4\\4&4\end{pmatrix}$ | 4 | 8 | **8** |
+1. A machine with nine numbers has the singular values $6$, $3$ and $2$. What do the three judges write down, and what is $\kappa$?
+2. Oliver's ruler makes a relative error of $0.002$, and his machine has $\kappa=50$. How large can the relative error of his answer be? What if somebody makes all numbers on the plate ten times smaller?
+3. A machine only turns things. What do Oliver's norm and $\kappa$ say, and why is it the best machine for the guessing stall?
 
-William measured only the middle machine, and that was enough. Behind it comes a turn, and before it there is a turn. Neither of them changes one of the two norms, so the whole gate is out by as much as the middle.
-
-The way back has the wheels $1/\sigma_i$, so its norm is $1/\sigma_n$. Both together give the **condition number** of a machine that can be undone:
-
-$$\kappa(A)=\lVert A\rVert\,\lVert A^{-1}\rVert=\frac{\sigma_1}{\sigma_n},\qquad\frac{\lVert\delta\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\frac{\lVert\delta\mathbf b\rVert}{\lVert\mathbf b\rVert}.$$
-
-In words: if what came out is wrong by one part in a thousand, then the way in that one works out is wrong by at most $\kappa$ parts in a thousand. For a gate that only turns, $\kappa$ is 1, and it cannot be smaller. For the last gate it is 3, and for gate eighty-eight it is 402. If $\kappa$ is about $10^k$, then expect to lose about $k$ digits on the way back.
-
-The brass number does not tell you any of this. Gate eighty-eight has the brass number $1\cdot1.01-1\cdot1=0.01$, and that looks bad. But a gate which makes everything ten times smaller, both ways, has $0.1\cdot0.1=0.01$ as well. Its condition number is 1, and one may sneeze in it as much as one likes.
-
-## Try it at home: two rulers and a hair
-
-Lay two rulers on a sheet of paper, so that they cross at a square corner, and mark the place where their edges meet. Now move the one ruler to the side by one millimetre, without turning it. The crossing moves by one millimetre too.
-
-Then lay the rulers so that they are nearly parallel and cross very slowly. Mark the crossing, and again move the one ruler by one millimetre. This time the crossing runs. Two equations with two unknowns are two such rulers, and these two are a gate like eighty-eight.
-
-## Puzzles
-
-1. A third machine is wrong by 5 to the right for one step to the right, and also by 5 to the right for one step up. It is never wrong upwards. The door still allows seven pages. Does the machine fit?
-2. The wheels of a gate stand at 12, 4 and 3. What is its spectral norm, what is its Frobenius norm, and what is its condition number?
-3. The wheels of a gate stand at 1000 and at 0.001. You have measured what comes out, and ten digits are right. How many digits can you expect to be right when you work out what went in?
-
-::: answers
-**1.** No, but only by a hair. The spoke half-way between right and up is wrong by 5 times the root of two, and that is about 7.07. The rows of mistakes are 5 5 and 0 0, the wheels are 7.07 and 0. **2.** 12, then 13, because 144 + 16 + 9 is 169, and 12 divided by 3 is 4. **3.** About four. The condition number is a million, so one has to expect to lose six digits.
+::: {.answers}
+**Answers.** 1. Oliver writes $6$, the professor $\sqrt{36+9+4}=7$, and Alice $11$. $\kappa=6/2=3$. 2. At most $50\cdot0.002=0.1$, one part in ten. The smaller numbers change nothing, since both singular values are divided by ten and the ratio stays $50$. 3. All singular values are $1$, so the norm is $1$ and $\kappa=1$. No relative error grows on the way back.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The condition number is a worst spoke as well. It tells you how bad it can become, and not how bad it will become. For most sneezes in gate eighty-eight a visitor lands nearer to the hat than the keeper says. But one does not know before which kind of sneeze it will be.
+**A term of abuse.** Alan Turing gave the condition number its name in 1948. In a paper of that year he remarks that the words "ill-conditioned" were already in use, sometimes "merely as a term of abuse applicable to matrices or equations". Most often, he found, they had a meaning similar to the one that he then defined with a number. Before that, a person whose answers came out wrong could only scold the equations. Since then he can say how large $\kappa$ is, and scold with a figure.
 
-And not every door in the world is like this one. If one sends a whole crowd through a machine, and a single bump does not matter, then the average is the right question.
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter C, "Condition number", MacTutor, University of St Andrews.*
 
-## On the landing
+**A factor in the sky.** A satellite receiver finds its place from the distances to several satellites, and this too is a way back. Richard Langley described in 1999 how the errors of the measurement are multiplied by a factor that depends only on where the satellites stand. If they all crowd into a small part of the sky, the factor is large. He names the streets between high houses as a place where this happens. The receiver may be excellent and the answer still poor, since the slip lies along a weak arm.
 
-In the evening they sat on the jetty, all in a row, and looked at the river. It was broad and grey, and it was in no hurry. Over there was the long wall with its feet in the water. One can see it from here on any day, but only from the outside.
-
-"Somebody must have seen it from *inside*," said Alice.
-
-"Who?" said Oliver. "Nobody's ever been there."
-
-Behind them something squeaked. William came down the quay with the second machine. He had thought of throwing it into the river, he said, but it was perfect for one spoke, and one does not throw a thing like that away. He stood it before Clara's kitchen, and Clara, who had been waiting for something of this kind for years, hung up six tea towels on it.
-
-By supper they were dry, and just a little askew.
-
-"The lamplighter comes tomorrow," said the professor. "She's been working in that hall for thirty-one years."
-
-"In the dark room," said Oliver. "What can one see from there?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · A term of abuse**
-
-A system of equations is called ill-conditioned if a small mistake in it can become a large one in the answer. In 1948 Alan Turing wrote about the rounding of numbers in long calculations. He noted that the expression "is sometimes used merely as a term of abuse applicable to matrices or equations". But most often, he went on, it seemed to have a meaning like the one that he was about to define. Then he gave the insult a number. He defined measures for it and called them condition numbers. So the word was there first, and people knew the trouble long before they could say how large it was.
-
-*Source: A. M. Turing, Rounding-off Errors in Matrix Processes, 1948, page 297, quoted by J. Miller, Earliest Known Uses of Some of the Words of Mathematics, letter C.*
-:::
-
-::: card
-**At work today · Satellites that stand too close**
-
-A GPS receiver works out its place from its distances to several satellites, and each distance is a little wrong. How wrong the place becomes depends on where the satellites stand in the sky. If they are spread out well, the mistake stays small. If they stand close together, the same mistake in the distances makes a larger one in the place. The name for this is dilution of precision. It is a factor by which one multiplies, and it depends only on the directions. In a street between tall buildings it can be more than six, because one sees only a narrow piece of the sky.
-
-*Source: R. B. Langley, Dilution of Precision, GPS World, May 1999.*
-:::
-
-::: links
-**Next tale:** 13.5, *The Empty Hooks*, where an old woman has to answer forty letters from gates that forget.
-
-**Look back:** 13.2, *Three Clothes Horses*, where Oliver had the right egg and the wrong cat.
-
-**A postcard from the station C1** (The Workshop of Small Errors): *"Dear Alice, we round all our numbers here, and we do it kindly. If something goes wrong all the same, we first ask for the condition number. Mostly it was not our fault. Edmund & Sons, Rounding Branch."*
-
-**In the Math3 Handbook:** A1, section 13.4, definitions `def:spectral-norm`, `def:frobenius-norm` and `def:condition-number`, theorem `thm:norm-sigma`, equation `eq:condition-bound`.
-:::
+*Source: R. B. Langley, "Dilution of Precision", GPS World, May 1999.*

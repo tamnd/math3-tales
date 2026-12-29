@@ -1,8 +1,8 @@
 """The eight pictures of A1 13.3: an umbrella that is lost, four rooms, a band of two, area, and the way back."""
 from math import atan2, cos, degrees, hypot, pi, radians, sin
 
-from kit import cat, person
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import OUT1, OUT2, P1, P2, S1, S2, V1, V2, A, M, go
 
 GRASS = '#7da57a'

@@ -3,7 +3,7 @@ from math import cos, hypot, pi, radians, sin, sqrt
 
 from kit import cat, person
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import LAZY, OUT, SB, STEPS, UB, A, B, S, U, V, flip, go, mul, turn
+from sums import LAZY, OUT, SB, STEPS, UB, A, B, S, U, V, flip, go, mul
 
 CRUST, DOUGH, VIOLET = '#8a5a24', '#f0d9ae', '#8a63b0'
 ONE = ((1, 0), (0, 1))
