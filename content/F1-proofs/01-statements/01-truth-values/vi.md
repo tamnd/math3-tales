@@ -225,7 +225,7 @@ Nhưng chẳng ai nghe. Giáo sư đang hỏi có ai cho ông mượn đôi dép
 
 Bảy giờ tối, bác Dovenn đội mũ và đi ra ngoài sương mù. Bác không nói đi đâu.
 
-Một lát sau, ngoài kia có một giọng nói. "Được," nó nói. Không biết là gần hay xa. "Được," nó nói lần nữa, y hệt như trước. Rồi thêm một lần, "Được." Sau đó chỉ còn nghe sương nhỏ giọt từ mái nhà.
+Một lát sau, ngoài kia có một giọng nói. "Có," nó nói. Không biết là gần hay xa. "Có," nó nói lần nữa, y hệt như trước. Rồi thêm một lần, "Có." Sau đó chỉ còn nghe sương nhỏ giọt từ mái nhà.
 
 "Ai thế ạ?" Oliver hỏi.
 

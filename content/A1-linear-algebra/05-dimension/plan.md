@@ -29,7 +29,7 @@ A tooth that is filed flat is 0. A tale writes only the teeth that are not flat 
 | Thursday | 5.4 How Many Keys Does a World Need? | The railway is endless and needs one key. The field needs two. A shed that is as small as a wardrobe needs three. The count is five for the harbour side and four for the hill side. The box has eight hollows | but first the cards must go to the people |
 | Thursday night and Friday morning | 5.5 The Postman with Two Maps | Thomas carries a pie to the address (3, 1) and comes to the pond. The address was written for other streets. In the lid of the box they find a list of addresses that nobody can read | the last line has a star in place of a name |
 | Friday | 5.6 The House with Four Rooms | They want one key that does the work of two. The key machine has three handles and two files, and it can cut one shape only. The house of the machine has four rooms, and two of them were not in the plan of William. The key blank is spoilt | nine keys, eight hollows, one night |
-| Saturday | 5.7 The Silver Key | Alice hears the tune in the hill keys. Oliver finds it in the harbour keys. Thomas gives up his key, and so does Henry. The lid shuts at one minute to six. The silver key opens the small door | stairs, white stone and a hum |
+| Saturday | 5.7 The Silver Key | Alice hears the tune in the hill keys. Oliver finds it in the harbour keys. Thomas gives up his key. Henry keeps his, because nobody needs it. The lid shuts at one minute to six. The silver key opens the small door | stairs, white stone and a hum |
 
 The batons are a quarrel (5.1), a parcel (5.2), a question (5.3), a job for the postman (5.4), a line in a list (5.5), a loss (5.6) and an open door (5.7).
 

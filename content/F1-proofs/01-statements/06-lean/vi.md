@@ -16,7 +16,7 @@ Nó to bằng cái khay trà, nằm ở góc bên kia, khoét thẳng vào đá 
 
 Cậu đọc lại tờ giấy. *Là sân ga số 2, vì đèn không sáng.* "Cháu viết nhầm sân ga ạ?" cậu hỏi qua song sắt. Hai bàn tay chồng lên nhau, chờ. "Thế thì nó hỏng ở đâu ạ?"
 
-"Người thư ký chỉ nói được hay không với điều viết trên giấy," cô Vernaxa nói. Cô đứng cạnh ô cửa, tay kẹp một tờ mẫu, vì thứ Bảy nào đó cũng là việc của cô.
+"Người thư ký chỉ nói có hay không với điều viết trên giấy," cô Vernaxa nói. Cô đứng cạnh ô cửa, tay kẹp một tờ mẫu, vì thứ Bảy nào đó cũng là việc của cô.
 
 "Vậy vì sao lại là không ạ?"
 
@@ -54,7 +54,7 @@ Oliver tựa lưng vào cổng và đọc to tờ giấy của mình. Cậu đ�
 
 "*Trên giấy* cơ ạ!" Oliver kêu lên. "Làm gì có! Mình ngồi lên nó gần một tiếng đồng hồ, thế mà anh bỏ quên nó!"
 
-Cậu ngồi xuống chỗ ánh đèn rọi trên cỏ và lật một tờ hóa đơn khác. "Tối nào nó cũng nói *Được* với bác Dovenn," cậu vừa viết vừa nói. "Bác ấy có ba dòng, và cứ dòng này bước sang dòng kia. Còn anh thì nhảy. Cái lỗ hổng ở giữa to bằng cả đường tàu."
+Cậu ngồi xuống chỗ ánh đèn rọi trên cỏ và lật một tờ hóa đơn khác. "Tối nào nó cũng nói *Có* với bác Dovenn," cậu vừa viết vừa nói. "Bác ấy có ba dòng, và cứ dòng này bước sang dòng kia. Còn anh thì nhảy. Cái lỗ hổng ở giữa to bằng cả đường tàu."
 
 "Cạnh mỗi dòng anh ghi rõ từ đâu mà ra," Alice nói. "Không thì chỉ là ba cú nhảy thay cho một."
 
@@ -72,9 +72,9 @@ Nãy giờ bác Dovenn vẫn ngồi trên chiếc ghế đẩu cạnh ô cửa, 
 
 Một ngón tay lần theo dòng thứ nhất và dừng lại ở cuối dòng.
 
-"Được," ô cửa nói.
+"Có," ô cửa nói.
 
-Ngón tay sang dòng thứ hai, trở lại dòng thứ nhất, lên tấm danh sách ghi mọi tấm biển treo dưới chao đèn, rồi lại quay xuống. "Được." Nó sang dòng thứ ba, trở lại dòng thứ hai. "Được."
+Ngón tay sang dòng thứ hai, trở lại dòng thứ nhất, lên tấm danh sách ghi mọi tấm biển treo dưới chao đèn, rồi lại quay xuống. "Có." Nó sang dòng thứ ba, trở lại dòng thứ hai. "Có."
 
 Vẫn là giọng nói lúc bảy giờ mỗi tối, và nó chẳng thân mật hơn chút nào. Một bàn tay với lấy con dấu và giơ lên.
 
@@ -88,13 +88,13 @@ Hai bàn tay không nhúc nhích. Cô quay lại. "Cô Vernaxa ơi. Trong ấy c
 
 "Chưa," cô Vernaxa nói.
 
-"Thế mà nó nói *Được* với dòng 1!"
+"Thế mà nó nói *Có* với dòng 1!"
 
 "Cạnh dòng 1 có ghi: *Chúng cháu đã nhìn thấy,*" cô Vernaxa nói. "Nên nó tin lời các cháu."
 
 "Thì mình *đã* nhìn thấy mà," Oliver nói.
 
-"Lúc chín giờ," Alice nói. "Bây giờ là mười rưỡi. Nhỡ từ lúc ấy đến giờ có hòn đá rơi vào ghi thì sao? Thế thì đèn đang sáng, còn mình có ba tiếng *Được* và một con dấu, rồi đứng ở sân số 2 mà nhìn đèn tàu chạy qua chỗ khác." Tay cô đã cầm sẵn chiếc đèn lồng vàng. "Phải có ai trông cái dòng 1. Nó thì không trông rồi!"
+"Lúc chín giờ," Alice nói. "Bây giờ là mười rưỡi. Nhỡ từ lúc ấy đến giờ có hòn đá rơi vào ghi thì sao? Thế thì đèn đang sáng, còn mình có ba tiếng *Có* và một con dấu, rồi đứng ở sân số 2 mà nhìn đèn tàu chạy qua chỗ khác." Tay cô đã cầm sẵn chiếc đèn lồng vàng. "Phải có ai trông cái dòng 1. Nó thì không trông rồi!"
 
 Cô chạy đi. Người ta thấy chiếc đèn lồng nhảy nhót dọc đường ray, dừng lại, rồi nhích lên cao một chút. Trước hết cô soi vào ghi. Không có hòn đá nào. Rồi cô giơ đèn lên cao hết cỡ. Mặt kính của ngọn đèn đỏ còn nguyên, và sau mặt kính là một màu đen.
 
@@ -106,12 +106,12 @@ Cô chạy một mạch về, và một lúc lâu chỉ gật đầu được th
 
 "Nó cứ lơ lửng suốt từ nãy," Oliver nói. "Anh nhìn nó mà. Nó còn chẳng run nữa."
 
-![Hình 2. Mười rưỡi. Ba dòng chữ, ba tiếng Được, một con dấu đang chờ, và một người chạy ra tận nơi mà nhìn.](figs/2-lamp.svg)
+![Hình 2. Mười rưỡi. Ba dòng chữ, ba tiếng Có, một con dấu đang chờ, và một người chạy ra tận nơi mà nhìn.](figs/2-lamp.svg)
 
 ::: {.play #clerk-steps}
 ![](figs/play-still.svg)
 
-**Một tờ giấy cho người thư ký.** Trên cùng là những dòng cho sẵn. Hãy nộp thêm từng dòng một, cho đến khi tới được dòng cần đến. Người thư ký nói *Được* nếu có hai dòng nào đó trên giấy đủ để suy ra dòng mới, nếu không thì nói *Không*, và không cho biết vì sao. Trong bốn tờ giấy có một tờ không ai viết nổi. Tờ nào? Chơi trên giấy thì viết mỗi dòng lên một dải giấy. Một người đặt dải tiếp theo xuống, người kia làm thư ký, che hết các dải khác và tìm xem có hai dải nào đủ không.
+**Một tờ giấy cho người thư ký.** Trên cùng là những dòng cho sẵn. Hãy nộp thêm từng dòng một, cho đến khi tới được dòng cần đến. Người thư ký nói *Có* nếu có hai dòng nào đó trên giấy đủ để suy ra dòng mới, nếu không thì nói *Không*, và không cho biết vì sao. Trong bốn tờ giấy có một tờ không ai viết nổi. Tờ nào? Chơi trên giấy thì viết mỗi dòng lên một dải giấy. Một người đặt dải tiếp theo xuống, người kia làm thư ký, che hết các dải khác và tìm xem có hai dải nào đủ không.
 :::
 
 ## Dòng thứ nhất
@@ -160,7 +160,7 @@ Bác Dovenn ngồi xuống. Chiếc ghế đẩu ở chếch sang bên trái m�
 
 "Thế sao cô ấy không bao giờ viết thư ạ?" Alice hỏi.
 
-"Vì cô ấy tưởng bác ấy giận. *Bác ấy* cũng có viết đâu." Cô Vernaxa nghĩ xem câu hỏi đã hết chưa. "Cô ấy cũng có một tờ giấy. *Nếu anh ấy không giận thì anh ấy đã viết thư.* Nó có ba dòng. Trên ấy cũng có một ô cửa nhỏ, và dòng nào nó cũng nói *Được*."
+"Vì cô ấy tưởng bác ấy giận. *Bác ấy* cũng có viết đâu." Cô Vernaxa nghĩ xem câu hỏi đã hết chưa. "Cô ấy cũng có một tờ giấy. *Nếu anh ấy không giận thì anh ấy đã viết thư.* Nó có ba dòng. Trên ấy cũng có một ô cửa nhỏ, và dòng nào nó cũng nói *Có*."
 
 Giáo sư đã tháo kính ra lau, và ông lau rất lâu.
 
@@ -168,7 +168,7 @@ Giáo sư đã tháo kính ra lau, và ông lau rất lâu.
 
 "Bây giờ nó vẫn đứng vững ạ," Oliver nói và đỡ bác dậy. "Chính thế mới khổ."
 
-![Hình 3. Hai tờ giấy ba dòng, và hai ô cửa đều nói Được. Ở giữa là hai mươi sáu năm mà không ai hỏi.](figs/3-sisters.svg)
+![Hình 3. Hai tờ giấy ba dòng, và hai ô cửa đều nói Có. Ở giữa là hai mươi sáu năm mà không ai hỏi.](figs/3-sisters.svg)
 
 Ở vương quốc này không ai được xóa đi thứ gì, nhưng viết thêm thì được. Bác Dovenn lật tờ giấy lại. Mặt sau vẫn còn trắng tinh. Bác đứng viết, kê giấy vào cánh cổng, và bây giờ mới rõ vì sao cổ tay áo của bác dính mực.
 
@@ -236,7 +236,7 @@ Một **chứng minh** là một danh sách các câu. Mỗi câu được đứ
 | 4 | $\neg S\Rightarrow T$ | cho sẵn, tấm bảng ở giữa, đổi thành câu "nếu" |
 | 5 | $T$ | từ 3 và 4, modus ponens |
 
-Người thư ký nói "Không" nghĩa là: dòng này không suy ra được từ những gì ở trên. Như thế không có nghĩa là dòng ấy sai. Lúc mười giờ thì sân ga số 2 cũng đã là sân đúng. Và "Được" không có nghĩa là dòng ấy đúng. Nó nghĩa là: ai nhận những dòng cho sẵn thì phải nhận luôn dòng này.
+Người thư ký nói "Không" nghĩa là: dòng này không suy ra được từ những gì ở trên. Như thế không có nghĩa là dòng ấy sai. Lúc mười giờ thì sân ga số 2 cũng đã là sân đúng. Và "Có" không có nghĩa là dòng ấy đúng. Nó nghĩa là: ai nhận những dòng cho sẵn thì phải nhận luôn dòng này.
 
 Có một chương trình làm đúng công việc của người thư ký. Tên nó là **Lean**. Từ đây đến phần câu đố, chỗ nào trông lạ mắt quá thì bạn cứ bỏ qua. Tàu vẫn chạy như thường. Đây là tờ giấy của Oliver trong Lean:
 
@@ -249,7 +249,7 @@ theorem night_train
   board (fun s => dark (sign s))
 ```
 
-Sau chữ `theorem` là một cái tên. `Prop` là chữ của Lean cho một điều đúng hoặc sai. Mỗi cặp ngoặc sau đó là một dòng cho sẵn, cũng có tên, để lát nữa còn gọi đến. Sau dấu hai chấm cuối cùng là điều cần đến, `Two`, và sau `:=` là chứng minh. Hãy đọc nó như Oliver đi giữa hai thanh ray. Giả sử có ai đem tới một `s`, tức là một lý do rằng ghi bị kẹt. Thế thì `sign s` là một lý do rằng đèn sáng. Nhưng `dark` bảo đèn không sáng. Vậy không ai đem tới được một `s` nào, và đó chính là điều `board` muốn nghe. Lean đọc xong và không nói gì cả. Đó là tiếng "Được" của nó.
+Sau chữ `theorem` là một cái tên. `Prop` là chữ của Lean cho một điều đúng hoặc sai. Mỗi cặp ngoặc sau đó là một dòng cho sẵn, cũng có tên, để lát nữa còn gọi đến. Sau dấu hai chấm cuối cùng là điều cần đến, `Two`, và sau `:=` là chứng minh. Hãy đọc nó như Oliver đi giữa hai thanh ray. Giả sử có ai đem tới một `s`, tức là một lý do rằng ghi bị kẹt. Thế thì `sign s` là một lý do rằng đèn sáng. Nhưng `dark` bảo đèn không sáng. Vậy không ai đem tới được một `s` nào, và đó chính là điều `board` muốn nghe. Lean đọc xong và không nói gì cả. Đó là tiếng "Có" của nó.
 
 Còn đây là làn khói của Oliver buổi chiều hôm ấy:
 
@@ -265,7 +265,7 @@ Lần này Lean lên tiếng. *Application type mismatch*, nó bảo, nghĩa là
 
 ## Thử tại nhà: làm người thư ký
 
-Cần hai người và một điều cả nhà đều biết, chẳng hạn: *Hôm nay không ai phải đi học.* Một người viết ra vì sao. Người kia làm thư ký. Người thư ký chưa bao giờ đặt chân vào nhà này, chưa từng thấy tờ lịch nào, và chỉ được nói *được* hoặc *không*, mỗi lần một dòng. Bạn viết *vì hôm nay là thứ Bảy* thì nghe *không* ngay. Thứ Bảy thì dính gì đến trường học?
+Cần hai người và một điều cả nhà đều biết, chẳng hạn: *Hôm nay không ai phải đi học.* Một người viết ra vì sao. Người kia làm thư ký. Người thư ký chưa bao giờ đặt chân vào nhà này, chưa từng thấy tờ lịch nào, và chỉ được nói *có* hoặc *không*, mỗi lần một dòng. Bạn viết *vì hôm nay là thứ Bảy* thì nghe *không* ngay. Thứ Bảy thì dính gì đến trường học?
 
 Hãy đếm xem bao nhiêu tiếng *không* thì tờ giấy mới lọt. Rồi đổi vai. Cuối cùng, khoanh tròn những dòng mà người thư ký buộc phải tin lời bạn. Đó là những dòng phải có ai ra tận nơi mà nhìn.
 
@@ -277,7 +277,7 @@ Hãy đếm xem bao nhiêu tiếng *không* thì tờ giấy mới lọt. Rồi 
 4. Dành cho bạn nào không bỏ qua Lean. Chữ `rfl` nghĩa là: tính cả hai vế ra, xem có bằng nhau không. Lean nói gì với `example : 3 + 4 = 7 := rfl`, và nói gì với `example : 3 + 4 = 8 := rfl`?
 
 ::: answers
-**1.** Được, được, không. Hai dòng đầu là cho sẵn. Dòng thứ ba đi ngược một câu "nếu". Có phải Chủ nhật hay không thì không biết được. Tiếng "Không" nói về bước đi chứ không nói về ngày, và ngay cả vào một ngày Chủ nhật, tờ giấy này vẫn bị "Không". **2.** *Vậy bác Dovenn chưa đứng dậy.* Dòng này suy ra từ câu thứ hai và mấy cây bút chì. Từ nó và câu thứ nhất mới suy ra ấm nước chưa reo. Người thư ký trong trò chơi mỗi lần chỉ nhìn hai dòng, mà cú nhảy kia cần tới ba. **3.** Một bước đi mang sự thật từ những dòng trên xuống dòng dưới. Nếu ở trên có một dòng sai thì chẳng có gì mà mang. Trên cả hai tờ, dòng sai là dòng thứ nhất: *thì em ấy đã viết thư*, *thì anh ấy đã viết thư*. Chẳng ai viết cả. **4.** Với dòng đầu nó không nói gì, tức là được. Với dòng sau nó báo lỗi, vì một vế ra 7 còn vế kia là 8. Ở đây không phải chỉ có bước đi là hỏng. Đổi sang chứng minh nào khác cũng không cứu được.
+**1.** Có, có, không. Hai dòng đầu là cho sẵn. Dòng thứ ba đi ngược một câu "nếu". Có phải Chủ nhật hay không thì không biết được. Tiếng "Không" nói về bước đi chứ không nói về ngày, và ngay cả vào một ngày Chủ nhật, tờ giấy này vẫn bị "Không". **2.** *Vậy bác Dovenn chưa đứng dậy.* Dòng này suy ra từ câu thứ hai và mấy cây bút chì. Từ nó và câu thứ nhất mới suy ra ấm nước chưa reo. Người thư ký trong trò chơi mỗi lần chỉ nhìn hai dòng, mà cú nhảy kia cần tới ba. **3.** Một bước đi mang sự thật từ những dòng trên xuống dòng dưới. Nếu ở trên có một dòng sai thì chẳng có gì mà mang. Trên cả hai tờ, dòng sai là dòng thứ nhất: *thì em ấy đã viết thư*, *thì anh ấy đã viết thư*. Chẳng ai viết cả. **4.** Với dòng đầu nó không nói gì, tức là có. Với dòng sau nó báo lỗi, vì một vế ra 7 còn vế kia là 8. Ở đây không phải chỉ có bước đi là hỏng. Đổi sang chứng minh nào khác cũng không cứu được.
 :::
 
 ## Chỗ câu chuyện nói chưa thật
