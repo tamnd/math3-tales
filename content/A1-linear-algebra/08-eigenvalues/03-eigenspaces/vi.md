@@ -1,226 +1,183 @@
 ---
-title: Một gia đình những mũi tên bất biến
+title: Một gia đình những mũi tên
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ ba, một cành cây rơi xuống làm cong bàn vẽ mẫu của bà Nell, thợ may buồm. Từ đó nét nào bà vẽ cũng bị lệch, trừ những nét nằm trên hai con đường. Nét trên con đường thứ nhất dài ra gấp năm, nét trên con đường thứ hai dài ra gấp đôi. Oliver đã tìm được con đường thứ nhất. Còn con đường thứ hai thì hai đứa trẻ mới chỉ biết con số của nó. Tám giờ sáng thứ tư, bà Nell cắt vải.
+Hôm điều tra dân số, Oliver được phát một tấm bìa kẹp giấy và được giao đếm người trong nhà số Ba. Nghe thì đó là ngôi nhà dễ nhất phố. Năm ấy hội đồng thị trấn muốn biết mọi điều về mọi người, kể cả những mũi tên sống trong xưởng của giáo sư Abel.
+
+Ở xưởng, phố của những con số là một dãy hành lang dài, mỗi số một cánh cửa, mỗi cửa một bác gác cổng. Cuối hành lang đặt một cỗ máy. Mũi tên nào đi qua máy mà dài gấp $\lambda$ lần và không rời đường thẳng của mình thì được ở sau cánh cửa $\lambda$. Mũi tên như vậy gọi là vector riêng, còn $\lambda$ là trị riêng của nó. Cỗ máy hôm ấy là:
+
+$$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$$
+
+Oliver gõ cửa nhà số Ba và ghi tên $(1;1)$. Cậu quen mũi tên này rồi, vì cỗ máy đưa nó đến $(3;3)$. Theo sau là $(2;2)$. Rồi đến $(-6;-6)$ đang trồng cây chuối, và một cô bé tí xưng là $(\tfrac12;\tfrac12)$, hỏi xong chưa để cô còn đi ngủ lại. Đến bữa tối, trong danh sách đã có ba trăm mười hai cái tên, mà trên cầu thang vẫn huỳnh huỵch như thể cả nhà bây giờ mới bắt đầu xuống.
+
+![Hình 1. Ba cánh cửa trong hành lang. Sau cửa số 3 và cửa số 1 là cả một đám đông. Sau cửa số 2 chỉ có tấm thảm chùi chân.](figs/01-vi.svg)
+
+::: {.verse}
+**Đếm người ở nhà số Ba**
+
+| Gõ cửa nhà số Ba,
+| Hỏi: "Trong này mấy đứa?"
+| Có tiếng thưa vọng ra:
+| "Đông lắm, còn đông nữa!
+|
+| Có Một-Một, Hai-Hai,
+| Nửa-Nửa, rồi Mười-Mười.
+| Ông Trừ-Sáu trên gác
+| Lộn đầu xuống mà cười."
+|
+| Tôi ghi cạn lọ mực,
+| Kín sổ, lấn sang tay.
+| Tiếng kia cười: "Đếm phố!
+| Chỉ một phố, là đây."
 :::
 
-Tám giờ kém mười, bà Nell đã đứng bên bàn, kéo mở sẵn trong tay.
+Làm sao đếm được một gia đình không bao giờ hết người? Và tiếng nói sau cánh cửa có đúng không, khi bảo rằng chỉ cần đếm một?
 
-"Con số," bà nói, "không phải là đường may."
+## Ai được ở sau cánh cửa
 
-Alice đặt cuộn chỉ có ghi quy tắc hôm qua lên bàn. "Hôm qua chúng cháu bớt chỗ dài ra đi để hỏi xem *có* nét nào biến mất không," cô nói. "Hôm nay chúng cháu bớt đi để hỏi *nét nào* biến mất."
+Bác gác cổng không nhớ mặt ai cả. Bác chỉ có một quy định. Mũi tên $\mathbf v$ được vào cửa $\lambda$ nếu $A\mathbf v=\lambda\mathbf v$, tức là $(A-\lambda I)\mathbf v=\mathbf 0$. Ở đây $I$ là ma trận không thay đổi gì, nên $A-\lambda I$ là ma trận $A$ sau khi mỗi số trên đường chéo bị trừ đi $\lambda$. Vậy muốn biết ai ở sau cửa thì không cần gõ. Chỉ cần giải một hệ phương trình.
 
-Cô bớt hai khỏi cái bàn:
+| Cửa $\lambda$ | Hệ $(A-\lambda I)\mathbf v=\mathbf 0$ | Ai ở đó |
+|---:|---|---|
+| 3 | $-x+y=0$ và $x-y=0$ | Mọi mũi tên có $y=x$ |
+| 1 | $x+y=0$ và $x+y=0$ | Mọi mũi tên có $y=-x$ |
+| 2 | $y=0$ và $x=0$ | Chỉ có vector không |
 
-$$\begin{pmatrix}4-2&1\\2&3-2\end{pmatrix}=\begin{pmatrix}2&1\\2&1\end{pmatrix}$$
+Dòng thứ ba cho thấy điều gì xảy ra khi ta nhầm số. Sau cửa số Hai không có ai ngoài vector không, mà vector không thì bác gác cổng nào cũng cho qua, nên chẳng chứng tỏ được gì. Nếu giải ra chỉ có vector không thì $\lambda$ không phải là trị riêng.
 
-"Một nét đi $x$ bước về hướng đông và $y$ bước về hướng bắc thì ra khỏi đây thành $2x+y$ và $2x+y$. Cùng một câu hỏi, hỏi hai lần. Nét ấy biến mất khi $2x+y=0$. Vậy cứ sang đông một bước thì phải xuống hai bước."
+Tất cả các nghiệm gộp lại gọi là **không gian riêng** ứng với $\lambda$, ký hiệu $E_\lambda$. Vector không được tính vào đây, dù nó không phải là vector riêng. Nó giống tấm thảm chùi chân trước cửa. Chẳng ai gọi tấm thảm là người trong nhà, nhưng thiếu nó thì nhà chưa ra nhà, và ta sẽ thấy ngay vì sao.
 
-Oliver vẽ nét $(1,-2)$ lên giấy. Dưới sàn, viên phấn vạch ra nét $(2,-4)$, dài gấp đôi, không lệch lấy một sợi tóc.
+## Vì sao cả nhà không tản mác
 
-Cậu dò trong cuốn sổ dài của mình. "Nó ở 63,43 độ," cậu nói. "Nằm giữa hai cái chấm của anh. Anh cầm phấn đi ngang qua nó mà không biết."
+Oliver cứ sợ các mũi tên ở rải rác khắp các xó xỉnh. Đại số thì gọn gàng hơn thế. Lấy hai mũi tên $\mathbf u$ và $\mathbf v$ trong cùng một nhà rồi cộng lại:
 
-Bà Nell cắt. Bà không nói cảm ơn, nhưng bà cắt rất thẳng.
+$$A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v=\lambda\mathbf u+\lambda\mathbf v=\lambda(\mathbf u+\mathbf v)$$
 
-![Hình 1. Hai đường may. Bên trái là cánh buồm bà Nell vẽ, bên phải là cánh buồm cái bàn làm ra, vẽ cùng một tỉ lệ. Một đường may dài ra gấp năm, đường kia dài ra gấp đôi. Không đường nào bị lệch.](figs/1-seams.svg)
+Tổng của chúng cũng ở nhà ấy. Nhân một mũi tên với số nào thì kết quả cũng ở nhà ấy, kể cả nhân với $0$ để được vector không nằm trên tấm thảm. Một tập hợp mũi tên có tính chất này là một **không gian**: một đường thẳng qua gốc tọa độ, một mặt phẳng qua gốc tọa độ, hoặc một thứ cùng loại mà lớn hơn. Không bao giờ có chuyện chỉ được nửa đường thẳng, hay được hai đường thẳng mà thiếu phần nằm giữa chúng.
 
-Sau lưng bà có một chiếc tủ nhiều ngăn kéo nhỏ để đựng mẫu. Alice viết số *5* lên một ngăn, số *2* lên một ngăn khác, rồi bỏ vào mỗi ngăn một dải giấy có vẽ một đường thẳng.
+Nhờ vậy mới đếm được. Không ai đếm nổi số mũi tên, nhưng ta đếm được cần mấy hướng độc lập để đi tới tất cả bọn họ. Con số ấy là **số chiều**. Ở nhà số Ba, một hướng là đủ, vì mũi tên nào trong nhà cũng là một bội của $(1;1)$. Tiếng nói sau cánh cửa đã đúng. Oliver gạch ba trăm mười hai cái tên và ghi vào đó số "1".
 
-"Một con số, một ngăn kéo, một con đường," cô nói. Câu ấy gọn gàng đến mức cô nói lại lần nữa.
+## Ngôi nhà rộng bằng cả một mặt phẳng
 
-## Ba sợi dây và một cái trục
+Cậu đã định ghi sẵn số "1" cho mọi cửa, đỡ được khối công đi lại. Nhưng ngay cạnh hành lang là nhà bếp, và trong bếp có cỗ máy nhào bột. Bỏ cục bột nào vào, nó cũng kéo bột rộng gấp đôi theo mọi hướng trên mặt sàn và cao gấp năm, thành ra bánh bao nhỏ đi vào mà tháp bánh đi ra:
 
-"Tốt," bà Nell nói. "Giờ đến cái to."
+$$B=\begin{pmatrix}2&0&0\\0&2&0\\0&0&5\end{pmatrix}$$
 
-Cái to là cánh buồm xuất phát. Chủ nhật này nó sẽ được treo trên cao ở đầu bến tàu, và khi nó rơi xuống thì cuộc đua bắt đầu. Nó rộng hơn cả ngôi nhà của giáo sư. Ba sợi dây giữ ba góc của nó, và cả ba cùng vắt qua một cái trục gỗ dưới mái. Một cái chốt sắt giữ cho trục đứng yên để dây trượt trên nó. Ít ra là đến tối chủ nhật vẫn thế. Cành cây đã đánh văng cái chốt.
+Hai số đầu của mũi tên chạy trên mặt sàn, số thứ ba đi lên cao.
 
-"Kéo đi," bà Nell nói. Bà đưa sợi thứ nhất cho Alice, sợi thứ hai cho Oliver, và giữ sợi thứ ba.
+![Hình 2. Khối bột trước và sau khi qua máy. Trên mặt sàn, mũi tên nào cũng dài gấp đôi và không mũi tên nào bị lệch.](figs/02-vi.svg)
 
-Alice kéo một bước. Cái trục giật mình quay, cuốn theo cả ba sợi. Góc buồm của cô lên hai bước. Hai góc kia, chẳng ai đụng tới, cũng lên mỗi góc một bước.
+Hãy đặt một thanh quế xuống đáy khối bột, quay về hướng nào tùy ý. Nó dài ra gấp đôi mà vẫn chỉ hướng ấy. Vậy ngôi nhà của số $2$ chứa *tất cả* mũi tên trên mặt sàn. Giải phương trình cũng ra như thế: $(B-2I)\mathbf v=\mathbf 0$ chỉ còn đúng một phương trình $3z=0$, còn $x$ và $y$ thì tự do. Không gian riêng này là một mặt phẳng, số chiều là $2$. Cây nến dựng đứng thì dài gấp $5$. Nó ở sau cửa số $5$, trên một đường thẳng.
 
-![Hình 2. Cánh buồm xuất phát và ba sợi dây. Cái trục đã mất chốt, nên sợi nào cũng kéo theo những sợi khác.](figs/2-drum.svg)
+Số chiều là phần còn lại sau khi các phương trình đã làm xong việc: lấy số ẩn trừ đi số phương trình thật sự nói thêm được điều mới.
 
-"Nó cộng tất cả những gì mọi người kéo," Alice nói sau khi thử thêm vài lần, "rồi đem cả tổng ấy cho thêm vào từng người." Nếu thả dây ra một bước thì tính là trừ một. Cô viết ra cho ba lực kéo $x$, $y$ và $z$:
+Alice liền cắm một cọng rơm xiên xiên vào khối bột. Cọng rơm là $(1;0;1)$, một bước trên sàn và một bước lên cao. Lúc ra, nó thành $(2;0;5)$, dốc hơn hẳn. Phần nằm ngang của nó thuộc nhà số $2$, phần đi lên thuộc nhà số $5$, mà hai phần ấy không được kéo như nhau.
 
-$$\begin{pmatrix}x\\y\\z\end{pmatrix}\longmapsto\begin{pmatrix}x+s\\y+s\\z+s\end{pmatrix},\quad s=x+y+z,\qquad B=\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix}$$
+![Hình 3. Bên trái, cộng hai mũi tên cùng nhà, tổng vẫn ở trong nhà. Bên phải, hai mũi tên thuộc hai nhà khác nhau, và tổng bị lệch hướng.](figs/03-vi.svg)
 
-"Bà không bảo các cháu sửa," bà Nell nói. "Bà hỏi kéo thế nào thì nó không phá. Tay đi sao thì góc buồm phải đi vậy. Tất cả cùng gấp bốn, hay tất cả cùng một nửa, bà không ngại, bà biết đếm. Nhưng phải đúng tỉ lệ. Không thì nó treo trên kia như cái áo ướt, trước mặt cả thị trấn."
+Ngoài hành lang cũng vậy. Lấy $(1;1)$ ở nhà số Ba và $(1;-1)$ ở nhà số Một. Tổng của chúng là $(2;0)$ đi đến $(4;2)$, thế là đã lệch. **Trong cùng một nhà thì cộng thoải mái. Cộng người của hai nhà thì tổng chẳng thuộc nhà nào.**
 
-"Một con đường không quay," Oliver nói. "Chỉ khác là có ba con số."
+| Cỗ máy | Nhà số | Ai ở đó | Số chiều |
+|---|---:|---|---:|
+| Máy $A$ ngoài hành lang | 3 | Đường thẳng chứa (1; 1) | 1 |
+| | 1 | Đường thẳng chứa (1; −1) | 1 |
+| Máy nhào bột $B$ | 2 | Cả mặt sàn | 2 |
+| | 5 | Đường thẳng đứng | 1 |
+| Mọi thứ dài gấp 3 | 3 | Mọi mũi tên trên đời | tất cả |
 
-Việc này thì Alice đã biết làm. Cứ hỏi cỗ máy xem nó có những con số nào. Nếu cả ba cùng kéo một bước, góc nào cũng lên bốn bước: đó là số bốn. Rồi cô bớt một trên đường dốc của cái bảng. Còn lại chín số một, ba hàng hỏi cùng một câu, thế thì chắc chắn là dẹp. Vậy số kia là một. Còn con đường của nó? Cô kéo một bước, Oliver thả một bước. Góc của cô lên một, góc của cậu xuống một, góc của bà Nell đứng nguyên. Cái trục không nhúc nhích.
+## Một mặt phẳng không phải mặt sàn
 
-$$B\begin{pmatrix}1\\1\\1\end{pmatrix}=\begin{pmatrix}4\\4\\4\end{pmatrix}\qquad B\begin{pmatrix}1\\-1\\0\end{pmatrix}=\begin{pmatrix}1\\-1\\0\end{pmatrix}$$
+Những gia đình đông không phải lúc nào cũng dễ thấy như thế. Đây là một trò chơi với ba chiếc túi. Trong túi có $x$, $y$ và $z$ đồng xu, túi nào mắc nợ thì tính là số âm. Mỗi lượt, túi nào cũng giữ nguyên số xu của mình và được tặng thêm đúng bằng số xu của cả ba túi cộng lại:
 
-Cô viết *4* và *1* lên hai ngăn nữa, bỏ vào mỗi ngăn một dải giấy. Còn chưa đến mười giờ.
+$$C=\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix},\qquad C\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}x\\y\\z\end{pmatrix}+(x+y+z)\begin{pmatrix}1\\1\\1\end{pmatrix}$$
 
-## Thiếu mất một
+Nếu ba số xu cộng lại bằng $0$ thì quà cũng bằng $0$, và chẳng có gì thay đổi. Vậy mọi mũi tên có $x+y+z=0$ đều ở sau cửa số $1$. Đó là một phương trình cho ba ẩn, nên hai ẩn được tự do, và gia đình này chiếm cả một mặt phẳng. Mặt phẳng ấy nằm chênh chếch trong không gian. Chỉ cần $(1;-1;0)$ và $(1;0;-1)$ là đi được khắp nơi trên đó. Còn nếu ba túi có số xu bằng nhau thì mỗi túi được tặng gấp ba số xu của mình, thành ra có gấp bốn: đường thẳng chứa $(1;1;1)$ ở sau cửa số $4$.
 
-"Em làm mất một số rồi," Oliver nói.
+![Hình 4. Cỗ máy ba chiếc túi. Mặt phẳng ứng với trị riêng 1, đường thẳng vuông góc với nó ứng với trị riêng 4.](figs/04-vi.svg)
 
-Cậu vừa làm lại phép cộng hôm qua, vì cậu thích nó. Trên đường dốc của bàn vẽ mẫu là bốn và ba, hai con số của cái bàn là năm và hai, cặp nào cộng lại cũng bằng bảy. Còn trên đường dốc của cái bảng này là hai, hai và hai. "Thế là sáu. Mà em có bốn và một. Mới được năm."
+## Không mũi tên nào có hai địa chỉ
 
-"Vậy thì còn một con số thứ ba," Alice nói.
+Cuối ngày, Oliver lo mình đã đếm ai đó hai lần. Lo thế là thừa. Nếu $\mathbf v$ vừa ở nhà số $2$ vừa ở nhà số $5$ thì cỗ máy phải biến nó thành $2\mathbf v$ mà cũng phải thành $5\mathbf v$, và chỉ vector không mới làm nổi việc ấy.
 
-"Ừ. Mà thiếu bao nhiêu thì nó là bấy nhiêu. Nó là số một."
+Còn hơn thế nữa. Mũi tên của một nhà không bao giờ ghép được từ mũi tên của các nhà khác. Ta nói: các vector riêng ứng với những trị riêng khác nhau thì **độc lập tuyến tính**. Giả sử có ba mũi tên của các nhà số $2$, $3$ và $5$ mà cộng lại bằng không. (Muốn nhân mỗi mũi tên với một số trước khi cộng thì cứ nhân, chúng vẫn ở nhà mình.) Ta có:
 
-"Nhưng mình *có* số một rồi mà. Nó nằm trong ngăn kéo ấy."
+$$\mathbf u+\mathbf v+\mathbf w=\mathbf 0$$
 
-Cả hai cùng nhìn cái ngăn kéo, như thể nó giúp được gì.
+Hãy cho cả dòng ấy qua máy, rồi trừ đi $5$ lần dòng cũ. Mũi tên $\mathbf w$ vừa được nhân với $5$ nên biến mất. Hai mũi tên kia chỉ bị nhân với $2-5$ và $3-5$:
 
-"Thế còn sợi của bà?" bà Nell hỏi. Từ nãy đến giờ bà vẫn giữ sợi thứ ba mà chẳng ai nhờ bà làm gì. "Để làm cảnh à?"
+$$-3\mathbf u-2\mathbf v=\mathbf 0$$
 
-Oliver quay lại.
+Làm lại lần nữa với số $3$ thì $\mathbf v$ cũng biến mất. Còn lại $3\mathbf u=\mathbf 0$. Nhưng $\mathbf u$ khác vector không, vậy chuyện này không thể xảy ra. Cách làm chỉ cần các trị riêng khác nhau, vì khi ấy những thừa số còn lại không bao giờ bằng không.
 
-"Bà kéo một bước nhé," cậu nói. "Cháu thả một bước. Còn Alice thì không làm gì cả."
+Từ đó có quy tắc cuối cùng của cuộc điều tra. Nhà nào cũng mang đến những hướng mới của riêng mình, mà không gian $n$ chiều chỉ có $n$ hướng độc lập để chia. Vậy số chiều của tất cả các không gian riêng cộng lại không vượt quá $n$. Máy nhào bột dùng hết ba chiều: $2+1$. Máy ngoài hành lang dùng hết hai chiều: $1+1$.
 
-Không làm gì cả là việc Alice rất kém, nhưng cô cũng làm được. Góc của bà Nell lên một. Góc của Oliver xuống một. Cái trục ngủ yên.
+## Điều cái đĩa biết
 
-"Lại là số một," Oliver nói. "Mà đây không phải con đường của em. Ở đường của em thì bà Nell đứng yên. Ở đường này thì em đứng yên."
+Những ngôi nhà ấy quyết định đồ vật quay thế nào. Khi một vật quay quanh tâm của nó, có một ma trận đưa mũi tên chỉ trục quay đến mũi tên mômen động lượng. Hai mũi tên nằm trên cùng một đường thẳng thì vật quay êm. Không nằm trên cùng một đường thẳng thì nó lắc và giật trục. Vì thế người thợ sửa xe gắn những miếng chì nhỏ lên vành bánh ô tô: trục bánh xe phải nằm dọc theo một vector riêng.
 
-"Thế thì có người nhầm."
+![Hình 5. Những trục quay êm của một cái đĩa tròn và của một viên gạch có ba cạnh khác nhau.](figs/05-vi.svg)
 
-Họ kéo lại cả hai cách, và đo hai lần. Không ai nhầm cả.
+Cái đĩa tròn quay êm quanh đường thẳng qua tâm và vuông góc với mặt đĩa. Nó cũng quay êm quanh mọi đường thẳng qua tâm nằm ngay trong mặt đĩa, như đồng xu bị búng cho quay tít, và những đường thẳng ấy làm thành một mặt phẳng. Viên gạch có ba cạnh khác nhau thì chỉ có ba trục quay êm, mỗi trục song song với một cạnh. Còn quả bóng thì trục nào cũng êm. Đếm số chiều, ta được $1+2$ cho cái đĩa, $1+1+1$ cho viên gạch và $3$ cho quả bóng.
 
-Bạn hãy dừng lại đây một lát, tưởng tượng mình có ba người bạn và ba sợi dây. Có bao nhiêu cách kéo để cái trục ngủ yên?
+## Con đường đã đi
 
-"Hai người cùng kéo một bước đi," Oliver nói. "Còn cháu thả hai." Cái trục ngủ. "Bây giờ Alice kéo ba, bà Nell kéo hai." Cậu cầm dây chạy giật lùi, một, hai, ba, bốn, năm bước, qua chỗ Euclid, và Euclid nhấc một chân lên cho cậu đi. Cái trục vẫn ngủ.
+![Hình 6. Từ một con số đến cỡ của gia đình nó.](figs/06-vi.svg)
 
-"Không phải một đường thẳng đâu!" cậu kêu lên từ tận cuối xưởng. "Hai người bất kỳ muốn làm gì cũng được, người thứ ba trả nốt! Cả ba cộng lại mà không kéo gì, thì cái trục chẳng có gì để cho!"
+Oliver nộp lại tấm bìa. Hội đồng chưa bao giờ nhận được bản điều tra nào ngắn như thế. Ở mặt sau, cậu viết:
 
-## Trong ngăn kéo có gì
+::: {.verse}
+**Báo cáo về dãy hành lang**
 
-Cậu muốn nhìn thấy nó, nên cậu dựng nó lên. Cậu treo một cái nút dây giữa xưởng, đó là chỗ *không ai kéo*. Mỗi cách kéo cậu treo một hạt cườm: đi về hướng đông bấy nhiêu bước theo dây của Alice, về hướng bắc bấy nhiêu bước theo dây của cậu, lên cao bấy nhiêu bước theo dây của bà Nell, còn thả dây thì đi ngược lại. Đến mười một giờ, cậu treo được chín hạt. Đứng ở cửa nhìn vào, chúng giống một đàn ong nhỏ.
-
-Rồi cậu nhắm một mắt và đi chầm chậm quanh chúng. Đến bên bếp lò thì cậu dừng lại.
-
-"Lại đây mà xem," cậu nói.
-
-Đứng bên bếp lò mà nhìn, chín hạt cườm nằm trên một đường thẳng.
-
-![Hình 3. Vẫn chín hạt cườm ấy, nhìn từ cửa và nhìn từ bên bếp lò. Hạt màu tối là cái nút dây, chỗ không ai kéo. Đường cắt ngang bức tường là khi cả ba cùng kéo như nhau.](figs/3-wall.svg)
-
-"Đây là một bức tường," Oliver nói. "Nó nghiêng, nhưng nó là bức tường. Dải giấy của em là một đường vẽ trên đó, của anh là một đường khác, và còn vô số đường nữa."
-
-Alice kéo cái ngăn có số *1* ra. Nó rộng bằng một gang tay.
-
-"Bà không cất cả bức tường vào đấy đâu," bà Nell nói.
-
-Alice nghĩ lâu đến mức con mèo chiếm mất ghế của cô.
-
-"Không cần cất cả đâu ạ," cô nói. "Bà chỉ cần giữ hai cách kéo. Của cháu, $(1,-1,0)$, và của Oliver, $(0,-1,1)$. Mọi cách khác đều ghép được từ hai cách ấy. Lúc anh ấy chạy qua con mèo, đó là ba lần của cháu cộng hai lần của anh ấy."
-
-$$3\begin{pmatrix}1\\-1\\0\end{pmatrix}+2\begin{pmatrix}0\\-1\\1\end{pmatrix}=\begin{pmatrix}3\\-5\\2\end{pmatrix}$$
-
-"Nếu người khác bỏ vào đấy hai cách kéo khác thì sao?"
-
-"Thì người ta cũng đúng, miễn là hai cách ấy nằm trên bức tường và không nằm trên cùng một đường thẳng. Ai tả thì bức tường vẫn là bức tường ấy."
-
-Bà Nell đẩy ngăn kéo vào. Rồi bà ngân nga, rồi bà ngừng bặt, vì bà vừa nghe ra mình đang hát gì. Bà của bà hát câu hò này bên những sợi dây, bà cũng hát suốt ba mươi năm, mà chưa ai trong hai người để ý nghe xem nó nói gì.
-
-::: verse
-| Hai người cứ kéo tuỳ lòng,
-| Người kia gánh nốt cho xong phần thừa.
-| Cộng vào bằng số không chưa?
-| Trục kia ngủ kỹ, nắng mưa mặc người.
+| Đừng ngồi đếm mũi tên chi,
+|     Đếm xem mấy hướng đủ đi khắp nhà.
+| Nhà là đường thẳng kéo xa,
+|     Là sàn phẳng lặng, hoặc là không gian.
+| Cùng nhà cộng lại vẫn ngoan
+|     Ở yên chốn cũ, chẳng bàn chuyện đi.
+| Khác nhà cộng lại tức thì
+|     Tổng xoay, chẳng cửa nào ghi tên mình.
+| Bao nhiêu nhà, gộp cho tinh,
+|     $n$ chiều là hết, xin trình thế thôi.
 :::
 
-Đến trưa, cánh buồm xuất phát đã treo ngay ngắn. Muốn nâng nó lên thì cả ba cùng kéo, và mỗi bước dây được bốn bước buồm. Muốn chỉnh cho cân thì hai người làm gì tuỳ ý, người thứ ba trả nốt, một bước dây là một bước buồm. Mời bạn thử bằng chính tay mình.
-
-::: {.play #three-ropes}
-![](figs/play-still.svg)
-
-**Ba sợi dây.** Hãy kéo dây hoặc thả dây. Mỗi cách kéo không bị cái trục phá sẽ để lại một hạt cườm trong phòng. Hãy tìm bốn cách làm cho cái trục ngủ yên, rồi xoay căn phòng cho đến khi các hạt ấy nằm trên một đường thẳng. Trên giấy: lấy ba chồng đồng xu, chuyển xu từ chồng này sang chồng kia, và ghi lại mỗi chồng thay đổi bao nhiêu. Bạn sẽ không bao giờ ra khỏi bức tường.
-:::
-
-Tối hôm ấy, giáo sư viết một câu vào sổ của Oliver:
-
-> *Con số cho cháu biết phải mở ngăn kéo nào. Nó không cho cháu biết trong đó có nhiều hay ít.*
+Có một dòng trong báo cáo làm Alice mất ngủ. Nhà số Ba có một hướng, nhà số Một có một hướng, cộng lại là hai. Mà mặt phẳng cũng chỉ có hai chiều. Vậy mũi tên nào trên mặt phẳng, dù ngoan hay không, cũng phải ghép được từ một mũi tên nhà số Ba và một mũi tên nhà số Một. Nếu đúng thế thì cỗ máy còn việc gì để làm nữa?
 
 ## Bí mật toán học
 
-Lấy một cỗ máy $A$ và một con số $\lambda$ của nó. Hãy bỏ mọi mũi tên được nó nhân với $\lambda$ vào cùng một ngăn kéo. Vector không cũng được vào, dù chẳng ai gọi nó là vector riêng. Ngăn kéo ấy gọi là **không gian riêng** của $\lambda$:
+> Cho $\lambda$ là một trị riêng của ma trận $A$ cỡ $n\times n$. **Không gian riêng** ứng với $\lambda$ là $E_\lambda=N(A-\lambda I)$, tập hợp mọi $\mathbf v$ thỏa mãn $A\mathbf v=\lambda\mathbf v$. Đó là một không gian con. Nó chứa $\mathbf 0$, và mọi vector khác trong đó đều là vector riêng ứng với $\lambda$.
+>
+> **Số chiều:** $\dim E_\lambda=n-\operatorname{rank}(A-\lambda I)$, và số này ít nhất bằng $1$.
+>
+> **Độc lập:** các vector riêng ứng với những trị riêng khác nhau thì độc lập tuyến tính.
+>
+> **Đếm chung:** tổng số chiều của mọi không gian riêng của $A$ không vượt quá $n$.
 
-$$E_\lambda=\{\mathbf v: A\mathbf v=\lambda\mathbf v\}=\text{hạt nhân của }A-\lambda I$$
+Chữ $N$ chỉ không gian không: tất cả những mũi tên bị cỗ máy đưa về vector không. Chữ rank là hạng của ma trận, tức là số phương trình thật sự nói thêm được điều mới. Không gian con là một tập hợp mũi tên mà cộng hay nhân với một số vẫn không ra khỏi đó.
 
-Vì sao nó luôn là một đường thẳng, một bức tường hay một thứ lớn hơn, chứ không bao giờ là một đống mũi tên rời rạc? Vì ở trong đó ta cộng và kéo dài tuỳ ý. Nếu $\mathbf u$ và $\mathbf v$ nằm trong ngăn kéo, còn $c$ là một số bất kỳ, thì
+## Sổ tay của Alice
 
-$$A(\mathbf u+\mathbf v)=\lambda\mathbf u+\lambda\mathbf v=\lambda(\mathbf u+\mathbf v)\qquad A(c\,\mathbf u)=c\,\lambda\mathbf u=\lambda(c\,\mathbf u)$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Không gian riêng | Tất cả những ai ở sau một cánh cửa | Có mọi vector riêng của một số cùng lúc |
+| Chỉ ra vector không | Tấm thảm sau cửa số Hai | Biết rằng $\lambda$ bị nhầm |
+| Tổng vẫn ở trong nhà | Những thanh quế trên sàn | Biết gia đình ấy là đường thẳng, mặt phẳng hay lớn hơn |
+| Số chiều | Số 1 thay cho 312 cái tên | Đếm một gia đình không bao giờ hết người |
+| Cộng người của hai nhà | Cọng rơm cắm xiên | Nhớ rằng tổng như thế bị lệch hướng |
+| Độc lập | Từng mũi tên một bị mời ra khỏi dòng | Thấy các nhà gộp lại có nhiều nhất $n$ chiều |
 
-Muốn biết nó lớn đến đâu, hãy bớt $\lambda$ trên đường dốc rồi đếm xem có mấy hàng hỏi những câu thật sự khác nhau. Mỗi câu lấy đi một lựa chọn tự do. Ba sợi dây có ba lựa chọn. Với số 1, cả ba hàng cùng hỏi $x+y+z=0$ hay không. Một câu hỏi thì còn hai lựa chọn tự do, nên $\dim E_1=2$. Với số 4 có hai câu hỏi khác nhau, nên $\dim E_4=1$.
+## Thử nghĩ xem
 
-Còn vì sao cái trục không có con số nào khác? Nó cộng cùng một số $s$ vào cả ba. Nếu cách kéo giữ nguyên con đường, thì phần cộng thêm cũng phải nằm trên con đường ấy. Vậy hoặc $s=0$, và cách kéo nằm trên bức tường, hoặc cả ba kéo bằng nhau. Không còn khả năng nào nữa.
+1. Trong máy nhào bột, lấy một mũi tên trên sàn cộng một mũi tên thẳng đứng. Khi nào tổng là vector riêng?
+2. Bóng nắng giữa trưa ép mọi thứ trong không gian bẹp xuống mặt sàn. Cỗ máy ấy có những nhà nào, mỗi nhà mấy chiều?
+3. Một cỗ máy ba hàng có các trị riêng $1$, $2$ và $7$. Mỗi không gian riêng có mấy chiều?
 
-## Câu đố
-
-1. Một cỗ máy có các số $\begin{pmatrix}3&0\\1&2\end{pmatrix}$. Hai con số của nó là 3 và 2. Trong mỗi ngăn kéo có gì?
-2. Bốn người bạn kéo bốn sợi dây vắt qua một cái trục cùng loại. Có mấy người được làm tuỳ ý mà cái trục vẫn ngủ? Và nếu cả bốn cùng kéo một bước thì mỗi góc lên bao nhiêu?
-3. Em họ của Alice bỏ hai cách kéo $(1,0,-1)$ và $(1,-2,1)$ vào ngăn số 1. Như thế có đúng không?
-4. Một cỗ máy làm mọi mũi tên trong phòng dài gấp đôi. Ngăn kéo của nó lớn đến đâu?
-
-::: answers
-**1.** Trong ngăn số 3 là đường thẳng qua $(1,1)$, vì $(1,1)$ trở thành $(3,3)$. Trong ngăn số 2 là đường thẳng qua $(0,1)$, vì $(0,1)$ trở thành $(0,2)$. **2.** Ba người, còn người thứ tư trả nốt. Nếu cả bốn cùng kéo một bước thì mỗi góc lên năm bước. **3.** Đúng. Cả hai cộng lại đều bằng không, và chúng không nằm trên cùng một đường thẳng, nên ghép được thành cả bức tường. **4.** Lớn bằng cả căn phòng. Mũi tên nào cũng ở trong đó.
+::: {.answers}
+**Lời giải.** 1. Chỉ khi đúng một trong hai phần bằng không. Nếu có cả hai, phần này dài gấp $2$ còn phần kia dài gấp $5$, nên tổng dốc lên. 2. Sau cửa số $1$ là mặt sàn, vì mũi tên trên sàn chính là bóng của mình. Số chiều là $2$. Sau cửa số $0$ là đường thẳng đứng, một chiều, vì bóng của mũi tên thẳng đứng chỉ là một điểm. 3. Mỗi không gian một chiều. Không gian riêng nào cũng có ít nhất một chiều, mà cộng lại không được quá $3$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Dây thật thì giãn và trượt, còn trục thật thì quay ít hơn ta muốn một chút. Quy tắc chín con số chỉ đúng cho cái trục không bao giờ bị trượt. Bức tường trong xưởng đụng mái là hết, còn bức tường trong toán học thì không hết. Và Oliver đã gặp may với phép cộng của mình. Với ba hàng thì các số trên đường dốc cũng cộng lại bằng các trị riêng, nếu ta đếm mỗi trị riêng đúng số lần mà phương trình nhắc đến nó. Nhưng một con số được phương trình nhắc hai lần không phải lúc nào cũng có cả bức tường ở phía sau. Oliver chưa biết điều đó. Cậu sẽ biết trong truyện 8.5, và sẽ phải trả giá.
+**Ông bác sĩ đếm trục quay.** Johann Segner học y và làm bác sĩ ở thành phố Debrecen. Ông không thích nghề ấy, và sau mười tám tháng thì quay lại trường đại học. Năm 1735, ông trở thành giáo sư toán đầu tiên của Göttingen. Ở đó ông phát hiện ra rằng vật rắn nào cũng có ba trục đối xứng khi quay, dù hình thù méo mó đến đâu. Nói theo cách của ta: ma trận mô tả một vật quay bao giờ cũng có đủ vector riêng cho cả ba chiều. Củ khoai tây cũng có ba trục quay êm của nó. Vì sao không vật nào có ít hơn, đó là chuyện của Chương 12, nơi có những ma trận đối xứng.
 
-## Trên bến tàu
-
-Alice làm một cái nhãn mới cho chiếc tủ, vì câu *một con số, một ngăn kéo, một con đường* không còn đúng nữa.
-
-::: verse
-| Một con số, một ngăn thôi,
-| Khi là đường thẳng, khi thời bức tường.
-| Cộng hai đứa ở cùng phường,
-| Kéo dài, rút ngắn, vẫn thường ở trong.
-:::
-
-"Phải *cùng phường*, nghĩa là cùng một ngăn," cô nói. Cô đã thử lấy ở mỗi ngăn một cách kéo. Cách kéo $(-1,1,0)$ trên bức tường, thêm mỗi người một bước, thành $(0,2,1)$. Nó đi ra thành $(3,5,4)$, và cánh buồm xuất phát treo như cái áo ướt cho đến tận bữa trưa.
-
-Nhưng cô chưa cất bút chì. Phần lấy từ bức tường đi ra vẫn y nguyên. Phần chia đều cho mọi người đi ra dài gấp bốn. Ngay trong cái áo ướt, phần nào cũng làm đúng điều ghi trên ngăn kéo của nó.
-
-"Em viết gì đấy?" Oliver hỏi.
-
-"Em cũng chưa biết," Alice nói.
-
-Ngoài vịnh, chiếc thuyền đỏ nằm ở bốn ô rưỡi phía đông, một ô rưỡi phía bắc. Cô ghi thêm vào tấm bản đồ cũ, dưới dòng thứ hai và thứ ba. Nó lại đi, nhưng chỉ đi được bằng nửa hôm trước.
-
-Rồi từ dưới cảng vọng lên một tiếng động, như tiếng một chiếc chìa khoá rất to vặn trong một ổ khoá rất nhỏ.
-
-"Cái tời lớn đấy," bà Nell nói. "Chưa bao giờ bà nghe nó kêu như thế."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Ông bác sĩ tìm ra ba cái trục**
-
-Johann Andreas von Segner sinh năm 1704 ở Pressburg, ngày nay là Bratislava. Ông trở thành bác sĩ và hành nghề ở Debrecen, nhưng ông không thích việc ấy. Năm 1735, ông trở thành giáo sư toán đầu tiên ở Göttingen. Ông phát hiện rằng mọi vật rắn, dù méo mó đến đâu, đều có ba trục mà nó có thể quay quanh mà không bị kéo lệch về một phía. Nói theo lối của truyện này, đó là những con đường của một cỗ máy chín con số. Leonhard Euler đã dùng ba trục ấy khi viết ra cách các vật rắn chuyển động. Segner còn làm một bánh xe nước chạy theo kiểu vòi tưới cỏ quay.
-
-*Nguồn: MacTutor, "Jan Segner"; Complete Dictionary of Scientific Biography, "Segner".*
-:::
-
-::: card
-**Đến mà xem · Quyển sách trên không**
-
-Hãy quấn dây chun quanh một quyển sách cũ để nó không mở ra. Quyển sách có ba trục: dọc theo cạnh dài, dọc theo cạnh ngắn, và xuyên qua hai bìa. Hãy tung nó lên cho quay quanh từng trục. Quanh trục thứ nhất và trục cuối, nó quay êm. Quanh cạnh ngắn, nó bắt đầu nhào lộn, dù bạn tung khéo đến mấy. Chiếc bút chì thì khác. Hai trong ba con số của nó bằng nhau, nên mọi hướng nằm ngang thân bút đều thuộc cùng một ngăn kéo, và ngăn kéo ấy là một bức tường.
-
-*Nguồn: J. Tatum, "Classical Mechanics", chương 4, Physics LibreTexts.*
-:::
-
-::: links
-**Truyện sau:** 8.4, *Cỗ máy trở nên đơn giản*. Cái tời lớn phải quay một trăm vòng trước nửa đêm, và Alice sẽ hiểu ra mình vừa viết gì.
-
-**Quay lại:** 4.5, *Hai căn phòng bí mật của ma trận*, nơi những mũi tên biến mất có một căn phòng riêng, và 5.3, *Bộ chìa khóa hoàn chỉnh*, nơi hai người có thể tả cùng một thế giới theo hai cách.
-
-**Bưu thiếp từ ga S12** (Hình học và các phép biến hình): *"Alice thân mến, tấm gương lớn của chúng tôi cần hai ngăn kéo. Trong ngăn số 1 là cả bức tường mà nó treo lên. Trong ngăn số −1 là một đường thẳng, đâm thẳng ra giữa phòng. Edmund & Sons, chi nhánh Gương."*
-
-**Bưu thiếp từ ga G3** (Đường cong và mặt cong): *"Oliver thân mến, ở phần lớn bình gốm, đất sét cong nhiều nhất theo một hướng và ít nhất theo một hướng khác. Trên quả cầu, hai con số ấy bằng nhau, và khi đó hướng nào cũng đặc biệt. Edmund & Sons, chi nhánh Đồ gốm."*
-
-**Trong Math3 Handbook:** A1, mục 8.3, định nghĩa `def:eigenspace` và định lý `thm:eigenvectors-independent`.
-:::
+*Nguồn: MacTutor, "Johann Andreas von Segner".*
