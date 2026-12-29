@@ -1,211 +1,138 @@
 ---
 title: When Two Worlds Join
+form: 2
 ---
 
-::: sofar
-**The story so far.** The garland, the chains and the two chairs have boards with a few handles, and everybody can work them. For the hundred lamps over the square there was not one rod left. So Clara sent for two lamplighters from the next town. They came on Thursday evening along the towpath, and one could hear them before one could see them.
+The kingdom of East-and-West had no word for north, and it had never missed one.
+
+It was one straight road. Its people were the arrows $(x,0)$, who could be added and stretched as much as they liked and never left the road. Across it lay the kingdom of North-and-South, with the arrows $(0,y)$, and there people thought that *left* was a kind of illness. The two kingdoms shared one village, the place $(0,0)$, where the roads crossed and both kings had a chair. One spring the kings decided to join their lands. In Professor Abel's atlas this fills several pages, because they needed two treaties.
+
+## The first treaty
+
+The first treaty was short. It said that whoever belonged to the one kingdom or to the other should now belong to the new one. In mathematics this is called the **union**, and it is written $U\cup W$, if $U$ and $W$ are the two kingdoms.
+
+To celebrate, there was a picnic. An envoy from the east walked two steps east, an envoy from the north walked three steps north, and they put the two walks together, as is the custom among arrows.
+
+$$(2,0)+(0,3)=(2,3)$$
+
+They sat down at $(2,3)$ and unpacked the eggs. But $(2,3)$ was not on the one road and not on the other. It was abroad. All the guests of the picnic had left the country by adding, and at the border nobody would let them in again. The union is no subspace. It fails at the gate of the sums.
+
+![Figure 1. Two roads and a picnic. The sum of an arrow of the one road and an arrow of the other lies on neither.](figs/01-en.svg)
+
+It was not bad luck with the place. Take any two subspaces of which neither lies wholly inside the other. Then there is somebody $\mathbf u$ in $U$ who is not in $W$, and somebody $\mathbf w$ in $W$ who is not in $U$. Where does $\mathbf u+\mathbf w$ live? If it were in $U$, then $(\mathbf u+\mathbf w)-\mathbf u=\mathbf w$ would be in $U$ too, and it is not. For the same reason it is not in $W$. So the picnic is always abroad. A union of two subspaces is a subspace only if one of them had the other inside it from the beginning, and then nobody needs a treaty.
+
+## The second treaty
+
+The second treaty was written on the picnic cloth. It let in everybody who is a sum of one member of $U$ and one member of $W$. This set is called the **sum** of the two subspaces.
+
+$$U+W=\{\mathbf u+\mathbf w:\ \mathbf u\in U,\ \mathbf w\in W\}$$
+
+The colon is read "where". Now the gates are open. Two such sums can be added part by part, $(\mathbf u+\mathbf w)+(\mathbf u'+\mathbf w')=(\mathbf u+\mathbf u')+(\mathbf w+\mathbf w')$, and the first bracket is in $U$ and the second in $W$. Stretching works part by part as well, and the zero is $\mathbf 0+\mathbf 0$. The old kingdoms are inside, since $\mathbf u=\mathbf u+\mathbf 0$. And nobody has been let in without need, because a subspace that has both kingdoms in it must have all these sums in it. So $U+W$ is the smallest subspace with both in it. For the two roads it is the whole plane, meadows, mice and all.
+
+A third set came into the treaty in small print, those who had belonged to both kingdoms already. This is the **intersection** $U\cap W$. It is always a subspace. Two members of both have their sum in $U$ and also in $W$, and with multiples it is the same.
+
+| | Who is in it | For the two roads | Subspace? |
+|---|---|---|---|
+| $U\cup W$ | who is in the one or in the other | the cross of the two roads | only if one lies inside the other |
+| $U+W$ | who is a sum $\mathbf u+\mathbf w$ | the whole plane | always |
+| $U\cap W$ | who is in both | the village $(0,0)$ | always |
+
+![Figure 2. The union, the sum and the intersection of the two roads.](figs/02-en.svg)
+
+The intersection need not be so small. Look at the corner of a room. The floor is the subspace of all $(x,y,0)$ and the back wall is the subspace of all $(x,0,z)$, if both go on for ever and nobody minds the furniture. They meet along the skirting board, which is the line of all $(x,0,0)$. Being on the floor is one equation, $z=0$. Being on the wall is another one, $y=0$. To be in the intersection means to satisfy both at once. So each system of equations with zeros on the right side is an intersection, with one subspace for each equation. This is why the two cameras of the last tale lost nothing together.
+
+![Figure 3. Floor and wall meet along the skirting board. Together they give the whole room.](figs/03-en.svg)
+
+## The postman
+
+A country needs addresses. The new postman wrote down for each inhabitant how one gets to him, first a member of $U$, then a member of $W$. For $(4,3)$ he wrote $(4,0)+(0,3)$, and there was no other way to write it. He was content. Then he was sent to deliver letters in the room.
+
+The gentleman at $(1,2,3)$ had two addresses. One can go over the floor to $(1,2,0)$ and add $(0,0,3)$ from the wall. One can also go over the floor to $(0,2,0)$ only, and add $(1,0,3)$ from the wall. The step $(1,0,0)$ runs along the skirting board, so it belongs to the floor and to the wall, and it can be written on either half of the envelope.
+
+![Figure 4. Two addresses for one place. The dashed step (1, 0, 0) along the skirting board is counted with the floor in the first way and with the wall in the second.](figs/04-en.svg)
+
+::: {.verse}
+**The Postman's Song**
+
+| A gentleman lives at the one, two, three
+|     In a room with a wall and a floor.
+| I walked on the carpet as far as I could
+|     And climbed up three to his door.
+|
+| My brother went two on the carpet alone
+|     And the rest of the way by the wall.
+| We both had the proper address in our bag,
+|     And we met on the mat in the hall.
 :::
 
-The tall one looks after streets, and the short one looks after alleys.
+The whole trouble comes from what is shared. If $\mathbf d$ is in both subspaces, one can always move it from one half to the other, $\mathbf u+\mathbf w=(\mathbf u+\mathbf d)+(\mathbf w-\mathbf d)$. And there is no other trouble. Suppose that somebody has two addresses, $\mathbf u+\mathbf w=\mathbf u'+\mathbf w'$. Then $\mathbf u-\mathbf u'=\mathbf w'-\mathbf w$. The left side is in $U$ and the right side is in $W$, so this one vector is in both. If the two share only $\mathbf 0$, then $\mathbf u=\mathbf u'$ and $\mathbf w=\mathbf w'$, and the two addresses were one.
 
-It has been like that for twenty years. In their town the streets run from left to right, and she walks along them with a long pole. The alleys run from front to back, and he goes through them with a short one. She has never been in an alley and he has never been in a street, except to cross it. "If I want to go two along and three back," he told Alice, "I need *her* for the two."
+A sum in which each member has only one address is called a **direct sum**, and one writes $U\oplus W$, with a ring round the plus. For two subspaces it means that they share only the zero.
 
-"And I need him for the three," said the tall one. "Don't tell him."
+It does not mean that they meet at a right angle. Let one street go along $(1,0)$ and another one lean along $(1,1)$. To get to $(x,y)$, only the leaning street goes up, so one needs $y$ times $(1,1)$, and then $x-y$ times $(1,0)$. That is one address, for instance $(3,1)=2\,(1,0)+1\,(1,1)$.
 
-That was also how they had wired the hundred lamps, on Friday before breakfast. Ten wires ran from left to right over the square, one for each row, and at the end of each was a handle for her. Ten wires ran from front to back, and these ten handles were his. Where two wires crossed there hung a lamp, and it got what came through the one and what came through the other. If her row stood at 3 and his column stood at 2, it burned at 5.
+![Figure 5. Streets that lean. Each place still has exactly one address.](figs/05-en.svg)
 
-"Twenty handles for a hundred lamps," said Clara. She had to sit down.
+With three streets one must take more care. The streets along $(1,0)$, $(0,1)$ and $(1,1)$ share only the zero, whichever two of them one takes. But $(1,1)$ is a walk on the third street, and it is also $(1,0)+(0,1)$, a walk on the two others. It has two addresses. For three subspaces it is not enough to compare them in pairs. Each of them may share only $\mathbf 0$ with the *sum of the others*.
 
-![Figure 1. The two lamplighters and their wires. Each lamp hangs where a row of the one crosses a column of the other.](figs/1-wires.svg)
+## Two loudspeakers
 
-## The tablecloth
+A pair of loudspeakers is a plane too. At each moment the left one gets a number $l$ and the right one a number $r$. There is a kingdom in this plane where both get the same, $(s,s)$, and another where they get opposite numbers, $(d,-d)$. They share only $(0,0)$, for if $s=d$ and $s=-d$, then $d=-d$ and all is zero. And together they give all pairs, with
 
-The first who came to look were the people from the skittles club, and they came in two groups, with a space in between. On Tuesday they had not been given a stamp. They had wanted stripes across *or* stripes down, and one of each together was neither the one nor the other.
+$$s=\frac{l+r}{2},\qquad d=\frac{l-r}{2}.$$
 
-"Across," said the one group. The tall lamplighter turned three of her handles, and there were stripes across.
+So $(5,1)=(3,3)+(2,-2)$, and in no other way. The first part is what an old radio with one loudspeaker needs. The second part says how left and right differ. If one is sure of the splitting, one can send the two parts, work on each alone, and put them together at the end without losing anything.
 
-"Down," said the other group. The short one did that alone, too.
+![Figure 6. A pair of numbers for two loudspeakers, split into a part that is the same and a part that is opposite.](figs/06-en.svg)
 
-"And now both at once," said Alice.
+| Two subspaces | What they share | Their sum | Addresses |
+|---|---|---|---|
+| the two roads | $(0,0)$ | the plane | one |
+| floor and wall | the line of all $(x,0,0)$ | the whole space | infinitely many |
+| the street and the leaning street | $(0,0)$ | the plane | one |
+| same and opposite | $(0,0)$ | all pairs $(l,r)$ | one |
 
-They looked at each other over the space. Then a tablecloth went on over their heads, the size of the whole square, light where two bright stripes met and dark where two dark ones met. Somebody took off his cap. After a time it was no longer quite clear where the space had been.
+## The road so far
 
-"*And* is a kind," said Clara, and looked for her stamp. "*Or* wasn't one."
+![Figure 7. From two roads to one address.](figs/07-en.svg)
 
-![Figure 2. Rows and columns on nine lamps. The tall one makes stripes across, the short one makes stripes down, and the sum is a tablecloth.](figs/2-cloth.svg)
+The kings signed the second treaty, and the country has lasted. When the postman is asked today what a good treaty is, he says that everybody who can be reached must belong, and that a letter should go to him in one way only.
 
-## The bill
-
-There would have been peace if it had not been for the town clerk. He pays a penny for each notch. At noon he came with a little tin box and asked, with many apologies, who had turned what.
-
-In the morning, as a test, all hundred lamps had burned at 2.
-
-"That was me," said the tall one. "Ten rows, two notches each. Twenty pennies."
-
-"That was *me*," said the short one. "Ten columns, two notches each. Twenty pennies."
-
-"If it had been both of you, it would have been four," said the clerk unhappily.
-
-"Then it was half and half," said Oliver, who wanted to help. "One notch each. That makes two as well." Now there were three stories. All three fitted the light, all three cost twenty pennies, and the handles could not tell them anything, because a good lamplighter turns back everything to nought when he leaves.
-
-Clara proposed a tablecloth, because there one could see both of them at work. They made one on her practice board, with nine small lamps, three wires for her and three for him. That was worse. The tall one said that her handles had stood at 3, 0 and 3, and his at 2, 0 and 2. "Nonsense," said the short one. "You had 4, 1 and 4. I had 1, then one *below* nought, and 1." They reckoned it out on the pump, and it was the same tablecloth. You could shift a notch from her to him, or five, as often as you liked, and not one lamp would show it.
-
-"You are *both* right," said Clara.
-
-It was the worst thing that she could have said. The professor moved his chair a little further away, and took the cat with him.
-
-## What is in both pockets
-
-Oliver had been quiet since the half and half. He walked once round the square, along a street and back through an alley. When he came back, he did not ask who had done what.
-
-"What can you do *without* him?" he asked the tall one.
-
-"Stripes across. Any you like."
-
-"And you without her?"
-
-"Stripes down."
-
-"And what can *both* of you do alone?"
-
-They opened their mouths at the same time. Then they shut them. A picture which has the same number along each row, and the same number down each column too... "All the same," said the tall one. "Just light, everywhere. I can do that."
-
-"So can I," said the short one.
-
-"That's it," said Oliver. "That's what you're arguing about. The rest is hers or his. But the plain light is in both pockets, and nobody can say who has taken it out." He had gone a bit red. "It must be in *one* pocket only."
-
-"Then one of us isn't allowed to do it any more," said the tall one, and looked down at the short one from quite a height.
-
-"His last alley stays shut," said Oliver. "The one by the baker's. It's always at nought. Then he can't make plain light, because one column is dark. And you can."
-
-"But then I've got one alley less!" cried the short one. "Then there'll be pictures *missing!* Half the tablecloths need that alley!"
-
-It was a fair point. Ten handles for her, and now only nine for him. Are there tablecloths that nobody can make any more, and if so, which? Take the small board with three rows and three columns, and think about it, before Oliver has to.
-
-::: {.play #two-bills}
-![](figs/play-still.svg)
-
-**Streets and alleys.** Turn the handles of the three rows and the three columns until the lamps show the numbers in red. Then find another way to the same picture. Then shut the last alley and try again. The last picture is a single lamp. On paper: write three numbers at the left of a square, and three above it, and put into each box the sum of its two.
-:::
-
-"We'll do it with yours," said Alice, and pulled the practice board over. "What did you have on the last alley, for the tablecloth?"
-
-"Two," he said at once.
-
-"Then you take two away from each of yours. And she puts two on each of hers." The lamps got two less from the one, and two more from the other. The short one had 0, −2 and 0 now, the tall one 5, 2 and 5, and over them hung the same tablecloth, down to the last thread. "It works with every one. She just takes over what you had on your last alley."
-
-"So nothing's missing," said the short one.
-
-"No."
-
-"And there's only one way left?"
-
-The clerk tried. He tried for a quarter of an hour, with his tongue between his teeth. If the last alley was shut, then each lamp there could only have its light from *her*, so one could read her ten numbers off the last column. And then his were what was left over. There was no notch that one could shift.
-
-"One light, one bill," he said. He looked like somebody who has been given a clean handkerchief.
-
-"Nineteen handles," said Alice. "One of the twenty was too many all the time." She wrote that down, because she had a feeling that it would come back.
-
-![Figure 3. The tablecloth in three ways. If the last alley is shut, only the last one is left, and one can read her numbers off the last column.](figs/3-ways.svg)
-
-So the light of the morning was hers, all of it. He counted twenty pennies into the hand of the tall one. Into the hand of the short one he counted none, and he apologised for each of them.
-
-The short one nodded. The tall one took an old tobacco tin out of her coat and tipped the twenty pennies in. It was nearly full. They had shared it for twenty years.
-
-"But why did you *argue*, then?" asked Clara.
-
-"One likes to know," said the short one.
+At the last house of his round there is a box with four switches in the hall. Each switch is on or off, and there is nothing between. He thought of adding two settings of the box, as he adds two walks. But how should one stretch a setting by one half, or by $\sqrt2$? Must the numbers for stretching be the real numbers at all?
 
 ## The mathematical secret
 
-Let $U$ and $W$ be two subspaces of the same space. If you put them together as they are, you usually do not get a subspace. A street and an alley form a cross, and $(2,0)+(0,3)=(2,3)$ is on neither of the two. You have to let in all the sums:
+> **Definition.** Let $U$ and $W$ be subspaces of a vector space $V$. Their **sum** is $U+W=\{\mathbf u+\mathbf w:\ \mathbf u\in U,\ \mathbf w\in W\}$, and their **intersection** $U\cap W$ is the set of all vectors that lie in both. The sum is **direct**, written $U\oplus W$, if each of its vectors can be written as $\mathbf u+\mathbf w$ in one way only.
+>
+> **Theorem.** $U\cap W$ and $U+W$ are subspaces of $V$. Each subspace that has $U$ and $W$ in it has $U+W$ in it. The union $U\cup W$ is a subspace exactly when one of the two lies inside the other.
+>
+> **Theorem.** The sum $U+W$ is direct exactly when $U\cap W=\{\mathbf 0\}$.
 
-$$U+W=\{\,\mathbf{u}+\mathbf{w}\;:\;\mathbf{u}\in U,\ \mathbf{w}\in W\,\}$$
+How to read the signs: $\cup$ is a bowl that takes in both, and $\cap$ keeps only what is common. $U\oplus W$ is the same set as $U+W$, and the ring is a promise about the addresses.
 
-This **sum** is a subspace, and it is the smallest one that contains both. What lies in both at the same time, the **intersection** $U\cap W$, is a subspace as well.
+## Alice's notebook
 
-![Figure 4. A street and an alley alone form a cross. All sums of the two fill the map.](figs/4-cross.svg)
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Union | A picnic abroad, at $(2,3)$ | See that joining two sets is not enough |
+| Sum | The second treaty, with the meadows | Find the smallest subspace with both in it |
+| Intersection | The skirting board | Satisfy several equations at once |
+| Direct sum | One letter, one way | Split a vector and be sure of the parts |
+| Three streets | $(1,1)$ by itself, or as $(1,0)+(0,1)$ | Compare each part with the sum of the others |
+| Same and opposite | Two loudspeakers | Treat what is common and what differs apart |
 
-The quarrel is always in the intersection. If $\mathbf{d}$ lies in both, then
+## Think about it
 
-$$\mathbf{u}+\mathbf{w}=(\mathbf{u}+\mathbf{d})+(\mathbf{w}-\mathbf{d})$$
+1. In space, let $U$ be all vectors with $x+y+z=0$ and $W$ all vectors with $x=y$. What is $U\cap W$?
+2. In the world of the $2\times2$ matrices, the symmetric ones have the same number in the two corners beside the diagonal. The skew ones have opposite numbers there, and noughts on the diagonal. Split $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ into a symmetric and a skew part. Is there a second way?
+3. Is $U+U$ twice as big as $U$?
 
-and nobody can see which of the two it was. If only $\mathbf{0}$ lies in both, there is nothing to shift, and each vector of the sum can be divided in exactly one way. Then one writes $U\oplus W$ and says **direct sum**. The other direction is true too: if each bill is unique, then the intersection holds nothing but nought.
-
-| On ten rows and ten columns | Sum | In both | Bill |
-|---|---|---|---|
-| all rows, all columns | all tablecloths | all lamps equal | many ways |
-| all rows, nine columns | all tablecloths | only the dark | one way |
-
-## Try it at home: the paper that knows your number
-
-Draw a square with three times three boxes. In secret write the numbers 1, 4, 6 at the left of the rows and 2, 5, 8 above the columns, and put into each box the sum of its two. Then rub out the numbers on the edge.
-
-![Figure 5. The square for the trick. Whichever way one chooses, one box in each row and each column, the sum is 26.](figs/5-trick.svg)
-
-Before you begin, write 26 on a slip of paper and fold it. Now let somebody put a ring round any number and cross out all others in its row and its column. Then a second number that is still free, and again cross out. Then the last. The three numbers with rings have the sum 26, whatever they choose. That is because each row and each column has been used once, so all six secret numbers are in there exactly once. For your own square choose any six numbers. But do not ask anybody to guess the six from the finished square. You know now that they cannot.
-
-## Puzzles
-
-1. Two rows and two columns of lamps show 7 and 3 above, and 5 and 1 below. The second column is shut. What are the four handles?
-2. In space let $U$ be the floor, all $(x,y,0)$, and $W$ the wall, all $(x,0,z)$. What lies in both? Write $(1,2,3)$ as floor plus wall in two ways.
-3. On the map there are three roads through the pump: $(1,0)$, $(0,1)$ and the slanting $(1,1)$, each with all its multiples. Any two of them have only the pump in common. If three lamplighters share these roads, is the bill unique?
-
-::: answers
-**1.** The rows stand at 3 and 1, as one can see in the second column. So the first column stands at 4. **2.** The edge where floor and wall meet, all $(x,0,0)$. For example $(1,2,0)+(0,0,3)$ and $(0,2,0)+(1,0,3)$. **3.** No. The slanting one is $(1,1)=(1,0)+(0,1)$, so the third lamplighter can do what the first two do together. With three it is not enough to compare them two by two. One has to ask if one of them can do what the *others* can do together.
+::: {.answers}
+**Answers.** 1. $x=y$ and $z=-2x$, so it is the line of all $t(1,1,-2)$. Two planes through zero meet at least in a line. 2. $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. It is the splitting of the loudspeakers, with $4$ and $2$ for left and right. There is no second way, because a matrix that is symmetric and skew is zero. 3. No, $U+U=U$. The sum of two members of $U$ is in $U$ already. The plus between two kingdoms adds their members, not their sizes.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The tablecloths are far from all pictures. Try to light a single lamp in the middle and leave the others dark. In a tablecloth, for any four lamps at the corners of a rectangle, the two sums across the corners are equal, and a single lamp breaks that. So Clara will show tablecloths on Saturday, and no trees. Real wires do not add up as neatly as numbers, and with handles below nought the clerk would have to say what he pays for them. And it need not be the baker's alley. One may shut any alley, or any street, and each choice gives another bill. It is only that one has to agree on it before.
+**Half the sum and half the difference.** In December 1931 Alan Blumlein applied for a British patent on sending, recording and playing sound with a sense of direction, and it was published in June 1933. One of the circuits in it takes the currents of two microphones. In the one branch it gives half the sum of the two inputs, and in the other branch half the difference. These are the $s$ and the $d$ of Figure 6. The patent also describes how two such channels can be cut in one groove of a record. The needle then moves up and down for the one and from side to side for the other, and these two directions are again two lines that share only the zero.
 
-## On the landing
-
-They had bought lemonade out of the tobacco tin, for everybody. The tall one sat on the lower step, the short one on the upper step, and so for once they had the same height.
-
-::: verse
-| She looked to the streets, and he looked to the lanes,
-| and both had a share in the light on the panes.
-| What each could do singly, they fought for all day.
-| They locked up one lane, and it blew clean away.
-:::
-
-"Garland," said Clara, and counted on her fingers. "Chains. Chairs. Tablecloths. The book has to go back tomorrow night. I believe we're ready." It sounded as if she did not trust the word.
-
-"What's that in the wall by the pump?" asked Oliver, who was drying the glasses. "Under the ivy. It's iron."
-
-"They tried it with electric light once before," said William. "Thirty years ago, and only once. For a test the wire from the workshop is enough, but for a feast it all has to go through there. Four switches, one for each side of the square."
-
-"Four switches," said Clara. "On and off." She laughed for the first time since Sunday. "That takes me a minute."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The key that nobody pressed**
-
-Many keyboards are wired like the square of the lamplighters. A wire for each row, a wire for each column, and a key at each crossing. The computer sends a signal through one column after the other and looks at which rows it comes out. For two keys at a time that works. But press three keys that are the corners of a rectangle, and the current finds a way round through all three of them. Then the computer believes that the key at the fourth corner is pressed as well. This is called ghosting. Small diodes, which let the current pass in one direction only, drive the ghost out.
-
-*Source: Dave Dribin, "Keyboard Matrix Help", version 1.1, 2000.*
-:::
-
-::: card
-**Go and see · Four lamps in Russell Street**
-
-In London, street lamps have burned gas since 1807. About 1,300 of them still work, and about 270 of these are in Westminster. Friends of the old light, who call themselves the London Gasketeers, asked that the lamps should be protected. Then four of them in Russell Street, near the theatre in Drury Lane, were put on the list of protected things, the first in Westminster for forty years. An engineer named Paul Doy cares for the gas lamps there. The photograph with the news shows him on the job. He is lighting one.
-
-*Source: The Victorian Society, news page on the gas lamps of Westminster.*
-:::
-
-::: links
-**Next tale:** 4.7, *The Country of Nought and One*. Everything is ready, and there are only four switches left.
-
-**Look back:** 4.5, *The Two Secret Rooms of a Matrix*. The notch that one can shift from her to him is a turn that nobody sees. So it lives in the second room.
-
-**A postcard from the station A14** (Algebra): *"Dear Clara, in our house any two rooms have a landing above them, where both lead up, and a landing below them, where both lead down. Guests who quarrel are asked to wait on the lower one. Edmund & Sons, Upstairs-Downstairs Branch."*
-
-**A postcard from the station D19** (Discrete Mathematics): *"Dear lamplighters, with us each pair meets exactly once, and nobody has ever sent two bills. Street and alley, one corner. We would hire you both. Edmund & Sons, Schedule Branch."*
-
-**In the Math3 Handbook:** A1, section 4.6, definitions `def:subspace-sum` and `def:direct-sum-two`, theorem `thm:direct-sum-criterion`, example `ex:two-planes`, and the warning `pit:three-lines`.
-:::
+*Source: British patent 394,325, "Improvements in and relating to sound-transmission, sound-recording and sound-reproducing systems", applied for on 14 December 1931, on Google Patents.*

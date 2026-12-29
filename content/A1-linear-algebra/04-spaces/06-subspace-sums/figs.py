@@ -1,89 +1,179 @@
-"""The pictures of A1 4.6. The handles, the tablecloth and the square of the trick are those of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, arrow, line, person, save, text
+"""The seven pictures of A1 4.6, drawn from the numbers in sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import CORNER, HOUSE, PICNIC, SOUND, WAYS, split
 
-GREY, CLOTH = '#6b655a', ((3, 0, 3), (2, 0, 2))
-TALL, SHORT = ('nell', dict(coat='#3f5d4a', hair='#5a3b22', h=165)), ('edmund', dict(coat='#8a4a2f', hair='#4a4038', h=100))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def minus(n): return str(n).replace('-', '−')
-
-
-def lamp(x, y, n, r=20, number=True):
-    """A lamp with its number: the brighter, the larger the disc of light in it."""
-    g = disc(x, y, r, '#222c42', f'stroke="{INK}" stroke-width="2"')
-    if n: g += disc(x, y, r*(.45+.05*n), '#ffcf5a')
-    return g+(text(x, y+6, minus(n), 17, INK if n else PAPER) if number else '')
-
-
-def handle(x, y, n, c, r=16):
-    return disc(x, y, r, PAPER, f'stroke="{c}" stroke-width="4"')+text(x, y+6, minus(n), 17, c)
+TEXT = {
+    'en': dict(
+        roads=['East-and-West', 'North-and-South'], village=['the village', 'of both'], picnic='picnic', sets=['union', 'sum', 'intersection'], kinds=['no subspace', 'subspace', 'subspace'],
+        floor='floor: z = 0', wall='wall: y = 0', board='skirting board', ways=['first way', 'second way'], on=['from the floor', 'from the wall'], street='street (1, 0)', lean='leaning street (1, 1)',
+        two='twice (1, 0)', one='once (1, 1)', speakers=['left', 'right'], parts=['what is heard', 'the same', 'opposite'],
+        road=[('Union', 'not closed under sums'), ('Sum', 'smallest with both'), ('Intersection', 'all equations at once'),
+              ('Only 0 shared', 'one address'), ('Three parts', 'test against the sum'), ('Same, opposite', 'split and put together')],
+        titles=['Two crossing roads and a place away from both, reached by two steps east and three north', 'A cross, a full plane and a single point',
+                'A floor and a wall that meet in a line', 'Two drawings of a room with two different ways to the same point', 'A leaning grid with a path of two steps along and one step up',
+                'Three pairs of bars: 5 and 1 is 3 and 3 plus 2 and minus 2', 'Six steps from the union to the splitting']),
+    'vi': dict(
+        roads=['Đông Tây', 'Nam Bắc'], village=['làng chung', 'của hai nước'], picnic='dã ngoại', sets=['hợp', 'tổng', 'giao'], kinds=['không phải không gian con', 'không gian con', 'không gian con'],
+        floor='sàn: z = 0', wall='tường: y = 0', board='chân tường', ways=['cách thứ nhất', 'cách thứ hai'], on=['của sàn', 'của tường'], street='phố (1; 0)', lean='phố nghiêng (1; 1)',
+        two='hai lần (1; 0)', one='một lần (1; 1)', speakers=['trái', 'phải'], parts=['tiếng nghe được', 'giống nhau', 'đối nhau'],
+        road=[('Hợp', 'cộng thì ra ngoài'), ('Tổng', 'nhỏ nhất chứa cả hai'), ('Giao', 'mọi phương trình'),
+              ('Chỉ chung số 0', 'một địa chỉ'), ('Ba phần', 'so với tổng phần kia'), ('Giống và đối', 'tách rồi ghép lại')],
+        titles=['Hai con đường cắt nhau và một chỗ ở ngoài cả hai, cách hai bước về phía đông và ba bước lên phía bắc', 'Một chữ thập, một mặt phẳng tô kín và một điểm',
+                'Sàn và tường gặp nhau theo một đường thẳng', 'Hai hình vẽ căn phòng với hai lối đi khác nhau đến cùng một điểm', 'Tấm lưới nghiêng với lối đi hai bước ngang và một bước nghiêng',
+                'Ba cặp cột: 5 và 1 bằng 3 và 3 cộng với 2 và trừ 2', 'Sáu bước từ hợp đến phép tách']),
+}
 
 
-def board(x, y, r, c, s=52, shut=False):
-    """Three rows and three columns: her handles at the left (blue), his handles above (red)."""
-    g = rect(x-s*.55, y-s*.55, 2*s+s*1.1, 2*s+s*1.1, '#e9dcc0', f'rx="8" stroke="{INK}" stroke-width="2"')
-    for i, a in enumerate(r): g += line(x-s*1.1, y+s*i, x+2*s, y+s*i, BLUE, 3)+handle(x-s*1.1, y+s*i, a, BLUE)
-    for j, b in enumerate(c): g += line(x+s*j, y-s*1.1, x+s*j, y+2*s, RED, 3, 'stroke-dasharray="6 4"')+handle(x+s*j, y-s*1.1, b, RED)
-    g += ''.join(lamp(x+s*j, y+s*i, a+b) for i, a in enumerate(r) for j, b in enumerate(c))
-    if shut: g += rect(x+2*s-13, y-s*1.1-46, 26, 20, GOLD, f'rx="3" stroke="{INK}" stroke-width="2"')+f'<path d="M{x+2*s-7} {y-s*1.1-46} v-6 a7 7 0 0 1 14 0 v6" fill="none" stroke="{INK}" stroke-width="3"/>'
-    return g
+def row(num, v):
+    return '(' + ('; ' if num(.5) == '0,5' else ', ').join(num(x) for x in v) + ')'
 
 
-# ---- 1: the two of them and the wires
-b = [rect(0, 0, 720, 370, '#cfdcec'), rect(0, 300, 720, 70, '#c9a878')]
-rows, cols, X, Y, S = (3, 0, 3, 1), (4, 1, 4, 1, 4, 1), 250, 48, 56
-for i, a in enumerate(rows): b += [line(200, Y+S*i, X+S*5+20, Y+S*i, BLUE, 3), handle(196, Y+S*i, a, BLUE)]
-for j, c in enumerate(cols): b += [line(X+S*j, Y-22, X+S*j, Y+S*3+50, RED, 3, 'stroke-dasharray="6 4"'), handle(X+S*j, Y+S*3+56, c, RED)]
-b += [lamp(X+S*j, Y+S*i, a+c, 17, False) for i, a in enumerate(rows) for j, c in enumerate(cols)]
-b += [person(TALL, 110, 352, 1.15, 1, 60), person(SHORT, 620, 352, 1.15, -1, 40)]
-save('1-wires.svg', 720, 370, b, 'Over a square hang 24 lamps at the crossings of four blue wires from left to right and six broken red wires from front to back. A very tall person stands at the handles of the rows, and a very short one at the handles of the columns')
+def picnic(t, num):
+    s, u = Sheet(700, 380), 62
+    x0, y0 = 250, 296
 
-# ---- 2: across plus down is a tablecloth
-b = []
-for x, r, c in ((88, CLOTH[0], (0, 0, 0)), (338, (0, 0, 0), CLOTH[1]), (588, *CLOTH)): b.append(board(x, 84, r, c, 50))
-b += [text(236, 144, '+', 34), text(486, 144, '=', 34)]
-save('2-cloth.svg', 720, 226, b, 'Three boards of nine lamps. Bright stripes across, plus bright stripes down, is a tablecloth with the brightest lamps where two stripes meet')
+    def at(x, y):
+        return x0 + u * x, y0 - u * y
 
-# ---- 3: three ways to one tablecloth
-b = [board(x, 126, r, c, 50, k == 2) for k, (x, r, c) in enumerate(((88, *CLOTH), (338, (4, 1, 4), (1, -1, 1)), (588, (5, 2, 5), (0, -2, 0))))]
-save('3-ways.svg', 720, 268, b, 'The same tablecloth on three boards. The handles of the rows are 3, 0, 3, then 4, 1, 4, then 5, 2, 5. The handles of the columns are 2, 0, 2, then 1, −1, 1, then 0, −2, 0. On the third board a padlock hangs on the last column')
+    s.rect(0, 0, 700, 380, '#e6efd9', r=0)
+    s.line(*at(-4, 0), *at(7, 0), '#e8d8b0', 26)
+    s.line(*at(0, -1.3), *at(0, 4.7), '#cdd9ea', 26)
+    s.text(at(4.7, 0)[0], y0 + 36, t['roads'][0], bold=True)
+    s.text(x0 - 24, 26, t['roads'][1], at='end', bold=True)
+    s.arrow(*at(0, 0), *at(PICNIC[0], 0), ORANGE, 4.5, head=14)
+    s.arrow(*at(0, 0), *at(0, PICNIC[1]), BLUE, 4.5, head=14)
+    s.line(*at(PICNIC[0], 0), *at(*PICNIC), BLUE, 2, '6 5')
+    s.line(*at(0, PICNIC[1]), *at(*PICNIC), ORANGE, 2, '6 5')
+    s.arrow(*at(0, 0), *at(1.97, 2.955), INK, 4, head=14)
+    s.dot(*at(0, 0), INK, 8)
+    s.text(x0 - 24, y0 + 34, t['village'][0], at='end', size=15)
+    s.text(x0 - 24, y0 + 53, t['village'][1], at='end', size=15)
+    x, y = at(*PICNIC)
+    for i in range(4):
+        for j in range(4):
+            s.rect(x + 8 + 11 * i, y - 40 + 11 * j, 11, 11, '#d9534f' if (i + j) % 2 else '#fff', r=0)
+    s.rect(x + 8, y - 40, 44, 44, stroke=INK, r=0)
+    s.text(x + 66, y - 20, f"{t['picnic']} {row(num, PICNIC)}", at='start', bold=True)
+    s.text(at(1, 0)[0], y0 - 18, row(num, (2, 0)), size=15, bold=True)
+    s.text(x0 - 18, at(0, 1.6)[1], row(num, (0, 3)), size=15, at='end', bold=True)
+    return s
 
-# ---- 4: the cross, and the whole map
-U, b = 34, []
-for k, x in enumerate((100, 420)):
-    y = 150
-    b.append(rect(x-2*U, y-4*U, 6*U, 6*U, '#fbf6e8', f'stroke="{SOFT}"'))
-    if k: b.append(rect(x-2*U, y-4*U, 6*U, 6*U, GREEN, 'opacity=".25"'))
-    b += [line(x-2*U, y-U*i, x+4*U, y-U*i, '#d9cfb8', 1) for i in range(-1, 4)]+[line(x+U*i, y-4*U, x+U*i, y+2*U, '#d9cfb8', 1) for i in range(-1, 4)]
-    b += [line(x-2*U, y, x+4*U, y, BLUE, 7), line(x, y-4*U, x, y+2*U, RED, 7, 'stroke-dasharray="14 6"')]
-    if k: b += [arrow(x, y, x+2*U, y, INK, 4, 12), arrow(x+2*U, y, x+2*U, y-3*U, INK, 4, 12), disc(x+2*U, y-3*U, 8, GOLD, f'stroke="{INK}" stroke-width="2"')]
-    else: b += [disc(x+2*U, y-3*U, 8, PAPER, f'stroke="{INK}" stroke-width="2"'), text(x+2*U+22, y-3*U+7, '?', 24)]
-save('4-cross.svg', 590, 232, b, 'Two maps. On the left a street and an alley form a cross, and a point beside it has a question mark. On the right the whole map is coloured, and two steps along and three steps up lead to the point')
 
-# ---- 5: the trick
-r, c, S, X, Y, b = (1, 4, 6), (2, 5, 8), 70, 130, 90, []
-b.append(rect(X-S/2, Y-S/2, 3*S, 3*S, '#fffdf2', f'stroke="{INK}" stroke-width="3"'))
-b += [line(X-S/2+S*i, Y-S/2, X-S/2+S*i, Y+S*2.5, INK, 2)+line(X-S/2, Y-S/2+S*i, X+S*2.5, Y-S/2+S*i, INK, 2) for i in (1, 2)]
-b += [text(X-S*.95, Y+S*i+8, a, 24, '#a89f8c') for i, a in enumerate(r)]+[text(X+S*j, Y-S*.72, a, 24, '#a89f8c') for j, a in enumerate(c)]
-ring = {(0, 1), (1, 2), (2, 0)}
-for i, p in enumerate(r):
-    for j, q in enumerate(c):
-        x, y, on = X+S*j, Y+S*i, (i, j) in ring
-        b.append(text(x, y+10, p+q, 28, INK if on else GREY))
-        b.append(disc(x, y, 27, 'none', f'stroke="{RED}" stroke-width="5"') if on else line(x-20, y+20, x+20, y-20, GREY, 2))
-b.append(text(440, Y+S+12, '6 + 12 + 8 = 26', 28))
-save('5-trick.svg', 580, 290, b, 'A square with the numbers 3, 6, 9, then 6, 9, 12, then 8, 11, 14. The numbers 6, 12 and 8 have a ring, the others are crossed out, and beside it stands 6 plus 12 plus 8 is 26')
+def three_sets(t, num):
+    s = Sheet(700, 270)
+    for k in range(3):
+        x, y = 120 + 230 * k, 134
+        s.rect(x - 90, y - 90, 180, 180, BLUE if k == 1 else '#ffffff', GREY, 1.5, 4, .28 if k == 1 else 1)
+        for a, b in ((90, 0), (0, 90)):
+            s.line(x - a, y - b, x + a, y + b, BLUE if k == 0 else GREY, 7 if k == 0 else 1.5, None if k == 0 else '4 4')
+        if k == 2:
+            s.dot(x, y, BLUE, 9)
+        s.text(x, 28, t['sets'][k], bold=True)
+        s.text(x, 254, t['kinds'][k], size=15)
+    return s
 
-# ---- the play, standing still
-b = [board(100, 94, (3, 0, 3), (0, 0, 0), 62)]
-b += [text(100+62*j+27, 94+62*i-14, a+q, 15, RED) for i, a in enumerate(CLOTH[0]) for j, q in enumerate(CLOTH[1])]
-b.append(text(330, 176, '?', 70, RED))
-save('play-still.svg', 400, 264, b, 'A board of nine lamps with bright stripes across. Small red numbers beside the lamps show the tablecloth that is wanted')
+
+def room(s, x0, y0, u, wide=3.0, deep=3.0, high=3.3):
+    """x runs along the skirting board to the right, y comes to the front, z goes up"""
+    def at(x, y, z):
+        return x0 + u * (x - .4 * y), y0 + u * (.42 * y - z)
+    s.poly([at(0, 0, 0), at(wide, 0, 0), at(wide, deep, 0), at(0, deep, 0)], ORANGE, GREY, 1.5, opacity=.2)
+    s.poly([at(0, 0, 0), at(wide, 0, 0), at(wide, 0, high), at(0, 0, high)], BLUE, GREY, 1.5, opacity=.16)
+    s.line(*at(0, 0, 0), *at(wide, 0, 0), INK, 5)
+    return at
+
+
+def corner(t, num):
+    s = Sheet(700, 330)
+    at = room(s, 200, 198, 58, 6, 4, 3)
+    s.text(*at(3, 0, 1.6), t['wall'], bold=True)
+    s.text(*at(3, 2.4, 0), t['floor'], bold=True)
+    s.text(at(3, 0, 0)[0], at(3, 0, 0)[1] - 10, t['board'], size=15)
+    x, y = at(0, 0, 0)
+    s.dot(x, y, INK, 6)
+    s.text(x - 12, y - 4, row(num, (0, 0, 0)), at='end', size=15)
+    s.arrow(*at(6.05, 0, 0), *at(6.6, 0, 0), INK, 2)
+    s.text(at(6.7, 0, 0)[0], y + 5, 'x', at='start', italic=True)
+    s.arrow(*at(0, 4.05, 0), *at(0, 4.6, 0), INK, 2)
+    s.text(at(0, 4.6, 0)[0] - 10, at(0, 4.6, 0)[1] + 4, 'y', at='end', italic=True)
+    s.arrow(*at(0, 0, 3.03), *at(0, 0, 3.3), INK, 2)
+    s.text(x - 12, at(0, 0, 3.2)[1] + 4, 'z', at='end', italic=True)
+    return s
+
+
+def two_ways(t, num):
+    s = Sheet(700, 370)
+    for k, (f, w) in enumerate(WAYS):
+        at = room(s, 118 + 350 * k, 218, 56, 3.2, 3)
+        s.text(175 + 350 * k, 26, t['ways'][k], bold=True)
+        s.arrow(*at(0, 0, 0), *at(*f), ORANGE, 5, head=15)
+        s.arrow(*at(*f), *at(*HOUSE), BLUE, 5, head=15)
+        s.dot(*at(*HOUSE), INK, 8)
+        s.line(*at(*f), *at(1 - f[0], 2, 0), GREY, 2, '5 5')
+        s.text(at(.62, 2, 0)[0], at(0, 2, 0)[1] + 20, row(num, (1, 0, 0)), size=14)
+        s.text(at(*HOUSE)[0] + 14, at(*HOUSE)[1] + 5, row(num, HOUSE), at='start', bold=True, size=16)
+        s.dot(*at(0, 0, 0), INK, 6)
+        for i, (v, colour) in enumerate(((f, ORANGE), (w, BLUE))):
+            y = 322 + 25 * i
+            s.line(50 + 350 * k, y - 5, 80 + 350 * k, y - 5, colour, 6)
+            s.text(90 + 350 * k, y, f"{t['on'][i]} {row(num, v)}", at='start', size=16)
+    return s
+
+
+def leaning(t, num):
+    s, u = Sheet(700, 330), 78
+    x0, y0 = 220, 236
+
+    def at(a, b):
+        return x0 + u * (a + b), y0 - u * b
+
+    s.add('<clipPath id="c"><rect x="10" y="10" width="680" height="310"/></clipPath><g clip-path="url(#c)">')
+    for k in range(-9, 10):
+        s.line(*at(k, -4), *at(k, 5), '#f0c79c' if k else ORANGE, 1.5 if k else 3)
+        s.line(*at(-9, k), *at(12, k), '#b5cde8' if k else BLUE, 1.5 if k else 3)
+    s.add('</g>')
+    b = CORNER[1]
+    a = CORNER[0] - b
+    s.arrow(x0, y0, *at(a, 0), BLUE, 5.5, head=16)
+    s.arrow(*at(a, 0), *at(a, b), ORANGE, 5.5, head=16)
+    s.dot(x0, y0, INK, 7)
+    s.dot(*at(a, b), INK, 7)
+    for x, y, words, where, bold in ((at(a, b)[0] + 14, at(a, b)[1] - 12, row(num, CORNER), 'start', True), (at(1, 0)[0], y0 + 26, t['two'], 'middle', False), (at(2, .5)[0] + 16, at(2, .5)[1] + 8, t['one'], 'start', False),
+                                     (668, y0 + 26, t['street'], 'end', True), (at(0, 2.45)[0] - 14, at(0, 2.45)[1], t['lean'], 'end', True)):
+        wide = 8.8 * len(words) + 8
+        s.rect(x - 4 - {'start': 0, 'middle': wide / 2 - 4, 'end': wide - 8}[where], y - 17, wide, 23, '#ffffff', opacity=.92)
+        s.text(x, y, words, at=where, size=16, bold=bold)
+    return s
+
+
+def speakers(t, num):
+    s, u = Sheet(700, 320), 30
+    same, other = split(SOUND)
+    for k, v in enumerate((SOUND, same, other)):
+        x, y0 = 60 + 230 * k, 206
+        s.text(x + 60, 26, t['parts'][k], bold=True)
+        for j in range(2):
+            n = int(v[j])
+            left = x + 68 * j
+            s.rect(left, y0 - u * max(n, 0), 52, u * abs(n), (INK, BLUE, ORANGE)[k], r=2, opacity=.75)
+            s.text(left + 26, y0 - u * n - 8 if n > 0 else y0 - u * n + 20, num(n), bold=True, size=18)
+            s.text(left + 26, 306, t['speakers'][j], size=15)
+        s.line(x - 14, y0, x + 134, y0, INK, 1.5)
+        if k < 2:
+            s.text(x + 178, 150, '=+'[k], size=32, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [picnic, three_sets, corner, two_ways, leaning, speakers, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
