@@ -1,58 +1,77 @@
-"""The numbers of A1 13.1: the egg, the two lines on the door, and the cross that is turned.
-
-One square on the floor is as wide as a hand. The first number goes to the right and the second goes up, to the door.
-"""
+"""The numbers of A1 13.1: a disc, a loaf, and the cross that stays a cross."""
 from math import acos, atan2, cos, degrees, hypot, isclose, pi, radians, sin, sqrt
 
-GATE = ((3, 4), (0, 5))  # the rows
+A = ((3, 0), (4, 5))          # the machine that ruins the lunch
+WIDE = ((3, 0), (0, 1))
+SLANT = ((1, 2), (0, 1))
+FLAT = ((2, 0), (0, 0))
+QUARTER = ((0, -1), (1, 0))   # a turn by 90 degrees
 
 
-def go(p, m=GATE):
-    return tuple(a*p[0]+b*p[1] for a, b in m)
+def go(m, p):
+    """The arrow p goes through the machine m."""
+    return tuple(sum(a * x for a, x in zip(row, p, strict=True)) for row in m)
 
 
-def between(p, q):
-    return degrees(acos((p[0]*q[0]+p[1]*q[1])/hypot(*p)/hypot(*q)))
+def dot(p, q):
+    return sum(a * b for a, b in zip(p, q, strict=True))
 
 
-def cross(f, m=GATE):
-    """The two rods that come out when the cross is turned by f degrees to the left."""
-    f = radians(f)
-    return go((cos(f), sin(f)), m), go((-sin(f), cos(f)), m)
+def gram(m):
+    """A transposed times A: the products of the columns with each other."""
+    c = list(zip(*m, strict=True))
+    return tuple(tuple(dot(p, q) for q in c) for p in c)
 
 
-# The egg: walk round the plate and measure the half length and the half width.
-ring = [go((cos(t*pi/3600), sin(t*pi/3600))) for t in range(3600)]
-long, short = max(ring, key=lambda p: hypot(*p)), min(ring, key=lambda p: hypot(*p))
-assert isclose(hypot(*long), 3*sqrt(5), abs_tol=1e-5) and isclose(hypot(*short), sqrt(5), abs_tol=1e-5)
-assert round(3*sqrt(5), 2) == 6.71 and round(sqrt(5), 2) == 2.24 and 13.4 < 6*sqrt(5) < 13.5 and 4.4 < 2*sqrt(5) < 4.5
-assert isclose(3*sqrt(5)*sqrt(5), 15) and 3*5-4*0 == 15
-assert isclose(long[1]/long[0], 1, abs_tol=.02) and isclose(short[0]/short[1], -1, abs_tol=.02)
+def values(m):
+    """The two singular values of a machine with four numbers."""
+    (a, b), (_, d) = gram(m)
+    r = sqrt((a - d) ** 2 + 4 * b * b)
+    return sqrt((a + d + r) / 2), sqrt(max(0.0, (a + d - r) / 2))
 
-# Oliver sends the two lines of the door.
-assert go((3, 3)) == (21, 15) and go((-3, 3)) == (3, 15)
-assert round(between((21, 15), (3, 15))) == 43 and int(hypot(21, 15)) == 25
 
-# Alice turns the cross.
-assert go((1, 0)) == (3, 0) and go((0, 1)) == (4, 5) and go((-1, 0)) == (-3, 0)
-print([(f, round(between(*cross(f)), 1)) for f in range(0, 91, 15)])
-assert round(between(*cross(0)), 1) == 51.3 and round(between(*cross(90)), 1) == 128.7
-angles = [between(*cross(f)) for f in range(91)]
-assert [round(angles[f], 1) for f in range(0, 91, 15)] == [51.3, 39.2, 37.1, 43.2, 62.4, 99.1, 128.7]
-assert angles[71] < 90 < angles[72] and round(degrees(atan2(3, 1)), 1) == 71.6 and round(angles[22]) == 37
-assert go((1, 3)) == (15, 15) and go((-3, 1)) == (-5, 5) and 15*-5+15*5 == 0
+def best_turn(m):
+    """The direction of the longest arrow, in degrees."""
+    (a, b), (_, d) = gram(m)
+    return degrees(atan2(2 * b, a - d) / 2)
 
-# The secret: the table that is made of the gate and its mirror image.
-AtA = [[sum(GATE[k][i]*GATE[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
-assert AtA == [[9, 12], [12, 41]] and go((1, 3), AtA) == (45, 135) and go((-3, 1), AtA) == (-15, 5)
-assert go((1, 0)) == (3, 0) and go((2, 1)) == (10, 5)  # the arrows that keep their direction, with 3 and 5
 
-# Puzzles. 1: a gate with the rows 0 2 and 3 0. 2: a quarter turn and twice as large. 3: the slide.
-assert go((1, 0), ((0, 2), (3, 0))) == (0, 3) and go((0, 1), ((0, 2), (3, 0))) == (2, 0) and 0*0-2*3 == -6
-assert all(isclose(between(*cross(f, ((0, -2), (2, 0)))), 90) for f in range(91))
-SLIDE = ((1, 1), (0, 1))
-assert isclose(between(*cross(0, SLIDE)), 45) and isclose(between(*cross(90, SLIDE)), 135)
-assert go((1, 1), SLIDE) == (2, 1) and go((-1, 1), SLIDE) == (0, 1) and round(between((2, 1), (0, 1)), 1) == 63.4
-best = min(range(0, 9001), key=lambda n: abs(between(*cross(n/100, SLIDE))-90))/100
-assert round(best, 1) == 58.3
-print('ok', best)
+def cross(m, turn):
+    """The two arms that come out if the cross goes in turned by so many degrees."""
+    t = radians(turn)
+    return go(m, (cos(t), sin(t))), go(m, (-sin(t), cos(t)))
+
+
+def corner(p, q):
+    return degrees(acos(dot(p, q) / hypot(*p) / hypot(*q)))
+
+
+TURNS = (0, 15, 30, 45, 60, 75, 90)
+TABLE = [(t, hypot(*cross(A, t)[0]), hypot(*cross(A, t)[1]), corner(*cross(A, t))) for t in TURNS]
+S1, S2 = values(A)
+
+if __name__ == '__main__':
+    assert go(A, (1, 0)) == (3, 4) and go(A, (0, 1)) == (0, 5)
+    assert hypot(3, 4) == 5
+    assert [(t, round(a, 2), round(b, 2), round(c, 1)) for t, a, b, c in TABLE] == [
+        (0, 5.0, 5.0, 36.9), (15, 5.92, 3.87, 40.9), (30, 6.51, 2.77, 56.3), (45, 6.71, 2.24, 90.0),
+        (60, 6.51, 2.77, 123.7), (75, 5.92, 3.87, 139.1), (90, 5.0, 5.0, 143.1)]
+    assert isclose(TABLE[0][3] + TABLE[-1][3], 180)
+    assert gram(A) == ((25, 20), (20, 25))
+    assert go(gram(A), (1, 1)) == (45, 45) and go(gram(A), (-1, 1)) == (-5, 5)
+    assert isclose(S1, sqrt(45)) and isclose(S2, sqrt(5)) and isclose(S1, 3 * S2)
+    assert (round(S1, 2), round(S2, 2)) == (6.71, 2.24)
+    longest = max(hypot(*go(A, (cos(i * pi / 1800), sin(i * pi / 1800)))) for i in range(3600))
+    assert isclose(longest, S1, rel_tol=1e-6)
+    # eigenvectors: the line stays, and the numbers are 3 and 5
+    assert go(A, (1, -2)) == (3, -6) and go(A, (0, 1)) == (0, 5) and dot((1, -2), (0, 1)) != 0
+    assert values(QUARTER) == (1, 1) and gram(QUARTER) == ((1, 0), (0, 1))
+    assert values(((-3, 0), (0, 2))) == (3, 2)
+    # the loaf has 15 times the area and not 25
+    assert isclose(S1 * S2, 15) and 3 * 5 - 0 * 4 == 15
+    assert values(WIDE) == (3, 1) and values(FLAT) == (2, 0)
+    assert isclose(best_turn(SLANT), 67.5) and round(corner(*cross(SLANT, 67.5)), 6) == 90
+    assert [round(s, 2) for s in values(SLANT)] == [2.41, 0.41]
+    # think about it: 0 2 / 1 0 has 2 and 1; the machine 1 1 / 1 1 has 2 and 0
+    assert values(((0, 2), (1, 0))) == (2, 1)
+    assert values(((1, 1), (1, 1))) == (2, 0)
