@@ -1,88 +1,89 @@
-"""The numbers of A1 14.5: what a pole keeps and what it loses, the line of the observatory, the notebook, and a cup made of dots."""
+"""The numbers of A1 14.5: what a line keeps and loses, a line that moves away, the loss for each k, the regression line, and a roll of paper."""
 import runpy
-from math import atan, cos, degrees, isclose, pi, radians, sin, sqrt
+from math import cos, dist, hypot, pi, sin, sqrt
 from pathlib import Path
 
-HERE = Path(__file__).parent
-SEEDLINGS = [(1, 2), (3, 4), (4, 5), (5, 8), (7, 6)]
-C = [(x-4, y-5) for x, y in SEEDLINGS]
-assert [sum(c) for c in zip(*C, strict=True)] == [0, 0]
-WHOLE = [x*x+y*y for x, y in C]
-assert WHOLE == [18, 2, 0, 10, 10] and sum(WHOLE) == 40
+FOUR = runpy.run_path(str(Path(__file__).parent.with_name('04-pca-svd') / 'sums.py'))
+THREE = runpy.run_path(str(Path(__file__).parent.with_name('03-principal-components') / 'sums.py'))
+LEAVES, FIVE, IRIS, mean, centred, cov, scores, directions, svd, rebuilt, dot = (FOUR[k] for k in ('LEAVES', 'FIVE', 'IRIS', 'mean', 'centred', 'cov', 'scores', 'directions', 'svd', 'rebuilt', 'dot'))
+W1, W2, unit = (THREE[k] for k in ('W1', 'W2', 'unit'))
 
 
-def kept(deg): return [(x*cos(radians(deg))+y*sin(radians(deg)))**2 for x, y in C]
-def lost(deg): return [(y*cos(radians(deg))-x*sin(radians(deg)))**2 for x, y in C]
-def upright(slope): return [(y-slope*x)**2 for x, y in C]
+def kept(rows, w):
+    """For each centred row the square of its score along the unit vector w."""
+    return [a * a for a in scores(rows, w)]
 
 
-assert all(isclose(a, b, abs_tol=1e-9) for a, b in zip(kept(45), (18, 2, 0, 8, 8), strict=True))
-assert all(isclose(a, b, abs_tol=1e-9) for a, b in zip(lost(45), (0, 0, 0, 2, 2), strict=True))
-assert all(isclose(sum(kept(t))+sum(lost(t)), 40) for t in range(180))
-assert max(range(180), key=lambda t: sum(kept(t))) == min(range(180), key=lambda t: sum(lost(t))) == 45
-assert isclose(sum(kept(0)), 20) and isclose(sum(lost(0)), 20) and isclose(sum(kept(135)), 4)
-assert isclose(kept(0)[3], 1) and isclose(lost(0)[3], 9)
-# the way of the observatory: straight along the path for "tall"
-SLOPE = sum(x*y for x, y in C)/sum(x*x for x, y in C)
-FLAT = degrees(atan(SLOPE))
-assert SLOPE == .8 and isclose(sum(upright(.8)), 7.2) and isclose(sum(upright(1)), 8) and round(45-FLAT, 1) == 6.3
-assert round(sum(lost(FLAT)), 2) == 4.39 and round(sum(kept(FLAT)), 2) == 35.61
-assert [round(sqrt(sum(x*x for x in v)), 9) for v in ([3, 1], [1, 3])] == [round(sqrt(10), 9)]*2
-# a pole that is moved aside by one step loses five more
-P = [(y-x)/sqrt(2) for x, y in C]
-assert isclose(sum((p-1)**2 for p in P), 4+5)
-# puzzle 1
-assert 20*(2+.5) == 50 and 20*.5 == 10
-
-# ---- the notebook: two wheels are kept, two are lost, and each flower has a thread
-IRIS = runpy.run_path(str(HERE.parent/'01-data-matrix'/'sums.py'))['IRIS']
-W = [w for _, w in runpy.run_path(str(HERE.parent/'04-pca-svd'/'sums.py'))['W']]
-M = [sum(c)/150 for c in zip(*IRIS, strict=True)]
-Z = [[sum((a-m)*b for a, m, b in zip(r, M, w, strict=True)) for w in W] for r in IRIS]
-THREAD = [sqrt(z[2]**2+z[3]**2) for z in Z]
-KEPT, LOST = sum(z[0]**2+z[1]**2 for z in Z), sum(t*t for t in THREAD)
-assert round(KEPT, 1) == 666.2 and round(LOST, 1) == 15.2 and round(KEPT+LOST, 1) == 681.4
-assert round(100*KEPT/(KEPT+LOST), 1) == 97.8
-LONGEST = max(range(150), key=THREAD.__getitem__)
-assert LONGEST+1 == 101 and round(THREAD[LONGEST], 2) == .76 and IRIS[LONGEST] == (6.3, 3.3, 6.0, 2.5)
-assert sum(t < .5 for t in THREAD) == 132
+def lost(rows, w, h=0):
+    """For each row the square of the way at a right angle to the line along w that passes the middle at the distance h (two features)."""
+    n = (-w[1], w[0])
+    return [(dot(z, n) - h) ** 2 for z in centred(rows)]
 
 
-# ---- the play: a cup in a cloud
-def cup():
-    """Dots on the outline of a cup, nearly in one plane, turned by (A0, B0) in space."""
-    flat = [(-1, 1-.2*k) for k in range(8)]+[(1, 1-.2*k) for k in range(8)]
-    flat += [(-.8, -.6), (.8, -.6)]+[(-.6+.2*k, -.75) for k in range(7)]+[(-.8+.2*k, 1) for k in range(9)]
-    flat += [(1+.55*cos(pi*(k/8-.5)), .3+.45*sin(pi*(k/8-.5))) for k in range(9)]
-    mx, my = (sum(c)/len(flat) for c in zip(*flat, strict=True))
-    r, u, n = basis(A0, B0)
-    return [tuple((x-mx)*r[j]+(y-my)*u[j]+.11*((7*i) % 5-2)*n[j] for j in range(3)) for i, (x, y) in enumerate(flat)]
+def losses(rows):
+    """The sum of the squares that the best flat of dimension 0, 1, 2, ... loses."""
+    s = svd(centred(rows))[1]
+    return [sum(x * x for x in s[k:]) for k in range(len(s) + 1)]
 
 
-def basis(a, b):
-    a, b = radians(a), radians(b)
-    return (cos(a), 0, -sin(a)), (-sin(a)*sin(b), cos(b), -cos(a)*sin(b)), (sin(a)*cos(b), sin(b), cos(a)*cos(b))
+def slope(rows):
+    """The regression line: the slope and the height at 0, for the second feature from the first."""
+    s, m = cov(rows), mean(rows)
+    return s[0][1] / s[0][0], m[1] - s[0][1] / s[0][0] * m[0]
 
 
-def share(points, a, b):
-    """The part of the squares that a flat picture keeps if you look along the direction (a, b)."""
-    n = basis(a, b)[2]
-    m = [sum(c)/len(points) for c in zip(*points, strict=True)]
-    all_, off = 0, 0
-    for p in points:
-        d = [x-y for x, y in zip(p, m, strict=True)]
-        all_ += sum(x*x for x in d)
-        off += sum(x*y for x, y in zip(d, n, strict=True))**2
-    return 1-off/all_
+def roll(a):
+    """The point at the angle a (in turns) on a rolled sheet: the radius is 1 at the start and grows by 1 with each turn."""
+    return (1 + a) * cos(2 * pi * a), (1 + a) * sin(2 * pi * a)
 
 
-A0, B0 = 60, -25
-CUP = cup()
-BALL = [(s*x, t*y, 0) for x, y in ((1, 1),) for s in (1, -1) for t in (1, -1)]
-BALL = BALL+[(z, x, y) for x, y, z in BALL]+[(y, z, x) for x, y, z in BALL]
-assert len(BALL) == 12 and all(isclose(share(BALL, a, b), 2/3) for a in range(-90, 91, 15) for b in range(-90, 91, 15))
-GRID = {(a, b): share(CUP, a, b) for a in range(-90, 91, 5) for b in range(-90, 91, 5)}
+def along_roll(a, b, steps=4000):
+    p = [roll(a + (b - a) * i / steps) for i in range(steps + 1)]
+    return sum(dist(x, y) for x, y in zip(p, p[1:], strict=False))
+
+
+A, B = 1.125, 2.125  # two places on the roll, one turn apart
+
 if __name__ == '__main__':
-    best = max(GRID, key=GRID.get)
-    print(len(CUP), best, GRID[best], 'start', GRID[0, 0], 'worst', min(GRID.values()), 'over 96:', [k for k in GRID if GRID[k] > .96])
+    near = lambda v, w: all(abs(a - b) < 1e-9 for a, b in zip(v, w, strict=True))
+    z = centred(LEAVES)
+    assert near([dot(q, q) for q in z], [18, 2, 0, 10, 10])
+    assert near(kept(LEAVES, W1), [18, 2, 0, 8, 8]) and near(lost(LEAVES, W1), [0, 0, 0, 2, 2])
+    # leaf 4: the shadow is (2, 2), and the short way goes from (1, 3) to it
+    a = scores(LEAVES, W1)[3]
+    assert near([a * w for w in W1], (2, 2)) and near([dist((1, 3), (2, 2)) ** 2], [2]) and dist((1, 3), (1, 1)) ** 2 == 4
+    # kept and lost for each angle
+    for t, k in ((0, 20), (45, 36), (90, 20), (135, 4)):
+        assert near([sum(kept(LEAVES, unit(t))), sum(lost(LEAVES, unit(t)))], (k, 40 - k))
+    assert all(abs(sum(kept(LEAVES, unit(t))) + sum(lost(LEAVES, unit(t))) - 40) < 1e-9 for t in range(181))
+    # the line that moves away from the middle: 4 + 5 h^2
+    assert near([sum(lost(LEAVES, W1, h)) for h in (0, 1, 2)], (4, 9, 24))
+    # the five irises: the loss for k = 0, 1, 2, 3, 4
+    q = losses(FIVE)
+    assert [round(x, 2) for x in q] == [23.71, .34, .06, 0, 0] and [round(x, 3) for x in q[:4]] == [23.712, .336, .055, .005]
+    assert all(abs(q[k] - 4 * sum(x for x, _ in directions(cov(FIVE))[k:])) < 1e-9 for k in range(5))
+    direct = [sum(sum((a - b) ** 2 for a, b in zip(FIVE[i], rebuilt(FIVE, i, k), strict=True)) for i in range(5)) for k in range(5)]
+    assert near(direct, q)
+    assert [round(sqrt(x / 5), 2) for x in q[:4]] == [2.18, .26, .11, .03]
+    # the first two features of the notebook as a map: what they lose, and what the first and the third lose
+    column = [sum(r[j] ** 2 for r in centred(FIVE)) for j in range(4)]
+    assert round(sum(column), 3) == 23.712
+    pairs = {(i, j): sum(column) - column[i] - column[j] for i in range(4) for j in range(i + 1, 4)}
+    assert round(min(pairs.values()), 2) == round(pairs[2, 3], 2) == 2.24 and round(pairs[0, 1], 2) == 21.47 and round(2.24 / .055) == 41
+    # the regression line
+    a, b = slope(LEAVES)
+    assert (round(a, 9), round(b, 9)) == (.8, 1.8)
+    vertical = lambda m, c: sum((y - m * x - c) ** 2 for x, y in LEAVES)
+    assert near([vertical(1, 1), vertical(.8, 1.8)], (8, 7.2)) and near([vertical(1, 1) / 2, vertical(.8, 1.8) / 1.64], (4, 7.2 / 1.64)) and round(7.2 / 1.64, 2) == 4.39
+    back = cov(LEAVES)[1][1] / cov(LEAVES)[0][1]
+    assert back == 1.25
+    # the roll of paper
+    assert round(dist(roll(A), roll(B)), 9) == 1 and round(along_roll(A, B), 1) == 16.5
+    # a ball: points spread evenly over it have the same share in each direction, so a plane keeps two thirds
+    n = 200
+    ball = [(sqrt(1 - c * c) * cos(2 * pi * j / 40), sqrt(1 - c * c) * sin(2 * pi * j / 40), c) for i in range(n) for j in range(40) for c in [-1 + (2 * i + 1) / n]]
+    v = [sum(p[k] ** 2 for p in ball) / len(ball) for k in range(3)]
+    assert all(abs(x - 1 / 3) < 1e-4 for x in v)
+    # the questions
+    assert near([hypot(3, 4) ** 2 - 4 ** 2], [9])
     print('all numbers of 14.5 agree')
