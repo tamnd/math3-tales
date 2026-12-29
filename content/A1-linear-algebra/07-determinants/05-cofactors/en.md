@@ -203,9 +203,9 @@ But something had been odd at the end, and it came back to her now. When the cle
 ::: card
 **Who was it? · The man who wrote about Alice, and about this**
 
-Charles Dodgson taught mathematics in Oxford. In 1865 his book about a girl called Alice came out, who falls down a rabbit hole, and he signed it with the name Lewis Carroll. One year later he published a way to find a determinant without the endless stairs. One takes the number of each little square of four neighbours in the table and writes these down as a new table, one row smaller. From then on one also divides by the inner numbers of the table before. So the table shrinks until a single number is left. If there is a nought inside, one has to rearrange something first. The method is still called Dodgson condensation.
+Charles Dodgson taught mathematics in Oxford. In 1865 he published a book about a girl called Alice, and he signed it Lewis Carroll. One year later he told the Royal Society about a way to find a determinant without the endless stairs. One takes the number of each little square of four neighbours in the table and writes these down as a new table, one row smaller. From then on one also divides by the inner numbers of the table before. So the table shrinks until a single number is left, unless a nought turns up inside. He called it "a fanciful addition to the processes already in use", and today it has his name.
 
-*Source: MacTutor History of Mathematics, "Charles Lutwidge Dodgson"; Wikipedia, "Dodgson condensation".*
+*Source: MacTutor History of Mathematics, "Charles Lutwidge Dodgson"; C. L. Dodgson, An Elementary Treatise on Determinants, London 1867, Appendix II.*
 :::
 
 ::: card

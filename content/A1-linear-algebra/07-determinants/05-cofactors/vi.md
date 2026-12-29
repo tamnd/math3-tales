@@ -203,9 +203,9 @@ Nhưng lúc sắp về có một chuyện lạ, và giờ cô mới nhớ ra. Kh
 ::: card
 **Người ấy là ai? · Người viết về Alice, và viết cả về chuyện này**
 
-Charles Dodgson dạy toán ở Oxford. Năm 1865 ra đời cuốn sách của ông về một cô bé tên Alice rơi xuống hang thỏ, và ông ký tên là Lewis Carroll. Một năm sau, ông công bố một cách tìm định thức mà không cần những cầu thang bất tận. Lấy con số của từng ô vuông nhỏ gồm bốn số kề nhau trong bảng, rồi viết chúng thành một bảng mới, bớt đi một hàng. Từ đó trở đi còn phải chia cho những số nằm bên trong bảng trước đó. Cứ thế, bảng co dần lại cho đến khi chỉ còn một số. Nếu bên trong có số không thì phải sắp xếp lại đã. Cách ấy đến nay vẫn gọi là phép cô đặc Dodgson.
+Charles Dodgson dạy toán ở Oxford. Năm 1865, ông ra một cuốn sách về một cô bé tên Alice và ký tên là Lewis Carroll. Một năm sau, ông gửi đến Hội Hoàng gia một cách tìm định thức mà không cần những cầu thang bất tận. Lấy con số của từng ô vuông nhỏ gồm bốn số kề nhau trong bảng, rồi viết chúng thành một bảng mới, bớt đi một hàng. Từ đó trở đi còn phải chia cho những số nằm bên trong bảng trước đó. Cứ thế, bảng co dần lại cho đến khi chỉ còn một số, trừ phi bên trong ló ra một số không. Ông gọi nó là "một món thêm thắt cho vui vào những cách đã có", còn ngày nay nó mang tên ông.
 
-*Nguồn: MacTutor History of Mathematics, "Charles Lutwidge Dodgson"; Wikipedia, "Dodgson condensation".*
+*Nguồn: MacTutor History of Mathematics, "Charles Lutwidge Dodgson"; C. L. Dodgson, An Elementary Treatise on Determinants, London 1867, Phụ lục II.*
 :::
 
 ::: card
