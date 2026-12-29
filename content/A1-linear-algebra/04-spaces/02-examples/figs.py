@@ -1,93 +1,200 @@
-"""The pictures of A1 4.2. Each curve is computed from the numbers of the tale."""
-from math import pi, sin
+"""The eight pictures of A1 4.2, drawn from the numbers in sums.py."""
+from math import pi
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import DOWN, FULL, LAMP, MOMENTS, OTHER, UP, WALL_A, WALL_B, add, add_tables, one, times, two, value
 
-MAYOR = ('dealer', dict(coat='#2b2b33', hair='#26211f'))
-ELEANOR = ('nell', dict(coat='#2b3350', hair='#3a2a22', h=132))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def curve(f, x0, x1, y, h, t1, c, w=3, extra=''):
-    """The graph of f from 0 to t1, drawn between x0 and x1 around the line y."""
-    p = ' '.join(f'{x0+(x1-x0)*i/120:.1f},{y-h*f(t1*i/120):.1f}' for i in range(121))
-    return f'<polyline points="{p}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
-
-
-def horn(x, y, s=1.0):
-    """A horn with its mouth to the left; (x, y) is its narrow end."""
-    return (f'<path d="M{x} {y-7*s:.1f} C{x-30*s:.1f} {y-9*s:.1f} {x-44*s:.1f} {y-16*s:.1f} {x-56*s:.1f} {y-30*s:.1f} L{x-56*s:.1f} {y+30*s:.1f} '
-            f'C{x-44*s:.1f} {y+16*s:.1f} {x-30*s:.1f} {y+9*s:.1f} {x} {y+7*s:.1f} Z" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>'
-            f'<ellipse cx="{x-56*s:.1f}" cy="{y}" rx="{9*s:.1f}" ry="{30*s:.1f}" fill="#7a5a1c" stroke="{INK}" stroke-width="2"/>'
-            + rect(x, y-13*s, 20*s, 26*s, '#4a4a55', f'stroke="{INK}"'))
-
-
-# ---- 1: the square
-b = [rect(0, 0, 760, 380, '#e6f1f5'), rect(0, 300, 760, 80, '#d9cba8')]
-for x, w, h, c, r in ((0, 120, 120, '#efe0c0', '#b8452e'), (120, 96, 150, '#f3ead6', '#a63d28'), (216, 124, 110, '#e9d5b0', '#b8452e'), (600, 160, 190, '#efe6d2', '#a63d28')):
-    b += [rect(x, 300-h, w, h, c, f'stroke="{INK}"'), f'<path d="M{x-8} {300-h} L{x+w/2} {300-h-50} L{x+w+8} {300-h} Z" fill="{r}" stroke="{INK}"/>']
-    b += [rect(x+w*k-9, 300-h+28, 18, 24, '#8fb4c4', f'stroke="{INK}"') for k in (.28, .72)]
-b += [rect(664, 240, 34, 60, '#7a4a2b', f'stroke="{INK}"'), line(0, 60, 560, 40, '#8a8a92', 1.5)]
-b += [disc(x, 60-20*x/560+9, 7, '#fff3c9', f'stroke="{INK}"') for x in range(20, 560, 45)]
-b += [line(560, 24, 560, 352, WOOD, 10), horn(548, 92), horn(548, 164)]
-b += [f'<path d="M568 {y} C590 {y} 578 {y+40} 566 {y+60}" fill="none" stroke="{c}" stroke-width="3"/>' for y, c in ((88, INK), (98, RED), (160, RED), (170, INK))]
-b += [line(604, 368, 582, 70, WOOD, 6), line(648, 368, 618, 70, WOOD, 6), *(line(604-22*t, 368-298*t, 648-30*t, 368-298*t, WOOD, 5) for t in (.1, .23, .36, .49, .62, .75, .88))]
-b += [person('oliver', 612, 262, 1.0, -1, 34), line(580, 190, 570, 180, RED, 3)]
-b += [rect(424, 322, 62, 34, '#a07a4e', f'stroke="{INK}"'), person(MAYOR, 455, 322, 1.0, -1, 40), line(396, 356, 396, 232, '#4a4a55', 4), disc(396, 226, 9, '#8a8a92', f'stroke="{INK}"')]
-b += ['<path d="M34 262 H190 V310 H34 Z" fill="#26211f"/><path d="M34 262 L60 236 H190 V262 Z" fill="#3a332f"/>', rect(44, 310, 9, 44, '#26211f'), rect(172, 310, 9, 44, '#26211f'), rect(34, 292, 156, 8, '#5a5048'), disc(112, 281, 4, GOLD)]
-b += [person(ELEANOR, 232, 362, 1.05, 1, -70), person('alice', 330, 366, 1.05, 1, 48)]
-save('1-square.svg', 760, 380, b, 'A square with houses: two horns on one pole, a boy on a ladder with a red wire in his hand, a man in a hat on a box in front of a microphone, a woman beside a closed piano, a girl who points up')
-
-# ---- 2: a hum and its opposite
-b = []
-for k, (f, c) in enumerate(((lambda t: 3*sin(t), BLUE), (lambda t: -3*sin(t), RED), (lambda t: 0*t, INK))):
-    y = 74+132*k
-    b += [line(110, y, 640, y, SOFT, 2), curve(f, 110, 640, y, 16, 4*pi, c, 4), text(80, y+9, ('+', '−', '0')[k], 30, c)]
-    x, v = 110+530*(pi/2)/(4*pi), 16*f(pi/2)
-    if v: b.append(arrow(x, y, x, y-v*.82, c, 3, 11))
-    b.append(disc(x, y-v, 7, c, f'stroke="{PAPER}" stroke-width="2"'))
-    if v: b.append(text(x-13, y-v*.45+6, '3' if v > 0 else '−3', 18, c, 'end'))
-b += [line(80, 272, 640, 272, INK, 1.5)]
-save('2-opposite.svg', 680, 376, b, 'Three lines one below the other: a wave, the same wave upside down, and a flat line as their sum; at one moment 3 and −3 are marked')
-
-# ---- 3: two tones
-b = []
-low, high = (lambda t: 2*sin(t)), (lambda t: 1.3*sin(3*t))
-for k, (f, c) in enumerate(((low, BLUE), (high, GREEN), (lambda t: low(t)+high(t), RED))):
-    y = (60, 162, 290)[k]
-    b += [line(60, y, 640, y, SOFT, 2), curve(f, 60, 640, y, 20, 4*pi, c, 4)]
-for t in (pi/2, 2*pi+.55):
-    x = 60+580*t/(4*pi)
-    b += [line(x, 14, x, 352, INK, 1.2, 'stroke-dasharray="3 6"')]
-    for f, y, c in ((low, 60, BLUE), (high, 162, GREEN)): b.append(disc(x, y-20*f(t), 6, c, f'stroke="{PAPER}" stroke-width="2"'))
-    b += [line(x-5, 290, x-5, 290-20*low(t), BLUE, 6), line(x+5, 290-20*low(t), x+5, 290-20*(low(t)+high(t)), GREEN, 6), disc(x, 290-20*(low(t)+high(t)), 6, RED, f'stroke="{PAPER}" stroke-width="2"')]
-b += [text(34, 122, '+', 28), text(34, 238, '=', 28)]
-save('3-two-tones.svg', 680, 362, b, 'A slow wave, a fast wave and their sum; at two moments the two heights are put on top of each other')
+TEXT = {
+    'en': dict(
+        red='red', green='green', box='the lamps', limit='knobs from 0 to 255', a='first lamp', b='second lamp', sum='sum', double='twice the first', opp='opposite',
+        shop='A lamp for darkness?', names=["Alice's picture", "Oliver's picture", 'both together'], first='f', second='g', both='f + g', time='time t', pressure='pressure',
+        minus='opposite of f', silence='f and its opposite together: silence', paper='sheet of paper', slit='slit', at='At this moment:',
+        four='4 entries', many='16 entries', all='at each moment', deg='degree 2', line='degree 1',
+        road=[('Three knobs', 'knob by knob'), ('Table', 'lamp by lamp'), ('Song', 'moment by moment'), ('Any function', 'place by place'),
+              ('Polynomial', 'number by number'), ('Limits', 'at most, not exactly')],
+        titles=['A square of lamps with two arrows and their sum, an arrow that leaves the square, and an arrow below zero',
+                'Two pictures of nine lamps and their sum, a plus sign', 'Three curves: two sounds and their sum, with five moments marked',
+                'A sound, the opposite sound, and a flat line', 'A sheet of paper with a slit covers two curves, and beside it stand three numbers',
+                'Four bars, sixteen bars and a curve of the same shape', 'Two parabolas and the straight line that is their sum',
+                'Six steps from three knobs to polynomials']),
+    'vi': dict(
+        red='đỏ', green='lục', box='các chiếc đèn', limit='núm từ 0 đến 255', a='đèn thứ nhất', b='đèn thứ hai', sum='tổng', double='gấp đôi đèn đầu', opp='vector đối',
+        shop='Đèn chiếu bóng tối?', names=['hình của Alice', 'hình của Oliver', 'cả hai cùng lúc'], first='f', second='g', both='f + g', time='thời gian t', pressure='áp suất',
+        minus='âm đối của f', silence='f và âm đối cùng vang lên: im lặng', paper='tờ giấy', slit='khe', at='Ở thời điểm này:',
+        four='4 số', many='16 số', all='ở mọi thời điểm', deg='bậc 2', line='bậc 1',
+        road=[('Ba núm vặn', 'từng núm một'), ('Bảng số', 'từng đèn một'), ('Bài hát', 'từng thời điểm'), ('Hàm số bất kỳ', 'từng chỗ một'),
+              ('Đa thức', 'từng hệ số'), ('Giới hạn', '"không quá", không "đúng"')],
+        titles=['Hình vuông các đèn với hai mũi tên và tổng của chúng, một mũi tên ra ngoài và một mũi tên xuống dưới 0',
+                'Hai hình gồm chín đèn và tổng của chúng, một dấu cộng', 'Ba đường cong: hai âm và tổng, có đánh dấu năm thời điểm',
+                'Một âm, âm đối và một đường phẳng', 'Tờ giấy có khe che hai đường cong, bên cạnh là ba con số',
+                'Bốn cột, mười sáu cột và một đường cong cùng hình dạng', 'Hai parabol và đường thẳng là tổng của chúng',
+                'Sáu bước từ ba núm vặn đến đa thức']),
+}
 
 
-# ---- 4: the rope
-def bump(x): return 34*max(0, 1-(x/62)**2)**2
+def box(t, num):
+    s, k = Sheet(700, 400), .62
+    ox, oy = 210, 290
+
+    def at(v):
+        return ox + v[0] * k, oy - v[1] * k
+
+    s.rect(ox, oy - FULL * k, FULL * k, FULL * k, '#f6d58a', '#b98a1e', 2, opacity=.45)
+    s.arrow(60, oy, 500, oy, GREY, 1.5, head=8)
+    s.arrow(ox, 380, ox, 74, GREY, 1.5, head=8)
+    s.text(508, oy + 5, t['red'], at='start', size=15)
+    s.text(ox, 64, t['green'], size=15)
+    s.text(ox - 8, oy + 20, 0, GREY, at='end', size=14)
+    s.text(ox + FULL * k, oy + 20, FULL, GREY, size=14)
+    s.text(ox - 8, oy - FULL * k + 5, FULL, GREY, at='end', size=14)
+    s.text(ox + 8, oy - FULL * k - 26, t['box'], at='start', bold=True, size=15)
+    s.text(ox + 8, oy - FULL * k - 8, t['limit'], at='start', size=14)
+    total = add(LAMP, OTHER)
+    s.arrow(ox, oy, *at(times(2, LAMP)), GREY, 2.5, '7 5')
+    s.arrow(ox, oy, *at(times(-1, LAMP)), GREY, 2.5, '7 5')
+    s.arrow(ox, oy, *at(LAMP), BLUE, 3)
+    s.arrow(ox, oy, *at(OTHER), ORANGE, 3)
+    s.line(*at(LAMP), *at(total), GREY, 1.5, '4 4')
+    s.line(*at(OTHER), *at(total), GREY, 1.5, '4 4')
+    s.arrow(ox, oy, *at(total), INK, 3)
+    for y, colour, word in ((120, BLUE, t['a']), (146, ORANGE, t['b']), (172, INK, t['sum'])):
+        s.line(22, y - 5, 48, y - 5, colour, 4)
+        s.text(56, y, word, at='start', size=15)
+    s.text(at(total)[0] + 8, at(total)[1] + 2, t['sum'], at='start', size=15, bold=True)
+    s.text(at(times(2, LAMP))[0] + 6, at(times(2, LAMP))[1] - 8, t['double'], size=15)
+    s.text(at(times(-1, LAMP))[0] - 4, at(times(-1, LAMP))[1] + 24, t['opp'], size=15)
+    s.add(kit.person('oliver', 590, 340, 1.25, -1, 20), kit.person('clara', 660, 340, 1.25, -1))
+    s.text(612, 372, t['shop'], size=14, bold=True)
+    return s
 
 
-b = []
-for k, d in enumerate((170, 0, 170)):
-    y = 62+104*k
-    def rope(x, d=d): return bump(x-340+d)-bump(x-340-d) if k < 2 else bump(x-340-d)-bump(x-340+d)
-    b += [line(60, y, 620, y, SOFT, 1.5, 'stroke-dasharray="4 6"')]
-    b.append(f'<polyline points="{" ".join(f"{x},{y-rope(x):.1f}" for x in range(60, 621, 4))}" fill="none" stroke="{WOOD}" stroke-width="7" stroke-linecap="round"/>')
-    b += [disc(56, y, 11, BLUE), rect(610, y-10, 20, 20, RED)]
-    if k == 0: b += [arrow(150, 18, 196, 18, BLUE, 3, 11), arrow(530, 108, 484, 108, RED, 3, 11)]
-    if k == 2: b += [arrow(484, 226, 530, 226, BLUE, 3, 11), arrow(196, 316, 150, 316, RED, 3, 11)]
-save('4-rope.svg', 680, 330, b, 'A rope at three moments: a bump on one side comes from the left and a bump on the other side from the right; then the rope is straight; then the bumps have passed each other')
+def wall(t, num):
+    s = Sheet(700, 270)
+    for k, (table, sign) in enumerate(((WALL_A, '+'), (WALL_B, '='), (add_tables(WALL_A, WALL_B), ''))):
+        x0 = 30 + 235 * k
+        s.rect(x0 - 8, 22, 186, 186, '#33312d', r=8)
+        for i, row in enumerate(table):
+            for j, v in enumerate(row):
+                shade = v / 5
+                s.rect(x0 + 58 * j, 30 + 58 * i, 54, 54, '#ffd45e' if v else '#57534b', r=6, opacity=.25 + .75 * shade if v else 1)
+                s.text(x0 + 58 * j + 27, 30 + 58 * i + 34, num(v), '#fff' if v < 3 else INK, bold=True, size=18)
+        s.text(x0 + 85, 240, t['names'][k], size=16)
+        s.text(x0 + 204, 122, sign, size=30, bold=True)
+    return s
 
-# ---- the play, standing still
-b = [rect(0, 0, 420, 250, '#fffdf7'), horn(84, 62, .8), horn(84, 176, .8)]
-b += [curve(lambda t: 3*sin(t)+2*sin(2*t), 130, 390, 62, 9, 4*pi, BLUE, 4), text(260, 190, '?', 54, RED), line(130, 118, 390, 118, SOFT, 2)]
-save('play-still.svg', 420, 250, b, 'Two horns: from the first one comes a wave, and beside the second one stands a question mark')
+
+def wave(s, function, x0, y0, colour, unit=40, wide=150, end=2 * pi):
+    s.curve([(x0 + wide * end * u / 120 / pi, y0 - unit * function(end * u / 120)) for u in range(121)], colour, 3)
+
+
+def axes(s, x0, y0, wide, word):
+    s.arrow(x0, y0, x0 + wide, y0, GREY, 1.5, head=8)
+    s.text(x0 - 14, y0 + 6, word, at='end', bold=True, size=17)
+
+
+def songs(t, num):
+    s, x0, wide = Sheet(700, 430), 120, 250
+    rows = ((90, one, BLUE, t['first']), (210, two, ORANGE, t['second']), (335, lambda x: one(x) + two(x), INK, t['both']))
+    for k, m in enumerate(MOMENTS):
+        x = x0 + wide * m / pi
+        s.line(x, 30, x, 392, PALE, 1.5)
+        s.text(x, 412, ('0', 'π/4', 'π/2', '3π/4', 'π')[k], size=15)
+    for y, function, colour, word in rows:
+        axes(s, x0, y, 2 * wide + 24, word)
+        wave(s, function, x0, y, colour, 46, wide)
+        for m in MOMENTS[1:4]:
+            v = function(m)
+            x = x0 + wide * m / pi
+            s.line(x, y, x, y - 46 * v, colour, 2)
+            s.dot(x, y - 46 * v, colour, 5)
+            first = m == MOMENTS[1]
+            s.text(x - 7 if first else x + 8, y - 46 * v - 9 if v >= 0 else y - 46 * v + 20, num(round(v, 2)), at='end' if first else 'start', size=14)
+    s.text(650, 412, t['time'], size=15)
+    s.text(20, 24, t['pressure'], at='start', size=15)
+    return s
+
+
+def silence(t, num):
+    s, x0 = Sheet(700, 300), 150
+    for y, function, colour, word in ((66, one, BLUE, t['first']), (164, lambda x: -one(x), ORANGE, t['minus']), (252, lambda x: 0, INK, '')):
+        axes(s, x0, y, 520, word)
+        wave(s, function, x0, y, colour, 34, 125, 4 * pi)
+    s.text(400, 240, t['silence'], bold=True)
+    s.text(668, 278, t['time'], at='end', size=15)
+    return s
+
+
+def slit(t, num):
+    s, x0, y0, wide = Sheet(700, 300), 40, 170, 200
+    axes(s, x0, y0, 404, '')
+    wave(s, one, x0, y0, BLUE, 80, wide)
+    wave(s, two, x0, y0, ORANGE, 80, wide)
+    x = x0 + wide / 4
+    s.rect(24, 40, x - 10 - 24, 230, SAND, INK, r=2, opacity=.86)
+    s.rect(x + 10, 40, 440 - x, 230, SAND, INK, r=2, opacity=.86)
+    f, g = one(pi / 4), two(pi / 4)
+    s.dot(x, y0 - 80 * f, BLUE, 6)
+    s.dot(x, y0 - 80 * g, ORANGE, 6)
+    s.text(300, 72, t['paper'], size=16)
+    s.text(x, 28, t['slit'], bold=True)
+    s.text(476, 78, t['at'], at='start', bold=True)
+    for y, colour, words in ((112, BLUE, f"f = {num(f, 2)}"), (148, ORANGE, f"g = {num(g, 2)}")):
+        s.dot(486, y - 5, colour, 6)
+        s.text(502, y, words, at='start', size=17)
+    s.text(476, 192, f'f + g = {num(f, 2)} + {num(g, 2)}', at='start', size=17)
+    s.text(476, 220, f'g + f = {num(g, 2)} + {num(f, 2)}', at='start', size=17)
+    s.text(476, 252, f'= {num(f + g, 2)}', at='start', size=17, bold=True)
+    return s
+
+
+def shape(x):
+    return 1.2 + one(x) + two(1.5 * x)
+
+
+def lists(t, num):
+    s = Sheet(700, 230)
+    for k, (n, word) in enumerate(((4, t['four']), (16, t['many']), (0, t['all']))):
+        x0, wide = 30 + 230 * k, 180
+        s.line(x0, 180, x0 + wide, 180, GREY, 1.5)
+        for i in range(n):
+            x = x0 + wide * (i + .5) / n
+            y = 180 - 58 * shape(4 * (i + .5) / n)
+            s.line(x, 180, x, y, BLUE, 2.5)
+            s.dot(x, y, BLUE, 6 if n == 4 else 4.5)
+        if not n:
+            points = [(x0 + wide * u / 80, 180 - 58 * shape(4 * u / 80)) for u in range(81)]
+            s.poly([(x0, 180), *points, (x0 + wide, 180)], BLUE, opacity=.15)
+            s.curve(points, BLUE, 3)
+        s.text(x0 + wide / 2, 212, word, size=16)
+    return s
+
+
+def degree(t, num):
+    s = Sheet(700, 270)
+    line = add(UP, DOWN)
+    for k, (p, colour, words, kind, sign) in enumerate(((UP, BLUE, 'x + x²', t['deg'], '+'), (DOWN, ORANGE, f'1 {num(-1)[0]} x²', t['deg'], '='), (line, INK, '1 + x', t['line'], ''))):
+        x0, y0, u = 110 + 235 * k, 160, 34
+        s.arrow(x0 - 74, y0, x0 + 78, y0, GREY, 1.5, head=8)
+        s.arrow(x0, 238, x0, 36, GREY, 1.5, head=8)
+        s.text(x0 + 84, y0 + 5, 'x', at='start', size=14)
+        points = [(x0 + u * x / 20, y0 - u * value(p, x / 20)) for x in range(-40, 41) if -2.2 <= value(p, x / 20) <= 3.3]
+        s.curve(points, colour, 3)
+        s.text(x0, 24, f'{words}   ({kind})', size=16, bold=True)
+        s.text(x0 + 118, 100, sign, size=28, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [box, wall, songs, silence, slit, lists, degree, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

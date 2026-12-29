@@ -1,214 +1,159 @@
 ---
 title: Khi một bài hát trở thành vector
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cuốn sách *Những điều luật của một thế giới* nói vector cư xử thế nào mà không nói chúng là gì. Trên giá của bà Linnet giờ đã có một tấm bản đồ, một cuốn vở và một tờ đại số. Bản nhạc thì vẫn nằm trên bàn, vì không ai biết cộng hai bài hát thế nào. Thứ Bảy này là lễ hội đèn, và ông trưởng làng đã mua hai chiếc loa để đọc diễn văn. Từ tối Chủ nhật, chúng kêu ù ù.
+Bà Clara làm được đèn đủ mọi màu, chỉ trừ màu đen. Màu đen, bà bảo, là thứ các vị có sẵn trước khi bước vào đây.
+
+Xưởng đèn nằm ở cuối ngõ. Trong xưởng có một bức tường trắng dài để thử đèn, và một chiếc máy mài ngân nga đúng một nốt trầm từ bữa sáng đến bữa tối. Giáo sư Abel sai hai đứa trẻ tới đây. Alice kẹp dưới nách bản nhạc hôm trước, kèm theo câu hỏi còn bỏ dở: cộng một bài hát với một bài hát khác thì cộng thế nào? Bà Clara chưa cộng bài hát bao giờ. Nhưng bà cộng màu cả đời rồi, và theo bà thì cứ bắt đầu từ màu cũng được.
+
+## Chiếc đèn chiếu ra bóng tối
+
+Đèn của bà Clara có ba núm vặn: đỏ, lục và lam. Mỗi núm vặn được từ $0$ đến $255$, con số cho biết có bao nhiêu ánh sáng màu ấy phát ra. Một chiếc đèn, vậy là, một danh sách gồm ba con số. Khi hai đèn cùng chiếu vào một chỗ trên tường, lượng ánh sáng cộng lại theo từng màu:
+
+$$(200;60;30)+(55;120;10)=(255;180;40)$$
+
+Oliver có mang theo bản hiến pháp của các thế giới, và cậu dừng lại ở điều 5. Ai cũng có một vector đối. Thế thì phải có chiếc đèn $(-200;-60;-30)$, chiếc đèn chiếu ra bóng tối, và cậu muốn mua một chiếc. Cậu sẽ treo nó trên đầu giường, dành cho những buổi sáng mùa hè.
+
+Bà Clara là người cẩn thận nên cũng đi tìm thử. Rồi bà bán cho cậu một món gần tốt bằng thế:
+
+::: {.verse}
+**Đặt mua bóng tối**
+
+| Cậu vào hỏi một chiếc đèn
+| Thắp lên tối mịt, tối đen cả nhà.
+| Bà tìm khắp kệ gần xa
+| Rồi đưa công tắc: đây mà, cháu ơi.
+| Cậu đem bấm tách: tắt rồi.
+| Thì ra bóng tối khắp nơi sẵn chờ.
 :::
 
-Sáng thứ Hai, ông trưởng làng chào buổi tối cả quảng trường, và chẳng ai nghe thấy.
+Vậy những chiếc đèn không họp thành một thế giới. Đèn đã sáng thì không có đèn đối, vì chẳng núm nào vặn được xuống dưới $0$. Gấp đôi chiếc đèn thứ nhất là $(400;120;60)$, và cũng chẳng núm nào vặn được tới đó.
 
-Lúc ấy là chín giờ rưỡi sáng. Ông chỉ muốn thử thôi. Hai chiếc loa treo trên cùng một cây cột cạnh nhà làng, chiếc trên chiếc dưới như hai tổ én, còn ông đứng bên dưới, trên một cái hòm, nói vào một cái giỏ sắt bé xíu. Người ta thấy ông nói. Còn thứ người ta nghe được là tiếng ù. Nó từ cả hai chiếc loa tuôn ra, trầm và đều, và khi ông đã nói xong thì nó vẫn còn.
+Nhưng bản thân các danh sách thì không có lỗi gì. Cứ bỏ hai cái chốt chặn ở hai đầu núm đi, cho cả ba con số được là số thực tùy ý, thì điều luật nào cũng đúng. Đó là thế giới $\mathbb R^3$. Cũng như vậy, các danh sách gồm $n$ số họp thành thế giới $\mathbb R^n$. Đèn thật chỉ chiếm một chiếc hộp trong góc thế giới ấy, nhưng có cả thế giới vẫn hơn. Một danh sách có dấu trừ tuy không phải là đèn, song vẫn có ích, vì nó cho biết hai chiếc đèn chênh nhau bao nhiêu: bớt đỏ một chút, thêm lam một chút.
 
-"Tại dòng điện đấy," cô Clara nói. "Máy phát ở cối xay quay, và loa nghe được tiếng nó quay." Từ sáu giờ sáng cô đã ở quảng trường với một trăm ngọn đèn và bốn cái thang. "Tôi có chuyện khác phải lo."
+![Hình 1. Phần đỏ và phần lục của các đèn, không vẽ phần lam. Tổng của hai đèn vẫn nằm trong hộp. Bội hai và vector đối là những mũi tên trong mặt phẳng, nhưng không phải là đèn.](figs/01-vi.svg)
 
-Chiếc đàn piano cũng đã đến, trên xe của lò gạch. Đứng cạnh nó là cô Eleanor. Ngày trước cô là nghệ sĩ piano, rồi cô thôi biểu diễn vì nốt sai nào cô cũng nghe thấy. Bây giờ cô làm chủ bút tờ báo, ở đó nốt sai thì hôm sau đính chính được. Riêng buổi tối này cô nhận lời, vì mọi người sẽ mải nhìn lên trời. Các bức tranh trên quảng trường sẽ phải đổi theo điệu nhạc.
+## Bức tường gắn đèn
 
-Cô Eleanor nghe tiếng ù trong khoảng thời gian đủ để đếm đến bốn. Rồi cô đậy nắp đàn và khóa lại.
+Trên tường, bà Clara gắn chín chiếc đèn trắng nhỏ thành ba hàng, mỗi hàng ba chiếc, và dùng chúng để viết. Mỗi hình trên tường là một bảng chín con số, mỗi đèn một số. Alice làm một nét đứng. Oliver làm một nét nằm, vì chiều hôm ấy trời cũng hơi buồn ngủ. Bà Clara bật cả hai hình cùng lúc, và mỗi chiếc đèn nhận tổng hai con số của mình.
 
-"Hoặc nó," cô nói, "hoặc tôi."
+![Hình 2. Hai hình và tổng của chúng. Con số trong ô cho biết đèn ấy sáng đến mức nào.](figs/02-vi.svg)
 
-## Bài nọ nối bài kia
+Hai nét chồng lên nhau thành dấu cộng, và chỗ sáng nhất là ở giữa, vì $3+2=5$. Các bảng cùng cỡ được cộng theo từng ô và nhân theo từng ô. Bảng có $m$ hàng và $n$ cột chẳng qua là một danh sách $mn$ con số được xếp thành nhiều hàng cho gọn, nên mười điều luật đúng vì cùng một lý do như trên. Thế giới này được viết là $\mathbb R^{m\times n}$. Hai bảng khác cỡ thì không có tổng, vì sẽ có những chiếc đèn không tìm được bạn. Chúng sống ở hai thế giới khác nhau.
 
-Trong thư viện thì đỡ ồn hơn. Hai anh em mang cuốn sách theo, và Oliver đã nghĩ ra một điều về các bài hát. Cậu nghĩ ra từ trước bữa sáng cơ.
+Lấy một nửa hình này cộng với một nửa hình kia thì được một hình pha trộn, trong đó cả hai cùng hiện lên mờ mờ. Một tấm ảnh đen trắng có $100$ hàng và $100$ cột là một vector duy nhất, mang trong mình $10\,000$ con số.
 
-"Cộng chúng như nối toa tàu ấy," cậu nói. "Trước là bài về cây cầu, sau là bài về con vịt. Lại ra một bài hát. Chỉ dài hơn thôi!"
+## Tiếng máy mài
 
-Bà Linnet đặt ngón tay lên điều luật thứ nhất và gật đầu. Rồi bà đặt nó lên điều thứ hai.
+Giờ đến bài hát. Trong lúc bà Clara nói chuyện, máy mài vẫn ngân đều, mà tiếng ngân ấy là không khí đang rung. Áp suất không khí ở bên tai ta lúc cao hơn mức trung bình một chút, lúc thấp hơn một chút, rồi lại cao hơn. Ở mỗi thời điểm, đó là một con số, dương hoặc âm. Vậy một âm thanh là một **hàm số**: cho vào thời điểm $t$, nhận về con số $f(t)$.
 
-"Con vịt trước rồi mới đến cây cầu," Alice nói.
+Lấy hai âm $f(t)=\sin t$ và $g(t)=\tfrac12\sin2t$, rồi đo chúng ở năm thời điểm. Khi cả hai cùng vang lên trong phòng, không khí phải nghe lời cả hai một lúc, và áp suất của chúng cộng lại.
 
-Thế thì không còn là bài ấy nữa. Oliver hát cả hai cách cho chắc. Đến điều thứ năm cũng chẳng khá hơn. Bài hát nào cũng phải có một bài đối, và nếu hát nó tiếp theo thì phải như chưa có ai hát gì.
+| Thời điểm $t$ | $0$ | $\pi/4$ | $\pi/2$ | $3\pi/4$ | $\pi$ |
+|---|---:|---:|---:|---:|---:|
+| Âm thứ nhất $f$ | 0 | 0,71 | 1 | 0,71 | 0 |
+| Âm thứ hai $g$ | 0 | 0,5 | 0 | −0,5 | 0 |
+| Cả hai cùng lúc | 0 | 1,21 | 1 | 0,21 | 0 |
+| Âm đối của $f$ | 0 | −0,71 | −1 | −0,71 | 0 |
 
-"Mà cái đó thì không được," Alice nói. "Hát tiếp bài gì đi nữa, người ta cũng nghe cây cầu mất rồi."
+Câu hỏi trên bản nhạc đã có lời đáp. Hai bài hát được cộng theo từng thời điểm, và $(f+g)(t)=f(t)+g(t)$ nói đúng điều ấy. Nhân một bài hát với $3$ là nhân mọi con số của nó với $3$, nghĩa là hát to hơn.
 
-"Người ta có chơi nối nhau đâu," ai đó nói ở cửa. Đó là cô Eleanor, vào đây tìm một chỗ yên tĩnh. "Việc gì phải thế? Tôi có hai tay cơ mà." Cô đặt tay trái lên bàn của bà Linnet và chơi bài cây cầu trên mặt gỗ, còn tay phải chơi bài con vịt. Chẳng ai nghe được nốt nào, nhưng nhìn thì thấy chúng khớp nhau.
+![Hình 3. Hai âm và tổng của chúng. Ở mỗi thời điểm, độ cao của đường thứ ba bằng tổng độ cao của hai đường phía trên.](figs/03-vi.svg)
 
-"*Cùng một lúc*," Oliver nói.
+Vector không của thế giới này là hàm số bằng $0$ ở mọi thời điểm. Trên tường của bà Clara, vector không là màu đen, còn ở đây là sự im lặng. Và điều mà không chiếc đèn nào làm được thì âm thanh lại làm được. Âm đối của $f$ xuống dưới mức trung bình đúng lúc $f$ lên trên, và $f+(-f)$ là im lặng. Oliver mê ngay chuyện này. Bóng tối thì không mua được, nhưng sự yên tĩnh thì hình như có bán, và quả thật người ta đã lắp nó vào tai nghe. Một chiếc micrô nhỏ nghe tiếng ồn, còn loa phát ra âm đối. Có điều phải đối nhau ở từng thời điểm. Âm đối đến muộn một chút là các con số không triệt tiêu nhau nữa, và từ một tiếng ồn ta được hai.
 
-Điều luật thứ hai đúng, vì gọi tên tay nào trước cũng vậy. Bài hát chẳng thay đổi gì cũng dễ tìm, mỗi ngày bà Linnet xin nó mấy lần. Đó là sự im lặng.
+![Hình 4. Một âm, âm đối của nó, và những gì còn lại khi phát cả hai cùng lúc.](figs/04-vi.svg)
 
-"Còn bài đối?" bà Linnet hỏi.
+::: {.verse}
+**Gặp nhau trên cầu thang**
 
-Họ nghĩ mãi. Bài đối của bài con vịt là bài gì? Phải chơi nó đúng lúc đang chơi con vịt, và khi ấy phải chẳng nghe thấy gì nữa.
-
-"Một bài buồn ạ?" Oliver hỏi.
-
-"Tôi từng chơi hai bài như thế cùng một lúc rồi," cô Eleanor nói. "Người ta nghe thấy cả hai."
-
-Thế là bản nhạc cứ nằm lại trên bàn.
-
-## Hai tiếng ù
-
-Buổi chiều, ông trưởng làng cho hạ hai chiếc loa xuống, lấy khăn lau rồi treo lại. Oliver được đứng trên thang. Mỗi chiếc loa có hai sợi dây, và mỗi sợi phải bắt vào dưới một con ốc. Chẳng khó gì. Cậu làm chiếc trên, cậu làm chiếc dưới, rồi cậu hô "Xong rồi ạ!"
-
-Ông trưởng làng gạt công tắc.
-
-Một con chim sẻ nói gì đó. Xa xa ngoài bến có tiếng xích lạch cạch, và đâu đây có người đang đập thảm. Sau một đêm và nửa ngày ù ù, người ta lại nghe được cả làng, đến tận con gà mái cuối cùng.
-
-"Anh làm hỏng rồi," Alice nói.
-
-"Anh có làm *gì* đâu!" Oliver nói.
-
-Cậu tháo dây ở chiếc loa dưới ra để xem. Lập tức chiếc trên kêu ù như cũ. Cậu lắp lại, và im. Cậu tháo dây ở chiếc loa trên. Bây giờ chiếc dưới kêu ù, trầm đúng như thế và to đúng như thế. Cậu lắp lại, và im.
-
-Oliver xuống một bậc thang, vì cậu không còn tin nó nữa. "Cái này kêu," cậu nói. "Cái kia kêu. Mà cả hai cùng kêu thì lại không."
-
-![Hình 1. Quảng trường chiều thứ Hai. Hai chiếc loa treo trên cùng một cây cột, còn Oliver đứng trên thang, tay cầm một sợi dây.](figs/1-square.svg)
-
-Tiếng ồn đi đâu? Chẳng ai mang nó đi, và chiếc loa nào cũng còn chạy tốt. Hãy nghĩ đi đã, rồi đọc tiếp. Bạn cũng nên nghĩ đến cái thang, và nghĩ đến một người có bốn sợi dây với bốn con ốc mà lại không để ý.
-
-::: {.play #horns}
-![](figs/play-still.svg)
-
-**Chiếc loa thứ hai.** Chiếc loa thứ nhất kêu ù. Hãy chỉnh chiếc thứ hai sao cho im lặng, và nghe thử nếu bạn thích. Bạn có thể vặn nó to lên, cho nó kêu trễ hơn, và đổi hai dây của nó. Trên giấy thì viết tám con số từ $-5$ đến $5$ thành một hàng rồi đưa cho một người. Người ấy viết một hàng thứ hai ở dưới, sao cho cột nào cũng thành không. Sau đó thử một hàng mà người kia chỉ được đẩy sang bên.
+| Một bài đi lên gác,
+| Một bài bước xuống thang.
+| Bài này vừa đẩy tới,
+| Bài kia kéo nhẹ nhàng.
+|
+| Gặp nhau ở chiếu nghỉ,
+| Cả hai hát hết hơi.
+| Trên lầu, em bé ngủ
+| Chẳng nghe thấy một lời.
 :::
 
-"Một tiếng ù thì làm gì," giáo sư hỏi, "nếu cháu cầm nó trong tay?" Ông vác cần câu đi ngang quảng trường, vì bây giờ lại nghe được tiếng cá quẫy rồi.
+## Khe hở trên tờ giấy
 
-Oliver trèo lên. Trong đáy chiếc loa có một miếng giấy, cứng như nắp hộp giày, và cậu đặt hai ngón tay lên đó. "Nó đẩy," cậu nói. "Nó ra, rồi vào, rồi ra." Cậu đặt hai ngón của tay kia lên chiếc còn lại. Rồi một lúc lâu cậu chẳng nói gì, mà chuyện ấy thì hiếm.
+Có chắc là cả mười điều luật đều đúng cho bài hát không? Một bài hát có vô số thời điểm, chẳng ai kiểm tra hết được. Alice lấy một tờ giấy, rạch một khe hẹp, rồi đặt tờ giấy lên hai đường cong. Bây giờ chỉ còn nhìn thấy một thời điểm, và ở thời điểm ấy mỗi đường cong chỉ là một con số. Với các con số thì luật đã biết rồi: $0{,}71+0{,}5$ cũng bằng $0{,}5+0{,}71$. Cô đẩy cái khe sang bên. Ở thời điểm tiếp theo có hai con số khác, và điều luật ấy vẫn đúng. Không thời điểm nào là ngoại lệ, nên $f+g=g+f$ đúng cho cả bài hát. Chín điều còn lại cũng được đọc qua khe như vậy.
 
-"Chúng thay phiên nhau," cậu nói. "Cái này ra thì cái kia vào."
+![Hình 5. Qua khe chỉ thấy một thời điểm, và ở đó hai bài hát chỉ là hai con số.](figs/05-vi.svg)
 
-"Bao nhiêu?" Alice gọi lên.
+Trong lập luận này, không chỗ nào ta cần đến việc $t$ là thời gian. Hãy lấy một tập hợp $S$ bất kỳ, miễn là không rỗng. Những hàm số gán cho mỗi phần tử của $S$ một con số họp thành một thế giới, viết là $\mathcal F(S)$. Nghe lạ tai, nhưng thật ra ta đã gặp từ đầu truyện. Danh sách $(200;60;30)$ gán một con số cho núm 1, núm 2 và núm 3. Một hình trên tường gán một con số cho mỗi chiếc đèn. Nếu $S$ là $1,2,3,\dots$ kéo dài mãi, hàm số ấy là một dãy số. Còn bài hát là một danh sách có đủ chỗ cho mọi thời điểm.
 
-"Bằng nhau! Bằng nhau y hệt!" Suýt nữa thì cậu ngã khỏi thang. "Anh đổi nhầm dây rồi. Ở cái dưới. Anh bắt ngược hai sợi, nên cái gì nó cũng làm ngược. Ra ba thì thành vào ba. Alice, ghi đi!"
+![Hình 6. Danh sách có 4 số, danh sách có 16 số, và một hàm số có giá trị ở mọi thời điểm.](figs/06-vi.svg)
 
-Cô ghi những gì cậu hô, mỗi khoảnh khắc một con số, cộng là ra, trừ là vào.
+## Trang đại số
 
-| Khoảnh khắc | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|---|
-| Loa trên | 0 | 2 | 3 | 2 | 0 | −2 | −3 | −2 |
-| Loa dưới | 0 | −2 | −3 | −2 | 0 | 2 | 3 | 2 |
-| Không khí | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+Một đa thức như $1+2x+3x^2$ cũng là một hàm số. Con số đứng trước $1$, trước $x$ và trước $x^2$ gọi là **hệ số**, còn số mũ cao nhất có mặt gọi là **bậc**. Đa thức này có bậc $2$. Muốn cộng hai đa thức, không cần biết $x$ bằng bao nhiêu. Dù $x$ là số nào thì $2x$ với $1x$ cũng thành $3x$, theo điều 10, nên chỉ cần làm việc với các hệ số.
 
-"Cuốn vở đây mà," cô nói. "Âm thanh cũng là một cuốn vở. Nó có một con số cho mỗi khoảnh khắc, chứ không chỉ cho mỗi buổi sáng."
+| | $1$ | $x$ | $x^2$ |
+|---|---:|---:|---:|
+| $1+2x+3x^2$ | 1 | 2 | 3 |
+| $4+x+2x^2$ | 4 | 1 | 2 |
+| Tổng | 5 | 3 | 5 |
+| Gấp đôi đa thức đầu | 2 | 4 | 6 |
 
-![Hình 2. Loa trên, loa dưới bị đổi dây, và thứ còn lại trong không khí. Dấu chấm chỉ cùng một khoảnh khắc ba lần.](figs/2-opposite.svg)
+Bảng này đem treo trong xưởng bà Clara cũng được. Nó cộng theo ba núm vặn, chỉ khác là những núm này vặn bao nhiêu cũng được. Máy tính lưu một đa thức cũng theo cách ấy, thành một danh sách hệ số. Tất cả các đa thức bậc không quá $2$ họp thành thế giới $\mathcal P_2$. Với bậc không quá $n$ thì ta có $\mathcal P_n$.
 
-"Và đấy là phần tử đối," Oliver nói. "Nó có phải bài buồn đâu. Nó là *chính* bài ấy, chỉ là ra thì thành vào. Mình tìm không thấy, vì nghe nó giống y như thật!"
+Oliver không ưa mấy chữ "không quá". Nghe như người được hỏi còn mấy cái bánh mà cứ ậm ừ. Sao không lấy hẳn những đa thức có bậc đúng bằng $2$ cho rõ ràng? Cậu chọn hai đa thức như thế, $x+x^2$ và $1-x^2$, rồi đem cộng. Hai bình phương triệt tiêu nhau, trên giấy còn lại $1+x$, một đường thẳng. Vậy tập hợp này phạm điều 1. Nó cũng không có vector không, vì trong đa thức $0$ làm gì có $x^2$. Mấy chữ "không quá" để dành chỗ cho tất cả những gì có thể còn lại sau khi cộng.
 
-Cậu chạy đến thư viện nhanh đến nỗi tay vẫn còn cầm cái tua vít. Bà Linnet nghe cậu nói hết. Bà hỏi có phải âm thanh nào cũng có cái đối như thế không, và cậu bảo âm nào cũng có, vì người ta đổi dây chứ có đổi nốt đâu. Bà bèn nhấc bản nhạc khỏi chiếc bàn nó đã nằm chín năm, mang đến giá, và đặt nó giữa cuốn vở và tờ đại số. Bà thổi bụi ở chỗ ấy trên bàn, rồi đứng nhìn cái ô sạch sẽ một lúc.
+![Hình 7. Hai đường cong bậc 2 có tổng là một đường thẳng.](figs/07-vi.svg)
 
-## Bài diễn văn
+## Con đường đã đi
 
-Đến sáu giờ, nửa làng đã kéo đến để nghe sự im lặng. Ông trưởng làng bước lên hòm. Ông đang vui lắm. Ông hắng giọng, dang hai tay, và bắt đầu.
+![Hình 8. Từ ba núm vặn đến mọi hàm số, chỉ một quy tắc: chỗ nào cộng theo chỗ nấy.](figs/08-vi.svg)
 
-Người ta thấy miệng ông cử động. Từ hai chiếc loa thoát ra một tiếng "x" bé tí, rồi lát sau một tiếng "ph".
+| Thế giới | Một vector | Cộng theo | Vector không |
+|---|---|---|---|
+| $\mathbb R^n$ | $(200;60;30)$ | từng núm vặn | $(0;\dots;0)$ |
+| $\mathbb R^{m\times n}$ | một hình trên tường | từng chiếc đèn | hình tối đen |
+| $\mathcal F(S)$ | một bài hát | từng thời điểm | im lặng |
+| $\mathcal P_n$ | $1+2x+3x^2$ | từng hệ số | đa thức $0$ |
 
-"Sao ông ấy không nói gì ạ?" một đứa bé hỏi.
+Biết vậy để làm gì? Người chỉnh âm cho đàn vĩ cầm to gấp đôi, cho trống nhỏ đi một nửa rồi cộng cả hai lại, là đang làm phép tính với vector. Cuốn sách này chứng minh được điều gì về vector thì điều ấy cũng đúng cho những bài hát trên bàn chỉnh âm, cho ảnh chụp và cho đa thức. Không ai phải chứng minh lại cho từng thứ một.
 
-"Ông ấy có nói đấy," Alice nói. "Ông ấy nói ra ở loa trên. Rồi ông ấy rút lại ở loa dưới."
-
-Oliver lấy tay che mắt. Loa thì biết đâu là tiếng ù, đâu là ông trưởng làng. Cái gì ra ở chiếc này thì vào ở chiếc kia, chỉ những tiếng nhỏ nhất và sắc nhất mới lách qua được. Ta có thể có cả bài diễn văn lẫn tiếng ù, hoặc chẳng có cái nào.
-
-Ông trưởng làng nói mười một phút. Sau này người ta bảo đó là bài diễn văn hay nhất của ông.
-
-Rồi im lặng, và trong im lặng có một tiếng tách nhỏ. Cô Eleanor đã mở khóa đàn. Cô chẳng hỏi đến loa. Cô chơi bài cây cầu bằng tay trái và bài con vịt bằng tay phải, và ở hàng cuối cùng, sát tường hiệu bánh, người ta nghe rõ từng nốt.
-
-![Hình 3. Một âm trầm, một âm cao hơn, và cả hai cùng lúc. Ở mỗi khoảnh khắc, hai độ cao được cộng lại, chỉ có thế.](figs/3-two-tones.svg)
+Lúc hai đứa ra về, bà Clara đang sửa một cặp đèn cho bác thợ làm bánh. Một chiếc màu đỏ, một chiếc màu lục, và ai đó đã buộc hai núm vặn vào chung một cái que, nên hễ xoay là chúng xoay cùng nhau. Cặp đèn ấy vẫn sáng được từ tối hẳn đến hết cỡ, nhưng muốn ra màu nào cũng được thì không còn được nữa. Alice đứng ở cửa ngoái lại nhìn. Giả sử hai núm kia không có chốt chặn. Những màu mà cái que tội nghiệp ấy cho phép có họp thành một thế giới riêng không?
 
 ## Bí mật toán học
 
-Lấy một tập hợp bất kỳ các khoảnh khắc, các nơi chốn hay các đồ vật, và gán cho mỗi thứ một con số. Một quy tắc như thế gọi là một **hàm số**. Hai hàm số được cộng riêng ở từng chỗ, và phép nhân với một số cũng vậy:
+> **Định nghĩa.** Với một tập hợp $S$ khác rỗng, $\mathcal F(S)$ là tập hợp tất cả các hàm số $f:S\to\mathbb R$, với $(f+g)(s)=f(s)+g(s)$ và $(af)(s)=a\,f(s)$ cho mọi $s\in S$ và $a\in\mathbb R$.
+>
+> **Định lý.** $\mathcal F(S)$ là một không gian vector thực. Vector không của nó là hàm số bằng $0$ tại mọi $s\in S$, và vector đối của $f$ là hàm số nhận giá trị $-f(s)$.
+>
+> **Ví dụ.** Các danh sách $\mathbb R^n$, các bảng $\mathbb R^{m\times n}$ và các dãy số đều thuộc loại này, với $S$ là tập hợp các vị trí. Các đa thức $a_0+a_1x+\dots+a_nx^n$ có bậc không quá $n$, kể cả đa thức $0$, họp thành không gian vector $\mathcal P_n$. Các đa thức có bậc đúng bằng $n$ thì không họp thành không gian vector, với mọi $n$.
 
-$$(f+g)(t)=f(t)+g(t),\qquad (cf)(t)=c\cdot f(t)$$
+Cách đọc ký hiệu: $f:S\to\mathbb R$ nghĩa là $f$ nhận một phần tử của $S$ và trả lại một số thực. Những con số nhỏ trong $a_0,a_1,\dots$ chỉ để phân biệt các hệ số với nhau, nên $a_2$ là hệ số đứng trước $x^2$.
 
-Các hàm số trên cùng một tập hợp tạo thành một không gian vector. Chẳng ai phải kiểm tra lại mười điều luật. Mỗi điều luật chỉ nói về từng chỗ một, mà ở mỗi chỗ thì chỉ có các con số, và các con số xưa nay vẫn tuân theo luật.
+## Sổ tay của Alice
 
-| Thế giới | Một cư dân | Cái chẳng-có-gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Mũi tên | $(3,2)$ | Mũi tên dài 0 |
-| Tranh của một trăm ngọn đèn | Một con số cho mỗi ngọn đèn | Mọi ngọn ở số 0 |
-| Các tuần trong cuốn vở | Một con số cho mỗi buổi sáng | Bảy số không |
-| Âm thanh | Một con số cho mỗi khoảnh khắc | Sự im lặng |
-| Đa thức | $1+2x+3x^2$ | Đa thức 0 |
+| $\mathbb R^n$ | Núm vặn không có chốt chặn | Gói màu sắc, giá cả, vị trí vào một vector |
+| $\mathbb R^{m\times n}$ | Hai nét chồng thành dấu cộng | Ảnh chụp và mọi loại bảng |
+| $\mathcal F(S)$ | Hai đường cong, độ cao cộng với độ cao | Âm thanh và mọi thứ biến đổi theo thời gian |
+| Vector không và âm đối | Sự im lặng, và bài hát đi xuống khi bài kia đi lên | Khử tiếng ồn |
+| Luật cho hàm số | Một khe giấy đẩy từ đầu đến cuối | Chứng minh một lượt cho vô số thời điểm |
+| $\mathcal P_n$ | Ba núm vặn tên là $1$, $x$, $x^2$ | Làm việc với đa thức như với danh sách |
 
-Đa thức cũng cộng theo từng phần:
+## Thử nghĩ xem
 
-$$(1+2x+3x^2)+(4+x+2x^2)=5+3x+5x^2$$
+1. Trong $\mathcal P_2$, phải cộng thêm đa thức nào vào $2-x+3x^2$ để được vector không?
+2. Xét tất cả các hàm số trên trục số có giá trị $0$ tại điểm $1$. Tổng của hai hàm số như thế có còn thuộc loại ấy không? Còn những hàm số có giá trị $1$ tại đó thì sao?
+3. Oliver vặn âm đối to quá mức và phát $-2f$ cùng lúc với $f$. Ta nghe thấy gì?
 
-Trong bảng này chỉ có một dòng là mũi tên, những thứ còn lại chẳng có hướng nào cả. Nhưng một danh sách, một âm thanh và một đa thức có thể kéo giãn và cộng lại như mũi tên, nên điều gì đã chứng minh cho vector thì cũng đúng với chúng. Một bài hát có tổng, có gấp đôi và có phần tử đối. Nó không cần có đầu nhọn.
-
-## Thử tại nhà: cái bướu biến mất
-
-Đặt một sợi dây dài trên sàn nhẵn, hoặc hai sợi dây nhảy buộc vào nhau. Hai người cầm hai đầu. Nếu bạn hất đầu dây sang một bên một cái, sẽ có một cái bướu chạy dọc theo dây. Bây giờ cả hai cùng hất một lúc, một người sang trái, một người sang phải, theo mắt của người đứng cạnh sợi dây.
-
-![Hình 4. Sợi dây ở ba khoảnh khắc. Hai cái bướu gặp nhau, trong một thoáng dây gần như thẳng, rồi cả hai lại đi tiếp.](figs/4-rope.svg)
-
-Chúng gặp nhau ở giữa, và trong một thoáng hầu như chẳng còn cái bướu nào. Rồi cả hai chạy ra ở phía bên kia như chưa hề có chuyện gì. Hãy quay phim lại và xem thật chậm. Lúc ấy sợi dây thẳng, nhưng nó đang chuyển động, và nhờ thế nó nhớ được hai cái bướu.
-
-## Câu đố
-
-1. Trên ba ngọn đèn, một bức tranh là $(0,10,4)$ và bức kia là $(10,0,4)$. Cô Clara muốn bức nằm chính giữa hai bức ấy. Cô phải vặn thế nào?
-2. Alice viết một hàng số trong đó mỗi số là tổng của hai số đứng trước: 1, 1, 2, 3, 5, 8. Oliver bắt đầu bằng 2, 1 và được 2, 1, 3, 4, 7, 11. Hai anh em cộng hai hàng. Hàng mới có cùng thói quen ấy không? Có phải lúc nào cũng thế không?
-3. Ông trưởng làng treo thêm chiếc loa thứ ba, bắt dây giống chiếc trên. Bây giờ người ta nghe thấy gì?
-
-::: answers
-**1.** Một nửa bức này và một nửa bức kia: $(5,5,4)$. **2.** Tổng là 3, 2, 5, 7, 12, 19, và mỗi số lại là tổng của hai số đứng trước. Lúc nào cũng thế. Số mới là tổng của hai số cũ, mỗi số cũ lại là tổng của hai số trước nó, nên chỉ cần gộp chúng theo thứ tự khác. **3.** Cả tiếng ù lẫn bài diễn văn, to như từ một chiếc loa. Hai chiếc đầu cộng lại thành không, và không cộng với chiếc thứ ba là chiếc thứ ba.
+::: {.answers}
+**Lời giải.** 1. Vector đối $-2+x-3x^2$, vì các hệ số phải triệt tiêu từng cặp. 2. Với giá trị $0$ thì có, vì $0+0=0$. Với giá trị $1$ thì không, vì tổng có giá trị $1+1=2$ tại đó. 3. Tổng là $f+(-2f)=-f$. Đó là âm đối phát hết sức, nên căn phòng ồn y như lúc đầu.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Ngoài trời, một tiếng ồn chỉ dập được tiếng ồn khác ở nơi mà hai tiếng đến khớp nhịp nhau. Một tiếng ù dao động một trăm lần mỗi giây thì trong không khí dài chừng 3,4 mét. Hai chiếc loa trên cùng một cột là đủ gần. Một âm cao chỉ dài vài centimét, nên từ hai chỗ khác nhau nó đến lệch nhịp, và vì thế tiếng "x" lọt qua được. Nếu hai chiếc loa treo ở hai đầu quảng trường thì có chỗ sẽ im hơn, có chỗ sẽ to hơn. Năng lượng cũng không mất đi. Ở gần nhau như thế, chiếc nọ làm việc chống lại chiếc kia, và hầu như chẳng có âm thanh nào thoát ra được. Còn một con số cho mỗi khoảnh khắc thì chỉ là âm thanh ở một chỗ, cho một cái tai.
+**Người kỹ sư bán sự im lặng.** Tháng 1 năm 1933, Paul Lueg nộp đơn xin bằng sáng chế ở Đức cho một quy trình làm im tiếng động, và năm 1936 ông được cấp bằng ở Mỹ. Một chiếc micrô thu tiếng ồn, một chiếc loa phát lại tiếng ấy với pha ngược. Theo lời bằng sáng chế, mỗi khi một chỗ không khí đặc lại đến micrô thì loa đáp bằng một chỗ không khí loãng ra, và hai sóng âm sẽ "làm nhau im lặng, hoặc làm nhau yếu đi". Viết thêm vế "hoặc" ấy, người xin bằng quả là thận trọng.
 
-## Trên bến tàu
-
-Hôm nay bát rửa xong sớm, vì ai cũng muốn ra ngoài nghe xem yên tĩnh đến mức nào.
-
-"Anh đúng là nhờ nhầm," Oliver nói. Cậu không chắc như thế có được tính không.
-
-"Anh để ý thấy nó," Alice nói. "Để ý thì đâu phải là nhầm."
-
-::: verse
-| Loa này một tiếng ù ù,
-| loa kia một tiếng cũng ù như nhau.
-| Gộp vào chẳng thấy ù đâu,
-| chỉ nghe tiếng dế bên cầu gọi trăng.
-:::
-
-Họ đang ngồi như thế thì cô Clara đi xuống lối mòn. Cô đi chậm, vì cô vừa đi vừa đọc. Cô kẹp dưới tay một bó thư, và trong túi tạp dề còn thò ra mấy bức nữa.
-
-"Họ nghe nói sẽ có tranh," cô nói. "Bây giờ hội nào trong làng cũng đòi một loại tranh của riêng mình. Hội Soi Gương chỉ muốn những bức bên trái giống bên phải. Hội ném ky thì đòi tranh hàng ngang. Còn ông trưởng làng thì viết hẳn một sắc lệnh." Cô giơ nó ra xa, như người ta cầm một con cá để đã mấy hôm. "Ông ấy bảo nếu không ai nghe được ông ấy, thì ít ra mọi người phải *nhìn thấy* ông ấy."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Sự im lặng phát ra từ loa**
-
-Paul Lueg đã nghĩ ra chuyện chiếc thang của Oliver một cách nghiêm túc. Ông nộp đơn xin bằng sáng chế ở Đức vào tháng 1 năm 1933, và tháng 6 năm 1936 ông nhận được bằng ở Mỹ. Một chiếc micro nghe tiếng ồn, một bộ khuếch đại làm nó đủ mạnh, và một chiếc loa phát nó trở lại "với pha ngược". Khi ấy hai sóng "sẽ làm nhau im lặng". Hình vẽ đầu tiên của ông là một âm trong một cái ống. Tai nghe làm dịu tiếng động cơ máy bay cũng dùng phép cộng ấy. Chúng phải tính lại ở từng khoảnh khắc, vì động cơ chẳng gửi trước các con số của nó.
-
-*Nguồn: P. Lueg, "Process of silencing sound oscillations", bằng sáng chế Mỹ 2,043,416, 1936.*
-:::
-
-::: card
-**Lời của chính họ · Buổi hòa nhạc không có gì**
-
-Ngày 29 tháng 8 năm 1952, nghệ sĩ piano David Tudor ngồi vào đàn trong một phòng hòa nhạc bằng gỗ giữa rừng, gần Woodstock, bang New York. Ông đậy nắp đàn, nhìn đồng hồ bấm giây, và không chơi gì cả trong 4 phút 33 giây, chia làm ba chương. Tác phẩm ấy là của John Cage. Nhiều người nghe nổi giận, có người bỏ về. "Họ đã không hiểu," Cage nói. "Làm gì có cái gọi là im lặng." Ở chương thứ nhất ông nghe tiếng gió, ở chương thứ hai ông nghe mưa rơi trên mái.
-
-*Nguồn: "What is the point of 4'33" by John Cage?", Classical Music.*
-:::
-
-::: links
-**Truyện sau:** 4.3, *Vương quốc nằm trong vương quốc*, nơi có một quy định về tranh nghe rất hay mà cộng một cái là hỏng.
-
-**Quay lại:** 4.1, *Những điều luật của một thế giới*. Ở đó điều luật thứ năm chỉ là một dòng chữ. Ở đây nó treo trên cột.
-
-**Bưu thiếp từ ga N8** (Giải tích): *"Cô Eleanor thân mến, ở đây bài hát nào cũng được tháo ra thành những nốt thuần rồi lắp lại. Chưa ai thấy thừa ra mảnh nào. Rất tiếc phải báo rằng nốt sai cũng là nốt thuần. Edmund & Sons, chi nhánh Nốt Thuần."*
-
-**Bưu thiếp từ ga N7** (Giải tích): *"Oliver thân mến, trong đại dương của chúng tôi mỗi con cá là cả một đường cong. Cháu cộng hai con cá cũng được. Nhưng hãy cộng riêng ở từng chỗ, kẻo chúng giận. Edmund & Sons, chi nhánh Đại Dương."*
-
-**Trong Math3 Handbook:** A1, mục 4.2, mệnh đề `prop:function-space`, cùng các ví dụ `ex:polynomial-sum` và `ex:fibonacci-sum`.
-:::
+*Nguồn: P. Lueg, "Process of silencing sound oscillations", bằng sáng chế Hoa Kỳ số 2.043.416, ngày 9 tháng 6 năm 1936.*

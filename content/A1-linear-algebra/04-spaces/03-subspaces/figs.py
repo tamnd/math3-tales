@@ -1,106 +1,196 @@
-"""The pictures of A1 4.3. The boards show the sums of sums.py, and the maps are the clubs in a town with two lamps."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+"""The seven pictures of A1 4.3, drawn from the numbers in sums.py."""
+from math import cos, pi, sin
 
-A, B = (6, 0, 6, 6, 0, 6, 0, 6, 0), (0, 3, 0, 0, 9, 0, 0, 3, 0)
-R, C = (5, 5, 5, 0, 0, 0, 5, 5, 5), (5, 0, 5, 5, 0, 5, 5, 0, 5)
-G = (0, 6, 0, 6, 6, 6, 0, 6, 0)
-MAYOR = ('dealer', dict(coat='#2b2b33', hair='#26211f'))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def board(x, y, levels, step=44):
-    """Nine lamps in three rows; (x, y) is the top left corner. A number below nought is a ring with dashes."""
-    w = 3*step+10
-    g = rect(x, y, w, w, '#33405c', f'rx="9" stroke="{INK}" stroke-width="2"')
-    for i, n in enumerate(levels):
-        cx, cy, r = x+5+step*(i % 3+.5), y+5+step*(i//3+.5), step*.42
-        g += disc(cx, cy, r, '#222c42', f'stroke="{PAPER}" stroke-width="1"' if n >= 0 else 'stroke="#ff9d7a" stroke-width="2" stroke-dasharray="4 3"')
-        if n > 0: g += disc(cx, cy, r*(.4+.06*n), '#ffcf5a')
-        if n: g += text(cx, cy+5, n if n > 0 else f'−{-n}', 14, INK if n > 0 else '#ffb9a0')
-    return g
-
-
-def tick(x, y): return f'<path d="M{x-14} {y} l9 11 l19 -24" fill="none" stroke="{GREEN}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
-def cross(x, y, r=11, w=6): return line(x-r, y-r, x+r, y+r, RED, w)+line(x-r, y+r, x+r, y-r, RED, w)
-
-
-# ---- 1: the queue
-b = [rect(0, 0, 760, 340, '#e6f1f5'), rect(0, 262, 760, 78, '#d9cba8')]
-b += [rect(20, 70, 250, 192, '#efe0c0', f'stroke="{INK}"'), f'<path d="M6 70 L145 6 L284 70 Z" fill="#b8452e" stroke="{INK}"/>']
-b += [rect(46, 110, 120, 112, '#26304a', f'stroke="{WOOD}" stroke-width="7"'), rect(50, 114, 112, 78, '#8a9a7a'), *(line(50, 126+13*i, 162, 126+13*i, '#6f7f60', 1) for i in range(5)), rect(50, 194, 112, 25, '#ffe9a8')]
-b += [disc(88, 212, 9, '#26211f'), disc(116, 212, 9, '#8a5a2b'), rect(50, 217, 112, 3, WOOD)]
-b += [rect(196, 142, 50, 120, '#7a4a2b', f'stroke="{INK}"'), disc(238, 204, 4, GOLD)]
-b += [rect(668, 176, 26, 92, '#7d8a92', f'stroke="{INK}"'), f'<path d="M681 176 q0 -22 26 -14 l14 24" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>', line(668, 200, 648, 212, INK, 7), rect(622, 262, 60, 24, '#9fb4bd', f'stroke="{INK}"')]
-folk = [(('oliver', dict(coat='#4d7c5a', hair='#26211f')), 300, 1), (('oliver', dict(coat='#4d7c5a', hair='#26211f')), 360, -1), (('nell', dict(coat='#c79a2b', hair='#8d8a86')), 420, -1),
-        (('edmund', dict(coat='#8a3b5a', hair='#5a4632')), 482, -1), (('officer', dict(coat='#3f5f8a')), 540, -1), (('sorrel', dict(coat='#7a5a8a')), 596, -1)]
-b += [person(w, x, 318, 1.0, d, (-60, 30, 48, -60, 20, -60)[i]) for i, (w, x, d) in enumerate(folk)]
-b += [rect(x, y, 26, 18, '#fff', f'stroke="{INK}"') for x, y in ((388, 214), (374, 186), (490, 232))]
-b += [person(MAYOR, 724, 322, 1.0, -1, 40), rect(676, 200, 22, 30, '#fff', f'stroke="{INK}"')]
-save('1-queue.svg', 760, 340, b, 'A workshop with its blind nearly down and light under it, two heads at the window; in front of the door a queue with letters goes to a pump, and a man in a hat comes from the side with a paper')
-
-# ---- 2: three clubs, three sums
-b = []
-rowset = ((A, B, '+', True), (G, tuple(-n for n in G), '−1 ×', False), (R, C, '+', False))
-for k, (u, v, s, good) in enumerate(rowset):
-    y = 14+158*k
-    if k == 1: b += [text(120, y+82, s, 26), board(190, y, u), text(362, y+80, '=', 28), board(400, y, v)]
-    else: b += [board(20, y, u), text(184, y+80, s, 28), board(210, y, v), text(374, y+80, '=', 28), board(400, y, tuple(p+q for p, q in zip(u, v, strict=True)))]
-    b.append(tick(590, y+74) if good else cross(592, y+72))
-save('2-clubs.svg', 640, 482, b, 'Three rows of boards with nine lamps: two mirror pictures and their mirror sum with a tick; a plus sign of sixes and its opposite with −6, crossed; stripes across and stripes down with their sum, a tablecloth, crossed')
+RED = '#b3372f'
+TEXT = {
+    'en': dict(
+        land='world V', small='kingdom U', page=['page forty:', 'one inhabitant'], gates=['Zero?', 'Sums?', 'Multiples?'], ask=['is 0 at home?', 'is u + v at home?', 'is av at home?'],
+        part='part U of V', ok='subspace', back='one no: refused', cases=['two streets', 'a quarter', 'a disc', 'the line x + y = 1'],
+        why=['sum outside', 'multiple outside', 'multiple outside', 'zero outside'], meadow='(1, 1)',
+        clubs=["Alice's club: no cake", "Oliver's club: one cake"], good='a member', bad='two cakes: out', floors=['x + y + z = 0', 'x + y + z = 1', 'x + y + z = 2'],
+        zero='0', sum='sum', sub='subspace', nosub='no subspace', kinds=['the point 0', 'a line through 0', 'the whole plane'],
+        road=[('A part of V', 'is it a world?'), ('Ten laws', 'most are inherited'), ('Three gates', 'zero, sum, multiple'),
+              ('One bad example', 'is enough to refuse'), ('Zeros on the right', 'always a subspace'), ('The plane', 'point, lines, plane')],
+        titles=['A map of a large land with a small land in it, and a yet smaller one with one king', 'Three gates in a row, with a way out for those that are refused',
+                'Two streets, a quarter of the plane, a disc and a shifted line, each with an arrow that ends outside',
+                'Two members without cake and their sum, two members with one cake and their sum with two cakes',
+                'Three parallel floors with two arrows to the middle one and their sum to the top one',
+                'Three drawings of the plane: a point, some lines through zero, and all of it', 'Six steps from ten laws to the subspaces of the plane']),
+    'vi': dict(
+        land='thế giới V', small='vương quốc U', page=['trang bốn mươi:', 'một người dân'], gates=['Vector không?', 'Tổng?', 'Bội?'], ask=['0 có trong U?', 'u + v có trong U?', 'av có trong U?'],
+        part='phần U của V', ok='không gian con', back='một lần hỏng: trả lại', cases=['hai con phố', 'góc phần tư', 'hình tròn', 'đường x + y = 1'],
+        why=['tổng ở ngoài', 'bội ở ngoài', 'bội ở ngoài', '0 ở ngoài'], meadow='(1; 1)',
+        clubs=['Hội của Alice: không bánh', 'Hội của Oliver: một bánh'], good='là hội viên', bad='hai bánh: phải ra', floors=['x + y + z = 0', 'x + y + z = 1', 'x + y + z = 2'],
+        zero='0', sum='tổng', sub='không gian con', nosub='không phải không gian con', kinds=['điểm 0', 'đường thẳng qua 0', 'cả mặt phẳng'],
+        road=[('Một phần của V', 'có là thế giới?'), ('Mười điều luật', 'phần lớn có sẵn'), ('Ba cái cổng', 'số không, tổng, bội'),
+              ('Một ví dụ hỏng', 'đủ để từ chối'), ('Vế phải bằng 0', 'luôn là không gian con'), ('Mặt phẳng', 'điểm, đường, tất cả')],
+        titles=['Bản đồ một nước lớn, bên trong có một nước nhỏ, và một nước nhỏ hơn nữa chỉ có một ông vua', 'Ba cái cổng nối nhau, có lối ra cho hồ sơ bị trả lại',
+                'Hai con phố, một góc phần tư, một hình tròn và một đường thẳng lệch, mỗi hình có một mũi tên ra ngoài',
+                'Hai hội viên không bánh và tổng của họ, hai hội viên một bánh và tổng có hai bánh',
+                'Ba tầng song song, hai mũi tên lên tầng giữa và tổng của chúng lên tầng trên',
+                'Ba hình vẽ mặt phẳng: một điểm, vài đường thẳng qua điểm không, và tất cả', 'Sáu bước từ mười điều luật đến các không gian con của mặt phẳng']),
+}
 
 
-# ---- 3: the maps for two lamps
-def plane(x, y, u=17):
-    """A map from −4 to 4 with its middle at (x, y)."""
-    g = rect(x-4.5*u, y-4.5*u, 9*u, 9*u, '#fbf6e8', f'stroke="{SOFT}"')
-    return g+line(x-4.5*u, y, x+4.5*u, y, '#b8ad94', 1.5)+line(x, y-4.5*u, x, y+4.5*u, '#b8ad94', 1.5)
+def blob(s, x, y, rx, ry, fill, waves, size):
+    """A coast: an ellipse with bays."""
+    points = [(x + (rx + size * sin(waves * a)) * cos(a), y + (ry + size * sin(waves * a + 1)) * sin(a)) for a in (2 * pi * k / 120 for k in range(120))]
+    s.poly(points, fill, INK, 2)
 
 
-b, u, y = [], 17, 88
-for k in range(5):
-    x = 84+166*k
-    b.append(plane(x, y))
-    def p(a, c, x=x): return x+u*a, y-u*c
-    if k == 0: b += [line(*p(-4.4, -4.4), *p(4.4, 4.4), GREEN, 5), tick(x, 192)]
-    if k == 1: b += [line(*p(2, -4.4), *p(2, 4.4), GREEN, 5), arrow(*p(0, 0), *p(2, 1), BLUE, 3, 9), arrow(*p(0, 0), *p(2, 2), BLUE, 3, 9), cross(*p(4, 3), 6, 4)]
-    if k == 2: b += [rect(*p(0, 4.4), 4.4*u, 4.4*u, GREEN, 'opacity=".45"'), arrow(*p(0, 0), *p(3, 2), BLUE, 3, 9), arrow(*p(0, 0), *p(-2.7, -1.8), RED, 2.5, 8), cross(*p(-3, -2), 6, 4)]
-    if k == 3: b += [line(*p(-4.4, 0), *p(4.4, 0), GREEN, 5), line(*p(0, -4.4), *p(0, 4.4), GREEN, 5), arrow(*p(0, 0), *p(3, 0), BLUE, 3, 9), arrow(*p(0, 0), *p(0, 2), BLUE, 3, 9), cross(*p(3, 2), 6, 4)]
-    if k == 4: b += [line(*p(-4.4, -2.2), *p(4.4, 2.2), GREEN, 5), tick(x, 192)]
-    if k in (1, 2, 3): b.append(cross(x, 190))
-    b.append(disc(x, y, 5, INK if k != 1 else PAPER, f'stroke="{INK}" stroke-width="2"'))
-save('3-map.svg', 832, 212, b, 'Five maps: a line through the middle with a tick; an upright line beside the middle, a quarter of the map and a cross of two lines, each with a sum or a multiple outside; a flatter line through the middle with a tick')
+def flag(s, x, y, colour, words=''):
+    s.line(x, y, x, y - 46, INK, 2.5)
+    s.poly([(x, y - 46), (x + 34, y - 37), (x, y - 26)], colour, INK, 1.5)
+    if words:
+        s.ring(x + 10, y - 36.5, 4.5, colour='#fff', width=2.5, dash='')
 
 
-# ---- 4: the folds
-def sheet(x, y, c, holes, dx=0, op=1):
-    g = f'<g transform="translate({x+dx} {y})" opacity="{op}">'+rect(-70, -90, 140, 180, c, f'stroke="{INK}" stroke-width="1.5"')+line(0, -90, 0, 90, INK, 1.2, 'stroke-dasharray="5 5"')
-    return g+''.join(f'<path d="{h}" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>' for h in holes)+'</g>'
+def atlas(t, num):
+    s = Sheet(700, 330)
+    s.rect(8, 8, 684, 314, '#dbe8f1', INK, r=8)
+    blob(s, 330, 170, 290, 128, '#efe6cf', 7, 10)
+    blob(s, 250, 190, 132, 74, '#cfe0c4', 5, 7)
+    flag(s, 470, 134, BLUE)
+    flag(s, 180, 182, ORANGE)
+    s.text(500, 176, t['land'], bold=True, size=18)
+    s.text(256, 238, t['small'], bold=True, size=17)
+    s.rect(262, 148, 72, 60, '#fff', INK, r=4)
+    s.path('M286 176l0 -14l7 7l5 -10l5 10l7 -7l0 14z', '#e2b23b', INK, 1.5)
+    s.dot(298, 188, '#f0cba8', 9)
+    s.line(338, 162, 430, 236, INK, 1.5, '4 4')
+    s.text(436, 244, t['page'][0], at='start', size=15)
+    s.text(436, 263, t['page'][1], at='start', size=15)
+    return s
 
 
-HEART = 'M0 50 C-60 0 -52 -48 -26 -48 C-10 -48 0 -36 0 -24 C0 -36 10 -48 26 -48 C52 -48 60 0 0 50 Z'
-TREE = 'M0 -70 L30 -20 L16 -20 L44 30 L10 30 L10 62 L-10 62 L-10 30 L-44 30 L-16 -20 L-30 -20 Z'
+def gates(t, num):
+    s = Sheet(700, 250)
+    xs = [190, 330, 470]
+    s.rect(14, 74, 104, 60, SAND, INK, r=9)
+    s.text(66, 110, t['part'], size=15, bold=True)
+    s.arrow(122, 104, xs[0] - 38, 104, INK)
+    for k, x in enumerate(xs):
+        s.rect(x - 34, 54, 14, 86, '#b9a98a', INK, r=2)
+        s.rect(x + 20, 54, 14, 86, '#b9a98a', INK, r=2)
+        s.rect(x - 40, 42, 80, 14, '#8f7f60', INK, r=2)
+        s.text(x, 112, k + 1, size=24, bold=True)
+        s.text(x, 28, t['gates'][k], bold=True)
+        s.text(x, 162, t['ask'][k], size=14)
+        s.arrow(x, 172, x, 204, RED, 2, '5 4')
+        s.arrow(x + 38, 104, (xs[k + 1] - 38 if k < 2 else 558), 104, INK)
+    s.line(xs[0] - 60, 210, xs[2] + 60, 210, RED, 2)
+    s.text(330, 234, t['back'], size=15)
+    s.rect(562, 74, 126, 60, BLUE, INK, r=9, opacity=.18)
+    s.text(625, 110, t['ok'], bold=True)
+    return s
 
 
-def through(x, y, dx, i):
-    """Only where both sheets have a hole does light come through."""
-    return (f'<clipPath id="t{i}"><path d="{TREE}" transform="translate({dx} 0)"/></clipPath><g transform="translate({x} {y})">'+rect(-70, -90, 140, 180, '#8b8fa8', f'stroke="{INK}" stroke-width="1.5"')
-            + (rect(-70+dx, -90, 140, 180, '#8b8fa8', f'stroke="{INK}" stroke-width="1.5" opacity=".6"') if dx else '')
-            + f'<path d="{HEART}" fill="#6f7492"/><path d="{TREE}" transform="translate({dx} 0)" fill="#6f7492"/><path d="{HEART}" fill="#ffe08a" clip-path="url(#t{i})"/>'
-            + line(0, -90, 0, 90, INK, 1.2, 'stroke-dasharray="5 5"')+(line(dx, -90, dx, 90, INK, 1.2, 'stroke-dasharray="5 5"') if dx else '')+'</g>')
+def refused(t, num):
+    s, u = Sheet(700, 270), 34
+    for k in range(4):
+        x0, y0 = 92 + 172 * k, 150
+        s.arrow(x0 - 78, y0, x0 + 78, y0, GREY, 1.2, head=7)
+        s.arrow(x0, y0 + 74, x0, y0 - 88, GREY, 1.2, head=7)
+        if k == 0:
+            s.line(x0 - 76, y0, x0 + 70, y0, BLUE, 5)
+            s.line(x0, y0 + 72, x0, y0 - 78, BLUE, 5)
+            s.arrow(x0, y0, x0 + 1.5 * u, y0, INK, 3)
+            s.arrow(x0, y0, x0, y0 - 1.5 * u, INK, 3)
+            s.arrow(x0, y0, x0 + 1.5 * u, y0 - 1.5 * u, ORANGE, 3)
+            s.text(x0 + 1.5 * u + 2, y0 - 1.5 * u - 8, t['meadow'], size=14)
+        elif k == 1:
+            s.rect(x0, y0 - 80, 72, 80, BLUE, opacity=.3)
+            s.arrow(x0, y0, x0 + u, y0 - u, INK, 3)
+            s.arrow(x0, y0, x0 - u, y0 + u, ORANGE, 3)
+        elif k == 2:
+            s.add(f'<circle cx="{x0}" cy="{y0}" r="{1.3 * u:.0f}" fill="{BLUE}" fill-opacity="0.3"/>')
+            s.arrow(x0, y0, x0 + 2 * u, y0 - .9 * u, ORANGE, 3)
+            s.arrow(x0, y0, x0 + u, y0 - .45 * u, INK, 3)
+        else:
+            s.line(x0 - 1.1 * u, y0 - 2.1 * u, x0 + 2.1 * u, y0 + 1.1 * u, BLUE, 5)
+            s.dot(x0, y0, ORANGE, 7)
+        s.text(x0, 30, t['cases'][k], size=15, bold=True)
+        s.text(x0, 256, t['why'][k], size=15)
+    return s
 
 
-b = [sheet(90, 110, '#b9cbe8', [HEART]), text(182, 118, '+', 28), sheet(274, 110, '#e8c0b0', [TREE]), text(366, 118, '=', 28), through(458, 110, 0, 1), tick(458, 226), through(640, 110, 26, 2), cross(652, 224)]
-save('4-folds.svg', 756, 248, b, 'A folded sheet with a heart, a folded sheet with a tree, and both together in front of a window: fold on fold the light is the same on both sides, and with one sheet pushed aside it is not')
+def cake(s, x, y):
+    s.path(f'M{x - 15} {y}v-14q15 -10 30 0v14z', '#e9b98f', INK, 1.5)
+    s.path(f'M{x - 15} {y - 14}q15 -10 30 0q-4 8 -8 2q-4 7 -8 1q-4 7 -8 0q-4 5 -6 -3z', '#fff', INK, 1.2)
+    s.dot(x, y - 22, RED, 4)
 
-# ---- the play, standing still
-b, X, Y, U = [rect(0, 0, 420, 250, '#fffdf7')], 210, 125, 26
-b += [line(X-120, Y, X+120, Y, '#b8ad94', 2), line(X, 10, X, 240, '#b8ad94', 2), *(disc(X+U*i, Y-U*j, 3, SOFT) for i in range(-4, 5) for j in range(-4, 5))]
-b += [*(disc(X+U*2, Y-U*j, 7, GREEN) for j in range(-4, 5)), arrow(X, Y, X+2*U, Y-U, BLUE, 4, 13), arrow(X, Y, X+2*U, Y-3*U, BLUE, 4, 13), text(X+4*U+16, Y-4*U+16, '?', 34, RED)]
-save('play-still.svg', 420, 250, b, 'A map with green points on an upright line, two arrows to two of them, and a question mark')
+
+def clubs(t, num):
+    s = Sheet(700, 300)
+    for k, (words, cakes) in enumerate(((('x + 3x²', f'2x {num(-1)[0]} x²', '3x + 2x²'), (0, 0, 0)), (('1 + x', '1 + 2x', '2 + 3x'), (1, 1, 2)))):
+        y = 44 + 146 * k
+        s.text(20, y - 14, t['clubs'][k], at='start', bold=True)
+        for j in range(3):
+            x = 20 + 190 * j
+            out = k == 1 and j == 2
+            s.rect(x, y, 150, 82, ORANGE if out else BLUE, INK if j == 2 else None, 2, 8, .2 if out else .14)
+            s.text(x + 75, y + 70, words[j], size=17, italic=True)
+            for c in range(cakes[j]):
+                cake(s, x + 75 + 40 * (c - (cakes[j] - 1) / 2), y + 44)
+            if j < 2:
+                s.text(x + 170, y + 50, '+='[j], size=24, bold=True)
+        s.text(566, y + 48, t['bad'] if k else t['good'], at='start', size=15)
+    return s
+
+
+def floors(t, num):
+    s = Sheet(700, 320)
+    ox, oy, skew, gap = 210, 270, 40, 92
+    for k in (0, 1, 2):
+        y = oy - gap * k
+        s.poly([(60, y + 22), (400, y + 22), (400 + 2 * skew, y - 22), (60 + 2 * skew, y - 22)], BLUE if k == 0 else GREY, INK, 1.5, .3 if k == 0 else .16)
+        s.text(500, y - 2, t['floors'][k], at='start', size=17, bold=True)
+        s.text(500, y + 20, t['nosub'] if k else t['sub'], at='start', size=15)
+    a, b = (-70, -gap + 6), (120, -gap - 4)
+    s.arrow(ox, oy, ox + a[0], oy + a[1], INK, 3)
+    s.arrow(ox, oy, ox + b[0], oy + b[1], INK, 3)
+    s.arrow(ox, oy, ox + a[0] + b[0], oy + a[1] + b[1], ORANGE, 3)
+    for p in (a, b):
+        s.line(ox + p[0], oy + p[1], ox + a[0] + b[0], oy + a[1] + b[1], GREY, 1.5, '5 4')
+    s.dot(ox, oy, INK, 5)
+    s.text(ox + 14, oy + 14, t['zero'], bold=True)
+    s.text(ox + a[0] + b[0] + 12, oy + a[1] + b[1] - 2, t['sum'], at='start', bold=True)
+    return s
+
+
+def plane(t, num):
+    s = Sheet(700, 240)
+    for k in range(3):
+        x0, y0 = 120 + 230 * k, 106
+        s.rect(x0 - 96, y0 - 90, 192, 180, BLUE if k == 2 else '#ffffff', GREY, 1.5, 4, .3 if k == 2 else 1)
+        s.line(x0 - 96, y0, x0 + 96, y0, PALE if k < 2 else '#fff', 1.5)
+        s.line(x0, y0 - 90, x0, y0 + 90, PALE if k < 2 else '#fff', 1.5)
+        if k == 1:
+            s.line(x0 - 96, y0 + 48, x0 + 96, y0 - 48, BLUE, 5)
+            for dx, dy in ((40, 90), (-70, 90)):
+                s.line(x0 - dx, y0 + dy, x0 + dx, y0 - dy, BLUE, 2, '6 5')
+        if k == 2:
+            s.arrow(x0, y0, x0 + 60, y0 - 24, INK, 3)
+            s.arrow(x0, y0, x0 + 14, y0 - 60, INK, 3)
+            s.text(x0 + 70, y0 - 24, 'v', bold=True)
+            s.text(x0 + 16, y0 - 68, 'w', bold=True)
+        s.dot(x0, y0, INK, 7)
+        s.text(x0, 226, t['kinds'][k], bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [atlas, gates, refused, clubs, floors, plane, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
