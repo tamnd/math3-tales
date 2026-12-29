@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Installs pandoc, Tectonic and epubcheck on an x86_64 Linux host, at the versions and checksums of EDITION.
-# Usage: scripts/install-tools.sh pandoc [tectonic] [epubcheck]
+# Installs pandoc, Tectonic, epubcheck and the font Libertinus on an x86_64 Linux host, at the versions and checksums of EDITION.
+# Usage: scripts/install-tools.sh pandoc [tectonic] [epubcheck] [libertinus]
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -30,6 +30,11 @@ for name in "$@"; do
       fetch "https://github.com/w3c/epubcheck/releases/download/v${version}/epubcheck-${version}.zip" "$sum" "$work/epubcheck.zip"
       sudo unzip -q -o "$work/epubcheck.zip" -d /opt
       sudo ln -sfn "/opt/epubcheck-${version}" /opt/epubcheck
+      ;;
+    libertinus)
+      fetch "https://github.com/alerque/libertinus/releases/download/v${version}/Libertinus-${version}.zip" "$sum" "$work/libertinus.zip"
+      sudo unzip -q -o -j "$work/libertinus.zip" '*.otf' -d /usr/local/share/fonts/libertinus
+      fc-cache -f
       ;;
     *)
       echo "install-tools: unknown tool: $name" >&2

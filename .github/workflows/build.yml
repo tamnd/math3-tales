@@ -39,9 +39,9 @@ jobs:
           enable-cache: false
       - name: Install the tools
         run: |
-          scripts/install-tools.sh pandoc tectonic epubcheck
+          scripts/install-tools.sh pandoc tectonic epubcheck libertinus
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends librsvg2-bin fonts-libertinus
+          sudo apt-get install -y -qq --no-install-recommends librsvg2-bin
       - name: Cache the Tectonic bundle
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -77,4 +77,5 @@ jobs:
         with:
           name: tex
           path: build/tex
+          if-no-files-found: ignore
           retention-days: 3
