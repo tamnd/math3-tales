@@ -1,0 +1,142 @@
+# The world and the people
+
+All tales take place in one world. This page says what is fixed, so that a tale in one volume does not contradict a tale in another. Most of it comes from the drafts of the author for A1 and G1.
+
+## Red Roof Village
+
+The village lies where the Long River meets the sea. Each volume starts here or comes back here.
+
+| Place | What happens there |
+| --- | --- |
+| The landing | Professor Abel fishes and catches little. Many tales end here |
+| The house of the professor on the hill | The fireside, the blackboard, the laboratory, the big balance in the garden, the weathervane on the roof |
+| The white lighthouse | You see it from everywhere, so people use it to give directions |
+| Edmund's shop | Sacks, scales and keys. Behind the largest cupboard there is a small door without a handle |
+| The red brick shed | The machines with four numbers |
+| The harbour and the bay | Boats, tides and the regatta |
+| The far bank | A garden with irises. The children see it in the first tale of A1 and reach it in the last chapter |
+| The railway station | The trains to all other lands |
+
+The school volumes stay in the village and its fields.
+
+## Nine lands and a frontier
+
+Each shelf of the handbook is a land, and each volume is a place in its land. A land has its own kind of rule.
+
+| Shelf | Land | The rule of the land |
+| --- | --- | --- |
+| S School | Red Roof Village | Count it, share it, and check |
+| F Foundations | The Kingdom of Why | A gate opens only for a reason |
+| A Algebra | The Valley of Engines | Moves can be joined, and most can be undone |
+| N Analysis | The Long River | You may come as near as you like |
+| G Geometry | The Land without Rulers | Bend it, but do not tear it |
+| T Number theory | The Bell Hills | Ask what comes back and what divides |
+| D Discrete | The Archipelago of Bridges | Ask who is joined to whom |
+| P Probability | The Kingdom of Chance | You cannot know, but you can say how much you do not know |
+| C Computation | The Workshop Quarter | Say how, and say what it costs |
+| Research volumes of all shelves | The Frontier of Fog | The map has a date on it |
+
+A theorem is the rule of a place. The people who live there have always known the rule and find it ordinary. Oliver and Alice do not, and so they ask. The world never changes a rule to help a story. If a tale needs something that the mathematics forbids, the tale is wrong.
+
+The world has trains, a post office and good clocks. A modern machine can appear if the idea needs it, as the pictures on a screen in A1 6.7. Nobody solves a trouble with a telephone.
+
+## The five who are always there
+
+| Name | Who | What they do in a tale | What they never do |
+| --- | --- | --- | --- |
+| Oliver | Quick, generous and sure of himself | He makes the guess that most readers make, bets on it, and pays his debts | He is not stupid. He is right in at least one tale of four |
+| Alice | She looks for a long time and draws | She finds the odd thing by trying a small case, and asks the question that hurts | She does not lecture Oliver |
+| Professor Abel | Old, dry, patient | He puts the right thing on the table, asks for an example, and gives the name of the idea after the children have it | He never gives the answer first. He never says that something is easy |
+| Euclid | A black cat | He walks, sleeps or spills in the one place that shows the idea | He never speaks, and no tale explains the joke |
+| Edmund & Sons | A firm with a shop in each land. Each shop has an Edmund | They weigh everything twice, complain about the post and send postcards | They do not know that they are a joke |
+
+In the pictures, Oliver is the taller child and has a striped blue shirt. Alice has a yellow dress and a dark plait with a red ribbon. The professor has a purple coat, white hair and spectacles. Euclid is solid black. The program `figs/kit.py` draws them.
+
+The children grow with the levels. In the school volumes they are small. In the undergraduate volumes they are about as old as the reader of the drafts. In the graduate volumes they have work of their own, and sometimes the professor asks and they answer.
+
+## The other people
+
+These people of the drafts return in several tales.
+
+| Person | Who |
+| --- | --- |
+| Edmund of the village | Trader, locksmith and keeper of rabbits. He weighs everything twice |
+| Bernard | Librarian of Topolia for forty years. His brother is a toymaker in the village |
+| Eleanor | A pianist who stopped giving concerts because she heard every wrong note. She edits the newspaper |
+| William | The builder of the village, for bricks and for wood |
+| Thomas | The postman, who counts roads |
+| Henry | The astronomer, whose observatory is on the north hill |
+| Clara | She makes lamps and drinks tea. Her sister Weyla is an architect in Topolia |
+| Arthur | He chooses his way by the throw of a coin |
+| Margaret | The gardener on the far bank |
+
+Each resident has a wish. Nobody stands there only to explain a theorem. A person who is in the way keeps to the rules too: the dealer who sells suitcases that are "nearly the same" says exactly what he sells, and Oliver does not listen.
+
+Some residents of the drafts have the name of a real mathematician, such as Möbius the tailor. They are invented, and a card says who the real person was. See [cards.md](cards.md).
+
+## New names
+
+1. A child of eight can say the name, in English and in Vietnamese. It has at most three syllables, no accent and no apostrophe.
+2. Do not give a character a Vietnamese name. The readers come from many countries, and Oliver and Alice have the same name in each language.
+3. In the village, a name is plain or it is a trade.
+4. In the other lands, a name is made from two old roots that belong to the land. The names of a land then sound as if they belong together, as they do in the old sagas.
+5. In one volume, no two people have the same first letter.
+6. Take no name from another book. Search for the name before you use it.
+7. A new name goes into this page in the same pull request.
+
+| Land | Sound | Roots | Examples |
+| --- | --- | --- | --- |
+| Valley of Engines | Hard, with r and k | *var* turn, *sol* stand still, *mir* mirror, *dun* stretch | Varek, Solenn, Mirrek |
+| Long River | s, l and m | *sev* flow, *lumm* near, *oth* never | Sevara, Lummane |
+| Land without Rulers | w and l | *tor* cloth, *wey* bend, *hol* hole | Weyla, Holleth, Torwey |
+| Bell Hills | Double letters | *dom* bell, *grun* divide, *karr* unbroken | Domrik, Grunna, Karrun |
+| Archipelago of Bridges | Short | *isk* island, *bren* bridge, *tal* count | Brennisk, Talisk |
+| Kingdom of Chance | Soft | *hap* chance, *mur* fog, *lod* lot | Hapsa, Murrin |
+| Kingdom of Why | v, x and n | *ver* true, *ax* ground, *non* not | Verrin, Averrax, Nonna |
+
+Only Weyla is in use. Nobody has searched for the other examples yet, so do rule 6 before you use one.
+
+## How the volumes hold together
+
+The railway of the world is the graph of prerequisites of the handbook. A track goes from a volume to each volume that needs it. This gives three rules:
+
+- The children travel only along the tracks, so a reader who follows them is always ready for the next place.
+- A tale can use only what is known at a station behind it.
+- A look ahead comes by post. A postcard asks nothing of the reader, so it can come from any station.
+
+A tale uses these links:
+
+| Link | In the tale | How often |
+| --- | --- | --- |
+| Next tale | The last scene leaves a question or a thing for it | Each tale |
+| Look back | A thing from an earlier tale is used again | Each tale after the first |
+| Postcard | At most 40 words from another station. It says one true thing about its volume | One or two in a tale |
+| Souvenir | An object from another land is needed again | One or two in a chapter |
+| Visitor | A person from another volume brings a problem | One in a volume |
+
+## Objects that return
+
+An object stands for one concept in all volumes. A new object goes into this table before a tale uses it.
+
+| Object | Concept | First tale | Seen again in |
+| --- | --- | --- | --- |
+| The machine with four numbers | Matrix | A1 3.1 | N2, G4, C3 |
+| The red velvet box of keys | Basis | A1 5.3 | A2, A5, A6, N7 |
+| The arrow that would not turn | Eigenvector | A1 8.1 | A2, N4, N12, C14 |
+| The three machines of Alice | Singular value decomposition | A1 13.2 | A2, C3, C5, P8 |
+| The suitcase | Compact space | G1 5.1 | N7, G4, G5 |
+| The scissors and glue of Möbius | Quotient space | G1 3.3 | G4, G5, G6 |
+| The ruler | Metric space | N3 | G1 10, N6, N7 |
+| The exact promise | Limit with ε and δ | N3 | G1 2.1, N6 |
+
+These things go through all volumes:
+
+- **The blackboard.** The professor writes down what people are sure of. A sentence stays there until a tale shows when it is right.
+- **The notebooks.** Oliver collects one sentence from each tale. Alice draws maps.
+- **The washing-up.** Oliver bets it and loses it. The bill is never paid in full.
+- **The silver key.** In each volume it opens one lock, once. It opens where two things are the same in the way that matters in that land.
+- **The stones of the First Surveyors.** They laid the tracks and left a line of verse on some gates, bells and bridges.
+
+## Many countries read this
+
+The food, the weather and the work belong to the village and the lands, and not to a real country. No real people, no body, no origin and no poverty is a joke. No tale uses a living religion as its machinery. The cards bring in the real world, and they bring in all of it: Baghdad, Kerala, Bugia, Edo, Istanbul and Göttingen.
