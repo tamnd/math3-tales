@@ -1,111 +1,179 @@
-"""The pictures of A1 4.7. The states of the square, the list of presses and the coins are those of sums.py."""
-from random import Random
+"""The seven pictures of A1 4.7, drawn from the numbers in sums.py."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BOTH, FIRST, GOT, GROUPS, SECOND, SPOT, ask
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
-
-GREY, NIGHT, LIGHT = '#6b655a', '#222c42', '#ffcf5a'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{c}" {extra}/>'
-
-
-def icon(k, x, y):
-    """1 the gate, 2 the baker with a loaf, 3 the library with a book, 4 the town hall with a flag."""
-    pen = f'stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"'
-    if k == 1: return f'<path d="M{x-11} {y+11} v-11 a11 11 0 0 1 22 0 v11 h-6 v-10 a5 5 0 0 0 -10 0 v10 z" fill="#b9ad98" {pen}/>'
-    if k == 2: return f'<path d="M{x-13} {y+8} v-6 a13 10 0 0 1 26 0 v6 z M{x-5} {y-5} l4 7 M{x+3} {y-6} l4 7" fill="#d79a4e" {pen}/>'
-    if k == 3: return f'<path d="M{x} {y+9} l-13 -4 v-14 l13 4 l13 -4 v14 z M{x} {y+9} v-14" fill="{PAPER}" {pen}/>'
-    return line(x-8, y+12, x-8, y-12, INK, 3)+f'<path d="M{x-8} {y-12} l20 6 l-20 7 z" fill="{RED}" {pen}/>'
+TEXT = {
+    'en': dict(
+        cakes=['with fractions', 'with whole numbers'], half='½ + ½ = 1', none='? + ? = 1', on='on', off='off', press='press', leave='leave', sums='and the sum',
+        lines='the three lines through 0', even='even word', odd='odd word', smudge='one smudge', place='place', got='received', group='group', answer=['odd', 'even'], here='1 + 4 = 5', check='for checking',
+        comes='comes along', stays='stays behind', bring=['linear combination', 'span', 'subspace', 'C(A) and N(A)', 'direct sum'], leave_list=['length', 'angle', 'between', 'halves', 'infinitely many vectors'],
+        road=[('Field', 'the four operations'), ('Two numbers', '1 + 1 = 0'), ('n switches', '2ⁿ vectors'),
+              ('Even words', 'notice an error'), ('Three groups', 'find the place'), ('The border', 'no length, no angle')],
+        titles=['Two children with a cake cut into halves, and two children with a whole cake that only one has', 'Three boxes with four switches each: the third is the sum of the first two',
+                'Four points at the corners of a square and three lines through zero', 'A cube whose corners are the words of three digits, with the four even words in blue',
+                'Seven digits, and three rows that show which of them each group looks at', 'Two lists with a border between them', 'Six steps from the field to the border']),
+    'vi': dict(
+        cakes=['có phân số', 'chỉ có số nguyên'], half='½ + ½ = 1', none='? + ? = 1', on='bật', off='tắt', press='bấm', leave='để yên', sums='và tổng',
+        lines='ba đường thẳng qua 0', even='từ chẵn', odd='từ lẻ', smudge='một vết nhòe', place='chỗ', got='nhận được', group='nhóm', answer=['lẻ', 'chẵn'], here='1 + 4 = 5', check='để kiểm tra',
+        comes='đi theo được', stays='phải ở lại', bring=['tổ hợp tuyến tính', 'không gian sinh', 'không gian con', 'C(A) và N(A)', 'tổng trực tiếp'], leave_list=['độ dài', 'góc', 'ở giữa', 'một nửa', 'vô số vector'],
+        road=[('Trường', 'cộng trừ nhân chia'), ('Hai con số', '1 + 1 = 0'), ('n công tắc', '2ⁿ vector'),
+              ('Từ chẵn', 'nhận ra có lỗi'), ('Ba nhóm', 'tìm ra chỗ sai'), ('Biên giới', 'không độ dài, góc')],
+        titles=['Hai đứa trẻ với cái bánh cắt đôi, và hai đứa trẻ với cái bánh nguyên mà chỉ một đứa có', 'Ba chiếc hộp, mỗi hộp bốn công tắc: hộp thứ ba là tổng của hai hộp đầu',
+                'Bốn điểm ở góc hình vuông và ba đường thẳng qua điểm không', 'Khối lập phương có các đỉnh là những từ ba chữ số, bốn từ chẵn màu xanh',
+                'Bảy chữ số, và ba hàng cho biết mỗi nhóm xem những chữ số nào', 'Hai danh sách với đường biên giới ở giữa', 'Sáu bước từ trường số đến biên giới']),
+}
 
 
-def sq(x, y, on, press=0, s=70):
-    """The square from above, with its four sides light or dark; a red ring marks the switch that was pressed."""
-    t = s*.42
-    parts = {1: [(-s, -s), (s, -s), (t, -t), (-t, -t)], 2: [(s, -s), (s, s), (t, t), (t, -t)], 3: [(s, s), (-s, s), (-t, t), (t, t)], 4: [(-s, s), (-s, -s), (-t, -t), (-t, t)]}
-    g = rect(x-t, y-t, 2*t, 2*t, '#c9a878')
-    for k, p in parts.items(): g += poly([(x+a, y+b) for a, b in p], LIGHT if k in on else NIGHT, f'stroke="{INK}" stroke-width="2"')
-    for k, (a, b) in {1: (0, -1), 2: (1, 0), 3: (0, 1), 4: (-1, 0)}.items():
-        cx, cy, d = x+a*(s+24), y+b*(s+24), s*.71
-        g += icon(k, cx, cy)
-        if k in on: g += ''.join(disc(x+a*d+b*q, y+b*d+a*q, 4.5, '#fff', f'stroke="{GOLD}" stroke-width="2"') for q in (-s*.45, 0, s*.45))
-        if k == press: g += disc(cx, cy, 21, 'none', f'stroke="{RED}" stroke-width="4"')
-    return g
+def piece(s, x, y, whole):
+    s.add(f'<ellipse cx="{x}" cy="{y + 14}" rx="46" ry="17" fill="#fff" stroke="{GREY}"/>')
+    if whole:
+        s.path(f'M{x - 34} {y - 20}v26a34 12 0 0 0 68 0v-26a34 12 0 0 1 -68 0z', '#d9a066', INK, 1.5)
+        s.add(f'<ellipse cx="{x}" cy="{y - 20}" rx="34" ry="12" fill="#f7e3e0" stroke="{INK}" stroke-width="1.5"/>')
+    else:
+        s.path(f'M{x - 34} {y - 14}v24a34 12 0 0 0 68 0v-24z', '#d9a066', INK, 1.5)
+        s.path(f'M{x - 34} {y - 14}a34 12 0 0 0 68 0z', '#f7e3e0', INK, 1.5)
 
 
-# ---- 1: the first three presses
-b = []
-for i, (on, k) in enumerate((((1, 2, 3), 2), ((2, 4), 4), ((3,), 3))):
-    b.append(sq(120+280*i, 124, on, k))
-    if i: b.append(arrow(120+280*i-156, 124, 120+280*i-124, 124, INK, 4, 11))
-save('1-three.svg', 800, 248, b, 'The square from above, three times. After the switch of the baker the gate, the baker and the library are light. After the switch of the town hall only the baker and the town hall are light. After the switch of the library only the library is light')
+def cake(t, num):
+    s = Sheet(700, 290)
+    for k in range(2):
+        x = 175 + 350 * k
+        s.text(x, 28, t['cakes'][k], bold=True)
+        s.add(kit.person('oliver', x - 116, 214, 1.05, 1))
+        s.add(kit.person('alice', x + 116, 214, 1.05, -1))
+        for side in (-1, 1):
+            if k and side == 1:
+                s.add(f'<ellipse cx="{x + 48}" cy="180" rx="38" ry="14" fill="#fff" stroke="{GREY}"/>')
+            else:
+                piece(s, x + 48 * side, 166, k)
+        s.text(x, 268, t[('half', 'none')[k]], size=19, bold=True)
+    s.line(350, 20, 350, 270, PALE, 2)
+    return s
 
-# ---- 2: the list, sorted
-b = []
-for k, n in enumerate((6, 8, 8, 7), 1):
-    y = 40+58*(k-1)
-    b.append(icon(k, 36, y))
-    for i in range(n):
-        x, left = 86+36*i+14*(i//2), i == n-1 and n % 2
-        b.append(line(x, y-16, x, y+16, RED if left else GREY, 6 if left else 4))
-        if i % 2: b.append(line(x-47, y+13, x+11, y-13, INK, 3))
-        if left: b.append(disc(x, y, 25, 'none', f'stroke="{RED}" stroke-width="4"'))
-    b.append(arrow(432, y, 464, y, GREY, 3, 10)+text(500, y+10, n % 2, 30, RED if n % 2 else GREY))
-save('2-list.svg', 540, 254, b, 'Four rows of tally marks: six for the gate, eight for the baker, eight for the library and seven for the town hall. Each pair is crossed out. Only one mark of the town hall is left, with a ring around it')
 
-# ---- 3: the last three presses
-b = []
-for i, (on, k) in enumerate((((1, 3, 4), 0), ((2, 3), 1), ((1,), 2), ((1, 2, 3, 4), 3))):
-    b.append(sq(100+224*i, 106, on, k, 50))
-    if i: b.append(arrow(100+224*i-126, 106, 100+224*i-100, 106, INK, 4, 10))
-save('3-last.svg', 872, 212, b, 'The square four times. Three sides are light. After the switch of the gate two are light, after the switch of the baker only the gate is light, and after the switch of the library all four are light')
+def boxes(t, num):
+    s = Sheet(700, 230)
+    for k, v in enumerate((FIRST, SECOND, BOTH)):
+        x = 14 + 242 * k
+        s.rect(x, 50, 190, 118, '#d9d3c4', INK, 2, 8)
+        for j, d in enumerate(v):
+            left = x + 11 + 43 * j
+            s.rect(left, 66, 38, 58, '#fff', INK, 1.5, 5)
+            s.rect(left + 6, 72 if d else 96, 26, 22, ORANGE if d else GREY, r=3)
+            s.text(left + 19, 154, num(d), bold=True, size=20)
+        if k < 2:
+            s.text(x + 216, 118, '+='[k], size=30, bold=True)
+    s.text(109, 32, f"1 = {t['on']}, 0 = {t['off']}", size=15)
+    s.text(351, 32, f"1 = {t['press']}, 0 = {t['leave']}", size=15)
+    s.text(593, 32, t['sums'], size=15)
+    s.line(14 + 484 + 11 + 86, 196, 14 + 484 + 11 + 124, 196, INK, 2)
+    s.text(14 + 484 + 11 + 105, 218, '1 + 1 = 0', bold=True, size=16)
+    return s
 
-# ---- 4: the feast, from the landing
-rng, R, C = Random(4), (3, 0, 5, 1), (4, 1, 4, 1, 4, 1, 4, 1, 4, 1)
-b = [rect(0, 0, 720, 400, '#1c2540')]
-b += [disc(rng.uniform(5, 715), rng.uniform(5, 120), rng.uniform(.8, 1.8), '#f4efe0') for _ in range(60)]
-b += [poly([(500, 262), (560, 226), (640, 214), (720, 222), (720, 262)], '#141b2f'), poly([(0, 262), (0, 214), (70, 200), (440, 200), (490, 262)], '#2b2a35')]
-for x, w, h, c in ((14, 62, 74, '#8a4a3a'), (84, 70, 96, '#7a5a48'), (362, 62, 84, '#6e5a6a'), (428, 42, 58, '#8a4a3a')):
-    b += [rect(x, 204-h, w, h, c), poly([(x-6, 204-h), (x+w/2, 204-h-28), (x+w+6, 204-h)], '#b2432f'), rect(x+w*.25, 204-h*.6, 12, 15, LIGHT), rect(x+w*.6, 204-h*.6, 12, 15, LIGHT)]
-b.append(poly([(160, 204), (356, 204), (372, 236), (144, 236)], '#c9a86a', 'opacity=".75"'))
-for i, p in enumerate(R):
-    y, e = 92+18*i, 6*i
-    b.append(line(164-e, y, 352+e, y, '#59627c', 1.5))
-    b += [disc(164-e+(188+2*e)*j/9, y, 2.6+.62*(p+q), LIGHT) for j, q in enumerate(C)]
-b.append(rect(0, 262, 720, 138, '#26375c'))
-b += [line(170+rng.uniform(0, 180), y, 176+rng.uniform(20, 200), y, LIGHT, 2, 'opacity=".45"') for y in range(272, 344, 9)]
-b += [disc(612, 238, 5.5, LIGHT, f'stroke="{PAPER}" stroke-width="1.5"'), disc(612, 238, 12, 'none', f'stroke="{LIGHT}" stroke-width="1.5" opacity=".6"')]
-b += [line(604+rng.uniform(-3, 3), y, 620+rng.uniform(-3, 3), y, LIGHT, 2, 'opacity=".5"') for y in (270, 279, 288, 297)]
-b += [poly([(330, 372), (720, 372), (720, 400), (310, 400)], WOOD, f'stroke="{INK}" stroke-width="2"'), line(400, 372, 392, 400, INK, 1.5), line(500, 372, 496, 400, INK, 1.5), line(600, 372, 600, 400, INK, 1.5)]
-b += [person('alice', 520, 386, .92, 1, 60), person('oliver', 450, 386, .92, 1, -20), person('abel', 670, 388, .92, -1, -20), cat(590, 380, .7, '#4a4a52')]
-save('4-feast.svg', 720, 400, b, 'Night at the river. On the near bank stand houses, and over the square between them hang rows of bright lamps. On the far bank, low above the water, burns one single small lamp. Alice points at it, and Oliver, the professor and the cat stand on the landing')
 
-# ---- 5: sixteen coins, one of them turned
-G = [[1, 0, 1, 0], [0, 1, 1, 0], [1, 1, 0, 0], [0, 0, 0, 0]]
-G[1][2] ^= 1
-S, X, Y, b = 60, 70, 44, []
-b.append(rect(X-32, Y-32, 3*S+4, 3*S+4, '#efe2c4', f'rx="8" stroke="{SOFT}" stroke-width="2"'))
-for i, r in enumerate(G):
-    for j, v in enumerate(r):
-        x, y = X+S*j, Y+S*i
-        b.append(disc(x, y, 23, GOLD if v else PAPER, f'stroke="{INK}" stroke-width="2.5"')+disc(x, y, 17, 'none', f'stroke="{INK}" stroke-width="1" opacity=".5"'))
-        if v: b.append(disc(x, y-4, 5, INK)+f'<path d="M{x-8} {y+11} a8 8 0 0 1 16 0 z" fill="{INK}"/>')
-    n = sum(r)
-    b.append(text(X+4*S-8, Y+S*i+8, n, 24, RED if n % 2 else GREEN))
-for j in range(4):
-    n = sum(r[j] for r in G)
-    b.append(text(X+S*j, Y+4*S-2, n, 24, RED if n % 2 else GREEN))
-b += [disc(X+2*S, Y+S, 28, 'none', f'stroke="{RED}" stroke-width="4" stroke-dasharray="7 4"'), arrow(X+4*S+38, Y+S, X+4*S+10, Y+S, RED, 4, 11), arrow(X+2*S, Y+4*S+36, X+2*S, Y+4*S+8, RED, 4, 11)]
-save('5-coins.svg', 370, 330, b, 'Four rows of four coins, heads or tails. Beside each row and under each column stands the number of heads. Only the second row and the third column have an odd number, and where they cross one coin has a broken ring')
+def four_points(t, num):
+    s, u = Sheet(700, 310), 170
+    x0, y0 = 120, 244
+    sep = '; ' if num(.5) == '0,5' else ', '
+    ends = (((1, 0), BLUE), ((0, 1), ORANGE), ((1, 1), '#4d8c57'))
+    for (x, y), colour in ends:
+        s.line(x0, y0, x0 + u * x, y0 - u * y, colour, 3, '2 7')
+    for x, y, dx, dy in ((0, 0, -16, 26), (1, 0, 20, 26), (0, 1, -20, -16), (1, 1, 20, -16)):
+        s.dot(x0 + u * x, y0 - u * y, INK, 9)
+        s.text(x0 + u * x + dx, y0 - u * y + dy, f'({x}{sep}{y})', bold=True)
+    s.text(400, 86, t['lines'], at='start', bold=True)
+    for k, ((x, y), colour) in enumerate(ends):
+        line = 124 + 38 * k
+        s.line(410, line - 5, 456, line - 5, colour, 3, '2 7')
+        s.dot(410, line - 5, INK, 7)
+        s.dot(456, line - 5, INK, 7)
+        s.text(478, line, f'(0{sep}0), ({x}{sep}{y})' if sep == ', ' else f'(0; 0) và ({x}; {y})', at='start')
+    return s
 
-# ---- the play, standing still
-b = [sq(130, 128, (1, 3, 4)), text(290, 150, '?', 70, RED), arrow(326, 126, 372, 126, BLUE, 4, 12), text(420, 150, '4', 60, INK)]
-save('play-still.svg', 480, 256, b, 'The square from above. The gate, the library and the town hall are light, the baker is dark. Beside it stand a question mark and the number 4')
+
+def cube(t, num):
+    s, u = Sheet(700, 340), 170
+
+    def at(w):
+        return 90 + u * w[0] + 74 * w[1], 280 - u * w[2] - 60 * w[1]
+
+    words = [(a, b, c) for a in (0, 1) for b in (0, 1) for c in (0, 1)]
+    for w in words:
+        for j in range(3):
+            if not w[j]:
+                s.line(*at(w), *at(tuple(1 if i == j else d for i, d in enumerate(w))), GREY, 2)
+    s.arrow(at((1, 1, 0))[0], at((1, 1, 0))[1] - 26, at((1, 1, 1))[0], at((1, 1, 1))[1] + 26, ORANGE, 4, head=14)
+    for w in words:
+        x, y = at(w)
+        s.rect(x - 28, y - 17, 56, 34, '#cfe0f3' if sum(w) % 2 == 0 else '#ffffff', BLUE if sum(w) % 2 == 0 else GREY, 2, 6)
+        s.text(x, y + 6, ''.join(map(str, w)), bold=True, size=18)
+    s.rect(440, 110, 30, 20, '#cfe0f3', BLUE, 2, 4)
+    s.text(484, 126, t['even'], at='start')
+    s.rect(440, 150, 30, 20, '#ffffff', GREY, 2, 4)
+    s.text(484, 166, t['odd'], at='start')
+    s.arrow(438, 200, 472, 200, ORANGE, 4, head=12)
+    s.text(484, 206, t['smudge'], at='start')
+    return s
+
+
+def seven(t, num):
+    s = Sheet(700, 330)
+    left, step = 170, 58
+    s.rect(left + step * (SPOT - 1) - 3, 12, step - 2, 284, ORANGE, r=6, opacity=.13)
+    s.text(150, 38, t['place'], at='end')
+    s.text(150, 84, t['got'], at='end', bold=True)
+    for p, d in enumerate(GOT, 1):
+        x = left + step * (p - 1)
+        s.text(x + 25, 38, num(p), size=16)
+        s.cell(x, 56, 50, 42, num(d), ORANGE if p == SPOT else SAND, .6 if p == SPOT else 1, bold=True)
+        if p in (1, 2, 4):
+            s.dot(x + 25, 112, INK, 4)
+    s.dot(left + step * 7 + 14, 73, INK, 4)
+    s.text(left + step * 7 + 24, 78, t['check'], at='start', size=14)
+    for k, (group, answer) in enumerate(zip(GROUPS, ask(GOT), strict=True)):
+        y = 130 + 54 * k
+        s.text(150, y + 27, f"{t['group']} {group[0]}", at='end')
+        for p in range(1, 8):
+            x = left + step * (p - 1)
+            if p in group:
+                s.cell(x, y, 50, 42, num(GOT[p - 1]), BLUE, .22, bold=True)
+            else:
+                s.rect(x, y, 50, 42, stroke=PALE, r=4)
+        s.text(left + step * 7 + 10, y + 27, f"{t['answer'][1 - answer]}: {answer}", at='start', bold=bool(answer))
+    s.text(left + step * 4 + 25, 318, t['here'], bold=True, size=18)
+    return s
+
+
+def border(t, num):
+    s = Sheet(700, 290)
+    for k, (head, items) in enumerate(((t['comes'], t['bring']), (t['stays'], t['leave_list']))):
+        x = 30 + 350 * k
+        s.rect(x, 14, 290, 258, BLUE if k == 0 else '#e6e2d8', r=10, opacity=.12 if k == 0 else 1)
+        s.text(x + 145, 44, head, bold=True, size=18)
+        for i, words in enumerate(items):
+            y = 84 + 40 * i
+            if k == 0:
+                s.path(f'M{x + 26} {y - 6}l7 7l13 -15', stroke=BLUE, width=3.5)
+            else:
+                s.line(x + 28, y - 12, x + 42, y + 2, ORANGE, 3.5)
+                s.line(x + 42, y - 12, x + 28, y + 2, ORANGE, 3.5)
+            s.text(x + 60, y, words, at='start')
+    for y in range(18, 270, 36):
+        s.rect(346, y, 8, 20, INK if y % 72 == 18 else '#d9534f', r=1)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [cake, boxes, four_points, cube, seven, border, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
