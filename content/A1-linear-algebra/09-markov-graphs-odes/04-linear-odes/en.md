@@ -1,244 +1,190 @@
 ---
-title: Two Teapots and the Hour That Stood Still
+title: The Two Vessels That Could Not Keep a Secret
+form: 2
 ---
 
-::: sofar
-**The story so far.** Three of the five bridges to the islands are broken, but one rope from Mill Island to Goat Island will be enough to bring the parcel for Arthur into town. The channel is too wild for a rope. Only at high water, on Thursday at four, does it lie still for ten minutes. How will they know when it is four? They will hear the town clock, said Sorrel. It has never missed a stroke in forty years.
+Clara, who makes lamps, owns two copper vessels, and they cannot keep a secret from each other. She has put a thick copper rod between them. If one of them is hot, the other knows it within the minute.
+
+She poured water of $80$ degrees into the first vessel and water of $20$ degrees into the second, and put felt round both, so that no heat could get out into the room. Then she set the table for tea. There was one blue glass cup, which was hers, and there was a plum cake.
+
+Oliver was in high spirits that afternoon, and he made a promise. He would not touch the cake until the two vessels were exactly equally warm. He said it in front of witnesses, and he had already worked it out. At the start the hot vessel lost $9$ degrees in a minute. It had $30$ degrees to lose until it stood at $50$, where the cold one would meet it. That makes three minutes and twenty seconds.
+
+After three minutes and twenty seconds the first vessel stood at $61$ degrees and the second at $39$. Alice took a slice of cake. When may Oliver have his?
+
+## How fast, and not how much
+
+Oliver had read the speed once and used it for the whole journey. But the rod carries more heat when the gap is large, and less when it is small. Clara had measured her rod: in each minute it moves $0.15$ of the gap. As soon as some heat has crossed, the gap is smaller, and so the speed is smaller too.
+
+Write $T_1$ and $T_2$ for the two temperatures, and put a small dash behind a letter when you mean how fast it is changing at this moment, here in degrees per minute. This speed is called the **derivative**. Then the rod says
+
+$$T_1'=-0.15\,(T_1-T_2),\qquad T_2'=0.15\,(T_1-T_2).$$
+
+What the one loses, the other gains. In a matrix this is
+
+$$\begin{pmatrix}T_1'\\T_2'\end{pmatrix}=\begin{pmatrix}-0.15&0.15\\0.15&-0.15\end{pmatrix}\begin{pmatrix}T_1\\T_2\end{pmatrix},\qquad\text{or in short}\qquad \mathbf x'=A\mathbf x.$$
+
+This is a **linear system of differential equations**. It looks like the rule of the baths in the last tale, but it says something else. There the matrix gave the next state, one round later. Here it gives the speed now, and there is no next, because between any two moments there is another one.
+
+![Figure 1. The two vessels at the start and after five minutes. The arrow shows how much heat the rod carries.](figs/01-en.svg)
+
+| Minute | First vessel | Second vessel | Gap | Speed of the first, degrees per minute |
+|---:|---:|---:|---:|---:|
+| 0 | 80.0 | 20.0 | 60.0 | −9.0 |
+| 1 | 72.2 | 27.8 | 44.4 | −6.7 |
+| 2 | 66.5 | 33.5 | 32.9 | −4.9 |
+| 5 | 56.7 | 43.3 | 13.4 | −2.0 |
+| 10 | 51.5 | 48.5 | 3.0 | −0.4 |
+| 20 | 50.1 | 49.9 | 0.1 | −0.02 |
+
+![Figure 2. The two temperatures and Oliver's guess. He followed the first speed in a straight line. The true curve bends at once.](figs/02-en.svg)
+
+Where did Alice get these numbers, if at every moment the speed is a different one?
+
+## The middle and the gap
+
+She stopped looking at the vessels. She looked at the middle of the two temperatures and at the distance of each from the middle:
+
+$$\begin{pmatrix}80\\20\end{pmatrix}=50\begin{pmatrix}1\\1\end{pmatrix}+30\begin{pmatrix}1\\-1\end{pmatrix}.$$
+
+The first part is two vessels of $50$ degrees. There is no gap, so nothing flows, and this part stays as it is for ever. The second part is nothing but gap. The rod makes it smaller, but it cannot change its shape: what is plus on the one side is minus on the other, all the time. So this part needs only one number, and this number $y$ obeys
+
+$$y'=-0.3\,y.$$
+
+(It is $0.3$ and not $0.15$, because the one vessel comes down while the other comes up.) There is one kind of function whose speed is always a fixed multiple of itself. It is the exponential function. If $y'=\lambda y$, then $y(t)=y(0)\,e^{\lambda t}$, where $e$ is the number $2.718\ldots$ So the thirty degrees become $30e^{-0.3t}$, and the whole tea is
+
+$$\mathbf x(t)=50\begin{pmatrix}1\\1\end{pmatrix}+30\,e^{-0.3t}\begin{pmatrix}1\\-1\end{pmatrix}.$$
+
+![Figure 3. The start is the sum of two arrows. The blue one stays, and the orange one shrinks.](figs/03-en.svg)
+
+The two arrows are eigenvectors of $A$, with the eigenvalues $0$ and $-0.3$. That was not luck. If $A\mathbf v=\lambda\mathbf v$, then a state along $\mathbf v$ has a speed along $\mathbf v$, so it never leaves its line, and the whole system is one number there. For each new start one does the same three things: divide the start into eigenvectors, let each part run by itself with $e^{\lambda t}$, and add the parts again. One may add them because the rule is linear: the speed of a sum is the sum of the speeds.
+
+And the cake? The gap is $60e^{-0.3t}$. It falls to one half in every $2.31$ minutes, and then to one half of that, and a half of something is never nothing.
+
+::: {.verse}
+**The Promise**
+
+| He swore he would not touch the cake
+|     Until the two were one.
+| The gap was halved for fairness' sake,
+|     And there was half to run.
+|
+| Then half of that was left to go,
+|     Then half of that once more,
+| And he who walks by halves, we know,
+|     Will not come through the door.
+|
+| The cake was plum. The clock struck three.
+|     The gap was very small.
+| "How small," said Clara, "must it be
+|     To be no gap at all?"
 :::
 
-"It's still three o'clock," said Oliver.
+Clara's thermometer had marks for each tenth of a degree. After $21.3$ minutes the gap was smaller than one of these marks, and no witness could have found it. By the formula the vessels never become equal. In the kitchen they do, as soon as nobody can tell the difference. Oliver thought that this was a very sound piece of mathematics, and took two slices.
 
-He was kneeling on a chest under the skylight of Clara's workshop. It rained on Thursday as if somebody up there were emptying a cellar. From here one could see the face of the town clock over the wet roofs, if one wiped the glass, and Oliver wiped it all the time.
+## A tea leaf that knows the way
 
-"You said that before," said Alice.
+Two temperatures are two numbers, and two numbers are a point in the plane. So the whole state of the table is one point, and while the tea cools, the point moves. At each point the matrix says how fast and in which direction. Alice drew this as a small arrow at many points, and the paper looked like a pond with a current in it. If you drop a tea leaf at your start, it floats along the arrows and shows you everything that is going to happen.
 
-"It was three o'clock before, too."
+![Figure 4. All starts at once. Each path runs straight to the line of equal temperatures and gets slower on the way.](figs/04-en.svg)
 
-They had a job, and it was an important one. At four, the rope had to be across. For this Rowan had to let its first end down from the quay at half past three, and not sooner, because a rope as thick as an arm drinks itself full and sinks. And not later either, because then the water would turn before the end arrived on the other side. In this rain nobody on the quay could see the clock. So Clara had put her largest lamp into the window that looks out on the harbour. When the big hand pointed straight down, Oliver would call, Clara would press the switch, and on the quay Rowan would see a light.
+Such a map is called a **phase portrait**. There is no clock in it, only the way. The vessels rest on a whole line and not at one point, because one of the eigenvalues is $0$. Two paths never cross, because the arrow at a point depends only on the point. A leaf there has one way to go, and never two.
 
-"It will be half past at half past," said Clara. "Drink something."
+## Four saucers
 
-## The Twin Teapot
+Clara said that not everything in her workshop comes to rest so well, and she put four saucers on the table. In each of them the leaves moved by a different matrix, and in the middle was the state $\mathbf 0$, where nothing moves.
 
-At the stroke of three, Clara had filled the Twin Teapot, as she did each day.
+![Figure 5. Four phase portraits. The straight lines in the first two are the lines of the eigenvectors.](figs/05-en.svg)
 
-It stood in a box full of sheep's wool, and only the two lids looked out. There were two pots of brass, exactly alike, and a copper rod went from the one into the other. A label was still tied to it. *Makes hot tea cold and cold tea hot, both at the same time. Edmund & Sons.* Clara had won it in a raffle. In the left pot she poured the fresh tea, at eighty degrees. In the right pot she poured the tea of yesterday, at twenty. In each lid was one of the long thermometers that she used for her lamp oil, with marks for every quarter of a degree.
+| Saucer | Matrix | Eigenvalues | What a leaf does |
+|---|---|---|---|
+| Saddle | $\begin{pmatrix}1&1\\4&1\end{pmatrix}$ | $3$ and $-1$ | It comes nearer along one line and is carried off along the other |
+| Node | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | $-1$ and $-3$ | It comes to the middle, at last along the slower line |
+| Spiral | $\begin{pmatrix}-1&-4\\1&-1\end{pmatrix}$ | $-1\pm2i$ | It turns round the middle and comes in |
+| Centre | $\begin{pmatrix}0&1\\-4&0\end{pmatrix}$ | $\pm2i$ | It goes round for ever and comes back to its start |
 
-"And what's it for?" asked the professor, who had come in to get dry and was not getting dry.
+The reason stands in $e^{\lambda t}$. With a negative $\lambda$ this number dies away, with a positive one it grows without end. If $\lambda$ has a part with $i$, there is no real line that keeps its direction, and so the leaf must turn. The real part of $\lambda$ decides whether it comes in, and the number before the $i$ decides how fast it turns.
 
-"After an hour I have two pots of tea that are neither hot nor cold," said Clara. She poured herself a cup out of an ordinary can. "I look at it while I drink this one."
+## A lamp needs two numbers
 
-![Figure 1. The Twin Teapot at the stroke of three, without its wool. The heat runs through the copper rod from the hot pot to the cold one.](figs/1-pots.svg)
+The fourth saucer looked like a game, until somebody pushed the lamp above the table. It swung to and fro. What is the state of a lamp? Oliver said, the place where it is. But at the lowest point the lamp is sometimes on its way to the left and sometimes on its way to the right, and these are two different futures. One must know the place $x$ and also the speed $v$.
 
-They waited. Euclid washed his left side, and then his right side, and then his left side again, because in the meantime it had been in contact with the chest.
+Then everything fits. The place changes as the speed says. The speed changes because the lamp is pulled back, and the farther out it is, the stronger the pull. For this lamp
 
-"Still three," said Oliver.
+$$\begin{aligned}x'&=v\\v'&=-4x\end{aligned}\qquad\text{so}\qquad\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&1\\-4&0\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.$$
 
-Alice put down her cup. "How long does he need for a side?"
+That is the matrix of the fourth saucer. From $10$ centimetres and at rest, the lamp moves as $x=10\cos2t$, with $t$ in seconds, and is back after $3.14$ seconds. An equation in which the pull decides how the speed changes becomes a system of our kind, as soon as one gives the speed a letter of its own.
 
-"What?"
+![Figure 6. The lamp, its place in time, and its path in the plane of place and speed. The four numbers mark the same four moments. The scale for the speed is smaller, and so the long loop of the fourth saucer looks round here.](figs/06-en.svg)
 
-"Euclid. He's done three sides. He has never done three sides in no minutes."
+## Where the method stops
 
-Oliver wiped the glass once more, and he looked, and this time he didn't look at where the hands stood. He looked at whether they moved. The big hand stood straight up. A pigeon was sitting on it. It had put its head under its wing.
+If the felt comes off, the room of $10$ degrees joins in, and it pulls every vessel towards itself. That is a constant in the equations, and $\mathbf x'=A\mathbf x$ has no constants. But one only has to count from the new place of rest. Measured in degrees above the room, the temperatures obey a system of the old kind, and the tea goes to $10$.
 
-"It's standing," he said. "Alice. The clock has *stopped*."
+![Figure 7. The same vessels without felt. They still come together, and then both go down to the room.](figs/07-en.svg)
 
-It was quiet enough now to hear the rain think.
+It is worse if something grows with its own square, $x'=x^2$. Then twice the start does not give twice the result, so one may not divide the start into parts and add them. From $x=1$ such a thing is infinitely large after one minute. No linear system can do that.
 
-"Then what time is it?" asked Alice.
+## The road so far
 
-"Ten past three," said Oliver. "At the most."
+![Figure 8. From a speed to the whole future.](figs/08-en.svg)
 
-"Nearly four," said Clara. "My feet are cold."
+Oliver wrote the poem this time, with crumbs on it:
 
-"How long have I been here?" asked the professor, with real interest.
+::: {.verse}
+**How to Know the Tea**
 
-On the quay Rowan stood in the rain with a rope as thick as an arm, and looked at a window that was dark. It might be twenty past. It might be half past at this very moment. Perhaps it had been half past for a long time.
-
-"I've got a sandglass," said Clara. "For eggs. Ten minutes. I like them firm."
-
-"That only helps if you turn it at three," said Oliver. "A sandglass knows *how long*. It doesn't know *since when*."
-
-## What the tea knows
-
-Alice was no longer listening. She had knelt down in front of the box with the wool.
-
-"But *they* know since when," she said. "They were filled when it struck. Eighty and twenty, the difference was sixty." She read off the thermometers. "Fifty-seven and a half. Forty-two and a half. Now it's only fifteen."
-
-"And how fast does it go?" asked Oliver.
-
-"I don't know. Turn the glass!"
-
-He turned it. It was the longest egg of his life. The sand ran, the rain ran, and the pots did something that nobody could see. When the last grain had fallen, Alice read them again, with her nose nearly in the wool.
-
-"Fifty-three and three quarters. Forty-six and a quarter."
-
-"Seven and a half between them," said Oliver, and he already had his pencil. "It was fifteen before. So it loses seven and a half in ten minutes. And it began with sixty. Sixty take away seven and a half is fifty-two and a half, and that is seven times seven and a half." The pencil stopped. All the colour went out of his ears. "Seven glasses. Seventy minutes. It's ten past four, Alice. We've missed it."
-
-Clara took her hand from the switch.
-
-You can stop here for a moment. At three o'clock the difference was 60 degrees. One sandglass ago it was 15, and now it is 7½. Is Oliver right? How long is it since three o'clock?
-
-## Half as much, half as fast
-
-"No," said Alice.
-
-"I've checked it twice!"
-
-"You've checked the *arithmetic*. But it didn't lose seven and a half each time." She was speaking with great speed, and she held on to the box. "It's the pipes. It's the flags again! On the islands a tenth of the difference ran through. If the difference was large, much water ran, and if it was small, little. Here it's the heat. At the beginning, one pot was hot and the other was cold, so it *poured* through that rod. Now they are nearly alike, so it only drips."
-
-"Then it was faster before," said Oliver.
-
-"Much faster. So it can't have been seventy minutes. It must have been less!"
-
-"But how much less?"
-
-"How far apart were they," asked the professor, "ten minutes before you first looked?"
-
-Alice looked at the two numbers on Oliver's paper, 15 and 7½. She put her finger on the second and then on the first.
-
-"It has halved," she said slowly. "In one glass it has halved. And if the difference is twice as big, then *everything* is twice as fast. Twice as far to go, and twice the speed. So it needs the same time again." Now she counted backwards, one finger for each glass. "Seven and a half now. Fifteen, one glass ago. Thirty, two glasses ago. Sixty ..."
-
-"Three glasses," said Oliver.
-
-"Thirty minutes."
-
-They looked at each other. Then they both shouted the same word, and it wasn't even a word. Clara threw the switch.
-
-The big lamp went on. It threw a road of light through the rain, across the roofs, across the masts and down to the quay, and at the end of it somebody very small and very wet threw both arms into the air.
-
-![Figure 2. The difference between the two pots, each time ten minutes later. The dotted line is Oliver's, and it goes back from the last two points in a straight line.](figs/2-halves.svg)
-
-| Glass | Time | Hot pot | Cold pot | Difference |
-|---|---|---|---|---|
-| 0 | 3:00 | $80$ | $20$ | $60$ |
-| 1 | 3:10 | $65$ | $35$ | $30$ |
-| 2 | 3:20 | $57\tfrac12$ | $42\tfrac12$ | $15$ |
-| 3 | 3:30 | $53\tfrac34$ | $46\tfrac14$ | $7\tfrac12$ |
-
-"It was half past at half past," said Clara, and she finished her cup.
-
-::: {.play #two-teapots}
-![](figs/play-still.svg)
-
-**What time is it?** The town clock has stopped again at three, and Clara has other pots, with a thinner or a thicker rod. The difference was 60 degrees at three o'clock. Read the pots, turn the sandglass once, read them again, and then say how many minutes have passed since three. On paper: write down 60. Your friend secretly chooses a half, two thirds or three quarters, takes this share of the number again and again, and shows you only the last two numbers. How many times was it?
+| The matrix tells how fast, not where.
+|     So take the start in two,
+| One part for every arrow there,
+|     And see what each will do.
+|
+| A part with minus fades from sight,
+|     A part with plus will grow,
+| With i it circles day and night,
+|     With nought it does not go.
+|
+| Then lay the parts together. Look,
+|     There is the tea at three,
+| And not one moment in the book
+|     Was skipped by you or me.
 :::
 
-> *What runs because of a difference makes the difference smaller, and so it runs more slowly. It loses the same share in the same time, and not the same amount.*
-
-## Four o'clock without a clock
-
-They were on the quay in time to see it. Nothing struck. Alice had turned the sandglass at once, she had carried it under her coat like a full cup, and she had turned it twice more on the way. At the end of the third glass, she said "Now", and the water did as she said.
-
-It was like a room where everybody stops talking. The channel, which had foamed and pulled for days, lay flat and grey, and the rain drew rings on it. The rope lay in a long curve across it, and at its end swam a small barrel with a flag. On the other side the goatherd waded in up to the apron, with a hooked stick and a very interested goat. The barrel turned round once, politely. The hook caught.
-
-"Pull!" roared Boris, and he pulled so that nobody else had to.
-
-![Figure 3. Thursday at four. The channel lies still for ten minutes, and the rope is across.](figs/3-rope.svg)
-
-Rowan sat down on the wet stones with their back against the bollard. "Which clock did you use?" they asked after some time. "Nothing has struck four."
-
-"A teapot," said Oliver.
-
-Rowan thought about this. An engineer has to know whether a thing can be trusted. "And is it accurate?"
-
-"To half a minute," said Alice. "At half past. By this evening it won't be good for anything. Then both of them are at fifty, and it can't remember when it was filled."
-
-"*Nearly* at fifty," said Oliver. "It halves and halves. When is it really at fifty?"
-
-"Never," said Alice, and then she was silent for a moment, because she had only now heard what she had said.
+It was a good method, but for each guest with a new pair of temperatures Alice had to begin again: divide, let run, add. The professor listened to the clock in the tower. A clock does not ask where you started. One turns its handle by five minutes, and it is five minutes later for everybody. Is there a machine like that for tea, one single matrix that takes every start to minute five?
 
 ## The mathematical secret
 
-Write $T_1$ and $T_2$ for the temperatures of the two pots. The temperature of the hot pot changes at each moment with a speed that is proportional to the difference, and the cold pot gains what the hot one loses. With a number $k$ for the thickness of the rod, this is
+> **Linear system:** $\mathbf x'=A\mathbf x$ with a constant $n\times n$ matrix $A$ and a start $\mathbf x(0)=\mathbf x_0$. The matrix gives the speed at each state.
+>
+> **Solution along an eigenvector:** if $A\mathbf v=\lambda\mathbf v$, then $\mathbf x(t)=e^{\lambda t}\mathbf v$ is a solution.
+>
+> **All solutions:** if $\mathbf v_1,\dots,\mathbf v_n$ is a basis of eigenvectors and $\mathbf x_0=c_1\mathbf v_1+\dots+c_n\mathbf v_n$, then the only solution is $\mathbf x(t)=c_1e^{\lambda_1t}\mathbf v_1+\dots+c_ne^{\lambda_nt}\mathbf v_n$.
+>
+> **Two numbers, complex eigenvalues:** if a real $2\times2$ matrix has the eigenvalues $a\pm bi$ with $b\ne0$, each solution turns about $\mathbf 0$. One turn takes the time $2\pi/|b|$, and after it the state is multiplied by $e^{2\pi a/|b|}$.
 
-$$\frac{d}{dt}\begin{pmatrix}T_1\\T_2\end{pmatrix}=\begin{pmatrix}-k&k\\k&-k\end{pmatrix}\begin{pmatrix}T_1\\T_2\end{pmatrix}$$
+The numbers $c_1,\dots,c_n$ say how much of each eigenvector is in the start. The letter $i$ is the number with $i^2=-1$. If a matrix has too few eigenvectors for a basis, the third sentence is not enough, and the next tale will help.
 
-In short, $\mathbf T'=A\mathbf T$. This is a **system of linear differential equations**. The coin of Arthur makes a step at each stroke, but heat does not wait for a stroke. The matrix doesn't tell where the pots will be next. It tells how fast they are moving *now*. By the way, $A$ is $-k$ times the Laplacian of two islands with one pipe.
+## Alice's notebook
 
-The two numbers disturb each other, because each speed contains both. So Alice looks for directions that don't disturb each other. These are the eigenvectors:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\mathbf x'=A\mathbf x$ | A rod that carries less and less heat | Describe a change that never stops to wait |
+| Solution along an eigenvector | The gap that keeps its shape | Turn a system into single numbers |
+| Divide, let run, add | The middle and the gap | Know the state at each moment |
+| Phase portrait | A tea leaf in a saucer | See all starts at once |
+| Place and speed | A lamp on its way down | Turn a swing into a system |
 
-$$\begin{pmatrix}80\\20\end{pmatrix}=50\begin{pmatrix}1\\1\end{pmatrix}+30\begin{pmatrix}1\\-1\end{pmatrix}$$
+## Think about it
 
-The first part says how warm the tea is altogether. Its eigenvalue is $0$, and it doesn't change, because the wool lets nothing out. The second part is the difference. Its eigenvalue is $-2k$, and on this line only one simple equation is left, $y'=-2k\,y$. A quantity whose speed is always the same multiple of the quantity itself is an exponential function, $y(t)=y(0)\,e^{-2kt}$. Put together:
+1. In another experiment the vessels start at $60$ and $40$ degrees. Which part is different from Clara's tea, and which is the same?
+2. Does a gap of $30$ degrees need longer to fall to $15$ than a gap of $20$ degrees needs to fall to $10$?
+3. In the saddle most leaves are carried off in the end. Is there any start from which a leaf comes to the middle?
 
-$$T_1(t)=50+30\,e^{-2kt},\qquad T_2(t)=50-30\,e^{-2kt}$$
-
-For Clara's rod, $e^{-2kt}$ is one half after ten minutes, so $k$ is about $0.035$ per minute. The number $e^{-2kt}$ gets as small as you like, but it is never zero. This is the answer to Oliver's question. It is also why one can count back: each difference belongs to exactly one moment.
-
-This works with each matrix that has enough eigenvectors. Split the start into eigenvectors, let each part grow or shrink with its own $e^{\lambda t}$, and add up again.
-
-![Figure 4. One path for each start. In whatever way Clara fills the pots, the point runs at right angles to the line where both are equal, fast at first and then more and more slowly.](figs/4-plane.svg)
-
-## Try it at home: the soup as a clock
-
-Pour hot soup or tea into a cup (with an adult), put in a kitchen thermometer, and measure the temperature of the room as well. Write down every five minutes how much warmer the soup is than the room. Does it lose the same amount each time, or the same share? Then ask somebody to do this alone and to show you only the first number, the last two numbers and the temperature of the room. Can you say when the soup was poured?
-
-## Puzzles
-
-1. What do the two thermometers show at twenty to four?
-2. On another day, Clara's hot tea has 90 degrees and the cold tea has 10. What do they show at twenty past three?
-3. At 3:00 the difference is 60 degrees, and at 3:10 it is 30. Oliver says, "So at 3:05 it was 45." Was it more or less?
-4. The thermometer in the cold pot has fallen on the floor. Can Alice still read the time from the hot pot alone?
-
-::: answers
-**1.** The difference is 3.75, half of it on each side of 50, so 51.875 and 48.125. **2.** The mean is 50 and the difference falls from 80 to 40 to 20. They show 60 and 40. **3.** Less. In each of the two periods of five minutes it keeps the same share, and twice this share must give a half. So the share is $1/\sqrt2$, and the difference was about 42.4. **4.** Yes, if she knows the start. The mean stays at 50, so 53¾ in the hot pot means half a difference of 3¾.
+::: {.answers}
+**Answers.** 1. The middle is again $50$, and the halving time is the same. Only the second part is smaller: $10$ and not $30$. After five minutes the first vessel is at $52.2$ degrees. 2. No. Each gap needs $2.31$ minutes to become one half of itself, whether it is large or small. 3. Yes, each start that lies exactly on the line of the eigenvalue $-1$. The smallest push to the side is enough to lose the way, because then a small part of the other eigenvector is in the start, and it grows.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A box with wool holds the heat well, but not perfectly, so in the long run both pots cool down to the temperature of the room. That is a third pot, and a very large one. The rod itself must also be warmed, and the tea in a pot doesn't have the same temperature everywhere. The law that the speed is proportional to the difference is good for small differences, and poor for a glowing piece of iron. And a clock of this kind gets worse with time. At half past three, a mistake of a quarter of a degree in the difference costs half a minute. At four it costs more than three minutes.
-
-## On the landing
-
-Going home, they sang it against the rain, because Clara wanted to paint it on the lid.
-
-::: verse
-| Ten minutes take the half away,
-| ten more take half of what will stay,
-| ten more take half of that again.
-| So count the halves, and you know when.
-:::
-
-It was dark in Book Square, and the stalls were shut. Under the awning of the last one, somebody was sitting on a brown suitcase. The rain ran off the awning in front of him like a curtain of beads.
-
-"Good evening," said Alice. "You're still here?"
-
-"I was going to toss at four," said Arthur. He held the coin between two fingers. "One has to wait for the stroke. I'm in no hurry." He listened for a while to the dark. "But this is a long hour."
-
-On the wall beside the tower door the baker's basket hung from its rope, and there was a slip of paper in it. It had been written by somebody who took great care with the truth.
-
-*I know what time it is. It is three. I'm afraid that it will stay three for some time. Something has broken, and I have it here in my hand. R.*
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · A thermometer made of iron**
-
-How hot is a fire, if each thermometer melts in it? In 1701 a paper without a name appeared in the *Philosophical Transactions*. Its author was Isaac Newton. He heated a thick piece of iron until it was red, laid it in a cold place in the wind, and put small pieces of different metals on it. Then he noted when each of them became hard again. He supposed that in equal times the iron keeps equal shares of its extra heat, and so he counted back to the heat of the fire, as Alice counted back to three o'clock.
-
-*Source: J. A. Ruffner, "Reinterpretation of the Genesis of Newton's 'Law of Cooling'", Archive for History of Exact Sciences 2.*
-:::
-
-::: card
-**Who was it? · The prefect and the heat**
-
-Joseph Fourier was the son of a tailor in Auxerre, and at the age of ten he had lost both parents. He went to Egypt with Napoleon's army as a scientific adviser. Afterwards Napoleon made him prefect in Grenoble, where he had swamps drained and a road to Turin built. There, beside his office, he worked on how heat spreads in solid bodies. In December 1807 his memoir was read in Paris. Lagrange and Laplace were not convinced. In 1822 his work came out as a book, the *Analytical Theory of Heat*.
+**An official who studied heat.** Joseph Fourier was the son of a tailor in Auxerre. He went to Egypt with Napoleon in 1798, and later he was the Prefect in Grenoble. Beside this office he worked on the way in which heat moves through solid bodies. On 21 December 1807 his memoir was read in Paris. Lagrange and Laplace objected to one part of it: Fourier wrote functions as sums of sines and cosines. His book on the theory of heat came out in 1822. In a rod with felt round it, such a wave of heat keeps its shape and only becomes smaller, each wave at its own speed. It behaves like the gap in Alice's sum.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Jean Baptiste Joseph Fourier", MacTutor.*
-:::
-
-::: links
-**Next tale:** 9.5, *The Clock That Knew Only the Next Step*. Something has broken in the tower, and somebody would like it to stay broken.
-
-**Look back:** 9.3, *The Four Islands and Their Pipes*, where water did what heat does here, and 8.1, for arrows that keep their direction.
-
-**A postcard from the station N22** (The Evening Heat): *"Dear Clara, at noon our wall was hot in stripes, and by evening the stripes were gone. Please send us the rest of your raffle tickets. Edmund & Sons, Lukewarm Branch."*
-
-**A postcard from the station N9** (The Drum and the Heat): *"Dear Oliver, we have heated the middle of a drum and listened. The sound lives long, and the heat does not come back. Edmund & Sons, Percussion Branch."*
-
-**In the Math3 Handbook:** A1, section 9.4, propositions `prop:dyn-scalar`, `prop:dyn-eigen-solution` and `prop:dyn-diagonalizable`.
-:::

@@ -1,103 +1,251 @@
-"""The pictures of A1 9.4: the Twin Teapot, the difference that halves, the rope across the channel, the paths in the plane, the still of the play."""
-from math import exp, log
+"""The eight pictures of A1 9.4, drawn from the vessels, the saucers and the lamp in sums.py."""
+from math import atan2, cos, degrees, hypot, pi, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, arrow, cat, cos, line, person, radians, save, sin, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import CENTRE, NODE, SADDLE, SPIRAL, VESSELS, cold, dot, flow, lamp, tea
 
-ROWAN = ('oliver', dict(coat='#d08a2e', hair='#8c3f22', h=128))
-GOATHERD = ('nell', dict(coat='#6d7a4a', hair='#d9d2c0'))
-HOT, COLD = '#c2410c', '#2f6fae'
-
-
-def blend(t):
-    """The colour of tea at t degrees, from blue at 20 to red at 80."""
-    s = max(0, min(1, (t-20)/60)); a, b = (74, 134, 184), (205, 78, 36)
-    return '#' + ''.join(f'{round(p+(q-p)*s):02x}' for p, q in zip(a, b, strict=True))
-
-
-def pot(x, y, s, t, look=1):
-    """A brass teapot whose front is cut open, so that the tea shows its colour, with a long thermometer in the lid."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += f'<path d="M58 -66 C92 -70 88 -112 112 -116 L122 -106 C104 -100 104 -48 58 -34 Z" fill="{GOLD}" stroke="{INK}" stroke-width="3"/><path d="M-58 -84 C-112 -96 -112 -22 -56 -28" fill="none" stroke="{INK}" stroke-width="13"/><path d="M-58 -84 C-112 -96 -112 -22 -56 -28" fill="none" stroke="{GOLD}" stroke-width="7"/>'
-    g += f'<path d="M-46 -112 C-78 -92 -78 -18 -44 0 H44 C78 -18 78 -92 46 -112 Z" fill="{GOLD}" stroke="{INK}" stroke-width="3"/><path d="M-39 -92 C-60 -76 -60 -26 -36 -10 H36 C60 -26 60 -76 39 -92 Z" fill="{blend(t)}" stroke="{INK}" stroke-width="2"/>'
-    g += f'<path d="M-38 -112 Q0 -136 38 -112 Z" fill="{GOLD}" stroke="{INK}" stroke-width="3"/>'
-    g += f'<rect x="-6" y="-230" width="12" height="176" rx="6" fill="#fff" stroke="{INK}" stroke-width="2.2"/><rect x="-3" y="{-62-(t-10)*2.1:.1f}" width="6" height="{(t-10)*2.1+6:.1f}" fill="{RED}"/><circle cx="0" cy="-50" r="10" fill="{RED}" stroke="{INK}" stroke-width="2.2"/>'
-    return g + ''.join(line(6, -62-(m-10)*2.1, 14 if m % 20 == 0 else 10, -62-(m-10)*2.1, INK, 1.6) for m in range(40, 90, 10)) + '</g>'
-
-
-def rod(x1, x2, y, w=16): return f'<rect x="{x1}" y="{y-w/2}" width="{x2-x1}" height="{w}" rx="4" fill="#c97b4a" stroke="{INK}" stroke-width="2.4"/>'
-
-
-# ---- 1. the Twin Teapot
-W, H = 760, 420
-b = [f'<rect width="{W}" height="{H}" fill="#efe3cd"/>', '<path d="M20 40 h110 v120 h-110 Z" fill="#aab8bf" stroke="#6f5a41" stroke-width="9"/>', line(75, 42, 75, 158, '#6f5a41', 6), *(line(x, y, x-6, y+18, '#dfe8ec', 2.4) for x, y in ((45, 60), (62, 96), (40, 124), (98, 58), (112, 100), (92, 128)))]
-b += [f'<rect y="330" width="{W}" height="90" fill="#cda877"/>', line(0, 330, W, 330, '#a88553', 4)]
-b += [rod(262, 478, 262, 18), pot(222, 330, 1.05, 80, -1), pot(518, 330, 1.05, 20), arrow(318, 228, 424, 228, HOT, 8, 24)]
-b += [text(222, 366, '80', 30, HOT), text(518, 366, '20', 30, COLD), f'<path d="M370 271 q-10 24 -4 42 l44 6 l7 -36 l-38 -6 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', *(line(378, y, 404, y+3, '#8c8674', 2) for y in (290, 298, 306))]
-b += [person('clara', 684, 412, 1.55, -1, 40), person('abel', 66, 412, 1.35, 1, 20), cat(372, 412, 1.1, '#22211f', 1)]
-save('1-pots.svg', W, H, b, 'Two brass teapots with long thermometers, joined by a copper rod. The left pot has 80 degrees and red tea, the right one 20 degrees and blue tea, and an arrow points from left to right along the rod. Clara and the professor stand beside it, and rain runs down the skylight')
-
-# ---- 2. the difference that halves
-x0, y0, sx, sy = 392, 350, 8.6, 5
-b = [line(-10, y0, 720, y0, INK, 2.4), line(x0, 24, x0, y0, INK, 2.4)]
-b += ['<path d="M' + ' L'.join(f'{x0+t*sx:.1f} {y0-60*.5**(t/10)*sy:.1f}' for t in [i/2 for i in range(0, 73)]) + f'" fill="none" stroke="{BLUE}" stroke-width="5"/>']
-for i in range(4):
-    t, d = i*10, 60/2**i
-    b += [f'<rect x="{x0+t*sx-13}" y="{y0-d*sy:.1f}" width="26" height="{d*sy:.1f}" fill="{blend(20+d)}" opacity=".85" stroke="{INK}" stroke-width="1.6"/>', text(x0+t*sx+(26 if i else 30), y0-d*sy-9, ('60', '30', '15', '7½')[i], 24)]
-b += [f'<path d="M{x0-40*sx:.1f} {y0-60*sy:.1f} L{x0+34*sx:.1f} {y0-4.5*sy:.1f}" stroke="{RED}" stroke-width="4" stroke-dasharray="3 11" stroke-linecap="round" fill="none"/>', f'<path d="M{x0-40*sx:.1f} {y0-60*sy:.1f} H{x0-16}" stroke="#b9b2a2" stroke-width="2" stroke-dasharray="6 6"/>']
+COPPER, FELT = '#c98a5a', '#ddd6c6'
+TEXT = {
+    'en': dict(
+        first='first vessel', second='second vessel', rod='copper rod', felt='felt', minute=['at the start', 'after 5 minutes'],
+        temp='degrees', time='minutes', guess='Oliver’s guess', mid='middle', gap='gap', start='start (80, 20)', at5='after 5 minutes', rest='rest (50, 50)',
+        t1='first vessel, degrees', t2='second vessel, degrees', equal='equal temperatures',
+        kinds=['Saddle', 'Node', 'Spiral', 'Centre'], place='place, cm', secs='seconds', speed='speed, cm per second', room='the room, 10 degrees',
+        road=[('Speed', 'x′ = Ax at each moment'), ('Eigenvectors', 'parts that keep their line'), ('Divide the start', 'middle and gap'),
+              ('Let each part run', 'times e to the λt'), ('Add', 'the state at each moment'), ('Phase portrait', 'all starts at once')],
+        titles=['Two vessels with a rod between them. At the start 80 and 20 degrees and a thick arrow, after five minutes 56.7 and 43.3 and a thin arrow',
+                'Two curves come together at 50 degrees. Two straight dashed lines cross after three minutes and twenty seconds, when the true values are 61 and 39',
+                'The point (80, 20) as the sum of the arrow (50, 50) and the arrow (30, −30). After five minutes the second arrow is (6.7, −6.7)',
+                'A plane of two temperatures with small arrows. All paths are straight and end on the diagonal of equal temperatures',
+                'Four small planes: a saddle, a node, a spiral that comes in, and closed curves round a centre',
+                'A lamp at four moments, the curve of its place in time, and a closed curve in the plane of place and speed',
+                'Two curves that come together and then both fall to 10 degrees',
+                'Six steps: speed, eigenvectors, divide, run, add, phase portrait']),
+    'vi': dict(
+        first='bình thứ nhất', second='bình thứ hai', rod='thanh đồng', felt='nỉ', minute=['lúc đầu', 'sau 5 phút'],
+        temp='độ', time='phút', guess='Oliver dự đoán', mid='điểm giữa', gap='độ lệch', start='xuất phát (80; 20)', at5='sau 5 phút', rest='chỗ dừng (50; 50)',
+        t1='bình thứ nhất, độ', t2='bình thứ hai, độ', equal='hai nhiệt độ bằng nhau',
+        kinds=['Điểm yên ngựa', 'Nút', 'Tiêu điểm', 'Tâm'], place='vị trí, cm', secs='giây', speed='vận tốc, cm mỗi giây', room='căn phòng, 10 độ',
+        road=[('Tốc độ', 'x′ = Ax ở mọi lúc'), ('Vector riêng', 'phần giữ đường thẳng'), ('Tách điểm xuất phát', 'điểm giữa và độ lệch'),
+              ('Cho mỗi phần chạy', 'nhân với e mũ λt'), ('Cộng lại', 'trạng thái ở mọi lúc'), ('Chân dung pha', 'mọi điểm xuất phát')],
+        titles=['Hai chiếc bình có thanh đồng ở giữa. Lúc đầu 80 và 20 độ với mũi tên to, sau năm phút 56,7 và 43,3 độ với mũi tên nhỏ',
+                'Hai đường cong tiến về 50 độ. Hai đường thẳng đứt nét gặp nhau sau ba phút hai mươi giây, lúc giá trị thật là 61 và 39',
+                'Điểm (80; 20) là tổng của mũi tên (50; 50) và mũi tên (30; −30). Sau năm phút mũi tên thứ hai là (6,7; −6,7)',
+                'Mặt phẳng của hai nhiệt độ với những mũi tên nhỏ. Mọi đường đi đều thẳng và dừng ở đường chéo hai nhiệt độ bằng nhau',
+                'Bốn mặt phẳng nhỏ: điểm yên ngựa, nút, tiêu điểm quay vào trong, và các đường khép kín quanh tâm',
+                'Ngọn đèn ở bốn thời điểm, đường cong vị trí theo thời gian, và đường khép kín trong mặt phẳng vị trí và vận tốc',
+                'Hai đường cong tiến lại gần nhau rồi cùng hạ xuống 10 độ',
+                'Sáu bước: tốc độ, vector riêng, tách, cho chạy, cộng, chân dung pha']),
+}
 
 
-def dial(x, y, m, r=21, c=INK):
-    """A small clock face, m minutes after three."""
-    a, h = radians(m*6), radians(90+m/2)
-    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="{c}" stroke-width="3"/>' + line(x, y, x+r*.78*sin(a), y-r*.78*cos(a), c, 2.8) + line(x, y, x+r*.5*sin(h), y-r*.5*cos(h), c, 3.6)
+def heat(v):
+    """A colour between blue for 20 degrees and orange for 80."""
+    a, b, c = (42, 111, 187), (217, 115, 13), min(max((v - 20) / 60, 0), 1)
+    return '#' + ''.join(f'{round(p + (q - p) * c):02x}' for p, q in zip(a, b, strict=True))
 
 
-b += [dial(x0+m*sx, y0+32, m) for m in (0, 10, 20, 30)] + [dial(x0-40*sx+6, y0+32, -40, 21, RED)]
-save('2-halves.svg', 720, 410, b, 'Four columns of heights 60, 30, 15 and 7½ above clock faces that show three o\'clock, ten past, twenty past and half past three. A smooth curve touches the tops. A dotted straight line through the last two tops goes back to the height 60 much too early, at twenty past two')
+def vessels(t, num):
+    s = Sheet(700, 270)
+    for p, minute in enumerate((0, 5)):
+        x0, v = 28 + p * 350, tea(minute)
+        s.rect(x0 + 96, 132, 104, 18, COPPER, INK, 1.5)
+        for k in (0, 1):
+            x = x0 + k * 196
+            s.rect(x - 7, 62, 114, 148, FELT, GREY, 1, 14)
+            s.rect(x, 66, 100, 138, '#fff', INK, 2, 10)
+            s.rect(x + 3, 92, 94, 109, heat(v[k]), r=7, opacity=.55)
+            s.text(x + 50, 152, num(v[k]) if minute == 0 else num(v[k], 1), size=22, bold=True)
+            s.text(x + 50, 232, t['first' if k == 0 else 'second'], size=14)
+        s.arrow(x0 + 116, 118, x0 + 180, 118, ORANGE, 2 + (v[0] - v[1]) / 9, head=20 if minute == 0 else 12)
+        s.text(x0 + 148, 172, t['rod'], size=14)
+        s.text(x0 + 148, 34, t['minute'][p], size=16, bold=True)
+    s.line(18, 74, 12, 252, GREY, 1)
+    s.text(12, 266, t['felt'], at='start', size=14)
+    return s
 
 
-# ---- 3. the rope across the channel
-def goat(x, y, s=1, c='#f3efe4', look=1):
-    legs = ''.join(line(d, -16, d, 0, INK, 3.4) for d in (-13, -7, 8, 14))
-    return (f'<g transform="translate({x} {y}) scale({s*look} {s})">{legs}<rect x="-19" y="-32" width="38" height="19" rx="9" fill="{c}" stroke="{INK}" stroke-width="1.8"/><path d="M-19 -28 l-6 -7" stroke="{INK}" stroke-width="3"/>'
-            f'<path d="M14 -30 L22 -46 L36 -40 L34 -34 L24 -30 L20 -22 Z" fill="{c}" stroke="{INK}" stroke-width="1.8"/><path d="M22 -46 q-3 -11 -10 -11 M26 -45 q0 -12 -6 -14" fill="none" stroke="{INK}" stroke-width="2.4"/><path d="M31 -34 l0 9" stroke="{INK}" stroke-width="2"/><circle cx="27" cy="-40" r="1.6" fill="{INK}"/></g>')
+def axes(s, t, x0, base, u, high, minutes, step=5, top=80):
+    for v in range(0, top + 1, 10 if top < 60 else 20):
+        s.line(x0, base - v * high, x0 + minutes * u, base - v * high, PALE if v else GREY, 1.5)
+        s.text(x0 - 10, base - v * high + 5, v, at='end', size=14)
+    for m in range(0, minutes + 1, step):
+        s.text(x0 + m * u, base + 22, m, size=14)
+    s.text(x0 + minutes * u / 2, base + 46, t['time'], size=15)
+    s.text(x0 - 34, base - top * high - 18, t['temp'], at='start', size=15)
 
 
-W, H = 760, 420
-b = [f'<rect width="{W}" height="{H}" fill="#aeb9bd"/>', '<path d="M0 150 h40 v-40 l24 -22 l24 22 v40 h30 v-58 l30 -26 l30 26 v58 h40 v-34 l22 -20 l22 20 v34 h60 v30 H0 Z" fill="#6f7a80"/>', '<path d="M52 126 L760 40 V150 L52 134 Z" fill="#fff3b8" opacity=".45"/>', '<rect x="44" y="118" width="20" height="22" fill="#fff0a0" stroke="#4b4538" stroke-width="3"/>']
-b += [f'<rect y="180" width="{W}" height="240" fill="#93a9b0"/>', '<path d="M430 180 Q500 162 760 160 V200 Q560 208 430 180 Z" fill="#7f9a72"/>', '<path d="M560 420 Q540 330 640 300 T760 262 V420 Z" fill="#8fae7d"/>', '<path d="M0 262 H190 Q214 268 210 300 L196 420 H0 Z" fill="#b9ae98"/>']
-b += [f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r*.32:.1f}" fill="none" stroke="#c9d8dc" stroke-width="2"/>' for x, y, r in ((300, 250, 16), (380, 330, 20), (470, 260, 14), (260, 350, 14), (440, 380, 18), (340, 210, 10), (520, 310, 12), (300, 400, 16))]
-b += ['<path d="M197 258 C236 400 330 262 430 306 C480 334 520 330 556 316" fill="none" stroke="#6b5230" stroke-width="13" stroke-linecap="round"/>', '<path d="M197 258 C236 400 330 262 430 306 C480 334 520 330 556 316" fill="none" stroke="#c9a46a" stroke-width="8" stroke-dasharray="7 4"/>']
-b += [f'<ellipse cx="566" cy="312" rx="17" ry="12" fill="#a9743f" stroke="{INK}" stroke-width="2"/>', line(566, 302, 566, 270, INK, 2.4), f'<path d="M566 270 l20 7 l-20 7 Z" fill="{RED}"/>']
-b += [person('boris', 120, 400, 1.3, 1, -8), person(ROWAN, 44, 402, 1.05, 1, 150), person(GOATHERD, 662, 398, 1.05, -1, 22), line(660, 248, 582, 313, '#7b5a34', 5), goat(724, 392, 1.1, '#f3efe4', -1), goat(706, 296, .7, '#bfb6a4', -1)]
-b += [line(x, y, x-7, y+22, '#d7e0e3', 1.8) for x, y in ((90, 30), (200, 60), (300, 30), (380, 90), (470, 40), (560, 90), (650, 30), (720, 100), (260, 130), (420, 150), (620, 220), (240, 230), (350, 280), (500, 210))]
-save('3-rope.svg', W, H, b, 'The channel lies flat in the rain, with rings on the water. Boris stands on the quay and holds a thick rope, which lies in a long curve across the water. At its end swims a small barrel with a red flag, and the goatherd catches it with a hooked stick. Rowan stands beside him. Behind the roofs a window throws a road of light')
+def curves(t, num):
+    s, x0, base, u, high = Sheet(700, 350), 60, 290, 38, 3
+    axes(s, t, x0, base, u, high, 15)
+    s.line(x0, base - 50 * high, x0 + 15 * u, base - 50 * high, GREY, 1.5, '3 5')
+    for k, c in ((0, ORANGE), (1, BLUE)):
+        s.curve([(x0 + m * u / 10, base - tea(m / 10)[k] * high) for m in range(151)], c, 3)
+        s.text(x0 + 6.1 * u, base - tea(6)[k] * high + (-14 if k == 0 else 26), t['first' if k == 0 else 'second'], at='start', size=15, bold=True)
+        s.line(x0, base - (80 - 60 * k) * high, x0 + 10 / 3 * u, base - 50 * high, INK, 2, '7 5')
+        s.dot(x0 + 10 / 3 * u, base - tea(10 / 3)[k] * high, c, 5)
+        s.text(x0 + 10 / 3 * u + 10, base - tea(10 / 3)[k] * high + (-8 if k == 0 else 20), num(tea(10 / 3)[k], 0), at='start', size=15, bold=True)
+    s.dot(x0 + 10 / 3 * u, base - 50 * high, INK, 5)
+    s.text(x0 + 8 * u, 46, t['guess'], at='start', size=15)
+    s.line(x0 + 8 * u - 44, 41, x0 + 8 * u - 8, 41, INK, 2, '7 5')
+    return s
 
-# ---- 4. the paths in the plane
-S, x0, y0 = 4.6, 70, 440
-def at(p, q): return x0+p*S, y0-q*S
+
+def parts(t, num):
+    s = Sheet(700, 380)
+    p = s.plane(170, 330, 3.6, (0, 90), (0, 70), step=10, names=(t['t1'], t['t2']), num=lambda v: v if v % 20 == 0 else '')
+    a, b = p(50, 50), p(80, 20)
+    v = tea(5)
+    c = p(*v)
+    s.arrow(*p(0, 0), *a, BLUE, 4, head=16)
+    s.arrow(*a, *b, ORANGE, 4, head=16)
+    s.dot(*c, INK, 5)
+    s.dot(*b, INK, 5)
+    s.text(a[0], a[1] - 14, t['rest'], size=15)
+    s.text(b[0] + 12, b[1] + 20, t['start'], at='start', size=15)
+    s.text(c[0] + 14, c[1] - 2, f"{t['at5']}: {num(v[0], 1)}; {num(v[1], 1)}", at='start', size=15)
+    s.text(p(20, 20)[0] + 14, p(20, 20)[1] + 14, t['mid'], at='start', size=16, bold=True)
+    s.text(p(68, 32)[0] + 12, p(68, 32)[1], t['gap'], at='start', size=16, bold=True)
+    return s
 
 
-b = [line(x0, y0, 512, y0, INK, 2.4), line(x0, y0, x0, 14, INK, 2.4)]
-for v in (20, 50, 80):
-    b += [line(at(v, 0)[0], y0, at(v, 0)[0], y0+7, INK, 2), text(at(v, 0)[0], y0+28, str(v), 19), line(x0-7, at(0, v)[1], x0, at(0, v)[1], INK, 2), text(x0-13, at(0, v)[1]+6, str(v), 19, anchor='end')]
-b.append(f'<path d="M{at(4, 4)[0]} {at(4, 4)[1]} L{at(90, 90)[0]} {at(90, 90)[1]}" stroke="{GOLD}" stroke-width="7" stroke-linecap="round"/>')
-for p, q in ((60, 0), (90, 30), (0, 60), (30, 90), (20, 80), (0, 24), (30, 2), (90, 66)):
-    m, d = (p+q)/2, (p-q)/2
-    for i in range(3):
-        f, g = .5**i, .5**(i+.72)
-        b.append(arrow(*at(m+d*f, m-d*f), *at(m+d*g, m-d*g), '#8fa3ad', 3.4-.7*i, 12-2*i))
-for i in range(6):
-    f = .5**i; X, Y = at(50+30*f, 50-30*f)
-    if i < 3: b.append(arrow(X, Y, *at(50+30*f*.56, 50-30*f*.56), BLUE, 5, 15-3*i))
-    b.append(f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="{8-i}" fill="{BLUE}" stroke="{PAPER}" stroke-width="1.6"/>')
-b += [f'<path d="M{at(80, 20)[0]} {y0} V{at(80, 20)[1]} H{x0}" fill="none" stroke="{BLUE}" stroke-width="1.8" stroke-dasharray="5 6"/>']
-save('4-plane.svg', 520, 480, b, 'A plane with the temperature of the hot pot to the right and that of the cold pot upwards. Arrows run from both sides at right angles to the slanted line where both are equal, and they become shorter near it. The path from the point 80, 20 is blue and has dots after each ten minutes')
+def portrait(t, num):
+    s = Sheet(700, 420)
+    p = s.plane(150, 372, 4, (0, 90), (0, 80), step=20, names=(t['t1'], t['t2']), num=lambda v: v)
+    for x in range(10, 91, 10):
+        for y in range(5, 76, 10):
+            vx, vy = dot(VESSELS, (x, y))
+            if vx and not (x >= 70 and y >= 70):
+                q, w = p(x, y), (3 + 8 * abs(vx) / 12) * vx / abs(vx)
+                s.arrow(q[0] - w, q[1] - w, q[0] + w, q[1] + w, GREY, 1.5, head=8)
+    s.line(*p(0, 0), *p(80, 80), INK, 2.5, '7 5')
+    for start in ((80, 20), (90, 50), (45, 5), (10, 70), (5, 35), (40, 80)):
+        m = sum(start) / 2
+        q, e = p(*start), p(m, m)
+        s.line(*q, *e, ORANGE, 3)
+        z = p(*flow(VESSELS, start, 3))
+        d = 1 if start[0] < m else -1
+        s.arrow(z[0] + 8 * d, z[1] + 8 * d, *z, ORANGE, 3, head=18)
+        s.dot(*q, ORANGE, 5)
+        s.dot(*e, INK, 4.5)
+    s.text(p(80, 80)[0] + 12, p(80, 80)[1] + 6, t['equal'], at='start', size=15, bold=True)
+    return s
 
-# ---- the still of the play
-W, H = 640, 400
-b = [f'<rect width="{W}" height="{H}" fill="#f4ecdb"/>', f'<rect y="336" width="{W}" height="64" fill="#cda877"/>', rod(236, 404, 276, 18), pot(200, 340, .95, 58, -1), pot(440, 340, .95, 42), text(200, 380, '57½', 28, HOT), text(440, 380, '42½', 28, COLD)]
-b += [dial(320, 88, 0, 56), text(320, 186, '?', 52, RED), f'<path d="M304 232 h32 M304 200 h32" stroke="{INK}" stroke-width="0"/>']
-b += [f'<path d="M560 210 h56 M560 326 h56" stroke="#7b5a34" stroke-width="8" stroke-linecap="round"/><path d="M566 214 C566 250 584 256 584 268 C584 280 566 286 566 322 H610 C610 286 592 280 592 268 C592 256 610 250 610 214 Z" fill="#fff" stroke="{INK}" stroke-width="2.4"/><path d="M572 236 h32 c-3 12 -13 18 -16 28 c-3 -10 -13 -16 -16 -28 Z M570 320 c2 -14 12 -18 18 -22 c6 4 16 8 18 22 Z" fill="#e0b65a"/>', line(588, 262, 588, 304, '#e0b65a', 2)]
-save('play-still.svg', W, H, b, 'A clock face that stands at three with a question mark below it, two teapots with thermometers at 57½ and 42½, joined by a copper rod, and a sandglass')
-assert abs(exp(-log(2))-.5) < 1e-12
+
+def gallery(t, num):
+    s, r = Sheet(700, 716), 150
+    jobs = [(SADDLE, ((1, 2), (1, -2))), (NODE, ((1, 1), (1, -1))), (SPIRAL, ()), (CENTRE, ())]
+    for k, (m, lines) in enumerate(jobs):
+        cx, cy = 175 + (k % 2) * 350, 188 + (k // 2) * 354
+        u = r / 2.5
+        s.text(cx, cy - r - 12, t['kinds'][k], size=17, bold=True)
+        s.rect(cx - r, cy - r, 2 * r, 2 * r, '#fff', GREY, 1.5)
+        s.line(cx - r, cy, cx + r, cy, PALE, 1.5)
+        s.line(cx, cy - r, cx, cy + r, PALE, 1.5)
+        for a, b in lines:
+            w = 2.5 / max(abs(a), abs(b))
+            s.line(cx - a * w * u, cy + b * w * u, cx + a * w * u, cy - b * w * u, INK, 1.5, '6 5')
+        if k == 0:
+            starts = [(d * a, d * 2.5) for d in (1, -1) for a in (-1.6, -1.35, -1.15, -.9)]
+        elif k == 1:
+            starts = [(2.5, 0), (0, 2.5), (-2.5, 0), (0, -2.5), (2.5, -1.4), (-1.4, 2.5), (-2.5, 1.4), (1.4, -2.5), (2.5, 1.4), (-2.5, -1.4)]
+        elif k == 2:
+            starts = [(2.5, 0), (-2.5, 0)]
+        else:
+            starts = [(.45, 0), (.85, 0), (1.22, 0)]
+        for z in starts:
+            pts, x = [z], z
+            limit = 105 if k == 3 else 420
+            for _ in range(limit):
+                x = flow(m, x, .03, 1)
+                if max(abs(x[0]), abs(x[1])) > 2.5 or hypot(*x) < .03:
+                    break
+                pts.append(x)
+            q = [(cx + a * u, cy - b * u) for a, b in pts]
+            s.curve(q, BLUE, 2.2)
+            for part in ((.3, .72) if k == 0 else (.12,) if k in (1, 3) else (.06, .2)):
+                i = min(max(int(part * len(q)), 1), len(q) - 1)
+                (a, b), (c, d) = q[i - 1], q[i]
+                w = hypot(c - a, d - b) or 1
+                s.arrow(c - (c - a) / w * 9, d - (d - b) / w * 9, c + (c - a) / w * 3, d + (d - b) / w * 3, BLUE, 2.2, head=18)
+        s.dot(cx, cy, INK, 4.5)
+    return s
+
+
+def swing(t, num):
+    s, ts = Sheet(700, 600), (0, pi / 4, pi / 2, 3 * pi / 4)
+    # the lamp, seen from the side
+    px, py, length = 350, 30, 150
+    s.line(px - 60, py, px + 60, py, INK, 4)
+    for k, m in enumerate(ts):
+        a = lamp(m)[0] / 10 * .55
+        x, y = px + length * sin(a), py + length * cos(a)
+        if k == 3:
+            continue
+        o = 1 if k == 0 else .35
+        s.add(f'<g opacity="{o}">')
+        s.line(px, py, x, y, INK, 2)
+        s.add(f'<g transform="translate({x:.1f} {y:.1f}) rotate({-degrees(a):.1f})">')
+        s.poly([(-9, 0), (9, 0), (24, 26), (-24, 26)], ORANGE, INK, 1.5)
+        s.add(f'<circle cx="0" cy="31" r="7" fill="#f7d774" stroke="{INK}" stroke-width="1.5"/></g></g>')
+        s.text(x + (44 if k == 0 else -44 if k == 2 else 0), y + (30 if k != 1 else 62), ('1', '2, 4', '3')[k], size=16, bold=True)
+    # place in time
+    x0, y0, u, v = 60, 400, 62, 10
+    s.line(x0, y0, x0 + 4 * u, y0, GREY, 1.5)
+    s.line(x0, y0 - 110, x0, y0 + 110, GREY, 1.5)
+    for w in (-10, 10):
+        s.line(x0, y0 - w * v, x0 + 4 * u, y0 - w * v, PALE, 1)
+        s.text(x0 - 15, y0 - w * v + 5, num(w), at='end', size=14)
+    s.text(x0 - 15, y0 + 5, 0, at='end', size=14)
+    for m in range(1, 5):
+        s.text(x0 + m * u, y0 + 134, m, size=14)
+        s.line(x0 + m * u, y0 - 4, x0 + m * u, y0 + 4, GREY, 1.5)
+    s.text(x0 - 40, y0 - 128, t['place'], at='start', size=15)
+    s.text(x0 + 2 * u, y0 + 160, t['secs'], size=15)
+    s.curve([(x0 + m / 25 * u, y0 - lamp(m / 25)[0] * v) for m in range(101)], BLUE, 3)
+    # place and speed
+    cx, cy, h = 530, 400, 5
+    s.line(cx - 130, cy, cx + 130, cy, GREY, 1.5)
+    s.line(cx, cy - 120, cx, cy + 120, GREY, 1.5)
+    s.curve([(cx + lamp(m / 50 * pi)[0] * v, cy - lamp(m / 50 * pi)[1] * h) for m in range(51)], BLUE, 3)
+    for m in (pi / 8, 5 * pi / 8):
+        (a, b), (c, d) = lamp(m), lamp(m + .03)
+        z, w = atan2(-(d - b) * h, (c - a) * v), (cx + a * v, cy - b * h)
+        s.arrow(w[0] - 8 * cos(z), w[1] - 8 * sin(z), w[0] + 4 * cos(z), w[1] + 4 * sin(z), BLUE, 3, head=14)
+    for w in (-10, 10):
+        s.text(cx + w * v + (18 if w > 0 else -18), cy + 20, num(w), size=14)
+    for w in (-20, 20):
+        s.text(cx + 16, cy - w * h + (20 if w < 0 else -8), num(w), at='start', size=14)
+    s.text(cx - 130, cy - 128, t['speed'], at='start', size=15)
+    s.text(cx + 130, cy + 134, t['place'], at='end', size=15)
+    for k, m in enumerate(ts):
+        a, b = lamp(m)
+        s.dot(x0 + m * u, y0 - a * v, ORANGE, 11, k + 1)
+        s.dot(cx + a * v, cy - b * h, ORANGE, 11, k + 1)
+    return s
+
+
+def felt(t, num):
+    s, x0, base, u, high = Sheet(700, 340), 60, 280, 9.5, 2.9
+    axes(s, t, x0, base, u, high, 60, 10)
+    s.line(x0, base - 10 * high, x0 + 60 * u, base - 10 * high, INK, 1.5, '6 5')
+    s.text(x0 + 60 * u, base - 10 * high + 18, t['room'], at='end', size=15)
+    for k, c in ((0, ORANGE), (1, BLUE)):
+        s.curve([(x0 + m * u / 4, base - cold(m / 4)[k] * high) for m in range(241)], c, 3)
+    s.text(x0 + 5 * u, base - 62 * high, t['first'], at='start', size=15, bold=True)
+    s.text(x0 + 3.5 * u, base - 20 * high, t['second'], at='start', size=15, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((vessels, curves, parts, portrait, gallery, swing, felt, road)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
