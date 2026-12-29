@@ -1,135 +1,216 @@
-"""The pictures of A1 10.5. The arms are the arrows of the tale, seen by a camera that stands in front of the ball."""
-from math import cos, radians, sin
+"""The eight pictures of A1 10.5: slanted bars, straight bars and a box of receipts."""
+from math import cos, hypot, radians, sin, sqrt
 
-from kit import BLUE, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import A1, A2, BAD3, NEW3, ONE, THREE, TWO, U2, angle, dot
 
-WILLIAM = ('bernard', dict(coat='#b07a3c', hair='#6b4a2e'))
-ELEANOR = ('nell', dict(coat='#2b3350', hair='#3a2a22', h=132))
-ARTHUR = ('dealer', dict(coat='#80868f', hair='#5d5850', legs='#4a4a55'))
-OLD = [(1, 1, 0), (1, 0, 1), (0, 1, 1)]
-IRON, FLOOR, WALL, GHOST = '#5b6470', '#d9ccb4', '#efe3cf', '#a9a39a'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{c}" {extra}/>'
-
-
-def dot(u, v):
-    return sum(a*b for a, b in zip(u, v, strict=True))
-
-
-def add(*vs):
-    return tuple(map(sum, zip(*vs, strict=True)))
-
-
-def mul(a, v):
-    return tuple(a*x for x in v)
-
-
-def unit(v):
-    return mul(dot(v, v)**-.5, v)
-
-
-NEW = [unit(v) for v in ((1, 1, 0), (1, -1, 2), (-1, 1, 1))]
+GREEN, RED, WOOD, ASH = '#398d76', '#a65d5d', '#b08a5b', '#d9bd8c'
+TEXT = {
+    'en': dict(
+        bar='bar', shadow='shadow (2, 1)', rest='rest (−1, 2)', place='(3, 4)', old='1a₁ + 1a₂', new='2a₁ + 1u₂', oldname='old bars', newname='new bars',
+        first='(2, 1) stays', second='(1, 3) stays', keep1='(2, 1)', get1='(−1, 2)', keep2='(1, 3)', get2='(1.5, −0.5)',
+        wrong='pays the old bar 2', right='pays the new bar 2', before='before', one='bar 1', four='bar 4', a='1.5 of bar 1', b='1 of new bar 2', empty='nothing left',
+        a_='old bars', q_='new bars, length 1', r_='receipts', never='no bar pays a later one',
+        road=[('First bar', 'stays'), ('Next bar', 'gives its shadows'), ('Nothing left?', 'it was a mixture'), ('Cut to length 1', 'orthonormal'), ('Receipts', 'A = QR'), ('Solve', 'from the bottom')],
+        titles=['Three bars go out from one corner and lean on each other. William stands beside them',
+                'The bar (1, 3) is the shadow (2, 1) on the first bar and the rest (−1, 2) at a right angle to it',
+                'The place (3, 4) is reached by one old bar and the other, and also by two first bars and one new bar',
+                'Two frames for one plane. In the first (2, 1) stays, in the second (1, 3) stays, and each has a right angle',
+                'The third bar after paying the old second bar stands at 107 degrees to the first and the hat falls. After paying the new one it stands at 90 degrees',
+                'The fourth bar is one and a half first bars and one new second bar, so nothing is left of it',
+                'The matrix of old bars is the matrix of new bars times a triangle of receipts with a zero below the diagonal',
+                'Six steps: first bar, next bar, nothing left, cut to length 1, receipts, solve']),
+    'vi': dict(
+        bar='thanh', shadow='hình chiếu (2; 1)', rest='còn lại (−1; 2)', place='(3; 4)', old='1a₁ + 1a₂', new='2a₁ + 1u₂', oldname='thanh cũ', newname='thanh mới',
+        first='giữ (2; 1)', second='giữ (1; 3)', keep1='(2; 1)', get1='(−1; 2)', keep2='(1; 3)', get2='(1,5; −0,5)',
+        wrong='bớt theo thanh 2 cũ', right='bớt theo thanh 2 mới', before='lúc đầu', one='thanh 1', four='thanh 4', a='1,5 thanh 1', b='1 thanh 2 mới', empty='không còn gì',
+        a_='thanh cũ', q_='thanh mới, dài 1', r_='biên lai', never='không bớt theo thanh đến sau',
+        road=[('Thanh thứ nhất', 'để nguyên'), ('Thanh tiếp theo', 'bớt các hình chiếu'), ('Không còn gì?', 'thanh ấy phụ thuộc'), ('Cắt cho dài 1', 'trực chuẩn'), ('Biên lai', 'A = QR'), ('Giải hệ', 'từ dưới lên')],
+        titles=['Ba thanh gỗ đi ra từ một góc và ngả vào nhau. Bác William đứng bên cạnh',
+                'Thanh (1; 3) gồm hình chiếu (2; 1) lên thanh thứ nhất và phần còn lại (−1; 2) vuông góc với nó',
+                'Tới chỗ (3; 4) bằng hai thanh cũ, mỗi thanh một lần, hoặc bằng hai lần thanh thứ nhất và một thanh mới',
+                'Hai bộ khung cho một mặt phẳng. Khung đầu giữ (2; 1), khung sau giữ (1; 3), khung nào cũng có góc vuông',
+                'Thanh thứ ba bớt theo thanh thứ hai cũ thì hợp với thanh thứ nhất góc 107 độ và cái mũ rơi. Bớt theo thanh mới thì được 90 độ',
+                'Thanh thứ tư gồm một thanh rưỡi thứ nhất và một thanh thứ hai mới, nên bớt xong không còn gì',
+                'Ma trận các thanh cũ bằng ma trận các thanh mới nhân với tam giác biên lai, dưới đường chéo là số không',
+                'Sáu bước: thanh thứ nhất, thanh tiếp theo, không còn gì, cắt cho dài 1, biên lai, giải hệ']),
+}
 
 
-class Cam:
-    """az turns the camera to the right, el lifts it. Up in the picture is up in the smithy."""
-
-    def __init__(self, x, y, u, az=10, el=15):
-        a, e = radians(az), radians(el)
-        self.x, self.y, self.u = x, y, u
-        self.right, self.up = (cos(a), sin(a), 0), (-sin(a)*sin(e), cos(a)*sin(e), cos(e))
-
-    def at(self, p):
-        return self.x+self.u*dot(p, self.right), self.y-self.u*dot(p, self.up)
-
-    def seg(self, p, q, c, w=2, extra=''):
-        return line(*self.at(p), *self.at(q), c, w, extra)
-
-    def bar(self, v, c=IRON, w=12):
-        return self.seg((0, 0, 0), v, INK, w+3.5)+self.seg((0, 0, 0), v, c, w)
-
-    def ball(self, r=17):
-        return disc(self.x, self.y, r, IRON, f'stroke="{INK}" stroke-width="2.5"')
-
-    def face(self, pts, c, extra=''):
-        return poly([self.at(p) for p in pts], c, extra)
-
-    def corner(self, u, v, s=.3, o=(0, 0, 0)):
-        a, b = mul(s, unit(u)), mul(s, unit(v))
-        q = [self.at(add(o, p)) for p in (a, add(a, b), b)]
-        return f'<path d="M{q[0][0]:.1f} {q[0][1]:.1f} L{q[1][0]:.1f} {q[1][1]:.1f} L{q[2][0]:.1f} {q[2][1]:.1f}" fill="none" stroke="{INK}" stroke-width="3"/>'
-
-    def num(self, p, s, dx=0, dy=0, c=INK, size=26):
-        x, y = self.at(p)
-        return text(x+dx, y+dy, s, size, c)
+def wood(s, x1, y1, x2, y2, fill=ASH, wide=13):
+    """A bar of wood between two places."""
+    n = hypot(x2 - x1, y2 - y1)
+    a, b = -(y2 - y1) / n * wide / 2, (x2 - x1) / n * wide / 2
+    s.poly([(x1 + a, y1 + b), (x2 + a, y2 + b), (x2 - a, y2 - b), (x1 - a, y1 - b)], fill=fill, stroke=INK, width=1.5)
 
 
-# ---- 1: the smithy in the morning
-b = [rect(0, 0, 780, 460, WALL), rect(0, 350, 780, 110, FLOOR), line(0, 350, 780, 350, INK, 2)]
-for k in range(-6, 7):
-    b.append(line(410+62*k, 352, 410+105*k, 460, PAPER, 2))
-for y in (362, 382, 412):
-    b.append(line(0, y, 780, y, PAPER, 2))
-b += [poly([(24, 0), (120, 0), (142, 170), (2, 170)], '#8d8478', f'stroke="{INK}" stroke-width="2"'), rect(0, 262, 152, 106, '#8a5a4a', f'stroke="{INK}" stroke-width="2"')]
-b += [f'<path d="M22 262 Q30 214 48 232 Q56 184 74 220 Q92 180 100 226 Q124 206 128 262 Z" fill="#e8772e" stroke="{RED}" stroke-width="2"/>', '<path d="M50 262 Q58 226 74 244 Q90 220 104 262 Z" fill="#f6c945"/>']
-b += [poly([(152, 292), (178, 296), (232, 268), (232, 330), (178, 304), (152, 306)], '#8a5a2b', f'stroke="{INK}" stroke-width="2"'), line(232, 280, 262, 268, WOOD, 6), person(ARTHUR, 284, 388, 1.05, -1, -4)]
-C = Cam(408, 246, 118)
-b += [rect(396, 262, 24, 140, '#6b5b4a', f'stroke="{INK}" stroke-width="2"'), rect(376, 398, 64, 12, '#6b5b4a', f'stroke="{INK}" stroke-width="2"'), rect(388, 254, 40, 18, '#4a4a55', f'stroke="{INK}" stroke-width="2"')]
-b += [C.bar(v) for v in reversed(OLD)]+[C.ball()]
-b += [C.num(OLD[0], '1', 24, 12), C.num(OLD[1], '2', 20, -4), C.num(OLD[2], '3', 2, -16)]
-b += [person(WILLIAM, 345, 420, 1.05, 1, 20), rect(626, 116, 8, 300, WOOD, f'stroke="{INK}" stroke-width="1.5"')]
-b += [line(622, y, 638, y, INK, 2.5) for y in (140, 199, 258, 317, 376)]
-b += [person('edmund', 594, 418, 1.02, 1, 12), person('alice', 500, 432, 1.02, -1, 40), cat(462, 446, .7, INK, 1)]
-b += [rect(676, 372, 84, 44, '#4a4038', f'stroke="{INK}" stroke-width="2"'), person(ELEANOR, 716, 410, .95, -1, 10)]
-b += [poly([(664, 282), (706, 290), (706, 362), (664, 354)], PAPER, f'stroke="{INK}" stroke-width="2"'), poly([(706, 290), (744, 282), (744, 354), (706, 362)], PAPER, f'stroke="{INK}" stroke-width="2"')]
-b += [line(670, y, 700, y+6, GHOST, 2.5) for y in (296, 306, 316, 326, 336)]+[line(712, y+6, 738, y, GHOST, 2.5) for y in (296, 306, 316, 326, 336)]
-save('1-smithy.svg', 780, 460, b, 'A smithy with a fire. In the middle an iron ball in a vice, and from it three iron arms with the numbers 1, 2 and 3 stick out close together. A man works the bellows, and a woman reads a large newspaper')
+def corner(s, p, q, r, m=14):
+    a, b = hypot(q[0] - p[0], q[1] - p[1]), hypot(r[0] - p[0], r[1] - p[1])
+    u, v = (m * (q[0] - p[0]) / a, m * (q[1] - p[1]) / a), (m * (r[0] - p[0]) / b, m * (r[1] - p[1]) / b)
+    s.poly([(p[0] + u[0], p[1] + u[1]), (p[0] + u[0] + v[0], p[1] + u[1] + v[1]), (p[0] + v[0], p[1] + v[1])], stroke=INK, width=1.8, closed=False)
 
-# ---- 2: what each arm loses
-b = [rect(0, 0, 780, 380, '#f6efdf'), line(372, 20, 372, 360, INK, 1.5, 'stroke-dasharray="3 6"')]
-C = Cam(50, 300, 205)
-half, own = (.5, .5, 0), (.5, -.5, 1)
-b += [C.bar(OLD[0]), C.seg(OLD[1], half, INK, 2.5, 'stroke-dasharray="7 6"'), arrow(*C.at((0, 0, 0)), *C.at(half), RED, 6, 16), arrow(*C.at((0, 0, 0)), *C.at(OLD[1]), GHOST, 7, 18)]
-b += [arrow(*C.at(half), *C.at(OLD[1]), GREEN, 3, 13), arrow(*C.at((0, 0, 0)), *C.at(own), GREEN, 7, 19), C.corner(ONE := OLD[0], own, .2), C.ball(13)]
-b += [C.num(OLD[0], '1', 16, 22), C.num(OLD[1], '2', 20, 0), C.num(own, '2', -4, -14, GREEN)]
-C = Cam(545, 310, 180)
-two, six = (1, -1, 2), (1/6, -1/6, 1/3)
-sh = add(half, six)
-own = (-2/3, 2/3, 2/3)
-b += [C.face([mul(-.25, add(ONE, own2 := unit(two))), add(mul(1.05, ONE), mul(-.25, own2)), add(mul(1.05, ONE), mul(.95, own2)), add(mul(-.25, ONE), mul(.95, own2))], '#d8dfe4', f'stroke="{GHOST}" stroke-width="1.5"')]
-b += [C.bar(ONE), C.bar(mul(.42, two)), C.seg(OLD[2], sh, INK, 2.5, 'stroke-dasharray="7 6"')]
-b += [arrow(*C.at((0, 0, 0)), *C.at(half), RED, 6, 16), arrow(*C.at(half), *C.at(sh), RED, 6, 14), arrow(*C.at((0, 0, 0)), *C.at(OLD[2]), GHOST, 7, 18)]
-b += [arrow(*C.at((0, 0, 0)), *C.at(own), GREEN, 7, 19), C.corner(ONE, own, .2), C.corner(two, own, .2), C.ball(13)]
-b += [C.num(ONE, '1', 16, 22), C.num(mul(.42, two), '2', 22, -4), C.num(OLD[2], '3', 6, -14), C.num(own, '3', -14, -10, GREEN)]
-save('2-shadows.svg', 780, 380, b, 'Two drawings of the ball with its arms. On the left a grey arrow 2 has a red shadow on the arm 1, and a green arrow 2 is square to the arm 1. On the right a grey arrow 3 has a red shadow in the plane of the arms 1 and 2, and a green arrow 3 is square to both')
 
-# ---- 3: ready
-C = Cam(350, 345, 280)
-b = [rect(0, 0, 760, 400, '#f6efdf')]
-b += [C.seg((0, 0, 0), unit(v), GHOST, 5, 'stroke-dasharray="10 8"') for v in OLD[1:]]
-for i, j, s, c in ((0, 2, .42, '#e6c98a'), (0, 1, .42, '#a9cbe0'), (1, 2, .42, '#b3d3a8')):
-    b.append(C.face([(0, 0, 0), mul(s, NEW[i]), add(mul(s, NEW[i]), mul(s, NEW[j])), mul(s, NEW[j])], c, f'stroke="{INK}" stroke-width="2.5" opacity=".85"'))
-b += [C.bar(v, IRON, 16) for v in NEW]+[C.ball(24)]
-b += [C.num(NEW[0], '1', 26, 8, INK, 30), C.num(NEW[1], '2', 16, -16, INK, 30), C.num(NEW[2], '3', -16, -14, INK, 30)]
-b += [person(WILLIAM, 690, 386, 1.15, -1, 24), person('alice', 80, 386, 1.15, 1, 48), cat(150, 388, .8, INK, 1)]
-save('3-ready.svg', 760, 400, b, 'The iron ball with three straight arms. Between each two of them lies a small square. Dashed grey lines show where the second and the third arm had been')
+def hat(s, x, y, turn=0):
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn})"><rect x="-13" y="-22" width="26" height="20" rx="4" fill="#4a5a6a" stroke="{INK}" stroke-width="1.500"/>'
+          f'<rect x="-13" y="-9" width="26" height="5" fill="{RED}"/><ellipse cx="0" cy="-2" rx="24" ry="4.500" fill="#4a5a6a" stroke="{INK}" stroke-width="1.500"/></g>')
 
-# ---- the still picture of the play
-C = Cam(250, 350, 290)
-b = [rect(0, 0, 640, 420, '#f6efdf')]
-b += [C.bar(NEW[0], '#7aa0b8', 13), C.bar(unit(OLD[2]), '#c9a13b', 13), C.bar(NEW[1], '#e8772e', 13)]
-b += [C.seg((0, 0, 0), unit(OLD[1]), GHOST, 5, 'stroke-dasharray="10 8"'), C.corner(NEW[0], NEW[1], .2), C.ball(19)]
-b += [C.num(NEW[0], '1', 22, 8), C.num(NEW[1], '2', 8, -16), C.num(unit(OLD[2]), '3', 6, -16)]
-x, y = C.at(mul(.8, unit(OLD[1])))
-b += [arrow(x-8, y+2, x-74, y-42, BLUE, 4, 14)]
-save('play-still.svg', 640, 420, b, 'An iron ball with three arms. The second arm glows and has moved away from a dashed line, and now it is square to the first one')
+
+def three(t, num):
+    s = Sheet(700, 370)
+
+    def at(v):
+        return 90 + 200 * (.95 * v[0] + .75 * v[1]), 305 - 200 * (-.12 * v[0] + .3 * v[1] + .95 * v[2])
+    o = at((0, 0, 0))
+    s.poly([(20, 322), (560, 322), (620, 344), (80, 344)], fill=SAND, stroke=GREY, width=1.2)
+    for v, name, d in ((THREE, 3, (-20, -14)), (TWO, 2, (24, -10)), (ONE, 1, (46, 16))):
+        e = at(v)
+        wood(s, *o, *e)
+        s.text(e[0] + d[0], e[1] + d[1], f"{t['bar']} {name}", size=16, bold=True)
+    s.dot(*o, INK, 6)
+    s.text(o[0] - 24, o[1] + 8, '0', size=16, bold=True)
+    s.add(person('bernard', 600, 344, 1.25, look=-1))
+    return s
+
+
+def plan(x0, y0, u):
+    return lambda p: (x0 + u * p[0], y0 - u * p[1])
+
+
+def shadow(t, num):
+    s = Sheet(700, 390)
+    p = s.plane(210, 350, 100, (-1, 3), (0, 3), names=('x', 'y'))
+    o, a, b, u = p(0, 0), p(*A1), p(*A2), p(*U2)
+    s.line(*p(-.2, -.1), *p(3.2, 1.6), PALE, 3)
+    s.arrow(*o, *a, BLUE, 4)
+    s.arrow(*o, *b, INK, 3)
+    s.arrow(*a, *b, RED, 3)
+    s.arrow(*o, *u, RED, 3, '7 5')
+    corner(s, a, o, b)
+    corner(s, o, a, u)
+    s.text(b[0] + 10, b[1] - 12, 'a₂ = ' + t['keep2'], at='start', size=17, bold=True)
+    s.text(a[0] + 14, a[1] + 26, t['shadow'], BLUE, at='start', size=17, bold=True)
+    s.text((a[0] + b[0]) / 2 + 14, (a[1] + b[1]) / 2 - 2, t['rest'], RED, at='start', size=17, bold=True)
+    s.text(u[0] - 8, u[1] - 12, 'u₂', RED, size=17, bold=True)
+    return s
+
+
+def ways(t, num):
+    s = Sheet(700, 430)
+    for x0, v, m, name, words in ((75, A2, 1, t['oldname'], t['old']), (440, U2, 2, t['newname'], t['new'])):
+        at = plan(x0, 356, 58)
+        o, e = at((0, 0)), at((3, 4))
+        for w, z in ((A1, v), (v, A1)):
+            for c in range(-4, 6):
+                run = [(c * z[0] + k * w[0] / 50, c * z[1] + k * w[1] / 50) for k in range(-400, 401)]
+                run = [q for q in run if -.9 <= q[0] <= 4.1 and -.4 <= q[1] <= 5]
+                if len(run) > 1:
+                    s.line(*at(run[0]), *at(run[-1]), PALE, 2)
+        for k in range(m):
+            wood(s, *at((k * A1[0], k * A1[1])), *at(((k + 1) * A1[0], (k + 1) * A1[1])), BLUE_WOOD, 10)
+        wood(s, *at((m * A1[0], m * A1[1])), *e, ASH if v == A2 else GREEN_WOOD, 10)
+        if v == U2:
+            corner(s, at((4, 2)), at((2, 1)), e)
+        s.dot(*o, INK, 5)
+        s.dot(*e, ORANGE, 8)
+        s.text(e[0] + 14, e[1] - 12, t['place'], ORANGE, at='start', size=17, bold=True)
+        s.text(x0 + 100, 26, name, size=17, bold=True)
+        s.text(x0 + 150, 414, words, size=17, bold=True)
+    s.line(352, 30, 352, 420, PALE, 1.5)
+    return s
+
+
+BLUE_WOOD, GREEN_WOOD = '#9fbfe0', '#9fcdbd'
+
+
+def orders(t, num):
+    s = Sheet(700, 350)
+    for x0, keep, get, name, k, g, dk, dg in ((130, A1, U2, t['first'], t['keep1'], t['get1'], (16, 22), (-10, -12)), (440, A2, (1.5, -.5), t['second'], t['keep2'], t['get2'], (20, -10), (24, 26))):
+        at = plan(x0, 270, 72)
+        o = at((0, 0))
+        for w in (keep, get):
+            n = hypot(*w)
+            s.line(*at((-w[0] / n * .5, -w[1] / n * .5)), *at((w[0] / n * 3, w[1] / n * 3)), PALE, 1.5, '5 5')
+        wood(s, *o, *at(keep), BLUE_WOOD)
+        wood(s, *o, *at(get), GREEN_WOOD)
+        corner(s, o, at(keep), at(get), 22)
+        s.dot(*o, INK, 5)
+        s.text(at(keep)[0] + dk[0], at(keep)[1] + dk[1], k, BLUE, at='start', size=17, bold=True)
+        s.text(at(get)[0] + dg[0], at(get)[1] + dg[1], g, GREEN, size=17, bold=True)
+        s.text(x0 + 30, 28, name, size=17, bold=True)
+    s.line(355, 20, 355, 330, PALE, 1.5)
+    return s
+
+
+def hats(t, num):
+    s = Sheet(700, 330)
+    for x0, v, name, colour, lean in ((170, BAD3, t['wrong'], RED, True), (500, NEW3, t['right'], GREEN, False)):
+        y0, u, a = 270, 130, angle(v, ONE)
+        n, m = u * sqrt(dot(v, v)), u * sqrt(2)
+        def to(d, r, x0=x0, y0=y0):
+            return x0 + r * cos(radians(d)), y0 - r * sin(radians(d))
+        s.line(x0, y0, *to(60, m), GREY, 2, '7 5')
+        s.text(*to(48, m * .9), t['before'], '#666', at='start', size=15)
+        wood(s, x0, y0, x0 + m, y0, BLUE_WOOD)
+        wood(s, x0, y0, *to(a, n), ASH)
+        if lean:
+            s.arc(x0, y0, 44, 0, a, colour, 2.5)
+            hat(s, x0 - 104, y0 + 6, -24)
+        else:
+            corner(s, (x0, y0), (x0 + m, y0), to(a, n), 26)
+            hat(s, *to(a, n), 0)
+        s.text(*to(30, 82), f'{num(round(a))}°', colour, size=18, bold=True)
+        s.text(x0 + m / 2 + 10, y0 + 32, t['one'], BLUE, size=16, bold=True)
+        s.text(x0 + 40, 28, name, colour, size=17, bold=True)
+    s.line(355, 20, 355, 310, PALE, 1.5)
+    return s
+
+
+def nothing(t, num):
+    s = Sheet(700, 330)
+    x0, y0, u = 90, 270, 170
+    x, y = u * 1.5 * sqrt(2), u * sqrt(1.5)
+    s.line(x0 - 30, y0, x0 + 560, y0, PALE, 2)
+    wood(s, x0, y0, x0 + x, y0 - y, ASH)
+    s.arrow(x0, y0 + 12, x0 + x, y0 + 12, BLUE, 4)
+    s.arrow(x0 + x + 12, y0, x0 + x + 12, y0 - y, GREEN, 4)
+    corner(s, (x0 + x, y0), (x0, y0), (x0 + x, y0 - y))
+    s.dot(x0, y0, INK, 5)
+    s.text(x0 + x / 2, y0 + 40, t['a'], BLUE, size=17, bold=True)
+    s.text(x0 + x + 26, y0 - y / 2, t['b'], GREEN, at='start', size=17, bold=True)
+    s.text(x0 + x / 2 - 24, y0 - y / 2 - 22, t['four'], '#7a5a30', at='end', size=17, bold=True)
+    s.dot(x0 + x + 6, y0 - y - 2, ORANGE, 8)
+    s.text(x0 + x + 24, y0 - y + 2, t['empty'], ORANGE, at='start', size=17, bold=True)
+    return s
+
+
+def receipts(t, num):
+    s = Sheet(700, 230)
+    tints = (BLUE, .2), (WOOD, .3), (GREEN, .22)
+    s.text(105, 28, t['a_'], size=16, bold=True)
+    s.matrix(40, 60, [[2, 1], [1, 3]], w=64, h=50, fill=lambda i, j: tints[j])
+    s.text(204, 118, '=', size=24, bold=True)
+    s.text(325, 28, t['q_'], size=16, bold=True)
+    s.text(238, 118, '1/√5', size=17)
+    s.matrix(270, 60, [[2, '−1'], [1, 2]], w=64, h=50, fill=lambda i, j: tints[2 * j])
+    s.text(560, 28, t['r_'], size=16, bold=True)
+    s.matrix(490, 60, [['√5', '√5'], ['0', '√5']], w=64, h=50, fill=lambda i, j: ('#e0a63a', .3) if j >= i else ('#ffffff', 0))
+    s.text(110, 200, 'A', size=20, bold=True)
+    s.text(334, 200, 'Q', size=20, bold=True)
+    s.text(554, 190, 'R', size=20, bold=True)
+    s.text(554, 216, t['never'], '#666', size=15)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((three, shadow, ways, orders, hats, nothing, receipts, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
