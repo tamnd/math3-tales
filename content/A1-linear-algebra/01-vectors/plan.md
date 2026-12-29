@@ -10,7 +10,7 @@ A1, Chapter 1, sections 1.1 to 1.7. This page is for writers. It tells the end.
 | Low point | 1.5. The two lines of sight cross on the map and do not cross in the air. Oliver has pointed at the evening star, and then the clouds come |
 | Rescue | 1.7. The hundred flashes, laid ten by ten, are one picture |
 | Tool | An arrow is a list. You may start it where you like |
-| Door riddle | It is printed over 1.1. In 1.2 it is found again, cut in the stone under the statue. The answer is a picture as a list of a hundred numbers |
+| Door riddle | It is printed over 1.1. In 1.2 it is found again, cut in the stone where the statue stood. The answer is a picture as a list of a hundred numbers |
 | Way out | The cat sleeps at the hearth with a petal of an iris on his back. On Monday Edmund asks for help with three pairs of scales, and behind his sacks there is a small door. This opens Chapter 2 |
 
 ## The quest of the volume
@@ -30,7 +30,7 @@ The river explains why they do not cross again in the chapters between. The noti
 | Day | Tale | What happens | Then |
 | --- | --- | --- | --- |
 | Monday | 1.1 Where Is the Boat Going? | The boat misses the gate by fifty metres. An apple core shows why. Alice slides the arrow, they start at the willow, and they reach the gate. It is locked, and the cat walks in | so they must see over the wall, and only one place is high enough. A statue stands on it |
-| Tuesday | 1.2 The Two Giants and the Statue | Boris and Magnus have not spoken for years. Each pulls with 1,000 newtons, at a right angle, and that makes 1,414 and not 2,000. The sledge needs 1,500. Oliver brings the two ropes closer together. Under the statue there is a verse in the stone | so they stand there at night, and the lamp on the other side asks for colours |
+| Tuesday | 1.2 The Two Giants and the Statue | Boris and Magnus have not spoken for eleven years, because each thinks that the other did not pull. Each pulls with 1,000 newtons, at a right angle, and that makes 1,414 and not 2,000. The sledge needs 1,700. Oliver brings the two ropes closer together. Where the statue stood there is a verse in the stone | so they stand there at night, and the lamp on the other side asks for colours |
 | Wednesday night | 1.3 The Three Lamps | With a red, a green and a yellow lamp they can answer only half of the questions, because yellow is red and green. They need the blue one of Clara. The right answer starts a message of a hundred flashes | but the harbour is too low to see where the lamp stands, so the lamps go up the north hill |
 | Thursday | 1.4 The Man Who Pulled for Nothing | The cart with the lamps is stuck. A strong sideways pull does nothing. Only the shadow of the pull on the road counts | so the cart arrives at the observatory at dusk |
 | Thursday night | 1.5 Roads That Meet in the Sky | From two windows they aim at the lamp. The two lines cross on the map and pass each other in the air. Oliver has aimed at a star. Then the clouds come | but Alice has written down the hundred flashes, and the professor needs a table for them |
@@ -58,5 +58,7 @@ The batons are a place (1.1), a person who comes in with a problem (Boris and Ma
 - The wall stands with its feet in the water. Nobody can walk along it.
 - The gate has a round lock, and somebody has put oil on it.
 - The lamp at the gate goes on for the first time on Monday evening.
+- The old watch platform is at the end of the quay. Only from one corner of it can you see into the garden, through the one gap in a row of poplars. The statue stood in that corner until Tuesday. From then on it stands on the stone base in the middle.
+- The second lamp is beside the hedge in the garden. It shows colours for the first time on Tuesday night. The children have one yellow lantern.
 - The hundred flashes are long and short. Alice writes 1 and 0.
 - The gardener is Margaret. Nobody says her name before Chapter 14.

@@ -14,6 +14,7 @@ The village lies where the Long River meets the sea. Each volume starts here or 
 | Edmund's shop | Sacks, scales and keys. Behind the largest cupboard there is a small door without a handle |
 | The red brick shed | The machines with four numbers |
 | The harbour and the bay | Boats, tides and the regatta |
+| The old watch platform | At the end of the quay. From one corner you look through the only gap in a row of poplars into the garden on the far bank. The statue of a First Surveyor stands on the base in the middle |
 | The far bank | A garden with irises behind a long wall that stands in the water. The only gate is opposite the landing and has a round lock. The children see it in the first tale of A1 and reach it in the last chapter |
 | The railway station | The trains to all other lands |
 
@@ -71,6 +72,7 @@ These people of the drafts return in several tales.
 | Margaret | The gardener on the far bank |
 | Nell | The sailmaker, with a pencil behind each ear. She trusts thread more than numbers |
 | Sorrel | The harbour master, a small person with a large voice. She wants every boat home |
+| Boris and Magnus | The two strongest men of the village, who are called the giants. Boris is dark and wears blue. Magnus is fair, has a moustache and wears orange. They quarrel about old things and pull together |
 
 Each resident has a wish. Nobody stands there only to explain a theorem. A person who is in the way keeps to the rules too: the dealer who sells suitcases that are "nearly the same" says exactly what he sells, and Oliver does not listen.
 
@@ -82,7 +84,7 @@ Some residents of the drafts have the name of a real mathematician, such as Möb
 2. Do not give a character a Vietnamese name. The readers come from many countries, and Oliver and Alice have the same name in each language.
 3. In the village, a name is plain or it is a trade.
 4. In the other lands, a name is made from two old roots that belong to the land. The names of a land then sound as if they belong together, as they do in the old sagas.
-5. In one volume, no two people have the same first letter.
+5. In one volume, no two people have the same first letter. People of the drafts keep their names, also if they break this rule. Boris and Bernard never meet in a tale, and Magnus and Margaret do not either.
 6. Take no name from another book. Search for the name before you use it.
 7. A new name goes into this page in the same pull request.
 
