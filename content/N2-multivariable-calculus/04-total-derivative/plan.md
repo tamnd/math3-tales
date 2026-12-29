@@ -38,8 +38,8 @@ All tales use this one shoulder. The board of 4.3, the lists of 4.5 and the arro
 | --- | --- | --- | --- |
 | Monday, seven to nine | 4.1 One Step East, One Step North | Barsev says that at the red stake it goes up. Darsev says it goes down. Both have been there. Alice asks which way they walked. They measure to the east and to the north, and Oliver's corner step gives a number that is too large, because his step is longer than a metre | but there are more directions than they can measure, and at nine Oliver goes in to the hip |
 | Monday afternoon | 4.2 Level Both Ways, and Yet a Cliff | Edmund brings a plaster model of the Seat, where he wants to build a hotel. It is level to the east and level to the north, and more he has not measured. Euclid walks across the corner and falls into the wool | so two level slopes do not make a floor, and a slope is not a matter of two strings |
-| Tuesday | 4.3 A Board That Fits the Slope | They lay the door of the woodshed on the snow. Each board touches at the stake. Alice sees that a gap which gets small proves nothing, and Oliver sees with what one has to compare it | so one board gives all directions at once, but only near the stake |
-| Wednesday, in the dark | 4.4 A Machine at Each Spot | A cheese of Edmund & Sons lies in the round field above the stake. Their map of the field is square, because paper comes in rectangles. Four numbers turn a step on the map into a step on the snow. Oliver uses the same four for the whole way | so they dig in the wrong place, and the brass tube is gone. The tale ends with a loss |
+| Tuesday | 4.3 A Board That Fits the Slope | They lay the door of the woodshed on the snow. Each board touches at the stake. Alice sees that a gap which gets small proves nothing, and Oliver sees with what one has to compare it | so one board gives all directions at once, but only near the stake. At ten to nine they lift it off the stake for a moment, and it slides away. Edmund offers a new door for a lost cheese |
+| Wednesday, in the dark | 4.4 A Machine at Each Spot | A cheese of Edmund & Sons lies in the round field above the stake. Their map of the field is square, because paper comes in rectangles. Four numbers turn a step on the map into a step on the snow. Oliver uses the same four for the whole way. The cheese is 10 to the left of the stake and 32 up on the map. He comes to (11.2, 31.6) metres, and it lies at (0, 30), where Euclid sits | so they dig in the wrong place, and the spade knocks the brass tube off the edge of the hole. Its groove goes down nine metres and stops in the middle of the snow. The tale ends with a loss |
 | Thursday, six to eight | 4.5 Smooth Enough to Trust | Without the tube they have only the two lists in the brown book. First east, then north: on each leg one ordinary slope is enough. If the lists do not jump, the board fits | so they know the slope in each direction, and it is not nine yet |
 | Thursday, eight to nine | 4.6 The Path with the Benches | The two slopes make an arrow. It points up most steeply. Square to it nothing rises. There they meet the light, the voice, the tube and seven benches | so they walk level around the shoulder to stone four, and behind it hangs a cable |
 
@@ -72,7 +72,7 @@ There are seven benches, 100 metres apart, and the red stake is the back of the 
 | 4.1 | The steepest street in the world, and where one must measure it · The round d |
 | 4.2 | The relief of Pfyffer in Lucerne · The cat that turns in the air |
 | 4.3 | Fréchet, who thought that he was the first · How far a flat board is from a round Earth, or another place where flat is good enough |
-| 4.4 | Why it is called a Jacobian · The arm of a robot |
+| 4.4 | Why it is called a Jacobian · The arm of a robot, which needs new numbers for each position |
 | 4.5 | How a computer finds a slope from a grid of heights · Whether water stays smooth |
 | 4.6 | Lines of equal height · Cauchy goes downhill, 1847 |
 
@@ -81,7 +81,7 @@ There are seven benches, 100 metres apart, and the red stake is the back of the 
 - People on the shoulder say "here" in each second sentence. "Here, up is that way" is true where it is said and nowhere else.
 - The postcard of A1 1.4: "Dear Oliver, on our mountain there is a path where all your walking counts as nought. It runs square across the steepest way, and nobody on it ever gets any higher. We have put benches there. Edmund & Sons, Mountain Branch."
 - A slope is always metres up for one metre on the map, never along the snow.
-- The brass tube is Sevlumma's. It slides off in 4.4 and lies on the level path in 4.6, because everything that slides stops there.
+- The brass tube is Sevlumma's. It slides off in 4.4 and lies on the level path in 4.6, because everything that slides stops there. The hole of 4.4 lies 4.5 metres higher than the stake, so the groove is about nine metres long.
 - The plaster model is $20\,xy/(x^2+y^2)$ centimetres. It is level on both strings, 10 centimetres up on one diagonal and 10 down on the other. It comes back in 7.4.
 - In 4.4 one tooth of the ring is a fiftieth of the length of the rope. With 50 metres of rope one tooth is one metre. The four numbers at the stake are 0.8, 0.6, −0.6 and 0.8. Nobody says anything about the fifth number that one can make of them. That is 11.2.
 - Nobody enters the white patch or throws anything into it. It lies to the west, behind the Knob.
