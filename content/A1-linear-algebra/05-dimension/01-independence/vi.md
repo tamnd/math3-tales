@@ -1,256 +1,193 @@
 ---
-title: Ba chiếc chìa, thừa một chiếc
+title: Thừa một chiếc chìa khóa
+form: 2
 ---
 
-::: riddle
-| Thiếu ta, một cửa im lìm,
-| Thừa ta, nắp hộp nằm im không cài.
-| Chọn ta, đừng mượn sức ai,
-| Điều ta cất giữ, một mai sẽ bày.
+Sau lưng thư viện có một con phố ngắn đến nỗi ông đưa thư chỉ coi là một góc đường. Cánh cửa cuối phố là cửa hàng của bác Edmund. Tấm biển trên cửa ghi "Khóa, chìa, và sửa những thứ không sửa được". Bên trong, chìa khóa treo kín các xà nhà, thành ra ông khách nào cao một chút cũng phải vừa đi vừa vén chìa như người đi rừng vén lá.
 
-*Chương 5. Chiếc hộp lót nhung đỏ*
+Một buổi sáng, có người để lại trên quầy một chiếc hộp, ba chiếc chìa và một mẩu giấy. Hộp này mang đi đường xa, chìa thì nặng, chủ hộp muốn hỏi: có thể bỏ bớt một chiếc ở nhà không, và nếu được thì bỏ chiếc nào?
+
+Oliver trả lời được ngay. Ba cái bánh thì hơn hai cái bánh, nên ba chiếc chìa cũng hơn hai chiếc chìa, cứ mang cả đi. Bác Edmund không nói gì. Bác đặt chiếc hộp dưới ngọn đèn rồi đưa chùm chìa cho Alice.
+
+## Chiếc khóa là một mặt hộp
+
+Nắp hộp là một mặt vuông phẳng, kẻ ô như giấy tập làm toán, chính giữa có một cái chốt đồng nho nhỏ. Alice tra chiếc chìa thứ nhất, vặn một vòng. Cái chốt trượt sang phía đông đúng một ô rồi đứng lại. Vặn nửa vòng thì nó trượt nửa ô. Vặn ngược lại thì nó lùi về.
+
+![Hình 1. Nắp hộp nhìn từ trên xuống. Mỗi mũi tên cho biết một vòng chìa đẩy cái chốt đi đâu.](figs/01-vi.svg)
+
+Đêm nào bộ máy đồng hồ trong hộp cũng chọn một chỗ khác trên nắp, và hộp chỉ mở khi cái chốt đứng đúng chỗ ấy. Vì thế chủ hộp phải đưa được chốt đến bất cứ chỗ nào. Còn nắp hộp thì rộng lắm, từ trước đến nay chưa ai đẩy được chốt ra tới mép.
+
+| Chìa | Một vòng đẩy cái chốt | Viết thành vector |
+|---|---|---:|
+| $\mathbf u$ | sang đông 1 ô | $(1,0)$ |
+| $\mathbf v$ | lên bắc 1 ô | $(0,1)$ |
+| $\mathbf w$ | sang đông 1 ô và lên bắc 1 ô | $(1,1)$ |
+
+Một cú đẩy có hướng và có độ dài, nên mỗi chiếc chìa là một vector. Vặn $\mathbf u$ hai vòng xuôi và $\mathbf v$ một vòng ngược thì chốt dời đi một đoạn $2\mathbf u-\mathbf v$. Một tổng như vậy, trước mỗi vector có ghi số vòng, gọi là một **tổ hợp tuyến tính**. Các số vòng ấy là các **hệ số**.
+
+## Chiếc chìa thứ ba không mở thêm được gì
+
+Oliver vặn $\mathbf w$ một vòng, cái chốt chạy đến $(1,1)$. "Chỗ mới nhé!" cậu kêu lên. Alice đưa chốt về giữa, vặn $\mathbf u$ một vòng, vặn $\mathbf v$ một vòng, và cái chốt lại đứng đúng ở chỗ mới ấy.
+
+![Hình 2. Một vòng w bằng một vòng u cộng một vòng v. Chỗ nào w đến được thì u và v cũng đến được.](figs/02-vi.svg)
+
+Không phải chỉ một vòng mới thế. Cứ mỗi vòng $\mathbf w$, ta đổi lấy một vòng $\mathbf u$ và một vòng $\mathbf v$ là xong. Ví dụ:
+
+$$2\mathbf u+\mathbf v+3\mathbf w=5\mathbf u+4\mathbf v$$
+
+Ba chiếc chìa đưa được chốt đến đâu thì hai chiếc $\mathbf u$ và $\mathbf v$ cũng đưa được đến đó. Bỏ $\mathbf w$ ở nhà, chủ hộp không mất một chỗ nào.
+
+Vậy $\mathbf w$ là chiếc vô dụng? Oliver lúc này đã đổi phe, chỉ chực ném nó vào sọt rác. Nhưng Alice giấu $\mathbf u$ vào tay áo, rồi dùng hai chiếc còn lại đẩy cái chốt sang đông đúng một ô.
+
+| Chiếc bị giấu | Hai chiếc kia làm thay |
+|---|---|
+| $\mathbf w$ | $\mathbf w=\mathbf u+\mathbf v$ |
+| $\mathbf u$ | $\mathbf u=\mathbf w-\mathbf v$ |
+| $\mathbf v$ | $\mathbf v=\mathbf w-\mathbf u$ |
+
+Bỏ chiếc nào trong ba chiếc cũng được. Đổ lỗi cho riêng một chiếc thì oan cho nó. Chuyện thừa là chuyện của cả ba, nên phải có một câu hỏi đặt cho cả ba cùng lúc.
+
+## Trò chơi về nhà
+
+Câu hỏi ấy là một trò chơi. Cái chốt đang đứng ở giữa. Hãy vặn các chìa, ít nhất một chiếc, sao cho rốt cuộc cái chốt lại về giữa.
+
+Với ba chiếc chìa này thì dễ: vặn $\mathbf u$ một vòng, $\mathbf v$ một vòng, rồi vặn ngược $\mathbf w$ một vòng.
+
+$$\mathbf u+\mathbf v-\mathbf w=\mathbf 0$$
+
+![Hình 3. Một chuyến đi vòng. Cái chốt sang đông, lên bắc, rồi chiếc chìa thứ ba đưa nó về nhà.](figs/03-vi.svg)
+
+Ở đây $\mathbf 0$ là vector không làm cái chốt nhúc nhích. Muốn chốt ở nhà thì lúc nào cũng có một cách: để yên cả chùm chìa trên bàn. Cách ấy không cho ta biết gì về các chìa, nên trò chơi không tính. Vì vậy mới có mấy chữ "ít nhất một chiếc".
+
+Một bộ vector gọi là **phụ thuộc tuyến tính** nếu trò chơi thắng được, nghĩa là có một chuyến đi vòng $c_1\mathbf v_1+\dots+c_k\mathbf v_k=\mathbf 0$ mà các hệ số không cùng bằng $0$. Bộ vector gọi là **độc lập tuyến tính** nếu không có cách nào thắng, nghĩa là cái chốt chỉ ở nhà khi không chiếc chìa nào được vặn.
+
+::: {.verse}
+**Ba chiếc chìa**
+
+| Chìa hai nâng lên bắc,
+| Chìa một đẩy sang đông.
+| Chìa ba xoay ngược lại,
+| Cộng cả ba thành không.
+|
+| Cái chốt về chỗ cũ,
+| Ba chìa nhìn mặt nhau:
+| "Thừa mất một đứa nhé,
+| Đứa nào về ngủ mau!"
 :::
 
-::: sofar
-**Chuyện đã qua.** Tối thứ Bảy, một trăm ngọn đèn sáng trên quảng trường Làng Mái Đỏ. Chúng chỉ nhờ bốn cái công tắc, và phía sau tấm bảng công tắc, Oliver và Alice tìm thấy một chùm chìa khóa gỉ. Chìa ở đó nhiều quá mức cần thiết. Ông Edmund xách cả chùm về nhà, vì ở làng này người bán bột mì kiêm luôn thợ khóa.
+## Đứa nào được về ngủ?
+
+Vì sao có chuyến đi vòng thì có chìa thừa? Trong chuyến vừa rồi, $\mathbf w$ có hệ số $-1$. Chuyển $\mathbf w$ sang vế bên kia, ta thấy ngay nó được ghép từ hai chiếc còn lại: $\mathbf w=\mathbf u+\mathbf v$. Nếu hệ số của nó là $5$, ta cũng chuyển vế như thế rồi chia cho $5$. Chiếc nào có hệ số khác $0$ cũng làm được như vậy.
+
+Nhưng không ai chia được cho $0$. Bác Edmund lấy trên xà xuống ba chiếc khác: $\mathbf a=(1,0)$, $\mathbf b=(2,0)$ và $\mathbf c=(0,1)$. Với ba chiếc này trò chơi vẫn thắng được, vì vặn $\mathbf a$ hai vòng rồi vặn ngược $\mathbf b$ một vòng là chốt về nhà:
+
+$$2\mathbf a-\mathbf b+0\,\mathbf c=\mathbf 0$$
+
+Oliver kết luận rằng có một chiếc thừa, thế là đúng, rồi quẳng chiếc $\mathbf c$ đi, thế là sai. Suốt buổi sáng hôm ấy, cái chốt cứ chạy qua chạy lại đông tây như tàu điện, và không thứ gì trong cửa hàng khiến nó lên phía bắc được nữa.
+
+![Hình 4. Chìa a và chìa b đẩy trên cùng một đường. Chỉ có chìa c đẩy lên bắc, và trong chuyến đi vòng hệ số của nó bằng 0.](figs/04-vi.svg)
+
+Vậy một bộ phụ thuộc có ít nhất một chiếc thừa, nhưng không phải chiếc nào trong bộ cũng thừa. Phải nhìn vào hệ số trong chuyến đi vòng. Chiếc nào có hệ số khác $0$ thì có thể để ở nhà. Chiếc nào có hệ số bằng $0$ trong mọi chuyến đi vòng thì nhất định phải mang theo.
+
+Cạnh cửa còn treo một chiếc chìa trơn, không có răng. Vặn nó một vòng thì cái chốt dời đi $\mathbf 0$, nên chỉ mình nó cũng đủ thắng trò chơi mà chẳng phải làm gì. Bộ nào có chứa vector không thì bộ ấy phụ thuộc. Còn bộ chỉ có một vector thì độc lập, miễn là vector ấy khác $\mathbf 0$.
+
+## Khác hướng nhau vẫn chưa đủ
+
+Các chìa độc lập có cần đẩy vuông góc với nhau như đông với bắc không? Thử hai chiếc $\mathbf p=(2,1)$ và $\mathbf q=(1,2)$. Hai chiếc này nghiêng về phía nhau. Nếu vặn $c_1$ vòng và $c_2$ vòng mà chốt về nhà thì $2c_1+c_2=0$ và $c_1+2c_2=0$. Phương trình thứ nhất cho $c_2=-2c_1$. Thay vào phương trình thứ hai, ta được $-3c_1=0$. Cả hai hệ số đều bằng $0$, trò chơi không thắng được. Vậy $\mathbf p$ và $\mathbf q$ độc lập mà không cần góc vuông nào.
+
+Với hai chiếc chìa, chỉ cần không chiếc nào là bội của chiếc kia. Từ đó ta dễ đoán rằng ba chiếc đẩy theo ba hướng khác nhau thì độc lập. Nhưng $\mathbf u$, $\mathbf v$, $\mathbf w$ có ba hướng khác nhau mà vẫn thừa. Trên một mặt hộp phẳng, ba chiếc chìa bao giờ cũng thừa, và Hình 5 cho biết vì sao.
+
+![Hình 5. Hai chìa p và q phủ lên mặt hộp một tấm lưới nghiêng. Chìa thứ ba r đẩy đến đâu cũng rơi vào lưới, nên p và q làm thay được.](figs/05-vi.svg)
+
+Hai chiếc chìa khác hướng phủ lên mặt hộp một tấm lưới nghiêng, và chỗ nằm giữa các đường lưới thì tới được bằng nửa vòng, một phần ba vòng, hay phần nào của vòng cũng được. Vậy là $\mathbf p$ và $\mathbf q$ đã đến được mọi chỗ. Chiếc thứ ba đẩy chốt đến đâu, hai chiếc này cũng đến được đấy. Chẳng hạn $\mathbf r=(4,5)$ chính là $\mathbf p+2\mathbf q$. Còn nếu trong ba chiếc có hai chiếc cùng hướng hoặc ngược hướng thì chỉ hai chiếc ấy đã đủ thắng trò chơi.
+
+## Khi không vẽ được những chiếc chìa
+
+Bác Edmund có cả loại hộp nắp nâng lên được. Ở đó cái chốt đi theo ba phía, đông, bắc và lên cao, nên mỗi chiếc chìa có ba con số. Nhìn ba chiếc $(1,2,1)$, $(2,1,3)$ và $(4,5,5)$ thì không thể biết chúng có độc lập hay không. Vậy ta chơi trò chơi bằng chữ. Giả sử vặn $x$, $y$, $z$ vòng thì chốt về nhà. Mỗi phía cho một phương trình có vế phải bằng $0$:
+
+$$\begin{aligned}x+2y+4z&=0\\2x+y+5z&=0\\x+3y+5z&=0\end{aligned}$$
+
+Phép khử Gauss ở Chương 2 lấy một phương trình trừ đi bội của phương trình khác, cho đến khi hệ có hình bậc thang. Hình 6 chỉ ghi lại các hệ số.
+
+![Hình 6. Hàng trên: chìa thứ ba là (4, 5, 5), dòng cuối biến mất. Hàng dưới: chìa thứ ba khác đi một con số, và cột nào cũng có phần tử trụ.](figs/06-vi.svg)
+
+Ở hàng trên, dòng cuối biến mất. Không còn phương trình nào giữ $z$ lại, nên ta được chọn $z=-1$. Khi ấy dòng thứ hai cho $y=1$, dòng thứ nhất cho $x=2$. Trò chơi thắng, và $(4,5,5)$ bằng hai lần chìa thứ nhất cộng với chìa thứ hai.
+
+Ở hàng dưới, người ta đã giũa chiếc chìa thứ ba một chút, con số cuối của nó là $6$ chứ không phải $5$. Bây giờ cột nào cũng có một phần tử trụ, tức là con số đứng đầu một bậc thang, tô màu cam. Dòng cuối nói $z=0$, dòng trên nó suy ra $y=0$, dòng đầu suy ra $x=0$. Chỉ khi để yên cả chùm chìa thì chốt mới ở nhà, nên ba chiếc này độc lập. Nói chung, các vector độc lập khi phép khử tìm được phần tử trụ ở mọi cột.
+
+## Sổ sách của bác Edmund
+
+Câu hỏi này còn dùng được cho những thứ chưa thấy ổ khóa bao giờ. Trong sổ của bác Edmund có ba cột.
+
+| Đơn hàng | Tiền hàng | Tiền gửi | Tổng cộng |
+|---|---:|---:|---:|
+| Chìa đồng hồ | 10 | 2 | 12 |
+| Chìa tủ | 7 | 3 | 10 |
+| Chìa cửa cho mèo | 15 | 2 | 17 |
+
+Mỗi cột là một vector, và tiền hàng cộng tiền gửi trừ tổng cộng thì được $\mathbf 0$. Ba cột ấy phụ thuộc. Lỡ có đổ mực lên một cột, hai cột kia cho ta tính lại đủ, nên ba cột không cho biết nhiều hơn hai cột. Người làm việc với những bảng số lớn thường tìm các cột như thế trước tiên, vì chúng làm bảng dài thêm mà không cho biết thêm điều gì.
+
+Đa thức cũng thử được như vậy. Bộ $1+x$, $x+x^2$, $1+2x+x^2$ phụ thuộc, vì đa thức thứ ba là tổng của hai đa thức đầu.
+
+## Con đường đã đi
+
+![Hình 7. Cách hỏi xem một bộ chìa có chiếc nào thừa hay không.](figs/07-vi.svg)
+
+Bây giờ thì trả lời được mẩu giấy. Có thể để một chiếc ở nhà, chiếc nào cũng được, vì trong chuyến đi vòng của $\mathbf u$, $\mathbf v$, $\mathbf w$ không hệ số nào bằng $0$. Nhưng chỉ một chiếc thôi. Hai chiếc bất kỳ trong ba chiếc có hướng khác nhau nên chúng độc lập, còn nếu chỉ mang một chiếc thì cái chốt chỉ chạy được trên một đường thẳng.
+
+::: {.verse}
+**Trước khi lên đường**
+
+| Chốt đi một chuyến lại về,
+| Những chìa có góp, chớ hề ngại chi:
+| Cứ cho một chiếc nghỉ đi,
+| Mấy chìa còn lại làm gì cũng xong.
+| Chìa không góp sức, đừng mong
+| Chắc ai thay được, giữ trong túi mình.
+| Chỉ khi cả bọn lặng thinh
+| Mới mong chốt đứng yên bình chỗ xưa,
+| Thì không còn một chìa thừa:
+| Mang đi đủ bộ, sớm trưa cậy nhờ.
 :::
 
-Bảy giờ sáng thứ Hai, ông Edmund không vào được cửa hàng của chính mình. Với một người bán bột mì thì như thế là bực. Với một người thợ khóa thì còn tệ hơn.
-
-Trên cửa treo tấm biển: *Edmund. Bột mì, ổ khóa, và sửa những thứ không sửa được.* Ông đứng dưới tấm biển, vặn chìa sang phải, rồi vặn sang trái, còn ổ khóa thì coi như không có ai. Ông đã tra dầu cho nó ba mươi mốt năm nay.
-
-Đến tám giờ thì gần hết phố Dưới đã ra đứng cùng ông. Ai cũng có một cánh cửa lỡ sập lại sau lưng, và một chiếc chìa chẳng còn làm được gì. Ông Thomas đưa thư không vào lấy ủng được. Bác thợ xây William đã ngủ cả đêm trong chiếc xe cút kít. Cô Clara đứng ngoài cửa sổ nhà mình, nhìn vào cái ấm nước của mình.
-
-"Cô chỉ ra giũ cái khăn trải bàn thôi mà," cô nói. "Ấm còn trên bếp."
-
-"Có đầy không cô?" Alice hỏi.
-
-"Đầy," cô Clara nói. "Lúc này thì đầy."
-
-"Hôm thứ Bảy vẫn bình thường mà," Oliver nói. "Bình thường cho đến lúc mình gỡ cái chùm kia ra khỏi móc."
-
-Mọi người nhìn cái chùm. Nó khoác trên vai ông Edmund, to bằng cái đai thùng rượu, trên đó có hai trăm mười hai chiếc chìa. Ông tra chiếc thứ nhất vào ổ khóa nhà mình, rồi chiếc thứ hai. Đến chiếc thứ mười một thì cửa mở.
-
-## Dòng chữ ở mặt trong
-
-Giáo sư Abel xỏ dép lê ra xem vì sao phố đông thế. Ông cầm cái vòng, soi nó qua cả hai cặp kính, cặp nọ chồng lên cặp kia. Ở mặt trong của vòng, ai đó đã khắc bốn dòng, và ông đọc to lên. Bốn dòng ấy đứng ở đầu truyện này. Bên dưới, chữ nhỏ hơn, có thêm mấy câu không vần:
-
-*Đến sáu giờ thứ Bảy, các ổ khóa còn nghe mọi chiếc chìa trên vòng này. Sau đó chúng chỉ nghe những chiếc nằm trong hộp. Nắp hộp phải đóng được.*
-
-"Hộp nào?" bác William hỏi.
-
-"Ở đây không nói," giáo sư đáp.
-
-"Sáu giờ sáng hay sáu giờ tối?" ông Edmund hỏi.
-
-"Cũng không nói."
-
-"Thế thì sáu giờ tối," ông Edmund nói. "Sáu giờ sáng tôi chưa mở hàng."
-
-Ông xách cái vòng vào quầy. Hai trăm mười hai chiếc chìa thì chẳng có chiếc hộp nào vừa chứa hết vừa nhấc lên nổi. Vậy là ông bắt đầu chọn.
-
-## Ô cửa sổ dưới lỗ khóa
-
-Alice vừa tìm thấy một thứ trên cửa nhà cô Clara. Dưới lỗ khóa có một ô kính nhỏ, đã bị sơn đè lên nhiều lần đến nỗi không ai còn nhớ là có nó. Cô lấy móng tay cạo sạch. Sau lớp kính có tám chiếc chốt đồng nằm cạnh nhau, mỗi chiếc chạy trên một thanh ray riêng. Ở hai thanh ray đầu có một vạch đỏ nhỏ, cách chốt một nấc về bên phải.
-
-"Anh tra thử một chiếc chìa đi," cô nói. "Chiếc nào cũng được."
-
-Oliver tra chiếc mà ông Edmund vừa thử ở cửa nhà ông Thomas. Nó cũ kỹ, bình thường, có tám răng. Răng thứ nhất dài hai nấc, răng thứ hai dài một nấc, sáu răng còn lại đã giũa phẳng. Cậu vặn một vòng. Chốt thứ nhất trượt hai nấc, chốt thứ hai trượt một nấc, sáu chốt kia đứng yên. Cậu vặn lui lại, và cả hai chốt về chỗ cũ.
-
-"Ổ khóa hóa ra chỉ có thế," Alice nói. "Chìa bảo mỗi chốt đi bao xa. Chốt nào cũng đứng đúng vạch thì cửa mở."
-
-Oliver thử một chiếc khác. Răng thứ nhất của nó không phải là răng mà là một vết khuyết vào thân chìa, sâu một nấc. Nó kéo chốt thứ nhất sang trái.
-
-Cậu mở sổ. Cửa ở phố Dưới chỉ có vạch trên hai thanh ray đầu, nên hai con số là đủ. Cậu ghi chiếc đầu là $(2,1)$ và chiếc sau là $(-1,0)$. Rồi cậu vẽ ô kính thành một hình vuông trên giấy kẻ ô. Chốt thứ nhất đi sang phải sang trái, chốt thứ hai đi lên đi xuống.
-
-![Hình 1. Ba chiếc chìa trên vòng, và ô cửa sổ. Răng đẩy chốt tới, vết khuyết kéo chốt lui.](figs/1-window.svg)
-
-## Không có hai chiếc nào giống nhau
-
-Đến trưa, ông Edmund ra cửa hàng, chùi tay. Trông ông như người vừa dọn dẹp xong một thứ gì.
-
-"Trong vòng có một trăm bảy mươi hai chiếc tôi không cần," ông nói. "Chiếc nào cũng làm y như một chiếc khác, hoặc gấp đôi, hoặc bằng nửa. Chiếc này làm gấp đôi chiếc kia thì cứ vặn chiếc kia hai lần là xong. Tôi bỏ chúng vào xô rồi. Bốn mươi chiếc trên quầy đều khác nhau. Tôi đã so từng chiếc với từng chiếc còn lại, mà so hai lượt. Không có hai chiếc nào giống nhau. Vậy là không chiếc nào thừa."
-
-"Bốn mươi chiếc thì vẫn nhiều quá cho một cái hộp," Oliver nói.
-
-"Thế thì hộp to," ông Edmund nói.
-
-Phố Dưới được ba chiếc. Ông phát ngay cho đỡ phải xếp hàng. Ông Thomas nhận chiếc $(2,1)$ và tìm lại được đôi ủng. Bác William nhận chiếc $(-1,0)$ và tìm lại được cái giường. Chiếc thứ ba là $(1,1)$, khớp đúng với vạch trên cửa nhà cô Clara, một nấc sang phải, một nấc lên trên. Trong cả hai trăm mười hai chiếc không có chiếc thứ hai như nó. Oliver bảo để cậu mang qua đường.
-
-Cậu mang nó qua đường đúng theo cách không nên mang một chiếc chìa khóa qua đường. Cậu tung lên rồi bắt, tung lên rồi bắt, rồi tung lên.
-
-Nó kêu *cách* trên mặt đá, rồi *cách* một tiếng nữa, rồi ở đâu đó sâu hơn nhiều, nó kêu *tõm*.
-
-Hai anh em nằm bò ra nhìn qua song sắt nắp cống. "Vẫn nhìn thấy mà," Oliver nói. Đúng là nhìn thấy. Nó ở xa ngang mặt trăng, chỉ có điều ướt hơn.
-
-Sau ô cửa sổ, ấm nước bắt đầu reo.
-
-"Nó có anh em gì không?" Alice hỏi.
-
-"Ông Edmund bảo nó là con một," Oliver nói.
-
-![Hình 2. Ấm nước đang reo, còn chìa nhà thì nằm dưới cống. Ông Thomas và bác William mỗi người có một chiếc.](figs/2-drain.svg)
-
-Cánh cửa muốn hai chốt đứng ở $(1,1)$. Trên phố chỉ còn chìa của ông Thomas và của bác William. Bạn có vào được trước khi ấm cạn nước không? Thử đi đã, rồi hãy đọc tiếp.
-
-::: {.play #walks}
-![](figs/play-still.svg)
-
-**Ô kính trên cửa nhà cô Clara.** Vặn các chìa cho đến khi hai chốt đứng đúng dấu đỏ. Chìa nào cũng vặn tới hay vặn lui được, bao nhiêu vòng tùy bạn. Hai việc cuối không có cửa nào cả. Ở đó bạn phải đi ra rồi về đến nhà, và không được chỉ vặn trả lại đúng chiếc chìa vừa vặn. Nếu bạn nghĩ là không thể làm được thì cứ nói thế. Trên giấy, bạn cần một tờ kẻ ô và một chiếc cúc áo. Một vòng chìa của ông Thomas là hai ô sang phải, một ô lên trên. Một vòng chìa của bác William là một ô sang trái.
-:::
-
-Alice mượn chìa của ông Thomas và vặn một vòng ở cửa nhà cô Clara. Hai chốt chạy đến $(2,1)$. Thế là quá sang phải một nấc.
-
-"Bác William ơi," cô nói. "Chìa của bác biết kéo."
-
-Cô tra chìa của bác William vào, vặn một vòng. Chốt thứ nhất lùi lại một nấc, cửa mở, và cô Clara đi lướt qua cô bé theo một đường thẳng đến bếp.
-
-## Chiếc nào mới là thừa?
-
-Đáng lẽ đó là một lúc vui. Trong xưởng có bốn vị khách, có trà, và bớt được một chiếc chìa phải mang.
-
-"Thế thì chiếc của tôi là chiếc thừa rồi," cô Clara nói. Cô nói như người ta vẫn nói những câu như thế khi mong có ai cãi lại.
-
-"Đúng vậy," bác William nói. "Mà nó lại ở sẵn dưới cống. Thế mới gọi là tiện."
-
-Cô Clara đặt tách xuống. Cô còn kính phải cắt và đèn phải chữa, nhưng cô không làm việc nào trong số đó. Cô lấy một tờ giấy. Năm phút sau, cô xoay tờ giấy lại cho bác William đọc.
-
-"Của tôi một vòng tới," cô nói, "của bác một vòng lui. Một và một, trừ đi trừ một và không, là hai và một. Mà ai có hai và một? Ông Thomas. Vậy trả chìa đây cho tôi thì *chiếc của ông ấy* mới là chiếc thừa."
-
-Từ nãy ông Thomas chưa nói gì. Người đưa thư quen bị đổ lỗi rồi. Nhưng ông nhìn tờ giấy rất lâu, rồi cầm lấy bút chì của cô Clara.
-
-"Của cô ấy vặn tới," ông nói, "của tôi vặn lui. Thành trừ một và không." Ông đẩy tờ giấy sang phía bác William. "Tiện thật," ông nói.
-
-Cả ba người đều đúng, và cả ba người đều giận. Họ ngồi quanh một ấm trà, mỗi người nhìn một bức tường.
-
-Oliver không chịu nổi, vả lại lỗi là tại cậu. Cậu cầm viên phấn ra đường. Cậu bắt đầu từ nắp cống. Cậu vẽ chìa của ông Thomas thành một mũi tên, đi hai viên đá sang ngang, một viên lên trên. Từ đầu mũi tên ấy cậu vẽ chìa của bác William. Rồi từ đó cậu vẽ chìa của cô Clara, nhưng vẽ ngược lại, vì cô đang không vui. Xong cậu nhìn xuống chân. Cậu đang đứng trên nắp cống.
-
-![Hình 3. Chuyến đi của Oliver trên mặt đá. Cậu vặn cả ba chiếc chìa, và cậu về đến nhà.](figs/3-walk.svg)
-
-Cậu quay vào và viết lên tờ giấy:
-
-$$1\,(2,1)+1\,(-1,0)-1\,(1,1)=(0,0)$$
-
-"Mọi người xem, bên phải chẳng có ai cả," cậu nói. "Không phải cô Clara được làm từ hai người kia. Cũng không phải ông Thomas được làm từ hai người kia. Là cả ba cùng đi dạo một vòng rồi về đến nhà. Vậy là có một chiếc thừa, còn chiếc nào thì nó không nói."
-
-"Muốn về nhà thì lúc nào chẳng được," ông Edmund nói từ ngoài cửa. "Tôi vặn một vòng, rồi tôi vặn trả lại."
-
-"Thế tính ra là ông vặn không vòng," Alice nói. "Đó không phải là đi dạo. Đó là đội mũ đứng trong nhà."
-
-Họ thử với hai chiếc, chìa của ông Thomas và chìa của bác William. Họ thử cho đến khi trà nguội. Cuối cùng chính bác William nhìn ra vì sao sẽ chẳng bao giờ được. Chỉ có chìa của ông Thomas làm chốt thứ hai chuyển động, nên rốt cuộc nó phải được vặn không vòng. Khi đó chỉ còn lại chìa của bác, mà nó thì chỉ biết đi sang trái sang phải.
-
-"Vậy là hai chiếc chìa không bao giờ về đến nhà," Oliver nói, "trừ khi chúng chưa hề ra khỏi cửa."
-
-Cô Clara nhìn bức tường thêm một lúc nữa. "Thôi được," cô nói. "Chìa của cô cứ để dưới cống. Nhưng cháu ghi vào sổ cho đúng nhé. Nó bị loại vì có người làm rơi. Không phải vì nó là chiếc thừa."
-
-Oliver ghi vào sổ đúng như lời cô. Bên dưới, cậu ghi thêm một câu của mình. *Trong ba chiếc có một chiếc thừa, và không chiếc nào trong ba chiếc là chiếc thừa.*
-
-## Từng đôi và từng bộ ba
-
-Dưới lớp bột mì, mặt ông Edmund đã tái đi. Ông đang nghĩ đến cái quầy của mình.
-
-"Tôi đã so tất cả rồi," ông nói. "So từng đôi một."
-
-"Phải," giáo sư nói. "Rất cẩn thận. Hai chiếc làm cùng một việc thì thế nào cũng lộ ra ngay." Ông múc thêm đường. "Còn từng bộ ba thì sao?"
-
-"Bốn mươi chiếc thì có bao nhiêu bộ ba?"
-
-Giáo sư nói cho ông biết. Có 9.880 bộ ba. Bộ bốn thì có 91.390, nhưng từ giờ đến thứ Bảy chắc không cần đi xa đến thế.
-
-Ông Edmund ngồi phịch xuống một bao bột. Chiều hôm ấy trên quầy còn lại một chiếc, và ông đã thử nó ở mọi cánh cửa trong phố. Nó không gỉ như những chiếc kia. Nó bằng bạc, đầu chìa có một ngôi sao, và nó chẳng mở được gì. Ông đem cân, được mười một gam. Ông cân lại lần nữa. Rồi ông treo nó lên cái đinh sau ngăn kéo tiền, nơi ông để những thứ mà sau này ông sẽ hiểu.
+Alice viết câu trả lời vào mặt sau mẩu giấy. Trong lúc chờ mực khô, bác Edmund mở chiếc tủ lớn. Bác định treo một chiếc chìa mới, nhưng móc nào cũng đã có chìa. Nếu một chiếc vào thì một chiếc phải ra, vậy trong những chiếc cũ, chiếc nào được phép ra?
 
 ## Bí mật toán học
 
-Lấy vài vector. Hãy thử đi với chúng một vòng rồi về nhà, nghĩa là tìm các số sao cho
+> **Định nghĩa.** Các vector $\mathbf v_1,\dots,\mathbf v_k$ là **độc lập tuyến tính** nếu $c_1\mathbf v_1+\dots+c_k\mathbf v_k=\mathbf 0$ chỉ xảy ra khi $c_1=\dots=c_k=0$. Trong trường hợp ngược lại, chúng là **phụ thuộc tuyến tính**.
+>
+> **Định lý 1.** Với $k\ge2$, bộ vector phụ thuộc khi và chỉ khi có ít nhất một vector là tổ hợp tuyến tính của các vector còn lại. Trong một tổ hợp cho kết quả $\mathbf 0$, vector nào có hệ số $\ne0$ cũng là một vector như thế.
+>
+> **Định lý 2.** Các cột của ma trận $A$ độc lập khi và chỉ khi $A\mathbf x=\mathbf 0$ chỉ có nghiệm $\mathbf x=\mathbf 0$. Điều này xảy ra đúng khi phép khử cho một phần tử trụ ở mỗi cột.
 
-$$c_1\mathbf{v}_1+c_2\mathbf{v}_2+\cdots+c_n\mathbf{v}_n=\mathbf{0}.$$
+Các chữ $c_1,\dots,c_k$ là số vòng vặn của chìa thứ $1$ đến chìa thứ $k$. Trong Định lý 2, các chìa là các cột của $A$, còn $\mathbf x$ là danh sách số vòng.
 
-Có một cách lúc nào cũng được, là lấy số 0 cho tất cả. Nếu đó là cách duy nhất thì các vector ấy **độc lập tuyến tính**. Nếu còn cách khác thì chúng **phụ thuộc tuyến tính**.
+## Sổ tay của Alice
 
-| Những chiếc chìa | Chuyến đi về đến nhà | Chúng |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| $(2,1)$ và $(-1,0)$ | Chỉ có 0 và 0 | Độc lập |
-| $(2,1)$, $(-1,0)$ và $(1,1)$ | $1$, $1$ và $-1$ | Phụ thuộc |
-| $(2,1)$ và $(4,2)$ | $2$ và $-1$ | Phụ thuộc |
-| $(2,1)$ và một phôi trơn, $(0,0)$ | $0$ và $5$ | Phụ thuộc |
+| Tổ hợp tuyến tính | Mỗi chìa vặn một số vòng | Nói cách đi đến một chỗ |
+| Phụ thuộc | Có vặn chìa mà chốt vẫn về nhà | Biết rằng có một vector thừa |
+| Độc lập | Chốt chỉ ở nhà khi chìa nằm yên trên bàn | Biết rằng không bỏ được vector nào |
+| Hệ số 0 trong mọi chuyến đi vòng | Chiếc chìa duy nhất đẩy lên bắc | Biết vector nào không được bỏ |
+| Phần tử trụ ở mỗi cột | Cầu thang không thiếu bậc nào | Thử những vector không vẽ được |
 
-Vì sao lại hỏi như thế, mà không hỏi "có chiếc nào làm được từ những chiếc kia không"? Hai câu hỏi có cùng một câu trả lời. Nếu chuyến đi về đến nhà, và con số của một chiếc chìa nào đó trong chuyến đi khác 0, bạn chuyển chiếc ấy sang vế bên kia rồi chia, thế là có công thức của nó. Nhưng câu hỏi đầu công bằng hơn. Nó không bắt bạn phải chỉ mặt một thủ phạm trước. Trong chuyến đi ở phố Dưới, cả ba con số đều khác 0, nên chiếc nào cũng làm được từ hai chiếc kia, và bạn bỏ chiếc nào cũng được. Một chiếc chìa mà con số của nó bằng 0 trong mọi chuyến đi như thế thì lại khác. Không ai thay được nó.
+## Thử nghĩ xem
 
-Và so sánh từng đôi một thì chưa đủ. Ở phố Dưới không có hai chiếc nào chỉ cùng một phương, vậy mà vẫn thừa một chiếc.
+1. Một bộ chìa độc lập. Bác Edmund lấy bớt một chiếc. Những chiếc còn lại có thể thành phụ thuộc không?
+2. Trên quầy có $\mathbf u=(1,0)$ và $\mathbf v=(0,1)$. Thêm chiếc chìa thứ ba nào thì cả bộ vẫn độc lập?
+3. Oliver tìm được hai chiếc chìa giống hệt nhau. Bộ nào chứa cả hai chiếc ấy có chắc là phụ thuộc không, dù các chiếc khác thế nào?
 
-## Thử tại nhà: ba sợi chỉ và một chiếc vòng
-
-Buộc ba sợi chỉ vào một chiếc vòng nhỏ. Ba người ngồi quanh bàn, mỗi người kéo một sợi sát theo mặt gỗ. Kéo cho chắc tay, để sức nặng của chiếc vòng không đáng kể, và cố giữ cho vòng đứng yên một chỗ.
-
-![Hình 4. Hai sợi chỉ chỉ giữ được vòng đứng yên khi chúng kéo trên cùng một đường thẳng. Ba sợi thì có nhiều cách.](figs/4-ring.svg)
-
-Khi chiếc vòng đứng yên, tổng các lực kéo bằng không. Đó là một chuyến đi về đến nhà. Bây giờ một người buông tay. Hai lực kéo chỉ giữ được vòng khi chúng nằm trên cùng một đường thẳng, còn không thì vòng chạy mất. Rồi cầm lại sợi thứ ba, nhưng lần này kéo thẳng lên trên. Vòng bay lên theo, và hai người kia chẳng làm gì được, vì không ai trong họ kéo xuống. Có một sợi đứng chọc ra khỏi mặt phẳng của hai sợi còn lại. Ba lực kéo ấy độc lập, và chỉ có ba lần không mới cho ra không.
-
-## Câu đố
-
-1. Ba chiếc chìa có răng $(1,-1,0)$, $(0,1,-1)$ và $(-1,0,1)$. Có chiếc nào thừa không?
-2. Ba chiếc khác có răng $(1,1,0)$, $(0,1,1)$ và $(1,0,1)$. Có chiếc nào thừa không?
-3. Ông Thomas, bác William và cô Clara gộp chìa của mình với một chiếc thứ tư. Viết ba răng cho mỗi chiếc thì chúng là $(2,1,0)$, $(-1,0,0)$, $(1,1,0)$ và $(0,0,1)$. Bạn được bỏ một chiếc mà vẫn phải đến được mọi chỗ trước đây đến được. Bạn có thể chọn bỏ những chiếc nào?
-
-::: answers
-**1.** Có. Vặn mỗi chiếc một vòng thì mọi chốt lại về 0. Không có hai chiếc nào giống nhau, và bỏ chiếc nào cũng được. **2.** Không. Nếu chuyến đi $a$, $b$, $c$ về đến nhà thì $a+c=0$, $a+b=0$ và $b+c=0$. Vậy $b$ và $c$ đều bằng $-a$, mà tổng của chúng bằng 0, nên $a=0$, và hai số kia cũng thế. **3.** Chiếc của ông Thomas, của bác William hoặc của cô Clara, nhưng không phải chiếc thứ tư. Chỉ mình nó làm chốt thứ ba chuyển động, nên con số của nó bằng 0 trong mọi chuyến đi về đến nhà.
+::: {.answers}
+**Lời giải.** 1. Không. Một chuyến đi vòng của những chiếc còn lại cũng là một chuyến đi vòng của cả bộ, trong đó chiếc bị lấy ra có hệ số $0$. 2. Không có chiếc nào. Hai chiếc kia đã đến được mọi chỗ trên mặt hộp, nên chúng làm thay được mọi chiếc thứ ba. 3. Chắc. Vặn chiếc này một vòng xuôi, chiếc kia một vòng ngược là chốt về nhà, còn các chiếc khác cứ để yên trên bàn.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không có ổ khóa nào biết làm tính cộng. Trong ổ khóa cửa trước, chiếc chìa nâng một hàng chốt nhỏ lên đúng độ cao, tất cả cùng một lúc, và tra thêm chiếc chìa thứ hai vào cùng cái lỗ ấy thì chẳng ích gì. Truyện chỉ giữ lại phần tính toán. Hễ những thứ gì cộng được với nhau và nhân được với một số, thì câu hỏi "có chiếc nào thừa không?" có nghĩa với chúng, dù chúng là chìa khóa, là lực kéo trên chiếc vòng hay là những ngọn đèn. Chìa ở đây được vặn cả vòng vì như thế dễ đếm. Nửa vòng hay một phần ba vòng cũng được, và chẳng làm thay đổi điều gì trong truyện này.
-
-## Trên bến tàu
-
-Ông Thomas và bác William phải tự rửa tách của mình, vì cô Clara lại không nói chuyện với ai nữa. Oliver lau khô. Cậu không chắc là có ai muốn nghe thơ.
-
-::: verse
-| Vặn xuôi rồi lại vặn lùi,
-| Vòng quanh hết phố, lại chui về nhà.
-| Ba chìa mà có đường ra
-| Đường về như thế, hai là đủ thôi.
-:::
-
-"Câu ấy là nói cô đấy," cô Clara nói.
-
-"Là nói cả ba người ạ," Oliver nói. "Thế mới đúng."
-
-Chín giờ rưỡi tối, ông Edmund đã xét đến những bộ bốn bắt đầu bằng chiếc chìa thứ chín thì có tiếng gõ cửa. Đó là cô Nell may buồm. Mỗi bên tai cô gài một chiếc bút chì, còn tay cô cầm một chiếc chìa. Trưa nay ông Edmund đã cho cô mượn để dùng ở chợ.
-
-"Tôi nghe nói ông đang vứt bớt chìa đi," cô nói. "Chiếc này thì không được. Tôi quen dùng nó rồi."
-
-"Quen từ bao giờ?" ông Edmund hỏi.
-
-"Từ bữa trưa."
-
-Sau lưng cô là ông thợ bánh, sau ông thợ bánh là cô Eleanor ở tòa báo, và sau cô Eleanor là một hàng người dài đến tận chỗ máy bơm nước. Ai cũng cầm một chiếc chìa, và ai cũng cầm rất chặt.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Chiếc rương có ba chìa khóa**
-
-Năm 1559, Nữ hoàng Elizabeth nước Anh ra lệnh cho mỗi giáo xứ phải có một chiếc rương chắc chắn để đựng tiền giúp người nghèo, nắp trên có khoét một lỗ. Rương phải có ba chiếc chìa. Một chiếc do cha xứ hoặc người giúp việc cho cha giữ, hai chiếc kia do hai người trông coi nhà thờ giữ, hoặc do "hai người lương thiện nào khác". Như thế không ai mở rương một mình được, và hai người mà thiếu người thứ ba thì cũng không. Chuyện này ngược hẳn với phố Dưới. Ở đó không bỏ được chiếc chìa nào, và người ta muốn đúng như thế.
+**Chiếc rương ba chìa.** Năm 1559, chính quyền của nữ hoàng Elizabeth I ra lệnh cho mỗi giáo xứ ở nước Anh phải có một chiếc rương chắc chắn để đựng tiền giúp người nghèo. Nắp rương có một cái lỗ, và rương có ba chìa. Một chìa do linh mục giữ, hai chìa kia giao cho hai người trông coi nhà thờ hoặc hai người ngay thẳng khác trong giáo xứ. Chiếc rương như vậy chỉ giữ được tiền khi không chìa nào làm thay được chìa khác. Người khách của bác Edmund cũng có ba chìa, nhưng ở đó hai chiếc bất kỳ làm thay được chiếc còn lại. Số chìa bằng nhau, mà chỉ một trong hai bộ là độc lập.
 
 *Nguồn: The Injunctions of 1559, điều 25, Hanover Historical Texts Project.*
-:::
 
-::: card
-**Từ này ở đâu ra? · Độc lập**
-
-Những từ này già hơn phần lớn các cuốn sách viết về chúng. Cụm từ "linearly independent" (độc lập tuyến tính) có trong một bài báo của James Joseph Sylvester năm 1841, trên tờ *Philosophical Magazine*. Bài ấy nói về hệ phương trình, và câu hỏi cũng là câu hỏi của truyện này: có phương trình nào chỉ là hỗn hợp của những phương trình kia không? Còn với "linearly dependent" (phụ thuộc tuyến tính), ví dụ sớm nhất trong cùng bộ sưu tập là của E. H. Moore, người Mỹ. Ông dùng nó năm 1893, và bài được in năm 1896.
+**Một cái tên lâu đời.** Cụm từ "linearly independent" (độc lập tuyến tính) có trong một bài báo năm 1841 của James Joseph Sylvester, còn "linear independence" có trong một bài năm 1846 của William Rowan Hamilton về các quaternion. Bài của Sylvester nói về các hệ phương trình. Câu hỏi của truyện này cũng từ đó mà ra: hệ có nghiệm nào mà các số không cùng bằng $0$ hay không?
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ L, MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 5.2, *Chiếc chìa ai cũng muốn giữ*, trong đó bốn mươi ổ bánh mì nằm sau nhầm cánh cửa.
-
-**Quay lại:** 1.3, *Ba ngọn đèn kỳ diệu*. Ngọn đèn vàng cũng là một ngọn thừa. Nhưng ở đó, bỏ ngọn đỏ đi cũng được.
-
-**Bưu thiếp từ ga A3** (Nhóm): *"Oliver thân mến, ở đây chúng tôi có sáu điệu nhảy, và cả sáu đều làm được từ hai điệu. Xin đừng hỏi là hai điệu nào. Đã có mấy người không nhìn mặt nhau nữa. Edmund & Sons, chi nhánh Phòng Khiêu Vũ."*
-
-**Trong Math3 Handbook:** A1, mục 5.1, định nghĩa `def:linearly-independent`, mệnh đề `prop:independence-criterion` và `prop:independence-test`, và cảnh báo `pit:pairwise`.
-:::
