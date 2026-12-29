@@ -54,7 +54,7 @@ The door from Chapter 11 is this question: why does the matrix of the best answe
 | 12.2 The Concert of the Right Angles | Oliver conducts two teapots with a spoon | Can a table of numbers have a shape? |
 | 12.3 Which Way Does the Egg Like to Lie? | A parcel without its egg | What does a label with a minus sign do to a plate of soup? |
 | 12.4 The Bowl That Brings the Marble Home | The only critic whom Frederick trusts is a marble | How do you find the root of a matrix? |
-| 12.5 The Mould in Two Halves | A jug with two handles and no mouth | Which direction does a machine like best? |
+| 12.5 The Mould in Two Halves | A jug whose halves are exactly the same | Which direction does a machine like best? |
 | 12.6 The Search for the Strongest Direction | Twenty-four arrows that all want to win | What are the axes of a machine that is not symmetric? |
 
 ## What the draft had to have
