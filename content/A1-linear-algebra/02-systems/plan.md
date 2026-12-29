@@ -20,10 +20,10 @@ A1, Chapter 2, sections 2.1 to 2.7. This page is for writers. It tells the end.
 | Monday | 2.1 Two Ways to See One Secret | One sack of tea and one of cinnamon weigh 10 kg, two of tea and one of cinnamon weigh 16 kg. Oliver reads the notes across and draws two streets that cross. Alice reads them down and draws two arrows that arrive. Edmund has one nail for one drawing. Behind the sacks sits the cat, in front of a small door without a handle | so the prices can be found, but somebody has complained about the scales |
 | Tuesday | 2.2 The Detective Who Liked to Eliminate | Percy, the inspector of weights and measures, takes the iron weights away as evidence. Three sorts are left with three notes. If one questions them all at once, one goes round in a circle. Oliver sets two notes against each other, and one suspect goes free at each step | but Percy says that they have altered the evidence |
 | Wednesday | 2.3 The Scales That Could Change | Who says that the new notes have the same answer as the old ones? Oliver makes a step that loses a note. Alice finds the test: a step is fair if it can be undone. Percy's form has squares for numbers only | so the form is accepted, and the seller of cakes wants one too |
-| Thursday | 2.4 A Question with Endless Answers | Two receipts for buns and tarts lead to nought equals nought. Alice looks for her mistake. Oliver sees that the second receipt says nothing new, so each price of a bun has its price of a tart. The seller chooses for herself | so some things may be exchanged and nobody notices |
-| Thursday night | 2.5 The Secret of Nought | The gift baskets are sealed with a label for number, weight and price, and the jam runs short. Alice finds an exchange that adds up to nought in all three lines. With three sorts there is none except the exchange of nothing. With a fourth sort there must be one | so the baskets are ready, but the fountains of the market are dry |
-| Friday | 2.6 The City of Pipes | The mayor's letter, the engineer Petra, and five pipes under the square. Oliver runs round in a circle with a spanner. What comes in must go out, and one flow remains free. In one pipe the water runs against the arrow. In the evening the loss of the chapter: Percy does not stamp the book | so twenty goods must be calculated again before noon |
-| Saturday | 2.7 The Contest of the Two Calculators | Twice as large is about eight times as long. Percy needs until the afternoon, and Alice cuts the table in two. Then the scales are wrong again, by 50 grams, and Percy eliminates one suspect after the other until only the air is left | and the door is still shut |
+| Thursday | 2.4 A Question with Endless Answers | Two receipts for buns and tarts lead to nought equals nought. Alice looks for her mistake. Oliver sees that the second receipt says nothing new, so each price of a bun has its price of a tart. The seller remembers the old price, but she chooses for herself, 7 and 3. The third receipt was one coin too dear, because nobody had written down the paper bag | so some things may be exchanged and nobody notices |
+| Thursday night | 2.5 The Secret of Nought | Ten gift baskets are sold already, with a label for number, weight, price and the words *With jam*. Five are full and five are empty, and the jam has been eaten. Alice finds an exchange that adds up to nought in all three lines. With three sorts there is none except the exchange of nothing. With a fourth sort there must be one, and the tenth bag of nuts comes from Percy | so the baskets are ready, but the fountains of the market are dry |
+| Friday | 2.6 The City of Pipes | The mayor's letter, the engineer Petra, and three pipes under the town. Oliver sets one valve after the other, and the seventh turn is the first one again. What comes in must go out, and one flow remains free. The old pipe holds only 30, so in the cross pipe the water runs against the arrow. In the evening the loss of the chapter: Percy does not stamp the book | so twenty goods must be calculated again before noon |
+| Saturday | 2.7 The Contest of the Two Calculators | Twice as large is about eight times as long. Percy needs until half past four, and Alice cuts the table in two, because the goods came with two trains that never share a crate. Then the scales are wrong again, by 50 grams, and 50 grams can make a bag of mustard three times as heavy as a bag of pepper. Percy eliminates one suspect after the other until only the air is left. The stamp falls at noon | and the door is still shut |
 
 The batons are a thing (the wet book), a person who comes in with a question (Percy, the seller), a question (who says that the answer is the same), a debt (baskets that are one jar short), a letter (the mayor) and a loss (the stamp).
 
@@ -56,4 +56,18 @@ The batons are a thing (the wet book), a person who comes in with a question (Pe
 - The small door is as high as Alice's shoulder. It has no handle, only a round keyhole with a star around it. Edmund, his father and his grandfather have not opened it. Behind the largest cupboard one could see only the edge of its frame.
 - The draught smells of irises. The children notice it in 2.1 and in 2.7, and nobody explains where it comes from. The petal from the back of the cat is dry by Monday and smells of nothing.
 - Steps are counted as in the handbook: elimination takes (n − 1)n(4n + 7)/6 steps and the way back n² steps. For 10 goods that is 705 + 100, for 20 goods 5,510 + 400. Percy needs 5 seconds for a step, and the children need 10.
-- Nobody wins the contest by speed.
+- The pipes carry 30 from A to B, 70 from A to C and minus 10 from B to C. The old pipe from A to B may carry 30, sings at 40 and cries at 50.
+- On Saturday the contest begins at 8:15. The halves begin at 8:40 and are done at 10:54, with 805 steps each. Percy stops at 1,910 steps and checks the answer in 380 steps, until 11:26. The stamp falls at 12:00, and Percy leaves with exactly 4,000 steps to do.
+- The example with the small error: 10x + 10y = 2000 and 10x + 11y = 2150 give pepper 50 and mustard 150. With 2100 both are 100.
+- Nobody wins the contest by speed. William wins his bet, because two halves take two hours and a quarter, as Oliver had said for the wrong reason.
+
+## The clues
+
+| Tale | What the reader can notice |
+| --- | --- |
+| 2.1 | The pan rises when nobody is near it, the professor looks at it from below, and the sacks have been moved because of the rain |
+| 2.2 | Percy's novel lies open and turns to page 94 |
+| 2.4 | One coin too much, because something was there that nobody had written down |
+| 2.5 | Something rustles in the straw near the wall |
+| 2.6 | A straw slides over the floor, away from the wall |
+| 2.7 | The flame leans, the pencil riddle is read, and the draught is found. Only the smell of irises stays open, for 5.7 |
