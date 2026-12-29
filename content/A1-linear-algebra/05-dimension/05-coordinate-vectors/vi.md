@@ -204,19 +204,19 @@ Trưa thứ Sáu họ rửa bát, một lần hiếm hoi giữa ban ngày. Olive
 *Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
 
 ::: card
-**Có thật đấy · Thành phố có nơi tên là C3**
+**Có thật đấy · Bảo tàng ở C4,12**
 
-Ở trung tâm Mannheim, nước Đức, địa chỉ không ghi tên phố. Nó ghi tên khối nhà. Có 144 khối, mỗi khối có một chữ cái và một con số. Từ lâu đài đi lên theo phố Breite Straße, bên trái là các dãy từ A đến K, bên phải là các dãy từ L đến U, còn con số cho biết khối ấy cách trục giữa bao xa. Một địa chỉ trông như thế này: "C3, 17". Ở đây thứ tự cũng quan trọng. Phía bên trái, số nhà chạy vòng quanh khối ngược chiều kim đồng hồ, còn phía bên phải thì chạy theo chiều kim đồng hồ.
+Khu trung tâm cũ của Mannheim, nước Đức, không cần đến tên phố. Thay vào đó, mỗi khối nhà có một chữ cái và một con số. Nhìn từ lâu đài, các chữ từ A đến K nằm ở nửa phía tây, các chữ từ L đến U nằm ở nửa phía đông. Những khối mang số 1 nằm dọc theo trục giữa, chạy từ lâu đài về phía sông Neckar. Ở đó có một bảo tàng mang địa chỉ "C4,12". Thứ tự ở đây cũng quan trọng: phía tây của trục, số nhà chạy vòng quanh khối ngược chiều kim đồng hồ, còn phía đông thì chạy theo chiều kim đồng hồ.
 
-*Nguồn: "Quadratestadt", Wikipedia tiếng Đức.*
+*Nguồn: "Quadrate-ABC", Reiss-Engelhorn-Museen, Mannheim.*
 :::
 
 ::: card
 **Chuyện xảy ra thế nào? · Số không nằm ở đâu?**
 
-Kinh độ được đếm từ một đường mà người ta phải chọn. Năm 1884 một hội nghị họp ở Washington, và 22 nước bỏ phiếu cho đường đi qua Greenwich. San Domingo bỏ phiếu chống, còn Pháp và Brazil không bỏ phiếu. Ở Pháp người ta vẫn tiếp tục đếm từ Paris. Đường ở đó nằm lệch về phía đông hơn hai độ một chút. Mãi đến năm 1911 người Pháp mới chỉnh lại đồng hồ của mình, trước đó vẫn chạy nhanh hơn giờ Greenwich khoảng 9 phút 21 giây. Với tàu biển thì đến năm 1914 họ mới đổi. Suốt thời gian ấy không thành phố nào nhúc nhích.
+Kinh độ được đếm từ một đường, và phải có người chọn đường ấy. Tháng 10 năm 1884, một hội nghị ở Washington bỏ phiếu về đường đi qua Greenwich. Danh sách ghi 21 nước thuận, một nước chống là San Domingo, và hai nước không bỏ phiếu là Pháp và Brazil. Đại biểu của Salvador hôm ấy bị ốm, hôm sau mới bỏ thêm phiếu của mình. Năm 1911 người Pháp chỉnh đồng hồ theo giờ Greenwich, nhưng họ gọi đó là giờ trung bình của Paris, chậm lại chín phút 21 giây. Giấy tờ đi biển của họ thì đến năm 1914 mới đổi theo. Suốt thời gian ấy không thành phố nào nhúc nhích.
 
-*Nguồn: "Prime meridian" và "Paris meridian", Wikipedia.*
+*Nguồn: "International Conference Held at Washington", 1884, Project Gutenberg; "International Meridian Conference (1884)", The Greenwich Meridian.*
 :::
 
 ::: links

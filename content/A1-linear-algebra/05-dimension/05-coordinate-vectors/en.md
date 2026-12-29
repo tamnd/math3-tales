@@ -205,19 +205,19 @@ Edmund had been drying the same cup for a while. He looked at the floor, or rath
 *Everything on a card is true. Everything else is a tale.*
 
 ::: card
-**Go and see · The town where a street is called C3**
+**Go and see · The museum at C4,12**
 
-In the middle of Mannheim in Germany an address does not name a street. It names a block. There are 144 blocks, and each has a letter and a number. From the palace one walks up the Breite Straße. On the left lie the rows A to K, and on the right the rows L to U, and the number tells how far a block is from the middle. An address reads, for example, "C3, 17". Even here the order matters. On the left side the house numbers run counterclockwise around the block, and on the right side they run clockwise.
+The old centre of Mannheim in Germany has no use for street names. Each block of houses has a letter and a number instead. Seen from the palace, the letters A to K stand in the western half and the letters L to U in the eastern half. The blocks with the number 1 lie along the middle axis from the palace towards the river Neckar. A museum there has the address "C4,12". The order counts here too: west of the axis the house numbers run round the block against the clock, and east of it they run with the clock.
 
-*Source: "Quadratestadt", German Wikipedia.*
+*Source: "Quadrate-ABC", Reiss-Engelhorn-Museen, Mannheim.*
 :::
 
 ::: card
-**How it happened · Where does nought lie?**
+**How it happened · Where nought is**
 
-One counts the degrees of longitude from a line that one must choose. In 1884 a conference met in Washington, and 22 countries voted for the line through Greenwich. San Domingo voted against it, and France and Brazil did not vote. In France people went on counting from Paris. The line there lies a little more than two degrees further to the east. Only in 1911 did the French change their clocks, which had been about 9 minutes and 21 seconds ahead of the time of Greenwich. For ships they changed in 1914. No town had moved in all that time.
+Longitude is counted from a line, and somebody has to choose the line. In October 1884 a conference in Washington voted on the one through Greenwich. The list has 21 nations for it, one against it, which was San Domingo, and two that did not vote, France and Brazil. The delegate of Salvador had been ill, and he added his vote on the next day. In 1911 the French set their clocks to the time of Greenwich, but they called it the mean time of Paris, retarded by nine minutes and 21 seconds. Their papers for ships followed in 1914. No town had moved in all that time.
 
-*Source: "Prime meridian" and "Paris meridian", Wikipedia.*
+*Source: "International Conference Held at Washington", 1884, Project Gutenberg; "International Meridian Conference (1884)", The Greenwich Meridian.*
 :::
 
 ::: links
