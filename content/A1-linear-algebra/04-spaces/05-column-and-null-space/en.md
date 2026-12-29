@@ -1,207 +1,147 @@
 ---
 title: The Two Secret Rooms of a Matrix
+form: 2
 ---
 
-::: sofar
-**The story so far.** William has built boards on which a few handles do the work of many. The small one is for the two chains of lamps at the left and the right side of the square. Its first handle works on the left chain, its second one on the right chain, and its third one on both. On Wednesday evening Clara set it, wrote the numbers on the door in chalk, and locked up.
+The machine in Edmund's shed has three slots in front and two outlets at the back, and Oliver wanted to know what had become of the third number.
+
+He had put in $3$, $2$ and $0$, and $3$ and $2$ had come out. He looked under the machine. He looked, after he had asked for permission, into Edmund's pockets. Then he put in $2$, $1$ and $1$, and again $3$ and $2$ came out. Now it was not only a number that was missing. Two different things had gone in, and nobody at the back could have told which of them it had been.
+
+Edmund rubbed the brass plate with his sleeve until the rule could be read. The first outlet gives the first number plus the third, and the second outlet gives the second plus the third.
+
+$$A=\begin{pmatrix}1&0&1\\0&1&1\end{pmatrix},\qquad A\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}x+z\\y+z\end{pmatrix}$$
+
+So nobody had stolen the third number. It had been added to the two others, and there it was hard to see. Two questions are left, and they are the questions that Alice had brought from the builder. What can this machine build? And what does it lose?
+
+![Figure 1. Two different inputs, and the same output.](figs/01-en.svg)
+
+## What it can build
+
+Put $1$ into the first slot and nothing into the others. Out comes $(1,0)$, and this is the first column of $A$. The second slot gives the second column $(0,1)$ in the same way, and the third slot gives $(1,1)$. We write columns lying down, to save paper. If all the slots are used, the results are added:
+
+$$A\mathbf x=x\,(1,0)+y\,(0,1)+z\,(1,1)$$
+
+The columns are the bricks, then, and the slots say how many of each are laid. All that the machine can ever build is the span of its columns. This set is called the **column space** of $A$ and written $C(A)$. It is a subspace, because each span is one. For the machine in the shed it is the whole plane, for the pair $(p,q)$ comes out when $(p,q,0)$ goes in.
+
+Next to it stands an older machine, which Edmund's grandfather bought because the second half was cheaper.
+
+$$B=\begin{pmatrix}1&2\\2&4\end{pmatrix}$$
+
+Its second column is twice its first. Two bricks along one road build this road and nothing else, so $C(B)$ is the line through $(0,0)$ and $(1,2)$. What comes out of the second outlet is always twice what comes out of the first. Edmund keeps an order book for both machines.
+
+| Order | Put into the machine $A$ | Put into the old machine $B$ |
+|---|---|---|
+| $(3,6)$ | $(3,6,0)$ | $(3,0)$ |
+| $(3,5)$ | $(3,5,0)$ | cannot be made |
+| $(0,0)$ | $(0,0,0)$ | $(0,0)$ |
+
+The gentleman who had ordered a $(3,5)$ from the old machine offered to wait. He brought a folding chair and was very polite about it. But the equation $B\mathbf x=(3,5)$ is not one whose solution has not been found yet. It has no solution, since $5$ is not twice $3$. An equation $A\mathbf x=\mathbf b$ can be solved if $\mathbf b$ lies in $C(A)$, and otherwise it cannot. That is what the first room is for. It tells you whether to bring a chair.
+
+![Figure 2. Left: the three columns of the machine A reach the whole plane. Right: the old machine B builds only a line, and the order (3, 5) lies beside it.](figs/02-en.svg)
+
+## What it loses
+
+Oliver meanwhile had put in $-1$, $-1$ and $1$, and the machine had given $0$ and $0$. He said that he had not done anything, and that the machine agreed with him.
+
+Which inputs disappear like this? We need $x+z=0$ and $y+z=0$, so $x=-z$ and $y=-z$. These are the vectors $t(-1,-1,1)$, for each number $t$. All inputs that give zero are called the **null space** of $A$, written $N(A)$. The word *null* is an old word for nothing.
+
+This is a kingdom too, and the three gates are quickly passed. Zero in gives zero out. If $A\mathbf u=\mathbf 0$ and $A\mathbf v=\mathbf 0$, then $A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v=\mathbf 0$. And $A(c\mathbf u)=c\,A\mathbf u=\mathbf 0$.
+
+It looks like a room for things that do not matter. But look at the two inputs of this morning. Their difference is $(3,2,0)-(2,1,1)=(1,1,-1)$, and that is a member of the null space. This was no accident. $A\mathbf u=A\mathbf v$ means the same as $A(\mathbf u-\mathbf v)=\mathbf 0$. So the machine confuses two inputs if their difference is in $N(A)$, and it confuses no others.
+
+| $t$ | $(3,2,0)+t(-1,-1,1)$ | What comes out |
+|---:|---|---|
+| $-1$ | $(4,3,-1)$ | $(3,2)$ |
+| $0$ | $(3,2,0)$ | $(3,2)$ |
+| $1$ | $(2,1,1)$ | $(3,2)$ |
+| $2$ | $(1,0,2)$ | $(3,2)$ |
+
+This is more than Oliver had asked for. If you know *one* input for an order, and you know the null space, then you know *all* inputs for it. Add each member of the null space to the one that you have. You get no wrong input in this way, because the added part gives zero, and you miss none, because each other input differs from yours by such a part.
+
+![Figure 3. The four inputs of the table, and the one output. From each to the next it is one step (−1, −1, 1).](figs/03-en.svg)
+
+::: {.verse}
+**Lost Property**
+
+| I fed it a three and a two and a nought,
+|     And a three and a two came out.
+| I fed it a two and a one and a one,
+|     And I asked, with a shade of doubt,
+|
+| "But those were these, and these are not,
+|     So why do they look the same?"
+| It hummed like one who knows your face
+|     And has mislaid your name.
 :::
 
-On Thursday morning everything was in order, and that was what was wrong.
+The old machine shows it on flat paper. It gives zero if $x+2y=0$, which is the line of all $t(2,-1)$. The order $(3,6)$ is made by $(3,0)$, by $(1,1)$, by $(-1,2)$, and by each point of the line $x+2y=3$. This second line is the first one, pushed aside by the vector $(1,1)$. It does not go through zero, so it is no subspace. It is a shifted copy of one.
 
-The left chain burned at 3 and the right chain at 2. So it had been in the evening, and so it said on the door. But the three handles had been standing at 3, 2 and 0. Now they stood at 1, 0 and 2.
+![Figure 4. The inputs of the old machine B. On the line through 0 everything gives (0, 0). On the shifted line everything gives (3, 6).](figs/04-en.svg)
 
-"Somebody has been in here," said Clara. She said it quietly, in case he was still there.
+And a machine that loses nothing? Zero is in each null space, since zero in gives zero out. If zero is alone in there, no two inputs are confused, and each order that can be made has exactly one input.
 
-Oliver looked under the table and behind the stove. Then he looked at the window, which was shut, and at the lock, which was a good one. "He came in through a locked door," he said, "he turned all three handles, and he took *nothing*. He didn't even change the light."
+## Two rooms in two different houses
 
-"What sort of burglar is that?" asked Clara.
+One might think that the two rooms lie side by side. They do not even lie in the same world. $N(A)$ is a set of inputs, which here have three numbers, and $C(A)$ is a set of outputs, which have two. And neither tells you the other at first sight. Edmund's nephew built a tall machine with two slots and three outlets. It gives $x$, $x+y$ and $y$. It loses nothing, because if $x$ and $y$ are zero at the outlets, they were zero in the slots. But it cannot build everything, for its middle number is always the sum of the two others. An order for $(1,0,1)$ needs a chair.
 
-"A very careful one," said Oliver. He turned to a new page in his notebook, wrote *Thursday* on it, and underlined it.
+| Machine | What it can build | What it loses |
+|---|---|---|
+| $A$, three slots and two outlets | the whole plane | the line of all $t(-1,-1,1)$ |
+| $B$, the old one | the line of all $t(1,2)$ | the line of all $t(2,-1)$ |
+| the bricks of William, $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ | the whole plane | only $(0,0)$ |
+| the tall one, $\begin{pmatrix}1&0\\1&1\\0&1\end{pmatrix}$ | a plane in space | only $(0,0)$ |
 
-![Figure 1. Thursday morning in the workshop. The chalk on the door and the two chains say 3 and 2. The handles say something else.](figs/1-morning.svg)
+![Figure 5. The tall machine builds only the points of this plane. The order (1, 0, 1) floats above it, and the point of the plane below it is (1, 0, −1).](figs/05-en.svg)
 
-## The same light
+## The cat on the weathercock
 
-At first Clara thought that the board was broken. Oliver reckoned it through. The left chain gets what the first handle says and what the third one says. That was 1 and 2, so 3. The right chain gets the second one and the third one, 0 and 2. The board was in perfect health.
+A camera is such a machine. One that looks straight down on the yard takes a point $x$ steps to the east, $y$ steps to the north and $z$ steps up, and it gives $(x,y)$. Its null space is the line of all $(0,0,z)$. In Edmund's photograph from the roof the cat is sitting on the weathercock. In truth the cat was sitting at the foot of the pole, nine steps lower, and the photograph is an honest one. Two points that differ by $(0,0,9)$ make the same picture.
 
-"Then there are two ways to make this light," he said. "Or more." He wrote down 2, 1, 1, and that was one. He wrote 0, −1, 3. On William's boards one may turn a handle below nought, and then it takes light away. That was one as well. After the sixth he shook his pencil. "Anybody could have done it! They could have stood the thing *anywhere.*"
+A better lens does not help here. The height is not blurred in the picture, it is not in the picture. What helps is a second camera with another null space. One that stands in front of the yard gives $(x,z)$ and loses only the vectors $(0,y,0)$. What *both* cameras lose must lie in both null spaces, and there only $(0,0,0)$ is left. Together they lose nothing. This is the reason why a hospital makes pictures of a patient from many directions, and why one should know a null space before one trusts a picture.
 
-"Not anywhere," said Alice.
+![Figure 6. The same yard from above and from the front. What one camera loses, the other one sees.](figs/06-en.svg)
 
-She did not care much who it had been. She wanted to know what he had *done*. She had written the evening and the morning one below the other, and under them how far each handle had moved. The first one two down. The second one two down. The third one two up. And now she put the handles at exactly these three numbers, −2, −2 and 2.
+## The road so far
 
-It was dark.
+![Figure 7. From one lost number to two rooms.](figs/07-en.svg)
 
-"Now it *is* broken," said Clara.
+So nothing had become of the third number. It had gone into both the others, and what was lost was only the knowledge of how much of them it had been. Oliver wrote this on a label, for the shelf with lost property: *one line, direction $(-1,-1,1)$, to be fetched by the person who can say which $t$.*
 
-"No. That's what he did," said Alice. "Only that, without the evening. He turned, and it made nothing. What the third one gives to both, the other two take away again." She put the handles at −1, −1 and 1. Dark. She put them at 5, 5 and −5, and it was as dark as in a boot. "There's a whole row of them. You can turn them like that as long as you want to, and nobody sees it."
-
-"A secret room," said Oliver, who would have liked a burglar better.
-
-"All the ways that Oliver has written down are the evening plus something from that room," said Alice. She tried it with his list, and it was true of all six.
-
-![Figure 2. The morning, less the evening, is a turn that lights nothing.](figs/2-difference.svg)
-
-Then she knelt down, because something had caught the light. Between the first handle and the second handle there was a hair. It was short and dark grey. The wood around it was a little smoother than the rest, in a shape as if somebody had been baking a round loaf there.
-
-Euclid was sitting on the windowsill, washing his neck.
-
-"He can't add," said Oliver.
-
-"He doesn't have to. He can't sleep when it flickers," said Clara slowly. "He lay down on the two front ones, and it got darker, and he didn't like that. So he pushed with his back until it was right again. And again." She looked at the cat with respect. "He went on until he was comfortable."
-
-Oliver crossed out *Thursday*.
-
-## The hot handle
-
-At four o'clock the board was standing on the square beside the piano, and there was a rehearsal. Half the village had brought chairs. Euclid's numbers had been left as they were, because the light was right and nobody wanted to touch anything.
-
-In the middle of the song about the bridge there was a smell of ironing.
-
-"It's the third one," whispered Clara. "It feeds both chains. It's too much for the wire." She had put a finger on it, and now she had the finger in her mouth. "It has to go back to nought. At once."
-
-She turned it back by one notch, and both chains sank. Eleanor's head came up. Two hundred people said "Oh". Clara turned it up again, and shook her hand in the air.
-
-So there they were. The handles stood at 1, 0 and 2. The third one had to go to 0, and the light had to stay as it was, not only at the end, but the whole time. Eleanor had come to the slow part, where one hears everything.
-
-What would you do with three handles and six hands? You have seen the cat do it, the other way round.
-
-::: {.play #rooms}
-![](figs/play-still.svg)
-
-**Turn, and let nobody see it.** Choose a step for each handle, and then turn all of them together. Bring the hot handle down to nought without a flicker. After that try the other board, which stands at the two chairs of honour, and which has a wish that you cannot fulfil. On paper: write three numbers $a$, $b$, $c$ on slips, and next to them $a+c$ and $b+c$. Change the first three so that the last two stay.
-:::
-
-"One each," said Alice. "Oliver the first, and I the second. We go up when Clara goes down. One notch, all at the same time."
-
-"When?" asked Clara.
-
-"On the low note," said Oliver, who had learned to listen since Monday.
-
-The low note came. Three handles clicked, and it was one click. They stood at 2, 1 and 1. The mayor went on eating a pear. The low note came a second time, and then they stood at 3, 2 and 0, as in the evening, and the smell of ironing blew away over the roofs. Not one of the two hundred had seen anything. That is a pity, really, because it was the best trick of the whole week.
-
-The professor wrote something on the back of his programme. It was the first time in four days.
-
-## The two chairs
-
-When the chairs were being carried home, the town clerk came up to the piano. He is a man who apologises to doors.
-
-"It is about the lamps over our chairs," he said. "The mayor's and mine. I know that his is always to be twice as bright. It has been stamped." He turned his hat round. "But the photographer comes at nine, and my mother would like a picture. If they could be equal, just once. Both at three. Only as long as it takes."
-
-"Of course," said Clara, who still had one finger in a glass of water.
-
-William had built that board as well. It had two handles. The first one gave 1 to the clerk and 2 to the mayor. The second one gave 2 to the clerk and 4 to the mayor. "That one's stronger," William had said.
-
-They put the first one to 3. The clerk had 3, and the mayor 6. They took the second one and turned it down. Now both were too low, and the mayor still had twice as much. Oliver tried it with one up and the other down. It was twice as much. He tried it fast.
-
-"It's no good," said Alice. "Look at what each handle *gives*. One and two. Two and four. The second is only the first one over again. You've got two handles, and there's just one road, and three-and-three isn't on it."
-
-The decree sat in the wires. It did not matter who turned them, or how well.
-
-"And the other room?" asked Oliver. "This one must have one too. If the second is only the first one twice, then..." He put the first handle up by two and the second down by one, and nothing moved. "You could turn this all evening, and nobody would notice. It's a board for people who like to turn things."
-
-![Figure 3. All lights that a board can make. The board of the chains reaches each point. The board of the chairs has only one line, and the wish of the clerk lies beside it.](figs/3-lights.svg)
-
-The clerk had listened with his head on one side. "So we are never equal," he said.
-
-Alice went down the line with her finger. She went down the whole way.
-
-"Yes, you are," she said. "Once. When it's dark."
-
-The clerk thought about that. Before the feast begins, and when everybody has gone home. "That is twice," he said, and he looked quite pleased, and put his hat on. "I shall tell my mother to come early."
+Alice was still thinking about the two cameras. It was the first time that they had laid two subspaces side by side, and these two had shared nothing but the zero. What happens if two kingdoms want to become one?
 
 ## The mathematical secret
 
-A board is a matrix. Each column says what one handle gives to the lamps. If the handles stand at $x_1,\ldots,x_n$, the lamps show
+> **Definition.** Let $A$ be a matrix of real numbers with $m$ rows and $n$ columns. The **column space** $C(A)$ is the span of its columns, which is the set of all $A\mathbf x$ with $\mathbf x\in\mathbb R^n$. The **null space** $N(A)$ is the set of all $\mathbf x\in\mathbb R^n$ with $A\mathbf x=\mathbf 0$.
+>
+> **Theorem.** $C(A)$ is a subspace of $\mathbb R^m$, and $N(A)$ is a subspace of $\mathbb R^n$.
+>
+> **Theorem.** $A\mathbf x=\mathbf b$ has a solution exactly when $\mathbf b\in C(A)$. If $\mathbf p$ is one solution, then all solutions are the vectors $\mathbf p+\mathbf n$ with $\mathbf n\in N(A)$. The solution $\mathbf p$ is the only one exactly when $N(A)=\{\mathbf 0\}$.
 
-$$A\mathbf{x}=x_1\mathbf{a}_1+x_2\mathbf{a}_2+\cdots+x_n\mathbf{a}_n$$
+How to read the signs: $\in$ means "is a member of". The number $n$ counts the slots, $m$ counts the outlets, and the letter $\mathbf n$ in bold is a vector of the null space.
 
-and these are William's bricks again. So each matrix has two rooms.
+## Alice's notebook
 
-- The **column space** is the span of the columns. It holds each light that the board can make. The equation $A\mathbf{x}=\mathbf{b}$ has a solution exactly when $\mathbf{b}$ is in there.
-- The **null space** holds each $\mathbf{x}$ with $A\mathbf{x}=\mathbf{0}$. These are the turns that one cannot see.
-
-| | Chains | Chairs |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| Matrix | $\begin{pmatrix}1&0&1\\0&1&1\end{pmatrix}$ | $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ |
-| Column space | the whole plane | the line of all $t\,(1,2)$ |
-| Null space | all $t\,(-1,-1,1)$ | all $t\,(2,-1)$ |
+| Column space | Everything that can come out at the back | Know which orders can be made |
+| $A\mathbf x$ mixes the columns | Each slot is one brick | See the outputs in the matrix itself |
+| Null space | Three numbers in, and only noughts come out | Know what the machine cannot tell apart |
+| All solutions | One input, and steps of $(-1,-1,1)$ from there | Find all answers when one is known |
+| Only zero is lost | William's two bricks | Be sure that there is one answer only |
+| Two cameras | The cat, the pole and the weathercock | Repair a loss with a second look from elsewhere |
 
-Both rooms are kingdoms inside a kingdom, but not of the same one. The first one lies among the lights, and the second one among the handles. The second one passes the three questions because nothing plus nothing is nothing: if $A\mathbf{u}=\mathbf{0}$ and $A\mathbf{v}=\mathbf{0}$, then $A(\mathbf{u}+\mathbf{v})=\mathbf{0}$.
+## Think about it
 
-What Alice found with the hair and the chalk is true for every matrix. If $\mathbf{x}$ and $\mathbf{y}$ make the same light, then $A(\mathbf{x}-\mathbf{y})=\mathbf{0}$, and the difference is in the null space. So if you have *one* way to a light, you have them all: add the whole second room to it. The first room tells you if there is a way. The second one tells you how many.
+1. The third slot of the machine $A$ is stuck at $4$. What must go into the two others, so that $(5,1)$ comes out?
+2. Is there a matrix whose null space is empty?
+3. Edmund changes the old machine $B$. From the second row he subtracts twice the first, and the matrix is now $\begin{pmatrix}1&2\\0&0\end{pmatrix}$. Which of the two rooms has changed?
 
-## Try it at home: two points and one shadow
-
-On a sunny day put a sheet of squared paper on the windowsill. Hold a pencil upright over it, with the point up, and look where the shadow of the point falls. Make a cross there. Now take a second pencil and hold its point higher up, somewhere else, but so that its shadow falls on the same cross.
-
-![Figure 4. Beads at different heights with the same shadow. They sit on one ray of the sun.](figs/4-shadow.svg)
-
-It works at each height, and with a third pencil too. The points then stand in a line, one behind the other, and the line goes to the sun. A shadow is a board with three handles, namely how far to the right, how far back and how high, and with two lamps. If the sun stands so that a point one foot up throws its shadow one foot to the right and one foot back, then it is even *our* board: from $(a,b,c)$ it makes $(a+c,\,b+c)$. The null space is the ray of light. If you move along it, your shadow does not notice.
-
-## Puzzles
-
-1. The third handle of the chain board is stuck at 4. How do you make the light $(5,1)$?
-2. The chair board shows 3 for the clerk and 6 for the mayor. Name three ways to set the two handles.
-3. Clara changes the wires of the chair board. From the mayor's lamp she takes away twice the light of the clerk's lamp, so that the matrix is $\begin{pmatrix}1&2\\0&0\end{pmatrix}$. Which of the two rooms is still the same, and which is not?
-
-::: answers
-**1.** The first handle at 1 and the second at −3. **2.** For example $(3,0)$, $(1,1)$ and $(5,-1)$. Each one comes from the other by steps of $(2,-1)$. **3.** The null space is the same, for a turn that lit nothing before lights nothing now. The column space is another one. It was the line of all $t\,(1,2)$, and now it is the line of all $t\,(1,0)$, and the mayor sits in the dark. If you add rows to each other, as the detective does with his equations, you may read the null space from the result, but not the column space.
+::: {.answers}
+**Answers.** 1. $x+4=5$ and $y+4=1$, so $x=1$ and $y=-3$. It is the solution $(5,1,0)$ plus $4$ times $(-1,-1,1)$. 2. No. $A\mathbf 0=\mathbf 0$ for each matrix, so $\mathbf 0$ is always in it. "Loses nothing" means that nothing else is in it. 3. The column space has changed. It was the line of all $t(1,2)$, and now it is the line of all $t(1,0)$. The null space is the same, because both matrices ask for $x+2y=0$. So row steps may be used to find $N(A)$, but not to read $C(A)$ from the result.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A cat turns handles by feel, and between two notches it surely flickered a little. A handle below nought is no trouble on paper, but a real one that takes light away needs a second wire that is laid the other way round. And a lamp still stops at ten, so on the real board one cannot go through the second room for ever. "Two rooms" is not the whole house either. A matrix has two more of them, and you find these if you turn it on its side.
+**An answer from the snow.** In 1955 the hospital physicist at the Groote Schuur Hospital in Cape Town resigned, and Allan Cormack, a lecturer at the university, was asked to look after the isotopes there for a day and a half a week. He did it for the first half of 1956. He saw how treatments with rays were planned, and he asked whether one can find what is inside a body from measurements outside it, if one knows for each straight line how much a ray loses on it. One such line is a machine that forgets where the loss took place. All lines together are enough, and he published a method in 1963 and 1964. There was "virtually no response", he said in his Nobel lecture. The most interesting request for a copy came from a Swiss centre for research on avalanches. The method would work for snow on mountains too, he added, if one could get the source or the detector into the mountain under the snow.
 
-## On the landing
-
-Oliver washed up with great care. He was trying to change the order of the plates in the rack so that nobody would see it.
-
-"I *saw* that," said Alice, without turning round.
-
-::: verse
-| There's a room for the lights that the handles can make.
-| There's a room for the turns that keep no one awake.
-| The cat went from one way to another by night.
-| He went through the second, and slept by the light.
-:::
-
-"What is it like in there?" asked Clara. She had a plaster on the second thumb now too. "In the second room?"
-
-"Quiet," said Alice.
-
-Euclid put his paw over his nose. The chains were ready, and the chairs, and the garland. Only the hundred lamps over the square were still without anybody who could work them, for William had not one rod left. Clara had sent for two lamplighters from the next town, and they were supposed to have come at six.
-
-At seven one could hear them. They were coming along the towpath, one of them was very tall and the other one very short, and they were arguing about whose lamp it was.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The avalanche people were interested**
-
-In 1955 the physicist of the Groote Schuur hospital in Cape Town gave up his post, and Allan Cormack was asked to help out for one and a half days a week. He saw how doctors planned X-ray treatment, and he asked himself: a ray only tells you the *sum* of all that it has met. Can one find out from many such sums what is inside? He showed how, and published it in 1963 and 1964. There was almost no answer. The most interesting request for a copy, he said later, came from a Swiss centre for research on avalanches. In 1979 he and Godfrey Hounsfield shared a Nobel Prize for the CT scanner.
-
-*Source: Allan M. Cormack, Nobel lecture, 8 December 1979.*
-:::
-
-::: card
-**At work today · Seven joints**
-
-On the outside of the International Space Station there is a robot arm, Canadarm2. It is 17.6 metres long, and since 2001 it has helped to build the station, moved its parts and caught visiting ships. It has seven joints with motors. To say where a hand is, and how it is turned, one needs six numbers. So there are seven handles for six lamps, and one can expect a second room. You have one too. Lay your hand flat on the table and do not move it. Now move your elbow.
-
-*Source: "About Canadarm2", Canadian Space Agency; "ISS: MSS", eoPortal.*
-:::
-
-::: links
-**Next tale:** 4.6, *When Two Worlds Join*. Two lamplighters share a hundred lamps, and then they are to share the bill.
-
-**Look back:** 4.3, *A Kingdom inside a Kingdom*. There the decree of the mayor got its stamp. It has been in the wires since then.
-
-**A postcard from the station G9** (Geometry): *"Dear Alice, with us a whole ray of light goes into a single point, and nobody complains. Only at the folds do the neighbours quarrel. Edmund & Sons, Smooth Shadow Branch."*
-
-**A postcard from the station C24** (Computing): *"Dear Euclid, we balance brooms on moving carts. A hand that corrects before anybody has noticed is what we look for. Do you also work by day? Edmund & Sons, Broom Branch."*
-
-**In the Math3 Handbook:** A1, section 4.5, definitions `def:column-space` and `def:null-space`, theorem `thm:null-space-subspace`, and example `ex:four-columns`.
-:::
+*Source: Allan M. Cormack, "Early two-dimensional reconstruction and recent topics stemming from it", Nobel lecture, 8 December 1979.*

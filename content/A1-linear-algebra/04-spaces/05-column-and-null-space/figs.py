@@ -1,95 +1,185 @@
-"""The pictures of A1 4.5. The handles, the lights and the beads are those of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of A1 4.5, drawn from the numbers in sums.py."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import BAD, FAMILY, GOOD, LOST, SEEN, A, T, mul
 
-BROWN, GREY = '#9a6b3f', '#6b655a'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{c}" {extra}/>'
-
-
-def minus(n): return str(n).replace('-', '−')
-def tick(x, y): return f'<path d="M{x-14} {y} l9 11 l19 -24" fill="none" stroke="{GREEN}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
-def cross(x, y, r=9, w=5): return line(x-r, y-r, x+r, y+r, RED, w)+line(x-r, y+r, x+r, y-r, RED, w)
-
-
-def lamp(x, y, n, r=22):
-    """A lamp with its number: the brighter, the larger the disc of light in it."""
-    g = disc(x, y, r, '#222c42', f'stroke="{INK}" stroke-width="2"')
-    if n: g += disc(x, y, r*(.45+.05*n), '#ffcf5a')
-    return g+text(x, y+6, minus(n), 18, INK if n else PAPER)
-
-
-def board(x, y, vals, w=210, h=70):
-    g, s = rect(x, y, w, h, BROWN, f'rx="10" stroke="{INK}" stroke-width="2"'), w/len(vals)
-    for i, v in enumerate(vals): g += disc(x+s*(i+.5), y+h/2, 23, PAPER, f'stroke="{INK}" stroke-width="2"')+text(x+s*(i+.5), y+h/2+8, minus(v), 22)
-    return g
+TEXT = {
+    'en': dict(
+        front='three slots', back='two outlets', rule=['first plus third', 'second plus third'], a='machine A', b='old machine B', all='everything can be made', only='only this line can be made',
+        ins='inputs', outs='output', every='and all others on this line', lost='gives (0, 0)', gives='gives (3, 6)', slot1='first slot', slot2='second slot', plane='all outputs of the tall machine', order='the order', axes=['first', 'middle', 'last'],
+        above='from above', before='from the front', loses=['the height is lost', 'the depth is lost'], east='east', north='north', up='up',
+        road=[('One machine', 'inputs and outputs'), ('Column space', 'what it can build'), ('Null space', 'what gives zero'),
+              ('Same output?', 'difference is lost'), ('All solutions', 'one plus null space'), ('Two cameras', 'share only zero')],
+        titles=['A machine with three slots in which two different triples give 3 and 2', 'Left: three arrows and the whole plane. Right: a single line with the point (3, 6) on it and (3, 5) beside it',
+                'Four triples of numbers in a column, with arrows to the one pair (3, 2)', 'Two parallel lines in the plane, one of them through zero',
+                'A leaning plane in space with two arrows in it, and a point above it', 'Left: a photograph from above, cat and cock in one place. Right: a photograph from the front, the cock high above the cat',
+                'Six steps from a machine to two cameras']),
+    'vi': dict(
+        front='ba khe vào', back='hai cửa ra', rule=['số đầu cộng số thứ ba', 'số hai cộng số thứ ba'], a='máy A', b='máy cũ B', all='đơn hàng nào cũng làm được', only='chỉ làm được đường này',
+        ins='đầu vào', outs='đầu ra', every='và mọi điểm khác trên đường này', lost='cho ra (0; 0)', gives='cho ra (3; 6)', slot1='khe thứ nhất', slot2='khe thứ hai', plane='mọi đầu ra của máy cao', order='đơn hàng', axes=['số đầu', 'số giữa', 'số cuối'],
+        above='nhìn từ trên xuống', before='nhìn từ phía trước', loses=['mất độ cao', 'mất độ sâu'], east='đông', north='bắc', up='lên cao',
+        road=[('Một cỗ máy', 'đầu vào và đầu ra'), ('Không gian cột', 'máy xây được gì'), ('Không gian nghiệm', 'thứ cho ra số không'),
+              ('Ra giống nhau?', 'hiệu đã bị mất'), ('Mọi nghiệm', 'một cộng cả phòng'), ('Hai máy ảnh', 'chung mỗi số không')],
+        titles=['Cỗ máy có ba khe, hai bộ ba số khác nhau cùng cho ra 3 và 2', 'Bên trái: ba mũi tên và cả mặt phẳng. Bên phải: một đường thẳng đi qua điểm (3; 6), còn (3; 5) nằm ngoài',
+                'Bốn bộ ba số xếp thành cột, mũi tên từ mỗi bộ đi tới cặp số (3; 2)', 'Hai đường thẳng song song trong mặt phẳng, một đường đi qua điểm không',
+                'Một mặt phẳng nghiêng trong không gian với hai mũi tên, và một điểm ở phía trên', 'Bên trái: ảnh chụp từ trên, mèo và gà ở cùng một chỗ. Bên phải: ảnh chụp từ phía trước, gà ở cao hơn mèo nhiều',
+                'Sáu bước từ một cỗ máy đến hai máy ảnh']),
+}
 
 
-# ---- 1: the morning
-b = [rect(0, 0, 720, 340, '#efe2c4'), rect(0, 268, 720, 72, '#c9a878')]
-b += [rect(22, 40, 128, 228, '#7a4a2b', f'stroke="{INK}" stroke-width="2"'), disc(136, 160, 5, GOLD), text(62, 112, '3', 40, '#fff'), text(108, 112, '2', 40, '#fff'), line(42, 124, 128, 124, '#fff', 2)]
-b += [rect(588, 40, 104, 96, '#bfe0ee', f'stroke="{WOOD}" stroke-width="7"'), line(640, 40, 640, 136, WOOD, 4), rect(576, 138, 128, 10, WOOD, f'stroke="{INK}"'), cat(640, 138, .85, '#3a3a40')]
-for x, n in ((250, 3), (490, 2)):
-    b += [line(x, 0, x, 150, INK, 2), *(disc(x, 34+36*i, 15, '#222c42', f'stroke="{INK}"')+disc(x, 34+36*i, 13*(.45+.05*n)+2, '#ffcf5a') for i in range(4)), text(x+(30 if x < 400 else -30), 100, n, 26)]
-b += [rect(250, 226, 240, 14, WOOD, f'stroke="{INK}" stroke-width="2"'), line(264, 240, 264, 300, WOOD, 9), line(476, 240, 476, 300, WOOD, 9), board(262, 154, (1, 0, 2), 216, 70)]
-b += [line(343, 214, 352, 206, '#3a3a40', 2), line(349, 218, 356, 208, '#3a3a40', 2)]
-b += [person('clara', 190, 326, 1.15, 1, 20), person('oliver', 540, 326, 1.15, -1, 45), person('alice', 620, 328, 1.15, -1, -60)]
-save('1-morning.svg', 720, 340, b, 'A workshop. On the door the chalk numbers 3 and 2, two chains of lamps with 3 and 2, and between them a board with the handles 1, 0, 2. A dark cat sits at the window with its back to everybody')
-
-# ---- 2: morning less evening
-b = []
-for k, (v, p, q) in enumerate((((1, 0, 2), 3, 2), ((3, 2, 0), 3, 2), ((-2, -2, 2), 0, 0))):
-    y = 18+100*k
-    b += [text(30, y+44, ('', '−', '=')[k], 30), board(60, y, v), arrow(290, y+35, 346, y+35, INK, 3, 11), lamp(384, y+35, p, 26), lamp(450, y+35, q, 26)]
-b.append(line(20, 208, 490, 208, GREY, 2))
-save('2-difference.svg', 510, 308, b, 'Three boards one below the other: the handles 1, 0, 2 with the lamps 3 and 2; less the handles 3, 2, 0 with the lamps 3 and 2; is the handles −2, −2, 2 with two dark lamps')
+def row(num, v):
+    return '(' + ('; ' if num(.5) == '0,5' else ', ').join(num(x) for x in v) + ')'
 
 
-# ---- 3: the lights of both boards
-def plane(x, y, u=17, n=7):
-    g = rect(x-u, y-n*u, (n+1)*u, (n+1)*u, '#fbf6e8', f'stroke="{SOFT}"')
-    return g+line(x-u, y, x+n*u, y, INK, 2)+line(x, y-n*u, x, y+u, INK, 2)
+def shed(t, num):
+    s = Sheet(700, 320)
+    s.rect(262, 60, 210, 190, '#cfd8dc', INK, 2.5, 8)
+    s.rect(292, 122, 150, 66, '#e2b23b', INK, 1.5, 4)
+    s.text(367, 150, t['rule'][0], size=14)
+    s.text(367, 174, t['rule'][1], size=14)
+    s.text(367, 96, 'A', size=24, bold=True)
+    for k in range(3):
+        s.rect(250, 84 + 52 * k, 16, 38, '#5a6b72', INK, 1.5, 3)
+    for k in range(2):
+        s.rect(468, 102 + 62 * k, 16, 42, '#5a6b72', INK, 1.5, 3)
+    s.text(148, 36, t['front'], bold=True)
+    s.text(530, 36, t['back'], bold=True)
+    for j, v in enumerate(FAMILY[1:3]):
+        x = 60 + 78 * j
+        for k in range(3):
+            s.cell(x, 84 + 52 * k, 58, 38, num(v[k]), (BLUE, ORANGE)[j], .2, bold=True)
+    for k in range(3):
+        s.arrow(202, 103 + 52 * k, 244, 103 + 52 * k, INK, 2)
+    for k in range(2):
+        s.arrow(488, 123 + 62 * k, 520, 123 + 62 * k, INK, 2)
+        s.cell(526, 104 + 62 * k, 58, 38, num(SEEN[k]), SAND, 1, bold=True)
+    s.add(kit.person('edmund', 648, 262, 1.25, -1))
+    return s
 
 
-u, b = 26, []
-for k, (x, cols) in enumerate(((80, ((1, 0), (0, 1), (1, 1))), (400, ((1, 2), (2, 4))))):
-    y = 220
-    b.append(plane(x, y, u))
-    if k == 0: b += [rect(x-u, y-7*u, 8*u, 8*u, GREEN, 'opacity=".28"'), disc(x+3*u, y-2*u, 8, GOLD, f'stroke="{INK}" stroke-width="2"')]
-    else: b += [line(x-.5*u, y+u, x+3.5*u, y-7*u, GREEN, 9, 'opacity=".5"'), disc(x+3*u, y-3*u, 13, 'none', f'stroke="{RED}" stroke-width="3" stroke-dasharray="5 3"'), cross(x+3*u, y-3*u, 6, 4), disc(x+3*u, y-6*u, 8, GOLD, f'stroke="{INK}" stroke-width="2"')]
-    b += [arrow(x, y, x+u*p, y-u*q, BLUE, 4, 12) for p, q in reversed(cols)]
-    b += [text(x+u*i, y+17, i, 13, GREY) for i in (3, 6)]+[text(x-12, y-u*i+5, i, 13, GREY) for i in (3, 6)]
-save('3-lights.svg', 620, 264, b, 'Two maps of lights. On the left three arrows and the whole map is coloured. On the right two arrows on one line, only this line is coloured, and the point three and three lies beside it with a cross')
+def orders(t, num):
+    s = Sheet(700, 370)
+    for k in range(2):
+        s.text(175 + 350 * k, 26, t['ab'[k]], bold=True, size=18)
+        if not k:
+            s.rect(60, 62, 230, 230, BLUE, r=0, opacity=.16)
+        p = s.plane(60 + 350 * k, 292, 38, (0, 6), (0, 6), numbers=True)
+        if k:
+            s.line(*p(0, 0), *p(3.2, 6.4), BLUE, 6)
+            s.arrow(*p(0, 0), *p(1, 2), INK, 3.5)
+            s.arrow(*p(0, 0), *p(2, 4), INK, 3.5)
+            s.text(p(2.3, 0)[0], p(0, 4)[1] + 8, row(num, (2, 4)), at='start', size=15)
+            s.text(p(1.3, 0)[0], p(0, 2)[1] + 8, row(num, (1, 2)), at='start', size=15)
+        else:
+            for col in zip(*A, strict=True):
+                s.arrow(*p(0, 0), *p(*col), INK, 3.5)
+            s.text(p(1.25, 0)[0], p(0, 1.1)[1], row(num, (1, 1)), at='start', size=15)
+        for v, good in ((GOOD, True), (BAD, not k)):
+            s.dot(*p(*v), '#4d8c57' if good else ORANGE, 8)
+            s.text(p(v[0], 0)[0] + 16, p(0, v[1])[1] + 5, row(num, v), at='start', bold=True, size=16)
+        s.text(175 + 350 * k, 350, t[('all', 'only')[k]], size=16)
+    return s
 
-# ---- 4: beads on a ray
-S, UP = 44, 74
+
+def confused(t, num):
+    s = Sheet(700, 330)
+    s.text(150, 28, t['ins'], bold=True)
+    s.text(570, 28, t['outs'], bold=True)
+    for k, v in enumerate(FAMILY):
+        y = 48 + 58 * k
+        s.cell(80, y, 140, 40, row(num, v), BLUE, .16, bold=True)
+        s.arrow(228, y + 20, 500, 156 - 18 + 12 * k, GREY, 2)
+        if k:
+            s.path(f'M72 {y - 36}C44 {y - 24} 44 {y + 4} 70 {y + 16}', stroke=ORANGE, width=3)
+            s.path(f'M70 {y + 16}l-12 -2l7 -9z', ORANGE, ORANGE, 1)
+    s.cell(508, 128, 124, 56, row(num, SEEN), SAND, 1, bold=True)
+    s.text(40, 306, row(num, LOST), ORANGE, at='start', bold=True)
+    s.text(156, 306, t['every'], at='start', size=15)
+    return s
 
 
-def at(a, c, h): return 130+S*a+20*c, 390-26*c-UP*h
+def shifted(t, num):
+    s = Sheet(700, 374)
+    p = s.plane(212, 248, 50, (-3, 7), (-2, 4), names=(t['slot1'], t['slot2']), numbers=True)
+    s.line(*p(-3, 1.5), *p(4, -2), INK, 5)
+    s.line(*p(-3, 3), *p(7, -2), BLUE, 5)
+    for v in ((-1, 2), (1, 1), (3, 0), (5, -1)):
+        s.dot(*p(*v), BLUE, 8)
+        s.text(p(v[0], 0)[0] + (8 if v[0] > 0 else 3), p(0, v[1])[1] - 13, row(num, v), at='start', size=14, bold=True)
+    for v in ((-2, 1), (0, 0), (2, -1)):
+        s.dot(*p(*v), INK, 8)
+        s.arrow(*p(v[0] + .1, v[1] + .1), *p(v[0] + .88, v[1] + .88), ORANGE, 3)
+    s.text(p(3.4, 0)[0], p(0, 2.3)[1], 'x + 2y = 3', BLUE, at='start', bold=True, size=17)
+    s.text(p(3.4, 0)[0], p(0, 2.3)[1] + 24, t['gives'], at='start', size=16)
+    s.text(p(-4.2, 0)[0], p(0, -1.2)[1], 'x + 2y = 0', at='start', bold=True, size=17)
+    s.text(p(-4.2, 0)[0], p(0, -1.2)[1] + 24, t['lost'], at='start', size=16)
+    return s
 
 
-g = [rect(0, 0, 620, 430, '#eef5f8'), poly([at(-1, -.6, 0), at(7.5, -.6, 0), at(7.5, 4.6, 0), at(-1, 4.6, 0)], '#fffdf2', f'stroke="{INK}" stroke-width="1.5"')]
-g += [line(*at(i, -.6, 0), *at(i, 4.6, 0), '#c5d3dc', 1) for i in range(8)]+[line(*at(-1, i, 0), *at(7.5, i, 0), '#c5d3dc', 1) for i in range(5)]
-beads = [(4-c, 3-c, c) for c in (1, 2, 3)]
-sx, sy = at(4, 3, 0)
-ex, ey = at(4-4.6, 3-4.6, 4.6)
-g += [line(sx, sy, ex, ey, '#e0a92b', 4, 'stroke-dasharray="10 6"')]
-g += [line(*at(a, c, 0), *at(a, c, h), GREY, 3)+disc(*at(a, c, 0), 3.5, GREY)+line(*at(a, c, 0), sx, sy, '#8a94a0', 2, 'stroke-dasharray="3 5"') for a, c, h in beads]
-g += [disc(*at(a, c, h), 11, col, f'stroke="{INK}" stroke-width="2"') for (a, c, h), col in zip(beads, (RED, BLUE, GREEN), strict=True)]
-g += [cross(sx, sy, 8, 5), disc(ex, ey, 26, '#ffcf5a', f'stroke="{GOLD}" stroke-width="3"')]
-g += [text(at(a, c, h)[0]+22, at(a, c, h)[1]-8, h, 20) for a, c, h in beads]
-save('4-shadow.svg', 620, 430, g, 'A sheet of squared paper, a sun and one ray. Three beads on sticks with the heights 1, 2 and 3 sit on the ray, and the shadows of all three fall on the same cross')
+def tall(t, num):
+    s, u = Sheet(700, 400), 82
+    x0, y0 = 330, 192
 
-# ---- the play, standing still
-b = [board(20, 30, (1, 0, 2), 260, 80), lamp(330, 70, 3, 28), lamp(394, 70, 2, 28), f'<path d="M236 24 q-8 -8 0 -16 M248 24 q-8 -8 0 -16" fill="none" stroke="{RED}" stroke-width="3" stroke-linecap="round"/>']
-b += [text(63, 150, '?', 34, RED), text(150, 150, '?', 34, RED), arrow(237, 122, 237, 158, RED, 5, 14)]
-save('play-still.svg', 440, 176, b, 'A board with the handles 1, 0 and a hot 2, two lamps with 3 and 2, a downward arrow under the hot handle and question marks under the other two')
+    def at(v):
+        """first to the front and left, middle to the right, last up"""
+        return x0 - .5 * u * v[0] + u * v[1], y0 + .42 * u * v[0] - u * v[2]
+
+    far = [mul(T, v) for v in ((-1.1, -1.35), (2.4, -1.35), (2.4, 1.6), (-1.1, 1.6))]
+    s.poly([at(v) for v in far], BLUE, BLUE, 1.5, opacity=.22)
+    for v, words, dx, dy in (((2, 0, 0), t['axes'][0], -8, 18), ((0, 3.2, 0), t['axes'][1], 6, 24), ((0, 0, 2.05), t['axes'][2], 0, -8)):
+        s.arrow(x0, y0, *at(v), GREY, 1.5, head=8)
+        s.text(at(v)[0] + dx, at(v)[1] + dy, words, size=15)
+    for col, words, dx, dy in ((mul(T, (1, 0)), row(num, (1, 1, 0)), 34, 24), (mul(T, (0, 1)), row(num, (0, 1, 1)), 44, -8)):
+        s.arrow(x0, y0, *at(col), INK, 4)
+        s.text(at(col)[0] + dx, at(col)[1] + dy, words, bold=True, size=16)
+    want, below = (1, 0, 1), mul(T, (1, -1))
+    s.line(*at(want), *at(below), ORANGE, 2, '5 5')
+    s.dot(*at(below), INK, 4)
+    s.text(at(below)[0] + 10, at(below)[1] + 5, row(num, below), at='start', size=15)
+    s.dot(*at(want), ORANGE, 9)
+    s.text(at(want)[0] - 18, at(want)[1] - 4, f"{t['order']} {row(num, want)}", at='end', bold=True, size=16)
+    s.dot(x0, y0, INK, 5)
+    s.text(676, 40, t['plane'], at='end', size=16)
+    return s
+
+
+def cock(s, x, y, k=1.0):
+    s.path(f'M{x - 16 * k} {y}q{4 * k} {-16 * k} {16 * k} {-10 * k}q{8 * k} 0 {8 * k} {-12 * k}q{10 * k} {-4 * k} {10 * k} {6 * k}l{6 * k} {3 * k}l{-6 * k} {3 * k}q{0} {14 * k} {-18 * k} {14 * k}q{-10 * k} 0 {-16 * k} {-4 * k}z', '#b3372f', INK, 1.5)
+
+
+def cameras(t, num):
+    s = Sheet(700, 360)
+    for k in range(2):
+        x = 30 + 340 * k
+        s.rect(x, 44, 300, 260, '#fbfaf6', INK, 2.5, 4)
+        s.text(x + 150, 28, t[('above', 'before')[k]], bold=True)
+        s.text(x + 150, 346, t['loses'][k], size=16)
+    s.rect(32, 46, 296, 256, '#dfe8d2', r=2)
+    cock(s, 176, 190, 1.7)
+    s.add(kit.cat(176, 170, 1.2))
+    s.rect(372, 262, 296, 40, '#dfe8d2', r=2)
+    s.line(520, 270, 520, 98, INK, 5)
+    cock(s, 516, 96, 1.5)
+    s.add(kit.cat(520, 284, 1.2))
+    for k, (up, right) in enumerate(((t['north'], t['east']), (t['up'], t['east']))):
+        x = 48 + 340 * k
+        s.arrow(x, 290, x + 54, 290, INK, 2)
+        s.arrow(x, 290, x, 236, INK, 2)
+        s.text(x + 60, 295, right, at='start', size=14)
+        s.text(x - 6, 228, up, at='start', size=14)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [shed, orders, confused, shifted, tall, cameras, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
