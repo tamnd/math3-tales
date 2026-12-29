@@ -1,262 +1,193 @@
 ---
-title: The Shorter Way
+title: The Machine That Put Out Its Tongue
+form: 2
 ---
 
-::: riddle
-| I had nine to say, and he had eight wheels,
-| so the last of my nine went astray.
-| He was solid brass from his head to his heels,
-| and he told you nothing all day.
+The machine had put out its tongue at Henry before, but never because of a tree. It is made of brass and has a crank, a dial and four small windows. In the windows stand the first four figures of a number, and the dial says how many places the number has. Whatever comes after the fourth figure is rounded away. And when a sum cannot be done at all, the machine pushes out a strip of blank paper and waits.
+
+This time Henry had only asked for the slope of a line. The tree was the same as before, with the heights $2,3,5,5,8$. But he had copied the five Sundays from the big book of the observatory, where the weeks are counted from the first night, and there they are the weeks $1560$ to $1564$. The slope is $1.4$, as we know. Oliver turned the crank a second time, slowly and with a clear voice, as one speaks to a deaf uncle. The tongue came out again, a little further.
+
+![Figure 1. The machine is asked to divide 100 by 0, and answers with its tongue.](figs/01-en.svg)
+
+What had it swallowed?
+
+## Two loaves and a crumb
+
+With the weeks of the big book the normal equations look like this:
+
+$$\begin{aligned}5a+7{,}810\,b&=23\\7{,}810\,a+12{,}199{,}230\,b&=35{,}940\end{aligned}$$
+
+To get rid of $a$, take five times the second equation and subtract $7{,}810$ times the first. This is what the machine did. Here is its work, beside the same work on patient paper.
+
+| | On paper | In four windows |
+|---|---:|---:|
+| $5\cdot35{,}940$ | 179,700 | 179,700 |
+| $7{,}810\cdot23$ | 179,630 | 179,600 |
+| Difference: the right side | **70** | **100** |
+| $5\cdot12{,}199{,}230$ | 60,996,150 | 61,000,000 |
+| $7{,}810\cdot7{,}810$ | 60,996,100 | 61,000,000 |
+| Difference: the number beside $b$ | **50** | **0** |
+
+On paper $50b=70$, so $b=1.4$. The machine read $0\cdot b=100$, and there is no such $b$. Nothing in it was broken.
+
+Professor Abel compared it with a baker who wishes to know the weight of one crumb. He weighs the loaf with the crumb, he weighs the loaf without it, and he subtracts. On a scale for loaves the two weights are the same. The crumb here is $50$, the loaves are $61$ million each, and the crumb lies behind the last window.
+
+![Figure 2. The two products differ for the first time in the seventh figure. The machine sees four.](figs/02-en.svg)
+
+Oliver wanted a machine with eight windows. For this tree it would do. But in an observatory a hundred times as old, the two products would have twelve figures each, and they would still differ by $50$. It is better to ask where the loaves come from.
+
+They come from the columns. One column is $(1,1,1,1,1)$, the other is $(1560,\dots,1564)$, and the second is almost $1562$ times the first. As arrows they point in nearly the same direction. The angle between them is a twentieth of a degree, and the hands of a clock are that far apart about half a second after noon. In the columns themselves the difference can still be seen, for $1560$ and $1562$ differ in the fourth figure. But $A^{\mathsf T}A$ multiplies columns by columns, and after that the difference stands in the seventh. The products need almost twice as many figures as the columns.
+
+![Figure 3. On the left the two columns, nearly parallel (the angle is drawn much too large). On the right the same Sundays counted from the middle week.](figs/03-en.svg)
+
+## Counting from the middle
+
+Alice crossed out the big weeks and counted from the middle Sunday instead. Two weeks before it became $-2$, and two weeks after it $2$. The tree does not mind from where we count. The equations do.
+
+| Weeks counted from | They are called | Normal equations |
+|---|---|---|
+| the first night | $1560,\dots,1564$ | $5a+7{,}810b=23$ and $7{,}810a+12{,}199{,}230b=35{,}940$ |
+| the first Sunday | $0,1,2,3,4$ | $5a+10b=23$ and $10a+30b=60$ |
+| the middle Sunday | $-2,-1,0,1,2$ | $5a=23$ and $10b=14$ |
+
+In the last row the two unknowns have let go of each other. $a=4.6$ is the height in the middle week, $b=1.4$ is the slope, and no large number was subtracted from another. The reason is a dot product. In $A^{\mathsf T}A$ the numbers off the diagonal are the dot products of one column with another, and columns at a right angle have the dot product $0$. **If the columns stand at right angles, each unknown is found alone.**
+
+But not every table has a middle that helps. With a third column, for a bent curve, no way of counting makes all the right angles at once. We need a method that makes them out of any independent columns.
+
+## Take away the shadow
+
+Gram and Schmidt have such a method, and it is short. Take the columns one after the other. From each one take away its shadow on those that are already done. What is left stands at a right angle to them. Then divide it by its length, so that it has the length $1$.
+
+| Column | Its shadow on the earlier ones | What is left | Length | Arrow of length 1 |
+|---|---|---|---:|---|
+| ones | none, it is the first | $(1,1,1,1,1)$ | $\sqrt5=2.236$ | $\mathbf q_1$ |
+| weeks | $7{,}810/5=1562$ times the ones | $(-2,-1,0,1,2)$ | $\sqrt{10}=3.162$ | $\mathbf q_2$ |
+
+The second row has found the middle week, and nobody had told it to look for one.
+
+![Figure 4. Taking away the shadow. What is left stands at a right angle to the column of ones.](figs/04-en.svg)
+
+Alice was uneasy. Henry had measured a tree in the weeks $1560$ to $1564$, and now the weeks were gone. Had they changed the problem? They had not, because everything that was taken away is written down in a second, small matrix. It says how to mix the old columns from the new arrows: the ones are $\sqrt5$ times $\mathbf q_1$, and the weeks are $1562\sqrt5$ times $\mathbf q_1$ and $\sqrt{10}$ times $\mathbf q_2$.
+
+$$\begin{bmatrix}1&1560\\1&1561\\1&1562\\1&1563\\1&1564\end{bmatrix}=\begin{bmatrix}\mathbf q_1&\mathbf q_2\end{bmatrix}\begin{bmatrix}\sqrt5&1562\sqrt5\\0&\sqrt{10}\end{bmatrix}$$
+
+This is the **QR factorization** $A=QR$. $Q$ holds the arrows, at right angles and of length $1$. $R$ is the bookkeeper. It has a $0$ in the lower corner, because the first column was finished before $\mathbf q_2$ was there.
+
+![Figure 5. A = QR for the five Sundays, with four figures. Q holds the right angles, R what was taken away.](figs/05-en.svg)
+
+## From the bottom step
+
+::: {.verse}
+**The Machine Explains Itself**
+
+| Four little windows are my eyes,
+| Four figures I can see.
+| Two numbers of enormous size
+| Look both the same to me.
+|
+| You want the crumb between the two.
+| I look for it in vain.
+| I put my tongue out, that is true,
+| So do not ask again.
+|
+| Bring me the crumbs upon a plate,
+| I'll count them, every one.
+| But take away the loaf's great weight
+| Before I have begun.
 :::
 
-::: sofar
-**The story so far.** The places of the light lie near the line $2+1.5t$, where $t$ counts the nights from the first Monday. A lath on five elastic cords found it on Tuesday. On Wednesday Oliver believed a curve instead, because it touched all five marks of a young willow, and Yarrow dug the willow up for nothing. Now it lives in a pot that Frederick the potter has lent, and Henry's dome still does not know where to turn.
+Now the best line can be found without $A^{\mathsf T}A$. The fit is a mixture of $\mathbf q_1$ and $\mathbf q_2$. How much of each does it need? The residual stands at a right angle to both, so the heights $\mathbf y$ and the fit have the same dot product with $\mathbf q_1$, and the same with $\mathbf q_2$. And since the arrows have length $1$ and do not disturb each other, these two dot products are the amounts:
+
+$$\mathbf q_1\cdot\mathbf y=\frac{23}{\sqrt5}=10.29,\qquad \mathbf q_2\cdot\mathbf y=\frac{14}{\sqrt{10}}=4.427$$
+
+On the other side, $R$ knows how much of each arrow there is in an answer $(a,b)$. The two must agree, $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf y$, and with numbers this is
+
+$$\begin{aligned}2.236\,a+3493\,b&=10.29\\3.162\,b&=4.427\end{aligned}$$
+
+It is a staircase, and one begins at the bottom. The last equation has only one unknown, so $b=4.427/3.162=1.400$. With this $b$ we go one step up: $a=(10.29-3493\cdot1.4)/2.236=-2182$. Every number fits into the windows. Henry turned the crank, the machine hummed, and the tongue stayed where it was.
+
+![Figure 6. The staircase is solved from the bottom. Each step has only one new unknown.](figs/06-en.svg)
+
+The $-2182$ made Oliver look at the grass with respect. It is the height that the line gives for week $0$, the first night of the observatory: the tree stood almost $22$ metres under the ground. Nobody should ask a line about a night so far away, but as a number it is right. For the next forecast Alice took the line from the middle week, $4.6$ and $1.4$, because a number like $-2182$ has no window left for millimetres.
+
+## A ribbon in three pieces
+
+Oliver hoped that the finer method had also made a finer line, with a smaller sum of squares. It had not. Measured without rounding, both roads lead to the same foot of the same perpendicular. One can see it on a ribbon as long as the squared length of the heights, $4+9+25+25+64=127$. The heights are made of three arrows at right angles, so Pythagoras cuts the ribbon into three pieces:
+
+$$127=10.29^2+4.427^2+1.6=105.8+19.6+1.6$$
+
+![Figure 7. The squared length of the heights in three pieces. An answer can only reach the first two.](figs/07-en.svg)
+
+The first piece belongs to the mean height, the second to the growth, and the last to wet grass and tired leaves. By a choice of $a$ and $b$ we can only reach the first two. The $1.6$ stands at a right angle to everything that a line can say, and so no method makes it shorter.
+
+Sometimes the method fails too. Oliver's five measurements in one afternoon had the weeks $(2,2,2,2,2)$. Take away the shadow, and nothing is left. The length is $0$, it lands on the diagonal of $R$, and nobody can divide by it. In this case the tongue is the right answer, since those measurements know nothing about a slope.
+
+| | Through $A^{\mathsf T}A$ | Through $A=QR$ |
+|---|---|---|
+| Work for a long table | less, about half | more, about double |
+| Figures that are needed | up to twice as many | as many as the columns need |
+| In exact numbers | the same line | the same line |
+| Good when | the columns are far from parallel | always, if they are independent |
+
+When a statistics program lays a line through ten thousand patients, it usually goes the way of $QR$. It does not use shadows, however. If one takes shadows away again and again on a machine that rounds, the right angles themselves become a little crooked. So the programs turn the columns with mirrors, and a mirror does not bend a right angle. The letters $Q$ and $R$ mean the same as here.
+
+## The road so far
+
+![Figure 8. From nearly parallel columns to a safe answer.](figs/08-en.svg)
+
+::: {.verse}
+**Down the Stairs**
+
+| Take from each arrow, one by one,
+| The shade on those already done.
+| What still is left stands square and new,
+| And R notes down what you withdrew.
+| Then climb the stairs from down below:
+| The last unknown is first to go.
+| And what no column can explain
+| Will, by whichever road, remain.
 :::
 
-"You'll have to tell it yourself," Yarrow had said.
-
-So on Thursday morning Oliver sat on the lowest stair of the observatory, next to a willow in a pot, and told it that he was sorry. He had now done so four times. The willow had dropped eleven leaves since yesterday.
-
-"They're slow to answer," said Yarrow, and she gave it some water. It was one of the longest talks that anybody had ever had with her.
-
-"Oliver!" called Alice from the top. "Henry needs a rule, and you like rules."
-
-"I liked that curve too," said Oliver. "I'm not touching any numbers today. Let something do it that can't get ideas."
-
-"Edmund has brought one," Alice called back.
-
-## Eight wheels
-
-It stood on the table under the dome, and it was made of brass from top to bottom. It had a crank on the right and eight little windows in front, and behind each window there was a wheel with the figures from 0 to 9.
-
-"The Edmund & Sons Adding Machine," said Edmund. "It adds, it takes away, it multiplies and it divides. It hasn't got an opinion on anything."
-
-"And if a number has nine figures?" asked the professor.
-
-"Then it drops the last one and puts up a flag." Edmund flicked a small red flag with his finger. "It's a polite machine."
-
-Henry explained what he needed. The dome turns by clockwork, and the clockwork has two dials, *Start* and *Step*. Set them both, and each night the dome takes *Start*, adds *Step* once for each night on its clock, and turns itself to that place.
-
-"That's our line," said Alice. "Start two, step one and a half."
-
-"For *your* clock," said Henry. "Yours began last Monday. The clock of the dome began on the first night of the dome. I can't turn it back, or it loses the stars." He opened the great register. It had thirty years in it, a line for each night, and it was as heavy as a sheep. "Last Monday was night 10,957."
-
-He read out the five nights, and he read them with love, because both threads were there.
-
-"Ten thousand nine hundred and fifty-seven. One and a half on the first thread, one point five one on the second. Then four and a half, and four point five one. Five, and five point nought one. Like twins! Five and a half, and..."
-
-Frederick the potter had come to look after his pot. He raised his head. He took a folded sheet out of his pocket and looked at it, and then he looked at the register for a while. Then he wrote something down, very small, and put the sheet away again.
-
-Nobody asked him. It would have taken until evening.
-
-## Nothing times something
-
-"It's only what we did on Tuesday," said Alice. "Two sums. The errors must add up to nought, and the errors times the nights must add up to nought." This time the nights were large, so the sums were too:
-
-$$\begin{aligned}5\,a+54{,}795\,b&=25\\54{,}795\,a+600{,}498{,}415\,b&=273{,}990\end{aligned}$$
-
-$a$ was for *Start* and $b$ was for *Step*. She did not work out the large number herself. She let the machine square the five nights and add them up. Then she told it to get rid of $a$.
-
-The wheels spun and clicked and stood still, one after the other. There were flags up all over the lid.
-
-"Six hundred million, four hundred and ninety-eight thousand, four hundred," she read. "Now it takes the other one away. And the other one is..." She bent closer. "Six hundred million, four hundred and ninety-eight thousand, four hundred."
-
-The eight windows showed eight noughts.
-
-"So nought times $b$ is fifteen," said Alice.
-
-![Figure 1. Edmund's machine has eight wheels, and the number has nine figures. The last one has dropped out, and a flag has gone up for it.](figs/1-machine.svg)
-
-She cranked it all again, and nought times $b$ was still fifteen.
-
-"Then there isn't a step," she said. "It says so."
-
-"There *is* one. The light walks!" said Oliver. He had come up after all, only as far as the door. "You had it on Tuesday."
-
-"On Tuesday we had a bit of wood. This is *brass*. It can't make a mistake. It's got nothing to make one with."
-
-Oliver did not want to touch any numbers. But he could not stand there and let nought times something be fifteen. He took a pencil and squared one single night by hand, and he got 120,055,849. Then he asked the machine, and it showed 12005584 and one flag.
-
-"It's lost a nine," he said.
-
-"Nine in a hundred and twenty *million*," said Edmund. "You'd never miss it."
-
-"And what should have been left at the end?" asked Alice. They worked it out on paper, with all the figures, and it filled a sheet on both sides.
-
-$$600{,}498{,}415-600{,}498{,}405=10$$
-
-"Ten," said Alice. It was very quiet under the dome. "We wanted a ten, and all the time it was throwing nines away."
-
-"I can order one with ten wheels," said Edmund. "For the spring."
-
-But the dome needs a day to be set, and it was Thursday noon. What would you do, with a machine that keeps only eight figures?
-
-## The finger on the page
-
-"Read me the nights again," said Alice. "Slowly. I'll do it all by hand."
-
-So Oliver held the register for her, since it needed somebody strong. There was a second column in it, a narrow one at the edge, with a small pencil dot in each line. The dots went up the page, and up the page before it, and back through all the thirty years.
-
-"That one isn't in the sky," said Henry, a little ashamed. "It's a small light, low down, over the water. It's there every night. I write down lights, you see. I couldn't very well leave it out."
-
-Alice and Oliver looked at each other. But the dome was waiting.
-
-Oliver put his finger on the line in the middle, so as not to lose the place. "Two before," he read. "One and a half. One before, four and a half. This one, five. One after, five and a half. Two after, eight and a half."
-
-"I need the *numbers* of the nights."
-
-"Those are the numbers. I'm standing here." He wiggled the finger. "The clock can count from where it likes. I don't have to walk back thirty years each time to say 'tomorrow'."
-
-Nobody said anything, and so he looked up. "What?"
-
-Alice was already writing.
-
-| Night, from the finger | −2 | −1 | 0 | 1 | 2 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| The light | 1.5 | 4.5 | 5 | 5.5 | 8.5 |
-
-"The nights add up to nought," she said. "So the first sum only says that five times the middle is twenty-five. It's five! And the squares are four, one, nought, one and four." That made ten. It was the same ten, and it had never been near a million. "And the nights times the light..."
-
-"Minus three, minus four and a half, nothing, five and a half, seventeen. *Fifteen.*" Oliver did not even need the pencil. "Ten times $b$ is fifteen. One and a half!"
-
-"And Saturday?"
-
-He counted down the empty lines. "Ten after. Five and fifteen. Twenty."
-
-It was the twenty of Tuesday. Edmund was still looking for his oil can.
-
-![Figure 2. The register lies open at the middle night. Counted from the finger, the five nights are small numbers.](figs/2-register.svg)
-
-## The arrow that leaned
-
-"I've seen this before," said Alice slowly. "Not here. In the smithy."
-
-The rule has two unknown numbers, and so the table has two columns. In the first there is a one for each night. In the second there is the number of the night. "Draw them as arrows. $(1,1,1,1,1)$, and then $(10957,10958,10959,10960,10961)$. They point almost the *same way*. They're like the three iron arms, when they came down from the loft."
-
-"And what did you do with the arms?" asked the professor.
-
-"Each one had to lose its shadow on those that were ready. The shadow of the nights on the ones..." She stopped. The shadow was 10,959 of the ones. Take it away from each night, and what was left was $(-2,-1,0,1,2)$.
-
-"That's my finger," said Oliver.
-
-"Your finger made it *square*!"
-
-![Figure 3. On the left the column of the nights leans so close on the column of the ones that you cannot see a gap. It loses its shadow, and on the right the two stand square.](figs/3-square.svg)
-
-"As long as they lean," said the professor, "each of the two questions talks into the other. You can't hear the step without the start, and the start is a very large number. When they are square, each one answers alone."
-
-"But the dome counts from the beginning," said Henry. "It doesn't know about your finger."
-
-"Then we walk back once," said Oliver, "at the end, when it's all done. One multiplication." He seemed to have forgotten that he was not touching any numbers. "One and a half times 10,959 is 16,438 and a half. Take that from five."
-
-$$a=5-1.5\cdot10{,}959=-16{,}433.5$$
-
-Henry looked at that for a while. "Sixteen thousand fingers before the beginning," he said. "That's ninety-one times round the whole sky."
-
-"It's only where it would have had to start," said Oliver, "if it had walked like this for thirty years."
-
-Henry turned the two dials. High up in the dark something woke. The dome shook off some dust, thought about it, and began to creep round, no faster than the shadow of a tree.
-
-Edmund folded the flags down with one finger, very gently, as if the machine were asleep. "It's right with *all* smaller numbers," he said.
-
-Now you can move the finger yourself, all the way back to the first night of the dome.
-
-::: {.play #counting-place}
-![](figs/play-still.svg)
-
-**Where do you count from?** Move the finger through the thirty years and read what the machine finds. Sometimes there is no answer. Sometimes there is one, and it is wrong, and the machine does not blush. On paper: give the nights the numbers 1, 2, 3, 4, 5 and do the two sums. Then do them from the middle.
-:::
+Henry oiled the crank as an apology. Alice was still thinking about the middle Sunday, where the right angle had come without any work. Were there other columns that stand at right angles by themselves, not two of them but as many as one likes? Professor Abel said that there were, and that she had heard them that very morning, when Oliver sang in the bath.
 
 ## The mathematical secret
 
-The table $A$ has the columns $(1,1,1,1,1)$ and $(10957,\dots,10961)$, and $\mathbf b$ holds the five places. The **normal equations** of Tuesday ask for $A^{\mathsf T}A$, so they square the entries, and small differences get lost beside large squares.
+> **QR factorization.** Let the columns of the $m\times n$ matrix $A$ be independent. Then $A=QR$, where the columns of $Q$ have length $1$ and stand at right angles, so $Q^{\mathsf T}Q=I$, and $R$ is an $n\times n$ upper triangular matrix with positive numbers on its diagonal.
+>
+> **Least squares by QR.** The only least squares solution of $A\mathbf x=\mathbf b$ is the solution of
+> $$R\,\hat{\mathbf x}=Q^{\mathsf T}\mathbf b,$$
+> and it is found from the last equation upwards.
+>
+> **The squared lengths.** The fit is $A\hat{\mathbf x}=QQ^{\mathsf T}\mathbf b$, and $\lVert\mathbf b\rVert^2=\lVert Q^{\mathsf T}\mathbf b\rVert^2+\lVert\mathbf b-A\hat{\mathbf x}\rVert^2$.
 
-The shorter way leaves $A^{\mathsf T}A$ out. First straighten the columns as in the smithy. This gives $A=QR$. The columns of $Q$ have length one and stand square to each other, and $R$ is a triangle that remembers the lengths and the shadows. Then the least squares solution solves
+"Upper triangular" means that only zeros stand below the diagonal. That is the staircase. $Q^{\mathsf T}Q=I$ says that each arrow has the dot product $1$ with itself and $0$ with the others. Do not turn it round: for a long table $QQ^{\mathsf T}$ is not $I$, but the projection that takes $\mathbf b$ to its fit.
 
-$$R\,\hat{\mathbf x}=Q^{\mathsf T}\mathbf b$$
+The first formula follows from the normal equations. Put in $A=QR$, and $R^{\mathsf T}Q^{\mathsf T}QR\hat{\mathbf x}=R^{\mathsf T}Q^{\mathsf T}\mathbf b$. The middle is $I$, and $R^{\mathsf T}$ has an inverse, so it can be taken off on both sides.
 
-For the five nights that is
+## Alice's notebook
 
-$$\begin{bmatrix}\sqrt5&10{,}959\sqrt5\\0&\sqrt{10}\end{bmatrix}\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}5\sqrt5\\15/\sqrt{10}\end{bmatrix}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Lost figures | A crumb weighed together with its loaf | Know why $A^{\mathsf T}A$ can fail on a machine |
+| Nearly parallel columns | Clock hands just after noon | See the danger before the sum |
+| Columns at right angles | Weeks counted from the middle Sunday | Find each unknown alone |
+| Gram and Schmidt | Take away the shadow, divide by the length | Make right angles out of independent columns |
+| $A=QR$ | The arrows and their bookkeeper | Replace the columns and lose nothing |
+| $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf b$ | A staircase climbed from the bottom | Solve without $A^{\mathsf T}A$ |
+| Three pieces | A ribbon of $127$, cut at right angles | See which part no answer can reach |
 
-Read it from below. The last row has only one unknown, and it gives $b=\tfrac{15}{10}$. The first row then gives $a=5-10{,}959\,b$. This is Oliver's way: first the step, then the walk back.
+## Think about it
 
-Why is it allowed? An arrow $\mathbf b$ has one part inside the flat world of the columns and one part square to it. No choice of $\mathbf x$ changes the second part. So you need only hit the first part, and $Q^{\mathsf T}\mathbf b$ is its address. The columns must be independent, or the triangle has a nought on its diagonal.
+1. $A$ has the columns $(1,2,2)$ and $(3,3,0)$. Find $Q$ and $R$ by taking away the shadow.
+2. Use them to find the best answer for $\mathbf b=(6,3,3)$. How long is the squared residual? Find it from the ribbon first and from the residual afterwards.
+3. Henry's cousin counts the weeks from the founding of Rome. Which numbers in $R$ change, and which stay?
 
-With exact numbers both ways give the same answer. With numbers that are cut off they do not. A computer has the same trouble as Edmund's machine, only later, because it keeps about sixteen figures. For large tables it straightens the columns with the mirrors of Mr Householder, and so the mirrors have found steady work.
-
-::: verse
-| The number has nine, and the wheels are but eight,
-| so the last of its figures must go.
-| It held the whole answer. We cranked until late,
-| and a nought was the best we could show.
-|
-| So stand in the middle and count from your feet,
-| two back and two forward, no more.
-| The numbers stay small, and the two columns meet
-| as square as the wall and the floor.
+::: {.answers}
+**Answers.** 1. The first column has the length $3$, so $\mathbf q_1=(1,2,2)/3$. Its dot product with the second column is $3$, and the shadow is $3\mathbf q_1=(1,2,2)$. There remains $(2,1,-2)$, again of length $3$, so $\mathbf q_2=(2,1,-2)/3$, and $R$ has the rows $(3,3)$ and $(0,3)$. 2. $\mathbf q_1\cdot\mathbf b=6$ and $\mathbf q_2\cdot\mathbf b=3$. From the bottom: $3x_2=3$, so $x_2=1$, and $3x_1+3=6$, so $x_1=1$. The ribbon has the length $36+9+9=54$, and $54-36-9=9$ is left. The fit is $(4,5,2)$, the residual is $(2,-2,1)$, and $4+4+1=9$. 3. Only the number in the upper right corner changes, the mean week times $\sqrt5$. The weeks from the mean stay the same, and so do both numbers on the diagonal.
 :::
 
-## Try it at home: the weight of an apple
+## History notes
 
-Stand on the bathroom scales and read the number. Take an apple in your hand and read it again. The difference is the weight of the apple. Do it five times. You will probably get nothing, or something silly.
+**Two letters.** Why $Q$ and $R$? Cleve Moler, a mathematician of computing, explains that $Q$ stands in for the letter O of "orthogonal", and that $R$ comes from "right", another way to say "upper": the numbers of $R$ lie to the right of the diagonal. The way with mirrors goes back to Alston Householder, who worked at the Oak Ridge National Laboratory and published it in 1958 in the journal of the ACM. Moler gives a reason for the love of right angles that Henry's machine would sign with its tongue: sums with orthogonal matrices do not magnify errors, neither those that came with the data nor those that rounding brings in.
 
-Now put the apple alone on the kitchen scales. The bathroom scales were not wrong. You had hidden something small behind something large.
-
-## Puzzles
-
-1. Three nights have the numbers 1, 0 and −1, and the light stood at 4, 2 and 1. Are the two columns already square? Find the start and the step.
-2. Four nights have the numbers 0, 1, 2 and 3, and the light stood at 1, 2, 2 and 4. Where do you put your finger, if there is no middle night?
-3. Henry has clouds on some nights and keeps only the nights 100, 101 and 105, with the places 3, 4 and 8. Oliver puts his finger on the middle one, 101. Do the columns become square? Where should the finger be?
-
-::: answers
-**1.** Yes, because $1+0-1=0$. The start is the mean, $\tfrac73$. The step is $(4-1)/2=\tfrac32$. **2.** Between the second and the third, at 1.5. The nights are then −1.5, −0.5, 0.5 and 1.5, their squares add up to 5, and the products add up to 4.5. So the step is 0.9 and the middle is 2.25. **3.** No, because $-1+0+4$ is not nought. The finger belongs on the *mean* of the nights, which is 102. Then the nights are −2, −1 and 3, and the step is $14/14=1$.
-:::
-
-## Where the story is not quite true
-
-A real adding machine does not put up a flag for each lost figure. The rule with −16,433.5 is right for a few days, and nobody should believe what it says about the sky of thirty years ago. And you do not always need the shorter way. If the columns stand almost square to each other, the two sums of Tuesday do the job, with about half the work for a long table.
-
-## On the landing
-
-The stairs were cool in the evening. The willow stood on the lowest one, and it had not dropped a leaf since noon.
-
-"I didn't touch a curve," said Oliver to the willow. "I only said where I was standing."
-
-Upstairs Henry was trying out the dome. He had told it to go to a star that he had known for thirty years, one that never does anything unexpected. They heard the clockwork stop. Then for a long time they heard nothing.
-
-"Seven tenths of a finger," said Henry's voice. "It's off by *seven tenths*."
-
-He came to the head of the stairs, and he was pale.
-
-"The dome is right," he said. "It's the wheel. The great wheel under the telescope isn't round."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The day number that did not fit**
-
-Astronomers number the days from a day far in the past. On 1 January 1957 the number was 2,435,839. In that year the Smithsonian Astrophysical Observatory began to track satellites with a computer of little memory. The day had to fit into one half of a computer word, and the number was too big for that. So the observatory took 2,400,000.5 away from each number. The rest fitted, with room for seven hundred years. The new day number is called the Modified Julian Day, and its day nought is 17 November 1858.
-
-*Source: Digital Equipment Corporation, explanation of the base date of the VMS system, copy in the newsgroup comp.os.vms.*
-:::
-
-::: card
-**Somebody was wrong · A little less, each time**
-
-In 1982 the stock exchange in Vancouver started a new index, a number that tells how the prices of all shares together go up and down. It began at 1000.000, and after each sale a computer worked it out again. Twenty-two months later it had fallen to 520. The prices were not the reason. Each new value had been cut off after the last decimal place and never rounded, so each time a tiny piece was lost, and always in the same direction. When it was worked out again with rounding, the index stood at 1098.892.
-
-*Source: Kees Vuik, "Some disasters caused by numerical errors", Delft University of Technology, after The Wall Street Journal and The Toronto Star, November 1983.*
-:::
-
-::: links
-**Next tale:** 11.5, *The Wheel That Was Almost Round*. Six spokes, six errors, and Alice listens to them.
-
-**Look back:** 10.5, *Straightening the Slanted Roads*, where three iron arms lost their shadows, and 10.7, *The Mirror of Mr Householder*.
-
-**A postcard from the station C1** (The Workshop of Small Errors): *"Dear Alice, we sweep the floor each evening and find all the figures that were cut off during the day. Some of them were important. Edmund & Sons, Sweepings Branch."*
-
-**In the Math3 Handbook:** A1, section 11.4, theorem `thm:least-squares-qr`, algorithm `alg:lsq-qr`.
-:::
+*Source: Cleve Moler, "Householder Reflections and the QR Decomposition", Cleve's Corner, 3 October 2016.*

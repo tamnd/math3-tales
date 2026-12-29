@@ -1,62 +1,192 @@
-"""The pictures of A1 11.4: the machine with eight wheels, the finger in the register, the arrow that leaned."""
-import runpy
-from pathlib import Path
+"""The eight pictures of A1 11.4: the tongue, the hidden figure, two nearly parallel columns, the shadow, A = QR, the stairs and the ribbon."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import PARTS, Q1, Q2, SW, SWW, WEEKS
 
-from kit import *
+BRASS, DARK = '#d8b24c', '#8a6a1f'
+TEXT = {
+    'en': dict(
+        ask='100 : 0 = ?', products=('5 · 12,199,230', '7,810 · 7,810'), windows='four windows', dial='how many places', tongue='the tongue', sees='The machine sees this.', rounded='This is rounded away.', seventh='the first difference: figure 7',
+        ones='ones', weeks='weeks 1560 to 1564', middle='weeks −2 to 2', angle='in truth 0.05°', right='right angle', before='First night', after='Middle Sunday',
+        shadow='the shadow: 1562 times the ones', rest='what is left:', of='columns', q='right angles, length 1', r='what was taken away',
+        first='1. Begin here: one unknown', second='2. One step up: b is known', length='squared length of the heights: 127', parts=['mean height', 'growth', 'residual'], never='no answer reaches this',
+        road=[('Columns', 'nearly parallel'), ('Take the shadow away', 'a right angle is left'), ('Length 1', 'these arrows are Q'),
+              ('R', 'remembers what was taken'), ('Rx = Qᵀb', 'two dot products'), ('From the bottom up', 'one unknown at a time')],
+        titles=['Oliver at a brass machine with four windows. A card asks for 100 divided by 0, and a strip of paper hangs out of the slot',
+                'The numbers 60,996,150 and 60,996,100 figure by figure. The first four figures are in the windows, the first difference is in the seventh',
+                'Two arrows in nearly the same direction, ones and weeks, beside two arrows at a right angle, ones and weeks counted from the middle',
+                'The column of weeks as a slanted arrow, its shadow on the column of ones, and the upright rest from -2 to 2',
+                'The matrix with ones and weeks equals Q with entries 0.4472 and -0.6325 to 0.6325, times R with 2.236, 3493, 0 and 3.162',
+                'Two stairs. The lower one gives b = 1.4, the upper one gives a = -2182',
+                'A bar of the length 127 in three pieces: 105.8 for the mean height, 19.6 for the growth and 1.6 for the residual',
+                'Six steps from nearly parallel columns to an answer']),
+    'vi': dict(
+        ask='100 : 0 = ?', products=('5 · 12.199.230', '7.810 · 7.810'), windows='bốn ô cửa', dial='số hàng', tongue='cái lưỡi', sees='Máy nhìn thấy phần này.', rounded='Phần này bị làm tròn.', seventh='khác nhau từ chữ số thứ 7',
+        ones='số một', weeks='tuần 1560 đến 1564', middle='tuần −2 đến 2', angle='thật ra là 0,05°', right='góc vuông', before='Đếm từ đêm đầu tiên', after='Đếm từ chủ nhật ở giữa',
+        shadow='cái bóng: 1562 lần cột số một', rest='phần còn lại:', of='các cột', q='góc vuông, độ dài 1', r='những gì đã bớt',
+        first='1. Bắt đầu ở đây: một ẩn', second='2. Lên một bậc: đã biết b', length='bình phương độ dài của các chiều cao: 127', parts=['chiều cao trung bình', 'lớn lên', 'phần dư'], never='không lời giải nào với tới',
+        road=[('Các cột', 'gần như song song'), ('Bớt cái bóng', 'còn lại góc vuông'), ('Độ dài 1', 'các mũi tên ấy là Q'),
+              ('R', 'ghi những gì đã bớt'), ('Rx = Qᵀb', 'hai tích vô hướng'), ('Từ dưới lên', 'mỗi lần một ẩn')],
+        titles=['Oliver bên chiếc máy đồng có bốn ô cửa. Tấm thẻ hỏi 100 chia cho 0, một dải giấy thò ra từ khe máy',
+                'Hai số 60.996.150 và 60.996.100, từng chữ số một. Bốn chữ số đầu nằm trong ô cửa, chỗ khác nhau đầu tiên là chữ số thứ bảy',
+                'Hai mũi tên gần cùng hướng, cột số một và cột tuần, bên cạnh hai mũi tên vuông góc khi đếm tuần từ giữa',
+                'Cột tuần là mũi tên xiên, cái bóng của nó trên cột số một, và phần còn lại đứng thẳng, từ -2 đến 2',
+                'Ma trận có cột số một và cột tuần bằng Q với các số 0,4472 và từ -0,6325 đến 0,6325, nhân với R có 2,236; 3493; 0 và 3,162',
+                'Hai bậc thang. Bậc dưới cho b = 1,4, bậc trên cho a = -2182',
+                'Một thanh dài 127 cắt làm ba khúc: 105,8 cho chiều cao trung bình, 19,6 cho sự lớn lên và 1,6 cho phần dư',
+                'Sáu bước từ hai cột gần song song tới một lời giải']),
+}
 
-S = runpy.run_path(str(Path(__file__).with_name('sums.py')))
-NIGHTS, LIGHT = S['NIGHTS'], [float(v) for v in S['LIGHT']]
+
+def machine(t, num):
+    s = Sheet(700, 380)
+    s.line(60, 350, 640, 350, GREY, 2)
+    s.rect(250, 100, 270, 215, BRASS, DARK, 3, r=16)
+    s.rect(270, 315, 40, 35, DARK, r=3)
+    s.rect(460, 315, 40, 35, DARK, r=3)
+    s.rect(312, 22, 146, 92, '#fffdf4', INK, 1.5, r=3)
+    s.text(385, 62, t['ask'], bold=True, size=20)
+    s.rect(302, 96, 166, 10, DARK, r=4)
+    for i, c in enumerate('0100'):
+        s.rect(276 + i * 42, 140, 36, 46, '#fffdf4', INK, 2, r=4)
+        s.text(294 + i * 42, 171, c, size=24, bold=True)
+    s.ring(482, 163, 23, 23, INK, 2, '')
+    s.line(482, 163, 494, 147, ORANGE, 3)
+    s.line(276, 205, 436, 205, INK, 1.2)
+    s.text(356, 224, t['windows'], size=15)
+    s.line(504, 156, 542, 138, GREY, 1.2)
+    s.text(546, 138, t['dial'], at='start', size=15)
+    # the mouth and the tongue of paper
+    s.rect(330, 240, 110, 12, INK, r=5)
+    s.path('M346 246C346 290 338 300 350 330C358 352 392 352 396 334C400 318 380 318 382 330L382 330C384 322 392 322 392 332C388 344 366 340 364 326C366 300 424 300 424 246Z', fill='#fffdf4', stroke=INK, width=1.6)
+    s.line(430, 285, 542, 265, GREY, 1.2)
+    s.text(546, 270, t['tongue'], at='start', size=15, bold=True)
+    # the crank and Oliver
+    s.line(250, 200, 214, 200, DARK, 7)
+    s.line(214, 200, 214, 238, DARK, 7)
+    s.line(214, 238, 190, 238, INK, 7)
+    s.add(kit.person('oliver', 130, 350, 1.55, 1, 8))
+    s.add(kit.cat(596, 350, 1.0, -1))
+    return s
 
 
-def windows(x, y, digits, w=44, h=56, dim=8):
-    """Eight little windows with a figure in each; figures from place dim on are red noughts."""
-    out = []
-    for i, d in enumerate(str(digits)):
-        out += [f'<rect x="{x+i*(w+5):.1f}" y="{y}" width="{w}" height="{h}" rx="4" fill="#fff" stroke="{INK}" stroke-width="2"/>',
-                line(x+i*(w+5), y+9, x+i*(w+5)+w, y+9, SOFT, 1), line(x+i*(w+5), y+h-9, x+i*(w+5)+w, y+h-9, SOFT, 1),
-                text(x+i*(w+5)+w/2, y+h*.68, d, h*.62, RED if i >= dim else INK)]
-    return out
+def windows(t, num):
+    s = Sheet(700, 285)
+    a, b = str(5 * SWW), str(SW * SW)
+    x = [205 + i * 54 + (i > 3) * 26 for i in range(8)]
+    s.rect(x[0] - 12, 36, 4 * 54 + 16, 150, BRASS, DARK, 2, r=12, opacity=.55)
+    for row, n in enumerate((a, b)):
+        for i, c in enumerate(n):
+            seen, hit = i < 4, i == 6
+            s.rect(x[i], 52 + row * 64, 46, 52, '#fffdf4' if seen else (ORANGE if hit else '#e9e9e9'), INK if seen or hit else None, 1.8, r=4, opacity=.35 if hit else 1)
+            s.text(x[i] + 23, 87 + row * 64, c, size=26, bold=seen or hit, colour=INK if seen or hit else '#666')
+    s.text(182, 84, t['products'][0], at='end', size=17)
+    s.text(182, 148, t['products'][1], at='end', size=17)
+    s.text(x[0] + 104, 212, t['sees'], size=15, bold=True)
+    s.text(x[4], 212, t['rounded'], at='start', size=15, colour='#555')
+    s.line(x[6] + 23, 170, x[6] + 23, 184, ORANGE, 2)
+    s.line(x[6] + 23, 220, x[6] + 23, 238, ORANGE, 2)
+    s.text(x[6] + 23, 260, t['seventh'], size=15, bold=True)
+    return s
 
 
-# ---- 1. nine figures, eight wheels
-b = [f'<rect x="24" y="330" width="712" height="16" rx="3" fill="{WOOD}"/>']
-b += [f'<path d="M150 330 L150 170 Q150 140 180 140 L560 140 Q590 140 590 170 L590 330 Z" fill="{GOLD}" stroke="{INK}" stroke-width="3"/>']
-b += ['<rect x="166" y="180" width="408" height="76" rx="8" fill="#a87a16"/>', *windows(174, 190, S['eight'](NIGHTS[0]**2)//10)]
-b += [f'<circle cx="{190+k*51.4:.1f}" cy="292" r="16" fill="#e6c367" stroke="{INK}" stroke-width="2"/><path d="M{190+k*51.4:.1f} 292 l{10*cos(k*1.3):.1f} {10*sin(k*1.3):.1f}" stroke="{INK}" stroke-width="3"/>' for k in range(8)]
-b += [line(590, 240, 640, 240, INK, 8), line(640, 240, 640, 186, INK, 8), f'<circle cx="640" cy="180" r="11" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>']  # the crank
-b += [line(500, 140, 500, 98, INK, 3), f'<path d="M500 98 L540 109 L500 121 Z" fill="{RED}"/>']                                                                   # the flag
-b += [*[text(196+49*k, 76, d, 44, RED if k == 8 else INK) for k, d in enumerate(str(NIGHTS[0]**2))], f'<rect x="570" y="36" width="36" height="52" rx="4" fill="none" stroke="{RED}" stroke-width="3"/>']
-b += [f'<g transform="translate(700 306) rotate(24)"><rect x="-17" y="-24" width="34" height="48" rx="4" fill="#fff" stroke="{RED}" stroke-width="3"/>{text(0, 15, 9, 38, RED)}</g>', f'<path d="M612 60 C680 60 706 130 702 268" fill="none" stroke="{RED}" stroke-width="2.5" stroke-dasharray="5 7"/>']
-b += [person('edmund', 82, 330, 1.25, 1, 20)]
-save('1-machine.svg', 760, 360, b, 'A brass machine with eight windows shows 12005584. Above it stands the number 120055849 with nine figures, and its last 9 has fallen on the table. A red flag is up. Edmund stands beside it')
+def columns(t, num):
+    s = Sheet(700, 300)
+    x, y = 50, 235
+    s.arrow(x, y, x + 280, y, BLUE, 4, head=13)
+    s.arrow(x, y, x + 276, y - 40, ORANGE, 4, head=13)
+    s.arc(x, y, 190, 0, 8.2, INK, 2)
+    s.text(x + 270, y + 26, t['ones'], at='end', size=16)
+    s.text(x + 200, y - 66, t['weeks'], size=16)
+    s.line(x + 189, y - 14, x + 120, y + 30, GREY, 1.2)
+    s.text(x + 118, y + 46, t['angle'], size=15, bold=True)
+    s.text(190, 40, t['before'], bold=True)
+    x = 430
+    s.arrow(x, y, x + 200, y, BLUE, 4, head=13)
+    s.arrow(x, y, x, y - 150, ORANGE, 4, head=13)
+    s.poly([(x, y - 18), (x + 18, y - 18), (x + 18, y)], stroke=INK, width=1.8, closed=False)
+    s.text(x + 26, y - 26, t['right'], at='start', size=15, bold=True)
+    s.text(x + 190, y + 26, t['ones'], at='end', size=16)
+    s.text(x + 14, y - 134, t['middle'], at='start', size=16)
+    s.text(520, 40, t['after'], bold=True)
+    s.line(366, 60, 366, 270, GREY, 1, '4 5')
+    return s
 
-# ---- 2. the register and the finger
-b = [f'<path d="M30 372 L30 44 Q200 20 380 48 Q560 20 730 44 L730 372 Q560 348 380 376 Q200 348 30 372 Z" fill="{WOOD}"/>', f'<path d="M44 360 L44 36 Q210 14 380 42 L380 366 Q210 338 44 360 Z" fill="#fff" stroke="{SOFT}"/>', f'<path d="M716 360 L716 36 Q550 14 380 42 L380 366 Q550 338 716 360 Z" fill="#fff" stroke="{SOFT}"/>']
-rows = [78+27*k for k in range(10)]
-b += [line(64, y, 362, y, '#e4ddca', 1.5)+line(398, y, 700, y, '#e4ddca', 1.5) for y in rows]
-b += [f'<circle cx="{x}" cy="{y-8}" r="4" fill="{GOLD}" stroke="{INK}" stroke-width="1"/>' for x in (342, 684) for y in rows]
-b += [line(324, 56, 324, 336, SOFT, 1.5), line(666, 56, 666, 336, SOFT, 1.5)]
-b += [f'<path d="M{78+30*k} {y-8} l{12+(k*7+j*5) % 9} 0" stroke="#b9b2a2" stroke-width="3" stroke-linecap="round"/>' for j, y in enumerate(rows) for k in range(7) if (k*3+j) % 5]
-for k, (n, v) in enumerate(zip(NIGHTS, LIGHT, strict=False)):
-    y = rows[2*k]+20
-    b += [text(460, y, n, 18, '#8d8a86', 'end'), text(500, y, f'{n-NIGHTS[2]:+d}'.replace('-', '−') if k != 2 else '0', 24, GREEN if k == 2 else BLUE), text(574, y, f'{v:g}', 22, INK, 'end')]
-y = rows[4]+11
-b += [f'<rect x="402" y="{y-15}" width="184" height="30" rx="8" fill="{GREEN}" opacity=".16"/>']
-b += [f'<g transform="translate(590 {y-2}) rotate(-24)"><path d="M4 0 C10 -9 22 -8 28 -2 L96 60 L70 92 L10 12 C5 8 2 4 4 0 Z" fill="#e8b98f" stroke="{INK}" stroke-width="1.6"/><path d="M8 0 C12 -5 18 -5 21 -1 L14 7 Z" fill="#fbe6d4" stroke="{INK}" stroke-width=".8"/><path d="M92 52 L160 118 L120 160 L62 86 Z" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="6" stroke-linejoin="round"/>{line(82, 76, 138, 140, "#fff", 4)}</g>']
-save('2-register.svg', 760, 390, b, 'An open register. Five nights, 10957 to 10961, are counted from the middle one as −2, −1, 0, 1 and 2, with the places 1.5, 4.5, 5, 5.5 and 8.5. A finger rests on the middle line. A narrow second column has a dot in every line')
 
-# ---- 3. two arrows that lean, two arrows that stand square
-b = [f'<rect x="24" y="18" width="346" height="330" rx="10" fill="#fff" stroke="{SOFT}"/>', f'<rect x="390" y="18" width="346" height="330" rx="10" fill="#fff" stroke="{SOFT}"/>']
-b += [arrow(64, 310, 330, 128, GOLD, 3, 12), arrow(64, 310, 178, 232, BLUE, 6, 16), text(190, 262, '1, 1, 1, 1, 1', 18, BLUE, 'start')]
-b += [text(196, 92, '10957, 10958, 10959,', 17, '#a87a16'), text(196, 114, '10960, 10961', 17, '#a87a16')]
-O = (470, 272); u = (114, -78); n = (-78/138*150, -114/138*150)
-b += [f'<path d="M{O[0]+.16*u[0]:.1f} {O[1]+.16*u[1]:.1f} l{.146*n[0]:.1f} {.146*n[1]:.1f} l{-.16*u[0]:.1f} {-.16*u[1]:.1f}" fill="none" stroke="{INK}" stroke-width="2"/>']
-b += [arrow(*O, O[0]+1.25*u[0], O[1]+1.25*u[1], BLUE, 6, 16), arrow(*O, O[0]+n[0]*.8, O[1]+n[1]*.8, GREEN, 6, 16), text(560, 262, '1, 1, 1, 1, 1', 18, BLUE, 'start'), text(408, 134, '−2, −1, 0, 1, 2', 18, GREEN, 'start')]
-b += [f'<circle cx="{O[0]}" cy="{O[1]}" r="5" fill="{INK}"/>', person('oliver', 696, 340, .95, -1, 36)]
-b += [f'<circle cx="64" cy="310" r="5" fill="{INK}"/>']
-save('3-square.svg', 760, 366, b, 'On the left the arrow of five ones and the long arrow of the night numbers lie on each other. On the right the arrow −2, −1, 0, 1, 2 stands square on the arrow of ones')
+def shadow(t, num):
+    s = Sheet(700, 310)
+    x, y, w, h = 70, 240, 430, 150
+    for k in range(1, 9):
+        s.line(x + w - k * w / 9 + 0, y - h + k * h / 9 + 8, x + w - k * w / 9, y - 8, GREY, 1, '2 5')
+    s.arrow(x, y, x + w, y, BLUE, 7, head=15)
+    s.arrow(x, y, x + w, y - h, INK, 3.5, head=13)
+    s.arrow(x + w, y, x + w, y - h, ORANGE, 4.5, head=13)
+    s.poly([(x + w - 18, y), (x + w - 18, y - 18), (x + w, y - 18)], stroke=INK, width=1.8, closed=False)
+    s.text(x + 160, y - 94, t['weeks'], at='end', size=16)
+    s.text(x + w / 2, y + 30, t['shadow'], size=16)
+    s.text(x + w + 18, y - h / 2 - 8, t['rest'], at='start', size=16)
+    s.text(x + w + 18, y - h / 2 + 14, t['middle'], at='start', size=16, bold=True)
+    return s
 
-# ---- the still picture of the play: the finger on the first night of the dome, and no answer
-b = [text(46, 46, '0', 26, GREEN), line(40, 78, 600, 78, INK, 3), *[line(40+56*k, 70, 40+56*k, 86, INK, 1.5) for k in range(11)], f'<circle cx="46" cy="78" r="13" fill="{GREEN}" stroke="#fff" stroke-width="3"/>', f'<path d="M589 66 h10 v24 h-10 Z" fill="{GOLD}" stroke="{INK}"/>']
-b += [*windows(128, 118, 60049840, 40, 48, 7), *windows(128, 184, 60049840, 40, 48, 7), text(100, 218, '−', 34), line(90, 246, 520, 246, INK, 2), *windows(128, 258, '00000000', 40, 48, 0)]
-save('play-still.svg', 640, 330, b, 'The finger is on the first night of the dome. The two numbers on the machine are the same, and eight noughts are left')
+
+def factors(t, num):
+    s, y = Sheet(700, 300), 50
+    s.matrix(24, y, [[1, k] for k in WEEKS], 56, 38, lambda i, j: (GREY, .12))
+    s.text(166, y + 103, '=', size=24)
+    s.matrix(192, y, [[num(p, 4), num(round(q, 4), 4) if q else 0] for p, q in zip(Q1, Q2, strict=True)], 82, 38, lambda i, j: (ORANGE if j else BLUE, .18))
+    s.text(383, y + 103, '·', size=28)
+    s.matrix(410, y + 57, [[num(2.236, 3), 3493], [0, num(3.162, 3)]], 76, 38, lambda i, j: (PALE if i > j else SAND, .9 if i > j else .5))
+    s.text(80, 30, 'A', bold=True, size=20)
+    s.text(276, 30, 'Q', bold=True, size=20)
+    s.text(490, y + 36, 'R', bold=True, size=20)
+    s.text(80, 284, t['of'], size=15)
+    s.text(276, 284, t['q'], size=15)
+    s.text(490, y + 166, t['r'], size=15)
+    return s
+
+
+def stairs(t, num):
+    s = Sheet(700, 330)
+    s.poly([(150, 300), (150, 200), (330, 200), (330, 100), (690, 100), (690, 300)], SAND, None, opacity=.55)
+    s.line(20, 300, 150, 300, INK, 2.5)
+    s.poly([(150, 300), (150, 200), (330, 200), (330, 100), (690, 100)], stroke=INK, width=2.5, closed=False)
+    s.text(166, 232, t['first'], at='start', size=15, bold=True)
+    s.text(166, 260, f"{num(3.162, 3)} b = {num(4.427, 3)}", at='start', size=17)
+    s.text(166, 286, f"b = {num(1.4)}", at='start', size=17, bold=True, colour=BLUE)
+    s.text(400, 132, t['second'], at='start', size=15, bold=True)
+    s.text(400, 160, f"{num(2.236, 3)} a + 3493 · {num(1.4)} = {num(10.29)}", at='start', size=17)
+    s.text(400, 186, 'a = −2182', at='start', size=17, bold=True, colour=BLUE)
+    s.add(kit.person('alice', 80, 300, 1.15, 1, 30))
+    s.arrow(112, 210, 150, 178, ORANGE, 3)
+    s.arrow(290, 110, 328, 78, ORANGE, 3)
+    return s
+
+
+def ribbon(t, num):
+    s, x, y, u = Sheet(700, 250), 32, 100, 5
+    s.size(x, y - 34, x + 127 * u, y - 34, t['length'])
+    for v, c, word in zip(PARTS, (BLUE, ORANGE, INK), t['parts'], strict=True):
+        s.rect(x, y, v * u, 52, c, opacity=.3 if c != INK else 1)
+        s.rect(x, y, v * u, 52, 'none', INK, 1.5)
+        if c != INK:
+            s.text(x + v * u / 2, y + 32, num(v), bold=True, size=18)
+            s.text(x + v * u / 2, y + 74, word, size=15)
+        x += v * u
+    s.line(x - 4, y + 54, x - 4, y + 104, INK, 1.4)
+    s.text(690, y + 122, f"{t['parts'][2]} {num(PARTS[2])}: {t['never']}", at='end', size=15, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (machine, windows, columns, shadow, factors, stairs, ribbon, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

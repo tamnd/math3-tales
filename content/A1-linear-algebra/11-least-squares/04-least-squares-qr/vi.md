@@ -1,261 +1,191 @@
 ---
-title: Con đường ngắn hơn
+title: Chiếc máy thè lưỡi
+form: 2
 ---
 
-::: riddle
-| Chín người xếp một hàng dài,
-| mà nhà có tám, một ai ra về.
-| Mình đồng đứng lặng một bề,
-| mất người cả buổi chẳng hề nói ra.
+Chiếc máy đã thè lưỡi với bác Henry vài lần, nhưng vì một cái cây thì đây là lần đầu. Máy bằng đồng, có một tay quay, một cái núm và bốn ô cửa nhỏ. Bốn ô cửa hiện bốn chữ số đầu của một số, còn cái núm cho biết số ấy có bao nhiêu hàng. Từ chữ số thứ năm trở đi thì máy làm tròn hết. Gặp phép tính không sao làm nổi, nó đẩy ra một dải giấy trắng rồi đứng im chờ.
+
+Lần này bác Henry chỉ hỏi độ dốc của một đường thẳng. Vẫn là cái cây hôm trước, vẫn các chiều cao $2;3;5;5;8$. Có điều bác chép năm chủ nhật theo cuốn sổ lớn của đài quan sát, nơi tuần được đếm từ đêm đầu tiên, nên chúng mang số từ $1560$ đến $1564$. Độ dốc là $1{,}4$, ta biết rồi. Oliver quay máy thêm lần nữa, thật chậm, vừa quay vừa đọc to từng số như nói với một ông cụ nặng tai. Cái lưỡi lại thò ra, lần này dài hơn.
+
+![Hình 1. Máy bị hỏi 100 chia cho 0, và trả lời bằng cái lưỡi.](figs/01-vi.svg)
+
+Nó đã nuốt phải thứ gì vậy?
+
+## Hai ổ bánh và một mẩu vụn
+
+Tính tuần theo cuốn sổ lớn thì phương trình chuẩn thành ra thế này:
+
+$$\begin{aligned}5a+7.810\,b&=23\\7.810\,a+12.199.230\,b&=35.940\end{aligned}$$
+
+Muốn khử $a$, lấy năm lần phương trình thứ hai trừ đi $7.810$ lần phương trình thứ nhất. Máy đã làm đúng như vậy. Đây là bài làm của nó, đặt cạnh bài làm trên giấy, nơi viết bao nhiêu chữ số cũng được.
+
+| | Trên giấy | Qua bốn ô cửa |
+|---|---:|---:|
+| $5\cdot35.940$ | 179.700 | 179.700 |
+| $7.810\cdot23$ | 179.630 | 179.600 |
+| Hiệu: vế phải | **70** | **100** |
+| $5\cdot12.199.230$ | 60.996.150 | 61.000.000 |
+| $7.810\cdot7.810$ | 60.996.100 | 61.000.000 |
+| Hiệu: số đứng cạnh $b$ | **50** | **0** |
+
+Trên giấy, $50b=70$ nên $b=1{,}4$. Còn máy thì đọc được $0\cdot b=100$, mà chẳng có số $b$ nào như thế. Máy không hỏng chỗ nào cả.
+
+Giáo sư Abel kể chuyện một bác thợ làm bánh muốn biết một mẩu vụn nặng bao nhiêu. Bác cân ổ bánh có mẩu vụn, cân ổ bánh không có mẩu vụn, rồi trừ. Trên chiếc cân dùng để cân bánh, hai lần cân ra y như nhau. Ở đây mẩu vụn là $50$, mỗi ổ bánh là $61$ triệu, và mẩu vụn nằm khuất phía sau ô cửa cuối cùng.
+
+![Hình 2. Hai tích chỉ bắt đầu khác nhau ở chữ số thứ bảy. Máy nhìn được bốn.](figs/02-vi.svg)
+
+Oliver đòi một chiếc máy tám ô cửa. Với cái cây này thì đủ dùng. Nhưng ở một đài quan sát già gấp trăm lần, hai tích ấy sẽ dài mười hai chữ số, mà vẫn chỉ hơn kém nhau $50$. Nên hỏi hai ổ bánh ấy ở đâu ra thì hơn.
+
+Chúng từ các cột mà ra. Một cột là $(1;1;1;1;1)$, cột kia là $(1560;\dots;1564)$, và cột sau gần bằng $1562$ lần cột trước. Vẽ thành mũi tên thì hai cột chỉ gần như cùng một hướng. Góc giữa chúng chỉ bằng một phần hai mươi độ, cỡ góc giữa kim giờ và kim phút khi mới quá mười hai giờ trưa nửa giây. Nhìn thẳng vào cột thì vẫn còn thấy khác, vì $1560$ và $1562$ khác nhau ở chữ số thứ tư. Nhưng $A^{\mathsf T}A$ đem cột nhân với cột, và nhân xong, chỗ khác nhau lùi ra tận chữ số thứ bảy. Các tích cần số chữ số gần gấp đôi các cột.
+
+![Hình 3. Bên trái là hai cột gần như song song (góc vẽ lớn hơn thật rất nhiều). Bên phải vẫn là năm chủ nhật ấy, nhưng đếm từ tuần ở giữa.](figs/03-vi.svg)
+
+## Đếm từ giữa ra
+
+Alice gạch hết các số tuần to tướng và đếm lại từ chủ nhật ở giữa. Hai tuần trước đó là $-2$, hai tuần sau đó là $2$. Đếm từ đâu thì cái cây cũng vậy thôi, nhưng với các phương trình thì khác hẳn.
+
+| Đếm tuần từ | Tên các tuần | Phương trình chuẩn |
+|---|---|---|
+| đêm đầu tiên | $1560;\dots;1564$ | $5a+7.810b=23$ và $7.810a+12.199.230b=35.940$ |
+| chủ nhật đầu tiên | $0;1;2;3;4$ | $5a+10b=23$ và $10a+30b=60$ |
+| chủ nhật ở giữa | $-2;-1;0;1;2$ | $5a=23$ và $10b=14$ |
+
+Ở hàng cuối, hai ẩn đã buông tay nhau ra. $a=4{,}6$ là chiều cao ở tuần giữa, $b=1{,}4$ là độ dốc, và chẳng phải lấy số lớn nào trừ số lớn nào. Lý do nằm ở tích vô hướng. Trong $A^{\mathsf T}A$, những số ở ngoài đường chéo là tích vô hướng của cột này với cột khác, mà hai cột vuông góc thì tích vô hướng bằng $0$. **Nếu các cột đôi một vuông góc thì ẩn nào tìm riêng ẩn ấy.**
+
+Nhưng không phải bảng nào cũng có một điểm giữa cứu được. Thêm cột thứ ba để khớp đường cong thì đếm từ đâu cũng không làm cho cả ba cột vuông góc với nhau. Cần một cách làm dùng được cho mọi bộ cột độc lập tuyến tính.
+
+## Bớt cái bóng đi
+
+Gram và Schmidt có một cách như vậy, và cách ấy ngắn thôi. Lần lượt xét từng cột. Với mỗi cột, bớt đi cái bóng của nó trên những cột đã làm xong, tức là hình chiếu vuông góc của nó. Phần còn lại vuông góc với những cột ấy. Rồi chia phần còn lại cho độ dài của chính nó, để được độ dài $1$.
+
+| Cột | Bóng trên các cột trước | Phần còn lại | Độ dài | Mũi tên dài 1 |
+|---|---|---|---:|---|
+| số một | không có, vì là cột đầu | $(1;1;1;1;1)$ | $\sqrt5=2{,}236$ | $\mathbf q_1$ |
+| tuần | $7.810/5=1562$ lần cột số một | $(-2;-1;0;1;2)$ | $\sqrt{10}=3{,}162$ | $\mathbf q_2$ |
+
+Hàng thứ hai tự tìm ra tuần ở giữa, dù chẳng ai bảo nó đi tìm.
+
+![Hình 4. Bớt cái bóng đi. Phần còn lại vuông góc với cột số một.](figs/04-vi.svg)
+
+Alice chưa yên tâm. Bác Henry đo cây ở các tuần từ $1560$ đến $1564$, mà giờ các tuần ấy biến đâu mất. Có phải mọi người đã lén đổi đề bài không? Không, vì bớt đi bao nhiêu đều được ghi vào một ma trận nhỏ thứ hai. Ma trận ấy cho biết pha các cột cũ từ hai mũi tên mới ra sao: cột số một là $\sqrt5$ lần $\mathbf q_1$, cột tuần là $1562\sqrt5$ lần $\mathbf q_1$ cộng với $\sqrt{10}$ lần $\mathbf q_2$.
+
+$$\begin{bmatrix}1&1560\\1&1561\\1&1562\\1&1563\\1&1564\end{bmatrix}=\begin{bmatrix}\mathbf q_1&\mathbf q_2\end{bmatrix}\begin{bmatrix}\sqrt5&1562\sqrt5\\0&\sqrt{10}\end{bmatrix}$$
+
+Đó là **phân rã QR**, viết gọn là $A=QR$. $Q$ chứa các mũi tên dài $1$ và đôi một vuông góc. $R$ là người giữ sổ. Góc dưới bên trái của $R$ là số $0$, vì cột đầu đã xong từ lúc chưa có $\mathbf q_2$.
+
+![Hình 5. A = QR cho năm chủ nhật, viết với bốn chữ số. Q giữ các góc vuông, R giữ những gì đã bớt đi.](figs/05-vi.svg)
+
+## Đi từ bậc dưới cùng
+
+::: {.verse}
+**Chiếc máy phân trần**
+
+| Tôi có bốn ô cửa,
+| Chỉ nhìn được bốn thôi.
+| Hai số to đùng ấy
+| Trông y hệt, ông ơi.
+|
+| Ông hỏi chút vụn bánh
+| Chênh giữa hai ổ này.
+| Tôi dòm hoài chẳng thấy,
+| Nên thè lưỡi ra đây.
+|
+| Xin cất hai ổ lớn,
+| Đem vụn bánh ra bàn.
+| Tôi đếm từng mẩu một,
+| Đủ cả, chẳng kêu van.
 :::
 
-::: sofar
-**Chuyện đã qua.** Những chỗ ngôi sao mới đứng nằm gần đường thẳng $2+1{,}5t$, trong đó $t$ đếm số đêm kể từ thứ Hai đầu tiên. Hôm thứ Ba, một thanh gỗ móc vào năm sợi dây chun đã tìm ra nó. Hôm thứ Tư, Oliver lại tin một đường cong, vì nó chạm cả năm vạch của một cây liễu non, và cô Yarrow đã đào cây liễu lên một cách vô ích. Giờ nó ở trong cái chậu mà ông Frederick thợ gốm cho mượn, còn mái vòm của bác Henry vẫn chưa biết phải quay về đâu.
+Giờ có thể tìm đường thẳng tốt nhất mà không cần tới $A^{\mathsf T}A$. Giá trị khớp được pha từ $\mathbf q_1$ và $\mathbf q_2$. Phải lấy mỗi thứ bao nhiêu? Phần dư vuông góc với cả hai, nên các chiều cao $\mathbf y$ và giá trị khớp có cùng tích vô hướng với $\mathbf q_1$, và cũng có cùng tích vô hướng với $\mathbf q_2$. Hai mũi tên lại dài $1$ và không vướng gì nhau, nên hai tích vô hướng ấy chính là hai lượng phải lấy:
+
+$$\mathbf q_1\cdot\mathbf y=\frac{23}{\sqrt5}=10{,}29,\qquad \mathbf q_2\cdot\mathbf y=\frac{14}{\sqrt{10}}=4{,}427$$
+
+Mặt khác, nhìn vào $R$ là biết trong lời giải $(a;b)$ có bao nhiêu phần của mỗi mũi tên. Hai bên phải bằng nhau, $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf y$, viết bằng số là
+
+$$\begin{aligned}2{,}236\,a+3493\,b&=10{,}29\\3{,}162\,b&=4{,}427\end{aligned}$$
+
+Đây là một cầu thang, và phải bắt đầu từ bậc dưới cùng. Phương trình cuối chỉ có một ẩn, nên $b=4{,}427/3{,}162=1{,}400$. Có $b$ rồi thì bước lên một bậc: $a=(10{,}29-3493\cdot1{,}4)/2{,}236=-2182$. Bước nào cũng làm được trong bốn ô cửa. Bác Henry quay máy, máy kêu ù ù, và cái lưỡi nằm yên trong miệng.
+
+![Hình 6. Cầu thang được giải từ dưới lên. Mỗi bậc chỉ thêm một ẩn mới.](figs/06-vi.svg)
+
+Số $-2182$ làm Oliver nhìn xuống bãi cỏ với vẻ kính nể. Đó là chiều cao mà đường thẳng nói về tuần $0$, đêm đầu tiên của đài quan sát: khi ấy cái cây nằm sâu gần $22$ mét dưới lòng đất. Không ai nên hỏi đường thẳng về một đêm xa như thế, nhưng xét như một con số thì nó đúng. Để dự đoán tuần tới, Alice dùng đường thẳng tính từ tuần giữa, với $4{,}6$ và $1{,}4$, vì một số như $-2182$ đã chiếm hết bốn ô cửa, chẳng còn ô nào cho mi-li-mét.
+
+## Dải ruy băng cắt làm ba
+
+Oliver mong rằng cách làm kỹ hơn thì cho đường thẳng tốt hơn, với tổng bình phương nhỏ hơn. Không phải vậy. Nếu tính không làm tròn, cả hai lối đều dẫn tới cùng một chân đường vuông góc. Có thể nhìn điều này trên một dải ruy băng dài bằng bình phương độ dài của $\mathbf y$, tức là $4+9+25+25+64=127$. Các chiều cao là tổng của ba mũi tên đôi một vuông góc, nên định lý Pythagoras cắt dải ruy băng làm ba:
+
+$$127=10{,}29^2+4{,}427^2+1{,}6=105{,}8+19{,}6+1{,}6$$
+
+![Hình 7. Bình phương độ dài của các chiều cao, cắt làm ba khúc. Lời giải nào cũng chỉ với tới hai khúc đầu.](figs/07-vi.svg)
+
+Khúc đầu thuộc về chiều cao trung bình, khúc giữa thuộc về độ lớn lên, khúc cuối thuộc về cỏ ướt và những chiếc lá mệt. Chọn $a$ và $b$ thế nào cũng chỉ với tới hai khúc đầu. Khúc $1{,}6$ vuông góc với mọi điều một đường thẳng nói được, nên không cách nào làm nó ngắn đi.
+
+Cũng có khi cách này chịu thua. Năm lần đo trong một buổi chiều của Oliver mang các tuần $(2;2;2;2;2)$. Bớt bóng đi thì chẳng còn gì. Độ dài bằng $0$, số $0$ ấy rơi vào đường chéo của $R$, và không ai chia cho nó được. Lần này cái lưỡi là câu trả lời đúng, vì những số đo ấy không biết gì về độ dốc.
+
+| | Qua $A^{\mathsf T}A$ | Qua $A=QR$ |
+|---|---|---|
+| Công tính, với bảng dài | ít hơn, chừng một nửa | nhiều hơn, chừng gấp đôi |
+| Số chữ số cần giữ | có khi gấp đôi | bằng số chữ số các cột cần |
+| Nếu tính chính xác | cùng một đường thẳng | cùng một đường thẳng |
+| Dùng được khi | các cột còn xa mới song song | luôn luôn, miễn là các cột độc lập |
+
+Khi một chương trình thống kê kẻ đường thẳng qua số liệu của mười nghìn bệnh nhân, thường thì nó đi lối $QR$. Có điều nó không bớt bóng. Trên một chiếc máy có làm tròn, bớt bóng nhiều lần thì chính các góc vuông cũng méo dần. Vì vậy các chương trình dùng gương để lật các cột, mà lật qua gương thì góc vuông vẫn là góc vuông. Hai chữ $Q$ và $R$ vẫn mang nghĩa như ở đây.
+
+## Con đường đã đi
+
+![Hình 8. Từ hai cột gần song song tới một lời giải đáng tin.](figs/08-vi.svg)
+
+::: {.verse}
+**Thang trèo từ dưới**
+
+| Bóng đâu ta bớt bóng đi,
+| Phần còn vuông góc, sổ thì ghi theo.
+| Thang này từ dưới mà trèo,
+| Bậc nào cũng dễ, khỏi leo hai lần.
+| Đường nào đi cũng còn phần
+| Không ai bớt được, chẳng cần hỏi thêm.
 :::
 
-"Cháu phải tự nói với nó thôi," cô Yarrow đã bảo thế.
-
-Vậy là sáng thứ Năm, Oliver ngồi ở bậc thấp nhất của cầu thang đài quan sát, bên một cây liễu trong chậu, và nói với nó rằng cậu xin lỗi. Đây là lần thứ tư. Từ hôm qua cây liễu đã rụng mười một cái lá.
-
-"Chúng trả lời chậm lắm," cô Yarrow nói rồi tưới cho nó ít nước. Đó là một trong những cuộc trò chuyện dài nhất mà từ trước đến nay người ta có được với cô.
-
-"Anh Oliver!" Alice gọi từ trên đỉnh thang. "Bác Henry cần một quy tắc, mà anh thì thích quy tắc."
-
-"Anh cũng đã thích đường cong ấy," Oliver nói. "Hôm nay anh không đụng vào con số nào hết. Để thứ gì không biết nghĩ ngợi làm đi."
-
-"Ông Edmund có mang đến một thứ như thế," Alice đáp vọng xuống.
-
-## Tám cái bánh xe
-
-Nó đứng trên bàn dưới mái vòm, bằng đồng thau từ trên xuống dưới. Bên phải có tay quay, phía trước có tám ô cửa nhỏ, sau mỗi ô là một bánh xe mang các chữ số từ 0 đến 9.
-
-"Máy cộng Edmund & Sons," ông Edmund nói. "Nó cộng, nó trừ, nó nhân, nó chia. Nó không có ý kiến gì về bất cứ chuyện gì."
-
-"Thế nếu một số có chín chữ số?" giáo sư hỏi.
-
-"Thì nó bỏ chữ số cuối và giơ một lá cờ." Ông Edmund lấy ngón tay búng vào một lá cờ đỏ bé xíu. "Máy này lịch sự."
-
-Bác Henry kể mình cần gì. Mái vòm quay bằng máy đồng hồ, và máy ấy có hai mặt số, *Đầu* và *Bước*. Vặn cả hai rồi thì mỗi đêm mái vòm lấy *Đầu*, cộng thêm *Bước* cho từng đêm trên đồng hồ của nó, và tự quay đến chỗ ấy.
-
-"Đấy là đường thẳng của mình," Alice nói. "Đầu là hai, bước là một rưỡi."
-
-"Với đồng hồ của *các cháu*," bác Henry nói. "Đồng hồ ấy bắt đầu từ thứ Hai tuần trước. Đồng hồ của mái vòm thì bắt đầu từ đêm đầu tiên của mái vòm. Bác không vặn lui được, nó sẽ lạc mất các vì sao." Bác mở quyển sổ lớn. Trong đó có ba mươi năm, mỗi đêm một dòng, và nó nặng bằng một con cừu. "Thứ Hai tuần trước là đêm 10.957."
-
-Bác đọc năm đêm ấy lên, đọc rất trìu mến, vì có đủ cả hai sợi tơ.
-
-"Mười nghìn chín trăm năm mươi bảy. Sợi thứ nhất một phẩy năm, sợi thứ hai một phẩy năm mốt. Rồi bốn phẩy năm, và bốn phẩy năm mốt. Năm, và năm phẩy không một. Cứ như sinh đôi! Năm phẩy năm, và..."
-
-Ông Frederick thợ gốm vừa đến xem cái chậu của mình ra sao. Ông ngẩng đầu lên. Ông lấy trong túi ra một tờ giấy gấp, nhìn tờ giấy, rồi nhìn quyển sổ một lúc. Rồi ông ghi cái gì đó, chữ rất nhỏ, và cất tờ giấy đi.
-
-Không ai hỏi ông cả. Hỏi thì đến tối mới xong.
-
-## Không nhân với một cái gì đó
-
-"Thì vẫn là việc hôm thứ Ba thôi," Alice nói. "Hai tổng. Các sai số cộng lại phải bằng không, và sai số nhân với số đêm, cộng lại cũng phải bằng không." Lần này số đêm lớn, nên các tổng cũng lớn:
-
-$$\begin{aligned}5\,a+54.795\,b&=25\\54.795\,a+600.498.415\,b&=273.990\end{aligned}$$
-
-$a$ là *Đầu* còn $b$ là *Bước*. Con số to kia cô không tự tính. Cô để cho máy bình phương năm đêm rồi cộng lại. Sau đó cô bảo nó khử $a$ đi.
-
-Các bánh xe quay, kêu lách cách, rồi lần lượt đứng im. Trên nắp máy cờ giơ lên khắp nơi.
-
-"Sáu trăm triệu, bốn trăm chín mươi tám nghìn, bốn trăm," cô đọc. "Giờ nó lấy số kia ra trừ. Mà số kia là..." Cô cúi xuống gần hơn. "Sáu trăm triệu, bốn trăm chín mươi tám nghìn, bốn trăm."
-
-Tám ô cửa hiện tám số không.
-
-"Thế là không nhân $b$ bằng mười lăm," Alice nói.
-
-![Hình 1. Máy của ông Edmund có tám bánh xe, mà con số có chín chữ số. Chữ số cuối đã rơi ra, và một lá cờ giơ lên vì nó.](figs/1-machine.svg)
-
-Cô quay lại từ đầu, và không nhân $b$ vẫn bằng mười lăm.
-
-"Vậy là không có bước nào," cô nói. "Nó bảo thế."
-
-"*Có* chứ. Ánh sáng vẫn đi đấy thôi!" Oliver nói. Rốt cuộc cậu cũng đã lên, nhưng chỉ đến ngưỡng cửa. "Hôm thứ Ba em tìm ra rồi còn gì."
-
-"Hôm thứ Ba mình chỉ có một mẩu gỗ. Cái này bằng *đồng*. Nó sai sao được. Nó có cái gì đâu mà sai."
-
-Oliver không muốn đụng vào con số nào. Nhưng cậu cũng không thể đứng đó mà để cho không nhân một cái gì đó lại bằng mười lăm. Cậu cầm bút chì, bình phương một đêm thôi, bằng tay, và được 120.055.849. Rồi cậu hỏi máy, và máy hiện 12005584 với một lá cờ.
-
-"Nó làm mất một số chín," cậu nói.
-
-"Chín trong một trăm hai mươi *triệu*," ông Edmund nói. "Có ai thấy thiếu đâu."
-
-"Thế đáng ra cuối cùng phải còn lại bao nhiêu?" Alice hỏi. Hai đứa tính trên giấy, giữ đủ mọi chữ số, kín cả hai mặt một tờ.
-
-$$600.498.415-600.498.405=10$$
-
-"Mười," Alice nói. Dưới mái vòm im phăng phắc. "Mình cần một số mười, mà suốt từ nãy nó cứ vứt đi những số chín."
-
-"Tôi đặt được một máy có mười bánh," ông Edmund nói. "Mùa xuân thì có."
-
-Nhưng muốn chỉnh mái vòm phải mất một ngày, mà lúc ấy đã là trưa thứ Năm. Bạn sẽ làm gì, với một cỗ máy chỉ giữ được tám chữ số?
-
-## Ngón tay trên trang sổ
-
-"Anh đọc lại số đêm cho em đi," Alice nói. "Đọc chậm thôi. Em làm bằng tay hết."
-
-Thế là Oliver giữ quyển sổ cho cô, vì việc này cần người khỏe. Trong sổ có một cột thứ hai, hẹp, sát mép giấy, dòng nào cũng có một chấm bút chì nhỏ. Những dấu chấm chạy ngược lên hết trang, lên trang trước đó, và cứ thế suốt cả ba mươi năm.
-
-"Cái ấy không ở trên trời," bác Henry nói, hơi ngượng. "Đó là một ánh đèn nhỏ, thấp thôi, bên kia mặt nước. Đêm nào cũng có. Bác là người ghi ánh sáng mà. Bỏ nó ra thì cũng không phải."
-
-Alice và Oliver nhìn nhau. Nhưng mái vòm đang đợi.
-
-Oliver đặt ngón tay lên dòng ở giữa cho khỏi lạc. "Hai đêm trước," cậu đọc. "Một phẩy năm. Một đêm trước, bốn phẩy năm. Đêm này, năm. Một đêm sau, năm phẩy năm. Hai đêm sau, tám phẩy năm."
-
-"Em cần *số* của các đêm cơ."
-
-"Thì đấy là số rồi. Anh đang đứng ở đây." Cậu ngọ nguậy ngón tay. "Đồng hồ muốn đếm từ đâu chẳng được. Mỗi lần nói 'ngày mai', anh có phải đi ngược về ba mươi năm trước đâu."
-
-Không ai nói gì, nên cậu ngẩng lên. "Sao thế?"
-
-Alice đã bắt đầu viết.
-
-| Đêm, tính từ ngón tay | −2 | −1 | 0 | 1 | 2 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Ánh sáng | 1,5 | 4,5 | 5 | 5,5 | 8,5 |
-
-"Các đêm cộng lại bằng không," cô nói. "Nên tổng thứ nhất chỉ còn bảo rằng năm lần số ở giữa là hai mươi lăm. Là năm! Còn các bình phương là bốn, một, không, một và bốn." Cộng lại là mười. Vẫn là số mười ấy, mà nó chưa hề đến gần một triệu. "Rồi đêm nhân với ánh sáng..."
-
-"Trừ ba, trừ bốn rưỡi, không, năm rưỡi, mười bảy. *Mười lăm.*" Oliver chẳng cần đến bút chì. "Mười lần $b$ là mười lăm. Một rưỡi!"
-
-"Còn thứ Bảy?"
-
-Cậu đếm xuống các dòng trống. "Mười đêm sau. Năm với mười lăm. Hai mươi."
-
-Đúng số hai mươi của hôm thứ Ba. Ông Edmund vẫn còn đang tìm lọ dầu máy.
-
-![Hình 2. Quyển sổ mở ở đêm chính giữa. Tính từ ngón tay thì năm đêm là những số nhỏ.](figs/2-register.svg)
-
-## Mũi tên bị nghiêng
-
-"Cái này em gặp rồi," Alice nói chậm rãi. "Không phải ở đây. Ở lò rèn."
-
-Quy tắc có hai số chưa biết, nên bảng có hai cột. Cột thứ nhất đêm nào cũng là số một. Cột thứ hai là số của đêm. "Vẽ chúng thành mũi tên đi. $(1;1;1;1;1)$, rồi $(10957;10958;10959;10960;10961)$. Chúng chỉ gần như *cùng một phía*. Giống ba cánh tay sắt, hồi mới mang từ gác xép xuống ấy."
-
-"Thế cháu đã làm gì với ba cánh tay?" giáo sư hỏi.
-
-"Cánh nào cũng phải bỏ cái bóng của nó trên những cánh đã xong. Cái bóng của số đêm trên cột số một..." Cô dừng lại. Cái bóng ấy là 10.959 lần cột số một. Bớt nó khỏi từng đêm thì còn lại $(-2;-1;0;1;2)$.
-
-"Ngón tay của anh đấy," Oliver nói.
-
-"Ngón tay của anh làm nó thành *vuông góc*!"
-
-![Hình 3. Bên trái, cột số đêm ngả sát vào cột số một đến mức không nhìn thấy khe hở. Nó bỏ cái bóng của mình đi, và ở bên phải hai mũi tên đứng vuông góc.](figs/3-square.svg)
-
-"Khi chúng còn nghiêng vào nhau," giáo sư nói, "câu hỏi này cứ nói chen vào câu hỏi kia. Cháu không nghe được *Bước* mà không nghe cả *Đầu*, mà *Đầu* lại là một số rất lớn. Khi chúng vuông góc, mỗi câu trả lời một mình."
-
-"Nhưng mái vòm đếm từ lúc bắt đầu," bác Henry nói. "Nó có biết ngón tay của cháu đâu."
-
-"Thì mình đi ngược về một lần," Oliver nói, "ở cuối, khi mọi thứ xong rồi. Một phép nhân thôi." Có vẻ cậu đã quên rằng hôm nay mình không đụng vào con số nào. "Một rưỡi nhân 10.959 là 16.438 rưỡi. Lấy năm trừ đi số ấy."
-
-$$a=5-1{,}5\cdot10.959=-16.433{,}5$$
-
-Bác Henry nhìn con số ấy một hồi. "Mười sáu nghìn ngón trước lúc bắt đầu," bác nói. "Tức là chín mươi mốt vòng quanh cả bầu trời."
-
-"Đấy chỉ là chỗ nó phải khởi hành," Oliver nói, "nếu nó đi như thế này suốt ba mươi năm."
-
-Bác Henry vặn hai mặt số. Trên cao, trong bóng tối, có cái gì thức dậy. Mái vòm rũ bớt bụi, ngẫm nghĩ, rồi bắt đầu nhích đi, không nhanh hơn bóng một cái cây.
-
-Ông Edmund lấy một ngón tay gập từng lá cờ xuống, rất nhẹ, như thể cỗ máy đang ngủ. "Với *mọi* số nhỏ hơn thì nó đúng," ông nói.
-
-Giờ bạn có thể tự di ngón tay, về tận đêm đầu tiên của mái vòm.
-
-::: {.play #counting-place}
-![](figs/play-still.svg)
-
-**Bạn đếm từ đâu?** Hãy di ngón tay qua ba mươi năm và đọc xem máy tìm được gì. Có lúc không có câu trả lời. Có lúc có, nhưng sai, và cỗ máy chẳng đỏ mặt. Trên giấy: cho các đêm mang số 1, 2, 3, 4, 5 rồi làm hai tổng. Sau đó làm lại từ đêm ở giữa.
-:::
+Bác Henry tra dầu cho tay quay, coi như lời xin lỗi. Alice thì vẫn nghĩ về chủ nhật ở giữa, nơi góc vuông tự đến mà chẳng ai phải làm gì. Có những cột nào khác tự chúng đã vuông góc với nhau, không chỉ hai cột mà muốn bao nhiêu cũng có không? Giáo sư Abel bảo là có, và cô vừa nghe thấy chúng sáng nay, lúc Oliver hát trong nhà tắm.
 
 ## Bí mật toán học
 
-Bảng $A$ có hai cột $(1;1;1;1;1)$ và $(10957;\dots;10961)$, còn $\mathbf b$ chứa năm chỗ của ngôi sao mới. **Hệ phương trình chuẩn** của hôm thứ Ba hỏi đến $A^{\mathsf T}A$, tức là nó bình phương các số trong bảng, và những chênh lệch nhỏ bị lạc mất bên cạnh những bình phương lớn.
+> **Phân rã QR.** Cho ma trận $A$ cỡ $m\times n$ có các cột độc lập tuyến tính. Khi đó $A=QR$, trong đó các cột của $Q$ có độ dài $1$ và đôi một vuông góc, tức là $Q^{\mathsf T}Q=I$, còn $R$ là ma trận tam giác trên cỡ $n\times n$ với các số dương trên đường chéo.
+>
+> **Bình phương tối thiểu bằng QR.** Lời giải bình phương tối thiểu duy nhất của $A\mathbf x=\mathbf b$ là nghiệm của
+> $$R\,\hat{\mathbf x}=Q^{\mathsf T}\mathbf b,$$
+> và tìm được bằng cách giải từ phương trình cuối lên.
+>
+> **Các bình phương độ dài.** Giá trị khớp là $A\hat{\mathbf x}=QQ^{\mathsf T}\mathbf b$, và $\lVert\mathbf b\rVert^2=\lVert Q^{\mathsf T}\mathbf b\rVert^2+\lVert\mathbf b-A\hat{\mathbf x}\rVert^2$.
 
-Con đường ngắn hơn bỏ hẳn $A^{\mathsf T}A$. Trước hết hãy nắn thẳng các cột như ở lò rèn. Ta được $A=QR$. Các cột của $Q$ dài bằng một và vuông góc với nhau, còn $R$ là một tam giác ghi nhớ các độ dài và các cái bóng. Khi ấy nghiệm bình phương tối thiểu thỏa mãn
+"Tam giác trên" nghĩa là dưới đường chéo toàn số không. Đó chính là cái cầu thang. $Q^{\mathsf T}Q=I$ nói rằng mỗi mũi tên có tích vô hướng $1$ với chính nó và $0$ với các mũi tên khác. Đừng đổi chỗ: với một bảng dài, $QQ^{\mathsf T}$ không phải là $I$ mà là ma trận chiếu, đưa $\mathbf b$ tới giá trị khớp của nó.
 
-$$R\,\hat{\mathbf x}=Q^{\mathsf T}\mathbf b$$
+Công thức đầu suy ra từ phương trình chuẩn. Thay $A=QR$ vào, ta có $R^{\mathsf T}Q^{\mathsf T}QR\hat{\mathbf x}=R^{\mathsf T}Q^{\mathsf T}\mathbf b$. Đoạn giữa là $I$, còn $R^{\mathsf T}$ khả nghịch nên bỏ được ở cả hai vế.
 
-Với năm đêm của chúng ta thì đó là
+## Sổ tay của Alice
 
-$$\begin{bmatrix}\sqrt5&10.959\sqrt5\\0&\sqrt{10}\end{bmatrix}\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}5\sqrt5\\15/\sqrt{10}\end{bmatrix}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Mất chữ số | Mẩu vụn cân chung với cả ổ bánh | Hiểu vì sao $A^{\mathsf T}A$ có thể hỏng trên máy |
+| Cột gần song song | Hai kim đồng hồ vừa quá mười hai giờ | Thấy chỗ nguy trước khi tính |
+| Cột vuông góc | Đếm tuần từ chủ nhật ở giữa | Tìm riêng từng ẩn |
+| Gram và Schmidt | Bớt cái bóng, rồi chia cho độ dài | Tạo góc vuông từ các cột độc lập |
+| $A=QR$ | Các mũi tên và người giữ sổ | Thay cột mới mà không mất gì |
+| $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf b$ | Cầu thang trèo từ dưới lên | Giải mà không cần $A^{\mathsf T}A$ |
+| Ba khúc | Dải ruy băng dài $127$ | Thấy khúc nào không ai với tới |
 
-Hãy đọc từ dưới lên. Dòng cuối chỉ có một ẩn, và nó cho $b=\tfrac{15}{10}$. Rồi dòng đầu cho $a=5-10.959\,b$. Đó chính là cách của Oliver: tìm bước trước, rồi mới đi ngược về.
+## Thử nghĩ xem
 
-Vì sao được phép làm thế? Mũi tên $\mathbf b$ có một phần nằm trong thế giới phẳng của các cột và một phần vuông góc với thế giới ấy. Chọn $\mathbf x$ thế nào thì phần thứ hai cũng không đổi. Vậy chỉ cần trúng phần thứ nhất, và $Q^{\mathsf T}\mathbf b$ là địa chỉ của nó. Các cột phải độc lập, nếu không thì trên đường chéo của tam giác có một số không.
+1. $A$ có hai cột $(1;2;2)$ và $(3;3;0)$. Hãy tìm $Q$ và $R$ bằng cách bớt bóng.
+2. Dùng chúng để tìm lời giải tốt nhất cho $\mathbf b=(6;3;3)$. Bình phương độ dài của phần dư là bao nhiêu? Hãy tìm từ dải ruy băng trước, rồi từ phần dư sau.
+3. Người em họ của bác Henry đếm tuần từ ngày dựng thành Rome. Trong $R$, số nào thay đổi, số nào giữ nguyên?
 
-Với những con số chính xác, hai cách cho cùng một đáp số. Với những con số bị cắt đuôi thì không. Máy tính cũng gặp nỗi khổ của máy ông Edmund, chỉ muộn hơn, vì nó giữ được khoảng mười sáu chữ số. Với những bảng lớn, nó nắn các cột bằng những tấm gương của ông Householder, và thế là mấy tấm gương ấy đã có việc làm đều đặn.
-
-::: verse
-| Số thì chín, bánh tám thôi,
-| chữ sau cùng đã rớt rồi, chẳng hay.
-| Cả điều muốn biết nằm đây,
-| quay cho tới tối, trắng tay ra về.
-| Đứng vào giữa, đếm hai bề,
-| hai đêm phía trước, hai về phía sau.
-| Số nào cũng bé như nhau,
-| hai hàng vuông góc, trước sau rõ ràng.
+::: {.answers}
+**Lời giải.** 1. Cột đầu dài $3$, nên $\mathbf q_1=(1;2;2)/3$. Tích vô hướng của nó với cột thứ hai là $3$, và cái bóng là $3\mathbf q_1=(1;2;2)$. Còn lại $(2;1;-2)$, cũng dài $3$, nên $\mathbf q_2=(2;1;-2)/3$, và $R$ có hai hàng $(3;3)$ và $(0;3)$. 2. $\mathbf q_1\cdot\mathbf b=6$ và $\mathbf q_2\cdot\mathbf b=3$. Đi từ dưới lên: $3x_2=3$ nên $x_2=1$, rồi $3x_1+3=6$ nên $x_1=1$. Dải ruy băng dài $36+9+9=54$, còn lại $54-36-9=9$. Giá trị khớp là $(4;5;2)$, phần dư là $(2;-2;1)$, và $4+4+1=9$. 3. Riêng con số ở góc trên bên phải thay đổi, vì nó bằng tuần trung bình nhân với $\sqrt5$. Các tuần tính từ trung bình vẫn như cũ, nên hai số trên đường chéo cũng vậy.
 :::
 
-## Thử tại nhà: quả táo nặng bao nhiêu
+## Ghi chú lịch sử
 
-Đứng lên cân sức khỏe và đọc số. Cầm một quả táo rồi đọc lại. Chỗ chênh nhau là quả táo. Làm năm lần. Có lẽ bạn sẽ chẳng được gì, hoặc được một con số ngớ ngẩn.
+**Hai chữ cái.** Vì sao lại là $Q$ và $R$? Cleve Moler, một nhà toán học tính toán, giải thích rằng $Q$ đứng thay cho chữ O trong "orthogonal" (vuông góc), còn $R$ lấy từ "right" (bên phải), một cách gọi khác của "tam giác trên": các số của $R$ nằm về bên phải đường chéo. Cách dùng gương là của Alston Householder, người làm việc ở Phòng thí nghiệm Quốc gia Oak Ridge và công bố nó năm 1958 trên tạp chí của hội ACM. Moler cũng nói vì sao người ta quý góc vuông, và chiếc máy của bác Henry hẳn sẽ gật đầu: phép tính với ma trận trực giao không làm sai số lớn lên, dù là sai số có sẵn trong số liệu hay sai số do làm tròn.
 
-Giờ hãy đặt riêng quả táo lên cân nhà bếp. Cái cân sức khỏe không sai. Chỉ là bạn đã giấu một thứ nhỏ sau một thứ to.
-
-## Câu đố
-
-1. Ba đêm mang số 1, 0 và −1, ngôi sao ở chỗ 4, 2 và 1. Hai cột đã vuông góc chưa? Hãy tìm đầu và bước.
-2. Bốn đêm mang số 0, 1, 2 và 3, ngôi sao ở chỗ 1, 2, 2 và 4. Bạn đặt ngón tay ở đâu, khi không có đêm chính giữa?
-3. Có những đêm trời nhiều mây, bác Henry chỉ giữ được các đêm 100, 101 và 105, với các chỗ 3, 4 và 8. Oliver đặt ngón tay lên đêm ở giữa, đêm 101. Hai cột có thành vuông góc không? Ngón tay phải đặt ở đâu?
-
-::: answers
-**1.** Rồi, vì $1+0-1=0$. Đầu là trung bình cộng, $\tfrac73$. Bước là $(4-1)/2=\tfrac32$. **2.** Giữa đêm thứ hai và đêm thứ ba, tại 1,5. Khi ấy các đêm là −1,5; −0,5; 0,5 và 1,5, bình phương của chúng cộng lại bằng 5, còn các tích cộng lại bằng 4,5. Vậy bước là 0,9 và chỗ ở giữa là 2,25. **3.** Không, vì $-1+0+4$ khác không. Ngón tay phải ở *trung bình cộng* của các đêm, tức là 102. Khi ấy các đêm là −2, −1 và 3, và bước là $14/14=1$.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Máy cộng thật không giơ cờ cho từng chữ số bị rơi. Quy tắc có số −16.433,5 đúng trong vài ngày thôi, chẳng ai nên tin điều nó nói về bầu trời ba mươi năm trước. Và không phải lúc nào cũng cần con đường ngắn hơn. Nếu các cột đã gần vuông góc với nhau thì hai tổng của hôm thứ Ba là đủ, mà với một bảng dài chỉ tốn chừng nửa công.
-
-## Trên bến tàu
-
-Buổi tối, chiếu nghỉ cầu thang, bến tàu của họ tuần này, mát rượi. Cây liễu đứng ở bậc thấp nhất, và từ trưa đến giờ nó không rụng thêm lá nào.
-
-"Tao có đụng vào đường cong nào đâu," Oliver nói với cây liễu. "Tao chỉ nói mình đang đứng ở chỗ nào thôi."
-
-Trên kia bác Henry đang thử mái vòm. Bác bảo nó quay đến một ngôi sao mà bác đã quen ba mươi năm, ngôi sao chưa bao giờ làm chuyện gì bất ngờ. Hai đứa nghe tiếng máy đồng hồ dừng lại. Rồi một lúc lâu chẳng nghe thấy gì.
-
-"Bảy phần mười ngón," giọng bác Henry nói. "Nó lệch tận *bảy phần mười ngón*."
-
-Bác bước ra đầu cầu thang, mặt tái đi.
-
-"Mái vòm thì đúng," bác nói. "Tại cái bánh xe. Cái bánh xe lớn dưới kính thiên văn không tròn."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Số của ngày quá dài**
-
-Các nhà thiên văn đánh số các ngày, bắt đầu từ một ngày trong quá khứ rất xa. Ngày 1 tháng 1 năm 1957 mang số 2.435.839. Năm ấy, Đài quan sát vật lý thiên văn Smithsonian bắt đầu theo dõi vệ tinh bằng một máy tính có ít bộ nhớ. Số của ngày phải nằm gọn trong nửa ô nhớ, mà nó thì quá lớn. Thế là người ta bớt 2.400.000,5 khỏi mọi con số. Phần còn lại vừa vặn, và còn đủ chỗ cho bảy trăm năm. Số ngày kiểu mới gọi là ngày Julius sửa đổi, và ngày mang số không của nó là 17 tháng 11 năm 1858.
-
-*Nguồn: hãng Digital Equipment, bản giải thích về ngày gốc của hệ điều hành VMS, bản chép trong nhóm tin comp.os.vms.*
-:::
-
-::: card
-**Có người đã nhầm · Mỗi lần mất một tí**
-
-Năm 1982, sở giao dịch chứng khoán ở Vancouver mở một chỉ số mới, tức là một con số cho biết giá của tất cả cổ phiếu cùng lên hay cùng xuống. Nó bắt đầu ở 1000,000, và sau mỗi lần mua bán, máy tính lại tính lại nó. Hai mươi hai tháng sau nó tụt xuống 520. Lý do không nằm ở giá cổ phiếu. Mỗi giá trị mới đều bị cắt sau chữ số thập phân cuối cùng mà không bao giờ được làm tròn, nên lần nào cũng mất một mẩu bé xíu, và luôn mất về một phía. Khi người ta tính lại có làm tròn, chỉ số là 1098,892.
-
-*Nguồn: Kees Vuik, bài về một số tai họa do sai số tính toán gây ra, Đại học Công nghệ Delft, theo báo The Wall Street Journal và Toronto Star, tháng 11 năm 1983.*
-:::
-
-::: links
-**Truyện sau:** 11.5, *Cái bánh xe gần tròn*. Sáu cái nan, sáu sai số, và Alice lắng nghe chúng.
-
-**Quay lại:** 10.5, *Chỉnh lại những con đường xiên*, nơi ba cánh tay sắt bỏ đi những cái bóng, và 10.7, *Tấm gương của ông Householder*.
-
-**Bưu thiếp từ ga C1** (Xưởng sai số nhỏ): *"Alice thân mến, tối nào chúng tôi cũng quét sàn và nhặt được hết những chữ số bị cắt ra trong ngày. Có vài chữ số quan trọng lắm. Edmund & Sons, chi nhánh Quét Dọn."*
-
-**Trong Math3 Handbook:** A1, mục 11.4, định lý `thm:least-squares-qr`, thuật toán `alg:lsq-qr`.
-:::
+*Nguồn: Cleve Moler, "Householder Reflections and the QR Decomposition", Cleve's Corner, 3 tháng 10 năm 2016.*

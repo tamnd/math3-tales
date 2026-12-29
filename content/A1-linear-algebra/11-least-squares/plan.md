@@ -30,7 +30,7 @@ A1, Chapter 11, sections 11.1 to 11.6 and the workshop. This page is for writers
 | 11.4 | Gram and Schmidt make such columns out of all independent columns: $A=QR$ | We changed the problem | $R$ remembers what was taken away |
 | 11.4 | $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf b$, and it is solved from the bottom step | A new method gives a new answer | The stairs |
 | 11.4 | The squared length splits: 127 = 105.8 + 19.6 + 1.6. The last part cannot be changed by any answer | A better method makes the error smaller | A ribbon that is cut in three |
-| 11.4 | Rounding makes $A^{\mathsf T}A$ lose what the columns still know | Equal formulas give equal numbers on a machine | Henry's brass machine with four windows says 0 : 0 |
+| 11.4 | Rounding makes $A^{\mathsf T}A$ lose what the columns still know | Equal formulas give equal numbers on a machine | Henry's brass machine with four windows is asked for 100 : 0 |
 | 11.4 | It costs about two times the work. Programs use mirrors for it | The better way is always the shorter way | The two roads down the hill |
 | 11.5 | A curve that is measured at some places is a vector, and the building blocks are the columns | A formula is needed for the curve | The dome of the observatory in a telegram |
 | 11.5 | Linear means linear in the amounts | $x^2$ makes the problem not linear | Three numbers for a parabola |
@@ -52,9 +52,9 @@ A1, Chapter 11, sections 11.1 to 11.6 and the workshop. This page is for writers
 | Tale | Way in | Comic event | The question at the end |
 | --- | --- | --- | --- |
 | 11.1 | Henry needs the length of a rod by the evening | The trial of the three rulers | How do we find the best answer without a search? |
-| 11.2 | Euclid must be weighed for a letter to the lift maker | The cat keeps one paw on the floor | What if the answer must be a line and not two numbers? |
+| 11.2 | Euclid must be weighed for a letter to the lift maker | The cat keeps its tail on the table | What if the answer must be a line and not two numbers? |
 | 11.3 | A tree grows in front of Saturn | The date on which the tree reaches the moon | Can a machine with four windows do these sums? |
-| 11.4 | The calculating machine puts out its paper tongue | 0 : 0 | Where else do columns stand at right angles? |
+| 11.4 | The calculating machine puts out its paper tongue | The machine is asked for 100 : 0 | Where else do columns stand at right angles? |
 | 11.5 | A telegram costs a penny for each number | A round roof by telegram | If a small error always stays small, why does Henry fear his letter? |
 | 11.6 | A letter about a buried box | Oliver digs in the wrong field | Why do the longest and the shortest direction stand at a right angle? |
 
@@ -66,5 +66,5 @@ A1, Chapter 11, sections 11.1 to 11.6 and the workshop. This page is for writers
 | The cat | 3, 4 and 10. The best answer is 4 and 5, with the residual (−1, −1, 1) |
 | The sapling | Weeks 0 to 4: 2, 3, 5, 5, 8. The line is 1.8 + 1.4t with the sum of squares 1.6. The curve of degree 4 says 27 for week 5 |
 | The sapling in 11.4 | The same heights in the weeks 1560 to 1564 of the observatory |
-| The telegram | The dome is a half circle at five places. The battlement has 8 places |
+| The telegram | The dome is a half circle at five places. The battlement has 12 places |
 | The letter | x + y = 2 and x + 1.001y = 2.001, corrected to 2.002. The crossing goes from (1, 1) to (0, 2) |
