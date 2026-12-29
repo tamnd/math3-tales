@@ -30,7 +30,7 @@ The research volumes come when the handbook releases them.
 ## The work on one volume
 
 1. Read the volume in the handbook. Write one line for each chapter: the trouble, and what the chapter gives to the next one.
-2. Write the big question of the volume and choose the thing that the travellers look for from the first chapter to the last.
+2. Write the big question of the volume and choose the thing that the travellers look for from the first chapter to the last. Put this into the `plan.md` of the volume, with the first and the last scene of each chapter. Then several writers can work on the chapters at the same time.
 3. For each chapter, write `plan.md` as [the adventure](adventure.md) says. Merge the plan before the tales.
 4. Write the tales of the chapter in the order of reading. One pull request has one to four tales.
 5. Read the whole chapter in one sitting, in each language. Repair the joints.

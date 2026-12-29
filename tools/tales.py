@@ -335,7 +335,7 @@ def check(_):
                     faults.add(yml, 1, f"the level is {volume.level}, and the handbook says {section[0]}")
                 check_tale(tale, volume.level, tale.number == 1, faults)
     documents = [p for p in ROOT.glob("*.md")] + [p for d in ("docs", ".github", "content/front") for p in (ROOT / d).rglob("*.md")]
-    documents += CONTENT.glob("*/*/plan.md")
+    documents += [*CONTENT.glob("*/plan.md"), *CONTENT.glob("*/*/plan.md")]
     for path in sorted(documents):
         check_text(path, "vi" if path.name == "vi.md" else "en", "docs", faults)
         for link in re.findall(r"\]\((?!https?:|#|mailto:)([^)#\s]+)", re.sub(r"^```.*?^```$", "", path.read_text(encoding="utf-8"), flags=re.S | re.M)):
