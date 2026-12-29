@@ -23,7 +23,7 @@ The meadow is round and green in March, because warm water runs below it. All pl
 | The fence | | | A circle with the radius 3 around the post, 1,885 metres long. Edmund laid it with a rope |
 | The gate, the fold and the lower huts | −3 | 0 | The way to the west |
 | The hill | −1 | 0.5 | Its top lies 21 metres above the post |
-| The highest place of the fence | 0 | 3 | It lies 24 metres and a half above the post. Behind it the white begins |
+| The highest place of the fence | 0 | 3 | It lies a little more than 24 metres above the post. Behind it the white begins |
 | Stone two | 1 | 2.6 | It is (7, 1) in kilometres. It stands inside the fence, and there are 21 metres between it and the fence |
 | The hay rack | 2 | −1 | Barsev and the mule bring hay there |
 
@@ -70,8 +70,8 @@ The batons are a bell (2.1), the goat (2.2), the post (2.3), the salt that is go
 | 2.2 | The bell of a ship at anchor in fog · Lawrence Bragg, who listened for guns |
 | 2.3 | Maurice Fréchet, who forgot why he said "compact" · The holes of Swiss cheese in the law, and a cheese that is blind |
 | 2.4 | A sentence of Cauchy that Genocchi and Peano put right in 1884 · Scott on tracks that stand up out of the snow |
-| 2.5 | The highest place of Connecticut is on a slope · one more, see the tale |
-| 2.6 | Two-Ocean Pass, where a trout can cross the mountains · The bridges for crabs on Christmas Island |
+| 2.5 | The highest place of Connecticut is on a slope · The hilltops that sheep made green, Tutira in New Zealand |
+| 2.6 | The Northwest Angle, a piece of Minnesota behind a lake · The bridges for crabs on Christmas Island |
 
 ## Things that must agree
 
