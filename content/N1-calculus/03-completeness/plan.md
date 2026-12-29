@@ -24,7 +24,10 @@ Each lock has a bell and a scale in metres, and the marks count from the floor o
 | Saturday, midnight | 13 |
 | Sunday, 9 in the morning | 22 |
 | Monday, 1 in the afternoon | 50 |
+| Tuesday, 3 in the morning | 64 |
 | Thursday, 9 in the morning | 118 |
+| Thursday, 7 in the evening | 128 |
+| Friday, 9 in the morning | 142 |
 | Saturday, 7 in the morning | 164 |
 | Saturday, 5 in the afternoon | 174 |
 
@@ -34,8 +37,9 @@ In each lock a rod stands on a float and moves with the water. The rod has a bra
 | --- | --- | --- |
 | 1 | $1+\frac14+\frac19+\dots+\frac1{n^2}$ | It only rises. The edge is at 2. It comes to rest at 1.6449 and so on, and nobody in the tale knows the number |
 | 2 | $\left(1+\frac1n\right)^n$ | It only rises. It comes to rest at 2.718 and so on. The ship needs 2.75, and with forty crates less she needs 2.71 |
-| 3, 4, 5, 6, 7, 9, 10 | not told | They only rise, and each has a mark that the water never passes |
-| 8 | $1-\frac12+\frac13-\dots$ | It gives and takes, less each time |
+| 3, 4, 6, 7, 9, 10 | not told | They only rise, and each has a mark that the water never passes |
+| 5 | $4-\frac{2}{2^k}$ from bell $2^k$ to the next power of two | It sleeps, and it jumps at the bells 1, 2, 4, 8, 16 and so on. It comes to rest at 4. The jump at bell 128, on Thursday at seven in the evening, is one and a half centimetres |
+| 8 | $1\pm\frac14\pm\frac19\pm\dots$ | It gives and takes. A little man of tin tosses a coin for each hole, so nobody can calculate the place. After bell $n$ all that can still come is less than $\frac1n$ |
 | 11 | $3+(-1)^n\left(1+\frac1n\right)$ | It never rests. The high marks go down to 4, and the low marks go up to 2 |
 
 ## The chain
@@ -45,10 +49,10 @@ In each lock a rod stands on a float and moves with the water. The rod has a bra
 | Sunday | 3.1 The Water That Never Runs Over | A fork breaks at midnight, because the water in lock one went on. Oliver thinks that it will run over, and then that it will stop at the edge. The sun shines through the square holes of the copper band onto a door. Alice lays the squares in rows, and they never fill the door. The first mark that the water never passes is the place, and it has no number | so one line of the form has a tick in pencil, and the captain says what he needs in lock two |
 | Monday | 3.2 The Number in Lock Two | Lock two lends water at a hundred percent and pays in more and more parts. Oliver bets with the captain that it will reach 2.75 by Saturday. To win he asks for one part more, and so he finds the row that comes down from above. He has lost. It is a loss: he carries forty crates of ice | so the ship is four centimetres lighter, and when Oliver puts down the last crate, a gull takes the spanner |
 | Tuesday and Wednesday | 3.3 The Gull That Always Comes Back | Without the spanner no fork can be bolted. The gull lands all along the wall and never twice at the same place. Alice thinks that she need not come back anywhere. Oliver halves the wall, again and again, with end boards on each piece | so they find the crack with the spanner, and Euclid has sat beside it since the morning |
-| Thursday and Friday | 3.4 They Come Near to Each Other | The keeper bolts a fork when the water has moved less than a finger in one hour, and one more fork breaks. Alice does not ask where the water goes. She compares the late marks with each other | so ten forks hold. There is none left for lock eleven, and the keeper does not want to talk about it |
+| Thursday and Friday | 3.4 They Come Near to Each Other | The keeper now believes only water that has not moved at all. Lock five has slept for more than two days, and he has bolted a fork there. On Thursday evening it wakes up and the fork breaks. Alice holds the broken fork against the chalk marks of lock eight. She does not ask where the water goes. She compares all late marks with each other | so ten forks hold. There is none left for lock eleven, and the keeper does not want to talk about it |
 | Saturday | 3.5 The Restless Lock | The ship is in lock ten, and behind her the river freezes. Lock eleven goes up and down for ever. The kitchen of the keeper is built over it, and he believes only the highest mark that there ever was. The children forget the first hours and keep two marks | so the ship is in the winter harbour. A stake with 16,384 stands beside the path, and the bridge ends in the middle |
 
-The batons are a tick in pencil (3.1), a spanner (3.2), a crack in a wall (3.3), a lock without a fork (3.4) and half a bridge (3.5).
+The batons are a tick in pencil (3.1), a spanner (3.2), a lock that has not moved for forty hours (3.3), a lock without a fork (3.4) and half a bridge (3.5).
 
 ## Who finds what
 
@@ -57,7 +61,7 @@ The batons are a tick in pencil (3.1), a spanner (3.2), a crack in a wall (3.3),
 | 3.1 | Alice | Oliver, two times: it runs over, and it stops at the edge |
 | 3.2 | Oliver | Oliver first, and the captain with him. The tale ends with a loss |
 | 3.3 | Oliver | Alice, who thinks that a bird that never lands twice at the same place need not come back |
-| 3.4 | Alice | The keeper, who compares each mark only with the one before it |
+| 3.4 | Alice | The keeper, who compares each mark only with the one before it. Oliver adds the gull of 3.3: there is a place that the marks come back to, and so they all go there |
 | 3.5 | Both, one mark each | The keeper, who has believed one wet night for thirty years |
 
 ## New people
@@ -74,7 +78,7 @@ The batons are a tick in pencil (3.1), a spanner (3.2), a crack in a wall (3.3),
 - The copper band of lock one has square holes with the sides 1, 1/2, 1/3 and so on. The first hole gives one metre of water. The sides added together pass each height, as the lamps on the hill of 2.7 do. The squares stay below 2.
 - The door of the boat shed is one metre wide and two metres high. The squares 2 and 3 stand in one row and leave a strip of 1/6 by 1/2 free.
 - One crate of ice is one millimetre of draught. The water in lock two passes 2.71 at bell 164, on Saturday at seven in the morning.
-- The gull lands on the wall of lock six. The wall is 64 metres long.
+- The gull lands on the wall of lock six. The wall is 64 metres long. She comes back to two places: the crack with the spanner at 21.333 metres, and another one at 5.333 metres with the collar stud of the keeper.
 - In lock eleven the high mark of the first night is 4.5. The funnel of the ship is 4.2 metres high above the water, and the kitchen floor is at 8.3. The ship needs the mark 1.86 or more under her. The water of the winter harbour stands at 4.
 - Nobody explains the number 16,384. Alice writes it under 65,536 and 32,768.
 - Debts: Oliver pays the bet with the captain in 3.2 with his arms. He has no debt when the chapter ends.
