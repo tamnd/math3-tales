@@ -210,9 +210,9 @@ Năm 1791, Viện Hàn lâm Khoa học Pháp đề nghị một số đo mới, 
 
 **Quay lại:** 5.5, *Người đưa thư có hai tấm bản đồ*, nơi một chỗ có hai địa chỉ, và 1.4, *Người kéo xe vô ích*, nơi các mũi tên lần đầu có bóng.
 
-**Bưu thiếp từ ga S16** (Vườn của người đo đất): *"Oliver thân mến, chỗ chúng tôi mỗi ngày làm bốn mươi góc vuông, chỉ với một sợi dây và hai cái cọc. Nếu cháu thấy cái nào cũ nằm lăn lóc thì gửi trả giúp. Edmund & Sons, chi nhánh Vườn."*
+**Bưu thiếp từ ga S16** (Khu vườn của người đo đất): *"Oliver thân mến, chỗ chúng tôi mỗi ngày làm bốn mươi góc vuông, chỉ với một sợi dây và hai cái cọc. Nếu cháu thấy cái nào cũ nằm lăn lóc thì gửi trả giúp. Edmund & Sons, chi nhánh Vườn."*
 
-**Bưu thiếp từ ga N7** (Đại dương của các hàm số): *"Alice thân mến, cháu muốn có một trăm cây thước, cây nào cũng vuông góc với nhau. Ở đây chưa ai đếm được đến cây cuối. Nhớ mang theo thuyền."*
+**Bưu thiếp từ ga N7** (Đại dương hàm số): *"Alice thân mến, cháu muốn có một trăm cây thước, cây nào cũng vuông góc với nhau. Ở đây chưa ai đếm được đến cây cuối. Nhớ mang theo thuyền."*
 
 **Trong Math3 Handbook:** A1, mục 10.2, định nghĩa `def:orthogonal-set` và `def:orthonormal`, định lý `thm:orthogonal-independent`, và các mệnh đề `prop:orth-coordinates`, `prop:orth-parseval`.
 :::

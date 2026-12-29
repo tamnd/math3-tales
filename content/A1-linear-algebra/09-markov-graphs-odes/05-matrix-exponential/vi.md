@@ -243,7 +243,7 @@ Năm 1978, Cleve Moler và Charles Van Loan đăng một bài về mười chín
 
 **Quay lại:** 9.4, *Hai ấm trà và cái giờ đứng im*, và 8.6, nơi phép quay góc vuông không có mũi tên nào giữ nguyên hướng.
 
-**Bưu thiếp từ ga S20** (Cầu thang không có bậc cuối): *"Oliver thân mến, cầu thang của chúng tôi không có bậc cuối, nhưng chẳng ai leo quá một phút. Bậc cuối chúng tôi cho thuê. Edmund & Sons, chi nhánh Tầng Trên."*
+**Bưu thiếp từ ga S20** (Cầu thang vô tận): *"Oliver thân mến, cầu thang của chúng tôi không có bậc cuối, nhưng chẳng ai leo quá một phút. Bậc cuối chúng tôi cho thuê. Edmund & Sons, chi nhánh Tầng Trên."*
 
 **Bưu thiếp từ ga C1** (Xưởng sai số nhỏ): *"Bà Rosamund thân mến, thứ gì thừa ra xin bà đừng vứt đi. Bốn mươi năm nay chúng tôi đi tìm bốn cái bánh răng rất nhỏ. Edmund & Sons, chi nhánh Đồ Thừa."*
 

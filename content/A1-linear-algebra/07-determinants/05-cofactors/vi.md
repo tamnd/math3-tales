@@ -223,7 +223,7 @@ Charles Dodgson dạy toán ở Oxford. Năm 1865, ông ra một cuốn sách v�
 
 **Bưu thiếp từ ga F5** (Người thư ký không biết mệt): *"Alice thân mến, bác đã bắt đầu mở tủ của cháu. Bác không biết mệt. Nhưng nghe nói tuần này cháu đã cần đáp số rồi. Edmund & Sons, chi nhánh Văn phòng."*
 
-**Bưu thiếp từ ga A2** (Những chiều vô hình): *"Oliver thân mến, hộp có bốn cạnh thì chẳng có gì phải sợ. Ở đây bọn chú chỉ khổ mỗi chuyện giấy gói thôi. Edmund & Sons, chi nhánh Bưu kiện."*
+**Bưu thiếp từ ga A2** (Những chiều không gian vô hình): *"Oliver thân mến, hộp có bốn cạnh thì chẳng có gì phải sợ. Ở đây bọn chú chỉ khổ mỗi chuyện giấy gói thôi. Edmund & Sons, chi nhánh Bưu kiện."*
 
 **Trong Math3 Handbook:** A1, mục 7.5, định nghĩa `def:minor` và `def:cofactor`, mệnh đề `prop:cofactor-expansion` và thuật toán `alg:det-cofactor`. Dấu trừ mà Oliver quên chính là cái bẫy `pit:cofactor-sign`.
 :::
