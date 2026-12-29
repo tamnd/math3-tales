@@ -1,229 +1,190 @@
 ---
 title: Chiếc đinh vít bí ẩn
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hai đêm liền, ngọn đèn trong khu vườn khóa kín đã gửi sang một trăm tia chớp, cái ngắn cái dài, mà chẳng ai đọc nổi. Alice chép chúng thành một hàng, vòng qua góc trang rồi ngược lên mép, và hai đêm khác nhau ở chín chỗ. Bây giờ là thứ Sáu. Mây ngồi trên đồi, trời sắp mưa, và trưa mai thì sông cấm thuyền. Phải bày các tia chớp ra thôi, mà muốn thế thì giáo sư có một cái bàn rộng.
+Bốn giờ hai mươi, chú mèo Euclid đang nằm trên bàn trong phòng làm việc của giáo sư thì đứng dậy, vươn vai rồi bỏ đi. Chẳng ai hỏi vì sao. Dưới gầm bàn, giáo sư Abel đang nằm giữ cái chân bàn lung lay. Trên mặt bàn, Oliver quỳ gối, tay cầm tuốc nơ vít. Chân bàn lung lay từ lễ Phục sinh, và một chiếc đinh vít dài xuyên qua mặt bàn, ăn xuống chân.
+
+Oliver xoay tuốc nơ vít rất cẩn thận. Đinh vít xoay theo, rồi nhúc nhích, và cậu hài lòng lắm. Sau vòng thứ chín, chiếc đinh vít nằm gọn trong tay cậu. Chân bàn đổ sang một bên, cái bàn đổ theo, rồi đến Oliver, hai lọ mực và ấm trà.
+
+![Hình 1. Cái bàn, một lát trước lúc bốn giờ hai mươi mốt.](figs/01-vi.svg)
+
+::: {.verse}
+**Con mèo xuống kịp lúc**
+
+| Mèo nhìn cậu, nhìn bàn,
+| Nghĩ đúng một giây thôi,
+| Vươn vai rồi nhảy xuống,
+| Ra cửa sổ tìm ngồi.
+|
+| Vít quay sang bên trái,
+| Cứ thế trồi lên cao.
+| Chén trà theo lọ mực
+| Rơi xuống thảm ào ào.
+|
+| Quay phải thì vít xuống,
+| Quay trái thì vít lên.
+| Tay cứ đi vòng mãi,
+| Vít nhớ, chẳng hề quên.
 :::
 
-Hai mươi ba chiếc cúc áo đang nằm trên bàn thì cái bàn cúi chào.
+Từ gầm bàn vọng ra một giọng khô khan: "Ta vẫn đang giữ cái chân bàn đây."
 
-Nó cúi rất từ tốn. Cô Clara đã cho họ mượn hộp cúc, và Alice đang xếp tin nhắn thứ nhất thành từng hàng, cúc đen là dài, cúc trắng là ngắn. Oliver chỉ nghiêng người qua xem thôi. Một góc bàn hạ xuống, lễ phép như một bác bồi bàn. Mấy chiếc cúc đi theo. Cái hộp đi theo mấy chiếc cúc.
+Đinh vít lạ ở chỗ ấy. Bàn tay cứ xoay vòng, lúc nào cũng trong một vòng tròn phẳng. Thế mà đinh vít lại đi lên hoặc đi xuống, trong khi lên và xuống chẳng hề nằm trong vòng tròn ấy. Làm sao một chuyển động xoay trong mặt phẳng lại chỉ được một hướng đi ra ngoài mặt phẳng?
 
-Rồi im phăng phắc, trừ một chiếc cúc trắng còn lăn thêm một lúc nữa.
+## Vòng xoay và hướng thứ ba
 
-"Nó hay thế đấy," giáo sư nói. "Từ thời ông nội của ông cơ."
+Các đinh vít thông thường đều được tiện ren theo cùng một kiểu. Hãy nhìn đinh vít từ trên xuống. Xoay theo chiều kim đồng hồ thì vít ăn xuống gỗ. Xoay ngược chiều kim đồng hồ thì vít trồi lên. Oliver đã xoay ngược chiều kim đồng hồ.
 
-Alice nhìn xuống sàn. Cúc nằm dưới ghế, dưới giá sách, và trong cả hai chiếc dép của giáo sư. "Nó vừa mới bắt đầu giống một cái gì đó," cô nói.
+Không có đinh vít, ta vẫn mang theo được quy tắc này. Hãy nắm bàn tay phải lại như đang cầm một cây gậy rồi duỗi ngón cái ra. Nếu các ngón tay cuộn theo chiều xoay thì ngón cái chỉ hướng đinh vít đi. Đó là **quy tắc bàn tay phải**. Bàn tay trái thì chỉ ngược. Oliver thử ngay bằng tay trái, vì tay phải còn cầm chiếc đinh vít.
 
-"Giống cái gì?" Oliver hỏi.
+| Chiều xoay, nhìn từ trên xuống | Đinh vít | Ngón cái tay phải |
+|---|---|---|
+| Ngược chiều kim đồng hồ | Trồi lên khỏi gỗ | Chỉ lên |
+| Theo chiều kim đồng hồ | Ăn xuống gỗ | Chỉ xuống |
 
-"Em không biết! Nó *vừa mới bắt đầu* mà!"
+![Hình 2. Bàn tay phải, chiếc đinh vít đi ra và chiếc đinh vít đi vào.](figs/02-vi.svg)
 
-## Sang phải là chặt
+Bây giờ thay vòng xoay bằng hai mũi tên trên mặt bàn. Từ cùng một điểm vẽ $\mathbf u=(2;0;0)$ và $\mathbf v=(1;3;0)$. Thành phần thứ ba là độ cao so với mặt bàn, ở đây bằng 0. Đi theo góc nhỏ từ $\mathbf u$ sang $\mathbf v$ là một vòng xoay ngược chiều kim đồng hồ. Vậy cặp mũi tên này có một hướng thứ ba, và hướng ấy đi lên.
 
-Cái chân ở góc ấy to bằng cánh tay Oliver. Lên đến trên, nó biến thành một con ốc gỗ, con ốc xuyên qua mặt bàn rồi ló ra ở phía bên kia. Ở đó người ta thấy cái đầu tròn của nó, có một rãnh ngang, như một đồng xu bằng gỗ. Nó lỏng. Giữa chân bàn và mặt bàn có một khe hở, đút lọt một ngón tay.
+Ta tìm một mũi tên $\mathbf w=(w_1;w_2;w_3)$ vuông góc với cả hai. Hai mũi tên vuông góc khi tích vô hướng của chúng bằng 0. Với $\mathbf u$, ta được $2w_1=0$, nên $w_1=0$. Với $\mathbf v$, ta được $w_1+3w_2=0$, nên $w_2=0$. Chỉ còn lại $(0;0;w_3)$. Mũi tên ấy đứng thẳng trên mặt bàn. Nhưng nó vẫn có thể dài hay ngắn, chỉ lên hay chỉ xuống.
 
-"Vậy là nó phải đi lên," Oliver nói.
+## Hai điều phải chọn
 
-"Nó phải đi lên," giáo sư nói. Ông cởi áo khoác. Họ kê dưới mỗi cái chân tử tế một cuốn sách dày, để cái chân thứ tư treo lơ lửng, rồi chui xuống gầm bàn nằm ngửa ra. "Có một câu người xưa dặn," giáo sư nói vào bóng tối. "Sang phải là chặt."
+Vậy còn hai điều chưa định, và các nhà toán học đã quy ước như sau. Bàn tay phải chọn phía. Còn độ dài thì bằng diện tích hình bình hành do hai mũi tên tạo thành, giống như tấm thảm căng giữa chúng. Mũi tên này gọi là **tích có hướng** của $\mathbf u$ và $\mathbf v$, ký hiệu là $\mathbf u\times\mathbf v$.
 
-Cái chân cứng đơ, mà họ chỉ có tay không để vặn. Thế là hai ông cháu thay phiên nhau, lúc nào cũng sang phải. Suốt một tiếng đồng hồ chẳng nghe thấy gì ngoài tiếng thở, và thỉnh thoảng một từ mà giáo sư xin Oliver quên giùm. Alice bò khắp phòng nhặt cúc. Nhặt xong sau chiếc giá cuối cùng, cô thử đút ngón tay vào khe hở.
+Tấm thảm của ta có đáy 2 và chiều cao 3, nên diện tích bằng 6. Tích có hướng chỉ lên:
 
-Lọt hai ngón.
+$$\mathbf u\times\mathbf v=(0;0;6),\qquad \mathbf v\times\mathbf u=(0;0;-6)$$
 
-"Nó đang đi *xuống*," cô nói.
+Nếu đi từ $\mathbf v$ sang $\mathbf u$, các ngón tay cuộn theo chiều ngược lại và ngón cái chỉ xuống. Vậy thứ tự rất quan trọng: $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. Với các con số, ta đổi chỗ hai thừa số thoải mái. Ở đây đổi chỗ thì được mũi tên ngược lại, và tai họa của cái bàn chính là ở đó.
 
-"Làm gì có chuyện đó," Oliver nói từ bên dưới. "Mọi người đang vặn sang phải mà."
+![Hình 3. Tấm thảm của hai mũi tên. u × v chỉ lên, còn v × u chỉ xuống.](figs/03-vi.svg)
 
-Alice nhìn lên mặt bàn. Đồng xu gỗ đang chuyển động, và cái rãnh trên nó quay như kim đồng hồ. Nhưng là chiếc kim của một cái đồng hồ đã chán làm đồng hồ. "Hai ông cháu đang vặn sang trái!" cô kêu lên. "Em nhìn thấy rõ ràng!"
+## Cách tính
 
-"Sang phải!"
+Với những mũi tên không nằm phẳng trên bàn, ta có một công thức. Nó được lập ra để có đủ cả hai góc vuông:
 
-"Sang *trái*!"
+$$\mathbf u\times\mathbf v=(u_2v_3-u_3v_2;\ \ u_3v_1-u_1v_3;\ \ u_1v_2-u_2v_1)$$
 
-![Hình 1. Thứ Sáu, gần trưa. Ba chân bàn đứng trên sách, còn chân thứ tư treo lơ lửng.](figs/1-table.svg)
+Muốn tính thành phần nào của kết quả, hãy che thành phần ấy ở cả hai mũi tên rồi nhân chéo hai cặp còn lại. Riêng ở thành phần giữa, hai dấu đổi cho nhau. Alice thử với $(1;1;2)\times(2;0;0)$:
 
-"Thế thì em xuống đây mà nhìn!" Oliver hét, rồi cậu phóng ra khỏi gầm bàn. Alice nằm vào chỗ của cậu, còn cậu trèo lên ghế nhìn từ trên xuống. Giáo sư thì không ai hỏi đến, nên ông cứ vặn tiếp.
+| Thành phần | Che đi | Phép tính | Kết quả |
+|---|---|---|---:|
+| Thứ nhất | 1 và 2 | $1\cdot0-2\cdot0$ | 0 |
+| Thứ hai | 1 và 0 | $2\cdot2-1\cdot0$ | 4 |
+| Thứ ba | 2 và 0 | $1\cdot0-1\cdot2$ | −2 |
 
-Một lúc lâu không ai nói gì.
+Vậy tích là $(0;4;-2)$. Phép tính nào kiểu này cũng thử lại được. Tích vô hướng với $(1;1;2)$ là $4-4=0$, với $(2;0;0)$ cũng bằng 0. Lúc nào cũng vậy. Khai triển $\mathbf u\cdot(\mathbf u\times\mathbf v)$, ta được sáu tích của ba con số, chẳng hạn $u_1u_2v_3$, và mỗi tích xuất hiện một lần với dấu cộng, một lần với dấu trừ.
 
-"Bây giờ nó sang phải," Alice nói từ dưới gầm.
+Công thức cũng cho đúng độ dài. Bình phương ba thành phần rồi sắp xếp lại, ta được
 
-"Bây giờ nó sang trái," Oliver nói từ trên ghế. Cậu nhảy xuống, ngó vào gầm bàn, rồi lại trèo lên. "Nhưng ông có đổi *gì* đâu!"
+$$\|\mathbf u\times\mathbf v\|^2=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2$$
 
-![Hình 2. Một vòng quay, hai mặt đồng hồ. Ai nằm dưới thì thấy chân bàn quay theo chiều kim đồng hồ. Ai đứng trên thì thấy nó quay ngược chiều kim đồng hồ.](figs/2-clocks.svg)
+Ta bỏ qua phần sắp xếp. Nó dài nhưng không có mẹo gì. Nếu $\theta$ là góc giữa hai mũi tên thì $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. Vì vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$. Tấm thảm có đáy $\|\mathbf u\|$ và chiều cao $\|\mathbf v\|\sin\theta$, mà tích của hai số này chính là diện tích của nó.
 
-## Ngón tay cái
+Nếu hai mũi tên cùng phương, tấm thảm không còn bề ngang và tích là $\mathbf 0$. Phải như vậy thôi, vì hai mũi tên cùng phương không cho biết xoay về phía nào, và có rất nhiều hướng vuông góc với cả hai.
 
-"Câu ấy dở tệ," Alice nói. Bây giờ cô ngồi trên sàn, tóc đầy bụi. "Nó chỉ đúng với người nằm dưới gầm."
+![Hình 4. Diện tích bằng đáy nhân chiều cao. Với hai mũi tên cùng phương, tấm thảm chẳng còn gì.](figs/04-vi.svg)
 
-Giáo sư cũng đã chui ra. Ông tìm con dao nhíp, rồi tìm một quả táo. "Thế các cháu muốn chân bàn đi đâu?" ông hỏi.
+Còn một cái bẫy nữa, và Oliver là người giẫm phải. Cậu dời dấu ngoặc trong tích của ba mũi tên, như vẫn làm với các con số. Cho $\mathbf f=(1;0;0)$ chỉ ra phía trước và $\mathbf l=(0;1;0)$ chỉ sang trái. Khi đó $\mathbf f\times\mathbf l$ chỉ lên, còn $\mathbf f\times(\mathbf f\times\mathbf l)=(0;-1;0)$ chỉ sang phải. Nhưng $(\mathbf f\times\mathbf f)\times\mathbf l=\mathbf 0$, vì $\mathbf f$ cùng phương với chính nó. Dấu ngoặc phải ở nguyên chỗ của mình.
 
-"Đi lên ạ!" cả hai cùng nói.
+## Bút chì cho mọi tờ giấy, và một chiếc hộp
 
-"À," giáo sư nói. "Vậy là cũng có một chuyện mà hai cháu đồng ý với nhau."
+Tích có hướng trước hết giúp ích cho hình học. Lấy hai mũi tên khác phương trong một mặt phẳng, tích có hướng của chúng là một vector pháp tuyến, tức là mũi tên vuông góc với mặt phẳng ấy. Trong mái kính của đài quan sát có hai mũi tên $(-3;2;0)$ và $(-3;0;1)$, và tích của chúng là $(2;3;6)$. Thế là phương trình của mái kính bắt đầu bằng $2x+3y+6z$. Từ nay không ai phải đoán vector pháp tuyến nữa.
 
-Oliver nghĩ về câu ấy. Cậu lấy trên giá xuống một hộp đinh vít, loại bằng sắt bình thường, và vặn thử một chiếc vào miếng táo. "Lạ thật," cậu nói. "Tay anh thì cứ quay vòng vòng. Còn chiếc đinh vít lại đi thẳng."
+Tích có hướng còn đo được một chiếc hộp. Dựng mũi tên thứ ba $\mathbf w=(1;1;2)$ nghiêng nghiêng trên tấm thảm. Ba mũi tên tạo thành một chiếc hộp xiên, như chồng sách bị ai đẩy lệch. Thể tích của hộp bằng diện tích tấm thảm nhân chiều cao, mà chiều cao chỉ là phần của $\mathbf w$ theo hướng $\mathbf u\times\mathbf v$. Tích vô hướng lấy ra đúng phần ấy:
 
-Cậu xoay miếng táo lại, để chiếc đinh vít đi về phía mình. Cậu giơ miếng táo lên quá đầu và vặn từ dưới lên. Lúc nào cậu cũng cầm bằng tay phải, các ngón tay vòng quanh nó, còn ngón cái thì nằm dọc theo nó. Và rồi cậu thấy.
+$$(\mathbf u\times\mathbf v)\cdot\mathbf w=(0;0;6)\cdot(1;1;2)=12$$
 
-"Nó đi theo ngón cái của anh," cậu nói. "Alice ơi! Lúc nào cũng thế! Nhìn từ đâu cũng vậy. Các ngón tay cho biết nó quay thế nào, còn ngón cái cho biết nó đi đâu. Một vòng quay, một mũi tên. Em có trồng cây chuối cũng thế!"
+![Hình 5. Chiếc hộp xiên. Thể tích bằng diện tích 6 nhân chiều cao 2.](figs/05-vi.svg)
 
-Alice cầm lấy chiếc đinh vít và thử, khi thì ngón cái chỉ lên, khi thì chỉ xuống, khi thì chỉ vào giáo sư. Đúng thế thật.
+Đó là **tích hỗn tạp** của ba vector. Nếu $\mathbf w$ nằm ở phía bên kia tấm thảm thì tích mang dấu trừ, và thể tích là con số bỏ dấu đi. Nếu tích bằng 0 thì chiếc hộp bẹp dí, tức là ba mũi tên cùng nằm trong một mặt phẳng.
 
-"Vậy làm lại từ đầu nhé," cô nói. "Chân bàn phải đi lên. Ngón cái chỉ lên." Cô giơ ngón cái tay phải cạnh chân bàn và nhìn xem các ngón kia cuộn về đâu. "Vậy nó phải quay *thế này*."
+## Oliver và cánh cửa
 
-Họ nhìn các ngón tay của cô. Đó đúng là chiều mà Oliver và giáo sư đã vặn suốt một tiếng đồng hồ.
+Oliver định đi lấy giẻ lau thảm. Cậu chạy ra cửa và đẩy hết sức vào chỗ sát bản lề. Cánh cửa mở ra chậm rì như cửa trong một giấc mơ.
 
-Bây giờ thì còn tệ hơn trước. Quy tắc đúng, và ai nhìn từ đâu cũng không quan trọng nữa. Chiều quay cũng đúng. Thế mà chân bàn lại đi xuống. Có cái gì không ổn ở đây? Bạn hãy nhìn hai con ốc trong Hình 3. Một là chiếc đinh vít trong hộp, một là chân bàn. Rồi hãy đọc tiếp.
+Một lực làm cửa quay dễ hơn khi nó tác dụng ở xa bản lề. Đại lượng đo tác dụng làm quay ấy gọi là **mômen lực**, và nó cũng là một tích có hướng: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Ở đây $\mathbf r$ đi từ bản lề đến bàn tay, còn $\mathbf F$ là lực của bàn tay. Lực đo bằng niutơn, viết tắt là N, và 10 niutơn xấp xỉ trọng lượng của một lít nước.
 
-![Hình 3. Bên trái là chiếc đinh vít trong hộp, bên phải là chân bàn. Bàn tay nào cũng giơ ngón cái lên.](figs/3-screws.svg)
+| Tay đẩy ở đâu, theo hướng nào | Khoảng cách | Lực | Mômen lực |
+|---|---:|---:|---:|
+| Ở tay nắm, vuông góc với cánh cửa | 0,8 m | 10 N | 8 |
+| Sát bản lề, vuông góc với cánh cửa | 0,1 m | 10 N | 1 |
+| Sát bản lề, vuông góc với cánh cửa | 0,1 m | 80 N | 8 |
+| Ở tay nắm, hướng về phía bản lề | 0,8 m | 10 N | 0 |
 
-## Tấm gương
+![Hình 6. Cánh cửa nhìn từ trên xuống. Tấm thảm giữa r và F cho biết mômen lực.](figs/06-vi.svg)
 
-Oliver lại nằm dưới gầm bàn. Khe hở rộng bằng hai ngón tay, và đó là cái được của một tiếng đồng hồ mất toi: lần đầu tiên người ta nhìn thấy đường ren. Cậu giơ chiếc đinh vít sắt bên cạnh nó. Cậu đưa lại gần hơn. Rồi cậu cười to đến nỗi cộc đầu vào bàn.
+Mômen lực là diện tích tấm thảm giữa $\mathbf r$ và $\mathbf F$. Sát bản lề thì tấm thảm hẹp, nên Oliver phải dùng lực gấp tám lần. Còn đẩy về phía bản lề thì hai mũi tên cùng phương, chẳng có gì quay cả. Thế bản thân mũi tên $\boldsymbol\tau$ thì sao? Nó nằm dọc theo bản lề, chỉ lên hoặc chỉ xuống, và cho biết cửa quay về bên nào. Lại đúng là chuyện chiếc đinh vít. Chuyển động quay diễn ra trong một mặt phẳng, và một mũi tên vuông góc với mặt phẳng ấy nói lên tất cả. Người ta tả chuyển động quay của bánh xe, con quay và các hành tinh theo cách này.
 
-"Nó nghiêng ngược!" cậu gọi. "Trên cái bằng sắt, các rãnh đi lên về bên phải. Trên chân bàn, chúng đi lên về bên trái! Mình chẳng sai gì cả. Đây là *con ốc trong gương*!"
+## Con đường đã đi
 
-"Hay là anh cầm ngược đầu cái của anh?" Alice nói.
+![Hình 7. Từ chiếc đinh vít đến cánh cửa.](figs/07-vi.svg)
 
-Cậu quay ngược đầu chiếc đinh vít. Các rãnh vẫn đi lên về bên phải. Cậu quay lại như cũ, chúng cũng vẫn đi lên về bên phải.
+Sáu giờ, cái bàn lại đứng trên bốn chân. Người xoay vít lần này là Alice, theo chiều kim đồng hồ. Chú mèo quay về nằm đúng chỗ cũ, và cô đọc:
 
-"Không ăn thua," cậu nói. "Muốn xoay kiểu gì thì xoay. Phải kéo nó xuyên qua gương mới được." Rồi cậu đưa bàn tay *trái* ra, nắm quanh chân bàn, ngón cái chỉ lên, và vặn theo chiều các ngón tay cuộn lại. Khe hở hẹp đi một chút. Chỉ bằng cái móng tay thôi, nhưng nó hẹp đi.
+::: {.verse}
+**Mũi tên thứ ba**
 
-"Cái bàn này do ông nội của ông đóng," giáo sư nói, vẻ nghĩ ngợi. "Cụ không chịu được chuyện người ta mượn chân bàn của cụ."
-
-## Cái lỗ chẳng để làm gì
-
-Mọi việc suôn sẻ cho đến khi khe hở chỉ còn mỏng bằng đồng xu. Rồi chân bàn kẹt cứng. Oliver vặn đến tuột cả tay, giáo sư vặn đến tuột cả kính.
-
-"Cái lỗ này để làm gì ạ?" Alice hỏi.
-
-Có một cái lỗ xuyên ngang qua chân bàn, ở ngay dưới mặt bàn một chút. "Chẳng để làm gì," giáo sư nói. "Xưa nay nó vẫn ở đấy."
-
-Alice đi ra rồi quay lại với cây chổi. Cán chổi lọt vào cái lỗ như thể hai thứ đã quen nhau từ lâu lắm.
-
-Oliver nắm cán chổi sát chân bàn, vì cái cần quay nằm ở đó mà, rồi đẩy. Chẳng có gì xảy ra. "Ra ngoài nữa đi," Alice nói. "Tay nắm cửa có ai gắn cạnh bản lề đâu." Cậu ra tận đầu cán và đẩy hết sức, theo cái hướng mà cậu đang tình cờ đứng. Chân bàn kêu kẹt kẹt, nhưng không nhúc nhích. Rồi cậu đẩy *dọc* theo cán chổi, về phía chân bàn. Đấy chỉ là thử thôi, và nhờ nó mà cậu có một cục u đến tận Chủ nhật.
-
-"Anh đứng xa đủ rồi," Alice nói, "nhưng anh đẩy chéo. Một phần chạy dọc theo cán chổi, mà phần ấy chẳng làm gì cả. Như bác Ivo ấy! Có điều ngược lại. Lần này phải là phần *vuông góc* với cán thì mới tính!"
-
-Cô nhích khuỷu tay cậu đi một chút. Cậu đẩy lần nữa, không mạnh hơn lần trước.
-
-*Cạch*, chân bàn nói.
-
-![Hình 4. Cây chổi trong cái lỗ chẳng để làm gì. Oliver ở đầu cán, Alice ở cạnh khuỷu tay cậu.](figs/4-broom.svg)
-
-Họ rút mấy cuốn sách ra. Cái bàn đứng yên. Oliver tựa lên nó, một khuỷu tay, rồi hai khuỷu tay. Rồi cậu nằm hẳn lên bàn. Nó đứng ra dáng một cái bàn.
-
-::: {.play #screw}
-![](figs/play-still.svg)
-
-**Mũi tên thứ ba.** Bạn nhìn cây chổi từ trên xuống. Di chuyển bàn tay dọc theo cán và xoay hướng đẩy. Mũi tên thứ ba sẽ mọc lên khỏi mặt bàn hoặc cắm xuống dưới. Trên giấy, bạn vẽ một cái cán dài 12 ô, ở đầu cán vẽ một mũi tên dài 10 ô theo hướng nào tùy bạn. Vẽ thêm cho thành hình bình hành rồi đếm số ô bên trong. Khi nào được nhiều ô nhất, và khi nào không được ô nào?
+| Hai mũi tên nằm phẳng,
+| Mũi thứ ba đứng lên.
+| Bàn tay phải cuộn lại,
+| Ngón cái chỉ đúng bên.
+|
+| Muốn biết nó dài mấy,
+| Đo diện tích thảm hoa.
+| Hai mũi mà cùng hướng
+| Thì số không hiện ra.
+|
+| Đổi chỗ thì đổi dấu,
+| Dời ngoặc cũng sai luôn.
+| Đẩy cửa thì tìm nắm,
+| Đẩy bản lề chỉ buồn.
 :::
+
+Phép nhân này sống trong không gian ba chiều. Trên một mặt giấy phẳng, mũi tên thứ ba không có chỗ đứng. Oliver hỏi ngay điều ngược lại. Nếu có bốn chiều, hay một trăm chiều, thì sao? Giáo sư bảo ngay sáng nay ông vừa bắt tay một sinh vật sống trong một trăm chiều, rồi ông đi tìm một cái ghế khô.
 
 ## Bí mật toán học
 
-Ở đây có hai mũi tên. Mũi tên thứ nhất, $\mathbf{r}$, đi từ giữa chân bàn đến bàn tay. Mũi tên thứ hai, $\mathbf{F}$, là lực đẩy. Hai mũi tên ấy tạo ra mũi tên thứ ba, gọi là **tích có hướng** của chúng, $\mathbf{r}\times\mathbf{F}$. Nó có ba tính chất, và ba điều ấy gộp lại thì chỉ còn đúng một mũi tên.
+> **Tích có hướng** của $\mathbf u$ và $\mathbf v$ trong $\mathbb R^3$: $\mathbf u\times\mathbf v=(u_2v_3-u_3v_2;\ u_3v_1-u_1v_3;\ u_1v_2-u_2v_1)$.
+>
+> **Hướng:** $\mathbf u\times\mathbf v$ vuông góc với cả $\mathbf u$ và $\mathbf v$. Nếu tích khác $\mathbf 0$, bàn tay phải cho biết nó chỉ về phía nào.
+>
+> **Độ dài:** $\|\mathbf u\times\mathbf v\|=\|\mathbf u\|\,\|\mathbf v\|\sin\theta$ là diện tích hình bình hành, trong đó $\theta$ là góc giữa $\mathbf u\neq\mathbf 0$ và $\mathbf v\neq\mathbf 0$.
+>
+> **Quy tắc:** $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. Tích bằng $\mathbf 0$ đúng khi một trong hai vector là bội của vector kia. Nói chung, $\mathbf u\times(\mathbf v\times\mathbf w)\neq(\mathbf u\times\mathbf v)\times\mathbf w$.
+>
+> **Tích hỗn tạp:** $(\mathbf u\times\mathbf v)\cdot\mathbf w$ là thể tích chiếc hộp của ba mũi tên, có kèm dấu.
 
-- Nó vuông góc với cả hai mũi tên kia.
-- Độ dài của nó là diện tích hình bình hành dựng trên hai mũi tên kia. Viết bằng chữ thì là $\lVert\mathbf{r}\rVert\,\lVert\mathbf{F}\rVert\sin\theta$, trong đó $\theta$ là góc giữa chúng.
-- Cho các ngón tay phải cuộn từ mũi tên thứ nhất sang mũi tên thứ hai. Khi ấy ngón cái chỉ phía của nó.
+Dấu nhân chéo × biến hai mũi tên thành một mũi tên, còn dấu chấm cho một con số. Chỉ số nhỏ đếm các thành phần: $u_2$ là thành phần thứ hai của $\mathbf u$. Chữ $\theta$, đọc là têta, là một góc từ 0° đến 180°. Sách phổ thông Việt Nam còn viết tích có hướng là $[\mathbf u,\mathbf v]$.
 
-![Hình 5. Ba lần đẩy, lần nào cũng 100 niutơn, nhìn từ trên xuống. Phần tô màu cho biết mỗi lần làm chân bàn quay mạnh đến đâu.](figs/5-areas.svg)
+## Sổ tay của Alice
 
-| Bàn tay | Lực đẩy | Mũi tên thứ ba |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| cách 0,3 m, $(0{,}3;0;0)$ | vuông góc, $(0;-100;0)$ | $(0;0;-30)$ |
-| cách 1,2 m, $(1{,}2;0;0)$ | chéo, $(60;-80;0)$ | $(0;0;-96)$ |
-| cách 1,2 m, $(1{,}2;0;0)$ | dọc theo cán, $(-100;0;0)$ | $(0;0;0)$ |
-| cách 1,2 m, $(1{,}2;0;0)$ | vuông góc, $(0;-100;0)$ | $(0;0;-120)$ |
+| Quy tắc bàn tay phải | Ngón cái và chiếc đinh vít | Chọn một trong hai phía |
+| Tích có hướng | Mũi tên đứng vuông góc trên hai mũi tên khác | Tìm vector pháp tuyến của mặt phẳng |
+| Độ dài của tích | Tấm thảm giữa hai mũi tên | Tính diện tích, và xem hai mũi tên có cùng phương không |
+| Tích hỗn tạp | Chồng sách bị đẩy lệch | Tính thể tích, và xem ba mũi tên có cùng nằm trong một mặt phẳng không |
+| Mômen lực | Bàn tay đặt ở tay nắm cửa | Cho biết lực làm quay mạnh đến đâu và quanh trục nào |
 
-Vòng cuối cùng cần 100, nên 96 chưa đủ. Dấu trừ nói rằng mũi tên chỉ xuống dưới. Một con ốc thường thì đã đi theo nó. Con ốc ren trái đi ngược lại, và vì thế chân bàn đi lên.
+## Thử nghĩ xem
 
-Ba con số của mũi tên thứ ba tính được từ các con số của hai mũi tên kia:
+1. Hãy tính $(1;2;0)\times(3;1;0)$. Vì sao mũi tên ấy chỉ xuống?
+2. Hai mũi tên có tích có hướng bằng $\mathbf 0$, mà không mũi tên nào là $\mathbf 0$. Bạn biết gì về chúng?
+3. Vì sao tay nắm cửa nằm ở phía xa bản lề mà không nằm sát bản lề?
 
-$$(a_1;a_2;a_3)\times(b_1;b_2;b_3)=(a_2b_3-a_3b_2;\;a_3b_1-a_1b_3;\;a_1b_2-a_2b_1)$$
-
-Mỗi chỗ bỏ qua số của chính mình và dùng hai số còn lại. Nếu bạn đổi chỗ $\mathbf{a}$ và $\mathbf{b}$, hiệu nào cũng bị trừ ngược, và mũi tên đổi sang phía bên kia:
-
-$$\mathbf{b}\times\mathbf{a}=-(\mathbf{a}\times\mathbf{b})$$
-
-Với những con số quen thuộc thì $3\cdot5$ cũng bằng $5\cdot3$. Còn ở đây phải nói rõ mũi tên nào đứng trước.
-
-Và bây giờ đến hai con đường đêm qua, hai con đường đã trượt qua nhau trên không trung. Mũi tên của chúng là $(1;10;-2)$ và $(1;20;1)$. Công thức cho $(50;-3;10)$, và mũi tên này vuông góc với cả hai con đường. Bạn kiểm tra được bằng tích vô hướng: $50-30-20=0$ và $50-60+10=0$. Đường ngắn nhất từ con đường này sang con đường kia đi đúng theo hướng ấy.
-
-## Thử tại nhà: một cái nắp, hai mặt đồng hồ
-
-Bạn cần một chiếc lọ thủy tinh trong, đã rửa sạch, có nắp vặn. Mở ra, đóng lại, và nhìn nắp lọ từ trên xuống. Nó đóng theo chiều kim đồng hồ. Bây giờ giơ chiếc lọ lên quá đầu, nhìn cái nắp qua đáy lọ, và đóng lại lần nữa. Nó đóng ngược chiều kim đồng hồ! Rồi bạn để bàn tay phải bên cạnh, ngón cái chỉ theo hướng cái nắp đi khi đóng lại. Các ngón tay có cuộn đúng chiều nắp quay không, cả khi ở trên đầu lẫn khi ở trên bàn?
-
-Sau đó bạn ra chỗ cánh cửa và đẩy nó mở ra bằng một ngón tay. Một lần ở chỗ tay nắm, một lần cách bản lề một gang tay. Khi làm, đừng để tay kia bám vào khung cửa.
-
-## Câu đố
-
-1. Tính $(-3;2;0)\times(-3;0;1)$. Dùng tích vô hướng kiểm tra xem mũi tên của bạn có vuông góc với cả hai không. Nếu đổi chỗ hai mũi tên thì được gì?
-2. Một cánh buồm là hình tam giác có ba góc ở $(0;0)$, $(1;2)$ và $(3;1)$, tính bằng mét. Nó rộng bao nhiêu? Bạn hãy cho mỗi góc thêm con số thứ ba là 0, rồi dùng tích có hướng.
-3. Cô Clara đứng trên thang, vặn một chiếc bóng đèn vào đui đèn trên trần nhà. Ren của nó là loại thường. Theo mắt cô thì cô vặn theo hay ngược chiều kim đồng hồ? Còn con chuột nhìn xuống qua cái lỗ trên trần thì thấy gì?
-
-::: answers
-**1.** $(2;3;6)$, vì $2\cdot1-0\cdot0=2$, $0\cdot(-3)-(-3)\cdot1=3$ và $(-3)\cdot0-2\cdot(-3)=6$. Kiểm tra: $-6+6+0=0$ và $-6+0+6=0$. Đổi chỗ thì được $(-2;-3;-6)$. **2.** Tích có hướng của $(1;2;0)$ và $(3;1;0)$ là $(0;0;-5)$. Độ dài 5 của nó là diện tích hình bình hành, còn tam giác bằng một nửa: 2,5 mét vuông. Dấu trừ chỉ cho biết ta đang nhìn cánh buồm từ phía nào. **3.** Bóng đèn phải đi lên, nên ngón cái tay phải chỉ lên. Cô Clara nhìn từ dưới, như Oliver nằm dưới gầm bàn, và cô vặn theo chiều kim đồng hồ. Con chuột nhìn từ trên xuống, nên nó thấy bóng đèn quay ngược chiều kim đồng hồ.
+::: {.answers}
+**Lời giải.** 1. Đó là $(0;0;1\cdot1-2\cdot3)=(0;0;-5)$. Nhìn từ trên xuống, đi theo góc nhỏ từ $(1;2;0)$ sang $(3;1;0)$ là xoay theo chiều kim đồng hồ, và khi ấy ngón cái tay phải chỉ xuống. 2. Tấm thảm giữa chúng có diện tích bằng 0. Vậy chúng cùng phương, mũi tên này là bội của mũi tên kia. Chúng có thể chỉ về hai hướng ngược nhau. 3. Mômen lực bằng khoảng cách nhân với phần lực vuông góc với cánh cửa. Ở xa bản lề, chỉ cần một lực nhỏ là đủ.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Ốc ren trái chẳng dính dáng gì đến người thuận tay trái, và làm nó cũng không khó hơn loại kia. Hầu hết ốc vít trên đời đều vặn sang phải, chỉ vì mọi người đã thỏa thuận với nhau như thế. Ông nội của giáo sư thì có lý do riêng. Bàn tay phải trong quy tắc của tích có hướng cũng là một thỏa thuận. Nếu sách nào cũng dùng tay trái thì mũi tên thứ ba nào cũng chỉ sang phía bên kia, còn cái bàn thì vẫn đứng vững. Những con số trong cột thứ ba là niutơn mét. Một cái chân bàn bằng gỗ cần bao nhiêu thì còn tùy gỗ, tùy thời tiết và tùy xà phòng. Và hai người vặn một thứ gì suốt một tiếng đồng hồ thì thỉnh thoảng cũng phải ngó nó một cái. Chắc là thế.
+**Câu hỏi mỗi buổi sáng.** Khoảng năm 1843, sáng nào các con của William Rowan Hamilton cũng hỏi ông một câu: "Bố ơi, bố nhân được các bộ ba chưa?" Ông đành trả lời rằng ông mới chỉ biết cộng và trừ chúng. Ngày 16 tháng 10 năm 1843, khi đi dạo dọc kênh Hoàng Gia ở Dublin, ông lại tìm ra phép nhân cho các bộ bốn số, và ông khắc nó lên đá của một cây cầu. Năm 1881, J. Willard Gibbs làm việc với hai phép nhân vector trong không gian. Phép thứ nhất cho một con số, ông gọi là tích thẳng. Phép thứ hai cho một mũi tên, ông gọi là tích lệch và viết bằng dấu nhân chéo. Đó là phép nhân trong truyện này, và nó đúng là nhân các bộ ba.
 
-## Trên bến tàu
+*Nguồn: MacTutor History of Mathematics, Đại học St Andrews, "Hamilton"; J. Miller, Earliest Uses of Symbols of Matrices and Vectors.*
 
-Buổi tối trời mưa lất phất, và họ ngồi trên bến tàu dưới chiếc ô của giáo sư. Ngọn đèn trong vườn không sáng. Cô Clara đã nghe chuyện hai mặt đồng hồ, và cô muốn biết rốt cuộc ai đúng.
+**Chiếc bàn đạp xoay ngược.** Ở xe đạp thông thường, bàn đạp bên phải có ren thuận, tức là rãnh xoắn như ở đinh vít thường. Bàn đạp bên trái có ren cắt theo chiều ngược lại. Muốn vặn vào, phải xoay ngược chiều kim đồng hồ. Đây không phải chuyện tùy hứng, vì trước kia bàn đạp trái mà dùng ren thuận thì cứ tự tuột ra khi người ta đạp xe. Với bàn đạp trái, phải dùng bàn tay trái: các ngón cuộn theo chiều xoay thì ngón cái chỉ hướng bàn đạp đi. Vậy quy tắc bàn tay phải không phải là quy luật của tự nhiên. Đó là một quy ước, như ren của đinh vít thông thường, và mọi người phải cùng giữ.
 
-"Cả hai đứa cháu ạ," Alice nói.
-
-"Chẳng đứa nào ạ," Oliver nói.
-
-::: verse
-| "Sang phải!" dưới gầm một tiếng hô.
-| "Sang trái!" trên bàn cãi thật to.
-| Một vòng, hai chiếc mặt đồng hồ,
-| ai nấy tin mình, chẳng nhường cho.
-| Bỗng có người hỏi: "Đi đâu nhỉ?"
-| "Đi lên!" Trên dưới cùng reo hò.
-:::
-
-Rồi họ đếm cúc bỏ lại vào hộp, để sáng mai bắt tay vào làm cho sớm. Họ đếm hai lần, và họ tìm trong cả hai chiếc dép. Thiếu một chiếc.
-
-"Một chiếc màu trắng," cô Clara nói. "Chiếc nào cô cũng biết mặt."
-
-Không ai đoán được nó ở đâu. Trong góc nhà, cạnh lò sưởi, có cái ổ của mèo. Ổ trống từ hôm thứ Hai. Oliver không thích nhìn nó, nên cậu không nhìn.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Bàn đạp bên trái**
-
-Bạn hãy nhìn một chiếc xe đạp. Bàn đạp bên phải có ren thường, còn bàn đạp bên trái có ren trái. Đó là cách giải quyết một rắc rối có thật: bàn đạp bên trái của người ta cứ tự tháo ra. Trục bàn đạp nằm trong lỗ của nó, hơi rộng một chút xíu, và mỗi vòng đạp nó lại lăn một vòng nhỏ ở trong đó. Lăn theo chiều này thì bản thân nó xoay theo chiều kia. Bạn nắm lỏng một chiếc bút chì trong nắm tay, rồi dùng tay kia đưa đầu bút đi thành vòng tròn. Bạn sẽ thấy chiếc bút xoay trong nắm tay, ngược với vòng tròn.
-
-*Nguồn: Sheldon Brown và John Allen, "Bicycle Pedals", cùng Jobst Brandt, "Left Hand Threads on Bicycles", 2004.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Trận cãi nhau về mũi tên**
-
-Năm 1881, ở Mỹ, Josiah Willard Gibbs in riêng nửa đầu của một cuốn sách nhỏ về mũi tên. Trong đó có hai phép nhân, một phép cho ra con số và một phép cho ra mũi tên. Năm 1890, giáo sư Peter Guthrie Tait ở Scotland viết rằng thứ ấy là "một loại quái vật nửa nọ nửa kia". Ông muốn giữ cách tính cũ với quaternion, trong đó hai phép nhân nằm chung làm một. Tháng Tư năm 1891, Gibbs trả lời rất bình thản trên tạp chí *Nature*. Theo ông, một cuốn sách nhỏ in cho ít người đọc từ nhiều năm trước không phải là chuyện gì quan trọng lắm. Điều đáng bàn là những ý tưởng nào mới là gốc.
-
-*Nguồn: Josiah Willard Gibbs, "On the Rôle of Quaternions in the Algebra of Vectors", Nature 43, 1891.*
-:::
-
-::: links
-**Truyện sau:** 1.7, *Sinh vật sống trong một trăm chiều*, nơi một trăm chiếc cúc áo nhìn lại bạn.
-
-**Quay lại:** 1.5, *Những con đường gặp nhau trên trời*, và khoảng hở giữa hai con đường. Cả 1.4, *Người kéo xe vô ích*, nơi chỉ phần dọc theo con đường mới được tính.
-
-**Bưu thiếp từ ga C8** (Cơ học cổ điển): *"Alice thân mến, cháu lấy mũi tên từ Mặt Trời đến một hành tinh, lấy mũi tên bay của nó, rồi làm ra mũi tên thứ ba. Từ ngày mở cửa đến giờ, nó chưa hề nhúc nhích. Chúng tôi treo áo khoác lên đấy. Edmund & Sons, chi nhánh Đồng hồ trời."*
-
-**Bưu thiếp từ ga A9** (Đại số Lie): *"Oliver thân mến, ở đây thứ gì đổi chỗ cũng đổi dấu. Xin cháu ghi rõ trên từng gói hàng mũi tên nào đứng trước. Chúng tôi đã gửi trả cùng một chiếc ô đến bốn lần. Edmund & Sons, chi nhánh Vòng quay lặng lẽ."*
-
-**Trong Math3 Handbook:** A1, mục 1.6, định nghĩa `def:cross-product`, mệnh đề `prop:cross-orthogonal` về góc vuông và diện tích, nhận xét `rem:right-hand` về bàn tay phải, và mệnh đề `prop:triple-product`, nơi ba mũi tên làm thành thể tích của một chiếc hộp.
-:::
+*Nguồn: S. Brown và J. Allen, Bicycle Pedals, sheldonbrown.com.*

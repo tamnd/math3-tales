@@ -1,139 +1,229 @@
-"""The pictures of A1 1.6. A right hand with its thumb up turns against the clock as seen from above, and an ordinary thread rises to the right."""
-from math import cos, hypot, pi, sin
+"""The seven pictures of A1 1.6: the table, the hand and the screw, the third arrow, the mat, the box, the door, the way."""
+from math import cos, hypot, radians, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, line, person, save
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import DOOR, U, V, W, cross, dot
 
-ROOM, BOARD, DARK, IRON = '#efe3cb', '#b98d58', '#7c5d38', '#a9b2ba'
-
-
-def button(x, y, c, r=5):
-    return f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r*.6}" fill="{c}" stroke="{INK}" stroke-width="1"/>'
-
-
-def lying(who, x, y, s, head):
-    """A person flat on the back, with the head to the right (1) or to the left (-1)."""
-    return f'<g transform="translate({x} {y}) rotate({90*head})">'+person(who, 0, 0, s, -head, 6)+'</g>'
-
-
-def thread(x, y0, y1, r, lean, c, step=9):
-    """A screw from the side. lean is 1 if the grooves rise to the right, and -1 if they rise to the left."""
-    g = f'<rect x="{x-r}" y="{y0}" width="{2*r}" height="{y1-y0}" fill="{c}" stroke="{INK}" stroke-width="1.4"/>'
-    d, y = r*.45, y0+r*.45+2
-    while y < y1-d:
-        g += line(x-r-1.5, y+lean*d, x+r+1.5, y-lean*d, INK, 2.2)
-        y += step
-    return g
-
-
-def tip(u, v, p, q, c, h):
-    """The point of an arrow that comes from (u, v) and ends at (p, q)."""
-    d = hypot(p-u, q-v)
-    a, e = (p-u)/d*h, (q-v)/d*h
-    return f'<path d="M{p+a*.8:.1f} {q+e*.8:.1f} L{p-a*.3-e*.6:.1f} {q-e*.3+a*.6:.1f} L{p-a*.3+e*.6:.1f} {q-e*.3-a*.6:.1f} Z" fill="{c}"/>'
+WALL, WOOD, SKIN, GREEN, STEEL = '#efe3cc', '#9a7b4f', '#f0c8a0', '#3b7d4f', '#8b949b'
+TEXT = {
+    'en': dict(
+        c=',', d='.', against=['against the clock', 'thumb up'], out=['against the clock', 'the screw comes out'], into=['with the clock', 'the screw goes in'], mat='area 6', base='base 2', height='height 3', high='height 2', none='area 0',
+        volume='volume 6 · 2 = 12', torque='torque', hinge='hinge', knob='handle', door=['at the handle', 'close to the hinge', 'towards the hinge'], up='up', down='down', top='table top',
+        road=[('A screw', 'a turn has a side'), ('A third arrow', 'at right angles'), ('Its length', 'the area of the mat'), ('A box', 'the triple product'), ('A door', 'torque')],
+        titles=['Oliver kneels on the table with a screwdriver, the professor lies under it and holds the leg, and the cat walks away', 'A right hand with the thumb up, a screw that turns against the clock and comes out, a screw that turns with the clock and goes in',
+                'On the table top lie u = (2, 0, 0) and v = (1, 3, 0); u x v = (0, 0, 6) stands up and v x u = (0, 0, -6) points down', 'A parallelogram with base 2, height 3 and area 6, and beside it two parallel arrows with area 0',
+                'A crooked box on a mat of area 6 with height 2 and volume 12', 'Three doors from above: a push at the handle, a push close to the hinge, a push towards the hinge, with the torques 8, 1 and 0', 'Five steps: a screw, a third arrow, its length, a box, a door']),
+    'vi': dict(
+        c=';', d=',', against=['ngược chiều kim đồng hồ', 'ngón cái chỉ lên'], out=['ngược chiều kim đồng hồ', 'đinh vít trồi lên'], into=['theo chiều kim đồng hồ', 'đinh vít ăn xuống'], mat='diện tích 6', base='đáy 2', height='cao 3', high='cao 2', none='diện tích 0',
+        volume='thể tích 6 · 2 = 12', torque='mômen lực', hinge='bản lề', knob='tay nắm', door=['ở tay nắm', 'sát bản lề', 'hướng về bản lề'], up='lên', down='xuống', top='mặt bàn',
+        road=[('Đinh vít', 'vòng xoay chọn một phía'), ('Mũi tên thứ ba', 'vuông góc với cả hai'), ('Độ dài', 'diện tích tấm thảm'), ('Chiếc hộp', 'tích hỗn tạp'), ('Cánh cửa', 'mômen lực')],
+        titles=['Oliver quỳ trên bàn cầm tuốc nơ vít, giáo sư nằm dưới gầm giữ chân bàn, còn con mèo bỏ đi', 'Bàn tay phải với ngón cái chỉ lên, đinh vít xoay ngược chiều kim đồng hồ thì trồi lên, xoay theo chiều kim đồng hồ thì ăn xuống',
+                'Trên mặt bàn có u = (2; 0; 0) và v = (1; 3; 0); u x v = (0; 0; 6) đứng thẳng lên và v x u = (0; 0; -6) chỉ xuống', 'Hình bình hành có đáy 2, chiều cao 3, diện tích 6, bên cạnh là hai mũi tên cùng phương có diện tích 0',
+                'Chiếc hộp xiên trên tấm thảm diện tích 6, cao 2, thể tích 12', 'Ba cánh cửa nhìn từ trên xuống: đẩy ở tay nắm, đẩy sát bản lề, đẩy về phía bản lề, với mômen lực 8, 1 và 0', 'Năm bước: đinh vít, mũi tên thứ ba, độ dài, chiếc hộp, cánh cửa']),
+}
 
 
-def ring(x, y, rx, ry, way, c=RED, w=3.2):
-    """The arrow round a standing pole, open at the back. way 1: the front goes to the right."""
-    pts = [(x+rx*cos(a), y+ry*sin(a)) for a in [pi-.35-(pi-.7)*i/16 if way == 1 else .35+(pi-.7)*i/16 for i in range(17)]]
-    (u, v), (p, q) = pts[-2], pts[-1]
-    return '<path d="M'+' L'.join(f'{a:.1f} {b:.1f}' for a, b in pts)+f'" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'+tip(u, v, p, q, c, 7+2.6*w)
+def pair(t, v):
+    return '(' + (t['c'] + ' ').join(str(x).replace('-', '−') for x in v) + ')'
 
 
-def table(x0, x1, y, floor, lift, loose=None, gap=0):
-    """The large table from the side. The leg at loose hangs down by the gap, and the other legs stand on books."""
-    g = ''
-    for x, back in ((x0+70, 1), (x1-88, 1), (x0+20, 0), (x1-28, 0)):
-        w = 18 if back else 24
-        if x == loose:
-            g += thread(x, y+13, y+13+gap+2, 8, -1, BOARD, 7)+f'<rect x="{x-w/2}" y="{y+13+gap}" width="{w}" height="{floor-lift-y-13}" fill="{BOARD}" stroke="{INK}" stroke-width="1.5"/>'
+def turn(s, x, y, rx, ry, colour, against=True):
+    """A flat circle seen from the side, with an arrow head; against the clock when one looks from above."""
+    a, b = (215, -20) if against else (-35, 200)
+    n = 40
+    pts = [(x + rx * cos(radians(a + (b - a) * k / n)), y + ry * sin(radians(a + (b - a) * k / n))) for k in range(n + 1)]
+    s.curve(pts[:-3], colour, 4)
+    (x1, y1), (x2, y2) = pts[-5], pts[-1]
+    k = hypot(x2 - x1, y2 - y1)
+    c, d = (x2 - x1) / k, (y2 - y1) / k
+    s.poly([(x2 + 6 * c, y2 + 6 * d), (x2 - 9 * c - 8 * d, y2 - 9 * d + 8 * c), (x2 - 9 * c + 8 * d, y2 - 9 * d - 8 * c)], colour)
+
+
+def screw(s, x, y, deep):
+    """A wood screw; (x, y) is the middle of the wood surface, deep is the length of the screw in the wood."""
+    top = y + deep - 118
+    s.rect(x - 7, top + 16, 14, 84, STEEL, INK, 1.2)
+    s.poly([(x - 7, top + 100), (x + 7, top + 100), (x, top + 118)], STEEL, INK, 1.2)
+    for k in range(7):
+        s.line(x - 10, top + 34 + 12 * k, x + 10, top + 26 + 12 * k, INK, 2)
+    s.poly([(x - 21, top), (x + 21, top), (x + 8, top + 16), (x - 8, top + 16)], STEEL, INK, 1.5)
+    s.rect(x - 4, top - 1, 8, 5, INK)
+
+
+def table(t, num):
+    s = Sheet(700, 410)
+    s.rect(0, 0, 700, 410, WALL)
+    s.rect(0, 336, 700, 74, '#c9a26b')
+    s.rect(560, 60, 90, 110, '#dfeef7', INK, 3)
+    s.line(605, 60, 605, 170, INK, 2)
+    for x, lean in ((160, 0), (400, 9)):
+        s.add(f'<g transform="rotate({lean} {x} 212)"><path d="M{x - 9} 212L{x - 7} 356H{x + 7}L{x + 9} 212Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/></g>')
+    s.rect(112, 196, 350, 18, '#b18d5c', INK, 2, 3)
+    s.add(f'<g transform="translate(296 372) rotate(90)">{kit.person("abel", 0, 0, .86, -1, 12)}</g>')
+    # the screw is nearly out of the table top
+    s.rect(397, 168, 7, 28, STEEL, INK, 1.2)
+    s.poly([(391, 160), (410, 160), (404, 168), (397, 168)], STEEL, INK, 1.2)
+    s.line(400, 159, 400, 132, STEEL, 5)
+    s.rect(394, 104, 13, 30, '#c0392b', INK, 1.2, 4)
+    s.add('<clipPath id="knee"><rect x="250" y="20" width="200" height="172"/></clipPath>', f'<g clip-path="url(#knee)">{kit.person("oliver", 362, 214, .95, 1, -2)}</g>')
+    s.line(368, 188, 326, 189, '#4a4a55', 9)
+    turn(s, 400, 88, 26, 8, ORANGE)
+    s.path('M150 196V178Q150 170 158 168V162H172V168Q180 170 180 178V196Z', '#3a6a57', INK, 1.5)
+    s.path('M196 196V178Q196 170 204 168V162H218V168Q226 170 226 178V196Z', '#3a6a57', INK, 1.5)
+    s.path('M240 196Q230 168 256 164Q284 168 274 196Z', '#4f7fb0', INK, 1.5)
+    s.path('M274 184Q290 184 290 170', stroke='#4f7fb0', width=5)
+    s.add(kit.person('alice', 62, 366, .95, 1, -20))
+    s.add(kit.cat(590, 384, 1, INK, 1))
+    return s
+
+
+def hand(t, num):
+    s = Sheet(700, 352)
+    x, y = 120, 190
+    # the sleeve, the wrist and the hand: a right hand that shows its fingers
+    s.rect(x + 66, y - 24, 46, 62, '#2f6f8f', INK, 2, 5)
+    s.rect(x + 20, y - 18, 60, 50, SKIN, INK, 2, 10)
+    s.path(f'M{x + 2} {y - 26}L{x + 6} {y - 88}Q{x + 16} {y - 102} {x + 26} {y - 88}L{x + 32} {y - 20}Z', SKIN, INK, 2)
+    for k in range(4):
+        s.rect(x - 40, y - 34 + 18 * k, 78 - 5 * k, 19, SKIN, INK, 2, 9)
+    turn(s, x + 8, y + 72, 74, 18, ORANGE)
+    s.arrow(x - 60, y - 20, x - 60, y - 96, BLUE, 5, head=16)
+    for cx, deep, against, words in ((350, 42, True, t['out']), (586, 82, False, t['into'])):
+        s.rect(cx - 74, 196, 148, 98, '#d9b67c', INK, 2, 4)
+        screw(s, cx, 196, deep)
+        s.rect(cx - 6, 197, 12, deep - 14, '#b98f50', opacity=.55)
+        turn(s, cx, 196 + deep - 118 - 22, 46, 12, ORANGE, against)
+        if against:
+            s.arrow(cx + 92, 190, cx + 92, 110, BLUE, 5, head=16)
         else:
-            g += f'<rect x="{x-w/2}" y="{y+13}" width="{w}" height="{floor-lift-y-13}" fill="{DARK if back else BOARD}" stroke="{INK}" stroke-width="1.5"/>'
-            if lift:
-                g += f'<rect x="{x-24}" y="{floor-lift}" width="48" height="{lift}" fill="{"#7a3b2e" if back else "#4d7c5a"}" stroke="{INK}" stroke-width="1.4"/>'+line(x-20, floor-5, x+20, floor-5, PAPER, 1.4)
-    return g+f'<rect x="{x0}" y="{y}" width="{x1-x0}" height="14" rx="3" fill="{BOARD}" stroke="{INK}" stroke-width="1.6"/>'
+            s.arrow(cx + 92, 110, cx + 92, 190, BLUE, 5, head=16)
+    for cx, words in ((130, t['against']), (350, t['out']), (586, t['into'])):
+        s.text(cx, 318, words[0], ORANGE, bold=True, size=15)
+        s.text(cx, 340, words[1], BLUE, bold=True, size=15)
+    return s
 
 
-def room(w, h, floor):
-    g = [f'<rect width="{w}" height="{h}" fill="{ROOM}"/><rect y="{floor-14}" width="{w}" height="{h-floor+14}" fill="#c9ab7c"/>', line(0, floor-14, w, floor-14, SOFT, 1.5)]
-    return g+[line(0, y, w, y, '#b2946a', 1.2) for y in range(floor+14, h, 22)]
+def third(t, num):
+    s = Sheet(700, 480)
+
+    def at(x, y, z):
+        return 290 + 62 * x + 36 * y, 246 - 31 * z - 28 * y
+    down, up = cross(V, U), cross(U, V)
+    s.arrow(*at(0, 0, 0), *at(*down), GREY, 5, '9 6', head=17)
+    s.poly([at(-2, -1.7, 0), at(3.4, -1.7, 0), at(3.4, 4.3, 0), at(-2, 4.3, 0)], '#e7d3ab', INK, 1.5, .93)
+    s.text(at(-1.6, -1.3, 0)[0], at(-1.6, -1.3, 0)[1], t['top'], at='start', size=15)
+    s.poly([at(0, 0, 0), at(*U), at(3, 3, 0), at(*V)], '#ffffff', ORANGE, 1.5, .75)
+    s.text(at(1.5, 1.5, 0)[0], at(1.5, 1.5, 0)[1] + 6, t['mat'], bold=True, size=15)
+    s.arrow(*at(0, 0, 0), *at(*U), BLUE, 5, head=17)
+    s.arrow(*at(0, 0, 0), *at(*V), ORANGE, 5, head=17)
+    s.arrow(*at(0, 0, 0), *at(*up), GREEN, 6, head=19)
+    s.dot(*at(0, 0, 0), INK, 6)
+    s.text(at(*U)[0] - 4, at(*U)[1] + 24, 'u = ' + pair(t, U), BLUE, at='middle', bold=True, size=17)
+    s.text(at(*V)[0] + 6, at(*V)[1] - 12, 'v = ' + pair(t, V), ORANGE, at='start', bold=True, size=17)
+    s.text(at(*up)[0] + 16, at(*up)[1] + 14, 'u × v = ' + pair(t, up), GREEN, at='start', bold=True, size=18)
+    s.text(at(*down)[0] + 16, at(*down)[1] - 4, 'v × u = ' + pair(t, down), '#555555', at='start', bold=True, size=18)
+    return s
 
 
-# ---- 1: under the table and above it
-F = 372
-b = room(760, 430, F)
-b += [f'<rect x="36" y="60" width="130" height="296" fill="#a7694f" stroke="{INK}" stroke-width="1.5"/><rect x="24" y="48" width="154" height="16" fill="{WOOD}" stroke="{INK}"/><path d="M58 356 V170 Q101 130 144 170 V356 Z" fill="#3a2f2a"/>', '<path d="M84 354 q-12 -30 8 -52 q2 20 12 24 q4 -16 0 -30 q24 24 12 58 Z" fill="#e9973d"/>']
-b += [f'<path d="M176 372 h62 l-7 -20 h-48 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/><path d="M182 361 h50" stroke="{DARK}" stroke-width="2"/>']
-b += [f'<rect x="600" y="50" width="120" height="104" fill="#aebccb" stroke="{PAPER}" stroke-width="9"/>', line(660, 50, 660, 154, PAPER, 6)]+[line(x, y, x-5, y+15, '#7d90a5', 1.6) for x, y in ((622, 66), (640, 96), (616, 118), (684, 70), (704, 100), (680, 124))]
-b += [f'<path d="M260 96 H470" stroke="{DARK}" stroke-width="8"/>']+[f'<rect x="{x}" y="{92-k}" width="{w}" height="{k}" fill="{c}" stroke="{INK}" stroke-width="1.2"/>' for x, w, k, c in ((270, 14, 46, '#7a3b2e'), (285, 18, 52, '#4d7c5a'), (304, 12, 42, BLUE), (317, 20, 50, GOLD), (380, 22, 44, '#6b5b8c'), (403, 14, 50, '#7a3b2e'))]
-b += [f'<path d="M456 314 h60 M464 314 V360 M508 314 V360" stroke="{DARK}" stroke-width="6"/>', person('alice', 486, 312, 1.25, 1, -4)]
-b += [table(270, 590, 256, F, 13, 562, 14), f'<ellipse cx="562" cy="255" rx="11" ry="3.6" fill="{WOOD}" stroke="{INK}" stroke-width="1.3"/>', ring(562, 340, 25, 8, 1)]
-b += [lying('oliver', 398, 376, 1.12, 1), lying('abel', 740, 376, 1.06, -1)]
-b += [button(x, y, c) for x, y, c in ((60, 392, INK), (96, 410, PAPER), (150, 394, PAPER), (212, 404, INK), (258, 390, PAPER), (300, 412, INK), (352, 402, PAPER), (430, 412, INK), (482, 400, PAPER), (548, 412, PAPER), (596, 400, INK), (650, 414, PAPER), (704, 402, INK), (744, 414, PAPER), (24, 414, PAPER), (402, 398, INK))]
-b += [f'<rect x="120" y="398" width="44" height="22" fill="{BLUE}" stroke="{INK}" stroke-width="1.4" transform="rotate(-14 142 409)"/>', button(174, 417, INK), button(184, 409, PAPER)]
-save('1-table.svg', 760, 430, b, 'A room with a hearth and an empty basket. Oliver and the professor lie under a large table and turn its loose leg. Alice looks from above at the end of the screw, and buttons lie all over the floor')
+def mat(t, num):
+    s = Sheet(700, 290)
+    k, x, y = 66, 90, 236
+
+    def at(a, b):
+        return x + k * a, y - k * b
+    s.poly([at(0, 0), at(2, 0), at(3, 3), at(1, 3)], '#f6d9bd', opacity=.8)
+    s.line(*at(2, 0), *at(3, 3), GREY, 1.5)
+    s.line(*at(1, 3), *at(3, 3), GREY, 1.5)
+    s.line(*at(1, 3), *at(1, 0), INK, 2, '6 5')
+    s.poly([(x + k - 12, y), (x + k - 12, y - 12), (x + k, y - 12)], stroke=INK, width=1.5, closed=False)
+    s.arrow(*at(0, 0), *at(2, 0), BLUE, 5, head=16)
+    s.arrow(*at(0, 0), *at(1, 3), ORANGE, 5, head=16)
+    s.arc(x, y, 32, 0, 71.6, INK, 1.5)
+    s.text(x + 13, y - 9, 'θ', size=16)
+    s.text(at(1, 0)[0], y + 28, t['base'], BLUE, bold=True)
+    s.text(at(1, 1.6)[0] + 8, at(1, 1.6)[1], t['height'], at='start', bold=True)
+    s.text(at(2.1, 2.5)[0], at(2.1, 2.5)[1], t['mat'], bold=True)
+    s.text(at(.3, 1.7)[0] - 14, at(.3, 1.7)[1], 'v', ORANGE, bold=True, size=18)
+    s.text(at(2, 0)[0] + 16, y + 6, 'u', BLUE, bold=True, size=18)
+    s.arrow(420, 160, 552, 160, BLUE, 5, head=16)
+    s.arrow(420, 148, 640, 148, ORANGE, 5, head=16)
+    s.text(655, 154, 'v', ORANGE, bold=True, size=18)
+    s.text(566, 178, 'u', BLUE, bold=True, size=18)
+    s.dot(416, 154, INK, 6)
+    s.text(530, 214, t['none'], bold=True)
+    return s
 
 
-# ---- 2: one turn, two clocks
-def clock(x, y, r, way):
-    g = f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fffef9" stroke="{INK}" stroke-width="3"/>'+''.join(line(x+r*.86*sin(k*pi/6), y-r*.86*cos(k*pi/6), x+r*.95*sin(k*pi/6), y-r*.95*cos(k*pi/6), INK, 3 if k % 3 == 0 else 1.4) for k in range(12))
-    a0, a1 = -.9*way, 2.6*way
-    pts = [(x+r*.62*sin(a), y-r*.62*cos(a)) for a in (a0+(a1-a0)*i/24 for i in range(25))]
-    (u, v), (p, q) = pts[-2], pts[-1]
-    return g+'<path d="M'+' L'.join(f'{a:.1f} {b:.1f}' for a, b in pts)+f'" fill="none" stroke="{RED}" stroke-width="5"/>'+tip(u, v, p, q, RED, 21)+f'<circle cx="{x}" cy="{y}" r="{r*.27}" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>'+line(x-r*.27, y, x+r*.27, y, INK, 3)
+def box(t, num):
+    s = Sheet(700, 340)
+
+    def at(x, y, z):
+        return 190 + 84 * x + 40 * y, 300 - 78 * z - 32 * y
+
+    def plus(*vs):
+        return tuple(sum(c) for c in zip(*vs, strict=True))
+    O = (0, 0, 0)
+    s.poly([at(*O), at(*U), at(*plus(U, V)), at(*V)], '#f6d9bd')
+    for a, b in ((V, plus(V, W)), (V, plus(U, V)), (O, V)):
+        s.line(*at(*a), *at(*b), GREY, 1.5, '5 5')
+    s.poly([at(*W), at(*plus(U, W)), at(*plus(U, V, W)), at(*plus(V, W))], '#dcebf6', INK, 1.8, .85)
+    s.line(*at(*U), *at(*plus(U, W)), INK, 1.8)
+    s.line(*at(*U), *at(*plus(U, V)), INK, 1.8)
+    s.line(*at(*plus(U, V)), *at(*plus(U, V, W)), INK, 1.8)
+    foot = (W[0], W[1], 0)
+    s.line(*at(*W), *at(*foot), INK, 2.2, '6 5')
+    s.dot(*at(*foot), INK, 4)
+    s.text(at(1, 1, 1.3)[0] + 10, at(1, 1, 1.3)[1], t['high'], at='start', bold=True)
+    s.arrow(*at(*O), *at(*U), BLUE, 5, head=16)
+    s.arrow(*at(*O), *at(*V), ORANGE, 5, head=16)
+    s.arrow(*at(*O), *at(*W), GREEN, 5, head=16)
+    s.dot(*at(*O), INK, 6)
+    s.text(at(1, 0, 0)[0], at(1, 0, 0)[1] + 24, 'u', BLUE, bold=True, size=18)
+    s.text(at(.75, 2.2, 0)[0] + 20, at(.75, 2.2, 0)[1] + 18, 'v', ORANGE, bold=True, size=18)
+    s.text(at(.5, .5, 1)[0] - 18, at(.5, .5, 1)[1], 'w', GREEN, bold=True, size=18)
+    s.text(438, 276, t['mat'], ORANGE, at='start', bold=True)
+    assert dot(cross(U, V), W) == 12
+    s.text(24, 60, t['volume'], at='start', bold=True, size=17)
+    return s
 
 
-def eye(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-24 0 Q0 -22 24 0 Q0 22 -24 0 Z" fill="#fff" stroke="{INK}" stroke-width="2.4"/><circle r="9" fill="{BLUE}"/><circle r="4" fill="{INK}"/></g>'
+def door(t, num):
+    s = Sheet(700, 230)
+    for i, word in enumerate(t['door']):
+        r, f, turns = DOOR[(0, 1, 3)[i]]
+        x, y, k, n = 26 + 232 * i, 126, 185, 6
+        s.rect(x - 14, y - 70, 14, 90, '#bcae90', INK, 1.2)
+        s.rect(x, y - 5, .8 * k, 10, '#d9b67c', INK, 1.2)
+        s.poly([(x + .8 * k - 14, y + 5), (x + .8 * k - 14, y + 12), (x + .8 * k - 28, y + 12)], stroke=INK, width=3, closed=False)
+        end = x + r * k
+        if turns:
+            s.rect(x, y - f * n - 5, r * k, f * n, '#f6d9bd', opacity=.9)
+            s.arrow(end, y - 5, end, y - 5 - f * n, ORANGE, 5, head=15)
+            s.text(end + 14, y - 44, 'F', ORANGE, at='start', bold=True, size=18)
+        else:
+            s.arrow(end + f * n, y, end + 2, y, ORANGE, 5, head=15)
+            s.text(end + 34, y - 14, 'F', ORANGE, bold=True, size=18)
+        s.arrow(x, y + 22, end, y + 22, BLUE, 4, head=9 if r < .2 else 14)
+        s.text(max(x + r * k / 2, x + 12), y + 46, 'r', BLUE, bold=True, size=18)
+        s.add(f'<circle cx="{x}" cy="{y}" r="5" fill="{INK}"/>')
+        s.text(x + 84, 24, word, bold=True)
+        s.text(x + 84, 210, f"{t['torque']}: {round(r * f * turns)}", bold=True)
+    s.text(12, 88 - 40, t['hinge'], at='start', size=14)
+    s.text(26 + .8 * 185, 172, t['knob'], size=14)
+    return s
 
 
-b = [f'<rect width="700" height="420" fill="{ROOM}"/>', thread(170, 142, 238, 18, -1, BOARD, 13), f'<rect x="138" y="238" width="64" height="112" fill="{BOARD}" stroke="{INK}" stroke-width="1.8"/>']
-b += [f'<path d="M30 160 H152 V196 H30 Z M188 160 H310 V196 H188 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/><ellipse cx="170" cy="142" rx="18" ry="6" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>', ring(170, 296, 58, 17, 1, RED, 5)]
-b += [line(170, 74, 170, 130, SOFT, 2.4, 'stroke-dasharray="5 6"'), line(170, 358, 170, 374, SOFT, 2.4, 'stroke-dasharray="5 6"'), eye(170, 52), eye(170, 392)]
-b += [line(204, 52, 420, 92, SOFT, 2, 'stroke-dasharray="5 6"'), line(204, 392, 420, 330, SOFT, 2, 'stroke-dasharray="5 6"'), clock(510, 108, 88, -1), clock(510, 312, 88, 1)]
-save('2-clocks.svg', 700, 420, b, 'The leg goes round in one way. An eye above it sees a clock that runs backwards, and an eye below it sees a clock that runs forwards')
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
 
 
-# ---- 3: the screw from the tin and the leg, each with a hand
-def hand(x, y, s, sleeve):
-    """A right hand round a pole, with the thumb up, seen from outside. With s below zero it is a left hand."""
-    g = f'<g transform="translate({x} {y}) scale({s} {abs(s)})"><path d="M-118 -20 H-58 V24 H-118 Z" fill="{sleeve}" stroke="{INK}" stroke-width="1.8"/><path d="M-60 -16 Q-40 -34 -22 -32 V38 Q-44 36 -60 20 Z" fill="{SKIN}" stroke="{INK}" stroke-width="1.6"/>'
-    g += f'<path d="M-36 -24 C-34 -50 -28 -74 -20 -78 C-8 -80 -8 -66 -12 -30 Z" fill="{SKIN}" stroke="{INK}" stroke-width="1.6"/>'
-    return g+''.join(f'<rect x="-28" y="{-32+18*i}" width="{(54, 58, 56, 48)[i]}" height="17" rx="8.5" fill="{SKIN}" stroke="{INK}" stroke-width="1.6"/>' for i in range(4))+'</g>'
+def draw(lang, t, num):
+    pictures = (table, hand, third, mat, box, door, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
 
-b = [f'<rect width="720" height="400" fill="{ROOM}"/>', line(360, 20, 360, 380, '#d8c8a6', 2)]
-b += [f'<path d="M184 74 L200 34 L216 74 Z" fill="{IRON}" stroke="{INK}" stroke-width="1.6"/>', thread(200, 72, 330, 18, 1, IRON, 17), f'<path d="M166 330 H234 L218 352 H182 Z" fill="{IRON}" stroke="{INK}" stroke-width="1.8"/>']
-b += [thread(520, 40, 268, 24, -1, BOARD, 21), f'<rect x="480" y="268" width="80" height="94" fill="{BOARD}" stroke="{INK}" stroke-width="1.8"/>']
-b += [hand(196, 216, 1, '#2f6f8f'), hand(524, 206, -1, '#2f6f8f'), ring(200, 300, 52, 14, 1, RED, 4.4), ring(520, 322, 66, 16, -1, RED, 4.4)]
-b += [arrow(272, 150, 272, 60, BLUE, 5, 18), arrow(602, 150, 602, 60, BLUE, 5, 18)]
-save('3-screws.svg', 720, 400, b, 'An iron screw whose grooves rise to the right, held by a right hand. Beside it the wooden thread of the leg, whose grooves rise to the left, held by a left hand. Both thumbs point up, and the fingers curl in opposite ways')
-
-# ---- 4: the broom in the hole
-b = room(760, 400, 346)
-b += [f'<rect x="60" y="40" width="112" height="98" fill="#aebccb" stroke="{PAPER}" stroke-width="9"/>', line(116, 40, 116, 138, PAPER, 6)]+[line(x, y, x-5, y+15, '#7d90a5', 1.6) for x, y in ((82, 56), (100, 84), (76, 108), (140, 60), (158, 90), (134, 114))]
-b += [person('abel', 180, 344, 1.22, 1, 14), table(90, 480, 214, 350, 12, 452, 3), f'<ellipse cx="452" cy="213" rx="11" ry="3.6" fill="{WOOD}" stroke="{INK}" stroke-width="1.3"/>']
-b += [line(372, 262, 640, 262, INK, 9), line(372, 262, 640, 262, WOOD, 6), f'<path d="M378 250 L340 238 V286 L378 274 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M340 247 L364 253 M340 262 H368 M340 277 L364 271" stroke="{DARK}" stroke-width="1.6"/>', f'<rect x="440" y="254" width="24" height="16" fill="{BOARD}"/>', line(440, 254, 440, 270, INK, 1.5), line(464, 254, 464, 270, INK, 1.5)]
-b += [person('oliver', 588, 368, 1.25, 1, 15), person('alice', 700, 368, 1.25, -1, 12)]
-b += [f'<ellipse cx="{x}" cy="{y}" rx="5" ry="3" fill="{c}" stroke="{INK}"/>' for x, y, c in ((300, 382, PAPER), (520, 386, INK))]
-save('4-broom.svg', 760, 400, b, 'The professor holds the table. A broom goes through a hole in the loose leg, Oliver pushes at the end of its stick, and Alice moves his elbow')
-
-
-# ---- 5: three pushes and their areas, seen from above
-def push(x, y, r, f, k=1.0):
-    """The hand is r metres out and the push is f newtons; one metre is 130 and 100 newtons are 80."""
-    hx, u, v = x+130*r*k, .8*f[0]*k, -.8*f[1]*k
-    g = f'<path d="M{x} {y} L{hx} {y} L{hx+u} {y+v} L{x+u} {y+v} Z" fill="{BLUE}" opacity=".2"/><path d="M{hx+u} {y+v} L{x+u} {y+v} L{x} {y}" fill="none" stroke="{BLUE}" stroke-width="1.6" stroke-dasharray="5 5"/>' if v else ''
-    g += line(x-26*k, y, x+168*k, y, INK, 10*k)+line(x-26*k, y, x+168*k, y, WOOD, 7*k)+f'<circle cx="{x}" cy="{y}" r="{20*k}" fill="{BOARD}" stroke="{INK}" stroke-width="2"/>'+line(x-20*k, y, x+20*k, y, INK, 3)
-    return g+arrow(hx, y, hx+u, y+v, RED, 5*k, 16*k)+f'<circle cx="{hx}" cy="{y}" r="{7*k}" fill="{SKIN}" stroke="{INK}" stroke-width="1.6"/>'
-
-
-def big(x, y, s, c=INK):
-    return f'<text x="{x}" y="{y}" font-size="24" font-weight="700" text-anchor="middle" fill="{c}">{s}</text>'
-
-
-b = [f'<rect width="760" height="210" fill="{ROOM}"/>', line(246, 20, 246, 190, '#d8c8a6', 2), line(508, 20, 508, 190, '#d8c8a6', 2)]
-b += [push(44, 66, .3, (0, -100)), push(296, 66, 1.2, (60, -80)), push(548, 66, 1.2, (0, -100)), big(130, 118, 30, BLUE), big(410, 106, 96, BLUE), big(626, 116, 120, BLUE)]
-save('5-areas.svg', 760, 210, b, 'Three times the broom from above. A push near the leg gives a small area, an askew push at the end a larger one, and a square push at the end the largest one')
-
-b = [f'<rect width="460" height="260" fill="{ROOM}"/>', push(60, 90, 1.2, (60, -80), 1.25), thread(400, 60, 120, 12, -1, BOARD, 10), f'<rect x="380" y="120" width="40" height="80" fill="{BOARD}" stroke="{INK}" stroke-width="1.5"/>', arrow(440, 90, 440, 190, BLUE, 5, 15)]
-save('play-still.svg', 460, 260, b, 'The broom from above with a push at its end and the area between the two arrows. Beside it the leg from the side, with the third arrow')
+both(draw, TEXT)
