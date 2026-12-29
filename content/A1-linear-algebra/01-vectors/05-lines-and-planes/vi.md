@@ -202,7 +202,7 @@ Alice để hai trang giấy trên đầu gối, những số không và số m�
 ::: card
 **Chuyện xảy ra thế nào? · Hai ô cửa sổ rất xa nhau**
 
-Năm 1838, nhà thiên văn Friedrich Wilhelm Bessel công bố khoảng cách đến một ngôi sao. Đó là ngôi sao 61 Cygni. Hai ô cửa sổ của cùng một ngôi nhà thì không đủ cho việc này. Bessel đã dùng đường đi của Trái Đất quanh Mặt Trời. Trong nửa năm, nó chở chiếc kính viễn vọng sang phía bên kia, xa khoảng 300 triệu kilômét, và khi ấy một ngôi sao gần trông như đã xê dịch một chút xíu. Ông đưa ra góc 0,314 giây, mà một giây là một độ chia làm 3.600 phần. Tính ra khoảng 10 năm ánh sáng. Con số ngày nay của góc ấy là 0,292.
+Năm 1838, nhà thiên văn Friedrich Wilhelm Bessel công bố khoảng cách đến một ngôi sao. Đó là ngôi sao 61 Cygni. Hai ô cửa sổ của cùng một ngôi nhà thì không đủ cho việc này. Bessel đã dùng đường đi của Trái Đất quanh Mặt Trời. Trong nửa năm, nó chở chiếc kính viễn vọng sang phía bên kia, xa khoảng 300 triệu ki-lô-mét, và khi ấy một ngôi sao gần trông như đã xê dịch một chút xíu. Ông đưa ra góc 0,314 giây, mà một giây là một độ chia làm 3.600 phần. Tính ra khoảng 10 năm ánh sáng. Con số ngày nay của góc ấy là 0,292.
 
 *Nguồn: "Friedrich Wilhelm Bessel", MacTutor.*
 :::

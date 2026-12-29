@@ -288,7 +288,7 @@ Karl Weierstrass rời trường đại học mà không thi tốt nghiệp. Ôn
 ::: card
 **Có thật đấy · Cánh cổng dành cho tàu hỏa**
 
-Đường ray ở Tây Ban Nha rộng hơn ở Pháp. Vì thế ở biên giới, tại Port Bou, có một cánh cổng dành cho tàu hỏa. Tàu lăn chậm qua cổng, nhanh nhất là 15 kilômét một giờ. Hai thanh ray bên hông đỡ lấy thân tàu, bánh xe được mở khóa, hai thanh dẫn đẩy chúng lại gần nhau, rồi khóa lại. Hành khách cứ ngồi yên tại chỗ. Ngày 19 tháng 5 năm 1969 một đoàn tàu mới chạy thử qua đó, và từ ngày 1 tháng 6, tàu *Catalán Talgo* đi lối này từ Barcelona đến Geneva. Lúc về, cũng cánh cổng ấy lại đẩy bánh xe ra xa nhau.
+Đường ray ở Tây Ban Nha rộng hơn ở Pháp. Vì thế ở biên giới, tại Port Bou, có một cánh cổng dành cho tàu hỏa. Tàu lăn chậm qua cổng, nhanh nhất là 15 ki-lô-mét một giờ. Hai thanh ray bên hông đỡ lấy thân tàu, bánh xe được mở khóa, hai thanh dẫn đẩy chúng lại gần nhau, rồi khóa lại. Hành khách cứ ngồi yên tại chỗ. Ngày 19 tháng 5 năm 1969 một đoàn tàu mới chạy thử qua đó, và từ ngày 1 tháng 6, tàu *Catalán Talgo* đi lối này từ Barcelona đến Geneva. Lúc về, cũng cánh cổng ấy lại đẩy bánh xe ra xa nhau.
 
 *Nguồn: Alberto García Álvarez, "Automatic Track Gauge Changeover for Trains in Spain", 2010.*
 :::

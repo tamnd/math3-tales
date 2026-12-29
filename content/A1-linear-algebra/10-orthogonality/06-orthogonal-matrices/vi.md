@@ -225,7 +225,7 @@ Trong nắp đàn còn dòng cuối cùng. *Xoay tấm ván cho đến khi hàng
 ::: card
 **Hôm nay vẫn dùng · Hai mươi tấn mà không ai thấy**
 
-Cây đàn hòa nhạc lớn nhất của hãng Steinway & Sons, kiểu D, dài 274 xentimét và nặng 483 kilôgam. Thế vẫn còn ít so với sức kéo của dây. Tính cả cây đàn, hãng ghi sức căng là 45.373 pound, tức là hơn hai mươi tấn. Sức kéo ấy có mặt cả ngày lẫn đêm, kể cả khi không ai đàn. Thùng đàn bằng gỗ không phải chịu nó. Đó là việc của một tấm khung bằng gang xám nằm dưới các dây. Sợi dây dài nhất dài 201 xentimét, tính giữa hai điểm giữ nó.
+Cây đàn hòa nhạc lớn nhất của hãng Steinway & Sons, kiểu D, dài 274 xentimét và nặng 483 ki-lô-gam. Thế vẫn còn ít so với sức kéo của dây. Tính cả cây đàn, hãng ghi sức căng là 45.373 pound, tức là hơn hai mươi tấn. Sức kéo ấy có mặt cả ngày lẫn đêm, kể cả khi không ai đàn. Thùng đàn bằng gỗ không phải chịu nó. Đó là việc của một tấm khung bằng gang xám nằm dưới các dây. Sợi dây dài nhất dài 201 xentimét, tính giữa hai điểm giữ nó.
 
 *Nguồn: trang của hãng Steinway & Sons về đàn kiểu D, đọc ngày 29 tháng 12 năm 2026.*
 :::

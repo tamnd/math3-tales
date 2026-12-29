@@ -194,7 +194,7 @@ Nó không chớp. Nó đi chầm chậm dọc theo hàng giậu, hơi nhấp nh
 ::: card
 **Từ này ở đâu ra? · Công**
 
-Năm 1829, kỹ sư người Pháp Gustave-Gaspard Coriolis cho chữ "công" cái nghĩa mà ngày nay nó có trong vật lý. Đó là phần của lực đi dọc theo con đường, nhân với độ dài con đường. Với thước đo ấy, ta so sánh được việc của một người, một con ngựa và một cỗ máy hơi nước. Ông còn đề nghị một đơn vị, gọi là dynamode, bằng 1.000 kilôgam-mét. Chữ thì ở lại, còn dynamode thì không. Công của bác Ivo lên chiếc xe, từ ba giờ đến sáu giờ, là 0 dynamode.
+Năm 1829, kỹ sư người Pháp Gustave-Gaspard Coriolis cho chữ "công" cái nghĩa mà ngày nay nó có trong vật lý. Đó là phần của lực đi dọc theo con đường, nhân với độ dài con đường. Với thước đo ấy, ta so sánh được việc của một người, một con ngựa và một cỗ máy hơi nước. Ông còn đề nghị một đơn vị, gọi là dynamode, bằng 1.000 ki-lô-gam-mét. Chữ thì ở lại, còn dynamode thì không. Công của bác Ivo lên chiếc xe, từ ba giờ đến sáu giờ, là 0 dynamode.
 
 *Nguồn: "Gaspard-Gustave de Coriolis", MacTutor.*
 :::

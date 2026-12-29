@@ -43,9 +43,9 @@ Alice không nhìn mấy chiếc cân. Trên tường có một cái đinh, và 
 
 Đó là phiếu của ga hàng, nơi chuyến hàng nào cũng được cân trước khi chất lên xe. Khổ nỗi người ở ga không cân từng bao. Họ xếp tất cả lên chiếc bàn cân lớn rồi ghi lại con số. Alice đặt hai tờ đầu tiên lên quầy.
 
-*1 bao trà, 1 bao quế. Tổng cộng 10 kilôgam.*
+*1 bao trà, 1 bao quế. Tổng cộng 10 ki-lô-gam.*
 
-*2 bao trà, 1 bao quế. Tổng cộng 16 kilôgam.*
+*2 bao trà, 1 bao quế. Tổng cộng 16 ki-lô-gam.*
 
 "Và các bao cùng loại thì nặng như nhau," ông Edmund nói. "Chuyện này tôi dám đem bộ ria ra cược."
 
@@ -187,7 +187,7 @@ Sau đó bạn mới được cân riêng từng cái. Bạn tính có đúng kh
 
 1. Trong sân có gà và thỏ, bảy cái đầu và hai mươi hai cái chân. Mỗi loại có mấy con? Trong tranh của Alice, hai mũi tên và cái đích là gì?
 2. Hai số có tổng là 15 và hiệu là 3. Hãy tìm chúng bằng hai con đường. Trong tranh theo cột, các mũi tên chỉ về hướng nào?
-3. Ông Edmund tìm thấy tờ phiếu thứ ba: *1 bao trà, 2 bao quế. Tổng cộng 15 kilôgam.* Trong tranh của Oliver, nó trông ra sao? Các mũi tên của Alice thì thế nào?
+3. Ông Edmund tìm thấy tờ phiếu thứ ba: *1 bao trà, 2 bao quế. Tổng cộng 15 ki-lô-gam.* Trong tranh của Oliver, nó trông ra sao? Các mũi tên của Alice thì thế nào?
 
 ::: answers
 **1.** Ba con gà và bốn con thỏ. Con gà là mũi tên $(1,2)$, một đầu và hai chân. Con thỏ là $(1,4)$. Cái đích là $(7,22)$. **2.** Đó là 9 và 6. Mũi tên thứ nhất là $(1,1)$, chỉ lên phía phải. Mũi tên thứ hai là $(1,-1)$, chỉ xuống phía phải, vì số thứ hai làm cho hiệu nhỏ đi. **3.** Một con đường thứ ba, và nó không đi qua góc đường, vì $6+2\cdot 4=14$ chứ không phải 15. Vậy chẳng ai ở trên cả ba con đường. Mỗi mũi tên của Alice có thêm một số thứ ba, thành $(1,2,1)$ và $(1,1,2)$. Hai mũi tên ấy làm ra một tờ giấy phẳng trong không gian, và cái đích $(10,16,15)$ không nằm trên đó. Phải có một tờ phiếu ghi sai.
@@ -231,7 +231,7 @@ Dấu $=$ được in lần đầu năm 1557, trong cuốn *The Whetstone of Wit
 ::: card
 **Có thật đấy · Quả cân trong hầm**
 
-Suốt hơn một thế kỷ, có một vật nặng đúng một kilôgam, vì nó nặng bao nhiêu thì một kilôgam là bấy nhiêu. Đó là một khối trụ nhỏ được đánh bóng, làm bằng platin và iridi, đúc năm 1879. Nó nằm trong một căn hầm gần Paris, sau ba lần khóa, và có biệt danh là *Le Grand K*. Mọi quả cân trên thế giới đều phải so với nó, hoặc với bản sao của một bản sao. Tháng 11 năm 2018, các nước bỏ phiếu cho nó nghỉ. Bây giờ kilôgam dựa vào một hằng số của tự nhiên.
+Suốt hơn một thế kỷ, có một vật nặng đúng một ki-lô-gam, vì nó nặng bao nhiêu thì một ki-lô-gam là bấy nhiêu. Đó là một khối trụ nhỏ được đánh bóng, làm bằng platin và iridi, đúc năm 1879. Nó nằm trong một căn hầm gần Paris, sau ba lần khóa, và có biệt danh là *Le Grand K*. Mọi quả cân trên thế giới đều phải so với nó, hoặc với bản sao của một bản sao. Tháng 11 năm 2018, các nước bỏ phiếu cho nó nghỉ. Bây giờ ki-lô-gam dựa vào một hằng số của tự nhiên.
 
 *Nguồn: "Kilogram: Introduction", National Institute of Standards and Technology.*
 :::

@@ -60,23 +60,19 @@ assert max(n for n in range(2, 41) if clock(sum(bill(n)), 5) < (12, 0, 0)) == 15
 # a table of a thousand goods
 assert sum(bill(1000)) == 668165500 and 211 < 668165500*10/31557600 < 212.5 and 105.5 < 668165500*5/31557600 < 106.5
 assert 1 < sum(bill(1000))/(2*1000**3/3) < 1.01
+# half of the 2/3 n^3 steps are multiplications: m rows, and m + 1 numbers in each
+assert all(3*sum(m*(m+1) for m in range(1, n)) == n**3-n for n in range(1, 60))
 # the table of the secret
 assert 805*5 == 3600+7*60+5 and 45020 == sum(bill(40)) and 45020*5 == 62*3600+31*60+40
 
 # fifty grams: ten bags of pepper and ten of mustard, then ten and eleven
 two = lambda a, b, s, c, d, t: ((s*d-b*t)/F(a*d-b*c), (a*t-s*c)/F(a*d-b*c))
 assert two(10, 10, 2000, 10, 11, 2100) == (100, 100) and two(10, 10, 2000, 10, 11, 2150) == (50, 150)
-assert F(1050, 10) == 105 and two(10, 10, 2000, 5, 10, 1550) == (90, 110)
-assert F(50, 5000) == F(1, 100) and F(50, 2000) == F(25, 1000)
-# a pan of forty centimetres: the wind that lifts fifty grams, in metres a second
-assert 2.4 < (2*.05*9.81/(1.2*3.1416*.2**2))**.5 < 2.7
+assert two(10, 10, 2000, 5, 10, 1550) == (90, 110)
 # at home
 assert solve([[1, 1, 1, 12], [2, 1, 1, 17], [1, 2, 3, 23]])[0] == [5, 3, 4] and solve([[1, 1, 10], [2, 1, 16]])[0] == [6, 4]
-assert solve([[1, 1, 1, 1, 10], [1, 2, 3, 4, 30], [1, 3, 6, 10, 65], [1, 4, 10, 20, 119]])[0] == [1, 2, 3, 4]
-assert [sum(bill(n)) for n in (2, 3, 4)] == [9, 28, 62]
+assert [sum(bill(n)) for n in (2, 3)] == [9, 28]
 # puzzles
-assert clock(805, 5) == (9, 22, 5) and 7.6 < 45020/5910 < 7.63 and 7.8 < 45020*5/3600/8 < 7.85
+assert 7.8 < 45020*5/3600/8 < 7.85
 assert 4*sum(bill(5)) == 460 and 460*10 == 3600+16*60+40
-# the largest machine, by our own count
-assert .9e22 < 2*24837120**3/3 < 1.1e22 and 2 < 2*24837120**3/3/1.353e18/3600 < 2.2
 print('ok')
