@@ -5,7 +5,7 @@ from math import cos, radians, sin
 from pathlib import Path
 
 import yaml
-from kit import GOLD, INK, PAPER, arrow, cat, line, paw, person
+from kit import BLUE, GOLD, GREEN, HULL, INK, PAPER, RED, WOOD, arrow, boat, cat, line, paw, person, suitcase
 
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1200, 1800
@@ -36,7 +36,35 @@ def scene_a1(colour):
     return b
 
 
-SCENES = {'A1': scene_a1}
+def scene_g1(colour):
+    """The suitcase on the platform, the four worlds inside it, and the last coach under a hill of rugs."""
+    b = [f'<rect y="1290" width="{W}" height="510" fill="#efe6d0"/>']
+    for k, c in enumerate((RED, GOLD, GREEN, BLUE, '#7c3aed')):       # the rugs: each one overlaps the next
+        x, y = 60 + 215 * k, 830 - (70 if k % 2 else 0)
+        b.append(f'<ellipse cx="{x + 110}" cy="{y}" rx="165" ry="62" fill="{c}" opacity=".3"/>')
+        b.append(f'<ellipse cx="{x + 110}" cy="{y}" rx="165" ry="62" fill="none" stroke="{c}" stroke-width="4" stroke-dasharray="4 14" stroke-linecap="round"/>')
+    b += [f'<rect x="270" y="1310" width="660" height="22" fill="{WOOD}"/>', f'<rect x="310" y="1332" width="24" height="230" fill="{WOOD}"/>', f'<rect x="866" y="1332" width="24" height="230" fill="{WOOD}"/>']
+    b += [suitcase(270, 940, 1.44, 1.52)]
+    b += [person('bernard', 1050, 1640, 2.7, -1, 10), person('oliver', 250, 1640, 2.7, 1, 24), person('alice', 110, 1650, 2.7, 1)]
+    b += [cat(610, 1655, 2.0)] + [paw(x, y, 2.2) for x, y in ((700, 1700), (760, 1672), (820, 1705))]
+    return b
+
+
+def scene_s1(colour):
+    """The harbour in the morning: six boats, the lighthouse, and the cat in the blue boat."""
+    b = [f'<rect y="560" width="{W}" height="1240" fill="#e6f1f5"/>', '<circle cx="960" cy="720" r="80" fill="#f6d77a"/>', f'<rect y="1010" width="{W}" height="790" fill="#a9cfdd"/>']
+    b += ['<path d="M0 1010 C70 930 200 910 330 1010 Z" fill="#bcd0a4"/>']
+    b += [f'<path d="M130 960 L146 700 L214 700 L230 960 Z" fill="#fff" stroke="{INK}" stroke-width="3"/>', f'<rect x="141" y="790" width="78" height="50" fill="{RED}"/>',
+          f'<rect x="150" y="650" width="60" height="50" fill="{GOLD}" stroke="{INK}" stroke-width="3"/>', f'<path d="M136 650 L180 600 L224 650 Z" fill="{RED}"/>']
+    b += [f'<path d="M{x} {y} q30 -22 60 0 t60 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>' for x, y in ((420, 1050), (60, 1190), (930, 1230), (520, 1290), (980, 1060))]
+    b += [boat(x, y, HULL[c], s, f) for x, y, c, s, f in ((470, 1130, 3, 2.1, 1), (760, 1100, 5, 1.9, -1), (1020, 1160, 4, 2.2, 1), (250, 1290, 0, 2.6, 1), (610, 1330, 1, 3.0, 1), (990, 1350, 2, 2.7, -1))]
+    b += [cat(560, 1334, 1.9)]
+    b += [f'<rect y="1650" width="{W}" height="46" fill="{WOOD}"/>', f'<rect y="1696" width="{W}" height="104" fill="#efe6d0"/>']
+    b += [person('oliver', 210, 1652, 2.1, 1, 30), person('alice', 350, 1652, 2.1, 1, 40), person('abel', 1010, 1652, 2.0, -1, 10)]
+    return b
+
+
+SCENES = {'A1': scene_a1, 'G1': scene_g1, 'S1': scene_s1}
 
 
 def cover(code, meta, lang, series):

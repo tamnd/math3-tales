@@ -85,11 +85,12 @@
 % ---- blocks
 \RequirePackage[most]{tcolorbox}
 \newenvironment{taleriddle}{\begin{center}\begin{minipage}{0.86\linewidth}\itshape\color{soft}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}}{\end{minipage}\end{center}\medskip}
-\newenvironment{taleverse}{\par\smallskip\begin{quote}\itshape\setlength{\parindent}{0pt}}{\end{quote}\par\smallskip}
+% a verse, a play, a card and the box of links are never cut by the end of a page
+\newtcolorbox{taleverse}{blanker,left=1em,before skip=10pt,after skip=10pt,fontupper=\itshape,before upper={\setlength{\parindent}{0pt}}}
 \newtcolorbox{talesofar}{blanker,breakable,borderline west={2pt}{0pt}{rule},left=10pt,before skip=8pt,after skip=14pt,fontupper=\small\color{soft}}
-\newtcolorbox{taleplay}{breakable,colback=paper,colframe=ink,boxrule=0.8pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\centering},parbox=false}
-\newtcolorbox{talecard}{breakable,colback=paper,colframe=rule,boxrule=0.5pt,arc=1pt,borderline north={3pt}{0pt}{red},left=10pt,right=10pt,top=9pt,bottom=7pt,before skip=10pt,after skip=10pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
-\newtcolorbox{talelinks}{breakable,colback=white,colframe=rule,boxrule=0.5pt,arc=4pt,left=9pt,right=9pt,top=7pt,bottom=7pt,before skip=14pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
+\newtcolorbox{taleplay}{colback=paper,colframe=ink,boxrule=0.8pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\centering},parbox=false}
+\newtcolorbox{talecard}{colback=paper,colframe=rule,boxrule=0.5pt,arc=1pt,left=10pt,right=10pt,top=9pt,bottom=7pt,before skip=10pt,after skip=10pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
+\newtcolorbox{talelinks}{colback=white,colframe=rule,boxrule=0.5pt,arc=4pt,left=9pt,right=9pt,top=7pt,bottom=7pt,before skip=14pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
 \newenvironment{taleanswers}{\par\medskip\begingroup\small\color{soft}\noindent\ignorespaces}{\par\endgroup}
 \renewenvironment{quote}{\list{}{\leftmargin=1.4em\rightmargin=1em}\item\relax}{\endlist}
 
@@ -107,5 +108,5 @@
   \null\clearpage}
 \newcommand\talestitle[5]{\thispagestyle{empty}\vspace*{1.6in}\begin{center}{\Huge\bfseries #1\par}\vspace{14pt}{\large #2\par}\vspace{40pt}{\large #3\par}\end{center}\vfill{\small\color{soft}\noindent #4. #5.\par}\clearpage}
 % The text starts on a right page. The left page before it can be empty, with no header and no number.
-\newcommand\talescontents[1]{\renewcommand\contentsname{#1}\tableofcontents\clearpage
+\newcommand\talescontents[1]{\renewcommand\contentsname{#1}\tableofcontents\clearpage\markboth{}{}
   \ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi}

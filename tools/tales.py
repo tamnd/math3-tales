@@ -459,7 +459,8 @@ def build_web(vols, version):
 def assemble(volume, lang, pictures):
     """The whole volume as one Markdown text: a chapter is a heading 1, a tale is a heading 2."""
     w = WORDS[lang]
-    parts = [front_matter((CONTENT / f"front/{lang}.md").read_text(encoding="utf-8"))[1]]
+    front = "front/read-aloud" if volume.level == "elementary" else "front"
+    parts = [front_matter((CONTENT / f"{front}/{lang}.md").read_text(encoding="utf-8"))[1]]
     for chapter in volume.chapters:
         parts.append(f"# {w['chapter']} {chapter.number}. {chapter.meta['title'][lang]}\n")
         for tale in chapter.tales:
