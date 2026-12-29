@@ -80,6 +80,20 @@ Some people belong to one volume and go through all its chapters. A postcard may
 
 | Person | Volume | Who |
 | --- | --- | --- |
+| Percy | A1 | Inspector of weights and measures for the valley. He has a quiet voice and wants evidence |
+| Rowan | A1 | The young bridge engineer, who wears a plumb line round the neck as other people wear a scarf. A tale says "Rowan" or "they" |
+| Verity | A1 | The piano tuner in a green striped jersey, with a tuning key on a string round her neck |
+| Frederick | A1 | The potter, who is large and grey. He says nothing and writes a note |
+| Umber | A1 | She is sixteen, mixes the colours in Frederick's workshop and does the talking for him |
+| Kennax | F1 | The locksmith, with black hands and three files behind her belt |
+| Fenoth | N1 | The ferrywoman of the first landing. Do not lean on her lever |
+| Palsev | N1 | Pilot of the mail boat, in a yellow oilskin. She smokes a pipe without tobacco |
+| Kolumm | N1 | Keeper of the locks, a thin man with ink on both cuffs |
+| Dolsemm | N1 | The mason of the bridge. She sells by the flat stone |
+| Domgrun | T1 | Cook in the tower of the Bell Hills. She cannot see a thing without dividing it |
+| Brennisk | D1 | Bridge master of the Archipelago, who knocks on each plank before she trusts it |
+| Dallisk | D1 | The ropemaker, large and calm |
+| Fendrisk | D1 | Officer of the flags. He shouts, because for forty years he has talked to people two miles away |
 | Dunmirra | A2 | Forewoman of the Dark Works, the halls under the Valley of Engines. She shuts her eyes when she listens to a machine |
 | Sevlumma | N2 | Mapmaker in the mountains. She draws a thing only after she has stood beside it, so her maps have a lot of white |
 | Murloda | P1 | Keeper of the gong in the Kingdom of Chance. She writes down each morning where the print of the tiger is |
@@ -100,15 +114,15 @@ Some residents of the drafts have the name of a real mathematician, such as Möb
 
 | Land | Sound | Roots | Examples |
 | --- | --- | --- | --- |
-| Valley of Engines | Hard, with r and k | *var* turn, *sol* stand still, *mir* mirror, *dun* stretch | Varek, Solenn, Mirrek |
-| Long River | s, l and m | *sev* flow, *lumm* near, *oth* never | Sevara, Lummane |
-| Land without Rulers | w and l | *tor* cloth, *wey* bend, *hol* hole | Weyla, Holleth, Torwey |
-| Bell Hills | Double letters | *dom* bell, *grun* divide, *karr* unbroken | Domrik, Grunna, Karrun |
-| Archipelago of Bridges | Short | *isk* island, *bren* bridge, *tal* count | Brennisk, Talisk |
-| Kingdom of Chance | Soft | *hap* chance, *mur* fog, *lod* lot | Hapsa, Murrin |
-| Kingdom of Why | v, x and n | *ver* true, *ax* ground, *non* not | Verrin, Averrax, Nonna |
+| Valley of Engines | Hard, with r and k | *var* turn, *sol* stand still, *mir* mirror, *dun* stretch | Dunmirra |
+| Long River | s, l and m | *sev* flow, *lumm* near, *oth* never | Palsev, Kolumm, Dolsemm |
+| Land without Rulers | w and l | *tor* cloth, *wey* bend, *hol* hole | Weyla |
+| Bell Hills | Double letters | *dom* bell, *grun* divide, *karr* unbroken | Domgrun |
+| Archipelago of Bridges | Short | *isk* island, *bren* bridge, *tal* count | Brennisk, Dallisk, Fendrisk |
+| Kingdom of Chance | Soft | *hap* chance, *mur* fog, *lod* lot | Murloda |
+| Kingdom of Why | v, x and n | *ver* true, *ax* ground, *non* not | Kennax |
 
-Only Weyla is in use. Nobody has searched for the other examples yet, so do rule 6 before you use one.
+All these names are in use. Do not use Verrin, Sevara, Domrik, Talisk, Grunna or Karrun, which were examples here before.
 
 ## How the volumes hold together
 
