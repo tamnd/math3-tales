@@ -1,255 +1,219 @@
 ---
-title: Four Evenings of a Cat
+title: Alice Meets the Three Machines Again
+form: 2
 ---
 
-::: riddle
-| I've two tails, and each of them's only a half.
-| I've one eye and a half. You are welcome to laugh.
-| Four evenings have made me. On none was I here.
-| Take me away, and four cats will appear.
+The three machines were an hour late, because at the footbridge each of them had stopped to let the other two go first. In the end Oliver pushed all three across in one go, which they thought rude. Now they stood in a row between the irises, and each of them wore a small empty card on its front, as people do at a meeting where nobody knows anybody.
+
+Alice knew them well. They live in the red brick shed behind Professor Abel's garden, and in Chapter 13 they could do the work of any other machine: the first one turns, the second one stretches, and the last one turns again. The professor had brought them because of Margaret's notebook. But a notebook is not a machine. It moves nothing. What can one do with three machines and a table full of flowers? And could they find the directions of the last tale without first making the matrix $S$?
+
+![Figure 1. The three machines among the irises, with their three cards.](figs/01-en.svg)
+
+## Three cards
+
+They began with something small. The five pumpkin leaves went in, centred, as a table $Z$ with five rows and two columns. The machines hummed for a moment. Then there was something written on each card.
+
+![Figure 2. The centred table of the leaves is the product of three cards.](figs/02-en.svg)
+
+| Card | Letter | What is written on it | For the leaves |
+|---|---|---|---|
+| The recipes | $W^{\mathsf T}$ | The principal directions, one in each row | $(0.71,\ 0.71)$ for size and $(-0.71,\ 0.71)$ for shape |
+| The strengths | $\Sigma$ | How much the leaves differ along each direction | $6$ and $2$ |
+| The places | $U$ | Where each leaf stands along each direction, one row for each leaf | Leaf 4 has $0.47$ and $0.71$ |
+
+In Chapter 13 the first card had the letter $V$. Here we write $W$, because its rows are the weights $\mathbf w_1$ and $\mathbf w_2$ of the last tale.
+
+Multiply the three cards, and the table comes back. Leaf 4, for example, is $1$ centimetre wider than the average. Its size gives place times strength times weight, and its shape gives the same kind of product:
+
+$$0.47\cdot6\cdot0.71+0.71\cdot2\cdot(-0.71)\approx2-1=1.$$
+
+The leaf is large, and that makes it $2$ centimetres wider. It is also slender, and that takes $1$ centimetre away.
+
+So a table is a kind of machine after all. Put in the weights of a mixture, and out come the scores of all five leaves. That is what $Z\mathbf w$ did in the last tale, when nobody thought of calling it a machine.
+
+## How they find the cards
+
+The first machine had never heard of the matrix $S$. It takes hold of two columns of the table and asks one question: do they stand at a right angle? Two columns do so when their products, row by row, add up to $0$. For width and length the sum is $16$. So the machine turns the two axes, as Alice turned her ruler, until the sum is $0$.
+
+| Leaf | 1 | 2 | 3 | 4 | 5 | Length of the column |
+|---|---:|---:|---:|---:|---:|---:|
+| Width − 4 | −3 | −1 | 0 | 1 | 3 | 4.47 |
+| Length − 5 | −3 | −1 | 0 | 3 | 1 | 4.47 |
+| First column after the turn | −4.24 | −1.41 | 0 | 2.83 | 2.83 | 6 |
+| Second column after the turn | 0 | 0 | 0 | 1.41 | −1.41 | 2 |
+
+We have seen the last two lines before. They are the scores of the leaves for size and for shape.
+
+The second machine measures each new column. Its length is the square root of the sum of its squares, and these lengths, $6$ and $2$, are the **singular values**. The last machine divides each column by its length. What is left tells only the places. If there are more than two columns, the first machine takes them two by two, again and again, until each pair stands at a right angle.
+
+The three cards together are the **singular value decomposition** of the centred table, or SVD for short. We write $Z=U\Sigma W^{\mathsf T}$, with the first machine at the right end, because it stands next to the thing that goes in.
+
+## Why the two roads meet
+
+Are the recipes really the principal directions? Let us make $S$ this once, but write the three cards in place of the table. Then the places meet themselves in the middle. The columns of $U$ have length $1$ and stand at right angles, so $U^{\mathsf T}U$ is the matrix that changes nothing, and it drops out:
+
+$$Z^{\mathsf T}Z=W\Sigma U^{\mathsf T}U\Sigma W^{\mathsf T}=W\Sigma^2W^{\mathsf T}.$$
+
+This is a turn, a stretch and the same turn back. Along $\mathbf w_1$ it only stretches, by the square of the first singular value. So $\mathbf w_1$ is an eigenvector. To get from $Z^{\mathsf T}Z$ to $S$ we divide by $n-1$, which is $4$ for five leaves.
+
+| Direction | Singular value | Its square | Divided by 4 | Variance in tale 14.3 |
+|---|---:|---:|---:|---:|
+| Size | 6 | 36 | 9 | 9 |
+| Shape | 2 | 4 | 1 | 1 |
+
+A singular value is a length and not a variance. If you want to know the share of a direction, take the squares. The first direction holds $36$ parts of $40$, which is 90 per cent. With $6$ parts of $8$ you would get 75 per cent, and this is a common mistake.
+
+## The machine that was proud of itself
+
+Now came the irises, and Oliver wanted to save time. He copied the five flowers straight from the notebook and put them in without taking off the average. The first machine turned for a while, blew a whistle, and pointed. According to the second card, this one direction held 96 per cent of everything. Oliver fetched a spade, in case it was treasure.
+
+::: {.verse}
+**The Proud Machine**
+
+| The great machine went round and round,
+|     It hummed a little tune,
+| It pointed at a piece of ground
+|     That sunny afternoon.
+|
+| So Oliver ran up to stare.
+|     It gave a cheerful whistle.
+| He looked, and there was only air,
+|     Some grass, and half a thistle.
+|
+| It was the middle of the bed,
+|     As all the garden knew.
+| "First take that off," the old man said,
+|     "And see what it will do."
+|
+| They took it off. It hummed once more,
+|     And now it turned its head
+| To show what no one saw before:
+|     The way the flowers spread.
 :::
 
-::: sofar
-**The story so far.** Until Saturday Alice and Oliver live in Margaret's greenhouse on the far bank. On Tuesday Oliver scratched a hundred and twenty wrong labels, because one of his pebbles was a snail. At night they walked round the lawn with a lamp and a sheet, and they found the direction in which the shadows lie furthest apart. But the irises in the notebook have four numbers each, and nobody can walk round them with a sheet. And under the notebook lie four sheets of squared paper with a cat on them.
+Alice compared the recipe with the average flower. The average flower has the measurements $(5.74,\ 3.16,\ 3.68,\ 1.20)$, and an arrow of length $1$ towards it is easy to calculate.
+
+| | Sepal length | Sepal width | Petal length | Petal width |
+|---|---:|---:|---:|---:|
+| The machine's direction, raw table | 0.74 | 0.40 | 0.51 | 0.17 |
+| Arrow towards the average flower | 0.75 | 0.42 | 0.48 | 0.16 |
+| The machine's direction, centred table | 0.28 | −0.04 | 0.88 | 0.39 |
+
+The first two lines are nearly the same. The machine had worked hard and found out where the flowers are.
+
+![Figure 3. Two features of the five irises. Without centring, the arrow goes from the origin to the cloud. With centring, it lies along the cloud.](figs/03-en.svg)
+
+The reason is that the machines measure everything from the origin. In the raw table, the origin is a flower with four zeros. All real flowers are far away from it, and all in nearly the same direction, so this direction wins. A large share therefore does not prove that you did the right thing. First take off the average, and then the origin is in the middle of the cloud, and the only thing left to find is how the flowers differ.
+
+## One layer after another
+
+After that, the centred irises went in, and the strengths came out as $4.83$, $0.53$, $0.22$ and $0.07$. Each strength has one column of places and one row of recipes. Multiply these three, and you get a whole table of five rows and four columns. We call it a **layer**. The four layers, added up, are the centred table.
+
+![Figure 4. The centred table of the five irises and its layers. The stronger the colour, the farther the number is from 0.](figs/04-en.svg)
+
+In the first layer all rows have the same pattern, only stronger or weaker or with the signs turned round. That is why the layer can be told so shortly: one recipe, and one number for each flower. For flower 3 this number is $4.83\cdot0.25\approx1.20$, its first score.
+
+Let us build flower 3 again. Begin with the average flower, add the first layer, then the second, and so on.
+
+| Flower 3, built from | Sepal length | Sepal width | Petal length | Petal width |
+|---|---:|---:|---:|---:|
+| The average only | 5.74 | 3.16 | 3.68 | 1.20 |
+| and 1 layer | 6.08 | 3.11 | 4.73 | 1.67 |
+| and 2 layers | 6.27 | 3.33 | 4.69 | 1.64 |
+| and 3 layers | 6.30 | 3.31 | 4.68 | 1.64 |
+| and all 4 layers | 6.30 | 3.30 | 4.70 | 1.60 |
+
+After two layers no number of this flower is wrong by more than half a millimetre. For all five flowers the largest error is about one millimetre, and Margaret's ruler was not much better than that. So the two smallest strengths can go, and with them the two last numbers of each flower.
+
+## Which road to take
+
+Both roads lead to the same directions, so one may ask why we need the machines. For Margaret's thousand flowers the matrix $S$ has only four rows and four columns, and it is quickly made. But the old road has two weak places.
+
+The first is accuracy. Suppose that somebody measures four stalks with two rulers, and that the rulers nearly agree. The centred columns are $(1,\ -1,\ 0.0001,\ -0.0001)$ and $(1,\ -1,\ -0.0001,\ 0.0001)$. The matrix $Z^{\mathsf T}Z$ needs the sums of the products, $2.00000002$ and $1.99999998$. A calculator with eight digits writes $2.0000000$ for both. Now the two columns look exactly equal, and the small difference between the rulers is gone for ever. The machines turn the columns of the table itself. After the turn the small difference stands alone in a column of its own, and there it can be measured. The strengths are $2$ and $0.0002$, and a calculator with eight digits can hold both.
+
+The second is size. Think of a hundred photographs, each with $64$ rows of $64$ points. Each photograph is an object and each point is a feature, so the table has $100$ rows and $4{,}096$ columns.
+
+![Figure 5. A table of a hundred photographs and its matrix S, drawn to the same scale.](figs/05-en.svg)
+
+The matrix $S$ has more than sixteen million entries, about forty times as many as the table, and they say nothing that is not in the table. And there is not much to find. The differences of the hundred photographs from their average add up to $0$, so the last one follows from the other ninety-nine. At most $99$ strengths are different from $0$.
+
+| | Through the matrix $S$ | Straight from the table |
+|---|---|---|
+| Good when | There are many rows and few columns | There are many columns, or small differences count |
+| Weak place | Squares swallow small numbers, and $S$ may be huge | More work for a very long table |
+| What it gives | Directions and variances. The scores need one more product | Directions, strengths and places together |
+| Still necessary | Centring, and a choice of the units | Centring, and a choice of the units |
+
+The machines find the same directions as the last tale, so they fail in the same places: a ring, a slip of the pen, a small difference that matters. If two strengths are equal, their directions are not fixed. And if the machine turns a recipe round, with a minus in place of each plus, it does the same with the places. The product is as before.
+
+## The road so far
+
+![Figure 6. From the table to the scores by the short road.](figs/06-en.svg)
+
+Before they left, the machines gave Alice their three cards. She pinned them to the door of the garden shed, with a rhyme under them:
+
+::: {.verse}
+**The Three Cards**
+
+| The first card tells you where to stand,
+|     The second tells how wide
+| The flowers spread on either hand
+|     When looked at from that side.
+|
+| The third card gives each flower its place,
+|     A line for every one.
+| Now multiply, and face by face
+|     They stand there in the sun.
+|
+| You need not multiply the whole
+|     Big table by its twin.
+| Take off the average. That's the toll.
+|     Then let the table in.
 :::
 
-On Wednesday Oliver did the other hundred and fifteen labels, on the back, and he asked each pot first if it was a snail.
-
-It went quickly now. The plants had been measured, and since last night he had the right arrow, which was two numbers. What a plant was thicker than the average, times the first number. What it was taller, times the second number. Add, scratch, next pot. After fifty he could have done it asleep, and after a hundred he nearly did.
-
-At noon Margaret put the pots in a row by their labels. This time she did not bend down to them. She laid her hand flat on the smallest one, at the stove, and walked along to the door, and her hand went up and up, as if there were a banister under it.
-
-"Oh," she said. She went back to the stove and did it again.
-
-Alice had not seen any of this. She was sitting at the other end of the long table with the cat, or rather with four of him.
-
-## Two half tails
-
-Margaret had drawn him on four evenings, one after the other, a hundred squares each time. "I was practising," she had said at breakfast. "For my question. It had to be a picture of somebody that they'd know over there. And he sits still." On Monday there had been no oil in the lamp. On Tuesday he had gone to sleep on her feet, and then one cannot get up. So only Wednesday and Thursday had ever crossed the river.
-
-![Figure 1. The four evenings. The last two are the pages that Alice and Oliver laid out with buttons in the first week.](figs/1-evenings.svg)
-
-"It's a table like the one in the notebook," said Alice. "One row for each evening, and one column for each square. And if we can find out how to walk round a cat with a *hundred* directions, then four are nothing."
-
-She did first what one does first, and looked for the average cat. Ninety-one squares were the same on all four evenings, so on the average they were the same too. The other nine were black on two evenings and white on two. That made a half. Margaret had no half ink, so she did them in pencil, in grey.
-
-There it sat. It had two tails, and both were only half there. It had one eye and a half.
-
-"That was never him," said Margaret.
-
-"No," said Alice. "He wasn't here on any of them. That's the one that you take away."
-
-She took him away from each of the four sheets. Of Monday there were ninety-one noughts left, and nine small numbers, each a half or minus a half. It was the same with the other three.
-
-![Figure 2. The average cat, and what is left of each evening without him. Green is a half too much black, and red is a half too little.](figs/2-average.svg)
-
-From here on Alice knew the way from Monday. One had to take each question with each question, multiply, and add. For the seedlings that had made a table of four numbers, and for the irises sixteen. For the cat it was a hundred times a hundred.
-
-At nine o'clock she got a roll of the brown paper in which Margaret wraps the roots, and began with the first square. It had been white every evening. So it differed by nought, nought, nought and nought, and whatever one multiplied that with, it stayed nought. Alice wrote down a hundred noughts, neatly, and it took her ten minutes. Then came the second square.
-
-When Oliver sat down beside her at noon, with the nail still in his hand, she had done eighteen rows.
-
-"What's that?" he asked.
-
-"It's Monday's table, but for the cat."
-
-"And what does it say?"
-
-"It hasn't said anything *yet*," said Alice.
-
-The professor looked at his watch. "A hundred rows, at ten minutes each," he said. "It will be ready at twenty to two."
-
-"That isn't so bad," said Oliver.
-
-"At night," said the professor.
-
-Somewhere at the end of this roll there is an arrow with a hundred numbers, the direction in which the four cats differ most. Do you see a shorter way to it? Oliver has been walking that way all morning, and he has not noticed.
-
-## In goes an arrow
-
-He was tired. He looked at the four rows of small numbers, and his hand with the nail went along the first one. Times, times, times, add. Next one. Times, times, times, add. That was what hands did today.
-
-Then the hand stopped.
-
-"Your arrow," he said. "The one that you're looking for. How many numbers has it got?"
-
-"A hundred. One for each square."
-
-"And Monday's got a hundred. So I can do him! First times first, second times second, right to the end, and add. That's one number. That's Monday's *label*. Then I do Tuesday and Wednesday and Thursday." He stood up. "A hundred numbers go in, and four labels come out. Alice! What do you call a thing where you put an arrow in at the front, and at the back there comes out another one?"
-
-They had spent half the summer in a hall that was full of them.
-
-"A gate," said Alice slowly. She looked at the four sheets as if they had moved. "But they're a list. They're a list of *cats*."
-
-"They're a gate as well! And it stretches some arrows and squashes others, like every gate. We don't have to know what each square has to do with each other square. We only want the arrow that comes out *longest*."
-
-Alice put down her pencil. "They must all be equally long when they go in," she said. "Length one. If you just send a bigger one, that's only shouting."
-
-So they sent arrows through the cat. The first one was nothing but square number one. All four evenings said nought, and it was gone. The next one was only the eye. It came out as a half with a minus, a half, a half with a minus and a half. That has length one again.
-
-"One square of the tail does that too," said Oliver. "But what if I take *two* of the tail? Then I must make each of them a bit smaller, or the arrow's too long." He did the sum. "One point four! They *help* each other!"
-
-After that he took all eight squares at once, the four on the right with a plus and the four on the left with a minus. Now every evening shouted, and what came out was 2.83. He tried to put in the eye as well, and it got shorter. He tried an ear, and it got shorter.
-
-"It's the root of eight," said Alice. "It's just the *tail*. That's how they differ most. He puts it on the other side."
-
-"And now a quarter turn, like yesterday," said Oliver. "What's the longest one that is square to the tail?"
-
-It was the eye, with length one. And what was square to both of them came out as nothing at all, whatever they tried. There were ninety-eight more directions, and the gate swallowed them all.
-
-"Two wheels," said Oliver. "It's got a big wheel, and that's the tail. It's got a small one, and that's the wink. All the others stand at nought."
-
-![Figure 3. The four sheets as a gate. In front, the two arrows that get through. In the middle, the wheels that say how much each one is stretched. Behind, the four labels of each.](figs/3-gate.svg)
-
-"The first and the second **principal direction**," said the professor. "One can go to them through the large table or through the gate, and they are the same. Through the gate it is shorter. People go this way every day, and since they are busy people they call it by three long words, **principal component analysis**."
-
-Alice unrolled the rest of the brown paper and looked at the empty part. "And what would I have found?" she asked.
-
-They worked it out. In ten thousand numbers there would have been sixty-five that were not nought. All of them stood in nine rows, and the first of these was row thirty-six.
-
-"At ten to three you would have met his eye," said the professor.
-
-![Figure 4. Alice's table, if she had finished it. The grey part is done. Each dot is a number that is not nought.](figs/4-roll.svg)
-
-"It isn't *wrong*," said Alice.
-
-"No," said Margaret, and fetched the scissors. "It's good paper."
-
-## What a cat needs
-
-Alice took a small piece of it back and drew two paths on it, one for the tail and one for the wink. Each evening now had two labels, so each evening was a place. They stood in the four corners of a long, low rectangle.
-
-"That's all of it," she said. "You need the grey one, and the two arrows, and then two numbers for an evening. You could have sent us *two* numbers, and not a hundred!"
-
-"You hadn't got the grey one," said Margaret.
-
-![Figure 5. The four evenings on one map. Across is the tail, upwards is the wink. In the middle, where the paths cross, sits the cat who was never there.](figs/5-map.svg)
-
-"And now the irises!" said Oliver.
-
-He put the copied pages on the table. There were a hundred and fifty rows, and only four columns. He was about to look for an arrow when Alice laid her hand on the page.
-
-"Not here," she said. "Here it's the other way round. A hundred and fifty rows are a lot to send an arrow through. And each question with each question is only four times four. We've *got* that. We did it on Monday." "You must look which way the table is long."
-
-They had learnt from the red boat how one gets a wheel out of a square table. One sends any arrow through it, cuts it back to length one and sends it through again, until it does not turn any more. They began with four halves. After four rounds the third decimal place stood still. That was the first direction. They took it out of the table and began again for the next. At four in the afternoon the notebook had its four wheels.
-
-![Figure 6. The four wheels of the notebook, and how much of the hundred and fifty flowers each of them holds. Below stands the arrow that belongs to it.](figs/6-wheels.svg)
-
-"So that's how one walks round with four," said Alice. "One doesn't. One asks the gate." She added the first two. "Ninety-two and a half, and five point three. That's ninety-seven point eight of a hundred. In *two* directions!" She was at the door already. "Oliver, the *lawn* has two directions. We can lay them all out. All hundred and fifty!"
-
-Oliver had not got up. He was looking at the two small wheels.
-
-"And those?" he said.
-
-"They've got two point two between them. That's next to nothing."
-
-"It was only one snail," said Oliver.
+Can the directions be found without making $S$? Yes. Turn the columns of the centred table until they stand at right angles, and the directions, the strengths and the places are all there. Two layers were nearly enough for flower 3. But Alice had one doubt left. The machines look for the directions in which the flowers differ most. Suppose that somebody looks for something else, a flat sheet that passes as near as possible to all the flowers. Would that be a better map?
 
 ## The mathematical secret
 
-A centred table $X_c$ with $N$ rows and $d$ columns is a machine. An arrow $\mathbf w$ with $d$ numbers goes in, and the $N$ scores $X_c\mathbf w$ come out. By Chapter 13 every machine is a turn, a haul and a turn, its **singular value decomposition**:
+> Let $Z=X-\mathbf 1\mathbf m^{\mathsf T}$ be the centred table of $n\ge2$ objects with $d$ features, and $r$ its rank. Then
+>
+> $$Z=U\Sigma W^{\mathsf T}=\sum_{k=1}^{r}\sigma_k\,\mathbf u_k\mathbf w_k^{\mathsf T},\qquad\sigma_1\ge\dots\ge\sigma_r>0.$$
+>
+> The columns $\mathbf u_k$ of $U$ are unit vectors at right angles to each other, and so are the columns $\mathbf w_k$ of $W$.
+>
+> **Directions:** $\mathbf w_k$ is an eigenvector of $S=\frac1{n-1}Z^{\mathsf T}Z$, with eigenvalue $\lambda_k=\dfrac{\sigma_k^2}{n-1}$.
+>
+> **Scores:** $T=ZW=U\Sigma$. Row $i$ holds the scores of object $i$.
+>
+> **Rank:** $r\le n-1$ and $r\le d$.
 
-$$X_c=U\,\Sigma\,W^{\mathsf T}$$
+Read the first line like this. The letter $\mathbf 1$ is a column of ones, and $\mathbf 1\mathbf m^{\mathsf T}$ is a table in which each row is the average, so the subtraction centres the table. The large sign in the middle adds up the layers from $k=1$ to $k=r$, and the rank $r$ is the number of layers that are not $0$. A column times a row, $\mathbf u_k\mathbf w_k^{\mathsf T}$, is a whole table. If two of the $\sigma_k$ are equal, their directions can be chosen in many ways.
 
-Put this into the covariance matrix of Monday. The middle part $U^{\mathsf T}U$ is the identity, and it falls out:
+Why is $ZW=U\Sigma$? Multiply $Z=U\Sigma W^{\mathsf T}$ by $W$ from the right, and use $W^{\mathsf T}W=I$.
 
-$$S=\frac{1}{N-1}X_c^{\mathsf T}X_c=W\left(\frac{1}{N-1}\Sigma^{\mathsf T}\Sigma\right)W^{\mathsf T}$$
+## Alice's notebook
 
-- **The columns of $W$ are the principal directions.** They are what goes in and comes out longest.
-- **A wheel $\sigma_k$ is a variance,** if you square it and divide: $\lambda_k=\sigma_k^2/(N-1)$.
-- **$U\Sigma$ is the table of all the scores,** because $X_cW=U\Sigma$. These are the labels.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| SVD of a centred table | Three machines with three cards | Get directions, spreads and scores together |
+| Singular value | The length of a turned column | See how much the objects differ along a direction |
+| $\lambda=\sigma^2/(n-1)$ | A length, squared and shared out | Go from the machines to the variances |
+| Centring first | An arrow along the bed, not to the bed | Find how the objects differ, not where they are |
+| Layer | One recipe, stronger or weaker in each row | Rebuild the table from few numbers |
+| The short road | A long low table beside a huge square | Save digits and space |
 
-The hundred columns of the cat need only two wheels. With $\mathbf w_1$ for the tail and $\mathbf w_2$ for the wink it is
+## Think about it
 
-$$X_c=\sqrt8\cdot\tfrac12\begin{pmatrix}-1\\1\\1\\-1\end{pmatrix}\mathbf w_1^{\mathsf T}+1\cdot\tfrac12\begin{pmatrix}-1\\1\\-1\\1\end{pmatrix}\mathbf w_2^{\mathsf T}.$$
+1. A centred table has $11$ rows and two columns, and its singular values are $10$ and $5$. What are the variances along the two directions, and what is the share of the first?
+2. Six objects have fifty features each. How many singular values of the centred table can be different from $0$?
+3. A friend shows you a first direction with a share of 99 per cent. All its weights are positive, and they are nearly in the same proportion as the averages of the columns. What do you ask?
 
-The variances are $8/3$ and $1/3$, so the tail holds eight ninths.
-
-**How many wheels can move at all?** At most $d$, and at most $N-1$. If you know three of the four evenings without their average, you know the last one, because they add up to nothing. So four pictures never need more than three wheels, even if each of them has a million dots.
-
-**Why not go through $S$ all the same?** For the irises that is a good way. But $S$ has $d\times d$ numbers, which is a lot if the table is wide. And in $S$ all is squared. A wheel $10^{8}$ times smaller than the largest becomes $10^{16}$ times smaller there, and the rounding of the computer swallows it. In $X_c$ it can still be seen.
-
-::: verse
-| I sent in an ear, and nought came out,
-| for the ears hadn't moved at all.
-| I sent in the eye, and it gave a shout,
-| and the shout was one, and small.
-| I sent in the tail, all eight in tow,
-| and it roared like the root of eight.
-| There were ninety-eight more, and I let them go,
-| for they never got through the gate.
+::: {.answers}
+**Answers.** 1. $100/10=10$ and $25/10=2.5$. The share is $10/12.5$, which is 80 per cent. 2. At most five. The six rows add up to $0$, so the last row follows from the others. 3. Ask if the table was centred. The sum of each column must be $0$. If it is not, the machine has probably found the average and not the differences.
 :::
 
-::: {.play #cat-wheels}
-![The average cat and two wheels](figs/play-still.svg)
+## History notes
 
-**The wheels of the cat.** The picture is the average cat, plus some tail, plus some wink. Turn the two wheels until you have each of the four evenings. Then stop in between, where no evening ever was. What happens if you turn the tail too far? The third wheel turns as well. What does it do? On paper, draw the average cat in pencil on squared paper. Then say for each evening which grey squares become black and which become white.
-:::
+**Sixteen faces.** In 1991 Matthew Turk and Alex Pentland, at the Massachusetts Institute of Technology, wanted a computer to recognize people it knew. Their pictures had 128 rows of 128 points, so each face was one object with 16,384 features. A covariance matrix with 16,384 rows was too much work for them. But they had only sixteen faces, and they wrote that so few pictures can give no more than fifteen directions with a meaning. It was enough to solve a matrix with sixteen rows. The directions, drawn as pictures, look like faces themselves, and the authors called them eigenfaces. And before all this they did what Oliver forgot: they took off the average face.
 
-## Try it at home: two numbers for a face
-
-Draw a simple face on five rows of five squares. Draw it four times, and change only two things, for example the mouth and a hat, so that each mouth comes once with the hat and once without it. Now make the average face, with grey for a half. Send it to a friend, together with the two changes. After that, two numbers are enough for each face. Can your friend draw the four? Which faces can your friend draw that you never drew?
-
-## Puzzles
-
-1. Suppose Margaret had drawn only Wednesday and Thursday. How many wheels can move? Which squares belong to the arrow, and how large is the wheel?
-2. Eleven flowers in another notebook give the wheels 10, 5 and 0. What are the variances along the three directions, and how much of the whole does the first one hold?
-3. Somebody has a hundred photographs with ten thousand dots each. How many wheels can move at the most? And how long would Alice sit at her brown paper, if she needs ten minutes for a hundred numbers and never sleeps?
-
-::: answers
-**1.** One, because $N-1=1$. All nine squares that are different belong to it, the tail together with the eye. The two evenings are 3 apart, so each is 1.5 from the average, and the wheel is $\sqrt{1.5^2+1.5^2}=\sqrt{4.5}\approx2.12$. **2.** Divide the squares by 10. That gives 10, 2.5 and 0. The first one holds $10/12.5$, or 80 per cent. **3.** At most 99. The table has $10{,}000^2$ numbers, a hundred million, and that makes ten million minutes. It is 19 years.
-:::
-
-## Where the story is not quite true
-
-No cat sits so still. In four real photographs nearly every dot is a little different each time. Then three wheels move, and none of them is simply a tail. Oliver was also lucky with his trying, because the eight squares of the tail always change together. In general one does not guess the longest arrow. One sends an arrow through the gate and back again, many times, or one lets a computer do the whole decomposition. And the computer may hand you the tail with the signs the other way round. That is the same wheel, turned from the other side.
-
-## On the landing
-
-In the evening Margaret put the lamp on the step and a new sheet of squared paper on her knees. She was going to draw the fifth evening.
-
-"You don't need a hundred squares," said Alice. "You only need two numbers. Which side is his tail on? And is he winking?"
-
-Margaret bent forward. The cat was sitting on the grass, where the light ended. She bent forward a bit more.
-
-"He's turned round," she said. "I can only see his back."
-
-They all looked. The tail lay straight out behind him, neither left nor right. There were no eyes at all.
-
-Oliver held the two wheels up against the cat, one in each hand, as he had drawn them on the brown paper. He turned the one and he turned the other. "There's no wheel for that," he said.
-
-"He isn't supposed to do that," said Alice.
-
-"But he's *doing* it! And if there's an iris that's turned her back on us, then she's in one of those little wheels, and we throw them away, and nobody ever finds out." He put the wheels down on the step. "You always say what we *keep*. I want to know what we *lose*."
-
-The cat got up and walked off towards the lettuce.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A sort of ghostly face**
-
-In 1991 Matthew Turk and Alex Pentland described a computer that recognised faces. A picture had 256 by 256 dots, so for them each face was a point in a space with 65,536 dimensions. They took a few photographs, made the average face and looked for the principal directions. Each direction can be shown as a picture itself, and it looks like "a sort of ghostly face", which they called an eigenface. A face was then a short list of numbers, one for each ghost. For sixteen photographs they did not need the large table. A table of sixteen by sixteen was enough.
-
-*Source: M. Turk and A. Pentland, "Eigenfaces for Recognition", Journal of Cognitive Neuroscience 3, 1991.*
-:::
-
-::: card
-**At work today · Nobody had told it about cats**
-
-Around 2012 a group of researchers gave a large network of sums ten million small pictures from the internet. Each had 200 by 200 dots. Nobody wrote beside any picture what was in it. The network had a billion connections to set, and for that a thousand machines worked for three days. Afterwards the researchers looked at what its parts had become good at. One part answered to human faces. Another one answered to the faces of cats.
-
-*Source: Q. V. Le and others, "Building High-level Features Using Large Scale Unsupervised Learning", arXiv 1112.6209.*
-:::
-
-::: links
-**Next tale:** 14.5, *What Is Kept and What Is Lost*, where Alice and Oliver look for two different things for a whole morning and find the same line.
-
-**Look back:** 1.7, *A Creature with a Hundred Dimensions*, for the first two evenings. And 13.3, *One Wheel Turns, One Does Not*, where a wheel at nought swallowed a whole direction.
-
-**A postcard from the station P15** (High-Dimensional Statistics): *"Dear Alice, we have asked our three customers ten thousand questions each. They differ in only two ways, and one of them is the hat. Edmund & Sons, Branch for Long Questionnaires."*
-
-**In the Math3 Handbook:** A1, section 14.4, theorem `thm:pca-svd`, algorithm `alg:pca`. The five seedlings of Monday are taken apart into two wheels, 6 and 2, in `ex:pca-five-svd`.
-:::
+*Source: M. Turk and A. Pentland, "Eigenfaces for Recognition", Journal of Cognitive Neuroscience 3 (1), 1991, pages 71 to 86.*
