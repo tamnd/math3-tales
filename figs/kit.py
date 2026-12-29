@@ -52,7 +52,7 @@ def person(who, x, y, s=1.0, look=1, arm=None):
              nell=dict(h=136, coat='#2f6b5e', hair='#a8492e', legs='#3b3a36'), sorrel=dict(h=120, coat='#26365e', hair='#26211f', legs='#3b3a36'),
              edmund=dict(h=130, coat='#4a5560', hair='#7b4b2a', legs='#4a4a55'), dealer=dict(h=132, coat='#8a7a55', hair='#5a4632', legs='#5a4632'),
              officer=dict(h=128, coat='#55753a', hair='#8d8a86', legs='#3b3a36'), boris=dict(h=158, coat='#2d4f9e', hair='#26211f', legs='#3b3a36'),
-             magnus=dict(h=162, coat='#b8501e', hair='#d9b25a', legs='#4a4a55'))[who]
+             magnus=dict(h=162, coat='#b8501e', hair='#d9b25a', legs='#4a4a55'), clara=dict(h=124, coat='#7a4a72', hair='#a9a39a', legs='#3b3a36'))[who]
     skin = '#b98058' if who == 'sorrel' else SKIN
     h, k = C['h'], C['coat']; top = -h; hy = top+17; sh = top+36; hip = -h*.34 if who in ('oliver', 'alice') else -h*.14
     g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
@@ -76,6 +76,9 @@ def person(who, x, y, s=1.0, look=1, arm=None):
         g += ''.join(f'<circle cx="{x}" cy="{sh+d:.1f}" r="1.8" fill="{GOLD}"/>' for x in (1, 9) for d in (10, 22, 34))
         g += f'<path d="M-16 {hy+6:.1f} C-20 {hy-8:.1f} -14 {hy-14:.1f} -4 {hy-10:.1f} L-7 {hy+2:.1f} C-9 {hy+8:.1f} -13 {hy+10:.1f} -16 {hy+6:.1f} Z" fill="{C["hair"]}"/>'
         g += f'<path d="M-17 {hy-8:.1f} C-18 {hy-24:.1f} 14 {hy-26:.1f} 14 {hy-9:.1f} Z" fill="#fff" stroke="{INK}" stroke-width="1.3"/><path d="M-17 {hy-9:.1f} L20 {hy-7:.1f}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
+    if who == 'clara':  # the lamp maker: a plum dress, a leather apron and a grey knot of hair
+        g += f'<path d="M0 {sh+14:.1f} L12 {sh+14:.1f} L15 {hip-1:.1f} L-5 {hip-1:.1f} Z" fill="#b98a55"/><circle cx="-5" cy="{hy-18:.1f}" r="8" fill="{C["hair"]}"/>'
+        g += f'<path d="M-15.5 {hy+5:.1f} C-20 {hy-18:.1f} 12 {hy-24:.1f} 15 {hy-5:.1f} C6 {hy-7:.1f} -5 {hy-8:.1f} -15.5 {hy+5:.1f} Z" fill="{C["hair"]}"/>'
     if who == 'edmund':
         g += f'<path d="M0 {sh+12:.1f} L12 {sh+12:.1f} L15 {hip-1:.1f} L-4 {hip-1:.1f} Z" fill="#f3ecd9"/>'
         g += f'<path d="M-15 {hy+7:.1f} C-21 {hy-2:.1f} -18 {hy-11:.1f} -11 {hy-12:.1f} C-9 {hy-5:.1f} -10 {hy+2:.1f} -15 {hy+7:.1f} Z" fill="{C["hair"]}"/>'
@@ -98,7 +101,7 @@ def person(who, x, y, s=1.0, look=1, arm=None):
     if who == 'abel': g += f'<path d="M-15 {hy+6:.1f} C-26 {hy+2:.1f} -24 {hy-12:.1f} -15 {hy-12:.1f} C-10 {hy-22:.1f} 4 {hy-20:.1f} 6 {hy-14:.1f} C0 {hy-10:.1f} -8 {hy-8:.1f} -15 {hy+6:.1f} Z" fill="{C["hair"]}" stroke="#bdb8aa"/><path d="M2 {hy+7:.1f} q6 -4 12 1 q-6 3 -12 -1" fill="{C["hair"]}" stroke="#bdb8aa"/>'
     if who == 'bernard': g += f'<path d="M-13 {hy+4:.1f} C-12 {hy+22:.1f} -4 {hy+42:.1f} 4 {hy+44:.1f} C12 {hy+38:.1f} 16 {hy+18:.1f} 14 {hy+5:.1f} C8 {hy+9:.1f} -6 {hy+10:.1f} -13 {hy+4:.1f} Z" fill="{C["hair"]}" stroke="#b5b5b5"/>'
     g += f'<circle cx="4" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1:.1f}" r="1.7" fill="{INK}"/>'
-    if who in ('oliver', 'alice', 'nell', 'sorrel', 'officer'): g += f'<path d="M4 {hy+6:.1f} q4 3.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
+    if who in ('oliver', 'alice', 'nell', 'sorrel', 'officer', 'clara'): g += f'<path d="M4 {hy+6:.1f} q4 3.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
     if who in ('abel', 'bernard'): g += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1:.1f}" r="4"/><circle cx="11.6" cy="{hy-1:.1f}" r="4"/></g>'
     return g+'</g>'
 
