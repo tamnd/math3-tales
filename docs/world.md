@@ -14,7 +14,7 @@ The village lies where the Long River meets the sea. Each volume starts here or 
 | Edmund's shop | Sacks, scales and keys. Behind the largest cupboard there is a small door without a handle |
 | The red brick shed | The machines with four numbers |
 | The harbour and the bay | Boats, tides and the regatta |
-| The far bank | A garden with irises. The children see it in the first tale of A1 and reach it in the last chapter |
+| The far bank | A garden with irises behind a long wall that stands in the water. The only gate is opposite the landing and has a round lock. The children see it in the first tale of A1 and reach it in the last chapter |
 | The railway station | The trains to all other lands |
 
 The school volumes stay in the village and its fields.
