@@ -1,154 +1,249 @@
-"""The pictures of A1 10.4. The roof, the beams and the ladder are the arrows of the tale, seen by a camera that stands beside the roof."""
-from math import cos, pi, radians, sin
+"""The eight pictures of A1 10.4: the old road, the tower, the nettles, and a sparrow over a cloth."""
+from math import hypot, sqrt
 
-from kit import BLUE, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CAT, NEAR, ONE, ROAD, SHADOW, SPARROW, TOWER, TWO, mix, stone
 
-WILLIAM = ('bernard', dict(coat='#b07a3c', hair='#6b4a2e'))
-ROSAMUND = ('clara', dict(coat='#2f5fa8', hair='#f2f0ea', h=130))
-ONE, TWO, END, NEAR, OLIVER, BELOW = (1, 1, 0), (0, 1, 1), (2, 2, 3), (1, 3, 2), (2, 4.5, 2.5), (2, 2, 0)
-ROOF, STONE, RUNG, BEAM = '#d99a78', '#cfc8ba', '#8d6b45', '#6b3f22'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def disc(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{c}" {extra}/>'
-
-
-def dot(u, v):
-    return sum(a*b for a, b in zip(u, v, strict=True))
-
-
-def add(*vs):
-    return tuple(map(sum, zip(*vs, strict=True)))
-
-
-def mul(a, v):
-    return tuple(a*x for x in v)
-
-
-def unit(v):
-    return mul(dot(v, v)**-.5, v)
-
-
-def cross(u, v):
-    return u[1]*v[2]-u[2]*v[1], u[2]*v[0]-u[0]*v[2], u[0]*v[1]-u[1]*v[0]
+GREEN, RED, WOOD, ROADS = '#398d76', '#a65d5d', '#b08a5b', '#d9cdb8'
+TEXT = {
+    'en': dict(
+        stone='stone', road='the old road', tower='tower', pebble='pebble', nettles='nettles', north='north', ways=('2.83', '1', '2'),
+        hours=('morning', 'square', 'noon', 'afternoon'), a='a = (2, 1)', b='b = (4, 3)', p='p = 2.2 a', e='e is square to the road', cat='cat', one='one shadow for both', stop='stop',
+        beam1='beam a₁', beam2='beam a₂', cloth='cloth', sparrow='sparrow (2, 2, 3)', near='cat (1, 3, 2)', err='error, 1.73', far='2.55', right='right: 1a₁ + 2a₂', wrong='too far: 2a₁ + 2.5a₂', s1='shadow 2a₁', s2='shadow 2.5a₂', short='0.8', way='4 = 0.8 + 3.2',
+        road_=[('The condition', 'error square to W'), ('On a line', 'one division'), ('Nearest', 'by Pythagoras'), ('The matrix P', 'twice is like once'), ('Two beams', 'two equations'), ('Next question', 'straight beams?')],
+        titles=['A straight road with stones 1, 2 and 3, a tower in a field of nettles, and three ways from the stones to the tower, 2.83, 1 and 2 long',
+                'The shadow of the tower crosses the road at stone 3 in the morning, at stone 2 at noon and at stone 1 in the afternoon. In between it lies once at a right angle to the road',
+                'The arrow b to the tower is a part p along the road, 2.2 times a, and a part e at a right angle to the road',
+                'A right triangle with the corners tower, pebble and stone 3. The squares of the sides are 0.8, 3.2 and 4',
+                'The tower and the cat stand on one line that is square to the road, and both have the pebble as their shadow',
+                'Two beams from one corner carry a cloth. A sparrow is above it, a cat sits on the cloth, and the line between them is square to both beams',
+                'The cloth from straight above. The sum of the shadows on the two beams lies farther out than the true nearest place',
+                'Six steps: the condition, on a line, nearest, the matrix P, two beams, the next question']),
+    'vi': dict(
+        stone='cột', road='con đường cũ', tower='tháp', pebble='viên sỏi', nettles='tầm ma', north='bắc', ways=('2,83', '1', '2'),
+        hours=('buổi sáng', 'vuông góc', 'giữa trưa', 'buổi chiều'), a='a = (2; 1)', b='b = (4; 3)', p='p = 2,2 a', e='e vuông góc với đường', cat='mèo', one='hai bên chung một bóng', stop='chỗ dừng',
+        beam1='thanh xà a₁', beam2='thanh xà a₂', cloth='tấm bạt', sparrow='chim sẻ (2; 2; 3)', near='mèo (1; 3; 2)', err='sai số, 1,73', far='2,55', right='đúng: 1a₁ + 2a₂', wrong='quá xa: 2a₁ + 2,5a₂', s1='hình chiếu 2a₁', s2='hình chiếu 2,5a₂', short='0,8', way='4 = 0,8 + 3,2',
+        road_=[('Điều kiện', 'sai số vuông góc với W'), ('Trên đường thẳng', 'một phép chia'), ('Gần nhất', 'nhờ Pythagoras'), ('Ma trận P', 'hai lần như một lần'), ('Hai thanh xà', 'hai phương trình'), ('Câu hỏi tiếp', 'chỉnh thẳng thanh xà?')],
+        titles=['Con đường thẳng có cột 1, 2 và 3, ngọn tháp giữa cánh đồng tầm ma, và ba lối đi từ các cột tới tháp dài 2,83, 1 và 2',
+                'Bóng tháp cắt đường ở cột 3 vào buổi sáng, ở cột 2 giữa trưa và ở cột 1 buổi chiều. Có một lúc nó nằm vuông góc với con đường',
+                'Mũi tên b tới ngọn tháp gồm phần p dọc theo đường, bằng 2,2 lần a, và phần e vuông góc với đường',
+                'Tam giác vuông có ba đỉnh là ngọn tháp, viên sỏi và cột 3. Bình phương các cạnh là 0,8, 3,2 và 4',
+                'Ngọn tháp và con mèo ở trên cùng một đường vuông góc với con đường, và cùng có hình chiếu là viên sỏi',
+                'Hai thanh xà từ một góc đỡ tấm bạt. Chim sẻ ở phía trên, mèo ngồi trên bạt, và đoạn nối chúng vuông góc với cả hai thanh xà',
+                'Tấm bạt nhìn thẳng từ trên xuống. Tổng hai hình chiếu trên hai thanh xà nằm xa hơn chỗ gần nhất thật sự',
+                'Sáu bước: điều kiện, trên đường thẳng, gần nhất, ma trận P, hai thanh xà, câu hỏi tiếp theo']),
+}
 
 
-N = unit((1, -1, 1))
+def field(s, x0, y0, u, t, end=6.9, leaves=((1, 3.3), (1.7, 2.6), (2.4, 3.7), (2.3, 1.9), (3, 3.2), (5.2, 3.6), (5.6, 3.3), (3.4, 2.4), (.5, 1.6), (6.2, 3.8))):
+    """The road from (0, 0), with its stones; gives back the place of a point of the map."""
+    def at(p):
+        return x0 + u * p[0], y0 - u * p[1]
+    s.line(*at((-.4, -.2)), *at((end, end / 2)), ROADS, 16)
+    for p in leaves:
+        x, y = at(p)
+        s.path(f'M{x:.0f} {y:.0f}q-9 -4 -10 -14q9 2 10 14q0 -14 9 -17q1 11 -9 17', fill='#8bb39a', stroke='none', opacity=.75)
+    return at
 
 
-class Cam:
-    """The camera looks along the first beam, a little from above the roof. Up in the picture is up in the world."""
-
-    def __init__(self, x, y, u, lift=32):
-        d = add(mul(cos(radians(lift)), unit(ONE)), mul(sin(radians(lift)), N))
-        up = unit(add((0, 0, 1), mul(-d[2], d)))
-        self.x, self.y, self.u, self.right, self.up = x, y, u, cross(up, d), up
-
-    def at(self, p):
-        return self.x+self.u*dot(p, self.right), self.y-self.u*dot(p, self.up)
-
-    def on(self, a, b, h=0):
-        """The place with a steps along the first beam and b along the second, h above the roof."""
-        return self.at(add(mul(a, ONE), mul(b, TWO), mul(h, N)))
-
-    def seg(self, p, q, c, w=2, extra=''):
-        return line(*self.at(p), *self.at(q), c, w, extra)
-
-    def roof(self, a0, a1, b0, b1, c=ROOF):
-        out = [poly([self.on(*p) for p in ((a0, b0), (a1, b0), (a1, b1), (a0, b1))], c, f'stroke="{INK}" stroke-width="2"')]
-        for k in range(round(2*b0)+1, round(2*b1)):
-            out.append(line(*self.on(a0, k/2), *self.on(a1, k/2), '#b97c5c', 1.2))
-        return out
-
-    def beams(self, a, b):
-        out = [arrow(*self.on(0, 0), *self.on(a, 0), BEAM, 6, 17), arrow(*self.on(0, 0), *self.on(0, b), BEAM, 6, 17)]
-        out += [disc(*self.on(k, 0), 5, PAPER, f'stroke="{INK}" stroke-width="2"') for k in range(1, int(a)+1)]
-        out += [disc(*self.on(0, k), 5, PAPER, f'stroke="{INK}" stroke-width="2"') for k in range(1, int(b)+1)]
-        return [*out, disc(*self.on(0, 0), 7, INK)]
-
-    def corner(self, p, u, v, s=.3):
-        a, b = mul(s, unit(u)), mul(s, unit(v))
-        q = [self.at(add(p, w)) for w in (a, add(a, b), b)]
-        return f'<path d="M{q[0][0]:.1f} {q[0][1]:.1f} L{q[1][0]:.1f} {q[1][1]:.1f} L{q[2][0]:.1f} {q[2][1]:.1f}" fill="none" stroke="{INK}" stroke-width="2.5"/>'
+def stones(s, at, t, which=(1, 2, 3), dx=6, dy=30):
+    for c in which:
+        x, y = at(stone(c))
+        s.rect(x - 7, y - 7, 14, 14, SAND, INK, 1.6, 3)
+        s.text(x + dx, y + dy, f"{t['stone']} {c}", size=15)
 
 
-def clock(x, y, r, hour, minute):
-    m, h = 2*pi*minute/60, 2*pi*(hour+minute/60)/12
-    return ''.join([disc(x, y, r, PAPER, f'stroke="{INK}" stroke-width="3"'), line(x, y, x+.78*r*sin(m), y-.78*r*cos(m), INK, 2.5), line(x, y, x+.5*r*sin(h), y-.5*r*cos(h), INK, 4.5)])
+def tower(s, x, y, k=1.0):
+    """The clock tower with its foot at the place."""
+    s.rect(x - 14 * k, y - 62 * k, 28 * k, 62 * k, '#e6dccb', INK, 1.6)
+    s.poly([(x - 18 * k, y - 62 * k), (x, y - 90 * k), (x + 18 * k, y - 62 * k)], fill=RED, stroke=INK, width=1.6)
+    s.add(f'<circle cx="{x:.1f}" cy="{y - 44 * k:.1f}" r="{9 * k:.1f}" fill="#fff" stroke="{INK}" stroke-width="1.5"/>')
+    s.path(f'M{x:.1f} {y - 44 * k:.1f}v{-6 * k:.1f}M{x:.1f} {y - 44 * k:.1f}h{4 * k:.1f}', stroke=INK, width=1.5)
 
 
-def ladder(x1, y1, x2, y2, w=9, n=7):
-    d = ((x2-x1)**2+(y2-y1)**2)**.5
-    ux, uy = (x2-x1)/d, (y2-y1)/d
-    px, py = -uy*w, ux*w
-    out = [line(x1+s*px, y1+s*py, x2+s*px, y2+s*py, c, t) for c, t in ((INK, 7), (RUNG, 4)) for s in (-1, 1)]
-    for k in range(1, n+1):
-        x, y = x1+(x2-x1)*k/(n+1), y1+(y2-y1)*k/(n+1)
-        out.append(line(x-px, y-py, x+px, y+py, RUNG, 4))
-    return ''.join(out)
+def corner(s, p, q, r, m=13):
+    """The mark of a right angle at p, towards q and r."""
+    a, b = hypot(q[0] - p[0], q[1] - p[1]), hypot(r[0] - p[0], r[1] - p[1])
+    u, v = (m * (q[0] - p[0]) / a, m * (q[1] - p[1]) / a), (m * (r[0] - p[0]) / b, m * (r[1] - p[1]) / b)
+    s.poly([(p[0] + u[0], p[1] + u[1]), (p[0] + u[0] + v[0], p[1] + u[1] + v[1]), (p[0] + v[0], p[1] + v[1])], stroke=INK, width=1.6, closed=False)
 
 
-# ---- 1: the tower, the plank and the ladder that hangs in the air (cut square through the roof, one metre is 72)
-M, EX, EY = 72, 330, 150
-S = 2**.5                                        # the roof goes up by the root of two for each step to the left
-rf = lambda x: EY+3*M-S*(EX-x)                    # three metres below the end of the plank
-b = [rect(0, 0, 760, 470, '#dfeaf0')]
-b += [poly([(200, rf(200)), (470, rf(470)), (470, 470), (60, 470), (60, 330)], '#efe3cf', f'stroke="{INK}" stroke-width="2"')]
-b += [line(200, rf(200), 470, rf(470), INK, 15), line(200, rf(200), 470, rf(470), ROOF, 11)]
-b += [line(200, rf(200)+2, 60, 330, INK, 15), line(200, rf(200)+2, 60, 330, ROOF, 11)]
-b += [line(232, rf(232), 252, rf(252), '#2f2a26', 13)]
-b += [rect(560, -5, 170, 480, STONE, f'stroke="{INK}" stroke-width="2.5"'), rect(552, 44, 96, 122, '#4a4a55', f'stroke="{INK}" stroke-width="2"')]
-b += [person(ROSAMUND, 612, 160, .98, -1, 10), rect(330, 150, 306, 11, WOOD, f'stroke="{INK}" stroke-width="2"')]
-b += [person(WILLIAM, 500, 150, .95, -1, -8), person('oliver', 392, 150, .9, -1, -24), cat(448, 150, .6, INK, -1)]
-b += [line(EX, 154, EX, 166, '#9a8866', 3), ladder(EX, 162, EX, 162+1.8*M, 9, 6)]
-b += [line(EX, 162+1.8*M+6, EX, rf(EX)-12, RED, 3, 'stroke-dasharray="7 6"')]
-b = [f'<g transform="translate(760 0) scale(-1 1)">{"".join(b)}</g>', clock(66, 44, 34, 8, 0), text(760-EX-26, 345, '?', 30, RED)]
-save('1-tower.svg', 760, 470, b, 'A steep roof with a hole near the top, and a tower beside it. A plank comes out of the window of the tower, and a boy and a man with a beard stand on it. A short ladder hangs straight down from the end of the plank and does not reach the roof')
+def nettles(t, num):
+    s = Sheet(700, 400)
+    at = field(s, 60, 360, 88, t)
+    foot = at(TOWER)
+    for c, colour, way, d in ((1, RED, t['ways'][0], (-24, -6)), (2, BLUE, t['ways'][1], (-14, 8)), (3, ORANGE, t['ways'][2], (0, -10))):
+        x, y = at(stone(c))
+        s.line(x, y, *foot, colour, 3, '8 6')
+        s.text((x + foot[0]) / 2 + d[0], (y + foot[1]) / 2 + d[1], way, colour, size=18, bold=True)
+    stones(s, at, t)
+    tower(s, *foot)
+    s.text(foot[0] - 28, foot[1] - 60, t['tower'], at='end', size=16, bold=True)
+    s.text(60, 40, t['nettles'], GREEN, at='start', size=16, bold=True)
+    s.text(*at((.95, .05)), t['road'], '#7a6a4c', size=15)
+    s.add(person('oliver', 590, 392, .95, look=-1))
+    return s
 
-# ---- 2: three places on the roof
-C = Cam(170, 400, 92)
-b = [rect(0, 0, 760, 560, '#dfeaf0'), *C.roof(-.5, 3.1, -.45, 3.35), *C.beams(2.6, 3)]
-for p, c in ((BELOW, RED), (OLIVER, RED)):
-    b += [C.seg(END, p, c, 3.5, 'stroke-dasharray="9 7"'), disc(*C.at(p), 9, c, f'stroke="{INK}" stroke-width="2"')]
-b += [ladder(*C.at(END), *C.at(NEAR), 8, 6), C.corner(NEAR, N, ONE), C.corner(NEAR, N, mul(-1, TWO))]
-b += [disc(*C.at(NEAR), 9, GREEN, f'stroke="{INK}" stroke-width="2"'), disc(*C.at(END), 9, INK)]
-for p, s, dx, dy in ((BELOW, '1', 26, 4), (OLIVER, '2', 4, -18), (NEAR, '3', 6, 34)):
-    b += [text(C.at(p)[0]+dx, C.at(p)[1]+dy, s, 26, INK)]
-save('2-places.svg', 760, 560, b, 'A steep roof with two beams that start at one corner. From a point in the air go two dashed lines to the places 1 and 2, and a short ladder to the place 3. Only the ladder has right angles at its foot')
 
-# ---- 3: the nails lose their shadows
-b = [rect(0, 0, 780, 400, '#f6efdf')]
-for x0, sun in ((90, (.1, -1, .2)), (480, (1, -1, 1))):
-    C = Cam(x0, 300, 62)
-    b += [*C.roof(-.4, 2.6, -.4, 3.2)]
-    s = mul(-1/dot(sun, (1, -1, 1)), sun)                 # one unit of height throws this
-    throw = lambda p, s=s: add(p, mul(dot(p, (1, -1, 1)), s))
-    for i in range(3):
-        for j in range(4):
-            q = add(mul(i+.1, ONE), mul(j-.1, TWO))
-            top = add(q, mul(.36, N))
-            b += [C.seg(q, throw(top), '#4b2f22', 5), C.seg(q, top, '#5b6470', 4), disc(*C.at(top), 3.5, '#5b6470', f'stroke="{INK}"')]
-    root = (3.3, 2, 3)
-    b += [C.seg(throw(END), throw((2.75, 2, 3)), '#4b2f22', 11, 'opacity=".75"'), C.seg(END, root, INK, 11), C.seg(END, root, WOOD, 7)]
-    b += [C.seg(END, throw(END), RED if sun[2] < 1 else GREEN, 3, 'stroke-dasharray="7 6"'), disc(*C.at(throw(END)), 8, RED if sun[2] < 1 else GREEN, f'stroke="{INK}" stroke-width="2"')]
-b += [line(390, 20, 390, 385, INK, 1.5, 'stroke-dasharray="3 6"')]
-b += [clock(44, 48, 28, 8, 0), clock(436, 48, 28, 9, 50)]
-save('3-nails.svg', 780, 400, b, 'The same roof twice. On the left each nail throws a shadow, and the shadow of the end of the plank lies far away. On the right the nails have no shadow, and the shadow of the end of the plank lies at the nearest place')
+def hours(t, num):
+    s = Sheet(700, 420)
+    at = field(s, 60, 360, 88, t, leaves=())
+    foot = at(TOWER)
+    for way, colour in (((2.9, 0), RED), ((.62, -1.24), GREEN), ((0, -1.5), ORANGE), ((-2.7, -2.7), BLUE)):
+        n = hypot(*way)
+        u = (-way[1] / n * .11, way[0] / n * .11)
+        s.poly([at((TOWER[0] + u[0], TOWER[1] + u[1])), at((TOWER[0] + way[0] + u[0], TOWER[1] + way[1] + u[1])),
+                at((TOWER[0] + way[0] - u[0], TOWER[1] + way[1] - u[1])), at((TOWER[0] - u[0], TOWER[1] - u[1]))], fill=colour, opacity=.42)
+    stones(s, at, t, (1,), 34, 22)
+    stones(s, at, t, (2,), -42, 6)
+    stones(s, at, t, (3,), 14, 34)
+    p = at(SHADOW)
+    corner(s, p, at((6, 3)), foot)
+    s.dot(*p, '#fffdf7', 7)
+    s.add(f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="7" fill="#fff" stroke="{INK}" stroke-width="2"/>')
+    tower(s, *foot)
+    m, q, n, a = t['hours']
+    s.text(*at((5.15, 3.2)), m, RED, size=16, bold=True)
+    x, y = at((4.72, 1.62))
+    s.text(x + 4, y + 4, q, GREEN, at='start', size=16, bold=True)
+    x, y = at((4, 1.5))
+    s.text(x - 4, y + 20, n, ORANGE, size=16, bold=True)
+    s.text(*at((2.1, 1.75)), a, BLUE, size=16, bold=True)
+    s.arrow(660, 330, 660, 385, INK, 2)
+    s.text(660, 408, t['north'], size=15)
+    s.text(*at((.95, .05)), t['road'], '#7a6a4c', size=15)
+    return s
 
-# ---- the still picture of the play
-C = Cam(130, 312, 82)
-b = [rect(0, 0, 640, 440, '#dfeaf0'), *C.roof(-.4, 2.7, -.4, 3.2), *C.beams(2.3, 2.8)]
-foot = add(mul(2, ONE), mul(1.5, TWO))
-b += [C.seg(END, foot, RED, 3.5, 'stroke-dasharray="9 7"'), ladder(*C.at(END), *C.at(add(END, mul(1.8, unit(add(foot, mul(-1, END)))))), 8, 6)]
-b += [disc(*C.at(foot), 10, RED, f'stroke="{INK}" stroke-width="2"'), disc(*C.at(END), 9, INK)]
-x, y = C.at(foot)
-b += [arrow(x-16, y-4, x-58, y-22, BLUE, 4, 13), arrow(x-4, y-16, x+18, y-54, BLUE, 4, 13)]
-save('play-still.svg', 640, 440, b, 'A steep roof with two beams. A ladder hangs from a point in the air towards a red place on the roof and is too short. Two blue arrows show that the place can move')
+
+def parts(t, num):
+    s = Sheet(700, 420)
+    at = field(s, 70, 370, 110, t, end=5.4, leaves=())
+    o, foot, p, a = at((0, 0)), at(TOWER), at(SHADOW), at(ROAD)
+    s.arrow(*o, *foot, INK, 2.5)
+    s.arrow(*o, *p, BLUE, 3)
+    s.arrow(*o, *a, '#7a6a4c', 4)
+    s.arrow(*p, *foot, RED, 3)
+    corner(s, p, o, foot)
+    s.dot(*o, INK, 5)
+    s.dot(*foot, INK, 5)
+    s.text(o[0] - 4, o[1] + 26, '0', size=16, bold=True)
+    s.text(foot[0] - 14, foot[1] - 12, t['b'], at='end', size=17, bold=True)
+    s.text(a[0] + 8, a[1] + 30, t['a'], '#7a6a4c', at='start', size=17, bold=True)
+    s.text(p[0] - 20, p[1] + 46, t['p'], BLUE, at='middle', size=17, bold=True)
+    x, y = (p[0] + foot[0]) / 2, (p[1] + foot[1]) / 2
+    s.text(x + 14, y + 2, 'e', RED, at='start', size=19, bold=True)
+    s.text(676, 330, t['e'], RED, at='end', size=16, bold=True)
+    s.add(f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="6" fill="#fff" stroke="{INK}" stroke-width="2"/>')
+    return s
+
+
+def triangle(t, num):
+    s = Sheet(700, 370)
+    at = field(s, -330, 560, 145, t, leaves=(), end=6.9)
+    foot, p, c = at(TOWER), at(SHADOW), at(stone(3))
+    s.poly([foot, p, c], fill=PALE, opacity=.7)
+    s.line(*foot, *p, RED, 3.5)
+    s.line(*p, *c, BLUE, 3.5)
+    s.line(*foot, *c, INK, 3, '8 6')
+    corner(s, p, c, foot, 15)
+    s.text((foot[0] + p[0]) / 2 - 12, (foot[1] + p[1]) / 2 + 12, t['short'], RED, at='end', size=18, bold=True)
+    s.text((p[0] + c[0]) / 2 + 12, (p[1] + c[1]) / 2 + 30, num(3.2, 1), BLUE, at='start', size=18, bold=True)
+    s.text((foot[0] + c[0]) / 2 + 30, foot[1] - 14, t['way'], size=18, bold=True)
+    s.rect(c[0] - 9, c[1] - 9, 18, 18, SAND, INK, 1.8, 3)
+    s.text(c[0] + 22, c[1] + 32, f"{t['stone']} 3", size=16)
+    s.add(f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="8" fill="#fff" stroke="{INK}" stroke-width="2"/>')
+    s.text(p[0] + 4, p[1] + 38, t['pebble'], size=16, bold=True)
+    tower(s, *foot, .9)
+    return s
+
+
+def shadows(t, num):
+    s = Sheet(700, 420)
+    at = field(s, 90, 390, 78, t)
+    p, foot, c = at(SHADOW), at(TOWER), at(CAT)
+    s.line(*p, *c, RED, 2.5, '7 5')
+    corner(s, p, at((6, 3)), foot)
+    tower(s, *foot, .8)
+    s.add(cat(c[0], c[1] + 4, .95, look=1))
+    s.add(f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="8" fill="#fff" stroke="{INK}" stroke-width="2"/>')
+    s.text(foot[0] + 22, foot[1] - 26, t['tower'], at='start', size=16, bold=True)
+    s.text(c[0] - 36, c[1] - 10, t['cat'], at='end', size=16, bold=True)
+    s.text(p[0] + 8, p[1] + 34, t['one'], RED, at='start', size=16, bold=True)
+    s.text(*at((.95, .05)), t['road'], '#7a6a4c', size=15)
+    return s
+
+
+def roof(t, num):
+    s = Sheet(700, 460)
+    right, up = (-.3085, .9512, 0), (-.29103, -.09439, .95205)
+
+    def at(v):
+        return 150 + 128 * sum(a * b for a, b in zip(right, v, strict=True)), 345 - 128 * sum(a * b for a, b in zip(up, v, strict=True))
+    o, one, two, b, p = at((0, 0, 0)), at(mix(1.85, 0)), at(mix(0, 2.25)), at(SPARROW), at(NEAR)
+    s.poly([o, one, at(mix(1.85, 2.25)), two], fill='#f3e3c3', stroke=GREY, width=1.5)
+    for v, end in ((ONE, one), (TWO, two)):
+        s.line(*o, *end, INK, 9)
+        s.line(*o, *end, WOOD, 6)
+        x, y = at(v)
+        s.dot(x, y, '#fff', 4)
+    s.line(*b, *p, RED, 3, '8 6')
+    q1, q2 = at(mix(.86, 2)), at(mix(1, 1.86))
+    corner(s, p, (p[0] + (q2[0] - p[0]) * 9, p[1] + (q2[1] - p[1]) * 9), b, 14)
+    corner(s, p, (p[0] + (q1[0] - p[0]) * 9, p[1] + (q1[1] - p[1]) * 9), b, 14)
+    s.line(b[0] - 40, b[1] - 34, b[0], b[1] + 6, INK, 2)
+    x, y = b
+    s.add(f'<g transform="translate({x:.1f} {y:.1f})"><ellipse rx="13" ry="9" fill="#a9855f" stroke="{INK}" stroke-width="1.500"/><circle cx="11" cy="-8" r="6.500" fill="#a9855f" stroke="{INK}" stroke-width="1.500"/>'
+          f'<path d="M17 -9l7 2l-7 2z" fill="{ORANGE}"/><path d="M-12 -1l-11 -5l3 8z" fill="#7d5f41"/><circle cx="12.500" cy="-9.500" r="1.300" fill="{INK}"/></g>')
+    s.add(cat(p[0] + 4, p[1] + 5, .8, look=-1))
+    s.text(b[0] - 26, b[1] + 26, t['sparrow'], at='end', size=16, bold=True)
+    s.text(p[0] + 6, p[1] + 26, t['near'], at='middle', size=16, bold=True)
+    s.text((b[0] + p[0]) / 2 + 46, (b[1] + p[1]) / 2 - 22, t['err'], RED, at='start', size=16, bold=True)
+    s.text(one[0] - 74, one[1] - 8, t['beam1'], '#7a5a30', at='end', size=16, bold=True)
+    x, y = at(mix(0, 1.3))
+    s.text(x - 18, y - 10, t['beam2'], '#7a5a30', at='end', size=16, bold=True)
+    s.text(*at(mix(1.1, .9)), t['cloth'], '#8a7a5c', size=16)
+    return s
+
+
+def above(t, num):
+    s = Sheet(700, 460)
+
+    def at(x, y):
+        a = x * sqrt(2) + y / sqrt(2)
+        return 90 + 100 * a, 400 - 100 * y * sqrt(1.5)
+    o, p, w = at(0, 0), at(1, 2), at(2, 2.5)
+    s.poly([o, at(2.8, 0), at(2.8, 2.95), at(0, 2.95)], fill='#f7ecd6')
+    s.line(*o, *at(2.8, 0), WOOD, 7)
+    s.line(*o, *at(0, 2.95), WOOD, 7)
+    s.arrow(*o, *at(2, 0), BLUE, 3)
+    s.arrow(*o, *at(0, 2.5), GREEN, 3)
+    s.line(*p, *at(2, 0), GREY, 1.8, '5 5')
+    s.line(*p, *at(0, 2.5), GREY, 1.8, '5 5')
+    corner(s, at(2, 0), o, p)
+    corner(s, at(0, 2.5), o, p)
+    s.line(*at(2, 0), *w, RED, 1.8, '5 5')
+    s.line(*at(0, 2.5), *w, RED, 1.8, '5 5')
+    s.dot(*w, RED, 8)
+    s.dot(*p, INK, 8)
+    s.text(p[0] + 6, p[1] + 30, t['right'], at='start', size=16, bold=True)
+    s.text(w[0] - 4, w[1] - 18, t['wrong'], RED, size=16, bold=True)
+    x, y = at(2, 0)
+    s.text(x, y + 32, t['s1'], BLUE, size=16, bold=True)
+    x, y = at(0, 2.5)
+    s.text(x - 16, y + 4, t['s2'], GREEN, at='end', size=16, bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road_'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((nettles, hours, parts, triangle, shadows, roof, above, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
