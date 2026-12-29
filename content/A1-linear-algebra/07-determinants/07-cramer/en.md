@@ -8,7 +8,7 @@ title: The Secret Method of Mr Cramer
 
 The deed was still there. So was the stone. Between them there were two holes.
 
-*From the corner stone go* ▢ *times along the wall and* ▢ *times along the hedge. There stands the well.*
+*From the corner stone go (hole) times along the wall and (hole) times along the hedge. There stands the well.*
 
 "She has eaten the numbers," said Gwen. She held the paper up to the sky, and one could see two small pieces of Sunday morning through it. "Only the numbers. All the rest is there."
 

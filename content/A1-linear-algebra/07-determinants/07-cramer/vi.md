@@ -8,7 +8,7 @@ title: Phương pháp bí mật của ông Cramer
 
 Tờ giấy vẫn còn đó. Hòn đá cũng còn đó. Giữa hai thứ là hai cái lỗ.
 
-*Từ hòn đá góc, đi* ▢ *lần dọc bức tường và* ▢ *lần dọc hàng rào. Giếng ở đấy.*
+*Từ hòn đá góc, đi (lỗ thủng) lần dọc bức tường và (lỗ thủng) lần dọc hàng rào. Giếng ở đấy.*
 
 "Nó ăn mất mấy con số rồi," cô Gwen nói. Cô giơ tờ giấy lên trời, và qua đó người ta nhìn thấy hai mẩu nhỏ của buổi sáng Chủ nhật. "Đúng mấy con số thôi. Còn lại vẫn nguyên."
 
