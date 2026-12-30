@@ -1,247 +1,184 @@
 ---
 title: The Way Back from the Echo
+form: 2
+quote: "I asked the cave who had called. Somebody, it said, times somebody."
+by: "Gunnakarr, at breakfast"
 ---
 
-::: sofar
-**The story so far.** Seven goats are still in the halls behind the cave, and on Saturday the water comes. Yesterday Alice trusted a map, called at two doors that never open, and lost nearly all of her voice. Then Oliver found out how to colour a map so that one can see which doors open. That is how they came to the hall of 41, where somebody is chewing in the dark. Today is Thursday, day 18. There are four people here who whisper or save their voices, and Alice has one call left.
+In the morning gate 5 of the hall of 41 stood open, the straw behind it was eaten, and nobody had seen anything. "It was one of you," said Gunnakarr. He has forty goats, and each has a bell around her neck with a number from 1 to 40. At night they sometimes ring their number into the hall. The hall squares the number and keeps the remainder modulo $41$, and the gate with this remainder opens. So whoever rang had a number whose square leaves $5$.
+
+It was not the first time. The night before it had been gate 2 of the hall of 23.
+
+Oliver took a notebook, for he had read about detectives. He wanted to ask all the goats, one by one. Alice did not want to ask anybody. A gate has two callers, a number and its mirror image. Can one not work out the two suspects from the echo alone?
+
+![Figure 1. The morning in the hall of 41. Gate 5 is open, and the goats have numbers on their bells.](figs/01-en.svg)
+
+::: {.verse}
+**The Hearing**
+
+| "It wasn't me," said number one,
+| "I opened one, and I was done."
+| "It wasn't me," said number two,
+| "My gate was four, the whole night through."
+|
+| "Not I," said three, "I rang for nine."
+| Said four, "Sixteen, that gate was mine."
+| Thirteen said nothing. She chewed hay
+| And looked, politely, the other way.
 :::
 
-"I've got a machine," whispered Oliver at breakfast.
+## The easy half of the halls
 
-He had not slept much. He had put his blanket over his head and the lantern under it, and now he had a black nose and a sheet of paper.
+Start with the older case, the hall of 23 and the echo $2$. We know from the test of the second tale that a gate $a$ opens if half of the round brings it to $1$. Here half of the round is $11$ steps, so $2^{11}\equiv1\pmod{23}$. Now multiply both sides by $2$:
 
-"A test only says *that* there's a call. It doesn't say which one. But look. If the gate opens, half a round brings you home. One more beat, and you're standing on the number of the gate itself. That's what we want! We only want it as a square. So I stop when I'm *half* as far." He drew a line on the crust of his bread. "In the hall of 23 half a round is eleven. One more is twelve, and half of that is six. Gate 2, six beats: sixty-four. That's eighteen, and eighteen is five from the other side."
+$$2^{12}\equiv2\pmod{23}.$$
 
-"Five was what I called," whispered Alice.
+And $12$ is an even number. So $2^{12}$ is the square of $2^6$, and this $2^6$ is a caller. It is $64=2\cdot23+18$. The caller was $18$, or its mirror image $5$. Check it: $18^2=324=14\cdot23+2$. Both goats said that they had been asleep.
 
-"And in the 31 it's eight beats. Two hundred and fifty-six. That leaves eight."
+![Figure 2. Twelve factors 2 in the hall of 23. Eleven of them make 1, so all twelve make 2. Two equal halves make a square.](figs/02-en.svg)
 
-She had called eight too. She looked at him with respect, and he turned red under the black.
+This is the whole trick. An open gate has the number $a$, and $a$ is $a\cdot1$. In the hall this $1$ is a power of $a$, and with it the number of factors becomes even. It works in the hall $p$ if one more than half of the round, $\frac{p-1}{2}+1=\frac{p+1}{2}$, can be cut in two. These are the halls that leave $3$ by $4$, and there the caller is $a^{(p+1)/4}$.
 
-They stood before gate 5 in the hall of 41. Behind it something was chewing, slowly and with pleasure. Oliver licked his pencil. "Half a round is twenty. One more is twenty-one. Half of that is..."
+The trick does not notice if the gate is shut. Take $5$ in the hall of 23. The power $5^6$ is $8$, and $8^2=64$ leaves $18$, which is $-5$ and not $5$. So always square the answer and look.
 
-He stopped.
+## A try that is wrong by nine
 
-"Ten and a half," whispered Alice.
+Now the hall of 41 and the echo $5$. Half of the round is $20$, and one more is $21$. This cannot be cut in two. Oliver put the pencil down, but perhaps a shorter piece of the round will do. Halve the $40$ steps of the whole round as often as it goes: $40$, $20$, $10$, $5$. We stop at $5$, because $5$ is odd. And one more than an odd number is even, so six factors can be cut into two equal halves. Let us act as if $5^5$ were $1$, and take $x=5^3$. Then
 
-"You can't multiply half a time," said Oliver, and he looked as if somebody had taken a wheel off his machine.
+$$x^2=5^6=5\cdot5^5.$$
 
-## A goat who can count
+If $5^5$ were $1$, then $x^2$ would be $5$, and $x$ would be a caller. But $5^5=3125=76\cdot41+9$ leaves $9$. So this is what we have:
 
-Alice had already taken out her own pencil. *Look first.* Five more than some forty-ones: forty-six, eighty-seven, a hundred and twenty-eight, a hundred and sixty-nine. She put a ring around the last one. Thirteen times thirteen. That had taken her less time than Oliver's bread.
+$$x=5^3=125\equiv2,\qquad x^2=4\equiv5\cdot9\pmod{41}.$$
 
-She took a breath for the only call she had. Then she felt a hand on her arm. Gunnakarr had put a finger on his lips, and it was the first time that they saw him smile.
+We wanted $x^2\equiv5$ and got $5\cdot9$. Oliver wanted to rub it out. But a wrong try is worth keeping if one knows by how much it is wrong. This one is wrong by the factor $9$, and the $9$ is the power $5^5$ that we took for $1$. We call it the **error factor**. If we find a number $u$ with $9\cdot u^2\equiv1$, then $x\cdot u$ is a caller, because its square is $5\cdot9\cdot u^2\equiv5$.
 
-Behind the gate the chewing stopped. Somebody cleared an old throat. And then somebody bleated, without any hurry, like a person going downstairs, and the children counted along with their fingers.
+| Try | Its square | Error factor |
+|---|---|---|
+| 2 | 4 | 9 |
+| 2 · u | 4 · u · u | 9 · u · u, and this should be 1 |
 
-At thirteen the gate opened.
+Have we only changed one riddle for another? No, for $9$ is not any number. Square it: $81\equiv-1$. Square again: $1$. It is back at $1$ after a few squarings, because $9^4=5^{20}\equiv1$. Numbers that do this are rare. After three squarings a number has become its eighth power, and an equation of degree $8$ has at most $8$ solutions modulo a prime. So in this hall there are at most eight numbers whose eighth power is $1$, and $9$ is one of them.
 
-A goat came out with a grey beard down to her knees. She looked at the five of them, and she did not think much of what she saw. "Every evening," whispered Gunnakarr. "Thirteen times, for fifteen years. I always thought she was counting *us*."
+## The gate that never opens helps
 
-"She could have come home at any time?" asked Oliver.
+To see these numbers in order, we need a gate that is shut. Gate 3 is shut in the hall of 41. Raise $3$ to the same power as before, $3^5=243\equiv38$, and let $38$ walk:
 
-"Goats can always come home," whispered Gunnakarr. "They only don't mention it."
+| Step | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| Power of 38 | 1 | 38 | 9 | 14 | 40 | 3 | 32 | 27 | 1 |
 
-The oldest goat walked across the hall to gate 2. She sat down like a dog and bleated seventeen times. When this one opened too, she looked back over her shoulder, and it was clear whom she thought slow.
+After $8$ steps it is back at $1$. It is not back earlier, and the reason is that gate 3 is shut. Halfway, after $4$ steps, stands $38^4=3^{20}$, and this is $-1$, because the test gives $-1$ for a shut gate. Suppose that the walk were back at $1$ after fewer than $8$ steps. Then it would go in equal small rounds, and $8$ steps would be a whole number of them. A small round would have $1$, $2$ or $4$ steps, and in each case the walk would stand at $1$ after $4$ steps. But it stands at $-1$ there.
 
-![Figure 1. The oldest goat comes out of gate 5. She has opened it herself.](figs/1-oldest.svg)
+So the walk makes a dial with exactly eight different places. At most eight numbers have the eighth power $1$, and here are eight of them. There are no others, and so the error factor must be on the dial. There it is, on place $2$.
 
-They followed her through a passage with old hay in it. Then the professor lifted the lantern, and its light went along gates and gates, and gave up before they did. On the arch stood 281. This hall was not on any map.
+![Figure 3. The dial of eight. The error factor 9 stands at place 2. It needs 6 more steps to come to 1, and the caller gets half of them.](figs/03-en.svg)
 
-The goat stopped at gate 5 of this hall too. There were fresh tracks up to the sill, five lines of them. She did not sit down. She looked at the gate, then at Gunnakarr and then at Alice, and she waited.
+From place $2$ to the end there are $6$ steps. Let the try go half of them, $3$ steps. That means: multiply it by $38^3\equiv14$. Then its square goes $6$ steps, and the error factor comes to $1$. The new try is a caller:
 
-"The five little ones went in there," whispered Gunnakarr. "She never goes above thirty."
+$$2\cdot14=28,\qquad28^2=784=19\cdot41+5.$$
 
-## The list and the wrong call
+The two suspects are $28$ and $41-28=13$. Goat 28 had slept in the village that night. Goat 13, the oldest of all, had a piece of straw in her beard.
 
-"It's your list again," whispered Oliver. "Five more than some two hundred and eighty-ones, until there's a square."
+What would we have done if the error factor stood on an odd place? Nothing could be cut in half then. But this cannot happen. At place $k$ stands $38^k$, and its fourth power is $(38^4)^k=(-1)^k$. For the error factor the fourth power is $5^{20}\equiv1$, because gate 5 is open. So $k$ is even. The open gate gives the even place, and the shut gate gives the dial.
 
-"How far?"
+With an open gate the dial is too small. The test gives $1$ for an open gate, and so its walk is back at $1$ after $4$ steps at the latest. Gate 2 is open here, and $2^5=32$ walks $32$, $40$, $9$, $1$. On this dial $9$ stands at place $3$. One step is missing, and one step cannot be cut in half.
 
-He worked it out. The calls go up to half, to 140, and after that they begin to be mirrors. That is nearly twenty thousand. "Up to seventy lines," he said. "And each time I've got to look if it's a square. It'll be fine. I can add." He sat down with his back against gate 7, wrote 286, and pushed out his tongue.
+![Figure 4. The walk of 32 has only four places. The error factor stands at place 3, and the one missing step has no half.](figs/04-en.svg)
 
-Alice did not want to wait for seventy lines. She turned back a page, to the hall of 41. *There* she knew the answer. If you know where you have to come out, you can try a way without fear.
+## When the dial is too large to look at
 
-"Half a round and one beat," she wrote. "Twenty-one. It can't be halved. So it isn't the 5. It's the round." The trouble was the forty. It can be halved too often. Forty is eight times five. She left out the eight, just to see what would happen. Five and one more is six, and half of that is three. Three beats with the 5 are a hundred and twenty-five, and that leaves 2.
+Eight places can be written down. But if $p-1$ can be halved a hundred times, the dial has more places than there are grains of sand on a beach. Then one does not search for the place. One repairs the try in rounds, and each round brings the error factor nearer to $1$.
 
-"I'd call *two*," she whispered. "And what would answer?"
+Count how many squarings bring the error factor to $1$. For $9$ it is two: first $-1$, then $1$. The last number before the $1$ is always $-1$, because gate 1 has only the callers $1$ and $-1$.
 
-Two times two is four. It should have been five.
+Now we look for a helper on the walk of the shut gate. We want a number $b$ whose square $b^2$ also needs exactly two squarings. The number $38$ needs three, for it goes to $9$, to $-1$ and to $1$. So we take $b=38$, and $b^2\equiv9$ needs two. The new try is $x\cdot b$. Its square is $x^2\cdot b^2$, and so the new error factor is the old one times $b^2$.
 
-"Wrong," said Alice. She was about to cross it out.
+Why is the new error factor better? Square it once. The old error factor goes to $-1$, and $b^2$ goes to $-1$ as well. The product goes to $(-1)\cdot(-1)=1$. So the new error factor needs one squaring at most, and the old one needed two. Then we do the same again, with a new $b$. Now $b^2$ must need one squaring, so $b$ must need two, and $38^2\equiv9$ is such a number. We stop when the error factor is $1$.
 
-"By how much?" asked the professor. He was combing burrs out of the oldest goat, and he did not look up. "I once missed a town by a day. I was very cross. Then I noticed that I now knew where I was."
+| Round | Take $b$ | Try $x$ | Error factor | Squarings to 1 |
+|---|---|---|---|---|
+| start | | 2 | 9 | 2 |
+| 1 | 38, and b · b ≡ 9 | 2 · 38 ≡ 35 | 9 · 9 ≡ 40 | 1 |
+| 2 | 9, and b · b ≡ 40 | 35 · 9 ≡ 28 | 40 · 40 ≡ 1 | 0 |
 
-She put her pencil down again. By how much? On a dial you do not ask that with minus, if everything else is done with times. Five times *what* is four? She tried it out. Five times nine is forty-five, and that is four. "I'm wrong by a nine," she whispered.
+![Figure 5. The two rounds. Each one multiplies the try by b and the error factor by b · b. It takes at least one squaring away from the error, and at 0 the caller is found.](figs/05-en.svg)
 
-She did what one does here with every number, and let the nine walk. Nine, and then eighty-one, which is forty. Next door! Then the next two beats bring it home. It did not roam through the whole hall. It had only four chairs, and it ran in a circle on them like a dog on a short rope.
+This is the **Tonelli-Shanks algorithm**. If $p-1$ can be halved $s$ times, then $s-1$ rounds are enough. The error factor is $a^q$, and $q$ is the odd part of $p-1$. After $s-1$ squarings it has become $a$ to half of the round, and for an open gate this is $1$. So it needs at most $s-1$ squarings at the start, and each round saves at least one. In the hall of 41, $s$ is $3$, and there were two rounds. For a prime with hundreds of digits a computer needs a moment.
 
-"My mistake is quite *small*," said Alice.
+## A little luck
 
-## What a shut gate is good for
+One thing is still missing. Who tells us a shut gate? By the last tale, gate 2 is shut if $p$ leaves $3$ or $5$ by $8$. But $41$ leaves $1$, and gate 2 is open.
 
-If one could turn the nine back to one, the call would be right. She needed a circle on which the nine sat, and on that circle she needed to go step by step.
+Oliver closed his eyes and pointed at a gate. He meant it as a joke, but this is the method. Half of all gates are shut, and the test of the second tale says in a moment which kind it is. On average one needs two tries. It is like a coin: a hundred throws show heads about fifty times, and that is one time in two throws. To miss twenty times in a row happens about once in a million.
 
-"I need somebody who walks slowly," she whispered. "Somebody who comes home as late as possible, and not at half time."
+![Figure 6. The forty gates of the hall of 41. Half of them are shut, so a finger on any place finds a shut gate every second time on average.](figs/06-en.svg)
 
-"At half time those are home who have a gate that opens," said Oliver without looking up. He was on line nineteen. "The others are next door then."
+It is a strange place for luck. The question has nothing to do with chance, and the answer at the end is certain, for one can square it. As of December 2026, no proof is known for a method that needs no luck and is fast for every gate in every hall. Mathematicians expect that such a method exists: the first shut gate seems never to be far away. How far is a question for the last tale of this chapter.
 
-Alice stared at him. Then she looked along the wall of numbers in her notebook. For three days they had walked past all the gates that never open as if they were painted on. Gate 3 in the hall of 41 was one of them.
+## The road so far
 
-She took the 3, five beats at a time. Five threes are two hundred and forty-three, and that is 38. And now with 38 she went on: 1, 38, 9, 14, 40, 3, 32, 27. Then it was home again. There were eight places, neither more nor less, with next door exactly opposite to home. She drew it as a small dial.
+![Figure 7. The steps of the tale.](figs/07-en.svg)
 
-![Figure 2. The small dial in the hall of 41. Gate 3, which never opens, has made its eight places. The mistake 9 sits on place 2.](figs/2-small-dial.svg)
+::: {.verse}
+**Keep the Wrong Try**
 
-"There's the nine!" It sat on place two. "Six more steps, and it's home."
-
-"Then call the two times those six steps," whispered Oliver.
-
-"No. Wait." She had her pencil between her teeth. "What I do to the *call*, that happens to the square twice. It's called with itself, after all. If I give the call six steps, the echo gets twelve."
-
-Before you read on, finish it for her. The echo has to go on by six steps. How many steps does the call get? Which number stands there on the small dial, and what do you get if you multiply it by the 2?
-
-"Three!" whispered Alice. "Three steps, that's the 14. Two times fourteen is twenty-eight." She looked at the number, and for a moment she was afraid. It was not a thirteen.
-
-"Forty-one less twenty-eight," said Oliver.
-
-It was thirteen. The oldest goat stopped chewing and looked at Alice for the first time as if she were somebody.
-
-![Figure 3. The way back. The echo is wrong by two places of the small dial. The call gets three steps, so the echo gets six, and it is home.](figs/3-way-back.svg)
-
-"And if the nine had been on place *three*?" asked Oliver. "You can't take half of five steps."
-
-"Then the gate would never open," whispered Alice. "Anybody who can be called stands on an even place. Three itself stands on five, look." She drew two lines under it. "A gate that never opens is good for something after all. It holds the ruler."
-
-## Seventy lines
-
-Now came the large hall. Two hundred and eighty is eight times thirty-five. Again there is an eight! Thirty-five and one more is thirty-six, so she needs eighteen beats with the 5. She doubled and doubled, the way one does it since the spring, two beats, four, eight, sixteen, and then two more. It came out at 277.
-
-"That's *four back*," she whispered. "And four back times four back is sixteen. Five times what is sixteen?" It took her a while. The mistake was 228.
-
-Gate 2 was no good as a helper. That hall leaves one when you throw away eights, so it opens. She let the 3 walk half of the round, and it was next door. Then she went with the 3, thirty-five beats at a time, and the small dial had eight places again: 1, 60, 228, 192, 280, 221, 53, 89.
-
-"Place two," she said. "It's on place *two* again!"
-
-So there were three steps for the call, and that was the 192. Four times it is 768, back from three rounds of 281, and that leaves
-
-*75*.
-
-She did not call it. She looked at the 43 on the map, with the small grey sentence beside it, and then she took a clean page. Seventy-five times seventy-five: five thousand six hundred and twenty-five. Twenty rounds of 281 are five thousand six hundred and twenty. Five were left.
-
-"Oliver," she whispered. "What's on your line twenty?"
-
-"No square," said Oliver. He was at line forty-four, and his neck hurt. He ran his finger up. "Five thousand five hundred and sixty-two." He ran it higher. Then he was silent. On line twelve he had added 218 instead of 281, because it was dark and he was tired. After that he had written thirty-two lines, very neatly, and each of them was wrong.
-
-"One can't see it in a list," he said at last. "It looks just like a good one."
-
-"In mine you couldn't see it either," said Alice. "But I could *ask* at the end."
-
-She stood in front of gate 5. She held her breath, and then she used what she had saved. "*Seventy-five!*"
-
-It was not a beautiful call. It had a crack in the middle. But the cave does not listen to beauty, and the gate swung open as easily as if it had only been waiting for somebody to say so.
-
-![Figure 4. The hall of 281. Alice uses her last call, and Oliver has found the bad line in his list.](figs/4-list.svg)
-
-::: {.play #way-back}
-![](figs/play-still.svg)
-
-**The way back.** You stand in the hall of 41. Choose a gate that opens. The first call is wrong, and its mistake sits somewhere on the small dial. Give the call some steps, and watch how the mistake moves twice as far. When it is home on 1, the call is right. On paper, take gate 2. The first call is 8, and the mistake is 32. It sits on place six.
+| A try that is wrong is a try you should keep,
+| It's out by a factor of nine.
+| A gate that stays shut, where a goat cannot sleep,
+| Will help you to put it in line.
+|
+| The shut gate's own dial has the nine at place two,
+| And six more will bring it to one.
+| The caller goes three, which is half, and you're through:
+| Now square it, and look: it is done.
+|
+| And if the great dial's too large to be seen,
+| Take some of the trouble away,
+| And some of the rest, till the factor is clean.
+| (Thirteen has confessed, by the way.)
 :::
+
+Gunnakarr gave goat 13 a longer rope and a smaller bell. Then he remembered the hall of 77, higher up, where on some mornings four different goats blame each other for one and the same gate. Four? The size of that hall is $7\cdot11$.
 
 ## The mathematical secret
 
-You look for $x$ with $x^2\equiv a\pmod p$, where $p$ is an odd prime and $a$ a quadratic residue.
+> **Easy primes.** Let $p\equiv3\pmod4$ be a prime and $a$ a quadratic residue modulo $p$. Then $x=a^{(p+1)/4}$ solves $x^2\equiv a\pmod p$.
+>
+> **Tonelli-Shanks.** Let $p$ be an odd prime, $p-1=2^sq$ with $q$ odd, and let $a$ be a quadratic residue. Put $x=a^{(q+1)/2}$ and $t=a^q$. Then $x^2\equiv a\,t$. Let $z$ be a quadratic nonresidue and $c=z^q$. The powers of $c$ are $2^s$ different numbers, and $t$ is an even power of $c$. If $t\equiv c^{2k}$, then $x\cdot c^{-k}$ is a root of $a$.
+>
+> **Rounds.** One finds the correction in at most $s-1$ rounds. Each round lowers the number of squarings that bring $t$ to $1$.
+>
+> **The nonresidue.** Half of the numbers $1,\dots,p-1$ are nonresidues, so a number chosen by chance is one in two tries on average.
 
-**The short cut.** If $p\equiv 3\pmod 4$, then $x=a^{(p+1)/4}$ is a root. By Euler's criterion
+Here $c^{-k}$ means: divide by $c^k$ modulo $p$. On the dial it is a walk of $k$ steps backwards. For $41$ we have $s=3$, $q=5$, $c=38$ and $t=9=c^2$, and one step back from the start is place $7$. There stands $27$, and $2\cdot27\equiv13$ is the other suspect.
 
-$$x^2=a^{\frac{p+1}{2}}=a\cdot a^{\frac{p-1}{2}}\equiv a.$$
+## Alice's notebook
 
-If $p\equiv 1\pmod 4$, then $\frac{p+1}{4}$ is not an integer, and you need the way back.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| One more than half | Twelve factors in two bundles of six | To find the root at once if $p$ leaves 3 by 4 |
+| Error factor | A try that is wrong by 9 | To keep a wrong try and repair it |
+| The dial of a shut gate | Eight places, and 9 on an even one | To halve the way that is missing |
+| Rounds | One squaring less each time | To repair without looking at a large dial |
+| Luck | A finger on a gate, eyes closed | To find a nonresidue fast |
 
-**The way back.** Write $p-1=2^s q$ with $q$ odd. The first call is $x=a^{(q+1)/2}$, and its mistake is $t=a^q$, because
+## Think about it
 
-$$x^2=a^{q+1}=a\cdot t.$$
+1. Gate 2 is open in the hall of 31. Who are its two callers?
+2. In the hall of 13 the echo is $3$. The odd part of $12$ is $3$, so the try is $3^2$. What is the error factor?
+3. In the hall of 13 the echo is $10$, and the try is $10^2\equiv9$. The error factor is $10^3\equiv12$. Gate 2 is shut, and $2^3=8$ walks $8$, $12$, $5$, $1$. Repair the try.
 
-Take a quadratic nonresidue $z$ and $c=z^q$. The order of $c$ is exactly $2^s$, since $c^{2^{s-1}}=z^{(p-1)/2}\equiv-1$. The powers of $c$ are the small dial. The mistake $t$ is on it, because $t^{2^s}\equiv 1$, and by the theorem on the cyclic group of units there are no other solutions of this equation than the $2^s$ powers of $c$. So $t\equiv c^k$. Here $k$ is even, because $t^{2^{s-1}}=a^{(p-1)/2}\equiv 1$. If you multiply $x$ by $c^{(2^s-k)/2}$, then $x^2$ is multiplied by $c^{2^s-k}$, and the mistake becomes 1.
-
-| | $p=41$, $a=5$ | $p=281$, $a=5$ |
-| --- | --- | --- |
-| $p-1=2^s q$ | $8\cdot 5$ | $8\cdot 35$ |
-| First call $x$ | $5^3\equiv 2$ | $5^{18}\equiv 277$ |
-| Mistake $t$ | 9 | 228 |
-| Place $k$ | 2 | 2 |
-| Factor $c^3$ | 14 | 192 |
-| Root | 28 | 75 |
-
-**If the small dial is large.** With $s=3$ you can write down all eight places. With $s=50$ you cannot. The **Tonelli-Shanks algorithm** does not need the list. It finds out how often $t$ must be squared until it is 1, chooses a suitable power of $c$ and in this way halves the order of the mistake, or does better, in each round. After at most $s-1$ rounds it is done.
-
-**And the helper?** Every second number is a nonresidue, so you soon find one if you guess and test. But nobody has a generally accepted proof for a quick method without guessing that works for each prime.
-
-## Try it at home: back on a clock
-
-You need a clock with hands and somebody to play with. Turn the clock to any even hour, for instance to 8. The other person may turn the hand only by saying a number, and each number counts twice. Which number brings it to 12? It is 2, because two times two are the four hours that are missing. But 8 works too: twice eight is sixteen, once around and four. These are the two calls that are mirrors of each other. Now begin at 7, and see why nobody can do it.
-
-## Puzzles
-
-1. In the hall of 23 gate 3 opens. Find a call with Oliver's machine.
-2. In the hall of 41 find a call for gate 2 with the small dial. The first call is $2^3=8$.
-3. Somebody builds the small dial with the 5 instead of the 3, thus with a gate that opens. What goes wrong?
-
-::: answers
-**1.** Six beats with the 3: 729, and that leaves 16. Indeed 16 times 16 is 256, that is eleven times 23 and 3 more. From the other side it is 7. **2.** 8 times 8 is 64, and 2 times 32 is 64 too. So the mistake is 32, on place six. Two steps are missing for the echo, that is one step for the call: 8 times 38 is 304, and that leaves 17. It is what the oldest goat bleated at gate 2. **3.** Five beats with the 5 are 9, and then it goes 1, 9, 40, 32, and is home after four. This dial has only four places. The 9 sits on place one there, and one cannot take half of three steps.
+::: {.answers}
+**Answers.** 1. $31$ leaves $3$ by $4$, so take $2^{32/4}=2^8=256\equiv8$. And $8^2=64=2\cdot31+2$. The callers are $8$ and $23$. 2. $3^3=27\equiv1$. The try is right at once: $9^2=81=6\cdot13+3$. 3. The error factor $12$ is at place $2$ of a dial with $4$ places. It needs $2$ more steps, so the caller gets one: $9\cdot8=72\equiv7$. And $7^2=49=3\cdot13+10$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-In the hall of 41 a list is quicker than a small dial, as Alice saw. In the hall of 281 the two are about equal, if you can add. The way back begins to shine when the prime has a hundred digits. Then the list is longer than the world is old, and the way back takes a computer less time than you need to blink. And goats do not count. We asked one.
+**An old procedure and a new one.** The method of this tale has two names. Alberto Tonelli had found the procedure first, and Daniel Shanks, who lived from 1917 to 1996, changed it so that the error factor is carried along and repaired. Ezra Brown tells this in an article with a title made of numbers. He calls the thing that we call error factor a "fudge factor", a word for a number that one puts in to make a sum come out right. He also tells that by Shanks's count the first try is already right for two thirds of the cases.
 
-## On the landing
+*Source: Ezra Brown, "Square Roots from 1; 24, 51, 10 to Dan Shanks", College Mathematics Journal 30, 1999.*
 
-There was nobody behind the gate, but there were droppings, and they were warm. A passage went down. From far below came five voices, all together and all afraid.
+**A root in a signature.** Many computers sign messages with a method called Ed25519. To save space, only one coordinate of a point is sent, with one bit more, and the receiver has to find the other one. This is a square root modulo a prime that leaves $5$ by $8$. The rule from 2017 says: work out one power as a first try. If its square is right, take it. If its square is wrong by the factor $-1$, multiply by $2^{(p-1)/4}$. Otherwise there is no root, and the message is refused. The third case is a shut gate.
 
-"They always do it like that when they're frightened," whispered Gunnakarr. "Each of them as often as the others."
-
-Oliver divided seventy-five by five. "Fifteen times each," he said. "They *bleated* themselves in there."
-
-It was evening, and nobody had a voice for another gate. The oldest goat lay down across the open sill, so that it could not fall shut, and closed her eyes. She was better than a wedge. Through the rock came the third bell and the sixth. Alice wrote them down. Then she wrote *6* under it, for the goats, and showed it to Gunnakarr, and he nodded.
-
-Oliver was still holding his list. He did not tear it up. He turned it over and wrote on the back, in his best letters: *Ask at the end.*
-
-::: verse
-| Your call was not right? Do not cross it out yet.
-| But ask it how far from the mark it was set.
-| Then give to the call only half of the way,
-| for all that you call, it is twice that they say.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · A square root under the key**
-
-When a computer checks a certain kind of digital signature, called Ed25519, it first has to find a point on a curve. To save space only one of the two coordinates is sent, and one additional bit. The other one has to be computed, and for this one needs a square root modulo a prime with 77 digits. The rule book says how. Take a certain power as the first try and square it. If it is right, you are done. If it is wrong by a minus sign, multiply it by a fixed helper number. If neither is true, there is no root, and the signature is refused.
-
-*Source: S. Josefsson and I. Liusvaara, RFC 8032, "Edwards-Curve Digital Signature Algorithm (EdDSA)", section 5.1.3, 2017.*
-:::
-
-::: card
-**Who was it? · The master of the repaired mistake**
-
-Daniel Shanks (1917 to 1996) presented five algorithms of number theory at a conference in Winnipeg in 1972. One of them finds square roots modulo a prime. Ezra Brown calls it one of his cleverest pieces of work, and says that it is a modification of an old procedure by A. Tonelli. When Brown explains it, he has a homely name for the number that says how wrong the first try still is. He calls it the "fudge factor", and in each round it is updated.
-
-*Source: Ezra Brown, "Square Roots from 1; 24, 51, 10 to Dan Shanks", The College Mathematics Journal, 1999.*
-:::
-
-::: links
-**Next tale:** 3.5, *A Cave Made of Caves*, where a gate opens for a number that Alice has not called.
-
-**Look back:** T1 2.1, where every number on a dial had to come home, and somebody wanted to know when.
-
-**A postcard from the station S18** (Exponentials and Logarithms): *"Dear Alice, whoever doubles here goes up by one step. That is why our baker can multiply with a ladder. Bring your small dial, we'll put it in the window. Edmund & Sons, Bread Room Branch."*
-
-**A postcard from the station T4** (Elliptic Curves): *"Dear Oliver, here half of the coordinates are missing on each delivery, and we have to work them out from the other half. Your way back hangs above the counter. Edmund & Sons, Curve Branch."*
-
-**In the Math3 Handbook:** T1, section 3.4, `prop:qres-root-3-mod-4`, `alg:qres-sqrt`, `thm:qres-tonelli-shanks` and the example `ex:qres-tonelli-41`.
-:::
+*Source: Simon Josefsson and Ilari Liusvaara, "Edwards-Curve Digital Signature Algorithm (EdDSA)", RFC 8032, 2017.*

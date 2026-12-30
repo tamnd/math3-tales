@@ -1,58 +1,43 @@
-"""Every number of N1 2.4 that a reader can check. Two boats swing round 8 and 14, and a rope hangs between them."""
+"""The numbers of tale 2.4. Places are in metres along the quay, the evenings are counted from the day of the rope."""
 from fractions import Fraction as F
 
 
 def mail(n):
-    """The mail boat goes to 8."""
-    return 8 + F(4, n) * (-1) ** n
+    return 14 + F(2, n)
 
 
-def barge(n):
-    """The barge goes to 14, and she swings the other way."""
-    return 14 - F(6, n) * (-1) ** n
+def second(n):
+    return 26 - F(3, n)
 
 
-def gap(n):
-    return barge(n) - mail(n)
+def rope(n):
+    return second(n) - mail(n)
 
 
-assert [round(float(mail(n)), 2) for n in range(1, 7)] == [4, 10, 6.67, 9, 7.2, 8.67]
-assert [round(float(barge(n)), 2) for n in range(1, 7)] == [20, 11, 16, 12.5, 15.2, 13]
-assert [round(float(gap(n)), 2) for n in range(1, 7)] == [16, 1, 9.33, 3.5, 8, 4.33]
-assert all(gap(n) == 6 - F(10, n) * (-1) ** n for n in range(1, 400))
+WIDE, LONG = 2, F(3, 2)  # the tarpaulin in the end
+WIDE_N, LONG_N = F(23, 10), F(17, 10)  # and today
+SOUP = 12
 
 
-def first(row, place, near, last=20000):
-    """The first index from which on the row is nearer than that (the errors of all rows here shrink)."""
-    return next(n for n in range(1, last) if abs(row(n) - place) < near)
+def ratio(n):
+    return F(3 * n * n + n, n * n + 5)
 
 
-assert first(mail, 8, F(1, 2)) == 9 and first(barge, 14, F(1, 2)) == 13 and first(gap, 6, 1) == 11      # one metre for the rope
-assert first(mail, 8, F(1, 4)) == 17 and first(barge, 14, F(1, 4)) == 25                                 # half a metre
-seed = F(1, 1024)
-assert first(mail, 8, seed / 2) == 8193 and first(barge, 14, seed / 2) == 12289
-assert F(4, 11) < F(4, 10) and F(6, 11) < F(6, 10) and first(mail, 8, F(4, 10)) == first(barge, 14, F(6, 10)) == 11   # the best share in the play
-assert 4000 / 10 == 400 and 21 + 20 == 41
-
-assert round(float(gap(33)), 1) == 6.3                                       # the tarpaulin at rope 33
-assert round(6.3 * 4.2, 2) == 26.46 and round(26.46 - 6 * 4, 2) == 2.46 and round(.3 * .2, 2) == .06
-assert round(6.3 * .2, 2) == 1.26 and round(4 * .3, 2) == 1.2 and round(1.26 + 1.2, 2) == 2.46
-for a, b, p, q in ((2.3, 1.7, 2, 1.5), (6.3, 4.2, 6, 4)):
-    assert abs((a * b - p * q) - (a * (b - q) + q * (a - p))) < 1e-12
-
-swing = [(8 - 2 * (-1) ** (n + 1), 14 - 2 * (-1) ** (n + 1)) for n in range(1, 9)]   # the furrows that swing together
-assert swing[:4] == [(6, 12), (10, 16), (6, 12), (10, 16)] and all(q - p == 6 for p, q in swing)
-
-
-def left(n):
-    return 5 + F(3, n)
-
-
-def right(n):
-    return 9 - F(2, n)
-
-
-assert first(left, 5, F(1, 20)) == 61 and first(right, 9, F(1, 20)) == 41 and first(lambda n: right(n) - left(n), 4, F(1, 10)) == 51
-quot = [F(2 * n * n + n, n * n + 3) for n in (10, 100, 1000)]                # puzzle 2
-assert round(float(quot[0]), 3) == 2.039 and round(float(quot[1]), 4) == 2.0094 and round(float(quot[2]), 5) == 2.00099
-assert all(F(2 * n * n + n, n * n + 3) == (2 + F(1, n)) / (1 + F(3, n * n)) for n in range(1, 50))
+if __name__ == '__main__':
+    assert [rope(n) for n in (1, 2, 5, 10, 100)] == [7, F(19, 2), 11, F(23, 2), F(1195, 100)]
+    assert [mail(n) for n in (1, 2, 5, 10, 100)] == [16, 15, F(144, 10), F(142, 10), F(1402, 100)]
+    assert [second(n) for n in (1, 2, 5, 10, 100)] == [23, F(245, 10), F(254, 10), F(257, 10), F(2597, 100)]
+    half = F(5, 100)
+    assert mail(40) - 14 == half and all(mail(n) - 14 < half for n in range(41, 500))
+    assert 26 - second(60) == half and all(26 - second(n) < half for n in range(61, 500))
+    assert 12 - rope(50) == F(1, 10) and all(12 - rope(n) < F(1, 10) for n in range(51, 500))
+    # the tarpaulin: two strips
+    today, end = WIDE_N * LONG_N, WIDE * LONG
+    assert (today, end, today - end) == (F(391, 100), 3, F(91, 100))
+    assert WIDE_N * (LONG_N - LONG) == F(46, 100) and LONG * (WIDE_N - WIDE) == F(45, 100)
+    assert (WIDE_N - WIDE) * (LONG_N - LONG) == F(6, 100)
+    # the soup
+    assert [SOUP / F(x) for x in ('0.5', '0.4', '0.25', '0.01')] == [24, 30, 48, 1200]
+    # the long formula
+    assert [round(float(ratio(n)), 4) for n in (1, 10, 100, 1000)] == [0.6667, 2.9524, 3.0085, 3.001]
+    print('ok')

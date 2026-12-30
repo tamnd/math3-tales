@@ -1,233 +1,183 @@
 ---
 title: Phép thử trước cơn mưa
+form: 2
+quote: "Mỗi ngày gọi mười lần. Dê muốn được gọi thì phải lấy số thứ tự."
+by: "Bác sĩ dưới thung lũng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trên Đồi Chuông có một cái hang chỉ nghe số. Mình gọi một số, hang nhân nó với chính nó, và phần còn lại trên mặt số mở cánh cổng mang số ấy. Anh chăn dê Gunnakarr đã gọi đến mất giọng, mà mười sáu con dê vẫn còn ở trong. Thứ Bảy thì nước tràn vào. Ở gian hang tròn, một nửa số cổng không bao giờ mở được, vì một tiếng gọi và bóng gương của nó có chung tiếng vọng. Hôm nay là thứ Ba, ngày 16, và họ đang đứng trong một dãy hang dài có mười tám cổng. Trước cổng thứ hai, nền đất bị giẫm phẳng lì.
+Việc đầu tiên bác sĩ phải làm là gỡ chiếc khăn quàng. Gỡ xong mất một khắc đồng hồ. Rồi ông soi cổ họng bác Gunnakarr và viết lên một mảnh giấy: mỗi ngày gọi mười lần, không thêm một lần nào. Bác Gunnakarr, người chăn dê của Đồi Chuông, nhét mảnh giấy vào mũ rồi leo trở lại hang.
+
+Trên ấy, trong gian 101, đàn dê đang đứng trước cổng 5, và trên đỉnh đồi có một đám mây. Ta đã biết luật của hang này: gian lấy bình phương của số bạn gọi, và tiếng vọng là số dư khi chia cho $101$. Tiếng vọng là $5$ thì cổng 5 mở. Nếu không số nào có tiếng vọng $5$ thì cổng ấy đóng mãi mãi, và đàn dê phải xuống làng ngay bây giờ, trước khi mưa. Nhưng có thể phải thử đến năm mươi số, mà bác sĩ chỉ cho gọi mười lần. Làm sao biết một cánh cổng có bao giờ mở, khi ta chưa tìm ra người gọi được nó?
+
+![Hình 1. Đàn dê đợi trước cổng 5 trong gian 101. Đám mây thì không đợi.](figs/01-vi.svg)
+
+::: {.verse}
+**Lời dặn của thầy thuốc**
+
+| Khăn quàng gỡ mãi mới xong,
+|     Thầy soi cổ họng, ngó trong một hồi.
+| "Mười lần gọi một ngày thôi,
+|     Thêm thìa mật ấm, nghỉ rồi sẽ lành."
+|
+| Bác than: "Năm chục số, nhanh
+|     Cũng năm ngày chẵn, trời đành đổ mưa!"
+| Dê rằng: "Mây chẳng đợi trưa,
+|     Làm sao biết trước khi mưa tới nơi?"
 :::
 
-"Cổng này đây," Oliver nói.
+## Nửa vòng
 
-Cậu đứng trước cổng 2, và về mấy vết chân thì cậu nói đúng. Chúng nhiều đến nỗi chồng cả lên nhau. Trước phần lớn các cổng khác chỉ có bụi. Trước cổng 5 có một hàng vết chân nhỏ, thẳng một lối, đi đến sát phiến đá rồi hết.
+Để nghĩ cho dễ, cô bé Alice chọn một gian nhỏ, gian 11, có các cổng từ 1 đến 10. Có một điều đã biết từ lâu giúp được ta ở đây. Nếu cứ nhân mãi với cùng một số $a$ modulo một số nguyên tố $p$ thì sau $p-1$ bước ta trở về $1$. Đó là **định lý nhỏ Fermat**: nếu số nguyên tố $p$ không là ước của $a$ thì $a^{p-1}\equiv1\pmod p$. (Dấu $\equiv$ cùng với chữ $\pmod p$ nói rằng hai vế có cùng số dư khi chia cho $p$.) Ta mượn định lý này, còn chứng minh thì không kể ở đây. Trong gian 11, một vòng như thế có mười bước.
 
-"Chỗ nào đông người vào," Oliver nói, "thì bên trong ắt phải có gì."
+Vậy sau năm bước, ở giữa đường, ta đứng ở đâu? Lấy $3$. Lũy thừa $3^5$ là $243=22\cdot11+1$, nên lúc ấy $3$ đã đứng ở $1$. Lấy $2$. Lũy thừa $2^5$ là $32=2\cdot11+10$, nên $2$ đứng ở $10$. Alice tính cho cả mười số.
 
-Gunnakarr ghé miệng vào tai cậu. Dãy hang này không giống gian hang tròn, anh thì thào. Nó dài quá nên không nghe được câu trả lời, chỉ nghe ậm ừ. Ở đây mỗi cổng có một cái tai riêng. Gọi trước cổng nào thì mở *cổng ấy*, hoặc chẳng mở gì cả.
+| Cổng $a$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $a^5$ modulo 11 | 1 | 10 | 1 | 1 | 1 | 10 | 10 | 10 | 1 | 10 |
+| Có mở không? | có | không | có | có | có | không | không | không | có | không |
 
-"Mà trời mưa thì nó không nghe được gì hết. Cả quả đồi cứ ù ù lên." Anh co đầu gối trái lại và lắng tai nghe nó. "Bốn giờ."
+![Hình 2. Các lũy thừa của 3 và của 2 modulo 11. Sau mười bước cả hai ở 1. Sau năm bước, một số ở 1, số kia ở 10.](figs/02-vi.svg)
 
-Lúc ấy mới hơn một giờ.
+Oliver nhìn hàng thứ hai và ngờ có mẹo gì đó. Sao chỉ có $1$ và $10$? Lũy thừa thì có thể dừng ở bất cứ đâu chứ. Nhưng ta hãy gọi số ở giữa đường là $y$. Bình phương của $y$ là $a^{10}$, tức là $1$. Vậy $y$ là người gọi được cổng 1, mà cổng 1 chỉ có đúng hai người gọi: $1$ và người đối xứng là $10$. Trên mặt đồng hồ $11$ vạch, $10$ nằm đúng ở chỗ của $-1$. Thế là giữa đường chỉ có hai chỗ dừng: $1$ và $-1$.
 
-"Chín tiếng gọi," Oliver nói. "Mười chỉ là chín nhìn từ phía bên kia, chuyện này mình biết rồi. Vậy cùng lắm là chín, mà gặp may thì hai." Cậu nhét hai viên kẹo ho vào hai bên má. "*Một!*"
+Hai hàng của bảng lại khớp nhau ở cả mười chỗ. Cổng mở thì ở đó là $1$, cổng không mở thì là $10$, tức là $-1$. Đây chính là phép thử mà ta cần: **nâng số của cổng lên lũy thừa nửa vòng rồi xem lũy thừa ấy dừng ở đâu**. Phép thử này có tên là **tiêu chuẩn Euler**.
 
-## Cánh cổng đông khách nhất
+## Vì sao phép thử không thể sai
 
-Dãy hang ậm ừ. Cổng 2 đứng y nguyên chỗ cũ.
+Khớp cả mười chỗ thì đáng để hỏi vì sao. Nhưng khớp chưa phải là chứng minh, vì gian tiếp theo có thể khác.
 
-"*Hai!* ... *Ba!*"
+Nửa đầu của lời giải thích rất ngắn. Giả sử cổng $a$ mở được, và gọi người mở cổng ấy là $b$. Khi ấy $a\equiv b^2$, và
 
-Euclid đã tìm được chỗ khô ráo duy nhất, là trên nóc túi của giáo sư. Alice định nói gì đó, nhưng giữa hai tiếng gọi thì chẳng ai chen vào được. Sau tiếng thứ tư Oliver cởi khăn quàng ra. Sau tiếng thứ sáu cậu lại quàng vào. Đến số bảy thì giọng cậu nhảy vọt lên cao và không chịu xuống nữa. "*Tám,*" cậu kêu chít chít, còn cánh cổng thì chẳng thèm để ý. Đến tiếng thứ chín cậu phải vịn vào vách. Cái phát ra không phải là một con số. Nó giống như một luồng hơi bị vấp.
+$$a^5\equiv(b^2)^5=b^{10}\equiv1\pmod{11}.$$
 
-![Hình 1. Cánh cổng đông khách nhất dãy. Oliver đã gọi chín lần, và bây giờ cậu mất giọng.](figs/1-gate-two.svg)
+Vì $a$ là $b^2$, mỗi bước của $a$ dài bằng hai bước của $b$. Khi cổng đi được nửa vòng thì người gọi đã đi trọn một vòng. Cổng nào mở được thì dừng ở $1$.
 
-Oliver há miệng ra rồi ngậm lại. Cậu chỉ vào những vết chân. Cậu chỉ vào cánh cổng, rồi giơ cả hai tay chỉ vào nguyên quả đồi.
+Nhưng chừng ấy chưa giúp gì cho đàn dê. Biết đâu số của một cổng đóng cũng tình cờ dừng ở $1$, và ta sẽ đứng dưới mưa mà đợi một người không có thật. Ở đây ta cần thêm một sự thật nữa về số nguyên tố: modulo một số nguyên tố, phương trình bậc $5$ có nhiều nhất $5$ nghiệm. (Bậc là số mũ lớn nhất của ẩn trong phương trình. Với bậc $2$, ta đã thấy ở câu chuyện trước: không cổng nào có quá hai người gọi. Với mọi bậc thì ta mượn kết quả, còn chứng minh không kể ở đây.) Hãy hình dung phương trình $x^5\equiv1\pmod{11}$ là một chiếc ghế dài có năm chỗ. Gian này có năm cổng mở, và cổng nào trong số đó cũng dừng ở $1$. Thế là $1$, $3$, $4$, $5$ và $9$ ngồi xuống, và ghế hết chỗ. Các cổng đóng $2$, $6$, $7$, $8$ và $10$ không còn chỗ ngồi. Các số ấy không thể dừng ở $1$, mà chỗ dừng duy nhất còn lại là $-1$.
 
-"Nhiều vết chân thế," Alice nói chậm rãi, "là vì tất cả đều *đứng* ở đây."
+![Hình 3. Chiếc ghế của phương trình x⁵ ≡ 1 modulo 11. Năm cổng mở đã ngồi kín.](figs/03-vi.svg)
 
-Cậu nhìn cô.
+Sang gian $p$, các con số thay đổi, còn các bước lập luận giữ nguyên. Vòng có $p-1$ bước, nửa vòng là $\frac{p-1}{2}$. Ghế có $\frac{p-1}{2}$ chỗ. Và ở câu chuyện trước ta đã đếm số cổng mở: đúng một nửa, tức là $\frac{p-1}{2}$. Vừa khít đến chỗ cuối cùng, trong mọi gian có cỡ là số nguyên tố lẻ.
 
-"Dê mà vào được thì chỉ có một hàng vết chân, đến phiến đá là hết. Không vào được thì nó đi đi lại lại, kêu be be, rồi đứng chờ con sau. Hàng người dài nhất bao giờ cũng ở trước cái cửa hiệu đóng cửa."
+## Thử trước cơn mưa
 
-Nói thế với một người không trả lời được thì chẳng tử tế lắm. Cô cũng tự thấy vậy, và cho cậu viên kẹo ho cuối cùng của mình.
+Bây giờ đến gian 101. Nửa vòng là $50$, nên ta cần $5^{50}$. Trông thì phải nhân năm mươi lần. Nhưng hãy xem hang làm gì với một lần gọi: hang bình phương số ấy và trả lại số dư. Hang làm giúp ta phép bình phương, mà cứ bình phương thì chỉ vài bước là đến $50$. Bác Gunnakarr gọi $5$, tiếng vọng là $25$. Bác gọi $25$, tiếng vọng là $19$. Mỗi tiếng vọng nghe được, bác lại gọi trả vào hang:
 
-"Mà em có thể nói trước cho anh biết," một lúc sau cô nói. "Chỉ cần cái bút chì. Một, bốn, chín, mười sáu, sáu, mười bảy, mười một, bảy, năm. Đó là chín cái bình phương, và trong đó không có số 2. Em viết xong thì anh mới gọi đến *ba*."
+| Số gọi | 5 | 25 | 19 | 58 | 31 |
+|---|---|---|---|---|---|
+| Tiếng vọng | 25 | 19 | 58 | 31 | 52 |
+| Đó là | $5^2$ | $5^4$ | $5^8$ | $5^{16}$ | $5^{32}$ |
 
-Oliver giật lấy cái bút chì. Cậu viết lên vách, chữ thật to: *SAO KHÔNG NÓI?*
+Sau năm lần gọi, bác có $5^{32}$. Giờ phải ghép số $50$ từ các số mũ $1$, $2$, $4$, $8$, $16$ và $32$. Số nào cũng ghép được: bớt đi số lớn nhất còn bớt được, rồi làm tiếp với phần còn lại. Lấy $50$ bớt $32$ còn $18$, bớt $16$ còn $2$. Thế là $50=32+16+2$, và Alice cầm bút chì nhân ba tiếng vọng với nhau và bỏ đi những cụm một trăm lẻ một:
 
-"Anh gọi to quá," Alice nói.
+$$5^{50}=5^{32}\cdot5^{16}\cdot5^2\equiv52\cdot31\cdot25\equiv97\cdot25\equiv1\pmod{101}.$$
 
-Giáo sư giơ đèn lên trần, nơi sợi thừng chạy qua phía trên cổng thứ nhất. "Chín dòng thì viết nhanh thôi," ông nói. "Bác từng biết một gian hang có nghìn cổng. Thế là năm trăm dòng, rồi người ta lại hỏi mình về gian bên cạnh." Ông hiền từ nhìn bức vách. "Giá mà hỏi thẳng được cánh cổng. Hỏi khẽ thôi."
+Ở giữa đường, $5$ đứng ở $1$. Cổng này có người mở được. Đàn dê có thể ở lại.
 
-## Sáu nhịp
+![Hình 4. Năm lần gọi cho các lũy thừa của 5 với số mũ 2, 4, 8, 16 và 32. Ba ô tô màu cho lũy thừa với số mũ 50.](figs/04-vi.svg)
 
-Oliver ngồi xuống đất và im lặng. Chưa bao giờ cậu im lặng lâu đến thế, và đó là một xứ lạ. Ở đấy nghe được nhiều thứ. Cậu nghe tiếng một giọt nước. Cậu nghe đầu gối của Gunnakarr kêu lục cục. Rồi cậu nghe ra trong đầu mình có một điệu nhạc, và nó ở đó từ tuần trước. Đó là cuộn nhạc của ông quay đàn. Nó có sáu nhịp, rồi lại bắt đầu từ đầu.
+Cách tính một lũy thừa lớn như vậy gọi là **bình phương liên tiếp**. Mỗi lần gọi, số mũ tăng gấp đôi, nên với một gian lớn gấp một nghìn lần, ta chỉ phải gọi thêm chừng mười lần.
 
-Cậu bỏ mũ ra và nhìn vào lớp lót. Trong đó không chỉ có đường đi của cô bé số 2. Bên dưới, cậu còn ghi ai có ghế ở nhịp sáu. *1, 4, 3, 12, 9, 10.* Nếu ai cũng múa tiếp và không ai cúi chào thì lúc hết nhạc, sáu vũ công này ở nhà.
+| Cỡ của gian | Nhiều nhất phải thử bao nhiêu số | Số lần gọi của phép thử | Số phép nhân bằng bút chì |
+|---|---|---|---|
+| 11 | 5 | 2 | 1 |
+| 101 | 50 | 5 | 2 |
+| 1 000 003 | 500 001 | 18 | 7 |
 
-Cậu đọc lại lần nữa. Rồi cậu bò đến bên quyển sổ của Alice, lật lại một trang và đặt ngón tay lên ngày thứ Hai.
+Với một gian có cỡ dài một trăm chữ số, phép thử cần nhiều nhất 331 lần gọi. Theo lời dặn của bác sĩ, đó là 34 ngày. Còn nếu thử một nửa các số thì từ khi trên đời có bác sĩ đến giờ vẫn chưa xong.
 
-*Những cổng mở được: 1, 3, 4, 9, 10, 12.*
+Phép thử còn giấu ta một điều: ai là người gọi được. Đàn dê đã biết có người mở được cổng 5, trời bắt đầu mưa, và chưa ai biết người ấy là số nào. Oliver thì cổ họng khỏe. Cậu gọi từ $1$, đến $45$ thì khản tiếng, vì $45^2=2025=20\cdot101+5$. Lúc ấy cổng 5 mở, và trời tạnh.
 
-Cậu để cái mũ sát bên cạnh. Vẫn là sáu số ấy.
+## Một tấm biển nhỏ trên mỗi cổng
 
-"Tình cờ thôi," Alice nói. Rồi cô không nói thêm được gì, vì Oliver đã lấy tay bịt miệng cô. Cậu cần yên lặng.
+Bác Gunnakarr không muốn thử một cổng đến hai lần, nên bác xin những tấm biển. Với một số nguyên tố lẻ $p$, ta viết
 
-Trước khi đọc tiếp, bạn tự tìm thử nhé. Một vòng của mặt số mười ba có mười hai bước, còn điệu nhạc có sáu nhịp. Dãy hang này đếm theo mười chín, và một vòng có mười tám bước. Ở đây điệu nhạc phải có mấy nhịp? Và lúc hết nhạc thì số 2 đang ở đâu?
+$$\left(\frac{a}{p}\right)=\begin{cases}1&\text{nếu cổng }a\text{ mở được},\\-1&\text{nếu cổng ấy đóng mãi},\\0&\text{nếu }p\text{ là ước của }a.\end{cases}$$
 
-Oliver huýt sáo. Nếu cẩn thận thì việc ấy cậu vẫn làm được. Cậu xếp mười chín viên sỏi thành vòng, đặt tờ giấy gói kẹo lên số 2, và cứ mỗi nhịp cậu lại nhân nó với hai, rồi vứt mấy lần mười chín đi. Hai, bốn, tám, mười sáu, mười ba, bảy, mười bốn, chín, mười tám. Thế là chín nhịp, nửa vòng, và hết nhạc.
+Đây là **ký hiệu Legendre**, và con số ghi trên tấm biển chính là giá trị của ký hiệu ấy. Trông thì giống một phân số, nhưng đây không phải là phân số. Không có phép chia nào ở đây, và ta không được rút gọn hay lật ngược. Đó là một câu hỏi, bên dưới là một số nguyên tố, bên trên là số của một cánh cổng, và câu trả lời là $1$, $-1$ hoặc $0$.
 
-Tờ giấy gói kẹo nằm ở số 18. Nó chưa về nhà. Nó đang ở nhà bên cạnh.
+![Hình 5. Các tấm biển của gian 11. Số 0 không có cổng, và ký hiệu của nó là 0.](figs/05-vi.svg)
 
-Cậu lấy số 5. Năm, sáu, mười một, mười bảy, chín, bảy, mười sáu, bốn. Và một.
-
-![Hình 2. Chín nhịp, tức là nửa vòng. Lúc hết nhạc, số 5 ở nhà, còn số 2 chỉ đến được nhà bên cạnh.](figs/2-half-time.svg)
-
-Cậu viết lên vách, ngay dưới câu hỏi lúc nãy: *NỬA VÒNG. Ở NHÀ = MỞ. NHÀ BÊN = KHÔNG BAO GIỜ.* Và vì cậu là Oliver, cậu viết thêm một dòng nữa: *KHÔNG TỐN GIỌNG.*
-
-## Vì sao nửa vòng là đủ
-
-"Với mười ba thì đúng," Alice nói. "Nhưng sao ở *đây* cũng đúng?"
-
-Oliver nhún vai. Rồi cậu chỉ vào cô, như người ta chỉ vào người đến lượt.
-
-Cô đi đi lại lại trước dãy cổng. Môi cô mấp máy. "Cổng mở được là một tiếng gọi nhân với chính nó," cô nói. "Giả sử có người gọi $x$. Thế thì mỗi bước của cổng là *hai* bước của tiếng gọi. Cổng đi chín nhịp thì tiếng gọi đã đi mười tám. Là cả một vòng! Mà đi trọn vòng thì ai cũng ở nhà, trên mặt số nguyên tố nào cũng thế." Cô dừng lại. "Vậy cổng nào mở được thì đến nửa vòng *phải* ở nhà. Nó không làm khác được."
-
-Oliver gật đầu. Rồi cậu giơ chín ngón tay, tay kia chỉ vào những cổng không bao giờ mở. *Còn mấy cổng này? Nhỡ có cổng nào cũng ở nhà thì sao?*
-
-"Những cái ghế!" Alice kêu lên.
-
-Cô gần như hét, và dãy hang lập tức ậm ừ. Cô lấy tay che miệng và nói khẽ hơn. "Ai ở nhà vào nhịp chín thì phải có một cái ghế ở nhịp chín. Trên mặt số nguyên tố thì nhiều nhất chỉ có chín ghế. Khách không nhiều hơn ghế! Mà chín cổng mở được đã ngồi cả vào đó rồi. Hết chỗ. Vậy mấy cổng kia phải đứng ngoài."
-
-"Thế sao tất cả lại đứng ở cùng một bậc cửa?" giáo sư hỏi.
-
-Câu này cô phải nghĩ lâu hơn. Cô đẩy tờ giấy gói kẹo từ 18 sang 1 rồi từ 1 về 18. "Vì thêm chín nhịp nữa là họ về nhà," cuối cùng cô nói. "Chỗ đứng lúc nửa vòng, nhân với chính nó, thì ra một. Mà ai nhân với chính mình thì ra một ạ? Hôm qua mình có rồi! Một tiếng gọi và bóng gương của nó. Số 1 và số 18. Chỉ có hai chỗ ấy thôi. Không ở nhà thì ở nhà bên."
-
-![Hình 3. Ở nhịp chín có chín cái ghế, và chín cổng mở được đã ngồi vào đó. Chín cổng kia đứng ở nhà bên.](figs/3-chairs.svg)
-
-Gunnakarr há miệng nghe từ đầu. Anh nhìn đống vết chân trước cổng 2. Trông là biết anh đang nghĩ đến bao nhiêu buổi tối chính anh cũng đứng ở đây. "Chẳng ai nói cho *dê* biết cả," anh thì thào.
-
-::: {.play #half-time}
-![](figs/play-still.svg)
-
-**Khi hết nhạc.** Bạn chọn một dãy hang và một cánh cổng. Đoán trước đã: cổng ấy mở được, hay không bao giờ mở? Rồi cho nhạc chạy từng nhịp một, và xem đến nửa vòng thì ai về nhà. Nếu chơi trên giấy, bạn lấy dãy hang đếm theo mười một, ở đó nhạc có năm nhịp, và thử cổng 3 với cổng 2.
-:::
-
-## Dòng thứ chín
-
-Họ đứng trước cổng 5. Hàng vết chân đơn dẫn đến tận phiến đá. Bốn giờ kém hai mươi.
-
-"Nó mở được," Alice nói. "Bây giờ thì chắc rồi. Nhưng phép thử không cho mình biết phải *gọi số nào*. Như lá thư báo bạn đã trúng thưởng mà không nói trúng cái gì ấy." Cô lật sang trang mới. "Vậy em tính bằng bút chì. Mình chỉ còn mỗi giọng của em, và em muốn chỉ phải dùng nó một lần."
-
-Trang cũ thì cô tìm mãi mới ra, mà nó đã ướt, chỉ đọc được đoạn đầu. Thế là cô tính lại. Một ra 1. Hai ra 4. Ba ra 9. Bốn ra 16. Năm lần năm, còn 6. Sáu lần sáu, còn 17. Đang viết 11 cho số bảy thì một giọt nước rơi xuống giấy. Số tám cho 7. Cô đọc lại cả dòng từ đầu, rồi đọc lần nữa.
-
-"Không có số 5," cô nói.
-
-Phía trên họ, nó bắt đầu. Nghe như ở xa có người đang đẩy một cái tủ. Rồi cả quả đồi ù ù lên.
-
-"Còn sớm mà!" Gunnakarr thì thào. Anh nhìn đầu gối mình như thể nó vừa nói dối anh.
-
-Giọt nước tiếp theo rơi trúng đèn. Xèo một tiếng, và tối om. Alice cầm bút chì trong tay mà không trông thấy giấy đâu nữa. Tám dòng, và chẳng dòng nào ra 5. Ai chỉ thử cầu may thì đến đây đã bỏ về.
-
-"Nó mở được," cô nói to trong bóng tối, chẳng rõ là nói với ai. "Lúc nửa vòng nó ở nhà. Vậy là *có* một tiếng gọi. Mà không phải một, hai, ba, bốn, năm, sáu, bảy hay tám." Cô hít một hơi xuống tận gót giày. "Thế thì là số còn lại. *CHÍN!*"
-
-Trong một lúc chỉ có tiếng ù ù. Rồi có cái gì nặng nề chuyển động trong bóng tối, một luồng không khí ấm tràn ra, và nó có mùi dê.
-
-"Nêm!" có người khàn khàn kêu lên. Đó là Oliver. Đó là từ duy nhất cậu nói được từ lúc mất giọng, và cậu nói rất đúng lúc.
-
-![Hình 4. Alice chưa tính đến dòng thứ chín. Cô gọi nó luôn.](figs/4-nine.svg)
-
-Chúng đi ra, con nọ sau con kia, cả thảy năm con, vẻ mặt như vừa đứng đợi xe buýt. Con đầu tiên đi qua mặt Alice, dừng lại trước cổng 2, và kêu be be.
-
-Mãi sau, khi đèn đã sáng lại, Alice mới tính nốt. Chín lần chín là tám mươi mốt. Bốn lần mười chín là bảy mươi sáu. Còn năm.
-
-"Em biết mà," cô nói, rồi đi ra một chỗ ngồi xuống một lúc.
-
-## Bí mật toán học
-
-Cho $p$ là một số nguyên tố lẻ và $a$ là một số không chia hết cho $p$. **Ký hiệu Legendre** viết câu trả lời cho câu hỏi "cổng $a$ có mở được không?" thành một con số:
-
-$$\left(\frac{a}{p}\right)=\begin{cases}1&\text{nếu }a\text{ là thặng dư bậc hai,}\\-1&\text{nếu }a\text{ là phi thặng dư bậc hai.}\end{cases}$$
-
-Nếu $p$ chia hết $a$ thì ký hiệu bằng 0. Nó trông như phân số, nhưng không phải phân số. **Tiêu chuẩn Euler** chính là phép thử trong dãy hang:
-
-$$\left(\frac{a}{p}\right)\equiv a^{(p-1)/2}\pmod p.$$
-
-**Vì sao?** Đặt $b=a^{(p-1)/2}$. Khi đó $b^2=a^{p-1}\equiv 1$ theo định lý nhỏ Fermat, nên $b\equiv 1$ hoặc $b\equiv -1$. Nếu $a\equiv x^2$ thì $b\equiv x^{p-1}\equiv 1$. Có $\frac{p-1}{2}$ thặng dư như thế, và tất cả đều là nghiệm của $x^{(p-1)/2}-1$. Đa thức này có nhiều nhất $\frac{p-1}{2}$ nghiệm modulo $p$. Vậy không còn chỗ cho phi thặng dư nào, và với mỗi phi thặng dư thì $b\equiv -1$.
-
-**Nhân đôi thay vì đi bộ.** Muốn có lũy thừa chín thì không cần chín nhịp. Dùng bình phương ta được $5^2\equiv 6$, $5^4\equiv 17$, $5^8\equiv 4$, và do đó $5^9\equiv 4\cdot 5=20\equiv 1$. Chỉ bốn phép nhân. Với một số nguyên tố có một trăm chữ số thì cần vài trăm phép, còn danh sách mọi số bình phương thì chẳng ai viết ra nổi.
-
-**Quy tắc tích.** Lũy thừa của một tích là tích của các lũy thừa. Vì thế
+Với ký hiệu này, phép thử gói trong một dòng: $\left(\frac{a}{p}\right)\equiv a^{(p-1)/2}\pmod p$. Mà dòng ấy còn cho ta thêm một điều. Lũy thừa của một tích bằng tích các lũy thừa, $(ab)^{(p-1)/2}=a^{(p-1)/2}\cdot b^{(p-1)/2}$, nên
 
 $$\left(\frac{ab}{p}\right)=\left(\frac{a}{p}\right)\left(\frac{b}{p}\right).$$
 
-Phép thử cho biết *có hay không* một tiếng gọi. Nó không cho biết tiếng gọi nào.
+Ở câu chuyện trước, ta mất nửa trang giấy để thấy rằng đóng nhân đóng ra mở. Ở đây chỉ còn $(-1)\cdot(-1)=1$. Và những số lớn trở nên nhỏ. Trong gian 13, cổng 12 có mở không? Vì $12=2\cdot2\cdot3$, tấm biển của $2$ xuất hiện hai lần. Ở đây biển ghi $-1$, nhưng hai lần $-1$ nhân nhau được $1$, mà hai lần $1$ thì cũng được $1$. Chỉ còn lại tấm biển của $3$, mà $4^2=16$ có tiếng vọng $3$. Vậy cổng 12 mở.
 
-| Nhịp | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Số 5 trên mặt số 19 | 5 | 6 | 11 | 17 | 9 | 7 | 16 | 4 | 1 |
-| Số 2 trên mặt số 19 | 2 | 4 | 8 | 16 | 13 | 7 | 14 | 9 | 18 |
+![Hình 6. Cổng 12 trong gian 13. Hai tấm biển của 2 nhân nhau được 1, chỉ còn tấm biển của 3 quyết định.](figs/06-vi.svg)
 
-## Thử tại nhà: chỉ có ba câu trả lời
+Thế là không cần biết hết mọi cổng. Chỉ cần biết ký hiệu của các số nguyên tố và của $-1$ là đủ, vì mọi số nguyên khác $0$ đều do chúng nhân lại mà thành.
 
-Nhờ ai đó nghĩ một số nguyên, nhân nó với chính nó, rồi nhân với chính nó lần nữa. Được dùng điện thoại. Bây giờ họ chia cho bảy và giữ lại phần dư. Có bảy số dư có thể có, nhưng bạn sẽ chỉ nghe thấy 0, 1 hoặc 6. Nếu nghe thấy 1, bạn nói: "Ở gian hang bảy, số của bạn mở được một cổng." Nếu nghe thấy 6, bạn buồn bã lắc đầu. Ba là nửa vòng của số bảy, nên lập phương chính là phép thử.
+## Nếu cỡ của gian không phải là số nguyên tố?
 
-## Câu đố
+Hãy thử trong gian 15. Nửa vòng sẽ là $7$, và $2^7=128=8\cdot15+8$. Số $2$ dừng ở $8$. Đó không phải là $1$, cũng không phải là $-1$, mà trong gian của một số nguyên tố thì không cổng nào dừng ở đó được.
 
-1. Hãy thử cổng 3 trong dãy hang mười chín. Sau chín nhịp nó ở đâu?
-2. Cổng 5 mở được, còn cổng 2 thì không bao giờ. Thế cổng 10 thì sao? Bạn không cần nhịp nào.
-3. Có người làm phép thử trong một gian hang mười lăm. Nửa của mười bốn là bảy, và sau bảy nhịp thì số 2 đứng ở 8. Nó không ở nhà mà cũng không ở nhà bên. Vậy ta biết thêm điều gì về số mười lăm?
+Ta có thể bực mình, mà cũng có thể lật ngược vấn đề. Phép thử vừa cho ta biết $15$ không phải là số nguyên tố, mà không hề đi tìm một ước nào. Với một số dài hàng trăm chữ số, đó là một món quà lớn, vì ở đó không ai thử từng ước được. Chỉ có chiều ngược lại là cái bẫy. Trong gian 341, số $2$ ngoan ngoãn dừng ở $1$, vậy mà $341=11\cdot31$.
 
-::: answers
-**1.** Đường đi của nó là 3, 9, 8, 5, 15, 7, 2, 6, 18. Nó ở nhà bên, vậy cổng 3 không bao giờ mở. **2.** Mười là hai lần năm. Không bao giờ nhân với mở được thì ra không bao giờ. **3.** Rằng mười lăm không phải số nguyên tố. Trong gian hang của một số nguyên tố, lúc nửa vòng chỉ có hai chỗ để đứng. Vậy phép thử đã phát hiện ra điều ấy mà chẳng cần đến một thừa số nào.
+![Hình 7. Chỗ dừng giữa đường của số 2. Trong gian 11, số 2 dừng ở −1. Trong gian 15, số 2 dừng ở 8, và điều đó cho thấy 15 không phải là số nguyên tố.](figs/07-vi.svg)
+
+## Con đường đã đi
+
+![Hình 8. Các bước của câu chuyện.](figs/08-vi.svg)
+
+::: {.verse}
+**Giữa đường**
+
+| Đi nửa vòng Fermat,
+| Một hay trừ một đây?
+| Năm bình phương, năm chỗ,
+| Ngồi xuống là vừa đầy.
+|
+| Những số còn đứng lại
+| Đành đến trừ một thôi.
+| Mỗi cổng một tấm biển,
+| Khỏi phải gọi hết hơi.
+|
+| Bình phương rồi bình phương,
+| Biết có người gọi được.
+| Nhưng người ấy là ai?
+| Phép thử không nói trước.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Sang gian mới, ta vẫn phải thử lại từ đầu. Nhưng có hai cánh cổng mà ở gian nào bác Gunnakarr cũng hỏi đến. Một là cổng cuối cùng, vì sau cổng ấy có cỏ. Hai là cổng 2, vì đàn dê thích số này. Có câu trả lời nào dùng được ngay cho mọi gian không?
 
-Trong hang thật, mưa cũng gây ồn, nhưng chẳng quả đồi nào ù đến mức không gọi được nữa. Còn đầu gối thì dự báo thời tiết kém lắm. Nếu bạn ghi lại những hôm đau gối và những hôm trời mưa, hai danh sách ấy khớp nhau cũng chỉ như hai danh sách bất kỳ.
+## Bí mật toán học
 
-## Trên bến tàu
+> **Tiêu chuẩn Euler.** Cho $p$ là một số nguyên tố lẻ và $a$ là một số không chia hết cho $p$. Nếu $a$ là thặng dư bậc hai modulo $p$ thì $a^{(p-1)/2}\equiv1\pmod p$. Nếu $a$ là phi thặng dư bậc hai thì $a^{(p-1)/2}\equiv-1\pmod p$.
+>
+> **Ký hiệu Legendre.** $\left(\frac{a}{p}\right)$ bằng $1$ nếu $a$ là thặng dư bậc hai, bằng $-1$ nếu $a$ là phi thặng dư bậc hai và bằng $0$ nếu $p$ là ước của $a$. Ký hiệu này chỉ phụ thuộc vào số dư của $a$ modulo $p$, và $x^2\equiv a\pmod p$ có đúng $1+\left(\frac{a}{p}\right)$ nghiệm.
+>
+> **Tích.** $\left(\frac{ab}{p}\right)=\left(\frac{a}{p}\right)\left(\frac{b}{p}\right)$ với mọi số nguyên $a$ và $b$.
+>
+> **Tổng.** Các ký hiệu của $1,2,\dots,p-1$ có tổng bằng $0$.
 
-Tối ấy không có quả chuông nào kêu. Trời vẫn mưa, và họ ngồi cùng năm con dê ướt trong một túp lều làm cho đúng một người chăn dê. Oliver lặng lẽ uống sữa. Một con dê đang gặm mũ của cậu, ở phía không có số.
+Ta đọc $\left(\frac{a}{p}\right)$ là "ký hiệu Legendre của $a$ modulo $p$", hay ngắn hơn là "$a$ trên $p$". Tổng bằng $0$ vì một nửa số ký hiệu là $1$ và một nửa là $-1$.
 
-"Hôm nay cháu nó lễ phép ghê," giáo sư nói.
+## Sổ tay của Alice
 
-Oliver viết gì đó lên một mẩu giấy rồi đẩy sang cho Alice. *DÒNG THỨ CHÍN HAY LẮM.*
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nửa vòng | Hai chỗ dừng, 1 và −1 | Thử một cổng khi chưa biết người gọi |
+| Chiếc ghế hết chỗ | Năm chỗ cho năm cổng mở | Thấy vì sao cổng đóng không thể dừng ở 1 |
+| Bình phương liên tiếp | Gọi trả mỗi tiếng vọng vào hang | Đến một lũy thừa lớn sau vài bước |
+| Ký hiệu Legendre | Một tấm biển nhỏ trên mỗi cổng | Nhân các ký hiệu thay vì thử lại |
+| Chỗ dừng lạ | Số 2 đứng ở 8 trong gian 15 | Chứng tỏ một số không phải là số nguyên tố |
 
-Cô đọc hai lần. Rồi cô gấp nó lại, kẹp vào sổ, đúng chỗ vẽ mặt số mười chín.
+## Thử nghĩ xem
 
-::: verse
-| Nửa vòng theo số mà đi,
-| nhạc vừa dứt tiếng xem thì đứng đâu.
-| Ở nhà: có số, gọi mau.
-| Đứng bên hàng xóm: lắc đầu mà qua.
+1. Trong gian 17, nửa vòng là $8$. Hãy tìm $3^8$ bằng ba lần bình phương. Cổng 3 có mở không?
+2. Trong gian 19, cổng 2 và cổng 3 đều đóng. Còn cổng 6? Hãy tìm một người gọi được cổng ấy.
+3. Ký hiệu của $18$ modulo $11$ cũng là ký hiệu của một số nhỏ hơn $11$. Số nào? Ký hiệu ấy bằng bao nhiêu?
+
+::: {.answers}
+**Lời giải.** 1. Các bình phương là $9$, rồi $81\equiv13$, rồi $169\equiv16$. Vậy $3^8\equiv-1$, và cổng 3 đóng. 2. Ký hiệu là $(-1)\cdot(-1)=1$, nên cổng 6 mở được. Một người gọi được là $5$, vì $25=19+6$. 3. $18\equiv7$, và theo bảng trong truyện thì $7^5\equiv10\equiv-1$, nên ký hiệu là $-1$.
 :::
 
-"Những con khác ra bằng lối nào ạ?" cô hỏi. "Còn mười một con."
+## Ghi chú lịch sử
 
-Gunnakarr không trả lời ngay. Phía sau cổng 5 có đường đi xuống, anh thì thào. Anh đã giơ đèn vào xem. Ở đó có một gian hang, sau nó lại một gian nữa, và gian sau nhiều cổng hơn gian trước. Anh chăn dê ở đây mười lăm năm rồi mà không hề biết.
+**Nhầm khuôn mặt.** Ký hiệu này mang tên Adrien-Marie Legendre, sống từ 1752 đến 1833. Suốt một thời gian dài, các bài viết về đời ông đều in cùng một bức chân dung. Nhưng đó là chân dung của Louis Legendre, một chính khách từng làm thủy thủ mười năm rồi bán thịt ở Paris. Cuối cùng, người ta tìm thấy nhà toán học trong một tập tranh năm 1820, ở đó Julien-Léopold Boilly đã vẽ 73 bức biếm họa các viện sĩ Học viện Pháp (Institut de France). Ông ở cùng một trang với Fourier. Nhận một khuôn mặt thì chẳng có phép thử nhanh nào. Thử một cánh cổng thì có, và kết quả được ghi bằng ký hiệu mang tên ông.
 
-"Có bản đồ không ạ?" Alice hỏi.
+*Nguồn: Gérard P. Michon, "The True Face of Adrien-Marie Legendre", numericana.com, 2007.*
 
-Anh nghĩ một lúc. "Chắc phải có người biết sợi thừng kia đi đâu," anh thì thào.
+**Phép thử cho số nguyên tố.** Năm 1977, Robert Solovay và Volker Strassen công bố một cách thử xem một số lớn có phải là số nguyên tố hay không. Họ chọn ngẫu nhiên một số, rồi so chỗ dừng giữa đường của số ấy với ký hiệu của số ấy. Ký hiệu còn tính được bằng một cách khác, và cách ấy dùng được cả khi cỡ không phải là số nguyên tố. Nếu số lớn kia không phải là số nguyên tố thì ít nhất một nửa số lựa chọn làm lộ ra điều đó. Sau nhiều lần chọn mà không thấy gì lạ, ta có thể gần như chắc chắn. Chỗ dừng lạ trong gian 15 cho thấy cùng một điều ấy với một số nhỏ.
 
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Khuôn mặt của Legendre**
-
-Ký hiệu trong truyện này mang tên Adrien-Marie Legendre, sống từ năm 1752 đến năm 1833. Cho đến tận thế kỷ của chúng ta, sách nào viết về ông cũng in cùng một bức chân dung, và đó là chân dung của người khác. Đó là Louis Legendre, một chính khách thời Cách mạng Pháp, trước kia làm thủy thủ rồi làm người bán thịt ở Paris. Sau đó người ta đi tìm khuôn mặt đúng, và chỉ tìm được một. Nó nằm trong quyển sổ gồm 73 bức biếm họa mà Julien-Léopold Boilly vẽ các thành viên Viện Hàn lâm Pháp năm 1820. Cạnh ông, trên cùng trang ấy, là Joseph Fourier.
-
-*Nguồn: Gérard P. Michon, "The True Face of Adrien-Marie Legendre", numericana.com, từ năm 2007.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Một nửa số các số là nhân chứng**
-
-Muốn giữ kín một bức thư, máy tính cần những số nguyên tố lớn, và nó phải biết chắc đó là số nguyên tố. Năm 1977, Robert Solovay và Volker Strassen công bố một phép thử biết hỏi nhân chứng. Ta chọn hú họa một số rồi làm với nó một phép tính, và phép tính ấy dựa trên phép thử trong truyện này. Số nguyên tố thì lần nào cũng qua được. Nếu số lớn kia không phải số nguyên tố thì ít nhất một nửa số cách chọn sẽ phát hiện ra. Sau hai mươi lần chọn, khả năng một số giả lọt qua chưa đến một phần triệu. Năm 2003, hai người cùng Gary Miller và Michael Rabin nhận chung một giải thưởng cho những phép thử kiểu này.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Volker Strassen", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 3.3, *Hai cánh cổng đặc biệt*, nơi trên bản đồ có một lối tắt, và có một điều bản đồ không nói.
-
-**Quay lại:** T1 1.5, *Khách không nhiều hơn ghế*, nơi có những cái ghế ấy. Đến nay chúng đã giúp được việc ba lần.
-
-**Bưu thiếp từ ga S10** (Số nguyên và số hữu tỉ): *"Oliver thân mến, thang máy chỗ chúng tôi chỉ dừng ở cộng một và trừ một, không có tầng nào ở giữa. Bấm nút trừ hai lần thì bạn lại lên trên. Edmund & Sons, chi nhánh Hầm Băng."*
-
-**Bưu thiếp từ ga P3** (Lý thuyết xác suất): *"Alice thân mến, ở đây chúng tôi hỏi hai mươi nhân chứng, và ai cũng được phép sai một nửa số lần. Thế là đủ. Người thứ hai mươi thường ngủ gật. Edmund & Sons, chi nhánh Trạm Cân."*
-
-**Trong Math3 Handbook:** T1, mục 3.2, định nghĩa `def:qres-legendre`, định lý `thm:qres-euler-criterion`, ví dụ `ex:qres-euler-19`, mệnh đề `prop:qres-multiplicative`, và thuật toán `alg:qres-legendre`.
-:::
+*Nguồn: MacTutor History of Mathematics, "Volker Strassen".*
