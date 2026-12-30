@@ -102,10 +102,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 4.1 | The Answer from the Other Side | Câu trả lời từ phía bên kia | Two primes ask each other the same question. Unless both leave 3 over four, they get the same answer |
-| 4.2 | The Keeper Counts the Wrong Halves | Người gác đếm những nửa sai phía | One counts how many multiples have fallen into the wrong half, and only even or odd matters |
-| 4.3 | Two Counts Fill One Field | Hai phép đếm lấp đầy một thửa ruộng | Each keeper plants half of a field, and between the two halves no tree is missing |
-| 4.4 | The Chord of the Cave | Hợp âm của cái hang | All the echoes sound together with their signs, and the square of the chord is the size of the cave |
-| 4.5 | The Same Law on Another Day | Vẫn luật ấy, vào một ngày khác | They raise the chord to a power, and the law comes out once more. The keepers now have two reasons to quarrel about |
+| 4.2 | The Keeper Counts the Wrong Halves | Bà gác chuông và nửa vòng lấm bùn | One counts how many multiples have fallen into the wrong half, and only even or odd matters |
+| 4.3 | Two Counts Fill One Field | Hai lần đếm vừa kín một thửa ruộng | Each keeper plants half of a field, and between the two halves no tree is missing |
+| 4.4 | The Chord of the Cave | Hợp âm trong hang | All the echoes sound together with their signs, and the square of the chord is the size of the cave |
+| 4.5 | The Same Law on Another Day | Vẫn luật ấy, một lối khác | They raise the chord to a power, and the law comes out once more. The keepers now have two reasons to quarrel about |
 | 4.6 | The Quick Answer That May Be Wrong | Câu đáp nhanh có thể sai | A rule for numbers that are not prime. When it says no, it means no. When it says yes, one has to ask again |
 | 4.7 | Which Primes Come to This Door | Số nguyên tố nào đến cửa này | Squares and one more: which primes ever divide them? |
 

@@ -1,263 +1,178 @@
 ---
 title: Câu trả lời từ phía bên kia
+form: 2
+quote: "Mười một năm nay tôi không thèm nói với ông ấy câu nào. Được cái ông ấy cũng chưa cãi lại lần nào."
+by: "Bà Quennadom, nói với người đưa thư"
 ---
 
-::: riddle
-| Người sang hỏi, kẻ về thưa,
-| hai hang cùng một câu vừa đáp nhau.
-| Bớt đi từng bốn, về sau
-| cùng còn ba cả thì câu ngược liền.
+Có hai ngọn đồi nhìn nhau qua một thung lũng, và đã mười một năm nay không bên nào chào bên nào. Đồi phía đông trồng lê, người gác đồi là ông Pirrakarr, làm nghề bện dây thừng và chỉ tin những gì chính mắt mình thấy. Đồi phía tây trồng mộc qua, ở đó bà Quennadom giữ một quả chuông. Giữa hai đồi là sương mù, một thửa ruộng chung và một sự im lặng cũng là của chung.
 
-*Chương 4. Hai ngọn đồi không nói chuyện*
+Sau nhà mỗi người có một mặt đồng hồ bằng đá, tức là một con đường tròn có những vạch đánh số từ $0$. Mặt của ông Pirrakarr có bảy vạch, nên số của ông là $7$. Mặt của bà Quennadom có mười một vạch, nên số của bà là $11$. Muốn biết một số dừng ở vạch nào thì cứ đi vòng quanh đúng ngần ấy bước: trên mặt của ông, $11$ đi hết một vòng rồi dừng ở $4$. Một buổi sáng, bà Quennadom đi hết các bình phương trên mặt đồng hồ của mình xem có $7$ trong đó không, rồi gọi sang bên kia thung lũng: "Không!" Ông Pirrakarr tìm số $11$ trên mặt của mình rồi gọi lại: "Có!" Sương mù nuốt hết, chỉ để lọt chữ cuối cùng. Hai người ra sau nhà xem lại lần nữa. Bà vẫn thấy là không, ông vẫn thấy là có, thế là cả hai vào nhà đóng cửa.
+
+"Có một người nói dối," mười một năm sau ông Pirrakarr bảo Alice và Oliver như thế, và cho mỗi bạn một quả lê. "Mùa xuân năm nào tôi cũng ra xem lại. Người ấy không phải tôi."
+
+![Hình 1. Đồi của bà Quennadom ở phía tây, đồi của ông Pirrakarr ở phía đông. Chỉ có chữ cuối cùng lọt qua sương mù.](figs/01-vi.svg)
+
+Vậy ai đã nói dối?
+
+## Hai mặt đồng hồ, hai câu hỏi
+
+Trên một mặt đồng hồ có $p$ vạch, ta gọi một số là **số chính phương** nếu có một tích $x\cdot x$ dừng ở cùng vạch với số ấy, riêng $0$ thì không tính. Cô bé Alice đi thử hết. Trên mặt bảy vạch, các số từ $1$ đến $6$ có bình phương là $1,4,2,2,4,1$. Vậy trên mặt này $1$, $2$ và $4$ là số chính phương, và số $11$ dừng ở $4$ nên cũng được tính. Trên mặt mười một vạch, các số chính phương là $1$, $3$, $4$, $5$ và $9$. Không có $7$.
+
+![Hình 2. Hai mặt đồng hồ. Vạch xanh là số chính phương. Bên trái, 11 đi hết một vòng rồi dừng ở vạch 4 màu xanh. Bên phải, 7 dừng ở một vạch trống.](figs/02-vi.svg)
+
+Vậy là chẳng ai nói dối. Ông trả lời câu "$11$ có là số chính phương trên mặt $7$ vạch không", còn bà trả lời câu "$7$ có là số chính phương trên mặt $11$ vạch không". Suốt mười một năm, người nào cũng đi kiểm tra nhầm câu.
+
+Loại câu hỏi này có một dấu viết tắt, gọi là ký hiệu Legendre. Với một số nguyên tố lẻ $p$,
+
+$$\left(\frac ap\right)=\begin{cases}1&\text{nếu }a\text{ là số chính phương trên mặt }p\text{ vạch},\\-1&\text{nếu không phải},\\0&\text{nếu }a\text{ dừng ở }0.\end{cases}$$
+
+Trông giống phân số mà không phải phân số. Ở đây không có phép chia nào, số viết bên dưới là mặt đồng hồ. Buổi sáng năm ấy, câu trả lời của ông Pirrakarr là $\left(\frac{11}7\right)=1$, của bà Quennadom là $\left(\frac7{11}\right)=-1$.
+
+::: {.verse}
+**Mười một năm**
+
+| Bà rung chuông, hét: "Không đâu!"
+| Bên kia ông ngó hồi lâu, gọi sang:
+| "Có mà, tôi thấy rõ ràng!"
+| Bà ra xem lại, nhẹ nhàng: vẫn không.
+| Thế là chung một cánh đồng
+| Mà mười một Tết trong lòng giận nhau.
+| Nào hay đúng cả từ đầu:
+| Hai câu hỏi khác, có đâu ai lầm.
 :::
 
-::: sofar
-**Chuyện đã qua.** Mười một quả chuông trên Đồi Chuông, mỗi quả đếm ngày theo một số riêng, và Alice muốn nghe cả mười một quả cùng một lúc. Tối qua quả thứ tư không kêu. Dây của nó chạy qua Hang Tiếng Vọng, giờ đã đứt, treo trong đó ướt sũng. Cũng trong hang ấy họ học được rằng mỗi gian hang đem số nghe được nhân với chính nó, rồi vứt số của mình đi. Đến khuya thì một quả chuông trầm điểm bốn tiếng, không ai biết từ đâu. Hôm nay là Chủ nhật, ngày 21.
+## Một cái bảng tự soi gương
+
+Oliver rút ra một kết luận nghe có lý. Mặt đồng hồ bảy vạch chưa từng nghe nói đến số mười một, mặt mười một vạch cũng chưa từng nghe nói đến số bảy. Vậy hai câu trả lời chẳng liên quan gì đến nhau, tung đồng xu cho từng câu cũng được.
+
+Điều ấy có thể đem ra thử. Hai bạn lấy mười bốn số nguyên tố lẻ từ $3$ đến $47$ và hỏi từng số về từng số còn lại. Câu "$p$ có là số chính phương trên mặt $q$ vạch không" được ghi vào hàng $p$, cột $q$: có thì tô xanh, không thì tô màu cát. Nếu Oliver đúng, các màu phải nằm lung tung, chẳng theo lối nào.
+
+![Hình 3. Hàng p, cột q: màu xanh nghĩa là p là số chính phương trên mặt q vạch. Vòng tròn đánh dấu những ô mà ô đối diện qua đường chéo có màu khác.](figs/03-vi.svg)
+
+Nhưng không phải thế. Câu hỏi về $p$ và $q$ nằm đối diện với câu hỏi về $q$ và $p$ qua đường chéo, như người đứng trước gương. Và phần lớn các ô trong gương có cùng màu với ô thật. Bảng có $91$ cặp số nguyên tố thì ở $63$ cặp, hai câu trả lời giống nhau. Nếu tung đồng xu thì chỉ được chừng $45$ cặp.
+
+Ở $28$ cặp còn lại, hai câu trả lời trái ngược, mà những cặp này cũng không nằm lung tung. Các hàng $5$, $13$, $17$, $29$, $37$ và $41$ không có vòng tròn nào. Tám hàng kia thì có vòng tròn ở đúng những chỗ mà hai trong tám số ấy gặp nhau. Các số $5,13,17,29,37,41$ có gì chung? Đem chia cho $4$ thì số nào cũng dư $1$. Còn tám số kia, $3,7,11,19,23,31,43,47$, đều dư $3$.
+
+| $p$ chia 4 dư | $q$ chia 4 dư | Hai câu trả lời |
+|:---:|:---:|:---|
+| 1 | 1 | giống nhau |
+| 1 | 3 | giống nhau |
+| 3 | 1 | giống nhau |
+| 3 | 3 | trái ngược |
+
+Số bảy chia cho $4$ dư $3$, số mười một cũng dư $3$. Hai người gác đồi đã giận nhau vì đúng một trong $28$ cặp mà bên nào cũng nói thật, vậy mà hai lời vẫn trái nhau.
+
+Đến lúc này giáo sư Abel mới cho biết tên. Với hai số nguyên tố lẻ khác nhau $p$ và $q$, hai câu trả lời giống nhau, trừ khi cả hai số chia cho $4$ đều dư $3$, lúc ấy chúng trái ngược. Đó là **luật tương hỗ bậc hai**: "bậc hai" vì nói về bình phương, "tương hỗ" vì bên này hỏi bên kia và bên kia hỏi lại. Viết gọn trong một dòng:
+
+$$\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}.$$
+
+Vế trái bằng $1$ khi hai câu trả lời giống nhau và bằng $-1$ khi chúng khác nhau. Vế phải chỉ cần biết số mũ chẵn hay lẻ. Bỏ vạch $0$ đi thì $\frac{p-1}2$ là một nửa số vạch còn lại. Khi $p$ chia cho $4$ dư $1$, số vạch còn lại chia hết cho bốn nên một nửa của nó là số chẵn: với $13$ là $6$. Khi $p$ chia cho $4$ dư $3$ thì một nửa ấy là số lẻ: với $11$ là $5$. Mà một tích chỉ lẻ khi cả hai thừa số đều lẻ. Với $7$ và $11$ thì tích là $3\cdot5=15$, và $(-1)^{15}=-1$. Với $5$ và $11$ thì tích là $2\cdot5=10$, và $(-1)^{10}=1$.
+
+Oliver đã sẵn sàng tin luật này suốt đời. Giáo sư hỏi cậu còn bỏ sót bao nhiêu số nguyên tố. Oliver đành nhận là gần như tất cả. Truyện sau sẽ bắt đầu đi tìm một lý do đúng cho cả những số ấy. Còn bây giờ, ta hãy xem luật ấy làm được gì đã.
+
+## Đi xuống cầu thang
+
+Số $5$ có là số chính phương trên mặt $41$ vạch không? Có thể đi thử hai mươi bình phương. Cũng có thể lật ngược câu hỏi: $41$ có là số chính phương trên mặt $5$ vạch không? Số $5$ chia cho $4$ dư $1$ nên hai câu trả lời giống nhau. Trên mặt nhỏ, $41$ dừng ở $1$, tức là $1\cdot1$. Câu trả lời là có, trên cả hai mặt. Quả thật $13\cdot13=169=5+4\cdot41$.
+
+Bây giờ hãy hỏi một câu mà đi bộ thì chẳng ai buồn trả lời: $219$ có là số chính phương trên mặt $383$ vạch không?
+
+Số $219=3\cdot73$ không phải số nguyên tố, mà luật chỉ nói về số nguyên tố. Vậy ta hỏi về $3$, hỏi về $73$, rồi nhân hai dấu với nhau. Việc này được phép, như ta đã biết từ Hang Tiếng Vọng ở chương trước, nhưng có một điều lạ: không nhân với không lại là có. Trên mặt bảy vạch, cả $3$ lẫn $5$ đều không phải số chính phương. Tích của chúng là $15$ dừng ở $1$, và $1$ thì phải.
+
+- Với $3$: cả $3$ và $383$ chia cho $4$ đều dư $3$, nên câu trả lời đổi ngược. Trên mặt ba vạch, $383$ dừng ở $2$, trên mặt này đó không phải số chính phương. Ngược với không là có.
+- Với $73$: số này chia cho $4$ dư $1$, nên câu trả lời giữ nguyên. Trên mặt $73$ vạch, $383$ dừng ở $18=2\cdot3\cdot3$. Thừa số $3\cdot3$ là số chính phương trên mọi mặt như thế, nên cho câu trả lời có. Vậy chỉ còn câu hỏi về số $2$.
+
+![Hình 4. Từ 383 đi xuống đến hai câu hỏi nhỏ. Mũi tên có dấu chéo thì đổi ngược câu trả lời.](figs/04-vi.svg)
+
+Câu hỏi cuối thì luật không trả lời được, vì $2$ không phải số lẻ. Số $2$ có quy tắc riêng, và $-1$, vạch đứng ngay trước $0$, cũng vậy. Ta đã gặp cả hai ở chương trước:
+
+| Trên mặt $p$ vạch | 3 | 5 | 7 | 11 | 13 | 17 | Quy tắc |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---|
+| $2$ là số chính phương? | không | không | có | không | không | có | có, nếu $p$ chia 8 dư 1 hoặc 7 |
+| $-1$ là số chính phương? | không | có | không | không | có | có | có, nếu $p$ chia 4 dư 1 |
+
+Mà $73=9\cdot8+1$, nên trên mặt ấy $2$ là số chính phương. Có nhân với có vẫn là có: $219$ là số chính phương trên mặt $383$ vạch. Đó là bình phương của số nào thì luật không nói. Oliver đi tìm đến tận tối: $169\cdot169=219+74\cdot383$.
+
+## Một số và mọi mặt đồng hồ
+
+Cũng có thể giữ nguyên con số và cho mặt đồng hồ thay đổi. Số vạch $p$ là số nguyên tố nào thì $3$ là số chính phương trên mặt $p$ vạch?
+
+Ta lại lật ngược và hỏi về $p$ trên mặt ba vạch. Chia $p$ cho ba: dư $1$ thì câu trả lời ở đó là có, dư $2$ thì là không. Rồi chia $p$ cho bốn: nếu dư $3$ thì lật ngược làm câu trả lời đổi theo. Biết $p$ chia mười hai dư bao nhiêu là biết cả hai số dư ấy. Thế là có thể xếp các số nguyên tố lên một chiếc đồng hồ mười hai giờ. Số nguyên tố lớn hơn $3$ chỉ đứng được ở $1$, $5$, $7$ hoặc $11$ giờ, vì ở các giờ khác, số nào cũng chia hết cho $2$ hoặc cho $3$.
+
+![Hình 5. Các số nguyên tố từ 5 đến 97 trên chiếc đồng hồ mười hai giờ. Ở một giờ và mười một giờ thì 3 là số chính phương, ở năm giờ và bảy giờ thì không.](figs/05-vi.svg)
+
+| Giờ của $p$ | Trên mặt 3 vạch, $p$ là số chính phương? | Lật ngược có đổi không? | Trên mặt $p$ vạch, $3$ là số chính phương? |
+|:---:|:---:|:---:|:---:|
+| 1 | có | không | có |
+| 5 | không | không | không |
+| 7 | có | có | không |
+| 11 | không | có | có |
+
+Số $97$ đứng ở một giờ, vậy $3$ là số chính phương trên mặt $97$ vạch, và quả thật $10\cdot10=3+97$. Số $101$ đứng ở năm giờ nên trên mặt $101$ vạch thì không. Nếu luật này đúng thì bốn giờ ấy trả lời thay cho mọi số nguyên tố lớn hơn $3$.
+
+## Con đường đã đi
+
+![Hình 6. Con đường đã đi.](figs/06-vi.svg)
+
+::: {.verse}
+**Hai số nguyên tố hỏi nhau**
+
+| Cứ chia cho $4$ mà xem:
+| có một bên dư một
+| thì hai lời giống nhau,
+| hỏi bên nào cũng tốt.
+|
+| Cả hai cùng dư ba,
+| là hai lời trái ngược.
+| Ông bảo có, bà không,
+| vẫn uống trà chung được!
 :::
 
-Nhà của người gác đồi thứ ba có cửa trước, nhưng không đi được cửa ấy, vì sau cửa toàn là thừng.
+Alice đề nghị cử một người sang báo cho bà Quennadom biết là xưa nay bà vẫn đúng. Như thế, ông Pirrakarr nói, cũng có nghĩa là xưa nay ông vẫn đúng, mà đã đúng thì việc gì phải lội qua sương mù.
 
-Họ vào bằng lối bếp. Trong bếp cũng có thừng. Nó nằm từng cuộn trên giá, ở chỗ nhà người ta xếp bát đĩa. Nó vắt trên lưng ghế. Nó leo lên cầu thang, lại leo xuống ở phía bên kia, và hết ở trong lòng một ông thấp và vuông, râu bạc, mà bộ râu cũng tết lại như thừng.
-
-"Hai trăm mười tám rưỡi," ông nói, không ngẩng lên. "Đợi đã."
-
-Họ đợi. Euclid đặt một chân lên một cái gì vừa động đậy.
-
-"Hai trăm mười chín," ông nói. Ông cắn đứt một sợi chỉ. "Sải tay. Xong. Chào buổi sáng. Sáu chân người, bốn chân mèo, năm trong số đó dính bùn. Tôi là Pirrakarr."
-
-"Chúng cháu cần một sợi thừng ạ," Alice nói. Giọng cô vẫn còn khàn. Cái hang đã giữ một phần giọng của cô, mà hang thì không gửi trả đồ. "Cho quả chuông thứ tư. Thứ Bảy nó phải kêu."
-
-"Tôi biết nó cần gì. Nó cần hai trăm mười chín sải." Ông đặt tay lên cuộn thừng gần nhất. "Mười một năm. Mỗi năm hai mươi sải, riêng năm đầu hụt một, vì hồi ấy tôi giận quá, kéo mạnh tay."
-
-"Ông bện thừng cho quả chuông thứ tư *mười một năm* rồi ạ?" Oliver hỏi. "Ông biết trước là dây cũ sẽ đứt sao?"
-
-"Không. Nhưng đã không nói chuyện với nhau thì cũng phải làm việc gì chứ."
-
-![Hình 1. Ngôi nhà trên quả đồi thứ ba. Pirrakarr vừa bện xong sải cuối cùng.](figs/1-house.svg)
-
-## Cái mũ
-
-Phải một lúc lâu họ mới nghe hết chuyện, vì ông Pirrakarr kể gì cũng kể bằng số, và ông bắt đầu từ số ghế trong nhà.
-
-Trên quả đồi thứ ba có năm gian hang. Chúng cũng giống hang của anh chăn dê: mình gọi một số, hang nhân số ấy với chính nó, vứt số của hang đi, và cổng mang phần còn lại thì mở. Hang của ông đếm theo 3, 5, 11, 13 và 73. Trên quả đồi thứ tư, bên kia thung lũng, cũng có những gian hang, và chúng là của bà Quennadom, người giữ quả chuông. Hang của bà là 7, 17, 19 và 23, rồi còn một gian rất lớn.
-
-"Hồi trước, Chủ nhật nào chúng tôi cũng gặp nhau dưới thung lũng," ông Pirrakarr nói. "Chúng tôi có một cái mũ. Trong mũ là mấy mảnh giấy. Tôi rút một hang của tôi, bà ấy rút một hang của bà ấy. Rồi chỉ có *một* câu hỏi. Số của hang anh có mở được cổng nào trong hang tôi không? Tôi về nhà gọi, bà ấy về nhà gọi. Chủ nhật sau hai người cùng nói một lúc, có hay không."
-
-"Chơi ăn gì ạ?" Oliver hỏi.
-
-"Ăn mứt."
-
-Bốn Chủ nhật liền hai người nói giống nhau. Năm và mười bảy: không và không. Mười ba và hai mươi ba: có và có. Năm và bảy, không và không. Bảy mươi ba và mười chín, có và có.
-
-"Thế là chúng tôi biết rồi," ông Pirrakarr nói. "Cùng một câu hỏi thì cùng một câu trả lời. Đến Chủ nhật thứ năm thì ra số mười một của tôi và số bảy của bà ấy. Tôi gọi. Một, bốn, chín, năm, ba. Rồi nó quay về nhà theo đường cũ. Không có bảy. Tôi nói *không*." Ông siết một cái nút. "Còn bà ấy nói *có*."
-
-"Vậy là có một người sai," Oliver nói.
-
-"Tôi biết đếm."
-
-"Vậy là *bà ấy* sai ạ?"
-
-"Bà ấy bảo tại tôi gọi nhỏ quá. Ngay trước mặt hũ mứt!" Bộ râu của ông run lên. "Bà ấy nghe ra một con số không hề có, thế mà tôi lại là người không biết gọi. Từ hôm đó tôi bện thừng."
-
-Nghe rõ tiếng đồng hồ trên tường. Dưới đồng hồ có ba cái áo treo trên ba cái đinh, và chúng được treo xa nhau đến mức mỗi khoảng trống đều vừa thêm một cái nữa.
-
-"Ông cho chúng cháu mượn sợi thừng nhé," Alice nói. "Cháu xin ông."
-
-"Mang sang bằng cách nào? Đường qua hang ngập nước rồi." Ông đứng dậy và dẫn họ ra cửa sổ. Ngoài kia là một sườn dốc đầy đá, và dưới đám đá là sương mù. Sương nằm trong thung lũng như sữa trong bát. "Chỉ còn đường qua đồi của bà ấy, mà đường ấy phải đi qua gian hang lớn. Đồ vật cũng như người. Vật nào phải qua đúng cổng mang số của nó, không thì thôi. Gian ấy đếm theo ba trăm tám mươi ba. Thừng thì hai trăm mười chín sải."
-
-"Thế thì ông cắt bớt đi một đoạn," Oliver nói.
-
-Ông Pirrakarr nhìn cậu như thể cậu vừa bảo cắt bớt một đoạn của con mèo.
-
-"Tôi phải vác mười một năm này đi cả một ngày trong sương," ông nói chậm rãi. "Trước khi nhấc cuộn đầu tiên lên, tôi muốn biết bên ấy cổng 219 có mở không. Mà *bà ấy* nói thì tôi không tin."
-
-## Sổ của ông và phía của bà
-
-Ông có một quyển sổ. Trong sổ là tất cả những gì ông đã gọi trong năm gian hang, từ hồi ông bắt đầu với tới hòn đá gọi. Ông mở trang có những con số của bà. Viên sỏi trắng là có, viên sỏi đen là không.
-
-"Cả số ba trăm tám mươi ba nữa ạ?" Oliver hỏi.
-
-"Sao lại không? Ở hang *tôi* thì nó bé tí. Vào hang ba, nó là số hai. Chỉ cần gọi tìm số hai thôi."
-
-"Nhưng mình cần chiều ngược lại," Alice nói. "Số hai trăm mười chín ở hang *bà ấy*. Bên ấy có bao nhiêu cổng mở được ạ?"
-
-"Một trăm chín mươi mốt," giáo sư nói. Nãy giờ ông đếm mấy cuộn thừng trên cầu thang cho vui. "Ai không may thì phải gọi một trăm chín mươi mốt lần."
-
-Alice đưa tay lên cổ.
-
-"Không cần đâu ạ," lát sau cô nói. "Bà ấy cũng có những hang nhỏ. Mấy hang ấy mình làm được ngay ở đây, trên *giấy*, không tốn tí giọng nào. Rồi mình đặt cạnh sổ của ông. Em cá là chỗ nào cũng giống nhau, và hôm ấy bà *chỉ* nghe nhầm thôi."
-
-Thế là họ làm các hang của bà trên bàn bếp, trên cuộn thừng nào phẳng nhất. Hang bảy thì nhanh lắm. Một, bốn, hai, rồi về nhà. Mười một vào đấy là bốn. Có. Họ nhìn nhau.
-
-"Ông nên ngồi xuống thì hơn ạ," Oliver nói.
-
-Ông Pirrakarr không ngồi. Ông cúi xuống tờ giấy và lẩm nhẩm gọi các số, một lượt, hai lượt, rồi ba lượt. Một. Bốn. Hai. Mười một, bớt bảy. *Bốn.* "Bà ấy không nói dối," ông nói với sợi thừng. Rồi rất lâu sau: "Nhưng tôi cũng không."
-
-"Vậy là một trong hai cái có lỗi ở đâu đó," Alice nói. "Mấy cái khác sẽ giống nhau cho mà xem."
-
-Chúng không giống nhau. Làm xong bốn hang của bà thì được hai mươi ô nhỏ, mỗi ô hai viên sỏi. Ở mười bốn ô hai viên cùng màu, còn ở sáu ô thì không.
-
-![Hình 2. Hai quyển sổ trong một bảng. Trong mỗi ô, bên trái là điều ông nghe, bên phải là điều bà nghe. Cột cuối cùng còn trống ở phía bà.](figs/2-table.svg)
-
-"Lung tung cả," Alice nói. Cô thất vọng. Giá có ai chịu cá với cô thì cô đã thua. "Hai mươi ô sai sáu. Như thể có người vung đại ra."
-
-Oliver buộc một mẩu chỉ đỏ quanh từng ô không khớp. Cậu làm thế vì ở đây nhiều chỉ quá, và vì tay cậu thích có việc. Ba với bảy. Ba với mười chín. Ba với hai mươi ba. Mười một với bảy...
-
-Trước khi đọc tiếp, bạn nhìn cái bảng đã. Những ô đỏ nằm ở đâu? Và nếu là bạn thì bạn viết gì vào cột còn trống?
-
-## Những cánh cửa sau
-
-"Không lung tung đâu," Oliver nói. "Chỉ có hai hàng thôi. *Ba* và *mười một*. Số năm chẳng cãi nhau với ai. Số mười ba cũng thế." Ngón tay cậu chạy xuống. "Mà cũng chỉ có ba cột. Số mười bảy cũng không cãi nhau. Phải có hai người thì mới cãi nhau được!"
-
-"Nhưng ba với mười một thì bị làm sao?" Alice hỏi.
-
-"Và chúng dính gì đến bảy, mười chín với hai mươi ba?"
-
-Họ thử theo số lớn số nhỏ, không phải. Họ thử theo chữ số cuối, cũng không phải. Giáo sư đã cúi xuống chỗ Euclid. Nó thò một chân vào cuộn thừng và không rút ra được.
-
-"Hang mười một có cửa sau không nhỉ?" ông hỏi. "Ông hỏi vì thấy ở đây có gió lùa."
-
-"Không ạ," Oliver đáp ngay. Chuyện ấy là từ hôm thứ Tư, với tấm bản đồ. Cửa sau là cánh cổng cuối cùng, cổng của số *trừ một*, và nó chỉ mở được nếu hang dư một: cứ vứt từng số bốn đi thì còn lại một. "Mười một thì dư ba. Vậy là cửa đóng. Ba cũng thế. Không có số bốn nào, còn ba." Cậu dừng lại, miệng vẫn há. "*Bảy!* Dư ba! Mười chín, mười sáu với ba. Hai mươi ba, hai mươi với ba!"
-
-"Còn những số kia?" Alice đã theo kịp. "Năm dư một. Mười ba, mười bảy. Bảy mươi hai với một. Cửa sau đều mở!"
-
-"Vậy là chỉ khi cửa sau của *cả hai* đều đóng thì mới cãi nhau," Oliver nói. "Chỉ cần một trong hai hang có cửa sau mở thì hai bên nói giống nhau. Còn cả hai cùng đóng thì nói ngược nhau. *Lúc nào cũng thế.*" Cậu nhìn ông Pirrakarr. "Ông không sai, mà bà ấy cũng không. Chỉ tại đúng số mười một của ông và số bảy của bà. Giá hôm ấy ông rút số mười ba thì ông có mứt rồi."
-
-Ông Pirrakarr không nói gì. Nhìn thì biết ông đang đếm mười một năm.
-
-## Hai trăm mười chín
-
-Sau đó thì cột trống điền rất nhanh. Ba trăm tám mươi ba là ba trăm tám mươi với ba. Cửa sau đóng. Ở các hàng năm, mười ba và bảy mươi ba, họ chỉ việc chép điều có trong sổ của ông. Ở hàng ba và hàng mười một thì chép ngược lại.
-
-"Nhưng không có hàng nào cho hai trăm mười chín," Alice nói.
-
-"Nó có phải số nguyên tố đâu." Oliver đang đà hăng. "Hai với một với chín là mười hai, vậy trong đó có số ba. Ba lần bảy mươi ba. Mà có nhân có là có. Trong hang mình học rồi."
-
-"Vậy số ba trước. Vào hang ba của ông, ba trăm tám mươi ba là số hai. Là không. Hai cửa sau đều đóng, nên bên kia thì ngược lại."
-
-"*Có!* Còn số bảy mươi ba. Vào đó thì ba trăm tám mươi ba là mười tám."
-
-"Hai mươi ba lần hai mươi ba," ông Pirrakarr nói. "Vứt đi bảy lần bảy mươi ba. Mười tám. Cái ấy tôi gọi rồi." Đây là lần đầu tiên ông giúp. "Có."
-
-"Mà bảy mươi ba có cửa sau, nên bên kia cũng là có." Alice đập tay xuống bàn, một cuộn thừng rơi xuống đất. "Có với có! Cổng 219 mở! Trong một gian hang mình *chưa hề* đặt chân đến! Mà không ai phải gọi tiếng nào!"
-
-![Hình 3. Câu hỏi được quay ngược lại như thế nào. Số lớn thành số nhỏ, vì bây giờ được phép vứt đi.](figs/3-turn.svg)
-
-::: {.play #two-books}
-![](figs/play-still.svg)
-
-**Câu trả lời từ phía bên kia.** Bạn rút một hang của ông và một hang của bà. Bạn thấy ông nghe được gì ở hang mình. Còn bà thì nghe được gì? Bạn nói giống nhau hay ngược nhau, rồi gian hang sẽ cho biết bạn có đúng không. Nếu chơi trên giấy, bạn lấy hang 13 của ông và hang 29 của bà. Vào hang ông, 29 là số 3, và đó là có. Rồi hang 11 của ông và hang 31 của bà, ở đấy 31 là số 9.
-:::
-
-Ông Pirrakarr đã mặc áo khoác vào. Tay ông đã đặt lên cuộn thừng đầu tiên. Rồi ông lại cởi áo ra.
-
-"Các cháu thử mấy cái rồi?" ông hỏi.
-
-"Hai mươi ạ," Alice nói. "Cả hai mươi đều khớp."
-
-"Tôi có bốn." Ông treo áo lên đinh, đúng vào giữa khoảng trống của nó. "Bốn Chủ nhật, cả bốn đều khớp. Bảo cá cả cái nhà tôi cũng cá. Rồi đến Chủ nhật thứ năm." Ông ngồi xuống giữa đám thừng. "Danh sách không phải là lý do. Danh sách chỉ cho biết mọi chuyện đã êm đẹp được bao lâu. Tìm cho tôi một lý do, tôi sẽ vác thừng sang. Vác hết."
-
-"Nhưng nó *đúng* mà," Oliver nói.
-
-"Hồi ấy cũng đúng," ông Pirrakarr nói. "Đến cái thứ tư."
+Nhưng còn một điều làm hai bạn không yên. Làm sao mặt đồng hồ bảy vạch lại biết chuyện trên mặt mười một vạch? Muốn hiểu thì phải xem câu trả lời "có" hay "không" từ đâu mà ra. Vì thế câu hỏi cho ngày mai là: trên mặt đồng hồ có thứ gì đếm được, mà đếm xong là biết có hay không, chẳng cần tìm một số chính phương nào?
 
 ## Bí mật toán học
 
-Cho một số nguyên tố lẻ $p$ và một số $a$ không chia hết cho $p$. Đặt $\left(\frac{a}{p}\right)$ bằng $1$ nếu $a$ là số chính phương modulo $p$, và bằng $-1$ nếu không phải. Đó là *ký hiệu Legendre*, tức là viên sỏi trắng và viên sỏi đen. Quy tắc của Oliver là **luật thuận nghịch bậc hai**. Với hai số nguyên tố lẻ khác nhau $p$ và $q$, ta có
+> **Số chính phương trên mặt đồng hồ:** cho $p$ là số nguyên tố lẻ. Số $a$ không chia hết cho $p$ gọi là **thặng dư bậc hai** modulo $p$ nếu có $x$ để $a\equiv x^2\pmod p$. Nếu không có $x$ như thế thì $a$ là phi thặng dư bậc hai. **Ký hiệu Legendre** $\left(\frac ap\right)$ bằng $1$ với thặng dư bậc hai, bằng $-1$ với phi thặng dư bậc hai, và bằng $0$ nếu $p$ là ước của $a$.
+>
+> **Luật tương hỗ bậc hai:** với hai số nguyên tố lẻ khác nhau $p$ và $q$,
+> $$\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}.$$
+> Vậy hai ký hiệu bằng nhau, trừ khi $p\equiv q\equiv3\pmod 4$, lúc ấy chúng trái dấu.
+>
+> **Hai quy tắc bổ sung:** $\left(\frac{-1}p\right)=1$ khi và chỉ khi $p\equiv1\pmod4$, còn $\left(\frac2p\right)=1$ khi và chỉ khi $p\equiv1$ hoặc $7\pmod8$.
+>
+> **Ví dụ với một số ở trên:** với số nguyên tố $p>3$, $\left(\frac3p\right)=1$ khi và chỉ khi $p\equiv1$ hoặc $11\pmod{12}$.
 
-$$\left(\frac{p}{q}\right)\left(\frac{q}{p}\right)=(-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}}.$$
+Dấu $a\equiv b\pmod p$, đọc là "$a$ đồng dư với $b$ modulo $p$", nghĩa là $a$ và $b$ dừng ở cùng một vạch trên mặt $p$ vạch. Ở đây luật mới chỉ được phát biểu, chưa được chứng minh.
 
-Số ở vế phải chỉ bằng $-1$ khi cả hai nửa đều lẻ, và điều đó xảy ra đúng khi $p$ và $q$ cùng dư 3 khi chia cho 4. Khi ấy hai câu trả lời ngược nhau. Trong mọi trường hợp khác, chúng giống nhau.
+## Sổ tay của Alice
 
-**Tính bằng luật này thế nào.** Với sợi thừng thì
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $\left(\frac ap\right)$ | Một chữ "có" hoặc "không", bên dưới là mặt đồng hồ | Hỏi "có là số chính phương không" bằng một dấu, không phải phân số |
+| Hai câu hỏi | Hai ngọn đồi gọi nhau | Hiểu vì sao cả hai người đều đúng |
+| Luật của hai ngọn đồi | Cái bảng tự soi gương | Đổi câu hỏi này thành câu hỏi kia |
+| Cả hai chia cho $4$ đều dư 3 | Những vòng tròn trong bảng | Trường hợp duy nhất hai câu trả lời trái nhau |
+| Tách, lật, đi vòng | Cầu thang từ 383 đi xuống | Trả lời mà không cần tìm số nào |
+| Giữ con số, đổi mặt đồng hồ | Chiếc đồng hồ mười hai giờ | Một quy tắc cho mọi số nguyên tố |
 
-$$\left(\frac{219}{383}\right)=\left(\frac{3}{383}\right)\left(\frac{73}{383}\right).$$
+## Thử nghĩ xem
 
-$$\left(\frac{3}{383}\right)=-\left(\frac{383}{3}\right)=-\left(\frac{2}{3}\right)=1.$$
+1. Số $29$ có là số chính phương trên mặt $43$ vạch không? Ở mỗi bước, hãy nói vì sao câu trả lời giữ nguyên hay đổi ngược.
+2. Vì sao hai câu hỏi về $23$ và $47$ phải có hai câu trả lời khác nhau? Câu nào nhìn ra ngay được?
+3. Với những số nguyên tố $p$ nào thì $5$ là số chính phương trên mặt $p$ vạch? Vì sao ở đây chỉ cần đồng hồ năm giờ, còn với $3$ phải cần mười hai giờ?
 
-$$\left(\frac{73}{383}\right)=\left(\frac{383}{73}\right)=\left(\frac{18}{73}\right)=1.$$
-
-Cái lợi nằm ở chỗ quay ngược. Quay xong thì số lớn ở trên, và ta được vứt bớt cho đến khi nó nhỏ. Luật không nói tiếng gọi *nào* mở cổng. Nó chỉ nói rằng có một tiếng như thế.
-
-**Một hang thay cho mọi hang.** Nếu hỏi cổng 3 mở được ở những hang nào thì phải vào vô số hang. Có luật rồi thì ta hỏi ngay trong hang ba, và hang ấy có hai cổng. Kết quả: 3 là số chính phương modulo một số nguyên tố $p>3$ đúng khi $p$ chia 12 dư 1 hoặc 11. Còn 5 là số chính phương modulo $p$ đúng khi $p$ tận cùng bằng 1 hoặc 9.
-
-Một danh sách hai mươi dòng không phải là chứng minh, chuyện này ông Pirrakarr có lý. Chương này có hai chứng minh, một ở 4.2 và 4.3, một ở 4.4 và 4.5.
-
-## Thử tại nhà: gian hang trên bàn
-
-Bạn viết các số từ 0 đến 12 lên giấy rồi xếp thành vòng tròn. Đó là hang 13. Bình phương từng số từ 1 đến 6, vứt các số mười ba đi, và đặt một hạt đậu lên số còn lại. Bạn có sáu hạt đậu. Bây giờ làm như thế với vòng 17 và tám hạt đậu. Trên số 4 ở vòng thứ nhất có đậu không? Đó là số 17. Còn trên số 13 ở vòng thứ hai? Rồi bạn lấy 7 và 11, và tự mình xem cái gì đã khiến hai người im lặng mười một năm.
-
-## Câu đố
-
-1. Trong hang 103 có tiếng gọi nào mở được cổng 5 không? Bạn quay ngược câu hỏi lại.
-2. Số 7 có là số chính phương modulo 19 không? Còn 19 modulo 7?
-3. Dưới gầm cầu thang ông Pirrakarr còn gian hang thứ sáu, đếm theo 29. Nó có thể cãi nhau với những hang nào của bà?
-
-::: answers
-**1.** Không. 5 dư một nên hai câu trả lời giống nhau. 103 vào hang 5 là số 3, mà ở đấy chỉ có 1 và 4 mở. **2.** Cả hai đều dư ba, nên hai câu trả lời ngược nhau. 19 vào hang 7 là số 5, và đó là không. Vậy 7 là số chính phương modulo 19. Đúng thế, $8\cdot 8=64$, bỏ 57 thì còn 7. **3.** Không hang nào. 29 dư một, cửa sau của nó mở.
+::: {.answers}
+**Lời giải.** 1. Không. Số $29$ chia cho $4$ dư $1$, nên lật ngược mà câu trả lời giữ nguyên, và ta hỏi về $43$ trên mặt $29$ vạch. Số này dừng ở $14=2\cdot7$. Ở đó $2$ không phải số chính phương vì $29$ chia cho $8$ dư $5$, còn $7$ thì phải, vì $6\cdot6=7+29$. Không nhân với có là không. 2. Cả hai số chia cho $4$ đều dư $3$. Trên mặt $23$ vạch, số $47$ dừng ở $1$, và đó là số chính phương. Vậy $23$ không phải số chính phương trên mặt $47$ vạch. 3. Với $p=5$ thì không, vì $5$ dừng ở $0$. Với các số khác: có, nếu $p$ chia cho $5$ dư $1$ hoặc $4$. Số $5$ chia cho $4$ dư $1$, nên lật ngược lúc nào câu trả lời cũng giữ nguyên, và $p$ chia cho $4$ dư bao nhiêu không còn quan trọng nữa.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chẳng ai bện một sợi dây chuông suốt mười một năm, và sợi thừng thì mặc kệ người ta gọi chiều dài của nó là gì. Nhưng hai người mười một năm không nói chuyện với nhau, vì cả hai đều đúng, thì gần như làng nào cũng có.
+**Một năm bị giày vò.** Tháng 3 năm 1795, Carl Friedrich Gauss tìm ra luật này nhờ thử với các con số, giống như Alice và Oliver. Có bảng số rồi, ông vẫn chưa yên. Về sau ông viết: "Suốt một năm trời, định lý này giày vò tôi và ngốn hết sức lực của tôi." Ngày 8 tháng 4 năm 1796 ông có được chứng minh, khi mới mười tám tuổi. Ông gọi luật này là định lý vàng, cả đời quay lại với nó, và công bố sáu chứng minh. Những người khác tiếp tục, và một danh sách trên mạng đã đếm được $266$.
 
-## Trên bến tàu
+*Nguồn: bài điểm sách bản tiếng Anh của "Disquisitiones Arithmeticae", Canadian Mathematical Bulletin; Warnock, "Investigating Proofs of the Quadratic Reciprocity Law", Georgia College; S. Wright, "Quadratic Residues and Non-Residues: Selected Topics", arXiv 1408.0235.*
 
-Họ được ngủ trên đống thừng. Nó mềm hơn vẻ ngoài, và nằm trong đó hơi giống nằm trong tổ.
+**Người để lại ký hiệu.** Euler đã gặp luật này từ trước, và năm 1785 Adrien-Marie Legendre phát biểu nó theo dạng ta dùng ngày nay. Ông cũng nghĩ ra ký hiệu để nói luật ấy cho thật gọn. Nhưng chứng minh của ông có một lỗ hổng: ở một chỗ ông cần đến những số nguyên tố thuộc một loại nhất định, không chỉ ra được là có những số như thế, và chính ông cũng thừa nhận điều ấy. Vậy nên ký hiệu mang tên ông, còn chứng minh đầy đủ đầu tiên thuộc về một chàng trai mười tám tuổi.
 
-"Ông ấy có lý, anh ạ," Alice nói vào bóng tối. "Em cũng sẽ cá là *lúc nào cũng giống nhau*. Mà em cá rồi còn gì."
-
-"Nhưng cái của anh thì đúng," Oliver nói.
-
-"Anh chỉ biết là nó êm đẹp đến hai mươi."
-
-Dù vậy Oliver vẫn chép nó vào lớp lót của cái mũ, bên cạnh đường đi của cô bé số 2. Cậu viết cho có vần, để nó khỏi tuột đi đâu mất.
-
-::: verse
-| Cửa sau một phía mở ra,
-| hai bên cùng nói thật là giống nhau.
-| Cả hai cùng đóng cửa sau,
-| bên ừ bên lắc, trách nhau làm gì.
-:::
-
-Lúc sáu giờ quả chuông thứ mười một đã kêu, rất cao và mảnh, từ đâu đó sau màn sương, và Alice đã gạch một dòng vào sổ. Bây giờ thì yên tĩnh. Chỉ dưới nhà vẫn còn người làm việc. Ông Pirrakarr đang cuốn thừng vào một cái trống gỗ.
-
-*Tách*, dưới ấy có tiếng. Một lúc sau lại: *tách*.
-
-"Cái gì thế nhỉ?" Oliver hỏi.
-
-"Cái trống," giáo sư nói từ cuộn thừng bên cạnh. "Hình như cứ quay trọn một vòng thì nó kêu tách."
-
-Oliver đếm theo. Cậu có định đếm đâu, nhưng ở trong nhà này ai rồi cũng đếm. Đến tiếng thứ bảy thì cậu ngủ mất.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Nói hai lần rồi mới có chứng minh**
-
-Luật này có ba người cha. Leonhard Euler là người đầu tiên phát biểu nó. Adrien-Marie Legendre phát biểu lại vào năm 1785, rồi về sau cho nó cái ký hiệu có hai dấu ngoặc và một gạch ngang. Ông cũng viết một chứng minh. Chứng minh ấy cần vài số nguyên tố giúp việc, và chính ông thừa nhận rằng ông không chỉ ra được vì sao lúc nào cũng có chúng. Carl Friedrich Gauss là người đầu tiên có chứng minh đầy đủ, năm 1796, khi còn là sinh viên. Ông gọi nó là định lý vàng, và cứ quay lại với nó hết lần này đến lần khác.
-
-*Nguồn: MacTutor History of Mathematics, "Adrien-Marie Legendre"; S. Wright, "Quadratic Residues and Non-Residues: Selected Topics", arXiv 1408.0235, chương 3.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Có và không từ trên trời**
-
-Một số vệ tinh GPS phát một tín hiệu tên là L1C. Nó được dựng từ một dãy dài gồm số không và số một, và dãy ấy làm giống hệt quyển sổ của một người gác hang. Lấy số nguyên tố 10223. Ở vị trí $t$ ghi số 1 nếu trong hang 10223 có tiếng gọi cho $t$, còn không thì ghi số 0. Tài liệu chính thức gọi nó là "dãy Legendre". Mỗi vệ tinh có một mã riêng: người ta đặt dãy chồng lên chính nó, dịch đi một số vị trí nhất định, rồi so hai dãy. Vậy là ở tít trên đầu chúng ta, một nửa số cổng vẫn đóng, và nhờ thế mà ta tìm được đường.
-
-*Nguồn: "IS-GPS-800J, NAVSTAR GPS Space Segment/User Segment L1C Interface", 2022, mục 3.2.2.1.1.*
-:::
-
-::: links
-**Truyện sau:** 4.2, *Người gác đếm những nửa sai phía*, nơi cái trống kêu bảy tiếng, còn có người chỉ đếm đến ba mà cũng đúng.
-
-**Quay lại:** T1 3.3, *Hai cánh cổng đặc biệt*, nơi ông Karrdom mang đến tấm bản đồ có những cửa sau.
-
-**Bưu thiếp từ ga C9** (Mật mã học): *"Alice thân mến, ở đây ai cũng đến hỏi trước một cánh cửa, và không ai được nghe câu trả lời. Bạn sẽ thích cho mà xem. Nhớ mang theo giọng nhỏ. Edmund & Sons, chi nhánh Lỗ Khóa."*
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Oliver thân mến, hai mươi lần là khởi đầu tốt. Chúng tôi có một cái giá để những thứ đã êm đẹp đến một con số nào đó. Cái giá ấy dài lắm. Edmund & Sons, chi nhánh Vì Sao."*
-
-**Trong Math3 Handbook:** T1, mục 4.1, định lý `thm:rcp-reciprocity`, mệnh đề `prop:rcp-three-five` và ví dụ `ex:rcp-219`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Adrien-Marie Legendre", MacTutor; S. Wright, sách đã dẫn.*
