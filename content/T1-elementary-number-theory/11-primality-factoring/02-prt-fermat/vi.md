@@ -83,11 +83,13 @@ Kế tiếp là số $561$. Đó là một con số rất có nền nếp. $2^{5
 **Trò giỏi nhất lớp**
 
 | Hỏi câu nào cũng thuộc bài,
-|     Huy hiệu ba lớp trải dài ngực anh.
+|     Đeo ba lớp sắt trải dài ngực anh.
 | Cúi chào một cái thật nhanh,
 |     Lăn ra ba mảnh, tan tành áo hoa.
-| Bác gác cúi xuống nhặt qua:
-|     Mười bảy, mười một, còn ba dưới bàn.
+| Bác thò tay xuống nhặt qua:
+|     Số ba, mười một, còn xa một phần.
+| Phần kia lăn tới cạnh chân,
+|     Nhìn ra mười bảy, tần ngần chưa lên.
 :::
 
 ![Hình 5. Số 561 sau khi cúi chào. Ba mảnh là 3, 11 và 17.](figs/05-vi.svg)
@@ -118,8 +120,8 @@ Oliver hỏi thế cơ số $3$ thì sao. Hỏi vặn thế là đúng chỗ. $3
 | Số nào chẳng nói "một" đâu,
 |     Mời về, khỏi phải hỏi câu thứ nhì.
 | Còn như nói "một", khoan đi,
-|     Nguyên tố nói vậy, giả thì cũng theo.
-| Huy hiệu nào khó gì đeo,
+|     Thật thì nói thế, giả thì nói theo.
+| Tấm huy hiệu ấy ai đeo,
 |     Đeo rồi vẫn phải dõi theo ít nhiều.
 :::
 
