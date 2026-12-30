@@ -71,7 +71,7 @@ Now we know what a miss of $1$ looks like from inside the tower. It is a floor w
 
 The piece that repeats is the **period**. For seven it has the length $4$: it is the four floors from $2$ to $5$. The denominator $1$ stands on the last of them, on floor $5$, and nowhere else. The pair with this miss stands one floor lower, on floor $4$. In general, if the period has the length $k$, the first pair with the miss $1$ or $-1$ stands on floor $k$.
 
-Must such a $1$ come for every $d$ that is not a square? Only finitely many numbers can stand on the floors, so one of them must come back. That was the end of the last chapter. But it could be some number from the middle. Here a second fact helps: the number on a floor also fixes the number on the floor below it. Chapter 7 of the handbook proves this, and we take it on trust. So if two floors have the same number, the floors below them have the same number too, and so on down to floor $2$. Therefore the number of floor $2$ comes back. It is made by turning over what is left on the ground floor, $\sqrt d$ without its whole part. So some higher floor leaves the same rest, and the number there is the root plus a whole number. Its denominator is $1$. **There is always an answer.**
+Must such a $1$ come for every $d$ that is not a square? Only finitely many numbers can stand on the floors, so one of them must come back. The last chapter showed this, with visitors and too few chairs. But it could be some number from the middle. Here a second fact helps: the number on a floor also fixes the number on the floor below it. Chapter 7 of the handbook proves this, and we take it on trust. So if two floors have the same number, the floors below them have the same number too, and so on down to floor $2$. Therefore the number of floor $2$ comes back. It is made by turning over what is left on the ground floor, $\sqrt d$ without its whole part. So some higher floor leaves the same rest, and the number there is the root plus a whole number. Its denominator is $1$. **There is always an answer.**
 
 Could there be answers that the tower does not show? A solution $x/y$ is extremely close to $\sqrt d$. Its distance is less than $1$ divided by $2y^2$. There is a law, proved in the same chapter, that a fraction as close as that must be one of the convergents. So each answer stands on some floor, and whoever climbs passes them all.
 
@@ -89,7 +89,7 @@ There is a shorter way for people with tired knees. The pair $(18,\ 5)$ has the 
 
 ## Floor twenty-two
 
-After this they knew how to read the drawing. The tower of $\sqrt{61}$ begins with $7$, and its period is $1,4,3,1,2,2,1,3,4,1,14$. That is eleven floors, an odd number. On floor $11$, somewhere near the henhouse, Alice found $(29{,}718,\ 3{,}805)$, and the miss was $-1$. On the twenty-second floor, under the pear tree, stood the other one:
+After this they knew how to read the drawing. The tower of $\sqrt{61}$ begins with $7$, and its period is $1,4,3,1,2,2,1,3,4,1,14$. That is eleven floors, an odd number. On floor $11$, somewhere near the henhouse, Alice found $(29{,}718,\ 3{,}805)$, which she knew from an old map, and the miss was $-1$. On the twenty-second floor, under the pear tree, stood the other one:
 
 $$1{,}766{,}319{,}049^2-61\cdot226{,}153{,}980^2=1$$
 

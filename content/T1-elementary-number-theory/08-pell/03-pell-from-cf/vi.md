@@ -71,7 +71,7 @@ Giờ ta đã biết độ lệch $1$ trông thế nào khi đứng trong tháp.
 
 Đoạn lặp lại gọi là **chu kỳ**. Chu kỳ của số bảy dài $4$, gồm bốn tầng từ tầng $2$ đến tầng $5$. Mẫu số $1$ đứng ở tầng cuối của chu kỳ, tức là tầng $5$, và chỉ ở đó thôi. Cặp số có độ lệch ấy thì đứng thấp hơn một tầng, ở tầng $4$. Nói chung, nếu chu kỳ dài $k$ thì cặp đầu tiên có độ lệch $1$ hoặc $-1$ đứng ở tầng $k$.
 
-Có phải hễ $d$ không phải số chính phương là số $1$ ấy sẽ đến? Chỉ có hữu hạn số có thể đứng ở các tầng, nên phải có một số quay lại. Đó là đoạn kết của chương trước. Nhưng biết đâu số quay lại là một số ở lưng chừng tháp. Ở đây ta cần thêm một điều nữa: số ở một tầng cũng quyết định luôn số ở tầng ngay dưới. Chương 7 của cuốn cẩm nang chứng minh điều này, còn ta tạm tin. Vậy nếu hai tầng có cùng một số thì hai tầng ngay dưới chúng cũng có cùng một số, cứ thế xuống tới tầng $2$. Cho nên số ở tầng $2$ phải quay lại. Mà số ấy có được là nhờ lật ngược phần còn lại ở tầng trệt, tức là $\sqrt d$ bỏ đi phần nguyên. Vậy trên cao có một tầng cũng còn lại đúng phần ấy, và số ở tầng đó là căn cộng một số nguyên. Mẫu của nó bằng $1$. **Bao giờ cũng có đáp số.**
+Có phải hễ $d$ không phải số chính phương là số $1$ ấy sẽ đến? Chỉ có hữu hạn số có thể đứng ở các tầng, nên phải có một số quay lại. Chương trước đã cho thấy điều này, với khách thì đông mà ghế thì ít. Nhưng biết đâu số quay lại là một số ở lưng chừng tháp. Ở đây ta cần thêm một điều nữa: số ở một tầng cũng quyết định luôn số ở tầng ngay dưới. Chương 7 của cuốn cẩm nang chứng minh điều này, còn ta tạm tin. Vậy nếu hai tầng có cùng một số thì hai tầng ngay dưới chúng cũng có cùng một số, cứ thế xuống tới tầng $2$. Cho nên số ở tầng $2$ phải quay lại. Mà số ấy có được là nhờ lật ngược phần còn lại ở tầng trệt, tức là $\sqrt d$ bỏ đi phần nguyên. Vậy trên cao có một tầng cũng còn lại đúng phần ấy, và số ở tầng đó là căn cộng một số nguyên. Mẫu của nó bằng $1$. **Bao giờ cũng có đáp số.**
 
 Liệu có đáp số nào mà ngọn tháp không cho thấy? Một đáp số $x/y$ nằm cực sát $\sqrt d$. Khoảng cách nhỏ hơn $1$ chia cho $2y^2$. Có một định lý, chứng minh ở cùng chương ấy, nói rằng phân số nào sát đến mức ấy thì phải là một giản phân. Thế nên mỗi đáp số đều đứng ở một tầng nào đó, và ai leo lần lượt từng tầng thì sẽ gặp tất cả.
 
@@ -89,7 +89,7 @@ Ai mỏi gối thì có đường tắt. Cặp $(18;\ 5)$ có độ lệch $-1$,
 
 ## Tầng hai mươi hai
 
-Sau đó thì hai bạn đọc được bức vẽ. Tháp của $\sqrt{61}$ bắt đầu bằng $7$, và chu kỳ là $1$; $4$; $3$; $1$; $2$; $2$; $1$; $3$; $4$; $1$; $14$. Mười một tầng, một số lẻ. Ở tầng $11$, quãng gần chuồng gà, Alice tìm được $(29\,718;\ 3805)$, với độ lệch $-1$. Còn ở tầng hai mươi hai, dưới gốc lê, là cặp kia:
+Sau đó thì hai bạn đọc được bức vẽ. Tháp của $\sqrt{61}$ bắt đầu bằng $7$, và chu kỳ là $1$; $4$; $3$; $1$; $2$; $2$; $1$; $3$; $4$; $1$; $14$. Mười một tầng, một số lẻ. Ở tầng $11$, quãng gần chuồng gà, Alice tìm được $(29\,718;\ 3805)$, cặp số cô từng gặp trên một tấm bản đồ cũ, với độ lệch $-1$. Còn ở tầng hai mươi hai, dưới gốc lê, là cặp kia:
 
 $$1\,766\,319\,049^2-61\cdot226\,153\,980^2=1$$
 
