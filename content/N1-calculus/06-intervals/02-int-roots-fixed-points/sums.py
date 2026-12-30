@@ -1,60 +1,77 @@
-"""Every number of N1 6.2 that a reader can check: the book of hours, the meeting of the two days, and the fixed points."""
-import runpy
+"""Every number of N1 6.2 that a reader can check: two walks, a rope, a polynomial and a round walk."""
 from fractions import Fraction as F
-from math import sqrt
-from pathlib import Path
+from math import cos
 
-path = runpy.run_path(str(Path(__file__).parent.parent/'01-int-ivt'/'sums.py'))
-H, places = path['H'], path['places']
-POLES = [0, 16, 32, 48, 64]
-
-
-def clock(s):
-    a, b = s.split(':')
-    return int(a)*60+int(b)
+# metres from the bridge at each hour. Monday goes up, Tuesday goes down and is at the bridge at half past twelve
+UP = {8: 0, 9: 700, 10: 1300, 11: 1600, 12: 1600, 13: 2100, 14: 2500, 15: 2900, 16: 3200}
+DOWN = {8: 3200, 9: 2600, 10: 1900, 11: 1000, 12: 300, F(25, 2): 0, 16: 0}
+LONG = 10                                                                        # the rope, in metres
+ROUND = {0: 1000, 1: 1120, 2: 1080, 3: 940, 4: 1000}                             # height in metres at each kilometre of the Sunday walk
 
 
-UP = [clock(s) for s in ('8:00', '9:40', '12:10', '14:00', '16:00')]          # Monday, at the poles from below to above
-DOWN = [clock(s) for s in ('12:30', '11:25', '10:20', '9:10', '8:00')]        # Tuesday, at the same poles
-SOUP = (clock('10:10'), clock('11:10'))                                       # Monday in the hut; the book does not say it
+def between(table, x):
+    """The value at x, when it changes evenly from one entry of the table to the next."""
+    keys = sorted(table)
+    for a, b in zip(keys, keys[1:], strict=False):
+        if a <= x <= b:
+            return table[a] + (F(x) - a) / (F(b) - a) * (table[b] - table[a])
+    raise ValueError(x)
 
 
-def where(t, times, poles):
-    """The pole at the minute t, when he walks evenly between two lines of the book."""
-    for (a, p), (b, q) in zip(zip(times, poles, strict=True), zip(times[1:], poles[1:], strict=True), strict=False):
-        if a <= t <= b:
-            return p+F(t-a, b-a)*(q-p)
+def apart(t):
+    return between(UP, t) - between(DOWN, t)
 
 
-HUT = F(676, 32)
-MON = ([UP[0], UP[1], *SOUP, *UP[2:]], [0, 16, HUT, HUT, 32, 48, 64])
-TUE = (DOWN[::-1], POLES[::-1])
-monday, tuesday = lambda t: where(t, *MON), lambda t: where(t, *TUE)
+def rope(x):
+    """The new place of the bit of rope that was at x."""
+    return 4 - x if x <= 3 else x - 2
+
+
+CHEATS = [lambda x: x + 5 if x < 5 else x - 5, lambda x: x + 1, lambda x: x / 2]
+
+
+def p(x):
+    return x**3 - 10 * x**2 - 5
+
+
+def climb(x):
+    return between(ROUND, x)
+
+
+def higher(x):
+    return climb(x + 2) - climb(x)
+
+
+SAME = F(80, 260)                                                                # km after which the two walkers stand equally high
+
 if __name__ == '__main__':
-    assert UP == sorted(UP) and DOWN == sorted(DOWN, reverse=True) and H[16] == 952 and H[32] == 993
-    # the book alone: at pole 32 the one of Tuesday comes first at 10:20, at pole 16 the one of Monday has been there first
-    assert [u < d for u, d in zip(UP, DOWN, strict=True)] == [True, True, False, False, False]
-    assert clock('9:40') < clock('10:20') < clock('11:25') < clock('12:10')
-    # at 10:20 the one of Monday is below pole 32, at 11:25 above pole 16
-    assert monday(clock('10:20')) < 32 == tuesday(clock('10:20')) and monday(clock('11:25')) > 16 == tuesday(clock('11:25'))
-    start, end = clock('8:00'), clock('12:30')
-    gap = [monday(t)-tuesday(t) for t in range(start, end+1)]
-    assert gap[0] == -64 and gap[-1] > 0 and sum(a < 0 <= b for a, b in zip(gap, gap[1:], strict=False)) == 1
-    meet = F(676-512, 512)                                                    # the part of the piece 16 to 32 below the hut
-    at = clock('11:25')-meet*65
-    assert tuesday(at) == HUT and SOUP[0] < at < SOUP[1] and int(at) == clock('11:04')
-    assert 16*32 == 512 and places(1000)[0] == 676 and 16 < 676/32 < 32
-    # the holes: five of them in one day, each one metre wide
-    assert 5 < 512
-    # the secret
-    f = lambda x: (x*x+1)/3                                                   # noqa: E731
-    p = (3-sqrt(5))/2
-    assert abs(f(p)-p) < 1e-12 and round(p, 3) == .382 and f(0) == 1/3 and f(1) == 2/3 and f(0) > 0 and f(1) < 1
-    # the puzzles
-    assert f(.3) > .3 and f(.4) < .4 and round(f(.3), 3) == .363 and round(f(.4), 3) == .387 and f(.35) > .35
-    assert 80-10 > 0 > 30-60
-    # the cards
-    assert abs((30.22-29.22)*1000-1000) < 1                                   # about 1,000 feet for each inch
-    s = lambda a, b: 60*a+b                                                   # noqa: E731
-    assert s(37, 49)/12 > s(65, 50)/21.1 and int(s(37, 49)/12) == s(3, 9) and round(s(65, 50)/21.1) == s(3, 7)
-    assert 2*s(27, 0)+s(11, 50) == s(65, 50) and abs(2*9.1+2.9-21.1) < 1e-9 and s(27, 0)+s(11, 50) == s(38, 50) > s(37, 49)
+    assert [UP[t] - DOWN[t] for t in (8, 9, 10, 11, 12)] == [-3200, -1900, -600, 600, 1300] and all(UP[t] != DOWN.get(t) for t in UP)
+    assert apart(16) == 3200 and apart(F(21, 2)) == 0 and between(UP, F(21, 2)) == between(DOWN, F(21, 2)) == 1450
+    assert [t for t in (8 + F(k, 60) for k in range(481)) if apart(t) == 0] == [F(21, 2)]
+    # the rope
+    assert [rope(x) for x in (0, 1, 2, 3, 5, 10)] == [4, 3, 2, 1, 3, 8] and [rope(x) - x for x in (0, 1, 2, 3, 5, 10)] == [4, 2, 0, -2, -2, -2]
+    line = [F(k, 100) for k in range(1001)]
+    assert all(0 <= rope(x) <= 10 for x in line) and [x for x in line if rope(x) == x] == [2] and 4 - 3 == 3 - 2
+    assert rope(F(5, 2)) == F(3, 2) and rope(F(3, 2)) == F(5, 2)
+    cut, over, short = CHEATS
+    assert all(0 <= cut(x) <= 10 and abs(cut(x) - x) == 5 for x in line) and over(10) == 11 and all(0 < short(x) < x for x in line if x)
+    # cosine takes 0 to 1 into itself, and its fixed point is about 0.739
+    assert .54 < cos(1) < .5404 and cos(0) == 1
+    x = 1.0
+    for _ in range(100):
+        x = cos(x)
+    assert round(x, 3) == .739 and abs(cos(x) - x) < 1e-12
+    # the polynomial
+    assert [p(v) for v in (0, 5, 10, 11)] == [-5, -130, -5, 116] and (p(16), p(-16)) == (1531, -6661)
+    assert 16**3 == 4096 and 15 * 16**2 == 3840 < 4096
+    assert all(10 * v * v + 5 <= 15 * v * v < abs(v)**3 for v in list(range(-400, -15)) + list(range(16, 400)))
+    assert (p(30), p(-30)) == (17995, -36005)
+    # the round walk
+    assert [higher(v) for v in (0, 1, 2)] == [80, -180, -80] and higher(SAME) == 0 and round(float(SAME) * 1000) == 308
+    assert 1036 < climb(SAME) == climb(SAME + 2) < 1037
+    # the questions
+    f = [lambda v: 1 - v**3 - v][0]
+    assert (f(0), f(F(1, 2)), f(F(3, 4)), f(1)) == (1, F(3, 8), F(-11, 64), -1)
+    # the race of the history note, in seconds
+    whole, end, middle = 65 * 60 + 50, 27 * 60, 11 * 60 + 50
+    assert 2 * end + middle == whole and end + middle == 38 * 60 + 50 and abs(9.1 * 2 + 2.9 - 21.1) < 1e-9 and round(whole / 21.1 * 12) == 37 * 60 + 26
