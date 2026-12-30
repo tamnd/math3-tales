@@ -37,8 +37,8 @@ That is the line which Edmund had written down twice. In the same way each other
 | He wrote till the table went down on its knees,
 | And still there were arrows as many as peas.
 |
-| "Two pushes," said Alice, "will do it for me,
-| And all of the others are mixtures, you see."
+| Then Alice pushed two, and she put down her pen:
+| "The others are mixtures of these two again."
 | She wrote down four numbers, and that was the gate.
 | The book was of use, though, for holding a plate.
 :::
@@ -57,11 +57,11 @@ Oliver had also written the results into brackets, but from left to right, as on
 
 ## A gate made to order
 
-Edmund looked at the small piece of paper with suspicion. Could it really hold the whole book? It can, but only because the gate is linear. He tried it with the red gate, which sets everything down one step to the right. There $(1,0)$ comes out as $(2,0)$ and $(0,1)$ comes out as $(1,1)$. From these two lines he worked out $4(2,0)+2(1,1)=(10,2)$ for the arrow $(4,2)$. The red gate itself gave $(5,2)$. A gate that does not keep the two rules has no such paper, and for it you do need the thick book.
+Edmund looked at the small piece of paper with suspicion. Could it really hold the whole book? It can, but only because the gate is linear. He tried it with the red gate, which sets everything down one step to the right. There $(1,0)$ comes out as $(2,0)$ and $(0,1)$ comes out as $(1,1)$. From these two lines he worked out $4(2,0)+2(1,1)=(10,2)$ for the arrow $(4,2)$. The red gate itself gave $(5,2)$. A gate that does not keep the two rules has no such piece of paper, and for it you do need the thick book.
 
 For linear gates one can even turn the business round. Say where $(1,0)$ shall land and where $(0,1)$ shall land. You may choose any two places you like, even the same place twice. Then there is one linear gate that does it, and only one, because every other arrow has to follow as a mixture.
 
-This pleased Edmund, who saw a sign for the window: *Gates made to order. Bring two arrows.* An old lady wanted a gate that makes a quarter turn. The arrow $(1,0)$ must go to $(0,1)$, and $(0,1)$ must go to $(-1,0)$. The two columns were on paper before she had closed her umbrella. Whoever orders the same place for both arrows gets what he asked for as well, and the whole plane comes out flat on one line, or in the single point zero if zero is the place he ordered.
+This pleased Edmund, who saw a sign for the window: *Gates made to order. Bring two arrows.* An old lady wanted a gate that makes a quarter turn. The arrow $(1,0)$ must go to $(0,1)$, and $(0,1)$ must go to $(-1,0)$. The two columns were on paper before she had closed her umbrella. The next customer wanted both arrows to land on $(2,1)$. He got his gate too, and the whole plane comes out of it flat on one line. (If the place he orders is zero, everything comes out as zero.)
 
 ![Figure 3. Two orders for the window. The two basis arrows go where the customer wants them, and their sum (1, 1) has no choice left.](figs/03-en.svg)
 
@@ -73,11 +73,11 @@ How large is the paper? There is one column for each arrow of the basis before t
 | Scales, $x+y$ | $2$ directions | $1$ direction | $\begin{pmatrix}1&1\end{pmatrix}$ |
 | Drawing laid on the floor | $2$ directions | $3$ directions | $\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix}$ |
 
-The baker next door already had such a paper on her wall, and she did not know that it was a gate. One roll takes $50$ grams of flour and $10$ of sugar, and one cake takes $200$ and $80$. The columns are her two recipes. For $12$ rolls and $3$ cakes she takes twelve times the first column and three times the second, and that is $1200$ grams of flour and $360$ of sugar.
+The baker next door already had such a paper on his wall, and he did not know that it was a gate. One roll takes $50$ grams of flour and $10$ of sugar, and one cake takes $200$ and $80$. The columns are his two recipes. For $12$ rolls and $3$ cakes he takes twelve times the first column and three times the second, and that is $1200$ grams of flour and $360$ of sugar.
 
 ## The slope of a curve in six numbers
 
-A basis need not consist of arrows. The curves $a+bx+cx^2$ are mixtures of $1$, $x$ and $x^2$, and these three are a basis. The gate that gives the slope sends $1$ to $0$, it sends $x$ to $1$, and it sends $x^2$ to $2x$. What comes out is a mixture of $1$ and $x$. So we write down how much of $1$ and how much of $x$ is in each result, one column after the other:
+A basis need not consist of arrows. The curves $a+bx+cx^2$ are mixtures of $1$, $x$ and $x^2$, and these three are a basis. The gate that gives the slope sends $1$ to $0$, it sends $x$ to $1$, and it sends $x^2$ to $2x$. (From $x$ to $x+h$ the curve $x^2$ climbs by $(x+h)^2-x^2=2xh+h^2$. Divided by the way $h$ this is $2x+h$, and for a small $h$ that is as near to $2x$ as you like.) What comes out is a mixture of $1$ and $x$. So we write down how much of $1$ and how much of $x$ is in each result, one column after the other:
 
 $$D=\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}$$
 
@@ -85,42 +85,46 @@ The curve $5+3x+4x^2$ is the list $(5,3,4)$. The matrix takes $5$ of the first c
 
 ![Figure 4. The slope gate. Each of the three building blocks goes in by itself, and its result fills one column.](figs/04-en.svg)
 
-Two things must be settled before anyone can read such a paper: which arrows or curves are the basis, and in which order they come. Put $x^2$ first and $1$ last, and the same gate has the columns in the opposite order. The matrix is not the gate. It is a description of the gate, and it depends on the basis you have chosen before the gate and behind it.
+Two things must be settled before anyone can read such a paper: which arrows or curves are the basis, and in which order they come. Put $x^2$ first and $1$ last, and the same gate has the columns in the opposite order. So a matrix describes a gate only together with the basis you have chosen before the gate and the one behind it.
 
 ## Two gates in a row
 
-Next to the gate $T$ stood the stretch gate $S$, which doubles the first number. The two were so close that an arrow which had come out of the first went straight on into the second. What is the matrix of both together?
+Next to the gate without a label stood the first gate of this chapter, which doubles the number to the right and leaves the other. In tale 6.1 it was called $T$. That letter is taken here, so we call it $S$, for stretch. It sends $(1,0)$ to $(2,0)$ and leaves $(0,1)$ alone, and its matrix gets the same letter:
 
-Ask only where the two basis arrows land. $(1,0)$ goes through $T$ to $(1,2)$, which is the first column of $A$, and then through $S$ to $(2,2)$. $(0,1)$ goes to $(3,1)$ and then to $(6,1)$. These are the new columns. The second gate simply works on the columns of the first. This is the rule for **multiplying matrices**, and here you see where it comes from. For "first $T$, then $S$" one writes $SA$, with $S$ for the matrix of the stretch gate as well:
+$$S=\begin{pmatrix}2&0\\0&1\end{pmatrix}$$
+
+The two gates were so close that an arrow which had come out of $T$ went straight on into $S$. What is the matrix of both together? Ask only where the two basis arrows land. $(1,0)$ goes through $T$ to $(1,2)$, which is the first column of $A$, and then through $S$ to $(2,2)$. $(0,1)$ goes to $(3,1)$, the second column, and then to $(6,1)$. So the second gate works on the columns of the first, one after the other. This is the rule for **multiplying matrices**, and here you see where it comes from. For "first $T$, then $S$" one writes $SA$, with the one that acts first on the right, next to the arrow.
+
+$AS$ means the opposite order, first $S$, then $T$. Now $T$ works on the columns of $S$. It sends $(2,0)$ to $2\,(1,2)=(2,4)$, and it sends $(0,1)$ to $(3,1)$:
 
 $$SA=\begin{pmatrix}2&6\\2&1\end{pmatrix},\qquad AS=\begin{pmatrix}2&3\\4&1\end{pmatrix}$$
 
-The one that acts first stands on the right, next to the arrow. $AS$ means the opposite order: first stretch, then $T$. It is not the same. Edmund found this out when he moved one of the gates to make room for a cupboard and put it back on the wrong side.
+The two results are not the same. Edmund found this out when he moved one of the gates to make room for a cupboard and put it back on the wrong side.
 
 ![Figure 5. The same two gates in both orders. The arrow (1, 0) ends at (2, 2) or at (2, 4).](figs/05-en.svg)
 
 ## The road so far
 
-![Figure 6. From the thick book to the small paper and back.](figs/06-en.svg)
+![Figure 6. From the thick book to the small paper.](figs/06-en.svg)
 
-So the important arrows are those of a basis, and two lines are enough for a gate that takes in two directions. A gate that turns lists of $100$ numbers into lists of $100$ numbers needs $10\,000$ numbers, which is a lot of paper, but it is an end. That is how computers keep their gates. On the last empty page of the catalogue Alice wrote:
+So the important arrows are those of a basis, and two lines are enough for a gate that takes in two directions. A gate that turns lists of $100$ numbers into lists of $100$ numbers needs $10\,000$ numbers. That is a lot of paper, but one day it is full, and computers keep their gates in this way. On the last empty page of the catalogue Alice wrote:
 
 ::: {.verse}
 **The Columns**
 
 | Send in the first, and where it goes
-| Becomes the column next your nose.
+| The first of all the columns shows.
 | Send in the second. Where it lands,
-| The second column duly stands.
-| And any other arrow's flight
-| Is just the two, mixed up aright.
+| The second of the columns stands.
+| For any other, do not ask:
+| To mix the two is all your task.
 | And when a second gate is met,
 | It moves the columns that you get.
 | But change the order of the two,
 | And other numbers may come through.
 :::
 
-On Monday the post brought a plan of a gate which Edmund had ordered. On Tuesday it brought another plan, with other numbers, and one bill for one gate. Can two different matrices describe the same gate?
+By now there were more orders than Edmund could build, so he had a gate made by a workshop in the city. On Monday the post brought the plan. On Tuesday it brought another plan, with other numbers, and one bill for one gate. Can two different matrices describe the same gate?
 
 ## The mathematical secret
 
@@ -132,7 +136,7 @@ On Monday the post brought a plan of a gate which Edmund had ordered. On Tuesday
 >
 > **Two in a row.** If $T$ has the matrix $A$ and $S$ has the matrix $B$, then "first $T$, then $S$" has the matrix $BA$. The basis between them must be the same one.
 
-The coordinates of a vector are the numbers that say how much of each basis vector is in it. The small letter $j$ is a counter: $\mathbf b_1$ is the first vector of the basis, $\mathbf b_2$ the second, and so on up to $\mathbf b_n$.
+The coordinates of a vector are the numbers that say how much of each basis vector is in it. The small letter $j$ is a counter: $\mathbf b_1$ is the first vector of the basis, $\mathbf b_2$ the second, and so on up to $\mathbf b_n$. The last sentence of the box is about the arrows between the two gates. If the first gate writes down its results in steps and the second one reads the same numbers as yards, the product describes neither.
 
 ## Alice's notebook
 
@@ -152,7 +156,7 @@ The coordinates of a vector are the numbers that say how much of each basis vect
 3. When is the matrix of a gate all zeros except for ones on the slanting line from the top left to the bottom right?
 
 ::: {.answers}
-**Answers.** 1. No. $(1,1)$ and $(1,-1)$ are a basis too. Half of their sum is $(1,0)$, so it comes out as half of $(2,4)$, which is $(1,2)$. Half of their difference is $(0,1)$, and it comes out as half of $(6,2)$, which is $(3,1)$. 2. Yes, any two places are allowed. The matrix has the columns $(3,0)$ and $(3,0)$. The arrow $(1,-1)$ comes out as $(3,0)-(3,0)$, so the line of $(1,-1)$ is the kernel. 3. If the gate takes a space to itself and the same basis is used on both sides, column $j$ says that arrow $j$ stays where it is. So everything stays where it is. With different bases on the two sides, the gate may well move things.
+**Answers.** 1. No. $(1,1)$ and $(1,-1)$ are a basis too. Half of their sum is $(1,0)$, so it comes out as half of $(2,4)$, which is $(1,2)$. Half of their difference is $(0,1)$, and it comes out as half of $(6,2)$, which is $(3,1)$. 2. Yes, any two places are allowed. The matrix has the columns $(3,0)$ and $(3,0)$. The arrow $(1,-1)$ comes out as $(3,0)-(3,0)$, so the line of $(1,-1)$ is the kernel. 3. If the gate takes a space to itself and the same basis is used on both sides, column $j$ says that arrow $j$ stays where it is. So everything stays where it is, and the matrix is called the **identity matrix**. With different bases on the two sides, the gate may move things. Take the gate that doubles every arrow, with the basis $(1,0)$, $(0,1)$ before it and $(2,0)$, $(0,2)$ behind it. It has the same matrix.
 :::
 
 ## History notes
@@ -161,6 +165,6 @@ The coordinates of a vector are the numbers that say how much of each basis vect
 
 *Source: J. J. O'Connor and E. F. Robertson, "Arthur Cayley", MacTutor History of Mathematics Archive.*
 
-**A week of thinking.** In the summer of 1925 Werner Heisenberg gave Max Born a paper with a strange rule for multiplying tables of numbers from the atom. The result depended on the order. Born could not get it out of his head. After a week of thought, he said in his Nobel lecture, he suddenly remembered an algebraic theory that he had learned from his teacher Rosanes in Breslau. The strange rule was the multiplication of matrices, the same one that turns Edmund's two gates into one.
+**A week of thinking.** In the summer of 1925 Werner Heisenberg gave Max Born a paper with a strange rule for multiplying tables of numbers, which describe how an atom gives off light. The result depended on the order. Born could not get it out of his head. After a week of thought, he said in his Nobel lecture, he suddenly remembered an algebraic theory that he had learned from his teacher Rosanes in Breslau. The strange rule was the multiplication of matrices, the same one that turns Edmund's two gates into one.
 
 *Source: M. Born, "The Statistical Interpretation of Quantum Mechanics", Nobel Lecture, 11 December 1954, NobelPrize.org.*

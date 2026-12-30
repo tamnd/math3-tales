@@ -37,9 +37,12 @@ if __name__ == '__main__':
     assert F((1, 0)) == (2, 0) and F((0, 1)) == (1, 1) and use([[2, 1], [0, 1]], (4, 2)) == (10, 2) and F((4, 2)) == (5, 2)
     assert use(FLAT, (3, 1, 5)) == (3, 1)
     assert use(SLOPE, (5, 3, 4)) == (3, 8) == use(SLOPE_BACK, (4, 3, 5))
+    # the curve x^2 climbs by 2xh + h^2 from x to x + h
+    assert all((x + h) ** 2 - x**2 == 2 * x * h + h * h for x in range(-3, 4) for h in range(-3, 4))
     assert use(KITCHEN, (12, 3)) == (1200, 360)
     assert times(S, A) == [[2, 6], [2, 1]] and times(A, S) == [[2, 3], [4, 1]]
     assert use(S, T((1, 0))) == (2, 2) and T(use(S, (1, 0))) == (2, 4)
+    assert T((2, 0)) == (2, 4) and T((0, 1)) == (3, 1) and use(S, (1, 0)) == (2, 0) and use(S, (0, 1)) == (0, 1)
     assert 100 * 100 == 10000
     # think about it: the quarter turn and the gate that sends (1, 0) and (0, 1) to (3, 0) and (3, 0)
     assert use([[3, 3], [0, 0]], (1, -1)) == (0, 0)

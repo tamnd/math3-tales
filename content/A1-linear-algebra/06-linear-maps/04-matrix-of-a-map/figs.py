@@ -16,14 +16,14 @@ TEXT = {
                 'The arrow (1, 0) goes through T and then the stretch gate to (2, 2), and in the other order to (2, 4)',
                 'The steps of the tale: thick book, basis, columns, any arrow, two gates']),
     'vi': dict(
-        inn='trước cổng', out='sau cổng', first='chỗ (1, 0) rơi xuống', second='chỗ (0, 1) rơi xuống', one='số thứ nhất', two='số thứ hai',
+        inn='trước cổng', out='sau cổng', first='chỗ (1, 0) tới', second='chỗ (0, 1) tới', one='số thứ nhất', two='số thứ hai',
         take='lấy cột này 4 lần', take2='và cột này 2 lần', turn='Đơn 1: quay một phần tư vòng', same='Đơn 2: hai lần cùng một chỗ', both='cả hai ở (2, 1)', brick=['1', 'x', 'x²'], slope=['0', '1', '2x'],
         how=['có bao nhiêu 1', 'có bao nhiêu x'], T='T', S='kéo giãn', orders=['T trước, kéo giãn sau', 'kéo giãn trước, T sau'], end='đích',
-        road=[('Cuốn sổ dày', 'mỗi mũi tên một dòng'), ('Cơ sở', 'chỉ giữ mấy dòng này'), ('Các cột', 'chỗ cơ sở rơi xuống'), ('Mũi tên khác', 'ghép từ các cột'), ('Hai cổng', 'biến đổi cột lần nữa')],
+        road=[('Cuốn sổ dày', 'mỗi mũi tên một dòng'), ('Cơ sở', 'chỉ giữ mấy dòng này'), ('Các cột', 'cơ sở tới đâu'), ('Mũi tên khác', 'ghép từ các cột'), ('Hai cổng', 'cổng sau đổi từng cột')],
         titles=['Mũi tên (4, 2) ghép từ bốn mũi tên ngắn và hai mũi tên khác; sau cổng, mũi tên (10, 10) cũng ghép như thế',
-                'Ma trận có hai hàng 1 3 và 2 1; cột đầu là chỗ (1, 0) rơi xuống, cột sau là chỗ (0, 1) rơi xuống',
+                'Ma trận có hai hàng 1 3 và 2 1; cột đầu là chỗ (1, 0) tới, cột sau là chỗ (0, 1) tới',
                 'Hai mũi tên cơ sở và tổng của chúng trước cổng, sau khi quay một phần tư vòng, và sau cổng đưa cả hai tới (2, 1)',
-                'Ba viên 1, x và x² đi vào cổng tính độ dốc, ra thành 0, 1 và 2x, lấp đầy ba cột của ma trận',
+                'Ba đường 1, x và x² đi vào cổng tính độ dốc, ra thành 0, 1 và 2x, điền kín ba cột của ma trận',
                 'Mũi tên (1, 0) qua T rồi qua cổng kéo giãn thì tới (2, 2), theo thứ tự ngược lại thì tới (2, 4)',
                 'Các bước của truyện: cuốn sổ dày, cơ sở, các cột, mũi tên khác, hai cổng']),
 }
