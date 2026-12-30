@@ -140,12 +140,12 @@ def lists(t, num):
         go(s, o, middle, colour)
         go(s, middle, goal, colour)
         s.text((o[0] + middle[0]) / 2 - 12, (o[1] + middle[1]) / 2 + low, one, bold=True)
-        s.text((goal[0] + middle[0]) / 2 + 14, (goal[1] + middle[1]) / 2 + low, two, bold=True)
+        s.text((goal[0] + middle[0]) / 2 + (14 if low < 0 else 40), (goal[1] + middle[1]) / 2 + (low if low < 0 else 12), two, bold=True)
     s.dot(*o, BRASS, 8)
     s.ring(*goal, 11, colour=INK, width=2.5, dash='')
     s.text(goal[0] + 16, goal[1] + 22, t['meeting'], at='start', bold=True)
     s.text(p(-1.05, 0, 1.2)[0], p(-1.05, 0, 1.2)[1] + 6, t['steep'], at='start', size=15)
-    s.text(p(2.05, -1.25)[0], p(2.05, -1.25)[1], t['level'], at='start', size=15)
+    s.text(p(3.1, -1.3)[0] - 12, p(3.1, -1.3)[1] + 1, t['level'], at='end', size=15)
     s.text(o[0] - 10, o[1] + 22, t['stone'], at='end', size=15)
     return s
 

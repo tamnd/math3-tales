@@ -1,58 +1,83 @@
-Tales.start('counter', (box, lang) => {
-  const { el } = Tales, vi = lang === 'vi', W = 420, H = 250;
-  const old = { red: { name: vi ? 'Đỏ' : 'Red', v: [1, 0, 0], c: '#c2410c' }, blue: { name: vi ? 'Xanh lam' : 'Blue', v: [0, 1, 0], c: '#1d4ed8' }, green: { name: vi ? 'Xanh lá' : 'Green', v: [0, 0, 1], c: '#4d7c5a' } };
-  const own = { nell: { name: 'Nell', v: [2, 1, 0], c: '#0f766e', own: true }, eleanor: { name: 'Eleanor', v: [1, 1, 1], c: '#7c3aed', own: true }, baker: { name: vi ? 'Ông thợ bánh' : 'The baker', v: [3, 2, 1], c: '#8a5a2b', own: true }, sorrel: { name: 'Sorrel', v: [0, 1, 1], c: '#26365e', own: true }, will: { name: 'William', v: [7, -4, 9], c: '#a8492e', own: true } };
-  const K = { ...old, ...own }, doors = [[1, 1, 0], [1, 1, 1], [2, 0, -1]];
-  const jobs = [{ who: 'nell', on: ['red', 'blue', 'green'] }, { who: 'eleanor', on: ['red', 'nell', 'green'] }, { who: 'baker', on: ['eleanor', 'nell', 'green'] }, { who: 'sorrel', on: ['eleanor', 'nell', 'green'] }, { who: 'will', on: ['eleanor', 'nell', 'sorrel'] }];
-  const minus = s => String(s).replace(/-/g, '−'), list = v => minus(`(${v.join(', ')})`);
+// The board of A1 5.2 with five customers. The list of the customers is also in sums.py, which goes through every way to play.
+Tales.start('swap-board', (box, lang) => {
+  const { el } = Tales, vi = lang === 'vi', W = 420, H = 300;
+  const OLD = [
+    { v: [1, 0, 0], name: vi ? 'sang đông' : 'east', c: '#2a6fbb', old: true },
+    { v: [0, 1, 0], name: vi ? 'lên bắc' : 'north', c: '#398d76', old: true },
+    { v: [0, 0, 1], name: vi ? 'lên cao' : 'up', c: '#a8811f', old: true }];
+  const GUESTS = [[0, 2, 1], [1, 1, 1], [1, 3, 2], [1, 0, 1], [5, -3, 8]].map(v => ({ v, c: '#d9730d' }));
+  const LAST = GUESTS.length - 1;
+  const list = v => `(${v.join(', ')})`.replace(/-/g, '−');
+  const label = k => k.old ? (vi ? `chìa ${k.name}` : `the ${k.name} key`) : list(k.v);
+  const big = s => s[0].toUpperCase() + s.slice(1);
+  const half = x => (Number.isInteger(x) ? String(x) : `${2 * x}/2`).replace('-', '−');
   const det = (a, b, c) => a[0] * (b[1] * c[2] - b[2] * c[1]) - a[1] * (b[0] * c[2] - b[2] * c[0]) + a[2] * (b[0] * c[1] - b[1] * c[0]);
-  const recipe = (keys, w) => { const v = keys.map(k => K[k].v), d = det(...v); return v.map((_, i) => det(...v.map((x, j) => j === i ? w : x)) / d); };
-  const rank3 = keys => det(...keys.map(k => K[k].v)) !== 0;
-  const opens = (keys, d) => { if (rank3(keys)) return true; const v = keys.map(k => K[k].v); return [[0, 1], [0, 2], [1, 2]].every(([a, b]) => det(v[a], v[b], d) === 0); };
-  let j = 0, on = [], tested = null;
-  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': vi ? 'Ba chiếc chìa trên quầy, chiếc chìa mới, và ba cánh cửa ở chợ' : 'Three keys on the counter, the new key, and three doors of the market' });
+  const recipe = (keys, w) => { const v = keys.map(k => k.v), d = det(...v); return v.map((_, i) => det(...v.map((x, j) => j === i ? w : x)) / d + 0); };
+  let board, guest, runs, before, phase, weights;
+
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': vi ? 'Tấm bảng có ba cái móc, và chiếc chìa mới ở bên dưới' : 'The board with three hooks, and the new key below it' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' }), rows = el('div', { class: 'row' });
-  const modes = jobs.map((q, i) => el('button', { type: 'button', onclick: () => { j = i; reset(); } }, K[q.who].name));
-  function shape(x, y, v, c) {
-    const g = [el('circle', { cx: x, cy: y, r: 11, fill: 'none', stroke: c, 'stroke-width': 5 }), el('rect', { x: x + 12, y: y - 5, width: 76, height: 10, fill: c })];
-    v.forEach((t, i) => { const h = Math.min(18, 7 * Math.abs(t)); if (t > 0) g.push(el('rect', { x: x + 36 + 15 * i, y: y + 4, width: 11, height: h, fill: c })); if (t < 0) g.push(el('rect', { x: x + 36 + 15 * i, y: y, width: 11, height: 6, fill: '#fff3cf' })); });
-    return g;
-  }
+  const button = (words, act) => el('button', { type: 'button', onclick: act }, words);
+  const words = (x, y, s, size, c, bold) => el('text', { x, y, 'font-size': size, 'text-anchor': 'middle', fill: c || '#2b2b2b', 'font-weight': bold ? 600 : 400 }, s);
+  const bar = (x1, y1, x2, y2, c, w) => el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w });
+  const key = (x, y, c) => [bar(x, y - 14, x, y - 4, '#2b2b2b', 3), el('circle', { cx: x, cy: y + 8, r: 12, fill: 'none', stroke: c, 'stroke-width': 6 }),
+    bar(x, y + 20, x, y + 58, c, 7), bar(x, y + 55, x + 16, y + 55, c, 7), bar(x, y + 42, x + 12, y + 42, c, 6)];
+
   function draw() {
-    const q = jobs[j], n = recipe(q.on, K[q.who].v), kids = [el('rect', { width: W, height: H, fill: '#e8d9bd' })];
-    const t = (x, y, s, size, c, a) => el('text', { x, y, 'font-size': size, 'text-anchor': a || 'middle', fill: c || '#3b3a36' }, s);
-    const lying = tested ? tested.keys : q.on;
-    lying.forEach((k, i) => {
-      const fresh = tested && k === q.who;
-      kids.push(el('rect', { x: 16, y: 16 + 50 * i, width: 260, height: 42, rx: 8, fill: fresh ? '#fff3cf' : '#f8f2e4', stroke: fresh ? '#c79a2b' : '#d8d2c2', 'stroke-width': 2 }), ...shape(42, 32 + 50 * i, K[k].v, K[k].c), t(146, 42 + 50 * i, K[k].name, 14, K[k].c, 'start'));
-      if (!tested) kids.push(t(258, 44 + 50 * i, minus(n[i]), 20, K[k].c));
+    const kids = [el('rect', { x: 4, y: 4, width: W - 8, height: 178, rx: 10, fill: '#f5f1e8', stroke: '#2b2b2b', 'stroke-width': 2 }),
+      words(W / 2, 30, vi ? 'Một chiếc vào, một chiếc ra' : 'One comes in, one goes out', 16, '', true)];
+    board.forEach((k, i) => {
+      const x = 74 + 136 * i;
+      kids.push(...key(x, 60, k.c), words(x, 142, k.old ? k.name : vi ? 'mới' : 'new', 15, k.c, true), words(x, 164, list(k.v), 15));
     });
-    if (!tested) kids.push(el('rect', { x: 16, y: 190, width: 260, height: 46, rx: 8, fill: '#fff3cf', stroke: '#c79a2b', 'stroke-width': 3 }), ...shape(42, 207, K[q.who].v, K[q.who].c), t(146, 218, `${K[q.who].name} ${list(K[q.who].v)}`, 13, K[q.who].c, 'start'));
-    doors.forEach((d, i) => {
-      const open = tested && opens(lying, d), shut = tested && !open;
-      kids.push(el('rect', { x: 310, y: 18 + 74 * i, width: 42, height: 62, rx: 3, fill: open ? '#fffdf7' : '#7a5a3c', stroke: shut ? '#c2410c' : '#3b3a36', 'stroke-width': shut ? 4 : 2 }), el('circle', { cx: 344, cy: 50 + 74 * i, r: 3, fill: '#3b3a36' }), t(386, 54 + 74 * i, list(d), 12));
-    });
+    if (phase === 'ask' || phase === 'sent') {
+      kids.push(...key(120, 214, '#d9730d'), words(230, 236, vi ? 'chìa mới' : 'the new key', 15, '#d9730d', true), words(230, 260, list(GUESTS[guest].v), 17));
+    } else {
+      kids.push(words(W / 2, 232, phase === 'wrong' ? (vi ? 'Có chỗ chốt không đến được nữa.' : 'Some places are lost.') : (vi ? 'Chỗ nào chốt cũng vẫn đến được.' : 'Every place can still be reached.'), 17, phase === 'wrong' ? '#b3401a' : '#2b2b2b', true));
+    }
     svg.replaceChildren(...kids);
   }
-  function reset() {
-    const q = jobs[j], n = recipe(q.on, K[q.who].v); on = q.on; tested = null;
-    modes.forEach((b, i) => b.setAttribute('aria-pressed', i === j));
-    rows.replaceChildren(...on.map(k => el('button', { type: 'button', onclick: () => out(k) }, vi ? `Bỏ chìa ${K[k].own ? 'của ' + K[k].name : K[k].name.toLowerCase()}` : `Send away ${K[k].own ? K[k].name + '\'s key' : K[k].name.toLowerCase()}`)), el('button', { type: 'button', onclick: () => refuse() }, vi ? 'Không có chỗ cho chìa mới' : 'There is no place for the new key'));
-    draw(); const parts = on.map((k, i) => `${K[k].name} ${minus(n[i])}`).join(', ');
-    say.textContent = vi ? `Chìa mới của ${K[q.who].name}. Trong nó có: ${parts}.` : `The new key of ${K[q.who].name.replace('The', 'the')}. In it are: ${parts}.`;
+  function show(text, ...controls) { say.textContent = text; rows.replaceChildren(...controls, button(vi ? 'Chơi lại từ đầu' : 'Begin again', begin)); draw(); }
+  const sum = () => weights.map((x, i) => `${label(before[i])}: ${half(x)}`).join('; ');
+
+  function ask() {
+    phase = 'ask'; before = [...board]; weights = recipe(board, GUESTS[guest].v);
+    const olds = board.filter(k => k.old);
+    show(vi ? `Người khách thứ ${['nhất', 'hai', 'ba', 'tư', 'năm'][guest]} mang đến chìa ${list(GUESTS[guest].v)}. ${olds.length ? 'Đổi chiếc cũ nào cho người ấy? Hay không nhận chìa này?' : 'Trên bảng đã hết chìa cũ. Làm gì bây giờ?'}`
+      : `Customer ${guest + 1} brings the key ${list(GUESTS[guest].v)}. ${olds.length ? 'Which old key do you give for it? Or do you refuse the new one?' : 'No old key is left on the board. What now?'}`,
+    ...olds.map(k => button(vi ? `Đổi ${label(k)}` : `Give ${label(k)}`, () => give(k))), button(vi ? 'Không nhận' : 'Refuse the new key', refuse));
   }
-  function out(k) {
-    if (K[k].own) { tested = null; draw(); say.textContent = vi ? `Chủ của chiếc chìa đang đứng ngay đây và giữ chặt nó. Chìa của ${K[k].name} phải ở lại.` : `The owner is standing here and holds on to it. ${K[k].name}'s key has to stay.`; return; }
-    const q = jobs[j], keys = q.on.map(x => x === k ? q.who : x); tested = { keys }; draw();
-    const shut = doors.filter(d => !opens(keys, d)).map(list).join(vi ? ' và ' : ' and ');
-    if (!shut) say.textContent = vi ? `Cửa nào cũng mở. Chìa ${K[k].name.toLowerCase()} có phần trong chìa mới, nên từ ba chiếc còn lại vẫn làm ra được nó.` : `Every door opens. The ${K[k].name.toLowerCase()} key has a part in the new one, so the three that are left can still make it.`;
-    else say.textContent = vi ? `Hỏng rồi. Cửa ${shut} không mở nữa. Chìa ${K[k].name.toLowerCase()} có số 0 trong chìa mới, nên không ai làm thay được nó.` : `That was a mistake. The door ${shut} stays shut now. The ${K[k].name.toLowerCase()} key has the number 0 in the new one, so nobody can do its work.`;
+  const next = () => button(vi ? 'Mời khách tiếp theo' : 'Next customer', () => { guest += 1; ask(); });
+
+  function give(k) {
+    const i = board.indexOf(k);
+    board = board.map((x, j) => j === i ? GUESTS[guest] : x);
+    if (weights[i] !== 0) {
+      phase = 'right';
+      show(vi ? `Được. Hệ số trong chìa mới: ${sum()}. ${big(label(k))} có hệ số khác 0, nên các chiếc trên bảng ghép lại được nó.`
+        : `Good. The weights in the new key: ${sum()}. The weight of ${label(k)} is not 0, so the keys on the board can make it again.`, next());
+    } else {
+      phase = 'wrong'; runs += 1;
+      show(vi ? `Hỏng rồi. Hệ số trong chìa mới: ${sum()}. ${big(label(k))} có hệ số 0. Không còn công thức nào đưa chốt đến ${list(k.v)}, và ngoài cửa có người ôm chiếc hộp không mở được.`
+        : `Oh dear. The weights in the new key: ${sum()}. The weight of ${label(k)} is 0. No recipe leads to ${list(k.v)} any more, and somebody is at the door with a box that does not open.`,
+      button(vi ? 'Chạy theo khách, đổi lại' : 'Run after the customer', () => { board = [...before]; ask(); }));
+    }
   }
   function refuse() {
-    const q = jobs[j], n = recipe(q.on, K[q.who].v), free = q.on.filter((k, i) => !K[k].own && n[i] !== 0);
-    if (free.length) say.textContent = vi ? 'Có chỗ đấy. Hãy tìm một chiếc chìa cũ có số khác 0.' : 'There is a place. Look for an old key with a number that is not 0.';
-    else if (q.who === 'baker') say.textContent = vi ? 'Đúng thế. Chỉ có chìa của Eleanor và của Nell có phần trong chìa này, mà cả hai đều phải ở lại. Bỏ chìa xanh lá thì mất cửa.' : 'You are right. Only Eleanor\'s key and Nell\'s key have a part in this one, and both have to stay. Without the green key you would lose doors.';
-    else say.textContent = vi ? 'Đúng thế. Trên quầy không còn chiếc chìa cũ nào để đẩy ra. Ba chiếc đang nằm đó làm được mọi thứ, nên chiếc thứ tư nào cũng là bản sao.' : 'You are right. No old key is left on the counter to push out. The three that lie there make everything, so any fourth key is a copy.';
+    if (board.some((k, i) => k.old && weights[i] !== 0)) {
+      say.textContent = vi ? 'Khoan đã. Trên bảng có một chiếc cũ đổi được. Hãy viết công thức của chìa mới rồi tìm hệ số khác 0.' : 'Wait. There is an old key on the board that can pay. Write the recipe of the new key, and look for a weight that is not 0.';
+      return;
+    }
+    phase = 'sent';
+    if (guest === LAST) {
+      const times = vi ? (runs ? `Bạn đã phải chạy theo khách ${runs} lần.` : 'Bạn không phải chạy theo khách lần nào.') : (runs ? `You had to run after a customer ${runs === 1 ? 'once' : runs + ' times'}.` : 'You never had to run after a customer.');
+      show(vi ? `Đúng. Ba chiếc mới ghép được chìa này: ${sum()}. Đem đến chiếc nào khác thì cũng vậy, vì ba lần đổi là hết chìa cũ. ${times}`
+        : `Right. The three new keys can make this one: ${sum()}. It would be the same with any other key, because after three swaps no old key is left. ${times}`);
+    } else {
+      show(vi ? `Đúng. Hệ số trong chìa mới: ${sum()}. Chiếc cũ còn lại có hệ số 0. Chìa này ghép từ hai chiếc mới, nên nó không độc lập với chúng.`
+        : `Right. The weights in the new key: ${sum()}. The old key has the weight 0. This key is made of the two new ones, so it is not independent of them.`, next());
+    }
   }
-  box.append(svg, say, rows, el('div', { class: 'row' }, ...modes)); reset();
+  function begin() { board = [...OLD]; guest = 0; runs = 0; ask(); }
+  box.append(svg, say, rows); begin();
 });
