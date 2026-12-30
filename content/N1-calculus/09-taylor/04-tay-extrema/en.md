@@ -1,221 +1,168 @@
 ---
 title: The Hollow and the Hill
+form: 2
+quote: "I was not lost. I was only downhill."
+by: "A round cheese, to the search party"
 ---
 
-::: sofar
-**The story so far.** On Saturday at noon the post comes down from the mountain, and until then sixty poles must stand in the snow for her. Kolumm the lock keeper has sixty poles, and he gave them for ten digits of his number. They come up today, on a sledge. The driver wanted to know one thing: where can it stand? "Somewhere level," said Oliver, half asleep.
+In the book of the Walking Club a cheese stands as the first member who ever reached the valley. It was a round one. The club had put it down for lunch on a spot of the old path that was level, as the map promised, and it had needed eleven minutes. Now the club wrote to the shop behind the market. *Please copy the old path for us at the spots where one can have lunch. Level alone will not do. We have tried level.*
+
+The mice had been busy in the drawer with the paths too. Five scraps were left, each from under a nail, each from another part of the path. On every one of them the height was counted from the nail, so it was $0$, and the slope was $0$ as well. The copyist laid them in a row. All five spots were level, and on level spots a cheese had already been lost.
+
+What else must one know about a level spot, before one can put a cheese on it?
+
+## Three ways to be level
+
+![Figure 1. Three spots on one path. At each of them the slope is zero. Only in the hollow does the cheese come back when somebody bumps into it.](figs/01-en.svg)
+
+A path can be level at the bottom of a hollow, on the top of a hill, and on a shelf, where it only rests for a moment and then goes on in the same direction. The ramp of the first tale, the tangent, is the same level line at all three. So the slope cannot tell them apart. Alice looked for the next number on the scraps, the bend. On the first two scraps it was not zero:
+
+| Scrap | Height | Slope | Bend | The copy |
+|---|---:|---:|---:|---|
+| A | 0 | 0 | 2 | $x^2$ |
+| B | 0 | 0 | −2 | $-x^2$ |
+
+One unit in these drawings is ten metres, along the path and upwards. So one metre from the nail is $x=0.1$, and there the copy of A stands at $0.1^2=0.01$, which is ten centimetres above the nail. The copy of B stands ten centimetres below it.
+
+## What the bend does to the slope
+
+Oliver said that this was only the copy. The true path could have other plans. So one has to see why the bend decides about the path and not only about the drawing.
+
+The bend is the slope of the slope. It tells how the slope changes while one walks. At nail A the slope is $0$, and the bend $2$ says that it is growing there, about $0.2$ for each metre. So one metre to the right it is about $0.2$, and the path rises. One metre to the left it is about $-0.2$: for a walker who comes from the left the path still falls. It falls, it is level, it rises. That is a hollow. At nail B all signs are turned round, and the path rises, is level and falls. That is a hill.
+
+| Distance from the nail | −2 m | −1 m | 0 | 1 m | 2 m |
+|---|---:|---:|---:|---:|---:|
+| Slope at A | −0.4 | −0.2 | 0 | 0.2 | 0.4 |
+| Slope at B | 0.4 | 0.2 | 0 | −0.2 | −0.4 |
+
+![Figure 2. The spots A and B with short ramps. At A the ramps turn from falling to rising, at B from rising to falling.](figs/02-en.svg)
+
+The table is about the copies. But the reason needs only the bend at the nail. The bend is the number at which the fraction "slope at $x$, divided by the distance $x$" settles near the nail. If this number is $2$, then near enough to the nail the fraction is greater than $1$, so it is positive. A positive fraction has a top and a bottom with the same sign. So to the left of the nail the slope is below zero and to the right it is above zero, and Chapter 8 has shown that a path falls where its slope is negative and rises where it is positive. This works with each positive bend, also with $0.001$, and in the same way with each negative one.
+
+This is the **second derivative test**. A level spot with a positive bend is a hollow, one with a negative bend is a hill. The mathematicians call them a local minimum and a local maximum.
+
+People use it when something should be as large or as small as possible. If forty metres of fence must go around a rectangle with the side $x$, its area is $x(20-x)$. The slope of this curve is $20-2x$, so it is level at $x=10$. The bend is $-2$, so this is a hill, and the square is the best field and not the worst one.
+
+::: {.verse}
+**The Cheese Decides**
+
+| The spot was level, so they said,
+|     And level was the stone.
+| They put the cheese beside the bread
+|     And left it there alone.
+|
+| It did not ask how flat it lay,
+|     It asked about the rim.
+| On either side the ground gave way,
+|     And that decided him.
 :::
 
-The mare came round the corner first. She was large and round, and she looked at nobody. Behind her came the poles, and they went on coming for quite a while. On top of everything, with a fur over his knees, sat old Jothsev.
+## Only the neighbours
 
-"Sixty," he said. "I counted them twice. And this is from the keeper."
+The word "near" in the reason is not there for decoration. The club had one part of the path complete, with the heights in metres: $x^3-3x$. Its slope is $3x^2-3$, and that is zero at $x=-1$ and at $x=1$. The bend is $6x$. So at $-1$ the bend is $-6$, and there is a hill, two metres high. At $1$ the bend is $6$, and there is a hollow, two metres deep.
 
-It was a slip, and the pencil on it was pressed hard. *I have slept. What comes after the four? K.*
+Oliver put his finger on the hollow and called it the lowest place of the path. Then he walked with the finger to the left, down the other side of the hill. At $x=-2$ the finger was two metres deep again, and at $x=-3$ it was eighteen metres deep.
 
-"Oh no," said Oliver.
+![Figure 3. The path has a hill at minus 1 and a hollow at 1. The hollow is lower than its neighbours, but the path at the far left is lower still.](figs/03-en.svg)
 
-"The mare has to be back at the court by ten," said Jothsev. "Then the sledge stands without a horse until you've sawn your poles. That's a day and a night." He looked down the street of Nearly. It was steep, and it was polished like a plate. "I once put a sledge somewhere and lay down to sleep. In the morning I was somewhere else, and it took eleven years to clear that up. This time I'd like to know beforehand."
+The hollow is lower than its neighbours, and nothing more was said. A scrap knows its own surroundings. If one wants the lowest place of a whole stretch, one has to compare all its hollows, and the two ends as well.
 
-"You need a wedge under the runner," said Mr Edmund, who was leaning on the lamp post. He had one with him. "Oak. One crown for the half hour."
+## When the bend says nothing
 
-Alice did not even take out the purse.
+The other three scraps were worse. The slope was $0$, and the bend was $0$ too.
 
-## Four places and a tin of water
+| Scrap | Slope | Bend | Third number | Fourth number | One metre to the left | One metre to the right |
+|---|---:|---:|---:|---:|---:|---:|
+| C | 0 | 0 | 6 | 0 | −1 cm | +1 cm |
+| D | 0 | 0 | 0 | 24 | +1 mm | +1 mm |
+| E | 0 | 0 | 0 | −24 | −1 mm | −1 mm |
 
-The copyist had a small box for such cases, and on the lid it said LAY-BYS. In it lay four corners. "The whole curve of a lay-by has never interested anybody," said Quilsev. "One wants to know how it is at the spot where one stops. Across, it's counted in ropes, as on the way. Up, in metres."
+The copies are $x^3$, $x^4$ and $-x^4$. C is a shelf. D is a hollow and E is a hill, both so flat that one would see nothing with bare eyes. The bend is zero at all three, so from a bend of zero one learns nothing at all.
 
-| Lay-by | Height | Slope | Bend | Floor 3 | Floor 4 |
-|---|---|---|---|---|---|
-| at the well | 0 | 0 | −2 | 0 | 0 |
-| above the bakery | 0 | 0 | 0 | 6 | 0 |
-| behind the church | 0 | 0 | 0 | 0 | −24 |
-| beside the school | 0 | 0 | 0 | 0 | 24 |
+![Figure 4. The three spots with bend zero, drawn from five metres on the left to five metres on the right. C goes on in its direction, D is a hollow, E is a hill.](figs/04-en.svg)
 
-"They're all level," said Alice.
+What decides now? Alice read on until a number came that was not zero. The first such number gives the first piece of the copy, and near the nail this piece is the strongest. The pieces behind it have more factors $x$, and $x$ is small there.
 
-They walked round, and it was true. The baker had lent them a tin, and there was a finger of water in it. At each of the four places they put it on the ice, and each time the water stood still and was as high on the left as on the right. Before and behind, everything lay under snow. One could not see what the ground did there.
+How near is near? Take $x^2-10x^3$. One metre to the right of the nail the first piece is ten centimetres and the second one takes all ten away again. Ten centimetres from the nail the first piece is one millimetre, and the second one is only a tenth of that. Another ten times nearer it is a hundredth. So at last the first piece wins, whatever numbers come after it. How soon it wins, that depends on them.
 
-"But they don't all bend the same," said Oliver. "At the well it's minus two. That's a bridge, it goes down on both sides. Then the sledge stands on top of a hill, and that's the end of that." He crossed out the well. "The other three have the bend nought. No slope, no bend. That's as flat as a table! We take the nearest one."
+Now only the first piece counts, and it is a power of $x$ times a number. An even power does not care about the side: $(-0.1)^4$ is the same as $0.1^4$. So with an even power the path goes up on both sides, or down on both sides, and the sign of the number says which. An odd power has the sign of $x$. It goes up on one side and down on the other, and this is a shelf.
 
-"There's a six," said Alice.
+> **The rule of the first number.** At a level spot, look for the first number after the slope that is not zero. If it is the second, the fourth, the sixth and so on, the spot is a hollow for a plus and a hill for a minus. If it is the third, the fifth and so on, the spot is neither.
 
-"That's below the bend. That's the *cellar*." He folded the paper. "Nobody parks in the cellar."
+And if all numbers are zero, as many as one likes to read? The copyist put this question into a drawer, and it did not stay there for long. It comes out again in the last tale of this chapter.
 
-So the mare pulled the sixty poles to the lay-by above the bakery, and Jothsev unhooked her. Everybody let go. The sledge stood.
+## How closely two lines keep together
 
-It stood while Jothsev counted to a hundred, and it stood while he led the mare away. The copyist wrote down the time. Mr Edmund put his wedge back into his pocket, and he looked hurt.
+C looks flatter than A, and D flatter than C. There is a name for this. Two curves have **contact of order $n$** at a point if there the heights agree, and the slopes, and so on up to the derivative $n$, and the next one does not agree. A curve and its tangent always agree in height and slope. So $x^2$ has contact of order $1$ with its level tangent, $x^3$ of order $2$ and $x^4$ of order $3$.
 
-Then Euclid jumped on the poles, because they were now the highest thing in the street.
+Many people believe that a tangent never crosses its curve. But the shelf C is below its tangent on the left and above it on the right. The next piece decides here too. If the order of contact is even, as with $x^3$, the next power is odd, and the curve goes across. If the order is odd, it stays on one side, at least near the point.
 
-## Forty metres
+Rails show what the order is good for. Put a straight track and the arc of a circle with a radius of $500$ metres together, so that height and slope agree. This is contact of order $1$, and to the eye the joint is perfect. But the bend jumps there from $0$ to $\frac1{500}$. A train with $20$ metres in a second is pushed sideways by the bend, and in one instant everybody gets a shove of about a twelfth of their own weight. So a piece of track is laid between the two, on which the bend grows evenly from $0$. In the drawing below it is $\frac{x^3}{300000}$, with $x$ in metres. After $100$ metres it has the bend of the circle, and nobody has spilled any soup.
 
-It moved so little that Oliver thought it was the street. "It's only settling down," he said.
+![Figure 5. The bend along the rails. Above: straight track and circle put together. Below: with a piece of track whose bend grows evenly.](figs/05-en.svg)
 
-It settled down by a finger. After that it settled down by a hand. Alice took hold of a pole, and Quilsev took hold of Alice, and for a moment it looked as if it would be enough. Then the snow in front of the runners folded up like a tablecloth, and there was only one direction left.
+For lunch the copyist recommended A. D is a hollow too, but one millimetre is not much of a wall. The club sent its thanks. The cheese had stayed exactly where it was put. The bread, about which nobody had asked, had been round as well.
 
-Down there, forty metres away, stood the back door of the bakery. It was open, as always, because of the heat.
+## The road so far
 
-"DOOR!" shouted Oliver.
+![Figure 6. The way of this tale. If the slope is zero, one reads on until a number speaks, and then there are three ends.](figs/06-en.svg)
 
-It is not known whether the baker heard him. It is known that he took one step to the left. "At most one," he said later. Past him came a cat, and sixty poles, and a sledge. They went by the oven, they went by the trays, and they were stopped by the sugar.
+::: {.verse}
+**The First That Speaks**
 
-It was a full barrel, and it had been standing there for thirty years. For a moment there was a white cloud, and in it one could hear something trickle. When it had settled, Euclid was sitting on the topmost pole, and he was a white cat. He began with the left front paw.
-
-The baker looked into the barrel, and then he looked at the floor.
-
-"At most a pound left," he said.
-
-![Figure 1. Thursday, half past nine. The lay-by above the bakery was as flat as a table. Only it was not a place where a sledge can stay.](figs/1-sugar.svg)
-
-## The cellar has a say
-
-It took until two o'clock to get the sledge up the street again. The mare had gone, so the town did it, and every few steps somebody said how far it was still, and at most how much farther. Nobody was angry with Oliver. That was almost worse.
-
-He sat on the step of the well with the card on his knees. "Slope nought," he said. "Bend nought. The water was *level*."
-
-"The water only knows the spot where it stands," said Alice. She had sugar in her hair. "Let's do with the lay-by what we did with the way. We take the corner, and we make the copy." She wrote it into the snow. "Nought, and nought, and nought. And then the six. Three times two falls out on the way up, that's six as well. So what's left is just..."
-
-$$\frac{6}{3!}\,x^3=x\cdot x\cdot x$$
-
-"My cube," said Oliver dully.
-
-"One rope up the street it's one metre high. And one rope *down* the street? That's minus one. Minus times minus times minus."
-
-"Minus." He raised his head. "So on one side it goes up, and on the other side it goes down. It isn't a hollow. It isn't a hill either. It's a shelf on a slope. If Euclid had pushed it *up* the street, it would have come back and gone straight past us." He thought about it, and it did not make him happier. "Whatever he'd done, it would have ended in the sugar."
-
-"But it was very flat," said Alice. "You were right about that. A tenth of a rope from the middle, that's four metres, there the well has dropped a whole centimetre. The shelf has only dropped a millimetre."
-
-"A sledge doesn't ask how *much*," said Oliver slowly. "It only asks *which way is down*."
-
-He looked at the card again, and now he read it differently. He put his finger on the first number, and he moved it to the right, across the noughts, until it bumped into something.
-
-"The noughts don't say anything," he said. "They only say: ask the next one. And the first one that isn't nought, that's the one that decides."
-
-"And those behind it?" asked Quilsev. "One might have a hundred floors on such a card."
-
-"Those have one more $x$ in them. When you're near, that makes them small. They may talk, but they're too quiet."
-
-"*How* near?" said four people at once. They were in Nearly, after all.
-
-Oliver reckoned. "Let's say that no floor is over 24. Then the next line is at most $x\cdot x\cdot x\cdot x$. That's as loud as the shelf after one whole rope. Nearer than that it's quieter. At half a rope it's half as loud, and at a tenth of a rope a tenth." He was getting his colour back. "So near enough, only the first one counts. For any card. One only has to go near enough."
-
-That left the church and the school. On both cards stood four noughts in a row, and behind them at last a number: behind the church −24, beside the school 24. The tin of water had stood still in both places. One of them will hold sixty poles for a day and a night. Which one, and how do you know? Try it with one step to the left and one step to the right before you read on.
-
-## One bun goes, one bun comes back
-
-"Four of them," said Alice. "Minus times minus times minus times minus. That's plus!" She drew it in the snow. "So left and right are the *same*. With an even floor both sides do the same thing, whatever it is. And then there's only the sign left. Beside the school it goes up on both sides. That's the hollow. Behind the church it goes down on both sides."
-
-"And with an odd floor the sides always quarrel," said Oliver. He got up. "I'd still like to see it. With something smaller than sixty poles."
-
-The baker gave him a bun from the day before yesterday, which was as round as a ball and nearly as hard as one.
-
-Behind the church the bun lay quite still, for that place was even flatter than the shelf. Oliver blew on it from the right. The bun thought about it, went to the left, and disappeared behind a gravestone. They fetched it. He blew on it from the left, and it went to the right and jumped down the steps to the street. There it was found by the mare, who was coming back from the court with a letter. She ate it, and while she did it she looked at nobody.
-
-Beside the school they needed a second bun. He blew. It rolled away, became slower, and stopped. For a long time it did nothing at all. Then it came back, but in no hurry, went past the middle, and stopped on the other side.
-
-"The softer I blow, the longer it takes," said Oliver, after he had been lying on his stomach for ten minutes. "The *shorter* the way, the *longer* it takes!"
-
-"It's very flat there," said Alice. "It has to think for a long time about where down is."
-
-"But it finds it," said Oliver.
-
-At three o'clock the sledge stood beside the school. The whole class came out and was allowed to push. It gave way by a metre, it stood still, and it came back like an old dog.
-
-![Figure 2. The four lay-bys without snow. At each one the middle is level. What the ground does on the left and on the right is said by the first number that is not nought.](figs/2-four.svg)
-
-::: {.play #let-it-go}
-![](figs/play-still.svg)
-
-**Would you let go of the rope?** You get the card of a lay-by, and you say what it is: a hollow, a hill, a shelf, or not level at all. Then the snow is swept away, and you see where the sledge goes when somebody bumps into it. In two rounds there is more on the card than you need. On paper, write down the card 0, 0, 0, 0, 0, −120. Which way does the sledge go?
+| Go down the list of noughts until
+|     A number shows its face.
+| A hollow there, or else a hill,
+|     If even is its place.
+|
+| But if the place is odd, beware:
+|     One side goes up, one down.
+| You put the cheese down safely there
+|     And find it in the town.
 :::
+
+Oliver was still thinking about the one millimetre of D. In his opinion one could simply leave it out, because it was so small. The copyist looked at the floor under her desk, where two waste-paper baskets stood. When is a thing so small that one may throw it away?
 
 ## The mathematical secret
 
-> **The first number that is not nought.** Let $f'(c)=f''(c)=\dots=f^{(n-1)}(c)=0$ and $f^{(n)}(c)\ne0$, with $n\ge2$.
+> **Second derivative test.** Let $f$ be differentiable near $c$, $f'(c)=0$, and let $f''(c)$ exist. If $f''(c)>0$, then $f$ has a local minimum at $c$. If $f''(c)<0$, then $f$ has a local maximum at $c$. If $f''(c)=0$, the test says nothing.
 >
-> If $n$ is even and $f^{(n)}(c)>0$, then $f$ has a strict local minimum at $c$, a hollow. If $n$ is even and $f^{(n)}(c)<0$, it has a strict local maximum, a hill. If $n$ is odd, it has neither.
+> **First number that is not zero.** Let $f'(c)=\dots=f^{(n-1)}(c)=0$, $f^{(n)}(c)\ne0$, and let $f^{(n)}$ be continuous near $c$. If $n$ is even, $c$ is a local minimum for $f^{(n)}(c)>0$ and a local maximum for $f^{(n)}(c)<0$. If $n$ is odd, $c$ is neither.
+>
+> **Contact.** $f$ and $g$ have contact of order $n$ at $a$ if $f^{(k)}(a)=g^{(k)}(a)$ for $k=0,\dots,n$ and $f^{(n+1)}(a)\ne g^{(n+1)}(a)$. If $f^{(n+1)}$ is continuous near $a$ and $n\ge1$ is the order of contact with the tangent, then near $a$ the curve crosses the tangent for even $n$ and stays on one side for odd $n$.
 
-With $n=2$ this is called the **second derivative test**, and for most hollows and hills that is all one needs. When the bend is nought, the test says nothing. It does not say "level", it does not say "neither". It is simply silent, and one has to ask the next floor.
+The second statement follows from the formula of Lagrange in the second tale. All pieces between are zero, so
 
-Near $c$ the copy is $f(c)+\frac{f^{(n)}(c)}{n!}(x-c)^n$, because everything between is nought. By 9.2 the difference $f(x)-f(c)$ is exactly such a line, but its number is read somewhere in between. If $f^{(n)}$ is continuous, that number has the same sign as at $c$, as long as one stays near enough.
+$$f(x)-f(c)=\frac{f^{(n)}(p)}{n!}(x-c)^n$$
 
-How well does a curve lie on its tangent? If the two agree in height, slope and so on down to floor $n$, and on the next floor they no longer agree, one says that they have **contact of order $n$**. With the level line at 0, $x^2$ has contact of order 1, $x^3$ of order 2 and $x^4$ of order 3. Order says how flat it is. It does not say if it is safe.
+with some $p$ between $c$ and $x$. Near $c$ the number $f^{(n)}(p)$ has the sign of $f^{(n)}(c)$, because the derivative is continuous. The rest is the sign of the power. A point where the curve changes from bending down to bending up, or the other way round, is a point of inflection. If $f''(a)=0$ and $f'''(a)\ne0$, then $a$ is one.
 
-![Figure 3. From the middle to one rope: the square, the cube and the fourth power. After half a rope they are 25, 12.5 and 6.25 centimetres high. The higher the order, the longer the curve stays down.](figs/3-order.svg)
+## Alice's notebook
 
-## Puzzles
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Level is not enough | The cheese that reached the valley first | Look at the bend at each level spot |
+| The sign of the bend | Falls, level, rises: a hollow | Decide between the best and the worst |
+| Local | The hollow at $1$ and the deep left end | Do not promise the lowest place of all |
+| The first number that is not zero | The shelf C, the hollow D, the hill E | Go on when the bend is silent |
+| Order of contact | Rails without a shove | Say how closely two curves keep together |
 
-1. The curve $x^4-2x^2$ is level at three places. Which are hollows, and which are hills?
-2. What order of contact does $\cos x$ have at 0 with the level line at the height 1?
-3. A lay-by has the card 7, 0, 0, 0, 0, −120, 720. Would you let go?
+## Think about it
 
-::: answers
-**1.** The slope $4x^3-4x$ is nought at −1, 0 and 1, and the bend is $12x^2-4$. At 0 it is −4, so there is a hill of the height 0. At −1 and at 1 it is 8, so there are two hollows, each at −1. **2.** Order 1. Height and slope agree, but the bend of the cosine is −1 and the line has none. **3.** No. The 7 is only the height. The first number that counts is the −120 on floor 5, and 5 is odd. So it goes down on one side, and here it is the right side: near the middle the ground is $7-x^5+x^6$. The 720 comes too late.
+1. The path $x^4-2x^2$ is level at $-1$, $0$ and $1$. Which of the three spots would you take for the cheese?
+2. The cosine has the height $1$ at $0$, with the level tangent $y=1$. What is the order of contact? Does the curve cross the tangent there?
+3. Somebody says: "The bend is zero, so the curve is straight there." Which scrap shows that this is wrong?
+
+::: {.answers}
+**Answers.** 1. $-1$ or $1$. The bend is $12x^2-4$. At $\pm1$ it is $8$, so there are hollows. At $0$ it is $-4$, so there is a hill. 2. The slope agrees, but the bend is $-1$ and not $0$. So the order is $1$, which is odd, and the curve stays below its tangent. 3. Each of C, D and E. The bend is zero at the nail alone, and the path leaves its tangent on both sides.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real runners stick a little. Suppose that they hold until the ground falls by one metre in a hundred. Then on the hill at the well a sledge would stand safely up to eight metres from the middle, and on the shelf up to nearly fifteen. Euclid would have had to jump harder. And nobody can measure a nought. Whoever measures the bend of a lay-by gets nought, at most so and so much wrong, and a tiny bend that hides in there would have the first word.
-
-## On the landing
-
-In the evening the whole of Nearly was sawing. Forty-seven poles were cut by the list, each with a length of its own. The last thirteen were easy, because they were all alike. Three metres, said the yellow sheet from the drawer, for it was level there.
-
-::: verse
-| The slope is nought, the bend is nought,
-| the next is nought as well.
-| You've read three numbers, and you've got
-| a place that will not tell
-|
-| which way a sledge would like to slide.
-| Read on, until one's there.
-| An odd one lets go on one side.
-| An even one takes care,
-|
-| with plus, of poles and cat and all.
-| With minus, mind your nose.
-| And if there's nothing there at all?
-| I've asked, and no one knows.
-:::
-
-"I do," said the copyist. She had sawdust on her sleeve protectors. "If they're all nought, it's level. Then there's nothing to find. I have such a sheet, the yellow one. I needed one minute for it." She blew on the saw. "Mistake nought."
-
-Alice opened her mouth. Then she closed it again, because she did not know what she wanted to say.
-
-Beside the school stood the empty sledge, and in it, under three furs, lay Jothsev. "I'm going to sleep now," he said. "At six I'd like to be here."
-
-"At most a hand to the left or to the right," said Oliver.
-
-"I can live with that," said Jothsev, and he pulled the fur over his beard.
-
-Then it was quiet. In the bakery somebody was still sweeping, and one could hear the sugar in the pan, first the lumps, then the grains, and then only the dust. And up the street came two people with shovels, one long and one short. One heard them long before one saw them, for they were quarrelling about who has the harder half of a hole.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The professor on the wall**
-
-Colin Maclaurin went to the university of Glasgow when he was eleven. At nineteen he was a professor in Aberdeen, after an examination of ten days. In 1742 he printed a work of 763 pages about Newton's calculus, and among other things it deals with maxima and minima. Then in September 1745 an army marched on Edinburgh, and he was to look after the walls of the city. "When I was promised hundreds of workers I could hardly get dozens," he wrote. The gates were opened, and Maclaurin fled. In York he was the guest of the archbishop. He came back in November, on cold roads, fell ill, and died in the following year.
+**An answer of 763 pages.** The philosopher Berkeley had written that the new calculus rested on false reasoning. Colin Maclaurin thought that so able a person had perhaps only read too short an explanation, and wrote a fuller one. His *Treatise of Fluxions* appeared in 1742 in two volumes with $763$ pages. It contains important work on maxima and minima, and also the special case of the Taylor series with the nail at $0$. This case has his name today, although he himself named Taylor.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Colin Maclaurin", MacTutor.*
-:::
 
-::: card
-**How it happened · Two thousand pebbles**
+**Two thousand pebbles.** Is there a body without holes or dents, of one material throughout, that has only one place on which it rests steadily, and only one on which it can be balanced like a pencil on its tip? The mathematician Vladimir Arnold thought it possible. On a holiday on a Greek island Gábor Domokos and his wife turned over $2000$ pebbles and found none. Later he and Péter Várkonyi proved that there is such a body, and built one, the Gömböc. A tortoise with a high shell comes near to it, and it gets back on its feet by itself.
 
-Can there be a body that has one single place to lie on, and one single place to balance on? It must be solid, the same everywhere inside, and without dents. For a long time Gábor Domokos tried to prove that there is none. Then the mathematician Vladimir Arnold told him that there might be one after all. On a holiday on a Greek island he and his wife looked at 2,000 pebbles from the beach, one after the other. None of them could do it. In the end he and Péter Várkonyi built the body by calculation, and they called it Gömböc. If one kicks it a little, it comes back.
-
-*Source: Marianne Freiberger, "The story of the Gömböc", Plus Magazine, 2009.*
-:::
-
-::: links
-**Next tale:** 9.5, *Smaller than Small*. Two people with shovels, one hole, and a judge.
-
-**Look back:** 8.8, *The Portrait of a Curve*, with its hills and hollows. And 8.4, *The Driver Who Never Moved*, where Jothsev lay down in his sledge.
-
-**A postcard from the station N2** (The Mountains of Change): *"Dear Oliver, here the ground can be a hollow to the left and right and a hill to the front and back, both at the same spot. We call it a saddle. We have rented out four of them, and we are looking for the customers. Edmund & Sons, Mountain Branch."*
-
-**In the Math3 Handbook:** N1, section 9.4, theorem `thm:second-derivative-test`, examples `ex:tay-second-test` and `ex:tay-order-contact`.
-:::
+*Source: "The story of the Gömböc", Plus Magazine.*
