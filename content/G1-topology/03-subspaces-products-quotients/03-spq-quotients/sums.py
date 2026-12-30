@@ -3,8 +3,8 @@ from itertools import chain, combinations, product
 from math import cos, isclose, pi, sin
 
 LATE = 0.95
-# the sides of a sheet, read once round from the lower left corner; a capital letter is an arrow against the reading
-WORDS = {'cylinder': '.b.B', 'moebius': '.b.b', 'torus': 'abAB', 'klein': 'abAb', 'plane': 'abab'}
+# the sheets of Figure 4, a = blue and b = orange: the sides, read once round from the lower left corner; a capital letter is an arrow against the reading
+WORDS = {'cylinder': '.b.B', 'moebius': '.B.B', 'torus': 'abAB', 'klein': 'aBAB', 'plane': 'abab'}
 
 
 def subsets(points):
@@ -105,6 +105,8 @@ if __name__ == '__main__':
     assert meets == [(0, 100)]
     # four sheets, and the fifth one: edges that are left, sides for a painter
     assert {k: sheet(w) for k, w in WORDS.items()} == {'cylinder': (2, 2), 'moebius': (1, 1), 'torus': (0, 2), 'klein': (0, 1), 'plane': (0, 1)}
+    # both orange arrows turned about: the same bottle under its other name
+    assert WORDS['klein'].replace('B', 'b') == 'abAb' and (sheet('abAb'), corners('abAb')) == (sheet('aBAB'), corners('aBAB'))
     assert corners(WORDS['torus']) == corners(WORDS['klein']) == 1 and corners(WORDS['cylinder']) == corners(WORDS['moebius']) == corners(WORDS['plane']) == 2
     # the painters meet when each has gone half a round, and half of the paper is not painted yet
     steps, left = painters(12)

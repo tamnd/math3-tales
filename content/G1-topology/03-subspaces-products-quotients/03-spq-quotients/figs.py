@@ -5,7 +5,7 @@ import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import LATE, ring
 
-LAND, WATER, GREEN = '#eef1df', '#9cc7e6', '#3f7a4d'
+LAND, WATER, GREEN, WOOD = '#eef1df', '#9cc7e6', '#3f7a4d', '#a9743f'
 TEXT = {
     'en': dict(
         west='west', east='east', house='customs', seam='the seam', paper='on the paper', world='in the kingdom', half='half a pond', whole='two halves', dry='no room here', frog='room on all sides',
@@ -18,24 +18,24 @@ TEXT = {
                 'Half a pond on the east border with dry land behind it, and a pond made of two halves that meet at the seam',
                 'A string with blue pieces at both ends, and a ring on which the two pieces are one blue arc round the glued point',
                 'Four squares: one pair of sides with arrows alike, one pair with an arrow turned, two pairs alike, and two pairs with one arrow turned',
-                'A cylinder, a Möbius strip, a torus and a Klein bottle in space, with the seams in the colours of the arrows',
+                'A cylinder, a Möbius strip, a torus and a Klein bottle in space, with the seams in the colours of the arrows and a red ring where the Klein bottle passes through itself',
                 'A strip with the numbers 1 and 2 at crossed corners, and a long line of two rounds with a blue part, an orange part and a white part',
                 'A figure eight that crosses itself, the same with one strand lifted, and a tube through a wall with two different hours',
                 'Six steps: glue, seam, ring, arrows, nose to nose, and the question of the next tale']),
     'vi': dict(
         west='tây', east='đông', house='hải quan', seam='đường nối', paper='trên giấy', world='trong vương quốc', half='nửa cái ao', whole='hai nửa', dry='phía này hết chỗ', frog='còn chỗ ở mọi phía',
-        string='sợi dây [0; 1] có hồ ở 0 và 1', ring='chiếc vòng', late='0,95', names=['mặt trụ', 'dải Möbius', 'mặt xuyến', 'chai Klein'], free='tự do',
+        string='sợi dây [0; 1] chấm hồ dán ở 0 và 1', ring='chiếc vòng', late='0,95', names=['mặt trụ', 'dải Möbius', 'mặt xuyến', 'chai Klein'], free='tự do',
         flat='dải giấy trải phẳng', way='đường đi của cây chổi: hai vòng kéo thẳng thành một hàng', alice='Alice', oliver='Oliver', white='còn trắng', first='vòng thứ nhất', second='vòng thứ hai',
-        page='trên giấy: nét bút cắt nhau', room='trong phòng: đoạn này vượt trên', four='trong bốn chiều', wall='thành ống: giờ 0', tube='đoạn ống: giờ 1',
+        page='trên giấy: nét cắt nhau', room='trong phòng: bắc qua', four='trong bốn chiều', wall='vách ống: giờ 0', tube='đoạn ống: giờ 1',
         road=[('Dán', 'x và y là một'), ('Đường nối', 'cứ nhìn lên giấy'), ('Chiếc vòng', '0 gặp 1'), ('Mũi tên', 'bốn thế giới'),
               ('Mũi chạm mũi', 'chỉ một mặt'), ('Tiếp theo', 'hai cái bát')],
         titles=['Bản đồ có trạm hải quan ở biên giới phía tây và phía đông, và mặt trụ trên đó hai trạm là một',
                 'Nửa cái ao ở biên giới phía đông, sau lưng là đất khô, và cái ao ghép từ hai nửa gặp nhau ở đường nối',
                 'Sợi dây có đoạn màu xanh ở hai đầu, và chiếc vòng trên đó hai đoạn ấy thành một cung xanh quanh điểm vừa dán',
                 'Bốn hình vuông: một cặp cạnh cùng hướng, một cặp có mũi tên quay ngược, hai cặp cùng hướng, và hai cặp trong đó một mũi tên quay ngược',
-                'Mặt trụ, dải Möbius, mặt xuyến và chai Klein trong không gian, đường nối mang màu của mũi tên',
+                'Mặt trụ, dải Möbius, mặt xuyến và chai Klein trong không gian, đường nối mang màu của mũi tên, vòng đỏ ở chỗ chai Klein chui qua chính mình',
                 'Dải giấy có số 1 và số 2 ở các góc chéo nhau, và một hàng dài hai vòng với phần xanh, phần cam và phần trắng',
-                'Số tám cắt chính mình, số tám có một đoạn được nhấc lên, và đoạn ống chui qua thành với hai giờ khác nhau',
+                'Số tám cắt chính mình, số tám có một đoạn được nhấc lên, và đoạn ống chui qua vách với hai giờ khác nhau',
                 'Sáu bước: dán, đường nối, chiếc vòng, mũi tên, mũi chạm mũi, và câu hỏi của truyện sau']),
 }
 
@@ -95,11 +95,26 @@ def torus(u, v):
 
 
 def klein(u, v):
-    a, b = pi * u, 2 * pi * v
-    c, s, d = cos(a), sin(a), cos(b)
-    x = -2 / 15 * c * (3 * d - 30 * s + 90 * c**4 * s - 60 * c**6 * s + 5 * c * d * s)
-    y = -1 / 15 * s * (3 * d - 3 * c * c * d - 48 * c**4 * d + 48 * c**6 * d - 60 * s + 5 * c * d * s - 5 * c**3 * d * s - 80 * c**5 * d * s + 80 * c**7 * d * s)
-    return x, 2 / 15 * (3 + 5 * c * s) * sin(b), y
+    """The bottle: for u up to 1/2 the neck bends over the top into the body, after that the body narrows and goes up inside as the neck. (1, v) is (0, 1 - v)."""
+    a, b = 2 * pi * u, 2 * pi * v + pi / 2
+    r = 4 * (1 - cos(a) / 2)
+    if u < .5:
+        return 6 * cos(a) * (1 + sin(a)) + r * cos(a) * cos(b), -r * sin(b), 12 * sin(a) + .75 * r * sin(a) * cos(b)
+    return 6 * cos(a) * (1 + sin(a)) - r * cos(b), -r * sin(b), 12 * sin(a)
+
+
+def passes():
+    """Where the bottle passes through itself: at the same height the round body and the round neck, both of them circles, meet in two points."""
+    front = []
+    for k in range(301):
+        a = pi / 2 * k / 300                                 # the height is -12 sin a for both
+        x1, r1 = -6 * cos(a) * (1 - sin(a)), 4 * (1 + cos(a) / 2)
+        x2, r2 = 6 * cos(a) * (1 - sin(a)), 4 * (1 - cos(a) / 2)
+        gap = x2 - x1
+        if gap and r1 - r2 <= gap <= r1 + r2:
+            along = (gap * gap + r1 * r1 - r2 * r2) / (2 * gap)
+            front.append((x1 + along, -max(r1 * r1 - along * along, 0) ** .5, -12 * sin(a)))
+    return front + [(x, -y, z) for x, y, z in reversed(front)] + front[:1]
 
 
 def mids(s, x1, y1, x2, y2, colour, heads=1):
@@ -253,7 +268,10 @@ def draw(lang, t, num):
     surface(s, 175, 118, 92, cylinder, 30, 3, (.35, .42), skin, [(cross, ORANGE, 5), ([(u, 0) for u in line], INK, 1.6), ([(u, 1) for u in line], INK, 1.6)])
     surface(s, 520, 118, 96, moebius, 40, 4, (.5, .75), skin, [(cross, ORANGE, 5), ([(k / 60, 0) for k in range(61)], INK, 1.8), ([(k / 60, 1) for k in range(61)], INK, 1.8)])
     surface(s, 175, 372, 84, torus, 36, 16, (.45, .8), skin, [(cross, ORANGE, 5), ([(u, .25) for u in line], BLUE, 5)])
-    surface(s, 520, 366, 49, klein, 48, 18, (.35, .22), '#e9d3a4', [([(u, 0) for u in (k / 60 for k in range(61))], BLUE, 3.6), (cross, ORANGE, 4)], .5, (.15, 0, 2.1), .1)
+    view, middle, size = (-.55, .25), (-2, 0, 1.6), 7.2
+    surface(s, 530, 372, size, klein, 72, 24, view, '#e9d3a4', [([(k / 90, 0) for k in range(91)], BLUE, 3.6), (cross, ORANGE, 4)], .42, middle, .5)
+    ring_at = [turn([a - b for a, b in zip(p, middle, strict=True)], *view) for p in passes()]
+    s.curve([(530 + size * p[0], 372 - size * p[1]) for p in ring_at], '#a33c3c', 3.4)
     for (x, y), name in zip(((175, 246), (520, 246), (175, 500), (520, 500)), t['names'], strict=True):
         s.text(x, y, name, bold=True)
     s.save('05', lang, t['titles'][4])
@@ -278,10 +296,13 @@ def draw(lang, t, num):
     s.line(x0 + w / 2, y0 - 34, x0 + w / 2, y0 + h + 14, INK, 1.6, '7 5')
     s.text(x0 + 3 * w / 4, y0 + h / 2 + 6, t['white'])
     m = x0 + w / 4
-    s.add(kit.person('alice', m - 19, y0, .92, 1, 10))
-    s.add(kit.person('oliver', m + 21, y0, .92, -1, 10))
-    s.text(m - 44, y0 - 66, t['alice'], at='end')
-    s.text(m + 46, y0 - 66, t['oliver'], at='start')
+    for who, side, colour, tall in (('alice', 1, BLUE, 104), ('oliver', -1, ORANGE, 118)):
+        x, hand = m - 17 * side, (m - 17 * side - side * 6, y0 - .92 * (tall - 36) + 34)
+        s.line(hand[0], hand[1], hand[0] - 13 * side, y0 - 9, WOOD, 4)
+        s.poly([(hand[0] - 9 * side, y0 - 12), (hand[0] - 18 * side, y0 - 9), (hand[0] - 21 * side, y0), (hand[0] - 8 * side, y0)], colour)
+        s.add(kit.person(who, x, y0, .92, side, -112))
+    s.text(m - 56, y0 - 74, t['alice'], at='end')
+    s.text(m + 50, y0 - 74, t['oliver'], at='start')
     s.arrow(x0 + 6, y0 - 14, x0 + 84, y0 - 14, BLUE, 3)
     s.arrow(x0 + w / 2 - 8, y0 - 14, x0 + w / 2 - 86, y0 - 14, ORANGE, 3)
     s.text(m, y0 + h + 40, t['first'])
