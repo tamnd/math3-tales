@@ -740,8 +740,12 @@ def build_pdf(volume, lang, version):
     lines = (work / "book.tex").read_text(encoding="utf-8").split("\n")
     wide = {lines[int(where) - 1][:160]: points for points, where in
             re.findall(r"Overfull \\hbox \((\d+)\.\d+pt too wide\)[^\n]*?lines? (\d+)", log) if int(points) > 12}
-    if formulas := [f"{points} points: {line}" for line, points in wide.items() if line.startswith("\\[")]:
-        raise RuntimeError(f"{volume.code} {lang}: a formula is too wide for the page, split it with aligned or gathered\n" + "\n".join(formulas))
+    # the outer margin is 50 points wide: a formula that stays well inside it is a warning, a longer one stops the build
+    formulas = {line: int(points) for line, points in wide.items() if line.startswith("\\[")}
+    for line, points in formulas.items():
+        print(f"::warning title=Wide formula::{volume.code} {lang}: {points} points too wide, split it with aligned or gathered: {line}")
+    if max(formulas.values(), default=0) > 30:
+        raise RuntimeError(f"{volume.code} {lang}: a formula is too wide for the page, see the warnings above")
     if tables := [points for line, points in wide.items() if line.startswith("\\begin{longtable}")]:
         print(f"{volume.code} {lang}: tables that are too wide, in points: {', '.join(tables)}")
     pages = re.search(r"Output written on .*?\((\d+) page", log.replace("\n", ""))

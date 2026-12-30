@@ -157,7 +157,7 @@ Alice wrote in her notebook what she had wanted to know. One may leave out as mu
 >
 > **The theorem of Eckart and Young:** for every matrix $B$ of the same shape with rank at most $k$,
 >
-> $$\lVert A-B\rVert\ \ge\ \lVert A-A_k\rVert=\sigma_{k+1},\qquad \lVert A-B\rVert_F\ \ge\ \lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}$$
+> $$\begin{aligned}\lVert A-B\rVert&\ge\lVert A-A_k\rVert=\sigma_{k+1},\\ \lVert A-B\rVert_F&\ge\lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}\end{aligned}$$
 >
 > **The cost** of $A_k$: $k(m+n+1)$ numbers instead of $mn$.
 >

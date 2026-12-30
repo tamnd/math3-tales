@@ -154,7 +154,7 @@ Alice ghi vào sổ điều cô muốn biết từ hôm trước. Tùy ta hỏi 
 >
 > **Định lý Eckart và Young:** với mọi ma trận $B$ cùng cỡ có hạng không quá $k$,
 >
-> $$\lVert A-B\rVert\ \ge\ \lVert A-A_k\rVert=\sigma_{k+1},\qquad \lVert A-B\rVert_F\ \ge\ \lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}$$
+> $$\begin{aligned}\lVert A-B\rVert&\ge\lVert A-A_k\rVert=\sigma_{k+1},\\ \lVert A-B\rVert_F&\ge\lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}\end{aligned}$$
 >
 > **Chi phí** cho $A_k$: $k(m+n+1)$ số thay cho $mn$ số.
 >
