@@ -1,48 +1,66 @@
-"""The numbers of T1 5.2: the visitor 5,036 and her parts, the form for 12, and the 24 buttons of 360."""
-from math import gcd, prod
+"""The numbers of T1 5.2: the cuts of 12, the grid of 72, the three light suitcases of 360 and the rule for each counter."""
+from math import gcd, isqrt, log
+
+LIMIT = 400
 
 
-def divisors(n): return [d for d in range(1, n+1) if n % d == 0]
-def tau(n): return len(divisors(n))
-def sigma(n): return sum(divisors(n))
-def strangers(n): return sum(gcd(k, n) == 1 for k in range(1, n+1))
-def table(a, b): return [d*e for d in divisors(a) for e in divisors(b)]
-def twice(a, b): return sorted({x for x in table(a, b) if table(a, b).count(x) > 1})
+def primes_in(n):
+    out, p = [], 2
+    while n > 1:
+        while n % p == 0:
+            out.append(p)
+            n //= p
+        p += 1
+    return out
 
 
-# the visitors of day 5,036, and the lady with her parts
-assert divisors(5036) == [1, 2, 4, 1259, 2518, 5036] and 5036 == 2*2*1259 == 2*2518 == 4*1259
-assert divisors(1259) == [1, 1259] and divisors(2518) == [1, 2, 1259, 2518]
-assert tau(2)*tau(2518) == 8 != tau(5036) == 6 and sorted(table(2, 2518)) == [1, 2, 2, 4, 1259, 2518, 2518, 5036] and twice(2, 2518) == [2, 2518]
-assert tau(4)*tau(1259) == 3*2 == 6 and sorted(table(4, 1259)) == divisors(5036)
-assert sigma(4) == 7 and sigma(1259) == 1260 and 7*1260 == 8820 == sigma(5036)
-assert strangers(4) == 2 and strangers(1259) == 1258 and 2*1258 == 2516 == strangers(5036)
-# the form of Alice
-assert 2*2*2 == 8 and (tau(12), sigma(12), strangers(12)) == (6, 28, 4) == (3*2, 7*4, 2*2) and divisors(12) == [1, 2, 3, 4, 6, 12]
-assert (1+2+4)*(1+3) == 28 and 1+2+4 == 7 and 3+6+12 == 21
-# the old man
-assert 360 == 8*9*5 and (tau(8), tau(9), tau(5)) == (4, 3, 2) and 4*3*2 == 24 == tau(360)
-assert (sigma(8), sigma(9), sigma(5)) == (15, 13, 6) and 15*13*6 == 1170 == sigma(360)
-assert strangers(8)*strangers(9)*strangers(5) == 4*6*4 == 96 == strangers(360)
-# the rule: strangers may be asked alone, and only they
-for a in range(1, 41):
-    for b in range(1, 41):
-        ok = gcd(a, b) == 1
-        assert (tau(a)*tau(b) == tau(a*b)) == ok and (sigma(a)*sigma(b) == sigma(a*b)) == ok and (not twice(a, b)) == ok
-        assert not ok or strangers(a)*strangers(b) == strangers(a*b)
-# the sieve at home: up to 12 each number adds its strokes
-assert [tau(n) for n in range(1, 13)] == [1, 2, 2, 3, 2, 4, 2, 4, 3, 4, 2, 6]
-# the cups up to and including Tuesday
-assert sum(5036//k for k in range(1, 5037)) == 43698
-# puzzles
-assert 72 == 8*9 and tau(72) == 12 and sigma(72) == 15*13 == 195
-assert 1000 == 8*125 and tau(1000) == 4*4 == 16 and sigma(1000) == 15*156 == 2340 and 1+5+25+125 == 156
-assert [n for n in range(1, 200) if tau(n) == 5] == [16, 81] and 81 == 3**4 and min(n for n in range(1, 100) if tau(n) == 10) == 48 == 16*3
-# the play
-assert [(a, 72//a) for a in divisors(72) if 1 < a <= 72//a and gcd(a, 72//a) == 1] == [(8, 9)]
-assert [(a, 90//a) for a in divisors(90) if 1 < a <= 90//a and gcd(a, 90//a) == 1] == [(2, 45), (5, 18), (9, 10)]
-assert not [a for a in divisors(32) if 1 < a < 32 and gcd(a, 32//a) == 1]
-# the cards: 60 divisors, and a cube that looks for a square
-assert 60 == 2*2*3*5 and prod((1+1, 1+1, 2+1, 4+1)) == 60 and 3**2*2**4*7*5 == 5040 and tau(5040) == 60
-assert 7**3 == 343 and sigma(343) == 1+7+49+343 == 400 == 20**2 and sigma(1) == 1
-print('T1 5.2 ok')
+def divisors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
+
+
+tau = {n: len(divisors(n)) for n in range(1, 2 * LIMIT)}
+sigma = {n: sum(divisors(n)) for n in range(1, 2 * LIMIT)}
+phi = {n: sum(gcd(k, n) == 1 for k in range(1, n + 1)) for n in range(1, 2 * LIMIT)}
+omega = {n: len(set(primes_in(n))) for n in range(1, 2 * LIMIT)}
+big = {n: len(primes_in(n)) for n in range(1, 2 * LIMIT)}
+mu = {n: 0 if omega[n] < big[n] else (-1) ** big[n] for n in range(1, 2 * LIMIT)}
+liouville = {n: (-1) ** big[n] for n in range(1, 2 * LIMIT)}
+eps = {n: int(n == 1) for n in range(1, 2 * LIMIT)}
+mangoldt = {n: log(primes_in(n)[0]) if omega[n] == 1 else 0.0 for n in range(1, 2 * LIMIT)}
+
+CUT = {m: [[d * e for d in divisors(m)] for e in divisors(12 // m)] for m in (4, 2)}  # rows: divisors of the other part
+LAMPS = {(k % 4, k % 3): k for k in range(1, 13)}
+PARTS = [8, 9, 5]
+
+if __name__ == '__main__':
+    assert CUT[4] == [[1, 2, 4], [3, 6, 12]] and sorted(x for r in CUT[2] for x in r) == [1, 2, 2, 3, 4, 6, 6, 12]
+    assert tau[2] * tau[6] == 8 and tau[12] == 6 and tau[4] == 3 and tau[2] ** 2 == 4 and phi[4] == 2 and phi[2] == 1
+    assert len(LAMPS) == 12 and all((gcd(k, 12) == 1) == (gcd(r, 4) == 1 and gcd(s, 3) == 1) for (r, s), k in LAMPS.items()) and phi[12] == phi[4] * phi[3] == 4
+    assert [[f[n] for n in PARTS] for f in (tau, sigma, phi)] == [[4, 3, 2], [15, 13, 6], [4, 6, 4]] and [f[360] for f in (tau, sigma, phi)] == [24, 1170, 96]
+    assert divisors(72) == sorted(2 ** i * 3 ** j for i in range(4) for j in range(3)) and tau[72] == 12 and sigma[72] == 15 * 13 == 195 == 15 + 45 + 135 and phi[72] == 24
+    assert [phi[d] for d in (1, 2, 4, 8)] == [1, 1, 2, 4] and [phi[d] for d in (1, 3, 9)] == [1, 2, 6] and 8 * 9 == 72
+    assert 1 + 2 + 4 + 8 == 16 - 1 and 2 * (1 + 3 + 9) == 27 - 1 and sigma[28] == sigma[4] * sigma[7] == 7 * 8 == 56 == 2 * 28 and sum(divisors(28)[:-1]) == 28
+    assert [omega[2], omega[3], omega[6]] == [1, 1, 2] and mangoldt[6] == 0 < mangoldt[2] * mangoldt[3] and 89 * 97 == 8633 and primes_in(8633) == [89, 97]
+    assert [(tau[q], sigma[q], phi[q]) for q in (4, 8, 9, 5, 7)] == [(3, 7, 2), (4, 15, 4), (3, 13, 6), (2, 6, 4), (2, 8, 6)]
+    assert sum(divisors(343)) == 400 == 20 ** 2 and 5040 == 16 * 9 * 5 * 7 and 5 * 3 * 2 * 2 == 60 and 2520 == 8 * 9 * 5 * 7
+    # the rule of each counter, checked for all pairs m, n with mn <= LIMIT
+    pairs = [(m, n) for m in range(1, LIMIT + 1) for n in range(1, LIMIT // m + 1)]
+    for f in (tau, sigma, phi, mu, liouville, eps):
+        assert f[1] == 1 and all(f[m * n] == f[m] * f[n] for m, n in pairs if gcd(m, n) == 1)
+    for f in (liouville, eps):
+        assert all(f[m * n] == f[m] * f[n] for m, n in pairs)
+    for f in (tau, sigma, phi, mu):
+        assert any(f[m * n] != f[m] * f[n] for m, n in pairs)
+    assert all(omega[m * n] == omega[m] + omega[n] for m, n in pairs if gcd(m, n) == 1) and all(big[m * n] == big[m] + big[n] for m, n in pairs) and omega[4] == 1
+    for m, n in pairs:  # each divisor of mn is d * e in exactly one way when m and n are strangers
+        assert (len({d * e for d in divisors(m) for e in divisors(n)}) == tau[m] * tau[n]) == (gcd(m, n) == 1)
+        if gcd(m, n) == 1:
+            assert sorted(d * e for d in divisors(m) for e in divisors(n)) == divisors(m * n)
+    assert all(sum(phi[d] for d in divisors(n)) == n for n in range(1, LIMIT))
+    for p in (2, 3, 5, 7):
+        for a in range(1, 4):
+            assert sigma[p ** a] * (p - 1) == p ** (a + 1) - 1 and phi[p ** a] == p ** a - p ** (a - 1)
+    # the questions at the end
+    assert tau[200] == tau[8] * tau[25] == 12 and sigma[200] == 15 * 31 == 465 and phi[200] == 4 * 20 == 80
+    two = {n: 2 ** omega[n] for n in tau}
+    assert all(two[m * n] == two[m] * two[n] for m, n in pairs if gcd(m, n) == 1) and two[4] == 2 != two[2] ** 2 and isqrt(400) == 20

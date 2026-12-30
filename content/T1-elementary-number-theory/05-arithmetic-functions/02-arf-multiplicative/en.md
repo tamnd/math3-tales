@@ -1,228 +1,199 @@
 ---
 title: Ask the Parts, Then Multiply
+form: 2
+quote: "Cut along the dotted line, by all means. But first ask me where the dots are."
+by: "The number 12, to a boy with scissors"
 ---
 
-::: sofar
-**The story so far.** The fifth hill hears no bell from outside, because nobody there has a paper for it. Alice wants to get one from the Office of Divisors. For that the form for her number 12 must be full by Saturday at six, and it has seven lines. Oliver goes about as 361 and has only three divisors, one of them alone in the middle. All that the counters ask must be written in one line on the back of each tag. But at the first counter a clerk tries every number in turn, and the queue does not move. It is Tuesday, day 30.
+On Tuesday the queue at the Office of Divisors was so long that its end stood in the duck pond. The number 2520 was in the water up to the knees, with its suitcase on its head, and a duck was sitting on the suitcase.
+
+At the counters nobody hurried. Each large visitor opened a large case, and the clerk packed bag after bag to see which divisors there were. The registrar walked up and down in her felt slippers and looked unhappy, as far as one can do that in a whisper.
+
+Oliver had thought about it all night. The heavy visitors were the trouble. So one should cut each of them into two light ones, send the halves to two clerks, and put the two answers together. He had brought the garden scissors.
+
+![Figure 1. The queue of the office on Tuesday. Oliver has an idea and a pair of scissors.](figs/01-en.svg)
+
+It was a good idea. It was also a bad idea, and it took him until lunch to find out which it was on which occasion.
+
+## A cut that goes well
+
+The number 12 was the first who agreed to be cut. Its suitcase holds the blocks 2, 2 and 3. Oliver put 2 and 2 into one case and the 3 into another, so that $12=4\cdot3$. One clerk packed the bags of 4, which are 1, 2 and 4. A second clerk packed the bags of 3, which are 1 and 3.
+
+And now? A bag of 12 may hold some 2s and perhaps a 3. So it is one bag of the first clerk and one bag of the second, tipped together. Each bag from the left can meet each bag from the right, so there are not $3+2$ bags but $3\cdot2=6$. That is the correct answer for 12, and nobody has opened the large suitcase.
+
+$$\tau(12)=\tau(4)\cdot\tau(3)=3\cdot2=6$$
+
+This is why the answers are multiplied and not added. Whoever owns three hats and two coats can go out in six ways.
+
+## A cut that goes wrong
+
+Oliver was so pleased that he cut 12 once more, because the scissors were still warm. This time he took $12=2\cdot6$. The clerk of 2 reported 2 bags, the clerk of 6 reported 4 bags, and Oliver multiplied and announced that 12 had 8 divisors.
+
+The number 12 turned pale. In all its life it had never had more than six.
+
+![Figure 2. Each cell is one bag from the left number times one bag from the top number. On the left each divisor of 12 appears once. On the right the orange ones appear twice.](figs/02-en.svg)
+
+The picture shows what had happened. With the parts 2 and 6, both clerks had a block 2 on the desk. The bag 2 was packed by the first clerk, who took the 2 and left the other desk empty. It was packed a second time by the clerk of 6. In the end nobody can see from which desk a 2 has come. The bag 6 was counted twice in the same way. With the parts 4 and 3 this cannot happen: if you see a 2 in a bag, it came from the first desk, and if you see a 3, it came from the second. Each bag shows by itself how it was made, so it is counted once.
+
+What spoils the cut is not the size of the parts. It is a prime that both of them have. The scissors may go only between strangers, which are two numbers without a common prime. The word for this in the books is coprime.
+
+::: {.verse}
+**The Boy with the Scissors**
+
+| He cut a twelve in two and six
+|     And sent them to be weighed.
+| Said two, "I had a pair of bags."
+|     Said six, "And four I made."
+|
+| "Then eight!" the boy said, very proud.
+|     The twelve let out a sigh:
+| "A 2 is here, a 2 is there,
+|     And who is who? Not I!
+|
+| So cut me where the kinds divide,
+|     My 2s all in a row,
+| And put the 3 in its own case,
+|     And six is what you'll owe."
 :::
 
-On Tuesday the board in the hall said *DAY 5,036*, and in front of the first counter sat 5,036.
+## A rule with a name
 
-She was a tidy lady. Her hair was parted exactly in the middle, she had two bags that were alike, and she had put one to the left of the chair and one to the right. "I've never been here before," she said. "I don't want to be any trouble."
+A counter where the cut between strangers works is called **multiplicative**. If $f$ is the question of the counter, this means: $f(1)=1$, and
 
-"Does 1 go into you?" asked the clerk.
+$$f(m\cdot n)=f(m)\cdot f(n)\quad\text{for strangers }m\text{ and }n.$$
 
-"Oh dear," said Oliver.
+Why must the number 1 get the answer 1? Because 1 is a stranger to everybody, one may always cut $n=1\cdot n$, and then $f(n)=f(1)\cdot f(n)$. If only one $f(n)$ is different from 0, the factor $f(1)$ has to be 1.
 
-He stood in the queue behind Alice and did a sum on his fingers. "Yesterday he got as far as 3,118. By six he'll be about there again. And then comes the second counter, and it wants the sum. And then the third! There they ask about *every single number*, whether it knows her. That's five thousand questions more. When is it our turn?"
+The numbers must be strangers, and the smallest case shows what happens if they are not. The number 4 has three divisors, and $\tau(2)\cdot\tau(2)=4$. A few counters are so easy-going that every cut is allowed, also between equal blocks. They are called **completely multiplicative**. The first little window, which says 1 to everybody, is one of them, and so is the second, which gives each number back to itself. The clerk who counts all the blocks and stamps plus or minus, $\lambda$, is one too: when two suitcases are tipped together, no block gets lost, and an odd count and an odd count make an even one, just as minus times minus makes plus.
 
-"On Friday," whispered the registrar. "If nobody comes tomorrow."
+## The lamps in a grid
 
-"And who comes tomorrow?" asked Alice.
+Does the third counter allow the cut? It asks how many of the lamps from 1 to 12 belong to strangers of 12. A lamp must have no 2 in its number and no 3. Alice did not hang the lamps in a ring this time. She put each number into a grid, by its remainder when it is divided by 4, and its remainder when it is divided by 3.
 
-"5,037."
+![Figure 3. The numbers 1 to 12, sorted by two remainders. A column is blue if its remainder is a stranger of 4, and a row is orange if its remainder is a stranger of 3. A lamp is on where the two cross.](figs/03-en.svg)
 
-It became quiet in the queue. It was not long today. Behind the lady stood a little boy with a 2 and a very long gentleman with 2,518, then a serious girl with a 4 and a boatman with 1,259. The tea girl came last. Nobody complained. They only shifted from one foot to the other, and even that they did quietly.
+There are 12 numbers for 12 cells, and no cell gets two of them. For two numbers in one cell would have a difference that can be divided by 4 and by 3, and so by 12, and between 1 and 12 there is no room for this. Whether a number is even can be seen from its remainder at 4, and whether it can be divided by 3 can be seen from its remainder at 3. So the lit lamps are the crossings of 2 good columns with 2 good rows, and $\varphi(12)=\varphi(4)\cdot\varphi(3)=2\cdot2=4$. The same grid works for any two strangers $m$ and $n$, with $m$ columns and $n$ rows. If $m$ and $n$ had a common prime, the grid would have empty cells and crowded ones.
 
-"Can't one help her?" asked Alice.
+And the stamps? If all blocks are different on both desks, and the desks have no block in common, then all of them are different, and the signs multiply. If one desk has two equal blocks, its $0$ makes the product $0$, as it should. So $\mu$ is multiplicative too.
 
-"One can ask," whispered the registrar. "Only what has been counted is written down here."
+## Cut until nothing can be cut
 
-## A short cut with a small boy
+If one cut is good, more cuts are better. The number 360 can be cut twice, and then each case holds only one kind of prime: $360=8\cdot9\cdot5$. Here the scissors must stop. One more cut would go between two equal blocks.
 
-"May I?" said Oliver to the lady, and he turned over her tag. *2 · 2 · 1259.*
+![Figure 4. The suitcase of 360 in three parts. In each row the three light answers are multiplied.](figs/04-en.svg)
 
-He whistled, and at once somebody said "Psst!" from seven sides. Then he looked along the queue, and slowly his face grew bright.
+A multiplicative counter is therefore known completely when one knows its answers for the **prime powers** 2, 4, 8, ..., 3, 9, 27, ..., 5, 25, ... Everything else is multiplication. For a prime power each question is easy, as the case has only one kind of block. The divisors of 8 are 1, 2, 4 and 8, so there are four of them. The strangers of 9 are all the numbers up to 9 except every third one, so $\varphi(9)=9-3=6$.
 
-"But the *parts* of her are standing here," he said. "Look, Alice! Two times 2,518 is 5,036. The boy and the gentleman! We don't ask her at all. We ask those two, that's quickly done. And then we put them together."
+Only the sum looks like work. Must one add up $1+2+4+8$? With four numbers one may do it. With forty it is a sad way to spend a morning. Alice wrote the row down and then the same row doubled.
 
-The first clerk was a careful man. But he was also a tired one. "Does anything go into you?" he asked the boy.
+![Figure 5. The row S and the doubled row 2S. The grey blocks appear in both.](figs/05-en.svg)
 
-"One," said the boy. "And me."
+If you double each block, you get nearly the same row again. Only the 1 at the front is gone, and a 16 has come at the end. So the difference is $16-1$. But the doubled row minus the row is one row. Therefore $1+2+4+8=15$. With 3 it goes like this: three times the row minus the row is two rows, and so $1+3+9$ is half of $27-1$, which is $13$. For the prime $p$ it is one row fewer than $p$ rows, and one divides by $p-1$.
 
-"Two," the clerk wrote.
+## The rectangle
 
-The gentleman with the 2,518 took a little longer. He was even, so he could be halved, and then there was only the boatman's number left, and nothing goes into that but 1 and itself. "One, two, 1,259 and all of me," he said from above. "That makes four."
+The sum of the divisors allows the cut as well, and the reason can be laid on the floor with tiles. The registrar chose the visitor 72, which is $8\cdot9$. Alice made a rectangle whose upper side is cut into the pieces 1, 2, 4 and 8, the bags of 8, and whose left side is cut into 1, 3 and 9, the bags of 9.
 
-"And for each one of the boy you can take each one of the gentleman," said Oliver. "Two rows of four. Eight! She's got *eight* buttons. Finished. And it isn't even ten past eight."
+![Figure 6. The twelve divisors of 72 as twelve tiles. The number on a tile is its area. The lower row is 9 times as high as the upper one.](figs/06-en.svg)
 
-"Eight," said the lady, and she sat up straight. "That's more than I thought."
+Each tile is a bag of 72, and its area is the number on the bag. All tiles together are the sum of the divisors. But a rectangle does not care for tiles: its area is one side times the other, $15\cdot13=195$. In this way one adds twelve numbers with one multiplication.
 
-The clerk had already dipped his pen. Then he put it down again. "Only what has been counted," he said, and he sighed. "Show me the eight."
+Now comes the best part. The sides need not be cut into the bags themselves. Alice took for each bag $d$ the answer of the third counter, $\varphi(d)$. For 1, 2, 4, 8 these are 1, 1, 2, 4, and for 1, 3, 9 they are 1, 2, 6. The tile of the divisor $d$ has the area $\varphi(d)$, since the third counter allows the cut. And the sides had the lengths 8 and 9.
 
-Oliver wrote them on the edge of the newspaper, because the professor was not using it just then.
+![Figure 7. The same twelve divisors. The sides are now cut into the values of φ, and the whole rectangle has the area 72.](figs/07-en.svg)
 
-*1, 2, 1,259, 2,518. And times two: 2, 4, 2,518, 5,036.*
+The strangers of all the divisors of 72, added up, made 72. This is no accident of one number. The bags of 8 bring $1+(2-1)+(4-2)+(8-4)$, and each piece takes away what the piece before had put down, until only 8 is left. The same happens for each prime power, and the rectangle does the rest. So for every number $n$ the values $\varphi(d)$ of all its divisors add up to $n$.
 
-Before you read on, look at this list a little longer than Oliver did. Are there really eight?
+There is a rule behind both rectangles. Take any multiplicative counter $f$, and ask for the sum of $f(d)$ over all divisors $d$ of $n$. This is a new question, and so a new counter. It is multiplicative again, because the tiles of $m\cdot n$ always form a rectangle, with the bags of $m$ on one side and those of $n$ on the other.
 
-## Two twos
+## Who allows the cut?
 
-"There's a 2 at the top," said Alice, "and there's a 2 at the bottom."
+| Counter | A cut between strangers | A cut between any two |
+|---|---|---|
+| $\tau$, $\sigma$, $\varphi$, $\mu$ | multiply | goes wrong |
+| $\lambda$ and the three small windows | multiply | multiply |
+| $\omega$, kinds of primes | add | goes wrong |
+| $\Omega$, all blocks | add | add |
+| $\Lambda$, one kind only | goes wrong | goes wrong |
 
-"So what?"
+The two bells do something of their own. If two suitcases without a common prime are tipped together, the bells ring first for one and then for the other. Such counts are added. And $\Lambda$ is of no use for cutting at all: it hears 2, and it hears 3, but for 6 it says $0$. So look at the question first, and bring the scissors afterwards.
 
-"They're the *same*. And the 2,518 is there twice as well." She crossed out one of each. "One, two, four, 1,259, 2,518, 5,036. She has six."
+So the queue moved. The registrar's clerks now kept a list of the prime powers on the desk.
 
-"Six," said the lady, and she sat as before.
+| Prime power | Its bags | $\tau$ | $\sigma$ | $\varphi$ |
+|---:|---|---:|---:|---:|
+| 4 | 1, 2, 4 | 3 | 7 | 2 |
+| 8 | 1, 2, 4, 8 | 4 | 15 | 4 |
+| 9 | 1, 3, 9 | 3 | 13 | 6 |
+| 5 | 1, 5 | 2 | 6 | 4 |
+| 7 | 1, 7 | 2 | 8 | 6 |
 
-Oliver looked at the list as if it had bitten him. "But I did multiply. Two rows of four are eight. That's *right*."
+Any other visitor is a row of multiplications from this list. When 360 came again, one of them had 72 in the book already, with the sum 195, and 5 with the sum 6. He wrote 1170 without opening anything. A computer that needs the answers for all numbers up to a million does it like this: it takes each number apart into a smaller one that it has met before and one prime.
 
-"The rows are right. But the boy has a 2, and the gentleman has a 2 in him too." Alice pointed with the pencil from one to the other. "If somebody wants a 2, he can take it from the boy. Or he can take it from the gentleman. You count that as two ways. But when he has it in his hand, it's just a 2. Nobody can see any more whose it was."
+But there is one visitor against whom scissors do not help. The number 8633 stood at the counter for a long time, and no one could see where to cut. It is $89\cdot97$. Whoever knows this has the answers in a moment, and whoever does not know it has to search. With two primes of several hundred digits, the search would last longer than the office. Secret messages are protected in this way.
 
-The small boy looked up along the long gentleman. The gentleman looked down. It had not occurred to them until now that they were related.
+## The road so far
 
-![Figure 1. Two ways to take 5,036 apart. On the left the parts have a 2 in common, and two numbers come twice. On the right each comes once.](figs/1-tables.svg)
+![Figure 8. The rule grows from a cut in 12 to a rule for all numbers.](figs/08-en.svg)
 
-"Then the short cut's no good," said Oliver.
+At five o'clock the number 2520 came to the counter, with wet socks. It was cut into 8, 9, 5 and 7 and was served in one minute. The duck went home on foot. Oliver was allowed to hang his scissors on a nail in the office, and next to the nail there is a card:
 
-"This one isn't. They mustn't have anything in common." Alice turned around. She had said that without thinking. Now she looked at the third counter, and above it was written: *How many are strangers to you?*
+::: {.verse}
+**How to Use These Scissors**
 
-"Strangers!" she said, so loudly that the ink trembled. "That's what it's for! You have to cut her up so that the parts are *strangers*. The two twos have to stay together. You there, please, with the 4!"
-
-The serious girl stepped forward. Behind her came the boatman, because he had understood that he was next.
-
-"One, two and four," said the girl. "Three."
-
-"One and 1,259," said the boatman. "Two."
-
-"Three times two is *six*," said Alice. She wrote them down in three short rows. One and 1,259. Two and 2,518. Four and 5,036. She looked for one that was there twice, and there was none. "In the girl there are only twos. In him there isn't a single one. So you can see from each number what it took from her and what from him. Nothing gets mixed up."
-
-"And does one get all of them like that?" asked the clerk.
-
-"What could be missing? If somebody goes into 5,036, he's made of her things. He takes no two, or one, or both. And then he takes the 1,259 or he doesn't. There isn't anything else in the bag."
-
-The clerk looked at the three rows. He looked at the lady. Then he wrote a 6, and it was the first number since eight o'clock.
-
-## The queue begins to walk
-
-After that it went very quickly.
-
-"Me too?" asked the clerk of the second counter. "I need the sum, though, and not how many."
-
-"One and two and four are seven," said Oliver, who had got over it. "And in his row it's 1,260. So the first row adds up to 1,260, and the second is twice as much, and the third four times. Seven times 1,260!"
-
-"8,820," said the clerk. She was good at that.
-
-At the third counter it was a bit more difficult, because there it is not about divisors but about strangers. "The girl has two strangers up to four, the 1 and the 3," said Alice. "The boatman knows nobody but himself, so he has 1,258. Perhaps it's two times that."
-
-"*Perhaps* I don't write down," said the clerk with the glasses. She tried it with small numbers, with 3 and 4, with 5 and 4 and with 9 and 4. It came out right each time. She laid her pen aside, and one could see that she would need a proof before she slept again. But she wrote 2,516, in pencil.
-
-"Six, 8,820, 2,516, and two different primes," said the lady at the end. She put all of it into her left bag, looked at the right one, and moved a glove across. "And it's not even half past nine. I'd brought a sandwich."
-
-The professor had been watching for quite some time over the edge of the newspaper. "And what do you do," he said, "with somebody who can't be cut? I mean the girl with the 4."
-
-"You can't cut her," said Alice. "It's all twos. There are no strangers in it."
-
-"Her you have to ask," said Oliver. "But it's easy! Only one sort of button. You take none, or one, or two. That's always one *more* than there are, because of the none." He thought about it. "With eight it's four. One, two, four, eight. With my nineteens there are two, so it's three. That's right too!"
-
-"Oh," said somebody behind them.
-
-It was the old man with the 360. He had been standing there with his tag in his hand, turned round, and he held it a little away from him, as one does with small print. "Two, two, two," he said. "That's one sort. Then I'd have four of that?"
-
-"And two threes," said Alice. "Three of that. And the five, take it or leave it. Two."
-
-"Four times three," said the old man slowly, "times two."
-
-Nobody said the answer for him.
-
-"*There* they are," he said. He looked down at his waistcoat. He had buttoned it up each morning for seventy years. "And I always thought they'd just sewn on so many."
-
-![Figure 2. The 24 buttons of 360 on two boards. To the right you take one more two, downwards one more three, and the second board has the five in it.](figs/2-boards.svg)
-
-::: {.play #strange-parts}
-![](figs/play-still.svg)
-
-**Cut between strangers.** Choose a number and cut it into two parts. The table shows what comes out when you multiply each divisor of the one by each divisor of the other. If a number comes twice, the parts were not strangers. Which cuts are good, and which number cannot be cut at all? On paper, write the divisors of the one part to the left, those of the other on top, and fill in the table.
+| Never cut between two brothers:
+| Leave the 2s beside the others.
+| Snip where kind from kind is parted,
+| And you'll finish what you started.
+| Ask each part, and multiply:
+| Every bag will pass you by
+| Once, not twice, and in its place,
+| Like a tile that knows its space.
+| But for bells you add instead.
+| Hang us up, and go to bed.
 :::
+
+The last visitor of that day was 28. It was cut into 4 and 7, and the second counter wrote $7\cdot8=56$. The clerk looked at the number, then at the visitor, then at the number again. For 56 is exactly twice 28. One of the divisors of 28 is 28 itself, and so all the others together, $1+2+4+7+14$, must make 28 as well. Can a number be its own sum?
 
 ## The mathematical secret
 
-A function $f$ on the positive integers is called **multiplicative** if $f(1)=1$ and
+> **Definition.** An arithmetic function $f$ is **multiplicative** if $f(1)=1$ and $f(mn)=f(m)f(n)$ whenever $\gcd(m,n)=1$. It is **completely multiplicative** if $f(1)=1$ and this holds for all $m$ and $n$.
+>
+> **Prime powers are enough.** If $n=p_1^{a_1}\cdots p_r^{a_r}$ with different primes, then $f(n)=f(p_1^{a_1})\cdots f(p_r^{a_r})$.
+>
+> **Divisors of a product.** If $\gcd(m,n)=1$, each divisor of $mn$ is $d_1d_2$ with $d_1\mid m$ and $d_2\mid n$ in exactly one way.
+>
+> **Sums stay multiplicative.** If $f$ is multiplicative, so is $F(n)=\displaystyle\sum_{d\mid n}f(d)$.
+>
+> **Values.** $\tau(p^a)=a+1$, $\ \sigma(p^a)=\dfrac{p^{a+1}-1}{p-1}$, $\ \varphi(p^a)=p^a-p^{a-1}$ for $a\ge1$.
+>
+> **Sum of the strangers.** $\displaystyle\sum_{d\mid n}\varphi(d)=n$.
 
-$$f(ab)=f(a)\,f(b)\quad\text{whenever } \gcd(a,b)=1.$$
+How to read the signs: $\gcd(m,n)$ is the greatest common divisor, and $\gcd(m,n)=1$ says that $m$ and $n$ are strangers. The prime power $p^a$ is a suitcase with $a$ blocks $p$. The large letter $F$ is the new counter, which adds the answers of the old counter $f$ over all divisors $d$ of $n$.
 
-**Why only strangers.** If $\gcd(a,b)=1$, each divisor of $ab$ can be written as $d\cdot e$ with $d\mid a$ and $e\mid b$, and in one way only, because each prime of it belongs either to $a$ or to $b$. So the divisors of $ab$ fill a table without a double. Counting them gives $\tau(ab)=\tau(a)\tau(b)$, and adding them row by row gives $\sigma(ab)=\sigma(a)\sigma(b)$. If a prime goes into both, some number comes twice: $\tau(2)\tau(2)=4$, but $\tau(4)=3$.
+## Alice's notebook
 
-**One sort of button.** The divisors of $p^k$ are $1,p,p^2,\dots,p^k$. So $\tau(p^k)=k+1$. For $n=p_1^{k_1}\cdots p_r^{k_r}$ it follows that
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Multiplicative | One bag from each desk | Get a large answer from small ones |
+| Coprime parts | The 2 that came from two desks | Know where the cut is allowed |
+| Prime powers | A case with one kind of block | The only answers one must work out |
+| Sum of a row | The row and its double | Add $1+p+\cdots+p^a$ at once |
+| Sums over divisors | A rectangle of tiles | Make new multiplicative counters |
+| $\sum\varphi(d)=n$ | The sides 8 and 9 | Check a list of strangers |
 
-$$\tau(n)=(k_1+1)\cdots(k_r+1),\qquad \sigma(n)=(1+p_1+\dots+p_1^{k_1})\cdots(1+p_r+\dots+p_r^{k_r}).$$
+## Think about it
 
-For $360=2^3\cdot3^2\cdot5$ this is $\tau=4\cdot3\cdot2=24$ and $\sigma=15\cdot13\cdot6=1170$. The function $\varphi$ is multiplicative too, because of the two dials in tale 1.4: $\varphi(360)=4\cdot6\cdot4=96$. And so is $\mu$.
+1. Find the number of divisors, the sum of the divisors and the number of strangers of $200=8\cdot25$ from two light suitcases.
+2. Oliver cuts $36=6\cdot6$ and says that 36 has $4\cdot4=16$ divisors. What is the correct cut, and which answer does it give?
+3. A new clerk writes for each visitor the number $2$ multiplied by itself as many times as there are kinds of primes, so 1 gets 1, 12 gets 4 and 30 gets 8. May this visitor be cut between strangers? May one cut everywhere?
 
-![Figure 3. The sum for 12 as a rectangle. It is seven long and four high, and each divisor of 12 is one piece of it.](figs/3-sum.svg)
-
-## Try it at home: one stroke for each
-
-Write the numbers from 1 to 30 in a row. Now make a stroke under each number, then under every second one, then under every third, and so on to 30. At the end count the strokes under each number: these are its buttons, and you have not divided once. Look at two neighbours like 8 and 9. They are always strangers. So you may multiply their strokes, and you know how many 72 gets without having gone that far.
-
-## Puzzles
-
-1. How many divisors has 72, and what do they add up to?
-2. The professor has the tag 1,000. How many buttons would his waistcoat have? What is the sum?
-3. Who has exactly five buttons? Find the first two. And how do you get from there to somebody with ten?
-
-::: answers
-**1.** Cut it into 8 and 9. There are 4 times 3, so 12 divisors, and they add up to 15 times 13, so 195. **2.** 8 and 125: 4 times 4 is 16. The sum is 15 times 156, so 2,340. **3.** Five is one more than four, so it is one prime four times: 16 and 81. If you put a stranger with two buttons beside it, that is a new prime, it is ten. The smallest is 16 times 3, so 48.
+::: {.answers}
+**Answers.** 1. For 8 the answers are 4, 15 and 4. For 25 they are 3, $1+5+25=31$ and $25-5=20$. So 200 has 12 divisors, their sum is $15\cdot31=465$, and it has 80 strangers. 2. $36=4\cdot9$, and $3\cdot3=9$ divisors. In the cut $6\cdot6$ both desks have a 2 and a 3. 3. Between strangers yes: the kinds are added, and so the 2s are multiplied. Not everywhere: 4 has only one kind and gets 2, but $2\cdot2$ would give 4.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Alice was lucky with the parts. For 5,036 the tag had the line on its back already, and behind it stood somebody who had once cut the number up. For a small number like this one that is a moment's work. If a number has hundreds of digits and nobody tells you the parts, the rule is still true, but it does not help you. And the boatman who is 1,259 had to be checked by somebody too: one tries all the primes up to 35.
+**A cube and its smaller divisors.** On 3 January 1657 Pierre de Fermat set a problem for other mathematicians. Find a cube which becomes a square when all its smaller divisors are added to it. His example was $7^3=343$: the sum $1+7+49+343$ is $400=20^2$. John Wallis first answered that the number 1 does it. Frenicle was astonished that experienced people could offer him 1 as a solution, and for the third time. Then Wallis set to work. He wrote down the sum of the divisors for the cube of each prime below 100 and searched for products that are squares. He could do this because the sum of the divisors allows the cut between strangers.
 
-## On the landing
-
-By noon the queue was gone. Nobody in the house could remember a thing like that. The first clerk took off his sleeve protectors and looked at his hands. The clerks of the second and third counters went for a walk, together, once around the building.
-
-Alice's own form took four minutes. *Two, two, three.* The two twos stay together, so three times two makes 6. Seven times four makes 28. Two times two strangers makes 4. Two different primes. She blew on the ink. Four lines out of seven, and it was only Tuesday!
-
-"*Minus*," somebody said behind her. It was the sixth clerk. The boatman stood before him, and the clerk had opened one eye for him. Then he saw the girl with the 4. "Nothing," he said, and he closed it again.
-
-::: verse
-| Ask the parts and multiply,
-| if they pass as strangers by.
-| If they share a single friend,
-| you count him double in the end.
-:::
-
-"I'd like to have had eight," said the lady with the 5,036, when she said goodbye on the steps. "But six is nice too. It's neat." She took one bag in each hand and went down the hill, exactly in the middle of the road.
-
-At six Alice laid her ear on the shutter. No bell rang on Tuesday, on no hill, she knew that from the notebook. She only wanted to hear how it sounds when there is nothing to hear. It sounded exactly the same.
-
-When she came back into the hall for her cap, it was almost dark. Line five was the next one. The fifth counter had two windows. At the left one it said EVEN, and the clerk had gone home. At the right one it said ODD. There had been no light there yesterday and none today.
-
-Now a lamp was burning. Behind it sat a woman in her Sunday dress with a pen in her hand, and she was looking past Alice, at Oliver and the tag on his chest.
-
-"361," she said, and her voice was a little rusty. "Would you have a moment?"
-
-![Figure 4. The window for odd numbers. For the first time in eighteen years there is a light.](figs/4-window.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Who has sixty?**
-
-In 1644 the monk Marin Mersenne asked in a book which number has exactly 60 divisors. He did not try. He started at the end: 60 is 2 times 2 times 3 times 5. From each of these he took one away, and there he had how often each prime must come: once, once, twice and four times. The largest number belongs to the smallest prime. So he took four twos, two threes, one five and one seven, and it was 5,040. If somebody wants many more divisors, he added, it is no more difficult.
-
-*Source: Leonard Eugene Dickson, "History of the Theory of Numbers", volume 1, Carnegie Institution, 1919, chapter 2.*
-:::
-
-::: card
-**Somebody was wrong · The answer that was too short**
-
-In January 1657 Pierre de Fermat set a problem for the mathematicians of Europe. Find a cube that becomes a square when you add its smaller divisors. He gave one himself: 343 is 7 times 7 times 7, and with 1, 7 and 49 it is 400, that is 20 times 20. John Wallis in England replied that the 1 solves it. That is true, and it was not what Fermat meant. When the 1 was sent for the third time, Frenicle in France wrote that he was astonished. After that Wallis made a table of the sums, prime by prime, and multiplied. So he found cubes with many digits.
-
-*Source: Leonard Eugene Dickson, "History of the Theory of Numbers", volume 1, Carnegie Institution, 1919, chapter 2.*
-:::
-
-::: links
-**Next tale:** 5.3, *The Numbers That Are Their Own Sum*, where four pictures hang at one window, and at the other an empty frame.
-
-**Look back:** T1 1.4, *Two Small Dials, One Large One*, where the dials were strangers too, and 5.1, *The Visitor with the Number 360*, where 24 buttons could not be found.
-
-**A postcard from the station P1** (Probability): *"Dear Alice, a die and a coin are strangers. So we multiply their chances, and it is always right. With two dice on one string it is always wrong. Edmund & Sons, Dice Branch."*
-
-**In the Math3 Handbook:** T1, section 5.2, definition `def:arf-multiplicative`, lemma `lem:arf-divisor-split`, theorem `thm:arf-multiplicative-sum`, proposition `prop:arf-tau-sigma-formulas` and the pitfall `pit:arf-coprime-needed`.
-:::
+*Source: L. E. Dickson, "History of the Theory of Numbers", volume 1, 1919, chapter II, pages 54 and 55.*
