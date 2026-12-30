@@ -17,12 +17,12 @@ TEXT = {
                 'A sign with nine lamps shows the letter T, which is the sum of five signs with one lamp each', 'A map: too few keys and too many keys, and two roads to a basis']),
     'vi': dict(
         first='người thứ nhất: 3u + 2v', second='người thứ hai: u + 2w', pin='chốt đồng', straight='cơ sở u, v: 3 và 2', slanted='cơ sở p, q: 5/2 và 1/2',
-        keep='giữ', leave='bỏ qua', new='chưa có chiếc nào', nb='b = 2a', nc='không ghép được từ a', nd='d = a + c', pivot='màu cam = phần tử trụ',
+        keep='giữ', leave='bỏ qua', new='chưa có chiếc nào', nb='b = 2a', nc='a không ghép ra', nd='d = a + c', pivot='màu cam = phần tử trụ',
         take='lấy hai cột này', walk='chiều đi của Alice',
         road=[('Có chỗ không đến được', 'chưa sinh ra cả không gian'), ('Thêm một chìa', 'đi đến chỗ còn thiếu'), ('Cơ sở', 'mỗi chỗ một công thức'),
               ('Có chỗ có hai công thức', 'bộ phụ thuộc'), ('Bớt một chìa', 'mà chìa khác làm thay được')],
         titles=['Mặt nắp có hai đường đi từ chốt đến chỗ (3, 2)', 'Cùng một chỗ trên lưới thẳng và trên lưới xiên',
-                'Bốn chiếc chìa xếp hàng, có ghi số. Chiếc thứ nhất và thứ ba được giữ', 'Ma trận A và dạng rút gọn R, các cột có phần tử trụ được đánh dấu',
+                'Bốn chiếc chìa xếp hàng, có ghi số. Chiếc thứ nhất và thứ ba được giữ', 'Ma trận A và dạng bậc thang rút gọn R, các cột có phần tử trụ được đánh dấu',
                 'Tấm biển chín ngọn đèn hiện chữ T, bằng tổng của năm tấm biển chỉ có một ngọn sáng', 'Sơ đồ: thiếu chìa và thừa chìa, hai đường cùng dẫn đến cơ sở']),
 }
 

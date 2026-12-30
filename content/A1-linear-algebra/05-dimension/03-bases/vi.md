@@ -29,9 +29,9 @@ Lính canh đoán ngay một trong hai người là kẻ trộm. Họ chỉ khô
 **Hai người đưa tin**
 
 | Mỗi người đem một cách,
-| Hai người hai cách liền.
+| Cách nào cũng đến nơi.
 | Cãi từ khi thắp nến
-| Đến lúc gà gáy rền.
+| Đến lúc rạng chân trời.
 |
 | Hộp mở ngay từ tối,
 | Có ai ngó đến đâu.
@@ -48,7 +48,7 @@ Khổ thơ cuối rất đáng làm thử trên giấy. Hai công thức đưa c
 
 $$(3\mathbf u+2\mathbf v)-(\mathbf u+2\mathbf w)=2\mathbf u+2\mathbf v-2\mathbf w=\mathbf 0$$
 
-Chìa có vặn mà chốt vẫn ở nhà. Có một chuyến đi vòng như vậy nghĩa là ba chiếc chìa **phụ thuộc tuyến tính**. Lập luận này đi ngược lại cũng đúng. Đã có một chuyến đi vòng thì ta cộng nó vào công thức nào cũng được, cộng một lần, hai lần hay một trăm lần, chốt vẫn đến đúng chỗ cũ. Vậy với một bộ phụ thuộc, chỗ nào đã đến được thì có vô số công thức. Với một bộ độc lập, không chỗ nào có hơn một công thức.
+Chìa có vặn mà chốt vẫn ở nhà. Có một chuyến đi vòng như vậy nghĩa là ba chiếc chìa **phụ thuộc tuyến tính**. Chiều ngược lại cũng đúng. Đã có một chuyến đi vòng thì ta cộng nó vào công thức nào cũng được, cộng một lần, hai lần hay một trăm lần, chốt vẫn đến đúng chỗ cũ. Vậy với một bộ phụ thuộc, chỗ nào đã đến được thì có vô số công thức. Với một bộ độc lập, không chỗ nào có hơn một công thức.
 
 ## Ít nhất một, nhiều nhất một
 
@@ -61,37 +61,37 @@ Bây giờ hai điều kiện của phu nhân đã có tên. "Chỗ nào cũng c
 | $\mathbf u,2\mathbf u$ | Không có | Không | Không | Vừa thiếu vừa thừa |
 | $\mathbf u,\mathbf v$ | Một: $3\mathbf u+2\mathbf v$ | Có | Có | Xin cảm ơn |
 
-Hãy nhìn dòng thứ ba. Hộp ấy có hai chìa, bằng số chìa ở dòng cuối, nhưng cả hai cùng đẩy trên một đường. Với một mặt nắp phẳng thì hai là con số đúng, nhưng hai chiếc còn phải đẩy theo hai đường khác nhau. Hai phép thử hỏi hai chuyện khác nhau, và một chiếc hộp có thể trượt phép này, trượt phép kia, hoặc trượt cả hai.
+Hãy nhìn dòng thứ ba. Hộp ấy có hai chìa, bằng số chìa ở dòng cuối, nhưng cả hai cùng đẩy trên một đường. Với một mặt nắp phẳng thì hai là con số đúng, nhưng hai chiếc còn phải đẩy theo hai đường khác nhau. Hai phép thử hỏi hai chuyện khác nhau, nên hộp có thể thiếu, có thể thừa, có khi vừa thiếu vừa thừa.
 
-Phu nhân cần chuyện đó để làm gì? Có cơ sở, bà chỉ việc gửi đi hai con số thay cho một chỗ trên nắp. Bà biết chắc chỗ nào cũng có hai số của nó, và không ai đọc hai số ấy ra chỗ khác. Nhờ cơ sở, ta đổi được một chỗ thành một dãy số, rồi đổi dãy số trở lại thành chỗ.
+Phu nhân cần chuyện đó để làm gì? Có cơ sở, bà chỉ việc gửi đi hai con số thay cho một chỗ trên nắp. Bà biết chắc chỗ nào cũng có hai số của nó, và không ai đọc nhầm hai số ấy sang chỗ khác. Nhờ cơ sở, ta đổi được một chỗ thành một bộ số, rồi từ bộ số tìm lại đúng chỗ ấy.
 
 ## Đâu phải chỉ có một hộp đúng
 
 Oliver xếp vào hộp $\mathbf u$ và $\mathbf v$, một chiếc thẳng sang đông, một chiếc thẳng lên bắc, và tin rằng cơ sở của mặt nắp chính là đây, không còn cái nào khác. Bác Edmund lấy trong ngăn kéo ra hai chiếc chìa đẩy xiên rồi hỏi hai chiếc này có dùng được không: $\mathbf p=(1,1)$ và $\mathbf q=(1,-1)$.
 
-Mỗi chiếc vặn một vòng thì được $(2,0)$, vậy mỗi chiếc nửa vòng là sang đông một ô. Còn $\mathbf p$ nửa vòng xuôi, $\mathbf q$ nửa vòng ngược là lên bắc một ô. Chúng làm thay được cả $\mathbf u$ lẫn $\mathbf v$, nên chỗ nào trên nắp chúng cũng đến được. Chúng đẩy theo hai đường khác nhau, không chiếc nào ghép được từ chiếc kia, nên chúng cũng độc lập. Với chỗ $(3,2)$, công thức duy nhất là $\tfrac52\mathbf p+\tfrac12\mathbf q$.
+Vặn cả hai, mỗi chiếc một vòng, thì chốt đến $(2,0)$. Vậy vặn cả hai, mỗi chiếc nửa vòng, là sang đông một ô. Còn $\mathbf p$ nửa vòng xuôi, $\mathbf q$ nửa vòng ngược là lên bắc một ô. Chúng làm thay được cả $\mathbf u$ lẫn $\mathbf v$, nên chỗ nào trên nắp chúng cũng đến được. Chúng đẩy theo hai đường khác nhau, không chiếc nào ghép được từ chiếc kia, nên chúng cũng độc lập. Với chỗ $(3,2)$, công thức duy nhất là $\tfrac52\mathbf p+\tfrac12\mathbf q$.
 
 ![Hình 2. Hai cơ sở của cùng một mặt nắp. Trên mỗi tấm lưới chỉ có một đường đến chỗ đánh dấu: bên trái là ba vòng và hai vòng, bên phải là hai vòng rưỡi và nửa vòng.](figs/02-vi.svg)
 
-Chìa trong một cơ sở không cần phải thẳng theo ô, không cần dài bằng nhau, cũng không cần vuông góc với nhau. Hai chiếc bất kỳ, miễn là không nằm trên một đường thẳng, đều là một cơ sở của mặt nắp phẳng. Vì vậy người ta nói "một cơ sở". Khi ai đó đưa ta hai con số chỉ một chỗ, ta phải hỏi lại: tính theo cơ sở nào?
+Chìa trong một cơ sở không cần phải thẳng theo ô, không cần dài bằng nhau, cũng không cần vuông góc với nhau. Hai chiếc bất kỳ, miễn là không nằm trên một đường thẳng, đều là một cơ sở của mặt nắp phẳng. Vì vậy người ta nói "một cơ sở", chứ không nói như thể chỉ có một. Khi ai đó đưa ta hai con số chỉ một chỗ, ta phải hỏi lại: tính theo cơ sở nào?
 
 ## Đi dọc hàng chìa
 
 Bưu điện chưa đến giờ đóng cửa. Trên bàn thợ của bác Edmund còn bừa bộn bốn chiếc chìa cho loại hộp nắp nâng được, số thứ ba của chúng cho biết lên cao mấy bậc. Bác muốn bỏ bớt những chiếc không cần.
 
-Alice đi dọc hàng chìa từ trái sang phải. Đến chiếc nào em cũng hỏi một câu: những chiếc đã giữ có làm thay được chiếc này không? Nếu được, em đi qua. Nếu không, em giữ nó lại.
+Alice đi dọc hàng chìa từ trái sang phải. Đến chiếc nào cô bé cũng hỏi một câu: những chiếc đã giữ có làm thay được chiếc này không? Nếu được, cô đi qua. Nếu không, cô giữ chiếc ấy lại.
 
 ![Hình 3. Bốn chiếc chìa trên bàn. Alice giữ a và c. Chìa b bằng hai vòng a, chìa d bằng một vòng a cộng một vòng c.](figs/03-vi.svg)
 
-Vì sao cách ấy đúng? Chiếc nào bị bỏ qua cũng ghép được từ những chiếc đã giữ, nên không mất chỗ nào. Những chiếc được giữ thì độc lập. Giả sử chúng có một chuyến đi vòng, ta hãy nhìn chiếc cuối cùng có vặn trong chuyến ấy. Các chiếc kia làm thay được nó, mà chúng đều đứng bên trái nó. Thế thì lúc đi qua Alice đã bỏ nó rồi.
+Vì sao cách ấy đúng? Chiếc nào bị bỏ qua cũng ghép được từ những chiếc đã giữ, nên không mất chỗ nào. Những chiếc được giữ thì độc lập. Giả sử chúng có một chuyến đi vòng, ta hãy nhìn chiếc cuối cùng có vặn trong chuyến ấy. Các chiếc kia làm thay được chiếc ấy, mà chúng đều đứng bên trái và đều đã được giữ. Thế thì lúc đi qua Alice phải bỏ nó lại, vậy mà cô lại giữ. Điều đó vô lý, nên không có chuyến đi vòng nào.
 
-Nếu đi từ phải sang trái, em sẽ giữ $\mathbf d$ và $\mathbf c$. Đó là một cơ sở khác, tốt không kém.
+Nếu đi từ phải sang trái, cô sẽ giữ $\mathbf d$ và $\mathbf c$. Đó là một cơ sở khác, tốt không kém.
 
-Hàng chìa dài thì không ai nhìn ra được công thức bằng mắt, phép khử Gauss sẽ hỏi thay ta. Ta dựng các chìa đứng lên thành các cột của ma trận $A$, tức là một bảng số, rồi khử cho đến dạng rút gọn $R$ ở Chương 2. Ở dạng ấy, bậc thang nào cũng mở đầu bằng số $1$, đó là **phần tử trụ**, và mọi số khác trong cột của nó đều bằng $0$. Cột nào có phần tử trụ thì ứng với một chiếc chìa được giữ.
+Hàng chìa dài thì không ai nhìn mà ra công thức. Khi ấy đã có phép khử Gauss. Ta dựng các chìa đứng lên thành các cột của ma trận $A$, tức là một bảng số, rồi khử cho đến dạng bậc thang rút gọn $R$ ở Chương 2. Ở dạng ấy, bậc thang nào cũng mở đầu bằng số $1$, đó là **phần tử trụ**, và mọi số khác trong cột của nó đều bằng $0$. Cột nào có phần tử trụ thì ứng với một chiếc chìa được giữ.
 
 ![Hình 4. Bốn chiếc chìa bây giờ đứng thành cột, trước và sau khi khử. Cột thứ nhất và cột thứ ba có phần tử trụ. Chìa được giữ là hai cột ấy của A, ở bên trái.](figs/04-vi.svg)
 
-Hãy nhìn cột thứ hai. Trong $A$ nó gấp đôi cột thứ nhất, vì $\mathbf b=2\mathbf a$. Trong $R$ nó cũng gấp đôi cột thứ nhất. Vì sao vậy? Chuyến đi vòng $2\mathbf a-\mathbf b=\mathbf 0$ là một nghiệm của $A\mathbf x=\mathbf 0$, trong đó dãy $\mathbf x=(2,-1,0,0)$ ghi số vòng của từng chìa (Chương 3). Phép khử giữ nguyên mọi nghiệm, nên hai bảng có cùng những chuyến đi vòng và cùng những công thức.
+Hãy nhìn cột thứ hai. Trong $A$ nó gấp đôi cột thứ nhất, vì $\mathbf b=2\mathbf a$. Trong $R$ nó cũng gấp đôi cột thứ nhất. Vì sao vậy? Chuyến đi vòng $2\mathbf a-\mathbf b=\mathbf 0$ là một nghiệm của $A\mathbf x=\mathbf 0$, trong đó bộ số $\mathbf x=(2,-1,0,0)$ ghi số vòng của từng chìa (Chương 3). Phép khử giữ nguyên mọi nghiệm, nên hai bảng có cùng những chuyến đi vòng và cùng những công thức.
 
 Còn bản thân các cột thì có thay đổi, và ở chỗ này Oliver mắc một lỗi nhiều người mắc. Cậu đem hai cột có phần tử trụ của $R$ đi đúc thành chìa: $(1,0,0)$ và $(0,1,0)$. Hai chiếc này chẳng bao giờ nâng chốt lên được, trong khi các chìa trên bàn thì nâng được. Vậy $R$ cho ta biết phải giữ những cột nào, còn cột thì phải lấy từ $A$.
 
@@ -103,7 +103,7 @@ Chiếc hộp đã sẵn sàng lên đường. Nhưng cơ sở không chỉ dùn
 
 ![Hình 5. Chữ T là tổng của năm ngọn đèn riêng lẻ. Bốn ngọn còn lại có hệ số 0.](figs/05-vi.svg)
 
-Mỗi hình trên tấm biển là một ma trận chín số, mỗi số cho biết một ngọn đèn sáng đến đâu. Chín hình chỉ có một ngọn đèn sáng làm thành một cơ sở. Chúng sinh ra tất cả, vì hình nào cũng là tổng của các ngọn đèn. Chúng độc lập, vì không ngọn nào thắp lên được bằng những ngọn kia. Một ngọn đèn cháy cũng như thiếu một chiếc chìa: nếu ngọn ở chính giữa cháy thì không viết được chữ T nữa. Hai công tắc nối vào cùng một ngọn đèn thì như thừa một chiếc chìa: hai người có thể ghi cùng một chữ theo hai cách khác nhau.
+Mỗi hình trên tấm biển là một ma trận chín số, mỗi số cho biết một ngọn đèn sáng đến đâu. Chín hình chỉ có một ngọn đèn sáng làm thành một cơ sở. Chúng sinh ra tất cả, vì hình nào cũng là tổng của các ngọn đèn. Chúng độc lập, vì không ngọn nào thắp lên được bằng những ngọn kia. Một ngọn đèn hỏng cũng như thiếu một chiếc chìa: nếu ngọn ở chính giữa hỏng thì không viết được chữ T nữa. Hai công tắc nối vào cùng một ngọn đèn thì như thừa một chiếc chìa: hai người có thể ghi cùng một chữ theo hai cách khác nhau.
 
 | Không gian | Một cơ sở | Đọc các hệ số ở đâu |
 |---|---|---|
@@ -123,15 +123,15 @@ Oliver đặt hai chiếc $\mathbf u$ và $\mathbf v$ lên lớp nhung đỏ. Tr
 **Xếp hộp**
 
 | Ít chìa hộp nhẹ, dễ mang,
-| Mà nhiều chỗ chốt chẳng sang được nào.
-| Nhiều chìa, chốt mặc sức vào,
-| Mỗi nơi lắm cách, cách nào cũng thông.
-| Hỏi từng chiếc xếp theo dòng:
-| "Những chìa đứng trước ghép xong chiếc này?"
+| Mà bao nhiêu chỗ chốt đang ngóng chờ.
+| Thêm chìa lại hóa vẩn vơ:
+| Một nơi mấy cách, ai ngờ cãi nhau.
+| Hỏi từng chiếc một, trước sau:
+| "Những chìa giữ lại ghép mau chiếc này?"
 | Ghép xong thì để lại đây,
-| Còn không ghép được, bỏ ngay vào hòm.
-| Hết hàng, những chiếc đã gom
-| Nơi nào cũng tới, chỉ còn một đường.
+| Còn không ghép được, giữ ngay bên mình.
+| Cuối hàng nhìn hộp mà xinh:
+| Nơi nào cũng tới, hành trình một thôi.
 :::
 
 Một tuần sau có thư trách móc gửi đến, không phải của phu nhân mà của một ông thợ khóa đối thủ. Ông ta tố bác Edmund lừa khách. Hai chiếc chìa là phung phí, ông viết, thợ giỏi hơn thì chỉ cần một chiếc cũng đủ bộ. Có thể nào hai bộ chìa cùng đầy đủ mà bộ này lại ít chìa hơn bộ kia không?
@@ -144,19 +144,19 @@ Một tuần sau có thư trách móc gửi đến, không phải của phu nhâ
 >
 > $$\mathbf v=c_1\mathbf v_1+\dots+c_n\mathbf v_n$$
 >
-> với một và chỉ một dãy hệ số $c_1,\dots,c_n$.
+> với một và chỉ một bộ hệ số $c_1,\dots,c_n$.
 >
-> **Bớt đi và thêm vào.** Trong một không gian do hữu hạn vector sinh ra, bộ sinh nào cũng chứa một cơ sở, và bộ độc lập nào cũng thêm được vector để thành cơ sở. Với các cột của ma trận $A$, những cột của $A$ nhận được phần tử trụ khi khử là một cơ sở của không gian do tất cả các cột sinh ra.
+> **Bớt đi và thêm vào.** Trong một không gian do hữu hạn vector sinh ra, hệ sinh nào cũng chứa một cơ sở, và bộ độc lập nào cũng thêm được vector để thành cơ sở. Với các cột của ma trận $A$, những cột của $A$ nhận được phần tử trụ khi khử là một cơ sở của không gian do tất cả các cột sinh ra.
 
-Các số $c_1,\dots,c_n$ là số vòng của các chìa. Chữ "một" có được nhờ bộ vector sinh ra $V$. Mấy chữ "chỉ một" có được nhờ tính độc lập, vì hai dãy số khác nhau cho cùng một $\mathbf v$ đem trừ đi sẽ cho một chuyến đi vòng.
+Các số $c_1,\dots,c_n$ là số vòng của các chìa. Có ít nhất một bộ là nhờ các vector sinh ra $V$. Có nhiều nhất một bộ là nhờ chúng độc lập, vì hai bộ số khác nhau cho cùng một $\mathbf v$ đem trừ đi sẽ cho một chuyến đi vòng.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Cơ sở | Hộp nhung đỏ có $\mathbf u$ và $\mathbf v$ | Cho mỗi chỗ một dãy số |
+| Cơ sở | Hộp nhung đỏ có $\mathbf u$ và $\mathbf v$ | Cho mỗi chỗ một bộ số |
 | Sinh ra không gian | Không chỗ nào thiếu công thức | Yên tâm là không thiếu |
-| Độc lập | Hai công thức trừ nhau, còn lại một chuyến đi vòng | Yên tâm là không ai đọc ra chỗ khác |
+| Độc lập | Hai công thức trừ nhau, còn lại một chuyến đi vòng | Yên tâm là không ai đọc nhầm sang chỗ khác |
 | Nhiều cơ sở | Lưới thẳng và lưới xiên trên cùng một mặt nắp | Chọn cơ sở nào tiện cho việc đang làm |
 | Cột có phần tử trụ | Đi dọc bàn thợ từ trái sang phải | Bớt một bộ dài cho thành cơ sở |
 

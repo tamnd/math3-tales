@@ -7,7 +7,7 @@ Three levers, two dials, and no instructions. That was what stood on the table i
 
 The college council was less easy to please. An inspector would come on Friday, with a form. On the form it said that each dial had been seen to point to 1, and beside this there was a small square for a tick. So Oliver was asked to set the machine to 1 and 1 beforehand.
 
-He sat down to it after breakfast. He pushed the first lever one notch, and the needles went to 1 and 2. He tried the second one, and they went to 2 and 4. By teatime he had filled three pages with settings, and there was no 1 and 1 among them. Then he held the second needle back with his thumb, which made the machine hum in a way that nobody liked. Why do the three levers of a machine move its two dials along one line only?
+He sat down to it after breakfast. He pushed the first lever one notch, and the needles went to 1 and 2. He tried the second one, and they went to 2 and 4. By teatime he had filled three pages with settings, and there was no 1 and 1 among them. Why do the three levers of a machine move its two dials along one line only?
 
 ## What can come out
 
@@ -58,11 +58,11 @@ This matters to everybody who sees only the dials. The reading $(6,12)$ comes fr
 
 ## What the machine listens to
 
-Professor Abel now read the lid along the rows instead of down the columns. The first dial calculates $1x_1+2x_2+3x_3$, and the second does the same and doubles it. So the machine does not hear three things about a setting. It hears one number. The combinations of the rows are the **row space** of $A$. Its vectors are the columns of the transpose, the table with rows and columns exchanged, so it is written $C(A^{\mathsf T})$. Here it is the line through $(1,2,3)$.
+Professor Abel now read the lid along the rows instead of down the columns. The first dial calculates $1x_1+2x_2+3x_3$, and the second does the same and doubles it. So the machine does not hear the three numbers of a setting one by one. It hears only this one mixture of them. The combinations of the rows are the **row space** of $A$. Its vectors are the columns of the transpose, the table with rows and columns exchanged, so it is written $C(A^{\mathsf T})$. Here it is the line through $(1,2,3)$.
 
-A row times a setting, place by place and added up, is what a dial shows. If a setting is in the null space, all dials show $0$, and a product with the value $0$ means a right angle. So the null space holds just the vectors that are perpendicular to all rows. For instance $1\cdot(-2)+2\cdot1+3\cdot0=0$.
+A row times a setting, place by place and added up, is what a dial shows. This is the dot product of Chapter 1, and its value is $0$ when two arrows stand at a right angle. The arrows $(2,1)$ and $(-1,2)$ do, and $2\cdot(-1)+1\cdot2=0$. If a setting is in the null space, all dials show $0$. So the null space holds just the vectors that are perpendicular to all rows. For instance $1\cdot(-2)+2\cdot1+3\cdot0=0$.
 
-Row space and null space have only $\mathbf 0$ in common, since a vector in both would be perpendicular to itself. So a basis of the one and a basis of the other are independent together. Here these are $1+2=3$ vectors in a space of dimension $3$, and then they are a basis of it. Each setting is therefore a sum of two parts, one that the machine hears and one that it does not:
+Row space and null space have only $\mathbf 0$ in common. A vector $\mathbf x$ in both would be perpendicular to itself, so $x_1^2+x_2^2+x_3^2=0$. Squares are never negative, so all three numbers must be $0$. Now put a basis of the one beside a basis of the other. In a round trip of all these vectors, the part from the one space undoes the part from the other. So it lies in both, and it is $\mathbf 0$. The whole list is therefore independent. Here these are $1+2=3$ vectors in a space of dimension $3$, and then they are a basis of it. Each setting is therefore a sum of two parts, one that the machine hears and one that it does not:
 
 $$(3,1,3)=(1,2,3)+(2,-1,0)$$
 
@@ -82,9 +82,9 @@ On Friday the inspector came. He pushed the levers for an hour and wrote five re
 | 4 | $-2$ | $-4$ | $0$ |
 | 5 | $5$ | $10$ | $0$ |
 
-The third reading cannot have come from this machine. To know it one needs neither the levers nor the settings, only the weights $-2$ and $1$ for the two dials. With these weights each column of $A$ gives $0$, and then each combination of the columns gives $0$ too. Such lists of weights form the fourth space, the **left null space**. A test $\mathbf y$ has $A^{\mathsf T}\mathbf y=\mathbf 0$, so the space is written $N(A^{\mathsf T})$. The word "left" is there because one can also write the test on the left of the table, as $\mathbf y^{\mathsf T}A=\mathbf 0^{\mathsf T}$.
+The third reading cannot have come from this machine. To know it one does not need the levers, only the weights $-2$ and $1$ for the two dials. With these weights each column of $A$ gives $0$, and then each combination of the columns gives $0$ too. Such lists of weights form the fourth space, the **left null space**. A test $\mathbf y$ has $A^{\mathsf T}\mathbf y=\mathbf 0$, so the space is written $N(A^{\mathsf T})$. It is called "left" because one can also write the test on the left of the table.
 
-A reading that passes the test can come from the machine. The pairs that pass form a space of dimension $1$, the line of the column space lies in it, and a line has no room for a second one. The same count of dimensions works for all machines: a list is a possible output exactly when it passes all the tests. And because a test and a reading give $0$ together, the last two spaces are perpendicular to each other as well. That is why people test long tables of measurements in this way, when nobody can repeat the measurement.
+A reading that passes the test can come from the machine, since its second number is twice the first, and all such pairs lie on our line. With more dials it is the same. The outputs lie in the space of all lists that pass, both spaces have the same dimension, and then they are one space. So a list is possible exactly when it passes all the tests. But a possible reading can still be a wrong one. If the inspector had written $3$ and $6$ in place of $4$ and $8$, no test would have noticed it. And because a test and a reading give $0$ together, the last two spaces are perpendicular to each other as well. In this way people test long tables of measurements that nobody can repeat.
 
 And the form? The pair $(1,1)$ gives $1-2=-1$. Professor Abel wrote beside the small square that the machine was in order and the form was not.
 
@@ -94,7 +94,7 @@ The college already owned a machine with four levers and three dials, and the po
 
 $$B=\begin{pmatrix}1&3&0&2\\2&6&1&7\\1&3&2&8\end{pmatrix}$$
 
-One would expect that three dials leave one free choice for four levers, since $4-3=1$. But the third row is twice the second minus three times the first, so the third dial says nothing that the first two have not said. Only two rows count. In elimination two columns get a pivot, the first and the third, and these are a basis of the column space. The other two levers can be chosen freely, and each free choice gives one vector of the null space. So its dimension is $4-2=2$.
+One would expect that three dials leave one free choice for four levers, since $4-3=1$. But the third row is twice the second minus three times the first, so the third dial says nothing that the first two have not said. Elimination shows it too. The second row minus twice the first is $(0,0,1,3)$, and the third minus the first is $(0,0,2,6)$, which is only twice as much. So two columns get a pivot, the first and the third, and these columns of $B$ are a basis of the column space. The other two levers can be chosen freely, and each free choice gives one vector of the null space. So its dimension is $4-2=2$.
 
 | Space | Lives among | Dimension | For $A$ | For $B$ |
 |---|---|---|---|---|
@@ -103,17 +103,17 @@ One would expect that three dials leave one free choice for four levers, since $
 | Column space $C(A)$ | readings | $r$ | $1$ | $2$ |
 | Left null space $N(A^{\mathsf T})$ | readings | $m-r$ | $1$ | $1$ |
 
-Here $m$ is the number of rows, $n$ the number of columns and $r$ the rank. On each side the two dimensions add up to the whole, $n$ for the settings and $m$ for the readings.
+Here $m$ is the number of rows, $n$ the number of columns and $r$ the rank. The last line is the second line for the transpose, which has $m$ columns and, as we shall see, the same rank. On each side the two dimensions add up to the whole, $n$ for the settings and $m$ for the readings.
 
-![Figure 4. The rooms of both machines, drawn as wide as their dimensions. The two blue rooms of one machine always have the same width.](figs/04-en.svg)
+![Figure 4. The rooms of both machines, drawn as wide as their dimensions. A short mark divides a room of width 2. The two blue rooms of one machine always have the same width.](figs/04-en.svg)
 
 ## Why the same number appears twice
 
-The column space has dimension $r$ by definition. That the row space has the same dimension is a surprise, since rows and columns have different lengths and live in different spaces. The reason is a product. Put the two pivot columns of $B$ side by side in a thin table $C$, and write in a flat table $R$ the recipes by which they make all four columns.
+The column space has dimension $r$ by definition. That the row space has the same dimension is a surprise, since rows and columns have different lengths and live in different spaces. The reason is a product of two tables, as in Chapter 3. Put the two pivot columns of $B$ side by side in a thin table $C$, and write in a flat table $R$ the recipes by which they make all four columns.
 
 ![Figure 5. The machine B as a product of a thin table and a flat one. In the middle both have the number 2.](figs/05-en.svg)
 
-Read down the columns, this says that each column of $B$ is made of the two columns of $C$. But the same product can be read along the rows. Then it says that each row of $B$ is made of the two rows of $R$. For example the third row of $C$ is $(1,2)$, and the third row of $B$ is $1\cdot(1,3,0,2)+2\cdot(0,0,1,3)=(1,3,2,8)$. So two rows are enough to span the row space, and its dimension is at most $2$, the number of columns that we needed.
+Read down the columns, this says that each column of $B$ is made of the two columns of $C$. The fourth is $2(1,2,1)+3(0,1,2)=(2,7,8)$, and the weights $2$ and $3$ stand in the fourth column of $R$. But the same product can be read along the rows. Then it says that each row of $B$ is made of the two rows of $R$. For example the third row of $C$ is $(1,2)$, and the third row of $B$ is $1\cdot(1,3,0,2)+2\cdot(0,0,1,3)=(1,3,2,8)$. So two rows are enough to span the row space, and its dimension is at most $2$, the number of columns that we needed.
 
 This works for each table: the row space never has a larger dimension than the column space. Now turn the table over, so that rows become columns, and say the same thing again. The column space never has a larger dimension than the row space. So the two are equal.
 
@@ -121,17 +121,17 @@ This works for each table: the row space never has a larger dimension than the c
 
 ![Figure 6. The four spaces and the questions that they answer.](figs/06-en.svg)
 
-The porter has painted four signs and hung them on four doors in the corridor. He did not like to do it, because he had been told that each of the rooms goes on for ever, and he is the man who has to sweep them.
+The porter has painted four signs and hung them on four doors in the corridor. He had been told that the rooms go on for ever, and he is the man who has to sweep them.
 
 ::: {.verse}
 **Four Doors**
 
 | Behind Door One is all it shows.
 | Behind Door Two is what it throws
-| Away unheard and never knew.
+| Away, and neither needle knew.
 | Behind Door Three is what gets through.
 | Behind Door Four there hangs a test
-| That tells false readings from the rest.
+| That sorts what can be from the rest.
 | Go, measure One, and measure Three
 | In any great machine you see.
 | However long, however wide,

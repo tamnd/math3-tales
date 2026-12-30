@@ -83,7 +83,7 @@ Alice walked along the row from the left. She asked each key the same question: 
 
 ![Figure 3. Four keys on the bench. Alice keeps a and c. The key b is two turns of a, and the key d is one turn of a and one of c.](figs/03-en.svg)
 
-This is a good way, and here are the reasons. Each key that she passed by was a recipe of the kept ones, so no place was lost. And the kept ones are independent. If they had a round trip, we could look at the last key in it that turns. The others would do its work, and they stand to its left. But then she would have passed it by.
+This is a good way, and here are the reasons. Each key that she passed by was a recipe of the kept ones, so no place was lost. And the kept ones are independent. If they had a round trip, we could look at the last key in it that turns. The others would do its work, and they stand to its left. But then she would have passed it by, and she kept it. So there is no round trip.
 
 The same walk from the right to the left would have kept $\mathbf d$ and $\mathbf c$ instead. That is another basis, and just as good.
 

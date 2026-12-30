@@ -2,6 +2,7 @@
 from fractions import Fraction as F
 
 A = ((1, 2, 3), (2, 4, 6))
+NOTCHES = (5, 0, 0)                               # the setting in the first picture
 NULL = ((-2, 1, 0), (-3, 0, 1))
 TEST = (-2, 1)
 SPLIT = ((3, 1, 3), (1, 2, 3), (2, -1, 0))       # a setting, the part that counts, the part that does not
@@ -52,7 +53,12 @@ if __name__ == '__main__':
     # the test
     assert times(flip(A), TEST) == (0, 0, 0)
     assert [i for i, b in enumerate(BOOK) if dot(TEST, b)] == [WRONG] and dot(TEST, BOOK[WRONG]) == 1 and dot(TEST, (1, 1)) == -1
+    # the right angle of chapter 1, and a wrong reading that passes
+    assert dot((2, 1), (-1, 2)) == 0 and dot(TEST, (3, 6)) == 0 and times(A, NOTCHES) == (5, 10)
     # the second machine
+    assert tuple(b - 2 * a for a, b in zip(B[0], B[1], strict=True)) == (0, 0, 1, 3)
+    assert tuple(c - a for a, c in zip(B[0], B[2], strict=True)) == (0, 0, 2, 6)
+    assert tuple(2 * a + 3 * b for a, b in C) == (2, 7, 8)
     assert tuple(2 * b - 3 * a for a, b in zip(B[0], B[1], strict=True)) == B[2]
     assert rank(B) == 2 == rank(flip(B)) and all(times(B, v) == (0, 0, 0) for v in B_NULL) and rank(B_NULL) == 2
     assert times(flip(B), B_TEST) == (0, 0, 0, 0)

@@ -19,14 +19,14 @@ Thị trấn này được xây hai lần. Lần đầu là một ông công tư
 
 $$\mathbf c_1=(1,1),\qquad \mathbf c_2=(2,-1)$$
 
-Bây giờ ta xuất phát từ tòa thị chính và đi theo địa chỉ của Alice: hai dãy nhà phố Cá Trích, rồi một dãy nhà phố Dây Chão. Ta được $2(1,1)+1(2,-1)=(4,1)$. Trước mặt là cánh cửa xanh. Alice có lần đi ngang và chép địa chỉ từ tấm biển tráng men, Oliver chép từ bản đồ bưu điện, và hai người dẫn đến cùng một cái chuông.
+Bây giờ ta xuất phát từ tòa thị chính và đi theo địa chỉ của Alice: hai dãy nhà phố Cá Trích, rồi một dãy nhà phố Dây Chão. Ta được $2(1,1)+1(2,-1)=(4,1)$. Trước mặt là cánh cửa xanh. Alice có lần đi ngang và chép địa chỉ từ tấm biển tráng men, Oliver chép từ bản đồ bưu điện, và hai địa chỉ dẫn đến cùng một cái chuông.
 
 | Bản đồ | Phố thứ nhất | Phố thứ hai | Địa chỉ của cánh cửa xanh |
 |---|---|---|---|
 | Của công tước | $\mathbf e_1=(1,0)$ | $\mathbf e_2=(0,1)$ | $4$ và $1$ |
 | Của dân chài | $\mathbf c_1=(1,1)$ | $\mathbf c_2=(2,-1)$ | $2$ và $1$ |
 
-## Con số không phải là ngôi nhà
+## Ngôi nhà và những con số
 
 Địa chỉ là một lời chỉ đường: đi mấy dãy nhà theo phố này, mấy dãy nhà theo phố kia. Đổi phố thì lời chỉ đường đổi theo, còn ngôi nhà vẫn đứng yên.
 
@@ -34,15 +34,15 @@ Hai con phố của một tấm bản đồ là một **cơ sở** của thị t
 
 $$[\mathbf x]_{\mathcal C}=\begin{pmatrix}2\\1\end{pmatrix}$$
 
-Dấu ngoặc vuông nói "địa chỉ của", chữ $\mathcal C$ ở dưới nói theo tấm bản đồ nào. Dãy số viết dọc hay viết ngang thì cũng là một dãy. Trên bản đồ của công tước, địa chỉ của một vector chính là các con số của vector ấy, vì thế ta viết được $\mathbf x=(4,1)$ mà không cần nhắc đến phố nào. Còn ai chỉ viết $(2,1)$ mà nghĩ đến bản đồ của dân chài là đã bỏ mất đúng cái nửa mà bác Thomas cần.
+Dấu ngoặc vuông nghĩa là "địa chỉ của", chữ $\mathcal C$ ở dưới cho biết theo tấm bản đồ nào. Bộ số viết dọc hay viết ngang thì cũng là một. Trên bản đồ của công tước, địa chỉ của một vector chính là các con số của vector ấy, vì thế ta viết được $\mathbf x=(4,1)$ mà không cần nhắc đến phố nào. Còn ai chỉ viết $(2,1)$ mà nghĩ đến bản đồ của dân chài là đã bỏ mất đúng điều bác Thomas cần biết.
 
 ::: {.verse}
 **Cánh cửa xanh**
 
-| Một nhà, hai lá thư,
-| Hai con số khác nhau.
-| Bác Thomas đi mãi,
-| Chân mỏi, trời ngả màu.
+| Một nhà, hai địa chỉ,
+| Bác Thomas cau mày:
+| "Phải có một cái giả!"
+| Và bác đi suốt ngày.
 |
 | Hỏi thăm một con ngỗng,
 | Ngỗng nhìn, cứ làm thinh.
@@ -81,13 +81,13 @@ Từ cánh cửa xanh bác Thomas đi tiếp đến trường học, cách đó 
 | Từ đó đến trường học | $(3,0)$ | $(1,1)$ |
 | Cả hai quãng | $(7,1)$ | $(3,2)$ |
 
-Dân chài cũng cộng, và cũng đến đúng trường học. Tất phải thế. Quãng đầu là $2\mathbf c_1+\mathbf c_2$, quãng sau là $\mathbf c_1+\mathbf c_2$, gộp lại được $3\mathbf c_1+2\mathbf c_2$, vì các dãy nhà trên cùng một phố thì đếm chung được.
+Dân chài cũng cộng, và cũng đến đúng trường học. Phải thế thôi. Quãng đầu là $2\mathbf c_1+\mathbf c_2$, quãng sau là $\mathbf c_1+\mathbf c_2$, gộp lại được $3\mathbf c_1+2\mathbf c_2$, vì các dãy nhà trên cùng một phố thì đếm chung được.
 
 ![Hình 3. Hai quãng đường trên cả hai bản đồ. Đường gạch đứt cũng đi từng ấy dãy nhà nhưng theo thứ tự khác, hết phố Cá Trích rồi mới sang phố Dây Chão, và vẫn đến trường học.](figs/03-vi.svg)
 
 Tương tự, đi một quãng dài gấp đôi thì các con số cũng gấp đôi.
 
-Từ đây suy ra một điều lớn. Chọn xong một cơ sở có $n$ vector thì mỗi vector thành một dãy $n$ số, không có hai vector nào cùng một dãy (dãy số đã nói trọn quãng đường, cùng một dãy thì đến cùng một chỗ), tổng của vector thành tổng của dãy số, và nhân vector với một số cũng là nhân dãy với số ấy. Muốn biết các vector có độc lập không, chúng sinh ra những gì, ta cứ hỏi các dãy số. Chỉ có độ dài và góc vuông là không chuyển sang được, như bác Thomas đã thấy với cái thước kẻ. Một không gian $n$ chiều có thể gồm những quãng đường, những bức ảnh hay những đa thức, mà vẫn tính toán được như trong $\mathbb R^n$.
+Từ đây suy ra một điều lớn. Chọn xong một cơ sở có $n$ vector thì mỗi vector thành một bộ $n$ số. Bộ số nói trọn quãng đường, nên cùng một bộ số thì đến cùng một chỗ. Cộng hai vector là cộng hai bộ số, nhân vector với một số là nhân bộ số với số ấy. Muốn biết các vector có độc lập không, chúng sinh ra những gì, ta cứ hỏi các bộ số. Chỉ có độ dài và góc vuông là không chuyển sang được, như bác Thomas đã thấy với cái thước kẻ. Một không gian $n$ chiều có thể gồm những quãng đường, những bức ảnh hay những đa thức, mà vẫn tính toán được như trong $\mathbb R^n$.
 
 ## Một đa thức, ba địa chỉ
 
@@ -101,7 +101,7 @@ Tấm bản đồ thứ ba có những con phố khá lạ. Ba đa thức của 
 
 ![Hình 5. Ba đa thức của cơ sở thứ ba. Tại mỗi chỗ 0, 1 và 2, một đa thức có giá trị 1, hai đa thức kia có giá trị 0.](figs/05-vi.svg)
 
-Đó là $\ell_0=\tfrac12(x-1)(x-2)$, $\ell_1=x(2-x)$ và $\ell_2=\tfrac12x(x-1)$. Tại $x=0$ chỉ mình $\ell_0$ lên tiếng, nên ở đó giá trị của một tổ hợp bằng đúng hệ số của $\ell_0$. Tại $1$ và tại $2$ cũng vậy. Muốn được đa thức không thì cả ba hệ số phải bằng $0$. Vậy ba đa thức này độc lập, mà trong không gian có số chiều $3$ thì như thế đã đủ là cơ sở. Địa chỉ của $p$ là dãy các giá trị của nó, $(3,6,11)$.
+Đó là $\ell_0=\tfrac12(x-1)(x-2)$, $\ell_1=x(2-x)$ và $\ell_2=\tfrac12x(x-1)$. Tại $x=0$ chỉ mình $\ell_0$ lên tiếng, nên ở đó giá trị của một tổ hợp bằng đúng hệ số của $\ell_0$. Tại $1$ và tại $2$ cũng vậy. Muốn tổ hợp bằng $0$ ở mọi chỗ thì cả ba hệ số phải bằng $0$. Vậy ba đa thức này độc lập, mà trong không gian có số chiều $3$ thì như thế đã đủ là cơ sở. Địa chỉ của $p$ gồm chính ba giá trị của nó, $(3,6,11)$.
 
 | Cơ sở của $\mathcal P_2$ | Địa chỉ của $3+2x+x^2$ | Nhìn vào thấy ngay |
 |---|---|---|
@@ -109,7 +109,7 @@ Tấm bản đồ thứ ba có những con phố khá lạ. Ba đa thức của 
 | $1,\ x+1,\ (x+1)^2$ | $(2,0,1)$ | Giá trị nhỏ nhất, và nó ở đâu |
 | $\ell_0,\ \ell_1,\ \ell_2$ | $(3,6,11)$ | Giá trị tại $0$, $1$ và $2$ |
 
-Cơ sở thứ ba rất tiện cho những người đo đạc. Có người đọc nhiệt kế lúc mười hai giờ, một giờ và hai giờ, rồi muốn vẽ một đường cong đi qua ba điểm. Dùng cơ sở này thì không phải giải gì cả, ba số đọc được chính là ba hệ số. Không có cơ sở nào tốt cho mọi việc. Người ta chọn tấm bản đồ nào làm cho câu hỏi dễ đi.
+Cơ sở thứ ba rất tiện cho những người đo đạc. Có người đọc nhiệt kế lúc mười hai giờ, một giờ và hai giờ, rồi muốn vẽ một đường cong đi qua ba điểm. Dùng cơ sở này thì không phải giải gì cả, ba số chỉ của nhiệt kế chính là ba hệ số. Không có cơ sở nào tốt cho mọi việc. Người ta chọn tấm bản đồ nào làm cho câu hỏi dễ trả lời hơn.
 
 ## Thừa phố, thiếu phố
 
@@ -117,38 +117,38 @@ Tại sao các phố phải là một cơ sở? Hội đồng thị trấn muố
 
 ## Con đường đã đi
 
-![Hình 6. Một vector, một cơ sở, và dãy số ứng với cả hai.](figs/06-vi.svg)
+![Hình 6. Một vector, một cơ sở, và bộ số ứng với cả hai.](figs/06-vi.svg)
 
-Từ hôm ấy, trên gói hàng nào bác Thomas cũng ghi thêm tên tấm bản đồ. Tấm biển tráng men đúng, bản đồ bưu điện cũng đúng. Chỉ có câu hỏi "Nhà này số mấy?" là sai, vì nó không nói theo bản đồ nào.
+Từ hôm ấy, trên gói hàng nào bác Thomas cũng ghi thêm tên tấm bản đồ. Tấm biển tráng men đúng, bản đồ bưu điện cũng đúng. Chỉ có câu hỏi "Nhà này số mấy?" là sai, vì hỏi thế thì chẳng biết theo bản đồ nào.
 
 ::: {.verse}
 **Lời dặn người viết thư**
 
 | Số suông thì chẳng nên câu,
 | Phải xem phố trước, phố sau là gì.
-| Phố này rồi phố kia đi,
-| Đếm từng bước một mà ghi thành hàng.
-| Đổi sang lưới khác, dễ dàng:
+| Theo từng phố một mà đi,
+| Qua bao nhiêu dãy thì ghi thành hàng.
+| Bản đồ có đổi sang trang,
 | Số thay, nhà vẫn đàng hoàng đứng yên.
 | Hai đường cộng lại làm nên
 | Một đường, thì số hai bên cộng vào.
 :::
 
-Món cuối cùng trên xe hàng chiều hôm đó là một thùng gỗ nặng gửi cho trường. Trong thùng là một cỗ máy có ba cần gạt và hai mặt đồng hồ, trên nắp có một bảng số hai hàng ba cột. Ba số đi vào ở cần gạt, hai số đi ra ở mặt đồng hồ. Một bảng số làm gì với dãy số được đưa vào nó?
+Món cuối cùng trên xe hàng chiều hôm đó là một thùng gỗ nặng gửi cho trường. Trong thùng là một cỗ máy có ba cần gạt và hai mặt đồng hồ, trên nắp có một bảng số hai hàng ba cột. Ba số đi vào ở cần gạt, hai số đi ra ở mặt đồng hồ. Đưa một bộ số vào, bảng số ấy làm gì với chúng?
 
 ## Bí mật toán học
 
-> **Tọa độ.** Cho $\mathcal B=(\mathbf b_1,\dots,\mathbf b_n)$ là một cơ sở có thứ tự của $V$. Mỗi $\mathbf v$ trong $V$ viết được thành $\mathbf v=c_1\mathbf b_1+\dots+c_n\mathbf b_n$ với đúng một dãy hệ số, và
+> **Tọa độ.** Cho $\mathcal B=(\mathbf b_1,\dots,\mathbf b_n)$ là một cơ sở có thứ tự của $V$. Mỗi $\mathbf v$ trong $V$ viết được thành $\mathbf v=c_1\mathbf b_1+\dots+c_n\mathbf b_n$ với đúng một bộ hệ số, và
 >
 > $$[\mathbf v]_{\mathcal B}=\begin{pmatrix}c_1\\\vdots\\c_n\end{pmatrix}$$
 >
 > gọi là **vector tọa độ** của $\mathbf v$ trong cơ sở $\mathcal B$.
 >
-> **Định lý.** $[\mathbf v+\mathbf w]_{\mathcal B}=[\mathbf v]_{\mathcal B}+[\mathbf w]_{\mathcal B}$ và $[c\,\mathbf v]_{\mathcal B}=c\,[\mathbf v]_{\mathcal B}$. Mỗi dãy số trong $\mathbb R^n$ là vector tọa độ của đúng một $\mathbf v$.
+> **Định lý.** $[\mathbf v+\mathbf w]_{\mathcal B}=[\mathbf v]_{\mathcal B}+[\mathbf w]_{\mathcal B}$ và $[c\,\mathbf v]_{\mathcal B}=c\,[\mathbf v]_{\mathcal B}$. Mỗi bộ số trong $\mathbb R^n$ là vector tọa độ của đúng một $\mathbf v$.
 >
 > Nếu $V=\mathbb R^n$ và $B$ là ma trận có các cột $\mathbf b_1,\dots,\mathbf b_n$ thì $B\,[\mathbf v]_{\mathcal B}=\mathbf v$.
 
-Ký hiệu $[\mathbf v]_{\mathcal B}$ đọc là "tọa độ của $\mathbf v$ trong cơ sở $\mathcal B$". Dòng cuối chính là hệ phương trình mà bác Thomas phải giải: vế phải là vector đã biết, còn địa chỉ là ẩn.
+Ký hiệu $[\mathbf v]_{\mathcal B}$ đọc là "tọa độ của $\mathbf v$ trong cơ sở $\mathcal B$". Công thức cuối chính là hệ phương trình mà bác Thomas phải giải: vế phải là vector đã biết, còn địa chỉ là ẩn.
 
 ## Sổ tay của Alice
 
@@ -159,7 +159,7 @@ Ký hiệu $[\mathbf v]_{\mathcal B}$ đọc là "tọa độ của $\mathbf v$ 
 | Giải để tìm tọa độ | Từ ngôi nhà lùi về dọc theo phố kia | Tìm địa chỉ trên bản đồ phố chéo |
 | Thứ tự | Bến cảng, nơi $2,1$ bị đọc thành $1,2$ | Nói rõ vector nào đứng trước |
 | Tổng vẫn là tổng | Hai quãng đường, bản đồ nào cũng cộng được | Tính trong mọi không gian như trong $\mathbb R^n$ |
-| Cơ sở hợp việc | Ba số đọc trên nhiệt kế đã là ba hệ số | Làm cho câu hỏi dễ đi |
+| Cơ sở hợp việc | Ba số chỉ của nhiệt kế đã là ba hệ số | Làm cho câu hỏi dễ trả lời hơn |
 
 ## Thử nghĩ xem
 
@@ -168,7 +168,7 @@ Ký hiệu $[\mathbf v]_{\mathcal B}$ đọc là "tọa độ của $\mathbf v$ 
 3. Vector nào có tọa độ như nhau trong mọi cơ sở?
 
 ::: {.answers}
-**Lời giải.** 1. Ở $3(1,1)-(2,-1)=(1,4)$. 2. Từ $a+2b=0$ và $a-b=3$ ta có $3b=-3$, vậy $b=-1$ và $a=2$. Họ ghi $(2,-1)$. 3. Vector không. Muốn đến đó thì đừng đi đâu cả, nên trên bản đồ nào mọi hệ số cũng bằng $0$.
+**Lời giải.** 1. Ở $3(1,1)-(2,-1)=(1,4)$. 2. Từ $a+2b=0$ và $a-b=3$ ta có $3b=-3$, vậy $b=-1$ và $a=2$. Họ ghi $(2,-1)$. 3. Vector $\mathbf 0$. Muốn đến đó thì đừng đi đâu cả, nên trên bản đồ nào mọi hệ số cũng bằng $0$.
 :::
 
 ## Ghi chú lịch sử

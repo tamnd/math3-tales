@@ -7,7 +7,7 @@ The two ambassadors were stuck in Edmund's door. Neither of them would go in sec
 
 One came from the Level Country, which is as flat as a table and goes on for ever to the east and west, the north and south. The other came from the Steep Country. It stands straight up like a wall, and also goes on for ever, up and down and along. The two countries touch, and where they touch there is a road.
 
-Each of the ambassadors had a list with two keys. With these the brass pin can be brought to every place in his country, and to no other place. Now the two countries wanted one set of keys between them, and it had to be the smallest one. Two keys and two keys are four, so Edmund wrote down four. Then his eye fell on his own price list. There it said that a whole world, with everything that is in it, costs three. How many keys do two countries need together?
+Each of the ambassadors had a list with two keys. With these the brass pin can be brought to every place in his country, and to no other place. Now the two countries wanted one set of keys between them, and it had to be the smallest one. Two keys and two keys are four, so Edmund wrote down four. Then his eye fell on his own price list. There it said that the broom cupboard, where the pin can go in all three directions, costs three. How many keys do two countries need together?
 
 ## Two countries and one road
 
@@ -27,10 +27,10 @@ The ambassadors had not noticed the road on their lists. Each of them noticed it
 | "It's mine," said Steep, "it is the bed
 |     On which I build my tower."
 |
-| So each had paid for it, and each
-|     Had put it in his sum,
-| And Edmund wrote with chalk, for each,
-|     A two beneath his thumb.
+| So each had paid, and each was proud
+|     And put it in his sum,
+| And Edmund counted, half aloud,
+|     Four fingers and no thumb.
 |
 | "That's two and two," he said, "but see,
 |     One road is counted twice.
@@ -44,7 +44,7 @@ Before we believe the poem, we must know what the two countries want to buy. Oli
 
 ![Figure 2. One step north in the one country, one step up in the other. The pin arrives at a place that belongs to neither.](figs/02-en.svg)
 
-So the two countries simply thrown together are not a space. The smallest space that holds both has all places that one can reach with a vector $\mathbf u$ from $U$ and then a vector $\mathbf w$ from $W$. It is called the **sum** $U+W$. Here it is everything, because $(x,y,z)=(x,y,0)+(0,0,z)$. That is why the answer had to agree with the price of a world.
+So the two countries simply thrown together are not a space. The smallest space that holds both has all places that one can reach with a vector $\mathbf u$ from $U$ and then a vector $\mathbf w$ from $W$. It is called the **sum** $U+W$. Here it is everything, because $(x,y,z)=(x,y,0)+(0,0,z)$. That is why the answer had to agree with the price of the broom cupboard.
 
 ## The road first
 
@@ -56,7 +56,13 @@ $$\dim(U+W)=\dim U+\dim W-\dim(U\cap W)$$
 
 For the two countries this is $2+2-1=3$.
 
-But is Edmund's set really without a spare? A key of the second country might be a recipe of the others, and then even three would be too many. Suppose there is a round trip, a combination of all the keys that ends at the stone. We bring the extra keys of the second country to one side. What they do together is then also done by keys of the first country. So their combination lies in both countries, and there it can be made with the keys of the road alone. But the road keys and the extra keys of the second country are a basis of $W$, and in a basis nothing has two recipes. So the extra keys were not turned at all. What remains is a round trip with the basis of $U$, and this one is not turned either. The set is independent.
+But is Edmund's set really without a spare? Suppose that his three keys make a round trip, and bring the key of the Steep Country to one side:
+
+$$z\,(0,0,1)=-x\,(1,0,0)-y\,(0,1,0)$$
+
+The left side is a place in the Steep Country. The right side is a place in the Level Country. It is the same place, so it is on the road, and the road key alone reaches it, with $t$ turns. Then $z\,(0,0,1)=t\,(1,0,0)$. But these two keys are a basis of the Steep Country, and in a basis no place has two recipes. So $z=0$. What remains is a round trip with the two keys of the Level Country, and these are a basis too. So $x$ and $y$ are $0$ as well.
+
+With two other spaces there are three groups in place of three keys: the common keys, the extra keys of $U$ and the extra keys of $W$. Take a round trip of all of them. What the extra keys of $W$ do in it, keys of $U$ can do as well. So it lies in $U\cap W$, and the common keys alone can do it. The common keys and the extra keys of $W$ are a basis of $W$, so no extra key of $W$ was turned. What remains is a round trip with a basis of $U$, and there no key was turned either. The set is independent. It also reaches each $\mathbf u+\mathbf w$, because it holds a basis of $U$ and a basis of $W$. So it is a basis of $U+W$.
 
 Then the two governments ordered keys for their treasuries. The locks there have ten bolts, so a key is a list of ten numbers. The one treasury needs five keys, the other four, and the part that both sets can open needs two.
 
@@ -73,7 +79,7 @@ This time Edmund wrote $5+4-2=7$ at once, and he looked at the ambassadors as if
 | $\mathbf u_1=(1,1,0)$ | $\mathbf w_1=(1,0,1)$ |
 | $\mathbf u_2=(1,-1,0)$ | $\mathbf w_2=(1,0,-1)$ |
 
-There is no key that stands on both lists. If one compares the lists, one finds nothing to take off. But a country is not its list of keys. It is everything that the keys can do. To find the common part one has to ask for the places that both lists reach:
+There is no key that stands on both lists, so one finds nothing to take off. But many lists of keys belong to the same country. To find the common part one has to ask for the places that both lists reach:
 
 $$a\mathbf u_1+b\mathbf u_2=c\mathbf w_1+d\mathbf w_2$$
 
@@ -85,13 +91,13 @@ So one either looks for a basis of the common part, or one puts all four keys in
 
 ## When two spaces have to meet
 
-The rule can also be read from the other end. Two planes in our own space cannot make more than dimension $3$ together. So their common part has at least the dimension $2+2-3=1$. Two planes through the same point always share a whole line. One can try it with two sheets of card, and there is no way to hold them so that only one point is common.
+The rule can also be read from the other end. Two planes through the same point of our own space cannot make more than dimension $3$ together. So their common part has at least the dimension $2+2-3=1$, and they share a whole line. Try to put two sheets of card through each other so that they have only one point in common. If the sheets are large enough, it cannot be done.
 
 | Two spaces | $\dim U$, $\dim W$ | In common | Together |
 |---|---|---|---|
 | The same line twice | $1$, $1$ | $1$ | $1$ |
 | Two different lines | $1$, $1$ | $0$ | $2$ |
-| A plane and a line that leaves it | $2$, $1$ | $0$ | $3$ |
+| A plane and a line that is not in it | $2$, $1$ | $0$ | $3$ |
 | Two different planes in space | $2$, $2$ | $1$ | $3$ |
 | Two planes in a space of dimension $4$ | $2$, $2$ | at least $0$ | at most $4$ |
 
@@ -171,6 +177,6 @@ The sign $\in$ means "is in", and the braces with a colon mean "all of these for
 
 ## History notes
 
-**Another Alice.** Alicia Boole was born in Cork in 1860, and her friends called her Alice. She had no formal education. When she was about eighteen, her sister's later husband Howard Hinton brought a lot of small wooden cubes to the house, and with them she began to think about space with four dimensions. She found that there are exactly six regular solids in it. She followed how such a solid changes while it passes through our own space, and she made the slices out of cardboard. In 1895, when she was Mrs Stott, she sent photographs of her models to Pieter Schoute, who was studying the same slices, and after that they worked together for almost twenty years. The formula of this tale was already in the work of Hermann Grassmann. In Alice's four dimensions it is the reason why two planes need not share more than one point.
+**Another Alice.** Alicia Boole was born in Cork in 1860, and her friends called her Alice. She had no formal education. When she was about eighteen, her sister's later husband Howard Hinton brought a lot of small wooden cubes to the house, and with them she began to think about space with four dimensions. She found that there are exactly six regular convex solids in it. She followed how such a solid changes while it passes through our own space, and she made the slices out of cardboard. In 1895, when she was Mrs Stott, she sent photographs of her models to Pieter Schoute, who was studying the same slices, and after that they worked together for almost twenty years. The formula of this tale was already in the work of Hermann Grassmann. In Alice's four dimensions it is the reason why two planes need not share more than one point.
 
 *Source: "Alicia Boole Stott" and "Hermann Grassmann", MacTutor.*

@@ -7,7 +7,7 @@ Hai ông đại sứ mắc kẹt ở cửa tiệm của bác Edmund. Không ông
 
 Một ông đến từ nước Bằng. Nước ấy phẳng như mặt bàn, trải ra mãi về đông tây nam bắc. Ông kia đến từ nước Dốc. Nước ấy dựng đứng như bức tường, cũng kéo dài mãi, lên trên, xuống dưới, và dọc theo chân tường. Hai nước giáp nhau, và chỗ giáp nhau là một con đường.
 
-Mỗi ông có một danh sách gồm hai chiếc chìa. Với hai chiếc ấy, chốt đồng đi được đến mọi chỗ trong nước của ông, và không đến chỗ nào khác. Nay hai nước muốn mua chung một bộ chìa, nhưng phải là bộ ít chìa nhất. Hai với hai là bốn, bác Edmund ghi số bốn. Ghi xong bác liếc lên bảng giá của chính mình. Trên đó viết rằng cả một vũ trụ, với mọi thứ trong ấy, chỉ mất ba chiếc. Hai nước cần chung bao nhiêu chìa?
+Mỗi ông có một danh sách gồm hai chiếc chìa. Với hai chiếc ấy, chốt đồng đi được đến mọi chỗ trong nước của ông, và không đến chỗ nào khác. Nay hai nước muốn mua chung một bộ chìa, nhưng phải là bộ ít chìa nhất. Hai với hai là bốn, bác Edmund ghi số bốn. Ghi xong bác liếc lên bảng giá của chính mình. Trên đó viết rằng cái tủ chổi, nơi chốt đi được theo cả ba hướng, chỉ cần ba chiếc. Hai nước cần chung bao nhiêu chìa?
 
 ## Hai nước, một con đường
 
@@ -15,7 +15,7 @@ Ta cho cái chốt xuất phát từ một hòn đá trên đường. Số thứ
 
 ![Hình 1. Nước Bằng nằm, nước Dốc đứng. Con đường thuộc cả hai nước.](figs/01-vi.svg)
 
-Con đường gồm các chỗ $(x,0,0)$. Nó nằm trong $U$ và cũng nằm trong $W$. Phần nằm trong cả hai không gian gọi là **giao** của chúng, viết là $U\cap W$. Giao lại là một không gian. Hai vector đã nằm trong cả $U$ lẫn $W$ thì tổ hợp của chúng không ra khỏi nước nào được, nên cũng nằm trong cả hai. Vector không, tức hòn đá, lúc nào cũng có mặt ở đó. Hai nước chẳng có gì chung thì ít ra cũng chung nhau hòn đá ấy.
+Con đường gồm các chỗ $(x,0,0)$. Nó nằm trong $U$ và cũng nằm trong $W$. Phần nằm trong cả hai không gian gọi là **giao** của chúng, viết là $U\cap W$. Giao cũng là một không gian. Hai vector đã nằm trong cả $U$ lẫn $W$ thì tổ hợp của chúng không ra khỏi nước nào được, nên cũng nằm trong cả hai. Vector $\mathbf 0$, tức hòn đá, lúc nào cũng có mặt ở đó. Hai nước chẳng có gì chung thì ít ra cũng chung nhau hòn đá ấy.
 
 Nhìn danh sách thì hai ông đại sứ không thấy con đường đâu. Bây giờ cả hai cùng thấy, và ông nào cũng giảng giải rằng đường ấy xưa nay là của nước mình. Thật ra cả hai ông đều đúng.
 
@@ -25,12 +25,12 @@ Nhìn danh sách thì hai ông đại sứ không thấy con đường đâu. B�
 | Nước Bằng nói: "Của tôi!
 | Đường nằm trên đất phẳng."
 | Nước Dốc cãi: "Thôi thôi,
-| Đường ngay chân núi thẳng."
+| Đường sát chân tường thẳng."
 |
 | Bác Edmund cộng sổ:
 | Hai với hai là tư.
 | Con đường tính hai chỗ,
-| Thành một chìa bị dư.
+| Thành ra một chìa dư.
 |
 | Bớt một, còn ba chiếc,
 | Đủ mở khắp hai bên.
@@ -44,11 +44,11 @@ Khoan hãy tin bài thơ, ta phải biết hai nước muốn mua cái gì đã.
 
 ![Hình 2. Một bước lên bắc trong nước này, một bước lên cao trong nước kia. Chốt đến một chỗ không thuộc nước nào.](figs/02-vi.svg)
 
-Vậy đem hai nước để cạnh nhau thì chưa thành một không gian. Không gian nhỏ nhất chứa cả hai gồm mọi chỗ đến được bằng một vector $\mathbf u$ của $U$ rồi một vector $\mathbf w$ của $W$. Nó gọi là **tổng** $U+W$. Ở đây tổng là tất cả, vì $(x,y,z)=(x,y,0)+(0,0,z)$. Bởi vậy số chìa phải khớp với giá của cả một vũ trụ.
+Vậy đem hai nước để cạnh nhau thì chưa thành một không gian. Không gian nhỏ nhất chứa cả hai gồm mọi chỗ đến được bằng một vector $\mathbf u$ trong $U$ rồi một vector $\mathbf w$ trong $W$. Không gian ấy gọi là **tổng** $U+W$. Ở đây tổng là tất cả, vì $(x,y,z)=(x,y,0)+(0,0,z)$. Bởi vậy số chìa phải khớp với giá của cái tủ chổi.
 
 ## Lo con đường trước
 
-Bác Edmund gạt hai danh sách sang bên và bắt đầu từ con đường. Riêng con đường thì cần một chiếc, $(1,0,0)$. Một bộ độc lập bao giờ cũng bổ sung được cho thành cơ sở. Bác bổ sung cho nước Bằng chiếc $(0,1,0)$, rồi quay lại con đường, bổ sung cho nước Dốc chiếc $(0,0,1)$. Trên quầy có một chiếc cho con đường, thêm một chiếc cho nước thứ nhất, thêm một chiếc cho nước thứ hai.
+Bác Edmund gạt hai danh sách sang bên và bắt đầu từ con đường. Riêng con đường thì cần một chiếc, $(1,0,0)$. Một bộ độc lập bao giờ cũng thêm được vector để thành cơ sở. Bác thêm cho nước Bằng chiếc $(0,1,0)$, rồi quay lại con đường, thêm cho nước Dốc chiếc $(0,0,1)$. Trên quầy có một chiếc cho con đường, thêm một chiếc cho nước thứ nhất, thêm một chiếc cho nước thứ hai.
 
 Hai không gian nào cũng làm được như thế, và ta có một quy tắc. Các chìa của phần chung có mặt trong số chìa của $U$, lại có mặt trong số chìa của $W$. Cộng hai số lại thì chúng bị đếm hai lần, vậy phải bớt đi một lần:
 
@@ -56,9 +56,15 @@ $$\dim(U+W)=\dim U+\dim W-\dim(U\cap W)$$
 
 Với hai nước láng giềng thì $2+2-1=3$.
 
-Nhưng bộ chìa của bác Edmund có chắc là không thừa chiếc nào không? Biết đâu một chìa của nước thứ hai lại làm được từ các chìa kia, và ba chiếc cũng vẫn là nhiều. Giả sử có một chuyến đi vòng, tức là một tổ hợp của cả bộ đưa chốt về lại hòn đá. Ta chuyển các chìa thêm vào cho nước thứ hai sang một vế. Việc chúng làm chung với nhau thì các chìa của nước thứ nhất cũng làm được. Vậy tổ hợp của chúng nằm trong cả hai nước, và ở đó chỉ dùng chìa của con đường là làm ra nó. Nhưng các chìa của con đường cùng với các chìa thêm vào cho nước thứ hai là một cơ sở của $W$, mà với một cơ sở thì không gì có hai công thức. Vậy các chìa thêm vào ấy không hề được vặn. Còn lại là một chuyến đi vòng với cơ sở của $U$, và ở đó cũng không chiếc nào được vặn. Bộ chìa độc lập.
+Nhưng bộ chìa của bác Edmund có chắc là không thừa chiếc nào không? Giả sử ba chiếc ấy có một chuyến đi vòng. Ta chuyển chiếc chìa của nước Dốc sang một vế:
 
-Sau đó hai chính phủ đặt chìa cho kho bạc. Ổ khóa kho bạc có mười chốt, nên mỗi chiếc chìa là một dãy mười số. Kho bên này cần năm chiếc, kho bên kia cần bốn chiếc, phần mà cả hai bộ cùng mở được cần hai chiếc.
+$$z\,(0,0,1)=-x\,(1,0,0)-y\,(0,1,0)$$
+
+Vế trái là một chỗ trong nước Dốc. Vế phải là một chỗ trong nước Bằng. Hai vế là cùng một chỗ, nên chỗ ấy nằm trên đường, và riêng chìa của con đường cũng đưa chốt đến đó được, sau $t$ vòng. Vậy $z\,(0,0,1)=t\,(1,0,0)$. Nhưng hai chiếc này là một cơ sở của nước Dốc, mà với một cơ sở thì không chỗ nào có hai công thức. Do đó $z=0$. Còn lại một chuyến đi vòng chỉ dùng hai chiếc của nước Bằng, và hai chiếc này cũng là cơ sở. Vậy $x$ và $y$ cũng bằng $0$.
+
+Với hai không gian khác, thay cho ba chiếc chìa ta có ba nhóm: các chìa chung, các chìa thêm cho $U$ và các chìa thêm cho $W$. Lấy một chuyến đi vòng của cả bộ. Việc mà các chìa thêm cho $W$ làm trong chuyến ấy thì các chìa của $U$ cũng làm được. Vậy kết quả nằm trong $U\cap W$, và chỉ dùng các chìa chung cũng làm ra. Các chìa chung cùng với các chìa thêm cho $W$ là một cơ sở của $W$, nên không ai vặn đến chiếc nào thêm cho $W$. Còn lại một chuyến đi vòng với cơ sở của $U$, và ở đó cũng không chiếc nào được dùng đến. Bộ chìa độc lập. Bộ ấy còn đến được mọi $\mathbf u+\mathbf w$, vì trong đó có cả một cơ sở của $U$ lẫn một cơ sở của $W$. Vậy đó là một cơ sở của $U+W$.
+
+Sau đó hai chính phủ đặt chìa cho kho bạc. Ổ khóa kho bạc có mười then, nên mỗi chiếc chìa là một bộ mười số. Kho bên này cần năm chiếc, kho bên kia cần bốn chiếc, phần mà cả hai bộ cùng mở được cần hai chiếc.
 
 ![Hình 3. Năm chiếc và bốn chiếc, trong đó hai chiếc có mặt ở cả hai bên. Cần bảy chiếc.](figs/03-vi.svg)
 
@@ -73,11 +79,11 @@ Lần này bác Edmund viết ngay $5+4-2=7$, và nhìn hai ông đại sứ nh�
 | $\mathbf u_1=(1,1,0)$ | $\mathbf w_1=(1,0,1)$ |
 | $\mathbf u_2=(1,-1,0)$ | $\mathbf w_2=(1,0,-1)$ |
 
-Không có chiếc nào nằm trong cả hai danh sách. So hai danh sách với nhau thì chẳng thấy gì để bớt. Nhưng một nước không phải là danh sách chìa của nó. Nước ấy là tất cả những gì bộ chìa làm được. Muốn tìm phần chung, phải hỏi những chỗ nào cả hai bộ cùng đến được:
+Không có chiếc nào nằm trong cả hai danh sách, nên chẳng thấy gì để bớt. Nhưng cùng một nước có thể có nhiều danh sách chìa khác nhau. Muốn tìm phần chung, phải hỏi những chỗ nào cả hai bộ cùng đến được:
 
 $$a\mathbf u_1+b\mathbf u_2=c\mathbf w_1+d\mathbf w_2$$
 
-Số thứ hai của các vector cho $a-b=0$, số thứ ba cho $0=c-d$, số thứ nhất cho $a+b=c+d$. Vậy bốn hệ số bằng nhau, và ta được chọn tự do một lần. Chọn hệ số $1$ thì hai vế cùng là $(2,0,0)$, một chỗ trên con đường.
+Số thứ hai của các vector cho $a-b=0$, số thứ ba cho $0=c-d$, số thứ nhất cho $a+b=c+d$. Vậy bốn hệ số bằng nhau, và chỉ có một số được tự do chọn. Chọn số $1$ thì hai vế cùng là $(2,0,0)$, một chỗ trên con đường.
 
 ![Hình 4. Chìa của hai danh sách, mỗi chiếc vặn một vòng. Hai danh sách không có chìa nào chung, vậy mà chúng gặp nhau trên đường.](figs/04-vi.svg)
 
@@ -85,7 +91,7 @@ Vậy hoặc là ta tìm một cơ sở của phần chung, hoặc là ta xếp 
 
 ## Khi nào hai không gian buộc phải gặp nhau
 
-Quy tắc ấy còn đọc ngược lại được. Trong không gian quanh ta, hai mặt phẳng gộp lại không thể có số chiều lớn hơn $3$. Vậy phần chung của chúng có số chiều ít nhất là $2+2-3=1$. Hai mặt phẳng đi qua cùng một điểm thì luôn chung nhau cả một đường thẳng. Bạn cứ lấy hai tấm bìa mà thử, xoay cách nào cũng không làm cho chúng chỉ chung một điểm.
+Quy tắc ấy còn đọc ngược lại được. Trong không gian quanh ta, hai mặt phẳng đi qua cùng một điểm gộp lại không thể có số chiều lớn hơn $3$. Vậy phần chung của chúng có số chiều ít nhất là $2+2-3=1$, tức là chúng chung nhau cả một đường thẳng. Bạn cứ thử cho hai tấm bìa cắt nhau mà chỉ chung một điểm. Bìa đủ rộng thì không cách nào làm được.
 
 | Hai không gian | $\dim U$, $\dim W$ | Phần chung | Gộp lại |
 |---|---|---|---|
@@ -97,11 +103,11 @@ Quy tắc ấy còn đọc ngược lại được. Trong không gian quanh ta, 
 
 ![Hình 5. Hai đường thẳng, một mặt phẳng và một đường thẳng, hai mặt phẳng. Phần chung tô màu cam.](figs/05-vi.svg)
 
-Ở dòng cuối, quy tắc không bắt buộc điều gì cả. Trong không gian bốn chiều, mặt phẳng gồm mọi $(x,y,0,0)$ và mặt phẳng gồm mọi $(0,0,z,w)$ chỉ có chung vector không. Không ai bày được cảnh ấy lên bàn, nhưng tính toán với nó thì được.
+Ở dòng cuối, quy tắc không bắt buộc điều gì cả. Trong không gian bốn chiều, mặt phẳng gồm mọi $(x,y,0,0)$ và mặt phẳng gồm mọi $(0,0,z,w)$ chỉ có chung vector $\mathbf 0$. Không ai bày được cảnh ấy lên bàn, nhưng tính toán với nó thì được.
 
-Những không gian lớn thì gặp nhau dù chẳng ai sắp đặt. Có hai đài quan trắc, ngày nào cũng ghi lại thành một dãy mười số. Mọi ngày của đài này đều là tổ hợp của bảy mẫu độc lập, mọi ngày của đài kia là tổ hợp của bảy mẫu độc lập khác. Khi ấy hai không gian chung nhau ít nhất $7+7-10=4$ chiều, và ta biết thế dù chưa nhìn thấy một mẫu nào.
+Những không gian lớn thì gặp nhau dù chẳng ai sắp đặt. Có hai đài quan trắc, mỗi ngày ghi lại một bộ mười số. Bộ số nào của đài này cũng là tổ hợp của bảy mẫu độc lập, bộ số nào của đài kia cũng là tổ hợp của bảy mẫu độc lập khác. Khi ấy hai không gian chung nhau ít nhất $7+7-10=4$ chiều, và ta biết thế dù chưa nhìn thấy một mẫu nào.
 
-Nếu phần chung chỉ có $\mathbf 0$ thì chẳng phải bớt gì, và tổng ấy gọi là **tổng trực tiếp**, viết là $U\oplus W$. Khi đó mỗi vector của tổng chỉ viết thành $\mathbf u+\mathbf w$ theo một cách. Hai cách khác nhau thì chênh nhau một vector nằm trong cả hai không gian, mà ở đó chỉ có $\mathbf 0$. Các cách gạt của cỗ máy ở trường cũng thế, với phần máy nghe thấy và phần máy không nghe thấy. Hai nước của chúng ta thì khác, vì $(1,1,1)$ là $(1,1,0)+(0,0,1)$ mà cũng là $(0,1,0)+(1,0,1)$. Bước đi dọc con đường thì bước trên đất nước nào cũng được.
+Nếu phần chung chỉ có $\mathbf 0$ thì chẳng phải bớt gì, và tổng ấy gọi là **tổng trực tiếp**, viết là $U\oplus W$. Khi đó mỗi vector của tổng chỉ viết thành $\mathbf u+\mathbf w$ theo một cách. Hai cách khác nhau thì chênh nhau một vector nằm trong cả hai không gian, mà ở đó chỉ có $\mathbf 0$. Các cách gạt của cỗ máy ở trường cũng thế, với phần máy nghe thấy và phần máy không nghe thấy. Hai nước của chúng ta thì khác, vì $(1,1,1)$ là $(1,1,0)+(0,0,1)$ mà cũng là $(0,1,0)+(1,0,1)$. Một bước dọc con đường thì tính cho nước nào cũng được.
 
 ## Ông đại sứ thứ ba
 
@@ -109,7 +115,7 @@ Nếu phần chung chỉ có $\mathbf 0$ thì chẳng phải bớt gì, và tổ
 
 ![Hình 6. Ba con đường đi qua một điểm. Hai đường nào cũng chỉ chung nhau điểm ấy, mà cả ba cùng nằm trong một mặt phẳng.](figs/06-vi.svg)
 
-Với từng đường trong hai đường kia, đường thứ ba chỉ có chung hòn đá, nhưng nó lại nằm trong tổng của chúng, và so từng cặp thì không thể thấy điều đó. Phải đi từng bước. Trước hết gộp hai đường đầu thành một không gian, sau đó dùng quy tắc cho không gian này và đường thứ ba: $2+1-1=2$.
+Đường thứ ba gặp mỗi đường kia ở đúng hòn đá, vậy mà nằm trọn trong tổng của hai đường ấy. So từng cặp thì không thể thấy điều đó. Phải đi từng bước. Trước hết gộp hai đường đầu thành một không gian, sau đó dùng quy tắc cho không gian này và đường thứ ba: $2+1-1=2$.
 
 ## Con đường đã đi
 
@@ -120,15 +126,15 @@ Hai ông đại sứ trả tiền ba chiếc chìa, riêng con đường thì m�
 ::: {.verse}
 **Cách đếm hai nước**
 
-| Đất chung thì đếm đầu tiên,
-| Rồi thêm cho đủ hai miền đất riêng.
-| Nếu còn nước nữa láng giềng,
-| Gộp hai nước trước thành miền mới tinh,
-| Rồi thì đếm lại phân minh:
-| Đất chung trước đã, kẻo mình đếm hai.
+| Chìa chung thì cắt đầu tiên,
+| Rồi thêm chìa thiếu cho riêng từng nhà.
+| Lỡ khi có nước thứ ba,
+| Gộp hai nước trước, coi là một thôi.
+| Xong xuôi lại đếm, bạn ơi:
+| Chìa chung cắt trước, chớ đòi hai phen.
 :::
 
-Con đường ra khỏi hai nước thì gặp một cánh cổng, bên cổng có trạm hải quan. Bác Edmund kể rằng ai đi qua cổng cũng bị biến đổi, người cao người thấp, đất bằng đất dốc, tất cả theo cùng một quy tắc. Khi cả một vũ trụ đi qua cánh cổng thì điều gì xảy ra với nó?
+Con đường ra khỏi hai nước thì gặp một cánh cổng, bên cổng có trạm hải quan. Bác Edmund kể rằng ai đi qua cổng cũng bị biến đổi, người cao người thấp, đất bằng đất dốc, tất cả theo cùng một quy tắc. Cả một vũ trụ đi qua cánh cổng ấy thì sẽ ra sao?
 
 ## Bí mật toán học
 
@@ -160,7 +166,7 @@ Ký hiệu $\in$ nghĩa là "nằm trong", còn cặp ngoặc nhọn có dấu h
 ## Thử nghĩ xem
 
 1. Hai không gian $4$ chiều nằm trong một không gian $6$ chiều. Phần chung có số chiều ít nhất là bao nhiêu?
-2. Một mặt phẳng sinh bởi $(1,0,0)$ và $(0,1,1)$, một mặt phẳng khác sinh bởi $(1,1,1)$ và $(0,0,1)$. Hãy tìm một vector khác $\mathbf 0$ nằm trong cả hai.
+2. Một mặt phẳng do $(1,0,0)$ và $(0,1,1)$ sinh ra, một mặt phẳng khác do $(1,1,1)$ và $(0,0,1)$ sinh ra. Hãy tìm một vector khác $\mathbf 0$ nằm trong cả hai.
 3. Khi nào $U+W$ không lớn hơn $U$? Khi đó công thức nói gì?
 
 ::: {.answers}
@@ -169,6 +175,6 @@ Ký hiệu $\in$ nghĩa là "nằm trong", còn cặp ngoặc nhọn có dấu h
 
 ## Ghi chú lịch sử
 
-**Một Alice khác.** Alicia Boole sinh năm 1860 ở Cork, bạn bè gọi bà là Alice. Bà không được học hành chính quy. Năm bà khoảng mười tám tuổi, Howard Hinton, người về sau là anh rể bà, mang đến nhà rất nhiều khối gỗ nhỏ hình lập phương, và từ mấy khối gỗ ấy bà bắt đầu nghĩ về không gian bốn chiều. Bà tìm ra rằng trong đó có đúng sáu khối đều. Bà theo dõi hình dạng một khối thay đổi ra sao khi nó đi xuyên qua không gian của chúng ta, rồi làm các lát cắt ấy bằng bìa cứng. Năm 1895, khi đã là bà Stott, bà gửi ảnh chụp các mô hình cho Pieter Schoute, người cũng đang nghiên cứu những lát cắt ấy, và sau đó hai người làm việc cùng nhau gần hai mươi năm. Công thức trong truyện này đã có trong công trình của Hermann Grassmann. Trong không gian bốn chiều của bà Alice, chính nó cho biết vì sao hai mặt phẳng có thể chỉ chung nhau một điểm.
+**Một Alice khác.** Alicia Boole sinh năm 1860 ở Cork, bạn bè gọi bà là Alice. Bà không được học hành chính quy. Năm bà khoảng mười tám tuổi, Howard Hinton, người về sau là anh rể bà, mang đến nhà rất nhiều khối gỗ nhỏ hình lập phương, và từ mấy khối gỗ ấy bà bắt đầu nghĩ về không gian bốn chiều. Bà tìm ra rằng trong đó có đúng sáu khối đều lồi. Bà theo dõi hình dạng một khối thay đổi ra sao khi nó đi xuyên qua không gian của chúng ta, rồi làm các lát cắt ấy bằng bìa cứng. Năm 1895, khi đã là bà Stott, bà gửi ảnh chụp các mô hình cho Pieter Schoute, người cũng đang nghiên cứu những lát cắt ấy, và sau đó hai người làm việc cùng nhau gần hai mươi năm. Công thức trong truyện này đã có trong công trình của Hermann Grassmann. Trong không gian bốn chiều của bà Alice, chính nó cho biết vì sao hai mặt phẳng có thể chỉ chung nhau một điểm.
 
 *Nguồn: "Alicia Boole Stott" và "Hermann Grassmann", MacTutor.*

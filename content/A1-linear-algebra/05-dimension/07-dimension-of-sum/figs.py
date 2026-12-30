@@ -17,9 +17,9 @@ TEXT = {
         level='nước Bằng, U', steep='nước Dốc, W', road='con đường', axes=['đông', 'bắc', 'cao'],
         one='(0, 1, 0)', two='(0, 0, 1)', far='(0, 1, 1), không thuộc nước nào', meeting='(2, 0, 0)',
         u='U: 5 chìa', w='W: 4 chìa', shared='2 chìa ở cả hai bên', total='5 + 4 − 2 = 7',
-        kinds=['hai đường thẳng', 'đường và mặt phẳng', 'hai mặt phẳng'], common=['phần chung: 0', 'phần chung: 0', 'phần chung: 1'], stone='hòn đá',
+        kinds=['hai đường thẳng', 'đường thẳng và mặt phẳng', 'hai mặt phẳng'], common=['phần chung: 0', 'phần chung: 0', 'phần chung: 1'], stone='hòn đá',
         roads=['đông', 'bắc', 'đông bắc'],
-        steps=[('Tìm U ∩ W', 'cả hai cùng đến đâu?'), ('Cơ sở của U ∩ W', 'các chìa chung'), ('Bổ sung cho U', 'rồi cho W'), ('dim (U + W)', 'dim U + dim W − chung')], third='còn không gian thứ ba: coi U + W là U mới'),
+        steps=[('Tìm U ∩ W', 'cả hai cùng đến đâu?'), ('Cơ sở của U ∩ W', 'các chìa chung'), ('Thêm cho đủ U', 'rồi cho đủ W'), ('dim (U + W)', 'dim U + dim W − chung')], third='còn không gian thứ ba: coi U + W là U mới'),
 }
 TITLES = {
     'en': ['A plane that lies and a plane that stands on it. They cross in a road',
@@ -97,7 +97,7 @@ def outside(t, num):
     s.text(x[0] + 12, x[1] + 2, t['far'], at='start', bold=True, size=15)
     s.text(p(-1.9, -1.1)[0] - 6, p(-1.9, -1.1)[1] - 4, t['level'], at='start', size=15)
     s.text(p(-2.3, 0, 1.2)[0], p(-2.3, 0, 1.2)[1], t['steep'], at='start', size=15)
-    s.text(p(3, 0)[0] - 8, p(3, 0)[1] + 22, t['road'], at='end', size=15)
+    s.text(p(3, 0)[0] + 12, p(3, 0)[1] + 8, t['road'], at='start', size=15)
     return s
 
 
@@ -145,7 +145,7 @@ def lists(t, num):
     s.ring(*goal, 11, colour=INK, width=2.5, dash='')
     s.text(goal[0] + 16, goal[1] + 22, t['meeting'], at='start', bold=True)
     s.text(p(-1.05, 0, 1.2)[0], p(-1.05, 0, 1.2)[1] + 6, t['steep'], at='start', size=15)
-    s.text(p(3.1, -1.3)[0] - 12, p(3.1, -1.3)[1] + 1, t['level'], at='end', size=15)
+    s.text(p(3.1, -1.3)[0] - 12, p(3.1, -1.3)[1] - 7, t['level'], at='end', size=15)
     s.text(o[0] - 10, o[1] + 22, t['stone'], at='end', size=15)
     return s
 

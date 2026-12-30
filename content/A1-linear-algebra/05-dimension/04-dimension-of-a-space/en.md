@@ -91,10 +91,10 @@ If the inner space has the dimension $3$ too, it is the whole. For suppose that 
 
 The same thought saves half of the work when we test a basis. If we know that the dimension is $n$, and we have a list of just $n$ vectors, one of the two tests is enough.
 
-| We have $n$ vectors in a space with $\dim=n$ and know that | Then they are a basis, because otherwise |
+| What we know of the $n$ vectors | Why they are a basis of a space of dimension $n$ |
 |---|---|
-| they are independent | one more could be added, and $n+1$ would be independent |
-| they span | one could be taken out, and $n-1$ would span |
+| They are independent | If they missed a place, we could add a vector. Then $n+1$ would be independent, and that is too many. |
+| They span | If they were dependent, we could take one out. Then $n-1$ would span, and that is too few. |
 
 For example, $1$, $x-1$ and $(x-1)^2$ are independent, since each contains a power of $x$ that the ones before it do not have, and so is no recipe of them. There are three of them in $\mathcal P_2$. So they are a basis, and nobody has to show that they reach each polynomial.
 
@@ -163,6 +163,6 @@ A subspace is a space inside another one: it contains $\mathbf 0$, and sums and 
 
 *Source: "Georg Ferdinand Ludwig Philipp Cantor", MacTutor.*
 
-**As many as can be independent.** In 1888 Giuseppe Peano wrote down the rules of a linear space in a book on Grassmann's theory. He defined the dimension as the largest number of independent objects in it. He also noted that the polynomials up to $x^n$ have $n+1$ dimensions, and that without a limit for the powers there are infinitely many.
+**As many as can be independent.** In 1888 Giuseppe Peano wrote down the rules of a linear space in a book on Grassmann's theory. He defined the dimension as the largest number of independent objects in it. He also noted that the polynomials of degree at most $n$ form a space of dimension $n+1$, and that without a limit for the powers there are infinitely many.
 
 *Source: "Abstract linear spaces", MacTutor.*

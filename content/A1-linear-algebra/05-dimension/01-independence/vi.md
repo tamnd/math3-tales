@@ -3,13 +3,13 @@ title: Thừa một chiếc chìa khóa
 form: 2
 ---
 
-Sau lưng thư viện có một con phố ngắn đến nỗi ông đưa thư chỉ coi là một góc đường. Cánh cửa cuối phố là cửa hàng của bác Edmund. Tấm biển trên cửa ghi "Khóa, chìa, và sửa những thứ không sửa được". Bên trong, chìa khóa treo kín các xà nhà, thành ra ông khách nào cao một chút cũng phải vừa đi vừa vén chìa như người đi rừng vén lá.
+Sau lưng thư viện có một con phố ngắn đến nỗi bác đưa thư chỉ coi là một góc đường. Cánh cửa cuối phố là cửa hàng của bác Edmund. Tấm biển trên cửa ghi "Khóa, chìa, và sửa những thứ không sửa được". Bên trong, chìa khóa treo kín các xà nhà, thành ra ông khách nào cao một chút cũng phải vừa đi vừa vén chìa như người đi rừng vén lá.
 
 Một buổi sáng, có người để lại trên quầy một chiếc hộp, ba chiếc chìa và một mẩu giấy. Hộp này mang đi đường xa, chìa thì nặng, chủ hộp muốn hỏi: có thể bỏ bớt một chiếc ở nhà không, và nếu được thì bỏ chiếc nào?
 
 Oliver trả lời được ngay. Ba cái bánh thì hơn hai cái bánh, nên ba chiếc chìa cũng hơn hai chiếc chìa, cứ mang cả đi. Bác Edmund không nói gì. Bác đặt chiếc hộp dưới ngọn đèn rồi đưa chùm chìa cho Alice.
 
-## Chiếc khóa là một mặt hộp
+## Ổ khóa là cái nắp hộp
 
 Nắp hộp là một mặt vuông phẳng, kẻ ô như giấy tập làm toán, chính giữa có một cái chốt đồng nho nhỏ. Alice tra chiếc chìa thứ nhất, vặn một vòng. Cái chốt trượt sang phía đông đúng một ô rồi đứng lại. Vặn nửa vòng thì nó trượt nửa ô. Vặn ngược lại thì nó lùi về.
 
@@ -23,7 +23,7 @@ Nắp hộp là một mặt vuông phẳng, kẻ ô như giấy tập làm toán
 | $\mathbf v$ | lên bắc 1 ô | $(0,1)$ |
 | $\mathbf w$ | sang đông 1 ô và lên bắc 1 ô | $(1,1)$ |
 
-Một cú đẩy có hướng và có độ dài, nên mỗi chiếc chìa là một vector. Vặn $\mathbf u$ hai vòng xuôi và $\mathbf v$ một vòng ngược thì chốt dời đi một đoạn $2\mathbf u-\mathbf v$. Một tổng như vậy, trước mỗi vector có ghi số vòng, gọi là một **tổ hợp tuyến tính**. Các số vòng ấy là các **hệ số**.
+Một cú đẩy có hướng và có độ dài, nên mỗi chiếc chìa là một vector. Vặn $\mathbf u$ hai vòng xuôi và $\mathbf v$ một vòng ngược thì chốt dời đi một đoạn $2\mathbf u-\mathbf v$. Một tổng như vậy, trước mỗi vector có ghi số vòng vặn, gọi là một **tổ hợp tuyến tính**. Các số vòng ấy là các **hệ số**.
 
 ## Chiếc chìa thứ ba không mở thêm được gì
 
@@ -57,17 +57,17 @@ $$\mathbf u+\mathbf v-\mathbf w=\mathbf 0$$
 
 ![Hình 3. Một chuyến đi vòng. Cái chốt sang đông, lên bắc, rồi chiếc chìa thứ ba đưa nó về nhà.](figs/03-vi.svg)
 
-Ở đây $\mathbf 0$ là vector không làm cái chốt nhúc nhích. Muốn chốt ở nhà thì lúc nào cũng có một cách: để yên cả chùm chìa trên bàn. Cách ấy không cho ta biết gì về các chìa, nên trò chơi không tính. Vì vậy mới có mấy chữ "ít nhất một chiếc".
+Ở đây $\mathbf 0$ là vector để cái chốt nằm yên tại chỗ. Muốn chốt ở nhà thì lúc nào cũng có một cách: để yên cả chùm chìa trên bàn. Cách ấy không cho ta biết gì về các chìa, nên trò chơi không tính. Vì vậy mới có mấy chữ "ít nhất một chiếc".
 
-Một bộ vector gọi là **phụ thuộc tuyến tính** nếu trò chơi thắng được, nghĩa là có một chuyến đi vòng $c_1\mathbf v_1+\dots+c_k\mathbf v_k=\mathbf 0$ mà các hệ số không cùng bằng $0$. Bộ vector gọi là **độc lập tuyến tính** nếu không có cách nào thắng, nghĩa là cái chốt chỉ ở nhà khi không chiếc chìa nào được vặn.
+Một bộ vector gọi là **phụ thuộc tuyến tính** nếu trò chơi thắng được, nghĩa là có một chuyến đi vòng $c_1\mathbf v_1+\dots+c_k\mathbf v_k=\mathbf 0$ mà các hệ số không đồng thời bằng $0$. Bộ vector gọi là **độc lập tuyến tính** nếu không có cách nào thắng, nghĩa là cái chốt chỉ ở nhà khi không ai vặn chiếc nào.
 
 ::: {.verse}
 **Ba chiếc chìa**
 
-| Chìa hai nâng lên bắc,
-| Chìa một đẩy sang đông.
+| Chìa một sang đông trước,
+| Chìa hai lên bắc theo.
 | Chìa ba xoay ngược lại,
-| Cộng cả ba thành không.
+| Kéo chốt về cái vèo.
 |
 | Cái chốt về chỗ cũ,
 | Ba chìa nhìn mặt nhau:
@@ -83,23 +83,23 @@ Nhưng không ai chia được cho $0$. Bác Edmund lấy trên xà xuống ba c
 
 $$2\mathbf a-\mathbf b+0\,\mathbf c=\mathbf 0$$
 
-Oliver kết luận rằng có một chiếc thừa, thế là đúng, rồi quẳng chiếc $\mathbf c$ đi, thế là sai. Suốt buổi sáng hôm ấy, cái chốt cứ chạy qua chạy lại đông tây như tàu điện, và không thứ gì trong cửa hàng khiến nó lên phía bắc được nữa.
+Oliver bảo thừa một chiếc, và cậu đúng. Rồi cậu quẳng chiếc $\mathbf c$ đi, và cậu sai. Suốt buổi sáng hôm ấy, cái chốt cứ chạy qua chạy lại đông tây như tàu điện, và không thứ gì trong cửa hàng khiến nó lên phía bắc được nữa.
 
 ![Hình 4. Chìa a và chìa b đẩy trên cùng một đường. Chỉ có chìa c đẩy lên bắc, và trong chuyến đi vòng hệ số của nó bằng 0.](figs/04-vi.svg)
 
 Vậy một bộ phụ thuộc có ít nhất một chiếc thừa, nhưng không phải lúc nào ta cũng được bỏ tùy ý. Phải nhìn vào hệ số trong chuyến đi vòng. Trong những chiếc có hệ số khác $0$, ta được để một chiếc ở nhà. Chiếc nào có hệ số bằng $0$ trong mọi chuyến đi vòng thì nhất định phải mang theo.
 
-Cạnh cửa còn treo một chiếc chìa trơn, không có răng. Vặn nó một vòng thì cái chốt dời đi $\mathbf 0$, nên chỉ mình nó cũng đủ thắng trò chơi mà chẳng phải làm gì. Bộ nào có chứa vector không thì bộ ấy phụ thuộc. Còn bộ chỉ có một vector thì độc lập, miễn là vector ấy khác $\mathbf 0$.
+Cạnh cửa còn treo một chiếc chìa trơn, không có răng. Vặn chìa ấy một vòng, cái chốt không nhúc nhích. Thế là đã có một chiếc quay mà chốt vẫn ở nhà, trò chơi thắng ngay từ vòng đầu. Vì vậy, hễ trong bộ có vector $\mathbf 0$ thì bộ ấy phụ thuộc. Còn bộ chỉ có một vector thì độc lập, miễn là vector ấy khác $\mathbf 0$.
 
 ## Khác hướng nhau vẫn chưa đủ
 
-Các chìa độc lập có cần đẩy vuông góc với nhau như đông với bắc không? Thử hai chiếc $\mathbf p=(2,1)$ và $\mathbf q=(1,2)$. Hai chiếc này nghiêng về phía nhau. Nếu vặn $c_1$ vòng và $c_2$ vòng mà chốt về nhà thì $2c_1+c_2=0$ và $c_1+2c_2=0$. Phương trình thứ nhất cho $c_2=-2c_1$. Thay vào phương trình thứ hai, ta được $-3c_1=0$. Cả hai hệ số đều bằng $0$, trò chơi không thắng được. Vậy $\mathbf p$ và $\mathbf q$ độc lập mà không cần góc vuông nào.
+Các chìa độc lập có cần đẩy vuông góc với nhau như đông với bắc không? Thử hai chiếc $\mathbf p=(2,1)$ và $\mathbf q=(1,2)$. Hai mũi tên này không vuông góc, chúng chếch lại gần nhau. Nếu vặn $c_1$ vòng và $c_2$ vòng mà chốt về nhà thì $2c_1+c_2=0$ và $c_1+2c_2=0$. Phương trình thứ nhất cho $c_2=-2c_1$. Thay vào phương trình thứ hai, ta được $-3c_1=0$. Cả hai hệ số đều bằng $0$, trò chơi không thắng được. Vậy $\mathbf p$ và $\mathbf q$ độc lập mà không cần góc vuông nào.
 
-Với hai chiếc chìa, chỉ cần không chiếc nào là bội của chiếc kia. Vì nếu có chuyến đi vòng thì một trong hai hệ số khác $0$, chia cho hệ số ấy là một chiếc thành bội của chiếc kia ngay. Từ đó ta dễ đoán rằng ba chiếc đẩy theo ba hướng khác nhau thì độc lập. Nhưng $\mathbf u$, $\mathbf v$, $\mathbf w$ có ba hướng khác nhau mà vẫn thừa. Trên một mặt hộp phẳng, ba chiếc chìa bao giờ cũng thừa, và Hình 5 cho biết vì sao.
+Với hai chiếc chìa, chỉ cần không chiếc nào là bội của chiếc kia. Vì nếu có chuyến đi vòng thì một trong hai hệ số khác $0$, chia cho hệ số ấy là một chiếc thành bội của chiếc kia ngay. Từ đó ta dễ đoán rằng ba chiếc đẩy theo ba hướng khác nhau thì độc lập. Nhưng $\mathbf u$, $\mathbf v$, $\mathbf w$ có ba hướng khác nhau mà vẫn thừa. Trên một nắp hộp phẳng, ba chiếc chìa bao giờ cũng thừa, và Hình 5 cho biết vì sao.
 
-![Hình 5. Hai chìa p và q phủ lên mặt hộp một tấm lưới nghiêng. Chìa thứ ba r đẩy đến đâu cũng rơi vào lưới, nên p và q làm thay được.](figs/05-vi.svg)
+![Hình 5. Hai chìa p và q phủ lên nắp hộp một tấm lưới nghiêng. Chìa thứ ba r đẩy đến đâu cũng rơi vào lưới, nên p và q làm thay được.](figs/05-vi.svg)
 
-Hai chiếc chìa khác hướng phủ lên mặt hộp một tấm lưới nghiêng, và chỗ nằm giữa các đường lưới thì tới được bằng nửa vòng, một phần ba vòng, hay phần nào của vòng cũng được. Vậy là $\mathbf p$ và $\mathbf q$ đã đến được mọi chỗ. Chiếc thứ ba đẩy chốt đến đâu, hai chiếc này cũng đến được đấy. Chẳng hạn $\mathbf r=(4,5)$ chính là $\mathbf p+2\mathbf q$. Còn nếu trong ba chiếc có hai chiếc cùng hướng hoặc ngược hướng thì chỉ hai chiếc ấy đã đủ thắng trò chơi.
+Hai chiếc chìa khác hướng phủ lên nắp hộp một tấm lưới nghiêng, và chỗ nằm giữa các đường lưới thì tới được bằng nửa vòng, một phần ba vòng, hay phần nào của vòng cũng được. Vậy là $\mathbf p$ và $\mathbf q$ đã đến được mọi chỗ. Chiếc thứ ba đẩy chốt đến đâu, hai chiếc này cũng đến được đấy. Chẳng hạn $\mathbf r=(4,5)$ chính là $\mathbf p+2\mathbf q$. Còn nếu trong ba chiếc có hai chiếc cùng hướng hoặc ngược hướng thì chỉ hai chiếc ấy đã đủ thắng trò chơi.
 
 ## Khi không vẽ được những chiếc chìa
 
@@ -109,15 +109,15 @@ $$\begin{aligned}x+2y+4z&=0\\2x+y+5z&=0\\x+3y+5z&=0\end{aligned}$$
 
 Phép khử Gauss ở Chương 2 lấy một phương trình trừ đi bội của phương trình khác, cho đến khi hệ có hình bậc thang, mà nghiệm vẫn y nguyên. Hình 6 chỉ ghi lại các hệ số.
 
-![Hình 6. Hàng trên: chìa thứ ba là (4, 5, 5), dòng cuối biến mất. Hàng dưới: chìa thứ ba khác đi một con số, và cột nào cũng có phần tử trụ.](figs/06-vi.svg)
+![Hình 6. Phần trên: chìa thứ ba là (4, 5, 5), hàng cuối chỉ còn số 0. Phần dưới: chìa thứ ba khác đi một con số, và cột nào cũng có phần tử trụ.](figs/06-vi.svg)
 
-Ở hàng trên, dòng cuối biến mất. Không còn phương trình nào giữ $z$ lại, nên ta được tùy ý chọn $z$, và số nào khác $0$ cũng thắng. Ta chọn $z=-1$. Khi ấy dòng thứ hai cho $y=1$, dòng thứ nhất cho $x=2$. Trò chơi thắng, và $(4,5,5)$ bằng hai lần chìa thứ nhất cộng với chìa thứ hai.
+Ở phần trên, hàng cuối chỉ còn số $0$. Không còn phương trình nào buộc $z$ phải bằng bao nhiêu, nên ta được tùy ý chọn $z$, và số nào khác $0$ cũng thắng. Ta chọn $z=-1$. Khi ấy hàng thứ hai cho $y=1$, hàng thứ nhất cho $x=2$. Trò chơi thắng, và $(4,5,5)$ bằng hai lần chìa thứ nhất cộng với chìa thứ hai.
 
-Ở hàng dưới, người ta đã giũa chiếc chìa thứ ba một chút, con số cuối của nó là $6$ chứ không phải $5$. Bây giờ cột nào cũng có một phần tử trụ, tức là con số đứng đầu một bậc thang, tô màu cam. Dòng cuối nói $z=0$, dòng trên nó suy ra $y=0$, dòng đầu suy ra $x=0$. Chỉ khi để yên cả chùm chìa thì chốt mới ở nhà, nên ba chiếc này độc lập. Nói chung, các vector độc lập khi phép khử tìm được phần tử trụ ở mọi cột.
+Ở phần dưới, người ta đã giũa chiếc chìa thứ ba một chút, con số cuối của nó là $6$ chứ không phải $5$. Bây giờ cột nào cũng có một phần tử trụ, tức là con số đứng đầu một bậc thang, tô màu cam. Hàng cuối cho $z=0$, hàng trên nó cho $y=0$, hàng đầu cho $x=0$. Chỉ khi để yên cả chùm chìa thì chốt mới ở nhà, nên ba chiếc này độc lập. Nói chung, các vector độc lập khi phép khử tìm được phần tử trụ ở mọi cột.
 
 ## Sổ sách của bác Edmund
 
-Câu hỏi này còn dùng được cho những thứ chưa thấy ổ khóa bao giờ. Trong sổ của bác Edmund có ba cột.
+Câu hỏi này không chỉ dành cho chìa khóa. Trong sổ của bác Edmund có ba cột.
 
 | Đơn hàng | Tiền hàng | Tiền gửi | Tổng cộng |
 |---|---:|---:|---:|
@@ -140,25 +140,23 @@ Bây giờ thì trả lời được mẩu giấy. Có thể để một chiếc
 
 | Chốt đi một chuyến lại về,
 | Chìa nào có góp, hãy đề tên ra.
-| Cho một chiếc nghỉ ở nhà,
-| Những chìa còn lại vẫn là đủ công.
-| Chìa không góp sức thì không
-| Chắc ai thay được, giữ trong túi mình.
-| Chỉ khi cả bọn lặng thinh
-| Mới mong chốt đứng yên bình chỗ xưa,
-| Thì không còn một chìa thừa:
-| Mang đi đủ bộ, sớm trưa cậy nhờ.
+| Một trong số ấy ở nhà,
+| Những chìa còn lại vẫn là đủ dùng.
+| Chìa nào chẳng góp chuyến chung
+| Thì không ai thế, giữ cùng hành trang.
+| Nếu như chìa ngủ cả hàng
+| Chốt kia mới đứng, thì mang cả bầy.
 :::
 
-Alice viết câu trả lời vào mặt sau mẩu giấy. Trong lúc chờ mực khô, bác Edmund mở chiếc tủ lớn. Bác định treo một chiếc chìa mới, nhưng móc nào cũng đã có chìa. Nếu một chiếc vào thì một chiếc phải ra, vậy trong những chiếc cũ, chiếc nào được phép ra?
+Alice viết câu trả lời vào mặt sau mẩu giấy. Trong lúc chờ mực khô, bác Edmund mở chiếc tủ lớn. Bác định treo một chiếc chìa mới, nhưng móc nào cũng đã có chìa. Nếu một chiếc vào thì một chiếc phải ra, vậy trong những chiếc cũ, nên gỡ chiếc nào?
 
 ## Bí mật toán học
 
 > **Định nghĩa.** Các vector $\mathbf v_1,\dots,\mathbf v_k$ là **độc lập tuyến tính** nếu $c_1\mathbf v_1+\dots+c_k\mathbf v_k=\mathbf 0$ chỉ xảy ra khi $c_1=\dots=c_k=0$. Trong trường hợp ngược lại, chúng là **phụ thuộc tuyến tính**.
 >
-> **Định lý 1.** Với $k\ge2$, bộ vector phụ thuộc khi và chỉ khi có ít nhất một vector là tổ hợp tuyến tính của các vector còn lại. Trong một tổ hợp cho kết quả $\mathbf 0$, vector nào có hệ số $\ne0$ cũng là một vector như thế.
+> **Định lý 1.** Với $k\ge2$, bộ vector phụ thuộc khi và chỉ khi có ít nhất một vector là tổ hợp tuyến tính của các vector còn lại. Trong một tổ hợp cho kết quả $\mathbf 0$, vector nào có hệ số $\ne0$ thì viết được theo các vector còn lại.
 >
-> **Định lý 2.** Các cột của ma trận $A$ độc lập khi và chỉ khi $A\mathbf x=\mathbf 0$ chỉ có nghiệm $\mathbf x=\mathbf 0$. Điều này xảy ra đúng khi phép khử cho một phần tử trụ ở mỗi cột.
+> **Định lý 2.** Các cột của ma trận $A$ độc lập khi và chỉ khi $A\mathbf x=\mathbf 0$ chỉ có nghiệm $\mathbf x=\mathbf 0$. Điều này xảy ra khi và chỉ khi phép khử cho một phần tử trụ ở mỗi cột.
 
 Các chữ $c_1,\dots,c_k$ là số vòng vặn của chìa thứ $1$ đến chìa thứ $k$. Trong Định lý 2, các chìa là các cột của bảng số $A$, còn $\mathbf x$ là danh sách số vòng. Như ở Chương 3, $A\mathbf x$ khi ấy là chỗ cái chốt dừng lại.
 
@@ -179,7 +177,7 @@ Các chữ $c_1,\dots,c_k$ là số vòng vặn của chìa thứ $1$ đến ch�
 3. Oliver tìm được hai chiếc chìa giống hệt nhau. Bộ nào chứa cả hai chiếc ấy có chắc là phụ thuộc không, dù các chiếc khác thế nào?
 
 ::: {.answers}
-**Lời giải.** 1. Không. Một chuyến đi vòng của những chiếc còn lại cũng là một chuyến đi vòng của cả bộ, trong đó chiếc bị lấy ra có hệ số $0$. 2. Không có chiếc nào. Hai chiếc kia đã đến được mọi chỗ trên mặt hộp, nên chúng làm thay được mọi chiếc thứ ba. 3. Chắc. Vặn chiếc này một vòng xuôi, chiếc kia một vòng ngược là chốt về nhà, còn các chiếc khác cứ để yên trên bàn.
+**Lời giải.** 1. Không. Một chuyến đi vòng của những chiếc còn lại cũng là một chuyến đi vòng của cả bộ, trong đó chiếc bị lấy ra có hệ số $0$. 2. Không có chiếc nào. Hai chiếc kia đã đến được mọi chỗ trên nắp hộp, nên chúng làm thay được mọi chiếc thứ ba. 3. Chắc. Vặn chiếc này một vòng xuôi, chiếc kia một vòng ngược là chốt về nhà, còn các chiếc khác cứ để yên trên bàn.
 :::
 
 ## Ghi chú lịch sử
@@ -188,6 +186,6 @@ Các chữ $c_1,\dots,c_k$ là số vòng vặn của chìa thứ $1$ đến ch�
 
 *Nguồn: The Injunctions of 1559, điều 25, Hanover Historical Texts Project.*
 
-**Một cái tên lâu đời.** Cụm từ "linearly independent" (độc lập tuyến tính) có trong một bài báo năm 1841 của James Joseph Sylvester, còn "linear independence" có trong một bài năm 1846 của William Rowan Hamilton về các quaternion. Bài của Sylvester nói về các hệ phương trình. Câu hỏi của truyện này cũng từ đó mà ra: hệ có nghiệm nào mà các số không cùng bằng $0$ hay không?
+**Một cái tên lâu đời.** Cụm từ "linearly independent" (độc lập tuyến tính) có trong một bài báo năm 1841 của James Joseph Sylvester, còn "linear independence" có trong một bài năm 1846 của William Rowan Hamilton về các quaternion. Bài của Sylvester nói về các hệ phương trình. Câu hỏi của truyện này cũng từ đó mà ra: hệ có nghiệm nào mà các số không đồng thời bằng $0$ hay không?
 
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ L, MacTutor.*
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục L, MacTutor.*

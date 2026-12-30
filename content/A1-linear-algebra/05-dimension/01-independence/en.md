@@ -89,7 +89,7 @@ Oliver concluded that one key was too many, which was right, and threw away $\ma
 
 So a dependent list has at least one key too many, but we may not always choose freely which. Look at the weights in the round trip. One key with a weight that is not $0$ can stay at home. A key that has the weight $0$ in every round trip must be packed.
 
-One more key hangs beside the door. It has no teeth. One turn of it moves the pin by $\mathbf 0$, so with this key alone the game is won before it begins. Each list that contains the zero vector is dependent. A list with only one vector is independent if that vector is not $\mathbf 0$.
+One more key hangs beside the door. It has no teeth. One turn of it moves the pin by $\mathbf 0$, so with this key alone the game is won in one turn. Each list that contains the zero vector is dependent. A list with only one vector is independent if that vector is not $\mathbf 0$.
 
 ## Different directions are not enough
 

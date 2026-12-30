@@ -21,16 +21,16 @@ TEXT = {
     'vi': dict(
         east='đông', north='bắc', pin='chốt đồng', u='chìa u', v='chìa v', w='chìa w', turn='một vòng', back='một vòng ngược', home='nhà', the_same='cùng một chỗ',
         one='Vặn w một vòng', two='Vặn u một vòng, rồi v một vòng', only='chỉ có c đẩy lên bắc', idle='hệ số 0',
-        net='p và q phủ kín mặt hộp', third='r = p + 2q', start='lúc đầu', clear='khử xong cột thứ nhất', end='khử xong cột thứ hai',
-        lost='chìa thứ ba: (4, 5, 5)', kept='chìa thứ ba: (4, 5, 6)', free='không có trụ', key='màu cam = phần tử trụ',
-        road=[('Vặn các chìa', 'một tổ hợp'), ('Chốt về nhà được không?', 'phải vặn ít nhất một chìa'), ('Không', 'độc lập: mang đủ'),
-              ('Được', 'phụ thuộc'), ('Nhìn các hệ số', 'số nào khác 0?'), ('Bỏ một chiếc như thế', 'chiếc khác làm thay')],
-        titles=['Một mặt hộp vuông có cái chốt ở giữa và ba mũi tên: u sang đông, v lên bắc, w lên đông bắc',
-                'Hai mặt hộp. Bên trái một mũi tên w đi đến (1, 1). Bên phải hai mũi tên u và v đi đến cùng chỗ ấy',
+        net='p và q phủ kín nắp hộp', third='r = p + 2q', start='lúc đầu', clear='khử xong cột thứ nhất', end='khử xong cột thứ hai',
+        lost='chìa thứ ba: (4, 5, 5)', kept='chìa thứ ba: (4, 5, 6)', free='không có phần tử trụ', key='màu cam = phần tử trụ',
+        road=[('Vặn các chìa', 'một tổ hợp'), ('Chốt về được nhà?', 'phải vặn ít nhất một chìa'), ('Không', 'độc lập: mang đủ'),
+              ('Được', 'phụ thuộc'), ('Nhìn các hệ số', 'số nào khác 0?'), ('Bỏ một chiếc như thế', 'các chiếc kia làm thay')],
+        titles=['Một nắp hộp vuông có cái chốt ở giữa và ba mũi tên: u sang đông, v lên bắc, w lên đông bắc',
+                'Hai nắp hộp. Bên trái một mũi tên w đi đến (1, 1). Bên phải hai mũi tên u và v đi đến cùng chỗ ấy',
                 'Tam giác gồm ba mũi tên: sang đông, lên bắc, rồi về chỗ xuất phát',
                 'Hai mũi tên a và b nằm trên một đường sang đông. Mũi tên c chỉ lên bắc',
                 'Tấm lưới nghiêng do p và q tạo ra. Mũi tên r kết thúc ở một mắt lưới',
-                'Hai hàng, mỗi hàng ba ma trận. Ở hàng đầu dòng cuối thành toàn số không, ở hàng sau có ba phần tử trụ',
+                'Hai hàng, mỗi hàng ba ma trận. Ở phần trên, hàng cuối toàn số 0, ở phần dưới có ba phần tử trụ',
                 'Sơ đồ phép thử: vặn các chìa, hỏi xem chốt có về nhà không, rồi nhìn các hệ số']),
 }
 

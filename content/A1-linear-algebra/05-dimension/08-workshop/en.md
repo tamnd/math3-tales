@@ -19,21 +19,29 @@ Three old keys hang on the board, and five customers are coming, each with a new
 Without a screen: write each key on a slip of paper with its three numbers, and put $(1,0,0)$, $(0,1,0)$, $(0,0,1)$ in a row. The customers bring $(0,2,1)$, $(1,1,1)$, $(1,3,2)$, $(1,0,1)$ and $(5,-3,8)$, in this order. For each one write the recipe from the slips that lie in the row at that moment. An old slip may go if its weight is not $0$.
 :::
 
-The third customer brings the sum of the first two new keys. It is made of new keys only, the old key in the row has the weight $0$, and nobody can pay. The fifth comes when three new keys are hanging there. They span the space, so his key is a recipe of them, and so would be any other key in the world. Independent keys come to an end after three.
+The third customer brings the sum of the first two new keys. It is made of new keys only, the old key in the row has the weight $0$, and nobody can pay. The fifth comes when three new keys are hanging there. They span the space, so his key is a recipe of them, and so would be any other key with three numbers. Independent keys come to an end after three. Here is one way to play. The new keys are called $\mathbf w_1$, $\mathbf w_2$, $\mathbf w_3$ once they hang there. Whoever gives away other old keys finds other weights.
+
+| New key | Recipe from the keys on the board | What goes |
+|---|---|---|
+| $(0,2,1)$ | $2(0,1,0)+(0,0,1)$ | $(0,1,0)$ |
+| $(1,1,1)$ | $(1,0,0)+\frac12\mathbf w_1+\frac12(0,0,1)$ | $(0,0,1)$ |
+| $(1,3,2)$ | $\mathbf w_1+\mathbf w_2$ | nothing, sent home |
+| $(1,0,1)$ | $-(1,0,0)-\mathbf w_1+2\mathbf w_2$ | $(1,0,0)$ |
+| $(5,-3,8)$ | $3\mathbf w_1-9\mathbf w_2+14\mathbf w_3$ | nothing, sent home |
 
 ### A pea goes for a walk
 
 You need a table, a knife, a fork, a spoon and one dry pea. Put the three things on the table so that no two of them point the same way. From now on you may push them about, but you may not turn them. The pea walks along them: any distance along the knife, forwards or backwards, then any distance along the spoon, then along the fork.
 
-Send the pea one knife along. Can it come home with the spoon and the fork only?
+Send the pea one knife along, so that it lies at the tip of the knife. Can it come home with the spoon and the fork only?
 
 It can, and always. Push the spoon until it points through the pea, and push the fork until it points through the starting place. If one of them is too short, go on along its line with your finger. The two lines are not parallel, so they cross somewhere. The pea goes along the spoon to the crossing, and from there along the fork home. That is a round trip in which not everything stood still, and so three such arrows on a table are dependent. If two of them did lie along one line, these two would already make a round trip without the third.
 
-![Figure 2. On the left the pea goes one knife along, one spoon along and one fork back, and it is home. On the right it has climbed along the spoon, and knife and fork cannot bring it down.](figs/02-en.svg)
+![Figure 2. On the left the pea goes one knife along, one spoon along and one fork back, and it is home. On the right it has gone along the knife and up the spoon, and knife and fork cannot bring it down.](figs/02-en.svg)
 
 Now put the spoon away and try with the knife and the fork alone. As soon as the pea has gone a little way along the knife, it is lost: the line of the fork through the pea does not go through the starting place. Two arrows that do not point along the same line are independent.
 
-At last lean the spoon with one end on a book. A walk along it takes the pea up into the air, where you must hold it. Knife and fork only push it about at the same height, so it never comes home, and the three are independent. If you now add a pencil, in any direction you like, there is a round trip again. In a space with three dimensions four arrows are always dependent.
+At last put the handle of the spoon at the tip of the knife, and lean the other end on a book. Now the pea goes one knife along and then up the spoon. Knife and fork can only push it about at that height, so it never comes home, and the three are independent. If you now add a pencil, in any direction you like, there is a round trip again. In a space with three dimensions four arrows are always dependent.
 
 ### A picture by telephone
 
@@ -52,7 +60,7 @@ What you count here are free choices, and so these numbers are dimensions. A pic
 
 ![Figure 3. A picture with equal sides, a picture with equal top and bottom, and their sum. Two opposite corners are added and the other two are taken away, and the result is 0 each time.](figs/03-en.svg)
 
-There is a test that finds the pictures which are no such sum. Add the two orange corners and take away the two blue ones. If left and right are equal, each orange corner has a blue one beside it with the same number, and the result is $0$. If top and bottom are equal, each orange corner has such a blue one above it or below it, and the result is $0$ again. So it is $0$ for every sum. Now light one single lamp in an orange corner. The test gives $1$, and we know that no two such pictures make it, although we have not tried any.
+There is a test that finds the pictures which are no such sum. In Figure 3 two opposite corners are orange and the other two are blue. Add the numbers in the orange corners and take away those in the blue ones. If left and right are equal, each orange corner has a blue one beside it with the same number, and the result is $0$. If top and bottom are equal, each orange corner has such a blue one above it or below it, and the result is $0$ again. So it is $0$ for every sum. Now light one single lamp in an orange corner. The test gives $1$, and we know that no two such pictures make it, although we have not tried any.
 
 The test also works the other way round. The pictures that pass it have $8$ free choices, because three corners decide the fourth. The sums are a part of them and have dimension $8$ too, and a part with the full dimension is the whole. So every picture that passes the test is a sum.
 
@@ -73,11 +81,11 @@ The test also works the other way round. The pictures that pass it have $8$ free
 
 1. Any one of the first three, since each of them is a sum or a difference of the other two. Only one of them can stay, not two. The key $(0,0,1)$ must come, because it is the only one that goes up.
 2. That one of the two is no basis. All bases of a space have the same number of vectors, and in a plane three vectors are always dependent.
-3. $(1,0,0)$ or $(0,1,0)$. The key $(0,0,1)$ is no help. It is the second key less two turns of the first, so the two can already do its work.
+3. $(1,0,0)$ or $(0,1,0)$. The key $(0,0,1)$ is no help. It is the second key minus two turns of the first, so the two can already do its work.
 4. $(3,2)$, because $3(1,1)+2(1,-1)=(5,1)$. In the other order it is $(2,3)$. An address without the order of the streets is of no use to anybody.
 5. $4$. In each row two numbers are free, and the third is fixed by them.
 6. For example $x-1$ and $x^2-1$. The condition is $a+b+c=0$, so $b$ and $c$ are free, and $a=-b-c$. The dimension is $2$.
-7. At least $97$. The rank is at most $3$, because there are three rows, and the dimension of the null space is $100$ less the rank.
+7. At least $97$. The rank is at most $3$, because there are three rows, and the dimension of the null space is $100$ minus the rank.
 8. The third row is the sum of the first two, so the rank is $2$. Column space $2$, null space $4-2=2$, row space $2$, left null space $3-2=1$. The test is: first dial and second dial together are the third.
 9. No. They have at least $5+5-8=2$ dimensions in common.
 :::
@@ -97,10 +105,10 @@ The test also works the other way round. The pictures that pass it have $8$ free
 ::: {.verse}
 **What to Tell Edmund**
 
-| A key whose work the rest can do
+| One key whose work the rest can do
 |     May stay at home in bed.
 | A key that reaches something new
-|     Must come with us instead.
+|     Goes on the ring instead.
 |
 | Is nothing missing, nothing spare?
 |     Then count, and you will find

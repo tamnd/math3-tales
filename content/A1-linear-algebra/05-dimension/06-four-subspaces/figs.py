@@ -2,27 +2,27 @@
 import math
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
-from sums import A, B, C, R
+from sums import NOTCHES, A, B, C, R, times
 
 GREEN = '#398d76'
 BRASS = '#a8811f'
 TEXT = {
     'en': dict(
-        lever='lever', dial='dial', example='lever 1 one notch up: the dials show 1 and 2',
+        lever='lever', dial='dial', example='lever 1 five notches up: the dials show 5 and 10',
         first='first dial', second='second dial', wanted='1 and 1', line='column space',
         row='row space', null='null space', heard='heard: (1, 2, 3)', lost='not heard: (2, −1, 0)', x='x = (3, 1, 3)',
-        settings='settings', readings='readings', rooms=['row space', 'null space', 'column space', 'left null'], machine='machine',
+        settings='settings', readings='readings', rooms=['row|space', 'null|space', 'column|space', 'left null|space'], machine='machine',
         product=['B', 'C', 'R'], by=['3 rows, 4 columns', '3 rows, 2 columns', '2 rows, 4 columns'],
         road=[('Column space, r', 'Which readings are possible?'), ('Null space, n − r', 'Which settings look the same?'),
-              ('Row space, r', 'Which part of a setting counts?'), ('Left null space, m − r', 'Which readings are false?')], rank='rank r'),
+              ('Row space, r', 'Which part of a setting counts?'), ('Left null space, m − r', 'Which readings are impossible?')], rank='rank r'),
     'vi': dict(
-        lever='cần', dial='mặt', example='cần 1 lên một nấc: hai mặt chỉ 1 và 2',
+        lever='cần', dial='mặt đồng hồ', example='cần 1 lên năm nấc: hai mặt đồng hồ chỉ 5 và 10',
         first='mặt thứ nhất', second='mặt thứ hai', wanted='1 và 1', line='không gian cột',
-        row='không gian hàng', null='không gian nghiệm', heard='nghe thấy: (1, 2, 3)', lost='không nghe: (2, −1, 0)', x='x = (3, 1, 3)',
-        settings='cách gạt', readings='số đọc', rooms=['hàng', 'nghiệm', 'cột', 'nghiệm trái'], machine='máy',
+        row='không gian hàng', null='không gian nghiệm', heard='nghe thấy: (1, 2, 3)', lost='không nghe thấy: (2, −1, 0)', x='x = (3, 1, 3)',
+        settings='cách gạt', readings='số chỉ', rooms=['không gian|hàng', 'không gian|nghiệm', 'không gian|cột', 'không gian|nghiệm trái'], machine='máy',
         product=['B', 'C', 'R'], by=['3 hàng, 4 cột', '3 hàng, 2 cột', '2 hàng, 4 cột'],
         road=[('Không gian cột, r', 'Máy cho ra được số nào?'), ('Không gian nghiệm, n − r', 'Cách gạt nào trông như nhau?'),
-              ('Không gian hàng, r', 'Phần nào có tác dụng?'), ('Không gian nghiệm trái, m − r', 'Số đọc nào là sai?')], rank='hạng r'),
+              ('Không gian hàng, r', 'Phần nào có tác dụng?'), ('Không gian nghiệm trái, m − r', 'Máy không thể cho ra số nào?')], rank='hạng r'),
 }
 TITLES = {
     'en': ['A box with three levers on the left, a table of six numbers on the lid, and two dials on the right',
@@ -32,46 +32,46 @@ TITLES = {
            'Three tables of numbers. The large one is the product of a thin one and a flat one',
            'The rank in the middle, and the four spaces around it, each with the question that it answers'],
     'vi': ['Một chiếc hộp có ba cần gạt bên trái, bảng sáu con số trên nắp và hai mặt đồng hồ bên phải',
-           'Mặt phẳng có hai trục ứng với hai mặt đồng hồ. Các số đọc nằm trên một đường thẳng, cặp 1 và 1 nằm bên cạnh',
+           'Mặt phẳng có hai trục ứng với hai mặt đồng hồ. Các số chỉ nằm trên một đường thẳng, cặp 1 và 1 nằm bên cạnh',
            'Một mặt phẳng và một đường thẳng vuông góc với nó. Mũi tên x là tổng của mũi tên trên đường thẳng và mũi tên trong mặt phẳng',
-           'Mỗi cỗ máy có một thanh cho cách gạt và một thanh cho số đọc, thanh nào cũng chia làm hai phòng',
+           'Mỗi cỗ máy có một thanh cho cách gạt và một thanh cho số chỉ, thanh nào cũng chia làm hai phòng',
            'Ba bảng số. Bảng lớn là tích của một bảng gầy và một bảng dẹt',
            'Hạng ở giữa, bốn không gian ở xung quanh, mỗi không gian ghi câu hỏi mà nó trả lời'],
 }
 
 
 def dial(s, x, y, v, words):
-    s.ring(x, y, 44, colour=INK, width=2.5, dash='')
-    for k in range(-6, 7):
-        a = math.radians(90 - 22 * k)
-        s.line(x + 38 * math.cos(a), y - 38 * math.sin(a), x + 44 * math.cos(a), y - 44 * math.sin(a), GREY, 1.5)
-        if k in (-6, -3, 0, 3, 6):
-            s.text(x + 28 * math.cos(a), y - 28 * math.sin(a) + 5, str(k).replace('-', '−'), size=14)
-    a = math.radians(90 - 22 * v)
-    s.arrow(x, y, x + 37 * math.cos(a), y - 37 * math.sin(a), ORANGE, 3, head=8)
+    s.ring(x, y, 60, colour=INK, width=2.5, dash='')
+    for k in range(-30, 31, 5):
+        a = math.radians(90 - 4.4 * k)
+        s.line(x + 53 * math.cos(a), y - 53 * math.sin(a), x + 60 * math.cos(a), y - 60 * math.sin(a), GREY, 1.5)
+        if k % 10 == 0:
+            s.text(x + 41 * math.cos(a), y - 41 * math.sin(a) + 5, str(k).replace('-', '−'), size=14)
+    a = math.radians(90 - 4.4 * v)
+    s.arrow(x, y, x + 31 * math.cos(a), y - 31 * math.sin(a), ORANGE, 3, head=8)
     s.dot(x, y, INK, 4)
-    s.text(x, y + 68, words, size=15, bold=True)
+    s.text(x, y + 84, words, size=15, bold=True)
 
 
 def machine(t, num):
     s = Sheet(700, 296)
     s.rect(20, 20, 660, 224, SAND, INK, 2.5, r=14)
-    for k, x in enumerate((70, 132, 194)):
+    for k, x in enumerate((58, 114, 170)):
         s.rect(x - 7, 62, 14, 124, '#fff', INK, 1.5, r=7)
-        for y in range(76, 180, 16):
+        for y in range(68, 181, 8):
             s.line(x + 9, y, x + 15, y, GREY, 1.5)
-        y = 108 if k == 0 else 124
+        y = 124 - 8 * NOTCHES[k]
         s.line(x, y, x - 16, y, INK, 4)
         s.dot(x - 20, y, ORANGE if k == 0 else BLUE, 11)
         s.text(x, 214, f'{t["lever"]} {k + 1}', size=15, bold=True)
-    s.arrow(222, 124, 262, 124, INK, 2)
+    s.arrow(196, 124, 222, 124, INK, 2)
     for i, row in enumerate(A):
         for j, v in enumerate(row):
-            s.rect(274 + 52 * j, 84 + 44 * i, 48, 40, '#f6d9bf' if j == 0 else '#fff', INK, 1.5, r=3)
-            s.text(298 + 52 * j, 110 + 44 * i, num(v), bold=True, size=18)
-    s.arrow(436, 124, 462, 124, INK, 2)
-    dial(s, 516, 122, 1, f'{t["dial"]} 1')
-    dial(s, 616, 122, 2, f'{t["dial"]} 2')
+            s.rect(230 + 52 * j, 84 + 44 * i, 48, 40, '#f6d9bf' if j == 0 else '#fff', INK, 1.5, r=3)
+            s.text(254 + 52 * j, 110 + 44 * i, num(v), bold=True, size=18)
+    s.arrow(388, 124, 408, 124, INK, 2)
+    for k, v in enumerate(times(A, NOTCHES)):
+        dial(s, 478 + 130 * k, 112, v, f'{t["dial"]} {k + 1}')
     s.text(350, 276, t['example'], size=15)
     return s
 
@@ -117,7 +117,7 @@ def two_parts(t, num):
     s.arrow(*o, *x, INK, 4, head=13)
     s.dot(*o, BRASS, 7)
     s.text(a[0] - 14, a[1] + 40, t['heard'], at='end', bold=True, size=15)
-    s.text(b[0] + 10, b[1] - 8, t['lost'], at='start', bold=True, size=15)
+    s.text(b[0] + 12, b[1] - 56, t['lost'], at='start', bold=True, size=15)
     s.text(x[0] + 12, x[1] + 2, t['x'], at='start', bold=True)
     s.text(o[0] + 12, 34, t['row'], at='start', size=15)
     s.text(120, 280, t['null'], at='start', size=15)
@@ -138,10 +138,10 @@ def rooms(t, num):
             s.rect(x, y, w, 72, colour, INK, 2, r=2)
             for q in range(1, n):
                 s.line(x + 78 * q, y + 62, x + 78 * q, y + 72, INK, 1.5)
-            s.text(x + w / 2, y + 34, num(n), bold=True, size=20)
-            words = t['rooms'][i].split(' ') if n == 1 and len(t['rooms'][i]) > 9 else [t['rooms'][i]]
+            s.text(x + w / 2, y + 28, num(n), bold=True, size=20)
+            words = t['rooms'][i].split('|') if n == 1 else [t['rooms'][i].replace('|', ' ')]
             for q, word in enumerate(words):
-                s.text(x + w / 2, y + 54 + 15 * q - (3 if len(words) > 1 else 0), word, size=14)
+                s.text(x + w / 2, y + 54 + 15 * q - (6 if len(words) > 1 else 0), word, size=14)
             x += w
     s.text(112 + 156, 28, t['settings'], bold=True, size=15)
     s.text(444 + 117, 28, t['readings'], bold=True, size=15)

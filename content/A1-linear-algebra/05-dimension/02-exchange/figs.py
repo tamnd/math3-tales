@@ -22,10 +22,10 @@ TEXT = {
     'vi': dict(
         rule='Một chiếc vào, một chiếc ra', e=('sang đông', 'lên bắc', 'lên cao'), pin='chốt đồng', new='chìa mới w', east2='2 vòng sang đông', north1='1 vòng lên bắc',
         out='không đến được', flat='đến được: chỉ mặt nắp', days=['lúc đầu', 'đổi lần một', 'đổi lần hai', 'đổi lần ba'], leaves='{} đi ra', enters='{} đi vào',
-        old='hệ số ở chìa cũ', young='hệ số ở chìa mới', no='không chìa cũ nào đổi được', yes='đổi lấy chìa đông được', wait='không góp gì',
+        old='hệ số ở chìa cũ', young='hệ số ở chìa mới', no='không chìa cũ nào đổi được', yes='đưa chìa đông ra đổi được', wait='không góp gì',
         ind='chìa mới', span='chìa cũ', out_goes='đi ra', fourth='chiếc thứ tư', made='ghép từ w₁, w₂, w₃',
-        road=[('Chìa mới đến', 'trước một bảng là bộ sinh'), ('Viết công thức của nó', 'ghép từ chìa trên bảng'), ('Chìa cũ có hệ số khác 0', 'cho đi được'),
-              ('Hệ số cũ đều bằng 0', 'ghép từ chìa mới: không nhận'), ('Bảng vẫn là bộ sinh', 'sau n lần thì hết chìa cũ')],
+        road=[('Chìa mới đến', 'bảng đang là hệ sinh'), ('Viết công thức của nó', 'ghép từ chìa trên bảng'), ('Chìa cũ có hệ số khác 0', 'cho đi được'),
+              ('Chìa cũ đều có hệ số 0', 'ghép từ chìa mới: không nhận'), ('Bảng vẫn là hệ sinh', 'sau n lần thì hết chìa cũ')],
         titles=['Tấm bảng có ba cái móc. Ba chiếc chìa mang các số (1, 0, 0), (0, 1, 0) và (0, 0, 1)',
                 'Mặt nắp hộp với đường đi hai bước sang đông và một bước lên bắc. Một mũi tên, chìa mới, đi đến cùng chỗ',
                 'Chiếc hộp có ba mũi tên nằm bẹp trên mặt nắp. Một điểm phía trên nắp không đến được',

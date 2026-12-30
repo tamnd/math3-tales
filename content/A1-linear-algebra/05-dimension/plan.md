@@ -16,7 +16,7 @@ The guest is Edmund. In 5.5 the guest is Thomas the postman, and Edmund is not i
 | 5.2 | Which old key can pay for a new one? | What is a set with no key missing and no key too many? |
 | 5.3 | What must be in the box for a customer who wants to reach each place in one way? | Do all complete sets have the same number of keys? |
 | 5.4 | How does one write a price list for worlds? | If a place needs two numbers, which two numbers are they? |
-| 5.5 | Why do two letters with different addresses go to one house? | What does a table of numbers do with a list of numbers that goes in? |
+| 5.5 | Why do two different addresses on one parcel lead to one house? | What does a table of numbers do with a list of numbers that goes in? |
 | 5.6 | Why do the three levers of a machine move its two dials along one line only? | What happens when two spaces have a part in common? |
 | 5.7 | How many keys do two countries need together? | What happens to a world when all of it goes through a gate? |
 
@@ -51,9 +51,9 @@ The guest is Edmund. In 5.5 the guest is Thomas the postman, and Edmund is not i
 | 5.4 | A subspace has at most the dimension of the space, and if it is equal, it is the whole space | A space can sit inside itself and be smaller | The list of all rooms in a room |
 | 5.4 | With $n$ vectors in dimension $n$, one of the two tests is enough | Both must be checked each time | The shortcut table |
 | 5.4 | Some spaces have no finite basis | Each space has a number | Polynomials of all degrees |
-| 5.5 | Coordinates are the weights in a basis. The house stays and the numbers change | The numbers are the place | Two letters for one house |
+| 5.5 | Coordinates are the weights in a basis. The house stays and the numbers change | The numbers are the place | One parcel with two addresses |
 | 5.5 | One finds them with a system of equations | One reads them off with a ruler at a right angle | The slanted streets |
-| 5.5 | The order of the basis matters | A set of streets is enough | Thomas goes to the wrong house |
+| 5.5 | The order of the basis matters | A set of streets is enough | The numbers 1 and 2 in the wrong order lead into the harbour |
 | 5.5 | The sum of two vectors has the sum of the coordinates, and so with multiples | One must go back to arrows to compute | Two journeys, on both maps |
 | 5.5 | So each space of dimension $n$ can be handled as lists of $n$ numbers | A polynomial is not a list | Three recipes for one polynomial |
 | 5.5 | A good basis makes the numbers simple | The standard basis is the best | The basis whose coordinates are the measured values |

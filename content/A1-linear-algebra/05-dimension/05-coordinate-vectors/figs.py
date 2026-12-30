@@ -19,8 +19,8 @@ TEXT = {
         right='kẻ vuông góc: 2½, sai', along='kẻ dọc theo phố kia: 2', herring='phố Cá Trích, c₁', rope='phố Dây Chão, c₂',
         school='trường học', walks=['công tước: 4, 1 và 3, 0', 'dân chài: 2, 1 và 1, 1'], low='điểm thấp nhất',
         x='x', y='y', heads=['bằng 1 tại x = 0', 'bằng 1 tại x = 1', 'bằng 1 tại x = 2'],
-        road=[('một vector v', 'một chỗ, một bức ảnh, một đa thức'), ('một dãy số', 'mỗi vector cơ sở một hệ số'), ('một cơ sở', 'các phố theo thứ tự')],
-        forth='giải hệ phương trình', back='đi theo các phố', change='đổi cơ sở thì dãy số đổi theo'),
+        road=[('một vector v', 'một chỗ, một bức ảnh, một đa thức'), ('một bộ số', 'mỗi vector cơ sở một hệ số'), ('một cơ sở', 'các phố theo thứ tự')],
+        forth='giải hệ phương trình', back='đi theo các phố', change='đổi cơ sở thì bộ số đổi theo'),
 }
 TITLES = {
     'en': ['The town twice, with straight streets and with slanted streets, and the same green door on both maps',
@@ -34,7 +34,7 @@ TITLES = {
            'Đường từ tòa thị chính đến cửa xanh rồi đến trường học trên cả hai bản đồ, và một đường gạch đứt đi từng ấy dãy nhà theo thứ tự khác',
            'Đồ thị của đa thức, có đánh dấu điểm thấp nhất ở độ cao 2 và các giá trị 3, 6, 11',
            'Ba đường cong. Mỗi đường có giá trị 1 tại một trong ba chỗ 0, 1, 2 và giá trị 0 tại hai chỗ kia',
-           'Một vector và một dãy số, có mũi tên theo hai chiều. Từ cơ sở ở bên dưới có mũi tên đến dãy số'],
+           'Một vector và một bộ số, có mũi tên theo hai chiều. Từ cơ sở ở bên dưới có mũi tên đến bộ số'],
 }
 
 
@@ -97,7 +97,7 @@ def two_maps(t, num):
     house(s, p, *HOUSE)
     s.ring(*p(2, 1), 15, 9, colour=BLUE, width=2, dash='')
     tag(s, p(2, 1)[0], p(2, 1)[1] - 16, t['pond'], 14)
-    tag(s, p(0, 0)[0] + 6, p(0, 0)[1] + 28, t['hall'], 14)
+    tag(s, p(0, 0)[0] + 14, p(0, 0)[1] + 28, t['hall'], 14)
     tag(s, p(4, 1)[0], p(4, 1)[1] - 28, t['door'], 14)
     p = town(s, 378, 40, 44, xs, ys, True)
     s.text(532, 26, t['fish'], bold=True)
@@ -106,7 +106,7 @@ def two_maps(t, num):
     go(s, p, (2, 2), HOUSE, ORANGE, 21)
     hall(s, p)
     house(s, p, *HOUSE)
-    tag(s, p(0, 0)[0] + 6, p(0, 0)[1] + 28, t['hall'], 14)
+    tag(s, p(0, 0)[0] + 14, p(0, 0)[1] + 28, t['hall'], 14)
     tag(s, p(4, 1)[0] + 12, p(4, 1)[1] - 28, t['door'], 14)
     return s
 
@@ -157,7 +157,7 @@ def walks(t, num):
         hall(s, p)
         house(s, p, *HOUSE)
         school(s, p, t)
-        tag(s, p(0, 0)[0] + 30, p(0, 0)[1] + 28, t['hall'], 14)
+        tag(s, p(0, 0)[0] + 36, p(0, 0)[1] + 28, t['hall'], 14)
     return s
 
 

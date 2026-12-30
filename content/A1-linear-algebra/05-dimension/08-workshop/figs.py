@@ -9,11 +9,11 @@ BRASS = '#a8811f'
 TEXT = {
     'en': dict(
         rule='One comes in, one goes out', old=['east', 'north', 'up'], asks='May it go?', new='the new key',
-        flat='on the table', high='the spoon points upwards', knife='knife', fork='fork, backwards', fork2='fork', spoon='spoon', start='start', pea='pea',
+        flat='on the table', high='the spoon points upwards', knife='knife', fork='fork, backwards', fork2='fork', spoon='spoon', start='start', pea='pea', book='book',
         side='left = right', end='top = bottom', total='their sum', test='corners: '),
     'vi': dict(
         rule='Một chiếc vào, một chiếc ra', old=['sang đông', 'lên bắc', 'lên cao'], asks='Cho đi được không?', new='chìa mới',
-        flat='trên mặt bàn', high='chiếc thìa chếch lên cao', knife='dao', fork='nĩa, đi lùi', fork2='nĩa', spoon='thìa', start='xuất phát', pea='hạt đậu',
+        flat='trên mặt bàn', high='chiếc thìa chếch lên cao', knife='dao', fork='nĩa, đi lùi', fork2='nĩa', spoon='thìa', start='xuất phát', pea='hạt đậu', book='sách',
         side='trái = phải', end='trên = dưới', total='tổng', test='bốn góc: '),
 }
 TITLES = {
@@ -89,18 +89,22 @@ def pea(t, num):
     s.text(a[1][0] - 22, 166, t['spoon'], at='start', size=15)
     s.text(118, 142, t['fork'], at='end', size=15)
     s.line(350, 30, 350, 280, PALE, 2)
-    s.poly([(372, 268), (596, 268), (684, 176), (460, 176)], SAND, INK, 1.5)
+    s.poly([(366, 268), (650, 268), (694, 176), (430, 176)], SAND, INK, 1.5)
     s.text(528, 34, t['high'], bold=True)
-    o, corner_, up = (424, 244), (564, 244), (640, 86)
+    o, corner_, up = (410, 240), (530, 240), (640, 112)
     cutlery(s, 'knife', o, corner_, BLUE)
-    cutlery(s, 'fork', o, (506, 188), GREEN)
+    cutlery(s, 'fork', o, (490, 184), GREEN)
+    s.poly([(606, 154), (618, 143), (680, 143), (680, 217), (668, 228), (606, 228)], '#fff', INK, 1.5)
+    s.rect(606, 154, 62, 74, '#fff', INK, 1.5)
+    s.line(668, 154, 680, 143, INK, 1.5)
+    s.text(637, 212, t['book'], size=14)
     cutlery(s, 'spoon', corner_, up, ORANGE)
     s.dot(*o, BRASS, 9)
-    s.dot(up[0] + 4, up[1] - 9, BRASS, 9)
-    s.text(up[0] - 12, up[1] - 8, t['pea'], at='end', size=15)
-    s.text(492, 292, t['knife'], size=15)
-    s.text(514, 206, t['fork2'], at='start', size=15)
-    s.text(596, 142, t['spoon'], at='end', size=15)
+    s.dot(618, 136, BRASS, 9)
+    s.text(598, 128, t['pea'], at='end', size=15)
+    s.text(470, 262, t['knife'], size=15)
+    s.text(500, 200, t['fork2'], at='start', size=15)
+    s.text(562, 248, t['spoon'], at='start', size=15)
     return s
 
 

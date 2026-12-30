@@ -3,7 +3,7 @@ title: Một chiếc vào, một chiếc ra
 form: 2
 ---
 
-Cửa hàng bác Edmund có một điều lệ còn nhiều tuổi hơn cả bác. Trong tủ lớn treo một tấm bảng gỗ, bảng có ba cái móc, mỗi móc một chiếc chìa, và trên cùng có dòng chữ sơn: "Một chiếc vào, một chiếc ra". Ai muốn treo thêm chìa mới thì phải gỡ một chiếc cũ xuống. Không ai biết người sơn dòng chữ ấy là ai, chỉ đoán rằng người ấy nhiều chìa mà tủ thì chật.
+Cửa hàng bác Edmund có một cái lệ còn nhiều tuổi hơn cả bác. Trong tủ lớn treo một tấm bảng gỗ, bảng có ba cái móc, mỗi móc một chiếc chìa, và trên cùng có dòng chữ sơn: "Một chiếc vào, một chiếc ra". Ai muốn treo thêm chìa mới thì phải gỡ một chiếc cũ xuống. Không ai biết người sơn dòng chữ ấy là ai, chỉ đoán rằng người ấy nhiều chìa mà tủ thì chật.
 
 Sáng phiên chợ đầu tiên, một bà khách đặt lên quầy một chiếc chìa mới toanh. Bà không lấy tiền, chỉ muốn đổi lấy một chiếc cũ, chiếc nào cũng được. Bác Edmund đang mải đi tìm kính nên Oliver đứng ra tiếp khách. Cậu ngắm ba cái móc một lượt rồi đưa cho bà chiếc chìa bé nhất, vì trông nó rẻ tiền nhất.
 
@@ -17,7 +17,7 @@ Hộp bán ở phiên chợ này có nắp nâng lên được. Trên nắp có 
 
 Chìa $\mathbf e_1=(1,0,0)$ đẩy sang đông, chìa $\mathbf e_2=(0,1,0)$ đẩy lên bắc, chìa $\mathbf e_3=(0,0,1)$ đẩy lên cao. Có ba chiếc này thì chốt đi đâu cũng được. Muốn đến $(3,5,1)$, ta vặn $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$. Tổng như thế là một **tổ hợp tuyến tính** của các chìa; ở cửa hàng, ta gọi nó là một công thức. Số vòng của mỗi chìa là **hệ số** của chìa ấy.
 
-Khi mọi chỗ đều có công thức ghép từ các chìa trên bảng, ta nói các chìa ấy **sinh ra** cả không gian, hay chúng là một **bộ sinh**. Bác Edmund chỉ hứa với khách một điều ấy: chỗ nào cũng đến được.
+Khi mọi chỗ đều có công thức ghép từ các chìa trên bảng, ta nói các chìa ấy **sinh ra** cả không gian, hay chúng là một **hệ sinh**. Bác Edmund chỉ hứa với khách một điều ấy: chỗ nào cũng đến được.
 
 ## Chìa mới ghép từ chìa cũ
 
@@ -27,7 +27,7 @@ $$\mathbf w=2\mathbf e_1+1\,\mathbf e_2+0\,\mathbf e_3$$
 
 ![Hình 2. Một vòng chìa mới làm công việc của hai vòng chìa đông và một vòng chìa bắc. Chìa lên cao không góp gì vào đó.](figs/02-vi.svg)
 
-Bây giờ hãy đọc dòng ấy theo chiều ngược lại. Trong $\mathbf w$ có phần của chìa bắc, nên ta có thể lấy chìa bắc trở ra: từ $\mathbf w$ bớt đi hai vòng đông thì còn đúng một vòng bắc, tức là $\mathbf e_2=\mathbf w-2\mathbf e_1$. Muốn lấy chìa đông thì bớt đi một vòng bắc rồi chia cho $2$. Còn chìa lên cao thì không có gì để lấy ra. Hệ số của nó là $0$, mà không ai chia được cho $0$.
+Bây giờ hãy đọc dòng ấy theo chiều ngược lại. Trong $\mathbf w$ có phần của chìa bắc, nên ta có thể lấy chìa bắc trở ra: từ $\mathbf w$ bớt đi hai vòng chìa đông thì còn đúng một vòng chìa bắc, tức là $\mathbf e_2=\mathbf w-2\mathbf e_1$. Muốn lấy chìa đông thì bớt đi một vòng chìa bắc rồi chia cho $2$. Còn chìa lên cao thì không có gì để lấy ra. Hệ số của nó là $0$, mà không ai chia được cho $0$.
 
 | Chìa cũ | Hệ số trong $\mathbf w$ | Ghép lại từ $\mathbf w$ và các chìa kia | Cho đi được không? |
 |---|---:|---|---|
@@ -37,15 +37,15 @@ Bây giờ hãy đọc dòng ấy theo chiều ngược lại. Trong $\mathbf w$
 
 Cho chìa bắc đi thì không mất chỗ nào. Trong công thức cũ, hễ gặp $\mathbf e_2$ ta viết $\mathbf w-2\mathbf e_1$ thay vào. Chỗ $(3,5,1)$ trước đây có công thức $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$, nay có công thức $-7\mathbf e_1+5\mathbf w+\mathbf e_3$. Chốt đi đường khác, nhưng vẫn đến chỗ ấy.
 
-Quy tắc đổi chìa là thế này. **Chiếc chìa cũ nào có hệ số khác $0$ trong công thức của chìa mới thì cho đi được.** Đổi xong, tấm bảng mới vẫn sinh ra cả không gian.
+Quy tắc của **phép thay thế** là thế này. **Chiếc chìa cũ nào có hệ số khác $0$ trong công thức của chìa mới thì cho đi được.** Đổi xong, tấm bảng mới vẫn sinh ra cả không gian.
 
 ## Oliver đã làm gì
 
-Oliver đã đưa cho bà khách chiếc $\mathbf e_3$. Trên bảng còn lại chìa đông, chìa bắc, và một chiếc pha trộn giữa đông với bắc.
+Oliver đã đưa cho bà khách chiếc $\mathbf e_3$. Trên bảng còn lại chìa đông, chìa bắc, và một chiếc vừa sang đông vừa lên bắc.
 
 ![Hình 3. Sau vụ đổi của Oliver, cả ba chiếc chìa đều nằm bẹp trên mặt nắp. Vặn cách nào chốt cũng không lên được chỗ phía trên.](figs/03-vi.svg)
 
-Vẫn ba chiếc chìa trên ba cái móc, ba chiếc khác hẳn nhau. Nhưng chiếc nào cũng chỉ đẩy chốt chạy trên mặt nắp, và cộng bao nhiêu cú đẩy như thế thì chốt vẫn ở trên mặt nắp. Lúc ăn sáng, đưa chốt lên một bậc là chuyện dễ. Đến trưa thì không còn cách nào.
+Vẫn ba chiếc chìa trên ba cái móc, ba chiếc khác hẳn nhau. Nhưng chiếc nào cũng chỉ đẩy chốt chạy trên mặt nắp, và cộng bao nhiêu cú đẩy như thế thì chốt vẫn ở trên mặt nắp. Mới sáng ra, đưa chốt lên một bậc còn dễ. Đến trưa thì không còn cách nào.
 
 ::: {.verse}
 **Chiếc chìa bé nhất**
@@ -55,15 +55,15 @@ Vẫn ba chiếc chìa trên ba cái móc, ba chiếc khác hẳn nhau. Nhưng c
 | Chốt sang đông, lên bắc
 | Vẫn chạy nhảy tự do.
 |
-| Nhưng chỉ cao sợi tóc
-| Cũng xa tựa chân trời.
-| Nó kiễng chân, nó nhảy,
-| Rồi nó gọi: "Chìa ơi!"
+| Nhưng lên cao một bậc
+| Thì xa tựa chân trời.
+| Chốt kiễng chân, chốt nhảy,
+| Rồi chốt kêu: "Chìa ơi!"
 |
 | Muốn đổi, xem chìa mới
 | Có phần của những ai.
-| Chiếc nào từng góp sức
-| Thì đổi đi, không sai.
+| Chiếc nào không góp sức,
+| Cho đi là đổi sai.
 :::
 
 Bác Edmund tìm thấy kính, chạy theo bà khách, xin lại chìa lên cao và đưa cho bà chìa bắc. Bà bảo ngay từ đầu bà đã nói chiếc nào cũng được mà.
@@ -78,11 +78,11 @@ Gọi chìa mới đầu tiên, $(2,1,0)$, là $\mathbf w_1$. Chiếc thứ hai 
 
 Cả hai chiếc cũ đều có hệ số khác $0$, nên cho chiếc nào đi cũng được. Lần này đến lượt chìa lên cao, vì chính chiếc mới đã biết đẩy lên cao.
 
-Rồi có người đưa đến một chiếc $(0,1,2)$, và chuyện bắt đầu rắc rối. Công thức của nó là $-\mathbf w_1+2\mathbf w_2$, còn chiếc cũ duy nhất, $\mathbf e_1$, có hệ số $0$. Không chiếc cũ nào đổi được cho nó.
+Rồi có người đưa đến một chiếc $(0,1,2)$, và chuyện bắt đầu rắc rối. Công thức của nó là $-\mathbf w_1+2\mathbf w_2$, còn chiếc cũ duy nhất, $\mathbf e_1$, có hệ số $0$. Không có chiếc cũ nào để đổi lấy chiếc ấy.
 
 ![Hình 5. Hai chiếc chìa cùng muốn cái móc cũ cuối cùng. Chiếc trên chỉ ghép từ chìa mới, hệ số ở chìa đông bằng 0. Chiếc dưới cần đến chìa đông nên thế chỗ được.](figs/05-vi.svg)
 
-Lỗi là ở chiếc chìa ấy. Nó được ghép từ hai chiếc mới đã có sẵn, nên cùng với hai chiếc đó, nó làm thành một bộ **phụ thuộc tuyến tính**: trong bộ có một chiếc ghép được từ các chiếc kia. Bộ nào không có chiếc nào ghép được từ các chiếc kia thì gọi là **độc lập tuyến tính**. Người khách ấy ra về, người khác mang đến chiếc $\mathbf w_3=(0,1,1)$. Công thức của nó là $-\mathbf e_1+\mathbf w_2$. Chìa đông ra đi, và trên bảng bây giờ treo ba chiếc mới.
+Lỗi là ở chiếc chìa ấy. Nó được ghép từ hai chiếc mới đã có sẵn, nên cùng với hai chiếc đó, nó làm thành một bộ **phụ thuộc tuyến tính**: trong bộ có một chiếc ghép được từ các chiếc còn lại. Nếu không chiếc nào ghép được như thế thì bộ ấy **độc lập tuyến tính**. Người khách ấy ra về, người khác mang đến chiếc $\mathbf w_3=(0,1,1)$. Công thức của nó là $-\mathbf e_1+\mathbf w_2$. Chìa đông ra đi, và trên bảng bây giờ treo ba chiếc mới.
 
 Vậy khi các chìa mới độc lập với nhau, lần nào cũng có một chiếc cũ để đổi. Vì giả sử mọi chiếc cũ đều có hệ số $0$, thì chiếc vừa đến chỉ ghép từ những chiếc mới khác, mà trong một bộ độc lập không có chiếc nào như vậy.
 
@@ -98,12 +98,12 @@ Chẳng hạn ở phía lên cao, $33-24=9$. Thay bằng chiếc khác, với nh
 
 ![Hình 6. Mỗi chìa mới đuổi đi một chìa cũ. Sau ba lần đổi, chìa cũ hết, và chiếc thứ tư ghép được từ ba chiếc mới.](figs/06-vi.svg)
 
-Lập luận này không cần gì đến con số ba. Lấy một bộ độc lập, và một bộ khác sinh ra chính không gian ấy, thì bộ thứ nhất không bao giờ dài hơn bộ thứ hai. Đó là **định lý thay thế**, còn mỗi lần đổi trong chứng minh gọi là **bổ đề thay thế** Steinitz. Giả sử một không gian có $n$ vector vừa độc lập vừa sinh ra cả không gian, như tấm bảng có ba chiếc. Khi đó ta biết ngay hai điều.
+Lập luận này không cần gì đến con số ba. Lấy một bộ độc lập, và một bộ khác sinh ra chính không gian ấy, thì bộ thứ nhất không bao giờ dài hơn bộ thứ hai. Đó là **định lý thay thế**, còn phát biểu về từng lần đổi gọi là **bổ đề thay thế** Steinitz. Giả sử một không gian có $n$ vector vừa độc lập vừa sinh ra cả không gian, như tấm bảng có ba chiếc. Khi đó ta biết ngay hai điều.
 
 | Số vector | Điều chắc chắn | Lý do |
 |---|---|---|
 | Nhiều hơn $n$ | Phụ thuộc | Bộ độc lập không dài hơn bộ $n$ vector sinh ra không gian |
-| Ít hơn $n$ | Không sinh ra cả không gian | Bộ sinh không ngắn hơn bộ $n$ vector độc lập |
+| Ít hơn $n$ | Không sinh ra cả không gian | Hệ sinh không ngắn hơn bộ $n$ vector độc lập |
 
 Có đúng $n$ vector thì chưa chắc được điều gì. Hôm phiên chợ, Oliver để lại đúng ba chiếc trên ba cái móc, vậy mà chúng không sinh ra cả không gian.
 
@@ -129,18 +129,18 @@ Bốn đa thức dạng $a+bx+cx^2$ cũng vậy, vì chúng đều ghép từ $1
 Vậy lẽ ra Oliver có thể đưa cho bà khách chìa đông hoặc chìa bắc, chỉ trừ chiếc bé nhất. Chìa to hay nhỏ, đắt hay rẻ đều không quan trọng. Chỉ cần xem hệ số của nó trong chiếc mới.
 
 ::: {.verse}
-**Điều lệ của ba cái móc**
+**Cái lệ của ba cái móc**
 
 | Hỏi chìa vừa mới bước vào
 | Đã nhờ tay những chìa nào góp công.
-| Chìa nào có góp vào trong
+| Ai từng góp một, hai vòng
 | Thì cho ra cửa, bảng không thiệt gì.
-| Chìa nào chẳng góp chút chi
+| Ai không góp được chút chi
 | Phải treo ở lại, cho đi được đâu.
-| Những chìa mới chẳng nhờ nhau
-| Thì chìa cũ cứ trước sau nhường dần.
-| Nhường cho đến lúc hết phần,
-| Chìa sau chỉ ghép từ ngần ấy thôi.
+| Những chìa mới chẳng nhờ nhau:
+| Vào thêm một chiếc, bớt mau một chìa.
+| Khi ba chìa cũ ra rìa,
+| Chiếc tư hết chỗ: ba kia ghép thành.
 :::
 
 Tối ấy bác Edmund lau tấm bảng, trên đó móc nào cũng có chìa. Có một vị khách ở xa vừa gửi thư đặt đúng một bộ như thế, đóng vào hộp, và muốn được chắc chắn là bộ chìa đầy đủ. Làm sao biết trong hộp không thiếu chiếc nào mà cũng không thừa chiếc nào?
@@ -169,14 +169,14 @@ $V$ là không gian đang xét, còn $\mathbb R^n$ là không gian gồm mọi b
 
 1. Trên bảng có $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$, và có một chiếc $(0,0,5)$ mới đến. Cho chiếc cũ nào đi được?
 2. Trong công thức của một chiếc chìa mới, cả ba chiếc cũ đều có hệ số khác $0$. Đổi một lần thì có thể được bao nhiêu tấm bảng khác nhau?
-3. Có người bảo rằng trong một không gian nọ, năm vector đã sinh ra tất cả, mà lại có sáu vector độc lập. Em trả lời thế nào?
+3. Có người bảo rằng trong một không gian nọ, năm vector đã sinh ra tất cả, mà lại có sáu vector độc lập. Bạn trả lời thế nào?
 
 ::: {.answers}
-**Lời giải.** 1. Chỉ có $\mathbf e_3$. Chiếc mới là $5\mathbf e_3$, còn hệ số của $\mathbf e_1$ và $\mathbf e_2$ đều bằng $0$. 2. Ba. Cho chiếc nào trong ba chiếc cũ đi cũng được, và cả ba tấm bảng đều vẫn sinh ra cả không gian. 3. Người ấy nhầm ở đâu đó. Bộ độc lập không bao giờ dài hơn bộ sinh, mà $6$ thì lớn hơn $5$.
+**Lời giải.** 1. Chỉ có $\mathbf e_3$. Chiếc mới là $5\mathbf e_3$, còn hệ số của $\mathbf e_1$ và $\mathbf e_2$ đều bằng $0$. 2. Ba. Cho chiếc nào trong ba chiếc cũ đi cũng được, và cả ba tấm bảng đều vẫn sinh ra cả không gian. 3. Người ấy nhầm ở đâu đó. Bộ độc lập không bao giờ dài hơn hệ sinh, mà $6$ thì lớn hơn $5$.
 :::
 
 ## Ghi chú lịch sử
 
-**Phép đổi có trước tên gọi.** Định lý thay thế mang tên Ernst Steinitz (1871 đến 1928), người công bố nó năm 1913. Nhà sử học Desmond Fearnley-Sander viết rằng Hermann Grassmann đã chứng minh định lý này từ trước đó rất lâu, trong lý thuyết ông công bố năm 1844 rồi viết lại thành một cuốn sách năm 1862. Grassmann dạy học ở Stettin, và năm 1842 ông đã in hai cuốn sách giáo khoa, một cuốn về tiếng Đức nói, một cuốn về tiếng Latinh. Các nhà toán học cùng thời ít ai đọc lý thuyết của ông. Hai người cùng tìm ra một phép đổi, và tên gọi thuộc về người đến sau.
+**Phép thay thế có trước tên gọi.** Định lý thay thế mang tên Ernst Steinitz (1871-1928), người công bố nó năm 1913. Nhà sử học Desmond Fearnley-Sander viết rằng Hermann Grassmann đã chứng minh định lý này từ trước đó rất lâu, trong lý thuyết ông công bố năm 1844 rồi viết lại thành một cuốn sách năm 1862. Grassmann dạy học ở Stettin, và năm 1842 ông đã in hai cuốn sách giáo khoa, một cuốn về tiếng Đức nói, một cuốn về tiếng Latinh. Các nhà toán học cùng thời ít ai đọc lý thuyết của ông. Hai người, mỗi người một thời, tìm ra cùng một phép thay thế, và tên gọi thuộc về người đến sau.
 
 *Nguồn: "Hermann Grassmann" và "Ernst Steinitz", MacTutor.*

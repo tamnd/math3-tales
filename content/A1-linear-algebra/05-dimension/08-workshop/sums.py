@@ -76,6 +76,12 @@ if __name__ == '__main__':
     weights = play([EAST, NORTH, UP], [0, 1, 2], CUSTOMERS)
     print('weights in the play:', ' '.join(map(str, sorted(weights))))
     assert recipe([EAST, NORTH, UP], CUSTOMERS[0]) == [0, 2, 1]
+    # the way to play that the text shows
+    w1, w2, w3 = CUSTOMERS[0], CUSTOMERS[1], CUSTOMERS[3]
+    assert recipe([EAST, w1, UP], CUSTOMERS[1]) == [1, F(1, 2), F(1, 2)]
+    assert recipe([EAST, w1, w2], CUSTOMERS[2]) == [0, 1, 1]
+    assert recipe([EAST, w1, w2], CUSTOMERS[3]) == [-1, -1, 2]
+    assert recipe([w3, w1, w2], CUSTOMERS[4]) == [14, 3, -9]
     # the pea: one knife along, one spoon along and one fork back
     assert [k + g - f for k, g, f in zip(KNIFE, SPOON, FORK, strict=True)] == [0, 0]
     assert rank([KNIFE, FORK]) == rank([KNIFE, SPOON]) == rank([FORK, SPOON]) == 2
