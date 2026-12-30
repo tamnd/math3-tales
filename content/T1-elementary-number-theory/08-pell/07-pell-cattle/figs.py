@@ -7,7 +7,7 @@ from sums import D0, DOTS, RING, SMALL_BULLS, seed
 TEXT = {
     'en': dict(sep=', ', names=('white', 'black', 'dappled'), brown='brown bulls', parts=('5/6 of the black', '9/20 of the dappled', '13/42 of the white'),
                square='white and black', triangle='dappled and brown', floors='floors', digits='digits', rule='half a digit for each floor', power='power', step='each arrow: times (3, 2)',
-               pages='47 pages, 206,545 digits', card='a postcard', side=('large side of the seed', 'small side of the seed'), root='with the root of 4,729,494', do='to the power 2329',
+               pages='47 pages, 206,545 digits', card='a postcard', side=('large side of the seed', 'small side of the seed'), root='with the root of 4,729,494', do='to the power 2329', first='The large side of this power is h.',
                titles=['Three bars. 2226 white bulls are 1335 and 891, 1602 black bulls are 711 and 891, 1580 dappled bulls are 689 and 891.',
                        'A square of 6 by 6 dots in two colours beside a triangle with 8 rows of dots in two colours.',
                        'A cloud of dots with floors from 0 to 74 and digits from 0 to 34, close to a straight line.',
@@ -16,23 +16,23 @@ TEXT = {
                        'Six boxes: seven rules, whole cows, square and triangle, Pell again, half a digit for each floor, a short name.'],
                road=[('Seven rules', 'only the ratios'), ('Whole cows', 'times 4657'), ('Square, triangle', 'two small wishes'),
                      ('Pell again', 'so the herd exists'), ('Half a digit', 'for each floor'), ('A short name', 'a power of the seed')]),
-    'vi': dict(sep='; ', names=('trắng', 'đen', 'đốm'), brown='bò đực nâu', parts=('5/6 số bò đen', '9/20 số bò đốm', '13/42 số bò trắng'),
+    'vi': dict(sep='; ', names=('trắng', 'đen', 'đốm'), brown='bò đực nâu', parts=('5/6 số bò đực đen', '9/20 số bò đực đốm', '13/42 số bò đực trắng'),
                square='trắng và đen', triangle='đốm và nâu', floors='số tầng', digits='số chữ số', rule='nửa chữ số mỗi tầng', power='bậc', step='mỗi mũi tên: nhân với (3; 2)',
-               pages='47 trang, 206\u2009545 chữ số', card='một tấm bưu thiếp', side=('cạnh lớn của hạt giống', 'cạnh nhỏ của hạt giống'), root='đi với căn của 4\u2009729\u2009494', do='lũy thừa bậc 2329',
+               pages='47 trang, 206\u2009545 chữ số', card='một tấm bưu thiếp', side=('cạnh lớn của hạt giống', 'cạnh nhỏ của hạt giống'), root='đi với căn của 4\u2009729\u2009494', do='lũy thừa bậc 2329', first='Cạnh lớn của lũy thừa này là h.',
                titles=['Ba thanh. 2226 bò đực trắng gồm 1335 và 891, 1602 bò đực đen gồm 711 và 891, 1580 bò đực đốm gồm 689 và 891.',
                        'Hình vuông 6 nhân 6 chấm hai màu cạnh hình tam giác 8 hàng chấm hai màu.',
                        'Một đám chấm với số tầng từ 0 đến 74 và số chữ số từ 0 đến 34, nằm gần một đường thẳng.',
                        'Vòng sáu trạm với các số dư 3 2, 2 2, 4 0, 2 3, 3 3, 1 0. Trạm thứ ba và thứ sáu màu cam.',
                        'Bên trái 47 trang giấy nhỏ. Bên phải một tấm thiếp ghi một số 45 chữ số, một số 41 chữ số và số mũ 2329.',
                        'Sáu ô: bảy quy tắc, bò nguyên con, vuông và tam giác, lại là Pell, mỗi tầng nửa chữ số, tên ngắn.'],
-               road=[('Bảy quy tắc', 'chỉ có tỉ lệ'), ('Bò nguyên con', 'gấp 4657 lần'), ('Vuông, tam giác', 'hai ý muốn nhỏ'),
+               road=[('Bảy quy tắc', 'chỉ có tỉ lệ'), ('Bò nguyên con', 'gấp 4657 lần'), ('Vuông, tam giác', 'hai điều kiện nhỏ'),
                      ('Lại là Pell', 'nên đàn bò tồn tại'), ('Nửa chữ số', 'cho mỗi tầng'), ('Tên ngắn', 'lũy thừa của hạt giống')]),
 }
 
 
 def bars(t, num):
     s = Sheet(700, 250)
-    u, brown = .245, SMALL_BULLS[3]
+    u, brown = .235, SMALL_BULLS[3]
     for row, (name, part, total) in enumerate(zip(t['names'], t['parts'], SMALL_BULLS[:3], strict=True)):
         y, cut = 20 + row * 74, (total - brown) * u
         s.text(76, y + 30, name, at='end', bold=True)
@@ -112,13 +112,14 @@ def names(t, num):
         for i in range(6):
             s.line(x + 4, y + 6 + i * 5.4, x + 23, y + 6 + i * 5.4, GREY, 1.2)
     s.text(146, 308, t['pages'], bold=True)
-    s.rect(302, 44, 390, 206, SAND, INK, 2, r=8, opacity=.6)
+    s.rect(302, 44, 390, 228, SAND, INK, 2, r=8, opacity=.6)
     big, small = seed(D0)[1]
     for y, name, value in ((70, t['side'][0], big), (126, t['side'][1], small)):
         s.text(497, y, name, size=14)
         s.text(497, y + 22, str(value), size=14, bold=True)
     s.text(497, 172, t['root'], size=14)
-    s.text(497, 224, t['do'], BLUE, size=20, bold=True)
+    s.text(497, 216, t['do'], BLUE, size=20, bold=True)
+    s.text(497, 252, t['first'], size=14)
     s.text(497, 308, t['card'], bold=True)
     return s
 

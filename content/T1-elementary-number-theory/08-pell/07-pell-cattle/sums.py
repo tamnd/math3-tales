@@ -57,6 +57,10 @@ if __name__ == '__main__':
     assert (F(5, 6) * x, F(9, 20) * y, F(13, 42) * w) == (1335, 711, 689)
     assert (F(1, 2) + F(1, 3), F(1, 4) + F(1, 5), F(1, 6) + F(1, 7)) == (F(5, 6), F(9, 20), F(13, 42))
     assert BULLS == (10366482, 7460514, 7358060, 4149387)
+    # the three rules for the bulls put into each other, and the round of the cows
+    assert F(5, 6) * F(9, 20) * F(13, 42) == F(13, 112) and (F(5, 6) * F(9, 20) + F(5, 6) + 1) / (1 - F(13, 112)) == F(742, 297)
+    assert (F(13, 42) * 742 + 297).denominator == 3 and (3 * 742, 3 * 297) == (w, z)
+    assert F(7, 12) * F(9, 20) * F(11, 30) * F(13, 42) == F(143, 4800) and 4800 - 143 == 4657
     W, X, Y, Z = BULLS
     a, b, c, e = COWS
     assert (a, b, c, e) == (F(7, 12) * (X + b), F(9, 20) * (Y + c), F(11, 30) * (Z + e), F(13, 42) * (W + a))
@@ -66,10 +70,10 @@ if __name__ == '__main__':
     assert TOTAL == 50389082 and sum(BULLS) == 29334443 and sum(COWS) == 21054639
     assert W + X == 17826996 == 4 * GAP and GAP == 4456749 and Y + Z == 11507447
     assert D == 410286423278424 == D0 * 9314**2
-    assert TOTAL // 86400 == 583
+    assert TOTAL // 86400 == 583 and D % 29 == 0 and D % 29**2 and 8 + 2 * 206545 / 3600 - 24 * 5 > 2.7
     assert seed(D0)[0] == 92 and period(D) == 203254
     u = seed(D0)[1]
-    assert len(str(u[0])) == 45
+    assert [len(str(v)) for v in u] == [45, 41]
     # the first power of u whose second side is a multiple of 9314
     p, n = tuple(v % 9314 for v in u), 1
     q = p
