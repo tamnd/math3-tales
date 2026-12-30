@@ -5,7 +5,7 @@ quote: "Visitors may touch everything except the answer."
 by: "Notice on the door of the bell room"
 ---
 
-On the morning after the twelve bells the tower stood open. The six locks lay in a basket, each with its key in it, and the cat had moved into the empty bag. Quennadom had gone home to sleep. On the table under the ropes she had left three things for whoever comes up the stair: a set of wheels, a plate with one raisin, and a slip of paper with two numbers.
+On the morning after the twelve bells the tower stood open. The twelve locks lay in a basket, each with its key in it, and the cat had moved into the empty bag. Quennadom had gone home to sleep. On the table under the ropes she had left three things for whoever comes up the stair: a set of wheels, a plate with one raisin, and a slip of paper with two numbers.
 
 ## The laboratory
 
@@ -16,7 +16,7 @@ A sum of cubes or of squares cannot stop at each place of a wheel. If a number s
 ::: {.play #pick-wheel}
 ![](figs/01-en.svg)
 
-**For each riddle, find the smallest wheel that says no.** The five riddles are: Is 1,732 a sum of two cubes? Is 1,003 a sum of three cubes? Is 2,027 a sum of two squares? Is 4,007 a sum of three squares? Is 33 a sum of three cubes? Numbers below zero are allowed in all of them. Name a wheel aloud before you turn to it.
+**For each riddle, find the smallest wheel that says no.** The five riddles are: Is 1,732 a sum of two cubes? Is 1,003 a sum of three cubes? Is 2,027 a sum of two squares? Is 4,007 a sum of three squares? Is 33 a sum of three cubes? Numbers below zero are allowed in all of them. Name a wheel aloud before you turn to it. The picture shows a sixth riddle as an example: is 21 a sum of two squares? The wheel of 9 says no.
 
 On paper it goes like this. Choose a wheel with $m$ teeth and draw a circle with the places $0$ to $m-1$. Work out the cubes (or the squares) of $0$ to $m-1$ and take the remainders after division by $m$. Add two of them, or three, in every possible way, and colour each place where a sum stops. Then divide the number of the riddle by $m$. If its remainder is a coloured place, the wheel says nothing, and you take another one. If it is a white place, the wheel has said no, and you are done.
 :::
@@ -33,7 +33,7 @@ Read this only after your guess. These are all the wheels up to 16 that say no.
 
 The last riddle was a trap. No wheel says no to 33, and a wheel with a thousand teeth would not say it either. For 33 *is* a sum of three cubes. Andrew Booker found them in 2019, and they have 16 digits each. If there is a solution, then it stops somewhere on each wheel, and there the place is bright.
 
-One can also see that the wheels of 14 and 12 are no new ideas. The wheel of 14 says no because the 7 is in it, and 12, 8 and 16 have the 4 in them.
+One can also see that the wheels of 14 and 12 are no new ideas. The wheel of 14 says no because the 7 is in it, and 8, 12 and 16 have the 4 in them. For 4,007 the 4 is not enough. There the wheel of 8 is needed, and it is also in 16.
 
 ### 2. The walk of the raisin
 
@@ -46,7 +46,9 @@ You need a plate, some paper, a pencil and one raisin. Draw a dial with $9$ plac
 | Tail | 0 | 0 | 1 | 0 | 2 |
 | Loop | 3 | 6 | 4 | 10 | 2 |
 
-On $7$, $9$ and $11$ it comes home, and the length of the loop is the order of $2$. On $10$ and $12$ it never sees the $1$ again. After a doubling the number is even, and on a dial with an even number of places it stays even, because a full turn takes away an even number. So the $1$ is lost for good. The tail is as long as the number of twos in the dial: $10=2\cdot5$ has one, and $12=2\cdot2\cdot3$ has two. Try to say beforehand what will happen on $16$. After that you may eat the raisin.
+On $7$, $9$ and $11$ it comes home, and the length of the loop is the order of $2$. On $10$ and $12$ it never sees the $1$ again. After a doubling the number is even, and on a dial with an even number of places it stays even, because a full turn takes away an even number. So the $1$ is lost for good. The tail is as long as the number of twos in the dial: $10=2\cdot5$ has one, and $12=2\cdot2\cdot3$ has two. For each doubling puts one more two into the number, and a full turn takes none of the twos of the dial away. On $12$ the numbers $1$ and $2$ have less than two twos. After them come only multiples of $4$, so the raisin sees $1$ and $2$ once and never again.
+
+Try to say beforehand what will happen on $16$, which has four twos and nothing else. The walk is $1,2,4,8,0$, and at $0$ it stays, since twice $0$ is $0$. That is a tail of $4$ and a loop of $1$. After that you may eat the raisin.
 
 ### 3. The trick with two numbers
 
@@ -56,7 +58,7 @@ You divide the larger number by the smaller one and round up to a whole number. 
 
 ![Figure 2. The chains for k = 2 and k = 3. Under each number stands how it is made.](figs/03-en.svg)
 
-The numbers in the chain are the dancers of Madam Lennadom. Two neighbours $a$ and $b$ always fulfil $a^2+b^2=k^2(ab+1)$, and the next number is the twin of the one before. Two twins add up to $k^2$ times the number between them. So the larger number that you were shown, divided by the smaller, is $k^2$ less a fraction between $0$ and $1$. If the division comes out without a remainder, your friend has stopped at the first two numbers, and you need no rounding. Such a pair is $5$ and $125$.
+The numbers in the chain are the dancers of Madam Lennadom. Two neighbours $a$ and $b$ always fulfil $a^2+b^2=k^2(ab+1)$, and the next number is the twin of the one before. Two twins add up to $k^2$ times the number between them. So the larger number that you were shown, divided by the smaller, is $k^2$ less a fraction between $0$ and $1$. If the division comes out without a remainder, your friend has stopped at the first two numbers, and you need no rounding. Such a pair is $5$ and $125=5\cdot5\cdot5$.
 
 ## Puzzles
 
@@ -82,15 +84,15 @@ The first three need only one tool. For the last two take a chair and a pot of t
 5. No. On the wheel of $16$ a fourth power stops at $0$ or $1$, so fourteen of them stop at $14$ or before. But $2{,}015=16\cdot125+15$ stops at $15$.
 6. Let $p$ be the smallest prime factor of $n$. It is not $3$, because $3^n-1$ is no multiple of $3$. The order of $3$ modulo $p$ divides $n$ and is smaller than $p$, so it is $1$. Then $p$ divides $3-1=2$, so $p=2$.
 7. Only for $x=3$, with $8+1=9$. From $2^x=(y-1)(y+1)$ we get two powers of $2$ at the distance $2$. These are $2$ and $4$, for with $1$ the other one would be $3$.
-8. $171$ is an odd multiple of $9$, so $2^{171}+1=(2^9)^{19}+1$. On a dial of $2^9+1$ places, $2^9$ stands at $-1$, and $(-1)^{19}+1=0$. So $513$ divides $2^{171}+1$, and $171$ divides $513$.
-9. Suppose that all three are squares. The number $2d-1$ is odd, and an odd square stops at $1$ on the wheel of $8$. So $2d$ stops at $2$, and $d$ is odd. Then $5d-1$ and $13d-1$ are even squares, $4u^2$ and $4w^2$. Their difference is $8d=4(w^2-u^2)$, so $w^2-u^2=2d$. This stops at $2$ on the wheel of $4$, since $d$ is odd. But squares stop at $0$ or $1$ there, so a difference of two squares stops at $0$, $1$ or $3$.
+8. $171$ is an odd multiple of $9$, so $2^{171}+1=(2^9)^{19}+1$. On a dial of $2^9+1$ places, $2^9$ is the last place, one before $0$, so it counts as $-1$. And $(-1)^{19}+1=0$. So $513$ divides $2^{171}+1$, and $171$ divides $513$.
+9. Suppose that all three are squares. The number $2d-1$ is odd, and an odd square stops at $1$ on the wheel of $8$, as $1$, $9$, $25$ and $49$ do. For $(2k+1)^2=4k(k+1)+1$, and one of $k$ and $k+1$ is even. So $2d$ stops at $2$, and $d$ is odd. Then $5d-1$ and $13d-1$ are even squares, $4u^2$ and $4w^2$. Their difference is $8d=4(w^2-u^2)$, so $w^2-u^2=2d$. This stops at $2$ on the wheel of $4$, since $d$ is odd. But squares stop at $0$ or $1$ there, so a difference of two squares stops at $0$, $1$ or $3$.
 :::
 
 ## The notebook of the chapter
 
 | Question | Answer of the chapter | When to be careful |
 |---|---|---|
-| The unknown is in the exponent. When does the power come back? | After the order $d$, and then at each multiple of $d$ | If the base and the dial share a factor, there is a tail |
+| The unknown is in the exponent. When does the power come back? | After the order $d$, and then at each multiple of $d$ | If the base and the dial have a common divisor larger than 1, there is a tail |
 | How deep does an odd prime $p$ sit in $a^n-b^n$? | $v_p(a-b)+v_p(n)$ | Only if $p$ divides $a-b$ and not $a$ or $b$. The $2$ has its own rule |
 | Two unknowns in squares. Is there another solution? | Keep one number and take the twin of the other | One must change the larger number to go down, and the lowest step differs |
 | Is there a new prime in $2^n-1$? | Yes, for each $n$ from $2$ on except $6$ | The new prime can be a small one |
@@ -102,14 +104,14 @@ The first three need only one tool. For the last two take a chair and a pot of t
 **Instructions for the Stair**
 
 | Go up and take a riddle down
-|     And hold it to your ear.
+|     And listen. Nothing more.
 | If something in it goes around,
-|     Then wait till it is here.
+|     It has been here before.
 |
 | If it has twins, send one away.
-|     If it has threes, then count.
-| And if it stops where nothing stops,
-|     Forget the whole amount.
+|     If it has threes, count on.
+| And if it stops where nothing may,
+|     Then all its hopes are gone.
 |
 | And if you've tried all this in vain
 |     And none of it will do,

@@ -23,7 +23,7 @@ TEXT = {
         step='số lần gấp đôi', on='đèn sáng: bột đứng ở 1', off='đèn tắt', div='các ước của 77', small='các số nhỏ hơn 7', both='có ở cả hai hàng',
         one='hơn một bội của 11 đúng 1', prime='lại là số nguyên tố',
         road=[('Câu đố', 'n có là ước của 2ⁿ − 1?'), ('Hỏi một ước thôi', 'ước nguyên tố p của n'), ('Đi vòng trên mặt số', 'cấp của 2'),
-              ('Cấp là ước của n', 'đèn sáng ở các bội'), ('Ước nguyên tố nhỏ nhất', 'bên dưới chỉ có 1'), ('Không có n nào', 'p là ước của 1: vô lý')],
+              ('Cấp là ước của n', 'đèn sáng ở các bội'), ('Chọn p nhỏ nhất', 'bên dưới chỉ có 1'), ('Không có n nào', 'p là ước của 1: vô lý')],
         titles=['Một viên bột thành 2, 4 rồi 8. Một chiếc biếu mèo, ba khách mỗi người hai chiếc, thừa một chiếc',
                 'Ba mặt số có mũi tên. Trên mặt số 3 đi 1, 2. Trên mặt số 5 đi 1, 2, 4, 3. Trên mặt số 7 đi 1, 2, 4',
                 'Ba hàng đèn cho các bước 1 đến 36. Hàng của 3 sáng hai bước một lần, hàng của 5 bốn bước, hàng của 7 ba bước',

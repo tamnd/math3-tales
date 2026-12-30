@@ -4,6 +4,8 @@ from math import gcd, isqrt
 
 # the five riddles of the play: exponent, how many powers, the number
 RIDDLES = {'A': (3, 2, 1732), 'B': (3, 3, 1003), 'C': (2, 2, 2027), 'D': (2, 3, 4007), 'E': (3, 3, 33)}
+# the example of the first picture: is 21 a sum of two squares, on the wheel of 9
+EXAMPLE = (2, 2, 21, 9)
 WHEELS = range(2, 17)
 GIANT = 2**729 + 1
 
@@ -54,7 +56,11 @@ if __name__ == '__main__':
     assert CASES == {'A': [7, 9, 14], 'B': [9], 'C': [4, 8, 12, 16], 'D': [8, 16], 'E': []}
     assert noes(3, 3, 33, range(2, 80)) == [] and 8866128975287528**3 - 8778405442862239**3 - 2736111468807040**3 == 33
     assert [n % 7 for n in (1732,)] == [3] and reach(3, 2, 7) == [0, 1, 2, 5, 6]
+    # the example is none of the five, and its wheel says nothing about the riddle with two squares
+    assert noes(2, 2, 21)[0] == 9 and reach(2, 2, 9) == [0, 1, 2, 4, 5, 7, 8] and 21 % 9 == 3 and 9 not in CASES['C']
+    assert reach(2, 3, 4) == [0, 1, 2, 3]  # for three squares the wheel of 4 has no gap
     # the raisin
+    assert raisin(16)[0] == [1, 2, 4, 8, 0]
     assert DIALS[7] == ([1, 2, 4], 0, 3) and DIALS[9] == ([1, 2, 4, 8, 7, 5], 0, 6)
     assert {m: DIALS[m] for m in (10, 11, 12)} == {10: ([1, 2, 4, 8, 6], 1, 4), 11: ([1, 2, 4, 8, 5, 10, 9, 7, 3, 6], 0, 10), 12: ([1, 2, 4, 8], 2, 2)}
     assert raisin(13)[1:] == (0, 12) and raisin(16)[1:] == (4, 1) and all(raisin(m)[1] == depth(2, m) for m in range(2, 300))

@@ -5,7 +5,7 @@ quote: "Khách được sờ vào mọi thứ, trừ đáp số."
 by: "Giấy dán trên cửa phòng chuông"
 ---
 
-Sáng hôm sau, khi mười hai quả chuông đã kêu xong, tháp đồng hồ để ngỏ cửa. Sáu ổ khóa nằm trong giỏ, ổ nào cũng còn cắm chìa, còn con mèo thì dọn vào ở trong chiếc túi rỗng. Bà Quennadom đã về nhà ngủ. Trên chiếc bàn dưới các sợi dây, bà để lại ba thứ cho người nào leo lên đến đây: một bộ bánh xe, một cái đĩa có một hạt nho khô, và một mẩu giấy ghi hai con số.
+Sáng hôm sau, khi mười hai quả chuông đã kêu xong, tháp đồng hồ để ngỏ cửa. Mười hai ổ khóa nằm trong giỏ, ổ nào cũng còn cắm chìa, còn con mèo thì dọn vào ở trong chiếc túi rỗng. Bà Quennadom đã về nhà ngủ. Trên chiếc bàn dưới các sợi dây, bà để lại ba thứ cho người nào leo lên đến đây: một bộ bánh xe, một cái đĩa có một hạt nho khô, và một mẩu giấy ghi hai con số.
 
 ## Phòng thí nghiệm
 
@@ -16,7 +16,7 @@ Tổng của các lập phương hay các bình phương không dừng được 
 ::: {.play #pick-wheel}
 ![](figs/01-vi.svg)
 
-**Với mỗi câu đố, hãy tìm bánh xe nhỏ nhất nói không.** Năm câu đố là: Số 1732 có là tổng của hai lập phương không? Số 1003 có là tổng của ba lập phương không? Số 2027 có là tổng của hai bình phương không? Số 4007 có là tổng của ba bình phương không? Số 33 có là tổng của ba lập phương không? Câu nào cũng cho dùng cả số âm. Hãy nói to tên một bánh xe trước khi quay đến nó.
+**Với mỗi câu đố, hãy tìm bánh xe nhỏ nhất nói không.** Năm câu đố là: Số 1732 có là tổng của hai lập phương không? Số 1003 có là tổng của ba lập phương không? Số 2027 có là tổng của hai bình phương không? Số 4007 có là tổng của ba bình phương không? Số 33 có là tổng của ba lập phương không? Câu nào cũng cho dùng cả số âm. Hãy nói to tên một bánh xe trước khi quay đến chiếc ấy. Hình vẽ cho một câu đố thứ sáu làm ví dụ: số 21 có là tổng của hai bình phương không? Bánh xe 9 nói không.
 
 Trên giấy thì làm thế này. Chọn một bánh xe $m$ răng, vẽ một vòng tròn có các chỗ từ $0$ đến $m-1$. Tính lập phương (hoặc bình phương) của các số từ $0$ đến $m-1$ rồi lấy số dư khi chia cho $m$. Cộng hai số dư, hoặc ba, theo mọi cách có thể, và tô màu những chỗ mà tổng dừng lại. Sau đó chia con số của câu đố cho $m$. Nếu số dư rơi vào chỗ có màu, bánh xe này không nói được gì, bạn lấy chiếc khác. Nếu nó rơi vào chỗ trắng, bánh xe đã nói không, và bạn xong việc.
 :::
@@ -33,7 +33,7 @@ Trên giấy thì làm thế này. Chọn một bánh xe $m$ răng, vẽ một v
 
 Câu cuối cùng là một cái bẫy. Không bánh xe nào nói không với 33, và một bánh xe nghìn răng cũng vậy. Vì 33 *đúng là* tổng của ba lập phương. Andrew Booker tìm ra chúng năm 2019, mỗi số có 16 chữ số. Đã có một lời giải thì lời giải ấy dừng ở đâu đó trên từng bánh xe, và chỗ ấy phải sáng.
 
-Cũng có thể thấy rằng bánh xe 14 và 12 chẳng có gì mới. Bánh xe 14 nói không vì trong 14 có số 7, còn trong 12, 8 và 16 có số 4.
+Cũng có thể thấy rằng bánh xe 14 và 12 chẳng có gì mới. Bánh xe 14 nói không vì trong 14 có số 7, còn trong 8, 12 và 16 có số 4. Riêng với 4007 thì số 4 chưa đủ, phải cần đến bánh xe 8, và trong 16 cũng có số 8.
 
 ### 2. Hạt nho khô đi dạo
 
@@ -46,17 +46,19 @@ Bạn cần một cái đĩa, ít giấy, một cây bút chì và một hạt n
 | Đuôi | 0 | 0 | 1 | 0 | 2 |
 | Vòng | 3 | 6 | 4 | 10 | 2 |
 
-Trên mặt số $7$, $9$ và $11$, hạt nho về được nhà, và độ dài của vòng là cấp của $2$. Trên mặt số $10$ và $12$, nó không gặp lại số $1$ nữa. Gấp đôi xong thì được số chẵn, mà trên mặt số có số chỗ chẵn thì số ấy vẫn chẵn, vì mỗi vòng trọn bớt đi một số chẵn. Thế là mất hẳn đường về $1$. Đuôi dài bằng số thừa số 2 trong số chỗ của mặt số: $10=2\cdot5$ có một, $12=2\cdot2\cdot3$ có hai. Với mặt số $16$, bạn thử nói trước xem chuyện gì sẽ xảy ra. Xong xuôi thì được ăn hạt nho.
+Trên mặt số $7$, $9$ và $11$, hạt nho về được nhà, và độ dài của vòng là cấp của $2$. Trên mặt số $10$ và $12$, nó không gặp lại số $1$ nữa. Gấp đôi xong thì được số chẵn, mà trên mặt số có số chỗ chẵn thì số ấy vẫn chẵn, vì mỗi vòng trọn bớt đi một số chẵn. Thế là mất hẳn đường về $1$. Số chỗ của mặt số có mấy thừa số 2 thì đuôi dài bấy nhiêu bước: $10=2\cdot5$ có một, $12=2\cdot2\cdot3$ có hai. Đó là vì mỗi lần gấp đôi lại thêm một thừa số 2, mà bớt đi một vòng trọn thì không mất thừa số 2 nào của mặt số. Trên mặt số $12$, hai số $1$ và $2$ có chưa đến hai thừa số 2. Sau chúng chỉ còn các bội của $4$, nên hạt nho gặp $1$ và $2$ một lần rồi thôi.
+
+Với mặt số $16$, có bốn thừa số 2 và không có gì khác, bạn thử nói trước xem chuyện gì sẽ xảy ra. Hạt nho đi $1,2,4,8,0$ rồi đứng yên ở $0$, vì hai lần $0$ vẫn là $0$. Vậy đuôi dài $4$ và vòng dài $1$. Xong xuôi thì được ăn hạt nho.
 
 ### 3. Trò ảo thuật với hai con số
 
-Trò này cần một người bạn và hai tờ giấy. Bạn của bạn nghĩ thầm một số nguyên $k$ từ $2$ đến $5$ và không nói ra. Trên tờ giấy giấu kín, người ấy viết $k$ trước, rồi viết $k\cdot k\cdot k$. Sau đó, mỗi số mới tính từ hai số cuối: *lấy $k\cdot k$ nhân với số cuối, rồi trừ đi số đứng trước nó*. Muốn dừng lúc nào cũng được, miễn là có ít nhất hai số. Người ấy chỉ cho bạn xem hai số cuối cùng, chẳng hạn $240$ và $2\,133$. Làm sao tìm ra $k$?
+Trò này cần hai tờ giấy và một người nữa cùng chơi. Người ấy nghĩ thầm một số nguyên $k$ từ $2$ đến $5$ và không nói ra. Trên tờ giấy giấu kín, viết $k$ trước, rồi viết $k\cdot k\cdot k$. Sau đó, mỗi số mới tính từ hai số cuối: *lấy $k\cdot k$ nhân với số cuối, rồi trừ đi số đứng trước nó*. Muốn dừng lúc nào cũng được, miễn là có ít nhất hai số. Người ấy chỉ cho bạn xem hai số cuối cùng, chẳng hạn $240$ và $2133$. Làm sao tìm ra $k$?
 
 Bạn lấy số lớn chia cho số nhỏ rồi làm tròn lên thành số nguyên. Đó là $k\cdot k$. Ở đây $2133:240$ xấp xỉ $8{,}9$, làm tròn thành $9$, vậy $k=3$.
 
 ![Hình 2. Hai dãy số với k = 2 và k = 3. Dưới mỗi số có ghi cách tính ra nó.](figs/03-vi.svg)
 
-Các số trong dãy chính là những người nhảy của bà Lennadom. Hai số đứng cạnh nhau $a$ và $b$ luôn thỏa mãn $a^2+b^2=k^2(ab+1)$, và số tiếp theo là người song sinh của số đứng trước. Hai người song sinh cộng lại thì bằng $k^2$ lần số đứng giữa họ. Vì thế số lớn chia cho số nhỏ mà bạn được xem bằng $k^2$ bớt đi một phân số nằm giữa $0$ và $1$. Nếu phép chia không có dư thì người bạn kia đã dừng ngay ở hai số đầu tiên, và bạn khỏi phải làm tròn. Cặp $5$ và $125$ là một cặp như thế.
+Các số trong dãy chính là các vũ công của bà Lennadom. Hai số đứng cạnh nhau $a$ và $b$ luôn thỏa mãn $a^2+b^2=k^2(ab+1)$, và số tiếp theo là người song sinh của số đứng trước. Hai người song sinh cộng lại thì bằng $k^2$ lần số đứng giữa họ. Vì thế số lớn chia cho số nhỏ mà bạn được xem bằng $k^2$ bớt đi một phân số nằm giữa $0$ và $1$. Nếu phép chia không có dư thì người chơi cùng đã dừng ngay ở hai số đầu tiên, và bạn khỏi phải làm tròn. Cặp $5$ và $125=5\cdot5\cdot5$ là một cặp như thế.
 
 ## Câu đố
 
@@ -65,8 +67,8 @@ Ba câu đầu chỉ cần một dụng cụ. Đến hai câu cuối thì bạn 
 1. Với những $n$ nào từ $1$ đến $12$ thì $2^n-1$ là bội của $5$?
 2. Có thể chia $2^{27}+1$ cho $3$ bao nhiêu lần liên tiếp? Còn số viết bằng hai mươi bảy chữ số $9$ thì sao?
 3. Hai số $2$ và $5$ là nghiệm của $x^2+y^2+1=3xy$. Hãy tìm thêm hai nghiệm nữa mà không phải thử từng số.
-4. Số $2^{10}-1$ bằng $3\cdot11\cdot31$. Trong các số nguyên tố ấy, số nào không là ước của số nào từ $2^1-1$ đến $2^9-1$? Sau đó, bạn gặp lại nó lần kế tiếp trong $2^n-1$ nào?
-5. Số $2\,015$ có thể là tổng của mười bốn lũy thừa bậc bốn không? Hãy thử bánh xe $16$.
+4. Số $2^{10}-1$ bằng $3\cdot11\cdot31$. Trong các số nguyên tố ấy, số nào không là ước của bất kỳ số nào từ $2^1-1$ đến $2^9-1$? Lần kế tiếp số ấy xuất hiện là ở $2^n-1$ nào?
+5. Số $2015$ có thể là tổng của mười bốn lũy thừa bậc bốn không? Hãy thử bánh xe $16$.
 6. Cho $n>1$ và $n$ là ước của $3^n-1$. Chứng minh rằng $n$ chẵn.
 7. Với những số nguyên $x\ge1$ nào thì $2^x+1$ là số chính phương?
 8. Ta biết $171=9\cdot19$ và $2^9+1=513=3\cdot171$. Chứng minh rằng $171$ là ước của $2^{171}+1$ mà không cần tính dài.
@@ -82,15 +84,15 @@ Ba câu đầu chỉ cần một dụng cụ. Đến hai câu cuối thì bạn 
 5. Không. Trên bánh xe $16$, một lũy thừa bậc bốn dừng ở $0$ hoặc $1$, nên tổng của mười bốn số như thế dừng ở $14$ hoặc sớm hơn. Còn $2015=16\cdot125+15$ dừng ở $15$.
 6. Gọi $p$ là ước nguyên tố nhỏ nhất của $n$. Nó không phải là $3$, vì $3^n-1$ không là bội của $3$. Cấp của $3$ modulo $p$ là ước của $n$ và nhỏ hơn $p$, nên bằng $1$. Khi đó $p$ là ước của $3-1=2$, vậy $p=2$.
 7. Chỉ có $x=3$, với $8+1=9$. Từ $2^x=(y-1)(y+1)$ ta được hai lũy thừa của $2$ cách nhau $2$. Đó là $2$ và $4$, vì nếu một số là $1$ thì số kia là $3$.
-8. $171$ là bội lẻ của $9$, nên $2^{171}+1=(2^9)^{19}+1$. Trên mặt số có $2^9+1$ chỗ, $2^9$ đứng ở $-1$, và $(-1)^{19}+1=0$. Vậy $513$ là ước của $2^{171}+1$, mà $171$ là ước của $513$.
-9. Giả sử cả ba đều là số chính phương. Số $2d-1$ lẻ, mà bình phương của số lẻ dừng ở $1$ trên bánh xe $8$. Vậy $2d$ dừng ở $2$, và $d$ lẻ. Khi đó $5d-1$ và $13d-1$ là hai bình phương chẵn, $4u^2$ và $4w^2$. Hiệu của chúng là $8d=4(w^2-u^2)$, nên $w^2-u^2=2d$. Vì $d$ lẻ, số này dừng ở $2$ trên bánh xe $4$. Nhưng ở đó bình phương chỉ dừng ở $0$ hoặc $1$, nên hiệu hai bình phương dừng ở $0$, $1$ hoặc $3$. Mâu thuẫn.
+8. $171$ là bội lẻ của $9$, nên $2^{171}+1=(2^9)^{19}+1$. Trên mặt số có $2^9+1$ chỗ, $2^9$ là chỗ cuối cùng, ngay trước $0$, nên được tính như $-1$. Mà $(-1)^{19}+1=0$. Vậy $513$ là ước của $2^{171}+1$, mà $171$ là ước của $513$.
+9. Giả sử cả ba đều là số chính phương. Số $2d-1$ lẻ, mà bình phương của số lẻ dừng ở $1$ trên bánh xe $8$, như $1$, $9$, $25$ và $49$. Đó là vì $(2k+1)^2=4k(k+1)+1$, mà trong hai số $k$ và $k+1$ có một số chẵn. Vậy $2d$ dừng ở $2$, và $d$ lẻ. Khi đó $5d-1$ và $13d-1$ là hai bình phương chẵn, $4u^2$ và $4w^2$. Hiệu của chúng là $8d=4(w^2-u^2)$, nên $w^2-u^2=2d$. Vì $d$ lẻ, số này dừng ở $2$ trên bánh xe $4$. Nhưng ở đó bình phương chỉ dừng ở $0$ hoặc $1$, nên hiệu hai bình phương dừng ở $0$, $1$ hoặc $3$. Mâu thuẫn.
 :::
 
 ## Sổ tay của cả chương
 
 | Câu hỏi | Câu trả lời của chương | Khi nào phải cẩn thận |
 |---|---|---|
-| Số chưa biết nằm trên số mũ. Khi nào lũy thừa quay về? | Sau $d$ bước, với $d$ là cấp, rồi ở mỗi bội của $d$ | Nếu cơ số và mặt số có ước chung thì sinh ra cái đuôi |
+| Số chưa biết nằm ở số mũ. Khi nào lũy thừa quay về? | Sau $d$ bước, với $d$ là cấp, rồi ở mỗi bội của $d$ | Nếu cơ số và mặt số có ước chung lớn hơn 1 thì sinh ra cái đuôi |
 | Số nguyên tố lẻ $p$ nằm sâu đến đâu trong $a^n-b^n$? | $v_p(a-b)+v_p(n)$ | Chỉ đúng khi $p$ là ước của $a-b$ mà không là ước của $a$, $b$. Số $2$ có quy tắc riêng |
 | Hai số chưa biết bình phương lên. Còn nghiệm khác không? | Giữ một số, đổi số kia lấy người song sinh | Muốn đi xuống phải đổi số lớn hơn, và chân thang mỗi nơi một khác |
 | Trong $2^n-1$ có số nguyên tố mới không? | Có, với mỗi $n$ từ $2$ trở lên, trừ $6$ | Số nguyên tố mới có thể là số nhỏ |
@@ -106,20 +108,20 @@ Ba câu đầu chỉ cần một dụng cụ. Đến hai câu cuối thì bạn 
 | Nếu nghe có tiếng vòng quay,
 | Ngồi chờ, đếm đến đúng ngày nó về.
 |
-| Nếu nghe hai kẻ giống ghê,
-| Tiễn đi một kẻ, mời về người em.
-| Nếu nhiều thừa số, đếm xem.
-| Dừng nơi khe hở thì đem cất liền.
+| Song sinh hai số đứng kề,
+| Tiễn đi số lớn, chớ chê số còn.
+| Đếm từng thừa số cỏn con.
+| Dừng nơi khe hở thì bon xuống nhà.
 |
-| Còn khi thử hết, ngồi yên,
-| Thì đem số nhỏ làm liền xem sao.
-| Một, hai, viết kỹ ra nào,
-| Biết đâu câu lớn gật chào mở cho.
+| Thử rồi mà vẫn chưa ra
+| Thì đem số nhỏ làm qua trước nào.
+| Một xong, hai nữa, xem sao:
+| Biết đâu câu lớn cũng chào thua ta.
 :::
 
 ## Cánh cửa tiếp theo
 
-Không có chiếu nghỉ thứ bảy. Cửa phòng chuông chỉ dẫn xuống, nên hai bạn đi xuống. Ở mỗi chiếu nghỉ, cầu thang có một ô cửa sổ, và từ mỗi ô Alice lại thấy một phần của vùng Đồi Chuông mà họ đã đi qua. Kia là ngọn tháp có những chiếc bàn tròn, nơi người ta đếm chuông theo vòng. Kia là trường dạy nhảy, là cái hang, là hai ngọn đồi có sương mù chen giữa. Xa hơn là phòng hồ sơ với hai cuốn sổ dày, sàn nhảy ghép từ hai hình vuông, xưởng bánh răng và thửa ruộng suýt vuông. Sau nữa là ngôi làng không biết đến một nửa, rồi con đường nhà cửa mỗi lúc một thưa, dẫn đến cánh cửa mang một con số.
+Không có chiếu nghỉ thứ bảy. Cửa phòng chuông chỉ dẫn xuống, nên hai bạn đi xuống. Ở mỗi chiếu nghỉ, cầu thang có một ô cửa sổ, và từ mỗi ô Alice lại thấy một phần của vùng Đồi Chuông mà họ đã đi qua. Kia là ngọn tháp có những chiếc bàn tròn, nơi người ta đếm chuông theo vòng. Kia là trường dạy nhảy, là cái hang, là hai ngọn đồi có sương mù chen giữa. Xa hơn là phòng hồ sơ với hai cuốn sổ dày, sàn nhảy ghép từ hai hình vuông, xưởng bánh răng và thửa ruộng suýt vuông. Sau nữa là ngôi làng không có phân số một nửa, rồi con đường nhà cửa mỗi lúc một thưa, dẫn đến cánh cửa mang một con số.
 
 ![Hình 3. Mười hai chương trên một mặt số, ở giữa là những điều các chương ấy đã hỏi.](figs/04-vi.svg)
 
@@ -135,7 +137,7 @@ Không có chiếu nghỉ thứ bảy. Cửa phòng chuông chỉ dẫn xuống,
 
 Hàng cuối là từ sàn nhảy hai hình vuông mà ra. Ở đó ta đã thấy rằng trong một tổng hai bình phương, một số nguyên tố như thế phải có mặt một số chẵn lần.
 
-Đó là năm câu trả lời về một con số mà không ai tính ra. Chẳng câu nào cần biết nó lớn bao nhiêu. Và đó cũng là câu hỏi của cả cuốn sách: có thể biết gì về một số nguyên, nếu chỉ hỏi số nào là ước của nó và chia ra thì còn dư bao nhiêu? Biết được nhiều lắm. Thậm chí biết được rằng giữa vô số con số, có điều sẽ không bao giờ xảy ra, mà vẫn kịp về nhà ăn tối.
+Đó là năm câu trả lời về một con số mà không ai tính ra. Chẳng câu nào cần biết nó lớn bao nhiêu. Và đó cũng là câu hỏi của cả cuốn sách: có thể biết gì về một số nguyên, nếu chỉ hỏi số nào là ước của nó và chia ra thì còn dư bao nhiêu? Biết được nhiều lắm. Thậm chí biết được rằng có những điều không số nào làm được, dù số thì vô tận, mà vẫn kịp về nhà ăn tối.
 
 Cách ấy không cho ta biết tất cả. Số 114 có là tổng của ba lập phương hay không, tính đến tháng 12 năm 2026, chưa ai biết, trên những ngọn đồi này cũng như ở nơi khác. Bà Quennadom chỉ bảo rằng đó là một con số đáng mang theo khi đi đường xa.
 
