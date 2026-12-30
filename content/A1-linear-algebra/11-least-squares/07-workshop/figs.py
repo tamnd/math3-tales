@@ -10,20 +10,20 @@ TEXT = {
         week='week', tall='height (cm)', hand=('the covered', 'Sunday'), curves=['flat', 'straight', 'one bend', 'two bends'],
         push='pushed by 3 mm', moves='moves by {} mm', lies='this strand lies still',
         before='before', after='after', mean='mean {}', middle='middle coin 15', pencil='pencil',
-        diagonal=('the diagonal', 'is the mirror'), bowl='the bowl of B', egg='an egg', long='long', short='short',
-        titles=['Four dots at the weeks 0 to 3 with four curves through or between them. The dot of week 4 is hidden under a disc with a question mark',
+        diagonal=('the diagonal', 'is the mirror'), side='from the side', above='from above', bowl='the long bowl of B', egg='an egg', long='long', short='short',
+        titles=['Four dots at the weeks 0 to 3 with four curves through or between them. A tall cover with a question mark hides the whole of week 4',
                 'Two crossings of two strands. At 90 degrees a push of 3 mm moves the crossing by 3 mm, at 10 degrees by 17 mm',
                 'Two rulers with five coins. Before, the pencil lies under 15. The last coin moves from 21 to 26 and the pencil goes to 16',
-                'The matrix 5, 10, 10, 30 with its diagonal as a mirror, a long bowl with a marble, and an egg with two axes at a right angle']),
+                'The matrix 5, 10, 10, 30 with its diagonal as a mirror, a long narrow bowl with a marble from the side and from above, and an egg with two axes at a right angle']),
     'vi': dict(
         week='tuần', tall='chiều cao (cm)', hand=('ngày chủ nhật', 'bị che'), curves=['nằm ngang', 'thẳng', 'cong một lần', 'cong hai lần'],
         push='đẩy 3 mm', moves='dời đi {} mm', lies='sợi này nằm yên',
         before='lúc trước', after='lúc sau', mean='trung bình {}', middle='đồng xu chính giữa 15', pencil='bút chì',
-        diagonal=('đường chéo', 'là tấm gương'), bowl='cái bát của B', egg='quả trứng', long='trục dài', short='trục ngắn',
-        titles=['Bốn chấm ở các tuần 0 đến 3 với bốn đường đi qua hoặc đi giữa chúng. Chấm của tuần 4 bị che dưới một chiếc đĩa có dấu hỏi',
+        diagonal=('đường chéo chính', 'là tấm gương'), side='nhìn từ bên hông', above='nhìn từ trên xuống', bowl='cái bát dài của B', egg='quả trứng', long='trục dài', short='trục ngắn',
+        titles=['Bốn chấm ở các tuần 0 đến 3 với bốn đường đi qua hoặc đi giữa chúng. Cả tuần 4 bị che dưới một dải cao có dấu hỏi',
                 'Hai chỗ gặp của hai sợi mì. Ở góc 90 độ, đẩy 3 mm thì chỗ gặp dời đi 3 mm, ở góc 10 độ thì dời đi 17 mm',
                 'Hai cây thước với năm đồng xu. Lúc trước bút chì nằm dưới vạch 15. Đồng xu cuối đi từ 21 ra 26 và bút chì dời tới 16',
-                'Ma trận 5, 10, 10, 30 với đường chéo là tấm gương, một cái bát dài có viên bi, và một quả trứng có hai trục vuông góc']),
+                'Ma trận 5, 10, 10, 30 với đường chéo chính là tấm gương, một cái bát dài và hẹp có viên bi, nhìn từ bên hông và từ trên xuống, và một quả trứng có hai trục vuông góc']),
 }
 
 
@@ -40,11 +40,11 @@ def sunday(t, num):
         s.text(596, y + 5, t['curves'][i], at='start', size=15)
     for w, h in enumerate(HEIGHTS[:4]):
         s.dot(*p(w, h), INK, 7)
-    x, y = p(4, HEIGHTS[4])
-    s.add(f'<circle cx="{x}" cy="{y + 50}" r="24" fill="#f0cba8" stroke="{INK}" stroke-width="1.6"/>')
-    s.text(x, y + 59, '?', size=26, bold=True)
-    s.text(x + 36, y + 47, t['hand'][0], at='start', size=15)
-    s.text(x + 36, y + 66, t['hand'][1], at='start', size=15)
+    x, top = p(4, HEIGHTS[4])                                       # the cover goes from the ground to the top, so it gives no hint
+    s.rect(x - 24, top - 14, 48, p(4, 0)[1] - top + 10, '#f0cba8', INK, 1.6, r=20)
+    s.text(x, p(4, 4)[1] + 9, '?', size=26, bold=True)
+    s.text(x + 36, top + 27, t['hand'][0], at='start', size=15)
+    s.text(x + 36, top + 46, t['hand'][1], at='start', size=15)
     return s
 
 
@@ -110,14 +110,21 @@ def door(t, num):
         s.line(x + w / 2 + a, y + h / 2 + a * slope, x + w / 2 + b, y + h / 2 + b * slope, BLUE, 2.8)
     s.text(x + w + 2, 246, t['diagonal'][0], size=15)
     s.text(x + w + 2, 266, t['diagonal'][1], size=15)
-    # the level lines of x'Bx = height, seen from the side of the long axis; the two factors are the eigenvalues of B
+    # the level lines of x'Bx = height, seen from above and from the side; the two factors are the eigenvalues of B
     mid, turn = (B[0][0] + B[1][1]) / 2, sqrt(((B[0][0] - B[1][1]) / 2) ** 2 + B[0][1] ** 2)
-    small, large, cx, low = mid - turn, mid + turn, 338, 212
-    for q in (.12, .35, .65, 1):
-        rx, ry = 118 * sqrt(q), 118 * sqrt(q) * sqrt(small / large) * .8
-        s.add(f'<ellipse cx="{cx}" cy="{low - 120 * q:.1f}" rx="{rx:.1f}" ry="{ry:.1f}" fill="{BLUE}" fill-opacity=".10" stroke="{BLUE}" stroke-width="{2.4 if q == 1 else 1.2}"/>')
-    s.curve([(cx + 118 * k / 30, low - 120 * (k / 30) ** 2) for k in range(-30, 31)], BLUE, 2.4)
-    s.dot(cx, low - 9, ORANGE, 8)
+    small, large, cx, low = mid - turn, mid + turn, 338, 208
+    levels = (.06, .3, .62, 1)
+    side = [(cx + 112 * k / 30, 138 - 84 * (k / 30) ** 2) for k in range(-30, 31)]
+    s.poly(side, BLUE, 'none', opacity=.12)
+    s.curve(side, BLUE, 2.4)
+    for q in levels:
+        s.line(cx - 112 * sqrt(q), 138 - 84 * q, cx + 112 * sqrt(q), 138 - 84 * q, BLUE, 2.4 if q == 1 else 1.2)
+        rx, ry = 112 * sqrt(q), 112 * sqrt(q * small / large)
+        s.add(f'<ellipse cx="{cx}" cy="{low}" rx="{rx:.1f}" ry="{ry:.1f}" fill="{BLUE}" fill-opacity=".12" stroke="{BLUE}" stroke-width="{2.4 if q == 1 else 1.2}"/>')
+    s.dot(cx, 129, ORANGE, 7)
+    s.dot(cx, low, ORANGE, 4)
+    s.text(cx, 40, t['side'], size=14)
+    s.text(cx, 172, t['above'], size=14)
     s.text(cx, 256, t['bowl'], size=15)
     ex, ey, a, b = 578, 142, 92, 58
     s.poly([(ex + a * cos(v), ey - b * sin(v) * (1 - .14 * cos(v))) for v in (2 * pi * k / 90 for k in range(90))], '#f7efe0', INK, 2)

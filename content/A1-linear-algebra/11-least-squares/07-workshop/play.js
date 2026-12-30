@@ -34,17 +34,17 @@ Tales.start('covered-sunday', (box, lang) => {
     if (lifted) {
       kids.push(line(X(LAST), Y(TREE[LAST]), X(LAST), Y(v), RED, 5, { 'stroke-dasharray': '2 9' }), dot(LAST, TREE[LAST], INK), text(X(LAST) + 14, Y(TREE[LAST]) + 6, '8', INK, 18, 'start'));
     } else {
-      // the reader may remember the height; the curves do not know it
-      kids.push(el('rect', { x: X(LAST) - 15, y: Y(9) - 4, width: 30, height: Y(6.9) - Y(9) + 8, rx: 14, fill: SKIN, stroke: INK, 'stroke-width': 1.6 }), text(X(LAST), Y(7.95) + 7, '?', INK, 22));
+      // the hand covers the whole column, so its place gives no hint
+      kids.push(el('rect', { x: X(LAST) - 15, y: Y(9) - 4, width: 30, height: Y(0) - Y(9) + 2, rx: 14, fill: SKIN, stroke: INK, 'stroke-width': 1.6 }), text(X(LAST), Y(1.8) + 7, '?', INK, 22));
     }
     kids.push(dot(LAST, v, GREEN), text(X(LAST) + 14, Y(v) + (v < 0.5 ? -8 : 6), num(v, 2), GREEN, 18, 'start'));
     svg.replaceChildren(...kids);
     picks.forEach((b, d) => b.setAttribute('aria-pressed', String(d === degree)));
     hand.textContent = lifted ? (vi ? 'Che lại' : 'Cover it again') : (vi ? 'Nhấc bàn tay' : 'Lift the hand');
     const first = vi ? `Trên bốn chủ nhật đầu, tổng bình phương còn lại là ${num(left, 2)}. Đường này đoán tuần 4 cây cao ${num(v, 2)} cm.` : `On the first four Sundays its squares add up to ${num(left, 2)}. For week 4 it says ${num(v, 2)} cm.`;
-    const miss = vi ? ` Cây cao 8 cm, vậy nó lệch ${num(8 - v, 2)} cm.` : ` The tree has 8 cm, so it misses by ${num(8 - v, 2)} cm.`;
+    const miss = vi ? ` Cây cao 8 cm, vậy đường này lệch ${num(8 - v, 2)} cm.` : ` The tree has 8 cm, so it misses by ${num(8 - v, 2)} cm.`;
     const more = tried.size < 4 ? '' : (vi ? ' Bốn đường đều đã thử: đường khớp nhất với bốn chủ nhật đầu lại đoán kém nhất.' : ' All four have been tried: the one that fits the four Sundays best has the worst forecast.');
-    say.textContent = first + (lifted ? miss + more : (vi ? ' Bạn có tin nó không?' : ' Do you believe it?'));
+    say.textContent = first + (lifted ? miss + more : (vi ? ' Bạn có tin không?' : ' Do you believe it?'));
   }
   box.append(svg, say, el('div', { class: 'row' }, ...picks), el('div', { class: 'row' }, hand)); draw();
 });

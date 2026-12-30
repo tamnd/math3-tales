@@ -46,6 +46,7 @@ if __name__ == '__main__':
     assert [8 - f for f in FORECAST] == [F(17, 4), F(3, 2), F(11, 4), 8]
     # the spaghetti, in millimetres
     assert [round(way(a)) for a in ANGLES] == [3, 6, 17, 34]
+    assert abs(sin(radians(30)) - .5) < 1e-12 and round(sin(radians(5)), 3) == .087
     # the ruler with coins
     assert F(sum(COINS), 5) == 15 == sorted(COINS)[2]
     assert F(sum(COINS[:4]) + FAR, 5) == 16 and sorted([*COINS[:4], FAR])[2] == 15
@@ -79,5 +80,6 @@ if __name__ == '__main__':
     # the next door
     a = [(1, t) for t in range(5)]
     assert [[sum(r[i] * r[j] for r in a) for j in (0, 1)] for i in (0, 1)] == B
+    assert [sum(r) for r in B] == [15, 40]
     ax = [r[0] + r[1] for r in a]
     assert ax == [1, 2, 3, 4, 5] and sum(v * v for v in ax) == 55 == B[0][0] + B[0][1] + B[1][0] + B[1][1]
