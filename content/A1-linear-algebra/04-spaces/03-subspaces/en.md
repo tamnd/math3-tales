@@ -37,7 +37,7 @@ It was agreed that Oliver should be the clerk at the gates, since he had found t
 
 $$(1,0)+(0,1)=(1,1)$$
 
-There is no street at $(1,1)$. There is a meadow.
+At $(1,1)$ there is no street, only a meadow.
 
 ::: {.verse}
 **The Clerk**
@@ -49,11 +49,11 @@ There is no street at $(1,1)$. There is a meadow.
 |
 | Then up came two from different streets
 |     And stood there side by side.
-| Their sum lived nowhere on the map.
+| Their sum was standing in the grass.
 |     The clerk sat down and cried.
 :::
 
-There is a rule in this which is worth a wet handkerchief. One bad example is enough to refuse an applicant. Good examples never admit one, not even a million of them, because the next pair may be the bad one. To admit a part, one needs an argument with letters, as with $(r,r)$ and $(s,s)$, for a letter stands for all numbers at the same time.
+He had learned a rule. One bad example is enough to refuse an applicant. Good examples never admit one, not even a million of them, because the next pair may be the bad one. To admit a part, one needs an argument with letters, as with $(r,r)$ and $(s,s)$, for a letter stands for all numbers at the same time.
 
 After this Oliver was a stern clerk. This is his list for the rest of the day.
 
@@ -61,25 +61,25 @@ After this Oliver was a stern clerk. This is his list for the rest of the day.
 |---|:---:|:---:|:---:|
 | The two streets | yes | no: $(1,0)+(0,1)$ | yes |
 | The quarter with $x\geq0$, $y\geq0$ | yes | yes | no: $(-1)\cdot(1,1)$ |
-| The disc of radius $2$ | yes | no: $(2,0)+(2,0)$ | no: $5\cdot(1,0)$ |
+| The disc of radius $2$ with its edge | yes | no: $(2,0)+(2,0)$ | no: $5\cdot(1,0)$ |
 | The line $x+y=1$ | no | no: $(1,0)+(0,1)$ | no: $0\cdot(1,0)$ |
 | Nobody at all | no | yes | yes |
 
-![Figure 3. Four applicants that were refused, and an orange result that is not at home. The black arrows are at home.](figs/03-en.svg)
+![Figure 3. The first four applicants, with one reason for each refusal. The black arrows are at home, and what is orange is not.](figs/03-en.svg)
 
-The table shows that no gate can be saved. The streets are stopped by the second gate alone, and the quarter by the third gate alone. The last applicant is an empty piece of land. At the second and the third gate nobody can be found who breaks the rule, for there is nobody. Only the first gate notices that the kingdom has no king. If somebody lives in $U$, the first gate is the easy one, because $0\mathbf v=\mathbf 0$ is one of the multiples.
+The table shows that no gate can be left out. The streets are stopped by the second gate alone, and the quarter by the third gate alone. The last applicant is an empty piece of land. At the second and the third gate nobody can be found who breaks the rule, for there is nobody. Only the first gate notices that the kingdom has no king. If somebody lives in $U$, the first gate is the easy one, because $0\mathbf v=\mathbf 0$ is one of the multiples.
 
 ## Two clubs and a cake
 
 In the world $\mathcal P_2$ of polynomials, Alice and Oliver each opened a club. Think of the coefficient of $1$ as a number of cakes. In Alice's club nobody has a cake, so the members are $bx+cx^2$. In Oliver's club each member has exactly one, and they are $1+bx+cx^2$.
 
-Alice's club passes the gates, for no cake and no cake make no cake. Oliver's club held its first meeting on the same day. The members $1+x$ and $1+2x$ were introduced and added, and the result was $2+3x$. That is somebody with two cakes. Under rule one of the club it had to be put out at the door, and so did every other sum, until there was nobody left to pass the plates.
+Alice's club passes the gates, for no cake and no cake make no cake. Oliver's club held its first meeting on the same day. The members $1+x$ and $1+2x$ were introduced and added, and the result was $2+3x$. That is somebody with two cakes, and the club admits only people with one. It is the same with any two members, for one cake and one cake make two. In this club no sum is ever at home.
 
 ![Figure 4. In the club without cakes each sum is a member. In the club with one cake each sum has two.](figs/04-en.svg)
 
-The same thing happens with equations, and this is why the clubs are worth remembering. Look at the points of space with $x+y+z=0$. Add two of them, and the left side becomes $0+0=0$. Multiply one by $a$, and it becomes $a\cdot0=0$. So this plane is a subspace. The points with $x+y+z=1$ make a plane too, just as flat and just as wide. But the left side of a sum is $1+1=2$, and the sum lies on another floor.
+The same thing happens with equations, and this is why the clubs are worth remembering. Look at the points of space with $x+y+z=0$. Add two of them, and the left side becomes $0+0=0$. Multiply one by $a$, and it becomes $a\cdot0=0$. So this plane is a subspace. The points with $x+y+z=1$ make a plane too, parallel to the first. But the left side of a sum is $1+1=2$, and the sum lies on another floor.
 
-![Figure 5. Seen from the side, the points with x + y + z = 0, 1 and 2 are three floors. Two arrows to the floor 1 add up to an arrow to the floor 2.](figs/05-en.svg)
+![Figure 5. The points with x + y + z = 0, 1 and 2 are three parallel floors, seen here from the side and a little from above. Two arrows to the floor 1 add up to an arrow to the floor 2.](figs/05-en.svg)
 
 If there are several equations and all the right sides are $0$, the argument works for each of them. So the solutions of a system with zeros on the right are always a subspace. If one right side is not $0$, they never are, because $\mathbf 0$ does not solve that equation.
 
@@ -101,18 +101,18 @@ How many subspaces does the plane have? Oliver expected a fat chapter. Begin wit
 |     There's still one king, one crown.
 :::
 
-If somebody else lives in $U$, say $\mathbf v$, then all multiples of $\mathbf v$ live there, and they fill the whole line through $\mathbf 0$ and $\mathbf v$. If there is one more, $\mathbf w$, off this line, then the sums $a\mathbf v+b\mathbf w$ live there as well. Go along the first arrow as far as you like, then along the second, and you can stand at any place in the plane. So $U$ is all of it. There is nothing between. A subspace of the plane is the point $\mathbf 0$, a line through $\mathbf 0$, or the plane. No curve is among them, and no half line.
+If somebody else lives in $U$, say $\mathbf v$, then all multiples of $\mathbf v$ live there, and they fill the whole line through $\mathbf 0$ and $\mathbf v$. If there is one more, $\mathbf w$, off this line, then the sums $a\mathbf v+b\mathbf w$ live there as well. Go along the first arrow as far as you like, then along the second, and you can stand at any place in the plane. (The next tale works out how far one has to go along each.) So $U$ is all of it. A subspace of the plane is the point $\mathbf 0$, a line through $\mathbf 0$, or the plane. No curve is among them, and no half line.
 
 ![Figure 6. The three kinds of subspace in the plane: the point zero, a line through zero, and the whole plane.](figs/06-en.svg)
 
 In other worlds the kingdoms are harder to see, but the gates are the same three.
 
-| World | A subspace | What the gates see |
+| World | A subspace | Why it passes the gates |
 |---|---|---|
-| $\mathbb R^3$ | a line or a plane through $\mathbf 0$ | $0=0+0$ |
+| $\mathbb R^3$ | a line or a plane through $\mathbf 0$ | its equations have $0$ on the right, and $0+0=0$ |
 | All songs $\mathcal F(\mathbb R)$ | the songs that repeat after each minute | a sum of two such songs repeats too |
 | Tables $\mathbb R^{4\times4}$ | the tables in which all rows, columns and both diagonals have the same sum | the sums of the lines are added too |
-| $\mathcal P_2$ | the polynomials without cake | $0+0=0$ |
+| $\mathcal P_2$ | the polynomials without cake | no cake and no cake make no cake |
 
 This is what one gains by finding such a kingdom. It is a world, so whatever is proved about worlds holds in it. And while one adds and multiplies, one need not look at the border any more, since nothing that one does leads out.
 
@@ -134,7 +134,7 @@ The baker got a certificate for his lamps, with a stamp. Oliver, who still had i
 >
 > **Theorem.** The solutions $\mathbf x\in\mathbb R^n$ of a system $A\mathbf x=\mathbf b$ are a subspace of $\mathbb R^n$ exactly if $\mathbf b=\mathbf 0$.
 
-How to read it: a **subset** is a part, which may also be nobody or everybody. "Exactly if" says two things, that the three conditions are enough and that none may be missing. $A\mathbf x=\mathbf b$ is the short way to write a system of equations, with the right sides collected in $\mathbf b$.
+How to read it: a **subset** is a part, which may also be nobody or everybody. "Exactly if" says two things, that the three conditions are enough and that none may be missing. If conditions 2 and 3 hold, $U$ is **closed** under sums and multiples, as we said in the first tale. $A\mathbf x=\mathbf b$ is the short way to write a system of equations, with the right sides collected in $\mathbf b$.
 
 ## Alice's notebook
 
@@ -159,6 +159,6 @@ How to read it: a **subset** is a part, which may also be nobody or everybody. "
 
 ## History notes
 
-**The square in the engraving.** In the corner of his engraving *Melencolia I*, Albrecht Dürer placed a table of four rows and four columns with the numbers from $1$ to $16$. Each row, each column and both diagonals have the sum $34$, and the two numbers in the middle of the bottom row, $15$ and $14$, give the year, 1514. It is said to be the first magic square that was seen in Europe. Dürer surely did not think of kingdoms. But if one drops the rule that the numbers must be $1$ to $16$, the tables with equal lines are a subspace, and his square lives in it.
+**The square in the engraving.** In the corner of his engraving *Melencolia I*, Albrecht Dürer placed a table of four rows and four columns with the numbers from $1$ to $16$. Each row, each column and both diagonals have the sum $34$, and the two numbers in the middle of the bottom row, $15$ and $14$, give the year, 1514. Dürer surely did not think of kingdoms. But if one drops the rule that the numbers must be $1$ to $16$, the tables with equal lines are a subspace, and his square lives in it.
 
 *Source: "Albrecht Dürer", MacTutor History of Mathematics Archive, and "Dürer's Magic Square", Wolfram MathWorld.*

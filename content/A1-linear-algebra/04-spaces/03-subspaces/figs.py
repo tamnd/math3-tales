@@ -19,18 +19,18 @@ TEXT = {
                 'Three parallel floors with two arrows to the middle one and their sum to the top one',
                 'Three drawings of the plane: a point, some lines through zero, and all of it', 'Six steps from ten laws to the subspaces of the plane']),
     'vi': dict(
-        land='thế giới V', small='vương quốc U', page=['trang bốn mươi:', 'một người dân'], gates=['Vector không?', 'Tổng?', 'Bội?'], ask=['0 có trong U?', 'u + v có trong U?', 'av có trong U?'],
-        part='phần U của V', ok='không gian con', back='một lần hỏng: trả lại', cases=['hai con phố', 'góc phần tư', 'hình tròn', 'đường x + y = 1'],
+        land='thế giới V', small='vương quốc U', page=['trang bốn mươi:', 'một người dân'], gates=['Vector 0?', 'Tổng?', 'Bội?'], ask=['0 có trong U?', 'u + v có trong U?', 'av có trong U?'],
+        part='phần U của V', ok='không gian con', back='trượt một cổng: trả lại', cases=['hai con phố', 'góc phần tư', 'hình tròn', 'đường x + y = 1'],
         why=['tổng ở ngoài', 'bội ở ngoài', 'bội ở ngoài', '0 ở ngoài'], meadow='(1; 1)',
-        clubs=['Hội của Alice: không bánh', 'Hội của Oliver: một bánh'], good='là hội viên', bad='hai bánh: phải ra', floors=['x + y + z = 0', 'x + y + z = 1', 'x + y + z = 2'],
+        clubs=['Câu lạc bộ của Alice: không bánh', 'Câu lạc bộ của Oliver: một bánh'], good='là hội viên', bad='hai bánh: phải ra', floors=['x + y + z = 0', 'x + y + z = 1', 'x + y + z = 2'],
         zero='0', sum='tổng', sub='không gian con', nosub='không phải không gian con', kinds=['điểm 0', 'đường thẳng qua 0', 'cả mặt phẳng'],
-        road=[('Một phần của V', 'có là thế giới?'), ('Mười điều luật', 'phần lớn có sẵn'), ('Ba cái cổng', 'số không, tổng, bội'),
+        road=[('Một phần của V', 'có là thế giới?'), ('Mười điều luật', 'phần lớn có sẵn'), ('Ba cái cổng', 'vector-không, tổng, bội'),
               ('Một ví dụ hỏng', 'đủ để từ chối'), ('Vế phải bằng 0', 'luôn là không gian con'), ('Mặt phẳng', 'điểm, đường, tất cả')],
         titles=['Bản đồ một nước lớn, bên trong có một nước nhỏ, và một nước nhỏ hơn nữa chỉ có một ông vua', 'Ba cái cổng nối nhau, có lối ra cho hồ sơ bị trả lại',
                 'Hai con phố, một góc phần tư, một hình tròn và một đường thẳng lệch, mỗi hình có một mũi tên ra ngoài',
                 'Hai hội viên không bánh và tổng của họ, hai hội viên một bánh và tổng có hai bánh',
                 'Ba tầng song song, hai mũi tên lên tầng giữa và tổng của chúng lên tầng trên',
-                'Ba hình vẽ mặt phẳng: một điểm, vài đường thẳng qua điểm không, và tất cả', 'Sáu bước từ mười điều luật đến các không gian con của mặt phẳng']),
+                'Ba hình vẽ mặt phẳng: một điểm, vài đường thẳng qua điểm 0, và tất cả', 'Sáu bước từ mười điều luật đến các không gian con của mặt phẳng']),
 }
 
 
@@ -68,8 +68,8 @@ def atlas(t, num):
 def gates(t, num):
     s = Sheet(700, 250)
     xs = [190, 330, 470]
-    s.rect(14, 74, 104, 60, SAND, INK, r=9)
-    s.text(66, 110, t['part'], size=15, bold=True)
+    s.rect(6, 74, 114, 60, SAND, INK, r=9)
+    s.text(63, 110, t['part'], size=14, bold=True)
     s.arrow(122, 104, xs[0] - 38, 104, INK)
     for k, x in enumerate(xs):
         s.rect(x - 34, 54, 14, 86, '#b9a98a', INK, r=2)
@@ -79,11 +79,11 @@ def gates(t, num):
         s.text(x, 28, t['gates'][k], bold=True)
         s.text(x, 162, t['ask'][k], size=14)
         s.arrow(x, 172, x, 204, RED, 2, '5 4')
-        s.arrow(x + 38, 104, (xs[k + 1] - 38 if k < 2 else 558), 104, INK)
+        s.arrow(x + 38, 104, (xs[k + 1] - 38 if k < 2 else 552), 104, INK)
     s.line(xs[0] - 60, 210, xs[2] + 60, 210, RED, 2)
     s.text(330, 234, t['back'], size=15)
-    s.rect(562, 74, 126, 60, BLUE, INK, r=9, opacity=.18)
-    s.text(625, 110, t['ok'], bold=True)
+    s.rect(556, 74, 138, 60, BLUE, INK, r=9, opacity=.18)
+    s.text(625, 110, t['ok'], bold=True, size=15)
     return s
 
 
@@ -110,6 +110,7 @@ def refused(t, num):
             s.arrow(x0, y0, x0 + u, y0 - .45 * u, INK, 3)
         else:
             s.line(x0 - 1.1 * u, y0 - 2.1 * u, x0 + 2.1 * u, y0 + 1.1 * u, BLUE, 5)
+            s.arrow(x0, y0, x0 + u, y0, INK, 3)
             s.dot(x0, y0, ORANGE, 7)
         s.text(x0, 30, t['cases'][k], size=15, bold=True)
         s.text(x0, 256, t['why'][k], size=15)
