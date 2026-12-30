@@ -2,7 +2,7 @@
 from fractions import Fraction as F
 
 EDGE, TOP = 100, 1250                                                            # the first ridge: 100 m long, the last point is missing
-FLAGS = [F(1), F(1, 10), F(1, 100), F(1, 1000)]                                  # metres from the edge at two, three, four and five o'clock
+FLAGS = [F(1), F(1, 2), F(1, 10), F(1, 1000)]                                  # metres from the edge at two, three, four and five o'clock
 PEBBLES = [F(95, 100), F(3999, 1000), F(97, 100), F(39995, 10000), F(98, 100), F(39997, 10000)]
 
 
@@ -32,7 +32,7 @@ def area(x):
 
 
 if __name__ == '__main__':
-    assert ridge(0) == 1200 and [ridge(EDGE - d) for d in FLAGS] == [F('1249.5'), F('1249.95'), F('1249.995'), F('1249.9995')]
+    assert ridge(0) == 1200 and [ridge(EDGE - d) for d in FLAGS] == [F('1249.5'), F('1249.75'), F('1249.95'), F('1249.9995')]
     assert all(ridge(EDGE - d / 2) > ridge(EDGE - d) for d in FLAGS) and ridge(100) == TOP
     assert sunk(50) == 1240 and all(sunk(50 + F(1, k)) < sunk(50 + F(1, 2 * k)) < 1250 for k in range(1, 500))
     assert (wall(1), wall(F(1, 10)), wall(F(1, 1000)), wall(F(1, 100000))) == (100, 1000, 100_000, 10_000_000)

@@ -5,25 +5,25 @@ from sums import PEBBLES, crest, ridge, wall
 TEXT = {
     'en': dict(
         whole='the whole ridge', last='the last metre', m='metres from the beginning', y='height (m)', gone='missing', ceil='ceiling 1,250', roof='the sunk stone', nap='the wall on the napkin',
-        km='kilometres from the end', peak='peak: 1,240', noend='no value at 0', one='near 1 km', four='near 4 km', kx='place (km)', M='M = 1,300', hc='if h(c) were 4 m lower', band='2 m up and down',
+        km='kilometres from the end', peak='peak: 1,240', noend='no value at 0', one='near 1 km', four='near 4 km', kx='place (km)', M='M = 1,300', hc='if h(c) were 4 m below M', under='below M', band='2 m up and down',
         pebbles='pebbles must lie higher than this', stretch='stretch around c', top='top', end='end', low='lowest', kbeg='kilometres from the beginning', strip='all heights', big='M', small='m',
         road=[('Lowest ceiling M', 'maybe nobody touches it'), ('Pebble n', 'less than 1/n below M'), ('They crowd', 'at one place c'),
               ('c is there', 'because both ends are'), ('No jump at c', 'so h(c) = M'), ('Still open', 'how many? where?')], comma=','),
     'vi': dict(
         whole='cả sống núi', last='mét cuối cùng', m='khoảng cách từ điểm đầu (m)', y='độ cao (m)', gone='bị mất', ceil='trần 1250', roof='hòn đá bị sụt', nap='bức tường trên khăn giấy',
-        km='khoảng cách đến đầu tường (km)', peak='đỉnh: 1240', noend='tại 0 không có giá trị', one='gần kilômét 1', four='gần kilômét 4', kx='chỗ đặt (km)', M='M = 1300', hc='nếu h(c) thấp hơn 4 m', band='lên xuống 2 m',
+        km='khoảng cách đến đầu tường (km)', peak='đỉnh: 1240', noend='tại 0 không có giá trị', one='gần kilômét 1', four='gần kilômét 4', kx='chỗ đặt (km)', M='M = 1300', hc='nếu h(c) dưới trần 4 m', under='dưới M', band='lên xuống 2 m',
         pebbles='sỏi phải nằm cao hơn mức này', stretch='quãng quanh c', top='đỉnh', end='đầu mút', low='thấp nhất', kbeg='khoảng cách từ điểm đầu (km)', strip='mọi độ cao', big='M', small='m',
         road=[('Trần thấp nhất M', 'có khi không ai chạm'), ('Viên sỏi số n', 'dưới M chưa đến 1/n'), ('Sỏi dồn đông', 'về một chỗ c'),
               ('c có thật', 'vì đường đủ hai đầu'), ('Không nhảy bậc', 'nên h(c) = M'), ('Còn để ngỏ', 'mấy chỗ? ở đâu?')], comma=''),
 }
-TEXT['en']['titles'] = ['Left: a ridge that rises to a missing end point at 1,250 metres. Right: its last metre with a flag at 1 metre and a flag at 10 centimetres from the edge',
+TEXT['en']['titles'] = ['Left: a ridge that rises to a missing end point at 1,250 metres. Right: its last metre with flags at 1 metre, 50 centimetres and 10 centimetres from the edge',
                         'Left: a roof whose peak point lies 10 metres deeper. Right: a curve that rises without end toward a missing point',
                         'Two enlarged pieces of the ridge. Pebbles 1, 3 and 5 come close to 1 kilometre, pebbles 2, 4 and 6 to 4 kilometres',
                         'A dashed ceiling M. Four metres below it a point c, a band around its height, and the piece of the path in the band. The pebbles must lie above the band',
                         'The ridge with a rounded top at 1 kilometre, a hollow at 3 kilometres and an end at 4 kilometres that is as high as the top',
                         'Lines go from the ridge to a vertical strip that reaches from 1,100 to 1,300',
                         'Six boxes: lowest ceiling, pebble n, they crowd, c is there, no jump, what is still open']
-TEXT['vi']['titles'] = ['Bên trái: một sống núi dốc lên đến điểm cuối bị mất ở 1250 mét. Bên phải: mét cuối cùng, có một lá cờ cách mép 1 mét và một lá cờ cách mép 10 xentimét',
+TEXT['vi']['titles'] = ['Bên trái: một sống núi dốc lên đến điểm cuối bị mất ở 1250 mét. Bên phải: mét cuối cùng, với ba lá cờ cách mép 1 mét, 50 xentimét và 10 xentimét',
                         'Bên trái: một mái nhà có điểm trên đỉnh nằm thấp hơn 10 mét. Bên phải: một đường cong lên cao mãi về phía một điểm bị thiếu',
                         'Hai mẩu sống núi phóng to. Các viên sỏi 1, 3, 5 đến gần kilômét 1, các viên 2, 4, 6 đến gần kilômét 4',
                         'Trần M là đường nét đứt. Thấp hơn bốn mét là điểm c, một dải quanh độ cao của c và khúc đường nằm trong dải. Sỏi phải nằm cao hơn dải',
@@ -135,7 +135,8 @@ def bet(t, num):
     s.dot(*at(350, -4), INK, 7)
     s.text(350, at(0, -4)[1] + 28, 'c', italic=True, bold=True)
     s.text(212, at(0, -2)[1] + 24, t['hc'], at='start', bold=True)
-    for h, words in ((-2, '−2'), (-4, '−4'), (-6, '−6')):
+    s.text(184, at(0, -2)[1] - 14, t['under'], at='end', size=15)
+    for h, words in ((-2, '2 m'), (-4, '4 m'), (-6, '6 m')):
         s.line(190, at(0, h)[1], 200, at(0, h)[1], INK, 1.5)
         s.text(184, at(0, h)[1] + 5, words, at='end', size=15)
     s.text(512, at(0, -4)[1] + 40, t['band'], at='start', size=15)

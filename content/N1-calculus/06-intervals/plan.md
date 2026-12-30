@@ -20,8 +20,8 @@ The path of 6.1 and 6.4 is 3,200 m long on the map, with a post each 50 m. It is
 | 6.2 | A polynomial of odd degree has a real root, because far away its first term is stronger than all the others | One can always find an equation that never is 0 | The shouting match in $x^3-10x^2-5$ |
 | 6.2 | On a round walk two places half a round apart have the same height | This needs a symmetrical path | The Sunday round of 4 km |
 | 6.3 | A maximum is a value that is taken. A supremum is only a lowest ceiling | Each set of heights has a highest one | The flag and the ridge whose last stone has fallen |
-| 6.3 | On a closed interval a continuous function has a maximum and a minimum | One only has to go up | Three ridges without a highest point, one for each missing condition |
-| 6.3 | The reason: better and better places crowd at one place of the path, and its height can only be the ceiling | The best place is at the end of the list | Pebbles on the path |
+| 6.3 | On a closed interval a continuous function has a maximum and a minimum | One only has to go up | Two ridges behind the hut and one on a napkin, all without a highest point: an end is missing, the height jumps, there is no ceiling |
+| 6.3 | The reason: better and better places crowd at one place of the path, and its height can only be the ceiling | The best place is at the end of the list | Pebbles on the third ridge behind the hut |
 | 6.3 | The theorem gives a place, not its address and not only one. Ends count too | The highest point is a rounded top | The path with two highest places, one at its end, and a flag cut in two |
 | 6.3 | The heights fill one closed interval from the lowest to the highest | There can be a gap in the heights | A wall with a strip of paint |
 | 6.4 | Continuous: first the place, then the rope. Uniformly continuous: first the rope, then the place | The order of two moves is a matter of taste | Height signs from a shop that sells rope of one length only |
