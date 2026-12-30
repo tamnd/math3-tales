@@ -68,3 +68,4 @@ A1, Chapter 11, sections 11.1 to 11.6 and the workshop. This page is for writers
 | The sapling in 11.4 | The same heights in the weeks 1560 to 1564 of the observatory |
 | The telegram | The dome is a half circle at five places. The battlement has 12 places |
 | The letter | x + y = 2 and x + 1.001y = 2.001, corrected to 2.002. The crossing goes from (1, 1) to (0, 2) |
+| The workshop | The sapling without its fifth Sunday: the straight line says 6.5, the flat line 3.75, one bend 5.25, two bends 0. Coins at 9, 12, 15, 18, 21 have the mean 15, with the last coin at 26 the mean 16 |
