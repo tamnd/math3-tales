@@ -7,7 +7,7 @@ by: "Bác Rennagrun, khi được hỏi về những lần làm hỏng"
 
 Bác Rennagrun xin lỗi viên gạch, lật ngửa lên, rồi đọc cái tên ở mặt dưới. Hóa ra là ông chủ lò bánh mì.
 
-Ở Vùng Đồi Chuông, mỗi năm mỗi làng mở hội nhảy một lần, mà muốn nhảy thì phải có sàn. Vậy là mỗi người trong làng góp một viên gạch vuông, mặt dưới ghi tên mình, rồi bác Rennagrun đem lát. Bác là thợ lát sàn, chừng sáu mươi tuổi, hai đầu gối quần vá da, gặp ai cũng xin lỗi: xin lỗi người, xin lỗi gạch, xin lỗi cả con mèo. Lệ làng thì nghiêm lắm. Phải có hai sàn, cả hai đều vuông, một sàn cho người nhảy và một sàn cho ban nhạc. Không được cắt viên nào, cũng không được bỏ viên nào lại trên xe, vì mỗi viên là một con người.
+Ở Đồi Chuông, mỗi năm mỗi làng mở hội nhảy một lần, mà muốn nhảy thì phải có sàn. Vậy là mỗi người trong làng góp một viên gạch vuông, mặt dưới ghi tên mình, rồi bác Rennagrun đem lát. Bác là thợ lát sàn, chừng sáu mươi tuổi, hai đầu gối quần vá da, gặp ai cũng xin lỗi: xin lỗi người, xin lỗi gạch, xin lỗi cả con mèo. Lệ làng thì nghiêm lắm. Phải có hai sàn, cả hai đều vuông, một sàn cho người nhảy và một sàn cho ban nhạc. Không được cắt viên nào, cũng không được bỏ viên nào lại trên xe, vì mỗi viên là một con người.
 
 Làng mười ba người thì dễ chịu: chín viên cho người nhảy, bốn viên cho ban nhạc. Nhưng gạch của làng mười một người đã nằm ngổn ngang trên bãi cỏ từ sáu giờ sáng. Lát chín viên và một viên thì ông chủ lò bánh phải ngồi lại trên xe. Lát bốn viên và bốn viên thì ba người phải ngồi lại, trong đó có cả ông trưởng làng.
 
