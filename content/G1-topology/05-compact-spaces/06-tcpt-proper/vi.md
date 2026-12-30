@@ -1,6 +1,8 @@
 ---
 title: Những cỗ máy đưa sách về nhà
 form: 2
+quote: "Xin quý vị đứng thành một đường thẳng. À, quý vị vốn là đường thẳng rồi."
+by: "Thông báo trên cửa thư viện, chín giờ rưỡi"
 ---
 
 Bốn cỗ máy thì chỉ một cỗ lúc nào cũng đưa được sách về nhà, và tối đầu tiên chẳng ai đoán nổi là cỗ nào. Cả bốn đứng dưới hầm thư viện và làm cùng một việc. Trên đường thẳng vô tận, ở mỗi con số có một độc giả. Độc giả ở $x$ ném một cuốn sách vào máy, và máy đặt cuốn ấy lên kệ ở chỗ $f(x)$. Cái kệ cũng là một đường thẳng vô tận.

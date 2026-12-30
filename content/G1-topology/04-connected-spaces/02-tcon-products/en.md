@@ -1,6 +1,8 @@
 ---
 title: The Organ with Endless Stops
 form: 2
+quote: "I have checked five rods, and I trust the rest. There are rather a lot of them."
+by: "The kind inspector, going home at four"
 ---
 
 The builder of the chapel organ had been paid by the rod, and nobody had written into the contract when he had to stop. So the row of rods runs along the wall, leaves the chapel by a hole that was made for it, crosses the garden, and has not ended yet at the horizon. Each rod, or stop, as organists say, can be pushed down or pulled up to any height, and the sound changes with it. The King sat on the bench and played with both hands and one elbow. Alice liked it, and the pigeons did not.

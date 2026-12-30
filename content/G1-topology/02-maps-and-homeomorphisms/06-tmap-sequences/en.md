@@ -1,6 +1,8 @@
 ---
 title: The Ant That Arrived
 form: 2
+quote: "I am nearly there, and I intend to stay that way."
+by: "The first ant, at stop eighty"
 ---
 
 There was one lump of sugar left, and an ant had seen it first. It lay on Weyla's long table, beyond the cup, the ring and the doll's house, and the ant set out for it from exactly one metre away. The professor needed the lump for his tea. But he was a fair man, and he said that he would not take it from an ant who was about to arrive.

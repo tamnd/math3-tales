@@ -1,6 +1,8 @@
 ---
 title: Two Readers on One Chair
 form: 2
+quote: "I went one way along one bench and arrived at two gentlemen. I blame the bench."
+by: "The bookworm, to the librarian"
 ---
 
 The whispering was about lamps. In the reading room of Topolia anybody may ask for a lamp of his own, and the light of such a lamp is an **open set**: whoever sits in it has a little light on all sides, and the edge itself is dark already. The gentleman on chair 2 was reading a ghost story and liked it gloomy. The lady on chair 5 was reading a cookery book and liked to see the pudding. Neither wanted to be disturbed by the other's light.

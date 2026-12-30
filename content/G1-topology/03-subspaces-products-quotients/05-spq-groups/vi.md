@@ -1,6 +1,8 @@
 ---
 title: Vương quốc của những phép đối xứng
 form: 2
+quote: "Đã qua tay Oliver sửa. Nay chỉ mười hai giờ nhiều gấp đôi, không tính thêm tiền."
+by: "Nhãn trên chiếc đồng hồ mất mũi kim"
 ---
 
 Trong tiệm đồng hồ, lúc ấy là chín giờ mười lăm, là đúng trưa, và cũng là bốn giờ kém hai mươi, tùy bạn đứng ở góc nào. Người thợ đồng hồ từ lâu đã thôi hỏi giờ mấy cái đồng hồ. Muốn biết mấy giờ, ông thò đầu ra cửa sổ gọi sang tiệm bánh mì.

@@ -1,6 +1,8 @@
 ---
 title: Chiếc cốc cũng là chiếc nhẫn
 form: 2
+quote: "Cần bán: nhẫn một chiếc, còn như mới. Đựng vừa một phần tư lít trà."
+by: "Mục rao vặt, báo chiều Topolia"
 ---
 
 Hôm thứ Ba, ăn sáng xong được một lúc, Oliver đính hôn với một chiếc cốc. Cậu chỉ định xem ngón tay mình có chui lọt quai cốc không. Lọt, đến đốt ngón tay rồi quá thêm một chút, và sau đó thì không rút ra được nữa. Cậu còn đang kéo thì hàng xóm từ ngoài đường ùa vào, bắt bàn tay còn rảnh của cậu và chúc mừng cậu có nhẫn.

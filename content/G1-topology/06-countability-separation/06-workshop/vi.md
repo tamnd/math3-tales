@@ -1,6 +1,8 @@
 ---
 title: Ba vỏ bao diêm và một cây bút chì
 form: 2
+quote: "Cần thêm một khu phố mở. Yêu cầu: hòa thuận với các khu đang có."
+by: "Thẻ cài trên thành phố ba vỏ bao diêm"
 ---
 
 Sáng thứ Hai, các thành phố ra về, mỗi nơi một cỗ xe. Chỉ còn số 2 ở lại trên bệ. Nó bé đến nỗi bác đánh xe bỏ sót.

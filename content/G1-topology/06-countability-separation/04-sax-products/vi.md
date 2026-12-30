@@ -1,6 +1,8 @@
 ---
 title: Lá thư đến quá sớm
 form: 2
+quote: "Ông Pell không có nhà. Ông ấy còn chưa có ở đâu cả."
+by: "Người vợ trẻ ở nhà số 5"
 ---
 
 Lá thư đến đúng phố, đúng nhà, chỉ có điều sớm mất bốn mươi năm.

@@ -1,6 +1,8 @@
 ---
 title: Hộp chữ cái bị uốn cong
 form: 2
+quote: "Tôi có làm gì đâu. Tôi chỉ ngồi xuống thôi mà."
+by: "Cây đàn piano, lời tự bào chữa"
 ---
 
 Bác đánh xe bảo cây đàn piano thì hỏng mất ít nhiều, còn mấy chữ cái chẳng hề hấn gì. Bác mở hộp ra. Trong hộp có bảy mẩu dây thép, mẩu nào trông cũng như vừa bị một cây đàn ngồi lên ba ngày.

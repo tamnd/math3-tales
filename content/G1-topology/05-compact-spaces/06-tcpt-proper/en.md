@@ -1,6 +1,8 @@
 ---
 title: The Machines That Bring the Books Home
 form: 2
+quote: "Please stand in a line. I see that you already are one."
+by: "Notice on the library door, half past nine"
 ---
 
 Only one of the four machines could be trusted to bring the books home, and on the first evening nobody would have guessed which. They stood in the cellar of the library, and all four had the same work. On the endless line lives one reader at each number. The reader at $x$ throws a book into the machine, and the machine puts it on the shelf at the place $f(x)$. The shelf is an endless line too.

@@ -1,6 +1,8 @@
 ---
 title: Cắt đôi một chiếc vòng
 form: 2
+quote: "Ta chỉ lấy có một vòng. Vòng kia tự đi theo đấy chứ."
+by: "Mèo Euclid, trên rèm cửa"
 ---
 
 "Hai," Oliver nói. "Cắt đôi một thứ thì được hai thứ."

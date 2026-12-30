@@ -1,6 +1,8 @@
 ---
 title: The Gate That Was Open and Closed
 form: 2
+quote: "I am only disturbing the smallest closed set that contains me."
+by: "The trumpeter, in reply to a complaint"
 ---
 
 Three people had painted the sign on Margaret's garden gate, and no two of them were on speaking terms. The first had written OPEN, the second CLOSED. The third was a lover of peace, and overnight he had added an AND between the two words.

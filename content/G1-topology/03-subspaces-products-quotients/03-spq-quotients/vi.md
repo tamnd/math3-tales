@@ -1,6 +1,8 @@
 ---
 title: Những địa điểm trở thành một
 form: 2
+quote: "Tôi gác hai trạm mà chỉ có một cái ghế. Xưa nay vẫn đủ ngồi."
+by: "Viên hải quan duy nhất của vương quốc"
 ---
 
 Có một vương quốc mà trên bản đồ thấy hai trạm hải quan, còn ngoài đời chỉ có một viên hải quan. Ông không hề phải làm việc quá sức. Trạm phía tây và trạm phía đông là cùng một trạm, nên khi ông ngồi xuống ở trạm này thì cũng là đã ngồi xuống ở trạm kia.

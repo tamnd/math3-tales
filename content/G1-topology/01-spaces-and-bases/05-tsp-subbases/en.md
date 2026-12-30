@@ -1,6 +1,8 @@
 ---
 title: Wishes Taken in Any Condition
 form: 2
+quote: "After you. No, I insist. After all of you."
+by: "The lady with the folding chair"
 ---
 
 Oliver and Alice brought the scraps to the office in a wheelbarrow. In Topolia whoever wants a new list of districts has to apply for it there, and the builder had enough to do with his wheel. A queue stood at the door. At the counter there was nobody. There was a notice: *Wishes are taken in any condition.*

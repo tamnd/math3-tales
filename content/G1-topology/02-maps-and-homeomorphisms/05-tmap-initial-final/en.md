@@ -1,6 +1,8 @@
 ---
 title: The Island without Open Sets
 form: 2
+quote: "Soup is served over the fence until my brother gets a better topology."
+by: "Notice at house s"
 ---
 
 The letter came from an island which had four houses, two lighthouses, and no open sets at all. The keeper of the lighthouses had written it. He had the houses in good order, he wrote, and the lamps too. But he could not tell any visitor whether a walk on the island was continuous, for nobody had ever written the list. Would the ladies and gentlemen be so kind as to send one, and if possible not a dear one?

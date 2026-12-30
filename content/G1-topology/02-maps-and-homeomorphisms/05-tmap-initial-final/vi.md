@@ -1,6 +1,8 @@
 ---
 title: Hòn đảo chưa có tập mở
 form: 2
+quote: "Canh tạm chuyền qua hàng rào, chờ em trai tôi kiếm được tô pô khá hơn."
+by: "Giấy dán ở nhà s, chữ của bà chị"
 ---
 
 Lá thư đến từ một hòn đảo có bốn ngôi nhà, hai ngọn hải đăng, và chẳng có lấy một tập mở. Người viết là ông gác đèn. Nhà cửa ông trông coi đâu ra đấy, ông viết, đèn đóm cũng vậy. Nhưng khách đến hỏi một cuộc đi dạo trên đảo có liên tục không thì ông chịu, vì chưa ai viết ra bản danh sách. Kính mong quý vị gửi cho một bản, và nếu được thì loại rẻ thôi.

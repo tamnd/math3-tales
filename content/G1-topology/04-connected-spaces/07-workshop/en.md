@@ -1,6 +1,8 @@
 ---
 title: The King Cannot Sleep
 form: 2
+quote: "Lost: one point. It has no length, no width and no other distinguishing marks."
+by: "Professor Abel, note on the kitchen door"
 ---
 
 At eleven at night the King came down to the kitchen in his dressing gown, because he could not stop thinking about string. Alice and Oliver were there already. Professor Abel had taken the sugar tongs to pieces and was looking for the point that was missing.

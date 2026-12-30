@@ -1,6 +1,8 @@
 ---
 title: The Shop That Sold No Ruler
 form: 2
+quote: "A ruler? With pleasure, sir. And how long would you like your metre to be?"
+by: "The shopkeeper beside the station"
 ---
 
 The shop beside the station sold forty kinds of string, and no ruler. Alice and Oliver had come to Topolia for the summer, and their train had just left again without them. Professor Abel had written that he had taken a house in the garden district. Oliver wanted to know how far that was, and for this he needed a map and a ruler.

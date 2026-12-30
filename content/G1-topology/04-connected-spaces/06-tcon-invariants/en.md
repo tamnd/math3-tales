@@ -1,6 +1,8 @@
 ---
 title: The Box of Bent Letters
 form: 2
+quote: "I changed nothing that matters. I only sat down."
+by: "The piano, in its own defence"
 ---
 
 The piano had suffered, said the carter, but the letters were safe. He opened the box. In it lay seven pieces of wire, and each of them looked as if a piano had sat on it for three days.

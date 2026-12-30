@@ -1,6 +1,8 @@
 ---
 title: Cửa hàng không bán thước
 form: 2
+quote: "Thước kẻ à? Có ngay. Thế cháu muốn một mét dài chừng nào?"
+by: "Bà chủ tiệm cạnh nhà ga"
 ---
 
 Cửa hàng bên cạnh nhà ga bán bốn mươi loại dây, nhưng không có lấy một cây thước. Alice và Oliver đến Topolia nghỉ hè, và đoàn tàu chở hai bạn vừa chạy đi mất. Giáo sư Abel viết thư bảo rằng ông đã thuê một ngôi nhà ở khu Vườn. Oliver muốn biết từ đây đến đó bao xa, nên cậu cần một tấm bản đồ và một cây thước.

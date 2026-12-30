@@ -1,6 +1,8 @@
 ---
 title: The King Cuts a Ribbon
 form: 2
+quote: "I know all the islands by heart, or a little below it."
+by: "The gull that ate the list"
 ---
 
 A gull had eaten the list of the islands. It sat on the rail of the royal ship and looked so satisfied that the list must have been complete. The King, who owned everything that stuck out of this part of the sea, no longer knew how many things that was. So Oliver was sent up the mast to count. He shouted down that he saw seven. Alice, who had rowed about in the dinghy, had counted five, and she had touched them all.

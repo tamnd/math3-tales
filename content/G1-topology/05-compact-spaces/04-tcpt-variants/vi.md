@@ -1,6 +1,8 @@
 ---
 title: Ba mẩu giấy trong nắp vali
 form: 2
+quote: "Xin đừng chen nữa. Trong này đã có những hai chiếc rồi."
+by: "Đôi giày trong hộp số 5"
 ---
 
 Phép thử nhanh hơn đã nằm ngay trước mắt ông Bernard suốt bốn mươi năm. Trong nắp vali có một cái túi nhỏ để đựng cà vạt. Ông Bernard không có cà vạt nên chưa bao giờ ngó vào. Alice thì ngó, và cô tìm thấy ba mẩu giấy, nét mực đã phai, của một người thủ thư đời trước. Mẩu nào cũng hứa sẽ cho biết một thế giới có xếp được vào vali hay không, và hai trong ba mẩu chẳng cần đến ông khách với đống thảm của ông ta.

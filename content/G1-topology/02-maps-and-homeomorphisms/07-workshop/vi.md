@@ -1,6 +1,8 @@
 ---
 title: Chiếc bàn sau bữa tối
 form: 2
+quote: "Lấy một chữ E. Uốn thành chữ T. Nướng cho vàng đều."
+by: "Sách nấu ăn của bà Weyla, chương chữ cái"
 ---
 
 Những thứ sau đây trên bàn của bà Weyla thì không được ăn: chiếc cốc, chiếc nhẫn, quả bóng, ngôi nhà búp bê, bột nhào khi còn sống, và chữ X, vì làm xong thí nghiệm thứ nhất bà muốn lấy lại. Những thứ khác đều ăn được, và chẳng còn lại gì.

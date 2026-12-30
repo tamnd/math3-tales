@@ -1,6 +1,8 @@
 ---
 title: Cây đàn ống có vô số thanh kéo
 form: 2
+quote: "Tôi đã xem năm thanh, còn lại tôi tin cả. Chỗ còn lại hơi nhiều."
+by: "Ông thanh tra dễ tính, bốn giờ đã về"
 ---
 
 Người làm cây đàn ống trong nhà nguyện được trả công theo số thanh kéo, mà trong giao kèo lại quên ghi làm đến bao nhiêu thì thôi. Thế là dãy thanh kéo chạy dọc bức tường, chui ra ngoài qua một cái lỗ đục riêng, băng qua khu vườn, đến tận chân trời vẫn chưa hết. Mỗi thanh kéo lên hay đẩy xuống được đến độ cao tùy ý, và tiếng đàn đổi theo. Nhà vua ngồi trên ghế đàn, chơi bằng hai tay và một khuỷu tay. Cô bé Alice thấy hay, còn lũ bồ câu thì không.

@@ -1,6 +1,8 @@
 ---
 title: Người đưa thư biến mất
 form: 2
+quote: "Tôi chưa bao giờ đến nhà số ba trễ. Tôi đã đến nhà số ba bao giờ đâu."
+by: "Người đưa thư thứ hai, trả lời khiếu nại"
 ---
 
 Ở nhà bà Weyla, muốn ngồi xuống đâu cũng phải hỏi trước, vì thứ gì cũng có thể là một mô hình. Chiếc ghế để chân là tòa thị chính. Đĩa đựng bơ là bản thiết kế một bể bơi, và ngay sáng đầu tiên Oliver đã phết mứt lên một mái nhà. Bà Weyla là kiến trúc sư, em gái bà Clara làm đèn, và ba người khách đang trọ nhà bà là Alice, Oliver và giáo sư Abel. Bà cũng có mái tóc hoa râm như chị, móng tay lúc nào cũng dính đất sét, và bà ít nói đến mức mỗi lần bà mở miệng cả nhà đều quay lại nhìn.

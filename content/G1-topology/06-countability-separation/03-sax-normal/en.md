@@ -1,6 +1,8 @@
 ---
 title: The Blacksmiths and the Astronomers
 form: 2
+quote: "We have nothing in common with the blacksmiths, and we should like a fence round it."
+by: "The astronomers, to the postmaster"
 ---
 
 The blacksmiths of Topolia begin work at six in the morning, the astronomers go to bed at six in the morning, and that is the whole trouble.

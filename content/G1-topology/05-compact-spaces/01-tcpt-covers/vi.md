@@ -1,6 +1,8 @@
 ---
 title: Một nghìn tấm thảm và một mi-li-mét hở
 form: 2
+quote: "Chứa vừa hai áo sơ mi, một đôi giày và vô số điểm. Áo xin gấp gọn."
+by: "Nhãn dán trong vali"
 ---
 
 Thư viện của ông Bernard có mười một nghìn cuốn sách và một chiếc vali, vậy mà khách xếp hàng là vì chiếc vali. Vali màu nâu, có hai cái khóa đồng, xếp được hai cái áo sơ mi với một đôi giày là chật. Vậy mà khách cứ khệ nệ mang cả một thế giới đến quầy, nhờ ông xếp hộ vào. Có thế giới xếp vào được. Có thế giới thì không, ngồi cả người lên nắp cũng vô ích. Suốt bốn mươi năm làm thủ thư, ông Bernard ghi lại tất cả vào một bản danh sách.

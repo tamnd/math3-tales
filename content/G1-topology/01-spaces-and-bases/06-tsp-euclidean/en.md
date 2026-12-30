@@ -1,6 +1,8 @@
 ---
 title: The Ruler in Oliver's Pocket
 form: 2
+quote: "The crow says five and I say seven. It is the same town, but the crow does not charge."
+by: "The taxi driver"
 ---
 
 The ruler had been in Oliver's pocket the whole week. It was of wood, thirty centimetres long, with a dent at $17$. He laid it on the counter of the empty office, as one lays down something that one has not stolen but would rather have mentioned earlier.

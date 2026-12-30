@@ -1,6 +1,8 @@
 ---
 title: Thế giới chỉ thiếu một điểm
 form: 2
+quote: "Ruy băng không có đầu nào cả, nên tớ đành buộc hai đầu ở chỗ khác."
+by: "Oliver, tay vẫn còn kéo"
 ---
 
 Cư dân của đường thẳng vô tận gửi đến một tấm bưu thiếp. "Thưa ông, nhà tôi quá dài so với vali của ông. Vậy ít ra tôi có được mang hành lý xách tay không?" Tấm bưu thiếp nằm trên một dải ruy băng chạy xuyên qua cả thư viện, thò ra ngoài cửa sổ phía đông và cửa sổ phía tây, rồi cả hai phía cứ thế đi mãi không dứt. Dải ruy băng này là đường thẳng của mọi con số, và người viết thư sống trên đó, ở đúng số $3$.

@@ -1,6 +1,8 @@
 ---
 title: Two Men in Fog Street
 form: 2
+quote: "I am Alfred. If there is cake in the parcel, I am Wilfred."
+by: "One of the two men in Fog Street"
 ---
 
 For nine years Alfred had been reading Wilfred's letters, and he had become fond of Wilfred's aunt.

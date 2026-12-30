@@ -1,6 +1,8 @@
 ---
 title: Three Stamps and Eight Compartments
 form: 2
+quote: "I have been examined and found to be open. On the left ear."
+by: "Euclid, after crossing the ink pad"
 ---
 
 Weyla had three rubber stamps and a box with eight compartments, and Oliver bet his supper that by evening no compartment would be empty. That was bold, for there was plum tart that night. The professor bet against him, since he too was fond of plum tart.

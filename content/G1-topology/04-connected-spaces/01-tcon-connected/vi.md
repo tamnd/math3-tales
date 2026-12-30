@@ -1,6 +1,8 @@
 ---
 title: Ba tháng vò bản đồ
 form: 2
+quote: "Nước nào tôi cũng ở, miễn là được mang theo đủ hai tay."
+by: "Bác thợ bánh ở trên vạch"
 ---
 
 Sang tháng thứ ba thì không còn ai nhớ tấm thảm trong phòng bản đồ màu gì. Bản đồ vò nát phủ kín thảm, ngập đến đầu gối các nhà địa lý hoàng gia, và người hầu bưng trà vào phải lội. Cung điện Topolia nằm trên một ngọn đồi thấp. Người xây cung điện ghét đường thẳng đến mức lối đi từ cổng vào phải vòng quanh bảy đài phun nước, có một đài còn vòng hai lần. Vì thế cô bé Alice, cậu bé Oliver và giáo sư Abel đến muộn, đầu hơi quay quay, và vừa bước vào thì một tấm bản đồ nữa bay vèo qua tai.

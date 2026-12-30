@@ -1,6 +1,8 @@
 ---
 title: The Tailor Sews the Borders
 form: 2
+quote: "This is milestone 0. Your friend is at milestone 0 too. No, not here."
+by: "The landlord of the blue inn"
 ---
 
 The soup was cold by the time Möbius asked whether anybody still needed the bowls. He had already threaded a needle, so nobody liked to say yes.

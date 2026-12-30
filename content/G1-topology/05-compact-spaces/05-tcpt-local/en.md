@@ -1,6 +1,8 @@
 ---
 title: The World That Lacked One Point
 form: 2
+quote: "The ribbon had no ends, so I tied them somewhere else."
+by: "Oliver, still pulling"
 ---
 
 A resident of the endless line sent a postcard. "Dear Sir, my home is too long for your suitcase. May I at least have some hand luggage?" The postcard lay on a ribbon which ran through the whole library, out of the east window and out of the west window, and on both sides it went on without end. This ribbon was the line of all numbers, and the writer lived on it, at the number $3$.

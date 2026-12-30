@@ -1,6 +1,8 @@
 ---
 title: Một vương quốc bên trong vương quốc
 form: 2
+quote: "Cái gì cũng mở cả, miễn là cậu đến tận nhà mà hỏi."
+by: "Ông thư ký, sau bữa trưa"
 ---
 
 Người ta đi xa thường mua bưu thiếp mang về. Ông Möbius thì mua bản đồ, mỗi thành phố một tấm, miễn là ông đã từng xâu kim ở đó. Ông cất bản đồ trong một chiếc túi da nâu, chung với cây kéo, lọ hồ dán và một cuộn giấy. Ông là thợ may, và mấy hôm nay ông ở chơi nhà giáo sư Abel. Giữa bữa sáng, ông đẩy đĩa bơ sang một bên rồi trải lên bàn tấm bản đồ của cả xứ Topolia.

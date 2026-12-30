@@ -1,6 +1,8 @@
 ---
 title: A Kingdom inside a Kingdom
 form: 2
+quote: "Everything is open, sir, if you ask it at home."
+by: "The clerk at the registry, after lunch"
 ---
 
 Other people bring home postcards. Mr Möbius brought home maps, one from every town in which he had ever threaded a needle, and he carried them in a brown leather bag together with a pair of scissors, a pot of glue and a roll of paper. He was a tailor, and he had come to stay with Professor Abel for a few days. At breakfast he moved the butter to one side and unrolled a map of the whole of Topolia.

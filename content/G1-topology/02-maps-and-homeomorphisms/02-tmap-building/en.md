@@ -1,6 +1,8 @@
 ---
 title: The Machine That Gave Buttons
 form: 2
+quote: "Complaints may be put into the funnel. You will receive a button."
+by: "The machine at the door"
 ---
 
 The machine at the door took Oliver's hat and gave him a button. It did so with great dignity, and it did not say thank you. Oliver, who had only wanted to look round Weyla's shed, held out his umbrella to see whether there had been a mistake. He got a second button, which was exactly like the first.

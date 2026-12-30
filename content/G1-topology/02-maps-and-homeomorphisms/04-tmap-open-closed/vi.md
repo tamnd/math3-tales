@@ -1,6 +1,8 @@
 ---
 title: Ba con dấu và tám ngăn hộp
 form: 2
+quote: "Ta đã được chứng nhận là mở. Dấu đóng rành rành trên tai trái."
+by: "Mèo Euclid, vừa đi ngang hộp mực"
 ---
 
 Bà Weyla có ba con dấu cao su và một chiếc hộp tám ngăn, và Oliver đem bữa tối của mình ra cược rằng đến tối sẽ không ngăn nào trống. Cược như thế là gan lắm, vì tối nay có bánh mận. Giáo sư Abel cược ngược lại, vì ông cũng thích bánh mận.

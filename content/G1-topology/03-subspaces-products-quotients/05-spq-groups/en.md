@@ -1,6 +1,8 @@
 ---
 title: The Kingdom of Symmetries
 form: 2
+quote: "Repaired by Oliver. Now shows twelve o'clock twice as often, at no extra charge."
+by: "Label on a clock without a tip"
 ---
 
 In the clockmaker's shop it was a quarter past nine, noon and twenty to four, depending on where you stood. The clockmaker had given up asking the clocks. When he wanted to know the time, he leaned out of the window and called to the baker.

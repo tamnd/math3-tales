@@ -1,6 +1,8 @@
 ---
 title: Cutting a Ring in Two
 form: 2
+quote: "I took one ring. The other one came of its own accord."
+by: "Euclid, up the curtain"
 ---
 
 "Two," said Oliver. "If I cut a thing in two, I have two things."

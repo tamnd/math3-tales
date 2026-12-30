@@ -1,6 +1,8 @@
 ---
 title: The Flea on the Comb
 form: 2
+quote: "Dear neighbour, you live only a hair away, so please set out early."
+by: "The flea, second invitation"
 ---
 
 The invitation was so small that Professor Abel had to read it to them through the glass of his watch. "Tea at four, for all who live near me." It was signed by a flea, and her address was the harbour fence, last pale, half way up.

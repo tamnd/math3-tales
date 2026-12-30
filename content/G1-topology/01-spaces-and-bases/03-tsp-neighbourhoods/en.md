@@ -1,6 +1,8 @@
 ---
 title: The Walk That Arrived Everywhere
 form: 2
+quote: "Directions: start anywhere in town and stop when there is cake."
+by: "Henry, second draft of the invitation"
 ---
 
 Henry's birthday was at four o'clock, and by six Oliver had been to eleven houses. There were twelve in the town, so the next one had to be right. It was. Henry the astronomer, who had taken a house in Topolia for the summer, stood in the door with a paper crown on his head, and behind him Alice, who had simply followed the smell of cake, was already at her second piece.
