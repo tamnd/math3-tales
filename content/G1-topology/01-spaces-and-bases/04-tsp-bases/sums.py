@@ -45,7 +45,8 @@ def towns(n):
     return sum(all(near[y] <= near[x] for x in points for y in near[x]) for near in product(*choices))
 
 
-COVER = {1: 79, 3: 93, 7: 98}                                 # tiles in a row, and the part of the floor in per cent
+COVER = {1: 79, 3: 93}                                        # tiles in a row, and the part of the floor in per cent
+CORNER = (.16, .08, .04, .02)                                 # radii of tiles in one corner. Each one touches both sides of the floor
 LANE = ('AB', 'B', 'BC', 'D')                                 # the lane of 1.2, by the smallest district of each house
 COUNTS = {1: 1, 2: 4, 3: 29, 4: 355, 5: 6942}
 KNOWN = (1, 1, 4, 29, 355, 6942, 209527, 9535241)             # handbook, section 1.4, for n = 0 to 7
@@ -56,6 +57,8 @@ if __name__ == '__main__':
     for k, part in COVER.items():
         assert abs(covered(k) - part) < .6, (k, covered(k))
         assert all(r <= min(x, y, 1 - x, 1 - y) for x, y, r in round_tiles(k))
+    # a round tile with middle (x, y) stays away from the tip (0, 0) of the corner, since x and y are at least r
+    assert all(hypot(r, r) > 1.4 * r for r in CORNER)
     # two crossing round tiles: a small one round each point of the overlap
     a, b = (0, 0, 1), (1.2, 0, 1)
     for i in range(-50, 170):

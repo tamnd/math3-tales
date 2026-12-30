@@ -1,19 +1,19 @@
 """The seven pictures of G1 1.4, drawn from the tiles in sums.py."""
 from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import COVER, round_tiles
+from sums import CORNER, COVER, round_tiles
 
 GREEN = '#398d76'
 TEXT = {
     'en': dict(
-        tile=['1 tile', '9 tiles', '49 tiles'], part='of the floor', key=['dashed edge: it does not belong to the tile', 'solid edge: it belongs to the tile'],
+        tile=['1 tile', '9 tiles, 1 large and 8 small', 'one corner, enlarged'], part='of the floor', gap='a gap at the tip each time', key='dashed edge: it does not belong to the tile or to the floor',
         lens='overlap: no tile', small='a tile that fits', left='with both ends', right='without ends', share='shared: only 1', room='shared: room enough', none='shared: nothing',
         sq='square tile in a round one', ro='round tile in a square one', point='any point',
         walk=['from the left: never on the tile', 'from the right: on the tile from the first step on'], tile01='the tile from 0 to 1 with 0',
         tops=['indiscrete', 'cofinite', 'usual', 'Sorgenfrey', 'discrete', 'cocountable'], coarse='coarser', fine='finer',
         road=[('Round tiles', 'fill a square floor'), ('A basis', 'two demands'), ('Another box', 'the same districts'),
               ('A register', 'fractions at both ends'), ('Finite towns', 'one tile for each house'), ('One edge', 'a finer list')],
-        titles=['A square with one, nine and forty-nine round tiles in it, and the builder beside it. The corners stay bare each time',
+        titles=['A square with one and with nine round tiles in it, a corner of it with four tiles that get smaller towards the tip, and the builder',
                 'Two dashed discs cross. In the lens a small dashed disc round a point',
                 'Three pairs of pieces on a line. The pieces with both ends meet in 1. The pieces without ends share nothing in one case and a whole piece in the other',
                 'Left: a round tile, a point near its edge and a small square tile round the point. Right: a square tile, a point near its corner and a small round tile',
@@ -21,19 +21,19 @@ TEXT = {
                 'A ladder of boxes: indiscrete, cofinite, usual, Sorgenfrey, discrete. The box cocountable stands beside it, between cofinite and discrete',
                 'Six steps: round tiles, a basis, another box, a register, finite towns, one edge']),
     'vi': dict(
-        tile=['1 viên', '9 viên', '49 viên'], part='cái nền', key=['nét đứt: mép không thuộc viên gạch', 'nét liền: mép thuộc viên gạch'],
-        lens='phần chung: không phải viên gạch', small='một viên vừa chỗ', left='tính cả hai đầu', right='không kể hai đầu', share='chung: chỉ có số 1', room='chung: còn đủ chỗ', none='chung: không có gì',
+        tile=['1 viên', '9 viên, 1 lớn và 8 nhỏ', 'một góc, phóng to'], part='cái nền', gap='lần nào cũng hở ở đỉnh', key='nét đứt: mép không thuộc viên gạch, cũng không thuộc nền',
+        lens='phần chung: không phải viên gạch', small='một viên vừa chỗ', left='kể cả hai đầu', right='không kể hai đầu', share='chung: chỉ có số 1', room='chung: còn đủ chỗ', none='chung: không có gì',
         sq='viên vuông trong viên tròn', ro='viên tròn trong viên vuông', point='một điểm tùy ý',
         walk=['từ bên trái: không bao giờ lên viên gạch', 'từ bên phải: ở trên viên gạch ngay từ bước đầu'], tile01='viên gạch từ 0 đến 1, kể cả 0',
-        tops=['tô pô thô', 'đối hữu hạn', 'thông thường', 'Sorgenfrey', 'rời rạc', 'đối đếm được'], coarse='thô hơn', fine='mịn hơn',
+        tops=['tầm thường', 'đối hữu hạn', 'thông thường', 'Sorgenfrey', 'rời rạc', 'đối đếm được'], coarse='thô hơn', fine='mịn hơn',
         road=[('Gạch tròn', 'lát kín nền vuông'), ('Cơ sở', 'hai yêu cầu'), ('Thùng khác', 'vẫn những khu phố ấy'),
               ('Cuốn sổ', 'hai đầu là phân số'), ('Thị trấn hữu hạn', 'mỗi nhà một viên gạch'), ('Một mép', 'danh sách mịn hơn')],
-        titles=['Một hình vuông với một, chín và bốn mươi chín viên gạch tròn bên trong, bác thợ đứng cạnh. Lần nào góc cũng còn hở',
+        titles=['Một hình vuông với một và với chín viên gạch tròn bên trong, một góc của hình vuông với bốn viên nhỏ dần về phía đỉnh, và bác thợ',
                 'Hai hình tròn nét đứt cắt nhau. Trong phần chung hình thấu kính có một hình tròn nhỏ nét đứt quanh một điểm',
-                'Ba cặp đoạn trên một đường thẳng. Hai đoạn tính cả hai đầu gặp nhau ở số 1. Hai đoạn không kể đầu thì một lần không có gì chung, một lần có chung cả một đoạn',
+                'Ba cặp đoạn trên một đường thẳng. Hai đoạn kể cả hai đầu gặp nhau ở số 1. Hai đoạn không kể đầu thì một lần không có gì chung, một lần có chung cả một đoạn',
                 'Bên trái: một viên tròn, một điểm gần mép và một viên vuông nhỏ quanh điểm ấy. Bên phải: một viên vuông, một điểm gần góc và một viên tròn nhỏ',
                 'Đường thẳng với viên gạch từ 0 đến 1. Chấm ở số 0 đặc, chấm ở số 1 rỗng. Các bước của chuyến đi từ bên phải nằm trên viên gạch, của chuyến đi từ bên trái thì không',
-                'Một cái thang gồm các ô: tô pô thô, đối hữu hạn, thông thường, Sorgenfrey, rời rạc. Ô đối đếm được đứng bên cạnh, giữa đối hữu hạn và rời rạc',
+                'Một cái thang gồm các ô: tầm thường, đối hữu hạn, thông thường, Sorgenfrey, rời rạc. Ô đối đếm được đứng bên cạnh, giữa đối hữu hạn và rời rạc',
                 'Sáu bước: gạch tròn, cơ sở, thùng khác, cuốn sổ, thị trấn hữu hạn, một mép']),
 }
 
@@ -52,20 +52,25 @@ def end(s, x, y, full, colour=BLUE, r=6.5):
 
 
 def floor(t, num):
-    s = Sheet(700, 286)
+    s, side = Sheet(700, 286), 176
     for i, (k, part) in enumerate(COVER.items()):
-        x0, side = 24 + 196 * i, 176
+        x0 = 24 + 206 * i
         slab(s, x0, 24, side, side, INK, opacity=.03, width=2)
         for x, y, r in round_tiles(k):
-            s.add(f'<circle cx="{x0 + side * x:.1f}" cy="{24 + side * y:.1f}" r="{side * r:.1f}" fill="{ORANGE}" fill-opacity=".34" stroke="{ORANGE}" '
-                  f'stroke-width="{1.8 if k < 7 else 1.1}" stroke-dasharray="{"6 5" if k < 7 else "3 3"}"/>')
-        s.text(x0 + side / 2, 226, t['tile'][i], bold=True)
+            patch(s, x0 + side * x, 24 + side * y, side * r, ORANGE, .3, 1.8)
+        s.text(x0 + side / 2, 226, t['tile'][i], bold=True, size=15)
         s.text(x0 + side / 2, 248, f'{part} % {t["part"]}', size=15)
-    s.add(person(('bernard', dict(coat='#8d6b3f', hair='#6b5a4a')), 652, 200, .95, -1, 20))
+    # the upper right corner, about three times as large
+    x1, y0, size = 612, 24, side / .34
+    s.add(f'<rect x="{x1 - side}" y="{y0}" width="{side}" height="{side}" fill="{INK}" fill-opacity=".03"/>')
+    s.path(f'M{x1 - side} {y0}H{x1}V{y0 + side}', stroke=INK, width=2, extra='stroke-dasharray="8 6"')
+    for r in CORNER:
+        patch(s, x1 - size * r, y0 + size * r, size * r, ORANGE, .3, 1.8)
+    s.text(x1 - side / 2, 226, t['tile'][2], bold=True, size=15)
+    s.text(x1 - side / 2, 248, t['gap'], size=15)
+    s.add(person(('bernard', dict(coat='#8d6b3f', hair='#6b5a4a')), 660, 200, .9, -1, 20))
     s.line(24, 272, 64, 272, INK, 2.2, '8 6')
-    s.text(74, 277, t['key'][0], at='start', size=15)
-    s.line(380, 272, 420, 272, INK, 2.6)
-    s.text(430, 277, t['key'][1], at='start', size=15)
+    s.text(74, 277, t['key'], at='start', size=15)
     return s
 
 
