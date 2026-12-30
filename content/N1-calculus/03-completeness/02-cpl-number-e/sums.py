@@ -1,47 +1,68 @@
-"""Every number of N1 3.2 that a reader can check. At bell n lock two stands at (1 + 1/n)^n, and one part more gives (1 + 1/n)^(n+1)."""
+"""The numbers of N1 3.2: one hundred percent interest in n parts, one part too many, and the number between."""
 from fractions import Fraction as F
-from math import e, sqrt
+from math import e, exp, expm1, log1p
 
 
-def lock(n):
-    return (1 + F(1, n)) ** n
+def low(n):
+    """The height after one year, with n parts."""
+    return exp(n * log1p(1 / n))
 
 
-def more(n):
-    return (1 + F(1, n)) ** (n + 1)
+def high(n):
+    """The same with one part too many."""
+    return exp((n + 1) * log1p(1 / n))
 
 
-def bell(day, hour):
-    """The number of the bell. Bell 1 is on Saturday at noon, and that is day 0."""
-    return 24 * day + hour - 12 + 1
+def year(n):
+    """The heights during the year, exactly: after 0, 1, ..., n parts."""
+    return [(1 + F(1, n)) ** k for k in range(n + 1)]
 
 
-SILL = F(11, 4)
-assert bell(2, 9) == 46 and bell(2, 10) == 47 and bell(2, 5) == 42           # Monday at nine, at ten and at five in the morning
-assert bell(7, 7) == 164 and bell(7, 8) - bell(2, 9) == 119                  # Saturday at seven, and the hours that are left on Monday
-rows = {1: (2, 4), 2: (2.25, 3.375), 3: (2.370, 3.160), 4: (2.441, 3.052), 12: (2.613, 2.831)}
-assert all((round(float(lock(n)), 3), round(float(more(n)), 3)) == r for n, r in rows.items())
-late = {42: (2.6866, 2.7506), 45: (2.6887, 2.7484), 46: (2.6893, 2.7478), 47: (2.6899, 2.7471)}
-assert all((round(float(lock(n)), 4), round(float(more(n)), 4)) == r for n, r in late.items())
-assert more(42) > SILL > more(43)                                            # the last bell at which one part more was enough
-assert .00055 < lock(46) - lock(45) < .00065 and 7 < 119 * .06 < 7.2 and .06 < SILL - lock(46) < .061
-assert .0022 < SILL - more(46) < .0023 and .058 < more(46) - lock(46) < .06  # two millimetres are missing after a step of nearly six centimetres
-assert round(float(lock(6) - lock(5)), 2) == .03 and .008 < lock(12) - lock(11) < .01
-assert F(4, 3) * 1 < F(7, 6) ** 2 and round(49 / 36, 2) == 1.36 and F(1, 3) / 2 == F(1, 6)           # the fair sharing
-for n in range(1, 200):
-    assert lock(n) < lock(n + 1) < more(n + 1) < more(n) and more(n) - lock(n) == lock(n) / n
-    assert n * (1 + F(1, n)) + 1 == n + 2 == (n + 1) * (1 + F(1, n + 1))     # the same sum, shared by n + 1
-    assert 1 / more(n) == (1 - F(1, n + 1)) ** (n + 1)
-    assert n < 6 or more(n) - lock(n) < F(3, n)
-x = more(47)                                                                 # 48 parts out of the pipe, and one metre is left
-for _ in range(48):
-    x -= x / 48
-assert x == 1
-assert (round((1 + 1 / 1000) ** 1000, 4), round((1 + 1 / 1000) ** 1001, 4)) == (2.7169, 2.7196)
-assert round((1 + 1 / 164) ** 164, 4) == 2.7100 and (1 + 1 / 163) ** 163 < 2.71 < (1 + 1 / 164) ** 164
-assert round(2.75 - 2.71, 2) == 40 * .001                                    # forty crates, one millimetre each
-assert lock(2) == F(9, 4) and lock(3) == F(64, 27) and more(3) == F(256, 81) and more(2) == F(27, 8)
-assert lock(2) < lock(3) < more(3) < more(2)
-assert all((1 + F(1, 2 * n)) ** (2 * n) == lock(2 * n) for n in range(1, 30)) and round(sqrt(e), 4) == 1.6487
-assert 3 / 30000 <= 1e-4 and 30000 / (24 * 365) > 3
-assert round(e, 5) == 2.71828
+SECONDS = 365 * 24 * 60 * 60
+LOSS = [(1 - F(1, 9)) ** k for k in range(4)]     # one ninth is taken away three times
+
+if __name__ == '__main__':
+    assert year(1) == [1, 2] and year(2) == [1, F(3, 2), F(9, 4)] and year(3)[-1] == F(64, 27)
+    assert [f'{low(n):.4f}' for n in (1, 2, 4, 12, 365)] == ['2.0000', '2.2500', '2.4414', '2.6130', '2.7146']
+    assert f'{low(3):.4f}' == '2.3704'
+    # Bernoulli: with interest on interest there is at least 1 + mx, also for a loss of at most everything
+    for m in range(1, 30):
+        for k in range(-20, 41):
+            x = F(k, 20)
+            assert (1 + x) ** m >= 1 + m * x
+            assert m == 1 or x == 0 or (1 + x) ** m > 1 + m * x
+    assert LOSS[3] == F(512, 729) > F(2, 3)
+    assert [f'{float(v):.3f}' for v in LOSS] == ['1.000', '0.889', '0.790', '0.702']
+    lows, highs = [(1 + F(1, n)) ** n for n in range(1, 81)], [(1 + F(1, n)) ** (n + 1) for n in range(1, 81)]
+    assert lows[2] == F(3, 2) ** 3 * (1 - F(1, 9)) ** 3 > F(3, 2) ** 3 * F(2, 3) == lows[1]
+    assert highs[1] == F(4, 3) ** 3 * (1 + F(1, 8)) ** 3 > F(4, 3) ** 3 * F(4, 3) == highs[2]
+    for n in range(1, 80):
+        assert lows[n] == (1 + F(1, n)) ** (n + 1) * (1 - F(1, (n + 1) ** 2)) ** (n + 1) > lows[n - 1]
+        assert highs[n] < highs[n - 1] and lows[n] < 3 and highs[n - 1] - lows[n - 1] == lows[n - 1] / n
+        if n > 1:
+            assert highs[n - 2] == (1 + F(1, n)) ** n * (1 + F(1, n * n - 1)) ** n and 1 + F(n, n * n - 1) > 1 + F(1, n)
+    assert highs[:2] == [4, F(27, 8)] and f'{high(3):.4f}' == '3.1605'
+    assert f'{high(5):.3f}' == '2.986' and high(5) < 3 and all(lows[k] < lows[4] < 3 for k in range(4))
+    # the general steps: the multipliers of n and n + 1 parts, for the honest and the dishonest year
+    for n in range(1, 80):
+        assert (1 + F(1, n + 1)) / (1 + F(1, n)) == F(n * (n + 2), (n + 1) ** 2) == 1 - F(1, (n + 1) ** 2)
+        assert (1 - F(1, n + 1)) * (1 + F(1, n)) == 1 and F(n + 1, n * (n + 2)) > F(1, n + 1)
+        assert highs[n - 1] == ((1 + F(1, n + 1)) * (1 + F(1, n * (n + 2)))) ** (n + 1)
+    # the table of the two columns
+    assert [f'{high(n):.4f}' for n in (1, 10, 100, 1000)] == ['4.0000', '2.8531', '2.7319', '2.7196']
+    assert [f'{low(n):.4f}' for n in (1, 10, 100, 1000)] == ['2.0000', '2.5937', '2.7048', '2.7169']
+    assert [f'{high(n) - low(n):.4f}' for n in (1, 10, 100, 1000)] == ['2.0000', '0.2594', '0.0270', '0.0027']
+    assert abs(e - 2.71828) < 5e-6
+    # from one form a day to one form a second
+    assert SECONDS == 31_536_000 and 0.0036 < low(SECONDS) - low(365) < 0.0038
+    assert 0.10 < low(365) - low(12) < 0.102
+    # the quick sum: 14 numbers give ten decimals
+    total = term = F(1)
+    for k in range(1, 14):
+        term /= k
+        total += term
+    assert abs(float(total) - e) < 5e-11
+    # the questions
+    assert abs(low(10 ** 7) ** 2 - e * e) < 1e-5 and abs(e * e - 7.389) < 5e-4
+    assert expm1(1) > 1.718
+    print('ok')
