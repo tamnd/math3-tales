@@ -8,16 +8,16 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import slope_of_tea, start
 
 TEXT = {
-    'en': dict(titles=['Three cups of tea on a sledge that goes to the right', 'The way, the speed and the acceleration of the cork', 'Three starts, each with its way, its speed and its second derivative', 'The fourth start, with a joint at 0', 'The ladder of smoothness', 'The steps of the tale'],
-               cups=('open road', 'start', 'stop'), change=('change of speed 0', 'change of speed 2', 'change of speed −2'), way='way (m)', speed='speed (m/s)', acc='acceleration (m/s²)', time='time (s)',
-               boxes=('letter box 1', 'letter box 2', 'letter box 3'), rows=('way', 'speed', 'second derivative'), rungs=('no jump', 'a derivative without a jump', 'a second one without a jump', 'polynomials'), starts=('start 1', 'starts 2 and 4', 'start 3', 'all the way up'), road=[
-                   ('The tea', 'the speed of the speed'), ('Three starts', 'the break moves down'), ('Go on', 'to 0, or without end'), ('A joint', 'the quotient at each order'),
-                   ('The ladder', 'each rung is real'), ('What for?', 'forces and rails')]),
-    'vi': dict(titles=['Ba chén trà trên xe trượt đang đi sang phải', 'Quãng đường, tốc độ và gia tốc của nút bấc', 'Ba lần khởi hành, với quãng đường, tốc độ và đạo hàm cấp hai', 'Lần khởi hành thứ tư, có chỗ nối tại 0', 'Cái thang của độ trơn', 'Các bước của câu chuyện'],
-               cups=('đường vắng', 'khởi hành', 'dừng'), change=('tốc độ đổi 0', 'tốc độ đổi 2', 'tốc độ đổi −2'), way='quãng đường (m)', speed='tốc độ (m/s)', acc='gia tốc (m/s²)', time='thời gian (s)',
-               boxes=('thùng thư 1', 'thùng thư 2', 'thùng thư 3'), rows=('quãng đường', 'tốc độ', 'đạo hàm cấp hai'), rungs=('không có bước nhảy', 'đạo hàm không nhảy', 'đạo hàm cấp hai không nhảy', 'đa thức'), starts=('lần 1', 'lần 2 và lần 4', 'lần 3', 'lên tới cùng'), road=[
-                   ('Chén trà', 'tốc độ của tốc độ'), ('Ba lần khởi hành', 'chỗ hỏng lùi một bậc'), ('Đi tiếp', 'về 0, hoặc không hết'), ('Chỗ nối', 'hỏi tỉ số ở mỗi cấp'),
-                   ('Cái thang', 'nấc nào cũng thật'), ('Để làm gì?', 'lực và đường ray')]),
+    'en': dict(titles=['Three cups of tea on a sledge that goes to the right', 'The distance, the speed and the acceleration of the cork', 'Three starts, each with its position, its speed and its second derivative', 'The fourth start, with a joint at 0', 'The ladder of smoothness', 'The steps of the tale'],
+               cups=('open road', 'start', 'stop'), change=('the speed stays the same', '2 m/s more each second', '2 m/s less each second'), way='distance (m)', speed='speed (m/s)', acc='acceleration (m/s²)', time='time (s)',
+               boxes=('letter box 1', 'letter box 2', 'letter box 3'), rows=('position', 'speed', 'second derivative'), rungs=('no jump', 'the first derivative has no jump', 'the second derivative has no jump', 'polynomials'), starts=('start 1', 'starts 2 and 4', 'start 3', 'all the way up'), road=[
+                   ('The tea', 'the speed of the speed'), ('Three starts', 'the corner moves down'), ('A joint', 'the quotient at each order'), ('Go on', 'to 0, or without end'),
+                   ('The ladder', 'how smooth it is'), ('What for?', 'forces and rails')]),
+    'vi': dict(titles=['Ba chén trà trên xe trượt đang đi sang phải', 'Quãng đường, tốc độ và gia tốc của nút bấc', 'Ba lần khởi hành, với vị trí, vận tốc và đạo hàm cấp hai', 'Lần khởi hành thứ tư, có chỗ nối tại 0', 'Cái thang của độ trơn', 'Các bước của câu chuyện'],
+               cups=('đường trường', 'khởi hành', 'dừng'), change=('tốc độ không đổi', 'mỗi giây tăng 2 m/s', 'mỗi giây giảm 2 m/s'), way='quãng đường (m)', speed='tốc độ (m/s)', acc='gia tốc (m/s²)', time='thời gian (s)',
+               boxes=('thùng thư 1', 'thùng thư 2', 'thùng thư 3'), rows=('vị trí', 'vận tốc', 'đạo hàm cấp hai'), rungs=('không có bước nhảy', 'đạo hàm cấp một không nhảy', 'đạo hàm cấp hai không nhảy', 'đa thức'), starts=('lần 1', 'lần 2 và lần 4', 'lần 3', 'lên tới cùng'), road=[
+                   ('Chén trà', 'tốc độ của tốc độ'), ('Ba lần khởi hành', 'điểm gãy lùi một hàng'), ('Chỗ nối', 'tính tỉ số ở mỗi cấp'), ('Đi tiếp', 'về 0, hoặc không hết'),
+                   ('Cái thang', 'trơn đến mức nào'), ('Để làm gì?', 'lực và đường ray')]),
 }
 
 
