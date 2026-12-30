@@ -1,75 +1,59 @@
-"""The numbers of A1 7.4: four guests on four chairs, crossings of threads, and the six products of the barn."""
-from itertools import combinations, permutations
+"""The numbers of A1 7.4."""
+from itertools import permutations, product
 from math import factorial, prod
 
-
-def crossings(p):
-    """The pairs that stand the wrong way round."""
-    return sum(a > b for a, b in combinations(p, 2))
-
-
-def sign(p):
-    return (-1)**crossings(p)
+ORDERS = list(permutations((1, 2, 3)))
+STORE = [[2, 1, 1], [4, 3, 3], [2, 2, 4]]
+FAR = [(1, 2, 3, 4), (2, 1, 3, 4), (2, 3, 1, 4), (2, 3, 4, 1), (2, 4, 3, 1), (4, 2, 3, 1)]
+SWAPPED = [[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
 
 
-def exchange(p, i, j):
-    p = list(p)
-    p[i], p[j] = p[j], p[i]
-    return tuple(p)
+def wrong(order):
+    """The pairs in which the larger number comes first."""
+    return [(a, b) for i, a in enumerate(order) for b in order[i + 1:] if a > b]
 
 
-# ---- the supper: Queenie, Alice, Oliver and Gregory sit on the chairs 1 to 4
-supper = (3, 1, 4, 2)
-assert crossings(supper) == 3
-a = exchange(supper, 0, 1)
-b = exchange(a, 1, 3)
-c = exchange(b, 2, 3)
-assert (a, b, c) == ((1, 3, 4, 2), (1, 2, 4, 3), (1, 2, 3, 4)) and [crossings(x) for x in (a, b, c)] == [2, 1, 0]
-
-# ---- each exchange turns odd into even; so an even count of exchanges never seats the four
-for n in (2, 3, 4, 5):
-    for p in permutations(range(n)):
-        for i, j in combinations(range(n), 2):
-            assert (crossings(p)+crossings(exchange(p, i, j))) % 2 == 1
-reach = {supper}
-for _ in range(12):
-    reach = {exchange(exchange(p, *s), *t) for p in reach for s in combinations(range(4), 2) for t in combinations(range(4), 2)} | reach
-assert len(reach) == 12 and (1, 2, 3, 4) not in reach
-# with two equal stools the third exchange and one of the stools make two turns for each
-assert sign((*supper, 5, 6)) == -1 and sign((*supper, 6, 5)) == 1
-
-# ---- the six products of the barn
-barn = [[2, 1, 1], [2, 3, 1], [2, 2, 4]]
-six = {p: sign(p)*prod(barn[i][p[i]] for i in range(3)) for p in permutations(range(3))}
-assert six == {(0, 1, 2): 24, (0, 2, 1): -4, (1, 0, 2): -8, (1, 2, 0): 2, (2, 0, 1): 4, (2, 1, 0): -6}
-assert sum(six.values()) == 12 and 24+2+4 == 30 and 4+8+6 == 18
-assert 3**3 == 27 and factorial(3) == 6 and factorial(4) == 24 and factorial(5) == 120
-
-# ---- the table lying on its side gives the same number
-side = [list(r) for r in zip(*barn, strict=True)]
-assert sum(sign(p)*prod(side[i][p[i]] for i in range(3)) for p in permutations(range(3))) == 12
+def sign(order):
+    return (-1) ** len(wrong(order))
 
 
-def det(m):
-    n = len(m)
-    return sum(sign(p)*prod(m[i][p[i]] for i in range(n)) for p in permutations(range(n)))
+def term(m, order):
+    return prod(m[i][c - 1] for i, c in enumerate(order))
 
 
-# ---- the slanted lines on a table of four: eight products, and the wrong number
-def slanted(m):
-    n = len(m)
-    return sum(prod(m[i][(i+k) % n] for i in range(n))-prod(m[i][(k-i) % n] for i in range(n)) for k in range(n))
+def leibniz(m):
+    return sum(sign(p) * term(m, p) for p in permutations(range(1, len(m) + 1)))
 
 
-assert slanted(barn) == 12
-two = [[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
-assert det(two) == -1 and slanted(two) == 0
+def back(order):
+    """The same strings, read from the other end."""
+    return tuple(order.index(i) + 1 for i in range(1, len(order) + 1))
 
-# ---- the puzzles
-assert crossings((2, 4, 1, 3)) == 3 and crossings((4, 3, 2, 1)) == 6 and crossings((2, 3, 4, 1)) == 3
-m = [[1, 0, 2], [0, 3, 1], [2, 1, 0]]
-assert [prod(m[i][p[i]] for i in range(3)) for p in permutations(range(3))] == [0, 1, 0, 0, 0, 12] and det(m) == -13
 
-# ---- the trick with the hidden cards: 4 5 ? 1 ? after four exchanges
-fits = [p for p in permutations(range(1, 6)) if p[0] == 4 and p[1] == 5 and p[3] == 1 and sign(p) == 1]
-assert fits == [(4, 5, 3, 1, 2)] and crossings(fits[0]) == 8
+def diagonals(m):
+    """The rule of the diagonals, used for a matrix of any size."""
+    n = range(len(m))
+    return sum(prod(m[i][(i + s) % len(m)] for i in n) - prod(m[i][(s - i) % len(m)] for i in n) for s in n)
+
+
+if __name__ == '__main__':
+    assert len(ORDERS) == 6 and [len(wrong(p)) for p in ORDERS] == [0, 1, 1, 2, 2, 3] and [sign(p) for p in ORDERS] == [1, -1, -1, 1, 1, -1]
+    assert wrong((3, 1, 2)) == [(3, 1), (3, 2)] and wrong((3, 1, 4, 2)) == [(3, 1), (3, 2), (4, 2)]
+    # an exchange of neighbours changes the count by one, and any exchange turns the sign
+    for p in permutations(range(1, 6)):
+        for i in range(5):
+            for j in range(i + 1, 5):
+                q = list(p)
+                q[i], q[j] = q[j], q[i]
+                assert sign(q) == -sign(p) and (j > i + 1 or abs(len(wrong(q)) - len(wrong(p))) == 1)
+    assert all(sum(a != b for a, b in zip(p, q, strict=True)) == 2 for p, q in zip(FAR, FAR[1:], strict=False)) and len(FAR) - 1 == 2 * 3 - 1
+    lists = list(product((1, 2, 3), repeat=3))
+    assert len(lists) == 27 and sum(len(set(x)) == 3 for x in lists) == 6
+    assert {p: sign(p) * term(STORE, p) for p in ORDERS} == {(1, 2, 3): 24, (1, 3, 2): -12, (2, 1, 3): -16, (2, 3, 1): 6, (3, 1, 2): 8, (3, 2, 1): -6}
+    assert leibniz(STORE) == 4 == diagonals(STORE) == leibniz([list(c) for c in zip(*STORE, strict=True)])
+    assert back((2, 3, 1)) == (3, 1, 2) and all(len(wrong(back(p))) == len(wrong(p)) for p in permutations(range(1, 6)))
+    assert leibniz(SWAPPED) == -1 and diagonals(SWAPPED) == 0 and factorial(4) == 24
+    assert leibniz([[2, 5, 7], [0, 3, 8], [0, 0, 4]]) == 24
+    # the questions and the notes
+    assert wrong((2, 4, 1, 3)) == [(2, 1), (4, 1), (4, 3)] and factorial(4) // 2 == 12
+    assert leibniz([[0, 5, 0], [0, 0, 2], [3, 0, 0]]) == 30 and factorial(8) == 40320 and factorial(100) > 10 ** 157
