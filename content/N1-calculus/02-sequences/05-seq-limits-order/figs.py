@@ -18,14 +18,14 @@ TEXT = {
                      ('error bound', 'the space tonight'), ('rough neighbours', 'for a formula'), ('a little book', 'the next tale')]),
     'vi': dict(t1='Thuyền thư trong sương, giữa thuyền chở ngỗng và thuyền có kèn trombone', g='đàn ngỗng', m='thuyền thư', h='trombone', bank='số mét tính từ bờ có quán',
                t2='Hai giới hạn nằm ngược thứ tự', goal='đi về', mid='chính giữa', from_='từ một phút nào đó trở đi', here='thuyền thư ở đây', there='đàn ngỗng ở đây',
-               t3='Đàn ngỗng ở dưới mức 20 mà giới hạn bằng 20', metres='mét', minute='phút', limit='giới hạn 20',
+               t3='Đàn ngỗng nhỏ hơn 20 mà giới hạn bằng 20', metres='mét', minute='phút', limit='giới hạn 20',
                t4='Dải nửa mét từ phút 13 trở đi', inside='từ phút 13 trở đi',
                t5='Nhật ký của thuyền thư giữa hai láng giềng',
                t6='Con thuyền nhảy giữa hai thuyền nằm yên', free='trống 12 mét', left='thuyền trái', right='thuyền phải',
-               t7='Phút 40: thuyền thư nằm trên một đoạn ngắn', gap='25 xentimét', some='đâu đó ở đây', gate='khoang cầu',
+               t7='Phút 40: thuyền thư nằm trên một đoạn ngắn', gap='25 xentimét', some='đâu đó ở đây', gate='khoang thông thuyền',
                t8='Con đường của truyện 2.5',
                road=[('thứ tự giữ nguyên', 'khi qua giới hạn'), ('< thành ≤', 'khe hở có thể về 0'), ('định lý kẹp', 'hai bên cùng một chỗ'),
-                     ('cận của sai số', 'khoảng trống tối nay'), ('láng giềng thô', 'cho một công thức'), ('cuốn sổ nhỏ', 'truyện tiếp theo')]),
+                     ('cận của sai số', 'khoảng trống tối nay'), ('ước lượng thô', 'cho một công thức'), ('cuốn sổ nhỏ', 'truyện tiếp theo')]),
 }
 
 
@@ -127,7 +127,7 @@ def draw(lang, t, num):
 
     # 3: the geese and their limit
     s = Sheet(700, 270)
-    p = Chart(s, 56, 226, 36, 13, 20, 24, 15, t['metres'], (14, 16, 18))
+    p = Chart(s, 56, 226, 35, 13, 20, 24, 15, t['metres'], (14, 16, 18))
     for v in (14, 16, 18, 20):
         s.text(46, p(0, v)[1] + 5, str(v), at='end', size=14, bold=v == 20)
     s.line(*p(0, 20), *p(15, 20), ORANGE, 2.5)
@@ -159,7 +159,7 @@ def draw(lang, t, num):
 
     # 5: the log
     s = Sheet(700, 340)
-    p = Chart(s, 56, 296, 27, 14, 24, 25, 20, t['metres'], (14, 16, 18, 22, 24))
+    p = Chart(s, 56, 296, 26, 14, 24, 25, 20, t['metres'], (14, 16, 18, 22, 24))
     s.line(*p(0, 20), *p(20, 20), GREY, 1.5)
     for v in (14, 16, 18, 20, 22, 24):
         s.text(46, p(0, v)[1] + 5, str(v), at='end', size=14, bold=v == 20)
