@@ -510,6 +510,15 @@ def check(args):
 # ---------------------------------------------------------------- pictures and numbers
 
 
+def same_picture(old, new):
+    """Two computers can round the last digit of a coordinate in two ways. Such a picture is the same picture."""
+    number = rb"-?\d+\.?\d*"
+    words = rb">[^<]*<"
+    if old is None or re.findall(words, old) != re.findall(words, new) or re.sub(number, b"0", old) != re.sub(number, b"0", new):
+        return False
+    return all(abs(float(a) - float(b)) < 0.11 for a, b in zip(re.findall(number, old), re.findall(number, new), strict=True))
+
+
 def figs(args):
     tales = [t for v in volumes() for t in v.tales if chosen(t, args.names)]
     env = os.environ | {"PYTHONPATH": str(ROOT / "figs"), "PYTHONDONTWRITEBYTECODE": "1"}
@@ -529,7 +538,14 @@ def figs(args):
             if result.returncode:
                 bad += 1
                 print(f"{program.relative_to(ROOT)}: failed\n{result.stderr}")
-    changed = sorted(p for p, data in pictures().items() if old.get(p) != data)
+    changed = []
+    for path, data in sorted(pictures().items()):
+        if old.get(path) == data:
+            continue
+        if args.check and same_picture(old.get(path), data):
+            path.write_bytes(old[path])
+        else:
+            changed.append(path)
     for path in changed:
         print(f"{path.relative_to(ROOT)}: drawn again")
     print(f"tales figs: {len(programs)} programs, {bad} failed, {len(changed)} pictures changed")
