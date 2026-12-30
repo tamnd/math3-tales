@@ -51,3 +51,10 @@ def fork(s, boxes, arrows, w=204, h=66, top=12, down=92):
             s.arrow(x + w + 3, y + h / 2, u - 3, v + h / 2, INK, 2)
         else:
             s.arrow(x - 3, y + h / 2, u + w + 3, v + h / 2, INK, 2)
+
+
+def key(s, x, y, rows, step=22):
+    """The names of the curves, one below the other, each with a short line in its colour."""
+    for i, (words, colour) in enumerate(rows):
+        s.line(x, y + step * i, x + 24, y + step * i, colour, 4)
+        s.text(x + 34, y + step * i + 5, words, at='start', size=15)
