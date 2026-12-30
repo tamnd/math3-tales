@@ -1,244 +1,191 @@
 ---
 title: The Half, and the Half of the Half
+form: 2
+quote: "We have never in our lives been so nearly there."
+by: "The left boot of Lummane, on the ninth evening"
 ---
 
-::: riddle
-| You add and add and never stop,
-| and still you know what I shall be.
-| But put my parts in other rows,
-| and you may find another me.
+Lummane had never arrived anywhere, and was the most contented walker on the whole Long River. They were thin and patient, in a grey coat and boots that had been mended many times, and they had one rule. Each day they walked half of the way that was still left. In the evening they stopped exactly there, hung a kettle over the fire, and found that it was a very good place.
 
-*Chapter 4. The Bridge of Flat Stones*
+From the door of the inn to the Bridge of Flat Stones it is $1024$ metres. On the first day Lummane walked $512$ of them, on the second day $256$, on the third day $128$. Alice and Oliver went along and carried the kettle. The marches became shorter and the teas became longer. On the tenth evening the kettle hung one metre in front of the bridge, and Lummane went to bed there, because tomorrow would be another half metre.
+
+![Figure 1. The road from the inn to the bridge. Each tent is an evening, and after the fifth evening there is no room to draw them.](figs/01-en.svg)
+
+How long is the whole walk of somebody who walks every day and never arrives?
+
+## Oliver is right
+
+"The whole way," said Oliver. "Add up all the walks, and you get exactly the whole way."
+
+Many people would have said something else. They would have said that endlessly many walks must make an endless way. Or they would have said that the total is a tiny bit less than the whole way, because a crumb is always left over. Oliver had not thought about crumbs. But he was right, and he was so proud of it that he carried the kettle without being asked.
+
+"When did you finish adding?" asked Alice.
+
+He had not finished. He had begun on the lid of the kettle, and the lid was full.
+
+| Day | Walk of the day, m | Walked so far, m | Still left, m |
+|---:|---:|---:|---:|
+| 1 | 512 | 512 | 512 |
+| 2 | 256 | 768 | 256 |
+| 3 | 128 | 896 | 128 |
+| 4 | 64 | 960 | 64 |
+| 10 | 1 | 1023 | 1 |
+
+The second column has no last line, so nobody can ever add it all. But look at the last column. What is still left is always as long as the walk that has just been made. It must be so: Lummane walks one half of the rest, so the other half stays. And this half shrinks below any length that you can name.
+
+Now let the whole way be $1$. Then the walks are $\frac12,\frac14,\frac18$ and so on, and what is left after $n$ days is $\frac1{2^n}$, where $2^n$ means $n$ twos multiplied together. Write $s_n$ for the way of the first $n$ days.
+
+$$s_n=\frac12+\frac14+\cdots+\frac1{2^n}=1-\frac1{2^n}$$
+
+![Figure 2. A square of area 1 stands for the whole way. Each day takes one half of what is left. The white part is always as large as the last piece.](figs/02-en.svg)
+
+## The totals, and where they go
+
+An endless list of numbers with plus signs between them is called a **series**, and its numbers are its **terms**. The totals $s_1,s_2,s_3,\ldots$ that you write down on the way are its **partial sums**. Each partial sum is an honest sum with an end. A series asks only one question: where do these totals go?
+
+To say it exactly we need a bet. You name how near the totals must come to $1$. I name a day, and I win if they are that near on this day and on every later one. You may ask for as little as you like, but you must speak first.
+
+| You say: nearer than | I say: from day | Because then the rest is at most |
+|---:|---:|---|
+| 100 m | 4 | 64 m |
+| 10 m | 7 | 8 m |
+| 1 cm | 17 | about 8 mm |
+| 1 mm | 20 | about 0.98 mm |
+
+I can always win, because the rest falls below any length. If a bet about a number $S$ can always be won in this way, $S$ is the **limit** of the totals. Then we say that the series **converges**, and we call $S$ its **sum**. If there is no such number, the series **diverges**.
+
+![Figure 3. The totals of ten days. From day 4 on, all of them stay in the band that is 100 metres wide below the line.](figs/03-en.svg)
+
+So the word "sum" has got a new meaning. The line
+
+$$\frac12+\frac14+\frac18+\cdots=1$$
+
+does not say that Lummane will stand on the bridge one evening. It says that the totals go to $1$ and to no other number. This is why the crumb does no harm. Each total lacks a crumb, and the sum is not one of the totals. It is the place that they go to.
+
+## Two lines and a pair of scissors
+
+Lummane's sister had a similar rule, with thirds. She used to walk $1$, then $\frac13$, then $\frac19$, then $\frac1{27}$. How far does that go? Here nobody has told us how long the whole way is.
+
+There is a trick. Write down the total. Write one third of it below. Taking a third pushes each number one place to the right, so nearly everything in the lower line has a twin in the upper one.
+
+![Figure 4. A total and one third of it. The twins cancel. Only the first box of the upper line and the last box of the lower line are left.](figs/04-en.svg)
+
+If you subtract, the twins go away. Two thirds of the total are $1-\frac1{81}$. With more terms the last box becomes $\frac1{243}$, $\frac1{729}$ and so on. It goes to $0$. So two thirds of the sum are $1$, and the sum is $\frac32$.
+
+Nothing here needs a third. A series in which each term is the one before times a fixed number $r$ is called a **geometric series**, and with the same scissors we get
+
+$$1+r+r^2+\cdots+r^n=\frac{1-r^{n+1}}{1-r},\qquad 1+r+r^2+\cdots=\frac1{1-r}.$$
+
+The first formula holds for each $r$ except $1$. The second one needs that the last box $r^{n+1}$ goes to $0$, and this happens exactly when $r$ lies between $-1$ and $1$. Oliver tried it with $r=2$. The second formula told him that $1+2+4+8+\cdots$ is $-1$, and for some minutes he planned to pay his debts in this way. But with $r=2$ the last box doubles each time, and the totals $1,3,7,15$ run away. There is no sum, and so the formula has nothing to talk about.
+
+Doctors need the first case. Somebody takes a pill of $200$ milligrams each morning, and by the next morning half of what was in the blood has gone. After the pill of the first day there are $200$ milligrams, then $300$, then $350$, then $375$. Will it rise for ever? No: the pills of all the days give $200\,(1+\frac12+\frac14+\cdots)=400$. The level goes to $400$ and never passes it.
+
+![Figure 5. The medicine in the blood after the pill of each morning. The pale part is what is left of the days before. The dashed line is the sum of the series, 400 milligrams.](figs/05-en.svg)
+
+And you have met such a series at school, behind a decimal point. The number $0.3636\ldots$ is $\frac{36}{100}+\frac{36}{10000}+\cdots$, each term a hundredth of the last, so it is $\frac{36}{100}\cdot\frac{1}{1-\frac1{100}}=\frac{36}{99}=\frac4{11}$. In the same way $0.999\ldots$ is $\frac9{10}\cdot\frac{1}{1-\frac1{10}}=1$. It is not nearly $1$. It is a second name for $1$, because it means the place where $0.9$, $0.99$, $0.999$ go, and this is the bridge itself.
+
+## The winter rule
+
+In winter Lummane has another rule. On the first evening they stop when a half of the whole way is left, on the second when a third is left, then a fourth, then a fifth. The second day's walk is then $\frac12-\frac13=\frac16$, and the third day's is $\frac13-\frac14=\frac1{12}$. In general day $n$ takes $\frac1n-\frac1{n+1}=\frac1{n(n+1)}$.
+
+![Figure 6. Four winter days. What one day starts with is what the day before has left, so everything in the middle cancels.](figs/06-en.svg)
+
+When you add these walks, all the numbers in the middle meet their opposites. The sum closes up like a telescope, and one calls it a **telescoping sum**:
+
+$$\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{n(n+1)}=1-\frac1{n+1}.$$
+
+So this series also has the sum $1$. But it is slow. After ten days a summer walker has one metre left, and a winter walker has $93$.
+
+## How many cats are in the room?
+
+At the inn Euclid wanted to go in. When he was in, he wanted to go out. Alice kept count of the cats in the room: $+1$ when he came, $-1$ when he left.
+
+$$1-1+1-1+1-1+\cdots$$
+
+The totals are $1,0,1,0,1,0$. Oliver put brackets round each pair, $(1-1)+(1-1)+\cdots$, and found that the room has $0$ cats in the end. Then he put them one place later, $1-(1-1)-(1-1)-\cdots$, and found $1$. He was willing to agree on half a cat. But the bet cannot be won for any number: ask for nearer than a quarter, and $1$ and $0$ cannot both be so near to the same place. This series has no sum, and the brackets have only skipped every second total.
+
+![Figure 7. The number of cats in the room. The totals jump for ever, so there is no number that they go to.](figs/07-en.svg)
+
+So before you calculate with an endless sum, ask if it has one. If it has, you may do some of the things that you do with other sums, and the reason is the same each time: do it with the totals first.
+
+| What you do | What happens |
+|---|---|
+| You leave out the first three walks | There is still a sum. It is smaller by $\frac78$, so it is $\frac18$ |
+| You double each term | The sum doubles |
+| You add two series term by term | Their sums add |
+| You put brackets in a series that has a sum | The sum stays, because you only skip some totals |
+
+The first line says something that will be useful all the time. The first terms help to decide how large the sum is, but only the endless rest decides if there is one. And what still comes after the first $n$ terms, the **remainder**, goes to $0$ in each series that has a sum.
+
+::: {.verse}
+**Lummane's Song**
+
+| I walk one half of all that's left,
+|     And then I stop for tea.
+| Tomorrow half of all that's left
+|     Is quite enough for me.
+|
+| "And shall you ever reach the bridge?"
+|     "No, never," I reply.
+| "But tell me just how near to come:
+|     I'll do it by and by."
 :::
 
-::: sofar
-**The story so far.** Oliver and Alice are on their way up a river that never stops, because somebody at its source has asked them a question: "How fast does it flow at one instant?" The last ship of the winter has brought them up through eleven locks to the winter harbour. Above it the river is too narrow for a ship. So they walk now. For the third time a stake has stood beside the path, with a number on it and nothing else. And in front of them is a bridge that ends in the middle.
+## The road so far
+
+![Figure 8. How to give a meaning to an endless sum.](figs/08-en.svg)
+
+On the lid of the kettle there was still a little room, and Alice wrote round the edge:
+
+::: {.verse}
+**The Bill without a Bottom Line**
+
+| The bill goes on and has no end,
+| So do not add it all, my friend.
+| Write down the total up to here,
+| Add one more line. Do they draw near
+| To one fixed number? Very well:
+| That number is the sum to tell.
+| But if they hop or climb away,
+| There is no sum, do what you may.
 :::
 
-It was a good bridge as far as it went. It had walls and lamps and a sign, *Please do not gallop*. It went out from the bank, wide and grey and full of trust, as far as the last rock in the river. There it stopped as if somebody had called it to dinner.
-
-After that came five metres of air. After the air came the other bank, and it was higher, as high as the ceiling of a tall room. Forty sheep stood on it in a row, and they looked across.
-
-"They're not looking at *you*," said a voice. "They look at everybody like that. They ate the last of the hay on Sunday."
-
-The voice came from under a hat. The woman had stone dust in her eyebrows and a piece of chalk behind each ear. She put her shoulder against the wall of the bridge and pushed it, as one shakes hands with somebody. The wall stayed where it was. She nodded.
-
-"Dolsemm," she said. "Mason. On Saturday at noon the hay wagon comes to this side, and the sheep are on that one. So you say how wide, and I say how many. That's the trade."
-
-"How many what?" asked Oliver.
-
-"Flat stones," said Dolsemm.
-
-## The pile of the master
-
-"Why don't you put a pillar in the middle?" asked Alice.
-
-"The river takes it."
-
-"A long beam, then."
-
-"Do you see a tree?" said Dolsemm.
-
-They looked round. There was snow, and there were hills under the snow, and there was not one tree on them. "The sheep get them while they're small," she said. "There's no wood in this valley longer than the leg of a table. But we've got stone."
-
-At the very end of the bridge lay a pile of nine stones. Each was as long as a bed and no thicker than a loaf of bread, two metres by five centimetres. Each lay a little further out than the one below it. The lowest one was over the edge by so little that one could not see it. The top one hung out half of its length, with a whole metre of nothing under it. And there was moss on them.
-
-"That was my master," said Dolsemm. "Thirty years ago. He was a careful man. The top stone can hang out by half its length, he said, so that's one metre. And the next one, to be safe, only half as much. And the next one half as much again. He laid nine. Then he wrote something on the side, and then he went home, and now he keeps bees. He writes to me each New Year and asks if it's across."
-
-Oliver was already on his knees in the snow. Under the moss somebody had written with a chisel, and with good letters: *One more will do.*
-
-![Figure 1. The end of the old bridge, the pile of the master, and the other bank. The steps are a metre, a half, a quarter, an eighth and so on, from the top down.](figs/1-gap.svg)
-
-He lay down on his stomach on the top stone, and Alice held his feet. He let a line with a lead weight down to the bridge, beside the edge. "Two metres," he called. "Nearly. There's half a centimetre missing. No, less! And you've left it like that for *thirty years*?"
-
-"We need five," said Dolsemm.
-
-"Then one more stone, and it's over two, and then a few more, and then it's three. It goes out with each stone! I can see it." He came back on his elbows. "He just had no patience. I bet you that the next one gets over two metres."
-
-"What do you bet?" asked Dolsemm. She asked this very kindly.
-
-Beside the pile stood the crane. It had an iron arm and a chain, and at its foot was a wooden wheel as high as a house door, with steps on the inside. When somebody walks in the wheel, the chain goes up. The wheel was empty at the moment.
-
-"If I lose, I walk in that," said Oliver. "The whole week."
-
-## What is missing
-
-They did not lift any stone for it. "Never lift what you can draw," said Dolsemm. She swept the snow off the bridge with her boot, and she drew two nails as large as life, one here and one two metres further on. Between them there was room for the steps of the master, each in its true size.
-
-Oliver got the chalk. The first step went from the left nail to the middle. He made a fat dot. The second one was half a metre, and he made a dot again. The third one was a quarter.
-
-"One," said Alice, who was writing. "One and a half. One and three quarters. One and seven eighths. I'm writing down where you *are*, not what you add. It's a different row."
-
-"The steps get shorter," said the professor, "and the places get larger. Those are indeed two rows. People mix them up all the time. I've done it at a blackboard, with visitors."
-
-| Stone | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| Step in cm | 100 | 50 | 25 | 12.5 | 6.25 | 3.13 | 1.56 | 0.78 | 0.39 |
-| Out by, in cm | 100 | 150 | 175 | 187.5 | 193.75 | 196.88 | 198.44 | 199.22 | 199.61 |
-
-Oliver had to make the chalk pointed, and then he had to make it pointed again. At the ninth step he lay with his nose on the stone. The nail was very near. He drew the tenth one, half of the ninth, and looked. It was not at the nail.
-
-How far does the pile come with ten stones? How far does it come with a thousand? And is there a place that it never gets past? Put your finger on the first dot and go on by halves before you read what Oliver saw.
-
-He did not look at the dots any more. He was looking at the gap behind them.
-
-"What's missing," he said slowly. "Look at what's *missing*. After the first step one metre is missing, and the step was one metre. After the second a half is missing, and the step was a half. After the third it's a quarter and a quarter." He went back along the line on his knees, from dot to dot. "There's always as much missing as you've just gone. And then the next one takes half of that. *Half!* It's never allowed to take all of it. It always leaves as much as it takes."
-
-"So one more will do," said Dolsemm.
-
-"One more will *never* do," said Oliver. "He could have laid a thousand. He'd always have been one step short, and it's the one he's just laid."
-
-He got up. He had chalk on his nose. Nobody said anything about the bet, and he went over to the wheel, all by himself, and tried how one gets in.
-
-![Figure 2. The steps drawn in their true size between two nails. After each step the piece that is missing is as long as the step itself.](figs/2-missing.svg)
-
-## Two
-
-"But then it *is* two," said Alice.
-
-She was still sitting beside the drawing. "All of it together, I mean. If somebody asks me how far out the whole row goes, I say: two metres."
-
-"It never gets there," came Oliver's voice from the wheel. "I've just lost a week over that."
-
-"The lamps never hung at twenty either, and that was where they went. Name how near," said Alice, "and I name the stone." She turned the notebook round. "A centimetre? From stone number eight on. A hair, a tenth of a millimetre? From fifteen on. It's Palsev's bet. The bet isn't about the steps. It's about the places. I don't add up a thousand stones, or all of them. Nobody can do that. I add up one, then two, then three, and I look at where the row of the totals goes. And it goes to two."
-
-"And that," said the professor, "is all that people mean when they write a plus sign and three dots." He was very pleased, and very cold.
-
-Dolsemm looked at the drawing. She pushed it with her boot, to see if it held.
-
-"I can do it shorter," she said. "Take the top stone off. What's lying there?"
-
-They thought about it.
-
-"The same pile," said Oliver. The wheel had stopped. "Only half as big. A half, a quarter, an eighth. It's the whole pile again, one size smaller."
-
-"So the whole pile is a metre and half of the whole pile," said Dolsemm. "Then half of it is a metre. What's the whole?"
-
-It was a short proof, and it had stone dust on it.
-
-![Figure 3. Take the top stone off. What is left is the whole pile again, half as large.](figs/3-again.svg)
-
-"And if he'd made each step a third of the one before?" asked Oliver. "One, a third, a ninth?"
-
-He tried it at once with the chalk. After one step he wanted to see one metre missing, and he drew the nail there, and it was wrong. The steps got to 1.33, to 1.44, to 1.48, and they were nowhere near two. "A metre and *a third* of the whole pile," said Alice. "So two thirds of it are a metre. One and a half." He measured again. Now there was always exactly half of the last step missing, and not all of it.
-
-"So mine is only true for halves," said Oliver. He was a little sad about it. It had been such a good rule.
-
-::: {.play #half-steps}
-![](figs/play-still.svg)
-
-**Where does the pile go?** Choose what part of the last step the next one is. Put the red nail where you think that the pile goes, and then lay stones. Can you find the first place that the pile never passes? On paper you need a strip that is as long as the page. One player says a fraction, a half, a third or two thirds. The other one makes a dot where the row will end, before anybody draws a step.
-:::
+In front of them lay the bridge. It was not finished. Its flat stones hung out over the water, and each one hung out a little less than the one above it. Their steps became smaller and smaller, like Lummane's walks. Does such a bridge have to stop somewhere over the river too?
 
 ## The mathematical secret
 
-Take a list of numbers $a_1,a_2,a_3,\ldots$ that never ends. Nobody can add all of them. But everybody can add the first $n$:
+> **Definition.** For real numbers $a_1,a_2,a_3,\ldots$ let $s_n=a_1+a_2+\cdots+a_n$ be the $n$-th **partial sum** of the series $\displaystyle\sum_{k=1}^\infty a_k$. The series **converges** to $S$ if for each $\varepsilon>0$ there is an $N$ with $\lvert s_n-S\rvert<\varepsilon$ for all $n\ge N$. Then $S$ is its **sum**. If there is no such $S$, the series **diverges**.
+>
+> **Geometric series.** $\displaystyle\sum_{k=0}^\infty r^k=\frac1{1-r}$ if $\lvert r\rvert<1$. If $\lvert r\rvert\ge1$, it diverges.
+>
+> **Telescoping sum.** If $a_k=b_k-b_{k+1}$ and $b_k\to0$, then $\displaystyle\sum_{k=1}^\infty a_k=b_1$.
+>
+> **Rules.** If $\sum a_k=A$ and $\sum b_k=B$, then $\sum(a_k+b_k)=A+B$ and $\sum c\,a_k=cA$. If one changes finitely many terms, the series still converges or still diverges. For a convergent series the remainder $S-s_n$ goes to $0$.
 
-$$s_n=a_1+a_2+\dots+a_n.$$
+How to read the signs: $\sum$ means "add up", the line below it says where the counting starts, and $\infty$ above it says that it has no last number. The $\varepsilon$ is what you ask for in the bet, and $N$ is the day that I name. The bars in $\lvert s_n-S\rvert$ make a distance out of a difference. For $\lvert r\rvert\ge1$ the terms $r^k$ do not go to $0$, so the totals never come to rest.
 
-These totals are called the **partial sums**. They are the places of the dots. And they are a sequence, like the lamps on the river. If this sequence has a limit $s$, we say that the **series** converges, and that $s$ is its **sum**:
+## Alice's notebook
 
-$$a_1+a_2+a_3+\dots=\sum_{n=1}^{\infty}a_n=s\quad\text{means}\quad s_n\to s.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Partial sum | The third column on the lid of the kettle | Make an endless question into many that have an end |
+| Sum of a series | The totals enter each band and stay there | Say what an endless sum means |
+| Geometric series | Two lines, and the twins cancel | Medicine, recurring decimals, everything that shrinks by a fixed part |
+| Telescoping sum | A telescope that closes | Find a sum exactly |
+| Divergence | The cat goes in and out | Do not calculate with a sum that does not exist |
 
-> The sum of a series is not made by adding without end. It is the limit of the totals.
+## Think about it
 
-If the totals have no limit, the series **diverges**, and then there is no sum to talk about.
+1. A lazier walker walks three quarters of the rest each day, not one half. What is the sum of these walks, if the whole way is $1$? Who is nearer to the bridge after three days?
+2. Lummane has a bad day at the beginning and walks only $10$ metres. After that the old rule holds again. Does the sum still exist? Does it change?
+3. Someone says: "Endlessly many numbers that are all greater than $0$ must add up to something endless." What do you show them?
 
-For the master's pile $a_n=\frac{1}{2^{n-1}}$, and Oliver has found $s_n=2-\frac{1}{2^{n-1}}$. What is missing is the last step. Now let each step be $r$ times the one before, with $r$ between $-1$ and $1$. Then the trick of the mason works on the partial sums too. If you multiply $1+r+\dots+r^{n-1}$ by $r$ and subtract, almost everything goes away:
-
-$$s_n-rs_n=1-r^n,\qquad\text{so}\qquad s_n=\frac{1-r^n}{1-r}\ \longrightarrow\ \frac{1}{1-r}.$$
-
-This is the **geometric series**. With $r=\frac12$ it gives 2, and with $r=\frac13$ it gives $\frac32$. If $r$ is 1 or more, or $-1$ or less, there is no limit and no sum.
-
-Always ask which of the two rows somebody means. The steps $1,\frac12,\frac14,\ldots$ go to 0. The totals $1,\frac32,\frac74,\ldots$ go to 2. They are not the same row and they do not have the same limit.
-
-The first stones do not decide *whether* there is a sum, as the first lamps did not decide anything. But they do decide which one it is. Whoever takes the first metre away has one metre less.
-
-## Puzzles
-
-1. Each step is a tenth of the one before, and the first one is 0.9 metres: $0.9+0.09+0.009+\dots$ How far does this pile go?
-2. A pile has steps of $\frac12,\frac14,\frac18$ and so on, so it starts one stone later. How far does it go? And how far does it go without its first *three* stones?
-3. Somebody shows you only the totals: $\frac12,\frac23,\frac34,\frac45$ and so on. What are the steps, and what is the sum?
-
-::: answers
-**1.** The whole pile is 0.9 and a tenth of the whole pile. So nine tenths of it are 0.9, and the pile goes to exactly 1. This is why $0.999\ldots$ and 1 are the same number. **2.** It goes to 1, since the first metre is missing from the 2. Without $\frac12,\frac14,\frac18$ it goes to $1-\frac78=\frac18$, which is again as much as the last step that you took away. **3.** Each step is the difference of two totals: $\frac12$, then $\frac23-\frac12=\frac16$, then $\frac1{12}$, then $\frac1{20}$. The step number $n$ is $\frac{1}{n(n+1)}$. The totals $\frac{n}{n+1}$ go to 1, so the sum is 1. If you know the totals, you know everything.
+::: {.answers}
+**Answers.** 1. The sum is $1$ again, for $\frac34+\frac3{16}+\frac3{64}+\cdots=\frac34\cdot\frac1{1-\frac14}=1$. Three quarters are more than one half, so this walker is not lazier at all: after three days only $\frac1{64}$ is left, and for Lummane it is $\frac18$. 2. It still exists, and it is still the whole way of $1024$ metres. The single terms are different, but each day still halves what is left. 3. The square in Figure 2. All the pieces are greater than $0$, and they lie side by side in a square of area $1$, so no total can ever pass $1$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Dolsemm's short proof has a hole in it. She says "the whole pile" as if there were one. Who does the same with $1+2+4+8+\dots$ gets "the whole is 1 and two times the whole", and so the whole is $-1$, which nobody believes of a pile. The trick finds the sum only if there is a sum, and the partial sums must show that first. No mason can make a step of a thousandth of a millimetre, either. After nine or ten stones a real chisel is thicker than the step. And why is the pile safe at all? One may lay stones like this, and the master was even too careful. How careful one has to be is a story for tomorrow.
+**A monk and the cat.** In 1703 the Italian monk Guido Grandi published a book in which the sum of the cat appears, $1-1+1-1+\cdots$. From a series for $\frac1{1+x}$ he obtained $\frac12$. But if one takes the terms in pairs, one gets only zeros. In his first draft Grandi claimed that he had thus proved that God could create the world out of nothing. The censor let the mathematics pass and struck out the comment. In the second edition of 1710 it was allowed. Today we answer in a different way: the totals do not go to any number, so there is no sum that could be equal to $0$ or to $\frac12$.
 
-## On the landing
-
-In the evening they sat in the hut of Dolsemm beside the stove. Oliver's legs were still walking a little. He had lifted three buckets of sand, a bench and, for practice, Euclid.
-
-The sheep were bleating on the other bank, always in groups of three. The professor said that one could sing to that. So they did, and they sang it across the river to cheer them up.
-
-::: verse
-| A metre first, then half of that,
-| then half of that again.
-| The gap is as your last step was,
-| with nine stones as with ten.
-| So lay a stone and lay a stone
-| until the moon is new:
-| you'll pass by every place there is
-| before the mark of two.
-:::
-
-Alice had opened her notebook on the table, and she was not singing. On the last page she had three numbers, one below the other, one from each Saturday. They came from the three stakes.
-
-$$65{,}536\qquad 32{,}768\qquad 16{,}384$$
-
-"I've been carrying these about for weeks," she said. "Each one is half of the one before. That's all I know."
-
-Oliver looked over her shoulder with a potato in his mouth. Then he stopped chewing.
-
-"It's a *pile*," he said.
-
-He took the pencil out of her hand. "Half, and half of the half. So what's missing is as much as the last one. So sixteen thousand three hundred and eighty-four are still missing. And together..." He wrote it below, and carried a one, and carried another one. "A hundred and thirty-one thousand and seventy-two."
-
-"A hundred and thirty-one thousand and seventy-two *what*?" asked Alice.
-
-Oliver looked at the first number, and at the second. Then he took his finger and went back through the notebook, past the locks, past the fog, down to the inn. There it was, in Alice's writing: *a rope every ten metres, and 3,276 ropes from the inn to the locks.*
-
-"Thirty-two thousand seven hundred and sixty," he said. "And a bit, because nobody hangs a rope on a lock gate. *Metres*, Alice. It's the way. At the inn there were sixty-five thousand to go, and we did half of it, and the stake at the locks had the other half. It's the way to the source! Each week we do half of what's left, and somebody puts up a stake and writes the rest on it."
-
-It was quiet in the hut. Even the professor had put down his spoon.
-
-"That's right," said Alice. She went over it once more with the pencil, and it stayed right. "Oliver, that's really right."
-
-"I know," said Oliver. He had lost one bet that day, and he had not known that one can win so much with the same thing. He tore a corner off the page, held his hand in front of it and wrote something down. He folded the paper four times. "That's what will be on the next one. You don't open it before Saturday."
-
-Alice put it in Palsev's little book. Then somebody knocked on the table, and it was Dolsemm.
-
-"That's all very nice," she said. "But halves bring me two metres, and I need five. I've known for thirty years that they do. There's another row." She did not look happy. "It's the largest steps that hold. I've worked it out up to the thirtieth stone. And then I stopped, because I didn't like where it was going."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A stick, one foot long**
-
-The Chinese book *Zhuangzi* is more than two thousand years old. Its last chapter tells of people who loved to argue, and it gives a list of the sentences with which they annoyed each other. "A white dog is black" is one of them. "The shadow of a flying bird does not move" is another. And one says, in the English of James Legge: "If from a stick a foot long you every day take the half of it, in a myriad ages it will not be exhausted." It is the pile of the master with a stick instead of stones. The book does not praise them for it. They could win every argument, it says, and still they changed nobody's mind.
-
-*Source: "Zhuangzi", chapter 33, translated by James Legge, 1891, on terebess.hu.*
-:::
-
-::: card
-**Who was it? · A third of the last one**
-
-Archimedes wanted to know the area between a parabola and a straight line. He put a triangle into it, then two small ones into the gaps, then four into the new gaps. Each time the new triangles together had a quarter of the area of the ones before. So he had to add 1, a quarter, a sixteenth and so on. He never wrote "and so on for ever". He looked at what is missing, as Oliver does. With quarters it is always a third of the last piece: the pieces, and a third of the last one, make exactly four thirds. Then he showed that the area can be neither more than four thirds of the first triangle nor less.
-
-*Source: T. L. Heath, "The Works of Archimedes", 1897, "Quadrature of the Parabola", propositions 23 and 24, archive.org.*
-:::
-
-::: links
-**Next tale:** 4.2, *Small Steps Go a Long Way*. The largest steps that hold are smaller and smaller too. How far does one get with them?
-
-**Look back:** 2.2, *Name How Near*. The bet of the inn is the same one, and now it is about totals.
-
-**A postcard from the station T8** (Diophantine Approximation): *"Dear Oliver, we send fractions to the square root of two. They come nearer each time, and none has arrived. We have stopped selling them return tickets. Edmund & Sons, Left Luggage Branch."*
-
-**In the Math3 Handbook:** N1, section 4.1, definitions `def:series`, `def:partial-sum` and `def:series-converges`, propositions `prop:ser-geometric` and `prop:ser-tail`, pitfall `pit:ser-sequence-or-series`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Luigi Guido Grandi", MacTutor, University of St Andrews.*

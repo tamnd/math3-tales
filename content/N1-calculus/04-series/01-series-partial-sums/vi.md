@@ -1,244 +1,190 @@
 ---
 title: Một nửa, rồi một nửa của một nửa
+form: 2
+quote: "Cả đời đi đường, chưa bao giờ bọn mình gần tới nơi đến thế."
+by: "Chiếc ủng bên trái của bác Lummane, tối thứ chín"
 ---
 
-::: riddle
-| Cộng hoài cộng mãi chẳng thôi,
-| mà rồi vẫn biết được tôi là gì.
-| Đảo hàng các phần tôi đi,
-| biết đâu ra một số gì khác tôi.
+Bác Lummane chưa từng tới nơi nào cả, vậy mà dọc sông Dài không có người đi bộ nào vui vẻ hơn. Bác gầy, kiên nhẫn, mặc áo khoác xám, đi đôi ủng đã vá không biết bao nhiêu lần, và chỉ giữ đúng một lệ: mỗi ngày đi một nửa quãng đường còn lại. Chiều đến, đi hết nửa ấy là bác dừng ngay tại chỗ, treo ấm nước lên bếp lửa, rồi khen chỗ này thật là tốt.
 
-*Chương 4. Cây cầu bằng đá phẳng*
+Từ cửa quán trọ đến cây cầu đá phẳng là $1024$ mét. Ngày đầu bác Lummane đi $512$ mét, ngày thứ hai $256$ mét, ngày thứ ba $128$ mét. Cô bé Alice và cậu Oliver đi theo xách ấm. Chặng đường càng ngày càng ngắn, còn buổi trà thì càng ngày càng dài. Đến tối thứ mười, ấm nước treo cách cầu đúng một mét. Bác Lummane trải chăn ngủ luôn ở đó, vì mai còn phải đi thêm nửa mét nữa.
+
+![Hình 1. Con đường từ quán trọ đến cầu. Mỗi chiếc lều là một buổi tối. Từ tối thứ sáu trở đi thì không còn chỗ để vẽ.](figs/01-vi.svg)
+
+Một người ngày nào cũng đi mà không bao giờ tới, thì tất cả các chặng cộng lại dài bao nhiêu?
+
+## Oliver nói đúng
+
+"Bằng cả con đường ạ," Oliver nói. "Cộng hết các chặng lại thì được đúng cả con đường."
+
+Nhiều người sẽ trả lời khác. Có người bảo: cộng vô số chặng thì phải ra một quãng dài vô tận. Có người lại bảo: tổng phải hụt một tí tẹo, vì lúc nào cũng còn sót một mẩu. Oliver thì chẳng nghĩ gì đến mẩu nào. Nhưng cậu nói đúng, và hãnh diện đến mức xách ấm cả buổi mà không cần ai nhờ.
+
+"Thế cậu cộng xong lúc nào?" Alice hỏi.
+
+Cậu đã xong đâu. Cậu mới cộng trên nắp ấm, mà nắp ấm thì đã kín chữ.
+
+| Ngày | Chặng trong ngày (m) | Đã đi tất cả (m) | Còn lại (m) |
+|---:|---:|---:|---:|
+| 1 | 512 | 512 | 512 |
+| 2 | 256 | 768 | 256 |
+| 3 | 128 | 896 | 128 |
+| 4 | 64 | 960 | 64 |
+| 10 | 1 | 1023 | 1 |
+
+Cột thứ hai không có dòng cuối, nên không ai cộng hết được. Nhưng hãy nhìn cột cuối cùng. Quãng còn lại lúc nào cũng dài bằng chặng vừa đi. Tất nhiên rồi: bác Lummane đi một nửa, thì nửa kia còn nguyên. Và nửa kia cứ ngắn dần, ngắn hơn bất kỳ độ dài nào bạn kể ra được.
+
+Bây giờ ta coi cả con đường là $1$. Các chặng khi ấy là $\frac12,\frac14,\frac18$ và tiếp tục như thế. Sau $n$ ngày, quãng còn lại là $\frac1{2^n}$, trong đó $2^n$ là tích của $n$ số $2$. Gọi $s_n$ là quãng đường đi được trong $n$ ngày đầu.
+
+$$s_n=\frac12+\frac14+\cdots+\frac1{2^n}=1-\frac1{2^n}$$
+
+![Hình 2. Hình vuông diện tích 1 thay cho cả con đường. Mỗi ngày lấy đi một nửa phần còn lại. Phần trắng luôn to bằng mảnh vừa lấy.](figs/02-vi.svg)
+
+## Các tổng đi về đâu?
+
+Một danh sách số dài vô tận, giữa các số là dấu cộng, gọi là một **chuỗi**. Mỗi số trong đó là một **số hạng**. Các tổng $s_1,s_2,s_3,\ldots$ ghi lại dọc đường gọi là **tổng riêng**. Tổng riêng nào cũng là phép cộng bình thường, cộng một lúc là xong. Với một chuỗi, ta chỉ hỏi một câu: các tổng riêng ấy đi về đâu?
+
+Muốn nói cho chính xác, ta cần một ván cược. Bạn ra điều kiện: tổng phải gần $1$ đến mức nào. Tôi trả lời bằng một ngày, và tôi thắng nếu từ ngày đó trở đi, không trừ ngày nào, tổng luôn gần như bạn đòi. Bạn đòi gần bao nhiêu cũng được, nhưng bạn phải nói trước.
+
+| Bạn đòi: gần hơn | Tôi đáp: từ ngày | Vì lúc ấy chỉ còn nhiều nhất |
+|---:|---:|---|
+| 100 m | 4 | 64 m |
+| 10 m | 7 | 8 m |
+| 1 cm | 17 | khoảng 8 mm |
+| 1 mm | 20 | khoảng 0,98 mm |
+
+Lần nào tôi cũng thắng, vì quãng còn lại xuống dưới mọi độ dài. Nếu với một số $S$ mà ván cược như thế lúc nào cũng thắng được, thì $S$ là **giới hạn** của các tổng riêng. Khi đó ta nói chuỗi **hội tụ**, và gọi $S$ là **tổng** của chuỗi. Nếu không có số nào như vậy, chuỗi **phân kỳ**.
+
+![Hình 3. Tổng của mười ngày. Từ ngày 4 trở đi, mọi chấm đều nằm trong dải rộng 100 mét ngay dưới vạch đích.](figs/03-vi.svg)
+
+Thế là chữ "tổng" có thêm một nghĩa mới. Dòng
+
+$$\frac12+\frac14+\frac18+\cdots=1$$
+
+không hứa rằng sẽ có một buổi tối bác Lummane đứng trên cầu. Dòng này nói rằng các tổng riêng tiến về $1$, không về số nào khác. Vì thế cái mẩu còn sót chẳng làm hỏng việc gì. Tổng riêng nào cũng thiếu một mẩu, nhưng tổng của chuỗi không phải là một trong các tổng riêng. Đó là nơi chúng tìm về.
+
+## Hai dòng số và một cái kéo
+
+Ngày trước, em gái bác Lummane cũng có một cái lệ gần giống, nhưng chia ba. Bà đi $1$, rồi $\frac13$, rồi $\frac19$, rồi $\frac1{27}$. Đi như vậy thì được bao xa? Lần này không ai cho biết trước cả con đường dài bao nhiêu.
+
+Có một mẹo. Viết tổng ra. Ngay dưới, viết một phần ba của tổng ấy. Lấy một phần ba thì số nào cũng lùi sang phải một chỗ, thành ra hầu hết số ở dòng dưới đều có bạn giống hệt ở dòng trên.
+
+![Hình 4. Một tổng và một phần ba của tổng ấy. Các cặp giống nhau triệt tiêu. Chỉ còn ô đầu của dòng trên và ô cuối của dòng dưới.](figs/04-vi.svg)
+
+Lấy dòng trên trừ dòng dưới, các cặp giống nhau biến mất. Vậy hai phần ba của tổng bằng $1-\frac1{81}$. Thêm số hạng nữa thì ô cuối thành $\frac1{243}$, $\frac1{729}$, càng lúc càng nhỏ, và tiến về $0$. Do đó hai phần ba tổng của chuỗi là $1$, và tổng của chuỗi là $\frac32$.
+
+Mẹo này không cần đến số ba. Một chuỗi mà số hạng sau bằng số hạng trước nhân với một số $r$ cố định gọi là **chuỗi hình học** (ở trường gọi là cấp số nhân). Vẫn cái kéo ấy cho ta
+
+$$1+r+r^2+\cdots+r^n=\frac{1-r^{n+1}}{1-r},\qquad 1+r+r^2+\cdots=\frac1{1-r}.$$
+
+Công thức thứ nhất đúng với mọi $r$ khác $1$. Công thức thứ hai đòi ô cuối $r^{n+1}$ phải tiến về $0$, và điều này xảy ra khi và chỉ khi $r$ nằm giữa $-1$ và $1$. Oliver thử với $r=2$. Công thức thứ hai bảo rằng $1+2+4+8+\cdots$ bằng $-1$, và cậu mất mấy phút tính chuyện trả nợ bằng cách này. Nhưng với $r=2$, ô cuối mỗi lần một gấp đôi, các tổng riêng $1,3,7,15$ chạy đi mất hút. Chuỗi không có tổng, nên công thức kia chẳng nói về cái gì cả.
+
+Bác sĩ thì cần trường hợp thứ nhất. Một người mỗi sáng uống một viên thuốc $200$ miligam, và sau một ngày đêm, lượng thuốc trong máu tan mất một nửa. Uống viên đầu, trong máu có $200$ miligam, sáng hôm sau $300$, rồi $350$, rồi $375$. Liệu có tăng mãi không? Không: thuốc của tất cả các ngày cộng lại là $200\,(1+\frac12+\frac14+\cdots)=400$. Lượng thuốc tiến về $400$ và không bao giờ vượt quá.
+
+![Hình 5. Lượng thuốc trong máu mỗi sáng, ngay sau khi uống. Phần nhạt màu là thuốc còn lại từ những hôm trước. Đường đứt nét là tổng của chuỗi, 400 miligam.](figs/05-vi.svg)
+
+Hồi đi học, bạn đã gặp chuỗi kiểu này rồi, ở sau dấu phẩy. Số $0{,}3636\ldots$ là $\frac{36}{100}+\frac{36}{10000}+\cdots$, số hạng sau bằng một phần trăm số hạng trước, nên bằng $\frac{36}{100}\cdot\frac{1}{1-\frac1{100}}=\frac{36}{99}=\frac4{11}$. Cũng vậy, $0{,}999\ldots$ bằng $\frac9{10}\cdot\frac{1}{1-\frac1{10}}=1$. Không phải gần bằng $1$ đâu. Đó là một tên khác của số $1$, vì $0{,}999\ldots$ chỉ cái nơi mà $0{,}9$, $0{,}99$, $0{,}999$ tìm về, và nơi ấy chính là cây cầu.
+
+## Lệ mùa đông
+
+Mùa đông, bác Lummane theo lệ khác. Tối đầu tiên bác dừng khi còn một nửa con đường, tối thứ hai khi còn một phần ba, rồi một phần tư, rồi một phần năm. Vậy ngày thứ hai bác đi $\frac12-\frac13=\frac16$, ngày thứ ba đi $\frac13-\frac14=\frac1{12}$. Nói chung, ngày thứ $n$ bác đi $\frac1n-\frac1{n+1}=\frac1{n(n+1)}$.
+
+![Hình 6. Bốn ngày mùa đông. Ngày sau bắt đầu bằng đúng chỗ ngày trước để lại, nên mọi số ở giữa triệt tiêu.](figs/06-vi.svg)
+
+Cộng các chặng ấy lại, số nào ở giữa cũng gặp số đối của mình. Tổng thu lại như chiếc kính viễn vọng gập vào, nên được gọi là **tổng rút gọn kiểu kính viễn vọng**:
+
+$$\frac1{1\cdot2}+\frac1{2\cdot3}+\cdots+\frac1{n(n+1)}=1-\frac1{n+1}.$$
+
+Vậy chuỗi này cũng có tổng bằng $1$. Chỉ có điều chậm lắm. Sau mười ngày, đi theo lệ mùa hè thì còn một mét, đi theo lệ mùa đông thì còn những $93$ mét.
+
+## Trong phòng có mấy con mèo?
+
+Ở quán trọ, Euclid muốn vào. Vào rồi thì muốn ra. Alice ghi số mèo trong phòng: mèo vào thì $+1$, mèo ra thì $-1$.
+
+$$1-1+1-1+1-1+\cdots$$
+
+Các tổng riêng là $1,0,1,0,1,0$. Oliver đóng ngoặc từng cặp, $(1-1)+(1-1)+\cdots$, và kết luận cuối cùng trong phòng có $0$ con mèo. Rồi cậu dời dấu ngoặc đi một chỗ, $1-(1-1)-(1-1)-\cdots$, và được $1$ con. Cậu sẵn lòng thỏa thuận ở mức nửa con mèo. Nhưng với số nào thì ván cược cũng thua: cứ đòi gần hơn một phần tư mà xem, $1$ và $0$ không thể cùng gần một chỗ đến thế. Chuỗi này không có tổng, còn mấy dấu ngoặc thì chỉ bỏ qua các tổng riêng cách một cái một.
+
+![Hình 7. Số mèo trong phòng. Các tổng riêng nhảy qua nhảy lại mãi, nên không tiến về số nào.](figs/07-vi.svg)
+
+Cho nên trước khi tính toán với một tổng vô hạn, hãy hỏi xem tổng ấy có không đã. Nếu có, bạn được làm nhiều việc quen thuộc, và lý do lần nào cũng như nhau: cứ làm với các tổng riêng trước.
+
+| Bạn làm gì | Kết quả |
+|---|---|
+| Bỏ ba chặng đầu | Vẫn còn tổng. Tổng bớt đi $\frac78$, nên còn $\frac18$ |
+| Nhân đôi từng số hạng | Tổng gấp đôi |
+| Cộng hai chuỗi theo từng số hạng | Hai tổng cộng lại với nhau |
+| Đóng ngoặc trong một chuỗi có tổng | Tổng giữ nguyên, vì ta chỉ bỏ qua vài tổng riêng |
+
+Dòng đầu tiên sẽ còn dùng hoài. Mấy số hạng đầu góp phần quyết định tổng lớn hay nhỏ, nhưng có tổng hay không thì chỉ do phần đuôi vô tận quyết định. Và phần còn phải cộng sau $n$ số hạng đầu, gọi là **phần dư**, luôn tiến về $0$ nếu chuỗi có tổng.
+
+::: {.verse}
+**Bài ca của bác Lummane**
+
+| Còn bao nhiêu, bước nửa thôi,
+| Đến chiều nhóm lửa, ta ngồi hát ca.
+| Cầu kia còn một quãng xa,
+| Mai đi một nửa, vẫn là dở dang.
+| Hỏi rằng mấy bữa thì sang?
+| Ta không tới hẳn, chỉ càng nhích thêm.
+| Gần như sợi tóc tơ mềm?
+| Vài hôm nữa nhé, dăm đêm thôi mà!
 :::
 
-::: sofar
-**Chuyện đã qua.** Oliver và Alice đang đi ngược một dòng sông không bao giờ ngừng, vì có ai đó ở đầu nguồn đã hỏi họ: "Tại một khoảnh khắc, nước chảy nhanh bao nhiêu?" Con tàu cuối cùng của mùa đông đã đưa họ qua mười một cửa âu, lên tới bến mùa đông. Từ đây trở lên sông quá hẹp với tàu. Vậy là họ đi bộ. Lại một cái cọc nữa đứng bên đường, cái thứ ba rồi, trên có một con số và ngoài ra không có gì. Còn trước mặt họ là một cây cầu hết ngay giữa sông.
+## Con đường đã đi
+
+![Hình 8. Từng bước để một tổng vô hạn có nghĩa.](figs/08-vi.svg)
+
+Trên nắp ấm còn đúng một khoảng trống nhỏ, Alice viết vòng quanh mép:
+
+::: {.verse}
+**Tờ hóa đơn không có dòng cuối**
+
+| Hóa đơn dài mãi không thôi,
+| Đừng chờ cộng hết, hãy ngồi ghi ra
+| Từng dòng một tổng, gọi là
+| Tổng riêng, xem chúng dần dà về đâu.
+| Về yên một chỗ, trước sau,
+| Chỗ kia là tổng, khỏi cầu đâu xa.
+| Còn như nhảy tới nhảy qua,
+| Hay leo lên mãi, thế là không xong.
 :::
 
-Hết thì hết, chứ đấy vẫn là một cây cầu tử tế. Nó có thành cầu, có đèn, có cả tấm biển *Xin đừng phi ngựa*. Nó rời bờ, rộng, xám, đầy tin tưởng, đi ra đến tảng đá cuối cùng dưới sông. Đến đấy thì nó dừng, như thể vừa có người gọi vào ăn cơm.
-
-Sau đó là năm mét không khí. Sau không khí là bờ bên kia, và bờ ấy cao hơn, cao bằng trần của một căn phòng lớn. Bốn mươi con cừu đứng thành hàng trên đó nhìn sang.
-
-"Chúng nó không nhìn *cháu* đâu," một giọng nói cất lên. "Ai chúng nó cũng nhìn thế. Hôm Chủ nhật chúng nó ăn hết chỗ cỏ khô cuối cùng rồi."
-
-Giọng nói ở dưới một cái mũ. Người đội mũ có bụi đá trên lông mày và mỗi bên tai giắt một viên phấn. Bác tì vai vào thành cầu mà đẩy, như người ta bắt tay ai đó. Thành cầu đứng yên. Bác gật đầu.
-
-"Dolsemm," bác nói. "Thợ đá. Trưa thứ Bảy xe cỏ khô tới bờ bên này, mà cừu thì ở bờ bên kia. Vậy nên các cháu nói rộng bao nhiêu, bác nói mấy viên. Nghề nó là thế."
-
-"Mấy viên gì ạ?" Oliver hỏi.
-
-"Đá phẳng," bác Dolsemm nói.
-
-## Chồng đá của ông thầy
-
-"Sao bác không dựng một cái trụ ở giữa?" Alice hỏi.
-
-"Dựng cái nào sông cuốn cái ấy."
-
-"Thế thì một thanh xà thật dài."
-
-"Cháu có thấy cái cây nào không?" bác Dolsemm hỏi.
-
-Hai anh em nhìn quanh. Có tuyết, dưới tuyết có đồi, và trên đồi không có lấy một cái cây. "Cừu nó ăn từ lúc cây còn bé," bác nói. "Cả thung lũng này chẳng có khúc gỗ nào dài hơn cái chân bàn. Nhưng đá thì có."
-
-Ở tận cùng cây cầu có một chồng chín viên đá. Viên nào cũng dài bằng cái giường mà chỉ dày bằng ổ bánh mì, hai mét nhân năm xăng-ti-mét. Viên nào cũng nhô ra ngoài hơn viên nằm dưới nó một chút. Viên dưới cùng nhô khỏi mép cầu ít đến nỗi chẳng ai nhìn ra. Viên trên cùng thì chìa hẳn nửa thân mình ra ngoài, bên dưới là cả một mét chẳng có gì. Và trên đá có rêu.
-
-"Của thầy bác đấy," bác Dolsemm nói. "Ba mươi năm rồi. Ông ấy cẩn thận lắm. Ông bảo viên trên cùng chìa ra được nửa thân, thế là một mét. Viên sau, cho chắc, chỉ chìa bằng một nửa. Viên sau nữa lại một nửa của chỗ ấy. Ông đặt chín viên. Rồi ông viết mấy chữ vào cạnh đá, rồi ông đi về, và bây giờ ông nuôi ong. Năm mới nào ông cũng viết thư hỏi cầu đã sang tới bờ chưa."
-
-Oliver đã quỳ xuống tuyết từ lúc nào. Dưới lớp rêu có người lấy đục khắc một hàng chữ rất đẹp: *Thêm một viên là được.*
-
-![Hình 1. Chỗ cầu cũ dừng lại, chồng đá của ông thầy, và bờ bên kia. Các bậc là một mét, một nửa, một phần tư, một phần tám và cứ thế, kể từ trên xuống.](figs/1-gap.svg)
-
-Cậu nằm sấp lên viên trên cùng, Alice giữ hai chân cậu. Cậu thả một sợi dây buộc hòn chì xuống bên cạnh mép cầu. "Hai mét," cậu gọi. "Suýt soát. Thiếu nửa xăng-ti-mét. Không, chưa đến! Mà bác để nguyên như thế *ba mươi năm* ạ?"
-
-"Mình cần năm mét," bác Dolsemm nói.
-
-"Thì thêm một viên nữa là hơn hai mét, rồi vài viên nữa là ba. Viên nào cũng làm nó dài ra mà! Cháu nhìn thấy rõ ràng." Cậu chống khuỷu tay bò lùi vào. "Tại ông ấy không kiên nhẫn đấy thôi. Cháu cá với bác là viên sau vượt qua hai mét."
-
-"Cháu cá gì nào?" bác Dolsemm hỏi. Bác hỏi rất hiền.
-
-Bên cạnh chồng đá là cái cần cẩu. Nó có cánh tay sắt với một sợi xích, và dưới chân nó là một bánh xe gỗ to bằng cánh cửa nhà, bên trong có bậc. Có người đi trong bánh xe thì xích kéo lên. Lúc này trong bánh xe chẳng có ai.
-
-"Nếu cháu thua thì cháu đi trong cái kia," Oliver nói. "Cả tuần luôn."
-
-## Phần còn thiếu
-
-Chẳng ai phải nhấc viên đá nào vì chuyện ấy. "Cái gì vẽ được thì đừng nhấc," bác Dolsemm nói. Bác lấy ủng gạt tuyết trên mặt cầu, rồi vẽ hai cái đinh cách nhau đúng hai mét. Giữa hai cái đinh vừa đủ chỗ cho các bậc của ông thầy, bậc nào cũng đúng cỡ thật.
-
-Oliver được cầm phấn. Bậc thứ nhất đi từ cái đinh bên trái đến chính giữa. Cậu chấm một chấm to. Bậc thứ hai dài nửa mét, cậu lại chấm một chấm. Bậc thứ ba là một phần tư.
-
-"Một," Alice vừa nói vừa ghi. "Một rưỡi. Một và ba phần tư. Một và bảy phần tám. Em ghi chỗ anh *đang đứng*, chứ không ghi chỗ anh cộng thêm. Đấy là một hàng số khác."
-
-"Bậc thì ngắn dần," giáo sư nói, "còn chỗ đứng thì xa dần. Đúng là hai hàng. Người ta nhầm hai hàng ấy với nhau suốt. Ông cũng từng nhầm trên bảng, hôm ấy lại có khách."
-
-| Viên | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| Bậc, cm | 100 | 50 | 25 | 12,5 | 6,25 | 3,13 | 1,56 | 0,78 | 0,39 |
-| Ra tới, cm | 100 | 150 | 175 | 187,5 | 193,75 | 196,88 | 198,44 | 199,22 | 199,61 |
-
-Oliver phải mài nhọn viên phấn, rồi lại phải mài nhọn lần nữa. Đến bậc thứ chín thì mũi cậu chạm mặt đá. Cái đinh đã ở ngay đấy. Cậu vẽ bậc thứ mười, bằng nửa bậc thứ chín, rồi nhìn. Vẫn chưa tới đinh.
-
-Với mười viên thì chồng đá ra tới đâu? Với một nghìn viên thì tới đâu? Và có chỗ nào mà nó không bao giờ vượt qua không? Bạn hãy đặt ngón tay lên cái chấm đầu tiên rồi tự đi tiếp từng nửa một, trước khi đọc xem Oliver nhìn thấy gì.
-
-Cậu không nhìn mấy cái chấm nữa. Cậu nhìn cái khoảng ở phía sau chúng.
-
-"Phần còn thiếu," cậu chậm rãi nói. "Em nhìn phần còn *thiếu* ấy. Sau bậc thứ nhất còn thiếu một mét, mà bậc ấy dài một mét. Sau bậc thứ hai còn thiếu nửa mét, mà bậc ấy dài nửa mét. Sau bậc thứ ba, một phần tư với một phần tư." Cậu bò ngược lại theo đường phấn, từ chấm này sang chấm kia. "Lúc nào cũng còn thiếu đúng bằng chỗ vừa đi. Rồi bậc sau lấy một nửa chỗ ấy. *Một nửa* thôi! Nó chẳng bao giờ được lấy hết. Lấy bao nhiêu thì chừa lại bấy nhiêu."
-
-"Vậy thêm một viên là được," bác Dolsemm nói.
-
-"Thêm một viên thì *chẳng bao giờ* được," Oliver nói. "Ông ấy có đặt cả nghìn viên thì vẫn cứ thiếu một bậc, đúng cái bậc ông ấy vừa đặt xong."
-
-Cậu đứng dậy. Mũi cậu dính phấn. Không ai nhắc gì đến chuyện cá cược, và cậu tự mình đi tới chỗ bánh xe, thử xem chui vào kiểu gì.
-
-![Hình 2. Các bậc vẽ đúng cỡ giữa hai cái đinh. Sau mỗi bậc, đoạn còn thiếu dài đúng bằng bậc ấy.](figs/2-missing.svg)
-
-## Hai mét
-
-"Nhưng thế thì nó *là* hai," Alice nói.
-
-Cô vẫn ngồi cạnh hình vẽ. "Em nói tất cả gộp lại ấy. Nếu có người hỏi cả hàng này ra tới đâu, em sẽ nói: hai mét."
-
-"Có bao giờ nó tới đâu," tiếng Oliver vọng ra từ bánh xe. "Anh vừa thua mất một tuần vì chuyện ấy đấy."
-
-"Đèn trên sông cũng có ngọn nào treo ở vạch hai mươi đâu, mà chúng vẫn đi về đấy. Cứ nói gần bao nhiêu," Alice nói, "em sẽ nói viên thứ mấy." Cô xoay cuốn sổ lại. "Một xăng-ti-mét? Từ viên số tám trở đi. Một sợi tóc, một phần mười mi-li-mét? Từ viên mười lăm. Đấy là lời cá của bác Palsev. Lời cá không nói về các bậc. Nó nói về các chỗ đứng. Em không cộng cả nghìn viên, càng không cộng tất cả. Chẳng ai làm nổi việc ấy. Em cộng một, rồi hai, rồi ba, rồi xem hàng các tổng đi về đâu. Và nó đi về hai."
-
-"Khi người ta viết dấu cộng với ba dấu chấm," giáo sư nói, "thì người ta chỉ muốn nói đúng chừng ấy thôi." Ông mừng lắm, và ông rét lắm.
-
-Bác Dolsemm nhìn hình vẽ. Bác lấy ủng đẩy nó một cái xem có vững không.
-
-"Bác có cách ngắn hơn," bác nói. "Nhấc viên trên cùng đi. Còn lại cái gì?"
-
-Hai anh em nghĩ.
-
-"Vẫn chồng đá ấy," Oliver nói. Bánh xe đã dừng. "Chỉ bé bằng một nửa. Một nửa, một phần tư, một phần tám. Đúng cả chồng đá, nhỏ đi một cỡ."
-
-"Vậy cả chồng là một mét cộng nửa chồng," bác Dolsemm nói. "Thế thì nửa chồng là một mét. Cả chồng là mấy?"
-
-Cách chứng minh ấy ngắn, và có dính bụi đá.
-
-![Hình 3. Nhấc viên trên cùng đi. Phần còn lại chính là cả chồng đá, chỉ bé bằng một nửa.](figs/3-again.svg)
-
-"Nếu ông thầy làm bậc sau bằng một phần ba bậc trước thì sao ạ?" Oliver hỏi. "Một, một phần ba, một phần chín?"
-
-Cậu lấy phấn thử ngay. Sau bậc thứ nhất cậu tưởng sẽ còn thiếu một mét, cậu vẽ cái đinh ở đấy, và thế là sai. Các bậc ra tới 1,33, tới 1,44, tới 1,48, còn hai mét thì xa tít. "Một mét cộng *một phần ba* chồng đá," Alice nói. "Vậy hai phần ba chồng là một mét. Cả chồng là một mét rưỡi." Cậu đo lại. Bây giờ lúc nào cũng còn thiếu đúng nửa bậc cuối, chứ không phải cả bậc.
-
-"Vậy cái của anh chỉ đúng với một nửa thôi," Oliver nói. Cậu hơi buồn. Quy tắc ấy hay thế cơ mà.
-
-::: {.play #half-steps}
-![](figs/play-still.svg)
-
-**Chồng đá đi về đâu?** Bạn hãy chọn xem bậc sau bằng mấy phần bậc trước. Cắm cái đinh đỏ vào chỗ bạn nghĩ chồng đá sẽ đi tới, rồi đặt đá. Bạn có tìm được chỗ đầu tiên mà chồng đá không bao giờ vượt qua không? Trên giấy thì cần một dải dài bằng cả trang. Một người nói một phân số, một nửa, một phần ba hay hai phần ba. Người kia chấm một chấm vào chỗ hàng bậc sẽ kết thúc, trước khi có ai vẽ bậc nào.
-:::
+Trước mặt họ là cây cầu. Cầu chưa xây xong. Những phiến đá phẳng nhô ra trên mặt nước, phiến dưới nhô ít hơn phiến trên một chút. Các bậc nhô cứ ngắn dần, ngắn dần, giống những chặng đường của bác Lummane. Vậy cây cầu ấy có phải dừng lại ở đâu đó giữa sông không?
 
 ## Bí mật toán học
 
-Lấy một danh sách số $a_1,a_2,a_3,\ldots$ không bao giờ hết. Chẳng ai cộng được tất cả. Nhưng ai cũng cộng được $n$ số đầu:
+> **Định nghĩa.** Cho các số thực $a_1,a_2,a_3,\ldots$ và đặt $s_n=a_1+a_2+\cdots+a_n$. Số $s_n$ là **tổng riêng** thứ $n$ của chuỗi $\displaystyle\sum_{k=1}^\infty a_k$. Chuỗi **hội tụ** về $S$ nếu với mọi $\varepsilon>0$ có một số $N$ sao cho $\lvert s_n-S\rvert<\varepsilon$ với mọi $n\ge N$. Khi đó $S$ là **tổng** của chuỗi. Nếu không có số $S$ nào như vậy, chuỗi **phân kỳ**.
+>
+> **Chuỗi hình học.** $\displaystyle\sum_{k=0}^\infty r^k=\frac1{1-r}$ nếu $\lvert r\rvert<1$. Nếu $\lvert r\rvert\ge1$ thì chuỗi phân kỳ.
+>
+> **Tổng kiểu kính viễn vọng.** Nếu $a_k=b_k-b_{k+1}$ và $b_k\to0$ thì $\displaystyle\sum_{k=1}^\infty a_k=b_1$.
+>
+> **Quy tắc.** Nếu $\sum a_k=A$ và $\sum b_k=B$ thì $\sum(a_k+b_k)=A+B$ và $\sum c\,a_k=cA$. Thay đổi một số hữu hạn số hạng thì chuỗi đang hội tụ vẫn hội tụ, đang phân kỳ vẫn phân kỳ. Với chuỗi hội tụ, phần dư $S-s_n$ tiến về $0$.
 
-$$s_n=a_1+a_2+\dots+a_n.$$
+Cách đọc các ký hiệu: $\sum$ nghĩa là "cộng lại", dòng nhỏ bên dưới cho biết bắt đầu đếm từ đâu, còn $\infty$ ở trên cho biết không có số cuối cùng. Chữ $\varepsilon$ là điều bạn đòi trong ván cược, $N$ là ngày tôi trả lời. Hai vạch trong $\lvert s_n-S\rvert$ biến hiệu thành khoảng cách. Khi $\lvert r\rvert\ge1$, các số hạng $r^k$ không tiến về $0$, nên các tổng riêng không bao giờ yên.
 
-Những tổng ấy gọi là **tổng riêng**. Chúng là chỗ của những cái chấm. Và chúng làm thành một dãy, như những ngọn đèn trên sông. Nếu dãy ấy có giới hạn $s$, ta nói **chuỗi** hội tụ, và $s$ là **tổng** của nó:
+## Sổ tay của Alice
 
-$$a_1+a_2+a_3+\dots=\sum_{n=1}^{\infty}a_n=s\quad\text{nghĩa là}\quad s_n\to s.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổng riêng | Cột thứ ba trên nắp ấm | Đổi một câu hỏi vô tận thành nhiều phép cộng làm xong được |
+| Tổng của chuỗi | Các tổng riêng vào dải nào thì ở luôn trong dải ấy | Cho tổng vô hạn một nghĩa rõ ràng |
+| Chuỗi hình học | Hai dòng số, các cặp giống nhau triệt tiêu | Liều thuốc, số thập phân tuần hoàn, mọi thứ giảm theo một tỉ lệ cố định |
+| Tổng kiểu kính viễn vọng | Chiếc kính viễn vọng gập lại | Tìm đúng giá trị của tổng |
+| Phân kỳ | Con mèo ra ra vào vào | Đừng tính toán với một tổng không có |
 
-> Tổng của một chuỗi không phải do cộng mãi mà thành. Nó là giới hạn của các tổng riêng.
+## Thử nghĩ xem
 
-Nếu các tổng riêng không có giới hạn thì chuỗi **phân kỳ**, và khi ấy chẳng có tổng nào để mà nói.
+1. Một người tự nhận là lười hơn, mỗi ngày đi ba phần tư quãng còn lại chứ không phải một nửa. Coi cả con đường là $1$ thì tổng các chặng là bao nhiêu? Sau ba ngày, ai gần cầu hơn?
+2. Ngày đầu bác Lummane mệt, chỉ đi được $10$ mét. Từ hôm sau bác lại theo lệ cũ. Tổng các chặng có còn không? Có đổi không?
+3. Có người nói: "Cộng vô số số dương thì kết quả phải vô tận." Bạn cho người ấy xem cái gì?
 
-Với chồng đá của ông thầy, $a_n=\frac{1}{2^{n-1}}$, và Oliver đã tìm ra $s_n=2-\frac{1}{2^{n-1}}$. Phần còn thiếu chính là bậc cuối. Bây giờ cho mỗi bậc bằng $r$ lần bậc trước, với $r$ nằm giữa $-1$ và $1$. Mẹo của bác thợ đá dùng được cả cho tổng riêng. Nhân $1+r+\dots+r^{n-1}$ với $r$ rồi trừ đi, gần như mọi thứ biến mất:
-
-$$s_n-rs_n=1-r^n,\qquad\text{nên}\qquad s_n=\frac{1-r^n}{1-r}\ \longrightarrow\ \frac{1}{1-r}.$$
-
-Đó là **chuỗi hình học**, còn gọi là chuỗi cấp số nhân. Với $r=\frac12$ nó cho 2, với $r=\frac13$ nó cho $\frac32$. Nếu $r$ từ 1 trở lên, hay từ $-1$ trở xuống, thì không có giới hạn và cũng không có tổng.
-
-Lúc nào cũng nên hỏi xem người ta đang nói đến hàng nào. Các bậc $1,\frac12,\frac14,\ldots$ đi về 0. Các tổng $1,\frac32,\frac74,\ldots$ đi về 2. Đó là hai hàng khác nhau, với hai giới hạn khác nhau.
-
-Mấy viên đá đầu không quyết định *có* tổng hay không, cũng như mấy ngọn đèn đầu chẳng quyết định gì. Nhưng chúng có quyết định tổng ấy là bao nhiêu. Ai bỏ mét đầu tiên đi thì sẽ hụt một mét.
-
-## Câu đố
-
-1. Bậc sau bằng một phần mười bậc trước, và bậc đầu là 0,9 mét: $0{,}9+0{,}09+0{,}009+\dots$ Chồng đá này ra tới đâu?
-2. Một chồng đá có các bậc $\frac12,\frac14,\frac18$ và cứ thế, nghĩa là nó bắt đầu muộn mất một viên. Nó ra tới đâu? Và nếu bỏ đi *ba* viên đầu của nó thì phần còn lại dài bao nhiêu?
-3. Có người chỉ cho bạn xem các tổng: $\frac12,\frac23,\frac34,\frac45$ và cứ thế. Các bậc là bao nhiêu, và tổng của chuỗi là bao nhiêu?
-
-::: answers
-**1.** Cả chồng là 0,9 cộng một phần mười cả chồng. Vậy chín phần mười của nó là 0,9, và chồng đá đi tới đúng 1. Vì thế $0{,}999\ldots$ và 1 là cùng một số. **2.** Nó đi tới 1, vì so với 2 thì thiếu mất mét đầu tiên. Bỏ $\frac12,\frac14,\frac18$ đi thì còn $1-\frac78=\frac18$, lại đúng bằng bậc cuối cùng vừa bỏ. **3.** Mỗi bậc là hiệu của hai tổng: $\frac12$, rồi $\frac23-\frac12=\frac16$, rồi $\frac1{12}$, rồi $\frac1{20}$. Bậc số $n$ là $\frac{1}{n(n+1)}$. Các tổng $\frac{n}{n+1}$ đi về 1, nên tổng của chuỗi là 1. Biết các tổng là biết hết.
+::: {.answers}
+**Lời giải.** 1. Tổng vẫn là $1$, vì $\frac34+\frac3{16}+\frac3{64}+\cdots=\frac34\cdot\frac1{1-\frac14}=1$. Ba phần tư nhiều hơn một nửa, nên người này chẳng lười chút nào: sau ba ngày chỉ còn $\frac1{64}$, trong khi bác Lummane còn $\frac18$. 2. Tổng vẫn có, và vẫn bằng cả con đường $1024$ mét. Từng chặng thì khác trước, nhưng mỗi ngày quãng còn lại vẫn giảm một nửa. 3. Cho xem hình vuông ở Hình 2. Mảnh nào cũng có diện tích dương, mà tất cả nằm cạnh nhau trong một hình vuông diện tích $1$, nên không tổng riêng nào vượt quá $1$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Cách chứng minh ngắn của bác Dolsemm có một lỗ hổng. Bác nói "cả chồng" như thể đã chắc là có. Ai làm y như thế với $1+2+4+8+\dots$ sẽ được "cả chồng là 1 cộng hai lần cả chồng", vậy cả chồng là $-1$, mà đá thì chẳng ai tin được. Mẹo ấy chỉ tìm ra tổng khi có tổng, và việc có tổng thì phải nhờ các tổng riêng chỉ ra trước. Cũng chẳng người thợ nào đẽo được cái bậc một phần nghìn mi-li-mét. Sau chín hay mười viên, lưỡi đục còn dày hơn cái bậc. Và sao chồng đá lại không đổ? Đặt như thế thì được, ông thầy còn cẩn thận quá mức cần thiết. Cần cẩn thận đến đâu là chuyện của ngày mai.
+**Thầy tu và con mèo.** Năm 1703, thầy tu người Ý Guido Grandi in một cuốn sách, trong đó có đúng cái tổng của con mèo, $1-1+1-1+\cdots$. Từ một chuỗi cho $\frac1{1+x}$ ông tính ra $\frac12$. Nhưng nếu ghép từng cặp thì chỉ thấy toàn số $0$. Trong bản thảo, Grandi viết rằng như thế là ông đã chứng minh được Chúa có thể tạo ra thế giới từ hư không. Người kiểm duyệt cho in phần toán và gạch bỏ lời bình ấy. Đến lần in thứ hai, năm 1710, lời bình mới được giữ lại. Ngày nay ta trả lời khác: các tổng riêng không tiến về số nào cả, nên chẳng có tổng nào để mà bằng $0$ hay bằng $\frac12$.
 
-## Trên bến tàu
-
-Buổi tối họ ngồi bên lò sưởi trong lều của bác Dolsemm. Hai chân Oliver vẫn còn bước thêm một chút. Cậu đã nhấc lên được ba xô cát, một cái ghế dài, và để luyện tay, cả Euclid.
-
-Bên kia sông đàn cừu kêu, lần nào cũng ba tiếng một. Giáo sư bảo nghe như có nhịp, hát theo được. Thế là họ hát, và hát vọng sang bên kia cho chúng đỡ buồn.
-
-::: verse
-| Bậc đầu một mét rõ ràng,
-| bậc sau một nửa, lại càng nửa thêm.
-| Viên nào vừa mới đặt lên,
-| còn xa bao nữa, nhìn xem viên này.
-| Đặt đi, đặt suốt đêm ngày,
-| chỗ nào trước vạch cũng ngay sau mình.
-| Chỉ riêng vạch số hai xinh
-| muôn đời vẫn đứng nhìn mình từ xa.
-:::
-
-Alice mở cuốn sổ trên bàn, và cô không hát. Ở trang cuối cô có ba con số, số nọ dưới số kia, mỗi thứ Bảy một số. Chúng ở trên ba cái cọc.
-
-$$65{.}536\qquad 32{.}768\qquad 16{.}384$$
-
-"Em mang mấy số này theo mấy tuần rồi," cô nói. "Số sau bằng nửa số trước. Em chỉ biết có thế."
-
-Oliver ngậm củ khoai tây, nhìn qua vai cô. Rồi cậu thôi nhai.
-
-"Nó là một *chồng đá*," cậu nói.
-
-Cậu lấy cây bút chì khỏi tay cô. "Một nửa, rồi một nửa của một nửa. Vậy phần còn thiếu bằng đúng số cuối. Nghĩa là còn thiếu mười sáu nghìn ba trăm tám mươi tư. Còn gộp tất cả lại..." Cậu viết xuống dưới, nhớ một, rồi lại nhớ một. "Một trăm ba mươi mốt nghìn không trăm bảy mươi hai."
-
-"Một trăm ba mươi mốt nghìn không trăm bảy mươi hai *cái gì*?" Alice hỏi.
-
-Oliver nhìn số thứ nhất, rồi số thứ hai. Rồi cậu lần ngón tay ngược cuốn sổ, qua các cửa âu, qua sương mù, về tận quán trọ. Ở đó có chữ của Alice: *cứ mười mét một sợi thừng, và từ quán trọ đến các cửa âu có 3.276 sợi.*
-
-"Ba mươi hai nghìn bảy trăm sáu mươi," cậu nói. "Với một tí nữa, vì chẳng ai treo thừng lên cửa âu. *Mét* đấy, Alice. Đấy là đường đi. Ở quán trọ còn sáu mươi lăm nghìn, mình đi được một nửa, còn cái cọc ở cửa âu ghi nửa kia. Đấy là đường tới đầu nguồn! Tuần nào mình cũng đi nửa chỗ còn lại, và có ai đó cắm cái cọc rồi ghi phần còn lại lên trên."
-
-Trong lều im phăng phắc. Đến giáo sư cũng đặt thìa xuống.
-
-"Đúng rồi," Alice nói. Cô cầm bút chì dò lại lần nữa, và nó vẫn đúng. "Oliver, đúng thật đấy."
-
-"Anh biết mà," Oliver nói. Hôm nay cậu thua một ván cá, và cậu không ngờ cũng bằng cái đã làm mình thua lại thắng được to thế này. Cậu xé một góc giấy, lấy tay che rồi viết gì đó. Cậu gấp mẩu giấy làm tư, rồi gấp nữa. "Đấy là số trên cái cọc sau. Thứ Bảy em mới được mở."
-
-Alice kẹp nó vào cuốn sổ nhỏ của bác Palsev. Rồi có tiếng gõ xuống bàn, và đó là bác Dolsemm.
-
-"Hay thì hay lắm," bác nói. "Nhưng cứ một nửa một nửa thì bác được hai mét, mà bác cần năm. Bác biết chuyện ấy ba mươi năm nay rồi. Còn một hàng nữa." Trông bác không vui. "Hàng những bậc dài nhất mà đá chưa đổ. Bác tính đến viên thứ ba mươi. Rồi bác thôi, vì bác không thích cái chỗ nó đang đi tới."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Cây gậy dài một thước**
-
-Sách *Trang Tử* của Trung Quốc đã hơn hai nghìn năm tuổi. Chương cuối kể về những người mê tranh cãi, và chép lại những câu họ dùng để làm bực mình nhau. Có câu: "Con chó trắng thì đen." Có câu: "Bóng con chim đang bay không hề động." Và có một câu, dịch theo bản tiếng Anh của James Legge: "Cây gậy dài một thước, mỗi ngày lấy đi một nửa, thì muôn đời cũng không hết." Đó chính là chồng đá của ông thầy, chỉ khác là dùng gậy thay cho đá. Cuốn sách không khen họ. Cãi thì họ thắng được người ta, sách viết, nhưng chẳng làm ai đổi ý.
-
-*Nguồn: "Trang Tử", chương 33, bản dịch của James Legge, 1891, trên terebess.hu.*
-:::
-
-::: card
-**Ông ấy là ai? · Một phần ba của miếng cuối**
-
-Archimedes muốn biết phần nằm giữa một đường parabol và một đường thẳng rộng bao nhiêu. Ông đặt vào đó một tam giác, rồi hai tam giác nhỏ vào hai chỗ trống, rồi bốn cái vào những chỗ trống mới. Lần nào các tam giác mới gộp lại cũng rộng bằng một phần tư những cái trước đó. Vậy là ông phải cộng 1, một phần tư, một phần mười sáu và cứ thế. Ông không viết "cứ thế mãi mãi". Ông nhìn phần còn thiếu, như Oliver. Với một phần tư thì phần ấy luôn là một phần ba của miếng cuối: các miếng, cộng thêm một phần ba miếng cuối, thì vừa đúng bốn phần ba. Rồi ông chỉ ra rằng diện tích cần tìm không thể lớn hơn, cũng không thể bé hơn bốn phần ba tam giác đầu tiên.
-
-*Nguồn: T. L. Heath, "The Works of Archimedes", 1897, "Quadrature of the Parabola", mệnh đề 23 và 24, archive.org.*
-:::
-
-::: links
-**Truyện sau:** 4.2, *Những bước nhỏ đi rất xa*. Những bậc dài nhất mà đá chưa đổ cũng cứ nhỏ dần. Đi với chúng thì được bao xa?
-
-**Quay lại:** 2.2, *Cứ nói gần bao nhiêu*. Vẫn là lời cá ở quán trọ, lần này là về các tổng.
-
-**Bưu thiếp từ ga T8** (Xấp xỉ Diophantus): *"Oliver thân mến, chúng tôi gửi các phân số đến căn bậc hai của hai. Lần nào chúng cũng tới gần hơn, và chưa phân số nào tới nơi. Chúng tôi thôi bán vé khứ hồi cho chúng rồi. Edmund & Sons, chi nhánh Hành Lý Bỏ Quên."*
-
-**Trong Math3 Handbook:** N1, mục 4.1, các định nghĩa `def:series`, `def:partial-sum` và `def:series-converges`, các mệnh đề `prop:ser-geometric` và `prop:ser-tail`, chỗ dễ nhầm `pit:ser-sequence-or-series`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Luigi Guido Grandi", MacTutor, University of St Andrews.*
