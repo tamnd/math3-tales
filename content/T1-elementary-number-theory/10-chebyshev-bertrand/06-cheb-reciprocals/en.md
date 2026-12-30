@@ -32,7 +32,7 @@ The fourth cup will be full somewhere near stone $2\cdot10^{18}$. If the cart go
 |     And cups in there were three.
 :::
 
-Now there are two possibilities. Perhaps the fourth cup will be full one day, and a fifth, and a sixth, and the bowl needs a rim without end. Or perhaps there is some level that the oil never reaches, even if the cart goes on for ever. How can one know this, if one cannot wait?
+There are two possibilities. Perhaps the fourth cup will be full one day, and a fifth, and a sixth, and the bowl needs a rim without end. Or perhaps there is some level that the oil never reaches, even if the cart goes on for ever. How can one know this, if one cannot wait?
 
 ## Small gifts can add up in two ways
 
@@ -42,7 +42,7 @@ In the first one, not only the houses but all stones from 2 on give something: s
 
 ![Figure 2. The gifts of the stones 2 to 16. Each block of one colour gives at least half a cup.](figs/02-en.svg)
 
-One can also say how fast it grows. If stone 1 gives its whole cup too, the sum up to stone $x$ is more than $\log x$.
+One can also say how fast it grows. If stone 1 gives its whole cup too, the sum up to stone $x$ is more than $\log x$. (The reason is an area under a curve. It stands after the box at the end of the tale.)
 
 In the second bowl only the square stones 4, 9, 16 and so on give something: $\frac14+\frac19+\frac1{16}+\dots$ Here one compares $\frac1{m^2}$ with something a little larger:
 
@@ -58,9 +58,11 @@ What have the houses to do with all the stones? The answer is a piece of furnitu
 
 ![Figure 3. The corner of the cupboard of 2 and 3. Each drawer holds one over a number, and no number has two drawers.](figs/03-en.svg)
 
-How much is in the whole cupboard? The first column is $1+\frac12+\frac14+\frac18+\dots=2$. The first row is $1+\frac13+\frac19+\dots=\frac32$. Each drawer is the number at the beginning of its row, times the number at the top of its column. So the whole content is the product, $2\cdot\frac32=3$. It has endlessly many drawers and holds exactly 3.
+How much is in the whole cupboard? Endlessly many numbers can add up to something quite small. The first column is $1+\frac12+\frac14+\frac18+\dots$ Take two cakes. Eat one, then half of the other, then half of what is left, and again half of what is left. What is left becomes smaller than any crumb, but you never eat more than the two cakes. So the sum is 2.
 
-With the house 5 the cupboard gets a depth, and the content is multiplied by $1+\frac15+\frac1{25}+\dots=\frac54$. Each house $p$ multiplies it by
+The first row is $S=1+\frac13+\frac19+\dots$ After the 1, the same sum comes once more, only three times smaller. So $S=1+\frac S3$. Two thirds of $S$ make 1, and $S=\frac32$.
+
+Each drawer is the number at the beginning of its row, times the number at the top of its column. So the whole content is the product, $2\cdot\frac32=3$. With the house 5 the cupboard gets a depth, and the content is multiplied by $1+\frac15+\frac1{25}+\dots=\frac54$. For each house $p$ the trick is the same: $S=1+\frac Sp$. So the house multiplies the content by
 
 $$1+\frac1p+\frac1{p^2}+\dots=\frac p{p-1}.$$
 
@@ -70,19 +72,25 @@ $$\prod_{p\le x}\frac p{p-1}\ \ge\ \sum_{m\le x}\frac1m\ >\ \log x.$$
 
 For $x=10$ the product is $2\cdot\frac32\cdot\frac54\cdot\frac76=4.375$. The sum up to $\frac1{10}$ is about 2.93, and $\log10$ is about 2.30.
 
-This is the bridge that Leonhard Euler built. On its left side there are only primes. On its right side there are all numbers, and nothing about primes. What we know about the first bowl, the one of all stones, now says something about the houses.
+Leonhard Euler found this way from the stones to the houses. What we know about the first bowl, the one of all stones, now says something about the primes.
 
 ## From a product to a sum
 
-The bowl on the cart holds a sum, and the cupboard a product. The logarithm turns the one into the other. Take the logarithm on both sides. Then we have on the left the sum of the numbers $\log\frac p{p-1}$. Each of them is only a little more than the gift $\frac1p$:
+The bowl on the cart holds a sum, and the cupboard a product. The logarithm turns the one into the other. For $x=10$ it makes a sum of four numbers out of the product 4.375:
+
+$$\log2+\log\tfrac32+\log\tfrac54+\log\tfrac76\approx1.476.$$
+
+In the bowl there are $\frac12+\frac13+\frac15+\frac17\approx1.176$ cups at this stone. The two sums differ by 0.3. It is the same with each $x$: the house $p$ has the number $\log\frac p{p-1}$, and this is only a little more than its gift $\frac1p$.
 
 $$\log\frac p{p-1}<\frac1{p-1}=\frac1p+\frac1{p(p-1)}.$$
 
-(The first step uses that $\log(1+t)$ is less than $t$, with $t=\frac1{p-1}$.) And what do the little extras $\frac1{p(p-1)}$ make together? We have met them above, in the bowl of the squares. Even with all stones they come to less than 1. So the whole difference between the two sides is less than one cup:
+(The first step uses that $\log(1+t)$ is less than $t$, with $t=\frac1{p-1}$. This too is explained after the box.) And what do the little extras $\frac1{p(p-1)}$ make together? We have met them above, in the bowl of the squares. Even with all stones they come to less than 1. So the bowl holds less than one cup below the logarithm of the product.
+
+Now the other side. The product is more than $\log x$. So its logarithm is more than the logarithm of the number $\log x$, and one writes this as $\log\log x$. For $x=10$ it is $\log2.303\approx0.834$. Together:
 
 $$\sum_{p\le x}\frac1p>\log\log x-1.$$
 
-Here is the answer. $\log x$ becomes as large as one likes, and so does its logarithm. The bowl has no level that the oil never reaches. The fourth cup will be full, and the fortieth too.
+Here is the answer. $\log x$ becomes as large as one likes, and so does its logarithm. There is no level that the oil never reaches. The fourth cup will be full, and the fortieth too.
 
 | Stone $x$ | In the bowl | $\log\log x$ | Difference |
 |---:|---:|---:|---:|
@@ -92,7 +100,7 @@ Here is the answer. $\log x$ becomes as large as one likes, and so does its loga
 
 A logarithm is a slow thing, as Alice knew from the road: ten times as far, and it grows by 2.3. A logarithm of a logarithm is so slow that one takes it for a wall. At the stone with a hundred zeros it is 5.44. But the table shows that this slow function is not only a lower bound. It is the real path of the bowl, up to a difference that settles down near 0.2615. (This last fact was proved by Franz Mertens in 1874. We take it from him on trust.)
 
-![Figure 4. The oil in the bowl at the stones 10, 100, 1000 and so on. The points lie on the curve of log log x plus 0.2615, high above the bound of the proof.](figs/04-en.svg)
+![Figure 4. The oil in the bowl at the stones 10, 100, 1000 and so on. The first point lies a little above the curve of log log x plus 0.2615, the others almost on it. The bound of the proof is far below.](figs/04-en.svg)
 
 ## What the bowl knows about the houses
 
@@ -106,9 +114,9 @@ One sees it on the road too.
 | 10,000 | 100 | 1,229 |
 | 1,000,000 | 1,000 | 78,498 |
 
-The bowl says that this lead is no accident of the first million. If the houses ever became as rare as the squares and stayed so, the bowl would have to stop.
+This is only the first million. But the bowl speaks about the whole road: the houses cannot become as rare as the squares later on and stay so. If they did, the bowl would have to stop.
 
-![Figure 5. Three bowls: all stones, the houses, the squares. Two of them have no upper end.](figs/05-en.svg)
+![Figure 5. Three bowls: all stones, the houses, the squares. The dashed walls go up for ever.](figs/05-en.svg)
 
 ## The road so far
 
@@ -121,8 +129,8 @@ Tullakarr gave Oliver a full can, so that he could read. In return he read this 
 
 | If every stone would give its part,
 |     The oil would overflow.
-| If only squares would take to heart
-|     To pour, it would stay low.
+| If only squares would pour their part,
+|     The level would stay low.
 |
 | The houses fill a cupboard. Look,
 |     Each number has its place.
@@ -134,10 +142,10 @@ Tullakarr gave Oliver a full can, so that he could read. In return he read this 
 | It's log of log, and that's as slow
 |     As treacle in a dream.
 |
-| There is no mark upon the bowl
-|     That stays above the oil.
-| But wait to see it reach a goal,
-|     And all your tea will spoil.
+| No mark is safe upon the wall,
+|     The oil will climb that high.
+| But if you wait to see them all,
+|     Your teapot will run dry.
 :::
 
 While he was reading, Alice looked out at both sides of the road. The first house, 2, stands in the middle of the way, and the cart has to go around it. All other houses have odd numbers. Those on the left leave 1 when one divides them by 4: 5, 13, 17, 29. Those on the right leave 3: 3, 7, 11, 19. Together they never end, and the bowl never stops. But what if one side ran out somewhere, and only the other went on?
@@ -181,6 +189,6 @@ Why is $\sum\frac1m$ larger than $\log x$? The number $\log x$ is the area under
 
 *Source: L. Euler, "Variae observationes circa series infinitas" (E72), Theorem 19, translation in the Euler Archive.*
 
-**When is the fourth cup full?** Nobody can add up so many primes one after the other. Eric Bach, Dominic Klyve and Jonathan Sorenson found the answer in 2009 with a faster way to sum over primes: it takes 43,922,730,588,128,390 houses. The third cup had needed 361,139. For the fifth cup one would have to go to a stone with about fifty digits, and the bound of our proof promises less than four cups even there. A cup in this bowl is always the same amount of oil. The way to it is what grows.
+**When is the fourth cup full?** The Online Encyclopedia of Integer Sequences has the answer. It takes 43,922,730,588,128,390 houses, and the entry says that Tomás Oliveira e Silva found this number in 2005. The third cup had needed 361,139. For the fifth cup one would have to go to a stone with about fifty digits, and the bound of our proof promises less than four cups even there.
 
-*Source: E. Bach, D. Klyve and J. Sorenson, "Computing prime harmonic sums", Mathematics of Computation 78, 2009, and OEIS A046024.*
+*Source: The Online Encyclopedia of Integer Sequences, sequence A046024.*

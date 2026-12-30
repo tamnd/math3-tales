@@ -17,7 +17,7 @@ TEXT = {
                 'Bars of height 1/2, 1/3, up to 1/16 in blocks of 1, 2, 4 and 8 bars',
                 'A cupboard with five rows for 1, 2, 4, 8, 16 and four columns for 1, 3, 9, 27',
                 'Six points from x = 10 to a million on the curve log log x plus 0.2615, and the bound far below',
-                'Three bowls. In two of them an arrow goes up, the third is not full',
+                'Three bowls. In two of them an arrow goes up between dashed walls, the third is not full',
                 'Six steps: all stones, the cupboard, the product of Euler, logarithm, extras, the bowl']),
     'vi': dict(
         sep='\u2009', full=['chén thứ 1', 'chén thứ 2', 'chén thứ 3', 'chén thứ 4'], house='nhà', near='gần', block=['1/2', 'hơn 1/2'],
@@ -25,13 +25,13 @@ TEXT = {
         bound='log log x − 1', stone='mốc x', cups='chén', names=['mọi mốc', 'các nhà', 'số chính phương'],
         ends=['không bị chặn', 'không bị chặn', 'không tới 1'],
         road=[('Mọi mốc', 'mỗi khúc nửa chén'), ('Cái tủ', 'mỗi số một ngăn'), ('Tích Euler', 'lớn hơn log x'),
-              ('Logarit', 'tích thành tổng'), ('Phần nhỉnh', 'cả thảy chưa tới 1'), ('Cái bát', 'lớn hơn log log x − 1')],
+              ('Logarit', 'tích thành tổng'), ('Phần dôi', 'cả thảy chưa tới 1'), ('Cái bát', 'lớn hơn log log x − 1')],
         titles=['Cái bát có vạch cho bốn chén. Chén thứ nhất đầy ở nhà 5, thứ hai ở nhà 277, thứ ba ở nhà 5 195 977',
                 'Các cột cao 1/2, 1/3, cho đến 1/16, chia thành khúc 1, 2, 4 và 8 cột',
                 'Cái tủ có năm hàng 1, 2, 4, 8, 16 và bốn cột 1, 3, 9, 27',
                 'Sáu điểm từ x = 10 đến một triệu trên đường cong log log x cộng 0,2615, cận dưới nằm thấp hơn nhiều',
-                'Ba cái bát. Ở hai bát có mũi tên đi lên, bát thứ ba không đầy',
-                'Sáu bước: mọi mốc, cái tủ, tích Euler, logarit, phần nhỉnh, cái bát']),
+                'Ba cái bát. Ở hai bát có mũi tên đi lên giữa hai thành vẽ nét đứt, bát thứ ba không đầy',
+                'Sáu bước: mọi mốc, cái tủ, tích Euler, logarit, phần dôi, cái bát']),
 }
 
 
@@ -116,7 +116,9 @@ def three(t, num):
         s.path(f'M{x} {top}H{x + 150}V158Q{x + 150} 188 {x + 120} 188H{x + 30}Q{x} 188 {x} 158Z', OIL, opacity=.75)
         s.path(f'M{x} 66V158Q{x} 188 {x + 30} 188H{x + 120}Q{x + 150} 188 {x + 150} 158V66', stroke=INK, width=3)
         if i < 2:
-            s.arrow(x + 75, top + 44, x + 75, 30 + 26 * i, ORANGE, 4, head=14)
+            s.line(x, 66, x, 12, INK, 3, '7 6')
+            s.line(x + 150, 66, x + 150, 12, INK, 3, '7 6')
+            s.arrow(x + 75, top + 44, x + 75, 20 + 26 * i, ORANGE, 4, head=14)
         else:
             s.line(x, 118, x + 150, 118, INK, 1.5, '6 5')
             s.text(x + 158, 123, 1, at='start', size=16, bold=True)

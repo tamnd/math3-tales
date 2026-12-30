@@ -52,6 +52,10 @@ if __name__ == '__main__':
     # the cupboard
     product = prod(Fraction(p, p - 1) for p in (2, 3, 5, 7))
     assert product == Fraction(35, 8) and Fraction(2) * Fraction(3, 2) == 3 and 3 * Fraction(5, 4) == Fraction(15, 4)
+    # its logarithm at stone 10 and the bowl there
+    logs = sum(log(p / (p - 1)) for p in (2, 3, 5, 7))
+    assert abs(logs - log(4.375)) < 1e-12 and round(logs, 3) == 1.476 and round(logs - AT[10], 1) == .3
+    assert round(log(10), 3) == 2.303
     assert round(harmonic(10), 2) == 2.93 and round(log(10), 2) == 2.30 and harmonic(10) < product
     cells = [2 ** a * 3 ** b for a in range(12) for b in range(8)]
     assert len(set(cells)) == len(cells) and {m for m in range(1, 1000) if m // (m & -m) in (1, 3, 9, 27, 81, 243, 729)} <= set(cells)

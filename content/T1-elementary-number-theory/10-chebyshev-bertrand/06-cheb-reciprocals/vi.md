@@ -16,7 +16,7 @@ Chén thứ tư sẽ đầy ở quãng gần mốc $2\cdot10^{18}$. Nếu chiế
 ::: {.verse}
 **Chén thứ tư**
 
-| Oliver đứng trông dầu:
+| Oliver ngóng mức dầu:
 | "Ba đầy rồi đấy, còn lâu gì nào?"
 | Giọt rơi, cậu chép, cậu rao:
 | "Sắp rồi!" Trăng lặn, trời sao tắt dần.
@@ -29,7 +29,7 @@ Chén thứ tư sẽ đầy ở quãng gần mốc $2\cdot10^{18}$. Nếu chiế
 
 Có hai khả năng. Có thể một ngày kia chén thứ tư đầy, rồi chén thứ năm, thứ sáu, và cái bát phải có thành cao vô tận. Hoặc có một mức mà dầu không bao giờ dâng tới, dù xe có đi mãi. Làm sao biết được, khi ta không thể ngồi đợi?
 
-## Góp ít có thể thành hai kiểu
+## Góp nhỏ dần, hai kết cục
 
 Phần góp cứ nhỏ dần, và người ta dễ nghĩ rằng thế là xong chuyện. Chưa xong đâu. Hãy nhìn sang hai cái bát khác trước đã.
 
@@ -37,7 +37,7 @@ Phần góp cứ nhỏ dần, và người ta dễ nghĩ rằng thế là xong c
 
 ![Hình 2. Phần góp của các mốc từ 2 đến 16. Mỗi khúc cùng màu góp ít nhất nửa chén.](figs/02-vi.svg)
 
-Có thể nói cả tốc độ dâng lên. Nếu mốc 1 cũng góp trọn một chén của mình thì tổng đến mốc $x$ lớn hơn $\log x$.
+Có thể nói cả tốc độ dâng lên. Nếu mốc 1 cũng góp trọn một chén của mình thì tổng đến mốc $x$ lớn hơn $\log x$. (Lý do là một diện tích dưới đường cong, để dành ở phần sau cái khung cuối truyện.)
 
 Ở cái bát thứ hai, chỉ các mốc chính phương 4, 9, 16, ... góp dầu: $\frac14+\frac19+\frac1{16}+\dots$ Ở đây ta so $\frac1{m^2}$ với một số lớn hơn một chút:
 
@@ -45,17 +45,21 @@ $$\frac1{m^2}<\frac1{m(m-1)}=\frac1{m-1}-\frac1m.$$
 
 Cộng các số này lại từ $m=2$. Ta được $1-\frac12$, rồi $\frac12-\frac13$, rồi $\frac13-\frac14$. Số nào vừa bị lấy đi thì ở bước sau được trả lại. Còn lại là 1 bớt đi một chút. Vậy bát này không bao giờ được nổi một chén, dù chẳng ai ngừng rót.
 
-Thế là có hai loại bát, và chỉ biết phần góp nhỏ dần thì chưa biết mình có loại nào. Nhà thì ít hơn mốc, nhưng nhiều hơn mốc chính phương. Câu hỏi là các nhà nằm ở bên nào của ranh giới.
+Thế là có hai loại bát, và chỉ thấy phần góp nhỏ dần thì chưa biết bát thuộc loại nào. Nhà thì ít hơn mốc, nhưng nhiều hơn mốc chính phương. Câu hỏi là các nhà nằm ở bên nào của ranh giới.
 
 ## Cái tủ nhiều ngăn
 
-Các nhà thì liên quan gì đến tất cả các mốc? Câu trả lời là một món đồ gỗ. Với mỗi số $m$ chỉ có thừa số nguyên tố 2 và 3, ta cất số $\frac1m$ vào một ngăn tủ. Đi từ hàng này sang hàng khác thì lũy thừa của 2 thay đổi, đi từ cột này sang cột khác thì lũy thừa của 3 thay đổi.
+Các nhà thì liên quan gì đến tất cả các mốc? Muốn trả lời, ta cần một cái tủ. Với mỗi số $m$ chỉ có thừa số nguyên tố 2 và 3, ta cất số $\frac1m$ vào một ngăn tủ. Đi từ hàng này sang hàng khác thì lũy thừa của 2 thay đổi, đi từ cột này sang cột khác thì lũy thừa của 3 thay đổi.
 
-![Hình 3. Góc của cái tủ dành cho 2 và 3. Mỗi ngăn chứa một phần của một số, và không số nào có hai ngăn.](figs/03-vi.svg)
+![Hình 3. Góc của cái tủ dành cho 2 và 3. Mỗi ngăn chứa nghịch đảo của một số, và không số nào có hai ngăn.](figs/03-vi.svg)
 
-Cả tủ chứa bao nhiêu? Cột đầu tiên là $1+\frac12+\frac14+\frac18+\dots=2$. Hàng đầu tiên là $1+\frac13+\frac19+\dots=\frac32$. Số trong mỗi ngăn bằng số ở đầu hàng nhân với số ở đầu cột. Vậy cả tủ chứa đúng bằng tích, $2\cdot\frac32=3$. Tủ có vô số ngăn mà chứa vừa đúng 3.
+Cả tủ chứa bao nhiêu? Vô số số cộng lại vẫn có thể chỉ được một tổng nhỏ. Cột đầu tiên là $1+\frac12+\frac14+\frac18+\dots$ Hãy lấy hai chiếc bánh. Ăn hết một chiếc, rồi nửa chiếc kia, rồi nửa phần còn lại, rồi lại nửa phần còn lại. Phần còn lại sẽ nhỏ hơn mọi mẩu vụn, nhưng ta không bao giờ ăn quá hai chiếc bánh. Vậy tổng là 2.
 
-Thêm nhà 5 thì tủ có thêm chiều sâu, và số chứa được nhân với $1+\frac15+\frac1{25}+\dots=\frac54$. Mỗi nhà $p$ nhân thêm vào
+Hàng đầu tiên là $S=1+\frac13+\frac19+\dots$ Sau số 1, tổng ấy lại hiện ra lần nữa, chỉ nhỏ đi ba lần. Vậy $S=1+\frac S3$. Hai phần ba của $S$ bằng 1, nên $S=\frac32$.
+
+Số trong mỗi ngăn bằng số ở đầu hàng nhân với số ở đầu cột. Vậy cả tủ chứa đúng bằng tích, $2\cdot\frac32=3$.
+
+Thêm nhà 5 thì tủ có thêm chiều sâu, và số chứa được nhân với $1+\frac15+\frac1{25}+\dots=\frac54$. Với nhà $p$ nào ta cũng làm được như thế: $S=1+\frac Sp$. Vậy mỗi nhà nhân thêm vào
 
 $$1+\frac1p+\frac1{p^2}+\dots=\frac p{p-1}.$$
 
@@ -65,19 +69,25 @@ $$\prod_{p\le x}\frac p{p-1}\ \ge\ \sum_{m\le x}\frac1m\ >\ \log x.$$
 
 Với $x=10$, tích là $2\cdot\frac32\cdot\frac54\cdot\frac76=4{,}375$. Tổng đến $\frac1{10}$ chừng 2,93, còn $\log10$ chừng 2,30.
 
-Đó là chiếc cầu do Leonhard Euler bắc. Bên trái cầu chỉ có số nguyên tố. Bên phải là mọi số, chẳng nhắc gì đến số nguyên tố. Điều ta biết về cái bát thứ nhất, bát của mọi mốc, giờ nói lên một điều về các nhà.
+Leonhard Euler đã tìm ra lối đi này, từ các mốc sang các nhà. Điều ta biết về cái bát thứ nhất, bát của mọi mốc, giờ nói lên một điều về số nguyên tố.
 
 ## Từ tích sang tổng
 
-Cái bát trên xe chứa một tổng, còn cái tủ chứa một tích. Logarit biến tích thành tổng. Lấy logarit hai vế thì bên trái được tổng của các số $\log\frac p{p-1}$. Mỗi số ấy chỉ nhỉnh hơn phần góp $\frac1p$ một chút:
+Cái bát trên xe chứa một tổng, còn cái tủ chứa một tích. Logarit biến tích thành tổng. Với $x=10$, tích 4,375 thành tổng của bốn số:
+
+$$\log2+\log\tfrac32+\log\tfrac54+\log\tfrac76\approx1{,}476.$$
+
+Trong bát, ở mốc này, có $\frac12+\frac13+\frac15+\frac17\approx1{,}176$ chén. Hai tổng chênh nhau 0,3. Với $x$ nào cũng thế: nhà $p$ ứng với số $\log\frac p{p-1}$, chỉ nhỉnh hơn phần góp $\frac1p$ một chút.
 
 $$\log\frac p{p-1}<\frac1{p-1}=\frac1p+\frac1{p(p-1)}.$$
 
-(Bước đầu dùng điều này: $\log(1+t)$ nhỏ hơn $t$, với $t=\frac1{p-1}$.) Còn những phần nhỉnh $\frac1{p(p-1)}$ cộng lại được bao nhiêu? Ta đã gặp chúng ở trên, trong cái bát của các số chính phương. Lấy cả mọi mốc thì chúng cũng chưa tới 1. Vậy hai bên chênh nhau chưa đầy một chén:
+(Bước đầu dùng điều này: $\log(1+t)$ nhỏ hơn $t$, với $t=\frac1{p-1}$. Lý do cũng nằm ở phần sau cái khung.) Còn những phần dôi $\frac1{p(p-1)}$ cộng lại được bao nhiêu? Ta đã gặp chúng ở trên, trong cái bát của các số chính phương. Lấy cả mọi mốc thì chúng cũng chưa tới 1. Vậy dầu trong bát kém logarit của tích chưa đầy một chén.
+
+Giờ sang vế kia. Tích lớn hơn $\log x$. Vậy logarit của tích lớn hơn logarit của chính số $\log x$, viết là $\log\log x$. Với $x=10$, đó là $\log2{,}303\approx0{,}834$. Gộp lại:
 
 $$\sum_{p\le x}\frac1p>\log\log x-1.$$
 
-Câu trả lời đây rồi. $\log x$ lớn bao nhiêu cũng được, nên logarit của số ấy cũng vậy. Không có mức nào mà dầu không dâng tới. Chén thứ tư sẽ đầy, và chén thứ bốn mươi cũng sẽ đầy.
+Câu trả lời đây rồi. $\log x$ lớn tùy ý, nên logarit của số ấy cũng vậy. Không có mức nào mà dầu không dâng tới. Chén thứ tư sẽ đầy, và chén thứ bốn mươi cũng sẽ đầy.
 
 | Mốc $x$ | Trong bát | $\log\log x$ | Chênh lệch |
 |---:|---:|---:|---:|
@@ -87,7 +97,7 @@ Câu trả lời đây rồi. $\log x$ lớn bao nhiêu cũng được, nên log
 
 Logarit vốn đã chậm, Alice biết điều đó từ con đường: đi xa gấp mười thì logarit mới tăng 2,3. Logarit của logarit thì chậm đến nỗi người ta tưởng là đứng yên. Ở mốc có một trăm số 0, hàm số này mới bằng 5,44. Nhưng bảng cho thấy hàm số chậm chạp ấy không chỉ là một cận dưới. Dầu trong bát thật sự đi theo đường của hàm số ấy, với một chênh lệch ổn định dần ở gần 0,2615. (Điều cuối này do Franz Mertens chứng minh năm 1874. Ở đây ta tin lời ông.)
 
-![Hình 4. Dầu trong bát ở các mốc 10, 100, 1000, ... Các điểm nằm trên đường cong log log x cộng 0,2615, cao hơn hẳn cận của chứng minh.](figs/04-vi.svg)
+![Hình 4. Dầu trong bát ở các mốc 10, 100, 1000, ... Điểm đầu nằm cao hơn đường cong log log x cộng 0,2615 một chút, các điểm sau gần như nằm trên đó. Cận của chứng minh nằm thấp hơn nhiều.](figs/04-vi.svg)
 
 ## Cái bát biết gì về các nhà
 
@@ -101,9 +111,9 @@ Nhìn trên đường cũng thấy.
 | 10 000 | 100 | 1229 |
 | 1 000 000 | 1000 | 78 498 |
 
-Cái bát cho biết đó không phải chuyện tình cờ của một triệu mốc đầu. Nếu đến lúc nào đó các nhà thưa như số chính phương rồi cứ thế về sau, thì dầu trong bát phải dừng.
+Đó mới là một triệu mốc đầu. Nhưng cái bát nói về cả con đường: về sau các nhà cũng không thể thưa như số chính phương rồi cứ thưa mãi như thế. Nếu vậy thì dầu trong bát phải dừng.
 
-![Hình 5. Ba cái bát: mọi mốc, các nhà, các số chính phương. Hai trong ba bát không có mức chặn trên.](figs/05-vi.svg)
+![Hình 5. Ba cái bát: mọi mốc, các nhà, các số chính phương. Thành bát vẽ nét đứt thì cao mãi.](figs/05-vi.svg)
 
 ## Con đường đã đi
 
@@ -116,10 +126,10 @@ Bà Tullakarr cho Oliver hẳn một can đầy để cậu có đèn mà đọc
 
 | Nếu mốc nào cũng góp,
 | Bát tràn, chẳng còn nghi.
-| Chỉ số chính phương góp,
+| Chỉ số chính phương rót,
 | Một chén có đầy chi!
 |
-| Các nhà đóng cái tủ,
+| Lấy các nhà dựng tủ,
 | Ngăn nào cũng có tên.
 | Mỗi số đúng một chỗ,
 | Không ai sót, ai chen.
@@ -172,10 +182,10 @@ Vì sao $\sum\frac1m$ lớn hơn $\log x$? Số $\log x$ là diện tích dướ
 
 ## Ghi chú lịch sử
 
-**Lớn vô hạn, và nhỏ hơn vô hạn lần.** Trong một bài viết năm 1737, Leonhard Euler viết tổng theo mọi số thành tích theo các số nguyên tố, và định lý cuối cùng của bài nói về chính cái bát của chúng ta. Tổng nghịch đảo của các số nguyên tố, theo ông, "lớn vô hạn nhưng nhỏ hơn tổng của chuỗi điều hòa vô hạn lần", và "như là logarit của tổng sau". Chuỗi điều hòa là cái bát của mọi mốc. Euler dùng những thứ vô hạn táo bạo hơn người ta ngày nay. Nhưng câu cuối của ông nói đúng điều mà bảng ở trên cho thấy, một logarit của logarit.
+**Vô hạn này nhỏ hơn vô hạn kia.** Trong một bài viết năm 1737, Leonhard Euler viết tổng theo mọi số thành tích theo các số nguyên tố, và định lý cuối cùng của bài nói về chính cái bát của chúng ta. Tổng nghịch đảo của các số nguyên tố, theo ông, "lớn vô hạn nhưng nhỏ hơn tổng của chuỗi điều hòa vô hạn lần", và "như là logarit của tổng thứ hai". Chuỗi điều hòa là cái bát của mọi mốc. Euler làm việc với vô hạn bạo tay hơn ngày nay. Nhưng câu cuối của ông nói đúng điều mà bảng ở trên cho thấy, một logarit của logarit.
 
 *Nguồn: L. Euler, "Variae observationes circa series infinitas" (E72), Định lý 19, bản dịch tiếng Anh trong Euler Archive.*
 
-**Bao giờ chén thứ tư đầy?** Không ai cộng lần lượt được ngần ấy số nguyên tố. Năm 2009 Eric Bach, Dominic Klyve và Jonathan Sorenson tìm ra đáp án nhờ một cách cộng theo số nguyên tố nhanh hơn: phải cần 43 922 730 588 128 390 nhà. Chén thứ ba chỉ cần 361 139 nhà. Muốn đầy chén thứ năm thì phải đi đến một mốc có chừng năm mươi chữ số, và ngay ở đó cận trong chứng minh của ta cũng chỉ hứa chưa tới bốn chén. Chén nào trong bát cũng chứa chừng ấy dầu. Chỉ có quãng đường để đầy chén là dài thêm.
+**Bao giờ chén thứ tư đầy?** Bách khoa toàn thư trực tuyến về dãy số nguyên (OEIS) có câu trả lời. Phải cần 43 922 730 588 128 390 nhà, và mục ấy ghi rằng Tomás Oliveira e Silva tìm ra con số này năm 2005. Chén thứ ba chỉ cần 361 139 nhà. Muốn đầy chén thứ năm thì phải đi đến một mốc có chừng năm mươi chữ số, và ngay ở đó cận trong chứng minh của ta cũng chỉ hứa chưa tới bốn chén.
 
-*Nguồn: E. Bach, D. Klyve và J. Sorenson, "Computing prime harmonic sums", Mathematics of Computation 78, 2009, và OEIS A046024.*
+*Nguồn: The Online Encyclopedia of Integer Sequences, dãy A046024.*
