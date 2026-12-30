@@ -57,7 +57,7 @@
 \newcommand\taletop{\rowcolor{tint}}
 \newcommand\talemid{\arrayrulecolor{accent}\specialrule{0.6pt}{0pt}{2.5pt}()}
 \newcommand\talehair{\arrayrulecolor{rule}\specialrule{0.3pt}{1.5pt}{2.5pt}()}
-\newcommand\talebottom{\arrayrulecolor{rule}\specialrule{0.6pt}{2.5pt}{0pt}()}
+\newcommand\talebottom{\noalign{\nobreak}\arrayrulecolor{rule}\specialrule{0.6pt}{2.5pt}{0pt}()}
 % the same rules for a table in a box: it is a tabular, and there a "()" would be printed
 \newcommand\talemidbox{\arrayrulecolor{accent}\specialrule{0.6pt}{0pt}{2.5pt}}
 \newcommand\talehairbox{\arrayrulecolor{rule}\specialrule{0.3pt}{1.5pt}{2.5pt}}
@@ -90,6 +90,12 @@
 \newcommand\taleheads{ink}
 \titleformat{\subsection}[block]{\bfseries\raggedright\large\color{\taleheads}}{}{0pt}{#1}
 \titlespacing*{\subsection}{0pt}{18pt plus 4pt}{6pt}
+% The \needspace of the package and the headings of LaTeX invite a new page, also when the page has much room left.
+% These two only end a page when the room is too small, so a poem or a box does not stand alone on a page.
+% When the text has just run over the foot of the page, the full page goes out first. Otherwise the last line of the text gets a page of its own.
+\renewcommand\needspace[1]{\par\ifdim\pagetotal>\pagegoal\penalty\z@\fi\begingroup\dimen@=#1\relax\dimen@ii=\pagegoal\advance\dimen@ii-\pagetotal
+  \ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+\@secpenalty=0
 % a table that does not fit goes to the next page: its heading goes with it
 \pretocmd{\subsection}{\needspace{10\baselineskip}}{}{}
 \titleformat{\subsubsection}[block]{\bfseries\itshape\raggedright\normalsize}{}{0pt}{#1}

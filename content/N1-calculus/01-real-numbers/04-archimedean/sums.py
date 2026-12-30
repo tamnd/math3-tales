@@ -1,43 +1,60 @@
-"""Every number of N1 1.4 that a reader can check. The cat goes 1/400 of a length with each step."""
+"""The numbers of N1 1.4: the steps of the cat, the bet for 1/n, the tar on the rope."""
 from fractions import Fraction as F
-from math import ceil, floor, sqrt
+from math import floor
 
-STEP = F(25, 100)                                                                # one step in metres
-assert 565 * STEP == F('141.25') and 566 * STEP == F('141.5') and 565 * .25 < 100 * sqrt(2) < 566 * .25
-assert 280 * STEP == 70 and 284 * STEP == 71 and 285 * STEP == F('71.25')
-left, right = F('71.10'), F('71.40')                                             # the patch of tar
-assert [k for k in range(1000) if left < k * STEP < right] == [285] and STEP < right - left == F('0.3')
-assert STEP / 100 == F(1, 400) and 270 * STEP < 70 and 120 * STEP == 30
+GATE = 2 ** .5  # in lengths; one length is 100 metres
+STEP = F(1, 400)  # 25 centimetres
+TAR = (F(711, 1000), F(714, 1000))
 
 
-def past(a, b):
-    """The first n with n * a > b."""
-    return floor(b / a) + 1
+def steps_past(way, step):
+    """The first n with n * step > way."""
+    n = floor(way / step)
+    while n * step <= way:
+        n += 1
+    return n
 
 
-assert past(F('0.7'), F('4.5')) == 7 and 7 * F('0.7') == F('4.9')
-assert past(F('0.003'), F(1)) == 334 and 334 * F('0.003') == F('1.002')
-assert past(1 / 400, sqrt(2)) == 566 and F(566, 400) == F('1.415')
-assert past(F('0.0007'), F(1)) == 1429 and round(1 / .0007, 2) == 1428.57        # puzzle 1
-days = F(10) / F('0.001')                                                        # puzzle 2
-assert days == 10000 and 27 * 366 < days < 28 * 365
-assert 10 - 10 * (1 - F(1, 2 ** 50)) > 0
+def first_below(eps):
+    n = 1
+    while F(1, n) >= eps:
+        n += 1
+    return n
 
 
-def prints(n, x, y):
-    """The numbers m with x <= m/n <= y."""
-    return range(ceil(x * n), floor(y * n) + 1)
+def fraction_between(x, y):
+    """The first print beyond x, with steps 1/n shorter than the gap."""
+    n = first_below(y - x)
+    return F(floor(n * x) + 1, n), n
 
 
-x, y = F('0.71'), F('0.74')
-assert F(1, 34) < y - x < F(1, 33) and floor(34 * x) + 1 == 25 and x < F(25, 34) < y and round(25 / 34, 3) == .735 and x < F(5, 7) < y
-assert max(n for n in range(1, 3000) if not prints(n, x, y)) == 31               # the shortest step that jumps over
-thin = F('1.4142'), F('1.4143')
-assert min(n for n in range(1, 3000) if prints(n, *thin)) == 70 and list(prints(70, *thin)) == [99]
-assert all(prints(n, *thin) for n in range(10000, 12000)) and (thin[1] - thin[0]) * 100 == F('0.01')
-for n in range(1, 400):                                                          # the density proof on many patches
-    for k in range(60):
-        a = F(k * 37 % 200, 101); b = a + F(1, n) + F(1, 10 ** 6); m = floor(n * a) + 1
-        assert a < F(m, n) < b
-for n in range(15, 200):                                                         # puzzle 3, a cat with steps of sqrt(2)/n
-    if sqrt(2) / n < .03: assert any(.71 < m * sqrt(2) / n < .74 for m in range(1, n))
+if __name__ == '__main__':
+    metres = 100 * GATE
+    assert [steps_past(metres, s) for s in (.25, .1, .01, .001)] == [566, 1415, 14143, 141422]
+    assert 565 * .25 == 141.25 and 566 * .25 == 141.5
+    # the place nobody passes, tried at 100 metres
+    assert 400 * .25 == 100 and 399 * .25 == 99.75 and 400 * .25 > 99.75 and 401 * .25 > 100
+    # halving
+    total, piece = F(0), F(1)
+    for _ in range(50):
+        piece /= 2
+        total += piece
+        assert total == 1 - piece < 1
+    # the bet
+    assert [first_below(F(e)) for e in ('0.3', '0.01', '0.003')] == [4, 101, 334]
+    assert F(1, 333) > F(3, 1000) > F(1, 334)
+    assert first_below(F('0.3')) == 4
+    # the walkers: t against 1000, and 1/t against 1/1000, at times after 1000
+    assert all(u > 1000 and 0 < F(1, u) < F(1, 1000) for u in range(1001, 1200))
+    # whole part
+    assert floor(2.7) == 2 and floor(-2.7) == -3 and floor(5) == 5 and floor(141.42 / .25) == 565
+    # the tar, there and back
+    assert STEP < TAR[1] - TAR[0]
+    there = [n for n in range(566) if TAR[0] < n * STEP < TAR[1]]
+    back = [n for n in range(566) if TAR[0] < GATE - n * STEP < TAR[1]]
+    assert there == [285] and back == [281]
+    print([float(n * STEP * 100) for n in (284, 285, 286)], [round(100 * GATE - n * .25, 2) for n in (280, 281, 282)])
+    assert fraction_between(F(71, 100), F(74, 100)) == (F(25, 34), 34)
+    assert fraction_between(F(1, 5), F(1, 4)) == (F(5, 21), 21) and F(1, 5) < F(5, 21) < F(1, 4)
+    assert first_below(F('0.0007')) == 1429
+    print('ok')

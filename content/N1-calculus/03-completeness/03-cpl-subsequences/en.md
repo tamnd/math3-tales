@@ -1,241 +1,191 @@
 ---
 title: The Gull That Always Comes Back
+form: 2
+quote: "I put it on the left, and she went right. I put it on the right, and she went for my hat."
+by: "Kolumm, with the dish still in his hand"
 ---
 
-::: sofar
-**The story so far.** Lock two comes to rest at the number $e$, and this is the first number in ink on the form of Kolumm. Oliver has lost his bet and carried forty crates of ice to the wall beside lock six. For a moment he laid the small brass spanner on the wall, and a gull took it. No other spanner fits the forks, and without a fork no gate opens. It is Tuesday, and the ship starts on Saturday at eight.
+On Monday the gull took Kolumm's sandwich, on Tuesday she took the next one, and on Wednesday he bought a dish of fish. A gull who has fish within reach leaves a sandwich alone. The dish had one screw. It could be fixed to the wall in one place, and there it would stay for ever. The question was where.
+
+The gull lives over lock six. The wall there is four metres long, and in the middle of it stands a lamp. Every hour the bell frightens the gull, she flies up, and she comes down again somewhere else on the wall. Kolumm had made a list. It is a sequence, like the chalk marks of lock one, with one number for each bell and no last bell. He measured in metres from the lamp, to the right with plus and to the left with minus.
+
+| Bell $n$ | Place $a_n$ (m) | Side |
+|---:|---:|---|
+| 1 | −1.500 | left |
+| 2 | 1.000 | right |
+| 3 | −0.833 | left |
+| 4 | 0.750 | right |
+| 5 | −0.700 | left |
+| 6 | 0.667 | right |
+| 7 | −0.643 | left |
+
+The gull had a rule in those days. At odd bells she sat on the left, at even bells on the right, and always $\frac12+\frac1n$ of a metre from the lamp. The list does not settle, she goes to and fro without end. So there seems to be no place for the dish. But Kolumm does not ask that she stays. He asks that she comes near the dish *again and again*, however late it gets.
+
+![Figure 1. The wall of lock six with the lamp in the middle, and the landings of the first ten bells. The landings of bells 7 to 10 lie close to those of bells 5 and 6 and have no number here.](figs/01-en.svg)
+
+## Lines that are kept
+
+Kolumm took a ruler and struck out all the even bells. What was left settles very well.
+
+| Line $k$ of what is left | Bell $n_k$ | Place (m) | Distance from $-\frac12$ (m) |
+|---:|---:|---:|---:|
+| 1 | 1 | −1.500 | 1 |
+| 2 | 3 | −0.833 | 1/3 |
+| 3 | 5 | −0.700 | 1/5 |
+| 4 | 7 | −0.643 | 1/7 |
+| $k$ | $2k-1$ | | $\frac1{2k-1}$ |
+
+Such a list is called a **subsequence**. One may strike out as many lines as one likes, provided that endlessly many are left. The order stays, and no line is used twice. The small sign $n_k$ is the bell that stands in line $k$ of what is left. Here $n_1=1$, $n_2=3$, $n_3=5$. The list $a_2,a_1,a_3$ and so on is no subsequence, because it changes the order. Nor is $a_1,a_1,a_2,a_2$ and so on.
+
+The odd bells go to $-\frac12$, and the even bells go to $\frac12$. The dish may stand half a metre to the left of the lamp. It may just as well stand half a metre to the right. The gull never lands *on* either of these places. She only comes near, and then nearer.
+
+"Then buy a second dish," said Oliver. It was the best thing that anybody said that morning. A list of landings may have two such places, or many more, and one dish for each is a sound plan.
+
+![Figure 2. The same landings, bell after bell, with right drawn upwards. The kept lines, in orange, go to −½, and the others go to ½.](figs/02-en.svg)
+
+::: {.verse}
+**The Keeper and the Dish**
+
+| He set down the dish on the left of the light,
+|     And the bell rang, and over she flew.
+| He carried it, running, across to the right,
+|     And she went to the left. Wouldn't you?
+|
+| "Let it stand in one place. You are running in vain.
+|     She has gone, but she won't disappear.
+| She goes off, and comes back, and goes off once again,
+|     And she lands every time nearer here."
 :::
 
-There was a book about the gull. It had eleven volumes.
+## Two places mean no limit
 
-Kolumm brought them along on a sledge on Tuesday morning, while the others stood in front of the wall beside lock six and looked up at it. The wall was 64 metres long. It was made of old stones, and between the stones there were cracks, and in each of the cracks there was room for a spanner.
+The two places prove something. Suppose that a whole list converges to $L$. You name how near, and from some bell $N$ on all landings are that near to $L$. Now strike out lines. The second line that is left can't be earlier than bell $2$, the third can't be earlier than bell $3$, and line $k$ can't be earlier than bell $k$. So from line $N$ on all the kept landings belong to bell $N$ or later bells, and they are that near to $L$ as well.
 
-"She doesn't eat what she takes," said Kolumm. "She keeps it. In the second year she had my collar stud. In the fifth year it was the bell pull."
+*A subsequence of a convergent sequence goes to the same limit.* The gull's list has two subsequences that go to different places. So the whole list has no limit. This is a quick way to show that something does not settle: find two parts of it that go to different places.
 
-"And did you get them back?" asked Alice.
+## A gull without a rule
 
-"I entered them," said Kolumm.
+On Thursday the rule was gone. The gull landed on the left, on the left again, near the lamp, at the far end, and nobody could say what came next. Only one thing was certain: she stayed on the wall. The list was **bounded**, all its numbers lay between $-2$ and $2$.
 
-So they searched. They started at the left end, with candles and with long wires, and when it got dark they had found two buttons, a crab's leg and a piece of cheese that had seen better times. They had done five metres.
+Is there still a place for the dish? One would like to say that from such a bird one can't expect anything. Professor Abel took a piece of chalk and drew a line across the middle of the wall.
 
-"Then we're through in thirteen days," said Oliver. He said it as if he had bitten on the wire.
+On which half does the gull land endlessly often? Perhaps on both. But it can't be neither. If she came to the left half only $300$ times and to the right half only five million times, there would be five million and three hundred landings in all, and then the list would be at an end. The list has no end. *So at least one half gets endlessly many landings.* Take that one.
 
-The gull was sitting on the lamp post all the time. She looked down at them, first with the one eye and then with the other one.
+It is two metres long. Now divide it again, and for the same reason one of its halves gets endlessly many. Take that one, and divide it. The piece is always half as long as the piece before, and it always gets endlessly many landings.
 
-## The book about the gull
+| How often divided | Length of the piece | Landings in the piece |
+|---:|---:|---|
+| 0 | 4 m | endlessly many |
+| 1 | 2 m | endlessly many |
+| 2 | 1 m | endlessly many |
+| 5 | 12.5 cm | endlessly many |
+| 10 | about 4 mm | endlessly many |
 
-On Wednesday it was so cold that nobody wanted to hold a wire. They sat in the boat shed with the eleven volumes.
+Each piece lies inside the one before it, and the lengths go to $0$. Both ends of a piece belong to it. Such a piece is called *closed*, and $[a,b]$ is the closed piece from $a$ to $b$. Chapter 1 has told what happens then: closed pieces, one inside the other, have a number in common, because the number line has no gaps. Let $x$ be this number. That is where the dish goes.
 
-"If somebody keeps something, they go and look if it's still there," said Alice. "So we don't have to know where she hid it. We only need the place that she comes back to!"
+To see that this does what it should, we try it with the list from Wednesday, where we know the answer. Both halves get endlessly many landings there. In such a case either half will do, and here we always take the left one.
 
-"She doesn't come back to any place," said Kolumm.
+![Figure 3. The wall of Wednesday, divided five times. The orange piece always gets endlessly many landings, and it closes in on −½. On its right stands the bell that was chosen.](figs/03-en.svg)
 
-He opened the first volume. For eleven years he had entered each landing on the wall. A landing had a number, a day, and the distance from the left end, and all of it was in ink. It was a good twelve thousand landings.
+The pieces are $[-2,0]$, then $[-1,0]$, then $\left[-1,-\frac12\right]$, and they close in on $-\frac12$. With the right half at the first step they would close in on $\frac12$. The place that one finds may be one of several.
 
-"In the fourth year I had to change from centimetres to millimetres," he said. "She had used up the good centimetres. And I have compared them. There are no two alike. She has never landed twice at the same place." He was proud of her. "When she's through with the millimetres, I take tenths."
+Now we still need the subsequence, and we choose it one landing at a time. From the first piece take any landing, say bell $1$. From the second piece take one that comes *later*. There must be one, since the piece gets endlessly many landings and only a finite number of bells have rung so far. In the third piece again a later one, and so on. On Wednesday's list this can give the bells $1,3,5,7,9$. The landing that we chose as number $k$ is $a_{n_k}$. It lies in the piece that we get after dividing $k$ times. The place $x$ lies in this piece too, and its length is $4$ metres divided by $2^k$. So
 
-![Figure 1. The wall beside lock six. Each stroke above it is a landing from the book. There are no two at the same place.](figs/1-wall.svg)
+$$|a_{n_k}-x|\le\frac4{2^k},$$
 
-Alice read down a page, and then another one. 29.870. 17.406. 5.112. It went to and fro over the wall like flies over a cake.
+and this goes to $0$. Nothing in it needed a rule. It was enough that the gull stays on the wall.
 
-"Then she really doesn't have to come back anywhere," she said slowly. "Between two places there's always another one. Oliver, it's quite simple! There's room for ever. She can go on like this for a thousand years, always somewhere new, and she'll never be back anywhere."
+This is the **Bolzano-Weierstrass theorem**: every bounded sequence has a subsequence that converges.
 
-"One goes on hoping," said Kolumm. He meant the millimetres.
+## Which half?
 
-It sounded so right that nobody said anything against it. Even the professor nodded, but he did it with his head a little to one side.
+Kolumm had listened with the dish in one hand and the screwdriver in the other. He walked up to the line and asked which half it was.
 
-## Two planks
+At least one of the two, said the Professor.
 
-Oliver had carried forty crates along this wall, and he knew each metre of it. He had not liked one of them.
+Kolumm asked *which*.
 
-"But it's only sixty-four metres," he said.
+That can't be read from the list. A hundred landings on the left tell nothing about the bells that have not rung yet. The proof shows that one of the halves will do. It does not show how to find out which. For Wednesday's gull one knows the rule, and so one can decide. For Thursday's gull no amount of watching is enough. The place is there. Nobody can point to it. While this was being explained to Kolumm, the gull ate the fish.
 
-"That's enough for as many places as you want."
+![Figure 4. Thursday: forty landings without a rule. Each half already has many, and that does not tell which half will get endlessly many.](figs/04-en.svg)
 
-"For *places*, yes. But not for places that are far from each other! I don't mean that she comes back to the same spot. I mean *near*. And then nearer." He frowned, because the thing did not hold still. Then he went out, and they heard him drag something through the snow. It was a plank from the hold of the *Early Bird*. He leaned it against the middle of the wall, at 32 metres. "Mr Kolumm. Has the book got a last page?"
+::: {.verse}
+**Which Half?**
 
-"I buy a new one each year," said Kolumm, with dignity.
-
-"So there's no last landing. She just goes on. Good. Now that's two walls, a left one and a right one." He walked to and fro in front of the plank. "Say the left one has a last landing. After that she never comes there again. And say the right one has a last landing too. Then I take the later one of the two. And after that one..."
-
-"She doesn't land any more at all," said Alice.
-
-They all looked up. The gull spread her wings, took a turn over the lock, and came down on the wall with a little hop. Kolumm wrote it down.
-
-"So they can't *both* have one," said Oliver. "At least one half has no end of landings. And that's the half that I keep!"
-
-"And the plank?" asked Alice. "If she lands just there?"
-
-"It belongs to both," said Oliver at once. "I do nothing without end boards any more. I've had enough of that with the boxes."
-
-![Figure 2. If both halves had a last landing, the later one would be the last of all. But the gull is still flying. So at least one half has no end of landings.](figs/2-halves.svg)
-
-## Many is not enough
-
-"Then it's the right half," said Alice, and she reached for the volumes. While he was walking to and fro she had counted. "Look. On the left she's landed four thousand one hundred times, and on the right seven thousand nine hundred times. That's nearly double!"
-
-"When was the last one on the right?" asked Oliver.
-
-Kolumm turned the pages. He turned them for quite a long time. "On the sixteenth of October," he said. "The baker's barge lies there in summer. He's generous with his crusts. In October he goes home."
-
-"And since then?"
-
-"Not once."
-
-Alice looked at her two numbers. "Seven thousand nine hundred," she said. "And it's *over*." She crossed it out, without being angry. "So it doesn't matter how many there are. It only matters if there's another one coming."
-
-"But how do you know that?" asked Kolumm. "The baker comes back in May."
-
-It was a fair question. Oliver opened his mouth, and shut it again.
-
-"One can't read in a book what comes after its last page," said the professor. "Nobody can do that. If you want to be strict, Oliver, you know that at least one half has no end. You don't know which one."
-
-"That's right," said Oliver. "I only know that there *is* one." He thought about it for a moment, and then he grinned. "But I don't want to prove the spanner. I want to *find* it. And she's had it since Monday. So we take the half where she still goes."
-
-They took the left half. In the middle of it, at 16 metres, Oliver put the second plank.
-
-Now it is your turn, before he goes on. Can it be that this time both pieces have a last landing? And can it be that neither of them has one?
-
-The first thing can't be, for the same reason as before. The second one can. It was exactly what happened. In the last weeks she had been on the one side of the plank as well as on the other.
-
-"And now?" asked Kolumm. He held his pen over two empty lines.
-
-"Then we may choose," said Oliver. "Both are good. I take the right one." And he moved his planks.
-
-They cut at 24, and kept the left piece. They cut at 20, and kept the right one. Each time Kolumm read out the last pages, and each time there was less to read. After seven planks the piece was half a metre long, from 21 metres to 21 and a half.
-
-"And if I had a thinner plank, I could go on with it for ever," said Oliver. "There's *always* a half without an end. The pieces lie one inside the other, and each one is half as long, and at the end there's one place left. That's where she comes back to. As near as you like, and as often as you like."
-
-"The boxes that close in," said Alice.
-
-"With end boards," said Oliver.
-
-![Figure 3. Seven cuts. Each time one half without an end of landings is kept, and sixty-four metres turn into half a metre.](figs/3-planks.svg)
-
-They went out with one candle and one wire. Between 21 metres and 21 and a half there was one deep crack in the wall. In front of it, in the snow, sat Euclid. He had been sitting there since the morning. Round him the snow had melted.
-
-"You could have *said* something," said Oliver.
-
-Euclid looked at the crack.
-
-![Figure 4. The crack between 21 metres and 21 and a half. Somebody had already found it.](figs/4-crack.svg)
-
-## The red lines
-
-In the crack lay the spanner, and next to it the bell pull from the fifth year, a pen for which Kolumm had blamed the captain, and a spoon with the arms of the river Office.
-
-"But no collar stud," said Kolumm.
-
-Alice still had the last volume under her arm. Something was bothering her. "The crack's at 21.333," she said. "Has she ever landed exactly there?"
-
-Kolumm did not have to look. "Never."
-
-"But she comes back to it." She sat down on an ice crate and took her red pencil. From the first piece she chose a landing and underlined it. From the second piece she chose one as well, and it had to be a later one. Then one from the third, later again. There was always a later one, for each piece had no end of them.
-
-| The piece, in metres | 0 to 32 | 16 to 32 | 16 to 24 | 20 to 24 | 20 to 22 | 21 to 22 | 21 to 21.5 |
-|---|---|---|---|---|---|---|---|
-| Landing number | 11,204 | 11,310 | 11,466 | 11,702 | 11,815 | 11,940 | 11,987 |
-| Its distance | 29.870 | 17.406 | 23.115 | 20.482 | 21.790 | 21.121 | 21.341 |
-
-"If you read all of them, it's a mess," she said. "But read only the red ones! They come to rest. They do it just like a lock." She held the page a bit away from herself. "I was wrong this morning. She never comes back to the same place, *and* she always comes back to one. It's both."
-
-"If you read only the red ones," said the professor, "she's a most reliable bird. That is called a subsequence."
-
-"And the others?" asked Kolumm.
-
-"The others are the others," said Alice.
-
-Kolumm looked at the wall for a long time. "At sixteen metres," he said, "there were two pieces without an end. You took the right one."
-
-"Yes?" said Oliver.
-
-"Then I have a collar stud in the left one," said Kolumm. He put a plank under each arm and walked off along the wall. They had not seen him walk so fast before.
-
-::: {.play #no-last}
-![](figs/play-still.svg)
-
-**Find a place that she comes back to.** Choose a half and keep it. The numbers tell you how often she has landed in each half up to now, and when she was there last. Let time pass, and see in which half the count still grows. If you have kept a piece where it is over, go one step back. When your piece is half a metre long, you may look into the crack. There is more than one good way through the wall. On paper, take a strip that is 16 squares long and roll dice for the landings.
+| Cut the wall across the middle.
+| One half keeps her. Here's the riddle:
+| Is it left or is it right?
+| No one tells you, day or night.
+|
+| Halve the half, and halve it twice.
+| Every time you keep one slice,
+| Till the last that you have seen
+| Is no wider than a bean.
 :::
+
+## The lookouts, and the open sea
+
+There is a second way to the same theorem, and it uses lock one. Call a landing a *lookout* if no later landing is further to the right. Then there are two cases.
+
+*There are endlessly many lookouts.* Then keep just these. On Wednesday they are the landings on the right, $1$, $0.75$, $0.667$, $0.625$ and so on. After a lookout nothing lies further to the right, and so the next lookout does not either. The kept places decrease.
+
+*The lookouts come to an end, or there are none.* Take a gull who goes a little further out each time: $-0.5$, $1$, $-1.167$, $1.25$, $-1.3$, $1.333$. She has no lookout, so begin with her first landing. In a list with some lookouts, begin after the last of them. From there on no landing is a lookout, so after each one there is a later one further to the right. Go to that one, and from there again to a later one further to the right. Here this gives $-0.5$, $1$, $1.25$, $1.333$ and so on. The kept places increase.
+
+Either way one gets a *monotone* subsequence. This works for each sequence whatever. If the sequence is bounded too, the monotone convergence theorem from lock one does the rest.
+
+![Figure 5. Two lists, with right drawn upwards. In the first there are endlessly many lookouts. No later point lies above the dotted line of a lookout. In the second there is no lookout, and one can always climb on.](figs/05-en.svg)
+
+Without the wall all this fails. Take a gull who flies out to sea, one metre further at each bell: $a_n=n$. One can strike out lines as one likes, what is left goes out to sea as well. The proof stops at its first step, because there is no wall to divide.
+
+What is the theorem good for? Somebody looks for the highest place on a road between two villages. He puts up a flag, then a flag at a higher place, and so on, so that the heights go to their supremum. The flags may jump from one end of the road to the other. But the road is bounded, so some of the flags form a subsequence that goes to one place. Chapter 5 will show that no place on the road is higher than this one. There may be others that are just as high.
+
+## The road so far
+
+![Figure 6. From a list that does not settle to a place for the dish.](figs/06-en.svg)
+
+In the end Kolumm fixed the dish beside the lamp, in the middle, because there the screw held best. For a screw it was the best place, and for a dish the worst one. By Wednesday's rule the gull always lands more than half a metre from the lamp.
+
+On his way home he thought about lock eight. Its marks jump up and down like the gull, but the jumps get smaller, and he had the feeling that this water has only *one* place. Can one know such a thing from the marks, without knowing the place?
 
 ## The mathematical secret
 
-A **subsequence** keeps some terms of a sequence and leaves out the others, but it keeps the order. If $n_1<n_2<n_3<\cdots$, then $a_{n_1},a_{n_2},a_{n_3},\dots$ is a subsequence of $(a_n)$. The red lines of Alice are one.
+> **Subsequence.** If $n_1<n_2<n_3<\cdots$ are natural numbers, then $a_{n_1},a_{n_2},a_{n_3},\ldots$ is a subsequence of $(a_n)$. In it $n_k\ge k$.
+>
+> **The same limit.** If $a_n\to L$, then every subsequence goes to $L$ too. So a sequence with two subsequences that have different limits diverges.
+>
+> **Bolzano-Weierstrass.** Every bounded sequence of real numbers has a convergent subsequence.
+>
+> **Monotone subsequence.** Every sequence of real numbers has a monotone subsequence.
 
-> **The Bolzano-Weierstrass theorem.** Each bounded sequence of real numbers has a subsequence that converges.
+The sign $(a_n)$ means the whole sequence $a_1,a_2,a_3$ and so on, and $a_n\to L$ is short for "converges to $L$". A sequence that has no limit diverges.
 
-The proof is the planks of Oliver. The wall holds infinitely many terms. If you cut a piece that holds infinitely many into two halves, at least one half holds infinitely many too. Keep this one. So you get closed intervals, one inside the other, each half as long as the one before, and by the boxes of 1.6 they have exactly one common point $x$. Take a term from the first interval, a later one from the second interval, and so on. The $k$-th chosen term is at most the length of the $k$-th interval away from $x$, and these lengths go to 0.
+## Alice's notebook
 
-The theorem says *that* there is such a place. It gives no way to find it, because nobody can see from a finite list which half has no end. And there can be several places, as in the wall. If a sequence converges, there is only one: then each subsequence goes to the same limit. So a sequence with two places converges nowhere.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Subsequence | Lines struck out with a ruler | Look at a part that behaves well |
+| Two places, no limit | The dish on the left, the dish on the right | Show quickly that something diverges |
+| At least one half | Two finite counts make a finite count | The step that needs no rule |
+| Halving | A piece of wall as wide as a bean | Catch a place from outside |
+| Lookout | Nobody later sits further to the right | A monotone subsequence in each sequence |
+| "There is" and "here it is" | Kolumm asks which half | Know what a proof gives and what it doesn't |
 
-All of it needs the two ends of the wall. A gull that flies along an endless coast, one kilometre further each day, comes back to nothing.
+## Think about it
 
-## Puzzles
+1. Which of these are subsequences of $a_1,a_2,a_3,\ldots$? First $a_1,a_4,a_9,a_{16},\ldots$, second $a_2,a_2,a_3,a_3,\ldots$, third $a_5,a_4,a_6,a_7,\ldots$
+2. A gull lands at $1$, $2$, $\frac13$, $4$, $\frac15$, $6$, $\frac17$ and so on. Her list is not bounded. Is there a place for the dish all the same? Does the list converge?
+3. Which landings of the list $a_n=\frac1n$ are lookouts? And which of the list $a_n=n$?
 
-1. Kolumm writes whole millimetres, and the wall has 64 metres. Why must the gull, in his book, some day land twice at the same number? How is this different from what Oliver has found?
-2. The gull of another wall lands at $(-1)^n\left(1+\frac1n\right)$. Which places does she come back to? Give a subsequence for each.
-3. Call a landing a **peak** if no later landing is further to the right. Show that each sequence has a subsequence that only falls (or stays) or one that only rises. How does this prove the theorem again, with 3.1?
-
-::: answers
-**1.** There are about 64,000 numbers for the places. After so many landings all of them are used, and the next landing must take an old one. With finitely many places a number comes back exactly. On the real wall no place has to come back, and the theorem gives only nearness. **2.** To 1 and to $-1$. The even landings are $\frac32,\frac54,\frac76,\dots$ and go to 1, and the odd ones go to $-1$. **3.** If there are infinitely many peaks, take them all: none of them is further right than the one before. If there are only finitely many, start after the last one. Each landing there has a later one further to the right, and from that one you go on in the same way. So you get a sequence that only rises or never rises. The wall is its lid and its floor, and by 3.1 it converges.
+::: {.answers}
+**Answers.** 1. Only the first. The second uses lines twice, the third changes the order. 2. Yes, at $0$: the odd bells give $1,\frac13,\frac15,\frac17$, and these go to $0$. The theorem promises a place if there is a wall. Without a wall there may be one by luck. The list does not converge, because the even bells give $2,4,6$ and pass every number. 3. In $\frac1n$ every landing is a lookout, for all later ones are further to the left. In $a_n=n$ there is none, for the next one is always further to the right.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Gulls do not live for ever, and the book of Kolumm will have a last page some day. Then both halves have a last landing, and Oliver's argument is over too. The gull stands for a sequence, and a sequence has no last term.
+**The two men in the name.** Bernard Bolzano lived in Prague and published a paper in 1817 that was meant to free the idea of a limit from pictures. According to MacTutor his ideas became well known only after his death. According to the Encyclopedia of Mathematics he had proved the theorem with the gull's place, and Karl Weierstrass found it later, independently of him. So the name joins two people who did not work together.
 
-Oliver has also cheated a little, and he says so himself. He looked in the book to see where she still goes. That is a good way to find a spanner, but it is not a proof. The proof says "one of the two halves", and it does not say which one.
+*Sources: J. J. O'Connor and E. F. Robertson, "Bernard Bolzano", MacTutor. "Bolzano-Weierstrass theorem", Encyclopedia of Mathematics.*
 
-## On the landing
+**Lions, wolves and mistakes.** In 1982 Edward Gauss described a method to find a mistake in a computer program. He called it the "wolf fence". He says that it grew out of a method called "Lions in South Africa", which he had taught since the days of the first machines with vacuum tubes. In our own words: the program is the wall, the mistake sits somewhere on it, and one divides. The programmer can run one half and see whether the mistake is in it. That is the whole difference from Kolumm, who had no way to ask his wall which half it was.
 
-When it got dark, Kolumm came back. He had a collar stud, and he wore it.
-
-He entered the spanner in the column "Returned". It was the first entry in this column, and he looked at it for some time. Then he took a fork from the wall and put on his cap.
-
-"Lock five," he said. "I've had my eye on it since yesterday. It has not moved for forty hours. Not by a hair."
-
-"Not even by a hair?" asked Oliver.
-
-"That is what I call at rest," said Kolumm.
-
-Alice thought that something about this sentence was wrong. But it was warm beside the stove, and the captain was cutting a sausage, and the thought flew off again. Outside on the wall the gull was landing, once here and once there. The professor stood at the window and said something in time with it.
-
-::: verse
-| She lands where she likes, and she never lands twice
-| on the stone where she landed before.
-| But the wall has two ends, so I'll give some advice:
-| put a plank in the middle. Once more!
-| For one of the halves must be hers without end,
-| though she never will tell you which one.
-| Keep cutting, and somewhere around the last bend
-| sits a cat, and the searching is done.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · A wolf in Alaska**
-
-In 1982 E. J. Gauss wrote a short piece in a journal for people who work with computers. It is about finding the one mistake in a long program. "There's one wolf in Alaska; how do you find it? First build a fence down the middle of the state, wait for the wolf to howl, determine which side of the fence it is on." Then do it again on that side only, until you can see the wolf. The method is called the wolf fence. There is one difference from the gull: the wolf howls, and so you do know the side.
-
-*Source: E. J. Gauss, "The 'Wolf Fence' Algorithm for Debugging", Communications of the ACM, 1982, as quoted in Benjamin Brewster, "Solving Problems & Debugging", lecture slides.*
-:::
-
-::: card
-**Who was that? · A man who asked gulls**
-
-Nikolaas Tinbergen owed his interest in gulls to a small colony near The Hague. Later he put questions to them. He made dummies, and he measured what it is about a gull's bill that makes a chick peck at it and beg for food: the form, the colours or the contrast. When he exaggerated the right thing, the chicks begged more at the dummy than at a real bill. In 1953 he published a book, *The Herring Gull's World*. In 1973 he got the Nobel Prize in Physiology or Medicine, together with Karl von Frisch and Konrad Lorenz.
-
-*Source: nobelprize.org, the press release of 1973 and Tinbergen's own account of his life.*
-:::
-
-::: links
-**Next tale:** 3.4, *They Come Near to Each Other*. Lock five has not moved for forty hours. That is what Kolumm calls at rest.
-
-**Look back:** 1.6, *The Boxes That Close In*, for the end boards. And 3.1, *The Water That Never Runs Over*, for the third puzzle.
-
-**A postcard from the station N10** (Dynamical Systems): *"Dear Alice, our moon has gone round us for a very long time and has never once been at the same place. All the same we lay a plate for it each evening. It comes near enough. Edmund & Sons, Evening Branch."*
-
-**In the Math3 Handbook:** N1, section 3.3, definition `def:subsequence`, theorem `thm:bolzano-weierstrass`, and propositions `prop:cpl-subsequence-limit` and `prop:cpl-monotone-subsequence`.
-:::
+*Source: E. J. Gauss, "The 'Wolf Fence' algorithm for debugging", Communications of the ACM 25 (1982), p. 780 (abstract).*
