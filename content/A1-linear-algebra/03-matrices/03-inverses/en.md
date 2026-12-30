@@ -7,11 +7,11 @@ Oliver found the lever because he was looking for his sandwich. It was on the ba
 
 He pulled the lever. The machine gave a cough, and the belt began to run the other way. Now a picture went in at the tray and came out at the slot. Alice fetched the last house that the machine had made, a wide and lofty one, and put it on the tray. At the slot appeared the small house from the morning, with all its corners in the right places.
 
+![Figure 1. A machine with its lever. Forwards the house grows, and with BACK it gets its old shape again.](figs/01-en.svg)
+
 So Oliver went along the whole row and tried each lever. It was a happy quarter of an hour. Then he came to the press. The press is the machine with the windows 1, 0, 0, 0, which keeps how far a point is to the right and forgets how high it is. That morning they had pressed a giraffe. It had come out as a line on the ground, and Oliver was sorry for it. He put the line on the tray and felt for the lever.
 
 There was no lever. There was not even a hole for one.
-
-![Figure 1. A machine with its lever. Forwards the house grows, and with BACK it gets its old shape again.](figs/01-en.svg)
 
 Why can we go back through some machines and not through others? And if we can, which numbers stand in the windows for the way back?
 
@@ -32,9 +32,11 @@ $$A^{-1}A=I\qquad\text{and}\qquad AA^{-1}=I$$
 
 The first equation says that you can undo what was done. The second one says that you may also go back first and then forwards. The small $-1$ is only a sign for "the way back". A matrix has no "one divided by", as a number has.
 
-The first row of the table had given Oliver an idea. There the 2 had become $\frac12$ and the 3 had become $\frac13$. So he took the next machine, with 2 and 1 above and 1 and 1 below, turned each number upside down, and set $\frac12$, 1, 1 and 1. The house did not come back. It came out larger still, and one corner of it did not fit on the tray.
+The first row of the table had given Oliver an idea. There the 2 had become $\frac12$ and the 3 had become $\frac13$. So he took the next machine, with 2 and 1 above and 1 and 1 below, turned each number upside down, and set $\frac12$, 1, 1 and 1. The house did not come back. It came out as a long, thin splinter, and one corner of it did not fit on the tray.
 
-The upside-down rule works only when each direction has its own number and nothing is mixed. In Oliver's machine the two directions are mixed. The right way is to ask what the columns of an inverse are. The first column is the place to which $A^{-1}$ sends $(1,0)$. So it is the arrow that $A$ sends *to* $(1,0)$. For the second column, replace $(1,0)$ by $(0,1)$.
+The upside-down rule works only when each direction has its own number, which must not be 0, and nothing is mixed. In Oliver's machine the two directions are mixed. The right way is to ask what the columns of an inverse are. The first column is the place to which $A^{-1}$ sends $(1,0)$. So it is the arrow that $A$ sends *to* $(1,0)$.
+
+We can find it with a little calculation. The machine $A$ takes $x$ of its first column $(2,1)$ and $y$ of its second column $(1,1)$. The lower numbers together must give 0, so $x+y=0$, and $y$ is $-x$. The upper numbers together must give 1, so $2x+y=1$. With $y=-x$ this is $2x-x=1$, and $x$ is 1. The arrow is $(1,-1)$. For the second column we need the arrow that goes to $(0,1)$. Now $2x+y=0$, so $y=-2x$, and $x+y=1$ becomes $-x=1$. The arrow is $(-1,2)$. Here is the test:
 
 $$\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}1\\-1\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}\qquad\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}-1\\2\end{pmatrix}=\begin{pmatrix}0\\1\end{pmatrix}$$
 
@@ -53,8 +55,8 @@ Now for the press. Oliver had a plan. The machine had no lever, so somebody had 
 
 | The giraffe had to bow as he entered the press.
 | The hedgehog went in with his hat.
-| And out came a line, neither longer nor less
-| Than the line that came out after that.
+| And out came two lines, and you never could guess
+| Which line had gone in with the hat.
 |
 | "Now pull us both back!" said the line on the floor.
 | "I would," said the lever, "but who?
@@ -76,7 +78,7 @@ There is no zero in its windows. But the arrow $(2,-1)$ lands at the origin, and
 
 It would be good to know this without a zoo. Take a machine with the windows $a$, $b$ above and $c$, $d$ below, and look at what it makes of one small square. The square becomes a leaning window, and the area of this window is $ad-bc$. (If the machine turns the sheet over, the number gets a minus sign.) For Oliver's machine, with 2 and 1 above and 1 and 1 below, it is $2\cdot1-1\cdot1=1$. For the press in good clothes it is $1\cdot4-2\cdot2=0$. Why these two products give the area, you can see with paper and scissors in the workshop of this chapter.
 
-![Figure 4. One square after two machines. The first window has the area 1. The second one has been pressed to a line and has the area 0.](figs/04-en.svg)
+![Figure 4. One square, drawn with dashes, and what two machines make of it. The first window has the area 1. The second one has been pressed to a line and has the area 0.](figs/04-en.svg)
 
 If the area is 0, the window has been squeezed to a line or to a point. Then many points of the square have come to the same place, and there is no way back. If the area is not 0, there is a formula:
 
@@ -86,7 +88,7 @@ In words: the numbers on the main diagonal change places, the other two change t
 
 ## Edmund's two bills
 
-What is the way back good for, apart from giraffes? Edmund came in with two bills in his hand and an unhappy face. The price labels had fallen off his tins. He knew only what two customers had paid.
+The way back is also of use in a shop. Edmund came in with two bills in his hand and an unhappy face. The price labels had fallen off his tins. He knew only what two customers had paid.
 
 | | Tins of tea | Tins of biscuits | Coins |
 |---|---:|---:|---:|
@@ -113,19 +115,25 @@ $$(SR)^{-1}=R^{-1}S^{-1}$$
 
 You can check it on the belt. In $R^{-1}S^{-1}SR$ the two machines in the middle, $S^{-1}$ and $S$, make nothing together. Then $R^{-1}$ and $R$ stand side by side and make nothing as well. The candle came back, square and lying on its side, and did not seem to have suffered.
 
-For a sum there is no such rule. The machine $I$ has an inverse, and so has $-I$, which makes a half turn. But their sum has only zeros, and a machine with only zeros forgets everything.
+For a sum there is no such rule. Two machines are added window by window. The machine $I$ has an inverse, and so has $-I$, with $-1$ in the two windows where $I$ has 1. It makes a half turn. But $1+(-1)=0$, so their sum has only zeros, and a machine with only zeros forgets everything.
 
 ## The same work on two tables
 
-For larger tables there are formulas too, but they grow so long that people seldom calculate with them. There is a shorter way, and it uses the row steps from Chapter 2, which change the equations but not their solutions: change two rows, multiply a row by a number that is not 0, or subtract a multiple of one row from another. Write $I$ beside the matrix. Work on the rows until the left half is $I$, and do each step on the whole row. Then the right half is the inverse.
+For larger tables there are formulas too, but they grow so long that people seldom calculate with them. There is a shorter way, and it uses the row steps from Chapter 2, which change the equations but not their solutions: let two rows change places, multiply a row by a number that is not 0, or subtract a multiple of one row from another. Write $I$ beside the matrix. Work on the rows until the left half is $I$, and do each step on the whole row. Then the right half is the inverse.
 
 ![Figure 7. Two steps on a double table. The left half becomes I, and the right half becomes the inverse.](figs/07-en.svg)
 
 This is no trick. The columns on the right are $(1,0)$ and $(0,1)$. We are looking for the two arrows that the machine sends there, so there are two sets of equations with the same left side, and we solve them at the same time. If a row of zeros appears on the left, stop: the machine is a press, and it has no inverse.
 
-One kind of machine we can judge from the door. Edmund's scales take in three numbers and give out two. Eleven tins of tea and five sacks of flour weigh 36 kilograms and cost 54 coins. So do eighteen bags of sugar. From weight and price alone nobody can find the order. This happens to each matrix with more columns than rows. It stands for more unknowns than equations, and then, as Chapter 2 showed, one unknown is free. So some mixture of the columns, not all of it 0, comes to nothing, here 11 of the first, minus 18 of the second, plus 5 of the third. If it has more rows than columns, it may lose nothing, but then it cannot reach each place, and it can be undone from one side only. A true inverse, on both sides, needs a square.
+## Machines that are not square
+
+Edmund's scales take in three numbers, tea, sugar and flour, and give out two, the weight and the price. Eleven tins of tea and five sacks of flour weigh 36 kilograms and cost 54 coins. So do eighteen bags of sugar. From weight and price alone nobody can find the order. Two different things went in and one came out, as with the giraffe.
 
 ![Figure 8. Two different orders with the same weight and the same price. The scales have no lever.](figs/08-en.svg)
+
+This happens to every matrix with more columns than rows. Ask which $\mathbf x$ it sends to 0. That gives more unknowns than equations, and then, as Chapter 2 showed, at least one unknown is free. So besides $\mathbf x=\mathbf 0$ there is another arrow that is sent to 0, and two inputs have the same result.
+
+With more rows than columns nothing needs to be lost. Take the machine with the rows $(1,0)$, $(0,1)$ and $(0,0)$. It sends $(3,2)$ to $(3,2,0)$, so it lays a drawing on the floor of a room. A second machine, which drops the third number, brings each drawing back. But try it the other way round, with the lamp at $(3,2,5)$. The second machine makes $(3,2)$ of it, and the first one makes $(3,2,0)$. The lamp lies on the floor. So this machine can be undone from one side only. An inverse that works on both sides needs a square matrix.
 
 ## The road so far
 
@@ -188,6 +196,6 @@ The sign $\ne$ means "is not equal to". In $[A\mid I]$ the bar only separates th
 
 ## History notes
 
-**What an X-ray picture forgets.** An ordinary X-ray picture is a press. A whole body goes in and a flat picture comes out, and the depth is lost. In 1979, Allan Cormack and Godfrey Hounsfield received the Nobel Prize in medicine for computer assisted tomography. In their method the rays go through the body in many directions. Each measurement gives an equation, and a computer solves a large number of equations with as many unknowns. The answer is a picture of the slice, made of small squares. One line cannot say whether it was a giraffe or a hedgehog. Many lines from many sides can.
+**What an X-ray picture forgets.** An ordinary X-ray picture is a press. A whole body goes in and a flat picture comes out, and the depth is lost. In 1979, Allan Cormack and Godfrey Hounsfield received the Nobel Prize in medicine for computer assisted tomography. In their method the rays go through the body in many directions. Each measurement gives an equation, and a computer solves a large number of equations with as many unknowns. The answer is a picture of the slice, made of small squares. No single picture from one side could give it.
 
 *Source: The Nobel Assembly at Karolinska Institutet, press release on the 1979 Nobel Prize in Physiology or Medicine, 11 October 1979.*

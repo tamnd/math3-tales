@@ -75,6 +75,8 @@ if __name__ == '__main__':
     assert times(SCALES, (11, 0, 5)) == times(SCALES, (0, 18, 0)) == (36, 54)
     tall, flat = ((1, 0), (0, 1), (0, 0)), ((1, 0, 0), (0, 1, 0))  # two numbers become three, and back
     assert product(flat, tall) == I and product(tall, flat) == ((1, 0, 0), (0, 1, 0), (0, 0, 0))
+    assert times(flat, (3, 2, 5)) == (3, 2) and times(tall, (3, 2)) == (3, 2, 0)
+    assert area(product(upside, M)) == F(-1, 2)  # a splinter with half of the area
     # answers
     assert inverse(((3, 1), (5, 2))) == ((2, -1), (-5, 3))
     assert area(((1, 3), (2, 6))) == 0 and area(((1, 3), (2, 7))) == 1

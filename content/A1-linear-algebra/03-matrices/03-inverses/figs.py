@@ -9,7 +9,7 @@ HEDGEHOG = ((0, .3), (.12, .5), (.1, .62), (.3, .7), (.32, .86), (.52, .86), (.6
             (1.6, .45), (2, .28), (1.62, .12), (1.5, .12), (1.5, 0), (1.32, 0), (1.3, .1), (.6, .1), (.58, 0), (.4, 0), (.38, .12), (.14, .12))
 TEXT = {
     'en': dict(
-        forwards='forwards', back='BACK', land='they land here', same='the same line', press='the press', area='area', prices=['tea', 'biscuits'],
+        forwards='forwards', back='BACK', land='they land here', same='the same line', press='the press', area='area', before='before', after='after', prices=['tea', 'biscuits'],
         bills=['first bill', 'second bill'], turn='turn', stretch='stretch', undo_s='undo the stretch', undo_r='undo the turn',
         steps=['at the start', 'row 1 minus row 2', 'row 2 minus row 1'], tea='11 tins of tea', flour='5 sacks of flour', sugar='18 bags of sugar',
         result='36 kg, 54 coins', out='go in',
@@ -25,7 +25,7 @@ TEXT = {
                 'Eleven tins of tea with five sacks of flour, and eighteen bags of sugar, give the same 36 kilograms and 54 coins',
                 'Six steps: the lever, the press, the area, two bills, the ribbon, the double table']),
     'vi': dict(
-        forwards='chạy tới', back='TRỞ LẠI', land='hai mũi tên về đây', same='cùng một cái vạch', press='máy ép', area='diện tích', prices=['trà', 'bánh quy'],
+        forwards='chạy tới', back='TRỞ LẠI', land='hai mũi tên về đây', same='cùng một cái vạch', press='máy ép', area='diện tích', before='trước', after='sau', prices=['trà', 'bánh quy'],
         bills=['hóa đơn 1', 'hóa đơn 2'], turn='quay', stretch='kéo giãn', undo_s='xóa phép kéo giãn', undo_r='xóa phép quay',
         steps=['ban đầu', 'hàng 1 trừ hàng 2', 'hàng 2 trừ hàng 1'], tea='11 hộp trà', flour='5 bao bột', sugar='18 túi đường',
         result='36 kg, 54 đồng xu', out='đưa vào',
@@ -152,12 +152,19 @@ def press(t, num):
 
 def areas(t, num):
     s = Sheet(700, 300)
+    s.line(40, 30, 70, 30, ORANGE, 2.5, '5 4')
+    s.text(78, 35, t['before'], at='start', size=15)
+    s.line(150, 30, 180, 30, BLUE, 5)
+    s.text(188, 35, t['after'], at='start', size=15)
     for x0, m in ((40, M), (430, SLY)):
         machine(s, x0, 90, m, num, 40, 34)
         u, y0 = 40 if m is M else 36, 250
         p = net(s, x0 + 142, y0, u, (0, 3), (0, 2 if m is M else 6))
         corners = [times(m, q) for q in ((0, 0), (1, 0), (1, 1), (0, 1))]
         s.poly([p(*q) for q in corners], BLUE, INK, 2 if m is M else 4, .3)
+        square = [p(*q) for q in ((0, 0), (1, 0), (1, 1), (0, 1), (0, 0))]
+        for a, b in zip(square, square[1:]):
+            s.line(*a, *b, ORANGE, 2.5, '5 4')
         s.dot(*p(0, 0), INK, 4)
         s.text(p(1.5, 0)[0], 284, f"{t['area']} = {num(m[0][0] * m[1][1] - m[0][1] * m[1][0])}", bold=True)
     return s

@@ -7,11 +7,11 @@ Cậu bé Oliver tìm ra cái cần gạt là nhờ đi tìm miếng bánh mì k
 
 Cậu kéo cần. Cỗ máy ho khục một tiếng, rồi băng chuyền chạy ngược. Bây giờ hình đi vào từ khay và chui ra ở khe. Cô bé Alice lấy ngôi nhà cỗ máy vừa làm ra, một ngôi nhà rộng thênh thang và cao ngất, đặt lên khay. Từ trong khe hiện ra ngôi nhà nhỏ ban sáng, góc nào về đúng chỗ góc ấy.
 
+![Hình 1. Một cỗ máy có cần gạt. Chạy tới thì ngôi nhà lớn lên, gạt TRỞ LẠI thì ngôi nhà lấy lại hình cũ.](figs/01-vi.svg)
+
 Thế là Oliver đi dọc cả dãy, gạt thử từng cái cần, vui được đúng mười lăm phút. Rồi cậu tới chỗ máy ép. Máy ép là cỗ máy có các số 1, 0, 0, 0. Máy nhớ mỗi điểm nằm cách bao xa về bên phải, còn điểm ấy cao bao nhiêu thì quên sạch. Sáng nay hai bạn đã cho một con hươu cao cổ vào đó. Hươu đi ra thành một cái vạch nằm trên mặt đất, và Oliver thương nó lắm. Cậu đặt cái vạch lên khay rồi lần tay ra sau tìm cần gạt.
 
 Không có cần gạt nào. Đến cái lỗ để lắp cần cũng không.
-
-![Hình 1. Một cỗ máy có cần gạt. Chạy tới thì ngôi nhà lớn lên, gạt TRỞ LẠI thì ngôi nhà lấy lại hình cũ.](figs/01-vi.svg)
 
 Vì sao có cỗ máy quay lại được, có cỗ thì không? Và nếu quay lại được thì đường về phải mang những con số nào?
 
@@ -32,9 +32,11 @@ $$A^{-1}A=I\qquad\text{và}\qquad AA^{-1}=I$$
 
 Đẳng thức thứ nhất nói rằng việc đã làm thì xóa được. Đẳng thức thứ hai nói rằng lùi về trước rồi mới đi tới cũng được. Số $-1$ nhỏ xíu kia chỉ là ký hiệu của "đường về". Ma trận không có phép "một chia cho" như số thường.
 
-Dòng đầu của bảng khiến Oliver nảy ra một ý. Ở đó số 2 thành $\frac12$, số 3 thành $\frac13$. Thế là cậu sang cỗ máy bên cạnh, hàng trên có 2 và 1, hàng dưới có 1 và 1, lộn ngược từng số một rồi đặt $\frac12$, 1, 1 và 1. Ngôi nhà không trở về hình cũ mà còn to hơn, thừa một góc ngoài khay.
+Hàng đầu của bảng khiến Oliver nảy ra một ý. Ở đó số 2 thành $\frac12$, số 3 thành $\frac13$. Thế là cậu sang cỗ máy bên cạnh, hàng trên có 2 và 1, hàng dưới có 1 và 1, lộn ngược từng số một rồi đặt $\frac12$, 1, 1 và 1. Ngôi nhà không trở về hình cũ mà thành một mảnh dài ngoẵng, thò một góc ra ngoài khay.
 
-Lộn ngược từng số chỉ đúng khi mỗi hướng có con số riêng và không hướng nào lẫn vào hướng nào. Trong cỗ máy của Oliver, hai hướng đã trộn vào nhau. Cách đúng là hỏi xem các cột của ma trận nghịch đảo là gì. Cột thứ nhất là nơi $A^{-1}$ đưa $(1,0)$ tới. Vậy đó chính là mũi tên mà $A$ đưa *về* $(1,0)$. Với cột thứ hai, ta thay $(1,0)$ bằng $(0,1)$.
+Lộn ngược từng số chỉ đúng khi mỗi hướng có con số riêng, con số ấy khác 0, và không hướng nào lẫn vào hướng nào. Trong cỗ máy của Oliver, hai hướng đã trộn vào nhau. Cách đúng là hỏi xem các cột của ma trận nghịch đảo là gì. Cột thứ nhất là nơi $A^{-1}$ đưa $(1,0)$ tới. Vậy đó chính là mũi tên mà $A$ đưa *về* $(1,0)$.
+
+Tính một chút là tìm ra mũi tên ấy. Cỗ máy $A$ lấy $x$ phần cột thứ nhất $(2,1)$ và $y$ phần cột thứ hai $(1,1)$. Các số ở hàng dưới cộng lại phải được 0, tức là $x+y=0$, nên $y$ bằng $-x$. Các số ở hàng trên cộng lại phải được 1, tức là $2x+y=1$. Thay $y=-x$ vào, ta có $2x-x=1$, vậy $x$ bằng 1. Mũi tên cần tìm là $(1,-1)$. Với cột thứ hai, ta cần mũi tên đi về $(0,1)$. Lúc này $2x+y=0$, nên $y=-2x$, và $x+y=1$ trở thành $-x=1$. Mũi tên là $(-1,2)$. Thử lại:
 
 $$\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}1\\-1\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}\qquad\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}-1\\2\end{pmatrix}=\begin{pmatrix}0\\1\end{pmatrix}$$
 
@@ -44,7 +46,7 @@ Vậy đường về mang các số 1 và $-1$ ở hàng trên, $-1$ và 2 ở h
 
 ## Nỗi khổ của hươu cao cổ
 
-Giờ đến chuyện máy ép. Oliver đã có kế hoạch: máy chưa có cần gạt thì phải có người lắp cho nó, chỉ cần ốc tốt và kiên nhẫn. Alice không nói gì. Cô vẽ một con nhím, rộng đúng bằng con hươu, rồi cho nhím qua máy ép.
+Giờ đến chuyện máy ép. Oliver đã có kế hoạch: máy chưa có cần gạt thì phải có người lắp vào, chỉ cần ốc tốt và kiên nhẫn. Alice không nói gì. Cô vẽ một con nhím, rộng đúng bằng con hươu, rồi cho nhím qua máy ép.
 
 ![Hình 3. Hươu cao cổ và nhím qua máy ép. Hai cái vạch giống hệt nhau.](figs/03-vi.svg)
 
@@ -76,7 +78,7 @@ Không ô cửa nào ghi số 0. Vậy mà mũi tên $(2,-1)$ rơi đúng vào g
 
 Giá mà biết trước được, khỏi phải nhờ đến cả sở thú. Hãy lấy một cỗ máy có hàng trên là $a$, $b$, hàng dưới là $c$, $d$, rồi xem một ô vuông nhỏ qua máy sẽ ra sao. Ô vuông trở thành khung cửa nghiêng, và diện tích khung cửa ấy là $ad-bc$. (Nếu cỗ máy lật mặt tờ giấy thì con số này mang dấu trừ.) Với cỗ máy của Oliver, hàng trên 2 và 1, hàng dưới 1 và 1, ta được $2\cdot1-1\cdot1=1$. Với máy ép ăn mặc tử tế, ta được $1\cdot4-2\cdot2=0$. Vì sao hai tích ấy lại cho ra diện tích thì đến buổi thực hành cuối chương, bạn lấy giấy và kéo cắt thử sẽ thấy.
 
-![Hình 4. Một ô vuông qua hai cỗ máy. Khung cửa thứ nhất có diện tích 1. Khung thứ hai bị ép thành một đoạn thẳng, diện tích 0.](figs/04-vi.svg)
+![Hình 4. Một ô vuông, vẽ bằng nét đứt, và hình nhận được sau khi qua mỗi cỗ máy. Khung cửa thứ nhất có diện tích 1. Khung thứ hai bị ép thành một đoạn thẳng, diện tích 0.](figs/04-vi.svg)
 
 Diện tích bằng 0 nghĩa là khung cửa đã bẹp thành một đoạn thẳng hoặc một điểm. Khi ấy nhiều điểm của ô vuông dồn về cùng một chỗ, và không còn đường về. Diện tích khác 0 thì có công thức:
 
@@ -86,7 +88,7 @@ Nói bằng lời: hai số trên đường chéo chính đổi chỗ cho nhau, 
 
 ## Hai hóa đơn của ông Edmund
 
-Ngoài chuyện cứu hươu, đường về còn dùng làm gì? Ông Edmund bước vào, tay cầm hai tờ hóa đơn, mặt rầu rĩ. Nhãn giá trên các hộp hàng đã rơi mất cả. Ông chỉ còn biết hai người khách đã trả bao nhiêu.
+Đường về còn giúp được việc ở cửa hàng. Ông Edmund bước vào, tay cầm hai tờ hóa đơn, mặt rầu rĩ. Nhãn giá trên các hộp hàng đã rơi mất cả. Ông chỉ còn biết hai người khách đã trả bao nhiêu.
 
 | | Hộp trà | Hộp bánh quy | Đồng xu |
 |---|---:|---:|---:|
@@ -113,7 +115,7 @@ $$(SR)^{-1}=R^{-1}S^{-1}$$
 
 Có thể kiểm tra ngay trên băng chuyền. Trong $R^{-1}S^{-1}SR$, hai cỗ máy đứng giữa là $S^{-1}$ và $S$ hợp lại thành ra không làm gì. Lúc đó $R^{-1}$ và $R$ đứng cạnh nhau, và cũng thành ra không làm gì. Cây nến trở về, nằm ngang trên tấm bìa vuông, trông không có vẻ gì là vừa trải qua gian khổ.
 
-Phép cộng không có quy tắc như thế. Cỗ máy $I$ có nghịch đảo, cỗ máy $-I$ quay nửa vòng cũng có nghịch đảo. Nhưng cộng hai ma trận ấy lại thì được toàn số 0, mà cỗ máy toàn số 0 thì quên hết mọi thứ.
+Phép cộng không có quy tắc như thế. Muốn cộng hai cỗ máy, ta cộng từng cặp số ở cùng một ô cửa. Cỗ máy $I$ có nghịch đảo. Cỗ máy $-I$, có $-1$ ở hai ô mà $I$ ghi số 1, quay hình đi nửa vòng và cũng có nghịch đảo. Nhưng $1+(-1)=0$, nên tổng của hai cỗ máy có toàn số 0, mà cỗ máy toàn số 0 thì quên hết mọi thứ.
 
 ## Một công làm hai bảng
 
@@ -123,9 +125,15 @@ Bảng lớn hơn cũng có công thức, nhưng công thức dài đến mức 
 
 Đây không phải mẹo. Hai cột bên phải là $(1,0)$ và $(0,1)$. Ta đang tìm hai mũi tên mà cỗ máy đưa về đó, nghĩa là có hai hệ phương trình với vế trái giống nhau, và ta giải cả hai cùng lúc. Nếu nửa trái hiện ra một hàng toàn số 0 thì dừng lại: đó là máy ép, không có nghịch đảo.
 
-Có một loại máy chỉ cần đứng ngoài cửa cũng đoán được. Bảng cân và giá của ông Edmund nhận vào ba số mà trả ra hai số. Mười một hộp trà với năm bao bột nặng 36 ki-lô-gam và giá 54 đồng xu. Mười tám túi đường cũng y như vậy. Chỉ có khối lượng và giá tiền thì không ai lần ra được đơn hàng. Ma trận nào có số cột nhiều hơn số hàng cũng gặp cảnh này. Ma trận như thế ứng với một hệ có số ẩn nhiều hơn số phương trình, mà ở Chương 2 ta đã thấy hệ như vậy luôn có ẩn tự do. Vì thế luôn có một cách pha các cột, không phải phần nào cũng bằng 0, mà cộng lại thành 0. Ở đây là 11 phần cột một, bớt 18 phần cột hai, thêm 5 phần cột ba. Còn nếu số hàng nhiều hơn số cột thì có khi chẳng mất gì, nhưng máy không tới được mọi nơi, và chỉ xóa được từ một phía. Muốn có nghịch đảo thật sự, đúng cả hai phía, ma trận phải vuông.
+## Những cỗ máy không vuông
+
+Bảng cân và giá của ông Edmund nhận vào ba số là trà, đường, bột, và trả ra hai số là khối lượng và giá tiền. Mười một hộp trà với năm bao bột nặng 36 ki-lô-gam và giá 54 đồng xu. Mười tám túi đường cũng y như vậy. Chỉ có khối lượng và giá tiền thì không ai lần ra được đơn hàng. Hai thứ khác nhau đi vào, một thứ đi ra, giống như chuyện con hươu.
 
 ![Hình 8. Hai đơn hàng khác nhau, cùng khối lượng, cùng giá tiền. Cỗ máy này không có cần gạt.](figs/08-vi.svg)
+
+Ma trận nào có số cột nhiều hơn số hàng cũng gặp cảnh này. Thử hỏi những $\mathbf x$ nào được đưa về $\mathbf 0$. Ta có một hệ với số ẩn nhiều hơn số phương trình, mà ở Chương 2 ta đã thấy hệ như vậy luôn có ẩn tự do. Vậy ngoài $\mathbf x=\mathbf 0$ còn có một mũi tên khác cũng về $\mathbf 0$, tức là hai thứ đi vào mà kết quả như nhau.
+
+Khi số hàng nhiều hơn số cột thì có thể không mất gì. Hãy lấy cỗ máy có ba hàng $(1,0)$, $(0,1)$ và $(0,0)$. Máy đưa $(3,2)$ tới $(3,2,0)$, nghĩa là trải hình vẽ xuống sàn một căn phòng. Cỗ máy thứ hai bỏ số thứ ba đi, và hình vẽ nào cũng trở về như cũ. Nhưng thử làm ngược lại với ngọn đèn treo ở $(3,2,5)$. Cỗ máy thứ hai cho ra $(3,2)$, rồi cỗ máy thứ nhất cho ra $(3,2,0)$. Ngọn đèn nằm dưới sàn. Vậy việc của cỗ máy này chỉ xóa được từ một phía. Muốn có nghịch đảo đúng cả hai phía, ma trận phải vuông.
 
 ## Con đường đã đi
 
@@ -188,6 +196,6 @@ Dấu $\ne$ nghĩa là "khác". Trong $[A\mid I]$, vạch đứng chỉ để ng
 
 ## Ghi chú lịch sử
 
-**Điều mà tấm phim X quang bỏ quên.** Tấm phim X quang thông thường là một cỗ máy ép. Cả cơ thể đi vào, một tấm hình phẳng đi ra, chiều sâu mất hẳn. Năm 1979, Allan Cormack và Godfrey Hounsfield nhận giải Nobel y học nhờ phương pháp chụp cắt lớp có máy tính trợ giúp. Theo phương pháp này, tia X đi xuyên cơ thể theo nhiều hướng. Mỗi lần đo cho một phương trình, và máy tính giải một hệ rất nhiều phương trình với chừng ấy ẩn số. Đáp số là hình ảnh của lát cắt, ghép từ những ô vuông nhỏ. Một cái vạch thì không cho biết đó là hươu hay nhím. Nhiều cái vạch nhìn từ nhiều phía thì biết được.
+**Điều mà tấm phim X quang bỏ quên.** Tấm phim X quang thông thường là một cỗ máy ép. Cả cơ thể đi vào, một tấm hình phẳng đi ra, chiều sâu mất hẳn. Năm 1979, Allan Cormack và Godfrey Hounsfield nhận giải Nobel y học nhờ phương pháp chụp cắt lớp có máy tính trợ giúp. Theo phương pháp này, tia X đi xuyên cơ thể theo nhiều hướng. Mỗi lần đo cho một phương trình, và máy tính giải một hệ rất nhiều phương trình với chừng ấy ẩn số. Đáp số là hình ảnh của lát cắt, ghép từ những ô vuông nhỏ. Một tấm phim chụp từ một phía thì không thể cho ra hình ấy.
 
 *Nguồn: Hội đồng Nobel tại Học viện Karolinska, thông cáo báo chí về giải Nobel Sinh lý học và Y học năm 1979, ngày 11 tháng 10 năm 1979.*
