@@ -175,4 +175,4 @@ The sign $\prod$ is a large Greek P, for "product", and $i\in I$ says that $i$ r
 
 **A definition that a great man did not trust.** Andrey Tychonoff was a student in Moscow when he found this topology for products, and by 1926 he had it. Pavel Aleksandrov, a great topologist himself, told later with what mistrust he had received it. He asked how a topology could be of any use if its neighbourhoods are so enormous that only a finite number of coordinates tells them apart from the whole space. It is the objection that Oliver makes here. But Tychonoff had chosen well, and he could go on and prove that every product of compact spaces is compact. He had these results before he took his degree in 1927, and his paper on them was printed in the *Mathematische Annalen* in 1930.
 
-*Sources: MacTutor History of Mathematics, "Andrey Nikolayevich Tikhonov". Encyclopedia of Mathematics, "Tikhonov theorem".*
+*Source: MacTutor History of Mathematics, "Andrey Nikolayevich Tikhonov". Encyclopedia of Mathematics, "Tikhonov theorem".*

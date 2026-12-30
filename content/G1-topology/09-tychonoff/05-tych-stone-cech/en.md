@@ -175,4 +175,4 @@ To embed $X$ means to find it again without any change as a part of the other sp
 
 **The other name.** Marshall Stone was an American, and he came to the same thing from another side. He wanted to understand more deeply what lay below his results on spectral theory, and he studied Boolean algebras, in which one calculates with sets as Alice does with yes and no. MacTutor finds the theory of this compactification already in his two papers of 1934. His long paper about it appeared in 1937, in the same year as Čech's.
 
-*Sources: MacTutor History of Mathematics, "Marshall Harvey Stone"; M. H. Stone, "Applications of the theory of Boolean rings to general topology", Transactions of the American Mathematical Society 41 (1937), pages 375 to 481.*
+*Source: MacTutor History of Mathematics, "Marshall Harvey Stone"; M. H. Stone, "Applications of the theory of Boolean rings to general topology", Transactions of the American Mathematical Society 41 (1937), pages 375 to 481.*
