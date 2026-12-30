@@ -12,16 +12,16 @@ TEXT = {
                t6='Three sequences and their carpets', boat='mail boat', jump='jumping lamps', raft='raft', yes='limit 14', no='no limit', none='no carpet, no limit',
                t7='The road of tale 2.3',
                road=[('two promises', '12 and 18'), ('the later day', 'both must hold'), ('one limit at most', 'so it is "the" limit'),
-                     ('nearness 1', 'few terms are left'), ('bounded', 'one carpet for all'), ('two boats, one rope', 'the next tale')]),
+                     ('nearer than 1', 'finitely many are not'), ('bounded', 'one carpet for all'), ('two boats, one rope', 'the next tale')]),
     'vi': dict(t1='Hai bến có thảm đỏ và một chú dê ở giữa', inn='quán', west='bến tây', east='bến đông', mast='cột buồm', west_sign='Thuyền sẽ về bến này.', east_sign='Thuyền sẽ về bến này.', metres='mét',
                t2='Chỗ của cột buồm trong tám buổi tối', evening='tối thứ', odd='bến tây nhìn thấy', even='bến đông nhìn thấy',
                t3='Hai lời hứa trên lịch', d1='từ ngày 100: trước mét 15', d2='từ ngày 130: sau mét 15', both='cả hai đều phải giữ', day='ngày',
                t4='Hai dải không chạm nhau', near='gần hơn 3 mét', half='3', way='6 mét',
                t5='Tấm thảm từ mét 2 đến mét 20', first='tối 1 đến tối 12, xét từng tối', rest='từ tối 13 trở đi ở trong dải', carpet='thảm từ 2 đến 20',
-               t6='Ba dãy số và thảm của chúng', boat='thuyền thư', jump='hàng đèn nhảy', raft='chiếc bè', yes='giới hạn 14', no='không có giới hạn', none='không thảm, không giới hạn',
+               t6='Ba dãy số và thảm của chúng', boat='thuyền thư', jump='dãy đèn nhảy', raft='chiếc bè', yes='giới hạn 14', no='không có giới hạn', none='không thảm, không giới hạn',
                t7='Con đường của truyện 2.3',
                road=[('hai lời hứa', 'mét 12 và mét 18'), ('ngày muộn hơn', 'cả hai phải giữ'), ('một giới hạn', 'nhiều nhất là một'),
-                     ('độ gần 1', 'còn ít số hạng'), ('bị chặn', 'một thảm cho tất cả'), ('hai thuyền, một dây', 'truyện tiếp theo')]),
+                     ('gần hơn 1', 'trừ hữu hạn số hạng'), ('bị chặn', 'một thảm cho tất cả'), ('hai thuyền, một dây', 'truyện tiếp theo')]),
 }
 RED = '#b8342a'
 
@@ -65,7 +65,7 @@ def draw(lang, t, num):
         wide = 9.2 * size * (1.0 if lang == 'en' else 1.24)
         top = 22 if m == EAST else 40
         left = x - wide / 2 - (40 if m == WEST else 0)
-        left = min(left, 694 - wide)
+        left = min(left, 682 - wide)
         s.rect(left, top - 16, wide, size + 12, '#fff', INK, 1.5, 3)
         s.text(left + wide / 2, top + size * .62 - 8, sign, size=size, italic=True)
         post = left + 14 if m == WEST else left + wide - 14
@@ -75,7 +75,7 @@ def draw(lang, t, num):
     x = at(GOAT + 1)
     s.poly([(x - 34, 218), (x - 34, 172), (x, 148), (x + 34, 172), (x + 34, 218)], '#a9785a')
     goat(s, x + 6, 218, .86)
-    for m in (2, 12, 14, 18, 20):
+    for m in (2, 12, 15, 18, 20):
         s.line(at(m), 244, at(m), 254, INK, 2)
         s.text(at(m), 270, str(m), bold=True)
     x = at(2)
@@ -84,8 +84,8 @@ def draw(lang, t, num):
     s.poly([(x + 4, 280), (x + 4, 302), (x + 26, 302)], fill='#fff', stroke=INK, width=1.5)
     s.text(x + 54, 302, t['mast'], at='start')
     s.arrow(x + 50, 294, x + 4, 279, INK, 1.5, head=8)
-    s.path(f'M{x + 40} 326 Q{at(9)} 348 {at(14)} 336', stroke=INK, width=2)
-    s.dot(at(14), 336, INK, 5)
+    s.path(f'M{x + 40} 326 Q{at(9)} 348 {at(15)} 336', stroke=INK, width=2)
+    s.dot(at(15), 336, INK, 5)
     s.save('01', lang, t['t1'])
 
     # 2: eight evenings
@@ -164,7 +164,7 @@ def draw(lang, t, num):
         s.dot(*p(n, float(boat(n))), INK if n < 13 else ORANGE, 5.5)
         if n < 13 or n % 3 == 1:
             s.text(p(n, 0)[0], 341, str(n), size=14)
-    s.text(697, 341, t['evening'], at='end', size=14)
+    s.text(690, 341, t['evening'], at='end', size=14)
     s.text(p(6.6, 0)[0], p(0, 4)[1], t['first'], size=15)
     s.text(p(17.4, 0)[0], p(0, 10.6)[1], t['rest'], size=15)
     s.text(p(17.4, 0)[0], p(0, 18)[1], t['carpet'], size=15, bold=True)
