@@ -13,11 +13,11 @@ Then a lady pointed at hook $8$ and asked who was dripping on her shoes. Karrdom
 
 ## The way back from hook eight
 
-"Divide by five," said Oliver. But $8:5$ is not a hook. Alice tried it with the few steps she had. Hook $5$ belongs to guest $1$, and if she multiplied $5$ by $5$ again, she got $25=2\cdot12+1$. That is place $1$. The second multiplication had undone the first one. She did the same with hook $8$: $5\cdot8=40=3\cdot12+4$. The coat belonged to guest $4$.
+"Divide by five," said Oliver. But eight fifths is not a hook. Alice tried it with the few steps she had. Hook $5$ belongs to guest $1$, and if she multiplied $5$ by $5$ again, she got $25=2\cdot12+1$. That is place $1$. The second multiplication had undone the first one. She did the same with hook $8$: $5\cdot8=40=3\cdot12+4$. The coat belonged to guest $4$.
 
 It is no accident of the number $8$. Whoever multiplies by $5$ twice has multiplied by $25$, and $25\equiv1\pmod{12}$. So each guest comes back to his own ticket. Two numbers $a$ and $b$ with $ab\equiv1\pmod n$ are called **inverse** to each other. A number that has an inverse is called a **unit** modulo $n$. A unit is a multiplication that can be undone, and to undo it one multiplies once more.
 
-The way back does not have to be the same number. At seven places, $3\cdot5=15\equiv1$, so there $5$ undoes $3$. A second way back cannot exist. If $b$ and $c$ both undo $a$, look at $b\cdot a\cdot c$. From the left it is $1\cdot c$, from the right it is $b\cdot1$, and so $b\equiv c$.
+The way back does not have to be the same number. At seven places, $3\cdot5=15\equiv1$, so there $5$ undoes $3$. A second way back cannot exist. Suppose that $b$ and $c$ both undo $a$, and look at the product $b\cdot a\cdot c$. If one begins with $b\cdot a$, which is $1$, then $c$ is left. If one begins with $a\cdot c$, which is $1$ too, then $b$ is left. It is one and the same product, and so $b\equiv c$.
 
 ## Three heaps
 
@@ -30,20 +30,20 @@ Oliver found $5$ a tiring number. He proposed $4$ for the next evening, because 
 | Hook, times 5 | 0 | 5 | 10 | 3 | 8 | 1 | 6 | 11 | 4 | 9 | 2 | 7 |
 | Hook, times 4 | 0 | 4 | 8 | 0 | 4 | 8 | 0 | 4 | 8 | 0 | 4 | 8 |
 
-There were three heaps with four coats each, and nine empty hooks. Karrdom said "hm", and that took him some time. On hook $8$ hung the coats of the guests $2$, $5$, $8$ and $11$. No rule in the world could tell from the number $8$ which of the four was meant. The multiplication by $4$ had thrown this away.
+There were three heaps with four coats each, and nine empty hooks. Karrdom said "hm", and that took him some time. On hook $8$ hung the coats of the guests $2$, $5$, $8$ and $11$. No rule could tell from the number $8$ which of the four was meant. The multiplication by $4$ had thrown this away. One gentleman found his own by a missing button. The other three went on looking.
 
 ::: {.verse}
-**The Lost Hat**
+**The Lost Coat**
 
-| I hung my hat by number four,
-|     I hung it in a ring,
+| I hung my coat by number four,
+|     The number seemed so fine,
 | And when I came to ask once more
-|     I could not find the thing.
+|     Four hung there, just like mine.
 |
-| For four had put it on a pile
-|     With three hats of its kind.
-| By five it would have walked a while
-|     And not been hard to find.
+| For four had put them on a pile,
+|     Four dripping coats, one hook.
+| By five it takes a little while,
+|     But I know where to look.
 :::
 
 ## The step that reaches hook one
@@ -54,9 +54,9 @@ Why does $5$ work and $4$ not? Karrdom took a rope and tied it from hook to hook
 
 An inverse of $a$ is a number of steps, each $a$ hooks long, that ends on hook $1$. So the whole question is whether the rope touches hook $1$. The steps of $4$ go from a multiple of four to a multiple of four, and a round of $12$ is a multiple of four as well. They never leave the hooks $0,4,8$. In the same way, if $a$ and $n$ share a divisor $d$ greater than $1$, all steps stay on the multiples of $d$, and hook $1$ is not one of them.
 
-The number $5$ shares no divisor with $12$ except $1$. If two guests $j$ and $k$ met on one hook, $12$ would divide $5\cdot(j-k)$. The $5$ gives nothing to this, so $12$ would have to divide $j-k$, and the two would be one guest. Therefore all twelve hooks are used, and hook $1$ is among them. This argument asks only that $a$ and $n$ have no common divisor except $1$. Then $a$ is a unit, and otherwise it is not.
+The number $5$ shares no divisor with $12$ except $1$. If two guests $j$ and $k$ met on one hook, $12$ would divide $5\cdot(j-k)$. By the rule of the first return, from the round table of the last tale, $12$ would then divide $j-k$, and the two would be one guest. Therefore all twelve hooks are used, and hook $1$ is among them. This argument asks only that $a$ and $n$ have no common divisor except $1$. Then $a$ is a unit, and otherwise it is not.
 
-The size of the number says nothing. At twelve hooks $2$, $3$ and $4$ are lost, and $11$ is a unit: it is one hook back, and $11\cdot11=121\equiv1$.
+Small numbers are no better than large ones. At twelve hooks $2$, $3$ and $4$ are lost, and $11$ is a unit: it is one hook back, and $11\cdot11=121\equiv1$.
 
 ## A one or a nought
 
@@ -64,7 +64,7 @@ Alice looked for the units in the multiplication table of the twelve hooks. She 
 
 ![Figure 3. Products at twelve hooks. The rows of 1, 5, 7 and 11 have one 1 and no 0. All other rows have a 0 and no 1.](figs/03-en.svg)
 
-No row has both, and no row has neither. A number that makes $0$ with another number, neither of them being $0$, was called a zero divisor at the round table of the last tale. So each hook except $0$ is a unit or a zero divisor, and it is never both. If $ab\equiv0$ and $a$ can be undone, undo it, and $b\equiv0$ is left. If $a$ is not a unit, it shares a divisor $d>1$ with $n$. Then $n/d$ steps of $a$ make whole rounds, as three steps of $4$ do here.
+In each row she found the one or the other, but never both. A number that makes $0$ with another number, neither of them being $0$, was called a zero divisor at the round table of the last tale. So each hook except $0$ is a unit or a zero divisor, and it is never both. If $ab\equiv0$ and $a$ can be undone, undo it, and $b\equiv0$ is left. If $a$ is not a unit, it shares a divisor $d>1$ with $n$. Then $n/d$ steps of $a$ make whole rounds, as three steps of $4$ do here.
 
 The number of units modulo $n$ is written $\varphi(n)$ and said "phi of $n$". Oliver expected that at a large coat stand nearly all steps are good. He counted.
 
@@ -76,7 +76,7 @@ At $29$, a prime number, all steps except $0$ are good. One hook more, and only 
 
 ## Four coats change places
 
-Units stay among themselves. If one does a step that can be undone and then another one, the two together can be undone too, the last one first. So a product of units is a unit. Karrdom hung only the coats $1,5,7,11$ on their own hooks and then moved each of them by the rule times $5$.
+Units stay among themselves. Whoever multiplies by one unit and then by another can go back: he undoes the last one first, as one takes off the coat before the jacket. So a product of units is a unit. Karrdom hung only the coats $1,5,7,11$ on their own hooks and then moved each of them by the rule times $5$.
 
 ![Figure 4. The four units at twelve hooks, and where the rule times 5 sends them. The same four hooks are used.](figs/04-en.svg)
 
@@ -84,17 +84,17 @@ The coats went to $5,1,11,7$. These are the same four hooks in a new order. So t
 
 $$(5\cdot1)\cdot(5\cdot5)\cdot(5\cdot7)\cdot(5\cdot11)\equiv1\cdot5\cdot7\cdot11\pmod{12}$$
 
-On the left there are four extra fives. The product $1\cdot5\cdot7\cdot11$ is a unit, so one can undo it on both sides, and what remains is $5^4\equiv1$. With another modulus and another unit $a$ the same thing happens to $\varphi(n)$ coats. This is **Euler's theorem**: $a^{\varphi(n)}\equiv1\pmod n$ for each unit $a$.
+On the left there are four extra fives. The product $1\cdot5\cdot7\cdot11$ is a unit, so one can undo it on both sides, and what remains is $5^4\equiv1$. With another modulus and another unit $a$ the same thing happens to $\varphi(n)$ coats. This is **Euler's theorem**: $a^{\varphi(n)}\equiv1\pmod n$ for each unit $a$. If the number of hooks is a prime $p$, then all $p-1$ hooks except $0$ are units, and it says $a^{p-1}\equiv1\pmod p$. This case has a name of its own, **Fermat's little theorem**.
 
-Karrdom had a use for it at once. In the rope loft there is a wheel with thirty notches. It stood at notch $1$ when he took up his work, and each evening he turns it to seven times the notch of the day before. This had gone on for $2026$ evenings, and the wheel was stuck under a beam where nobody could read it. Now $\varphi(30)=8$, so eight evenings change nothing. Since $2026=8\cdot253+2$, only two evenings count, and $7^2=49\equiv19$. Oliver crept under the beam with a candle. It was notch $19$.
+Karrdom had a use for it at once. In the rope loft a clockwork turns a wheel with thirty notches, and he has to write the notch in his book. The wheel stood at notch $1$ when he took up his work, and each evening it goes on to seven times the notch of the day before. This was $2026$ evenings ago. For most of that time there has been a beam before the numbers, and the book is empty. Now $\varphi(30)=8$, so eight evenings change nothing. Since $2026=8\cdot253+2$, only two evenings count, and $7^2=49\equiv19$. Oliver crept under the beam with a candle. It was notch $19$.
 
 The theorem names a number of steps after which one is certainly home. One may be there earlier. At the wheel, four evenings are enough, since $7^4\equiv19\cdot19=361\equiv1\pmod{30}$. And without a unit there is no promise. At twelve hooks the powers of $2$ are $2,4,8,4,8$ and so on, and $1$ never comes.
 
+How does one find the number that undoes another? So far only by trying: multiply by $1$, $2$, $3$ and so on until a $1$ comes. At twenty hooks this is soon done. Alice did it on the wall, so that Karrdom need not. Her plan joins $3$ with $7$, because $3\cdot7=21$, and $13$ with $17$, because $13\cdot17=221=11\cdot20+1$. For a stand with ninety-seven hooks one would like a quicker way. There is one, and the seventh tale has it.
+
+![Figure 5. At twenty hooks there are eight units. A line joins each number with its inverse. The numbers with a ring undo themselves.](figs/05-en.svg)
+
 ## The road so far
-
-![Figure 5. At twenty places there are eight units. A line joins each number with its inverse. The numbers with a ring undo themselves.](figs/05-en.svg)
-
-On the wall Alice left a plan for a coat stand with twenty hooks, so that Karrdom would find each way back without counting. It joins $3$ with $7$, because $3\cdot7=21$, and $13$ with $17$, because $13\cdot17=221=11\cdot20+1$.
 
 ![Figure 6. From the coat stand to Euler's theorem.](figs/06-en.svg)
 
@@ -102,9 +102,9 @@ On the wall Alice left a plan for a coat stand with twenty hooks, so that Karrdo
 **The Way Back**
 
 | Some steps will call at every hook,
-|     And one of these is one.
-| From there you read, as in a book,
-|     The way it is undone.
+|     And so they come to one.
+| There you can read, as in a book,
+|     How all of it's undone.
 |
 | And some step over what you seek
 |     And come back round to nought.
@@ -112,7 +112,7 @@ On the wall Alice left a plan for a coat stand with twenty hooks, so that Karrdo
 |     And not find what you sought.
 :::
 
-The gentleman of the four coats had found his own by a missing button. But Oliver did not want his rule to have been good for nothing. Suppose, he said, that somebody asks for the coats on hook $8$. Then there are four answers. And whoever asks for a coat on hook $6$ can be told at once that there is none. Which questions can a step answer that cannot be undone, and how many answers does it give?
+Oliver did not want his rule to have been good for nothing. Suppose, he said, that somebody asks for the coats on hook $8$. Then there are four answers. And whoever asks for a coat on hook $6$ can be told at once that there is none. Which questions can a step answer that cannot be undone, and how many answers does it give?
 
 ## The mathematical secret
 
@@ -144,7 +144,7 @@ How to read the signs: $a^{-1}$ is said "the inverse of $a$". Here it is a whole
 ## Think about it
 
 1. Which number undoes the multiplication by $7$ at ten hooks? And by $4$ at nine hooks? What about $6$ at nine hooks?
-2. At twenty places, where does one stand after $3^{402}$?
+2. At twenty hooks, which hook is $3^{402}$?
 3. Each letter of a message gets a number from $0$ to $25$, and one multiplies all numbers by $9$ modulo $26$. How does the friend read the message? Why should one not multiply by $13$?
 
 ::: {.answers}

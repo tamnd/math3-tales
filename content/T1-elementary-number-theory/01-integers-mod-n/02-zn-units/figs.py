@@ -18,17 +18,17 @@ def hook(s, x, y, k, colour='#fff', r=16, size=16):
 
 TEXT = {
     'en': dict(t1='The coat stand under two rules', by5='ticket times 5', by4='ticket times 4', one='one coat on each hook', three='three heaps, nine empty hooks', empty='empty',
-               t2='A rope from hook to hook', step='steps of', all='touches all 12 hooks', miss='touches {} hooks',
+               t2='A rope from hook to hook', step='steps of {} hooks', all='touches all 12 hooks', miss='touches {} hooks',
                t3='Products at twelve hooks', unit='unit', zero='zero divisor', t4='Four coats change places', before='before', after='after', times='times 5',
-               t5='Pairs of inverses at twenty places', join='the product is 1', self='undoes itself',
+               t5='Pairs of inverses at twenty hooks', join='the product is 1', self='undoes itself',
                t6='The road of this tale', road=[('Times 5', 'one coat on each hook'), ('Times 4', 'heaps and empty hooks'), ('Hook 1', 'reached if gcd is 1'),
                                                  ('1 or 0 in the row', 'unit or zero divisor'), ('Counting', 'the units: φ(n)'), ('Euler', 'the same hooks again')]),
-    'vi': dict(t1='Chiếc giá treo áo theo hai nội quy', by5='số vé nhân 5', by4='số vé nhân 4', one='mỗi móc một chiếc áo', three='ba đống áo, chín móc trống', empty='trống',
-               t2='Sợi dây đi từ móc này sang móc kia', step='mỗi bước', all='chạm đủ 12 móc', miss='chạm {} móc',
+    'vi': dict(t1='Chiếc giá treo áo theo hai quy tắc', by5='số vé nhân 5', by4='số vé nhân 4', one='mỗi móc một chiếc áo', three='ba đống áo, chín móc trống', empty='trống',
+               t2='Sợi dây đi từ móc này sang móc kia', step='mỗi bước {} móc', all='chạm đủ 12 móc', miss='chạm {} móc',
                t3='Các tích với mười hai móc', unit='khả nghịch', zero='ước của 0', t4='Bốn chiếc áo đổi chỗ', before='trước', after='sau', times='nhân 5',
-               t5='Các cặp nghịch đảo với hai mươi chỗ', join='tích bằng 1', self='tự gỡ được mình',
+               t5='Các cặp nghịch đảo với hai mươi móc', join='tích bằng 1', self='tự gỡ được mình',
                t6='Con đường của truyện này', road=[('Nhân 5', 'mỗi móc một chiếc áo'), ('Nhân 4', 'đống áo và móc trống'), ('Móc số 1', 'tới được nếu ƯCLN là 1'),
-                                                    ('Hàng có 1 hoặc 0', 'khả nghịch, ước của 0'), ('Đếm', 'số khả nghịch: φ(n)'), ('Định lý Euler', 'vẫn những móc ấy')]),
+                                                    ('Hàng có 1 hoặc 0', 'khả nghịch, ước của 0'), ('Đếm', 'có φ(n) số khả nghịch'), ('Định lý Euler', 'vẫn những móc ấy')]),
 }
 
 
@@ -50,7 +50,7 @@ def draw(lang, t, num):
     s = Sheet(700, 290)
     for cx, a, c in ((120, 5, BLUE), (350, 4, ORANGE), (580, 3, ORANGE)):
         way = orbit(a)
-        s.text(cx, 24, f'{t["step"]} {a}', bold=True)
+        s.text(cx, 24, t['step'].format(a), bold=True)
         s.ring(cx, 146, 88, 88, GREY, 1.2, dash=None)
         s.poly([place(cx, 146, 88, k, 12) for k in way], 'none', c, 2.6)
         for k in range(12):
