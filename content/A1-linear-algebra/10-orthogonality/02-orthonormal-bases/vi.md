@@ -7,7 +7,7 @@ Bác thợ xây William đang đứng giữa ao vịt, nước ngập đến đ�
 
 Không ai căng được thước dây ngang mặt ao, nên bác William đo vòng. Từ cây cọc, bác đi dọc bờ ao ba mét theo hướng chiếc thước thứ nhất. Đến đó bác rẽ, đi dọc cầu ao bốn mét theo hướng chiếc thước thứ hai, thế là tới nhà vịt. Rồi bác hỏi Oliver phải cưa tấm ván dài bao nhiêu, và Oliver trả lời ngay mà không cần dừng chân. Ba với bốn thành năm. Chuyện ấy cậu biết từ lâu rồi.
 
-Bây giờ cậu cùng Alice bước qua cổng, và nhìn thấy phép tính của mình đã làm được những gì.
+Bây giờ cậu cùng cô bé Alice bước qua cổng, và nhìn thấy phép tính của mình đã làm được những gì.
 
 "Bác đo bằng hai chiếc thước tốt nhất trên đời đấy," bác William nói vọng từ dưới nước lên, tay chỉ vào bãi cỏ. Hai chiếc thước vẫn nằm đó, chụm đầu vào cây cọc. Chiếc nào cũng có giấy chứng nhận lồng khung kính. Tờ thứ nhất ghi rằng thước dài đúng một mét. Tờ thứ hai cũng ghi như thế về chiếc kia.
 
@@ -17,7 +17,7 @@ Bây giờ cậu cùng Alice bước qua cổng, và nhìn thấy phép tính c�
 
 Alice đọc đi đọc lại hai tờ giấy. Tờ nào cũng đúng cả, nhưng tờ nào cũng chỉ nói về một chiếc thước. Không có chữ nào cho biết hai chiếc nằm với nhau thế nào. Cô mượn thước đo góc của một người lúc nào cũng có sẵn trong túi, và đo được góc giữa hai chiếc thước là $60°$.
 
-Gọi hai chiếc thước là $\mathbf b_1$ và $\mathbf b_2$, tức là hai mũi tên có độ dài $1$. Đường tới nhà vịt là $3\mathbf b_1+4\mathbf b_2$. Muốn biết độ dài thì nhân nó với chính nó, như đã làm với hai bản nhạc của cô Eleanor. Phần nào cũng gặp mọi phần khác:
+Gọi hai chiếc thước là $\mathbf b_1$ và $\mathbf b_2$, tức là hai mũi tên có độ dài $1$. Đường tới nhà vịt là $3\mathbf b_1+4\mathbf b_2$. Muốn biết độ dài thì nhân mũi tên này với chính mình, như đã làm với hai bản nhạc của cô Eleanor. Phần nào cũng gặp mọi phần khác:
 
 $$\|3\mathbf b_1+4\mathbf b_2\|^2=9+16+2\cdot12\,\langle\mathbf b_1,\mathbf b_2\rangle$$
 
@@ -54,15 +54,15 @@ Vậy ba với bốn đúng là thành năm, nhưng chỉ khi chúng gặp nhau 
 
 ## Giấy chứng nhận cho cả hai
 
-Tờ giấy phải ghi những gì để không ai ngã xuống ao nữa? Bác William lau khô tay, còn Alice cầm bút. Có hai chiếc thước thì có bốn tích, chiếc nào cũng nhân với chính nó và với chiếc kia, và một bảng nhỏ là ghi đủ.
+Tờ giấy phải ghi những gì để không ai ngã xuống ao nữa? Bác William lau khô tay, còn Alice cầm bút. Có hai chiếc thước thì có bốn tích, vì chiếc nào cũng phải nhân với chính mình và với chiếc kia. Một bảng nhỏ là ghi đủ.
 
 ![Hình 3. Hai bảng tích. Bên trái là hai chiếc thước của bác William, bên phải là một cặp thước tin được.](figs/03-vi.svg)
 
-Hai số $1$ trên đường chéo cho biết mỗi thước dài $1$. Các số $0$ bên cạnh cho biết hai thước vuông góc với nhau. Những vector có bảng như vậy gọi là **trực chuẩn**: "trực" là vuông góc, "chuẩn" là độ dài bằng $1$. Bảng có thể lớn hơn. Ba chiếc thước trực chuẩn cho ba số $1$ và sáu số $0$.
+Hai số $1$ trên đường chéo chính, tức là đường từ góc trên bên trái xuống góc dưới bên phải, cho biết mỗi thước dài $1$. Các số $0$ bên cạnh cho biết hai thước vuông góc với nhau. Những vector có bảng như vậy gọi là **trực chuẩn**: "trực" là vuông góc, "chuẩn" là độ dài bằng $1$. Bảng có thể lớn hơn. Ba chiếc thước trực chuẩn cho ba số $1$ và sáu số $0$.
 
 Phải đủ cả hai điều. Hai chiếc thước trên bãi cỏ dài đúng $1$ nhưng nằm nghiêng nhau. Hai mũi tên $(1;1)$ và $(1;-1)$ thì vuông góc, nhưng mỗi mũi tên dài tới $\sqrt2$, nên ai đếm ba lần mũi tên ấy là đã đi quá ba mét.
 
-Bác William vào nhà kho lấy một chiếc ê-ke sắt, bắt vít hai cây thước vào đó. Giờ chúng thành một chữ thập, đặt đâu cũng vuông.
+Bác William vào nhà kho lấy một chiếc ê ke sắt, bắt vít hai cây thước vào đó. Giờ chúng thành một chữ thập, đặt đâu cũng vuông.
 
 ## Con ếch ngồi ở đâu?
 
@@ -70,7 +70,7 @@ Có con ếch ngồi trong cỏ, cách cây cọc hai mét về phía đông và
 
 $$\mathbf q_1=\left(\tfrac35;\tfrac45\right),\qquad\mathbf q_2=\left(-\tfrac45;\tfrac35\right)$$
 
-Chiếc nào cũng dài $1$, vì $\tfrac{9}{25}+\tfrac{16}{25}=1$, và tích của hai chiếc là $-\tfrac{12}{25}+\tfrac{12}{25}=0$. Phải đi bao xa theo mỗi chiếc thước thì tới chỗ con ếch? Nói cách khác, hai số $c_1$ và $c_2$ trong $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$ là bao nhiêu? Hai số ấy gọi là **tọa độ** của con ếch theo cặp thước này. Ở những chương trước, muốn tìm chúng ta phải giải một hệ phương trình. Lần này Alice chỉ hỏi con ếch hai câu. Cô lấy tích của nó với từng chiếc thước:
+Chiếc nào cũng dài $1$, vì $\tfrac{9}{25}+\tfrac{16}{25}=1$, và tích của hai chiếc là $-\tfrac{12}{25}+\tfrac{12}{25}=0$. Phải đi bao xa theo mỗi chiếc thước thì tới chỗ con ếch? Nói cách khác, hai số $c_1$ và $c_2$ trong $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$ là bao nhiêu? Hai số ấy gọi là **tọa độ** của con ếch theo cặp thước này. Ở những chương trước, muốn tìm chúng ta phải giải một hệ phương trình. Lần này Alice chỉ hỏi con ếch hai câu. Cô lấy tích của $\mathbf v$ với từng chiếc thước:
 
 | Câu hỏi | Nhân từng vị trí | Trả lời |
 |---|---|---:|
@@ -87,13 +87,13 @@ Hỏi như thế với hai chiếc thước nằm nghiêng thì hỏng. Số đ�
 
 ![Hình 5. Trên hai thước nằm nghiêng, hai cái bóng dài 5 và 5,5, trong khi số đúng là 3 và 4.](figs/05-vi.svg)
 
-Cũng có khi các vector vuông góc với nhau nhưng độ dài không bằng $1$. Vẫn hỏi như thế được, chỉ cần chia câu trả lời cho tích của vector với chính nó. Với $(1;2;3)$ và ba vector $(1;1;1)$, $(1;-1;0)$, $(1;1;-2)$, ba câu trả lời là $6$, $-1$ và $-3$. Đem chia cho $3$, $2$ và $6$, ta được $2$, $-\tfrac12$ và $-\tfrac12$. Thử lại xem có đúng không: vị trí thứ nhất cho $2-\tfrac12-\tfrac12=1$, vị trí thứ hai cho $2+\tfrac12-\tfrac12=2$, vị trí thứ ba cho $2+0+1=3$. Với các vector trực chuẩn thì không phải chia, vì số chia luôn là $1$.
+Cũng có khi các vector vuông góc với nhau nhưng độ dài không bằng $1$. Vẫn hỏi như thế được, chỉ cần chia câu trả lời cho bình phương độ dài của vector được hỏi. Với $(1;2;3)$ và ba vector $(1;1;1)$, $(1;-1;0)$, $(1;1;-2)$, ba câu trả lời là $6$, $-1$ và $-3$. Đem chia cho $3$, $2$ và $6$, ta được $2$, $-\tfrac12$ và $-\tfrac12$. Thử lại xem có đúng không: vị trí thứ nhất cho $2-\tfrac12-\tfrac12=1$, vị trí thứ hai cho $2+\tfrac12-\tfrac12=2$, vị trí thứ ba cho $2+0+1=3$. Với các vector trực chuẩn thì không phải chia, vì số chia luôn là $1$.
 
-## Trong dãy không có ai thừa
+## Trong hệ không có ai thừa
 
-Alice còn một nỗi lo từ hồi học về những viên gạch xây nên một thế giới. Trong một dãy vector có thể lẫn một vector pha được từ những vector khác, có nó cũng chẳng thêm được gì. Với các vector trực chuẩn, có phải kiểm tra điều đó không?
+Alice còn một nỗi lo từ hồi học về những viên gạch xây nên một thế giới. Trong một hệ vector có thể lẫn một vector pha được từ những vector khác, có thêm vector ấy cũng chẳng tới được chỗ nào mới. Với các vector trực chuẩn, có phải kiểm tra điều đó không?
 
-Nếu có một vector pha được từ các vector kia, ta chuyển hết sang một vế và được một cách pha cho ra vector không, dù các hệ số không cùng bằng $0$. Vậy hãy giả sử một cách pha nào đó cho ra vector không: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Lấy tích hai vế với $\mathbf q_1$. Bên trái chỉ còn $c_1$, bên phải là $0$. Vậy $c_1=0$, và làm tương tự thì các số kia cũng bằng $0$. Không vector nào pha được từ những vector còn lại, tức là chúng độc lập tuyến tính. Trong không gian $n$ chiều, $n$ vector độc lập làm thành một cơ sở, nghĩa là pha chúng với nhau thì tới được mọi chỗ, mỗi chỗ đúng một cách (chương 5). Cho nên cứ có $n$ vector trực chuẩn ở đó là ta có một **cơ sở trực chuẩn**, và chỗ nào cũng có tọa độ. Các vector mới chỉ trực giao cũng độc lập như thế, miễn là không vector nào bằng $\mathbf 0$.
+Nếu có một vector pha được từ các vector kia, ta chuyển hết sang một vế và được một cách pha cho ra vector $\mathbf 0$, dù các hệ số không cùng bằng $0$. Vậy hãy giả sử một cách pha nào đó cho ra vector $\mathbf 0$: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Lấy tích hai vế với $\mathbf q_1$. Bên trái chỉ còn $c_1$, bên phải là $0$. Vậy $c_1=0$, và làm tương tự thì các số kia cũng bằng $0$. Không vector nào pha được từ những vector còn lại, tức là chúng độc lập tuyến tính. Trong không gian $n$ chiều, $n$ vector độc lập làm thành một cơ sở, nghĩa là pha chúng với nhau thì tới được mọi chỗ, mỗi chỗ đúng một cách (chương 5). Cho nên cứ có $n$ vector trực chuẩn ở đó là ta có một **cơ sở trực chuẩn**, và chỗ nào cũng có tọa độ. Các vector mới chỉ trực giao cũng độc lập như thế, miễn là không vector nào bằng $\mathbf 0$.
 
 ## Cây gậy dài nhất trong thùng
 
@@ -107,19 +107,19 @@ Cây gậy dài $3$ mét. Đó là định lý Pythagoras cho ba hướng, và b
 
 ## Ma trận mang theo giấy chứng nhận
 
-Xếp các chiếc thước thành các cột của một ma trận $Q$. Khi đó các hàng của ma trận chuyển vị $Q^{\mathsf T}$ cũng chính là những chiếc thước ấy, chỉ là nằm ngang. Mỗi số trong tích $Q^{\mathsf T}Q$ là một chiếc thước nhân với một chiếc thước. Vậy tích này chính là bảng trong giấy chứng nhận, và khi các cột trực chuẩn thì nó là ma trận đơn vị $I$, có $1$ trên đường chéo và $0$ ở mọi chỗ khác. Còn tích $Q^{\mathsf T}\mathbf v$ là hỏi $\mathbf v$ mọi câu cùng một lúc.
+Xếp các chiếc thước thành các cột của một ma trận $Q$. Chuyển vị là đổi cột thành hàng (chương 3), nên các hàng của $Q^{\mathsf T}$ cũng chính là những chiếc thước ấy, chỉ là nằm ngang. Mỗi số trong tích $Q^{\mathsf T}Q$ là một chiếc thước nhân với một chiếc thước. Vậy tích này chính là bảng trong giấy chứng nhận, và khi các cột trực chuẩn thì bảng ấy là ma trận đơn vị $I$, có $1$ trên đường chéo chính và $0$ ở mọi chỗ khác. Còn tích $Q^{\mathsf T}\mathbf v$ là hỏi $\mathbf v$ mọi câu cùng một lúc.
 
 ![Hình 7. Bảng tích là một phép nhân ma trận, tọa độ của con ếch cũng thế.](figs/07-vi.svg)
 
 ## Con đường đã đi
 
-Giờ thì đến tấm ván. Bác William đặt chữ thập sắt vào chân cọc, thước thứ nhất vẫn dọc theo bờ ao như cũ. Lần này nhà vịt có hai số đo là $5$ theo thước thứ nhất và khoảng $3{,}46$ theo thước thứ hai, thẳng ra mặt nước. Bình phương của chúng là $25$ và $12$, cộng lại được $37$, vậy ván phải dài $\sqrt{37}\approx6{,}08$ mét. Bác cưa một tấm mới, chừa thêm một gang tay cho bậc cửa. Tấm ván nằm im trên bậc, và lũ vịt lần lượt đi qua, như thể nó vẫn ở đấy từ xưa.
+Giờ thì đến tấm ván. Bác William đặt chữ thập sắt vào chân cọc, thước thứ nhất vẫn dọc theo bờ ao như cũ. Lần này nhà vịt có hai số đo là $5$ theo thước thứ nhất và khoảng $3{,}46$ theo thước thứ hai, thẳng ra mặt nước. Bình phương của chúng là $25$ và $12$, cộng lại được $37$, vậy ván phải dài $\sqrt{37}\approx6{,}08$ mét. Bác cưa một tấm mới, chừa thêm một gang tay cho bậc cửa. Tấm ván nằm im trên bậc, và lũ vịt lần lượt đi qua, như thể tấm ván ở đấy từ xưa.
 
 ![Hình 8. Vẫn nhà vịt ấy, nay đo bằng hai thước vuông góc. Lần này Pythagoras cho độ dài đúng.](figs/08-vi.svg)
 
 ![Hình 9. Từ hai chiếc thước tốt đến tọa độ mà không cần hệ phương trình.](figs/09-vi.svg)
 
-Oliver đặt tờ chứng nhận chung cho hai chiếc thước lên bàn giáo sư Abel để xin chữ ký. Giáo sư ký xong, đặt cây bút chì nằm trên tờ giấy, rồi lại dựng nó đứng lên. Hai chiếc thước là đủ cho cả tờ giấy. Nhưng cây bút chì đang chỉ tới một nơi mà không chiếc thước nào với tới. Bên ngoài một tờ giấy có những gì, và nơi ấy rộng đến đâu?
+Oliver đặt tờ chứng nhận chung cho hai chiếc thước lên bàn giáo sư Abel để xin chữ ký. Giáo sư ký xong, đặt cây bút chì nằm trên tờ giấy, rồi lại dựng bút đứng lên. Hai chiếc thước là đủ cho cả tờ giấy. Nhưng cây bút chì đang chỉ tới một nơi mà không chiếc thước nào với tới. Bên ngoài một tờ giấy có những gì, và nơi ấy rộng đến đâu?
 
 ## Bí mật toán học
 
@@ -131,17 +131,17 @@ Oliver đặt tờ chứng nhận chung cho hai chiếc thước lên bàn giáo
 >
 > **Pythagoras:** khi đó ta cũng có $\|\mathbf v\|^2=c_1^2+\dots+c_k^2$.
 >
-> **Chỉ trực giao, và không vector nào bằng không:** $c_i=\dfrac{\langle\mathbf w_i,\mathbf v\rangle}{\langle\mathbf w_i,\mathbf w_i\rangle}$.
+> **Chỉ trực giao, và không vector nào bằng $\mathbf 0$:** $c_i=\dfrac{\langle\mathbf w_i,\mathbf v\rangle}{\langle\mathbf w_i,\mathbf w_i\rangle}$.
 >
 > **Viết bằng ma trận:** nếu các cột của $Q$ trực chuẩn thì $Q^{\mathsf T}Q=I$, và các tọa độ là $Q^{\mathsf T}\mathbf v$.
 
-Chữ nhỏ $i$ và $j$ là số thứ tự của thước, nên $\mathbf q_i$ đọc là "chiếc thước số $i$". Ký hiệu $\mathbb R^n$ là không gian gồm mọi dãy $n$ số thực. Chữ $\mathsf T$ viết cao nghĩa là đổi hàng thành cột, cột thành hàng.
+Chữ nhỏ $i$ và $j$ là số thứ tự của thước, nên $\mathbf q_i$ đọc là "chiếc thước số $i$". Ký hiệu $\mathbb R^n$ là không gian gồm mọi bộ $n$ số thực. Chữ $\mathsf T$ viết cao nghĩa là đổi hàng thành cột, cột thành hàng.
 
 ## Sổ tay của Alice
 
 | Ý chính | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Trực chuẩn | Bảng có 1 trên đường chéo, 0 ở bên cạnh | Biết cặp thước nào tin được |
+| Trực chuẩn | Bảng có 1 trên đường chéo chính, 0 ở bên cạnh | Biết cặp thước nào tin được |
 | Tọa độ | Bóng con ếch trên một chiếc thước | Tìm một chỗ mà không giải phương trình |
 | Trực giao, độ dài khác 1 | Vẫn câu hỏi ấy, thêm một phép chia | Dùng được cả vector dài hơn |
 | Độc lập tuyến tính | Vector nào chỉ trả lời phần của mình | Chắc chắn có một cơ sở |
@@ -152,15 +152,15 @@ Chữ nhỏ $i$ và $j$ là số thứ tự của thước, nên $\mathbf q_i$ �
 
 1. Hai vector $(1;1)$ và $(1;-1)$ có trực chuẩn không? Nếu không thì sửa thế nào?
 2. Chữ thập sắt với $\mathbf q_1=(\tfrac35;\tfrac45)$ và $\mathbf q_2=(-\tfrac45;\tfrac35)$ vẫn nằm trên cỏ. Một con vịt ngồi ở $(5;0)$. Tọa độ của nó là gì, và có đúng theo Pythagoras không?
-3. Trong một không gian không ai vẽ được, một vector có tọa độ $1$, $2$, $2$ và $4$ theo bốn vector trực chuẩn. Nó dài bao nhiêu?
+3. Trong một không gian không ai vẽ được, một vector có tọa độ $1$, $2$, $2$ và $4$ theo bốn vector trực chuẩn. Vector ấy dài bao nhiêu?
 
 ::: {.answers}
-**Lời giải.** 1. Không. Chúng vuông góc vì $1-1=0$, nhưng mỗi vector dài $\sqrt2$. Chia cả hai cho $\sqrt2$ là được. 2. Hai câu trả lời là $\tfrac35\cdot5=3$ và $-\tfrac45\cdot5=-4$. Ta có $3^2+(-4)^2=25=5^2$, đúng theo Pythagoras. Lần này ba với bốn thành năm thật. 3. $1+4+4+16=25$, vậy nó dài $5$.
+**Lời giải.** 1. Không. Chúng vuông góc vì $1-1=0$, nhưng mỗi vector dài $\sqrt2$. Chia cả hai cho $\sqrt2$ là được. 2. Hai câu trả lời là $\tfrac35\cdot5=3$ và $-\tfrac45\cdot5=-4$. Ta có $3^2+(-4)^2=25=5^2$, đúng theo Pythagoras. Lần này ba với bốn thành năm thật. 3. $1+4+4+16=25$, vậy vector ấy dài $5$.
 :::
 
 ## Ghi chú lịch sử
 
-**Chữ "chuẩn" và cái ê-ke.** Trong tiếng La-tinh, "norma" có thể là chiếc ê-ke mà thợ mộc và thợ nề dùng để lấy góc vuông. Nó cũng có thể là chính góc vuông, hoặc một tiêu chuẩn để người khác làm theo. Tiếng Anh của toán học giữ cả hai nghĩa: đường "normal" là đường vuông góc, còn chữ "normal" trong "orthonormal", tức trực chuẩn, là có độ dài đúng chuẩn bằng $1$. Chiếc ê-ke sắt của bác William và những tờ chứng nhận của bác hóa ra cùng chung một gốc chữ.
+**Chữ "chuẩn" và cái ê ke.** Trong tiếng La-tinh, "norma" có thể là chiếc ê ke mà thợ mộc và thợ nề dùng để lấy góc vuông. Chữ ấy cũng có thể chỉ chính góc vuông, hoặc một tiêu chuẩn để người khác làm theo. Tiếng Anh của toán học giữ cả hai nghĩa: đường "normal" là đường vuông góc, còn chữ "normal" trong "orthonormal", tức trực chuẩn, là có độ dài đúng chuẩn bằng $1$. Chiếc ê ke sắt của bác William và những tờ chứng nhận của bác hóa ra cùng chung một gốc chữ.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ cái N, MacTutor, Đại học St Andrews.*
 

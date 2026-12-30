@@ -5,9 +5,9 @@ form: 2
 
 Đối với một tờ giấy, trên đời này ngoài tờ giấy ra chẳng còn gì khác. Con kiến sống trên đó đi được sang phải, sang trái, lên đầu trang, xuống cuối trang, và đi chéo kiểu nào cũng được. Nếu tờ giấy rộng vô tận, nó có đi cả năm cũng không tới được chỗ nào không phải là giấy.
 
-Tờ giấy trong truyện này được ghim trên bàn đọc sách trong thư viện của giáo sư Abel. Mặt bàn dốc như mái nhà, mép dưới có một thanh gỗ chặn lại, kẻo sách tuột xuống thảm trước khi người đọc kịp ngồi vào ghế. Giáo sư đi câu, để quên cây bút chì. Oliver đã hứa sẽ dựng nó lên cho thật vuông góc với tờ giấy, và cược luôn bữa tối của mình. Còn Alice thì muốn biết bên ngoài một tờ giấy có những gì, và liệu có kể ra hết được không.
+Tờ giấy trong truyện này được ghim trên bàn đọc sách trong thư viện của giáo sư Abel. Mặt bàn dốc như mái nhà, mép dưới có một thanh gỗ chặn lại, kẻo sách tuột xuống thảm trước khi người đọc kịp ngồi vào ghế. Giáo sư đi câu, để quên cây bút chì. Oliver đã hứa sẽ dựng bút lên cho thật vuông góc với tờ giấy, và cược luôn bữa tối của mình. Còn cô bé Alice thì muốn biết bên ngoài một tờ giấy có những gì, và liệu có kể ra hết được không.
 
-Oliver dựng cây bút thẳng đứng như cột đèn. Rồi cậu áp chiếc ê-ke sắt của bác William vào, dọc theo mép dưới tờ giấy. Khít, không hở chút nào.
+Oliver dựng cây bút thẳng đứng như cột đèn. Rồi cậu áp chiếc ê ke sắt của bác William vào, dọc theo mép dưới tờ giấy. Khít, không hở chút nào.
 
 "Chín mươi độ," cậu nói. "Bữa tối vẫn còn nguyên."
 
@@ -17,7 +17,7 @@ Mèo Euclid nãy giờ ngủ trên bộ bách khoa toàn thư. Nó dậy, đi v�
 
 ## Thử một lần chưa đủ
 
-Đứng ở bên hông mà nhìn thì rõ. Mặt bàn thì dốc, cây bút thì thẳng đứng, nên so với tờ giấy, nó nghiêng đi khá nhiều. Nó vuông góc với một đường trên giấy, còn với các đường khác thì không.
+Đứng ở bên hông mà nhìn thì rõ. Mặt bàn thì dốc, cây bút thì thẳng đứng, nên so với tờ giấy thì bút nghiêng đi khá nhiều. Bút vuông góc với một đường trên giấy và những đường song song với đường ấy, còn với các đường khác thì không.
 
 Alice viết lại bằng số. Mép dưới tờ giấy đi theo hướng $\mathbf a=(2;-1;0)$. Cô kẻ thêm một đường nữa trên giấy, cắt ngang đường thứ nhất, theo hướng $\mathbf b=(0;1;-1)$. Hai hướng vuông góc khi tổng các tích bằng $0$, nên với mỗi cây bút cô chỉ cần tính hai tổng. Với cây bút $(x;y;z)$, hai tổng ấy là $2x-y$ và $y-z$. Muốn cả hai bằng $0$, cô chọn $x=1$, thế thì $y$ phải là $2$ và $z$ cũng phải là $2$.
 
@@ -26,9 +26,9 @@ Alice viết lại bằng số. Mép dưới tờ giấy đi theo hướng $\mat
 | thẳng đứng, (0; 0; 1) | 0 | −1 | không |
 | (1; 2; 2) | 0 | 0 | có |
 
-Nhưng vì sao dòng cuối dám ghi "có"? Trên một tờ giấy có vô số hướng, mà cô mới thử hai. Các hướng kia không phải thử sao?
+Nhưng vì sao hàng cuối dám ghi "có"? Trên một tờ giấy có vô số hướng, mà cô mới thử hai. Các hướng kia không phải thử sao?
 
-Hướng nào trên giấy cũng pha được từ $\mathbf a$ và $\mathbf b$. Lấy $3\mathbf a-2\mathbf b$ chẳng hạn. Tích có tính tuyến tính, nên tích của cây bút với hướng này cũng được pha y như vậy từ hai tích đã biết: $3\cdot0-2\cdot0=0$. Pha các số không với nhau thì chỉ được số không. Thế là hai lần thử làm thay cho vô số lần. Chỉ có điều hai đường phải cắt nhau. Nếu cả hai cùng chạy dọc mép dưới, pha kiểu gì cũng không ra khỏi mép ấy, và cây bút muốn nghiêng bao nhiêu cũng được.
+Hướng nào trên giấy cũng pha được từ $\mathbf a$ và $\mathbf b$. Lấy $3\mathbf a-2\mathbf b$ chẳng hạn. Tích có tính tuyến tính, nên tích của cây bút với hướng này cũng được pha y như vậy từ hai tích đã biết: $3\cdot0-2\cdot0=0$. Lấy toàn số $0$ mà pha thì chỉ được $0$. Thế là hai lần thử làm thay cho vô số lần. Chỉ có điều hai đường phải cắt nhau. Nếu cả hai cùng chạy dọc mép dưới, pha kiểu gì cũng không ra khỏi mép ấy, và cây bút muốn nghiêng bao nhiêu cũng được.
 
 ![Hình 2. Cây bút (1; 2; 2) vuông góc với hai đường cắt nhau, nên vuông góc với mọi đường trên giấy.](figs/02-vi.svg)
 
@@ -47,7 +47,7 @@ Hướng nào trên giấy cũng pha được từ $\mathbf a$ và $\mathbf b$. 
 
 Tất cả những mũi tên trong không gian vuông góc với mọi mũi tên trên tờ giấy có một tên chung. Nếu gọi tờ giấy là $W$ thì chúng làm thành **phần bù trực giao** của $W$, viết là $W^\perp$. Ở đây, đó là đường thẳng chứa cây bút: $(1;2;2)$, mũi tên dài gấp đôi, mũi tên ngắn bằng nửa, các mũi tên ngược chiều, và mũi tên có độ dài $0$.
 
-Căn phòng này cũng là một thế giới, tức là một không gian con. Hai mũi tên vuông góc với tờ giấy thì tổng của chúng cũng thế, và mọi bội số cũng thế. Lý do vẫn là pha các số không chỉ được số không.
+Căn phòng này cũng là một thế giới, tức là một không gian con. Hai mũi tên vuông góc với tờ giấy thì tổng của chúng cũng thế, và mọi bội số cũng thế. Lý do vẫn như trên: lấy toàn số $0$ mà pha thì chỉ được $0$.
 
 Oliver cứ tưởng "phần bù" là tất cả những gì còn lại, tức là cả không gian trừ tờ giấy. Đó là chuyện khác, và rộng hơn nhiều. Đúng lúc ấy có con ruồi đậu trên một sợi tơ nhện giữa không trung, chẳng ở trên giấy, cũng chẳng ở trên đường thẳng của cây bút. Hầu hết các chỗ trong không gian đều như vậy.
 
@@ -59,17 +59,17 @@ Oliver cứ tưởng "phần bù" là tất cả những gì còn lại, tức l
 
 $$\frac{\langle\mathbf n,\mathbf x\rangle}{\langle\mathbf n,\mathbf n\rangle}=\frac{3+6+0}{1+4+4}=\frac99=1$$
 
-Vậy trong con ruồi có đúng một mũi tên bút chì. Bỏ nó ra, còn lại $(3;3;0)-(1;2;2)=(2;1;-2)$. Phần còn lại này vuông góc với cây bút vì $2+2-4=0$, cho nên nó nằm trên tờ giấy:
+Vậy trong con ruồi có đúng một mũi tên bút chì. Bỏ mũi tên ấy ra, còn lại $(3;3;0)-(1;2;2)=(2;1;-2)$. Phần còn lại này vuông góc với cây bút vì $2+2-4=0$, cho nên nằm trên tờ giấy:
 
 $$(3;3;0)=(2;1;-2)+(1;2;2)$$
 
 Muốn tới chỗ con ruồi, hãy đi bộ một quãng trên giấy rồi leo dọc theo cây bút. Chỗ nào trong không gian cũng tới được như thế: trước hết hỏi xem trong đó có bao nhiêu phần bút chì, phần còn lại là của tờ giấy. Nếu căn phòng thứ hai có nhiều hướng thì lần lượt hỏi từng hướng, miễn là các hướng ấy vuông góc với nhau từng đôi một. Truyện 10.5 sẽ cho biết cách tìm những hướng như thế.
 
-Hai người có thể tới chỗ con ruồi bằng hai cách khác nhau kiểu ấy không? Nếu có, hai quãng đi bộ chênh nhau một mũi tên, và hai quãng leo chênh nhau đúng mũi tên ấy quay ngược lại. Mũi tên chênh lệch đó sẽ nằm trong cả hai căn phòng. Nhưng mũi tên nằm trong cả hai phòng thì vuông góc với chính nó, tức là dài bằng $0$. Vậy chỉ có một cách. Cũng vì thế mà hai căn phòng chỉ gặp nhau ở một điểm, chỗ đặt chân cây bút.
+Hai người có thể tới chỗ con ruồi bằng hai cách khác nhau kiểu ấy không? Nếu có, hai quãng đi bộ chênh nhau một mũi tên, và hai quãng leo chênh nhau đúng mũi tên ấy quay ngược lại. Mũi tên chênh lệch đó sẽ nằm trong cả hai căn phòng. Nhưng mũi tên nằm trong cả hai phòng thì vuông góc với chính mình, tức là dài bằng $0$. Vậy chỉ có một cách. Cũng vì thế mà hai căn phòng chỉ gặp nhau ở một điểm, chỗ đặt chân cây bút.
 
-Giờ thì đếm được rồi. Tờ giấy có $2$ chiều, đường thẳng của cây bút có $1$ chiều, và $2+1=3$ là số chiều của không gian. Đó không phải chuyện tình cờ. Lấy hai hướng $\mathbf a$, $\mathbf b$ của tờ giấy và một hướng $\mathbf n$ của cây bút. Pha ba hướng ấy với nhau thì tới được mọi chỗ, mỗi chỗ chỉ theo một cách, nên cả ba làm thành một cơ sở của không gian. Mà mọi cơ sở của một không gian đều có số vector bằng nhau (chương 5). Trong không gian $10$ chiều, một thế giới $W$ có $7$ chiều thì phần bù của nó có $3$ chiều. Không ai nhìn thấy cái nào trong hai cái ấy, nhưng ta biết chúng rộng đến đâu. Thế còn những gì vuông góc với $W^\perp$? Mọi thứ trong $W$ đều vuông góc với nó, mà căn phòng đang hỏi có $10-3=7$ chiều, rộng đúng bằng $W$. Vậy đó lại là $W$.
+Giờ thì đếm được rồi. Tờ giấy có $2$ chiều, đường thẳng của cây bút có $1$ chiều, và $2+1=3$ là số chiều của không gian. Đó không phải chuyện tình cờ. Lấy hai hướng $\mathbf a$, $\mathbf b$ của tờ giấy và một hướng $\mathbf n$ của cây bút. Pha ba hướng ấy với nhau thì tới được mọi chỗ, mỗi chỗ chỉ theo một cách, nên cả ba làm thành một cơ sở của không gian. Mà mọi cơ sở của một không gian đều có số vector bằng nhau (chương 5). Trong không gian $10$ chiều, một thế giới $W$ có $7$ chiều thì phần bù của $W$ có $3$ chiều. Không ai nhìn thấy cái nào trong hai cái ấy, nhưng ta biết chúng rộng đến đâu. Thế còn những gì vuông góc với $W^\perp$? Mọi thứ trong $W$ đều như vậy, mà căn phòng đang hỏi có $10-3=7$ chiều, rộng đúng bằng $W$. Vậy đó lại là $W$.
 
-| Thế giới W | Phần bù của nó | Số chiều |
+| Thế giới W | Phần bù của W | Số chiều |
 |---|---|---|
 | Tờ giấy | Đường thẳng của cây bút | 2 + 1 = 3 |
 | Đường thẳng của cây bút | Tờ giấy | 1 + 2 = 3 |
@@ -80,7 +80,7 @@ Giờ thì đếm được rồi. Tờ giấy có $2$ chiều, đường thẳng
 
 "Bức tường sau với bức tường bên," Oliver nói vọng ra từ gầm tủ sách, nơi cậu đang lục tìm cây bút. "Chúng cũng vuông góc, vậy chúng là phần bù của nhau."
 
-Nửa đầu câu ấy thì người thợ xây nào cũng đồng ý. Nhưng $2+2$ là $4$, mà thư viện chỉ có $3$ chiều. Alice miết ngón tay dọc theo góc tường, từ sàn lên đến trần. Cạnh ấy nằm trong cả hai bức tường. Mũi tên dọc theo cạnh vừa thuộc bức này vừa thuộc bức kia, mà chắc chắn nó không vuông góc với chính nó. Vậy hai bức tường không phải là phần bù của nhau. Phần bù của bức tường sau chỉ có một hướng, hướng đâm thẳng từ tường ra giữa phòng.
+Nửa đầu câu ấy thì người thợ xây nào cũng đồng ý. Nhưng $2+2$ là $4$, mà thư viện chỉ có $3$ chiều. Alice miết ngón tay dọc theo góc tường, từ sàn lên đến trần. Cạnh ấy nằm trong cả hai bức tường. Mũi tên dọc theo cạnh vừa thuộc bức này vừa thuộc bức kia, mà mũi tên khác $\mathbf 0$ thì không bao giờ vuông góc với chính mình. Vậy hai bức tường không phải là phần bù của nhau. Phần bù của bức tường sau chỉ có một hướng, hướng đâm thẳng từ tường ra giữa phòng.
 
 ![Hình 4. Hai bức tường có chung một cạnh nên không phải là phần bù của nhau. Phần bù của bức tường sau chỉ là một đường thẳng.](figs/04-vi.svg)
 
@@ -90,13 +90,13 @@ Alice xếp hai phép thử của mình vào một ma trận, mỗi phép thử 
 
 $$A=\begin{pmatrix}2&-1&0\\0&1&-1\\2&0&-1\end{pmatrix}$$
 
-Nhân $A$ với $\mathbf x$ tức là hỏi $\mathbf x$ ba câu ấy. Hỏi con ruồi thì được $(3;3;6)$. Hỏi mũi tên bút chì thì được $(0;0;0)$, vì cô đã chọn nó đúng như thế. Còn hỏi riêng phần nằm trên giấy, $(2;1;-2)$, thì lại được $(3;3;6)$.
+Nhân $A$ với $\mathbf x$ tức là hỏi $\mathbf x$ ba câu ấy. Hỏi con ruồi thì được $(3;3;6)$. Hỏi mũi tên bút chì thì được $(0;0;0)$, vì cô đã chọn cây bút đúng như thế. Còn hỏi riêng phần nằm trên giấy, $(2;1;-2)$, thì lại được $(3;3;6)$.
 
 ![Hình 5. Ma trận trả lời con ruồi và phần của con ruồi trên giấy y như nhau.](figs/05-vi.svg)
 
-Trong ngôi nhà bốn phòng, tất cả những gì pha được từ các hàng gọi là **không gian hàng**, còn tất cả những gì bị đưa về $\mathbf 0$ gọi là **không gian không**, nhiều sách gọi là không gian nghiệm. Hãy đọc phương trình $A\mathbf x=\mathbf 0$ từng hàng một. Nó nói rằng $\mathbf x$ vuông góc với hàng thứ nhất, vuông góc với hàng thứ hai, vuông góc với hàng thứ ba. Vậy $\mathbf x$ vuông góc với mọi thứ pha được từ các hàng. Với ma trận nào cũng thế, không gian không là phần bù trực giao của không gian hàng, vì chính phương trình nói như vậy. Ma trận chỉ quên phần nào của $\mathbf x$ vuông góc với mọi câu hỏi của nó.
+Trong ngôi nhà bốn phòng, tất cả những gì pha được từ các hàng gọi là **không gian hàng**, còn tất cả những gì bị đưa về $\mathbf 0$ gọi là **không gian không**, nhiều sách gọi là không gian nghiệm. Hãy đọc phương trình $A\mathbf x=\mathbf 0$ từng hàng một. Phương trình nói rằng $\mathbf x$ vuông góc với hàng thứ nhất, vuông góc với hàng thứ hai, vuông góc với hàng thứ ba. Vậy $\mathbf x$ vuông góc với mọi thứ pha được từ các hàng. Với ma trận nào cũng thế, không gian không là phần bù trực giao của không gian hàng, vì chính phương trình nói như vậy. Ma trận chỉ quên phần nào của $\mathbf x$ vuông góc với mọi câu hỏi của ma trận.
 
-Hai căn phòng còn lại ở phía các câu trả lời. Một phòng là **không gian cột**, gồm những gì pha được từ các cột, và đó chính là những câu trả lời $A\mathbf x$ có thể xảy ra. Ở đây cũng có một góc vuông. Câu hỏi thứ ba là tổng của hai câu đầu, nên dãy trả lời nào cũng phải có $b_1+b_2=b_3$. Đó là một góc vuông: $\mathbf b$ phải vuông góc với $(1;1;-1)$. Ngoài ra không cần gì thêm. Các dãy có góc vuông ấy làm thành một mặt phẳng, $3-1=2$ chiều. Hai cột $(2;0;2)$ và $(-1;1;0)$ nằm trong mặt phẳng này và chỉ về hai hướng khác nhau, nên pha chúng với nhau là lấp đầy nó. Chỉ một phép tính nhỏ là biết phương trình $A\mathbf x=\mathbf b$ có nghiệm hay không. Với $(3;3;6)$ ta được $3+3-6=0$, có nghiệm. Với $(3;3;7)$ ta được $-1$, khỏi mất công tìm.
+Hai căn phòng còn lại ở phía các câu trả lời. Một phòng là **không gian cột**, gồm những gì pha được từ các cột, và đó chính là những câu trả lời $A\mathbf x$ có thể xảy ra. Ở đây cũng có một góc vuông. Câu hỏi thứ ba là tổng của hai câu đầu, nên bộ ba câu trả lời nào cũng phải có $b_1+b_2=b_3$. Đó chính là một góc vuông: $\mathbf b$ phải vuông góc với $(1;1;-1)$. Ngoài ra không cần gì thêm. Các bộ ba vuông góc như thế làm thành một mặt phẳng, $3-1=2$ chiều. Hai cột $(2;0;2)$ và $(-1;1;0)$ nằm trong mặt phẳng này và chỉ về hai hướng khác nhau, nên pha chúng với nhau là lấp đầy cả mặt phẳng. Vậy chỉ một phép tính nhỏ là biết phương trình $A\mathbf x=\mathbf b$ có nghiệm hay không. Với $(3;3;6)$ ta được $3+3-6=0$, có nghiệm. Với $(3;3;7)$ ta được $-1$, khỏi mất công tìm.
 
 ![Hình 6. Bốn căn phòng đứng thành hai cặp, cặp nào cũng vuông góc và lấp đầy không gian của mình.](figs/06-vi.svg)
 
@@ -104,13 +104,13 @@ Hai căn phòng còn lại ở phía các câu trả lời. Một phòng là **k
 
 ![Hình 7. Từ hai lần thử đến bốn căn phòng của một ma trận.](figs/07-vi.svg)
 
-Hóa ra kể hết được, mà danh sách lại ngắn. Bên ngoài một tờ giấy chỉ có thêm một hướng mới, hướng của cây bút, rồi đến những gì pha được từ hướng ấy và tờ giấy. Oliver cuối cùng cũng tìm thấy cây bút, kèm theo hai cây khác và một chiếc bánh quy. Cậu dựng nó trên bàn theo hướng $(1;2;2)$, áp ê-ke dọc mép giấy rồi áp theo đường cắt ngang, cả hai lần đều khít. Cậu phải giữ tay, vì vật gì vuông góc với mặt bàn dốc thì không tự đứng được. Mèo Euclid ngồi xem chăm chú.
+Hóa ra kể hết được, mà danh sách lại ngắn. Bên ngoài một tờ giấy chỉ có thêm một hướng mới, hướng của cây bút, rồi đến những gì pha được từ hướng ấy và tờ giấy. Oliver cuối cùng cũng tìm thấy cây bút, kèm theo hai cây khác và một chiếc bánh quy. Cậu dựng bút trên bàn theo hướng $(1;2;2)$, áp ê ke dọc mép giấy rồi áp theo đường cắt ngang, cả hai lần đều khít. Cậu phải giữ tay, vì vật gì vuông góc với mặt bàn dốc thì không tự đứng được. Mèo Euclid ngồi xem chăm chú.
 
-Con ruồi thì đã bay ra cửa sổ. Từ đó nhìn thấy con đường cũ và tháp đồng hồ, cái tháp không đứng sát đường mà lùi vào trong cánh đồng. Phần của con ruồi trên tờ giấy là chỗ nằm thẳng ngay dưới nó, theo cách nhìn của tờ giấy. Đó có phải cũng là chỗ gần nó nhất không? Còn trên con đường kia, điểm nào gần tháp nhất, nếu ta không muốn thử từng hòn đá một?
+Con ruồi thì đã bay ra cửa sổ. Từ đó nhìn thấy con đường cũ và tháp đồng hồ, cái tháp không đứng sát đường mà lùi vào trong cánh đồng. Phần của con ruồi trên tờ giấy là chỗ nằm thẳng ngay dưới con ruồi, theo cách nhìn của tờ giấy. Đó có phải cũng là chỗ gần con ruồi nhất không? Còn trên con đường kia, điểm nào gần tháp nhất, nếu ta không muốn thử từng hòn đá một?
 
 ## Bí mật toán học
 
-> Cho $W$ là một không gian con của $\mathbb R^n$. **Phần bù trực giao** của nó là
+> Cho $W$ là một không gian con của $\mathbb R^n$. **Phần bù trực giao** của $W$ là
 >
 > $$W^\perp=\{\mathbf x\in\mathbb R^n:\ \langle\mathbf x,\mathbf w\rangle=0\ \text{với mọi}\ \mathbf w\in W\}$$
 >
@@ -120,7 +120,7 @@ Con ruồi thì đã bay ra cửa sổ. Từ đó nhìn thấy con đường cũ
 >
 > **Số chiều:** $\dim W+\dim W^\perp=n$, và $(W^\perp)^\perp=W$.
 >
-> **Bốn căn phòng:** với ma trận $A$ có $m$ hàng và $n$ cột, $N(A)=C(A^{\mathsf T})^\perp$ trong $\mathbb R^n$, và $N(A^{\mathsf T})=C(A)^\perp$ trong $\mathbb R^m$. Vì thế $A\mathbf x=\mathbf b$ có nghiệm đúng khi $\mathbf b$ vuông góc với mọi $\mathbf y$ thỏa mãn $A^{\mathsf T}\mathbf y=\mathbf 0$.
+> **Bốn căn phòng:** với ma trận $A$ có $m$ hàng và $n$ cột, $N(A)=C(A^{\mathsf T})^\perp$ trong $\mathbb R^n$, và $N(A^{\mathsf T})=C(A)^\perp$ trong $\mathbb R^m$. Vì thế $A\mathbf x=\mathbf b$ có nghiệm khi và chỉ khi $\mathbf b$ vuông góc với mọi $\mathbf y$ thỏa mãn $A^{\mathsf T}\mathbf y=\mathbf 0$.
 
 Dấu $\in$ đọc là "thuộc", còn dấu ngoặc nhọn đọc là "tập hợp mọi $\mathbf x$ có tính chất này". Các vector "sinh ra" $W$ khi những gì pha được từ chúng lấp đầy $W$. $C(A)$ là căn phòng gồm mọi thứ pha được từ các cột, $C(A^{\mathsf T})$ cũng vậy với các hàng, $N(A)$ là không gian không, còn $\dim$ là số chiều.
 
@@ -129,17 +129,17 @@ Dấu $\in$ đọc là "thuộc", còn dấu ngoặc nhọn đọc là "tập h�
 | Ý chính | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Phần bù trực giao | Đường thẳng của cây bút trên tờ giấy | Gọi tên những gì vuông góc với cả một thế giới |
-| Thử trên các vector sinh | Ê-ke áp vào hai đường cắt nhau | Thay vô số lần thử bằng vài lần |
+| Thử trên các vector sinh | Ê ke áp vào hai đường cắt nhau | Thay vô số lần thử bằng vài lần |
 | Chỉ một cách tách | Đi bộ trên giấy, rồi leo theo cây bút | Tách mọi vector làm hai |
 | Số chiều | 2 + 1 = 3 | Biết độ rộng của thứ không nhìn thấy |
 | Không gian hàng và không gian không | Ma trận không nghe thấy phần bút chì | Biết ma trận quên điều gì |
-| Không gian cột và phần bù | Dãy trả lời có $b_1+b_2=b_3$ | Biết phương trình có nghiệm hay không |
+| Không gian cột và phần bù | Bộ ba câu trả lời có $b_1+b_2=b_3$ | Biết phương trình có nghiệm hay không |
 
 ## Thử nghĩ xem
 
 1. Trong mặt phẳng, $W$ là đường thẳng theo hướng $(1;1)$. $W^\perp$ là gì? Hãy tách $(4;1)$ thành hai phần.
 2. Trong không gian $5$ chiều, có thể có hai mặt phẳng mà mọi mũi tên của mặt này vuông góc với mọi mũi tên của mặt kia không? Chúng có thể là phần bù của nhau không?
-3. Một ma trận có hai hàng $(1;0;-1)$ và $(1;1;1)$. Nó đưa những mũi tên nào về $\mathbf 0$?
+3. Một ma trận có hai hàng $(1;0;-1)$ và $(1;1;1)$. Ma trận ấy đưa những mũi tên nào về $\mathbf 0$?
 
 ::: {.answers}
 **Lời giải.** 1. Đường thẳng theo hướng $(1;-1)$. Hỏi hướng $(1;1)$ ta được $5/2$, nên phần nằm trên $W$ là $(2{,}5;\ 2{,}5)$, phần còn lại là $(1{,}5;\ -1{,}5)$. 2. Có, chẳng hạn mặt phẳng của hai hướng đầu và mặt phẳng của hai hướng tiếp theo. Nhưng chúng không thể là phần bù của nhau, vì $2+2$ mới được $4$, còn thiếu hướng thứ năm. 3. Những mũi tên vuông góc với cả hai hàng. Từ $x_1=x_3$ và $x_1+x_2+x_3=0$ ta được các bội số của $(1;-2;1)$.

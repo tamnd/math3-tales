@@ -3,11 +3,11 @@ title: Cỗ máy giữ nguyên khoảng cách
 form: 2
 ---
 
-Cái khuôn thiếc trong bếp giáo sư Abel già hơn cả giáo sư, và ngần ấy năm nó chưa một lần nhìn nhầm người bánh gừng. Bánh nướng xong, người ta úp khuôn lên. Vừa khít thì là người bánh gừng. Không vừa thì là bánh quy.
+Cái khuôn thiếc trong bếp giáo sư Abel già hơn cả giáo sư, và ngần ấy năm khuôn chưa một lần nhìn nhầm người bánh gừng. Bánh nướng xong, người ta úp khuôn lên. Vừa khít thì là người bánh gừng. Không vừa thì là bánh quy.
 
 Chiều nay mười một người bánh đã nằm ngay ngắn trên khay, chỉ người thứ mười hai không còn chỗ, vì cậu ta nằm ngang. Phải xoay cậu ta lại. Nhưng bánh còn mềm, ai lấy ngón tay đẩy bánh mềm thì được bánh quy. Đúng việc này thì bây giờ đã có máy: bác William vừa đóng xong, bằng chỗ đồng thau còn thừa từ cái lán.
 
-Máy có một mặt gỗ sồi kẻ ô, phía trước là hai cây kim đồng muốn chỉ đi đâu cũng được. Điểm giữa mặt gỗ bao giờ cũng ở yên. Kim thứ nhất cho biết chỗ $(1;0)$ sẽ đi đâu, kim thứ hai cho biết chỗ $(0;1)$ sẽ đi đâu. Chỉ chỉnh được có thế, và thế là đủ. Chỗ $(3;4)$ cách điểm giữa ba bước theo hướng này và bốn bước theo hướng kia, nên nó sẽ đến ba lần kim thứ nhất cộng bốn lần kim thứ hai. Một cỗ máy như vậy là một ma trận, và hai cây kim là hai cột của nó.
+Máy có một mặt gỗ sồi kẻ ô, phía trước là hai cây kim đồng muốn chỉ đi đâu cũng được. Điểm giữa mặt gỗ bao giờ cũng ở yên. Kim thứ nhất cho biết chỗ $(1;0)$ sẽ đi đâu, kim thứ hai cho biết chỗ $(0;1)$ sẽ đi đâu. Chỉ chỉnh được có thế, và thế là đủ. Chỗ $(3;4)$ cách điểm giữa ba bước theo hướng này và bốn bước theo hướng kia, nên sẽ đến ba lần kim thứ nhất cộng bốn lần kim thứ hai. Một cỗ máy như vậy là một ma trận, và hai cây kim là hai cột của ma trận ấy (chương 3).
 
 "Các cháu cứ chỉnh tùy thích," giáo sư nói. "Miễn là lúc ra cậu ta y như lúc vào, chỉ xoay đi thôi."
 
@@ -17,7 +17,7 @@ Cái khuôn thiếc sẽ làm trọng tài. Khuôn vừa khi khoảng cách gi�
 
 ## Không mất một vụn bánh nào
 
-Oliver biết một con số nghe như sinh ra cho việc này. Định thức cho biết diện tích lớn lên bao nhiêu lần. Cậu không muốn có gì thay đổi, nên cậu muốn định thức bằng $1$. Cậu để yên kim thứ nhất ở $(1;0)$ và đặt kim thứ hai ở $(1;1)$:
+Oliver biết một con số nghe như sinh ra cho việc này. Định thức cho biết diện tích lớn lên bao nhiêu lần (chương 7). Cậu không muốn có gì thay đổi, nên cậu muốn định thức bằng $1$. Cậu để yên kim thứ nhất ở $(1;0)$ và đặt kim thứ hai ở $(1;1)$:
 
 $$S=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad\det S=1\cdot1-0\cdot1=1$$
 
@@ -25,7 +25,7 @@ Người bánh chui ra xiêu vẹo, như đang đi ngược gió. Giáo sư đ�
 
 ![Hình 2. Máy thứ nhất. Bột vẫn nhiều như trước, nhưng người bánh ngả ra ngoài khuôn.](figs/02-vi.svg)
 
-Định thức chỉ đếm bột bánh. Khoảng cách thì nó không biết, mà trong các khoảng cách, cái đã dài ra, cái đã ngắn lại. Hai chỗ $(1;1)$ và $(-1;1)$ trước đó cách hạt nho khô bằng nhau. Bây giờ chỗ thứ nhất nằm ở tổng của hai cây kim, chỗ thứ hai nằm ở hiệu của chúng. Bình phương độ dài của tổng và của hiệu chênh nhau đúng bốn lần tích của hai cây kim. Vậy tổng và hiệu chỉ dài bằng nhau khi hai cây kim vuông góc, mà hai cây kim này thì không.
+Định thức chỉ đếm bột bánh. Khoảng cách thì định thức không biết, mà trong các khoảng cách, cái đã dài ra, cái đã ngắn lại. Hai chỗ $(1;1)$ và $(-1;1)$ trước đó cách hạt nho khô bằng nhau. Bây giờ chỗ thứ nhất nằm ở tổng của hai cây kim, chỗ thứ hai nằm ở hiệu của chúng. Bình phương độ dài của tổng và của hiệu chênh nhau đúng bốn lần tích của hai cây kim. Vậy tổng và hiệu chỉ dài bằng nhau khi hai cây kim vuông góc, mà hai cây kim này thì không.
 
 ## Vuông góc rồi mà vẫn quá to
 
@@ -33,9 +33,9 @@ Thế là hai cây kim được chuyển tới $(1;1)$ và $(-1;1)$. Tích của
 
 ![Hình 3. Máy thứ hai. Mọi khoảng cách dài ra cùng một số lần, và cậu ta nặng gấp đôi.](figs/03-vi.svg)
 
-Giáo sư khen cỗ máy này rất hợp với những hôm đông khách. Nhưng nó vẫn sai. Kim nào cũng dài $\sqrt2\approx1{,}41$, nên mũi tên nào cũng dài gấp $1{,}41$ lần. Chỗ $(1;0)$ sẽ tới đầu kim thứ nhất. Muốn nó vẫn cách hạt nho khô đúng $1$ thì kim phải dài $1$, và kim thứ hai cũng vậy.
+Giáo sư khen cỗ máy này rất hợp với những hôm đông khách. Nhưng máy vẫn sai. Kim nào cũng dài $\sqrt2\approx1{,}41$, nên mũi tên nào cũng dài gấp $1{,}41$ lần. Chỗ $(1;0)$ sẽ tới đầu kim thứ nhất. Muốn chỗ ấy vẫn cách hạt nho khô đúng $1$ thì kim phải dài $1$, và kim thứ hai cũng vậy.
 
-Vậy có hai điều kiện: dài $1$ và vuông góc. Đó chính là những cây thước hoàn hảo bên bờ ao vịt. Alice đặt hai cây kim ở $(\tfrac35;\tfrac45)$ và $(-\tfrac45;\tfrac35)$:
+Vậy có hai điều kiện: dài $1$ và vuông góc. Đó chính là những cây thước hoàn hảo bên bờ ao vịt. Cô bé Alice đặt hai cây kim ở $(\tfrac35;\tfrac45)$ và $(-\tfrac45;\tfrac35)$:
 
 $$Q=\frac15\begin{pmatrix}3&-4\\4&3\end{pmatrix}$$
 
@@ -52,11 +52,11 @@ Người bánh ra, xoay đi khoảng $53$ độ. Cái khuôn úp xuống, kêu t
 
 ## Vì sao chỗ nào khuôn cũng vừa
 
-Bốn chỗ đâu phải là tất cả. Oliver đã có lần tin vào ba tảng đá, nên cậu hỏi ngay những chỗ còn lại thì sao. Lý do cũng ở bờ ao. Mũi tên $(x_1;x_2)$ đi tới $x_1\mathbf q_1+x_2\mathbf q_2$. Đo bằng những cây thước hoàn hảo thì bình phương các tọa độ cộng lại bằng bình phương độ dài, nên bình phương độ dài của mũi tên mới là $x_1^2+x_2^2$. Mũi tên cũ cũng đúng như thế.
+Bốn chỗ đâu phải là tất cả. Oliver đã có lần tin vào ba cây cột đá, nên cậu hỏi ngay những chỗ còn lại thì sao. Lý do cũng ở bờ ao. Mũi tên $(x_1;x_2)$ đi tới $x_1\mathbf q_1+x_2\mathbf q_2$. Đo bằng những cây thước hoàn hảo thì bình phương các tọa độ cộng lại bằng bình phương độ dài, nên bình phương độ dài của mũi tên mới là $x_1^2+x_2^2$. Mũi tên cũ cũng đúng như thế.
 
-Điều này đúng cho mọi mũi tên, kể cả mũi tên nối cái mũi với bàn tay giơ lên, vì máy đưa hiệu tới hiệu. Vậy mọi khoảng cách đều giữ nguyên. Các góc cũng giữ nguyên theo, vì tam giác đã biết ba cạnh thì không còn được chọn góc nào nữa. Mà khoảng cách và góc đều như cũ thì khuôn phải vừa.
+Điều này đúng cho mọi mũi tên, kể cả mũi tên nối cái mũi với bàn tay giơ lên. Mũi tên ấy là hiệu của hai chỗ, mà ma trận đưa hiệu của hai chỗ cũ tới hiệu của hai chỗ mới. Vậy mọi khoảng cách đều giữ nguyên. Các góc cũng giữ nguyên theo, vì tam giác đã biết ba cạnh thì không còn được chọn góc nào nữa. Mà khoảng cách và góc đều như cũ thì khuôn phải vừa. Ít ra lúc ấy chưa ai nghi ngờ điều đó.
 
-Một ma trận vuông có các cột là những cây thước hoàn hảo, nghĩa là các cột trực chuẩn, được gọi là **ma trận trực giao**. Cái tên hơi khiêm tốn. Nó chỉ nhắc tới góc vuông, nhưng độ dài $1$ cũng là điều bắt buộc. Cả hai điều kiện nằm gọn trong bảng các tích, và bảng ấy phải là ma trận đơn vị:
+Một ma trận vuông có các cột là những cây thước hoàn hảo, nghĩa là các cột trực chuẩn, được gọi là **ma trận trực giao**. Cái tên hơi khiêm tốn. Tên ấy chỉ nhắc tới góc vuông, nhưng độ dài $1$ cũng là điều bắt buộc. Cả hai điều kiện nằm gọn trong bảng các tích, và bảng ấy phải là ma trận đơn vị:
 
 $$Q^{\mathsf T}Q=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I$$
 
@@ -68,23 +68,23 @@ Người bánh đã bị xoay sang trái, còn chỗ trống trên khay lại c�
 
 Ở đây thì không mất gì. Hãy đọc lại dòng công thức trên. Nhân hai ma trận là cho hai cỗ máy chạy nối nhau, còn $I$ là cỗ máy không làm gì. Vậy chạy $Q$ rồi chạy $Q^{\mathsf T}$ thì như chưa làm gì. Cỗ máy cho đường về chính là $Q^{\mathsf T}$, chỉ cần đổi hàng thành cột. Hai cây kim lúc ấy chỉ tới $(\tfrac35;-\tfrac45)$ và $(\tfrac45;\tfrac35)$. Với máy thứ nhất, mẹo này hỏng, vì đường về của máy ấy có hai kim $(1;0)$ và $(-1;1)$, không phải là $S^{\mathsf T}$.
 
-Với ma trận vuông, làm theo thứ tự kia cũng được, $QQ^{\mathsf T}=I$, nên các hàng cũng là những cây thước hoàn hảo. Với ma trận không vuông thì phải cẩn thận. Giáo sư để bánh nguội trên một cái giá nghiêng, và có một cỗ máy đặt bánh lên đó. Nó có hai cây kim, mỗi kim ba con số, $\tfrac13(2;-2;1)$ và $\tfrac13(1;2;2)$, và đó cũng là hai cây thước hoàn hảo. Lên giá, người bánh vẫn giữ mọi khoảng cách, và $Q^{\mathsf T}$ đưa cậu ta về được. Nhưng một con ruồi đang bay giữa bếp thì không: cho nó đi qua $Q^{\mathsf T}$ rồi qua $Q$, nó sẽ đậu trên giá, ở đúng hình chiếu của mình. Vì vậy chỉ ma trận vuông mới được mang tên "trực giao".
+Với ma trận vuông, làm theo thứ tự kia cũng được, $QQ^{\mathsf T}=I$, vì ma trận nghịch đảo chạy trước hay chạy sau cũng gỡ lại được (chương 3). Vậy các hàng cũng là những cây thước hoàn hảo. Với ma trận không vuông thì phải cẩn thận. Giáo sư để bánh nguội trên một cái giá nghiêng, và có một cỗ máy đặt bánh lên đó. Máy này có hai cây kim, mỗi kim ba con số, $\tfrac13(2;-2;1)$ và $\tfrac13(1;2;2)$, và đó cũng là hai cây thước hoàn hảo. Lên giá, người bánh vẫn giữ mọi khoảng cách, và $Q^{\mathsf T}$ đưa cậu ta về được. Nhưng một con ruồi đang bay giữa bếp thì không: cho nó đi qua $Q^{\mathsf T}$ rồi qua $Q$, nó sẽ đậu trên giá, ở đúng hình chiếu của mình. Vì vậy chỉ ma trận vuông mới được mang tên "trực giao".
 
 ![Hình 5. Cỗ máy có hai cây kim trong không gian đặt người bánh lên giá nghiêng. Dáng người vẫn y nguyên, nhưng không tới được chỗ nào ngoài mặt giá.](figs/05-vi.svg)
 
 ## Bàn tay bên kia
 
-Trên mặt gỗ có bao nhiêu cỗ máy trực giao? Kim thứ nhất muốn chỉ đi đâu cũng được, miễn là dài $1$. Giả sử nó chỉ tới $(\tfrac35;\tfrac45)$. Kim thứ hai phải vuông góc với nó và cũng dài $1$, nên chỉ còn đúng hai chỗ.
+Trên mặt gỗ có bao nhiêu cỗ máy trực giao? Kim thứ nhất muốn chỉ đi đâu cũng được, miễn là dài $1$. Giả sử kim ấy chỉ tới $(\tfrac35;\tfrac45)$. Kim thứ hai phải vuông góc với kim thứ nhất và cũng dài $1$, nên chỉ còn đúng hai chỗ.
 
 ![Hình 6. Đặt xong kim thứ nhất, kim thứ hai chỉ còn hai chỗ để chọn.](figs/06-vi.svg)
 
 Một chỗ thì ta biết rồi. Alice thử chỗ kia, $(\tfrac45;-\tfrac35)$. Mọi khoảng cách đều đúng, vậy mà xoay kiểu gì khuôn cũng không vừa. Từ trước đến giờ người bánh vẫn giơ tay trái, còn bây giờ cậu ta giơ tay phải.
 
-Cô nghĩ một lát, lật ngửa cái khuôn lại, và nó vừa khít.
+Cô nghĩ một lát, lật ngửa cái khuôn lại, và khuôn vừa khít.
 
 ![Hình 7. Máy thứ tư lật người bánh qua đường đứt nét. Bây giờ cậu ta giơ tay bên kia.](figs/07-vi.svg)
 
-Máy này không xoay mà **lật**. Sách phổ thông gọi đó là phép đối xứng trục. Đường thẳng theo hướng $(2;1)$ ở yên, còn mọi thứ khác sang phía bên kia của nó, như trong gương. Định thức nhận ra ngay điều đó. Ma trận trực giao giữ nguyên mọi diện tích, nên định thức chỉ có thể là $1$ hoặc $-1$, và dấu của nó cho biết người bánh đang ngửa hay sấp.
+Máy này không xoay mà **lật**. Sách phổ thông gọi đó là phép đối xứng trục. Đường thẳng theo hướng $(2;1)$ ở yên: hai lần kim thứ nhất cộng một lần kim thứ hai là $(\tfrac{10}5;\tfrac55)$, lại đúng $(2;1)$. Mọi thứ khác thì sang phía bên kia đường ấy, như trong gương. Định thức nhận ra ngay điều đó. Ma trận trực giao giữ nguyên mọi diện tích, nên định thức chỉ có thể là $1$ hoặc $-1$, và dấu của định thức cho biết người bánh đang ngửa hay sấp.
 
 | | phép quay | phép lật |
 |---|---|---|
@@ -94,7 +94,7 @@ Máy này không xoay mà **lật**. Sách phổ thông gọi đó là phép đ�
 | Chỗ nào ở yên | chỉ có điểm giữa, trừ khi không quay chút nào | cả một đường thẳng, là tấm gương |
 | Làm hai lần | góc quay gấp đôi | như chưa làm gì |
 
-Trên mặt gỗ không có loại thứ ba, vì kim thứ hai không có chỗ thứ ba. Và chỉ quay thôi thì quay mãi cũng không thành lật: các máy chạy nối nhau thì định thức nhân với nhau (chương 7), mà $1\cdot1$ vẫn là $1$. Muốn lật thì phải nhấc người bánh lên khỏi bàn. Với một quả táo thì hơi khác. Hãy xoay quả táo quanh tâm của nó, hướng này rồi hướng kia, bao nhiêu lần cũng được. Cuối cùng thế nào cũng có một đường thẳng qua tâm mà mọi điểm trên đó nằm đúng chỗ lúc đầu. Có thể xiên một cái que đan theo đường ấy, rồi chỉ quay một lần quanh que là được đúng kết quả kia.
+Trên mặt gỗ không có loại thứ ba, vì kim thứ hai không có chỗ thứ ba. Và chỉ quay thôi thì quay mãi cũng không thành lật: các máy chạy nối nhau thì định thức nhân với nhau (chương 7), mà $1\cdot1$ vẫn là $1$. Muốn lật thì phải nhấc người bánh lên khỏi bàn. Với một quả táo thì hơi khác. Hãy xoay quả táo quanh tâm quả táo, hướng này rồi hướng kia, bao nhiêu lần cũng được. Cuối cùng thế nào cũng có một đường thẳng qua tâm mà mọi điểm trên đó nằm đúng chỗ lúc đầu. Có thể xiên một cái que đan theo đường ấy, rồi chỉ quay một lần quanh que là được đúng kết quả kia.
 
 ::: {.verse}
 **Lời phán của cái khuôn**
@@ -103,13 +103,13 @@ Trên mặt gỗ không có loại thứ ba, vì kim thứ hai không có chỗ 
 | Khuôn đem ướm lại vẫn không lệch gì.
 | Có khi úp mặt nằm ì,
 | Chỉ cần lật cả khuôn đi là vừa.
-| Đẩy nghiêng, kéo dãn thì chừa:
+| Đẩy nghiêng, kéo giãn thì chừa:
 | Bánh kia khuôn nọ chẳng ưa nhau nào.
 :::
 
 ## Một vụn bánh, một nghìn lần
 
-Không làm bánh thì cỗ máy này dùng để làm gì? Để dùng ở mọi chỗ mà một vật phải xoay đi xoay lại: tấm ảnh trên màn hình, cánh tay rô-bốt, một phép tính dài. Không máy nào chính xác tuyệt đối. Giả sử một vụn bánh nằm lệch lên phía trên chỗ đúng của nó một phần nghìn đơn vị. Máy coi mũi tên nhỏ ấy như mọi mũi tên khác. Máy trực giao giữ nguyên độ dài của nó, kể cả sau một nghìn lần, còn hai máy kia thì không.
+Không làm bánh thì cỗ máy này dùng để làm gì? Để dùng ở mọi chỗ mà một vật phải xoay đi xoay lại: tấm ảnh trên màn hình, cánh tay rô-bốt, một phép tính dài. Không máy nào chính xác tuyệt đối. Giả sử một vụn bánh nằm lệch lên phía trên chỗ đúng một phần nghìn đơn vị. Máy coi mũi tên nhỏ ấy như mọi mũi tên khác. Máy trực giao giữ nguyên độ dài của mũi tên ấy, kể cả sau một nghìn lần, còn hai máy kia thì không.
 
 | Số lần chạy | vụn bánh trong máy thứ nhất | trong máy thứ hai | trong máy thứ ba |
 |---:|---:|---:|---:|
@@ -117,7 +117,7 @@ Không làm bánh thì cỗ máy này dùng để làm gì? Để dùng ở mọ
 | 20 | 0,020 | 1,024 | 0,001 |
 | 1000 | 1,000 | lớn hơn cả căn bếp | 0,001 |
 
-![Hình 8. Một sai số nhỏ, sau hai mươi lần chạy thì ra sao. Chỉ trong máy thứ ba nó vẫn nhỏ như lúc đầu.](figs/08-vi.svg)
+![Hình 8. Một sai số nhỏ, sau hai mươi lần chạy thì ra sao. Chỉ trong máy thứ ba sai số vẫn nhỏ như lúc đầu.](figs/08-vi.svg)
 
 Mỗi lần chạy có thể thêm sai số mới, nhưng không sai số cũ nào bị phóng to. Vì thế, nhiều phép tính dài trên máy tính được ghép từ những ma trận trực giao. Truyện sau sẽ kể một phép tính như vậy.
 
@@ -125,9 +125,9 @@ Mỗi lần chạy có thể thêm sai số mới, nhưng không sai số cũ n�
 
 ![Hình 9. Từ một người bánh xiêu vẹo đến cỗ máy chạy ngược lại được.](figs/09-vi.svg)
 
-Vậy đó là việc của một cỗ máy có các cột là những cây thước hoàn hảo: nó đưa mọi vật đi chỗ khác mà không làm vật nào đổi hình dạng. Người bánh thứ mười hai được xoay về đúng chiều và nằm cùng hàng với các bạn cho tới bốn giờ. Người bánh xiêu vẹo ăn cũng ngon y như vậy.
+Vậy đó là việc của một cỗ máy có các cột là những cây thước hoàn hảo: đưa mọi vật đi chỗ khác mà không làm vật nào đổi hình dạng. Người bánh thứ mười hai được xoay về đúng chiều và nằm cùng hàng với các bạn cho tới bốn giờ. Người bánh xiêu vẹo ăn cũng ngon y như vậy.
 
-Lúc ra về, Alice và Oliver đi ngang tấm biển chỉ đường ngoài hành lang. Trên biển ghi "Lối ra vườn", nhưng từ ngày bác William treo lên, nó cứ chỉ thẳng lên trần nhà. Chắc chắn có một cỗ máy xoay được nó về nằm ngang, nhưng muốn đặt hai cây kim thì phải biết góc. Ngoài hành lang không có thước đo góc, chỉ có một tấm gương cao. Một tấm gương có đưa được tấm biển về nằm ngang không?
+Lúc ra về, Alice và Oliver đi ngang tấm biển chỉ đường ngoài hành lang. Trên biển ghi "Lối ra vườn", nhưng từ ngày bác William treo lên, tấm biển cứ chỉ thẳng lên trần nhà. Chắc chắn có một cỗ máy xoay được biển về nằm ngang, nhưng muốn đặt hai cây kim thì phải biết góc. Ngoài hành lang không có thước đo góc, chỉ có một tấm gương cao. Một tấm gương có đưa được tấm biển về nằm ngang không?
 
 ## Bí mật toán học
 
@@ -141,7 +141,7 @@ Lúc ra về, Alice và Oliver đi ngang tấm biển chỉ đường ngoài hà
 >
 > $$\begin{pmatrix}c&-s\\s&c\end{pmatrix}\ \text{(quay)},\qquad\begin{pmatrix}c&s\\s&-c\end{pmatrix}\ \text{(lật)},\qquad c^2+s^2=1$$
 >
-> **Nếu $Q$ có số hàng nhiều hơn số cột** và $Q^{\mathsf T}Q=I$ thì nó vẫn giữ nguyên độ dài, nhưng $QQ^{\mathsf T}\ne I$. Tích này là phép chiếu lên không gian cột.
+> **Nếu $Q$ có số hàng nhiều hơn số cột** và $Q^{\mathsf T}Q=I$ thì $Q$ vẫn giữ nguyên độ dài, nhưng $QQ^{\mathsf T}\ne I$. Tích này là phép chiếu lên không gian cột.
 
 $Q^{-1}$ là cỗ máy cho đường về, còn $\pm1$ nghĩa là "$1$ hoặc $-1$". Cặp số $(c;s)$ là kim thứ nhất. Công thức đầu tiên nói rằng tích trong không đổi, mà độ dài và góc đều tính ra từ tích trong.
 
@@ -168,10 +168,10 @@ $Q^{-1}$ là cỗ máy cho đường về, còn $\pm1$ nghĩa là "$1$ hoặc $-
 
 ## Ghi chú lịch sử
 
-**Đường thẳng trong quả cầu.** Quả táo và cái que đan là một định lý của Leonhard Euler. Ông viết ra năm 1775, và năm sau nó được in trong tập kỷ yếu của Viện Hàn lâm Petersburg. Theo ông, dù quay một quả cầu quanh tâm theo cách nào, bao giờ cũng tìm được một đường kính mà ở vị trí mới vẫn giữ hướng như ở vị trí cũ. Nói theo lối của ta: mỗi ma trận trực giao $3\times3$ có định thức $1$ là một phép quay quanh một trục. Đã quay bao nhiêu lần để tới đó thì cũng vậy.
+**Đường thẳng trong quả cầu.** Quả táo và cái que đan là một định lý của Leonhard Euler. Ông viết ra năm 1775, và năm sau định lý được in trong tập kỷ yếu của Viện Hàn lâm Petersburg. Theo ông, dù quay một quả cầu quanh tâm theo cách nào, bao giờ cũng tìm được một đường kính mà ở vị trí mới vẫn giữ hướng như ở vị trí cũ. Nói theo lối của ta: mỗi ma trận trực giao $3\times3$ có định thức $1$ là một phép quay quanh một trục. Đã quay bao nhiêu lần để tới đó thì cũng vậy.
 
 *Nguồn: L. Euler, "Formulae generales pro translatione quacunque corporum rigidorum" (E478), Novi Commentarii academiae scientiarum Petropolitanae 20 (1776), 189 đến 207.*
 
-**Có tên trước khi có định nghĩa.** Charles Hermite dùng cụm từ "ma trận trực giao" năm 1854. Mãi đến năm 1878 Georg Frobenius mới công bố một định nghĩa chặt chẽ. Như vậy cái tên đã được in ra hai mươi tư năm trước khi có bài báo nói rõ nó nghĩa là gì. Ngày nay định nghĩa ấy chỉ là một dòng ngắn, $Q^{\mathsf T}Q=I$. Viết nó ra là đáng công, vì cái tên chỉ nhắc tới góc vuông mà không nói gì về độ dài $1$.
+**Có tên trước khi có định nghĩa.** Charles Hermite dùng cụm từ "ma trận trực giao" năm 1854. Mãi đến năm 1878 Georg Frobenius mới công bố một định nghĩa chặt chẽ. Như vậy cái tên đã được in ra hai mươi tư năm trước khi có bài báo nói rõ tên ấy nghĩa là gì. Ngày nay định nghĩa ấy chỉ là một dòng ngắn, $Q^{\mathsf T}Q=I$. Viết dòng ấy ra là đáng công, vì cái tên chỉ nhắc tới góc vuông mà không nói gì về độ dài $1$.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục chữ O, MacTutor, Đại học St Andrews.*

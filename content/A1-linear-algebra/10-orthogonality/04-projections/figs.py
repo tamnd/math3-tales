@@ -26,7 +26,7 @@ TEXT = {
         beam1='thanh xà a₁', beam2='thanh xà a₂', cloth='tấm bạt', sparrow='chim sẻ (2; 2; 3)', near='mèo (1; 3; 2)', err='sai số, 1,73', far='2,55', right='đúng: 1a₁ + 2a₂', wrong='quá xa: 2a₁ + 2,5a₂', s1='hình chiếu 2a₁', s2='hình chiếu 2,5a₂', short='0,8', way='4 = 0,8 + 3,2',
         road_=[('Điều kiện', 'sai số vuông góc với W'), ('Trên đường thẳng', 'một phép chia'), ('Gần nhất', 'nhờ Pythagoras'), ('Ma trận P', 'hai lần như một lần'), ('Hai thanh xà', 'hai phương trình'), ('Câu hỏi tiếp', 'chỉnh thẳng thanh xà?')],
         titles=['Con đường thẳng có cột 1, 2 và 3, ngọn tháp giữa cánh đồng tầm ma, và ba lối đi từ các cột tới tháp dài 2,83, 1 và 2',
-                'Bóng tháp cắt đường ở cột 3 vào buổi sáng, ở cột 2 giữa trưa và ở cột 1 buổi chiều. Có một lúc nó nằm vuông góc với con đường',
+                'Bóng tháp cắt đường ở cột 3 vào buổi sáng, ở cột 2 giữa trưa và ở cột 1 buổi chiều. Có một lúc bóng nằm vuông góc với con đường',
                 'Mũi tên b tới ngọn tháp gồm phần p dọc theo đường, bằng 2,2 lần a, và phần e vuông góc với đường',
                 'Tam giác vuông có ba đỉnh là ngọn tháp, viên sỏi và cột 3. Bình phương các cạnh là 0,8, 3,2 và 4',
                 'Ngọn tháp và con mèo ở trên cùng một đường vuông góc với con đường, và cùng có hình chiếu là viên sỏi',

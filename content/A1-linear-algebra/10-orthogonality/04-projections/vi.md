@@ -7,7 +7,7 @@ Người trông tháp đồng hồ không được rời cái đồng hồ nửa
 
 Cánh đồng ấy mọc đầy tầm ma, thứ cây lá có lông, chạm vào là rát. Tuần này người bưng súp là Oliver, mà cái quần dài cuối cùng của Oliver đã ngắn cũn từ hồi tháng ba.
 
-Vì thế, lần đầu tiên trong đời, cậu tán thành việc đo trước khi làm. Dọc đường có những cột đá đánh số. Xe nên dừng ở cột nào để hai đầu gối gặp ít tầm ma nhất? Mấy câu trả lời đầu tiên cậu phải trả bằng chính hai đầu gối. Thứ hai cậu đi từ cột $1$, thứ ba từ cột $3$, thứ tư từ cột $2$. Alice cầm một cây sào trồng đậu đi sau, đo từng quãng. Mọi độ dài trong truyện này đều tính bằng sào ấy, vì cô chỉ có cái đó để đo.
+Vì thế, lần đầu tiên trong đời, cậu tán thành việc đo trước khi làm. Dọc đường có những cột đá đánh số. Xe nên dừng ở cột nào để hai đầu gối gặp ít tầm ma nhất? Mấy câu trả lời đầu tiên cậu phải trả bằng chính hai đầu gối. Hôm thứ Hai cậu đi từ cột $1$, hôm thứ Ba từ cột $3$, hôm thứ Tư từ cột $2$. Cô bé Alice cầm một cây sào trồng đậu đi sau, đo từng quãng. Mọi độ dài trong truyện này đều tính bằng cây sào ấy, vì cô chỉ có cái đó để đo.
 
 | Xe dừng ở | Quãng đường qua đám tầm ma | Hai đầu gối |
 |---|---:|---|
@@ -21,31 +21,31 @@ Vì thế, lần đầu tiên trong đời, cậu tán thành việc đo trướ
 
 ## Mỗi giờ một cái bóng
 
-Alice bèn nghĩ đến chuyện hỏi ngay ngọn tháp. Hễ trời nắng, bóng tháp lại vắt qua cánh đồng, qua cả mặt đường, trông như đang chỉ vào cái gì. Cô ngồi lên thành cầu cùng mèo Euclid, xem nó chỉ đi đâu.
+Alice bèn nghĩ đến chuyện hỏi ngay ngọn tháp. Hễ trời nắng, bóng tháp lại vắt qua cánh đồng, qua cả mặt đường, trông như đang chỉ vào cái gì. Cô ngồi lên thành cầu cùng mèo Euclid, xem bóng chỉ đi đâu.
 
-Nó chỉ khắp nơi. Buổi sáng bóng cắt đường ở cột $3$, giữa trưa ở cột $2$, đến chiều thì ở cột $1$. Cái bóng cho biết mặt trời đang ở đâu, chứ chẳng để ý gì đến súp.
+Bóng chỉ khắp nơi. Buổi sáng bóng cắt đường ở cột $3$, giữa trưa ở cột $2$, đến chiều thì ở cột $1$. Cái bóng cho biết mặt trời đang ở đâu, chứ chẳng để ý gì đến súp.
 
-![Hình 2. Bóng tháp ở bốn thời điểm. Mỗi ngày chỉ một lần nó nằm vuông góc với con đường. Trên bản đồ này, phía bắc ở dưới.](figs/02-vi.svg)
+![Hình 2. Bóng tháp ở bốn thời điểm. Mỗi ngày chỉ một lần bóng nằm vuông góc với con đường. Trên bản đồ này, phía bắc ở dưới.](figs/02-vi.svg)
 
-Nhưng giữa buổi sáng và buổi trưa có một lúc bóng tháp nằm vuông góc với con đường. Lúc ấy nó cắt đường ở quá cột $2$ một chút, một chỗ không có số. Alice đặt vào đó một viên sỏi trắng. Cô ngờ ngợ điều gì về chỗ này, và cần làm rõ ba việc: chính xác nó ở đâu, nó có phải là chỗ gần tháp nhất không, và vì sao.
+Nhưng giữa buổi sáng và buổi trưa có một lúc bóng tháp nằm vuông góc với con đường. Lúc ấy bóng cắt đường ở quá cột $2$ một chút, một chỗ không có số. Alice đặt vào đó một viên sỏi trắng. Cô ngờ ngợ điều gì về chỗ này, và cần làm rõ ba việc: viên sỏi nằm chính xác ở đâu, đó có phải là chỗ gần tháp nhất không, và vì sao.
 
 ## Viên sỏi nằm ở đâu
 
 Trên bản đồ của Alice, con đường bắt đầu từ $(0;0)$ và chạy theo hướng $\mathbf a=(2;1)$. Cột $1$ ở $(2;1)$, cột $2$ ở $(4;2)$, và chỗ nào trên đường cũng là $c\,\mathbf a$ với một số $c$ nào đó. Ngọn tháp ở $\mathbf b=(4;3)$. Ta tìm số $c$ của viên sỏi.
 
-Về viên sỏi, ta biết một điều: lối đi từ đó đến tháp, tức là $\mathbf b-c\,\mathbf a$, vuông góc với con đường. Vậy tích của nó với $\mathbf a$ bằng $0$, và chỉ riêng điều kiện ấy đã cho ra $c$:
+Về viên sỏi, ta biết một điều: lối đi từ đó đến tháp, tức là $\mathbf b-c\,\mathbf a$, vuông góc với con đường. Vậy tích của lối đi ấy với $\mathbf a$ bằng $0$, và chỉ riêng điều kiện ấy đã cho ra $c$:
 
 $$\langle\mathbf a,\ \mathbf b-c\,\mathbf a\rangle=0\qquad\Longrightarrow\qquad c=\frac{\langle\mathbf a,\mathbf b\rangle}{\langle\mathbf a,\mathbf a\rangle}=\frac{2\cdot4+1\cdot3}{2\cdot2+1\cdot1}=\frac{11}{5}=2{,}2$$
 
 Viên sỏi nằm ở $2{,}2\cdot(2;1)=(4{,}4;\ 2{,}2)$. Từ đó đến tháp phải đi $(4;3)-(4{,}4;\ 2{,}2)=(-0{,}4;\ 0{,}8)$. Thử lại với hướng con đường: $-0{,}8+0{,}8=0$, đúng là vuông góc. Quãng này dài $\sqrt{0{,}8}\approx0{,}89$ sào, vậy cột $2$ đã khá gần, nhưng chưa phải chỗ tốt nhất.
 
-![Hình 3. Đường tới tháp gồm một phần dọc theo con đường và một phần vuông góc với nó. Chân của phần vuông góc là viên sỏi.](figs/03-vi.svg)
+![Hình 3. Đường tới tháp gồm một phần dọc theo con đường và một phần vuông góc với con đường. Chân của phần vuông góc là viên sỏi.](figs/03-vi.svg)
 
 Chỗ $\mathbf p=c\,\mathbf a$ được gọi là **hình chiếu trực giao** của $\mathbf b$ lên con đường, hay **hình chiếu vuông góc** như ở trường phổ thông. "Chiếu" là chiếu bóng, còn "trực giao" cho biết phải chiếu bằng ánh sáng nào: thứ ánh sáng rọi vuông góc với con đường. Với nắng chiều thì công thức trên không còn đúng. Phần còn lại $\mathbf e=\mathbf b-\mathbf p$ gọi là **sai số**, dù chẳng có ai làm sai cả.
 
 ## Vì sao không chỗ nào gần hơn
 
-Bây giờ cho xe dừng ở một chỗ khác, chẳng hạn cột $3$. Ngọn tháp, viên sỏi và cột $3$ làm thành một tam giác vuông tại viên sỏi. Lối đi qua đám tầm ma là cạnh huyền, và theo định lý Pythagoras, bình phương của nó tách làm hai phần. Một phần là $0{,}8$, của quãng từ viên sỏi đến tháp. Phần kia là của đoạn đường giữa viên sỏi và chỗ xe dừng.
+Bây giờ cho xe dừng ở một chỗ khác, chẳng hạn cột $3$. Ngọn tháp, viên sỏi và cột $3$ làm thành một tam giác vuông tại viên sỏi. Lối đi qua đám tầm ma là cạnh huyền, và theo định lý Pythagoras, bình phương cạnh huyền tách làm hai phần. Một phần là $0{,}8$, của quãng từ viên sỏi đến tháp. Phần kia là của đoạn đường giữa viên sỏi và chỗ xe dừng.
 
 | Xe dừng ở | Bình phương lối đi | Từ viên sỏi đến tháp | Từ viên sỏi đến chỗ dừng |
 |---|---:|---:|---:|
@@ -56,7 +56,7 @@ Bây giờ cho xe dừng ở một chỗ khác, chẳng hạn cột $3$. Ngọn 
 
 ![Hình 4. Ai xuống xe ở cột 3 thì phải trả cho lối đi của viên sỏi, và trả thêm cho cả đoạn đường nữa.](figs/04-vi.svg)
 
-Dòng nào cũng có $0{,}8$, không cách gì bớt được. Phần thứ hai là một bình phương nên không bao giờ âm, và chỉ bằng $0$ ở đúng viên sỏi. Vậy viên sỏi là chỗ gần tháp nhất trên cả con đường, kể cả so với những chỗ chưa ai thử, và không có chỗ thứ hai nào gần được bằng nó.
+Hàng nào cũng có $0{,}8$, không cách gì bớt được. Phần thứ hai là một bình phương nên không bao giờ âm, và chỉ bằng $0$ ở đúng viên sỏi. Vậy viên sỏi là chỗ gần tháp nhất trên cả con đường, kể cả so với những chỗ chưa ai thử, và không có chỗ thứ hai nào gần được bằng nó.
 
 ::: {.verse}
 **Lời dặn người mặc quần đùi**
@@ -71,17 +71,17 @@ Dòng nào cũng có $0{,}8$, không cách gì bớt được. Phần thứ hai 
 
 ## Cỗ máy làm ra bóng
 
-Thứ năm, người trông tháp muốn ăn súp ngoài vườn. Thứ sáu, ông muốn ăn trên nóc chuồng gà. Mỗi chỗ lại phải tính từ đầu ư? Alice chỉ tìm hình chiếu của hai mũi tên $(1;0)$ và $(0;1)$. Đó là $\tfrac25(2;1)$ và $\tfrac15(2;1)$. Chỗ nào cũng pha được từ hai mũi tên ấy, mà tích thì tuyến tính, nên hình chiếu của nó cũng pha y như vậy từ hai hình chiếu. Cô viết chúng thành hai cột của một ma trận:
+Hôm thứ Năm, người trông tháp muốn ăn súp ngoài vườn. Hôm thứ Sáu, ông muốn ăn trên nóc chuồng gà. Mỗi chỗ lại phải tính từ đầu ư? Alice chỉ tìm hình chiếu của hai mũi tên $(1;0)$ và $(0;1)$. Đó là $\tfrac25(2;1)$ và $\tfrac15(2;1)$. Chỗ nào cũng pha được từ hai mũi tên ấy, mà tích thì tuyến tính, nên hình chiếu của chỗ ấy cũng pha y như vậy từ hai hình chiếu. Cô viết chúng thành hai cột của một ma trận:
 
 $$P=\frac15\begin{pmatrix}4&2\\2&1\end{pmatrix},\qquad P\begin{pmatrix}4\\3\end{pmatrix}=\begin{pmatrix}4{,}4\\2{,}2\end{pmatrix}$$
 
-Nếu bỏ chính viên sỏi vào $P$ thì sao? Nó đã nằm trên đường rồi, chỗ gần nó nhất là chính nó. Chiếu lần thứ hai không thay đổi gì nữa: $P^2=P$.
+Nếu bỏ chính viên sỏi vào $P$ thì sao? Viên sỏi đã nằm trên đường rồi, không chỗ nào trên đường gần viên sỏi hơn chính viên sỏi. Chiếu lần thứ hai không thay đổi gì nữa: $P^2=P$.
 
-Ma trận này còn đối xứng: hai số ở hai bên đường chéo bằng nhau, nên $P^{\mathsf T}=P$. Đó là dấu hiệu của ánh sáng vuông góc. Số ở hàng thứ nhất, bên phải, là tích của $(1;0)$ với hình chiếu của $(0;1)$. Hãy tách $(1;0)$ thành hình chiếu của nó và phần dư. Phần dư vuông góc với con đường nên không góp gì. Vậy chỉ còn tích của hai hình chiếu với nhau, $\tfrac25\cdot\tfrac15\cdot5=\tfrac25$. Số ở hàng thứ hai, bên trái, cũng là tích của hai hình chiếu ấy, theo thứ tự ngược lại.
+Ma trận này còn đối xứng: hai số ở hai bên đường chéo chính bằng nhau, nên $P^{\mathsf T}=P$. Đó là dấu hiệu của ánh sáng vuông góc. Số ở hàng thứ nhất, bên phải, là tích của $(1;0)$ với hình chiếu của $(0;1)$. Hãy tách $(1;0)$ thành hình chiếu và phần dư. Phần dư vuông góc với con đường nên không góp gì. Vậy chỉ còn tích của hai hình chiếu với nhau, $\tfrac25\cdot\tfrac15\cdot5=\tfrac25$. Số ở hàng thứ hai, bên trái, cũng là tích của hai hình chiếu ấy, theo thứ tự ngược lại.
 
-Còn nắng trưa, rọi thẳng từ trên xuống dưới bản đồ, thì đưa $(x;y)$ đến $(x;\tfrac x2)$. Ma trận của nó có hai hàng $(1;0)$ và $(\tfrac12;0)$. Chiếu lần thứ hai cũng không thay đổi gì, nhưng ma trận không đối xứng, và chỗ nó tìm được, cột $2$, không phải chỗ gần nhất.
+Còn nắng trưa, rọi thẳng từ trên xuống dưới bản đồ, thì đưa $(x;y)$ đến $(x;\tfrac x2)$. Ma trận của nắng trưa có hai hàng $(1;0)$ và $(\tfrac12;0)$. Chiếu lần thứ hai cũng không thay đổi gì, nhưng ma trận không đối xứng, và chỗ tìm được, cột $2$, không phải chỗ gần nhất.
 
-Có một việc $P$ chịu thua. Mèo Euclid lúc này đã ra ngồi sau tháp, ở $(3{,}4;\ 4{,}2)$. Hình chiếu của mèo là $(4{,}4;\ 2{,}2)$, trùng với của ngọn tháp. Chỉ nhìn viên sỏi thì không ai biết đó là bóng tháp hay bóng mèo, cho nên $P$ không có nghịch đảo, tức là không ma trận nào gỡ lại được việc của nó. Cái mà $P$ quên đi là phần vuông góc với con đường. Đây chính là cách tách con ruồi trong thư viện: $P\mathbf b$ là phần nằm trong thế giới $W$, còn $\mathbf b-P\mathbf b$ là phần nằm trong $W^\perp$.
+Có một việc $P$ chịu thua. Mèo Euclid lúc này đã ra ngồi sau tháp, ở $(3{,}4;\ 4{,}2)$. Hình chiếu của mèo là $(4{,}4;\ 2{,}2)$, trùng với của ngọn tháp. Chỉ nhìn viên sỏi thì không ai biết đó là bóng tháp hay bóng mèo, cho nên $P$ không có nghịch đảo, tức là không ma trận nào gỡ lại được việc của $P$. Cái mà $P$ quên đi là phần vuông góc với con đường. Đây chính là cách tách con ruồi trong thư viện: $P\mathbf b$ là phần nằm trong thế giới $W$, còn $\mathbf b-P\mathbf b$ là phần nằm trong $W^\perp$.
 
 ![Hình 5. Ngọn tháp và con mèo có chung một cái bóng. Cái bóng không biết ai đã làm ra mình.](figs/05-vi.svg)
 
@@ -91,7 +91,7 @@ Sau tháp có người đang dựng một cái lán. Mới có hai thanh xà, t�
 
 Oliver đề nghị lấy hình chiếu của chim sẻ lên từng thanh xà rồi cộng lại. Trên thanh thứ nhất cậu được $\tfrac42\mathbf a_1$, trên thanh thứ hai được $\tfrac52\mathbf a_2$. Cộng lại là $(2;\ 4{,}5;\ 2{,}5)$, cách chim sẻ $2{,}55$ sào. Mèo thì ngồi chỗ khác, gần hơn. Hai thanh xà không vuông góc với nhau, nên đi dọc thanh này cũng là đi được một phần dọc thanh kia. Phần ấy Oliver đã tính hai lần, giống như hai cây thước xiên bên bờ ao.
 
-Điều kiện thì vẫn như trước. Sai số phải vuông góc với cả tấm bạt, mà từ chuyện cây bút chì ta biết chỉ cần thử hai lần, mỗi thanh xà một lần. Chỗ cần tìm là $\mathbf p=x_1\mathbf a_1+x_2\mathbf a_2$, và hai phép thử là $\langle\mathbf a_1,\mathbf b-\mathbf p\rangle=0$, $\langle\mathbf a_2,\mathbf b-\mathbf p\rangle=0$. Lấy phép thử thứ nhất. Tích của $\mathbf a_1$ với chim sẻ là $4$, với chính nó là $2$, với $\mathbf a_2$ là $1$. Vậy phép thử nói rằng $4-2x_1-1x_2=0$. Phép thử thứ hai cũng thế, với số $5$ của chim sẻ, và ta được cả hai:
+Điều kiện thì vẫn như trước. Sai số phải vuông góc với cả tấm bạt, mà từ chuyện cây bút chì ta biết chỉ cần thử hai lần, mỗi thanh xà một lần. Chỗ cần tìm là $\mathbf p=x_1\mathbf a_1+x_2\mathbf a_2$, và hai phép thử là $\langle\mathbf a_1,\mathbf b-\mathbf p\rangle=0$, $\langle\mathbf a_2,\mathbf b-\mathbf p\rangle=0$. Lấy phép thử thứ nhất. Tích của $\mathbf a_1$ với chim sẻ là $4$, với chính $\mathbf a_1$ là $2$, với $\mathbf a_2$ là $1$. Vậy phép thử nói rằng $4-2x_1-1x_2=0$. Phép thử thứ hai cũng thế, với số $5$ của chim sẻ, và ta được cả hai:
 
 $$2x_1+x_2=4,\qquad x_1+2x_2=5$$
 
@@ -109,7 +109,7 @@ Vì sao chỗ ấy gần nhất? Cũng vì lý do của viên sỏi: từ bất 
 
 Bây giờ xe dừng ở viên sỏi trắng. Súp đến nơi nóng hơn trước, còn hai đầu gối của Oliver đang lành dần, tuy ai hỏi cậu cũng vén lên cho xem. Người trông tháp gửi lời cảm ơn, kèm hai cái thìa.
 
-Tất cả chuyện này cần đến cái gì? Một góc vuông, và không phải thử lần nào nữa. Cùng một cách tính ấy tìm ra chỗ gần nhất trên một con đường, trên một mái lán, hay trong một thế giới trăm chiều. Sang chương sau nó còn tìm ra câu trả lời tốt nhất khi không có câu trả lời nào đúng. Chỉ có hệ phương trình là phiền, mà phiền là tại hai thanh xà ngả vào nhau. Nếu chúng vuông góc thì Oliver cứ việc cộng hai hình chiếu. Liệu có chỉnh được những thanh xà xiên cho vuông góc mà cái mái vẫn y nguyên không?
+Tất cả chuyện này cần đến cái gì? Một góc vuông, và không phải thử lần nào nữa. Cùng một cách tính ấy tìm ra chỗ gần nhất trên một con đường, trên một mái lán, hay trong một thế giới trăm chiều. Sang chương sau, cách ấy còn tìm ra câu trả lời tốt nhất khi không có câu trả lời nào đúng. Chỉ có hệ phương trình là phiền, mà phiền là tại hai thanh xà ngả vào nhau. Nếu chúng vuông góc thì Oliver cứ việc cộng hai hình chiếu. Liệu có chỉnh được những thanh xà xiên cho vuông góc mà cái mái vẫn y nguyên không?
 
 ## Bí mật toán học
 
@@ -125,9 +125,9 @@ Tất cả chuyện này cần đến cái gì? Một góc vuông, và không ph
 >
 > **Hệ phương trình chuẩn:** nếu các cột độc lập tuyến tính của $A$ sinh ra $W$ thì $\mathbf p=A\hat{\mathbf x}$, trong đó $A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$.
 >
-> **Ma trận chiếu** $P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ cho $\mathbf p=P\mathbf b$. Nó có $P^2=P$ và $P^{\mathsf T}=P$. Nếu các cột trực chuẩn, viết là $Q$, thì chỉ còn $P=QQ^{\mathsf T}$.
+> **Ma trận chiếu** $P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ cho $\mathbf p=P\mathbf b$. Ta có $P^2=P$ và $P^{\mathsf T}=P$. Nếu các cột trực chuẩn, viết là $Q$, thì chỉ còn $P=QQ^{\mathsf T}$.
 
-Các cột của $A$ là các thanh xà. Vì thế $A^{\mathsf T}A$ là bảng tích của chúng với nhau, còn $A^{\mathsf T}\mathbf b$ là dãy tích của chúng với con chim sẻ. Số $-1$ nhỏ chỉ nghịch đảo, tức là ma trận gỡ lại việc của $A^{\mathsf T}A$ (chương 3). Có ma trận ấy là vì khi các cột độc lập tuyến tính, hệ phương trình chuẩn có đúng một nghiệm. Cái mũ trên $\hat{\mathbf x}$ có nghĩa là "những con số tốt nhất ta có thể có". Chúng không nhất thiết đưa ta tới đúng $\mathbf b$.
+Các cột của $A$ là các thanh xà. Vì thế $A^{\mathsf T}A$ là bảng tích của chúng với nhau, còn $A^{\mathsf T}\mathbf b$ là các tích của chúng với con chim sẻ. Số $-1$ nhỏ chỉ nghịch đảo, tức là ma trận gỡ lại việc của $A^{\mathsf T}A$ (chương 3). Có ma trận ấy là vì khi các cột độc lập tuyến tính, hệ phương trình chuẩn có đúng một nghiệm. Cái mũ trên $\hat{\mathbf x}$ có nghĩa là "những con số tốt nhất ta có thể có". Chúng không nhất thiết đưa ta tới đúng $\mathbf b$.
 
 ## Sổ tay của Alice
 
@@ -143,11 +143,11 @@ Các cột của $A$ là các thanh xà. Vì thế $A^{\mathsf T}A$ là bảng t
 ## Thử nghĩ xem
 
 1. Tìm hình chiếu của $(1;2;6)$ lên đường thẳng theo hướng $(1;1;1)$, rồi thử lại xem sai số có vuông góc với đường thẳng không.
-2. Một chỗ đã nằm sẵn trong $W$ thì hình chiếu của nó lên $W$ là gì? Còn hình chiếu của một mũi tên vuông góc với cả $W$?
+2. Một chỗ đã nằm sẵn trong $W$ thì hình chiếu lên $W$ là gì? Còn hình chiếu của một mũi tên vuông góc với cả $W$?
 3. Hai thanh xà vuông góc với nhau, theo hai hướng $(1;1)$ và $(1;-1)$. Bây giờ cộng hai hình chiếu của $(3;1)$ lên chúng thì có đúng không? Hãy thử.
 
 ::: {.answers}
-**Lời giải.** 1. Hai tích là $9$ và $3$, nên $c=3$ và hình chiếu là $(3;3;3)$. Sai số $(-2;-1;3)$ có tích với hướng ấy là $-2-1+3=0$. 2. Chỗ nằm trong $W$ là hình chiếu của chính nó. Mũi tên vuông góc với cả $W$ có hình chiếu là $\mathbf 0$. 3. Đúng. Hai hình chiếu là $2\cdot(1;1)$ và $1\cdot(1;-1)$, cộng lại được đúng $(3;1)$. Hai thanh xà ấy sinh ra cả mặt phẳng, nên chỗ gần nhất chính là chỗ đã cho.
+**Lời giải.** 1. Hai tích là $9$ và $3$, nên $c=3$ và hình chiếu là $(3;3;3)$. Sai số $(-2;-1;3)$ có tích với hướng ấy là $-2-1+3=0$. 2. Vẫn là chỗ ấy, vì không chỗ nào trong $W$ gần hơn. Mũi tên vuông góc với cả $W$ có hình chiếu là $\mathbf 0$. 3. Đúng. Hai hình chiếu là $2\cdot(1;1)$ và $1\cdot(1;-1)$, cộng lại được đúng $(3;1)$. Hai thanh xà ấy sinh ra cả mặt phẳng, nên chỗ gần nhất chính là chỗ đã cho.
 :::
 
 ## Ghi chú lịch sử

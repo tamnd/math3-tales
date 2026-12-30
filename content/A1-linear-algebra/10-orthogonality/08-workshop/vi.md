@@ -30,7 +30,7 @@ Bạn thử xong chưa? Giờ thì so lại nhé.
 | tủ để chổi, (−5; 0) | 5 | (8; 4) | 116,6° |
 | cái đèn, (4; 4) | 5,66 | không có | không đâu cả |
 
-Cái đèn là cái bẫy. Nó treo gần tấm biển nhất, nhưng cách đinh $\sqrt{32}\approx5{,}66$, trong khi tấm biển chỉ dài $5$. Gương giữ nguyên mọi độ dài, nên ảnh không bao giờ rời đường tròn bán kính $5$.
+Cái đèn là cái bẫy. Đèn treo gần tấm biển nhất, nhưng cách đinh $\sqrt{32}\approx5{,}66$, trong khi tấm biển chỉ dài $5$. Gương giữ nguyên mọi độ dài, nên ảnh không bao giờ rời đường tròn bán kính $5$.
 
 Có thể bạn cũng nhận ra rằng ảnh chạy nhanh hơn gương. Gương xoay $10$ độ thì ảnh xoay $20$ độ. Ảnh luôn ở sau gương một góc đúng bằng góc giữa mũi tên và gương. Gương rời xa mũi tên thêm $10$ độ thì ảnh cũng phải cách gương thêm $10$ độ, mà bản thân gương đã đi $10$ độ rồi. Vì thế gương xoay nửa vòng là ảnh đi trọn một vòng, và ghé mỗi chỗ trên đường tròn đúng một lần. Đó là lý do mỗi đích có độ dài đúng bằng $5$ chỉ có một tấm gương, không có hai. Lối ra vườn và tủ để chổi cách nhau nửa vòng, nên hai tấm gương của chúng cách nhau một phần tư vòng, tức là vuông góc với nhau.
 
@@ -73,11 +73,11 @@ Trò này cần hai người. Oliver có ba bí mật: trong hộp còn mấy ch
 1. Người thứ nhất nghĩ ra ba số nguyên. Người ấy nhân mẫu a với số thứ nhất, mẫu b với số thứ hai, mẫu c với số thứ ba, cộng lại theo từng cột, rồi chỉ đưa ra cái tổng.
 2. Người thứ hai hỏi dải giấy ba câu, mỗi mẫu một câu. Nhân dải giấy với mẫu theo từng ô, cộng lại, rồi chia cho $4$.
 
-Alice hỏi bằng mẫu a, được $10-6+4+0=8$, và $8/4=2$. Hỏi bằng mẫu b, cô được $10+6-4+0=12$, chia ra là $3$. Hỏi bằng mẫu c, cô được $10+6+4+0=20$, chia ra là $5$. Vậy trong hộp còn hai chiếc bánh, và mặt Oliver đỏ dần lên.
+Cô bé Alice hỏi bằng mẫu a, được $10-6+4+0=8$, và $8/4=2$. Hỏi bằng mẫu b, cô được $10+6-4+0=12$, chia ra là $3$. Hỏi bằng mẫu c, cô được $10+6+4+0=20$, chia ra là $5$. Vậy trong hộp còn hai chiếc bánh, và mặt Oliver đỏ dần lên.
 
 ![Hình 3. Ba mẫu trộn vào một dải giấy. Ba câu hỏi tách chúng ra trở lại.](figs/03-vi.svg)
 
-Đây lại là hợp âm của cô Eleanor. Hai mẫu khác nhau thì có tích bằng $0$, nên hỏi mẫu này không nghe thấy gì của mẫu kia. Mỗi mẫu nhân với chính nó được $4$, vì vậy phải chia cho $4$.
+Đây lại là hợp âm của cô Eleanor. Hai mẫu khác nhau thì có tích bằng $0$, nên hỏi mẫu này không nghe thấy gì của mẫu kia. Mỗi mẫu nhân với chính mình được $4$, vì vậy phải chia cho $4$.
 
 Dải giấy còn tự canh chừng mình. Bốn số của mỗi mẫu cộng lại bằng $0$, nên các số trên dải giấy cũng phải thế. Nếu một vết mực biến $-4$ thành $-3$ thì tổng là $1$, và ta biết ngay có chỗ sai. Khi ấy ba câu trả lời là $1{,}75$, $3{,}25$ và $4{,}75$. Không câu nào lệch quá một phần tư, vì trong mỗi câu trả lời, một ô chỉ góp một phần tư.
 
@@ -86,33 +86,33 @@ Giờ ta thử phá trò chơi. Thay mẫu c bằng $(1;1;1;-1)$. Mẫu này ng�
 ## Câu đố
 
 1. Với số $k$ nào thì $(1;2;k)$ và $(4;1;-2)$ vuông góc?
-2. Bác William vừa đóng xong một khung cửa. Cạnh trái dài bằng cạnh phải, cạnh trên dài bằng cạnh dưới. Bác không mang ê-ke, chỉ có một sợi dây. Bác đo hai đường chéo, thấy chúng dài bằng nhau, bèn bảo các góc đều vuông. Bác nói có đúng không?
-3. Dải giấy $(10;-6;-4;0)$ của Oliver là một mũi tên có bốn con số. Hãy tính bình phương độ dài của nó theo hai cách, một lần từ bốn con số ấy, một lần từ ba bí mật $2$, $3$ và $5$.
-4. Mọi dãy bốn số có tổng bằng $0$ làm thành một không gian con $W$ của $\mathbb R^4$. $W^\perp$ là gì, và mỗi bên có mấy chiều? Hãy tách $(3;1;0;0)$ thành phần thuộc $W$ và phần thuộc $W^\perp$.
+2. Bác William vừa đóng xong một khung cửa. Cạnh trái dài bằng cạnh phải, cạnh trên dài bằng cạnh dưới. Bác không mang ê ke, chỉ có một sợi dây. Bác đo hai đường chéo, thấy chúng dài bằng nhau, bèn bảo các góc đều vuông. Bác nói có đúng không?
+3. Dải giấy $(10;-6;-4;0)$ của Oliver là một mũi tên có bốn con số. Hãy tính bình phương độ dài của mũi tên ấy theo hai cách, một lần từ bốn con số ấy, một lần từ ba bí mật $2$, $3$ và $5$.
+4. Mọi bộ bốn số có tổng bằng $0$ làm thành một không gian con $W$ của $\mathbb R^4$. $W^\perp$ là gì, và mỗi bên có mấy chiều? Hãy tách $(3;1;0;0)$ thành phần thuộc $W$ và phần thuộc $W^\perp$.
 5. Các hàm số trên đoạn từ $0$ đến $1$ có tích trong $\int_0^1f(t)\,g(t)\,dt$. Hàm hằng nào gần hàm $t$ nhất? Hàm hằng nào gần hàm $t^2$ nhất?
 6. Gọi $P$ là ma trận chiếu mọi mũi tên lên pháp tuyến của một tấm gương. Hãy viết ma trận $H$ của gương theo $P$ và $I$. Chỉ dùng $P^2=P$, hãy chứng tỏ rằng soi hai lần trong cùng một tấm gương thì đâu lại vào đấy.
-7. Đưa tấm biển $(3;4)$ qua tấm gương của khu vườn, rồi đưa kết quả qua tấm gương của tủ để chổi. Nó tới đâu? Hai tấm gương gộp lại làm gì với một mũi tên bất kỳ?
+7. Đưa tấm biển $(3;4)$ qua tấm gương của khu vườn, rồi đưa kết quả qua tấm gương của tủ để chổi. Cuối cùng biển chỉ tới đâu? Hai tấm gương gộp lại làm gì với một mũi tên bất kỳ?
 8. Ở một cánh đồng khác, tầm ma mọc về phía bắc dày đến mức một bước lên phía bắc phải tính bằng hai bước. Ở đó bình phương độ dài của $(x;y)$ là $x^2+4y^2$, còn tích trong là $u_1v_1+4u_2v_2$. Ngọn tháp vẫn ở $(4;3)$, con đường vẫn theo hướng $(2;1)$. Bây giờ chỗ nào trên đường gần tháp nhất?
-9. Những ma trận $2\times2$ nào vừa trực giao, vừa có số $0$ ở dưới đường chéo? Từ đó có thể nói gì về hai cách viết $A=QR$ của cùng một ma trận?
+9. Những ma trận $2\times2$ nào vừa trực giao, vừa có số $0$ ở dưới đường chéo chính? Từ đó có thể nói gì về hai cách viết $A=QR$ của cùng một ma trận?
 
 ::: {.answers}
 **Lời giải.** 1. Tích của chúng là $4+2-2k$, nên $k=3$.
 
-2. Đúng. Gọi hai cạnh ở một góc là $\mathbf u$ và $\mathbf v$. Các cạnh đối dài bằng nhau nên khung là hình bình hành, và hai đường chéo của nó là $\mathbf u+\mathbf v$ và $\mathbf u-\mathbf v$. Bình phương độ dài của chúng hơn kém nhau $4\langle\mathbf u,\mathbf v\rangle$. Hai đường chéo bằng nhau thì tích này bằng $0$. Thợ mộc vẫn thử khung cửa theo cách ấy, chỉ cần một sợi dây.
+2. Đúng. Gọi hai cạnh ở một góc là $\mathbf u$ và $\mathbf v$. Các cạnh đối dài bằng nhau nên khung là hình bình hành, và hai đường chéo của khung là $\mathbf u+\mathbf v$ và $\mathbf u-\mathbf v$. Bình phương độ dài của chúng hơn kém nhau $4\langle\mathbf u,\mathbf v\rangle$. Hai đường chéo bằng nhau thì tích này bằng $0$. Thợ mộc vẫn thử khung cửa theo cách ấy, chỉ cần một sợi dây.
 
 3. Từ bốn con số: $100+36+16+0=152$. Từ ba bí mật: các mẫu vuông góc với nhau, mẫu nào cũng có bình phương độ dài bằng $4$, nên kết quả là $4\cdot(4+9+25)=4\cdot38=152$. Bốn hướng ấy không ai vẽ được, nhưng Pythagoras vẫn đúng.
 
-4. "Tổng bằng $0$" nghĩa là dãy số vuông góc với $(1;1;1;1)$. Vậy $W^\perp$ là đường thẳng của $(1;1;1;1)$. Nó có $1$ chiều, còn $W$ có $3$ chiều. Trung bình cộng của $(3;1;0;0)$ là $1$. Vậy phần thuộc $W^\perp$ là $(1;1;1;1)$, phần thuộc $W$ là $(2;0;-1;-1)$.
+4. "Tổng bằng $0$" nghĩa là bộ số vuông góc với $(1;1;1;1)$. Vậy $W^\perp$ là đường thẳng của $(1;1;1;1)$. Đường thẳng ấy có $1$ chiều, còn $W$ có $3$ chiều. Trung bình cộng của $(3;1;0;0)$ là $1$. Vậy phần thuộc $W^\perp$ là $(1;1;1;1)$, phần thuộc $W$ là $(2;0;-1;-1)$.
 
-5. Hàm hằng gần nhất là hình chiếu lên hàm $1$. Tích của hàm $1$ với chính nó là $\int_0^11\,dt=1$, còn $\int_0^1t\,dt=\tfrac12$. Vậy gần hàm $t$ nhất là $\tfrac12$, gần hàm $t^2$ nhất là $\tfrac13$. Hàm hằng gần nhất bao giờ cũng là giá trị trung bình của hàm số.
+5. Hàm hằng gần nhất là hình chiếu lên hàm $1$. Bình phương độ dài của hàm $1$ là $\int_0^11\,dt=1$, còn $\int_0^1t\,dt=\tfrac12$. Vậy gần hàm $t$ nhất là $\tfrac12$, gần hàm $t^2$ nhất là $\tfrac13$. Hàm hằng gần nhất bao giờ cũng là giá trị trung bình của hàm số.
 
 6. Gương bớt hình chiếu lên pháp tuyến đi hai lần, nên $H=I-2P$. Khi đó $HH=I-4P+4P^2=I-4P+4P=I$.
 
 7. Gương thứ nhất cho $(5;0)$. Gương thứ hai có pháp tuyến $(8;4)$. Hai tích là $40$ và $80$, nên ta bớt $(8;4)$ đi một lần, còn lại $(-3;-4)$. Đó là tấm biển đã quay nửa vòng. Hai pháp tuyến $(-2;4)$ và $(8;4)$ vuông góc với nhau. Gương này quay ngược phần theo pháp tuyến thứ nhất, gương kia quay ngược phần theo pháp tuyến thứ hai, nên mọi mũi tên $\mathbf x$ đều thành $-\mathbf x$.
 
-8. Điều kiện vẫn như cũ, chỉ có tích là mới. $\langle\mathbf a,\mathbf b\rangle=2\cdot4+4\cdot1\cdot3=20$ và $\langle\mathbf a,\mathbf a\rangle=4+4=8$, nên $c=2{,}5$, và chỗ cần tìm là $(5;\ 2{,}5)$. Từ đó tới tháp là $(-1;\ 0{,}5)$, theo quy tắc mới thì dài $\sqrt{1+1}\approx1{,}41$. Từ viên sỏi cũ thì phải đi $1{,}65$. Viên sỏi chỉ đúng với quy tắc của nó.
+8. Điều kiện vẫn như cũ, chỉ có tích là mới. $\langle\mathbf a,\mathbf b\rangle=2\cdot4+4\cdot1\cdot3=20$ và $\langle\mathbf a,\mathbf a\rangle=4+4=8$, nên $c=2{,}5$, và chỗ cần tìm là $(5;\ 2{,}5)$. Từ đó tới tháp là $(-1;\ 0{,}5)$, theo quy tắc mới thì dài $\sqrt{1+1}\approx1{,}41$. Từ viên sỏi cũ thì phải đi $1{,}65$. Viên sỏi chỉ đúng với quy tắc cũ.
 
-9. Cột thứ nhất là $(\pm1;0)$, vì nó dài $1$. Cột thứ hai vuông góc với cột ấy và cũng dài $1$, nên là $(0;\pm1)$. Có bốn ma trận như thế, và chúng chỉ đổi dấu. Nếu $Q_1R_1=Q_2R_2$ là hai cách viết của một ma trận có các cột độc lập tuyến tính thì $Q_2^{\mathsf T}Q_1=R_2R_1^{-1}$ vừa trực giao, vừa có số $0$ ở dưới đường chéo. Vậy cách dùng hình chiếu và cách dùng gương chỉ có thể khác nhau ở dấu.
+9. Cột thứ nhất là $(\pm1;0)$, vì cột ấy dài $1$. Cột thứ hai vuông góc với cột ấy và cũng dài $1$, nên là $(0;\pm1)$. Có bốn ma trận như thế, và chúng chỉ đổi dấu. Nếu $Q_1R_1=Q_2R_2$ là hai cách viết của một ma trận có các cột độc lập tuyến tính thì $Q_2^{\mathsf T}Q_1=R_2R_1^{-1}$ vừa trực giao, vừa có số $0$ ở dưới đường chéo chính. Vậy cách dùng hình chiếu và cách dùng gương chỉ có thể khác nhau ở dấu.
 :::
 
 ## Sổ tay của cả chương
@@ -144,9 +144,9 @@ Giờ ta thử phá trò chơi. Thay mẫu c bằng $(1;1;1;-1)$. Mẫu này ng�
 
 ## Cánh cửa tiếp theo
 
-Ở đầu bàn bên kia có một mẩu thư. Thư vừa từ ngọn đồi phía bắc gửi xuống sáng nay, của bác Henry, nhà thiên văn. Bác đã đo cùng một thanh đồng bằng hai cây thước. Cây thứ nhất bảo $10$ xentimét, cây thứ hai bảo $12$. Bác viết rằng bác sắp thử cây thứ ba, và cũng chẳng trông mong gì ở nó.
+Ở đầu bàn bên kia có một mẩu thư. Thư vừa từ ngọn đồi phía bắc gửi xuống sáng nay, của bác Henry, nhà thiên văn. Bác đã đo cùng một thanh đồng bằng hai cây thước. Cây thứ nhất bảo $10$ xentimét, cây thứ hai bảo $12$. Bác viết rằng bác sắp thử cây thứ ba, mà cũng chẳng trông mong gì.
 
-Có hai con số trong tay, Alice làm đúng như mọi người trong nhà này vẫn làm. Cô coi chúng là một mũi tên, $(10;12)$, và vẽ lên giấy kẻ ô. Nếu hai cây thước nói giống nhau thì trong thư đã là $(10;10)$, hoặc $(11;11)$, hoặc $(12;12)$. Tất cả những chỗ ấy nằm trên một con đường thẳng. Thanh đồng chỉ có một độ dài, nên sự thật phải ở đâu đó trên con đường này. Nhưng mẩu thư của bác Henry lại không nằm trên đường. Nó đứng chếch ra một bên, như ngọn tháp đồng hồ.
+Có hai con số trong tay, Alice làm đúng như mọi người trong nhà này vẫn làm. Cô coi chúng là một mũi tên, $(10;12)$, và vẽ lên giấy kẻ ô. Nếu hai cây thước nói giống nhau thì trong thư đã là $(10;10)$, hoặc $(11;11)$, hoặc $(12;12)$. Tất cả những chỗ ấy nằm trên một con đường thẳng. Thanh đồng chỉ có một độ dài, nên sự thật phải ở đâu đó trên con đường này. Nhưng mẩu thư của bác Henry lại không nằm trên đường. Mẩu thư đứng chếch ra một bên, như ngọn tháp đồng hồ.
 
 ![Hình 4. Mọi mẩu thư mà hai cây thước nói giống nhau đều nằm trên một con đường. Mẩu thư của bác Henry nằm bên cạnh.](figs/04-vi.svg)
 

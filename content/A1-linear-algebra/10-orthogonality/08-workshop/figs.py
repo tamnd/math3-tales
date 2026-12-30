@@ -20,7 +20,7 @@ TEXT = {
         raisin='hạt nho', edge='cạnh bàn', card='bưu thiếp', cm='{} cm', along='lệch {} cm',
         times='{} · mẫu {}', strip='dải giấy', ask='câu hỏi', sums='dải giấy · {} = {}', answer='{} : 4 = {}', columns='bốn ô',
         first='cây thước thứ nhất (cm)', second='cây thước thứ hai (cm)', same='hai cây thước nói giống nhau', note='mẩu thư (10; 12)',
-        titles=['Gương ở 80 độ, tấm biển (3; 4), ảnh của nó và bốn cái đích',
+        titles=['Gương ở 80 độ, tấm biển (3; 4), ảnh của tấm biển và bốn cái đích',
                 'Mặt bàn nhìn từ trên: hạt nho cách cạnh bàn 12 cm, bưu thiếp ở chỗ gần nhất và ba sợi chỉ dài hơn',
                 'Hai lần mẫu a, ba lần mẫu b và năm lần mẫu c cộng lại thành dải giấy 10, −6, −4, 0',
                 'Con đường của mọi mẩu thư có hai số bằng nhau, và mẩu thư (10; 12) bên cạnh']),

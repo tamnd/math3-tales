@@ -30,7 +30,7 @@ TEXT = {
                 'Máy thứ hai xoay người bánh và làm cậu ta to hơn khuôn',
                 'Máy thứ ba xoay người bánh, và khuôn vừa khít',
                 'Cỗ máy có hai cây kim trong không gian đặt người bánh lên giá nghiêng',
-                'Kim thứ hai vuông góc với kim thứ nhất, nên trên đường tròn chỉ có hai chỗ cho nó',
+                'Kim thứ hai vuông góc với kim thứ nhất, nên trên đường tròn chỉ có hai chỗ để chọn',
                 'Máy thứ tư lật người bánh qua đường thẳng của (2; 1), và cậu ta giơ tay bên kia',
                 'Sai số một phần nghìn lớn lên trong máy thứ nhất và máy thứ hai, còn trong máy thứ ba thì đứng yên',
                 'Sáu bước: cái khuôn, định thức, thước hoàn hảo, một bảng, đường về, quay hay lật']),

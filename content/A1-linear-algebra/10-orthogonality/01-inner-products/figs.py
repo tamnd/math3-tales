@@ -30,19 +30,19 @@ TEXT = {
         side='bình phương cạnh thứ ba: ', short='ngắn hơn mức của góc vuông', exact='đúng theo Pythagoras',
         low='âm trầm', high='âm bổng', time='thời gian', dev='độ lệch khỏi chỗ đứng yên', prod='tích của hai độ lệch', plus='+', minus='−',
         beat='nhịp', rest='nghỉ', oliver='quy tắc của Oliver: 0 × 0 = 0', all='quy tắc đúng: 0 + 25 + 25 + 25 = 75', strength='số ghi được',
-        shadow='bóng của v', left='phần còn lại, vuông góc với u', self='âm trầm, với chính nó', both='cả hai cùng kêu', anti='âm trầm, gõ về phía ngược lại', sep='; ',
+        shadow='bóng của v', left='phần còn lại, vuông góc với u', self='âm trầm, với chính mình', both='cả hai cùng kêu', anti='âm trầm, gõ về phía ngược lại', sep='; ',
         s1='s = 3 trầm + 5 bổng', s2='s = 1 trầm + 1 (trầm + bổng)', asklow='hỏi trầm', askhigh='hỏi bổng', right='trực giao: đúng', wrong='ngả vào nhau: sai, đúng ra là 1',
-        road=[('Hai dãy số', 'mũi tên hay âm'), ('Nhân rồi cộng', 'được một số'), ('Ba lời hứa', 'quy tắc tin được'),
+        road=[('Hai bộ số', 'mũi tên hay âm'), ('Nhân rồi cộng', 'được một số'), ('Ba lời hứa', 'quy tắc tin được'),
               ('Độ dài, góc', 'không cần thấy góc'), ('Số ấy bằng 0', 'trực giao'), ('Hỏi một câu', 'được một phần')],
         titles=['Oliver giơ thước đo góc trên hai tờ nhạc nằm chéo nhau',
                 'Hai tam giác: cặp mũi tên thứ nhất có bình phương cạnh thứ ba bằng 5, cặp thứ hai bằng 10',
                 'Hai làn sóng, mỗi làn tám điểm ghi: một vòng rung của âm trầm, hai vòng rung của âm bổng',
                 'Đường cong của các tích, với hai phần diện tích phía trên bằng hai phần phía dưới đường kẻ',
                 'Bốn cột cho bốn nhịp của bài hành khúc: 0, 5, 5, 5. Quy tắc của Oliver chỉ khoanh nhịp đầu',
-                'Mũi tên v, bóng của nó trên đường thẳng của u, và phần còn lại vuông góc',
+                'Mũi tên v, bóng của v trên đường thẳng của u, và phần còn lại vuông góc',
                 'Bốn hướng cho bốn âm: 0, 45, 90 và 180 độ tính từ âm trầm',
                 'Hai hợp âm và các câu hỏi: hợp âm trực giao đáp 3 và 5, hợp âm nằm nghiêng đáp 2 thay vì 1',
-                'Sáu bước: hai dãy số, nhân rồi cộng, ba lời hứa, độ dài và góc, số 0, hỏi một câu']),
+                'Sáu bước: hai bộ số, nhân rồi cộng, ba lời hứa, độ dài và góc, số 0, hỏi một câu']),
 }
 
 

@@ -24,18 +24,20 @@ Alice had not brought a protractor. She had brought a pencil, and she remembered
 
 ## A corner made of numbers
 
-On the back of an old concert bill she drew two pairs of arrows. For each pair she multiplied the first numbers together, multiplied the second numbers together, and added. This sum is called the **dot product**.
+On the back of an old concert bill she drew two pairs of arrows. For each pair she multiplied the first numbers together, multiplied the second numbers together, and added. This sum is the **dot product** of Chapter 1.
 
 | The two arrows | Place by place | Sum | Angle on the paper |
 |---|---|---:|---:|
 | (3, 1) and (1, 2) | 3 · 1 + 1 · 2 | 5 | 45° |
 | (2, 1) and (−1, 2) | 2 · (−1) + 1 · 2 | 0 | 90° |
 
-The second pair makes a right angle, and its sum is $0$. To see that this is no accident, join the tips of the two arrows. Now there is a triangle, and its third side is the arrow $\mathbf u-\mathbf v$. Write $\|\mathbf u\|$ for the length of $\mathbf u$. A squared length is a sum of squares, so we can square $u_1-v_1$ and $u_2-v_2$, add, and sort the pieces:
+The second pair makes a right angle, and its sum is $0$. To see that this is no accident, join the tips of the two arrows. Now there is a triangle, and its third side is the arrow $\mathbf u-\mathbf v$. Write $\|\mathbf u\|$ for the length of $\mathbf u$. A squared length is a sum of squares, so we square $u_1-v_1$ and $u_2-v_2$ and add. The first square is $u_1^2-2u_1v_1+v_1^2$, and the second has the same form. The pure squares make the two lengths, and the mixed pieces stand together in the bracket:
 
 $$\|\mathbf u-\mathbf v\|^2=\|\mathbf u\|^2+\|\mathbf v\|^2-2\,(u_1v_1+u_2v_2)$$
 
 ![Figure 2. The same calculation for two pairs of arrows. The third side obeys Pythagoras only when the sum of products is 0.](figs/02-en.svg)
+
+For the first pair the third side is $(2,-1)$, and $5=10+5-2\cdot5$. For the second pair it is $(3,-1)$, and $10=5+5-0$.
 
 Pythagoras says that a corner is square exactly when the square of the third side is the sum of the other two squares. So the corner is square exactly when the last bracket is $0$. If the bracket is positive, the third side is too short for a right angle, and the arrows lean towards each other. If it is negative, they lean apart. For the angle itself, divide the sum by the two lengths, as in Chapter 1. The result is the **cosine** of the angle, a number that a calculator turns back into degrees: $1$ belongs to $0°$, $0$ belongs to $90°$, and $-1$ belongs to $180°$. The first pair gives $5/(\sqrt{10}\cdot\sqrt5)\approx0.707$, the cosine of $45°$.
 
@@ -104,7 +106,7 @@ Then the length is $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$, the
 
 One danger is left. A cosine is never above $1$ or below $-1$. If the division gave $1.3$, there would be no angle at all. Alice drew the shadow of $\mathbf v$ on the line of $\mathbf u$. The shadow is a multiple $c\,\mathbf u$, and the rest $\mathbf v-c\,\mathbf u$ is square to $\mathbf u$. So Pythagoras holds: shadow squared plus rest squared is $\|\mathbf v\|^2$. The square of the rest is never negative, and therefore the shadow is never longer than $\mathbf v$.
 
-How long is the shadow? That the rest is square to $\mathbf u$ means $\langle\mathbf u,\mathbf v\rangle-c\,\langle\mathbf u,\mathbf u\rangle=0$. So $c$ is $\langle\mathbf u,\mathbf v\rangle/\|\mathbf u\|^2$, and $c\,\mathbf u$ has the length $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. This is at most $\|\mathbf v\|$, or in other words
+How long is the shadow? That the rest is square to $\mathbf u$ means $\langle\mathbf u,\mathbf v\rangle-c\,\langle\mathbf u,\mathbf u\rangle=0$. So $c$ is $\langle\mathbf u,\mathbf v\rangle/\|\mathbf u\|^2$, and $c\,\mathbf u$ has the length $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. This is at most $\|\mathbf v\|$. Multiply both sides by $\|\mathbf u\|$:
 
 $$|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$$
 

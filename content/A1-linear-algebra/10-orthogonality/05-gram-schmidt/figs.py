@@ -28,12 +28,12 @@ TEXT = {
         a_='thanh cũ', q_='thanh mới, dài 1', r_='biên lai', never='không bớt theo thanh đến sau',
         road=[('Thanh thứ nhất', 'để nguyên'), ('Thanh tiếp theo', 'bớt các hình chiếu'), ('Không còn gì?', 'thanh ấy phụ thuộc'), ('Cắt cho dài 1', 'trực chuẩn'), ('Biên lai', 'A = QR'), ('Giải hệ', 'từ dưới lên')],
         titles=['Ba thanh gỗ đi ra từ một góc và ngả vào nhau. Bác William đứng bên cạnh',
-                'Thanh (1; 3) gồm hình chiếu (2; 1) lên thanh thứ nhất và phần còn lại (−1; 2) vuông góc với nó',
+                'Thanh (1; 3) gồm hình chiếu (2; 1) lên thanh thứ nhất và phần còn lại (−1; 2) vuông góc với thanh ấy',
                 'Tới chỗ (3; 4) bằng hai thanh cũ, mỗi thanh một lần, hoặc bằng hai lần thanh thứ nhất và một thanh mới',
                 'Hai bộ khung cho một mặt phẳng. Khung đầu giữ (2; 1), khung sau giữ (1; 3), khung nào cũng có góc vuông',
                 'Thanh thứ ba bớt theo thanh thứ hai cũ thì hợp với thanh thứ nhất góc 107 độ và cái mũ rơi. Bớt theo thanh mới thì được 90 độ',
                 'Thanh thứ tư gồm một thanh rưỡi thứ nhất và một thanh thứ hai mới, nên bớt xong không còn gì',
-                'Ma trận các thanh cũ bằng ma trận các thanh mới nhân với tam giác biên lai, dưới đường chéo là số không',
+                'Ma trận các thanh cũ bằng ma trận các thanh mới nhân với tam giác biên lai, dưới đường chéo chính là số 0',
                 'Sáu bước: thanh thứ nhất, thanh tiếp theo, không còn gì, cắt cho dài 1, biên lai, giải hệ']),
 }
 

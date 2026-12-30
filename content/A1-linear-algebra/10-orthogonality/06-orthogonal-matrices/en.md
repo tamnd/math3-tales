@@ -7,7 +7,7 @@ The tin cutter in Professor Abel's kitchen is older than the professor, and in a
 
 This afternoon eleven men lay in good order on the baking sheet, and for the twelfth there was no room, because he lay crosswise. Somebody would have to turn him. But he was still soft, and whoever pushes soft dough with his fingers gets a biscuit. For such cases there was now a machine. William had built it from the brass that was left over from the shed.
 
-It had an oak plate with squares on it, and in front two brass hands that one could point anywhere. The middle of the plate always stays where it is. The first hand shows where the place $(1,0)$ goes, and the second one shows where $(0,1)$ goes. More one cannot set, and more is not necessary. The place $(3,4)$ lies three steps along the one and four along the other, and so it goes to three times the first hand plus four times the second. Such a machine is a matrix, and the two hands are its columns.
+It had an oak plate with squares on it, and in front two brass hands that one could point anywhere. The middle of the plate always stays where it is. The first hand shows where the place $(1,0)$ goes, and the second one shows where $(0,1)$ goes. More one cannot set, and more is not necessary. The place $(3,4)$ lies three steps along the one and four along the other, and so it goes to three times the first hand plus four times the second. Such a machine is a matrix, and the two hands are its columns (Chapter 3).
 
 "Set it as you like," said the professor. "But he must come out exactly as he went in, only turned."
 
@@ -17,7 +17,7 @@ The tin was to be the judge. It fits when every distance between two places of t
 
 ## Not one crumb was lost
 
-Oliver knew a number that seemed made for this. The determinant says how many times larger an area becomes. He wanted no change, so he wanted the determinant $1$, and he left the first hand at $(1,0)$ and put the second at $(1,1)$:
+Oliver knew a number that seemed made for this. The determinant says how many times larger an area becomes (Chapter 7). He wanted no change, so he wanted the determinant $1$, and he left the first hand at $(1,0)$ and put the second at $(1,1)$:
 
 $$S=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad\det S=1\cdot1-0\cdot1=1$$
 
@@ -54,9 +54,9 @@ The man came out turned by about $53$ degrees. The tin went over him with a smal
 
 Four places are not all places, and Oliver, who had once trusted three stones, asked about the others. The reason comes from the pond as well. The arrow $(x_1,x_2)$ goes to $x_1\mathbf q_1+x_2\mathbf q_2$. On perfect rulers the squares of the coordinates add up to the square of the length, so the new arrow has the squared length $x_1^2+x_2^2$. That is the squared length of the old one.
 
-This holds for every arrow, and also for the arrow from the nose to the raised hand, since the machine takes differences to differences. So all distances stay. With them stay the angles, because three sides leave a triangle no choice of its angles. And if all distances and angles are kept, the tin fits.
+This holds for every arrow, and also for the arrow from the nose to the raised hand. That arrow is the difference of two places, and a matrix takes the difference of two places to the difference of their new places. So all distances stay. With them stay the angles, because three sides leave a triangle no choice of its angles. And if all distances and angles are kept, the tin ought to fit. At least nobody at the table doubted it yet.
 
-A square matrix whose columns are perfect rulers is called an **orthogonal matrix**. The name is too modest. It speaks only of the right angles, and the length $1$ is meant as well. The whole condition stands in the table of products, and that table must be the unit matrix:
+A square matrix whose columns are perfect rulers is called an **orthogonal matrix**. The name is too modest. It speaks only of the right angles, and the length $1$ is meant as well. The whole condition stands in the table of products, and that table must be the identity matrix:
 
 $$Q^{\mathsf T}Q=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I$$
 
@@ -68,7 +68,7 @@ The man had been turned to the left, and the gap in the row needed him turned to
 
 Here it costs nothing. Read the line above once more. Two matrices multiplied are two machines, one after the other, and $I$ is the machine that does nothing. So $Q^{\mathsf T}$ after $Q$ changes nothing. The machine for the way back is $Q^{\mathsf T}$, and one only has to exchange rows and columns. The hands then stand at $(\tfrac35,-\tfrac45)$ and $(\tfrac45,\tfrac35)$. For the first machine this trick fails, because its way back has the hands $(1,0)$ and $(-1,1)$, and that is not $S^{\mathsf T}$.
 
-For a square matrix the other order works too, $QQ^{\mathsf T}=I$, so the rows are perfect rulers as well. With a matrix that is not square one must be careful. The professor lets his gingerbread cool on a slanted shelf, and there is a machine that puts it there. It has two hands with three numbers each, $\tfrac13(2,-2,1)$ and $\tfrac13(1,2,2)$, and these are perfect rulers too. The man keeps every distance on the shelf, and $Q^{\mathsf T}$ brings him back. But a fly in the middle of the room does not come back when one sends it through $Q^{\mathsf T}$ and then through $Q$. It lands on the shelf, at its own shadow. Therefore only square matrices bear the name "orthogonal".
+For a square matrix the other order works too, $QQ^{\mathsf T}=I$, because an inverse undoes its matrix whichever of the two goes first (Chapter 3). So the rows are perfect rulers as well. With a matrix that is not square one must be careful. The professor lets his gingerbread cool on a slanted shelf, and there is a machine that puts it there. It has two hands with three numbers each, $\tfrac13(2,-2,1)$ and $\tfrac13(1,2,2)$, and these are perfect rulers too. The man keeps every distance on the shelf, and $Q^{\mathsf T}$ brings him back. But a fly in the middle of the room does not come back when one sends it through $Q^{\mathsf T}$ and then through $Q$. It lands on the shelf, at its own shadow. Therefore only square matrices bear the name "orthogonal".
 
 ![Figure 5. A machine with two hands in the room lays the man on a slanted shelf. He keeps his shape, but nothing outside the shelf can be reached.](figs/05-en.svg)
 
@@ -84,7 +84,7 @@ She thought for a moment, turned the tin over, and it fitted.
 
 ![Figure 7. The fourth machine flips the man over along the dashed line. Now he raises the other hand.](figs/07-en.svg)
 
-This machine does not turn, it **flips**. The line in the direction $(2,1)$ stays as it is, and everything else goes to the other side of it, as in a mirror. The determinant notices it at once. An orthogonal matrix keeps all areas, so its determinant can only be $1$ or $-1$, and the sign says on which side the man is lying.
+This machine does not turn, it **flips**. The line in the direction $(2,1)$ stays as it is: twice the first hand and once the second make $(\tfrac{10}5,\tfrac55)$, which is $(2,1)$ again. Everything else goes to the other side of it, as in a mirror. The determinant notices it at once. An orthogonal matrix keeps all areas, so its determinant can only be $1$ or $-1$, and the sign says on which side the man is lying.
 
 | | a turn | a flip |
 |---|---|---|

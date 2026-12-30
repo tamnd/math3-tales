@@ -57,7 +57,7 @@ She tried it out. The products are $\langle\mathbf v,\mathbf x\rangle=-6+16=10$ 
 
 ![Figure 4. The difference of the two arrows is the normal. The mirror passes through the middle between them.](figs/04-en.svg)
 
-It was no accident that one whole $\mathbf v$ came out. The two arrows are equally long, and so the middle between their ends is at a right angle to their difference:
+It was no accident that one whole $\mathbf v$ came out. The two arrows are equally long, and so the middle between their ends is at a right angle to their difference. In the product below the mixed pieces $-\langle\mathbf x,\mathbf y\rangle$ and $\langle\mathbf y,\mathbf x\rangle$ cancel, and only two squares are left:
 
 $$\langle\mathbf x+\mathbf y,\ \mathbf x-\mathbf y\rangle=\|\mathbf x\|^2-\|\mathbf y\|^2=0$$
 
@@ -104,7 +104,7 @@ For one signpost this would be a lot of trouble. But the columns of a matrix are
 
 $$A=\begin{pmatrix}1&-4&-3\\2&2&-1\\2&3&1\end{pmatrix}$$
 
-The first column $(1,2,2)$ is $3$ long. The far mirror sends it to $(-3,0,0)$, and its normal is $(4,2,2)$. All three columns go through this mirror. The second column $(-4,2,3)$, for example, has the product $-16+4+6=-6$ with the normal, and the normal has the product $24$ with itself. Twice $\tfrac{-6}{24}$ is $-\tfrac12$, so half a normal is added, and $(-2,3,4)$ comes out. Now the lower part of the second column is $(3,4)$, and that is our old signpost. The second mirror has the normal $(0,8,4)$ and sends this part to $(-5,0)$.
+The first column $(1,2,2)$ is $3$ long. The far mirror sends it to $(-3,0,0)$, and its normal is $(1,2,2)-(-3,0,0)=(4,2,2)$. All three columns go through this mirror. The second column $(-4,2,3)$, for example, has the product $-16+4+6=-6$ with the normal, and the normal has the product $24$ with itself. Twice $\tfrac{-6}{24}$ is $-\tfrac12$, so half a normal is added, and $(-2,3,4)$ comes out. Now the lower part of the second column is $(3,4)$, and that is our old signpost. The far mirror for it had the normal $(8,4)$. Put a $0$ in front, and the second mirror has the normal $(0,8,4)$. It sends this part to $(-5,0)$.
 
 $$A\ \xrightarrow{\ H_1\ }\ \begin{pmatrix}-3&-2&1\\0&3&1\\0&4&3\end{pmatrix}\ \xrightarrow{\ H_2\ }\ \begin{pmatrix}-3&-2&1\\0&-5&-3\\0&0&1\end{pmatrix}=R$$
 
@@ -112,11 +112,11 @@ Does the second mirror not spoil what the first one has done? It cannot. Its nor
 
 ![Figure 7. Two mirrors, and the zeros go down like a staircase. The gold cells are still on the way, and the blue ones are finished.](figs/07-en.svg)
 
-At the end there is a triangle, as with the receipts in William's box, and it is the same thing. We have $H_2H_1A=R$. Each mirror is its own way back, so $A=H_1H_2R$, and $Q=H_1H_2$ is orthogonal, because two machines that keep all lengths keep them together as well. That is $A=QR$ once more. William takes shadows away until the bars are straight. The mirrors make zeros until a triangle is left. Only the signs may differ, because the far mirrors like to put a minus on the diagonal.
+At the end there is a triangle, as with the receipts in William's box, and it is the same thing. We have $H_2H_1A=R$. Each mirror is its own way back, so $A=H_1H_2R$, and $Q=H_1H_2$ is orthogonal, because two machines that keep all lengths keep them together as well. That is $A=QR$ once more. William takes shadows away until the bars are straight. The mirrors make zeros until a triangle is left. Only the signs may differ, because the far mirrors like to put a minus on the diagonal. (This holds for independent columns, and the last puzzle of the workshop shows why.)
 
 ## The bar that was nearly flat
 
-A promise from the workshop is still open. If one of the slanted bars lies nearly in the plane of the others, the process of William leaves a tiny rest, and most of this rest is rounding error. Alice let the professor's computer straighten the bars $(1,\tfrac12,\tfrac13,\dots)$, $(\tfrac12,\tfrac13,\tfrac14,\dots)$, $(\tfrac13,\tfrac14,\tfrac15,\dots)$ and so on, which lean on each other more and more. Then she looked for the two new bars that stood worst.
+A promise from the workshop is still open. If one of the slanted bars lies nearly in the plane of the others, the process of William leaves a tiny rest, and most of this rest is rounding error. Alice let the professor's computer straighten the bars $(1,\tfrac12,\tfrac13,\dots)$, $(\tfrac12,\tfrac13,\tfrac14,\dots)$, $(\tfrac13,\tfrac14,\tfrac15,\dots)$ and so on, which lean on each other more and more. Then she looked for the two new bars whose angle was farthest from $90°$.
 
 | Number of bars | Worst angle, bars of William | Worst angle, mirrors |
 |---:|---:|---:|

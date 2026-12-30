@@ -31,7 +31,7 @@ TEXT = {
                 'Ba vị trí của gương đưa tấm biển tới ba chỗ trên một đường tròn',
                 'Hiệu của (3; 4) và (5; 0) là pháp tuyến, gương đi qua điểm giữa (4; 2)',
                 'Hai tấm gương vuông góc đưa tấm biển tới (5; 0) và (−5; 0)',
-                'Gương gần đưa (5; 0,2) tới (5; −0,2), gương xa đưa nó tới (−5; 0)',
+                'Gương gần đưa (5; 0,2) tới (5; −0,2), gương xa đưa tới (−5; 0)',
                 'Ma trận A, ma trận sau gương thứ nhất và tam giác sau gương thứ hai',
                 'Hai thanh lệch nhất trong tám thanh mới: gần như chập vào nhau, và vuông góc',
                 'Sáu bước: gương, bớt đi hai lần, lấy hiệu, phía xa, gương tiếp theo, tam giác']),

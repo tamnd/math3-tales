@@ -101,7 +101,7 @@ The stick is $3$ metres long. This is Pythagoras for three directions, and it wo
 
 ## A matrix that carries its certificate
 
-If the rulers are the columns of a matrix $Q$, then the rows of $Q^{\mathsf T}$, the transpose, are the same rulers lying down. Each number in the product $Q^{\mathsf T}Q$ is one ruler times one ruler. So this product is just the table of the certificate, and for orthonormal columns it is the identity matrix $I$, with $1$ on the diagonal and $0$ everywhere else. The product $Q^{\mathsf T}\mathbf v$ asks all the questions about $\mathbf v$ at once.
+If the rulers are the columns of a matrix $Q$, then the rows of the transpose $Q^{\mathsf T}$ are the same rulers lying down, because transposing makes columns into rows (Chapter 3). Each number in the product $Q^{\mathsf T}Q$ is one ruler times one ruler. So this product is just the table of the certificate, and for orthonormal columns it is the identity matrix $I$, with $1$ on the diagonal and $0$ everywhere else. The product $Q^{\mathsf T}\mathbf v$ asks all the questions about $\mathbf v$ at once.
 
 ![Figure 7. The table of products is a product of matrices, and the coordinates of the frog are one too.](figs/07-en.svg)
 
