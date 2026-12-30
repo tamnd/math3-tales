@@ -22,7 +22,7 @@ When Alice and Oliver came to bring back a cigar box that Edmund had forgotten, 
 
 ## A mirror on the diagonal
 
-Neither of them is wrong. What is a row in one book is a column in the other. Alice stood a pocket mirror on the first table, from the upper left corner downwards across the numbers, along the places with equal row and column. This slanting line is called the **diagonal**. The numbers on the line stay where they are. All the others change sides: what stood in row 3 and column 2 now stands in row 2 and column 3.
+Neither of them is wrong. What is a row in one book is a column in the other. Alice stood a pocket mirror on the first table, from the upper left corner downwards across the numbers, along the places with equal row and column. This slanting line is the **main diagonal**. The numbers on the line stay where they are. All the others change sides: what stood in row 3 and column 2 now stands in row 2 and column 3.
 
 The new table is called the **transpose** of the old one. If the matrix is $K$, we write $K^{\mathsf T}$ with a small T:
 
@@ -79,7 +79,7 @@ Now the bill can be written in two ways.
 
 It has to be so. Both clerks add up the same coins. One goes along the shelves, and the other goes from parcel to parcel.
 
-Such a bill is a **dot product**: multiply the numbers that belong together and add. With the transpose it can be written as a product of matrices. A list of numbers is a table with one column, its transpose is one row, and a row times a column is one number:
+Such a bill is a **dot product**, as in Chapter 1: multiply the numbers that belong together and add. With the transpose it can be written as a product of matrices. A list of numbers is a table with one column, its transpose is one row, and a row times a column is one number:
 
 $$\begin{pmatrix}4&1&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+1\cdot16+2\cdot8=68$$
 
@@ -119,11 +119,11 @@ Two symmetric tables multiplied do not always give a symmetric one, because the 
 
 $$\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}0&2\\1&0\end{pmatrix}$$
 
-But one product is always symmetric, whatever table you begin with: the table times its own mirror image. In $(K^{\mathsf T}K)^{\mathsf T}$ the two factors change places and each is turned, and so $K^{\mathsf T}K$ comes out again. For the parcels it is
+But one product is always symmetric, whatever table you begin with: the mirror image of the table times the table itself. In $(K^{\mathsf T}K)^{\mathsf T}$ the two factors change places and each is turned, and so $K^{\mathsf T}K$ comes out again. For the parcels it is
 
 $$K^{\mathsf T}K=\begin{pmatrix}5&8\\8&29\end{pmatrix}$$
 
-Each number here is the dot product of two parcels. If we think of a parcel as an arrow, with as many steps in the direction "tea" as it has tins, then 5 and 29 are the squares of the lengths, and the 8 tells us the angle: its cosine is $\frac{8}{\sqrt5\,\sqrt{29}}$, which makes about $48^\circ$. If two parcels had no goods in common, there would be 0 instead of the 8, and the arrows would stand at a right angle. So this small table keeps all lengths and angles, and we shall need it when we look for the best answer to a question that has none.
+Each number here is the dot product of two parcels. If we think of a parcel as an arrow, with as many steps in the direction "tea" as it has tins, then 5 and 29 are the squares of the lengths, and the 8 tells us the angle. In Chapter 1 the cosine of an angle was the dot product divided by the two lengths. Here that is $\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66$, and the angle is about $48^\circ$. If two parcels had no goods in common, there would be 0 instead of the 8, and the arrows would stand at a right angle. So this small table keeps all lengths and angles, and we shall need it in Chapter 11, when we look for the best answer to a question that has none.
 
 ![Figure 6. The two parcels as arrows, drawn in the sheet of paper in which they both lie. The table of their dot products gives the lengths and the angle.](figs/06-en.svg)
 
@@ -160,7 +160,7 @@ Edmund had hoped to end the quarrel once and for all. He had ordered one large m
 >
 > **Not the inverse:** in general $A^{\mathsf T}$ does not undo $A$.
 
-The raised T is not a power. It says "turn the table over its diagonal". The dot between two lists means "multiply the pairs and add", and $\mathbf x$ and $\mathbf p$ can be read as the order and the prices.
+The raised T is not a power. It says "turn the table over its main diagonal". The dot between two lists means "multiply the pairs and add", and $\mathbf x$ and $\mathbf p$ can be read as the order and the prices.
 
 ## Alice's notebook
 
@@ -180,7 +180,7 @@ The raised T is not a power. It says "turn the table over its diagonal". The dot
 3. Oliver wants to split $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ into a symmetric table and one that changes all its signs in the mirror. Can he?
 
 ::: {.answers}
-**Answers.** 1. $\begin{pmatrix}1&3\\0&-1\\2&4\end{pmatrix}$. The numbers on the diagonal stay, that is 1 and $-1$. 2. Yes. Take $AA^{-1}=I$ and turn both sides. The order changes, and $I$ is its own mirror image, so $(A^{-1})^{\mathsf T}A^{\mathsf T}=I$. This says that the turned inverse undoes $A^{\mathsf T}$. If $A^{\mathsf T}=A$, it undoes $A$, and so it is $A^{-1}$ itself. 3. Yes. In the places with 4 and 2 he puts the mean 3 into the first table and the rest, 1 and $-1$, into the second: $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. On the diagonal of the second table there must be zeros, because only 0 is equal to its own opposite.
+**Answers.** 1. $\begin{pmatrix}1&3\\0&-1\\2&4\end{pmatrix}$. The numbers on the main diagonal stay, that is 1 and $-1$. 2. Yes. Take $AA^{-1}=I$ and turn both sides. The order changes, and $I$ is its own mirror image, so $(A^{-1})^{\mathsf T}A^{\mathsf T}=I$. This says that the turned inverse undoes $A^{\mathsf T}$. If $A^{\mathsf T}=A$, it undoes $A$, and so it is $A^{-1}$ itself. 3. Yes. In the places with 4 and 2 he puts the mean 3 into the first table and the rest, 1 and $-1$, into the second: $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. On the main diagonal of the second table there must be zeros, because only 0 is equal to its own opposite.
 :::
 
 ## History notes

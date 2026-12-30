@@ -5,7 +5,7 @@ form: 2
 
 Ông Edmund làm gì cũng làm hai lần, thành ra ông có hai thư ký. Họ ngồi chung một bàn, mặt đối mặt, ở giữa là một ngọn nến và một lọ mực. Mỗi người giữ một cuốn sổ, mà cả hai cuốn đều ghi về cùng hai gói hàng. Cửa hàng bán một loại gói nhỏ và một loại gói lớn. Ông coi kệ cần biết phải lấy bao nhiêu thứ từ mỗi kệ. Ông coi gói cần biết phải bỏ những gì vào mỗi gói.
 
-Khi Alice và Oliver đến trả chiếc hộp xì gà ông Edmund bỏ quên, hai ông thư ký đã không nói với nhau câu nào từ bữa sáng.
+Khi cô bé Alice và cậu bạn Oliver đến trả chiếc hộp xì gà ông Edmund bỏ quên, hai ông thư ký đã không nói với nhau câu nào từ bữa sáng.
 
 | Sổ của ông coi kệ | Gói nhỏ | Gói lớn |
 |---|---:|---:|
@@ -36,7 +36,7 @@ Bảng 3 hàng 2 cột thành bảng 2 hàng 3 cột. Chuyển vị hai lần th
 **Hai ông một ngọn nến**
 
 | Hai ông thư ký ngồi chung
-| Một bàn, một nến, một thùng mực đen.
+| Một bàn, một nến, cùng dùng mực đen.
 | Ông này viết dọc đã quen,
 | Ông kia ngang ngược lại khen mình tài.
 | Đếm trà, đếm nến, đếm hoài,
@@ -47,7 +47,7 @@ Bảng 3 hàng 2 cột thành bảng 2 hàng 3 cột. Chuyển vị hai lần th
 
 ## Bốn mươi mốt gói nhỏ
 
-Chỉ có thế thôi sao, một cái bảng xoay lại? Oliver nghĩ phải còn gì hơn nữa. Sổ của ông thứ nhất là một cỗ máy: đưa số gói vào thì ra số hàng cần lấy. Một đơn đặt 5 gói nhỏ và 2 gói lớn cho ra
+Chỉ có thế thôi sao, một cái bảng xoay lại? Oliver nghĩ phải còn gì hơn nữa. Sổ của ông thứ nhất là một cỗ máy: đưa số gói vào thì ra số món cần lấy. Một đơn đặt 5 gói nhỏ và 2 gói lớn cho ra
 
 $$\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}\begin{pmatrix}5\\2\end{pmatrix}=\begin{pmatrix}9\\16\\8\end{pmatrix}$$
 
@@ -55,9 +55,9 @@ tức là 9 hộp trà, 16 túi đường và 8 cây nến. Cuốn thứ hai th�
 
 Một tiếng sau, gói nhỏ chất đầy quầy, đầy cầu thang, và chất lên cả ông coi kệ. Tờ phiếu ghi 41 gói nhỏ và 98 gói lớn.
 
-![Hình 2. Đơn hàng đi qua bảng, rồi đi qua bảng chuyển vị. Nó không về được chỗ cũ.](figs/02-vi.svg)
+![Hình 2. Đơn hàng đi qua bảng, rồi đi qua bảng chuyển vị, mà không về được chỗ cũ.](figs/02-vi.svg)
 
-Sai ở đâu? Hãy xem số 41 từ đâu ra: $1\cdot9+2\cdot16+0\cdot8$. Nghĩa là lấy trà nhân với trà, đường nhân với đường. Muốn mở gói ra thì có ai đem hộp trà nhân với hộp trà bao giờ. Chuyển vị không xóa được việc gì cả. Nó chỉ cho hàng và cột đổi chỗ. Muốn có nghịch đảo thì trước hết bảng phải vuông, mà ngay cả khi bảng vuông, chuyển vị và nghịch đảo thường vẫn khác nhau: phép trượt sang phải được xóa bằng phép trượt sang trái, chứ không phải phép trượt lên trên.
+Sai ở đâu? Hãy xem số 41 từ đâu ra: $1\cdot9+2\cdot16+0\cdot8$. Nghĩa là lấy trà nhân với trà, đường nhân với đường. Muốn mở gói ra thì có ai đem hộp trà nhân với hộp trà bao giờ. Chuyển vị không xóa được việc gì cả, chỉ cho hàng và cột đổi chỗ. Muốn có nghịch đảo thì trước hết bảng phải vuông, mà ngay cả khi bảng vuông, chuyển vị và nghịch đảo thường vẫn khác nhau: phép trượt sang phải được xóa bằng phép trượt sang trái, chứ không phải phép trượt lên trên.
 
 ## Hàng đi ra, giá đi về
 
@@ -78,7 +78,7 @@ Bây giờ hóa đơn có hai cách tính.
 
 Không thể khác được. Hai ông cộng cùng một đống tiền. Một ông đi dọc theo các kệ, ông kia đi từ gói này sang gói khác.
 
-Một hóa đơn như thế là một **tích vô hướng**: nhân những số đi với nhau rồi cộng lại. Nhờ chuyển vị, ta viết được nó thành phép nhân ma trận. Một danh sách số là bảng có một cột, chuyển vị của nó là một hàng, và một hàng nhân một cột thì ra một số:
+Một hóa đơn như thế là một **tích vô hướng**, như ở Chương 1: nhân những số đi với nhau rồi cộng lại. Nhờ chuyển vị, ta viết được tích ấy thành phép nhân ma trận. Một danh sách số là bảng có một cột, chuyển vị thì thành một hàng, và một hàng nhân một cột thì ra một số:
 
 $$\begin{pmatrix}4&1&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+1\cdot16+2\cdot8=68$$
 
@@ -110,11 +110,11 @@ Oliver vẫn ngồi giữa đống gói hàng. Đến đây cậu chợt hiểu 
 | Cối xay | 3 | 0 | 4 |
 | Bến cảng | 5 | 4 | 0 |
 
-Đây là trang duy nhất họ chưa từng cãi nhau. Đường đi dài bao nhiêu thì đường về dài bấy nhiêu, nên soi gương cũng chẳng có gì thay đổi: $R^{\mathsf T}=R$. Ma trận như thế gọi là **ma trận đối xứng**. Nó phải vuông, nếu không thì chuyển vị xong đã khác kích thước. Giả sử bảng ghi thời gian đi bộ, mà cối xay lại nằm trên đồi, thì lúc lên lâu hơn lúc xuống, và hai ông lại có chuyện để cãi.
+Đây là trang duy nhất họ chưa từng cãi nhau. Đường đi dài bao nhiêu thì đường về dài bấy nhiêu, nên soi gương cũng chẳng có gì thay đổi: $R^{\mathsf T}=R$. Ma trận như thế gọi là **ma trận đối xứng**. Ma trận đối xứng phải vuông, nếu không thì chuyển vị xong đã khác kích thước. Giả sử bảng ghi thời gian đi bộ, mà cối xay lại nằm trên đồi, thì lúc lên lâu hơn lúc xuống, và hai ông lại có chuyện để cãi.
 
 ![Hình 5. Đường đi và đường về dài như nhau. Hai ô cùng màu là cùng một con đường.](figs/05-vi.svg)
 
-Nhân hai ma trận đối xứng thì chưa chắc được ma trận đối xứng, vì qua gương thứ tự bị đảo và $AB$ thành $BA$. Một phép kéo và một phép lật cho thấy điều đó:
+Nhân hai ma trận đối xứng thì chưa chắc được ma trận đối xứng, vì qua gương thứ tự bị đảo và $AB$ thành $BA$. Một phép kéo giãn và một phép lật cho thấy điều đó:
 
 $$\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}0&2\\1&0\end{pmatrix}$$
 
@@ -122,7 +122,7 @@ Nhưng có một tích lúc nào cũng đối xứng, dù bắt đầu từ bả
 
 $$K^{\mathsf T}K=\begin{pmatrix}5&8\\8&29\end{pmatrix}$$
 
-Mỗi số ở đây là tích vô hướng của hai gói. Hãy coi một gói là một mũi tên, có bao nhiêu hộp trà thì đi bấy nhiêu bước theo hướng "trà", đường và nến cũng thế. Khi ấy 5 và 29 là bình phương độ dài của hai mũi tên, còn số 8 cho biết góc giữa chúng: cô-sin của góc là $\frac{8}{\sqrt5\,\sqrt{29}}$, tức là khoảng $48^\circ$. Nếu hai gói không có món nào chung thì ở chỗ số 8 sẽ là số 0, và hai mũi tên vuông góc. Vậy cái bảng nhỏ này giữ được mọi độ dài và mọi góc. Ta sẽ cần đến nó khi đi tìm lời giải tốt nhất cho một bài toán không có lời giải.
+Mỗi số ở đây là tích vô hướng của hai gói. Hãy coi một gói là một mũi tên, có bao nhiêu hộp trà thì đi bấy nhiêu bước theo hướng "trà", đường và nến cũng thế. Khi ấy 5 và 29 là bình phương độ dài của hai mũi tên, còn số 8 cho biết góc giữa hai mũi tên. Ở Chương 1, cô-sin của góc bằng tích vô hướng chia cho hai độ dài. Ở đây là $\frac{8}{\sqrt5\,\sqrt{29}}\approx0{,}66$, nên góc khoảng $48^\circ$. Nếu hai gói không có món nào chung thì ở chỗ số 8 sẽ là số 0, và hai mũi tên vuông góc. Vậy cái bảng nhỏ này giữ được mọi độ dài và mọi góc. Ta sẽ cần đến bảng này ở Chương 11, khi đi tìm lời giải tốt nhất cho một bài toán không có lời giải.
 
 ![Hình 6. Hai gói hàng là hai mũi tên, vẽ trên tờ giấy chứa cả hai. Bảng các tích vô hướng cho biết độ dài và góc.](figs/06-vi.svg)
 
@@ -130,7 +130,7 @@ Mỗi số ở đây là tích vô hướng của hai gói. Hãy coi một gói 
 
 ![Hình 7. Từ hai cuốn sổ đến cái bảng giống hệt ảnh của mình trong gương.](figs/07-vi.svg)
 
-Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho hàng đi ra, một cuốn cho giá đi về. Ở những nơi lớn hơn nhiều cũng thế. Khi một chương trình máy tính học, các con số chạy tới qua những ma trận của nó, còn phần sửa sai chạy lui qua các ma trận chuyển vị.
+Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho hàng đi ra, một cuốn cho giá đi về. Ở những nơi lớn hơn nhiều cũng thế. Khi một chương trình máy tính học, các con số chạy tới qua các ma trận, còn phần sửa sai chạy lui qua các ma trận chuyển vị.
 
 ::: {.verse}
 **Sáu mươi tám đồng xu**
@@ -146,7 +146,7 @@ Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho h�
 | Buồn thiu cả hai bên.
 :::
 
-Ông Edmund muốn dứt điểm chuyện cãi vã này. Ông đã đặt làm một cỗ máy lớn, làm luôn việc của cả hai thư ký lẫn cái cân. Ngay chiều hôm ấy, xe chở nó đến, và Alice với Oliver đi theo xe về nhà kho gạch đỏ, nơi các cỗ máy ở. Cỗ máy rộng hơn cửa. Phải làm sao với một ma trận không lọt qua cửa?
+Ông Edmund muốn dứt điểm chuyện cãi vã này. Ông đã đặt làm một cỗ máy lớn, làm luôn việc của cả hai thư ký lẫn cái cân. Ngay chiều hôm ấy, xe chở máy đến, và Alice với Oliver đi theo xe về nhà kho gạch đỏ, nơi các cỗ máy ở. Cỗ máy rộng hơn cửa. Phải làm sao với một ma trận không lọt qua cửa?
 
 ## Bí mật toán học
 
@@ -176,11 +176,11 @@ Chữ T viết trên cao không phải là số mũ. Chữ ấy bảo ta lật b
 ## Thử nghĩ xem
 
 1. Hãy viết ma trận chuyển vị của $\begin{pmatrix}1&0&2\\3&-1&4\end{pmatrix}$. Những số nào ở yên?
-2. Cỗ máy $\begin{pmatrix}2&1\\1&1\end{pmatrix}$ đối xứng, và nghịch đảo của nó là $\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$ cũng đối xứng. Có phải ma trận đối xứng khả nghịch nào cũng vậy không?
+2. Cỗ máy $\begin{pmatrix}2&1\\1&1\end{pmatrix}$ đối xứng, và ma trận nghịch đảo là $\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$ cũng đối xứng. Có phải ma trận đối xứng khả nghịch nào cũng vậy không?
 3. Oliver muốn tách $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ thành tổng của một bảng đối xứng và một bảng mà khi chuyển vị thì mọi số đổi dấu. Có làm được không?
 
 ::: {.answers}
-**Đáp án.** 1. $\begin{pmatrix}1&3\\0&-1\\2&4\end{pmatrix}$. Các số trên đường chéo chính ở yên, đó là 1 và $-1$. 2. Phải. Lấy $AA^{-1}=I$ rồi chuyển vị cả hai vế. Thứ tự bị đảo, còn $I$ đối xứng, nên $(A^{-1})^{\mathsf T}A^{\mathsf T}=I$. Nghĩa là chuyển vị của nghịch đảo xóa được việc của $A^{\mathsf T}$. Nếu $A^{\mathsf T}=A$ thì nó xóa được việc của $A$, vậy nó chính là $A^{-1}$. 3. Được. Ở hai ô có số 4 và 2, bảng thứ nhất nhận số trung bình là 3, bảng thứ hai nhận phần còn lại là 1 và $-1$: $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. Trên đường chéo chính của bảng thứ hai phải là số 0, vì chỉ số 0 mới bằng số đối của chính nó.
+**Đáp án.** 1. $\begin{pmatrix}1&3\\0&-1\\2&4\end{pmatrix}$. Các số trên đường chéo chính ở yên, đó là 1 và $-1$. 2. Phải. Lấy $AA^{-1}=I$ rồi chuyển vị cả hai vế. Thứ tự bị đảo, còn $I$ đối xứng, nên $(A^{-1})^{\mathsf T}A^{\mathsf T}=I$. Nghĩa là chuyển vị của nghịch đảo xóa được việc của $A^{\mathsf T}$. Nếu $A^{\mathsf T}=A$ thì ma trận này xóa được việc của $A$, vậy chính là $A^{-1}$. 3. Được. Ở hai ô có số 4 và 2, bảng thứ nhất nhận số trung bình là 3, bảng thứ hai nhận phần còn lại là 1 và $-1$: $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. Trên đường chéo chính của bảng thứ hai phải là số 0, vì chỉ số 0 mới bằng số đối của chính nó.
 :::
 
 ## Ghi chú lịch sử

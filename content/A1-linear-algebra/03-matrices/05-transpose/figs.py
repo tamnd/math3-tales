@@ -22,7 +22,7 @@ TEXT = {
                 'Two arrows with the lengths root of 5 and root of 29 and an angle of about 48 degrees',
                 'Six steps: two books, not a way back, goods and prices, a product, symmetric, K turned times K']),
     'vi': dict(
-        goods=['trà', 'đường', 'nến'], parcels=['nhỏ', 'lớn'], mirror='đường chéo chính', order='đơn hàng', things='món hàng', home='không phải (5; 2)', ask='số gói?',
+        goods=['trà', 'đường', 'nến'], parcels=['nhỏ', 'lớn'], mirror='đường chéo chính', order='đơn hàng', things='món hàng', home='không phải (5, 2)', ask='số gói?',
         through=['qua K', 'qua Kᵀ'], order_l='số gói', goods_l='số món hàng', price_g='giá món hàng', price_p='giá gói',
         bill='hóa đơn: 68 đồng xu', both=['K', 'Kᵀ'], price='giá tiền', large='gói lớn', before='trước', after='sau khi chuyển vị', places=['làng', 'cối xay', 'bến cảng'], km='km',
         small_a='gói nhỏ', large_a='gói lớn',
@@ -90,7 +90,7 @@ def bills(t, num):
     def slip(x, y, m, word, colour):
         s.rect(x, y, 176, 62, colour, colour, 1.5, r=6, opacity=.18)
         s.text(x + 88, y + 25, word, size=15, bold=True)
-        s.text(x + 88, y + 50, '(' + ('; ' if ',' in num(.5) else ', ').join(num(v[0]) for v in m) + ')', size=18)
+        s.text(x + 88, y + 50, '(' + ', '.join(num(v[0]) for v in m) + ')', size=18)
 
     slip(24, 30, ORDER, t['order_l'], BLUE)
     slip(500, 30, GOODS, t['goods_l'], BLUE)
