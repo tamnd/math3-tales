@@ -1,222 +1,194 @@
 ---
 title: The Numbers That Are Their Own Sum
+form: 2
+quote: "I have been polished every morning since the office was opened. I should like to be leaned on, at least once."
+by: "A window at the end of the corridor"
 ---
 
-::: sofar
-**The story so far.** Alice needs a paper from the Office of Divisors, so that the fifth hill hears the bells of the other hills. Her form for the number 12 has seven lines, and four of them are filled in, because one may ask the parts of a number alone if they are strangers. Line five is next: *Is it its own sum?* Two windows belong to it, one for even numbers and one for odd. At the window for odd numbers there has never been a light. Now, on Tuesday evening, a lamp burns there, and a woman in her Sunday dress asks Oliver for a moment of his time.
+At the end of the corridor there is a window that has never been used, and it is the cleanest window in the office. The registrar polishes it herself, every morning, with a soft cloth. A small plate on the glass says: ODD AND PERFECT.
+
+Alice asked who comes to this window. Nobody, whispered the registrar. Nobody had come yesterday either. But one could not know, and it would be most embarrassing if somebody came and the glass was dusty.
+
+![Figure 1. The window at the end of the corridor. The plate says for whom it is kept.](figs/01-en.svg)
+
+The two friends had come because of the number 28. All its smaller divisors together had made 28 again, and Alice wanted to know who else can do this.
+
+## A pair of scales
+
+The clerk at the second counter lent them a pair of scales. The visitor sits down in the left pan. Into the right pan go all its **smaller divisors**, that is, all its divisors except the number itself. Then one looks which side goes down.
+
+![Figure 2. Three visitors on the scales. On the left the number, on the right its smaller divisors.](figs/02-en.svg)
+
+| Visitor | Smaller divisors | Together | Name |
+|---:|---|---:|---|
+| 10 | 1, 2, 5 | 8 | deficient |
+| 12 | 1, 2, 3, 4, 6 | 16 | abundant |
+| 6 | 1, 2, 3 | 6 | **perfect** |
+| 28 | 1, 2, 4, 7, 14 | 28 | **perfect** |
+
+If the right pan is lighter, the number is **deficient**. If it is heavier, the number is **abundant**. If the scales stand level, it is a **perfect number**. In the language of the second counter, which adds up all divisors and the number itself as well, a number $n$ is perfect if $\sigma(n)=2n$.
+
+## Four names on the wall
+
+By the evening Oliver had weighed a great many numbers. A computer in the corner had weighed all the others up to ten thousand, and exactly four of them were perfect: 6, 28, 496 and 8128. He wrote them on the wall, one below the other, stepped back, and saw a law.
+
+The first has one digit, the second two, the third three, the fourth four. And at the end they have 6, 8, 6, 8, like a pair of feet that walk. So the fifth perfect number has five digits and ends in 6. Oliver did not wait for it to come. He made a chair for it.
+
+::: {.verse}
+**The Chair for Number Five**
+
+| He built a strong and handsome chair
+|     For digits, up to five,
+| And put a plate of biscuits there
+|     For when it should arrive.
+|
+| "The first had one, the second two,
+|     The third and fourth kept score.
+| So five it is. It must be true!"
+|     He listened at the door.
+|
+| It came at last. The hour was late.
+|     It wiped its muddy shoes.
+| It had not five of them, but eight,
+|     And brought him dreadful news:
+|
+| "My cousin has not six, but ten,
+|     And ends like me," it said.
+| So Oliver sat down just then
+|     On his own chair instead.
 :::
 
-"Me?" said Oliver.
+| Place in the list | Perfect number | Digits | Last digit |
+|---:|---:|---:|---:|
+| 1 to 4 | 6, 28, 496, 8128 | 1, 2, 3, 4 | 6, 8, 6, 8 |
+| 5 | 33,550,336 | 8, not 5 | 6 |
+| 6 | 8,589,869,056 | 10, not 6 | 6, not 8 |
 
-"You are odd," said the woman. She opened a big book, and dust came out of it like flour. "361. Please say what goes into you. Without yourself."
+Four cases had agreed, and that proved nothing. Alice wanted a reason, and so she looked into the suitcases.
 
-"One," said Oliver. "And nineteen."
+## What is in a perfect suitcase
 
-"Twenty." She wrote it down slowly, and she took great care over the nought. "And you need 361. That's too little." She looked at the line for a long time. "That's the first entry in eighteen years," she said.
+| Number | Its 2s | The other block |
+|---:|---|---|
+| 6 | 2 | $3=4-1$ |
+| 28 | 2, 2 | $7=8-1$ |
+| 496 | 2, 2, 2, 2 | $31=32-1$ |
+| 8128 | six of them | $127=128-1$ |
 
-"But odd ones come here all the time!" said Alice. "5,035 was odd. The 19 and the 53 are too."
+Some 2s, and one single prime. And this prime is always one less than a number of the row 2, 4, 8, 16, 32, ... Why should this make the scales level? Alice laid out the smaller divisors of 28 as wooden bars. The first ones, without the 7, are 1, 2 and 4. Then come the ones with the 7, which are 7 and 14.
 
-"They go to my colleague." She nodded to the left, where the shutter was down. "He writes *too little* on the form and doesn't count. Odd ones are always too small, he says, and it saves ink. So I sat in the dark, and at some time I stopped bringing my sandwiches." She blew over the page. "But on Monday I heard through the wall that somebody had put his arm in the drum and *chosen* an odd number. On purpose. So I ironed the dress."
+![Figure 3. The bars of 28. The first three make 7. Each grey bar holds everything that was laid before it, and the next divisor is just as long.](figs/03-en.svg)
 
-Oliver looked at his tag. He sat up a little straighter behind it.
+The three small bars together are $1+2+4=7$. From the last tale we know why: such a row is always one less than the next number in it, and the next number would be 8. And now the 7 comes, which is as long as everything so far. Together they make 14. Now the 14 comes, again as long as everything so far, and together they make 28. Each new divisor doubles what is there, and the last doubling ends at the visitor itself.
 
-## Eight times too little
+With 496 it is the same: $1+2+4+8+16=31$, then 31 comes, and then it goes 62, 124, 248, 496. The other prime must have exactly the size of the small bars together. If the small bars are $1,2,4,\ldots,2^{k-1}$, which are $k$ bars, they make $2^k-1$. More than 2,000 years ago the Greek Euclid wrote down the recipe: if $2^k-1$ is a prime, then
 
-On Wednesday, day 31, the board in the hall said *DAY 5,037*, and both windows were open.
+$$2^{k-1}\cdot(2^k-1)\quad\text{is perfect.}$$
 
-At the left one hung four pictures in gold frames, 6, 28, 496 and 8,128. "Those are the ones who are their own sum," said the clerk for the even numbers. He was very proud of them. "If you add up what goes into 6 and leave out 6 itself, you get 1 and 2 and 3. And that's 6! Not too little, not too much. People have known these four for two thousand years." He dealt with Alice in passing. "Twelve? One, two, three, four, six is 16. Too much. *No.* Next, please."
+## Where the chain breaks
 
-Line five was filled in. Alice could have gone.
+Between 7 and 31 one step has been left out. After $1+2+4$ comes $1+2+4+8=15$, and $8\cdot15=120$. Is 120 not perfect? The chain runs without trouble: 15, 30, 60, 120. Oliver put it on the scales, and the right pan hit the table.
 
-But at the right window hung a frame too, just as golden. There was glass in it, and behind the glass there was nothing but grey cardboard.
+![Figure 4. The smaller divisors of 120. The grey ones already make 120. The orange ones exist only because 15 is not a prime.](figs/04-en.svg)
 
-"And who belongs in there?" she asked.
+The bars of the chain were all there. But 15 is $3\cdot5$, so the suitcase can pack more bags: 3, 5, 6, 10 and so on up to 40. They bring another 120, and the right pan is twice as heavy as the left. A prime has no smaller bags except 1. So the second block must be a prime, or the recipe fails.
 
-"An odd one that's its own sum," said the woman. "If there is one."
+So for which $k$ is $2^k-1$ a prime? If $k$ is not a prime, there is no hope. For $k=6$ the row 32, 16, 8, 4, 2, 1 can be cut into groups of two. Each group is 3 times something, and so the whole row is 3 times something. Groups of three would give 7 times something. In general, if $k$ is made of equal groups, then the sum of one group divides the whole.
 
-On that Wednesday, strange to say, only odd visitors came. The tea girl was there with her 1, then a 3, a 23, a 69, a 73, a 219, a 1,679 and, with a new hat, the 5,037. She sent none of them to the left. For the first time in eighteen years there was a queue at the right window, and the registrar came in her felt slippers and looked at it.
+![Figure 5. Six numbers in groups. Because 6 is 2 · 3 and 3 · 2, the number 63 is divided by 3 and by 7.](figs/05-en.svg)
 
-The woman counted. The 3 had only the 1. The 69 had 27. The 219 had 77. The 5,037 took off the hat for it, and it was 2,067, and that was not even half.
+Is $2^k-1$ a prime for every prime $k$? Oliver had learned from his chair, and he tried it first.
 
-"Too little," she wrote, eight times in all.
+![Figure 6. The numbers k from 2 to 13 and below them 2 multiplied by itself k times, less 1. A tick marks a prime.](figs/06-en.svg)
 
-"I think your colleague is right, though," said Alice carefully. She did not like to say it. "An odd number has no half. The half is the best part! It's the biggest piece one can have. Without that it can never be enough."
+For 2, 3, 5 and 7 it works, and these are the four names on the wall. For 11 it does not: $2^{11}-1=2047=23\cdot89$. For 13 it works again, and gives the visitor with the eight muddy shoes. Primes of the form $2^k-1$ are called **Mersenne primes**. Each one brings a perfect number with it.
 
-"I've heard that for eighteen years," said the woman. "Would you bet on it?"
+## No other even ones
 
-"What about?"
+Is there perhaps a second recipe for even perfect numbers? Leonhard Euler proved that there is none. Begin with one case. Look for a perfect number with exactly two blocks 2 in its suitcase. It is $4\cdot m$, and $m$ is odd.
 
-"Whoever loses cleans the glass."
+The numbers 4 and $m$ are strangers, because $m$ is odd, and the second counter allows a cut between strangers. The divisors 1, 2 and 4 make 7. So the sum of all divisors of $4m$ is $7\cdot\sigma(m)$. If the number is perfect, this must be twice $4m$, which is $8m$. So $7\cdot\sigma(m)=8\cdot m$. The left side can be divided by 7. The numbers 7 and 8 have no common prime, so the 8 is of no help, and $m$ itself can be divided by 7. Write $m=7c$. Then $\sigma(m)=8c$.
 
-Alice looked at the empty frame. The dust on it was as thick as felt. "All right," she said.
+![Figure 7. All bags of m together have the length 8c. The bag 7c and the bag c fill it.](figs/07-en.svg)
 
-![Figure 1. The fifth counter on Wednesday. On the left hang 6, 28, 496 and 8,128. On the right the frame is empty, and it has been waiting for a long time.](figs/1-frames.svg)
+Now look at the bags of $m$. One is $m=7c$ itself, and another is $c$. These two alone make $8c$, and that is the whole sum. So there is no third bag. But the bag 1 is always there. Therefore $c$ is 1, and $m$ is 7. The number is 28, and there is no other with two blocks 2.
 
-## What the four have in common
+With three blocks 2 the numbers 7 and 8 become 15 and 16. The number 15 is not a prime, but it has no prime in common with 16, since neighbours never have one. So $m$ can be divided by 15, and as before the bags $15c$ and $c$ fill the pan. That gives $c=1$ and $m=15$, with no bags except 1 and 15. But then 15 would have to be a prime, and it is not. So no perfect number has exactly three blocks 2. For every other count, $2^k-1$ and $2^k$ stand in the place of 7 and 8. Each time $m$ comes out as $2^k-1$, and it has only two bags, so it must be a prime. Euclid's recipe gives all the even ones.
 
-Meanwhile Oliver was standing at the left window with his nose almost on the glass. He was not interested in the empty frame. He wanted a fifth picture.
+## The clean window
 
-"May I turn them round?" he asked.
+And the odd ones? One could think that odd numbers are too light, since they lack the large divisor $n/2$. For a long way it looks like this. All odd numbers up to 943 are deficient. Then comes $945=3\cdot3\cdot3\cdot5\cdot7$, and its smaller divisors weigh 975. So an odd number can be too light, and it can be too heavy. Whether one can be just right, nobody knows. Up to the year 2026 nobody has found an odd perfect number and nobody has proved that there is none. If there is one, it has more than 2200 digits. The registrar was told this, nodded, and breathed on the glass.
 
-The clerk for the even numbers made a face as if somebody had asked him to turn his grandmother round. But he did it. On the backs were the lines that are on each tag.
+Nobody knows either whether the even perfect numbers ever end. For each Mersenne prime there is one, and at the end of 2026 people know 52 of those.
 
-*6 is 2 · 3. 28 is 2 · 2 · 7. 496 is 2 · 2 · 2 · 2 · 31. 8,128 is 2 · 2 · 2 · 2 · 2 · 2 · 127.*
+The Mersenne primes have a use of their own. The numbers $2^k-1$ can be tested for being a prime much faster than other numbers of the same length. So the largest prime that anybody knows is one of them, and the search for the next one keeps the computers of thousands of volunteers busy at night.
 
-"First only twos," said Oliver, "and then one stranger. Two and 3. Four and 7. Sixteen and 31." He went quite still. "They're nearly *double*! Twice two is four, less one is three. Twice four is eight, less one is seven. Twice 16 is 32, less one is 31. It's always the next one of the doubles, and one is missing."
+## The road so far
 
-"Why is one missing?" asked the professor behind his newspaper.
+![Figure 8. From the scales to the window that nobody has ever used.](figs/08-en.svg)
 
-"Because..." Oliver did not know. He took a sheet of squared paper and drew the 28, four rows of seven squares, and coloured in who was there. One square for the 1, two for the 2, four for the 4. "That's the first row," he said. "It's *full*. One and two and four are seven. That's why there's one missing! If you add up the doubles from the start, you always come out one short of the next." Now it went by itself. The 7 filled the second row. Two rows were full, and the 14 is two rows. "It doubles and doubles, and then it's finished. Nothing left over, nothing missing. It *has* to be right!"
+In the evening the clerk of the second counter hummed while he put the bars away. It was a song about work, and he sang it under his breath, as was the rule:
 
-![Figure 2. 6, 28 and 496 as rectangles. The doubles fill the first row. The stranger fills the second, and after that each new divisor is as large as all the rows above it.](figs/2-rows.svg)
+::: {.verse}
+**The Song of the Scales**
 
-"Then make me a fifth one," said the clerk. His voice was a little hoarse.
-
-Oliver looked at his list. "Between 4 and 16 they've left out the 8! Eight times 15. That's 120."
-
-The clerk counted it. He counted it twice. "240," he said. "Exactly double. That's much too much, young man."
-
-"But the rectangle is full! One, two, four, eight, fifteen, thirty, sixty..."
-
-"And the 3?" asked Alice from the other window. "And the 5?"
-
-Oliver groaned. The 15 was not one stranger. The 15 was two, a 3 and a 5 under one coat, and they had brought all their relations with them. "It has to be a *prime*," he said. "Sixty-three isn't one either. 127 is, that's hanging there already. 255 isn't..."
-
-He came as far as 8,191. There he went over to the first counter. "Does anything go into that?" he asked.
-
-It was the best question that anybody had put to the first clerk for years. He was allowed to try them all, up to 90. At half past eleven he put down his pen, and he shone. "Nothing," he said.
-
-"Then it's 4,096 times 8,191!" cried Oliver. "And that's..."
-
-"33,550,336," said the clerk of the second counter, who had been waiting for it.
-
-"For that one," said the clerk for the even numbers, and he blew his nose, "I shall need a wider frame."
-
-## The bet
-
-"Does that work without twos as well?" asked the woman at the right window.
-
-Oliver tried it. He tried it with threes, one and three and nine, and that is 13, and it does not fit anywhere. "With twos the first row fills up by itself," he said at last. "With the others there's always a gap. I haven't got a recipe for you. I'm sorry."
-
-"I've got one for *too little*," said Alice. She had been writing all the while. She really wanted to win, but she wanted to win properly, and so she had looked for the odd number that is hardest to beat. "If it's only the 3, there's just 1. You have to take small ones, because they give big pieces. And different ones! The 15 has 9 already. 45 has 33. With the 7 in it, 105, it's 87. And look, three times that, 315! It comes to 309. Only six are missing. It gets closer and closer. But it never gets there."
-
-"Never?" asked the professor.
-
-Before you read on, try it for yourself. The line of 315 is *3 · 3 · 5 · 7*. What would you put in to get a little more? The rule from yesterday helps: ask the parts alone, and multiply.
-
-Alice looked at the 315. She looked at the three threes that she had already used, and there were only two of them. *I could put in one more*, she thought, and then she thought that she would rather not. But it was no use. It was standing there.
-
-"27 and 5 and 7," she said quietly. "That's 945. The 27 has 40, the 5 has 6, the 7 has 8. That's 1,920. Then I take away the number itself..." She calculated it a second time, on the back of the sheet.
-
-"Well?" asked the woman.
-
-"975," said Alice. "That's 30 too *much*."
-
-It was so quiet that one could hear the lamp.
-
-"And it's odd," said Alice. "It has no half. It has a third and a fifth and a seventh and a ninth, and all together that's more than enough." She put the pencil down. "I was wrong. And your colleague is too."
-
-The woman in the Sunday dress took hold of the edge of the counter. Then she wrote it in the big book, underneath Oliver's twenty. *945. Too much.* She pressed so hard that one can still see it three pages later.
-
-"I'll fetch a cloth," said Alice.
-
-![Figure 3. How far the odd numbers fill their glass. 315 has only six too few. 945 runs over.](figs/3-glasses.svg)
-
-::: {.play #empty-frame}
-![](figs/play-still.svg)
-
-**Who fits in the frame?** Put primes into the bag and take them out again. They are multiplied, and the coloured bar shows what the smaller divisors add up to. Find at least three numbers that are their own sum. Find an odd number that is too much. And then try to fill the empty frame. On paper you need the rule from tale 5.2: ask the parts, multiply, and take away the number itself.
+| When the one and the two and the four stand in line,
+| Then the seven comes in and says, "This half is mine."
+| And the heap is made double, and doubled once more,
+| Till the pans hang as still as a key in a door.
+|
+| But if fifteen walks in with a three up his sleeve
+| And a five in his boot, you had better not leave:
+| He will scatter small change on the pan by the ton,
+| And your balance is over before it's begun.
+|
+| And the window is clean, and the window is wide,
+| And there's nobody, nobody, standing outside.
 :::
+
+Then he closed the book of the second counter and carried it to a room behind the scales. Through the crack of the door Alice saw shelves up to the ceiling. The book went into a gap between two others, which were much thinner, and the three of them seemed to belong together. Where do the books come from?
 
 ## The mathematical secret
 
-A number $n$ is called **perfect** if its divisors without $n$ add up to $n$, so if $\sigma(n)=2n$. If the sum is smaller, $n$ is **deficient**, and if it is larger, $n$ is **abundant**.
+> **Definition.** A positive integer $n$ is **perfect** if $\sigma(n)=2n$, **abundant** if $\sigma(n)>2n$, and **deficient** if $\sigma(n)<2n$.
+>
+> **Theorem (Euclid and Euler).** An even number $n$ is perfect if and only if
+>
+> $$n=2^{k-1}(2^k-1)\quad\text{and }2^k-1\text{ is a prime.}$$
+>
+> **Mersenne primes.** If $2^k-1$ is a prime, then $k$ is a prime. The converse is false: $2^{11}-1=23\cdot89$.
+>
+> **Open questions (2026).** Is there an odd perfect number? Are there infinitely many Mersenne primes?
 
-**Euclid's recipe.** If $q=2^p-1$ is prime, then $n=2^{p-1}q$ is perfect. The parts are strangers, so we may ask them alone:
+How to read the signs: $\sigma(n)$ is the sum of all divisors of $n$ and includes $n$ itself, so $\sigma(n)-n$ is what lies in the right pan. "If and only if" says two things: each number of this form is perfect, and each even perfect number has this form. The converse of a sentence is the sentence with its two parts exchanged.
 
-$$\sigma(n)=\sigma(2^{p-1})\,\sigma(q)=(2^p-1)(q+1)=q\cdot 2^p=2n.$$
+## Alice's notebook
 
-**Euler's answer.** There are no other even ones. Let $n=2^{k-1}m$ be perfect, with $k\ge2$ and $m$ odd. Then $(2^k-1)\,\sigma(m)=2^km$. So $2^k-1$ divides $m$, say $m=(2^k-1)c$, and it follows that $\sigma(m)=2^kc=m+c$. But $m$ and $c$ are two divisors of $m$ already. There is no room for a third one. So $m$ is a prime and $c=1$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Perfect, abundant, deficient | Three pairs of scales | Sort numbers by their divisors |
+| Euclid's recipe | A bar as long as all bars before it | Make perfect numbers |
+| The prime is needed | The orange bars of 120 | Know when the recipe fails |
+| $k$ must be a prime | Six numbers in equal groups | Save useless tests |
+| Euler's theorem | Two bags fill the pan | Know that no even one is missing |
+| Odd perfect numbers | A clean window | Remember what nobody knows |
 
-Primes of the form $2^p-1$ are called **Mersenne primes**. For that $p$ must be prime itself, but this is not enough: $2^{11}-1=2047=23\cdot89$. So whoever finds a new Mersenne prime has found a new perfect number. Whether they ever stop, nobody knows. And whether there is an odd perfect number, nobody knows either.
+## Think about it
 
-## Try it at home: a rectangle that fills itself
+1. The numbers 2, 4, 8, 16, 32 are never perfect. How much is missing in the right pan, and why always the same?
+2. Weigh 12, 18, 24 and 30. All are multiples of 6 that are larger than 6. Why is each of them too heavy?
+3. For $k=9$, find a divisor of $2^9-1=511$ without trying numbers one after the other.
 
-Take squared paper and draw a rectangle of 4 rows with 7 squares. Colour in the divisors of 28 one after another, 1, 2, 4, 7 and 14, each in its own colour. It comes out exactly. Now draw 8 rows with 15 squares, that is 120. Put in 1, 2, 4, 8, 15, 30 and 60. It is full again! But 3, 5, 6, 10, 12, 20, 24 and 40 are standing outside, and they want to come in too. How much is that, all together?
-
-## Puzzles
-
-1. Too little, too much or just right: 8, 20 and 70?
-2. After 64 times 127, Oliver's list goes on with 128 times 255, then 256 times 511, then 512 times 1,023. None of the three gets a frame. Find for each large part a number that goes into it.
-3. The visitors 220 and 284 always come together. Neither is its own sum. Add up what goes into each of them, without itself. What do you notice?
-
-::: answers
-**1.** 8 has 7, too little by one. 20 has 22, and 70 has 74, both too much. **2.** 3 goes into 255 and into 1,023, and 7 goes into 511. **3.** 220 has 284, and 284 has 220. Each is the sum of the other. Such pairs are called amicable, and these two are the smallest.
+::: {.answers}
+**Answers.** 1. Always 1. The smaller divisors of 32 are $1+2+4+8+16=31$, and such a row is one less than the next number. 2. If $n=6c$, then $n/2$, $n/3$ and $n/6$ are smaller divisors of $n$, and $\frac12+\frac13+\frac16=1$, so these three already make $n$. As $c$ is larger than 1, the divisor 1 is a further one, and the pan goes down. 3. 9 is three groups of three, so the sum of one group, $4+2+1=7$, divides 511. And $511=7\cdot73$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Oliver found in one morning what Euclid wrote down around 300 BC, but he had four pictures to look at, and somebody had hung them up for him. That there are no other even ones took until Euler, about two thousand years. And a day's search says little. Up to 2,000 no odd number fits. With computers people have come very much further, and what they know is on one of the cards.
+**Ten mouths and three lines of teeth.** Around the year 100, Nicomachus of Gerasa wrote a book about numbers. For him, abundant numbers were like an animal with ten mouths or nine lips and three lines of teeth, and deficient ones like an animal with a single eye. The perfect ones stood in the middle, where he found virtue and beauty. He also said, without any proof, that the perfect numbers end in 6 and 8 in turn, and that there is one with each number of digits. He knew four of them. For many centuries people took his word for it. Euclid, about 400 years before him, had proved what he wrote about the perfect numbers.
 
-## On the landing
+*Source: MacTutor History of Mathematics, J. J. O'Connor and E. F. Robertson, "Perfect numbers".*
 
-"If 315 is too little and 945 is too much," said Oliver at noon, "then there must be one *in between* that's just right!"
+**A prime with 41,024,320 digits.** On 12 October 2024 a computer of the search project GIMPS found that $2^{136279841}-1$ is a prime. The man behind it was Luke Durant. Before this, the largest known primes had been found by ordinary home computers for 28 years. This one was found with graphics processors. It gives a perfect number of more than 82 million digits.
 
-"Must there?" asked the professor.
-
-They wanted to know. The eight visitors stayed, although they could have gone home. Each one got a sheet with a hundred and twenty-five odd numbers, and the woman showed them how to ask the parts. By five o'clock they had all of them up to 2,000. Two were too much, 945 and 1,575. The 1,155 had six too few, just like the 315. All the others were further off, but for a few very small ones. Nobody was just right.
-
-At six the second bell rang on its hill, and the sixth one too. Alice stood with her ear on the shutter and a cloth in her hand, and she heard neither.
-
-Then she cleaned the glass. She did it properly, the corners too. When she had finished, the grey cardboard behind it looked almost new.
-
-"Well?" asked the woman. "What shall I write in the book? The registrar wants an answer for each window."
-
-"That there isn't one," said Oliver. He was tired.
-
-"We don't know that," said Alice. "We know that there isn't one up to 2,000. I said *never* once today already." She folded the cloth. "Please write that we've looked, and that we don't know."
-
-The woman looked at her for a while. "Eighteen years ago somebody said to me, there is none, and turned off the light," she said. "He wanted his supper." She took her pen, and she did not write it in the book. She wrote it on the grey cardboard, in her best hand, and then she put the glass over it again.
-
-::: verse
-| Nobody hangs here. That is so
-| because we looked and do not know.
-| We don't say *never*, don't say *soon*.
-| The lamp is lit each afternoon.
-:::
-
-"Whoever says a thing like that can go in with the books," she said. "He won't put anything in there that isn't true." She felt under her collar and brought out a key on a string. "You're looking for the one that's gone, aren't you? The one of the seventh counter. I haven't got it. But I know who stood next to it on the shelf."
-
-Behind the empty frame, in the wall, there was a keyhole.
-
-![Figure 4. Wednesday evening. The glass is clean, and behind the frame there is a door.](figs/4-door.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Ten tongues and nine lips**
-
-Around the year 100, Nicomachus wrote a textbook on numbers that was read for centuries. A number whose parts add up to too much was a monster to him, "just as if an animal should be created with too many parts or limbs, with 10 tongues, as the poet says, and 10 mouths, or with 9 lips, or 3 rows of teeth, or 100 hands". His first example of such a monster is 12, the number of Alice. In between stood the perfect ones, and he named four of them: 6, 28, 496 and 8,128.
-
-*Source: Nicomachus, "Introduction to Arithmetic", book I, chapter 14, quoted in Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", entries "abundant number" and "perfect number".*
-:::
-
-::: card
-**Nobody knows yet · What we know about the empty frame**
-
-No odd perfect number has ever been found, and nobody has shown that there is none. But one can prove things about somebody whom one has never met. Pascal Ochem and Michaël Rao let computers go through an enormous tree of cases. The result: if there is one, it is larger than 10 to the power of 1,500, so it has more than 1,500 digits. And at least 101 primes must stand on the back of its tag, where equal ones are counted each time. Since then, they write, they have pushed the first number to 2,200.
-
-*Source: Pascal Ochem, web page "Odd perfect numbers", LIRMM Montpellier, on his work with Michaël Rao.*
-:::
-
-::: links
-**Next tale:** 5.4, *Two Books, One Product*, where two books are mixed and a third comes out that was there already.
-
-**Look back:** 5.2, *Ask the Parts, Then Multiply*, where one learns to ask the parts alone, and T1 3.3, *Two Special Gates*, where a card tells of the doubles that are one short.
-
-**A postcard from the station D12** (Algorithms): *"Dear Oliver, our machine has tried odd numbers since breakfast. It says nothing, and that is not an answer. We oil it and go on. Edmund & Sons, Calculating Machine Branch."*
-
-**In the Math3 Handbook:** T1, section 5.3, definition `def:arf-perfect`, theorem `thm:arf-euclid-euler` and proposition `prop:arf-mersenne-prime-exponent`.
-:::
+*Sources: Great Internet Mersenne Prime Search, "52nd Known Mersenne Prime Discovered", 21 October 2024, and "List of Known Mersenne Prime Numbers"; P. Ochem, "Odd perfect numbers", LIRMM, for the bound of 2200 digits.*

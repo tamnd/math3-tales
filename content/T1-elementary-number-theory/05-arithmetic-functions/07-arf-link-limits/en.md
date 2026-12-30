@@ -1,218 +1,174 @@
 ---
 title: What Happens in the Long Run
+form: 2
+quote: "I was invited for one day in 5039. I came, I had my tea, and nobody had kept a biscuit."
+by: "The number 5039, in the visitors' book"
 ---
 
-::: sofar
-**The story so far.** The lost book must be written again, all hundred pages. It needs 482 lines, and the one bottle of ink is enough for 500. Oliver found that out on the floor of the hall, with sugar. What they still need is a quiet day, because from nine o'clock on people stand at all the counters. The tea girl says that tomorrow there will be one. She will only wash two cups. How she knows it, she did not say.
+On the evening of day 5038 somebody had to decide how many cups to put out for the next morning. This is harder than it sounds. In the Office of Divisors the number 1 comes to tea every day. The number 2 comes every second day, the number 3 every third day, and so it goes on, and none of them ever sends a card. On day $n$ the visitors are just the divisors of $n$.
+
+Oliver had a rule since the day with the ink. The average number of visitors up to day $x$ is close to $\log x$, and he had also added up the visitors' book: up to that evening there had been 8.7 visitors a day. So he put out nine cups and went to bed as a man of science.
+
+On day 5039 there came two visitors, the 1 and the 5039. They sat in front of seven empty cups and spoke softly. Oliver learned from it. That evening he put out two cups. On day 5040 there came sixty. All the numbers from 1 to 10 stood on the stairs, and behind them fifty more, up to 5040 itself, who said that these were his friends and that he had told them to come.
+
+![Figure 1. The visitors on eight days in a row. The line shows the average of all days so far.](figs/01-en.svg)
+
+"What is the good of an average," asked Oliver, with a teapot in each hand, "if it is never right?"
+
+## A calm line and wild days
+
+Among the people on the stairs was Professor Abel, who teaches algebra in the town and never walks past a teapot. He was not a divisor of 5040. He asked for the visitors' book and laid two rows next to each other.
+
+| Day | Visitors | Average of all days so far |
+|---:|---:|---:|
+| 5038 | 8 | 8.7 |
+| 5039 | 2 | 8.7 |
+| 5040 | 60 | 8.7 |
+| 5041 | 3 | 8.7 |
+
+Sixty guests at once, and the average does not even look up. It must share them among 5040 days, and then each day gets about a hundredth of a guest. This is the reason why it is so calm, and it is also the reason why it is of no use for tomorrow.
+
+The days do not become quieter with time. There are infinitely many primes, and on a prime day only two visitors come, however late it is. On the other hand take the day $1\cdot2\cdot3\cdot4\cdot5\cdot6\cdot7=5040$. It can be divided by all numbers from 1 to 7. If one multiplies on to 100, one gets a day on which at least a hundred visitors come. So there are always days with two cups, and there are days with as many as one likes.
+
+An average is not even a usual day. Oliver counted: on 3518 of the first 5040 days there were fewer guests than the average, that is on seven days out of ten. The few big days pull the average up, just as one giant in a class makes nearly all the children "smaller than the average".
+
+![Figure 2. How often did how many visitors come? Most of the days lie to the left of the average.](figs/02-en.svg)
+
+::: {.verse}
+**The Tea Song**
+
+| I laid the table, cup by cup,
+|     The mean was eight point seven.
+| A pair came in and drank it up
+|     At something past eleven.
+|
+| Next day I laid for two, and lo,
+|     Up came a crowd of sixty.
+| I ran and ran, both to and fro,
+|     And still I could not fix tea.
+|
+| The average is calm and wise
+|     And does not move a feather.
+| "I cannot come to tea," it sighs,
+|     "I'm all the days together."
 :::
 
-She was right.
+For one day the average is no good. But for the tea merchant, who delivers for ten thousand days, it is just right. The ink man's question is a question about it. What becomes of the average if one never stops?
 
-On Friday the board in the hall said *TODAY IS DAY 5,039*, and at the counters stood nobody. At half past nine there came a tall man in a travelling coat. He stopped on the threshold and wiped his feet for a long time.
+## What "in the long run" means
 
-"I have never been here before," he said.
+The average grows above every bound, because $\log x$ does. So it does not settle anywhere. But one can compare it with $\log x$, and for this one divides one by the other.
 
-His tag had four digits. *5,039.* The tea girl gave him a cup and took one for herself. That made two.
+| Up to day $x$ | Average | Average $\div\log x$ | Average $-\log x$ |
+|---:|---:|---:|---:|
+| 10 | 2.70 | 1.173 | 0.3974 |
+| 100 | 4.82 | 1.047 | 0.2148 |
+| 1000 | 7.07 | 1.023 | 0.1612 |
+| 10 000 | 9.37 | 1.017 | 0.1565 |
+| 1 000 000 | 13.97 | 1.011 | 0.1545 |
+| 1 000 000 000 | 20.88 | 1.007 | 0.1544 |
 
-"Aren't *you* a visitor?" Alice asked the old man with the waistcoat. He was sitting on the bench as he did each morning, and he had brought his own tea in a bottle.
+The third column goes towards 1. Does it ever get there? That is not what one asks. One plays a game. You name a tolerance, as small as you like, say one hundredth. I must name a day from which the column stays closer to 1 than your tolerance, and not only on some days but on all later ones. If I can answer every tolerance, then 1 is called the **limit** of the column.
 
-"Not today," said the old man. "Today isn't my day. Monday wasn't either, to be exact." He looked at his buttons. "It is only that at home nobody asks me anything."
+I can answer. We know that the average and $\log x$ differ by at most 1. If one divides by $\log x$, the difference is at most $1/\log x$, and since $\log x$ grows above every bound, this gets smaller than any tolerance. In signs:
 
-Alice would have liked to think about that. But the registrar was already pushing the tables together.
+$$\lim_{x\to\infty}\frac{D(x)}{x\,\log x}=1$$
 
-## A quiet day
+Here $D(x)$ is the number of all visitors up to day $x$. One says that the number of divisors has the **average order** $\log n$. This is a sentence about many days together, and not about any single one.
 
-It was the finest day that the office had had in years. The seventh counter stayed shut, and at the other six there was nobody, so they all sat at one long table. In the middle stood the bottle. The sixth clerk said *plus*, *minus* or *nothing* and was not wrong once. The third clerk looked up the numbers in the red book. The second one added, and all the others wrote. One heard only the pens, and now and then somebody blew on a page.
+The column takes its time. For the tolerance of one hundredth our argument asks for $\log x>100$, and that is a day with 44 digits. In truth it is enough to wait until about day five million.
 
-![Figure 1. The quiet Friday. Two cups, one long table, and everybody writes.](figs/1-quiet.svg)
+Professor Abel had a short sign for a bound like ours:
 
-Page 60 was a hard one, with twelve lines. The man in the travelling coat asked whether he could make himself useful. They gave him page 97. It has two lines. "That suits me," he said.
+$$D(x)=x\log x+O(x)$$
 
-Oliver was not allowed to write. He had done one page, and nobody could read it. So he dried the cups. There were two.
+The large O is a fence. It says that there is a fixed number $C$, here 1, and that the error always stays between $-Cx$ and $Cx$.
 
-"How many have you washed in your life?" he asked.
+## The small piece that stays
 
-"In this office? 43,714 up to last night." The tea girl opened the cupboard above the sink. The inside of the door was full of pencil strokes. "I count them, or else it's boring. After the first ten days it was twenty-seven. After a hundred days, 482. After a thousand, 7,069."
+Alice looked at the last column. It does not go to 0. It comes closer and closer to 0.1544, and much faster than the third column came to 1. What is it that stays?
 
-"482?" said Alice at the long table, and lifted her pen. "That's as many as our lines."
+Yesterday we compared the sum $1+\frac12+\dots+\frac1x$ with the area under the curve $1/t$. The steps stick out above the curve, and what sticks out are little pieces like shark fins. How large are they all together? Push each piece to the left into the same column, one unit wide. The first piece lies between the heights 1 and $\frac12$, the next between $\frac12$ and $\frac13$, the next between $\frac13$ and $\frac14$. They lie one below the other and none covers another. So however many there are, they all have room in one square with the side 1.
 
-"There are only so many numbers in the world," said Oliver. He was already calculating.
+![Figure 3. On the left the pieces between steps and curve. On the right they are pushed into one square, and they do not collide.](figs/03-en.svg)
 
-## Oliver promises something
+So the fins together cannot grow for ever. Their sum comes closer and closer to a number which is called **Euler's constant**, with the Greek letter gamma: $\gamma=0.5772\dots$. It is a little more than half the square, because the curve hangs down and each piece is a little larger than a triangle. The remainders that we forgot when we divided take a part of $\gamma$ away again, and 0.1544 is left. How large that part is, is not shown here.
 
-"43,714 cups in 5,038 days," he said. "With today it's 43,716 in 5,039. That's... wait... 8.7 a day!" He took the pencil and drew on the back of a form. After ten days, 2.7. After a hundred, 4.8. After a thousand, 7.1. And now 8.7. "It goes up, but always more slowly. It hardly moves any more. Look how quiet the line is!"
+## The orchard
 
-It was a good line. The first clerk came to look at it, and then the second one.
+After tea they went to the orchard behind the office. The trees stand in straight rows, one at every point of the squared paper, and Alice stood in the corner. She could see the tree in column 3, row 2. But she could not see the tree in column 6, row 4. It stands on the same line of sight, twice as far away, and the first one hides it. In the same way a tree in column $a$, row $b$ is hidden if some number larger than 1 divides both $a$ and $b$. So the trees that one can see are the pairs of strangers.
 
-"So tomorrow about nine come," said Oliver. "Perhaps a few more, because today it's only two. That has to come out even again."
+![Figure 4. The orchard seen from the corner. Green trees can be seen. Grey ones stand behind another tree.](figs/04-en.svg)
 
-"Who told them that?" asked the professor behind his newspaper.
+How many can she see? The third counter knows. In column $a$, up to the row $a$, she sees as many trees as $a$ has strangers. For the columns 1 to 10 this makes $1+1+2+2+4+2+6+4+6+4=32$ trees. The other half of the orchard is the mirror image. Only the tree in column 1, row 1 lies in both halves, and so she sees $2\cdot32-1=63$ trees out of a hundred. Up to 100 it is 60.87 per cent, up to 1000 it is 60.84, up to 10 000 it is 60.79. This time the number itself has a limit. Which one, and why?
 
-"Told whom?"
+A tree is hidden by the 2 if both numbers are even. A half of the columns and a half of the rows are even, so this happens to a quarter of the trees, and $1-\frac14$ remain. The 3 hides a third of a third, a ninth, and $1-\frac19$ of the trees get past it. How do the two go together? Look at a block of six columns and six rows. Of its 36 trees the 2 hides nine and the 3 hides four, and one of these, in column 6, row 6, is on both lists. So $36-9-4+1=24$ trees remain. This is just $36\cdot\frac34\cdot\frac89$. Among the columns that the 2 lets through, the 3 still takes every third, and so the shares are multiplied.
 
-"The visitors. That it has to come out even."
+![Figure 5. A block of six by six trees. The 2 hides nine, the 3 hides four, and the tree in the corner is hidden by both.](figs/05-en.svg)
 
-Oliver opened his mouth and shut it again. But the clerks had heard the *nine*. Nine was not many. With nine visitors one could write very well in between! It was three in the afternoon, and they had 260 lines, and their fingers hurt. The fourth clerk laid down her pen. The first one stretched. "Then we'll do the other half tomorrow," he said happily, and somebody fetched biscuits.
+With each further prime there is one more factor.
 
-The tea girl looked at the clerks and at the biscuits. Then she went to the cupboard in the corridor and began to carry out cups. She carried a whole tray. Then she carried another one.
+| After the primes | Share that remains |
+|:---|---:|
+| 2 | 0.7500 |
+| 2, 3 | 0.6667 |
+| 2, 3, 5 | 0.6400 |
+| 2, 3, 5, 7 | 0.6269 |
+| 2, 3, 5, 7, 11, 13 | 0.6181 |
+| all primes | 0.6079 |
 
-"What are you doing?" asked Alice.
+The last line is $6/\pi^2$. It comes from a sum that Euler found, $1+\frac14+\frac19+\frac1{16}+\dots=\frac{\pi^2}6$, and it is a surprise, since nobody has drawn a circle in the orchard. Neither this sum is shown here, nor that one may go on to infinitely many primes at once.
 
-"Tomorrow I'll need more," said the tea girl. And because she was counting, she sang it to herself.
+So if you write down a fraction with two large numbers chosen at random, there is a chance of about 61 per cent that it cannot be reduced. And from a ring of $n$ lamps, about 61 per cent are lit on average.
 
-::: verse
-| One comes every day for tea,
-| Two each second, each third Three.
-| Long the chairs stand cold and bare.
-| Then one morning all are there.
-:::
+## The road so far
 
-## What is on page 100
+![Figure 6. From nine cups of tea to the orchard.](figs/06-en.svg)
 
-Alice stood in the corridor and did not move.
-
-*One comes every day.* The tea girl was the 1, and she came every day. And the 2? She had seen him on Tuesday, a little boy, and then again on Thursday. The 3 had been there on Wednesday.
-
-"The hundred days!" she said to Oliver. "In a hundred days 482 cups. And in a hundred pages 482 *lines*. That isn't chance. Who comes on day 100?"
-
-"How should I know?"
-
-"The same ones who stand on page 100! The 1, the 2, the 4, the 5... You did it yourself with the sugar. The 2 knocks at each second *door*. And here it comes on each second *day*."
-
-"Like the bells," said Oliver.
-
-It was what they had learned on the first hill. Each bell had its own number of days, and it did not matter to it what the others did. Nobody here decided in the morning whether he would come. They all walked in circles, the one in a small circle and the other in a large one. And each day the board in the hall said who had come round.
-
-"5,039 days," said the man in the travelling coat. "One is on the way a long time." He thought about it. "The next time it says 10,078."
-
-"Then your mean says nothing about tomorrow," said Alice. "One has to ask the *day*. Oliver, what does the board say tomorrow?"
-
-Oliver had gone pale. "5,040," he said.
-
-Before you read on, look for yourself. Does the 2 come? The 3? The 4? How far do you get?
-
-The 2 went into it, of course. The 3 as well. The 4 had been there on Tuesday, and so tomorrow was its turn. The 5 had been there on Monday. Five days later was tomorrow. The 6, the 7, the 8. "They can't *all*..." said Oliver. The 9. The 10. The 11 did not, it had been there yesterday. But the 12 did.
-
-![Figure 2. The circles of the visitors 1 to 10. Each of them walks as it always does, and on day 5,040 they all stand at the door.](figs/2-circles.svg)
-
-"Ask the parts," said Alice, and her pencil was already moving. "5,040 is 2 times 2 times 2 times 2, times 3 times 3, times 5, times 7. Of the 2 I can take none, or up to four. That's five ways. Three ways for the 3. Two for the 5, and two for the 7. Five times three times two times two."
-
-It became very quiet in the corridor.
-
-"*Sixty*," said Oliver.
-
-"Sixty and no less," said the tea girl. She put down the third tray. "So many have never been here on one day. I've been looking forward to it for weeks."
-
-"Why didn't you *say* anything?"
-
-"I did," said the tea girl. "I said two cups. And nobody asked about Saturday."
-
-The old man with the waistcoat had stood up. He did up his top button. "Tomorrow *is* my day," he said. "The fourteenth."
-
-## The sixtieth cup
-
-Tomorrow nobody would write a single line. The biscuits were left where they were.
-
-They still had 222 lines, and it was four o'clock. Everybody took a pen. The man in the travelling coat turned out to have a fine clear hand. The registrar sat down at the table herself, for the first time in eleven years. She took both pencils from her ears and put a pen in their place. The old man held the blotting paper. The third hill rang at six, but behind the shutters nobody heard it, and Alice did not even get up to listen. At seven somebody lit the lamps. At eight nobody locked up.
-
-Oliver sharpened, dried, carried, and kept his line in his pocket. After a while he took it out again.
-
-"But it isn't *wrong*," he said to the professor. "I've calculated it again. Tomorrow sixty come. That's seven times as many as usual! And do you know what the mean does then? It goes from 8.68 to 8.69. That's all. After five thousand days not even sixty people can push it."
-
-"No," said the professor. "Your line knows the long run very well."
-
-"It only doesn't know tomorrow."
-
-"And the board?"
-
-"The board knows tomorrow," said Oliver. "But it can't tell you how many cups one needs in ten years." He looked at the line, and then he drew one small, very high stroke beside it, with a 60 on top.
-
-![Figure 3. The visitors of the last thirty days. The line is the mean, and it does not move. The dashed stroke is tomorrow.](figs/3-line.svg)
-
-::: {.play #tomorrow-morning}
-![](figs/play-still.svg)
-
-**How many cups tomorrow?** You see the last days and the mean. Say whether more or fewer than the mean will come tomorrow, and open the door. Then try it once more, and look at the number of the day before you answer. On paper, take the days 31 to 40 and write under each one who comes.
-:::
+Each evening Oliver now counts the divisors of the next day, and the tea merchant gets the logarithm. When he had washed up sixty cups, he lay in the grass and tried to count the hidden trees. A quarter of them are hidden by the 2 and a ninth by the 3. He took away both, and then he sat up. The tree in column 6, row 6 had gone twice, just as the all-blue string had. And what about a tree that three primes hide at once? At that moment the registrar came through the gate with a letter from the City of Bridges. A clerk there had taken 372 cards out of a drawer that held 360, and he asked for help. Who takes away too much, and who puts it right?
 
 ## The mathematical secret
 
-On day $n$ come those numbers $d$ that go into $n$. So there are $\tau(n)$ of them, and up to day $x$ the tea girl has washed $D(x)=\sum_{n\le x}\tau(n)$ cups.
+> **Limits of the averages** (the second one is not proved here). For $x\to\infty$,
+>
+> $$\frac{1}{x\log x}\sum_{n\le x}\tau(n)\to1,\qquad\frac1{x^2}\sum_{n\le x}\varphi(n)\to\frac3{\pi^2}.$$
+>
+> The share of the pairs $(a,b)$ with $1\le a,b\le N$ and $\gcd(a,b)=1$ is $\frac{2\Phi(N)-1}{N^2}$ with $\Phi(N)=\sum_{n\le N}\varphi(n)$. It goes to $\frac6{\pi^2}=0.6079\dots$
+>
+> **Euler's constant.** $\gamma=\lim_{n\to\infty}\left(1+\frac12+\dots+\frac1n-\log n\right)=0.5772\dots$
+>
+> **The second term** (not shown here). $\lim_{x\to\infty}\left(\frac1x\sum_{n\le x}\tau(n)-\log x\right)=2\gamma-1=0.1544\dots$
+>
+> **The fence.** $f(x)=O(g(x))$ means: there is a number $C$ with $|f(x)|\le C\,g(x)$ for all $x\ge1$.
 
-**The long run.** From $x\ln x-x<D(x)\le x\ln x+x$ one gets, after dividing by $x\ln x$,
+How to read the signs: $\to$ is read "goes to", and $x\to\infty$ is read "when $x$ grows above every bound". A function $g$ is an **average order** of $f$ if the sums of $f$ and $g$ up to $x$ have a quotient that goes to 1. So $\tau(n)$ has the average order $\log n$, and $\varphi(n)$ has $6n/\pi^2$. The number $C$ in the fence may not change with $x$. The folded sheet of the last tale gives the finer $D(x)=x\log x+(2\gamma-1)x+O(\sqrt x)$. $\gcd(a,b)=1$ says that $a$ and $b$ are strangers. The large $\Phi$ is a Greek capital phi. The share $\frac3{\pi^2}$ for $\varphi$ is one half of $\frac6{\pi^2}$, because the lamps up to $N$ fill only half of the square.
 
-$$\lim_{x\to\infty}\frac{D(x)}{x\ln x}=1.$$
+## Alice's notebook
 
-One says that $\tau(n)$ has the **average order** $\ln n$. The mean never comes to rest, but it goes up as slowly as the logarithm. What does come to rest is the difference:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Average order | Nine cups, two guests, sixty guests | Speak about many, not about one |
+| Limit | A game with a tolerance | Say exactly what "in the long run" is |
+| Euler's constant $\gamma$ | Shark fins in one square | Know the sum $1+\frac12+\dots+\frac1n$ closely |
+| $O(x)$ | A fence on both sides | Say how wrong one may be |
+| $6/\pi^2$ | The trees seen from the corner | The chance that two numbers are strangers |
 
-$$\lim_{x\to\infty}\left(\frac{D(x)}{x}-\ln x\right)=2\gamma-1\approx0.1544.$$
+## Think about it
 
-Here $\gamma\approx0.5772$ is Euler's constant. After 10 days the difference is 0.397, after 100 days 0.215 and after 1,000 days 0.161.
+1. How many visitors come on day 5042, and who are they? And on which days does an odd number of visitors come?
+2. Is $x=O(x^2)$ for $x\ge1$? Is $x^2=O(x)$?
+3. An orchard has 10 000 columns and 10 000 rows. Roughly how many trees does one see from the corner?
 
-**One day.** The mean does not say anything about a single $n$. For each prime $\tau(n)=2$, and there are infinitely many primes. For $n=5{,}040=2^4\cdot3^2\cdot5\cdot7$ it is $5\cdot3\cdot2\cdot2=60$. Both are true for ever, and the mean walks calmly through between them.
-
-## Try it at home: the kitchen calendar
-
-Take the sheet of a month with 30 days. The 1 puts a stroke on each day, the 2 on each second day, the 3 on each third, and so on up to 30. How many strokes are there on each day? The 24th and the 30th are the fullest, with eight. On the 29th there are only two. In all there are 111 strokes, and that makes 3.7 a day. Now mark the days on which there are three or four. Those are the usual ones, and there are twelve of them.
-
-## Puzzles
-
-1. On Monday the board says 5,041. How many visitors come, and who? The 1 is there each day. What about the others, are they there on Saturday too?
-2. By how much does the mean go up because of the sixty visitors? Is it more or less than a tenth of a cup?
-3. For quiet hours: on which day did the visitors 1 to 10 all come together for the first time? How many visitors came on that day?
-
-::: answers
-**1.** Three. 5,041 is 71 times 71, and so the 1, the 71 and the 5,041 come. Neither the 71 nor the 5,041 is there on Saturday. **2.** Much less. From 43,716 : 5,039 to 43,776 : 5,040 it goes up by 0.01, a hundredth of a cup. **3.** On day 2,520. This is the smallest number into which 1 to 10 all go. On that day 48 came, for it is 2 · 2 · 2 · 3 · 3 · 5 · 7, and 4 · 3 · 2 · 2 is 48.
+::: {.answers}
+**Answers.** 1. $5042=2\cdot2521$, and 2521 is a prime. So 1, 2, 2521 and 5042 come, four visitors. An odd number comes on the days with square numbers, such as $5041=71^2$ with three visitors, as on the fold of the sheet. 2. Yes, with $C=1$, because $x\le x^2$ for $x\ge1$. No: from $x^2\le C\,x$ it would follow that $x\le C$, and $x$ grows above every $C$. 3. About $0.6079\cdot100\,000\,000$, so nearly 61 million. The exact number is 60 794 971.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real visitors are not numbers and do not walk in circles. If people come to an office by chance, then the mean is the best thing one has, and nobody can read tomorrow from a board. But Oliver would have been wrong there too. Chance does not remember yesterday, and after a day with two visitors there come no more than otherwise. The mean gets its quiet from the many days, not from making good. And whoever plans for the mean alone is short of cups on the day when it matters.
+**A number that nobody knows well.** Euler described the constant $\gamma$ in 1740 and found it "worthy of serious consideration". One can calculate as many digits as one likes. But it is not known if $\gamma$ is a fraction of two whole numbers, and that was still so in 2026. Hilbert named this question as one before which mathematicians stand helpless. It is told of the English mathematician Hardy that he offered his chair at Oxford to anyone who could prove that it is no fraction, but nobody has found where he wrote it.
 
-## On the landing
+*Source: MathWorld, E. W. Weisstein, "Euler-Mascheroni Constant".*
 
-At ten minutes to eleven the sixth clerk said "nothing" for the last time, and page 100 was full.
+**A game of chance.** Is one allowed to speak of chance with numbers that have been fixed for ever? Mark Kac thought that one is. Together with Paul Erdős he brought the methods of probability into the theory of numbers, and later he said that this was what he was happiest about. "To put it poetically," he said, "primes play a game of chance." We played it in the orchard, when we let the 2 and the 3 hide the trees as if they did not know of each other.
 
-The clerk of the empty frame sewed the pages together. The registrar counted the lines. 482. Then she turned the bottle upside down, and a single drop came out. The book was carried into the archive by everybody, although it was not heavy. The gap on the shelf was just as wide as it had to be.
-
-"*Now* line 7 has a book," said Alice. The registrar opened page 12, laid the form beside it and looked from one to the other. 4,020. She put a small hook behind it.
-
-"So it's finished!" said Oliver.
-
-"It only needs the stamp," whispered the registrar. "It hangs in the hall from a cord, right up under the ceiling. It comes down at six, if the account of the day agrees."
-
-They all looked at the clock.
-
-"Today it agreed," whispered the registrar. "With two visitors it always does." Then she thought of tomorrow. One could see it.
-
-![Figure 4. Ten minutes to eleven. The book stands in its gap again, and sixty cups are waiting.](figs/4-gap.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Worth a stamp**
-
-Mark Kac wanted to leave Poland and saw a post in London for 150 pounds a year. He asked his teacher Hugo Steinhaus whether he should apply. "Well, let's estimate your chances of getting the job," said Steinhaus, partly in jest. "I would say it is 1 in 5000." This was to be multiplied by the salary for a year, and then compared with the price of the postage stamp. Kac wrote, but the job was filled. Later he and Paul Erdős brought chance into the theory of numbers. "To put it poetically," said Kac, "primes play a game of chance."
-
-*Source: J. J. O'Connor and E. F. Robertson, "Mark Kac", MacTutor.*
-:::
-
-::: card
-**Nobody knows yet · 0.5772 and so on**
-
-Euler's constant sits in the number of cups, in the number of the sugar lumps and in many other places. One can work out as many digits of it as one likes. But whether it is a fraction, nobody knows. People tell that G. H. Hardy offered to give up his chair at Oxford to anyone who could prove that it is not one. Nobody has found where he is supposed to have written that. David Hilbert called the question unapproachable. John Conway and Richard Guy would bet that it is something much wilder than a fraction, but they did not expect to see a proof.
-
-*Source: Eric W. Weisstein, "Euler-Mascheroni Constant", MathWorld.*
-:::
-
-::: links
-**Next tale:** 5.8, *Take Away Too Much, Give Some Back*, where sixty people want to drink tea.
-
-**Look back:** 5.2, *Ask the Parts, Then Multiply*, where the parts were multiplied, and 1.4, *Two Small Dials, One Large One*, where the bells of the hills met.
-
-**A postcard from the station T3** (Analytic Number Theory): *"Dear Alice, we know how many come in the long run, and we argue about the third digit after the point. Please never ask us about tomorrow. Edmund & Sons, Long Run Branch."*
-
-**In the Math3 Handbook:** T1, section 5.7, `sec:arf-limits`, where the bounds of section 5.6 become limits.
-:::
+*Source: MacTutor History of Mathematics, J. J. O'Connor and E. F. Robertson, "Mark Kac".*

@@ -1,74 +1,231 @@
-"""The pictures of N1 5.4: the wheel and the window, the finger at two places, and the way back through the house."""
-from math import cos, radians, sin, sqrt
+"""The eight pictures of N1 5.4: a pond, a wheel, a mill and one centimetre for a duck."""
+from math import cos, pi, sin
 
-from kit import BLUE, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import pond
 
-SKY, SNOW, STONE, WATER, WALL, BRASS, GLOW = '#dce6ee', '#f6f8fa', '#b9b6ad', '#8fb3cf', '#efe6d3', '#c79a2b', '#f3d98b'
+BRASS, GREEN, RED = '#b8892b', '#398d76', '#b5493f'
+GELSOTH = ('bernard', dict(coat='#3d5a66', hair='#9b9b96'))
+TEXT = {
+    'en': dict(
+        river='river', nest='nest: 41 cm', water='water: 40 cm', wheel='wheel: 16', x='wheel (notches)', y='pond (cm)', noon='noon', hole='no value', blot='wrong value', jump='no limit', good='nothing missing', mill='mill (turns a minute)', pondcm='pond (cm)', click='only 16 is in the window', line='nest', to='to',
+        road=[('Is there a value?', 'f(a), at the place'), ('Is there a limit?', 'ask the neighbours'), ('The same number?', 'then continuous'), ('Built from good parts?', 'then no bet is needed'), ('No near neighbours?', 'then always continuous')],
+        titles=['A pond with reeds and a duck on her nest. A gate with a wheel lets in water from the river. The water is at 40 cm, the nest at 41 cm',
+                'The curve of the pond height, with a band from 39 to 41 cm and a window from 15.21 to 16.81 notches',
+                'Four small curves: one with a hole, one with a blot away from the curve, one with a jump, one without a fault',
+                'The curve of the pond at 100, 16, 1 and 0 notches. Bands of the same height, windows that are narrower to the right',
+                'Single points at whole notches. The window of half a notch around 16 holds only one point',
+                'Three scales for wheel, pond and mill. Intervals of 0.7 notches, 0.9 cm and 1 turn are joined',
+                'The curve of the pond passes below the line of 41 in a whole window around 16 notches',
+                'Three questions in a row: is there a value, is there a limit, are they the same number. Two shortcuts: built from good parts, or no near neighbours']),
+    'vi': dict(
+        river='sông', nest='tổ: 41 cm', water='nước: 40 cm', wheel='bánh xe: 16', x='bánh xe (nấc)', y='nước ao (cm)', noon='trưa', hole='không có giá trị', blot='giá trị lệch', jump='không có giới hạn', good='không thiếu gì', mill='cối xay (vòng mỗi phút)', pondcm='nước ao (cm)', click='trong khoảng chỉ có số 16', line='tổ vịt', to='đến',
+        road=[('Có giá trị không?', 'f(a), ngay tại chỗ đó'), ('Có giới hạn không?', 'hỏi các láng giềng'), ('Hai số bằng nhau?', 'thế là liên tục'), ('Ghép từ phần tốt?', 'khỏi cần đánh cược'), ('Không láng giềng gần?', 'luôn luôn liên tục')],
+        titles=['Cái ao có lau sậy và chị vịt nằm trên tổ. Cửa cống có bánh xe cho nước sông vào. Nước ở mức 40 cm, tổ ở 41 cm',
+                'Đường cong mực nước ao, có dải từ 39 đến 41 cm và khoảng từ 15,21 đến 16,81 nấc',
+                'Bốn đường cong nhỏ: một đường có lỗ, một đường có vết mực nằm lệch, một đường có bước nhảy, một đường không thiếu gì',
+                'Đường cong mực nước ao tại 100, 16, 1 và 0 nấc. Các dải cao như nhau, các khoảng hẹp dần về bên phải',
+                'Các điểm rời ở những nấc nguyên. Khoảng rộng nửa nấc mỗi bên quanh 16 chỉ chứa một điểm',
+                'Ba thang đo cho bánh xe, nước ao và cối xay. Các khoảng 0,7 nấc, 0,9 cm và 1 vòng được nối với nhau',
+                'Đường cong mực nước ao nằm dưới vạch 41 trong cả một khoảng quanh 16 nấc',
+                'Ba câu hỏi nối nhau: có giá trị không, có giới hạn không, hai số có bằng nhau không. Hai lối tắt: ghép từ các phần tốt, hoặc không có láng giềng gần']),
+}
 
 
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
+def graph(s, x0, y0, w, h, xs, ys, xticks, yticks, num, names=('', '')):
+    """A frame with its lower left corner at (x0, y0). It returns the map from a point (x, y) to its place on the sheet."""
+    def p(x, y):
+        return x0 + w * float(x - xs[0]) / (xs[1] - xs[0]), y0 - h * float(y - ys[0]) / (ys[1] - ys[0])
+    for x in xticks:
+        s.line(p(x, ys[0])[0], y0, p(x, ys[0])[0], y0 - h, PALE, 1)
+        s.text(p(x, ys[0])[0], y0 + 20, num(x, 1) if x % 1 else num(x), size=14)
+    for y in yticks:
+        s.line(x0, p(xs[0], y)[1], x0 + w, p(xs[0], y)[1], PALE, 1)
+        s.text(x0 - 8, p(xs[0], y)[1] + 5, num(y), at='end', size=14)
+    s.line(x0, y0, x0 + w, y0, INK, 1.6)
+    s.line(x0, y0, x0, y0 - h, INK, 1.6)
+    s.text(x0 + w / 2, y0 + 42, names[0], size=15)
+    s.text(x0 - 8, y0 - h - 12, names[1], at='start', size=15)
+    return p
 
 
-def wheel(x, y, r):
-    b = [f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{INK}" stroke-width="{r*.18:.1f}"/>', f'<circle cx="{x}" cy="{y}" r="{r*.18:.1f}" fill="{INK}"/>']
-    return b+[line(x, y, x+r*cos(radians(a)), y+r*sin(radians(a)), INK, r*.1) for a in range(20, 380, 60)]
+def curve(p, a, b, n=80):
+    """The curve of the pond. The points lie closer together at the left, where it is steep."""
+    return [p(a + (b - a) * (k / n) ** 2, pond(a + (b - a) * (k / n) ** 2)) for k in range(n + 1)]
 
 
-def drum(x, y, r, h, c=BLUE, dy=.5):
-    e = r*.22
-    b = [f'<path d="M{x-r} {y-h} V{y} A{r} {e:.1f} 0 0 0 {x+r} {y} V{y-h} Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [curve([(x-r+2*r*i/40, y-h*dy+e*(1-((i-20)/20)**2)**.5) for i in range(41)], c, 2.4)]
-    return b+[f'<ellipse cx="{x}" cy="{y-h}" rx="{r}" ry="{e:.1f}" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']
+def ring(s, xy, colour=BLUE):
+    s.dot(*xy, colour, 7)
+    s.dot(*xy, '#fff', 4.5)
 
 
-# 1: Oliver above, Alice at the open window below
-W, H = 640, 350
-b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<path d="M0 150 H250 C330 150 350 300 430 304 H640 V350 H0 Z" fill="{SNOW}"/>', f'<path d="M250 150 C330 150 350 300 430 304 H640" fill="none" stroke="{INK}" stroke-width="1.6"/>']
-b += [f'<path d="M0 172 H96 V350 H0 Z" fill="{WATER}"/>', line(0, 172, 96, 172, INK, 1.6), f'<rect x="96" y="150" width="50" height="200" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="108" y="112" width="26" height="150" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']
-b += wheel(121, 96, 36)+[line(146, 150, 250, 150, INK, 1.6), person('oliver', 184, 143, .92, -1, 26)]
-b += [f'<path d="M{x} 118 h15 v22 h{d*13} q{d*4} 10 0 11 h{-d*13-15 if d > 0 else 13} Z" fill="#6d4a33" stroke="{INK}" stroke-width="1.4"/>' if d > 0 else f'<path d="M{x} 118 h15 v33 h-28 q-4 -10 0 -11 h13 Z" fill="#6d4a33" stroke="{INK}" stroke-width="1.4"/>' for x, d in ((168, -1), (187, -1))]
-b += [f'<rect x="222" y="96" width="5" height="54" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>', f'<rect x="206" y="72" width="38" height="32" fill="#fff" stroke="{INK}" stroke-width="1.4"/>']+[line(211, yy, 239, yy, INK, 1.3) for yy in (80, 88, 96)]
-b += [f'<path d="M424 176 L532 112 L640 176 Z" fill="#8a5a4a" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="438" y="176" width="190" height="128" fill="{WALL}" stroke="{INK}" stroke-width="1.6"/>']
-b += [f'<rect x="452" y="192" width="162" height="98" fill="{GLOW}" stroke="{INK}" stroke-width="1.6"/>', '<clipPath id="win"><rect x="453" y="193" width="160" height="96"/></clipPath><g clip-path="url(#win)">', person('alice', 496, 316, .92, 1, 40)]+drum(576, 286, 27, 70)+['</g>', line(452, 290, 614, 290, INK, 4)]
-b += [f'<path d="M262 98 Q340 74 420 128" fill="none" stroke="{RED}" stroke-width="2.6" stroke-dasharray="2 7" stroke-linecap="round"/>', arrow(414, 123, 426, 133, RED, 2.6, 11), text(346, 78, '3', 24, RED), f'<path d="M424 206 Q370 200 322 150" fill="none" stroke="{BLUE}" stroke-width="2.6" stroke-dasharray="2 7" stroke-linecap="round"/>', arrow(326, 155, 316, 143, BLUE, 2.6, 11), text(398, 176, '1.5', 22, BLUE)]
-save('1-pond.svg', W, H, b, 'Oliver in large boots turns the wheel of a pond on a hill. Below him Alice sits at a window beside the drum with the pen')
+def wheel(s, x, y, r):
+    s.dot(x, y, GREY, r)
+    s.dot(x, y, '#fff', r - 5)
+    for k in range(8):
+        a = k * pi / 4
+        s.line(x, y, x + (r + 5) * cos(a), y + (r + 5) * sin(a), GREY, 3.5)
+    s.dot(x, y, GREY, 5)
 
-# 2: the finger at two places
-W, H = 640, 330
-b = []
-for x0, a, lo, hi, d, marks in ((54, 100, 90, 110, 3, (97, 100, 103)), (376, 0, 0, 1.2, .04, (0, 1))):
-    w, top, bot = 244, 30, 270
-    base = 10*sqrt(a)
-    span = (-6, 6) if a else (-.8, 12)
 
-    def X(x): return x0+w*(x-lo)/(hi-lo)
-    def Y(v): return bot-(bot-top)*(v-span[0])/(span[1]-span[0])
-    b += [f'<rect x="{x0}" y="{top}" width="{w}" height="{bot-top}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>']
-    y1, y2 = Y(2), min(bot, Y(-2) if a else Y(0))
-    b += [f'<rect x="{x0}" y="{y1:.1f}" width="{w}" height="{y2-y1:.1f}" fill="{BLUE}" opacity=".18"/>', f'<rect x="{X(max(0, a-d)):.1f}" y="{top}" width="{X(a+d)-X(max(0, a-d)):.1f}" height="{bot-top}" fill="{BRASS}" opacity=".4"/>']
-    b += [curve([(X(x), Y(10*sqrt(x)-base)) for x in [lo+(hi-lo)*(k/300)**2 for k in range(301)]], BLUE, 3.4), f'<circle cx="{X(a):.1f}" cy="{Y(0):.1f}" r="5.5" fill="{INK}"/>']
-    b += [text(X(m), bot+24, str(m), 18) for m in marks]
-    b += [arrow(x0+w+12, (y1+y2)/2, x0+w+12, y1, BLUE, 2.2, 8), arrow(x0+w+12, (y1+y2)/2, x0+w+12, y2, BLUE, 2.2, 8)] if a else [line(x0+w+7, y1, x0+w+17, y1, BLUE, 2.2), line(x0+w+7, y2, x0+w+17, y2, BLUE, 2.2), line(x0+w+12, y1, x0+w+12, y2, BLUE, 2.2)]
-    b += [text(x0-8, Y(0)+6, '240' if a else '140', 16, INK, 'end')]
-b += [line(376+244/1.2, 270, 376+244/1.2, 270-240*10.8/12.8, RED, 1.8, 'stroke-dasharray="4 5"'), f'<circle cx="{376+244/1.2:.1f}" cy="{270-240*10.8/12.8:.1f}" r="6" fill="{PAPER}" stroke="{RED}" stroke-width="3"/>', text(376+244/1.2-16, 270-240*10.8/12.8-10, '150', 18, RED, 'end'), text(396, 318, '0.04', 17), arrow(388, 303, 379, 286, INK, 1.6, 7)]
-save('2-places.svg', W, H, b, 'Two windows on the same line. On the left it is flat, and a strip of three notches fits. On the right it rises steeply from nought, and only a very thin strip fits')
+def duck(s, x, y):
+    """A duck on her nest. The bottom of the nest is at y."""
+    s.poly([(x - 46, y - 16), (x + 46, y - 16), (x + 34, y), (x - 34, y)], BRASS, INK, 1.4)
+    s.add(f'<ellipse cx="{x - 2}" cy="{y - 28}" rx="33" ry="17" fill="#8a6a4d" stroke="{INK}" stroke-width="1.4"/>',
+          f'<path d="M{x - 32} {y - 34} L{x - 48} {y - 46} L{x - 24} {y - 42} Z" fill="#8a6a4d" stroke="{INK}" stroke-width="1.2"/>',
+          f'<circle cx="{x + 26}" cy="{y - 52}" r="13" fill="#6f523a" stroke="{INK}" stroke-width="1.4"/>',
+          f'<path d="M{x + 37} {y - 56} L{x + 56} {y - 50} L{x + 38} {y - 45} Z" fill="{ORANGE}" stroke="{INK}" stroke-width="1.2"/>')
+    s.dot(x + 30, y - 55, '#fff', 3)
+    s.dot(x + 31, y - 55, INK, 1.6)
+    for k in range(-40, 44, 9):
+        s.line(x + k, y - 14, x + k * .8 + 5, y - 2, '#8b6720', 1.1)
 
-# 3: backwards through the house
-W, H = 640, 270
-b = []
-for k, (x, c, s) in enumerate(((84, INK, '45 s'), (242, BRASS, '3'), (400, BLUE, '2 cm'), (558, RED, '4 mm'))):
-    b += [f'<rect x="{x-62}" y="46" width="124" height="130" rx="8" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>', line(x-46, 214, x+46, 214, SOFT, 3), line(x-30, 214, x+30, 214, c, 8), f'<circle cx="{x}" cy="214" r="5" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(x, 250, s, 21)]
-    if k: b += [arrow(x-66, 24, x-154, 24, GREEN, 3.4, 12)]
-b += [f'<path d="M48 150 V116 Q48 106 56 106 V76 Q61 68 67 76 V100 V66 Q73 58 79 66 V100 V64 Q85 56 91 64 V102 V74 Q97 66 102 74 V118 L112 104 Q121 98 124 106 L108 142 Q104 158 92 162 H64 Q50 160 48 150 Z" fill="#f0cba8" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/>']
-b += wheel(242, 111, 42)
-b += [f'<path d="M346 122 q13 -12 27 0 t27 0 t27 0 t27 0 V168 H346 Z" fill="{WATER}" stroke="{INK}" stroke-width="1.6"/>', f'<ellipse cx="400" cy="118" rx="20" ry="8" fill="{RED}" stroke="{INK}" stroke-width="1.4"/>', line(400, 110, 400, 54, INK, 1.6)]
-b += drum(574, 160, 32, 88, RED)+[f'<rect x="504" y="110" width="13" height="10" fill="{INK}"/><path d="M517 112 L541 116 L517 120 Z" fill="{INK}"/>']
-save('3-chain.svg', W, H, b, 'A hand, a wheel, the water and the pen. Arrows run from the pen back to the hand, and under each picture stands how near it has to stay')
 
-# the play on paper: a drawn line and four strips
-W, H = 620, 220
-b = [f'<rect x="120" y="14" width="380" height="176" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', curve([(132+x*3.56, 178-15*sqrt(x)) for x in [100*(k/80)**2 for k in range(81)]], BLUE, 3.4)]
-b += [f'<rect x="108" y="{y}" width="404" height="14" fill="#cfe0f3" stroke="{INK}" stroke-width="1.2"/>' for y in (54, 118)]+[f'<rect x="{x}" y="6" width="14" height="194" fill="{BRASS}" opacity=".85" stroke="{INK}" stroke-width="1.2"/>' for x in (206, 318)]
-b += [f'<circle cx="{132+36*3.56:.1f}" cy="88" r="6" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>', person('alice', 60, 206, .98, 1, 30), person('oliver', 560, 206, 1, -1, 24), cat(526, 212, .5, INK, -1), line(14, 207, 606, 207, SOFT, 2)]
-save('play-still.svg', W, H, b, 'A drawn line on a sheet with two strips of paper across it and two upright ones. In the window between them the line touches only the upright ones')
+def scene(t, num):
+    s = Sheet(700, 340)
+    s.poly([(0, 110), (150, 110), (150, 300), (0, 300)], BLUE, None, opacity=.45)
+    s.text(70, 210, t['river'], size=17)
+    s.poly([(150, 90), (172, 90), (172, 268), (150, 268)], SAND, INK, 2)
+    s.poly([(172, 212), (640, 212), (600, 300), (150, 300), (150, 268), (172, 268)], BLUE, None, opacity=.35)
+    s.poly([(0, 300), (600, 300), (664, 160), (700, 160), (700, 340), (0, 340)], '#e3d9c3', None)
+    s.line(172, 300, 600, 300, INK, 2)
+    s.line(600, 300, 664, 160, INK, 2)
+    s.line(664, 160, 700, 160, INK, 2)
+    s.line(172, 212, 640, 212, BLUE, 2.5)
+    s.line(161, 90, 161, 52, INK, 4)
+    wheel(s, 161, 46, 26)
+    s.text(200, 40, t['wheel'], at='start', bold=True)
+    for x, h, lean in ((436, 130, 4), (450, 160, -3), (468, 140, 5), (560, 150, -4), (574, 120, 3), (586, 156, 5)):
+        s.line(x, 300, x + lean, 300 - h, GREEN, 3)
+        s.line(x + lean, 300 - h, x + lean, 282 - h, '#8a5a35', 6)
+    duck(s, 515, 194)
+    s.line(172, 194, 470, 194, RED, 1.6, '6 5')
+    s.text(312, 184, t['nest'], size=16)
+    s.text(312, 234, t['water'], size=16)
+    s.rect(0, 98, 150, 8, SAND, INK, 1.5)
+    s.line(24, 106, 24, 300, INK, 3)
+    s.line(118, 106, 118, 300, INK, 3)
+    s.add(kit.person(GELSOTH, 82, 96, .55))
+    return s
+
+
+def bet(t, num):
+    s = Sheet(700, 340)
+    p = graph(s, 80, 280, 580, 230, (10, 22), (32, 47), (10, 12, 14, 16, 18, 20, 22), (35, 39, 40, 41, 45), num, (t['x'], t['y']))
+    a, b = p(15.21, 41), p(16.81, 39)
+    s.rect(80, a[1], 580, b[1] - a[1], ORANGE, opacity=.18)
+    s.rect(a[0], 50, b[0] - a[0], 230, BLUE, opacity=.15)
+    s.curve(curve(p, 10.3, 22), BLUE, 3)
+    s.dot(*p(16, 40), INK, 6)
+    s.text(a[0] - 6, 70, num(15.21, 2), at='end', size=15)
+    s.text(b[0] + 6, 70, num(16.81, 2), at='start', size=15)
+    return s
+
+
+def four(t, num):
+    s = Sheet(700, 230)
+    for i, word in enumerate((t['hole'], t['blot'], t['jump'], t['good'])):
+        x = 20 + i * 170
+        s.rect(x, 40, 150, 130, SAND, INK, 1.5, r=6)
+        s.line(x + 75, 40, x + 75, 170, PALE, 2)
+        s.text(x + 75, 28, t['noon'], size=14)
+        s.text(x + 75, 196, word, size=16, bold=True)
+        if i == 2:
+            s.line(x, 125, x + 75, 125, BLUE, 3)
+            s.line(x + 75, 85, x + 150, 85, BLUE, 3)
+            ring(s, (x + 75, 125))
+            s.dot(x + 75, 85, BLUE, 6)
+            continue
+        s.curve([(x + k * 7.5, 120 - 25 * (k / 20) - 14 * (k / 20) ** 2 + 8) for k in range(21)], BLUE, 3)
+        y = 112
+        if i < 2:
+            ring(s, (x + 75, y))
+        if i == 1:
+            s.dot(x + 75, 62, INK, 7)
+        if i == 3:
+            s.dot(x + 75, y, BLUE, 7)
+    return s
+
+
+def places(t, num):
+    s = Sheet(700, 300)
+    for i, (a, xs, lo, hi) in enumerate(((100, (97.7, 102.6), 98.01, 102.01), (16, (14.3, 17.7), 15.21, 16.81), (1, (0, 3.4), .81, 1.21), (0, (-.4, 3), 0, .01))):
+        x0, v = 44 + i * 172, pond(a)
+        p = graph(s, x0, 230, 120, 170, xs, (v - 3, v + 3), (a,), (v,), num)
+        top, low = p(0, v + 1)[1], p(0, v - 1)[1]
+        s.rect(x0, top, 120, low - top, ORANGE, opacity=.2)
+        l, r = p(lo, 0)[0], p(hi, 0)[0]
+        s.rect(l, 60, max(r - l, 1.6), 170, BLUE, opacity=.3 if r - l > 3 else .9)
+        lim = min(xs[1], ((v + 3) / 10) ** 2)
+        start = max(xs[0], ((v - 3) / 10) ** 2 if v > 3 else 0)
+        s.curve(curve(p, start, lim), BLUE, 2.8)
+        s.dot(*p(a, v), INK, 5)
+        s.text(x0 + 60, 44, f'{num(lo, 2) if lo % 1 else lo} {t["to"]} {num(hi, 2)}', size=14, bold=True)
+    s.text(350, 284, t['x'], size=15)
+    return s
+
+
+def clicks(t, num):
+    s = Sheet(700, 320)
+    p = graph(s, 80, 260, 580, 200, (12, 20), (32, 47), range(12, 21), (35, 40, 45), num, (t['x'], t['y']))
+    a, b = p(15.5, 0)[0], p(16.5, 0)[0]
+    s.rect(a, 60, b - a, 200, BLUE, opacity=.17)
+    for k in range(12, 21):
+        s.dot(*p(k, pond(k)), BLUE if k != 16 else INK, 6)
+    s.text((a + b) / 2, 46, t['click'], size=15)
+    return s
+
+
+def chain(t, num):
+    s = Sheet(700, 330)
+    scales = ((120, t['x'], 16, .7), (350, t['pondcm'], 40, .9), (580, t['mill'], 20, 1))
+    ends = []
+    for x, word, mid, half in scales:
+        def q(v, mid=mid):
+            return 160 - (v - mid) * 66
+        s.line(x, 45, x, 275, INK, 2)
+        s.rect(x - 11, q(mid + half), 22, q(mid - half) - q(mid + half), ORANGE, INK, 1.2, opacity=.75)
+        s.dot(x, 160, INK, 5)
+        for v in (mid - half, mid, mid + half):
+            s.text(x + (-18 if x < 200 else 18), q(v) + 5, num(v), at='end' if x < 200 else 'start', size=15)
+        s.text(x, 306, word, size=15, bold=True)
+        ends.append((x, q(mid + half), q(mid - half)))
+    for (x1, a1, b1), (x2, a2, b2) in zip(ends, ends[1:], strict=False):
+        s.poly([(x1 + 11, a1), (x2 - 11, a2), (x2 - 11, b2), (x1 + 11, b1)], ORANGE, None, opacity=.15)
+        s.arrow(x2 - 35, 135, x1 + 75, 135, GREY, 2)
+    return s
+
+
+def margin(t, num):
+    s = Sheet(700, 320)
+    p = graph(s, 80, 260, 580, 200, (14, 18), (37, 43), (14, 15, 15.6, 16, 16.4, 17, 18), (38, 40, 41, 42), num, (t['x'], t['y']))
+    s.rect(p(15.6, 0)[0], 60, p(16.4, 0)[0] - p(15.6, 0)[0], 200, BLUE, opacity=.15)
+    s.line(*p(14, 41), *p(18, 41), RED, 2.2, '7 5')
+    s.text(90, p(14, 41)[1] - 8, t['line'], at='start', size=15)
+    s.curve(curve(p, 14, 18), BLUE, 3)
+    s.arrow(*p(16, 40), *p(16, 40.96), INK, 2)
+    s.dot(*p(16, 40), INK, 6)
+    s.text(p(16, 40)[0] + 10, p(16, 40.5)[1] + 2, '1 cm', at='start', size=15)
+    return s
+
+
+def road(t, num):
+    """Three questions with arrows between them, and below them two shortcuts without arrows."""
+    s = Sheet(700, 200)
+    s.road(t['road'][:3], w=196)
+    for i, (title, line) in enumerate(t['road'][3:]):
+        x = 134 + i * 236
+        s.rect(x, 114, 196, 68, '#fff', INK, r=9)
+        s.text(x + 98, 143, title, bold=True)
+        s.text(x + 98, 165, line, size=14)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (scene, bet, four, places, clicks, chain, margin, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

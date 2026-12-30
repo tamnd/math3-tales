@@ -1,229 +1,195 @@
 ---
 title: Hai thửa ruộng sinh ra thửa thứ ba
+form: 2
+quote: "Sáng nay tôi làm lễ cưới cho hai thửa ruộng, và không bên nào đến muộn."
+by: "Nhật ký của bà công chứng viên, ở mục Thời tiết"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trang trại trên quả đồi thứ tám sẽ thuộc về người nào tìm được một thửa ruộng vuông lớn hơn sáu mươi mốt thửa ruộng vuông bằng nhau gộp lại đúng một mét vuông. Nếu ông cả tìm ra trước, ông sẽ bán quả đồi, bán luôn cả quả chuông trên cây lê. Oliver và Alice đã thử các cạnh nhỏ đến bốn mươi. Trên cánh cửa kho thóc cũ, họ thấy những hàng số viết bằng phấn, và hàng của số 61 đã bị xóa. Hôm nay là thứ Ba, ngày 51.
+Đêm qua có ai đó đã làm tính trên cánh cửa nhà kho. Đó là người cháu thứ hai. Anh không ngủ được nên để lại ba dòng phấn. Dòng thứ nhất nói về hai thửa ruộng, ghi $(3;\ 2)$ và $(17;\ 12)$. Dòng thứ hai nói về tám mươi ba thửa, ghi $(9;\ 1)$, bên cạnh là chữ "suýt". Dòng thứ ba nói về sáu mươi mốt thửa, nhưng ở đó không còn đọc được gì, vì viết rồi xóa nhiều đến nỗi mặt gỗ đã bóng lên.
+
+Alice đặt ngón tay lên dòng thứ nhất. Một cặp $(x;\ y)$ là đáp số cho hai thửa ruộng nếu $x^2-2y^2=1$, nghĩa là hình vuông lớn hơn hai hình vuông nhỏ gộp lại đúng một mét vuông. Cặp $(3;\ 2)$ cô phải tìm cả buổi sáng. Còn cặp $(17;\ 12)$ thì chẳng ai gọi cũng đến. Trông chúng giống hệt hai mẹ con.
+
+Đáp số mà cũng có con được ư? Nếu được, chỉ cần một cặp tốt cho số sáu mươi mốt là sẽ có bao nhiêu cặp tùy thích.
+
+## Đám cưới trên đồi
+
+Oliver bảo muốn hai đáp số có con thì trước hết phải cộng chúng lại. Bà công chứng viên đồng ý là phải có đám cưới, nhưng bà không cho làm qua loa. Bà giương ô, lên dây đồng hồ báo thức, rồi hỏi mỗi thửa ruộng hai lần xem có bằng lòng không.
+
+Họ cộng cạnh với cạnh. Đứa con là $(3+17;\ 2+12)=(20;\ 14)$. Rồi họ làm lại, lần này nhân cạnh với cạnh. Chẳng đứa nào giống bố mẹ:
+
+| Cách sinh con | Con của $(3;\ 2)$ và $(17;\ 12)$ | Độ lệch $x^2-2y^2$ |
+|---|---:|---:|
+| Cộng | $(20;\ 14)$ | $400-392=8$ |
+| Nhân | $(51;\ 24)$ | $2601-1152=1449$ |
+
+Số ở cột cuối là **độ lệch** của cặp. Đáng lẽ nó phải bằng $1$, thế mà lần đầu là $8$, lần sau thì hết chịu nổi. Bà công chứng viên gạch tên cả hai đứa khỏi sổ.
+
+Giáo sư Abel lên đồi để hỏi xem có ai cần mấy quả lê ở tận ngọn cây không. Ông nhìn cánh cửa một lúc, rồi hỏi: làm sao nói một cặp số chỉ bằng một số?
+
+Có một số như vậy. Lúc tách độ lệch thành hai dấu ngoặc, ta đã có $x^2-2y^2=(x-y\sqrt2)(x+y\sqrt2)$. Thế là đứng sau cặp $(3;\ 2)$ có số $3+2\sqrt2$. Trên một nền nhà lát gạch vuông cạnh một mét, số ấy là cả một quãng đường: ba bước dọc theo cạnh gạch và hai bước theo đường chéo, vì đường chéo của viên gạch dài $\sqrt2$. Mà hai số thì nhân được với nhau, chẳng ai phải nghĩ ra quy tắc mới.
+
+Trước tiên hãy cho $(3;\ 2)$ cưới chính nó. Ta cần diện tích của hình vuông có cạnh $3+2\sqrt2$.
+
+![Hình 1. Hình vuông cạnh 3 + 2√2 chia thành bốn phần. Ở phần màu cam, hai căn gặp nhau và căn biến mất: 2√2 nhân 2√2 bằng 8.](figs/01-vi.svg)
+
+Bốn phần là $9$, $6\sqrt2$, $6\sqrt2$ và $8$. Hãy nhìn phần cuối. Ở đó $\sqrt2$ gặp $\sqrt2$, thành $2$, nên diện tích lại là một số nguyên. Giờ gom số nguyên với số nguyên, căn với căn:
+
+$$(3+2\sqrt2)^2=(9+8)+(6+6)\sqrt2=17+12\sqrt2$$
+
+Đây rồi. Con của $(3;\ 2)$ là $(17;\ 12)$.
+
+Với mọi $d$ không phải số chính phương và với hai cặp bất kỳ, ta cũng làm như thế. Cứ nhân ra, chỗ nào $\sqrt d$ gặp $\sqrt d$ thì viết $d$:
+
+$$(x+y\sqrt d)(u+v\sqrt d)=(xu+d\,yv)+(xv+yu)\sqrt d$$
+
+Cạnh lớn mới bằng dài nhân dài, cộng với $d$ lần ngắn nhân ngắn. Cạnh nhỏ mới là tổng của hai tích nhân chéo. Cách tạo ra cặp mới này gọi là **phép hợp thành**. Với $(3;\ 2)$ và $(17;\ 12)$, nó cho $(51+48;\ 36+34)=(99;\ 70)$, và quả nhiên $9801=9800+1$.
+
+Có một điều bà công chứng viên không cho phép. Một cặp của hai thửa ruộng không cưới được một cặp của ba thửa ruộng. Nếu $\sqrt2$ gặp $\sqrt3$ thì thành $\sqrt6$, vì bình phương của tích ấy là $2\cdot3$. Mà $\sqrt6$ thì nhà nào cũng không có chỗ chứa.
+
+::: {.verse}
+**Đám cưới hai thửa ruộng**
+
+| Bà cầm ô đứng giữa,
+| Đọc lời thề hai lần.
+| Chú rể còn dính cỏ,
+| Cô dâu bùn lấm chân.
+|
+| "Dài nhân dài, ghi lấy.
+| Ngắn nhân ngắn, gấp đôi.
+| Cộng vào thành cạnh lớn,
+| Thế là nửa việc rồi.
+|
+| Giờ thì đem nhân chéo,
+| Cộng lại được cạnh con."
+| Đứa bé vừa ra đó
+| Thừa một viên, vuông tròn.
 :::
 
-"Nó ở đâu?" bà hai hỏi.
+## Hỏi chiếc gương
 
-Lúc ấy là bảy giờ sáng. Bà đứng trước kho thóc, tay giữ cái bánh xe đo đường, và bà đã đợi ở đó một lúc rồi.
+Đã có hai đứa con ngoan, nhưng thế chưa đủ để tin rằng đứa sau cũng ngoan. Vì sao con của hai đáp số nhất định là một đáp số?
 
-"Cái gì ở đâu ạ?" Oliver hỏi. Cậu ngủ không ngon. Suốt đêm cậu nhìn thấy số mười bảy.
+Mỗi số $x+y\sqrt d$ có một bạn đi kèm, chỉ khác ở dấu đứng giữa: $x-y\sqrt d$. Bạn ấy gọi là **số liên hợp** của nó, và ta có thể coi đó là hình của nó trong gương. Một số nhân với hình trong gương của mình thì được $x^2-d\,y^2$, chính là độ lệch. Khi nói về số $x+y\sqrt d$, người ta gọi độ lệch là **chuẩn** của nó.
 
-"Cái mét vuông ấy," bà nói. "Hôm qua cháu viết trên cát. Hai thửa cạnh hai, với một thửa cạnh ba, và thửa kia hơn đúng một mét vuông. Tôi vạch nó ra đất rồi. Tôi đẩy xe quanh nó hai vòng. Nó to hơn, đúng thế. Nhưng tôi không thấy nó to hơn *ở chỗ nào*."
+Giờ hãy xem gương làm gì với một phép nhân. Oliver tin chắc gương sẽ làm hỏng hết, và cậu tính $(3-2\sqrt2)^2$ để cho mọi người thấy. Ở phần có hai căn, trừ nhân trừ thành cộng, nên số $8$ vẫn là $8$. Hai phần nhân chéo thì mỗi phần mang một dấu trừ. Kết quả là $17-12\sqrt2$, đúng là hình trong gương của $17+12\sqrt2$. Nhân trước rồi soi gương, hay soi gương trước rồi nhân, cũng đến cùng một chỗ. Và trong phép tính ấy, số $3$ và số $2$ chẳng có gì đặc biệt.
 
-"Thì nó cứ nhiều hơn thôi ạ," Oliver nói.
+![Hình 2. Hai đường đi từ góc trên bên trái xuống góc dưới bên phải. Cả hai đều đến cùng một số.](figs/02-vi.svg)
 
-"Chẳng có gì cứ nhiều hơn thôi cả. Tôi đo đường ba mươi năm nay. Cái gì thừa ra thì nó phải nằm ở đâu đó."
+Lý do chỉ có thế. Gọi hai số là $A$ và $B$, hình trong gương của chúng là $A'$ và $B'$. Độ lệch của đứa con là
 
-## Cánh cửa
+$$(AB)(A'B')=(AA')(BB')$$
 
-Mặt trời đã lên cao, và phấn trên cửa gần như không đọc được nữa. Alice chép mấy hàng đầu vào sổ trước khi chúng biến mất.
+tức là độ lệch của $A$ nhân với độ lệch của $B$. **Độ lệch thì nhân với nhau.** Nếu bố và mẹ đều có độ lệch $1$ thì con có độ lệch $1\cdot1=1$.
 
-| Số thửa | Trên cửa ghi | Phép tính |
-|---|---|---|
-| 2 | 3 \| 2 | $9=2\cdot4+1$ |
-| 2 | 17 \| 12 | $289=2\cdot144+1$ |
-| 2 | 99 \| 70 | $9801=2\cdot4900+1$ |
+## Một bậc lên, một bậc xuống
 
-"Ông cụ viết cạnh lớn, một gạch, rồi cạnh nhỏ," cô nói. "Mà hàng nào cũng đúng. Hàng nào cũng thừa đúng một mét vuông."
+Thế là một đáp số cũng là cả một cầu thang. Bắt đầu từ cặp tầm thường $(1;\ 0)$, đứng thay cho số $1$, rồi cứ nhân mãi với $3+2\sqrt2$. Mỗi bậc đưa tới một cặp lớn hơn, và không có bậc cuối cùng.
 
-"Nhưng làm sao ông cụ *thử* đến chín mươi chín được," Oliver nói. "Hôm qua anh mất ba tiếng mới đến bốn mươi. Ông cụ còn phải chăn bò nữa."
+![Hình 3. Mũi tên xanh là nhân với 3 + 2√2. Mũi tên cam là nhân với hình trong gương của nó, tức là lùi lại một bậc.](figs/03-vi.svg)
 
-"Không được lau cánh cửa này," bà công chứng viên nói. Bà vừa đi vòng qua góc nhà, mang theo ô và đồng hồ báo thức. "Kho thóc có trong di chúc, phẩy, cửa là của kho thóc, phẩy, và phấn là của cửa."
+Oliver tưởng cầu thang ấy chỉ có lên. Nhưng $3+2\sqrt2$ nhân với hình trong gương của nó thì bằng $1$. Vì vậy, phép nhân với $3-2\sqrt2$ gỡ đi đúng những gì phép nhân với $3+2\sqrt2$ đã làm. Từ $(17;\ 12)$ nó đưa xuống $(3;\ 2)$, từ đó xuống $(1;\ 0)$, rồi xuống thêm một bậc nữa, tới $(3;\ -2)$, một thửa ruộng có cạnh mà chưa người đo đất nào từng gặp.
 
-"Đã có người lau rồi ạ," Alice nói và chỉ vào hàng cuối. "Bà có biết ai không ạ?"
+Hai đáp số nhân với nhau lại được một đáp số. Có một đáp số, $(1;\ 0)$, không làm thay đổi gì. Đáp số nào cũng có một bạn đưa ta về chỗ cũ. Một tập hợp như thế gọi là **nhóm**. Các số dư khi chia cho $5$ cũng là một nhóm, nếu ta cộng chúng: $0$ không làm thay đổi gì, còn $3$ đưa $2$ về chỗ cũ. Với các cặp của ta, muốn quay về được thì độ lệch phải bằng $1$. Nếu độ lệch bằng $5$ thì số nhân với hình trong gương được $5$, muốn quay về ta phải chia cho $5$, và các cạnh có thể không còn là số nguyên.
 
-"Trong giấy tờ của tôi không ghi," bà công chứng viên nói. Nhưng bà nhìn chỗ trắng ấy rất lâu.
+## Làm gì với một cặp suýt đúng
 
-Alice cắn cắn đầu bút chì. "Có khi người ta làm hàng mới từ những hàng cũ," cô nói. "Ông Rennagrun làm được thế mà. Ông ấy ghép hai xe gạch tốt, và lại được một xe tốt. Ba với mười bảy là hai mươi. Hai với mười hai là mười bốn. Hai mươi và mười bốn!" Cô đặt sổ lên đầu gối mà tính. Hai mươi nhân hai mươi là bốn trăm. Hai nhân mười bốn nhân mười bốn là ba trăm chín mươi hai. "Thừa tám," cô nói. "Lạ thật. Hai cặp đều tốt, gộp lại thì hỏng."
+Giờ đến dòng thứ hai trên cửa. Với tám mươi ba thửa ruộng, ở đó có cặp $(9;\ 1)$. Độ lệch của nó là $81-83=-2$, vì thế mới có chữ "suýt". Nó không phải là đáp số. Nhưng độ lệch thì nhân với nhau, vậy cứ cho nó cưới chính nó xem sao. Đứa con là $(81+83;\ 9+9)=(164;\ 18)$, và độ lệch phải là $(-2)\cdot(-2)=4$.
 
-"Hồi ở chỗ ông Rennagrun cũng có phải phép cộng đâu," giáo sư nói. "Nếu ông nhớ không nhầm thì lúc ấy ồn lắm."
+Cả hai cạnh của đứa con đều là số chẵn. Cắt đôi mỗi cạnh, thì độ lệch, vốn làm bằng các bình phương, chỉ còn một phần tư. Ta được cặp $(82;\ 9)$ với độ lệch $1$. Thử lại nhé: $6724=6723+1$. Alice lau chữ "suýt" đi.
 
-![Hình 1. Cánh cửa kho thóc lúc sáng sớm. Hàng của số 61 trắng và nhẵn.](figs/1-door.svg)
+Vậy là một cặp gần đúng cũng đáng giữ. Độ lệch $-1$ chỉ cần một đám cưới: $(-1)\cdot(-1)=1$. Độ lệch $2$ hoặc $-2$ cần một đám cưới và một nhát cắt, mà nhát cắt nào cũng thành công. Cạnh lớn mới là $x^2+d\,y^2$. Vì $d\,y^2$ chỉ hơn kém $x^2$ có $2$ đơn vị, nên cạnh ấy bằng $2x^2$ thêm hoặc bớt $2$, là số chẵn. Cạnh nhỏ mới $2xy$ cũng chẵn.
 
-## Mét vuông ấy ở đâu
+| $d$ | Cặp | Độ lệch | Cưới chính nó | Độ lệch | Rồi sao nữa |
+|---:|---:|---:|---:|---:|---|
+| 2 | $(1;\ 1)$ | −1 | $(3;\ 2)$ | 1 | xong |
+| 83 | $(9;\ 1)$ | −2 | $(164;\ 18)$ | 4 | chia đôi: $(82;\ 9)$ |
+| 6 | $(3;\ 1)$ | 3 | $(15;\ 6)$ | 9 | chia ba: $(5;\ 2)$ |
+| 61 | $(8;\ 1)$ | 3 | $(125;\ 16)$ | 9 | cạnh lẻ một phần ba mét |
 
-Bà hai không nghe. Bà đã vạch xuống đất một hình vuông mỗi cạnh ba mét, và bà đứng trước nó như người ta đứng trước cái tủ không lọt qua cửa.
+Dòng cuối của bảng chính là dòng thứ ba trên cửa. Với sáu mươi mốt thửa, cặp nhỏ gần đúng nhất là $(8;\ 1)$, có độ lệch $64-61=3$. Con của nó có độ lệch $9$. Muốn đưa $9$ về $1$ thì phải chia cả hai cạnh cho ba. Với sáu thửa thì chia được, như hàng ngay phía trên cho thấy: $25=24+1$. Nhưng $125$ không chia hết cho ba. Gặp độ lệch $3$ thì phải thử, và với sáu mươi mốt thì hỏng.
 
-"Đây là thửa lớn của cháu," bà nói. "Giờ cháu đặt hai thửa kia vào trong đi."
+![Hình 4. Ba cặp cưới chính mình. Hai đứa con cứu được, đứa thứ ba có cạnh không chia hết cho 3.](figs/04-vi.svg)
 
-"Không vào được ạ," Oliver nói. "Hai nhân hai với hai nhân hai. Đặt cạnh nhau thì dài đến bốn."
+## Số chữ số đúng tăng gấp đôi
 
-"Thế thì gộp lại thành *một*."
+Trong truyện trước, phân số $x/y$ nằm sát $\sqrt d$. Vậy hãy cho $(3;\ 2)$ cưới chính nó, rồi cho đứa con cưới chính nó, cứ thế mãi, mỗi lần lại viết phân số ra. Những chữ số in đậm trùng với $\sqrt2$, số bắt đầu bằng $1{,}41421356237309$.
 
-Cậu định nói là không thể. Rồi cậu nhớ tới cái đồng hồ trên quả đồi thứ bảy, và cái vòng tròn nằm quanh một hình vuông. "Nếu chúng là một hình vuông," cậu nói chậm rãi, "thì nó có tám mét vuông. Và cạnh nó dài hơn hai. Hai lần căn bậc hai của hai. Tức là hai mét tám mươi ba."
+| Cặp | Phân số viết thập phân | Số chữ số đúng |
+|---:|---|---:|
+| $(3;\ 2)$ | **1**,5 | 1 |
+| $(17;\ 12)$ | **1,41**6666 | 3 |
+| $(577;\ 408)$ | **1,41421**5686 | 6 |
+| $(665\,857;\ 470\,832)$ | **1,41421356237**4689 | 12 |
 
-Thế là bà vẽ, hai mét tám mươi ba nhân hai mét tám mươi ba, ngay ngắn trong một góc của thửa lớn. Và bây giờ ai cũng thấy mét vuông kia ở đâu. Nó là một cái viền. Nó chạy dọc hai cạnh thửa ruộng, hẹp như tấm ván, và nó có một chỗ gập góc.
+Mỗi đám cưới làm số chữ số đúng tăng khoảng gấp đôi. Sai số của phân số $x/y$ vào khoảng $1$ chia cho $2\sqrt2\,y^2$. Với $(17;\ 12)$ thì đó là khoảng $1/407$. Con của nó có cạnh nhỏ $2\cdot17\cdot12=408$. Hai số gần nhau như vậy không phải ngẫu nhiên: $x$ gần bằng $\sqrt2\,y$, nên $2xy$ gần bằng $2\sqrt2\,y^2$. Còn sai số của chính đứa con là $1$ chia cho $2\sqrt2\cdot408^2$, vậy là nhỏ hơn $1/408^2$. Trước sai khoảng một phần bốn trăm, giờ sai chưa đến một phần của bốn trăm nhân bốn trăm. Vì thế số chữ số đúng tăng gấp đôi.
 
-"Đấy," bà hai nói và thở phào. "Tôi chỉ muốn biết thế thôi. Nó nằm ở đấy."
+![Hình 5. Số chữ số đúng sau mỗi đám cưới. Mỗi lần tăng khoảng gấp đôi.](figs/05-vi.svg)
 
-Bà cắt cái viền ra ở chỗ gập và đặt hai mảnh nối đuôi nhau. Nó thành một dải. Alice lấy thước đo dọc theo dải. Nó dài năm mét tám mươi ba và rộng mười bảy xăng-ti-mét.
+Trong này còn giấu một quy tắc rất cũ. Phân số của đứa con là $(x^2+2y^2)/(2xy)$, đúng bằng số nằm chính giữa $x/y$ và $2y/x$, vì $x^2/(2xy)$ là một nửa số thứ nhất, còn $2y^2/(2xy)$ là một nửa số thứ hai. Từ $\tfrac32$ và $\tfrac43$ ta được $\tfrac{17}{12}$. Nếu một trong hai số hơi lớn hơn căn thì số kia hơi nhỏ hơn, và điểm giữa tốt hơn hẳn cả hai. Số kế tiếp, $577/408$, nằm trong những quy tắc dựng bàn thờ có từ hơn hai nghìn năm trước.
 
-"Là cạnh lớn với cạnh nhỏ," Alice nói. "Ba mét, và hai mét tám mươi ba. Cộng lại là chiều dài. Còn chiều rộng là phần chênh giữa hai cạnh ấy."
+## Con đường đã đi
 
-"Mà tất cả là một mét vuông," bà hai nói. "Vì nó phải thế."
+![Hình 6. Từ phép cộng hỏng đến đám cưới, chiếc gương và những lần chữa.](figs/06-vi.svg)
 
-![Hình 2. Hai thửa nhỏ gộp thành một hình vuông, và quanh nó là cái viền. Có thể trải viền ra thành một dải. Dải dài bằng hai cạnh cộng lại và rộng bằng phần chênh giữa chúng.](figs/2-strip.svg)
+Bà công chứng viên cụp ô và ghi các đám cưới trong ngày vào mục thời tiết. Trên cửa nhà kho, giữa dòng thứ nhất và dòng thứ hai, vẫn còn chỗ cho mấy câu thơ:
 
-Họ làm luôn hàng thứ hai, vì giờ thì vui rồi. Ở đó thửa lớn rộng mười bảy mét, và cái viền chạy quanh nó như một dải ruy băng. Dải dài gần ba mươi tư mét mà chỉ rộng ba xăng-ti-mét. Đến hàng thứ ba thì họ phải dùng cả cái sân và con đường xuống tận cổng. Dải dài một trăm chín mươi tám mét, chỉ rộng có nửa xăng-ti-mét. Đem buộc gói quà cũng được.
+::: {.verse}
+**Giữ lấy một cặp**
 
-"Lần nào cũng một mét vuông," bà hai nói. "Chỉ có mảnh đi thôi."
-
-## Oliver làm gì với những cái dải
-
-Oliver đã viết ba chiều dài thành một hàng.
-
-| Hàng trên cửa | 3 \| 2 | 17 \| 12 | 99 \| 70 |
-|---|---|---|---|
-| Chiều dài của dải | 5,83 | 33,97 | 197,99 |
-| Chiều rộng của dải | 0,17 | 0,029 | 0,0051 |
-
-Cậu chẳng định làm gì với chúng cả. Cậu chỉ muốn biết dải thứ hai dài gấp mấy lần dải thứ nhất. Thế là cậu chia. Rồi cậu ngoái lại sau lưng, như có ai vừa gọi, và lấy dải thứ ba chia cho dải thứ hai.
-
-"Alice," cậu nói. "Dải thứ nhất dài bao nhiêu?"
-
-"Năm phẩy tám ba."
-
-"Dải thứ hai dài *gấp* năm phẩy tám ba lần dải thứ nhất. Và dải thứ ba dài gấp năm phẩy tám ba lần dải thứ hai." Mặt cậu tái đi. "Ông cụ có cộng đâu. Ông cụ *nhân!* Em xem này. Nếu anh nhân hai chiều dài với nhau, và nhân cả hai chiều rộng với nhau, thì diện tích là bao nhiêu?"
-
-"Một nhân một," Alice nói.
-
-"Một nhân một là *một!* Nó lại phải là một mét vuông. Nó không thể làm khác được!"
-
-"Nhưng thế thì anh mới có một cái dải," Alice nói, "và anh chưa biết nó có thuộc về thửa ruộng nào không. Anh cần mười bảy và mười hai. Những số nguyên. Trong cái năm phẩy tám ba của anh, chúng ở chỗ nào?"
-
-Oliver mở miệng rồi lại ngậm vào. Nhưng chiều dài ấy đâu chỉ là năm phẩy tám ba. Nó là ba cộng hai lần căn bậc hai của hai. Cậu viết $r$ thay cho cái căn, vì cậu đang vội, và cậu chỉ biết đúng một điều về $r$, là $r$ nhân $r$ bằng 2.
-
-$$(3+2r)(3+2r)=9+12r+4rr=17+12r$$
-
-Mười bảy đứng đó, và mười hai cũng đứng đó.
-
-Không ai nói gì. Trên cây lê con chim sáo hót, hót như thể nó biết chuyện này từ lâu rồi.
-
-Bạn có muốn tự làm hàng tiếp theo không? Bạn nhân $3+2r$ với $17+12r$, và thay $rr$ bằng 2. Bạn biết trước kết quả phải là gì rồi, vì nó viết trên cửa kia.
-
-![Hình 3. Quy tắc nhân chéo. Nhân thẳng thì ra cạnh lớn, và ở đó các cạnh nhỏ tính gấp đôi. Nhân chéo thì ra cạnh nhỏ.](figs/3-cross.svg)
-
-"Ba nhân mười bảy, và hai nhân mười hai nhân hai," Alice nói, "là năm mươi mốt và bốn mươi tám. *Chín mươi chín.* Còn nhân chéo thì ba mươi sáu và ba mươi tư. Bảy mươi!" Cô vẽ những đường nối từ số này sang số kia, và chúng thành một dấu chéo. "Ông cụ chẳng phải thử gì cả. Ông cụ chỉ việc nhân chéo. Vừa vắt sữa vừa làm cũng được."
-
-Oliver đã sang đến hàng thứ tư, hàng chưa từng có. "Năm trăm bảy mươi bảy và bốn trăm lẻ tám," cậu nói. Cậu thử lại, rồi thử lại lần nữa, vì nó lớn quá: 332.929, còn hai lần số kia là 332.928. Bà hai đưa cho cậu một viên phấn. Bà đưa rất trang trọng. Nhưng cậu không viết lên cửa. Cậu viết lên bức tường bên cạnh.
-
-::: {.play #crossing-board}
-![](figs/play-still.svg)
-
-**Tấm bảng nhân chéo.** Bạn chọn số thửa và hai hàng, rồi nhân chéo chúng. Tấm bảng cho biết phần lệch biến thành bao nhiêu. Với hai thửa, bạn cần ít nhất mấy lần nhân chéo để được một cạnh dài hơn một triệu mét? Rồi bạn sang số 61, nơi không hàng nào tốt cả. Nhân chéo có ra được một hàng tốt không? Trên giấy: bạn viết hai cặp số, cặp này dưới cặp kia, rồi vẽ hai đường thẳng và dấu chéo.
+| Cộng vào thì hỏng cả đôi,
+| Nhân lên, căn gặp căn rồi hết căn.
+| Mặt gương giải nỗi băn khoăn:
+| Nhân xong đổi dấu, khó khăn gì đâu.
+| Dấu kia đổi trước, nhân sau,
+| Hai đường rồi cũng gặp nhau một nhà.
+| Lệch hai thì chữa được mà,
+| Lệch ba có lúc chữa ra, có không.
+| Cặp đầu tiên, vẫn chờ mong:
+| Sáu mươi mốt thửa, long đong kiếm hoài.
 :::
 
-## Chỉ cần một là đủ
-
-"Vậy nếu có một cái," bà hai nói, "thì muốn bao nhiêu cũng có."
-
-"Nhiều vô tận ạ," Oliver nói. Cậu ngồi trên bờ tường, đung đưa hai chân. "Với sáu mươi mốt cháu chỉ cần *một* cái thôi. Đúng một cái. Phần còn lại tự nó đến."
-
-Phải một lúc sau họ mới nhận ra.
-
-"Nhưng mình cũng chỉ cần có một cái thôi mà," Alice nói. "Và mình không có cái ấy."
-
-Dù vậy cô vẫn nghĩ ra một ý. Cô lấy danh sách hôm qua ra. "Nếu mình nhân chéo những cặp hỏng thì sao?" cô nói. "Tám và một thì thừa ba. Ba mươi chín và năm thì thiếu bốn. Có khi chúng giúp được nhau."
-
-Họ lấy $r$ là căn bậc hai của 61, nên các cạnh nhỏ không tính gấp đôi nữa mà tính gấp sáu mươi mốt lần. Cặp mới là 617 và 79. Họ tính với biết bao hy vọng, và bà hai giữ tờ giấy cho khỏi bay.
-
-Thiếu mười hai.
-
-"Ba nhân bốn," Alice nói. "À. Phải rồi. Dải kia có diện tích ba, và giờ thành ba nhân bốn. Những phần *lệch* cũng nhân với nhau. Một nhân một thì vẫn là một. Nhưng ba nhân ba là chín, và càng làm càng hỏng." Cô nhân chéo cặp tám và một với chính nó cho chắc, được 125 và 16, và thừa chín.
-
-"Vậy cái tốt thì tốt mãi," Oliver nói. "Còn cái hỏng thì mỗi lúc một hỏng thêm."
-
-"Tôi biết một gia đình y như vậy," bà công chứng viên nói.
+Dòng thứ ba vẫn thế, một mảng gỗ bóng loáng không có chữ nào. Chỉ cần một đáp số cho số sáu mươi mốt là có cả cầu thang, nhưng chẳng ai làm lễ cưới được cho một cặp chưa tìm thấy. Có nơi nào cất giữ những cặp đầu tiên không?
 
 ## Bí mật toán học
 
-Đằng sau cái dải là một công thức mà ai cũng học ở trường. Với $r=\sqrt d$ ta có
+> **Phép hợp thành.** Cho $d>0$ là số nguyên không phải số chính phương. **Chuẩn** của $x+y\sqrt d$ là
+>
+> $$N(x+y\sqrt d)=(x+y\sqrt d)(x-y\sqrt d)=x^2-d\,y^2$$
+>
+> Với mọi số nguyên $x,y,u,v$ ta có $N(\alpha\beta)=N(\alpha)\,N(\beta)$, trong đó $\alpha=x+y\sqrt d$ và $\beta=u+v\sqrt d$. Viết đầy đủ, đẳng thức này là
+>
+> $$\begin{gathered}(x^2-d\,y^2)(u^2-d\,v^2)\\=(xu+d\,yv)^2-d\,(xv+yu)^2\end{gathered}$$
+>
+> **Do đó các nghiệm của $x^2-d\,y^2=1$ lập thành một nhóm.** Tích của hai nghiệm là một nghiệm, nhân với $(1;\ 0)$ thì không thay đổi gì, và $(x;\ -y)$ gỡ lại việc của $(x;\ y)$. Người làm toán gọi $(1;\ 0)$ là **phần tử đơn vị** và gọi $(x;\ -y)$ là **nghịch đảo** của $(x;\ y)$.
 
-$$x^2-dy^2=(x+yr)(x-yr).$$
+Cách đọc các ký hiệu: $\alpha$ và $\beta$, đọc là an-pha và bê-ta, là tên gọi tắt của hai số có chứa căn. $N$ là cái mà trong truyện ta gọi là độ lệch. Từ số $x+y\sqrt d$ bao giờ cũng đọc lại được cặp $(x;\ y)$, vì $\sqrt d$ là số vô tỉ, tức là không viết được thành phân số, nên hai cặp khác nhau không bao giờ cho cùng một số.
 
-Ngoặc thứ nhất là chiều dài của dải, ngoặc thứ hai là chiều rộng. Khi ta nhân hai chiều dài, những phần có $r$ gộp lại với nhau, những phần không có $r$ gộp lại với nhau, vì $r^2=d$ là một số nguyên:
+## Sổ tay của Alice
 
-$$\begin{aligned}(x+yr)(u+vr)&=X+Yr,\\X&=xu+dyv,\\Y&=xv+yu.\end{aligned}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Một cặp viết thành một số | Bước dọc cạnh gạch và bước theo đường chéo | Nhân hai cặp với nhau |
+| Phép hợp thành | Chiếc hộp bốn ngăn, trong một ngăn căn biến mất | Tạo đáp số mới từ hai đáp số cũ |
+| Số liên hợp | Chiếc gương đổi một dấu | Hiểu vì sao độ lệch nhân với nhau |
+| Nhóm các đáp số | Cầu thang đi lên được và đi xuống được | Đi từ đáp số này sang đáp số kề bên rồi trở lại |
+| Chữa một cặp | Cho cặp suýt đúng cưới chính nó, rồi cắt đôi | Dùng được độ lệch $-1$, $2$ và $-2$, đôi khi cả số khác |
 
-Với chiều rộng cũng thế, chỉ khác là $-r$ đứng ở chỗ của $r$. Vậy tích của hai chiều rộng là $X-Yr$, với đúng $X$ và $Y$ ấy. Ta nhân cả hai và được
+## Thử nghĩ xem
 
-$$(x^2-dy^2)(u^2-dv^2)=X^2-dY^2.$$
+1. Một cặp có độ lệch $1$ cưới một cặp có độ lệch $-1$. Con của chúng có độ lệch bao nhiêu? Hãy thử với $(3;\ 2)$ và $(1;\ 1)$ cho hai thửa ruộng.
+2. Khi $d=4$, số $x+y\sqrt4$ chính là $x+2y$. Phần nào của truyện hỏng ở đó?
+3. Cho $(3;\ 2)$ cưới hình trong gương của nó là $(3;\ -2)$ thì được gì?
 
-**Các phần lệch nhân với nhau.** Đó là quy tắc Brahmagupta, và nó đúng với mọi số. **Nếu cả hai phần lệch đều là 1 thì phần lệch mới là 1.** Vậy hai nghiệm của phương trình Pell sinh ra nghiệm thứ ba. Nếu có một nghiệm với $y\ge1$ thì có vô số nghiệm, vì dải mỗi lần một dài thêm: một chiều dài lớn hơn 1 nhân với một chiều dài lớn hơn 1 thì dài hơn cả hai.
-
-Quy tắc này có một người chị em. Trong chương về những sàn nhảy, nó nói rằng tổng hai bình phương nhân với tổng hai bình phương lại là tổng hai bình phương. Nếu đặt $d=-1$ vào công thức ở trên, ta được đúng điều ấy.
-
-## Thử tại nhà: hình chữ nhật dài thêm
-
-Bạn lấy một tờ giấy dài 16 xăng-ti-mét, rộng 9 xăng-ti-mét. Cắt dọc chính giữa rồi đặt hai nửa nối đuôi nhau. Bây giờ nó dài bao nhiêu, rộng bao nhiêu, và diện tích là bao nhiêu? Bạn làm tiếp đến khi nó mảnh quá không cắt được nữa. Được mấy lần? Bạn vừa làm những cái dải như của Oliver: mỗi lúc một dài, mà không bao giờ to thêm.
-
-## Câu đố
-
-1. Với ba thửa bằng nhau, 2 và 1 là một cặp tốt. Bạn nhân chéo nó với chính nó, rồi nhân thêm lần nữa với 2 và 1. Được gì?
-2. Bạn nhân chéo 3 và 2 với cặp 1 và 0. Điều gì xảy ra, và vì sao phải như thế?
-3. Với 61, cặp 39 và 5 thiếu bốn. Bạn nhân chéo nó với chính nó. Rồi bạn nhìn hai số mới. Có làm chúng nhỏ lại được không?
-
-::: answers
-**1.** Trước hết là 7 và 4, rồi 26 và 15. Thử lại: $676=3\cdot225+1$. **2.** Không có gì xảy ra. Vẫn là 3 và 2. Dải của 1 và 0 dài một mét, rộng một mét, mà nhân với một thì chẳng thay đổi gì. **3.** Ta được 3046 và 390, và phần lệch là $(-4)\cdot(-4)=16$. Cả hai số đều chẵn. Bạn chia đôi chúng, và phần lệch chỉ còn một phần tư: 1523 và 195, thừa bốn. Bạn nhớ cặp này đến thứ Sáu nhé.
+::: {.answers}
+**Lời giải.** 1. Độ lệch là $1\cdot(-1)=-1$. Đứa con là $(3+4;\ 3+2)=(7;\ 5)$, và $49-50=-1$. Một cặp như thế có cưới bao nhiêu đáp số cũng không thành đáp số, vì dấu trừ còn nguyên. Nó cần một cặp thứ hai cũng mang dấu trừ. 2. Không còn đọc lại được cặp số từ con số nữa: $(3;\ 0)$ và $(1;\ 1)$ đều cho $3$. Căn không phải số vô tỉ, nên phần nguyên và phần căn nhập vào nhau. 3. Được $(9-8;\ -6+6)=(1;\ 0)$, nghiệm tầm thường. Lên một bậc rồi xuống một bậc thì về đúng chỗ đang đứng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai vạch được xuống đất một dải rộng nửa xăng-ti-mét mà dài hai trăm mét. Và nếu làm tròn các chiều dài như trong bảng thì dài nhân rộng không đúng bằng 1, chỉ gần bằng thôi. Với chính căn bậc hai thì nó đúng hẳn. Vì thế Oliver viết $r$ chứ không viết 1,41.
+**Những đám cưới đầu tiên.** Quy tắc tạo cặp mới từ hai cặp cũ có trong cuốn sách mà nhà thiên văn Ấn Độ Brahmagupta viết năm 628, ở thành phố Bhillamala, ngày nay là Bhinmal. Quy tắc ấy tên là *samasa*, nghĩa là hợp lại. Ông biết rằng chỉ cần có độ lệch $-1$, $2$ hoặc $-2$ là đủ, và ông cũng có cách cho $4$ và $-4$. Một trong các ví dụ của ông là $83$ thửa ruộng, với đúng cách chữa trên cánh cửa nhà kho. Hơn một nghìn năm sau, các nhà toán học châu Âu mới tìm lại được quy tắc này.
 
-## Trên bến tàu
+*Nguồn: MacTutor, "Pell's equation" và "Brahmagupta".*
 
-"Nói lại lần nữa đi," bà hai bảo. Bà muốn làm được mà không cần giấy, ở ngoài đồng, trong lúc đẩy xe. Thế là Alice đặt cho bà một câu vừa đi vừa đọc được.
+**Căn bậc hai làm bằng dây.** Cổ hơn nữa là các bộ Sulbasutra, những quy tắc của Ấn Độ để dựng bàn thờ bằng dây và cọc. Hai bộ trong số đó dạy cách lấy đường chéo của hình vuông: lấy một đơn vị, thêm một phần ba của nó, thêm một phần tư của phần ba ấy, rồi bớt đi một phần ba mươi tư của phần tư này. Tính ra là $1+\tfrac13+\tfrac1{12}-\tfrac1{408}$, tức là $577/408$, phân số thứ ba trong bảng của ta. Sách không nói người ta tìm ra nó bằng cách nào. Hai bước đầu dừng ở $17/12$, nên có lẽ phân số ấy đã được biết đến trước.
 
-::: verse
-| Lớn nhân lớn, để một phần,
-| nhỏ nhân nhỏ, gấp hai lần, cộng vô.
-| Rồi nhân chéo, cộng một xô,
-| hai ô tốt lại ra ô tốt liền.
-:::
-
-Sáu giờ, quả chuông của ngọn đồi thứ hai kêu, xa tít bên kia mặt nước. Tách, tách, tách, cái bánh xe lăn đi, và người ta nghe tiếng bà nhẩm đọc suốt dọc đường xuống con suối.
-
-Alice lại đứng trước cánh cửa. Nắng thấp như hôm qua, và những hàng số hiện lên trên gỗ. Cô đặt bàn tay lên hàng đầu. Số ba, cái gạch và số hai rộng vừa bằng ba ngón tay cô. Chín mươi chín và bảy mươi thì hết cả bàn tay.
-
-Rồi cô đến hàng cuối cùng, nơi gỗ trắng ra.
-
-"Anh Oliver," cô nói. "Anh lại đây dang tay ra xem nào."
-
-Cậu lại gần. Chỗ trắng bắt đầu ngay sau số 61, và nó dài đúng một sải tay cậu.
-
-"Nhiều chỗ thế," Alice nói, "mà chỉ để viết hai con số."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Brahmagupta, người thích đặt tên sách cho hay**
-
-Brahmagupta viết cuốn sách lớn của mình về thiên văn và các con số năm 628, ở Bhillamala, nay là thành phố Bhinmal ở Ấn Độ. Về sau ông đứng đầu đài thiên văn ở Ujjain. Trong cuốn sách ấy có quy tắc để hai cặp số sinh ra cặp thứ ba. Ở Ấn Độ người ta gọi nó là *samasa*. Ông còn dùng nó cho cả những cặp hỏng. Với 83, ông bắt đầu bằng 9 và 1, thiếu hai. Ông nhân chéo nó với chính nó, chia đôi kết quả và được 82 và 9, vừa đúng. Năm 67 tuổi ông viết cuốn thứ hai. Tên sách có nghĩa là "một miếng ăn".
-
-*Nguồn: MacTutor History of Mathematics, trang "Brahmagupta" và trang "Phương trình Pell".*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Hàng thứ tư, để xây bàn thờ**
-
-Các bộ Sulbasutra là những cuốn sách Ấn Độ cổ ghi quy tắc xây bàn thờ. Hai cuốn trong số đó, của Apastamba và của Katyayana, nói đường chéo của hình vuông dài bao nhiêu: "Lấy độ dài một đơn vị, thêm một phần ba của nó, rồi thêm một phần tư của phần ba ấy, bớt đi một phần ba mươi tư của chính phần tư ấy." Tính ra thì được $577/408$. Đó chính là hai số mà Oliver viết lên tường. So với căn bậc hai của 2, năm chữ số đầu sau dấu phẩy đều đúng.
-
-*Nguồn: MacTutor History of Mathematics, trang "Các bộ Sulbasutra của Ấn Độ".*
-:::
-
-::: links
-**Truyện sau:** 8.3, *Ngọn tháp biết trước*, nơi Alice leo lên bản vẽ của người thợ làm bánh răng, từng tầng một.
-
-**Quay lại:** T1 6.3, *Hai xe gạch tốt gộp thành một xe tốt*, để xem lại người chị em của quy tắc này, và T1 7.3, *Ngọn tháp không có tầng cuối*, để xem lại căn bậc hai của hai.
-
-**Bưu thiếp từ ga A3** (Nhóm): *"Oliver thân mến, một phép nhân chéo, một thứ chẳng làm thay đổi gì, và một đường quay lại. Có ba thứ ấy là bạn đang ở nhà chúng tôi rồi, chỉ là chưa ai bảo bạn. Edmund & Sons, chi nhánh Những Cách Đi."*
-
-**Trong Math3 Handbook:** T1, mục 8.2, mệnh đề `prop:pell-composition` và bổ đề `lem:pell-sizes`.
-:::
+*Nguồn: MacTutor, "The Indian Sulbasutras".*

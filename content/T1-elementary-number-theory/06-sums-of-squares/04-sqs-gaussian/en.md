@@ -1,228 +1,196 @@
 ---
 title: Numbers with a Street and a Lane
+form: 2
+quote: "I have walked these hills for thirty years, and nobody has ever lived at a sum."
+by: "The postman, handing back a parcel"
 ---
 
-::: sofar
-**The story so far.** A load of tiles becomes two square floors exactly when each number in it that leaves three over four has a partner. Oliver and Alice found it yesterday, and they were so glad that they read it out aloud. Five villages stood at the fence and heard it. They have taken their tiles and have driven away, the Sevens, the Elevens, the Fifteens, the Twenty-ones and the Twenty-eights. Tomorrow a man with a kiln will grind the tiles for paths. It is Thursday, day 39.
+The parcel had come back for the third time, and by now it leaked.
+
+There was a pot of glue in it, a birthday present from Rennagrun to his sister. She lived in a village where nobody had ever found time to think of names for the streets. So the houses had numbers, and hers was written on the lid: *2 + i*. The postman had tried to work it out and had given up at the plus sign. Under the number there was a second line in small letters, and it had made him angry: *If I am out, please multiply by i.*
+
+"She is always out," said Rennagrun sadly. "She has three friends who take in her parcels."
+
+Alice turned the parcel round until the glue ran the other way. An address with a plus in it, and one was even supposed to multiply it. What kind of number does a postman have to take with him, if he wants to get rid of a pot of glue?
+
+## Two along the street, one up the lane
+
+In that village the well stands in the middle and has the number $0$. The streets run from west to east, and the lanes run from south to north. From the well you go so many crossings along the street, and then so many up the lane. For lane steps the villagers write an $i$. So $2+i$ means: two crossings along the street and one up the lane. For steps the other way there are minus signs.
+
+Such an address, $a+bi$ with whole numbers $a$ and $b$, is called a **Gaussian integer**. Adding is walking on. Now for the second line on the lid. To multiply by $i$ means a *quarter turn* round the well, to the left. The house $1$ in the street goes to $i$ in the lane, and this agrees with $1\cdot i=i$. The house $i$ goes on to $-1$.
+
+![Figure 1. The village with the well in the middle. Each multiplication by i takes the postman a quarter turn further, from the sister to her three friends and back to her.](figs/01-en.svg)
+
+| The house | One quarter turn further |
+|---|---|
+| $2+i$ | $(2+i)\cdot i=-1+2i$ |
+| $-1+2i$ | $(-1+2i)\cdot i=-2-i$ |
+| $-2-i$ | $(-2-i)\cdot i=1-2i$ |
+| $1-2i$ | $(1-2i)\cdot i=2+i$ |
+
+Do it twice and you have a half turn. A half turn makes $1$ into $-1$. So
+
+$$i\cdot i=-1$$
+
+Oliver had heard of this as something terrible, a number that does not exist. Here it was a turn in a village. With this one rule you can multiply any two addresses, just as you multiply brackets at school, and wherever $i\cdot i$ comes up you write $-1$:
+
+$$(2+i)(3+2i)=6+4i+3i+2\,i\cdot i=4+7i$$
+
+The carter with the bent wheel had stopped at that house: a step of two forward and one to the side, three times, then a quarter turn and twice more. So the step had been a number all along, and the drive had been a multiplication.
+
+## Every load that is good has an address
+
+For each address there is one plain whole number, the square of its distance from the well. By Pythagoras it is $a^2+b^2$. It is called the **norm** $N(a+bi)$. The norm of $2+i$ is $5$, and the norm of $4+7i$ is $65$. The product rule of tale 6.3 now becomes very short: *the norm of a product is the product of the norms.*
+
+A load of tiles is good exactly when it is the norm of an address. So whoever knows how addresses fall apart into factors knows the loads.
+
+And they do fall apart where you do not expect it. "Five is prime," said Oliver. "Five has always been prime." It is, in the street. But with the lanes there is
+
+$$(2+i)(2-i)=4-2i+2i-i\cdot i=4+1=5$$
+
+![Figure 2. The multiples of 2 + i are the corners of a tilted grid. Its tiles have area 5. The house 5 lies on a corner, and the house 3 does not.](figs/02-en.svg)
+
+Does each prime break like that? If $3$ is a product of two addresses, the two norms multiply to $N(3)=9$. The cheap way is $1\cdot9$. The norm is $1$ only for the four houses $1$, $i$, $-1$ and $-i$ next to the well. They are called **units**, and to multiply by one of them is only a turn. A true break of $3$ needs norms $3\cdot3$, and $3$ is no sum of two squares. So $3$ stays in one piece.
+
+An address that is not $0$, is no unit, and breaks only in the cheap way is a **Gaussian prime**. An address and its three turns count as one prime in four positions.
+
+| Number | Norm | In the village |
+|---|---:|---|
+| $2$ | $4$ | $(1+i)(1-i)$, the same prime twice, up to a turn |
+| $3$ | $9$ | stays whole |
+| $5$ | $25$ | $(2+i)(2-i)$ |
+| $7$ | $49$ | stays whole |
+| $13$ | $169$ | $(3+2i)(3-2i)$ |
+
+## The remainder is never far away
+
+So far these are old facts in new words. To learn more, we must know one thing: does a number always break into the same pieces? If $5$ also broke into quite different primes, nothing could be concluded from them. In the street a number has only one factorization into primes. The reason was in Chapter 1: one can divide with a remainder that is smaller than the divisor, and from this come Euclid's algorithm and everything else.
+
+Can you divide $5+3i$ by $2+i$ with a remainder? The multiples of $2+i$ are the corners of the tilted grid. The house $5+3i$ is on no corner, but it lies in some tile, and a tile has four corners. Take the nearest one. It is $6+3i=3\,(2+i)$, and the way from there to the house is the remainder $-1$:
+
+$$5+3i=3\,(2+i)+(-1)$$
+
+![Figure 3. The house 5 + 3i in the tilted grid. The nearest corner is 6 + 3i. The worst place in a tile is its middle.](figs/03-en.svg)
+
+How far can the nearest corner be? The worst place is the middle of a tile. From there it is half a diagonal to each corner. If the side is $s$, then the square of half a diagonal is $\left(\tfrac s2\right)^2+\left(\tfrac s2\right)^2=\tfrac{s^2}2$. So the norm of the remainder is at most half the norm of the divisor. This is all that Euclid needs. Divide, take the remainder as the new divisor, divide again. The norms are whole numbers that get smaller each time, so it stops, and the last divisor is the greatest common one.
+
+The rest is as in Chapter 1. Here it is with numbers. Suppose that the prime $2+i$ divides the product $3B$, where $B$ is some address that we do not know. Divide $3$ by $2+i$:
+
+$$3=(1-i)(2+i)+i$$
+
+The remainder is $i$, a unit. Now multiply everything by $B$ and bring one piece to the other side:
+
+$$i\,B=3B-(1-i)(2+i)B$$
+
+Both pieces on the right are multiples of $2+i$. So $iB$ is one too, and $B$ is only $iB$ in another position. The prime $2+i$ divides $B$.
+
+It goes like this for each Gaussian prime and each address that it does not divide. They have only units in common, so Euclid ends at a unit, perhaps after more steps. *A prime that divides a product divides one of the factors.* If a number has two factorizations, each prime of the one therefore divides a prime of the other, and is the same prime up to a turn. One can cancel them pair by pair. So the factorization is unique, up to order and turns.
+
+## The village with the long blocks
+
+Is that not so everywhere? Behind the hill there is a village where the lanes are longer. One lane step there is $w$ with $w\cdot w=-5$. An address $a+bw$ has the norm $a^2+5b^2$, norms multiply there too, by the same calculation, and yet look at the house $6$:
+
+$$6=2\cdot3=(1+w)(1-w)$$
+
+The four factors have the norms $4$, $9$, $6$ and $6$, and $4\cdot9=6\cdot6$. To break one of them you would need a norm $2$ or $3$, and $a^2+5b^2$ is never $2$ or $3$. So none of them breaks. The units there are only $1$ and $-1$, so $1+w$ is not a turned $2$ or $3$. The house $6$ has two factorizations with nothing in common.
+
+![Figure 4. The corners are the multiples of 2, and each circle has the radius 2. In the village with square blocks the circles cover everything. With long blocks a gap is left, and 1 + w lies in it.](figs/04-en.svg)
+
+What is broken? Try to divide $1+w$ by $2$. The multiples of $2$ are corners again, and $1+w$ lies in the middle between four of them: $0$, $2$, $2w$ and $2+2w$. From each corner the remainder has the norm $1+5=6$. But the divisor $2$ has only the norm $4$. No remainder is smaller than the divisor, and Euclid's algorithm cannot go on. With square blocks this never happens.
+
+## Thirteen meets a product
+
+Now the reward. Take a prime $p$ that leaves $1$ when it is divided by $4$. From Chapter 3 we know that there is an $a$ for which $p$ divides $a^2+1$. For $13$ it is $a=5$, since $26=2\cdot13$. In the village it is a product:
+
+$$26=5^2+1=(5+i)(5-i)$$
+
+Is $13$ a Gaussian prime? Then it would have to divide one of the factors. But the multiples of $13$ have two coordinates that are both multiples of $13$, and in $5+i$ and $5-i$ the lane number is $1$ and $-1$. So $13$ divides the product and neither factor. It is no Gaussian prime, and it breaks into two pieces that are no units. Their norms multiply to $169$, and so each of them has norm $13$. A piece $x+yi$ with norm $13$ is a floor: $x^2+y^2=13$.
+
+Thirteen was only an example. *Each prime that leaves $1$ is a sum of two squares.* It is the third proof in this chapter, after the chairs and the windmills.
+
+It also gives the full list of the Gaussian primes: $1+i$, the primes that leave $3$, and two addresses $x+yi$ and $x-yi$ for each prime that leaves $1$, all of them with their turns.
+
+![Figure 5. The 316 Gaussian primes with norm below 400. On the street and the main lane there are only primes that leave 3, in orange.](figs/05-en.svg)
+
+The proof even tells you where to look. The piece that $13$ has in common with $5+i$ is the greatest common divisor of the two, and Euclid's algorithm finds that quickly. Take the prime $1069$. It divides $249^2+1$. (The power $2^{267}$ leaves $820$, where $267$ is a quarter of $1068$, and $249$ is $1069-820$. The secret below gives this method.)
+
+| Divide | by | Remainder | Its norm |
+|---|---|---|---:|
+| $1069$ | $249+i$ | $73-4i$ | $5345$ |
+| $249+i$ | $73-4i$ | $30+13i$ | $1069$ |
+| $73-4i$ | $30+13i$ | $0$ | $0$ |
+
+So $1069=30^2+13^2$, after three divisions. Because the norm falls at least by half each time, a prime with a hundred digits needs only some hundreds of divisions.
+
+And the count from tale 6.3 has a reason at last. Why has $65$ sixteen points on its circle? An address with norm $65$ is made of one piece of $5$ and one piece of $13$. There are two choices for each, and then four turns.
+
+![Figure 6. From each of the two primes one piece is chosen. This gives four addresses with norm 65, and each has four positions.](figs/06-en.svg)
+
+$2\cdot2\cdot4=16$. Because the factorization is unique, no two choices give the same house.
+
+## The road so far
+
+![Figure 7. A square tile makes the remainder small, and from this comes everything else.](figs/07-en.svg)
+
+The postman took the parcel a fourth time. At $2+i$ nobody opened. He multiplied by $i$, very carefully, with his lips moving, and at $-1+2i$ a friend took in what was left of the glue. On the way home he hummed something, and Alice wrote it down:
+
+::: {.verse}
+**The Postman's Turn**
+
+| One step along the street is one.
+|     A quarter turn, and it is i.
+| Another, and the half is done:
+|     Now minus one is walking by.
+|
+| And five, that never broke before,
+|     Goes up a lane and falls in two.
+| But three is still behind its door,
+|     As whole as when the hills were new.
 :::
 
-"Seven," said Oliver. "The Sevens will be at number seven. Where else?"
-
-They stood on the market place, next to the well, and in front of them was a town that somebody had built with a ruler. Streets ran away from the well, all straight, and lanes ran across them, all straight as well. There was no bend anywhere. The cat sat down and looked at it with dislike. Rennagrun, who had come along and had put on his better cap, said sorry to the well, because he had leant on it.
-
-It was not a stupid idea. In this town there was an old custom. If a whole village came to stay, it slept in the house with its own number. The Tens slept in number ten, and the Seventeens in number seventeen. So Oliver ran off. He found a house with the number 5, a baker. He found 8, and next to it, round the corner, 9. He came back, went along the other side, and found 8 again.
-
-"There's no seven," he said, out of breath. "It goes five, eight. And there's *another* number five over there!"
-
-"There are eight of them," said a voice.
-
-The voice belonged to a postman. He was long and thin and sat on a horse that was short and wide. "Eight fives, eight tens, four nines," he said. "And no seven. No three either. No six, no eleven. I've been carrying the letters here for twenty-six years, and I can tell you: this town was numbered by somebody who didn't have to do it."
-
-## How the houses got their numbers
-
-He showed them how it went. One stands at the well, which is number nought. One counts how many streets one has to go along and how many lanes across. The first number times itself, and the second number times itself, and both together, that is what is painted on the door.
-
-"Two along and one across," said Alice. "Four and one. Five."
-
-"And one along and two across," said the postman. "Also five. And the same thing on that side of the well, and behind it. So I've got eight fives, and I give the letter to the one that looks as if it was expecting something."
-
-Oliver had stopped. "Squares," he said slowly. "One square and another square. It's our floors! Each house is a load." He looked down the main street and back. "And that's why there's no seven. And no eleven, no fifteen..."
-
-"Where are they, then?" asked Alice.
-
-Nobody knew. The postman had seen some wagons in the night, but he had been in his nightshirt. "I'll ask on my round," he said. "You can come along. It takes a bit longer than with other people, because of her."
-
-He meant the horse.
-
-![Figure 1. The town with the well in the middle. Two along and one across is house number 5. There are eight of them, and none with a 7.](figs/1-town.svg)
-
-## The horse that walked on the slant
-
-The horse had one way of walking. She took two blocks ahead and one to the left, and that was one step. One could turn her, by a quarter to the left or by a quarter to the right, and then she did the same from there: two ahead, one to the left. She did not know anything else. She had learnt it when she was young, and nobody had had the time to teach her anything different.
-
-"So she goes past half the houses," said Oliver.
-
-"She goes past four out of five," said the postman. "I walk the rest."
-
-Alice went next to the horse with her notebook and wrote down where she stopped. First at a five. After two steps at a twenty. She turned to the left, and it was a twenty-five. At each stop she drew a small horseshoe. When the page was half full, she held it away from her and closed one eye.
-
-"It's the town again," she said. "Only larger, and somebody has given it a push. Her step is the new block! If I go *two* of her steps ahead and one of her steps to the left, then I'm..." She counted. "At three and four. That's twenty-five. Five fives. And three of her steps ahead and two to the left, that would be house thirteen, if she had normal legs. And with her it is..."
-
-"Sixty-five," said the postman without looking. "The dentist."
-
-"Five times thirteen," said Oliver.
-
-They looked at each other. Yesterday it had taken them half the morning, a quarrel and four squares in the grass.
-
-"Good times good is good," said Alice. "Of course it is! One of them is the *step*, and the other one's the *way*. You walk the way of the thirteen with the legs of the five."
-
-## Five on the main street
-
-But the thing for which Alice later drew three pages full of horseshoes happened in front of the baker's, and it happened because the postman wanted a roll.
-
-The baker's second shop was on the main street, exactly five blocks from the well. "She can't do that," said Oliver. "Two and one, two and one. She'll always be beside it." Along a street one can walk five blocks as five times one block. There is no other way of dividing it, because five cannot be divided, and each child knows that.
-
-The postman clicked his tongue. The horse took one step, and another one. Now she was four along and two across. Then he pulled the right rein. The horse turned by a quarter to the right and took her step from there.
-
-Before you go on: where is she now? Two blocks ahead are now two blocks *down*, and one to the left is one *along*.
-
-She stood in front of the baker's and ate his geraniums.
-
-![Figure 2. Two steps, a quarter turn to the right, and one more step. The slanting horse arrives exactly at five on the main street.](figs/2-five.svg)
-
-"She has divided five," said Alice.
-
-"You can't divide five," said Oliver.
-
-"On the *street* you can't. But there's a town around it! Five is three of her steps, two of them this way and one that way. She has measured it, and nothing was left over." She was already drawing. "And a horse that went three and two would get to thirteen. Three steps, turn right, two steps. And one with four and one to seventeen. It's always the number on the door of the first house. If a horse steps to number thirteen, it gets back to the main street after thirteen blocks."
-
-"And which horse gets to three?" asked Oliver.
-
-They tried. A horse with one and one came to two, and then to four. It jumped over three. The one with two and one jumped over it as well. Each horse needs a first house, and for the three blocks it would have to be a house number three.
-
-"There isn't one," said the postman. "I'd know."
-
-"Then nobody can divide three," said Alice. "Not on the street and not on the slant. And seven can't be divided either." She thought about it. "Five only *looked* as if it couldn't be divided. Three really can't."
-
-## Turning round
-
-The professor had gone behind them all the time with his hands on his back. Now he asked the postman for permission, took the horse by the bridle and turned her to the left by a quarter. Then he did it again.
-
-"What have I done?" he asked.
-
-"You've turned her round," said Oliver.
-
-"I've done the same thing twice, and what came out was the opposite. Forward has become back. One has become minus one." He patted the horse on the neck. "For three hundred years people have been looking for a number that gives minus one if one takes it twice. They looked for it on the main street, before the well and behind the well. When they didn't find it, they called it impossible. It stands in the first lane on the left."
-
-"*That's* i?" asked Oliver, who had heard about it at school and had been afraid of it ever since.
-
-"It's a quarter turn," said the professor. "One can be afraid of it, of course. But the horse isn't."
-
-::: {.play #slanting-horse}
-![](figs/play-still.svg)
-
-**The slanting horse.** Choose a horse and walk it through the town with steps and quarter turns. At which block does it get back to the main street for the first time? Try it with the three first, which goes straight ahead, and then with 2 and 1. What do the numbers of all the houses at which it stops have in common? On paper: squared paper, one pencil, and the rule "two ahead, one to the left".
-:::
-
-## House nought
-
-At the end of the round the bag was not empty. At the bottom lay a bundle of letters with a string around it.
-
-"Those are for number three," said the postman, "and number six, and a whole lot for number seven. People write any old thing on an envelope. If there's no such house, it goes back to the well. That's the rule. *All that cannot be delivered goes to number nought.*"
-
-Oliver looked at Alice.
-
-"What do they do with *people* who can't be delivered?" she asked.
-
-It was evening when they came back to the market place, and the shutters were just being closed. Behind the well, on the side where one does not arrive, stood five wagons. The innkeepers had been polite. Each of them had asked for the number, had looked at the board with the keys and had been sorry. So the Sevens, the Elevens, the Fifteens, the Twenty-ones and the Twenty-eights had slept at number nought, under their wagons. Their tiles stood in five clean stacks in front of a gate, and on the gate was written: *Kiln. Opens Friday, 8 o'clock.*
-
-![Figure 3. House number nought. All those are here for whom there is no house.](figs/3-well.svg)
-
-It is not easy to begin such a conversation. Oliver looked at his shoes.
-
-"We've come about the shouting," said Alice. "It wasn't nice of us. It's true, but it wasn't nice."
-
-"It was quite interesting," said the girl who had sat on the last wagon. She was perhaps nine, and she was eating an apple with the core. "We heard all of it. The big tiles, too. I tried it with the seven all night long. You're right." She chewed. "There's only one thing I don't understand."
-
-"What?"
-
-"Why two?"
-
-"Because of the squares," said Oliver. "If you take one away from seven, then..."
-
-"No," said the girl. "I mean, why *two* floors?"
-
-"One for the dancers," said Rennagrun, "and one for the band. It's always..."
-
-And then he did not go on. Somewhere behind the hills the second bell rang, and in the middle of it the fifth. All of them looked at him, five villages, two children, a postman and a horse. He opened his mouth and closed it again. One could see how he went back in his head, past his father, past the father of his father, and looked for somebody who had once given a reason.
-
-"Sorry," he said at last. "I don't know."
+Only Rennagrun was not content. The primes that stay whole, he said, were exactly his bad primes. The village of seven had written again and had sent a cake. No street and no lane would ever put seven people on two square floors. Was there nothing at all that he could do for them?
 
 ## The mathematical secret
 
-A place in the town is a pair of whole numbers $a$ and $b$, and one writes it as $a+bi$. This is a *Gaussian integer*. A quarter turn to the left sends $1$ to $i$ and $i$ to $-1$. So $i^2=-1$, and with this rule one can multiply:
+> **Definition.** The **Gaussian integers** are the numbers $a+bi$ with $a,b\in\mathbb Z$ and $i^2=-1$. The **norm** is $N(a+bi)=(a+bi)(a-bi)=a^2+b^2$, and $N(\alpha\beta)=N(\alpha)N(\beta)$. The **units** are $1,i,-1,-i$.
+>
+> **Division with remainder.** For $\alpha$ and $\beta\ne0$ there are $\kappa$ and $\rho$ with $\alpha=\kappa\beta+\rho$ and $N(\rho)\le\tfrac12N(\beta)$. So each Gaussian integer that is not $0$ and no unit is a product of Gaussian primes, uniquely up to order and units.
+>
+> **Theorem (the Gaussian primes).** Up to units they are $1+i$, the prime numbers $q\equiv3\pmod4$, and for each prime number $p=a^2+b^2\equiv1\pmod4$ the two numbers $a+bi$ and $a-bi$.
+>
+> **Method.** For a prime $p\equiv1\pmod4$ take a number $c$ that is not a quadratic residue modulo $p$, and let $a$ be the remainder of $c^{(p-1)/4}$. Then $p$ divides $a^2+1$, and a greatest common divisor $x+yi$ of $p$ and $a+i$ gives $p=x^2+y^2$.
 
-$$(2+i)(3+2i)=6+4i+3i+2i^2=4+7i.$$
+How to read the signs: $a,b\in\mathbb Z$ means that $a$ and $b$ are whole numbers. The Greek letters $\alpha$, $\beta$, $\kappa$ and $\rho$ (alpha, beta, kappa and rho) stand for addresses. A quadratic residue is the remainder of a square, as in Chapter 3.
 
-That is the way of the 13 with the legs of the 5. The number on the door is the *norm*, $N(a+bi)=a^2+b^2$, and **norms are multiplied**: $5\cdot13=65=4^2+7^2$. This is the identity of 6.3 once more, but now one can see what it was: two walks, one with the step of the other.
+Why is the list complete? A Gaussian prime $a+bi$ divides $(a+bi)(a-bi)=a^2+b^2$, an ordinary whole number, and so it divides one of its prime factors. All Gaussian primes are therefore found in the ordinary primes, and we have seen how those break. The formula for $r_2(n)$ follows as for $65$. If the prime $p\equiv1$ has the exponent $e$ in $n$, there are $e+1$ choices: $0,1,\dots,e$ pieces $a+bi$, and the rest $a-bi$. The primes that leave $3$ and the prime $2$ leave no choice. So $r_2(n)$ is $4$ times the product of all $e+1$, if $n$ is good. The difference $d_1(n)-d_3(n)$ is the same product, since the divisors with a prime that leaves $3$ cancel each other.
 
-The way to the baker is $2(2+i)-i(2+i)=(2-i)(2+i)=5$. So 5 is not prime in this town, it has a divisor on the slant. In general $(a-bi)(a+bi)=a^2+b^2$. If a prime number $q$ leaves 3 on division by 4, there is no house with the number $q$, so nothing divides it but itself, the ones and their quarter turns. The primes of the town are
+## Alice's notebook
 
-- $1+i$, with the number 2,
-- the primes $3,7,11,19,\dots$ that leave 3 over four, on the main street,
-- and two for each prime that leaves 1, for example $2+i$ and $2-i$ for 5,
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Gaussian integer $a+bi$ | Along the street, up the lane | Turn a point into a number |
+| $i\cdot i=-1$ | Two quarter turns | Multiply addresses |
+| Norm $a^2+b^2$ | The way to the well, squared | See loads as products |
+| Division with remainder | The nearest corner of a tilted tile | Make factorization unique |
+| Two factorizations of $6$ | The gap in the long block | Know that uniqueness needs a proof |
+| $p$ divides $(a+i)(a-i)$ | Thirteen comes apart | Prove Fermat's theorem and find the squares |
 
-and all of these also turned by quarters. Each place in the town can be divided into such primes, and in only one way, if one does not count the turns. That works because one can divide with remainder here as well. Lay the net of the horse over the town. Each house is nearer to one of the knots than the horse's step is long, and so what is left over is smaller than what one has divided by.
+## Think about it
 
-And one can calculate with it. In 6.1 we had $5\cdot5+1=26$, and it can be divided by 13. Take 13 and $5+i$, and look for the greatest common divisor as with whole numbers:
+1. Factor $3+4i$ into Gaussian primes. Its norm tells you where to look.
+2. The numbers $2+i$ and $1+2i$ both have the norm $5$. Are they the same prime in two positions?
+3. Why has $25$ exactly $12$ points on its circle, and not $16$ like $65$?
 
-$$13=3\,(5+i)+(-2-3i),\qquad 5+i=(-1+i)(-2-3i).$$
-
-After two lines nothing is left over. The answer is $-2-3i$, and $13=2^2+3^2$. This is quick for a number with a hundred digits, too. The windmills only said that the two floors exist. This horse goes there.
-
-## Try it at home: the slanting walk
-
-Go to a place with square paving stones, and walk like the horse: two ahead, one to the left. Turn as you like, but only by quarters. Mark each stone on which you arrive with a pebble. After a while there is a net of slanting squares, and in each of them are as many stones as the horse's number says. If somebody asks you what you are doing, you are dividing by $2+i$.
-
-## Puzzles
-
-1. Which house numbers between 20 and 30 are there in the town?
-2. A horse steps four ahead and one to the left. How does it get back to the main street for the first time, and where?
-3. Where do you arrive if you walk the way "two ahead, one to the left" with the legs of the same horse? Which old friend stands at the door?
-
-::: answers
-**1.** 20, 25, 26 and 29. **2.** With four steps, a quarter turn to the right and one step. It is at block 17. **3.** $(2+i)^2=3+4i$, house number 25. It is the triangle with the sides 3, 4 and 5.
+::: {.answers}
+**Answers.** 1. The norm is $25=5\cdot5$, so there are two pieces of norm $5$. Try $(2+i)(2+i)=4+4i-1=3+4i$. It is a square. 2. No. The turns of $2+i$ are $-1+2i$, $-2-i$ and $1-2i$, and $1+2i$ is not among them. But it is a turn of the other piece: $(2-i)\cdot i=1+2i$. 3. Both pieces come from the same prime $5$, and the order does not matter. So there are three choices: $2+i$ twice, one of each, or $2-i$ twice. They give $3+4i$, $5$ and $3-4i$, and each has four turns.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No real town has eight doors with the same number, and a postman would not put up with it for twenty-six years. And no horse walks like this one. But there is a chess piece that does so: the knight goes two ahead and one to the side. It may choose the side at each step, though, and so it gets to all the squares.
+**A bad name.** In 1832 Carl Friedrich Gauss wrote about these numbers, and he complained about their names. The subject, he said, had been "surrounded by mysterious obscurity", and he blamed "an ill adapted notation". If $1$, $-1$ and the square root of $-1$ had been called *direct*, *inverse* and *lateral* units, "instead of positive, negative and imaginary (or even impossible), such an obscurity would have been out of the question". Lateral means sideways. So he had seen the lane. The world went on saying "imaginary".
 
-## On the landing
+*Source: MacTutor, "Quotations: Carl Friedrich Gauss".*
 
-They stayed at the well that night, all of them. The innkeeper of number eight sent soup, because he had a bad conscience.
+**Can you walk to infinity?** Look at the map of the Gaussian primes as if they were stones in a lake. Start near the well and step from stone to stone. The steps may never be longer than some fixed length that you choose at the beginning. Can you walk as far as you like? In 1962 Basil Gordon asked this question. In the street the answer is no, because the gaps between ordinary primes become as large as you please. For the lake nobody knew it in 2014, when S. Prasad wrote about it. It is known only that small steps are not enough: with steps up to $6$ one is sooner or later stopped by a moat.
 
-::: verse
-| Once to the left, and the street is a lane,
-| twice, and you're walking straight homeward again.
-| Five can be reached by a step on the slant,
-| three asks for one, and the town says: You can't.
-:::
-
-"Five has a house, and it can be divided," said Oliver. He lay on his back. "Seven has got no house, and it can't. I thought it'd be better to have a house."
-
-"Seven doesn't mind," said the girl from the Sevens somewhere in the dark. "We just want to *dance*."
-
-Rennagrun was not asleep. He sat on the edge of the well with the little tray on his knees. One could hear him say something under his breath, again and again, and it was not *sorry*.
-
-"Two," he said. "Why two?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Direct, inverse and lateral**
-
-Carl Friedrich Gauss worked with the numbers $a+bi$ in his papers on fourth powers, and they are called after him. He thought that they had been given a bad name. "That this subject has hitherto been surrounded by mysterious obscurity," he wrote, "is to be attributed largely to an ill adapted notation." If one had said direct, inverse and lateral units for $+1$, $-1$ and $\sqrt{-1}$, and not positive, negative and imaginary, or even impossible, then "such an obscurity would have been out of the question". Lateral means: to the side.
-
-*Source: MacTutor History of Mathematics, "Quotations: Carl Friedrich Gauss"; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter G.*
-:::
-
-::: card
-**Nobody knows yet · Across the water from stone to stone**
-
-Draw the primes of this town as stones in a lake and start near the well. You may step from stone to stone, but no step may be longer than you have said before. Can you walk away for ever? Basil Gordon asked this in 1962. In 1969 Jordan and Rabung found the first moats, rings of water that one cannot cross with short steps. In 2004 Tsuchimura showed that steps of length 6 are not enough either. Whether there is a length that is enough, nobody knows.
-
-*Source: S. Prasad, "Walks on primes in imaginary quadratic fields", arXiv 1412.2310.*
-:::
-
-::: links
-**Next tale:** 6.5, *Four Squares Are Always Enough*, where a girl lays seven tiles on the edge of a well.
-
-**Look back:** T1 6.3, *Two Good Loads Make a Good One*, for good times good, and T1 6.1, *The Load That Will Not Lie Down*, for the number 5 with $5\cdot5+1=26$.
-
-**A postcard from the station A1** (Linear Algebra): *"Dear Alice, your horse walks on a net that has been pushed over. We call this a new basis, and your horse calls it a street. Edmund & Sons, Land of Arrows Branch."*
-
-**In the Math3 Handbook:** T1, section 6.4, definitions `def:sqs-gaussian-integer` and `def:sqs-norm`, proposition `prop:sqs-gaussian-division`, algorithm `alg:sqs-gaussian-gcd` and theorem `thm:sqs-gaussian-primes`.
-:::
+*Source: S. Prasad, "Walks on primes in imaginary quadratic fields", arXiv 1412.2310 (2014).*

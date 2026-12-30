@@ -1,58 +1,139 @@
-"""The pictures of T1 8.2: the chalk rows on the barn door, the edge as a strip, and the rule of the cross."""
-from kit import BLUE, GOLD, GREEN, INK, RED, line, person, save, text
+"""The six pictures of T1 8.2. The numbers come from sums.py. Blue is a step up or a parent, orange is the place where two roots meet, or a step back."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import CHAIN, DIGITS, SQUARED, miss, wed
 
-GRASS, BARN = '#9dbb7d', '#a9764a'
-BOLD = 'font-weight="700"'
+TEXT = {
+    'en': dict(sep=', ', nine='9 + 8 = 17', roots='6√2 + 6√2 = 12√2', together='17 + 12√2', mult='multiply', mirror='mirror', forth='times 3 + 2√2', back='times 3 − 2√2',
+               miss='miss', half='halve', done='finished', third='125 : 3 is not whole', wed='marries itself', digits='correct digits', d='d =',
+               titles=['A square with the side 3 + 2√2, cut into four parts with the areas 9, 6√2, 6√2 and 8.',
+                       'A square of four numbers. Above, 3 + 2√2 is multiplied by itself and gives 17 + 12√2. Below are the mirror pictures 3 − 2√2 and 17 − 12√2.',
+                       'A staircase of the pairs (3, −2), (1, 0), (3, 2), (17, 12) and (99, 70), with arrows up and arrows down.',
+                       'Three rows. For 2 the pair (1, 1) becomes (3, 2). For 83 the pair (9, 1) becomes (164, 18) and then (82, 9). For 61 the pair (8, 1) becomes (125, 16) and stops.',
+                       'Four bars with 1, 3, 6 and 12 correct digits.',
+                       'Six boxes: adding fails, multiply the numbers, the mirror, a staircase, repair, the first pair is missing.'],
+               road=[('Adding fails', 'the miss is 8'), ('x + y√d', 'two such numbers multiply'), ('The mirror', 'misses multiply'),
+                     ('A staircase', 'up, down, and no top'), ('Repair', 'for −1, 2 and −2'), ('The first pair?', '61 still has none')]),
+    'vi': dict(sep='; ', nine='9 + 8 = 17', roots='6√2 + 6√2 = 12√2', together='17 + 12√2', mult='nhân', mirror='soi gương', forth='nhân với 3 + 2√2', back='nhân với 3 − 2√2',
+               miss='độ lệch', half='chia đôi', done='xong', third='125 không chia hết cho 3', wed='cưới chính nó', digits='chữ số đúng', d='d =',
+               titles=['Hình vuông cạnh 3 + 2√2, chia thành bốn phần có diện tích 9, 6√2, 6√2 và 8.',
+                       'Bốn số ở bốn góc. Hàng trên, 3 + 2√2 nhân với chính nó thành 17 + 12√2. Hàng dưới là hình trong gương 3 − 2√2 và 17 − 12√2.',
+                       'Cầu thang gồm các cặp (3; −2), (1; 0), (3; 2), (17; 12) và (99; 70), có mũi tên đi lên và mũi tên đi xuống.',
+                       'Ba hàng. Với 2, cặp (1; 1) thành (3; 2). Với 83, cặp (9; 1) thành (164; 18) rồi (82; 9). Với 61, cặp (8; 1) thành (125; 16) rồi dừng.',
+                       'Bốn thanh ứng với 1, 3, 6 và 12 chữ số đúng.',
+                       'Sáu ô: cộng thì hỏng, nhân hai số, chiếc gương, cầu thang, chữa, còn thiếu cặp đầu tiên.'],
+               road=[('Cộng thì hỏng', 'độ lệch bằng 8'), ('x + y√d', 'hai số ấy nhân được'), ('Chiếc gương', 'độ lệch nhân với nhau'),
+                     ('Cầu thang', 'lên, xuống, không có đỉnh'), ('Chữa', 'khi lệch −1, 2 và −2'), ('Cặp đầu tiên?', 'số 61 vẫn chưa có')]),
+}
 
 
-def notary(x, y, s=1.0, look=1, arm=20, shade=True):
-    """The notary: small, a dark blue dress, a grey knot of hair and a green umbrella."""
-    g = person(('clara', dict(h=112, coat='#39475c', hair='#b9b4a8')), 0, 0, 1, 1, arm).replace('#b98a55', '#39475c')
-    u = f'<path d="M-14 -66 V-150" stroke="{INK}" stroke-width="3"/><path d="M-62 -142 Q-14 -196 34 -142 Q22 -150 10 -142 Q-2 -150 -14 -142 Q-26 -150 -38 -142 Q-50 -150 -62 -142 Z" fill="{GREEN}" stroke="{INK}" stroke-width="1.6"/>' if shade else ''
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{u}{g}</g>'
+def pair(p, t):
+    return f'({p[0]}{t["sep"]}{p[1]})'.replace('-', '−')
 
 
-def middle(x, y, s=1.0, look=1, arm=-40):
-    """The middle cousin: a brick red shirt and dark hair."""
-    return person(('nell', dict(coat='#a4553f', hair='#3a2c26')), x, y, s, look, arm).replace('#f3ecd9', '#a4553f')
+def box(t):
+    s = Sheet(700, 330)
+    u, x, y = 40, 90, 50
+    a, b = 3 * u, 2 * 2 ** .5 * u
+    for px, py, w, h, words, colour, o in ((x, y, a, a, '9', BLUE, .3), (x + a, y, b, a, '6√2', BLUE, .1), (x, y + a, a, b, '6√2', BLUE, .1), (x + a, y + a, b, b, '8', ORANGE, .45)):
+        s.rect(px, py, w, h, colour, INK, 1.5, opacity=o)
+        s.text(px + w / 2, py + h / 2 + 7, words, size=20, bold=True)
+    s.text(x + a / 2, y - 12, '3')
+    s.text(x + a + b / 2, y - 12, '2√2')
+    s.text(x - 14, y + a / 2 + 6, '3', at='end')
+    s.text(x - 14, y + a + b / 2 + 6, '2√2', at='end')
+    s.rect(400, 92, 20, 20, BLUE, INK, 1, opacity=.3)
+    s.rect(424, 92, 20, 20, ORANGE, INK, 1, opacity=.45)
+    s.text(458, 108, t['nine'], at='start')
+    s.rect(400, 134, 20, 20, BLUE, INK, 1, opacity=.1)
+    s.rect(424, 134, 20, 20, BLUE, INK, 1, opacity=.1)
+    s.text(458, 150, t['roots'], at='start')
+    s.line(400, 176, 620, 176, GREY, 1.5)
+    s.text(458, 206, t['together'], at='start', size=20, bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the barn door in the morning
-    b = [f'<rect width="760" height="420" fill="{BARN}"/>']+[f'<path d="M{x} 0 V372" stroke="#8a5d38" stroke-width="2.4"/>' for x in range(24, 760, 52)]
-    b += [f'<rect y="356" width="760" height="64" fill="{GRASS}"/><rect x="236" y="18" width="300" height="344" fill="#8f6137" stroke="{INK}" stroke-width="3"/>']
-    b += [f'<path d="M{x} 20 V360" stroke="#7a5230" stroke-width="2"/>' for x in (296, 356, 416, 476)]+[f'<path d="M236 {y} h34" stroke="{INK}" stroke-width="7"/>' for y in (54, 330)]
-    b += [text(306, y, d, 34, '#fff', 'middle', BOLD)+text(368, y, s, 34, '#fff', 'start', BOLD) for y, d, s in ((74, 2, '3 | 2'), (126, 2, '17 | 12'), (178, 2, '99 | 70'))]
-    b += ['<rect x="336" y="206" width="192" height="42" rx="8" fill="#f1e3c8"/>', text(306, 238, 61, 34, '#fff', 'middle', BOLD)]
-    b += [middle(82, 392, 1.06, 1, -46), f'<circle cx="138" cy="374" r="24" fill="none" stroke="{INK}" stroke-width="4"/><path d="M138 374 V350 M138 374 V398 M114 374 H162 M116 318 L138 374" stroke="{INK}" stroke-width="3" fill="none"/>']
-    b += [person('oliver', 206, 398, 1.02, 1, -8), person('alice', 574, 398, 1.08, -1, 38), notary(672, 392, 1.1, -1, 16)]
-    save('1-door.svg', 760, 420, b, 'A barn door with chalk rows 3 and 2, 17 and 12, 99 and 70; the row of 61 is a pale smooth patch and Alice points to it; a woman with a measuring wheel and Oliver on the left, a small woman with a green umbrella on the right')
+def mirror(t):
+    s = Sheet(700, 270)
+    for x, y, words, colour in ((40, 40, '3 + 2√2', BLUE), (460, 40, '17 + 12√2', BLUE), (40, 180, '3 − 2√2', ORANGE), (460, 180, '17 − 12√2', ORANGE)):
+        s.rect(x, y, 200, 54, colour, INK, 1.5, r=8, opacity=.18)
+        s.text(x + 100, y + 34, words, size=20, bold=True)
+    for y in (67, 207):
+        s.arrow(250, y, 450, y, INK)
+        s.text(350, y - 12, t['mult'])
+    for x in (140, 560):
+        s.arrow(x, 100, x, 174, INK, dash='6 5')
+        s.text(x + (12 if x < 300 else -12), 142, t['mirror'], at='start' if x < 300 else 'end')
+    return s
 
-    # ---- 2: the edge and the strip
-    u, x, y = 66, 60, 26
-    e, r = .172*u, 2.828*u
-    HOT = f'fill="{GOLD}" stroke="{INK}" stroke-width="1.6"'
-    b = [f'<rect x="{x}" y="{y}" width="{3*u}" height="{3*u}" fill="#fff"/><rect x="{x}" y="{y+e:.1f}" width="{r:.1f}" height="{r:.1f}" fill="#7fa8c4" stroke="{INK}" stroke-width="1.6"/>']
-    b += [f'<path d="M{x} {y} H{x+3*u} V{y+3*u} H{x+r:.1f} V{y+e:.1f} H{x} Z" {HOT}/>', text(x+r/2, y+e+r/2+14, 8, 44, INK, 'middle', BOLD), text(x-18, y+1.5*u+10, 3, 30, INK, 'middle', BOLD), text(x+1.5*u, y+3*u+34, 3, 30, INK, 'middle', BOLD)]
-    b += [f'<path d="M290 126 H322 m-11 -9 l11 9 l-11 9" fill="none" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>']
-    X = 346
-    b += [f'<rect x="{X}" y="{120}" width="{3*u}" height="{e:.1f}" {HOT}/><rect x="{X+3*u}" y="{120}" width="{r:.1f}" height="{e:.1f}" {HOT}/>', text(X+2.9*u, 104, 1, 34, INK, 'middle', BOLD), text(X+2.9*u, 196, '9 = 8 + 1', 32, INK, 'middle', BOLD)]
-    save('2-strip.svg', 760, 270, b, 'Left a square of side 3 with a blue square of area 8 in its corner and a narrow gold edge round two sides; right the same gold edge as one long narrow strip of area 1')
 
-    # ---- 3: the rule of the cross
-    b = [line(390, 20, 390, 300, '#d8d2c2', 2)]
-    for k, (x1, x2) in enumerate(((110, 270), (510, 670))):
-        ends = ((x1, x1), (x2, x2)) if k == 0 else ((x1, x2), (x2, x1))
-        for i, (p, q) in enumerate(ends):
-            d = 0 if p == q else (22 if q > p else -22)
-            b += [line(p+d, 74, q-d, 142, RED if i == 0 else BLUE, 5, '' if i == 0 else 'stroke-dasharray="10 7"')]
-        b += [text(x1, 58, 3, 42, INK, 'middle', BOLD), text(x2, 58, 2, 42, INK, 'middle', BOLD), text(x1, 184, 17, 42, INK, 'middle', BOLD), text(x2, 184, 12, 42, INK, 'middle', BOLD), line(x1-50, 204, x2+50, 204, INK, 3)]
-    b += [text(300, 118, '2 ·', 32, BLUE, 'start', BOLD), text(190, 246, '51 + 2 · 24', 30, INK, 'middle', BOLD), text(190, 294, '= 99', 42, INK, 'middle', BOLD)]
-    b += [text(590, 246, '36 + 34', 30, INK, 'middle', BOLD), text(590, 294, '= 70', 42, INK, 'middle', BOLD)]
-    save('3-cross.svg', 780, 312, b, 'The pairs 3, 2 and 17, 12 stand one under the other twice; left straight lines join 3 to 17 and 2 to 12, and 51 and twice 24 make 99; right crossed lines join 3 to 12 and 2 to 17, and 36 and 34 make 70')
+def stairs(t):
+    s = Sheet(700, 370)
+    pairs = [(3, -2)] + CHAIN[:4]
+    for i, p in enumerate(pairs):
+        x, y = 20 + i * 134, 300 - i * 60
+        s.rect(x, y, 122, 44, SAND, INK, 1.5, r=6)
+        s.text(x + 61, y + 28, pair(p, t), size=18, bold=True)
+        if i < 4:
+            s.path(f'M{x + 50} {y - 4}C{x + 55} {y - 40} {x + 90} {y - 50} {x + 124} {y - 44}', stroke=BLUE, width=2.5)
+            s.arrow(x + 118, y - 45, x + 131, y - 42, BLUE)
+            s.path(f'M{x + 200} {y - 12}C{x + 200} {y + 18} {x + 165} {y + 26} {x + 138} {y + 24}', stroke=ORANGE, width=2.5)
+            s.arrow(x + 142, y + 24.5, x + 127, y + 22, ORANGE)
+    s.arrow(40, 40, 90, 40, BLUE)
+    s.text(102, 46, t['forth'], at='start')
+    s.arrow(90, 74, 40, 74, ORANGE)
+    s.text(102, 80, t['back'], at='start')
+    return s
 
-    # ---- the still picture of the play
-    b = [line(134, 62, 216, 92, RED, 4), line(216, 62, 134, 92, BLUE, 4, 'stroke-dasharray="8 6"'), line(60, 136, 300, 136, INK, 3)]
-    b += [text(a, h, s, 30, INK, 'middle', BOLD) for a, h, s in ((112, 56, 8), (238, 56, 1), (112, 122, 39), (238, 122, 5), (112, 174, 617), (238, 174, 79))]
-    b += [text(338, h, s, 24, RED, 'end', BOLD) for h, s in ((54, '+3'), (120, '−4'), (172, '−12'))]
-    save('play-still.svg', 360, 196, b, 'Two rows, 8 and 1 over 39 and 5, joined by a cross; below them the new row 617 and 79, and at the right the misses')
+
+def repairs(t):
+    s = Sheet(700, 330)
+    for i, (d, p) in enumerate(((2, (1, 1)), (83, (9, 1)), (61, (8, 1)))):
+        y = 40 + i * 100
+        q = wed(d, p, p)
+        s.text(14, y + 30, f'{t["d"]} {d}', at='start', bold=True)
+        for x, w, r, good in ((90, 96, p, False), (300, 120, q, miss(d, q) == 1)):
+            s.rect(x, y, w, 46, BLUE if good else SAND, INK, 1.5, r=6, opacity=.25 if good else 1)
+            s.text(x + w / 2, y + 29, pair(r, t), size=17, bold=True)
+            s.text(x + w / 2, y + 66, f'{t["miss"]} {miss(d, r)}'.replace('-', '−'), size=15)
+        s.arrow(192, y + 23, 294, y + 23, INK)
+        if i == 0:
+            s.text(243, y + 12, t['wed'], size=14)
+            s.text(440, y + 29, t['done'], at='start')
+        elif i == 1:
+            s.arrow(426, y + 23, 534, y + 23, INK)
+            s.text(480, y + 12, t['half'], size=15)
+            s.rect(540, y, 110, 46, BLUE, INK, 1.5, r=6, opacity=.25)
+            s.text(595, y + 29, pair((82, 9), t), size=17, bold=True)
+            s.text(595, y + 66, f'{t["miss"]} {miss(83, (82, 9))}', size=15)
+        else:
+            s.line(426, y + 23, 452, y + 23, ORANGE, 3)
+            s.line(452, y + 9, 452, y + 37, ORANGE, 5)
+            s.text(466, y + 29, t['third'], at='start')
+    return s
+
+
+def digits(t):
+    s = Sheet(700, 230)
+    for i, (p, n) in enumerate(zip(SQUARED, DIGITS, strict=True)):
+        y = 44 + i * 46
+        s.text(200, y + 20, f'{p[0]:,}/{p[1]:,}'.replace(',', ',' if t['sep'] == ', ' else '\u2009'), at='end')
+        for k in range(n):
+            s.rect(214 + k * 34, y, 30, 28, BLUE, r=4, opacity=.8)
+        s.text(214 + n * 34 + 8, y + 20, n, at='start', bold=True)
+    s.text(214, 26, t['digits'], at='start', size=15)
+    s.line(208, 36, 208, 222, GREY, 1.5)
+    return s
+
+
+def road(t):
+    s = Sheet(700, 208)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (make, title) in enumerate(zip((box, mirror, stairs, repairs, digits, road), t['titles'], strict=True), 1):
+        make(t).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

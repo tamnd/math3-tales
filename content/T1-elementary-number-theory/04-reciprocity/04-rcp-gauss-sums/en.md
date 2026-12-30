@@ -1,224 +1,194 @@
 ---
 title: The Chord of the Cave
+form: 2
+quote: "Four of my voices were in good order this morning. The fifth had a hat in it."
+by: "Pirrakarr, after choir practice"
 ---
 
-::: sofar
-**The story so far.** The new rope for the fourth bell has crossed the ditch. Fifteen trees have shown why Pirrakarr heard a no eleven years ago and Quennadom a yes, and that neither of them has lied. He has gone home to ring his bell. She has the rope now, and it has to go through gate 219 of her largest hall and be on the bell by Saturday. But she has not seen the trees, because of the fog, and she does not think much of seeing. She wants to hear something. It is Wednesday, day 24.
+Pirrakarr had told the children that he sang in a choir, and he had not told them that he was the whole of it. The choir practised in the Cave of Echoes. In its round back wall there are niches, and a note that goes into a niche comes back a little later. Five niches were in use that day, with the numbers $0$ to $4$. He asked everybody to be quiet, held on to his hat, and sang one long, low note with all his strength.
+
+Nobody heard anything. His beard trembled, his face became red, and from all five niches the echoes came back, each as loud as the others. The cave was as still as before. The professor, after some hesitation, clapped his hands. "That was the easy piece," said Pirrakarr. "Now I shall do it with the squares." And he hung his hat into niche $0$.
+
+How can five loud echoes be silence, and what have the squares of a dial to do with it?
+
+![Figure 1. The five niches of the choir. Each echo comes back a fifth of a swing later than the one before.](figs/01-en.svg)
+
+## Five arrows
+
+A note is a swing of the air, to and fro, again and again. The echo from niche $1$ comes a fifth of a swing after the one from niche $0$, the echo from niche $2$ comes two fifths after it, and so on. To draw this, take a round for one full swing. An echo becomes an arrow: its length is the loudness, and its direction says how far on in the swing it is. All five arrows have length $1$, and they point to the corners of a regular pentagon.
+
+All echoes move the same air. Two that push together are twice as loud, and one that pushes against one that pulls is silence. So what one hears is the sum of the arrows. One adds arrows by walking along them, each from the tip of the one before. With five arrows the walk goes round a pentagon and ends where it began. That is silence.
+
+![Figure 2. The five arrows as a star, and the same arrows put one after another. The walk comes back to its start.](figs/02-en.svg)
+
+There is a reason that needs no drawing. Rotate the whole star by a fifth of a round. Each arrow lands where its neighbour was, so the star looks the same as before, and its sum is the same. But the sum has also been rotated by a fifth of a round. Only an arrow of length $0$ can bear that without a change.
+
+Arrows of length $1$ can also be multiplied: the two rotations are added. This is the multiplication of the complex numbers. We write $\zeta$, the Greek letter zeta, for the arrow of niche $1$, which is rotated by one fifth of a round. Then $\zeta\cdot\zeta=\zeta^2$ is rotated by two fifths, and that is the arrow of niche $2$. In the same way niche $a$ has the arrow $\zeta^a$. And $\zeta^3\cdot\zeta^4=\zeta^7$ is rotated by seven fifths, one full round and two fifths more, so it is $\zeta^2$ again. The exponents are numbers on a dial with five marks.
+
+![Figure 3. To multiply two arrows, add their rotations. On the right 3 + 4 = 7 goes once round and stops at 2.](figs/03-en.svg)
+
+The arrow of niche $0$ is $\zeta^0=1$, and the silence is written like this:
+
+$$1+\zeta+\zeta^2+\zeta^3+\zeta^4=0.$$
+
+::: {.verse}
+**The Choir of One**
+
+| He drew a breath, he shut his eyes,
+|   he sang till he was red.
+| Five echoes came, of equal size,
+|   and nothing. "Well?" he said.
+|
+| The first one pushed the air aside,
+|   the third one pulled it back,
+| and though the other voices tried,
+|   the air hung still and slack.
+|
+| A bat that slept upon the wall
+|   slept on and did not hear
+| that five had sung, and sung it all,
+|   and sung it in its ear.
 :::
 
-The rope had to dry first. Quennadom had hung it out around her house, two and a half times, with a clothes peg at each ell. The house looked like a parcel.
+## The squares step forward
 
-"Two hundred and nineteen pegs," said Oliver. "I've only counted them because I had to go around."
+On the dial with five marks $1$ and $4$ are squares, and $2$ and $3$ are not. The number $0$ is left out, for which purpose one has a hat. Pirrakarr went to the niches $2$ and $3$ and took out a board at the back. From a niche that is open behind, he said, the echo comes back upside down: when the others push, it pulls. So the arrows of $2$ and $3$ are reversed and get a minus sign. The sign of a niche is the sign of its number, $1$ for a square and $-1$ for a number that is none.
 
-"You've stepped in the ditch again," said Quennadom, without looking up. "The left one squeaks more than the right."
+Alice expected silence as before, because there were as many minus signs as plus signs. Oliver expected four echoes, as loud as four. Pirrakarr sang, and it was neither. There was a sound, clear and not very loud.
 
-He looked at his shoes.
+He went on his knees to measure it. On the sand of the floor he drew the four arrows one after another. A certain piece of his rope was the length $1$. The arrows of $1$ and $4$ lie as mirror images, one up and one down. Together they lead $0{.}618$ to the right. The reversed arrows of $2$ and $3$ together lead $1{.}618$ to the right. That makes $2{.}236$, and Oliver, who multiplies whatever he is given, multiplied it by itself. He got $5$.
 
-She could hear when the milk was about to boil. She could hear which stair somebody was standing on, and if they were thinking of taking a second quince cake. This morning she had told the professor that his watch was four minutes slow, from the next room. "Your trees may be right," she said. "But if a thing is true, it must *sound* right as well. Come along."
+![Figure 4. The four signed arrows for five marks, and the six for seven marks, in a convenient order. Blue arrows are squares, orange ones are reversed.](figs/04-en.svg)
 
-"To the hall with the five gates?" asked Alice.
+Other dials have other niches, and the whole afternoon was spent with hat and rope.
 
-"I call it that," said Quennadom.
+| Marks $p$ | 3 | 5 | 7 | 11 | 13 | 17 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Length of the sum | 1.732 | 2.236 | 2.646 | 3.317 | 3.606 | 4.123 |
+| The same, squared | 3 | 5 | 7 | 11 | 13 | 17 |
+| It points | up | right | up | up | right | right |
 
-It was the washhouse. It stood behind the house, round, made of stone, and it had five doors at equal distances all around. Her grandfather had wanted to see in time who was coming up the hill, and to be able to leave on the other side. Afterwards he had walled two of them up because of the draught.
+This sum, $\left(\frac1p\right)\zeta+\left(\frac2p\right)\zeta^2+\dots+\left(\frac{p-1}p\right)\zeta^{p-1}$, is called the **Gauss sum** of $p$, said Professor Abel, and it is written $g$. The symbol $\left(\frac ap\right)$ is no fraction but the sign of $a$ on the dial of $p$. It seems, then, that $g$ has the length $\sqrt p$. But nobody can measure this for all primes.
 
-"Like in the cave," said Oliver at once. He went around and wrote numbers on the doors. "Nought is where one comes in. That one doesn't count. Then one, two, three, four. Open are the squares, that's one, and two times two is four. Shut are two and three." They were exactly the two with the wall.
+## Sixteen pairs
 
-"He was a careful man," said Quennadom.
+The squared length is so simple that we now look for $g\cdot g$. For $p=5$ this is the product of two brackets,
 
-![Figure 1. The washhouse with the five doors. Two are open, two are walled up, and one comes in at nought. The rope is drying around the house.](figs/1-wash.svg)
+$$g^2=(\zeta-\zeta^2-\zeta^3+\zeta^4)(\zeta-\zeta^2-\zeta^3+\zeta^4).$$
 
-## Half and half
+One chooses a term $a$ from the first bracket and a term $b$ from the second. That makes sixteen pairs. The pair $(a,b)$ gives the arrow $\zeta^{a+b}$, with the product of the two signs. So we sort the pairs by the place of $a+b$ on the dial.
 
-"When I sing in there, all of them answer at once," she said. "An open door gives me the tone back as it is. A wall gives it back inside out. When mine goes up, the wall's goes down."
+| Place of $a+b$ | Pairs with plus | Pairs with minus | Together |
+|:---:|:---|:---|:---:|
+| 0 | (1,4), (4,1), (2,3), (3,2) | none | $4$ |
+| 1 | (3,3) | (2,4), (4,2) | $-1$ |
+| 2 | (1,1) | (3,4), (4,3) | $-1$ |
+| 3 | (4,4) | (1,2), (2,1) | $-1$ |
+| 4 | (2,2) | (1,3), (3,1) | $-1$ |
 
-"All equally loud?" asked Oliver.
+At the places $1$ to $4$ there is the same number, $-1$. So
 
-"Equally loud."
+$$g^2=4-(\zeta+\zeta^2+\zeta^3+\zeta^4)=4+1=5,$$
 
-"Then you'll hear *nothing*," said Oliver. "Two give it back properly and two inside out. Two up, two down. That makes nought!" He was already past the washhouse and with the big halls. "And it's always like that! Half of the gates are open and half are shut, in every hall that doesn't come apart. We know that from the cave. So it's as quiet as a mouse in all of them. That's how you can tell. It's the *silence!*"
+because the four arrows in the bracket are the choir without niche $0$, and they add up to $-1$.
 
-Quennadom looked at him kindly. Then she put herself into the middle of the washhouse, pushed the scarf back from her ear, and sang one single tone. It was not loud. She stopped.
+![Figure 5. All pairs for five marks. Each cell shows the sign of the pair, and cells of one colour have the same place of a + b.](figs/05-en.svg)
 
-It was not quiet as a mouse. Something stood in the room. It was a thin, clear chord, and it went on for so long that Euclid turned around three times on the edge of the wash tub, and then he looked at door nought.
+Is it always so? Take any odd prime $p$. We go through the places, and beside each step we do it for $p=7$, where $1$, $2$ and $4$ are squares.
 
-"That's a five," said Quennadom. "I'd know it in my sleep."
+- **Place 0.** Here $b=-a$, and the sign of $-a$ is the sign of $-1$ times the sign of $a$. The sign of $a$ comes twice and vanishes, for $(-1)\cdot(-1)=1$. So each pair has the sign of $-1$. Call it $\varepsilon$, a Greek e. There are $p-1$ pairs, together $\varepsilon(p-1)$. *For $7$:* $-1$ is $6$ there and no square, so the six pairs give $-6$.
+- **Place 1.** Count the signs and call the sum $c$. *For $7$:* the pairs are $(2,6)$, $(3,5)$, $(4,4)$, $(5,3)$, $(6,2)$ with the signs $-,+,+,+,-$, so $c=1$.
+- **Any other place.** Multiply both parts of each pair of place $1$ by a number $t$ that is not $0$. Both signs are multiplied by the sign of $t$, so the sign of the pair stays. The place becomes $t$. One can also go back, by dividing by $t$, so no pair is lost, and place $t$ has the sum $c$ too. *For $7$ and $t=3$:* $(2,6)$ becomes $(6,4)$, at place $3$.
+- **The whole table gives 0.** In each row half of the signs are plus and half are minus, because half of the numbers $1$ to $p-1$ are squares. So $\varepsilon(p-1)+c(p-1)=0$, and $c=-\varepsilon$. *For $7$:* $-6+6\cdot1=0$.
 
-"But two and two..." said Oliver.
+As the arrows $\zeta$ to $\zeta^{p-1}$ always add up to $-1$, we have
 
-"Where did it come from?" asked the professor, who had stayed in the doorway, in his shirt, because his coat was still wet from the ditch. "I don't mean which door. I only wonder where you'd turn your head."
+$$g^2=\varepsilon(p-1)+c\cdot(-1)=\varepsilon(p-1)+\varepsilon=\varepsilon p.$$
 
-Alice had turned her head. She was looking the same way as Euclid.
+For $7$ that is $-6-1=-7$. If $p$ leaves $1$ when it is divided by $4$, then $-1$ is a square, $\varepsilon=1$ and $g^2=p$. If $p$ leaves $3$, then $g^2=-p$. Squaring doubles the rotation of an arrow, so an arrow whose square points to the left must itself point straight up or straight down. The table says this about $3$, $7$ and $11$.
 
-## With the broom
+The square does not say whether $g$ is $\sqrt5$ or $-\sqrt5$, up or down. In fact $g$ always points right or up, as in our table. But this is much harder to prove, and we take it on trust. We shall not need it.
 
-"You've left out *where they stand*," said Alice. "You add them up like apples. But they don't stand on one spot. They stand all around!"
+## Everybody sings the part of another
 
-They did it on the yard, where there was sand. Quennadom's broom was one broom long, and that was the measure. Oliver laid five socks in a ring, with the numbers nought to four. "A sock only says the direction," he decided. "One walks one broom length that way, wherever one is just then. Not up to the sock."
+What is such a chord good for? For $p=5$ let each niche $a$ sing the part of $2a$, but keep its own sign. Look at niche $1$. It has the sign plus, and it now sings the arrow $\zeta^2$. Before, $\zeta^2$ came from niche $2$ and had the sign minus. So this arrow has changed its sign. It is the same with the other three: niche $2$ sings the part of $4$, niche $3$ that of $1$, and niche $4$ that of $3$. The sum is
 
-First he did it without any walls, to be on the safe side. One broom toward nought, one toward one, one toward two, three, four. After the fifth broom he stood exactly where he had begun. In the sand there was a neat figure with five corners.
+$$\zeta^2-\zeta^4-\zeta+\zeta^3=-(\zeta-\zeta^2-\zeta^3+\zeta^4)=-g.$$
 
-"If all of them say the same, it's silent," he said. "At least *that's* right."
+The chord has the same length and points the other way. The reason is that signs multiply. The arrow $\zeta^{2a}$ had the sign of $2a$, that is, the sign of $2$ times the sign of $a$. Now it has the sign of $a$ alone. The sign of $2$ is missing, and it is $-1$. If each niche sings the part of $4a$, the sign of $4$ is missing, but that is $1$, and the chord stays. In general, for each number $b$ that is not $0$ on the dial of $p$, the chord with the arrows $\zeta^{ab}$ is $\left(\frac bp\right)g$. So the chord tells us whether $b$ is a square: it stays, or it changes to its opposite.
 
-"And now with the walls," said Alice. "At a wall you walk backwards."
+![Figure 6. The chord for five marks, and the chord after each niche has taken the part of its double. It points the other way.](figs/06-en.svg)
 
-Nought does not count. Toward one. Away from two. Away from three. Toward four.
+With nine marks this fails. Leave out $0$, $3$ and $6$, which have a common factor with nine. The squares are $1$, $4$ and $7$, and the others are $2$, $5$ and $8$. But $1$, $4$, $7$ stand evenly round the dial, and they are silent by themselves. So are the other three. The length of the whole chord is $0$, and not $3$. Our reason breaks where we divided by $t$: on the dial with nine marks one can multiply by $3$, but nothing times $3$ gives $1$, so there is no way back.
 
-Before you read on, take a pencil and do it as well, or look at the ring: do the socks two and three lie ahead of him or behind him, if he is looking at nought?
+![Figure 7. Nine marks. The three squares add up to nothing, and so do the three others.](figs/07-en.svg)
 
-Oliver stood more than two brooms away from his starting point, dead straight in the direction of nought. He looked at the line in the sand behind him. "The walls are at the *back*," he said slowly. "Two and three. If I walk away from something at the back, I go forward! They don't cancel at all. They all push the same way."
+## The road so far
 
-Alice measured it with a tape. It was two brooms and a bit less than a quarter. She worked it out on the lid of the wash tub, and it was 2.236.
+![Figure 8. The road so far.](figs/08-en.svg)
 
-![Figure 2. The walk in the ring of five. On the left everybody says the same, and one comes home. On the right one walks away from two and three, and one ends 2.236 ahead.](figs/2-walk.svg)
+::: {.verse}
+**The Chord**
 
-## By itself
-
-Quennadom only wanted to know if it was right for the others too. They laid seventeen socks. For this they had to take down the washing of the whole week. Oliver walked sixteen brooms, eight forward and eight backward, with the list in his hand, and then he was dizzy and stood 4.123 ahead.
-
-Then came the hall of seven. This is the hall in which she had heard her yes eleven years ago. Open are one, two and four. The three others are shut. He walked, and he went more and more askew, and when he stopped he was not ahead and not behind. He was standing exactly at the side, in the wash basket, 2.646 to the right.
-
-"The seven is sideways," said Quennadom. She was not surprised. "I always have to turn my head for the seven. I thought that it was my ear."
-
-"The back door," said Alice. "At five the back door's open, at seventeen as well. At seven it's shut. If one is open and six isn't, then there's always one that goes toward and one that goes away, and what's ahead cancels out. Only the sideways part is left."
-
-Oliver wrote the numbers under each other. Five, 2.236. Seven, 2.646. Seventeen, 4.123. "You said that one can hear how large it is," he said. "But the seventeen isn't three times as loud as the five. Not even twice." He chewed the pencil. The hall in the cave had always done one thing only with every number, and so he did it too. "Two point two three six times itself... that's *five!* Nearly. And this one's seventeen, and this one's seven. The chord *times itself!*"
-
-"It's close," said Quennadom. "I can hear it if a thing is only close."
-
-"Then we've got to do it without a tape," said Alice.
-
-## Thirty-six pegs
-
-She sat on the edge of the wash tub beside Euclid for quite a while. "What happens if one doesn't sing a tone into the hall?" she asked. "What if one sings the *chord* into it?"
-
-Quennadom pushed the scarf back. She did not answer. She was listening to it already.
-
-"Then each tone that's in the chord gets answered by all the doors," said Alice. "The chord's six tones in the hall of seven. Each of them comes back from six doors. That's thirty-six! One that has been turned by two places, and is turned by three more, comes from place five. And if it goes past the seven, it begins again from nought." She jumped off the tub. "And walls: once inside out is inside out. *Twice* inside out is right again. I need pegs. And seven baskets."
-
-There were pegs on the rope. When they had taken off thirty-six of them, the rope lay in the grass on the north side. A plain peg meant right way round. A peg with a dab of blue meant inside out. Each door met each door. Two open ones: plain. Two walls: plain. One of each: blue. And it went into the basket of the place where the two came out together.
-
-Oliver did basket nought. "One and six. Two and five. Three and four, and the same the other way round. There's always one open and one shut." He looked into it. "Six blue ones. Nothing but blue ones."
-
-Alice had basket one. "Two and six, blue. Three and five, *both* shut, plain. Four and four, plain. Five and three, plain. Six and two, blue. Three plain, two blue. Take away two of each, and there's one plain left."
-
-Basket two had one plain left. Basket three had one plain left. They did all six, and Quennadom went from one to the next and shook them, and she said that they sounded the same.
-
-![Figure 3. The thirty-six pegs of the ring of seven in their baskets. In nought there are six blue ones. In each of the others there is one plain one left.](figs/3-pegs.svg)
-
-"So one plain one for each direction," said Oliver. "Except for nought. That's one broom toward each sock, all around, and..." He stopped, and then he ran out to his five-cornered figure in the sand. "*I walked that!* This morning! If you walk to all of them, nought as well, you come home! And if you leave out nought, there's one broom missing. You stand one broom *behind* home!"
-
-"One back," said Alice. "And there are six blue ones in nought, that's six back. Seven back." She turned around on her heel. "Exactly seven. No tape."
-
-"But I stood to the *right*. Not at the back."
-
-"What's right, and then right once more?" asked Alice.
-
-Oliver turned to the right. He turned to the right once more. He was looking at the wash basket from behind.
-
-"Back," he said.
-
-They did the washhouse too, to be fair. That was only sixteen pegs. There were four plain ones in nought, because one and four are both open and two and three are both shut. In each of the others there was one blue one left. One broom away from everybody else is one broom ahead. Four and one is five.
-
-::: {.play #broom-walk}
-![](figs/play-still.svg)
-
-**The walk with the broom.** Choose a hall. Where will Oliver be standing at the end: ahead, at the side, or back at the start? Say it first, then let him walk. On paper, draw a ring with five numbers and always draw one finger length in the direction of the number, or away from it if the gate is shut.
+| The squares sing as they always sing,
+|   the others sing reversed.
+| And now one hears the cave walls ring,
+|   though all was still at first.
+|
+| It is not nought, it is not four,
+|   the rope runs in between,
+| but square it, and upon the floor
+|   a perfect five is seen.
 :::
+
+In the evening Pirrakarr took his hat out of the niche and put it on. From the other side of the valley came one stroke of a bell. It was hard to say if it was applause.
+
+Alice was still bent over the table of sixteen pairs. The chord $g\cdot g$ had become a plain number. Now she wanted to know what $g\cdot g\cdot g$ is, the power $3$. Three is a prime number too, with a dial of its own. When one takes the chord of $5$ to the power $3$, what does $3$ have to say about it?
 
 ## The mathematical secret
 
-Let $p$ be an odd prime and $\zeta=\cos\frac{2\pi}{p}+i\sin\frac{2\pi}{p}$. The numbers $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$ are the directions to the $p$ socks. To multiply two of them means to add the turns, so $\zeta^a\zeta^b=\zeta^{a+b}$, and $\zeta^p=1$. The walk to all of them leads home: $1+\zeta+\dots+\zeta^{p-1}=0$.
+> **The arrows:** let $p$ be an odd prime and $\zeta=\cos\frac{2\pi}p+i\sin\frac{2\pi}p$. Then $\zeta^p=1$ and
+> $$1+\zeta+\zeta^2+\dots+\zeta^{p-1}=0.$$
+>
+> **Gauss sum:**
+> $$g=\sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^a.$$
+>
+> **Its square:**
+> $$g^2=\left(\frac{-1}p\right)p,$$
+> so $g^2=p$ if $p$ leaves $1$ when it is divided by $4$, and $g^2=-p$ if it leaves $3$.
+>
+> **Exchange of parts:** for each integer $b$ that $p$ does not divide,
+> $$\sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^{ab}=\left(\frac bp\right)g.$$
 
-The chord is called the **Gauss sum**:
+The number $i$ is the arrow of length $1$ that points straight up, and $\frac{2\pi}p$ is a $p$-th part of a full round. The sign $\sum$ with $a=1$ below and $p-1$ above says: put $1,2,\dots,p-1$ for $a$ and add. The symbol $\left(\frac ap\right)$ is $1$ or $-1$ and not a fraction.
 
-$$g=\sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^a .$$
+## Alice's notebook
 
-**Theorem.** $g^2=\left(\frac{-1}{p}\right)p$. The square is $p$ if $p$ leaves 1 on division by 4, and $-p$ if it leaves 3.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Equal voices, evenly spaced | The star that is rotated and looks the same | Makes sums of arrows vanish |
+| Signs of the squares | Two niches without a back wall | Makes the chord $g$ out of silence |
+| $g^2=\pm p$ | A walk of length $2{.}236$ | Finds $\sqrt p$ in the dial of $p$ |
+| Sort by $a+b$ | Sixteen cells in five colours | Proves it by counting |
+| Exchange of parts | Each niche sings the part of another | Makes the sign of $b$ audible |
+| Nine marks | Three voices that are silent by themselves | Shows why $p$ must be prime |
 
-*Why?* Let everybody meet everybody. In basket $m$ lie all products $\left(\frac ap\right)\left(\frac bp\right)$ with $a+b\equiv m$. Let $c_m$ be their sum. Then $g^2=c_0+c_1\zeta+\dots+c_{p-1}\zeta^{p-1}$.
+## Think about it
 
-In basket nought $b\equiv-a$, so each product is $\left(\frac{-a^2}{p}\right)=\left(\frac{-1}{p}\right)$. Call it $\varepsilon$. There are $p-1$ of them, so $c_0=\varepsilon(p-1)$.
+1. Write down the chord $g$ for $p=7$, with its signs. What is $g^2$, and in which two directions can $g$ point?
+2. For $p=7$ each niche $a$ takes the part of $3a$. What happens to the chord? And if it takes the part of $2a$?
+3. Pirrakarr forgets his hat, and niche $0$ sings too, with a plus sign. What is the length of the chord for $p=5$ now, and why is its square no longer a whole number?
 
-All the other baskets have the same sum. If one multiplies $a$ and $b$ by $m$, basket 1 turns into basket $m$, and the product stays as it is, because $\left(\frac{m}{p}\right)^2=1$. And all baskets together have the sum nought, because each door meets as many open ones as shut ones. So $c_1=\dots=c_{p-1}=-\varepsilon$.
-
-The walk around without nought is $\zeta+\dots+\zeta^{p-1}=-1$. Therefore $g^2=\varepsilon(p-1)+\varepsilon=\varepsilon p$.
-
-For $p=7$ this is $-6-1=-7$. A number with a negative square is $i$ times an ordinary one, and to multiply by $i$ is a quarter turn. That is the sideways of the seven.
-
-One more thing that we shall need tomorrow. If one walks toward the sock $ab$ each time in place of the sock $a$, with the sign of $a$, one gets $\left(\frac bp\right)g$. The whole chord stays, or it is turned around.
-
-## Try it at home: five socks
-
-You need five socks, a room, and somebody who does not ask why. Lay the socks in a ring, in order. Take a long step in the direction of each sock, always from the place where you are just standing. If you have been careful, you come home. Then do it with two and three backwards. You end about two and a quarter steps ahead. It is a good idea to look beforehand if there is a wall ahead. If you have only an odd number of socks left over from the washing, that is exactly right.
-
-## Puzzles
-
-1. The smallest hall has three places. Gate 1 is open, gate 2 is shut. Where do you stand at the end? What is the square?
-2. Is the chord of the hall of 13 ahead or at the side? How long is it, about? Do not walk.
-3. Oliver has laid the ring of five wrongly. Where the sock 1 should be, he has laid 2, and he walks two places on each time: toward 2, away from 4, away from 1, toward 3. Where does he end?
-
-::: answers
-**1.** At the side, about 1.732 to the right. The square is $-3$, and 3 leaves 3 over four. **2.** 13 leaves 1 over four, so ahead. The number whose square is 13 is about 3.606. **3.** Just as far, but behind: $-2.236$. Two is a shut gate in the ring of five, so the whole chord is turned around.
+::: {.answers}
+**Answers.** 1. The squares on this dial are $1$, $2$ and $4$. So $g=\zeta+\zeta^2-\zeta^3+\zeta^4-\zeta^5-\zeta^6$. As $7$ leaves $3$ when it is divided by $4$, $g^2=-7$, and $g$ points up or down. Measured, it points up. 2. The number $3$ is no square on the dial of $7$, so the chord becomes $-g$. The number $2$ is a square, $3\cdot3=9$ stops at $2$, so the chord stays as it is, although each single arrow has moved. 3. The arrow of niche $0$ points to the right and has length $1$, and so the chord has length $1+\sqrt5$, about $3{.}236$. Its square is $1+2\sqrt5+5$, and there $\sqrt5$ remains. The hat is part of the reason: with $0$ in the table the signs would not add up to $0$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No wall of a washhouse gives back a tone exactly inside out and exactly as loud, and nobody hears a prime number, not even with a scarf. And there is something that the children have not noticed. The chord could have been behind or on the left as well, for its square would be the same. It never was. Why not, they do not know. One of the best calculators in the world needed four years for it, as you can see on the first card.
+**Four years for a sign.** In May 1801 Gauss wrote in his diary that he knew the value of this sum, but he could not prove whether the root had to be taken with plus or with minus. He came back to it for years. On 30 August 1805 the proof was there, and a few days later he wrote to his friend Olbers: "As the lightning strikes the riddle was solved." He could not say himself what had led him to it. The proof was printed in 1811.
 
-## On the landing
+*Source: S. J. Patterson, "Gauss Sums", in C. Goldstein, N. Schappacher and J. Schwermer (eds.), The Shaping of Arithmetic after C. F. Gauss's Disquisitiones Arithmeticae, Springer 2007.*
 
-There was no bell this evening. Quennadom sat on the bench by the wall and put the pegs back on the rope, and Alice sat beside her and handed them to her. The left shoe squeaked around the house.
+**Squares above our heads.** Satellites of the navigation system GPS send, among other signals, one with the name L1C. Its code is made from a list of $10\,223$ signs, one for each number on a dial with $10\,223$ marks, and the rule is the one of this tale: one sign for a square, the other for the rest. The document that describes the signal calls the list a Legendre sequence. Seven more signs are put into it, at a place that differs from satellite to satellite. A list like this has little in common with itself as soon as it is shifted.
 
-::: verse
-| Go one step on to every door,
-| you're home again, and nothing's lost.
-| But turn your back on two of four,
-| and you will hear how much it cost.
-:::
-
-"So one can hear it," said Quennadom. "I've always said so. But I haven't known what I'm hearing." She put on a peg. "A hall that sings its own size. Only it doesn't say it, one has to ask twice." She was pleased. One could tell, because she put on the next peg upside down.
-
-"But it's only *one* hall," said Alice. "It sings about itself. With his eleven and your seven there were always two."
-
-Quennadom held the peg in the air. She pushed back the scarf. Down there was the valley, and there was nothing in it but fog.
-
-"When the wind comes from over there," she said, "and I sing the five, then one of his answers. The small one, the hall of three. I've never told anybody. It takes my chord and makes something out of it." She listened. "It isn't the five any more. But it isn't anything else either. It's the five, only sometimes it's upside down."
-
-Then there was a sound after all. It came from far below, and it came slowly.
-
-*Click.*
-
-"He has nothing on the drum any more," said Quennadom. "What is he doing down there with an empty drum?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · More than four years**
-
-In late May 1801 Carl Friedrich Gauss had a guess: the chord lies always ahead or on the one side, never behind or on the other. The square is quickly found. But a square does not show the sign. On 30 August 1805 he wrote into his diary, in Latin, that he had at last found a proof of the theorem from May 1801, "which we had sought for more than four years with all efforts". It was printed in 1811. For the same question with powers higher than the fourth, two mathematicians wrote in 1981, it was still unsolved.
-
-*Source: B. C. Berndt and R. J. Evans, "The determination of Gauss sums", Bulletin of the American Mathematical Society 5, 1981.*
-:::
-
-::: card
-**It's really true · A camera without a lens**
-
-How does one take a picture with gamma rays, if one has no lens for them? One puts a plate with many holes in front of the detector. Each star throws a shadow of the whole pattern, and a computer finds out from the shifted shadows where the stars are. For this the pattern must fit itself only when it is not shifted, and everywhere else equally little. The baskets of the pegs do the same. The space telescope INTEGRAL has such a plate made of tungsten, and its basic pattern has 53 by 53 fields. Patterns of this kind are made from the squares modulo a prime number.
-
-*Source: A. Goldwurm and others, "Gamma-ray imaging with the coded mask IBIS telescope", arXiv astro-ph/0102386; on the squares: arXiv 2204.14113, section 2.*
-:::
-
-::: links
-**Next tale:** 4.5, *The Same Law on Another Day*, where two people say their first words after eleven years.
-
-**Look back:** T1 3.1, *Half of the Gates Stay Shut*, where it was as quiet as one had expected.
-
-**A postcard from the station N8** (Fourier Analysis): *"Dear Alice, here every sound is taken apart into walks around a ring. Then it is put together again. Mostly there is nothing left over. Edmund & Sons, Taken Apart Branch."*
-
-**A postcard from the station S23** (Vectors and Complex Numbers): *"Dear Oliver, somebody here turned right twice and is now going back. He says it was a multiplication. Edmund & Sons, Quarter Turn Branch."*
-
-**In the Math3 Handbook:** T1, section 4.4, definition `def:rcp-gauss-sum`, example `ex:rcp-gauss-five`, proposition `prop:rcp-shift` and theorem `thm:rcp-gauss-sum-square`.
-:::
+*Source: IS-GPS-800J, NAVSTAR GPS Space Segment, User Segment L1C Interfaces, 1 August 2022, section 3.2.2.1.1.*

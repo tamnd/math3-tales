@@ -1,109 +1,177 @@
-"""The pictures of N1 4.6: the two sheets with strings, the pieces of Alice, the slips of Oliver, and the last stone."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+"""The six pictures of N1 4.6, drawn from the slips in sums.py."""
+from itertools import pairwise
+from math import log, pi
 
-SKY, SNOW, STONE, SLAB, WATER, BRICK = '#dce6ee', '#f6f8fa', '#b9b6ad', '#8f8a80', '#8fb3cf', '#b5563a'
-MASON = ('nell', dict(coat='#7d7466', hair='#5a5048'))
-HIS = [y for k in range(1, 6) for y in (2*k-1, 4*k-2, 4*k)]                   # the years in the order of the shepherd
+from sheet import BLUE, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import alice, oliver, ordered, totals
 
-
-def ram(x, y, s, look=1, asleep=False):
-    """The ram of the shepherd; (x, y) is on the ground under him."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look:.2f} {s:.2f})">'
-    g += ''.join(f'<line x1="{d}" x2="{d}" y1="-14" y2="0" stroke="{INK}" stroke-width="3.4"/>' for d in (-13, -7, 8, 14))
-    g += ''.join(f'<circle cx="{a}" cy="{b}" r="{r}" fill="#d9cfb8" stroke="{INK}" stroke-width="1.2"/>' for a, b, r in ((-14, -22, 9), (-5, -29, 10), (6, -29, 10), (14, -22, 9), (0, -18, 10)))
-    g += f'<rect x="-14" y="-28" width="30" height="13" fill="#d9cfb8"/><ellipse cx="25" cy="-31" rx="7" ry="9" fill="{INK}"/>'
-    g += f'<path d="M25 -33 h4" stroke="{PAPER}" stroke-width="1.5"/>' if asleep else f'<circle cx="27" cy="-34" r="1.5" fill="{PAPER}"/>'
-    return g+f'<path d="M20 -37 C8 -46 6 -26 17 -25 C23 -25 23 -33 18 -33" fill="none" stroke="{GOLD}" stroke-width="4" stroke-linecap="round"/></g>'
-
-
-def shepherd(x, y, s, look=1, crook=False):
-    """The shepherd in a long coat with a wide hat. The crook reaches down to the ground in front."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">'
-    if crook: g += f'<path d="M44 0 L22 -58 q-5 -13 6 -15 q10 0 8 10" fill="none" stroke="{WOOD}" stroke-width="4" stroke-linecap="round"/>'+''.join(f'<line x1="{44-22*q-3:.1f}" y1="{-58*q+1:.1f}" x2="{44-22*q+3:.1f}" y2="{-58*q-1:.1f}" stroke="{INK}" stroke-width="1.6"/>' for q in (.12, .24, .36, .48))
-    g += f'<path d="M-13 0 L-8 -40 Q0 -46 8 -40 L13 0 Z" fill="#6b7d5c" stroke="{INK}" stroke-width="1.4"/><circle cy="-52" r="10" fill="#f0cba8"/><ellipse cy="-59" rx="19" ry="4.5" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><path d="M-9 -60 Q0 -76 9 -60 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><circle cx="4" cy="-52" r="1.5" fill="{INK}"/>'
-    if crook: g += '<path d="M3 -38 L27 -44" stroke="#f0cba8" stroke-width="5" stroke-linecap="round"/>'
-    return g+'</g>'
-
-
-# 1: the same payments on both sheets
-W, H, T, R = 640, 330, 48, 25
-Y = lambda i: T+i*R
-body = [f'<rect width="{W}" height="{H}" fill="#e9e3d4"/>']
-for x in (140, 366):
-    body += [f'<path d="M{x} {T-26} H{x+134} V{Y(10)+8} l-11 -7 l-11 7 l-11 -7 l-11 7 l-11 -7 l-11 7 l-11 -7 l-11 7 l-11 -7 l-11 7 l-11 -7 l-13 7 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.4" stroke-linejoin="round"/>']
-money = lambda n: f'{100/n:.2f}' if 100 % n else f'{100//n}'
-for x, years in ((140, range(1, 11)), (366, HIS[:10])):
-    for i, n in enumerate(years):
-        body += [text(x+(18 if x < 300 else 40), Y(i)+5, f'{n}.', 16, '#8a8578', 'middle' if x < 300 else 'end'), text(x+118, Y(i)+5, money(n), 17, RED if n % 2 == 0 else INK, 'end')]
-for i in range(10):
-    n = i+1
-    j = HIS.index(n)
-    c = RED if n % 2 == 0 else BLUE
-    if j < 10: body += [f'<path d="M274 {Y(i)} C312 {Y(i)} 328 {Y(j)} 366 {Y(j)}" fill="none" stroke="{c}" stroke-width="2.2"/><circle cx="274" cy="{Y(i)}" r="3.4" fill="{c}"/><circle cx="366" cy="{Y(j)}" r="3.4" fill="{c}"/>']
-    else: body += [f'<path d="M274 {Y(i)} C312 {Y(i)} 326 {Y(i)+20} 340 {H}" fill="none" stroke="{c}" stroke-width="2.2"/><circle cx="274" cy="{Y(i)}" r="3.4" fill="{c}"/>']
-body += [person('alice', 84, 312, 1.25, 1, 18), person('oliver', 566, 312, 1.25, -1, 22), cat(34, 312, .6)]
-save('1-sheets.svg', W, H, body, 'Two long sheets of paper with payments. A string goes from each payment on the left sheet to the same payment on the right one. The strings cross, and one goes out of the picture at the bottom. Alice stands on the left and Oliver on the right')
-
-# 2: three pieces of the sheet; 100 crowns are 190 units
-W, H, S = 640, 330, 1.9
-body = []
-for k in range(3):
-    y, a, b, c = 34+k*98, 100/(2*k+1), 100/(4*k+2), 100/(4*k+4)
-    f = lambda v: f'{v:.2f}' if abs(v-round(v)) > .001 else f'{v:.0f}'
-    body += [f'<path d="M14 {y-20} H290 l-7 11 l7 11 l-7 11 l7 11 l-7 11 l7 11 l-4 10 H14 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.3"/>']
-    body += [f'<rect x="78" y="{y-12}" width="{a*S:.1f}" height="20" fill="{GOLD}"/>', f'<rect x="{78+(a-b)*S:.1f}" y="{y+11}" width="{b*S:.1f}" height="16" fill="{RED}"/>', f'<rect x="78" y="{y+33}" width="{c*S:.1f}" height="16" fill="{RED}"/>']
-    body += [line(78+(a-b)*S, y-14, 78+(a-b)*S, y+28, INK, 1.6, 'stroke-dasharray="4 3"')]
-    body += [text(70, y+4, f(a), 16, INK, 'end'), text(70, y+25, f(b), 16, RED, 'end'), text(70, y+47, f(c), 16, RED, 'end'), arrow(304, y+18, 348, y+18, INK, 2.4)]
-    body += [text(424, y+9, f(a-b), 17, INK, 'end'), text(424, y+42, f(c), 17, RED, 'end'), f'<rect x="434" y="{y-6}" width="{(a-b)*S:.1f}" height="20" fill="{GOLD}"/>', f'<rect x="434" y="{y+28}" width="{c*S:.1f}" height="16" fill="{RED}"/>']
-body += [f'<path d="M362 14 V{H-14}" stroke="{SOFT}" stroke-width="2"/>', person('alice', 590, 312, 1.1, -1, 20)]
-save('2-half.svg', W, H, body, 'On the left three pieces of paper, each with one yellow bar and two red ones. The first red bar covers half of the yellow one. On the right is what is left: a yellow bar of half the length and one red bar, so 50 and 25, then 16.67 and 12.50, then 10 and 8.33')
-
-# 3: up until over, down until under
-W, H, L, N = 640, 330, 58, 34
-X, Yy = lambda n: L+n*16.6, lambda v: 268-(v+20)*1.28
+TEXT = {
+    'en': dict(
+        alice='Alice', oliver='Oliver', used='number of slips used', total='total, coins', charge='charge', refund='refund', out='charges', back='refunds',
+        gate='the bill of the gate, slips 1/n', square='the bill with squares, slips 1/n²', each='slips in each purse', coins='coins', goal='the order: 2',
+        road=[('A bill', 'with plus and minus'), ('Drop the signs', 'and add the sizes'), ('Do the sizes converge?', 'has each purse a brim?'),
+              ('Any number C', 'climb above, fall below'), ('No: conditional', 'the order makes the sum'), ('Yes: absolute', 'any order, one sum')],
+        titles=['Two rows of nine slips. Alice: 1, -1/2, 1/3, -1/4 and so on. Oliver: 1, -1/2, -1/4, 1/3, -1/6, -1/8 and so on',
+                'Two rows of dots. One comes to rest at about 0.693, the other at about 0.347',
+                'Bars for 10, 1000 and 100 000 slips. The bars on the left grow, the bars on the right stay as they are',
+                'Two rows of dots which both come to rest at about 0.822',
+                'A line that climbs in small steps to a little above 2, falls by one step and climbs again',
+                'A bill with plus and minus, then the bill of the sizes, then a question. If the sizes converge, each order gives the same sum. If they do not, the order makes the sum, and any number C can be reached']),
+    'vi': dict(
+        alice='Alice', oliver='Oliver', used='số phiếu đã dùng', total='tổng riêng, đồng', charge='phiếu thu', refund='phiếu hoàn', out='túi thu', back='túi hoàn',
+        gate='hóa đơn cánh cổng, tờ thứ n là 1/n', square='hóa đơn bình phương, tờ thứ n là 1/n²', each='số phiếu trong mỗi túi', coins='đồng', goal='tổng được đặt: 2',
+        road=[('Một hóa đơn', 'có cả cộng và trừ'), ('Bỏ hết dấu', 'rồi cộng các độ lớn'), ('Tổng ấy hữu hạn không?', 'mỗi túi có mức đầy không?'),
+              ('Số C bất kỳ', 'leo lên rồi tụt xuống'), ('Không: bán hội tụ', 'thứ tự làm nên tổng'), ('Có: hội tụ tuyệt đối', 'thứ tự nào cũng một tổng')],
+        titles=['Hai dãy chín tờ phiếu. Alice: 1, -1/2, 1/3, -1/4 và tiếp tục. Oliver: 1, -1/2, -1/4, 1/3, -1/6, -1/8 và tiếp tục',
+                'Hai dãy chấm. Một dãy lắng về khoảng 0,693, dãy kia về khoảng 0,347',
+                'Các cột cho 10, 1000 và 100 000 phiếu. Cột bên trái lớn dần, cột bên phải giữ nguyên',
+                'Hai dãy chấm cùng lắng về khoảng 0,822',
+                'Một đường leo từng bước nhỏ tới hơn 2 một chút, tụt một bước rồi lại leo',
+                'Một hóa đơn có cộng và trừ, rồi tổng các độ lớn, rồi một câu hỏi. Nếu tổng ấy hữu hạn thì thứ tự nào cũng cho một tổng. Nếu không thì thứ tự làm nên tổng, và đạt được số C bất kỳ']),
+}
 
 
-def slips(goal, n):
-    """The totals of Oliver: a payment of the valley when he is not over the goal, else one of the mason."""
-    total, i, j, out = 0, 0, 0, [0]
-    while len(out) <= n:
-        if total <= goal: total, i = total+100/(2*i+1), i+1
-        else: total, j = total-50/(j+1), j+1
-        out.append(total)
-    return out
+def rows(t, num):
+    s = Sheet(700, 236)
+    for y, name, slips in ((40, t['alice'], alice(9)), (124, t['oliver'], oliver(9))):
+        s.text(20, y + 32, name, at='start', size=16, bold=True)
+        for i, v in enumerate(slips):
+            x = 92 + i * 64
+            colour = ORANGE if v > 0 else BLUE
+            s.rect(x, y, 56, 52, colour, colour, r=4, opacity=.18)
+            s.rect(x, y, 56, 52, 'none', colour, 1.8, r=4)
+            size = '1' if abs(v) == 1 else f'1/{abs(v).denominator}'
+            s.text(x + 28, y + 32, ('+' if v > 0 else '−') + size, colour, size=16, bold=True)
+        s.text(672, y + 32, '...', size=18)
+    s.rect(92, 200, 18, 18, ORANGE, ORANGE, opacity=.4)
+    s.text(118, 214, t['charge'], at='start', size=15)
+    s.rect(270, 200, 18, 18, BLUE, BLUE, opacity=.4)
+    s.text(296, 214, t['refund'], at='start', size=15)
+    return s
 
 
-body = [line(L, 24, L, 294, INK, 2), line(L, 294, 624, 294, INK, 2)]+[text(L-10, Yy(v)+6, str(v), 17, c, 'end') for v, c in ((0, GREEN), (50, INK), (100, INK), (150, BLUE))]
-body += [line(L, Yy(v), 624, Yy(v), c, 1.8, 'stroke-dasharray="7 5"') for v, c in ((0, GREEN), (150, BLUE))]
-for goal, c in ((150, BLUE), (0, GREEN)):
-    row = slips(goal, N)
-    body += [f'<path d="M{" L".join(f"{X(i):.1f} {Yy(v):.1f}" for i, v in enumerate(row))}" fill="none" stroke="{c}" stroke-width="2.2" stroke-linejoin="round"/>']
-    body += [f'<circle cx="{X(i):.1f}" cy="{Yy(v):.1f}" r="4.2" fill="{GOLD if v > u else RED}" stroke="{INK}" stroke-width=".8"/>' for i, (u, v) in enumerate(zip(row, row[1:], strict=False), 1)]
-body += [text(X(n), 316, str(n), 16) for n in (0, 10, 20, 30)]
-save('3-slips.svg', W, H, body, 'Two zigzag lines made of yellow steps up and red steps down. The upper one gathers at a dashed line at 150, and the lower one gathers at a dashed line at 0')
+def dots(t, num, slips, rests, marks, low, high, names):
+    s = Sheet(700, 340)
+    x0, y0, w = 90, 280, 525 / len(slips[0])
+    h = 230 / (high - low)
+    y = lambda v: y0 - (v - low) * h
+    for v in marks:
+        s.line(x0, y(v), x0 + 550, y(v), PALE, 1)
+        s.text(x0 - 10, y(v) + 5, num(v), at='end', size=14)
+    s.line(x0, y0, x0 + 550, y0, INK, 1.5)
+    s.line(x0, y0, x0, 40, INK, 1.5)
+    for r in rests:
+        s.line(x0, y(r), x0 + 550, y(r), INK, 1.5, '7 5')
+        s.text(x0 + 556, y(r) + 5, num(r, 3), at='start', size=14, bold=True)
+    for row, colour in zip(slips, (ORANGE, BLUE), strict=True):
+        pts = [(x0 + n * w, y(float(v))) for n, v in enumerate(totals(row), 1)]
+        for a, b in pairwise(pts):
+            s.line(*a, *b, colour, 1.2)
+        for p in pts:
+            s.dot(*p, colour, 4 if w > 10 else 2.4)
+    for x, v, name, colour in names:
+        s.text(x0 + x * w, y(v), name, colour, 'start', 16, True)
+    for n in (1, 5, 10, 15, 20, 25, 30) if w > 10 else (1, 15, 30, 45, 60, 75, 90):
+        s.text(x0 + n * w, y0 + 20, n, size=14)
+    s.text(x0 + 275, y0 + 46, t['used'], size=15)
+    s.text(20, 24, t['total'], at='start', size=15)
+    return s
 
-# 4: half an hour after midnight, in true proportions
-W, H, U, T, E, B = 640, 430, 62, 3.1, 214, 372
-F, top = E+5*U, B-90*T
-body = [f'<rect width="{W}" height="{H}" fill="#38445a"/>', f'<path d="M0 294 Q120 246 240 282 T470 264 T640 232 V{H} H0 Z" fill="#74829a"/>', f'<rect y="404" width="{W}" height="{H-404}" fill="#2b4560"/>']
-body += [f'<path d="M{F:.0f} {H} L{F+7:.0f} {top+80:.0f} L{F:.0f} {top+T:.1f} h7 v-{T} H640 V{H} Z" fill="#7d7c78" stroke="{INK}" stroke-width="1.8"/>', f'<path d="M0 {B} H{E} V{H} H{E-60} Q{E-80} {B+30} {E-130} {B+30} Q26 {B+30} 14 {H} H0 Z" fill="#8b8982" stroke="{INK}" stroke-width="1.8"/>']
-body += [f'<circle cx="{x}" cy="{y}" r="1.6" fill="{PAPER}"/>' for x, y in ((40, 40), (276, 22), (352, 34), (426, 18), (60, 130), (180, 24), (586, 14), (240, 74), (20, 90))]
-body += ['<path d="M96 40 a16 16 0 1 0 14 24 a13 13 0 0 1 -14 -24 Z" fill="#f6e7b0"/>']
-out = E
-for i, n in enumerate(range(90, 0, -1)):
-    out += U/n
-    body += [f'<rect x="{out-2*U:.1f}" y="{B-(i+1)*T:.1f}" width="{2*U}" height="{T}" fill="{SLAB if i % 2 else STONE}" stroke="{INK}" stroke-width=".5"/>']
-body += [person(MASON, 494, top, .62, 1, 4), shepherd(546, top, .82, -1), f'<rect x="{F+U*1.12:.1f}" y="{top-4:.1f}" width="14" height="4" fill="{BRICK}" stroke="{INK}" stroke-width=".8"/>', ram(F+U*1.12+20, top-3, .8, -1, True)]
-body += [line(164, B, 164, B-80, WOOD, 4), line(164, B-78, 140, B-78, WOOD, 3), f'<circle cx="140" cy="{B-66}" r="30" fill="#f6d77a" opacity=".3"/>', line(140, B-78, 140, B-72, INK, 1.4), f'<circle cx="140" cy="{B-66}" r="7" fill="#f6d77a" stroke="{INK}" stroke-width="1"/>']
-body += [person('abel', 24, B, .62, 1, 8), person('alice', 64, B, .6, 1, 62), person('oliver', 104, B, .6, 1, 58), cat(192, B, .42)]
-body += [arrow(E, B-10, E+5.0826*U, B-10, PAPER, 1.8), text(E+2.9*U, B-18, '5.08 m', 18, PAPER)]
-save('4-across.svg', W, H, body, 'Night with a moon. Ninety flat stones lean out over the whole river, and the last one lies with its end on the high bank. The mason stands on it and tests the bank, and the shepherd stands before her. Beside him the ram sleeps on his brick. Below, the professor, Alice, Oliver and the cat look up')
 
-# the play on paper: two stacks of slips and a line
-W, H = 620, 200
-body = []
-for x0, c, row in ((70, INK, (60, 20, 12, 8.57)), (300, RED, (30, 15, 10, 7.5))):
-    for i, v in reversed(list(enumerate(row))):
-        body += [f'<rect x="{x0+i*13}" y="{26+i*31}" width="104" height="34" rx="3" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>', text(x0+92+i*13, 49+i*31, ('+' if c == INK else '-')+(f'{v:g}'), 18, c, 'end')]
-body += [arrow(50, 160, 50, 40, INK, 2.6), arrow(280, 40, 280, 160, RED, 2.6), person('oliver', 520, 186, 1.2, -1, 24), cat(580, 186, .6), line(440, 189, 606, 189, SOFT, 2)]
-save('play-still.svg', W, H, body, 'Two stacks of paper slips. On the left stand the pluses 60, 20, 12, 8.57 and on the right the minuses 30, 15, 10, 7.5. Oliver stands beside them')
+def both_ways(t, num):
+    return dots(t, num, (alice(30), oliver(30)), (log(2), log(2) / 2), (.2, .4, .6, .8, 1), .1, 1.03,
+                ((5.6, .83, t['alice'], ORANGE), (7.6, .19, t['oliver'], BLUE)))
+
+
+def squares(t, num):
+    sq = lambda slips: [v * abs(v) for v in slips]
+    return dots(t, num, (sq(alice(90)), sq(oliver(90))), (pi ** 2 / 12,), (.7, .8, .9, 1), .66, 1.02,
+                ((9, .895, t['alice'], ORANGE), (12, .715, t['oliver'], BLUE)))
+
+
+def purses(t, num):
+    s = Sheet(700, 340)
+    for x0, power, name, h in ((56, 1, t['gate'], 30), (386, 2, t['square'], 30)):
+        y0 = 260
+        for v in (0, 2, 4, 6):
+            s.line(x0, y0 - v * h, x0 + 280, y0 - v * h, INK if v == 0 else PALE, 1.5 if v == 0 else 1)
+            s.text(x0 - 8, y0 - v * h + 5, v, at='end', size=14)
+        for i, n in enumerate((10, 1000, 100000)):
+            up = sum(1 / k ** power for k in range(1, 2 * n, 2))
+            down = sum(1 / k ** power for k in range(2, 2 * n + 1, 2))
+            x = x0 + 14 + i * 90
+            for dx, v, colour in ((0, up, ORANGE), (38, down, BLUE)):
+                s.rect(x + dx, y0 - v * h, 34, v * h, colour, colour, opacity=.6)
+                s.text(x + dx + 17, y0 - v * h - 6, num(v, 2), colour, size=14, bold=True)
+            s.text(x + 36, y0 + 20, f'{n:,}'.replace(',', '\u202f') if n > 9999 else n, size=14)
+        s.text(x0 + 140, y0 + 42, t['each'], size=14)
+        s.text(x0 - 24, 24, name, at='start', size=15, bold=True)
+    s.rect(200, 316, 16, 16, ORANGE, ORANGE, opacity=.6)
+    s.text(224, 329, t['out'], at='start', size=15)
+    s.rect(380, 316, 16, 16, BLUE, BLUE, opacity=.6)
+    s.text(404, 329, t['back'], at='start', size=15)
+    s.text(32, 50, t['coins'], at='start', size=14)
+    s.text(362, 50, t['coins'], at='start', size=14)
+    return s
+
+
+def order(t, num):
+    s = Sheet(700, 330)
+    x0, y0, w, h = 70, 270, 9.4, 100
+    y = lambda v: y0 - v * h
+    for v in (.5, 1, 1.5):
+        s.line(x0, y(v), x0 + 600, y(v), PALE, 1)
+    for v in (0, .5, 1, 1.5, 2):
+        s.text(x0 - 10, y(v) + 5, num(v), at='end', size=14)
+    s.line(x0, y0, x0 + 600, y0, INK, 1.5)
+    s.line(x0, y0, x0, 44, INK, 1.5)
+    s.line(x0, y(2), x0 + 600, y(2), INK, 1.5, '7 5')
+    s.text(x0 + 430, y(2) - 14, t['goal'], size=15, bold=True)
+    old = (x0, y0)
+    for n, (slip, total) in enumerate(ordered(2, 62), 1):
+        p = (x0 + n * w, y(total))
+        s.line(*old, *p, ORANGE if slip > 0 else BLUE, 2.4)
+        old = p
+    for x, v, name, colour in ((9.8, 1.42, '−1/2', BLUE), (23, 1.62, '−1/4', BLUE), (38, 1.70, '−1/6', BLUE), (52, 1.74, '−1/8', BLUE)):
+        s.text(x0 + x * w, y(v) + 6, name, colour, size=15, bold=True)
+    s.text(x0 + 3.4 * w, y(1.35), '+', ORANGE, 'start', 20, True)
+    for n in (1, 10, 20, 30, 40, 50, 60):
+        s.text(x0 + n * w, y0 + 20, n, size=14)
+    s.text(x0 + 300, y0 + 46, t['used'], size=15)
+    s.text(20, 28, t['total'], at='start', size=15)
+    return s
+
+
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
+def map_(t, num):
+    s = Sheet(700, 214)
+    a, b, c, d, e, g = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (-1, 1, *d), (0, 1, *e, ORANGE), (1, 1, *g, BLUE)], [(0, [1]), (1, [2]), (2, [4, 5]), (4, [3])])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((rows, both_ways, purses, squares, order, map_)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

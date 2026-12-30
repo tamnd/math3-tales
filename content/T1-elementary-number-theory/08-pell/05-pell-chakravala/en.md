@@ -1,244 +1,200 @@
 ---
 title: The Wheel That Turns by Itself
+form: 2
+quote: "If it squeaks, it is thinking. If it is quiet, please wake it."
+by: "Card on the handle, in the hand of the middle cousin"
 ---
 
-::: sofar
-**The story so far.** The farm on the eighth hill goes to the one who finds a square field that is one square metre larger than sixty-one equal square fields together. Oliver and Alice have found the numbers, but such a field would be wider than the sun, and a smaller one does not exist. Last evening the old barn opened. In it stands a wheel with a crank and three small windows, and in the windows stand 8, 1 and 3. Today is Friday, day 54.
+They did it with a wheel, said Professor Abel. He meant this as one speaks of the wheel of the year, but the middle cousin trusts everything that turns. He went to the old mill by the brook, and at breakfast he came back with a wheel that he had rebuilt in the night. It had three windows in a row and a handle with numbers round it.
+
+In the first window stood the side of a large field, in the second the side of a small one, and in the third the miss, that is, $x^2-61y^2$. He had set it to $8$, $1$ and $3$, for $64$ is $61$ and $3$ more. If you pulled the handle, the three numbers changed. If you pulled it often enough, he said, a $1$ would come up in the third window.
+
+Oliver found this hard to believe. The pair $(8,\ 1)$ is wrong. It misses by three square metres. How can a wheel make a right pair out of a wrong one, and always keep whole numbers?
+
+![Figure 1. The wheel before the first turn and after it. The numbers in the windows are blue, and the orange 7 is the place of the handle.](figs/01-en.svg)
+
+## What the handle does
+
+When two pairs marry, their misses multiply. So if we want to change the miss $3$, we need a second pair for our wrong one. There is a whole row of cheap pairs: $(m,\ 1)$, with any number $m$. The miss of such a pair is $m^2-61$. This is the number on the handle. The wheel marries $(8,\ 1)$ to $(m,\ 1)$, and by the rule of the wedding the child is
+
+$$(8m+61,\ \ 8+m)\quad\text{with the miss}\quad 3\,(m^2-61)$$
+
+So far the miss has only grown. But there is a $3$ in it. If both sides of the child can be divided by $3$, then we do that. The squares are then divided by $9$, and the miss too, and what remains is $\frac{m^2-61}3$. This is the whole trick of the wheel: marry, and then divide by the old miss.
+
+The new miss ought to be small, thought the middle cousin. So $m^2$ should lie as near to $61$ as possible, and that is $m=8$. He pulled.
+
+## The wheel jams
+
+There was a groan in the wood. In the third window came a $1$. Then a strip of turf fell out of the slot at the bottom, a third of a field wide, and the notary picked it up and asked whom it belonged to.
+
+In the other windows stood $41\frac23$ and $5\frac13$. If one works it out, these two sides do give the miss $1$. But the will asks for whole metres.
+
+Here is what the wheel shows for the five numbers on the handle that lie nearest to the root of $61$, which is about $7.8$:
+
+| Handle $m$ | First window $\frac{8m+61}3$ | Second window $\frac{8+m}3$ | Third window $\frac{m^2-61}3$ |
+|---:|---:|---:|---:|
+| 6 | $36\frac13$ | $4\frac23$ | $-8\frac13$ |
+| **7** | **39** | **5** | **−4** |
+| 8 | $41\frac23$ | $5\frac13$ | 1 |
+| 9 | $44\frac13$ | $5\frac23$ | $6\frac23$ |
+| **10** | **47** | **6** | **13** |
+
+With $7$ all is in order: $39^2=1{,}521$ and $61\cdot25=1{,}525$, so the miss is $-4$. With $10$ all is in order too, but the miss is $13$. So here is the rule for the handle. First strike out all places at which the wheel jams. Among the others take the one whose square is nearest to $61$.
+
+::: {.verse}
+**The Wheel Jams**
+
+| He put the handle straight to eight.
+|     It gave a dreadful sound.
+| The third one showed a one. But wait:
+|     Some broken sides were found.
+|
+| A strip of field came through the slot,
+|     A third of one, with grass.
+| The lady asked, "Whose is this plot?
+|     I cannot let it pass."
+|
+| So put it back to seven, do.
+|     With eight the sides were split.
+| The sides that seven rolls to you
+|     Are whole in every bit.
 :::
 
-The middle cousin had slept beside the wheel.
+## One window answers for all
 
-"I only wanted to see if it runs true," she said, and she picked hay out of her hair. "It does. But it won't turn. I've oiled it. I've talked to it. It gives a finger's width, and then it stops."
+Look down the column in the middle. At $7$ and at $10$ there is a whole number in it, and then there are whole numbers in the whole row. So the person at the handle need not test three windows. He tests the second, which is the easiest: is $8+m$ a multiple of $3$? The good places on the handle are therefore $1,\ 4,\ 7,\ 10$ and so on, always three further.
 
-Oliver held the lamp closer. On the left there was the crank. On the right there was a brass hand, and round it a ring of numbers from 1 to 20. The hand stood at 8.
+![Figure 2. The places on the handle. At the orange ones the wheel turns, and below them stands the new miss. We take the one whose square is nearest to 61.](figs/02-en.svg)
 
-"The large side, the small side and the miss," said Alice, and she went along the three windows with her finger. "Eight, one, three too many. It knows our list from Monday. But what's the hand for?"
+But why should the other windows obey the middle one? Look at the third window for $m=7$. It wants $3$ to divide $49-61$. Now $61$ is $64-3$, so $49-61=49-64+3=(7+8)(7-8)+3$. The first part contains the $15$ of the middle window, a multiple of $3$, and the second part is $3$ itself.
 
-"There is nothing about a wheel in the will, comma," said the notary from the door. "So anybody may turn it, full stop."
+This works for all numbers. Let us write $x$, $y$ and $k$ for the numbers in the three windows, $d$ for the number of fields, and suppose that $k$ divides $x+ym$.
 
-## Seven
+First the third window. It wants $k$ to divide $m^2-d$. When $y$ is not $1$, we multiply by $y^2$ and use that $dy^2$ is $x^2-k$:
 
-Oliver moved the hand to 1. The middle cousin turned the crank, and this time the wheel went round. It clicked, it shook off a little dust, and new numbers came into the windows. They were 23, 3 and −20.
+$$y^2(m^2-d)=(ym)^2-x^2+k=(ym+x)(ym-x)+k$$
 
-"Twenty too few," said Oliver. "That's worse." The middle cousin turned back.
+On the right side both parts are multiples of $k$, the first because it contains $x+ym$. So $k$ divides $y^2(m^2-d)$. And now the $y^2$ must go away again. That is allowed if $y$ and $k$ have no factor in common. Suppose that a prime were in both. Then it would be in $x^2=dy^2+k$, so in $x$ as well. If $x$ and $y$ have no common factor, this cannot be, and $k$ has to divide the other factor, $m^2-d$.
 
-With 2 the wheel stood still. With 3 it stood still. With 4 it went round, and it was fifteen too few. With 5 and 6 it stood still again. "It likes one, four and seven," said Oliver. "Always three further." And he set the 7.
+Now the first window. It is made of the two that we know already:
 
-*39. 5. −4.*
+$$xm+dy=m\,(x+ym)-y\,(m^2-d)$$
 
-"I know you!" said Alice to the wheel.
+Both parts are multiples of $k$, and so is the left side.
 
-It was the second line of Monday's list. Thirty-nine and five, four too few. On Monday they had tried one side after the other to get there, and here it had taken one turn.
+![Figure 3. The proof goes from the second window to the third and from there to the first. Below, the numbers for the first turn with 7 on the handle.](figs/03-en.svg)
 
-![Figure 1. The wheel in the old barn. The crank is on the left, and on the right is the hand that one can set.](figs/1-wheel.svg)
+The condition is needed. Somebody could start with $(16,\ 2)$. That is our $(8,\ 1)$ taken twice, and its miss is $256-244=12$. Put $10$ on the handle: $16+2\cdot10=36$, and $12$ divides it. The middle window shows $3$. And yet the wheel jams, for in the first there is $23\frac12$ and in the third $3\frac14$.
 
-"How does it do that?" asked Oliver. He crept round to the back with the lamp, and one heard him bump into something. "There's a seven in here," he called. "On a small disc. Seven and one! It's a second pair!"
+The wheel itself never makes such a pair. Multiply the old sides and the new ones crosswise: $8\cdot5-1\cdot39=1$. A number that divides both $39$ and $5$ would have to divide this $1$. It is so at each turn, for $x\,(x+ym)-y\,(xm+dy)=x^2-dy^2=k$, and after the division by the miss there remains $1$ or $-1$. So the wheel can always be turned again.
 
-"Seven and one is twelve too few," said Alice. "Forty-nine and sixty-one. Then it does what we do. It crosses them." She already had the pencil in her hand.
+## Once round for thirteen
 
-$$\begin{aligned}8\cdot7+61\cdot1\cdot1&=117\\8\cdot1+1\cdot7&=15\end{aligned}$$
+For sixty-one the numbers soon become long, so the middle cousin first set the wheel to thirteen fields. The root of $13$ is about $3.6$, so he began with $(4,\ 1)$, which misses by $16-13=3$. Now the miss is sometimes below zero. Then the sides are divided by the miss without its sign, by $3$ and not by $-3$, so that they stay positive. Only in the third window the sign counts. At each turn Alice looked for the good places on the handle and took the one whose square is nearest to $13$.
 
-"A hundred and seventeen and fifteen," said Oliver. "But it says thirty-nine and five."
+| Turn | Handle | First window | Second window | Third window |
+|---:|---:|---:|---:|---:|
+| start | | 4 | 1 | 3 |
+| 1 | 2 | 7 | 2 | −3 |
+| 2 | 4 | 18 | 5 | −1 |
+| 3 | 4 | 137 | 38 | −3 |
+| 4 | 2 | 256 | 71 | 3 |
+| 5 | 4 | 649 | 180 | 1 |
 
-"And the miss should be three times twelve. That's thirty-six too few. We had that on Tuesday. If you cross bad ones, it only gets worse." She looked at the paper, and then at the windows, and then at the paper again.
+After five turns there stood the pair $(649,\ 180)$, which we once found with so much trouble. The sides grow and grow, but the third window remains small. This is due to the handle. The good places on it have the distance $k$, so there is always one not far from the root. Then $m^2-d$ is not large, and it is divided by $k$ on top of that.
 
-What has become of the hundred and seventeen? You have both pairs in front of you.
+And when we turn the wheel once more, a $3$ comes up, and all misses follow in the same order as before. A method that goes round like this is called cyclic, and the people in India had their own word for it: **chakravala**.
 
-"It has *divided!*" said Alice. "By three. A hundred and seventeen is three times thirty-nine, and fifteen is three times five. The whole field is three times too large. So it makes it smaller."
+![Figure 4. The third window for thirteen fields. After the 1 comes the 3 with which it began.](figs/04-en.svg)
 
-"And the thirty-six?"
+## Thirteen turns for sixty-one
 
-"If you make a field three times smaller, then it's only a ninth of the square metres. Large ones, small ones, and what's missing too. Thirty-six by nine is four." She put down the pencil. "The miss goes up by twelve times, and then it comes down by nine times. That's why it's only gone from three to four. On Tuesday we'd have had thirty-six, and we'd have given up."
+Then came sixty-one. The third window never showed anything larger than $5$, above zero or below. After six turns it was at $-1$. After thirteen turns there was a $1$ in it, and in the other windows $1{,}766{,}319{,}049$ and $226{,}153{,}980$. All that time one had only divided by $3$, $4$ and $5$, or by $1$.
 
-![Figure 2. The two pairs are crossed. Then both sides are divided by 3, and the miss is divided by 9.](figs/2-shrink.svg)
+![Figure 5. The third window for sixty-one fields, from the start to the thirteenth turn. After the −1 the misses come back in the opposite order.](figs/05-en.svg)
 
-"And if it can't be divided, it stands still," said the middle cousin. She patted the wood. "Quite right."
+It is the same giant that the tower gave, but the tower needed twenty-two floors for it. Alice laid the two lists side by side. Each pair of the wheel is also a pair of the tower. But the wheel leaves out some of them, the first one, $7/1$, then $125/16$, then $1{,}070/137$. Oliver found out which ones. In the tower for $61$, wherever a $1$ stands on a floor, the wheel does not stop on the floor below it. The floor with the $1$ is only a short step, and the wheel takes it together with the one before. For thirteen, where four ones stand in a row, this rule does not hold.
 
-## Too near
+![Figure 6. The 22 floors of the tower for 61. The wheel stops at the 14 blue ones, with the start, and jumps over the 8 white ones. The small grey numbers count the floors.](figs/06-en.svg)
 
-Now Oliver knew how it went. He was quite sure, and he had good reasons.
+One can save even more. If $-1$ comes up, or $2$ or $-2$, one need not turn on. One squares the pair, as we did with chalk on the barn door, and is finished.
 
-"The hand is a pair that helps," he said. "So it ought to be as good as possible. The root of sixty-one is seven point eight one. So the best helper is eight. It misses by only three!" He set the hand to 8. "Turn, please."
+| Fields | Floors of the tower | Turns of the wheel | Turns until one can square |
+|---:|---:|---:|---:|
+| 13 | 10 | 5 | 2 |
+| 61 | 22 | 13 | 6 |
+| 67 | 10 | 7 | 3 |
+| 103 | 12 | 7 | 3 |
 
-It gave a finger's width, and it stopped.
+So that was how they did it without a tower. They never needed a decimal of the root, and the work fits on a slate.
 
-"It doesn't want to," said the middle cousin.
+One question the middle cousin did not want to hear. Will a $1$ come for each number of fields? He had tried twenty, and it came twenty times, but that is not a proof. There is a proof that the wheel always arrives. It is long, and we do not give it here. What we have proved is that the windows stay whole for as long as one may turn.
 
-"It's only stiff," said Oliver. "Eight's the nearest. It *must* be eight." And he took hold of the crank as well, and pulled.
+## The road so far
 
-There was a crack. The wheel jumped out of its teeth, leaned to one side like a cow that wants to lie down, and stayed like that. A wooden tooth rolled across the floor and stopped at the feet of the notary.
+![Figure 7. From a wrong pair to the giant, by small steps.](figs/07-en.svg)
 
-Nobody said anything for a while.
+In the afternoon the wheel was used for churning butter, which it did well, except at $m=8$. The notary read what stood in the windows twice and wrote it down. Beside it she copied the verse with which the middle cousin counts his turns:
 
-"I'll have no pudding on Sunday either," said Oliver.
+::: {.verse}
+**Thirteen Turns**
 
-"First we lift," said the middle cousin.
-
-They lifted, all of them, the youngest cousin too. The professor held the lamp and did not say what he was thinking. The middle cousin cut a new tooth out of a piece of beech. It took her until noon. And because Oliver had nothing to do except to hold things, he worked out what the wheel had been meant to do. Thirty-nine and five, crossed with eight and one.
-
-"Six hundred and seventeen," he said, "and seventy-nine." He groaned. "That was *Tuesday!* That's the same pair! And then it had to divide by four, because it was four too few. Six hundred and seventeen by four."
-
-"That does not go," said the notary.
-
-"No," said Oliver. "One hears it."
-
-Alice had written the settings into a row and was crossing them out one after the other. "Thirty-nine and five times the hand," she murmured. "It has to go by four. One goes. That's forty-four. Five goes, sixty-four. Nine goes, eighty-four." She looked up. "First it must fit. Only then it may be near. You wanted near first."
-
-"Then five or nine," said Oliver. "Five misses by thirty-six. Nine misses by twenty." He thought it over for longer than he usually did. "Nine. But you set it."
-
-She set the 9, and the middle cousin turned very slowly. *164. 21. −5.*
-
-![Figure 3. After 39 and 5 only every fourth setting fits. The 8 is the nearest, but it does not fit. Of the others 9 is the best.](figs/3-fit.svg)
-
-::: {.play #barn-wheel}
-![](figs/play-still.svg)
-
-**The wheel in the barn.** Set the hand and turn. The wheel turns only if the new small side can be divided. Can you bring a 1 into the third window without breaking a tooth? With 61 it can be done in thirteen turns, and there is no shorter way with this wheel. Try 7 and 13 first. On paper: write down large side, small side and miss, and cross with the setting and 1. Then divide by the miss.
+| Don't throw a crooked pair away.
+| Go, find it somebody today:
+| Some number m, with one beside,
+| Will do for bridegroom or for bride.
+|
+| But first ask window number two.
+| If that is whole, the rest is too.
+| Among the places passing this
+| Take that which gives the smallest miss.
+|
+| The sides grow long, the miss stays low.
+| Round comes the wheel, and round we go,
+| And thirteen turns will bring the one
+| With which the giant's work is done.
 :::
 
-## What the hand knows
-
-They went on. Six, and there stood 453 and 58, five too many. Nine, and there stood 1523 and 195, four too many. "You're from Tuesday as well," said Alice.
-
-But before each turn she had to work out which settings fitted, and the numbers in the windows were getting longer. The middle cousin waited with her hand on the crank. She was not good at waiting. She looked at the ring with the hand, because it was the only thing there that had stayed small.
-
-"Seven and nine," she said. "That's sixteen."
-
-"Yes?" said Alice, who was dividing.
-
-"And there was a four in the window. Then nine and six. Fifteen, and there was a five. Then six and nine. Fifteen, and a five again." She frowned. "The old one and the new one together. It always goes. I hear it when it clicks. Now there's a four, and the hand's at nine. So it's seven, that's sixteen again. Or three. But three's too far."
-
-Alice looked at her long sum. At the end of it stood a 7.
-
-"But then you don't need the large numbers at all," said Oliver slowly. "Only the hand, and the little window on the right. You could cover up the other two!"
-
-He took his cap and hung it over the two windows on the left. And from then on it went as if by itself. They no longer worked anything out on paper. The middle cousin turned, and at each click she said it to herself, because one needs a beat for turning.
-
-::: verse
-| It first has to fit, and then it may be near,
-| or else there's a crack, and a tooth will lie here.
-| Put old hand and new hand together, and then,
-| if the miss goes into them, turn it again.
-:::
-
-Seven, and it was three too few. Eight, for eight and seven is fifteen.
-
-*One too few*, said the little window.
-
-Oliver lifted the cap. There stood 29,718 and 3,805.
-
-"You again," said Alice. "The wrong one from the cuff."
-
-"The wheel doesn't mind," said the middle cousin. "Everything goes by one." And she set the hand to 8, because that was the nearest, and turned on. Three too few. Four too many. Five too many. Five too few. Four too few. Three too many. Outside it had begun to get dark, or perhaps it was only that nobody had looked at the lamp. The hand stood at 7. Eight and seven is fifteen, and fifteen goes by three.
-
-"That's the thirteenth," said the youngest cousin, who had counted on his fingers and then on Oliver's.
-
-The wheel clicked. Something in it struck wood, gently, like a knock on a door. In the right window stood a 1.
-
-Nobody wanted to take off the cap. At last the notary did it.
-
-*1766319049. 226153980. 1.*
-
-"Twenty-two floors on Wednesday," said Alice. "And here it was thirteen turns."
-
-## Once more
-
-"What happens if one goes on?" asked the middle cousin. She would have liked to turn all night.
-
-Eight, and the window showed 3. Seven, and it showed −4. Nine, and it showed −5.
-
-"That's how it started," said Oliver. "Three, minus four, minus five. It starts again!" He wrote the misses down in a ring, with the 1 at the top, and between them he wrote the settings. Then he turned the sheet this way and that. On the left stood the same as on the right. And quite at the bottom, just opposite the 1, stood the −1.
-
-![Figure 4. The misses go in a circle. In the ring stand the settings of the hand. The left half is the mirror image of the right one.](figs/4-ring.svg)
-
-"So it's a wheel," said the middle cousin. "Not only outside. The numbers are one as well."
-
-She looked very pleased.
+But she had stopped at the sixth turn. There had been $-1$ in the third window, with the pair $(29{,}718,\ 3{,}805)$. These are sides that a person can still walk along. The large field was then one square metre smaller than the sixty-one, and not larger. Whose will would that be?
 
 ## The mathematical secret
 
-We have a pair with $a^2-db^2=k$, and $k$ is not yet 1. We cross it with the helper pair $(m,1)$, which misses by $m^2-d$. The misses multiply, and so
+> **Theorem (one turn of the chakravala).** Let $x^2-d\,y^2=k$ with $k\ne0$, where $x$ and $y$ have no common factor. Let $m$ be a whole number such that $k$ divides $x+ym$. Then
+>
+> $$x'=\frac{xm+dy}{|k|},\qquad y'=\frac{x+ym}{|k|},\qquad k'=\frac{m^2-d}{k}$$
+>
+> are whole numbers, $x'$ and $y'$ have no common factor, and $x'^2-d\,y'^2=k'$.
+>
+> **The method.** Start with the whole number $x$ nearest to $\sqrt d$ and with $y=1$. In each turn choose among the allowed $m>0$ the one for which $|m^2-d|$ is smallest. Stop when $k=1$.
 
-$$(am+db)^2-d\,(a+bm)^2=k\,(m^2-d).$$
+How to read the signs: $x'$, read "x prime", is the new number in the window of $x$. $|k|$ is $k$ without its sign, so $|{-4}|=4$. "$k$ divides $x+ym$" means that no remainder is left. That the new sides have no common factor follows from $xy'-yx'=\pm1$. That the method always reaches $k=1$ is true, but we have not proved it here.
 
-Now we choose $m$ so that $k$ goes into $a+bm$. **Then $k$ goes into $am+db$ and into $m^2-d$ too**, as long as $a$ and $b$ have no common divisor. We divide both sides by $|k|$, and so the whole line by $k^2$:
+## Alice's notebook
 
-$$\begin{gathered}a'=\frac{am+db}{|k|},\qquad b'=\frac{a+bm}{|k|},\\k'=\frac{m^2-d}{k}\end{gathered}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Marry a wrong pair to $(m,\ 1)$ | The handle | Change the miss instead of beginning again |
+| Then divide by the old miss | The child becomes smaller | Keep the miss small while the sides grow |
+| Ask the second window only | A chain from window to window | Test one number instead of three |
+| No common factor in $x$ and $y$ | $(16,\ 2)$ jams the wheel | The condition on which the proof stands |
+| The allowed $m$ with $m^2$ nearest to $d$ | Orange places on the handle | Few turns and small divisions |
 
-This is why the misses stay small. The new miss is not $k$ times something. It is something *divided* by $k$. And if $m$ lies near $\sqrt d$, then $m^2-d$ is small to begin with. So one takes, among all $m$ that fit, the one where $m^2-d$ is least.
+## Think about it
 
-The rule of the middle cousin is right as well. The next setting $m'$ fits exactly when $k'$ goes into $m+m'$. For if one puts $-m$ into the new pair, one gets
+1. For $67$ fields one starts with $(8,\ 1)$, and the miss is $-3$. Which places on the handle are good, and which of them does one take?
+2. After two turns for $13$ there is $-1$ in the third window. How does one finish without turning on?
+3. Somebody says: "The wheel has worked for the first two thousand numbers, so it works always." What would you answer? And what do we know for certain about each single turn?
 
-$$a'-b'm=\frac{b\,(d-m^2)}{|k|},$$
-
-and that is $k'$ times $b$, up to the sign. So $-m$ fits, and with it everything that is a multiple of $k'$ further on. That is why the hand and the small window are enough.
-
-## Try it at home: a wheel out of paper
-
-Cut two strips of paper. On one of them write the settings, and on the other one the misses. Begin with 13 fields and with 4, 1 and 3 too many. The old setting is 4. Which new setting goes together with the 4 so that 3 goes into the sum, and lies near the root of 13? Work out the new miss as $(m^2-13)$ divided by the old one. Go on until there is a 1. Only then work out the two long numbers.
-
-## Puzzles
-
-1. With 7 fields the wheel begins at 3, 1 and 2 too many. How many turns do you need?
-2. After 39 and 5 the setting 1 fits too. What stands in the windows then, and why is 9 better?
-3. In the third window stands a 2, and nothing better comes. Cross the pair with itself. By what may you divide, and how large is the miss then? Try it with 5 and 1 for $d=23$.
-
-::: answers
-**1.** One. The setting 3 fits, because 3 and 3 is 6. It gives $(9+7)/2=8$ and $(3+3)/2=3$, and $64-63=1$. **2.** Forty-four by four is 11. The large side is $(39+305)/4=86$, and the miss is $-60/-4=15$. So it is 15 too many, and with 9 it is 5 too few. **3.** The miss is $2\cdot2=4$. The new large side is $a^2+db^2=2a^2-2$ and the small one is $2ab$. Both are even, so one divides by 2, and the miss is 1. With 5 and 1 it is 48 and 10, and so 24 and 5. Indeed $576=23\cdot25+1$.
+::: {.answers}
+**Answers.** 1. $8+m$ must be a multiple of $3$, so $m=1,4,7,10,\ldots$ The values of $m^2-67$ are $-66$, $-51$, $-18$, $33$. One takes $7$ and gets $(41,\ 5)$ with the miss $-18/(-3)=6$. 2. One squares $18+5\sqrt{13}$: $18^2+13\cdot25=649$ and $2\cdot18\cdot5=180$. 3. The number two thousand and one has not been asked. For certain we know that a turn with an allowed $m$ always gives whole numbers without a common factor, and that they fit together. That the wheel arrives needs a proof of its own.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody can build a wheel of beech wood that crosses, divides and shows ten digits. For that one needs a great many more teeth than there is room for in a barn. But the sums that it does are right, all of them. And one thing we have only told, and not shown: that a 1 comes in the end, for each number of fields. It does, but the proof is long. The handbook does not give it. It has only let a computer check it for all numbers up to 2,000.
+**Sixty-one, twice.** In 1150 the Indian mathematician Bhaskara II described the cyclic method. One of his examples was the equation with $61$. He put $7$ on our handle, found the pair $(39,\ 5)$ with the miss $-4$, and then stopped turning. For a miss of $4$ or $-4$ Brahmagupta had already had a short cut. So he reached the pair with $1{,}766{,}319{,}049$ after a single turn. Five hundred years later, in 1657, Pierre de Fermat challenged the mathematicians of Europe, and one of his problems was the same equation with the same $61$. The work from India was unknown to them.
 
-## On the landing
+*Source: MacTutor, "Pell's equation".*
 
-Oliver wanted to hang up the lamp, and for that he had to reach up to the beam over the wheel. There he stopped.
+**A method without a proof.** Bhaskara II said that the windows become whole together, but he gave no reason. He seems to have known from experience, and not from a proof, that the wheel arrives. At $-1$, $2$, $-2$, $4$ or $-4$ he left the wheel and took a short cut. In the 14th century Narayana wrote a commentary on his book and turned the wheel for $103$ and for $97$. For $103$ the third window shows $-3$, $-6$, $9$ and $2$, and then one can square.
 
-"Somebody has cut something in here."
-
-There were marks in the wood, one beside the other, as one marks the height of a child on a door frame. Each of them had thirteen small strokes and one long one. And over each of them was a little star with six points.
-
-"Snow," said the youngest cousin. "He always drew it like that. On the calendar, if it had snowed."
-
-Alice counted them. There were eight.
-
-"In summer he had no time," said the middle cousin. "He had the cows. Eight winters. Thirteen turns, every winter, and each time that came out." She nodded at the windows. "He wanted to see if it would stay like that."
-
-"Then he knew the number," said Oliver. "For eight years. And he also knew how large it is. He knew that there's no such field!" He turned round to the notary. "Then why does he write it in his *will?*"
-
-The notary had put the wooden tooth into her pocket. "Page two, comma, tomorrow at noon," she said. But she did not say it as she always did.
-
-Far away the bell of the tenth hill rang. It was six o'clock. And while it was still ringing, something came rattling into the yard, a cart or perhaps two. The door flew open. There stood the eldest cousin, dusty up to the hat, and he waved a sheet of paper with seven signatures.
-
-"I've got it," he said, out of breath. "I have a field. And *mine* has room."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Chakravala**
-
-In 1150 the Indian scholar Bhaskara taught a way to make a bad pair better, step by step, until the miss is 1. One of his examples was 61. The method is called chakravala. The Sanskrit word *cakra* is a wheel, on a cart, at the potter's or under the chariot of the sun. *Cakravāla* is a circle. It is also the name of a range of mountains in old tales. It lies in a ring round the whole earth, and it is the border between light and darkness.
-
-*Source: M. Monier-Williams, A Sanskrit-English Dictionary (1899), pages 380 and 381, in the Cologne digital edition; MacTutor History of Mathematics, "Pell's equation".*
-:::
-
-::: card
-**Somebody was wrong · Not the same wheel**
-
-In 1910 Thomas Heath wrote that the Indian method is, "remarkably enough", the same as the one that Lagrange found again in 1768. A. A. Krishnaswami Ayyangar, who taught mathematics at a college in Mysore, looked more closely. In 1941 he showed that it is not the same. Behind the wheel stands a tower of its own, which leaves out some floors of the usual one. He called it the nearest square continued fraction. On average one round of it is only about seventy percent as long.
-
-*Source: A. A. Krishnaswami Ayyangar, "Theory of the nearest square continued fraction", Journal of the Mysore University 1 (1941), edited by K. Matthews; K. Matthews, J. Robertson and J. White, "Midpoint criteria for solving Pell's equation".*
-:::
-
-::: links
-**Next tale:** 8.6, *One Too Few Is Another Question*, where the eldest cousin has found a field, and seven hills have signed for it.
-
-**Look back:** T1 8.2, *Two Fields Make a Third*, for the cross and for 617 and 79, and T1 8.3, *The Tower Knows It*, for the twenty-two floors.
-
-**A postcard from the station D12** (Algorithms): *"Dear Oliver, about each recipe we ask three things. Is it right? Does it stop? How long does it take? Your farmer has checked the second one eight times. Edmund & Sons, Step Branch."*
-
-**In the Math3 Handbook:** T1, section 8.5, proposition `prop:pell-chakravala` and algorithm `alg:pell-chakravala`.
-:::
+*Source: MacTutor, "Pell's equation".*

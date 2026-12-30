@@ -1,48 +1,62 @@
-"""The numbers of T1 2.2: how many dancers need d steps, and the twelve twelfths."""
+"""The numbers of T1 2.2: the flags of the cake, the ring of dancer 5, the hooks and the coats."""
+import runpy
 from fractions import Fraction
 from math import gcd
+from pathlib import Path
+
+ONE = runpy.run_path(str(Path(__file__).parent.with_name('01-ord-order') / 'sums.py'))
+order, units, way = ONE['order'], ONE['units'], ONE['way']
 
 
-def order(a, n):
-    k, x = 1, a % n
-    while x != 1: x, k = x*a % n, k+1
-    return k
+def phi(n):
+    return sum(gcd(k, n) == 1 for k in range(1, n + 1))
 
 
-def way(a, n):
-    w = [1]
-    while (x := w[-1]*a % n) != 1: w.append(x)
-    return w
+def flags(n):
+    """{d: the numerators j of the flags j/d on a cake with n slices}."""
+    out = {}
+    for k in range(1, n + 1):
+        f = Fraction(k, n)
+        out.setdefault(f.denominator, []).append(f.numerator)
+    return dict(sorted(out.items()))
 
 
-def phi(n): return sum(1 for k in range(1, n+1) if gcd(k, n) == 1)
-def rows(n): return {d: [a for a in range(1, n) if gcd(a, n) == 1 and order(a, n) == d] for d in range(1, phi(n)+1) if phi(n) % d == 0}
+def coats(n):
+    """{d: the dancers with d steps on the dial of n}."""
+    out = {}
+    for a in units(n):
+        out.setdefault(order(a, n), []).append(a)
+    return dict(sorted(out.items()))
 
 
-# the eight who stay
-assert way(5, 13) == [1, 5, 12, 8] and way(8, 13) == [1, 8, 12, 5] and way(4, 13) == [1, 4, 3, 12, 9, 10] and set(way(10, 13)) == set(way(4, 13))
-assert max(len(way(a, 13)) for a in (1, 12, 3, 9, 5, 8, 4, 10)) == 6 and sum(12 in way(a, 13) for a in (1, 12, 3, 9, 5, 8, 4, 10)) == 5
-# the chairs: home at beat four, home at beat six
-assert sorted(way(5, 13)) == [a for a in range(1, 13) if pow(a, 4, 13) == 1] and sorted(way(4, 13)) == [a for a in range(1, 13) if pow(a, 6, 13) == 1]
-assert [5**k % 13 for k in (2, 3, 4)] == [12, 8, 1]
-# the hooks and the watch
-assert rows(13) == {1: [1], 2: [12], 3: [3, 9], 4: [5, 8], 6: [4, 10], 12: [2, 6, 7, 11]}
-watch = {}
-for k in range(1, 13): watch.setdefault(Fraction(k, 12).denominator, []).append(k)
-assert watch == {12: [1, 5, 7, 11], 6: [2, 10], 4: [3, 9], 3: [4, 8], 2: [6], 1: [12]}
-assert all(sum(phi(d) for d in range(1, n+1) if n % d == 0) == n for n in range(1, 200))
-for p in (7, 11, 13, 19, 31): assert all(len(v) == phi(d) for d, v in rows(p).items())
-# the way of the Two, its mirror, and the ways of the other three
-two = way(2, 13)
-assert two == [1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7] and all(two[k]+two[k+6] == 13 for k in range(6))
-assert way(7, 13)[1:] == two[:0:-1] and way(11, 13)[1:] == way(6, 13)[:0:-1] and all(len(way(a, 13)) == 12 for a in (2, 6, 7, 11))
-# counted by eight
-assert rows(8) == {1: [1], 2: [3, 5, 7], 4: []}
-# home: twenty pieces, six rows
-assert [phi(d) for d in (1, 2, 4, 5, 10, 20)] == [1, 1, 2, 4, 4, 8] and len({Fraction(k, 20).denominator for k in range(1, 21)}) == 6
-# puzzles
-assert {d: len(v) for d, v in rows(11).items()} == {1: 1, 2: 1, 5: 4, 10: 4} and rows(11)[10] == [2, 6, 7, 8]
-assert len(rows(31)[5]) == 4 and len(rows(31)[6]) == 2 and 7 not in rows(31)
-# the card: fractions below 1 with denominators below 100
-assert sum(phi(d) for d in range(2, 100)) == 3003 and sum(range(1, 99)) == 4851
-print('T1 2.2 ok')
+def prime(n):
+    return n > 1 and all(n % k for k in range(2, int(n ** .5) + 1))
+
+
+FLAGS = flags(12)
+COATS = coats(13)
+
+if __name__ == '__main__':
+    assert FLAGS == {1: [1], 2: [1], 3: [1, 2], 4: [1, 3], 6: [1, 5], 12: [1, 5, 7, 11]}
+    assert COATS == {1: [1], 2: [12], 3: [3, 9], 4: [5, 8], 6: [4, 10], 12: [2, 6, 7, 11]}
+    assert Fraction(3, 12) == Fraction(1, 4)
+    for n in range(1, 200):
+        got = flags(n)
+        assert sum(len(js) for js in got.values()) == n
+        assert all(n % d == 0 and js == [j for j in range(1, d + 1) if gcd(j, d) == 1] and len(js) == phi(d) for d, js in got.items())
+        assert list(got) == [d for d in range(1, n + 1) if n % d == 0]
+    assert [len(js) for js in flags(10).values()] == [1, 1, 4, 4] and list(flags(10)) == [1, 2, 5, 10]
+    assert way(5, 13) == [1, 5, 12, 8] and [x for x in range(13) if pow(x, 4, 13) == 1] == [1, 5, 8, 12]
+    assert [order(pow(5, k, 13), 13) for k in (1, 2, 3, 4)] == [4, 2, 4, 1]
+    assert [pow(5, k, 13) for k in (1, 2, 3, 4)] == [5, 12, 8, 1]
+    for p in filter(prime, range(2, 120)):
+        assert {d: len(a) for d, a in coats(p).items()} == {d: phi(d) for d in range(1, p) if (p - 1) % d == 0}
+    assert {d: phi(d) for d in range(1, 31) if 30 % d == 0} == {1: 1, 2: 1, 3: 2, 5: 4, 6: 2, 10: 4, 15: 8, 30: 8}
+    assert sum((1, 1, 2, 4, 2, 4, 8, 8)) == 30
+    assert coats(8) == {1: [1], 2: [3, 5, 7]} and [len(js) for js in flags(4).values()] == [1, 1, 2]
+    assert [x for x in range(8) if x * x % 8 == 1] == [1, 3, 5, 7] and (3 - 1) * (3 + 1) == 8
+    assert coats(9) == {1: [1], 2: [8], 3: [4, 7], 6: [2, 5]}  # so a composite dial can also behave
+    assert flags(20).keys() == {1, 2, 4, 5, 10, 20} and [phi(d) for d in (1, 2, 4, 5, 10, 20)] == [1, 1, 2, 4, 4, 8]
+    assert coats(7) == {1: [1], 2: [6], 3: [2, 4], 6: [3, 5]}
+    assert coats(15)[2] == [4, 11, 14]
+    print('ok')

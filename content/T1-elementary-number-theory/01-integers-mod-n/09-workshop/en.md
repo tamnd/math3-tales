@@ -73,7 +73,7 @@ With four saucers a loop can also have length $2$, as in the picture, and then t
 The first three can be done standing. For the last three sit down.
 
 1. What is the last digit of $7^{2026}$?
-2. On a slip of paper stands $11!=39{,}916{,}\blacksquare00$. Where the black square is, soup has fallen on a digit. Which digit is it? You need not multiply. Ask what the number leaves at nine, and remember that $10\equiv1\pmod9$.
+2. On a slip of paper stands $11!=39{,}916{,}?00$. Where the question mark is, soup has fallen on a digit. Which digit is it? You need not multiply. Ask what the number leaves at nine, and remember that $10\equiv1\pmod9$.
 3. Domgrun lays eggs in rows of three, and one is left over. In rows of four and in rows of five one is left over too. In rows of seven none is left. How many eggs has she at least?
 4. At the table with eleven chairs each guest raised his number to the third power. Oliver ended on chair $2$. On which chair had he begun? Find a power that undoes the third power.
 5. At nine chairs, multiply all units. Do the same at twelve chairs. Once $-1$ comes out and once $1$. Why?

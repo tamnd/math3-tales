@@ -1,229 +1,199 @@
 ---
 title: Two Fields Make a Third
+form: 2
+quote: "I have married two fields this morning, and neither of them was late."
+by: "Diary of the notary, under the heading Weather"
 ---
 
-::: sofar
-**The story so far.** The farm on the eighth hill goes to the one who finds a square field that is one square metre larger than sixty-one equal square fields together. If the eldest cousin finds it first, he sells the hill, and the bell in the pear tree with it. Oliver and Alice have tried small sides up to forty. On the old barn door they have found rows of numbers in chalk, and the row for 61 has been rubbed out. It is Tuesday, day 51.
+Somebody had been doing sums on the barn door in the night. It was the middle cousin, who could not sleep, and he had left three lines in chalk. The first was about two fields, and it said $(3,\ 2)$ and $(17,\ 12)$. The second was about eighty-three fields. It said $(9,\ 1)$, and beside it "almost". The third was about sixty-one, and there one could read nothing at all, because so much had been written and rubbed out that the wood had begun to shine.
+
+Alice laid her finger on the first line. A pair $(x,\ y)$ is an answer for two fields if $x^2-2y^2=1$, that is, if the large square is one square metre larger than the two small ones together. The pair $(3,\ 2)$ had taken her a morning. The pair $(17,\ 12)$ had come to her afterwards, quite without being called. They looked to her like mother and daughter.
+
+Can an answer have children? If it can, then one good pair for sixty-one would be enough to get as many as one likes.
+
+## A wedding on the hill
+
+If two answers are to have a child, Oliver said, they must first be added. The notary agreed that there must be a wedding, but she would not have it done carelessly. She opened her umbrella, wound up her alarm clock and asked each of the two fields twice.
+
+So they added side to side. The child was $(3+17,\ 2+12)=(20,\ 14)$. Then they tried again and multiplied side by side. Neither child took after its parents:
+
+| How the child is made | Child of $(3,\ 2)$ and $(17,\ 12)$ | Its miss $x^2-2y^2$ |
+|---|---:|---:|
+| Add | $(20,\ 14)$ | $400-392=8$ |
+| Multiply | $(51,\ 24)$ | $2601-1152=1449$ |
+
+The number in the last column is the **miss** of the pair. It should be $1$, and it was $8$ the first time and past all bearing the second time. The notary struck both children out of her book.
+
+Professor Abel had come up the hill to see whether anybody wanted the pears at the very top. He looked at the door for a while. Then he asked how one would say a pair with a single number.
+
+There is such a number. When we split the miss into two brackets, we had $x^2-2y^2=(x-y\sqrt2)(x+y\sqrt2)$. So behind the pair $(3,\ 2)$ stands the number $3+2\sqrt2$. On a floor with tiles of one metre it is even a walk: three steps along the edges of the tiles and two steps along diagonals, because the diagonal of such a tile is $\sqrt2$. And two numbers can be multiplied. Nobody has to invent a rule for it.
+
+Let us marry $(3,\ 2)$ to itself first. We need the area of a square whose side is $3+2\sqrt2$.
+
+![Figure 1. The square with the side 3 + 2√2 falls into four parts. In the orange part two roots meet, and the root is gone: 2√2 times 2√2 is 8.](figs/01-en.svg)
+
+The four parts are $9$, $6\sqrt2$, $6\sqrt2$ and $8$. The last part is the one to look at. There $\sqrt2$ meets $\sqrt2$, which makes $2$, and so the part is a whole number again. Now we put the whole numbers together and the roots together:
+
+$$(3+2\sqrt2)^2=(9+8)+(6+6)\sqrt2=17+12\sqrt2$$
+
+There she is. The daughter of $(3,\ 2)$ is $(17,\ 12)$.
+
+The same works for each $d$ that is not a square and for any two pairs. Multiply out, and wherever $\sqrt d$ meets $\sqrt d$ write $d$:
+
+$$(x+y\sqrt d)(u+v\sqrt d)=(xu+d\,yv)+(xv+yu)\sqrt d$$
+
+The new large side is long times long, plus $d$ times short times short. The new small side is what the two crosswise products give together. This way to make a new pair is called **composition**. For $(3,\ 2)$ and $(17,\ 12)$ it gives $(51+48,\ 36+34)=(99,\ 70)$, and indeed $9801=9800+1$.
+
+One thing the notary would not allow. A pair for two fields cannot marry a pair for three fields. If $\sqrt2$ meets $\sqrt3$, that makes $\sqrt6$, because the square of the product is $2\cdot3$. There is no place for $\sqrt6$ in either house.
+
+::: {.verse}
+**The Wedding of the Fields**
+
+| The notary took out her book
+|     And read the question twice.
+| The first field had a muddy look,
+|     The second field had mice.
+|
+| "Take long times long," she told them both,
+|     "Add short times short, twice taken.
+| That's the long side. Upon my oath,
+|     I never was mistaken.
+|
+| Then cross the two, the long with short,
+|     And add, to get the other."
+| The child was of the proper sort:
+|     One tile too large, like mother.
 :::
 
-"Where is it?" asked the middle cousin.
+## Ask the mirror
 
-It was seven in the morning. She stood in front of the barn with her measuring wheel, and she had been waiting for some time.
+Two children have now turned out well, but that is no reason why the next one should. Why must the child of two answers be an answer?
 
-"Where's what?" asked Oliver. He had slept badly. All night long he had seen the number seventeen.
+Each number $x+y\sqrt d$ has a partner in which only the sign in the middle is changed, $x-y\sqrt d$. It is called its **conjugate**, and we may think of it as its picture in a mirror. A number times its mirror picture is $x^2-d\,y^2$, which is the miss. When one speaks of the number $x+y\sqrt d$, the miss is also called its **norm**.
 
-"The metre," she said. "Yesterday you wrote it in the sand. Two fields with a side of two, and one with a side of three, and that one's larger by a metre. I've laid it out. I've been round it with the wheel, twice. It's larger, that's true. But I can't see *where*."
+Now look at what the mirror does to a product. Oliver was sure that it would spoil everything, and he worked out $(3-2\sqrt2)^2$ to show it. In the part with two roots, minus times minus gives plus, so the $8$ stays an $8$. The two crosswise parts have one minus each. The result is $17-12\sqrt2$, which is the mirror picture of $17+12\sqrt2$. It comes to the same whether we first multiply and then look in the mirror, or first look in the mirror and then multiply. And nothing in this was special to $3$ and $2$.
 
-"It's just more," said Oliver.
+![Figure 2. Two ways from the upper left corner to the lower right corner. Both end at the same number.](figs/02-en.svg)
 
-"Nothing's just more. I've measured roads for thirty years. If something's left over, it's lying somewhere."
+That is the whole reason. Write $A$ and $B$ for the two numbers and $A'$ and $B'$ for their mirror pictures. The miss of the child is
 
-## The door
+$$(AB)(A'B')=(AA')(BB')$$
 
-Now that the sun stood higher, one could hardly read the chalk. Alice copied the first rows into her notebook, before they were gone.
+and this is the miss of $A$ times the miss of $B$. **Misses multiply.** If both parents have the miss $1$, the child has the miss $1\cdot1=1$.
 
-| Fields | The door says | The sum |
-|---|---|---|
-| 2 | 3 \| 2 | $9=2\cdot4+1$ |
-| 2 | 17 \| 12 | $289=2\cdot144+1$ |
-| 2 | 99 \| 70 | $9801=2\cdot4900+1$ |
+## One step up, one step down
 
-"He's written down the large side, a stroke, and the small side," she said. "And each row is right. Each of them has one square metre too many."
+So one answer is a staircase. Start from the trivial pair $(1,\ 0)$, which stands for the number $1$, and multiply by $3+2\sqrt2$ again and again. Each step goes to a larger pair, and there is no last one.
 
-"But he can't have *tried* the ninety-nine," said Oliver. "Yesterday I needed three hours to get to forty. He had cows."
+![Figure 3. Blue arrows multiply by 3 + 2√2. Orange arrows multiply by its mirror picture and go one step back.](figs/03-en.svg)
 
-"The door may not be cleaned," said the notary. She had come round the corner with the umbrella and the alarm clock. "The barn is in the will, comma, the door belongs to the barn, comma, and the chalk belongs to the door."
+Oliver thought that such a staircase could only go up. But the number $3+2\sqrt2$ times its mirror picture is $1$. Therefore a multiplication by $3-2\sqrt2$ takes back exactly what a multiplication by $3+2\sqrt2$ has done. From $(17,\ 12)$ it leads down to $(3,\ 2)$, from there to $(1,\ 0)$, and even one step further, to $(3,\ -2)$, a field with a side that no surveyor has ever met.
 
-"Somebody has cleaned it," said Alice, and she pointed at the last row. "Do you know who?"
+Two answers have a product that is again an answer. One answer, $(1,\ 0)$, changes nothing. Each answer has a partner that undoes it. Such a collection is called a **group**. The remainders on division by $5$ are another one, if one adds them: $0$ changes nothing, and $3$ undoes $2$. For our pairs the undoing needs the miss $1$. If the miss were $5$, then number times mirror picture would be $5$, and to come back we should have to divide by $5$. The sides might then no longer be whole.
 
-"That's not in my papers," said the notary. But she looked at the white place for a long time.
+## What to do with an almost
 
-Alice chewed her pencil. "Perhaps one makes a new row out of the old ones," she said. "Rennagrun could do that. He put two good loads together, and it was a good one again. Three and seventeen is twenty. Two and twelve is fourteen. Twenty and fourteen!" She worked it out on her knee. Twenty times twenty was four hundred. Two times fourteen times fourteen was three hundred and ninety-two. "Eight too many," she said. "That's funny. Two good ones, and together they're bad."
+Now the second line on the door. For eighty-three fields there was the pair $(9,\ 1)$. It has the miss $81-83=-2$, and that is why somebody had written "almost". A true answer it is not. But misses multiply, so let it marry itself. The child is $(81+83,\ 9+9)=(164,\ 18)$, and its miss must be $(-2)\cdot(-2)=4$.
 
-"With Rennagrun one didn't add either," said the professor. "If I remember rightly, there was a lot of noise."
+Both sides of the child are even numbers. Cut them in half, and the miss, which is made of squares, becomes a quarter of what it was. The pair is $(82,\ 9)$, and its miss is $1$. We can test it: $6724=6723+1$. Alice wiped away the word "almost".
 
-![Figure 1. The barn door in the morning. The row for 61 is white and smooth.](figs/1-door.svg)
+A pair that is nearly right is worth keeping, then. A miss of $-1$ needs one wedding: $(-1)\cdot(-1)=1$. A miss of $2$ or $-2$ needs one wedding and one cut, and the cut always succeeds. The new large side is $x^2+d\,y^2$. Since $d\,y^2$ differs from $x^2$ by $2$, this is $2x^2$ and $2$ more or less, so it is even, and the new small side $2xy$ is even too.
 
-## Where the metre is
+| $d$ | Pair | Miss | Married to itself | Miss | And then |
+|---:|---:|---:|---:|---:|---|
+| 2 | $(1,\ 1)$ | −1 | $(3,\ 2)$ | 1 | finished |
+| 83 | $(9,\ 1)$ | −2 | $(164,\ 18)$ | 4 | half of it: $(82,\ 9)$ |
+| 6 | $(3,\ 1)$ | 3 | $(15,\ 6)$ | 9 | a third of it: $(5,\ 2)$ |
+| 61 | $(8,\ 1)$ | 3 | $(125,\ 16)$ | 9 | sides with thirds of a metre |
 
-The middle cousin had not listened. She had drawn a square on the ground, three metres on each side, and she stood in front of it as one stands in front of a cupboard that does not fit through the door.
+The last row is the third line on the door. For sixty-one the nearest small pair is $(8,\ 1)$ with the miss $64-61=3$. Its child has the miss $9$. To bring $9$ down to $1$ we should have to divide both sides by three. For six fields that goes well, as the row above it shows: $25=24+1$. But $125$ cannot be divided by three. With a miss of $3$ one has to try, and for sixty-one it fails.
 
-"This is your large field," she said. "Now put the other two into it."
+![Figure 4. Three pairs marry themselves. Two of the children can be saved, and the third has sides that do not divide by 3.](figs/04-en.svg)
 
-"They won't go in," said Oliver. "Two by two and two by two. They lie side by side, and then they're four long."
+## Twice as many digits
 
-"Then make *one* out of them."
+In the last tale the fraction $x/y$ lay close to $\sqrt d$. So let $(3,\ 2)$ marry itself, then let the child marry itself, and so on, and each time write down the fraction. The thick digits agree with $\sqrt2$, which begins $1.41421356237309$.
 
-He was about to say that this was impossible. Then he thought of the clock on the seventh hill, and of the ring that lay round a square. "If they were one square," he said slowly, "it'd have eight square metres. And its side would be longer than two. Two times the root of two. That's two metres and eighty-three."
+| Pair | Fraction as a decimal | Correct digits |
+|---:|---|---:|
+| $(3,\ 2)$ | **1**.5 | 1 |
+| $(17,\ 12)$ | **1.41**6666 | 3 |
+| $(577,\ 408)$ | **1.41421**5686 | 6 |
+| $(665{,}857,\ 470{,}832)$ | **1.41421356237**4689 | 12 |
 
-So she drew it, two metres and eighty-three by two metres and eighty-three, neatly into the corner of the large one. And now they all saw where the metre was. It was an edge. It ran along two sides of the field, as narrow as a plank, and it had a corner.
+Each wedding about doubles the number of correct digits. The error of a fraction $x/y$ was about $1$ divided by $2\sqrt2\,y^2$. For $(17,\ 12)$ that is about $1/407$. Its daughter has the small side $2\cdot17\cdot12=408$. That is no accident: $2xy$ is about $2\sqrt2\,y^2$, because $x$ is about $\sqrt2\,y$. Now the daughter's own error is $1$ divided by $2\sqrt2\cdot408^2$, so it is smaller than $1/408^2$. One part in about four hundred has become less than one part in four hundred times four hundred. That is what twice as many digits means.
 
-"There you are," said the middle cousin, and she breathed out. "That's what I wanted to know. That's where it's lying."
+![Figure 5. The number of correct digits after each wedding. It grows about twofold.](figs/05-en.svg)
 
-She took the edge apart at the corner and laid the two pieces one behind the other. That made a strip. Alice went along it with the ruler. It was five metres and eighty-three long, and it was seventeen centimetres wide.
+There is an old rule hidden here. The fraction of the daughter is $(x^2+2y^2)/(2xy)$, and that is the number half-way between $x/y$ and $2y/x$, since $x^2/(2xy)$ is half of the first and $2y^2/(2xy)$ is half of the second. From $\tfrac32$ and $\tfrac43$ one gets $\tfrac{17}{12}$. If one of the two is a little larger than the root, the other is a little smaller, and the middle is much better than both. The next one, $577/408$, is hidden in rules for building altars that are more than two thousand years old.
 
-"The large side and the little one," said Alice. "Three metres, and two metres eighty-three. That's the length, if you add them. And the width is what's between them."
+## The road so far
 
-"And together it's one square metre," said the middle cousin. "Because it has to be."
+![Figure 6. From a failed sum to the wedding, the mirror and the repairs.](figs/06-en.svg)
 
-![Figure 2. The two small fields as one square, and round it an edge. One can lay the edge down as a strip. It is as long as both sides together and as wide as the gap between them.](figs/2-strip.svg)
+The notary closed her umbrella and entered the day's weddings under the weather. On the barn door, between the first line and the second, there was room for some verses:
 
-They did it for the second row at once, because now it was fun. There the large field was seventeen metres wide, and the edge went round it like a ribbon. The strip was nearly thirty-four metres long and just three centimetres wide. For the third row they needed the whole yard and the path down to the gate. It was a hundred and ninety-eight metres, and only half a centimetre wide. One could have put it round a parcel.
+::: {.verse}
+**A Pair Is Worth Keeping**
 
-"One square metre each time," said the middle cousin. "It only gets thinner."
-
-## What Oliver does with the strips
-
-Oliver had written the three lengths under one another.
-
-| Row | 3 \| 2 | 17 \| 12 | 99 \| 70 |
-|---|---|---|---|
-| Length of the strip | 5.83 | 33.97 | 197.99 |
-| Width of the strip | 0.17 | 0.029 | 0.0051 |
-
-He had not meant to do anything with them. He only wanted to know how much longer the second one was than the first. So he divided. Then he looked over his shoulder, as if somebody had called him, and he divided the third by the second.
-
-"Alice," he said. "How long is the first strip?"
-
-"Five eighty-three."
-
-"The second one is five point eight three *times* as long as the first. And the third one is five point eight three times as long as the second." He was quite pale. "He didn't add them. He *multiplied* them! Look at it. If I multiply two lengths, and the two widths as well, what do I get for the area?"
-
-"One times one," said Alice.
-
-"One times one is *one!* It has to be one square metre again. It can't do anything else!"
-
-"But then you've got a strip," said Alice, "and you don't know if it belongs to a field. You need a seventeen and a twelve. Whole numbers. Where are they in your five point eight three?"
-
-Oliver opened his mouth and shut it again. But the length was not only five point eight three. It was three and two roots of two. He wrote $r$ for the root, because he was in a hurry, and all that he knew about $r$ was that $r$ times $r$ is 2.
-
-$$(3+2r)(3+2r)=9+12r+4rr=17+12r$$
-
-There stood the seventeen, and there stood the twelve.
-
-Nobody said anything. In the pear tree the blackbird was singing, and it sang as if it had known this for a long time.
-
-Do you want to do the next one yourself? Multiply $3+2r$ by $17+12r$, and put 2 for $rr$. You know what must come out, because it stands on the door.
-
-![Figure 3. The rule of the cross. Straight down gives the large side, and there the small ones count twice. Crosswise gives the small side.](figs/3-cross.svg)
-
-"Three times seventeen and two times twelve times two," said Alice, "that's fifty-one and forty-eight. *Ninety-nine.* And crosswise it's thirty-six and thirty-four. Seventy!" She drew the lines from one number to the other, and it made a cross. "He didn't have to try anything. He only had to cross. He could do it while he was milking."
-
-Oliver was already at the fourth row, which did not exist. "Five hundred and seventy-seven and four hundred and eight," he said. He checked it, and then he checked it once more, because it was so large: 332,929, and two times the other was 332,928. The middle cousin gave him a piece of chalk. She did it with great ceremony. But he did not write on the door. He wrote on the wall beside it.
-
-::: {.play #crossing-board}
-![](figs/play-still.svg)
-
-**The crossing board.** Choose a number of fields and two rows, and cross them. The board shows what becomes of the misses. With two fields, how few crossings do you need for a side of more than a million metres? Then go to 61, where no row is good. Do you get a good one by crossing? On paper: write two pairs one under the other, and draw the two straight lines and the cross.
+| Two answers added make a mess.
+| Two answers multiplied say yes:
+| The root meets root and leaves no trace,
+| And every number finds its place.
+|
+| The mirror tells the reason why:
+| First turn the sign, then multiply,
+| Or multiply, then turn it round:
+| The selfsame number will be found.
+|
+| A miss of two can still be cured.
+| With three the cure is not assured.
+| But where, for sixty-one, to start?
+| To find a first pair is the art.
 :::
 
-## One would be enough
-
-"So if you've got one," said the middle cousin, "then you've got as many as you like."
-
-"Endlessly many," said Oliver. He was sitting on the wall and dangling his legs. "I only need *one* for sixty-one. One single one. The rest would come by itself."
-
-It was a moment before they noticed it.
-
-"But one is all that we need," said Alice. "And we haven't got it."
-
-Then she had an idea all the same. She got out yesterday's list. "What if we cross bad ones?" she said. "Eight and one is three too many. Thirty-nine and five is four too few. Perhaps they help each other."
-
-They took the root of 61 for $r$, so the small ones no longer counted twice but sixty-one times. The new pair was 617 and 79. They worked it out with great hope, and the middle cousin held the paper so that it did not blow away.
-
-It was twelve too few.
-
-"Three times four," said Alice. "Oh. Of course. The strip had an area of three, and now it's three times four. The *misses* multiply as well. One times one stays one. But three times three is nine, and then it only gets worse." She crossed the eight and one with itself, to be sure, and it was 125 and 16, and nine too many.
-
-"So good ones stay good for ever," said Oliver. "And bad ones get worse and worse."
-
-"I know a family like that," said the notary.
+And that was where the third line remained, a bright patch of wood with nothing on it. From one answer for sixty-one the whole staircase would follow, but nobody can marry a pair that has not been found. Is there a place where the first pairs are kept?
 
 ## The mathematical secret
 
-Behind the strip stands a formula that everybody knows from school. With $r=\sqrt d$ we have
+> **Composition.** Let $d>0$ be a whole number that is not a square. The **norm** of $x+y\sqrt d$ is
+>
+> $$N(x+y\sqrt d)=(x+y\sqrt d)(x-y\sqrt d)=x^2-d\,y^2$$
+>
+> For all whole numbers $x,y,u,v$ we have $N(\alpha\beta)=N(\alpha)\,N(\beta)$, where $\alpha=x+y\sqrt d$ and $\beta=u+v\sqrt d$. Written out, this says
+>
+> $$\begin{gathered}(x^2-d\,y^2)(u^2-d\,v^2)\\=(xu+d\,yv)^2-d\,(xv+yu)^2\end{gathered}$$
+>
+> **So the solutions of $x^2-d\,y^2=1$ form a group.** The product of two solutions is a solution, $(1,\ 0)$ changes nothing, and $(x,\ -y)$ undoes $(x,\ y)$.
 
-$$x^2-dy^2=(x+yr)(x-yr).$$
+How to read the signs: $\alpha$ and $\beta$, alpha and beta, are short names for the two numbers with a root in them. $N$ is what we called the miss in the story. A pair $(x,\ y)$ can always be read back from the number $x+y\sqrt d$, because $\sqrt d$ is irrational, that is, not a fraction, and so two different pairs never give the same number.
 
-The first bracket is the length of the strip, and the second is its width. If one multiplies two lengths, all that has $r$ goes together, and all that has none goes together, because $r^2=d$ is a whole number:
+## Alice's notebook
 
-$$\begin{aligned}(x+yr)(u+vr)&=X+Yr,\\X&=xu+dyv,\\Y&=xv+yu.\end{aligned}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A pair as one number | Steps along the edges and steps along diagonals | Multiply two pairs |
+| Composition | A box with four parts, and in one of them the root is gone | Make a new answer from two old ones |
+| The conjugate | A mirror that changes one sign | See why misses multiply |
+| The group of answers | A staircase that one can also go down | Go from one answer to the next and back |
+| Repair | Marry an almost to itself, then cut it in half | Use misses of $-1$, $2$ and $-2$, and sometimes others |
 
-With the widths it is the same, only that $-r$ stands there instead of $r$. So the product of the two widths is $X-Yr$, with the same $X$ and $Y$. Multiply both, and you have
+## Think about it
 
-$$(x^2-dy^2)(u^2-dv^2)=X^2-dY^2.$$
+1. A pair with the miss $1$ marries a pair with the miss $-1$. What miss does the child have? Try it with $(3,\ 2)$ and $(1,\ 1)$ for two fields.
+2. For $d=4$ the number $x+y\sqrt4$ is $x+2y$. Which part of the tale breaks down there?
+3. What happens if one marries $(3,\ 2)$ to its own mirror picture $(3,\ -2)$?
 
-**The misses multiply.** This is Brahmagupta's rule, and it holds for all numbers. **If both misses are 1, the new one is 1.** So two solutions of Pell's equation make a third one. If there is one with $y\ge1$, there are infinitely many, because the strips get longer each time: a length above 1, multiplied by a length above 1, is longer than both.
-
-This rule has a sister. In the chapter with the dance floors it said that a sum of two squares times a sum of two squares is again a sum of two squares. If one puts $d=-1$ into the formula above, one gets exactly that.
-
-## Try it at home: a square made longer
-
-Take a sheet of paper that is 16 centimetres long and 9 centimetres wide. Cut it lengthwise down the middle and lay the two halves one behind the other. How long is it now, how wide, and how large? Go on until it gets too thin to cut. How many times can you do it? You have made strips like Oliver's: longer and longer, and never any larger.
-
-## Puzzles
-
-1. For three equal fields 2 and 1 is a good pair. Cross it with itself, and then once more with 2 and 1. What comes out?
-2. Cross 3 and 2 with the pair 1 and 0. What happens, and why does it have to?
-3. For 61 the pair 39 and 5 is four too few. Cross it with itself. Then look at the two new numbers. Can one make them smaller?
-
-::: answers
-**1.** First 7 and 4, then 26 and 15. Check: $676=3\cdot225+1$. **2.** Nothing. It stays 3 and 2. The strip of 1 and 0 is one metre long and one metre wide, and times one changes nothing. **3.** One gets 3046 and 390, and the miss is $(-4)\cdot(-4)=16$. Both numbers are even. Halve them, and the miss is a quarter: 1523 and 195, four too many. Remember this one until Friday.
+::: {.answers}
+**Answers.** 1. The miss is $1\cdot(-1)=-1$. The child is $(3+4,\ 3+2)=(7,\ 5)$, and $49-50=-1$. Such a pair never comes to an answer by weddings with answers, because the sign stays. It needs a second pair with a minus. 2. One can no longer read the pair back from the number: $(3,\ 0)$ and $(1,\ 1)$ both give $3$. The root is not irrational, and the whole part and the root part run together. 3. One gets $(9-8,\ -6+6)=(1,\ 0)$, the trivial answer. A step up and a step down lead back to the place where one stood.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody can draw a strip on the ground that is half a centimetre wide and two hundred metres long. And if one rounds the lengths, as Alice did in the table, length times width is not exactly 1, but only nearly. With the root itself it is exact. This is why Oliver wrote $r$ and not 1.41.
+**The first weddings.** The rule for making a new pair from two old ones is in a book that the Indian astronomer Brahmagupta wrote in the year 628, in the town of Bhillamala, which is called Bhinmal today. The rule was named *samasa*, which means composition. He knew that a miss of $-1$, $2$ or $-2$ is enough, and he had a way for $4$ and $-4$ too. One of his examples was $83$ fields, with exactly the repair on the barn door. More than a thousand years later mathematicians in Europe found the rule again.
 
-## On the landing
+*Source: MacTutor, "Pell's equation" and "Brahmagupta".*
 
-"Say it once more," said the middle cousin. She wanted to be able to do it without paper, out in the fields with the wheel. So Alice made her something that one can say while walking.
+**A root made of rope.** Older still are the Sulbasutras, Indian rules for laying out altars with ropes and pegs. Two of them tell how to get the diagonal of a square: "Increase a unit length by its third and this third by its own fourth less the thirty-fourth part of that fourth." Work it out, and it is $1+\tfrac13+\tfrac1{12}-\tfrac1{408}$, which is $577/408$. That is the third fraction of our table. The books do not say how it was found. The first two steps, by the way, end at $17/12$, so perhaps that fraction was known first.
 
-::: verse
-| Take large times the large one, and small times the small.
-| The small ones count double, for two fields in all.
-| Then large times the small one, both ways, like a cross.
-| One good and one good make a good, without loss.
-:::
-
-At six the bell of the second hill rang, from far away over the water. Click, click, click, went the wheel, and one could hear her saying it all the way to the brook.
-
-Alice stood in front of the door again. The sun was as low as yesterday, and the rows came out of the wood. She laid her hand on the first one. The three, the stroke and the two were just as wide as three of her fingers. The ninety-nine and the seventy took her whole hand.
-
-Then she went to the last row, where the wood was white.
-
-"Oliver," she said. "Come here and stretch out your arms."
-
-He came. The white place began behind the 61, and it was as long as he could reach.
-
-"That's a lot of room," said Alice, "for two numbers."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Brahmagupta, who liked a good title**
-
-Brahmagupta wrote his great book on astronomy and numbers in 628, in Bhillamala, which is now the city of Bhinmal in India. Later he was the head of the observatory at Ujjain. In this book stands the rule by which two pairs make a third. In India it was called *samasa*. He also used it for bad pairs. For 83 he began with 9 and 1, which is two too few. He crossed it with itself, halved the result and had 82 and 9, which is right. When he was 67, he wrote a second book. Its title means "morsel of food".
-
-*Source: MacTutor History of Mathematics, "Brahmagupta" and "Pell's equation".*
-:::
-
-::: card
-**How it happened · The fourth row, for an altar**
-
-The Sulbasutras are old Indian books with rules for building altars. Two of them, by Apastamba and by Katyayana, say how long the diagonal of a square is: "Increase a unit length by its third and this third by its own fourth less the thirty-fourth part of that fourth." If one works that out, it is $577/408$. These are the two numbers that Oliver wrote on the wall. Compared with the root of 2, the first five decimal places are right. The books do not say how anybody found it.
-
-*Source: MacTutor History of Mathematics, "The Indian Sulbasutras".*
-:::
-
-::: links
-**Next tale:** 8.3, *The Tower Knows It*, where Alice climbs up the gear cutter's sketch, floor by floor.
-
-**Look back:** T1 6.3, *Two Good Loads Make a Good One*, for the sister of the rule, and T1 7.3, *A Tower without a Last Floor*, for the root of two.
-
-**A postcard from the station A3** (Groups): *"Dear Oliver, crossing, something that changes nothing, and a way back. If you have these three, you are living with us already, and nobody told you. Edmund & Sons, Branch of Moves."*
-
-**In the Math3 Handbook:** T1, section 8.2, proposition `prop:pell-composition` and lemma `lem:pell-sizes`.
-:::
+*Source: MacTutor, "The Indian Sulbasutras".*

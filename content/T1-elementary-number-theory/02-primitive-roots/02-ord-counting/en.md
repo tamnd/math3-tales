@@ -1,265 +1,176 @@
 ---
 title: The Head Count by Steps
+form: 2
+quote: "I had only one piece, but it was a piece of the kind that is called a quarter."
+by: "Oliver, to the cook, who had not asked what it was called"
 ---
 
-::: sofar
-**The story so far.** In the yard of the dance school on the second hill lies a dial with twelve stones. Each dancer has a number, begins on stone 1 and multiplies by it at each beat, and one throws away thirteens. For the feast on Saturday Mistress Lennadom needs one dancer who stands on each stone once, because each stone belongs to a farm, and four farms are offended. When the song of six beats was over, eight dancers were home. The other four she sent away. Now it is Tuesday, day 9, and today no bell rings.
+The cook had baked a cake for the twelve dancers and cut it into twelve slices, and three of them were gone. Oliver did not deny it. He had eaten one thing, he said, and it said so on the flag.
+
+This was true, in a way. In each slice the cook had put a small paper flag that says how much of the cake one has eaten up to there: $\frac1{12}$, $\frac2{12}$, $\frac3{12}$ and so on, up to $\frac{12}{12}$ for the whole cake. Then Professor Abel came by with a pencil. He is a kind man, but he cannot see a fraction that could be shorter without making it shorter. When he left, the third flag no longer said $\frac3{12}$. It said $\frac14$, and Oliver had stopped there because he wanted to have just one.
+
+![Figure 1. The cake after the visits of Professor Abel and Oliver. Each flag stands in lowest terms, and the first three slices are missing.](figs/01-en.svg)
+
+The cook pulled out the flags to wipe off the cream, and to keep them in order she laid them down by the lower number. One flag with a 1 below. One with a 2. Two with a 3, two with a 4, two with a 6, and four with a 12.
+
+Then she became pale, for this row was already on her blackboard.
+
+## The same row twice
+
+We know the other row. On the dial of thirteen stones each dancer multiplies by the number on the back at each beat, and the number of steps until the dancer is home on stone 1 is the **order** of that number. The cook had counted plates of soup and had written: one dancer needs one step, one needs two, two need three, two need four, two need six, four need twelve.
+
+| Number $d$ | Flags with $d$ below | How many | Dancers with $d$ steps |
+|---:|---|---:|---|
+| 1 | $\frac11$ | 1 | 1 |
+| 2 | $\frac12$ | 1 | 12 |
+| 3 | $\frac13,\ \frac23$ | 2 | 3 and 9 |
+| 4 | $\frac14,\ \frac34$ | 2 | 5 and 8 |
+| 6 | $\frac16,\ \frac56$ | 2 | 4 and 10 |
+| 12 | $\frac1{12},\ \frac5{12},\ \frac7{12},\ \frac{11}{12}$ | 4 | 2, 6, 7 and 11 |
+
+What has a cake to do with a dance? Oliver suggested that the dancers had been told about the cake. But the cook had chalked up the soup a week before she baked.
+
+Let us first understand the cake alone. Why do its flags have a pattern at all? A fraction in lowest terms has an upper number $j$ and a lower number $d$ with no common divisor except 1. How many such $j$ are there from 1 to $d$? We have met this number: it is $\varphi(d)$, read "phi of $d$". For $d=1$ the only flag is $\frac11$, the whole cake, so $\varphi(1)=1$. For $d=4$ they are 1 and 3, so $\varphi(4)=2$. For $d=12$ they are 1, 5, 7 and 11, so $\varphi(12)=4$.
+
+Each flag has a divisor of 12 below. And no fraction of this kind is missing: $\frac34$ is on the cake, because $\frac34=\frac9{12}$, and in the same way each quarter, each sixth and each third is a number of twelfths. So the groups of flags have $\varphi(1)$, $\varphi(2)$, $\varphi(3)$, $\varphi(4)$, $\varphi(6)$ and $\varphi(12)$ members, and together they are the twelve flags. A cake with $n$ slices gives for the same reason
+
+$$\sum_{d\mid n}\varphi(d)=n.$$
+
+The large sign says: add up $\varphi(d)$ for all divisors $d$ of $n$. For ten slices the divisors are 1, 2, 5 and 10, and the sum is $1+1+4+4=10$.
+
+![Figure 2. The twelve flags, sorted by the lower number. The towers have the heights 1, 1, 2, 2, 2 and 4.](figs/02-en.svg)
+
+::: {.verse}
+**Only a Quarter**
+
+| Said Oliver, "I took just one,
+| And one is hardly any.
+| The flag says one, so I have done
+| No harm, for one's not many."
+|
+| The cook looked at the empty plate,
+| And at the crumbs beside it.
+| "It's three," she said, "that someone ate,
+| And one flag cannot hide it."
 :::
 
-Tuesday began with slippers.
+## One ring and no other
 
-They hung in the cloakroom of the dance school, each pair on a hook of its own, and they were so thin that one could have put them into an envelope. The hooks were in rows. At the front of each row there was a small enamel plate, but nobody knew what was on it. For fifty years people had wiped their hands there.
+Now the dancers. Two of them need four steps, 5 and 8. Why are there two, and why not five or none?
 
-"My grandmother wanted it like that," said Mistress Lennadom. "One hook in the first row. One in the second. Then two, and two, and two, and at the bottom four. All my life I've asked myself why she didn't buy a straight board."
+Dancer 5 has the way 1, 5, 12, 8 and then 1 again. These are the powers $5^0$, $5^1$, $5^2$ and $5^3$. Now take a number from one of these four stones and sew it on a back, say the 8. Since $8=5^3$, one step of dancer 8 is three steps of dancer 5. After four beats he has done $4\cdot3=12$ steps of dancer 5, and that is three full rounds. So he is home. With 12, which is $5^2$, it is $4\cdot2=8$ steps, two full rounds. In this way all four numbers solve the equation
 
-In the bottom row four pairs of slippers were left over. The people who belonged to them had gone home in their boots. One pair was so small that Oliver had taken it for a purse.
+$$x^4\equiv1\pmod{13}.$$
 
-"Don't look at those," said Mistress Lennadom. "Look at the yard. I've got eight dancers whom I can rely on, and one of them will do it."
+Here a fact from Chapter 1 does the work. The degree of an equation is its highest exponent, here 4. On a dial with a prime number of stones, an equation of degree $d$ has at most $d$ solutions. For each solution $s$ takes a factor $x-s$ out of the equation, degree $d$ has room for only $d$ such factors, and on a prime dial a product is 0 only if one of its factors is 0.
 
-![Figure 1. The cloakroom on Tuesday morning. Four pairs of slippers are left over. Nobody can read the plates.](figs/1-hooks.svg)
+We already have four solutions. The list is full. Anybody who is home after four beats is on the ring of dancer 5, and there is no second ring in some corner of the yard.
 
-## Eight careful people
+So to find all dancers of order 4, we only look at one ring.
 
-They danced one after the other, the oldest first. The 1 bowed before the music had begun, and one could not find a fault in it, except that eleven farms would have gone home again. The 12 went next door and came back. The 3 and the 9 each saw three stones. The 5 saw 1, 5, 12 and 8, and then came the 8 and saw 1, 8, 12 and 5.
+| Dancer | is dancer 5 with | His way | Order |
+|---|---|---|---:|
+| $5^1=5$ | 1 step at a time | 1, 5, 12, 8 | 4 |
+| $5^2=12$ | 2 steps at a time | 1, 12 | 2 |
+| $5^3=8$ | 3 steps at a time | 1, 8, 12, 5 | 4 |
+| $5^4=1$ | 4 steps at a time | 1 | 1 |
 
-"Those are the same," said Oliver.
+With two steps at a time one skips every second stone and is home too early, because 2 and 4 have a common divisor. By the jump rule of the last tale, the jumps that visit all four stones are 1 and 3. And these are the upper numbers of the flags with a 4 below, $\frac14$ and $\frac34$. That is how the cake got into the dance: both ask which numbers from 1 to 4 have no common divisor with 4.
 
-"He dances it the other way around," said Mistress Lennadom. "That's an art."
+![Figure 3. The ring of dancer 5 with jumps of one, two and three steps. A jump of two steps misses half of the ring.](figs/03-en.svg)
 
-"But they're the same *stones*." He had his list from Monday on his knees. "And the 4 has six, and the 10 has the same six backwards. More than six there isn't. There's nobody in here who sees seven."
+Nothing here was special about 4. If there is a dancer of order $d$, then his ring has $d$ stones, these are all the solutions of $x^d\equiv1$, and the dancers of order $d$ are the jumps without a common divisor with $d$. So there are $\varphi(d)$ of them. If there is one dancer of order $d$, there are exactly $\varphi(d)$.
 
-"Then they must dance it more carefully."
+If there is one. We have not shown that there is one. Perhaps on some prime dial nobody needs four steps, or twelve.
 
-"They *are* careful," said Oliver. "That's the trouble. If somebody made a mistake, he might get to stone 7. Without a mistake he can't."
+## The cloakroom
 
-She made them dance it more carefully until noon. Stone 12 had five visitors each time and enjoyed it. On stone 7 a hen had gone to sleep.
+Lennadom settled this with coats. In her cloakroom each number of steps has a board with its own hooks: one hook on the board "1 step", one on the board "2 steps", two on the board "3 steps", and on each board $d$ as many hooks as $\varphi(d)$. Each dancer hangs up his coat on the board with his order.
 
-At noon Mistress Lennadom sat down on the wall, next to Alice. The organ man took his cap off when he saw it. In all the years nobody had seen her sit.
+How many hooks are there? The cake has told us: twelve. How many coats are there? Twelve, one for each stone from 1 to 12. Does each coat find its board? Yes, for the order divides 12, and each divisor of 12 has a board. Can there be more coats on a board than hooks? No, we have just seen that a board gets either $\varphi(d)$ coats or none.
 
-"Then there isn't anybody," she said. "On Thursday the bell rings. I'll go up on the tower, and I'll say *that*."
+Now let one board be empty, say the board "4 steps" with its two hooks. Then only ten hooks are left for twelve coats, no hook carries two, and two dancers stand there with their coats over their arms. But each of them has a board. So this cannot happen, and no board is empty.
 
-## Who can be home at beat four?
+![Figure 4. Above, the full cloakroom. Below, what would happen if the board "4 steps" stayed empty: two coats have no hook.](figs/04-en.svg)
 
-Alice had not listened. She was looking at the way of the 5, four stones and a line around them, and she was thinking of a jar full of spoons.
+Lennadom has not watched a single dance. She counted the same twelve in two ways, and from this she knows that there is somebody of each length, although she cannot say who.
 
-"At Mistress Domgrun's there was a paper on the door," she said. "If your number times itself is one, come in. And because one took the number twice, there were at most two chairs. That's so on each prime table."
+The same goes for a dial that nobody has built yet. Take 31 stones. It is a prime, and $30$ has eight divisors.
 
-"I washed those plates," said Oliver.
+| Steps | 1 | 2 | 3 | 5 | 6 | 10 | 15 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Dancers | 1 | 1 | 2 | 4 | 2 | 4 | 8 | 8 |
 
-"And who is home at beat four? Somebody whose number, taken *four* times, is one. That's a paper too! So there are at most four chairs. And thirteen is a prime." She jumped from the wall and went to stone 5. "Now look who's sitting on them. The 5 needs four beats. Say that somebody goes two of his steps in each beat. Then he goes 1, 12, 1. That's our 12! Somebody goes three of his steps in each beat, and that's the 8. Somebody goes four, and he doesn't leave the house, and that's the 1. After four beats they've all gone fours and fours and fours of small steps. They're *all* home."
+The cook can lay the table for thirty people before the first of them has arrived. Eight of them will come home only at beat 30, after a visit to each stone from 1 to 30.
 
-"1, 5, 12, 8," said Oliver. "Four people. Four chairs."
+## Three coats on one hook
 
-"Full," said Alice. "There's no fifth! Not in this yard, and not in the next village either."
+In the small yard there is a dial with eight stones. The units there, the numbers that can be undone, are 1, 3, 5 and 7. Four dancers, so Lennadom put up the boards for the divisors of 4: one hook for one step, one hook for two steps, two hooks for four steps.
 
-![Figure 2. Who can be home at beat four? There are four chairs, and the way of the 5 fills them. At beat six there are six chairs, and the way of the 4 fills those.](figs/2-chairs.svg)
+Then came the coats. Dancer 1 needs one step. But $3\cdot3=9$, $5\cdot5=25$ and $7\cdot7=49$ are all 1 on this dial. Three coats hung on one hook, two hooks stayed empty, and the board came off the wall.
 
-They sent away the early ones. The 1 is home at once and the 12 at beat two, so exactly at beat four only the 5 and the 8 come home. Oliver did the same with beat six. There the way of the 4 has six stones, 1, 4, 3, 12, 9 and 10, and that fills six chairs. The 1, the 12, the 3 and the 9 have been home before. The 4 and the 10 are left.
+![Figure 5. The boards of the dial with eight stones. The hooks and the coats are both four in number, and still it goes wrong.](figs/05-en.svg)
 
-He wrote it in the sand, and it was a short list. At beat one, one person. At beat two, one. At three, two. At four, two. At six, two.
+What broke? The cake is still right: $1+1+2=4$. The fault is in the other half. The equation $x^2\equiv1$ has the degree 2, but here it has four solutions, 1, 3, 5 and 7. Eight is not a prime. For $x=3$ the product $(x-1)(x+1)$ is $2\cdot4=8$, which is 0 on this dial, although neither 2 nor 4 is 0. On a dial with a prime number of stones a product is 0 only if one of its factors is 0, and that was the reason for the short list of solutions.
 
-"Eight," he said. "Those are our eight. I could have told you that without chairs."
+So the boards promise something only for prime dials. On other dials one must look. With nine stones the count happens to be right: the six units there need 1, 2, 3, 3, 6 and 6 steps.
 
-"But not that there *can't be any more*!" Alice was walking up and down on her toes, and she did not notice it. "All the hooks are taken. Whoever comes now and has another number, he can't be home at one, or two, or three, or four, or six. And there *are* other numbers. On this dial everybody can be undone, all twelve. Twelve people, and eight are on the list. So four are missing."
+## The road so far
 
-"I know that four are missing," said Mistress Lennadom. "I sent them away myself."
+![Figure 6. Two counts of the same twelve, and what one gets from them.](figs/06-en.svg)
 
-"But I don't *need* to know it! I could have been asleep on Monday. There must be four people somewhere who aren't on the list, and I don't even know how they look. And at beat twelve everybody is home. Always."
+::: {.verse}
+**Twelve Hooks and Twelve Coats**
 
-Before you read on, help her with the last step. The ways can have 1, 2, 3, 4, 6 or 12 steps. What is left for the four? And how many stones does one see on such a way?
-
-"Twelve," said Oliver. "They need twelve steps." He had stood up. "And one never comes to the same stone twice before one is home. So that's twelve *different* stones."
-
-"That's all of them," said Alice.
-
-It was quiet in the yard. The organ man had been eating an onion, and he put it down.
-
-"You wish to tell me," said Mistress Lennadom slowly, "that I had four people who can do it. And that I sent home exactly those four."
-
-"Because they weren't finished," said Alice.
-
-"It can be said faster," said Oliver. "The four weren't home at any of the six beats. The length of a way must go into twelve. And between six and twelve there's nothing that goes into twelve."
-
-"For that you must have seen them," said Alice. "I counted them without looking."
-
-## The hooks of the grandmother
-
-One cannot run after four dancers without their slippers. Alice went to fetch them. She reached for the bottom row, and there she stopped, with one arm in the air.
-
-One hook. One hook. Two. Two. Two. And four.
-
-She spat on her handkerchief and rubbed the lowest plate. It took some time. Then a 1 came out, and a 2 next to it. "Twelve!" she cried.
-
-"That's the number of the hooks," said Mistress Lennadom behind her. "Together. So I always thought."
-
-Oliver rubbed the others. They said 1, 2, 3, 4 and 6.
-
-"They're the beats," said Alice. "Each row is for the people who come home at the same beat. She *knew* it."
-
-"She had quite other dancers," said Mistress Lennadom. "My aunt danced the 9."
-
-The professor had found a cane chair between the coats, and a pocket watch, which he was holding upside down. "What time is it?" he asked.
-
-"Half past two," said Oliver.
-
-"Half? I see six small marks. Why don't you say six twelfths past two?"
-
-"Because nobody says that. Six twelfths is a half."
-
-"Hm," said the professor. "And the others? Do they have a shorter name too?"
-
-They looked at the watch. It has twelve marks for one hour. Three of them are a quarter, and nine are three quarters. Four are a third, eight are two thirds. Two are a sixth, ten are five sixths. And all twelve are one hour, a whole one.
-
-"And five minutes?" asked Oliver. "One twelfth. That doesn't get any shorter."
-
-"Nor do five twelfths," said Alice. "Nor seven. Nor eleven." She looked at the watch, and then at the hooks. "One is a whole one. One is a half. Two are thirds, two are quarters, two are sixths. And *four* stay twelfths, whatever one does." She laughed aloud. "That's not about dancers at all! Twelve marks, and each one has exactly one shortest name. That's why it always comes out at twelve."
-
-![Figure 3. The twelve marks of an hour, sorted by their shortest name. One, one, two, two, two and four: these are the rows of hooks.](figs/3-watch.svg)
-
-Mistress Lennadom put her hand on the wood where one hook sat alone. "I nearly bought a straight board," she said.
-
-::: {.play #hook-rows}
-![](figs/play-still.svg)
-
-**The cloakroom of another school.** Choose a dial. Before the dancers come, put the right number of hooks into each row, one row for each length that a way can have. Then open the door. On three of the dials you can know it in advance. The fourth is counted by eight, and there you will have a surprise. On paper, take the dial with ten stones, counted by eleven, and rows for 1, 2, 5 and 10.
+| Twelve hooks are waiting on the wall,
+| Twelve coats are coming through the hall.
+| No hook may carry two, I fear,
+| Though someone tries it every year.
+|
+| So if one little hook stays bare,
+| A coat must hang upon the air.
+| And since a coat has never flown,
+| No hook will spend the night alone.
 :::
 
-## What comes next?
-
-They went on tiptoe as far as the last house. Then they ran properly. Mistress Lennadom ran too, very straight, like an umbrella that has to catch a train. The professor came behind on the milk cart, and behind the milk cart rolled the barrel organ, on a rope, with its owner on top.
-
-The four had not got far. Below the farm that owns stone 7 there is a field of turnips, and at its edge sat three people in boots and ate bread. They were the 6, the 7 and the 11.
-
-"Where's the little one?" called Alice.
-
-The 11 pointed with the bread.
-
-In the middle of the field somebody had made a dial. It had twelve turnips. And from turnip to turnip, barefoot, in the evening sun, with a 2 on her back that reached to her belt, jumped the smallest dancer of the school.
-
-"She's been doing that since yesterday," said the 11. "She gets as far as the twelve. Then she starts again."
-
-One, two, four, eight, three, six, twelve. There she stopped. She saw who was standing at the fence, and she turned red up to her ears.
-
-"I know," said the Two. "This is where the song is over."
-
-Mistress Lennadom opened her mouth. One could see that something came up which has been said in dance schools for a hundred years. She shut it again. Then she asked what nobody had asked.
-
-"What comes next?"
-
-"Eleven," said the Two at once. "Twice twelve is twenty-four. Thirteen away."
-
-"Then go," said Mistress Lennadom.
-
-And behind them the organ man, who had not even got down from his organ, turned the handle and began the song again from the front, although nobody was standing on one. That had never happened before.
-
-The Two jumped to eleven. "Twenty-two, that's nine!" called Oliver, who could not help it. She was on nine already. Eighteen was five. Ten was simply ten. An old woman had come out of the farm because of the noise, and she stood at the fence with her arms crossed. It was her field, and they were her turnips.
-
-"Twenty," said the Two, and jumped, and stood on seven, on the points of her bare toes, for exactly one beat.
-
-"That's my stone," said the old woman.
-
-"That's your stone," said Mistress Lennadom.
-
-Twice seven is fourteen, and the Two was on one. She had been everywhere. She bowed, first to the front, then to the turnips, and then she stood still as one has to, but not for long.
-
-![Figure 4. The turnip field on Tuesday evening. The Two stands on the turnip of the seventh farm. One more jump, and she is home.](figs/4-turnips.svg)
-
-The old woman had gone into the house. She came back with an egg. She gave it to Mistress Lennadom and said: "One. The rest on Saturday."
-
-![Figure 5. The way of the Two. In the first song she sees six new stones, in the second one the other six, and the last of them is home.](figs/5-way.svg)
-
-They danced until it was dark, all four of them. The 7 danced the way of the Two backwards. The 6 and the 11 had a way of their own, there and back. And each of them stood on each turnip, once.
+In the evening Lennadom stood for a long time in front of the last board. It has the hooks for the longest way, and on each prime dial at least one coat hangs there. It belongs to a dancer who visits each stone except 0 before he comes home. That such a dancer exists she now knew for certain. But the boards do not say his name. How does one find him, without following all of them through the whole yard?
 
 ## The mathematical secret
 
-Take a prime $p$. The dial has $p-1$ stones, and the length $d$ of a way always divides $p-1$. How many dancers have a way of exactly $d$ steps?
+> **The sum of the cake.** For each $n\ge1$
+>
+> $$\sum_{d\mid n}\varphi(d)=n,$$
+>
+> because the fractions $\frac1n,\frac2n,\dots,\frac nn$ in lowest terms have the divisors $d$ of $n$ as denominators, and each $d$ occurs $\varphi(d)$ times.
+>
+> **The count by orders.** Let $p$ be a prime and $d$ a divisor of $p-1$. Then exactly $\varphi(d)$ units modulo $p$ have the order $d$. In particular there is a unit of order $p-1$.
+>
+> **Why.** If there is one of order $d$, then its $d$ powers are all the solutions of $x^d\equiv1\pmod p$, and $\varphi(d)$ of them have the order $d$. The sum over all $d$ is $p-1$ on both sides, so no $d$ is missing.
 
-**The chairs.** Suppose that there is at least one, and call it $a$. Then $1,a,a^2,\dots,a^{d-1}$ are $d$ different numbers, and each of them solves $x^d\equiv 1$. In 1.5 we saw that such an equation has at most $d$ solutions modulo a prime. So these are all. Whoever has a way of $d$ steps is a power $a^k$. And $a^k$ needs all the $d$ steps exactly when $k$ and $d$ have no common divisor, otherwise the dancer is home before. That makes $\varphi(d)$ dancers. So for each $d$ there are either $\varphi(d)$ of them or none.
+Here $\varphi(d)$ is the number of integers $j$ from 1 to $d$ whose only common divisor with $d$ is 1, and $d\mid n$ under the sum sign means that $d$ runs through all divisors of $n$. A unit is a number with an inverse on the dial. If $p$ is not a prime, the second statement can be false.
 
-**The watch.** Write the $n$ fractions $\frac1n,\frac2n,\dots,\frac nn$ in their shortest form. Each one gets a denominator $d$ that divides $n$, and for each $d$ there are exactly $\varphi(d)$ of them. So
+## Alice's notebook
 
-$$\sum_{d\mid n}\varphi(d)=n,\qquad 1+1+2+2+2+4=12.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Sum of $\varphi(d)$ | The flags of a cake in lowest terms | A total that is known in advance |
+| One ring for each $d$ | A full list of solutions | Finding all dancers of an order from one of them |
+| Jumps without a common divisor | Three steps at a time on a ring of four | Counting them: there are $\varphi(d)$ |
+| Two counts of one total | Twelve hooks, twelve coats | Knowing that something exists before one has found it |
+| Eight stones | Three coats on one hook | A warning: the count needs a prime |
 
-**Together.** There are $p-1$ dancers. The rows of hooks hold $\sum_{d\mid p-1}\varphi(d)=p-1$ of them. If one row stayed empty, somebody would have no hook. So no row stays empty, and **modulo a prime exactly $\varphi(d)$ units have the order $d$**, for each divisor $d$ of $p-1$.
+## Think about it
 
-| Steps $d$ | 1 | 2 | 3 | 4 | 6 | 12 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Hooks $\varphi(d)$ | 1 | 1 | 2 | 2 | 2 | 4 |
-| Dancers, counted by 13 | 1 | 12 | 3, 9 | 5, 8 | 4, 10 | 2, 6, 7, 11 |
+1. Sort the flags of a cake with 20 slices by the lower number. How many are in each group?
+2. The dial with 7 stones has six dancers. How many of them need 1, 2, 3 and 6 steps? Check it with dancer 3.
+3. On the dial with 15 stones the dancers 4, 11 and 14 all need two steps. Which part of the argument breaks?
 
-Above all, the row for $p-1$ steps is never empty. On each prime dial there is somebody who sees everything. But the count does not say who it is.
-
-And it needs the prime. If one counts by eight, then 3, 5 and 7 are all home after two steps. That is three people in a row with one hook, and the row for four steps stays empty. It was the same table at which Mistress Domgrun had too few plates.
-
-## Try it at home: a bar of twenty
-
-Take a bar of chocolate with twenty pieces, or draw one. Say for each number of pieces, from one to twenty, how much of the bar it is, with the shortest name that you can find. Ten pieces are a half, and fifteen are three quarters. Make a list with a row for each denominator. You will need six rows, and you know before you begin how many entries there will be together. Then eat the evidence.
-
-## Puzzles
-
-1. In a school with ten stones one counts by eleven. How many dancers have a way of 1, 2, 5 and 10 steps? Who are the ones who see everything?
-2. One counts by thirty-one. How many dancers need exactly five steps, how many six, and how many seven?
-3. Look at the way of the Two. At beat 1 she stands on 2 and at beat 7 on 11. At beat 2 she stands on 4 and at beat 8 on 9. The two stones always make thirteen together. Why?
-
-::: answers
-**1.** 1, 1, 4 and 4. The ways of the 2, the 6, the 7 and the 8 have ten steps. **2.** Five divides 30, so $\varphi(5)=4$. Six divides 30, so $\varphi(6)=2$. Seven does not divide 30, so nobody. **3.** At beat 6 she stands on 12, and 12 is one less than nought. So six beats later everything is taken times minus one, and $x$ and $-x$ make thirteen together.
+::: {.answers}
+**Answers.** 1. The divisors 1, 2, 4, 5, 10 and 20 have 1, 1, 2, 4, 4 and 8 flags, together 20. 2. $\varphi(1)$, $\varphi(2)$, $\varphi(3)$ and $\varphi(6)$ are 1, 1, 2 and 2. Dancer 3 goes 1, 3, 2, 6, 4, 5 and needs six steps, and with five steps at a time he is dancer 5, the other one with six. 3. The equation $x^2\equiv1$ has the four solutions 1, 4, 11 and 14, and not at most two. Fifteen is not a prime: for $x=4$ the product $(x-1)(x+1)=3\cdot5$ is 0 there, although neither factor is.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Turnips grow in rows, and a farmer who finds twelve of them in a circle does not fetch an egg. And a real school would have to buy new hooks as soon as it used another dial. The rows of the grandmother fit the thirteen and no other number.
+**A name for the count.** The number $\varphi(n)$ got its English name late. In 1879 J. J. Sylvester proposed one in the second volume of the American Journal of Mathematics. The function "of any number I shall here and hereafter designate as its $\tau$ function and call its *Totient*", he wrote. The letter was not taken up, but the word was: in English $\varphi(n)$ is called "totient" to this day.
 
-## On the landing
-
-They sat at the edge of the field, because on the milk cart there was no room for all. The Two had her slippers on again, and she was asleep. The professor held the egg up against the moon, to see if somebody was in.
-
-::: verse
-| One hook for one, one hook for two,
-| for three, four, six a pair:
-| count eight, and then you know of four
-| who must go everywhere.
-:::
-
-"So we've got her," said Alice. "On Thursday you call the two, and it's done."
-
-"That was the small round," said Mistress Lennadom. She was looking up the hill, where the meadow lay in the dark. "It's for the old farms. The young ones have carried up stones as well, in the last hundred years. On Saturday there's the great ring too. It has forty."
-
-"And by what does one count there?"
-
-"By forty-one."
-
-"Then it's the Two again," said Alice, and she yawned. "She sees everything."
-
-Oliver said nothing. He was trying to find out how long one has to wait on a ring of forty stones until one knows that.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · More trouble than art**
-
-In 1747 The Ladies' Diary, an English almanac, printed a question from J. May of Amsterdam. How many different fractions are there, all less than one, whose denominators are less than 100? A Mr. Heath sent a small table and said that there was "more trouble than art" in it, and that he left the rest to "persons of leisure". Mr. Ash answered 3,055 and doubted it. Mr. Bamfield answered 4,851. That is what one gets if one counts one half again as two quarters. In 1751 R. Flitcon sent a method that goes from one denominator to the next, and with it the right number, 3,003.
-
-*Source: S. B. Guthery, "A Motif of Mathematics", Docent Press, 2011, section 2.1.*
-:::
-
-::: card
-**Where the word comes from · So many**
-
-How many numbers up to 12 have no divisor in common with 12? Four of them: 1, 5, 7 and 11. For this count people wrote the Greek letter phi. In 1879 James Joseph Sylvester was in the middle of a paper on equations of degree three when he gave it a letter and a name of his own, between two brackets. "The so-called $\varphi$ function of any number", he wrote, "I shall here and hereafter designate as its $\tau$ function and call its Totient". Most people have gone back to phi. But the word has stayed, and in English books the count is still called the totient.
-
-*Source: J. J. Sylvester, "On certain ternary cubic-form equations", Collected Mathematical Papers, volume 3, page 321.*
-:::
-
-::: links
-**Next tale:** 2.3, *The Dancer Who Visits Everyone*, where Alice waits for forty stones and gets twenty.
-
-**Look back:** T1 1.5, *No More Guests Than Chairs*, where a hen had to be enough for four.
-
-**A postcard from the station F3** (Set Theory): *"Dear Alice, in our hotel all the hooks are taken too. When four more guests come, everybody moves up by four, and then there is room. It helps that the corridor has no end. Edmund & Sons, Hotel Branch."*
-
-**A postcard from the station S5** (The Cake Shop): *"Dear Oliver, two twelfths of a cake are one sixth of a cake. The customers want to see it each time, and each time a piece is gone afterwards. Edmund & Sons, Cake Branch."*
-
-**In the Math3 Handbook:** T1, section 2.2, theorem `thm:ord-sum-phi`, proposition `prop:ord-count-of-order-d`, and the warning `pit:ord-composite-count`.
-:::
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (T)", MacTutor History of Mathematics Archive, entry "Totient".*

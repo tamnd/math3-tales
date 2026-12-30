@@ -1,228 +1,196 @@
 ---
 title: Hỏi từng phần rồi nhân lại
+form: 2
+quote: "Cứ việc cắt theo đường chấm chấm. Nhưng hỏi tôi trước xem đường ấy nằm ở đâu."
+by: "Số 12, nói với cậu bé cầm kéo"
 ---
 
-::: sofar
-**Chuyện đã qua.** Quả đồi thứ năm không nghe được quả chuông nào ở bên ngoài, vì ở đấy chẳng ai có giấy. Alice muốn xin tờ giấy ấy ở phòng hồ sơ ước số. Muốn thế, tờ khai cho con số 12 của cô phải điền đủ trước sáu giờ chiều thứ Bảy, mà tờ khai có bảy dòng. Oliver đeo thẻ 361 và chỉ có ba ước, một ước đứng lẻ loi ở giữa. Mọi điều các quầy hỏi chắc hẳn đều nằm trong một dòng chữ ở mặt sau tấm thẻ. Nhưng ở quầy thứ nhất, người thư ký thử hết số này đến số khác, và hàng người không nhúc nhích. Hôm nay là thứ Ba, ngày 30.
+Hôm thứ Ba, hàng người đợi trước phòng hồ sơ ước số dài đến nỗi người cuối hàng phải đứng dưới ao vịt. Đó là số 2520, nước ngập đến đầu gối, va li đội trên đầu, còn trên va li thì có một con vịt ngồi.
+
+Trong các quầy chẳng ai vội. Khách lớn mở va li lớn, người thư ký xếp hết túi này đến túi khác để xem có những ước nào. Bà trưởng phòng đi đi lại lại trong đôi dép nỉ, vẻ mặt khổ sở. Tất nhiên, khổ sở cũng phải khẽ.
+
+Oliver đã nghĩ về chuyện này suốt đêm. Khổ là khổ vì mấy vị khách nặng. Phải cắt mỗi vị thành hai vị nhẹ, gửi hai nửa đến hai người thư ký, rồi ghép hai đáp số lại. Cậu đã mang theo một cây kéo.
+
+![Hình 1. Hàng người đợi hôm thứ Ba. Oliver có một ý hay và một cây kéo.](figs/01-vi.svg)
+
+Có nhát cắt thì ý ấy hay, có nhát cắt thì ý ấy dở, và cậu mất cả buổi sáng mới biết lúc nào là lúc nào.
+
+## Một nhát cắt trót lọt
+
+Số 12 là vị đầu tiên chịu để cắt. Trong va li của 12 có các khối 2, 2 và 3. Oliver xếp hai khối 2 vào một va li nhỏ, khối 3 vào va li khác, thế là $12=4\cdot3$. Người thư ký thứ nhất xếp các túi của 4, gồm 1, 2 và 4. Người thứ hai xếp các túi của 3, gồm 1 và 3.
+
+Một túi của 12 có thể chứa vài khối 2, và có thể thêm khối 3. Đó là một túi của người thứ nhất trút chung với một túi của người thứ hai. Túi nào bên trái cũng ghép được với túi nào bên phải, cho nên số túi không phải là $3+2$ mà là $3\cdot2=6$. Đúng đáp số, mà chẳng ai phải mở chiếc va li lớn.
+
+$$\tau(12)=\tau(4)\cdot\tau(3)=3\cdot2=6$$
+
+Thế nên phải nhân, không phải cộng. Người có ba chiếc mũ và hai chiếc áo khoác thì có sáu cách ăn mặc để ra phố.
+
+## Một nhát cắt hỏng
+
+Oliver khoái chí quá, bèn cắt số 12 thêm lần nữa, nhân lúc kéo còn đang nóng. Lần này cậu lấy $12=2\cdot6$. Người thư ký của 2 báo có 2 túi, người thư ký của 6 báo có 4 túi, Oliver nhân lại và tuyên bố rằng 12 có 8 ước.
+
+Số 12 tái mặt. Cả đời có bao giờ quá sáu ước đâu.
+
+![Hình 2. Mỗi ô là một túi của số ghi bên trái nhân với một túi của số ghi phía trên. Ở nửa trái, mỗi ước của 12 có mặt một lần. Ở nửa phải, các ước màu cam có mặt hai lần.](figs/02-vi.svg)
+
+Nhìn hình thì rõ chuyện gì đã xảy ra. Khi cắt thành 2 và 6, trên bàn của cả hai người thư ký đều có khối 2. Túi 2 được người thứ nhất xếp một lần, người giữ phần 6 lại xếp thêm lần nữa, và trút chung rồi thì không ai biết khối 2 từ bàn nào tới. Túi 6 cũng bị đếm hai lần y như vậy. Với hai phần 4 và 3 thì không thể có chuyện đó: khối 2 chỉ từ bàn thứ nhất, khối 3 chỉ từ bàn thứ hai. Mỗi túi tự kể được mình đã xếp ra sao, nên chỉ được đếm một lần.
+
+Nhát cắt hỏng vì hai phần có chung một số nguyên tố. Kéo chỉ được cắt thành hai số lạ nhau, tức hai số không chung thừa số nguyên tố nào. Sách vở gọi đó là hai số nguyên tố cùng nhau.
+
+::: {.verse}
+**Cậu bé cầm kéo**
+
+| Mười hai bị cắt làm hai:
+|     Phần hai, phần sáu, đặt ngoài hai quầy.
+| Hai rằng: "Hai túi tôi đây!"
+|     Sáu rằng: "Bốn túi tôi bày cạnh bên!"
+| Cậu reo: "Tám ước, ghi lên!"
+|     Mười hai thở ngắn, than phiền: "Khoan ghi!
+| Bàn nào cũng có hai, thì
+|     Trộn vào một túi, biết gì của ai?
+| Cắt tôi, cắt giữa hai loài:
+|     Các hai đứng lại, ba ngoài phía kia."
 :::
 
-Thứ Ba, tấm bảng trong sảnh ghi *NGÀY 5.036*, và trước quầy thứ nhất là bà khách số 5.036.
+## Một quy tắc có tên
 
-Đó là một bà rất ngăn nắp. Tóc bà rẽ ngôi đúng chính giữa. Bà có hai cái túi giống hệt nhau, một cái đặt bên trái ghế, một cái bên phải. "Tôi chưa đến đây bao giờ," bà nói. "Tôi không muốn làm phiền ai đâu."
+Quầy nào cho phép cắt thành hai số lạ nhau thì câu hỏi của quầy ấy là một **hàm nhân tính**. Nếu gọi hàm là $f$, điều đó có nghĩa: $f(1)=1$, và
 
-"1 có chia hết bà không?" người thư ký hỏi.
+$$f(m\cdot n)=f(m)\cdot f(n)\quad\text{khi }m\text{ và }n\text{ lạ nhau.}$$
 
-"Thôi chết," Oliver nói.
+Hai số không lạ nhau thì đẳng thức ấy có thể hỏng. Số 4 có ba ước, trong khi $\tau(2)\cdot\tau(2)=4$. Có vài quầy cắt thế nào cũng được, kể cả giữa hai khối giống nhau. Đó là những **hàm hoàn toàn nhân tính**. Hàm giản dị nhất trong số ấy trả lại đúng số vừa đưa vào, tức là $f(n)=n$.
 
-Cậu đứng xếp hàng sau Alice và bấm ngón tay tính. "Hôm qua chú ấy hỏi được đến 3.118. Đến sáu giờ hôm nay thì cũng lại chừng ấy. Rồi đến quầy thứ hai, họ đòi tổng. Rồi quầy thứ ba nữa! Ở đấy họ hỏi *từng số một* xem có quen bà ấy không. Thêm năm nghìn câu hỏi. Thế bao giờ mới đến lượt mình?"
+## Những ngọn đèn trong bảng
 
-"Thứ Sáu," bà trưởng phòng thì thào. "Nếu ngày mai không ai đến."
+Còn quầy thứ ba, có cắt được không? Quầy này hỏi trong các đèn từ 1 đến 12 có bao nhiêu đèn là của số lạ với 12. Số của đèn ấy không được chia hết cho 2, cũng không được chia hết cho 3. Lần này Alice không treo đèn thành vòng. Cô bé đặt từng số vào một bảng, theo số dư khi chia cho 4 và số dư khi chia cho 3.
 
-"Thế mai ai đến ạ?" Alice hỏi.
+![Hình 3. Các số từ 1 đến 12, xếp theo hai số dư. Cột có nền xanh khi số dư ấy lạ với 4, hàng có nền cam khi số dư ấy lạ với 3. Đèn sáng ở chỗ cột xanh gặp hàng cam.](figs/03-vi.svg)
 
-"5.037."
+Có 12 số cho 12 ô, và không ô nào phải chứa hai số. Bởi nếu hai số nằm chung một ô thì hiệu của chúng chia hết cho 4 và cho 3, tức là chia hết cho 12, mà các số từ 1 đến 12 không cách nhau xa đến thế. Nhìn cột là biết một số có chẵn hay không, nhìn hàng là biết có chia hết cho 3 hay không. Các đèn sáng chính là chỗ 2 cột tốt giao với 2 hàng tốt, và $\varphi(12)=\varphi(4)\cdot\varphi(3)=2\cdot2=4$. Cái bảng ấy dùng được cho hai số lạ nhau $m$ và $n$ bất kỳ, với $m$ cột và $n$ hàng.
 
-Cả hàng im phăng phắc. Hôm nay hàng không dài. Sau bà khách là một chú bé đeo số 2 và một ông rất cao đeo số 2.518, rồi đến một cô bé nghiêm trang đeo số 4 và một bác lái đò đeo số 1.259. Cô bé bưng trà đứng cuối cùng. Không ai kêu ca. Họ chỉ đổi chân cho đỡ mỏi, mà đổi chân cũng rất khẽ.
+Ba con dấu cũng nhân được. Nếu trên mỗi bàn các khối đều khác nhau thì hai dấu nhân với nhau. Nếu một bàn có hai khối giống nhau thì số $0$ của bàn ấy làm cả tích bằng $0$, đúng như phải thế. Hàm $\mu$ là hàm nhân tính.
 
-"Không ai giúp bà ấy được ạ?" Alice hỏi.
+## Cắt đến khi không cắt được nữa
 
-"Hỏi thì được," bà trưởng phòng thì thào. "Nhưng ở đây chỉ ghi những gì đã đếm."
+Số 360 cắt được hai lần, và khi ấy mỗi va li chỉ còn một loại số nguyên tố: $360=8\cdot9\cdot5$. Đến đây kéo phải dừng. Thêm một nhát nữa là cắt vào giữa hai khối giống nhau.
 
-## Đi tắt cùng một chú bé
+![Hình 4. Va li của 360 chia làm ba phần. Trong mỗi hàng, ba đáp số nhẹ được nhân với nhau.](figs/04-vi.svg)
 
-"Bà cho cháu xem nhé?" Oliver nói với bà khách, rồi lật tấm thẻ của bà. *2 · 2 · 1259.*
+Như thế, muốn biết trọn một hàm nhân tính thì chỉ cần biết đáp số tại các **lũy thừa của số nguyên tố**: 2, 4, 8, ..., 3, 9, 27, ..., 5, 25, ... Phần còn lại chỉ là phép nhân. Mà với một lũy thừa như vậy thì câu hỏi nào cũng dễ, vì trong va li chỉ có một loại khối. Các ước của 8 là 1, 2, 4 và 8, tức là bốn ước. Các số lạ với 9 là mọi số từ 1 đến 9, cứ ba số lại bỏ một, nên $\varphi(9)=9-3=6$. Tương tự, $\varphi(8)=8-4$. Với số nguyên tố $p$ thì cứ $p$ số lại bỏ một, và ta được
 
-Cậu huýt sáo, và lập tức có tiếng "Suỵt!" từ bảy phía. Rồi cậu nhìn dọc theo hàng người, và mặt cậu cứ sáng dần lên.
+$$\varphi(p^a)=p^a-p^{a-1}.$$
 
-"Nhưng *các phần* của bà ấy đang đứng cả ở đây mà," cậu nói. "Alice xem này! Hai lần 2.518 là 5.036. Chú bé với ông kia! Mình chẳng cần hỏi bà ấy. Mình hỏi hai người kia, nhanh lắm, rồi ghép lại."
+Chỉ có tổng các ước là trông hơi vất vả. Phải cộng $1+2+4+8$ thật à? Bốn số thì cộng cũng được. Bốn mươi số thì mất toi cả buổi sáng. Alice vẽ cả hàng ra, gọi là $S$, rồi vẽ bên dưới hàng nhân đôi $2S$.
 
-Người thư ký thứ nhất là người cẩn thận. Nhưng chú cũng là người đang mệt. "Có số nào chia hết cháu không?" chú hỏi chú bé.
+![Hình 5. Hàng S và hàng đã nhân đôi 2S. Các khối màu xám có mặt ở cả hai hàng.](figs/05-vi.svg)
 
-"Số một ạ," chú bé nói. "Với cả cháu."
+Hàng nhân đôi gần như đúng hàng cũ. Chỉ mất số 1 ở đầu, và thêm số 16 ở cuối. Hiệu $2S-S$ là $16-1$, mà cũng chính là một hàng, nên $1+2+4+8=15$. Với số 3, ba hàng bớt một hàng còn hai hàng, nên $1+3+9$ bằng một nửa của $27-1$, tức là $13$. Với số nguyên tố $p$, lấy $p$ hàng rồi bớt đi một hàng. Phần còn lại là $p-1$ hàng, mà cũng bằng $p^{a+1}-1$:
 
-"Hai," người thư ký ghi.
+$$1+p+p^2+\cdots+p^a=\frac{p^{a+1}-1}{p-1}$$
 
-Ông 2.518 thì lâu hơn một chút. Ông là số chẵn nên chia đôi được, chia xong thì còn đúng con số của bác lái đò, mà số ấy thì chỉ có 1 và chính nó chia hết. "Một, hai, 1.259 và cả người tôi," ông nói từ trên cao. "Thế là bốn."
+## Hình chữ nhật
 
-"Mỗi số của chú bé thì lấy được với cả bốn số của ông ấy," Oliver nói. "Hai hàng, mỗi hàng bốn. Tám! Bà ấy có *tám* chiếc khuy. Xong. Mà chưa đến tám giờ mười."
+Tổng các ước cũng cắt được, và lý do thì có thể lát ngay trên sàn nhà bằng gạch. Bà trưởng phòng chọn vị khách 72, tức là $8\cdot9$. Alice kẻ một hình chữ nhật. Cạnh trên chia thành các đoạn 1, 2, 4 và 8, là các túi của 8. Cạnh trái chia thành 1, 3 và 9, là các túi của 9.
 
-"Tám cơ à," bà khách nói và ngồi thẳng lên. "Nhiều hơn tôi tưởng."
+![Hình 6. Mười hai ước của 72 là mười hai viên gạch. Số trên mỗi viên là diện tích của viên ấy. Hàng dưới cùng cao gấp 9 lần hàng trên cùng.](figs/06-vi.svg)
 
-Người thư ký đã chấm bút vào mực. Rồi chú lại đặt bút xuống. "Chỉ ghi những gì đã đếm," chú nói và thở dài. "Cháu cho chú xem tám số ấy đi."
+Mỗi viên gạch là một túi của 72, và diện tích đúng bằng số ghi trên túi. Tất cả các viên gộp lại là tổng các ước. Nhưng diện tích hình chữ nhật là cạnh này nhân cạnh kia, $15\cdot13=195$.
 
-Oliver viết chúng lên lề tờ báo, vì lúc ấy giáo sư đang không dùng đến.
+Các cạnh không nhất thiết phải chia theo chính những chiếc túi. Với mỗi túi $d$, Alice lấy đáp số của quầy thứ ba, tức là $\varphi(d)$. Với 1, 2, 4, 8 thì được 1, 1, 2, 4. Với 1, 3, 9 thì được 1, 2, 6. Viên gạch của ước $d$ có diện tích $\varphi(d)$, vì quầy thứ ba cho phép cắt. Và hai cạnh hóa ra dài 8 và 9.
 
-*1, 2, 1.259, 2.518. Nhân đôi lên: 2, 4, 2.518, 5.036.*
+![Hình 7. Vẫn mười hai ước ấy. Bây giờ các cạnh được chia theo các giá trị của φ, và cả hình chữ nhật có diện tích 72.](figs/07-vi.svg)
 
-Trước khi đọc tiếp, bạn thử nhìn danh sách này lâu hơn Oliver một chút. Có đúng là tám số không?
+Đếm số lạ của từng ước của 72 rồi cộng lại thì được đúng 72. Đây không phải chuyện tình cờ. Các túi của 8 góp $1+(2-1)+(4-2)+(8-4)$. Số 1 đầu tiên và $-1$ triệt tiêu nhau, 2 và $-2$ triệt tiêu nhau, 4 và $-4$ triệt tiêu nhau, chỉ còn lại 8. Lũy thừa của số nguyên tố khác cũng thế, rồi hình chữ nhật lo nốt phần còn lại. Với bất kỳ số $n$ nào, các giá trị $\varphi(d)$ tại mọi ước $d$ của $n$ có tổng bằng $n$. Với hàm nhân tính nào cũng lát được một hình chữ nhật như thế.
 
-## Hai số hai
+## Quầy nào cho cắt?
 
-"Trên có một số 2," Alice nói, "dưới cũng có một số 2."
+| Quầy | Cắt thành hai số lạ nhau | Cắt thành hai số bất kỳ |
+|---|---|---|
+| $\tau$, $\sigma$, $\varphi$, $\mu$ | nhân | có thể hỏng |
+| chính số ấy | nhân | nhân |
+| $\omega$, số loại | cộng | có thể hỏng |
+| $\Omega$, số khối | cộng | cộng |
 
-"Thì sao?"
+Hai cái chuông ở quầy thứ tư thì cộng. Trút hai va li lạ nhau vào nhau thì chuông reo hết phần người này rồi reo tiếp phần người kia.
 
-"Thì *vẫn là nó* chứ sao. Số 2.518 cũng có mặt hai lần." Cô gạch mỗi thứ một số. "Một, hai, bốn, 1.259, 2.518, 5.036. Bà ấy có sáu chiếc."
+Hàng người đợi bắt đầu nhúc nhích. Trên bàn các thư ký giờ có một danh sách đáp số tại lũy thừa của các số nguyên tố.
 
-"Sáu," bà khách nói, và lại ngồi như cũ.
+| Lũy thừa | Các túi | $\tau$ | $\sigma$ | $\varphi$ |
+|---:|---|---:|---:|---:|
+| 4 | 1, 2, 4 | 3 | 7 | 2 |
+| 8 | 1, 2, 4, 8 | 4 | 15 | 4 |
+| 9 | 1, 3, 9 | 3 | 13 | 6 |
+| 5 | 1, 5 | 2 | 6 | 4 |
+| 7 | 1, 7 | 2 | 8 | 6 |
 
-Oliver nhìn danh sách như thể vừa bị nó cắn. "Nhưng anh nhân rồi mà. Hai hàng, mỗi hàng bốn, là tám. *Đúng* chứ."
+Ai đến nữa cũng chỉ cần vài phép nhân với các số trong danh sách này. Khi 360 quay lại, người thư ký thấy trong sổ đã có 72 với tổng 195, và 5 với tổng 6. Ông viết 1170 mà không phải mở gì cả.
 
-"Hai hàng thì đúng. Nhưng chú bé có một số 2, mà trong ông kia cũng có một số 2." Alice lấy bút chì chỉ người nọ rồi chỉ người kia. "Ai cần một số 2 thì lấy của chú bé cũng được, lấy của ông kia cũng được. Anh đếm thành hai cách. Nhưng cầm trong tay rồi thì nó chỉ là số 2. Chẳng ai còn nhìn ra nó là của ai."
+## Con đường đã đi
 
-Chú bé ngước lên nhìn ông cao. Ông cao nhìn xuống. Đến lúc này hai người mới nghĩ ra là mình có họ với nhau.
+![Hình 8. Từ một nhát cắt trong số 12 đến quy tắc cho mọi số.](figs/08-vi.svg)
 
-![Hình 1. Hai cách tách số 5.036. Bên trái, hai phần có chung số 2, và có hai con số xuất hiện hai lần. Bên phải, con số nào cũng chỉ có mặt một lần.](figs/1-tables.svg)
+Năm giờ chiều, số 2520 lên tới quầy, tất còn ướt sũng. Số ấy được cắt thành 8, 9, 5 và 7, và xong việc trong một phút. Con vịt đi bộ về nhà. Oliver được phép treo cây kéo lên một chiếc đinh trong phòng, và cạnh chiếc đinh có tấm thẻ:
 
-"Thế thì đường tắt hỏng rồi," Oliver nói.
+::: {.verse}
+**Cách dùng cây kéo này**
 
-"Hỏng đường này thôi. Hai phần không được có gì chung." Alice quay lại. Cô nói câu ấy mà chưa kịp nghĩ. Bây giờ cô nhìn sang quầy thứ ba, phía trên có dòng chữ: *Phía dưới bạn có bao nhiêu số là người lạ với bạn?*
-
-"Người lạ!" cô kêu to đến nỗi lọ mực rung lên. "Thì ra để làm việc này! Phải cắt bà ấy thế nào cho hai phần là *người lạ*. Hai số hai phải ở cùng nhau. Bạn số 4 ơi, bạn lên đây với!"
-
-Cô bé nghiêm trang bước lên. Bác lái đò đi ngay phía sau, vì bác hiểu là sắp đến lượt mình.
-
-"Một, hai và bốn," cô bé nói. "Ba ạ."
-
-"Một và 1.259," bác lái đò nói. "Hai."
-
-"Ba nhân hai là *sáu*," Alice nói. Cô viết chúng thành ba hàng ngắn. Một và 1.259. Hai và 2.518. Bốn và 5.036. Cô tìm xem có số nào hai lần, và chẳng có số nào. "Trong bạn ấy chỉ toàn số hai. Trong bác ấy không có lấy một số hai. Nên nhìn vào số nào cũng biết phần nào lấy của bạn ấy, phần nào lấy của bác ấy. Không lẫn vào đâu được."
-
-"Nhưng như vậy đã đủ hết chưa?" người thư ký hỏi.
-
-"Còn thiếu gì được ạ? Số nào chia hết 5.036 thì cũng làm bằng những thứ của bà ấy. Nó lấy không số hai nào, hoặc một, hoặc cả hai. Rồi nó lấy 1.259 hoặc không. Trong túi có còn gì khác đâu ạ."
-
-Người thư ký nhìn ba hàng số. Chú nhìn bà khách. Rồi chú viết số 6, và đó là con số đầu tiên từ lúc tám giờ.
-
-## Hàng người bắt đầu đi
-
-Sau đó thì mọi việc rất nhanh.
-
-"Cả quầy cô nữa chứ?" cô thư ký thứ hai hỏi. "Có điều cô cần tổng, chứ không cần bao nhiêu."
-
-"Một với hai với bốn là bảy ạ," Oliver nói, cậu đã nguôi rồi. "Còn hàng của bác ấy cộng lại là 1.260. Vậy hàng thứ nhất được 1.260, hàng thứ hai gấp đôi, hàng thứ ba gấp bốn. Bảy lần 1.260!"
-
-"8.820," cô thư ký nói. Khoản này thì cô giỏi.
-
-Ở quầy thứ ba thì khó hơn một chút, vì ở đấy người ta không hỏi ước mà hỏi người lạ. "Bạn số 4 có hai người lạ, là số 1 và số 3," Alice nói. "Bác lái đò chẳng quen ai ngoài mình, nên bác ấy có 1.258 người lạ. Có lẽ là hai lần số ấy ạ."
-
-"*Có lẽ* thì cô không ghi," cô thư ký đeo kính nói. Cô thử với những số nhỏ, với 3 và 4, với 5 và 4, rồi 9 và 4. Lần nào cũng đúng. Cô đặt bút xuống, và nhìn là biết từ giờ đến lúc tìm được chứng minh thì cô sẽ không ngủ. Nhưng cô vẫn ghi 2.516, bằng bút chì.
-
-"Sáu, 8.820, 2.516, và hai số nguyên tố khác nhau," bà khách nói khi xong việc. Bà cất tất cả vào túi bên trái, nhìn túi bên phải, rồi chuyển sang đó một chiếc găng tay. "Mà chưa đến chín rưỡi. Tôi còn mang theo cả bánh mì đây này."
-
-Giáo sư nhìn qua mép tờ báo đã một lúc lâu. "Thế còn người không cắt được thì các cháu làm thế nào?" ông hỏi. "Ông nói cô bé số 4 ấy."
-
-"Bạn ấy thì không cắt được ạ," Alice nói. "Toàn số hai. Trong đó không có ai lạ ai."
-
-"Phải hỏi thẳng bạn ấy ạ," Oliver nói. "Nhưng dễ thôi! Chỉ có một loại khuy. Mình lấy không chiếc nào, hoặc một, hoặc hai. Bao giờ cũng *hơn* số khuy một đơn vị, vì còn cách không lấy." Cậu nghĩ thêm. "Số tám thì được bốn. Một, hai, bốn, tám. Còn cháu có hai số mười chín, nên được ba. Cũng đúng luôn!"
-
-"Ồ," có tiếng ai phía sau.
-
-Đó là ông cụ 360. Cụ đứng đấy với tấm thẻ đã lật ngược, tay đưa ra xa một chút như khi người ta đọc chữ nhỏ. "Hai, hai, hai," cụ nói. "Đó là một loại. Vậy loại ấy tôi có bốn cách?"
-
-"Với hai số ba nữa ạ," Alice nói. "Loại ấy ba cách. Còn số năm thì lấy hoặc không. Hai cách."
-
-"Bốn nhân ba," ông cụ nói chậm rãi, "nhân hai."
-
-Không ai nói hộ cụ.
-
-"*Thì ra* chúng ở đấy," cụ nói. Cụ nhìn xuống chiếc áo ghi lê. Bảy mươi năm nay sáng nào cụ cũng cài nó. "Thế mà tôi cứ tưởng người ta khâu bừa cho tôi từng ấy chiếc."
-
-![Hình 2. Hai mươi tư chiếc khuy của 360 trên hai tấm bảng. Sang phải thì thêm một số hai, xuống dưới thì thêm một số ba, còn bảng thứ hai có thêm số năm.](figs/2-boards.svg)
-
-::: {.play #strange-parts}
-![](figs/play-still.svg)
-
-**Cắt giữa hai người lạ.** Bạn chọn một số rồi cắt nó thành hai phần. Bảng cho thấy kết quả khi nhân từng ước của phần này với từng ước của phần kia. Nếu có số nào xuất hiện hai lần thì hai phần không phải người lạ. Cách cắt nào tốt, và số nào không cắt được? Nếu chơi trên giấy, bạn viết các ước của phần này bên trái, các ước của phần kia lên trên, rồi điền vào bảng.
+| Anh em cùng một số,
+| Xin đừng cắt lìa nhau.
+| Hai loại không quen biết
+| Thì cắt, chẳng ai đau.
+|
+| Hỏi bên này, bên nọ,
+| Rồi nhân lại là xong:
+| Mỗi túi đi một lượt,
+| Chẳng sót, cũng chẳng chồng.
+|
+| Riêng hai chuông thì cộng,
+| Nhân vào là sai rồi.
+| Xong việc, treo lên đó,
+| Kéo cũng cần nghỉ ngơi.
 :::
+
+Trên quầy thứ hai còn sót một tờ giấy của ngày hôm ấy. Đó là tờ của vị khách 28, đã được cắt thành 4 và 7, và trên tờ giấy ghi $7\cdot8=56$. Người thư ký nhìn lại lần nữa. 56 đúng bằng hai lần 28. Một trong các ước của 28 là chính 28, nên tất cả các ước còn lại, $1+2+4+7+14$, cũng phải cộng lại thành 28. Một con số có thể bằng chính tổng của mình được sao?
 
 ## Bí mật toán học
 
-Một hàm $f$ trên các số nguyên dương gọi là **hàm nhân tính** nếu $f(1)=1$ và
+> **Định nghĩa.** Hàm số học $f$ là **hàm nhân tính** nếu $f(1)=1$ và $f(mn)=f(m)f(n)$ mỗi khi $\gcd(m,n)=1$. Hàm $f$ là **hoàn toàn nhân tính** nếu $f(1)=1$ và đẳng thức ấy đúng với mọi $m$ và $n$.
+>
+> **Chỉ cần lũy thừa của số nguyên tố.** Nếu $n=p_1^{a_1}\cdots p_r^{a_r}$ với các số nguyên tố khác nhau thì $f(n)=f(p_1^{a_1})\cdots f(p_r^{a_r})$.
+>
+> **Ước của một tích.** Nếu $\gcd(m,n)=1$, mỗi ước của $mn$ viết được theo đúng một cách thành $d_1d_2$ với $d_1\mid m$ và $d_2\mid n$.
+>
+> **Lấy tổng vẫn nhân tính.** Nếu $f$ là hàm nhân tính thì $F(n)=\displaystyle\sum_{d\mid n}f(d)$ cũng thế.
+>
+> **Giá trị.** $\tau(p^a)=a+1$, $\ \sigma(p^a)=\dfrac{p^{a+1}-1}{p-1}$, $\ \varphi(p^a)=p^a-p^{a-1}$ với $a\ge1$.
+>
+> **Tổng các giá trị của $\varphi$.** $\displaystyle\sum_{d\mid n}\varphi(d)=n$.
 
-$$f(ab)=f(a)\,f(b)\quad\text{khi } \gcd(a,b)=1.$$
+Cách đọc: $\gcd(m,n)$ là ước chung lớn nhất, và $\gcd(m,n)=1$ nghĩa là $m$ và $n$ nguyên tố cùng nhau, hay lạ nhau. Lúc nào cũng cắt được $n=1\cdot n$, nên $f(n)=f(1)f(n)$, và vì thế $f(1)$ phải bằng 1. Hàm $\lambda$ hoàn toàn nhân tính, còn $\Lambda$ không phải hàm nhân tính. Lũy thừa $p^a$ là chiếc va li có $a$ khối $p$. Chữ $F$ hoa là hàm mới, cộng các đáp số của hàm cũ $f$ theo mọi ước $d$ của $n$.
 
-**Vì sao chỉ với người lạ.** Nếu $\gcd(a,b)=1$ thì mỗi ước của $ab$ viết được thành $d\cdot e$ với $d\mid a$ và $e\mid b$, và chỉ có một cách viết, vì mỗi thừa số nguyên tố của nó thuộc về $a$ hoặc thuộc về $b$. Vậy các ước của $ab$ xếp vừa một cái bảng, không số nào trùng. Đếm chúng thì được $\tau(ab)=\tau(a)\tau(b)$, còn cộng từng hàng thì được $\sigma(ab)=\sigma(a)\sigma(b)$. Nếu có một số nguyên tố chia hết cả hai thì có số bị đếm hai lần: $\tau(2)\tau(2)=4$, nhưng $\tau(4)=3$.
+## Sổ tay của Alice
 
-**Một loại khuy.** Các ước của $p^k$ là $1,p,p^2,\dots,p^k$. Vậy $\tau(p^k)=k+1$. Với $n=p_1^{k_1}\cdots p_r^{k_r}$, ta suy ra
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm nhân tính | Mỗi bàn góp một túi | Ghép đáp số lớn từ các đáp số nhỏ |
+| Hai phần lạ nhau | Khối 2 đến từ hai bàn | Biết chỗ nào được cắt |
+| Lũy thừa của số nguyên tố | Va li chỉ có một loại khối | Những đáp số duy nhất phải tính |
+| Tổng một hàng | Hàng ban đầu và hàng nhân đôi | Cộng $1+p+\cdots+p^a$ trong một lần |
+| Tổng theo các ước | Hình chữ nhật lát gạch | Tạo hàm nhân tính mới |
+| $\sum\varphi(d)=n$ | Hai cạnh 8 và 9 | Kiểm tra một danh sách số lạ |
 
-$$\tau(n)=(k_1+1)\cdots(k_r+1),\qquad \sigma(n)=(1+p_1+\dots+p_1^{k_1})\cdots(1+p_r+\dots+p_r^{k_r}).$$
+## Thử nghĩ xem
 
-Với $360=2^3\cdot3^2\cdot5$ thì $\tau=4\cdot3\cdot2=24$ và $\sigma=15\cdot13\cdot6=1170$. Hàm $\varphi$ cũng nhân tính, nhờ hai mặt số trong truyện 1.4: $\varphi(360)=4\cdot6\cdot4=96$. Hàm $\mu$ cũng vậy.
+1. Từ hai va li nhẹ, hãy tìm xem $200=8\cdot25$ có bao nhiêu ước, tổng các ước là bao nhiêu, và có bao nhiêu số lạ với 200.
+2. Oliver cắt $36=6\cdot6$ rồi bảo 36 có $4\cdot4=16$ ước. Cắt thế nào mới đúng, và đáp số là bao nhiêu?
+3. Một người thư ký mới viết cho mỗi vị khách tích của các số 2, trong va li có bao nhiêu loại số nguyên tố thì lấy bấy nhiêu số 2. Vậy 1 nhận 1, 12 nhận 4 và 30 nhận 8. Ở quầy này có được cắt thành hai số lạ nhau không? Có được cắt ở mọi chỗ không?
 
-![Hình 3. Tổng của số 12 vẽ thành hình chữ nhật. Hình dài bảy, cao bốn, và mỗi ước của 12 là một mảnh.](figs/3-sum.svg)
-
-## Thử tại nhà: mỗi số một vạch
-
-Viết các số từ 1 đến 30 thành một hàng. Gạch một vạch dưới mỗi số, rồi một vạch dưới mỗi số thứ hai, rồi dưới mỗi số thứ ba, cứ thế cho đến 30. Cuối cùng, đếm số vạch dưới từng số. Đó là số khuy của nó, mà bạn chẳng phải chia lần nào. Nhìn hai số đứng cạnh nhau như 8 và 9. Chúng luôn là người lạ. Vậy bạn được nhân số vạch của chúng, và biết 72 có bao nhiêu vạch mà không phải viết xa đến thế.
-
-## Câu đố
-
-1. Số 72 có bao nhiêu ước, và chúng cộng lại được bao nhiêu?
-2. Giáo sư đeo thẻ 1.000. Áo ghi lê của ông sẽ có bao nhiêu khuy? Tổng là bao nhiêu?
-3. Ai có đúng năm chiếc khuy? Bạn tìm hai số đầu tiên. Từ đó làm sao tìm ra người có mười chiếc?
-
-::: answers
-**1.** Cắt thành 8 và 9. Có 4 nhân 3, tức là 12 ước, và chúng cộng lại được 15 nhân 13, là 195. **2.** 8 và 125: 4 nhân 4 là 16. Tổng là 15 nhân 156, là 2.340. **3.** Năm là bốn cộng một, vậy đó là một số nguyên tố lấy bốn lần: 16 và 81. Đặt thêm bên cạnh một người lạ có hai khuy, tức là một số nguyên tố mới, thì được mười. Số bé nhất là 16 nhân 3, là 48.
+::: {.answers}
+**Lời giải.** 1. Với 8, ba đáp số là 4, 15 và 4. Với 25, ba đáp số là 3, $1+5+25=31$ và $25-5=20$. Vậy 200 có 12 ước, tổng các ước là $15\cdot31=465$, và có 80 số lạ với 200. 2. $36=4\cdot9$, và $3\cdot3=9$ ước. Với cách cắt $6\cdot6$, bàn nào cũng có 2 và có 3. 3. Cắt thành hai số lạ nhau thì được: số loại cộng lại, nên các số 2 nhân với nhau. Ở mọi chỗ thì không: 4 chỉ có một loại nên nhận 2, còn $2\cdot2$ lại cho 4.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Alice gặp may với các phần. Tấm thẻ 5.036 đã có sẵn dòng chữ ở mặt sau, nghĩa là trước đó đã có ai tách con số ra rồi. Với một số nhỏ như thế thì chỉ mất một lát. Còn nếu con số dài hàng trăm chữ số mà không ai cho bạn biết các phần, thì quy tắc vẫn đúng, chỉ có điều nó chẳng giúp được gì. Cả bác lái đò 1.259 cũng phải có người kiểm tra: người ta thử mọi số nguyên tố cho đến 35.
+**Một lập phương và các ước nhỏ hơn.** Ngày 3 tháng 1 năm 1657, Pierre de Fermat ra một bài toán cho các nhà toán học khác. Hãy tìm một số lập phương mà cộng thêm mọi ước nhỏ hơn của nó thì thành một số chính phương. Ông cho ví dụ $7^3=343$: tổng $1+7+49+343$ là $400=20^2$. Thoạt đầu John Wallis trả lời rằng số 1 là được. Frenicle sửng sốt vì những người có kinh nghiệm mà lại đem số 1 ra làm lời giải, đã thế còn đến lần thứ ba. Khi ấy Wallis mới bắt tay vào việc. Ông lập bảng tổng các ước cho lập phương của từng số nguyên tố dưới 100, rồi tìm trong đó những tích là số chính phương. Làm được vậy là nhờ tổng các ước cho phép cắt thành hai số lạ nhau.
 
-## Trên bến tàu
-
-Đến trưa thì hết hàng. Trong nhà không ai nhớ đã có lần nào như thế. Người thư ký thứ nhất tháo đôi ống tay áo ra và ngắm hai bàn tay mình. Hai cô thư ký thứ hai và thứ ba rủ nhau đi dạo, đúng một vòng quanh nhà.
-
-Tờ khai của Alice chỉ mất bốn phút. *Hai, hai, ba.* Hai số hai ở cùng nhau, nên ba nhân hai được 6. Bảy nhân bốn được 28. Hai nhân hai người lạ được 4. Hai số nguyên tố khác nhau. Cô thổi cho khô mực. Bảy dòng đã xong bốn, mà mới là thứ Ba!
-
-"*Trừ*," có người nói sau lưng cô. Đó là người thư ký thứ sáu. Bác lái đò đứng trước mặt ông, và vì bác mà ông mở hẳn một mắt. Rồi ông trông thấy cô bé số 4. "Không gì cả," ông nói và nhắm mắt lại.
-
-::: verse
-| Hỏi từng phần, lấy nhân vào,
-| là khi hai phía chưa chào nhau đâu.
-| Nếu chung một bạn từ lâu,
-| người kia bị đếm hai đầu thành hai.
-:::
-
-"Giá mà được tám thì thích," bà 5.036 nói khi chào mọi người ở bậc thềm. "Nhưng sáu cũng tốt. Chia đều được." Bà xách mỗi tay một túi và đi xuống đồi, đúng giữa lòng đường.
-
-Sáu giờ, Alice áp tai vào cánh cửa chớp. Thứ Ba không quả đồi nào có chuông, cô biết thế từ cuốn sổ. Cô chỉ muốn nghe xem khi không có gì để nghe thì tiếng nó ra sao. Nghe vẫn y như hôm qua.
-
-Khi cô quay vào sảnh lấy mũ thì trời đã gần tối. Tiếp theo là dòng năm. Quầy thứ năm có hai cửa sổ. Cửa bên trái đề SỐ CHẴN, và người thư ký đã về nhà. Cửa bên phải đề SỐ LẺ. Hôm qua ở đó không có đèn, cả ngày hôm nay cũng không.
-
-Bây giờ có một ngọn đèn đang cháy. Sau ngọn đèn là một bà mặc áo ngày lễ, tay cầm bút, và bà nhìn qua Alice, về phía Oliver và tấm thẻ trên ngực cậu.
-
-"361," bà nói, giọng hơi khàn như lâu ngày không dùng. "Cháu có rảnh một lát không?"
-
-![Hình 4. Cửa sổ dành cho số lẻ. Lần đầu tiên sau mười tám năm, ở đó có đèn.](figs/4-window.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Ai có sáu mươi ước?**
-
-Năm 1644, tu sĩ Marin Mersenne hỏi trong một cuốn sách: số nào có đúng 60 ước? Ông không mò. Ông bắt đầu từ cuối: 60 là 2 nhân 2 nhân 3 nhân 5. Ông bớt mỗi số đi một, và thế là biết mỗi số nguyên tố phải có mặt mấy lần: một lần, một lần, hai lần và bốn lần. Con số lớn nhất dành cho số nguyên tố bé nhất. Vậy ông lấy bốn số hai, hai số ba, một số năm, một số bảy, và được 5.040. Ông nói thêm rằng nếu ai muốn nhiều ước hơn hẳn thì cũng không khó hơn.
-
-*Nguồn: Leonard Eugene Dickson, "History of the Theory of Numbers", tập 1, Carnegie Institution, 1919, chương 2.*
-:::
-
-::: card
-**Có người đã nhầm · Câu trả lời ngắn quá**
-
-Tháng 1 năm 1657, Pierre de Fermat ra một bài toán cho các nhà toán học châu Âu. Hãy tìm một số lập phương mà cộng thêm các ước bé hơn của nó thì thành số chính phương. Ông cho sẵn một số: 343 là 7 nhân 7 nhân 7, cộng với 1, 7 và 49 thì được 400, tức là 20 nhân 20. John Wallis ở nước Anh trả lời rằng số 1 là nghiệm. Đúng, nhưng Fermat không hỏi thế. Khi số 1 được gửi đến lần thứ ba, Frenicle ở Pháp viết rằng ông lấy làm lạ. Sau đó Wallis lập bảng các tổng theo từng số nguyên tố rồi nhân lại. Nhờ thế ông tìm ra những số lập phương dài nhiều chữ số.
-
-*Nguồn: Leonard Eugene Dickson, "History of the Theory of Numbers", tập 1, Carnegie Institution, 1919, chương 2.*
-:::
-
-::: links
-**Truyện sau:** 5.3, *Những con số bằng chính tổng của mình*, nơi một cửa sổ treo bốn bức hình, còn cửa sổ kia treo một cái khung trống.
-
-**Quay lại:** T1 1.4, *Hai mặt số nhỏ, một mặt số lớn*, nơi hai mặt số cũng là người lạ, và 5.1, *Vị khách số 360*, nơi chưa ai biết hai mươi tư chiếc khuy nằm ở đâu.
-
-**Bưu thiếp từ ga P1** (Xác suất): *"Alice thân mến, con xúc xắc và đồng xu là người lạ. Vậy chúng tôi nhân cơ hội của chúng với nhau, lần nào cũng đúng. Với hai con xúc xắc buộc chung một sợi dây thì lần nào cũng sai. Edmund & Sons, chi nhánh Xúc Xắc."*
-
-**Trong Math3 Handbook:** T1, mục 5.2, định nghĩa `def:arf-multiplicative`, bổ đề `lem:arf-divisor-split`, định lý `thm:arf-multiplicative-sum`, mệnh đề `prop:arf-tau-sigma-formulas` và chỗ dễ nhầm `pit:arf-coprime-needed`.
-:::
+*Nguồn: L. E. Dickson, "History of the Theory of Numbers", tập 1, 1919, chương II, trang 54 và 55.*

@@ -1,276 +1,174 @@
 ---
 title: Bớt quá tay thì trả lại
+form: 2
+quote: "Chúng tôi là âm mười hai tấm, và chúng tôi muốn được ngồi cạnh nhau."
+by: "Một nhóm thẻ không hề có trong ngăn kéo"
 ---
 
-::: sofar
-**Chuyện đã qua.** Quyển sổ bị mất đã được viết lại và đứng trên giá, còn bảy dòng trong tờ khai của Alice đều đã điền xong. Chỉ thiếu con dấu. Nó treo bằng một sợi dây ở trong sảnh, sát trên trần, và đến sáu giờ thì hạ xuống, nếu sổ sách của ngày hôm ấy khớp. Sau đó phòng hồ sơ đóng cửa nghỉ hè. Hôm nay là thứ Bảy, ngày làm việc thứ 5.040, và sáu mươi vị khách đang đến.
+Trong gói hàng gửi từ Thành phố Những Cây Cầu có một ngăn kéo, ba chiếc vành gỗ và bốn trang xin lỗi. Trang thứ nhất, anh thư ký giải thích rằng mình chẳng làm gì sai. Trang thứ hai, anh giải thích rằng mình không cố ý. Đến trang thứ ba mới thấy chuyện gì đã xảy ra.
+
+Ngăn kéo có 360 tấm thẻ, ghi các số từ 1 đến 360. Anh thư ký phải tìm xem có bao nhiêu số lạ với 360, tức là không có chung số nguyên tố nào với 360. Trong va li của 360 có các số nguyên tố 2, 3 và 5, nên anh làm cho mỗi số một chiếc vành. Thẻ nào chia hết cho 2 thì vào vành số 2, với số 3 và số 5 cũng vậy. Cứ hai tấm có một tấm của số 2, ba tấm có một tấm của số 3, năm tấm có một tấm của số 5. Anh ghi: lấy ra 180, lấy ra 120, lấy ra 72. Rồi anh cộng lại, được 372. Anh đã lấy 372 tấm thẻ ra khỏi một ngăn kéo chỉ có 360 tấm, và đã ký tên bên dưới.
+
+![Hình 1. Những gì anh thư ký đã ghi. Ba chồng thẻ nối lại dài hơn cả ngăn kéo.](figs/01-vi.svg)
+
+"Vậy là anh ấy nợ ngăn kéo mười hai tấm," Oliver nói, rồi cậu xếp mười hai chỗ trống trên bàn, phòng khi các tấm ấy đến.
+
+Alice kéo ngăn kéo ra. Bên trong không hề trống, và trông cũng không giống như đang có ai nợ nần gì. Cô bé đếm những tấm thẻ không bị vành nào gọi, và được 96 tấm. Ba con số đều đúng mà kết quả là $-12$, còn sự thật là 96. Ai đã lẳng lặng trả lại 108 tấm thẻ?
+
+## Ngăn kéo ba mươi tấm
+
+Alice lấy ba mươi tấm thẻ đầu tiên. Thế là đủ, vì qua số 30 thì mọi chuyện lặp lại từ đầu. Thẻ 31 nằm trong cùng những vành với thẻ 1, tức là không vành nào, còn thẻ 36 thì giống thẻ 6. Ngăn kéo lớn chẳng qua là mười hai ngăn kéo nhỏ nối đuôi nhau.
+
+Trong ngăn kéo nhỏ, số 2 gọi 15 tấm, số 3 gọi 10 tấm, số 5 gọi 6 tấm. Có 30 tấm mà gọi tới 31 lần, thừa một. Mười hai ngăn kéo nhỏ thì thừa mười hai, đúng bằng số khách mà Oliver đã dọn chỗ.
+
+Alice đặt ba chiếc vành xuống sàn cho gối lên nhau, rồi xếp từng tấm thẻ vào đúng chỗ.
+
+![Hình 2. Các thẻ từ 1 đến 30 trong ba chiếc vành. Thẻ 6 nằm trong hai vành, còn thẻ 30 nằm trong cả ba.](figs/02-vi.svg)
+
+Trên sàn chỉ có một tấm thẻ mang số 6. Nhưng anh thư ký đã ghi tấm ấy một lần cùng các bội của 2, rồi một lần nữa cùng các bội của 3. Anh đã đếm số lần gọi, mà có những tấm bị gọi hơn một lần.
+
+Cách chữa thì ta đã biết từ hôm có chuỗi toàn hạt xanh: đã bớt hai lần thì trả lại một lần. Số 2 và số 3 cùng gọi các bội của 6, có 5 tấm. Số 2 và số 5 cùng gọi các bội của 10, có 3 tấm. Số 3 và số 5 cùng gọi 15 và 30, có 2 tấm. Phải trả lại 10 tấm, và $30-31+10=9$.
+
+Nhưng nằm ngoài các vành là 1, 7, 11, 13, 17, 19, 23 và 29, cả thảy tám tấm. Giờ lại thừa ra một tấm. Đó là tấm nào?
+
+## Hỏi từng tấm thẻ một
+
+Hãy cầm một tấm lên và xem mỗi lượt đã làm gì với tấm ấy. Lúc đầu thẻ nằm trong ngăn kéo và được tính là 1. Cứ một vành có chứa thẻ thì thẻ bị bớt một lần. Cứ một cặp vành cùng chứa thẻ thì thẻ được trả lại một lần.
+
+| Thẻ | Nằm trong các vành | Tổng đến lúc này | Còn lại |
+|---:|:---:|:---:|---:|
+| 7 | không vành nào | $1$ | 1 |
+| 4 | 2 | $1-1$ | 0 |
+| 6 | 2, 3 | $1-2+1$ | 0 |
+| 30 | 2, 3, 5 | $1-3+3$ | 1 |
+
+Tấm thứ chín chính là thẻ 30. Thẻ này nằm trong ba vành, mà từ ba vành thì chọn được ba cặp: 2 với 3, 2 với 5, 3 với 5. Thẻ ra đi ba lần, trở về ba lần, nên lại nằm trong ngăn kéo. Phải thêm một lượt nữa. Những thẻ nằm trong cả ba vành thì bớt đi lần nữa, và trong ngăn kéo nhỏ chỉ có mỗi tấm 30. Tổng của thẻ 30 bây giờ là $1-3+3-1=0$, còn của ngăn kéo là $30-31+10-1=8$.
+
+![Hình 3. Tổng của bốn tấm thẻ sau mỗi lượt. Thẻ 30 xuống tận −2 rồi mới nằm yên ở 0.](figs/03-vi.svg)
+
+::: {.verse}
+**Lời than của thẻ Ba Mươi**
+
+| Một mình bị gọi ba lần,
+|     Đi ra ba lượt, đôi chân rã rời.
+| Trả về cũng đủ ba nơi,
+|     Quay vào ba bận, lại ngồi trong ngăn.
+| Cả ba vành gỗ ân cần
+|     Cùng kêu một tiếng, tôi dần bước ra.
+| Đi về bảy lượt thật thà,
+|     Cộng rồi trừ hết, tôi là số không.
 :::
 
-Chín giờ sáng, hàng người đã dài xuống tận cối xay.
+Ngăn kéo lớn cũng đi đúng con đường ấy. Các cặp vành gọi $60+36+24=120$ tấm, còn cả ba vành cùng gọi thì cứ ba mươi tấm có một, tức là 12:
 
-Họ nối nhau đi lên đồi, ai cũng đeo thẻ. Số 2 là một cậu bé, và cậu dắt tay cô bé số 4 để cô bé khỏi lạc. Số 7 đang sổ mũi. Cô bé bưng trà bê khay đứng ở cửa và đếm.
+$$360-372+120-12=96$$
 
-Cuối hàng là một bà cụ cao, mặc áo choàng dài chấm đất. Áo cài khuy từ trên xuống dưới, thành hai hàng. Thẻ của bà ghi *5.040.*
+Ba con số của anh thư ký vốn đúng cả. Anh chỉ dừng tay quá sớm. Cách đếm này gọi là **nguyên lý bù trừ**: bớt đi, trả lại, rồi lại bớt đi, cho đến khi không còn cách nào chọn thêm vành nữa.
 
-Ông cụ mặc áo gi-lê đứng dậy khỏi ghế dài. "Sáu mươi," ông nói. "Sáu mươi cái khuy." Ông nhìn xuống hai mươi tư cái khuy của mình và hóp bụng lại.
+## Vì sao lúc nào cũng khớp
 
-Sau lưng bà còn một người nữa. Ông này không đeo thẻ. Ông cắp một cái cặp, và đội một cái mũ quá sang so với thời tiết. "Tôi không phải khách," ông nói. "Tôi đi công vụ."
+Nếu có một trăm vành thì sao? Thử thì không xuể. Phải có một lý do.
 
-Đó là ông thư ký tòa thị chính của Thành phố của những cây cầu, và ông mang theo một lá thư. Thư ký thay thị trưởng, hiện đang đi dạo. "Ở chỗ chúng tôi có hai người thư ký cùng đếm một cái bảng, và mười một năm nay họ khớp nhau được một lần. Nghe nói ở đây thì *ngày nào* cũng khớp. Tôi được cử đến xem người ta làm thế nào."
+Hãy nhìn lại thẻ 30. Trong tổng của thẻ này, mỗi cách chọn vài vành chứa thẻ góp một số hạng, còn số 1 lúc đầu ứng với cách không chọn vành nào. Số vành được chọn là chẵn thì số hạng là $+1$, là lẻ thì số hạng là $-1$. Bây giờ cứ để thẻ tự chọn một vành yêu thích, chẳng hạn vành số 2. Hàng trên, ta bày những cách chọn không có vành yêu thích. Bên dưới mỗi cách, ta bày chính cách chọn ấy có thêm vành yêu thích.
 
-"Xin nói khẽ thôi," bà trưởng phòng thì thầm và lấy cho ông một cái ghế.
+![Hình 4. Tám cách chọn vành cho thẻ 30. Ở mỗi cặp, cách chọn bên dưới có thêm vành số 2 nên mang dấu ngược lại.](figs/04-vi.svg)
 
-Alice ngước lên. Ngay trên cái ghế, tít trên cao, giữa hai thanh xà, là con dấu. Nó to bằng một ổ bánh mì. Sợi dây vắt qua một cái móc, chạy xuống theo tường, rồi chui vào quyển sổ của ngày hôm nay như một dải đánh dấu trang. "Làm sao nó biết được ạ?" cô hỏi.
+Thêm một vành thì chẵn hóa lẻ, lẻ hóa chẵn. Vì thế cặp nào cũng có một dấu cộng và một dấu trừ, cộng lại bằng 0, và không cách chọn nào lẻ đôi. Hóa ra chỉ cần chừng này: có một vành chứa tấm thẻ, để làm vành yêu thích. Các vành khác nhiều hay ít cũng không sao.
 
-"Tôi gập sổ lại," bà trưởng phòng thì thầm. "Nếu khớp thì sợi dây buông ra. Nếu không khớp thì chúng tôi vẫn đóng cửa. Đến tận mùa thu."
+Còn một tấm như thẻ 7, chẳng nằm trong vành nào? Thẻ ấy không có vành yêu thích. Với thẻ 7 chỉ có đúng một cách chọn, cách lúc đầu, mang dấu cộng, và không ai lấy dấu cộng ấy đi. Vậy thẻ nào nằm trong vành thì được tính là 0, thẻ nào nằm ngoài thì được tính là 1, và cả tổng đúng bằng số thẻ nằm ngoài. Nhưng phải đi cho hết các lượt, vì dừng giữa chừng thì có những cặp bị xé lẻ.
 
-![Hình 1. Thứ Bảy, chín giờ sáng. Sáu mươi vị khách đang đến, và treo trên đầu tất cả là con dấu.](figs/1-queue.svg)
+## Những con dấu cũ ở một chỗ mới
 
-## Ba người thư ký, một ngăn kéo
+Ở quầy thứ năm, ta đã bày các túi của 30 thành đúng những cặp ấy, một hàng không có khối 2, một hàng có. Một cách chọn vành chính là một chiếc túi đựng những số nguyên tố ấy. Hãy nhân chúng với nhau và gọi tích là $d$. Một tấm thẻ nằm trong tất cả các vành được chọn khi thẻ chia hết cho $d$, mà trong ngăn kéo thì cứ $d$ tấm có một tấm như vậy, nên có $360/d$ tấm. Còn dấu, cộng khi có chẵn số nguyên tố và trừ khi có lẻ, chính là con dấu $\mu(d)$.
 
-Mọi việc trôi chảy hơn ai cũng tưởng. Chẳng ai còn thử hết các số từ 1 trở lên nữa. Họ hỏi từng phần rồi nhân lại, và đến bốn giờ chiều thì chỉ còn đúng một cái thẻ.
+| Số vành được chọn | Tích $d$ | Con dấu $\mu(d)$ | Số thẻ $360/d$ |
+|:---|:---:|:---:|---:|
+| không vành nào | 1 | cộng | 360 |
+| một | 2, 3, 5 | trừ | 180, 120, 72 |
+| hai | 6, 10, 15 | cộng | 60, 36, 24 |
+| ba | 30 | trừ | 12 |
 
-Đó là ông cụ. Ông đã nhường cho mọi người lên trước. "Hôm nay là ngày của ông," ông nói. "Ông muốn nó dài thêm một chút."
+Vậy số các số lạ của $n$, mà quầy thứ ba vẫn đếm bằng đèn, là
 
-Và vì là ngày của ông nên cái gì cũng phải làm mới từ đầu. Ở dòng 3, các thư ký không được trả lời theo trí nhớ. Họ phải mang ngăn kéo ra. Trong ngăn kéo có 360 tấm thẻ, đánh số từ 1 đến 360. Thẻ nào có điểm chung với vị khách thì bị lấy ra. Người lạ thì ở lại.
+$$\varphi(n)=\sum_{d\mid n}\mu(d)\cdot\frac nd$$
 
-Mọi khi cô thư ký thứ ba làm một mình, và làm đến trưa mới xong. Hôm nay có chú thứ nhất đến giúp, cả chú thứ năm nữa. 360 gồm những số hai, những số ba và một số năm. Chú thứ nhất lấy ra mọi thẻ chia hết cho 2. Cô thứ ba lấy những thẻ chia hết cho 3, còn chú thứ năm lấy những thẻ chia hết cho 5. Ai cũng ghi vào sổ phần của mình là bao nhiêu thẻ, rồi ký tên. Cái đó không cần đếm, ai chẳng biết. Đó là một nửa, một phần ba và một phần năm.
+Công thức này ta đã gặp. Lần này ta xem tận mắt trên từng tấm thẻ: các con dấu cho biết lượt nào bớt, lượt nào trả.
 
-Rồi ông cụ nhận tờ khai của mình, và lần này là tờ khai được tính. Cô bé bưng trà rót chén thứ sáu mươi. Sáu giờ kém hai mươi lăm, bà trưởng phòng ngồi vào cái bàn cao và gập sổ lại.
+Nhưng 360 có 24 ước, mà trong bảng chỉ có tám. Ở trang thứ tư, anh thư ký hỏi, bằng nét chữ rất nhỏ, có phải mình đã quên một chiếc vành cho số 4 hay không, vì trong va li có tận ba khối 2. Oliver tháo một chiếc đai ở thùng nước mưa và viết số 4 lên đó.
 
-Tất cả cùng ngước nhìn lên trần.
+![Hình 5. Chiếc vành số 4. Cả vành nằm gọn trong vành số 2, và không có tấm nào chỉ mình số 4 gọi.](figs/05-vi.svg)
 
-Chẳng có gì xảy ra.
+Vành này gọi 90 tấm, mà cả 90 tấm đều đã nằm trong vành số 2. Riêng vành số 4 bớt đi 90 tấm, còn cặp vành số 4 và số 2 trả lại đúng 90 tấm ấy. Ghép thêm các vành khác cũng thế: một cách chọn có vành 4 mà không có vành 2 gọi đúng những tấm mà cách chọn có thêm vành 2 cũng gọi, và mang dấu ngược lại. Vậy mọi cách chọn có vành 4 đều khử nhau hết, và chiếc đai cứ ở yên trên thùng cũng được. Vì thế quầy thứ năm mới có con dấu không gì cả: $\mu(4)=0$.
 
-## Âm mười hai tấm thẻ
+## Sáu vòng bốn hạt
 
-"Hay là nó gỉ rồi," Oliver nói.
+Dưới đáy gói hàng còn một tờ đặt hàng của người bán hạt. Ông muốn có tất cả các vòng bốn hạt, xanh và cam, lần này kể cả vòng không thật. Có $2^4=16$ chuỗi, và một vòng cắt được ở bốn chỗ. Oliver chia và được bốn vòng. Alice xâu hạt và được sáu.
 
-Bà trưởng phòng lại mở sổ ra. Sáu mươi vị khách, sáu mươi chén trà, sáu mươi tờ khai. Khớp. Rồi ngón tay bà dừng lại. "Ngăn kéo," bà thì thầm.
+![Hình 6. Sáu vòng bốn hạt. Bên dưới là số chuỗi cắt ra được từ vòng, nhân với số phép xoay giữ nguyên mỗi chuỗi.](figs/06-vi.svg)
 
-*Trong ngăn kéo: 360. Lấy ra: 180. Lấy ra: 120. Lấy ra: 72.*
+Chia cho 4 chỉ đúng khi vòng nào cũng cho bốn chuỗi khác nhau. Vòng toàn hạt xanh chỉ cho một. Vì thế ta đếm một thứ khác, thứ mà vòng nào cũng có nhiều như nhau.
 
-Oliver nhanh nhất. "Thế là 372," cậu nói. "Họ lấy 372 tấm thẻ ra khỏi một ngăn kéo có 360 tấm!"
+Hãy lấy một chuỗi và xoay đi 0, 1, 2 hoặc 3 hạt. Hạt nào rơi ra ở đầu thì quay lại ở cuối. Trong bốn phép xoay ấy, bao nhiêu phép giữ chuỗi y nguyên? Với chuỗi toàn hạt xanh thì cả bốn. Chuỗi xanh, cam, xanh, cam có hai phép, xoay 0 hạt và xoay 2 hạt. Chuỗi của một vòng thật chỉ có một, là xoay 0 hạt. Nếu mẫu lặp lại sau $d$ hạt thì vòng cho $d$ chuỗi, và có $4/d$ phép xoay giữ nguyên mỗi chuỗi. Tích lúc nào cũng là 4: $1\cdot4$, $2\cdot2$, $4\cdot1$.
 
-"Vậy thì phải còn âm mười hai tấm," Alice nói.
+Bây giờ hãy đếm từ phía bên kia, và hỏi từng phép xoay xem giữ nguyên bao nhiêu chuỗi.
 
-Cậu kéo ngăn kéo ra và đếm. Đếm một lúc mới xong. "Chín mươi sáu," cậu nói. "Âm mười hai mà thế này thì cũng nhiều đấy."
+| Xoay đi | Những hạt phải cùng màu | Số chuỗi giữ nguyên |
+|---:|:---|---:|
+| 0 | không cần | 16 |
+| 1 | cả bốn hạt | 2 |
+| 2 | hai hạt đối diện nhau | 4 |
+| 3 | cả bốn hạt | 2 |
 
-Bây giờ ai cũng nói cùng một lúc, trong chừng mực người ta có thể làm thế bằng giọng thì thầm. Cứ hai thẻ lấy một là 180, chú thứ nhất xin cam đoan. Cứ ba thẻ lấy một là 120. Chú thứ năm tháo kính ra, đeo kính vào, và vẫn là 72. Không ai tính sai cả.
+Cộng lại được 24. Trong đó vòng nào cũng có mặt bốn lần, vậy có $24:4=6$ vòng. Số vòng chính là trung bình của số chuỗi mà các phép xoay giữ nguyên. Hai phép xoay 1 hạt và 3 hạt cho kết quả như nhau, vì 1 và 3 là hai số lạ với 4: lặp lại một phép xoay như thế thì hạt nào cũng đi qua đủ bốn chỗ.
 
-"Ba người đều đúng," Oliver nói, "mà gộp lại thì thành vô lý."
+## Con đường đã đi
 
-"Hay mình cứ ghi số thẻ đang có trong ngăn kéo?" Alice hỏi. "Chín mươi sáu. Đúng thế còn gì!"
+![Hình 7. Từ âm mười hai tấm thẻ đến sáu chiếc vòng.](figs/07-vi.svg)
 
-"Từ những dòng kia không suy ra được như thế," bà trưởng phòng thì thầm. "Mà ở đây, dòng nào đã ký thì không gạch đi. Chỉ được viết thêm dòng khác ở dưới." Bà nhìn đồng hồ. Sáu giờ kém mười lăm. "Nếu biết phải viết dòng nào."
-
-Có tiếng ghế cọt kẹt. "Tôi xin nói một câu được không?" ông thư ký tòa thị chính lên tiếng. "Ở chỗ chúng tôi thì là ô. Ai mất ô thì vào một danh sách, ai mất mũ thì vào danh sách khác. Hôm nào gió to, người trong danh sách còn đông hơn người trong thành phố."
-
-"Rồi sao nữa ạ?" Alice hỏi.
-
-"Rồi chúng tôi vẽ vòng tròn."
-
-## Tấm thẻ ở giữa
-
-Ông lấy trong cặp ra một viên phấn và vẽ lên sàn sảnh ba vòng tròn lớn, vòng nọ gối lên vòng kia. "Ô," ông nói. "Mũ. Găng tay. Ai mất hai thứ thì đứng vào chỗ có hai vòng." Ông đứng thẳng dậy. "Sau đó thì trình lên thị trưởng. Nhưng ông ấy đang đi dạo, nên chúng tôi chưa bao giờ đi xa hơn mấy vòng tròn."
-
-Oliver đã ôm đống thẻ lại. "Vòng này là chú thứ nhất," cậu nói. "Vòng kia là cô thứ ba, vòng kia nữa là chú thứ năm." Cậu đặt thẻ số 4 xuống. Nó nằm ở chỗ chú thứ nhất, không dính vào đâu khác. Số 9 nằm ở chỗ cô thứ ba, số 25 ở chỗ chú thứ năm. Số 7 thì nằm ngoài, ngay trên nền gạch. Nó là thẻ của ngăn kéo. Rồi đến lượt số 6, và cậu phải đặt nó vào chỗ hai vòng gối lên nhau.
-
-"Ai lấy mày ra?" cậu hỏi tấm thẻ.
-
-"Tôi," chú thư ký thứ nhất nói.
-
-"Tôi," cô thư ký thứ ba nói.
-
-"*Không thể* cả hai người được. Chỉ có một tấm thôi mà!" Oliver kêu lên. "Nó bị lấy đi hai lần, vậy phải trả lại một lần. Mà đâu chỉ có số 6! Tất cả những tấm nằm ở đây!"
-
-Cậu đếm thật nhanh, còn Alice ghi. Trong cả hai vòng đầu có những thẻ cứ sáu tấm lấy một. Đó là 60. Vòng của chú thứ nhất và chú thứ năm thì cứ mười tấm lấy một, được 36, còn vòng của cô thứ ba và chú thứ năm thì cứ mười lăm tấm lấy một, được 24. "Trả lại tất cả 120!" Oliver nói. "Âm mười hai cộng 120 thì được..."
-
-"108," Alice nói.
-
-Mọi người cùng nhìn vào ngăn kéo. Ở đó có 96.
-
-Sáu giờ kém tám phút. "Lại quá tay rồi," Oliver nói. "Bây giờ thì thừa mười hai tấm." Cậu vò đầu. "Cứ thế này thì đến mùa thu mất."
-
-"Thẻ số 30 nằm ở đâu?" giáo sư hỏi. Ông đã hạ tờ báo xuống chừng một đốt ngón tay.
-
-Trước khi đọc tiếp, bạn thử tự tìm số 30 xem. Nó đã bị lấy ra mấy lần, và được trả lại mấy lần?
-
-Số 30 nằm chính giữa. Oliver đứng dạng chân phía trên nó, mỗi chân trong một vòng. "Bị lấy ra ba lần," cậu nói chậm rãi. "Vì có số 2, vì có số 3, vì có số 5. Rồi mình trả nó lại cùng với những thẻ của số 6. Rồi những thẻ của số 10. Rồi những thẻ của số 15. Thế là trả lại ba lần." Cậu nhìn ngăn kéo, rồi nhìn tấm thẻ dưới chân. "Vậy là như chưa có ai đụng vào nó. Nhưng nó có ở *trong ấy* đâu. Nó nằm đây này!"
-
-"Thế thì phải lấy nó ra một lần nữa," Alice nói.
-
-"Cứ ba mươi tấm lấy một. Số 30, số 60, số 90..." Cậu không cần đếm. "Đúng *mười hai* tấm!"
-
-![Hình 2. Ba vòng tròn trên nền gạch. Số 6, số 10 và số 15 nằm trong hai danh sách, còn số 30 nằm trong cả ba.](figs/2-circles.svg)
-
-## Tám dòng và tám dấu
-
-Bà trưởng phòng cầm bút trên trang sổ mà không viết.
-
-"Nhưng chép từ đâu ra?" bà thì thầm. Sáu giờ kém năm. "Vì sao lại là *những* dòng này, và vì sao chỗ này cộng mà chỗ kia trừ? Ở đây thì điều ấy phải có trong một quyển sổ."
-
-Oliver không có quyển sổ nào. Cậu chỉ có một tấm thẻ. Nhưng Alice đang nhìn tờ giấy của mình. Cô đã viết các dòng xuống dưới nhau, và trước mỗi dòng là con số chia hết các thẻ của dòng ấy. Số 1 thì thẻ nào cũng chia hết. Đó là cả ngăn kéo, và mang dấu cộng. Số 2, số 3 và số 5 mang dấu trừ. Số 6, số 10 và số 15 mang dấu cộng. Số 30 mang dấu trừ. Cô quay về phía quầy thứ sáu.
-
-"Một," cô đọc to.
-
-"Cộng," ông thư ký thứ sáu nói. Ông không nhìn vào sổ. Mắt ông nhắm, nhưng chỉ vì quen thế thôi.
-
-"Hai. Ba. Năm."
-
-"Trừ. Trừ. Trừ."
-
-"Sáu, mười, mười lăm!"
-
-"Cộng, cộng, cộng."
-
-"Ba mươi."
-
-"Trừ," ông thư ký nói và mở mắt ra, vì chung quanh bỗng im phăng phắc.
-
-"Thế còn số bốn?" Oliver hỏi. "Bốn cũng chia hết 360. Mà chẳng ai viết dòng nào cho số bốn cả."
-
-"Không gì cả," ông thư ký nói.
-
-"Vì chúng đi hết từ trước rồi! Đi cùng số hai!" Oliver vỗ trán. "Số bốn có mang lại gì *mới* đâu. Vì thế nên ông mới nói là không gì cả."
-
-"Có trong quyển màu xám ạ," Alice nói với bà trưởng phòng. "Trang 1 đến trang 30. Mà quyển màu xám thì đang ở trên giá."
-
-Bà trưởng phòng nhìn người thư ký đã ngủ suốt hai mươi năm, rồi viết. Thêm bốn dòng nữa, thành tám dòng, với tám cái dấu, và dưới cùng là số *96* ngay ngắn. Bà thổi cho mực khô. Kim đồng hồ nhích sang phút cuối cùng. Bà gập sổ lại.
-
-![Hình 3. Tám dòng là tám góc của một cái hộp. Mỗi bước đi thêm một số nguyên tố mới, và dấu lại đổi.](figs/3-box.svg)
-
-Sợi dây khẽ thở dài.
-
-Rồi con dấu hạ xuống, chầm chậm, hơi xoay xoay, như một con nhện đã nghĩ lại. Alice dùng cả hai tay đặt tờ khai xuống dưới nó, và nghe thấy một tiếng *bụp* êm ái, hài lòng.
-
-"Mở cửa cho thoáng!" bà trưởng phòng nói.
-
-Đó là câu đầu tiên bà không thì thầm. Vào ngày cuối cùng, khi sổ sách đã khớp, người ta mở cửa phòng hồ sơ cho thoáng trong một giờ. Chú thư ký thứ nhất mở một cánh cửa chớp, Oliver mở cánh bên cạnh, và những dải nỉ xám dài tuột khỏi cửa sổ. Thế là buổi chiều ùa vào sảnh. Nó có mùi cỏ khô. Và trên quả đồi bên cạnh, đúng sáu giờ, quả chuông thứ tư cất tiếng.
-
-Cả tuần Alice chỉ nghe thấy nỉ. Bây giờ cô đứng giữa vòng tròn thứ ba, tay cầm tờ giấy, và không nhúc nhích cho đến khi tiếng chuông tắt hẳn.
-
-::: {.play #three-lists}
-![](figs/play-still.svg)
-
-**Cho con dấu hạ xuống.** Bạn chọn một ngăn kéo. Ba người thư ký đã lấy thẻ của mình ra, và trong mỗi phần của các vòng tròn, bạn thấy những thẻ ở đó còn được tính mấy lần. Hãy cho mỗi dòng mới một dấu cộng, một dấu trừ hoặc không gì cả, cho đến khi mọi thẻ ở ngoài được tính một lần, còn mọi thẻ ở trong không được tính lần nào. Khi ấy sổ sách khớp. Trên giấy, bạn vẽ ba vòng tròn, đặt các số từ 1 đến 30 vào, rồi đi theo số 30.
-:::
+Bà trưởng phòng tự tay viết thư trả lời: các con số của anh thư ký đều đúng, anh chỉ việc làm tiếp, một lượt cộng rồi một lượt trừ. Thư gửi sang thành phố khác thì cần đến con dấu lớn, treo bằng một sợi dây dưới trần sảnh. Con dấu giáng xuống đánh thịch một tiếng, đã nhiều năm nay trong tòa nhà này chưa có tiếng động nào to đến thế. Trên giấy hiện ra một sàn nhà lát gạch, một hình vuông nhỏ nằm cạnh một hình vuông lớn hơn. Chẳng ai biết hình ấy thì dính dáng gì đến ước số. Oliver mang gói hàng ra bưu điện, và khi cậu quay lại thì trời đã tối, cửa đã khóa. Nhưng sau cửa sổ của sảnh, một ngọn đèn đang chậm rãi đi từ quầy này sang quầy khác. Ai lại làm việc ở phòng hồ sơ ước số vào ban đêm?
 
 ## Bí mật toán học
 
-Gọi $p_1,\dots,p_r$ là các số nguyên tố khác nhau của $n$. Với mỗi tập $S$ gồm một số trong chúng, gọi $d_S$ là tích của chúng, và $d_\emptyset=1$. Trong ngăn kéo có $n$ thẻ thì có $n/d_S$ thẻ nằm trong mọi vòng của $S$. **Nguyên lý bù trừ** nói rằng số người lạ là
+> **Nguyên lý bù trừ.** Cho $A_1,\dots,A_r$ là các tập con của một tập hữu hạn $X$. Với mỗi cách chọn $S\subseteq\{1,\dots,r\}$, gọi $N(S)$ là số phần tử nằm trong mọi $A_i$ với $i\in S$, và $N(\emptyset)=|X|$. Số phần tử không nằm trong $A_i$ nào là
+>
+> $$\sum_{S}(-1)^{|S|}\,N(S).$$
+>
+> **Các số nguyên tố cùng nhau với $n$.** Với $n\ge1$,
+>
+> $$\varphi(n)=\sum_{d\mid n}\mu(d)\,\frac nd=n\prod_{p\mid n}\left(1-\frac1p\right).$$
+>
+> **Con dấu cho mọi thứ tự** (ở đây không chứng minh). Trong một tập hữu hạn sắp thứ tự bộ phận, mỗi cặp $y\le x$ có con dấu riêng: $\mu(x,x)=1$, và $\sum_{y\le z\le x}\mu(y,z)=0$ khi $y<x$. Với các ước của $n$, xếp theo quan hệ chia hết, $\mu(y,x)$ chính là $\mu(x/y)$ của hàm cũ.
+>
+> **Mọi chiếc vòng.** Với $a$ màu, có
+>
+> $$\frac1n\sum_{d\mid n}\varphi(d)\,a^{n/d}$$
+>
+> vòng gồm $n$ hạt. Hai vòng chỉ khác nhau một phép xoay thì tính là một.
 
-$$\varphi(n)=\sum_{S}(-1)^{|S|}\,\frac{n}{d_S}.$$
+Cách đọc: $S\subseteq\{1,\dots,r\}$ là một cách chọn vành, $|S|$ là số vành được chọn, còn $\emptyset$ là cách không chọn vành nào. $(-1)^{|S|}$ bằng $1$ khi số vành là chẵn và bằng $-1$ khi số vành là lẻ. $\prod_{p\mid n}$ nghĩa là nhân theo mọi số nguyên tố trong va li của $n$, mỗi số một lần. Với 360, đó là $360\cdot\frac12\cdot\frac23\cdot\frac45=96$. Trong công thức cuối, $\varphi(d)$ là số phép xoay giữ nguyên đúng $a^{n/d}$ chuỗi. Với $n=4$ và $a=2$, công thức cho $(16+4+2\cdot2):4=6$.
 
-**Vì sao đúng.** Ta đi theo một tấm thẻ. Nếu nó nằm trong $k$ vòng thì nó được tính
+## Sổ tay của Alice
 
-$$1-\binom k1+\binom k2-\dots+(-1)^k=(1-1)^k$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nguyên lý bù trừ | 372 tấm thẻ trong 360 tấm | Đếm những gì không nằm trong vành nào |
+| Vì sao luôn khớp | Thẻ 30 và vành yêu thích | Yên tâm dùng, dù có bao nhiêu vành |
+| $\mu$ viết các dấu | Tích của các vành được chọn | Đọc $\varphi(n)$ từ các số nguyên tố |
+| $\mu(4)=0$ | Chiếc đai thùng nước mưa | Bỏ qua thứ không làm thay đổi gì |
+| Số vòng là một trung bình | Một chuỗi có bốn phép xoay, bốn chuỗi có một phép | Đếm những thứ xoay đi vẫn như cũ |
 
-lần. Số này bằng 0 ngay khi $k\ge1$. Với $k=0$ thì nó bằng 1. Vậy chỉ còn lại đúng những người lạ.
+## Thử nghĩ xem
 
-**Hai lần cùng một chuyện.** Các $d_S$ chính là những ước của $n$ mà không số nguyên tố nào có mặt hai lần, và $(-1)^{|S|}$ là lời của ông thư ký thứ sáu. Vậy tổng trên là
+1. Trong ngăn kéo có các thẻ từ 1 đến 100. Gọi bằng ba vành 2, 3 và 7 thì còn lại bao nhiêu tấm? Lần này không phải phép chia nào cũng hết. Khi ấy phải làm sao?
+2. Một phòng có 30 thư ký, 18 người uống trà, 12 người uống cà phê, trong đó 5 người uống cả hai. Bao nhiêu người không uống thứ nào?
+3. Có bao nhiêu vòng ba hạt với ba màu?
 
-$$\varphi(n)=\sum_{d\mid n}\mu(d)\,\frac nd,$$
-
-tức là phép đảo Möbius của hôm thứ Năm, áp dụng cho $n=\sum_{d\mid n}\varphi(d)$. Năm 1964, Gian-Carlo Rota làm từ đó thành cả một lý thuyết. Mỗi thứ tự hữu hạn, dù là thứ tự của cái gì, đều có một quyển sổ màu xám của riêng nó.
-
-## Thử tại nhà: 52 lá mà lấy ra 64
-
-Bạn lấy một cỗ bài 52 lá. Ba người lập danh sách. Một người ghi số lá màu đỏ, là 26. Một người ghi số lá có hình người, tức là J, Q và K, là 12. Một người ghi số lá cơ và lá bích gộp lại, là 26. Thế là 64 lá từ một cỗ bài 52 lá. Bây giờ bạn viết thêm bốn dòng cho đúng: có bao nhiêu lá không nằm trong danh sách nào? Bày chúng ra mà xem. Rồi hỏi lá Q cơ xem nó đã bị lấy đi mấy lần và quay về mấy lần.
-
-## Câu đố
-
-1. Một ngăn kéo có 100 tấm thẻ. Muốn tìm người lạ của 100 thì cần mấy người thư ký, và còn lại bao nhiêu tấm?
-2. Sáu mươi vị khách bước vào ba vòng tròn: chia hết cho 2, cho 3, cho 5. Các thư ký ghi 48, 40 và 30. Ai đứng ở ngoài?
-3. Dành cho lúc yên tĩnh: Alice buộc mỗi sợi dây trong mười sáu sợi có bốn hạt thành một chiếc vòng. Có bao nhiêu chiếc vòng khác nhau, nếu được phép xoay? Bạn hãy hỏi từng sợi xem nó thuộc về riêng số nào.
-
-::: answers
-**1.** Hai người, một cho số 2 và một cho số 5. 100 bớt 50 bớt 20 rồi trả lại 10, còn 40. **2.** Số 1 và số 7, tức là cô bé bưng trà và người đang sổ mũi. Trong hai vòng có 32, 24 và 20 người, trong cả ba vòng có 16 người, và 60 bớt 118, trả lại 76, bớt 16 thì còn 2. **3.** Sáu. Mười hai sợi thuộc riêng về số 4, và cứ bốn sợi thì cho cùng một chiếc vòng, vậy là 3 chiếc. Hai sợi thuộc về số 2, là xanh vàng và vàng xanh, và chúng cho một chiếc. Hai sợi chỉ có một màu thì mỗi sợi là một chiếc.
+::: {.answers}
+**Lời giải.** 1. Làm tròn xuống, vì vành chỉ gọi được trọn từng tấm thẻ. Một vành: $50+33+14=97$. Hai vành: $16+7+4=27$. Ba vành: các bội của 42, có 2. Còn lại $100-97+27-2=28$ tấm. 2. $30-18-12+5=5$ người. Quên trả lại thì ra 0, cứ như ai cũng uống ít nhất một thứ. 3. Xoay 0 hạt giữ nguyên cả $3^3=27$ chuỗi, còn xoay 1 hạt hoặc 2 hạt chỉ giữ nguyên 3 chuỗi một màu. Vậy có $(27+3+3):3=11$ vòng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Ba người thư ký cần tám dòng, nhưng mười người thì cần 1.024 dòng. Vì thế người ta hay dừng giữa chừng, và khi ấy ít nhất cũng biết mình đang thừa hay đang thiếu. Riêng với người lạ thì còn một đường ngắn hơn, và Alice biết nó từ hôm thứ Ba: hỏi từng phần rồi nhân lại. Trong 360 còn một nửa, trong số ấy còn hai phần ba, rồi trong số ấy còn bốn phần năm. Với mũ và ô thì không làm thế được, vì gió thích cuốn cả hai cùng một lúc. Và với những thứ tự khác, trong quyển sổ màu xám có những số lớn hơn.
-
-## Trên bến tàu
-
-Có cái gì đó bay vào qua cửa sổ đang mở. Đó là một tờ giấy. Nó lượn một vòng quanh sảnh rồi đáp xuống chiếc giày của Alice.
-
-Đó là một tờ lịch. Mặt trước có hình con bò và số 12. Mặt sau có mấy chữ mực nâu, nét mảnh và cổ. *12. Phần riêng: 4.020.*
-
-"Đây là sổ *của chúng tôi*," bà trưởng phòng nói.
-
-Ngoài bậc thềm, bác Edmund với bốn chiếc va li đang chạy đuổi theo những tờ lịch. "Bác mua giấy vụn mà!" bác gọi vào qua cửa sổ. "Một trăm trang, một trăm ngày! Bác *đã bảo* là mặt sau có in chữ rồi còn gì!"
-
-Bà trưởng phòng đặt tờ lịch cạnh trang 12 của quyển sổ mới. Rồi bà ra bậc thềm lấy tờ tiếp theo, và tờ tiếp theo nữa. Tờ nào cũng khớp. Bác Edmund đổi quyển lịch lấy đĩa bánh quy hôm qua, và bác cho là được giá.
-
-"Còn cái này là gì ạ?" Oliver hỏi. Cậu đang cúi xuống tờ giấy có con dấu.
-
-Trên đó là hai hình vuông, một lớn, và bên cạnh là một nhỏ. *Có giá trị từ đêm hội giữa mùa hè,* bên dưới ghi, *ngay khi sàn đã lát xong.*
-
-"Sàn nhảy," bà trưởng phòng thì thầm. Bà lại thì thầm rồi.
-
-"Có bao nhiêu viên gạch ạ? Cả hai cộng lại ấy?"
-
-"Không ai được cộng hai số ấy," bà thì thầm. "Xưa nay vẫn thế." Bà chỉ ra ngoài cửa sổ. Ở chân quả đồi thứ sáu có một bãi cỏ rộng. Trên đó có cỏ, và một con bò. "Thứ Bảy tới là đêm hội."
-
-"Thế còn sàn ạ?" Alice hỏi.
-
-Bà trưởng phòng im lặng một lúc. "Chưa năm nào muộn thế này," bà thì thầm.
-
-![Hình 4. Sáu giờ. Con dấu đã hạ xuống, cửa sổ đã mở, và Alice nghe thấy quả chuông thứ tư.](figs/4-stamp.svg)
-
-Ba người thư ký cất thẻ vào ngăn kéo, và lần đầu tiên họ vừa làm vừa hát.
-
-::: verse
-| Một thì cứ lấy đi thôi,
-| hai thì theo cặp trả người liền tay.
-| Ba thì lại bớt lần này,
-| đếm xong ngăn kéo, đóng ngay cửa vào.
-:::
-
-Ông thư ký tòa thị chính chép lại để trình thị trưởng.
-
-Ông cụ giữ cửa cho bà cụ có sáu mươi cái khuy. "Thế có bao nhiêu số chia hết ông?" bà hỏi khi ra đến bậc thềm. Ông đứng sững lại. Ở nhà không ai hỏi ông điều gì cả. "Thưa bà, hai mươi tư," ông nói. "Còn tôi thì vừa đúng mười bốn lần trong bà." Họ đi xuống đồi rất chậm, và ông kể cho bà nghe phần còn lại.
-
-Cô bé bưng trà rửa chén. "43.776," cô bé nói. Cô bé gạch vạch cuối cùng vào mặt trong cánh tủ, rồi tháo số 1 trên cổ xuống, treo lên đinh. "Từ giờ đến mùa thu tớ chẳng là số nào cả," cô bé vui vẻ nói và nhảy xuống các bậc thềm.
-
-Ông thư ký thứ sáu khóa cửa. Phía trên cửa có bốn câu mà Alice đã đọc hôm thứ Hai và không hiểu. *Một mình đến, cộng trao tay.* "Đây là *ông* mà," cô nói.
-
-"Thế à?" ông thư ký nói. Ông đọc cho đến hết, đến tận chỗ của mất. "Tôi cứ tưởng câu ấy dạy phép lịch sự."
-
-Đã hơn mười giờ đêm mà mấy người còn lại vẫn ngồi đó, giày cởi ra để bên cạnh. Những cánh cửa chớp đã đóng lại, và trăng đã lên. Euclid nằm trên bậc đá còn ấm, và bỗng nó ngẩng đầu.
-
-Tiếng ấy từ dưới đất vọng lên, trầm và xa, không phải của quả đồi nào. Alice thấy nó ở gót chân trước khi nghe thấy. Lần này nó không dừng lại sau tiếng đầu tiên. Oliver đếm trên ngón tay, và phải đếm sang cả bàn tay thứ hai. Rồi tất cả lại im.
-
-"Tám," Alice nói. Cô đặt quyển sổ lên đầu gối. *Thứ Bảy, sau mười giờ,* cô viết, và dưới số 1, số 1, số 4 và số 1, cô ghi một số 8.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Viết bằng tiếng Bồ Đào Nha thì được gì?**
-
-Daniel Augusto da Silva là sĩ quan và thầy giáo của hải quân Bồ Đào Nha. Năm 1852, viện hàn lâm ở Lisbon nghe đọc bản khảo cứu dài của ông về các con số. Trong đó có quy tắc bớt đi rồi trả lại, và ông dùng nó để đếm người lạ của một số. Ông viết bằng tiếng Bồ Đào Nha, lại ốm nhiều năm, nên ở nước ngoài hầu như không ai đọc. Năm 1877, ông thấy một người Pháp in những kết quả về lực mà chính ông đã công bố hai mươi sáu năm trước. Ông viết cho một người bạn rằng công trình của mình nằm yên, không ai đọc, trong thư viện của gần như mọi viện hàn lâm trên thế giới. "Viết bằng tiếng Bồ Đào Nha thì được gì!"
+**Viên sĩ quan hải quân đi trước quá sớm.** Daniel Augusto da Silva là sĩ quan hải quân Bồ Đào Nha và dạy ở trường hải quân tại Lisboa. Năm 1854, công trình về lý thuyết số của ông được in ở đó. Trong công trình ấy có quy tắc bớt đi rồi trả lại, và nhờ quy tắc này, có cả công thức của $\varphi(n)$. Nhưng công trình viết bằng tiếng Bồ Đào Nha, nên ở nước ngoài hầu như không ai đọc. Vào năm cuối đời ông, một phát hiện khác của ông được công bố ở Pháp như một điều mới, và trong một lá thư ông than rằng viết bằng tiếng Bồ Đào Nha thì có đáng gì. Phải nửa thế kỷ sau ngày in, nhà toán học Ý Cristoforo Alasia mới gần như tình cờ gặp công trình ấy và viết về nó.
 
 *Nguồn: Carlos Florentino, "Daniel Augusto da Silva, Poet of Mathematics", arXiv:1812.06267.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Cái túi đựng mẹo**
-
-Gian-Carlo Rota mười ba tuổi thì gia đình phải chạy trốn. Cha ông là người chống phát xít có tiếng, và tên của cha nằm trong một danh sách bị xử tử. Họ vượt biên giới sang Thụy Sĩ, rồi cuối cùng đến Ecuador. Về sau Rota dạy học ở Mỹ. Theo lời Richard Guy, thời ấy hầu như ai cũng coi nghệ thuật đếm chỉ là một túi mẹo khéo. Năm 1964, Rota in một bài báo cho thấy nhiều mẹo trong đó chỉ là một, đó là cộng và trừ của Möbius. Trường của ông trao cho ông một chức danh mà ở đó chưa ai khác từng có: Giáo sư Toán ứng dụng và Triết học.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Gian-Carlo Rota", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 6.1, *Xe gạch không chịu nằm yên*, nơi người ta cần một cái sàn trước thứ Bảy.
-
-**Quay lại:** 5.5, *Cộng, trừ, không gì cả*, nơi ông thư ký thứ sáu nhận lại quyển sổ của mình, và 2.2, *Điểm danh theo số bước*, nơi những người lạ gộp lại thành đủ số ban đầu.
-
-**Bưu thiếp từ ga T9** (Phương pháp sàng): *"Alice thân mến, chúng tôi bớt đi cứ hai số một số, cứ ba số một số, cứ năm số một số, và cứ thế không bao giờ hết. Trả lại cho đúng thì lâu quá. Biết được là mình đã bớt quá tay cũng đủ mừng rồi. Edmund & Sons, chi nhánh Sàng Thủng."*
-
-**Trong Math3 Handbook:** T1, mục 5.8, `sec:arf-inclusion`, nơi vòng tròn và ước số hóa ra chỉ là một chuyện.
-:::

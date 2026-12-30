@@ -1,216 +1,173 @@
 ---
 title: Ask the Walkers
+form: 2
+quote: "My colleague is honest, careful and mistaken. He has written the same about me."
+by: "The second inspector, last line of his report"
 ---
 
-::: sofar
-**The story so far.** The gauge in the house of Gelsoth writes the river day and night, but at noon a brass wire takes a piece out of each sheet. On Saturday the inspector will name five days, and she wants the water at noon. Alice has found out how to get it: ask the line on the left of the hole, and ask it on the right. It works for each sheet in the pile, said Oliver. Then Gelsoth opened the lowest drawer with his foot.
+The two inspectors had looked at the same sheet through the same magnifying glass, and since that day they had not exchanged a word. Their reports lay one above the other in Gelsoth's cupboard, with a piece of cardboard between them.
+
+The sheet came from the day when the miller upstream had played with his gate. The water went up and down between $230$ and $250$ centimetres, slowly at first, then faster, and faster still towards noon. At noon the pen gave up. After noon the paper is empty, so noon has neighbours only on one side.
+
+![Figure 1. The sheet of the quarrel. The nearer to noon, the shorter the waves, and all of them are equally high.](figs/01-en.svg)
+
+A real pen would have made one blue smear at the end. Let this one be perfect, so that every wave is there, however thin.
+
+Let $s$ be the number of hours before noon. The curve crosses the height $240$ at $s=1$, $\frac12$, $\frac13$, $\frac14$ and so on. Between two crossings it goes down to $230$ or up to $250$, by turns.
+
+"The water was going to $240$," the first inspector had written. "The water was going to $230$," the second had written underneath. Nobody could accuse either of them of guessing. And nobody can play the bet of Gelsoth's wall for every closeness there is. How do you find out who is right, or whether anybody is?
+
+## People who walk to noon
+
+Alice looked at what the inspectors had done. Each of them had put his glass down at one instant, then at a later one, then at a later one still. It was as if somebody were walking along the paper towards noon and calling out the height at every stop.
+
+She made this into a rule. A **walker** has stops with the numbers $1, 2, 3, \ldots$ and a rule that says where they are. He must stand where the pen has written. He must never stand on noon itself. And he must come to noon: the distances of his stops have the limit $0$. What he calls out is his report. So a walker is a sequence of times $t_1, t_2, t_3, \ldots$, and his report is the sequence of the heights $h(t_1), h(t_2), h(t_3), \ldots$ If the report has a limit, say $240$, then we say that he **brings home** $240$. That is one number, while the report is a whole list.
+
+First she sent three of them over the quiet sheet of Monday, where $h(t)=240+4t+t^2$ and $t$ counts the hours after noon. The steady walker stops at $\frac1n$. The halving walker comes from the morning side, and each time he halves what is left. The third one cannot make up his mind and hops from one side of noon to the other.
+
+![Figure 2. Three walkers on the sheet of Monday. The numbers are the numbers of their stops.](figs/02-en.svg)
+
+| Walker | Stop number $n$ | Report at stop 5 | Report at stop 20 |
+|---|---|---:|---:|
+| steady | $1/n$ | 240.84 | 240.20 |
+| halving | $-1/2^n$ | 239.88 | 240.00 |
+| hopping | $(-1)^n/n$ | 239.24 | 240.20 |
+
+Their reports are different, and still all three bring home $240$. This is no accident. On Monday the bet can always be won: whatever closeness is named, there is a window around noon in which every height is good. A walker comes to noon, so from some stop on he is inside the window, and he does not leave it again. From that stop on, everything he calls out is good.
+
+Take a closeness of $1$ centimetre. The window is $\frac15$ of an hour. Stop $5$ of the steady walker stands exactly on its edge, and from stop $6$ on he is inside. So from stop $6$ on, each height he calls out is certain to be within one centimetre of $240$. Another walker may need more stops, but he gets there too.
+
+![Figure 3. On the left the steady walker enters the window after stop 5, which stands on its edge. On the right are the heights he calls out, stop after stop.](figs/03-en.svg)
+
+If the limit is $240$, every walker brings home $240$.
+
+## A hundred votes and a cat
+
+Oliver wanted to settle the quarrel by a vote. He sent a hundred walkers over the sheet of the quarrel. The first one stopped at $\frac12$, $\frac13$, $\frac14$ and so on, just like the first inspector. The next started at $\frac13$, the next at $\frac14$. A hundred walkers went to noon, and a hundred came back with $240$, $240$, $240$. Oliver took off his cap to the first inspector.
+
+In the meantime Euclid had stepped into the saucer with the ink. He crossed the table, and he crossed the sheet too, in the direction of noon, without any hurry. When he had gone, there was a blue paw mark at the bottom of every valley, and not one anywhere else. Alice measured. The marks were at $\frac23$, $\frac27$, $\frac2{11}$ of an hour before noon, and so on. They were the very stops that the second inspector had written down in his report.
+
+![Figure 4. Round marks: the stops of the first inspector, all at 240. Paws: the way of the cat, always at 230.](figs/04-en.svg)
+
+| Walker | First stops, in hours before noon | Report |
+|---|---|---|
+| First inspector | $\frac12,\ \frac13,\ \frac14,\ \frac15$ | 240, 240, 240, 240 |
+| The cat | $\frac23,\ \frac27,\ \frac2{11},\ \frac2{15}$ | 230, 230, 230, 230 |
+| One who likes the crests | $\frac25,\ \frac29,\ \frac2{13},\ \frac2{17}$ | 250, 250, 250, 250 |
+
+::: {.verse}
+**The Cat's Report**
+
+| A hundred walkers, neat and slow,
+| Went up to noon, all in a row.
+| They wrote it down, they signed their name:
+| "Two hundred forty." All the same.
+|
+| The cat went too. He did not write.
+| He set his paws down, soft and light.
+| In every valley, blue and deep,
+| He left a print, and went to sleep.
 :::
 
-They had looked at the sheet until the lamp was empty, and on Tuesday morning it was no better. On the back of it somebody had written a date, and under it, *The quarrel*.
+The cat settles the quarrel. If the sheet had a limit at noon, every walker would have to bring it home, the inspector and the cat alike. They bring home $240$ and $230$. So there is no limit, neither $240$ nor $230$ nor anything between them. Each inspector was right about his own walk and wrong about noon.
 
-"There's a pond above the house," said Gelsoth. "It has a gate, and the gate has a wheel. You open it, and there's more water in the river. You shut it, and there's less. In those days two brothers lived up there. One had a mill and wanted the water high. The other one had a cellar and wanted it low."
+The hundred walkers of Oliver had added nothing, because they all stepped into one another's footprints. What counts is this: **two walkers whose reports go to different numbers prove that there is no limit**. It is not enough that the reports are different lists. The three lists of Monday were different too, but they went to one number. For the proof you need no closeness and no window, only two well chosen roads.
 
-"And who had the wheel?" asked Alice.
+One walker can be enough too, if he cannot settle. On Friday the water stood at $230$ until noon and at $238$ after it. The hopping walker calls out $230$, $238$, $230$, $238$ for ever, and that is no way to go to a number.
 
-"Both."
+![Figure 5. The sheet of Friday with the hopping walker. He steps from side to side, and his report jumps with him.](figs/05-en.svg)
 
-He put his finger on the sheet, an hour before the slit. "Here, at eleven. One brother opens the gate, and it takes him a while. Then the other one comes and shuts it. That's half an hour, up and down. So the first one gets angry and runs. Now it takes a quarter of an hour. So the other one gets angry too."
+If all walkers must stay before noon, they all bring home $230$. That is the left limit. In the same way, walkers who go out past every day test a limit at infinity.
 
-"Each time twice as fast," said Oliver.
+## The spoiler
 
-"Each time. Up to two hundred and fifty, down to two hundred and thirty. You can see it. And at noon..."
+So walkers can show that there is no limit. Can they also show that there is one? Suppose that every walker there could ever be came home with $240$. Would the bet then be won, for every closeness?
 
-Near noon one could not see it at all. The blue line stood closer and closer, like the teeth of a comb, and then of a finer comb, and next to the slit there was only a blue smear.
+It does not sound certain. A window is full of instants, and a walker touches only a thin row of them. Professor Abel asked Alice to look at it from the other end. If the bet were lost, what would that look like?
 
-"At noon their mother called them to dinner," said Gelsoth. "After noon it's the same thing backwards. They were full, and each time they took twice as long."
+It would be lost for some closeness, say $5$ centimetres. Lost means that no window works. The window of one hour does not work, so somewhere in it there is a bad instant, where the height is $5$ centimetres or more away from $240$. Put a foot there: stop $1$. The window of half an hour does not work either, so it has a bad instant too, which is stop $2$. The window of a third of an hour gives stop $3$, and so on.
 
-![Figure 1. The two brothers at the wheel. One opens the gate and the other one shuts it, and each answer takes half as long as the one before.](figs/1-wheel.svg)
+![Figure 6. How the spoiler is built on the sheet of the quarrel. Each window gives him one bad instant, and he puts his foot there.](figs/06-en.svg)
 
-## The postman
+The lost bets themselves have built a walker. His stop $n$ is less than $\frac1n$ of an hour from noon, so he comes to noon as he should. And each height he calls out is at least $5$ centimetres wrong, so his report does not go to $240$. On the sheet of the quarrel he can stop at $\frac23$, $\frac25$, $\frac27$, $\frac29$, and he calls out $230$, $250$, $230$, $250$, each of them $10$ away.
 
-"It goes to two hundred and forty," said Oliver. "It has to. It swings round it."
+Now turn it round. If a bet can be lost, there is a spoiler. So if there is no spoiler, if really every walker brings home $240$, then no bet can be lost, and $240$ is the limit. The two ways to say it are the same: all bets are won, and all walkers bring home one number. This is called the **sequential criterion**, from the word sequence.
 
-"Says who?" said Gelsoth.
+Everything depends on the word "every". A hundred walkers with the same number prove nothing, and neither does a million. To prove a limit by walkers, you must speak of an arbitrary one, about whom you know only that he comes to noon and does not stand on it.
 
-Oliver looked at the smear. One could not lay a ruler on it, and not a finger either. He pushed the sheet to and fro, and he pushed the drawer to and fro, and there was something in the drawer that rolled.
+## The machine is one walker
 
-It was a tin postman, as long as a thumb. Next to it lay a tin soldier who had lost his gun.
+Oliver had the formula of the sheet put into a calculating machine, and he let it go to noon in the way that everybody does, with $0.1$, $0.01$, $0.001$.
 
-"The brothers'," said Gelsoth. "From when they were small. They quarrelled about those too."
+| The machine tries | first | second | third | It seems to go to |
+|---|---:|---:|---:|---:|
+| 0.1, 0.01, 0.001 | 240.00 | 240.00 | 240.00 | 240 |
+| 0.3, 0.03, 0.003 | 231.34 | 231.34 | 231.34 | 231.34 |
 
-"Then he can go for us," said Oliver, and he stood the postman on the lower edge of the paper, an hour before noon. "I can't see the whole line there. But he doesn't have to see the whole line. He goes to noon, and he stops on the way, and each time he stops I read the pen above him. If I always halve the time that's left, he comes as near as he likes, and he never steps on noon."
+The first line looks like the most certain limit in the world, to the last digit. Then he started at $0.3$ and got the second line, which is just as certain. A computer that creeps up to a point with powers of ten is one walker, however many digits it prints. It can make you suspect a limit. If two roads disagree, it can show you that there is none. That there is one, it can never show.
 
-He was right about that, and he knew it. He bet the porridge pot on it, the one from yesterday, with the black bottom.
+Walkers have another use, and so they stay with us for the rest of the book. A rule about the limits of sequences often becomes a rule about the limits of functions: we send it along with an arbitrary walker.
 
-The postman stopped at sixty minutes, and Oliver laid the ruler above him. Two hundred and forty. He stopped at thirty minutes. Two hundred and forty. At fifteen, two hundred and forty. At seven and a half, and at less than four, and Gelsoth had to bring the magnifying glass, and at less than two. And each time, to a hair, it was two hundred and forty.
+## The road so far
 
-| Minutes to noon | 60 | 30 | 15 | 7.5 | 3.75 | 1.875 |
-|---|---|---|---|---|---|---|
-| The postman reads | 240 | 240 | 240 | 240 | 240 | 240 |
+![Figure 7. The two arrows are the two directions of the criterion. Below them stand two tests that you can really carry out.](figs/07-en.svg)
 
-"Six times!" said Oliver. "Yesterday Alice had only numbers that came *near* it. This one says it outright. Write it down!"
+The spoiler was the only one of them whom Alice wrote a song for. She thought that somebody who works so hard to be wrong deserves one.
 
-Gelsoth already had the pen in his hand. He looked at the sheet, and he looked at Alice, and he did not dip it.
+::: {.verse}
+**The Spoiler's Song**
 
-And what would you do? Six readings, and all of them the same, and the postman could go on like that for ever. Do you write 240 into the book? If you do not trust it, what could you do so that Oliver does not trust it either?
-
-![Figure 2. The sheet of the quarrel. The postman halves the time to noon at each step, and wherever he stops the line is at 240.](figs/2-postman.svg)
-
-## The soldier
-
-"May I have the other one?" asked Alice.
-
-She blew the dust off the soldier and put him on the edge of the paper. She did not put him at sixty minutes. She moved him along a little, with one eye on the line above him, and let him go at fifty.
-
-"That isn't a round number," said Oliver.
-
-"Nobody said that he must be round. He does the same as yours. He halves it each time. He only got up ten minutes later."
-
-She laid the ruler above him. Two hundred and thirty.
-
-"That's one," said Oliver.
-
-At twenty-five minutes it was two hundred and thirty. At twelve and a half it was two hundred and thirty. The soldier had no gun, but he went straight to noon, step by step, just as the postman did, and he came just as near. He said two hundred and thirty each time.
-
-| Minutes to noon | 50 | 25 | 12.5 | 6.25 |
-|---|---|---|---|---|
-| The soldier reads | 230 | 230 | 230 | 230 |
-
-It became quiet, except for the pen.
-
-"One of them is lying," said Oliver at last.
-
-"They're made of tin," said Alice. "They read what's there."
-
-"Then it's something in between. Two hundred and thirty-five."
-
-"And if I find a third one?" She looked for a thimble in the sewing box and let it start at thirty-six minutes. Two hundred and fifty. At eighteen, two hundred and fifty. At nine as well.
-
-Oliver sat down. He took the postman in his hand and looked at him from all sides, as if it were written on him somewhere. He was thinking about the bet of yesterday. Suppose he said two hundred and forty, and she said a finger. Then he would have to name a time, five minutes, or one, or a second. And however short it was, the soldier would come by in it, ten centimetres too low, and the thimble too, ten centimetres too high.
-
-"I can't name one," he said. "There isn't any. Not for two hundred and forty, and not for another number either. No number has them both within a finger."
-
-"So where does the line go?" asked the professor. It was twelve o'clock, and he had not stood up, because Euclid was asleep on him.
-
-"It goes to noon," said Oliver, "and it doesn't go to any height."
-
-![Figure 3. The soldier and the postman walk in the same way to the same noon. The one reads 230 at each stop and the other reads 240. So the line goes to no height at all. In grey stands the thimble at 250.](figs/3-soldier.svg)
-
-## One hole that is right
-
-Gelsoth turned back the pages of the big book. It took him some time to find the day. *Water at noon*, stood there, *hole*.
-
-"This one stays," he said, and he sounded nearly cheerful. "Fourteen thousand sheets, and on this one I was right."
-
-"But why was yesterday good enough, then?" Oliver asked. He had taken Monday's sheet and put the postman on it. The postman read 237, and then 238.2, 239.1, 239.5 and 239.8. The soldier read something else at each stop, and so did the thimble. They came from the left, and Alice let them come from the right too. In big steps, in small steps, one of them in steps of which each was a third of the one before. None of them read what another one read. "But they all go to the *same*," said Oliver. "Whoever I send."
-
-"You haven't sent all of them," said the professor.
-
-"No. I'd be here until spring." He turned the postman round in his fingers. "To say no, I need only two who don't agree. To say yes I would need all of them."
-
-"Or the bet," said Alice. "If I can name the minutes for each nearness, then every walker comes into those minutes some day, and then he can't do anything else. They all go with it at once."
-
-That was the most expensive sentence of the day, because now nobody could say any more that Oliver had not understood it. He got up and looked for the pot.
-
-"What happened to the brothers?" asked Alice.
-
-"I took the key." Gelsoth pulled at a string round his neck, and there it hung, black and as long as a hand. "The water board wrote to me that there has to be one for the wheel, not two. The mill stands still now, and the cellar is full of apples. On Sundays they have dinner together. It never was about the water." He put the key back under his shirt. "They still want to know who was right on that day."
-
-"Neither," said Oliver from the washbasin.
-
-::: {.play #tin-walkers}
-![](figs/play-still.svg)
-
-**Two tin walkers.** Choose a sheet, choose when the walker sets out and how he walks, and send him to noon. Then decide whether the line goes to a height. To say no, you need two walkers who disagree. And be careful with a sheet on which the first two are of the same opinion. On paper you need one wild line and two buttons. One player moves the buttons to the middle, and the other one reads the line above them.
+| One hour, one step. Then half, then third:
+|     A step in each, and each step bad.
+| I come to noon and bring you word
+|     Of every quarrel that you had.
+|
+| But if you win at every size,
+|     I find no stone where I can stand.
+| I pack my shoes, I dry my eyes,
+|     And go to spoil some other land.
 :::
+
+Gelsoth took the cardboard out from between the two reports and laid them side by side. In the back room of the gauge house there is a third pen, which has no float and has never touched the water. It writes only what two other pens tell it. If the two come to rest at noon, does the third one come to rest as well?
 
 ## The mathematical secret
 
-A walker is a sequence. His stops $x_1,x_2,x_3,\dots$ go to the place $a$, and none of them is $a$. What he reads is the sequence $f(x_1),f(x_2),f(x_3),\dots$
+> Let $f$ be a function with domain $D$, and let $a$ be a place with points of $D$, other than $a$, as near as we like.
+>
+> **Sequential criterion.** $\lim\limits_{x\to a}f(x)=L$ if and only if, for every sequence $(x_n)$ in $D$ with $x_n\ne a$ and $x_n\to a$,
+>
+> $$f(x_n)\to L$$
+>
+> **Test for no limit.** If two such sequences give $f(x_n)\to L$ and $f(y_n)\to M$ with $L\ne M$, or if for one of them $f(x_n)$ has no limit, then $f$ has no limit at $a$.
+>
+> **Example.** $f(x)=\sin\dfrac\pi x$ has no limit at $0$: it is $0$ at each $\dfrac1n$ and $-1$ at each $\dfrac2{4n-1}$.
+>
+> The criterion also holds for one-sided limits (all $x_n$ on that side) and at infinity ($x_n\to\infty$).
 
-> **The sequential criterion.** $\lim_{x\to a}f(x)=L$ is true exactly when for *every* sequence $x_n\to a$ with $x_n\ne a$ the readings go to $L$, that is $f(x_n)\to L$.
+How to read the signs: $(x_n)$ is a sequence, the walker, and $x_n$ is his stop with the number $n$. The arrow in $x_n\to a$ says that the sequence has the limit $a$. The sign $\sin$ belongs to a wave that goes up and down between $-1$ and $1$. It gets its exact meaning in a later chapter. Here we need only that it is $0$ at all whole multiples of the number $\pi$, and that halfway between them it is $1$ and $-1$ by turns. The sheet of the quarrel is $240+10\sin\dfrac\pi s$. For $s=\frac13$, for example, $\frac\pi s$ is $3\pi$, a whole multiple of $\pi$. So the wave is $0$ there, and the height is $240$.
 
-One direction is Alice's sentence. If each $\varepsilon$ has its $\delta$, then every walker is some day nearer to $a$ than $\delta$, and from there on he reads numbers within $\varepsilon$ of $L$.
+## Alice's notebook
 
-The other direction is Oliver's. Suppose the bet is lost for one $\varepsilon$. Then no $\delta$ helps, not 1, not $\frac12$, not $\frac13$. So for each $\frac1n$ there is a bad place $x_n$, nearer to $a$ than $\frac1n$, where $f$ is at least $\varepsilon$ away from $L$. Send a walker over just these bad places. He goes to $a$, and what he reads does not go to $L$.
-
-The best-known sheet with a quarrel in it is $\sin\frac1x$ at the place 0:
-
-| Walker | stops | reads |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| The postman | $x_n=\dfrac1{n\pi}$: 0.318, 0.159, 0.106, ... | 0, 0, 0, ... |
-| The soldier | $x_n=\dfrac1{2n\pi+\pi/2}$: 0.127, 0.071, 0.049, ... | 1, 1, 1, ... |
+| Walker | Footsteps on the paper that come to noon | Turn a question about functions into one about sequences |
+| Limit, so all agree | Three walkers and one number | Calculate a limit along any convenient road |
+| Two who bring home different numbers | Round marks at 240 and paws at 230 | Prove that there is no limit |
+| The spoiler | One bad step in each window | See why "every walker brings home 240" is enough |
+| One road only | The machine with three times 240 | Not to trust many digits |
 
-Two walkers, two answers, no limit. This is the shortest way to show that there is none, and one never has to say a word about $\varepsilon$.
+## Think about it
 
-The trap is the postman. *One* sequence with $f(x_n)\to L$ proves nothing, however beautifully it behaves. It only says that no other number than $L$ comes into question.
+1. Two walkers on some sheet both bring home $7$. What do you know about the limit?
+2. Can a walker on the sheet of the quarrel bring home $245$?
+3. A curve has the height $1$ at each time that is a fraction and the height $0$ at every other time. Send one walker to $0$ with the stops $\frac1n$ and another with the stops $\frac{\sqrt2}n$. What do they bring home? (In Chapter 1, "The Landing without a Mark", we saw that $\sqrt2$ is not a fraction.)
 
-The criterion also has a gift for us. Everything that Chapter 2 knows about limits of sequences is now true for limits of functions, because one sends a walker and lets him do the work. For limits from one side one takes only walkers from that side, and for limits at infinity the walkers go on to the right for ever.
-
-## Puzzles
-
-1. Find two walkers who show that $\cos\frac{\pi}{x}$ has no limit at 0.
-2. On a sheet the line is at 0 everywhere, but at $1,\frac12,\frac13,\frac14$ and so on somebody has put a drop of ink at the height 1. The line itself has a hole there. Which walker never sees a drop? Has the sheet a limit at 0?
-3. A thousand walkers go to $a$, and each of them reads numbers that go to 7. What do you know now, and what do you not know?
-
-::: answers
-**1.** With $x_n=\frac1{2n}$ one reads $\cos(2n\pi)=1$, and with $x_n=\frac1{2n+1}$ one reads $-1$. **2.** For example the walker with $x_n=\frac{\sqrt2}n$, because none of his stops is one of the places. He reads 0 each time. The one who goes over $\frac1n$ reads 1 each time. So there is no limit. **3.** If there is a limit, it is 7. Whether there is one, you do not know. Number one thousand and one can read 8.
+::: {.answers}
+**Answers.** 1. Only this: if there is a limit, it is $7$. There may be a third walker with another number. 2. Yes. Every wave goes through $245$ on its way from $240$ to $250$, so he puts one foot at such a place in each wave. For every height from $230$ to $250$ there is a walker who swears to it. 3. The first calls out $1$ each time and brings home $1$. The number $\frac{\sqrt2}n$ is never a fraction, because $n$ times a fraction is a fraction, and $\sqrt2$ is none. So the second calls out $0$ each time and brings home $0$. There is no limit at $0$. We shall meet this curve again.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Two angry brothers cannot turn a wheel twice as fast each time. After the tenth answer they would have less than two seconds for it. A real line stops trembling somewhere, and under the glass one would see an ordinary piece of it that goes to an ordinary height. The sheet of the quarrel goes on trembling at each scale, and this exists only for a formula. The soldier would also have to start at 50.45 minutes to read 230 to the last digit, and not at 50. At 50 he reads 230.03.
+**A limit is a kind of walk.** When Augustin-Louis Cauchy explained the word limit in his textbook of 1821, he did not speak of bands and windows first. He spoke of values that follow one after another. If the successive values that are given to a variable approach a fixed value, he wrote, so that in the end they differ from it by as little as one wishes, then this value is called the limit of all the others. That sounds very much like Alice's walkers. In the same work he also used the letter $\varepsilon$. Today we know that both ways of speaking say the same, and the spoiler is the reason.
 
-That every walker reads the truth in time needs one more rule. A tin postman stops at places that one can name beforehand. In the proof above, the walker chooses his stops one after the other, each time somewhere in a set of bad places. Mathematicians call the right to do this the axiom of choice, or a small part of it.
-
-## On the landing
-
-The pot had to be scrubbed with sand. The light in the hut was on, Gelsoth had written it down, and Oliver sang, because then a pot goes faster. Alice said that the pot had the better voice.
-
-::: verse
-| The postman went to noon by halves.
-| "Two-forty," he would say.
-| The soldier said "Two-thirty," and
-| he went the selfsame way.
-|
-| I shouted, "One of you is wrong!"
-| They never made a sound.
-| When two come home with different news,
-| then that is what they found.
-:::
-
-He turned the pot upside down to dry, and then he stopped singing.
-
-The pen scratched. It had scratched since yesterday, and one no longer heard it. But now there was something else, thinner, behind the wall with the coats. It did not keep time with the pen. When the pen was quiet it went on, and it did not sound like one mouse. It sounded like two.
-
-"Mr Gelsoth?" said Oliver. "Who else writes here?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · An infinity of values**
-
-In 1821 Augustin-Louis Cauchy printed his lessons in analysis for the École Polytechnique in Paris. In the introduction he looks at several expressions while $x$ goes to 0. The limit of $\sin x$ has one value, he says, and it is 0. The limit of $\frac1x$ takes two values, $+\infty$ and $-\infty$. And the limit of $\sin\frac1x$ "admits an infinity of values between the limits −1 and +1". He let a limit have many answers, one for each walker. Today we say that there is no limit, but the picture behind it is the same.
-
-*Source: Cauchy's Cours d'analyse, An Annotated Translation, Bradley and Sandifer, Springer 2009, preliminaries.*
-:::
-
-::: card
-**At work today · The machine that seems to stand still**
-
-Some lamps on alternating current get brighter and darker many times in a second. If a machine turns in step with this, each flash finds it in the same position. It then seems to stand still, or to move in another way than it does. Each flash is one stop of a walker, and all the stops say the same thing. The British safety office writes in its guide to lighting that this is not common with modern lamps, but that it can be dangerous where it happens, and that one must do something about it.
-
-*Source: Health and Safety Executive, Lighting at work, HSG38, second edition 1997, paragraph 28.*
-:::
-
-::: links
-**Next tale:** 5.3, *The Sheet with Three Pens*. Behind the coats there is a cold room.
-
-**Look back:** 3.3, *The Gull That Always Comes Back*. There one picked some of the lamps out of a row. Here one picks some of the moments out of an hour.
-
-**A postcard from the station N2** (Multivariable Calculus): *"Dear Oliver, on your line one can come to noon from the left and from the right. With us one comes from all sides, and round corners as well. Please send more tin. Edmund & Sons, Footpath Branch."*
-
-**In the Math3 Handbook:** N1, section 5.2, theorem `thm:sequential-criterion`, corollary `cor:cont-no-limit-test`, example `ex:cont-sequential-no-limit`, remark `rem:cont-sequential-variants`, pitfall `pit:cont-one-sequence`.
-:::
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", entry "Limit", MacTutor, University of St Andrews.*
