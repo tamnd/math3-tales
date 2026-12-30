@@ -1,225 +1,168 @@
 ---
-title: How Many Keys Does a World Need?
+title: The Price of a World
+form: 2
 ---
 
-::: sofar
-**The story so far.** Whatever lies in the red velvet box on Saturday at six will be all the keys that the village has left. The box is fussy. It takes a key only if one cannot make it out of those that lie there already. The Lower Street needs two keys and the market needs three. The hill is still to come, with the railway and the field and the observatory, and Edmund expects the worst.
+"Worlds, by the key," says the price list on Edmund's door, and under it there are three lines. A railway line that never ends costs one key. The top of a small table costs two. The cupboard for the brooms costs three.
+
+The railway company has paid, and is quietly pleased. The owner of the broom cupboard has not paid. He comes every morning to say that a man could cross his cupboard in one step, and that a railway to the edge of the earth should cost a little more than that.
+
+On a Tuesday there came also the rival locksmith, with a tall hat and a small case. The list was nonsense, he said, but for another reason. How many keys a world needs is a question of skill. A clumsy man needs two for a table top, and he himself needed only one. If he was wrong, Edmund could have the hat. Does the number of keys belong to the world, or to the locksmith?
+
+## One very good key
+
+A complete set, which misses no place and gives each place only one recipe, is called a **basis**. Edmund's basis for the table top was $\mathbf e_1=(1,0)$ and $\mathbf e_2=(0,1)$, one key for the east and one for the north.
+
+The rival opened his case. On blue silk lay one key with teeth on both sides, and it pushed the pin $17$ squares east and $4$ squares south in a single turn. He turned it left, then right, and then by such small parts of a turn that he had to hold his breath. The pin ran up and down one line. It was a very long line, and none of the crumbs on the rest of the table was ever touched.
+
+He was not a bad locksmith, and the next day he came back with a second key. The pin now went everywhere, but that made two keys, the same number as Edmund's. On the third day he added a third key, for he had begun to enjoy it, and then there were places with two recipes.
+
+::: {.verse}
+**The Locksmith's Hat**
+
+| "I'll do it with one key, or eat
+| My hat," he said, and took a seat.
+| He turned it left, he turned it right,
+| He turned it half the summer night.
+| The pin ran up, the pin ran down
+| One line, as trains run into town.
+|
+| Said Edmund, "Let your keys replace
+| The keys of mine that held their place:
+| No more of yours can come than go.
+| Now let us change about, and so
+| No more of mine. The sets agree.
+| Now hang your hat up next to me."
 :::
 
-"By the metre," said Edmund again on Thursday morning, and he tied the bucket to the wheelbarrow.
+## Why the hat was lost
 
-He had been to the hill three times in his life. He had worked it out in the night. The Lower Street was two hundred paces long and needed two keys, so that was one key for each hundred paces. The market was a little generous. But the railway went from the hill to the sea, and he had never met anybody who had seen the end of it. On the counter there had been twenty-eight keys left for the hill, and he had put them all in. The hundred and seventy-two from the bucket were coming too. "And if it isn't enough," he said, "I shall have to file at night."
+The second half of the poem is a proof in a few words, and here it is again more slowly. Suppose that the rival has any basis of the table top, with $m$ keys, and that Edmund has one with $n$ keys. We know the rule of the board with hooks: independent keys can drive out the keys of a set that spans, one for one, so there are never more independent keys than keys that span.
 
-Alice carried the box. Oliver pushed the barrow. It rattled so much that the dogs came out.
+Now use it twice. The rival's keys are independent, and Edmund's span the table, so $m\le n$. But Edmund's keys are independent too, and the rival's span the table, so $n\le m$. Two numbers of which neither is larger than the other are equal.
 
-## The longest thing in the world
+![Figure 1. The same rule, used in both directions. First the rival's keys replace Edmund's, so m ≤ n. Then Edmund's keys replace the rival's, so n ≤ m.](figs/01-en.svg)
 
-At the crossing stood a woman with a red flag under her arm. She was the crossing keeper. She had been there for nineteen years, and she did not say much, because every time she started a train came.
+So all bases of one space have the same number of vectors, whoever makes them, and however long, crooked or expensive they are. The number is called the **dimension** of the space and written $\dim$. The table top has $\dim=2$.
 
-Beside the track stood a small hut, and a kilometre further on stood another one, and behind that there was another. They became smaller and smaller, and at the end they were dots.
+## Not the size
 
-"How many are there?" asked Edmund in a low voice.
+The dimension is $1$ for the railway line, $2$ for the table top and $3$ for the cupboard, and it says nothing about how large a thing is. It counts the choices that a person must make to say where he is.
 
-"I've got to four hundred and twelve," said the crossing keeper. "Then it was my dinner time."
+![Figure 2. On the line one number says where the pin is. On the table top it takes two numbers, and in the cupboard three.](figs/02-en.svg)
 
-Edmund took hold of the wheelbarrow. "And how many keys have you got?"
+On the railway one choice is enough: how far from the station. In the cupboard we choose how far in, how far to the side, and how high, even if there are only a few inches of each. (To a mathematician the line, the table top and the cupboard go on for ever in their directions. We must be able to turn a key as often as we like, and end nowhere outside. The owner of the cupboard was told that this was included in the price.)
 
-"One," said the crossing keeper.
+One must also not count the numbers that are written down. The roof of Edmund's shop is a tilted plane, and a cat on it has three numbers: so far east, so far north, so high. But the cat has only two choices. For each point of the floor below there is one height of the roof, $z=\tfrac12x+\tfrac12y$, and the third number follows from the other two.
 
-They tried it at the first hut. She put in the key, turned it once, and opened the door. At the second hut she turned it twice. At the third one, three times. The First Surveyors had built the locks so that the mark moved on by the same piece from hut to hut. At the four hundred and twelfth one turns until one's arm hurts, but one turns the same key.
+![Figure 3. The tilted roof. Two arrows are enough for it: p goes two east and one up, q goes two north and one up. The point over (3, 1) has the height 2, and it has no other.](figs/03-en.svg)
 
-"That can't be," said Edmund. He had nineteen more for the railway in the bucket. He tipped them all out in the grass, and Alice set the box beside them. He laid in the first one, and the velvet closed round it. He laid in the second, and the velvet pushed it out. It pushed them all out, up to the last one. Then he emptied the box and began with another key, and then with the crookedest of them all. Each time the first one stayed, and none of the others did.
+The two arrows $\mathbf p=(2,0,1)$ and $\mathbf q=(0,2,1)$ reach the whole roof, so the roof has dimension $2$. Here home is a point of the roof, the one with the numbers $(0,0,0)$. A roof that does not go through home would not be a space in our sense, because the pin must be able to stay at home.
 
-"It's the longest thing there is," said Edmund. He was a little offended on behalf of the railway. "And it needs *one*."
+## Three handles and one curve
 
-![Figure 1. Huts as far as one can see, and the crossing keeper with her key. Edmund has brought two hundred, to be on the safe side.](figs/1-railway.svg)
+A machine in the window of the shop draws curves on a sheet of paper. It has three handles, for the numbers $a$, $b$ and $c$, and it draws the curve $y=a+bx+cx^2$. The sheet is flat, and so Oliver wrote "dimension 2" on it.
 
-## Smaller, and yet more
+![Figure 4. One machine and three handles. The first moves the curve up and down. The second changes how steeply it crosses the y axis, as the short black lines show. The third bends it more. The blue curve is the same in all three pictures.](figs/04-en.svg)
 
-Beyond the track was the field. It had a hedge round it, and one could walk across it in five minutes. In the grass stood low stones in rows, and in each stone was a small iron door. The First Surveyors had kept something in them once, probably sandwiches.
+He had counted the wrong thing. The question is not where the curve lies, but how many choices there are when we pick a curve. There is one for each handle. Every such polynomial is one combination of $1$, $x$ and $x^2$, and the space of them, which is called $\mathcal P_2$, has dimension $3$.
 
-"One can see where that ends, at least," said Edmund, and he breathed again. "Half a key."
+A condition can take a choice away. If all curves must go through the point $(1,0)$, then $a+b+c=0$. We choose $b$ and $c$, and $a=-b-c$ is fixed. Each free choice gives one key: set this choice to $1$ and the others to $0$. With $b=1$ and $c=0$ we get $x-1$, with $b=0$ and $c=1$ we get $x^2-1$. All the other curves are $b(x-1)+c(x^2-1)$, so the choices are just the weights of the two keys, and the dimension is $2$.
 
-But the crossing keeper's key opened only the stones along the track. Behind them began a second row, and then a third, and however much she turned, the bolts never came there. It took a second key, one that led away from the track.
+| Space | What we may choose | $\dim$ |
+|---|---|---:|
+| $\mathcal P_{10}$, polynomials up to $x^{10}$ | The numbers in front of $1,x,\dots,x^{10}$ | $11$ |
+| Matrices with $10$ rows and $10$ columns | Each number | $100$ |
+| Symmetric matrices with $3$ rows and $3$ columns | The diagonal and the three numbers above it | $6$ |
+| Photographs with $1920\times1080$ dots in colour | Red, green and blue of each dot, any numbers | $6{,}220{,}800$ |
+| Only the zero vector | Nothing | $0$ |
 
-Nine of Edmund's keys were for the field, and no two of them did the same. Oliver began with the crossing keeper's key, and then he took the one that led straight away. The box pushed out all the others. "I'd have done it quite differently," said the crossing keeper, and she did it quite differently, with two keys that both went slantwise. The box pushed out all the others again.
+A symmetric matrix is its own mirror image in the diagonal, the line from the upper left corner to the lower right, so what is below is fixed by what is above. For the photographs we must allow all numbers, also negative ones, or sums and multiples would lead out of the space. In the last row the basis is the empty list, a box without any key. The pin has to stay at home, and for that no key is needed. The key $\mathbf 0$ is no use either, since a list with $\mathbf 0$ in it is never independent.
 
-"Two and two," said Oliver. He wrote it down.
+## A world inside a world
 
-Edmund did not believe it. He emptied the box and tried thin keys, and then he tried short ones, because of the space. He tried it in the order of the alphabet. Seven times he filled the box, and seven times there were two keys in it at the end. They were hardly ever the same two.
+The table top fits in the cupboard, and the railway line could lie on the table top. How large can the dimension of a space be that lies in another one?
 
-"But the field is much *smaller*," he said. He looked from the field to the railway and back. "It's got a *hedge*."
+A basis of the inner space is an independent list in the outer one, so it has at most as many keys. In our space of three dimensions we find the zero vector alone, lines through home, planes through home, and the whole space. There is nothing between them, and a world of dimension $2\tfrac12$ is not on the list.
 
-## The wardrobe
+![Figure 5. All the kinds of spaces inside the space of three dimensions. Each of them goes through home.](figs/05-en.svg)
 
-Behind the field, below the observatory, stands the shed where Henry the astronomer keeps his balloon. It is so narrow that William once took it for a wardrobe. The balloon takes up most of it. In the corner is a rack for the bags of sand, and the rack has twenty-seven doors, each as big as a playing card. Three across, three one above the other, and three one behind the other, so that one has to reach through the front ones to get to the back ones.
+If the inner space has the dimension $3$ too, it is the whole. For suppose that a place were left outside. A key that goes to that place could be added to the three, and the four would be independent, in a space where three keys span. That cannot be.
 
-Edmund looked in and was happy for the first time that day. "One," he said. "At the most. One could heat the whole thing with a candle."
+The same thought saves half of the work when we test a basis. If we know that the dimension is $n$, and we have a list of just $n$ vectors, one of the two tests is enough.
 
-Alice put down the box in front of the shed.
+| What we know of the $n$ vectors | Why they are a basis of a space of dimension $n$ |
+|---|---|
+| They are independent | If they missed a place, we could add a vector. Then $n+1$ would be independent, and that is too many. |
+| They span | If they were dependent, we could take one out. Then $n-1$ would span, and that is too few. |
 
-What do you think? How many keys will be in the box at the end, for the longest thing in the world, for a field with a hedge, and for a wardrobe? And does it depend on which one you put in first? Try it before you read on.
+For example, $1$, $x-1$ and $(x-1)^2$ are independent, since each contains a power of $x$ that the ones before it do not have, and so is no recipe of them. There are three of them in $\mathcal P_2$. So they are a basis, and nobody has to show that they reach each polynomial.
 
-::: {.play #velvet}
-![](figs/play-still.svg)
+The number of vectors must be right for this. One key alone is independent, and it is still no basis of the table top.
 
-**The fussy box.** Choose a place and lay its keys in the box one after the other. The velvet keeps each key that cannot be made from the ones that lie there, and it pushes out the others. When nothing more goes in, the box writes down the number. Empty it, start with another key, and fill it again. At the end there is a place where the box is never full. On paper, write the numbers on slips and lay them in a row. A slip may stay if you cannot make it from those before it.
+## The world without a price
+
+Then somebody asked for the space of all polynomials, with no limit for the powers. Edmund took a sheet and began to list the keys: $1$, $x$, $x^2$. After supper he was at $x^{40}$. However long a list he makes, there is a highest power in it, say $x^N$, and $x^{N+1}$ cannot be made from the list. So no finite list spans this space, and we say that it has **infinite dimension**. On the door, under the broom cupboard, there is now a fourth line: "Please ask tomorrow."
+
+## The road so far
+
+![Figure 6. One number and four ways to use it.](figs/06-en.svg)
+
+The rival's hat hangs next to the board with the hooks. The number of keys belongs to the world, and the skill of a locksmith can only change which keys they are.
+
+::: {.verse}
+**Edmund's Price List**
+
+| A railway line that has no end
+| Costs just one key to hire, my friend.
+| A table top, though it be small,
+| Costs two, to run about it all.
+| The cupboard where the brooms are kept
+| Costs three, although it's never swept.
+| And if your world is but a dot,
+| Keep all the money that you've got,
+| And leave the keys upon the shelf:
+| A dot is open by itself.
 :::
 
-It was three. It was three when Oliver filled it, and it was three when Alice filled it with her eyes shut. One key led across, one led upwards, and one led to the back, or it was three others, all of them crooked. Edmund had seventeen for the rack, and in the end fourteen of them always lay in the grass.
-
-"So the biggest one needs the fewest," said Edmund slowly, "and the smallest one needs the most." He sat down on a sandbag. For thirty-one years he had sold flour by weight and cloth by the yard, and now there was something here that one could sell in no way at all.
-
-## Why it is always the same number
-
-"The box is a good box," said Oliver, "but how does it *know*? It could happen to end with two today and three tomorrow."
-
-He looked for a long time at the two little heaps, his keys for the field and those of the crossing keeper. Then he laughed.
-
-"It's the queue," he said. "It's Tuesday." He laid his two keys on the wall. "Look. Those are mine, and they open the whole field. Now *she* comes with hers, and hers aren't copies of each other. The first one comes in and pushes out one of mine. The second one comes in and pushes out the other. If she had a third one, there would be nobody left to push. So she can't have more than I have."
-
-"And you?" said the crossing keeper.
-
-"I can't have more than you have either. It's the same, only the other way round." He put down his pencil. "If neither has more than the other, then it's equal. It doesn't matter who chooses. The number doesn't belong to the keys at all. It belongs to the *field*."
-
-A train came. When it had gone by, the crossing keeper was still nodding.
-
-"It's called the *dimension*," said professor Abel. He had come up by the footpath with a bag of sandwiches, and he had one in his hand. "People like to say 'the third dimension', as if it were a place where one can go. But it's only a number. One counts the keys."
-
-![Figure 2. The railway, the field and the rack. How big a place is does not matter. What counts is in how many directions one can go without a copy.](figs/2-places.svg)
-
-## Henry's door
-
-Now only the observatory was left. Henry lends nothing, and he came to the door with his key in his fist.
-
-"We don't even need it," said Oliver, to calm him down. He was in good spirits, and he had a good reason. All day long he had been bothered by the teeth of the hill keys, because there were eight of them, and a tale gets long if one always writes eight numbers. The front five never did anything of their own. When the last three bolts stood right, the front ones stood right as well. They went along like a dog on a lead. So from noon on he had written down only the last three. The crossing keeper's key was $(1,0,0)$, the one for the field was $(0,1,0)$, and the one for the rack was $(0,0,1)$.
-
-"And yours is one, one, one," he said to Henry. "So it's a copy. One turn of each of ours, and we're in."
-
-He turned one after the other. The last three bolts went to one, one and one. The door stayed shut.
-
-"There," said Henry.
-
-Alice was standing on tiptoe in front of the little window. "Oliver," she said. "What did the front ones do on *his* key?"
-
-Oliver looked at it. On Henry's key the five teeth at the front were filed flat. On the lock the front bolts stood at one, at three, at nought, at two and at one, somewhere in the middle, and there they had no business to be.
-
-"But they've always gone along," he said.
-
-"Up to here," said Alice.
-
-She laid the three keys in the box and Henry's behind them. The velvet thought about it for a moment, or it looked as if it did. Then it closed. Four.
-
-Oliver took his notebook and wrote down all the eight numbers of every key again, for all of them, from the beginning. It took him until tea. He did not say a word, and nobody else said one.
-
-## Five and four
-
-On the way down the wheelbarrow rattled as loudly as on the way up, because they were bringing back a hundred and ninety-six keys.
-
-"Two for the Lower Street," Oliver counted. "Three for the market. That's five for the whole harbour side. And four for the hill. The railway is in that, and the field, and the rack, and Henry."
-
-"Nine," said Edmund. He was almost cheerful. That morning he had reckoned with hundreds. "Nine keys for a whole village. That goes in a coat pocket."
-
-Alice had stopped. She had the box under her arm, and she opened it as if she were not quite sure. Four on the left. Three on the right. And the star.
-
-"Eight," she said.
+The owner of the broom cupboard paid at last, and wanted his three keys sent to his house. Oliver wrote on the parcel where the house was. It was two numbers, since a town, like a table top, has dimension $2$. Alice looked over his shoulder and said that the numbers were wrong. Oliver said that they were right. If a place in the town needs two numbers, which two numbers are they?
 
 ## The mathematical secret
 
-A space has many bases. But if one of them has $n$ vectors, then each of them has $n$ vectors. This number is called the **dimension** of the space.
+> **Theorem.** If a space $V$ is spanned by finitely many vectors, all its bases have the same number of vectors. This number is the **dimension** $\dim V$. The space $\{\mathbf 0\}$ has dimension $0$.
+>
+> **Subspaces.** If $U$ is a subspace of $V$ and $\dim V$ is finite, then $\dim U\le\dim V$. If $\dim U=\dim V$, then $U=V$.
+>
+> **Shortcut.** If $\dim V=n$, then $n$ independent vectors in $V$ are a basis, and so are $n$ vectors that span $V$.
 
-$$\dim V=\text{the number of vectors in any basis of }V$$
+A subspace is a space inside another one: it contains $\mathbf 0$, and sums and multiples of its vectors stay in it. The sign $\{\mathbf 0\}$ means the space with only one vector, the zero vector. If no finite list spans $V$, one says that $V$ has infinite dimension.
 
-The reason is the exchange lemma, twice. The first basis makes everything, and the second one is independent, so the second is not longer than the first. Then you change the parts. So the number belongs to the space and not to whoever chose the keys.
+## Alice's notebook
 
-| World | Dimension |
-|---|---:|
-| Home, and nothing else | 0 |
-| The railway | 1 |
-| The field | 2 |
-| The rack in the shed | 3 |
-| Polynomials up to degree 10 | 11 |
-| Tables of ten rows and ten columns | 100 |
-| Messages of 1,000 bits | 1,000 |
-| Grey pictures of 100 by 100 points | 10,000 |
-| Colour pictures of 1,920 by 1,080 points | 6,220,800 |
-| All polynomials | No number is enough |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Dimension | The number of keys in any complete set | Give each space one number that nobody can bargain about |
+| Always the same number | Two boxes of keys, each driving out the other | Compare two bases without looking at the keys |
+| Free choices | A cat on the roof, with three numbers and two choices | Find the dimension quickly |
+| Subspaces | Dot, line, plane, all | Know which sizes are possible |
+| The shortcut | $n$ keys on $n$ hooks | Do one test in place of two |
 
-A picture lies flat on the table. All the same, each of its points can become lighter or darker without asking the others, and each is a direction of its own. The *sheet* has two dimensions. The *space of all pictures* on it has thousands.
+## Think about it
 
-![Figure 3. A picture of 25 points is a list of 25 numbers. So it is one single point in a world of 25 dimensions.](figs/3-picture.svg)
+1. What is the dimension of the space of all lists $(x,y,z,w)$ with $x=y$ and $z=w$?
+2. Can five polynomials from $\mathcal P_3$ be independent?
+3. Two planes through home lie in space, and one contains the other. What do we know about them?
 
-In the last line stands a world of another kind. Take any finite set of polynomials. One of them has the highest degree, and the next power after that cannot be made from them. The box never gets full. Such a space is called **infinite-dimensional**.
-
-And counting saves work. If you know that a space has dimension $n$, and you have $n$ independent vectors in it, you need not check whether they reach everything. They do. If a door were left over, its key would be number $n+1$, and there is no place for it.
-
-## Try it at home: the game with four moves
-
-Draw a square with nine fields. Two people play. You take turns to write a number in an empty field, any number you like. There is only one rule. At the end each row and each column must add up to nought. So if a field is already fixed by the others, nobody may use it as a move, and you fill it in at once. Whoever makes the last free move wins.
-
-![Figure 4. The bright fields were chosen freely, and the grey ones had no choice. Two games, other fields, and both times there are four.](figs/4-game.svg)
-
-Let the other person begin, and you will win. You will also win the second time, and the tenth time. The tables of this kind are a space of dimension 4. However you play, there are always exactly four free moves, and the second player makes the last one. Do not tell anybody before the third game.
-
-## Puzzles
-
-1. What is the dimension of the space of all tables with two rows and three columns?
-2. The four numbers $a$, $b$, $c$, $d$ must add up to nought, and otherwise they may be what they like. What is the dimension of this space?
-3. Somebody shows you three keys for the rack in the balloon shed. You see at once that the third one cannot be made from the first two, and that these two are not multiples of each other. Which doors do you still have to try?
-
-::: answers
-**1.** 6. Each field is a direction of its own. **2.** 3. One can choose three of the numbers freely, and then the fourth has no choice. **3.** None. Three independent keys in a space of dimension 3 are a basis, so they open all the 27 doors.
+::: {.answers}
+**Answers.** 1. It is $2$. We choose $x$ and $z$, and the rest is fixed. A basis is $(1,1,0,0)$ and $(0,0,1,1)$. 2. No. The space $\mathcal P_3$ has the basis $1,x,x^2,x^3$, so its dimension is $4$, and more than four vectors are dependent. 3. They are the same plane. Both have the dimension $2$, and a subspace with the full dimension is the whole.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The huts, the stones and the doors of the rack are single places, and between them there is nothing. For the space itself the keys may also be turned a half or a third, and then the railway becomes a line without gaps. The number of keys stays the same. And there are more kinds of dimension than this one. Somebody who measures a coastline or a cloud counts in another way, and sometimes gets a number that is not even whole. Here only one thing is meant: the number of vectors in a basis.
+**He saw it, but he did not believe it.** One could think that a plane has a larger dimension than a line because it has more points. In 1877 Georg Cantor wrote to his friend Richard Dedekind that this is not so. The points of a short line can be paired off with the points of a square, or of a cube, or of a space with more dimensions, so that no point is left over. "I see it, but I don't believe it!" he wrote. The dimension counts keys, and for that one needs the sums and multiples that a mere heap of points does not have.
 
-## On the landing
+*Source: "Georg Ferdinand Ludwig Philipp Cantor", MacTutor.*
 
-They washed up without Edmund. He was sitting in the shop and had closed the account of the metres for good. Oliver dried. He was still thinking about Henry's front teeth, and because of that he was rather slow.
+**As many as can be independent.** In 1888 Giuseppe Peano wrote down the rules of a linear space in a book on Grassmann's theory. He defined the dimension as the largest number of independent objects in it. He also noted that the polynomials of degree at most $n$ form a space of dimension $n+1$, and that without a limit for the powers there are infinitely many.
 
-::: verse
-| It isn't the miles and it isn't the doors,
-| however far it may run.
-| You count the keys till it takes no more,
-| and a railway comes out at one.
-:::
-
-"And a wardrobe at three," said Alice. "And Henry has to have his own."
-
-There was a knock. It was Thomas with his bag, and the bag was full. All the cards were in it, one for each door, and he wanted to take them round this very evening. On top of the cards, wrapped in a cloth and still warm, lay a pie. It was from Clara, for somebody who had not had a good week. The address was on the paper: three, one.
-
-"Is that far?" asked Alice.
-
-"Three and one?" said Thomas. "I'll be back in ten minutes."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · "I see it, but I don't believe it!"**
-
-Couldn't one measure a space by the number of its points? In 1877 Georg Cantor proved that this does not work. The points of a line one unit long can be matched one to one with the points of a square, of a cube, and of any space with finitely many dimensions. None has more points than the others. He was surprised at it himself, and he wrote to Richard Dedekind: "I see it, but I don't believe it!" The paper went to a famous journal, and Leopold Kronecker looked at it with suspicion there. It was printed only after Dedekind had spoken up for it, in 1878.
-
-*Source: "Georg Cantor", MacTutor.*
-:::
-
-::: card
-**Read on · A novel written by a square**
-
-In 1884 a small book appeared in England with the title *Flatland*. The name of the author was given as "A Square". The square lives in a flat world, and he visits a land that is only a line, and then he is lifted up into space. At the end he also sees Pointland, "the Abyss of No dimensions". A single point lives there, and it takes itself for the whole world. The book was written by Edwin Abbott Abbott, a schoolmaster. It teaches geometry, and at the same time it makes fun of the society of its day. It is short, and anybody may read it free of charge.
-
-*Source: "Edwin Abbott Abbott", MacTutor; "Flatland", Project Gutenberg.*
-:::
-
-::: links
-**Next tale:** 5.5, *The Postman with Two Maps*, where a pie arrives at the right address in the wrong place.
-
-**Look back:** 5.2, *Everybody's Favourite Key*. The queue on Tuesday is the whole reason why a dimension is one number and not many.
-
-**A postcard from the station G4** (Manifolds): *"Dear Edmund, our country is round. Wherever you stand, two keys are enough. But no single sheet of paper is enough for all of it, so we sell the map in pieces. By the piece, not by the metre. Edmund & Sons, Atlas Branch."*
-
-**In the Math3 Handbook:** A1, section 5.4, theorem `thm:dimension-well-defined`, definition `def:dimension`, proposition `prop:subspace-dimension` and corollary `cor:n-vectors-basis`.
-:::
+*Source: "Abstract linear spaces", MacTutor.*

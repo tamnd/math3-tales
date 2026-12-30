@@ -1,75 +1,76 @@
-# Plan: The Red Velvet Box
+# Plan: The Keys to a World
 
-A1, Chapter 5, sections 5.1 to 5.7. This page is for writers. It tells the end.
+A1, Chapter 5, sections 5.1 to 5.7 and the workshop. This page is for writers.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | On Saturday night the ring of keys came off its hook behind the four switches. Since then no lock of the village turns for its own key. The locks hear only the keys of the ring |
-| Clock | Saturday at six. After that the locks hear only the keys that lie in the red velvet box, and the lid must be shut |
-| Mystery | On the ring is a silver key with a star. It opens no door that anybody knows. In the box is a hollow with the shape of a star |
-| Low point | 5.6. The harbour side needs five keys and the hill side needs four, and the box has eight hollows. The key machine cannot cut one key that does the work of two. The tale ends with a loss |
-| Rescue | 5.7. The first five numbers on each hill key are one and the same tune. It is the tune of the silver key. The harbour side can play it too, so the silver key takes the place of one key on each side |
-| Tool | Walk with the keys and come home. If you can do that, one of them is too many |
-| Door riddle | It is printed over 5.1. It is engraved on the inside of the ring |
-| Way out | The lid shuts, the locks are ordinary again, and the silver key opens the small door behind the sacks. This opens Chapter 6 |
+## The place
 
-## How a lock works
+Edmund repairs locks in a cobbled street behind the library. All the tales use one kind of lock. On the lid of a box there is a brass pin. One turn of a key pushes the pin by the arrow of that key. Half a turn pushes it half as far, and a turn back pushes it the other way. The box opens when the pin comes to a marked place. So a key is a vector, the turns are the weights, and the places that the pin can reach are the span.
 
-Behind each old lock are eight brass bolts. A key has eight teeth, and each tooth is a number. One turn of the key moves each bolt by the number of its tooth. A turn back moves the bolts back. A half turn does half of it. Each door has a mark, which is a list of eight numbers, and the door opens when the bolts stand at the mark. One may use several keys, one after the other, and the order does not matter. A small window under the keyhole shows the bolts.
+The guest is Edmund. In 5.5 the guest is Thomas the postman, and Edmund is not in the tale.
 
-A tooth that is filed flat is 0. A tale writes only the teeth that are not flat on each key of its street. The Lower Street uses the bolts 1 and 2. The market uses the bolts 3, 4 and 5. The hill uses all the eight.
+## The question that goes through the chapter
 
-## The chain
-
-| Day | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Monday | 5.1 Three Keys, One Too Many | Nobody can get into their own house. Edmund sorts the ring until no two keys are alike, and says that no key is too many now. Oliver drops the key of Clara into the drain. The keys of Thomas and William open her door together. The three of them quarrel about whose key is the copy | but everybody wants their own key in the box |
-| Tuesday | 5.2 Everybody's Favourite Key | The market comes with favourite keys. Alice puts one in and throws out the ugliest old one, and forty loaves burn behind a door that does not open. Oliver finds which old key may go. Three favourites get in and no fourth one does. In the locked cupboard of the post office lies a parcel | the parcel is the box |
-| Wednesday | 5.3 The Red Velvet Box | Edmund keeps a spare key. He and Oliver write a card for each door, and the cards do not agree, although all of them are right. The difference is always the walk that comes home. Without the spare there is one card for each door | how many hollows will the box need? |
-| Thursday | 5.4 How Many Keys Does a World Need? | The railway is endless and needs one key. The field needs two. A shed that is as small as a wardrobe needs three. The count is five for the harbour side and four for the hill side. The box has eight hollows | but first the cards must go to the people |
-| Thursday night and Friday morning | 5.5 The Postman with Two Maps | Thomas carries a pie to the address (3, 1) and comes to the pond. The address was written for other streets. In the lid of the box they find a list of addresses that nobody can read | the last line has a star in place of a name |
-| Friday | 5.6 The House with Four Rooms | They want one key that does the work of two. The key machine has three handles and two files, and it can cut one shape only. The house of the machine has four rooms, and two of them were not in the plan of William. The key blank is spoilt | nine keys, eight hollows, one night |
-| Saturday | 5.7 The Silver Key | Alice hears the tune in the hill keys. Oliver finds it in the harbour keys. Thomas gives up his key. Henry keeps his, because nobody needs it. The lid shuts at one minute to six. The silver key opens the small door | stairs, white stone and a hum |
-
-The batons are a quarrel (5.1), a parcel (5.2), a question (5.3), a job for the postman (5.4), a line in a list (5.5), a loss (5.6) and an open door (5.7).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
+| Tale | Question at the start | Question at the end |
 | --- | --- | --- |
-| 5.1 | Alice opens the door with two keys, Oliver sees the walk that comes home | Edmund, who trusts "no two alike" |
-| 5.2 | Oliver | Alice, who throws out the ugliest key |
-| 5.3 | Alice | Edmund, who keeps a spare, and Oliver, who says that Edmund cannot copy |
-| 5.4 | Oliver | Everybody who counts metres |
-| 5.5 | Alice | Thomas, Oliver and the pie |
-| 5.6 | Oliver finds the missing rooms by counting | Both. They hope for a key that does two jobs |
-| 5.7 | Alice hears the tune, Oliver finds the seventh and the eighth place | Nobody. The clock is the opponent |
+| 5.1 | Which of three keys can stay at home? | If one key comes in and one must go out, which one may go? |
+| 5.2 | Which old key can pay for a new one? | What is a set with no key missing and no key too many? |
+| 5.3 | What must be in the box for a customer who wants to reach each place in one way? | Do all complete sets have the same number of keys? |
+| 5.4 | How does one write a price list for worlds? | If a place needs two numbers, which two numbers are they? |
+| 5.5 | Why do two different addresses on one parcel lead to one house? | What does a table of numbers do with a list of numbers that goes in? |
+| 5.6 | Why do the three levers of a machine move its two dials along one line only? | What happens when two spaces have a part in common? |
+| 5.7 | How many keys do two countries need together? | What happens to a world when all of it goes through a gate? |
 
-## The numbers that must agree
+## The knowledge list
 
-| Key | Teeth |
-| --- | --- |
-| Thomas | (2, 1, 0, 0, 0, 0, 0, 0) |
-| William | (−1, 0, 0, 0, 0, 0, 0, 0) |
-| Clara, the copy | (1, 1, 0, 0, 0, 0, 0, 0) |
-| Nell | (0, 0, 2, 1, 0, 0, 0, 0) |
-| Eleanor | (0, 0, 1, 1, 1, 0, 0, 0) |
-| Sorrel | (0, 0, 0, 1, 1, 0, 0, 0) |
-| The baker, refused | (0, 0, 3, 2, 1, 0, 0, 0) |
-| Hill, the crossing keeper | (1, 3, 0, 2, 1, 1, 0, 0) |
-| Hill, the field | (1, 3, 0, 2, 1, 0, 1, 0) |
-| Hill, the balloon shed | (−1, −3, 0, −2, −1, 0, 0, 1) |
-| Hill, Henry | (0, 0, 0, 0, 0, 1, 1, 1) |
-| The silver key | (1, 3, 0, 2, 1, 0, 0, 0) |
+| Section | Idea | Wrong belief | Scene |
+| --- | --- | --- | --- |
+| 5.1 | A key is too many when the other keys can do its work: $\mathbf w=\mathbf u+\mathbf v$. Without it the pin reaches the same places | Each new key opens something new | Three keys, east, north and north-east, and one lid |
+| 5.1 | A list is dependent when some turns, not all zero, bring the pin home. It is independent when only no turns at all do it | One must first find the guilty key | The game of coming home |
+| 5.1 | If a key has a weight that is not zero in such a round trip, the others can replace it. We divide by that weight. If its weight is zero in each round trip, nobody can replace it | In a dependent list each key is too many | East, twice east and north: north must stay |
+| 5.1 | Three arrows in a plane are always dependent, also when no two of them have the same direction | Different directions are enough | A table with two tests |
+| 5.1 | Independent arrows do not need a right angle | Independent means perpendicular | Two slanted keys whose round trip fails |
+| 5.1 | A key that does nothing makes each list dependent. One key alone is independent if it does something | A key that does nothing does no harm | The key with no teeth |
+| 5.1 | The test is a system of equations with zeros on the right. Elimination decides it | One sees it by looking | Three keys with three numbers each |
+| 5.1 | The columns of a table can be dependent. Then a column holds no new facts | More columns, more knowledge | Edmund's bill with price, tax and total |
+| 5.2 | A complete set reaches each place. A new key is then a recipe of old keys | A new key makes a full set better | The board with three hooks |
+| 5.2 | An old key may leave if its weight in the recipe of the new key is not zero, because one can solve for it | Any old key can pay | $\mathbf w=2\mathbf e_1+\mathbf e_2$ and the table of who may leave |
+| 5.2 | A key with weight zero must stay | The smallest key is worth the least | Oliver pays with the up key, and the pin cannot leave the lid |
+| 5.2 | In each later swap there is an old key that can go, because the new keys are independent | The swaps can get stuck | Three swaps on one board |
+| 5.2 | So $m$ independent vectors and $n$ that span give $m\le n$ | One can collect independent keys without end | The fourth key finds no old key on the board |
+| 5.2 | More than $n$ vectors are always dependent. Fewer than $n$ never span, if there are $n$ independent ones | One must compute it each time | Four paint mixtures from three pots |
+| 5.3 | A basis spans and is independent: none missing, none too many | A basis is the set of axes | Three boxes on the counter |
+| 5.3 | Spanning gives at least one recipe for each place. Independence gives at most one | One recipe or two, it is the same | Two messengers with different recipes for one place |
+| 5.3 | Two recipes for one place give a round trip when one subtracts them | | The subtraction written in three lines |
+| 5.3 | A space has many bases | There is one correct basis | Straight and slanted keys for one lid |
+| 5.3 | A list that is too long can be cut to a basis, and a list that is too short can be filled up | One must begin again | Oliver walks along five keys and keeps some |
+| 5.3 | Polynomials, matrices and tilted planes have bases too | Only arrows have a basis | Nine lamps and a letter |
+| 5.4 | All bases of a space have the same number of vectors, because each list goes into the exchange with the other | A clever set needs fewer keys | Edmund's bet with a clever locksmith |
+| 5.4 | The dimension is this number. It does not measure size | Larger things have a larger dimension | A long railway costs one key and a small cupboard three |
+| 5.4 | It is the number of free choices | The dimension is the number of numbers that one writes down | A plane in space: three numbers and two choices |
+| 5.4 | The curve of a polynomial lies in a plane, and still the space of these polynomials has dimension three | The picture shows the dimension | Three handles and one curve |
+| 5.4 | A subspace has at most the dimension of the space, and if it is equal, it is the whole space | A space can sit inside itself and be smaller | The list of all rooms in a room |
+| 5.4 | With $n$ vectors in dimension $n$, one of the two tests is enough | Both must be checked each time | The shortcut table |
+| 5.4 | Some spaces have no finite basis | Each space has a number | Polynomials of all degrees |
+| 5.5 | Coordinates are the weights in a basis. The house stays and the numbers change | The numbers are the place | One parcel with two addresses |
+| 5.5 | One finds them with a system of equations | One reads them off with a ruler at a right angle | The slanted streets |
+| 5.5 | The order of the basis matters | A set of streets is enough | The numbers 1 and 2 in the wrong order lead into the harbour |
+| 5.5 | The sum of two vectors has the sum of the coordinates, and so with multiples | One must go back to arrows to compute | Two journeys, on both maps |
+| 5.5 | So each space of dimension $n$ can be handled as lists of $n$ numbers | A polynomial is not a list | Three recipes for one polynomial |
+| 5.5 | A good basis makes the numbers simple | The standard basis is the best | The basis whose coordinates are the measured values |
+| 5.5 | Without a basis there are two addresses or none | Any set of streets gives addresses | Three streets and one street |
+| 5.6 | The column space holds what can come out | All pairs can come out | The two dials stay on one line |
+| 5.6 | The null space holds what goes in and does nothing | A machine that does not move is broken | A lever movement without an effect |
+| 5.6 | The row space holds what the machine looks at. Each row is perpendicular to the null space | Rows are only another way to write columns | An input in two parts, one seen and one not seen |
+| 5.6 | The left null space holds the tests that all outputs pass | It is a room without a use | The inspector finds a wrong reading |
+| 5.6 | The row rank is the column rank, because $A$ is a product of a thin and a flat matrix | It is an accident of the example | The same number of columns and rows in the middle |
+| 5.6 | The dimensions are $r$, $n-r$, $r$, $m-r$. The number of equations alone does not give them | Three equations remove three choices | A second matrix with three rows and rank two |
+| 5.7 | The sum of two spaces has all vectors $\mathbf u+\mathbf w$. The intersection has the vectors that are in both | The union is already a space | Two countries, one road |
+| 5.7 | $\dim(U+W)=\dim U+\dim W-\dim(U\cap W)$ | One adds the dimensions | Five keys and four keys, and two in common |
+| 5.7 | One must count with a basis of the common part. Two lists can have no key in common and the spaces still share a line | Compare the two lists | The two lists of the ambassadors |
+| 5.7 | A key of the second country is never a recipe of the others, because then it would be common land | One can believe the count without a proof | The last step of the proof |
+| 5.7 | In a small space two large subspaces must meet | They meet by accident | Two planes in space and two planes in dimension four |
+| 5.7 | The formula has no simple form for three spaces | Count three as with sets | Three roads in a plane |
 
-The silver key is the first hill key and the second one and the third one, once each, and the key of Henry once back. It is also three turns of Thomas, five of William, one of Nell, two back of Eleanor and three of Sorrel. So it lies on both sides, and 5 + 4 − 1 = 8.
+## The workshop
 
-The box has eight hollows: four on the left, one with the shape of a star in the middle, and three on the right. In the end Thomas's key and Henry's key stay out.
-
-## New people and things
-
-The baker of the market and the crossing keeper of the railway have a trade and no name. The baker is offended in 5.2 and brings bread in 5.7. The red velvet box appears at the end of 5.2, and Alice carries it from 5.7 on. When the lid is shut, each house key of the village works again.
-
-## The sign from the garden
-
-In 5.7 the flour dust before the small door has a track of a cat. It leads to the door and not back. Nobody explains it.
+Edmund is away for one day, and Oliver and Alice keep the shop. The play is the board with three old keys: a customer brings a new key, and the player pays with an old one or refuses. In the kitchen experiment a pea walks along a knife, a fork and a spoon and must come home. The third experiment sends a picture of nine lamps by telephone, with as few numbers as possible. The poem and the last lines lead to the hum behind the largest cupboard, where the gate of chapter 6 is.

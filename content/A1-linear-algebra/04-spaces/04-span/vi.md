@@ -1,218 +1,154 @@
 ---
 title: Những viên gạch xây nên thế giới
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cô Clara đã biết mình được làm những loại tranh nào cho lễ hội tối thứ Bảy, vì loại nào cũng phải qua ba câu hỏi. Cô chưa biết làm sao vặn một trăm tay vặn bằng hai bàn tay. Trên cổng quảng trường còn phải có một dây đèn. Nó là một đường cong, và cô Eleanor muốn nó chuyển động.
+Bác William thợ xây tin rằng trên đời chỉ có hai loại gạch: loại đưa ta đến chỗ mới và loại chỉ tổ nặng xe.
+
+Sáng thứ ba hôm ấy bác lát một lối đi qua đồng cỏ, bắt đầu từ hòm đồ nghề. Gạch của bác không giống gạch thường, vì mỗi viên là một mũi tên. Viên $(2;1)$ đưa ta sang phải hai bước, lên trên một bước. Có thể đặt nguyên viên, có thể kéo giãn ra, cũng có thể quay ngược lại, nói cách khác là đặt $a$ lần, với $a$ là số thực tùy ý. Cô bé Alice và cậu Oliver đến thì bác đang làm dở. Hai bạn đem câu hỏi cuối truyện trước ra hỏi bác. Một mũi tên vào không gian con thì phải cho những ai vào theo?
+
+Bác William lấy bay chỉ dọc lối đi. Với viên $\mathbf u=(2;1)$, bác đặt được $a\mathbf u=(2a;a)$ với mọi số $a$, và thành một đường thẳng đi qua hòm đồ nghề. Cổng thứ ba bắt phải cho hết các bội ấy vào. Ngoài ra không cần thêm ai nữa, vì riêng đường thẳng này đã qua được cả ba cổng. Với một mũi tên, câu trả lời là một đường thẳng.
+
+## Cái giếng
+
+Nhưng giếng lại nằm ở điểm $(4;5)$. Trên đường thẳng kia, số thứ nhất luôn gấp đôi số thứ hai, nên giếng không nằm trên đó. Bác William bèn lấy thêm viên thứ hai trong đống, $\mathbf v=(1;2)$. Một viên thứ nhất, hai viên thứ hai, đặt nối đuôi nhau, là vừa đúng tới giếng:
+
+$$1\cdot(2;1)+2\cdot(1;2)=(4;5)$$
+
+Một tổng như thế, gồm bao nhiêu lần viên này cộng bao nhiêu lần viên kia, gọi là một **tổ hợp tuyến tính** của hai viên. Tổ hợp tuyến tính chỉ dùng đúng hai việc làm được trong một thế giới là cộng và nhân với một số. Tất cả các tổ hợp tuyến tính của $\mathbf u$ và $\mathbf v$ gộp lại gọi là **không gian sinh bởi** $\mathbf u$ và $\mathbf v$, tiếng Anh là *span*.
+
+![Hình 1. Chỉ có viên thứ nhất thì được một đường thẳng. Thêm viên thứ hai, bác William tới được giếng.](figs/01-vi.svg)
+
+Không gian sinh bởi hai viên này rộng đến đâu? Ngồi mò từng số thì mất cả buổi sáng, chi bằng hỏi luôn cho một điểm $(x;y)$ bất kỳ. Ta cần $a$ và $b$ sao cho $a(2;1)+b(1;2)=(x;y)$. Đó là hệ hai phương trình $2a+b=x$ và $a+2b=y$. Như ở chương về hệ phương trình, ta lấy phương trình này trừ phương trình kia cho đến khi chỉ còn một ẩn. Hai lần phương trình đầu là $4a+2b=2x$, trừ đi phương trình sau thì còn $3a=2x-y$. Tương tự, hai lần phương trình sau trừ phương trình đầu cho $3b=2y-x$. Vậy nếu có thì chỉ có thể là
+
+$$a=\frac{2x-y}{3},\qquad b=\frac{2y-x}{3}.$$
+
+Thay trở lại xem sao. Ba lần $2a+b$ bằng $2(2x-y)+(2y-x)=3x$, còn ba lần $a+2b$ bằng $(2x-y)+2(2y-x)=3y$. Cả hai phương trình đều đúng, vậy điểm nào cũng tới được.
+
+| Nơi đến | Số lần $(2;1)$ | Số lần $(1;2)$ |
+|---|---:|---:|
+| giếng $(4;5)$ | $1$ | $2$ |
+| $(3;3)$ | $1$ | $1$ |
+| $(-1;1)$ | $-1$ | $1$ |
+| $(1;0)$ | $\tfrac23$ | $-\tfrac13$ |
+| hòm đồ nghề $(0;0)$ | $0$ | $0$ |
+
+Hai viên gạch sinh ra cả cánh đồng, đến tận hàng rào và cả bên kia hàng rào. Muốn biết một vector có thuộc không gian sinh bởi vài vector khác hay không, lúc nào cũng làm như vậy: viết ra một hệ phương trình rồi xem hệ có nghiệm không.
+
+![Hình 2. Hai viên gạch trải lên mặt phẳng một tấm lưới nghiêng. Trên lưới ấy, giếng cách gốc một bước theo viên thứ nhất và hai bước theo viên thứ hai.](figs/02-vi.svg)
+
+## Xe gạch của Oliver
+
+Mười một giờ, Oliver quay lại với một chiếc xe đẩy. Hai viên đã xây được cả cánh đồng, cậu nghĩ, thì năm viên phải xây được nhiều hơn chứ. Cậu chở đến viên $(3;3)$, viên $(4;2)$ và một viên nhỏ nhẵn bóng, $(0;0)$, chẳng nặng gì nên đẩy rất nhẹ.
+
+Bác William ngắm nghía cả ba với vẻ trân trọng, vì Oliver đang thở không ra hơi. Rồi bác đặt từng viên xuống cạnh hai viên cũ.
+
+| Viên gạch | Đi bằng gạch cũ | Thêm được chỗ nào |
+|---|---|---|
+| $(3;3)$ | $\mathbf u+\mathbf v$ | không |
+| $(4;2)$ | $2\mathbf u$ | không |
+| $(0;0)$ | $0\mathbf u+0\mathbf v$ | không |
+
+Viên gạch nào đã nằm trong không gian sinh bởi những viên khác thì lối đi nào cũng bỏ nó ra được. Ở đâu người ta đặt bốn lần $(3;3)$, ta thay bằng bốn lần $\mathbf u$ và bốn lần $\mathbf v$. Lối đi $2\mathbf u+1\mathbf v+4\,(3;3)$ trở thành $6\mathbf u+5\mathbf v$ và vẫn dừng đúng chỗ cũ. Vậy thêm một viên như thế, không gian sinh vẫn y nguyên. Vứt viên ấy đi cũng y nguyên.
+
+![Hình 3. Viên (3; 3) đi đến đúng chỗ mà mỗi loại gạch cũ một viên cũng đến được, chẳng mở ra chỗ nào mới.](figs/03-vi.svg)
+
+::: {.verse}
+**Quà cho bác William**
+
+| Cậu lôi xe gạch đường xa,
+| Mồ hôi nhễ nhại: "Cháu quà bác đây!"
+| Bác rằng: "Gạch đẹp lắm thay,
+| Mà đi khắp chốn vẫn ngay chỗ này."
 :::
 
-Bác William mang theo hai loại gạch, và loại nào cũng méo.
+Cũng phải công bằng với viên $(3;3)$. Nếu viên ấy đến trước, rồi mới đến $(1;2)$, thì chính $(2;1)$ mới là viên thừa, vì $(2;1)=(3;3)-(1;2)$. Thừa không phải là tính xấu của một viên gạch. Thừa hay không còn tùy ở đó đã có những viên nào. Đếm gạch cũng chẳng biết được gì mấy: $(2;1)$ và $(4;2)$ là hai viên, nhưng cùng nằm dọc theo một đường thẳng, và nếu chỉ có hai viên ấy thì bác William chẳng bao giờ thấy giếng.
 
-Chúng là đồ thừa của một cái cầu thang mà người ta đổi ý không xây nữa. Loại thứ nhất nằm thoải. Đặt nó xuống đất rồi đi dọc theo nó từ góc này sang góc kia, bạn sang phải hai bước và tiến lên một bước. Loại thứ hai thì dốc, nó đưa bạn sang phải một bước và tiến lên hai bước. "Gạch thế này thì bán cho ai," bác William nói. "Nhưng lát đường thì được."
+## Phải cho những ai vào
 
-Thế nên sáng thứ Tư, bác quỳ bên cổng quảng trường, vừa lát một lối đi tới máy bơm vừa huýt sáo. Máy bơm ở bên phải bốn bước và phía trước năm bước. Bác đặt một viên thoải, hai viên dốc, góc nối góc, thế là tới.
+Bây giờ trả lời được câu hỏi ở cửa, dù có bao nhiêu khách. Cho các vector $\mathbf v_1,\dots,\mathbf v_k$ vào một không gian con. Theo cổng thứ ba, các bội của họ phải vào theo. Theo cổng thứ hai, tổng của các bội ấy cũng phải vào. Gộp lại, đó chính là không gian sinh bởi họ. Có cần thêm ai nữa không? Không, vì tập hợp này tự nó đã qua được ba cổng. Không lấy viên nào thì được vector $\mathbf 0$. Hai lối đi cộng lại vẫn là một lối đi, vì $a\mathbf v_1$ với $a'\mathbf v_1$ thành $(a+a')\mathbf v_1$, và với từng viên khác cũng thế. Còn một lối đi đem nhân với một số thì vẫn là lối đi. Vậy không gian sinh bởi các vị khách là không gian con nhỏ nhất chứa họ. Không gian con nào khác có họ bên trong thì cũng phải chứa trọn nó.
 
-"Còn tới cột đèn thì sao ạ?" Alice hỏi. Cột đèn ở bên phải ba bước, và không tiến lên bước nào.
+![Hình 4. Không viên nào, một viên, hai viên. Không gian sinh chỉ rộng thêm khi có viên gạch chỉ ra bên ngoài.](figs/04-vi.svg)
 
-Bác William nghĩ một lúc, vừa đủ để gãi tai. Hai viên thoải, rồi một viên dốc đặt *ngược*. Cái bay của bác chạm vào cột đèn.
+Thế xe trống thì sao? Chuyện này bác William nghĩ đã bao nhiêu buổi sáng. Không gian con nhỏ nhất là ông vua ở trang bốn mươi, nên khi chẳng có viên gạch nào, không gian sinh là $\{\mathbf 0\}$.
 
-"Thế nhỡ là một chỗ lẻ thì sao ạ?"
+::: {.verse}
+**Chiếc xe trống**
 
-"Thì bác cắt gạch." Bác ngồi lên gót chân. "Chỉ có gạch thoải thì bác đi mãi trên một đường, không ra khỏi nó được. Có hai loại thì trong sân này chỗ nào bác cũng tới. Bác chưa bao giờ cần loại thứ ba."
-
-"Nhưng có loại thứ ba thì bác sẽ tới được *nhiều chỗ hơn* chứ ạ," Alice nói.
-
-Bác William nhìn quanh sân để tìm những chỗ ấy.
-
-![Hình 1. Lối đi của bác William. Một viên thoải và hai viên dốc dẫn tới máy bơm. Hai viên thoải và một viên dốc đặt ngược dẫn tới cột đèn.](figs/1-path.svg)
-
-## Chín sợi dây
-
-Ngay trên đầu họ, tình hình tệ hơn. Cô Clara đã treo chín ngọn đèn ở cổng, cạnh nhau, mỗi ngọn một sợi dây. Dây vắt qua xà rồi thòng xuống. Kéo dây nào thì đèn ấy lên. Cô Eleanor đứng dưới, cầm một bản nhạc và một cây bút chì.
-
-"Đầu tiên nó là một cái vòm," cô nói. "Rồi sang lời hai thì cái vòm đi bộ sang phải."
-
-"Nó *đi bộ* ư?" cô Clara hỏi.
-
-"Đi thong thả thôi."
-
-Họ thử. Cô Clara giữ hai dây, Alice hai dây, Oliver hai dây và thêm một dây ngậm giữa hai hàm răng. Cái vòm trông như một hàng người đang lóng ngóng bước từ thuyền lên bờ. Sang lời hai, một ngọn đèn rơi trúng mũ bác William.
-
-"Dừng," cô Clara nói. "Chín ngọn đèn thì cần chín bàn tay và một cái đầu. Cô chẳng có đủ thứ nào cả."
-
-Oliver định nói gì đó, nhưng cậu phải nhả sợi dây ra đã. Từ nãy đến giờ cậu cứ nhìn xuống, nhìn mấy viên gạch. "Bác ấy tới được cả cái sân chỉ với hai loại," cậu nói. "Thế gạch của một *đường cong* là gì nhỉ?"
-
-Cậu lấy phấn đánh dấu lên xà. Ngọn đèn chính giữa là số 0. Sang phải có vạch 1 và 2, sang trái có −1 và −2, và ở mỗi chỗ rưỡi cũng có một ngọn. Rồi cậu xin mọi người im lặng, điều mà cậu chưa xin bao giờ.
-
-"Ai cũng kéo như nhau," cậu nói. "Một gang tay." Cả dây đèn lên một gang, và nó phẳng lì. "Đấy là một viên gạch. Bây giờ ngọn ở vạch 1 lên một, ngọn ở vạch 2 lên hai. Bên trái cũng vậy, nhưng đi xuống." Đó là một con dốc, thẳng như tấm ván. "Thêm một viên nữa. Nó chính là $x$."
-
-"Từ hai viên ấy anh được những con dốc," Alice nói. "Cao, thấp, thoải, đứng. Trong đó chẳng có cái vòm nào, anh kéo đến Chủ nhật cũng không ra."
-
-"Ừ," Oliver nói. Cậu lại nhai sợi dây, vì quen miệng. "Thế thì viên thứ ba phải cong. Cong kiểu đơn giản nhất. Ở vạch 1 thì lên một, ở vạch 2 thì lên hai lần hai. Bên trái cũng y như thế, cũng lên."
-
-Đó là một cái bát. Nó treo ở cổng, trông rất hài lòng. Và một cái bát mà bị lấy đi, thay vì được thêm vào, thì là một cái vòm.
-
-"Bốn viên phẳng," Oliver nói với cô Eleanor, "không viên dốc nào, và bớt một cái bát." Những ngọn đèn ở năm vạch phấn chạy tới 0, 3, 4, 3, 0. "Còn cái vòm đã đi bộ: ba viên phẳng, hai viên dốc, bớt một cái bát." Đỉnh vòm đứng ngay trên vạch 1.
-
-![Hình 2. Ba viên gạch của dây đèn: phẳng, dốc và bát. Bên dưới, ba viên phẳng với hai viên dốc và bớt một cái bát chính là cái vòm đã đi sang phải.](figs/2-garlands.svg)
-
-Bác William đã thôi huýt sáo. Bác rút cây bút chì khỏi tay cô Eleanor, vẽ ba thanh dài, thanh nọ trên thanh kia, mỗi thanh chín bánh xe. Trên thanh thứ nhất, bánh nào cũng to bằng nhau. Trên thanh thứ hai, mỗi bánh to bằng khoảng cách từ nó đến giữa, và ở bên trái thì dây quấn theo chiều ngược lại. Trên thanh thứ ba, to bằng khoảng cách nhân với chính nó. "Mỗi thanh một tay vặn," bác nói. "Chín ngọn đèn hay chín mươi ngọn thì cũng thế."
-
-Giáo sư vừa đi lấy sữa về ngang qua. Ông nhìn bản vẽ rất lâu. Rồi ông đưa chai sữa cho bác William cầm, và đi tìm bánh xe.
-
-## Sơn đỏ
-
-Đến trưa, tấm bảng ba tay vặn đã đứng dưới cổng. Cô Clara giữ một tay, Oliver một tay, còn cô Eleanor đàn bằng tay trái và vặn bằng tay phải. Cái vòm đi bộ. Nó đi đến tận hàng bánh mì, và một con chó đi theo nó.
-
-Chỉ có Alice ngồi trên bệ máy bơm và không hài lòng. "Lúc nào cũng vòm với bát với dốc," cô bé nói. "Vì lúc nào cũng ba viên gạch ấy. Giá trên thanh là những bánh xe *khác* thì sẽ có những đường cong khác."
-
-Cô xin bác William ba thanh trống, xin cô Clara một hộp sơn đỏ, và suốt hai tiếng chẳng mấy ai thấy cô đâu. Thanh thứ nhất cô để nguyên. Trên thanh thứ hai cô đặt con dốc, nhưng nâng lên một gang: $1+x$. Trên thanh thứ ba cô gộp cả phẳng, dốc và bát: $1+x+x^2$. Khi vặn tay vặn thứ ba này, dây đèn vung lên giữa cổng như người ta quàng khăn qua vai. Cả ngày hôm ấy chưa ai thấy cái gì như thế.
-
-"Đấy," Alice nói, hai tay đỏ choét. "Cái này là mới."
-
-Giáo sư đã được trả lại chai sữa. "Cháu cho ông xem một đường cong," ông nói, "mà Oliver không làm được đi."
-
-Bây giờ dưới cổng có hai tấm bảng, một nâu và một đỏ, mỗi tấm ba tay vặn. Bảng đỏ có làm được đường nào mà bảng nâu không làm được không? Và có đường nào chỉ bảng nâu làm được không? Bạn hãy nói ra một câu trả lời rồi hẵng đi tiếp, dù chỉ là nói với con mèo.
-
-::: {.play #garland}
-![](figs/play-still.svg)
-
-**Hai tấm bảng cho một dây đèn.** Vặn ba tay vặn cho đến khi các ngọn đèn nằm trong vòng. Rồi đổi sang bảng đỏ, làm lại đúng đường ấy bằng những viên gạch khác. Có một đường là để dành cho đoạn sau của truyện. Trên giấy thì kẻ năm đường thẳng đứng cạnh nhau cho các chỗ −2, −1, 0, 1, 2. Chọn ba số $a$, $b$, $c$ rồi chấm $a+bx+cx^2$ lên từng đường.
+| Một viên: một con đường.
+| Hai viên: cả cánh đồng.
+| Viên thứ ba đặt xuống,
+| Thêm chỗ nào không? Không.
+|
+| Xe trống trơn cũng được,
+| Vẫn có chỗ để ngồi:
+| Ngay nơi ta cất bước,
+| Có một chỗ ấy thôi.
 :::
 
-Alice vặn ra một đường thật lạ. Oliver nhìn, viết ba con số lên mu bàn tay, đi sang bảng nâu, và nó treo ở đó. Cô vặn một đường còn lạ hơn. Lần này cậu làm xong khi cô chưa kịp buông tay. "Em chỉ có những thứ anh có thôi," cậu nói, "nhưng trộn sẵn rồi. Anh gỡ ra."
+## Bộ gạch khác, cùng một thế giới
 
-"Thế anh làm một đường mà *em* không làm được đi," Alice nói.
+Đâu cứ phải là mũi tên mới thành vector, và gạch cũng vậy. Thế giới $\mathcal P_2$ sinh bởi $1$, $x$ và $x^2$, vì đa thức $3-2x+5x^2$ chẳng qua là $3$ lần viên thứ nhất, $-2$ lần viên thứ hai và $5$ lần viên thứ ba. Nhưng bác William từng quen một người xây đúng thế giới ấy bằng $1$, $1+x$ và $1+x+x^2$. Ông ta lo $x^2$ trước, rồi đến $x$, sau cùng mới đến số hạng tự do. Chỉ viên thứ ba có $x^2$, nên cần $5$ viên. Chúng mang theo $5x$, trong khi ta muốn $-2x$, vậy cần $-7$ viên thứ hai. Lúc này ở chỗ số hạng tự do có $5-7=-2$, mà ta muốn $3$, nên thêm $5$ viên thứ nhất.
 
-Cậu đưa cho cô cái vòm đã đi sang phải. Cô đi đi lại lại trước bảng đỏ. Trong đó phải bớt một cái bát, mà bát thì chỉ có ở thanh thứ ba. Vậy là một lần thanh thứ ba, vặn ngược. Nhưng thế thì mất luôn một con dốc và một viên phẳng, mà cô lại cần hai con dốc. Vậy là ba lần thanh thứ hai. Bây giờ có hai viên phẳng, và cần có ba.
+$$3-2x+5x^2=5\,(1+x+x^2)-7\,(1+x)+5\cdot1$$
 
-Cô vặn tay thứ nhất một nấc, và cái vòm đứng ngay trên vạch 1. Cô bực đến nỗi quên cả mừng.
+![Hình 5. Cùng một đa thức, xây bằng hai bộ gạch. Trong mỗi cột, các hệ số của 1, x và x² được cộng lại.](figs/05-vi.svg)
 
-"Mất hai tiếng," cô nói. "Mà người thì đỏ hết. Chúng khác hẳn nhau cơ mà!"
+Đa thức nào bậc không quá $2$ cũng làm được như vậy. Nhìn $x^2$ thì biết cần bao nhiêu viên thứ ba, nhìn chỗ còn thiếu ở $x$ thì biết cần bao nhiêu viên thứ hai, rồi chỗ còn thiếu ở số hạng tự do cho biết số viên thứ nhất. Viên đến sau không làm hỏng việc đã xong, vì trong viên ấy không có lũy thừa cao hơn. Một thế giới có thể sinh ra từ nhiều bộ gạch khác nhau, và ta chọn bộ nào tiện tay. Nhưng chỉ hai viên $1+x$ và $x+x^2$ thì không đủ. Nếu $1+x^2$ bằng $a(1+x)+b(x+x^2)$ thì $a=1$ do số hạng tự do, $b=1$ do $x^2$, và thế là ở giữa dư ra $2x$ mà chẳng ai đặt mua.
 
-"Khác thật," bác William nói. Bác đã lại gần xem, tay kẹp một viên gạch méo. "Nhưng vẫn là cái sân ấy."
+| Thế giới | Bộ gạch sinh ra nó |
+|---|---|
+| mặt phẳng $\mathbb R^2$ | $(2;1)$, $(1;2)$ |
+| đường thẳng $x=y$ trong $\mathbb R^2$ | $(1;1)$ |
+| các đa thức $\mathcal P_2$ | $1$, $x$, $x^2$, hoặc $1$, $1+x$, $1+x+x^2$ |
+| $\{\mathbf 0\}$ | không cần viên nào |
+| mọi đa thức | không bộ hữu hạn nào đủ |
 
-![Hình 3. Cùng một cái vòm từ hai tấm bảng. Các tay vặn nâu ở 3, 2 và −1. Các tay vặn đỏ ở 1, 3 và −1.](figs/3-boards.svg)
+Hàng cuối của bảng làm Oliver mất cả buổi chiều. Cậu muốn xây *mọi* đa thức nên viết ra những bộ gạch mỗi lúc một dài. Nhưng bộ nào cũng có một bậc cao nhất, chẳng hạn $8$. Cộng và nhân với số thì không bao giờ tạo ra một lũy thừa chưa có, nên $x^9$ vẫn ở ngoài.
 
-Bác bảo nếu Alice không cần thì bác xin luôn tấm đỏ. Bác thấy màu ấy đẹp hơn.
+## Con đường đã đi
 
-## Thêm một khúc uốn
+![Hình 6. Từ một viên gạch đến không gian sinh bởi cả bộ.](figs/06-vi.svg)
 
-Năm giờ chiều, cô Eleanor lật sang trang. "Còn ở lời ba thì có một con sóng."
+Gạch có ích ở chỗ này. Một thế giới có thêm ai khác ngoài vector-không là đã có vô số vector, chẳng ai viết ra cho hết. Nhưng nếu thế giới ấy sinh bởi ba vector thì chỉ cần viết ba vector ấy, rồi ghi mỗi vector khác bằng ba con số. Chữ trên nhiều màn hình được lưu theo cách đó. Hãy hình dung một ngòi bút vẽ một đoạn cong của chữ cái, và gọi $t$ là thời gian, từ $0$ lúc đặt bút đến $1$ lúc nhấc bút. Khi ấy độ cao của ngòi bút là một tổ hợp của ba đa thức theo $t$. Đó là ba viên gạch $(1-t)^2$, $2t(1-t)$ và $t^2$, thêm một bộ nữa sinh ra các đa thức bậc không quá $2$. Mỗi loại dùng bao nhiêu viên thì xem độ cao của ba điểm cho trước. Ngòi bút sang phải bao xa cũng tính y như thế. Vậy máy chỉ cần giữ ba điểm, rồi mỗi lần cần lại vẽ ra đoạn cong.
 
-Cô ngân nga nó, và vẽ nó vào không khí bằng cây bút chì. Nó bắt đầu ở vạch ngang, đi lên, đi xuống qua vạch, xuống nữa, rồi trở lên tới vạch. Ở năm vạch phấn là 0, 3, 0, −3, 0. Trông chẳng có gì ghê gớm.
+![Hình 7. Ba điểm là đủ cho một đoạn cong của chữ cái. Ở bên phải, mỗi đường cong là một viên gạch, và độ cao cho biết vào lúc t điểm ấy góp bao nhiêu. Điểm 2 không bao giờ góp quá một nửa, nên đoạn cong chỉ uốn về phía điểm ấy.](figs/07-vi.svg)
 
-Họ vặn bảng nâu suốt mười lăm phút. Rồi họ vặn bảng đỏ, dù chính Alice bảo là vô ích. Lần nào cũng thế, nửa trái vừa đúng thì nửa phải còn ở tít trên trời, còn kéo được nửa phải xuống thì nửa trái xuống theo.
-
-"Nó chỉ uốn được về một phía thôi," cuối cùng Oliver nói. Cậu buông tay ra. "Nhìn vạch ngang này. Một cái vòm đi lên qua vạch, rồi đi xuống qua vạch. Hai lần. Rồi nó đi luôn, không quay lại nữa." Con sóng thì gặp vạch ở −2, ở 0 và ở 2.
-
-"Thanh thứ tư," bác William nói. "Khoảng cách, nhân khoảng cách, nhân khoảng cách." Thanh ấy đi lên ở bên phải và đi xuống ở bên trái, và bớt đi bốn con dốc thì ra đúng con sóng.
-
-"Đẹp quá," cô Eleanor nói. "Còn ở lời bốn thì có thêm một khúc uốn nữa."
-
-Bác William đếm ngón tay. "Năm."
-
-"Thế cần bao nhiêu thanh cho *mọi* lời ạ?" Alice hỏi. "Cho tất cả những gì mà người ta có thể đàn được ấy?"
-
-Dưới cổng im phăng phắc. Người ta có thể viết một danh sách các thanh, dài bao nhiêu cũng được. Nhưng danh sách trên giấy thì có thanh cuối cùng. Rồi sẽ có người vừa đi tới vừa ngân nga, tay cầm bút chì, và muốn thêm một khúc uốn nữa.
-
-"Bác làm ba thanh thôi," bác William nói. "Thứ Bảy là lễ hội rồi."
-
-Cô Eleanor nhìn con sóng của mình một lúc. Rồi cô gạch lời ba đi, và vẽ một cái vòm lên trên.
-
-![Hình 4. Một cái vòm gặp đường nằm ngang nhiều nhất hai lần. Con sóng của cô Eleanor gặp nó ba lần.](figs/4-wave.svg)
+Cuối ngày, bác William cầm hai viên gạch trên tay và ghi chúng thành hai cột của một bảng nhỏ, trông như bảng tính tiền công. Nhưng loại bảng này Alice đã gặp rồi. Đó là một ma trận, mà ma trận là một cỗ máy: một bộ số đi vào, một bộ số khác đi ra. Nếu các cột của nó là gạch thì cỗ máy ấy xây được những gì? Và dọc đường, cỗ máy có đánh mất thứ gì không?
 
 ## Bí mật toán học
 
-Lấy vài vector $\mathbf{v}_1,\ldots,\mathbf{v}_n$ làm gạch. Tất cả các vector
+> **Định nghĩa.** Cho $\mathbf v_1,\dots,\mathbf v_k$ là các vector của một không gian vector thực $V$. Một **tổ hợp tuyến tính** của chúng là một vector $a_1\mathbf v_1+\dots+a_k\mathbf v_k$ với $a_1,\dots,a_k\in\mathbb R$. Tập hợp tất cả các vector ấy là **không gian sinh bởi** $\mathbf v_1,\dots,\mathbf v_k$, viết là $\operatorname{span}(\mathbf v_1,\dots,\mathbf v_k)$. Không gian sinh bởi danh sách rỗng là $\{\mathbf 0\}$.
+>
+> **Định lý.** $\operatorname{span}(\mathbf v_1,\dots,\mathbf v_k)$ là một không gian con của $V$ chứa $\mathbf v_1,\dots,\mathbf v_k$, và mọi không gian con của $V$ chứa các vector ấy đều chứa cả nó.
+>
+> **Định lý.** Nếu $\mathbf w$ thuộc $\operatorname{span}(\mathbf v_1,\dots,\mathbf v_k)$ thì $\operatorname{span}(\mathbf v_1,\dots,\mathbf v_k,\mathbf w)=\operatorname{span}(\mathbf v_1,\dots,\mathbf v_k)$.
 
-$$c_1\mathbf{v}_1+c_2\mathbf{v}_2+\cdots+c_n\mathbf{v}_n$$
+Cách đọc ký hiệu: chữ $k$ là số viên gạch, còn những con số nhỏ dưới chân các chữ là tên của từng viên. Dấu ngoặc nhọn trong $\{\mathbf 0\}$ nghĩa là "tập hợp chỉ có một phần tử này".
 
-với các số $c_1,\ldots,c_n$ tùy ý gộp lại thành **bao tuyến tính** của những viên gạch ấy (tiếng Anh là *span*). Nó luôn là một không gian con: mọi tay vặn về không thì tối, còn cộng và nhân thì chỉ là vặn các tay vặn. Nó cũng là không gian con *nhỏ nhất* có chứa những viên gạch này. Hội nào có gạch thì phải có cả các bội và các tổng của chúng, nên có luôn cả bao tuyến tính.
+## Sổ tay của Alice
 
-| Gạch | Xây nên |
-|---|---|
-| $(2,1)$ | một đường thẳng đi qua điểm không |
-| $(2,1)$ và $(1,2)$ | cả mặt phẳng |
-| $(2,1)$, $(1,2)$ và $(1,1)$ | cả mặt phẳng, không hơn gì trước |
-| $1,\;x,\;x^2$ | mọi đường cong $a+bx+cx^2$ |
-| $1,\;1+x,\;1+x+x^2$ | cũng những đường cong ấy |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổ hợp tuyến tính | Một viên thứ nhất, hai viên thứ hai, nối đuôi nhau | Nói một vector được làm ra thế nào |
+| Không gian sinh | Mọi chỗ bác William lát gạch tới được | Tả một thế giới vô hạn bằng vài viên gạch |
+| Có thuộc hay không? | Cái giếng và hai phương trình | Giải một hệ là biết |
+| Viên gạch thừa | $(3;3)$ nằm dọc lối $\mathbf u+\mathbf v$ | Rút ngắn danh sách mà không mất chỗ nào |
+| Không gian con nhỏ nhất | Một vị khách ở cửa, cùng tất cả những ai phải vào theo | Biết ai phải vào, và không cần ai hơn nữa |
+| Không có bộ hữu hạn | $x^9$ đứng ngoài một bộ chỉ có đến $x^8$ | Thấy có thế giới lớn hơn mọi xe gạch |
 
-Vì sao viên thứ ba $(1,1)$ chẳng thêm được gì? Vì nó đã nằm sẵn trong bao tuyến tính. Nó bằng một phần ba viên thoải cộng một phần ba viên dốc. Vì sao hai tấm bảng làm ra cùng những đường cong? Vì viên nào của bảng này cũng làm được trên bảng kia. Với gạch đỏ thì nhìn là thấy, còn chiều ngược lại thì thế này:
+## Thử nghĩ xem
 
-$$x=(1+x)-1,\qquad x^2=(1+x+x^2)-(1+x)$$
+1. Những vector nào của $\mathbb R^3$ thuộc không gian sinh bởi $(1;1;0)$ và $(0;1;1)$? $(2;1;-1)$ có thuộc không? Còn $(1;0;1)$?
+2. Oliver có hai viên $(2;1)$ và $(1;2)$, nhưng hôm nay cậu chỉ được đặt mỗi loại một số nguyên lần, xuôi hay ngược tùy ý. Cậu còn tới được $(1;0)$ không?
+3. Trong một danh sách vector có vector $\mathbf 0$. Bỏ $\mathbf 0$ ra thì không gian sinh bởi danh sách ấy có đổi không?
 
-Vậy hai danh sách khác nhau có thể có cùng một bao tuyến tính. Điều đáng kể không phải là gạch trông thế nào, mà là đi được tới đâu bằng gạch ấy.
-
-## Thử tại nhà: năm chồng đồng xu
-
-Bạn cần chừng mười lăm đồng xu hoặc cúc áo bằng nhau. Xếp năm chồng thành hàng, có 0, 3, 4, 3 và 0 đồng. Bây giờ đi trên các đỉnh như đi cầu thang, và ghi lại từng bậc: +3, +1, −1, −3. Rồi ghi xem các bậc thay đổi thế nào: −2, −2, −2. Lúc nào cũng cùng một số.
-
-![Hình 5. Năm chồng đồng xu. Với cái vòm, các bậc luôn thay đổi cùng một số. Với con sóng đã nâng lên ba, thì không.](figs/5-coins.svg)
-
-Đó là cách biết ai đó có dùng ba tay vặn hay không. Với mọi hàng số lấy từ $a+bx+cx^2$, các bậc thay đổi theo một số cố định, và tay vặn thứ ba bằng một nửa số ấy. Con sóng, nâng lên ba để không chồng nào nằm dưới mặt bàn, là 3, 6, 3, 0, 3. Các bậc của nó là +3, −3, −3, +3, và chúng thay đổi −6, 0 và 6. Bạn hãy nhờ ai đó xếp năm chồng tùy ý, rồi nói cho họ biết ba tay vặn có đủ không.
-
-## Câu đố
-
-1. Với hai loại gạch $(2,1)$ và $(1,2)$ của bác William, làm sao tới được một chỗ ở phía trước ba bước mà không lệch sang phải chút nào?
-2. Hãy làm đường cong $3-2x+5x^2$ trên bảng đỏ. Bắt đầu từ tay vặn thứ ba.
-3. Một người thợ đồng hồ có hai viên gạch biết đung đưa, $\sin x$ và $\cos x$. Người ấy có làm được dây đèn phẳng 1 từ chúng, cho mọi $x$ cùng một lúc không? Thử $x=0$ trước, rồi thử thêm nửa vòng nữa.
-
-::: answers
-**1.** Hai viên dốc và một viên thoải đặt ngược: $2(1,2)-(2,1)=(0,3)$. **2.** Tay thứ ba phải ở 5, vì $x^2$ chỉ có ở đó. Nó mang theo năm con dốc, mà ta cần −2, nên tay thứ hai ở −7. Bây giờ có −2 viên phẳng, mà ta cần 3, nên tay thứ nhất ở 5. **3.** Không. Tại $x=0$, tổng $a\sin x+b\cos x$ bằng $b$, vậy $b$ phải là 1. Thêm nửa vòng nữa thì nó bằng $-b$, và số ấy cũng phải là 1.
+::: {.answers}
+**Lời giải.** 1. Các tổ hợp là $a(1;1;0)+b(0;1;1)=(a;a+b;b)$. Vậy số ở giữa phải bằng tổng hai số kia. $(2;1;-1)$ thuộc, với $a=2$ và $b=-1$. $(1;0;1)$ thì không, vì $1+1=2$. 2. Không. Cậu cần $\tfrac23$ viên thứ nhất, và công thức tính $a$ không cho lựa chọn nào khác. Không gian sinh bởi hai viên gạch cần đến mọi số thực. 3. Không. Trong tổ hợp nào ta cũng bỏ được $a\mathbf 0=\mathbf 0$. Nếu danh sách chỉ có mỗi $\mathbf 0$ thì còn lại danh sách rỗng, và không gian sinh bởi nó cũng là $\{\mathbf 0\}$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Ngọn đèn chính giữa treo ở chỗ số 0. Trên thanh thứ hai và thứ ba, bánh xe của nó phải có cỡ bằng không, nên ở đó bác William đành bỏ trống. Chuyện mỗi khúc uốn mới cần thêm một thanh là đúng với một đường cong chạy liền cả ở giữa các ngọn đèn. Nếu chỉ nhìn chín ngọn đèn thì tất cả chỉ là chín con số, và chín thanh là đủ cho mọi hàng số như thế. Với tất cả các đường cong $a+bx+cx^2+dx^3+\cdots$ dài bao nhiêu cũng được, thì không danh sách gạch hữu hạn nào là đủ. Và dù có hết các viên $1,x,x^2,x^3,\ldots$ thì mỗi lần cũng chỉ được dùng hữu hạn viên, nên nhịp đung đưa của đồng hồ không nằm trong các tổng ấy.
+**Những chữ cái ghép từ cung cong.** Chữ trên màn hình ít khi là ảnh chụp của chữ. Trong định dạng TrueType, một chữ cái được tả bằng đường viền của nó. Đường viền gồm các đoạn thẳng và các đoạn cong, và tài liệu của định dạng này nói rằng các đoạn cong là đường Bézier bậc hai, cho bởi những điểm nằm *trên* đường cong và những điểm nằm *ngoài* đường cong. Bậc hai nghĩa là không có lũy thừa nào cao hơn $t^2$. Vậy mỗi cung là một tổ hợp của ba điểm, và ba hệ số chính là ba đa thức ở Hình 7. Khi cần chữ cỡ khác, trước hết máy phóng to hay thu nhỏ các điểm, rồi mới vẽ đường cong từ các điểm ấy.
 
-## Trên bến tàu
-
-Còn thừa hai thanh và ba tay vặn, mà bác William thì không có thói quen mang đồ về. Thế là bác đóng thêm một tấm bảng nhỏ, cho hai chuỗi đèn thòng xuống ở bên trái và bên phải quảng trường. Một tay vặn cho chuỗi trái. Một tay cho chuỗi phải. Tay thứ ba thì điều khiển cả hai, vì đằng nào nó cũng có ở đó.
-
-Oliver rửa bát và huýt sáo bài bác William hay huýt, còn bác William thì vừa lau bát vừa hát lời.
-
-::: verse
-| Một viên thì chỉ ra đường,
-| hai viên khác hướng, khắp vườn đều qua.
-| Viên nào đã ở trong nhà,
-| thêm trăm lượt nữa vẫn là nhà xưa.
-:::
-
-"Gạch đỏ hẳn hoi," Alice nói. Nhưng câu cuối thì cô cũng hát theo.
-
-Trời tối, họ thử tấm bảng nhỏ trong xưởng cô Clara. Cô Clara vặn tay thứ nhất đến nấc 3, tay thứ hai đến nấc 2, và để yên tay thứ ba. Chuỗi trái sáng ở nấc 3, chuỗi phải ở nấc 2. Đúng như cô muốn. Cô lấy phấn ghi các con số lên cánh cửa, để sáng mai mọi thứ vẫn y như thế, rồi mọi người ra về.
-
-Tấm bảng âm ấm rất dễ chịu. Euclid đã đi theo mọi người ra đến bậc cửa. Đến đó nó dừng lại, nhìn họ, rồi quay vào.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Sáu viên gạch**
-
-Có bao nhiêu cách ghép sáu viên gạch đồ chơi giống nhau, loại có hai nhân bốn núm? Năm 1974, bản tin của nhà máy đưa ra con số 102.981.500. Nhưng số ấy chỉ đếm những cái tháp cao đúng sáu viên. Năm 2005, hai nhà toán học Bergfinnur Durhuus và Søren Eilers đếm cả những cách còn lại, và được 915.103.765. Với mười một viên thì con số có mười chín chữ số. Tháng 12 năm 2026, có người báo đã đếm xong cho mười hai viên.
-
-*Nguồn: A. J. Guttmann và B. Nilsson, "Counting LEGO configurations", arXiv 2605.07380; S. Eilers, arXiv 2611.06986.*
-:::
-
-::: card
-**Có thật đấy · Những chữ cái trên màn hình**
-
-Trong nhiều bộ chữ, phần tròn của một chữ cái được làm từ ba viên gạch. Một chữ TrueType gồm các đoạn thẳng và các cung cong, và mỗi cung là một đường cong chỉ có $1$, $t$ và $t^2$, một lần cho chiều ngang và một lần cho chiều dọc. Người vẽ đặt ba điểm: hai điểm ở hai đầu cung, và một điểm ở ngoài kéo cung về phía nó. Chữ nào cần thêm một khúc uốn thì được thêm một cung. Vậy là những người vẽ chữ cũng quyết định như bác William: ba tay vặn, rồi sang đoạn tiếp theo.
-
-*Nguồn: "TrueType Fundamentals", OpenType specification, Microsoft.*
-:::
-
-::: links
-**Truyện sau:** 4.5, *Hai căn phòng bí mật của ma trận*. Sáng hôm sau đèn vẫn sáng y như tối hôm trước, mà không tay vặn nào còn ở chỗ cũ.
-
-**Quay lại:** 4.3, *Vương quốc nằm trong vương quốc*. Ở đó có ba câu hỏi, và bao tuyến tính nào cũng qua được cả ba.
-
-**Bưu thiếp từ ga S7** (Trường học): *"Bác William thân mến, bao năm nay chúng tôi bị kêu ca vì gạch méo. Bây giờ chúng tôi trả lời rằng hai loại là đủ, miễn là chịu đặt ngược. Edmund & Sons, chi nhánh Sân Gạch."*
-
-**Bưu thiếp từ ga S20** (Trường học): *"Alice thân mến, ở chỗ chúng tôi danh sách gạch không bao giờ hết, và chúng tôi dùng tất cả cùng một lúc. Được chứ, miễn là gạch nhỏ dần đủ nhanh. Chúng tôi cũng đang bị mất một cái cầu thang. Edmund & Sons, chi nhánh Cầu Thang Vô Tận."*
-
-**Trong Math3 Handbook:** A1, mục 4.4, định nghĩa `def:span-subspace`, định lý `thm:span-smallest`, cùng các ví dụ `ex:span-p2` và `ex:span-not`.
-:::
+*Nguồn: "TrueType fundamentals", tài liệu OpenType 1.9.1, Microsoft.*

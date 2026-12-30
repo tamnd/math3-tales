@@ -1,166 +1,184 @@
-"""The pictures of A1 6.6: the pair face to face, the two rooms, the way through the frame, one step, and the game of fifteen."""
-from math import cos, pi, sin
+"""The six pictures of A1 6.6, drawn from the numbers of sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import FIRST, SECOND, add, cubed, value
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, line, person, save, text
-
-STONE, JOINT, WALL, BRASS, SHADE, CLOAK = '#f4f0e4', '#d9d2bf', '#e3dcc9', '#b98d3c', '#55524b', '#8d8c88'
-
-
-def path(pts, c, o=1.0, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" opacity="{o}" {extra}/>'
-
-
-def body(n=20):
-    """The shadow of Oliver as flat pieces, in steps: feet at (0, 0), head up to (0, 3), the raised hand at (1, 2)."""
-    head = [(.34*cos(2*pi*k/n), 2.64+.36*sin(2*pi*k/n)) for k in range(n)]
-    return [head, [(-.09, 2.05), (.09, 2.05), (.09, 2.4), (-.09, 2.4)], [(-.36, 2.12), (.36, 2.12), (.3, .95), (-.3, .95)],
-            [(-.29, 1.0), (-.03, 1.0), (-.06, 0), (-.27, 0)], [(.03, 1.0), (.29, 1.0), (.27, 0), (.06, 0)],
-            [(.25, 2.12), (.3, 1.88), (1.0, 1.92), (1.0, 2.08)], [(-.36, 2.12), (-.2, 2.0), (-.44, 1.1), (-.58, 1.14)]]
-
-
-def shade(to, f=lambda x, y: (x, y), c=SHADE, o=.8, extra=''):
-    """The shadow after the gate f, drawn with the view to, which takes steps to places in the picture."""
-    d = ' '.join('M'+' L'.join('{:.1f} {:.1f}'.format(*to(*f(*p))) for p in part)+' Z' for part in body())
-    return f'<path d="{d}" fill="{c}" opacity="{o}" {extra}/>'
-
-
-def arch(x, y, s=1.0, c=BRASS, inner='#fbf8ee'):
-    """A gate that stands at (x, y). At s = 1 it is 170 high."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-58 0 V-112 A58 58 0 0 1 58 -112 V0 H44 V-112 A44 44 0 0 0 -44 -112 V0 Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
-    g += f'<path d="M-44 0 V-112 A44 44 0 0 1 44 -112 V0 Z" fill="{inner}" opacity=".75"/><rect x="-64" y="-8" width="26" height="9" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.4"/><rect x="38" y="-8" width="26" height="9" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.4"/>'
-    return g+''.join(f'<path d="M{-30+20*k} -150 q5 -7 0 -14 q-5 -7 0 -14" fill="none" stroke="{c}" stroke-width="2"/>' for k in range(4))+'</g>'
-
-
-def lantern(x, y):
-    return f'<path d="M{x-7} {y+6} q7 -12 14 0" fill="none" stroke="{INK}" stroke-width="2"/><rect x="{x-9}" y="{y+6}" width="18" height="22" rx="3" fill="#ffd95e" stroke="{INK}" stroke-width="2"/><path d="M{x-11} {y+6} h22 M{x-11} {y+28} h22" stroke="{INK}" stroke-width="3"/>'
-
-
-def keeper(x, y, s=1.0, look=1, glow=0, book=True):
-    """The keeper of the hall: a grey cloak with a hood, a book under one arm and the lantern in the other hand."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += f'<circle cx="46" cy="-74" r="{glow}" fill="#ffe9a8" opacity=".35"/><circle cx="46" cy="-74" r="{glow*.55:.0f}" fill="#ffe9a8" opacity=".45"/>' if glow else ''
-    g += '<path d="M-7 -8 V-2 h7 M8 -8 V-2 h7" fill="none" stroke="#4a4a55" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<path d="M-13 -100 C-22 -70 -26 -30 -27 -9 H25 C24 -36 20 -72 13 -100 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/><path d="M3 -98 C5 -64 6 -34 6 -9" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
-    g += f'<circle cx="1" cy="-118" r="15.5" fill="{SKIN}"/><path d="M9 -130 C2 -124 -4 -112 -8 -104 C-14 -108 -14 -128 -4 -133 Z" fill="#f2efe6"/>'
-    g += f'<path d="M13 -132 C2 -146 -24 -140 -23 -112 C-22 -100 -18 -96 -14 -92 L12 -96 C4 -99 -8 -102 -9 -114 C-9 -126 2 -132 13 -132 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/>'
-    g += f'<circle cx="6" cy="-119" r="1.7" fill="{INK}"/><circle cx="12.5" cy="-119" r="1.7" fill="{INK}"/><path d="M5 -110 h7" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    if book:
-        g += f'<path d="M-24 -72 L4 -78 L9 -42 L-19 -36 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/><path d="M-10 -92 C-20 -70 -14 -58 -4 -56" fill="none" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M-10 -92 C-20 -70 -14 -58 -4 -56" fill="none" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/>'
-    g += f'<path d="M8 -90 L40 -92" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M8 -90 L40 -92" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="-92" r="4.6" fill="{SKIN}"/>'
-    return g+lantern(46, -90)+'</g>'
+BRASS = '#b58b45'
+SUM = add(FIRST, SECOND)
+TEXT = {
+    'en': dict(
+        add='add', ticket='write the ticket', curves='the curves', tickets='the tickets',
+        bad=['one ticket, two curves', 'a ticket without a curve', 'tickets that do not add up'], names=['not injective', 'not surjective', 'not linear'], nohook='no hook', last='the last numbers:',
+        plane='z = x + y', floor='the floor', x='x', y='y', z='z',
+        worlds=['a list', 'a curve', 'a matrix', 'a cash book'], account='account', one='one ticket for all four',
+        bells=['isomorphism', 'inverse', 'only zero|vanishes', 'no column|is a mixture', 'columns reach|everything', 'rank n', 'one solution|for each b'], rope='n = nullity + rank, for a square matrix',
+        road=[('Tickets', 'they add up like curves'), ('Lose nothing', 'injective'), ('Miss nothing', 'surjective'), ('Isomorphic', 'two worlds, one ticket'), ('Equal dimension', 'if both are finite'), ('Seven bells', 'for square matrices')],
+        titles=['Two curves on hooks with the tickets (2, 3, 5) and (1, 0, 4) and the curve of their sum with the ticket (3, 3, 9)',
+                'Three faults: two curves with one ticket, a ticket without a hook, and cubed numbers 125 and 64 whose sum is 189 and not 729',
+                'The plane z = x + y leans above the floor, and straight under its arrow (1, 2, 3) lies the arrow (1, 2)',
+                'A list, a curve, a matrix and a cash book, all with the ticket (5, 0, 2, 7)',
+                'Seven bells that hang on one rope, each with a sentence about a square matrix',
+                'The steps of the tale: tickets, lose nothing, miss nothing, isomorphic, equal dimension, seven bells']),
+    'vi': dict(
+        add='cộng', ticket='viết vé', curves='các đường cong', tickets='các tấm vé',
+        bad=['một vé, hai đường cong', 'vé không có đường cong', 'vé cộng lại thì sai'], names=['không đơn ánh', 'không toàn ánh', 'không tuyến tính'], nohook='không có móc', last='số cuối trên vé:',
+        plane='z = x + y', floor='sàn nhà', x='x', y='y', z='z',
+        worlds=['bộ số', 'đường cong', 'ma trận', 'sổ tiền'], account='mục', one='một vé cho cả bốn',
+        bells=['đẳng cấu', 'có nghịch đảo', 'chỉ vector 0|biến mất', 'không cột nào|ghép từ cột khác', 'các cột tới được|mọi chỗ', 'hạng n', 'mỗi b có|đúng một nghiệm'], rope='n = số khuyết + hạng, với ma trận vuông',
+        road=[('Vé', 'cộng y như đường cong'), ('Không mất gì', 'đơn ánh'), ('Không sót gì', 'toàn ánh'), ('Đẳng cấu', 'hai thế giới, một vé'), ('Số chiều bằng nhau', 'khi cả hai hữu hạn'), ('Bảy quả chuông', 'với ma trận vuông')],
+        titles=['Hai đường cong trên móc với vé (2, 3, 5) và (1, 0, 4), cùng đường cong tổng với vé (3, 3, 9)',
+                'Ba lỗi: hai đường cong chung một vé, một vé không có móc, và lập phương 125 cộng 64 được 189 chứ không phải 729',
+                'Mặt phẳng z = x + y nằm nghiêng phía trên sàn, ngay dưới mũi tên (1, 2, 3) là mũi tên (1, 2)',
+                'Một bộ số, một đường cong, một ma trận và một sổ tiền, đều có vé (5, 0, 2, 7)',
+                'Bảy quả chuông treo chung một dây, mỗi quả nói một câu về ma trận vuông',
+                'Các bước của truyện: vé, không mất gì, không sót gì, đẳng cấu, số chiều bằng nhau, bảy quả chuông']),
+}
 
 
-def nail(x, y):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
+def pt(v):
+    return f'({", ".join(str(x) for x in v)})'.replace('-', '−')
 
 
-NIGHT = '#262c45'
+def tag(s, x, y, words, colour=INK, w=92):
+    """A paper ticket with a hole."""
+    s.rect(x - w / 2, y - 15, w, 30, '#fbf3df', colour, r=5)
+    s.dot(x - w / 2 + 9, y, colour, 2.5)
+    s.text(x + 5, y + 5, words, colour, size=15, bold=True)
 
 
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w}" height="{h}" fill="{c}" {extra}/>'
+def hung(s, x, y, coeffs, colour, scale=2.6, half=42):
+    """A curve that hangs from a hook at (x, y): it is drawn for x from -1 to 1 on a small sheet."""
+    s.path(f'M{x} {y}v10a6 6 0 1 0 6 6', 'none', GREY, 3)
+    s.rect(x - half - 6, y + 24, 2 * half + 12, 72, '#ffffff', GREY, r=3)
+    base = y + 88
+    s.line(x - half, base, x + half, base, GREY, 1)
+    s.curve([(x + half * k / 20, base - scale * value(coeffs, k / 20)) for k in range(-20, 21)], colour, 3)
 
 
-def garland(cx, cy, p, x0, x1, kx, ky, n=7, c='#ffd95e'):
-    """Lamps on the line p[0] + p[1]x on a dark wall. The zero is at (cx, cy)."""
-    lamps = [(cx+kx*(x0+(x1-x0)*i/(n-1)), cy-ky*(p[0]+p[1]*(x0+(x1-x0)*i/(n-1)))) for i in range(n)]
-    return line(*lamps[0], *lamps[-1], SOFT, 1.6)+''.join(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="9" fill="{c}" opacity=".25"/><circle cx="{a:.1f}" cy="{b:.1f}" r="4.4" fill="{c}"/>' for a, b in lamps)
+def two_ways(t, num):
+    s = Sheet(700, 296)
+    s.line(20, 34, 680, 34, BRASS, 6)
+    spots = [(180, FIRST, BLUE), (330, SECOND, ORANGE), (590, SUM, INK)]
+    for x, c, colour in spots:
+        hung(s, x, 34, c, colour, 4)
+        tag(s, x, 262, pt(c), colour)
+        s.arrow(x, 138, x, 240, GREY, 2, dash='5 5')
+    s.text(255, 104, '+', size=26, bold=True)
+    s.text(255, 270, '+', size=26, bold=True)
+    s.arrow(402, 96, 520, 96, INK, 2.6)
+    s.text(460, 84, t['add'], size=16, bold=True)
+    s.arrow(392, 262, 530, 262, INK, 2.6)
+    s.text(460, 250, t['add'], size=16, bold=True)
+    s.text(460, 194, t['ticket'], GREY, size=15)
+    s.text(12, 101, t['curves'], GREY, at='start', size=14)
+    s.text(12, 267, t['tickets'], GREY, at='start', size=14)
+    return s
 
 
-def dark(x, y, w, h, cx, cy, kx, ky):
-    """A piece of the dark wall with squares and its two axes."""
-    g = rect(x, y, w, h, NIGHT, 'rx="6"')
-    for i in range(-20, 21):
-        if x < cx+kx*i < x+w:
-            g += line(cx+kx*i, y, cx+kx*i, y+h, '#8f98b5' if i == 0 else '#4a5270', 1.1)
-        if y < cy-ky*i < y+h:
-            g += line(x, cy-ky*i, x+w, cy-ky*i, '#8f98b5' if i == 0 else '#4a5270', 1.1)
-    return g
+def faults(t, num):
+    s = Sheet(700, 290)
+    for k, x in enumerate((116, 350, 584)):
+        s.text(x, 26, t['bad'][k], size=15, bold=True)
+        s.text(x, 278, t['names'][k], ORANGE, size=16, bold=True)
+        if k:
+            s.line(x - 117, 40, x - 117, 262, GREY, 1, dash='4 5')
+    hung(s, 62, 44, (2, 3, 5), BLUE, 4, 38)
+    hung(s, 172, 44, (2, 8, 5), BLUE, 4, 38)
+    s.arrow(62, 146, 104, 200, INK, 2)
+    s.arrow(172, 146, 130, 200, INK, 2)
+    tag(s, 117, 220, '(2, 5)')
+    s.path('M292 78h116v72h-116z', 'none', ORANGE, 1.8, extra='stroke-dasharray="6 5"')
+    s.text(350, 119, t['nohook'], ORANGE, size=15)
+    s.arrow(350, 200, 350, 164, INK, 2)
+    tag(s, 350, 220, '(1, 1, 1, 7)', w=112)
+    a, b, c = (cubed(v)[-1] for v in (FIRST, SECOND, SUM))
+    s.text(584, 62, t['last'], GREY, size=15)
+    s.text(584, 92, f'5³ + 4³ = {a} + {b}', size=17)
+    s.text(584, 124, f'= {a + b}', ORANGE, size=20, bold=True)
+    s.text(584, 178, '(5 + 4)³ = 9³', size=17)
+    s.text(584, 210, f'= {c}', BLUE, size=20, bold=True)
+    return s
 
 
-def field(x, y, w, h, cx, cy, k):
-    """A piece of the white floor with the nail at (cx, cy)."""
-    g = rect(x, y, w, h, STONE, f'rx="6" stroke="{SOFT}" stroke-width="1.4"')
-    for i in range(-20, 21):
-        if x < cx+k*i < x+w:
-            g += line(cx+k*i, y, cx+k*i, y+h, '#b9b19c' if i == 0 else JOINT, 1.3)
-        if y < cy-k*i < y+h:
-            g += line(x, cy-k*i, x+w, cy-k*i, '#b9b19c' if i == 0 else JOINT, 1.3)
-    return g
+def solid(x0, y0, u):
+    """A room seen from the front: x to the lower left, y to the right, z up."""
+    return lambda x, y, z: (x0 - .62 * u * x + u * y, y0 + .5 * u * x - u * z)
 
 
-def frame(x, y, w=34, h=74):
-    """A gate as narrow as a picture frame, with its foot at (x, y)."""
-    return rect(x-w/2, y-h, w, h, '#e7cf97', f'rx="4" stroke="{BRASS}" stroke-width="7"')
+def leaning(t, num):
+    s = Sheet(700, 340)
+    p = solid(280, 262, 52)
+    floor = [(0, 0), (2, 0), (2, 3), (0, 3)]
+    s.poly([p(x, y, 0) for x, y in floor], fill=SAND, stroke=GREY, width=1.5)
+    for v, name, dx, dy in (((2.5, 0, 0), 'x', -10, 10), ((0, 3.6, 0), 'y', 12, 5), ((0, 0, 3), 'z', 0, -10)):
+        s.arrow(*p(0, 0, 0), *p(*v), GREY, 1.5, head=9)
+        s.text(p(*v)[0] + dx, p(*v)[1] + dy, t[name], GREY, size=16, italic=True)
+    s.poly([p(x, y, x + y) for x, y in floor], fill=BLUE, stroke=BLUE, width=1.5, opacity=.3)
+    for k in range(1, 3):
+        s.line(*p(0, k, k), *p(2, k, 2 + k), BLUE, 1)
+    s.line(*p(1, 0, 1), *p(1, 3, 4), BLUE, 1)
+    for x, y in floor[1:]:
+        s.line(*p(x, y, 0), *p(x, y, x + y), GREY, 1.3, dash='3 5')
+    s.line(*p(1, 2, 0), *p(1, 2, 3), INK, 2, dash='6 5')
+    s.arrow(*p(0, 0, 0), *p(1, 2, 0), ORANGE, 4.5, head=13)
+    s.arrow(*p(0, 0, 0), *p(1, 2, 3), INK, 4.5, head=13)
+    for v, w in (((1, 2, 3), 74), ((1, 2, 0), 52)):
+        s.rect(p(*v)[0] + 10, p(*v)[1] - 10, w, 22, '#ffffff', r=4, opacity=.9)
+    s.text(p(1, 2, 3)[0] + 14, p(1, 2, 3)[1] + 7, '(1, 2, 3)', at='start', size=17, bold=True)
+    s.text(p(1, 2, 0)[0] + 14, p(1, 2, 0)[1] + 7, '(1, 2)', ORANGE, at='start', size=17, bold=True)
+    s.text(p(0, 3, 3)[0] + 12, p(0, 3, 3)[1] - 34, t['plane'], BLUE, at='start', size=17, bold=True)
+    s.text(p(1.4, 3, 0)[0] + 16, p(1.4, 3, 0)[1] + 8, t['floor'], GREY, at='start', size=15)
+    return s
 
 
-def label(x, y, s, c=INK, w=54):
-    return rect(x-w/2, y-17, w, 25, '#fffdf7', f'rx="6" stroke="{c}" stroke-width="1.4"')+text(x, y+2, s, 17, c)
+def counter(t, num):
+    s = Sheet(700, 330)
+    for k, x in enumerate((95, 265, 435, 605)):
+        s.rect(x - 74, 14, 148, 136, '#ffffff', GREY, r=8)
+        s.text(x, 40, t['worlds'][k], size=16, bold=True)
+        s.arrow(x, 156, 350 + (x - 350) * .36, 212, INK, 2)
+    s.text(95, 102, '5, 0, 2, 7', size=20)
+    s.line(212, 128, 318, 128, GREY, 1)
+    s.curve([(265 + 46 * k / 20, 128 - 5 * value((5, 0, 2, 7), k / 20)) for k in range(-20, 21)], BLUE, 3)
+    s.matrix(395, 62, [['5', '0'], ['2', '7']], w=37, h=30)
+    for i, v in enumerate((5, 0, 2, 7)):
+        s.text(560, 68 + 22 * i, f"{t['account']} {i + 1}", GREY, at='start', size=14)
+        s.text(664, 68 + 22 * i, str(v), at='end', size=15, bold=True)
+    tag(s, 350, 236, '(5, 0, 2, 7)', w=130)
+    s.rect(120, 262, 460, 52, BRASS, INK, r=4, opacity=.55)
+    s.text(350, 294, t['one'], size=17, bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the pair face to face
-    W, H = 760, 360
-    b = [rect(0, 0, W, H, WALL), rect(0, 262, W, 98, STONE), line(0, 262, W, 262, SOFT, 1.6)]+[line(x, 262, 380+(x-380)*1.7, H, JOINT, 1.3) for x in range(-20, 800, 60)]
-    b += [arch(190, 300, 1.5, '#e7cf97', '#fbf5df'), arch(500, 300, 1.5, '#e7cf97', '#fbf5df')]
-    b += [arrow(270, 196, 420, 196, BLUE, 5, 15), arrow(420, 236, 270, 236, RED, 2.4, 12)]
-    b += [line(286+26*i, 178, 296+26*i, 172, BLUE, 1.8) for i in range(4)]+[line(292+26*i, 254, 302+26*i, 260, RED, 1.6) for i in range(4)]
-    b += [keeper(664, 340, 1.25, -1, True, False)]
-    save('1-pair.svg', W, H, b, 'Two gates of brass stand face to face. A thick blue rod flies from the left one to the right one, and a thin red rod flies back. The keeper stands beside them with a lantern')
+def bells(t, num):
+    s = Sheet(700, 260)
+    s.line(10, 24, 690, 24, BRASS, 7)
+    places = [48 + 98 * k for k in range(7)]
+    s.path('M14 62' + ''.join(f'Q{x - 40} 78 {x} 58' for x in places) + 'Q664 66 684 122', 'none', ORANGE, 4)
+    for k, x in enumerate(places):
+        s.line(x, 24, x, 74, INK, 2)
+        s.path(f'M{x-8} 74h16c10 6 10 34 20 46h-56c10 -12 10 -40 20 -46z', BRASS, INK, 1.5)
+        s.dot(x, 126, INK, 5)
+        s.text(x, 106, str(k + 1), size=17, bold=True)
+        if k % 2:
+            s.line(x, 134, x, 176, GREY, 1.2, dash='3 4')
+        for i, part in enumerate(t['bells'][k].split('|')):
+            s.text(x, 158 + 34 * (k % 2) + 18 * i, part, size=14)
+    s.text(350, 246, t['rope'], ORANGE, size=16, bold=True)
+    return s
 
-    # ---- 2: the dictionary
-    W, H, K = 760, 400, 38
-    F, D = (60, 330), (440, 330)
-    b = [rect(0, 0, W, H, PAPER), field(20, 74, 330, 300, *F, K), dark(410, 74, 330, 300, *D, 38, 18)]
-    f = lambda x, y: (F[0]+K*x, F[1]-K*y)
-    b += [arrow(*f(0, 0), *f(2, 1), BLUE, 5, 13), arrow(*f(2, 1), *f(5, 4), RED, 5, 13), arrow(*f(0, 0), *f(5, 4), GREEN, 5, 13), nail(*F)]
-    b += [garland(*D, p, 0, n, 38, 18, n+1, c) for p, n, c in (((2, 1), 7, '#7fa8ff'), ((3, 3), 3, '#ff9c86'), ((5, 4), 1, '#8fe0a0'))]
-    b += [label(118, 330, '2, 1', BLUE), label(230, 262, '3, 3', RED), label(130, 210, '5, 4', GREEN)]
-    b += [label(690, 226, '2, 1', BLUE), label(602, 122, '3, 3', RED), label(492, 142, '5, 4', GREEN)]
-    b += [rect(20, 20, 720, 40, '#fffdf7', f'rx="8" stroke="{BRASS}" stroke-width="2"'), text(250, 47, '2, 1', 21, BLUE), text(315, 47, '+', 21, INK), text(380, 47, '3, 3', 21, RED), text(445, 47, '=', 21, INK), text(510, 47, '5, 4', 21, GREEN)]
-    b += [arrow(356, 236, 404, 236, INK, 3, 11), arrow(404, 262, 356, 262, INK, 3, 11)]
-    save('2-dictionary.svg', W, H, b, 'On the left the white floor with the arrow 2, 1 and at its tip the arrow 3, 3, and together they are the arrow 5, 4. On the right the dark wall with three garlands of the same numbers. Two arrows between the pictures lead there and back')
 
-    # ---- 3: across, through the frame, and back
-    W, H, K = 760, 440, 22
-    b = [rect(0, 0, W, H, PAPER)]
-    A1, A2, C1, C2 = (50, 160), (560, 160), (60, 396), (570, 396)
-    col = (INK, BLUE, RED)
-    b += [field(20, 20, 200, 164, *A1, K), field(530, 20, 200, 164, *A2, K), dark(20, 256, 200, 164, *C1, 34, 13), dark(530, 256, 200, 164, *C2, 34, 13)]
-    pts, res = ((2, 1), (5, 4), (6, 4)), ((1, 0), (1, 3), (2, 2))
-    at = lambda o: lambda x, y: (o[0]+K*x, o[1]-K*y)
-    b += [shade(at(A1), lambda x, y: (2*(x+1)+y, x+1+y), SHADE, .45), shade(at(A2), lambda x, y: (x+1, y), SHADE, .45), nail(*A1), nail(*A2)]
-    b += [f'<circle cx="{at(o)(*p)[0]}" cy="{at(o)(*p)[1]}" r="6" fill="{c}" stroke="#fff" stroke-width="1.6"/>' for o, ps in ((A1, pts), (A2, res)) for p, c in zip(ps, col, strict=True)]
-    lamp = ('#ffd95e', '#7fa8ff', '#ff9c86')
-    b += [garland(*o, p, 0, n, 34, 13, n+1, c) for o, ps, ns in ((C1, pts, (4, 1, 1)), (C2, res, (4, 2, 3))) for p, n, c in zip(ps, ns, lamp, strict=True)]
-    b += [arrow(120, 190, 120, 250, INK, 3.4, 13), arrow(630, 250, 630, 190, INK, 3.4, 13), arrow(228, 338, 330, 338, INK, 3.4, 13), arrow(420, 338, 522, 338, INK, 3.4, 13), frame(375, 388, 46, 100)]
-    b += [f'<g opacity=".5">{line(228, 102, 340, 102, SOFT, 3, "stroke-dasharray=\"8 7\"")}{line(410, 102, 522, 102, SOFT, 3, "stroke-dasharray=\"8 7\"")}</g>', f'<path d="M358 85 l34 34 M392 85 l-34 34" stroke="{RED}" stroke-width="7" stroke-linecap="round"/>']
-    save('3-frame.svg', W, H, b, 'Above on the left the long slanted shadow on the white floor, above on the right the straight one. The direct way between them is crossed out. The way leads down to three garlands on the dark wall, through a narrow frame to three other garlands, and up again')
+def road(t, num):
+    s = Sheet(700, 210)
+    s.road(t['road'])
+    return s
 
-    # ---- 4: one step
-    W, H, K = 760, 380, 62
-    b = [rect(0, 0, W, H, WALL), rect(0, 176, W, 204, STONE), line(0, 176, W, 176, SOFT, 1.6)]
-    g = lambda x, y: (290+(x*80)*(1-.09*y), 350-48*y)
-    b += [line(*g(i, -1), *g(i, 3.625), JOINT, 1.4) for i in range(-6, 9)]+[line(0, 350-48*j, W, 350-48*j, JOINT, 1.4) for j in range(0, 4)]
-    b += [rect(40, 60, 92, 130, '#ece5d3', f'rx="40" stroke="{JOINT}" stroke-width="2"'), f'<path d="M86 66 q10 26 2 50" fill="none" stroke="{WOOD}" stroke-width="2"/>', f'<path d="M78 116 l22 -4 l4 14 l-22 5 Z" fill="#c9a877" stroke="{INK}" stroke-width="1"/>']
-    b += [shade(g, lambda x, y: (x+1, y), SHADE, .8), nail(*g(0, 0))]
-    b += [arrow(g(0, 0)[0]+6, 366, g(1, 0)[0]-2, 366, RED, 4, 12)]
-    b += [person('oliver', 282, 350, 1.5, 1, 40), person('alice', 575, 340, 1.4, -1, 16), keeper(700, 336, 1.25, -1, True, False)]
-    save('4-one-step.svg', W, H, b, 'Oliver stands on the brass nail and looks down. His shadow lies on the white floor, straight and whole, but it begins one square to the right of him. Alice and the keeper look on. At the back is a light patch on the wall with a string, where a gate has stood')
 
-    # ---- 5: the game of fifteen
-    W, H = 760, 290
-    b = [rect(0, 0, W, H, PAPER)]
-    card = lambda x, y, n, c='#fffdf7': rect(x-22, y-30, 44, 60, c, f'rx="6" stroke="{INK}" stroke-width="1.6"')+text(x, y+10, str(n), 28, INK)
-    b += [f'<g transform="rotate({(-4, 3, -2, 5, -3, 2, -5, 4, -2)[i]} {52+50*(i % 5)+25*(i//5)} {96+92*(i//5)})">{card(52+50*(i % 5)+25*(i//5), 96+92*(i//5), i+1)}</g>' for i in range(9)]
-    b += [arrow(302, 144, 372, 144, INK, 3, 12)]
-    S = ((2, 7, 6), (9, 5, 1), (4, 3, 8))
-    b += [rect(446+78*j, 26+78*i, 78, 78, '#fffdf7', f'stroke="{INK}" stroke-width="2"')+text(485+78*j, 76+78*i, str(S[i][j]), 32, INK) for i in range(3) for j in range(3)]
-    b += [f'<circle cx="{485+78*j}" cy="{65+78*i}" r="30" fill="none" stroke="{BLUE}" stroke-width="4.5"/>' for i, j in ((0, 0), (1, 1), (2, 2))]+[f'<path d="M{459+78*j} {39+78*i} l52 52 M{511+78*j} {39+78*i} l-52 52" stroke="{RED}" stroke-width="3.6" opacity=".6"/>' for i, j in ((0, 2), (1, 0))]
-    save('5-fifteen.svg', W, H, b, 'On the left nine cards with the numbers 1 to 9 on a table. On the right the same numbers in a square: 2 7 6, then 9 5 1, then 4 3 8. The cards 2, 5 and 8 on the slant have rings, and 6 and 9 have crosses')
+PICTURES = [two_ways, faults, leaning, counter, bells, road]
 
-    # ---- the play
-    b = [rect(0, 0, 460, 292, PAPER), field(14, 20, 200, 200, 74, 160, 26), dark(246, 20, 200, 200, 306, 160, 26, 26)]
-    b += [arrow(74, 160, 126, 134, BLUE, 4, 12), nail(74, 160), garland(306, 160, (2, 1), -2, 3, 26, 26, 6, '#7fa8ff')]
-    b += [frame(110+60*i, 284, 26, 46)+text(110+60*i, 268, '?', 20, INK) for i in range(5)]
-    save('play-still.svg', 460, 292, b, 'On the left an arrow on the white floor, on the right the garland with the same two numbers on the dark wall, and below them five frames with question marks')
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

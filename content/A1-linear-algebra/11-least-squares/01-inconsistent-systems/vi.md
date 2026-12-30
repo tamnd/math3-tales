@@ -1,256 +1,203 @@
 ---
-title: Một thanh đồng, ba chiều dài
+title: Những nhân chứng không đồng ý với nhau
+form: 2
 ---
 
-::: riddle
-| Năm người cùng ngắm một vì,
-| mỗi người một số, chẳng hề dối nhau.
-| Nghe cho đủ hết trước sau,
-| chỉ e hai kẻ một câu khít lời.
+Bác Henry có một chiếc thước, mượn thêm hai chiếc nữa, và từ bữa sáng đến giờ bác giận cả ba. Đã ba mươi năm nay, bác ngắm sao trong đài thiên văn nhỏ trên ngọn đồi phía bắc, giữa những chiếc kính thiên văn bằng đồng và những tấm bản đồ sao ố vàng như phô mai để lâu. Chiếc lớn nhất có một thanh đồng ngắn chống dưới bụng. Chống mãi ba mươi năm, thanh đồng đã bắt đầu cong. Bác thợ rèn dưới thung lũng nhận làm thanh mới, chỉ cần cho biết chiều dài, và đúng sáu giờ chiều thì tắt lò.
 
-*Chương 11. Những nhân chứng không đồng ý với nhau*
-:::
+Không ai mang thanh đồng xuống cho bác thợ rèn được, vì cả chiếc kính thiên văn đang tựa lên đó. Thế là bác Henry cầm nến chui xuống dưới kính thiên văn, đo ba lần bằng ba chiếc thước.
 
-::: sofar
-**Chuyện đã qua.** Tối thứ Bảy, giữa giờ nghỉ buổi hòa nhạc của cô Eleanor, bác Henry ở đài quan sát lao vào cửa sau sân khấu, đầu không mũ. Trên trời có một ngôi sao mới. Bác có năm con số của năm đêm, và năm con số ấy không chịu khớp với nhau. Tuần tới cả làng muốn nghe chính bác nói ngôi sao sẽ đứng ở đâu. Nhưng trong một gian phòng có chín trăm người đang thở, bác không muốn nói thêm. "Thứ Hai lên chỗ bác nhé," bác bảo.
-:::
+| Thước | Đo được |
+|---|---:|
+| Của bác Henry | 10 cm |
+| Của ông William, vẫn để trên bàn thợ mộc | 12 cm |
+| Của cô Eleanor, có vẽ hoa hồng | 11 cm |
 
-Sáng thứ Hai, bác Henry đã kê sẵn năm cái ghế cho nhân chứng và một cái cho quan tòa. Ghế quan tòa có đệm, nên con mèo ngồi lên đó.
+"Vậy là có hai chiếc nói dối," Oliver bảo.
 
-"Tao mới là quan tòa," Oliver bảo Euclid. Con mèo nhắm một mắt. Thế là Oliver xử án đứng.
+"Có khi cả ba đều sai," bác Henry đáp. "Nhưng bác chỉ được gửi cho thợ rèn một con số thôi. Gửi số nào bây giờ?"
 
-Đài quan sát chỉ có một gian tròn, úp cái mái vòm lên trên như úp vung, và giữa gian là chiếc kính thiên văn đứng trên ba chân. Không ai được sờ vào nó, cũng không ai được thở vào nó. Bác Henry đứng tận bên kia phòng mà chỉ.
-
-"Ngôi sao mới ấy," bác thì thầm, "không có trên bản đồ nào của bác cả."
-
-Bác kể nó mờ lắm. Nó ở gần bảy ngôi sao xếp thành hàng mà dân bến cảng gọi là Hàng Rào, và cứ mỗi đêm nó lại nhích dọc theo hàng rào một đoạn.
-
-"Và bác đã đo năm lần," Oliver nói.
-
-"Bác cầm đèn," bác Henry nói. Ba mươi năm nay bác ngắm trời một mình. Nhưng nếu chỉ một người nhìn thấy một ngôi sao mới, thiên hạ sẽ khuyên người ấy đi ngủ sớm hơn. Vì vậy tuần trước, mỗi đêm, chờ trăng lặn xong, bác lại mời một người thật thà khác lên kính. Người ấy vặn một con ốc đồng cho đến khi sợi chỉ nằm đúng trên ngôi sao, rồi đọc con số trên ốc. Con số cho biết ngôi sao đã đi được bao xa, tính bằng ngón tay. Một ngón tay giơ thẳng ra trước mặt che được một mảnh trời kha khá đấy.
-
-"Từ ba hôm trước, trăng sáng quá," bác Henry nói. "Nó nhấn chìm hết. Thứ Bảy này trăng mọc muộn, ta có một giờ trời tối. Đúng một giờ! Ông trưởng làng đã báo cho cả làng rồi. Người ta sẽ xếp hàng xuống hết cầu thang, vòng quanh quả đồi, và ai cũng đòi nhìn qua *cái kia*." Bác lại chỉ. "Nó chỉ nhìn được một khoảng trời rộng ba ngón tay. Bác mà chĩa sai chỗ thì bốn trăm người lần lượt nhìn vào, và chẳng ai thấy gì."
-
-"Thì bác chĩa cho đúng ạ," Oliver nói.
-
-"Tối thứ Sáu bác phải biết chỗ rồi. Chỉnh mái vòm mất cả một ngày." Bác Henry trải ra một tờ giấy dài. "Năm đêm của bác đây. Cháu kẻ một đường thẳng, rồi bảo bác xem thứ Bảy nó ở đâu."
-
-![Hình 1. Năm đêm của bác Henry trên giấy kẻ ô. Sang phải là đêm, lên trên là số ngón tay. Mỗi đường thẳng đi qua hai nhân chứng, và đến thứ Bảy ba đường cách nhau rất xa.](figs/1-nights.svg)
-
-Oliver đặt thước qua hai dấu đầu tiên. Thước bảo thứ Bảy ngôi sao ở ba mươi bảy rưỡi. Alice đặt thước qua dấu thứ hai và thứ ba, được mười. Hai dấu cuối thì được ba mươi hai rưỡi.
-
-"Thế là có ba bầu trời," Alice nói.
-
-"Thế là có một kẻ nói dối," Oliver nói. "Ít nhất một." Cậu kéo áo cho thẳng. "Mời nhân chứng vào."
+![Hình 1. Một thanh đồng và ba chiếc thước. Đầu thanh đồng rơi vào ba vạch khác nhau.](figs/01-vi.svg)
 
 ## Phiên tòa
 
-Bà Sorrel, trưởng bến cảng, xem đêm thứ Hai. "Một rưỡi," bà nói, và giọng bà làm mấy thứ bằng đồng rung lên. "Ba mươi năm nay ta đọc độ sâu dưới đáy tàu, cháu ạ. Một con ốc thì ta đọc được."
+Gặp nhân chứng khai mỗi người một phách thì phải mở tòa, Oliver biết rõ như thế. Cậu đặt ba chiếc thước lên ba chiếc ghế, mời mèo Euclid làm quan tòa, còn mình làm luật sư, rồi yêu cầu từng chiếc khai lại thật chậm xem thanh đồng dài bao nhiêu. Chiếc nào cũng khai y như cũ. Cả đời một chiếc thước chỉ có một ý kiến, và ý kiến ấy đã in sẵn trên mình.
 
-Ông Thomas đưa thư xem đêm thứ Ba. Bốn rưỡi. Suốt ngày ông đếm, mà phần lớn là đếm đường.
+::: {.verse}
+**Phiên tòa ba chiếc thước**
 
-Đêm thứ Tư là ông Frederick thợ gốm, to lớn, râu tóc hoa râm. Ông chẳng nói gì. Ông rút trong túi ra một tờ giấy, thổi bụi đất sét đi rồi đưa cho quan tòa. *5*, tờ giấy viết, nét chữ sạch đến mức bày cơm lên ăn được, bên cạnh có ghi giờ, ghi gió và một hình vẽ nhỏ.
-
-Đêm thứ Năm là cô Yarrow, người trông vườn cây non dưới chân đồi. Ủng cô dính đất, và cô là người duy nhất đã hỏi cái kính xem nó có phiền không. Năm rưỡi.
-
-Đêm thứ Sáu là ông Edmund lái buôn. Tám rưỡi. "Ông mà được trả giá thì ông trả tám thôi," ông nói, "nhưng nó là tám rưỡi."
-
-![Hình 2. Phiên tòa dưới mái vòm. Dưới chân mỗi nhân chứng là con số người ấy đã đọc. Quan tòa đứng, vì ghế có người ngồi rồi.](figs/2-court.svg)
-
-"Lúc ấy bà có mệt không ạ?" Oliver hỏi. "Có ai cho ông tiền không ạ? Có ai nhìn trộm số của người khác không ạ?"
-
-Không ai mệt, không ai nhận tiền, không ai nhìn trộm. Oliver chắp tay sau lưng đi đi lại lại. Làm quan tòa khổ nhất là khi ai cũng tử tế.
-
-"Vậy thì tại cái kính," cậu nói.
-
-Cả phòng im bặt. Trong cái im như thế, người ta thường cầm mũ ra về, nhưng bác Henry vẫn chưa biết mũ mình ở đâu.
-
-"Trong kính của bác," bác Henry nói, và lần này bác không thì thầm nữa, "có hai sợi chỉ. Tơ nhện đấy. Mỗi sợi một con ốc, mỗi con ốc một con số. Ba mươi năm nay hai sợi ấy chưa bao giờ nói lệch nhau quá một phần trăm ngón tay. *Chưa bao giờ.* Trong gian phòng này có nhiều thứ bác lấy làm hãnh diện, chàng trai ạ, nhưng không thứ nào bằng thứ ấy."
-
-Oliver ghi lại. Rồi cậu nhìn năm cái ghế, không biết hỏi gì nữa.
-
-## Thanh đồng
-
-"Tòa có cho mượn bác William một lát được không?" giáo sư hỏi.
-
-Bác William thợ xây đang đứng trên thang, chỗ cánh cửa của mái vòm. Thanh đồng cài cửa đã mòn, bác phải cưa một thanh mới, dài đúng bằng thanh cũ. Cô Eleanor cũng ở đó. Cô mang trả bác Henry cái khăn quàng, nó ở lại buổi hòa nhạc lâu hơn chủ nó.
-
-Giáo sư đặt thanh đồng cũ ra sau tấm rèm. "Từng người một thôi nhé. Ai dùng thước của người ấy. Rồi ra nói cho quan tòa biết nó dài bao nhiêu."
-
-Bác Henry đi ra. "Mười xăng-ti-mét."
-
-Bác William đi ra. "Mười hai."
-
-"Mười một," cô Eleanor nói. Cô nhìn người này rồi nhìn người kia. "Không phải à?"
-
-Oliver tự mình ra sau rèm xem cho chắc. Chỉ có một thanh đồng. Nó nằm im thin thít.
-
-"Vậy ít nhất hai người sai," cậu nói.
-
-"Bác nghĩ là cả ba," bác Henry nói. "Có khi nó dài mười một với một chút lẻ, mà chẳng cái thước nào của ba người biết chút lẻ ấy là bao nhiêu."
-
-"Nhưng có ai *nói dối* đâu ạ," Alice nói.
-
-"Không," Oliver nói, nghe tiếc rẻ. "Không ai nói dối thì anh đuổi ai ra ngoài được?"
-
-"Thanh này phải khoan lỗ bắt ốc," bác William nói từ trên thang, "mà bác chỉ có một mẩu đồng. Cắt bao nhiêu đây, mười, mười một hay mười hai?"
-
-## Sai làm sao cho ít nhất
-
-"Lấy số nào làm cho sai số biến mất ấy ạ," Oliver nói. "Nếu là mười một thì bác Henry thiếu một, bác thừa một. Trừ một, cộng một, bằng không. Cộng lại là chẳng ai sai gì cả."
-
-Alice đang nghĩ đến một phiên tòa khác. "Thế nếu người ta nói một, mười một và hai mươi mốt?"
-
-"Thì..." Oliver nhẩm. "Trừ mười, cộng mười. Bằng không."
-
-"Vậy tòa ấy cũng tốt y như tòa mình ạ?"
-
-Không hề. Ở tòa ấy phải đi mời bác sĩ. Sai ít bên trái ăn mất sai ít bên phải, sai nhiều cũng ăn mất sai nhiều, và ta chẳng còn thấy gì.
-
-Dưới sàn có một hộp gạch vuông nhỏ, vì bác William còn đang lát lại nền chỗ cửa ra vào. Alice bốc một nắm.
-
-"Không sai số nào được mang dấu trừ," cô nói. "Mỗi sai số phải lát một cái sàn. Sai một thì lát một viên. Sai hai thì phải lát sàn hai nhân hai, là bốn viên."
-
-"Sao không phải hai viên?"
-
-"Vì một lỗi to thì tệ hơn hai lỗi nhỏ. Mỗi lần em làm vỡ đĩa, chính anh nói thế còn gì."
-
-Hai anh em thử số mười. Bác Henry không sai. Bác William sai hai, vậy bốn viên, còn cô Eleanor sai một. Năm viên. Thử mười hai, cũng lại năm.
-
-Theo bạn thì nên bảo bác William cắt bao nhiêu? Bạn thử cả những số nằm giữa cũng được.
-
-::: {.play #floor-tiles}
-![](figs/play-still.svg)
-
-**Mặt sàn sai số.** Kéo chiều dài và tìm mặt sàn nhỏ nhất. Tìm được rồi thì mời ông Edmund mang thước vào, và tìm lại lần nữa. Trên giấy: viết ra một chiều dài, tính khoảng cách đến từng số của ba cái thước, nhân mỗi khoảng cách với chính nó rồi cộng lại. Với mười rưỡi, bạn được 0,25, rồi 2,25, rồi 0,25.
+| Ba thước ngồi ba ghế,
+| Quan tòa ngủ say sưa.
+| Luật sư ho một tiếng:
+| "Ai nói thật, xin thưa!"
+|
+| "Mười!" Thước đầu dõng dạc.
+| "Mười hai!" Thước hai xen.
+| Thước ba thưa: "Mười một,
+| Đo kỹ dưới ánh đèn."
+|
+| "Vậy ai là kẻ dối?"
+| "Thưa, nào có ai gian.
+| Mỗi người sai một chút,
+| Đuổi ai cũng là oan.
+|
+| Xin tòa nghe cho hết,
+| Ghi đủ cả ba phần.
+| Sự thật không ngồi ghế,
+| Nhưng chắc ở rất gần."
 :::
 
-Oliver thử mười rưỡi, được hai và ba phần tư. Cậu thử mười một. "Một, với một, với không. Hai!" Cậu nhích sang trái một chút, sang phải một chút, và lần nào cái sàn cũng to ra. "Không thể ít hơn hai được. Là mười một, và hai là phần còn thừa lại."
+Tay hơi run, ngọn nến lập lòe, vạch số 0 của chiếc thước cũ đã mòn: đo thật thà đến mấy vẫn thường sai một chút. Vậy mà gộp lại, ba nhân chứng đã cho ta một tin có ích. Thanh đồng dài chừng mười một xen-ti-mét, và chắc chắn không phải năm mươi.
 
-![Hình 3. Ba chiều dài cho thanh đồng mới. Mỗi sai số là cạnh của một cái sàn vuông. Với mười và mười hai phải dùng năm viên gạch, với mười một chỉ cần hai.](figs/3-tiles.svg)
+Gọi $x$ là chiều dài thanh đồng. Mỗi chiếc thước cho một phương trình:
 
-"Vừa mắt vừa tay," giáo sư khen, rồi ông vẽ gì đó lên mặt sau tờ biên bản. "Bây giờ hãy coi ba con số là một mũi tên. Mười theo phố thứ nhất, mười hai theo phố thứ hai, mười một lên cao. Những thanh đồng mà cả ba người đều nói giống nhau thì nằm hết trên một đường thẳng: một, một, một, rồi hai, hai, hai, cứ thế. Mũi tên của ta không nằm trên đường ấy."
+$$x=10,\qquad x=12,\qquad x=11$$
 
-"Vậy thì không bắt nó nằm lên được," Alice nói. "Nhưng trên đường ấy phải có một chỗ gần nó nhất." Cô đặt ngón tay lên giấy. "Là cái thang lên mái nhà! Thang phải đứng vuông góc."
+Ba phương trình mà chỉ có một ẩn, và không số nào thỏa mãn được cả ba. Một hệ như thế gọi là **hệ vô nghiệm**. Khi số phương trình nhiều hơn số ẩn, đây là chuyện thường gặp, vì lần đo nào cũng góp thêm một sai số nhỏ của riêng mình. Bỏ cả hệ đi thì bác thợ rèn không có số nào. Giữ một chiếc thước, bỏ hai chiếc, thì mất gần hết những điều đã biết. Vậy ta giữ cả ba, chỉ thôi mong làm vừa lòng cả ba một cách trọn vẹn. Ta đi tìm câu trả lời ít lệch với cả ba nhất. Cách làm ấy tên là **bình phương tối thiểu**. Vì sao có tên như vậy thì tan phiên tòa sẽ rõ.
 
-"Và cái thang dài bao nhiêu?"
+## Những điều một con số có thể nói
 
-Oliver nhớ lại cách tính độ dài một mũi tên. Bình phương lên rồi cộng lại. "Bình phương của nó là hai," cậu nói chậm rãi. "Chính là mấy viên gạch! Cái sàn nhỏ nhất là cái thang ngắn nhất."
+Cô bé Alice nãy giờ ngồi nghe trên bậu cửa sổ. Ai có tội cô không cần biết, cô chỉ muốn biết ba chiếc thước đã nói gì. Cô viết ba phương trình chồng lên nhau:
 
-![Hình 4. Ba cái thước là một mũi tên, và nó không nằm trên đường thẳng nơi cả ba đồng ý. Chỗ gần nhất trên đường ấy là 11, 11, 11. Cái thang đỏ ngắn đứng vuông góc với đường thẳng, và bình phương chiều dài của nó là 2.](figs/4-ladder.svg)
+$$\begin{pmatrix}1\\1\\1\end{pmatrix}x=\begin{pmatrix}10\\12\\11\end{pmatrix}$$
 
-## Ông Edmund cũng đo
+Đây là dạng $A\mathbf x=\mathbf b$ đã gặp ở chương 3: mỗi hàng của $A$ nhân với ẩn, và phải ra một số của $\mathbf b$. Ma trận $A$ chỉ có một cột toàn số $1$, vì mỗi chiếc thước đo thanh đồng đúng một lần. Vector $\mathbf b$ là những gì ta nghe được.
 
-"Để ông thử," ông Edmund nói. Ông bán thước, nên ông chọn cái tốt nhất mang ra sau rèm. "Một trăm," ông nói lúc đi ra.
+Giả sử thanh đồng dài đúng $x$. Khi ấy ba chiếc thước hoàn hảo sẽ khai $(x;x;x)$. Đoán $10$ thì ba thước phải khai $(10;10;10)$, đoán $12$ thì phải khai $(12;12;12)$, và đoán số nào thì ba thước cũng không thể khai $(10;12;11)$. Bây giờ, hãy vẽ ba số đo theo ba hướng trong không gian: số của thước Henry đo theo hướng ra trước, số của thước William sang phải, số của thước Eleanor lên trên. Đoán số nào thì điểm ứng với số ấy cũng nằm trên cùng một đường thẳng. Đường thẳng ấy là **không gian cột** của $A$, gồm mọi điểm mà $A\mathbf x$ tới được. Điểm $\mathbf b$ nằm chệch ra ngoài. Hệ vô nghiệm, vẽ ra, trông như thế.
 
-Một lúc lâu không ai nói gì.
+![Hình 2. Đường thẳng chứa mọi điều mà một con số có thể nói. Điều ta nghe được không nằm trên đó. Các số ở bên phải là khoảng cách từ điều nghe được tới ba điểm của đường thẳng.](figs/02-vi.svg)
 
-"Tòa phải nghe tất cả mọi người," Oliver nói, rất can đảm, và cậu bắt đầu đẩy con số sang phải. Mười một không dùng được nữa, vì chỉ riêng ông Edmund đã đòi một cái sàn tám mươi chín nhân tám mươi chín. Hai mươi thì đỡ hơn. Ba mươi lại đỡ hơn nữa. Cái sàn nhỏ nhất nằm ở ba mươi ba và một phần tư.
+Ta không dời $\mathbf b$ được, vì đo thì đã đo rồi. Nhưng ta có thể đi dọc đường thẳng, tìm chỗ gần $\mathbf b$ nhất.
 
-"Cánh cửa của bác rộng có bằng cánh tay thôi," bác William nói.
+## Đừng cộng thẳng những chỗ lệch
 
-"Bình phương là thế đấy," giáo sư nói. "Ai nói to nhất thì nó nghe người ấy nhất. Nếu sợ người nói to, ta có thể đừng hỏi bình phương mà hỏi người đứng giữa. Khi ấy được mười một rưỡi, và ông ấy nói một trăm hay một nghìn thì cũng thế thôi."
-
-"Hay là mình đuổi ông Edmund ra ngoài," Oliver nói, mắt sáng lên.
-
-"Hay là," Alice nói, "anh hỏi xem ông đọc cái gì."
-
-Ông Edmund nhìn lại cái thước. Thước tốt, có vạch lớn và vạch nhỏ. Ông đã đếm vạch nhỏ.
-
-"Một trăm mi-li-mét," ông nói. "Tức là mười xăng-ti-mét. Ông nói thật đấy nhé. Các cháu có hỏi là một trăm cái gì đâu."
-
-Vậy là có bốn nhân chứng, mười, mười hai, mười một và mười, và cái sàn nhỏ nhất ở mười và ba phần tư. Bác William cưa thanh đồng, cánh cửa đóng lại đánh tách một cái.
-
-Alice nhìn năm cái ghế. "Vậy là không ai phải đi ra cả," cô nói.
-
-"Không," Oliver nói. "Nhưng thanh đồng thì nằm *im*. Còn ngôi sao thì đi. Anh không thể nói một con số cho cả năm đêm, vì làm gì có số nào như thế." Cậu nhìn tờ giấy có ba bầu trời.
-
-Bác William xuống thang. Bác dựng vào tường một cây thước gỗ tần bì vừa dài vừa mảnh, vì bác không cần đến nó nữa. Nó thẳng tắp.
-
-## Bí mật toán học
-
-Ba cái thước cho ta ba phương trình với một chiều dài chưa biết $x$:
-
-$$x=10\qquad x=12\qquad x=11$$
-
-Không số nào thỏa mãn cả ba. Hệ như thế gọi là **hệ vô nghiệm**, và ở nhiều chỗ khác trong toán học thì câu chuyện dừng tại đây. Ta viết nó thành $A\mathbf x=\mathbf b$, trong đó $A$ là cột $(1,1,1)$ còn $\mathbf b$ là mũi tên $(10,12,11)$. Mỗi cách chọn $\mathbf x$ cho một sai số
+Với mỗi câu trả lời, lấy số đo được trừ đi số mà câu trả lời ấy đoán. Phần còn lại gọi là **phần dư**:
 
 $$\mathbf r=\mathbf b-A\mathbf x$$
 
-Nó được gọi là **phần dư**, tức là phần còn thừa lại. **Nghiệm bình phương tối thiểu** là cách chọn $\mathbf x$ làm cho phần dư ngắn nhất. Tìm độ dài nhỏ nhất cũng là tìm tổng bình phương nhỏ nhất, và ở đây tổng ấy là
+Alice thử với ba con số đang có.
 
-$$(10-x)^2+(12-x)^2+(11-x)^2=3(x-11)^2+2$$
+| Câu trả lời | Phần dư | Tổng | Tổng các bình phương |
+|---:|---:|---:|---:|
+| 10 | 0; 2; 1 | 3 | 5 |
+| 11 | −1; 1; 0 | 0 | 2 |
+| 12 | −2; 0; −1 | −3 | 5 |
 
-Nhìn vế phải, bạn thấy cả đáp số lẫn lý do. Phần đầu không bao giờ âm, và chỉ bằng không khi $x=11$. Còn số 2 thì làm gì nó cũng ở lại.
+Oliver liếc cột thứ ba rồi tuyên bố bế mạc. Số $11$ có tổng bằng $0$, mà đã lệch bằng $0$ thì còn ai lệch ít hơn được nữa. Nhưng thử mời ba chiếc thước điên, khai $1$, $21$ và $11$. Đoán $11$ thì phần dư là $-10$, $10$ và $0$, tổng cũng bằng $0$. Chiếc khai thiếu che cho chiếc khai thừa, và cái tổng chẳng nhìn thấy chiếc nào.
 
-Bao nhiêu cái thước cũng thế. Số có tổng bình phương nhỏ nhất luôn là trung bình cộng: cộng hết lại rồi chia cho số thước. Và điều này đúng với mọi bảng $A$. Tất cả những mũi tên $A\mathbf x$ mà bạn làm ra được lấp đầy một đường thẳng, một mặt phẳng hay một thế giới phẳng lớn hơn, còn $\mathbf b$ thì ở đâu đó bên ngoài. Điểm gần nhất chính là cái bóng trong truyện ngọn tháp. Cho nên nghiệm bình phương tối thiểu lúc nào cũng có, cả khi nghiệm thật thì không.
+Bình phương thì không bao giờ âm, nên không thể che cho nhau. Trong Hình 3, mỗi chỗ lệch là cạnh của một tờ giấy vuông. Câu trả lời tốt nhất là câu trả lời tốn ít giấy nhất.
 
-## Câu đố
+![Hình 3. Chỗ lệch của ba câu trả lời, vẽ thành hình vuông. Số 11 tốn ít diện tích nhất.](figs/03-vi.svg)
 
-1. Ba cái thước nói 4, 5 và 9. Số nào có mặt sàn nhỏ nhất, và sàn ấy cần mấy viên gạch?
-2. Bác William tự hào về cái thước của mình. Bác đo thanh đồng lần nữa bằng chính cái thước ấy, lại được 12, và nói: "Giờ bọn bác có hai người rồi nhé." Trung bình của 10, 12, 12 và 11 là bao nhiêu? Và bác nói có đúng không?
-3. Ba cái thước nói 1, 2 và 9. Một quan tòa muốn tổng bình phương nhỏ nhất. Quan tòa thứ hai muốn tổng các khoảng cách, không bình phương, nhỏ nhất. Quan tòa thứ ba chỉ nhìn sai số lớn nhất và muốn nó nhỏ. Mỗi người chọn số nào?
+Dùng bình phương còn một lý do nữa, nằm ngay trong Hình 2. Theo định lý Pythagoras, tổng $r_1^2+r_2^2+r_3^2$ là bình phương độ dài của mũi tên $\mathbf r$. Độ dài ấy chính là khoảng cách từ chỗ đứng của câu trả lời trên đường thẳng tới $\mathbf b$. Làm cho tổng các bình phương nhỏ nhất và đi tới điểm gần nhất là cùng một việc.
 
-::: answers
-**1.** Số 6, vì $4+5+9=18$. Các sai số là 2, 1 và 3, và sàn có $4+1+9=14$ viên. **2.** Trung bình là 11,25, tức là đáp số đã nhích về phía bác William. Nhưng vẫn cái thước ấy nói lại một điều hai lần thôi. Nếu thước bị ngắn thì cả hai lần nó đều ngắn. Một nhân chứng nói hai lần vẫn là một nhân chứng. **3.** Người thứ nhất chọn trung bình cộng, 4. Người thứ hai chọn số đứng giữa, 2. Người thứ ba chọn chỗ chính giữa hai đầu, 5. Không ai sai cả. Họ hỏi ba câu khác nhau.
+## Vì sao trung bình thắng kiện
+
+Còn $10{,}9$ thì sao, hay $11{,}2$? Chẳng ai muốn thử hết mọi số từ $10$ đến $12$. Alice viết tổng diện tích cho một câu trả lời $x$ bất kỳ rồi khai triển ra, được $3x^2-66x+365$. Mà $3(x-11)^2$ là $3x^2-66x+363$, chỉ kém đúng $2$, cho nên
+
+$$(x-10)^2+(x-12)^2+(x-11)^2=3(x-11)^2+2$$
+
+Số $2$ ở cuối lúc nào cũng còn đó, dù ta chọn $x$ thế nào. Phần đứng trước nó không bao giờ âm, và chỉ bằng $0$ khi $x=11$. Vậy $11$ là câu trả lời tốt nhất, và chỉ có một mình nó.
+
+![Hình 4. Tổng diện tích ứng với mỗi câu trả lời. Đường cong có đúng một chỗ thấp nhất, tại 11. Nó không chạm tới 0, vì các nhân chứng không đồng ý với nhau.](figs/04-vi.svg)
+
+Câu trả lời tốt nhất có tên là **nghiệm bình phương tối thiểu**. Nó được đội một chiếc mũ nhỏ, $\hat x=11$, để không ai nhầm nó với chiều dài thật. Mà con số này ta quen từ lâu: $(10+12+11)/3=11$, chính là trung bình cộng. Thay ba số khác, hay ba mươi số, thì chỉ có các số trong ngoặc thay đổi: chỗ thấp nhất bao giờ cũng là tổng chia cho số lần đo. Hóa ra cái trung bình mà ai cũng lấy theo thói quen lại chính là con số có tổng các bình phương nhỏ nhất.
+
+## Một điểm gần nhất, nhiều lối đi tới
+
+Trên một đường thẳng bao giờ cũng có đúng một điểm gần $\mathbf b$ nhất. Trên một mặt phẳng cũng vậy. Điểm gần nhất $A\hat{\mathbf x}$ ấy là những gì câu trả lời tốt nhất nói với từng nhân chứng, ở đây là $(11;11;11)$, và được gọi là **giá trị khớp**. Giá trị khớp lúc nào cũng có, và chỉ có một. Nếu các nhân chứng đồng ý với nhau thì khoảng cách bằng $0$, và bình phương tối thiểu cho lại đúng nghiệm bình thường.
+
+Thế nhưng hai câu trả lời khác nhau có thể dẫn tới cùng một điểm. Giả sử đầu thanh đồng có đội một cái mũ đồng, và cả ba thước chỉ đo được thanh lẫn mũ. Bây giờ có hai ẩn: $x+y=10$, $x+y=12$ và $x+y=11$. Tổng tốt nhất vẫn là $11$. Có thể thanh dài $10$ và mũ dài $1$, cũng có thể thanh dài $7$ và mũ dài $4$, ba chiếc thước không cho biết gì thêm. Có ai đo riêng cái mũ đâu.
+
+![Hình 5. Ba câu trả lời có cùng tổng 11. Ba chiếc thước thấy chúng tốt như nhau.](figs/05-vi.svg)
+
+## Nhân chứng sau bếp lò
+
+Oliver lại dẫn vào chiếc thước thứ tư, cậu mới tìm được phía sau bếp lò. Nó khai $110$. Trung bình của bốn số vọt lên $35{,}75$, một con số mà chẳng chiếc thước nào nói tới.
+
+Đã bình phương thì kẻ đứng xa nhất lấn át hết, vì lệch gấp mười lần thì bị tính gấp một trăm lần. Đổi luật thì câu trả lời cũng đổi. Có luật chọn **trung vị**, tức là số đứng giữa khi xếp các số theo thứ tự:
+
+| Ta làm nhỏ nhất | Với 10, 12, 11 | Khi thêm 110 |
+|---|---:|---:|
+| Tổng các bình phương | 11, trung bình | 35,75 |
+| Tổng các khoảng lệch | 11, trung vị | 11,5 |
+| Khoảng lệch lớn nhất | 11, chính giữa hai đầu | 60 |
+
+(Với bốn số này, đoán số nào từ $11$ đến $12$ thì tổng các khoảng lệch cũng như nhau. Trung vị lấy điểm chính giữa hai số đứng giữa, là $11{,}5$.)
+
+![Hình 6. Ba luật đặt câu trả lời ở đâu khi có một nhân chứng khai 110. Chỉ trung vị còn đứng gần những chiếc thước kia.](figs/06-vi.svg)
+
+Vậy bình phương tối thiểu không tìm ra sự thật. Nó tìm câu trả lời tốt nhất theo một luật, và luật ấy do ta chọn. Trước khi tính, hãy hỏi nhân chứng lạ xem nó muốn nói gì. Alice lật chiếc thước lại. Mặt sau có ghi: mi-li-mét. Thì ra ngay từ đầu nó đã khai mười một xen-ti-mét, chỉ tại không ai hỏi nó đo bằng gì.
+
+## Nhân chứng nói to
+
+Thước của ông William còn một trò nữa. Trên mình thước còn có vạch chia từng nửa xen-ti-mét. Đọc theo vạch ấy thì không phải $x=12$ mà là $2x=24$. Vẫn là chuyện cũ. Nhưng bây giờ chỗ lệch nào của nó cũng lớn gấp đôi, bình phương lớn gấp bốn, và câu trả lời tốt nhất dời sang $11{,}5$, dù chẳng ai đo lại lần nào.
+
+![Hình 7. Phương trình 2x = 24 kéo mạnh bằng bốn nhân chứng cùng đứng ở vạch 12. Điểm thăng bằng dời từ 11 sang 11,5.](figs/07-vi.svg)
+
+Nếu vô tình thì đây là một cái bẫy: nhân riêng một phương trình với một số rồi mới dùng bình phương tối thiểu là đã đổi sang một câu hỏi khác. Nếu cố ý thì đây lại là một dụng cụ. Ai tin thước của ông William hơn hai chiếc kia thì cứ cho nó được tính bốn lần. Cách này gọi là **bình phương tối thiểu có trọng số**.
+
+Người đo đạc ngắm một thửa ruộng từ nhiều góc cũng gặp chuyện khó như bác Henry. Chiếc điện thoại bắt được nhiều vệ tinh hơn mức cần cũng thế: nó phải tìm ra một vị trí từ những tín hiệu không hoàn toàn khớp nhau.
+
+## Con đường đã đi
+
+![Hình 8. Từ ba lời khai đến một con số.](figs/08-vi.svg)
+
+Sáu giờ kém mười lăm, bác Henry gửi con số $11$ xuống cho thợ rèn. Oliver cho các nhân chứng ra về, chiếc thước sau bếp lò được về trước tiên.
+
+::: {.verse}
+**Lời quan tòa quên dặn**
+
+| Số đo trừ số đoán ra,
+| Phần dư còn lại mới là chỗ sai.
+| Cộng ngay là hỏng cả bài,
+| Bên thừa bên thiếu xóa hoài lẫn nhau.
+| Bình phương trước, cộng về sau,
+| Nơi nào tổng bé, dừng mau, chớ dời.
+| Có ai la hét vang trời,
+| Hỏi cho rõ chuyện rồi thời hãy tin.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Với một ẩn, chỉ cần một đường cong có một chỗ thấp nhất. Nhưng bác Henry hiếm khi chỉ tìm một con số. Có hai ẩn, đường cong thành một thung lũng. Có sáu ẩn thì không ai vẽ nổi nữa. Liệu có cách nào đi thẳng tới điểm gần nhất mà không phải dò dẫm? Đó là câu chuyện tiếp theo.
 
-Trong cùng một phòng, không có ba cái thước nào lệch nhau tới hai xăng-ti-mét, trừ khi có người ngồi lên chúng. Một đốm sáng đêm đêm đổi chỗ giữa các vì sao có thể là sao chổi hay một hành tinh nhỏ. Những thứ ấy không đi đều bước dọc một hàng rào thẳng, dù trong hai tuần trông có thể gần như vậy. Còn bình phương tối thiểu là một lựa chọn, không phải luật của tự nhiên. Nó là lựa chọn tốt khi các sai số nhỏ, không thiên về bên nào và không dính dáng gì đến nhau. Bạn vừa thấy trong truyện này một sai số lớn làm được gì với nó.
+## Bí mật toán học
 
-## Trên bến tàu
+> Cho ma trận $A$ có $m$ hàng, $n$ cột, và vector $\mathbf b$ gồm $m$ số.
+>
+> **Phần dư ứng với $\mathbf x$:** $\mathbf r=\mathbf b-A\mathbf x$. Bình phương độ dài của nó là $\lVert\mathbf r\rVert^2=r_1^2+r_2^2+\cdots+r_m^2$.
+>
+> **Nghiệm bình phương tối thiểu:** vector $\hat{\mathbf x}$ sao cho $\lVert\mathbf b-A\hat{\mathbf x}\rVert\le\lVert\mathbf b-A\mathbf x\rVert$ với mọi $\mathbf x$.
+>
+> **Định lý.** Luôn có ít nhất một nghiệm bình phương tối thiểu. Mọi nghiệm như thế có cùng một giá trị khớp $\mathbf p=A\hat{\mathbf x}$, là điểm của không gian cột của $A$ gần $\mathbf b$ nhất. Nếu $A\mathbf x=\mathbf b$ có nghiệm thì các nghiệm ấy chính là các nghiệm bình phương tối thiểu.
+>
+> **Trường hợp một ẩn, $x=b_1,\ \dots,\ x=b_m$:** $\hat x=\dfrac{b_1+b_2+\cdots+b_m}{m}$.
 
-Đài quan sát cũng có chỗ nghỉ chân của nó, ở lưng chừng cầu thang. Hai anh em ngồi đó, vẫn mặc áo khoác, vì bác Henry không bao giờ sưởi một gian phòng có kính thiên văn.
+Ký hiệu $\lVert\mathbf r\rVert$ là độ dài của mũi tên $\mathbf r$, còn $\hat{\mathbf x}$ đọc là "x mũ". Câu chuyện bỏ qua một bước: không gian có số chiều bất kỳ đi qua gốc cũng có đúng một điểm gần nhất, giống như đường thẳng và mặt phẳng. Lý do vẫn là góc vuông mà ta sẽ gặp ở truyện sau.
 
-"Anh cứ mong có một kẻ nói dối," Oliver nói.
+## Sổ tay của Alice
 
-"Em biết," Alice nói.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hệ vô nghiệm | Ba chiếc thước thật thà | Giữ lại mọi số đo, dù chúng không khớp nhau |
+| Không gian cột | Đường thẳng chứa mọi câu trả lời | Biết một câu trả lời nói được những gì |
+| Phần dư | Nghe được trừ đi đoán ra | Biết câu trả lời lệch bao nhiêu |
+| Bình phương tối thiểu | Tốn ít giấy vuông nhất | Chọn một câu trả lời từ nhiều lời khai |
+| Trung bình | Chỗ thấp nhất của đường cong | Tìm một con số thay cho cả bộ số đo |
+| Một giá trị khớp, nhiều nghiệm | Thanh đồng và cái mũ | Biết điều gì chưa hề được đo |
+| Trọng số | Chiếc thước được tính bốn lần | Tin lời này hơn lời kia |
 
-Cậu lấy sổ ra. Hồi lâu cậu không viết gì. Rồi cậu viết một dòng, xoay cuốn sổ lại cho cô đọc: *Không ai nói dối. Thế mới khó.*
+## Thử nghĩ xem
 
-Alice viết nhiều hơn, vào mặt trong nắp hộp gạch.
+1. Chiếc thước sau bếp lò được khai lại, lần này bằng xen-ti-mét, và nó nói $11$. Câu trả lời tốt nhất có dời chỗ không? Tổng diện tích nhỏ nhất thay đổi thế nào?
+2. Oliver bảo câu trả lời tốt nhất phải là một trong các số đã đo. Hãy tìm ba chiều dài cho thấy cậu nhầm.
+3. Tổng diện tích nhỏ nhất có thể bằng $0$ không? Khi ấy ta biết gì về những chiếc thước, và câu trả lời đã chắc chắn đúng chưa?
 
-::: verse
-| Ba cây thước, một thanh đồng,
-| ba con số lệch, hỏi lòng ai gian?
-| Hỏi chi, lát gạch lên sàn,
-| mỗi sai một ô vuông vàng đặt lên.
-|
-| Đẩy sang phải, đẩy sang bên,
-| bao giờ gạch ít nhất, liền dừng tay.
+::: {.answers}
+**Lời giải.** 1. Với $10$, $12$, $11$ và $11$, trung bình vẫn là $11$. Chỗ lệch mới bằng $0$ nên tổng diện tích nhỏ nhất vẫn là $2$. Câu trả lời có thêm một người đồng tình, nhưng không dời đi đâu. 2. Chẳng hạn $10$, $12$ và $12{,}5$. Trung bình là $11{,}5$, không chiếc thước nào khai như vậy. 3. Có, khi mọi chiếc thước đều khai như nhau. Khi ấy chúng đồng ý với nhau, nhưng vẫn có thể cùng sai một kiểu, ví dụ vì ngọn nến đặt không đúng chỗ. Phần dư cho biết các nhân chứng lệch với câu trả lời bao nhiêu, chứ không cho biết câu trả lời lệch với sự thật bao nhiêu.
 :::
 
-Phía trên có người rón rén đi xuống, chân chỉ mang tất. Là giáo sư, cây thước gỗ vác trên vai, năm cái đinh kẹp giữa hai ngón tay, và một cái túi đựng gì đó kêu lách cách.
+## Ghi chú lịch sử
 
-"Đừng cho bác Henry biết chuyện mấy cái đinh," giáo sư nói. "Tường của bác ấy đấy."
+**Cái tên.** Tên gọi "bình phương tối thiểu" bắt đầu từ Adrien-Marie Legendre. Năm 1805, trong phần phụ lục của một cuốn sách về quỹ đạo sao chổi, ông đề nghị làm cho tổng bình phương các sai số nhỏ nhất. Theo lời ông, làm thế thì giữa các sai số có "một thứ cân bằng". Ông cũng chỉ ra điều ta vừa thấy với ba chiếc thước: trung bình của nhiều lần quan sát "chỉ là một hệ quả rất đơn giản" của phương pháp này. Bốn năm sau, Carl Friedrich Gauss viết rằng ông đã dùng nguyên tắc ấy từ năm 1795. Cả hai người đều có nhiều số đo hơn số ẩn, và không ai muốn đuổi nhân chứng nào ra khỏi tòa.
 
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Người phụ tá luôn chậm hơn**
-
-Ở đài thiên văn Greenwich, Nevil Maskelyne và người phụ tá David Kinnebrook cùng bấm giờ những ngôi sao đi ngang các sợi dây trong kính. Tháng 8 năm 1795, giờ của Kinnebrook chậm hơn của Maskelyne nửa giây, đến đầu năm 1796 thì chậm tám phần mười giây. Maskelyne không tin anh sửa được. Ông viết rằng ông "miễn cưỡng" chia tay một người phụ tá "chăm chỉ và có ích". Hai mươi năm sau, một ghi chép về chuyện này khiến nhà thiên văn Bessel đem so sánh những người quan sát lão luyện. Họ cũng lệch nhau, mỗi người lệch một lượng của riêng mình. Chẳng ai cẩu thả cả. Về sau độ lệch ấy có tên: phương trình cá nhân.
-
-*Nguồn: J. D. Mollon và A. J. Perkins, bài về những phán đoán sai ở Greenwich năm 1796, tạp chí Nature số 380, 1996; The American Cyclopaedia, mục "Personal Equation".*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Số cao nhất và số thấp nhất**
-
-Trong một cuộc thi trượt băng, cả hàng giám khảo cùng chấm một cú nhảy. Quy định của Liên đoàn Trượt băng Quốc tế nói rõ cách biến các điểm thành một con số: bỏ điểm cao nhất và điểm thấp nhất, rồi lấy trung bình của những điểm còn lại. Nhờ thế, một giám khảo quá dễ hay quá khắt khe không kéo kết quả đi xa được. Nếu có ít hơn năm giám khảo thì không bỏ điểm nào. Đó là một thỏa thuận giữa trung bình cộng, thứ nghe tất cả mọi người, và số đứng giữa, thứ chẳng bận tâm đến ai nói to.
-
-*Nguồn: Liên đoàn Trượt băng Quốc tế, quy định riêng và luật kỹ thuật của trượt băng đồng đội, 2024, điều 843.*
-:::
-
-::: links
-**Truyện sau:** 11.2, *Câu trả lời gần sự thật nhất*. Năm cái đinh, năm sợi dây chun, và một cây thước gỗ tự tìm ra đáp số.
-
-**Quay lại:** 10.4, *Cái bóng của ngọn tháp*, nơi cái thang ngắn nhất đứng vuông góc với mái nhà, và 1.4, nơi độ dài một mũi tên được tính từ những bình phương.
-
-**Bưu thiếp từ ga S22** (Phòng Đếm Những Lời Đoán): *"Cháu Oliver, ở đây có hai cuốn sổ, một cuốn cho trung bình cộng, một cuốn cho số đứng giữa. Khi có người đếm bằng mi-li-mét, cuốn thứ hai còn chẳng buồn tỉnh dậy. Edmund & Sons, Chi nhánh Đoán chừng."*
-
-**Trong Math3 Handbook:** A1, mục 11.1, định nghĩa `def:residual` và `def:least-squares-solution`, mệnh đề `prop:lsq-projection`.
-:::
+*Nguồn: A.-M. Legendre, "Phương pháp bình phương tối thiểu" (1805), theo bản dịch tiếng Anh và lời giới thiệu của H. A. Ruger và H. M. Walker.*

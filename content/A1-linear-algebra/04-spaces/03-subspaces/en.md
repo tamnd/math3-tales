@@ -1,211 +1,164 @@
 ---
 title: A Kingdom inside a Kingdom
+form: 2
 ---
 
-::: sofar
-**The story so far.** On Saturday a hundred electric lamps will show pictures over the square, and Eleanor will play the piano to them. Clara adds pictures on paper and only then turns the handles, because numbers do not stop at ten and lamps do. So a list of a hundred numbers is a vector. On Monday evening she came home with a bundle of letters. Each club of the village wants its own kind of picture.
+On page forty of Professor Abel's atlas there is a kingdom with one inhabitant, who is the king, the cook and the queue at the border.
+
+Oliver liked this page best. The little kingdom lay wholly inside a large one. It had its own flag and its own stamps, and the coat of arms was a round nought on an empty field. He had reached page forty while looking for something else. The three of them were trying to settle the matter of the baker's lamps, the red one and the green one, whose two knobs were joined by a stick.
+
+The pair of lamps lives in the world $\mathbb R^2$, if we take away the ends of the knobs. A place $(x,y)$ in it means that the red lamp has strength $x$ and the green one strength $y$. The stick allows only places with $x=y$. Those places are a line. Does this line deserve a page of its own in the atlas?
+
+![Figure 1. A kingdom inside a kingdom. Everybody who lives in U lives in V too.](figs/01-en.svg)
+
+## What crosses the border
+
+A part $U$ of a world $V$ is called a **subspace** of $V$ if it is a world by itself, *with the same adding and the same multiplying* as in $V$. The last words matter. The magnifying glasses of the first tale were the positive numbers, and the positive numbers are a part of all numbers. But there $2$ and $3$ made $6$, and here they make $5$. The drawer of glasses is a world, and it is not a subspace of $\mathbb R$.
+
+Must one check ten laws for each part of each world? Oliver did the arithmetic and put on his coat. But the professor asked him to look at what the laws say. Law 2 says that $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ for *all* members of $V$. The members of $U$ are among them, and nobody turns into somebody else when a border is drawn round him. So law 2 needs no second check. The same is true of each law that only compares two results. What a border can do is to shut somebody out who is needed.
+
+| Law | What it says | In a part $U$ |
+|---:|---|---|
+| 1 | The sum is there | must be checked |
+| 2, 3, 7, 8, 9, 10 | Two ways give the same result | is inherited |
+| 4 | The zero is there | must be checked |
+| 5 | The opposite is there | follows from law 6 |
+| 6 | The multiples are there | must be checked |
+
+Law 5 comes free of charge, because the opposite of $\mathbf v$ is $(-1)\mathbf v$, as we proved in the first tale, and this is a multiple. So the border needs three gates and no more. *Is the zero at home? Is each sum at home? Is each multiple at home?*
+
+![Figure 2. The three gates. A part that passes all of them is a subspace.](figs/02-en.svg)
+
+The baker's lamps go first. The zero $(0,0)$ has two equal numbers. The sum of $(r,r)$ and $(s,s)$ is $(r+s,r+s)$, and $a$ times $(r,r)$ is $(ar,ar)$. The two numbers are equal each time. The line is a subspace, and the stick may have its page.
+
+## Oliver has the stamp
+
+It was agreed that Oliver should be the clerk at the gates, since he had found the stamp. The first applicant was a pair of streets, the $x$ axis and the $y$ axis together. The zero was at home, at the crossing. The multiples were at home, because an arrow along a street stays in the street when it is stretched. For the sums Oliver tried examples. $(2,0)+(1,0)=(3,0)$ was good. He tried fifty pairs, all from the same street, and they were all good. He stamped the form. Then Alice said, "Now take one from each street."
+
+$$(1,0)+(0,1)=(1,1)$$
+
+At $(1,1)$ there is no street, only a meadow.
+
+::: {.verse}
+**The Clerk**
+
+| The clerk said yes to one and two,
+|     And yes to three and four.
+| He stamped for half the afternoon,
+|     And still there came some more.
+|
+| Then up came two from different streets
+|     And stood there side by side.
+| Their sum was standing in the grass.
+|     The clerk sat down and cried.
 :::
 
-There were eleven letters, and nine of them were underlined in red.
+He had learned a rule. One bad example is enough to refuse an applicant. Good examples never admit one, not even a million of them, because the next pair may be the bad one. To admit a part, one needs an argument with letters, as with $(r,r)$ and $(s,s)$, for a letter stands for all numbers at the same time.
 
-The people who had written them were standing in front of Clara's workshop on Tuesday morning at eight. The queue went once round the pump. Clara had pulled down the blind, and she was sitting under the table with a cup of tea, because one cannot see the table from the street.
+After this Oliver was a stern clerk. This is his list for the rest of the day.
 
-"I can't say no to them," she said. "I live here."
+| Applicant in the plane | Zero | Sums | Multiples |
+|---|:---:|:---:|:---:|
+| The two streets | yes | no: $(1,0)+(0,1)$ | yes |
+| The quarter with $x\geq0$, $y\geq0$ | yes | yes | no: $(-1)\cdot(1,1)$ |
+| The disc of radius $2$ with its edge | yes | no: $(2,0)+(2,0)$ | no: $5\cdot(1,0)$ |
+| The line $x+y=1$ | no | no: $(1,0)+(0,1)$ | no: $0\cdot(1,0)$ |
+| Nobody at all | no | yes | yes |
 
-"Then say yes," said Oliver, who had crawled in beside her.
+![Figure 3. The first four applicants, with one reason for each refusal. The black arrows are at home, and what is orange is not.](figs/03-en.svg)
 
-"To everything? Listen. A picture for the mirror club comes over the square. Then I lay a second one on top, and take away the first, and I make it weaker, and stronger, as Eleanor plays. If it is a mirror picture at the start and at the end, and in between it's a *hedgehog*, then I'll have the whole club in here."
+The table shows that no gate can be left out. The streets are stopped by the second gate alone, and the quarter by the third gate alone. The last applicant is an empty piece of land. At the second and the third gate nobody can be found who breaks the rule, for there is nobody. Only the first gate notices that the kingdom has no king. If somebody lives in $U$, the first gate is the easy one, because $0\mathbf v=\mathbf 0$ is one of the multiples.
 
-So it was not enough that a picture was of the right kind. Whatever Clara did with it had to be of the right kind as well. She had Linnet's book under the table too. "Ten laws," she said. "Eleven clubs. That's a hundred and ten things to check, and I haven't hung up a single lamp today."
+## Two clubs and a cake
 
-Alice was lying on her stomach and reading by the light under the blind. "The second one you needn't check," she said slowly. "The order doesn't matter for *any* picture. So it doesn't matter for theirs either. They all live in the big world, and there it's settled." She went down the page with her finger and crossed out one law after the other in the air. Of the ten there were hardly any left. "You only have to look if somebody falls *out*. When you add. And when you multiply."
+In the world $\mathcal P_2$ of polynomials, Alice and Oliver each opened a club. Think of the coefficient of $1$ as a number of cakes. In Alice's club nobody has a cake, so the members are $bx+cx^2$. In Oliver's club each member has exactly one, and they are $1+bx+cx^2$.
 
-"And if there's the dark one," she said after a while. "The feast begins in the dark and it ends in the dark. If the dark picture isn't in the club, they can't even start."
+Alice's club passes the gates, for no cake and no cake make no cake. Oliver's club held its first meeting on the same day. The members $1+x$ and $1+2x$ were introduced and added, and the result was $2+3x$. That is somebody with two cakes, and the club admits only people with one. It is the same with any two members, for one cake and one cake make two. In this club no sum is ever at home.
 
-Clara put down the cup. "Three questions," she said. "I can do that before noon." She let the blind go up so fast that the first in the queue jumped.
+![Figure 4. In the club without cakes each sum is a member. In the club with one cake each sum has two.](figs/04-en.svg)
 
-## Three questions
+The same thing happens with equations, and this is why the clubs are worth remembering. Look at the points of space with $x+y+z=0$. Add two of them, and the left side becomes $0+0=0$. Multiply one by $a$, and it becomes $a\cdot0=0$. So this plane is a subspace. The points with $x+y+z=1$ make a plane too, parallel to the first. But the left side of a sum is $1+1=2$, and the sum lies on another floor.
 
-The mirror club came first. It has fourteen members, and seven of them stand on each side. They want pictures of which the left half is the reflection of the right half.
+![Figure 5. The points with x + y + z = 0, 1 and 2 are three parallel floors, seen here from the side and a little from above. Two arrows to the floor 1 add up to an arrow to the floor 2.](figs/05-en.svg)
 
-"Is the dark one a mirror picture?" asked Alice. Left dark, right dark. It was one. Clara added two of theirs, and the sum was the same on the left and on the right, because on both sides the same things had been added. She multiplied one by a half, and by minus one. The left did what the right did.
+If there are several equations and all the right sides are $0$, the argument works for each of them. So the solutions of a system with zeros on the right are always a subspace. If one right side is not $0$, they never are, because $\mathbf 0$ does not solve that equation.
 
-"Granted," said Clara, and fourteen people bowed at the same time.
+## All the kingdoms of the plane
 
-![Figure 1. Tuesday morning at eight. The queue in front of Clara's workshop, and under the blind a light.](figs/1-queue.svg)
+How many subspaces does the plane have? Oliver expected a fat chapter. Begin with a subspace $U$ of $\mathbb R^2$. The zero lives there. Perhaps nobody else does, and then we have page forty: $\mathbf 0+\mathbf 0=\mathbf 0$ and $a\mathbf 0=\mathbf 0$, and all three gates are passed in one morning.
 
-Second came the Society for Good Cheer. Its members do not wish to see any number below nought, not even on paper. The dark one was no trouble, and two cheerful pictures made one that was still more cheerful. Clara was already lifting the stamp.
+::: {.verse}
+**Page Forty**
 
-"Times minus one," said Alice.
-
-They all looked at the sheet. When Clara takes away a picture, she adds the opposite of it, and the opposite of something cheerful was in that society the end of everything. The chairman asked if one could not do without taking away. "Then they stay up there for ever, one on top of the other," said Clara. "By ten o'clock you'd have a white sky." He went away shaking his head.
-
-Third was the skittles club. They play in two lanes, and the two lanes cross. The people of the one lane want stripes that go across, and the people of the other lane want stripes that go down. They had argued all night, and then they had written in the letter: *Stripes across or stripes down, but stripes.*
-
-"That's good," said Oliver. "I'll do that one." He was fast. The dark one had stripes of nought in both directions. Three times a striped picture was a striped picture, and so was minus one of it. "Granted!" he called.
-
-"You haven't added," said Alice.
-
-"I have. Across and across is across."
-
-She took one of each, and laid them on top of each other. It was a tablecloth.
-
-![Figure 2. Three clubs and three sums. The mirror pictures stay mirror pictures. Taking away leads below nought. And stripes across with stripes down is a tablecloth.](figs/2-clubs.svg)
-
-Each of the two lanes could have had a kind of its own, said Clara, but "or" is not a kind. The skittles club went back to the square and argued on.
-
-## The decree
-
-At eleven the mayor came past the queue, because he does not stand in queues. He unrolled the paper himself. *The lamp over my chair,* it said, *is at ten. Always.*
-
-"One lamp," he said. "The other ninety-nine may do what they like. I consider that modest."
-
-It did sound modest. He did not ask for stripes or for mirrors. Every picture in the world could be made to fit, if one only turned that single lamp up to ten.
-
-What is wrong with the decree? Take three questions and one lamp. You need only a moment for it, and one of the questions is enough. Decide before you read on.
-
-::: {.play #clubs}
-![](figs/play-still.svg)
-
-**A town with two lamps.** Each point of the map is a picture: how far to the right is the first lamp, and how far up is the second one. The green points belong to the club. Move $\mathbf{u}$ and $\mathbf{v}$, add them, stretch one, and then say if the club is a world of its own. On paper: draw the two lines of a map, colour some points, and give it to somebody who is to find a sum or a multiple that lies outside.
+| There is a land with just one man.
+|     He's king and cook and queue.
+| He counts the nation when he can
+|     And never gets to two.
+|
+| He doubles all the folk he's got,
+|     He turns them upside down,
+| And when he's added up the lot
+|     There's still one king, one crown.
 :::
 
-"May I see the dark one?" asked Alice.
+If somebody else lives in $U$, say $\mathbf v$, then all multiples of $\mathbf v$ live there, and they fill the whole line through $\mathbf 0$ and $\mathbf v$. If there is one more, $\mathbf w$, off this line, then the sums $a\mathbf v+b\mathbf w$ live there as well. Go along the first arrow as far as you like, then along the second, and you can stand at any place in the plane. (The next tale works out how far one has to go along each.) So $U$ is all of it. A subspace of the plane is the point $\mathbf 0$, a line through $\mathbf 0$, or the plane. No curve is among them, and no half line.
 
-"Which dark one?"
+![Figure 6. The three kinds of subspace in the plane: the point zero, a line through zero, and the whole plane.](figs/06-en.svg)
 
-"The picture where everything is out. When you all go home."
+In other worlds the kingdoms are harder to see, but the gates are the same three.
 
-The mayor thought of the square at midnight. He saw an empty chair, and over it a lamp that was burning at ten. "That one will not be needed," he said.
+| World | A subspace | Why it passes the gates |
+|---|---|---|
+| $\mathbb R^3$ | a line or a plane through $\mathbf 0$ | its equations have $0$ on the right, and $0+0=0$ |
+| All songs $\mathcal F(\mathbb R)$ | the songs that repeat after each minute | a sum of two such songs repeats too |
+| Tables $\mathbb R^{4\times4}$ | the tables in which all rows, columns and both diagonals have the same sum | the sums of the lines are added too |
+| $\mathcal P_2$ | the polynomials without cake | no cake and no cake make no cake |
 
-"Everybody else goes out," said Alice.
+This is what one gains by finding such a kingdom. It is a world, so whatever is proved about worlds holds in it. And while one adds and multiplies, one need not look at the border any more, since nothing that one does leads out.
 
-"And if I lay two of yours on top of each other," said Clara, "it's twenty." The mayor said that twenty was full too. "On the lamp. Not on the paper. Then I take one away, and I need to know from what."
+## The road so far
 
-It looked bad for the decree. The mayor rolled it up, slowly. He is not a wicked man. He only knows that people forget who has paid for the horns.
+![Figure 7. The way from ten laws to three gates, and to the full list for the plane.](figs/07-en.svg)
 
-It was Oliver who could not look at it. He had been sitting on the doorstep since the tablecloth, and he had been writing in his notebook. "What do you want it *for?*" he asked. "The ten?"
-
-"So that one sees it's my lamp."
-
-"Then don't say how bright. Say, brighter than somebody else's." He held up the notebook. "Who sits beside you?"
-
-"The town clerk," said the mayor.
-
-"*The lamp of the mayor is always twice as bright as the lamp of the clerk.*"
-
-It was so quiet that one could hear the pump dripping. Clara reckoned. If all is dark, then twice nought is nought, and the dark one is in. If one adds two such pictures, the mayor gets twice the one and twice the other, and that's twice the sum. Times minus one, times a half, it was always twice.
-
-"It's the nought," said Alice, who was looking over her shoulder. "The first decree says, my lamp *is ten*. This one says, mine less two of the clerk's *is nought*. If there's a nought on the right, you can add as much as you like and it stays a nought."
-
-"Granted," said Clara, and she stamped.
-
-"Always twice," said the mayor. He said it once more. Then he went to see the clerk and told him to keep his lamp in good order.
-
-![Figure 3. The same clubs in a town with two lamps, drawn on a map. From left to right: the mirror club, the first decree, the Society for Good Cheer, the skittles club, and the second decree. The red cross is where somebody has fallen out.](figs/3-map.svg)
-
-By noon the queue had gone. There was one letter left, which nobody had come to defend. It was from Henry at the observatory, and it was short. *Dark, please. All of it, and all night.*
-
-They looked at each other. A club with a single picture in it! "Dark plus dark is dark," said Alice. "Ten times dark is dark." It passed all three questions without the least trouble, and Clara had to grant it. She wrote under it for how long.
+The baker got a certificate for his lamps, with a stamp. Oliver, who still had ink, was now thinking about the opposite question. Until now the borders had been drawn first, and the clerk had looked at who was inside. Suppose that there is no border yet, and only one arrow, $(2,1)$, comes to the door with a suitcase. If it is let in, who has to be let in with it?
 
 ## The mathematical secret
 
-A **subspace** of a vector space $V$ is a part $W$ of it that is a vector space by itself, with the same sum and the same multiples. You do not have to check ten laws. Three questions are enough:
+> **Definition.** A subset $U$ of a vector space $V$ is a **subspace** if it is a vector space with the same sum and the same multiples as $V$.
+>
+> **Theorem.** A subset $U$ of a real vector space $V$ is a subspace exactly if
+>
+> 1. $\mathbf 0\in U$,
+> 2. $\mathbf u+\mathbf v\in U$ for all $\mathbf u,\mathbf v\in U$,
+> 3. $a\mathbf u\in U$ for all $a\in\mathbb R$ and $\mathbf u\in U$.
+>
+> **Theorem.** The solutions $\mathbf x\in\mathbb R^n$ of a system $A\mathbf x=\mathbf b$ are a subspace of $\mathbb R^n$ exactly if $\mathbf b=\mathbf 0$.
 
-1. Is $\mathbf{0}$ in $W$?
-2. If $\mathbf{u}$ and $\mathbf{v}$ are in $W$, is $\mathbf{u}+\mathbf{v}$ always in $W$?
-3. If $\mathbf{u}$ is in $W$ and $c$ is a number, is $c\,\mathbf{u}$ always in $W$?
+How to read it: a **subset** is a part, which may also be nobody or everybody. "Exactly if" says two things, that the three conditions are enough and that none may be missing. If conditions 2 and 3 hold, $U$ is **closed** under sums and multiples, as we said in the first tale. $A\mathbf x=\mathbf b$ is the short way to write a system of equations, with the right sides collected in $\mathbf b$.
 
-The other laws come from the big world for nothing. An opposite does too, because it is $(-1)\,\mathbf{u}$.
+## Alice's notebook
 
-| Club | The rule | Dark | Sum | Multiple |
-|---|---|---|---|---|
-| Mirror club | left = right | yes | yes | yes |
-| Good Cheer | nothing below 0 | yes | yes | **no** |
-| Skittles club | across or down | yes | **no** | yes |
-| First decree | $x=10$ | **no** | **no** | **no** |
-| Second decree | $x-2y=0$ | yes | yes | yes |
-| Henry | everything 0 | yes | yes | yes |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Subspace | A kingdom inside a kingdom | Work in a small world with the old rules |
+| Three gates | The stamp after zero, sum and multiple | Three checks and not ten |
+| Inherited laws | Nobody changes when a border is drawn | Know why three are enough |
+| One bad example | $(1,1)$ stands in the meadow | Refuse a set with one line of work |
+| Zero on the right | The club without cakes | See at once whether solutions are a subspace |
+| $\{\mathbf 0\}$ | The king on page forty | The smallest subspace of each world |
 
-Each of the three questions is needed, as you see, because each has caught somebody. The reason for the second decree fits into one line:
+## Think about it
 
-$$(x+x')-2(y+y')=(x-2y)+(x'-2y')=0+0=0$$
+1. Is the parabola of all points $(x,x^2)$ a subspace of the plane?
+2. Which of these parts of $\mathbb R^3$ are subspaces: the points with $x=2y$, the points with $x\cdot y=0$, the points with $x=2y$ and $z=0$?
+3. In a $4\times4$ table all rows, all columns and both diagonals have the sum $34$. Someone adds two such tables. Is the result a table of the same kind? Why are the tables with sum $34$ not a subspace, although the tables with "the same sum in all lines" are one?
 
-The same line works for every rule that adds up some multiples of the numbers and puts a nought on the right, and for as many such rules as you like at the same time. On the map with two lamps the kingdoms inside the kingdom are the straight lines through the nought point. In a space with three numbers there are also the planes through it. The smallest kingdom is the nought alone, and the largest is the whole one.
-
-## Try it at home: two folds at the window
-
-Take two sheets of thin paper. Fold each of them down the middle, cut something out at the fold, and unfold it. Each sheet is now a mirror picture. Lay the one on the other, fold on fold, and hold both up to the window.
-
-![Figure 4. Two folded sheets with holes. Fold on fold there is a mirror picture again. If one sheet slips, there is not.](figs/4-folds.svg)
-
-Where light comes through both, there is a new picture, and it is the same on the left and on the right, whatever you have cut. Now push one sheet a finger's width to the side. Each of them is still a mirror picture, but they no longer have the same mirror, and nothing holds the two together. A club needs one rule for everybody.
-
-## Puzzles
-
-1. Alice founds a club for the polynomials $ax+bx^2$. Oliver founds one for the polynomials $1+ax+bx^2$. Which of the two is a kingdom?
-2. A picture of three lamps has the numbers $(x,y,z)$, and the rule is $x+y+z=0$. Name two members that are not the dark one, and add them. Is this club a kingdom?
-3. The knitting club wants the pictures in which all numbers are whole. They pass the first two questions. Do they pass the third?
-
-::: answers
-**1.** Alice's. In Oliver's the nought is missing, and two members have a sum that begins with 2. **2.** For example $(1,-1,0)$ and $(0,1,-1)$, with the sum $(1,0,-1)$. It is a kingdom, because the rule adds up the numbers and has a nought on the right. In space it is a plane through the nought point. **3.** No. Half of a picture with a 5 has a $2\tfrac12$ in it. Many people stop after the sum, and this is why one should not.
+::: {.answers}
+**Answers.** 1. No. $(1,1)$ is on it, and $2\cdot(1,1)=(2,2)$ is not, because $2^2=4$. 2. The first and the third, since they are the solutions of equations with $0$ on the right: $x-2y=0$, and $z=0$. The second is refused: $(1,0,0)+(0,1,0)=(1,1,0)$. 3. Each line of the result has the sum $34+34=68$. So the sums within the table are again equal to each other, but they are not $34$. The number $34$ plays the part of the one cake.
 :::
 
-## Where the story is not quite true
+## History notes
 
-You could make do with two questions. If a club has at least one member $\mathbf{u}$, then $0\,\mathbf{u}$ is the dark picture, and the third question already asks for it. But "is nought in it?" is the fastest way to throw somebody out, and so everybody asks it first. On the real lamps the mayor's lamp is not always twice as bright, because it stops at ten when the clerk is at seven. The rule holds on paper, where the pictures live. And the skittles club need not have gone home. The smallest kingdom that contains both kinds of stripes has a good many tablecloths in it. It will come on Friday.
+**The square in the engraving.** In the corner of his engraving *Melencolia I*, Albrecht Dürer placed a table of four rows and four columns with the numbers from $1$ to $16$. Each row, each column and both diagonals have the sum $34$, and the two numbers in the middle of the bottom row, $15$ and $14$, give the year, 1514. Dürer surely did not think of kingdoms. But if one drops the rule that the numbers must be $1$ to $16$, the tables with equal lines are a subspace, and his square lives in it.
 
-## On the landing
-
-Oliver was scrubbing a pot. "I forgot to add," he said to the pot.
-
-"You rescued the mayor," said Alice.
-
-"He'd have been all right. He's got a chair." But he scrubbed a bit more slowly.
-
-::: verse
-| First ask for the dark one. It has to be in.
-| Then add any two, and see where you've been.
-| Then stretch one, and turn it the other way round.
-| Still home? Then a world in a world you have found.
-:::
-
-Clara was sitting on the lowest step with her shoes off. In front of her lay seven letters with a stamp on them. She did not look like somebody who has won.
-
-"I know now which pictures I may make," she said. "I don't know how I'm to *make* them. A hundred handles! I've got two hands." She held them up. They were black, and she had a plaster on one thumb. "And over the gate of the square there's to be a garland. It isn't even a picture. It's a curve, and Eleanor wants it to move."
-
-"How many handles does a curve need?" asked Alice.
-
-Nobody answered. On the path behind them came somebody who was whistling, with a brick in each hand.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · Thirty-four, whichever way**
-
-In 1514 Albrecht Dürer made an engraving called *Melencolia I*. On the wall behind the angel hangs a square with sixteen numbers. Each row, each column and both diagonals have the sum 34. In the middle of the bottom row stand 15 and 14, the year. If you add two such squares number by number, you get a square of the same kind again. So these squares are a kingdom, provided that you ask only for *equal* sums. If you ask for the sum 34, you make the mistake of the mayor.
-
-*Source: "Dürer's Magic Square", MathWorld; "Albrecht Dürer", MacTutor.*
-:::
-
-::: card
-**How it happened · A country inside a country inside a country**
-
-In the Dutch town of Baarle there are 22 pieces of Belgium, and inside these there are 7 pieces of the Netherlands. It began in 1198. The lord of Breda gave his land to Hendrik of Brabant, who lent it back to him at once and kept the inhabited pieces that paid taxes. One of the 22 pieces is only a field, and it was settled in 1995 that it belongs to Belgium. For mathematicians this is not a kingdom inside a kingdom. If you walk far enough in one direction, you are out of it.
-
-*Source: "The Baarle Enclaves", grenspalen.nl.*
-:::
-
-::: links
-**Next tale:** 4.4, *The Bricks That Build a World*, where three handles are enough for each curve over the gate, until somebody wants one more bend.
-
-**Look back:** 4.1, *The Laws of a World*. There one had to check ten laws. Here seven of them are already paid for.
-
-**A postcard from the station F2** (Foundations): *"Dear Oliver, in our court somebody lost his house because of the word OR. Yours were only skittles. Read the small words first. Edmund & Sons, Exact Words Branch."*
-
-**A postcard from the station A3** (Algebra): *"Dear Alice, with us too there are small groups inside of large ones, and we also ask three questions at the door. Nought has another name here, but it must be there. Edmund & Sons, Dancing School Branch."*
-
-**In the Math3 Handbook:** A1, section 4.3, definition `def:subspace`, theorem `thm:subspace-test`, and examples `ex:subspaces` and `ex:not-subspaces`.
-:::
+*Source: "Albrecht Dürer", MacTutor History of Mathematics Archive, and "Dürer's Magic Square", Wolfram MathWorld.*
