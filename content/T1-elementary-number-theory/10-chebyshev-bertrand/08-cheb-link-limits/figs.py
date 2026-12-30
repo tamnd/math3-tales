@@ -14,7 +14,7 @@ TEXT = {
               ('Theorem of 1896', 'x/log x'), ('Each its own share', 'li(x)'), ('The order', '78,498 cans')],
         titles=['A bar for a day with an eighth coloured, and a bar for a year where the piece of three hours is not visible',
                 'A line that jumps up to 1 at each power of 2 and then falls almost to 1/2',
-                'A curve with dots at powers of ten that comes down from 1.25 towards 1',
+                'A jagged line that starts below 1, jumps up to 1.25 and then comes down towards 1, with dots at the powers of ten',
                 'The falling curve 1/log t from 2 to 100 and below it a flat box of height 1/log 100',
                 'Five bars: 31, 12, 2.6, 0.3 and 0.06 percent',
                 'Six steps: about, quotient, fences, the theorem of 1896, each its own share, the order']),
@@ -26,7 +26,7 @@ TEXT = {
               ('Định lý năm 1896', 'x/log x'), ('Mỗi mốc một phần', 'li(x)'), ('Tờ đơn', '78\u2009498 can')],
         titles=['Thanh của một ngày có một phần tám tô màu, và thanh của một năm mà khúc ba giờ không nhìn thấy được',
                 'Một đường nhảy lên 1 ở mỗi lũy thừa của 2 rồi tụt xuống gần 1/2',
-                'Đường cong có chấm ở các lũy thừa của mười, đi từ 1,25 xuống dần về 1',
+                'Một đường răng cưa bắt đầu dưới 1, nhảy lên đến 1,25 rồi xuống dần về 1, có chấm ở các lũy thừa của mười',
                 'Đường cong đi xuống 1/log t từ 2 đến 100, bên dưới là cái hộp thấp cao 1/log 100',
                 'Năm cột: 31, 12, 2,6, 0,3 và 0,06 phần trăm',
                 'Sáu bước: khoảng, thương, hàng rào, định lý năm 1896, mỗi mốc một phần, tờ đơn']),
@@ -78,14 +78,14 @@ def down(t, num):
     s = Sheet(700, 330)
 
     def p(e, y):
-        return 60 + 68 * (e - 1), 270 - 620 * (y - .9)
+        return 60 + 68 * (e - 1), 270 - 600 * (y - .85)
     for y in (.9, 1, 1.1, 1.2):
         s.line(*p(1, y), *p(9, y), ORANGE if y == 1 else PALE, 2.5 if y == 1 else 1)
         s.text(50, p(1, y)[1] + 5, num(y, 1), at='end', size=14)
-    pts, k = [], 0
+    pts = [p(1, 4 / (10 / log(10)))]
     for i, q in enumerate(PRIMES, 1):
         if q >= 11 and (i < 170 or i % 150 == 0):
-            pts += [p(log(q) / log(10), j / (q / log(q))) for j in (i - 1, i) if (q, j) != (11, 4)]
+            pts += [p(log(q) / log(10), j / (q / log(q))) for j in (i - 1, i)]
     s.curve(pts, BLUE, 2)
     known = [(k, COUNT[10 ** k] / (10 ** k / log(10 ** k))) for k in range(1, 10)]
     s.curve([p(k, y) for k, y in known[5:]], BLUE, 2)
@@ -93,7 +93,7 @@ def down(t, num):
         s.dot(*p(k, y), BLUE, 5)
         s.text(p(k, y)[0], 294, '10' + UP[k], size=16)
     s.text(p(9, 1)[0], p(9, 1)[1] + 24, t['limit'], at='end', size=16, bold=True)
-    s.text(660, p(9, 1.18)[1], t['houses'], at='end', size=16, bold=True)
+    s.text(660, p(9, 1.22)[1], t['houses'], at='end', size=16, bold=True)
     s.text(350, 320, t['stone'], size=15)
     return s
 
@@ -109,6 +109,10 @@ def area(t, num):
     s.rect(50, h, 600, 280 - h, ORANGE, r=0, opacity=.55)
     s.curve(pts, BLUE, 3)
     s.line(50, 280, 662, 280, INK, 2)
+    s.line(50, 280, 50, 24, INK, 1.5)
+    for y in (.5, 1):
+        s.line(44, p(0, y)[1], 50, p(0, y)[1], INK, 1.5)
+        s.text(38, p(0, y)[1] + 5, num(y, 1), at='end', size=14)
     for x in (2, 20, 40, 60, 80, 100):
         s.text(p(x, 0)[0], 300, x, size=15)
     s.text(p(12, 0)[0], p(0, .72)[1], t['curve'], at='start', size=17, bold=True)
@@ -121,7 +125,7 @@ def steps(t, num):
     s = Sheet(700, 310)
     for i, (share, p, q) in enumerate(WIDE.values()):
         x, h, r = 60 + 122 * i, 600 * share, 100 * share
-        s.rect(x, 226 - h, 80, h, ORANGE if i < 2 else BLUE)
+        s.rect(x, 226 - h, 80, h, ORANGE)
         s.text(x + 40, 218 - h, num(r, 0 if r > 5 else 1 if r > .2 else 2) + ('%' if t['dec'] == '.' else ' %'), size=17, bold=True)
         a, b = (str(v) if v < 10_000 and t['dec'] == ',' else f'{v:,}'.replace(',', t['sep']) for v in (p, q))
         s.text(x + 40, 248, a, size=15)

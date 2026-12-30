@@ -61,6 +61,7 @@ if __name__ == '__main__':
     assert 50_849_234 - COUNT[10 ** 9] == 1700 and 78_627 - 78_498 == 129 and .05 < 2_592_592 / COUNT[10 ** 9] < .052 and 1700 / COUNT[10 ** 9] < 1 / 29_000
     assert all(COUNT[10 ** k] / (10 ** k / log(10 ** k)) > COUNT[10 ** (k + 1)] / (10 ** (k + 1) / log(10 ** (k + 1))) for k in range(3, 9))
     assert 18.42 < log(1e8) < 18.43 and 20.72 < log(1e9) < 20.73
+    assert .09 < log(1.1) < .1 and round(log(1e6), 1) == 13.8 and round(log(1.1e6), 1) == 13.9 and 2900 < 365 * 8 < 3000
     # the lantern with less oil, all stones up to a million
     assert {a: last_dark(1, a) for a in (1, 10, 100, 1000)} == {1: 0, 10: 115, 100: 2478, 1000: 48_682}
     assert WIDE[3][1:] == (1327, 1361) and round(WIDE[3][0], 3) == .026
