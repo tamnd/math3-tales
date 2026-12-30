@@ -31,7 +31,7 @@ Tales.start('moon-wheel', (box, lang) => {
     kids.push(el('rect', { x: X0, y: Y0 - 120, width: 60 * KX + 8, height: 120, fill: '#e6eff8' }), el('rect', { x: X0, y: Y0, width: 60 * KX + 8, height: 120, fill: '#fbecd9' }));
     for (const v of [-10, -5, 0, 5, 10]) kids.push(el('line', { x1: X0, x2: X0 + 60 * KX + 8, y1: Y0 - v * KY, y2: Y0 - v * KY, stroke: v ? '#ffffff' : INK, 'stroke-width': 2 }), text(X0 - 8, Y0 - v * KY + 6, v > 0 ? '+' + v : num(v, 0), 'end', INK, 16));
     for (const v of [10, 20, 30, 40, 50, 60]) kids.push(text(X0 + v * KX, Y0 + 140, v, 'middle', INK, 16));
-    kids.push(text(X0 + 30 * KX, Y0 + 162, vi ? 'số răng' : 'teeth'), text(X0, 26, vi ? 'sai số sau một vòng, ngày' : 'error after one turn, in days', 'start'));
+    kids.push(text(X0 + 30 * KX, Y0 + 162, vi ? 'số răng' : 'teeth'), text(X0, 26, vi ? 'sai số sau một vòng (ngày)' : 'error after one turn, in days', 'start'));
     kids.push(text(X0 + 60 * KX, 58, vi ? 'còn thiếu' : 'too little', 'end', BLUE), text(X0 + 60 * KX, 270, vi ? 'quá tay' : 'too much', 'end', ORANGE));
     kids.push(el('line', { x1: X0 + q * KX, x2: X0 + q * KX, y1: Y0 - 120, y2: Y0 + 120, stroke: GREY, 'stroke-width': 1.5, 'stroke-dasharray': '4 5' }));
     for (const w of tried) {
