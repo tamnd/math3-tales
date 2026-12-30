@@ -32,12 +32,12 @@ def shared(p, a):
     return [(g, h) for g in seat for h in seat if g < h and seat[g] == seat[h]]
 
 
-LOADS = [5, 7, 10, 11, 13, 15, 17, 20]
+LOADS = [5, 7, 10, 11, 13, 15, 17]
 ONES = list(range(5, 62, 4))
 
 if __name__ == '__main__':
-    assert [floors(n) for n in LOADS] == [[(2, 1)], [], [(3, 1)], [], [(3, 2)], [], [(4, 1)], [(4, 2)]]
-    assert [left_over(n) for n in LOADS] == [0, 2, 0, 1, 0, 2, 0, 0]
+    assert [floors(n) for n in LOADS] == [[(2, 1)], [], [(3, 1)], [], [(3, 2)], [], [(4, 1)]]
+    assert [left_over(n) for n in LOADS] == [0, 2, 0, 1, 0, 2, 0]
     assert all(x * x % 4 == x % 2 for x in range(2000)) and 49 == 4 * 12 + 1 and isqrt(1003) == 31
     assert all(not floors(n) for n in range(3, 20000, 4)) and 1003 % 4 == 3 and 1000003 % 4 == 3
     assert [n for n in ONES if not floors(n)] == [21, 33, 57] and [n for n in ONES if prime(n)] == [5, 13, 17, 29, 37, 41, 53, 61]

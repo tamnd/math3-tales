@@ -92,15 +92,15 @@ def dial(s, x, y, r, on):
 
 def dials(t, num):
     s = Sheet(700, 250)
-    for x, words, on in ((105, t['square'], (0, 1)), (490, t['two'], (0, 1, 2))):
+    for x, words, on in ((100, t['square'], (0, 1)), (500, t['two'], (0, 1, 2))):
         dial(s, x, 140, 70, on)
         s.text(x, 34, words, size=17, bold=True)
-    s.text(200, 128, t['stops'][0], at='start')
-    s.text(200, 156, t['stops'][1], at='start')
-    s.text(398, 146, t['never'], at='end')
-    s.text(592, 128, '0 + 0 = 0', at='start')
-    s.text(592, 154, '0 + 1 = 1', at='start')
-    s.text(592, 180, '1 + 1 = 2', at='start')
+    s.text(194, 128, t['stops'][0], at='start')
+    s.text(194, 156, t['stops'][1], at='start')
+    s.text(432, 184, t['never'], ORANGE, at='end', bold=True)
+    s.text(600, 128, '0 + 0 = 0', at='start')
+    s.text(600, 154, '0 + 1 = 1', at='start')
+    s.text(600, 180, '1 + 1 = 2', at='start')
     return s
 
 
@@ -128,6 +128,7 @@ def ones(t, num):
 def seating(t, num):
     s, seat, w, h = Sheet(700, 300), chairs(13, 5), 74, 44
     x0, y0 = 250, 56
+    shades = {0: ORANGE, 2: GREEN, 10: LILAC, 12: '#e8c24a'}  # the four chairs with two guests
     s.text(x0 + 2 * w, 22, t['xcard'], bold=True)
     s.text(x0 - 40, y0 + 2 * h + 5, t['ycard'], at='end', bold=True)
     for a in range(4):
@@ -135,8 +136,8 @@ def seating(t, num):
         s.text(x0 - 16, y0 + a * h + 28, a)
         for b in range(4):
             c = seat[a, b]
-            s.rect(x0 + a * w, y0 + b * h, w - 5, h - 5, ORANGE if c == 0 else BLUE, None, r=5, opacity=.55 if c == 0 else .14)
-            s.text(x0 + a * w + (w - 5) / 2, y0 + b * h + 26, c, size=18, bold=c == 0)
+            s.rect(x0 + a * w, y0 + b * h, w - 5, h - 5, shades.get(c, BLUE), None, r=5, opacity=.55 if c in shades else .1)
+            s.text(x0 + a * w + (w - 5) / 2, y0 + b * h + 26, c, size=18, bold=c in shades)
     s.text(x0 + 2 * w, 256, t['chair'])
     s.text(x0 + 2 * w, 282, '(5 · 3 − 2 = 13)')
     return s
@@ -180,7 +181,11 @@ def rope(t, num):
 
 def map_of_steps(t, num):
     s = Sheet(700, 215)
-    s.road(t['road'])
+    s.road(t['road'][:3])
+    s.road(t['road'][3:], y=132)
+    s.line(350, 82, 350, 107, INK, 2)
+    s.line(350, 107, 110, 107, INK, 2)
+    s.arrow(110, 107, 110, 128, INK, 2)
     return s
 
 
