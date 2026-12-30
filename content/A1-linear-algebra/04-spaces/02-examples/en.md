@@ -1,214 +1,167 @@
 ---
-title: When a Song Became a Vector
+title: When a Song Becomes a Vector
+form: 2
 ---
 
-::: sofar
-**The story so far.** The book *The Laws of a World* says how vectors behave, and it does not say what they are. A map, a copybook and a piece of algebra stand on Linnet's shelf now. The sheet of music still lies on her table, because nobody knows how to add two songs. On Saturday there is the feast of lamps, and the mayor has bought two horns for his speech. Since Sunday evening they hum.
+Clara could make a lamp in any colour you liked, except black. Black, she said, was what you had before you came in.
+
+Her workshop lay at the end of the lane. It had one long white wall, on which the lamps were tried out, and a grinding wheel that hummed the same low note from breakfast until supper. Professor Abel had sent the children there with the sheet of music under Alice's arm and yesterday's question on top of it. How does one add a song to another song? Clara had never added songs, but she had added colours all her life, and she thought that one might as well begin with those.
+
+## A lamp that shines darkness
+
+A lamp of Clara's has three knobs, for red, for green and for blue. Each knob goes from $0$ to $255$, and the number says how much light of that colour comes out. A lamp is therefore a list of three numbers. If two lamps shine on the same spot of the wall, the amounts of light add up, colour by colour:
+
+$$(200,60,30)+(55,120,10)=(255,180,40)$$
+
+Oliver had brought the constitution of worlds with him, and at law 5 he stopped. Everybody has an opposite. So there had to be a lamp $(-200,-60,-30)$, which shone darkness, and he wished to buy one. He would hang it over his bed for the summer mornings.
+
+Clara was a careful person, and she looked. Then she sold him something that was nearly as good:
+
+::: {.verse}
+**An Order for Darkness**
+
+| "I'd like a lamp," the young man said,
+|     "That makes a room less bright.
+| I'd hang it by the other lamp
+|     And cancel all its light."
+|
+| She looked behind the lemon ones,
+|     She looked behind the red.
+| "We're out of those. We always are.
+|     I'll sell you this instead."
+|
+| It was a switch. He pressed it once,
+|     And looked about, and found
+| The darkness he had come to buy
+|     Was lying all around.
 :::
 
-On Monday the mayor said good evening to the whole square, and nobody heard it.
+So the lamps are not a world. No lamp that shines has an opposite, because a knob does not turn below $0$. Not even law 1 holds. Two lamps like the first one give $(400,120,60)$ together, and no single lamp can do that, since no knob turns so far.
 
-It was half past nine in the morning. He only wanted to try. The two horns hung on one pole beside the town hall, one above the other like two swallows' nests, and he stood below them on a box and spoke into a small metal basket. One saw him say it. What one heard was the hum. It came out of both horns, low and flat, and it went on when he had stopped.
+But nothing is wrong with the lists. Take away the ends of the knobs, let all three numbers be any real numbers, and each law holds. This is the world $\mathbb R^3$, and the lists of $n$ numbers make the world $\mathbb R^n$ in the same way. The real lamps fill a box in one corner of it. It is still worth having the whole world. A list with a minus in it is not a lamp, but it can be a change from one lamp to another: a little less red, a little more blue.
 
-"It's the current," said Clara. "The dynamo at the mill turns, and the horns can hear it turning." She had been on the square since six with a hundred lamps and four ladders. "I've got other worries."
+![Figure 1. Red and green of the lamps, without the blue. The sum of the two lamps is still in the box. The double and the opposite are arrows of the plane, but they are not lamps.](figs/01-en.svg)
 
-The piano had already come, on the cart of the brickworks. Beside it stood Eleanor. She used to be a pianist, and she stopped giving concerts because she heard every wrong note. Now she edits the newspaper, where wrong notes can be corrected on the next day. For this one evening she had said yes, because everybody would be looking up. The pictures over the square were to change with the music.
+## A wall of lamps
 
-Eleanor listened to the hum for as long as it takes to count to four. Then she closed the lid of the piano and locked it.
+On the wall itself hung nine small white lamps in three rows of three, and Clara used them to write. A picture on this wall is a table of nine numbers, one for each lamp. Alice had made an upright line. Oliver had made a line that lies down, because it was that kind of afternoon. Clara switched on both pictures together, and each lamp got the sum of its two numbers.
 
-"It, or I," she said.
+![Figure 2. Two pictures and their sum. The number in a square says how brightly the lamp shines.](figs/02-en.svg)
 
-## One after the other
+Two lines make a plus sign, and its middle is the brightest place, with $3+2=5$. Tables of the same size are added place by place and multiplied place by place. A table with $m$ rows and $n$ columns is a list of $mn$ numbers that somebody has folded into rows, so the ten laws hold for the same reason as before. This world is called $\mathbb R^{m\times n}$. Two tables of different sizes have no sum, because some lamps would have no partner. They live in two different worlds.
 
-In the library one heard it less. The children had brought the book along, and Oliver had an idea about songs. He had even had it before breakfast.
+With half of one picture and half of another you get a mixture, in which both can be seen faintly. A black and white photograph with $100$ rows and $100$ columns is one vector with $10{,}000$ numbers in it.
 
-"You add them like wagons," he said. "First the song about the bridge, then the song about the duck. That's a song again. It's just longer!"
+## The hum
 
-Linnet put her finger on the first law and nodded. Then she put it on the second one.
+Now for the song. While Clara talked, the wheel went on humming, and a hum is a movement of the air. The pressure of the air at your ear goes a little above its average, then a little below, then above again. At each moment it is one number, positive or negative. So a sound is a **function**: you put in a time $t$, and you get out a number $f(t)$.
 
-"First the duck and then the bridge," said Alice.
+Let $f$ be the hum of the wheel. Its pressure rises and falls in a smooth wave, and one wave takes $8$ thousandths of a second. Let $g$ be a second sound, half as strong, whose waves take only $4$ thousandths. (Such a smooth curve is called a **sine curve**. We need only its heights, and they stand in the table. The number $1$ is the highest pressure of $f$.) If both sounds are in the room, the air has to obey both of them at once, and their pressures add up.
 
-It was not the same song. Oliver sang both to make sure. It did not get better with the fifth law either. For each song there has to be an opposite one, and if you sing it afterwards, it must be as if nobody had sung at all.
+| Time $t$, in thousandths of a second | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| First sound $f$ | 0 | 0.71 | 1 | 0.71 | 0 |
+| Second sound $g$ | 0 | 0.5 | 0 | −0.5 | 0 |
+| Both together | 0 | 1.21 | 1 | 0.21 | 0 |
+| Opposite of $f$ | 0 | −0.71 | −1 | −0.71 | 0 |
 
-"And you can't do that," said Alice. "Whatever you sing after it, they've still heard the bridge."
+That is the answer to the question on the sheet of music. One adds two songs moment by moment, and $(f+g)(t)=f(t)+g(t)$ says exactly this. To multiply a song by $3$ means to multiply each of its numbers by $3$. It is the same song, three times as strong, and it sounds louder.
 
-"One doesn't play them after each other," said somebody at the door. It was Eleanor, who had come in to be somewhere quiet. "Why should one? I have two hands." She laid the left one on Linnet's table and played the bridge on the wood, and with the right one she played the duck. Nobody heard a note, but one could see that it fitted.
+![Figure 3. Two sounds and their sum. At each moment the height of the third curve is the sum of the two heights above it.](figs/03-en.svg)
 
-"At the *same time*," said Oliver.
+The zero of this world is the function that is $0$ at each moment, and that is silence. And what no lamp could do, a sound can. The opposite of $f$ goes below the average whenever $f$ goes above it, and $f+(-f)$ is silence. Oliver was very much taken with this, and somebody has indeed built it into headphones. A small microphone listens to the noise, and the loudspeaker plays the opposite. It must be the opposite at each moment, though. If it comes a little late, the numbers no longer cancel, and a part of the noise is left. If it comes very late, the noise even grows.
 
-The second law held, because it does not matter which hand is called first. A song that changes nothing was easy to find, and Linnet asked for it several times a day. It is silence.
+![Figure 4. A sound, its opposite, and what is left when both are played at the same time.](figs/04-en.svg)
 
-"And the opposite?" asked Linnet.
+::: {.verse}
+**Two on the Stairs**
 
-They thought about it for some time. What is the opposite of the song about the duck? You would have to play it at the same moment as the duck, and then there would have to be nothing to hear.
-
-"A sad one?" said Oliver.
-
-"I have played both at once," said Eleanor. "One hears both."
-
-So the sheet of music stayed on the table.
-
-## Two hums
-
-In the afternoon the mayor had the horns taken down, wiped with a cloth and hung up again. Oliver was allowed to stand on the ladder. From each horn came two wires, and each wire went under a screw. It was not difficult. He did the upper horn, he did the lower horn, and he shouted "Ready!"
-
-The mayor pressed the switch.
-
-A sparrow said something. Far away at the harbour a chain was rattling, and somewhere a woman was beating a carpet. After a night and half a day of humming, one could hear the whole village again, down to the last hen.
-
-"You've broken it," said Alice.
-
-"I haven't done *anything!*" said Oliver.
-
-He took the wires off the lower horn, to look at them. At once the upper one was humming as before. He put them back, and it was quiet. He took the wires off the upper horn. Now the lower one was humming, just as low and just as loud. He put them back, and it was quiet.
-
-Oliver came down one step of the ladder, because he did not trust it any more. "This one hums," he said. "That one hums. And both together don't."
-
-![Figure 1. The square on Monday afternoon. Two horns hang on one pole, and Oliver stands on the ladder with a wire in his hand.](figs/1-square.svg)
-
-Where does the noise go? Nobody has carried it away, and each of the two horns still works. Think about it before you read on. You may think about the ladder too, and about somebody who has four wires and four screws and is not paying attention.
-
-::: {.play #horns}
-![](figs/play-still.svg)
-
-**The second horn.** The first horn hums. Set the second one so that there is silence, and listen to it if you like. You can make it louder, you can let it start later, and you can swap its wires. On paper: write eight numbers between $-5$ and $5$ in a row, and hand them to somebody. They write a second row below it, so that each column makes nought. Then try it with a row that the other one may only shift to the side.
+| A tune went up the stairs at ten,
+|     Its opposite came down.
+| The one wore every smile it had,
+|     The other every frown.
+|
+| They met upon the middle stair
+|     And sang with all their might.
+| The baby on the second floor
+|     Slept soundly through the night.
 :::
 
-"What does a hum do," asked the professor, "if you hold it in your hand?" He had come over the square with his fishing rod, because one could hear the fish again.
+## A slit in a sheet of paper
 
-Oliver climbed up. A horn has a piece of paper at its bottom, as stiff as the lid of a shoebox, and he laid two fingers on it. "It pushes," he said. "It goes out, and in, and out." He laid two fingers of the other hand on the other one. Then for a while he said nothing at all, and that is rare.
+May one be sure that all ten laws hold for songs? A song has infinitely many moments, and nobody can check them all. Alice cut a narrow slit in a sheet of paper and laid the paper over the two curves. Now only one moment could be seen, and at that moment each curve is one number. For numbers the laws are known: $0.71+0.5$ is the same as $0.5+0.71$. Then she moved the slit. At the next moment there are two other numbers, and the same law holds for them. No moment is different, so $f+g=g+f$ as whole songs. The other nine laws are read through the slit in the same way.
 
-"They're taking turns," he said. "When this one comes out, that one goes in."
+![Figure 5. Through the slit one sees one moment, and there the songs are only numbers.](figs/05-en.svg)
 
-"How far?" called Alice.
+The argument never uses that $t$ is a time. It uses only that a song gives one number to each moment. But the list $(200,60,30)$ does this too, for it gives one number to each knob. A picture gives one number to each lamp. A sequence gives one number to each of $1,2,3,\dots$ without an end. So all these are functions, and the slit works for them all. Let $S$ be the set of the places, whatever they are, as long as there is at least one. The functions that give a number to each member of $S$ are a world, and it is called $\mathcal F(S)$.
 
-"The same! Exactly the same!" He nearly fell off the ladder. "I've swapped the wires. On the lower one. I've put them on the wrong way round, so it does everything the wrong way round. Three out is three in. Alice, write it down!"
+![Figure 6. A list with 4 entries, a list with 16 entries, and a function with an entry at each moment.](figs/06-en.svg)
 
-She wrote what he shouted, a number for each moment, plus for out and minus for in.
+## The page of algebra
 
-| Moment | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|---|
-| Upper | 0 | 2 | 3 | 2 | 0 | −2 | −3 | −2 |
-| Lower | 0 | −2 | −3 | −2 | 0 | 2 | 3 | 2 |
-| The air | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+A polynomial such as $1+2x+3x^2$ is a function too. The number in front of $1$, of $x$ and of $x^2$ is called a **coefficient**, and the highest power that is there is the **degree**. Here the degree is $2$. To add two polynomials, nobody has to know what $x$ is. Whatever number it is, $2x$ and $1x$ make $3x$, because law 10 lets us add the $2$ and the $1$ first. So the coefficients do all the work.
 
-"It's the copybook," she said. "A sound is a copybook. It has a number for each moment, and not only for each morning."
+| | $1$ | $x$ | $x^2$ |
+|---|---:|---:|---:|
+| $1+2x+3x^2$ | 1 | 2 | 3 |
+| $4+x+2x^2$ | 4 | 1 | 2 |
+| Their sum | 5 | 3 | 5 |
+| Twice the first one | 2 | 4 | 6 |
 
-![Figure 2. The upper horn, the lower horn with its wires swapped, and what is left in the air. The dot shows the same moment three times.](figs/2-opposite.svg)
+The table adds three knobs at a time, only that these knobs have no end. A computer keeps a polynomial in this way, as a list of coefficients. All the polynomials of degree at most $2$ are a world, called $\mathcal P_2$, and with "at most $n$" it is $\mathcal P_n$.
 
-"And that's the opposite," said Oliver. "It isn't a sad song. It's the *same* song, only in instead of out. We couldn't find it because it sounds exactly the same!"
+Oliver did not like "at most". Why not take the polynomials of degree exactly $2$, and know what one has? He took two of them, $x+x^2$ and $1-x^2$, and added them. The squares cancelled, and what he had was $1+x$, a straight line. So this collection breaks law 1. It has no zero either, since the polynomial $0$ has no $x^2$ in it. The words "at most" keep a place for all that can be left over.
 
-He ran to the library so fast that he still had the screwdriver in his hand. Linnet heard him to the end. She asked if every sound has such an opposite, and he said every one, because one swaps the wires and not the notes. Then she took the sheet of music from the table, on which it had lain for nine years, and carried it to the shelf. She placed it between the copybook and the algebra. She blew the dust off the place on the table and looked at the clean square for some time.
+![Figure 7. Two curves of degree 2. Their sum is a straight line.](figs/07-en.svg)
 
-## The speech
+## The road so far
 
-By six o'clock half the village had come to hear nothing. The mayor climbed onto his box. He was in high spirits. He cleared his throat, he spread his arms, and he began.
+![Figure 8. One rule, from three knobs to all functions: add place by place.](figs/08-en.svg)
 
-One saw his mouth move. From the horns came a tiny "ts", and after some time an "f".
+| World | One member | How to add | The zero |
+|---|---|---|---|
+| $\mathbb R^n$ | $(200,60,30)$ | knob by knob | $(0,\dots,0)$ |
+| $\mathbb R^{m\times n}$ | a picture | lamp by lamp | the black picture |
+| $\mathcal F(S)$ | a song | moment by moment | silence |
+| $\mathcal P_n$ | $1+2x+3x^2$ | coefficient by coefficient | the polynomial $0$ |
 
-"Why isn't he saying anything?" asked a child.
+This is what it is good for. A sound engineer who turns the violin up to twice its strength and the drum down to half, and adds the two, is doing arithmetic with vectors. Whatever this book proves about vectors will be true of the songs on the desk, of photographs and of polynomials, and no one has to prove it again for each of them.
 
-"He is," said Alice. "He's saying it out of the upper one. And he's taking it back with the lower one."
-
-Oliver put a hand over his eyes. The horns cannot know what is a hum and what is a mayor. Everything that comes out of the one goes into the other, and only the sharpest little sounds had slipped through between them. You can have both the speech and the hum, or you can have neither.
-
-The mayor spoke for eleven minutes. People said later that it had been his best speech.
-
-Then it was quiet, and in the quiet one heard a small click. Eleanor had unlocked the piano. She did not ask for a horn. She played the song about the bridge with the left hand and the song about the duck with the right, and in the last row, at the wall of the bakery, they heard each note.
-
-![Figure 3. A low tone, a higher one, and both at once. At each moment the heights are added, and that is all.](figs/3-two-tones.svg)
+When they left, Clara was mending a pair of lamps for the baker. One was red and one was green, and somebody had joined their two knobs with a stick, so that they always turned together. They could still shine in any strength from dark to full. But they could no longer shine in any colour, and Alice looked back at them from the door. Suppose the knobs had no ends. Would the colours of this one poor stick be a world of their own?
 
 ## The mathematical secret
 
-Take any collection of moments, places or things, and give each of them a number. Such a rule is called a **function**. Two functions are added at each spot on its own, and so is a multiple:
+> **Definition.** For a set $S$ that is not empty, $\mathcal F(S)$ is the set of all functions $f:S\to\mathbb R$, with $(f+g)(s)=f(s)+g(s)$ and $(af)(s)=a\,f(s)$ for all $s\in S$ and $a\in\mathbb R$.
+>
+> **Theorem.** $\mathcal F(S)$ is a real vector space. Its zero is the function that is $0$ at each $s\in S$, and the opposite of $f$ has the values $-f(s)$.
+>
+> **Examples.** The lists $\mathbb R^n$, the tables $\mathbb R^{m\times n}$ and the sequences are of this kind, with $S$ the set of places. The polynomials $a_0+a_1x+\dots+a_nx^n$ of degree at most $n$, together with the polynomial $0$, are a vector space $\mathcal P_n$. The polynomials of degree exactly $n$ are not a vector space, for any $n$.
 
-$$(f+g)(t)=f(t)+g(t),\qquad (cf)(t)=c\cdot f(t)$$
+How to read the signs: $f:S\to\mathbb R$ says that $f$ takes a member of $S$ and gives back a real number. The small numbers in $a_0,a_1,\dots$ only tell the coefficients apart, so $a_2$ is the one that stands before $x^2$.
 
-The functions on one and the same collection form a vector space. Nobody has to check ten laws again for it. Each law is about one spot at a time, and at one spot there are only numbers, which have obeyed the laws all along.
+## Alice's notebook
 
-| World | Somebody who lives there | The nothing |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| Arrows | $(3,2)$ | The arrow of length 0 |
-| Pictures of a hundred lamps | A number for each lamp | All lamps at 0 |
-| Weeks in the copybook | A number for each morning | Seven noughts |
-| Sounds | A number for each moment | Silence |
-| Polynomials | $1+2x+3x^2$ | The polynomial 0 |
+| $\mathbb R^n$ | Knobs without an end | Colours, prices, places, each as one vector |
+| $\mathbb R^{m\times n}$ | Two lines that make a plus sign | Photographs and all other tables |
+| $\mathcal F(S)$ | Two curves, added height by height | Sounds and everything that changes with time |
+| Zero and opposite of a song | Silence, and the tune that goes down when the other goes up | Take a noise out of the air |
+| Laws for functions | One slit in the paper, moved along | Prove infinitely many cases at once |
+| $\mathcal P_n$ | Three knobs named $1$, $x$, $x^2$ | Work with polynomials as with lists |
 
-You add polynomials piece by piece as well:
+## Think about it
 
-$$(1+2x+3x^2)+(4+x+2x^2)=5+3x+5x^2$$
+1. In $\mathcal P_2$, which polynomial must be added to $2-x+3x^2$ to give the zero?
+2. Take all functions on the line that have the value $0$ at the place $1$. Is every sum of two of them again such a function? What about the functions that have the value $1$ there?
+3. Oliver turns his opposite sound up too far, and plays $-2f$ against $f$. What does one hear?
 
-Only one line of this table is about arrows, and the rest has no direction at all. But a list, a sound and a polynomial can be stretched and added like arrows, so everything that is proved for vectors is true for them. A song has a sum, a double and an opposite. It has no need of a point at the end.
-
-## Try it at home: the bump that vanishes
-
-Lay a long rope on a smooth floor, or a skipping rope and another one tied to it. Two people hold the ends. If you flick your end to the side once, a bump runs along the rope. Now flick both at the same moment, one of you to the left and the other one to the right, as seen by somebody who stands beside the rope.
-
-![Figure 4. A rope at three moments. The two bumps meet, for an instant the rope is nearly straight, and then both of them go on.](figs/4-rope.svg)
-
-In the middle they meet, and for an instant there is hardly any bump. Then both come out on the other side as if nothing had happened. Film it and look at it slowly. The rope at that instant is straight, but it is moving, and that's how it remembers the two bumps.
-
-## Puzzles
-
-1. On three lamps a picture stands at $(0,10,4)$, and another one at $(10,0,4)$. Clara wants the picture that lies in the middle between them. What does she set?
-2. Alice writes a row of numbers in which each number is the sum of the two before it: 1, 1, 2, 3, 5, 8. Oliver starts with 2, 1 and gets 2, 1, 3, 4, 7, 11. They add the rows. Does the new row have the same habit? Does it always have it?
-3. The mayor hangs up a third horn, which is wired like the upper one. What does one hear now?
-
-::: answers
-**1.** Half of the one and half of the other: $(5,5,4)$. **2.** The sum is 3, 2, 5, 7, 12, 19, and each number is again the sum of the two before it. It is always so. The new number is the sum of two new ones, and each of these was already a sum of two before it, so one only has to put them together in another order. **3.** The hum and the speech, both as loud as from one horn. The first two make nothing, and nothing plus the third is the third.
+::: {.answers}
+**Answers.** 1. The opposite, $-2+x-3x^2$, because the coefficients must cancel one by one. 2. Yes for the value $0$, because $0+0=0$. No for the value $1$, because the sum has the value $1+1=2$ there. 3. The sum is $f+(-2f)=-f$. This is the opposite sound at full strength, so the room is as loud as before.
 :::
 
-## Where the story is not quite true
+## History notes
 
-In the open air one noise can put out another one only where both arrive in step. A hum of a hundred swings in a second is about 3.4 metres long in the air. Two horns on one pole are close enough for that. A high tone is only a few centimetres long, so it comes from two places and arrives out of step, and that is why the "ts" gets through. If the horns hung at two ends of the square, it would be quiet at some spots and louder at others. The energy is not lost either. So close together, each horn works against the other one, and hardly any sound gets away from them. And a number for each moment is the sound at one place, for one ear.
+**An engineer sells silence.** In January 1933 Paul Lueg asked for a German patent for a process of silencing sound, and in 1936 the American patent followed. A microphone takes up the noise, and a loudspeaker plays it with opposite phase. Each time a thickening of the air comes to the microphone, the patent says, the loudspeaker answers with a thinning of the air, and "the two sound waves will silence each other or dampen each other". The words "or dampen" are careful ones for a patent.
 
-## On the landing
-
-The washing-up was done early, because everybody wanted to be outside to hear how quiet it was.
-
-"I've been right by mistake," said Oliver. He was not sure if that counts.
-
-"You noticed it," said Alice. "Noticing isn't a mistake."
-
-::: verse
-| Here is a hum, and here is a hum,
-| as like as a spoon and a spoon.
-| Put them together, and silence will come,
-| and a moth, and a bell, and the moon.
-:::
-
-They were sitting there like that when Clara came down the path. She walked slowly, because she was reading while she walked. Under her arm she had a bundle of letters, and more of them were sticking out of the pocket of her apron.
-
-"They've heard that there'll be pictures," she said. "Now every club in the village wants its own kind. The mirror club wants only pictures that are the same on the left and on the right. The skittles club wants rows. And the mayor has written a decree." She held it at arm's length, as one holds a fish that has been lying about. "He says that if nobody can hear him, they shall at least *see* him."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · Silence from a loudspeaker**
-
-Paul Lueg had the idea of Oliver's ladder in earnest. He applied for a patent in Germany in January 1933, and in June 1936 he got one in the United States. A microphone hears the noise, an amplifier makes it strong enough, and a loudspeaker gives it back "having an opposite phase". Then the two waves "will silence each other". His first drawing is about a tone in a pipe. Headphones that quieten the engine of an aeroplane use the same sum. They must do it anew for each moment, because the engine does not send its numbers in advance.
-
-*Source: P. Lueg, "Process of silencing sound oscillations", US patent 2,043,416, 1936.*
-:::
-
-::: card
-**In their own words · A concert of nothing**
-
-On 29 August 1952 the pianist David Tudor sat down in a wooden hall in the forest near Woodstock, New York. He closed the lid of the piano, looked at a stopwatch, and played nothing for 4 minutes and 33 seconds, in three movements. The piece is by John Cage. Many of the listeners were angry, and some walked out. "They missed the point," said Cage. "There's no such thing as silence." In the first movement he had heard the wind, and in the second one raindrops on the roof.
-
-*Source: "What is the point of 4'33" by John Cage?", Classical Music.*
-:::
-
-::: links
-**Next tale:** 4.3, *A Kingdom inside a Kingdom*, where a rule for pictures sounds good and breaks at the first sum.
-
-**Look back:** 4.1, *The Laws of a World*. The fifth law stood there in one line. Here it hangs on a pole.
-
-**A postcard from the station N8** (Analysis): *"Dear Eleanor, here each song is taken apart into pure notes and put together again. Nobody has ever found a piece left over. Wrong notes are pure too, I am sorry to say. Edmund & Sons, Pure Notes Branch."*
-
-**A postcard from the station N7** (Analysis): *"Dear Oliver, in our ocean each fish is a whole curve. You can add two fish. Please do it at each spot separately, or they get upset. Edmund & Sons, Ocean Branch."*
-
-**In the Math3 Handbook:** A1, section 4.2, proposition `prop:function-space`, and examples `ex:polynomial-sum` and `ex:fibonacci-sum`.
-:::
+*Source: P. Lueg, "Process of silencing sound oscillations", US Patent 2,043,416, 9 June 1936.*

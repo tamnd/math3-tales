@@ -1,230 +1,141 @@
 ---
 title: Xứ sở chỉ có số không và số một
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Một trăm ngọn đèn đã treo trên quảng trường, và mọi thứ đã tính xong: dây đèn trên cổng, hai chuỗi, hai chiếc ghế và những tấm khăn trải bàn của hai người thắp đèn. Cuốn *Những điều luật của một thế giới* tối nay phải về lại lâu đài. Chỉ còn bốn công tắc điện tổng, trên một tấm sắt sau đám dây thường xuân. Cô Clara bảo việc ấy mất một phút.
+Ngôi nhà cuối cùng trên đường người đưa thư đi là nhà một bà cụ. Chiếc hộp ở hành lang nhà bà có bốn công tắc và mười sáu tâm trạng, trong đó chẳng có tâm trạng nào là "hơi hơi".
+
+Cô bé Alice viết $1$ cho công tắc đang bật, $0$ cho công tắc đang tắt, nên mỗi tâm trạng của hộp là một bộ số như $(1;0;1;1)$. Bộ bốn số là một vector, nếu ta được phép cộng các bộ ấy với nhau và nhân với một số. Nhưng nhân với số nào? Không công tắc nào biết bật một nửa. Muốn biết chiếc hộp có phải là một thế giới hay không, trước hết phải biết ở đó dùng những con số nào. Từ đầu đến giờ, đó luôn là các số thực.
+
+## Con số phải làm được những việc gì
+
+Trong các truyện trước, những con số dùng để nhân đã phải làm bốn việc. Chúng được cộng và nhân với nhau, như trong $(a+b)\mathbf v$ và $a(b\mathbf v)$. Chúng được trừ, để có vector đối. Và chúng được chia. Bác William chia cho $3$ để tìm đường ra giếng, còn hai cái loa thì phải nhờ đến một nửa. Vậy các con số phải làm thành một hệ thống, trong đó ta cộng, trừ, nhân được, và chia được cho mọi số khác $0$, theo các quy tắc tính toán quen thuộc, và kết quả luôn nằm trong hệ thống ấy. Hệ thống như vậy gọi là một **trường**, tiếng Anh là *field*.
+
+Các phân số làm thành một trường, các số thực cũng vậy. Các số nguyên thì không. Ở xứ số nguyên, hai đứa trẻ không thể chia đôi một cái bánh, vì không có số nguyên nào nhân đôi lên thành $1$. Một đứa được cái bánh, đứa kia được một lời giải thích.
+
+![Hình 1. Một cái bánh và hai đứa trẻ. Có phân số thì mỗi đứa được một nửa. Chỉ có số nguyên thì không có con số ấy.](figs/01-vi.svg)
+
+Trường bé nhất thì bé đến đâu? Phải có $0$ và $1$, và hai số này phải khác nhau. Hãy thử xoay xở với đúng hai số ấy. Hầu hết các phép tính đã rõ, vì cộng với $0$ thì không thay đổi gì, nhân với $1$ cũng không thay đổi gì. Chỉ còn một câu hỏi. $1+1$ bằng mấy? Phải là $0$ hoặc $1$, vì ngoài ra chẳng có số nào. Nếu $1+1$ bằng $1$ thì bớt $1$ ở cả hai vế, ta được $1=0$. Mà điều ấy thì đã cấm rồi. Vậy $1+1=0$.
+
+| $a$ | $b$ | $a+b$ | $a\cdot b$ |
+|---:|---:|---:|---:|
+| $0$ | $0$ | $0$ | $0$ |
+| $0$ | $1$ | $1$ | $0$ |
+| $1$ | $0$ | $1$ | $0$ |
+| $1$ | $1$ | $0$ | $1$ |
+
+Đó là trường $\mathbb F_2$. Tổng nào, tích nào trong bảng cũng lại là $0$ hoặc $1$. Số đối của $1$ là chính $1$, vì $1+1=0$, còn chia cho $1$ thì chẳng thay đổi gì. Các quy tắc quen thuộc cũng đúng, vì chúng đúng với số chẵn và số lẻ, mà $0$ và $1$ ở đây cộng và nhân y như *chẵn* và *lẻ*. Thế là đủ cả.
+
+Đi mua sắm ở xứ này rất lạ. Buổi sáng mua một chiếc giày, buổi chiều mua thêm một chiếc nữa, thế là không có chiếc nào. Nhưng cái công tắc thì hiểu ngay. Cộng $1$ là bấm công tắc, cộng $0$ là để yên. Bấm hai lần cũng như không bấm.
+
+::: {.verse}
+**Cửa hàng số không số một**
+
+| Sáng mua một chiếc giày xinh,
+| Chiều mua chiếc nữa cho mình đủ đôi.
+| Về nhà mở hộp, than ôi,
+| Một thêm một nữa, đi đời cả hai.
+| Bà hàng bảo: có gì sai,
+| Bật rồi lại tắt, còn ai thấy đèn?
 :::
 
-Tám giờ tối thứ Bảy, cô Clara bấm công tắc phía hiệu bánh mì, và ba phía quảng trường sáng lên.
+## Chiếc hộp là một thế giới
 
-Mở đầu như thế là tốt, và mọi người vỗ tay. Phía cổng sáng, phía hiệu bánh mì sáng, phía thư viện cũng sáng. Chỉ có phía tòa thị chính là tối, mà ông trưởng làng lại định đọc diễn văn ở đó. Thế là cô Clara bấm công tắc phía tòa thị chính.
+Bây giờ cộng được hai trạng thái của chiếc hộp, từng vị trí một, và ở vị trí nào cũng có $1+1=0$.
 
-Tòa thị chính sáng. Cổng và thư viện tắt.
+$$(1;0;1;1)+(0;1;1;0)=(1;1;0;1)$$
 
-"À à," cô Clara nói. Cô bấm công tắc phía thư viện. Thư viện sáng. Bây giờ hiệu bánh mì và tòa thị chính tối, còn cổng thì vẫn tối như cũ. Cô đã bấm ba lần, và được một phía trong bốn phía.
+Hãy coi bộ số thứ hai là một bàn tay bấm công tắc thứ hai và thứ ba. Công tắc thứ ba đang bật nên tắt đi. Mười điều luật đều đúng với các bộ số như thế, vẫn vì lý do cũ: chúng đúng ở từng vị trí. Các bộ gồm $n$ chữ số $0$ hoặc $1$ làm thành một không gian vector trên $\mathbb F_2$, viết là $\mathbb F_2^{\,n}$. Chữ *trên* cho biết các số dùng để nhân lấy từ trường nào.
 
-"Một phút rồi ạ," Oliver nói. Cậu đứng bên cạnh, tay cầm quyển sổ.
+![Hình 2. Cộng hai trạng thái của chiếc hộp. Chỗ nào cả hai cùng là 1 thì tổng là 0.](figs/02-vi.svg)
 
-![Hình 1. Ba lần bấm. Mỗi công tắc đổi phía của nó và hai phía bên cạnh. Phía đối diện giữ nguyên.](figs/1-three.svg)
+Thế giới này không vô tận. Công tắc thứ nhất có hai vị trí, ứng với mỗi vị trí ấy công tắc thứ hai lại có hai, cứ thế tiếp tục. Vậy $n$ công tắc có $2^n$ trạng thái.
 
-## Một phía tối
+| Số công tắc | 1 | 2 | 3 | 4 | 8 | 32 |
+|---|---:|---:|---:|---:|---:|---:|
+| Số vector | 2 | 4 | 8 | 16 | 256 | $4\,294\,967\,296$ |
 
-Tám giờ mười, ai cũng biết các công tắc làm gì. Mỗi cái đổi phía của nó và hai phía bên cạnh. Đang sáng thì thành tối, đang tối thì thành sáng. Phía đối diện thì nó không động đến. Tám giờ mười, ai cũng biết luôn là phải làm gì. Cứ bấm công tắc của một phía đang tối. Chứ còn bấm cái nào nữa?
+Và mỗi vector là vector đối của chính nó, vì $\mathbf v+\mathbf v=\mathbf 0$. Mặt phẳng của xứ này, $\mathbb F_2^{\,2}$, có bốn điểm. Một đường thẳng qua gốc có hai điểm, là gốc và một điểm nữa, vì chỉ nhân được với $0$ và với $1$.
 
-Bác William bấm thật chắc tay. Cô thắp đèn phố bấm từ trên xuống, chú thắp đèn ngõ bấm từ dưới lên. Ông trưởng làng bấm theo sắc lệnh. Ông thư ký thì xin lỗi tấm sắt trước đã. Ai cũng bấm vào phía đang tối, lần nào phía ấy cũng sáng, và lần nào ở đâu đó sau lưng họ cũng có chỗ tối đi. "Tại thứ tự đấy!" ông trưởng làng nói. "Các vị bấm sai *thứ tự* rồi!" Từ lúc ấy họ bấm theo thứ tự khác.
+![Hình 3. Toàn bộ mặt phẳng trên trường chỉ có hai số. Mặt phẳng có bốn điểm và ba đường thẳng qua 0. Các chấm chỉ cho biết hai điểm nào làm thành một đường, chứ ở giữa chẳng có gì.](figs/03-vi.svg)
 
-Chỉ có bác Henry là hài lòng. Bác đã đặt ống nhòm sao trên bậc thềm thư viện. Ở đó cứ khoảng một nửa thời gian là tối, và bác bảo nhiều năm rồi mới có lễ hội hay thế này.
+Ở đây qua cổng cũng dễ hơn. Một phần của không gian phải có vector $\mathbf 0$ và mọi tổng. Cổng thứ ba hỏi về các bội, nhưng $0\mathbf v$ là $\mathbf 0$ và $1\mathbf v$ là $\mathbf v$, nên người gác cổng này chẳng còn gì để hỏi. Từ đây ta viết các bộ số ấy liền nhau, bỏ ngoặc và dấu chấm phẩy, $110$ thay cho $(1;1;0)$, và gọi là các *dãy*. Hãy lấy những dãy ba chữ số mà chữ số $1$ xuất hiện chẵn lần, là $000$, $110$, $101$ và $011$. Vector-không có trong đó. Cộng hai dãy như thế thì chỗ nào hai chữ số $1$ gặp nhau, chúng cùng biến mất, mỗi lần mất hai, nên số chữ số $1$ vẫn chẵn. Các dãy chẵn làm thành một không gian con, và đó là không gian sinh bởi $110$ và $101$.
 
-Chín giờ thợ ảnh đến, đúng hẹn, để chụp ông thư ký cho mẹ ông. Bà đến sớm. Hai chiếc ghế danh dự ở phía hiệu bánh mì, mà phía hiệu bánh mì thì đang tối. Đèn của ông trưởng làng ở số không, đèn của ông thư ký cũng ở số không. Hai ngọn đứng cạnh nhau, và bằng nhau hoàn toàn.
+## Bức điện có vết mực
 
-"Bây giờ!" ông thư ký nói, và ngồi thẳng người lên.
+Bà cụ ngày xưa làm ở nhà dây thép, và bà biết không gian con này dùng để làm gì. Có người muốn gửi dãy $1011$, mà dọc đường một chữ số có thể bị nhòe mực, khiến $1$ bị đọc thành $0$ hoặc ngược lại. Bà gửi đi $10111$. Chữ số thêm vào làm cho số chữ số $1$ là chẵn. Như vậy dãy nào gửi đi cũng nằm trong không gian con các dãy chẵn, và một vết mực luôn đẩy dãy ấy ra ngoài, vì số chữ số $1$ tăng hay giảm đúng một. Nhận được một dãy lẻ là biết có chỗ sai. Cách này dùng được khi có một vết mực. Có hai vết thì dãy lại quay về không gian con, và chẳng ai hay biết.
 
-Đó là tấm ảnh duy nhất của cả giờ ấy. Trên ảnh không nhìn thấy gì hết. Từ đó đến nay nó vẫn treo phía trên bếp lò của mẹ ông.
+![Hình 4. Tám dãy có ba chữ số. Các dãy chẵn màu xanh. Một vết mực là một bước dọc theo cạnh, và đang ở ô xanh mà bước đi thì luôn tới một dãy lẻ.](figs/04-vi.svg)
 
-Rồi những chiếc ghế đầu tiên được gập lại. Tiếng ấy nhỏ thôi, nhưng trên quảng trường thì đứng đâu cũng nghe thấy. Có những đứa trẻ ngủ gục trên vai người lớn, được bế về nhà. "Hồi ấy cũng y như vậy," một ông cụ nói, chẳng nói với ai cả. "Ba mươi năm trước. Họ bấm đến mười giờ. Năm sau lại treo đèn lồng."
+Thế là bà biết *có* vết mực, nhưng chưa biết ở đâu. Muốn biết thì phải thêm nhiều chữ số hơn. Dãy gửi đi bây giờ có bảy chỗ, bốn chữ số $1,0,1,1$ đứng ở chỗ $3$, $5$, $6$ và $7$. Các chỗ $1$, $2$ và $4$ dành cho việc kiểm tra. Mỗi chỗ ấy đứng đầu một nhóm. Nhóm $1$ gồm các chỗ $1,3,5,7$, nhóm $2$ gồm các chỗ $2,3,6,7$, nhóm $4$ gồm các chỗ $4,5,6,7$. Trong nhóm nào, số chữ số $1$ cũng phải chẵn. Ở nhóm $1$, các chỗ $3,5,7$ đã có $1,0,1$, nên chỗ $1$ nhận $0$. Ở nhóm $2$, các chỗ $3,6,7$ đã có $1,1,1$, nên chỗ $2$ nhận $1$. Ở nhóm $4$, các chỗ $5,6,7$ đã có $0,1,1$, nên chỗ $4$ nhận $0$. Cả dãy là $0110011$.
 
-Cô Clara ngồi trên bệ máy bơm, nhìn hai bàn tay mình. Cô làm được những bức tranh hóa thành nhau mà không để lại một lỗ thủng. Cô hạ được một tay vặn nóng trước mắt hai trăm người. Vậy mà bây giờ là bốn cái công tắc, bật với tắt.
+Bây giờ cho một vết mực rơi vào chỗ $5$, và dãy nhận được là $0110111$. Người nhận xem lại từng nhóm.
 
-Bà Linnet đã kẹp cuốn sách dưới nách, bọc giấy nâu. Chuyến thư đêm đi lúc mười một giờ.
+| Nhóm | Xem các chỗ | Đọc được | Số chữ số $1$ | Trả lời |
+|---|---|---|---|---:|
+| 1 | 1, 3, 5, 7 | 0, 1, 1, 1 | lẻ | $1$ |
+| 2 | 2, 3, 6, 7 | 1, 1, 1, 1 | chẵn | $0$ |
+| 4 | 4, 5, 6, 7 | 0, 1, 1, 1 | lẻ | $1$ |
 
-## Hai mươi chín lần bấm
+Cộng tên của các nhóm lẻ lại, $1+4=5$, lần này dùng phép cộng bình thường. Vết mực ở chỗ $5$. Alice lấy ngón tay cái bôi thử lần lượt cả bảy chỗ, và lần nào các nhóm cũng gọi đúng chỗ ấy. Các nhóm được lập ra để làm việc này mà. Mỗi chỗ từ $1$ đến $7$ là tổng của vài số trong ba số $1$, $2$, $4$ theo đúng một cách, và được xếp vào đúng những nhóm ấy. Vết mực ở chỗ $5=1+4$ làm hỏng nhóm $1$ và nhóm $4$, không động đến nhóm nào khác. Mà biết chỗ sai là biết cách sửa, vì chỉ còn một chữ số khác để thay vào.
 
-"Cháu ghi đủ cả rồi," Oliver nói.
+Rồi Alice dùng cả hai ngón cái, bôi chỗ $5$ và chỗ $6$. Nhóm $4$ bị hỏng hai lần nên trông vẫn chẵn, nhóm $1$ và nhóm $2$ thì lẻ, thế là người nhận sẽ đem sửa chỗ $3$, một chỗ vốn đang đúng. Vậy chỉ được tin cách này khi có nhiều nhất một chữ số sai.
 
-Cậu xoay quyển sổ về phía có ánh sáng, lúc này là phía cổng. Từ lúc đầu, lần bấm nào cậu cũng ghi lại. Bánh mì, thị chính, thư viện, bánh mì, thị chính, cổng. Cứ thế hết trang này sang trang sau, tất cả là hai mươi chín lần.
+![Hình 5. Bảy chỗ và ba nhóm. Vết mực ở chỗ 5 nằm trong nhóm 1 và nhóm 4.](figs/05-vi.svg)
 
-"Lại có trộm à?" cô Clara hỏi, không ngẩng lên.
+Chuyện này ta gặp rồi. Ba lần kiểm tra là ba phương trình có vế phải bằng $0$, gộp lại thành một cỗ máy có bảy khe vào và ba cửa ra.
 
-"Cháu cũng chẳng biết là gì ạ. Cháu chỉ nghĩ phải có người ghi lại."
+$$H=\begin{pmatrix}1&0&1&0&1&0&1\\0&1&1&0&0&1&1\\0&0&0&1&1&1&1\end{pmatrix}$$
 
-Alice gạt đám dây thường xuân sang một bên, xem có công tắc thứ năm không. Không có. Nhưng bên dưới bốn cái công tắc, có người đã lấy đinh vạch gì đó lên mặt sắt, chữ rất nhỏ, và gỉ đã ăn vào nét. Cô phải đọc bằng ngón tay.
+Mỗi hàng có chữ số $1$ ở đúng các chỗ của một nhóm. Các dãy đúng làm thành không gian nghiệm của $H$, lần này là trên $\mathbb F_2$, còn $1,0,1$ là thứ $H$ trả ra khi bỏ vào dãy có vết mực.
 
-::: verse
-| Hỏi một lần, sáng cả làng,
-| hỏi hai lần, bỗng lại càng tối thui.
-| Một tôi làm cả hội vui,
-| hai tôi thì bạn xin lui về nhà.
-:::
+## Những gì phải để lại
 
-"*Tôi* là ai?" bác William hỏi.
+Tổ hợp tuyến tính, không gian sinh, không gian con, không gian cột và không gian nghiệm chỉ cần bốn phép tính. Sang trường nào cũng mang theo được, cả các chứng minh nữa. Nhưng có những thứ quen tay lại không theo ta sang $\mathbb F_2$. Ở đây không có độ dài và góc. Nếu thử kiểm tra góc vuông như với mũi tên thường, nghĩa là nhân từng vị trí rồi cộng lại, thì $(1;1)$ cho $1+1=0$, và hóa ra mũi tên này vuông góc với chính mình. Ở đây cũng chẳng có gì "ở giữa", vì giữa $0$ và $1$ chẳng có số nào. Và không được chia đôi, vì $2=1+1=0$. Thế nên cách tách hai cái loa đến đây thì hỏng. Ở đây $-d=d$, nên cặp đối nhau $(d;-d)$ nào cũng là cặp $(d;d)$ gồm hai số bằng nhau.
 
-Oliver nhìn công tắc phía cổng. Cậu bấm nó, và ba phía đổi. Cậu bấm lần nữa, và ba phía ấy đổi lại. Quảng trường trông y hệt lúc trước. Có bà gọi với sang bảo cậu đừng nghịch nữa.
+![Hình 6. Những gì đi theo được sang trường có hai số, và những gì phải ở lại biên giới.](figs/06-vi.svg)
 
-"Hai lần là không gì cả," cậu nói. "Cứ như cháu chưa động vào." Cậu bấm cổng rồi bấm bánh mì, và ghi lại chỗ nào sáng. Cậu bấm cho cả hai trở lại như cũ. Rồi cậu bấm bánh mì trước, cổng sau, và ánh sáng vẫn thế. "Thứ tự cũng chẳng quan trọng! Một phía đâu có biết ai đã đổi nó. Nó chỉ biết nó bị đổi *mấy lần*."
+## Con đường đã đi
 
-Cậu ngồi bệt xuống đất với quyển sổ và cây bút chì, rồi bắt đầu gạch. Cổng được bấm sáu lần. Tức là ba lần hai, vậy là không gì cả. Bánh mì tám lần, không gì cả. Thư viện tám lần, không gì cả. Tòa thị chính bảy lần.
+![Hình 7. Từ chiếc hộp công tắc đến một bức điện được sửa đúng.](figs/07-vi.svg)
 
-Cậu gạch đi sáu. Còn lại một.
+Vậy những con số dùng để nhân không nhất thiết phải là số thực. Chúng phải làm thành một trường, và chiếc hộp ở hành lang, trên trường chỉ có hai số, là một thế giới gồm mười sáu vector. Người đưa thư giao lá thư cuối cùng, bấm cả bốn công tắc, bấm lại lần nữa, và mọi thứ y như trước khi ông đến.
 
-"Suốt một giờ," cậu nói chậm rãi, "cả làng đã bấm phía tòa thị chính. *Một lần*."
-
-Riêng bác William đã bấm phía ấy bốn lần, mà lần nào cũng chắc tay. Bác bỏ mũ xuống.
-
-![Hình 2. Danh sách của Oliver, đã xếp lại. Hai lần cùng một công tắc là không gì cả. Trong hai mươi chín lần bấm chỉ còn lại một.](figs/2-list.svg)
-
-Vậy là lúc chín giờ mười lăm, tình hình như sau. Cổng, thư viện và tòa thị chính sáng, còn phía hiệu bánh mì tối. Mọi chuyện đã qua đều có thể quên đi, chỉ trừ một lần bấm. Bây giờ bạn sẽ bấm những công tắc nào? Chắc chắn không cái nào phải bấm quá một lần. Và xin báo trước: nếu bạn làm đúng thì trông sẽ không giống như đang làm đúng.
-
-::: {.play #iron-plate}
-![](figs/play-still.svg)
-
-**Tấm sắt.** Làm cho cả bốn phía cùng sáng, lần đầu từ bóng tối, lần sau từ lúc chín giờ mười lăm. Bên dưới là danh sách của bạn, và phần còn lại của nó khi đã gạch từng cặp. Tấm thứ ba là của một ngôi làng khác, mắc dây theo kiểu khác. Trên giấy thì xếp bốn đồng xu thành vòng tròn. Mỗi nước đi là lật một đồng và hai đồng bên cạnh. Từ bốn mặt sấp bạn có tới được bốn mặt ngửa không?
-:::
-
-## Cả bốn phía
-
-"Những công tắc nào đụng được đến phía hiệu bánh mì?" Alice hỏi. Cô bé đang vẽ lên mặt sau tờ chương trình. "Cổng, chính nó, và thư viện. Ba cái. Còn những cái nào đụng được đến thư viện? Bánh mì, thư viện, thị chính. Cũng ba." Phía nào cũng có ba cái. "Vậy nếu từ lúc tối mà bấm mỗi công tắc một lần, thì phía nào cũng bị đổi ba lần. Sáng, tối, sáng."
-
-"Sáng," Oliver nói.
-
-"Sáng. Khắp nơi." Cô nhìn vào danh sách của cậu. "Mà trong bốn cái thì đã xong một cái rồi."
-
-Cô Clara đứng dậy. Cô không nói là sẽ mất một phút nữa. Cô bấm phía cổng.
-
-Lúc trước có ba phía sáng, bây giờ còn hai. "Càng *tệ* hơn!" có người kêu. Lại thêm ghế được gập lại. Cô bấm phía hiệu bánh mì. Bây giờ chỉ còn một phía sáng, phía cổng, và mọi người đang đi qua cổng để về nhà. Ông trưởng làng giơ tay lên. "Cô Clara thân mến," ông nói, "tôi nghĩ là tất cả chúng ta nên..."
-
-Ngón tay cô Clara đặt trên công tắc thứ ba. Cô nhìn Alice, Alice nhìn mặt sau tờ chương trình, và trên ấy không có chỗ nào sai.
-
-"Tính trước," cô Clara nói. "Sáng sau."
-
-![Hình 3. Ba lần bấm cuối cùng. Tối đi, tối thêm nữa, rồi sáng.](figs/3-last.svg)
-
-Người ta nghe thấy nhiều hơn là nhìn thấy, vì bốn trăm người cùng hít vào một lúc. Rồi dây đèn cong lên thành vòm trên cổng, hai chuỗi đèn thả xuống bên trái và bên phải mà không nháy lần nào, và trên tất cả là tấm khăn trải bàn lớn nhất thế giới. Những người ở cổng đứng im, tay ôm ghế gập. Rồi họ mở ghế ra.
-
-Cô Eleanor chơi bài hát về cây cầu, và cứ đến nốt trầm thì bức tranh này hóa thành bức tranh kia, không chỗ nào để lại lỗ thủng. Đến bài hát về con vịt thì hội ném ky nhảy múa, tất cả trong một hàng. Ông trưởng làng đọc diễn văn. Ai cũng nghe rõ từng chữ, và ai cũng tha thứ cho ông.
-
-"Bảy lần," Oliver nói. Cậu vẫn ngồi dưới đất với danh sách. "Tối nay có bảy lần chỉ còn một phía sáng. Mà lúc ấy chỉ cần bấm phía đối diện là xong hết. Bảy lần chúng ta chỉ còn cách một lần bấm! Thế mà lần nào cũng có người bấm sang phía bên cạnh."
-
-"Có khi ba mươi năm trước cũng thế," Alice nói.
-
-![Hình 4. Lễ hội đèn, nhìn từ bến tàu.](figs/4-feast.svg)
-
-## Những số nào
-
-Mười rưỡi, bà Linnet đến lấy câu trả lời. Bà đã mở lại một góc lớp giấy nâu, và mẩu giấy thò ra ngoài. *Những số nào?*
-
-"Không phải là *số nào* ạ," Oliver nói. "Cả tuần nay cháu hỏi ngược. Chúng là cái gì thì không quan trọng. Quan trọng là ta *làm* được gì với chúng. Phải cộng được, phải trừ được. Phải nhân được, và chia được cho mọi số trừ số không. Nếu mọi việc ấy đều diễn ra đúng phép thì dùng được. Thế là có cả một thế giới đi kèm." Cậu chỉ bút chì về phía tấm sắt. "Ở đằng kia hai số là đủ. Chỉ có không với một, và một cộng một bằng không."
-
-"Một cộng một bằng không," bà Linnet nhắc lại. Bà nói như người vừa được trả một cuốn sách bị ướt.
-
-"Ở xứ ấy thôi ạ."
-
-Bà nghĩ ngợi. Bà hỏi ở đó không trừ một bằng mấy, một cộng một cộng một bằng mấy, và thứ tự có quan trọng không. Bà không hỏi chúng là loại vật gì. Từ Chủ nhật bà đã thôi hỏi như thế rồi. Rồi bà viết xuống dưới câu hỏi, bằng nét chữ thư viện nhỏ xíu: *Mọi số mà ta tính với chúng được cho đúng phép. Hai số là đủ.*
-
-Bà xé mẩu giấy làm đôi, ở giữa hai dòng, rất ngay ngắn, theo mép thước. "Câu hỏi ở lại đây," bà nói, "cho người sau. Câu trả lời thì đi cùng cuốn sách. Trên lâu đài chắc họ vẫn thiếu nó."
-
-Đồng hồ thư viện hót mười một tiếng. Bác Thomas bỏ cuốn sách vào túi, hỏi lại một lần nữa xem có bao nhiêu con đường, rồi đi.
+Alice dốc hết túi ra bàn trong xưởng. Mũi tên nhặt suốt cả chương nằm đó, và lúc này cô ngờ rằng không phải mũi tên nào cũng cần. Bỏ được những mũi tên nào mà vẫn đi được khắp nơi?
 
 ## Bí mật toán học
 
-Các vô hướng của một không gian vector không nhất thiết phải là những con số quen thuộc. Chúng chỉ cần làm thành một **trường**: cộng, trừ, nhân được, chia được cho mọi thứ trừ số không, và các quy tắc thường ngày vẫn đúng. Các phân số làm thành một trường, các số thực cũng vậy. Các số nguyên thì không, vì một nửa của một không phải là số nguyên.
+> **Định nghĩa.** Một **trường** là một tập hợp số có $0\neq1$, trong đó ta cộng, trừ, nhân được, và chia được cho mọi số khác $0$, sao cho các quy tắc quen thuộc vẫn đúng: $a+b=b+a$, $ab=ba$, $(a+b)+c=a+(b+c)$, $(ab)c=a(bc)$, $a(b+c)=ab+ac$, $0+a=a$ và $1a=a$. **Không gian vector trên trường** $F$ được định nghĩa bằng chính mười điều luật như trước, với các số dùng để nhân lấy từ $F$.
+>
+> **Ví dụ.** $\mathbb F_2=\{0,1\}$ với $1+1=0$ là một trường, và $\mathbb F_2^{\,n}$ là một không gian vector trên trường ấy, có $2^n$ vector. Một tập con của $\mathbb F_2^{\,n}$ là không gian con khi và chỉ khi có $\mathbf 0$ và có tổng của hai phần tử bất kỳ của mình.
+>
+> **Định lý.** Giả sử người ta gửi đi một dãy có bảy chữ số thỏa mãn ba lần kiểm tra ở Hình 5, và giả sử khi đến nơi có nhiều nhất một chữ số sai. Nếu cả ba câu trả lời là $0$ thì không có chữ số nào sai. Nếu không, tổng $1a+2b+4c$ là chỗ của chữ số sai, với $a$, $b$, $c$ là câu trả lời của các nhóm $1$, $2$ và $4$.
 
-Trường nhỏ nhất có hai phần tử và được gọi là $\mathbb{F}_2$. Đó là xứ sở của chẵn và lẻ:
+Cách đọc ký hiệu: chữ $F$ là chữ đầu của *field*, số $2$ nhỏ ở dưới cho biết trường có mấy số, còn chữ $n$ nhỏ ở trên cho biết bộ số có mấy vị trí.
 
-| $+$ | $0$ | $1$ |
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| $0$ | $0$ | $1$ |
-| $1$ | $1$ | $0$ |
+| Trường | Hai đứa trẻ và một cái bánh | Biết số nào được dùng để nhân với vector |
+| $1+1=0$ | Công tắc bấm hai lần | Làm tính với bật và tắt |
+| $\mathbb F_2^{\,n}$ | Chiếc hộp có $n$ công tắc | Coi các dãy chữ số $0$ và $1$ là vector |
+| Các dãy chẵn | Một vết mực đẩy dãy ra khỏi không gian con | Nhận ra có lỗi |
+| Ba nhóm | Vết mực nằm ở chỗ các nhóm lẻ gặp nhau | Tìm ra lỗi và sửa |
+| Những gì phải để lại | Biên giới, và các góc đứng ở bên kia | Không dùng một hình vẽ ở nơi nó không còn đúng |
 
-Một nhân một bằng một, còn cái gì nhân với không cũng bằng không, như mọi khi. Chỉ có $1+1=0$ là mới. Các danh sách gồm $n$ chỗ, mỗi chỗ là không hoặc một, làm thành một không gian vector trên $\mathbb{F}_2$, và ta cộng chúng theo từng chỗ, ví dụ $(1,0,1,1)+(0,1,1,0)=(1,1,0,1)$. Thế giới này hữu hạn. Với 1, 2, 3, 4 hay 8 chỗ, nó có đúng 2, 4, 8, 16 hay 256 vector. Và mỗi vector là số đối của chính nó, vì $\mathbf{v}+\mathbf{v}=\mathbf{0}$. Đó chính là câu đố trên tấm sắt.
+## Thử nghĩ xem
 
-Nếu $\mathbf{x}$ cho biết những công tắc nào đã được bấm một số lẻ lần, thì ánh sáng là $A\mathbf{x}$, và bấm mỗi công tắc một lần cho
+1. Đồng hồ có bốn giờ mang các số $0,1,2,3$, và trên đó $2+2=0$. Hệ thống này có phải là một trường không?
+2. Với mã có bảy chỗ, người ta nhận được dãy $1000110$, trong đó có nhiều nhất một chữ số sai. Dãy gửi đi là dãy nào, và người gửi muốn nói bốn chữ số nào?
+3. Những dãy ba chữ số mà chữ số $1$ xuất hiện *lẻ* lần có làm thành không gian con của $\mathbb F_2^{\,3}$ không?
 
-$$\begin{pmatrix}1&1&0&1\\1&1&1&0\\0&1&1&1\\1&0&1&1\end{pmatrix}\begin{pmatrix}1\\1\\1\\1\end{pmatrix}=\begin{pmatrix}1\\1\\1\\1\end{pmatrix}$$
-
-vì hàng nào cũng có $1+1+1=1$. Mọi thứ của tuần này đều dùng được ở đó: bao tuyến tính, không gian con, hai căn phòng bí mật, và cả chàng thám tử với các phương trình. Có hai thứ phải để lại. Ở xứ ấy không có độ dài và góc, và không ai chia đôi được cái gì, vì $2=1+1=0$.
-
-## Thử tại nhà: đồng xu bị lật
-
-Nhờ một người bạn xếp chín đồng xu thành ba hàng, mỗi hàng ba đồng, sấp ngửa tùy ý. "Thế này dễ quá," bạn nói, rồi bạn thêm vào mỗi hàng một đồng thứ tư, và thêm một hàng thứ tư ở dưới cùng. Những đồng này thì bạn không xếp bừa. Hàng nào và cột nào cũng phải có số mặt ngửa là số chẵn. Bây giờ quay mặt đi. Người kia lật một đồng, đồng nào cũng được. Bạn quay lại nhìn, và chỉ đúng đồng ấy.
-
-![Hình 5. Mười sáu đồng xu, một đồng đã bị lật. Một hàng và một cột có số mặt ngửa lẻ, và chúng cắt nhau ở thủ phạm.](figs/5-coins.svg)
-
-Bạn chỉ cần tìm hàng có số mặt ngửa lẻ và cột có số mặt ngửa lẻ. Máy tính canh giữ các bức điện của nó cũng theo kiểu ấy. Muốn gửi 1011 thì nó gửi 10111, và chữ số cuối làm cho số các số một thành chẵn. Nếu dọc đường một chữ số bị hỏng thì tổng là 1 chứ không còn là 0. Khi ấy bên nhận biết *là* có gì đó sai. Có thêm hàng và cột thì còn biết sai *ở đâu*. Và vì xứ này chỉ có hai số, nên biết luôn số đúng là số nào.
-
-## Câu đố
-
-1. Cổng và tòa thị chính sáng, hiệu bánh mì và thư viện tối. Bạn bấm những công tắc nào?
-2. Ở một làng khác, mỗi công tắc đổi phía của nó và chỉ phía *kế tiếp* theo vòng quanh quảng trường. Từ bóng tối, có làm cả bốn phía sáng được không? Còn từ lúc có đúng một phía sáng?
-3. Trên một chiếc đồng hồ chỉ có bốn giờ, 2 cộng 2 bằng 0. Vì sao không thể lấy các số 0, 1, 2, 3 của đồng hồ này làm một trường?
-
-::: answers
-**1.** Cổng và tòa thị chính, mỗi cái một lần. Công tắc cổng đổi phía thị chính, cổng và bánh mì. Công tắc thị chính đổi phía thư viện, thị chính và cổng. Vậy hai phía đang sáng bị đổi hai lần, còn hai phía đang tối bị đổi một lần. **2.** Từ bóng tối thì được, bằng công tắc thứ nhất và công tắc thứ ba. Từ một phía sáng thì không. Ở đó mỗi lần bấm đổi hai phía, nên số phía sáng tăng hai, giảm hai, hoặc giữ nguyên. Nó cứ lẻ mãi, mà bốn là số chẵn. **3.** Vì không chia được cho 2. Ở đó hai lần 0, 1, 2, 3 là 0, 2, 0, 2, không bao giờ ra 1. Một chiếc đồng hồ cho ta một trường đúng vào lúc số giờ của nó là số nguyên tố.
+::: {.answers}
+**Lời giải.** 1. Không. Phải chia được $1$ cho $2$, nhưng trên đồng hồ này hai lần $0,1,2,3$ là $0,2,0,2$, không bao giờ là $1$. 2. Nhóm 1 đọc được $1,0,1,0$, có hai chữ số $1$, chẵn. Nhóm 2 đọc được $0,0,1,0$, có một chữ số $1$, lẻ. Nhóm 4 đọc được $0,1,1,0$, lại chẵn. Vậy chỗ $2$ sai, và dãy gửi đi là $1100110$. Vết mực rơi đúng vào một chữ số kiểm tra, còn bốn chữ số ở các chỗ $3,5,6,7$ là $0110$. 3. Không. Thiếu vector-không, và tổng của hai dãy lẻ là một dãy chẵn.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một người thợ điện tỉnh táo chẳng ai mắc dây quảng trường kiểu ấy, và cũng không ai tìm ra người đó là ai. Nhưng bản thân những công tắc thì có thật. Nếu cầu thang nhà bạn có một ngọn đèn với một công tắc ở dưới và một công tắc ở trên, thì bạn đã sống trong $\mathbb{F}_2$ từ lâu rồi. Bấm ở đâu thì đèn cũng đổi, và bấm hai lần là không gì cả. Dân làng trong truyện cũng hơi xui. Nếu lúc nào cũng bấm một phía tối mà không nhìn kỹ là phía nào, thì hết lần này đến lần khác sẽ chỉ còn một phía sáng, và khi ấy cứ ba lần thì có một lần trúng. Trong một giờ thì đáng lẽ phải xong. Trong truyện thì không bắt buộc.
+**Sáng thứ hai không có gì để nộp.** Năm 1947, Richard Hamming giao cho máy tính ở Bell Labs một bài toán chạy qua cuối tuần. Đồng nghiệp đang cần kết quả, nhưng đến thứ hai ông phát hiện máy đã tính sai ngay từ đoạn đầu, và ông không có gì để đưa cho họ. Máy thêm vào mỗi khối một chữ số để tổng các chữ số của khối là chẵn, nhờ vậy nhận ra được lỗi. Hamming nghĩ, nếu máy biết là có lỗi thì hẳn cũng phải biết được lỗi ở đâu. Bài báo của ông về các mã phát hiện và sửa lỗi ra mắt tháng 4 năm 1950. Những mã như mã bảy chỗ trong truyện này được gọi là mã Hamming.
 
-## Trên bến tàu
-
-Gần nửa đêm, Oliver rửa cốc nước chanh ngay dưới sông, vì cốc nhiều quá, chậu không chứa hết. Alice thì đếm. Từ dưới này nhìn thấy tất cả các ngọn đèn, nhỏ xíu và sát vào nhau.
-
-"Một trăm linh một," cô nói.
-
-"Một trăm."
-
-"Anh đếm thử đi."
-
-Cậu đếm. Ngọn cuối cùng nằm hơi tách ra, và nó không ở trên quảng trường. Nó còn không ở bên này sông. Nó cháy ở bên kia, thấp gần mặt nước, trên bờ xa, nơi đã tối suốt từ tuần đầu của mùa hè. Nó không nhấp nháy. Nó chỉ cháy, khoảng nấc ba, như một ngọn đèn cũng thuộc về lễ hội.
-
-Giáo sư nhìn nó rất lâu, rồi ông lau kính, tuy kính đang sạch.
-
-::: verse
-| Một lần bấm, sáng đèn lên,
-| hai lần thì lại như quên chưa nào.
-| Trước sau đảo lộn chẳng sao,
-| đếm riêng số lẻ, bấm vào, hội vui.
-:::
-
-Rồi trên lối đi có tiếng gì leng keng. Đó là bác William. Bác đã tháo tấm sắt ra, vì muốn xem ai mà lại đi đóng cái thứ như thế. Đằng sau chẳng có gì, ngoài những sợi dây ngay ngắn và một cái móc. Trên móc treo cái thứ mà bây giờ bác đang vác trên vai, một cái vòng to bằng đai thùng rượu, và trên vòng là chìa khóa. Nhiều quá mức, và cái nào cũng đỏ quạch vì gỉ.
-
-"Của cô à?" bác hỏi cô Clara. Cô lắc đầu. Bác hỏi hết mọi người. Rồi ông Edmund, lúc ấy vừa bưng một khay bánh đến, đặt khay xuống bậc thềm. Bác cầm một cái chìa giữa hai ngón tay, xoay qua xoay lại.
-
-"Tôi biết chúng thuộc về đâu," bác nói.
-
-"Đâu ạ?" Oliver hỏi.
-
-"Khắp nơi," ông Edmund nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Thứ Hai không có gì để báo cáo**
-
-Năm 1947, Richard Hamming giao cho máy tính ở Bell Labs một bài toán để nó làm suốt cuối tuần. Thứ Hai các đồng nghiệp cần kết quả, mà ông không có gì để báo cáo, vì ngay từ đầu phép tính đã có một lỗi. Loại lỗi ấy thì máy nhận ra được. Nó thêm vào mỗi khối một chữ số, sao cho số các số một là chẵn, y như bạn làm với những đồng xu. Nếu máy đã biết là có lỗi, Hamming nghĩ, thì nó cũng phải biết được lỗi nằm ở đâu. Ông thêm nhiều phép kiểm tra như thế nữa, cho đến khi chúng chỉ đúng vào chữ số sai. Ở xứ sở chỉ có hai số, khi ấy ta biết luôn chữ số đúng.
-
-*Nguồn: "Richard Wesley Hamming", MacTutor.*
-:::
-
-::: card
-**Người ấy là ai? · Người đi xe đạp một bánh**
-
-Claude Shannon viết luận văn thạc sĩ ở Học viện Công nghệ Massachusetts về những cái công tắc. Ông chỉ ra rằng ta tính toán được với chúng, bằng đại số của George Boole. Thế là việc mắc dây cho một hệ thống lớn trở thành một phép tính trên giấy. Về sau ông làm ở Bell Labs. Ban ngày ông thích ở một mình, và cửa phòng ông thường đóng. Ban đêm ông đạp xe một bánh dọc các hành lang, và nhiều năm sau, khi trở lại học viện, thỉnh thoảng ông còn vừa đi vừa tung hứng. Ông cũng từng làm một cây gậy nhảy có gắn động cơ.
-
-*Nguồn: "Claude Elwood Shannon", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 5.1, *Ba chiếc chìa, thừa một chiếc*. Sáng thứ Hai không cánh cửa nào trong làng mở được, và ông Edmund đặt cái vòng lên quầy.
-
-**Quay lại:** 4.1, *Những điều luật của một thế giới*. Trên cửa của chương ấy có bốn dòng thơ. Bây giờ bạn biết chúng được vạch ở đâu.
-
-**Bưu thiếp từ ga A6** (Đại số): *"Oliver thân mến, chúng tôi cũng làm việc mà không có nửa. Mũi tên ở đây chỉ bán nguyên chiếc. Có ông khách xoay mũi tên hai lần, và trong tay chẳng còn gì. Ông ấy khiếu nại, ông ấy đúng, mà chúng tôi cũng đúng. Edmund & Sons, chi nhánh Xưởng Mũi Tên."*
-
-**Bưu thiếp từ ga F8** (Nền tảng): *"Bà Linnet thân mến, ở chỗ chúng tôi có hai nước giữ y hệt những luật như nhau, và nhân viên hải quan không phân biệt được. Vậy mà chúng vẫn không phải là một nước. Chúng tôi cũng có một mẩu giấy ghi chuyện đó. Edmund & Sons, chi nhánh Song Sinh."*
-
-**Trong Math3 Handbook:** A1, mục 4.7, định nghĩa `def:field`, ví dụ `ex:parity-code`, thuật toán `alg:hamming`, cùng lời cảnh báo `pit:division-by-two`.
-:::
+*Nguồn: "Richard Wesley Hamming", MacTutor History of Mathematics Archive, Đại học St Andrews.*
