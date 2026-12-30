@@ -21,7 +21,7 @@ It took them the whole morning, and they used up most of the thirteenth. In the 
 
 A machine that turns leaves each length and each right angle as it was. The letter $\Sigma$ is a capital sigma, because the lengths on its two dials are the singular values.
 
-![Figure 1. The three machines on wheels, set for the lunch machine 3 0 / 4 5. What you put in on the left comes out on the right.](figs/01-en.svg)
+![Figure 1. The three machines on wheels, set for the lunch machine $\begin{pmatrix}3&0\\4&5\end{pmatrix}$. What you put in on the left comes out on the right.](figs/01-en.svg)
 
 Here is the plan. A turn to the left means against the hands of the clock, and a turn to the right means with them. The special cross of the lunch machine stands at a slant of $45$ degrees when it goes in. The stretching machine is too simple for that. It can only take hold of something that lies along the floor or stands upright. So the first machine must turn the cross back, by $45$ degrees to the right, until one arm lies flat and the other stands up. Now the second machine pulls the flat arm to $6.71$ and the upright arm to $2.24$. The last machine turns both arms to where they belong. The long arm lies flat and must point one step along and three steps up, to $(1,3)$. For this it needs a turn of $71.6$ degrees to the left.
 
@@ -89,14 +89,14 @@ Now the orders could come. The tailor got the machine that leans to the right. I
 
 | Plate | First turn, to the right | Stretch | Last turn, to the left |
 |---|---:|---:|---:|
-| 3 0 / 4 5 | 45° | 6.71 and 2.24 | 71.6° |
-| 1 2 / 0 1 | 67.5° | 2.41 and 0.41 | 22.5° |
-| 0 −1 / 1 0 | 0° | 1 and 1 | 90° |
-| 2 0 / 0 0 | 0° | 2 and 0 | 0° |
+| $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ | 45° | 6.71 and 2.24 | 71.6° |
+| $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | 67.5° | 2.41 and 0.41 | 22.5° |
+| $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | 0° | 1 and 1 | 90° |
+| $\begin{pmatrix}2&0\\0&0\end{pmatrix}$ | 0° | 2 and 0 | 0° |
 
-For the machine 0 −1 / 1 0, which is a quarter turn, Oliver found $20$ degrees to the right and then $110$ degrees to the left. That is correct as well. If the two stretches are equal, every cross stays a cross, and you may choose. The two lengths have no such freedom. They are always the same, whoever does the work.
+For the machine $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, which is a quarter turn, Oliver found $20$ degrees to the right and then $110$ degrees to the left. That is correct as well. If the two stretches are equal, every cross stays a cross, and you may choose. The two lengths have no such freedom. They are always the same, whoever does the work.
 
-A customer from the post office wanted 0 1 / 1 0, which lays every letter on its face. No turn does this. So the turning machines got a lever on the side that turns things over, as a mirror does. It pulls nothing either, so from now on the word turn includes the mirror. The determinant of chapter 7 is negative if a machine turns figures over, and then the lever is needed once.
+A customer from the post office wanted $\begin{pmatrix}0&1\\1&0\end{pmatrix}$, which lays every letter on its face. No turn does this. So the turning machines got a lever on the side that turns things over, as a mirror does. It pulls nothing either, so from now on the word turn includes the mirror. The determinant of chapter 7 is negative if a machine turns figures over, and then the lever is needed once.
 
 ## The sculptor's plate
 
@@ -120,9 +120,9 @@ The height is $0$ for every arrow, so the row of zeros in $\Sigma$ and the third
 
 ## What the professor knew already
 
-"But we have taken machines apart before," said Oliver. That was in chapter 8, with eigenvectors, and he was right. There a machine is written as $A=PDP^{-1}$, and the arrows in $P$ serve for the way in and for the way out. This is excellent if a machine has to work a hundred times, because the way out and the next way in cancel each other. But the arrows in $P$ can be crooked, and some machines, such as 1 2 / 0 1, do not have enough of them. The three machines need two crosses, and for that price they have right angles and never refuse a plate.
+"But we have taken machines apart before," said Oliver. That was in chapter 8, with eigenvectors, and he was right. There a machine is written as $A=PDP^{-1}$, and the arrows in $P$ serve for the way in and for the way out. This is excellent if a machine has to work a hundred times, because the way out and the next way in cancel each other. But the arrows in $P$ can be crooked, and some machines, such as $\begin{pmatrix}1&2\\0&1\end{pmatrix}$, do not have enough of them. The three machines need two crosses, and for that price they have right angles and never refuse a plate.
 
-One warning is for people who let a computer do it. Take the plate 1 1 / 0 0.00001 and a calculator that keeps eight digits after the point. In $A^{\mathsf T}A$ stands the number $1+0.0000000001$, and the calculator writes $1$. Then the second singular value comes out as $0$, although it is about $0.000007$. The number itself would have fitted into the calculator, but its square is too small. Good programs therefore find the two crosses without computing $A^{\mathsf T}A$ first. For paper and pencil it is the right way.
+One warning is for people who let a computer do it. Take the plate $\begin{pmatrix}1&1\\0&0.00001\end{pmatrix}$ and a calculator that keeps eight digits after the point. In $A^{\mathsf T}A$ stands the number $1+0.0000000001$, and the calculator writes $1$. Then the second singular value comes out as $0$, although it is about $0.000007$. The number itself would have fitted into the calculator, but its square is too small. Good programs therefore find the two crosses without computing $A^{\mathsf T}A$ first. For paper and pencil it is the right way.
 
 ## The road so far
 
@@ -180,12 +180,12 @@ The letter $I$ is the machine that changes nothing, and $U^{\mathsf T}U=I$ says 
 3. Somebody finds $\sigma_1=4$ and $\sigma_2=4$ for a machine with four numbers. What does the machine do to a drawing of a cat?
 
 ::: {.answers}
-**Answers.** 1. The arrow $(1,0)$ becomes $(3,0)$ and then $(0,3)$. The arrow $(0,1)$ becomes $(0,2)$ and then $(-2,0)$. These are the columns, so the plate is 0 −2 / 3 0. 2. The rim has the right shape and size, but it lies in the wrong direction. The cat is stretched in the right way, and only the whole biscuit has to be turned. 3. It makes the drawing four times as wide and four times as high, and it may turn it or lay it on its face. The cat keeps its shape, because it is pulled equally in all directions.
+**Answers.** 1. The arrow $(1,0)$ becomes $(3,0)$ and then $(0,3)$. The arrow $(0,1)$ becomes $(0,2)$ and then $(-2,0)$. These are the columns, so the plate is $\begin{pmatrix}0&-2\\3&0\end{pmatrix}$. 2. The rim has the right shape and size, but it lies in the wrong direction. The cat is stretched in the right way, and only the whole biscuit has to be turned. 3. It makes the drawing four times as wide and four times as high, and it may turn it or lay it on its face. The cat keeps its shape, because it is pulled equally in all directions.
 :::
 
 ## History notes
 
-**A lesson for students.** Eugenio Beltrami published the first of these decompositions in 1873, in a journal for the students of the Italian universities. He wanted to encourage them to become familiar with bilinear forms. These are formulas such as $3xu+4yu+5yv$, and the numbers in them make up a table, here 3 0 / 4 5. He treated only square tables whose inverse exists and whose singular values are all different. In the next year Camille Jordan published his own work, which did not depend on Beltrami's and was more complete. So the three machines were discovered twice within two years.
+**A lesson for students.** Eugenio Beltrami published the first of these decompositions in 1873, in a journal for the students of the Italian universities. He wanted to encourage them to become familiar with bilinear forms. These are formulas such as $3xu+4yu+5yv$, and the numbers in them make up a table, here $\begin{pmatrix}3&0\\4&5\end{pmatrix}$. He treated only square tables whose inverse exists and whose singular values are all different. In the next year Camille Jordan published his own work, which did not depend on Beltrami's and was more complete. So the three machines were discovered twice within two years.
 
 *Source: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, pages 551 to 566.*
 

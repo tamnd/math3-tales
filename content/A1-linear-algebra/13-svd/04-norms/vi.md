@@ -7,7 +7,7 @@ Hội chợ làng năm nào cũng có giải cho củ cải dài nhất và lu�
 
 Hai bác đứng hai bên một chiếc bàn gỗ, không ai nhìn ai. Bác nông dân mang đến cỗ máy đã nuốt chiếc ô. Bác hàng xóm thì đánh bóng tấm biển trên máy mình đến mức soi vào cạo râu được. Đứng giữa là cô Eleanor. Ngày trước cô chơi dương cầm ở những phòng hòa nhạc lớn, đến giờ có ai đánh sai một nốt cách hai lần cửa đóng cô vẫn nghe ra. Nay cô làm chủ bút tờ báo của làng Mái Đỏ. Trên trang ba, cô đã chừa một dòng cho cỗ máy thắng giải, đủ chỗ cho một con số.
 
-Cô nhìn tấm biển bên này, nhìn tấm biển bên kia, rồi bật cười. Cả hai đều có một số 3, một số 4 và hai số 0. Máy của bác nông dân ghi 3 0 / 4 0, máy của bác hàng xóm ghi 0 3 / 4 0. Hai bác giận nhau cả tuần chỉ vì bốn con số giống hệt nhau.
+Cô nhìn tấm biển bên này, nhìn tấm biển bên kia, rồi bật cười. Cả hai đều có một số 3, một số 4 và hai số 0. Máy của bác nông dân ghi $\begin{pmatrix}3&0\\4&0\end{pmatrix}$, máy của bác hàng xóm ghi $\begin{pmatrix}0&3\\4&0\end{pmatrix}$. Hai bác giận nhau cả tuần chỉ vì bốn con số giống hệt nhau.
 
 ## Hai cỗ máy, bốn con số giống nhau
 
@@ -21,7 +21,7 @@ Thi bánh thì phải có ba giám khảo, nên thi máy cũng vậy. Ba giám k
 
 Oliver thích xem đồ vật bay. Cậu lấy những cái que dài $1$, đút vào máy theo mọi độ nghiêng nghĩ ra được, rồi ghi lại cái dài nhất chui ra. Máy của bác nông dân được $5$, máy của bác hàng xóm được $4$. Đó là giá trị kỳ dị lớn nhất. Con số cho biết một ma trận lớn cỡ nào gọi là **chuẩn**, và chuẩn của Oliver là **chuẩn toán tử**, còn gọi là chuẩn phổ. Ở máy của bác nông dân, không mũi tên nào dài ra quá gấp $5$. Ai đóng cái kệ ở phía sau máy thì biết phải đóng dài bao nhiêu.
 
-Giáo sư Abel không động đến máy. Ông bình phương mọi số trên tấm biển, cộng lại rồi khai căn, giống như khi tính độ dài một mũi tên. Được $\sqrt{9+16}=5$, và tấm biển kia cũng $5$. Đây là **chuẩn Frobenius**. Tính thế này chẳng cần chữ thập, cũng chẳng cần mặt số. Nhưng con số ấy không phải độ dài của thứ gì đi ra cả. Với máy 3 0 / 4 5, chuẩn này là $\sqrt{50}\approx7{,}07$, trong khi ta đã biết không mũi tên nào dài $1$ mà ra khỏi máy ấy lại dài hơn $6{,}71$.
+Giáo sư Abel không động đến máy. Ông bình phương mọi số trên tấm biển, cộng lại rồi khai căn, giống như khi tính độ dài một mũi tên. Được $\sqrt{9+16}=5$, và tấm biển kia cũng $5$. Đây là **chuẩn Frobenius**. Tính thế này chẳng cần chữ thập, cũng chẳng cần mặt số. Nhưng con số ấy không phải độ dài của thứ gì đi ra cả. Với máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$, chuẩn này là $\sqrt{50}\approx7{,}07$, trong khi ta đã biết không mũi tên nào dài $1$ mà ra khỏi máy ấy lại dài hơn $6{,}71$.
 
 Alice muốn biết gộp mọi hướng lại thì máy kéo được bao nhiêu, nên cô cộng các giá trị kỳ dị. Được $5+0$ và $4+3$. Tổng này là **chuẩn hạt nhân**. Hai máy có cùng chuẩn Frobenius, nhưng máy thứ nhất dồn hết sức vào một hướng, cộng lại là thấy ngay. Thử bình phương tổng ấy: $(\sigma_1+\sigma_2)^2$ bằng $\sigma_1^2+\sigma_2^2$ cộng thêm $2\sigma_1\sigma_2$. Với bác nông dân là $25+0$, với bác hàng xóm là $25+24=49$. Phần cộng thêm chỉ bằng $0$ khi một trong hai lực kéo bằng $0$. Vì vậy, trong những máy có cùng chuẩn Frobenius, tổng nhỏ nhất thuộc về những máy chỉ có một nhạc công.
 
@@ -37,7 +37,7 @@ Với cỗ máy nào cũng vậy, số của Oliver nhỏ nhất, số của Ali
 
 Nhưng giáo sư chỉ nhìn tấm biển, sao con số của ông lại dính dáng đến giá trị kỳ dị? Đó là vì phép xoay không làm con số ấy thay đổi. Xoay cả cỗ máy thì các số trên biển khác đi, nhưng mỗi cột là một mũi tên, mà xoay thì mũi tên vẫn dài như cũ. Vậy tổng các bình phương giữ nguyên. Đó là phép xoay cuối. Với phép xoay đầu, hãy lật tấm biển qua đường chéo chính để hàng thành cột. Trên biển vẫn là bốn bình phương ấy, nhưng ba cỗ máy giờ đứng theo thứ tự ngược lại (chương 3), và phép xoay đầu đã thành phép xoay cuối. Vậy phép xoay này cũng không làm tổng thay đổi. Bỏ cả hai phép xoay đi thì chỉ còn máy giữa, mà trên biển máy giữa là hai giá trị kỳ dị. Do đó các bình phương trên tấm biển ban đầu cộng lại đúng bằng $\sigma_1^2+\sigma_2^2$.
 
-![Hình 3. Máy 3 0 / 4 5 trước và sau khi xoay. Các số khác đi, hai cột vẫn dài 5, và tổng các bình phương vẫn là 50.](figs/03-vi.svg)
+![Hình 3. Máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ trước và sau khi xoay. Các số khác đi, hai cột vẫn dài 5, và tổng các bình phương vẫn là 50.](figs/03-vi.svg)
 
 ::: {.verse}
 **Chấm giải**
@@ -56,7 +56,7 @@ Cô Eleanor có ba kết quả mà chỉ có một dòng báo. "Thế ai đúng?
 
 Cũng ở hội chợ, Oliver mở một quầy trò chơi. Khách đứng sau tấm rèm, lén cho một mũi tên vào máy. Cậu chỉ thấy cái đi ra. Rồi cậu đi theo đường quay về, như trong vụ chiếc ô, và nói khách đã cho vào mũi tên nào. Nói sai thì cậu mất một chiếc bánh gừng.
 
-Máy của cậu có tấm biển 10 0 / 0 0,1. Cô Eleanor cho vào $(1;0)$, và $(10;0)$ đi ra. Nhưng vạch nhỏ nhất trên thước của Oliver là $0{,}01$. Cậu đọc lệch một vạch, thành ra được $(10;0{,}01)$. Lệch $0{,}01$ so với độ dài $10$ là lệch một phần nghìn. Cậu chia số thứ nhất cho $10$, chia số thứ hai cho $0{,}1$, rồi dõng dạc tuyên bố $(1;0{,}1)$. Bây giờ độ lệch là $0{,}1$ so với độ dài $1$. Một phần nghìn đã thành một phần mười, và cô Eleanor nhăn mặt như thể vừa có ai ngồi phịch lên phím đàn.
+Máy của cậu có tấm biển $\begin{pmatrix}10&0\\0&0{,}1\end{pmatrix}$. Cô Eleanor cho vào $(1;0)$, và $(10;0)$ đi ra. Nhưng vạch nhỏ nhất trên thước của Oliver là $0{,}01$. Cậu đọc lệch một vạch, thành ra được $(10;0{,}01)$. Lệch $0{,}01$ so với độ dài $10$ là lệch một phần nghìn. Cậu chia số thứ nhất cho $10$, chia số thứ hai cho $0{,}1$, rồi dõng dạc tuyên bố $(1;0{,}1)$. Bây giờ độ lệch là $0{,}1$ so với độ dài $1$. Một phần nghìn đã thành một phần mười, và cô Eleanor nhăn mặt như thể vừa có ai ngồi phịch lên phím đàn.
 
 ![Hình 4. Lúc đi ra, độ lệch gần như không thấy. Trên đường về, so với mũi tên, độ lệch lớn lên một trăm lần. Trong hình, các độ lệch được vẽ to hơn thật, còn lại đều đúng tỉ lệ.](figs/04-vi.svg)
 
@@ -92,13 +92,13 @@ Ai định tính đường về thì nên nhìn $\kappa$ trước. Nếu $\kappa
 
 ## Số nhỏ thì không đáng sợ
 
-Từ đó Oliver nghi ngờ mọi thứ nhỏ bé. Có một cỗ máy ghi 0,1 0 / 0 0,1, làm mọi thứ nhỏ đi mười lần. Định thức chỉ có $0{,}01$, trông như sắp ép bẹp cái gì đó đến nơi. Nhưng máy kéo hai hướng đều như nhau, nên $\kappa=1$. Trên đường về, mũi tên dài ra mười lần, độ lệch cũng dài ra mười lần, nên tỉ số giữa chúng vẫn như cũ.
+Từ đó Oliver nghi ngờ mọi thứ nhỏ bé. Có một cỗ máy ghi $\begin{pmatrix}0{,}1&0\\0&0{,}1\end{pmatrix}$, làm mọi thứ nhỏ đi mười lần. Định thức chỉ có $0{,}01$, trông như sắp ép bẹp cái gì đó đến nơi. Nhưng máy kéo hai hướng đều như nhau, nên $\kappa=1$. Trên đường về, mũi tên dài ra mười lần, độ lệch cũng dài ra mười lần, nên tỉ số giữa chúng vẫn như cũ.
 
 Ngược lại, máy ở quầy đoán có định thức $10\cdot0{,}1=1$, trông rất yên tâm. Định thức chỉ cho biết diện tích thay đổi ra sao, và ở đó một lực kéo lớn có thể che mất một lực kéo nhỏ. Bảng số chia một trăm con số cho mười có định thức với $99$ chữ số $0$ đứng sau dấu phẩy rồi mới đến chữ số $1$, thế mà vẫn vô hại.
 
 ![Hình 6. Định thức nhỏ mà κ = 1, định thức bằng 1 mà κ = 100. Cỗ máy thứ hai mới đáng ngại.](figs/06-vi.svg)
 
-Còn một cách nữa để thấy mối nguy. Ở máy trong quầy đoán, chỉ cần đổi số $0{,}1$ đi $0{,}1$ là tấm biển thành 10 0 / 0 0, một cỗ máy ép bẹp mọi thứ. So với lực kéo $10$, đó chỉ là thay đổi một phần trăm, và một phần trăm chính là $1/\kappa$.
+Còn một cách nữa để thấy mối nguy. Ở máy trong quầy đoán, chỉ cần đổi số $0{,}1$ đi $0{,}1$ là tấm biển thành $\begin{pmatrix}10&0\\0&0\end{pmatrix}$, một cỗ máy ép bẹp mọi thứ. So với lực kéo $10$, đó chỉ là thay đổi một phần trăm, và một phần trăm chính là $1/\kappa$.
 
 ## Con đường đã đi
 
@@ -140,7 +140,7 @@ Hai vạch đứng là ký hiệu của độ dài hay độ lớn, chữ nhỏ 
 | Phép xoay | Hai cột vẫn dài 5 | Biết rằng chuẩn thuộc về cỗ máy, không thuộc về cách đặt giấy |
 | Số điều kiện | Bản nhạc vẫn nhỏ, nốt lệch vang to | Biết sai số tương đối lớn lên nhiều nhất bao nhiêu lần |
 | Định thức | Diện tích có một cạnh mảnh và một cạnh dài | Không dùng để báo nguy được |
-| Giá trị kỳ dị nhỏ nhất | Thay đổi biến tấm biển của Oliver thành 10 0 / 0 0 | Biết cỗ máy ép bẹp gần nhất còn cách bao xa |
+| Giá trị kỳ dị nhỏ nhất | Thay đổi biến tấm biển của Oliver thành $\begin{pmatrix}10&0\\0&0\end{pmatrix}$ | Biết cỗ máy ép bẹp gần nhất còn cách bao xa |
 
 ## Thử nghĩ xem
 
