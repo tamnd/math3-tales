@@ -8,7 +8,7 @@ QUICK = [(F(0), F(2), F(0), F(1)), (F(2), F(4), F(4), F(1))]
 
 
 def place(day, t):
-    for a, b, start, speed in reversed(day):
+    for a, _, start, speed in reversed(day):
         if t >= a:
             return start + speed * (t - a)
     raise ValueError(t)

@@ -60,7 +60,9 @@ if __name__ == '__main__':
     rest = [u for u in subsets(HOUSES) if u not in LIST]
     fit = [LIST | set(more) for more in chain.from_iterable(combinations(rest, k) for k in range(len(rest) + 1))]
     fit = [t for t in fit if topology(t, HOUSES)]
-    everything = [{frozenset(), frozenset(HOUSES), RED, BLUE_} | set(m) for m in chain.from_iterable(combinations([u for u in subsets(HOUSES) if u not in ({frozenset(), frozenset(HOUSES), RED, BLUE_})], k) for k in range(13))]
+    must = {frozenset(), frozenset(HOUSES), RED, BLUE_}
+    free = [u for u in subsets(HOUSES) if u not in must]
+    everything = [must | set(m) for m in chain.from_iterable(combinations(free, k) for k in range(13))]
     everything = [t for t in everything if topology(t, HOUSES)]
     assert len(fit) == len(everything) and all(LIST <= t for t in everything)
     print(len(fit), 'lists would do')

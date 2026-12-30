@@ -1,7 +1,7 @@
 """Pictures of tale 2.4: the dolls in one room, the box with eight compartments, a wire, squares, and a circle that is made straight."""
 from math import cos, pi, sin
 
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BOX, ROOMS, SHOWN, height, stamps
 
 TEXT = {

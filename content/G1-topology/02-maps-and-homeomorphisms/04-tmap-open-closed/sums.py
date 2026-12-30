@@ -46,8 +46,9 @@ if __name__ == '__main__':
     # squares of the numbers between -1 and 1: 0 is reached, 1 is not, and nothing is below 0
     line = [F(k, 100) for k in range(-99, 100)]
     assert min(x * x for x in line) == 0 and max(x * x for x in line) < 1
-    # These sets are infinite, so no program can go through them: that x -> x^2 is closed, that the projection of the plane is open, and that a continuous bijection is a homeomorphism
-    # exactly when it is open, are proved in the handbook, section 2.4 (prop:tmap-open-bijection and ex:tmap-projection).
+    # These sets are infinite, so no program can go through them: that x -> x^2 is closed, that the projection of the plane is open,
+    # and that a continuous bijection is a homeomorphism exactly when it is open,
+    # are proved in the handbook, section 2.4 (prop:tmap-open-bijection and ex:tmap-projection).
     # the smallest map with the stamps open and closed only: two points, first with {} and both, then with {}, {1} and both
     lamp = [set(), {1}, {0, 1}]
     dark = [set(), {0, 1}]

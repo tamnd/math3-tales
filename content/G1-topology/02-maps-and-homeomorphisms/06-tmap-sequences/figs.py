@@ -89,7 +89,7 @@ def candle(t, num):
     for m in range(4):
         s.line(mark(m), wall - 14, mark(m), wall, INK, 2)
         s.text(mark(m), wall - 22, m, size=15)
-    s.text(684, wall - 22, t['wallmarks'], at='end', size=14) if False else s.text(30, wall + 26, t['wall'], at='start', size=14)
+    s.text(30, wall + 26, t['wall'], at='start', size=14)
     s.line(110, line, 560, line, GREY, 2)
     s.text(110, line + 26, t['road1'], at='start', size=14)
     for d, colour in ((float(ant(1)), ORANGE), (float(ant(2)), ORANGE), (0, BLUE)):
@@ -106,9 +106,9 @@ def candle(t, num):
             s.text(x + 18, line + 24, t['sugar'], at='start', size=14)
     s.dot(c, flame, '#f0b030', 9)
     s.text(c + 18, flame + 6, t['candle'], at='start', size=14)
-    for a, b, x, words in ((wall, line, 640, '1'), (line, flame, 640, '1')):
-        s.arrow(x, (a + b) / 2, x, a + 2, GREY, 1.5)
-        s.arrow(x, (a + b) / 2, x, b - 2, GREY, 1.5)
+    for a, b in ((wall, line), (line, flame)):
+        s.arrow(640, (a + b) / 2, 640, a + 2, GREY, 1.5)
+        s.arrow(640, (a + b) / 2, 640, b - 2, GREY, 1.5)
     s.line(600, line, 660, line, GREY, 1.5)
     s.line(600, flame, 660, flame, GREY, 1.5)
     return s
