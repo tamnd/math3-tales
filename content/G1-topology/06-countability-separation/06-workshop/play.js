@@ -44,7 +44,7 @@ Tales.start('three-houses', (box, lang) => {
     if (hole) {
       const [u, v, w, common] = hole;
       say.textContent = vi
-        ? `Danh sách chưa đứng vững: ${name(u)} và ${name(v)} là khu mở, nên ${common ? 'phần chung' : 'hợp'} ${name(w)} cũng phải mở.`
+        ? `Danh sách chưa hợp lệ: ${name(u)} và ${name(v)} là khu mở, nên ${common ? 'phần chung' : 'hợp'} ${name(w)} cũng phải mở.`
         : `The list does not hold together: ${name(u)} and ${name(v)} are open, so ${common ? 'their common part' : 'their union'} ${name(w)} must be open too.`;
       return;
     }

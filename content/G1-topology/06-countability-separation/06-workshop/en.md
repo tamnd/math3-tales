@@ -3,11 +3,11 @@ title: Three Matchboxes and a Pencil
 form: 2
 ---
 
-On Monday the towns went home, each on its own cart, and only number 2 was left on its pedestal, because it weighed almost nothing.
+On Monday the towns went home, each on its own cart, and only number 2 was left on its pedestal. It was so small that the carter had overlooked it.
 
 Edmund swept the sorting hall. Alice took three empty matchboxes out of the paper basket, drew a door on each, and wrote $a$, $b$ and $c$ over the doors. Oliver was at once in favour of founding a town. Professor Abel sat down on the free cart and asked what it was going to be good for, and they told him that they would know that afterwards.
 
-You can do everything on this page yourself. It takes three matchboxes, nine dried beans, a card, squared paper and a pencil.
+You can do everything on this page yourself. It takes three matchboxes, nine dried beans, a card, scissors, squared paper, a pencil and a coloured one.
 
 ## The laboratory
 
@@ -15,13 +15,15 @@ You can do everything on this page yourself. It takes three matchboxes, nine dri
 
 A town is its houses and a list of its open districts. Nobody and everybody are always on the list. There are six other groups of houses: $\{a\}$, $\{b\}$, $\{c\}$, $\{a,b\}$, $\{a,c\}$ and $\{b,c\}$. For each of them you may say yes or no. But the list must hold together: if two districts are on it, then what they have together is on it, and so is what they have in common.
 
-The goal: **climb as high as you can on the ladder with as few open districts as you can.** Before you begin, guess three things. How many extra districts does $T_0$ need? How many does $T_1$ need? And can you build a town that stops exactly on $T_1$?
+The goal: **climb as high as you can on the ladder with as few open districts as you can.** Before you begin, guess three things. How many extra districts does $T_0$ need? How many does $T_1$ need? And can you build a town that stops exactly on $T_1$? Write your guesses down.
 
 ::: {.play #three-houses}
 ![Figure 1. A town with three houses. Each row is an open district, and a filled circle is a house in it. This town is T0, and it has one district more than it needs for that.](figs/01-en.svg)
 
 On paper: draw three circles for each district and fill those that belong to it. Take two districts and check what they have together and in common. Then go up the ladder and ask of each two houses whether a district holds one and not the other.
 :::
+
+Stop here until you have tried a few towns. What follows gives the answers away.
 
 There are $2^6=64$ ways to answer yes or no six times. Only $29$ of them hold together. If you do not care which matchbox is called $a$, there are nine kinds of town.
 
@@ -51,19 +53,19 @@ Put the corner of the card with the two coloured edges on bean 5, with the rest 
 |---|---|---|
 | falling | lower left corner | 5 |
 | rising | lower left corner | 5, 6, 7 |
-| falling | lower right corner, with this corner's two edges coloured | 3, 4, 5 |
+| falling | lower right corner, after a quarter turn of the card, so that the coloured edges meet there | 3, 4, 5 |
 
 ![Figure 2. The card on the falling line, on the rising line, and with another corner on the bean. The solid edges belong to the card, the dashed ones do not. Filled beans are on the card.](figs/02-en.svg)
 
 On the falling line, each bean has a place for the card where it is the only bean. Try it with bean 1 and bean 9 too. Now let somebody paint some of the beans black, in any way he likes. Each black bean can have a card that touches no white one.
 
-So where is the quarrel for which there is no fence? Not here. With nine beans, cut small cards of half a square, one for each bean. No two of them meet, and every painting has its fence. The trouble of tale 6.4 needs as many beans as there are real numbers, and no kitchen has them. Your table can show you why each bean is alone. That some painting has no fence comes from counting the notes.
+So where is the quarrel for which there is no fence? Not here. With nine beans, cut small cards of half a square, one for each bean. No two of them meet, and every painting has its fence. The trouble of tale 6.4 needs as many beans as there are real numbers, and no kitchen has them. Your table can show you why each bean is alone. That some painting has no fence comes from counting the notes, as Edmund had to do.
 
 ### Third experiment: Oliver's fence, once more
 
-The road is $y=0$ and the canal is $y=\frac1x$, from mile $1$ on. At mile $x$ the gap between them is $\frac1x$ miles. Oliver still wants two strips of one width.
+The road is $y=0$ and the canal is $y=\frac1x$, from mile $1$ on. At mile $x$ the gap between them is $\frac1x$ miles. We measure the gap and the strips straight up, from the road to the canal. Oliver still wants two strips of one width.
 
-The goal: **choose a width so that the two strips do not meet at any mile up to 1000.** Then read what the play tells you.
+The goal: **choose a width so that the two strips do not meet at any mile up to 1000.** On the screen, the play tells you where they meet. On paper, the table below does.
 
 ::: {.play #two-fences}
 ![Figure 3. The gap at mile 20, seen through a glass that always makes the gap equally tall. Two strips of width 0.04 need more room than there is.](figs/03-en.svg)
@@ -75,18 +77,20 @@ On paper: two strips of width $w$ need $2w$ miles, and the gap at mile $x$ is $\
 |---|---:|---:|---:|---:|
 | The strips meet after mile | 2.5 | 12.5 | 50 | 1000 |
 
-With $0.0005$ you have reached the goal, and at mile $1001$ the strips meet all the same. The slider ends there, and the road does not. Now press the other button: each side takes a third of the gap, wherever it stands. Then a third is always left in the middle, at mile $20$ and at mile $20$ million. The width of this fence is no number any more. It is a rule that gives each mile its own number.
+With $0.0005$ you have reached the goal, and at mile $1001$ the strips meet all the same. (The slider on the screen ends there. The road goes on.) Now let each side take a third of the gap, wherever it stands. On the screen, there is a button for this. Then a third is always left in the middle, at mile $20$ and at mile $20$ million. The width of this fence is no number any more. It is a rule that gives each mile its own number.
 
 ## Puzzles
+
+The last three are harder, and each of them has a hint.
 
 1. In Fog Street with one plate, Alfred has a district of his own and Wilfred has not. The postman stands at Alfred's door and does not move. To whom does his walk $A,A,A,\ldots$ converge?
 2. A letter goes to the house $\sqrt3=1.73205\ldots$ on Long Street, with the district $V=(1.73,\ 1.74)$. Find a page with fractions as ends that holds the house and stays inside $V$. Which is the first district $\left(\sqrt3-\frac1n,\ \sqrt3+\frac1n\right)$ on the house's own list that will do?
 3. A letter without a sender says: *Each of us has a list, a list of lamps is enough for us, and we are not compact.* Which of the twelve towns may have written it? Which two questions from the card will settle it?
 4. The trombonist cannot be parted from the whole guild of the sleepers at $1,\frac12,\frac13,\ldots$ Can he be parted from the first hundred of them?
 5. A town with five houses is $T_1$. How many open districts has it?
-6. The town of the two clocks is not normal. Is the falling line $L$, taken as a town of its own, normal? Does that contradict what the chapter says about parts?
-7. The last man of the long queue would like a visit. Show that he is in the closure of all the others, and that no walk past the others converges to him.
-8. Take a town $X$, and in the product $X\times X$ the set $D$ of all pairs $(x,x)$. Show that $X$ is Hausdorff exactly when $D$ is closed.
+6. The town of the two clocks is not normal. Is the falling line $L$, taken as a town of its own, normal? Does that contradict what the chapter says about parts? (Hint: which groups of pairs are open on $L$?)
+7. The last man of the long queue would like a visit. Show that he is in the closure of all the others, and that no walk past the others converges to him. (Hint: a walk visits only a list of people. Who stands behind them all?)
+8. Take a town $X$, and in the product $X\times X$ the set $D$ of all pairs $(x,x)$. Show that $X$ is Hausdorff exactly when $D$ is closed. (Hint: what does it mean for a stamp $U\times V$ that it holds no pair of $D$?)
 
 ::: {.answers}
 
@@ -97,7 +101,7 @@ With $0.0005$ you have reached the goal, and at mile $1001$ the strips meet all 
 5. $2^5=32$, which is all groups of houses. In a $T_1$ town each single house is closed. The union of finitely many closed sets is closed, so with five houses each group is closed. The others of each group are then open, and these are again all groups.
 6. Yes. On $L$ each pair alone is open, so each group is open, and two groups without a common point are their own fence. There is no contradiction. A closed part of a normal town is normal, but a normal part does not make the whole town normal.
 7. Each open district around him holds a stretch in front of him, beginning behind some person. That person has somebody directly behind him who is not the last man, so there is somebody else in the stretch. Now take a walk past the others. It visits a list of people, and in this queue some person $p$, not the last, stands behind all of them. The district of everybody behind $p$ holds the last man, and the walk never enters it.
-8. Suppose that $X$ is Hausdorff and $x\neq y$. Take $U$ around $x$ and $V$ around $y$ that do not meet. The stamp $U\times V$ holds $(x,y)$ and no pair of the form $(z,z)$. So each pair outside $D$ has room outside $D$, and $D$ is closed. Now suppose that $D$ is closed and $x\neq y$. Then $(x,y)$ has a stamp $U\times V$ without pairs of $D$. If some $z$ were in both $U$ and $V$, then $(z,z)$ would be in the stamp. So $U$ and $V$ do not meet.
+8. Suppose that $X$ is Hausdorff and $x\neq y$. Take $U$ around $x$ and $V$ around $y$ that do not meet. The stamp $U\times V$ holds $(x,y)$ and no pair of the form $(z,z)$. So each pair outside $D$ has a stamp that stays outside $D$, and $D$ is closed. Now suppose that $D$ is closed and $x\neq y$. Then $(x,y)$ has a stamp $U\times V$ without pairs of $D$. If some $z$ were in both $U$ and $V$, then $(z,z)$ would be in the stamp. So $U$ and $V$ do not meet.
 :::
 
 ## The notebook of the chapter
@@ -118,12 +122,12 @@ Alice had brought two sheets for her notes, one for "how many districts" and one
 | The book is thin, the carts are gone,
 |     The brick lies on the shelf.
 | The queue goes on, and on, and on.
-|     The last man's by himself.
+|     The last man counts himself.
 |
 | The smiths may hammer, if they must,
 |     The others watch the skies.
-| There is a fence that both can trust,
-|     Of no one single size.
+| There is a fence that both can trust:
+|     Each mile has its own size.
 |
 | And if your claim looks trim and neat,
 |     First send it out by post
