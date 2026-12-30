@@ -132,7 +132,7 @@ Còn nếu một bức tường cần đến vô hạn họa sĩ thì sao? Khi �
 | Mà nên một dải nước mây liền dòng.
 :::
 
-Tối Chủ nhật, cả khách sạn khiêu vũ bên ba mươi sáu mét nước. Chỉ một vị khách không nhảy. Ông Edmund, trưởng bưu cục Topolia, đứng trước dòng sông với một lá thư trong tay, hết nhìn thư lại nhìn tường. Phong bì không ghi tên phố, cũng không ghi số nhà. Ở chỗ đáng lẽ là địa chỉ, ai đó đã tô ba ô vuông nhỏ, một ô xám đậm, một ô xám vừa, một ô xám nhạt. Một bức tranh có nói được ngôi nhà nằm ở đâu không?
+Tối Chủ nhật, cả khách sạn khiêu vũ bên ba mươi sáu mét nước. Chỉ một vị khách không nhảy. Ông Edmund, trưởng bưu cục Topolia, đứng trước dòng sông với một lá thư trong tay, hết nhìn thư lại nhìn tường. Phong bì không ghi tên phố, cũng không ghi số nhà. Ở chỗ đáng lẽ là địa chỉ, ai đó đã tô ba ô vuông nhỏ, một ô đen, một ô xám vừa, một ô trắng. Một bức tranh có nói được ngôi nhà nằm ở đâu không?
 
 ## Bí mật toán học
 

@@ -138,7 +138,7 @@ And if a wall needs infinitely many painters? Then a sum of infinitely many shar
 | We did the wall, my friend.
 :::
 
-On Sunday evening the hotel danced along thirty-six metres of water. Only one guest did not dance. Edmund, the postmaster of Topolia, stood in front of the river with a letter in his hand and looked from the letter to the wall and back. The envelope had no street on it and no number. Where the address should be, somebody had painted three small squares, a dark grey, a middle grey and a pale one. Can a painting say where a house is?
+On Sunday evening the hotel danced along thirty-six metres of water. Only one guest did not dance. Edmund, the postmaster of Topolia, stood in front of the river with a letter in his hand and looked from the letter to the wall and back. The envelope had no street on it and no number. Where the address should be, somebody had painted three small squares, one black, one middle grey and one white. Can a painting say where a house is?
 
 ## The mathematical secret
 
