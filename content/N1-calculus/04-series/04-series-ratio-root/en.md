@@ -1,256 +1,184 @@
 ---
-title: Each a Part of the Last
+title: Each Item a Part of the Last
+form: 2
+quote: "On the thirtieth day I got a billionth of a coin. I have framed it."
+by: "One of the thirty masons of that day"
 ---
 
-::: sofar
-**The story so far.** The shepherd has sealed the contract. Whatever the stones cost, they will never cost more than 112 crowns. Thirty of the ninety stones lie on the end of the old bridge, and on Saturday at noon the hay wagon comes. But in the night a warm wind has brought fog, and the fog has frozen on the pile. Dolsemm has slid down it from top to bottom. Now nobody may go up without nails under his boots.
+On the first day one mason came, on the second there were two, on the third three, and on the fourth Dolsemm stopped learning their names. The river was rising against her bridge, and she wanted one helper more each day. But she also wanted the wages to stay small. So on day $n$ each of the $n$ masons was to get $\frac1{2^n}$ of a coin, that is, one coin halved $n$ times.
+
+The first mason got $\frac12$. On the second day there were two quarters, and that is $\frac12$ again. On the third day it was three eighths. The masons counted their pay and then counted themselves. Alice held the cash box, and Oliver looked along the road, where more and more of them were coming.
+
+![Figure 1. What each day costs. Each small box is the wage of one mason.](figs/01-en.svg)
+
+If more people have to be paid each day, and there is no last day, can the bill have a total?
+
+## The wage halves, the crowd grows
+
+"More people each day, so no end of money," said Oliver. Alice looked into the cash box, where much had gone on the first days and little after that. She asked a new question. She did not ask how large a day was. She asked what part it was of the day before.
+
+| Day | Masons | Wage of each | Cost of the day | Part of the day before, about |
+|---:|---:|---:|---:|---:|
+| 1 | 1 | 1/2 | 0.5 | |
+| 2 | 2 | 1/4 | 0.5 | 1.000 |
+| 3 | 3 | 1/8 | 0.375 | 0.750 |
+| 4 | 4 | 1/16 | 0.25 | 0.667 |
+| 5 | 5 | 1/32 | 0.15625 | 0.625 |
+
+Why do the parts become smaller? From day $n$ to day $n+1$ the wage halves, and the number of masons grows from $n$ to $n+1$. So the cost is multiplied by $\frac12\cdot\frac{n+1}n$. One mason more is a great deal when there are two. It is almost nothing when there are a thousand. So this factor goes to $\frac12$.
+
+This factor is called the **ratio** of two neighbouring items. For items $a_1,a_2,a_3,\ldots$ it is $\frac{a_{n+1}}{a_n}$.
+
+## The bill brings its own neighbour
+
+In the village one finds out about a bill by laying it beside another one that has a total. Nobody had a bill like this. But now look at the ratios from day $4$ on. They are $\frac23$ or less, and they only go down. Day $3$ costs $\frac38$. So day $4$ costs at most $\frac23$ of that, day $5$ at most $\frac23$ of day $4$, and so on. Then the whole bill from day $3$ on is at most
+
+$$\frac38\Bigl(1+\frac23+\frac49+\frac8{27}+\cdots\Bigr)=\frac38\cdot\frac1{1-\frac23}=\frac98 .$$
+
+The brackets hold a geometric series, where each term is the one before times a fixed number, here $\frac23$. We know the sum of such a series. The days $1$ and $2$ cost one coin together. So the total is at most $2\frac18$ coins, for all the masons of all time.
+
+![Figure 2. The cost of the days from day 3 on, and the neighbour that shrinks by exactly one third each day. The neighbour is never lower.](figs/02-en.svg)
+
+So nobody had to lend them a neighbour. It grew out of the bill itself. This is the **ratio test**. If the ratios go to a number $q$ that is less than $1$, choose a number $r$ between $q$ and $1$. From some item on all ratios are below $r$. From there each item is at most $r$ times the last, and a geometric series with the factor $r$ lies above the bill. So there is a total.
+
+![Figure 3. The ratios of the wages go to 1/2. From the third dot on they are not above 2/3, and 2/3 is less than 1.](figs/03-en.svg)
+
+If the ratios go to a number greater than $1$, then from some item on each item is larger than the last. Such items do not go to $0$, and so there is no total.
+
+## A bill like a volcano
+
+A maker of fireworks heard of this and brought a bill of his own. Item $n$ is $\frac{10^n}{n!}$, where $n!$ means $1\cdot2\cdot3\cdots n$. You get each item from the last if you multiply by $10$ and divide by the number of the new item.
+
+| Item | Coins, about | Part of the item before, about |
+|---:|---:|---:|
+| 1 | 10 | |
+| 2 | 50 | 5.000 |
+| 5 | 833.3 | 2.000 |
+| 9 | 2755.7 | 1.111 |
+| 10 | 2755.7 | 1.000 |
+| 15 | 764.7 | 0.667 |
+| 20 | 41.1 | 0.500 |
+
+After five items Oliver had already sold his bicycle in his mind. But the factor to item $n+1$ is $\frac{10}{n+1}$, and it goes to $0$. After item $20$ each item is less than half of the last. So all that comes after it is less than item $20$ itself, about $41$ coins. The total is a little more than $22{,}000$ coins. That is a lot of money, and it is a number.
+
+![Figure 4. The items of the fireworks. They rise up to item 9, item 10 is as large, and then they fall to 0.](figs/04-en.svg)
+
+::: {.verse}
+**The Volcano Bill**
+
+| Ten coins! Then fifty! A hundred and more!
+| The customer hides and he bolts the front door.
+| It roars into thousands at line nine and ten,
+| And then it gets tired, and more tired again.
+|
+| By line twenty each is but half of the last,
+| And the worst of the fire and the thunder is past.
 :::
 
-On Thursday morning the pile looked like a cake with icing. Euclid wanted to see the sun rise from the top of it. He got as far as the second stone, and then he came back, facing forward the whole time and without moving a leg.
+So the first ratios do not matter. Only what they do in the long run matters.
 
-"Good morning, Mr Edmund," said the professor to somebody behind them.
+## Where the test says nothing
 
-The man with the sledge shut his mouth again. He had prepared a sentence with his name in it, and now it was used up.
+Now Oliver thought that he had it: if each item is smaller than the last, there is a total. He tried it on the stones of the bridge, with the steps $1,\frac12,\frac13,\ldots$. The ratio is $\frac n{n+1}$, and it is less than $1$ each time. And yet these steps pass each distance, as Dolsemm's pile over the river has shown.
 
-"River Branch," he said, a little hurt. "I wrote to you on Sunday that there'd be ice. The post takes five days up here. It's a disgrace."
+What is missing? The ratios $\frac12,\frac23,\frac34,\ldots$ creep up to $1$. Each one is below $1$, but no fixed number below $1$ stands above them all. If you choose $r=0.99$, the ratios have passed it after a hundred stones. So no geometric series lies above the bill.
 
-Across his sledge ran a rail, and from the rail hung fifty pairs of boots. They had nails in the soles like the teeth of a pike. No two pairs had the same laces, and a card hung on each pair.
+![Figure 5. The ratios of the stones. Each dot is below 1, but each line below 1 is passed at some time.](figs/05-en.svg)
 
-"I need two pairs," said Dolsemm. "There has to be one of us at each end of the stone. If you push at one end only, it turns."
+If the ratios go to $1$, this does not mean that there is no total. For the slabs with $\frac1{n^2}$ the ratios go to $1$ too, and that bill has a total. The test is silent here, and one has to go back and find a neighbour. It sees only bills that shrink as fast as a geometric series or faster.
 
-Oliver had his hand up before she had finished. He already walked in the wheel until the stone hung over the pile. Now he would put on the brake, climb out of the wheel, climb up the pile, push, climb down, and walk again. He seemed to think that this was a rise in rank.
+## A bill that limps
 
-"I've got three crowns," he said. He had had them since the station, and each day he had been proud that he still had them.
+The last bill of the evening came from an old carter who always mixed up two lines: $\frac14,\frac12,\frac1{16},\frac18,\frac1{64},\frac1{32}$ and so on. The ratios are $2,\frac18,2,\frac18$. They do not go to any number.
 
-There was only one pair for the feet of Dolsemm. It had yellow laces, and she signed the card without reading it, as she had done for thirty years. In Oliver's size there were two.
+Alice asked for less. She did not want to know each single factor. She wanted the mean one. Which fixed factor, taken $n$ times from $1$, would lead to item $n$? It is the $n$-th root of the item.
 
-| Laces | At the start | Each half hour after that |
-|---|---|---|
-| Green | 1.50 for the first half hour | half of the last price, always half |
-| Red | 1.00 for the first half hour | half of the last price, then two thirds of the last, then three quarters, then four fifths, and so on |
-| Yellow | 1.00 for signing, 1.00 for the first half hour | half of the last price, then a third of the last, then a quarter, then a fifth, and so on |
+| Item number $n$ | Item | Its $n$-th root, about |
+|---:|---:|---:|
+| 1 | 1/4 | 0.250 |
+| 2 | 1/2 | 0.707 |
+| 3 | 1/16 | 0.397 |
+| 4 | 1/8 | 0.595 |
+| 9 | 1/1024 | 0.463 |
+| 10 | 1/512 | 0.536 |
 
-At the bottom of each card stood the same line. *Each half hour cheaper than the one before. Guaranteed.*
+The roots limp too, but less and less, and they go to $\frac12$. That is no wonder, for the item is $\frac12$ taken $n$ times and then doubled or halved once. The more items there are, the less this once counts.
 
-"And how long does one pay?" asked Alice.
+![Figure 6. Above, the ratios of the limping bill jump between 2 and 1/8. Below, its roots go to 1/2.](figs/06-en.svg)
 
-"Until they come back," said Edmund.
+If the roots go to a number less than $1$, choose $r$ between that number and $1$ again. From some item on the root is below $r$, so item $n$ is less than $r^n$, and there is the geometric neighbour. This is the **root test**. It works whenever the ratio test works, and sometimes when that one does not. But the ratios are often easier to find. For a root that goes to $1$ it is silent as well.
 
-"At night too?"
+## When may one stop?
 
-"A boot doesn't know that it's night," said Edmund.
+There is a number that a calculator shows as $2.718281828\ldots$. It is called $e$, and it is the sum
 
-Oliver read the red card, and then the green one, and then his face lit up. "It's the *stakes*!" he said. "Each one's a part of the last one. That's how it was on Monday, and the stakes had a total, and I was *right*. So the red one's got a total too. And it starts with one crown and not with one fifty."
+$$e=1+1+\frac1{2!}+\frac1{3!}+\frac1{4!}+\cdots .$$
 
-"With the stakes it was always half," said Alice. "Here it's half, and then two thirds, and then..."
+The calculator does not have endless time. It has to stop, and it must know what it has left out. Each item is a part of the last here too: item by item one divides by $2$, $3$, $4$, $5$. If we stop before $\frac1{10!}$, then the next ratios are $\frac1{11}$ or less. So the rest is at most $\frac1{10!}\cdot\frac1{1-\frac1{11}}$, and that is about $0.0000003$.
 
-"A part's a part," said Oliver. "Wait a bit," said Alice, but he had signed.
+| Items added | Total, about | The rest is at most about |
+|---:|---:|---:|
+| 6 | 2.716666666667 | 0.0016 |
+| 8 | 2.718253968254 | 0.000028 |
+| 10 | 2.718281525573 | 0.0000003 |
+| 14 | 2.718281828447 | 0.000000000012 |
 
-Edmund put the boots on his scales, wrote down the weight, and put them on the scales again.
+So the same idea that shows that there is a total also says how good the running total is. Fourteen items are enough for ten digits after the point. This is how one can get numbers that nobody can write down to the end.
 
-![Figure 1. Thursday at eight. Fifty pairs of boots with nails, and a card on each pair. Oliver takes the ones with the red laces.](figs/1-sledge.svg)
+## The road so far
 
-## What he does with the last one
+![Figure 7. How to question a bill that has no neighbour.](figs/07-en.svg)
 
-The wheel creaked. Stone thirty-one went up. Alice sat beside the stove at the end of the bridge with her notebook on her knees and all three cards beside it, and she was not content.
+On the thirtieth evening Alice wrote on the lid of the cash box:
 
-"A part's a part," she said. "It *sounds* right."
+::: {.verse}
+**What Part of the Last?**
 
-"It rhymes with itself," said the professor. "Be careful with that."
-
-She began with green, because green was easy. One fifty, and half of it, and half of that. After each half hour as much was missing to three crowns as had been paid last. It was Monday again. Whoever took the green boots could forget them in a cupboard and would never pay more than three crowns.
-
-"Three crowns," said Alice. "That's exactly what he *had*."
-
-Edmund looked at the sky. "It gets bought less," he said. "People see the one fifty."
-
-Then she took yellow. The half hours cost one crown, a half, a sixth, a twenty-fourth. She started to add, and she stopped again, with the pencil in the air.
-
-"I don't need the prices," she said slowly.
-
-"What do you need?" asked the professor.
-
-"What he does with the last one. Look. Here he takes half, and then a third, and then a quarter. That's never *more* than half. So if somebody walked beside him in boots where it's always half, then *he'd* pay more each time. Like the neighbour. And I know what he pays in all." She counted on her fingers. "One for signing. One for the first half hour. And everything after that is less than one more. So it's under three as well. I haven't added anything at all!"
-
-"And if somebody took more than half?" asked the professor. "Always nine tenths, let us say?"
-
-She did not know it. She worked it out on the edge of the page. Nine tenths of nine tenths is 0.81, and nine tenths of that is 0.73, and after seven times it was 0.48.
-
-"After seven half hours it's less than half too," she said. "It only takes longer. So I tie seven of them in a bundle. The next seven are less than half of that bundle, and the seven after that are less than half again. The *bundles* go like the green boots." She looked up. "Then it works with *any* part! With ninety-nine hundredths I need a thicker bundle, that's all. The part must only stay the same. Or be smaller. He must never get above it."
-
-From the pile came a scream of iron on ice, and then the voice of Dolsemm, and then a dull sound. That was stone thirty-six.
-
-"And now red," said Alice.
-
-Red began with a half. Then came two thirds, which was more. Then came three quarters, which was more again.
-
-"I'm looking for a part that he never gets above," she said. "Nine tenths. Does he stay under nine tenths?" She counted along the card. "No. In the eleventh half hour he takes ten elevenths. Then ninety-nine hundredths. No. That lasts until the hundred and first. He gets over *each* one that I take! They're all less than one. All of them. But he creeps up to it."
-
-![Figure 2. Not the prices, only the parts. Green always takes half, and yellow takes less and less. Red gets over each line that one draws below one.](figs/2-parts.svg)
-
-"Then he hasn't got a total?" asked the professor.
-
-"I don't *know*," said Alice. "If he stayed under a line, I'd know it. He doesn't. So my question doesn't say anything. It just keeps quiet." She did not like that. "I'll have to look at the prices after all."
-
-Now you know as much as Alice. Work out the first four prices of the red boots. One crown. Half of it. Two thirds of that. Three quarters of that. Then think of Tuesday, and only then read on.
-
-## One o'clock
-
-Two thirds of a half is a third. Three quarters of a third is a quarter. Four fifths of a quarter is a fifth.
-
-Alice laid the pencil down. Without wanting to, she had begun to hum. *One stone buys the first metre, and three will buy one more.*
-
-"Yes," said Edmund. "Many people sing with that one."
-
-"What time is it?" asked Alice.
-
-The professor drew out his watch. It was five minutes past one.
-
-She ran to the foot of the pile. "Oliver! What have you got under your feet?"
-
-"Boots!" shouted Oliver from above. He was red and wet and happy, and there was ice in his hair. Stone forty-four had just gone into its place.
-
-"You've got the *bridge* under your feet! One, and a half, and a third, and a quarter! It's our row! It's the one *without an end*!"
-
-He stood still. Then one could see from below how he counted, first on one glove, then on the other one, and then on the first one again.
-
-"The eleventh one started at one o'clock," he said. "That makes..."
-
-"Three crowns and two hundredths," said Edmund. He had it in his book already.
-
-![Figure 3. The two pairs of boots in Oliver's size. The red ones are cheaper until one o'clock. Then their total goes through the line at three crowns, which the green ones never reach.](figs/3-totals.svg)
-
-Oliver came down. It took some time, because of the nails.
-
-"But each time it's *less*," he said.
-
-"The stones got smaller too," said Alice.
-
-"Then I'll give them back. This minute! And I'll take the green ones."
-
-"One fifty for the first half hour," said Edmund. "You have two hundredths less than nothing."
-
-The professor felt in his coat for his purse, and he found a thermometer.
-
-Oliver looked up at the pile. The next stone was waiting beside the crane, and behind it stood forty-five more. Dolsemm sat up there on the ice with her legs hanging down, and she looked at the river and said nothing. One of them had to be at each end.
-
-"No," he said. "I'll keep them. I signed it." He swallowed. "How long does it go on, if one forgets them?"
-
-"There was a gentleman who forgot his in a cupboard," said Edmund. He turned the pages back, and it was a long way. "A hundred years ago last week. The family still pays, each New Year. They stand at fourteen ninety-five. In five years they'll come to fifteen."
-
-"That isn't much for a hundred years," said Oliver.
-
-"No," said Edmund. "But there's no end to it."
-
-Then he worked it out for them, twice. If the last stone was up on Saturday at noon, that made a hundred and four half hours. A hundred and four half hours made 5.23. Three crowns were paid.
-
-"Two twenty-three," said Edmund. He looked at his fifty pairs of boots, and at the wet leather, and at Oliver. "I give five hundredths for each pair that gets greased. Forty-five pairs. That comes to two twenty-five." He took a nail out of his pocket, weighed it, weighed it again, and gave it to Oliver. "Your change."
-
-And from under the sledge he brought out a bucket of grease and a brush.
-
-::: {.play #boot-tariffs}
-![](figs/play-still.svg)
-
-**Find the fence.** Choose a card and let the half hours pass. The dots show which part of the last price is taken each time. Now set a fence below one. If the dots stay under it from some half hour on, there is a ceiling, and the total never gets through. Which card jumps over each fence? For two people it works on paper. One names a fence below one, and the other one looks for the half hour in which the red card gets over it. Then change the card.
+| Ask each line, however small,
+|     What part it is of the last.
+| If one fraction tops them all,
+|     Less than one, then hold it fast.
+|
+| Then the neighbour that you need
+|     Grows inside the bill. Well done!
+| But this test is dumb indeed
+|     When the parts go up to one.
 :::
+
+The water fell, and the masons went home. Dolsemm hung a gate at the end of the bridge. It had no latch yet, and when somebody pushed it, it swung to and fro: one metre out, half a metre back, a third of a metre out. Up to now each bill has only had lines to pay. What happens if the lines go plus and minus in turn?
 
 ## The mathematical secret
 
-Alice does not ask how small the terms are. She asks what happens from one term to the next. That is the quotient $\frac{a_{n+1}}{a_n}$, the part that is left of the last one.
+> **Ratio test.** Let $a_k>0$ and $\dfrac{a_{k+1}}{a_k}\to q$. If $q<1$, then $\sum a_k$ converges. If $q>1$, it diverges. If $q=1$, the test says nothing.
+>
+> **Root test.** Let $a_k\ge0$ and $\sqrt[k]{a_k}\to q$. If $q<1$, then $\sum a_k$ converges. If $q>1$, it diverges. If $q=1$, the test says nothing.
+>
+> **The rest.** If $\dfrac{a_{k+1}}{a_k}\le r<1$ for all $k>n$, then $a_{n+1}+a_{n+2}+\cdots\le\dfrac{a_{n+1}}{1-r}$.
 
-> **The ratio test.** Let all $a_n>0$, and let $\frac{a_{n+1}}{a_n}$ go to a number $q$. If $q<1$, then $\sum a_n$ has a sum. If $q>1$, it has none. If $q=1$, the test says nothing.
+Here $q$ is the limit of the factors, and $r$ is a fixed number with room on both sides: larger than $q$ and smaller than $1$. The proof needs this room. If you know only that each ratio is below $1$, you have no $r$. The third statement is what the calculator uses for $e$, with $r=\frac1{n+2}$ when it stops at $\frac1{n!}$. For $e$ the counting starts at $0$, with $0!=1$.
 
-If $q$ is less than 1, then there is room for a fence $r$ between $q$ and 1. From some line on, all quotients lie below the fence, and so each term is at most $r$ times the last one. Then the rest lies under $a_n(r+r^2+r^3+\dots)$, and we know that sum from Monday. It is $a_n\frac{r}{1-r}$. So the test also tells you how far away you still are at most.
+## Alice's notebook
 
-The fence must stand still. It is not enough that all quotients are less than 1. That was the mistake of Oliver, and it is the most common one with this test. For the red boots the quotient is $\frac{n}{n+1}$. It is always less than 1, and it goes to 1, and the sum has no end.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Ratio test | More masons, but the wage halves | Items with powers and with $n!$ |
+| The number $r$ below $1$ | A line above all the late dots | Make a geometric neighbour from the bill |
+| The silent case | The stones creep up to $1$ | Do not conclude anything there |
+| Root test | The carter who limps | Items whose ratios jump |
+| The bound for the rest | The next item, divided by $1-r$ | Know when one may stop |
 
-But for the bill with the lines $\frac1{n^2}$ the quotient goes to 1 too, and there we found a ceiling on Wednesday. So with $q=1$ both can happen. The test keeps quiet, and one has to look for a neighbour.
+## Think about it
 
-It has a sister, the **root test**. There one takes the $n$th root of $a_n$ and looks where $\sqrt[n]{a_n}$ goes. The three cases are the same. It is good for terms like $\left(\frac{n}{2n+1}\right)^n$, where the root takes the whole power away and leaves $\frac{n}{2n+1}$, which goes to $\frac12$.
+1. A bill has the items $\frac{n^3}{3^n}$. The first ratios are $\frac83$ and $\frac98$, so it rises. Does it have a total?
+2. On the stones $\frac1n$, Oliver has calculated ratio number $1000$. It is about $0.999$. "Less than $1$," he says, "so there is a total." What do you ask him?
+3. Dolsemm wants to go home after day $10$ and to put aside enough for all the days that are left. How much is enough? Use the bound for the rest.
 
-Then there are the yellow boots. Their bill is
-
-$$1+1+\frac1{2}+\frac1{2\cdot3}+\frac1{2\cdot3\cdot4}+\dots=\sum_{n=0}^{\infty}\frac{1}{n!}.$$
-
-The quotient goes to 0, and hardly any series runs faster. After eight terms one has 2.71825, and what is missing is less than 0.00003.
-
-## Puzzles
-
-1. On a card with blue laces, half hour $n$ costs $\frac{n}{2^n}$ crowns. That is 0.50, then 0.50 again, then 0.375. Is there a ceiling?
-2. On a card with white laces, the first half hour costs one crown, then one takes a quarter of the last price, then four ninths, then nine sixteenths, and so on. What does Alice's question say? And is there a ceiling?
-3. On a card with black laces, half hour $n$ costs $\frac{2^n}{n!}$ crowns. From which half hour on is each price at most half of the one before? Use it to name a ceiling.
-
-::: answers
-**1.** Yes. The quotient is $\frac{n+1}{2n}$. It starts with 1 and goes to $\frac12$, and from the second half hour on it is never more than $\frac34$. The total goes to 2. **2.** The parts are $\frac{n^2}{(n+1)^2}$, and they go to 1. So the question says nothing. But the prices are $1,\frac14,\frac19,\frac1{16}$, and Wednesday's bill holds them below 2 crowns. **3.** The quotient is $\frac{2}{n+1}$, and it is at most $\frac12$ from $n=3$ on. The first two half hours cost 2 crowns each. The third one costs $\frac43$, and with all that come after it, at most twice as much. That makes at most $2+2+\frac83$, so less than 6.67 crowns.
+::: {.answers}
+**Answers.** 1. Yes. The ratio is $\frac13\cdot(\frac{n+1}n)^3$, and it goes to $\frac13$. The rise at the beginning costs only a few coins. 2. "Which number below $1$ stands above all the late ratios?" He cannot name one, for the ratio $\frac n{n+1}$ passes each number below $1$. 3. Day $11$ costs $\frac{11}{2048}$, and the ratios from there on are at most $\frac6{11}$. So $\frac{11}{2048}\cdot\frac1{1-\frac6{11}}$ is enough, about $0.0118$ coins. (Exactly $\frac{12}{1024}$ is needed, about $0.0117$.)
 :::
 
-## Where the story is not quite true
+## History notes
 
-For five hours the red boots are the cheaper ones. If you only want to cross a frozen yard, take them. "Without an end" is a promise about for ever, and a hundred years are not for ever. After them the gentleman with the cupboard has not even paid fifteen crowns.
-
-There is also no coin for the last prices. After a hundred years a half hour costs less than a millionth of a crown, and no Edmund can put that on a scale, not even twice.
-
-## On the landing
-
-When it got dark, sixty stones lay on the bridge. The pile was three metres high and leaned out over the water by one metre and nine centimetres. On top of it sat Oliver under a lamp, with a boot on his left hand and the brush in his right hand. It was pair number nineteen, and he sang so that it would go faster.
-
-::: verse
-| The boots were dear at half past eight,
-| they're cheaper now, at four.
-| And every time the clock goes round
-| I owe a little more.
-| When I am old and have a beard,
-| they'll cost me next to nought,
-| and still I'll pay for boots that I
-| have rented and not bought.
-:::
-
-Down below, Dolsemm had asked what *hers* came to. Alice had added it, because with yellow it went so fast. It was finished after eight lines.
-
-"Two crowns and seventy-two," she said. "Or exactly, 2.718, and then it goes on."
-
-"That's *lock two*!" shouted Oliver from above.
-
-"What has a lock to do with my boots?" asked Dolsemm.
-
-Nobody knew. The professor looked as if he knew, and as if it cost him something not to say it.
-
-Oliver dipped the brush into the bucket. Then he did not go on. On the other bank, exactly on the edge, something was walking about. It had horns. It went forward a good step, until it stood close to the edge. Then it went back, but not as far. Then it went forward again, but not as far as that.
-
-"Dolsemm?" he called down. "Where does the last stone come down on the other side?"
-
-"Where the bank's flat. There's only the one place."
-
-"There's a ram on it," said Oliver.
-
-![Figure 4. Thursday evening. Sixty stones lean out by one metre and nine centimetres. The last stone will come down where the ram is walking.](figs/4-sixty.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The child on the church steps**
-
-In Paris a newborn child lay on the steps of the church of St Jean Le Rond, and he was given the name of the church. His father, an officer, looked after him from far away and paid for his school. The wife of a glazier brought him up. Jean d'Alembert lived in her house until he was middle-aged, and for him she was always his mother. He wrote about mechanics and about the notion of a limit. In the fifth volume of his mathematical booklets stands the question that Alice asks on the bridge. Many books call it d'Alembert's ratio test today.
+**The child from the church steps.** The ratio test has the name of Jean Le Rond d'Alembert. As a newly born child he was left on the steps of the church of St Jean Le Rond in Paris, and he got his name from it. The wife of a glazier brought him up. Later he wrote for the great French encyclopedia, and there he asked in 1754 for a firm foundation for the theory of limits. His thoughts about limits led him to the test. It stands in the fifth volume of his collected mathematical papers, which appeared between 1761 and 1780. It is no accident that a friend of limits found it: what counts is where the ratios go, and not how they begin.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Jean Le Rond d'Alembert", MacTutor, University of St Andrews.*
-:::
-
-::: card
-**Go and see · A price with ten digits**
-
-On 29 April 2004 the company Google sent a paper to the American office that watches over the stock exchanges. It wanted to sell shares. On the first page of this paper there is a small table, and in it stands the highest price that all the shares together may bring. It is 2,718,281,828 dollars. Compare that with the bill of the yellow boots. Beside the number there is no word about why it looks like this. The paper is public, so you can open it and see for yourself.
-
-*Source: Google Inc., Form S-1, 29 April 2004, U.S. Securities and Exchange Commission, sec.gov.*
-:::
-
-::: links
-**Next tale:** 4.5, *One Forward, a Bit Less Back*. Nobody can tell a ram where to stand. But one can say where he will end.
-
-**Look back:** 4.1, *The Half, and the Half of the Half*. Oliver was right about the stakes, because there the part was always the same.
-
-**A postcard from the station N5** (Complex Analysis): *"Dear Alice, here each power series gets a circle. Inside it has a sum, outside it has none, and on the line your question keeps quiet. We sell compasses. Edmund & Sons, Round Branch."*
-
-**In the Math3 Handbook:** N1, section 4.4, theorem `thm:ratio-test`, proposition `prop:ser-root-test`, examples `ex:ser-ratio-fails` and `ex:ser-e-digits`, algorithm `alg:series-sum`, pitfall `pit:ser-ratio-below-one`.
-:::

@@ -1,271 +1,187 @@
 ---
-title: The Bill of the Neighbour
+title: The Neighbour's Bill
+form: 2
+quote: "They come every evening to look at my bill. Nobody has ever asked how I am."
+by: "The neighbour of Dolsemm, a baker"
 ---
 
-::: sofar
-**The story so far.** Five metres of air lie between the end of the old bridge and forty hungry sheep, and the hay wagon comes on Saturday. Ninety flat stones are ready, and with ninety stones the pile gets across. Alice has shown it with string, and Oliver has made a song of it. But the shepherd on the other bank has the money chest of the valley. He does not let anybody lay a stone before he has seen the bill.
+Oliver had two coins in his pocket, and one of them was really his. He wanted to buy stone slabs for a terrace, and the mason Dolsemm sells them by area. A square slab with a side of $1$ metre costs $1$ coin. The side of the next one is $\frac12$ metre, so it costs $\frac14$ of a coin. The next has a side of $\frac13$ metre and costs $\frac19$. Oliver wanted them all, one of each size, without end.
+
+Dolsemm wrote the bill: $1$, $\frac14$, $\frac19$, $\frac1{16}$, and so on. The paper hung down from the table, went across the yard and out through the gate. At the top she had written, "To be paid at once." Nobody could read the total, because there was no bottom line.
+
+![Figure 1. The slabs with the sides 1, 1/2, 1/3, ... metre, and what each one costs.](figs/01-en.svg)
+
+Are two coins enough for a bill that has no end?
+
+## A total that nobody can name
+
+Alice added the first lines.
+
+| Lines paid | Total, coins |
+|---:|---:|
+| 1 | 1.000 |
+| 2 | 1.250 |
+| 3 | 1.361 |
+| 4 | 1.424 |
+| 10 | 1.550 |
+| 100 | 1.635 |
+| 1000 | 1.644 |
+
+"It has nearly stopped," said Oliver, and he put the two coins on the table. Alice pushed them back. She had seen the stones of the bridge, with the steps $1,\frac12,\frac13,\ldots$. Their totals also looked as if they had nearly stopped, and they pass each number in the world. A table does not know what comes later.
+
+"First tell me what the total is," she said. "Then we can see if it is less than two."
+
+This sounds reasonable, but nobody at the table could do it. And here is the news of this day: one does not need to.
+
+## A stair that only goes up
+
+Look at the totals again. No line on this bill is negative, so the total never goes down. It is like a guest on a stair who only goes up. Now there are two cases. Either there is a ceiling, a number that no total ever passes. Or there is none, and then the totals pass each number that you name.
+
+If there is a ceiling, the totals must come to rest. Why? Take the lowest ceiling of all and call it $S$. Now you ask for some nearness, say $\frac1{100}$. The number $S-\frac1{100}$ is lower than the lowest ceiling, so it is not a ceiling. So some total is above it. From there on the totals do not go down again, and they do not pass $S$. So they all lie in the last hundredth below $S$, and the same works for any nearness. So the totals go to $S$, and $S$ is the sum. (That there is a lowest ceiling is a property of the real numbers from an earlier chapter.)
+
+![Figure 2. The totals of the first twenty lines. They only go up, and none of them passes the line at 2. So they must come to rest somewhere below it, or on it.](figs/02-en.svg)
+
+So a bill without negative lines has a total exactly when there is a ceiling. We need not know where the totals come to rest. We only have to find a ceiling, and any ceiling will do.
+
+## The bill next door
+
+Next to Dolsemm lives a baker, and he too has a bill without an end. Its lines are $1$, then $\frac1{1\cdot2}$, $\frac1{2\cdot3}$, $\frac1{3\cdot4}$ and so on. This one can be added, because $\frac1{2\cdot3}=\frac12-\frac13$ and $\frac1{3\cdot4}=\frac13-\frac14$. What one line takes away, the next line gives back. After $n$ lines only the ends are left, and the total is $1+1-\frac1n=2-\frac1n$. It never passes $2$.
+
+Now Alice and Oliver laid the two bills side by side on the baker's floor.
+
+| Line | Dolsemm | The baker | Total Dolsemm | Total baker |
+|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1.000 | 1.000 |
+| 2 | 1/4 | 1/2 | 1.250 | 1.500 |
+| 3 | 1/9 | 1/6 | 1.361 | 1.667 |
+| 4 | 1/16 | 1/12 | 1.424 | 1.750 |
+| 10 | 1/100 | 1/90 | 1.550 | 1.900 |
+
+On line $n$ Dolsemm asks for $\frac1{n\cdot n}$ and the baker for $\frac1{(n-1)\cdot n}$. The baker divides by less, so he asks for more. This holds on each line after the first, not only on those in the table. So each total of Dolsemm is at most the same total of the baker, and that is less than $2$.
+
+![Figure 3. The first six lines of both bills. No bar of Dolsemm is higher than the bar of the baker.](figs/03-en.svg)
+
+Two coins are enough. The bill has a total, although we have never seen it. This is the **comparison test**: if each item is at least $0$ and at most as large as the item on the same line of a bill that has a total, then your bill has a total too.
+
+There will even be some change. About $0.355$ of a coin is left, because the total is $\frac{\pi^2}6$, which is about $1.645$. Leonhard Euler found this number. The baker's bill cannot tell it to us: a neighbour says that you have a total, not what it is.
+
+::: {.verse}
+**To the Neighbour**
+
+| Dear baker, may we see your bill?
+|     We do not want to pay it.
+| We only want to hold it still
+|     And next to ours to lay it.
+|
+| If ours is less on every line
+|     And yours stays under two,
+| We cannot tell what ours will be,
+|     But two of ours will do.
 :::
 
-At six o'clock on Wednesday morning the first stone hung in the crane. At half past six it still hung there.
+## Which way does it work?
 
-"I HAVE ONE HUNDRED AND FIFTEEN CROWNS," said the horn on the other bank. "AND A BUTTON. WHAT WILL IT COST?"
+The test also works upwards. If your items are at least as large as those of a bill whose total passes each number, then your total passes each number too. But the test has a wrong side, and Oliver found it at once. He showed that $\frac1{n^2}$ is less than $\frac1n$, that the stones with $\frac1n$ have no total, and that therefore the slabs have none.
 
-The horn was longer than the shepherd, and the front end of it lay on the back of a patient sheep.
+| What you know | What follows |
+|---|---|
+| My bill is below one that has a total | Mine has a total |
+| My bill is above one that has none | Mine has none |
+| My bill is below one that has none | Nothing |
+| My bill is above one that has a total | Nothing |
 
-"That depends on the stone!" shouted Dolsemm. She had no horn. She did not need one. "One's straight, and one's crooked, and one has ice in it! I say the price in the evening, when I've laid it and pushed it!"
+To be poorer than a rich man does not make you poor. Both $\frac1{n^2}$ and $\frac1{2n}$ are below $\frac1n$. The first bill has a total, and the second has none, for it is half of the stones.
 
-"AND HOW MANY STONES?"
+![Figure 4. The totals of three bills. Two of them lie below the bill with 1/n. One comes to rest and the other does not.](figs/04-en.svg)
 
-"As many as it takes! Ninety!"
+And it matters that no item is negative. A bill that takes $1$ coin off on each line has items $-1,-1,-1,\ldots$. They are all less than $\frac14$, $\frac19$ and so on, but the total runs down without end. The stair has to go up.
 
-"YOUR MASTER SAID NINE," said the horn.
+## Slabs in a room
 
-There was no good answer to that. Dolsemm kicked some snow into the river.
+Dolsemm had not spoken all this time. Now she took the slabs and laid them down in a room that is $2$ metres long and $1$ metre wide. The first slab fills one half of the room. The slabs $\frac12$ and $\frac13$ stand in a column that is $\frac12$ wide. The next four, from $\frac14$ to $\frac17$, stand in a column that is $\frac14$ wide, and the next eight in one of $\frac18$. A column with twice as many slabs is half as wide.
 
-"Then the bill must be right however many there are," said the professor. "What do you know about it?"
+![Figure 5. All the slabs lie in a room of 2 metres by 1 metre. Each column holds twice as many slabs as the one before and is half as wide.](figs/05-en.svg)
 
-"That it goes down," said Dolsemm. "The first one's dear, because I have to cut a bed for it into the end of the bridge. Sixty-two crowns. After that I'm warm. Fourteen, I'd say, and eight, and then there's an ugly one for two."
+Do they fit from top to bottom? In the column that begins with $\frac14$ there are four slabs, and none is higher than $\frac14$. So together they are at most $1$. It is the same in each column. And the widths $1+\frac12+\frac14+\cdots$ make $2$. So here is a second proof, and this one needs no neighbour, only a broom.
 
-"And the fifth?" asked Alice, who was writing.
+It also shows what happens for other powers. Let the item on line $n$ be $\frac1{n^p}$ with a fixed number $p$. For the slabs $p=2$, for the stones $p=1$. The bundle from line $2^k$ to line $2^{k+1}-1$ has $2^k$ items, and none is larger than $\frac1{2^{kp}}$. So the bundle is at most $2^k\cdot\frac1{2^{kp}}=(2^{1-p})^k$. Each bound is the one before times $2^{1-p}$.
 
-"Three thirty."
+| $p$ | The factor $2^{1-p}$, about | Is there a total? |
+|---:|---:|---|
+| 3 | 0.250 | Yes |
+| 2 | 0.500 | Yes |
+| 1.1 | 0.933 | Yes, at most about 15 |
+| 1 | 1.000 | No, these are the stones |
+| 0.5 | 1.414 | No, each item is at least as large as that of the stones |
 
-"Why is it *more* again?"
+If $p$ is greater than $1$, the factor is less than $1$, and the bounds have a total. So your bill has one. If $p$ is $1$ or less, then $\frac1{n^p}$ is at least $\frac1n$, and there is no total. The border runs exactly along the stones of the bridge.
 
-"Because it isn't ugly," said Dolsemm.
+## Neighbours who are only alike
 
-Oliver put his hands round his mouth. "They get smaller and smaller!" he shouted across. "In the end it's nothing at all!"
+Many bills look wild and are like a neighbour in the long run. Take $\frac{2n+1}{n^3+n}$. For large $n$ the ones hardly count, so this is about $\frac{2n}{n^3}=\frac2{n^2}$. If you divide by $\frac1{n^2}$, you get $1.5$, $2$, $2.1$ on the first three lines, $2.079$ on line $10$ and $2.010$ on line $100$. The ratio goes to $2$. So from some line on, each item is less than $3$ slabs, and three times a bill with a total has a total. The lines before that are only finitely many, and they cost what they cost.
 
-The horn was quiet for a moment.
+![Figure 6. The item of the wild bill divided by the item of the slabs. The ratio goes to 2, so from some line on it stays below 3 and above 1.](figs/06-en.svg)
 
-"THAT IS WHAT YOU SANG LAST NIGHT," it said. "I SAT HERE AND HEARD IT. NAME A METRE, ANY YOU LIKE, AND STONES WILL GET IT DONE. IF THAT GOES FOR METRES, IT GOES FOR CROWNS."
+In general, if the ratio of two bills with positive items goes to a number that is greater than $0$, then both have a total or neither has one. This is the **limit comparison test**, and it saves you from looking for clever inequalities.
 
-Nobody had thought that the shepherd would listen to the words.
+You use the comparison each time you write a number with endlessly many digits. What does $0.d_1d_2d_3\ldots$ mean, if somebody throws the digits with a die? It is the bill $\frac{d_1}{10}+\frac{d_2}{100}+\frac{d_3}{1000}+\cdots$. No digit is greater than $9$, so it lies below $\frac9{10}+\frac9{100}+\frac9{1000}+\cdots=1$. So each row of digits is a number, whether it has a rule or not.
 
-"He's right," said Alice. "It's our own song."
+## The road so far
 
-![Figure 1. Wednesday, half past six. The stone hangs in the crane, and paper goes over the river in a basket. The shepherd wants a number.](figs/1-horn.svg)
+![Figure 7. How to find out that there is a total without knowing it.](figs/07-en.svg)
 
-## Less than endless
+When Oliver had paid, Alice wrote on the wrapping paper:
 
-Between the banks ran a thin line with a basket on it. It could carry a loaf of bread or a letter, and it was too weak for a hoof. Oliver's first letter went across at seven.
+::: {.verse}
+**Under the Ceiling**
 
-He had worked quickly. He had taken yesterday's row and made crowns of it, a hundred, and half of a hundred, and a third, and beside it he had written the prices of Dolsemm.
-
-| Stone | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|
-| Yesterday's row, times a hundred | 50 | 33.33 | 25 | 20 |
-| Dolsemm | 14 | 8 | 2 | 3.30 |
-
-"She's *under* it," he called. "In each line! And she'll always be under it, she promises!"
-
-The basket swung on the other side. One saw the shepherd put on his glasses.
-
-"AND WHAT DOES THE UPPER ROW COME TO?" asked the horn. "ALL OF IT TOGETHER?"
-
-"It..." said Oliver. "Well. That one's endless."
-
-"SO SHE ASKS LESS THAN ENDLESS," said the horn. "THANK YOU. HOW MUCH IS THAT?"
-
-Oliver opened his mouth, and then he shut it again. Less than endless could be three crowns. It could also be endless itself, only a bit later.
-
-"If the ceiling is as high as the sky," said the professor, "it doesn't tell you how high somebody can jump."
-
-"Then I'll have to add them up," said Oliver.
-
-"Add *what* up?" asked Alice. "There are five prices. The others don't exist yet. She doesn't know them herself."
-
-## The nail in the shed
-
-He needed new paper. "In the shed, on the nail," said Dolsemm. "Take the bills of my neighbour, they're good on the back."
-
-The neighbour was a lime burner. Nobody had seen him at the bridge, because he was not a man who came to look at things for nothing. One needs lime for a wall, and he sold it by the load. The bills on the nail were all alike, and they were a strange kind of bill.
-
-| Load | Price | Still to pay |
-|---|---|---|
-| 1 | 50.00 | a hundred shared by 2, that is 50.00 |
-| 2 | 16.67 | a hundred shared by 3, that is 33.33 |
-| 3 | 8.33 | a hundred shared by 4, that is 25.00 |
-| 4 | 5.00 | a hundred shared by 5, that is 20.00 |
-| 5 | 3.33 | a hundred shared by 6, that is 16.67 |
-
-*And so on*, it said at the bottom, *for as many loads as you please.*
-
-Oliver came back slowly. He was reading while he walked, and he walked into the crane.
-
-"Why does he write it like this?" he asked. "With what's still to pay?"
-
-"So that nobody asks him what it'll be next year," said Dolsemm. "He's a robber. *Fifty crowns* for a load of lime! I've never in my life asked for as much as he does."
-
-"Never?" said Oliver.
-
-"For the first stone, because of the bed. But after that, never. In no line. One has one's pride."
-
-Now you know as much as Oliver. Nobody can tell you the prices that are still to come, and nobody can tell you how many stones there will be. All the same there is a number that Oliver can shout across the river, and the bill of Dolsemm will never be higher. Which one? Look at the last column of the neighbour, and think of the first stone. Then read on.
-
-## Side by side
-
-"There's always something still to pay," said Oliver. He had his finger on the last column. "Fifty. Thirty-three. Twenty-five. After a thousand loads there's still a bit. So it's my *nail*! It's Monday again, you look at what's missing! There's always something missing to a hundred, so he never gets to a hundred. He can bring lime until he's black in the face."
-
-"White," said Dolsemm.
-
-"But that's *his* bill," said Alice.
-
-"And ours is under it!"
-
-He laid the two sheets on the wall of the bridge and pushed them against each other until the lines were level. Fourteen, and beside it 16.67. Eight, and 8.33. Two, and five. Three thirty, and 3.33. Then his finger went on down, to where there was nothing at all on Dolsemm's sheet.
-
-"And here I don't know what you'll write," he said, and he became louder and louder. "And it doesn't *matter*! Whatever it is, he's got more there. If Alice adds up his, and I add up yours, then I'm behind her in each line. And she never gets to a hundred. So I don't either! I don't have to add it. I don't even have to *know* it!"
-
-It was rather quiet on the bridge. Dolsemm pushed at the sheet with one finger.
-
-"The first line," said Alice. "Sixty-two isn't under fifty."
-
-Oliver looked at the first line as one looks at a fly in the soup.
-
-"Then it mustn't join in," said Alice. "It's only *one* line. We pay it, and after that we start. What does he still get without his first line?"
-
-"What's still to pay after it. Fifty."
-
-"So sixty-two, and then never fifty more."
-
-Oliver climbed on the wall. "ONE HUNDRED AND TWELVE!" he shouted, and this time he nearly did not need a horn either. "AND NOT IF IT TAKES A THOUSAND STONES!"
-
-Nothing moved on the other bank. One could see that somebody was counting on his fingers.
-
-"AND THE BUTTON?" asked the horn.
-
-"YOU CAN KEEP THE BUTTON!"
-
-![Figure 2. The two bills, stacked up. After his fifth load the neighbour still has 16.67 crowns to get, and he never reaches a hundred. From the second stone on, each block of the mason is smaller than his.](figs/2-bills.svg)
-
-## The contract
-
-But the shepherd was a careful man. "THAT IS THE MOST," said the horn. "WHAT WILL IT COST IN THE END?"
-
-"I don't know!" shouted Oliver, and he was quite happy about it. "Nobody knows!" Then he saw Dolsemm's face, and he explained it better. "It goes up with each stone, and nothing ever comes off. And there's a ceiling. So it'll come to rest somewhere below it. That's how it is with locks! I can't tell you the *mark*. I can only tell you that there is one."
-
-The horn thought about this for some time.
-
-"I DO NOT NEED TO KNOW WHAT IT COSTS," it said at last. "I NEED TO KNOW WHAT IT CANNOT COST. SEND IT OVER."
-
-Alice wrote the contract, because people could read her writing. It was one sentence. *From the second stone on no stone costs more than the same line in the bill of the neighbour, nothing is ever taken off, and all stones together, however many there are, cost no more than 112 crowns.*
-
-"Why did you put in that nothing's taken off?" asked Oliver.
-
-"Because you said it. That it only goes up." She thought about it. "If something came off now and then, it could go to and fro. I wouldn't know anything about it then."
-
-The basket went across. It came back with a seal, and there was wool in the sealing wax. Dolsemm bent the paper a little. It held.
-
-At nine o'clock the first stone lay in its bed. Oliver had walked a quarter of an hour in the wheel for it, and he ran out to see what he had done. The stone hung out over the edge by eleven millimetres.
-
-"Is that *all*?" he said.
-
-"The smallest step's at the bottom," said Dolsemm. "Go back in your wheel."
-
-He walked until it was dark. The professor hung lamps in the crane, Alice made a line in her notebook for each stone, and Euclid sat on the wall and looked over at the sheep, and the sheep looked at him. After thirty stones the pile was a metre and a half high. It was forty centimetres out. If one stood at the side and shut one eye, one could see that it leaned.
-
-![Figure 3. Wednesday evening: thirty stones. A third of the stones are laid, and of the five metres only forty centimetres are done.](figs/3-thirty.svg)
-
-::: {.play #two-bills}
-![](figs/play-still.svg)
-
-**Try to get through the ceiling.** You write the bill, line by line. In each line you may ask for as much as the bill above yours, for half of it, or for a crumb. First you stay under the bill of the neighbour. Can you get over 100 crowns? Then you stay under yesterday's row, and there you try the same. For two people it works on paper. One says the line of the neighbour, 50, 16.67, 8.33, 5 and so on, and the other one writes something smaller below it and adds. Whoever gets to 100 may keep the pencil.
+| The total climbs and can't come down.
+| Is there a roof? Then it must stay.
+| No roof? Then over house and town
+| It climbs and climbs and gets away.
+|
+| So hold your bill below a bill
+| That has a total: that will do.
+| Above one that goes on uphill,
+| Your own will climb for ever too.
 :::
+
+But already Dolsemm was writing a new one. The river was rising, and she needed more help each day: one mason on the first day, two on the second, three on the third. On day $n$ each of the $n$ masons got $\frac1{2^n}$ of a coin. Alice went from door to door, and nobody in the village had a bill like that. What do you do if there is no neighbour?
 
 ## The mathematical secret
 
-If no term is negative, the totals $s_n=a_1+\dots+a_n$ can only go up. Then there are only two cases, and the locks have shown why. Either there is a ceiling, and the totals come to rest at some place not above it. Or there is no ceiling, and they pass each mark. So for such a series one does not ask first "what is the sum?" but "is there a ceiling?"
+> **Ceiling.** Let $a_k\ge0$ for all $k$. Then $\displaystyle\sum_{k=1}^\infty a_k$ converges if and only if the partial sums $s_n$ are bounded above.
+>
+> **Comparison.** Let $0\le a_k\le b_k$ for all $k\ge K$. If $\sum b_k$ converges, then $\sum a_k$ converges. If $\sum a_k$ diverges, then $\sum b_k$ diverges.
+>
+> **Limit comparison.** Let $a_k>0$, $b_k>0$ and $\dfrac{a_k}{b_k}\to c$ with $0<c<\infty$. Then $\sum a_k$ converges if and only if $\sum b_k$ converges.
+>
+> **Powers.** $\displaystyle\sum_{k=1}^\infty\frac1{k^p}$ converges if and only if $p>1$.
 
-And one may borrow the ceiling from somebody else.
+"Bounded above" means that there is a ceiling $M$ with $s_n\le M$ for all $n$. The number $K$ says that the comparison may begin late: the first lines change the total, but not the fact that there is one. In the limit comparison it is important that $c$ is not $0$. If the ratio goes to $0$, then your bill is far below the other, and only one direction is left.
 
-> **Comparison.** Let $0\le a_n\le b_n$ from some line on. If $\sum b_n$ converges, then $\sum a_n$ converges too. If $\sum a_n$ diverges, then $\sum b_n$ diverges too.
+## Alice's notebook
 
-The words "from some line on" are there for the first stone. A few lines at the start change the sum, but not whether there is one.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Totals that only rise | A guest on a stair under a ceiling | Know that there is a sum without knowing it |
+| Comparison | Two bills side by side on the floor | Use a series that you know |
+| The wrong side | Poorer than a rich man | Do not conclude anything there |
+| Limit comparison | The wild bill is about two slabs per line | Throw away what does not count |
+| $\sum\frac1{k^p}$ | Slabs in a room, columns that become narrower | A row of neighbours for all cases |
 
-The bill of the neighbour is a good ceiling because one can see through it. His line $n$ is the difference of two neighbours in the last column:
+## Think about it
 
-$$\frac{100}{n(n+1)}=\frac{100}{n}-\frac{100}{n+1}.$$
+1. Has the bill with the items $\frac1{n^2+5}$ a total? And the one with $\frac1{\sqrt n}$?
+2. Oliver loses the first million lines of the bill of the slabs. Does the rest still have a total? Is it large?
+3. The ratio of your items to those of the stones $\frac1n$ goes to $\frac1{1000}$. Oliver is glad that you pay so little. Is he right?
 
-If you add the lines, each number that is taken away comes back in the next line, and only the first and the last are left. So his total is $100-\frac{100}{n+1}$. Such a sum is called a **telescoping** sum, because it slides together.
-
-There is a wrong way too, and Oliver has taken it. To lie under a series *without* a ceiling means nothing. Both $\sum\frac1{n^2}$ and $\sum\frac1{n+1}$ lie under the harmonic series. The first one has a sum, and the second one has none.
-
-What does one compare with? Often with one of the series $\sum\frac{1}{n^p}$. Here the bundles from yesterday help again. A bundle has twice as many terms as the one before it. If the terms also halve, as with $p=1$, all bundles stay large. With $p=2$ the terms go down to a quarter, so each bundle is only about half as large as the last one, and that is the pile of the master. In general
-
-$$\sum_{n=1}^{\infty}\frac{1}{n^p}\quad\text{converges exactly when } p>1.$$
-
-And one need not be exact. If $a_n$ and $b_n$ are positive, and the quotient $\frac{a_n}{b_n}$ goes to a number that is larger than 0, then either both series have a sum or neither has one. For $\frac{2n+1}{n^3+n}$ you only have to see that it behaves like $\frac{2}{n^2}$.
-
-## Puzzles
-
-1. Which of these bills has a ceiling? Line $n$ is $\frac{1}{2^n+n}$ in the first, $\frac{1}{\sqrt n}$ in the second, and $\frac{n}{n^2+1}$ in the third.
-2. Somebody pays 1 crown, then $\frac14$, then $\frac19$, and in line $n$ always $\frac{1}{n^2}$. Show with the bill of the neighbour that he never pays 2 crowns.
-3. Dolsemm gets angry, and in *each* of the first five lines she asks for three crowns more than the neighbour. After that she stays below him. What is the ceiling now? Is there enough in the chest?
-
-::: answers
-**1.** The first one has a ceiling: its lines are smaller than $\frac1{2^n}$, and those together make 1. The second one has none, because $\frac1{\sqrt n}\ge\frac1n$. The third one has none either. $\frac{n}{n^2+1}$ is at least $\frac{1}{2n}$, and half of something endless is endless. **2.** From line 2 on, $\frac{1}{n^2}$ is smaller than $\frac{1}{(n-1)n}$. These are the lines of the neighbour, one line later and for one crown instead of a hundred, and all together they stay below 1. With the first crown it is less than 2. **3.** $100+5\cdot3=115$. It is exactly enough, and the shepherd does not even lose the button.
+::: {.answers}
+**Answers.** 1. The first has one, for $\frac1{n^2+5}$ is less than $\frac1{n^2}$. The second has none, for $\frac1{\sqrt n}$ is at least $\frac1n$. Here $p$ is one half. 2. Yes. If one takes away finitely many lines, there is still a ceiling. The rest is less than the rest of the baker's bill, and that is $2-(2-\frac1{1000000})$, one millionth. 3. No. The number $\frac1{1000}$ is greater than $0$, so your bill behaves like the stones and has no total. Your totals are only about a thousand times smaller at each moment, and a thousandth of something without a ceiling has no ceiling.
 :::
 
-## Where the story is not quite true
+## History notes
 
-For ninety stones nobody needs an endless bill. The shepherd could have added the first ninety lines of the neighbour, which gives 98.90. The ceiling is better all the same, because it holds without anybody agreeing on the ninety. And with so many lines the prices become silly. In line ninety the neighbour may ask for about one hundredth of a crown, and no lime burner writes a bill for that.
+**The bill without a nine.** The bill with $1,\frac12,\frac13,\ldots$ has no total. In 1914 A. J. Kempner took out all the fractions with a digit $9$ in the number below the line, such as $\frac19$, $\frac1{19}$ and $\frac1{92}$. He proved that what is left has a sum, and that it is less than $90$. The sum itself is about $22.92$. A ceiling can be found with the bundles of this tale. There are $8\cdot9^{d-1}$ numbers with $d$ digits and no nine, and each of their items is at most $\frac1{10^{d-1}}$. So the bundle is at most $8\cdot(\frac9{10})^{d-1}$, and all the bundles together stay under $80$. Here too one knows that there is a total before anybody can say what it is.
 
-A ceiling is also not a price. It only says that there is a sum. If you want to know the sum itself, you have to add, or you need a good idea, and for many series nobody has had one.
-
-## On the landing
-
-In the evening the horn sang. It was the first time in thirty years that somebody had laid a stone, and the shepherd had thought about the matter while he counted his sheep.
-
-::: verse
-| What will it cost? I cannot tell,
-| and nor can you, my dear.
-| But nowhere does it pass the mark
-| that I have written here.
-| For he asks more, each stone but one,
-| and his bill has a top.
-| So you may write another line
-| and never have to stop.
-:::
-
-"*My dear*," said Dolsemm. She was red in the face, but that could have been the cold.
-
-It was not very cold, and that was the trouble. In the night a warm wind came up the river. It brought fog, and the fog lay down on the stones and froze. At ten Dolsemm went out once more with the lantern to push the pile. The pile stood. Dolsemm did not. She came down from the first stone to the last, sitting, slowly and with great dignity, and her hat stayed on.
-
-"Tomorrow nobody goes up there without nails under his boots," she said from the snow.
-
-"Where does one get boots like that?" asked Alice.
-
-"There's a man who rents them out," said Dolsemm. "By the half hour."
-
-The professor closed his eyes. "Let me guess his name," he said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Without the nines**
-
-The harmonic series has no ceiling. In 1914 the mathematician Kempner took something out of it: each fraction with the digit 9 in the number below the line. So one ninth has to go, and one nineteenth, and all from one ninetieth to one ninety-ninth. This looks like a small loss. But long numbers nearly all have a nine somewhere, and what is left has a ceiling. Kempner proved that it stays below 90. In truth it comes to rest at about 22.92. Robert Baillie, who has worked out such sums exactly, calls them curious.
-
-*Source: R. Baillie, "Summing the curious series of Kempner and Irwin", arXiv 0806.4410, 2008.*
-:::
-
-::: card
-**At work today · A ceiling in the contract**
-
-Sometimes nobody can say beforehand how much work a job will be. The rules for purchases by the government of the United States have a kind of contract for this. The state pays for the hours that were worked and for the material. But this is allowed only if no other kind of contract fits, and only if one line is in it: "a ceiling price that the contractor exceeds at its own risk". The rules also say why somebody must keep an eye on the work. A contract like this gives nobody a reason to save. The shepherd would have understood that at once.
-
-*Source: Federal Acquisition Regulation, 16.601, "Time-and-materials contracts", acquisition.gov.*
-:::
-
-::: links
-**Next tale:** 4.4, *Each a Part of the Last*. Edmund rents out boots, and his tariff has neither a neighbour nor a ceiling on it.
-
-**Look back:** 3.1, *The Water That Never Runs Over*. What only goes up and has a lid comes to rest.
-
-**A postcard from the station T3** (Analytic Number Theory): *"Dear Oliver, we add one over each prime number, and there is no ceiling. To pass three we needed 361,139 of them. We start on four tomorrow. The key goes to our grandchildren. Edmund & Sons, Night Shift Branch."*
-
-**In the Math3 Handbook:** N1, section 4.3, theorem `thm:comparison-test`, propositions `prop:ser-nonneg-bounded`, `prop:ser-limit-comparison`, `prop:ser-condensation` and `prop:p-series`, example `ex:ser-comparison-wrong`, pitfall `pit:ser-comparison-signs`.
-:::
+*Source: R. Baillie, "Summing the curious series of Kempner and Irwin", arXiv 0806.4410.*
