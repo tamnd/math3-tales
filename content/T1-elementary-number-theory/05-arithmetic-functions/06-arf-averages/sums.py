@@ -1,5 +1,5 @@
-"""The numbers of T1 5.6: stamps counted by pages and by divisors, the folded sheet, the mean and the logarithm, pairs without a common divisor."""
-from math import gcd, isqrt, log
+"""The numbers of T1 5.6: stamps counted by pages and by divisors, the folded sheet, the mean and the logarithm."""
+from math import isqrt, log
 
 LIMIT = 100000
 
@@ -22,15 +22,6 @@ def folded(x):
     """The same count with the sheet folded: only the columns up to the root of x."""
     s = isqrt(x)
     return 2 * sum(x // d for d in range(1, s + 1)) - s * s
-
-
-def phi(n):
-    return sum(gcd(k, n) == 1 for k in range(1, n + 1))
-
-
-def coprime(side):
-    """The pairs (a, b) with both numbers from 1 to side and no common divisor larger than 1."""
-    return [(a, b) for a in range(1, side + 1) for b in range(1, side + 1) if gcd(a, b) == 1]
 
 
 TAU = sieve(LIMIT)
@@ -57,11 +48,6 @@ if __name__ == '__main__':
     assert [round(PAGES[x] / x, 2) for x in PAGES] == [2.7, 4.82, 7.07, 9.37, 11.67, 13.97]
     assert [round(log(x), 2) for x in PAGES] == [2.3, 4.61, 6.91, 9.21, 11.51, 13.82] and round(log(2), 2) == .69
     assert round(sum(1 / d for d in range(1, 101)), 2) == 5.19
-    phis = [phi(n) for n in range(0, 101)]
-    assert phis[1:11] == [1, 1, 2, 2, 4, 2, 6, 4, 6, 4] and sum(phis[:11]) == 32 and len(coprime(10)) == 63 == 2 * 32 - 1
-    assert len(coprime(40)) == 979 and round(979 / 16, 1) == 61.2 and len(coprime(100)) == 6087 == 2 * sum(phis) - 1
-    assert all(len(coprime(m)) == 2 * sum(phis[:m + 1]) - 1 for m in range(1, 41))
     assert PAGES[1000000] == 2 * sum(1000000 // d for d in range(1, 1001)) - 1000 ** 2 and 180 // 7 == 25
     assert columns(20) == 66 and 2 * (20 + 10 + 6 + 5) - 16 == 66 and round(log(1000) + log(1000), 2) == 13.82
-    assert sum(phi(n) for n in range(1, 13)) == 46 and len(coprime(12)) == 91
     assert TAU[1:101].count(2) == 25 and [n for n in range(1, 101) if TAU[n] % 2] == [k * k for k in range(1, 11)]

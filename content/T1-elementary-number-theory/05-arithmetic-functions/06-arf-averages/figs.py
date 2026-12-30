@@ -1,8 +1,6 @@
-"""The ten pictures of T1 5.6: page 12, the stamps by rows and columns, the stacks, the fold, 482 stamps, the calm mean, equal areas, the steps, pairs of strangers, the road."""
-from math import log
-
+"""The nine pictures of T1 5.6: page 12, the stamps by rows and columns, the stacks, the fold, 482 stamps, the calm mean, equal areas, the steps, the road."""
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import TAU, coprime
+from sums import TAU
 
 GREEN = '#2f8462'
 PURPLE = '#7b3fa0'
@@ -10,21 +8,21 @@ TEXT = {
     'en': dict(
         page='page 12', box='500 stamps', divisor='divisor', pages='page', row='sum', col='column: the divisor d', high='height e', product='d · e = 10',
         stacks='3 stacks: 18', rows='3 rows: 18', corner='corner: 9', ten='10 stacks: 291', tenrows='10 rows: 291', hundred='corner: 100', sum='2 · 291 − 100 = 482',
-        bars='divisors of n', mean='average up to n', logn='log n', area='area', place='place t', height='height 1/t', under='under the curve', over='over the curve',
-        a='n', b='k', road=[('One box of ink', 'enough for 100 pages?'), ('Ask the divisors', '10 + 5 + 3 + 2 + 2 + 5'), ('Fold the sheet', '2 · 291 − 100 = 482'), ('An average page', '4.82 stamps'),
-                            ('Area under 1/t', 'log x, wrong by less than 1'), ('Pairs of strangers', '979 of 1600')],
+        bars='divisors of n', mean='average up to n', area='area', place='place t', height='height 1/t', under='under the curve', over='over the curve',
+        road=[('One box of ink', 'enough for 100 pages?'), ('Ask the divisors', '10 + 5 + 3 + 2 + 2 + 5'), ('Fold the sheet', '2 · 291 − 100 = 482'), ('An average page', '4.82 stamps'),
+                            ('Equal areas', 'twice the pages, 0.69 more'), ('Area under 1/t', 'log x, at most 1 off')],
         titles=['Page 12 with six stamps, and a box of ink with an octopus on the lid', 'A table of ten pages and ten divisors with a stamp at each multiple', 'Ten stacks of stamps under a hyperbola, each stamp with its page number',
-                'The ten stacks with the fold, three stacks, three rows and the corner square', 'The 482 stamps for a hundred pages with ten stacks and ten rows', 'Bars for the number of divisors up to 100, with the average and the logarithm',
-                'Three pieces of equal area under the curve 1/t', 'The steps 1/n below the curve, and moved by one above it', 'The 979 pairs of strangers in a square of side 40', 'The steps of the tale']),
+                'The ten stacks with the fold, three stacks, three rows and the corner square', 'The 482 stamps for a hundred pages with ten stacks and ten rows', 'Bars for the number of divisors up to 100, with the average',
+                'Three pieces of equal area under the curve 1/t', 'The steps 1/n below the curve, and moved by one above it', 'The steps of the tale']),
     'vi': dict(
-        page='trang 12', box='500 con dấu', divisor='ước', pages='trang', row='tổng', col='cột: ước d', high='độ cao e', product='d · e = 10',
+        page='trang 12', box='500 dấu', divisor='ước', pages='trang', row='tổng', col='cột: ước d', high='độ cao e', product='d · e = 10',
         stacks='3 chồng: 18', rows='3 hàng: 18', corner='góc: 9', ten='10 chồng: 291', tenrows='10 hàng: 291', hundred='góc: 100', sum='2 · 291 − 100 = 482',
-        bars='số ước của n', mean='trung bình đến n', logn='log n', area='diện tích', place='vị trí t', height='độ cao 1/t', under='dưới đường cong', over='che đường cong',
-        a='n', b='k', road=[('Một hộp mực', 'đủ cho 100 trang không?'), ('Hỏi các ước', '10 + 5 + 3 + 2 + 2 + 5'), ('Gập đôi tờ giấy', '2 · 291 − 100 = 482'), ('Trang trung bình', '4,82 con dấu'),
-                            ('Diện tích dưới 1/t', 'log x, lệch chưa đến 1'), ('Các cặp số lạ nhau', '979 trong 1600')],
-        titles=['Trang 12 với sáu con dấu, và hộp mực có hình bạch tuộc trên nắp', 'Bảng mười trang và mười ước, mỗi bội một con dấu', 'Mười chồng con dấu dưới đường hyperbol, trên mỗi con dấu có số trang',
-                'Mười chồng cùng nếp gập, ba chồng, ba hàng và ô vuông ở góc', 'Cả 482 con dấu của một trăm trang với mười chồng và mười hàng', 'Các cột ghi số ước đến 100, cùng số trung bình và lôgarit',
-                'Ba mảnh cùng diện tích dưới đường cong 1/t', 'Các bậc 1/n nằm dưới đường cong, và khi dời một ô thì che đường cong', 'Các cặp số nguyên tố cùng nhau trong ô vuông cạnh 40', 'Các chặng của câu chuyện']),
+        bars='số ước của n', mean='trung bình đến n', area='diện tích', place='vị trí t', height='độ cao 1/t', under='dưới đường cong', over='che đường cong',
+        road=[('Một hộp mực', 'đủ cho 100 trang không?'), ('Hỏi các ước', '10 + 5 + 3 + 2 + 2 + 5'), ('Gập đôi tờ giấy', '2 · 291 − 100 = 482'), ('Trang trung bình', '4,82 dấu'),
+                            ('Diện tích bằng nhau', 'gấp đôi trang, thêm 0,69'), ('Diện tích dưới 1/t', 'log x, lệch nhiều nhất 1')],
+        titles=['Trang 12 với sáu dấu, và hộp mực có hình bạch tuộc trên nắp', 'Bảng mười trang và mười ước, mỗi bội một dấu', 'Mười chồng dấu dưới đường hyperbol, trên mỗi dấu có số trang',
+                'Mười chồng cùng nếp gập, ba chồng, ba hàng và ô vuông ở góc', 'Cả 482 dấu của một trăm trang với mười chồng và mười hàng', 'Các cột ghi số ước đến 100, cùng số trung bình',
+                'Ba mảnh cùng diện tích dưới đường cong 1/t', 'Các bậc 1/n nằm dưới đường cong, và khi dời một ô thì che đường cong', 'Các chặng của câu chuyện']),
 }
 
 
@@ -93,7 +91,7 @@ def hyperbola(t, num):
     s = Sheet(700, 372)
     x0, y0, a = 190, 316, 29
     stacks(s, x0, y0, a, lambda d, e: PURPLE)
-    s.curve([(x0 + a * u / 20, y0 - a * 200 / u) for u in range(20, 216, 4)], ORANGE, 2.5)
+    s.curve([(x0 + a * (u / 20 - .5), y0 - a * (200 / u - .5)) for u in range(19, 221)], ORANGE, 3)  # through the middle of the stamps with page 10
     s.text(x0 + 5 * a, y0 + 44, t['col'], size=15, bold=True)
     s.text(x0 - 36, y0 - 5 * a, t['high'], size=15, bold=True, at='end')
     s.text(x0 + 5.2 * a, y0 - 4.6 * a, t['product'], '#a85a00', 'start', 16, True)
@@ -136,14 +134,11 @@ def calm(t, num):
         s.rect(round(x0 + (n - 1) * w + .7, 1), y0 - TAU[n] * h, w - 1.4, TAU[n] * h, '#cbb8dc')
     for n in range(0, 101, 10):
         s.text(x0 + (n - .5) * w if n else x0 + w / 2, y0 + 18, n or 1, GREY, size=14)
-    s.curve([(x0 + (n - .5) * w, y0 - log(n) * h) for n in range(1, 101)], ORANGE, 2.2)
     s.curve([(x0 + (n - .5) * w, y0 - sum(TAU[1:n + 1]) / n * h) for n in range(1, 101)], INK, 3)
-    s.rect(120, 304, 14, 14, '#cbb8dc')
-    s.text(140, 316, t['bars'], at='start', size=15)
-    s.line(290, 311, 316, 311, INK, 3.4)
-    s.text(322, 316, t['mean'], at='start', size=15)
-    s.line(500, 311, 526, 311, ORANGE, 2.4)
-    s.text(532, 316, t['logn'], at='start', size=15)
+    s.rect(200, 304, 14, 14, '#cbb8dc')
+    s.text(220, 316, t['bars'], at='start', size=15)
+    s.line(370, 311, 396, 311, INK, 3.4)
+    s.text(402, 316, t['mean'], at='start', size=15)
     return s
 
 
@@ -184,21 +179,6 @@ def steps(t, num):
     return s
 
 
-def pairs(t, num):
-    s = Sheet(700, 396)
-    x0, y0, a = 176, 364, 8.6
-    s.rect(x0, y0 - 40 * a, 40 * a, 40 * a, '#fffaf0', GREY, 1)
-    for x, y in coprime(40):
-        s.rect(round(x0 + (x - 1) * a + 1.3, 1), round(y0 - y * a + 1.3, 1), 6, 6, BLUE if y <= x else ORANGE)
-    s.line(x0, y0, x0 + 40 * a, y0 - 40 * a, INK, 1.2)
-    for k in (1, 10, 20, 30, 40):
-        s.text(x0 + (k - .5) * a, y0 + 18, k, GREY, size=14)
-        s.text(x0 - 8, y0 - (k - .5) * a + 5, k, GREY, 'end', 14)
-    s.text(x0 + 20 * a + 40, y0 + 22, t['a'], bold=True, size=16)
-    s.text(x0 - 34, y0 - 20 * a - 26, t['b'], bold=True, size=16)
-    return s
-
-
 def road(t, num):
     s = Sheet(700, 215)
     s.road(t['road'])
@@ -206,7 +186,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((box, table, hyperbola, fold, big, calm, areas, steps, pairs, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((box, table, hyperbola, fold, big, calm, areas, steps, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 
