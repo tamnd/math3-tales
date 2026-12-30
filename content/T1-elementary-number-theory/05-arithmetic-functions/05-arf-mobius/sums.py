@@ -1,6 +1,6 @@
-"""The numbers of T1 5.5: the stamps, the strings and rings of beads, the lamps of 12 and the balance of the first hundred stamps."""
+"""The numbers of T1 5.5: the stamps, the strings and rings of beads, the lamps of 12, the test of Fermat and the sum of the first hundred stamps."""
 from itertools import accumulate, product
-from math import gcd, isclose, log
+from math import gcd, isclose
 
 
 def primes_in(n):
@@ -41,21 +41,6 @@ def rings(n):
     return sorted({min(s[k:] + s[:k] for k in range(n)) for s in strings(n) if block(s) == s})
 
 
-def irreducible(n, p):
-    """How many polynomials with leading coefficient 1 and degree n cannot be split modulo p."""
-    def times(f, g):
-        h = [0] * (len(f) + len(g) - 1)
-        for i, x in enumerate(f):
-            for j, y in enumerate(g):
-                h[i + j] = (h[i + j] + x * y) % p
-        return tuple(h)
-
-    def monic(k):
-        return [(*low, 1) for low in product(range(p), repeat=k)]
-    split = {times(f, g) for k in range(1, n // 2 + 1) for f in monic(k) for g in monic(n - k)}
-    return len(monic(n)) - len(split)
-
-
 HONEST = {n: sum(block(s) == s for s in strings(n)) for n in range(1, 9)}
 KINDS = {d: sum(len(block(s)) == d for s in strings(6)) for d in divisors(6)}
 RINGS = rings(6)
@@ -79,11 +64,10 @@ if __name__ == '__main__':
     sigma, tau = (lambda n: sum(divisors(n))), (lambda n: len(divisors(n)))
     phi = lambda n: sum(gcd(k, n) == 1 for k in range(1, n + 1))  # noqa: E731
     assert [28 - 12 - 7 + 3, 6 - 4 - 3 + 2, 12 - 6 - 4 + 2, 4096 - 64 - 16 + 4] == [12, 1, 4, 4020]
-    assert [back(g, 12) for g in (sigma, tau, int, lambda k: 2 ** k)] == [12, 1, 4, 4020] and isclose(back(log, 12), 0, abs_tol=1e-12)
+    assert [back(g, 12) for g in (sigma, tau, int, lambda k: 2 ** k)] == [12, 1, 4, 4020]
     assert all(back(sigma, n) == n and back(tau, n) == 1 and back(int, n) == phi(n) for n in range(1, 300))
-    assert all(isclose(back(log, n), log(primes_in(n)[0]) if len(set(primes_in(n))) == 1 else 0, abs_tol=1e-9) for n in range(2, 300))
     assert isclose(12 * (1 - 1 / 2) * (1 - 1 / 3), 4) and 1000 - 500 - 200 + 100 == 400 == phi(1000) and [mu(d) for d in (1, 2, 5, 10)] == [1, -1, -1, 1]
-    assert irreducible(4, 2) == 3 == HONEST[4] // 4 and [irreducible(n, 2) for n in range(1, 7)] == [2, 1, 2, 3, 6, 9]
+    assert 341 == 11 * 31 and (2 ** 341 - 2) % 341 == 0
     assert (STAMPS.count(1), STAMPS.count(-1), STAMPS.count(0)) == (31, 30, 39)
     assert (min(accumulate(STAMPS)), max(accumulate(STAMPS)), sum(STAMPS)) == (-4, 2, 1)
     assert back(lambda k: 3 ** k, 4) == 81 - 9 == 72 and 72 // 4 == 18 and sum(mu(d) for d in divisors(60)) == 0

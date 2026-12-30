@@ -1,9 +1,9 @@
-"""The eight pictures of T1 5.5: the paw on page 6, the dishonest strings, the bags of 30 in pairs, the lamps, a ring cut open, nine rings, a hundred stamps, the road."""
+"""The seven pictures of T1 5.5: the paw on page 6, the dishonest strings, the bags of 30 in pairs, the lamps, a ring cut open, nine rings, the road."""
 from math import cos, pi, sin
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
-from sums import HONEST, RINGS, SAMPLE, STAMPS, mu, primes_in
+from sums import HONEST, RINGS, SAMPLE, mu, primes_in
 
 GREEN = '#2f8462'
 PURPLE = '#7b3fa0'
@@ -13,17 +13,17 @@ TEXT = {
     'en': dict(
         page='page', eight='a string of 3, twice: 8', four='a string of 2, three times: 4', both='in both: 2', sum='8 + 4 − 2 = 10 dishonest strings',
         without='without the 2', withit='with the 2', by2='multiples of 2', by3='multiples of 3',
-        plus='plus', minus='minus', none='nothing',
+        plus='plus', minus='minus',
         road=[('A paw on page 6', '64 strings, some honest'), ('Taken away twice', '64 − 8 − 4 + 2'), ('Bags in pairs', 'the stamps cancel'), ('Möbius inversion', 'from sums to the book'), ('Strangers', '12 − 6 − 4 + 2 = 4'), ('Rings', '54 ÷ 6 = 9')],
         titles=['An open book with purple paws on page 6, and the cat beside the ink pad', 'The dishonest strings with six beads in two overlapping rings', 'The eight bags of 30 in four pairs with opposite stamps', 'Twelve lamps, with the multiples of 2 and of 3 switched off',
-                'A ring of six beads and the six strings that one can cut from it', 'The nine primitive rings with six beads in two colours', 'The stamps of the numbers 1 to 100 in ten rows', 'The steps of the tale']),
+                'A ring of six beads and the six strings that one can cut from it', 'The nine primitive rings with six beads in two colours', 'The steps of the tale']),
     'vi': dict(
         page='trang', eight='chuỗi 3 hạt, hai lần: 8', four='chuỗi 2 hạt, ba lần: 4', both='ở cả hai: 2', sum='8 + 4 − 2 = 10 chuỗi không thật',
         without='không có khối 2', withit='có khối 2', by2='bội của 2', by3='bội của 3',
-        plus='cộng', minus='trừ', none='không gì cả',
+        plus='cộng', minus='trừ',
         road=[('Dấu chân ở trang 6', '64 chuỗi, mấy chuỗi thật?'), ('Bớt hai lần', '64 − 8 − 4 + 2'), ('Túi đứng thành cặp', 'các con dấu khử nhau'), ('Nghịch đảo Möbius', 'từ tổng về quyển sổ cũ'), ('Các số lạ', '12 − 6 − 4 + 2 = 4'), ('Những chiếc vòng', '54 : 6 = 9')],
-        titles=['Quyển sổ mở có dấu chân tím ở trang 6, con mèo ngồi cạnh hộp mực dấu', 'Các chuỗi sáu hạt không thật nằm trong hai vòng giao nhau', 'Tám túi của 30 xếp thành bốn cặp mang con dấu trái nhau', 'Mười hai ngọn đèn, các bội của 2 và của 3 đã tắt',
-                'Một chiếc vòng sáu hạt và sáu chuỗi cắt ra từ vòng ấy', 'Chín vòng nguyên thủy sáu hạt với hai màu', 'Con dấu của các số từ 1 đến 100 trong mười hàng', 'Các chặng của câu chuyện']),
+        titles=['Quyển sổ mở có dấu chân tím ở trang 6, con mèo ngồi cạnh hộp mực', 'Các chuỗi sáu hạt không thật nằm trong hai vòng giao nhau', 'Tám túi của 30 xếp thành bốn cặp mang con dấu trái nhau', 'Mười hai ngọn đèn, các bội của 2 và của 3 đã tắt',
+                'Một chiếc vòng sáu hạt và sáu chuỗi cắt ra từ vòng ấy', 'Chín vòng nguyên thủy sáu hạt với hai màu', 'Các chặng của câu chuyện']),
 }
 
 
@@ -165,20 +165,6 @@ def nine(t, num):
     return s
 
 
-def hundred(t, num):
-    s = Sheet(700, 366)
-    for i, v in enumerate(STAMPS):
-        x, y = 196 + 34 * (i % 10), 40 + 33 * (i // 10)
-        stamp(s, x, y, v, 13)
-    for k in range(10):
-        s.text(166, 45 + 33 * k, 10 * k + 1, GREY, 'end', 14)
-        s.text(196 + 34 * k, 18, f'+{k}' if k else '+0', GREY, size=14)
-    for i, (v, name) in enumerate(((1, 'plus'), (-1, 'minus'), (0, 'none'))):
-        stamp(s, 566, 130 + 40 * i, v, 13)
-        s.text(590, 135 + 40 * i, f'{t[name]}: {STAMPS.count(v)}', at='start', size=15)
-    return s
-
-
 def road(t, num):
     s = Sheet(700, 215)
     s.road(t['road'])
@@ -186,7 +172,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((book, venn, pairs, lamps, cut, nine, hundred, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((book, venn, pairs, lamps, cut, nine, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

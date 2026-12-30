@@ -45,12 +45,12 @@ $$64-8-4+2=54$$
 |     And once, I think, would surely do.
 |
 | You owe me one. So put it back
-|     And mark it with a plus this time,
-| A purple one upon the black,
-|     And we'll be even. End of rhyme."
+|     And mark it with a plus this time.
+| One purple plus upon the black,
+|     And I'll forgive you for the crime."
 :::
 
-Are there no others in both lists? Close such a string to a ring. If it is made of threes, it looks the same after a turn by three beads. If it is made of pairs, it looks the same after a turn by two. Then turn it by three forwards and by two backwards. It has moved by one bead and still looks the same, so each bead has the colour of its neighbour.
+Are there no others in both lists? Close such a string to a ring. If it is made of threes, it looks the same after a turn by three beads. If it is made of pairs, it looks the same after a turn by two. So if it is in both lists, one may turn it by three beads forwards and then by two beads back, and it still looks the same. All in all it has moved by one bead. So each bead has the colour of its neighbour, and there is only one colour.
 
 Fifty-four could be written over the paw. But Alice was looking at the signs. The 64 has a plus, the 8 a minus, the 4 a minus, the 2 a plus. She fetched yesterday's bookmark: 1, $-1$, $-1$, 0, $-1$, 1. And then the clerk of the fifth counter came past with her three stamps, and they were wet with purple ink.
 
@@ -58,7 +58,7 @@ Fifty-four could be written over the paw. But Alice was looking at the signs. Th
 
 One remembers her rule. If a suitcase has two equal blocks, she stamps nothing, $0$. If all blocks are different, she counts them: an even number gets plus, an odd number gets minus. So 1 gets a plus, 2 and 3 a minus, 4 nothing, 5 a minus, and 6, with the blocks 2 and 3, a plus. That is the bookmark. It seems that the undoing book of yesterday is $\mu$.
 
-Six pages prove nothing. What does the undoing book have to do? If one adds up its values at all divisors of $n$, the sum must be 1 for $n=1$ and $0$ for all others. So one has to show that the stamps of all bags of a number cancel each other. This is a strange claim. Why should there always be just as many plus stamps as minus stamps?
+Six pages prove nothing. What does the undoing book have to do? If one adds up its values at all divisors of $n$, the sum must be 1 for $n=1$ and $0$ for all others. So one has to show that the stamps of all bags of a number cancel each other. Why should there always be just as many plus stamps as minus stamps?
 
 Alice packed the bags of 30. In the suitcase are 2, 3 and 5. She laid the bags without a 2 in the upper row: 1, 3, 5, 15. Below each bag she laid the same bag with the 2 in it.
 
@@ -68,11 +68,11 @@ One block more turns even into odd and odd into even. So in each pair there is o
 
 $$\sum_{d\mid n}\mu(d)=\begin{cases}1&\text{for }n=1\\0&\text{for }n>1\end{cases}$$
 
-This is the same as $\mu*1=\varepsilon$. The clerk with the stamps had been writing the undoing book all the time, page by page, and had taken it for a list of moods.
+This is the same as $\mu*1=\varepsilon$. So the undoing book is $\mu$, and the clerk with the stamps had been writing it all the time without knowing it.
 
 ## From the sums back to the book
 
-Now it is clear what the stamps are for. Suppose that somebody has written on page $n$ of a book $g$ the sum of all $f(d)$ for the divisors $d$ of $n$. That is $g=f*1$. If one mixes $g$ with the stamps, the ones go away, and $f$ is left:
+Now it is clear what the stamps are for. Suppose that somebody has written on page $n$ of a book $g$ the sum of all $f(d)$ for the divisors $d$ of $n$. That is $g=f*1$. If one mixes $g$ with the book of stamps, the book $1$ and the book $\mu$ cancel each other, and $f$ is left:
 
 $$f(n)=\sum_{d\mid n}\mu(d)\cdot g\!\left(\frac nd\right)$$
 
@@ -80,7 +80,7 @@ This is **Möbius inversion**. Put into words: take page $n$, go through its div
 
 With the beads it is like this. Every string is an honest one, written once or several times, and the length of the honest one divides $n$. So the 64 strings with six beads are the honest ones of the lengths 1, 2, 3 and 6 together: $2+2+6+54$. The book of all strings is the book of sums, and it can never be spoilt, because on page $n$ stands $2^n$. The divisors 1, 2, 3 and 6 have the stamps plus, minus, minus and plus, and their partners are 6, 3, 2 and 1. That gives $2^6-2^3-2^2+2^1$, Alice's sum with the string of one colour that came back.
 
-Whatever the cat may walk through next, it can be written again. For page 12 one needs only four pages of the book of sums. The divisors 4 and 12 have two equal blocks, and so they do not take part.
+The stamps give back other books in the same way. For page 12 one needs only four pages of the book of sums. The divisors 4 and 12 have two equal blocks, and so they do not take part.
 
 | Book of sums $g$ | Page 12 with stamps: $g(12)-g(6)-g(4)+g(2)$ | The book $f$ comes back |
 |---|---|---|
@@ -88,45 +88,36 @@ Whatever the cat may walk through next, it can be written again. For page 12 one
 | $\tau$, how many divisors | $6-4-3+2=1$ | $1$ |
 | $\mathrm{id}$, the number itself | $12-6-4+2=4$ | $\varphi$, the strangers |
 | $2^n$, all strings | $4096-64-16+4=4020$ | the honest strings |
-| $\log$ | $\log12-\log6-\log4+\log2=0$ | $\Lambda$, one kind of prime |
 
 ## The strangers come back
 
-The third row deserves a second look. The strangers of all the divisors of $n$ add up to $n$, so the third counter is hidden in the most ordinary of all books, the one with $n$ on page $n$. And the stamps fetch it out. With the lamps one can watch how.
+Look at the third row again. The strangers of all the divisors of $n$ add up to $n$, so the third counter is hidden in the most ordinary of all books, the one with $n$ on page $n$. The stamps fetch it out. With the lamps one can watch how.
 
 ![Figure 4. The lamps from 1 to 12. The multiples of 2 are switched off, then the multiples of 3. The lamps 6 and 12 were switched off twice, so 2 is given back in the sum. The four strangers of 12 are left.](figs/04-en.svg)
 
-Six lamps go out because of the 2 and four because of the 3. The lamps 6 and 12 were counted at both, and so one gives back 2. It is the all-blue string once more in another coat. One can also put it as a product. Half of the lamps survive the 2, and of these, two thirds survive the 3:
+Six lamps go out because of the 2 and four because of the 3. The lamps 6 and 12 were counted at both, and so one gives back 2. One can also put it as a product. Half of the lamps survive the 2. These are 1, 3, 5, 7, 9, 11, and each third one of them is a multiple of 3. So two thirds of them survive the 3:
 
 $$\varphi(12)=12\cdot\left(1-\tfrac12\right)\cdot\left(1-\tfrac13\right)=4$$
 
-If you multiply out the brackets, you get $12-6-4+2$. So the product and the stamps say the same. For 1000, with the primes 2 and 5, there are $1000\cdot\frac12\cdot\frac45=400$ strangers, and nobody has to look at a thousand lamps.
+If you multiply out the brackets, you get $12-6-4+2$. For 1000, with the primes 2 and 5, there are $1000\cdot\frac12\cdot\frac45=400$ strangers, and nobody has to look at a thousand lamps.
 
 ## Rings
 
-At noon the bead seller came. He was content with 54, but he sells rings too. He closes a string, and then nobody can see where it began. How many honest rings with six beads are there? One wants to say: 64 strings, six places to begin, so $64\div6$. This is 10 and a remainder of 4, and a remainder of rings is hard to sell.
+At noon the bead seller came. He was content with 54, but he sells rings too. He closes a string, and then nobody can see where it began. A ring may be turned round, but not turned over, because his beads are painted on one side only. How many honest rings with six beads are there? One wants to say: 64 strings, six places to begin, so $64\div6$. This is 10 and a remainder of 4.
 
 ![Figure 5. One honest ring, cut open in six places. It gives six different strings.](figs/05-en.svg)
 
 An honest ring can be cut open in six places, and all six strings are different. If two of them were equal, the ring would look the same after a turn by fewer than six beads. Then it would be made of equal pieces and would not be honest. So the 54 honest strings lie in heaps of exactly six, and there are $54\div6=9$ rings. The dishonest ones do not give full heaps. The all-blue ring gives the same string at each cut. That is why $64\div6$ goes wrong.
 
-![Figure 6. The nine honest rings with six beads.](figs/06-en.svg)
+![Figure 6. The nine honest rings with six beads. Rings that are mirror images count as two, because a ring may not be turned over.](figs/06-en.svg)
 
-There is a present in this. The number of honest strings with $n$ beads can always be divided by $n$, for each number of colours. If $n$ is a prime $p$, only the strings of one colour are dishonest. With $a$ colours these are $a$ strings. So $a^p-a$ can be divided by $p$ for every prime $p$. This is Fermat's little theorem, which people use to test large numbers for primes, and here it was sold with the beads. For $p=7$ and two colours, $128-2=126=7\cdot18$. For 4, which is not a prime, $16-2=14$ cannot be divided by 4, because blue, orange, blue, orange is dishonest too.
+One thing more comes out of this. The number of honest strings with $n$ beads can always be divided by $n$, for each number of colours. If $n$ is a prime $p$, only the strings of one colour are dishonest. With $a$ colours these are $a$ strings. So $a^p-a$ can be divided by $p$ for every prime $p$. This is Fermat's little theorem. For $p=7$ and two colours, $128-2=126=7\cdot18$.
 
-The same count appears where nobody would look for beads. There are polynomials whose coefficients are only 0 and 1, with $1+1=0$. Some of them can be split into factors, as numbers can, and some cannot. With degree 4 there are 3 which cannot be split, just as many as honest rings with four beads. The numbers agree for each degree. A theorem about these polynomials gives them the same sum over the divisors as the strings have, and what has the same sums comes back as the same book.
-
-## A hundred stamps
-
-The clerk of the fifth counter had listened with her mouth open. She got out her list of the first hundred visitors.
-
-![Figure 7. The stamps for the numbers 1 to 100, row by row. Plus 31 times, minus 30 times, nothing 39 times.](figs/07-en.svg)
-
-There is no pattern to be seen here, although the divisors of a single number add up so well. If one adds up the stamps from 1 on, in the order in which the visitors come, the sum up to 100 stays between $-4$ and 2. How far away from 0 it can get later is one of the great questions about the primes. Somebody once believed that he knew. His story is at the end.
+People use it to test large numbers. For 4 one gets $16-2=14$, which cannot be divided by 4, so 4 is not a prime. But the test can only say "not a prime". The number $341=11\cdot31$ is no prime, and still $2^{341}-2$ can be divided by it.
 
 ## The road so far
 
-![Figure 8. From a paw on page 6 to the book of strangers.](figs/08-en.svg)
+![Figure 7. From a paw on page 6 to the book of strangers.](figs/07-en.svg)
 
 The page with the paw was not thrown away. It hangs over the fifth counter, and the clerk sings under it when the registrar is at lunch:
 
@@ -139,9 +130,9 @@ The page with the paw was not thrown away. It hangs over the fifth counter, and 
 |     A nothing, without fuss.
 |
 | The bags come in by two and two,
-|     One with, one less a block.
-| A plus, a minus, out they go,
-|     And I look at the clock.
+|     And one has one block more.
+| A plus, a minus: out they go,
+|     They cancel at the door.
 |
 | But when the number 1 comes in,
 |     With one bag, light as air,
@@ -178,7 +169,7 @@ How to read the signs: $\sum_{d\mid n}$ adds over all divisors $d$ of $n$, and $
 | Giving back | The all-blue string | Do not take away twice |
 | $\varphi(n)=n\prod(1-\frac1p)$ | Twelve lamps | Count strangers without a list |
 | Primitive strings and rings | A ring, cut in six places | Divide by $n$ without a remainder |
-| $p$ divides $a^p-a$ | Only strings of one colour are left out | Test for primes |
+| $p$ divides $a^p-a$ | Only strings of one colour are left out | Show that a number is not a prime |
 
 ## Think about it
 
@@ -192,10 +183,10 @@ How to read the signs: $\sum_{d\mid n}$ adds over all divisors $d$ of $n$, and $
 
 ## History notes
 
-**The lecture that cost nothing.** August Ferdinand Möbius, the only child of a dancing teacher, became professor of astronomy in Leipzig in 1816. He was not a good lecturer, and paying students stayed away. So he had to announce that his lectures were free of charge before anybody thought them worth taking. In 1832 there appeared his paper on turning series back into the ones they came from, and in it is the function that bears his name. He had no sign for it. Franz Mertens gave it the letter $\mu$ in 1874. So the plus and minus stamps waited 42 years for a name on the counter.
+**The lecture that cost nothing.** August Ferdinand Möbius, the only child of a dancing teacher, became professor of astronomy in Leipzig in 1816. He was not a good lecturer, and paying students stayed away. So he had to announce that his lectures were free of charge before anybody thought them worth taking. In 1832 there appeared his paper on turning series back into the ones they came from, and in it is the function that bears his name. He had no sign for it. Franz Mertens gave it the letter $\mu$ in 1874.
 
 *Source: MacTutor History of Mathematics, J. J. O'Connor and E. F. Robertson, "August Ferdinand Möbius"; Jeff Miller, "Earliest Uses of Symbols of Number Theory".*
 
-**Very probable, and false.** In 1897 the same Mertens added up the stamps from 1 to $x$. The sum stayed smaller than $\sqrt x$ in all that he had calculated, and he called it "very probable" that this is always so. It would have been a great piece of luck, because an important guess about the primes, the Riemann hypothesis, would have followed from it. In 1985 A. M. Odlyzko and H. J. J. te Riele proved that he was wrong. Their proof does not name any $x$ at which it fails. So we know that the balance of the stamps breaks out somewhere, and not where.
+**Very probable, and false.** One can also add up the stamps in the order of the visitors, from 1 on. Up to 100 this sum stays between $-4$ and 2. In 1897 the same Mertens calculated much further. The sum up to $x$, taken without its sign, was always smaller than $\sqrt x$, and he called it "very probable" that this never changes. An important guess about the primes, the Riemann hypothesis, would have followed from it. In 1985 A. M. Odlyzko and H. J. J. te Riele proved that he was wrong. Somewhere the sum becomes too large, but their proof does not say where.
 
 *Source: MathWorld, E. W. Weisstein, "Mertens Conjecture"; MacTutor History of Mathematics, "Franz Mertens".*
