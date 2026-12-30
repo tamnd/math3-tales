@@ -65,7 +65,7 @@ Vậy vấn đề không nằm ở cách cộng. Phải hỏi xem cần những 
 
 ## Cần những bức tranh nào
 
-Người vẽ là Victor, họa sĩ của Topolia. Ông có một ngón nghề còn quý hơn tài hoa. Đưa cho ông hai tập đóng không chạm nhau, trong một thành phố mà hai tập như thế bao giờ cũng tách được bằng hai tập mở, tức là một thành phố *chuẩn tắc*. Ông sẽ vẽ một bức tranh đen trên tập thứ nhất, trắng trên tập kia, và không nhảy bậc ở đâu cả. Đó là bổ đề Urysohn ở Chương 7. Ông chỉ cần có người bảo phải tô đen chỗ nào.
+Người vẽ là Victor, họa sĩ của Topolia. Anh có một ngón nghề còn quý hơn tài hoa. Đưa cho anh hai tập đóng không chạm nhau, trong một thành phố mà hai tập như thế bao giờ cũng tách được bằng hai tập mở, tức là một thành phố *chuẩn tắc*. Anh sẽ vẽ một bức tranh đen trên tập thứ nhất, trắng trên tập kia, và không nhảy bậc ở đâu cả. Đó là bổ đề Urysohn ở Chương 7. Anh chỉ cần có người bảo phải tô đen chỗ nào.
 
 Muốn vậy thành phố phải có một danh sách. Hãy coi mỗi tập mở là một tấm thảm. Ở một thành phố tử tế, có những tấm thảm $B_1,B_2,B_3,\dots$ đánh số như đánh số ngày, và muốn trải kín tập mở nào thì cũng chỉ cần thảm trong danh sách ấy. Một danh sách như vậy gọi là **cơ sở đếm được**.
 
