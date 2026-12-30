@@ -1,206 +1,192 @@
 ---
-title: Vị thám tử thích loại trừ
+title: Chàng thám tử thích khử
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Mưa làm trôi hết mực trong cuốn sổ giá của ông Edmund, và từ đêm thứ Bảy, mấy chiếc cân của ông không lần nào giống lần nào. Ông chỉ còn những tờ phiếu của ga hàng, mà trưa thứ Bảy tới đã là phiên chợ. Alice và Oliver tìm được hai cách đọc những tờ phiếu ấy. Giờ thì một ông thanh tra vừa xuống chuyến tàu tối. Ông ta mang theo một chiếc hộp niêm phong, một cuốn truyện trinh thám và một lá đơn khiếu nại.
+Vào đúng ngày trở thành thám tử, Oliver bắt giữ một bao gừng. Cậu buộc dây quanh cổ bao, đặt nó ngồi lên ghế rồi chĩa đèn vào, vì đã đọc ở đâu đó rằng muốn biết sự thật thì phải làm như vậy. Bao gừng không nói gì. Oliver ghi vào sổ: thái độ đáng ngờ.
+
+Chuyện bắt đầu từ mảnh giấy thứ hai trong tiệm ông Edmund. Mảnh này nói đến ba loại bao, mà chẳng ai biết mỗi loại một bao nặng bao nhiêu. Có ba lần cân.
+
+|| Phiếu | Trên cân có | Khối lượng ||
+|---|---|---:|
+| 1 | 1 bao gừng, 1 bao tiêu, 1 bao cà phê | 12 kg |
+| 2 | 2 bao gừng, 1 bao tiêu, 1 bao cà phê | 17 kg |
+| 3 | 1 bao gừng, 2 bao tiêu, 3 bao cà phê | 23 kg |
+
+"Ba nhân chứng," Oliver nói, "mà chẳng ai từng thấy nghi phạm nào đi một mình."
+
+Cậu nói đúng. Không phiếu nào cho biết khối lượng của riêng một bao. Làm sao tách được một bao ra khỏi nhóm, không cần hình vẽ và cũng không trông vào may rủi?
+
+![Hình 1. Ba tờ phiếu. G là gừng, T là tiêu, C là cà phê.](figs/01-vi.svg)
+
+## Hỏi vòng quanh
+
+Gọi $x$, $y$, $z$ lần lượt là số ki-lô-gam của một bao gừng, một bao tiêu và một bao cà phê. Oliver hỏi bao gừng trước. Theo phiếu 1, lấy $12$ trừ phần tiêu và cà phê thì ra gừng: $x=12-y-z$. Vậy là phải biết tiêu. Cậu lại nhìn vào phiếu 1, và phiếu trả lời $y=12-x-z$. Cậu thay điều đó vào dòng của gừng, cộng cộng trừ trừ một hồi, cuối cùng còn lại
+
+$$x=x.$$
+
+Gừng nặng đúng bằng gừng. Cậu đã đem phiếu 1 thay vào chính phiếu 1, tức là đọc đi đọc lại một câu. Muốn biết thêm điều gì, phải đem hai tờ phiếu *khác nhau* ra so với nhau.
+
+::: {.verse}
+**Hỏi cung bao gừng**
+
+| "Khai mau, ngươi nặng bao nhiêu?"
+| Bao gừng ngồi lặng, chẳng điều chi thưa.
+| "Hỏi tiêu!" Hỏi đến quá trưa,
+| Tiêu rằng: "Gừng hết, còn thừa là tôi."
+| Quay sang gừng, hỏi một hồi,
+| Gừng rằng: "Cứ lấy tiêu rồi trừ ra."
+| Vòng quanh cho đến chiều tà,
+| Biết thêm đúng chuyện ở nhà đã hay.
 :::
 
-Sáng thứ Ba, ông thanh tra bắt giữ mấy quả cân.
+## Nhóm giống nhau thì bỏ đi
 
-Có tất cả mười một quả, đều bằng sắt, từ quả mười cân to tướng đến quả bé nhất lúc nào cũng mất và lúc nào cũng nằm dưới gầm quầy. Ông ta bỏ từng quả vào một cái bao, buộc dây lại, nhỏ sáp đỏ lên nút buộc rồi ấn ngón tay cái vào sáp.
+Cô bé Alice đặt phiếu 1 ngay dưới phiếu 2. Cô gạch một bao tiêu trên cả hai phiếu, rồi một bao cà phê, rồi một bao gừng, cũng trên cả hai phiếu. Phiếu 1 chẳng còn gì. Phiếu 2 còn trơ lại đúng một bao gừng.
 
-"Tang vật," ông ta nói. Giọng ông ta nhỏ nhẹ, và ông ta nói câu nào cũng như thể câu ấy đã được ghi vào biên bản. Ông ta tên là Percy, thanh tra cân đo của cả thung lũng và của mười một ngôi làng phía sau nữa.
+![Hình 2. Lấy phiếu 2 trừ phiếu 1. Những gì có trên cả hai phiếu đều bị gạch, chỉ còn một bao gừng.](figs/02-vi.svg)
 
-"Nhưng thế thì tôi lấy gì mà cân!" ông Edmund kêu lên.
+Bao gừng ấy vốn đi chung nhóm với tiêu và cà phê. Trên phiếu 1 cũng có đúng nhóm ấy. Cả nhóm nặng bao nhiêu thì chưa ai biết, nhưng ở phiếu nào cũng nặng như nhau. Lấy phiếu 2 trừ phiếu 1, trừ cả vế trái lẫn vế phải, thì cả nhóm biến mất và chỉ còn một bao gừng: $17-12=5$ ki-lô-gam.
 
-"Theo như tôi nghe được," ông Percy nói, "thì trước đây ông cũng có cân được đâu."
+Ta được phép làm vậy vì phương trình đúng nghĩa là hai vế bằng nhau. Hai lượng bằng nhau, cùng bớt đi hai lượng bằng nhau, thì phần còn lại vẫn bằng nhau. Làm cho một ẩn biến mất theo cách này gọi là **khử** ẩn ấy.
 
-## Tất cả vào một phòng
+Nhưng vừa rồi ta gặp may. Hai phiếu ấy chỉ khác nhau ở gừng. Nếu Alice lấy phiếu 3 trừ phiếu 1, gừng biến mất, nhưng còn lại một bao tiêu và hai bao cà phê, cộng lại nặng $23-12=11$ ki-lô-gam. Không bao nào đứng một mình cả. Có một trăm tờ phiếu thì không thể trông vào may mắn, nên ta cần một kế hoạch lần nào cũng dùng được.
 
-Ông Edmund thức trắng đêm. Ông đã giải gần hết tập phiếu trên đinh, cứ hai tờ một, bằng những con đường của Oliver và những mũi tên của Alice, và ông tự hào lắm. Rồi ông gặp ba tờ phiếu đi liền với nhau. Chúng nói về đường, muối và cà phê, thế là thừa ra một loại. Loại hàng thứ ba đòi bức tranh phải có hướng thứ ba. Hướng ấy đâm thẳng ra khỏi bức tường, và ông đã va mũi vào nó.
+## Bảng số có một vạch ngăn
 
-*1 đường, 1 muối, 1 cà phê. Tổng cộng 12 ki-lô-gam.*
+Muốn theo kế hoạch thì giấy tờ phải gọn. Alice bỏ hết lời và chữ cái, dành cho mỗi ẩn một cột riêng. Sau một vạch dọc, cô ghi con số mà cân đã chỉ. Bảng này gọi là **ma trận mở rộng**, nghĩa là ma trận hệ số được thêm một cột.
 
-*2 đường, 1 muối, 1 cà phê. Tổng cộng 17 ki-lô-gam.*
+![Hình 3. Ma trận mở rộng của ba tờ phiếu. Mỗi hàng là một phiếu, cột cuối là số ki-lô-gam trên cân.](figs/03-vi.svg)
 
-*1 đường, 2 muối, 3 cà phê. Tổng cộng 23 ki-lô-gam.*
+Làm gì với cả hàng thì cũng phải làm với con số ở cột cuối. Ai lấy ba bao khỏi đĩa cân bên trái mà quên đĩa bên phải thì trong tay chỉ còn một tờ phiếu sai.
 
-"Ba nghi phạm," ông Percy nói, "và ba nhân chứng, mà ai cũng chỉ thấy họ đi cả nhóm." Nghe giọng thì biết ông ta khoái lắm. Ông ta ngồi xuống một cái thùng gỗ, đặt cuốn truyện lên bao hàng thấp nhất bên cạnh rồi vặn to ngọn đèn. "Ở chương cuối, thám tử bao giờ cũng gọi mọi người vào một phòng. Vậy ta cũng làm thế. Đường! Anh nặng bao nhiêu?"
+Kế hoạch như sau. Hàng 1 nhận việc khử $x$ ở tất cả các hàng bên dưới. Ở hàng 2, trước $x$ có số $2$, còn ở hàng 1 là số $1$. Vậy ta trừ đi hai lần hàng 1. Con số như thế, ở đây là $2$, gọi là **số nhân**. Hàng 3 có số $1$, nên chỉ cần trừ đi một lần hàng 1.
 
-Đường không nói gì. Nó là một cái bao.
+|| | gừng | tiêu | cà phê | khối lượng ||
+|---|---:|---:|---:|---:|
+| Hàng 2 | 2 | 1 | 1 | 17 |
+| 2 lần hàng 1 | 2 | 2 | 2 | 24 |
+| Hàng 2 mới | 0 | −1 | −1 | −7 |
 
-"Là phần còn lại của mười hai, khi muối và cà phê đã đi ra ạ," Alice nói, vì cũng phải có người trả lời chứ.
+Âm một bao tiêu thì chẳng tiệm nào bán, kể cả tiệm này. Thế nhưng tờ phiếu mới vẫn nói thật. Ta đã trừ quá tay một bao tiêu và một bao cà phê, và hai bao ấy cộng lại nặng $7$ ki-lô-gam. Âm $7$ nghĩa là đã trừ quá $7$ ki-lô-gam, tờ phiếu chỉ nói có vậy.
 
-"Tốt. Còn muối?"
+Hàng 1 xong việc, từ đây không ai động đến nó nữa. Đến lượt hàng 2 khử $y$. Dưới số $-1$ của hàng 2 là số $1$, nên ta cộng hàng 2 vào hàng 3, và $y$ ở đó cũng biến mất.
 
-"Là phần còn lại của mười hai, khi đường và cà phê đã đi ra."
+![Hình 4. Ba bước đến dạng tam giác. Ô xanh là số dùng để khử các số bên dưới.](figs/04-vi.svg)
 
-"Vậy hỏi lại, đường nặng bao nhiêu?"
+Con số làm việc khử trong cột của mình gọi là **phần tử trụ**. Cả cột xoay quanh số ấy, như đòn cân xoay quanh cái trụ. Ở đây ba phần tử trụ là $1$, $-1$ và $1$. Số nhân luôn bằng số cần khử chia cho phần tử trụ. Ở bước cuối, đó là $1$ chia cho $-1$, tức là $-1$. Trừ đi âm một lần một hàng chính là cộng hàng ấy vào, và ta đã làm đúng như vậy.
 
-"Là phần còn lại khi... khoan đã." Alice viết ra giấy. Chỗ nào có muối, cô thay bằng câu cô vừa nói về muối, và cuối cùng trên giấy hiện ra một dòng: *mười hai bằng mười hai*.
+Gặp phân số cũng không sao. Giả sử $2x+4y=10$ nằm trên, $3x+5y=14$ nằm dưới. Số nhân là $3$ chia cho $2$. Một lần rưỡi hàng trên là $3x+6y=15$. Lấy hàng dưới trừ đi, còn lại $-y=-1$.
 
-"Đúng thật," ông Percy nói. "Nhưng tôi biết trước rồi."
+## Xuống hết bậc rồi lại lên
 
-Họ bắt đầu lại từ cà phê, rồi lại từ muối. Bao nào cũng khai về hai bao kia, câu hỏi nào cũng chạy một vòng quanh phòng rồi về đúng cái ghế lúc xuất phát. Nửa tiếng sau, ngọn đèn nóng rực, và chẳng ai có tội.
+Bảng còn lại có dáng một cầu thang, dưới các bậc toàn số $0$. Những số còn lại xếp thành hình tam giác, nên sách gọi đó là **dạng tam giác**. Đọc hàng cuối: $0x+0y+1z=4$. Cuối cùng cà phê đã đứng một mình. Một bao cà phê nặng $4$ ki-lô-gam.
 
-![Hình 1. Tất cả vào một phòng. Các nghi phạm không chối điều gì.](figs/1-room.svg)
+Bây giờ ta đi ngược lên. Hàng hai cho biết $-y-z=-7$. Đã biết $z$, nên $-y=-3$, và bao tiêu nặng $3$ ki-lô-gam. Hàng đầu cho biết $x+y+z=12$, nên bao gừng nặng $12-3-4=5$ ki-lô-gam. Đoạn đường ngược ấy gọi là **thế ngược**. Ở mỗi bậc chỉ còn thiếu đúng một ẩn, vì các hàng bên dưới đã cho biết những ẩn kia.
 
-"Cả ba nhân chứng đều nói thật," ông Percy nói. "Thế mới khổ. Trong truyện thì luôn có một kẻ nói dối, và mình còn có chỗ mà bám vào."
+![Hình 5. Thế ngược, đi từ dưới lên. Mỗi đáp số được thay vào hàng ở trên.](figs/05-vi.svg)
 
-Ông ta với tay lấy cuốn sách. Nó nằm mở trên bao hàng, nhưng không phải ở trang chín mươi. Nó đã lật sang trang chín mươi tư.
+Oliver chưa hài lòng. Theo cậu, vụ án nào chưa có lời khai thì chưa khép được. Thế là các nhân chứng bị hỏi lần cuối. Người ta hỏi những tờ phiếu *ban đầu*, không hỏi những tờ đã sửa:
 
-"Ai đọc trước của tôi?" ông ta hỏi gắt.
+$$5+3+4=12,\qquad 2\cdot5+3+4=17,\qquad 5+2\cdot3+3\cdot4=23.$$
 
-Chẳng ai cả. Ông ta lật ngược lại mà không nhìn, tay che kín chữ, rồi đặt một cái thìa cà phê chặn ngang trang sách.
+Thử lại như vậy gần như chẳng tốn công, mà tìm ra được chỗ tính sai. Nhưng nó không tìm ra chỗ cân sai. Nếu cân chỉ $24$ mà ông Edmund ghi thành $23$, thì mọi phép tính của ta vẫn khớp rất đẹp với một tờ phiếu sai.
 
-## Hai ngón tay
+## Hai người cùng trừ một lúc
 
-Oliver thôi nghe từ lâu rồi. Cậu không thích những câu hỏi chạy vòng tròn, vì lần nào cậu cũng về trước và phải đứng đợi. Cậu ngồi nhìn mấy tờ phiếu, và vì buồn tay nên đặt lên mỗi tờ một ngón, đúng vào chỗ cà phê. Rồi cậu dời cả hai ngón sang chỗ muối.
+Oliver cởi dây cho bao gừng, giờ đã hết bị tình nghi, rồi đề nghị làm cho nhanh hơn. Hai người thì trừ cùng một lúc được chứ sao! Alice lấy phiếu 2 trừ phiếu 1, cậu lấy phiếu 1 trừ phiếu 2. Cả hai đều chép từ phiếu cũ, và cả hai xong việc trong khoảng thời gian của một người. Hai kết quả được đặt lên quầy.
 
-"Lần nào họ cũng có mặt," cậu nói.
+![Hình 6. Hai phép trừ cùng một lúc. Hai phiếu mới nói cùng một điều, và ta mất một nhân chứng.](figs/06-vi.svg)
 
-"Ai?" ông Percy hỏi.
+Phiếu của Alice ghi: một bao gừng nặng $5$. Phiếu của Oliver ghi: âm một bao gừng nặng âm $5$. Tiêu và cà phê đã biến khỏi cả hai phiếu. Giáo sư ngó qua vai hai bạn rồi hỏi bao tiêu nặng bao nhiêu.
 
-"Muối và cà phê ấy ạ. Tờ thứ nhất có một muối, một cà phê. Tờ thứ hai cũng một muối, một cà phê. Hai buổi tối vẫn chừng ấy người. Chỉ thêm đúng một bao đường." Cậu lấy hai tay che muối và cà phê trên cả hai tờ. Tờ thứ nhất còn lại một đường, tờ thứ hai còn lại hai đường. "Mà lại nặng hơn năm cân. Đâu phải tại họ. Cả hai lần họ đều ở đó mà!"
+Hai bạn tìm mãi. Hai nhân chứng đã chép bài của nhau, còn điều mà phiếu cũ biết về tổng của tiêu và cà phê thì mất hẳn. Giờ đây tiêu nặng $9$ ki-lô-gam, cà phê nặng $0$ cũng khớp phiếu của Alice, phiếu của Oliver và phiếu 3, dù không khớp phiếu 1 cũ. Vì thế ta làm từng bước một, và bước nào cũng dùng các hàng như chúng đang có *lúc này*. Hàng đem đi trừ thì vẫn để nguyên trong bảng. Nhờ vậy, điều hàng ấy biết không bị mất.
 
-Ông Percy đặt bút xuống.
+## Số 0 nằm sai chỗ
 
-![Hình 2. Tờ phiếu thứ nhất và tờ thứ hai. Ai có mặt ở cả hai tờ thì chẳng liên quan gì đến phần chênh lệch.](figs/2-twice.svg)
+Mảnh giấy tiếp theo trông y hệt mảnh này, chỉ khác lần cân thứ hai: $1$ bao gừng, $1$ bao tiêu, $2$ bao cà phê, tất cả $16$ ki-lô-gam. Alice khử gừng ở hàng 2 và hàng 3, rồi dừng bút. Đáng lẽ hàng 2 phải khử tiêu ở hàng 3, nhưng chính hàng 2 lại không có tiêu. Chỗ của phần tử trụ là số $0$.
 
-"Mười bảy bớt mười hai," Alice nói. "Đường nặng năm cân!"
+Số $0$ thì không khử được gì. Trừ đi một lần hay một nghìn lần, số bên dưới vẫn y nguyên. Nhưng hàng 3 có tiêu. Các tờ phiếu nằm trên quầy theo thứ tự nào cũng được, nên Alice cho hai hàng đổi chỗ. Sau lần **đổi hàng** ấy, bảng đã có dạng tam giác.
 
-"Thế thì nó được về nhà," Oliver nói. Cậu ôm bao đường ra khỏi quầng sáng của ngọn đèn và đặt nó xuống sau quầy. Nó nặng thật, và cậu thấy năm cân là vừa. "Và nó mang theo năm cân của nó, ở tất cả những tờ có tên nó."
+![Hình 7. Chỗ của phần tử trụ là số 0. Hai hàng dưới đổi chỗ cho nhau.](figs/07-vi.svg)
 
-Alice gạch đi. Tờ thứ nhất chỉ còn một muối và một cà phê, bảy cân. Tờ thứ hai mất hai bao đường, tức là mười cân, thế là lại còn một muối, một cà phê và bảy cân. Vậy hai tờ đầu giờ nói cùng một câu, và một tờ cũng được về nhà luôn. Tờ thứ ba còn hai muối, ba cà phê, mười tám cân.
+Nếu mọi hàng bên dưới cũng có số $0$ ở cột này thì sao? Khi ấy đổi hàng cũng vô ích, và ta không có một đáp số duy nhất. Chuyện gì xảy ra lúc đó, truyện 2.4 sẽ kể.
 
-$$\begin{array}{r}\text{muối}+\text{cà phê}=7\phantom{0}\\2\,\text{muối}+3\,\text{cà phê}=18\end{array}$$
+| Trục trặc | Cách làm | Vì sao |
+|---|---|---|
+| Phần tử trụ khác $1$ | Lấy số cần khử chia cho phần tử trụ | Để hai số triệt tiêu vừa khít |
+| Chỗ của phần tử trụ là số $0$ | Đổi chỗ với một hàng bên dưới | Số $0$ không khử được gì |
+| Bên dưới cũng toàn số $0$ | Dừng lại, đọc truyện 2.4 | Không có đáp số duy nhất |
+| Hai bước sửa hàng của nhau | Làm xong bước này mới đến bước kia | Nếu không sẽ mất một tờ phiếu |
 
-"Hai nghi phạm," ông Percy nói. "Vẫn truyện ấy, nhưng sách mỏng hơn."
+Kế hoạch này không cần biết có bao nhiêu loại bao. Năm loại bao thì cầu thang có năm bậc, một trăm loại thì một trăm bậc. Vì thế có thể giao việc ấy cho máy. Kỹ sư muốn biết từng thanh của cây cầu chịu lực bao nhiêu thì viết các phương trình ở những mối nối, rồi để máy tính dựng cầu thang.
 
-"Bây giờ cháu lại che họ đi," Oliver nói, và cậu lấy tờ dài trừ đi tờ ngắn. Bớt một muối, bớt một cà phê, bớt bảy cân. Nhưng còn lại một muối, hai cà phê và mười một cân. Chẳng ai được về nhà cả.
+![Hình 8. Cầu thang của năm ẩn. Dấu chấm là số bất kỳ, ô xanh là phần tử trụ, bên dưới chỉ có số 0.](figs/08-vi.svg)
 
-Lúc nãy mẹo ấy thành công vì hai tờ phiếu gần giống hệt nhau. Hai tờ này thì không. Vậy là hết mẹo rồi, hay ta có thể làm gì đó với tờ ngắn trước đã? Bạn thử đi rồi hãy đọc tiếp.
+## Con đường đã đi
 
-::: {.play #two-notes}
-![](figs/play-still.svg)
+![Hình 9. Đường đi từ các tờ phiếu đến đáp số đã thử lại.](figs/09-vi.svg)
 
-**Cho một người về nhà.** Có hai tờ phiếu và hai loại hàng. Kéo hai thanh trượt để chọn lấy tờ thứ hai mấy lần, rồi bớt đi tờ thứ nhất mấy lần. Hễ một loại hàng đi mất thì loại kia đứng một mình dưới ánh đèn, và bạn biết nó nặng bao nhiêu. Bao vẽ rỗng là bao bạn đã bớt đi dù nó không có ở đó. Nếu chơi trên giấy, hãy dùng cúc áo hai màu và ghi số cân bên cạnh mỗi hàng.
+Oliver đưa bao gừng về kệ.
+
+::: {.verse}
+**Bài vè cầu thang**
+
+| Hai bên cùng bớt như nhau,
+| Đòn cân đang thẳng, trước sau vẫn yên.
+| Hàng trên khử ẩn đầu tiên,
+| Hàng hai khử ẩn kế liền phía sau.
+| Xuống cho hết bậc thang sâu,
+| Còn trơ một ẩn, giấu đâu được gì.
+| Quay lên, từng bậc mà đi,
+| Mỗi hàng một ẩn, khó gì mà lo.
+| Xong rồi, chớ vội reo hò,
+| Đem ra phiếu cũ, hỏi cho thật tường.
 :::
 
-Oliver đi một vòng quanh quầy. Làm thế thì cậu nghĩ ra.
-
-"Nếu người ta giao hai lần thì sao," cậu nói.
-
-"Giao cái gì hai lần?"
-
-"Tờ ngắn. Một muối một cà phê là bảy cân. Thế thì hai muối hai cà phê là mười bốn cân. Chẳng ai cân cả, nhưng nó phải thế. *Bây giờ* mới trừ!" Cậu che hai muối bên này, hai muối bên kia. Cậu che hai cà phê, và còn thừa ra một cà phê. "Mười tám bớt mười bốn."
-
-"Bốn," Alice nói.
-
-"Cà phê về nhà," Oliver nói.
-
-Sau nó thì muối cũng về được, vì trên tờ ngắn chỉ còn mỗi muối, và bảy bớt bốn là ba. Ngọn đèn chiếu xuống mặt sàn trống trơn, và ngồi giữa quầng sáng là Euclid, dù chẳng ai hỏi nó câu nào.
-
-"Năm, ba và bốn," Alice nói. "Cộng lại là mười hai. Hai lần năm, thêm ba, thêm bốn là mười bảy. Năm, thêm hai lần ba, thêm ba lần bốn là hai mươi ba."
-
-"Tôi muốn thấy mặt tác giả lúc này quá," ông Percy nói. Ông ta mở sổ tay và viết chậm rãi: *Đừng hỏi tất cả cùng một lúc. Hãy cho hai nhân chứng đối chất, sao cho một cái tên rơi ra. Rồi lại làm thế. Đến khi chỉ còn một người, hắn không đổ cho ai được nữa.* Ông ta nghĩ một lát. "Thám tử của tôi cũng nói vậy đấy. Ai không thể là thủ phạm thì ông ấy cho về nhà hết, rồi xem còn ai ngồi lại. Có điều trong cuốn này thì hơi lâu."
-
-"Thế nếu có mười nghi phạm?" ông Edmund hỏi. "Hay một trăm?"
-
-"Thì cháu làm chín mươi chín lần," Oliver nói, "là cháu biết được một người."
-
-"Còn chín mươi chín người kia?" Alice hỏi.
-
-Oliver há miệng ra. Rồi cậu nhìn thấy. "Họ tự ra hết! Người cuối cùng khai ra người đứng trước, hai người ấy lại khai ra người trước nữa. Giống như cầu thang. Anh đi xuống trong bóng tối, đến bậc cuối có người thắp đèn, rồi anh đi ngược lên, lên bậc nào bậc ấy sáng."
-
-![Hình 3. Cầu thang của Oliver. Cứ xuống một bậc lại bớt một nghi phạm, và dưới cùng chỉ còn một người. Ánh sáng đi từ dưới lên.](figs/3-stairs.svg)
+Ông Edmund đứng xem từ đầu đến cuối, mặt mỗi lúc một tái. Mấy tờ phiếu trên quầy đâu còn là phiếu của ông. Trong đó có số $0$, có cả những bao nặng âm, và trong ba lần cân ấy thì hai lần chiếc cân của ông chưa hề biết đến. Thế mà đáp số lại tính từ mấy tờ phiếu đã sửa. Làm sao chắc được rằng khi sửa phiếu, ta không sửa luôn cả đáp số?
 
 ## Bí mật toán học
 
-Oliver vừa tìm ra cách làm có tên là **phép khử**. Bạn có nhiều phương trình tuyến tính với nhiều ẩn. Bạn giữ lại phương trình thứ nhất và dùng nó để khử ẩn thứ nhất ở mọi phương trình còn lại. Muốn thế, bạn lấy từng phương trình ấy trừ đi một bội của phương trình thứ nhất, và chọn bội sao cho ẩn kia vừa vặn biến mất. Các phương trình còn lại bây giờ là một hệ nhỏ hơn, bớt đi một phương trình và một ẩn. Với hệ nhỏ, bạn lại làm y như vậy. Ở đây, gọi $x$ là đường, $y$ là muối, $z$ là cà phê, ta có:
+> **Ma trận mở rộng:** bảng $[A\mid\mathbf b]$, tức là $A$ có thêm một cột là vế phải $\mathbf b$.
+>
+> **Một bước khử:** nếu phần tử trụ $p$ nằm ở hàng $j$, còn số $q$ nằm bên dưới nó ở hàng $i$, ta thay
+>
+> $$\text{hàng }i\;\longrightarrow\;\text{hàng }i-\frac qp\cdot\text{hàng }j.$$
+>
+> Khi đó chỗ của $q$ thành số $0$. Nếu chỗ của phần tử trụ là số $0$, trước hết phải đổi chỗ với một hàng bên dưới có số khác $0$ ở cột này.
+>
+> **Dạng tam giác:** nếu hệ có $n$ phương trình, $n$ ẩn và khử xong có đủ $n$ phần tử trụ, thì thế ngược từ hàng cuối lên hàng đầu cho đúng một nghiệm.
 
-$$\begin{array}{r}x+y+z=12\\2x+y+z=17\\x+2y+3z=23\end{array}\quad\longrightarrow\quad\begin{array}{r}x+y+z=12\\y+z=7\phantom{0}\\y+2z=11\end{array}\quad\longrightarrow\quad\begin{array}{r}x+y+z=12\\y+z=7\phantom{0}\\z=4\phantom{0}\end{array}$$
+Mũi tên đọc là "trở thành". Với mấy tờ phiếu của ta, bước đầu tiên có $p=1$, $q=2$, $j=1$, $i=2$: hàng 2 trở thành hàng 2 trừ hai lần hàng 1. Vạch dọc trong $[A\mid\mathbf b]$ chỉ là hàng rào, để khỏi nhầm số ki-lô-gam với số bao.
 
-Ở ô giữa, phương trình thứ hai là hai lần phương trình đầu trừ phương trình thứ hai của ô bên trái, còn phương trình thứ ba là phương trình thứ ba trừ phương trình đầu. Oliver làm hơi khác một chút, vì cậu nhìn ra ngay bao đường. Bao giờ cũng có vài lối đi, và cuối cùng chúng gặp nhau.
+## Sổ tay của Alice
 
-Hệ có dạng như ô bên phải gọi là hệ tam giác, và nó rất dễ đọc từ dưới lên. Dòng cuối cho $z=4$. Có nó rồi, dòng trên cho $y=7-4=3$, và dòng đầu cho $x=12-3-4=5$. Đường về này gọi là **thế ngược**.
-
-| | Đi xuống cầu thang | Đi lên cầu thang |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Bạn | Mỗi bậc khử một ẩn | Mỗi bậc tìm ra một ẩn |
-| Bạn dùng | Mỗi lần hai phương trình | Một phương trình và những gì đã biết |
-| Cuối cùng | Một phương trình với một ẩn | Tất cả các ẩn |
+| Khử ẩn | Nhóm giống nhau rời khỏi cả hai phiếu | Bỏ đi một ẩn dù chưa biết nó bằng bao nhiêu |
+| Ma trận mở rộng | Bảng số có hàng rào trước cột khối lượng | Tính không cần chữ, không quên vế phải |
+| Phần tử trụ và số nhân | Một hàng dọn sạch cột bên dưới | Biết trừ hàng nào, trừ mấy lần |
+| Thế ngược | Xuống cầu thang rồi lại lên | Tìm lần lượt từng ẩn |
+| Đổi hàng | Hai tờ phiếu đổi chỗ trên quầy | Tránh số $0$ ở chỗ phần tử trụ |
+| Thử lại | Hỏi các nhân chứng ban đầu | Tìm ra chỗ tính sai |
 
-Phép khử không hỏi các ẩn là gì. Nó dùng được cho bao hàng, cho dòng điện trong mạch, cho giá tiền trên hóa đơn hay các phần của một thứ pha trộn. Nó cũng không hỏi có bao nhiêu ẩn, nhưng thêm ẩn nào bạn phải trả công cho ẩn ấy. Trả bao nhiêu thì là chuyện khác, và chuyện ấy sẽ được kể vào thứ Bảy.
+## Thử nghĩ xem
 
-## Thử tại nhà: ba chiếc phong bì
+1. Giải hệ $x+y=7$, $3x+y=15$ bằng một bước khử và thế ngược. Số nhân là bao nhiêu?
+2. Oliver lấy phiếu 2 trừ hai lần phiếu 1 nhưng quên cột cuối. Phiếu mới nói gì về tiêu và cà phê, và làm sao thấy được nó sai?
+3. Ở dạng tam giác trong Hình 4, ông Edmund sửa số $12$ của hàng đầu thành $13$. Khối lượng của những bao nào thay đổi?
 
-Một người lấy ba phong bì, đánh số 1, 2, 3 rồi bỏ vào mỗi cái mấy chiếc cúc áo. Không ai khác được nhìn. Sau đó người ấy đọc to ba tổng: tổng của phong bì 1, 2 và 3, rồi cũng tổng ấy nhưng phong bì 1 được tính hai lần, rồi cũng tổng ấy nhưng phong bì 2 được tính hai lần. Nếu trong phong bì có 4, 5 và 3 chiếc cúc thì ba tổng là 12, 16 và 17.
-
-Những người còn lại tìm xem mỗi phong bì có bao nhiêu cúc, tìm xong mới được mở. Hết một lượt thì đổi vai. Khi nào thấy dễ quá, hãy chọn những tổng khó hơn. Nhưng phải chọn sao cho người ta giải được, và đó cũng là một câu đố. Nếu tổng thứ ba chỉ là tổng thứ nhất tính hai lần thì sao?
-
-## Câu đố
-
-1. Ông Percy mang tới một vụ án ở làng khác. Nho khô, hạnh nhân và óc chó, mỗi thứ một bao, nặng 9 ki-lô-gam. Thêm một bao hạnh nhân nữa thì được 13. Còn nếu có ba bao óc chó thay vì một thì được 15. Mỗi bao nặng bao nhiêu?
-2. Một quyển vở và hai cây bút chì giá 12 đồng. Hai quyển vở và ba cây bút chì giá 21 đồng. Ở đây không có hai tờ phiếu nào gần giống nhau. Bạn sẽ làm gì trước tiên?
-3. Một ông trưởng ga chỉ cân từng cặp. Đường và muối nặng 8 ki-lô-gam, muối và cà phê nặng 7, đường và cà phê nặng 9. Bạn có tìm được ba trọng lượng mà không phải tính dài dòng không?
-
-::: answers
-**1.** Tờ thứ hai hơn tờ thứ nhất một bao hạnh nhân và 4 ki-lô-gam, vậy hạnh nhân nặng 4. Tờ thứ ba hơn tờ thứ nhất hai bao óc chó và 6 ki-lô-gam, vậy óc chó nặng 3. Còn lại 2 ki-lô-gam cho nho khô. **2.** Lấy tờ thứ nhất hai lần, được hai quyển vở và bốn cây bút chì giá 24 đồng. So với tờ thứ hai, nó hơn một cây bút và 3 đồng. Vậy một cây bút giá 3 đồng, một quyển vở giá $12-6=6$ đồng. **3.** Cộng cả ba tờ lại. Khi ấy bao nào cũng có mặt hai lần, và tổng cộng là 24. Vậy mỗi loại một bao thì nặng 12. Bớt đường và muối đi 8, còn cà phê nặng 4. Cũng như thế, đường nặng 5 và muối nặng 3.
+::: {.answers}
+**Lời giải.** 1. Số nhân là $3$. Hàng hai trở thành $0x-2y=-6$, nên $y=3$ và $x=4$. 2. Phiếu ghi $-y-z=17$, tức là tiêu và cà phê cộng lại nặng âm $17$ ki-lô-gam. Sai ở cột cuối: cậu chưa trừ đi hai lần $12$. 3. Chỉ có gừng, thành $6$ ki-lô-gam. Khi thế ngược, hàng đầu được dùng sau cùng, lúc ấy cà phê và tiêu đã biết rồi.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Ông Percy bảo cả ba nhân chứng đều nói thật. Phép khử cũng tin như thế, và tin vậy thì nguy hiểm. Nếu có một tờ phiếu ghi sai, phép khử chẳng nhận ra gì hết. Nó vẫn thản nhiên đi xuống rồi đi lên cầu thang, và đưa cho bạn ba trọng lượng sai. Vì thế cuối cùng Alice mới thay ba con số vào lại cả ba tờ phiếu. Còn nếu các tờ phiếu chỉ sai chút ít, như phiếu thật ngoài đời, thì những sai số nhỏ cũng đi theo trên cầu thang, và đôi khi chúng lớn dần lên. Các số ở đây tròn trịa là do người kể chuyện chọn. Ngoài đời bạn sẽ gặp một bao cà phê nặng 3,87 cân.
+**Que tính trên bàn tính toán.** Phương pháp trong truyện này nằm ở chương tám của *Cửu chương toán thuật*, một cuốn sách Trung Hoa khoảng hai nghìn năm tuổi. Ẩn ở đó không phải là bao hàng mà là những bó lúa tốt, lúa vừa và lúa xấu. Người ta xếp que tính lên một mặt bàn kẻ ô, mỗi cột là một phương trình. Rồi họ lấy cột này trừ đi một số lần cột kia, cho đến khi còn lại một hình tam giác. Đó chính là cầu thang của chúng ta, đặt nằm nghiêng.
 
-## Trên bến tàu
+*Nguồn: J. F. Grcar, "How Ordinary Elimination Became Gaussian Elimination", Historia Mathematica 38, 2011.*
 
-Họ ăn tối ngoài trời. Ông Percy được mời, và ông ta mang theo cái thìa múc muối của riêng mình, đã qua kiểm định.
+**Con ong và một cái tên nhầm.** Khoảng năm 1670, Isaac Newton nhận xét rằng các sách đại số nhập môn đều bỏ quên quy tắc này, mà theo ông, thiếu nó thì sách chưa đầy đủ. Trong câu ấy ông viết chữ *be* thành *bee*, nghĩa là con ong. Ngày nay người ta gọi phương pháp này là phép khử Gauss. Nhưng chính Gauss lại gọi nó là phép khử thông thường, vì phép ấy đã cũ từ trước khi ông ra đời. Tên ông chỉ được gắn vào sau Chiến tranh thế giới thứ hai, do một sự hiểu lầm.
 
-::: verse
-| Ba bao ngồi một vòng tròn,
-| khai toàn sự thật, lại còn rối thêm.
-| Cho về từng gã êm êm,
-| gã sau cùng hết người kèm, phải khai.
-:::
-
-"Cách làm hay đấy," ông Percy nói. Ông ta đặt ba tờ phiếu cạnh đĩa của mình, bên cạnh nữa là tờ giấy tính của Oliver. Ông ta nhìn qua nhìn lại hồi lâu, càng nhìn càng im lặng, mà với một người ít lời như ông ta thì đâu có dễ.
-
-"Tờ này," ông ta nói. "Hai muối, hai cà phê, mười bốn cân. Ai đã cân?"
-
-"Không ai cả ạ," Oliver nói. "Cháu làm ra đấy."
-
-"Cháu làm ra." Ông Percy lấy thỏi sáp đỏ. "Đây vốn là ba tờ phiếu của ga, có đóng dấu hẳn hoi. Còn bây giờ là ba tờ khác, chữ của cháu. Anh bạn trẻ ạ, cháu đã sửa tang vật."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Que tính trên bàn**
-
-Hơn 2.000 năm trước, ở Trung Quốc, có một bài toán hỏi về lượng thóc của ba loại ruộng. Ba bó loại tốt, hai bó loại vừa và một bó loại xấu cho 39 đấu, và còn hai tờ phiếu nữa kiểu như vậy. Bài toán nằm trong sách *Cửu chương toán thuật*. Người ta xếp các con số bằng que tính vào các ô của một cái bảng, và mỗi tờ phiếu là một cột chứ không phải một hàng. Rồi các cột được đem đối chất từng đôi, cho đến khi chỉ còn lại một loại thóc. Đó chính là cách của Oliver.
-
-*Nguồn: J. F. Grcar, "Mathematicians of Gaussian Elimination", Notices of the AMS 58, 2011.*
-:::
-
-::: card
-**Định lý này của ai? · Không hẳn của Gauss**
-
-Cách làm này mang tên phép khử Gauss, nhưng năm 1809 chính Gauss gọi nó là phép khử thông thường. Newton đã ghi nó lại vào khoảng năm 1670. Ông nhận xét rằng mọi người viết sách nhập môn đều bỏ sót nó, và ông cho là cần phải có. Các sách giáo khoa về sau làm theo ông. Còn Gauss thì nghĩ ra một cách ghi khéo léo cho những người tính toán chuyên nghiệp. Năm 1953, George Forsythe nhầm mà gán cho ông cả cách làm của học trò, và cái tên ấy ở lại đến giờ.
-
-*Nguồn: J. F. Grcar, "Mathematicians of Gaussian Elimination", Notices of the AMS 58, 2011.*
-:::
-
-::: links
-**Truyện sau:** 2.3, *Những chiếc cân biết biến đổi*, nơi một ông thanh tra muốn biết ai cho phép làm những chuyện này.
-
-**Quay lại:** 2.1, *Hai cách nhìn cùng một bí mật*. Ba loại hàng thì khó vẽ, nhưng gạch đi thì chẳng khó gì.
-
-**Bưu thiếp từ ga F2** (Logic): *"Ông Percy thân mến, ba nhân chứng của ông đã tới, và cả ba đều nói thật. Quan tòa mừng lắm. Các luật sư không có việc gì làm nên đang đánh bài. Edmund & Sons, chi nhánh Tòa Án Lời Chính Xác."*
-
-**Bưu thiếp từ ga C3** (Đại số tuyến tính số): *"Oliver thân mến, trước bữa tối chúng tôi cho cả triệu nghi phạm về nhà, và bao giờ cũng lần lượt từng người. Ai ra thì nhớ khép cửa lại. Có gió lùa đấy. Edmund & Sons, chi nhánh Lò Rèn."*
-
-**Trong Math3 Handbook:** A1, mục 2.2, ví dụ `ex:elimination-three` và phương pháp `alg:back-substitution`.
-:::
+*Nguồn: J. F. Grcar, "How Ordinary Elimination Became Gaussian Elimination", Historia Mathematica 38, 2011.*

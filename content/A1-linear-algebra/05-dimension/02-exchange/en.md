@@ -1,238 +1,184 @@
 ---
-title: Everybody's Favourite Key
+title: One Comes In, One Goes Out
+form: 2
 ---
 
-::: sofar
-**The story so far.** The old locks of the village turn only for the ring of keys, and by Saturday at six a few good keys must lie in a box that nobody has seen. On Monday three keys of the Lower Street turned out to be one too many, and each owner was offended. Now it is the turn of the market. It came to Edmund's door late in the evening, in a queue, and everybody in the queue had one key that must on no account be thrown away.
+In Edmund's shop there is a rule that is older than Edmund. A board hangs in the large cupboard, with three hooks on it and a key on each hook, and whoever wants to hang up a new key must first take down an old one. "One comes in, one goes out" is painted across the top. Nobody knows who painted it. It may have been a person with a lot of keys and a small cupboard.
+
+On the first day of the market a customer put a handsome new key on the counter. She did not want money for it. She wanted an old key in exchange, and she did not mind which. Edmund had gone to look for his spectacles, so Oliver served her. He looked along the three hooks and gave her the smallest key, because it seemed to be worth the least.
+
+By noon there was a queue of people whose boxes would not open. What is the right way to pay for a new key with an old one?
+
+## The board that opens everything
+
+The boxes on this market have a lid that can rise. In the lid stands a brass pin, and a key pushes it: east, north, or up. One turn pushes the pin by the arrow of the key, half a turn by half of it, and a turn back the other way. The box opens when the pin has come to a certain place.
+
+![Figure 1. The board before the swap. Each hook has one key, and beside the key stand its three numbers: squares east, squares north, steps up.](figs/01-en.svg)
+
+The key $\mathbf e_1=(1,0,0)$ pushes east, $\mathbf e_2=(0,1,0)$ pushes north, and $\mathbf e_3=(0,0,1)$ pushes up. With them the pin can go everywhere. If it must go to $(3,5,1)$, the turns are $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$. Such a sum is a **linear combination** of the keys, and we shall call it a recipe. The numbers of turns are its **weights**.
+
+When every place has a recipe from the keys on the board, we say that these keys **span** the space. That is the one thing that Edmund promises his customers.
+
+## A new key is made of old ones
+
+The new key is $\mathbf w=(2,1,0)$. It looks like a stranger, but it also pushes the pin to a place, and every place has a recipe. So the board already knows it:
+
+$$\mathbf w=2\mathbf e_1+1\,\mathbf e_2+0\,\mathbf e_3$$
+
+![Figure 2. One turn of the new key does the work of two turns of the east key and one turn of the north key. The up key has no part in it.](figs/02-en.svg)
+
+Now read this line the other way round. The north key is in the recipe of $\mathbf w$, so we can get it out again. Take the two turns east away from $\mathbf w$, and the north key is left: $\mathbf e_2=\mathbf w-2\mathbf e_1$. For the east key we take one turn north away from $\mathbf w$ and then divide by $2$. For the up key there is nothing to take out. Its weight is $0$, and nobody can divide by $0$.
+
+| Old key | Its weight in $\mathbf w$ | Made from $\mathbf w$ and the others | May it leave? |
+|---|---:|---|---|
+| $\mathbf e_1$, east | $2$ | $\mathbf e_1=\tfrac12\mathbf w-\tfrac12\mathbf e_2$ | Yes |
+| $\mathbf e_2$, north | $1$ | $\mathbf e_2=\mathbf w-2\mathbf e_1$ | Yes |
+| $\mathbf e_3$, up | $0$ | Not possible | No |
+
+If the north key leaves, no place is lost. Wherever an old recipe says $\mathbf e_2$, we write $\mathbf w-2\mathbf e_1$ in its stead. The place $(3,5,1)$ had the recipe $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$. Its new recipe is $-7\mathbf e_1+5\mathbf w+\mathbf e_3$, and the pin comes to the same place by a different road.
+
+This is the rule of the exchange. **An old key may leave when its weight in the recipe of the new key is not $0$.** Then the new board spans too.
+
+## What Oliver had done
+
+Oliver had paid with $\mathbf e_3$. The board held the keys east, north, and a mixture of east and north.
+
+![Figure 3. After Oliver's bargain all three keys lie flat on the lid. No turns bring the pin to a place above it.](figs/03-en.svg)
+
+There were still three keys on three hooks, and all three were different. But each of them pushed the pin along the lid, and a sum of pushes along the lid is a push along the lid. A place one step up had been easy at breakfast. Now it could not be reached at all.
+
+::: {.verse}
+**The Smallest Key**
+
+| He gave the up-key for the new.
+|     "It's small," he said, "and plain."
+| The pin went east, the pin went north.
+|     It did not rise again.
+|
+| It could go far, it could go wide,
+|     To any square it chose.
+| But not the thickness of a hair
+|     Above the lid it rose.
+|
+| So ask of every key that comes
+|     Which old ones it contains.
+| Let one of those go out instead,
+|     And every place remains.
 :::
 
-Alice had never been in charge of a counter before. At six in the morning Edmund had said that he would only close his eyes, and he was lying on the sacks with his hat over his face.
+Edmund found his spectacles, ran after the customer, and gave her the north key for the up key. She said that she had not minded in the first place.
 
-"It's quite simple," he had told her. "The locks of the market use three bolts, the third, the fourth and the fifth. These three keys open all of it. I found that out at midnight." On the counter lay three old keys with ribbons on them. The red one moved the first of the three bolts by one step, and nothing else. The blue one did that with the second bolt, and the green one with the last bolt. "If somebody wants their own key in, then one of the three goes out. The box doesn't grow."
+## Three swaps
 
-"Which one goes out?"
+During the week three more customers came with new keys. Edmund liked the new keys, and he decided to give away only old ones. Each time Alice first wrote the recipe of the new key from the keys that hung on the board at that hour.
 
-But he was already asleep.
+![Figure 4. The board on four days. In each swap the old key that leaves has a weight that is not 0 in the recipe of the new key. The new keys are orange.](figs/04-en.svg)
 
-So Alice opened the door, and the first person in the queue was Nell.
+Let $\mathbf w_1=(2,1,0)$ be the first new key. The second is $\mathbf w_2=(1,1,1)$, and its recipe has $a$ turns of $\mathbf e_1$, $b$ turns of $\mathbf w_1$ and $c$ turns of $\mathbf e_3$. Of these three only $\mathbf w_1$ pushes north, so $b=1$. Only $\mathbf e_3$ pushes up, so $c=1$. To the east they push $a+2b$ squares, and this must be $1$, so $a=-1$. The recipe is $-\mathbf e_1+\mathbf w_1+\mathbf e_3$, and all the others are found in the same way.
 
-## The ugliest key
+Neither old key has the weight $0$, so either of them could go. This time the up key was allowed to leave, because the new key itself pushes up.
 
-Nell's key read $(2,1,0)$. It moved the first bolt by two steps and the second one by one. She laid it on the counter beside the others and left her hand on it.
+Then came a key with the numbers $(0,1,2)$, and there was trouble. Its recipe is $-\mathbf w_1+2\mathbf w_2$, and the only old key, $\mathbf e_1$, has the weight $0$. No old key could pay for it.
 
-"One of the old ones has to go," said Alice. She looked at the red one, and it was nearly straight. She looked at the blue one, and somebody had once polished it. The green one was bent. It was so rusty that it left a mark on the wood, and it looked like a key that nobody would miss. Alice picked it up with two fingers and dropped it into the bucket, on top of the hundred and seventy-two others.
+![Figure 5. Two keys that wanted the last old hook. The first is made of new keys only, so its weight on the east key is 0. The second needs the east key and can take its place.](figs/05-en.svg)
 
-"Next, please," she said.
+The key itself was at fault. It was made of the two new keys that were there already, so with them it formed a **linearly dependent** list: one of the list is a recipe of the others. A list in which no key is a recipe of the others is **linearly independent**. The customer went away, and another came with $\mathbf w_3=(0,1,1)$. Its recipe is $-\mathbf e_1+\mathbf w_2$, the east key left, and now three new keys hung on the board.
 
-It went quickly after that. Nell took the three keys round the square to see if everything still opened. The sail loft opened, and so did the shop with the buttons, and the pump house. She was back before Alice had written down the change.
+So as long as the new keys are independent, there is always an old key that can pay. If every old key had the weight $0$, the new key would be a recipe of the other new keys only, and an independent list has no such key.
 
-Then somebody shouted outside, and it was the baker.
+## A fourth key
 
-He had gone into his yard for wood, as he does every morning at a quarter to seven, and the door had fallen shut behind him. The window in the door showed one step on each of the three bolts, $(1,1,1)$. Behind the door was the oven, and in the oven were forty loaves.
+Oliver now believed that he understood the business. One needed only independent keys, and one could collect them without end. He stayed up late and invented a key with the ugliest numbers that he could think of, so that it should not be related to anybody: $(7,-4,9)$.
 
-Alice ran across with the keys. She turned red once, and blue once, and two of the bolts stood right. The third stood at nought. She took them back and tried Nell's key and one turn of red backwards, and that was the same two bolts and the same nought. She tried everything that three keys can do. The last bolt lay there like a cat on a warm wall.
+But who will pay for it? There are three hooks, each swap took away one old key, and after three swaps no old key was left. The three new keys on the board, $(2,1,0)$, $(1,1,1)$ and $(0,1,1)$, span the space, and so the fourth is a recipe of them:
 
-A thin blue smoke came out under the door.
+$$(7,-4,9)=-13\,\mathbf w_1+33\,\mathbf w_2-24\,\mathbf w_3$$
 
-![Figure 1. Forty loaves behind the door. The last bolt has not moved, and it will not.](figs/1-loaves.svg)
+In the up direction, for example, $33-24=9$. It could have been any other key, with any other numbers. Four independent keys cannot exist here, because the third swap uses up the last old key.
 
-"The green one," said Alice, and she ran back.
+![Figure 6. Each new key drives out one old key. After three swaps no old key is left, and a fourth key is made of the three new ones.](figs/06-en.svg)
 
-It is not easy to find a rusty key in a bucket of a hundred and seventy-three rusty keys. When she had found it, it needed exactly one turn. The door opened, and they could all see the loaves. Afterwards Edmund weighed one of them, twice. He said that it was very light for its size.
+Nothing in this depends on the number three. Take one list that is independent and another that spans the same space. Then the first list is never longer than the second. This is the **exchange theorem**, and the swap that proves it is called the **exchange lemma** of Steinitz. Suppose now that some $n$ vectors in a space are independent and also span it, like the three keys on the first board. Then two facts are certain.
 
-"That's forty," said the baker. He was not a man who shouts for long. "Forty." He sat down on his own doorstep, and there he stayed, black up to the elbows, and he thought about locks.
+| Number of vectors | What is certain | Reason |
+|---|---|---|
+| More than $n$ | They are dependent | An independent list is not longer than the $n$ that span |
+| Fewer than $n$ | They do not span | A list that spans is not shorter than the $n$ that are independent |
 
-## Who has a part in it
+With just $n$ vectors nothing is certain. Oliver's bargain on market day left three keys on three hooks, and they did not span.
 
-Now there were four keys on the counter, red, blue, green and Nell's, and that was one too many.
+## Four colours from three pots
 
-"I should have taken a pretty one," said Alice.
+Next door to Edmund there is a paint shop with three pots: red, yellow and blue. The painter mixes one part of red and one part of yellow, and so on, and writes down the parts.
 
-"What's in Nell's key?" asked Oliver.
+| Mixture | Red | Yellow | Blue |
+|---|---:|---:|---:|
+| Orange | 1 | 1 | 0 |
+| Green | 0 | 1 | 1 |
+| Violet | 1 | 0 | 1 |
+| Brown | 1 | 1 | 1 |
 
-"What do you mean, in it?"
+Four mixtures are four vectors with three numbers, so without any calculation we know that they are dependent: one of them can be written with the others. Here brown is half of orange, half of green and half of violet. In other examples a weight may be negative, and then the sum is right on paper, but nobody can pour it.
 
-He turned the notebook round. He had written it like something from the kitchen. *Nell: two turns of red, one turn of blue, no green.*
+The same is true for four polynomials $a+bx+cx^2$, which are built from $1$, $x$ and $x^2$. It is also true for equations. Take three equations with $0$ on the right and four unknowns. In front of each unknown stand three numbers, one in each equation, and they form a vector. Four such vectors are dependent, and the weights of their round trip are a solution that is not all zeros.
 
-"That's what the key does," he said. "It's two red and one blue. If you've got Nell's key, and you've lost the blue one, you can still make a blue. You take Nell's and turn red back twice, and what's left is blue. But she can't make you a green. There's no green in her."
+## The road so far
 
-Which of the old keys may you throw away for Nell's? And who gets in after her? Try it before you read on.
+![Figure 7. How to pay for a new key, and why the swaps come to an end.](figs/07-en.svg)
 
-::: {.play #counter}
-![](figs/play-still.svg)
+So Oliver's customer could have had the east key or the north key, but not the smallest. The size of a key and its price have nothing to do with it. Only its weight in the new key counts.
 
-**Edmund's counter on Tuesday.** Three keys lie on the counter, and somebody brings a fourth one. The numbers beside each key say how many turns of it are in the new one. Send one key away, and look at the three doors. A key whose owner is standing beside it has to stay. If the new key cannot get in, say so. On paper you can do it with the recipes alone. Cross out one line, and then ask whether you can still make the key that was in it.
+::: {.verse}
+**The Rule of the Hooks**
+
+| Write down the new key as a sum
+| Of turns from which its push has come.
+| Let any key with turns in it
+| Go out. The board won't lose a bit.
+| But if a key has none, then wait:
+| There's nobody to take its weight.
+| And if no new key is a blend
+| Of other new ones, to the end
+| Each new one puts an old one out,
+| Until no old one is about.
+| And then the next, of any make,
+| Is made of new ones, no mistake.
 :::
 
-"So one can throw out only a key that has a part in the new one," said Alice slowly. "Red or blue."
-
-"Blue," said Oliver. "If you throw out red, you need half turns to get it back, and Edmund doesn't like half turns."
-
-"I dislike them very much," said the hat on the sacks.
-
-Blue went out. This time Alice did not drop it into the bucket. She hung it on a hook with its name on a piece of card. Then she went round the whole market with red, green and Nell's, and she tried every door, and the bakery twice.
-
-![Figure 2. On the left red, blue and Nell's key. They lie in one floor, and the door of the bakery is above it. On the right green has come back, and blue is out.](figs/2-floor.svg)
-
-## The queue
-
-Eleanor from the newspaper was next. Her key read $(1,1,1)$, and she said that it had character.
-
-There was no blue on the counter any more. So Oliver had to write her recipe with the keys that lay there now, and it took him a while. One turn of Nell's, one turn of green, and one turn of red *back*:
-
-$$(1,1,1)=(2,1,0)+(0,0,1)-(1,0,0)$$
-
-"All three have a part in it," he said. "Any of them could go."
-
-Nell put her hand on her key. Red went out and got a hook of its own.
-
-Then a shadow fell on the counter, and there was a smell of burnt crust. It was the baker. He had thought long enough. He had a key too, he said, and he liked it, and after this morning nobody would begrudge it to him. It read $(3,2,1)$.
-
-Nobody did begrudge it to him. Oliver wrote very carefully. Then he wrote it again. It was no use.
-
-"It's one turn of Nell's and one turn of Eleanor's," he said. "And no green."
-
-"Then throw out the green one," said the baker.
-
-"That's what I did this morning," said Alice in a small voice.
-
-The baker looked at Nell. Nell looked at the ceiling. He looked at Eleanor, who was suddenly reading her own newspaper. One of these two would have to go, and nobody else, because his key was made from these two and from nothing else.
-
-"If you had come before me," said Eleanor kindly, "you'd be in, and I should be standing where you are."
-
-"I was *baking*," said the baker.
-
-He went home, and he took his key with him. Sorrel the harbour master came after him with $(0,1,1)$. In that one there was some green, one turn of it back, and also two turns of Eleanor's and one of Nell's back. So the ugly old key could go after all. Alice wrapped it in paper first.
-
-![Figure 3. What lay on the counter on Tuesday. In each step one old key leaves, and the new one takes its place.](figs/3-swaps.svg)
-
-## Number four
-
-It was not yet ten o'clock. On the counter lay Nell's key, Eleanor's and Sorrel's, all of them favourites, and the queue still went as far as the pump.
-
-"Good," said Alice. "Next, please."
-
-The next one was William. He already had a key in the Lower Street, but he had found a second one that he was fond of. It read $(7,-4,9)$. It looked like a comb that somebody has sat on. "There's nothing like it in the world," he said. "You won't make that out of *those*."
-
-Oliver chewed his pencil. The queue waited. Edmund took the hat off his face to watch.
-
-"Thirteen turns back of Nell's," said Oliver at last. "Thirty-three turns of Eleanor's. Twenty-four turns back of Sorrel's."
-
-They tried it on the pump house, and it took William ten minutes. The bolts stood at seven, at minus four and at nine.
-
-"But how did you *know*?" said William. He was rubbing his wrist.
-
-"I didn't," said Oliver. "I only knew that it had to come out somehow." He looked along the queue, and all the people in it were holding their keys, and suddenly he was sorry for them. "Listen," he said. "There were three old keys, and they opened everything. Whoever comes in and isn't a copy of the others pushes out one of the old ones. Nell pushed out blue. Eleanor pushed out red. Sorrel pushed out green. And now there's no old one left to push. The three on the counter open everything there is. So whatever you bring, it can be made from them. It doesn't depend on your keys. They're lovely keys. It's only that *there can't be a fourth*."
-
-"And if we'd come in a different order?" said somebody at the back.
-
-"Then other people would be in," said Alice. "But there'd be three of them."
-
-It was quiet for a moment. Then the queue began to break up, slowly, as a queue does when the last cake has been sold. The one person who stayed was Thomas.
-
-## To be called for
-
-"I haven't got a favourite," said Thomas. "Not here. It's about the cupboard."
-
-In the post office, behind the counter with the stamps, there was a cupboard in the wall. It had been locked in his father's time. His father had been told that the key was with the locksmith, and the locksmith had been told that the key was with the post. The keyhole had a little window under it, and behind the glass the marks stood at two, at nought and at minus one.
-
-"Nell's once," said Oliver, "and Sorrel's once back."
-
-It creaked. There was nothing in it but dust and one parcel in brown paper, tied up with string. On the paper somebody had written, in the same small letters as on the inside of the ring:
-
-*For the person who has the ring. To be called for.*
-
-"It was called for," said Edmund, and he reached for it.
-
-Thomas put his hand on it. He opened a drawer and took out a form. "Forty-six years' storage," he said, "at a farthing a day." He began to work it out. He got as far as the leap years, and then he saw their faces, and he pushed the parcel across.
-
-Alice untied the string. Edmund would have cut it. Under the paper there was a wooden box, no longer than a loaf, and she opened the lid by the width of a finger. Inside it was red.
+That evening Edmund dusted the board, on which each hook had its key. A customer from far away had ordered just such a set, in a box, and wanted to be sure that it was complete. How does one see that nothing is missing, and that nothing is there twice?
 
 ## The mathematical secret
 
-Some keys lie on the counter, and a new one can be made from them:
+> **Exchange lemma.** Let $\mathbf v_1,\dots,\mathbf v_n$ span $V$, and let $\mathbf w=c_1\mathbf v_1+\dots+c_n\mathbf v_n$ with $c_j\ne0$. If $\mathbf v_j$ is replaced by $\mathbf w$, the list still spans $V$.
+>
+> **Theorem.** If $\mathbf w_1,\dots,\mathbf w_m$ are linearly independent in $V$ and $\mathbf v_1,\dots,\mathbf v_n$ span $V$, then $m\le n$.
+>
+> **Consequence.** More than $n$ vectors in $\mathbb R^n$ are always dependent. Fewer than $n$ vectors never span $\mathbb R^n$.
 
-$$\mathbf{w}=c_1\mathbf{v}_1+c_2\mathbf{v}_2+\cdots+c_n\mathbf{v}_n$$
+$V$ is the space, and $\mathbb R^n$ is the space of all lists of $n$ numbers. The condition $c_j\ne0$ says that the key number $j$ has a part in the new key. The proof of the theorem is the story: put in the $\mathbf w$'s one after the other. Independence gives, in each step, an old $\mathbf v$ with a weight that is not $0$. If $m$ were larger than $n$, there would be a step with no old $\mathbf v$ left.
 
-Then $\mathbf{w}$ may take the place of any $\mathbf{v}_j$ **whose number $c_j$ is not nought**, and everything that you could make before you can still make. The reason is short. Because $c_j$ is not nought, you can take $\mathbf{v}_j$ to one side of the line and divide by $c_j$. So the old key can be made from the new one and from those that stayed. If $c_j$ is nought, the old key has no part in the new one, and you may lose something that nobody brings back.
+## Alice's notebook
 
-Now let a queue of independent keys come in one after the other. No newcomer is a copy of the newcomers before it, so there is always an *old* key with a part in it, and this one goes. Each newcomer needs an old key to push out. This is the **exchange lemma**, and here is what follows from it.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| To span | A board from which each place has a recipe | Know that nothing is missing |
+| Exchange | One key comes in, one that is part of it goes out | Get a new set without losing a place |
+| Weight 0 | The up key, which has no part in a flat key | Know who must not leave |
+| Independent new keys | Each finds an old key to drive out | See that the swaps do not get stuck |
+| $m\le n$ | No old key is left, so the swaps stop | Know, without a calculation, that there are too many vectors |
 
-| You have | You know |
-|---|---|
-| $n$ vectors that make everything | How many places there are |
-| $m$ independent vectors in the same space | $m\le n$ |
-| Four lists of three numbers | They are dependent, whatever is in them |
+## Think about it
 
-The last line is worth a second look. Somebody may write down four lists of three numbers as wildly as they like. One of them can always be made from the others, and you know it before you have seen a single number.
+1. The board has the keys $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$, and a key $(0,0,5)$ comes in. Which old key may leave?
+2. A new key has a weight that is not $0$ on each of the three old keys. How many different boards can we get with one swap?
+3. Somebody tells you of five vectors that span a space, and of six independent vectors in the same space. What do you answer?
 
-## Try it at home: the knight on squared paper
-
-Take squared paper and a button. The button may go one step to the right, one step up, and back again. So it can reach each square. Now you take away the step up and give it the jump of a knight instead, two to the right and one up. Can it still reach every square?
-
-![Figure 4. One step up is a jump and two steps back. But with jumps and steps up you miss every second column.](figs/4-knight.svg)
-
-It can, because the step up has a part in the jump. One jump and two steps back to the left are one step up. Now do it the other way round. Keep the step up, and take away the step to the right. The step to the right has a part in the jump too, but its number is 2 and not 1. So you need half a jump. If the button is not allowed to do that, it stays on every second column for ever.
-
-## Puzzles
-
-1. Red, blue and green lie on the counter again. Somebody brings the key $(0,3,-1)$. Which of the old ones may go, and which one has to stay?
-2. A dealer offers you four keys for the locks of the market. He swears that not one of them is too many. What do you know about him, before you have seen the keys?
-3. For a lock with two bolts you have the keys $(1,2)$ and $(3,1)$, and they open everything. Now you get the key $(1,0)$. Which of the two may you throw away?
-
-::: answers
-**1.** Blue or green may go. They have the numbers 3 and $-1$. Red has the number nought, and without it the first bolt would never move again. **2.** That he is wrong, or worse. Three keys open the whole market, so there are never more than three independent ones. **3.** Either of them. The new key is minus one fifth of the first and two fifths of the second, and neither number is nought. The turns will not come out even, but a lock can live with that.
+::: {.answers}
+**Answers.** 1. Only $\mathbf e_3$. The new key is $5\mathbf e_3$, and the weights of $\mathbf e_1$ and $\mathbf e_2$ are $0$. 2. Three. Any one of the old keys may leave, and each of the three boards still spans. 3. That there is a mistake. An independent list is never longer than a list that spans, and $6$ is larger than $5$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-It was good luck that Edmund already had three keys that opened the whole market. The rule counts only against a set that makes everything, and somebody has to find such a set first. With the ribbon keys one could see it at once, because each of them moved one bolt. In real life you exchange things for another reason than a queue. Some sets are more convenient than others, and the exchange lemma promises that you may go over from one to the other step by step, without ever losing a door on the way. How convenient the favourites of Nell, Eleanor and Sorrel are, William's wrist can tell you.
+**An exchange that is older than its name.** The exchange theorem has the name of Ernst Steinitz (1871 to 1928), who published it in 1913. The historian Desmond Fearnley-Sander writes that Hermann Grassmann had proved it long before, in the theory that he published in 1844 and wrote again for a book of 1862. Grassmann was a schoolteacher in Stettin, and in 1842 he had published two schoolbooks, one on spoken German and one on Latin. Few mathematicians of his time read his theory. So two people found the same swap, and the name went to the one who came later.
 
-## On the landing
-
-They had carried the box home, and nobody had opened it any further. There was the washing-up to do first. Alice washed, because of the forty loaves. She said that she wanted something to remember, for the next time she was in charge of a counter.
-
-::: verse
-| A new key may come in the box
-| if an old one leaves for good.
-| But an old one with no part in the new
-| must stay exactly where it stood.
-:::
-
-"The baker isn't in it," said Oliver.
-
-"He isn't in the box either," said Alice. She thought for a moment. Then she dried her hands, and she wrote on a card, *One place in the queue, for next time*, and she pushed it under the door of the bakery.
-
-When she came back, Edmund had set the wooden box on his scales. It weighed one kilo and two hundred grams. He weighed it again. Then he turned it towards the lamp, and they lifted the lid together.
-
-It was lined with red velvet. In the velvet there were eight hollows, and each was as long as a key. Four lay on the left side. Three lay on the right side. And in the middle, all by itself, there was one that had the shape of a star at the top.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Whose theorem is it? · The pianist from Laurahütte**
-
-Many books name the exchange after Ernst Steinitz. He was born in Laurahütte in Silesia in 1871, and for thirteen years he also studied the piano at a conservatory. The exchange stands in a paper of 1913. It is about infinite sums whose value changes when one adds in another order, and there it is only a tool. But Hermann Grassmann, the schoolteacher from Stettin, had proved the same theorem half a century before, in his book of 1862. Hardly anybody had read that book. So the theorem has the name of the second person who found it.
-
-*Source: "Ernst Steinitz" and "Hermann Grassmann", MacTutor.*
-:::
-
-::: card
-**Who was it? · The climber who asked what was left**
-
-In 1929 Hassler Whitney was still a student. With his cousin Bradley Gilman he climbed a ridge of 700 feet on Cannon Mountain in New Hampshire. Nobody had climbed it before, and it has their names. Six years later he asked a question about vectors. What is left if you forget the arrows and the numbers, and keep only the list of which sets are independent? His model was the columns of a table of numbers. What he kept was only a finite set of things and a list of its independent parts, and that is enough for a whole theory. He gave it a new name, *matroid*. Others have worked on it ever since.
-
-*Source: "Hassler Whitney", MacTutor; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter M.*
-:::
-
-::: links
-**Next tale:** 5.3, *The Red Velvet Box*, where two people write down the right answer and have a quarrel about it.
-
-**Look back:** 5.1, *Three Keys, One Too Many*. There any one of the three could go, because no number in the walk was nought.
-
-**A postcard from the station F3** (Set Theory): *"Dear William, in our house there is always room for one more. Nobody has to leave. We only ask all the guests to move up by one. But then we have no last room. Edmund & Sons, Hotel Branch."*
-
-**In the Math3 Handbook:** A1, section 5.2, theorem `thm:exchange` and example `ex:exchange-run`.
-:::
+*Source: "Hermann Grassmann" and "Ernst Steinitz", MacTutor.*
