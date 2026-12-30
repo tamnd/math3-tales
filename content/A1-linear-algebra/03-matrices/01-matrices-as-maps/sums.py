@@ -36,6 +36,7 @@ if __name__ == '__main__':
     p, q = (1, 2), (2, -1)  # a sum and a multiple go through the machine
     assert times(A, (3, 1)) == tuple(a + b for a, b in zip(times(A, p), times(A, q), strict=True))
     assert times(A, (4, 8)) == tuple(4 * a for a in times(A, p))
+    assert times(A, (1, 1)) == (1, 2) and times(A, (2, 0)) == (4, 2)  # joined before or after
     assert A[0][1] == -1  # row 1, column 2
     assert A[1][0] == 1  # row 2, column 1
     assert times(FLIP, (2, 0)) == (0, 2)

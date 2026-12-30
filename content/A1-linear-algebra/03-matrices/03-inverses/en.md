@@ -24,9 +24,9 @@ What the lever does is itself the work of a matrix. A machine that undoes the wo
 | $\begin{pmatrix}2&0\\0&3\end{pmatrix}$ | Twice as wide, three times as high | Half as wide, a third as high | $\begin{pmatrix}\frac12&0\\0&\frac13\end{pmatrix}$ |
 | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | A quarter turn against the clock | A quarter turn with the clock | $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ |
 | $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | Leans to the right | Leans back to the left | $\begin{pmatrix}1&-1\\0&1\end{pmatrix}$ |
-| $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | Reflects in the diagonal | Reflects once more | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ |
+| $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | Reflects in the diagonal of the square | Reflects once more | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ |
 
-Forwards and then back is the same as nothing at all. The machine that does nothing is the identity matrix $I$, with 1 on the diagonal and 0 elsewhere. So the inverse has to satisfy
+Forwards and then back is the same as nothing at all. The machine that does nothing is the identity matrix $I$, with 1 on the main diagonal and 0 elsewhere. So the inverse has to satisfy
 
 $$A^{-1}A=I\qquad\text{and}\qquad AA^{-1}=I$$
 
@@ -74,15 +74,15 @@ There is no zero in its windows. But the arrow $(2,-1)$ lands at the origin, and
 
 ## One number tells you
 
-It would be good to know this without a zoo. Take a machine with the windows $a$, $b$ above and $c$, $d$ below, and look at what it makes of one small square. The square becomes a leaning window, and the area of this window is $ad-bc$. (If the machine turns the sheet over, the number gets a minus sign.)
+It would be good to know this without a zoo. Take a machine with the windows $a$, $b$ above and $c$, $d$ below, and look at what it makes of one small square. The square becomes a leaning window, and the area of this window is $ad-bc$. (If the machine turns the sheet over, the number gets a minus sign.) For Oliver's machine, with 2 and 1 above and 1 and 1 below, it is $2\cdot1-1\cdot1=1$. For the press in good clothes it is $1\cdot4-2\cdot2=0$. Why these two products give the area, you can see with paper and scissors in the workshop of this chapter.
 
 ![Figure 4. One square after two machines. The first window has the area 1. The second one has been pressed to a line and has the area 0.](figs/04-en.svg)
 
-If the area is 0, the window has been squeezed to a line or to a point, and there is no way back. If the area is not 0, there is a formula:
+If the area is 0, the window has been squeezed to a line or to a point. Then many points of the square have come to the same place, and there is no way back. If the area is not 0, there is a formula:
 
 $$\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$$
 
-In words: the numbers on the diagonal change places, the other two change their signs, and everything is divided by the area. You need not believe it. Multiply the matrix $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ by $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, and you get $ad-bc$ twice on the diagonal and 0 elsewhere. Then the division makes the diagonal 1. And now you see why the area must not be zero: nobody can divide by it.
+In words: the numbers on the main diagonal change places, the other two change their signs, and everything is divided by the area. You need not believe it. Multiply the matrix $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ by $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, and you get $ad-bc$ twice on the main diagonal and 0 elsewhere. Then the division makes each of the two a 1. For Oliver's machine the area is 1, the 2 and the 1 on the main diagonal change places, and the other two 1s change their signs. That gives 1 and $-1$ above, $-1$ and 2 below. These are the numbers that the two arrows gave. And now you see why the area must not be zero: nobody can divide by it.
 
 ## Edmund's two bills
 
@@ -117,13 +117,13 @@ For a sum there is no such rule. The machine $I$ has an inverse, and so has $-I$
 
 ## The same work on two tables
 
-For larger tables there are formulas too, but they grow so long that nobody uses them for a calculation. There is a better way, and it uses the row steps with which we solve equations: change two rows, multiply a row by a number that is not 0, or subtract a multiple of one row from another. Write $I$ beside the matrix. Work on the rows until the left half is $I$, and do each step on the whole row. Then the right half is the inverse.
+For larger tables there are formulas too, but they grow so long that people seldom calculate with them. There is a shorter way, and it uses the row steps from Chapter 2, which change the equations but not their solutions: change two rows, multiply a row by a number that is not 0, or subtract a multiple of one row from another. Write $I$ beside the matrix. Work on the rows until the left half is $I$, and do each step on the whole row. Then the right half is the inverse.
 
 ![Figure 7. Two steps on a double table. The left half becomes I, and the right half becomes the inverse.](figs/07-en.svg)
 
 This is no trick. The columns on the right are $(1,0)$ and $(0,1)$. We are looking for the two arrows that the machine sends there, so there are two sets of equations with the same left side, and we solve them at the same time. If a row of zeros appears on the left, stop: the machine is a press, and it has no inverse.
 
-One kind of machine we can judge from the door. Edmund's scales take in three numbers and give out two. Eleven tins of tea and five sacks of flour weigh 36 kilograms and cost 54 coins. So do eighteen bags of sugar. From weight and price alone nobody can find the order. This happens to each matrix with more columns than rows. Its columns are too many for their space, so some mixture of them always comes to nothing, here 11 of the first, minus 18 of the second, plus 5 of the third. If it has more rows than columns, it may lose nothing, but then it cannot reach each place, and it can be undone from one side only. A true inverse, on both sides, needs a square.
+One kind of machine we can judge from the door. Edmund's scales take in three numbers and give out two. Eleven tins of tea and five sacks of flour weigh 36 kilograms and cost 54 coins. So do eighteen bags of sugar. From weight and price alone nobody can find the order. This happens to each matrix with more columns than rows. It stands for more unknowns than equations, and then, as Chapter 2 showed, one unknown is free. So some mixture of the columns, not all of it 0, comes to nothing, here 11 of the first, minus 18 of the second, plus 5 of the third. If it has more rows than columns, it may lose nothing, but then it cannot reach each place, and it can be undone from one side only. A true inverse, on both sides, needs a square.
 
 ![Figure 8. Two different orders with the same weight and the same price. The scales have no lever.](figs/08-en.svg)
 
@@ -162,7 +162,7 @@ By then Oliver had pulled so many levers that one of them came off in his hand. 
 >
 > **Two tables:** if row steps change $[A\mid I]$ into $[I\mid B]$, then $B=A^{-1}$.
 
-The sign $\ne$ means "is not equal to". In $[A\mid I]$ the bar only separates the two halves of one wide table. "Exactly if" says two things: with $ad-bc\ne0$ there is an inverse, and with $ad-bc=0$ there is none.
+The sign $\ne$ means "is not equal to". In $[A\mid I]$ the bar only separates the two halves of one wide table. "Exactly if" says two things: with $ad-bc\ne0$ there is an inverse, and with $ad-bc=0$ there is none. There is at most one inverse, because if $B$ and $C$ both undo $A$, then $B=B(AC)=(BA)C=C$.
 
 ## Alice's notebook
 

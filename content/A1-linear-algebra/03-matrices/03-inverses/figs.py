@@ -26,7 +26,7 @@ TEXT = {
                 'Six steps: the lever, the press, the area, two bills, the ribbon, the double table']),
     'vi': dict(
         forwards='chạy tới', back='TRỞ LẠI', land='hai mũi tên về đây', same='cùng một cái vạch', press='máy ép', area='diện tích', prices=['trà', 'bánh quy'],
-        bills=['hóa đơn 1', 'hóa đơn 2'], turn='quay', stretch='kéo', undo_s='xóa phép kéo', undo_r='xóa phép quay',
+        bills=['hóa đơn 1', 'hóa đơn 2'], turn='quay', stretch='kéo giãn', undo_s='xóa phép kéo giãn', undo_r='xóa phép quay',
         steps=['ban đầu', 'hàng 1 trừ hàng 2', 'hàng 2 trừ hàng 1'], tea='11 hộp trà', flour='5 bao bột', sugar='18 túi đường',
         result='36 kg, 54 đồng xu', out='đưa vào',
         road=[('Cần gạt', 'nghịch đảo xóa A'), ('Máy ép', 'hai vào, một ra'), ('Diện tích', 'ad − bc khác 0'),
@@ -36,7 +36,7 @@ TEXT = {
                 'Hươu cao cổ cao và nhím thấp có cùng bề rộng, qua máy ép thành cùng một cái vạch',
                 'Ô vuông qua cỗ máy này thành khung cửa nghiêng có diện tích 1, qua cỗ máy kia thành đoạn thẳng có diện tích 0',
                 'Giá 4 và 3 đi vào, hóa đơn 11 và 7 đi ra, cần gạt đưa ngược trở lại',
-                'Cây nến được quay rồi kéo. Trên đường về, phép kéo được xóa trước, phép quay được xóa sau',
+                'Cây nến qua phép quay rồi phép kéo giãn. Trên đường về, xóa phép kéo giãn trước, xóa phép quay sau',
                 'Ba bảng đôi: sau hai bước, nửa trái là ma trận đơn vị, nửa phải là 1, -1, -1, 2',
                 'Mười một hộp trà với năm bao bột, và mười tám túi đường, cùng cho 36 ki-lô-gam và 54 đồng xu',
                 'Sáu bước: cần gạt, máy ép, diện tích, hai hóa đơn, cái nơ, bảng đôi']),

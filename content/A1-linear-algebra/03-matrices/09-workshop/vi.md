@@ -3,7 +3,7 @@ title: Một buổi chiều trong nhà kho gạch đỏ
 form: 2
 ---
 
-Giáo sư Abel đã hứa chiều thứ bảy sẽ không có ai giảng giải gì cả. Ông không tin mình cho lắm. Vì thế vừa thấy Alice và Oliver ở cổng vườn, ông bỏ ngay một viên kẹo dừa to tướng vào miệng, rồi ngồi xuống cái thùng tưới úp ngược. Kẹo dừa cỡ ấy nhai đến chiều tối mới hết.
+Giáo sư Abel đã hứa chiều thứ bảy sẽ không có ai giảng giải gì cả. Ông không tin mình cho lắm. Vì thế vừa thấy cô bé Alice và cậu bạn Oliver ở cổng vườn, ông bỏ ngay một viên kẹo dừa to tướng vào miệng, rồi ngồi xuống cái thùng tưới úp ngược. Kẹo dừa cỡ ấy nhai đến chiều tối mới hết.
 
 Trên bàn thợ đã bày sẵn giấy kẻ ô, bút chì, một cái kéo và một chiếc bánh quy vuông. Chiều nay có ba thí nghiệm. Thí nghiệm đầu cần bốn cái núm, thí nghiệm thứ hai cần kéo, thí nghiệm thứ ba cần bánh quy. Bánh quy để sau cùng là có lý do. Hết thí nghiệm thì đến chín câu đố, và mọi lời giải nằm ở sau các câu đố.
 
@@ -11,7 +11,7 @@ Trên bàn thợ đã bày sẵn giấy kẻ ô, bút chì, một cái kéo và 
 
 ### Một ngôi nhà, năm điều ước
 
-Cỗ máy này các bạn đã gặp ở chuyện 3.1. Nó có bốn ô cửa sổ, dưới mỗi ô là một cái núm. Cột trái là chỗ dừng của mũi tên $(1,0)$, cột phải là chỗ dừng của mũi tên $(0,1)$. Hôm nay có năm người khách, mỗi người mang đến một điều ước. Ai cũng vẽ sẵn một ngôi nhà nét đứt và muốn cỗ máy biến ngôi nhà nhỏ thành ngôi nhà ấy.
+Cỗ máy này các bạn đã gặp ở truyện 3.1. Mặt trước máy có bốn ô cửa sổ, dưới mỗi ô là một cái núm. Cột trái là chỗ dừng của mũi tên $(1,0)$, cột phải là chỗ dừng của mũi tên $(0,1)$. Hôm nay có năm người khách, mỗi người mang đến một điều ước. Ai cũng vẽ sẵn một ngôi nhà nét đứt và muốn cỗ máy biến ngôi nhà nhỏ thành ngôi nhà ấy.
 
 ::: {.play #four-dials}
 ![Hình 1. Ngôi nhà nhỏ màu xanh, năm điều ước vẽ bằng nét đứt. Chấm đen là gốc tọa độ, tức điểm (0, 0).](figs/01-vi.svg)
@@ -30,16 +30,16 @@ Bạn nào dùng bút chì thì đây là tọa độ các góc nhà.
 | 4. Sang phải hai bước | $(2,0)$ | $(4,0)$ | $(4,1)$ | $(3,2)$ | $(2,1)$ |
 | 5. Mái cao hơn | $(0,0)$ | $(2,0)$ | $(2,1)$ | $(1,3)$ | $(0,1)$ |
 
-Mép mái là chỗ bức tường gặp mái nhà. Bạn nên nhìn kỹ mép mái trái, vì nó nằm đúng ở điểm $(0,1)$. Nó chính là đầu mũi tên ngắn thứ hai: nó dừng ở đâu thì cột thứ hai là chỗ ấy.
+Mép mái là chỗ bức tường gặp mái nhà. Bạn nên nhìn kỹ mép mái trái, vì nó nằm đúng ở điểm $(0,1)$. Đó chính là đầu mũi tên ngắn thứ hai. Mép mái trái dừng ở đâu thì cột thứ hai ghi chỗ ấy.
 
 ### Khung cửa nghiêng và cái kéo
 
-Ở chuyện 3.3, các bạn được nghe rằng cỗ máy có hai ô trên $a$, $b$ và hai ô dưới $c$, $d$ biến một ô vuông nhỏ thành khung cửa nghiêng có diện tích $ad-bc$. Hôm ấy mới chỉ nghe, chưa thấy tận mắt. Hôm nay đã có kéo.
+Ở truyện 3.3, các bạn được nghe rằng cỗ máy có hai ô trên $a$, $b$ và hai ô dưới $c$, $d$ biến một ô vuông nhỏ thành khung cửa nghiêng có diện tích $ad-bc$. Hôm ấy mới chỉ nghe, chưa thấy tận mắt. Hôm nay đã có kéo.
 
-Lấy cỗ máy $\begin{pmatrix}6&3\\2&4\end{pmatrix}$. Hai mũi tên của nó là $(6,2)$ và $(3,4)$, vậy khung cửa nghiêng có bốn góc $(0,0)$, $(6,2)$, $(9,6)$ và $(3,4)$. Bạn vẽ khung cửa lên giấy kẻ ô, cắt rời ra, rồi đoán xem trong đó có bao nhiêu ô vuông. Sau đó cắt thêm hai nhát.
+Lấy cỗ máy $\begin{pmatrix}6&3\\2&4\end{pmatrix}$. Hai cột cho hai mũi tên $(6,2)$ và $(3,4)$, vậy khung cửa nghiêng có bốn góc $(0,0)$, $(6,2)$, $(9,6)$ và $(3,4)$. Bạn vẽ khung cửa lên giấy kẻ ô, cắt rời ra, rồi đoán xem trong đó có bao nhiêu ô vuông. Sau đó cắt thêm hai nhát.
 
-1. Từ góc $(3,4)$ cắt thẳng đứng xuống. Một hình tam giác rời ra ở bên trái. Đẩy nó sang bên phải, nó khớp vào vừa khít, rồi lấy băng dính dán lại. Bây giờ hai cạnh bên đã đứng thẳng, mỗi cạnh cao 3 ô.
-2. Từ góc $(9,3)$ cắt ngang sang trái. Một hình tam giác rời ra ở bên dưới. Đẩy nó lên trên, nó cũng khớp vừa khít.
+1. Từ góc $(3,4)$ cắt thẳng đứng xuống. Một hình tam giác rời ra ở bên trái. Đẩy tam giác ấy sang bên phải, vừa khít, rồi lấy băng dính dán lại. Bây giờ hai cạnh bên đã đứng thẳng, mỗi cạnh cao 3 ô.
+2. Từ góc $(9,3)$ cắt ngang sang trái. Một hình tam giác rời ra ở bên dưới. Đẩy tam giác ấy lên trên, cũng vừa khít.
 
 ![Hình 2. Đường nét đứt màu cam là hai nhát cắt. Sau mỗi nhát, một hình tam giác chuyển sang phía đối diện, không mảnh nào bị bỏ đi.](figs/02-vi.svg)
 
@@ -49,7 +49,7 @@ Cái kéo đã làm gì với các con số? Nhát thứ nhất lấy mũi tên 
 
 $$\begin{pmatrix}6&3\\2&4\end{pmatrix}\;\to\;\begin{pmatrix}6&0\\2&3\end{pmatrix}\;\to\;\begin{pmatrix}6&0\\0&3\end{pmatrix}$$
 
-Đây chính là món thứ ba trong hộp xì gà của ông Edmund, món chuyên nhân một hàng với một số rồi cộng sang hàng khác. Lần này nó làm với cột, nên phải đứng bên phải ma trận. Cắt ra rồi đẩy sang chỗ khác thì diện tích không đổi, vậy món thứ ba cũng không bao giờ làm đổi diện tích. Viết bằng chữ, cũng hai bước ấy cho ra hình chữ nhật rộng $a$, cao $d-\frac{bc}a$, miễn là $a$ khác 0. Nhân hai số với nhau, ta được $ad-bc$.
+Đây chính là món thứ ba trong hộp xì gà của ông Edmund, món chuyên nhân một hàng với một số rồi cộng sang hàng khác. Lần này món ấy làm với cột, nên phải đứng bên phải ma trận. Cắt ra rồi đẩy sang chỗ khác thì diện tích không đổi, vậy món thứ ba cũng không bao giờ làm đổi diện tích. Viết bằng chữ, cũng hai bước ấy cho ra hình chữ nhật rộng $a$, cao $d-\frac{bc}a$, miễn là $a$ khác 0. Nhân hai số với nhau, ta được $ad-bc$.
 
 Bây giờ bạn tự vẽ những khung cửa khác. Nếu tính ra số âm thì cỗ máy đã lật mặt tờ giấy, và diện tích là số ấy bỏ dấu trừ. Bạn cũng thử hai mũi tên $(4,2)$ và $(2,1)$ xem. Lần này khỏi cần kéo, vì hai mũi tên nằm trên cùng một đường thẳng, chẳng có khung cửa nào mà cắt. Con số tính được là $4\cdot1-2\cdot2=0$.
 
@@ -72,16 +72,16 @@ Bây giờ bạn cứ quay và lật tùy thích, theo thứ tự nào cũng đ�
 
 ![Hình 3. Mọi tư thế của chiếc bánh. Mũi tên xanh là quay một phần tư vòng ngược chiều kim đồng hồ, mũi tên cam là lật bánh. Các chấm là hoa văn.](figs/03-vi.svg)
 
-Hình này cũng là một tấm bản đồ như bản đồ của bác Thomas ở chuyện 3.8. Nó có tám nơi, và những con đường quay là đường một chiều. Bạn nhìn các mũi tên xanh mà xem. Ở hàng trên chúng chạy sang phải, ở hàng dưới chúng chạy sang trái. Thứ tự quan trọng là vì thế: khi bánh đã lật, một phần tư vòng quay dẫn về hướng ngược lại.
+Hình này cũng là một tấm bản đồ như bản đồ của bác Thomas ở truyện 3.8. Có tám nơi, và những con đường quay là đường một chiều. Bạn nhìn các mũi tên xanh mà xem. Ở hàng trên chúng chạy sang phải, ở hàng dưới chúng chạy sang trái. Thứ tự quan trọng là vì thế: khi bánh đã lật, một phần tư vòng quay dẫn về hướng ngược lại.
 
 Lần ngón tay theo các mũi tên, bạn sẽ thấy từ chỗ bắt đầu đến nơi nào cũng chỉ cần nhiều nhất ba động tác. Dù bạn đã làm một trăm động tác, vẫn có cách làm lại chỉ bằng ba động tác hoặc ít hơn. Bạn cũng sẽ tìm ra cách xóa một phần tư vòng quay mà không cần quay theo chiều kim đồng hồ: lật, quay, lật. Viết bằng ma trận là $FTF=T^{-1}$.
 
-Cả hai động tác đều có đường về, nên làm bao nhiêu động tác liên tiếp cũng có đường về. Riêng động tác cuối cùng của buổi chiều thì không. Động tác ấy do Oliver làm. Nó không có nghịch đảo, và trên đĩa chỉ còn vụn bánh.
+Cả hai động tác đều có đường về, nên làm bao nhiêu động tác liên tiếp cũng có đường về. Riêng động tác cuối cùng của buổi chiều thì không. Động tác ấy do Oliver làm, không có nghịch đảo, và trên đĩa chỉ còn vụn bánh.
 
 ## Câu đố
 
 1. Ma trận $P$ có 3 hàng 2 cột, ma trận $Q$ có 4 hàng 3 cột. Mỗi ma trận nhận vào mấy số và cho ra mấy số? Trong hai tích $PQ$ và $QP$, tích nào tồn tại, và tích ấy có cỡ bao nhiêu?
-2. Cho giấy chạy hai lần qua cỗ máy $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ thì mọi thứ lại như cũ. Vậy nghịch đảo của nó chính là nó, và $I$ cũng thế. Hãy tìm thêm hai cỗ máy như vậy.
+2. Cho giấy chạy hai lần qua cỗ máy $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ thì mọi thứ lại như cũ. Vậy nghịch đảo của máy này là chính máy này, và $I$ cũng thế. Hãy tìm thêm hai cỗ máy như vậy.
 3. Hai cỗ máy $A$ và $B$ cùng cỡ, máy nào cũng có cần gạt TRỞ LẠI. $AB$ có chắc chắn có cần gạt không? Còn $A+B$?
 4. Ma trận $A$ có 3 hàng 5 cột. Các ma trận $A^{\mathsf T}$, $A^{\mathsf T}A$ và $AA^{\mathsf T}$ có cỡ bao nhiêu? Trong ba ma trận ấy, những ma trận nào chắc chắn đối xứng?
 5. Có người làm mất bảng số, chỉ còn giữ tấm thẻ của Alice $L=\begin{pmatrix}1&0\\3&1\end{pmatrix}$ và phần còn lại $U=\begin{pmatrix}2&1\\0&4\end{pmatrix}$. Hãy giải $LU\mathbf x=(5,19)$ mà không tính tích $LU$.
@@ -93,11 +93,11 @@ Cả hai động tác đều có đường về, nên làm bao nhiêu động t�
 ::: {.answers}
 **Đáp án.** *Năm điều ước.* Điều 1, 2 và 3 làm được, với các ma trận $\begin{pmatrix}-1&0\\0&1\end{pmatrix}$, $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ và $\begin{pmatrix}1&1\\0&2\end{pmatrix}$. Điều 4 không làm được, vì góc nhà $(0,0)$ phải dời đi, mà ma trận nào cũng để nó đứng yên. Điều 5 cũng không làm được. Nền nhà và mép mái trái phải giữ nguyên, tức là $(1,0)$ và $(0,1)$ đứng yên. Khi đó mọi điểm đều đứng yên, kể cả đỉnh mái.
 
-1. $P$ nhận 2 số và cho ra 3 số. $Q$ nhận 3 số và cho ra 4 số. Trong tích $QP$, máy $P$ làm trước, và 3 số của nó vừa với $Q$. Vậy $QP$ tồn tại, có 4 hàng 2 cột. $PQ$ không tồn tại, vì $Q$ cho ra 4 số mà $P$ chỉ nhận 2.
+1. $P$ nhận 2 số và cho ra 3 số. $Q$ nhận 3 số và cho ra 4 số. Trong tích $QP$, máy $P$ làm trước, và 3 số máy ấy cho ra vừa với $Q$. Vậy $QP$ tồn tại, có 4 hàng 2 cột. $PQ$ không tồn tại, vì $Q$ cho ra 4 số mà $P$ chỉ nhận 2.
 
-2. Chẳng hạn phép lật $\begin{pmatrix}-1&0\\0&1\end{pmatrix}$ và phép quay nửa vòng $\begin{pmatrix}-1&0\\0&-1\end{pmatrix}$. Còn có những cỗ máy lạ hơn, như $\begin{pmatrix}1&1\\0&-1\end{pmatrix}$. Bạn nhân nó với chính nó thì thấy.
+2. Chẳng hạn phép lật $\begin{pmatrix}-1&0\\0&1\end{pmatrix}$ và phép quay nửa vòng $\begin{pmatrix}-1&0\\0&-1\end{pmatrix}$. Còn có những cỗ máy lạ hơn, như $\begin{pmatrix}1&1\\0&-1\end{pmatrix}$. Bạn cứ bình phương lên thì thấy.
 
-3. $AB$ chắc chắn có: xóa việc của $A$ trước, rồi xóa việc của $B$, nên $(AB)^{-1}=B^{-1}A^{-1}$. Với $A+B$ thì không chắc. Nếu $A=I$ và $B=-I$, cả hai đều có cần gạt, nhưng tổng là ma trận không, và ma trận không thì chẳng có cần gạt nào.
+3. $AB$ chắc chắn có: xóa việc của $A$ trước, rồi xóa việc của $B$, nên $(AB)^{-1}=B^{-1}A^{-1}$. Với $A+B$ thì không chắc. Nếu $A=I$ và $B=-I$, cả hai đều có cần gạt, nhưng tổng là ma trận toàn số 0, mà ma trận ấy thì chẳng có cần gạt nào.
 
 4. $A^{\mathsf T}$ cỡ $5\times3$, $A^{\mathsf T}A$ cỡ $5\times5$, $AA^{\mathsf T}$ cỡ $3\times3$. Hai ma trận sau luôn đối xứng. $A^{\mathsf T}$ thì còn không phải ma trận vuông.
 
@@ -107,14 +107,14 @@ Cả hai động tác đều có đường về, nên làm bao nhiêu động t�
 
 7. Mỗi hàng trong năm hàng của bảng có tổng bằng 3, vậy tất cả các số trong bảng cộng lại được 15. Nhưng con đường nào cũng được đếm hai lần, mỗi đầu đường một lần. Tổng ấy phải là số chẵn, mà 15 là số lẻ.
 
-8. Mũi tên lần lượt đến $(0,1)$, $(-1,1)$, $(-1,0)$, $(0,-1)$, $(1,-1)$ rồi về $(1,0)$. Tất cả là sáu lần. Mũi tên $(0,1)$ cũng nằm trên vòng đi ấy, nên sau sáu lần nó cũng về nhà. Mọi mũi tên khác đều ghép từ hai mũi tên này, vậy mũi tên nào cũng về. Lũy thừa bậc sáu của ma trận này là $I$.
+8. Mũi tên lần lượt đến $(0,1)$, $(-1,1)$, $(-1,0)$, $(0,-1)$, $(1,-1)$ rồi về $(1,0)$. Tất cả là sáu lần. Mũi tên $(0,1)$ cũng nằm trên vòng đi ấy, nên sau sáu lần cũng về nhà. Mọi mũi tên khác đều ghép từ hai mũi tên này, vậy mũi tên nào cũng về. Lũy thừa bậc sáu của ma trận này là $I$.
 
 9. Cả hai đơn hàng đều nặng 36 ki-lô-gam và giá 54 đồng xu. Hai đơn hàng khác nhau cho cùng một cặp số, nên không cần gạt nào biết được đơn nào đã đi vào. Cỗ máy nào nhận ba số mà chỉ cho ra hai số cũng như thế. Nói theo Chương 2: hai phương trình không đủ để xác định ba ẩn.
 :::
 
 ## Sổ tay của cả chương
 
-| Chuyện | Ý tưởng | Hình ảnh để nhớ | Trả lời câu hỏi nào |
+| Truyện | Ý tưởng | Hình ảnh để nhớ | Trả lời câu hỏi nào |
 |---|---|---|---|
 | 3.1 | Ma trận | Bốn ô cửa sổ, hai chỗ dừng | Làm sao vài con số dời được mọi điểm trên tờ giấy? |
 | 3.1 | Điều ma trận không làm được | Ngôi nhà bị đóng đinh một góc | Điều ước này có làm được không? |
@@ -157,6 +157,6 @@ Trước khi khóa cửa nhà kho, Alice quét vụn bánh và nhặt được h
 
 Cô lấy một mẩu giấy khác, viết $(1,2)+(3,4)=(4,6)$. Rồi cô nhân đôi mẩu thứ nhất, được $2+4x$, và nhân đôi mũi tên $(1,2)$, được $(2,4)$. Từng bước một, các con số ở hai bên làm y như nhau. Vậy mà $1+2x$ đâu có chiều dài để lấy thước đo, cũng chẳng chỉ về hướng nào.
 
-Cô đưa mấy mẩu giấy cho giáo sư xem. Ông vừa nhai hết viên kẹo dừa, và trông ông như có cả một bụng chuyện muốn nói. Ông liếc nhìn đồng hồ. Vẫn còn là thứ bảy. Thế là ông chỉ rút trên giá xuống một cuốn sách bìa xanh thẫm, đặt vào tay cô, rồi ra mở cổng vườn cho hai đứa. Trên bìa có mấy chữ *Không gian vectơ*.
+Cô đưa mấy mẩu giấy cho giáo sư xem. Ông vừa nhai hết viên kẹo dừa, và trông ông như có cả một bụng chuyện muốn nói. Ông liếc nhìn đồng hồ. Vẫn còn là thứ bảy. Thế là ông chỉ rút trên giá xuống một cuốn sách bìa xanh thẫm, đặt vào tay cô, rồi ra mở cổng vườn cho hai bạn. Trên bìa có mấy chữ *Không gian vector*.
 
 Liệu có một thế giới không có mũi tên nào mà vẫn giữ đúng những luật ấy?

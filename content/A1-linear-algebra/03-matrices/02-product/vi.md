@@ -5,7 +5,7 @@ form: 2
 
 Ông Edmund cần treo một tấm biển, mà cả cửa hàng chỉ còn đúng một chỗ treo được. Đó là cây cột gỗ cạnh cửa ra vào, cao lêu nghêu và hẹp đến nỗi con mèo ngồi trước cột là che khuất cả chân cột. Hình vẽ thì đã có sẵn: một cây nến trên tấm bìa vuông. Ông vẽ lúc đêm khuya, cây nến nằm ngang, vì lúc ấy ông cũng đang nằm nghiêng.
 
-Bìa vuông mà treo lên cột hẹp thì trông như con tem dán vào cán chổi. Nhưng Alice và Oliver biết trong nhà kho có hai cỗ máy giúp được việc này. Một cỗ kéo mọi hình rộng gấp đôi, một cỗ quay mọi hình một phần tư vòng. Cho tấm bìa qua cỗ kéo rồi qua cỗ quay, cây nến sẽ dài ra, rồi đứng dậy.
+Bìa vuông mà treo lên cột hẹp thì trông như con tem dán vào cán chổi. Nhưng cô bé Alice và cậu bạn Oliver biết trong nhà kho có hai cỗ máy giúp được việc này. Một cỗ kéo mọi hình rộng gấp đôi, một cỗ quay mọi hình một phần tư vòng. Cho tấm bìa qua cỗ kéo rồi qua cỗ quay, cây nến sẽ dài ra, rồi đứng dậy.
 
 Các cỗ máy trong kho đứng trên một băng chuyền chạy từ phải sang trái. Không ai biết vì sao ngày xưa người ta lắp như thế, chỉ nghe giáo sư Abel bảo rằng nhờ vậy mà ông đỡ phải giảng rất nhiều. Alice đặt tấm bìa lên đầu bên phải. Ở đầu bên trái, một cây nến cao và thon hiện ra, ngọn lửa ở trên cùng, vừa khít cây cột như thể được vẽ riêng cho nó.
 
@@ -38,7 +38,7 @@ Oliver thấy cho mũi tên đi băng chuyền chỉ để lấy bốn con số 
 
 Trên khay hiện ra một dấu chấm bé tí.
 
-Cả bốn kết quả của cậu đều bằng không, mà cỗ máy toàn số không thì đưa mọi điểm về gốc tọa độ. Nhân hai bảng theo từng ô như thế không phải là bị cấm, có nơi người ta vẫn dùng. Nhưng phép nhân ấy chẳng cho biết gì về hai cỗ máy đứng nối nhau. Một ô của $R$ không chờ con số nằm cùng ô trong $S$. Nó chờ cái mà cỗ máy trước thả vào khe.
+Cả bốn kết quả của cậu đều bằng 0, mà cỗ máy toàn số 0 thì đưa mọi điểm về gốc tọa độ. Nhân hai bảng theo từng ô như thế không phải là bị cấm, có nơi người ta vẫn dùng. Nhưng phép nhân ấy chẳng cho biết gì về hai cỗ máy đứng nối nhau. Một ô của $R$ không chờ con số nằm cùng ô trong $S$. Ô ấy chờ con số mà cỗ máy trước thả vào khe.
 
 Lần thử thứ hai sai một cách thú vị hơn. Oliver khiêng hai cỗ máy thật ra cửa sau, đặt cạnh nhau dưới đất. Quen đọc sách, cậu bắt đầu từ bên trái. Thế là tấm bìa qua máy quay trước, máy kéo sau. Vẫn tấm bìa ấy, vẫn hai cỗ máy ấy.
 
@@ -77,7 +77,7 @@ Cho mũi tên đi băng chuyền thì dễ hiểu, nhưng gặp bảng lớn th�
 | Túi đường | 1 | 2 |
 | Bao bột | 1 | 3 |
 
-Bảng này là một ma trận $B$. Đưa vào số giỏ, ta lấy ra lượng hàng. Mấy chiếc cân và bảng giá ở truyện trước là ma trận $A$: đưa vào lượng hàng, lấy ra khối lượng và giá tiền. Đặt nối nhau, chúng đổi thẳng số giỏ thành khối lượng và giá tiền:
+Bảng này là một ma trận $B$. Đưa vào số giỏ, ta lấy ra số hộp trà, số túi đường và số bao bột. Mấy chiếc cân và bảng giá ở truyện trước là ma trận $A$: đưa vào ba số ấy, lấy ra khối lượng và giá tiền. Đặt nối nhau, chúng đổi thẳng số giỏ thành khối lượng và giá tiền:
 
 $$AB=\begin{pmatrix}1&2&5\\4&3&2\end{pmatrix}\begin{pmatrix}2&1\\1&2\\1&3\end{pmatrix}=\begin{pmatrix}9&20\\13&16\end{pmatrix}$$
 
@@ -99,19 +99,21 @@ $$(AB)C=A(BC)$$
 
 ![Hình 6. Hai cách xếp ba cỗ máy vào hộp. Tờ giấy vẫn đi qua ba cỗ máy ấy theo đúng thứ tự ấy.](figs/06-vi.svg)
 
-Vì thế tích của ba ma trận không cần dấu ngoặc. Kết quả không đổi, nhưng công sức thì có đổi. Nhân hai bảng 1000 hàng 1000 cột, mỗi phần tử tốn 1000 phép nhân, mà có một triệu phần tử, vậy là một tỉ phép nhân. Nếu chỉ có một mũi tên muốn đi, cứ để mũi tên đi: $A(B\mathbf x)$ chỉ tốn hai triệu.
+Vì thế tích của ba ma trận không cần dấu ngoặc. Kết quả không đổi, nhưng công sức thì có đổi. Nhân hai bảng 1000 hàng 1000 cột, mỗi phần tử tốn 1000 phép nhân, mà có một triệu phần tử, vậy là một tỉ phép nhân. Nếu chỉ có một mũi tên muốn đi, cứ để mũi tên đi. Tính $B\mathbf x$ tốn một triệu phép nhân, đem $A$ nhân với kết quả tốn thêm một triệu, vậy $A(B\mathbf x)$ chỉ tốn hai triệu.
 
-Có nhiều mũi tên thì ngược lại. Một con rồng trong phim hoạt hình có thể có 100.000 đỉnh, và mỗi đỉnh phải quay, phải kéo, phải nghiêng, cứ cho là qua năm ma trận. Đi lần lượt thì tốn 2.000.000 phép nhân. Nếu nhân năm ma trận với nhau trước, hết 32 phép nhân, thì mỗi đỉnh chỉ còn phải qua một cỗ máy. Cả con rồng tốn 400.032 phép. Bức hình nào trong phim cũng phải tính lại một lượt, nên rất đáng công.
+Có nhiều mũi tên thì ngược lại. Một con rồng trong phim hoạt hình có thể có $100\,000$ đỉnh, và mỗi đỉnh phải quay, phải kéo, phải nghiêng, cứ cho là qua năm ma trận. Đi lần lượt thì tốn $2\,000\,000$ phép nhân. Nếu nhân năm ma trận với nhau trước, hết 32 phép nhân, thì mỗi đỉnh chỉ còn phải qua một cỗ máy. Cả con rồng tốn $400\,032$ phép. Bức hình nào trong phim cũng phải tính lại một lượt, nên rất đáng công.
 
-Một cỗ máy cũng có thể đứng nhiều lần trên băng chuyền. Khi ấy ta viết lũy thừa: $R^2=RR$ là nửa vòng, còn $R^4$ là trọn một vòng, mọi thứ trở về như cũ. Ma trận không làm gì cả gọi là **ma trận đơn vị** $I$. Trên đường chéo từ góc trên bên trái xuống góc dưới bên phải là các số 1, mọi chỗ khác là số 0, vì mỗi mũi tên ngắn phải dừng đúng nơi xuất phát. Ma trận này đóng vai số 1: $AI=A$ và $IA=A$.
+Một cỗ máy cũng có thể đứng nhiều lần trên băng chuyền. Khi ấy ta viết lũy thừa: $R^2=RR$ là nửa vòng, còn $R^4$ là trọn một vòng, mọi thứ trở về như cũ. Ma trận không làm gì cả gọi là **ma trận đơn vị** $I$. Trên **đường chéo chính**, tức là từ góc trên bên trái xuống góc dưới bên phải, là các số 1, mọi chỗ khác là số 0, vì mỗi mũi tên ngắn phải dừng đúng nơi xuất phát. Ma trận này đóng vai số 1: $AI=A$ và $IA=A$.
 
 ![Hình 7. Các lũy thừa của phép quay một phần tư vòng. Qua bốn lần, tấm bìa trở về như cũ.](figs/07-vi.svg)
 
-Còn một thói quen của số thường mà ta phải để lại ngoài cửa nhà kho. Tích của hai số bằng 0 thì phải có một số bằng 0. Nhưng hãy xem cỗ máy này. Nó lấy chiều cao của mỗi điểm, đặt nằm xuống phía bên phải, còn lại vứt hết:
+Còn một thói quen của số thường mà ta phải để lại ngoài cửa nhà kho. Tích của hai số bằng 0 thì phải có một số bằng 0. Nhưng hãy xem cỗ máy này. Máy lấy chiều cao của mỗi điểm, đặt nằm xuống phía bên phải, còn lại vứt hết:
 
 $$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=\begin{pmatrix}0&0\\0&0\end{pmatrix}$$
 
-Qua lần thứ nhất, ngôi nhà chỉ còn là một vạch trên mặt đất. Vạch ấy không có chiều cao, nên qua lần thứ hai thì chẳng còn gì. Vậy mà $N$ đâu có bằng không. Cũng vì thế ta không được giản ước: từ $AB=AC$ không suy ra được $B=C$, bởi có thể $A$ đã vứt đi đúng cái phần mà $B$ và $C$ khác nhau.
+Qua lần thứ nhất, ngôi nhà chỉ còn là một vạch trên mặt đất. Vạch ấy không có chiều cao, nên qua lần thứ hai thì chẳng còn gì. Vậy mà $N$ đâu có bằng 0. Cũng vì thế ta không được giản ước: từ $AB=AC$ không suy ra được $B=C$, bởi có thể $A$ đã vứt đi đúng cái phần mà $B$ và $C$ khác nhau. Máy $N$ chẳng hạn, đưa vào bảng nào cũng vứt hàng trên của bảng ấy đi:
+
+$$N\begin{pmatrix}1&2\\3&4\end{pmatrix}=N\begin{pmatrix}5&6\\3&4\end{pmatrix}=\begin{pmatrix}3&4\\0&0\end{pmatrix}$$
 
 ![Hình 8. Ngôi nhà đi qua N hai lần. Lần đầu thành một vạch, lần sau thành một điểm.](figs/08-vi.svg)
 
@@ -135,13 +137,13 @@ Một cỗ máy làm thay được việc của hai cỗ, và cỗ nào làm tr�
 | Ra gì, đừng hỏi ta!"
 :::
 
-Oliver thấy thương tấm bìa đã hóa thành phô mai. Cậu gỡ nó xuống, chìa vào khay, chỗ mà xưa nay đồ vật chỉ có *đi ra*, rồi hỏi liệu có bắt được cỗ máy trả lại thứ nó đã nhận hay không. Chuyện đó còn tùy cỗ máy, như ta sẽ thấy.
+Oliver thấy thương tấm bìa đã hóa thành phô mai. Cậu gỡ tấm bìa xuống, chìa vào khay, chỗ mà xưa nay đồ vật chỉ có *đi ra*, rồi hỏi liệu có bắt được cỗ máy trả lại thứ đã nuốt vào hay không. Chuyện đó còn tùy cỗ máy, như ta sẽ thấy.
 
 ## Bí mật toán học
 
 > Cho $A$ là ma trận $m\times n$, và $B$ là ma trận $n\times p$ có các cột $\mathbf b_1,\dots,\mathbf b_p$.
 >
-> **Tích** $AB$ là ma trận $m\times p$ có các cột $A\mathbf b_1,\dots,A\mathbf b_p$. Nó làm việc của $B$ trước rồi việc của $A$ sau: $(AB)\mathbf x=A(B\mathbf x)$.
+> **Tích** $AB$ là ma trận $m\times p$ có các cột $A\mathbf b_1,\dots,A\mathbf b_p$. Cỗ máy tích làm việc của $B$ trước rồi việc của $A$ sau: $(AB)\mathbf x=A(B\mathbf x)$.
 >
 > **Từng phần tử:** $(AB)_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}+\dots+a_{in}b_{nj}$, tức là hàng $i$ của $A$ nhân cột $j$ của $B$.
 >
@@ -149,7 +151,7 @@ Oliver thấy thương tấm bìa đã hóa thành phô mai. Cậu gỡ nó xu�
 >
 > **Những quy tắc không còn đúng:** $AB$ và $BA$ thường khác nhau. Từ $AB=0$ không suy ra $A=0$ hoặc $B=0$. Từ $AB=AC$ không suy ra $B=C$.
 
-Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Muốn cộng hai ma trận cùng kích thước, ta cộng các phần tử ở cùng vị trí. Quy tắc $A(B+C)=AB+AC$ chính là lời hứa ở truyện trước, rằng cỗ máy giữ nguyên phép cộng, áp dụng lần lượt cho từng cột. Số $0$ đứng một mình ở đây chỉ ma trận gồm toàn số không.
+Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Muốn cộng hai ma trận cùng kích thước, ta cộng các phần tử ở cùng vị trí. Quy tắc $A(B+C)=AB+AC$ chính là lời hứa ở truyện trước, rằng cỗ máy giữ nguyên phép cộng, áp dụng lần lượt cho từng cột. Số $0$ đứng một mình ở đây chỉ ma trận gồm toàn số 0. Nếu $A$ không vuông thì hai ma trận $I$ ở bên trái và bên phải $A$ có cỡ khác nhau.
 
 ## Sổ tay của Alice
 
@@ -167,7 +169,7 @@ Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Mu�
 
 1. Phép trượt $L=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ làm ngôi nhà xiêu đi. Hãy tính $L^2$ và $L^3$. $L^{10}$ sẽ là gì?
 2. Cho $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ và $B=\begin{pmatrix}2&0\\1&3\end{pmatrix}$. Tính $AB$ và $BA$.
-3. Có người đặt 3 giỏ ăn sáng và 2 giỏ làm bánh. Hãy tìm khối lượng và giá tiền theo hai cách: tính lượng hàng trước rồi mới cân và tính tiền, hoặc dùng ngay $AB$.
+3. Có người đặt 3 giỏ ăn sáng và 2 giỏ làm bánh. Hãy tìm khối lượng và giá tiền theo hai cách: tính số trà, đường, bột trước rồi mới cân và tính tiền, hoặc dùng ngay $AB$.
 
 ::: {.answers}
 **Đáp án.** 1. Phần tử ở góc trên bên phải đếm số lần trượt: $L^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $L^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, còn $L^{10}$ có số 10 ở chỗ ấy. Mỗi lần trượt đẩy mũi tên $(0,1)$ sang phải thêm một ô. 2. $AB=\begin{pmatrix}4&6\\10&12\end{pmatrix}$ và $BA=\begin{pmatrix}2&4\\10&14\end{pmatrix}$, hai kết quả khác nhau. 3. Lượng hàng là $B(3,2)=(8,7,9)$, tức là 8 hộp trà, 7 túi đường và 9 bao bột. Đem cân và tính tiền được $A(8,7,9)=(67,71)$. Dùng ngay $AB$: $9\cdot3+20\cdot2=67$ ki-lô-gam và $13\cdot3+16\cdot2=71$ đồng xu.

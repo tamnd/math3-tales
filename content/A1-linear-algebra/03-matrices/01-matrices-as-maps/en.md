@@ -45,10 +45,10 @@ Oliver was sure that each point needs an order of its own, and he sat down on an
 
 | Oliver wrote, and his writing was fine,
 | To point number eight and to point number nine.
-| He wrote until supper. The points in the queue
+| He wrote until teatime. The points in the queue
 | Were as many as when he had written to two.
 |
-| Alice wrote twice, and was home for her tea:
+| Alice wrote twice, and lay under a tree:
 | One *along* and one *up*, and the others went free.
 | For all other points can be built from those two,
 | And the recipe's kept when the paper goes through.
@@ -73,6 +73,8 @@ But why does the machine keep the recipe? The professor opened the lid. There wa
 | Join two arrows before the machine or after it, and the result is the same | $A(\mathbf x+\mathbf y)=A\mathbf x+A\mathbf y$ | The two recipes add up |
 | Make an arrow four times as long before the machine or after it, and the result is the same | $A(4\mathbf x)=4(A\mathbf x)$ | Four times as much of each column is four times the result |
 
+You can check the first promise with an old friend. The arrow $(3,1)$ is $(1,1)$ and $(2,0)$ joined. The machine sends $(1,1)$ to $(1,2)$ and $(2,0)$ to $(4,2)$, and joined these are $(5,4)$, the place where $(3,1)$ landed.
+
 The second promise holds for each number, and not only for 4. A map with both promises is called **linear**. It also works the other way round. If some other machine, however strange inside, keeps both promises, then its results are fixed by what it does with the two short arrows. So it can be described by one matrix, and by only one.
 
 The promises can be seen on a sheet of squared paper. A straight line stays straight, because a walk of equal steps in one direction becomes a walk of equal steps in another direction. Lines that stood at equal distances still do. The squares can become leaning windows, but they all lean in the same way.
@@ -92,11 +94,11 @@ The rest of the afternoon went on the dials. Oliver turned them, Alice wrote dow
 
 ![Figure 5. The same house after four machines. The dot is the origin.](figs/05-en.svg)
 
-The table also shows how to build a machine to order. Do not think about the house. Ask where the two short arrows should land, and write these places down as columns. For a turn by an angle $\theta$, the first arrow lands at $(\cos\theta,\sin\theta)$ on the circle around the origin. The second one is always a quarter turn ahead of it, at $(-\sin\theta,\cos\theta)$. So the machine that turns is
+The table also shows how to build a machine to order. Do not think about the house. Ask where the two short arrows should land, and write these places down as columns. Take a turn by an angle $\theta$. The first arrow has the length 1, so it lands on the circle with radius 1 around the origin. That point lies $\cos\theta$ to the right and $\sin\theta$ up, and this is all that the words cosine and sine mean here. The second arrow is a quarter turn ahead. A quarter turn sends each point $(x,y)$ to $(-y,x)$, as the machine in the third row of the table shows, so the second arrow lands at $(-\sin\theta,\cos\theta)$. The machine that turns is
 
 $$R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$$
 
-![Figure 6. A turn by 30 degrees. The landing places of the two short arrows are the two columns.](figs/06-en.svg)
+![Figure 6. A turn by 30 degrees. The first arrow lands 0.87 to the right and 0.5 up, and these two numbers are the first column.](figs/06-en.svg)
 
 ## The house that would not move
 

@@ -3,11 +3,11 @@ title: Hươu cao cổ và nhím
 form: 2
 ---
 
-Oliver tìm ra cái cần gạt là nhờ đi tìm miếng bánh mì kẹp. Cần gạt nằm ở lưng cỗ máy, chỗ trước nay không ai ngó tới, bên dưới gắn mấy chữ nhỏ bằng đồng: TRỞ LẠI. Miếng bánh cũng ở đó.
+Cậu bé Oliver tìm ra cái cần gạt là nhờ đi tìm miếng bánh mì kẹp. Cần gạt nằm ở lưng cỗ máy, chỗ trước nay không ai ngó tới, bên dưới gắn mấy chữ nhỏ bằng đồng: TRỞ LẠI. Miếng bánh cũng ở đó.
 
-Cậu kéo cần. Cỗ máy ho khục một tiếng, rồi băng chuyền chạy ngược. Bây giờ hình đi vào từ khay và chui ra ở khe. Alice lấy ngôi nhà cỗ máy vừa làm ra, một ngôi nhà rộng thênh thang và cao ngất, đặt lên khay. Từ trong khe hiện ra ngôi nhà nhỏ ban sáng, góc nào về đúng chỗ góc ấy.
+Cậu kéo cần. Cỗ máy ho khục một tiếng, rồi băng chuyền chạy ngược. Bây giờ hình đi vào từ khay và chui ra ở khe. Cô bé Alice lấy ngôi nhà cỗ máy vừa làm ra, một ngôi nhà rộng thênh thang và cao ngất, đặt lên khay. Từ trong khe hiện ra ngôi nhà nhỏ ban sáng, góc nào về đúng chỗ góc ấy.
 
-Thế là Oliver đi dọc cả dãy, gạt thử từng cái cần, vui được đúng mười lăm phút. Rồi cậu tới chỗ máy ép. Máy ép là cỗ máy có các số 1, 0, 0, 0. Nó nhớ mỗi điểm nằm cách bao xa về bên phải, còn điểm ấy cao bao nhiêu thì quên sạch. Sáng nay hai đứa đã cho một con hươu cao cổ vào đó. Hươu đi ra thành một cái vạch nằm trên mặt đất, và Oliver thương nó lắm. Cậu đặt cái vạch lên khay rồi lần tay ra sau tìm cần gạt.
+Thế là Oliver đi dọc cả dãy, gạt thử từng cái cần, vui được đúng mười lăm phút. Rồi cậu tới chỗ máy ép. Máy ép là cỗ máy có các số 1, 0, 0, 0. Máy nhớ mỗi điểm nằm cách bao xa về bên phải, còn điểm ấy cao bao nhiêu thì quên sạch. Sáng nay hai bạn đã cho một con hươu cao cổ vào đó. Hươu đi ra thành một cái vạch nằm trên mặt đất, và Oliver thương nó lắm. Cậu đặt cái vạch lên khay rồi lần tay ra sau tìm cần gạt.
 
 Không có cần gạt nào. Đến cái lỗ để lắp cần cũng không.
 
@@ -24,15 +24,15 @@ Việc cần gạt làm cũng chính là việc của một ma trận. Cỗ máy
 | $\begin{pmatrix}2&0\\0&3\end{pmatrix}$ | Rộng gấp đôi, cao gấp ba | Thu còn nửa chiều rộng, một phần ba chiều cao | $\begin{pmatrix}\frac12&0\\0&\frac13\end{pmatrix}$ |
 | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | Quay một phần tư vòng ngược chiều kim đồng hồ | Quay một phần tư vòng theo chiều kim đồng hồ | $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ |
 | $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | Xiêu sang phải | Kéo ngược về bên trái | $\begin{pmatrix}1&-1\\0&1\end{pmatrix}$ |
-| $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | Lật qua đường chéo | Lật thêm lần nữa | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ |
+| $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | Lật qua đường chéo của ô vuông | Lật thêm lần nữa | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ |
 
-Đi tới rồi đi về thì coi như chưa đi đâu cả. Cỗ máy không làm gì là ma trận đơn vị $I$, có số 1 trên đường chéo và số 0 ở mọi chỗ khác. Vậy nghịch đảo phải thỏa mãn
+Đi tới rồi đi về thì coi như chưa đi đâu cả. Cỗ máy không làm gì là ma trận đơn vị $I$, có số 1 trên đường chéo chính và số 0 ở mọi chỗ khác. Vậy nghịch đảo phải thỏa mãn
 
 $$A^{-1}A=I\qquad\text{và}\qquad AA^{-1}=I$$
 
 Đẳng thức thứ nhất nói rằng việc đã làm thì xóa được. Đẳng thức thứ hai nói rằng lùi về trước rồi mới đi tới cũng được. Số $-1$ nhỏ xíu kia chỉ là ký hiệu của "đường về". Ma trận không có phép "một chia cho" như số thường.
 
-Dòng đầu của bảng khiến Oliver nảy ra một ý. Ở đó số 2 thành $\frac12$, số 3 thành $\frac13$. Thế là cậu sang cỗ máy bên cạnh, hàng trên có 2 và 1, hàng dưới có 1 và 1, lộn ngược từng số một rồi đặt $\frac12$, 1, 1 và 1. Ngôi nhà không trở về hình cũ. Nó ra còn to hơn, thừa một góc ngoài khay.
+Dòng đầu của bảng khiến Oliver nảy ra một ý. Ở đó số 2 thành $\frac12$, số 3 thành $\frac13$. Thế là cậu sang cỗ máy bên cạnh, hàng trên có 2 và 1, hàng dưới có 1 và 1, lộn ngược từng số một rồi đặt $\frac12$, 1, 1 và 1. Ngôi nhà không trở về hình cũ mà còn to hơn, thừa một góc ngoài khay.
 
 Lộn ngược từng số chỉ đúng khi mỗi hướng có con số riêng và không hướng nào lẫn vào hướng nào. Trong cỗ máy của Oliver, hai hướng đã trộn vào nhau. Cách đúng là hỏi xem các cột của ma trận nghịch đảo là gì. Cột thứ nhất là nơi $A^{-1}$ đưa $(1,0)$ tới. Vậy đó chính là mũi tên mà $A$ đưa *về* $(1,0)$. Với cột thứ hai, ta thay $(1,0)$ bằng $(0,1)$.
 
@@ -62,27 +62,27 @@ Giờ đến chuyện máy ép. Oliver đã có kế hoạch: máy chưa có c�
 | "Nhưng về làm con gì?"
 :::
 
-Trên khay có hai cái vạch, mà thật ra chỉ là một. Cỗ máy đi ngược sẽ nhận cái vạch này và phải trả ra con hươu, vì hươu đã đi vào. Nó cũng phải trả ra con nhím. Nhưng một cỗ máy được hỏi một câu thì chỉ đáp một câu. Vậy không thể có cỗ máy như thế, ốc tốt đến mấy cũng đành chịu.
+Trên khay có hai cái vạch, mà thật ra chỉ là một. Cỗ máy đi ngược sẽ nhận cái vạch này và phải trả ra con hươu, vì hươu đã đi vào. Rồi cũng cái vạch ấy, máy lại phải trả ra con nhím. Nhưng một cỗ máy được hỏi một câu thì chỉ đáp một câu. Vậy không thể có cỗ máy như thế, ốc tốt đến mấy cũng đành chịu.
 
 Chuyện thiếu cần gạt chỉ có vậy: **nếu hai thứ khác nhau đi vào mà cùng một thứ đi ra, thì không có đường về.** Ma trận có nghịch đảo gọi là **khả nghịch**. Ma trận vuông không có nghịch đảo gọi là **suy biến**.
 
-Máy ép có tới ba số không, thoạt nhìn đã thấy đáng ngờ. Nhưng có những cỗ máy ép ăn mặc rất tử tế. Hãy xem cỗ này:
+Máy ép có tới ba số 0, thoạt nhìn đã thấy đáng ngờ. Nhưng có những cỗ máy ép ăn mặc rất tử tế. Hãy xem cỗ này:
 
 $$\begin{pmatrix}1&2\\2&4\end{pmatrix}\begin{pmatrix}2\\-1\end{pmatrix}=\begin{pmatrix}0\\0\end{pmatrix}$$
 
-Không ô cửa nào có số không. Vậy mà mũi tên $(2,-1)$ rơi đúng vào gốc tọa độ, còn mũi tên $(0,0)$ thì xưa nay vẫn ở đó. Hai thứ đi vào, một thứ đi ra. Lý do nằm ở các cột: $(2,4)$ gấp đôi $(1,2)$, nên hai mũi tên ngắn cùng rơi lên một đường thẳng, và cả tờ giấy bị ép lên đường thẳng ấy.
+Không ô cửa nào ghi số 0. Vậy mà mũi tên $(2,-1)$ rơi đúng vào gốc tọa độ, còn mũi tên $(0,0)$ thì xưa nay vẫn ở đó. Hai thứ đi vào, một thứ đi ra. Lý do nằm ở các cột: $(2,4)$ gấp đôi $(1,2)$, nên hai mũi tên ngắn cùng rơi lên một đường thẳng, và cả tờ giấy bị ép lên đường thẳng ấy.
 
 ## Chỉ cần xem một con số
 
-Giá mà biết trước được, khỏi phải nhờ đến cả sở thú. Hãy lấy một cỗ máy có hàng trên là $a$, $b$, hàng dưới là $c$, $d$, rồi xem một ô vuông nhỏ qua máy sẽ ra sao. Ô vuông trở thành khung cửa nghiêng, và diện tích khung cửa ấy là $ad-bc$. (Nếu cỗ máy lật mặt tờ giấy thì con số này mang dấu trừ.)
+Giá mà biết trước được, khỏi phải nhờ đến cả sở thú. Hãy lấy một cỗ máy có hàng trên là $a$, $b$, hàng dưới là $c$, $d$, rồi xem một ô vuông nhỏ qua máy sẽ ra sao. Ô vuông trở thành khung cửa nghiêng, và diện tích khung cửa ấy là $ad-bc$. (Nếu cỗ máy lật mặt tờ giấy thì con số này mang dấu trừ.) Với cỗ máy của Oliver, hàng trên 2 và 1, hàng dưới 1 và 1, ta được $2\cdot1-1\cdot1=1$. Với máy ép ăn mặc tử tế, ta được $1\cdot4-2\cdot2=0$. Vì sao hai tích ấy lại cho ra diện tích thì đến buổi thực hành cuối chương, bạn lấy giấy và kéo cắt thử sẽ thấy.
 
 ![Hình 4. Một ô vuông qua hai cỗ máy. Khung cửa thứ nhất có diện tích 1. Khung thứ hai bị ép thành một đoạn thẳng, diện tích 0.](figs/04-vi.svg)
 
-Diện tích bằng 0 nghĩa là khung cửa đã bẹp thành một đoạn thẳng hoặc một điểm, và không còn đường về. Diện tích khác 0 thì có công thức:
+Diện tích bằng 0 nghĩa là khung cửa đã bẹp thành một đoạn thẳng hoặc một điểm. Khi ấy nhiều điểm của ô vuông dồn về cùng một chỗ, và không còn đường về. Diện tích khác 0 thì có công thức:
 
 $$\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$$
 
-Nói bằng lời: hai số trên đường chéo đổi chỗ cho nhau, hai số còn lại đổi dấu, rồi chia tất cả cho diện tích. Bạn không cần tin ngay. Cứ nhân $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ với $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, bạn sẽ được $ad-bc$ hai lần trên đường chéo và số 0 ở hai chỗ kia. Chia xong thì đường chéo thành số 1. Đến đây cũng rõ vì sao diện tích không được bằng không: không ai chia cho số không được.
+Nói bằng lời: hai số trên đường chéo chính đổi chỗ cho nhau, hai số còn lại đổi dấu, rồi chia tất cả cho diện tích. Bạn không cần tin ngay. Cứ nhân $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ với $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, bạn sẽ được $ad-bc$ hai lần trên đường chéo chính và số 0 ở hai chỗ kia. Chia xong thì đường chéo chính thành toàn số 1. Với cỗ máy của Oliver, diện tích là 1, nên chỉ việc đổi chỗ 2 với 1 và đổi dấu hai số 1 còn lại: hàng trên 1 và $-1$, hàng dưới $-1$ và 2, đúng những con số mà hai mũi tên đã cho. Đến đây cũng rõ vì sao diện tích phải khác 0: không ai chia được cho 0.
 
 ## Hai hóa đơn của ông Edmund
 
@@ -103,9 +103,9 @@ Trà giá 4 đồng xu, bánh quy giá 3. Không còn đáp số nào khác, vì
 
 ## Giấy gói và cái nơ
 
-Oliver còn giữ cây nến béo ở truyện trước, cây nến mà ai cũng tưởng là phô mai. Người ta đã quay nó trước rồi mới kéo. Cậu muốn xóa cả hai việc, và bắt đầu từ phép quay, vì phép quay làm trước.
+Oliver còn giữ cây nến béo ở truyện trước, cây nến mà ai cũng tưởng là phô mai. Người ta đã quay cây nến trước rồi mới kéo giãn. Cậu muốn xóa cả hai việc, và bắt đầu từ phép quay, vì phép quay làm trước.
 
-Chẳng ai mở quà kiểu ấy. Lúc gói, giấy trước nơ sau, nên lúc mở phải tháo nơ trước. Ở đây cũng vậy, ta phải xóa phép kéo trước rồi mới xóa phép quay:
+Chẳng ai mở quà kiểu ấy. Lúc gói, giấy trước nơ sau, nên lúc mở phải tháo nơ trước. Ở đây cũng vậy, ta phải xóa phép kéo giãn trước rồi mới xóa phép quay:
 
 $$(SR)^{-1}=R^{-1}S^{-1}$$
 
@@ -113,17 +113,17 @@ $$(SR)^{-1}=R^{-1}S^{-1}$$
 
 Có thể kiểm tra ngay trên băng chuyền. Trong $R^{-1}S^{-1}SR$, hai cỗ máy đứng giữa là $S^{-1}$ và $S$ hợp lại thành ra không làm gì. Lúc đó $R^{-1}$ và $R$ đứng cạnh nhau, và cũng thành ra không làm gì. Cây nến trở về, nằm ngang trên tấm bìa vuông, trông không có vẻ gì là vừa trải qua gian khổ.
 
-Phép cộng không có quy tắc như thế. Cỗ máy $I$ có nghịch đảo, cỗ máy $-I$ quay nửa vòng cũng có nghịch đảo. Nhưng cộng hai ma trận ấy lại thì được toàn số không, mà cỗ máy toàn số không thì quên hết mọi thứ.
+Phép cộng không có quy tắc như thế. Cỗ máy $I$ có nghịch đảo, cỗ máy $-I$ quay nửa vòng cũng có nghịch đảo. Nhưng cộng hai ma trận ấy lại thì được toàn số 0, mà cỗ máy toàn số 0 thì quên hết mọi thứ.
 
 ## Một công làm hai bảng
 
-Bảng lớn hơn cũng có công thức, nhưng công thức dài đến mức không ai dùng để tính. Có một cách tốt hơn, dựa vào những phép biến đổi hàng mà ta vẫn dùng khi giải hệ phương trình: đổi chỗ hai hàng, nhân một hàng với một số khác 0, hoặc lấy một hàng trừ đi bội của hàng khác. Viết $I$ bên cạnh ma trận. Biến đổi các hàng cho đến khi nửa bên trái thành $I$, bước nào cũng làm trên cả hàng dài. Khi đó nửa bên phải là ma trận nghịch đảo.
+Bảng lớn hơn cũng có công thức, nhưng công thức dài đến mức ít ai dùng để tính. Có một cách ngắn hơn, dựa vào những phép biến đổi hàng ở Chương 2, tức là những bước làm hệ phương trình đổi khác mà nghiệm vẫn giữ nguyên: đổi chỗ hai hàng, nhân một hàng với một số khác 0, hoặc lấy một hàng trừ đi bội của hàng khác. Viết $I$ bên cạnh ma trận. Biến đổi các hàng cho đến khi nửa bên trái thành $I$, bước nào cũng làm trên cả hàng dài. Khi đó nửa bên phải là ma trận nghịch đảo.
 
 ![Hình 7. Hai bước trên một bảng đôi. Nửa trái thành I, nửa phải thành ma trận nghịch đảo.](figs/07-vi.svg)
 
-Đây không phải mẹo. Hai cột bên phải là $(1,0)$ và $(0,1)$. Ta đang tìm hai mũi tên mà cỗ máy đưa về đó, nghĩa là có hai hệ phương trình với vế trái giống nhau, và ta giải cả hai cùng lúc. Nếu nửa trái hiện ra một hàng toàn số không thì dừng lại: đó là máy ép, không có nghịch đảo.
+Đây không phải mẹo. Hai cột bên phải là $(1,0)$ và $(0,1)$. Ta đang tìm hai mũi tên mà cỗ máy đưa về đó, nghĩa là có hai hệ phương trình với vế trái giống nhau, và ta giải cả hai cùng lúc. Nếu nửa trái hiện ra một hàng toàn số 0 thì dừng lại: đó là máy ép, không có nghịch đảo.
 
-Có một loại máy chỉ cần đứng ngoài cửa cũng đoán được. Bảng cân và giá của ông Edmund nhận vào ba số mà trả ra hai số. Mười một hộp trà với năm bao bột nặng 36 ki-lô-gam và giá 54 đồng xu. Mười tám túi đường cũng y như vậy. Chỉ có khối lượng và giá tiền thì không ai lần ra được đơn hàng. Ma trận nào có số cột nhiều hơn số hàng cũng gặp cảnh này. Các cột quá đông so với chỗ đứng, nên luôn có một cách pha các cột cho ra số không, ở đây là 11 phần cột một, bớt 18 phần cột hai, thêm 5 phần cột ba. Còn nếu số hàng nhiều hơn số cột thì có khi chẳng mất gì, nhưng máy không tới được mọi nơi, và chỉ xóa được từ một phía. Muốn có nghịch đảo thật sự, đúng cả hai phía, ma trận phải vuông.
+Có một loại máy chỉ cần đứng ngoài cửa cũng đoán được. Bảng cân và giá của ông Edmund nhận vào ba số mà trả ra hai số. Mười một hộp trà với năm bao bột nặng 36 ki-lô-gam và giá 54 đồng xu. Mười tám túi đường cũng y như vậy. Chỉ có khối lượng và giá tiền thì không ai lần ra được đơn hàng. Ma trận nào có số cột nhiều hơn số hàng cũng gặp cảnh này. Ma trận như thế ứng với một hệ có số ẩn nhiều hơn số phương trình, mà ở Chương 2 ta đã thấy hệ như vậy luôn có ẩn tự do. Vì thế luôn có một cách pha các cột, không phải phần nào cũng bằng 0, mà cộng lại thành 0. Ở đây là 11 phần cột một, bớt 18 phần cột hai, thêm 5 phần cột ba. Còn nếu số hàng nhiều hơn số cột thì có khi chẳng mất gì, nhưng máy không tới được mọi nơi, và chỉ xóa được từ một phía. Muốn có nghịch đảo thật sự, đúng cả hai phía, ma trận phải vuông.
 
 ![Hình 8. Hai đơn hàng khác nhau, cùng khối lượng, cùng giá tiền. Cỗ máy này không có cần gạt.](figs/08-vi.svg)
 
@@ -137,7 +137,7 @@ Cỗ máy có cần gạt là cỗ máy không quên điều gì. Oliver dán c�
 **Giấy gói và cái nơ**
 
 | Gói quà: giấy trước, nơ sau.
-| Mở quà, cậu cũng bắt đầu giấy ra.
+| Mở quà, giấy lại đòi đầu tiên ra.
 | Nơ ghì chặt lấy không tha,
 | Cậu giằng một cái, chén trà vỡ tan.
 | Cậu ngồi cậu nghĩ miên man:
@@ -162,7 +162,7 @@ Hôm ấy Oliver gạt nhiều cần quá, đến nỗi một cái rời ra nằ
 >
 > **Hai bảng:** nếu các phép biến đổi hàng đưa $[A\mid I]$ về $[I\mid B]$ thì $B=A^{-1}$.
 
-Dấu $\ne$ nghĩa là "khác". Trong $[A\mid I]$, vạch đứng chỉ để ngăn hai nửa của một bảng dài. "Khi và chỉ khi" nói hai điều cùng lúc: $ad-bc\ne0$ thì có nghịch đảo, $ad-bc=0$ thì không.
+Dấu $\ne$ nghĩa là "khác". Trong $[A\mid I]$, vạch đứng chỉ để ngăn hai nửa của một bảng dài. "Khi và chỉ khi" nói hai điều cùng lúc: $ad-bc\ne0$ thì có nghịch đảo, $ad-bc=0$ thì không. Có nhiều nhất một nghịch đảo, vì nếu $B$ và $C$ đều xóa được việc của $A$ thì $B=B(AC)=(BA)C=C$.
 
 ## Sổ tay của Alice
 
@@ -183,7 +183,7 @@ Dấu $\ne$ nghĩa là "khác". Trong $[A\mid I]$, vạch đứng chỉ để ng
 3. Một người bạn gửi cho bạn thư mật. Bạn ấy đổi chữ cái thành từng cặp số, rồi nhân mỗi cặp với một ma trận mà cả hai cùng biết. Ma trận ấy phải thỏa mãn điều gì, và nhận được thư thì bạn làm thế nào?
 
 ::: {.answers}
-**Đáp án.** 1. Ở đây $ad-bc=3\cdot2-1\cdot5=1$, nên nghịch đảo là $\begin{pmatrix}2&-1\\-5&3\end{pmatrix}$. Lấy hàng nhân cột thì được $I$. 2. Ma trận thứ nhất, vì $1\cdot6-3\cdot2=0$. Cột thứ hai của nó gấp ba cột thứ nhất. Ma trận thứ hai có $1\cdot7-3\cdot2=1$ nên khả nghịch. 3. Ma trận phải khả nghịch. Nếu nó suy biến thì hai cặp số khác nhau có thể biến thành cùng một cặp, và bạn không biết người viết muốn nói cặp nào. Nhận được thư, bạn nhân từng cặp với ma trận nghịch đảo.
+**Đáp án.** 1. Ở đây $ad-bc=3\cdot2-1\cdot5=1$, nên nghịch đảo là $\begin{pmatrix}2&-1\\-5&3\end{pmatrix}$. Lấy hàng nhân cột thì được $I$. 2. Ma trận thứ nhất, vì $1\cdot6-3\cdot2=0$. Ở đó cột thứ hai gấp ba cột thứ nhất. Ma trận thứ hai có $1\cdot7-3\cdot2=1$ nên khả nghịch. 3. Ma trận phải khả nghịch. Nếu ma trận suy biến thì hai cặp số khác nhau có thể biến thành cùng một cặp, và bạn không biết người viết muốn nói cặp nào. Nhận được thư, bạn nhân từng cặp với ma trận nghịch đảo.
 :::
 
 ## Ghi chú lịch sử

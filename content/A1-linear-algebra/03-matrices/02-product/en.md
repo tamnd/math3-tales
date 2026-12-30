@@ -99,11 +99,11 @@ $$(AB)C=A(BC)$$
 
 ![Figure 6. Two ways to put three machines into boxes. The sheet goes through the same three machines in the same order.](figs/06-en.svg)
 
-So a product of three needs no brackets. The result does not care, but the work does. To multiply two tables with 1000 rows and 1000 columns, you need 1000 multiplications for each of a million entries, which makes a thousand million. If only one arrow wants to ride, let it ride: $A(B\mathbf x)$ costs two million.
+So a product of three needs no brackets. The result does not care, but the work does. To multiply two tables with 1000 rows and 1000 columns, you need 1000 multiplications for each of a million entries, which makes a thousand million. If only one arrow wants to ride, let it ride. $B\mathbf x$ costs a million multiplications, $A$ times the result costs another million, and so $A(B\mathbf x)$ costs two million.
 
 With many arrows it is the other way round. A dragon in an animated film may have 100,000 corners, and each corner is turned, stretched and tilted, let us say by five matrices. One by one, that is 2,000,000 multiplications. Multiply the five matrices first, for 32 multiplications, and each corner rides through one machine only. The whole dragon then costs 400,032. This has to happen again for each picture of the film, so it is worth the trouble.
 
-One machine can also stand on the belt many times. Then we write powers: $R^2=RR$ is a half turn, and $R^4$ is a full turn, after which everything is as it was before. The matrix that does nothing is called the **identity matrix** $I$. It has 1 on the diagonal from the upper left to the lower right, and 0 in all other places, because each short arrow must land where it started. It plays the part of the number 1: $AI=A$ and $IA=A$.
+One machine can also stand on the belt many times. Then we write powers: $R^2=RR$ is a half turn, and $R^4$ is a full turn, after which everything is as it was before. The matrix that does nothing is called the **identity matrix** $I$. It has 1 on the **main diagonal**, which runs from the upper left to the lower right, and 0 in all other places, because each short arrow must land where it started. It plays the part of the number 1: $AI=A$ and $IA=A$.
 
 ![Figure 7. The powers of the quarter turn. After four of them the card is back.](figs/07-en.svg)
 
@@ -111,7 +111,9 @@ There is one more habit from ordinary numbers that we must leave outside the she
 
 $$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=\begin{pmatrix}0&0\\0&0\end{pmatrix}$$
 
-The first run leaves the house as a line on the ground. The line has no height, so the second run leaves nothing. But $N$ is not zero. For the same reason we cannot cancel: from $AB=AC$ it does not follow that $B=C$, because $A$ may have thrown away just the thing in which $B$ and $C$ differ.
+The first run leaves the house as a line on the ground. The line has no height, so the second run leaves nothing. But $N$ is not zero. For the same reason we cannot cancel: from $AB=AC$ it does not follow that $B=C$, because $A$ may have thrown away just the thing in which $B$ and $C$ differ. The machine $N$ throws the upper row of everything away:
+
+$$N\begin{pmatrix}1&2\\3&4\end{pmatrix}=N\begin{pmatrix}5&6\\3&4\end{pmatrix}=\begin{pmatrix}3&4\\0&0\end{pmatrix}$$
 
 ![Figure 8. A house that goes through N twice. It becomes a line, and then a point.](figs/08-en.svg)
 
@@ -148,7 +150,7 @@ Oliver felt sorry for the card that had become a cheese. He took it down, held i
 >
 > **Rules that fail:** $AB$ and $BA$ are often different. From $AB=0$ it does not follow that $A=0$ or $B=0$. From $AB=AC$ it does not follow that $B=C$.
 
-The sign $(AB)_{ij}$ means the entry of $AB$ in row $i$ and column $j$. To add two matrices of the same size, add the entries in the same places. The rule $A(B+C)=AB+AC$ is the promise of the last tale, that a machine keeps sums, used for one column after the other. A bare $0$ stands here for a matrix with only zeros.
+The sign $(AB)_{ij}$ means the entry of $AB$ in row $i$ and column $j$. To add two matrices of the same size, add the entries in the same places. The rule $A(B+C)=AB+AC$ is the promise of the last tale, that a machine keeps sums, used for one column after the other. A bare $0$ stands here for a matrix with only zeros. If $A$ is not square, the $I$ on its left and the $I$ on its right have different sizes.
 
 ## Alice's notebook
 

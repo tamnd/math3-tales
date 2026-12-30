@@ -27,7 +27,7 @@ TEXT = {
         nail='Cái đinh: (0, 0) vẫn ở (0, 0)', step='sang phải một ô', goods=['trà', 'đường', 'bột'], order='đơn hàng',
         out=['khối lượng', 'giá'], units=['9 kg', '13 đồng xu'], col1='cột 1', col2='cột 2',
         road=[('Hai mũi tên ngắn', 'dừng ở đâu?'), ('Hai cột', 'ma trận A'), ('A nhân x', 'giữ nguyên công thức'),
-              ('Hai lời hứa', 'cộng và kéo dài'), ('Giới hạn', 'gốc đứng yên'), ('Cỡ nào cũng được', 'vào 3 số, ra 2 số')],
+              ('Hai lời hứa', 'cộng và kéo giãn'), ('Giới hạn', 'gốc đứng yên'), ('Cỡ nào cũng được', 'vào 3 số, ra 2 số')],
         titles=['Một ngôi nhà nhỏ đi vào chiếc hộp có các số 2, 0, 0, 1 rồi đi ra rộng gấp đôi và cao như cũ',
                 'Mũi tên (1, 0) dừng ở (2, 1), mũi tên (0, 1) dừng ở (-1, 1)',
                 'Mũi tên (3, 1) gồm ba mũi tên thứ nhất và một mũi tên thứ hai, trước và sau cỗ máy, và dừng ở (5, 4)',

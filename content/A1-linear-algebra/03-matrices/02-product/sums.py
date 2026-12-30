@@ -54,6 +54,7 @@ if __name__ == '__main__':
     assert product(LOSE, LOSE) == ((0, 0), (0, 0))
     assert times(LOSE, (1, 2)) == (2, 0) and times(LOSE, (2, 0)) == (0, 0)
     assert product(SHADOW, ONE) == product(SHADOW, ((1, 0), (0, 5)))  # the same shadow, two different sheets
+    assert product(LOSE, ((1, 2), (3, 4))) == product(LOSE, ((5, 6), (3, 4))) == ((3, 4), (0, 0))
     assert STEPS * 4 * CORNERS == 2_000_000
     assert (STEPS - 1) * 8 + 4 * CORNERS == 400_032
     assert 1000 ** 3 == 10 ** 9 and 2 * 1000 ** 2 == 2_000_000

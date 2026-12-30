@@ -3,7 +3,7 @@ title: Cỗ máy có bốn con số
 form: 2
 ---
 
-Cuối vườn nhà giáo sư Abel, khuất sau mấy bụi dâu, có một nhà kho gạch đỏ suốt ngày kêu thình thịch. Đàn sẻ làm tổ trên mái nghe mãi thành quen, cứ thế mà ngủ, chỉ khi nào tiếng thình thịch im bặt chúng mới giật mình bay túa lên. Một buổi sáng nọ nhà kho im bặt. Giáo sư bèn đưa chìa khóa cho Alice và Oliver, nhờ hai đứa ra xem có chuyện gì.
+Cuối vườn nhà giáo sư Abel, khuất sau mấy bụi dâu, có một nhà kho gạch đỏ suốt ngày kêu thình thịch. Đàn sẻ làm tổ trên mái nghe mãi thành quen, cứ thế mà ngủ, chỉ khi nào tiếng thình thịch im bặt chúng mới giật mình bay túa lên. Một buổi sáng nọ nhà kho im bặt. Giáo sư bèn đưa chìa khóa cho cô bé Alice và cậu bạn Oliver, nhờ hai bạn ra xem có chuyện gì.
 
 Chẳng có chuyện gì cả. Các cỗ máy chỉ hết giấy mà thôi. Chúng đứng thành một dãy dài, cỗ nào cũng là một cái hộp gỗ, một bên có khe để đút giấy vào, bên kia có khay để hứng giấy ra. Mặt trước hộp có bốn ô cửa sổ nhỏ, hai ô trên, hai ô dưới. Trong mỗi ô hiện một con số, dưới mỗi ô có một núm vặn để đổi số.
 
@@ -45,7 +45,7 @@ Oliver tin chắc rằng mỗi điểm phải có một tờ lệnh riêng, nên
 
 | Viết thư cho điểm chín,
 | Rồi lại viết điểm mười.
-| Trời tối, còn bao điểm
+| Đến chiều, còn bao điểm
 | Đứng chờ thư, mỉm cười.
 |
 | Alice viết hai lá:
@@ -63,7 +63,7 @@ Alice đã nhận ra điều này: mũi tên $(3,1)$ chẳng phải người l�
 
 $$A\begin{pmatrix}3\\1\end{pmatrix}=3\begin{pmatrix}2\\1\end{pmatrix}+1\begin{pmatrix}-1\\1\end{pmatrix}=\begin{pmatrix}5\\4\end{pmatrix}$$
 
-Cô đút mũi tên vào khe. Nó dừng đúng ở $(5,4)$.
+Cô đút mũi tên vào khe. Mũi tên dừng đúng ở $(5,4)$.
 
 ![Hình 3. Trước và sau cỗ máy, công thức vẫn là một: ba phần mũi tên thứ nhất, một phần mũi tên thứ hai.](figs/03-vi.svg)
 
@@ -71,12 +71,14 @@ Cô đút mũi tên vào khe. Nó dừng đúng ở $(5,4)$.
 
 ## Hai lời hứa
 
-Nhưng tại sao cỗ máy lại giữ nguyên công thức? Giáo sư mở nắp hộp cho hai đứa xem. Bên trong không có bánh răng nào biết ngôi nhà là gì. Chỉ có đúng một công thức: lấy chừng này cột một, lấy chừng kia cột hai, rồi cộng lại. Từ đó suy ra hai lời hứa.
+Nhưng tại sao cỗ máy lại giữ nguyên công thức? Giáo sư mở nắp hộp cho hai bạn xem. Bên trong không có bánh răng nào biết ngôi nhà là gì. Chỉ có đúng một công thức: lấy chừng này cột một, lấy chừng kia cột hai, rồi cộng lại. Từ đó suy ra hai lời hứa.
 
 | Lời hứa | Viết bằng ký hiệu | Vì sao giữ được |
 |---|---|---|
 | Cộng hai mũi tên trước hay sau khi qua máy, kết quả như nhau | $A(\mathbf x+\mathbf y)=A\mathbf x+A\mathbf y$ | Hai công thức pha cộng lại với nhau |
 | Kéo mũi tên dài gấp bốn trước hay sau khi qua máy, kết quả như nhau | $A(4\mathbf x)=4(A\mathbf x)$ | Mỗi cột lấy gấp bốn thì kết quả cũng gấp bốn |
+
+Ta thử lời hứa thứ nhất với mũi tên quen. Mũi tên $(3,1)$ là $(1,1)$ cộng với $(2,0)$. Qua máy, $(1,1)$ đến $(1,2)$, còn $(2,0)$ đến $(4,2)$. Cộng hai chỗ dừng lại được $(5,4)$, đúng nơi $(3,1)$ đã dừng.
 
 Lời hứa thứ hai đúng với mọi số chứ không riêng số 4. Phép biến đổi nào giữ được cả hai lời hứa thì gọi là **tuyến tính**. Chiều ngược lại cũng đúng. Giả sử có một cỗ máy khác, ruột gan kỳ quặc đến đâu cũng được, miễn là giữ đủ hai lời hứa. Khi ấy chỉ cần biết hai mũi tên ngắn đi đâu là biết hết mọi mũi tên khác. Vậy có đúng một ma trận mô tả cỗ máy đó, không hơn không kém.
 
@@ -86,22 +88,22 @@ Trên giấy kẻ ô, ta nhìn thấy được hai lời hứa. Đường thẳn
 
 ## Những cái núm làm được gì
 
-Cả buổi chiều hôm đó, hai đứa chơi với mấy cái núm. Oliver vặn, Alice ghi số, còn ngôi nhà nhỏ cứ đi vào rồi đi ra, hết lần này đến lần khác mà không than một lời.
+Cả buổi chiều hôm đó, hai bạn chơi với mấy cái núm. Oliver vặn, Alice ghi số, còn ngôi nhà nhỏ cứ đi vào rồi đi ra, hết lần này đến lần khác mà không than một lời.
 
 | Ma trận | Mũi tên thứ nhất dừng ở | Mũi tên thứ hai dừng ở | Ngôi nhà ra sao |
 |---|---|---|---|
-| $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $(0,1)$ | $(1,0)$ | Lật qua đường chéo, ngang và dọc đổi chỗ cho nhau |
+| $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $(0,1)$ | $(1,0)$ | Lật qua đường chéo của ô vuông, ngang và dọc đổi chỗ cho nhau |
 | $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | $(1,0)$ | $(1,1)$ | Xiêu sang một bên. Đây là **phép trượt** |
 | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | $(0,1)$ | $(-1,0)$ | Quay một phần tư vòng, ngược chiều kim đồng hồ |
 | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $(1,0)$ | $(0,0)$ | Bẹp dí, chỉ còn cái bóng nằm trên mặt đất |
 
 ![Hình 5. Cùng một ngôi nhà đi qua bốn cỗ máy. Dấu chấm là gốc tọa độ.](figs/05-vi.svg)
 
-Bảng này còn dạy ta cách đặt làm một cỗ máy. Đừng nghĩ đến ngôi nhà. Hãy hỏi hai mũi tên ngắn phải dừng ở đâu, rồi viết hai chỗ dừng thành hai cột. Muốn quay một góc $\theta$ chẳng hạn, mũi tên thứ nhất phải dừng ở điểm $(\cos\theta,\sin\theta)$ trên đường tròn quanh gốc. Mũi tên thứ hai lúc nào cũng đi trước một phần tư vòng, nên dừng ở $(-\sin\theta,\cos\theta)$. Vậy cỗ máy quay là
+Bảng này còn dạy ta cách đặt làm một cỗ máy. Đừng nghĩ đến ngôi nhà. Hãy hỏi hai mũi tên ngắn phải dừng ở đâu, rồi viết hai chỗ dừng thành hai cột. Chẳng hạn ta muốn quay một góc $\theta$. Mũi tên thứ nhất dài 1 ô, nên sẽ dừng trên đường tròn bán kính 1 quanh gốc. Điểm ấy nằm cách gốc $\cos\theta$ về bên phải và $\sin\theta$ về phía trên, và ở đây cosin với sin chỉ có nghĩa như thế. Mũi tên thứ hai đi trước một phần tư vòng. Theo cỗ máy ở hàng thứ ba của bảng, quay một phần tư vòng thì điểm $(x,y)$ đến $(-y,x)$, nên mũi tên thứ hai dừng ở $(-\sin\theta,\cos\theta)$. Vậy cỗ máy quay là
 
 $$R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$$
 
-![Hình 6. Phép quay 30 độ. Chỗ dừng của hai mũi tên ngắn chính là hai cột.](figs/06-vi.svg)
+![Hình 6. Phép quay 30 độ. Mũi tên thứ nhất dừng cách gốc 0,87 về bên phải và 0,5 về phía trên, và đó là cột thứ nhất.](figs/06-vi.svg)
 
 ## Ngôi nhà không chịu dời chỗ
 
@@ -117,7 +119,7 @@ Cái đinh nằm ngay trong công thức. Gốc tọa độ là điểm $(0,0)$,
 
 Ông Edmund bán trà, đường và bột mì trong làng, món gì cũng phải cân hai lần mới yên tâm. Hôm ấy ông đến vì một chuyện khác. Một trăm đơn hàng của ông đều dùng chung mấy chiếc cân ấy, chung một bảng giá ấy. Liệu có nhét được cả cân lẫn bảng giá vào một cái hộp không?
 
-Giáo sư kéo từ góc kho ra một cỗ máy có hai hàng cửa sổ và ba cột. Ông Edmund đọc, hai đứa vặn số.
+Giáo sư kéo từ góc kho ra một cỗ máy có hai hàng cửa sổ và ba cột. Ông Edmund đọc, hai bạn vặn số.
 
 | | Một hộp trà | Một túi đường | Một bao bột |
 |---|---:|---:|---:|
@@ -132,7 +134,7 @@ $$\begin{pmatrix}1&2&5\\4&3&2\end{pmatrix}\begin{pmatrix}2\\1\\1\end{pmatrix}=\b
 
 Chín ki-lô-gam, mười ba đồng xu. Ông Edmund cân gói hàng hai lần, đúng thế thật. Ở cửa hàng, hai lời hứa kia chỉ là lẽ thường: gộp hai đơn thì khối lượng cộng lại, mua gấp bốn thì trả tiền gấp bốn. (Nếu ông Edmund giảm giá cho đơn hàng lớn thì lời hứa thứ hai hỏng ngay, và cỗ máy này chỉ còn nước đem bỏ.)
 
-Ma trận có $m$ hàng và $n$ cột gọi là ma trận $m\times n$. Nó nhận vào một vector có $n$ số, mỗi cột một số, và trả ra một vector có $m$ số, mỗi hàng một số. Đơn hàng chỉ có hai số thì không đưa vào máy của ông Edmund được, vì chưa ai nói phải lấy bao nhiêu bột.
+Ma trận có $m$ hàng và $n$ cột gọi là ma trận $m\times n$. Ma trận ấy nhận vào một vector có $n$ số, mỗi cột một số, và trả ra một vector có $m$ số, mỗi hàng một số. Đơn hàng chỉ có hai số thì không đưa vào máy của ông Edmund được, vì chưa ai nói phải lấy bao nhiêu bột.
 
 ## Con đường đã đi
 
@@ -150,7 +152,7 @@ Vậy là câu hỏi của Alice đã có lời đáp. Bốn con số chỉ ch�
 | Lưới vuông nghiêng ngả, lạ đời,
 | Vạch đều qua máy ra rồi đều nhau.
 | Đẩy hoài, gốc chẳng đi đâu:
-| Số không nhân mấy, trước sau bằng không.
+| Chẳng pha gì cả, trước sau đứng ì.
 :::
 
 Oliver nhấc ngôi nhà béo từ khay của cỗ máy đầu tiên, thả luôn vào khe của cỗ máy bên cạnh, cỗ máy chuyên quay một phần tư vòng. Nhà kho thình thịch hai tiếng. Hai cỗ máy đứng nối nhau thì có cỗ máy nào một mình làm được việc của cả hai không? Và cỗ nào đứng trước có quan trọng không? Đó là câu chuyện tiếp theo.
@@ -165,7 +167,7 @@ Oliver nhấc ngôi nhà béo từ khay của cỗ máy đầu tiên, thả luô
 >
 > **Hai mũi tên là đủ:** gọi $\mathbf e_j$ là vector có số $1$ ở vị trí $j$ và số $0$ ở mọi vị trí khác. Khi đó $A\mathbf e_j=\mathbf a_j$, và mỗi ánh xạ tuyến tính là ánh xạ của đúng một ma trận.
 
-Chữ in đậm như $\mathbf x$ chỉ một vector, còn $x_1$ là số thứ nhất của vector ấy. Dấu ba chấm thay cho những số hạng không viết ra. Vector $\mathbf 0$ gồm toàn số không. "Ánh xạ" là cách nói của nhà toán học khi mỗi thứ đưa vào cho ra đúng một thứ, như cỗ máy trong truyện. Trên mặt phẳng, $\mathbf e_1$ và $\mathbf e_2$ chính là hai mũi tên ngắn.
+Chữ in đậm như $\mathbf x$ chỉ một vector, còn $x_1$ là số thứ nhất của vector ấy. Dấu ba chấm thay cho những số hạng không viết ra. Vector $\mathbf 0$ gồm toàn số 0. "Ánh xạ" là cách nói của nhà toán học khi mỗi thứ đưa vào cho ra đúng một thứ, như cỗ máy trong truyện. Trên mặt phẳng, $\mathbf e_1$ và $\mathbf e_2$ chính là hai mũi tên ngắn.
 
 ## Sổ tay của Alice
 
@@ -181,11 +183,11 @@ Chữ in đậm như $\mathbf x$ chỉ một vector, còn $x_1$ là số thứ n
 ## Thử nghĩ xem
 
 1. Cả bốn cửa sổ đều hiện số 0. Ngôi nhà sẽ ra sao, và mọi bức vẽ khác sẽ ra sao?
-2. Một cỗ máy đưa mũi tên $(1,0)$ đến $(3,1)$ và đưa mũi tên $(1,1)$ đến $(4,3)$. Nó đưa $(0,1)$ đến đâu? Vì sao không cần nhìn cửa sổ mà vẫn biết?
+2. Một cỗ máy đưa mũi tên $(1,0)$ đến $(3,1)$ và đưa mũi tên $(1,1)$ đến $(4,3)$. Vậy $(0,1)$ đến đâu? Vì sao không cần nhìn cửa sổ mà vẫn biết?
 3. Đơn nào ông Edmund cũng tính thêm 1 đồng xu tiền dây buộc, bất kể lớn nhỏ. Cỗ máy của ông còn tính đúng giá không?
 
 ::: {.answers}
-**Lời giải.** 1. Mọi điểm đều về gốc, vì điểm nào cũng lấy một phần nào đó của hai cột toàn số 0. Ngôi nhà chỉ còn là một dấu chấm, và bức vẽ nào cũng vậy. 2. Mũi tên $(0,1)$ bằng $(1,1)$ trừ đi $(1,0)$, và cỗ máy giữ nguyên công thức ấy. Vậy nó dừng ở $(4,3)$ trừ $(3,1)$, tức là $(1,2)$. 3. Một mình cỗ máy thì không. Đơn hàng trống vẫn phải trả 1 đồng xu, mà ma trận thì luôn đưa vector không về vector không. Máy tính được tiền hàng, còn tiền dây ông Edmund phải tự cộng vào sau.
+**Đáp án.** 1. Mọi điểm đều về gốc, vì điểm nào cũng lấy một phần nào đó của hai cột toàn số 0. Ngôi nhà chỉ còn là một dấu chấm, và bức vẽ nào cũng vậy. 2. Mũi tên $(0,1)$ bằng $(1,1)$ trừ đi $(1,0)$, và cỗ máy giữ nguyên công thức ấy. Vậy nó dừng ở $(4,3)$ trừ $(3,1)$, tức là $(1,2)$. 3. Một mình cỗ máy thì không. Đơn hàng trống vẫn phải trả 1 đồng xu, mà ma trận thì luôn đưa vector $\mathbf 0$ về vector $\mathbf 0$. Máy tính được tiền hàng, còn tiền dây ông Edmund phải tự cộng vào sau.
 :::
 
 ## Ghi chú lịch sử
