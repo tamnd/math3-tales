@@ -7,7 +7,7 @@ SUM = add(FIRST, SECOND)
 TEXT = {
     'en': dict(
         add='add', ticket='write the ticket', curves='the curves', tickets='the tickets',
-        bad=['one ticket, two curves', 'a ticket without a curve', 'tickets that do not add up'], names=['not injective', 'not surjective', 'not linear'], nohook='no hook',
+        bad=['one ticket, two curves', 'a ticket without a curve', 'tickets that do not add up'], names=['not injective', 'not surjective', 'not linear'], nohook='no hook', last='the last numbers:',
         plane='z = x + y', floor='the floor', x='x', y='y', z='z',
         worlds=['a list', 'a curve', 'a matrix', 'a cash book'], account='account', one='one ticket for all four',
         bells=['isomorphism', 'inverse', 'only zero|vanishes', 'no column|is a mixture', 'columns reach|everything', 'rank n', 'one solution|for each b'], rope='n = nullity + rank, for a square matrix',
@@ -20,15 +20,15 @@ TEXT = {
                 'The steps of the tale: tickets, lose nothing, miss nothing, isomorphic, equal dimension, seven bells']),
     'vi': dict(
         add='cộng', ticket='viết vé', curves='các đường cong', tickets='các tấm vé',
-        bad=['một vé, hai đường cong', 'vé không có đường cong', 'vé cộng lại thì sai'], names=['không đơn ánh', 'không toàn ánh', 'không tuyến tính'], nohook='không có móc',
+        bad=['một vé, hai đường cong', 'vé không có đường cong', 'vé cộng lại thì sai'], names=['không đơn ánh', 'không toàn ánh', 'không tuyến tính'], nohook='không có móc', last='số cuối trên vé:',
         plane='z = x + y', floor='sàn nhà', x='x', y='y', z='z',
-        worlds=['danh sách', 'đường cong', 'ma trận', 'sổ tiền'], account='mục', one='một vé cho cả bốn',
-        bells=['đẳng cấu', 'có nghịch đảo', 'chỉ vector không|biến mất', 'không cột nào|ghép từ cột khác', 'các cột tới được|mọi chỗ', 'hạng n', 'mỗi b có|đúng một nghiệm'], rope='n = số khuyết + hạng, với ma trận vuông',
-        road=[('Vé', 'cộng được như đường cong'), ('Không mất gì', 'đơn ánh'), ('Không sót gì', 'toàn ánh'), ('Đẳng cấu', 'hai thế giới, một vé'), ('Số chiều bằng nhau', 'khi cả hai hữu hạn'), ('Bảy quả chuông', 'với ma trận vuông')],
+        worlds=['bộ số', 'đường cong', 'ma trận', 'sổ tiền'], account='mục', one='một vé cho cả bốn',
+        bells=['đẳng cấu', 'có nghịch đảo', 'chỉ vector 0|biến mất', 'không cột nào|ghép từ cột khác', 'các cột tới được|mọi chỗ', 'hạng n', 'mỗi b có|đúng một nghiệm'], rope='n = số khuyết + hạng, với ma trận vuông',
+        road=[('Vé', 'cộng y như đường cong'), ('Không mất gì', 'đơn ánh'), ('Không sót gì', 'toàn ánh'), ('Đẳng cấu', 'hai thế giới, một vé'), ('Số chiều bằng nhau', 'khi cả hai hữu hạn'), ('Bảy quả chuông', 'với ma trận vuông')],
         titles=['Hai đường cong trên móc với vé (2, 3, 5) và (1, 0, 4), cùng đường cong tổng với vé (3, 3, 9)',
                 'Ba lỗi: hai đường cong chung một vé, một vé không có móc, và lập phương 125 cộng 64 được 189 chứ không phải 729',
                 'Mặt phẳng z = x + y nằm nghiêng phía trên sàn, ngay dưới mũi tên (1, 2, 3) là mũi tên (1, 2)',
-                'Một danh sách, một đường cong, một ma trận và một sổ tiền, đều có vé (5, 0, 2, 7)',
+                'Một bộ số, một đường cong, một ma trận và một sổ tiền, đều có vé (5, 0, 2, 7)',
                 'Bảy quả chuông treo chung một dây, mỗi quả nói một câu về ma trận vuông',
                 'Các bước của truyện: vé, không mất gì, không sót gì, đẳng cấu, số chiều bằng nhau, bảy quả chuông']),
 }
@@ -91,6 +91,7 @@ def faults(t, num):
     s.arrow(350, 200, 350, 164, INK, 2)
     tag(s, 350, 220, '(1, 1, 1, 7)', w=112)
     a, b, c = (cubed(v)[-1] for v in (FIRST, SECOND, SUM))
+    s.text(584, 62, t['last'], GREY, size=15)
     s.text(584, 92, f'5³ + 4³ = {a} + {b}', size=17)
     s.text(584, 124, f'= {a + b}', ORANGE, size=20, bold=True)
     s.text(584, 178, '(5 + 4)³ = 9³', size=17)
@@ -158,6 +159,8 @@ def bells(t, num):
         s.path(f'M{x-8} 74h16c10 6 10 34 20 46h-56c10 -12 10 -40 20 -46z', BRASS, INK, 1.5)
         s.dot(x, 126, INK, 5)
         s.text(x, 106, str(k + 1), size=17, bold=True)
+        if k % 2:
+            s.line(x, 134, x, 176, GREY, 1.2, dash='3 4')
         for i, part in enumerate(t['bells'][k].split('|')):
             s.text(x, 158 + 34 * (k % 2) + 18 * i, part, size=14)
     s.text(350, 246, t['rope'], ORANGE, size=16, bold=True)

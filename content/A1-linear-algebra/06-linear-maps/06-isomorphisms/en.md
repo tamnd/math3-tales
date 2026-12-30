@@ -3,7 +3,7 @@ title: The Cloakroom of the Curves
 form: 2
 ---
 
-The cloakroom behind the hall takes anything that can be hung on a hook, and on the night of the concert it took curves. Edmund hung them up one beside the other. Each guest received a ticket with three numbers. Professor Abel had come in $2+3x+5x^2$ and got the ticket $(2,3,5)$. The lady behind him had come in $1+4x^2$ and got $(1,0,4)$.
+The cloakroom behind the hall takes anything that can be hung on a hook, and on the night of the concert it took curves. Behind the counter the room has no end, and every curve $a+bx+cx^2$ has a hook of its own there, with a spare one on it for bad weather. Edmund hung up what the guests had brought, and each guest received a ticket with three numbers. Professor Abel had come in $2+3x+5x^2$ and got the ticket $(2,3,5)$. The lady behind him had come in $1+4x^2$ and got $(1,0,4)$.
 
 | The curve on the hook | The ticket |
 |---|---|
@@ -12,13 +12,13 @@ The cloakroom behind the hall takes anything that can be hung on a hook, and on 
 | $x$ | $(0,1,0)$ |
 | the flat curve $0$ | $(0,0,0)$ |
 
-After the concert it was raining, and there was only one cab. The professor and the lady decided to go home under one curve, namely the sum of the two. Edmund did not get up. He added the tickets, $(2,3,5)+(1,0,4)=(3,3,9)$, sent Oliver to the hook with that number, and Oliver came back with $3+3x+9x^2$. It was the right curve, to the last fold.
+After the concert it was raining, and there was only one cab. The professor and the lady decided to go home under one curve, namely the sum of the two. Edmund did not get up. He added the tickets, $(2,3,5)+(1,0,4)=(3,3,9)$, sent Oliver to the hook with that number, and Oliver came back with the spare curve $3+3x+9x^2$. It was the right one, to the last fold.
 
 How can a man who looks only at tickets know what the curves are doing?
 
 ## Coats and tickets
 
-A curve is not a list of three numbers. You can draw a curve, and you can stand under it when it rains. With a list you can do neither. But for everything that Edmund has to do, the two are as good as each other. If he adds two curves, he gets the curve whose ticket is the sum of the tickets. If he makes a curve twice as high, all numbers on its ticket double.
+A curve is not a list of three numbers. You can draw a curve, and you can stand under it when it rains. With a list you can do neither. But Edmund only has to add and to stretch, and for that the list will do. If he adds two curves, he gets the curve whose ticket is the sum of the tickets. If he makes a curve twice as high, all numbers on its ticket double.
 
 ![Figure 1. Two ways to the sum. One can add the curves and then write the ticket, or add the tickets and then fetch the curve.](figs/01-en.svg)
 
@@ -33,7 +33,7 @@ Giving out tickets is therefore a linear gate, from the space of the curves $a+b
 | And there hangs the sum. There was no need to look.
 :::
 
-An isomorphism can also be used in the opposite direction, from the ticket to the curve, since each ticket belongs to exactly one curve. This way back is linear by itself, and nobody has to test it. Take two tickets and fetch their curves. The sum of these curves has the sum of the tickets on its label, because the way there is linear. So whoever goes back with the sum of the tickets finds the sum of the curves.
+An isomorphism can also be used in the opposite direction, from the ticket to the curve, since each ticket belongs to exactly one curve. This way back is linear too, and nobody has to test it. Look at the ticket $(3,3,9)$ again. We know which curve gets this ticket: the sum of the two curves gets it, because the way there is linear. So on the way back the sum of the tickets leads to the sum of the curves. With other tickets, and with stretching, it goes in the same way.
 
 ## Three bad cloakroom men
 
@@ -51,7 +51,7 @@ So three things are needed. The gate has to be linear, or the tickets don't add 
 
 ## How many worlds are there?
 
-There was one more visitor in the hall, who came not for the concert but for the plane of all arrows with $z=x+y$. It leans through the room like a slipped roof. One of its arrows is $(1,2,3)$. Does this arrow need three numbers on its ticket? Two are enough, because the third can be worked out: $(x,y)$ belongs to $(x,y,x+y)$. The leaning plane is isomorphic to $\mathbb R^2$. You can read the ticket on the floor. It is the place straight under the tip of the arrow, or straight over it if the arrow points down through the floor.
+The ceiling of the cloakroom is a leaning plane. It consists of all arrows with $z=x+y$. One of its arrows is $(1,2,3)$. Does this arrow need three numbers on its ticket? Two are enough, because the third can be worked out: $(x,y)$ belongs to $(x,y,x+y)$. The leaning plane is isomorphic to $\mathbb R^2$. You can read the ticket on the floor. It is the place straight under the tip of the arrow, or straight over it if the arrow points down through the floor.
 
 ![Figure 3. The leaning plane and the floor. Under the arrow (1, 2, 3) lies its ticket, the arrow (1, 2).](figs/03-en.svg)
 
@@ -59,7 +59,7 @@ But the plane is not equal to $\mathbb R^2$. Its arrows are lists of three numbe
 
 When does a pair of spaces allow such tickets? For this there is an answer that is short enough for a door plate, as long as both have a finite dimension: exactly when the two **dimensions are equal**.
 
-The account book shows that they have to be. Of the directions that go in, none vanishes, and all directions of the far side come out. So $\dim V=0+\dim W$. And if the dimensions are equal, one can always make a gate to order: the first vector of a basis here goes to the first vector of a basis there, the second to the second, and so on. The results are a basis of the far side. So nothing is missed, and by the account book nothing is lost.
+The account book shows that they have to be. Of the directions that go in, none vanishes, and all directions of the far side come out. So $\dim V=0+\dim W$. And if the dimensions are equal, one can always make a gate to order: the first vector of a basis here goes to the first vector of a basis there, the second to the second, and so on. Each vector of the far side is a mixture of the basis there. The same mixture of the basis here is sent to it, so nothing is missed, and the rank is $\dim W$. The account book then says that the nullity is $\dim V-\dim W=0$, so nothing is lost either.
 
 | World | One thing in it | Its ticket |
 |---|---|---|
@@ -70,11 +70,11 @@ The account book shows that they have to be. Of the directions that go in, none 
 
 ![Figure 4. Four worlds of dimension 4 at one counter. All four things have the same ticket.](figs/04-en.svg)
 
-These are four worlds with one secret. For each finite number of dimensions there is, from the point of view of the cloakroom, only one space, and $\mathbb R^n$ is its list of tickets.
+For each finite number of dimensions there is, from the point of view of the cloakroom, only one space, and $\mathbb R^n$ is its list of tickets.
 
 That is why one learns to calculate with lists and can then calculate everywhere. Is one of the curves $1+2x$, $x+x^2$ and $1+3x+x^2$ a mixture of the others? Look at the tickets $(1,2,0)$, $(0,1,1)$ and $(1,3,1)$. The third is the sum of the first two, so the same is true of the curves.
 
-There is no single right system of tickets. Another cloakroom man may begin with $x^2$ and write $(5,3,2)$ for the professor's curve. Each basis gives its own tickets, and each is as good as the other. Only one should not change the system in the middle of an evening.
+There is no single right system of tickets. Another cloakroom man may begin with $x^2$ and write $(5,3,2)$ for the professor's curve. Each basis gives its own tickets, and all of them work. But nobody should change the system in the middle of an evening, or old tickets lead to wrong hooks.
 
 ## Seven bells on one rope
 
@@ -90,11 +90,15 @@ An isomorphism from $\mathbb R^n$ to itself has a square matrix. For such a matr
 | 6 | The rank is $n$ |
 | 7 | For each $\mathbf b$, $A\mathbf x=\mathbf b$ has exactly one solution |
 
-Why do they ring together? The rope is the account book: $n=\text{nullity}+\text{rank}$. If nothing vanishes, the nullity is $0$ and the rank is $n$. Then the columns reach everything, and each place is reached exactly once. If the rank is smaller than $n$, something must have vanished, and all seven are silent. So it is enough to test one bell, and you may take the one that is easiest to reach.
+Why do they ring together? What comes out of the gate is always a mixture of the columns, and the arrow that went in says how much of each. Suppose that an arrow other than zero vanishes. Then a mixture of the columns is zero although not all its numbers are $0$, and one column can be built from the others: from $2\,\mathbf a+3\,\mathbf b=\mathbf 0$ you get $\mathbf b=-\frac23\,\mathbf a$. The same steps lead back. So bells 3 and 4 say the same thing.
+
+Bells 5 and 6 are a pair too. The mixtures of the columns are the image, and they reach every place exactly when the image has all $n$ directions, which means that the rank is $n$.
+
+The rope between the two pairs is the account book, $n=\text{nullity}+\text{rank}$. The nullity is $0$ exactly when the rank is $n$. In that case nothing is lost and nothing is missed. This is bell 1, there is a way back, which is bell 2, and each $\mathbf b$ is reached exactly once, which is bell 7. If the rank is smaller than $n$, something has vanished and some place is not reached, and all seven are silent. So it is enough to test one bell, and you may take the one that is easiest to reach.
 
 The matrix $\begin{pmatrix}1&3\\2&1\end{pmatrix}$ makes all seven ring. Its two columns do not lie on one line, and that is bell 4. The gate at the window, $\begin{pmatrix}1&1\\2&2\end{pmatrix}$, has two equal columns, and not one bell moves.
 
-![Figure 5. Seven bells on one rope. Pull at one and you hear them all.](figs/05-en.svg)
+![Figure 5. Seven bells, and the orange rope that ties them together. Pull at one and you hear them all.](figs/05-en.svg)
 
 The rope is there only when as many directions go in as there are on the far side, and only when there are finitely many. If the matrix is not square, some of the bells can ring without the others. The queue without an end, in which each person took one step back, also lost nobody and still had a free place at the front.
 
@@ -107,14 +111,14 @@ Edmund can stay in his chair because tickets add up exactly as curves do. What h
 ::: {.verse}
 **Seven Bells**
 
-| Seven bells hang in a row
-| On a single rope, and so
+| Seven bells hang in a row.
+| One long rope runs to and fro.
 | Anyone who pulls at one
 | Hears the seven, or hears none.
-| Nothing vanished? Then, my dear,
-| Nothing can be missing here.
-| But the table must be square,
-| Or the single rope's not there.
+| Nothing vanished? Every place
+| Then is reached in all the space.
+| If the matrix is not square,
+| Look for the rope: it isn't there.
 :::
 
 Late at night Alice still sat at the counter and thought about her village, Red Roof Village, with its bell tower and its crooked lane. Each corner of a house is a place, and a place is a list of numbers. If curves can be hung on hooks and handled by their tickets, what could you do with a whole village of which you hold every ticket in your hand?
@@ -127,7 +131,7 @@ Late at night Alice still sat at the counter and thought about her village, Red 
 >
 > **Square matrices.** For an $n\times n$ matrix $A$ these are equivalent: $A$ is invertible; $A\mathbf x=\mathbf 0$ only for $\mathbf x=\mathbf 0$; the columns are linearly independent; the columns span $\mathbb R^n$; the rank is $n$; $A\mathbf x=\mathbf b$ has exactly one solution for each $\mathbf b$.
 
-Injective means that two different things never come out as the same thing. Surjective means that each thing in $W$ comes out. The columns are linearly independent if none is a mixture of the others, and they span the space if every vector is a mixture of them.
+The box has six sentences and Edmund has seven bells, because "invertible" stands for bells 1 and 2 together. Injective means that two different things never come out as the same thing. Surjective means that each thing in $W$ comes out. The columns are linearly independent if none is a mixture of the others, and they span the space if every vector is a mixture of them.
 
 ## Alice's notebook
 
@@ -152,7 +156,7 @@ Injective means that two different things never come out as the same thing. Surj
 
 ## History notes
 
-**Crystals of the same form.** Eilhard Mitscherlich had studied Persian and wanted to go to Persia with an embassy of Napoleon. The events of 1814 put an end to that plan. So he began to study medicine, because physicians could travel freely in the East, and there he got caught by chemistry. In Berlin he found that certain phosphates and arsenates crystallize in the same form, although different elements are in them. In December 1819 the Berlin Academy heard of his theory of isomorphism. Two substances, one form: that is also the thought behind two spaces with one list of tickets.
+**Crystals of the same form.** Eilhard Mitscherlich had studied Persian and wanted to go to Persia with an embassy of Napoleon. The events of 1814 put an end to that plan. So he began to study medicine, because physicians could travel freely in the East, and during these studies chemistry took hold of him. In Berlin he found that certain phosphates and arsenates crystallize in the same form, although different elements are in them. In December 1819 the Berlin Academy heard of his theory of isomorphism, a word made from the Greek for "equal" and "form".
 
 *Source: "Mitscherlich, Eilhardt", Encyclopædia Britannica, 11th edition, volume 18, 1911.*
 
