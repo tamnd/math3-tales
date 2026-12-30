@@ -52,6 +52,9 @@ if __name__ == '__main__':
                 assert times(m, m) == [[0, 0], [0, 0]]
     assert sum(forgets(m)[0] == 2 for m in gates) == 1
     assert any(forgets(m)[1] == (2, 1) for m in gates) and forgets([[1, -2], [3, -6]])[1] == (2, 1)
+    assert forgets([[2, 1], [4, 2]]) == (1, (1, -2), (1, 2)) and use([[1, -2], [3, -6]], (2, 1)) == (0, 0)
+    assert use(STILL, (1, 1)) == (-2, -1) and use(STILL, (-2, -1)) == (0, 0) == use(STILL, (2, 1)) and times(STILL, STILL) == [[0, 0], [0, 0]]
+    assert -20 * PRICE[0] + 10 * PRICE[1] == 0 and -10 * PRICE[0] + 10 * PRICE[1] != 0  # the price forgets another direction
     assert forgets(STILL) == (1, (2, 1), (2, 1)) and forgets(START)[0] == 0
     # the puzzles
     assert abs(1 + -1) != abs(1) + abs(-1) and (1 + 1) ** 2 != 1 ** 2 + 1 ** 2

@@ -28,8 +28,8 @@ The place is a hall behind Edmund's shop. The floor is squared, one step to a sq
 | 6.3 | With infinitely many dimensions the account does not close | The rule holds everywhere | An endless queue takes one step back |
 | 6.4 | The images of a basis fix the whole map | One must try every arrow | Edmund's book that needs its own chair |
 | 6.4 | The images of a basis can be chosen freely | Only some choices are allowed | Alice invents a gate |
-| 6.4 | Column j of the matrix is the image of basis vector j, in coordinates | The numbers go into the rows | Two folded pages and one card |
-| 6.4 | Each linear map between finite-dimensional spaces has a matrix, also the derivative | Matrices are only for arrows | A card for the slope gate |
+| 6.4 | Column j of the matrix is the image of basis vector j, in coordinates | The numbers go into the rows | Two lines of the book and one small piece of paper |
+| 6.4 | Each linear map between finite-dimensional spaces has a matrix, also the derivative | Matrices are only for arrows | A small paper for the slope gate |
 | 6.4 | One gate after the other is a product, and the first gate stands on the right | The product goes from left to right | Two gates in a row |
 | 6.5 | A vector stays, and its coordinates change with the basis | A new basis moves the vector | One arrow, seen from the wall and from a hammock |
 | 6.5 | The columns of P are the new basis in old coordinates, so P turns new numbers into old ones | P goes from old to new | Oliver holds the dictionary the wrong way round |
@@ -45,7 +45,7 @@ The place is a hall behind Edmund's shop. The floor is squared, one step to a sq
 | 6.7 | Several steps make one matrix, and the order matters | Order is a matter of taste | A turned and stretched tower |
 | 6.7 | A flattened picture does not come back | One can stretch it again | The house that became a line |
 | 6.7 | A shift becomes linear with one more coordinate | A shift needs a new theory | A pack of cards that leans |
-| 6.7 | w = 1 is a point, w = 0 is a direction | The third number is decoration | A bell tower moves, the wind does not |
+| 6.7 | w = 1 is a point, w = 0 is a direction | The third number is decoration | The village is shifted, and the weathercock still points to the east |
 | 6.7 | Perspective is a matrix and then one division by the depth | Far things are small by a trick of drawing | A road with two equal lamp posts |
 
 ## The door between the tales

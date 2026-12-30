@@ -61,7 +61,7 @@ Nhưng mặt phẳng này không phải là $\mathbb R^2$. Mỗi mũi tên ở �
 
 Khi nào thì giữa hai không gian có thể phát vé kiểu ấy? Nếu cả hai có số chiều hữu hạn, câu trả lời ngắn đến mức khắc vừa một tấm biển treo cửa: khi và chỉ khi **số chiều bằng nhau**.
 
-Sổ cái cho thấy số chiều buộc phải bằng nhau. Trong các hướng đi vào không hướng nào biến mất, và ở phía bên kia hướng nào cũng có mặt. Vậy $\dim V=0+\dim W$. Ngược lại, nếu số chiều bằng nhau thì lúc nào cũng đặt làm được một cánh cổng: vector thứ nhất của một cơ sở bên này tới vector thứ nhất của một cơ sở bên kia, vector thứ hai tới vector thứ hai, cứ thế tiếp tục. Vector nào ở bên kia cũng ghép được từ cơ sở bên ấy. Đem cơ sở bên này ghép đúng như vậy thì được một vector đi tới nó. Vậy không chỗ nào bị bỏ sót, và hạng là $\dim W$. Khi ấy sổ cái cho biết số khuyết là $\dim V-\dim W=0$, nên cũng không mất gì.
+Sổ cái cho thấy số chiều buộc phải bằng nhau. Trong các hướng đi vào không hướng nào biến mất, và ở phía bên kia hướng nào cũng có mặt. Vậy $\dim V=0+\dim W$. Ngược lại, nếu số chiều bằng nhau thì lúc nào cũng đặt làm được một cánh cổng: vector thứ nhất của một cơ sở bên này tới vector thứ nhất của một cơ sở bên kia, vector thứ hai tới vector thứ hai, cứ thế tiếp tục. Vector nào ở bên kia cũng ghép được từ cơ sở bên ấy. Đem cơ sở bên này ghép đúng như vậy thì được một vector đi tới đúng chỗ ấy. Vậy không chỗ nào bị bỏ sót, và hạng là $\dim W$. Khi ấy sổ cái cho biết số khuyết là $\dim V-\dim W=0$, nên cũng không mất gì.
 
 | Thế giới | Một thứ ở trong đó | Vé của nó |
 |---|---|---|
@@ -124,7 +124,7 @@ Bảy quả chuông chỉ buộc chung dây khi số hướng đi vào bằng s�
 | Thì dây đâu mà tìm.
 :::
 
-Khuya rồi mà Alice còn ngồi ở quầy, nghĩ về Làng Mái Đỏ, về tháp chuông và con ngõ ngoằn ngoèo. Mỗi góc nhà là một vị trí, mà vị trí là một bộ số. Nếu đường cong treo được lên móc và sắp đặt được bằng vé, thì khi nắm trong tay mọi tấm vé của cả một ngôi làng, ta có thể làm những gì?
+Khuya rồi mà cô bé Alice còn ngồi ở quầy, nghĩ về Làng Mái Đỏ, về tháp chuông và con ngõ ngoằn ngoèo. Mỗi góc nhà là một vị trí, mà vị trí là một bộ số. Nếu đường cong treo được lên móc và sắp đặt được bằng vé, thì khi nắm trong tay mọi tấm vé của cả một ngôi làng, ta có thể làm những gì?
 
 ## Bí mật toán học
 

@@ -19,7 +19,7 @@ Oliver khuyên ông bỏ bớt những mũi tên không quan trọng. Nhưng mũ
 
 ## Hai dòng là đủ
 
-Alice mượn cuốn sổ rồi xé hết, chỉ chừa hai dòng đầu. Ông Edmund định ngồi phịch xuống, nhưng chẳng còn chiếc ghế nào.
+Cô bé Alice mượn cuốn sổ rồi xé hết, chỉ chừa hai dòng đầu. Ông Edmund định ngồi phịch xuống, nhưng chẳng còn chiếc ghế nào.
 
 Cô đã chọn đúng. $(1,0)$ là một bước sang phải, $(0,1)$ là một bước lên trước. Mũi tên nào cũng ghép được từ hai mũi tên này, và hai con số trong ngoặc cho biết phải lấy mỗi mũi tên mấy lần. $(4,2)$ là bốn lần mũi tên thứ nhất cộng hai lần mũi tên thứ hai. Cổng này tuyến tính nên giữ nguyên cách ghép:
 
@@ -62,7 +62,7 @@ Oliver cũng viết hai kết quả vào ngoặc, nhưng viết theo hàng ngang
 
 ## Cổng đặt làm theo ý khách
 
-Ông Edmund cầm mảnh giấy nhỏ mà ngờ vực. Cả cuốn sổ nằm gọn trong này được sao? Được, nhưng chỉ vì cổng tuyến tính. Ông thử với cổng đỏ, là cái cổng đặt thứ gì cũng lệch sang phải một bước. Ở đó $(1,0)$ ra thành $(2,0)$, còn $(0,1)$ ra thành $(1,1)$. Từ hai dòng ấy ông tính cho mũi tên $(4,2)$ được $4(2,0)+2(1,1)=(10,2)$. Đẩy qua cổng đỏ thì lại ra $(5,2)$. Cổng nào không giữ hai điều thì không có mảnh giấy như thế, và muốn ghi nó thì đành dùng cuốn sổ dày.
+Ông Edmund cầm mảnh giấy nhỏ mà ngờ vực. Cả cuốn sổ nằm gọn trong này được sao? Được, nhưng chỉ vì cổng tuyến tính. Ông thử với cổng đỏ, là cái cổng đặt thứ gì cũng lệch sang phải một bước. Ở đó $(1,0)$ ra thành $(2,0)$, còn $(0,1)$ ra thành $(1,1)$. Từ hai dòng ấy ông tính cho mũi tên $(4,2)$ được $4(2,0)+2(1,1)=(10,2)$. Đẩy qua cổng đỏ thì lại ra $(5,2)$. Cổng nào không giữ hai điều thì không có mảnh giấy như thế, muốn ghi lại thì đành dùng cuốn sổ dày.
 
 Với cổng tuyến tính, ta còn có thể làm ngược lại. Hãy nói trước $(1,0)$ phải tới đâu, $(0,1)$ phải tới đâu. Chọn hai chỗ nào cũng được, kể cả hai lần cùng một chỗ. Khi ấy có một cổng tuyến tính làm đúng như thế, và chỉ một mà thôi, vì mọi mũi tên khác đều ghép từ hai mũi tên này nên phải đi theo.
 

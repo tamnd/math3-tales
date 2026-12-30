@@ -134,11 +134,11 @@ Tối hôm ấy, phòng giữ áo bên cạnh gian sảnh treo đầy áo khoác
 
 > **Ma trận chuyển cơ sở.** Cho $\mathbf b_1,\ldots,\mathbf b_n$ là một cơ sở mới của một không gian đang dùng một cơ sở cũ. Ma trận $P$ có các cột là những vector của cơ sở mới, viết theo tọa độ cũ. Nếu $\mathbf c$ là cột tọa độ mới của một vector và $\mathbf x$ là cột tọa độ cũ của nó thì $\mathbf x=P\mathbf c$ và $\mathbf c=P^{-1}\mathbf x$.
 >
-> **Ma trận đổi thế nào.** Nếu một ánh xạ tuyến tính từ không gian ấy đến chính nó có ma trận $A$ trong cơ sở cũ, thì trong cơ sở mới nó có ma trận $B=P^{-1}AP$.
+> **Ma trận đổi thế nào.** Nếu một ánh xạ tuyến tính từ không gian ấy đến chính nó có ma trận $A$ trong cơ sở cũ, thì trong cơ sở mới, ánh xạ ấy có ma trận $B=P^{-1}AP$.
 >
 > **Ma trận đồng dạng.** Hai ma trận vuông $A$ và $B$ đồng dạng nếu $B=P^{-1}AP$ với một ma trận khả nghịch $P$ nào đó. Hai ma trận đồng dạng có cùng vết và cùng hạng. Điều ngược lại không đúng.
 
-$P^{-1}$ đọc là "$P$ nghịch đảo". Đó là ma trận xóa đi việc mà $P$ làm, và ở đây nó tồn tại vì mỗi vector viết được theo cả hai cơ sở, mỗi bên đúng một cách. Khả nghịch nghĩa là có đường trở về như thế. Nếu ánh xạ đi từ một không gian sang một không gian khác thì mỗi bên có cơ sở riêng và cần người phiên dịch riêng.
+$P^{-1}$ đọc là "$P$ nghịch đảo". Đó là ma trận xóa đi việc mà $P$ làm, và ở đây ma trận ấy tồn tại vì mỗi vector viết được theo cả hai cơ sở, mỗi bên đúng một cách. Khả nghịch nghĩa là có đường trở về như thế. Nếu ánh xạ đi từ một không gian sang một không gian khác thì mỗi bên có cơ sở riêng và cần người phiên dịch riêng.
 
 ## Sổ tay của Alice
 
@@ -163,7 +163,7 @@ $P^{-1}$ đọc là "$P$ nghịch đảo". Đó là ma trận xóa đi việc m�
 
 ## Ghi chú lịch sử
 
-**Vẫn một toán tử ấy.** Khi ma trận còn mới, không phải ai cũng thấy rằng ma trận và cánh cổng là hai thứ. Năm 1891, trong một bài báo, Carvallo nói gọn trong một câu: nếu đổi hệ tọa độ, ta được "một ma trận khác để biểu diễn cùng một hàm vector, nhưng vẫn là toán tử ấy". Toán tử là từ dùng ở đó cho thứ mà ta gọi là cánh cổng. Ma trận là tờ giấy người thợ mang về nhà, và nó tùy vào chỗ anh ta ngồi.
+**Vẫn một toán tử ấy.** Khi ma trận còn mới, không phải ai cũng thấy rằng ma trận và cánh cổng là hai thứ. Năm 1891, trong một bài báo, Carvallo nói gọn trong một câu: nếu đổi hệ tọa độ, ta được "một ma trận khác để biểu diễn cùng một hàm vector, nhưng vẫn là toán tử ấy". Toán tử là từ dùng ở đó cho thứ mà ta gọi là cánh cổng. Ma trận là tờ giấy người thợ mang về nhà, ghi gì trên đó còn tùy chỗ anh ta ngồi.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Các không gian tuyến tính trừu tượng", kho tư liệu lịch sử toán học MacTutor.*
 

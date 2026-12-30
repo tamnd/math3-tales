@@ -27,7 +27,7 @@ TEXT = {
         cards=['trước khi xô', 'sau khi xô'], card='lá',
         steps=['chân tháp ở (2, 0)', 'dời chân về (0, 0)', 'quay', 'dời trở lại'],
         eye='mắt', glass='tấm kính', depth='độ sâu', height='chiều cao', tall='cao 2 bước',
-        road=[('Các góc', 'năm cặp số là một ngọn tháp'), ('Cổng nhỏ', 'mỗi cổng bốn con số'), ('Tích', 'cổng trước ở bên phải'), ('Cỗ bài', 'thêm số thứ ba, 1 hoặc 0'), ('Quanh chân tháp', 'dời, quay, dời lại'), ('Tấm kính', 'chia ở bước cuối')],
+        road=[('Các góc', 'năm cặp số thành tháp'), ('Cổng nhỏ', 'mỗi cổng bốn con số'), ('Tích', 'cổng trước ở bên phải'), ('Cỗ bài', 'thêm số thứ ba, 1 hoặc 0'), ('Quanh chân tháp', 'dời, quay, dời lại'), ('Tấm kính', 'chia ở bước cuối')],
         titles=['Ngôi làng có cột đèn ở gốc tọa độ, ngọn tháp ở chỗ cũ, và ngọn tháp sau khi quay nằm lơ lửng bên trái, cách mặt đất hai bước',
                 'Một ngôi nhà nhỏ sau từng cổng: quay, kéo giãn, xô nghiêng, soi gương và ép bẹp',
                 'Tháp kéo giãn rồi quay thì dày gấp đôi, quay rồi kéo giãn thì dài gấp đôi',
@@ -70,8 +70,11 @@ def village(t, num):
     for v in (TOWER[2], FALLEN[2]):
         s.dot(*p(*v), INK, 4.5)
     s.text(p(3, 4)[0] + 10, p(3, 4)[1] + 5, '(3, 4)', at='start', size=17, bold=True)
-    s.text(p(-4, 3)[0], p(-4, 3)[1] - 12, '(−4, 3)', size=17, bold=True)
+    s.text(p(-4, 3)[0] - 8, p(-4, 3)[1] - 14, '(−4, 3)', at='end', size=17, bold=True)
     s.arc(*p(0, 0), 46 * 5, 57, 137, GREY, 1.5)
+    s.rect(p(0, 5)[0] - 22, p(0, 5)[1] - 9, 16, 18, '#ffffff')
+    for y in (2, 3, 5):
+        s.text(p(0, y)[0] - 10, p(0, y)[1] + 5, str(y), INK, at='end', size=14)
     s.text(p(2.5, 5)[0], p(2.5, 5)[1] - 10, t['before'], BLUE, size=16, bold=True)
     s.text(p(-2, 2.38)[0], p(-2, 2.38)[1], t['after'], INK, size=16, bold=True)
     lamp(s, p, 1.1)
@@ -139,28 +142,25 @@ def order(t, num):
 def pack(t, num):
     s = Sheet(700, 336)
     u = 21
-    for side, x0 in enumerate((74, 366)):
+    for side, x0 in enumerate((90, 380)):
         dx, dy = SHIFT if side else (0, 0)
 
         def p(x, y, k, x0=x0, dx=dx, dy=dy):
-            """The place (x, y) on card k. A card lies flat, so its second direction goes up to the right."""
+            """The place (x, y) on card k. A card lies flat and is seen from the front and above, so its second direction is short."""
             x, y = x + k * dx, y + k * dy
-            return x0 + u * x + .5 * u * y, 290 - .5 * u * y - 84 * k
+            return x0 + u * x, 290 - .5 * u * y - 84 * k
         for k in range(3):
             s.poly([p(x, y, k) for x, y in ((-2, -1), (6, -1), (6, 5), (-2, 5))], fill=SAND if k == 1 else '#eef1f6', stroke=GREY, width=1.5, opacity=.8)
             if k == 1:
                 def q(x, y, p=p):
                     return p(x, y, 1)
                 tower(s, q, [(2, 0), (3, 0), (3, 3), (2.5, 4), (2, 3)])
-            if side:
-                s.text(p(6, -1, k)[0] - 4, p(6, -1, k)[1] + 18, f"{t['card']} {k}", at='end', size=15, bold=k == 1)
-            else:
-                s.text(p(-2, -1, k)[0] + 4, p(-2, -1, k)[1] + 18, f"{t['card']} {k}", at='start', size=15, bold=k == 1)
+            s.text(p(6, -1, k)[0] - 4, p(6, -1, k)[1] + 18, f"{t['card']} {k}", at='end', size=15, bold=k == 1)
         s.line(*p(0, 0, 0), *p(0, 0, 2), INK, 2, dash='6 5')
         for k in range(3):
             s.dot(*p(0, 0, k), LIGHT if k == 1 else INK, 6 if k == 1 else 4.5)
         s.ring(*p(0, 0, 1), 6, colour=INK, width=1.3)
-        s.text((180, 510)[side], 22, t['cards'][side], size=17, bold=True)
+        s.text((132, 485)[side], 22, t['cards'][side], size=17, bold=True)
     return s
 
 

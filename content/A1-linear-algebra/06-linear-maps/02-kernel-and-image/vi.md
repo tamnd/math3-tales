@@ -3,7 +3,7 @@ title: Những thứ biến mất khi qua cổng
 form: 2
 ---
 
-Oliver muốn đòi lại cái ô. Cậu đã dựng nó đứng thẳng trước cánh cổng chuyên ép bẹp đồ vật, đã đẩy nó qua, và phía bên kia chỉ thấy một dấu chấm đen trên nền đá trắng.
+Oliver muốn đòi lại ô của mình. Cậu đã dựng cái ô đứng thẳng trước cánh cổng chuyên ép bẹp đồ vật rồi đẩy qua, và phía bên kia chỉ thấy một dấu chấm đen trên nền đá trắng.
 
 Ông Edmund bảo ba mươi năm nay ở cửa hàng này không mất thứ gì. Oliver đáp rằng có chứ, chính mắt cậu thấy ở đây vừa mất một Cái Không. Ông Edmund bèn đề nghị bán lại dấu chấm cho cậu, giảm nửa giá.
 
@@ -19,7 +19,7 @@ Mũi tên nào cũng bắt đầu từ chiếc đinh. Cái ô dài hai bước n
 
 ![Hình 1. Hai cái ô dài bằng nhau. Nằm thì qua được cả cái, đứng thì chỉ còn một dấu chấm.](figs/01-vi.svg)
 
-Alice lập danh sách những thứ đi ra thành vector $\mathbf 0$: cây nến đặt trên đinh, cột cờ dựng trên đinh, sợi dây buộc vào đinh thả xuống giếng, và cái ô dài ngắn thế nào cũng được, miễn là đứng thật thẳng ở đó. Danh sách ấy là cả đường thẳng đứng đi qua chiếc đinh, gồm mọi mũi tên $(0,0,z)$. Đó là **hạt nhân** của cánh cổng, viết là $\ker T$. Hạt nhân gồm tất cả những gì đi vào mà đi ra thành $\mathbf 0$.
+Cô bé Alice kê ra những thứ đi ra thành vector $\mathbf 0$: cây nến đặt trên đinh, cột cờ dựng trên đinh, sợi dây buộc vào đinh thả xuống giếng, và cái ô dài ngắn thế nào cũng được, miễn là đứng thật thẳng ở đó. Danh sách ấy là cả đường thẳng đứng đi qua chiếc đinh, gồm mọi mũi tên $(0,0,z)$. Đó là **hạt nhân** của cánh cổng, viết là $\ker T$. Hạt nhân gồm tất cả những gì đi vào mà đi ra thành $\mathbf 0$.
 
 Rồi cô sang phía bên kia và hỏi những gì có thể đi ra. Ở đây là cả mặt sàn, vì vật nằm ở $(x,y)$ thì đi ra ngay ở $(x,y)$. Tất cả những gì đi ra được gọi là **ảnh**, viết là $\operatorname{im}T$.
 

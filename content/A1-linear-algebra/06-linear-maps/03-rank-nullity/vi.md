@@ -21,7 +21,7 @@ Sổ ghi nhầm, hay có một cánh cổng biết làm ra của cải từ tay 
 
 Đường thẳng có một hướng: chỉ cần một mũi tên, kéo giãn hoặc quay ngược lại, là đến được mọi chỗ. Mặt phẳng cần hai mũi tên không cùng nằm trên một đường thẳng, căn phòng cần ba. Hãy lấy một bộ mũi tên đủ để dựng nên mọi mũi tên khác của không gian. Nếu trong bộ không có mũi tên nào thừa, nghĩa là không mũi tên nào dựng được từ những mũi tên còn lại, thì bộ ấy gọi là một **cơ sở** của không gian. Mọi cơ sở của cùng một không gian đều có số mũi tên bằng nhau (truyện 5.4), và số ấy gọi là **số chiều**, viết là $\dim$. Ông Edmund ghi ba hướng đi vào, tức là $\dim=3$.
 
-Alice cầm bút chì ra chỗ cửa sổ. Mũi tên $(1,0)$ ra thành $(1,2)$. Mũi tên $(0,1)$ cũng ra thành $(1,2)$. $(2,0)$ ra $(2,4)$, còn $(3,1)$ ra $(4,8)$. Cô đẩy suốt nửa tiếng, rồi vẽ lại những gì mình thấy.
+Cô bé Alice cầm bút chì ra chỗ cửa sổ. Mũi tên $(1,0)$ ra thành $(1,2)$. Mũi tên $(0,1)$ cũng ra thành $(1,2)$. $(2,0)$ ra $(2,4)$, còn $(3,1)$ ra $(4,8)$. Cô đẩy suốt nửa tiếng, rồi vẽ lại những gì mình thấy.
 
 ![Hình 1. Những mũi tên đi ra từ cổng bên cửa sổ. Sảnh phía sau là cả một mặt phẳng, nhưng mũi tên nào cũng ra nằm trên cùng một đường thẳng.](figs/01-vi.svg)
 

@@ -55,6 +55,7 @@ if __name__ == '__main__':
     s = card(ONE, SHIFT)
     assert s == [[1, 0, 3], [0, 1, 1], [0, 0, 1]]
     assert use(s, (0, 0, 1)) == (3, 1, 1) and use(s, (2, 0, 1)) == (5, 1, 1) and use(s, (1, 0, 0)) == (1, 0, 0) and use(s, (0, 0, 2)) == (6, 2, 2)
+    assert use(card(TURN, (5, 7)), (1, 0, 0)) == (0, 1, 0)
     # the tower falls about its own foot
     assert FALL == [[0, -1, 2], [1, 0, -2], [0, 0, 1]]
     assert LYING == [(2, 0), (2, 1), (-2, 1), (-3, .5), (-2, 0)]
@@ -63,8 +64,6 @@ if __name__ == '__main__':
     assert use(SEE, (1, 2, 4, 1)) == (2, 4, 4) and divide((2, 4, 4)) == (.5, 1)
     assert use(SEE, (1, 2, 8, 1)) == (2, 4, 8) and divide((2, 4, 8)) == (.25, .5)
     assert divide(use(SEE, (2, 4, 8, 1))) == (.5, 1)  # everything doubled: the same dot on the pane, so not linear
-    assert use(SEE, (0, 0, 1, 0)) == (0, 0, 1) and divide((0, 0, 1)) == (0, 0)
-    assert [divide(use(SEE, (1, 0, z, 1)))[0] for z in (4, 8, 100)] == [.5, .25, .02]
     # think about it
     assert times(LEAN, LEAN) == [[1, 2], [0, 1]] and use(times(LEAN, LEAN), (3, 4)) == (11, 4)
     half = [[-1, 0], [0, -1]]

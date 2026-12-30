@@ -13,12 +13,12 @@ TEXT = {
                 'A square field and the slanted field with the corners (0, 0), (2, 1), (3, 3) and (1, 2)',
                 'The gate with the columns (2, 1) and (-4, -2): the direction that it forgets is the line on which everything comes out']),
     'vi': dict(
-        flour='bột (gam)', sugar='đường (gam)', weigh='mọi túi nặng 200 gam', price='mọi túi giá 28 đồng', bag='120 và 80',
+        flour='bột (gam)', sugar='đường (gam)', weigh='mọi túi nặng 200 gam', price='mọi túi giá 28 xu', bag='120 và 80',
         pushes=['để yên', 'đẩy một lần', 'đẩy hai lần', 'đẩy bằng cốc'], enter='đi vào', out='đi ra', lost='bị quên',
         before='trước khi qua cổng', after='sau khi qua cổng', step='bước',
         titles=['Hai đường thẳng x + y = 200 và x + 2y = 280 gặp nhau ở 120 gam bột và 80 gam đường',
                 'Cạnh của cỗ bài lúc để yên, sau một lần đẩy, sau hai lần đẩy, và khi đẩy bằng cái cốc tròn',
-                'Thửa ruộng vuông và thửa ruộng xiên có bốn góc (0, 0), (2, 1), (3, 3) và (1, 2)',
+                'Bãi cỏ vuông và bãi cỏ xiên có bốn góc (0, 0), (2, 1), (3, 3) và (1, 2)',
                 'Cánh cổng có hai cột (2, 1) và (-4, -2): hướng bị quên cũng là đường thẳng mà mọi thứ đi ra']),
 }
 
@@ -77,7 +77,7 @@ def field(t, num):
 def still(t, num):
     s = Sheet(700, 330)
     lost, line = forgets(STILL)[1:]
-    for x0, u, direction, colour, name in ((170, 52, lost, GOLD, t['enter']), (530, 6.8, line, BLUE, t['out'])):
+    for x0, u, direction, colour, name in ((170, 52, lost, GOLD, t['enter']), (530, 10, line, BLUE, t['out'])):
         r = 125
         s.rect(x0 - r, 180 - r, 2 * r, 2 * r, SAND)
         s.line(x0 - r, 180, x0 + r, 180, GREY, 1.5)
@@ -86,7 +86,13 @@ def still(t, num):
         s.poly([(x0 - k * direction[0], 180 + k * direction[1] + d) for d in (-7, 7)] + [(x0 + k * direction[0], 180 - k * direction[1] + d) for d in (7, -7)], fill=colour, opacity=.45)
         for v in ((x, y) for x in range(-2, 3) for y in range(-2, 3)):
             a, b = v if u == 52 else use(STILL, v)
-            s.dot(x0 + u * a, 180 - u * b, INK, 5)
+            s.dot(x0 + u * a, 180 - u * b, GREY, 4)
+        for v, tone, dx, dy, at in (((1, 0), BLUE, 6, 22, 'start'), ((0, 1), ORANGE, 8, -6, 'start')):
+            a, b = v if u == 52 else use(STILL, v)
+            s.arrow(x0, 180, x0 + u * a, 180 - u * b, tone, 4, head=10)
+            if u != 52:
+                dx, dy, at = (4, 26, 'start') if tone == BLUE else (-6, -14, 'end')
+            s.text(x0 + u * a + dx, 180 - u * b + dy, f'({num(a)}, {num(b)})'.replace('-', '−'), tone, at=at, size=16, bold=True)
         s.text(x0, 36, name, size=18, bold=True)
     s.text(48, 322, t['lost'], GOLD, at='start', size=15, bold=True)
     s.matrix(308, 142, [[str(x).replace('-', '−') for x in row] for row in STILL], w=42, h=36)

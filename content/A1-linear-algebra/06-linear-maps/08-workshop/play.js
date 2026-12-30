@@ -17,8 +17,8 @@ Tales.start('gate-maker', (box, lang) => {
       won: g => vi ? `Hai cột của cổng nằm trên cùng một đường thẳng, nên mọi thứ ra trên đường thẳng ấy. Hướng ${pair(g.k)} biến mất.` : `The two columns lie on one line, so everything comes out on that line. The direction ${pair(g.k)} vanishes.` },
     { ask: vi ? 'Làm một cánh cổng quên hướng (2, 1), nhưng không quên hướng nào khác.' : 'Make a gate that forgets the direction (2, 1), but no other direction.', ok: g => g.lost === 1 && same(g.k, [2, 1]),
       won: () => vi ? 'Cột thứ hai bằng cột thứ nhất nhân với −2. Vì vậy hai bước đi theo cột thứ nhất và một bước đi theo cột thứ hai triệt tiêu nhau.' : 'The second column is −2 times the first one. So two steps along the first and one along the second cancel each other.' },
-    { ask: vi ? 'Làm một cánh cổng quên đúng cái hướng mà mọi thứ đi ra theo.' : 'Make a gate that forgets exactly the direction in which everything comes out.', ok: g => g.lost === 1 && same(g.k, g.i),
-      won: g => vi ? `Mọi thứ đi ra theo hướng ${pair(g.i)}, và đó chính là hướng mà cổng quên. Điều bất ngờ: qua cổng này hai lần thì không còn lại gì.` : `Everything comes out in the direction ${pair(g.i)}, and that is the one that the gate forgets. Now the surprise: whoever goes through this gate twice comes out as nothing.` },
+    { ask: vi ? 'Làm một cánh cổng quên đúng cái hướng mà mọi thứ đi ra.' : 'Make a gate that forgets exactly the direction in which everything comes out.', ok: g => g.lost === 1 && same(g.k, g.i),
+      won: g => vi ? `Mọi thứ đi ra theo hướng ${pair(g.i)}, và đó chính là hướng mà cổng quên. Điều bất ngờ: qua cổng này hai lần thì mũi tên nào cũng thành vector 0.` : `Everything comes out in the direction ${pair(g.i)}, and that is the one that the gate forgets. Now the surprise: after going through this gate twice, every arrow is zero.` },
     { ask: vi ? 'Làm một cánh cổng quên tất cả.' : 'Make a gate that forgets everything.', ok: g => g.lost === 2,
       won: () => vi ? 'Chỉ có đúng một cánh cổng như thế: cổng có bốn số 0. Chỉ cần một số khác 0 là đã có ít nhất một hướng đi qua được.' : 'There is only one such gate, the one with four zeros. A single number that is not 0 lets at least one direction through.' }
   ];
@@ -30,10 +30,10 @@ Tales.start('gate-maker', (box, lang) => {
   const cell = i => { sliders[i].style.width = '100%'; sliders[i].style.minWidth = '0'; const l = el('label', {}, places[i] + ': ', shown[i], sliders[i]); l.style.flex = '1 1 9em'; l.style.minWidth = '0'; return l; };
   const guess = (vi ? ['không quên gì', 'quên một hướng', 'quên tất cả'] : ['nothing', 'one direction', 'everything']).map((name, i) => el('button', { type: 'button', onclick: () => test(i) }, name));
   const next = el('button', { type: 'button', onclick: () => { task = (task + 1) % tasks.length; tested = solved = false; draw(); tell(); } });
-  function tell() { say.textContent = vi ? `Cổng này đưa (1, 0) tới ${pair([m[0], m[2]])} và (0, 1) tới ${pair([m[1], m[3]])}. Theo bạn, cổng quên bao nhiêu?` : `This gate sends (1, 0) to ${pair([m[0], m[2]])} and (0, 1) to ${pair([m[1], m[3]])}. How much does it forget, do you think?`; }
+  function tell() { say.textContent = vi ? `Cổng này đưa (1, 0) tới ${pair([m[0], m[2]])} và (0, 1) tới ${pair([m[1], m[3]])}. Theo bạn, cổng quên mấy hướng?` : `This gate sends (1, 0) to ${pair([m[0], m[2]])} and (0, 1) to ${pair([m[1], m[3]])}. How much does it forget, do you think?`; }
   function test(i) {
     const g = gate(), t = tasks[task]; tested = true; solved = t.ok(g);
-    const truth = vi ? ['Cổng này không quên gì: chỉ có số không ra thành số không.', g.k ? `Cổng này quên một hướng, là hướng ${pair(g.k)}.` : '', 'Cổng này quên tất cả.'] : ['This gate forgets nothing: only zero comes out as zero.', g.k ? `This gate forgets one direction, namely ${pair(g.k)}.` : '', 'This gate forgets everything.'];
+    const truth = vi ? ['Cổng này không quên gì: chỉ vector 0 mới ra thành vector 0.', g.k ? `Cổng này quên một hướng, là hướng ${pair(g.k)}.` : '', 'Cổng này quên tất cả.'] : ['This gate forgets nothing: only zero comes out as zero.', g.k ? `This gate forgets one direction, namely ${pair(g.k)}.` : '', 'This gate forgets everything.'];
     const first = (i === g.lost ? (vi ? 'Bạn đoán đúng. ' : 'You guessed right. ') : (vi ? 'Bạn đoán chưa đúng. ' : 'Not quite. ')) + truth[g.lost] + ' ';
     draw(); say.textContent = first + (solved ? (vi ? 'Nhiệm vụ đã xong. ' : 'The task is done. ') + t.won(g) : (vi ? 'Nhiệm vụ thì chưa xong. Hãy chỉnh các con số.' : 'The task is still open. Change the numbers.'));
   }
