@@ -60,7 +60,7 @@ def growth(t, num):
     s.line(x0, y0, x0 + 580, y0, INK, 1.5)
     s.line(x0, y0, x0, y0 - 5.4 * h, INK, 1.5)
     s.curve([(x0 + n * w, y0 - reach(n) * h) for n in range(1, 91)], BLUE, 3)
-    for m, n in zip((1, 2, 3, 4, 5), [1] + PILES):
+    for n in [1] + PILES:
         x, y = x0 + n * w, y0 - reach(n) * h
         if n > 1:
             s.line(x, y, x, y0, GREY, 1.2, '4 4')

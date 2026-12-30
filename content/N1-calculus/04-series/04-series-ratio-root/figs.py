@@ -1,4 +1,6 @@
 """The seven pictures of N1 4.4, drawn from the wages, the fireworks and the limping bill in sums.py."""
+from itertools import pairwise
+
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import DAYS, PARTS, VOLCANO, limp, part, root
 
@@ -126,7 +128,7 @@ def limping(t, num):
             s.text(x0 + 12.5 * w + 8, y0 - v * h + 5, word, at='start', size=15)
         s.line(x0, y0, x0 + 12.5 * w, y0, INK, 1.5)
         points = [(x0 + n * w, y0 - v * h) for n, v in enumerate(values, 1)]
-        for a, b in zip(points, points[1:]):
+        for a, b in pairwise(points):
             s.line(*a, *b, GREY, 1.2)
         for p in points:
             s.dot(*p, BLUE, 5)

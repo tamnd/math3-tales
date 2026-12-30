@@ -1,7 +1,8 @@
 """The six pictures of N1 4.6, drawn from the slips in sums.py."""
+from itertools import pairwise
 from math import log, pi
 
-from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sheet import BLUE, INK, ORANGE, PALE, Sheet, both
 from sums import alice, oliver, ordered, totals
 
 TEXT = {
@@ -62,9 +63,9 @@ def dots(t, num, slips, rests, marks, low, high, names):
     for r in rests:
         s.line(x0, y(r), x0 + 550, y(r), INK, 1.5, '7 5')
         s.text(x0 + 556, y(r) + 5, num(r, 3), at='start', size=14, bold=True)
-    for row, colour in zip(slips, (ORANGE, BLUE)):
+    for row, colour in zip(slips, (ORANGE, BLUE), strict=True):
         pts = [(x0 + n * w, y(float(v))) for n, v in enumerate(totals(row), 1)]
-        for a, b in zip(pts, pts[1:]):
+        for a, b in pairwise(pts):
             s.line(*a, *b, colour, 1.2)
         for p in pts:
             s.dot(*p, colour, 4)

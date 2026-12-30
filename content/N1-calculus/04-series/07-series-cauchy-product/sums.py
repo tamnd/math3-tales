@@ -27,7 +27,7 @@ def dice(total):
 
 
 if __name__ == '__main__':
-    assert [[slab(i, k) for k in range(4)] for i in range(3)] == [[1, H, F(1, 4), F(1, 8)], [H, F(1, 4), F(1, 8), F(1, 16)], [F(1, 4), F(1, 8), F(1, 16), F(1, 32)]]
+    assert [[1 / slab(i, k) for k in range(4)] for i in range(3)] == [[1, 2, 4, 8], [2, 4, 8, 16], [4, 8, 16, 32]]
     assert LINES[:7] == [1, 1, F(3, 4), H, F(5, 16), F(3, 16), F(7, 64)]
     assert [float(x) for x in PAID[:5]] == [1, 2, 2.75, 3.25, 3.5625] and float(PAID[5]) == 3.75
     assert all(LINES[n] == (n + 1) * H ** n for n in range(30)) and 4 - PAID[29] < F(1, 10 ** 6)

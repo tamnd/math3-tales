@@ -1,4 +1,6 @@
 """The six pictures of N1 4.5, drawn from the gates in sums.py."""
+from itertools import pairwise
+
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import PLACES, REST, drift, long_swing, places
 
@@ -45,7 +47,7 @@ def sill(t, num):
         k = 1 if up else -1
         s.poly([(b - 6, base - 10 * k), (b + 6, base - 10 * k), (b, base)], colour, colour, 1)
         s.text((a + b) / 2, base - r * .75 - 8 if up else base + r * .75 + 20, ('+' if up else '−') + ('1' if i == 0 else f'1/{i + 1}'), colour, size=16, bold=True)
-    for q, name in zip(p, names):
+    for q, name in zip(p, names, strict=False):
         s.text(x0 + q * u, y + 18, name, size=14, bold=True)
     s.text(x0 - 30, 232, t['sill'], at='start', size=15)
     return s
@@ -62,7 +64,7 @@ def closing(t, num):
     s.line(x0, y0, x0, 36, INK, 1.5)
     s.line(x0, y(REST), x0 + 580, y(REST), INK, 1.6, '7 5')
     pts = [(x0 + n * w, y(v)) for n, v in enumerate(PLACES, 1)]
-    for a, b in zip(pts, pts[1:]):
+    for a, b in pairwise(pts):
         s.line(*a, *b, GREY, 1)
     for n, p in enumerate(pts, 1):
         s.dot(*p, ORANGE if n % 2 else BLUE, 5)
@@ -103,7 +105,7 @@ def restless(t, num):
             s.line(x0, y0 - v * h, x0 + 590, y0 - v * h, INK if v == 0 else PALE, 1.5 if v == 0 else 1)
             s.text(x0 - 10, y0 - v * h + 5, v, at='end', size=14)
         pts = [(x0 + n * w, y0 - v * h) for n, v in enumerate(places(item, 30), 1)]
-        for a, b in zip(pts, pts[1:]):
+        for a, b in pairwise(pts):
             s.line(*a, *b, GREY, 1)
         for n, p in enumerate(pts, 1):
             s.dot(*p, ORANGE if n % 2 else BLUE, 4)
@@ -125,9 +127,9 @@ def sine(t, num):
     s.line(x0, y0, x0 + 540, y0, INK, 1.5)
     s.line(x0, y0, x0, 50, INK, 1.5)
     pts = [(x0 + 60 + i * w, y(v)) for i, v in enumerate(values)]
-    for a, b in zip(pts, pts[1:]):
+    for a, b in pairwise(pts):
         s.line(*a, *b, GREY, 1.5)
-    for i, (p, v) in enumerate(zip(pts, values)):
+    for i, (p, v) in enumerate(zip(pts, values, strict=True)):
         s.dot(*p, BLUE if i % 2 else ORANGE, 6)
         s.text(p[0] + (12 if i == 0 else 0), p[1] + (5, 24, -14, -14)[i], num(v, 4 if i else 0), at='start' if i == 0 else 'middle', size=15, bold=True)
         s.text(p[0], y0 + 20, i + 1, size=14)
