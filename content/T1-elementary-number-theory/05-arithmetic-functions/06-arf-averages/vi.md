@@ -1,228 +1,185 @@
 ---
 title: Trung bình mỗi ngày bao nhiêu ước
+form: 2
+quote: "Lúc đến đây tôi đầy ắp. Vậy mà chẳng ai hỏi xem sau trang 60 tôi thấy trong người thế nào."
+by: "Một hộp mực tím"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cuối cùng Alice cũng có phần riêng của số 12. Nó là 4.020, và bà trưởng phòng đã tính lại hai lần. Nhưng trên tờ khai chỉ có giá trị những dòng chép từ một quyển sổ nằm trên giá. Vậy quyển sổ bị mất phải được viết lại, đủ một trăm trang, từ quyển màu đỏ và quyển cộng, trừ, không gì cả. Để viết thì có đúng một lọ mực, lọ cuối cùng cho đến mùng một. Nó đủ cho năm trăm dòng.
+Mực tím bán theo hộp, mỗi hộp đóng được năm trăm con dấu. Nắp hộp ghi như thế, bên cạnh hình một con bạch tuộc bị người ta bắt cười. Ông hàng mực đã đặt một hộp lên quầy và muốn biết bà trưởng phòng có lấy hộp thứ hai không. Ông bảo ông đợi được, đợi đến khi con ngựa của ông ăn xong chậu phong lữ.
+
+Thế là có chừng mười phút. Bà trưởng phòng định viết lại một quyển sổ, dày một trăm trang. Ở trang $n$, mỗi ước của $n$ để lại một con dấu, cộng, trừ hoặc không gì cả. Trang 12 có các ước 1, 2, 3, 4, 6 và 12, nên tốn sáu con dấu. Một hộp có đủ cho cả trăm trang không?
+
+![Hình 1. Trang 12 lấy đi sáu con dấu trong hộp, mỗi ước một con.](figs/01-vi.svg)
+
+Oliver bắt đầu từ trang 1, ai mà chẳng làm thế. Một con dấu, hai, hai, ba, hai, bốn, hai, bốn, ba, bốn. Các số cứ lên lên xuống xuống như một cái cầu thang đóng vụng, và muốn cộng thêm số nào thì trước hết phải tìm hết ước của trang ấy. Đến trang 17 cậu có 52 con dấu, còn cằm cậu đã tì xuống tờ giấy kẻ ô. Đến trang 18 thì cậu ngủ.
+
+## Hỏi các ước
+
+Alice không đánh thức bạn. Cô bé lấy một quyển mỏng hơn, chỉ mười trang, và thử làm từ đầu bên kia. Oliver đã hỏi từng trang xem có mấy ước đến đó. Nhưng cũng có thể hỏi từng ước xem phải đến mấy trang.
+
+| Ước | Những trang phải đến | Số con dấu |
+|---:|:---|---:|
+| 1 | tất cả | 10 |
+| 2 | 2, 4, 6, 8, 10 | 5 |
+| 3 | 3, 6, 9 | 3 |
+| 4 | 4, 8 | 2 |
+| 5 | 5, 10 | 2 |
+| 6, 7, 8, 9, 10 | mỗi số chỉ đến trang của mình | 5 |
+
+Tất cả là 27 con dấu. Mười trang đầu của Oliver, $1+2+2+3+2+4+2+4+3+4$, cũng là 27. Phải như vậy thôi. Vẫn là những con dấu ấy, chỉ có thứ tự nhìn là khác.
+
+![Hình 2. Các con dấu của mười trang. Đếm theo hàng hay theo cột cũng được 27.](figs/02-vi.svg)
+
+Với một trăm trang, số 1 cần 100 con dấu, số 2 cần 50. Số 3 đến các trang 3, 6, 9, cứ thế cho tới 99, vậy là 33. Chỉ việc lấy 100 chia cho ước rồi quên số dư đi. Việc quên ấy có hẳn một ký hiệu, là hai dấu ngoặc vuông bị cắt mất góc trên: $\lfloor100/3\rfloor=33$. Người ta gọi đó là **phần nguyên**. Nếu $D(x)$ là số con dấu cho $x$ trang thì
+
+$$D(x)=\left\lfloor\frac x1\right\rfloor+\left\lfloor\frac x2\right\rfloor+\left\lfloor\frac x3\right\rfloor+\dots+\left\lfloor\frac xx\right\rfloor$$
+
+Làm thế thì được lợi gì? Tìm các ước của một số thì mất công, còn chia cho 3 thì không. Máy tính cũng ghi quyển sổ của quầy thứ nhất theo cách này. Máy không hỏi từng số trong một triệu số xem có những ước nào. Máy cầm số 2, đi dọc dãy số, cứ hai số thì đánh một dấu bút chì. Rồi máy cầm số 3, cứ ba số lại đánh một dấu.
+
+## Tờ giấy tự gập
+
+Vẫn còn một trăm phép chia, mà phần lớn thì tẻ nhạt. Từ 51 trở đi, ước nào cũng chỉ đến đúng một lần. Alice xếp các con dấu của mỗi ước thành một chồng, rồi đặt các chồng cạnh nhau trên giấy kẻ ô, số 1 ngoài cùng bên trái. Trong chồng của số 3, từ dưới lên, các con dấu thuộc về trang 3, trang 6 và trang 9. Vậy con dấu ở cột 3, cao 2 ô, nằm ở trang $3\cdot2=6$. Nói chung, con dấu ở cột $d$, độ cao $e$, thuộc về trang $d\cdot e$.
+
+![Hình 3. Vẫn 27 con dấu ấy, xếp thành chồng. Số ghi trên con dấu là trang, bằng cột nhân độ cao. Không trang nào quá 10, nên mọi con dấu nằm dưới đường cong mà trên đó cột nhân độ cao bằng 10.](figs/03-vi.svg)
+
+Oliver thì đang ngủ trên tờ giấy lớn, tờ của một trăm trang. Mực chưa khô. Đúng lúc ấy cậu trở mình, kéo theo một góc giấy như người ta kéo chăn, và tờ giấy gập đôi từ góc này sang góc kia. Hình trên giấy in luôn sang nửa bên. Khi cậu tỉnh dậy và mở tờ giấy ra, không con dấu nào in nhầm vào ô trống.
+
+"Hai bên giống hệt nhau," Oliver nói, và tưởng là mình vừa nằm mơ.
+
+Nhưng cậu nói đúng. Con dấu ở cột 3, độ cao 2, thuộc trang 6. Ảnh soi gương của con dấu này nằm ở cột 2, độ cao 3, và cũng thuộc trang 6, vì $3\cdot2=2\cdot3$. Vậy chỗ nào có con dấu thì chỗ đối diện qua nếp gập cũng có. Thế thì chỉ cần đếm một bên, miễn là cẩn thận ở cái góc.
+
+Với mười trang thì nhìn được hết. Ba chồng đầu có $10+5+3=18$ con dấu. Ba hàng dưới cùng là ảnh soi gương của ba chồng ấy, nên cũng có 18. Có sót con dấu nào không? Con dấu bị sót phải nằm từ cột 4 trở đi và cao từ 4 trở lên, tức là ở trang 16 hoặc xa hơn, mà quyển sổ hết ở trang 10. Nhưng ô vuông $3\cdot3$ con dấu ở góc vừa thuộc ba chồng, vừa thuộc ba hàng. Góc ấy đã được đếm hai lần, nên phải bớt đi 9:
+
+$$2\cdot18-9=27$$
+
+![Hình 4. Ba chồng và ba hàng. Ô vuông ở góc thuộc về cả hai.](figs/04-vi.svg)
+
+Với một trăm trang thì góc là $10\cdot10$, vì $11\cdot11=121$ đã quá mất rồi. Mười chồng đầu tính xong rất nhanh:
+
+$$100+50+33+25+20+16+14+12+11+10=291$$
+
+Và $2\cdot291-100=482$. Một hộp là đủ, trong hộp còn lại 18 con dấu. Ông hàng mực nghe tin ấy mà vẫn giữ được nét mặt.
+
+![Hình 5. Cả 482 con dấu của một trăm trang. Mười chồng, mười hàng, một góc một trăm.](figs/05-vi.svg)
+
+Cách đếm này gọi là **phương pháp hyperbol**, vì đường cong phủ trên các con dấu là một đường hyperbol. Với một triệu trang, làm cách này chỉ cần một nghìn phép chia chứ không phải một triệu. Người thư ký quầy thứ nhất, ở nhà có con nhỏ, đem chuyện ấy đặt thành lời ru.
+
+::: {.verse}
+**Lời ru cậu bé ngồi đếm**
+
+| Ngủ đi, cậu đếm làm chi,
+|     Trang nào số Một cũng ghi một lần.
+| Số Hai cách một trang gần,
+|     Số Ba cách nữa, thưa dần thế thôi.
+| Từ năm mươi mốt, than ôi,
+|     Mỗi con dấu đứng lẻ loi một mình.
+| Gập đôi tờ giấy vuông xinh,
+|     Nửa này soi nửa kia, hình giống nhau.
 :::
 
-"Thế là nhiều hay ít?" Oliver hỏi.
+## Một trang trung bình
 
-Không ai trả lời. Lọ mực chỉ to bằng quả trứng.
+Đem 482 con dấu chia đều cho một trăm trang thì mỗi trang được 4,82. Chẳng trang nào có 4,82 con dấu, nhưng muốn mua mực thì đó đúng là con số cần biết. Đó là **số trung bình**.
 
-"Mỗi trang cần bao nhiêu dòng?" giáo sư hỏi.
+Thế những quyển dày hơn thì sao? Bà trưởng phòng có vài quyển một nghìn trang. Lần nào Oliver cũng nhìn vào trang nhiều dấu nhất. Trong mười trang đầu, trang ấy có 4 con dấu, trong một trăm trang đầu có 12, trong một nghìn trang đầu có 32. Vậy là tăng gấp đôi, gấp ba, và cậu chờ đợi số trung bình cũng tăng như thế. Cậu đã định đặt mực cho nhiều năm.
 
-Alice nghĩ đến trang 12. Mỗi số chia hết 12 là một dòng: cộng 4.096, trừ 64, trừ 16, không, cộng 4, không. "Sáu ạ," cô nói. "Kể cả những dòng *không*. Bỏ đi thì chẳng ai biết là mình đã nghĩ đến chúng."
+| Số trang $x$ | Trang nhiều nhất | Tất cả con dấu $D(x)$ | Trung bình |
+|---:|---:|---:|---:|
+| 10 | 4 | 27 | 2,70 |
+| 100 | 12 | 482 | 4,82 |
+| 1000 | 32 | 7069 | 7,07 |
+| 10 000 | 64 | 93 668 | 9,37 |
+| 100 000 | 128 | 1 166 750 | 11,67 |
+| 1 000 000 | 240 | 13 970 034 | 13,97 |
 
-"Đúng thế," bà trưởng phòng thì thầm. Bà nhìn Alice, có phần nể hơn trước.
+Số trung bình không tăng gấp đôi. Mỗi lần quyển sổ dày gấp mười, số ấy chỉ thêm khoảng 2,3, thế thôi. Trang nhiều dấu nhất là trang mà nhiều ước tình cờ gặp nhau, và trang ấy chỉ nói thay cho mình. Số trung bình thì hỏi cả những trang ít lời. Trong một trăm số đầu có 25 số nguyên tố, số nào cũng nhận hai con dấu rồi cảm ơn.
 
-"Mà 12 của cháu mới là một trong những số nhỏ," Alice nói. "Mấy số to ở cuối sổ chắc phải nhiều hơn. Nếu mỗi số cần mười hai dòng thì..." Cô tính ra ngay, và ước gì mình đừng tính ra. "1.200 dòng."
+![Hình 6. Số con dấu trên các trang từ 1 đến 100, và số trung bình tính đến từng trang. Các cột nhảy lên nhảy xuống, còn đường kẻ gần như nằm yên.](figs/06-vi.svg)
 
-Mọi người nhìn quả trứng.
+## Con số 2,3 từ đâu ra
 
-"Để tôi nói cho mà biết lệ của nhà này," bà trưởng phòng thì thầm. "Ai mở lọ mực thì phải viết xong quyển sổ. Chúng tôi không giữ sổ viết dở. Nếu mực không đủ thì lọ cạn, sổ không có, và đến mùng một tôi không viết nổi một tờ khai nào." Bà đặt chìa khóa chỗ để sổ bên cạnh lọ mực. "Tám giờ tôi khóa cửa. Trước lúc đó, các cháu cho tôi biết là có mở hay không."
+Lại hỏi các ước. Số 1 đem đến mỗi trang một con dấu. Số 2 thì hai trang mới có một, vậy trung bình mỗi trang nửa con dấu. Số 3 đem đến một phần ba con dấu. Cộng lại thì được
 
-## Alice hỏi từng số
+$$1+\frac12+\frac13+\frac14+\dots+\frac1x$$
 
-Alice không tin con số mình đoán. Cô ngồi xuống sàn sảnh lớn với cây bút chì, rồi hỏi lần lượt từng trang, đúng như người ta vẫn làm. Ai chia hết 1? Một dòng. Chia hết 2? Hai. Chia hết 3? Hai. Chia hết 4? Ba. Đến trang 12, cô có ba mươi lăm dòng. Đến trang 20, cô có sáu mươi sáu, và đồng hồ chỉ bảy giờ.
+Tổng này hơi quá, vì ta đã quên các số dư. Nhưng mỗi ước chỉ hụt đi chưa đến một con dấu. Có $x$ ước và $x$ trang, nên tính ra mỗi trang hụt chưa đến một con dấu. Với một trăm trang, tổng là 5,19, còn số trung bình thật là 4,82.
 
-"Trang 24," cô lẩm bẩm. "Một, hai, ba, bốn, sáu, tám..."
+Một tổng như vậy lớn đến đâu? Alice vẽ các số thành những bậc thang, mỗi bậc rộng 1, rồi vẽ một đường cong chạy theo. Ở vị trí $t$, đường cong cao $1/t$. Rồi cô nhìn phần diện tích nằm dưới đường cong, trước hết là mảnh từ 1 đến 2. Hãy kéo mảnh ấy ra cho rộng gấp đôi, rồi ép xuống còn nửa chiều cao. Diện tích vẫn như cũ. Mà hình thu được đúng là mảnh từ 2 đến 4, vì ở chỗ xa gấp đôi thì đường cong thấp đi một nửa. Từ 4 đến 8 cũng thế, và cứ thế mãi.
 
-Oliver đứng nhìn một lúc. Cậu cũng muốn giúp, nhưng cậu biết tính mình. Sảnh đã tối, chỉ còn một ngọn đèn. Sàn lát gạch vuông, hàng trăm viên, đậm nhạt xen nhau. Trên bậc thang dưới cùng có cái bát đường của cô bé bưng trà. Bát to lắm, vì ở văn phòng người ta uống nhiều trà.
+![Hình 7. Ba mảnh dưới đường cong. Mảnh sau rộng gấp đôi và thấp bằng nửa mảnh trước. Cả ba có cùng diện tích, khoảng 0,69.](figs/07-vi.svg)
 
-"Cho tớ mượn được không?" cậu hỏi.
+Vậy mỗi lần quyển sổ dày gấp đôi, diện tích thêm vào vẫn là chừng ấy, khoảng 0,69. Mỗi lần dày gấp mười, diện tích thêm vào luôn bằng mảnh từ 1 đến 10, tức là 2,30. Con số ấy ở đây chứ đâu.
 
-"Được, nếu cậu trả lại," cô bé bưng trà nói.
+Diện tích dưới đường cong từ 1 đến $x$ là **lôgarit tự nhiên** của $x$, viết là $\log x$. Ta đã gặp lôgarit ở quầy thứ sáu, là thước đo biến phép nhân thành phép cộng, và bây giờ thì nhìn thấy tận mắt. Nhân số trang với mười, thì cộng thêm 2,30.
 
-## Oliver hỏi những số kia
+Còn phải so các bậc thang với đường cong. Bậc đầu tiên có diện tích 1. Các bậc sau đều nằm gọn dưới đường cong, nên tổng không quá $1+\log x$. Còn nếu dời mỗi bậc sang phải một đoạn bằng bề rộng của bậc thì các bậc nhô lên khỏi đường cong, nên tổng lớn hơn $\log x$.
 
-"Em đi hỏi từng cánh cửa xem ai đã gõ," Oliver nói. "Anh làm ngược lại. Anh cho người đi gõ."
+![Hình 8. Bên trái: từ bậc thứ hai trở đi, các bậc nằm gọn dưới đường cong. Bên phải: dời đi một ô, các bậc che kín đường cong.](figs/08-vi.svg)
 
-Cậu chọn một hàng ba mươi viên gạch và bảo đấy là các cửa từ 1 đến 30. Một trăm cửa thì sảnh không đủ rộng. "Đầu tiên là số 1. Số này gõ *khắp nơi*." Cậu đặt lên mỗi viên gạch một viên đường. Ba mươi viên. "Giờ đến số 2." Cậu lấy hàng ngay bên dưới. "Cứ gõ một cửa lại bỏ một cửa. Cửa hai, cửa bốn, cửa sáu. Thế là mười lăm. Chẳng cần thử cũng biết. Một nửa mà!" Số 3 cứ ba cửa gõ một cửa, được mười. Số 4 được bảy, rồi còn thừa hai cửa mà nó không gõ tới nữa.
+Tổng hơn $\log x$ nhiều nhất là 1, còn số trung bình thật thì kém tổng chưa đến 1. Vậy số ước trung bình của các số từ 1 đến $x$ chênh với $\log x$ chưa đến 1, với mọi $x$. Với một triệu, lôgarit là 13,82, số trung bình là 13,97. Cũng vì thế mà chiếc máy tính cầm bút chì làm nhanh đến vậy: với một triệu số, tính ra mỗi số chỉ tốn chừng 14 dấu.
 
-"Còn số 16?" cô bé bưng trà hỏi.
+Nhờ tờ giấy gập đôi, ta tìm được $D(x)$ chính xác hơn nhiều, vì chỉ còn ít chồng bị hụt số dư. Chính xác được đến đâu thì đến nay chưa ai biết. Chuyện ấy kể tiếp ở cuối bài.
 
-"Gõ một lần, vào cửa của chính nó. Rồi về nhà. Từ đó trở đi số nào cũng thế."
+## Gộp mọi ngọn đèn
 
-Cô bé bật cười. Cô bé nhảy lò cò dọc theo hàng gạch và hát một câu mà trẻ con xứ này hay hát khi chơi trò ấy.
+Người thư ký quầy thứ ba nghe từ nãy, giờ cũng muốn biết cho những ngọn đèn của mình. Với các vị khách từ 1 đến 10, số đèn của các số lạ là $1,1,2,2,4,2,6,4,6,4$, cộng lại là 32. Chuyện này có hình vẽ nào không?
 
-::: verse
-| Một đi gõ khắp mọi nhà,
-| hai thì gõ một bỏ qua một nhà.
-| Hai mươi chín bước thật xa,
-| gõ đúng một cái rồi ra về liền.
-:::
+Alice lấy một ô vuông mười nhân mười. Ở cột $n$, cô chấm một chấm tại mỗi độ cao $k$ mà $k$ không có ước chung nào với $n$ ngoài số 1. Mỗi chấm là một cặp số lạ nhau. Ở nửa dưới, tính đến đường chéo, cột $n$ có đúng những ngọn đèn của $n$, nên nửa này có 32 chấm. Nửa trên là ảnh soi gương, vì 3 lạ với 8 thì 8 cũng lạ với 3. Trên chính đường chéo chỉ có cặp 1 và 1. Cặp ấy đã được đếm hai lần, nên trong một trăm ô có $2\cdot32-1=63$ chấm.
 
-Nhưng trông bừa bộn quá. Số 1 có một hàng kín, còn các hàng khác thì chỗ nào cũng thủng. "Chúng không cần đứng trước cửa nữa," Oliver nói. "Đằng nào cũng đếm rồi." Thế là cậu dồn từng hàng sang trái cho các viên đường nằm sát nhau. Cậu làm vội, vì đã muộn. Hàng sau ngắn hơn hàng trước. Từ hàng thứ mười sáu thì mỗi hàng chỉ còn một viên, cứ thế xuống đến cuối.
+![Hình 9. Các cặp số lạ nhau, tính đến 40. Có 979 chấm trong 1600 ô.](figs/09-vi.svg)
 
-![Hình 1. Các cửa từ 1 đến 30 trên sàn sảnh. Bên trái, mỗi số đứng ở chỗ nó đã gõ. Bên phải, Oliver đã dồn các hàng lại.](figs/1-knock.svg)
+Với cạnh 10, đó là 63 phần trăm. Với cạnh 40 là 61,2, với cạnh 100 là 60,9. Trông như con số này muốn dừng chân ở đâu đó.
 
-Cậu được một cái cầu thang bằng đường. Cậu đếm.
+## Con đường đã đi
 
-"Một trăm mười," cậu nói.
+![Hình 10. Từ một hộp mực đến mọi cặp số lạ nhau.](figs/10-vi.svg)
 
-"Một trăm mười một," Alice nói từ dưới sàn. Cô vừa đến trang 30. "Em đã soát lại rồi."
-
-## Hàng này của ai?
-
-"Vậy là em đếm thừa một," Oliver nói.
-
-"Hoặc anh đếm thiếu một." Alice đứng dậy. Đầu gối cô đau. Cô đi đến cầu thang đường, nhưng Oliver đứng chắn mất lối, nên cô trèo lên ghế dài và nhìn từ phía bên kia. "Đây là hàng của số 1," cô nói. "Ba mươi. Rồi hàng của số 2, mười lăm, rồi đến mười."
-
-"Không, *đây* mới là hàng của số 1." Oliver chỉ cho cô. "Của em chạy dọc xuống. Đấy là cột."
-
-"Từ chỗ em thì là hàng. Ba mươi, mười lăm, mười!"
-
-"Từ chỗ *anh* cũng ba mươi, mười lăm, mười!"
-
-Hai người nhìn nhau, rồi nhìn đống đường. Giáo sư hạ tờ báo xuống một gang tay.
-
-"Nó là ảnh trong gương của chính nó," Oliver nói. "Đứng ở phía nào cũng thế!"
-
-"Nhưng vì sao?" Alice hỏi. Vừa hỏi xong thì cô đã biết. "Mấy cái cúc! Trên áo gi-lê, số 2 luôn đi với 180. Nếu số 4 gõ và đó là lần gõ thứ bảy của nó thì cửa ấy là cửa 28. Còn với số 7 thì là lần gõ thứ *tư*, cũng ở cửa ấy. Viên đường nào cũng có một bạn ở phía bên kia."
-
-"Thế thì anh biết ai đúng rồi," Oliver nói chậm rãi. "Viên nào cũng có bạn, trừ những viên nằm trên nếp gấp. Một nhân một, hai nhân hai, ba, bốn, năm. Có năm viên như thế. Còn lại thì đi từng đôi. Hai, hai, hai, rồi thêm năm. Không *bao giờ* ra một trăm mười được. Phải là số lẻ!"
-
-"Vậy thiếu một viên."
-
-"Và bạn của nó đang đứng một mình! Em đọc hàng của em đi, anh đọc hàng của anh."
-
-"Ba mươi," Alice nói từ trên cao. "Ba mươi," Oliver nói từ bên cạnh. "Mười lăm." "Mười lăm." "Mười." "Mười."
-
-"Bảy," Alice nói.
-
-"Sáu," Oliver nói.
-
-Hàng thứ tư của cậu thiếu một viên. Số 4 đã gõ đến lần thứ bảy mà chẳng ai ghi lại.
-
-Họ tìm thấy viên đường dưới gầm ghế. Euclid nằm cạnh nó, vẻ mặt như thể cả đời chưa thấy đường bao giờ.
-
-![Hình 2. Cầu thang đường của Oliver với nếp gấp. Có một viên ở hàng thứ bảy bị mất bạn.](figs/2-mirror.svg)
-
-::: {.play #sugar-floor}
-![](figs/play-still.svg)
-
-**Cầu thang bằng đường.** Bạn chọn số cánh cửa. Rồi bạn đếm từng hàng, và xem còn bao nhiêu viên chưa đếm. Soi gương thì được thêm chừng ấy nữa mà không mất công, nhưng có những viên bị đếm hai lần. Cần ít nhất bao nhiêu hàng để không sót viên nào? Trên giấy, bạn vẽ cầu thang cho số 20 trên giấy kẻ ô, rồi gấp giấy theo đường chéo đi từ góc.
-:::
-
-## Mười phép chia
-
-Đã bảy giờ hai mươi.
-
-"Một trăm cửa thì anh không đủ đường," Oliver nói.
-
-"Anh có cần đường đâu," Alice nói. "Nếu nó là ảnh trong gương của chính nó thì chỉ phải đếm *một nửa*."
-
-Cậu thử với ba mươi cửa trước, vì ở đó họ đã biết đáp số. Cậu đếm năm hàng đầu. Ba mươi, mười lăm, mười, bảy, sáu. Được sáu mươi tám. Năm cột đầu cũng sáu mươi tám, khỏi cần nhìn. "Một trăm ba mươi sáu," cậu nói. "Nhiều quá."
-
-"Cái góc," Alice nói. "Hình vuông ở trên cùng, năm nhân năm. Nó vừa nằm trong các hàng, *vừa* nằm trong các cột. Anh tính nó hai lần."
-
-"Vậy phải bớt đi một lần. Một trăm ba mươi sáu bớt hai mươi lăm." Cậu nín thở. "Một trăm mười một! Thế có viên nào không nằm trong hàng, cũng không nằm trong cột không?"
-
-Cậu tìm thử. Viên ấy phải đứng ít nhất ở hàng thứ sáu, và ít nhất ở cột thứ sáu. Sáu lần sáu là ba mươi sáu, mà làm gì có cửa ấy.
-
-![Hình 3. Năm hàng và năm cột là đủ cho 30 cửa. Hình vuông ở góc nằm trong cả hai nên phải bớt đi một lần.](figs/3-corner.svg)
-
-"Còn với một trăm thì là mười," Alice nói, "vì mười lần mười là một trăm!"
-
-Giờ thì trên sàn không cần gì nữa, chỉ cần bút chì. Với một trăm cửa, số 1 gõ mấy lần? Số 2? Số 3? Một trăm, năm mươi, ba mươi ba. Hai mươi lăm, hai mươi, mười sáu, mười bốn, mười hai, mười một, mười. Mười phép chia, mà phần lớn thì đứa bé nhất xứ này cũng làm được.
-
-"291," Oliver nói.
-
-Trước khi đọc tiếp, bạn thử tính nốt giúp cậu. Mực có đủ không?
-
-Hai lần 291 là 582. Hình vuông ở góc có mười lần mười viên, và phải bớt đi một lần. "482," Oliver nói. Cậu nói lại lần nữa, vì nghe thích quá. "*482!* Đủ rồi! Còn thừa tận mười tám dòng!"
-
-Alice nhìn con số 1.200 của mình rồi gạch nó đi. "Mỗi trang chưa đến năm dòng," cô nói. "Em cứ tưởng 12 của em là một số nhỏ bình thường. Nhưng nó có bình thường đâu. Nó có tận sáu ước! Số 97 chỉ có hai." Cô nghĩ đến hàng người hôm thứ Hai, đến bà khách mang số 5.035 mà chỉ có tám. "Đa số có rất ít. Thế mà số 360 đứng đó với cái áo gi-lê, thế là ai cũng tưởng số nào cũng phải như vậy."
-
-"Chẳng qua người ta chỉ nhớ mỗi ông ấy thôi," giáo sư nói.
+Bà trưởng phòng mua đúng một hộp. Ông hàng mực viết hóa đơn, gỡ bông phong lữ cuối cùng ra khỏi miệng ngựa và trả lại bà, kể ra cũng tử tế. Đến cửa thì ông ngoái lại. Sổ một trăm trang thì được rồi, ông bảo, nhưng ông có thấy hàng khách đứng ngoài kia. Mỗi ngày thêm một số, mà chẳng có số nào là số cuối. Nếu cứ thế không bao giờ dừng thì sao?
 
 ## Bí mật toán học
 
-Gọi $D(x)=\sum_{n\le x}\tau(n)$ là tổng số dòng tính đến trang $x$.
+> **Định nghĩa.** $D(x)=\sum_{n\le x}\tau(n)$ và $\Phi(x)=\sum_{n\le x}\varphi(n)$.
+>
+> **Đổi thứ tự.** $D(x)=\sum_{d\le x}\left\lfloor\frac xd\right\rfloor$ là số cặp $(d,e)$ các số nguyên dương thỏa mãn $de\le x$.
+>
+> **Phương pháp hyperbol.** Với $s=\lfloor\sqrt x\rfloor$, $\ D(x)=2\sum_{d\le s}\left\lfloor\frac xd\right\rfloor-s^2$.
+>
+> **Định lý.** Với $x\ge1$,
+>
+> $$\log x<\sum_{n\le x}\frac1n\le1+\log x,$$
+>
+> $$x\log x-x<D(x)\le x\log x+x.$$
+>
+> **Các cặp.** Trong $N^2$ cặp $(a,b)$ với $1\le a,b\le N$, có đúng $2\,\Phi(N)-1$ cặp số nguyên tố cùng nhau.
 
-**Đếm từ phía bên kia.** $D(x)$ là số các cặp $(d,e)$ với $de\le x$. Với một $d$ cố định thì có $\lfloor x/d\rfloor$ cặp, tức là $x/d$ bỏ phần sau dấu phẩy. Vậy
+Cách đọc: $\sum_{n\le x}$ là cộng qua mọi số nguyên từ 1 đến $x$. Phần nguyên $\lfloor y\rfloor$ là số nguyên lớn nhất không vượt quá $y$. Chữ $\Phi$ là chữ phi hoa của Hy Lạp, dùng cho tổng của các phi nhỏ. Trong phương pháp hyperbol, cặp nào cũng có $d\le s$ hoặc $e\le s$, vì nếu không thì $de\ge(s+1)^2>x$. Hình vuông gồm các cặp có cả hai số không quá $s$ đã được đếm hai lần. Định lý đúng với mọi $x$, vì lý lẽ về diện tích không dùng đến con số cụ thể nào. Trong sách ở trường, lôgarit tự nhiên thường được viết là $\ln x$.
 
-$$D(x)=\sum_{d\le x}\left\lfloor\frac xd\right\rfloor.$$
+## Sổ tay của Alice
 
-**Tấm gương.** Hình có cặp $(d,e)$ thì cũng có cặp $(e,d)$. Đặt $s=\lfloor\sqrt x\rfloor$. Nếu cả $d$ và $e$ đều lớn hơn $s$ thì $de>x$. Vậy cặp nào cũng nằm trong $s$ hàng đầu hoặc trong $s$ cột đầu, và
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đổi thứ tự | Hỏi các ước, đừng hỏi các trang | Cộng mà không phải tìm ước |
+| $\lfloor x/d\rfloor$ | Cứ ba trang có một số 3 | Đếm các bội của $d$ |
+| Phương pháp hyperbol | Tờ giấy gập đôi lúc ngủ mơ | Một nghìn bước cho một triệu |
+| Trung bình gần $\log x$ | Ba mảnh cùng diện tích | Thấy số ấy tăng chậm thế nào |
+| $2\,\Phi(N)-1$ | Nửa ô vuông đầy chấm | Đếm các cặp số lạ nhau |
 
-$$D(x)=2\sum_{d\le s}\left\lfloor\frac xd\right\rfloor-s^2.$$
+## Thử nghĩ xem
 
-Với $x=100$, ta được $2\cdot291-100=482$. Cách này gọi là **phương pháp hyperbol**, vì mép cầu thang chạy theo đường cong $de=x$.
+1. Một quyển sổ 20 trang cần bao nhiêu con dấu? Hãy gập tờ giấy lại.
+2. Một quyển sổ dày lên một nghìn lần, từ 1000 trang thành một triệu trang. Số trung bình tăng thêm bao nhiêu? Hãy so với bảng.
+3. Trên tờ giấy của một trăm trang, có bao nhiêu con dấu nằm đúng trên nếp gập, và thuộc những trang nào?
 
-**Trung bình.** Tổng $1+\frac12+\dots+\frac1x$ lớn lên như lôgarit tự nhiên, nên $x\ln x-x<D(x)\le x\ln x+x$. Vậy trung bình một số không quá $x$ có khoảng $\ln x$ ước. Với 100 thì đó là 4,6, còn trung bình đúng là 4,82.
-
-## Thử tại nhà: cầu thang trong bảng cửu chương
-
-Bạn lấy một bảng nhân từ 1 nhân 1 đến 10 nhân 10. Tô màu mọi ô có kết quả không quá 10. Bạn được một cái cầu thang. Đếm thử xem: có 27 ô, đúng bằng số ước của tất cả các số từ 1 đến 10 gộp lại. Gấp bảng dọc theo các ô 1, 4, 9, 16. Các ô màu nằm chồng khít lên nhau. Rồi bạn tô thêm mọi ô không quá 20 bằng một màu khác. Lần này ở mép bảng thiếu mất vài ô. Đó là những ô nào?
-
-## Câu đố
-
-1. Một quyển sổ 50 trang cần bao nhiêu dòng? Chỉ cần bảy hàng đầu.
-2. Alice bảo các số to ở cuối sổ có mười hai ước. Đúng là có những số như thế. Trong các trang đến 100, trang nào cần nhiều dòng nhất?
-3. Dành cho lúc yên tĩnh: Oliver biết rằng với 30 cửa thì tổng phải lẻ. Với 100 cửa thì tổng lại chẵn. Làm sao biết được điều đó với số cửa bất kỳ mà không cần đếm?
-
-::: answers
-**1.** 50, 25, 16, 12, 10, 8 và 7 cộng lại là 128. Gấp đôi là 256, bớt 49 còn 207. **2.** 60, 72, 84, 90 và 96. Mỗi số có mười hai ước, và đến 100 thì không số nào có nhiều hơn. **3.** Ngoài nếp gấp thì viên nào cũng có đôi. Trên nếp gấp là 1 nhân 1, 2 nhân 2, và cứ thế chừng nào số chính phương còn vừa. Với 30 thì có năm số, nên tổng lẻ. Với 100 thì có mười số, nên tổng chẵn. Chỉ cần biết đến cánh cửa cuối cùng có bao nhiêu số chính phương.
+::: {.answers}
+**Lời giải.** 1. Góc là $4\cdot4$, vì $5\cdot5=25$ đã quá. $20+10+6+5=41$, và $2\cdot41-16=66$. 2. Khoảng $\log1000=6{,}91$, cũng bằng khi đi từ 1 đến 1000. Trong bảng, số ấy đi từ 7,07 đến 13,97, tức là thêm 6,90. 3. Mười con dấu. Trên nếp gập, cột bằng độ cao, nên đó là các trang $1,4,9,16$, cứ thế cho đến 100. Cũng vì vậy mà chỉ các số chính phương mới có một số lẻ các ước: mọi con dấu khác đều có bạn ở phía bên kia.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Với một trăm trang, Alice cứ hỏi từng số thì cũng xong, mất chừng một tiếng. Mẹo này chỉ thật sự có lợi khi số trang lớn. Với một triệu trang, cô phải hỏi một triệu số. Oliver thì cần một nghìn phép chia, và tìm ra 13.970.034 dòng. Ngoài ra còn tiết kiệm mực được nữa. Chỗ nào quyển màu xám ghi *không gì cả* thì dòng ấy chẳng thay đổi gì. Bỏ hết chúng đi thì chỉ còn 359 dòng. Nhưng khi ấy chẳng ai thấy là đã có người nghĩ đến chúng, mà ở văn phòng thì chuyện đó cũng quan trọng.
+**Tiền tiêu vặt.** Peter Gustav Lejeune Dirichlet là con trai ông trưởng trạm bưu điện ở Düren. Chưa đầy mười hai tuổi, cậu đã lấy tiền tiêu vặt đi mua sách toán. Năm 1849 ông gập tờ giấy lại, và nhờ thế tính được tổng số các ước với sai số tăng không nhanh hơn $\sqrt x$. Thế nào là một tổng quá dài thì ông biết rõ. Năm 1853 ông viết thư than với người học trò cũ là Kronecker rằng mỗi tuần ông phải giảng mười ba buổi, chưa kể các việc khác. Hai năm sau người ta mời ông giữ ghế giáo sư của Gauss ở Göttingen, và ở đó yên tĩnh hơn. Đếm một nửa mà được cả tổng, với một người đang mệt thì đó là ý hay.
 
-## Trên bến tàu
+*Nguồn: MacTutor History of Mathematics, J. J. O'Connor và E. F. Robertson, "Johann Peter Gustav Lejeune Dirichlet"; MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*
 
-Tám giờ kém năm, họ gõ cửa phòng bà trưởng phòng.
+**Cuộc đua đi xuống.** Suốt một trăm bảy mươi năm, người ta tìm cách làm cho sai số nhỏ hơn $\sqrt x=x^{1/2}$. Voronoi xuống được số mũ $1/3$ năm 1903, Huxley xuống được $131/416$ năm 2003, tức khoảng 0,3149, và từ đó đến nay chỉ có chữ số thập phân thứ tư nhúc nhích. Năm 1916, Hardy và Landau chứng tỏ rằng không thể xuống dưới $1/4$. Số mũ tốt nhất là bao nhiêu thì đến năm 2026 chưa ai biết. Vậy là những con dấu trên giấy kẻ ô, trẻ con cũng đếm được, lại dẫn tới một câu hỏi còn bỏ ngỏ.
 
-Bà bảo họ cho xem mười phép chia. Bà không rút cây bút chì nào sau tai, chỉ lấy ngón tay dò theo. Đến cái góc, bà dừng lại. "Tính hai lần thì bớt đi một lần," bà thì thầm. "Phải thế chứ." Rồi bà ký giấy xuất lọ mực.
-
-"482 dòng," Alice nói. "Mà dòng nào cũng phải tra trong hai quyển sổ rồi tính nữa."
-
-"Tôi làm được," ông thư ký thứ sáu nói. Ông đã đứng ở cửa một lúc, tỉnh như sáo. "Tôi thích làm nữa là khác. Nhưng từ chín giờ là khách đến. Cả ngày người ta cứ hỏi *cộng hay trừ* thì viết làm sao được."
-
-"Những người khác cũng thế thôi," bà thư ký của cái khung trống nói. "Phải có một ngày vắng khách."
-
-Tất cả im lặng. Một ngày vắng khách là thứ mà văn phòng này chưa từng có, ít ra là theo trí nhớ của mọi người.
-
-Cô bé bưng trà đang nhặt đường trên sàn, từng viên một. Vừa nhặt cô bé vừa đếm. "Mai là có đấy," cô bé nói.
-
-"Có cái gì?" Oliver hỏi.
-
-"Một ngày vắng khách." Cô bé thổi bụi trên viên đường cuối cùng. "Mai tớ chỉ cần hai cái chén."
-
-"Sao *cậu* biết mai có bao nhiêu người đến?"
-
-Nhưng cô bé đã kẹp cái bát dưới nách và đi mất.
-
-![Hình 4. Tám giờ kém năm. Lọ mực đã được ký nhận, và những viên đường cuối cùng về lại trong bát.](figs/4-signed.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Cà phê, xì gà và chiếc đồng hồ**
-
-Peter Gustav Lejeune Dirichlet đếm cầu thang giống như Oliver, và thấy rằng sai số luôn nhỏ đến mức nào. Khi ông 45 tuổi, Thomas Hirst tả ông: "Ông là một người khá cao, gầy lêu nghêu, râu mép và râu cằm sắp ngả bạc, giọng hơi khàn và khá nặng tai. Ông chưa rửa mặt, bên tách cà phê và điếu xì gà. Một tật của ông là quên giờ. Ông rút đồng hồ ra, thấy đã quá ba giờ, liền chạy đi mà chưa nói hết câu." Năm 1853, trong một bức thư, ông than rằng mỗi tuần phải giảng mười ba buổi.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Johann Peter Gustav Lejeune Dirichlet", MacTutor.*
-:::
-
-::: card
-**Chưa ai biết · Cầu thang gồ ghề đến đâu?**
-
-Có một công thức trơn tru cho số viên đường, và nó không bao giờ đúng hẳn. Nó sai bao nhiêu? Dirichlet chứng minh sai số không lớn nhanh hơn căn bậc hai của số cửa, tức là lũy thừa 1/2. Năm 1903, Voronoi hạ số mũ xuống 1/3, và năm 1916, Hardy và Landau chứng minh nó không thể xuống dưới 1/4. Từ đó người ta giành nhau từng chữ số sau dấu phẩy. Huxley đạt 0,3149 vào năm 2003, và sau đó còn xuống được thêm một chút. Nó dừng ở đâu giữa hai con số ấy thì chưa ai biết.
-
-*Nguồn: Eric W. Weisstein, "Dirichlet Divisor Problem", MathWorld.*
-:::
-
-::: links
-**Truyện sau:** 5.7, *Về lâu về dài*, nơi chỉ cần hai cái chén.
-
-**Quay lại:** 5.1, *Vị khách số 360*, nơi các cúc áo đi từng đôi, và 5.5, *Cộng, trừ, không gì cả*, nơi đã có lần người ta bớt quá tay.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Oliver thân mến, mười phép chia thay cho một trăm! Chúng tôi đã đóng khung thư của cậu. Máy của chúng tôi vẫn đếm từng viên, vì chưa ai nói cho chúng biết về tấm gương. Edmund & Sons, chi nhánh Tính Nhanh."*
-
-**Trong Math3 Handbook:** T1, mục 5.6, định lý `thm:arf-divisor-sum` và mệnh đề `prop:arf-hyperbola`.
-:::
+*Nguồn: MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*

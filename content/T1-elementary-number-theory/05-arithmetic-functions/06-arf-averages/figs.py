@@ -1,127 +1,213 @@
-"""Pictures of T1 5.6: the staircase of sugar in the hall of the office."""
-from math import cos, radians, sin
+"""The ten pictures of T1 5.6: page 12, the stamps by rows and columns, the stacks, the fold, 482 stamps, the calm mean, equal areas, the steps, pairs of strangers, the road."""
+from math import log
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, WOOD, arrow, cat, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import TAU, coprime
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-
-
-def folk(x, y, h, coat, hair, s=1.0, look=1, arm=-60, style='', legs='#3b3a36'):
-    """A person of the office from the side of the reader; style: bun, bald, cap, plait, short; bust cuts the legs off."""
-    a, sh = radians(arm), -h+36
-    ax, ay, hy = 7+40*cos(a), sh+8-40*sin(a), -h+17
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if 'bust' not in style: g += f'<path d="M-6 -24 V-3 H1 M7 -24 V-3 H14" fill="none" stroke="{legs}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    if 'skirt' in style: g += f'<path d="M-10 {sh+2} H10 L20 -12 H-19 Z" fill="{coat}" stroke="{coat}" stroke-width="5" stroke-linejoin="round"/>'
-    else: g += f'<path d="M-11 {sh} H11 L15 -20 H-15 Z" fill="{coat}" stroke="{coat}" stroke-width="6" stroke-linejoin="round"/>'
-    g += f'<path d="M-2 {sh-2} L4 {sh+12} L10 {sh-2} Z" fill="{PAPER}"/>'
-    g += f'<line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{coat}" stroke-width="8" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-    if 'bun' in style: g += f'<circle cx="-13" cy="{hy-13}" r="8" fill="{hair}"/>'
-    if 'plait' in style: g += f'<path d="M-12 {hy} q-9 16 -5 32" fill="none" stroke="{hair}" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<circle cx="0" cy="{hy}" r="15.5" fill="{SKIN}"/>'
-    if 'bald' in style: g += f'<path d="M-15.5 {hy+6} C-22 {hy} -20 {hy-10} -13 {hy-10} C-12 {hy-3} -11 {hy+2} -15.5 {hy+6} Z" fill="{hair}"/>'
-    else: g += f'<path d="M-16 {hy+5} C-20 {hy-19} 12 {hy-25} 15.5 {hy-5} C6 {hy-6} -5 {hy-8} -16 {hy+5} Z" fill="{hair}"/>'
-    if 'pencil' in style: g += f'<path d="M-14 {hy-9} L10 {hy-3}" stroke="{GOLD}" stroke-width="3.4" stroke-linecap="round"/><path d="M10 {hy-3} l4 1" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/>'
-    if 'beard' in style: g += f'<path d="M7 {hy+4} C2 {hy+3} -2 {hy+7} -4 {hy+12} C2 {hy+12} 6 {hy+9} 8 {hy+7} C11 {hy+9} 16 {hy+12} 19 {hy+11} C17 {hy+6} 13 {hy+3} 7 {hy+4} Z" fill="{hair}"/>'
-    eye = f'<path d="M1 {hy-1} h5 M9 {hy-1} h5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>' if 'sleep' in style else f'<circle cx="4" cy="{hy-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1}" r="1.7" fill="{INK}"/>'
-    if 'glass' in style: eye += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1}" r="4"/><circle cx="11.6" cy="{hy-1}" r="4"/></g>'
-    return g+eye+f'<path d="M4 {hy+7} q4 3 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
-
-
-def registrar(x, y, s=1.0, look=1, arm=-60):
-    """The registrar: a grey dress, a grey bun, pencils behind the ears and slippers of felt."""
-    return folk(x, y, 134, '#5d6b78', '#a9a39a', s, look, arm, 'skirt bun pencil', '#9a958a')
+GREEN = '#2f8462'
+PURPLE = '#7b3fa0'
+TEXT = {
+    'en': dict(
+        page='page 12', box='500 stamps', divisor='divisor', pages='page', row='sum', col='column: the divisor d', high='height e', product='d · e = 10',
+        stacks='3 stacks: 18', rows='3 rows: 18', corner='corner: 9', ten='10 stacks: 291', tenrows='10 rows: 291', hundred='corner: 100', sum='2 · 291 − 100 = 482',
+        bars='divisors of n', mean='average up to n', logn='log n', area='area', place='place t', height='height 1/t', under='under the curve', over='over the curve',
+        a='n', b='k', road=[('One box of ink', 'enough for 100 pages?'), ('Ask the divisors', '10 + 5 + 3 + 2 + 2 + 5'), ('Fold the sheet', '2 · 291 − 100 = 482'), ('An average page', '4.82 stamps'),
+                            ('Area under 1/t', 'log x, wrong by less than 1'), ('Pairs of strangers', '979 of 1600')],
+        titles=['Page 12 with six stamps, and a box of ink with an octopus on the lid', 'A table of ten pages and ten divisors with a stamp at each multiple', 'Ten stacks of stamps under a hyperbola, each stamp with its page number',
+                'The ten stacks with the fold, three stacks, three rows and the corner square', 'The 482 stamps for a hundred pages with ten stacks and ten rows', 'Bars for the number of divisors up to 100, with the average and the logarithm',
+                'Three pieces of equal area under the curve 1/t', 'The steps 1/n below the curve, and moved by one above it', 'The 979 pairs of strangers in a square of side 40', 'The steps of the tale']),
+    'vi': dict(
+        page='trang 12', box='500 con dấu', divisor='ước', pages='trang', row='tổng', col='cột: ước d', high='độ cao e', product='d · e = 10',
+        stacks='3 chồng: 18', rows='3 hàng: 18', corner='góc: 9', ten='10 chồng: 291', tenrows='10 hàng: 291', hundred='góc: 100', sum='2 · 291 − 100 = 482',
+        bars='số ước của n', mean='trung bình đến n', logn='log n', area='diện tích', place='vị trí t', height='độ cao 1/t', under='dưới đường cong', over='che đường cong',
+        a='n', b='k', road=[('Một hộp mực', 'đủ cho 100 trang không?'), ('Hỏi các ước', '10 + 5 + 3 + 2 + 2 + 5'), ('Gập đôi tờ giấy', '2 · 291 − 100 = 482'), ('Trang trung bình', '4,82 con dấu'),
+                            ('Diện tích dưới 1/t', 'log x, lệch chưa đến 1'), ('Các cặp số lạ nhau', '979 trong 1600')],
+        titles=['Trang 12 với sáu con dấu, và hộp mực có hình bạch tuộc trên nắp', 'Bảng mười trang và mười ước, mỗi bội một con dấu', 'Mười chồng con dấu dưới đường hyperbol, trên mỗi con dấu có số trang',
+                'Mười chồng cùng nếp gập, ba chồng, ba hàng và ô vuông ở góc', 'Cả 482 con dấu của một trăm trang với mười chồng và mười hàng', 'Các cột ghi số ước đến 100, cùng số trung bình và lôgarit',
+                'Ba mảnh cùng diện tích dưới đường cong 1/t', 'Các bậc 1/n nằm dưới đường cong, và khi dời một ô thì che đường cong', 'Các cặp số nguyên tố cùng nhau trong ô vuông cạnh 40', 'Các chặng của câu chuyện']),
+}
 
 
-def table(x, y, w, h=34):
-    """A table from the side; (x, y) is the middle of its top."""
-    return f'<path d="M{x-w/2+14} {y+6} V{y+h} M{x+w/2-14} {y+6} V{y+h}" stroke="#8a6a45" stroke-width="7"/><rect x="{x-w/2}" y="{y}" width="{w}" height="9" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>'
+def stamp(s, x, y, v, r=15):
+    s.dot(x, y, {1: BLUE, -1: ORANGE, 0: '#a8a8a8'}[v], r)
+    if v:
+        s.line(x - r * .5, y, x + r * .5, y, '#fff', r / 5)
+    if v == 1:
+        s.line(x, y - r * .5, x, y + r * .5, '#fff', r / 5)
 
 
-TILE = ('#cdb992', '#b9a277')
+def box(t, num):
+    s = Sheet(700, 270)
+    s.rect(0, 222, 700, 48, '#c99a68')
+    s.path('M60 34q150 -26 290 0v184q-140 -22 -290 0z', '#fffaf0', INK, 2)
+    s.text(205, 58, t['page'], GREY, size=15)
+    for i, (d, v) in enumerate(((1, 1), (2, -1), (3, -1), (4, 0), (6, 1), (12, 0))):
+        x, y = 115 + 90 * (i % 3), 94 + 66 * (i // 3)
+        stamp(s, x, y, v, 19)
+        s.text(x, y + 38, d, bold=True, size=15)
+    s.rect(420, 124, 210, 104, '#e9e2f0', INK, 2, r=5)
+    s.rect(410, 100, 230, 30, PURPLE, INK, 2, r=5)
+    s.text(525, 121, t['box'], '#fff', bold=True)
+    s.path('M500 184q0 -34 25 -34t25 34z', PURPLE, INK, 1.5)
+    for k in range(6):
+        x = 494 + 12.4 * k
+        s.path(f'M{x} 184q{-8 + 3.2 * k} 14 {-4 + 1.6 * k} 24', stroke=PURPLE, width=5)
+    for x in (516, 534):
+        s.dot(x, 170, '#fff', 4.5)
+        s.dot(x, 170, INK, 2)
+    s.path('M516 178q9 5 18 0', stroke='#fff', width=1.8)
+    return s
 
 
-def tiles(x0, y0, u, n, m=None):
-    """The floor of the hall: n columns and m rows of tiles."""
-    m = m or n
-    g = f'<rect x="{x0}" y="{y0}" width="{n*u}" height="{m*u}" fill="{TILE[0]}"/>'
-    g += f'<path d="{"".join(f"M{x0+i*u} {y0+j*u}h{u}v{u}h-{u}z" for j in range(m) for i in range(j % 2, n, 2))}" fill="{TILE[1]}"/>'
-    return g+f'<rect x="{x0}" y="{y0}" width="{n*u}" height="{m*u}" fill="none" stroke="{INK}" stroke-width="1.6"/>'
+def table(t, num):
+    s = Sheet(700, 372)
+    x0, y0, a = 200, 54, 28
+    s.text(x0 + 5 * a, 20, t['divisor'], bold=True, size=15)
+    s.text(x0 - 40, y0 - 9, t['pages'], bold=True, size=15)
+    s.text(x0 + 10.9 * a, y0 - 9, t['row'], bold=True, size=15)
+    for i in range(1, 11):
+        s.text(x0 + (i - .5) * a, y0 - 9, i, GREY, size=15)
+        s.text(x0 - 14, y0 + i * a - 9, i, GREY, 'end', 15)
+        s.text(x0 + 10.9 * a, y0 + i * a - 9, TAU[i], bold=True, size=15)
+        s.text(x0 + (i - .5) * a, y0 + 10 * a + 22, 10 // i, bold=True, size=15)
+        for d in range(1, 11):
+            s.rect(x0 + (d - 1) * a, y0 + (i - 1) * a, a, a, '#fff', '#d9d4c8', 1)
+            if i % d == 0:
+                s.dot(x0 + (d - .5) * a, y0 + (i - .5) * a, PURPLE, 9)
+    s.text(x0 - 14, y0 + 10 * a + 22, t['row'], bold=True, at='end', size=15)
+    s.text(x0 + 10.9 * a, y0 + 10 * a + 22, 27, PURPLE, bold=True, size=19)
+    return s
 
 
-def lump(x, y, u, c='#fffdf6', w=1.1):
-    return f'<rect x="{x+u*.14:.1f}" y="{y+u*.14:.1f}" width="{u*.72:.1f}" height="{u*.72:.1f}" rx="{u*.12:.1f}" fill="{c}" stroke="{INK}" stroke-width="{w}"/>'
+def stacks(s, x0, y0, a, paint, labels=True):
+    for d in range(1, 11):
+        s.text(x0 + (d - .5) * a, y0 + 19, d, GREY, size=14)
+        s.text(x0 - 10, y0 - (d - .5) * a + 5, d, GREY, 'end', 14)
+        for e in range(1, 10 // d + 1):
+            s.rect(x0 + (d - 1) * a + 1, y0 - e * a + 1, a - 2, a - 2, paint(d, e), INK, .8, r=5)
+            if labels:
+                s.text(x0 + (d - .5) * a, y0 - (e - .5) * a + 5, d * e, '#fff', size=14, bold=True)
 
 
-def knock():
-    u = 11.4; b = [f'<rect width="760" height="440" fill="{WALL}"/>', tiles(30, 48, u, 30), tiles(398, 48, u, 30)]
-    for d in range(1, 31):
-        for k in range(1, 30//d+1):
-            b.append(lump(30+(d*k-1)*u, 48+(d-1)*u, u))
-            if (d, k) != (4, 7): b.append(lump(398+(k-1)*u, 48+(d-1)*u, u))
-    for i in (1, 10, 20, 30):
-        for x0 in (30, 398): b.append(text(x0+(i-.5)*u, 40, i, 16, INK, 'middle', 'font-weight="700"'))
-    for i in (1, 2, 3, 4, 5, 10, 15, 20, 30): b.append(text(24, 48+(i-.5)*u+4.5, i, 12.5, INK, 'end', 'font-weight="700"'))
-    b.append(arrow(375, 219, 394, 219, RED, 3))
-    save('1-knock.svg', 760, 440, b, 'Two square floors of 30 by 30 tiles. On the left row 1 has a lump of sugar on every tile, row 2 on every second tile, row 3 on every third. On the right the lumps of each row are pushed to the left and make a staircase.')
+def hyperbola(t, num):
+    s = Sheet(700, 372)
+    x0, y0, a = 190, 316, 29
+    stacks(s, x0, y0, a, lambda d, e: PURPLE)
+    s.curve([(x0 + a * u / 20, y0 - a * 200 / u) for u in range(20, 216, 4)], ORANGE, 2.5)
+    s.text(x0 + 5 * a, y0 + 44, t['col'], size=15, bold=True)
+    s.text(x0 - 36, y0 - 5 * a, t['high'], size=15, bold=True, at='end')
+    s.text(x0 + 5.2 * a, y0 - 4.6 * a, t['product'], '#a85a00', 'start', 16, True)
+    return s
 
 
-def mirror():
-    u = 12.4; x0, y0 = 196, 30
-    b = [f'<rect width="760" height="430" fill="{WALL}"/>', tiles(x0, y0, u, 30)]
-    for d in range(1, 31):
-        for k in range(1, 30//d+1):
-            if (d, k) != (4, 7): b.append(lump(x0+(k-1)*u, y0+(d-1)*u, u, '#ffd76a' if (d, k) == (7, 4) else '#fffdf6'))
-    b.append(f'<path d="M{x0} {y0} L{x0+13*u} {y0+13*u}" stroke="{RED}" stroke-width="2.6" stroke-dasharray="8 6"/>')
-    b.append(f'<rect x="{x0+6*u-1}" y="{y0+3*u-1}" width="{u+2}" height="{u+2}" rx="2" fill="none" stroke="{RED}" stroke-width="3"/>')
-    b.append(f'<path d="M{x0+4.4*u} {y0+6*u-2} L{x0+6*u-2} {y0+4.4*u}" stroke="{RED}" stroke-width="2"/>')
-    b.append(person('oliver', 96, 402, 1.5, 1, 24)+person('alice', 664, 330, 1.36, -1, -20))
-    b.append(table(660, 330, 170, 62)+cat(630, 404, 1.0, look=1)+lump(684, 384, 20, w=1.5))
-    save('2-mirror.svg', 760, 430, b, 'The staircase of sugar with a dashed fold from the corner. In row 7 the fourth lump is gold. Its partner, the seventh in row 4, is an empty tile. Oliver stands at the left, Alice stands on a bench at the right, and under it sits Euclid beside a lump of sugar.')
+def fold(t, num):
+    s = Sheet(700, 356)
+    x0, y0, a = 190, 316, 29
+    stacks(s, x0, y0, a, lambda d, e: INK if d < 4 and e < 4 else BLUE if d < 4 else ORANGE)
+    s.line(x0 + 3 * a, y0 - 3 * a, x0 + 8.6 * a, y0 - 8.6 * a, GREY, 2, '7 5')
+    s.text(x0 + 3.6 * a, y0 - 8.9 * a, t['stacks'], '#1f4f8f', 'start', 16, True)
+    s.text(x0 + 6.7 * a, y0 - 2.2 * a, t['rows'], '#a85a00', 'start', 16, True)
+    s.text(x0 + 6.7 * a, y0 - 4.2 * a, t['corner'], INK, 'start', 16, True)
+    s.text(x0 + 10.6 * a, y0 - 6.4 * a, '2 · 18 − 9 = 27', INK, 'start', 17, True)
+    return s
 
 
-def corner():
-    u = 12.4; x0, y0 = 72, 42
-    b = [f'<rect width="760" height="436" fill="{WALL}"/>', tiles(x0, y0, u, 30)]
-    for d in range(1, 31):
-        for k in range(1, 30//d+1):
-            b.append(lump(x0+(k-1)*u, y0+(d-1)*u, u, '#9cc493' if d < 6 and k < 6 else '#9db9d9' if d < 6 else '#ffd76a'))
-    b.append(f'<rect x="{x0}" y="{y0}" width="{5*u}" height="{5*u}" fill="none" stroke="{RED}" stroke-width="3.4"/>')
-    for i, v in enumerate((30, 15, 10, 7, 6)): b.append(text(x0-8, y0+(i+.5)*u+4.5, v, 13, BLUE, 'end', 'font-weight="700"'))
-    for i, (c, s, v) in enumerate((('#9db9d9', '', 68), ('#ffd76a', '+', 68), ('#9cc493', '−', 25))):
-        y = 104+i*70
-        b.append(text(528, y+13, s, 34, INK, 'middle', 'font-weight="700"')+lump(560, y-24, 48, c, 2)+text(700, y+13, v, 38, INK, 'end', 'font-weight="700"'))
-    b.append(f'<path d="M508 288 H716" stroke="{INK}" stroke-width="2.8"/>'+text(700, 340, 111, 44, INK, 'end', 'font-weight="700"'))
-    save('3-corner.svg', 760, 436, b, 'The staircase for 30. The first five rows are blue, the first five columns gold, and the square of five by five in the corner is green. Beside it stands 68 plus 68 minus 25 is 111.')
+def big(t, num):
+    s = Sheet(700, 372)
+    x0, y0, a = 170, 352, 3.4
+    for d in range(1, 101):
+        for e in range(1, 100 // d + 1):
+            s.rect(round(x0 + (d - 1) * a, 1), round(y0 - e * a, 1), 2.6, 2.6, INK if d < 11 and e < 11 else BLUE if d < 11 else ORANGE)
+    s.line(x0 + 11 * a, y0 - 11 * a, x0 + 70 * a, y0 - 70 * a, GREY, 1.8, '7 5')
+    s.text(x0 + 16 * a, y0 - 90 * a, t['ten'], '#1f4f8f', 'start', 16, True)
+    s.text(x0 + 62 * a, y0 - 7 * a, t['tenrows'], '#a85a00', 'start', 16, True)
+    s.text(x0 + 24 * a, y0 - 16 * a, t['hundred'], INK, 'start', 16, True)
+    s.text(x0 + 72 * a, y0 - 44 * a, t['sum'], INK, 'start', 18, True)
+    return s
 
 
-def signed():
-    b = ['<rect width="760" height="420" fill="#d8ccb2"/>', tiles(0, 340, 20, 38, 4)]
-    b.append(f'<circle cx="250" cy="120" r="150" fill="#fff3cf" opacity=".75"/><path d="M250 0 V74" stroke="{INK}" stroke-width="2.4"/><path d="M216 104 Q250 50 284 104 Z" fill="#55705f" stroke="{INK}" stroke-width="1.6"/><circle cx="250" cy="108" r="11" fill="#ffd76a" stroke="{INK}" stroke-width="1.2"/>')
-    b.append(f'<circle cx="430" cy="82" r="42" fill="{PAPER}" stroke="{WOOD}" stroke-width="6"/><path d="M430 82 L411 102 M430 82 L413 49" stroke="{INK}" stroke-width="4" stroke-linecap="round"/><circle cx="430" cy="82" r="3.4" fill="{INK}"/>')
-    b.append(table(250, 254, 250, 96)+registrar(112, 404, 1.36, 1, 42))
-    b.append(f'<path d="M184 250 L200 206 H282 L272 250 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>'+text(233, 236, 482, 25, INK, 'middle', 'font-weight="700"'))
-    b.append(f'<path d="M318 254 V222 Q318 214 328 212 V196 H354 V212 Q364 214 364 222 V254 Z" fill="#27344f" stroke="{INK}" stroke-width="2"/><rect x="324" y="184" width="34" height="13" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/><rect x="322" y="226" width="38" height="20" fill="{PAPER}"/>'+text(341, 242, 500, 16, INK, 'middle', 'font-weight="700"'))
-    b.append(person('alice', 440, 400, 1.3, -1, 20)+person('oliver', 526, 404, 1.36, -1, -20))
-    b.append(folk(664, 408, 78, '#5d8a8a', '#8a5a2b', 1.5, -1, -24, 'skirt plait'))
-    b.append(f'<path d="M578 372 Q580 404 604 404 Q628 404 630 372 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>'+''.join(lump(x, y, 15) for x, y in ((582, 358), (596, 354), (610, 358), (590, 346), (603, 343))))
-    b.append(''.join(lump(x, y, 15) for x, y in ((714, 384), (736, 394), (552, 398))))
-    save('4-signed.svg', 760, 420, b, 'The clock shows five to eight. On the table lie a sheet with 482 and a bottle of ink with 500. The registrar, Alice and Oliver stand around it, and the tea girl collects lumps of sugar in a bowl.')
+def calm(t, num):
+    s = Sheet(700, 330)
+    x0, y0, w, h = 60, 282, 5.9, 20
+    for k in range(0, 13, 2):
+        s.line(x0, y0 - k * h, x0 + 100 * w, y0 - k * h, '#e6e1d5', 1)
+        s.text(x0 - 8, y0 - k * h + 5, k, GREY, 'end', 14)
+    for n in range(1, 101):
+        s.rect(round(x0 + (n - 1) * w + .7, 1), y0 - TAU[n] * h, w - 1.4, TAU[n] * h, '#cbb8dc')
+    for n in range(0, 101, 10):
+        s.text(x0 + (n - .5) * w if n else x0 + w / 2, y0 + 18, n or 1, GREY, size=14)
+    s.curve([(x0 + (n - .5) * w, y0 - log(n) * h) for n in range(1, 101)], ORANGE, 2.2)
+    s.curve([(x0 + (n - .5) * w, y0 - sum(TAU[1:n + 1]) / n * h) for n in range(1, 101)], INK, 3)
+    s.rect(120, 304, 14, 14, '#cbb8dc')
+    s.text(140, 316, t['bars'], at='start', size=15)
+    s.line(290, 311, 316, 311, INK, 3.4)
+    s.text(322, 316, t['mean'], at='start', size=15)
+    s.line(500, 311, 526, 311, ORANGE, 2.4)
+    s.text(532, 316, t['logn'], at='start', size=15)
+    return s
 
 
-def still():
-    u = 11; x0, y0 = 26, 16
-    b = [f'<rect width="360" height="250" fill="{WALL}"/>', tiles(x0, y0, u, 20)]
-    for d in range(1, 21):
-        for k in range(1, 20//d+1): b.append(lump(x0+(k-1)*u, y0+(d-1)*u, u, '#9cc493' if d < 5 and k < 5 else '#9db9d9' if d < 5 else '#ffd76a', .8))
-    b.append(f'<rect x="{x0}" y="{y0}" width="{4*u}" height="{4*u}" fill="none" stroke="{RED}" stroke-width="2.4"/>')
-    for i, t in enumerate(('41', '+ 41', '− 16')): b.append(text(338, 76+i*34, t, 23, INK, 'end', 'font-weight="700"'))
-    b.append(f'<path d="M268 156 H342" stroke="{INK}" stroke-width="2"/>'+text(338, 190, 66, 28, INK, 'end', 'font-weight="700"'))
-    save('play-still.svg', 360, 250, b, 'A staircase of sugar for 20 doors. Four rows and four columns are coloured, the square in the corner is marked, and beside it stands 41 plus 41 minus 16 is 66.')
+def under(s, x0, y0, w, h, start, stop, colour, opacity):
+    points = [(x0 + (start + (stop - start) * i / 30) * w, y0 - h / (start + (stop - start) * i / 30)) for i in range(31)]
+    s.poly([(x0 + start * w, y0), *points, (x0 + stop * w, y0)], colour, colour, 1.5, opacity)
 
 
-knock()
-mirror()
-corner()
-signed()
-still()
+def areas(t, num):
+    s = Sheet(700, 290)
+    x0, y0, w, h = 20, 240, 76, 200
+    for a, b, c in ((1, 2, BLUE), (2, 4, ORANGE), (4, 8, GREEN)):
+        under(s, x0, y0, w, h, a, b, c, .35)
+        s.text(x0 + (a * b) ** .5 * w if a < 4 else x0 + 5.8 * w, y0 - 14, num(.69), bold=True, size=16)
+    s.line(x0, y0, x0 + 8.6 * w, y0, INK, 1.5)
+    s.curve([(x0 + k / 20 * w, y0 - h * 20 / k) for k in range(18, 171)], INK, 2.6)
+    for k in range(1, 9):
+        s.line(x0 + k * w, y0, x0 + k * w, y0 + 5, INK, 1.2)
+        s.text(x0 + k * w, y0 + 22, k, GREY, size=15)
+    s.text(x0 + 8.5 * w, y0 + 44, t['place'], size=15, at='end')
+    s.text(x0 + 2.4 * w, y0 - .62 * h, t['height'], size=15, at='start')
+    return s
+
+
+def steps(t, num):
+    s = Sheet(700, 268)
+    w, h, y0 = 44, 170, 206
+    for side, x0 in ((0, 10), (1, 352)):
+        for n in range(1, 7):
+            x = x0 + (n - 1 + side) * w
+            s.rect(x, y0 - h / n, w, h / n, BLUE if side or n > 1 else ORANGE, INK, 1.2, opacity=.35)
+            s.text(x + w / 2, y0 - 8, '1' if n == 1 else f'1/{n}', size=14, bold=True)
+        s.curve([(x0 + k / 20 * w, y0 - h * 20 / k) for k in range(18, 141)], INK, 2.8)
+        s.line(x0, y0, x0 + 7.2 * w, y0, INK, 1.5)
+        for k in range(8):
+            s.text(x0 + k * w, y0 + 20, k, GREY, size=14)
+        s.text(x0 + 3.6 * w, y0 + 48, t['over' if side else 'under'], bold=True, size=16)
+    return s
+
+
+def pairs(t, num):
+    s = Sheet(700, 396)
+    x0, y0, a = 176, 364, 8.6
+    s.rect(x0, y0 - 40 * a, 40 * a, 40 * a, '#fffaf0', GREY, 1)
+    for x, y in coprime(40):
+        s.rect(round(x0 + (x - 1) * a + 1.3, 1), round(y0 - y * a + 1.3, 1), 6, 6, BLUE if y <= x else ORANGE)
+    s.line(x0, y0, x0 + 40 * a, y0 - 40 * a, INK, 1.2)
+    for k in (1, 10, 20, 30, 40):
+        s.text(x0 + (k - .5) * a, y0 + 18, k, GREY, size=14)
+        s.text(x0 - 8, y0 - (k - .5) * a + 5, k, GREY, 'end', 14)
+    s.text(x0 + 20 * a + 40, y0 + 22, t['a'], bold=True, size=16)
+    s.text(x0 - 34, y0 - 20 * a - 26, t['b'], bold=True, size=16)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((box, table, hyperbola, fold, big, calm, areas, steps, pairs, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

@@ -1,228 +1,191 @@
 ---
 title: How Many Divisors on an Average Day
+form: 2
+quote: "I came full. Nobody has asked me how I felt after page 60."
+by: "A box of purple ink"
 ---
 
-::: sofar
-**The story so far.** Alice has the own amount of 12 at last. It is 4,020, and the registrar has checked it twice. But on the paper only a line counts that is copied from a book on the shelf. So the lost book must be written again, all hundred pages, from the red book and the book of plus, minus and nothing. For this there is one bottle of ink, the last one until the first of the month. It is enough for five hundred lines.
+Purple ink is sold in boxes, and one box is good for five hundred stamps. So it says on the lid, next to a picture of an octopus who has been asked to smile. The ink man had put one box on the counter and wished to know if the registrar wanted a second. He could wait, he said, until his horse had eaten the geraniums.
+
+That gave them about ten minutes. The registrar wants to write one of the books again, a hundred pages. On page $n$ each divisor of $n$ leaves one stamp, plus or minus or nothing. Page 12 has the divisors 1, 2, 3, 4, 6 and 12, so it takes six stamps. Is one box enough for the hundred pages?
+
+![Figure 1. Page 12 takes six stamps out of the box, one for each divisor.](figs/01-en.svg)
+
+Oliver began at page 1, as anybody would. One stamp, two, two, three, two, four, two, four, three, four. The numbers go up and down like a bad staircase, and before one can add the next, one has to find all the divisors of the page. At page 17 he had 52 stamps, and his chin was on the squared paper. At page 18 he was asleep.
+
+## Ask the divisors
+
+Alice did not wake him. She took a smaller book, with ten pages, and tried it from the other end. Oliver had asked each page how many divisors come to it. One can also ask each divisor to how many pages it goes.
+
+| Divisor | Its pages | Stamps |
+|---:|:---|---:|
+| 1 | all of them | 10 |
+| 2 | 2, 4, 6, 8, 10 | 5 |
+| 3 | 3, 6, 9 | 3 |
+| 4 | 4, 8 | 2 |
+| 5 | 5, 10 | 2 |
+| 6, 7, 8, 9, 10 | each only its own | 5 |
+
+Together these are 27 stamps, and Oliver's first ten pages, $1+2+2+3+2+4+2+4+3+4$, are 27 as well. It has to be so. They are the same stamps, and only the order in which one looks at them is different.
+
+![Figure 2. The stamps for ten pages. Counted row by row or column by column, there are 27.](figs/02-en.svg)
+
+For a hundred pages the 1 needs 100 stamps and the 2 needs 50. The 3 goes to the pages 3, 6, 9 and so on up to 99, and that makes 33. One divides 100 by the divisor and forgets the remainder. There is a sign for this forgetting, two brackets with their upper corners cut off: $\lfloor100/3\rfloor=33$. If $D(x)$ is the number of stamps for $x$ pages, then
+
+$$D(x)=\left\lfloor\frac x1\right\rfloor+\left\lfloor\frac x2\right\rfloor+\left\lfloor\frac x3\right\rfloor+\dots+\left\lfloor\frac xx\right\rfloor$$
+
+What has been gained? To find the divisors of a number is work, and to divide by 3 is not. A computer fills the book of the first counter in this way too. It does not ask a million numbers for their divisors. It takes the 2 and walks along every second number with a pencil, then it takes the 3 and walks along every third.
+
+## The sheet that folded itself
+
+There are still a hundred divisions to do, and most of them are dull. From 51 on every divisor comes only once. Alice made a stack of stamps for each divisor and set the stacks next to each other on squared paper, the 1 on the left. In the stack of the 3, the stamps belong to the pages 3, 6 and 9 from the bottom up. So the stamp in column 3 at height 2 lies on page $3\cdot2=6$. In general the stamp in column $d$ at height $e$ lies on page $d\cdot e$.
+
+![Figure 3. The same 27 stamps as stacks. The number on a stamp is its page, column times height. No page is larger than 10, so all stamps lie under the curve where column times height is 10.](figs/03-en.svg)
+
+On the big sheet, the one for a hundred pages, Oliver was sleeping. The ink was not dry yet. Now he turned over and pulled a corner of the paper with him, as one does with a blanket, and the sheet folded from corner to corner. It printed itself on itself. When he woke up and unfolded it, not one stamp had landed on an empty square.
+
+"It is the same on both sides," said Oliver, who believed that he had dreamed it.
+
+But he was right. The stamp in column 3 at height 2 lies on page 6. Its mirror image, in column 2 at height 3, lies on page 6 too, because $3\cdot2=2\cdot3$. So wherever there is a stamp, there is one at the mirror place. Then it is enough to count one side, if one is careful in the corner.
+
+With ten pages one sees all of it. The first three stacks have $10+5+3=18$ stamps. The three lowest rows are their mirror image and have 18 too. Has any stamp been forgotten? It would have to lie in column 4 or later and at height 4 or higher, so on page 16 at least, and the book ends at 10. But the corner square of $3\cdot3$ stamps lies in the stacks and also in the rows. It has been counted twice, so 9 must go away once:
+
+$$2\cdot18-9=27$$
+
+![Figure 4. Three stacks and three rows. The corner square belongs to both.](figs/04-en.svg)
+
+For a hundred pages the corner is $10\cdot10$, because $11\cdot11=121$ is already too much. The first ten stacks are quickly done:
+
+$$100+50+33+25+20+16+14+12+11+10=291$$
+
+And $2\cdot291-100=482$. One box is enough, and 18 stamps are left in it. The ink man took this well.
+
+![Figure 5. All 482 stamps for a hundred pages. Ten stacks, ten rows, one corner of a hundred.](figs/05-en.svg)
+
+This way of counting is called the **hyperbola method**, because the curve over the stamps is a hyperbola. For a million pages one needs a thousand divisions with it, and not a million. The clerk of the first counter, who has a small child at home, made a song of it.
+
+::: {.verse}
+**Lullaby for a Boy Who Counts**
+
+| The One is stamped on every page,
+|     The Two on every second,
+| The Three on every third, until
+|     The Hundred, once, is reckoned.
+|
+| The stacks grow low, the stacks grow thin,
+|     From fifty-one they're lonely:
+| One stamp, one stamp, one stamp, one stamp,
+|     And each of them one only.
+|
+| So sleep, my boy, and fold the sheet,
+|     The left side on the right one,
+| And what was long and dull to count
+|     Becomes a short and light one.
 :::
 
-"Is that much?" asked Oliver.
+## An average page
 
-Nobody answered. The bottle was as big as an egg.
+If one shares 482 stamps among a hundred pages, each page gets 4.82. No page has 4.82 stamps, but for buying ink it is the right number. It is the **average**.
 
-"How many lines does one page need?" asked the professor.
+And what about thicker books? The registrar owns some with a thousand pages. Oliver looked at the fullest page each time. Among the first ten pages it has 4 stamps, among the first hundred 12, among the first thousand 32. So it doubles or triples, and he expected the same from the average. He was going to order ink for many years.
 
-Alice thought of page 12. She had needed one line for each number that goes into 12: plus 4,096, minus 64, minus 16, nothing, plus 4, nothing. "Six," she said. "The nothings too. Otherwise nobody can see that we've thought of them."
+| Pages $x$ | Fullest page | All stamps $D(x)$ | Average |
+|---:|---:|---:|---:|
+| 10 | 4 | 27 | 2.70 |
+| 100 | 12 | 482 | 4.82 |
+| 1000 | 32 | 7069 | 7.07 |
+| 10 000 | 64 | 93 668 | 9.37 |
+| 100 000 | 128 | 1 166 750 | 11.67 |
+| 1 000 000 | 240 | 13 970 034 | 13.97 |
 
-"That is right," whispered the registrar. She thought the more of Alice for it.
+The average does not double. Each time the book gets ten times as thick, about 2.3 is added, and that is all. The fullest page is the one where many divisors happen to meet, and it speaks only for itself. The average also asks the quiet pages. Among the first hundred there are 25 primes, and each of them takes two stamps and says thank you.
 
-"And my twelve is one of the small ones," said Alice. "The big ones up at the back surely have more. If each of them needs twelve, then..." She had it at once, and she would rather not have had it. "1,200 lines."
+![Figure 6. The stamps on the pages 1 to 100, and the average up to each page. The bars jump, the line hardly moves.](figs/06-en.svg)
 
-They looked at the egg.
+## Where the 2.3 comes from
 
-"I'll tell you how it is in this house," whispered the registrar. "Whoever opens a bottle must write the book to the end. We don't keep half books. If the ink isn't enough, the bottle is empty, there's no book, and I can't write a single form until the first of the month." She laid the key of the archive beside it. "At eight I lock up. By then you tell me whether you open it."
+Ask the divisors again. The 1 brings one stamp to each page. The 2 brings a stamp to every second page, so on average half a stamp. The 3 brings a third of a stamp. Together that makes
 
-## Alice asks everybody
+$$1+\frac12+\frac13+\frac14+\dots+\frac1x$$
 
-Alice did not trust her own guess. She sat down on the floor of the big hall with a pencil, and she asked the pages one after the other, as one does it properly. Who goes into 1? One line. Into 2? Two. Into 3? Two. Into 4? Three. When she had reached page 12, she had thirty-five lines. When she had reached page 20, she had sixty-six, and the clock said seven.
+This is a little too much, because the remainders have been forgotten. But each divisor loses less than one stamp in this way. There are $x$ divisors and $x$ pages, so the loss is less than one stamp for each page. For a hundred pages the sum is 5.19, and the true average is 4.82.
 
-"Page 24," she murmured. "One, two, three, four, six, eight..."
+How large is such a sum? Alice drew the numbers as steps, each one wide, and laid a curve along them. At the place $t$ the curve has the height $1/t$. Then she looked at the area under the curve, and first at the piece from 1 to 2. Pull this piece to double width and press it to half its height. The area stays the same. And what comes out is just the piece from 2 to 4, because at a place twice as far away the curve is half as high. The same works from 4 to 8, and so on.
 
-Oliver watched her for a while. He would have liked to help, but he knew himself. In the hall it had grown dark except for one lamp. The floor was laid with square tiles, hundreds of them, black and white. And on the lowest step stood the tea girl's sugar bowl, a big one, because an office drinks a lot of tea.
+![Figure 7. Three pieces under the curve. Each is twice as wide as the one before and half as high. All three have the same area, about 0.69.](figs/07-en.svg)
 
-"May I have that?" he asked.
+So each time the book gets twice as thick, the same area is added, about 0.69. Each time it gets ten times as thick, the area that is added is always the one from 1 to 10, and this is 2.30. There it is.
 
-"If you put it back," said the tea girl.
+The area under the curve from 1 to $x$ is the **natural logarithm** of $x$, for short $\log x$. We know it from the sixth counter as the measure that turns multiplying into adding, and now one can see it do so. Multiply the pages by ten, and 2.30 is added.
 
-## Oliver asks the others
+It remains to compare the steps with the curve. The first step has the area 1. All the later ones fit under the curve, so the sum is at most $1+\log x$. And if one moves each step to the right by its own width, the steps stick out above the curve, so the sum is larger than $\log x$.
 
-"You ask each door who has knocked on it," said Oliver. "I'll do it the other way round. I'll send them off."
+![Figure 8. Left: from the second step on, the steps fit under the curve. Right: moved by one, they cover it.](figs/08-en.svg)
 
-He took one row of tiles, thirty of them, and said that these were the doors 1 to 30. For a hundred there was not enough hall. "First comes the 1. She knocks *everywhere*." He put a lump of sugar on each tile. Thirty lumps. "Now comes the 2." He took the row below. "She leaves one out each time. Second door, fourth door, sixth door. That's fifteen. I don't have to try that. It's half!" The 3 knocked at each third door, and that made ten. The 4 made seven, and then there were two doors left where she did not knock any more.
+The sum is above $\log x$ by at most 1, and the true average is below the sum by less than 1. So the average number of divisors of the numbers up to $x$ differs from $\log x$ by less than 1, for each $x$. For a million the logarithm is 13.82, and the average is 13.97. That is also why the computer with its pencil is so quick: for a million numbers it makes only about 14 marks for each.
 
-"And the 16?" asked the tea girl.
+With the folded sheet one can find $D(x)$ much more exactly, since only few stacks are left at which a remainder is lost. How exact it can get is not known to this day. More about it is at the end.
 
-"Knocks once, on her own door. And then she goes home. From there on they all do that."
+## All the lamps together
 
-The tea girl laughed. She hopped along the row on one leg and sang something to it that one sings in this land when playing hopscotch.
+The clerk of the third counter had listened, and now she wanted to know it for her lamps. For the visitors 1 to 10 the lamps of the strangers are $1,1,2,2,4,2,6,4,6,4$, and that is 32 in all. Is there a picture for this as well?
 
-::: verse
-| One knocks here at every door,
-| two leaves one out, three leaves more.
-| Twenty-nine knocks once, and then
-| puts his hat back on again.
-:::
+Alice took a square of ten by ten. In column $n$ she put a dot at each height $k$ that has no common divisor with $n$ apart from 1. A dot is a pair of strangers. In the lower half, up to the diagonal, column $n$ has just the lamps of $n$, so there are 32 dots. The upper half is the mirror image, because 3 and 8 are strangers just as 8 and 3 are. On the diagonal itself there is only the pair 1 and 1. It has been counted twice, so there are $2\cdot32-1=63$ dots in the hundred squares.
 
-It looked untidy, though. The 1 had a full row, but in the others there were holes everywhere. "They don't have to stand in front of their doors any more," said Oliver. "They've been counted." So he pushed each row to the left until the lumps lay side by side. He had to do it fast, because it was late. The rows got shorter and shorter. From the sixteenth on there were only single lumps, all the way down.
+![Figure 9. The pairs of strangers up to 40. There are 979 dots in 1600 squares.](figs/09-en.svg)
 
-![Figure 1. The doors 1 to 30 on the floor of the hall. On the left each number stands where it knocked. On the right Oliver has pushed the rows together.](figs/1-knock.svg)
+With side 10, that is 63 per cent. With side 40 it is 61.2, and with side 100 it is 60.9. It looks as if this number wanted to come to rest somewhere.
 
-He had a staircase of sugar. He counted it.
+## The road so far
 
-"A hundred and ten," he said.
+![Figure 10. From one box of ink to all pairs of strangers.](figs/10-en.svg)
 
-"A hundred and eleven," said Alice from the floor. She had just reached page 30. "I've checked it."
-
-## Whose row is it?
-
-"Then you've counted one too many," said Oliver.
-
-"Or you one too few." Alice got up. Her knees hurt. She went to the sugar staircase, but he stood in the way, and so she climbed on the bench and looked at it from the other side. "So this here is the row of the 1," she said. "Thirty. Then the row of the 2, fifteen, and then ten."
-
-"No, *this* is the row of the 1." Oliver showed her. "Yours go down. Those are columns."
-
-"With me they're rows. Thirty, fifteen, ten!"
-
-"With *me* it's thirty, fifteen, ten!"
-
-They looked at each other, and then at the sugar. The professor lowered his newspaper by a hand's breadth.
-
-"It's its own mirror," said Oliver. "It doesn't matter where you stand!"
-
-"Why, though?" said Alice. But she knew it while she asked. "The buttons! On the waistcoat the 2 always does up with the 180. If the 4 has knocked and it's his seventh knock, then the door is the 28. And with the 7 it's the *fourth* knock, on the same door. Each lump has a partner on the other side."
-
-"Then I know who's right," said Oliver slowly. "Each one has a partner, except those who stand on the fold. One times one, two times two, three, four, five. Those are five. Everybody else comes in twos. Two and two and two, and five more. That can *never* be a hundred and ten. It has to be odd!"
-
-"So one is missing."
-
-"And its partner is standing there alone! Say yours, and I'll say mine."
-
-"Thirty," said Alice from above. "Thirty," said Oliver from the side. "Fifteen." "Fifteen." "Ten." "Ten."
-
-"Seven," said Alice.
-
-"Six," said Oliver.
-
-His fourth row was one short. The 4 had knocked for the seventh time, and nobody had written it down.
-
-They found the lump under the bench. Euclid lay beside it and looked as if he had never seen sugar in his life.
-
-![Figure 2. Oliver's staircase of sugar with the fold. One lump in the seventh row has lost its partner.](figs/2-mirror.svg)
-
-::: {.play #sugar-floor}
-![](figs/play-still.svg)
-
-**The sugar staircase.** Choose how many doors there are. Then count the rows one by one, and look how much you still have to count. With the mirror you get as many again for nothing, but some lumps are then counted twice. How few rows do you need until nothing is left over? On paper, draw the staircase for 20 on squared paper and fold it along the line from the corner.
-:::
-
-## Ten divisions
-
-It was twenty past seven.
-
-"For the hundred I haven't got enough sugar," said Oliver.
-
-"You don't need any," said Alice. "If it's its own mirror, you only have to count *half*."
-
-He tried it on the thirty first, because there they knew the answer. He counted the first five rows. Thirty, fifteen, ten, seven, six. That was sixty-eight. The first five columns were sixty-eight as well, and he did not have to look. "A hundred and thirty-six," he said. "That's too much."
-
-"The corner," said Alice. "The square at the top, five times five. That's in the rows *and* in the columns. You've got it twice."
-
-"Then once has to go. A hundred and thirty-six less twenty-five." He held his breath. "A hundred and eleven! And is there nobody who's in neither?"
-
-He looked for one. It would have to stand in the sixth row at least, and in the sixth column at least. Six times six is thirty-six, and there was no such door.
-
-![Figure 3. Five rows and five columns are enough for 30 doors. The square in the corner is in both and has to go once.](figs/3-corner.svg)
-
-"And with a hundred it's ten," said Alice, "because ten times ten is a hundred!"
-
-Now there was nothing on the floor any more, only pencil. How often does the 1 knock on a hundred doors? The 2? The 3? A hundred, fifty, thirty-three. Twenty-five, twenty, sixteen, fourteen, twelve, eleven, ten. Ten divisions, and the smallest children in this land can do most of them.
-
-"291," said Oliver.
-
-Before you read on, finish it for him. Is the ink enough?
-
-Twice 291 is 582. The square in the corner had ten times ten, and it had to go once. "482," said Oliver. He said it again, because it was so fine. "*482!* It's enough! There are even eighteen left over!"
-
-Alice looked at her 1,200 and crossed it out. "Not even five on each page," she said. "I thought my twelve was a small, ordinary one. But it isn't ordinary at all. It has six! The 97 has two." She thought of the queue on Monday, of the lady with 5,035, who had only eight. "Most of them have very few. And 360 stands there with his waistcoat, and everybody thinks that's how one looks."
-
-"It is only that one remembers him," said the professor.
+The registrar bought the one box. The ink man wrote the bill, took the last geranium out of his horse's mouth and gave it back to her, which was kind of him. At the door he turned round. Books with a hundred pages were all very well, he said, but he had seen the queue outside. Each day brings the next number, and there is no last one. What happens if one never stops?
 
 ## The mathematical secret
 
-Let $D(x)=\sum_{n\le x}\tau(n)$ be the number of all lines up to page $x$.
+> **Definition.** $D(x)=\sum_{n\le x}\tau(n)$ and $\Phi(x)=\sum_{n\le x}\varphi(n)$.
+>
+> **Change of order.** $D(x)=\sum_{d\le x}\left\lfloor\frac xd\right\rfloor$ is the number of pairs $(d,e)$ of positive whole numbers with $de\le x$.
+>
+> **Hyperbola method.** With $s=\lfloor\sqrt x\rfloor$, $\ D(x)=2\sum_{d\le s}\left\lfloor\frac xd\right\rfloor-s^2$.
+>
+> **Theorem.** For $x\ge1$,
+>
+> $$\log x<\sum_{n\le x}\frac1n\le1+\log x,$$
+>
+> $$x\log x-x<D(x)\le x\log x+x.$$
+>
+> **Pairs.** Among the $N^2$ pairs $(a,b)$ with $1\le a,b\le N$, exactly $2\,\Phi(N)-1$ have no common divisor larger than 1.
 
-**Counting the other way round.** $D(x)$ is the number of pairs $(d,e)$ with $de\le x$. For a fixed $d$ there are $\lfloor x/d\rfloor$ of them, that is $x/d$ without what comes after the point. So
+How to read the signs: $\sum_{n\le x}$ adds over all whole numbers from 1 to $x$. $\lfloor y\rfloor$ is the largest whole number that is not larger than $y$. The large $\Phi$ is a Greek capital phi, for the sum of all the small ones. In the hyperbola method each pair has $d\le s$ or $e\le s$, since otherwise $de\ge(s+1)^2>x$. The square of the pairs with both at most $s$ was counted twice. The theorem holds for every $x$, because the area argument does not use any particular number.
 
-$$D(x)=\sum_{d\le x}\left\lfloor\frac xd\right\rfloor.$$
+## Alice's notebook
 
-**The mirror.** With $(d,e)$ also $(e,d)$ is in the picture. Let $s=\lfloor\sqrt x\rfloor$. If $d$ and $e$ were both larger than $s$, then $de>x$. So each pair lies in the first $s$ rows or in the first $s$ columns, and
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Change the order | Ask the divisors, not the pages | Add without finding divisors |
+| $\lfloor x/d\rfloor$ | Every third page gets a 3 | Count the multiples of $d$ |
+| Hyperbola method | A sheet folded in one's sleep | A thousand steps for a million |
+| Average near $\log x$ | Three pieces of equal area | See how slowly it grows |
+| $2\,\Phi(N)-1$ | Half a square of dots | Count pairs of strangers |
 
-$$D(x)=2\sum_{d\le s}\left\lfloor\frac xd\right\rfloor-s^2.$$
+## Think about it
 
-For $x=100$ this is $2\cdot291-100=482$. One calls this the **hyperbola method**, because the edge of the staircase follows the curve $de=x$.
+1. How many stamps does a book with 20 pages need? Fold the sheet.
+2. A book gets a thousand times as thick, from 1000 pages to a million. By how much does the average grow? Compare with the table.
+3. On the sheet for a hundred pages, how many stamps lie exactly on the fold, and to which pages do they belong?
 
-**The mean.** Since $1+\frac12+\dots+\frac1x$ grows like the natural logarithm, one gets $x\ln x-x<D(x)\le x\ln x+x$. So a number up to $x$ has about $\ln x$ divisors on average. For 100 that is 4.6, and the true mean is 4.82.
-
-## Try it at home: the staircase in the times table
-
-Take a times table from 1 times 1 to 10 times 10. Colour each square with a result of 10 or less. You get a staircase. Count it: there are 27, and this is exactly how many divisors the numbers from 1 to 10 have together. Fold the table along the squares 1, 4, 9, 16. The colours lie on each other. Then colour everything up to 20 in a second shade. Now something is missing at the edge. Who?
-
-## Puzzles
-
-1. How many lines does a book with 50 pages need? The first seven rows are enough.
-2. Alice said that the big ones at the back have twelve. Some do have twelve. Which pages up to 100 need the most lines?
-3. For quiet hours: Oliver knew that it had to be odd for 30 doors. For 100 doors it is even. How can one tell for each number of doors, without counting?
-
-::: answers
-**1.** 50, 25, 16, 12, 10, 8 and 7 are 128. Twice that is 256, less 49 is 207. **2.** 60, 72, 84, 90 and 96. Each of them has twelve, and nobody up to 100 has more. **3.** Away from the fold all come in twos. On the fold stand 1 times 1, 2 times 2, and so on, as long as the square fits. For 30 there are five, and so it is odd. For 100 there are ten, and so it is even. One only has to know how many squares there are up to the last door.
+::: {.answers}
+**Answers.** 1. The corner is $4\cdot4$, since $5\cdot5=25$ is too much. $20+10+6+5=41$, and $2\cdot41-16=66$. 2. By about $\log1000=6.91$, the same as from 1 to 1000. In the table it goes from 7.07 to 13.97, that is by 6.90. 3. Ten. On the fold, column and height are equal, so these are the pages $1,4,9,16$ and so on up to 100. For this reason only the square numbers have an odd number of divisors: each other stamp has a partner.
 :::
 
-## Where the story is not quite true
+## History notes
 
-With a hundred pages Alice would have finished too, in about an hour. The trick only pays when it gets big. For a million pages she would have to ask a million numbers. Oliver would need a thousand divisions, and would find 13,970,034 lines. And one could have saved some ink. Where the grey book says *nothing*, a line changes nothing. Without these there would be only 359. But then nobody would have seen that somebody had thought of them, and in the office that counts.
+**Pocket money.** Peter Gustav Lejeune Dirichlet was the son of the postmaster of Düren. Before he was twelve years old he spent his pocket money on books about mathematics. In 1849 he folded the sheet, and with it he found the sum of the divisor counts with an error that grows no faster than $\sqrt x$. He knew well what it is like when a sum becomes too long. In 1853 he complained in a letter to his former student Kronecker that he had thirteen lectures a week to give, and other duties besides. Two years later he was offered the chair of Gauss in Göttingen, and there it was quieter. To count only half and get the whole is a good idea for a tired man.
 
-## On the landing
+*Source: MacTutor History of Mathematics, J. J. O'Connor and E. F. Robertson, "Johann Peter Gustav Lejeune Dirichlet"; MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*
 
-At five to eight they knocked at the registrar's door.
+**A race that goes downwards.** For a hundred and seventy years people have been trying to make the error smaller than $\sqrt x=x^{1/2}$. Voronoi reached the exponent $1/3$ in 1903, Huxley came to $131/416$ in 2003, which is about 0.3149, and since then only the fourth decimal has moved. Hardy and Landau showed in 1916 that it cannot be brought below $1/4$. What the best exponent is, nobody knew in 2026. So the stamps on squared paper, which a child can count, end in an open question.
 
-She let them show her the ten divisions. She did not take a pencil from her ear, she only followed with her finger. At the corner she stopped. "Counted twice, taken away once," she whispered. "That's how it should be." Then she signed for the bottle.
-
-"482 lines," said Alice. "And for each of them one has to look something up in two books, and do a sum."
-
-"I can do it," said the sixth clerk. He had been standing in the doorway for a while, wide awake. "I'd like to do it. But from nine o'clock on the visitors come. When one is asked *plus or minus* all day, one can't write."
-
-"With the others it's the same," said the clerk of the empty frame. "We'd need a quiet day."
-
-They were all silent. A quiet day was something that this office had not had for as long as anybody could remember.
-
-The tea girl was picking the sugar up from the tiles, lump by lump. She counted as she did it. "Tomorrow there'll be one," she said.
-
-"One what?" asked Oliver.
-
-"A quiet day." She blew the dust off the last lump. "I'll only need two cups."
-
-"How do *you* know how many people come tomorrow?"
-
-But she had already put the bowl under her arm and gone.
-
-![Figure 4. Five to eight. The bottle is signed for, and the last lumps go back into the bowl.](figs/4-signed.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Coffee, a cigar and a watch**
-
-Peter Gustav Lejeune Dirichlet counted the staircase as Oliver does, and saw how small the error stays. When he was 45, Thomas Hirst described him: "He is a rather tall, lanky-looking man, with moustache and beard about to turn grey with a somewhat harsh voice and rather deaf. He was unwashed, with his cup of coffee and cigar. One of his failings is forgetting time, he pulls his watch out, finds it past three, and runs out without even finishing the sentence." In 1853 he complained in a letter that he had to give thirteen lectures a week.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Johann Peter Gustav Lejeune Dirichlet", MacTutor.*
-:::
-
-::: card
-**Nobody knows yet · How rough is the staircase?**
-
-There is a smooth formula for the number of lumps, and it is never quite right. By how much is it wrong? Dirichlet showed that the error grows no faster than the root of the number of doors, that is the power 1/2. In 1903 Voronoi pushed the power down to 1/3, and in 1916 Hardy and Landau showed that it does not go below 1/4. Since then people have fought for the digits behind the point. Huxley reached 0.3149 in 2003, and a little less has been reached since. Where it ends between these, nobody knows.
-
-*Source: Eric W. Weisstein, "Dirichlet Divisor Problem", MathWorld.*
-:::
-
-::: links
-**Next tale:** 5.7, *What Happens in the Long Run*, where only two cups are needed.
-
-**Look back:** 5.1, *The Visitor with the Number 360*, where the buttons were in pairs, and 5.5, *Plus, Minus, Nothing*, where too much was taken away once before.
-
-**A postcard from the station C1** (Numerical Analysis): *"Dear Oliver, ten divisions in place of a hundred! We have framed your letter. Our own machines still count each lump, because nobody has told them about the mirror. Edmund & Sons, Fast Sums Branch."*
-
-**In the Math3 Handbook:** T1, section 5.6, theorem `thm:arf-divisor-sum` and proposition `prop:arf-hyperbola`.
-:::
+*Source: MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*
