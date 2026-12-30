@@ -1,23 +1,23 @@
 ---
-title: Hai phép đếm lấp đầy một thửa ruộng
+title: Hai lần đếm vừa kín một thửa ruộng
 form: 2
 quote: "Tôi có trồng cây với bà ấy đâu. Tôi trồng cây. Còn bà ấy cũng ở đấy là việc của bà ấy."
-by: "Ông Pirrakarr, nói qua vai"
+by: "Ông Pirrakarr, nói mà không thèm quay lại"
 ---
 
 Mười một năm nay thửa ruộng chung không ai cắt cỏ, vì người gác đồi này cứ chờ người gác đồi kia làm trước. Cỏ đã cao bằng Oliver. Giữa đám cỏ, ông Pirrakarr đang đứng với một cái mai, mà cũng chẳng phải để cắt cỏ. Alice vừa đưa ông xem tấm bảng đá của bà Quennadom, trên đó mỗi tiếng chuông là một chấm phấn, và hóa ra ông cũng có một tấm bảng.
 
-Trên mặt đồng hồ 7 vạch của mình, ông đã đi với bước dài 11. Nửa số chuyến là ba chuyến, dài $11$, $22$ và $33$ phiến đá, đi được một vòng, ba vòng và bốn vòng. Cộng lại là $1+3+4=8$ tiếng chuông, một số chẵn, cho nên $11$ là số chính phương trên mặt đồng hồ của ông. Số tiếng chuông chẵn thì có số chính phương, lẻ thì không: đó là bổ đề hôm qua, đúng khi độ dài bước là số lẻ. Trên bảng của bà có bảy chấm, số lẻ, và $7$ không phải là số chính phương ở bên bà.
+Trên mặt đồng hồ 7 vạch của mình, ông đã đi với bước dài 11. Nửa số chuyến là ba chuyến, dài $11$, $22$ và $33$ phiến đá, đi được một vòng, ba vòng và bốn vòng. Cộng lại là $1+3+4=8$ tiếng chuông, một số chẵn, cho nên $11$ là số chính phương trên mặt đồng hồ của ông. Số tiếng chuông chẵn thì số được hỏi là số chính phương, lẻ thì không: đó là bổ đề hôm qua, đúng khi độ dài bước là số lẻ. Trên bảng của bà có bảy chấm, số lẻ, và $7$ không phải là số chính phương trên mặt đồng hồ của bà.
 
-Một chấm phấn thì ống tay áo nào quệt qua cũng mất. Ông Pirrakarr muốn thứ gì bền hơn, và bàn rằng cứ mỗi chấm nên trồng một cái cây. Ông chưa nói hết câu, mọi người đã nghe thấy tiếng một cái mai thứ hai ở phía tây thửa ruộng, bên kia màn sương.
+Một chấm phấn thì ống tay áo nào quệt qua cũng mất. Ông Pirrakarr muốn thứ gì bền hơn, và bàn rằng cứ mỗi chấm nên trồng một cái cây. Ông chưa nói hết câu, mọi người đã nghe thấy tiếng một cái mai thứ hai ở phía bên kia thửa ruộng, trong màn sương.
 
 Hai người không nói chuyện với nhau mà cùng trồng cây trên một thửa ruộng, thì làm sao để khỏi giẫm chân nhau?
 
 ## Hai tấm bảng, một thửa ruộng
 
-Trên bảng của bà, số thứ tự chuyến đi ghi ở cạnh dưới, từ $1$ đến $5$, còn tiếng chuông chấm dần lên cao. Chấm cao nhất ở mức $3$. Bảng của ông có ba chuyến, còn tiếng chuông lên tới mức $4$. Hai tấm bảng không cùng hình dạng. Nhưng từ tối hôm trước, lúc Oliver xoay ngang tấm bảng, hai bạn đã thấy phải làm gì: các chuyến đi của ông thì đếm từ dưới lên, dọc theo bờ ruộng, còn tiếng chuông chấm dần sang phải.
+Trên bảng của bà, số thứ tự chuyến đi ghi ở cạnh dưới, từ $1$ đến $5$, còn tiếng chuông chấm dần lên cao. Chấm cao nhất ở mức $3$. Bảng của ông có ba chuyến, còn tiếng chuông lên tới mức $4$. Hai tấm bảng không cùng hình dạng. Nhưng từ tối hôm trước Oliver đã tìm ra cách: xoay ngang tấm bảng của ông. Khi ấy các chuyến đi của ông thì đếm từ dưới lên, dọc theo bờ ruộng, còn tiếng chuông chấm dần sang phải.
 
-Thế là tất cả các chấm nằm gọn trong một thửa ruộng năm cột ba hàng. Phần bà cần chỗ cho $5$ chuyến, mỗi chuyến nhiều nhất $3$ tiếng chuông. Phần ông cần chỗ cho $3$ chuyến, mỗi chuyến nhiều nhất $5$ tiếng. Lúc nào cũng vừa như vậy. Một chuyến đi có số bước chưa tới nửa số vạch thì số tiếng chuông cũng chưa tới nửa số phiến đá trong một bước.
+Thế là tất cả các chấm nằm gọn trong một thửa ruộng năm cột ba hàng. Chuyến dài nhất của bà có năm bước, tức là $35$ phiến đá, chưa đủ ba vòng rưỡi trên mặt mười một vạch, nên nhiều nhất là ba tiếng chuông. Chuyến dài nhất của ông có ba bước, tức là $33$ phiến đá, chưa đủ năm vòng rưỡi trên mặt bảy vạch, nên nhiều nhất là năm tiếng.
 
 ![Hình 1. Bảng của bà, và bảng của ông xoay ngang. Bảng nào cũng có chỗ cho năm cột và ba hàng.](figs/01-vi.svg)
 
@@ -27,19 +27,19 @@ Oliver thấy lo. Bảy cây với tám cây, do hai người nhất định kh�
 
 Muốn biết chuyện gì xảy ra, ta thử một chỗ: cột thứ ba, hàng thứ hai. Ở đấy có cây của bà không? Chuyến thứ $3$ bên bà dài $3\cdot7=21$ phiến đá. Muốn nghe tiếng chuông thứ hai phải đi $2\cdot11=22$ phiến. Bà thiếu một phiến, nên không có tiếng chuông thứ hai, và cũng không có cây. Thế còn ông? Chuyến thứ $2$ bên ông dài $2\cdot11=22$ phiến đá. Tiếng chuông thứ ba cần $3\cdot7=21$ phiến. Ông đủ, còn thừa một phiến. Vậy cây ấy là của ông.
 
-Hai bên đã so cùng hai con số! Ở cột $x$, hàng $y$, câu hỏi luôn là: $7x$ và $11y$, số nào lớn hơn? Nếu $7x$ lớn hơn thì đến cuối chuyến thứ $x$, chuông bên bà đã kêu được $y$ tiếng, và cây là của bà. Nếu $11y$ lớn hơn thì cây là của ông. Không cây nào bị cả hai người nhận, cũng không chỗ nào bị bỏ quên, trừ phi có chỗ hai số bằng nhau.
+Hai bên đã so cùng hai con số, $21$ và $22$! Ở cột $x$, hàng $y$, câu hỏi luôn là: $7x$ và $11y$, số nào lớn hơn? Nếu $7x$ lớn hơn thì đến cuối chuyến thứ $x$, chuông bên bà đã kêu được $y$ tiếng, và cây là của bà. Nếu $11y$ lớn hơn thì cây là của ông. Không cây nào bị cả hai người nhận, cũng không chỗ nào bị bỏ quên, trừ phi có chỗ hai số bằng nhau.
 
-| Hàng, từ trên xuống | 1 | 2 | 3 | 4 | 5 |
+| Hàng và cột | $x=1$ | $x=2$ | $x=3$ | $x=4$ | $x=5$ |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | $y=3$: so $33$ với | 7 ông | 14 ông | 21 ông | 28 ông | **35 bà** |
 | $y=2$: so $22$ với | 7 ông | 14 ông | 21 ông | **28 bà** | **35 bà** |
 | $y=1$: so $11$ với | 7 ông | **14 bà** | **21 bà** | **28 bà** | **35 bà** |
 
-Ông Pirrakarr làm nghề bện dây, nên ông nhìn chuyện này theo cách của ông. Những điểm có $7x=11y$ nằm trên một đường thẳng. Đường ấy bắt đầu ở góc ruộng $(0,0)$ và hướng tới điểm $(11,7)$, tít ngoài thửa ruộng. Ông đóng một cái cọc rồi căng một sợi dây. Bên phải và phía dưới sợi dây là phần của bà, phía trên là phần của ông.
+Ông Pirrakarr làm nghề bện dây. Những điểm có $7x=11y$ nằm trên một đường thẳng. Đường ấy bắt đầu ở góc ruộng $(0,0)$ và hướng tới điểm $(11,7)$, tít ngoài thửa ruộng. Ông đóng một cái cọc rồi căng một sợi dây. Bên phải và phía dưới sợi dây là phần của bà, phía trên là phần của ông.
 
-![Hình 2. Thửa ruộng với mười lăm cây. Các cây dưới sợi dây là của bà Quennadom, các cây trên sợi dây là của ông Pirrakarr. Sợi dây chạy tiếp về phía điểm (11, 7).](figs/02-vi.svg)
+![Hình 2. Thửa ruộng với mười lăm cây non, nhìn từ phía bắc, nên đồi phía tây của bà Quennadom ở bên phải. Dưới sợi dây là cây của bà, trên sợi dây là cây của ông.](figs/02-vi.svg)
 
-Oliver bảo ruộng chật thế này thì kiểu gì dây cũng vướng phải một cây. Đúng là có chỗ suýt vướng. Các cây trồng cách nhau hai mét, mà sợi dây đi ngang thân cây ở $(3,2)$ chỉ cách mười lăm xăngtimét. Nhưng dây không chạm cây nào, và không thể chạm. Cây nằm đúng trên dây phải có $7x=11y$. Khi ấy $7x$ chia hết cho $11$. Vì $11$ là số nguyên tố và $7$ không chia hết cho $11$, nên $x$ phải chia hết cho $11$. Mà ruộng chỉ có các cột từ $1$ đến $5$.
+Oliver bảo ruộng chật thế này thì kiểu gì dây cũng vướng phải một cây. Đúng là có chỗ suýt vướng. Các cây non trồng cách nhau hai mét, mà sợi dây đi ngang cây ở $(3,2)$ chỉ cách mười lăm xentimét. Nhưng dây không chạm cây nào, và không thể chạm. Cây nằm đúng trên dây phải có $7x=11y$. Khi ấy $7x$ chia hết cho $11$. Vì $11$ là số nguyên tố và $7$ không chia hết cho $11$, nên $x$ phải chia hết cho $11$. Nhưng $x$ là một trong các số từ $1$ đến $5$, không số nào chia hết cho $11$.
 
 ::: {.verse}
 **Sợi dây đi qua ruộng**
@@ -48,31 +48,31 @@ Oliver bảo ruộng chật thế này thì kiểu gì dây cũng vướng phả
 |   luồn qua mười mấy cây ngoài, cây trong.
 | Có cây nín thở, lưng cong,
 |   dây đi sát sạt mà không chạm vào.
-| Dưới dây, trồng lấy cây nào
-|   là cây bà ấy, ai vào mà tranh.
-| Trên dây, tám gốc non xanh
+| Dưới dây, bảy gốc thấp cao
+|   là bà trồng đó, gốc nào cũng xanh.
+| Trên dây, tám gốc vây quanh
 |   là ông trồng đấy, để dành phần ông.
 :::
 
 ## Mười lăm
 
-Đến chiều thì ruộng kín cây. Hai người trồng ở hai bên, đều quay lưng vào sợi dây, và không ai nói với ai câu nào. Chỉ có một lần ông Pirrakarr nhận xét với cái mai của mình rằng ai mà đào khuya thế. Dưới dây có bảy cây, trên dây có tám cây. Cả thảy vừa kín ruộng, năm cột mỗi cột ba cây:
+Đến tối thì ruộng kín cây. Hai người trồng ở hai bên, đều quay lưng vào sợi dây, và không ai nói với ai câu nào. Chỉ có một lần ông Pirrakarr nói với cái mai của mình rằng ai mà đào muộn thế. Dưới dây có bảy cây, trên dây có tám cây. Cả thảy vừa kín ruộng, năm cột mỗi cột ba cây:
 
 $$7+8=5\cdot3=15.$$
 
-Alice nhìn dòng này một lúc. Mười lăm là số lẻ. Như thế hai số đếm không thể cùng chẵn, cũng không thể cùng lẻ. Một số chẵn, bên ấy có số chính phương. Một số lẻ, bên ấy không có. Đó chính là mối bất hòa của hai ngọn đồi, mà không ai phải biết trên mặt đồng hồ nào có những số chính phương nào. Chỉ cần biết thửa ruộng to chừng nào.
+Alice nhìn dòng này một lúc. Mười lăm là số lẻ. Như thế hai số đếm không thể cùng chẵn, cũng không thể cùng lẻ. Bên đếm được số chẵn thì câu trả lời là có, bên đếm được số lẻ thì câu trả lời là không. Hai ngọn đồi giận nhau chính vì thế. Muốn biết hai câu trả lời trái nhau, chỉ cần biết thửa ruộng to chừng nào.
 
 Bây giờ có thể bỏ hai số $7$ và $11$ đi. Lấy hai số nguyên tố lẻ khác nhau $p$ và $q$ bất kỳ.
 
 - **Tiếng chuông.** Trên mặt đồng hồ $p$ vạch, đi với bước dài $q$, số tiếng chuông chẵn hay lẻ cho biết $q$ có là số chính phương ở đó không. Trên mặt đồng hồ $q$ vạch, đi với bước dài $p$, chuông cho biết điều ấy về $p$.
-- **Hàng cây.** Tiếng của quả chuông thứ nhất là các cây dưới sợi dây căng từ góc ruộng về phía $(p,q)$, tiếng của quả chuông thứ hai là các cây trên sợi dây. Không cây nào nằm đúng trên dây.
+- **Hàng cây.** Ở cột $x$, hàng $y$, ta so $qx$ với $py$, như đã so $7x$ với $11y$. Vậy mỗi tiếng của quả chuông thứ nhất ứng với một cây dưới sợi dây căng từ góc ruộng về phía $(p,q)$, mỗi tiếng của quả chuông thứ hai ứng với một cây trên sợi dây. Không cây nào nằm đúng trên dây.
 - **Thửa ruộng.** Cho nên hai số tiếng chuông cộng lại bằng số cây của cả ruộng, là $\frac{p-1}2\cdot\frac{q-1}2$.
 
-Nếu số này chẵn, hai số đếm cùng chẵn hoặc cùng lẻ, và hai câu trả lời giống nhau. Nếu nó lẻ, hai câu trả lời trái nhau. Đó là luật tương hỗ bậc hai, trọn vẹn, cho mọi số nguyên tố lẻ cùng một lúc. Hai hôm trước nó còn là một quy luật nhìn thấy trong bảng. Hôm nay nó đã được chứng minh, bằng một cái mai.
+Nếu số này chẵn, hai số đếm cùng chẵn hoặc cùng lẻ, và hai câu trả lời giống nhau. Nếu nó lẻ, hai câu trả lời trái nhau. Đó là trọn vẹn luật tương hỗ bậc hai, đúng cho mọi cặp số nguyên tố lẻ khác nhau. Hai hôm trước nó còn là một điều nhìn thấy trong bảng. Hôm nay nó đã được chứng minh.
 
-![Hình 3. Từ tiếng chuông đến định luật, qua ba bước.](figs/03-vi.svg)
+![Hình 3. Từ tiếng chuông đến luật, qua ba bước.](figs/03-vi.svg)
 
-Giáo sư Abel ngả mũ chào thửa ruộng. Ông bảo những điểm như gốc cây và góc ruộng này, có cả hai tọa độ là số nguyên, gọi là **điểm nguyên**, và đếm điểm nguyên là một trong những cách lập luận lâu đời nhất.
+Giáo sư Abel ngả mũ chào thửa ruộng. Ông bảo chỗ đứng của mỗi cây gọi là một **điểm nguyên**, tức là điểm có cả hai tọa độ là số nguyên.
 
 ## Lỗi tại ai
 
@@ -86,11 +86,11 @@ Mười một năm nay đồi nào cũng biết chắc bên nào gây chuyện t
 | 11 | 5 | $5\cdot2=10$ | 4 và 6 | có và có |
 | 13 | 7 | $6\cdot3=18$ | 9 và 9 | không và không |
 
-Một tích chỉ lẻ khi cả hai thừa số đều lẻ. Vì thế hai câu trả lời chỉ trái nhau khi cả hai cạnh của thửa ruộng đều lẻ, mà cạnh $\frac{p-1}2$ lẻ khi và chỉ khi $p$ chia cho bốn dư $3$. Số ba lạ lùng hôm nọ từ đây mà ra. Không phải lỗi của ông Pirrakarr, cũng chẳng phải lỗi của bà Quennadom. Lỗi tại hình dạng thửa ruộng.
+Một tích chỉ lẻ khi cả hai thừa số đều lẻ. Vì thế hai câu trả lời chỉ trái nhau khi cả hai cạnh của thửa ruộng đều lẻ, mà cạnh $\frac{p-1}2$ lẻ khi và chỉ khi $p$ chia cho $4$ dư $3$. Số $3$ lạ lùng hôm nọ từ đây mà ra. Hai người giận nhau không phải lỗi của ông Pirrakarr, cũng chẳng phải lỗi của bà Quennadom.
 
 ![Hình 4. Thửa ruộng của năm cặp số. Chỉ khi số cột lẻ và số hàng cũng lẻ thì số cây mới lẻ.](figs/04-vi.svg)
 
-Bảng này cũng cho thấy thửa ruộng không nói những gì. Với $5$ và $7$, nó bảo "giống nhau". Với $5$ và $11$, nó cũng bảo "giống nhau". Nhưng cặp đầu cùng nói không, còn cặp sau cùng nói có. Muốn biết là câu nào thì vẫn phải đếm ít nhất một trong hai phần cây.
+Bảng này cũng cho thấy có điều thửa ruộng không nói. Với $5$ và $7$, nó bảo "giống nhau". Với $5$ và $11$, nó cũng bảo "giống nhau". Nhưng cặp đầu cùng nói không, còn cặp sau cùng nói có. Muốn biết là câu nào thì vẫn phải đếm ít nhất một trong hai phần cây.
 
 ## Một cây nằm trên dây
 
@@ -98,7 +98,7 @@ Ta đã dùng đến chuyện hai số là số nguyên tố ở chỗ nào? M�
 
 ![Hình 5. Thửa ruộng cho 15 và 9 vạch. Sợi dây trúng cây ở (5, 3), vì 15 và 9 có ước chung là 3.](figs/05-vi.svg)
 
-Cả hai số đều chia hết cho $3$, nên sợi dây gặp một chỗ hàng cột giao nhau quá sớm. Với $11$ và $9$ thì không có chuyện đó, dù $9$ không phải là số nguyên tố, và số cây lại khớp: $5\cdot4=20$. Như vậy riêng với thửa ruộng, chỉ cần hai số nguyên tố cùng nhau là đủ. Còn trên mặt đồng hồ chín vạch, quả chuông có còn biết gì về số chính phương hay không thì lại là chuyện khác, ta sẽ gặp sau.
+Cả hai số đều chia hết cho $3$, nên sợi dây gặp một cây ngay trong ruộng. Với $11$ và $9$ thì không có chuyện đó, dù $9$ không phải là số nguyên tố, và số cây lại khớp: $5\cdot4=20$. Như vậy riêng với thửa ruộng, chỉ cần hai số nguyên tố cùng nhau là đủ. Còn trên mặt đồng hồ chín vạch, quả chuông có còn biết gì về số chính phương hay không thì lại là chuyện khác, ta sẽ gặp sau.
 
 ## Con đường đã đi
 
@@ -108,31 +108,31 @@ Cả hai số đều chia hết cho $3$, nên sợi dây gặp một chỗ hàng
 **Lưng quay lại với lưng**
 
 | Người trồng bảy, người tám,
-|   chẳng ai ngoái lại nhìn.
-| "Ai đào gì muộn thế?"
-|   rồi hai bên lặng im.
+|   chẳng ai chịu ngoái đầu.
+| "Ai mà đào muộn thế?"
+|   rồi không thêm một câu.
 |
-| Năm nhân ba là lẻ,
-|   nên một đống lẻ thôi,
-| đống kia đành phải chẵn,
+| Năm nhân ba là lẻ:
+|   một phần lẻ đấy thôi,
+| còn phần kia phải chẵn,
 |   khỏi trách nhau nữa rồi.
 :::
 
 Sáng hôm sau có một quả mộc qua nằm bên phần ruộng của ông Pirrakarr. Ông nhìn quả ấy hồi lâu rồi bảo chắc là nó lăn sang. Thửa ruộng thì phẳng lì.
 
-Ông vẫn chưa hẳn vừa lòng. Ông công nhận là đám cây chứng minh được định luật. Nhưng cây cối, ông nói, không giải thích vì sao hai mặt đồng hồ lại biết đến nhau. Cây cối chỉ cho thấy các con số khớp nhau. Ông muốn một lý do nghe được bằng tai. Liệu có cách chứng minh nào không ai phải đếm gì cả, mà các số chính phương trên một mặt đồng hồ cùng lên tiếng một lượt?
+Ông vẫn chưa hẳn vừa lòng. Ông công nhận là đám cây chứng minh được luật. Nhưng cây cối, ông nói, không giải thích vì sao hai mặt đồng hồ lại biết đến nhau. Cây cối chỉ cho thấy các con số khớp nhau. Ông muốn một lý do nghe được bằng tai. Liệu có cách chứng minh nào không ai phải đếm gì cả, mà các số chính phương trên một mặt đồng hồ cùng lên tiếng một lượt?
 
 ## Bí mật toán học
 
 > **Điểm nguyên:** điểm $(x,y)$ có cả hai tọa độ là số nguyên.
 >
-> **Hai phép đếm lấp đầy một hình chữ nhật:** cho $p$ và $q$ là hai số nguyên dương lẻ, nguyên tố cùng nhau, $h=\frac{p-1}2$ và $k=\frac{q-1}2$. Khi đó
+> **Hai lần đếm vừa kín một hình chữ nhật:** cho $p$ và $q$ là hai số nguyên dương lẻ, nguyên tố cùng nhau, $h=\frac{p-1}2$ và $k=\frac{q-1}2$. Khi đó
 > $$\sum_{x=1}^{h}\Bigl\lfloor\frac{qx}p\Bigr\rfloor+\sum_{y=1}^{k}\Bigl\lfloor\frac{py}q\Bigr\rfloor=h\cdot k.$$
 >
 > **Chứng minh luật tương hỗ:** cho $p$ và $q$ là hai số nguyên tố lẻ khác nhau, gọi hai tổng trên là $T_1$ và $T_2$. Theo bổ đề Eisenstein, $\left(\frac qp\right)=(-1)^{T_1}$ và $\left(\frac pq\right)=(-1)^{T_2}$. Do đó
 > $$\left(\frac pq\right)\left(\frac qp\right)=(-1)^{T_1+T_2}=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}.$$
 
-Ký hiệu $\left(\frac pq\right)$ không phải là phân số. Nó bằng $1$ nếu $p$ là số chính phương trên mặt đồng hồ $q$ vạch, bằng $-1$ nếu không phải. Dấu $\lfloor\ \rfloor$ bỏ hết phần lẻ, chỉ giữ lại phần nguyên, nên $\bigl\lfloor\frac{qx}p\bigr\rfloor$ là số cây ở cột $x$ nằm dưới sợi dây.
+Ký hiệu $\left(\frac pq\right)$ không phải là phân số. Nó bằng $1$ nếu $p$ là số chính phương trên mặt đồng hồ $q$ vạch, bằng $-1$ nếu không phải. Dấu $\lfloor\ \rfloor$ chỉ giữ lại phần nguyên, nên $\bigl\lfloor\frac{qx}p\bigr\rfloor$ là số cây ở cột $x$ nằm dưới sợi dây.
 
 ## Sổ tay của Alice
 
@@ -140,9 +140,9 @@ Ký hiệu $\left(\frac pq\right)$ không phải là phân số. Nó bằng $1$ 
 |---|---|---|
 | Hai tấm bảng, một tấm xoay ngang | Chuyến của bà ghi ở cạnh dưới, của ông ghi ở cạnh bên | Đưa hai phép đếm vào một thửa ruộng |
 | $7x$ hay $11y$ | Ai còn thừa một phiến đá | Chia mỗi cây cho đúng một người |
-| Sợi dây | Dây đi cách gốc cây mười lăm xăngtimét | Không cây nào bị nhận hai lần, vì $11$ nguyên tố |
-| $T_1+T_2=hk$ | $7+8=15$ | Chứng minh định luật |
-| Lẻ nhân lẻ | Lỗi tại hình dạng thửa ruộng | Giải thích trường hợp cả hai số dư $3$ |
+| Sợi dây | Dây đi cách gốc cây mười lăm xentimét | Không cây nào bị nhận hai lần, vì $11$ nguyên tố |
+| $T_1+T_2=hk$ | $7+8=15$ | Chứng minh luật |
+| Lẻ nhân lẻ | Năm cột, ba hàng | Giải thích trường hợp cả hai số dư $3$ |
 | Cây nằm trên dây | Hai quả chuông kêu cho một thân cây | Cho thấy ước chung làm hỏng điều gì |
 
 ## Thử nghĩ xem
@@ -157,6 +157,6 @@ Ký hiệu $\left(\frac pq\right)$ không phải là phân số. Nó bằng $1$ 
 
 ## Ghi chú lịch sử
 
-**Ba trang và một hình vẽ.** Sợi dây và thửa ruộng là của Gotthold Eisenstein. Năm 1844 ông in một "chứng minh hình học" của định luật về thặng dư bậc hai trên một tạp chí toán ở Berlin, dài vẻn vẹn ba trang. Năm ấy ông tròn hai mươi mốt tuổi và mới vào đại học từ mùa thu năm trước. Trước ông, Gauss đã đếm theo cùng một cách, nhưng không vẽ hình. Eisenstein hay ốm đau và mất năm hai mươi chín tuổi. Ông kể về thời thơ ấu: "Hồi sáu tuổi, tôi hiểu chứng minh của một định lý toán học còn dễ hơn hiểu rằng thịt thì phải cắt bằng dao chứ không phải bằng nĩa." Con dao chia đôi thửa ruộng này là một đường thẳng.
+**Hai mươi ba bài trong một năm.** Sợi dây và thửa ruộng bắt nguồn từ một chứng minh hình học của Gotthold Eisenstein, làm cho một chứng minh của Gauss gọn hơn. Eisenstein vào đại học ở Berlin mùa thu năm 1843. Năm 1844, năm ông tròn hai mươi mốt tuổi, một tạp chí toán ở đó in của ông hai mươi ba bài. Ông hay ốm đau và mất năm hai mươi chín tuổi. Ông kể về thời thơ ấu: "Hồi sáu tuổi, tôi hiểu chứng minh của một định lý toán học còn dễ hơn hiểu rằng thịt thì phải cắt bằng dao chứ không phải bằng nĩa."
 
-*Nguồn: G. Eisenstein, "Geometrischer Beweis des Fundamentaltheorems für die quadratischen Reste", Journal für die reine und angewandte Mathematik 28, 1844; J. J. O'Connor và E. F. Robertson, "Ferdinand Gotthold Max Eisenstein", MacTutor.*
+*Nguồn: R. C. Laubenbacher và D. J. Pengelley, "Eisenstein's Misunderstood Geometric Proof of the Quadratic Reciprocity Theorem" (chỉ đọc phần tóm tắt), trong Who Gave You the Epsilon?, Mathematical Association of America, 2009; J. J. O'Connor và E. F. Robertson, "Ferdinand Gotthold Max Eisenstein", MacTutor.*

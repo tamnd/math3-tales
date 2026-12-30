@@ -9,17 +9,17 @@ Nobody had mown the common field for eleven years, because each of the two keepe
 
 On his own dial with seven marks he had walked with steps of eleven. Three walks are half the way there, of $11$, $22$ and $33$ stones, and they go round the dial once, three times and four times. That makes $1+3+4=8$ strokes, an even number, and so $11$ is a square on his dial. An even number of strokes means a square and an odd number means none: this was yesterday's lemma, and it holds as long as the steps are odd. On her slate were seven dots, an odd number, and $7$ is no square on hers.
 
-A dot on a slate can be wiped off by any sleeve. Pirrakarr wanted something that would stay, and proposed a tree for each dot. Before he had finished the sentence, they heard a second spade beyond the fog, on the western side of the field.
+A dot on a slate can be wiped off by any sleeve. Pirrakarr wanted something that would stay, and proposed a tree for each dot. Before he had finished the sentence, they heard a second spade beyond the fog, on the other side of the field.
 
 If two people who do not speak plant their trees in one field, how do they keep out of each other's way?
 
 ## Two slates, one field
 
-Her slate has the number of the walk along the bottom, from $1$ to $5$, and the strokes going up. The highest dot stands at $3$. His slate has three walks, and his strokes go up to $4$. So the two slates do not have the same shape. But the children had seen what to do on the evening before, when Oliver turned the slate on its side: his walks are counted upwards, along the side of the field, and his strokes go to the right.
+Her slate has the number of the walk along the bottom, from $1$ to $5$, and the strokes going up. The highest dot stands at $3$. His slate has three walks, and his strokes go up to $4$. So the two slates do not have the same shape. But Oliver had found out what to do on the evening before. His slate is laid on its side. Then his walks are counted upwards, along the side of the field, and his strokes go to the right.
 
-Then all dots fit in a field with five columns and three rows. Hers has room for $5$ walks and as many as $3$ strokes, and his has room for $3$ walks and as many as $5$ strokes. That is always so. A walk that takes less than half of the steps round the dial makes less than half as many strokes as there are stones in one step.
+Then all dots fit in a field with five columns and three rows. Her longest walk has five steps and is $35$ stones long. That is less than three and a half rounds of eleven, so there are at most three strokes. His longest walk has three steps and is $33$ stones long. That is less than five and a half rounds of seven, so there are at most five.
 
-![Figure 1. Her slate, and his slate turned on its side. Each has places for five columns and three rows.](figs/01-en.svg)
+![Figure 1. Her slate, and his slate laid on its side. Each has places for five columns and three rows.](figs/01-en.svg)
 
 Oliver was worried. Seven trees and eight trees, planted by two people who refuse to look at each other: he expected the spades to meet, some places to get two trees and others none.
 
@@ -27,19 +27,19 @@ Oliver was worried. Seven trees and eight trees, planted by two people who refus
 
 To see what happens, take one place, the third column and the second row. Does a tree of hers belong there? Walk $3$ on her dial is $3\cdot7=21$ stones long. A second stroke needs $2\cdot11=22$ stones. She is one stone short, so there is no second stroke, and no tree of hers. And his? Walk $2$ on his dial is $2\cdot11=22$ stones long. A third stroke needs $3\cdot7=21$ stones. He has them, and one to spare. So the tree is his.
 
-Both have compared the same two numbers! At column $x$ and row $y$ the question is always which of $7x$ and $11y$ is greater. If $7x$ is greater, the bell on her dial has rung $y$ times by the end of walk $x$, and the tree is hers. If $11y$ is greater, it is his. No tree can be claimed by both, and none can be forgotten, unless the two numbers are equal somewhere.
+Both have compared the same two numbers, $21$ and $22$! At column $x$ and row $y$ the question is always which of $7x$ and $11y$ is greater. If $7x$ is greater, the bell on her dial has rung $y$ times by the end of walk $x$, and the tree is hers. If $11y$ is greater, it is his. No tree can be claimed by both, and none can be forgotten, unless the two numbers are equal somewhere.
 
-| Row, from the top | 1 | 2 | 3 | 4 | 5 |
+| Row and column | $x=1$ | $x=2$ | $x=3$ | $x=4$ | $x=5$ |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | $y=3$: compare $33$ with | 7 his | 14 his | 21 his | 28 his | **35 hers** |
 | $y=2$: compare $22$ with | 7 his | 14 his | 21 his | **28 hers** | **35 hers** |
 | $y=1$: compare $11$ with | 7 his | **14 hers** | **21 hers** | **28 hers** | **35 hers** |
 
-Pirrakarr is a rope maker, and he saw it in his own way. The places where $7x=11y$ lie on a straight line. It begins in the corner, at $(0,0)$, and leads to $(11,7)$, far beyond the field. He drove in a peg and stretched a rope. Everything to the right of the rope and below it is hers, and everything above it is his.
+Pirrakarr is a rope maker. The places where $7x=11y$ lie on a straight line. It begins in the corner, at $(0,0)$, and leads to $(11,7)$, far beyond the field. He drove in a peg and stretched a rope. Everything to the right of the rope and below it is hers, and everything above it is his.
 
-![Figure 2. The field with fifteen trees. Those below the rope belong to Quennadom, those above it to Pirrakarr. The rope runs on towards the point (11, 7).](figs/02-en.svg)
+![Figure 2. The field with fifteen young trees, seen from the north, so that Quennadom's hill in the west is on the right. Her trees are below the rope, his are above it.](figs/02-en.svg)
 
-In so narrow a field, said Oliver, the rope must run into some tree. It does come close. The trees stand two metres apart, and the rope passes the trunk at $(3,2)$ at a distance of fifteen centimetres. But it touches none, and it cannot. A tree on the rope would have $7x=11y$. Then $11$ would divide $7x$, and because $11$ is prime and does not divide $7$, it would divide $x$. There are only the columns $1$ to $5$.
+In so narrow a field, said Oliver, the rope must run into some tree. It does come close. The young trees stand two metres apart, and the rope passes the one at $(3,2)$ at a distance of fifteen centimetres. But it touches none, and it cannot. A tree on the rope would have $7x=11y$. Then $11$ would divide $7x$, and because $11$ is prime and does not divide $7$, it would divide $x$. But $x$ is one of the numbers $1$ to $5$, and $11$ divides none of them.
 
 ::: {.verse}
 **The Rope**
@@ -54,10 +54,10 @@ In so narrow a field, said Oliver, the rope must run into some tree. It does com
 | It held its breath and let it through
 |   and never turned a hair.
 |
-| "Now all of you upon my right
-|   and all upon my left
-| are hers and his. And so, good night,
-|   for no one is bereft."
+| To right of it stood seven trees,
+|   to left of it stood eight,
+| and not a single one of these
+|   had ever made it wait.
 :::
 
 ## Fifteen
@@ -66,19 +66,19 @@ By evening the field was full. On both sides they had planted with their backs t
 
 $$7+8=5\cdot3=15.$$
 
-Alice looked at this for a while. Fifteen is odd. So the two counts cannot both be even, and they cannot both be odd. One is even, and that is a square. One is odd, and that is none. This is the quarrel of the two hills, and nobody had to know which squares there are on either dial. One only had to know the size of the field.
+Alice looked at this for a while. Fifteen is odd. So the two counts cannot both be even, and they cannot both be odd. One is even, and there the answer is yes. One is odd, and there the answer is no. This is the quarrel of the two hills. To know that the answers are opposite, one needs only the size of the field.
 
 And now the numbers $7$ and $11$ can go. Take any two different odd primes $p$ and $q$.
 
 - **The strokes.** The bell for steps of $q$ on the dial of $p$ says whether $q$ is a square there, by even or odd. The bell for steps of $p$ on the dial of $q$ says it for $p$.
-- **The trees.** The strokes of the first bell are the trees below the rope from the corner towards $(p,q)$, and those of the second bell are the trees above it. No tree stands on the rope.
+- **The trees.** At column $x$ and row $y$ we compare $qx$ with $py$, as we compared $7x$ with $11y$. So the strokes of the first bell are the trees below the rope from the corner towards $(p,q)$, and those of the second bell are the trees above it. No tree stands on the rope.
 - **The field.** So the two numbers of strokes add up to the number of all trees, $\frac{p-1}2\cdot\frac{q-1}2$.
 
-If this number is even, both counts are even or both are odd, and the two answers agree. If it is odd, they are opposite. That is the law of quadratic reciprocity, the whole of it, for all primes at once. What was a pattern in a table two days ago is now proved, and with a spade.
+If this number is even, both counts are even or both are odd, and the two answers agree. If it is odd, they are opposite. That is the law of quadratic reciprocity, for every pair of different odd primes. Two days ago it was a pattern in a table. Now it is proved.
 
 ![Figure 3. From the bell to the law, in three steps.](figs/03-en.svg)
 
-Professor Abel took off his hat to the field. The corners and trees of such a field, the points whose two coordinates are whole numbers, are called **lattice points**, he said, and to count them is one of the oldest tools there is for reasons of this kind.
+Professor Abel took off his hat to the field. The places of the trees, he said, are called **lattice points**: points whose two coordinates are whole numbers.
 
 ## Who was to blame
 
@@ -92,7 +92,7 @@ For eleven years each hill had known who had begun the quarrel. Now one could lo
 | 11 | 5 | $5\cdot2=10$ | 4 and 6 | yes and yes |
 | 13 | 7 | $6\cdot3=18$ | 9 and 9 | no and no |
 
-A product is odd only if both factors are odd. So the answers are opposite only if both sides of the field are odd, and a side $\frac{p-1}2$ is odd exactly when $p$ leaves $3$ on division by four. That is where the strange three came from. Neither Pirrakarr nor Quennadom was to blame. It was the shape of the field.
+A product is odd only if both factors are odd. So the answers are opposite only if both sides of the field are odd, and a side $\frac{p-1}2$ is odd exactly when $p$ leaves $3$ when it is divided by $4$. That is where the strange three came from. Neither Pirrakarr nor Quennadom was to blame for the quarrel.
 
 ![Figure 4. The fields of the five pairs. Only an odd number of columns with an odd number of rows gives an odd number of trees.](figs/04-en.svg)
 
@@ -104,7 +104,7 @@ Where did we use that the numbers are primes? Once for the lemma of the bell, an
 
 ![Figure 5. A field for 15 and 9 marks. The rope hits the tree at (5, 3), since 15 and 9 have the common factor 3.](figs/05-en.svg)
 
-Both numbers contain the factor $3$, and that is why the rope reaches a crossing of rows and columns too early. For $11$ and $9$ nothing of the kind happens, although $9$ is not prime, and the count of the trees is right again: $5\cdot4=20$. So for the field it is enough that the two numbers have no common factor. Whether the bell on a dial with nine marks still knows anything about squares is a different matter, and we shall come to it.
+Both numbers contain the factor $3$, and that is why the rope meets a tree inside the field. For $11$ and $9$ nothing of the kind happens, although $9$ is not prime, and the count of the trees is right again: $5\cdot4=20$. So for the field it is enough that the two numbers have no common factor. Whether the bell on a dial with nine marks still knows anything about squares is a different matter, and we shall come to it.
 
 ## The road so far
 
@@ -116,12 +116,12 @@ Both numbers contain the factor $3$, and that is why the rope reaches a crossing
 | One planted seven, one planted eight,
 |   and neither turned a head.
 | "Somebody's digging rather late,"
-|   was all that either said.
+|   was all that once was said.
 |
 | But five times three is odd, and so
-|   one heap must odd remain,
-| the other even: yes and no,
-|   and no one need complain.
+|   one heap is odd, one even.
+| The hills must answer yes and no,
+|   and both can be forgiven.
 :::
 
 The next morning a quince lay on Pirrakarr's side of the rope. He looked at it for some time, and said that it must have rolled. The field is level.
@@ -144,11 +144,11 @@ The symbol $\left(\frac pq\right)$ is no fraction. It is $1$ if $p$ is a square 
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Two slates, one turned | Walks along the bottom, walks up the side | Puts two counts into one field |
+| Two slates, one on its side | Walks along the bottom, walks up the side | Puts two counts into one field |
 | $7x$ or $11y$ | Who has one stone to spare | Gives each tree to exactly one keeper |
 | The rope | It passes a tree at fifteen centimetres | No tree is claimed twice, because $11$ is prime |
 | $T_1+T_2=hk$ | $7+8=15$ | Proves the law |
-| Odd times odd | The shape of the field is to blame | Explains the case of the two threes |
+| Odd times odd | Five columns, three rows | Explains the case of the two threes |
 | A tree on the rope | Two bells ring for one trunk | Shows what a common factor destroys |
 
 ## Think about it
@@ -163,6 +163,6 @@ The symbol $\left(\frac pq\right)$ is no fraction. It is $1$ if $p$ is a square 
 
 ## History notes
 
-**Three pages with a picture.** The rope and the field are from Gotthold Eisenstein. In 1844 he printed a "geometrical proof" of the law for quadratic residues in a mathematical journal in Berlin, and it is three pages long. He turned twenty-one in that year and had been a student since the autumn before. Gauss had counted in the same way before him, without a drawing. Eisenstein was often ill and died at the age of twenty-nine. About his childhood he told this: "As a boy of six I could understand the proof of a mathematical theorem more readily than that meat had to be cut with one's knife, not one's fork." The knife that cut this field in two is a straight line.
+**Twenty-three papers in one year.** The rope and the field go back to a geometric proof by Gotthold Eisenstein, which makes a proof by Gauss simpler. Eisenstein had become a student in Berlin in the autumn of 1843. In 1844, the year in which he turned twenty-one, a mathematical journal there printed twenty-three of his papers. He was often ill and died at the age of twenty-nine. About his childhood he told this: "As a boy of six I could understand the proof of a mathematical theorem more readily than that meat had to be cut with one's knife, not one's fork."
 
-*Source: G. Eisenstein, "Geometrischer Beweis des Fundamentaltheorems für die quadratischen Reste", Journal für die reine und angewandte Mathematik 28, 1844; J. J. O'Connor and E. F. Robertson, "Ferdinand Gotthold Max Eisenstein", MacTutor.*
+*Source: R. C. Laubenbacher and D. J. Pengelley, "Eisenstein's Misunderstood Geometric Proof of the Quadratic Reciprocity Theorem" (only the summary was read), in Who Gave You the Epsilon?, Mathematical Association of America, 2009; J. J. O'Connor and E. F. Robertson, "Ferdinand Gotthold Max Eisenstein", MacTutor.*

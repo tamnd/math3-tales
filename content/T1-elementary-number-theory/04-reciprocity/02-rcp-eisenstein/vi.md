@@ -130,7 +130,7 @@ Tiếng chuông còn vẽ ra được nữa. Trên tấm bảng đá của mình
 
 Bà Quennadom treo tấm bảng lên đinh. Rồi bà nói trống không rằng trên đồi bên kia, có người chắc cũng có một tấm bảng. Người ấy đi trên mặt bảy vạch bằng những bước dài mười một, và các chấm cũng nằm dưới một đường xiên.
 
-Oliver dựng nghiêng tấm bảng của bà. Rồi cậu đặt lại cho ngay và nhìn ra cửa sổ, về phía thửa ruộng chung nằm đâu đó dưới sương mù. Nếu cả hai ngọn đồi cùng đem tiếng chuông của mình trồng xuống một thửa ruộng thì chuyện gì sẽ xảy ra?
+Oliver xoay ngang tấm bảng của bà. Rồi cậu đặt lại cho ngay và nhìn ra cửa sổ, về phía thửa ruộng chung nằm đâu đó dưới sương mù. Nếu cả hai ngọn đồi cùng đem tiếng chuông của mình trồng xuống một thửa ruộng thì chuyện gì sẽ xảy ra?
 
 ## Bí mật toán học
 
