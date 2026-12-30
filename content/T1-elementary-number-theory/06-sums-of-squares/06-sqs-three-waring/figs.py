@@ -11,28 +11,28 @@ RENNAGRUN = ('edmund', dict(coat='#8a5a3c', hair='#b9b4a8'))
 TEXT = {
     'en': dict(
         ropes='three ropes', shed='the fourth rope', one='one square', three='three squares', never='never', tray='28 tiles, if three were enough', big='7 blocks of four',
-        cannot='impossible', key=['one floor', 'two floors', 'three floors', 'four floors'], eights='two cubes with 8', singles='seven cubes with 1', total='2 + 7 = 9 cubes',
+        cannot='impossible', key=['one floor', 'two floors', 'three floors', 'four floors'], eights='two cubes with 8 blocks', singles='seven cubes with 1 block', total='2 + 7 = 9 cubes',
         load='load', cubes='cubes', road=[('Remainder by 8', 'a square: 0, 1, 4'), ('Remainder 7', 'three are not enough'), ('Multiple of 4', 'halve all sides'),
-                                          ('Everything else', 'a hard theorem'), ('Cubes', '9, because of 23'), ('From some place on', '4 to 7, still open')],
+                                          ('Everything else', 'a hard theorem'), ('Nine cubes', 'because of 23'), ('From some place on', '4 to 7 cubes')],
         titles=['Three ropes stretched as squares on the green, and a fourth rope between two posts with seven socks, Rennagrun beside it',
                 'Two dials with eight marks. One square stops at 0, 1 or 4. Three squares stop everywhere except at 7',
                 'An even floor in blocks of two by two tiles. Twenty-eight tiles would become seven blocks',
                 'The numbers from 1 to 100 in ten rows, coloured by the number of floors. Fifteen of them are orange',
                 'Two cubes of eight wooden blocks and seven single blocks',
                 'Bars for the least number of cubes for the loads 1 to 249. The bars at 23 and 239 have the height 9',
-                'Six steps: remainder by 8, remainder 7, multiple of 4, everything else, cubes, from some place on']),
+                'Six steps: remainder by 8, remainder 7, multiple of 4, everything else; nine cubes, from some place on']),
     'vi': dict(
         ropes='ba sợi dây', shed='sợi dây thứ tư', one='một bình phương', three='ba bình phương', never='không bao giờ', tray='28 viên, giả sử ba sàn là đủ', big='7 ô bốn viên',
-        cannot='không thể', key=['một sàn', 'hai sàn', 'ba sàn', 'bốn sàn'], eights='hai khối lập phương 8', singles='bảy khối lập phương 1', total='2 + 7 = 9 khối lập phương',
-        load='xe', cubes='số khối', road=[('Chia cho 8', 'bình phương dư 0, 1, 4'), ('Số dư 7', 'ba sàn không đủ'), ('Bội của 4', 'chia đôi mọi cạnh'),
-                                          ('Mọi xe còn lại', 'một định lý khó'), ('Lập phương', '9, vì số 23'), ('Kể từ một chỗ', '4 đến 7, còn mở')],
+        cannot='không thể', key=['một sàn', 'hai sàn', 'ba sàn', 'bốn sàn'], eights='hai khối lập phương, mỗi khối 8 viên', singles='bảy khối lập phương 1 viên', total='2 + 7 = 9 khối lập phương',
+        load='xe', cubes='số khối lập phương', road=[('Chia cho 8', 'bình phương dư 0, 1, 4'), ('Số dư 7', 'ba sàn không đủ'), ('Bội của 4', 'chia đôi mọi cạnh'),
+                                          ('Mọi xe còn lại', 'một định lý khó'), ('Chín lập phương', 'vì số 23'), ('Từ một chỗ nào đó', '4 đến 7 lập phương')],
         titles=['Ba sợi dây căng thành hình vuông trên bãi cỏ, và sợi thứ tư giữa hai cây cột phơi bảy chiếc tất, bên cạnh là bác Rennagrun',
                 'Hai mặt đồng hồ tám vạch. Một bình phương dừng ở 0, 1 hoặc 4. Ba bình phương dừng ở mọi vạch trừ vạch 7',
                 'Một sàn cạnh chẵn chia thành các ô hai nhân hai viên. Hai mươi tám viên sẽ thành bảy ô',
                 'Các số từ 1 đến 100 xếp thành mười hàng, tô màu theo số sàn. Mười lăm số có màu cam',
-                'Hai khối lập phương gồm tám khối gỗ và bảy khối gỗ lẻ',
+                'Hai khối lập phương gồm tám viên gỗ và bảy viên gỗ lẻ',
                 'Các cột cho số khối lập phương ít nhất của các xe từ 1 đến 249. Cột ở 23 và 239 cao bằng 9',
-                'Sáu bước: chia cho 8, số dư 7, bội của 4, mọi xe còn lại, lập phương, kể từ một chỗ']),
+                'Sáu bước: chia cho 8, số dư 7, bội của 4, mọi xe còn lại; chín lập phương, từ một chỗ nào đó']),
 }
 
 
@@ -148,9 +148,9 @@ def long_list(t, num):
     s = Sheet(700, 270)
     need = least(249, 3)
     x0, y0, w, h = 50, 215, 2.5, 20
-    for m in (3, 6, 9):
+    for m in range(1, 10):
         s.line(x0 - 4, y0 - m * h, x0 + 249 * w + 6, y0 - m * h, GREY, .7, '3 5')
-        s.text(x0 - 10, y0 - m * h + 5, m, at='end', size=15)
+        s.text(x0 - 10, y0 - m * h + 5, m, at='end', size=14)
     for n in range(1, 250):
         nine = need[n] == 9
         s.rect(x0 + (n - 1) * w - (1 if nine else 0), y0 - need[n] * h, w - .5 + (2 if nine else 0), need[n] * h, ORANGE if nine else BLUE, opacity=1 if nine else .5)
@@ -160,13 +160,19 @@ def long_list(t, num):
     for n in (23, 239):
         s.text(x0 + (n - .5) * w, y0 - 9 * h - 10, n, ORANGE, bold=True)
     s.text(x0 + 249 * w, y0 + 42, t['load'], at='end', size=15)
-    s.text(x0 - 10, 14, t['cubes'], at='start', size=15)
+    s.text(x0 + 82, 25, t['cubes'], at='start', size=15)
     return s
 
 
 def map_of_steps(t, num):
     s = Sheet(700, 215)
-    s.road(t['road'])
+    first, last = t['road'][3:4], t['road'][4:]
+    s.road(t['road'][:3])
+    s.road(last, y=132)
+    s.arrow(590, 86, 590, 128, INK, 2)
+    s.rect(492, 132, 196, 68, SAND, INK, r=9)
+    s.text(590, 161, first[0][0], bold=True)
+    s.text(590, 183, first[0][1], size=14)
     return s
 
 

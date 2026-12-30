@@ -11,7 +11,7 @@ Before he laid a floor, he always stretched a rope round the place where it woul
 
 "Fifteen tiles last week: socks down. Twenty-three on Monday: socks down," he said. "Seventeen this morning, and I took them down for nothing. If only somebody could tell me *beforehand*."
 
-Oliver, who was holding two of the socks, asked what fifteen and twenty-three had in common. It was not a bad question. Which loads are not content with three floors?
+Oliver, who was holding two of the socks, asked what fifteen and twenty-three had in common. Which loads are not content with three floors?
 
 ## Divided by eight
 
@@ -58,13 +58,13 @@ Alice did not ask if the rule was right. She asked if it was *all*. We have foun
 | 3 | 42 |
 | 4 | 15 |
 
-No sixteenth one. This time the obstacle is the only one: *each load that is not of the form $4^a(8b+7)$ lies on three floors.* It is a true theorem, but the map does not prove it, and I will not pretend that this tale does. The proof is much harder than the one for four floors, although the statement looks so similar. You already know one reason. Four squares times four squares are four squares, and so it was enough to know the primes. For three squares there is no such rule, as $3\cdot21=63$ has shown us, and the primes tell us nothing about the other loads.
+No sixteenth one. This time the obstacle is the only one: *each load that is not of the form $4^a(8b+7)$ lies on three floors.* It is a true theorem, but the map does not prove it, and I will not pretend that this tale does. The proof is much harder than the one for four floors, although the statement looks so similar. You already know one reason. Four squares times four squares are four squares, and so it was enough to lay the primes. For three squares there is no such rule: $3$ and $21$ lie on three floors, and $3\cdot21=63$ leaves $7$ and does not. So it is not enough to lay the primes.
 
-How often do the socks come down? One load in $8$ leaves $7$. Of the multiples of $4$, a quarter of all loads, again one in $8$ is bad, that is one in $32$ of all, and so on:
+How often do the socks come down? One load in $8$ leaves $7$: these are $7$, $15$, $23$ and so on. Four times these loads are bad as well: $28$, $60$, $92$ and so on. They come at every $32$nd load. The next ones, $112$, $240$, $368$ and so on, come at every $128$th. Together this is
 
 $$\tfrac18+\tfrac1{32}+\tfrac1{128}+\cdots=\tfrac16$$
 
-So it is one load in six. For the other five the fourth rope may do the washing.
+So it is one load in six.
 
 ## Behind the quarry
 
@@ -76,15 +76,15 @@ Alice guessed five. Squares need four, and a cube is only a little more than a s
 
 The cube with $27$ blocks is too large already. There are only the cubes with $8$ blocks and with $1$. Two eights make $16$, and then seven single blocks are left. That is nine cubes, and each other way needs even more.
 
-Look closely at how the load does this. It lies just below $24=3\cdot8$, so it has as many single blocks as possible. And it lies below $27$, so nothing larger can help. The same trap is there for each power:
+Why is $23$ so bad? With one block more, $24=3\cdot8$, three cubes would do. But $23$ has only two eights in it, and $7$ single blocks are left. More than $7$ can never be left, since $8$ would make a cube. And the next cube, $27$, is too large. The same trap is there for each power:
 
-| Power | Allowed below the trap | The trap | Pieces needed |
+| Power | Pieces that fit | The trap | Pieces needed |
 |---|---|---|---:|
 | squares | $1$, $4$ | $7=1\cdot4+3\cdot1$ | $4$ |
 | cubes | $1$, $8$ | $23=2\cdot8+7\cdot1$ | $9$ |
 | fourth powers | $1$, $16$ | $79=4\cdot16+15\cdot1$ | $19$ |
 
-A fourth power is $a\cdot a\cdot a\cdot a$. What one could build from it nobody in the quarry could say. But the question can be asked, and Edward Waring asked it in 1770. He claimed that $4$, $9$ and $19$ are always enough, and he gave no proof. He was right each time. The nine cubes were proved in 1909, and the nineteen fourth powers only in 1986. And in 1909 David Hilbert showed something that holds for *every* power at once: there is always some number of pieces that is enough for all loads. It was called **Waring's problem**. It is not obvious at all. The higher the power, the larger are the gaps between $1$, $2^k$, $3^k$ and so on, and one might fear that the number of single blocks grows without end.
+A fourth power is $a\cdot a\cdot a\cdot a$. What one could build from it nobody in the quarry could say. But the question can be asked, and Edward Waring asked it in 1770. He claimed that $9$ cubes and $19$ fourth powers are always enough, and he gave no proof. He was right both times. For the nine cubes Arthur Wieferich published a proof in 1909. There was a mistake in it, and Aubrey Kempner corrected it in 1912. The nineteen fourth powers were proved only in 1986. And in 1909 David Hilbert showed something that holds for *every* power at once: there is always some number of pieces that is enough for all loads. It was called **Waring's problem**. It is not obvious at all. The higher the power, the larger are the gaps between $1$, $2^k$, $3^k$ and so on, and one might fear that the number of single blocks grows without end.
 
 ## Enough for all, or enough from some place on
 
@@ -94,11 +94,21 @@ Then the cousin brought out a list that he had kept since he was an apprentice. 
 
 He had needed nine only twice: for $23$ and for $239$. And it has been proved that there is no third such load, however far you go. Eight cubes are needed by only fifteen loads, and the last of them is $454$. After that seven are always enough.
 
-So there are two questions here, and they are easily mistaken for one. How many cubes are enough for *all* loads? Nine, because of two small loads that behave badly. And how many are enough for all loads *from some place on*? With squares the answer is four both times, since $7$, $28$, $112$ and so on never stop. With cubes nobody knows the second answer. It is at most seven. It is at least four, because a cube leaves $0$, $1$ or $8$ when it is divided by $9$, and so three cubes never leave $4$ or $5$. Is it $4$, $5$, $6$ or $7$? In 2015 this was still open. Samir Siksek wrote then that people believe in four, and that the last load that needs more might be $7\,373\,170\,279\,850$.
+So there are two questions here, and they are easily mistaken for one. How many cubes are enough for *all* loads? Nine, because of two small loads that behave badly. And how many are enough for all loads *from some place on*? With squares the answer is four both times, since $7$, $28$, $112$ and so on never stop. With cubes nobody knows the second answer. It is at most seven. And it is at least four. This comes from the remainders by $9$:
+
+| Side | Its cube | Remainder by $9$ |
+|---|---|---:|
+| $3$, $6$, $9$ | $27$, $216$, $729$ | $0$ |
+| $1$, $4$, $7$ | $1$, $64$, $343$ | $1$ |
+| $2$, $5$, $8$ | $8$, $125$, $512$ | $8$ |
+
+It goes on like this, since $(3k+1)^3=27k^3+27k^2+9k+1$ leaves $1$, and in the same way $(3k-1)^3$ leaves $-1$, that is $8$. So each cube is $0$, $1$ or $-1$ more than a multiple of $9$. Three cubes together are at most $3$ more or $3$ less. A load that leaves $4$ or $5$ is $4$ away from the next multiple of $9$, and so three cubes are not enough for it.
+
+Is the second answer $4$, $5$, $6$ or $7$? In 2015 this was still open. Samir Siksek wrote then that people believe in four, and that the last load that needs more might be $7{,}373{,}170{,}279{,}850$.
 
 Oliver found this shocking. A question about blocks, and nobody can answer it? Professor Abel only asked him how he would like to find out. One cannot try all the loads, and an obstacle that has not been found is no proof that there is none.
 
-But an obstacle that *has* been found saves work, and that is what remainders are for. Before a computer looks for three cubes with the sum $n$ for weeks, somebody divides $n$ by $9$. If it leaves $4$ or $5$, the computer may stay switched off. This holds even if negative numbers are allowed. It takes one line, and it answers for infinitely many attempts.
+But an obstacle that *has* been found saves work. Before a computer looks for three cubes with the sum $n$ for weeks, somebody divides $n$ by $9$. If it leaves $4$ or $5$, the computer may stay switched off. This holds even if negative numbers are allowed, since the cube of a negative number is also $0$, $1$ or $-1$ more than a multiple of $9$.
 
 ## The road so far
 
@@ -109,10 +119,10 @@ Rennagrun nailed a small board to the shed, beside the fourth rope. The first li
 ::: {.verse}
 **Rules for the Fourth Rope**
 
-| Three ropes will do on most of the days,
+| Three ropes for five in every six,
 |     The fourth may keep the washing dry.
-| But first divide in the proper ways,
-|     And here is how, and here is why.
+| But do not trust to luck or tricks:
+|     Here is the rule for you to try.
 |
 | Divide by four while four goes in,
 |     Then ask what eight has left behind.
@@ -136,7 +146,7 @@ By now there were a good many things lying about in the barn: a tray for four, a
 
 How to read the signs: $4^a$ is $4$ multiplied by itself $a$ times, and $4^0=1$. A $k$-th power is $x^k$, that is $k$ factors $x$. A power may be $0$, so "a sum of nine cubes" means nine or fewer.
 
-The proof of the obstacle is a small descent. If $n$ is a multiple of $4$ and a sum of three squares, then $n/4$ is one as well, by the halves. Do this $a$ times, and $8b+7$ would be a sum of three squares, against the remainder by $8$. The lower bounds for $g$ come from the traps: below $3^k$ there are only $1$ and $2^k$, and the number just below the last multiple of $2^k$ needs the most pieces. That nothing needs more than nine cubes or nineteen fourth powers is not proved here.
+The proof of the obstacle is a small descent. If $n$ is a multiple of $4$ and a sum of three squares, then $n/4$ is one as well, by the halves. Do this $a$ times, and $8b+7$ would be a sum of three squares, and this contradicts the remainder by $8$. The lower bounds for $g$ come from the traps: below $3^k$ there are only $1$ and $2^k$, and the number just below the last multiple of $2^k$ needs the most pieces. That nothing needs more than nine cubes or nineteen fourth powers is not proved here.
 
 ## Alice's notebook
 
@@ -153,18 +163,18 @@ The proof of the obstacle is a small descent. If $n$ is a multiple of $4$ and a 
 
 1. Does $240$ need the fourth floor? And $2026$?
 2. Continue the table of traps with fifth powers. Which load is it, and how many pieces does it need?
-3. Oliver says: "A load that leaves $7$ by $8$ needs four floors. So the load with one tile more needs them too, or almost." Look at $8$, $16$, $24$ and $32$. Can a load and the next one both need four?
+3. Oliver says: "A load that leaves $7$ by $8$ needs four floors. So the load with one tile more surely needs four as well." Look at $8$, $16$, $24$ and $32$. Is he right? And can a load and the next one both need four?
 
 ::: {.answers}
-**Answers.** 1. $240=4\cdot60=16\cdot15$, and $15$ leaves $7$ by $8$. So yes: socks down. $2026$ is even but no multiple of $4$, so it stays as it is, and it leaves $2$. Three floors are enough, and in fact $2026=45^2+1^2$. 2. Below $3^5=243$ there are only $1$ and $32$. The last multiple of $32$ before $243$ is $224$, so the trap is $223=6\cdot32+31\cdot1$, and it needs $37$ pieces. 3. They need one, two or three: $16$ is a square, $8=4+4$ and $32=16+16$, and $24=16+4+4$. But two neighbours can both need four, if one of them is a multiple of $4$: $111=8\cdot13+7$ and $112=16\cdot7$.
+**Answers.** 1. $240=4\cdot60=16\cdot15$, and $15$ leaves $7$ by $8$. So yes: socks down. $2026$ is even but no multiple of $4$, so it stays as it is, and it leaves $2$. Three floors are enough, and in fact $2026=45^2+1^2$. 2. Below $3^5=243$ there are only $1$ and $32$. The last multiple of $32$ before $243$ is $224$, so the trap is $223=6\cdot32+31\cdot1$, and it needs $37$ pieces. 3. He is not right. These loads need one, two or three: $16$ is a square, $8=4+4$ and $32=16+16$, and $24=16+4+4$. But two neighbours can both need four, if one of them is a multiple of $4$: $111=8\cdot13+7$ and $112=16\cdot7$.
 :::
 
 ## History notes
 
-**A very shy man.** Edward Waring studied medicine and became a doctor in 1767, but by 1770 he had given it up. He was very short-sighted and very shy, which is hard on a doctor. He was also a professor of mathematics in Cambridge, and he never gave a lecture. In 1770 he wrote that every whole number is a sum of at most nine cubes, and of at most nineteen fourth powers. He gave no proof and did not say how he had come to it. It took mathematics more than two hundred years until all of this was settled. The nineteen came last, in 1986, from Balasubramanian and others. If there was a celebration, one can be sure that Waring would not have wanted to give the speech.
+**A very shy man.** Edward Waring studied medicine and became a doctor in 1767, but by 1770 he had given it up. He was very short-sighted and very shy, which is hard on a doctor. He was also a professor of mathematics in Cambridge, and he never gave a lecture. In 1770 he wrote that every whole number is a sum of at most nine cubes, and of at most nineteen fourth powers. He gave no proof and did not say how he had come to it. It took mathematics more than two hundred years until all of this was settled. The proof for nine cubes that Wieferich published in 1909 had a mistake, and Kempner corrected it in 1912. The nineteen came last, in 1986, from Balasubramanian and others.
 
-*Source: MacTutor, "Waring"; MathWorld, "Waring's Problem".*
+*Source: MacTutor, "Waring"; MathWorld, "Waring's Problem"; S. Siksek, "Every integer greater than 454 is the sum of at most seven positive cubes", arXiv 1505.00647 (2015).*
 
-**Thirty-three.** If cubes of negative numbers are allowed too, one can ask which numbers are a sum of three cubes. $29=3^3+1^3+1^3$ is quickly done, and $32$ is impossible, since it leaves $5$ by $9$. $33$ leaves $6$, so nothing forbids it. But for 64 years nobody found the cubes. In 2019 Andrew Booker let a large computer work for three weeks, and out came three numbers, $8866128975287528$, $-8778405442862239$ and $-2736111468807040$. Their cubes add up to $33$. Booker jumped for joy in his office. The cousin behind the quarry has asked for a list of the wood.
+**Thirty-three.** If cubes of negative numbers are allowed too, one can ask which numbers are a sum of three cubes. $29=3^3+1^3+1^3$ is quickly done, and $32$ is impossible, since it leaves $5$ by $9$. $33$ leaves $6$, so nothing forbids it. But for 64 years nobody found the cubes. In 2019 Andrew Booker let a large computer work for three weeks, and out came three numbers, $8{,}866{,}128{,}975{,}287{,}528$, $-8{,}778{,}405{,}442{,}862{,}239$ and $-2{,}736{,}111{,}468{,}807{,}040$. Their cubes add up to $33$. Booker jumped for joy in his office. The cousin behind the quarry has asked for a list of the wood.
 
 *Source: J. Pavlus, "Sum-of-Three-Cubes Problem Solved for 'Stubborn' Number 33", Quanta Magazine, 26 March 2019.*

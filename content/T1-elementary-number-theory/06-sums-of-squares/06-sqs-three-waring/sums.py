@@ -39,6 +39,8 @@ if __name__ == '__main__':
     assert [worst(k) for k in (2, 3, 4, 5)] == [(7, 4), (23, 9), (79, 19), (223, 37)]
     assert [worst(k)[1] for k in (2, 3, 4)] == [squares[7], cubes[23], fourth[79]] == [4, 9, 19]
     assert {x ** 3 % 9 for x in range(9)} == {0, 1, 8}
+    assert [[x ** 3 for x in row] for row in ((3, 6, 9), (1, 4, 7), (2, 5, 8))] == [[27, 216, 729], [1, 64, 343], [8, 125, 512]]
+    assert [n for n in range(1, 400) if bad(n) and n % 16 == 0] == [112, 240, 368] and not any(bad(n) for n in (8, 16, 24, 32))
     assert {(a + b + c) % 9 for a in (0, 1, 8) for b in (0, 1, 8) for c in (0, 1, 8)} == {0, 1, 2, 3, 6, 7, 8}
     a, b, c = 8866128975287528, 8778405442862239, 2736111468807040
     assert a ** 3 - b ** 3 - c ** 3 == 33 and 33 % 9 == 6
