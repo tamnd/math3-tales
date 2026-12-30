@@ -626,8 +626,9 @@ def build_web(vols, version):
              "--metadata", f"pagetitle={tale.title(lang)}", "--metadata", f"title={tale.title(lang)}", "--metadata", f"lang={lang}",
              *extra, "--output", target, stdin=whole_numbers(body))
         # a browser can put a full stop after a formula on the next line, so the formula and the sign stay together
-        page = re.sub(r"(<math [^>]*display=\"inline\"(?:(?!</math>).)*</math>)([.,;:!?)”’]+)", r'<span class="keep">\1\2</span>', target.read_text(encoding="utf-8"), flags=re.S)
-        target.write_text(page, encoding="utf-8")
+        text = target.read_text(encoding="utf-8")
+        text = re.sub(r"(<math [^>]*display=\"inline\"(?:(?!</math>).)*</math>)([.,;:!?)”’]+)", r'<span class="keep">\1\2</span>', text, flags=re.S)
+        target.write_text(text, encoding="utf-8")
 
     with ThreadPoolExecutor(WORKERS) as pool:
         list(pool.map(page, jobs))
@@ -700,7 +701,8 @@ def metadata(volume, lang, version):
     return ["--metadata", f"title={volume.meta['title'][lang]}", "--metadata", f"lang={lang}", "--metadata", f"author={s['author']}",
             "--metadata", f"rights={s['license']}", "--metadata", f"subtitle={volume.code} · {s['title'][lang]}",
             "--variable", f"version={version}", "--variable", f"contents={WORDS[lang]['contents']}",
-            "--variable", f"version-word={WORDS[lang]['version']}", "--variable", f"accent={volume.meta['colour'][1:].upper()}"] + (["--variable", "large=1"] if volume.level == "elementary" else [])
+            "--variable", f"version-word={WORDS[lang]['version']}", "--variable", f"accent={volume.meta['colour'][1:].upper()}",
+            *(["--variable", "large=1"] if volume.level == "elementary" else [])]
 
 
 def build_epub(volume, lang, version):
@@ -761,7 +763,8 @@ def shared_key(kind):
     """What all books of a kind depend on: the versions of the tools, the templates and the code that makes the book."""
     pins = [line for line in (ROOT / "EDITION").read_text(encoding="utf-8").splitlines() if not line.startswith("handbook_tag")]
     files = [ROOT / "web/epub.css"] if kind == "epub" else [p for p in sorted((ROOT / "tex").iterdir()) if p.is_file()]
-    code = [inspect.getsource(f) for f in (tool, whole_numbers, answer_list, dress, assemble, place, cover, metadata, {"epub": build_epub, "pdf": build_pdf}[kind])]
+    build = {"epub": build_epub, "pdf": build_pdf}[kind]
+    code = [inspect.getsource(f) for f in (tool, whole_numbers, answer_list, dress, assemble, place, cover, metadata, build)]
     return digest("\n".join(pins), *files, *code)
 
 
