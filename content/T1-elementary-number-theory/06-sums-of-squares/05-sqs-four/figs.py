@@ -1,4 +1,4 @@
-"""The eight pictures of T1 6.5: four floors, the rule of Euler, chairs, halves, stairs and locked boxes."""
+"""The eight pictures of T1 6.5: four floors, Euler’s identity, chairs, halves, stairs and locked boxes."""
 import kit
 from sheet import BLUE, INK, ORANGE, SAND, Sheet, both
 from sums import WAY67, guests, largest_first, tiles
@@ -9,32 +9,32 @@ GRANDMOTHER = ('clara', dict(coat='#7a4a72', hair='#e9e6de'))
 TEXT = {
     'en': dict(
         who=['dancers', 'band', 'cake', 'Grandmother'], greedy='the largest floor first: five floors', good='four floors', row='side',
-        x='x', y='y', meet='x = 2 and y = 3 meet', half='half', total=['9 + 1 + 4 + 0 = 14', '4 + 1 + 1 + 1 = 7'],
+        x='x', y='y', meet='two guests meet', half='half', total=['9 + 1 + 4 + 0 = 14', '4 + 1 + 1 + 1 = 7'],
         steps=['half', 'smaller r', 'smaller r', 'half'], box='the locked number', sides='four locked sides', check='The boxes fit together, so n is not negative.',
-        road=[('Four floors', 'one may be empty'), ("Euler's rule", 'primes are enough'), ('Guests and chairs', 'some multiple of p'),
+        road=[('Four floors', 'one may be empty'), ("Euler's identity", 'primes are enough'), ('Guests and chairs', 'some multiple of p'),
               ('Even m', 'halve it'), ('Odd m', 'smaller r, not 0'), ('Down to 1', 'p is laid')],
         titles=['Four floors with 4, 1, 1 and 1 tiles for the dancers, the band, a cake and Grandmother',
                 'Twenty-three tiles, first as 16, 4, 1, 1 and 1, then as 9, 9, 4 and 1',
-                'A table with four rows of four products each: the new sides in the rule of Euler with their signs',
-                'Seven chairs from 0 to 6. The blue guests 0, 1, 2, 3 sit on 0, 1, 4, 2 and the orange ones on 6, 5, 2, 4',
+                'A table with four rows of four products each: the new sides in Euler’s identity with their signs',
+                'Seven chairs from 0 to 6. The blue guests 0, 1, 2, 3 sit on 0, 1, 4, 2 and the orange ones on 6, 5, 2, 4. Two guests meet on chair 2 and two on chair 4',
                 'Floors with the sides 3 and 1 become floors with the sides 2 and 1. The sides 2 and 0 become 1 and 1',
                 'Stairs that go down from 18 to 9, 5, 2 and 1, with the four sides below each step',
-                'A large locked box with n and four small locked boxes with a², b², c² and d²',
-                'Six steps: four floors, the rule of Euler, guests and chairs, even m, odd m, down to 1']),
+                'A large locked box with n and four small locked boxes with the sides a, b, c and d',
+                'Six steps: four floors, Euler’s identity, guests and chairs, even m, odd m, down to 1']),
     'vi': dict(
         who=['người nhảy', 'ban nhạc', 'cái bánh', 'Bà'], greedy='sàn lớn nhất trước: năm sàn', good='bốn sàn', row='cạnh',
-        x='x', y='y', meet='x = 2 và y = 3 gặp nhau', half='chia đôi', total=['9 + 1 + 4 + 0 = 14', '4 + 1 + 1 + 1 = 7'],
+        x='x', y='y', meet='hai khách gặp nhau', half='chia đôi', total=['9 + 1 + 4 + 0 = 14', '4 + 1 + 1 + 1 = 7'],
         steps=['chia đôi', 'r nhỏ hơn', 'r nhỏ hơn', 'chia đôi'], box='con số đã khóa', sides='bốn cạnh đã khóa', check='Các hộp khớp với nhau, nên n không âm.',
-        road=[('Bốn sàn', 'có thể để trống'), ('Quy tắc Euler', 'chỉ cần số nguyên tố'), ('Khách và ghế', 'một bội của p'),
+        road=[('Bốn sàn', 'có thể để trống'), ('Hằng đẳng thức Euler', 'chỉ cần số nguyên tố'), ('Khách và ghế', 'một bội của p'),
               ('Số m chẵn', 'chia đôi'), ('Số m lẻ', 'r nhỏ hơn, khác 0'), ('Xuống đến 1', 'lát được p')],
         titles=['Bốn sàn có 4, 1, 1 và 1 viên cho người nhảy, ban nhạc, cái bánh và Bà',
                 'Hai mươi ba viên gạch, trước tiên là 16, 4, 1, 1 và 1, sau đó là 9, 9, 4 và 1',
-                'Bảng bốn hàng, mỗi hàng bốn tích: các cạnh mới trong quy tắc Euler cùng với dấu',
-                'Bảy chiếc ghế từ 0 đến 6. Khách màu xanh 0, 1, 2, 3 ngồi ở 0, 1, 4, 2, khách màu cam ngồi ở 6, 5, 2, 4',
+                'Bảng bốn hàng, mỗi hàng bốn tích: các cạnh mới trong hằng đẳng thức Euler cùng với dấu',
+                'Bảy chiếc ghế từ 0 đến 6. Khách màu xanh 0, 1, 2, 3 ngồi ở 0, 1, 4, 2, khách màu cam ngồi ở 6, 5, 2, 4. Ghế 2 và ghế 4 đều có hai khách',
                 'Các sàn cạnh 3 và 1 thành các sàn cạnh 2 và 1. Các cạnh 2 và 0 thành 1 và 1',
                 'Cầu thang đi xuống từ 18 đến 9, 5, 2 và 1, dưới mỗi bậc là bốn cạnh',
-                'Một hộp lớn đã khóa chứa n và bốn hộp nhỏ đã khóa chứa a², b², c² và d²',
-                'Sáu bước: bốn sàn, quy tắc Euler, khách và ghế, số m chẵn, số m lẻ, xuống đến 1']),
+                'Một hộp lớn đã khóa chứa n và bốn hộp nhỏ đã khóa chứa các cạnh a, b, c và d',
+                'Sáu bước: bốn sàn, hằng đẳng thức Euler, khách và ghế, số m chẵn, số m lẻ, xuống đến 1']),
 }
 
 
@@ -57,7 +57,8 @@ def village(t, num):
     s.path('M383 168q8 9 16 0q8 9 16 0', stroke=GREEN, width=2.5)
     s.line(399, 160, 399, 147, INK, 2.5)
     s.dot(399, 143, ORANGE, 3.5)
-    s.add(kit.person(GRANDMOTHER, 553, 178, .82, -1))
+    s.path('M574 128v68M548 196v-24h26', stroke=INK, width=3.5)
+    s.add(kit.person(GRANDMOTHER, 556, 178, .82, -1))
     return s
 
 
@@ -100,7 +101,8 @@ def seven_chairs(t, num):
             y = 136 - n * 50
             s.add(f'<circle cx="{x + 2}" cy="{y}" r="23" fill="{colour}" fill-opacity=".3" stroke="{colour}" stroke-width="2"/>')
             s.text(x + 2, y + 5, f'{letter} = {v}', size=14, bold=True)
-    s.text(60 + 4 * 90, 40, t['meet'], bold=True)
+    for c in (2, 4):
+        s.text(62 + c * 90, 44, t['meet'], bold=True, size=15)
     return s
 
 
@@ -149,9 +151,10 @@ def boxes(t, num):
     s.text(198, 104, '=', size=26, bold=True)
     for i, letter in enumerate('abcd'):
         x = 236 + i * 114
-        lock(s, x, 66, 74, 60, letter + '²', FOUR[i])
+        lock(s, x, 66, 68, 60, letter, FOUR[i])
+        s.text(x + 76, 74, 2, size=17, bold=True)
         if i < 3:
-            s.text(x + 94, 103, '+', size=24, bold=True)
+            s.text(x + 97, 103, '+', size=24, bold=True)
     s.text(446, 170, t['sides'])
     s.text(350, 212, t['check'], bold=True)
     return s

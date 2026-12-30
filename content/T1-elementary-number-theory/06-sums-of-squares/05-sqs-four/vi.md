@@ -2,7 +2,7 @@
 title: Bốn hình vuông lúc nào cũng đủ
 form: 2
 quote: "Tôi chơi đàn là vì cái bánh. Cứ cho cái bánh một sàn riêng, tôi sẽ chơi đúng nốt."
-by: "Người kéo vĩ cầm thứ hai trong ban nhạc"
+by: "Người kéo vĩ cầm bè hai trong ban nhạc"
 ---
 
 Bác Rennagrun cắn một miếng bánh và cắn trúng một lá thư.
@@ -19,7 +19,7 @@ Bác Rennagrun đọc to lên, rồi xin lỗi tờ giấy, vì bác đã lỡ c
 
 Luật mới là thế này. Xe $n$ viên được lát thành bốn sàn vuông, $n=a^2+b^2+c^2+d^2$. Sàn có thể để trống, nên xe nào lát được hai sàn thì cũng lát được bốn. Làng mười một người có thể quay lại, vì $11=9+1+1+0$, và bây giờ bác làm bánh đã có chỗ.
 
-Cậu bé Oliver bắt tay vào ngay, và cậu có cách riêng. Lát sàn lớn nhất có thể, rồi lát sàn lớn nhất từ chỗ còn lại, cứ thế mà làm. Trong một hồi lâu mọi việc đều ổn. Rồi đến xe hai mươi ba viên.
+Cậu bé Oliver bắt tay vào ngay, và cậu có cách riêng. Lát sàn lớn nhất có thể, rồi lát sàn lớn nhất từ chỗ còn lại, cứ thế mà làm. Lúc đầu mọi việc đều ổn. Rồi đến xe hai mươi ba viên.
 
 ![Hình 2. Xe hai mươi ba viên. Ai bắt đầu bằng sàn lớn nhất thì cần năm sàn. Bắt đầu bằng chín viên thì bốn sàn là đủ.](figs/02-vi.svg)
 
@@ -33,15 +33,15 @@ Cậu lát mười sáu viên, rồi bốn viên, thế là còn ba viên lẻ m
 | $28$ | $25+1+1+1$ |
 | $1001$ | $961+36+4+0$ |
 
-Alice thử thêm hai mươi xe nữa, xe nào cũng được. Cô nghĩ biết đâu chỉ là các xe nhỏ gặp may, còn ở tận đâu đó, chừng một trăm nghìn viên, sẽ có một xe cần đến sàn thứ năm. Có thử mãi thì cũng không biết được. Dù bạn đã thử đến một triệu, xe thứ một triệu lẻ một vẫn chưa hứa với bạn điều gì.
+Alice thử thêm hai mươi xe nữa, xe nào cũng được. Cô nghĩ biết đâu chỉ là các xe nhỏ gặp may, còn ở tận đâu đó, chừng một trăm nghìn viên, sẽ có một xe cần đến sàn thứ năm. Có thử mãi thì cũng không biết được. Thử hết các xe đến một triệu viên rồi, ta vẫn chưa biết gì về xe tiếp theo.
 
 ## Bốn cạnh nhân bốn cạnh
 
-Với hai sàn, biết các phần của xe gạch là một điều có ích. Quy tắc nhân ở truyện 6.3 gộp hai xe tốt thành một xe tốt. Có quy tắc như thế cho bốn sàn không? Có, và ta chỉ còn biết ngạc nhiên rằng đã có người tìm ra. Leonhard Euler viết ra nó năm 1748:
+Hồi còn hai sàn, biết xe gạch gồm những thừa số nào là đỡ được khối việc. Quy tắc nhân ở truyện 6.3 gộp hai xe tốt thành một xe tốt. Có quy tắc như thế cho bốn sàn không? Có, và Leonhard Euler đã viết ra năm 1748. Ông tìm ra bằng cách nào thì truyện này không kể. Người ta gọi đó là **hằng đẳng thức Euler**:
 
 $$\begin{gathered}(a^2+b^2+c^2+d^2)(w^2+x^2+y^2+z^2)=\\(aw+bx+cy+dz)^2+(ax-bw+cz-dy)^2\\{}+(ay-bz-cw+dx)^2+(az+by-cx-dw)^2\end{gathered}$$
 
-Trông như một tai nạn trong nhà in. Nhưng ta có thể kiểm tra bằng tay, và chỉ phải xem hai loại số hạng.
+Trông như nhà in đánh đổ khay chữ. Nhưng ta có thể kiểm tra bằng tay, và chỉ phải xem hai loại số hạng.
 
 ![Hình 3. Bốn cạnh mới. Mỗi hàng có bốn tích, và mỗi tích trong mười sáu tích xuất hiện đúng một lần.](figs/03-vi.svg)
 
@@ -49,17 +49,17 @@ Khi bình phương bốn hàng rồi cộng lại, trước hết ta được b�
 
 Thế là tích của hai xe lát được bốn sàn cũng là một xe lát được bốn sàn. Các xe $0$ và $1$ vốn là số chính phương, mọi số khác đều là tích của các số nguyên tố, và $2=1+1+0+0$. *Lát được các số nguyên tố lẻ thì lát được tất cả.*
 
-Ba sàn có đủ không? Với ba sàn thì ngay cả một quy tắc như thế cũng không có. $3=1+1+1$ và $21=16+4+1$, nhưng với $3\cdot21=63$ thì ba bình phương không đủ, bạn thử hết các trường hợp là thấy. Sau số hai, bốn là số đầu tiên mà phép nhân này làm được.
+Ba sàn có đủ không? Với ba sàn thì ngay cả một quy tắc như thế cũng không có. $3=1+1+1$ và $21=16+4+1$, nhưng với $3\cdot21=63$ thì ba bình phương không đủ, bạn thử hết các trường hợp là thấy. Hai sàn thì có quy tắc nhân, ba sàn thì không, đến bốn sàn lại có.
 
 ## Tám vị khách và bảy chiếc ghế
 
 Vậy cho $p$ là một số nguyên tố lẻ. Tìm ngay bốn bình phương cho $p$ thì khó. Tìm cho *một bội nào đó* của $p$ thì đỡ khó hơn nhiều. Ta làm bằng những chiếc ghế, như ở truyện 6.1.
 
-Lấy $p=7$. Bốn vị khách đầu mang các số $x=0,1,2,3$, và mỗi người ngồi vào chiếc ghế mang số dư của $x^2$. Bốn vị khách nữa mang các số $y=0,1,2,3$, và họ ngồi vào ghế mang số dư của $-1-y^2$.
+Lấy $p=7$. Bốn vị khách đầu mang các số $x=0,1,2,3$, và mỗi người ngồi vào chiếc ghế mang số dư của $x^2$. Bốn vị khách nữa mang các số $y=0,1,2,3$. Họ ngồi ở đâu? Ta muốn $x^2+y^2+1$ là bội của $7$. Muốn thế thì $x^2$ và $-1-y^2$ phải có cùng số dư. Vậy khách $y$ ngồi vào ghế mang số dư của $-1-y^2$. Gặp số âm thì cứ cộng thêm $7$ cho đến khi hết âm. Với $y=3$, ta được $-10+14=4$.
 
-![Hình 4. Bảy chiếc ghế cho số nguyên tố 7. Khách màu xanh ngồi theo số dư của bình phương, khách màu cam theo số dư của −1 − y². Trên ghế 4 có hai người gặp nhau: x = 2 và y = 3.](figs/04-vi.svg)
+![Hình 4. Bảy chiếc ghế cho số nguyên tố 7. Khách màu xanh ngồi theo số dư của bình phương, khách màu cam theo số dư của −1 − y². Trên ghế 2 và trên ghế 4 đều có hai người gặp nhau.](figs/04-vi.svg)
 
-Hai người cùng nhóm không bao giờ chung ghế. Nếu $7$ là ước của $x^2-x'^2=(x-x')(x+x')$ thì $7$ phải là ước của một trong hai ngoặc, mà cả hai đều nhỏ hơn $7$. Vậy có tám khách, mỗi nhóm bốn người, và có bảy chiếc ghế. Phải có một người nhóm đầu ngồi chung với một người nhóm sau. Ở đây chuyện ấy còn xảy ra hai lần. Hãy lấy ghế $4$, với $x=2$ và $y=3$:
+Hai người cùng nhóm không bao giờ chung ghế. Nếu $7$ là ước của $x^2-x'^2=(x-x')(x+x')$ thì $7$ phải là ước của một trong hai ngoặc, mà cả hai đều nhỏ hơn $7$ và khác $0$, vì $x$ và $x'$ khác nhau và nằm từ $0$ đến $3$. Vậy có tám khách, mỗi nhóm bốn người, và có bảy chiếc ghế. Phải có một người nhóm đầu ngồi chung với một người nhóm sau. Ở đây chuyện ấy còn xảy ra hai lần. Hãy lấy ghế $4$, với $x=2$ và $y=3$:
 
 $$2^2+3^2+1^2+0^2=14=2\cdot7$$
 
@@ -79,21 +79,21 @@ Lúc nào cũng tìm được những cặp như thế sao? Nếu tổng là s�
 
 ## Bội lẻ cũng nhỏ đi
 
-Nếu $m$ lẻ và khác $1$ thì không chia đôi được. Lấy $21=3\cdot7$ với các sàn $16+4+1+0$, vậy $m=3$ và các cạnh là $4,2,1,0$. Lần này hãy thay mỗi cạnh bằng số dư khi chia cho $3$, nhưng lấy số dư *gần không nhất*, và cho phép dấu trừ: $1,-1,1,0$. Đó là những số nhỏ. Tổng bình phương của chúng là $3=3\cdot1$, lại là một bội của $m$, vì điều đó do các số dư quyết định.
+Nếu $m$ lẻ và khác $1$ thì không chia đôi được. Lấy $21=3\cdot7$ với các sàn $16+4+1+0$, vậy $m=3$ và các cạnh là $4,2,1,0$. Lần này hãy thay mỗi cạnh bằng số dư khi chia cho $3$, nhưng lấy số dư *gần số 0 nhất*, và cho phép dấu trừ: $1,-1,1,0$. Đó là những số nhỏ. Tổng bình phương của chúng là $3=3\cdot1$. Tổng này lại là một bội của $m$, vì mỗi số nhỏ có cùng số dư với cạnh của nó.
 
-Giờ đến lượt Euler. Đặt $a,b,c,d=4,2,1,0$ và $w,x,y,z=1,-1,1,0$ vào quy tắc của ông. Bốn cạnh mới là $3$, $-6$, $3$ và $3$, và tổng bình phương của chúng là $21\cdot3=63$. Cạnh nào cũng chia hết cho $3$. Còn lại các cạnh $1,-2,1,1$, và
+Bây giờ dùng hằng đẳng thức Euler. Đặt $a,b,c,d=4,2,1,0$ và $w,x,y,z=1,-1,1,0$ vào đó. Bốn cạnh mới là $3$, $-6$, $3$ và $3$, và tổng bình phương của chúng là $21\cdot3=63$. Cạnh nào cũng chia hết cho $3$. Còn lại các cạnh $1,-2,1,1$, và
 
 $$1^2+2^2+1^2+1^2=7$$
 
-Đây không phải là may mắn. Viết bội ấy là $m\cdot p$, và tổng bình phương của các số dư nhỏ là $m\cdot r$.
+Lúc nào cũng được như vậy sao? Viết bội ấy là $m\cdot p$, và tổng bình phương của các số nhỏ là $m\cdot r$. Ở đây $m=3$, $p=7$ và $r=1$.
 
-- Cả bốn cạnh mới đều là bội của $m$. Cạnh thứ nhất có cùng số dư với $a^2+b^2+c^2+d^2$, tức là $0$. Cạnh thứ hai có cùng số dư với $ab-ba+cd-dc=0$, và hai cạnh còn lại cũng giống cạnh thứ hai.
-- Vậy có thể chia mỗi cạnh cho $m$, và chia tổng cho $m^2$. Từ $mp\cdot mr$ còn lại $r\cdot p$.
-- Và $r$ nhỏ hơn $m$, vì mỗi số dư ấy có độ lớn nhỏ hơn $\tfrac m2$, nên bốn bình phương cộng lại nhỏ hơn $m^2$.
+- Cả bốn cạnh mới đều là bội của $m$. Cạnh thứ nhất là $4\cdot1+2\cdot(-1)+1\cdot1+0\cdot0=3$. Ở đây $1$ có cùng số dư với $4$, còn $-1$ có cùng số dư với $2$. Vậy cạnh ấy có cùng số dư với $4\cdot4+2\cdot2+1\cdot1+0\cdot0=21$, tức là $0$. Viết bằng chữ, $aw+bx+cy+dz$ có cùng số dư với $a^2+b^2+c^2+d^2=mp$. Cũng thế, cạnh thứ hai có cùng số dư với $ab-ba+cd-dc=0$, cạnh thứ ba với $ac-bd-ca+db=0$, cạnh thứ tư với $ad+bc-cb-da=0$.
+- Vậy có thể chia mỗi cạnh cho $m$. Khi đó tổng các bình phương được chia cho $m\cdot m$. Trong ví dụ, $21\cdot3$ chia cho $9$ còn $7$. Viết bằng chữ, $mp\cdot mr$ chia cho $m\cdot m$ còn $r\cdot p$.
+- Và $r$ nhỏ hơn $m$, vì mỗi số nhỏ nằm giữa $-\tfrac m2$ và $\tfrac m2$. Bình phương của nó nhỏ hơn $\tfrac{m^2}4$, nên bốn bình phương cộng lại nhỏ hơn $m^2$.
 
 Có thể xảy ra $r=0$ không? Khi đó mọi số dư đều bằng $0$, nên $m$ là ước của cả bốn cạnh, $m^2$ là ước của $mp$, và $m$ là ước của số nguyên tố $p$. Nhưng $m$ nằm giữa $1$ và $p$. Vậy chuyện đó không xảy ra.
 
-Thế là mỗi bội dẫn đến một bội nhỏ hơn, cho đến khi $m=1$. Một con đường như vậy, trên đó các số nguyên dương nhỏ dần và buộc phải dừng, gọi là **phép xuống thang**. Đây là các bậc thang cho số $67$. Những chiếc ghế đã cho $26^2+23^2+1^2+0^2=1206$:
+Thế là mỗi bội dẫn đến một bội nhỏ hơn, cho đến khi $m=1$. Cách đi như vậy, mỗi bước một số nguyên dương nhỏ hơn nên phải có lúc dừng, gọi là **phép xuống thang**. Đây là các bậc thang cho số $67$. Những chiếc ghế đã cho $26^2+23^2+1^2+0^2=1206$:
 
 | Bội | $m$ | Bốn cạnh |
 |---:|---:|---|
@@ -105,34 +105,34 @@ Thế là mỗi bội dẫn đến một bội nhỏ hơn, cho đến khi $m=1$.
 
 ![Hình 6. Phép xuống thang cho 67. Số m chẵn thì chia đôi, số m lẻ thì thay bằng r nhỏ hơn, và khi đến 1 thì lát được số nguyên tố.](figs/06-vi.svg)
 
-Vậy là chắc chắn. *Mỗi số là tổng của bốn bình phương*, và không xe gạch nào vượt đồi tới đây lại cần đến sàn thứ năm. Joseph-Louis Lagrange là người đầu tiên công bố một chứng minh, vào năm 1770.
+Vậy là chắc chắn. *Mỗi số nguyên không âm là tổng của bốn bình phương*, và không xe gạch nào cần đến sàn thứ năm. Joseph-Louis Lagrange là người đầu tiên công bố một chứng minh, vào năm 1770.
 
 ## Chiếc hộp khóa
 
 Ngoài bác Rennagrun thì ai cần đến chuyện này? Hãy tưởng tượng bạn khóa một con số trong hộp. Đó có thể là giá bạn trả trong một cuộc đấu giá. Người khác có quyền được biết số ấy không âm, nhưng bạn không muốn cho họ xem. Vậy bạn tìm bốn cạnh với $n=a^2+b^2+c^2+d^2$ và khóa luôn cả bốn.
 
-![Hình 7. Bốn cạnh đã khóa cho thấy con số trong hộp không âm, và không cho thấy điều gì khác.](figs/07-vi.svg)
+![Hình 7. Bốn cạnh đã khóa cho thấy con số trong hộp không âm. Con số và các cạnh vẫn được giữ kín.](figs/07-vi.svg)
 
-Có những ổ khóa làm bằng các số lớn, nhờ đó đứng bên ngoài cũng kiểm tra được các hộp có khớp với nhau không mà chẳng cần mở hộp nào. Tổng các bình phương không bao giờ âm, thế là mọi người yên tâm. Định lý thì cần cho người trung thực. Không có định lý, có thể con số của họ hoàn toàn hợp lệ mà họ không cách nào chứng minh. Với bốn bình phương thì lúc nào cũng chứng minh được.
+Có những ổ khóa làm bằng các số lớn, nhờ đó đứng bên ngoài cũng kiểm tra được các hộp có khớp với nhau không mà chẳng cần mở hộp nào. Tổng các bình phương không bao giờ âm, thế là mọi người yên tâm. Còn định lý cho biết: số nào không âm thì cũng tìm được bốn cạnh như thế.
 
 ## Con đường đã đi
 
 ![Hình 8. Những chiếc ghế cho ta một bội, và phép xuống thang biến bội ấy thành số nguyên tố.](figs/08-vi.svg)
 
-Làng bảy người nhảy đến nửa đêm. Bà ngồi trên viên gạch của mình, gõ thìa giữ nhịp, và cuối buổi thì Bà hát theo bất cứ điệu nào mà cây vĩ cầm thứ hai đang kéo:
+Làng bảy người nhảy đến nửa đêm. Bà ngồi trên viên gạch của mình, gõ thìa giữ nhịp, và cuối buổi thì Bà hát theo bất cứ điệu nào mà vĩ cầm bè hai đang kéo:
 
 ::: {.verse}
 **Viên gạch của Bà**
 
 | Một sàn để khách xoay vòng,
-| Một sàn cho nhạc thong dong suốt chiều.
-| Bánh thơm một chỗ đáng yêu,
-| Ghế bà một góc, đủ điều ấm êm.
+| Một sàn cho nhạc thong dong kéo đàn.
+| Bánh thơm cũng có một sàn,
+| Ghế Bà kê cạnh, hân hoan ngắm nhìn.
 |
-| Ngàn viên gạch nữa chở thêm,
-| Bốn sàn vuông vắn, trong đêm đủ rồi.
-| Trống đàn cứ việc chơi thôi,
-| Còn bà nhắm mắt, lên đồi chiêm bao.
+| Ngàn viên hay vạn, cứ tin:
+| Bốn sàn là đủ để in gót giày.
+| Khách còn nhảy nhót vui say,
+| Riêng Bà nhắm mắt, ngủ ngay giữa chừng.
 :::
 
 Nhưng khuya hôm ấy, lúc xoa hai đầu gối, bác Rennagrun bắt đầu tính. Bốn sàn là bốn lần quỳ xuống. Nhiều khi có một sàn để trống, còn với làng mười ba người thì trống đến hai. Nếu biết trước xe nào thật sự cần sàn thứ tư thì bác đỡ được bao nhiêu công. Đó là những xe nào?
@@ -149,23 +149,23 @@ Nhưng khuya hôm ấy, lúc xoa hai đầu gối, bác Rennagrun bắt đầu t
 
 Cách đọc các ký hiệu: $\sum$ nghĩa là cộng lại. Dòng ở dưới cho biết cộng những gì: mọi $d$ là ước của $n$ mà không chia hết cho $4$. Với $n=7$, ta được $8\,(1+7)=64$. Bạn có thể kiểm tra: cạnh $2$ có bốn chỗ để đứng, mỗi cạnh trong bốn cạnh có hai dấu, và $4\cdot16=64$. Công thức này không được chứng minh ở đây. Có nó thì sẽ có thêm một chứng minh nữa cho định lý, vì tổng ấy ít nhất bằng $1$.
 
-Giả thiết $p$ là số nguyên tố được dùng ở đâu? Ở hai chỗ. Những chiếc ghế cần giả thiết ấy để không ai cùng nhóm ngồi chung ghế, và phép xuống thang cần nó để $r$ khác $0$. Với hợp số thì hằng đẳng thức Euler ghép các phần lại.
+Giả thiết $p$ là số nguyên tố được dùng ở đâu? Ở hai chỗ. Những chiếc ghế cần giả thiết ấy để không ai cùng nhóm ngồi chung ghế, và phép xuống thang cần nó để $r$ khác $0$. Với hợp số thì hằng đẳng thức Euler ghép các thừa số lại.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Bốn sàn | Người nhảy, ban nhạc, cái bánh, Bà | Lát mọi xe gạch, bao nhiêu viên cũng được |
-| Hằng đẳng thức Euler | Bảng có mười sáu tích | Đưa về các số nguyên tố |
+| Hằng đẳng thức Euler | Bảng có mười sáu tích | Chỉ còn phải lát các số nguyên tố lẻ |
 | Hai nhóm khách | Tám khách, bảy ghế | Tìm một bội của $p$ |
 | Bội chẵn | Nửa tổng, nửa hiệu | Chia đôi $m$ |
-| Bội lẻ | Các số dư gần không nhất | Đổi $m$ lấy một $r$ nhỏ hơn |
+| Bội lẻ | Các số dư gần số 0 nhất | Đổi $m$ lấy một $r$ nhỏ hơn |
 | Phép xuống thang | Cầu thang dừng ở $1$ | Biết chắc là sẽ tới nơi |
 
 ## Thử nghĩ xem
 
 1. Bạn hãy tự chia đôi $26^2+23^2+1^2+0^2$. Những cạnh nào đi với nhau?
-2. Hãy lát $77$ thành bốn sàn, từ $7=4+1+1+1$ và $11=9+1+1+0$ với quy tắc của Euler.
+2. Hãy lát $77$ thành bốn sàn, từ $7=4+1+1+1$ và $11=9+1+1+0$ với hằng đẳng thức Euler.
 3. Vì sao với hai bình phương thì không xuống thang được cho số nguyên tố $7$?
 
 ::: {.answers}
@@ -174,10 +174,10 @@ Giả thiết $p$ là số nguyên tố được dùng ở đâu? Ở hai chỗ.
 
 ## Ghi chú lịch sử
 
-**Lại một chứng minh bị thất lạc.** Năm 1621, Claude Gaspard Bachet cho in cuốn *Arithmetica* của Diophantus. Ông nhận thấy khi chia một số thành bốn bình phương, Diophantus không nêu điều kiện nào. Từ đó ông đoán rằng không cần điều kiện gì. Fermat có một chứng minh bằng phép xuống thang, ấy là theo lời ông, và ông giữ kín. Euler không làm xong được. Một bài ông viết năm 1751 dừng lại ngay trước đích, với bình phương của các phân số. Năm 1770, Lagrange ở Berlin hoàn tất, nhờ dùng hằng đẳng thức của Euler. Nhân tiện, Bachet còn viết một cuốn sách câu đố, có trò chơi bài và chuyện qua sông. Trong sách không có cái bánh nào.
+**Lại một chứng minh bị thất lạc.** Năm 1621, Claude Gaspard Bachet cho in cuốn *Arithmetica* của Diophantus. Ông nhận thấy khi chia một số thành bốn bình phương, Diophantus không nêu điều kiện nào. Từ đó ông đoán rằng không cần điều kiện gì. Fermat có một chứng minh bằng phép xuống thang, ấy là theo lời ông, và ông giữ kín. Euler không làm xong được. Một bài ông viết năm 1751 dừng lại ngay trước đích, với bình phương của các phân số. Năm 1770, Lagrange ở Berlin hoàn tất, nhờ dùng hằng đẳng thức của Euler. Ông Bachet này còn viết một cuốn sách câu đố, có trò chơi bài và chuyện qua sông. Trong sách không có cái bánh nào.
 
 *Nguồn: MathWorld, "Lagrange's Four-Square Theorem"; Euler Archive, E242; MacTutor, "Bachet" và "Lagrange".*
 
-**Không âm, nhưng là bao nhiêu?** Năm 2003, Helger Lipmaa mô tả cách dùng định lý Lagrange để chứng minh rằng một con số đã khóa không phải là số âm. Ông nghĩ đến việc bỏ phiếu bằng máy tính và các cuộc đấu giá, nơi người ta phải chứng tỏ con số của mình là hợp lệ mà vẫn muốn giữ kín. Muốn vậy phải tìm được bốn bình phương thật nhanh, và bài báo đưa ra một cách làm. Thế là định lý cũ phải chờ hơn hai trăm năm mới có người dùng nó để giữ một bí mật.
+**Không âm, nhưng là bao nhiêu?** Năm 2003, Helger Lipmaa mô tả cách dùng định lý Lagrange để chứng minh rằng một con số đã khóa không phải là số âm. Ông nghĩ đến việc bỏ phiếu bằng máy tính và các cuộc đấu giá, nơi người ta phải chứng tỏ con số của mình là hợp lệ mà vẫn muốn giữ kín. Muốn vậy phải tìm được bốn bình phương thật nhanh, và bài báo đưa ra một cách làm.
 
 *Nguồn: H. Lipmaa, "On Diophantine complexity and statistical zero-knowledge arguments", ePrint 2003/105 (Asiacrypt 2003).*
