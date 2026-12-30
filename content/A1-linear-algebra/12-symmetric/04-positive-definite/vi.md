@@ -1,221 +1,183 @@
 ---
 title: Chiếc bát luôn đưa viên bi về đáy
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Thứ bảy lò nung mới nhóm lửa, và từ nay đến đó Alice với Oliver phụ việc cho ông Frederick thợ gốm. Cái đĩa lớn đã xong. Mép đĩa vẽ được từ một phương trình, và trong đó con số lớn nghĩa là đường dốc. Bây giờ trên tấm ván thứ ba có bốn mươi cái bát. Bát chỉ phải làm mỗi một việc: hạt đậu cuối cùng phải lăn về giữa. Oliver đã hứa sẽ thử giúp.
-:::
+Ông Frederick chỉ tin một nhà phê bình, và đó là một viên bi. Mỗi khi có chiếc bát mới rời bàn xoay, ông đặt viên bi gần miệng bát rồi thả tay. Viên bi lăn về đáy thì chiếc bát dùng được. Viên bi không về thì chiếc bát trở lại thành đất sét.
 
-Thứ năm, Oliver dậy trước cả bác thợ bánh mì. Lúc chị Umber bước vào xưởng, trên mũi có một vệt trắng, thì cậu đã ngồi bệt giữa đám bát. Trên bức tường sau lưng cậu đầy vạch phấn, bó thành từng bó năm.
-
-"Tám mươi," cậu nói. "Cả tám mươi lần đều về."
-
-Cậu làm cho chị xem. Đáy bát nào ông Frederick cũng rạch dấu của mình, một dấu thập nhỏ, hai đường vuông góc với nhau. Oliver đặt viên bi lên đường thứ nhất, cách tâm một đốt ngón tay, rồi buông ra. Viên bi lăn về, trớn qua một chút, nghĩ lại, rồi nằm yên ở chính giữa. Sau đó cậu làm y như thế trên đường thứ hai.
-
-"Nhìn bằng mắt thì không thấy đâu," cậu nói. "Đáy bát gần như phẳng. Chỉ hơn nhau vài sợi tóc. Nhưng viên bi thì biết. Hướng này dốc lên, *và* hướng kia cũng dốc lên."
-
-Ông Frederick đã vào từ lúc nào, đứng sau lưng họ. Ông nhìn những vạch phấn, rồi nhìn viên bi.
-
-"Hướng nào cũng thế à?" ông hỏi.
-
-"Cả hai hướng ạ," Oliver đáp, và cậu lấy làm hãnh diện.
-
-Ông Frederick đứng lại lâu hơn mọi khi một chút. Rồi ông chậm rãi gật đầu và ra bàn xoay.
-
-## Đường thứ ba
-
-Chị Umber vẽ một vòng xanh vào lòng mỗi cái bát. Vòng nào cũng đẹp, vì chị vẽ một hơi là xong. Đến mười một giờ chị vẽ được ba mươi chín cái, còn cái cuối cùng nằm trên bàn, viên bi vẫn ở trong.
-
-Euclid ngồi xuống trước cái bát ấy.
-
-Nó nghiêng đầu nhìn viên bi một lúc. Rồi nó thò chân vào đẩy một cái. Viên bi lăn lên một chút rồi về. Nó đẩy nữa. Viên bi lại về. Chán thật. Nó đẩy lần thứ ba, lần này không được thẳng.
-
-Viên bi không về. Nó lăn đi như có ai gọi, mỗi lúc một nhanh, cho đến khi cộc vào thành bát. Rồi nó nằm luôn ở đó.
-
-"Nó mắc vào đâu rồi," Oliver nói.
-
-Cậu tự tay đặt viên bi về giữa rồi buông ra. Nó nằm yên. Cậu đặt chệch sang bên một chút, nó lại chạy mất. Thử một hồi thì cậu thấy nó chỉ chạy về hai chỗ, hai chỗ ấy đối diện nhau, và nằm đúng ở khoảng giữa hai đường của dấu thập.
-
-"Tại cái *này* thôi," cậu nói. "Để anh bỏ nó ra."
-
-Không ai nói gì. Alice lên tấm ván lấy một cái bát khác. Cô đặt viên bi vào, không phải trên đường thứ nhất, cũng không phải trên đường thứ hai, mà ở giữa hai đường. Cô buông tay, và nó chạy mất.
-
-![Hình 1. Đáy bát nhìn từ trên xuống. Trên cả hai đường của dấu thập viên bi đều lăn về. Trên đường thứ ba nó chạy mất.](figs/1-paw.svg)
-
-Họ thử hết. Bốn mươi lần đều như nhau, và lần nào cũng đúng đường ấy. Ông Frederick nặn mọi cái bát trên cùng một cái khuôn gỗ, nên cái nào cũng như cái nào. Một cái tốt thì cái nào cũng tốt. Xưa nay nghĩ thế vẫn thấy yên lòng.
-
-"Nhưng chỗ này nó dốc *lên*," Oliver nói, "chỗ kia nó cũng dốc *lên*. Ở giữa hai cái lên thì làm sao mà xuống được?"
-
-Bạn có bắt được một cái bát như thế không? Bạn cũng có một viên bi. Nhưng hãy nghĩ kỹ trước khi khen cái nào là bát tốt.
-
-::: {.play #forty-bowls}
-![](figs/play-still.svg)
-
-**Bát tốt hay bát hỏng.** Ở đây có bốn cái bát. Hãy xoay đường vàng rồi thả viên bi. Nếu từ đường *nào* nó cũng lăn về đáy thì bát tốt. Chỉ cần tìm được một đường mà nó không về thì cái bát phải trở lại bể đất. Trên giấy: vẽ một vòng tròn và mười hai đường đi qua tâm. Trên mỗi đường lấy một chỗ, thay vào $x^2+4xy+y^2$, ra số lớn hơn không thì tô xanh, nhỏ hơn không thì tô đỏ.
-:::
-
-## Hai số bắt tay nhau
-
-Alice lấy cây kim và cái thước nhỏ nhất, đo xem đáy bát cao hơn chỗ chính giữa bao nhiêu. Đi một đốt theo đường thứ nhất, cao hơn một sợi tóc. Đi một đốt theo đường thứ hai, cũng một sợi tóc.
-
-"Một với một," cô nói. "Anh cũng đã thấy thế. Bây giờ đi cả hai một lúc, bên này một đốt, bên kia một đốt." Cô đo hai lần. "Sáu."
-
-"Hai là đủ rồi chứ," Oliver nói.
-
-"Vâng. Vậy là dư ra bốn. Bốn ấy không phải của riêng số nào. Lại là khúc ở giữa." Rồi cô viết cái đáy bát lên mặt bàn:
+Chiếc đĩa trong thùng hàng thứ hai được nặn đúng như tấm thiếp yêu cầu. Tại điểm $(x;y)$, mặt đĩa cao
 
 $$x^2+4xy+y^2$$
 
-"Còn bây giờ một đốt tới, một đốt *lui*," cô nói.
+so với chính giữa, hoặc thấp hơn chính giữa nếu con số ấy âm. Oliver thử đĩa trước cả viên bi. Cậu ngắm từ trái sang phải: hai bên đều có độ cao $1$ rồi $4$. Cậu ngắm từ trước ra sau: cũng $1$ rồi $4$. Thế là cậu ngồi xuống trước đĩa và rót xúp.
 
-Oliver nhẩm. Một trừ bốn cộng một. "Âm hai," cậu nói. "*Thấp* hơn chỗ giữa hai sợi tóc. Chỗ ấy đâu phải thành bát, nó là cái cầu trượt."
+| Điểm | Độ cao | Nhìn từ giữa đĩa |
+|---|---|---|
+| $(1;0)$ | $1$ | dốc lên |
+| $(0;1)$ | $1$ | dốc lên |
+| $(1;1)$ | $6$ | dốc lên |
+| $(1;-1)$ | $-2$ | dốc xuống |
+| $(2;-2)$ | $-8$ | xuống rất sâu |
 
-"Cùng dấu thì hai số đỡ nhau lên," Alice nói, "trái dấu thì chúng kéo nhau xuống. Trên hai đường của anh lúc nào cũng có một số bằng không, nên anh chẳng bao giờ bắt được quả tang."
+Xúp thì không cần bảng. Xúp tìm ra hướng $(1;-1)$ ngay lập tức, chảy xuống đó, tràn qua mép, mà Oliver lại ngồi đúng góc ấy. Làm sao biết chắc một chiếc bát đúng là chiếc bát, mà không phải rót xúp thử theo mọi hướng?
 
-![Hình 2. Hai mươi bốn lối đi từ tâm. Xanh là dốc lên, đỏ là dốc xuống, xám là bằng. Cả hai đường của Oliver đều nằm trong phần xanh, nên cậu không thấy gì.](figs/2-ways.svg)
+![Hình 1. Bốn đường đi từ giữa đĩa ra. Ba đường dốc lên. Đường thứ tư dốc xuống, và xúp chỉ cần một đường như thế.](figs/01-vi.svg)
 
-Oliver nhìn những bó năm trên tường. "Ông đã hỏi anh," cậu nói. "Ông hỏi 'Hướng nào cũng thế à?' Mà anh lại trả lời là cả hai."
+::: {.verse}
+**Đĩa xúp**
 
-"Ông nói 'hướng nào' là hướng nào thật đấy," chị Umber nói. "Ông có ít lời, nên lời nào ông cũng dùng cho hết."
+| Trái phải đều dốc lên,
+| Trước sau cao như vậy.
+| Tôi rót đầy đĩa xúp,
+| Yên tâm ngồi xuống đấy.
+|
+| Nhưng có một lối chéo
+| Dốc xuống chỗ tôi ngồi.
+| Xúp tìm ra tức khắc,
+| Quần tôi ướt sũng rồi.
+|
+| Vậy trước khi rót xúp,
+| Hãy thử đủ mọi chiều.
+| Chỉ một chiều đi xuống
+| Cũng đủ giặt hơi nhiều.
+:::
 
-## Bốn mươi
+## Bát, máng và yên ngựa
 
-Ông Frederick đã đứng dậy khỏi bàn xoay. Ông lấy cái bát thứ nhất trên tấm ván xuống, nhìn vào cái vòng xanh. Rồi ông úp bàn tay ấn nó xuống bể đất ướt, cho đến khi không thấy nó nữa.
+Độ cao ấy là một dạng toàn phương, $\mathbf x\cdot A\mathbf x$, và truyện trước cho biết khi đo theo các trục của nó, ta được $\lambda_1u^2+\lambda_2v^2$. Chiếc đĩa có ma trận $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ với hai trị riêng $3$ và $-1$. Dấu trừ gây chuyện chính ở chỗ ấy: dọc theo một trục, mặt đĩa đi xuống chứ không đi lên. Mặt như thế gọi là **mặt yên ngựa**, vì hai chân người cưỡi buông xuống hai bên, còn trước mặt và sau lưng thì nhô cao. Ma trận của mặt yên ngựa gọi là **không xác định dấu**: dạng toàn phương của nó có cả giá trị dương lẫn giá trị âm.
 
-Ông không nói gì. Điều cần nói ông đã nói rồi.
+Nếu mọi trị riêng đều dương thì đi khỏi chính giữa theo hướng nào cũng là đi lên. Khi đó ma trận đối xứng $A$ gọi là **xác định dương**. Viết gọn: $\mathbf x\cdot A\mathbf x>0$ với mọi mũi tên $\mathbf x$ khác $\mathbf 0$. Đứng giữa chiếc bát và yên ngựa là **chiếc máng**. Mặt máng không dốc xuống ở phía nào cả, nhưng có một đường nằm ngang. Ma trận của nó chỉ là **nửa xác định dương**: giá trị không bao giờ âm, nhưng có thể bằng $0$ ở những điểm khác chính giữa.
 
-Đất chưa qua lửa thì lúc nào cũng nhào lại thành đất được. Thế nên lần này không tệ như lần mấy cái cốc, cũng không có tiếng *xoảng*. Gần như không có tiếng gì. Oliver thà nghe một tiếng gì đó còn hơn.
+![Hình 2. Ba mặt cong, kèm trị riêng của từng ma trận. Chỉ ở mặt thứ nhất viên bi mới lăn về đáy.](figs/02-vi.svg)
 
-Cái thứ hai cậu tự lấy. Cậu cũng úp bàn tay ấn xuống. Nó mềm hơn cậu tưởng. Rồi đến chị Umber một cái, Alice một cái, rồi lại đến lượt Oliver. Không ai vội. Những cái vòng xanh lần lượt chìm xuống, và mãi về sau, trong đất nặn cốc của ông Frederick thỉnh thoảng vẫn thấy những sợi xanh.
+Nhìn các số trong ma trận thì không đoán được đó là mặt nào. Oliver đã thử đoán. Cả bốn số của chiếc đĩa đều dương nên cậu cứ ngỡ đĩa tốt. Nhưng hãy so hai ma trận này:
 
-![Hình 3. Bốn mươi cái bát trở lại bể đất.](figs/3-tub.svg)
+| Ma trận | Các số trong đó | Dạng toàn phương | Là mặt gì |
+|---|---|---|---|
+| $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ | đều dương | $x^2+4xy+y^2$ | yên ngựa |
+| $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ | có hai số âm | $x^2+y^2+(x-y)^2$ | bát |
 
-Khi tấm ván đã trống, ông Frederick đặt cái khuôn gỗ lên bàn. Nó tròn và nhẵn như nửa quả dưa, và cả mùa đông nó đã đứng sát bức tường ẩm. Ông đặt cây giũa bên cạnh. Rồi ông nhìn Oliver, và cái nhìn ấy không hề giận.
+Ma trận thứ hai là ma trận của hai ấm trà nối bằng lò xo. Dạng của nó là tổng ba bình phương nên không thể âm. Ở ma trận thứ nhất, số hạng chứa $xy$ quá mạnh so với hai bình phương. Khi $x$ và $y$ trái dấu, nó kéo mặt đĩa xuống nhiều hơn mức hai bình phương nâng lên được.
 
-"Ông muốn biết phải gọt chỗ nào," chị Umber nói. "Và khi nào thì được dừng tay."
+## Năm cánh cửa
 
-"Khi nào hướng nào cũng dốc lên," Oliver nói. "Nhưng thế thì biết bao giờ cho hết. Cháu đâu thử được *mọi* hướng. Hai thì ít quá, mà một trăm có khi vẫn ít. Giữa hai hướng lúc nào cũng còn một hướng nữa."
+Có vô số hướng, không ai đi thử hết được. May thay, có năm cách kiểm tra chỉ cần vài con số. Alice thử lần lượt với $A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$, một chiếc bát đã được viên bi chấp nhận.
 
-Cậu ngồi xuống sàn, cầm phấn chép lại dòng ấy một lần nữa. Hôm nay cậu không muốn thử nữa. Cậu muốn *biết chắc*.
+1. **Mọi hướng.** Viết dạng toàn phương thành tổng các bình phương: $2x^2+2xy+2y^2=x^2+y^2+(x+y)^2$. Tổng này lớn hơn $0$, trừ khi $x=y=0$.
+2. **Trị riêng.** Chúng là $3$ và $1$, đều dương.
+3. **Một ma trận nhân với chuyển vị của nó.** Ở cánh cửa thứ nhất, ba số được bình phương là $x$, $y$ và $x+y$. Ma trận $R$ có ba hàng $(1;0)$, $(0;1)$ và $(1;1)$ biến $\mathbf x$ thành đúng ba số ấy. Vậy dạng toàn phương là bình phương độ dài của $R\mathbf x$, tức là $\mathbf x\cdot R^{\mathsf T}R\,\mathbf x$, và $A=R^{\mathsf T}R$. Dạng này chỉ bằng $0$ khi $R\mathbf x=\mathbf 0$. Với một chiếc bát, chỉ riêng $\mathbf x=\mathbf 0$ được phép về đó, nên các cột của $R$ phải độc lập tuyến tính.
+4. **Định thức con chính góc trái.** Cắt từ góc trên bên trái ra các hình vuông cỡ $1$, cỡ $2$, cứ thế tiếp tục, rồi tính định thức của từng hình. Ở đây ta được $2$ và $2\cdot2-1\cdot1=3$, đều dương.
+5. **Phần tử trụ.** Tách $x$ ra bằng cách thêm bớt cho đủ bình phương: $2\left(x+\tfrac12y\right)^2+\tfrac32y^2$. Hai số $2$ và $\tfrac32$ đứng trước các bình phương gọi là **phần tử trụ**, đúng những số mà phép khử để lại trên đường chéo chính. Chúng đều dương.
 
-## Hình vuông
+![Hình 3. Năm cách kiểm tra với các số của một chiếc bát và của đĩa xúp. Với mỗi ma trận, cả năm cách cho cùng một câu trả lời.](figs/03-vi.svg)
 
-"Bình phương thì hiền," một lúc lâu sau cậu nói. "Bỏ gì vào nó cũng không bao giờ xuống dưới không. Vậy anh làm một cái bình phương, rồi nhét vào đó càng nhiều càng tốt."
+Cả năm cánh cửa đều dẫn vào một căn phòng, và chiếc bát nào qua được một cửa thì cửa nào cũng qua được. Hai cửa đầu ta đã biết. Từ các trị riêng, ta còn dựng được ma trận $R$ cho cửa thứ ba. Theo các trục của mình, dạng toàn phương là $\lambda_1u^2+\lambda_2v^2$, tức là tổng bình phương của $\sqrt{\lambda_1}\,u$ và $\sqrt{\lambda_2}\,v$. Hãy để $R$ làm ra hai số này. Phải lấy căn, nên không trị riêng nào được âm.
 
-Cậu viết $(x+2y)^2$, nhân ra, được $x^2+4xy$ và bốn lần $y^2$. Thế là thừa mất ba.
+Sở dĩ dùng định thức được là vì một phần của chiếc bát vẫn là bát. Nếu chỉ cho phép những điểm có $y=0$ thì viên bi vẫn phải về đáy, và phần ấy có ma trận là hình vuông nhỏ hơn. Định thức của mỗi hình vuông như vậy bằng tích các trị riêng của nó, nên phải dương.
 
-$$x^2+4xy+y^2=(x+2y)^2-3y^2$$
+Từ các định thức, ta sang được các phần tử trụ. Phép khử lấy một hàng trừ đi bội của một hàng ở trên, và việc ấy không làm thay đổi định thức nào trong số này. Cuối cùng, dưới các phần tử trụ chỉ còn số $0$, và mỗi định thức bằng tích các phần tử trụ nằm trong nó: $2$, rồi $2\cdot\tfrac32=3$. Vậy mỗi phần tử trụ bằng một định thức chia cho định thức đứng ngay trước. Mọi định thức đều dương thì mọi phần tử trụ cũng dương, và dạng toàn phương là tổng các bình phương với những số dương đứng trước. Thế là ta lại đứng ở cửa thứ nhất.
 
-"Đây rồi," cậu nói. "Nó nằm ở *đây*. Khúc đầu thì tốt, không bao giờ hại ai. Nhưng anh có thể làm cho nó bằng không, lui hai đốt, sang một đốt, và thế là chỉ còn lại một mình anh với âm ba."
+![Hình 4. Các hình vuông ở góc của một ma trận ba hàng. Định thức của chúng là 2, 3 và 4, nên ma trận này xác định dương.](figs/04-vi.svg)
 
-"Còn nếu chỗ ấy là dấu cộng?" Alice hỏi.
+Vào cửa nào thì tùy cỡ ma trận. Với hai hàng, tính định thức là nhanh nhất. Với một nghìn hàng, máy tính dùng các phần tử trụ, vì đằng nào nó cũng phải làm phép khử, và các số ấy tự hiện ra.
 
-"Dấu cộng thì thành hai cái bình phương. Khi đó *không gì* xuống được nữa. Hướng nào cũng không." Cậu đã viết tiếp rồi, lần này viết bằng chữ: $a$ và $c$ cho hai số đứng một mình, $b$ cho một nửa của phần chung. Viên phấn kêu ken két. Trước bình phương cuối cùng hiện ra $ac-b^2$, chia cho $a$, và cậu nhìn nó, hơi ngạc nhiên. "Có thế thôi à? $a$ phải lớn hơn không. Rồi $a$ nhân $c$ phải lớn hơn $b$ nhân $b$. Hai con số! Mà chẳng cần đến viên bi."
+## Cẩn thận với số 0
 
-"Một nhân một," chị Umber giơ ngón tay ra đếm, "so với hai nhân hai. Thiếu rồi. Vậy là phần riêng của hai đứa phải mạnh hơn phần chung."
+Nghe thì có vẻ hợp lý: muốn nhận ra chiếc máng, cứ dùng những cách trên và cho phép thêm số $0$. Với trị riêng thì đúng. Với các định thức con chính góc trái thì sai. Lấy ma trận $\begin{pmatrix}0&0\\0&-1\end{pmatrix}$. Hai định thức của nó là $0$ và $0$, không số nào âm. Nhưng dạng toàn phương của nó là $-y^2$, dốc xuống ở cả hai phía, như một mái nhà. Trong ma trận này, định thức đầu bằng $0$ thì định thức sau cũng bằng $0$, dù ở vị trí cuối là số nào. Số $-1$ đứng đó bị che mất.
 
-"Đúng ạ," Oliver nói. "Thế thì chúng mới không kéo nhau xuống được."
+| Ma trận | Định thức con chính góc trái | Trị riêng | Là mặt gì |
+|---|---|---|---|
+| $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ | $1$; $0$ | $2$; $0$ | máng, vì dạng là $(x+y)^2$ |
+| $\begin{pmatrix}0&0\\0&-1\end{pmatrix}$ | $0$; $0$ | $0$; $-1$ | mái nhà, vì dạng là $-y^2$ |
 
-Ông Frederick cầm cây giũa lên.
+Vậy hễ gặp số $0$ trong các định thức ấy, hãy quay về tính trị riêng.
 
-Ông gọt hai bên khuôn mỗi bên một ít, rồi họ ấn thử một cái bát lên đó. Bây giờ phần chung chỉ còn một. Một nhân một so với một nhân một thì bằng nhau. Alice đặt viên bi lên đường thứ ba, nó không lăn về mà cũng không chạy mất. Cô đặt đâu nó nằm đấy, suốt cả đường.
+## Vì sao có câu trả lời tốt nhất
 
-"Thế này không phải cái bát," chị Umber nói. "Đây là cái máng nước."
+Đáy của chiếc bát cũng có thể nằm ở chỗ khác trên bàn. Trước hết hãy xem trường hợp một biến. Đường cong $x^2-4x$ là $(x-2)^2-4$, nên thấp nhất tại $x=2$. Nó có dạng $\tfrac12ax^2-bx$ với $a=2$, $b=4$, và $2$ chính là nghiệm của $ax=b$. Hễ $a$ dương thì lúc nào cũng vậy. Từ chỗ có $ax=b$, đi thêm một bước $h$ thì độ cao thay đổi $axh-bh+\tfrac12ah^2$. Hai số hạng đầu triệt tiêu nhau. Còn lại $\tfrac12ah^2$, và số này tăng ở cả hai phía.
 
-Ông gọt thêm. Đến chiều Alice đo được ba sợi tóc theo đường thứ nhất, ba sợi tóc theo đường thứ hai, và phần chung là một.
+Với ma trận, phép tính vẫn y như vậy. Độ cao là $\tfrac12\,\mathbf x\cdot A\mathbf x-\mathbf b\cdot\mathbf x$. Từ chỗ có $A\mathbf x=\mathbf b$, đi thêm một mũi tên $\mathbf h$ thì độ cao thay đổi
 
-$$3x^2+2xy+3y^2$$
+$$\mathbf h\cdot A\mathbf x-\mathbf h\cdot\mathbf b+\tfrac12\,\mathbf h\cdot A\mathbf h=\tfrac12\,\mathbf h\cdot A\mathbf h$$
 
-"Chín so với một," Oliver nói. Họ thả viên bi đúng một lần, chỉ để ngắm. Nó lăn về. Rồi đến lượt con mèo, và với nó viên bi cũng về, lần nào cũng về, cho đến khi nó giận dỗi bỏ đi.
+Với một chiếc bát, số này dương. Vậy điểm thấp nhất là nghiệm của $A\mathbf x=\mathbf b$, và một viên bi lăn về đáy là đã giải xong hệ phương trình. Với $\mathbf b=(4;5)$ và ma trận của Alice, viên bi dừng tại $(1;2)$.
 
-![Hình 4. Cái bát, cái máng và cái yên ngựa. Trong bát thì không gì thoát được. Trong máng có một đường mà đặt viên bi ở đâu nó nằm đấy. Trên yên ngựa thì nó tìm được lối xuống.](figs/4-three.svg)
+![Hình 5. Chiếc bát nhìn từ trên xuống, như bản đồ có các đường đồng mức. Điểm thấp nhất (1; 2) là nghiệm của hai phương trình.](figs/05-vi.svg)
 
-Giáo sư ngồi dưới chữ *i* với đĩa cháo từ sáng, mải nghe đến nỗi cháo nguội ngắt. Ông ngó vào đĩa cho chắc rồi mới nhúng thìa. Sau đó ông viết lên tường, ngay cạnh những bó năm:
+Ở chương trước, ta đi tìm câu trả lời tốt nhất cho hệ $A\mathbf x=\mathbf b$ gồm những phương trình mâu thuẫn nhau. Sai số là bình phương độ dài của $A\mathbf x-\mathbf b$. Nhân ra, phần chứa hai lần $\mathbf x$ là $\mathbf x\cdot A^{\mathsf T}A\,\mathbf x$, tức là bình phương độ dài của $A\mathbf x$. Theo cánh cửa thứ ba, đây là bát hoặc máng, không bao giờ là yên ngựa. Nếu các cột của $A$ độc lập tuyến tính thì đó là một chiếc bát, và có đúng một câu trả lời tốt nhất.
 
-> *Hai hướng dốc lên chưa thành cái bát. Hướng nào cũng phải dốc lên. Nhưng không cần thử hết. Hai con số là đủ.*
+## Bao lâu thì về đến đáy?
+
+Máy tính đi tìm điểm thấp nhất thường làm như một viên bi không biết rẽ. Từ chỗ đang đứng, viên bi tìm hướng dốc xuống nhiều nhất rồi chạy thẳng, chừng nào đường thẳng ấy còn dốc xuống. Hết dốc thì dừng, tìm lại hướng dốc nhất, rồi chạy tiếp. Trong chiếc bát gần tròn, việc này xong rất nhanh. Trong chiếc bát dài và hẹp, hướng dốc nhất đâm ngang qua lòng bát chứ không chạy dọc theo đáy, và viên bi cứ chạy qua chạy lại giữa hai thành.
+
+| Bát | Trị riêng | Số bước từ $(10;1)$ đến khi còn cách đáy chưa tới $0{,}01$ |
+|---|---|---|
+| $x^2+2y^2$ | $1$ và $2$ | $4$ |
+| $x^2+10y^2$ | $1$ và $10$ | $35$ |
+
+![Hình 6. Đường đi của viên bi từ (10; 1) về đáy trong hai chiếc bát, nhìn từ trên xuống. Trong chiếc bát hẹp, viên bi phải đi rất nhiều bước ngắn.](figs/06-vi.svg)
+
+Điều quyết định là tỉ số giữa trị riêng lớn nhất và nhỏ nhất. Những chiếc máy biết học cũng đi xuống dốc như vậy, với hàng triệu biến số. Mặt đất chúng đi không đơn giản là một chiếc bát. Nhưng ở gần một chỗ bằng phẳng, bề mặt nào cũng trông gần giống một dạng toàn phương. Nếu ma trận của dạng ấy xác định dương, chỗ đó thấp nhất so với xung quanh. Nếu có cả trị riêng dương lẫn âm, đó là yên ngựa, và vẫn còn đường đi xuống. Nếu có một trị riêng bằng $0$ còn các số khác dương thì ma trận không trả lời được, phải xem xét kỹ hơn.
+
+## Con đường đã đi
+
+![Hình 7. Năm cánh cửa vào một căn phòng, và chiếc bát dùng để làm gì.](figs/07-vi.svg)
+
+Vậy là không cần rót xúp thử theo mọi hướng, chỉ cần xem vài con số. Alice viết năm câu hỏi thành thơ lên nắp hộp đựng viên bi.
+
+::: {.verse}
+**Có phải chiếc bát không?**
+
+| Có là chiếc bát hay không?
+| Đi ra mọi phía đều trông dốc lên.
+| Trị riêng dương hết, chớ quên,
+| Chia đôi, soi ảnh hai bên khớp vừa.
+| Dương từng định thức, không chừa,
+| Trụ dương tất cả, chẳng thừa số âm.
+| Năm khung cửa, chẳng sợ nhầm:
+| Cửa nào cũng dẫn về tâm bát tròn.
+:::
+
+Oliver viết cho bảo tàng một lá thư giận dữ về chiếc đĩa. Thư trả lời đến ngay chuyến sau. Ở đó chưa ai định ăn bằng thứ ấy bao giờ. Bảo tàng có một con ngựa đá, và món đồ kia là cái yên của nó. Ông Frederick hài lòng, vì đất sét của ông không làm sai điều gì. Nhưng ông vẫn nghĩ mãi về cánh cửa thứ ba. Nếu chiếc bát nào cũng do một ma trận và bản chuyển vị của nó ghép thành, người thợ gốm sẽ muốn đúc nó bằng hai nửa khuôn khớp nhau. Giáo sư Abel bảo rằng với những con số bình thường, người ta cũng từng muốn như vậy, và gọi đó là căn bậc hai. Với một ma trận, thứ giống như căn bậc hai ấy tìm thế nào?
 
 ## Bí mật toán học
 
-Ma trận đối xứng $A$ gọi là **xác định dương** nếu $\mathbf x^{\mathsf T}A\mathbf x>0$ với *mọi* mũi tên $\mathbf x$ khác $\mathbf 0$. Nếu số ấy có thể bằng 0 nhưng không bao giờ âm thì ma trận là **nửa xác định dương**. Đó là cái máng. Nếu có mũi tên cho số dương và có mũi tên cho số âm thì ma trận là **không xác định**. Đó là cái yên ngựa.
+> Cho $A$ là ma trận đối xứng gồm các số thực, có $n$ hàng. $A$ **xác định dương** nếu $\mathbf x\cdot A\mathbf x>0$ với mọi $\mathbf x\ne\mathbf 0$. Mỗi mệnh đề sau đây đều nói cùng một điều ấy:
+>
+> 1. Mọi trị riêng của $A$ đều dương.
+> 2. $A=R^{\mathsf T}R$ với một ma trận $R$ có các cột độc lập tuyến tính.
+> 3. Cả $n$ định thức con chính góc trái đều dương.
+> 4. Phép khử không đổi chỗ các hàng cho $n$ phần tử trụ dương.
+>
+> $A$ **nửa xác định dương** nếu $\mathbf x\cdot A\mathbf x\ge0$ với mọi $\mathbf x$. Điều này đúng khi và chỉ khi không trị riêng nào âm. $A$ **không xác định dấu** nếu dạng toàn phương nhận cả giá trị dương lẫn giá trị âm.
+>
+> Nếu $A$ xác định dương thì $\tfrac12\,\mathbf x\cdot A\mathbf x-\mathbf b\cdot\mathbf x$ có đúng một điểm thấp nhất, là nghiệm của $A\mathbf x=\mathbf b$.
 
-Trên các trục chính của mục 12.3, dạng toàn phương là $\lambda_1y_1^2+\dots+\lambda_ny_n^2$. Vì thế nhìn trị riêng là biết ngay. Nó là cái bát đúng khi mọi trị riêng đều dương.
+$\mathbf 0$ là vector 0, mũi tên không dài chút nào, và dấu $\ne$ đọc là "khác". Tại $\mathbf 0$, dạng toàn phương luôn bằng $0$, nên định nghĩa phải chừa nó ra. Bốn mệnh đề cùng với định nghĩa chính là năm cánh cửa. Những tên gọi này chỉ dùng cho ma trận đối xứng.
 
-| | dạng toàn phương | hai trị riêng | $ac-b^2$ |
-| --- | --- | --- | --- |
-| cái bát | $3x^2+2xy+3y^2$ | 4 và 2 | 8 |
-| cái máng | $x^2+2xy+y^2$ | 2 và 0 | 0 |
-| yên ngựa | $x^2+4xy+y^2$ | 3 và $-1$ | $-3$ |
+## Sổ tay của Alice
 
-Nhưng không cần tính trị riêng. Việc Oliver làm gọi là đưa về bình phương đủ. Nếu $a\neq0$ thì
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Xác định dương | Chiếc bát đưa viên bi về đáy | Biết rằng có đúng một điểm thấp nhất |
+| Nửa xác định dương | Chiếc máng có một đường nằm ngang | Biết rằng điểm thấp nhất có thể không chỉ có một |
+| Không xác định dấu | Yên ngựa, nơi xúp chảy đi mất | Biết rằng còn xuống thấp hơn được |
+| Năm cách kiểm tra | Năm cánh cửa vào một căn phòng | Chọn cách đỡ tốn công nhất |
+| Điểm thấp nhất của bát | Viên bi nằm yên tại $A\mathbf x=\mathbf b$ | Đổi việc giải hệ phương trình thành việc đi xuống dốc |
+| Tỉ số các trị riêng | Bát tròn và bát hẹp | Đoán xem đi xuống mất bao lâu |
 
-$$ax^2+2bxy+cy^2=a\left(x+\frac bay\right)^2+\frac{ac-b^2}{a}\,y^2$$
+## Thử nghĩ xem
 
-Vậy ma trận hai hàng là xác định dương đúng khi $a>0$ và $ac-b^2>0$. Hai số đứng trước hai bình phương chính là hai phần tử trụ khi khử như ở Chương 2. Cỡ nào cũng thế: ma trận đối xứng là xác định dương đúng khi phép khử không đổi hàng cho toàn phần tử trụ dương, và cũng đúng khi mọi định thức của các góc trên bên trái đều dương.
+1. Trong hai ma trận $\begin{pmatrix}4&6\\6&8\end{pmatrix}$ và $\begin{pmatrix}1&2\\2&5\end{pmatrix}$, ma trận nào là của một chiếc bát?
+2. Số ở góc trên bên trái của một ma trận đối xứng là $-3$. Ma trận ấy có thể xác định dương không?
+3. Máy tính đang ở một chỗ bằng phẳng. Ma trận của bề mặt tại đó có các trị riêng $7$; $2$ và $-0{,}1$. Nó đã đến nơi chưa?
 
-Có một họ lúc nào cũng ở phía an toàn. Với ma trận $B$ bất kỳ, $\mathbf x^{\mathsf T}B^{\mathsf T}B\mathbf x=\lVert B\mathbf x\rVert^2\ge0$, vì đó là bình phương của một độ dài. Nếu các cột của $B$ độc lập thì đây là cái bát thật. Bởi vậy sai số ở Chương 11 có đúng một chỗ thấp nhất. Và khi tìm chỗ thấp nhất của một hàm trơn bất kỳ, tại mỗi điểm phẳng ta cũng hỏi câu này: các đạo hàm bậc hai làm thành cái bát, hay chỉ dốc lên theo hai hướng mà ta đã thử?
-
-## Câu đố
-
-1. Ông Frederick có cái khuôn $4x^2+2bxy+9y^2$. Số $b$ được phép lớn đến đâu để viên bi luôn lăn về?
-2. Trong hai dạng $x^2+4xy+5y^2$ và $2x^2+6xy+4y^2$ có một dạng là cái bát. Dạng nào? Với dạng kia, hãy tìm một chỗ thấp hơn chính giữa.
-3. Lấy ma trận $B$ có các hàng $(1,0)$, $(1,1)$ và $(1,2)$ rồi tính $B^{\mathsf T}B$. Vì sao chưa tính đã biết nó không thể là yên ngựa?
-4. Chị Umber lật úp một cái bát. Bây giờ đáy bát là $-x^2-y^2$. Khi đó $ac-b^2$ bằng bao nhiêu? Vì sao phép thử của Oliver vẫn không cho nó qua?
-
-::: answers
-**1.** $4\cdot9=36$ phải lớn hơn $b^2$, nên $b$ nằm giữa $-6$ và $6$. Khi $b=6$ hoặc $b=-6$ thì nó là cái máng. **2.** Dạng thứ nhất: $1\cdot5-2^2=1$, và nó bằng $(x+2y)^2+y^2$. Với dạng thứ hai, $2\cdot4-3^2=-1$. Cho bình phương đầu bằng không, lấy $x=-3$, $y=2$, được $18-36+16=-2$. **3.** $B^{\mathsf T}B=\begin{pmatrix}3&3\\3&5\end{pmatrix}$, và $3\cdot5-3^2=6$. Dạng này là bình phương của một độ dài, mà bình phương ấy không bao giờ âm. **4.** $ac-b^2=1$, lớn hơn không. Nhưng $a=-1$ thì không. Hướng nào viên bi cũng chạy mất. Phải có đủ cả hai số.
+::: {.answers}
+**Lời giải.** 1. Ma trận thứ hai. Hai định thức của nó là $1$ và $5-4=1$. Với ma trận thứ nhất, chúng là $4$ và $32-36=-4$, nên đó là yên ngựa. Theo hướng $(-3;2)$ nó xuống đến $-4$. 2. Không. Con số ấy là độ cao tại $(1;0;\dots;0)$, và ở đó bề mặt đã thấp hơn chính giữa. 3. Chưa. Theo hướng của vector riêng thứ ba, mặt đất vẫn đi xuống, dù rất thoải. Đó là một yên ngựa.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trên yên ngựa, viên bi không chạy theo một đường thẳng, trừ khi được đặt đúng trên một con đường chính. Đặt ở chỗ khác thì nó chạy theo đường cong. Viên bi thật cũng cần dốc hơn vài sợi tóc mới chịu lăn, vì mặt đất sét nhám. Và ra đến thành thì bát nào cũng dốc lên, nên hạt đậu trong cái bát hỏng không văng ra ngoài. Nó chỉ nằm sai chỗ. Còn điều chính thì đúng, và đã làm nhiều người mắc bẫy: một thứ có thể dốc lên theo mọi đường ta đã thử, mà vẫn có lối đi xuống.
+**Mắc kẹt trên yên ngựa.** Khi học, máy tính đi xuống dốc trên một bề mặt có rất nhiều chiều. Người ta thường lo nó sẽ mắc vào một cái hố nhỏ nằm cao hơn nhiều so với chỗ thấp nhất. Năm 2014, Yann Dauphin và năm tác giả khác viết rằng còn một khó khăn sâu xa hơn: các điểm yên ngựa, vốn rất nhiều khi số chiều lớn. Vùng đất quanh chúng vừa cao vừa gần như bằng phẳng, có thể làm việc học chậm hẳn lại, và còn khiến người ta tưởng nhầm là đã xuống đến đáy một cái hố. Họ đề xuất một phương pháp rời khỏi yên ngựa thật nhanh.
 
-## Trên bến tàu
-
-Trên cái khuôn mới họ chỉ kịp làm một cái bát. Nó đứng bên bức tường ấm. Không còn thời gian làm thêm, vì đất phải khô hai ngày mới vào lửa được, mà thứ bảy thì không chờ ai.
-
-"Mọi người đành mang bát nhà đi vậy," chị Umber nói. "Cũng chẳng sao. Nhà nào mà chẳng có bát."
-
-Oliver lật ngửa cái khuôn, viết phấn vào mặt dưới, để ai lấy nó trên giá xuống lần sau thì sẽ thấy.
-
-::: verse
-| Hai đường cùng dốc, vội khen,
-| khen xong mới biết, lên đèn mới hay.
-| Muốn bi lăn lại về tay,
-| thử quanh một lượt, hướng này hướng kia.
-:::
-
-Chị Umber ra chỗ lò nung. Chị mở cánh cửa sắt, bản lề rên lên. Bên trong rộng bằng cả cỗ xe ngựa, chia làm ba tầng chồng lên nhau. Trong đó sẽ có cái đĩa lớn và một ít cốc. Chị giơ đèn lên, mà ánh đèn không tới được bức vách phía sau.
-
-"Thế này thì không nhóm lò được," chị nói. "Phí củi. Lò trống một nửa thì lửa chẳng biết làm gì cho hết sức." Rồi chị lấy tay áo lau bốn chữ trên cánh cửa. *Bốn mươi cái bát.*
-
-Oliver quay lại nhìn cái bát duy nhất một lần nữa. Ông Frederick đã đến đấy trước cậu. Dưới đáy, chỗ xưa nay vẫn là dấu thập, lần này không có dấu thập. Ở đó có một vòng tròn.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Con quay lơ lửng**
-
-Một thanh nam châm có lơ lửng yên trên một thanh khác được không? Năm 1842 Samuel Earnshaw chứng minh là không, chừng nào cả hai đứng yên. Lúc nào cũng còn một lối thoát, và thanh nam châm trượt mất. Một nhà sáng chế tên Roy Harrigan vẫn cứ thử. Vài nhà vật lý bảo ông rằng việc ấy không thể làm được và ông đang phí thời gian. Nhưng nam châm của Harrigan không đứng yên. Nó là một con quay. Nó quay, và nó lơ lửng. Năm 1983 ông được cấp bằng sáng chế. Phép chứng minh vẫn đúng, còn con quay vẫn lơ lửng. Nhiều năm sau các nhà vật lý mới hiểu vì sao: trục con quay đảo theo từ trường, và nhờ thế mới có một chỗ cho nó ở yên.
-
-*Nguồn: M. D. Simon, L. O. Heflinger, S. L. Ridgway, bài về con quay từ lơ lửng, American Journal of Physics, tháng 4 năm 1997.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Yên ngựa giữa một triệu hướng**
-
-Khi máy tính học cách nhận ra ảnh, nó đi tìm chỗ thấp nhất của một vùng đất có vô số hướng. Đã lâu người ta sợ những cái hố nhỏ làm nó mắc kẹt. Năm 2014, nhóm của Yann Dauphin và Yoshua Bengio nói rằng cái khó lớn hơn là thứ khác: yên ngựa. Muốn là hố, một chỗ phẳng phải dốc lên theo *mọi* hướng, mà với chừng ấy hướng thì chuyện đó ít khi tự xảy ra. Quanh một cái yên ngựa như thế mặt đất gần như bằng phẳng. Việc học chậm lại, và trông cứ như đã tìm được chỗ thấp nhất. Vì vậy họ đề nghị một cách rời yên ngựa cho nhanh.
-
-*Nguồn: Y. Dauphin và các đồng tác giả, bài về điểm yên ngựa trong tối ưu nhiều chiều, arXiv 1406.2572.*
-:::
-
-::: links
-**Truyện sau:** 12.5, *Tách chiếc hộp thành hai nửa*. Một đơn đặt hàng một nghìn chậu hoa, và một phép tính phải đúng ngay từ lần đầu.
-
-**Quay lại:** 12.3, *Quả trứng thích nằm theo hướng nào?*, nơi cả hai con số đều dương nên chẳng ai ngạc nhiên, và 2.3, nơi phép khử dựng những bậc thang đầu tiên.
-
-**Bưu thiếp từ ga C4** (Tối ưu hóa): *"Oliver thân mến, bọn tớ tìm chỗ thấp nhất trong những thung lũng không ai nhìn thấy. Hôm qua đã tìm được. Hôm nay có một con mèo đi ngang. Edmund & Sons, chi nhánh Thung Lũng."*
-
-**Trong Math3 Handbook:** A1, mục 12.4, định nghĩa `def:positive-definite`, định nghĩa `def:positive-semidefinite` và định lý `thm:positive-definite-tests`.
-:::
+*Nguồn: Y. Dauphin và các tác giả khác, "Identifying and attacking the saddle point problem in high-dimensional non-convex optimization", 2014, arXiv:1406.2572, phần tóm tắt.*

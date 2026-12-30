@@ -1,92 +1,203 @@
-"""The pictures of A1 5.2. The keys, the floor and the swaps are drawn from the numbers of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+"""The seven pictures of A1 5.2, drawn from the keys in sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BAD, E1, E2, E3, FOURTH, W1, W2, W3, recipe
 
-BRASS, STONE, RUST = '#d3a63c', '#cfc8b8', '#9a6b4b'
-R, B, G, N, E, S = (1, 0, 0), (0, 1, 0), (0, 0, 1), (2, 1, 0), (1, 1, 1), (0, 1, 1)
-NELL, ELEANOR, SORREL = '#0f766e', '#7c3aed', '#26365e'
-COLOUR = {R: RED, B: BLUE, G: GREEN, N: NELL, E: ELEANOR, S: SORREL}
-
-
-def key(x, y, teeth, c, u=9, w=13):
-    """A short key with its bow on the left; (x, y) is the middle of the bow. A tooth is a number."""
-    n = len(teeth); x1 = x+34+n*w+8
-    p = [(x+13, y-5), (x1, y-5), (x1, y+5)]
-    for i in reversed(range(n)):
-        a, b, d = x+34+(i+1)*w, x+34+i*w, y+5+u*teeth[i]
-        if teeth[i]: p += [(a-1.5, y+5), (a-1.5, d), (b+1.5, d), (b+1.5, y+5)]
-    p.append((x+13, y+5))
-    return (f'<circle cx="{x}" cy="{y}" r="12" fill="none" stroke="{c}" stroke-width="5.5"/>'
-            f'<polygon points="{" ".join(f"{q:.1f},{r:.1f}" for q, r in p)}" fill="{c}" stroke="{c}" stroke-width="1.5" stroke-linejoin="round"/>')
-
-
-def minus(s):
-    return str(s).replace('-', '−')
-
-
-# ---- 1: the bakery
-b = ['<rect width="760" height="400" fill="#e4ecef"/><rect width="560" height="318" fill="#ecdcbd"/><path d="M0 0 H578 L560 30 H0 Z" fill="#a8492e"/>', '<rect y="318" width="760" height="82" fill="#b3ac9c"/>', *(line(0, y, 760, y, '#a19a8a', 2) for y in (340, 368))]
-b += [f'<rect x="300" y="86" width="140" height="232" fill="#7a5a3c" stroke="{INK}" stroke-width="2.5"/>', *(line(300+28*i, 88, 300+28*i, 316, '#694c31', 2) for i in range(1, 5)), f'<circle cx="424" cy="236" r="7" fill="{INK}"/>']
-b += [f'<rect x="318" y="118" width="104" height="82" rx="5" fill="#efe6d2" stroke="{WOOD}" stroke-width="5"/>']
-for i in range(3):
-    y = 137+22*i; at = (1, 1, 0)[i]
-    b += [line(330, y, 412, y, STONE, 4), line(372, y-9, 372, y+9, RED, 3.5), f'<rect x="{338+25*at}" y="{y-6}" width="18" height="12" rx="2" fill="{BRASS}" stroke="{INK}"/>']
-for x, y, s in ((330, 316, 1.0), (372, 318, 1.2), (414, 316, .9), (440, 200, .8)):
-    b.append(f'<path d="M{x} {y} c{-26*s} -22 {24*s} -40 {-4*s} -70 c{-24*s} -28 {26*s} -44 {4*s} -84" fill="none" stroke="#8d979c" stroke-width="{13*s}" stroke-linecap="round" opacity=".45"/>')
-b += [f'<rect x="60" y="120" width="170" height="110" fill="#5b4c3f" stroke="{WOOD}" stroke-width="9"/>']
-b += [f'<ellipse cx="{84+30*i}" cy="{214-26*j}" rx="14" ry="9" fill="#23201e"/><path d="M{76+30*i} {210-26*j} l6 -4 M{84+30*i} {210-26*j} l6 -4" stroke="#6b5d52" stroke-width="2"/>' for i in range(5) for j in range(3)]
-b += [person(('edmund', dict(coat='#d9d3c3', hair='#c98b3a')), 250, 384, 1.12, 1, 38), person('alice', 484, 384, 1.12, -1, 30), person('nell', 566, 380, 1.1, -1, -40), person('oliver', 660, 384, 1.12, -1, -58)]
-save('1-loaves.svg', 760, 400, b, 'A bakery with black loaves in the window and smoke under the door; in the small window of the door two bolts stand at their marks and the third one does not; the baker, Alice, Nell and Oliver stand in front')
-
-# ---- 2: the floor with and without the green key
-b = []
-k = 40
+GREEN = '#398d76'
+BRASS = '#a8811f'
+TEXT = {
+    'en': dict(
+        rule='One comes in, one goes out', e=('east', 'north', 'up'), pin='brass pin', new='new key w', east2='2 turns east', north1='1 turn north',
+        out='not reached', flat='reached: the lid only', days=['at the start', 'first swap', 'second swap', 'third swap'], leaves='{} leaves', enters='{} comes in',
+        old='weight on an old key', young='weights on new keys', no='no old key can pay', yes='the east key pays', wait='has no part',
+        ind='new keys', span='old keys', out_goes='leaves', fourth='a fourth key', made='made of w₁, w₂, w₃',
+        road=[('A new key comes', 'to a board that spans'), ('Write its recipe', 'from the keys on the board'), ('An old key has weight not 0', 'it may leave'),
+              ('All old weights are 0', 'made of new keys: send it away'), ('The board still spans', 'after n swaps no old key is left')],
+        titles=['A board with three hooks. The keys have the numbers (1, 0, 0), (0, 1, 0) and (0, 0, 1)',
+                'A lid with a path of two steps east and one step north. One arrow, the new key, goes to the same place',
+                'A box with three arrows that lie flat on the lid. A point above the lid is not reached',
+                'Four boards with three hooks. From board to board one old key leaves and one orange new key comes in',
+                'Bars of weights. The key (0, 1, 2) has weight 0 on the east key. The key (0, 1, 1) has weight minus 1 on it',
+                'Three new keys stand above the three old keys that they drive out. A fourth key stands apart, because no old key is left',
+                'A map: a new key comes, its recipe is written, and an old key with a weight that is not 0 may leave']),
+    'vi': dict(
+        rule='Một chiếc vào, một chiếc ra', e=('sang đông', 'lên bắc', 'lên cao'), pin='chốt đồng', new='chìa mới w', east2='2 vòng sang đông', north1='1 vòng lên bắc',
+        out='không đến được', flat='đến được: chỉ mặt nắp', days=['lúc đầu', 'đổi lần một', 'đổi lần hai', 'đổi lần ba'], leaves='{} đi ra', enters='{} đi vào',
+        old='hệ số ở chìa cũ', young='hệ số ở chìa mới', no='không chìa cũ nào đổi được', yes='đưa chìa đông ra đổi được', wait='không góp gì',
+        ind='chìa mới', span='chìa cũ', out_goes='đi ra', fourth='chiếc thứ tư', made='ghép từ w₁, w₂, w₃',
+        road=[('Chìa mới đến', 'bảng đang là hệ sinh'), ('Viết công thức của nó', 'ghép từ chìa trên bảng'), ('Chìa cũ có hệ số khác 0', 'cho đi được'),
+              ('Chìa cũ đều có hệ số 0', 'ghép từ chìa mới: không nhận'), ('Bảng vẫn là hệ sinh', 'sau n lần thì hết chìa cũ')],
+        titles=['Tấm bảng có ba cái móc. Ba chiếc chìa mang các số (1, 0, 0), (0, 1, 0) và (0, 0, 1)',
+                'Mặt nắp hộp với đường đi hai bước sang đông và một bước lên bắc. Một mũi tên, chìa mới, đi đến cùng chỗ',
+                'Chiếc hộp có ba mũi tên nằm bẹp trên mặt nắp. Một điểm phía trên nắp không đến được',
+                'Bốn tấm bảng ba móc. Từ bảng này sang bảng kia, một chìa cũ đi ra và một chìa mới màu cam đi vào',
+                'Các thanh hệ số. Chìa (0, 1, 2) có hệ số 0 ở chìa đông. Chìa (0, 1, 1) có hệ số trừ 1 ở đó',
+                'Ba chìa mới đứng trên ba chìa cũ mà chúng thay chỗ. Chiếc thứ tư đứng riêng, vì không còn chìa cũ nào',
+                'Sơ đồ: chìa mới đến, viết công thức, chìa cũ nào có hệ số khác 0 thì cho đi được']),
+}
 
 
-def at(x0, p):
-    return x0+k*(.92*p[0]+.62*p[1]), 160-k*(-.12*p[0]+.42*p[1]+1.25*p[2])
+def key(s, x, y, colour, size=1.0):
+    """A key that hangs from the hook at (x, y)."""
+    s.line(x, y - 16 * size, x, y - 6 * size, INK, 3)
+    s.ring(x, y + 8 * size, 13 * size, colour=colour, width=6 * size, dash='')
+    s.line(x, y + 21 * size, x, y + 66 * size, colour, 7 * size)
+    s.line(x, y + 62 * size, x + 17 * size, y + 62 * size, colour, 7 * size)
+    s.line(x, y + 48 * size, x + 12 * size, y + 48 * size, colour, 6 * size)
 
 
-def cell(x0, i, j):
-    return ' '.join('{:.1f},{:.1f}'.format(*at(x0, (p, q, 0))) for p, q in ((i, j), (i+1, j), (i+1, j+1), (i, j+1)))
+def triple(v, num):
+    return '(' + ', '.join(num(c) for c in v) + ')'
 
 
-for x0, keys, ok in ((50, (R, B, N), False), (360, (R, N, G), True)):
-    b += [f'<polygon points="{cell(x0, i, j)}" fill="#efe6d2" stroke="{SOFT}" stroke-width="1.4"/>' for i in range(4) for j in range(3)]
-    dx, dy = at(x0, E); fx, fy = at(x0, (1, 1, 0))
-    b += [line(fx, fy, dx, dy, '#a59c88', 2, 'stroke-dasharray="4 5"'), f'<circle cx="{fx:.1f}" cy="{fy:.1f}" r="3" fill="#a59c88"/>']
-    for q in keys: b.append(arrow(*at(x0, (0, 0, 0)), *at(x0, q), COLOUR[q], 5.5, 16))
-    b += [f'<rect x="{dx-13:.1f}" y="{dy-38:.1f}" width="26" height="38" rx="3" fill="{"#fff3cf" if ok else "#7a5a3c"}" stroke="{INK}" stroke-width="2"/><circle cx="{dx+7:.1f}" cy="{dy-18:.1f}" r="2.4" fill="{INK}"/>', text(dx+20, dy-14, '(1, 1, 1)', 16, INK, 'start')]
-    for q, ex, ey, an in ((R, 2, 24, 'middle'), (B, -10, -4, 'end'), (N, 14, 10, 'start'), (G, -12, 4, 'end')):
-        if q in keys: b.append(text(at(x0, q)[0]+ex, at(x0, q)[1]+ey, '({}, {}, {})'.format(*q), 14, COLOUR[q], an))
-save('2-floor.svg', 640, 215, b, 'Two pictures of the same floor: on the left three arrows lie in the floor and a closed door hangs above it; on the right one arrow stands up from the floor and the door is open')
+def board(t, num):
+    s = Sheet(700, 270)
+    s.rect(60, 14, 580, 236, SAND, INK, r=10)
+    s.text(350, 48, t['rule'], bold=True, size=18)
+    for i, (v, size) in enumerate(((E1, 1.2), (E2, 1.2), (E3, .8))):
+        x = 125 + 190 * i
+        key(s, x, 94, BLUE, size)
+        s.text(x + 36, 128, f'e{"₁₂₃"[i]}', at='start', bold=True, size=18)
+        s.text(x + 36, 153, triple(v, num), at='start', size=15)
+        s.text(x + 24, 220, t['e'][i], size=15)
+    return s
 
-# ---- 3: the swaps
-b = []
-rows = ((R, B, G), (R, N, G), (E, N, G), (E, N, S))
-for i, row in enumerate(rows):
-    y = 48+76*i
-    for j, q in enumerate(row):
-        x = 100+176*j; new = i and rows[i-1][j] != q
-        b += [f'<rect x="{x-30}" y="{y-28}" width="152" height="56" rx="10" fill="{"#fff3cf" if new else "#f1eadb"}" stroke="{GOLD if new else SOFT}" stroke-width="{3 if new else 1.5}"/>', key(x-6, y-4, q, COLOUR[q], 8), text(x+116, y+22, ', '.join(map(str, q)), 14, COLOUR[q], 'end')]
-        if new: b.append(arrow(x+46, y-46, x+46, y-31, GOLD, 4, 11))
-save('3-swaps.svg', 620, 330, b, 'Four rows with three keys each; from one row to the next exactly one key is another one: first (2, 1, 0) comes in the place of (0, 1, 0), then (1, 1, 1) in the place of (1, 0, 0), then (0, 1, 1) in the place of (0, 0, 1)')
 
-# ---- 4: the knight on squared paper
-b = []
-u = 38
-for x0, good in ((34, True), (346, False)):
-    for i in range(6):
-        for j in range(4): b.append(f'<rect x="{x0+u*i}" y="{150-u*j}" width="{u}" height="{u}" fill="{"#fff3cf" if good or i%2 == 0 else "#d9d3c5"}" stroke="{SOFT}" stroke-width="1.5"/>')
-    px, py = x0+u/2, 150+u/2
-    b.append(arrow(px, py, px+2*u, py-u, NELL, 5, 15))
-    if good: b += [arrow(px+2*u, py-u-5, px+u+2, py-u-5, RED, 4, 12), arrow(px+u-2, py-u-5, px+3, py-u-5, RED, 4, 12)]
-    else: b += [arrow(px, py, px, py-u+2, BLUE, 5, 14)]
-    b.append(f'<circle cx="{px}" cy="{py}" r="8" fill="{PAPER}" stroke="{INK}" stroke-width="2.5"/>')
-save('4-knight.svg', 620, 205, b, 'Two sheets of squared paper: on the left a jump of two to the right and one up and two steps back, and all squares are bright; on the right the same jump and a step up, and every second column is grey')
+def slab(s, x, y, a, b, c, d):
+    """The lid of a box seen from the front and above. The function that it returns gives the paper point of (east, north, up)."""
+    def p(e, n, u=0):
+        return x + e * a + n * b, y - n * c - u * d
+    return p
 
-# ---- the play, standing still
-b = ['<rect width="420" height="250" fill="#e8d9bd"/>']
-for i, (q, n) in enumerate(((R, 2), (B, 1), (G, 0))): b += [f'<rect x="16" y="{16+50*i}" width="250" height="42" rx="8" fill="#f8f2e4" stroke="{SOFT}"/>', key(42, 34+50*i, q, COLOUR[q], 9), text(238, 44+50*i, n, 22, COLOUR[q])]
-b += [f'<rect x="16" y="190" width="250" height="46" rx="8" fill="#fff3cf" stroke="{GOLD}" stroke-width="3"/>', key(42, 208, N, NELL, 8), text(194, 220, '(2, 1, 0)', 18, NELL)]
-for i, q in enumerate(((1, 1, 0), (1, 1, 1), (2, 0, -1))): b += [f'<rect x="306" y="{18+74*i}" width="42" height="62" rx="3" fill="#7a5a3c" stroke="{INK}" stroke-width="2"/><circle cx="340" cy="{50+74*i}" r="3" fill="{INK}"/>', text(384, 54+74*i, minus('{}, {}, {}'.format(*q)), 14)]
-save('play-still.svg', 420, 250, b, 'A counter with three keys and the numbers 2, 1 and 0 beside them; under them lies a new key; on the right are three closed doors with their marks')
+
+def lid3(s, p, e, n):
+    s.poly([p(0, 0), p(e, 0), p(e, n), p(0, n)], '#fff', INK)
+    for i in range(1, e):
+        s.line(*p(i, 0), *p(i, n), PALE, 1)
+    for j in range(1, n):
+        s.line(*p(0, j), *p(e, j), PALE, 1)
+    (x0, y0), (x1, _) = p(0, 0), p(e, 0)
+    s.rect(x0, y0, x1 - x0, 24, SAND, INK, r=0)
+
+
+def go(s, a, b, colour):
+    s.arrow(*a, *b, colour, 4, head=14)
+
+
+def made_of(t, num):
+    s = Sheet(700, 262)
+    p = slab(s, 100, 208, 128, 56, 78, 0)
+    lid3(s, p, 3, 2)
+    go(s, p(0, 0), p(1, 0), BLUE)
+    go(s, p(1, 0), p(2, 0), BLUE)
+    go(s, p(2, 0), p(2, 1), GREEN)
+    go(s, p(0, 0), p(2, 1), ORANGE)
+    s.dot(*p(0, 0), BRASS, 8)
+    s.text(p(1, 0)[0], 252, t['east2'], size=15)
+    s.text(p(2, .45)[0] + 14, p(2, .45)[1] + 2, t['north1'], at='start', size=15)
+    s.text(p(1, .85)[0] - 26, p(1, .85)[1], t['new'], bold=True)
+    s.text(88, 200, t['pin'], at='end', size=14)
+    return s
+
+
+def flat(t, num):
+    s = Sheet(700, 292)
+    p = slab(s, 90, 236, 128, 56, 60, 82)
+    lid3(s, p, 3, 2)
+    go(s, p(0, 0), p(1, 0), BLUE)
+    go(s, p(0, 0), p(0, 1), GREEN)
+    go(s, p(0, 0), p(2, 1), ORANGE)
+    s.dot(*p(0, 0), BRASS, 8)
+    s.text(p(.6, 0)[0], p(.6, 0)[1] + 18, 'e₁', bold=True)
+    s.text(p(0, .6)[0] - 14, p(0, .6)[1] - 2, 'e₂', bold=True)
+    s.text(p(1.4, .85)[0], p(1.4, .85)[1], 'w', bold=True)
+    a, b = p(2, 1), p(2, 1, 1.35)
+    s.line(*a, *b, GREY, 2, dash='5 5')
+    s.ring(b[0], b[1], 9, colour=INK, width=2, dash='')
+    s.text(b[0] + 18, b[1] + 5, f"(2, 1, 1): {t['out']}", at='start', bold=True)
+    s.text(p(1.5, 0)[0], 283, t['flat'], size=15)
+    return s
+
+
+def swaps(t, num):
+    s = Sheet(700, 244)
+    rows = [('e₁', 'e₂', 'e₃'), ('e₁', 'w₁', 'e₃'), ('e₁', 'w₁', 'w₂'), ('w₃', 'w₁', 'w₂')]
+    for k, row in enumerate(rows):
+        x = 14 + 176 * k
+        s.rect(x, 42, 144, 134, SAND, INK, r=8)
+        s.text(x + 72, 28, t['days'][k], bold=True, size=15)
+        for i, name in enumerate(row):
+            key(s, x + 24 + 46 * i, 66, ORANGE if name[0] == 'w' else BLUE, .8)
+            s.text(x + 26 + 46 * i, 162, name, bold=True, size=16)
+        if k:
+            s.arrow(x - 28, 108, x - 5, 108, INK, 2)
+            i = next(i for i in range(3) if row[i] != rows[k - 1][i])
+            s.text(x + 72, 204, t['leaves'].format(rows[k - 1][i]), size=15)
+            s.text(x + 72, 228, t['enters'].format(row[i]), size=15)
+    return s
+
+
+def bars(t, num):
+    s = Sheet(700, 304)
+    s.text(330, 26, t['old'], size=15)
+    s.text(530, 26, t['young'], size=15)
+    for k, (v, word) in enumerate(((BAD, t['no']), (W3, t['yes']))):
+        top = 46 + k * 128
+        s.rect(20, top, 660, 112, SAND, '', r=8)
+        s.text(36, top + 48, triple(v, num), at='start', bold=True, size=18)
+        s.text(36, top + 78, word, at='start', size=15)
+        zero = top + 66
+        for i, (c, name, x) in enumerate(zip(recipe(v, (E1, W1, W2)), ('e₁', 'w₁', 'w₂'), (330, 474, 598), strict=True)):
+            s.line(x - 34, zero, x + 34, zero, INK, 1.5)
+            h, c = 20 * abs(float(c)), float(c)
+            if c:
+                s.rect(x - 16, zero - h if c > 0 else zero, 32, h, BLUE if i == 0 else ORANGE, '', r=0, opacity=.8)
+            s.text(x + 24, zero - 8 if c >= 0 else zero + 18, num(c), at='start', bold=True, size=16)
+            s.text(x - 41, zero + 6, name, at='end', bold=True, size=16)
+    return s
+
+
+def chase(t, num):
+    s = Sheet(700, 262)
+    s.text(20, 76, t['ind'], at='start', bold=True)
+    s.text(20, 206, t['span'], at='start', bold=True)
+    for i, (new, old) in enumerate((('w₁', 'e₂'), ('w₂', 'e₃'), ('w₃', 'e₁'))):
+        x = 150 + 116 * i
+        key(s, x, 38, ORANGE, .9)
+        s.text(x + 22, 62, new, at='start', bold=True)
+        s.arrow(x, 106, x, 150, INK, 2)
+        key(s, x, 172, '#9db9dc', .9)
+        s.text(x + 22, 196, old, at='start', bold=True)
+        s.text(x + 22, 218, t['out_goes'], at='start', size=14)
+    s.rect(490, 14, 196, 234, 'none', GREY, 1.5, r=8)
+    s.text(588, 42, t['fourth'], bold=True)
+    key(s, 588, 76, GREY, .9)
+    s.text(588, 176, triple(FOURTH, num), size=17)
+    s.text(588, 212, t['made'], size=15)
+    return s
+
+
+def road(t, num):
+    s, r = Sheet(700, 296), t['road']
+
+    def box(x, y, w, k):
+        s.rect(x, y, w, 68, SAND, INK, r=9)
+        s.text(x + w / 2, y + 29, r[k][0], bold=True, size=15)
+        s.text(x + w / 2, y + 51, r[k][1], size=14)
+    box(12, 112, 196, 0)
+    box(240, 112, 206, 1)
+    box(466, 20, 224, 2)
+    box(466, 206, 224, 3)
+    box(196, 14, 236, 4)
+    s.arrow(210, 146, 236, 146, INK, 2)
+    s.arrow(448, 132, 490, 92, INK, 2)
+    s.arrow(448, 160, 490, 202, INK, 2)
+    s.arrow(464, 50, 436, 50, INK, 2)
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((board, made_of, flat, swaps, bars, chase, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

@@ -1,247 +1,196 @@
 ---
-title: The Small Number
+title: The Small Number That Made a Big Mistake
+form: 2
 ---
 
-::: riddle
-| Two roads run together as close as two hairs.
-| They cross, and they know it. But don't ask them where.
-| You breathe upon one, and it's gone down the stairs,
-| the crossing, and all that you moved was some air.
+The letter from beyond the mountains said where to dig. Thirty years ago, when the observatory was opened, Henry and a friend had buried a birthday cake in a tin box, and had promised each other to eat it on this day. A pole had marked the place. The pole had fallen down long since, and Henry had forgotten where it stood. But his friend had moved away that same summer, to a house ten kilometres off, and from there he had looked back at the pole. He was a careful man, so he had looked twice, once from the balcony and once from the kitchen window. Each look gives a straight line on the map. Where the two lines cross, there is cake.
+
+Let $x$ be the kilometres to the east of the observatory door, and $y$ the kilometres to the north. These were the two lines:
+
+$$\begin{aligned}x+y&=2\\x+1.001\,y&=2.001\end{aligned}$$
+
+Alice took the first equation from the second. That left $0.001\,y=0.001$, so $y=1$ and $x=1$. Oliver was out of the door with the spade before she had put down her pencil.
+
+He stood in the hole up to his belt when the others brought him the second page. In the kitchen, it said, he had been at the left half of the window and not at the right, and so the last number ought to be $2.002$. Oliver did the sum again on the handle of the spade. $0.001\,y=0.002$, so $y=2$ and $x=0$. One number had grown by $0.001$, and the cake had moved by $1.4$ kilometres.
+
+![Figure 1. The map with the two answers. The two lines lie so close together that they look like one.](figs/01-en.svg)
+
+Nobody had made a mistake in the sum. So where did the $1.4$ kilometres come from?
+
+## Two looks from one house
+
+Oliver blamed the arithmetic first and the spade afterwards. A small change in the numbers, he thought, makes a small change in the answer. One more grain of salt does not spoil a soup.
+
+Mostly this is so. But look at where the lines come from. The balcony and the kitchen window are five metres apart, and the pole was ten kilometres away. So the two lines of sight have almost the same direction. The angle between them is $0.03$ degrees. The other half of the window pushes the second line $70$ centimetres to the side, and when two such lines are pushed apart a little, the point where they cross slides along them for more than a kilometre. If they crossed at a right angle, the same push would move the point by $70$ centimetres and no more.
+
+![Figure 2. The same push, twice. On the left the crossing runs away, on the right it hardly moves.](figs/02-en.svg)
+
+The second equation says nearly the same as the first. The friend had looked twice, and the second look had told him hardly anything new. As a table the problem is $A\mathbf x=\mathbf b$, where $\mathbf x$ is the place and $\mathbf b$ holds the two numbers on the right:
+
+$$A=\begin{bmatrix}1&1\\1&1.001\end{bmatrix},\qquad \mathbf b=\begin{bmatrix}2\\2.001\end{bmatrix}$$
+
+The rows of $A$ are almost parallel, and so are its columns. A problem of this kind, in which a small error in the data can become a large error in the answer, is called **ill-conditioned**. The word is said of the problem, however carefully it may be solved.
+
+At school one tests an answer by putting it into the equations. Alice did so with five places along the lines, and with the numbers of the first page.
+
+| Place $(x,y)$ | (3, −1) | (2, 0) | (1, 1) | (0, 2) | (−1, 3) |
+|---|---:|---:|---:|---:|---:|
+| Residual of $x+y=2$ | 0 | 0 | 0 | 0 | 0 |
+| Residual of $x+1.001y=2.001$ | 0.002 | 0.001 | 0 | −0.001 | −0.002 |
+
+The first place is almost six kilometres from the last, and none of them misses by more than two thousandths. So a small residual proves that a place fits the letter, and in a problem of this kind the cake can still be kilometres away.
+
+## The dough and the noodle
+
+In the kitchen they had been baking for the party since the early morning, and there was dough left over. Professor Abel sent for it. How bad is a problem, he asked, and can one say it with a single number?
+
+To read the letter means to go from the letter to the place. The matrix $A$ goes the other way. If the cake were at $(0,1)$, one kilometre north of the door, the letter would have to say $0+1=1$ and $0+1.001\cdot1=1.001$. So $A$ takes the place $(0,1)$ and gives the letter $(1,1.001)$, and it takes $(1,0)$ and gives $(1,1)$. The two places are far apart, and their letters are almost the same.
+
+He pressed out a round piece. It stood for all places that are at most one kilometre from the observatory. Work out the letter for each of them, and mark its two numbers as a point on a second map. Then the round piece becomes long and thin, and Professor Abel showed it with the rolling pin: a noodle, four kilometres long and one metre wide.
+
+So $A$ pulls one direction to $2.0005$ times its length, and it presses another to $0.0005$ times its length. One can test this with two places. The place $(1,1)$ is $1.414$ long as an arrow, and its letter $(2,2.001)$ is $2.829$ long, about $2.0005$ times as much. The place $(-1.0005,1)$ is almost equally long, but its letter is $(-0.0005,0.0005)$, only $0.0007$ long. That no other direction is pulled more or pressed more is shown in Chapter 13. The largest stretch is called $\sigma_{\max}$ and the smallest $\sigma_{\min}$, with a Greek s. Their ratio is the **condition number** of $A$, written with a Greek k:
+
+$$\kappa(A)=\frac{\sigma_{\max}}{\sigma_{\min}}\approx4{,}002$$
+
+![Figure 3. What a matrix makes of a round piece of dough. The noodle of the letter would be thinner than any line in this picture.](figs/03-en.svg)
+
+Why this ratio? Look at Oliver's morning once more. The letter is the arrow $(2,2.001)$ with the length $2.829$, and the second page changed it by $0.001$. That is one part in $2{,}829$ of the letter. The place is the arrow $(1,1)$ with the length $1.414$, and it moved by $1.414$, which is its whole length. So, as a part of the whole, the error became $2{,}829$ times larger.
+
+How large can this number become? Whoever reads the letter goes back from the noodle to the round dough. On the way back the width of one metre is pulled out to two kilometres, and an error in the letter is pulled out with it, at most $1/\sigma_{\min}$ times, which is about $2{,}000$. The letter itself is at most $\sigma_{\max}$ times as long as its place, which is about twice. Two times $2{,}000$ is about $4{,}000$, and more exactly it is the ratio $\sigma_{\max}/\sigma_{\min}=\kappa(A)$. This is the most by which an error can grow, as a part of the whole. In signs:
+
+$$\frac{\lVert\Delta\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\frac{\lVert\Delta\mathbf b\rVert}{\lVert\mathbf b\rVert}$$
+
+The bars mean a length, and $\Delta$, a Greek D, means "the change of". The sign $\le$ is important, for $\kappa$ is the worst case, and the worst case need not come. Here are three changes of the letter. In each of them a number changes by $0.001$ or not at all:
+
+| Change of the two numbers | The place becomes | It moves by | Times larger, as a part of the whole |
+|---|---:|---:|---:|
+| $+0.001$ and $+0.001$ | $(1.001,\ 1)$ | 1 m | 1.4 |
+| $0$ and $+0.001$ | $(0,\ 2)$ | 1.4 km | 2,829 |
+| $-0.001$ and $+0.001$ | $(-1.001,\ 3)$ | 2.8 km | 4,002 |
+
+If both lines are pushed the same way, the crossing goes along with them. It runs away only if they are pushed against each other, across the noodle.
+
+The best condition number is $1$. Then all directions are stretched alike, and round dough stays round. If the columns are dependent, the noodle has no width at all and nobody can go back. That was the cat who never left the basket. One might think of the determinant from Chapter 7 as a warning, because here it is only $0.001$. But multiply both equations by a thousand, and the determinant is $1{,}000$, while the lines still cross where they crossed before and the danger is the same. In the ratio $\kappa$ such a factor cancels.
+
+As a rule of thumb, count the zeros. A condition number of $1{,}000$ can cost three figures, and one of $4{,}002$ between three and four. The letter had only four figures to begin with. So hardly one figure of the place could be trusted, and that is why Oliver's hole was empty.
+
+## The question or the method?
+
+Tables with many rows have a largest and a smallest stretch too, and so least squares has the same trouble. It even has a second one. The normal equations use $A^{\mathsf T}A$, and that means rolling twice, first with $A$ and then with $A^{\mathsf T}$, which presses the same direction again. The stretches are squared, and therefore
+
+$$\kappa(A^{\mathsf T}A)=\kappa(A)^2$$
+
+A condition number of $1{,}000$ becomes a million, and six figures are in danger where it was three. For this reason Henry's machine put out its tongue at $A^{\mathsf T}A$. The way of $A=QR$ works with the columns themselves and does not make this square. A computer keeps about sixteen figures. If the condition number is a hundred million, $QR$ can lose eight of them, and the normal equations can lose them all.
+
+![Figure 4. A computer keeps about sixteen figures. The orange ones can be lost.](figs/04-en.svg)
+
+Oliver asked at once for the letter to be solved by $QR$. But there was nothing wrong with the way they had solved it. If the friend does not know at which half of the window he stood, the most careful sum in the world cannot repair that. Two things must be kept apart:
+
+| | The question | The method |
+|---|---|---|
+| Its name | conditioning | stability |
+| It asks | What do errors in the data do, if the sum is done without any error? | How much does the sum itself spoil by rounding? |
+| A bad case | two looks from one house | the loaves in $A^{\mathsf T}A$ |
+| What helps | measure something else | calculate in another way, with $QR$ |
+
+## One look from the side
+
+By noon there was a second hole, at the place $(0,2)$, as empty as the first. How does one cure such a problem?
+
+Sometimes the cure is cheap. If $x$ is written in kilometres and $y$ in millimetres, one column is a million times longer than the other. The columns are what $A$ makes of the arrows $(1,0)$ and $(0,1)$, which both have the length $1$. So one direction is stretched a million times as much as another, and $\kappa$ is at least a million, however well the lines cross. Then it is enough to choose better units. But in the letter both were kilometres already. More decimal places in the sum do not help either, and more looks from the same kitchen help very little. One must look from somewhere else.
+
+Alice went to the mill, because it lies to the side. The miller's wife remembered the day well. She had been hanging out her washing, and from there the pole had stood exactly in front of the church tower. The mill and the tower were on the map, and the line through them was $-x+y=1$. It crosses the other two at nearly a right angle.
+
+![Figure 5. The third line comes from the side. It crosses the other two halfway between Oliver's two holes.](figs/05-en.svg)
+
+Now there were three equations for two unknowns, and no place that obeys them all. Nobody was afraid of that any more. They took the least squares solution, and to be safe they took it twice, for both pages of the letter.
+
+| Last number of the letter | From two lines | From all three lines |
+|---|---:|---:|
+| 2.001 | $(1,\ 1)$ | $(0.49988,\ 1.49987)$ |
+| 2.002 | $(0,\ 2)$ | $(0.50012,\ 1.50013)$ |
+
+The new table has the condition number $1.4$. The other half of the window, which had moved the cake by $1.4$ kilometres, now moved it by $35$ centimetres, and that is less than the width of a hole. For the place $(0.5,\ 1.5)$ the last number of the letter should have been $2.0015$. With three decimal places the friend could not have written it, on whichever page.
+
+::: {.verse}
+**The Careful Man**
+
+| He saw the pole from his front door
+| And wrote down where it stood.
+| He took five steps and looked once more,
+| For twice, he thought, is good.
+|
+| But five steps on, the world had not
+| Changed more than by a hair.
+| He sent two lines to mark the spot,
+| And neither told us where.
+|
+| The miller's wife looked from the side
+| Just once, and dropped a sheet.
+| One look was all her line supplied,
+| And there the two lines meet.
 :::
 
-::: sofar
-**The story so far.** The dome has its rule and the great wheel is true, and on Saturday the telescope will point wherever Henry tells it to. Tomorrow four hundred people will stand on the stairs. On Friday afternoon Frederick the potter sits on the landing. He has laid the sheet with his own notes beside Henry's register, he has looked from the one to the other, and he has coughed.
+A captain does the same when he takes his bearings from two lighthouses in different directions, and not from two that stand side by side. And a doctor who nearly always gives two medicines together has two columns that are nearly parallel. She can say that the patients got better, but hardly from which medicine.
+
+## The road so far
+
+![Figure 6. What to do when the lines are nearly parallel.](figs/06-en.svg)
+
+::: {.verse}
+**The Noodle Rule**
+
+| When two lines run almost the same,
+| A hair's breadth spoils the place they name.
+| Divide the great stretch by the least
+| To see how much a slip's increased.
+| The square of that is what you pay
+| When $A$ transposed comes in the way.
+| The sum was never at a loss.
+| Go, find a line that runs across.
 :::
 
-Nobody asked Frederick why he had coughed, because at that moment Thomas the postman came up the stairs with a letter.
+They dug halfway between the two holes, and the spade struck tin. The cake was thirty years old and hard to tell from the box. On the inside of the lid the careful friend had painted the exact place where it was buried, to six figures, so that nobody would ever have to search for it.
 
-It was from an astronomer beyond the mountains. The two had never met, but they had been writing to each other for nineteen years, mostly about the weather. Henry read it aloud.
-
-*"Dear colleague, we have cloud until Sunday. Your window must do for both of us. Send me the place by tonight, and I shall hold my map beside it. Please send two numbers, how far along the Fence and how high above it. Last time you sent me one, and one number isn't a place."*
-
-"But we've only got one," said Oliver. "Twenty."
-
-"Twenty *what*?" asked Alice.
-
-Henry took them to the telescope and let them look in, one after the other, without breathing. Across the window ran a thread, thinner than a hair, and it did not hang straight. It hung on the slant. If the light walked one finger along the Fence, the screw counted one. If it climbed one finger, the screw counted one as well. It could not tell the two apart.
-
-"So twenty along and nought up is twenty," said Oliver. "And nought along and twenty up is twenty. And so is everything in between!"
-
-"That is why the dome is right in any case," said Henry. "Its slit is a long stripe of sky, and I've laid it along the twenty. But the telescope sees three fingers of it." He straightened his cuffs. "And *that*, my dears, is why I have two threads."
-
-![Figure 1. The seven stars of the Fence are at the bottom. Every place on the slanting line is a twenty, and the slit of the dome lies along it. The telescope sees only the small circle.](figs/1-stripe.svg)
-
-## The second thread
-
-The second thread hung beside the first, on almost the same slant. It counted a step along as one, and a step up as one and a thousandth. Every witness had read this thread too, and it had always said a hundredth more: 1.51, 4.51, 5.01, 5.51 and 8.51.
-
-Oliver took the five numbers through the middle night, as he had done on Thursday. The first thread said 20 for Saturday, and the second said 20.01. He wrote $x$ for along and $y$ for up.
-
-$$\begin{aligned}x+\phantom{1.001}y&=20\\x+1.001y&=20.01\end{aligned}$$
-
-"Take the first away from the second," said Alice. "Then a thousandth of $y$ is a hundredth."
-
-"So $y$ is ten, and $x$ is what's left. Ten along and ten up!"
-
-Henry was so pleased that he shook hands with the telescope. He sat down to answer the letter in his best handwriting. *Ten and ten*, he wrote.
-
-Frederick coughed again. When this did not help, he got up, blew the clay off his sheet and laid it on top of the letter.
-
-It was the sheet for Wednesday. *First thread 5*, it said. *Second thread 5.06.* The time was there, and the wind, and the small drawing.
-
-"In the register it says 5.01," said Oliver.
-
-Henry went red, from the collar upwards. "That was a slip of the hand," he said. "Six hundredths! They never disagree by more than *one*. So I tidied it."
-
-"You changed a witness?" said Oliver, who had been a judge on Monday.
-
-"I *tidied* it."
-
-## Fourteen fingers
-
-It was five hundredths of a finger, in one number out of ten. For the sake of order Oliver did the sums again, with 5.06. The mean went up by one hundredth, the step stayed as it was, and the second thread said 20.02 for Saturday.
-
-"A thousandth of $y$ is two hundredths," said Alice. "So $y$ is twenty."
-
-"And $x$ is nought."
-
-It was quiet in the round room. In Henry's letter the light stood ten along and ten up. Now it stood over the first star of the Fence, twice as high, and that was fourteen fingers away. The telescope could see three.
-
-"That can't be *true*," said Oliver. "I moved it by a hundredth!"
-
-Where does such a jump come from? Take a pencil and a ruler, and draw the two lines before you read on. The first goes from 20 on the one edge to 20 on the other. The second goes from 20.01 to 19.99.
-
-## One witness
-
-Alice drew them on the squared paper that was left over from Monday. She drew the first one. She laid the ruler down for the second one, and the pencil ran in the same groove.
-
-"I can't do it," she said. "I've drawn both, and there's only one line."
-
-"They cross at ten and ten," said Oliver. "You've worked it out."
-
-"They cross *somewhere*. But look how they lie. If I push one of them by a hair, they cross at the top of the paper. Or down here. Or on the table." She put the pencil down. "Henry, how many witnesses have you got?"
-
-"Five nights," said Henry, "and two threads."
-
-"If I ask Sorrel, and then I ask Sorrel again, is that two?"
-
-"Certainly not. That's Sorrel twi..." said Henry, and stopped.
-
-"They hang the same way," said Alice, "so they see the same thing. What the first one can't tell you, the second one can't either. That's why they always agree. It isn't because they're so exact. It's because there's only one of them."
-
-Henry looked for something to sit down on. He found the judge's chair, and so he also found the cat.
-
-"Thirty years," he said, when that had been settled. "I was so proud of them."
-
-The professor gave him his own cup of tea.
-
-![Figure 2. On the left the two threads hang almost alike. If the second moves by a hundredth, the crossing runs from the middle to the top. On the right one line is slanting and one is level. If the level one is wrong by a whole finger, the crossing hardly moves.](figs/2-crossing.svg)
-
-## A thumb
-
-"We need somebody who stood somewhere else," said Oliver. "Somebody who didn't look along the thread at all."
-
-Then he looked at the sheet that still lay on the letter, and at the small drawing next to the wind. There were seven dots in a row. Above them was one more dot, and between the row and the dot was a thumb.
-
-"What's that for?"
-
-Frederick unfolded the sheet to its full length. There were five drawings, one for each night. He had made them at the door of his workshop. He stretched out his arm, laid the thumb level over the fence outside, and shut one eye.
-
-"He's measured how *high* it is!" said Oliver. "Only that!"
-
-| Night | Mon | Tue | Wed | Thu | Fri |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| First thread, along and up together | 1.5 | 4.5 | 5 | 5.5 | 8.5 |
-| Second thread | 1.51 | 4.51 | 5.06 | 5.51 | 8.51 |
-| Frederick's thumb, only up | 1 | 3 | 3 | 3 | 5 |
-
-![Figure 3. The notes of Frederick. On each night he laid his thumb between the Fence and the light and counted how often it went in.](figs/3-thumb.svg)
-
-"But that's a *thumb*," said Henry. "It has clay on it! He can be wrong by a whole finger!"
-
-"Yes," said Alice. "But he's wrong in another direction."
-
-Oliver was already calculating. The mean was three, on Wednesday. Each night added eight tenths of a finger, and there were ten nights to go. "Three and eight. It's eleven high." He took the eleven away from the twenty. "Nine along and eleven up."
-
-"And if the thumb is wrong by one?" asked the professor.
-
-"Then it's twelve up, and only eight along." Alice went along the line with her finger. "That's not even one and a half from here. We'd still have it in the window."
-
-A hundredth in Henry's second thread had cost fourteen fingers. A whole finger in Frederick's thumb cost less than one and a half.
-
-Henry took a new sheet and wrote *nine and eleven*. He thought for a while, and then he wrote underneath, in slightly worse handwriting, that he had once corrected a number that had nothing wrong with it, and that he would not do it again. He also put the 5.06 back into the register, in red. Then Thomas ran, because the post goes at eight.
-
-::: {.play #two-threads}
-![](figs/play-still.svg)
-
-**Two threads, or a thread and a thumb.** Choose the second witness and let it be wrong by a little. See where the two lines cross, and what the telescope has in its window. Then press "Saturday night". On paper: draw two lines that cross like an X and two that cross like a pair of closed scissors. Move one line of each pair by the thickness of the pencil. How far does each crossing run?
-:::
-
-## Nine seconds
-
-On Saturday they stood down the stairs, out of the door and once round the hill. Edmund had tried to sell the places in front, until Sorrel noticed. The moon was still behind the mountains. The dome opened, and a stripe of sky fell in.
-
-Henry pointed the telescope at nine and eleven. He bent down to it. For a long time he said nothing.
-
-"It isn't in the middle," he said.
-
-Oliver shut his eyes.
-
-"It's a finger off, down to the right." Now Henry was whispering again. "But it's *there*."
-
-"Shall I push it into the middle?" asked William.
-
-"Nobody," said Henry, "touches *anything*."
-
-So each of them had nine seconds, and in each of them stood a small new light, a little beside the middle. "Small," said Sorrel, "but it's where it was told to be." Eleanor said that one could almost hear it. Edmund asked who it belonged to. Yarrow asked the telescope again if it minded, and then she lifted up the willow in its pot, and it had its nine seconds like everybody else.
-
-![Figure 4. Saturday night. The village stands down the hill, and in the round window the light is one finger from the middle.](figs/4-night.svg)
+Alice had kept a piece of the dough. The direction that the pin had pulled the most and the direction that it had pressed the most stood at a right angle. They had stood so before the rolling, and they stood so afterwards, although $A$ had turned and slanted almost everything else. Nobody had ordered that. Does every matrix have such a right angle hidden in it?
 
 ## The mathematical secret
 
-Two witnesses for two numbers are a system $A\mathbf x=\mathbf b$, and the slants are the rows of the table $A$. A table stretches some arrows more than others. The largest stretch divided by the least is called its **condition number** and written $\kappa$. For the two threads, and for a thread and a thumb, it is
+> **Condition number.** Let the columns of the $m\times n$ matrix $A$ be independent. Let $\sigma_{\max}$ and $\sigma_{\min}$ be the largest and the smallest value of $\lVert A\mathbf x\rVert/\lVert\mathbf x\rVert$ for all $\mathbf x\ne\mathbf 0$. Then $\sigma_{\min}>0$, and
+> $$\kappa(A)=\frac{\sigma_{\max}}{\sigma_{\min}}\ge1.$$
+>
+> **Errors in the data.** Let $\hat{\mathbf x}$ be the least squares solution for $\mathbf b$, and let the fit $\mathbf p=A\hat{\mathbf x}$ not be $\mathbf 0$. If $\mathbf b$ changes by $\Delta\mathbf b$ and $A$ stays as it is, then
+> $$\frac{\lVert\Delta\hat{\mathbf x}\rVert}{\lVert\hat{\mathbf x}\rVert}\le\kappa(A)\,\frac{\lVert\Delta\mathbf b\rVert}{\lVert\mathbf p\rVert}.$$
+> If $A$ is square, then $\mathbf p=\mathbf b$.
+>
+> **The square.** $\kappa(A^{\mathsf T}A)=\kappa(A)^2$.
 
-$$\kappa\begin{bmatrix}1&1\\1&1.001\end{bmatrix}\approx4000,\qquad\kappa\begin{bmatrix}1&1\\0&1\end{bmatrix}\approx2.6$$
+The fraction $\lVert A\mathbf x\rVert/\lVert\mathbf x\rVert$ says how many times longer $\mathbf x$ becomes. The second rule is the way back from the noodle in two lines. The fit of $\Delta\mathbf b$ is its shadow and not longer than $\Delta\mathbf b$, so $\sigma_{\min}\lVert\Delta\hat{\mathbf x}\rVert\le\lVert\Delta\mathbf b\rVert$. And $\lVert\mathbf p\rVert\le\sigma_{\max}\lVert\hat{\mathbf x}\rVert$. Divide the first by $\sigma_{\min}$ and the second by $\sigma_{\max}$, and put them together. How one finds the two stretches of a given matrix is a matter for Chapter 13, and so is the proof of the square.
 
-The first table almost flattens the direction "one step along, one step back down", and that is just the direction in which the light can hide on the slanting line. If the readings are wrong by a small part of themselves, then the answer can be wrong by $\kappa$ times that part, but by no more. This is the rule for least squares problems too, as long as you compare with the part of the readings that the table can reach. Here $\mathbf b$ was wrong by 0.00035 of its length. Four thousand times that is 1.4. The answer had moved by its own full length, so by 1, and the rule had warned them.
+## Alice's notebook
 
-Two unpleasant things follow. The place (0, 20) misses Henry's tidy numbers 20 and 20.01 by a hundredth only. *That the errors are small does not say that the answer is right.* And no better way of calculating helps. The square columns of Thursday keep your own calculation from adding to the damage. The normal equations do add to it, because their table $A^{\mathsf T}A$ has the condition number $\kappa^2$, and here that is sixteen million. But the jump lies in the question itself. You must ask another witness.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Ill-conditioned | Two looks from one house | Know when a small error is dangerous |
+| Small residual | Five places, six kilometres long, that all fit | Not take a good fit for the truth |
+| $\sigma_{\max}$ and $\sigma_{\min}$ | The length and the width of the noodle | See what a matrix does to directions |
+| $\kappa(A)$ | The largest stretch divided by the smallest | Know how many figures can be lost |
+| $\kappa(A^{\mathsf T}A)=\kappa(A)^2$ | Dough that is rolled twice | Choose $QR$ and not $A^{\mathsf T}A$ |
+| Conditioning and stability | The letter, and the machine with its tongue | Find out whether to measure or to calculate better |
+| The cure | The washing line beside the mill | Look from another side |
 
-| | A good question | A question on a needle |
-| --- | --- | --- |
-| **A careful method** | you can trust the answer | the answer still jumps |
-| **A careless method** | the method spoils it | both spoil it |
+## Think about it
 
-::: verse
-| Two threads said the same thing for thirty long years,
-| and Henry was proud that they did.
-| A thumb with some clay on it saw, it appears,
-| the thing that the two of them hid.
-|
-| So count up your witnesses, count them with care,
-| and ask where each stood, and what for.
-| For two who agree to the breadth of a hair
-| may be one, and you still need one more.
+1. The friend lives a hundred times nearer, and the second line is $x+1.1y=2.1$. A window shifts the last number to $2.101$. Where was the crossing, where is it now, and by how much did it move?
+2. $A$ has the columns $(2,0,0)$ and $(0,0.01,0)$. Find $\kappa(A)$. What can one do with the second unknown so that it becomes $1$?
+3. A program reports $\kappa(A)=1{,}000{,}000$, and the data have four reliable figures. The residual is tiny. What do you tell the owner of the data?
+
+::: {.answers}
+**Answers.** 1. First $0.1y=0.1$, so the place is $(1,1)$. Then $0.1y=0.101$, so $y=1.01$ and $x=0.99$. It moved by $14$ metres, a hundredth of the distance in the story, because the angle between the lines is about a hundred times larger. 2. $\lVert A\mathbf x\rVert^2=4x_1^2+0.0001x_2^2$. So $\sigma_{\max}=2$, $\sigma_{\min}=0.01$ and $\kappa(A)=200$. Measure the second unknown in a unit that is $200$ times larger. Its numbers become $200$ times smaller and the column $200$ times longer, $(0,2,0)$. 3. In the worst case six figures are lost, and there were only four. The answer may be far from the truth, and the tiny residual says nothing against that. A better program does not help. New measurements are necessary, or fewer unknowns.
 :::
 
-## Try it at home: closed scissors
+## History notes
 
-Lay two long rulers on a table so that they cross almost along each other, and put a crumb on the crossing. Now push one ruler aside by the thickness of a coin. Where is the crossing now? Then lay them down like a plus sign and push again, just as far.
+**A term of abuse.** The word "ill-conditioned" was already well known when Alan Turing set out to measure what it means. In 1948 he published an article about rounding errors in work with matrices, "Rounding-off Errors in Matrix Processes". The expression, he remarks there, is sometimes used "merely as a term of abuse applicable to matrices or equations". Mostly, however, it seems to mean something like what he was about to define, and the measures that he defined he called condition numbers. It was the year in which he left the National Physical Laboratory for a post in Manchester, where a computing machine was being built.
 
-## Puzzles
-
-1. The first thread says 20. Which place do Henry's two threads give if the second one says 20? If it says 20.005? If it says 20.03?
-2. Henry buys a new second thread. It counts a step up as 1.1. How far does the place move now if this thread is wrong by a hundredth?
-3. A third thread hangs the other way. A step along is plus one and a step up is *minus* one. On Saturday it would say −0.6. Where is the light? And how far does the place move if this thread is wrong by a whole finger?
-
-::: answers
-**1.** A thousandth of $y$ is nought, then 0.005, then 0.03. So the places are (20, 0), (15, 5) and (−10, 30), and the last one is not even over the Fence any more. **2.** A tenth of $y$ is wrong by a hundredth, so $y$ moves by a tenth of a finger and $x$ by a tenth the other way. Together that is 0.14 of a finger and not fourteen. **3.** Along and up make 20, and along minus up makes −0.6, so the place is (9.7, 10.3). A whole finger moves both numbers by a half, and that is 0.7 of a finger. No pair of threads can do better than two that are square to each other. Their condition number is 1.
-:::
-
-## Where the story is not quite true
-
-Henry's tidy place (10, 10) was nearer to the light than nine and eleven. That was luck, and one more hundredth on Wednesday would have moved it by almost three fingers. The second thread said one hundredth more on Monday, when the light was low, and one hundredth more on Friday, when it was high. So its hundredth came from the screw and had nothing to do with the height. A real astronomer turns the thread to another slant and measures again. And a light in the sky does not climb in a straight line, but for two weeks one may pretend.
-
-## On the landing
-
-When the moon came up, the hour was over. The people went home, and their lanterns went apart on the hill like seeds.
-
-Alice and Oliver sat on the landing with the willow between them. It had three new leaves. Henry was still upstairs. He had taken out the second thread himself, and he had wound it round a pencil, because one doesn't throw away a thing like that.
-
-"He was the only one who was careless," said Oliver, "and we needed *him*."
-
-"He wasn't careless. He wrote down what he saw," said Alice. "Even the bit that didn't fit."
-
-Somebody came down the stairs, large and grey, and stopped beside them. They moved together to let him pass, but he did not want to pass. He looked at the willow in his pot. He folded his sheet, once and once more. He seemed to be looking for the front end of something.
-
-"The pot you may keep," said Frederick the potter, "but the notes were only lent, and for those I'd like two pairs of hands until the kiln is lit."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The spare that was the same**
-
-On 4 June 1996 the first Ariane 5 rocket flew for less than forty seconds. Two boxes on board told it how it was lying in the air, one at work and one in reserve. Both had the same hardware and the same software. When a number became too large for the space it had, the reserve box stopped. About 0.05 seconds later the other one stopped too, for the same reason. The rocket turned aside and broke up. The board of inquiry wrote that this was not a random failure but a design error.
-
-*Source: Ariane 5, Flight 501 Failure, report by the Inquiry Board, 1996.*
-:::
-
-::: card
-**Read on · A whole book from one idea**
-
-If you want to go on from here, Stephen Boyd and Lieven Vandenberghe have written a book for beginners: *Introduction to Applied Linear Algebra*. Its subtitle is *Vectors, Matrices, and Least Squares*. The authors say that they use one notion from the theory, linear independence, and one tool for calculating, the QR factorization, and that most of the applications need only least squares. With this they fit curves to data, navigate and enhance pictures. You hardly need any calculus. Cambridge University Press has printed it, and the authors also offer it free on the web.
-
-*Source: S. Boyd and L. Vandenberghe, Introduction to Applied Linear Algebra, preface.*
-:::
-
-::: links
-**Next tale:** 12.1, *The Arrows That Need No Imaginary Numbers*. In Frederick's workshop cups fall off a board at night, and Oliver bets his pudding on the wrong number.
-
-**Look back:** 11.1, *One Rod, Three Lengths*, where Henry boasts of his two threads, and 11.4, *The Shorter Way*, where two columns lay so close together that the brass machine could not tell them apart.
-
-**A postcard from the station S6** (The Penny Bridge): *"Dear Oliver, with us a hundredth is one penny. Fourteen fingers for a single penny is a disgrace. Whoever sold you that thread, do not buy from them again. Edmund & Sons, Penny Bridge Branch."*
-
-**In the Math3 Handbook:** A1, section 11.6, proposition `prop:lsq-sensitivity`, example `ex:lsq-condition-lauchli`, and the trap `pit:lsq-small-residual`. Chapter 13 comes back to the condition number.
-:::
+*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor. MacTutor History of Mathematics, "Alan Mathison Turing".*

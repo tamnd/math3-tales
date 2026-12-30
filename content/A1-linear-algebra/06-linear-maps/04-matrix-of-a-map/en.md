@@ -1,246 +1,170 @@
 ---
 title: The Book That Was Too Thick
+form: 2
 ---
 
-::: sofar
-**The story so far.** The shadow of Oliver stands on the far wall of the hall, thin and bent, but whole. Whatever gate it went through, nothing of it is forgotten. To undo what the gate did, one has to know which gate it was. The keeper says that it is in the book. Somewhere.
+By Thursday the catalogue needed a chair of its own. On Friday it got the chair of the customers as well.
+
+Edmund was writing down a gate that had no label. For every arrow that anybody could want to push, there was to be a line in the book: on the left what goes in, on the right what comes out. He had reached $(4,2)$, which comes out as $(10,10)$, and he had written it down twice to be on the safe side. The arrows with fractions he had put off until Saturday.
+
+| Goes in | Comes out |
+|---|---|
+| $(1,0)$ | $(1,2)$ |
+| $(0,1)$ | $(3,1)$ |
+| $(1,1)$ | $(4,3)$ |
+| $(4,2)$ | $(10,10)$ |
+| and so on | and so on |
+
+Oliver advised him to leave out the unimportant arrows. But which arrows are the important ones? How many lines of this book do you need, so that all the others can be torn out?
+
+## Two lines are enough
+
+Alice asked for the book and tore out everything except the first two lines. Edmund had to sit down, and there was no chair.
+
+She had chosen well. $(1,0)$ is one step to the right, and $(0,1)$ is one step forward. Every arrow is a mixture of these two, and its own numbers say how much of each is in it. $(4,2)$ is four times the first and two times the second. The gate is linear, so it keeps mixtures as they are:
+
+$$T(4,2)=4\,T(1,0)+2\,T(0,1)=4\,(1,2)+2\,(3,1)=(10,10)$$
+
+That is the line which Edmund had written down twice. In the same way each other line of the book can be worked out when somebody asks for it.
+
+![Figure 1. The arrow (4, 2) is four of one kind and two of the other. After the gate it is still four of one and two of the other.](figs/01-en.svg)
+
+::: {.verse}
+**The Catalogue**
+
+| He wrote down each arrow that points to the east,
+| He wrote down the others, the last and the least.
+| He wrote till the table went down on its knees,
+| And still there were arrows as many as peas.
+|
+| Then Alice pushed two, and she put down her pen:
+| "The others are mixtures of these two again."
+| She wrote down four numbers, and that was the gate.
+| The book was of use, though, for holding a plate.
 :::
 
-By half past nine on Wednesday they had read as far as page twelve.
+The four numbers are the two results. Alice wrote each of them from top to bottom, side by side, and put brackets round them:
 
-"How many pages are there?" asked Oliver.
+$$A=\begin{pmatrix}1&3\\2&1\end{pmatrix}$$
 
-"I have never got to the end," said the keeper. "It keeps growing. For each rod that anybody has ever pushed through a gate, I write down where it began and where it ended. There is a page for the stretching gate on which you will find your sister, on Sunday, with one to the left and four up."
+This is the **matrix of the gate**. The first column is the place where the first arrow lands, and the second column is the place where the second one lands. To use it, take as much of each column as the arrow says, and add:
 
-Alice looked at the page. She stood between a visitor with an umbrella and a rod that had been pushed through by mistake.
+$$A\begin{pmatrix}4\\2\end{pmatrix}=4\begin{pmatrix}1\\2\end{pmatrix}+2\begin{pmatrix}3\\1\end{pmatrix}=\begin{pmatrix}10\\10\end{pmatrix}$$
 
-"And where does it say *which gate* my shadow went through?" asked Oliver.
+![Figure 2. How to read the matrix. Each column answers one question.](figs/02-en.svg)
 
-"On the page of that gate," said the keeper patiently. "I heard the note jump on Sunday, and I wrote it down at once. I only do not remember where the page is." The keeper weighed the book in both hands and sighed. "I would give a great deal to have it thinner. If somebody made it thinner, I would find your gate in a minute."
+Oliver had also written the results into brackets, but from left to right, as one writes in a book. He got $\begin{pmatrix}1&2\\3&1\end{pmatrix}$, and with it $(4,2)$ came out as $(8,14)$. The four numbers were right, and the gate was a different one. The rule for using a matrix multiplies whole columns, so the two numbers of one result have to stand in one column.
 
-The professor sat down on a step and got out his pipe, which he never lit. One could see from this that he intended to say nothing for a while.
+## A gate made to order
 
-## Two rods are enough
+Edmund looked at the small piece of paper with suspicion. Could it really hold the whole book? It can, but only because the gate is linear. He tried it with the red gate, which sets everything down one step to the right. There $(1,0)$ comes out as $(2,0)$ and $(0,1)$ comes out as $(1,1)$. From these two lines he worked out $4(2,0)+2(1,1)=(10,2)$ for the arrow $(4,2)$. The red gate itself gave $(5,2)$. A gate that does not keep the two rules has no such piece of paper, and for it you do need the thick book.
 
-For the arrow gates it took them an hour.
+For linear gates one can even turn the business round. Say where $(1,0)$ shall land and where $(0,1)$ shall land. You may choose any two places you like, even the same place twice. Then there is one linear gate that does it, and only one, because every other arrow has to follow as a mixture.
 
-"We know this one from the shed," said Alice. "Each machine there had a plate with four numbers, and the plate is only a list of what happens to one step to the right and one step up. We don't need any other rod. So we don't need any other line."
+This pleased Edmund, who saw a sign for the window: *Gates made to order. Bring two arrows.* An old lady wanted a gate that makes a quarter turn. The arrow $(1,0)$ must go to $(0,1)$, and $(0,1)$ must go to $(-1,0)$. The two columns were on paper before she had closed her umbrella. The next customer wanted both arrows to land on $(2,1)$. He got his gate too, and the whole plane comes out of it flat on one line. (If the place he orders is zero, everything comes out as zero.)
 
-She took the thickest page in the book, a gate with three hundred and six lines. She copied two of them on a card and laid it down beside the book.
+![Figure 3. Two orders for the window. The two basis arrows go where the customer wants them, and their sum (1, 1) has no choice left.](figs/03-en.svg)
 
-$$(1,0)\mapsto(2,1)\qquad(0,1)\mapsto(1,3)$$
+How large is the paper? There is one column for each arrow of the basis before the gate, and in each column there is one number for each direction behind it. From $n$ directions to $m$ directions, that makes $m$ rows and $n$ columns, an $m\times n$ matrix.
 
-"And the others?" asked the keeper anxiously. "Here is one from last spring, four to the right and two up. A gentleman with a stick. It came out at ten and ten."
+| Gate | From | To | Matrix |
+|---|---|---|---|
+| Flattening | $3$ directions | $2$ directions | $\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix}$ |
+| Scales, $x+y$ | $2$ directions | $1$ direction | $\begin{pmatrix}1&1\end{pmatrix}$ |
+| Drawing laid on the floor | $2$ directions | $3$ directions | $\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix}$ |
 
-"Four times $(2,1)$ and twice $(1,3)$," said Alice. "That makes $(8,4)$ and $(2,6)$. Ten and ten."
+The baker next door already had such a paper on his wall, and he did not know that it was a gate. One roll takes $50$ grams of flour and $10$ of sugar, and one cake takes $200$ and $80$. The columns are his two recipes. For $12$ rolls and $3$ cakes he takes twelve times the first column and three times the second, and that is $1200$ grams of flour and $360$ of sugar.
 
-![Figure 1. On the left is the old page, and on the right the card that takes its place. The green arrow is the gentleman with the stick.](figs/1-two-rods.svg)
+## The slope of a curve in six numbers
 
-The keeper tried nine more lines, and then a tenth one in secret. They were all right. Then the keeper tore out three hundred and four lines, folded them and put them into the grey cloak, because one does not throw a thing like that away.
+A basis need not consist of arrows. The curves $a+bx+cx^2$ are mixtures of $1$, $x$ and $x^2$, and these three are a basis. The gate that gives the slope sends $1$ to $0$, it sends $x$ to $1$, and it sends $x^2$ to $2x$. (From $x$ to $x+h$ the curve $x^2$ climbs by $(x+h)^2-x^2=2xh+h^2$. Divided by the way $h$ this is $2x+h$, and for a small $h$ that is as near to $2x$ as you like.) What comes out is a mixture of $1$ and $x$. So we write down how much of $1$ and how much of $x$ is in each result, one column after the other:
 
-By eleven o'clock the arrow gates were done. The book had become as thin as a prayer book, except for one lump at the back, as thick as a loaf.
+$$D=\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}$$
 
-"And what's that?" asked Oliver.
+The curve $5+3x+4x^2$ is the list $(5,3,4)$. The matrix takes $5$ of the first column, $3$ of the second and $4$ of the third, and makes $(3,8)$. That list means $3+8x$, and this is indeed the slope.
 
-"That is the dark room," said the keeper. "You need not try. There it does not work."
+![Figure 4. The slope gate. Each of the three building blocks goes in by itself, and its result fills one column.](figs/04-en.svg)
 
-## The dark room
+Two things must be settled before anyone can read such a paper: which arrows or curves are the basis, and in which order they come. Put $x^2$ first and $1$ last, and the same gate has the columns in the opposite order. So a matrix describes a gate only together with the basis you have chosen before the gate and the one behind it.
 
-It lay at the side, behind a curtain, and there was no floor with squares in it. There was only a wall with squares, and on the wall hung garlands of small lamps. One was level. One climbed. One hung through, like a washing line, only that it was very exact about it. The gates here were as narrow as picture frames. One took a garland off its hook, held it in front of a gate, and on the far side there appeared another garland.
+## Two gates in a row
 
-"Nobody sends arrows here," said the keeper. "They send garlands, and no two are the same. I have to draw every one of them."
+Next to the gate without a label stood the first gate of this chapter, which doubles the number to the right and leaves the other. In tale 6.1 it was called $T$. That letter is taken here, so we call it $S$, for stretch. It sends $(1,0)$ to $(2,0)$ and leaves $(0,1)$ alone, and its matrix gets the same letter:
 
-They stopped at the first gate, and it had no note but a sort of whistle. The keeper sent the level garland through, and out came the one that lies on the ground, at nought. A garland that climbed one step at each square came out level, at the height of one. The one that hung through came out quite straight, and it climbed two steps at each square.
+$$S=\begin{pmatrix}2&0\\0&1\end{pmatrix}$$
 
-"It asks how steep they are," said Oliver. "At each place. A level one isn't steep anywhere, so nought. The next one is equally steep everywhere, so it comes out level. And the bent one gets steeper and steeper."
+The two gates were so close that an arrow which had come out of $T$ went straight on into $S$. What is the matrix of both together? Ask only where the two basis arrows land. $(1,0)$ goes through $T$ to $(1,2)$, which is the first column of $A$, and then through $S$ to $(2,2)$. $(0,1)$ goes to $(3,1)$, the second column, and then to $(6,1)$. So the second gate works on the columns of the first, one after the other. This is the rule for **multiplying matrices**, and here you see where it comes from. For "first $T$, then $S$" one writes $SA$, with the one that acts first on the right, next to the arrow.
 
-Alice had already fetched a rod for one step to the right. She held it to the gate. It did not go in at all.
+$AS$ means the opposite order, first $S$, then $T$. Now $T$ works on the columns of $S$. It sends $(2,0)$ to $2\,(1,2)=(2,4)$, and it sends $(0,1)$ to $(3,1)$:
 
-"Then I look at the garland as an arrow," she said. "It starts here, at this height, and goes off in that direction. That is an arrow. I send only those." But then the keeper took two garlands from the wall that began at the same height and in the same direction, and one stayed straight and the other bent away. They were not the same, and they did not come out the same. Alice put her rod back. "There aren't any arrows in here," she said, and she was annoyed.
+$$SA=\begin{pmatrix}2&6\\2&1\end{pmatrix},\qquad AS=\begin{pmatrix}2&3\\4&1\end{pmatrix}$$
 
-"As I said," said the keeper. "Every one of them." The keeper was a little proud of how thick that lump was.
+The two results are not the same. Edmund found this out when he moved one of the gates to make room for a cupboard and put it back on the wrong side.
 
-Is the keeper right? On the wall hang all garlands of the kind that one gets from a level one, a climbing one and one that hangs through. There are endlessly many. How many of them must one send through this gate to know what it does with *all* of them? Try it before you read on.
+![Figure 5. The same two gates in both orders. The arrow (1, 0) ends at (2, 2) or at (2, 4).](figs/05-en.svg)
 
-::: {.play #thin}
-![](figs/play-still.svg)
+## The road so far
 
-**Fill in the plate.** Behind the frame is a gate that you cannot see into. It takes in garlands with three numbers and gives out garlands with two. Send as many as you like, and then write the six numbers of the plate. Use as few garlands as you can. On paper, let somebody think of six secret numbers and answer your questions.
+![Figure 6. From the thick book to the small paper.](figs/06-en.svg)
+
+So the important arrows are those of a basis, and two lines are enough for a gate that takes in two directions. A gate that turns lists of $100$ numbers into lists of $100$ numbers needs $10\,000$ numbers. That is a lot of paper, but one day it is full, and computers keep their gates in this way. On the last empty page of the catalogue Alice wrote:
+
+::: {.verse}
+**The Columns**
+
+| Send in the first, and where it goes
+| The first of all the columns shows.
+| Send in the second. Where it lands,
+| The second of the columns stands.
+| For any other, do not ask:
+| To mix the two is all your task.
+| And when a second gate is met,
+| It moves the columns that you get.
+| But change the order of the two,
+| And other numbers may come through.
 :::
 
-## Three garlands
-
-Oliver looked at the wall for so long that he began to see spots.
-
-"William has a board for this," he said. "For the garland over the gate, do you remember? It has three handles. One for how high, one for how much it climbs, and one for how much it bends. He can make every one of these with it."
-
-"But that's William's board," said Alice. "What does the gate care about William's board?"
-
-"The gate cares about the two rules." Oliver took the level garland off its hook, and the climbing one, and the bent one. "We never needed *arrows*. We needed a few things out of which one can make all the others. In the field it's one step to the right and one step up, because there one makes everything from steps. And in here one makes everything from *these*." He held them up. They lit up his chin from below. "They're keys. The keys of this room."
-
-"So if I know what comes out of the three," said Alice slowly.
-
-"Then you know it for all of them. Five of this one, three of this one and four of this one go in. So what comes out is five times this, three times this and four times this. It *has* to. It's written over the stairs."
-
-He wanted to see it, all the same. He made the garland on the wall that starts at five, climbs with three and bends with four, and he held up his fingers.
-
-"Five times the level one. It comes out as nothing, so five times nothing. Three times the climbing one makes three times the level. Four times the bent one makes four times the one that climbs by two. So it should come out at three when it starts, and it should climb by eight."
-
-He pushed the garland through the whistling gate. It came out quite straight. At the start it hung at three, and it climbed by eight.
-
-![Figure 2. Three keys of the dark room, and what the gate of steepness makes of them. Below it the garland that is made of five, three and four of them.](figs/2-garlands.svg)
-
-"Now write it down," said the professor, and pointed with the pipe.
-
-This was harder than it sounds. On the near side they needed three keys: the level garland, the climbing one and the bent one. On the far side, where nothing bent came out, two were enough. For each of the three keys Oliver wrote down what came out of it, one below the other: how much level, how much climbing. The level one gave 0 and 0, the climbing one 1 and 0, and the bent one 0 and 2.
-
-$$\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}$$
-
-"That's a plate," said Alice. "It looks just like the ones in the shed. Only wider."
-
-"It is only a plate if one knows the keys," said Oliver. "On both sides. Otherwise it's six numbers."
-
-The keeper took the lump out of the book, two hundred and eleven drawings of garlands, and laid Oliver's card in its place. Then the keeper opened and shut the book a few times. It closed with a small clap, which it had not done for years.
-
-"And what do I do with the winter evenings?" asked the keeper.
-
-## The page with the petal
-
-"Now to your gate," said the keeper, and it did indeed take less than a minute, because there was a bookmark in it.
-
-The bookmark was a dry petal.
-
-Alice and Oliver looked at each other. They had seen a petal like this before. It had lain in the red brick shed, on a clean square with a bolt hole at each corner, where a machine was missing.
-
-"This one was not always here," said the keeper. "One morning I came in with the lantern and there it stood. It does not even hum like the others. It rattles a little. I have never found out what it is called."
-
-The machine stood between two gates like a guest who has come in his work clothes. It was painted green. It was screwed to the white stone with four bolts. And on its front was a plate, and it was polished as smooth as a spoon.
-
-"No numbers," said Alice. "In the shed each of them had numbers."
-
-"Then we'll *make* the numbers," said Oliver. "Two rods."
-
-One step to the right came out two to the right and one up. One step up came out one to the right and one up.
-
-$$\begin{pmatrix}2&1\\1&1\end{pmatrix}$$
-
-![Figure 3. The machine that is missing in the shed. The plate is blank, and two rods are enough to fill it in.](figs/3-machine.svg)
-
-"And the shadow?" asked the professor.
-
-Alice wrote it on the stone with chalk. When it left the red gate, the shadow had its feet at $(1,0)$, its head at $(1,3)$ and its hand at $(2,2)$. She used the plate on all three of them.
-
-| | Before the machine | After the machine |
-|---|---|---|
-| Feet | $(1,0)$ | $(2,1)$ |
-| Head | $(1,3)$ | $(5,4)$ |
-| Hand | $(2,2)$ | $(6,4)$ |
-
-Nobody had to say anything. On Tuesday Alice had counted the squares on the far wall, as well as one can count on a stamp.
-
-"It's this one," said Oliver. "It *went* through here. We know what was done to it, and in four numbers." He was already standing. "Now we fetch it."
-
-"Who has brought this machine here?" the professor asked the keeper.
-
-"I hoped that *you* would tell me," said the keeper.
-
-## An hour and a half
-
-The far wall came nearer very slowly. First it was a stamp, then a postcard, then a door. Oliver walked in front. He had thought about what one says to one's shadow when one comes to fetch it, and he had decided on "Good afternoon".
-
-When the lantern lit up the whole wall, it was empty.
-
-It had squares, and it was white from the skirting board to the top. Alice put her hand on the place where the feet had been, as if the shadow might be behind it.
-
-"It's not there," she said, which everybody could see.
-
-Oliver did not say "Good afternoon". He looked down, because he did not want to look at anybody, and so he was the first to see it. On the white stone in front of the wall lay pins. They did not lie anyhow. They lay in a row, one beside the other, all with their heads on the same side, as if somebody had taken them out of a cushion one by one, had used some and had meant to come back for the others.
-
-![Figure 4. The far wall on Wednesday afternoon. The squares are still there.](figs/4-pins.svg)
+By now there were more orders than Edmund could build, so he had a gate made by a workshop in the city. On Monday the post brought the plan. On Tuesday it brought another plan, with other numbers, and one bill for one gate. Can two different matrices describe the same gate?
 
 ## The mathematical secret
 
-Let $T$ be a linear map from $V$ to $W$. Choose a basis $\mathcal{B}=(\mathbf{v}_1,\dots,\mathbf{v}_n)$ of $V$ and a basis $\mathcal{C}$ of $W$, which are the keys on both sides. Then each $\mathbf{v}$ is a mixture $c_1\mathbf{v}_1+\dots+c_n\mathbf{v}_n$, and the two rules give
+> **Matrix of a linear map.** Let $T:V\to W$ be linear, let $\mathbf b_1,\ldots,\mathbf b_n$ be a basis of $V$ and $\mathbf c_1,\ldots,\mathbf c_m$ a basis of $W$. Column $j$ of the matrix $A$ of $T$ contains the coordinates of $T(\mathbf b_j)$ in the basis $\mathbf c_1,\ldots,\mathbf c_m$. So $A$ has $m$ rows and $n$ columns.
+>
+> **Using it.** If $\mathbf x$ is the list of coordinates of $\mathbf v$, then $A\mathbf x$ is the list of coordinates of $T(\mathbf v)$.
+>
+> **Free choice.** For any vectors $\mathbf w_1,\ldots,\mathbf w_n$ in $W$ there is exactly one linear map $T$ with $T(\mathbf b_j)=\mathbf w_j$ for each $j$.
+>
+> **Two in a row.** If $T$ has the matrix $A$ and $S$ has the matrix $B$, then "first $T$, then $S$" has the matrix $BA$. The basis between them must be the same one.
 
-$$T(\mathbf{v})=c_1T(\mathbf{v}_1)+\dots+c_nT(\mathbf{v}_n)$$
+The coordinates of a vector are the numbers that say how much of each basis vector is in it. The small letter $j$ is a counter: $\mathbf b_1$ is the first vector of the basis, $\mathbf b_2$ the second, and so on up to $\mathbf b_n$. The last sentence of the box is about the arrows between the two gates. If the first gate writes down its results in steps and the second one reads the same numbers as yards, the product describes neither.
 
-So the whole map is known from the $n$ things $T(\mathbf{v}_1),\dots,T(\mathbf{v}_n)$. Write each of them with the keys of $\mathcal{C}$, as a column. The columns side by side are the **matrix of $T$** in these bases, and it does with the numbers what $T$ does with the things:
+## Alice's notebook
 
-$$[T\mathbf{v}]_{\mathcal{C}}=[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\mathcal{B}}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Basis decides | A thick book with two lines left | Know a gate after a few pushes |
+| Column $j$ | The place where arrow number $j$ lands | Write a gate down |
+| Matrix times vector | So much of this column, so much of that | Work out what comes out |
+| Free choice | *Bring two arrows* | Make a gate to order |
+| Matrix product | A second gate that moves the columns | Turn two gates into one |
+| Order | One gate put back on the wrong side | Remember that $SA$ and $AS$ can differ |
 
-The gate that asks for the steepness is the derivative. In the keys $1,x,x^2$ and $1,x$ it is the plate that Oliver wrote, and the garland $5+3x+4x^2$ goes through like this:
+## Think about it
 
-$$\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}\begin{pmatrix}5\\3\\4\end{pmatrix}=\begin{pmatrix}3\\8\end{pmatrix},\qquad D(5+3x+4x^2)=3+8x$$
+1. Edmund has forgotten what his gate does to $(1,0)$ and $(0,1)$, but he still knows that $(1,1)$ comes out as $(4,3)$ and $(1,-1)$ as $(-2,1)$. Is the gate lost?
+2. A customer orders a gate for which $(1,0)$ and $(0,1)$ both land on $(3,0)$. Can Edmund deliver it, and what vanishes in it?
+3. When is the matrix of a gate all zeros except for ones on the slanting line from the top left to the bottom right?
 
-A step of calculus has become a step with a plate. It makes no difference if arrows go through the gate, or curves, or something that nobody can draw. With $n$ keys on the near side and $m$ on the far side, a plate of $m$ rows and $n$ columns is enough.
-
-And if two gates stand one behind the other, their plates are multiplied, just as in the shed.
-
-## Try it at home: the secret shop
-
-One person is the shop. The shop thinks of three things, for example an apple, an egg and a bun, and writes down in secret for each of them a price and a weight. The other one is the customer and may only ask for whole baskets: "What do *three apples and two buns* cost, and what do they weigh?" The shop answers with two numbers.
-
-![Figure 5. Three baskets, and none of them has one single thing in it. They are enough all the same.](figs/5-baskets.svg)
-
-How many baskets do you need until you can work out every bill in advance? Try it with these three: an apple and an egg, an egg and a bun, an apple and a bun. Then try one apple and one egg, then two and two, then three and three, and see why you do not get any further. The customer has won who can say price and weight for three apples, two eggs and five buns before the shop has worked it out.
-
-## Puzzles
-
-1. A gate for arrows sends $(1,0)$ to $(3,1)$ and $(0,1)$ to $(0,2)$. What is on its plate? Where does $(2,5)$ go?
-2. For another gate the keeper has only two lines: $(1,0)$ goes to $(1,2)$, and $(1,1)$ goes to $(3,3)$. Is this enough? What does the gate do to $(0,1)$?
-3. In the dark room, Oliver could have taken other keys: the garlands $1$, $1+x$ and $1+x+x^2$. On the far side he keeps $1$ and $x$. What does the plate of the same gate look like now?
-
-::: answers
-**1.** The columns are what comes out of the two steps, so the plate has the rows $3\ \ 0$ and $1\ \ 2$. The arrow $(2,5)$ goes to $2\cdot(3,1)+5\cdot(0,2)=(6,12)$. **2.** It is enough, because $(1,0)$ and $(1,1)$ are also good keys. The step up is the second one minus the first one, so it goes to $(3,3)-(1,2)=(2,1)$. **3.** The three keys give $0$, $1$ and $1+2x$. So the plate has the rows $0\ \ 1\ \ 1$ and $0\ \ 0\ \ 2$. It is the same gate, and it has a different plate. Keep this in mind until tomorrow.
+::: {.answers}
+**Answers.** 1. No. $(1,1)$ and $(1,-1)$ are a basis too. Half of their sum is $(1,0)$, so it comes out as half of $(2,4)$, which is $(1,2)$. Half of their difference is $(0,1)$, and it comes out as half of $(6,2)$, which is $(3,1)$. 2. Yes, any two places are allowed. The matrix has the columns $(3,0)$ and $(3,0)$. The arrow $(1,-1)$ comes out as $(3,0)-(3,0)$, so the line of $(1,-1)$ is the kernel. 3. If the gate takes a space to itself and the same basis is used on both sides, column $j$ says that arrow $j$ stays where it is. So everything stays where it is, and the matrix is called the **identity matrix**. With different bases on the two sides, the gate may move things. Take the gate that doubles every arrow, with the basis $(1,0)$, $(0,1)$ before it and $(2,0)$, $(0,2)$ behind it. It has the same matrix.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The dark room holds only garlands that bend in one way. A wave that bends twice needs a fourth key, and a garland that may bend as it likes needs endlessly many. Then no card is wide enough for the plate, although the gate of steepness still keeps the two rules. And the keeper is lucky that all of them do. With a gate that keeps no rules, two rods tell you about two rods, and for such a gate the thick book was right.
+**Which one comes first?** In 1854 Arthur Cayley wrote that a symbol $xy$ stands for doing two operations, "first of the operation y, and then of the operation x", and that $xy$ is in general different from $yx$. This is our order, with the first one on the right. Four years later he published a memoir in which matrices are added and multiplied as things of their own. The name matrix was older. His friend James Joseph Sylvester had used it in 1850.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Arthur Cayley", MacTutor History of Mathematics Archive.*
 
-They came back late. The keeper had given them something to take along. On the first page of the thin book there was room now, and Alice had written a verse on it, so that it would never get thick again. She had to copy it out for the professor.
+**A week of thinking.** In the summer of 1925 Werner Heisenberg gave Max Born a paper with a strange rule for multiplying tables of numbers, which describe how an atom gives off light. The result depended on the order. Born could not get it out of his head. After a week of thought, he said in his Nobel lecture, he suddenly remembered an algebraic theory that he had learned from his teacher Rosanes in Breslau. The strange rule was the multiplication of matrices, the same one that turns Edmund's two gates into one.
 
-::: verse
-| Don't write down the thousands who go through the gate,
-| the short and the long ones, the early, the late.
-| Write only the few out of which all are made,
-| then shut up the book and sit down in the shade.
-:::
-
-"Sit down in the shade," said Oliver. "That's what I have been doing since Sunday."
-
-Sorrel came along the jetty with the list of boats. She saw what he was turning over in his fingers, and she took it out of his hand and held it against the sky.
-
-"That's not from my nets," she said. "It's far too good for that. It's a dressmaker's pin." She gave it back. "Where I found one of those, I wouldn't hang my head, boy. Nobody pins down a thing that they mean to throw away."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The lesson he remembered**
-
-In the summer of 1925 Werner Heisenberg had hay fever, took leave and gave a paper to Max Born in Göttingen. In it he multiplied square arrays of numbers by a rule that he had guessed from examples. The rule would not leave Born alone. After a week he "suddenly remembered an algebraic theory which I had learned from my teacher, Professor Rosanes, in Breslau". The arrays were matrices, and mathematicians had known them for a long time. Born wrote that he was as excited as a sailor who sees "from afar, the longed-for land". In the new theory of the atom, a thing that one can measure is given by such a plate.
-
-*Source: Max Born, "The Statistical Interpretation of Quantum Mechanics", Nobel Lecture, 11 December 1954, nobelprize.org.*
-:::
-
-::: card
-**At work today · One shot tells the room**
-
-A large room is almost a gate with two rules: two sounds at once come back as their echoes together, and a louder sound comes back louder. So it is enough to know what the room makes of one short bang. The acoustics engineer Trevor Cox did this in an empty oil tank at Inchindown in Scotland, which had once held 5.6 million gallons. The bang came from a starting pistol. For the low notes near 125 hertz the sound took 112 seconds to die away. Whoever has the recording can work out how any song would have sounded in there.
-
-*Source: Trevor Cox, The Sound Blog, posts of 20 and 31 January 2014 on the oil tank at Inchindown.*
-:::
-
-::: links
-**Next tale:** 6.5, *One Gate, Two Descriptions*, where a weaver and a dressmaker have not agreed about four numbers for nineteen years.
-
-**Look back:** 6.3, *The Account Book of the Gates*. The gate of steepness takes in three numbers and gives out two. So what does it forget?
-
-**A postcard from the station S17** (Functions and Graphs): *"Dear Oliver, in our house each curve has a floor of its own, and the lift stops at all of them. If you press 'higher', it goes up. If you press 'steeper', hold on to your hat. Edmund & Sons, Lift House Branch."*
-
-**In the Math3 Handbook:** A1, section 6.4, theorem `thm:matrix-of-map`, definition `def:matrix-of-map`, proposition `prop:matrix-coordinates` and theorem `thm:composition-matrix`.
-:::
+*Source: M. Born, "The Statistical Interpretation of Quantum Mechanics", Nobel Lecture, 11 December 1954, NobelPrize.org.*

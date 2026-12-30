@@ -1,78 +1,95 @@
-"""The numbers of A1 2.7 that a reader can check: the bill for a table of n goods, the two halves, the clock, and the fifty grams."""
+"""The numbers of A1 2.7: how many steps elimination takes, and what three digits can spoil."""
+from decimal import Context, Decimal, localcontext
 from fractions import Fraction as F
-from random import Random
+from math import floor, log10
+
+MINUTE = 10  # steps in one minute
+SPARSE = 5
 
 
-def bill(n):
-    """Steps for a table without noughts: one step is a division, a multiplication or a subtraction."""
-    return (n-1)*n*(4*n+7)//6, n*n
+def first(n):
+    """The steps of the elimination, right side included: with k rows left, k - 1 rows get 1 + 2(k - 1) + 2 steps."""
+    return sum((k - 1) * (2 * k + 1) for k in range(2, n + 1))
 
 
-def solve(table):
-    """Eliminate from top to bottom, go back up, and count each step on numbers that are not known to be nought."""
-    t, n, down, up = [[F(v) for v in row] for row in table], len(table), 0, 0
+def back(n):
+    return n * n
+
+
+def total(n):
+    return (n - 1) * n * (4 * n + 7) // 6 + n * n
+
+
+def again(n):
+    """The steps for one more right side, when the multipliers are kept."""
+    return n * (n - 1) + n * n
+
+
+def street(n):
+    """The steps when each unknown meets only its two neighbours."""
+    return 5 * (n - 1) + 3 * (n - 1) + 1
+
+
+def fill(n, hub_first):
+    """The places that are not 0 in a star of n unknowns, before and after the elimination."""
+    hub = 0 if hub_first else n - 1
+    m = [[i == j or hub in (i, j) for j in range(n)] for i in range(n)]
+    before = sum(map(sum, m))
     for k in range(n):
-        for r in range(k+1, n):
-            m = t[r][k]/t[k][k]; down += 1
-            for c in range(k+1, n+1):
-                t[r][c] -= m*t[k][c]; down += 2
-    x = [F(0)]*n
-    for k in reversed(range(n)):
-        rest = t[k][n]
-        for c in range(k+1, n):
-            rest -= t[k][c]*x[c]; up += 2
-        x[k] = rest/t[k][k]; up += 1
-    return x, down, up
+        for i in range(k + 1, n):
+            if m[i][k]:
+                for j in range(k + 1, n):
+                    m[i][j] = m[i][j] or m[k][j]
+    return before, sum(map(sum, m)), m
 
 
-def clock(steps, seconds, start=8*3600+15*60):
-    s = start+steps*seconds
-    return s//3600, s//60 % 60, s % 60
+def three(x):
+    """x with three digits."""
+    x = F(x)
+    if not x:
+        return x
+    place = 2 - floor(log10(abs(x)))
+    return F(round(x * F(10) ** place)) / F(10) ** place
 
 
-assert bill(3) == (19, 9) and bill(10) == (705, 100) and bill(20) == (5510, 400) and bill(5) == (90, 25) and bill(40) == (43420, 1600)
-# the first good of a table: one division and one multiplication and one subtraction for each number that is left in the row
-assert 9*(1+2*10) == 189 and 19*(1+2*20) == 779 and all(sum(m*(2*m+3) for m in range(1, n)) == bill(n)[0] for n in range(1, 60))
-rnd = Random(27)
-half = lambda: [[rnd.randint(1, 4) for _ in range(10)] for _ in range(10)]
-true = [F(rnd.randint(1, 60), 10) for _ in range(20)]
-A, B = half(), half()
-whole = [r+[0]*10 for r in A]+[[0]*10+r for r in B]
-load = [sum(a*x for a, x in zip(r, true, strict=True)) for r in whole]
-xa, da, ua = solve([r+[s] for r, s in zip(A, load[:10], strict=True)])
-xb, db, ub = solve([r+[s] for r, s in zip(B, load[10:], strict=True)])
-assert xa+xb == true and (da, ua) == (db, ub) == bill(10)
-x, d, u = solve([r+[s] for r, s in zip(whole, load, strict=True)])
-assert x == true and (d, u) == bill(20)
+def pencil(rows):
+    """Two equations, solved with three digits. rows = [[a, b, e], [c, d, f]]"""
+    (a, b, e), (c, d, f) = [[F(str(v)) for v in r] for r in rows]
+    m = three(c / a)
+    y = three(three(f - three(m * e)) / three(d - three(m * b)))
+    return three(three(e - three(b * y)) / a), y
 
-# twice as many goods, about eight times the work; two halves are a little more than a quarter
-assert 5910 == sum(bill(20)) and 805 == sum(bill(10)) and 7.3 < 5910/805 < 7.4 and .27 < 1610/5910 < .275
-assert 7.99 < sum(bill(2000))/sum(bill(1000)) < 8
-# the clock: Percy needs 5 seconds, each of the children 10
-assert 5910*5 == 5910*10//2 == 8*3600+12*60+30 and clock(5910, 5) == (16, 27, 30)
-assert 805*10 == 2*3600+14*60+10 and clock(805, 10, 8*3600+40*60) == (10, 54, 10)
-# at that moment Percy has made 1,910 steps and works on the third good; at half past eight he was in row five
-assert (39*60+10+2*3600)//5 == 1910 and 779+702 == 1481 < 1910 < 1481+17*37 and 4*41 < 15*60/5 < 5*41
-assert 20*(10+9) == 380 and clock(380, 5, 10*3600+54*60+10) == (11, 25, 50)
-assert 5910-1910 == 4000 and 5.5 < 4000*5/3600 < 6
-# the largest table that Percy finishes before noon
-assert max(n for n in range(2, 41) if clock(sum(bill(n)), 5) < (12, 0, 0)) == 15 and max(n for n in range(2, 41) if clock(sum(bill(n)), 10) < (12, 0, 0)) == 11
-# a table of a thousand goods
-assert sum(bill(1000)) == 668165500 and 211 < 668165500*10/31557600 < 212.5 and 105.5 < 668165500*5/31557600 < 106.5
-assert 1 < sum(bill(1000))/(2*1000**3/3) < 1.01
-# half of the 2/3 n^3 steps are multiplications: m rows, and m + 1 numbers in each
-assert all(3*sum(m*(m+1) for m in range(1, n)) == n**3-n for n in range(1, 60))
-# the table of the secret
-assert 805*5 == 3600+7*60+5 and 45020 == sum(bill(40)) and 45020*5 == 62*3600+31*60+40
 
-# fifty grams: ten bags of pepper and ten of mustard, then ten and eleven
-two = lambda a, b, s, c, d, t: ((s*d-b*t)/F(a*d-b*c), (a*t-s*c)/F(a*d-b*c))
-assert two(10, 10, 2000, 10, 11, 2100) == (100, 100) and two(10, 10, 2000, 10, 11, 2150) == (50, 150)
-assert two(10, 10, 2000, 5, 10, 1550) == (90, 110)
-# at home
-assert solve([[1, 1, 1, 12], [2, 1, 1, 17], [1, 2, 3, 23]])[0] == [5, 3, 4] and solve([[1, 1, 10], [2, 1, 16]])[0] == [6, 4]
-assert [sum(bill(n)) for n in (2, 3)] == [9, 28]
-# puzzles
-assert 7.8 < 45020*5/3600/8 < 7.85
-assert 4*sum(bill(5)) == 460 and 460*10 == 3600+16*60+40
-print('ok')
+if __name__ == '__main__':
+    assert all(total(n) == first(n) + back(n) for n in range(2, 60))
+    assert (total(2), total(3), total(10), total(20)) == (9, 28, 805, 5910)
+    assert (first(10), back(10), first(20), back(20)) == (705, 100, 5510, 400)
+    assert (total(40), total(100), total(1000)) == (45020, 681550, 668165500)
+    assert total(10) / MINUTE == 80.5 and total(20) / MINUTE == 591 == 9 * 60 + 51
+    assert 7.3 < total(20) / total(10) < 7.4 and 7.6 < total(40) / total(20) < 7.7 and 7.99 < total(2000) / total(1000) < 8
+    # the tower: squares with sides n - 1, n - 2, ..., 1, and a third of the cube
+    assert [k * k for k in range(9, 0, -1)] == [81, 64, 49, 36, 25, 16, 9, 4, 1] and sum(k * k for k in range(10)) == 285
+    assert abs(3 * sum(k * k for k in range(1000)) / 1000**3 - 1) < .002
+    # the first unknown of Alice, and the double time
+    assert 19 * 41 == 779 and 2 * 805 == 1610 < 779 + 702 + 629
+    assert 20 * 19 / MINUTE == 38 and 80.5 + 38 < 161
+    # a second pile, and a street
+    assert again(20) == 780 and again(20) / MINUTE == 78
+    assert first(20) - 380 == 5130 and 5130 + 380 + 400 == 5910 and 190 * 2 == 380
+    assert street(100000) == 799993
+    days = total(100000) / 1e9 / 86400
+    assert 7.7 < days < 7.8
+    # the star
+    assert fill(6, True)[:2] == (16, 36) and fill(6, False)[:2] == (16, 16)
+    # three digits
+    assert pencil([[.0001, 1, 1], [1, 1, 2]]) == (0, 1) and pencil([[1, 1, 2], [.0001, 1, 1]]) == (1, 1)
+    x = F(10000, 9999)
+    assert x / 10000 + (2 - x) == 1 and abs(x - 1) < F(2, 10000)
+    with localcontext(Context(prec=5)):
+        assert +(Decimal(10000) / Decimal(9999)) == Decimal('1.0001')
+    # nearly the same line
+    assert 1 + F('1.01') == F('2.01') and 0 + F('1.01') * 2 == F('2.02')
+    # think about it
+    assert 8 * 2 == 16 and pencil([[.001, 1, 2], [1, 1, 3]]) == (0, 2)
+    assert back(100) == 10000 and again(100) == 19900
+    print('ok')

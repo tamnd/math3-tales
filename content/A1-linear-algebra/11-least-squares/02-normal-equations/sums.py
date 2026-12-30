@@ -1,47 +1,69 @@
-"""The numbers of A1 11.2: a lath on five elastic cords, its two balances, and the line of the five nights."""
+"""The numbers of A1 11.2: the cat, the basket, and the point of a plane that is right below the readings."""
 from fractions import Fraction as F
 
-T = range(5)
-MARKS = [F(3, 2), F(9, 2), F(5), F(11, 2), F(17, 2)]
+A = [(1, 0), (0, 1), (1, 1)]  # one row for each weighing: the cat, the basket
+B = [3, 4, 10]
+STUCK = [9, 10, 8]  # the cat does not leave the basket
 
 
-def errors(a, b, marks=MARKS):
-    return [y-(a+b*t) for t, y in enumerate(marks)]
+def dot(u, v):
+    return sum(x * y for x, y in zip(u, v, strict=True))
 
 
-def lift(e): return sum(e)
+def cols(a):
+    return list(zip(*a, strict=True))
 
 
-def turn(e): return sum(t*x for t, x in enumerate(e))
+def gram(a):
+    return [[dot(u, v) for v in cols(a)] for u in cols(a)]
 
 
-def squares(e): return sum(x*x for x in e)
+def solve(m, r):
+    (a, b), (c, d) = m
+    det = a * d - b * c
+    return F(r[0] * d - b * r[1], det), F(a * r[1] - c * r[0], det)
 
 
-assert sum(MARKS) == 25 and sum(t*y for t, y in enumerate(MARKS)) == 65 and (sum(T), sum(t*t for t in T)) == (10, 30)
+def fit(x, a=A):
+    return [dot(row, x) for row in a]
 
-# Alice holds the lath level at 5: the pulls add to nought, and it turns all the same
-level = errors(5, 0)
-assert level == [F(-7, 2), F(-1, 2), 0, F(1, 2), F(7, 2)]
-assert (lift(level), turn(level), squares(level)) == (0, 15, 25)
 
-# at rest
-rest = errors(2, F(3, 2))
-assert rest == [F(-1, 2), 1, 0, -1, F(1, 2)]
-assert (lift(rest), turn(rest), squares(rest)) == (0, 0, F(5, 2))
-assert [2+F(3, 2)*t for t in T] == [2, F(7, 2), 5, F(13, 2), 8] and 2+F(3, 2)*12 == 20
-# 5a + 10b = 25 and 10a + 30b = 65; twice the first taken from the second leaves 10b = 15
-assert 5*2+10*F(3, 2) == 25 and 10*2+30*F(3, 2) == 65 and 65-2*25 == 15 and 30-2*10 == 10
-# no other place of the lath has a smaller floor
-assert all(squares(errors(F(a, 4), F(b, 4))) >= F(5, 2) for a in range(-20, 40) for b in range(-20, 40))
-assert all(squares(errors(2+p, F(3, 2)+q)) == F(5, 2)+sum((p+q*t)**2 for t in T) for p in range(-3, 4) for q in range(-3, 4))
+def residual(x, b=B, a=A):
+    return [v - w for v, w in zip(b, fit(x, a), strict=True)]
 
-# the rulers of 11.1: one column of ones
-assert F(10+12+11, 3) == 11
 
-# puzzles
-one = errors(3, 1)
-assert one == [F(-3, 2), F(1, 2), 0, F(-1, 2), F(3, 2)] and (lift(one), turn(one), squares(one)) == (0, 5, 5)
-three = errors(F(1, 2), F(5, 2), [1, 2, 6])
-assert three == [F(1, 2), -1, F(1, 2)] and lift(three) == 0 == turn(three)
-assert 5*10 == 10*5                                             # two coins at 5 centimetres hold one coin at 10
+def area(x, b=B, a=A):
+    return dot(residual(x, b, a), residual(x, b, a))
+
+
+ATA, ATB = gram(A), [dot(c, B) for c in cols(A)]
+BEST = solve(ATA, ATB)
+NEAR = fit(BEST)
+P3 = [[2, -1, 1], [-1, 2, 1], [1, 1, 2]]  # three times the projection matrix
+OTHER = (3, 6)  # the answer of the point q in Figure 3
+
+if __name__ == '__main__':
+    assert ATA == [[2, 1], [1, 2]] and ATB == [13, 14]
+    assert BEST == (4, 5) and NEAR == [4, 5, 9] and residual(BEST) == [-1, -1, 1] and area(BEST) == 3
+    assert [(residual(x), area(x)) for x in ((3, 4), (3, 7), (6, 4))] == [([0, 0, 3], 9), ([0, -3, 0], 9), ([-3, 0, 0], 9)]
+    assert all(dot(c, residual(BEST)) == 0 for c in cols(A))
+    # Pythagoras for any other answer
+    for c in range(8):
+        for k in range(10):
+            assert area((c, k)) == 3 + dot(fit((c - 4, k - 5)), fit((c - 4, k - 5)))
+    # the projection matrix: the columns of A stay, the residual goes to 0, two times is the same as once
+    assert [F(dot(r, B), 3) for r in P3] == NEAR and [F(dot(r, NEAR), 3) for r in P3] == NEAR
+    assert [[dot(r, c) for c in cols(P3)] for r in P3] == [[3 * v for v in r] for r in P3] and cols(P3) == [tuple(r) for r in P3]
+    assert all([F(dot(r, c), 3) for r in P3] == list(c) for c in cols(A))
+    # the first column of the projection matrix, and x with the small matrix is the squared length of the fit
+    c, k = F(2, 3), F(-1, 3)
+    assert 2 * c + k == 1 and c + 2 * k == 0 and [c, k, c + k] == [F(v, 3) for v in P3[0]]
+    assert all(c * (2 * c + k) + k * (c + 2 * k) == c * c + k * k + (c + k) ** 2 for c in range(-4, 5) for k in range(-4, 5))
+    # the rod of 11.1, and the cat who stays in the basket
+    assert F(10 + 12 + 11, 3) == 11
+    same = [(1, 1)] * 3
+    assert gram(same) == [[3, 3], [3, 3]] and dot((1, 1, 1), STUCK) == 27
+    assert area((4, 5), STUCK, same) == area((8, 1), STUCK, same) == 2 < area((4, 4), STUCK, same)
+    # think about it
+    assert gram([*A, (1, 0)]) == [[3, 1], [1, 2]] and residual((3, 4), [3, 4, 7]) == [0, 0, 0]
+    print('ok')

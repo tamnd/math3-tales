@@ -1,6 +1,6 @@
 name: Build
 
-# Builds the books. ci.yml calls it for each pull request, and release.yml calls it for a release.
+# Builds the books. ci.yml calls it when a person starts that workflow by hand, and release.yml calls it for a release.
 on:
   workflow_call:
     inputs:
@@ -8,10 +8,6 @@ on:
         description: The version that is printed on the second page
         type: string
         default: draft
-      changed-only:
-        description: Build only the volumes that the pull request changes
-        type: boolean
-        default: false
       full:
         description: Make each book again, also if its content did not change after the last release
         type: boolean
@@ -45,7 +41,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 2 # the second commit is the branch main, to find what changed
           persist-credentials: false
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
@@ -62,13 +57,6 @@ jobs:
           path: ~/.cache/Tectonic
           key: tectonic-${{ hashFiles('EDITION', 'tex/**') }}
           restore-keys: tectonic-
-      - name: Find the volumes to build
-        id: volumes
-        if: inputs.changed-only
-        run: |
-          codes=$(scripts/changed-volumes.sh HEAD^1)
-          echo "codes=$codes" >> "$GITHUB_OUTPUT"
-          echo "Volumes: ${codes:-all}"
       - name: Get the books of the last release
         if: ${{ !inputs.full }}
         run: scripts/last-release.sh build/last
@@ -76,11 +64,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
       - name: Build the web edition, the EPUB and the PDF
-        run: |
-          read -ra codes <<< "$CODES"
-          uv run tools/tales.py build --reuse build/last --version "$VERSION" "${codes[@]}"
+        run: uv run tools/tales.py build --reuse build/last --version "$VERSION"
         env:
-          CODES: ${{ steps.volumes.outputs.codes }}
           VERSION: ${{ inputs.version }}
       - name: Open each play in Chrome
         run: uv run tools/tales.py plays --reuse build/last
