@@ -1,6 +1,8 @@
 ---
 title: Xưởng thực hành trong gian bếp cuối đường
 form: 2
+quote: "Người đến muộn mười một năm thì lý do dài lắm. Cứ để ông ấy kể xong đã, rồi hẵng hỏi trà có cho đường không."
+by: "Bà chủ nhà, nói với ấm trà"
 ---
 
 Ngôi nhà ở $1{,}41421\ldots$ hóa ra có một gian bếp với cái bàn thật rộng, và một ấm trà. Suốt mười một năm, tối nào bà chủ nhà cũng dọn sẵn cho ông Baire một cái cốc. Bà nghe hết câu chuyện về những cây thước rồi hỏi ông có dùng đường không. Mấy người kia đi tìm đồ để thử. Họ tìm được giấy, bút chì, thước kẻ, kéo, một cây kim, một cuộn chỉ và thêm một cái cốc nữa. Có chừng ấy là làm được mọi thứ trong trang này.

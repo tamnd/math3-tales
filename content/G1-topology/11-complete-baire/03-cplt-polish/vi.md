@@ -1,6 +1,8 @@
 ---
 title: Tấm vé dài vô tận
 form: 2
+quote: "Quý khách cứ lên bao nhiêu tầng tùy thích. Giờ đóng cửa có dán ở tầng trên cùng."
+by: "Thông báo dưới chân cầu thang thư viện"
 ---
 
 Từ sáng, bà thủ thư đã leo thang lên lấy một cuốn sách, và vì cầu thang không có bậc cuối, chẳng ai mong bà xuống trước giờ trà. Khách tới đành tự lo.

@@ -1,6 +1,8 @@
 ---
 title: A Small Fire and All the Fire Brigades
 form: 2
+quote: "The fire is out. Would all brigades from number 4 on kindly stop arriving."
+by: "Notice on the palace stairs"
 ---
 
 The fire was about as large as a tea cake. It burned in a waste-paper basket, in a room of the palace that looks out on Long Street at house number $0$. A child could have blown it out, if a child had been able to reach it.

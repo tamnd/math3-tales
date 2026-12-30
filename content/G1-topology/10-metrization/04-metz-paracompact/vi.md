@@ -1,6 +1,8 @@
 ---
 title: Đám cháy nhỏ và tất cả các đội cứu hỏa
 form: 2
+quote: "Lửa đã tắt. Kính mong các đội từ số 4 trở đi thôi đừng đến nữa."
+by: "Giấy dán ở cầu thang cung điện"
 ---
 
 Đám cháy to chừng cái bánh rán. Lửa bén trong một cái sọt giấy, ở căn phòng của cung điện trông ra Phố Dài, đúng chỗ nhà số $0$. Một đứa trẻ thổi phù một cái cũng tắt, nếu có đứa trẻ nào chen vào được đến nơi.

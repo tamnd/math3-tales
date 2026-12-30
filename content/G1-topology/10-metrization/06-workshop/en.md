@@ -1,6 +1,8 @@
 ---
 title: Rulers for the Kitchen
 form: 2
+quote: "White: yes. Fine: yes. So they put it in writing that I am the sugar."
+by: "The jar of salt, letter of protest"
 ---
 
 Behind Nagata's shop there was a kitchen, and it was the only room in the house in which nothing was measured. He cooked by smell. Oliver, who had his school ruler back, had come to say goodbye. He asked how long the spaghetti was, and there was a silence.

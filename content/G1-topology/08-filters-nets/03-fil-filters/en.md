@@ -1,6 +1,8 @@
 ---
 title: The Painter Who Only Asked Where
 form: 2
+quote: "Let me in, and you will have an answer to every question, and its opposite thrown in free."
+by: "The empty sheet, from under the table"
 ---
 
 Victor the painter owns no watch, and he is proud of it. He had come to borrow a sieve, because he wanted to sift blue stone powder. But the sight of Mr Moore's page numbers had upset him so much that he forgot the powder and sat down at the kitchen table.

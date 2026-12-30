@@ -1,6 +1,8 @@
 ---
 title: The Voice That Knew Two Words
 form: 2
+quote: "Ask me where I am, and I have nothing to say. Ask me whether I am under the bed, and I am glad to help."
+by: "The voice in the speaking tube, if it had more than two words"
 ---
 
 The voice in the speaking tube was perfectly polite, and it knew two words, "yes" and "no". Alice asked whether it lived in the palace. Yes. She asked whether its place behind door 3 was the bed. No. She asked where it was, then, and it said nothing at all, because that is not a question for yes or no.

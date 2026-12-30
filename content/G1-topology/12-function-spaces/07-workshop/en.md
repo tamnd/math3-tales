@@ -1,6 +1,8 @@
 ---
 title: The Workbench on the Train
 form: 2
+quote: "Press me flat wherever you like. I was just leaving."
+by: "The wrinkle in the towel"
 ---
 
 Inside the brown paper there was a workbench that fitted on two knees. It unfolded with a click just as the lamps went on and the tunnel swallowed the train. On it stood rows of brass machines, each as small as a thimble and each with a crank that one had to turn with a fingernail. Beside them lay a strip of glass, a tea towel and a pad of squared paper. Ascoli had written on the lid that nothing here could be broken, and that the visitors should please try. The cat Euclid slept on. So let us try.

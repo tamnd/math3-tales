@@ -1,6 +1,8 @@
 ---
 title: Thước làm trong bếp
 form: 2
+quote: "Trắng: có. Mịn: có. Thế là họ ghi vào giấy trắng mực đen rằng tôi là đường."
+by: "Lọ muối, đơn phản đối"
 ---
 
 Phía sau cửa hàng của ông Nagata có một gian bếp, và cả nhà chỉ có mỗi gian ấy là không ai đo cái gì. Ông nấu ăn bằng mũi. Oliver đã được trả lại chiếc thước học trò nên đến chào từ biệt. Cậu hỏi mì sợi ở đây dài bao nhiêu, và cả bếp im phăng phắc.

@@ -1,6 +1,8 @@
 ---
 title: Mỗi ngôi nhà một danh sách màu xám
 form: 2
+quote: "Đồng nghiệp của tôi được cử đến tận cuối đường bên kia. Chúng tôi gặp nhau trước cùng một cửa nhà. Chuyện này xin miễn bàn."
+by: "Một người đưa thư, trong báo cáo cuối ngày"
 ---
 
 Trả lại người gửi cũng không được, vì phong bì chẳng ghi ai gửi. Ông Edmund đặt lá thư lên bàn bác Victor rồi lau trán. Một trăm linh bốn bậc thang! Mà làm trưởng bưu cục ba mươi năm, ông chưa gặp chuyện nào như thế. Ba ô vuông tô màu: đen, xám vừa, trắng. Ngoài ra không một chữ.

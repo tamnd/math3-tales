@@ -1,6 +1,8 @@
 ---
 title: Buổi tối cuối cùng ở hội quán
 form: 2
+quote: "Nó ở đâu thì tớ trả lời đủ năm lần rồi. Giờ cậu nói tớ nghe nó là cái gì đi."
+by: "Oliver, đang giúp làm thí nghiệm"
 ---
 
 Buổi tối cuối cùng của mùa đông, bà thư ký ra sảnh đếm móc treo chìa khóa. Móc nào cũng trống, tức là hội viên nào cũng còn giữ chìa khóa của mình, và chưa ai tới nơi. Thế là được một mùa đông ra trò.

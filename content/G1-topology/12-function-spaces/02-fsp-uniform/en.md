@@ -1,6 +1,8 @@
 ---
 title: The King's Tide Table
 form: 2
+quote: "I asked for the depth of the water. I can now tell you the depth of the mud."
+by: "The King of Topolia, at one in the morning"
 ---
 
 The King of Topolia liked to go sailing at night, because in the dark nobody could see that he was seasick. For this he needed a tide table. The harbour is shallow, and a royal barge with a throne on it goes deep.

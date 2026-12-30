@@ -1,6 +1,8 @@
 ---
 title: Is Infinity Even or Odd?
 form: 2
+quote: "Rooms with a view of the last milestone are not available."
+by: "The Inn at Infinity, house rules"
 ---
 
 A road does not fit into the suitcase if its ends are missing, and so Bernard thought that one should put something at the ends. He began modestly, with one inn.

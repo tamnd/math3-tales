@@ -1,6 +1,8 @@
 ---
 title: Giọng nói chỉ biết hai tiếng
 form: 2
+quote: "Hỏi tôi ở đâu thì tôi chịu. Hỏi tôi có ở dưới gầm giường không thì tôi sẵn lòng đáp ngay."
+by: "Giọng nói trong ống nói, giá mà biết nhiều hơn hai tiếng"
 ---
 
 Giọng nói vọng ra từ ống nói hết sức lễ phép, và chỉ biết đúng hai tiếng, "có" và "không". Cô bé Alice hỏi: có sống trong cung điện này không ạ? Có. Sau cửa 3, có nằm trên giường không ạ? Không. Cô hỏi tiếp: thế thì ở đâu ạ? Ống nói im re, vì câu ấy đâu thể trả lời bằng có hay không.

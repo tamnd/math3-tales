@@ -1,6 +1,8 @@
 ---
 title: The Empty Box
 form: 2
+quote: "Returned. The box was opened and checked, and nothing is missing."
+by: "Label on an empty box, for the eleventh time"
 ---
 
 On a shelf in Nagata's shop stood an empty box that had been sold eleven times and brought back eleven times. The label said *The ruler for any world*. Eleven customers had carried it home, and in none of their worlds had anything in it been of use. Nagata was a ruler maker, and he dusted the box each morning, first outside and then inside, because he held that dust is seen best where there is nothing else.

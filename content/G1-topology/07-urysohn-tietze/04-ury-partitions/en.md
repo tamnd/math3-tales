@@ -1,6 +1,8 @@
 ---
 title: Six Painters and One Wall
 form: 2
+quote: "A good painter begins with nothing and stops with nothing. The trouble is in the middle, where I have colleagues."
+by: "Painter 3, on a ladder tied to pillar 5"
 ---
 
 At noon on Saturday the ballroom of the hotel held six painters, five of whom Victor had borrowed, and six ladders on wheels. The wall was thirty-six metres long, with thirteen flat pillars numbered from $0$ to $12$. A river was to run along all of it. Painters 1, 2 and 3 had started at the left end, 4, 5 and 6 at the right end, and by four o'clock the two halves met at pillar $6$. The left half of the river was blue. The right half was green. Nobody had done anything wrong, for the order said only "water".

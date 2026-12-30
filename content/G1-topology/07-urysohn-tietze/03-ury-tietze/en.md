@@ -1,6 +1,8 @@
 ---
 title: The Picture in Thin Layers
 form: 2
+quote: "Please do not correct my mistakes. I am going to paint over them with smaller ones."
+by: "Victor, to the manager of the hotel"
 ---
 
 The hotel at the station had paid for the picture three years ago, and it had already bought the nail. Victor had painted the valley, because he knew the valley, and he had painted the snow, because snow is easy. Between them was a white hole as broad as a tea tray. He had stood in front of it with a full brush on many mornings. Whatever colour he thought of, it was wrong somewhere at the rim, and then he had turned the canvas to the wall again.

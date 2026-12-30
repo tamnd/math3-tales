@@ -1,6 +1,8 @@
 ---
 title: Buổi tối cuối cùng trong bếp
 form: 2
+quote: "Chúng tôi có tám cái, mà phải đóng vai cả một hành lang vô tận. Chẳng ai hỏi xem có thích đựng trà hơn không."
+by: "Mấy cái chén trên bàn bếp"
 ---
 
 Căn bếp được xếp vào vali sau cùng, vì chẳng ai ăn tối trong vali được. Tối hôm ấy, cả tòa cung điện chỉ còn lại một chiếc bàn, tám cái chén, một túi đậu, một cái kéo và một dải giấy.

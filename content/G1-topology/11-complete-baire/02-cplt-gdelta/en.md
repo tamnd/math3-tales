@@ -1,6 +1,8 @@
 ---
 title: A Door for Every Fraction
 form: 2
+quote: "Just sign at the bottom, sir, as soon as the last door is off the cart. I can wait."
+by: "The carter, on the first day"
 ---
 
 Oliver had bought the doors at a sale, and nobody asked how many there were until the first cart stood in the yard. The delivery note began with door 1, door 2 and door 3. It had no last line.

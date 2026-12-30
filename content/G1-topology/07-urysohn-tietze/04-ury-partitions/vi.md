@@ -1,6 +1,8 @@
 ---
 title: Sáu họa sĩ, một bức tường
 form: 2
+quote: "Vẽ khéo thì bắt đầu từ số 0 và dừng cũng ở số 0. Chỉ khổ khúc giữa, vì ở đó có đồng nghiệp."
+by: "Họa sĩ 3, trên cái thang buộc vào cột 5"
 ---
 
 Trưa thứ Bảy, trong phòng khiêu vũ của khách sạn có sáu họa sĩ và sáu cái thang có bánh xe. Bác Victor phải đi mượn năm người. Bức tường dài ba mươi sáu mét, có mười ba cột phẳng đánh số từ $0$ đến $12$, và một dòng sông phải chảy suốt từ đầu này sang đầu kia. Họa sĩ 1, 2, 3 vẽ từ đầu bên trái, họa sĩ 4, 5, 6 vẽ từ đầu bên phải. Bốn giờ chiều, hai nửa gặp nhau ở cột $6$. Nửa sông bên trái xanh lam. Nửa sông bên phải xanh lục. Chẳng ai làm sai cả, vì trong đơn đặt hàng chỉ ghi "nước".

@@ -1,6 +1,8 @@
 ---
 title: The Map of the Endless Road
 form: 2
+quote: "I am to stand where the map is wrong by one degree. So far I have seen a great deal of the country."
+by: "A red flag, on Oliver's bicycle"
 ---
 
 The order was written on a strip of paper. It had come in eleven parcels, and the twelfth was still in the post. It came from a country that has one road. The road begins at mile $0$, runs straight ahead and never ends, and the people there do not like to waste paper on anything short.

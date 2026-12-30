@@ -1,6 +1,8 @@
 ---
 title: The Club of Those Who Have Not Arrived
 form: 2
+quote: "I said I was nearly there. That was a minute ago, and it has been truer every second since."
+by: "The tired ant"
 ---
 
 The Club of Those Who Have Not Yet Arrived has one rule that matters: whoever arrives must give back the key. The members are explorers. They spend the winter in the club, because the chairs are deep and the soup is hot, and each of them is on the way to somewhere. In forty years not one key has been given back.

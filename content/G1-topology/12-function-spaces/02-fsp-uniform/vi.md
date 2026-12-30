@@ -1,6 +1,8 @@
 ---
 title: Bảng thủy triều của nhà vua
 form: 2
+quote: "Ta hỏi nước sâu bao nhiêu. Giờ thì chính ta cho các khanh biết bùn sâu bao nhiêu."
+by: "Nhà vua Topolia, lúc một giờ đêm"
 ---
 
 Nhà vua của Topolia thích đi thuyền ban đêm, vì trong bóng tối chẳng ai thấy ngài đang say sóng. Muốn vậy ngài phải có bảng thủy triều. Bến cảng thì nông, mà con thuyền chở cả ngai vàng nặng trĩu, phần nằm dưới nước khá sâu.

@@ -1,6 +1,8 @@
 ---
 title: Mỗi đôi tất lấy một chiếc
 form: 2
+quote: "Chiếc nào là chiếc bên trái ạ? Thưa bà, chúng tôi cũng đang chờ bà bảo cho biết."
+by: "Một đôi tất, lúc hai rưỡi sáng"
 ---
 
 Để biết ai sẽ chọn cho vô hạn căn phòng sương mù, ông Bernard đặt quà cho cả cung điện. Quà chở đến trên hai chiếc xe trượt tuyết, mỗi cửa một gói. Bà cụ được nhờ đi nhận: mỗi gói giữ lại một món, phần còn lại gửi trả.

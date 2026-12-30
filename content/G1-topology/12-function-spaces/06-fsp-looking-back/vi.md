@@ -1,6 +1,8 @@
 ---
 title: Chuyến tàu cuối rời Topolia
 form: 2
+quote: "Chiều cao: không phải việc của chúng tôi. Số mảnh: một. Xếp vào vali: được."
+by: "Hộ chiếu của một chiếc vòng, cấp vào buổi tối cuối cùng"
 ---
 
 Cuốn danh bạ vô tận của ông Edmund chiếm riêng một cái bàn, và đến vần B thì hết chỗ, phải kê thêm bàn nữa.

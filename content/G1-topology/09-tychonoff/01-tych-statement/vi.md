@@ -1,6 +1,8 @@
 ---
 title: Địa chỉ viết mãi không xong
 form: 2
+quote: "Cho tôi đặt một đôi dép, giao về địa chỉ sau đây, xem tiếp tờ sau."
+by: "Bà cụ trong cung điện, tờ thứ 412 của đơn đặt hàng"
 ---
 
 Bà cụ ngồi viết địa chỉ của mình từ hôm thứ Hai, đến thứ Năm vẫn chưa tới chỗ dán tem. Mà bà chỉ muốn đặt mua một đôi dép đi trong nhà.

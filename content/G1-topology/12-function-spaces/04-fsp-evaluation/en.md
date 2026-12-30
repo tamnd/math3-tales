@@ -1,6 +1,8 @@
 ---
 title: The Machine with Two Slots
 form: 2
+quote: "Wide slot: machines only. Narrow slot: numbers only. There is no slot for sandwiches."
+by: "Sign on the largest machine in the library"
 ---
 
 In forty years the largest machine in the library had swallowed eleven thousand numbers, two pencils and a sandwich. The numbers were what it was built for. For the rest Ascoli blamed the visitors.

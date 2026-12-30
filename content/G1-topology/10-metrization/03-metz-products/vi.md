@@ -1,6 +1,8 @@
 ---
 title: Nửa đêm trong cung điện
 form: 2
+quote: "Cái bàn của tôi dài bốn cái ngáp, sáng thứ Hai thì chỉ còn ba. Mét của các ông làm được thế không?"
+by: "Bà bếp trong cung điện"
 ---
 
 Thư của Bernard dài ba trang, mà trang thứ ba chỉ để xin lỗi về trang thứ hai. Ông là thủ thư, kiêm việc trông nom một cung điện có các phòng số $1,2,3,\dots$ và không có phòng cuối cùng. Phòng nào cũng treo một chiếc thước chỉ vừa với riêng phòng ấy. Phòng khách đo bằng mét, hành lang đo bằng con mèo, còn nhà bếp đo bằng cái ngáp, vì bà bếp chưa bao giờ có thứ gì dài hơn.

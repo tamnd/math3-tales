@@ -1,6 +1,8 @@
 ---
 title: Dải vải dọc theo đường chéo
 form: 2
+quote: "Giặt riêng. Màu thì bền. Số ki-lô-mét có thể phai."
+by: "Nhãn giặt trên tấm bảng khoảng cách"
 ---
 
 Sau mười một năm đi đường, chiếc áo khoác của ông Baire được đem giặt, và không ai nghĩ tới chuyện lục túi trước. Vớt áo ra khỏi chậu thì vớt được thêm một miếng vải vuông. Ông Baire nhìn thấy, mặt tái đi. Đó là tấm bảng khoảng cách của ông.

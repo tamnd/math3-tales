@@ -1,6 +1,8 @@
 ---
 title: The Workshop under the Roof
 form: 2
+quote: "They draw a line and miss me. They draw a finer one and miss me again. I have not moved once."
+by: "One of the five beetles on the strip"
 ---
 
 The door of the studio stands open, and nobody is there. Victor is at the frame maker's. On the big table lie the clear sheets, the brushes, the envelope with the three greys, and nine empty tea glasses that somebody has put in a row. A note says: "Touch everything. Wash the glasses." So come in and sit down.

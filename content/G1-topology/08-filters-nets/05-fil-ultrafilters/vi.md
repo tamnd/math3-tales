@@ -1,6 +1,8 @@
 ---
 title: Chiếc tủ kính trống
 form: 2
+quote: "Thứ Bảy: đã phủi bụi. Không thấy chiếc rây đâu. Mọi thứ vẫn bình thường."
+by: "Sổ vệ sinh của chiếc tủ kính"
 ---
 
 Chiếc tủ kính ở sảnh hội quán có ba ổ khóa, và bên trong chẳng có gì. Tấm đệm đỏ không hằn một vết lõm nào. Bên dưới treo một tấm nhãn viền vàng: "Chiếc rây dứt khoát, không xây trên viên đá nào. Có tồn tại."

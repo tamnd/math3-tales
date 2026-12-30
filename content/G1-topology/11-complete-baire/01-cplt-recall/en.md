@@ -1,6 +1,8 @@
 ---
 title: The House at the End of the Road
 form: 2
+quote: "Do come to tea. Our house is easy to miss, and so far everybody has managed it."
+by: "An invitation, after eleven years in a hat"
 ---
 
 The invitation said four o'clock, and it also said that the house was easy to miss. Baire the traveller had carried it in his hat for eleven years. He was a long, dusty man who had walked through more countries than he could spell, and he kept a notebook in which he wrote down every arrival. On the cover stood the word *Arrivals*. The pages were in excellent condition, because nothing had ever been written on them.

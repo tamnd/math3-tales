@@ -1,6 +1,8 @@
 ---
 title: The Address That Never Ended
 form: 2
+quote: "One pair of slippers, please, to the following address, which is continued on the next sheet."
+by: "The old lady in the palace, sheet 412 of her order"
 ---
 
 The old lady had been writing her address since Monday, and on Thursday she had still not come to the stamp. She only wanted to order a pair of slippers.

@@ -1,6 +1,8 @@
 ---
 title: Chiếc thước treo trên tường
 form: 2
+quote: "Đã giao: tranh, vô hạn bức. Tổng cộng: một ki-lô-gam. Đề nghị quý khách đếm lại cho đủ."
+by: "Phiếu giao hàng của anh bốc vác"
 ---
 
 Trong cửa hàng của ông Nagata, cái ngăn kéo cổ nhất chỉ mở được nếu kéo ngăn bên dưới trước, mà ngăn bên dưới thì đã mất tay cầm. Ba chục năm nay ông biết thế và không thấy có gì phải sửa. Ngăn nào kéo cái mở ngay, ông bảo, thì trong đó toàn đồ dùng hằng ngày, chẳng ai cất của quý vào đấy.

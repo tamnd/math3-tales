@@ -1,6 +1,8 @@
 ---
 title: The Workshop in the Last Kitchen
 form: 2
+quote: "A man who is eleven years late has a long excuse. Let him finish, and then ask about the sugar."
+by: "The lady of the house, to the teapot"
 ---
 
 The house at $1.41421\ldots$ turned out to have a kitchen with a large table, and tea. The lady of the house had put out a cup for Baire each evening for eleven years. She listened to the whole story of the rulers and then asked whether he took sugar. The others looked for things to try. They found paper, a pencil, a ruler, scissors, a needle, a reel of thread and a second cup. Everything on this page can be done with them.

@@ -1,6 +1,8 @@
 ---
 title: The Ruler That Hung on the Wall
 form: 2
+quote: "Delivered: paintings, infinitely many. Total weight: one kilogram. Please check that none is missing."
+by: "The porter's delivery note"
 ---
 
 The oldest drawer in Nagata's shop opened only if one pulled the drawer below it, and the drawer below it had no handle. Nagata had known this for thirty years and saw no fault in it. A drawer that opens at once, he said, is full of things that one needs every day, and nobody puts a treasure there.

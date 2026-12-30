@@ -1,6 +1,8 @@
 ---
 title: The Sea Between Black and White
 form: 2
+quote: "I have nothing against the black and nothing against the white. I am complaining about the place where they meet."
+by: "The customer, by letter, because of the stairs"
 ---
 
 The customer had sent the map back for the second time. It showed two islands in an empty sea, one as black as coal and one as white as chalk, and on it was pinned a note: *There is an edge in it.* Victor read the note with a brush between his teeth. He painted all the maps of Topolia, and he did it on the top floor of an old house with a hundred and four stairs. A customer who came to complain had no breath left to do it with, so most of them wrote.

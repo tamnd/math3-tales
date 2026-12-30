@@ -1,6 +1,8 @@
 ---
 title: Ascoli's Two Rules
 form: 2
+quote: "I have never raised my voice in my life. I say nine, always nine. That is how I met the lamp."
+by: "Machine 9, statement about the damage"
 ---
 
 At ten past nine a machine went through the lamp.

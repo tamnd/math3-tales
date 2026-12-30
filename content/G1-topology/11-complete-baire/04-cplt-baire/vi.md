@@ -1,6 +1,8 @@
 ---
 title: Trốn tìm trên tấm bản đồ giăng đầy sợi chỉ
 form: 2
+quote: "Tôi đi trúng ngay giữa ông ấy, thế mà lại chẳng có ông ấy ở đấy."
+by: "Sợi chỉ số 1, đến giờ vẫn chưa hiểu"
 ---
 
 Các nhà địa lý của lâu đài làm việc theo một quy tắc duy nhất: bản đồ nào còn chỗ trắng thì bản đồ ấy chưa xong. Họ không tô màu. Họ giăng những sợi chỉ tơ đen ngang tờ giấy, vì tấm bản đồ trước đã tô màu và đến giờ vẫn còn mùi. Một sợi dọc đi qua chính giữa, một sợi ngang cắt nó, rồi hai sợi ở một phần ba, hai sợi ở hai phần ba, và cứ thế, phân số nào cũng có phần. Các cuộn chỉ được giao tới trong một cái thùng, kèm một danh sách, và danh sách ấy không có dòng cuối.

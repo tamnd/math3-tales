@@ -1,6 +1,8 @@
 ---
 title: Vùng biển giữa đen và trắng
 form: 2
+quote: "Đen tôi không chê, trắng tôi cũng không chê. Tôi chỉ phàn nàn về chỗ hai bên gặp nhau."
+by: "Vị khách, viết giấy cho đỡ phải leo thang"
 ---
 
 Khách lại gửi trả tấm bản đồ, lần này là lần thứ hai. Trên bản đồ có hai hòn đảo giữa một vùng biển chưa tô, một hòn đen như than, một hòn trắng như phấn, kèm mẩu giấy ghim ở góc: *Vẫn còn chỗ gợn.* Bác Victor ngậm cây cọ, đọc mẩu giấy. Bản đồ nào của Topolia cũng do bác vẽ, và bác vẽ trên tầng cao nhất của một ngôi nhà cổ, phải leo một trăm linh bốn bậc thang mới tới. Ai lên đến nơi để phàn nàn thì cũng hết hơi mà phàn nàn, nên phần lớn khách chọn cách viết giấy.
