@@ -121,7 +121,7 @@ Thế là mỗi thời điểm cần một trang không dùng chung với thời
 | Xóm Ẩn Sĩ | có | không | không | không |
 | Topolia Thượng | không | không | không | có |
 
-Không có hai hàng nào giống nhau, nên đây không phải bốn cái tên của cùng một thứ. Chỉ cột thứ hai mới kéo được các cột kia theo: ở đó ghi "có" thì cả hàng đều "có". Ở nơi có thước đo, tức là các khu phố mở được sinh ra từ một khoảng cách, thì chỉ cần một chữ "có" ở một trong ba cột cuối là hai cột còn lại cũng "có". Các khung giờ có hai mà thiếu cột thứ ba, nên trên đời này không cây thước nào hợp với chúng.
+Không có hai cột nào giống nhau, nên đây không phải bốn cái tên của cùng một thứ. Chỉ cột "Một cuốn sách chung" mới kéo được các cột kia theo: ở đó ghi "có" thì cả hàng đều "có". Ở nơi có thước đo, tức là các khu phố mở được sinh ra từ một khoảng cách, thì chỉ cần một chữ "có" ở một trong ba cột cuối là hai cột còn lại cũng "có". Các khung giờ có hai mà thiếu cột thứ ba, nên trên đời này không cây thước nào hợp với chúng.
 
 ## Con đường đã đi
 

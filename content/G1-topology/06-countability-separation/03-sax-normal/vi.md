@@ -15,10 +15,10 @@ Hai bên đã thư qua thư lại nhiều năm. Viên gạch bay qua cửa sổ 
 | Sáu giờ mắt díp, nằm vào,
 | Búa kia đã nện ào ào bên tai.
 |
-| Kính thưa các vị trông trời,
-| Chúng tôi vừa ngủ, các người chẳng yên:
-| Ống dòm cọt kẹt ngay bên,
-| Quay sang phía Bắc lại rên một hồi.
+| Kính thưa các vị thức dai,
+| Chúng tôi vừa ngủ, ngỡ ai kéo đàn:
+| Ống dòm cọt kẹt trên giàn,
+| Quay sang phía Bắc lại ran một hồi.
 |
 | Thôi thì mỗi phía một nơi,
 | Trồng cho hàng giậu, xin mời ở trong.

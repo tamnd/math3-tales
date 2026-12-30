@@ -97,7 +97,7 @@ So every regular Lindelöf space is normal. The slots $[a,b)$ from the clock of 
 
 When they came back, there was a queue at Edmund's counter, and it was one of the long ones. It is **well-ordered**: whatever group of people you pick out of it, that group has a first person. It has more people than any list can hold, no ruler fits it, and it is neither compact nor Lindelöf. An open district in it is one in which everybody, except the very first person in the queue, also has a stretch of people directly in front of him. Room behind him is no worry, because the next one behind him comes after a gap.
 
-There were smiths in this queue, and astronomers too, and each of the two groups was closed. Must Edmund send for the foremen? Alice only asked each of them to look towards the counter. As the astronomers are closed, each smith has a stretch in front of him without astronomers. He puts his hat on the places of that stretch, and on his own. Each astronomer does the same up to some smith.
+There were smiths in this queue, and astronomers too, and each of the two groups was closed. Must Edmund send for the foremen? Alice only asked each of them to look towards the counter. As the astronomers are closed, each smith has a stretch in front of him without astronomers. He puts his hat on the places of that stretch, and on his own. Each astronomer does the same with a stretch that has no smiths.
 
 ![Figure 6. A piece of the queue, with the counter on the left. Each person claims his own place and a stretch in front of him that is free of the other group.](figs/06-en.svg)
 

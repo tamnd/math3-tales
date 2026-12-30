@@ -126,7 +126,7 @@ So each moment needs a page that it shares with no other moment, and no list hol
 | The Hermits | yes | no | no | no |
 | Upper Topolia | no | no | no | yes |
 
-No two rows are alike, so these are not four names for one thing. Only the second column pulls the others along: a yes there is a yes everywhere. In a town with a ruler, where the open districts come from a distance, a yes in any one of the last three columns gives the other two. The slots have two of them without the third, so no ruler in the world fits the slots.
+No two columns are alike, so these are not four names for one thing. Only the column "One book" pulls the others along: a yes there is a yes in the whole row. In a town with a ruler, where the open districts come from a distance, a yes in any one of the last three columns gives the other two. The slots have two of them without the third, so no ruler in the world fits the slots.
 
 ## The road so far
 
