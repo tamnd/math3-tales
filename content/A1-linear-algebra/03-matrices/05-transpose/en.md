@@ -1,219 +1,194 @@
 ---
-title: The Mirror of Numbers
+title: The Two Clerks
+form: 2
 ---
 
-::: sofar
-**The story so far.** The drawbridge of the castle must lie down on Saturday. The children cannot carry the big machines, but three slides from a cigar box make a turn, and the stretcher fits into a hand. So they have sent the two plates to Delia, who keeps the bridge, and she wanted to try them on her model. Oliver has pressed her only drawing flat, and he has not told her. On Thursday at six her answer comes, and it smells of onions.
+Edmund did everything twice, and so he had two clerks. They sat at one desk, face to face, with one candle and one bottle of ink between them, and each of them kept a book about the same two parcels. The shop sells a small parcel and a large one. The clerk of the shelves had to know what must be taken from each shelf. The clerk of the parcels had to know what must go into each parcel.
+
+When Alice and Oliver came to bring back a cigar box that Edmund had forgotten, the two gentlemen had not spoken to each other since breakfast.
+
+| The clerk of the shelves | Small parcel | Large parcel |
+|---|---:|---:|
+| Tea | 1 | 2 |
+| Sugar | 2 | 3 |
+| Candles | 0 | 4 |
+
+| The clerk of the parcels | Tea | Sugar | Candles |
+|---|---:|---:|---:|
+| Small parcel | 1 | 2 | 0 |
+| Large parcel | 2 | 3 | 4 |
+
+"His book lies on its side," said the first clerk to the candle. "His book lies on *its* side," said the second one to the ink. The six numbers were the same. Is one of the books wrong, and if not, why should anybody need both?
+
+## A mirror on the diagonal
+
+Neither of them is wrong. What is a row in one book is a column in the other. Alice stood a pocket mirror on the first table, from the upper left corner downwards across the numbers, along the places with equal row and column. This slanting line is the **main diagonal**. The numbers on the line stay where they are. All the others change sides: what stood in row 3 and column 2 now stands in row 2 and column 3.
+
+The new table is called the **transpose** of the old one. If the matrix is $K$, we write $K^{\mathsf T}$ with a small T:
+
+$$K=\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}\qquad K^{\mathsf T}=\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}$$
+
+A table with 3 rows and 2 columns becomes one with 2 rows and 3 columns. If you do it twice, you have the first table again. We have met such a pair already: of the two shears that Edmund took out of a machine, to the right and upwards, each one is the transpose of the other.
+
+![Figure 1. The diagonal runs through 1 and 3, and these stay. The row of the tea becomes a column, and so do the other rows.](figs/01-en.svg)
+
+::: {.verse}
+**Two Clerks and One Candle**
+
+| Two clerks kept one shop, and they shared the same light.
+| The one wrote across what the other wrote down.
+| "Your book," said the left one, "is wrong," and the right
+| Said, "Yours is the silliest book in the town."
+|
+| They counted the tea and they counted the string,
+| The candles, the corks, and the mice on the floor,
+| And both had the same, to the very last thing,
+| And both of them quarrelled a little bit more.
 :::
 
-*Dear passengers,* said the letter. *I have tried your two plates on the model. The bridge did not lie down over the moat. It fell inwards, and then it grew. My supper stood there. Perhaps I held the plates the wrong way. I am not good with other people's tables. Delia.*
+## Forty-one small parcels
 
-"She's saying sorry," said Alice. "And it's *her* soup."
+Is that all, a table that has been turned round? Oliver thought that there was more in it. The book of the first clerk is a machine: parcels go in, goods come out. An order for 5 small and 2 large parcels gives
 
-Oliver looked out of the window.
+$$\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}\begin{pmatrix}5\\2\end{pmatrix}=\begin{pmatrix}9\\16\\8\end{pmatrix}$$
 
-They tried it once more in the roasting tin. The bridge turned to the left, it stretched, and it lay over the moat as it should. There was nothing wrong with the plates.
+that is, 9 tea, 16 sugar and 8 candles. The second book takes goods and gives parcels. So it must be the way back, Oliver decided, the lever BACK in the form of a book. He put the 9, 16 and 8 into the turned table and wrote the result on a slip for the packer.
 
-"Then she did it wrong," said Oliver, but he said it kindly, because it was a relief that it was somebody else.
+An hour later there were small parcels on the counter, on the stairs and on the clerk of the shelves. The slip said 41 small ones and 98 large ones.
 
-Under her name Delia had written her sum. It was tidy, and they had never seen anything like it.
+![Figure 2. The order goes through the table, and then through the turned table. It does not come home.](figs/02-en.svg)
 
-$$\begin{pmatrix}0&4\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}=\begin{pmatrix}4&0\end{pmatrix}$$
+What had gone wrong? Look at how the 41 is made: $1\cdot9+2\cdot16+0\cdot8$. That is tea times tea and sugar times sugar. Nobody who wants to open parcels multiplies tins of tea by tins of tea. The transpose only lets rows and columns change places, and that is usually not the way back. For an inverse we would need a square table in any case. Even then the two are different as a rule: the shear to the right is undone by a shear to the left, and not by a shear upwards. There are exceptions. The quarter turn has the rows $(0,-1)$ and $(1,0)$, and its transpose, with the rows $(0,1)$ and $(-1,0)$, really is the quarter turn back.
 
-"The arrow is lying down," said Alice.
+## What the second book is for
 
-"And it stands in front of the plate. You can't do it from the front!"
+So what is the second book good for? The professor's answer was to put something else into it, and he took the price list from the wall. A tin of tea costs 4 coins, a bag of sugar 3 and a candle 2. What does a small parcel cost? One tea, two sugar, no candles, that is $4+6+0=10$. A large one costs $8+9+8=25$. For this we need everything that is in one parcel, and just that is a row in the second book:
 
-"She has."
+$$\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}\begin{pmatrix}4\\3\\2\end{pmatrix}=\begin{pmatrix}10\\25\end{pmatrix}$$
 
-![Figure 1. Thursday, a quarter past five, in the kitchen of the castle.](figs/1-soup.svg)
+The first book turns numbers of parcels into numbers of goods. The second one turns prices of goods into prices of parcels. The goods go one way and the prices go the other way, and it is the same six numbers that carry both.
 
-## Eggs, candles, onions
+Now the bill can be written in two ways.
 
-The letter was written on the back of a shopping list. Alice turned it over, because she could not help it.
+| Who | What he multiplies | The bill |
+|---|---|---:|
+| The clerk of the shelves | Goods and prices of goods: $9\cdot4+16\cdot3+8\cdot2$ | 100 |
+| The clerk of the parcels | Parcels and prices of parcels: $5\cdot10+2\cdot25$ | 100 |
 
-| | Monday | Tuesday |
-| --- | ---: | ---: |
-| Eggs | 12 | 10 |
-| Candles | 8 | 14 |
-| Onions | 15 | 9 |
+![Figure 3. Above, the order becomes goods. Below, the prices of the goods become prices of the parcels. Both ways give one bill.](figs/03-en.svg)
 
-"I know this one," said Oliver. "Edmund packs it every week. But in his book it lies the other way. Monday is a line. Twelve, eight, fifteen. Tuesday is the next line." He wrote it beside hers.
+It has to be so. Both clerks add up the same coins. One goes along the shelves, and the other goes from parcel to parcel.
 
-| | Eggs | Candles | Onions |
-| --- | ---: | ---: | ---: |
-| Monday | 12 | 8 | 15 |
-| Tuesday | 10 | 14 | 9 |
+Such a bill is a **dot product**, as in Chapter 1: multiply the numbers that belong together and add. With the transpose it can be written as a product of matrices. A list of numbers is a table with one column, its transpose is one row, and a row times a column is one number:
 
-They were the same six numbers. No onion had been lost. But what was a row for Edmund was a column for Delia.
+$$\begin{pmatrix}4&3&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+3\cdot16+2\cdot8=100$$
 
-"They read *downwards*," said Alice. "In the castle they read down! We go across. We take the arrow, and we go along the upper row, nought and minus one, and that gives the first number. And she takes the arrow and goes down the first column." She did it with her finger. "Nought times nought, and four times one. Four. To the right. Into the soup."
+Mind the order. A column times a row, the other way round, is not a number but a table with nine entries.
 
-"So she did it right," said Oliver.
+## The mirror turns the order round
 
-"She did it right, and we did it right. It's the same plate, and it's two machines."
+The parcels must be weighed too. On a card at the scales there is a second machine: from goods it makes weight and price. If $K$ goes first and the card $C$ second, then $CK$ makes weight and price from parcels at once:
 
-![Figure 2. One plate, read in two ways. Across, it turns the bridge to the left. Downwards, it turns it to the right.](figs/2-two-ways.svg)
+$$CK=\begin{pmatrix}1&2&1\\4&3&2\end{pmatrix}\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}=\begin{pmatrix}5&12\\10&25\end{pmatrix}$$
 
-The professor had found the end of a loaf and was eating it over the sink. "When I was a student," he said, "I had a book that read across and a teacher who read down. I failed that examination in both directions."
+The clerk of the parcels wants this in his own way, on its side. May he turn each of the two tables and multiply? If he leaves them in their order, he gets a table with three rows and three columns, and there are no three parcels. The right way is
 
-## The glass on the diagonal
+$$(CK)^{\mathsf T}=K^{\mathsf T}C^{\mathsf T}$$
 
-"Then we write it so that her down is our across," said Alice. "Each row has to become a column."
+and the reason is in each single number.
 
-She took the shaving mirror from its nail and stood it on the plate. First she stood it beside the numbers. Left became right, and that was no good. She stood it below them. Up became down, and that was no good either. Then she put it across, from the corner at the upper left to the corner at the lower right. What was over the glass came down under it, and what was under it went up. The numbers on the glass itself stayed where they were.
+Look at the 25. It comes from the row "price" of $C$ and the column "large" of $K$. In a product the rows come from the left table and the columns from the right one. After the turn "large" is a row and "price" is a column. So the table with "large" must stand on the left now, and that is $K^{\mathsf T}$.
 
-$$\begin{pmatrix}0&-1\\1&0\end{pmatrix}\quad\longrightarrow\quad\begin{pmatrix}0&1\\-1&0\end{pmatrix}$$
+![Figure 4. The number 25 before and after the turn. What was a row is a column, so the two tables change places.](figs/04-en.svg)
 
-"Now down is what across was," she said.
+Oliver, who was still sitting among his parcels, now saw why the two bills must agree without counting any coins. The goods are $K\mathbf x$, where $\mathbf x$ is the order, and the prices are $\mathbf p$. The first clerk multiplies goods by prices. As a row times a column this is $(K\mathbf x)^{\mathsf T}\mathbf p$. Now use the rule for the product $K\mathbf x$. Its transpose is $\mathbf x^{\mathsf T}K^{\mathsf T}$, so the same bill is $\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p$. In a product of three we may begin with the last two. $K^{\mathsf T}\mathbf p$ is the list of the parcel prices, 10 and 25, and $\mathbf x^{\mathsf T}$ is the row with 5 and 2. Their product is the bill of the second clerk. This time Oliver was right, and he said so to each clerk separately.
 
-The stretcher came next. She put the glass on it and took it away. She put it back.
+## Tables that are their own mirror image
 
-"It's broken," she said. "Nothing happens."
+Besides the shop in the village Edmund has a stall at the mill and another one at the harbour. The clerks keep a table of the roads between these places, in kilometres.
 
-"It's got two over there and one over there," said Oliver, "and noughts on both sides. It looks the same from both sides of the glass. That's why it did nothing silly in the soup. It only made it longer."
+| From, to | Village | Mill | Harbour |
+|---|---:|---:|---:|
+| Village | 0 | 3 | 5 |
+| Mill | 3 | 0 | 4 |
+| Harbour | 5 | 4 | 0 |
 
-![Figure 3. The mirror on the diagonal. A row of the first table is a column of the second one, and the stretcher is its own mirror image.](figs/3-diagonal.svg)
+This was the only page about which they had never quarrelled. A road is as long there as it is back, so the mirror changes nothing: $R^{\mathsf T}=R$. Such a matrix is called **symmetric**. It must be square, or the mirror image would have another form. If the table held the time on foot, and the mill were on a hill, the way up would take longer than the way down, and there would be something to quarrel about again.
 
-So there were two plates for the castle. Oliver wanted to be the one who wrote the card this time. The village line was still on the floor, with the stretcher on the left and the turner on the right, next to the arrow, because the turner goes first. He copied it from left to right, exactly as it stood, and he mirrored each plate:
+![Figure 5. A road is as long there as it is back. Equal colours are the same road.](figs/05-en.svg)
 
-$$\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$$
+Two symmetric tables multiplied do not always give a symmetric one, because the mirror turns the order round and makes $BA$ from $AB$. A stretch and a reflection show it:
 
-"We could try it before Thomas runs," said Alice. "In the castle way."
+$$\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}0&2\\1&0\end{pmatrix}$$
 
-They put $\begin{pmatrix}0&4\end{pmatrix}$ in front and read downwards. The first plate did nothing at all. The second one turned the bridge to the left. It was four long, and the matchbox stopped above the middle of the moat. The two raisins looked down. They had been there on Tuesday.
+But one product is always symmetric, whatever table you begin with: the mirror image of the table times the table itself. In $(K^{\mathsf T}K)^{\mathsf T}$ the two factors change places and each is turned, and so $K^{\mathsf T}K$ comes out again. For the parcels it is
 
-"But the plates are right!" said Oliver. "I mirrored them both. You watched me."
+$$K^{\mathsf T}K=\begin{pmatrix}5&8\\8&29\end{pmatrix}$$
 
-Both plates are right. There are only two of them, and there is one mistake. What would you change on the card? Try it before you read on.
+Each number here is the dot product of two parcels. The small one with itself gives $1\cdot1+2\cdot2+0\cdot0=5$, and the small one with the large one gives $1\cdot2+2\cdot3+0\cdot4=8$. Think of a parcel as an arrow in a room. Each tin of tea is a step to the right, each bag of sugar a step forwards, and each candle a step upwards. Then 5 and 29 are the squares of the two lengths, and the 8 tells us about the angle. In Chapter 1 the cosine of an angle was the dot product divided by the two lengths. Here that is $\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66$. The cosine is 1 for two arrows in the same direction and 0 for a right angle, so our two parcels lie somewhere between. If they had no goods in common, there would be 0 instead of the 8, and the arrows would stand at a right angle.
 
-## What the glass does to a line
+So this small table keeps all lengths and angles, and we shall need it in Chapter 11, when we look for the best answer to a question that has none.
 
-Oliver looked for a wrong sign. He looked twice. Alice did not look at the plates any more. She had the mirror in her hand, and she had stood it on the floor at the end of the line, only to see what it did.
+![Figure 6. The two parcels as arrows. The 5 and the 29 in the table give their lengths, and with the 8 we get the cosine of the angle between them.](figs/06-en.svg)
 
-The line in the glass ran the other way. The arrow, which had been the last thing on the right, was now the first thing on the left.
+## The road so far
 
-"Oliver," she said. "Where does the arrow stand, for us?"
+![Figure 7. From two books to the table that is its own mirror image.](figs/07-en.svg)
 
-"On the right. The plate next to it goes first."
+Neither book was wrong, and the shop needs both: one for the goods that go out, and one for the prices that come back. The same thing happens in much larger shops. When a computer program learns, numbers run forwards through its matrices and an answer comes out. If the answer is wrong, the program must find out how much each number on the way had to do with the mistake. For this it goes back and multiplies by the transposes, as the second clerk does with the prices.
 
-"And for her?"
+::: {.verse}
+**One Hundred Coins**
 
-"On the left." He stopped. "In front."
-
-"So she begins on the *other side*. And the plate next to it goes first there too. If the arrow moves from the end to the front, then everybody else has to turn round as well. Like a queue, if they open the other door."
-
-He wiped out the two plates with his sleeve and wrote them down again.
-
-$$\begin{pmatrix}0&4\end{pmatrix}\begin{pmatrix}0&1\\-1&0\end{pmatrix}\begin{pmatrix}2&0\\0&1\end{pmatrix}=\begin{pmatrix}-8&0\end{pmatrix}$$
-
-Down over the moat. The raisins went across.
-
-![Figure 4. A line of plates in front of a mirror. Above, Oliver has mirrored each plate and left the order. Below, the order has turned round too.](figs/4-order.svg)
-
-Alice wanted to know whether the short way was the same. On Tuesday they had made one plate out of the two, 0 −2 over 1 0. She put the glass on its diagonal, and then she worked out the two mirrored plates in the new order. Both times she got 0 1 over −2 0.
-
-"It has to be," she said. "It can't matter whether you look into the mirror before you cook or after."
-
-"It matters for the soup," said Oliver.
-
-::: {.play #mirror}
-![](figs/play-still.svg)
-
-**A card for the castle.** Above is the line as the village writes it, with the arrow at the end. Below is the line for the castle, with the arrow in front. Mirror the plates, or let them change places, until the castle gets the same machine. In one job Thomas has already glued the plates to the card, so they cannot change places. If you think that a job cannot be done, there is a button to say so.
+| Down the road went the sugar, the candles, the tea,
+| In seven brown parcels, as neat as could be.
+| Up the road came the money, in one heavy sack,
+| For the parcels go out and the prices come back.
+| One clerk did the sum from the shelf to the door,
+| The other by parcels, laid out on the floor,
+| And each of them found, to his deepest regret,
+| That the other was right, and he hasn't smiled yet.
 :::
+
+Edmund had hoped to end the quarrel once and for all. He had ordered a machine that says what must be fetched from the shelves, and it does so for two villages at once, his own and the one on the mountain. It came the same afternoon on a cart, and Alice and Oliver went along to the red brick shed, where all the machines are kept. The machine was wider than the door. What do you do with a matrix that does not go through the door?
 
 ## The mathematical secret
 
-If the rows of a matrix $A$ become the columns of a new one, the new one is called the **transpose** of $A$, and it is written $A^{\mathsf T}$. A matrix with $m$ rows and $n$ columns gets $n$ rows and $m$ columns. Whoever does it twice has the old matrix again.
+> The **transpose** $A^{\mathsf T}$ of a matrix $A$ has the rows of $A$ as its columns. If $A$ has $m$ rows and $n$ columns, then $A^{\mathsf T}$ has $n$ rows and $m$ columns, and $(A^{\mathsf T})^{\mathsf T}=A$.
+>
+> **Dot product:** for two columns $\mathbf x$ and $\mathbf y$ of the same length, $\mathbf x\cdot\mathbf y=\mathbf x^{\mathsf T}\mathbf y$.
+>
+> **Products:** $(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}$. The order turns round. So $(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)$.
+>
+> **Symmetric:** a square matrix is symmetric if $A^{\mathsf T}=A$. For each matrix $A$ the product $A^{\mathsf T}A$ is symmetric, and its entries are the dot products of the columns of $A$.
+>
+> **Not the inverse:** in general $A^{\mathsf T}$ does not undo $A$.
 
-$$\begin{pmatrix}12&8&15\\10&14&9\end{pmatrix}^{\mathsf T}=\begin{pmatrix}12&10\\8&14\\15&9\end{pmatrix}$$
+The raised T is not a power. It says "turn the table over its main diagonal". The dot between two lists means "multiply the pairs and add", and $\mathbf x$ and $\mathbf p$ can be read as the order and the prices.
 
-The transpose turns the order of a product round:
+## Alice's notebook
 
-$$(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Transpose $A^{\mathsf T}$ | Two books, one on its side | Change rows into columns |
+| $(A\mathbf x)\cdot\mathbf p=\mathbf x\cdot(A^{\mathsf T}\mathbf p)$ | Goods go out, prices come back | Write one bill in two ways |
+| $\mathbf x^{\mathsf T}\mathbf y$ | One row of prices, one column of goods | Write a dot product as a product |
+| $(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}$ | "Price" was a row and is a column now | Turn a product correctly |
+| Symmetric matrix | The road is as long there as it is back | Keep distances and other mutual things |
+| $A^{\mathsf T}A$ | What two parcels have in common | Read lengths and angles from a table |
 
-A matrix that is its own mirror image, $A^{\mathsf T}=A$, is called **symmetric**. The stretcher is one. But be careful: the product of two symmetric matrices is mostly not symmetric, because its mirror image has the other order.
+## Think about it
 
-An arrow that stands is a matrix with one column, and its transpose is a row. A row times a column is one number, and it is an old friend from the first week, the dot product:
+1. Write the transpose of $\begin{pmatrix}1&0&2\\3&-1&4\end{pmatrix}$. Which numbers stay in their place?
+2. The machine $\begin{pmatrix}2&1\\1&1\end{pmatrix}$ is symmetric, and its inverse is $\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$. This is symmetric too. Must that be so for each symmetric matrix with an inverse?
+3. Oliver wants to split $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ into a symmetric table and one that changes all its signs in the mirror. Can he?
 
-$$\begin{pmatrix}2\\3\end{pmatrix}^{\mathsf T}\begin{pmatrix}4\\5\end{pmatrix}=\begin{pmatrix}2&3\end{pmatrix}\begin{pmatrix}4\\5\end{pmatrix}=2\cdot4+3\cdot5=23$$
-
-## Try it at home: a square of words
-
-Write a table on thin paper, for example Edmund's list. Take the sheet at the upper left corner and at the lower right corner, turn it over, and look through it from the back against a lamp. The rows are columns now. (The digits are back to front. Everybody has to suffer a little.)
-
-Some squares do not change when you do this. Write BIT, ICE and TEN under each other, one letter in each box. Now read downwards. Can you find three words for a square of your own? The first letter of the second word must be the second letter of the first word, and so on. Four words are hard work, and five are in the drawer of the professor.
-
-Postmen have such a square too. This is what hangs over the letter box of Thomas, with the kilometres between the square, the wood, the mill and the castle:
-
-![Figure 5. The table of Thomas. The blue numbers and the green numbers are mirror images, because a road is as long there as it is back.](figs/5-roads.svg)
-
-"On paper," says Thomas.
-
-## Puzzles
-
-1. Four plates of the shed are $\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $\begin{pmatrix}3&-1\\0&2\end{pmatrix}$, $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ and $\begin{pmatrix}2&1\\1&3\end{pmatrix}$. Which of them could go to the castle as they are? Mirror the others.
-2. Delia wants one plate for "first the turner, then the leaner". For us the leaner is $\begin{pmatrix}1&1\\0&1\end{pmatrix}$. What must be on the plate for the castle? Test it with $\begin{pmatrix}2&3\end{pmatrix}$.
-3. Take $A=\begin{pmatrix}1&2&3\\4&5&6\end{pmatrix}$ and multiply it by its own mirror image, $AA^{\mathsf T}$. The result is symmetric. Is this luck?
-
-::: answers
-**1.** The first, the third and the fourth, because they are symmetric. The second becomes $\begin{pmatrix}3&0\\-1&2\end{pmatrix}$. **2.** The turner must be next to the arrow, so it stands on the left: $\begin{pmatrix}0&1\\-1&0\end{pmatrix}\begin{pmatrix}1&0\\1&1\end{pmatrix}=\begin{pmatrix}1&1\\-1&0\end{pmatrix}$. In the castle $\begin{pmatrix}2&3\end{pmatrix}$ becomes $\begin{pmatrix}-1&2\end{pmatrix}$, and in the village $(2,3)$ becomes $(-1,2)$ too. **3.** You get $\begin{pmatrix}14&32\\32&77\end{pmatrix}$. It is no luck. The mirror turns the order round and mirrors both of them, so $AA^{\mathsf T}$ becomes $AA^{\mathsf T}$ again.
+::: {.answers}
+**Answers.** 1. $\begin{pmatrix}1&3\\0&-1\\2&4\end{pmatrix}$. The numbers on the main diagonal stay, that is 1 and $-1$. 2. Yes. Take $AA^{-1}=I$ and turn both sides. The order changes, and $I$ is its own mirror image, so $(A^{-1})^{\mathsf T}A^{\mathsf T}=I$. This says that the turned inverse undoes $A^{\mathsf T}$. If $A^{\mathsf T}=A$, it undoes $A$, and so it is $A^{-1}$ itself. 3. Yes. In the places with 4 and 2 he puts the mean 3 into the first table and the rest, 1 and $-1$, into the second: $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. On the main diagonal of the second table there must be zeros, because only 0 is equal to its own opposite.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A shaving mirror also turns the digits back to front, and the transpose does not do that. It only changes their places. And a castle is not needed for this quarrel. In real books most people let the arrow stand and write the matrix on its left. Some let it lie and write the matrix on its right, and computer programs do both. Nobody is wrong. You only have to find out which it is before supper.
+**A square on a red wall.** In 1868 a piece of painted plaster was found in Cirencester in England. In the second century somebody had scratched five Latin words into it, one under the other: ROTAS, OPERA, TENET, AREPO, SATOR. In English that is about "Arepo the sower holds the wheels carefully". Nobody has met the name Arepo anywhere else. The same square was found in Pompeii too. You can read it across or downwards, and the words are the same. A mathematician would say that this table of letters is symmetric, and the two clerks could have read it together without a quarrel.
 
-## On the landing
-
-Thomas had his cap on already. "Seven kilometres," he said. "And seven back. On paper."
-
-Alice gave him the card with the two plates, the turner on the left. Oliver held the pencil. He read once more what Delia had written. *Perhaps I held the plates the wrong way.*
-
-Then he tore out a clean page.
-
-*Dear Delia,* he wrote. *You did not do anything wrong. It was our table. And I put your drawing into the press, because of the creases. It is a line now. It was me and not the professor. I am sorry. Oliver.*
-
-It was eleven o'clock when somebody knocked. Thomas was out of breath, and under his arm he had a roll as thick as a stovepipe.
-
-::: verse
-| A row in the village, as everyone knows,
-| is a column up there, where the other wind blows.
-| But hold a whole line to the glass, and you'll find
-| that the one at the front is the last one behind.
-:::
-
-*Dear Oliver,* said the note on it. *I was cross for half an hour. Thomas can tell you. Then I remembered that my great-grandmother's sister did not trust her own drawings, and wrote down the numbers as well. Here they all are. There are a hundred and forty-four. Delia.*
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · The square that reads both ways**
-
-In the Corinium Museum in Cirencester, England, is a piece of red plaster from a Roman wall, 19 centimetres high. It was found in 1868. Somebody has scratched five words into it, one under the other: ROTAS, OPERA, TENET, AREPO, SATOR. Read them across or downwards, forwards or backwards, and you get the same words. They may mean "Arepo the sower holds the wheels carefully", but nobody has met the name Arepo anywhere else. The square was popular. It has also been found in Pompeii, where it must be older than the year 79, and at Dura Europos, where it is from the third century.
-
-*Source: Roman Inscriptions of Britain, RIB 2447.20, romaninscriptionsofbritain.org.*
-:::
-
-::: card
-**Somebody was wrong · Half a table is enough**
-
-In 1625 John Norden published a guide for people who travelled in England. For each county it had a table of distances, and the table was a triangle, because the other half would only say the same again. The title page called it "invented and collected" by him, and books have called him the inventor. In 2001 Peter H. Meurer showed that the idea was older. Matthäus Nefe drew such a triangle for Silesia in 1565, and David Seltzlin had them printed on maps of Swabia in 1572 and of Franconia in 1576. Norden himself asked his readers to send him their corrections.
-
-*Source: P. H. Meurer, "The early history of the distance triangle", Cartographica Helvetica 24 (2001), summary; Old Hampshire Mapped, "Norden's Guide for Travellers, 1625".*
-:::
-
-::: links
-**Next tale:** 3.6, *The Factory with Many Rooms*. A hundred and forty-four numbers need a large floor.
-
-**Look back:** 3.2, *Two Machines That Would Not Change Places*. There the machine next to the arrow went first. It still does, but the arrow has moved.
-
-**A postcard from the station S3** (Multiplying and Dividing): *"Dear Alice, three rows of four eggs were stolen, and four rows of three eggs were found. The policeman wants to know whether this is the same crime. Edmund & Sons, Egg Market."*
-
-**A postcard from the station F14** (Monoidal Categories): *"Dear Oliver, we thread our beads by the window, and across the street they see the last one first. We have stopped waving instructions. Edmund & Sons, String Branch."*
-
-**In the Math3 Handbook:** A1, section 3.5, definition `def:transpose`, the propositions `prop:transpose-rules` and `prop:transpose-product`, and definition `def:symmetric-matrix`.
-:::
+*Source: Roman Inscriptions of Britain, RIB 2447.20.*

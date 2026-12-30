@@ -1,226 +1,187 @@
 ---
-title: A Family of Arrows That Stay
+title: A Family of Arrows
+form: 2
 ---
 
-::: sofar
-**The story so far.** On Tuesday a branch bent the pattern board of Nell the sailmaker. Since then it turns every line that she draws, except on two roads. Lines on the first road get five times as long, and lines on the second get twice as long. Oliver has found the first road. Of the second the children know only its number. Nell cuts her sails at eight on Wednesday morning.
+On the day of the census Oliver was given a clipboard and told to count the inhabitants of Number Three. It seemed an easy job. The town council wanted to know everything about everybody that year, and that included the arrows that lived in Professor Abel's factory.
+
+There the numbers had a long corridor, with a door for every number, a porter for every door, and a family behind it. A machine stood at the end of it. An arrow could live behind the door $\lambda$ if the machine made it $\lambda$ times as long and did not turn it off its line. Such an arrow is called an eigenvector, and $\lambda$ is its eigenvalue. The machine was the green one:
+
+$$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$$
+
+Oliver knocked at Number Three and wrote down $(1,1)$, whom he knew already, since the machine sends it to $(3,3)$. Behind it came $(2,2)$. Then came $(-6,-6)$, who had been standing on its head, and a tiny one who said that it was $(\tfrac12,\tfrac12)$ and might it go back to bed. By supper there were three hundred and twelve names on his list, and a noise on the stairs as if the family had not begun.
+
+![Figure 1. Three doors in the corridor. Behind 3 and behind 1 there is a crowd. Behind 2 there is only the doormat.](figs/01-en.svg)
+
+::: {.verse}
+**The Census at Number Three**
+
+| I knocked at Number Three and cried,
+|     "How many people stay?"
+| "There's One-and-One," a voice replied,
+|     "And Two-and-Two, they say,
+|
+| "And Half-and-Half, and Ten-and-Ten,
+|     And Minus Six as well,
+| And those between them, and again
+|     Some more than I can tell."
+|
+| I wrote till I had used my ink,
+|     My notebook and my cuff.
+| "Count our directions, sir, I think,"
+|     She said. "There's one. Enough."
 :::
 
-At ten minutes to eight Nell stood at the table with the shears open.
+How do you count a family that never ends? And is the voice behind the door right, that one is enough?
 
-"A number," she said, "is not a seam."
+## Who may live behind a door
 
-Alice put the spool with yesterday's rule on the table. "Yesterday we took the stretch away and asked *if* a line vanishes," she said. "Today we take it away and ask *which*."
+The porter does not know anybody by sight. He has one rule. An arrow $\mathbf v$ may come in at the door $\lambda$ if $A\mathbf v=\lambda\mathbf v$, which is the same as $(A-\lambda I)\mathbf v=\mathbf 0$. Here $I$ is the matrix that changes nothing, so $A-\lambda I$ is $A$ with $\lambda$ subtracted from each number on the diagonal. To find out who lives behind a door, we need not knock at all. We solve one system of equations.
 
-She took two away from the board:
+| Door $\lambda$ | The equations of $(A-\lambda I)\mathbf v=\mathbf 0$ | Who lives there |
+|---:|---|---|
+| 3 | $-x+y=0$ and $x-y=0$ | All arrows with $y=x$ |
+| 1 | $x+y=0$ and $x+y=0$ | All arrows with $y=-x$ |
+| 2 | $y=0$ and $x=0$ | Only the zero vector |
 
-$$\begin{pmatrix}4-2&1\\2&3-2\end{pmatrix}=\begin{pmatrix}2&1\\2&1\end{pmatrix}$$
+The third line shows what happens when the number was wrong. Behind Number Two there was nobody except the zero vector, which satisfies every porter in the corridor and so proves nothing. If only zero comes out, $\lambda$ is not an eigenvalue.
 
-"If a line goes $x$ steps east and $y$ steps north, then it comes out of this as $2x+y$ and $2x+y$. That is the same question, asked twice. A line vanishes if $2x+y=0$. So for one step east it goes two steps down."
+All solutions together are called the **eigenspace** of $\lambda$, written $E_\lambda$. The zero vector is counted in it, although it is not an eigenvector. It is like the doormat. Nobody calls the mat an inhabitant, but something would be missing without it, as we shall see at once.
 
-Oliver drew the line $(1,-2)$ on the paper. On the floor the chalk made the line $(2,-4)$, twice as long and not turned by a hair.
+## Why a family keeps together
 
-He looked for it in his long list. "It's at 63.43 degrees," he said. "Between two of my dots. I walked past it with a piece of chalk in my hand."
+Oliver had been afraid that the arrows lived in all sorts of odd corners. The algebra is tidier than that. Take two arrows $\mathbf u$ and $\mathbf v$ from the same family and add them:
 
-Nell cut. She did not say thank you, but she cut very straight.
+$$A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v=\lambda\mathbf u+\lambda\mathbf v=\lambda(\mathbf u+\mathbf v)$$
 
-![Figure 1. The two seams. On the left is the sail that Nell draws, on the right is the sail that the board makes, in the same scale. One seam gets five times as long and the other twice as long. Neither turns.](figs/1-seams.svg)
+The first step is the recipe of a matrix. It takes so much of each column and adds, so for a sum it may take the two shares one after the other (see tale 3.1). The sum is in the same family. So is every multiple, and that includes the multiple with $0$, which is the zero vector on the mat. A set of arrows with this property is a **space**: a line through the origin, a plane through the origin, or something larger of the same kind. (If nobody lives there, it is only the mat.) It is never half a line, and never two lines without what lies between them.
 
-Behind her stood a cabinet with small drawers for patterns. Alice wrote *5* on one drawer and *2* on another, and she put a strip of paper with a line on it into each.
+This is what makes a census possible. Nobody can count the arrows, but we can count the independent directions that are needed to reach them all. This number is the **dimension** (see tale 5.4). Behind Number Three one direction is enough, because every arrow there is a multiple of $(1,1)$. The voice behind the door was right. Oliver crossed out three hundred and twelve names and wrote "1".
 
-"One number, one drawer, one line," she said. It was so tidy that she said it again.
+## A family as large as a plane
 
-## Three ropes and a drum
+He was about to put "1" at every door in advance, which would have saved a good deal of walking. But next to the corridor was the kitchen, and there stood the dough machine. It pulled any piece of dough to twice its width in all directions along the floor, and to five times its height, so that small buns came out of it as towers:
 
-"Good," said Nell. "Now the big one."
+$$B=\begin{pmatrix}2&0&0\\0&2&0\\0&0&5\end{pmatrix}$$
 
-The big one was the starting sail. On Sunday it would hang above the end of the pier, and when it fell, the race would begin. It was wider than the professor's house. Three ropes held it, one for each corner, and all three ran round the same drum under the roof. An iron pin kept the drum still while the ropes slid over it. At least it did until Sunday night. The branch had knocked the pin out.
+The first two numbers of an arrow run along the floor, and the third one goes up.
 
-"Pull," said Nell, and gave the first rope to Alice, the second to Oliver, and kept the third.
+![Figure 2. A cube of dough before and after. On the floor every arrow becomes twice as long and none of them turns.](figs/02-en.svg)
 
-Alice pulled one foot. The drum gave a jump and took all the ropes with it. Her corner went up two feet. The other two corners, which nobody had touched, went up one foot each.
+Lay a stick of cinnamon on the bottom of the dough, pointing wherever you like. It becomes twice as long, and it still points there. So the family of the number $2$ contains *all* arrows of the floor. Solving says the same: $(B-2I)\mathbf v=\mathbf 0$ leaves the single equation $3z=0$, and $x$ and $y$ are free. The eigenspace is a plane, and its dimension is $2$. An arrow that stands upright becomes $5$ times as long. It lives behind the door $5$, on a line.
 
-![Figure 2. The starting sail and its three ropes. The drum has lost its pin, so each rope takes the others with it.](figs/2-drum.svg)
+So the dimension can be read from the equations. Each equation that says something new fixes one unknown by means of the others. What is left free is the number of unknowns minus the number of such equations, here $3-1=2$.
 
-"It adds up what everybody pulls," said Alice after some more tries, "and it gives the whole sum to each of us, on top of our own." If you let go one foot, that counted as minus one. She wrote it down for three pulls $x$, $y$ and $z$:
+Alice then stuck a straw into the dough at a slant. The straw was $(1,0,1)$, one step along the floor and one step up. It came out as $(2,0,5)$, much steeper than before. The lower part of it belonged to the family of $2$ and the upper part to the family of $5$, and the two were not treated alike.
 
-$$\begin{pmatrix}x\\y\\z\end{pmatrix}\longmapsto\begin{pmatrix}x+s\\y+s\\z+s\end{pmatrix},\quad s=x+y+z,\qquad B=\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix}$$
+![Figure 3. On the left, two arrows of one family are added, and the sum stays in the family. On the right, the arrows come from two families, and the sum turns.](figs/03-en.svg)
 
-"I don't ask you to mend it," said Nell. "I ask which pulls it doesn't spoil. The corners must move as the hands moved. All of them four times as far, or all of them half as far, I don't mind, I can count. But in the same proportion. Or it will hang there like a wet shirt, in front of the whole town."
+It was the same in the corridor. From Number Three take $(1,1)$ and from Number One take $(1,-1)$. Their sum $(2,0)$ goes to $(4,2)$ and has turned. **Within one family you may add as you like. But add one arrow from each of two families, neither of them zero, and the sum belongs to no family.**
 
-"A road that does not turn," said Oliver. "Only with three numbers."
+| Machine | Door | Who lives there | Dimension |
+|---|---:|---|---:|
+| Green machine $A$ | 3 | The line of (1, 1) | 1 |
+| | 1 | The line of (1, −1) | 1 |
+| Dough machine $B$ | 2 | The whole floor | 2 |
+| | 5 | The upright line | 1 |
+| Everything 3 times as long | 3 | Every arrow there is | all |
 
-Alice knew how to do that now. You ask the machine for its numbers. If all three pulled one foot, each corner went up four: that was the number four. Then she took one away from the slope of the box. Nine ones were left, three rows that asked the same question, and that was certainly flat. So the other number was one. And its line? She pulled one foot and Oliver let go one foot. Her corner went up one, his went down one, and Nell's stayed where it was. The drum had not moved.
+## A plane that is not the floor
 
-$$B\begin{pmatrix}1\\1\\1\end{pmatrix}=\begin{pmatrix}4\\4\\4\end{pmatrix}\qquad B\begin{pmatrix}1\\-1\\0\end{pmatrix}=\begin{pmatrix}1\\-1\\0\end{pmatrix}$$
+Large families are not always so easy to see. Here is a game with three purses. The purses hold $x$, $y$ and $z$ coins, and a purse with a debt counts as negative. In each round every purse keeps what it has and is given, as a present, as many coins as all three hold together:
 
-She wrote *4* and *1* on two more drawers, and put one strip into each. It was not even ten o'clock.
+$$C=\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix},\qquad C\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}x\\y\\z\end{pmatrix}+(x+y+z)\begin{pmatrix}1\\1\\1\end{pmatrix}$$
 
-## One is missing
+If the three amounts add up to $0$, the present is $0$ and nothing changes. So all arrows with $x+y+z=0$ live behind the door $1$. This is one equation for three unknowns, so two are free, and the family fills a plane. It lies aslant in space. You can reach all of it with $(1,-1,0)$ and $(1,0,-1)$. And if all three purses hold the same, each gets three times its own amount as a present, and has four times as much: the line of $(1,1,1)$ lives behind the door $4$.
 
-"You have lost one," said Oliver.
+![Figure 4. The machine of the three purses. The plane belongs to the eigenvalue 1, and the line that stands on it belongs to 4.](figs/04-en.svg)
 
-He had done yesterday's sum again, because he liked it. The numbers on the slope of the pattern board were four and three, and its two numbers were five and two, and both pairs made seven. The slope of this box was two, two and two. "That's six. And you have four and one. That's five."
+## No arrow has two addresses
 
-"Then there is a third number," said Alice.
+At the end of the day Oliver worried that he had counted somebody twice. He need not have worried. If $\mathbf v$ lived behind $2$ and behind $5$, the machine would have to make it $2\mathbf v$ and also $5\mathbf v$, and only the zero vector can manage that.
 
-"Yes. And it is the one that's missing. It is one."
+More is true. An arrow of one family can never be put together from arrows of the other families. We say that eigenvectors with different eigenvalues are **independent**. Suppose that three of them, from the doors $2$, $3$ and $5$, did add up to zero. (Perhaps you had to make them longer or shorter first. That does not matter, because a multiple of an arrow is in the same family.) So we have
 
-"But we *have* one. It's in the drawer."
+$$\mathbf u+\mathbf v+\mathbf w=\mathbf 0$$
 
-They both looked at the drawer, as if it could help.
+Send all of this through the machine. Each arrow is multiplied by the number on its own door:
 
-"And mine?" said Nell. She had held the third rope all this time, and nobody had asked her for anything. "Is mine only for decoration?"
+$$2\mathbf u+3\mathbf v+5\mathbf w=\mathbf 0$$
 
-Oliver turned round.
+From this subtract $5$ times the first line. Then $\mathbf w$ goes away:
 
-"Nell, you pull one foot," he said. "I let go one foot. Alice, do nothing at all."
+$$(2-5)\mathbf u+(3-5)\mathbf v=-3\mathbf u-2\mathbf v=\mathbf 0$$
 
-Alice was not good at doing nothing at all, but she did it. Nell's corner went up one. Oliver's went down one. The drum slept.
+Do it again with the number $3$. The machine gives $-6\mathbf u-6\mathbf v=\mathbf 0$, and when we subtract $3$ times the line above, $3\mathbf u=\mathbf 0$ is left. But $\mathbf u$ is not zero, so this cannot happen. The numbers must be different, because then the factors that are left over, such as $2-5$, are never zero.
 
-"The number is one again," said Oliver. "And this is not your line. In yours, Nell stands still. In mine, you do."
+From this comes the last rule of the census. Every family brings its own new directions, and a space with $n$ dimensions has room for only $n$ independent ones, as Chapter 5 has shown. So the dimensions of all the eigenspaces together are at most $n$. The dough machine uses up its three with $2+1$. The green machine uses its two with $1+1$.
 
-"Then one of us has made a mistake."
+## What a plate knows
 
-They pulled both again, and measured twice. Nobody had made a mistake.
+Such families decide how things spin. Every solid body has a matrix that says how its weight is spread round its middle. If the axle lies along an eigenvector of this matrix, the body turns quietly. If not, it wobbles and tugs at the axle. That is why a mechanic puts small weights on the wheel of a car. They make the axle an eigenvector.
 
-Stop here for a moment, with three friends and three ropes in your head. How many ways are there to pull so that the drum sleeps?
+![Figure 5. The quiet axes of a round plate and of a brick with three different edges.](figs/05-en.svg)
 
-"Both of you pull one," said Oliver. "I let go two." The drum slept. "Now Alice three, and Nell two." He ran backwards with the rope, one, two, three, four, five feet, past Euclid, who lifted one paw to let him through. The drum slept.
+A round plate turns quietly about the line through its middle that stands upright on it. It also turns quietly about every line through the middle that lies in the plate itself, like a coin that somebody has flicked, and these lines fill a plane. A brick with three different edges has only three quiet axes, one along each edge, and a ball has them everywhere. Count the dimensions, and you have $1+2$ for the plate, $1+1+1$ for the brick, and $3$ for the ball.
 
-"It isn't a line!" he shouted from the far end of the loft. "Any two of you can do what you like, and the third one pays! If all of us together pull nothing, then the drum has nothing to give!"
+## The road so far
 
-## What was in the drawer
+![Figure 6. From a number to the size of its family.](figs/06-en.svg)
 
-He wanted to see it, so he built it. He hung a knot in the middle of the loft, and that was *nobody pulls*. For each pull he hung a bead: so many steps east for Alice's rope, so many steps north for his own, so many up for Nell's, and backwards for letting go. By eleven o'clock he had hung nine beads. From the door they looked like a small swarm of bees.
+Oliver handed in his clipboard. The council had never had a census that was so short. On the back he had written:
 
-Then he shut one eye and walked slowly round them. Beside the stove he stopped.
+::: {.verse}
+**Report on the Corridor**
 
-"Come here," he said.
-
-From beside the stove, the nine beads stood in one straight line.
-
-![Figure 3. The same nine beads, seen from the door and from beside the stove. The dark bead is the knot, where nobody pulls. The line across the wall is the pull of all three together.](figs/3-wall.svg)
-
-"It's a wall," said Oliver. "It leans, but it's a wall. Your strip is one line on it, Alice, and mine is another, and there is no end of others."
-
-Alice pulled out the drawer with the *1* on it. It was four inches wide.
-
-"I am not keeping a wall in there," said Nell.
-
-Alice thought for so long that the cat took her chair.
-
-"You don't have to," she said. "Keep two pulls. Mine, $(1,-1,0)$, and Oliver's, $(0,-1,1)$. You can make all the others from them. When he ran past the cat, that was three of mine and two of his."
-
-$$3\begin{pmatrix}1\\-1\\0\end{pmatrix}+2\begin{pmatrix}0\\-1\\1\end{pmatrix}=\begin{pmatrix}3\\-5\\2\end{pmatrix}$$
-
-"And if somebody puts two other ones in?"
-
-"Then hers are right too, if they are on the wall and not on one line. The wall doesn't mind who describes it."
-
-Nell pushed the drawer shut. Then she began to hum, and then she stopped, because she had heard what she was humming. Her grandmother had sung it at the ropes, and so had she, for thirty years, and neither of them had ever listened to it.
-
-::: verse
-| You pull as you like, and he as he likes,
-| and let the third one pay:
-| when all the pulls add up to none,
-| the drum will sleep all day.
+| Don't count the arrows, count the ways
+| In which a family spreads its rays.
+| It may be just a line, a floor,
+| Or all of space behind one door.
+| Take two relations, if you will:
+| Their sum is in the family still.
+| But add across from door to door:
+| The sum has no address any more.
+| Then count all ways, and count again:
+| They never come to more than $n$.
 :::
 
-By noon the starting sail hung straight. To lift it, all three pulled together, and each foot of rope gave four feet of sail. To level it, two of them did what they liked and the third one paid, foot for foot. Try it with your own hands.
-
-::: {.play #three-ropes}
-![](figs/play-still.svg)
-
-**Three ropes.** Pull the ropes or let them go. Each pull that the drum does not spoil leaves a bead in the room. Find four pulls for which the drum sleeps, and then turn the room until all their beads stand in one line. On paper: take three piles of coins, move coins from pile to pile, and write down how each pile has changed. You will never leave the wall.
-:::
-
-In the evening the professor wrote one sentence in Oliver's notebook:
-
-> *A number tells you which drawer to open. It does not tell you how much is in it.*
+One line of the report kept Alice awake. Number Three had one direction and Number One had one, and together they made two. But the plane has only two directions. So every arrow in it, polite or not, must be made of one arrow from Three and one arrow from One. If that is so, what is there left for the machine to do?
 
 ## The mathematical secret
 
-Take a machine $A$ and one of its numbers $\lambda$. Put all arrows that it multiplies by $\lambda$ into one drawer. The zero arrow may come in too, although nobody calls it an eigenvector. The drawer is called the **eigenspace** of $\lambda$:
+> Let $\lambda$ be an eigenvalue of an $n\times n$ matrix $A$. Its **eigenspace** $E_\lambda$ is the set of all $\mathbf v$ with $A\mathbf v=\lambda\mathbf v$. It is a subspace, which means that sums and multiples stay inside. It contains $\mathbf 0$, and all its other vectors are the eigenvectors for $\lambda$.
+>
+> **Dimension:** $\dim E_\lambda=n-\operatorname{rank}(A-\lambda I)$, and this is at least $1$. The rank is the number of equations that say something new.
+>
+> **Independence:** eigenvectors with different eigenvalues are linearly independent.
+>
+> **Count:** the dimensions of all eigenspaces of $A$ together are at most $n$.
 
-$$E_\lambda=\{\mathbf v: A\mathbf v=\lambda\mathbf v\}=\text{the null space of }A-\lambda I$$
+Many books write $E_\lambda=N(A-\lambda I)$. The letter $N$ stands for the null space of a machine: all arrows that it sends to zero.
 
-Why is it always a line, a wall or something larger, and never a heap of single arrows? Because you can add and stretch inside it. If $\mathbf u$ and $\mathbf v$ are in the drawer and $c$ is any number, then
+## Alice's notebook
 
-$$A(\mathbf u+\mathbf v)=\lambda\mathbf u+\lambda\mathbf v=\lambda(\mathbf u+\mathbf v)\qquad A(c\,\mathbf u)=c\,\lambda\mathbf u=\lambda(c\,\mathbf u)$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Eigenspace | Everybody behind one door | Have all eigenvectors of one number at once |
+| Only zero comes out | The doormat behind Number Two | Notice that $\lambda$ was wrong |
+| Sums stay in the family | Cinnamon sticks on the floor | Know that the family is a line, a plane or more |
+| Dimension | The number 1 in the place of 312 names | Count a family without end |
+| A sum across two families | The slanted straw | Remember that such a sum turns |
+| Independence | One arrow after another is sent away | See that all the families together have at most $n$ dimensions |
 
-To see how large it is, take $\lambda$ away from the slope and count the rows that ask different questions. Each of them costs one free choice. The ropes have three choices. For the number 1, all three rows ask if $x+y+z=0$. One question leaves two free choices, so $\dim E_1=2$. For the number 4 there are two different questions, so $\dim E_4=1$.
+## Think about it
 
-And why has the drum no other number? It adds the same $s$ to all three pulls. If the pull keeps its road, then what is added must lie on the same road. So either $s=0$, and the pull is on the wall, or all three pulls are equal. There is nothing else.
+1. In the dough machine, add a floor arrow and an upright arrow. When is the sum an eigenvector?
+2. The shadow at noon presses everything in space flat onto the floor. Which doors does it have, and how large are the families?
+3. A machine with three rows has the eigenvalues $1$, $2$ and $7$. How large is each eigenspace?
 
-## Puzzles
-
-1. A machine has the numbers $\begin{pmatrix}3&0\\1&2\end{pmatrix}$. Its two numbers are 3 and 2. What is in each drawer?
-2. Four friends pull four ropes round a drum of the same kind. How many of them can do what they like while the drum sleeps? And how far does each corner go up if all four pull one foot?
-3. Alice's cousin puts the pulls $(1,0,-1)$ and $(1,-2,1)$ into the drawer with the number 1. Is that right?
-4. A machine makes every arrow of a room twice as long. How large is its drawer?
-
-::: answers
-**1.** In the drawer 3 is the line through $(1,1)$, because $(1,1)$ becomes $(3,3)$. In the drawer 2 is the line through $(0,1)$, because $(0,1)$ becomes $(0,2)$. **2.** Three of them, and the fourth one pays. If all pull one foot, each corner goes up five feet. **3.** Yes. Both add up to zero, and they do not lie on one line, so you can make the whole wall from them. **4.** As large as the room. Every arrow is in it.
+::: {.answers}
+**Answers.** 1. Only when exactly one of the two parts is zero. If both parts are there, one grows $2$ times and the other $5$ times, and the sum becomes steeper. 2. Behind $1$ lives the floor, because arrows on the floor are their own shadows. Its dimension is $2$. Behind $0$ lives the upright line with dimension $1$, because an upright arrow has a shadow of one point. 3. Each has dimension $1$. Every eigenspace has at least dimension $1$, and together they cannot have more than $3$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real rope stretches and slips, and a real drum turns a little less than you tell it to. The rule with the nine numbers is for a drum that never slips. The wall in the loft ends at the roof, but the wall in mathematics does not end. And Oliver was lucky with his sum. For three rows too, the numbers on the slope add up to the eigenvalues, if you count each one as often as the equation says it. But a number that the equation says twice does not always have a wall behind it. Oliver does not know this yet. He will find out in tale 8.5, and it will cost him something.
+**The doctor who counted axes.** Johann Segner studied medicine and became a doctor in the town of Debrecen. He did not like it, and after eighteen months he went back to the university. In 1735 he became the first professor of mathematics at Göttingen, and twenty years later he moved to Halle. There, in 1755, he published a small book about spinning tops. It shows that every solid body has at least three axes about which it can turn quietly, however crooked the body may be. In our language, the matrix that describes how a body turns always has enough eigenvectors for all three dimensions. Potatoes have their three quiet axes too. Why no body can have fewer is a question for Chapter 12, where the symmetric matrices live.
 
-## On the landing
-
-Alice made a new label for the cabinet, because *one number, one drawer, one line* was not true any more.
-
-::: verse
-| One number, and behind it
-| a road, or a wall, or a hall:
-| add two that it keeps, or stretch them,
-| and it keeps them, one and all.
-:::
-
-"It keeps them if they come from the same drawer," she said. She had tried it with one from each. Her pull $(-1,1,0)$ from the wall and one foot for everybody made $(0,2,1)$. It came out as $(3,5,4)$, and the starting sail had hung like a wet shirt until lunch.
-
-But she did not put her pencil away. The part from the wall had come out as it was. The part for everybody had come out four times as long. Even in the wet shirt, each part had done exactly what was written on its drawer.
-
-"What are you writing?" asked Oliver.
-
-"I don't know yet," said Alice.
-
-Out in the bay, the red boat lay at four and a half squares east and one and a half north. She put that on the old chart too, under Monday and Tuesday. It had moved again, and only half as far as the day before.
-
-Then a noise came up from the harbour, like a very large key in a very small lock.
-
-"That's the great winch," said Nell. "It has never made that noise before."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The doctor who found three axes**
-
-Johann Andreas von Segner was born in 1704 in Pressburg, which is Bratislava today. He became a doctor of medicine and worked as one in Debrecen, but he did not like it. In 1735 he became the first professor of mathematics in Göttingen. He found that every solid body, however crooked, has three axes about which it can turn without pulling to one side. In the language of this tale, they are the roads of a machine with nine numbers. Leonhard Euler used the three axes when he wrote down how solid bodies move. Segner also built a water wheel that worked like a lawn sprinkler.
-
-*Source: MacTutor, "Jan Segner"; Complete Dictionary of Scientific Biography, "Segner".*
-:::
-
-::: card
-**Go and see · A book in the air**
-
-Put a rubber band round an old book, so that it stays shut. It has three axes: along its long side, along its short side, and through the covers. Throw it up with a spin about each of them. About the first and the last it turns quietly. About the short side it begins to tumble, however carefully you throw. A pencil is different. Two of its three numbers are equal, so all the directions across it belong to one drawer, and that drawer is a wall.
-
-*Source: J. Tatum, "Classical Mechanics", Chapter 4, Physics LibreTexts.*
-:::
-
-::: links
-**Next tale:** 8.4, *The Machine Becomes Simple*. The great winch must turn a hundred times before midnight, and Alice finds out what she was writing.
-
-**Look back:** 4.5, *The Two Secret Rooms of a Matrix*, where the arrows that vanish have a room of their own, and 5.3, *The Complete Set of Keys*, where two people can describe one world in two ways.
-
-**A postcard from the station S12** (Geometry and Transformations): *"Dear Alice, our big mirror needs two drawers. In the drawer 1 is the whole wall that it hangs on. In the drawer −1 is one line, straight out into the room. Edmund & Sons, Mirror Branch."*
-
-**A postcard from the station G3** (Curves and Surfaces): *"Dear Oliver, on most pots the clay bends most in one direction and least in another. On a ball both numbers are equal, and then every direction is special. Edmund & Sons, Pottery Branch."*
-
-**In the Math3 Handbook:** A1, section 8.3, definition `def:eigenspace` and theorem `thm:eigenvectors-independent`.
-:::
+*Source: MacTutor, "Johann Andreas von Segner"; G. Mingari Scarpello and D. Ritelli, "Motions about a fixed point by hypergeometric functions", arXiv 1705.01160.*
