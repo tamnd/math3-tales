@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         sep=',',
         lamps='lamps that burn', up='upstairs', down='downstairs', n='n', m='m', end='end', two='up to 2n',
-        in_it='in it, so often', out='not in it', zone=['power at most 2n', 'once or not at all', 'not in it', 'in it, exactly once'],
+        in_it='in it, as many times as the lamp says', out='not in it', zone=['power at most 2n', 'once or not at all', 'not in it', 'in it, exactly once'],
         marks=['1', '√2n', '2n/3', 'n', '2n'], left='Its size', right='Its primes', mid='the number in the middle',
         a=['at least 4ⁿ/(2n)', 'less than 4ⁿ'], b=['n to 2n: each once', '2n/3 to n: none', 'powers: at most 2n'],
         titles=['Bars for the 21 numbers of row 20. The largest is 184,756 in the middle',
@@ -21,12 +21,12 @@ TEXT = {
                 'A number with its size on the left and its primes on the right']),
     'vi': dict(
         sep='\u2009',
-        lamps='số đèn sáng', up='trên gác', down='dưới nhà', n='n', m='m', end='thừa', two='đến 2n',
-        in_it='có mặt, mấy lần', out='không có mặt', zone=['lũy thừa không quá 2n', 'một lần hoặc vắng', 'vắng mặt', 'có mặt đúng một lần'],
+        lamps='số đèn sáng', up='tầng trên', down='tầng dưới', n='n', m='m', end='thừa', two='đến 2n',
+        in_it='có mặt, số lần ghi trong đèn', out='không có mặt', zone=['lũy thừa không quá 2n', 'một lần hoặc vắng', 'vắng mặt', 'có mặt đúng một lần'],
         marks=['1', '√2n', '2n/3', 'n', '2n'], left='Độ lớn', right='Các số nguyên tố', mid='số ở giữa',
         a=['ít nhất 4ⁿ/(2n)', 'nhỏ hơn 4ⁿ'], b=['n đến 2n: mỗi số một lần', '2n/3 đến n: không có', 'lũy thừa: không quá 2n'],
         titles=['Các cột của 21 số ở hàng 20. Số lớn nhất là 184 756 ở giữa',
-                'Ngôi nhà có các số 1 đến 20 trên gác và hai lần 1 đến 10 dưới nhà. Các số 11, 13, 17 và 19 tô cam',
+                'Tòa lầu có các số 1 đến 20 ở tầng trên và hai lần 1 đến 10 ở tầng dưới. Các số 11, 13, 17 và 19 tô cam',
                 'Hai con đường bằng nhau có các khúc trọn và một mẩu thừa, bên dưới là hai mẩu thừa ghép lại',
                 'Một hàng đèn cho các số nguyên tố đến 60, ghi số mũ trong hệ số nhị thức của 60 và 30',
                 'Con đường chia bốn khúc: đến căn của 2n, đến 2n/3, đến n, đến 2n',
@@ -62,6 +62,8 @@ def floors(t, num):
     for m in range(1, 21):
         i, j = divmod(m - 1, 10)
         number(m, 62 + 58 * j, 112 + 54 * i)
+        if m == 15:
+            s.add(f'<rect x="{59 + 58 * j}" y="{109 + 54 * i}" width="52" height="46" rx="8" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="5 4"/>')
     for x0 in (40, 350):
         for m in range(1, 11):
             i, j = divmod(m - 1, 5)
@@ -96,7 +98,7 @@ def lamps(t, num):
     for i, p in enumerate(q for q in PRIMES if q <= 2 * LARGE):
         x, k = 34 + 39 * i, big.get(p, 0)
         if p in (23, 29):
-            s.rect(x - 19, 34, 38, 142, SAND, opacity=.35)
+            s.rect(x - 19.6, 34, 39.2, 142, BLUE, opacity=.16)
         if p > LARGE:
             s.rect(x - 19.6, 34, 39.2, 142, ORANGE, opacity=.16)
         s.line(x, 96, x, 140, INK, 3)
@@ -106,7 +108,9 @@ def lamps(t, num):
             s.text(x, 84, k, size=17, bold=True)
         s.text(x, 164, p, size=16, bold=p > LARGE)
     s.line(14, 140, 686, 140, INK, 2)
-    for x, k, key in ((130, '4', 'in_it'), (420, '', 'out')):
+    s.text(365, 24, t['zone'][2], size=15)
+    s.text(541, 24, t['zone'][3], size=15)
+    for x, k, key in ((90, '4', 'in_it'), (470, '', 'out')):
         s.dot(x, 218, LIGHT if k else '#fff', 15)
         s.add(f'<circle cx="{x}" cy="218" r="15" fill="none" stroke="{INK}" stroke-width="2"/>')
         s.text(x, 224, k, size=16, bold=True)

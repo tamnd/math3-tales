@@ -19,9 +19,9 @@ Before one lets a number do a job, one should know its size. Alice wrote down th
 
 ![Figure 1. The 21 numbers of row 20. They grow up to the middle and become small again in the same way.](figs/01-en.svg)
 
-The number for ten lamps is the largest. To go from $k$ lamps to $k+1$ lamps, one multiplies by $20-k$ and divides by $k+1$, and as long as fewer than half of the lamps burn, more is multiplied than divided. After the middle it is the other way round.
+The number for ten lamps is the largest. Why? Take $k$ lamps that burn and light one more. There are $20-k$ dark lamps for this. But each set of $k+1$ lamps comes up $k+1$ times in this way, because any of its lamps can be the last one lit. So, from one number of the row to the next, one multiplies by $20-k$ and divides by $k+1$. As long as fewer than half of the lamps burn, more is multiplied than divided. After the middle it is the other way round.
 
-And the sum of the whole row is known without a sum. Each of the twenty lamps is on or off, which makes $2^{20}=4^{10}=1{,}048{,}576$ pictures of the cart. So the number in the middle is smaller than $4^{10}$. But it cannot be much smaller. The first and the last number of the row are both 1. Put these two together, and the row has 20 parts. The largest part is at least the average, so it is at least $4^{10}/20$, about $52{,}429$.
+And the sum of the whole row is known without a sum. Each of the twenty lamps is on or off, which makes $2^{20}=4^{10}=1{,}048{,}576$ pictures of the cart. So the number in the middle is smaller than $4^{10}$. But it cannot be much smaller. The first and the last number of the row are both 1. Put these two together as one part. Then the 21 numbers have become 20 parts. The largest part is at least the average, so it is at least $4^{10}/20$, about $52{,}429$.
 
 There was nothing special about 20. For $2n$ lamps the same sentence gives
 
@@ -43,11 +43,11 @@ $$\binom{20}{10}=\frac{1\cdot2\cdot3\cdots20}{(1\cdot2\cdots10)\cdot(1\cdot2\cdo
 
 and Alice drew it as a house. Upstairs live the numbers 1 to 20. Downstairs there are two flats, and in each of them live the numbers 1 to 10. When somebody from upstairs meets the same prime from downstairs on the stairs, they bow to each other and both are gone. This is called cancelling. Whoever meets nobody stays, and the product of those who stay is our number.
 
-![Figure 2. The fraction as a house. The orange primes are only upstairs and stay. The seven is there twice, but it also lives in both flats.](figs/02-en.svg)
+![Figure 2. The fraction as a house. The orange primes are only upstairs and stay. The seven is there twice, but it also lives in both flats. The 15 with the dashed ring comes down as a 3 and a 5.](figs/02-en.svg)
 
 Take 13. Upstairs it is there once, in the number 13 itself. The next multiple of it would be 26, and this is too large for the house. Downstairs there is no 13 at all, because each flat goes only up to 10. So 13 meets nobody, and stays. The same is true for 11, 17 and 19, and for each prime $p$ between $n$ and $2n$: it is upstairs, its double is not, and downstairs there is no multiple of it. Such a prime is in $\binom{2n}n$ exactly once. The list of houses was no accident.
 
-Oliver now expected 15 to be in the number too, since it lives between 10 and 20 like the others. But $184{,}756$ cannot be divided by 15. He looked for it on the stairs and found out what had happened: it had come down as a 3 and a 5, separately, and each of them had met somebody. That can happen only to a composite number. A prime cannot be taken apart, so it can only be cancelled by itself.
+Oliver now expected 15 to be in the number too, since it lives between 10 and 20 like the others. But $184{,}756$ cannot be divided by 15. He looked for it on the stairs and found out what had happened. It had come down as a 3 and a 5, separately, and each of them had met somebody. That can happen only to a composite number. A prime cannot be taken apart, so it can only be cancelled by itself.
 
 ## The seven who met themselves
 
@@ -72,7 +72,7 @@ There was one house that Alice had looked forward to, and that was 7. It is a pr
 |     A Thirteen in its bed."
 :::
 
-Two upstairs, and one in each flat: $2-1-1=0$. This will happen to each prime for which $p$ and $2p$ fit into $2n$, but $3p$ does not. These are the primes between $\frac23n$ and $n$. If you think of the road up to stone $2n$, then this is the piece from one third of the road to one half of it. For $n\ge3$ no prime from this piece is in $\binom{2n}n$. (For $n=2$ there is a small quarrel, because then the 4 upstairs brings two twos, and $\binom42=6$ keeps one of them.)
+Two upstairs, and one in each flat: $2-1-1=0$. This will happen to each prime for which $p$ and $2p$ fit into $2n$, but $3p$ does not. If $3p$ is larger than $2n$, then $p$ is larger than $\frac23n$. So these are the primes between $\frac23n$ and $n$. If you think of the road up to stone $2n$, then this is the piece from one third of the road to one half of it. For $n\ge3$ no prime from this piece is in $\binom{2n}n$. (For $n=2$ there is a small quarrel, because then the 4 upstairs brings two twos, and $\binom42=6$ keeps one of them.)
 
 So there are houses that are certainly in the number, and there are houses that are certainly not in it. This second part looks like a curiosity. In the tale after the next one, a whole proof will stand on it.
 
@@ -96,7 +96,7 @@ So each row gives at most one factor $p$. And how many rows are there? Only the 
 
 $$\text{if }p^k\text{ divides }\binom{2n}n,\text{ then }p^k\le2n.$$
 
-A number with eighteen digits, such as $\binom{60}{30}$, could hide enormous powers of 2, more than $2^{50}$. It has only $2^4=16$, and we knew before we looked that it cannot have more than $2^5=32$. In this number, every prime carries a light load.
+The number $\binom{60}{30}$ has eighteen digits, and $2^{50}$ has sixteen, so by its size alone the number would have room for a power like that. It has only $2^4=16$, and we knew before we looked that it cannot have more than $2^5=32$. No prime can bring a large power into this number.
 
 One more thing follows. If $p$ is larger than $\sqrt{2n}$, then already $p^2$ is too large, and there is only one row. Such a prime is there once or not at all.
 
@@ -104,13 +104,13 @@ One more thing follows. If $p$ is larger than $\sqrt{2n}$, then already $p^2$ is
 
 Now all houses up to stone $2n$ have their place on one map. Alice drew it for $n=30$.
 
-![Figure 4. All primes up to 60, and what the number for 30 of 60 lamps does with them. A full lamp says how often the prime is in it. An empty one says that it is not.](figs/04-en.svg)
+![Figure 4. All primes up to 60, and what the number for 30 of 60 lamps does with them. The number in a full lamp says how often the prime is in it. An empty lamp says that it is not. The two shaded parts are the last third before 30 and the second half of the road.](figs/04-en.svg)
 
 The number is $\binom{60}{30}=118{,}264{,}581{,}564{,}861{,}424$. Nobody has to try any divisor to find its primes. In the second half of the road, from 31 to 59, each house is there once. Between 20 and 30 there are the houses 23 and 29, and neither is in it. In the first third, each prime above $\sqrt{60}\approx7.7$ is there once or not at all, and one sees in its only row which it is. For the 2, 3, 5 and 7 the power is at most 60.
 
 ![Figure 5. The four parts of the road up to 2n. The dashed line is at the square root of 2n.](figs/05-en.svg)
 
-What Alice liked most was that the two halves of the work had nothing to do with each other. We know the size of the number, and for this no prime was necessary. We know its primes, and for this we did not have to work it out. When one thing is known from two sides, the two sides can be compared, and something new may fall out.
+What Alice liked most was that the two halves of the work were separate. She had found the size without a single prime, and the primes without working the number out. So the two results can be compared, and something new may come of it.
 
 ## The road so far
 
@@ -128,13 +128,13 @@ Tullakarr lit ten of her twenty lamps, the same ten as always, and Oliver read a
 |
 | From one third to the half, they go
 | In pairs with those who live below.
-| The small ones bring a power, but then
-| That power is at most two n.
+| The small ones bring their powers, and then
+| No power goes beyond two n.
 |
 | Its size? Take fours, n in a row,
 | And multiply. It stays below.
-| Divide by two n what you got,
-| And lower than that it is not.
+| Divide by two n, and compare:
+| Our number is at least that share.
 :::
 
 The professor looked at the cart for a while. The number in the middle must be larger than all the houses in its second half multiplied together, he said, because they are all in it. And it is less than $4^n$. How many houses can one squeeze under such a lid?
