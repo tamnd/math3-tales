@@ -5,7 +5,7 @@ form: 2
 
 Oliver was allowed to make a jug, and he made it exactly as Frederick does, except for one thing. Frederick owns a mould for each kind of jug. It is a hollow block of plaster in two halves. You press clay into both, close them, and when you open them again, there stands a jug.
 
-So Oliver carved the left half on Monday, with half a mouth at one end of the seam and half a handle at the other. On Tuesday he carved the right half. He measured the first one with compasses and copied it to a hair. On Wednesday they opened the mould. The two halves were exactly the same, and that was what was wrong with them. To make the second one fit, he had had to turn it round. Now half a mouth met half a handle, at both ends.
+So Oliver carved the left half on Monday, with half a mouth at one end of the seam and half a handle at the other. On Tuesday he carved the right half. He measured the first one with compasses and copied it to a hair. On Wednesday they opened the mould. The two halves were exactly the same, and that was what was wrong with them. Both had their open side on the right. To close the mould, he had to give one of them half a turn, and then its handle was where the other one had its mouth. So half a mouth met half a handle, at both ends.
 
 ![Figure 1. Two jugs from above. For his jug Oliver made the same half twice. In the jug of Frederick the right half is the mirror image of the left one.](figs/01-en.svg)
 
@@ -23,9 +23,9 @@ So Oliver carved the left half on Monday, with half a mouth at one end of the se
 |     And burned up half a candle.
 |
 | The halves are just alike, you see,
-|     And that is all the trouble.
-| A left-hand glove, made twice with care,
-|     Is no pair, only double.
+|     And each is like its double.
+| Two left-hand gloves, we must agree,
+|     Are not a pair, but trouble.
 :::
 
 Frederick took one of his own jugs from the shelf and laid a finger on the seam. It ran through the middle of the handle and through the middle of the mouth. For the second half he never copies the first one. He puts it in front of a mirror, and copies what he sees there.
@@ -42,13 +42,13 @@ Multiply out the right side, place by place. At the top left you get $a\cdot a$,
 
 ![Figure 2. The matrix and its two halves. The zeros are the empty side of each half, and the diagonal is the seam.](figs/02-en.svg)
 
-Each equation had only one unknown number in it. That is what the zeros are for. If you go through the places in the right order, everything else in the equation is known already. The top right place gives $a\cdot b=2$, the same as the bottom left one. It asks for nothing new, because the matrix is symmetric.
+Each equation had only one unknown number in it, thanks to the zeros. If you go through the places in the right order, everything else in the equation is known already. The top right place gives $a\cdot b=2$, the same as the bottom left one. It asks for nothing new, because the matrix is symmetric.
 
-At $a\cdot a=4$ you could also take $-2$. We agree that the numbers on the diagonal of $L$ are positive, and then there is no choice at any step. This is the **Cholesky factorization** $A=LL^{\mathsf T}$.
+At $a\cdot a=4$ you could also take $-2$. We agree that the numbers on the diagonal of $L$ are positive, and then there is no choice at any step. This is the **Cholesky factorization** $A=LL^{\mathsf T}$. It is the $A=R^{\mathsf T}R$ of the bowls, with $R=L^{\mathsf T}$.
 
 ## Three rows
 
-For a larger matrix you work down one column after the other. Each number of $A$ is the dot product of two rows of $L$. So you take away what the finished columns already give, and then you take a root on the diagonal, or divide below it. Alice did it for
+For a larger matrix you work down one column after the other. The columns of $L^{\mathsf T}$ are the rows of $L$. So each number of $A$ is the dot product of two rows of $L$. You take away what the finished columns already give, and then you take a root on the diagonal, or divide below it. Alice did it for
 
 $$A=\begin{pmatrix}4&2&2\\2&5&3\\2&3&6\end{pmatrix}$$
 
@@ -61,15 +61,17 @@ $$A=\begin{pmatrix}4&2&2\\2&5&3\\2&3&6\end{pmatrix}$$
 | 5 | row 3, column 2: $3$ | $1\cdot1$ | $2$ | $2/2=1$ |
 | 6 | row 3, column 3: $6$ | $1\cdot1+1\cdot1$ | $4$ | $\sqrt4=2$ |
 
-![Figure 3. The half grows column by column. The small numbers show the order of the six steps.](figs/03-en.svg)
+![Figure 3. The half grows column by column. The numbers in the grey circles show the order of the six steps.](figs/03-en.svg)
 
-You can check the result by looking along a row of $L$. The squares of its numbers must add up to the number on the diagonal of $A$: $4$, then $1+4=5$, then $1+1+4=6$. This has a useful consequence. No number in the third row can ever be larger than $\sqrt6$. In ordinary elimination the numbers can grow very large if you divide by a small one, and then you must exchange rows to keep the errors small. Here they cannot grow, and no exchange is necessary.
+You can check the result. Row $3$ times row $2$ of $L$ is $1\cdot1+1\cdot2+2\cdot0=3$, as it should be. And a row times itself must give the number on the diagonal of $A$: $4$, then $1+4=5$, then $1+1+4=6$. This has a useful consequence. No number in the third row can ever be larger than $\sqrt6$. In ordinary elimination the numbers can grow very large if you divide by a small one, and then you must exchange rows to keep the errors small. Here they cannot grow, and no exchange is necessary.
 
 ## When the mould breaks
 
 Oliver wanted to see it go wrong, and he had a matrix ready: $\begin{pmatrix}1&2\\2&3\end{pmatrix}$. All its numbers are positive. The first steps are $\sqrt1=1$ and $2/1=2$. In the last place $3$ is wanted, but $2\cdot2=4$ is there already. What is left is $-1$, and it has no real root.
 
-This is no accident of the method. If the numbers on the diagonal of $L$ are positive, then $LL^{\mathsf T}$ belongs to a bowl, by the third door. So a matrix that is not a bowl must break somewhere, and it does so at a root. The numbers under the roots are the pivots of the fifth door. If all of them are positive, you have a bowl, and you have its half as well. For this reason, a computer that wants to know whether a matrix is positive definite does not look for eigenvalues. It begins to cast the matrix, and waits to see if the mould holds.
+This is no accident of the method. If the numbers on the diagonal of $L$ are positive, then $LL^{\mathsf T}$ belongs to a bowl, by the third door. So a matrix that is not a bowl must break somewhere, and it does so at a root. The numbers under the roots are the pivots of the fifth door. Elimination on Oliver's matrix takes $2$ times the first row from the second, and $3$ becomes $3-2\cdot2=-1$. That is the same subtraction. If all of these numbers are positive, you have a bowl, and you have its half as well. For this reason, a computer that wants to know whether a matrix is positive definite does not look for eigenvalues. It begins with the half, and stops if a number under a root is not positive.
+
+What if a $0$ stands there? The matrix $\begin{pmatrix}1&3\\3&9\end{pmatrix}$ leaves $9-3\cdot3=0$ in the last place. It is no bowl but a trough. It still has a half, $\begin{pmatrix}1&0\\3&0\end{pmatrix}$, but this half has a $0$ on the seam. In a larger matrix, the next step would have to divide by it.
 
 ## Two flights of stairs
 
@@ -81,7 +83,7 @@ What can you do with the half? You can solve equations. Take $A\mathbf x=\mathbf
 | $y_1+2y_2=10$ | $y_2=3$ | $2x_2+x_3=3$ | $x_2=1$ |
 | $y_1+y_2+2y_3=11$ | $y_3=2$ | $2x_1+x_2+x_3=4$ | $x_1=1$ |
 
-![Figure 4. Down one flight of stairs and up the other. On each step only one number is new.](figs/04-en.svg)
+![Figure 4. Down one flight of stairs and up the other. On each step only one number is new. The right flight begins at its lowest step.](figs/04-en.svg)
 
 Again there is only one new number in each line, so nobody has to eliminate anything. If tomorrow another $\mathbf b$ arrives, the halves are still on the shelf, and only the stairs must be climbed again.
 
@@ -91,13 +93,17 @@ Again there is only one new number in each line, so nobody has to eliminate anyt
 | Cholesky | about $333$ million |
 | The two flights of stairs, for each new $\mathbf b$ | about $2$ million |
 
-Cholesky needs half of the work because it never touches the upper half of $A$. That is also its danger. Give it $\begin{pmatrix}4&9\\2&3\end{pmatrix}$, and it reads only the $4$, the $2$ and the $3$. It answers without complaint, but the answer belongs to another matrix. The computer has trusted that the second half is the mirror image of the first. Nobody has opened the mould to look. Check that your matrix is symmetric before you begin.
+Cholesky needs half of the work because it never touches the upper half of $A$. That is also its danger. Give it $\begin{pmatrix}4&9\\2&3\end{pmatrix}$, and it reads only the $4$, the $2$ and the $3$. It gives an answer, but the answer belongs to another matrix, the one with $2$ in both places. So check that your matrix is symmetric before you begin.
 
 ## The busy one goes last
 
 Large matrices from real life are mostly empty. If a thousand springs hang in a net, each point touches only a few others, and all other places are $0$. It would be good if the half stayed empty too. That depends on the order.
 
-Imagine eight people who write letters. One of them writes to everybody, and the others write only to him. If he stands first in the matrix, the first column of $L$ is full. Then every later place has something to take away, and $21$ empty places are filled with numbers. If he stands last, not one place is filled. It is the same problem with the same solution. Only the names have changed places.
+Imagine eight people who write letters. One of them writes to everybody, and the others write only to him. Try it first with three people. In the first matrix the busy one stands first, in the second he stands last:
+
+$$\begin{pmatrix}4&2&2\\2&5&0\\2&0&6\end{pmatrix}\qquad\begin{pmatrix}5&0&2\\0&6&2\\2&2&4\end{pmatrix}$$
+
+In the first one, take the place with the $0$ in row $3$, column $2$. The first column of $L$ has a $1$ in both rows, so $0-1\cdot1=-1$ is left, and $L$ gets the number $-1/2$ there. In the second one, the $0$ stands in row $2$, column $1$. Nothing has to be taken away yet, and it stays $0$. With eight people, the first order fills $21$ empty places and the second fills none. The equations and their solution are the same in both orders.
 
 ![Figure 5. The same matrix in two orders, and its half below. Orange places were empty before. Put the busy one last, and there are none.](figs/05-en.svg)
 
@@ -105,13 +111,13 @@ For a net with a million points, a good order decides whether the half fits into
 
 ## Dots that lean
 
-The half has a second trade, and it has nothing to do with equations. A computer can throw random numbers that know nothing of each other. But in the weather, for example, two neighbouring towns are often warm on the same day. How do you make random numbers that go together in the right way?
+The half has one more use, and there are no equations in it. A computer can throw random numbers that know nothing of each other. But in the weather, for example, two neighbouring towns are often warm on the same day. How do you make random numbers that go together in the right way?
 
-Take two independent random numbers $z_1$ and $z_2$ with the average $0$, whose squares are $1$ on average. Then calculate $\mathbf x=L\mathbf z$. For the matrix of Figure 2 this means
+Take two independent random numbers $z_1$ and $z_2$. Their average is $0$, and we choose their size so that the average of $z_1^2$ and of $z_2^2$ is $1$. Then calculate $\mathbf x=L\mathbf z$. For the matrix of Figure 2 this means
 
 $$x_1=2z_1\qquad\text{and}\qquad x_2=z_1+\sqrt2\,z_2$$
 
-Both contain $z_1$, so they tend to be large together. And how much? The product $z_1z_2$ is $0$ on average, because the positive and the negative products cancel. So the average of $x_1^2$ is $4$, that of $x_1x_2$ is $2$, and that of $x_2^2$ is $1+2=3$. These are exactly the numbers of $A$.
+Both contain $z_1$, so they tend to be large together. And how much? The product $z_1z_2$ is $0$ on average, because the positive and the negative products cancel. So the average of $x_1^2=4z_1^2$ is $4$, that of $x_1x_2$ is $2$, and that of $x_2^2$ is $1+2=3$. These are exactly the numbers of $A$.
 
 ![Figure 6. Left: 200 pairs of independent random numbers. Right: the same pairs after the half has worked on them. The cloud leans to one side.](figs/06-en.svg)
 
@@ -121,7 +127,7 @@ You choose the table $A$, and its half makes numbers that fit it. This is how pe
 
 ![Figure 7. From the bowl to its half, and three things that the half can do.](figs/07-en.svg)
 
-So the root of a matrix is a half with a mirror image. Every bowl has one, and three kinds of step are enough to find it: take away, take a root, divide.
+So what comes closest to a root is a half that gives the matrix when it meets its mirror image. Every bowl has one, and you find it column by column.
 
 ::: {.verse}
 **One Half Is Work**
@@ -132,15 +138,15 @@ So the root of a matrix is a half with a mirror image. Every bowl has one, and t
 | And next, before a root is tried,
 | Take off the squares along its line.
 | If what is left is plus, that's fine.
-| But if a minus meets your eye,
-| You may put pen and plaster by.
-| No bowl was ever cast from this:
-| There is no half for you to miss.
-| And when you have it, stair by stair,
+| But if it's minus, or it's nought,
+| Then save the plaster that you bought:
+| No bowl will ever come of this.
+| And if it's plus each time, then bliss:
+| You have the half. Now, stair by stair,
 | Go down, go up. The answer's there.
 :::
 
-Frederick kept the jug with two half mouths. It stands in the window, and people ask for it. The next day he tried a new clay, and when he pulled at a round sheet of it, it did not stay round. It gave way in one direction more than in all others. He turned it, and pulled again, and could not find out which direction it was. The eigenvalues would tell, but must you find them all for this? Which direction does a machine like best?
+Frederick kept Oliver's jug. It stands in the window, with half a mouth and half a handle at each end, and people ask for it. The next day he tried a new clay, and when he pulled at a round sheet of it, it did not stay round. It gave way in one direction more than in all others. He turned it, and pulled again, and could not find out which direction it was. The eigenvalues would tell, but must you find them all for this? Which direction does a machine like best?
 
 ## The mathematical secret
 

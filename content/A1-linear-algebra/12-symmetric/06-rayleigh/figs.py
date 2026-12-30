@@ -8,7 +8,7 @@ SHELL = '#efe3c8'
 TEXT = {
     'en': dict(
         c=',', before='before the pull', after='after the pull', x='x', ax='Ax', line='the line of x', along='along the line: 3', aside='to the side: does not count', score='score', angle='direction of the arrow, in degrees', win='winner', lose='last',
-        first='share of (1, 1), counts 4', second='share of (1, −1), counts 2', wall='score', exact='exact', off='squares of the orange numbers:', turn=['turn axes 1 and 2', 'turn axes 1 and 3'], fair='symmetric', unfair='not symmetric', best='best score',
+        first='share of (1, 1), counts 4', second='share of (1, −1), counts 2', wall='score', exact='exact swing', off='squares of the orange numbers:', turn=['turn axes 1 and 2', 'turn axes 1 and 3'], fair='symmetric', unfair='not symmetric', best='best score',
         boxes=[('The rule', 'only along your own line'), ('Shares', 'an average of the λ'), ('The winner', 'is an eigenvector'), ('Flat top', 'a rough guess is good'), ('At a right angle', 'the second winner'), ('Jacobi', 'turn until it is diagonal')],
         titles=['A circle with 24 arrows, and the oval that the matrix makes of it. The arrows to the upper right and to the lower right keep their lines',
                 'The arrow (1, 0) goes to (3, 1). Its shadow on its own line has the length 3',
@@ -19,15 +19,15 @@ TEXT = {
                 'Two arrows (1, 1) with their results: (4, 4) on the same line, and (5, 1) beside the line',
                 'The road from the rule over the shares, the winner, the flat top and the right angle to the method of Jacobi']),
     'vi': dict(
-        c=';', before='trước khi kéo', after='sau khi kéo', x='x', ax='Ax', line='đường thẳng của x', along='dọc theo đường thẳng: 3', aside='lệch sang bên: không tính', score='điểm', angle='hướng của mũi tên, tính bằng độ', win='thắng', lose='chót',
-        first='phần theo (1; 1), tính 4 điểm', second='phần theo (1; −1), tính 2 điểm', wall='điểm', exact='đúng', off='tổng bình phương các số màu cam:', turn=['xoay trục 1 và 2', 'xoay trục 1 và 3'], fair='đối xứng', unfair='không đối xứng', best='điểm cao nhất',
-        boxes=[('Luật chơi', 'chỉ tính dọc đường mình'), ('Các phần', 'trung bình của các λ'), ('Người thắng', 'là vector riêng'), ('Đỉnh bằng phẳng', 'đoán gần đúng là tốt'), ('Vuông góc', 'người về nhì'), ('Jacobi', 'xoay đến khi thành chéo')],
+        c=';', before='trước khi kéo', after='sau khi kéo', x='x', ax='Ax', line='đường thẳng của x', along='dọc theo đường thẳng: 3', aside='lệch sang bên: không tính', score='điểm số', angle='hướng của mũi tên, tính bằng độ', win='thắng', lose='chót',
+        first='phần theo (1; 1), tính 4 điểm', second='phần theo (1; −1), tính 2 điểm', wall='điểm số', exact='dao động thật', off='tổng bình phương các số màu cam:', turn=['xoay trục 1 và 2', 'xoay trục 1 và 3'], fair='đối xứng', unfair='không đối xứng', best='điểm số cao nhất',
+        boxes=[('Luật chơi', 'chỉ tính dọc đường mình'), ('Các phần', 'trung bình của các λ'), ('Người thắng', 'là vector riêng'), ('Đỉnh bằng phẳng', 'đoán gần đúng là tốt'), ('Vuông góc', 'người về nhì'), ('Jacobi', 'xoay thành ma trận chéo')],
         titles=['Hình tròn với 24 mũi tên và hình bầu dục mà ma trận tạo ra. Mũi tên lên góc phải và mũi tên xuống góc phải giữ nguyên phương',
                 'Mũi tên (1; 0) chạy đến (3; 1). Bóng trên đường thẳng của nó dài 3',
-                'Đường lượn sóng: điểm theo hướng từ 0 đến 360 độ. Bằng 4 tại 45 và 225 độ, bằng 2 tại 135 và 315 độ',
+                'Đường lượn sóng: điểm số theo hướng từ 0 đến 360 độ. Bằng 4 tại 45 và 225 độ, bằng 2 tại 135 và 315 độ',
                 'Bốn thanh hai màu. Mũi tên 45 độ chỉ có màu thứ nhất và được 4 điểm, mũi tên 135 độ chỉ có màu thứ hai và được 2 điểm',
                 'Ba hình dạng cho ba chiếc xe: 1, 1, 1 được 0,667, rồi 2, 3, 2 được 0,588, và hình đúng được 0,586',
-                'Ba ma trận. Ma trận đầu có số 2 trên đường chéo và số 1 ở các chỗ khác, ma trận thứ hai có 3, 1, 2 và hai số căn của 2, ma trận thứ ba là ma trận chéo 4, 1, 1',
+                'Ba ma trận. Ma trận đầu có số 2 trên đường chéo chính và số 1 ở các chỗ khác, ma trận thứ hai có 3, 1, 2 và hai số căn của 2, ma trận thứ ba là ma trận chéo 4, 1, 1',
                 'Hai mũi tên (1; 1) và nơi chúng đến: (4; 4) trên cùng đường thẳng, và (5; 1) nằm ngoài đường thẳng',
                 'Con đường từ luật chơi qua các phần, người thắng, đỉnh bằng phẳng và góc vuông đến phương pháp Jacobi']),
 }
@@ -120,22 +120,24 @@ def shares(t, num):
 
 
 def guesses(t, num):
-    s = Sheet(700, 268)
+    s = Sheet(700, 236)
     names = [f"(1{t['c']} 1{t['c']} 1)", f"(2{t['c']} 3{t['c']} 2)", f"(1{t['c']} √2{t['c']} 1)"]
     for i, g in enumerate(GUESSES):
-        x0, y0 = 26 + 228 * i, 178
-        k = 100 / max(g)
-        s.text(x0 + 96, 28, names[i], bold=True, size=17)
-        s.line(x0, y0, x0 + 192, y0, INK, 2)
-        for x in (x0, x0 + 192):
-            s.line(x, y0 - 14, x, y0 + 14, INK, 5)
-        s.curve([(x0, y0)] + [(x0 + 48 * (j + 1), y0 - k * v) for j, v in enumerate(g)] + [(x0 + 192, y0)], '#c9c9c9', 2)
+        x0, y0, colour = 20 + 232 * i, 144, ORANGE if i == 2 else BLUE
+        s.text(x0 + 98, 28, names[i], bold=True, size=17)
+        s.line(x0, y0, x0 + 196, y0, INK, 2)
+        for x in (x0, x0 + 196):
+            s.line(x, y0 - 78, x, y0, INK, 5)
         for j, v in enumerate(g):
-            x = x0 + 48 * (j + 1)
-            s.arrow(x, y0, x, y0 - k * v, ORANGE if i == 2 else BLUE, 4)
-            s.rect(x - 12, y0 - 4, 24, 12, '#a5744f', INK, 1.2, 3)
-        s.text(x0 + 96, 224, t['score'] if i < 2 else f"{t['score']}, {t['exact']}", '#555', size=15)
-        s.text(x0 + 96, 250, num(score(CARTS, g), 3), ORANGE if i == 2 else INK, bold=True, size=20)
+            x, far = x0 + 38 + 52 * j, 40 * v / max(g)
+            s.rect(x - 13, y0 - 26, 26, 18, '#fff', GREY, 1.3, 3)  # the place of rest
+            s.rect(x - 13 + far, y0 - 26, 26, 18, '#a5744f', INK, 1.2, 3, opacity=.75)
+            for side in (-7, 7):
+                s.dot(x + far + side, y0 - 5, INK, 4)
+            s.line(x, y0 - 62, x, y0 - 30, PALE, 1.5)
+            s.arrow(x, y0 - 50, x + far, y0 - 50, colour, 4, head=10)
+        s.text(x0 + 98, 184, t['score'] if i < 2 else f"{t['score']}, {t['exact']}", '#555', size=15)
+        s.text(x0 + 98, 212, num(score(CARTS, g), 3), ORANGE if i == 2 else INK, bold=True, size=20)
     return s
 
 

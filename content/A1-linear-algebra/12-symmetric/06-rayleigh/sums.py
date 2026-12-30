@@ -55,12 +55,21 @@ if __name__ == '__main__':
     assert round(cos(radians(10)) ** 2, 2) == .97 and isclose(score(SHEET, at(75)), 3.5) and isclose(cos(radians(30)) ** 2, .75)
     assert [round(score(SHEET, at(45 + d)), 3) for d in OFF] == [4, 3.985, 3.94, 3.766]
     assert [round(4 - score(SHEET, at(45 + d)), 3) for d in OFF] == [0, .015, .06, .234]
+    # the search: each arrow starts where the last one ended
+    walk = [(1, 0)]
+    for _ in range(4):
+        walk.append(times(SHEET, walk[-1]))
+    assert walk == [(1, 0), (3, 1), (10, 6), (36, 28), (136, 120)]
+    assert [round(score(SHEET, v), 2) for v in walk[:4]] == [3, 3.6, 3.88, 3.97]
+    # eigenvalues 2 and -5: the best score is 2
+    assert isclose(max(score([[2, 0], [0, -5]], at(w)) for w in range(360)), 2)
     # carts
     assert isclose(score(CARTS, GUESSES[0]), 2 / 3) and isclose(score(CARTS, GUESSES[1]), 10 / 17) and isclose(score(CARTS, GUESSES[2]), 2 - sqrt(2))
     assert [round(score(CARTS, g), 3) for g in GUESSES] == [.667, .588, .586]
     assert all(isclose(a, (2 - sqrt(2)) * b) for a, b in zip(times(CARTS, GUESSES[2]), GUESSES[2], strict=True))
     # a matrix that is not symmetric: its only eigenvalue is 1, and the best score is 3
     assert isclose(max(score(LOPSIDED, at(w)) for w in range(360)), 3) and times(LOPSIDED, (1, 1)) == (5, 1)
+    assert all(isclose(score(LOPSIDED, at(w)), score([[1, 2], [2, 1]], at(w)), abs_tol=1e-9) for w in range(360)) and times([[1, 2], [2, 1]], (1, 1)) == (3, 3)
     # two turns
     want = [[3, 0, sqrt(2)], [0, 1, 0], [sqrt(2), 0, 2]]
     assert all(isclose(FIRST[i][j], want[i][j], abs_tol=1e-9) for i in range(3) for j in range(3))

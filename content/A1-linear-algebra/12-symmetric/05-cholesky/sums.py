@@ -63,7 +63,12 @@ if __name__ == '__main__':
     assert half(BIG) == HALF and product(HALF, flip(HALF)) == BIG
     low = half(SMALL)
     assert low[0] == [2, 0] and low[1][0] == 1 and isclose(low[1][1], sqrt(2)) and round(sqrt(2), 2) == 1.41
-    assert half(HOLE) == -1
+    assert half(HOLE) == -1 and HOLE[1][1] - HOLE[1][0] / HOLE[0][0] * HOLE[0][1] == -1
+    # a zero under the last root: a trough still has a half
+    assert product([[1, 0], [3, 0]], [[1, 3], [0, 0]]) == [[1, 3], [3, 9]]
+    # three people: the busy one first fills an empty place, and last does not
+    one, two = half([[4, 2, 2], [2, 5, 0], [2, 0, 6]]), half([[5, 0, 2], [0, 6, 2], [2, 2, 4]])
+    assert [row[0] for row in one] == [2, 1, 1] and one[2][1] == -.5 and two[1][0] == 0
     # the determinant 4 of [[4, 2], [2, 2]] and the corner determinants of BIG: products of the squares of the diagonal
     assert [r[i] ** 2 for i, r in enumerate(HALF)] == [4, 4, 4]
     assert all(sum(v * v for v in row) == BIG[i][i] for i, row in enumerate(HALF))

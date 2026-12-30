@@ -10,25 +10,25 @@ TEXT = {
     'en': dict(
         oliver='the jug of Oliver', frederick='the jug of Frederick', left='left half', right='right half', seam='seam', mouth='mouth', handle='handle', mirror='the seam', after=['after column 1', 'after column 2', 'after column 3'], matrix='A',
         down='down', up='up', first='the busy one first', last='the busy one last', full=['numbers of A', 'filled in later'], count='places filled in later', independent='independent: z', together='together: x = Lz',
-        boxes=[('The bowl', 'A = RᵀR, many halves'), ('One half is enough', 'zeros above the seam'), ('Column by column', 'take away, root, divide'), ('Minus at a root', 'no bowl, no half'), ('Two staircases', 'solve Ax = b'), ('L times z', 'numbers that go together')],
+        boxes=[('The bowl', 'A = RᵀR, many halves'), ('One half is enough', 'zeros above the seam'), ('Column by column', 'take away, root, divide'), ('Root of 0 or less', 'then it is no bowl'), ('Two staircases', 'solve Ax = b'), ('L times z', 'numbers that go together')],
         titles=['Two jugs from above with the seam of the mould. On the first, half a mouth meets half a handle at both ends. On the second there is a whole mouth at one end and a whole handle at the other',
                 'The matrix 4, 2, 2, 3 is the product of the lower half 2, 0, 1, root of 2 and its mirror image',
                 'The matrix A and three stages of its half: after the first, the second and the third column',
                 'Two staircases. Down: 8, 10, 11 give 4, 3, 2. Up: 4, 3, 2 give 1, 1, 1',
                 'A matrix with eight rows in two orders. With the full row first, 21 empty places of its half are filled; with the full row last, none',
                 'Two clouds of dots: the first is round, and the second is stretched and leans to the upper right',
-                'The road from the bowl over one half, the columns and the minus at a root to the two staircases and the random numbers']),
+                'The road from the bowl over one half, the columns and a root of 0 or less to the two staircases and the random numbers']),
     'vi': dict(
-        oliver='bình của Oliver', frederick='bình của ông Frederick', left='nửa trái', right='nửa phải', seam='đường ghép', mouth='miệng rót', handle='quai', mirror='đường ghép', after=['xong cột 1', 'xong cột 2', 'xong cột 3'], matrix='A',
+        oliver='bình của Oliver', frederick='bình của ông Frederick', left='nửa trái', right='nửa phải', seam='đường ghép', mouth='miệng', handle='quai', mirror='đường ghép', after=['xong cột 1', 'xong cột 2', 'xong cột 3'], matrix='A',
         down='đi xuống', up='đi lên', first='người bận nhất đứng đầu', last='người bận nhất đứng cuối', full=['số có sẵn trong A', 'bị lấp về sau'], count='số chỗ bị lấp', independent='độc lập: z', together='đi cùng nhau: x = Lz',
-        boxes=[('Chiếc bát', 'A = RᵀR, nhiều nửa'), ('Chỉ cần một nửa', 'trên đường ghép là 0'), ('Từng cột một', 'trừ, khai căn, chia'), ('Âm dưới dấu căn', 'không phải là bát'), ('Hai cầu thang', 'giải Ax = b'), ('L nhân z', 'các số đi cùng nhau')],
+        boxes=[('Chiếc bát', 'A = RᵀR, nhiều nửa'), ('Chỉ cần một nửa', 'trên đường ghép là 0'), ('Từng cột một', 'trừ, khai căn, chia'), ('Dưới căn là 0 hay âm', 'không phải là bát'), ('Hai cầu thang', 'giải Ax = b'), ('L nhân z', 'các số đi cùng nhau')],
         titles=['Hai chiếc bình nhìn từ trên xuống, có đường ghép của khuôn. Ở bình thứ nhất, nửa cái miệng gặp nửa cái quai ở cả hai đầu. Bình thứ hai có miệng trọn vẹn ở một đầu và quai trọn vẹn ở đầu kia',
                 'Ma trận 4, 2, 2, 3 là tích của nửa dưới 2, 0, 1, căn của 2 với ảnh trong gương của nó',
                 'Ma trận A và ba giai đoạn của một nửa: sau cột thứ nhất, thứ hai và thứ ba',
                 'Hai cầu thang. Đi xuống: 8, 10, 11 cho 4, 3, 2. Đi lên: 4, 3, 2 cho 1, 1, 1',
                 'Một ma trận tám hàng xếp theo hai thứ tự. Hàng đầy đứng đầu thì 21 chỗ trống của một nửa bị lấp, đứng cuối thì không chỗ nào',
-                'Hai đám chấm: đám thứ nhất tròn, đám thứ hai bị kéo dài và nghiêng về góc trên bên phải',
-                'Con đường từ chiếc bát qua một nửa, từng cột và dấu âm dưới căn đến hai cầu thang và các số ngẫu nhiên']),
+                'Hai đám chấm: đám thứ nhất tròn, đám thứ hai bị kéo giãn và nghiêng về góc trên bên phải',
+                'Con đường từ chiếc bát qua một nửa, từng cột và số 0 hay số âm dưới dấu căn đến hai cầu thang và các số ngẫu nhiên']),
 }
 
 
@@ -78,8 +78,8 @@ def two_halves(t, num):
         for i in (0, 1):
             s.rect(x + 71 * i + 2, y + 57 * i + 2, 62, 48, 'none', INK, 1.6, 3)
     s.text(467, 196, t['mirror'], '#555', size=15)
-    s.line(424, 188, 396, 164, GREY, 1.4)
-    s.line(512, 188, 606, 164, GREY, 1.4)
+    s.line(410, 182, 392, 165, GREY, 1.4)
+    s.line(524, 184, 604, 165, GREY, 1.4)
     return s
 
 
@@ -96,7 +96,7 @@ def steps(t, num):
         s.text(x + 68, 28, t['after'][k], bold=True, size=15)
         for (i, j), n in order.items():
             if j == k:
-                s.text(x + 47 * j + 9, y + 45 * i + 15, n, '#555', size=14)
+                s.dot(x + 47 * j + 3, y + 45 * i + 3, '#666', 9, str(n))
     return s
 
 
