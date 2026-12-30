@@ -37,7 +37,7 @@ Trên giấy thì đây là trò chơi cho hai người. Một người chọn c
 | Bức tường, $100/x$ | 100 | 100 | 100 | 100 |
 | Ngọn đồi, $10x^2$ | 20 | 20 | 20 | 20 |
 
-Phần đông đoán sai bờ dốc, vì ngay chỗ bắt đầu nó dựng đứng. Nhưng bờ không dựng đứng được lâu, và sợi dây 10 mét là đủ. (Độ cao chênh nhau *chưa đến* 10,0, vì hai người đứng cách nhau chưa đến 10 mét.) Trên bức tường, Oliver chọn hai chỗ $\frac1n$ và $\frac1{n+1}$. Với dây 100 mét cậu cần $n=3$, với dây 1 mét cần $n=32$, và lần nào cũng chênh 100 mét. Trên ngọn đồi, cậu chọn $n$ và $n+\frac1n$, lần nào cũng được hơn 20 mét một chút. Với sợi dây 1 mét, cậu phải đi ra tận kilômét 1001, nơi ngọn đồi cao 10 020 kilômét. Cậu đi thật. Dây ngắn hơn chỉ làm Oliver phải đi xa hơn, ngoài ra không được gì.
+Phần đông đoán sai bờ dốc, vì ngay chỗ bắt đầu bờ đã dựng đứng. Nhưng dựng đứng thế không được lâu, và sợi dây 10 mét là đủ. (Độ cao chênh nhau *chưa đến* 10,0, vì hai người đứng cách nhau chưa đến 10 mét.) Trên bức tường, Oliver chọn hai chỗ $\frac1n$ và $\frac1{n+1}$. Với dây 100 mét cậu cần $n=3$, với dây 1 mét cần $n=32$, và lần nào cũng chênh 100 mét. Trên ngọn đồi, cậu chọn $n$ và $n+\frac1n$, lần nào cũng được hơn 20 mét một chút. Với sợi dây 1 mét, cậu phải đi ra tận kilômét 1001, nơi ngọn đồi cao 10 020 kilômét. Cậu đi thật. Dây ngắn hơn chỉ làm Oliver phải đi xa hơn, ngoài ra không được gì.
 
 Hai con dốc đầu có đủ hai đầu mút. Hai con dốc sau thì không. Đó là định lý Heine và Cantor, gói gọn trong một chiếc hộp.
 
@@ -64,7 +64,7 @@ Vạch đứng yên chia sợi chun theo đúng tỉ số của hai quãng kéo.
 
 Bạn cần một cái bàn vuông có bốn chân dài bằng nhau và một cái sàn hơi lồi lõm. Bếp của căn lều có cả hai. Cái bàn gập ghềnh, và người ta thường gấp tờ khăn giấy nhét dưới một chân. Đừng lấy khăn giấy. Hãy xoay cái bàn thật chậm tại chỗ, nhiều nhất là một phần tư vòng, thỉnh thoảng ấn tay lên mặt bàn. Đến một góc nào đó, bàn đứng vững.
 
-Vì sao phải có góc ấy? Gọi bốn chân, theo thứ tự đi vòng, là A, B, C, D, vậy A đối diện với C. Cộng độ cao của mặt sàn dưới A và dưới C, rồi trừ đi độ cao dưới B và dưới D. Gọi kết quả là $w$. Nếu $w=0$ thì điểm chính giữa hai chỗ đặt chân A và C cao đúng bằng điểm chính giữa hai chỗ đặt chân B và D. Vậy hai đường chéo cắt nhau, chúng cùng nằm trong một mặt phẳng, và cả bốn chân đều đứng được. Nếu $w$ khác 0 thì ba chân đứng, chân thứ tư lơ lửng, và thế là gập ghềnh.
+Vì sao phải có góc ấy? Gọi bốn chân, theo thứ tự đi vòng, là A, B, C, D, vậy A đối diện với C. Cộng độ cao của mặt sàn dưới A và dưới C, rồi trừ đi độ cao dưới B và dưới D. Gọi kết quả là $w$. Nếu $w=0$ thì điểm chính giữa hai chỗ đặt chân A và C cao đúng bằng điểm chính giữa hai chỗ đặt chân B và D. Vậy hai đường chéo cắt nhau, cùng nằm trong một mặt phẳng, và cả bốn chân đều đứng được. Nếu $w$ khác 0 thì ba chân đứng, chân thứ tư lơ lửng, và thế là gập ghềnh.
 
 Giờ xoay bàn 90 độ. Khi đó A đứng vào chỗ cũ của B, B vào chỗ của C, cứ thế đi vòng: A và C chiếm chỗ của B và D. Phần trước được cộng thì nay bị trừ. Vậy $w$ đã đổi dấu, và nếu sàn không có bậc thì giữa đường có lúc $w$ bằng 0.
 
@@ -138,7 +138,7 @@ Mấy câu đầu dễ. Đến câu cuối thì nên kéo ghế lại, sau khi �
 
 Chiều tối, mọi người xuống chỗ cây cầu. Bác Imsoll cõng cái nồi súp trên lưng, vì đến lượt bác rửa. Oliver thả một cái nút bần xuống sông, còn Alice đếm giây. Qua khỏi cầu, nước chảy mỗi lúc một nhanh. Sau 5 giây, nút bần cách cầu 2,5 mét, sau 10 giây 10 mét, sau 11 giây 12,1 mét.
 
-"Đúng giây thứ mười thì nó trôi nhanh bao nhiêu?" Oliver hỏi. "Không phải tính trung bình đâu nhé. *Đúng lúc ấy* cơ."
+"Đúng giây thứ mười thì nút bần trôi nhanh bao nhiêu?" Oliver hỏi. "Không phải tính trung bình đâu nhé. *Đúng lúc ấy* cơ."
 
 Alice bắt đầu từ những gì đo được. Trong một giây tiếp theo, nút bần trôi 2,1 mét, vậy tốc độ trung bình là 2,1 mét trên giây. Trong một phần mười giây tiếp theo, nút bần trôi 0,201 mét, tức là 2,01 mét trên giây. Trong một phần trăm giây thì được 2,001.
 

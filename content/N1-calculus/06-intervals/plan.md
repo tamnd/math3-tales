@@ -16,7 +16,7 @@ The path of 6.1 and 6.4 is 3,200 m long on the map, with a post each 50 m. It is
 | 6.1 | It finds roots of equations. Each halving gives one more binary digit | An equation without a formula has no answer | $x^3-x-1=0$ in six halvings |
 | 6.2 | Two continuous quantities that change their order are equal somewhere: look at the difference | The two walks must have the same speed | Imsoll goes up on Monday and down on Tuesday. Oliver and Alice walk both days at once |
 | 6.2 | A continuous function from a closed interval into itself has a fixed point | If each piece was moved, no piece is in its place | A rope that is picked up and thrown back between its two posts |
-| 6.2 | Without one condition it fails: a cut, a shift over the end, a missing end | The rope is only a joke | Three ropes that cheat |
+| 6.2 | Without one condition it fails: a cut, a shift over the end, a missing end | The rope is only a joke | Four ropes that cheat |
 | 6.2 | A polynomial of odd degree has a real root, because far away its first term is stronger than all the others | One can always find an equation that never is 0 | The shouting match in $x^3-10x^2-5$ |
 | 6.2 | On a round walk two places half a round apart have the same height | This needs a symmetrical path | The Sunday round of 4 km |
 | 6.3 | A maximum is a value that is taken. A supremum is only a lowest ceiling | Each set of heights has a highest one | The flag and the ridge whose last stone has fallen |
@@ -34,6 +34,8 @@ The path of 6.1 and 6.4 is 3,200 m long on the map, with a post each 50 m. It is
 | 6.5 | The graph of the inverse is the mirror image in the line $y=x$, so steep becomes flat | $f^{-1}$ is $1/f$ | Butter paper, folded at the diagonal |
 | 6.5 | The inverse is continuous too, if the path has no missing piece | This follows because the graph has no hole | A gorge whose level footbridge the river took away. The heights show no gap |
 | 6.5 | So each number not below 0 has an $n$th root, and it changes without a jump | Roots exist because a calculator shows them | $\sqrt[3]{10}$ and the equation $x^3+x=10$ |
+| 06 | One rope for a whole slope depends on the two ends, not on how steep it is | The vertical bank is the worst of the four | A play: four ropes in a box, and Oliver looks for two walkers |
+| 06 | A difference that changes its sign is 0 on the way | A table needs a napkin | A rubber band beside a ruler, and a square table that turns by a quarter |
 
 ## Own ways in and own endings
 
@@ -44,3 +46,4 @@ The path of 6.1 and 6.4 is 3,200 m long on the map, with a post each 50 m. It is
 | 6.3 | A flag with one line of instruction | Oliver moves the flag for a whole afternoon | An order form with one empty box |
 | 6.4 | The order form of a rope shop | The signs become a fence | A voice in the fog |
 | 6.5 | A shout from the fog | The soup goes cold at the second place | The sound of the river |
+| 06 | The hut has to be swept | The table stands after a turn, and the soup still slides | A cork, and a speed with a hole at 0 |
