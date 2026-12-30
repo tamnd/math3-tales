@@ -1,234 +1,196 @@
 ---
 title: One Square Metre Too Many
+form: 2
+quote: "The deceased was of sound mind. His arithmetic has not yet been examined."
+by: "The notary, between the first reading and the second"
 ---
 
-::: riddle
-| With sixty you're done, and you've hardly begun.
-| With sixty and two you'll be home with the sun.
-| But I am between them, and nothing comes near.
-| My neighbours are easy. What number lives here?
+The will was two sentences long, and the notary read each of them twice, because in her experience a word that has been read only once may still change its mind. She was a small woman with a green umbrella and an alarm clock. For the reading she stood on a milking stool under the pear tree, so that everybody could see her lips move.
 
-*Chapter 8. The Field That Is Almost a Square*
+The old farmer had left a hill behind him. On the hill there were a barn, a pear tree and sixty-one square fields, each exactly as large as its neighbour. The will said who was to have them all: *The farm goes to the one who finds a square field that is exactly one square metre larger than sixty-one equal square fields together. All sides are whole metres.*
+
+Three cousins had come, and each had brought what he trusted most. The eldest had a chain. The middle one had a wheel on a stick that clicked at every metre. The youngest measured in steps, in boots that had been bought for somebody larger. Oliver and Alice had only come to look at the pears, so they were given the chalk.
+
+Is there such a field at all? And if there is, how does one look for it?
+
+## Nine is twice four and one more
+
+Alice wished to meet the question first when it was small. So she crossed out the sixty-one and wrote a two. Two equal fields with sides of $2$ metres have $4+4=8$ square metres together. A field with sides of $3$ metres has $9$. That is one square metre too many, exactly as the old man wanted it.
+
+![Figure 1. Two small fields and one large one. The orange tile is the square metre that is too many.](figs/01-en.svg)
+
+Oliver found the next ones in the time that it takes to eat a pear.
+
+| Small fields | Side of each | All together | One more | Side of the large field |
+|---:|---:|---:|---:|---:|
+| 2 | 2 | 8 | 9 | 3 |
+| 3 | 1 | 3 | 4 | 2 |
+| 5 | 4 | 80 | 81 | 9 |
+| 6 | 2 | 24 | 25 | 5 |
+| 7 | 3 | 63 | 64 | 8 |
+
+Three letters say the whole table in one line. Let $d$ be the number of small fields, $y$ the side of each small field, and $x$ the side of the large one. Then
+
+$$x^2-d\,y^2=1$$
+
+This is **Pell's equation**. The will gives us $d$, and we must find $x$ and $y$. From now on we write an answer as a pair with the large side first, so the answer for two fields is $(3,\ 2)$.
+
+One answer is there for every $d$, and nobody had to stand up for it: $x=1$ and $y=0$, which is sixty-one fields of the side nothing, and one paving stone. It is called the **trivial** solution. The notary read both sentences of the will again and ruled that a field of nothing is not a field.
+
+The middle cousin had another way out. He made the small fields one metre wide. The large field then needs $62$ square metres, so he gave it sides of $\sqrt{62}$ metres, about $7.87$, and asked for the key of the barn. The notary said nothing. She laid the tip of her umbrella on the words "whole metres". Those two words carry the riddle. Without them it is a question for a calculator, and with them it is a question about whole numbers, which have gaps between them where one can fall through.
+
+## A stone with nowhere to live
+
+The eldest cousin wanted to practise on four fields, since four seemed to him a friendlier number than sixty-one. He laid four equal squares against each other, two and two, and they made a large square by themselves, without a gap. Now there was only the one paving stone to add. He put it on his back and walked round the square to see where it should go.
+
+He was still walking at noon.
+
+![Figure 2. Four fields with sides of 3 metres make a square of 6 by 6. The next larger square needs a whole border of 13 tiles.](figs/02-en.svg)
+
+A square cannot grow by one stone. If its side is $s$, the next square has the side $s+1$, and the border between them has $s$ tiles on one side, $s$ tiles on the other side and one in the corner, which makes $2s+1$. For a side of $6$ that is $13$. Only the square with the side $0$ is content with a single tile. So two squares never stand one apart, except $0$ and $1$.
+
+That settles four fields, and it settles more than four. If $d$ is itself a square, say $d=c^2$, then the small fields can always be pushed together into a square with the side $c\,y$. So for $4$, $9$, $16$ and all their relatives there is only the trivial answer. Pell's equation is interesting only if **$d$ is not a square**. Sixty-one is safe, because it lies between $49$ and $64$.
+
+::: {.verse}
+**The Paving Stone**
+
+| Four equal fields lay side by side
+|     And made a perfect square.
+| He had one stone, and how he tried
+|     To find it lodging there!
+|
+| "I will not do beside the gate,
+|     I will not do the wall.
+| With twelve like me the edge lies straight,
+|     And one's no edge at all."
+|
+| So round he went from morn till night,
+|     The stone upon his back,
+| And where he walked, to left and right,
+|     There ran a little track.
 :::
 
-::: sofar
-**The story so far.** The clock on the seventh hill is right again, and its bell rings when it should. In the workshop lay an order that was nine years old and that nobody could fill: a farmer wanted to swap his sixty-one square fields for a single one. Alice kept the sketch. Then, on Saturday night, a letter with a black edge came from the eighth hill. Now it is Monday, day 50.
+## The smallest miss there is
+
+Why should anybody want one square metre too many? Oliver thought that the farmer had made a mistake and had wanted sixty-one fields that make one square exactly. So the two of them tried that first.
+
+It can never be done, and the reason is in the primes. Take a square, such as $36=2\cdot2\cdot3\cdot3$, and pull it apart into primes. Each prime appears an even number of times, because the side brings it along twice. In $61\,y^2$ the square $y^2$ brings an even number of sixty-ones, and the $61$ in front adds one more. That makes an odd number. So $61\,y^2$ is never a square, whatever $y$ may be. The same happens for every $d$ that is not a square, because then some prime stands in $d$ an odd number of times.
+
+Let us call the number $x^2-d\,y^2$ the **miss** of the pair $(x,\ y)$. For a $d$ that is not a square, the miss is a whole number and is never $0$. Then the nearest that it can come is $1$ above or $1$ below. The old farmer had made no mistake. He had asked for the best fit that whole numbers allow, on the side where there is a little too much.
+
+Such a fit has a use. If $x^2$ is almost $d\,y^2$, then $x/y$ is almost $\sqrt d$. For two fields this gives fractions for $\sqrt2=1.414214$, and Alice had found two larger answers besides the first one:
+
+| Answer for $d=2$ | Fraction | As a decimal | Too large by |
+|---|---|---:|---:|
+| $(3,\ 2)$ | 3/2 | 1.500000 | 0.085786 |
+| $(17,\ 12)$ | 17/12 | 1.416667 | 0.002453 |
+| $(99,\ 70)$ | 99/70 | 1.414286 | 0.000072 |
+
+One can even say how large the error is. The left side of the equation is a difference of two squares, and it splits as $(x-y\sqrt d)(x+y\sqrt d)=1$. Divide by $y$ and by the second bracket:
+
+$$\frac xy-\sqrt d=\frac1{y\,(x+y\sqrt d)}$$
+
+If $x$ and $y$ are large, the right side is tiny. A carpenter who needs a diagonal and owns no calculator can work with $99/70$ for the rest of his life. A solution of Pell's equation is a fraction that lies closer to the root than most fractions of its size ever get.
+
+![Figure 3. Each grid point is a pair. On the slanted line the miss would be 0, and no grid point lies there except the corner. The blue points have the miss 1, and the grey ones the miss −1.](figs/03-en.svg)
+
+## Forty tries for sixty-one
+
+Now the real will. Nobody needs to guess two numbers at once. Choose $y$, work out $61\,y^2$, and look for the nearest square. If the miss is $1$, the farm is yours.
+
+| Side $y$ | 61 fields together | Nearest square | Miss |
+|---:|---:|---:|---:|
+| 1 | 61 | 64 | +3 |
+| 2 | 244 | 256 | +12 |
+| 3 | 549 | 529 | −20 |
+| 4 | 976 | 961 | −15 |
+| 5 | 1525 | 1521 | −4 |
+
+The cousins called out squares, Alice wrote, and Oliver looked for a rule. By lunch they had reached $y=40$.
+
+![Figure 4. The misses of 61 for the sides 1 to 40, as far as they lie between −20 and 20. The other sides miss by more. The orange line is the place of the miss 1, and no point is on it.](figs/04-en.svg)
+
+The misses jump about like peas on a drum. Three times they come near. The side $1$ misses by $3$, the side $5$ by $-4$, the side $21$ by $-5$. The orange line stays empty. By evening they had tried a thousand sides, and it was still empty. Does that mean that there is no such field? It does not. A thousand wrong answers say nothing at all about the next one. If there is an answer, it lies further up the road, and if there is none, one would need a reason and not a list.
+
+## Do not ask the neighbours
+
+Oliver had had enough of the road. He had looked at the numbers beside sixty-one, and both of them gave in at once. For sixty fields the answer is $(31,\ 4)$, since $961=960+1$. For sixty-two it is $(63,\ 8)$, since $3969=3968+1$. Sixty-one lies in the middle, he said, so its answer must lie in the middle, at about $(47,\ 6)$. He bet his share of the pears on it.
+
+It was a good thought, and it lost him the pears. The square of $47$ is $2209$, and sixty-one fields with the side $6$ have $2196$. That is thirteen square metres too many.
+
+Alice drew the smallest answers for the first numbers, to see how neighbours behave in this family.
+
+![Figure 5. The smallest side y that works, for d from 2 to 15. The bar of 13 would go up to 180, through the ceiling of the page.](figs/05-en.svg)
+
+Twelve is content with $y=2$, and fourteen with $y=4$. Between them stands thirteen, and its smallest answer is $(649,\ 180)$. A hundred and eighty is nine score, for one step to the right. So the size of $d$ tells us almost nothing. What counts is how $\sqrt d$ lies among the fractions, and $\sqrt{13}$ lies in a place where small fractions do not come near.
+
+Nobody under the pear tree could say how high the bar of sixty-one is. Perhaps it had no top. Whether every $d$ that is not a square has an answer is a serious question, and two tales from here we shall see why the answer is yes.
+
+## The road so far
+
+![Figure 6. From the will to the question that is still open.](figs/06-en.svg)
+
+The notary wound up her alarm clock, for she meant to be back in the morning. On the milking stool she had left the will, and somebody had written underneath it in chalk:
+
+::: {.verse}
+**The Will, Read a Third Time**
+
+| If d is square, go home and rest:
+| The single stone will find no nest.
+| If d is not, you need not try
+| To make it fit. The primes know why.
+|
+| The smallest miss of all is one,
+| And when a pair like that is done,
+| Its fraction, x by y, will stand
+| As near the root as glove to hand.
+|
+| So choose a y, and count, and see
+| If one tile more will set you free.
+| But never ask the folk next door:
+| Twelve needs just two, thirteen nine score.
 :::
 
-"My farm, comma," read the notary, "with the hill, comma, the barn, comma, and the pear tree, comma, goes to the one who finds a square field that is one square metre larger than sixty-one equal square fields together. Full stop."
-
-She was a small woman, so she stood on a milk crate. She held a green umbrella, although it was not raining. She held it over the will.
-
-"All sides are whole metres. Full stop. New paragraph." She turned the sheet over. "There is a page two. It's closed with wax, and I open it on Saturday at noon. Until then the will is valid." Beside her on the crate stood an alarm clock, set to twelve. It ticked like somebody who drums with his fingers.
-
-This was the fourth time that she had read it. Each time a new person came through the gate, she had to begin again. That was the law, she said, comma, and she had not made it.
-
-"I'm sorry about the farmer," said Alice.
-
-The notary looked at her for the first time, and lowered the umbrella a little. "Yes," she said. "Thank you. He was a very slow man, and I liked him. You've brought the sketch? He ordered a field from the gear cutter, and it never came. So the order is still open, and whoever has the paper may join in the search. Do you want to?"
-
-Alice looked up. Behind the barn stood an old pear tree, and in the pear tree, between the leaves, hung a bell as large as a bucket. It was the eighth. It had rung last Wednesday, and it would not ring again before day 64.
-
-"Who gets the bell?" she asked.
-
-"The one who gets the tree."
-
-![Figure 1. The notary reads out the will. The eighth bell hangs in the pear tree, and out in the fields the cousins are measuring.](figs/1-will.svg)
-
-## Three ways to measure
-
-Out in the fields three people were at work already. They were the cousins of the old farmer, and they did not look at one another.
-
-The eldest had a moustache with wax in it and a chain that was twenty metres long. He threw the chain, he pulled it tight, he shouted a number and wrote it down himself. The middle one, a woman with rolled up sleeves, pushed a measuring wheel, and it clicked at each metre. The youngest wore boots that were too large for him. He measured in steps. But he kept meeting people that he liked, and then he stood still for a talk and had to start again at one.
-
-"Is it a nice hill?" Alice asked the eldest, to be polite.
-
-"It's *gravel*," he said. "From here down to the brook. First class. A year and a half, and it's sold." He looked at the pear tree. "And that's brass up there. Brass fetches a good price."
-
-He threw his chain. Nobody said anything, and Euclid stepped back so that it would not hit him.
-
-"Then we've got to be faster," said Alice.
-
-"We will be." Oliver had already found a stick and a flat piece of sand in front of the barn. "They're measuring *his* fields. Twenty metres by twenty. But that isn't in the will! It says sixty-one equal fields, and it doesn't say how large they are. I may choose. One doesn't have to walk about for this. One can do it sitting down."
-
-## Oliver's table
-
-To get his hand in, he took fewer fields.
-
-"Two," he said. "Two equal fields with a side of two. That's four and four, it's eight. And three times three is nine. Look! One square metre too many. The will would be done."
-
-"If there were two in it," said Alice.
-
-"Three. With a side of one. That's three, and two times two is four." He wrote it down. "And it's one too many again. I don't know what they all want with chains."
-
-| Equal fields | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|
-| Side of a small field | 2 | 1 | | 4 | 2 | 3 | 1 |
-| Side of the large field | 3 | 2 | | 9 | 5 | 8 | 3 |
-
-![Figure 2. Two fields of four and one tile more make a square of nine. Three fields of one and one tile more make a square of four.](figs/2-small.svg)
-
-"There's a hole in it," said Alice.
-
-"I'm coming to that." He had left out the four at first because he thought that it would be the easiest. Now he tried small sides of one, two and three, he went on to ten, and the hole was still there. "Four fields with a side of ten are four hundred," he said. "I need four hundred and one. Twenty times twenty is four hundred *exactly*. It's as if they do it on purpose."
-
-Alice took four flat stones from the edge of the path and laid them down in a square. Then she pushed them together until there was no gap left.
-
-You have seen the hole in the table. For which other numbers of fields would you not even start? Take a moment before you read on.
-
-"They're a square already," said Alice. "Four equal squares are *always* a square, two by two. And you want another square that's only one larger. But where would it come from? One, four, nine, sixteen. From one square to the next there are three steps, and then five, and then seven. The gaps get wider and wider. Two squares never live next door to each other."
-
-"Nought and one do," said the professor. He was sitting on the notary's second crate and peeling an apple.
-
-"Then the small fields have a side of nought. Would you leave a farm to somebody for that?"
-
-"It has been done," said the notary.
-
-![Figure 3. Four equal squares are a square. And from one square to the next the gap is 3, 5, 7, 9 and so on, but never 1 again.](figs/3-gaps.svg)
-
-"So the nine goes out too," said Oliver. "Nine fields are three by three. And the sixteen. And everything that's a square itself." He counted on his fingers. "Forty-nine is out, and sixty-four is out. Sixty-one isn't a square. Sixty-one is allowed."
-
-## The two neighbours
-
-He did not go to it at once. He crept up on it from the side, as Euclid does with a bird.
-
-For sixty fields he needed until the next bite of bread. "Side four," he said with his mouth full. "Sixty times sixteen is nine hundred and sixty. And thirty-one times thirty-one is nine hundred and sixty-one!" For sixty-two he needed the rest of the slice. It was side eight, and the large field had sixty-three. It was half past ten in the morning. The youngest cousin had come over, shook everybody's hand and was delighted with it all.
-
-"Four for sixty," said Oliver, "and eight for sixty-two. And sixty-one lies right between them. So it's six. Or five, or seven. I bet you my pudding, up to and including Saturday, that it's six."
-
-"I'd like that very much," said Alice.
-
-He wrote it into the sand. Six times six, sixty-one times, was two thousand one hundred and ninety-six. And one more. He looked for a number that gives 2,197 when it is taken times itself, and his face became brighter and brighter.
-
-"Thirteen," he said. "Thirteen, thirteen, thirteen! It works out, look, it goes in exactly. Thirteen times thirteen times..." He stopped.
-
-"That's three thirteens," said Alice.
-
-"Yes."
-
-"Then it isn't a field. It's a box."
-
-They looked at it for a while. It was a very good box. Forty-six times forty-six was too small, and forty-seven times forty-seven was too large, and in between there lay nothing.
-
-"I like vanilla best," said Alice.
-
-## Up to forty
-
-They tried five, and they tried seven. They tried eight, in case the sixty-one took after its larger neighbour. Then they went on in order.
-
-Alice kept a list, and she wrote down only how far off it was. For side one it was three square metres too many, because eight times eight is sixty-four. That was not bad. For side five it was four too few. For twenty-one it was five too few. Everything else was worse. One square metre too many did not come, and it did not even look as if it was on its way.
-
-![Figure 4. The small sides from 1 to 40, and how far off each one is. Only the sides that miss by less than ten are drawn. Nothing lies on the dashed line.](figs/4-misses.svg)
-
-"It's got *no* reason to do this," said Oliver. It was afternoon by now, and he had sand up to his elbows. "Sixty is easy, and sixty-two is easy. Why should the one in the middle be different?"
-
-"Did he know it, do you think?" asked Alice. "The old farmer. That it's so hard?"
-
-"He once ordered a field from a gear cutter," said the notary. "He wasn't easy to discourage. Comma. Though one could have put in a smaller number."
-
-The eldest cousin came by with his chain over his shoulder. He looked at the sand and at the thirteen, thirteen, thirteen. "Children," he said to nobody, and he went on. Behind him came the wheel. Click, click, click. The middle cousin stopped, and she read the whole list from the top to the bottom. She was the first one that day who had done so.
-
-"I've been round the whole farm," she said. "It doesn't get any squarer." And she clicked on.
-
-::: {.play #one-metre}
-![](figs/play-still.svg)
-
-**The one metre.** Choose how many equal fields there are, and make their side longer. The mark shows how far the total is from a square. Can you bring it to the flag? Start with 7. Then try 13, and see how long you like it. On paper: take the small side times itself, times the number of fields, and look for the square that lies nearest.
-:::
+One thing went home with Alice. For two fields she had three answers in her book, $(3,\ 2)$ and $(17,\ 12)$ and $(99,\ 70)$, and she had measured only the first. The others had come by themselves when she played with it. Can one answer give birth to another?
 
 ## The mathematical secret
 
-Say that there are $d$ equal fields with the side $y$, and that the large field has the side $x$. Then the will asks for
+> **Pell's equation.** Let $d$ be a positive whole number that is not a square. We look for whole numbers $x$ and $y$ with $x^2-d\,y^2=1$.
+>
+> The solutions $(1,\ 0)$ and $(-1,\ 0)$ are called **trivial**.
+>
+> **If $d=c^2$ is a square,** there are only the trivial solutions.
+>
+> **If $x,y>0$ is a solution,** then $0<\dfrac xy-\sqrt d=\dfrac1{y\,(x+y\sqrt d)}<\dfrac1{2\sqrt d\;y^2}$.
 
-$$x^2-dy^2=1$$
+How to read the signs: $d$ is given, and $x$ and $y$ are wanted. The chain in the last line says that the fraction $x/y$ is a little larger than the root, and by less than one part in $2\sqrt d\;y^2$. The last step holds because $x$ is larger than $y\sqrt d$, so the bracket $x+y\sqrt d$ is larger than $2y\sqrt d$. In this equation $x$ and $y$ may also be negative, but their squares do not notice it, so it is enough to know the positive solutions.
 
-in whole numbers. This is **Pell's equation**. It has the solution $x=1$, $y=0$ for each $d$, and nobody wants that one. We look for a solution with $y\ge1$.
+## Alice's notebook
 
-**If $d$ is a square, there is none.** Let $d=n^2$. Then $dy^2=(ny)^2$ is a square itself, and
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Pell's equation | One large field, $d$ small ones, one tile too many | Ask for squares that almost fit |
+| $d$ must not be a square | A stone that is carried round a square | Know when there is nothing to find |
+| The miss | A number that is never 0 | Say how near a pair comes |
+| A fraction near the root | Points that hug a slanted line | Work with $\sqrt d$ in whole numbers |
+| The least answer | A bar that goes through the ceiling | Do not judge $d$ by its neighbours |
 
-$$1=x^2-(ny)^2=(x-ny)(x+ny).$$
+## Think about it
 
-Two whole numbers with the product 1 are both 1 or both $-1$. So they are equal, and that gives $ny=0$ and $y=0$. This is Alice's reason with letters.
+1. Another farmer leaves sixteen equal fields and the same will. What will the cousins find?
+2. For $99$ fields nobody has to search. Why?
+3. Oliver makes every side of the solution $(3,\ 2)$ ten times as long. Is $(30,\ 20)$ still a solution for two fields?
 
-If $d$ is not a square, there is something else to see. Divide by $x+y\sqrt d$, and then by $y$:
-
-$$\frac xy-\sqrt d=\frac1{y\,(x+y\sqrt d)}.$$
-
-On the right stands a small number. So **a good field is almost a root.** For 60 it is $31/4=7.75$, and $\sqrt{60}=7.746$ when it is rounded. If somebody can find fractions that lie extremely close to a root, then perhaps that person can also find fields. Alice has a paper in her bag that has to do with this, but it is only Monday.
-
-The size of $d$ tells nothing about the size of the answer. For 60 one needs a small side of 4, and for 62 of 8. For 13 it is already 180. For 61 it is larger than all the numbers that anybody has written into the sand today.
-
-## Try it at home: one coin more
-
-You need squared paper and some coins. Draw five squares with the side 4. How many boxes is that? Now draw one square with 9 boxes on each side. Cut the five squares into pieces and cover it with them. One box stays free, and there you put a coin. Then ask somebody to do the same with four squares, and be kind when you tell them the reason.
-
-## Puzzles
-
-1. Find the large field for 8, for 15, for 24 and for 35 equal fields with a side of one metre. Which number of fields comes next?
-2. Ten equal fields. The small side is less than ten. What are the two sides?
-3. From one square to the next there is a gap of exactly 61. Which two squares are they?
-
-::: answers
-**1.** The sides are 3, 4, 5 and 6. After 35 comes 48, with a side of 7. If there is one field fewer than a square number, a small side of one is enough. **2.** Small side 6 and large side 19, because $10\cdot36+1=361$. **3.** $30^2=900$ and $31^2=961$. The gap after $n^2$ is $2n+1$. It does not help with the will, but Oliver was pleased for a quarter of an hour.
+::: {.answers}
+**Answers.** 1. Nothing but the trivial answer. Sixteen equal squares make one square with four times the side, and no square is one larger than another one, apart from $1$ and $0$. 2. Because $99$ is $100-1$. Take small fields with the side $1$: together they have $99$ square metres, and one more makes $10^2$. For each $d=c^2-1$, with $c$ at least $2$, the smallest answer is $(c,\ 1)$. 3. No. The miss is made of squares, so it becomes a hundred times as large: $900-800=100$. One square metre does not grow with the sides, and this is why the will is about whole numbers and not about shapes.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A notary does not read out the commas. Or perhaps one does, somewhere. And nobody can measure a field so well that one square metre more or less is certain, not with a chain, and surely not in boots that are too large. In this chapter the metres are as exact as numbers.
+**The man who had nothing to do with it.** John Pell was an English mathematician of the seventeenth century, and the equation has his name by mistake. Leonhard Euler thought that a method for it was Pell's. The method had been found by another Englishman, William Brouncker. The mathematician Hendrik Lenstra writes that attempts to change the name "have always proved futile". An algebra book by Johann Rahn, which Pell helped to write, does contain the equation, so perhaps Euler was not quite wrong. The name stayed, like a stone that nobody has found a place for.
 
-## On the landing
+*Source: H. W. Lenstra, "Solving the Pell equation", in Algorithmic Number Theory, MSRI Publications 44, 2008; MacTutor, "Pell's equation" and "John Pell".*
 
-While they waited for the evening, Alice hopped along the flat stones in front of the barn. First she took three steps, then five, then seven, and she sang something to it so that she would not lose count.
+**Sixty-one is no accident.** In 1657 Pierre de Fermat, who lived in the south of France, sent a challenge to the mathematicians of England and of other countries. One of his examples was Pell's equation for $61$. He wrote: "We await these solutions, which, if England or Belgic or Celtic Gaul do not produce, then Narbonese Gaul will." Narbonese Gaul was his own corner of the country. For $60$ the answer $(31,\ 4)$ would have been on the table by lunch. He asked for the neighbour.
 
-::: verse
-| From one up to four there are three steps to climb,
-| then five, and then seven, and two more each time.
-| So knock at a square, and you'll hear through the wall
-| that no other square lives next door there at all.
-:::
-
-At six o'clock two bells rang, one from far away and one from near. They came from the first hill and from the fifth. Alice wrote down the time. In the pear tree the eighth bell hung quite still, and a blackbird was sitting on it.
-
-"Five days," said the notary. She wound up the alarm clock and put it under the umbrella.
-
-The sun was low now. It shone flat along the wall of the barn, and all at once one could see each nail in the old door, and each scratch. And one could see that somebody had written on it.
-
-It was chalk, very pale. It must have been there for years.
-
-"Two," read Oliver. "Three and two. Seventeen and twelve. Ninety-nine and seventy." He went closer. "That's my table! Two fields, three and two. But how does he get to the seventeen?"
-
-There were many rows. At the bottom, almost behind the nettles, stood a last one, and it began with 61.
-
-The rest of the row was not there. Somebody had rubbed it out, and not with a sleeve. The wood was white there, and as smooth as a plate.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · The wrong man's name**
-
-The English mathematician John Pell (1611 to 1685) "has nothing to do with the equation", writes the mathematician Hendrik Lenstra. The name comes from Leonhard Euler, who used it in a paper of 1732 and 1733. It is generally believed that he mixed up Pell with William Brouncker, who had found a way to solve the equation. In India people had worked on it a thousand years before Pell. Several writers have tried to give the equation a better name. These attempts, says Lenstra, "have always proved futile".
-
-*Source: H. W. Lenstra, "Solving the Pell equation", in Algorithmic Number Theory, MSRI Publications 44 (2008); J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", MacTutor; MacTutor, "Pell's equation".*
-:::
-
-::: card
-**In their own words · A challenge from the south of France**
-
-In 1657 Pierre de Fermat sent a challenge to the mathematicians of Europe. They were to solve this equation in whole numbers, and one of his examples was 61. He wrote: "We await these solutions, which, if England or Belgic or Celtic Gaul do not produce, then Narbonese Gaul will." These are the old Roman names for parts of France and the lands beside it. Narbonese Gaul was the part around Toulouse, and there lived Fermat himself. So he did not doubt for a moment who would win.
-
-*Source: MacTutor History of Mathematics, "Pell's equation".*
-:::
-
-::: links
-**Next tale:** 8.2, *Two Fields Make a Third*, where Oliver crosses two rows on the barn door and a third one falls out.
-
-**Look back:** T1 7.5, *The Pattern in the Roots*, for the farmer's old order, and T1 6.1, *The Load That Will Not Lie Down*, for squares made of tiles.
-
-**A postcard from the station S15** (Polynomials and Quadratic Equations): *"Dear Alice, $x^2-1$ is always $(x-1)(x+1)$. We sell the two brackets in pairs. If your field doesn't come out, please check that you've got both. Edmund & Sons, Bracket Branch."*
-
-**A postcard from the station F1** (Proofs): *"Dear Oliver, up to forty is not a proof. But it is forty more than most people try. Edmund & Sons, Why Branch."*
-
-**In the Math3 Handbook:** T1, section 8.1, definition `def:pell-equation`.
-:::
+*Source: MacTutor, "Pell's equation".*

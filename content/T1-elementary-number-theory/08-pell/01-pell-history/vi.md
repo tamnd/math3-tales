@@ -1,234 +1,194 @@
 ---
 title: Thừa đúng một mét vuông
+form: 2
+quote: "Người quá cố lúc viết di chúc hoàn toàn minh mẫn. Còn phép tính của ông cụ thì chưa ai kiểm tra."
+by: "Bà công chứng viên, giữa lần đọc thứ nhất và lần thứ hai"
 ---
 
-::: riddle
-| Sáu mươi vừa hỏi đã xong,
-| sáu hai đến bữa cơm đồng cũng ra.
-| Còn tôi đứng giữa hai nhà,
-| láng giềng thì dễ, tôi là số chi?
+Bản di chúc chỉ có hai câu, và bà công chứng viên đọc mỗi câu hai lần, vì theo kinh nghiệm của bà, chữ nào mới đọc có một lần thì vẫn còn kịp đổi ý. Bà nhỏ người, lúc nào cũng mang một chiếc ô xanh và một chiếc đồng hồ báo thức. Để đọc, bà đứng lên chiếc ghế vắt sữa dưới gốc lê, cho ai cũng nhìn rõ môi mình cử động.
 
-*Chương 8. Thửa ruộng suýt vuông*
+Ông lão chủ trại đã để lại cả một ngọn đồi. Trên đồi có một nhà kho, một cây lê và sáu mươi mốt thửa ruộng vuông, thửa này bằng đúng thửa bên cạnh. Ai được hưởng tất cả, di chúc viết rõ: *Trang trại thuộc về người tìm được một thửa ruộng vuông lớn hơn sáu mươi mốt thửa ruộng vuông bằng nhau gộp lại đúng một mét vuông. Mọi cạnh đều là số mét nguyên.*
+
+Ba người cháu đã đến, mỗi người mang theo thứ mình tin nhất. Người anh cả mang một sợi xích đo đất. Người thứ hai mang một bánh xe gắn vào gậy, cứ lăn được một mét lại kêu tách một tiếng. Người em út đo bằng bước chân, trong đôi ủng mua cho ai đó to hơn. Còn Oliver và Alice chỉ ghé qua ngắm cây lê, thế là được giao cho viên phấn.
+
+Trên đời có thửa ruộng nào như vậy không? Nếu có thì tìm bằng cách nào?
+
+## Chín bằng hai lần bốn, thêm một
+
+Alice muốn làm quen với câu hỏi khi nó còn bé. Cô bé gạch số sáu mươi mốt đi và viết số hai. Hai thửa ruộng bằng nhau, cạnh $2$ mét, gộp lại được $4+4=8$ mét vuông. Một thửa cạnh $3$ mét có $9$ mét vuông. Thừa đúng một mét vuông, y như ý ông lão.
+
+![Hình 1. Hai thửa nhỏ và một thửa lớn. Viên gạch màu cam là mét vuông thừa ra.](figs/01-vi.svg)
+
+Oliver tìm được mấy đáp số tiếp theo trong lúc ăn hết một quả lê.
+
+| Số thửa nhỏ | Cạnh mỗi thửa | Gộp lại | Thêm một | Cạnh thửa lớn |
+|---:|---:|---:|---:|---:|
+| 2 | 2 | 8 | 9 | 3 |
+| 3 | 1 | 3 | 4 | 2 |
+| 5 | 4 | 80 | 81 | 9 |
+| 6 | 2 | 24 | 25 | 5 |
+| 7 | 3 | 63 | 64 | 8 |
+
+Chỉ cần ba chữ cái là cả bảng gọn vào một dòng. Gọi $d$ là số thửa nhỏ, $y$ là cạnh của mỗi thửa nhỏ, $x$ là cạnh của thửa lớn. Khi ấy
+
+$$x^2-d\,y^2=1$$
+
+Đây là **phương trình Pell**. Di chúc cho ta $d$, còn $x$ và $y$ thì ta phải tìm. Từ giờ ta viết mỗi đáp số thành một cặp, cạnh thửa lớn đứng trước, nên đáp số cho hai thửa là $(3;\ 2)$.
+
+Có một đáp số mà với $d$ nào cũng đúng, và chẳng ai phải mất công tìm: $x=1$ và $y=0$, nghĩa là sáu mươi mốt thửa ruộng có cạnh bằng $0$ và một viên gạch lát. Đó là nghiệm **tầm thường**. Bà công chứng viên đọc lại cả hai câu di chúc rồi phán rằng ruộng rộng $0$ mét thì không phải là ruộng.
+
+Người cháu thứ hai có lối thoát khác. Anh cho mỗi thửa nhỏ rộng một mét. Thửa lớn cần $62$ mét vuông, vậy cứ cho cạnh của nó là $\sqrt{62}$ mét, khoảng $7{,}87$, rồi anh xin chìa khóa nhà kho. Bà công chứng viên không nói gì. Bà đặt đầu chiếc ô lên mấy chữ "số mét nguyên". Cả câu đố nằm ở mấy chữ ấy. Bỏ chúng đi thì chỉ cần một chiếc máy tính bỏ túi. Có chúng thì đây là chuyện của các số nguyên, mà giữa hai số nguyên liền nhau là một khe hở, đáp số rất dễ rơi lọt xuống đó.
+
+## Viên gạch không có chỗ ở
+
+Người anh cả muốn tập trước với bốn thửa ruộng, vì anh thấy số bốn dễ thương hơn số sáu mươi mốt. Anh xếp bốn hình vuông bằng nhau thành hai hàng, mỗi hàng hai thửa, và chúng tự khép lại thành một hình vuông lớn, không hở chỗ nào. Giờ chỉ còn thêm một viên gạch nữa thôi. Anh vác viên gạch lên lưng, đi vòng quanh hình vuông tìm chỗ đặt.
+
+Đến trưa anh vẫn còn đi.
+
+![Hình 2. Bốn thửa cạnh 3 mét ghép thành hình vuông 6 nhân 6. Muốn có hình vuông kế tiếp phải thêm cả một đường viền 13 viên gạch.](figs/02-vi.svg)
+
+Hình vuông không lớn lên bằng một viên gạch. Nếu cạnh là $s$ thì hình vuông kế tiếp có cạnh $s+1$, và đường viền ở giữa gồm $s$ viên một bên, $s$ viên bên kia, thêm một viên ở góc, tất cả là $2s+1$. Với cạnh $6$ thì cần $13$ viên. Chỉ hình vuông có cạnh $0$ mới bằng lòng với một viên duy nhất. Vì thế không có hai số chính phương nào hơn kém nhau $1$, trừ $0$ và $1$.
+
+Vậy là xong chuyện bốn thửa ruộng, và không chỉ bốn. Nếu chính $d$ là một số chính phương, chẳng hạn $d=c^2$, thì các thửa nhỏ bao giờ cũng ghép được thành một hình vuông cạnh $c\,y$. Cho nên với $4$, $9$, $16$ và cả họ nhà chúng, chỉ có nghiệm tầm thường. Phương trình Pell chỉ đáng tìm khi **$d$ không phải là số chính phương**. Số sáu mươi mốt đạt yêu cầu, vì nó nằm giữa $49$ và $64$.
+
+::: {.verse}
+**Viên gạch thừa**
+
+| Bốn thửa ruộng vuông vức
+| Ghép lại khít như in.
+| Còn viên gạch trên lưng,
+| Anh đi vòng quanh tìm.
+|
+| Gạch rằng: "Bên cổng nhỏ
+| Tôi đứng chẳng thành hàng.
+| Mười ba viên một dãy
+| Thì viền mới thẳng ngang."
+|
+| Anh đi từ sáng sớm
+| Đến lúc bóng tròn chân.
+| Hình vuông không lớn thêm,
+| Chỉ cỏ mòn dần dần.
 :::
 
-::: sofar
-**Chuyện đã qua.** Đồng hồ trên quả đồi thứ bảy lại chạy đúng, và quả chuông ở đó kêu đúng lúc phải kêu. Trong xưởng có một đơn đặt hàng nằm đấy đã chín năm mà không ai làm nổi: một ông lão nông dân muốn đổi sáu mươi mốt thửa ruộng vuông lấy một thửa duy nhất. Alice giữ tờ giấy vẽ. Rồi đêm thứ Bảy, một bức thư viền đen từ quả đồi thứ tám gửi đến. Hôm nay là thứ Hai, ngày 50.
+## Phần lệch nhỏ nhất
+
+Sao lại có người muốn thừa ra một mét vuông? Oliver cho rằng ông lão viết nhầm, thật ra ông muốn sáu mươi mốt thửa ghép lại vừa khít thành một hình vuông. Thế là hai bạn thử tìm một thửa vừa khít trước.
+
+Không bao giờ có, và lý do nằm ở các số nguyên tố. Lấy một số chính phương, chẳng hạn $36=2\cdot2\cdot3\cdot3$, rồi tách ra thành các số nguyên tố. Số nguyên tố nào cũng có mặt một số chẵn lần, vì cạnh của hình vuông được nhân với chính nó nên mang mỗi thừa số đến hai lượt. Trong $61\,y^2$, phần $y^2$ mang đến một số chẵn lần số $61$, còn số $61$ đứng trước góp thêm một lần nữa. Thành ra số lần là số lẻ. Vì thế $61\,y^2$ không bao giờ là số chính phương, dù $y$ là bao nhiêu. Với $d$ nào không phải số chính phương thì cũng vậy, vì khi ấy trong $d$ có một số nguyên tố đứng một số lẻ lần.
+
+Ta gọi số $x^2-d\,y^2$ là **độ lệch** của cặp $(x;\ y)$. Khi $d$ không phải số chính phương, độ lệch là một số nguyên và không bao giờ bằng $0$. Vậy thì gần nhất chỉ có thể là thừa $1$ hoặc thiếu $1$. Ông lão không hề nhầm. Ông đã đòi độ khớp tốt nhất mà các số nguyên cho phép, ở phía hơi thừa một chút.
+
+Độ khớp ấy có việc để làm. Nếu $x^2$ gần bằng $d\,y^2$ thì $x/y$ gần bằng $\sqrt d$. Với hai thửa ruộng, ta được những phân số gần bằng $\sqrt2=1{,}414214$. Ngoài đáp số đầu, Alice còn tìm được hai đáp số lớn hơn:
+
+| Đáp số khi $d=2$ | Phân số | Viết thập phân | Lớn hơn căn |
+|---|---|---:|---:|
+| $(3;\ 2)$ | 3/2 | 1,500000 | 0,085786 |
+| $(17;\ 12)$ | 17/12 | 1,416667 | 0,002453 |
+| $(99;\ 70)$ | 99/70 | 1,414286 | 0,000072 |
+
+Sai bao nhiêu cũng tính ra được. Vế trái của phương trình là hiệu của hai bình phương, nên tách được thành $(x-y\sqrt d)(x+y\sqrt d)=1$. Chia cho $y$ và cho dấu ngoặc thứ hai:
+
+$$\frac xy-\sqrt d=\frac1{y\,(x+y\sqrt d)}$$
+
+Khi $x$ và $y$ lớn, vế phải rất bé. Một bác thợ mộc cần đường chéo mà không có máy tính thì cứ dùng $99/70$ là đủ cho cả đời. Mỗi nghiệm của phương trình Pell là một phân số nằm sát căn, sát hơn hẳn phần lớn các phân số cùng cỡ.
+
+![Hình 3. Mỗi điểm lưới là một cặp số. Trên đường xiên thì độ lệch bằng 0, và không có điểm lưới nào nằm ở đó ngoài điểm góc. Các điểm xanh có độ lệch 1, các điểm xám có độ lệch −1.](figs/03-vi.svg)
+
+## Bốn mươi lần thử với số sáu mươi mốt
+
+Giờ đến bản di chúc thật. Không cần đoán hai số cùng lúc. Cứ chọn $y$, tính $61\,y^2$, rồi tìm số chính phương gần đó nhất. Nếu độ lệch bằng $1$ thì trang trại là của bạn.
+
+| Cạnh $y$ | 61 thửa gộp lại | Số chính phương gần nhất | Độ lệch |
+|---:|---:|---:|---:|
+| 1 | 61 | 64 | +3 |
+| 2 | 244 | 256 | +12 |
+| 3 | 549 | 529 | −20 |
+| 4 | 976 | 961 | −15 |
+| 5 | 1525 | 1521 | −4 |
+
+Ba người cháu đọc to các số chính phương, Alice ghi, còn Oliver đi tìm quy luật. Đến bữa trưa họ đã tới $y=40$.
+
+![Hình 4. Độ lệch của số 61 khi cạnh chạy từ 1 đến 40, chỉ vẽ những độ lệch từ −20 đến 20. Các cạnh còn lại lệch nhiều hơn. Đường màu cam là chỗ của độ lệch 1, và không có điểm nào nằm trên đó.](figs/04-vi.svg)
+
+Các độ lệch nhảy lung tung như đậu trên mặt trống. Có ba lần chúng đến gần. Cạnh $1$ lệch $3$, cạnh $5$ lệch $-4$, cạnh $21$ lệch $-5$. Đường màu cam vẫn trống. Đến chiều họ đã thử một nghìn cạnh mà đường ấy vẫn trống. Như thế có phải là không có thửa ruộng nào không? Không phải. Một nghìn lần thử trượt chẳng nói được gì về lần kế tiếp. Nếu có đáp số thì đáp số còn ở xa hơn. Nếu không có thì ta phải đưa ra một lý do, chứ không phải một danh sách.
+
+## Đừng hỏi hàng xóm
+
+Oliver chán con đường ấy rồi. Cậu nhìn sang hai số đứng cạnh sáu mươi mốt, và cả hai đầu hàng ngay. Với sáu mươi thửa, đáp số là $(31;\ 4)$, vì $961=960+1$. Với sáu mươi hai thửa, đáp số là $(63;\ 8)$, vì $3969=3968+1$. Số sáu mươi mốt nằm chính giữa, cậu bảo, vậy đáp số của nó cũng phải nằm chính giữa, khoảng $(47;\ 6)$. Cậu đem phần lê của mình ra cược.
+
+Ý ấy không dở, nhưng cậu mất sạch lê. Bình phương của $47$ là $2209$, còn sáu mươi mốt thửa cạnh $6$ gộp lại được $2196$. Thừa tới mười ba mét vuông.
+
+Alice vẽ đáp số nhỏ nhất của mấy số đầu tiên, để xem trong họ này hàng xóm cư xử với nhau ra sao.
+
+![Hình 5. Cạnh y nhỏ nhất dùng được, với d từ 2 đến 15. Cột của số 13 phải cao tới 180, xuyên qua mép trên của trang giấy.](figs/05-vi.svg)
+
+Mười hai chỉ cần $y=2$, mười bốn chỉ cần $y=4$. Đứng giữa là mười ba, và đáp số nhỏ nhất của nó là $(649;\ 180)$. Mới bước sang phải một bước mà đã vọt lên một trăm tám mươi. Vậy nhìn $d$ lớn hay nhỏ thì hầu như không biết được gì. Điều quyết định là $\sqrt d$ nằm ở đâu giữa các phân số, và $\sqrt{13}$ nằm ở một chỗ mà các phân số nhỏ không đến gần được.
+
+Dưới gốc lê, không ai biết cột của số sáu mươi mốt cao bao nhiêu. Biết đâu nó không có ngọn. Có phải $d$ nào không là số chính phương thì cũng có đáp số không? Câu hỏi ấy nghiêm túc lắm, và hai truyện nữa ta sẽ thấy vì sao câu trả lời là có.
+
+## Con đường đã đi
+
+![Hình 6. Từ bản di chúc đến câu hỏi còn bỏ ngỏ.](figs/06-vi.svg)
+
+Bà công chứng viên lên dây đồng hồ báo thức, vì sáng mai bà sẽ trở lại. Bản di chúc còn nằm trên ghế vắt sữa, và ai đó đã lấy phấn viết xuống phía dưới:
+
+::: {.verse}
+**Bản di chúc, đọc lần thứ ba**
+
+| Nếu d là số chính phương,
+| Thì xin về nghỉ, hết đường đi quanh.
+| Nếu không, chẳng thể khít thành,
+| Chỉ mong lệch một là lành lắm thay.
+| Chia x cho y, thử ngay:
+| Phân số nằm sát căn này chẳng xa.
+| Chọn y, tính nhẩm trong nhà,
+| Thêm vào một mét xem ra vuông không.
+| Chớ sang hàng xóm mà trông:
+| Mười hai cần hai là xong tức thì.
+| Mười ba đứng sát, lạ kỳ,
+| Một trăm tám chục, lê thì chào thua!
 :::
 
-"Trang trại của tôi, phẩy," bà công chứng viên đọc, "cùng với quả đồi, phẩy, kho thóc, phẩy, và cây lê, phẩy, thuộc về người nào tìm được một thửa ruộng vuông lớn hơn sáu mươi mốt thửa ruộng vuông bằng nhau gộp lại đúng một mét vuông. Chấm."
-
-Bà nhỏ người, nên bà đứng trên một cái két gỗ. Bà cầm một chiếc ô xanh lá cây, dù trời không mưa. Bà che ô cho tờ di chúc.
-
-"Mọi cạnh đều là số mét nguyên. Chấm. Xuống dòng." Bà lật tờ giấy. "Còn trang hai. Trang hai niêm phong bằng sáp, trưa thứ Bảy tôi mới mở. Từ giờ đến lúc ấy, di chúc còn hiệu lực." Trên két, cạnh chân bà, là một chiếc đồng hồ báo thức đã vặn sẵn mười hai giờ. Nó kêu tích tắc như người đang sốt ruột gõ ngón tay xuống bàn.
-
-Đây là lần thứ tư bà đọc. Hễ có người mới bước qua cổng thì bà lại phải đọc từ đầu. Luật thế, bà nói, phẩy, mà luật thì không phải do bà đặt ra.
-
-"Cháu xin chia buồn về ông cụ ạ," Alice nói.
-
-Bây giờ bà công chứng viên mới nhìn cô, và chiếc ô hạ xuống một chút. "Ừ," bà nói. "Cảm ơn cháu. Ông ấy chậm lắm, và tôi quý ông ấy. Cháu mang tờ giấy vẽ đến chứ? Ông ấy đặt thợ làm bánh răng một thửa ruộng, mà ruộng thì chưa bao giờ giao. Vậy đơn hàng vẫn còn đó, và ai cầm tờ giấy ấy thì được quyền tìm cùng. Các cháu có muốn không?"
-
-Alice ngẩng lên. Sau kho thóc có một cây lê già, và trên cây, giữa đám lá, treo một quả chuông to bằng cái xô. Đó là quả thứ tám. Thứ Tư vừa rồi nó đã kêu, và phải đến ngày 64 nó mới kêu lại.
-
-"Quả chuông thì về tay ai ạ?" cô hỏi.
-
-"Về tay người được cây lê."
-
-![Hình 1. Bà công chứng viên đọc di chúc. Quả chuông thứ tám treo trên cây lê, còn ngoài đồng ba người họ hàng đang đo đất.](figs/1-will.svg)
-
-## Ba cách đo
-
-Ngoài đồng đã có ba người đang làm. Họ là em họ của ông lão, và họ không ai nhìn ai.
-
-Ông cả có bộ ria vuốt sáp và một sợi dây xích dài hai mươi mét. Ông quăng dây, kéo căng, hô to một con số rồi tự mình ghi lấy. Bà hai xắn tay áo, đẩy một cái bánh xe đo đường, cứ mỗi mét nó lại kêu một tiếng tách. Chú út đi đôi ủng quá rộng. Chú đo bằng bước chân. Có điều chú cứ gặp người mình mến là đứng lại trò chuyện, rồi lại phải đếm từ một.
-
-"Quả đồi này đẹp không ạ?" Alice hỏi ông cả, cho phải phép.
-
-"Nó là *sỏi*," ông nói. "Từ đây xuống tận con suối. Sỏi hạng nhất. Một năm rưỡi là bán hết." Ông nhìn sang cây lê. "Còn trên kia là đồng thau. Đồng thau được giá lắm."
-
-Rồi ông quăng dây. Không ai nói gì, chỉ có Euclid lùi lại một bước để khỏi bị dây quất trúng.
-
-"Vậy mình phải nhanh hơn ông ấy," Alice nói.
-
-"Nhanh hơn chứ." Oliver đã tìm được một cái que và một khoảng cát phẳng trước kho thóc. "Họ đang đo ruộng của *ông cụ*. Hai mươi mét nhân hai mươi. Nhưng di chúc có nói thế đâu! Di chúc nói sáu mươi mốt thửa bằng nhau, chứ không nói mỗi thửa to bao nhiêu. Anh được quyền chọn. Việc này đâu cần đi bộ. Ngồi cũng làm được."
-
-## Cái bảng của Oliver
-
-Để cho quen tay, cậu lấy ít thửa hơn đã.
-
-"Hai," cậu nói. "Hai thửa bằng nhau, cạnh hai. Bốn với bốn là tám. Mà ba nhân ba là chín. Xem này! Thừa đúng một mét vuông. Thế là xong di chúc."
-
-"Nếu trong đó ghi là hai," Alice nói.
-
-"Ba nhé. Cạnh một. Thế là ba, mà hai nhân hai là bốn." Cậu ghi lại. "Lại thừa đúng một. Chẳng hiểu mấy người kia cần dây xích làm gì."
-
-| Số thửa bằng nhau | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|
-| Cạnh thửa nhỏ | 2 | 1 | | 4 | 2 | 3 | 1 |
-| Cạnh thửa lớn | 3 | 2 | | 9 | 5 | 8 | 3 |
-
-![Hình 2. Hai thửa bốn ô thêm một ô nữa thành hình vuông chín ô. Ba thửa một ô thêm một ô nữa thành hình vuông bốn ô.](figs/2-small.svg)
-
-"Có một chỗ trống kìa," Alice nói.
-
-"Anh sắp làm đây." Lúc đầu cậu bỏ qua số bốn vì tưởng nó dễ nhất. Giờ cậu thử cạnh nhỏ là một, là hai, là ba, thử đến mười, và chỗ trống vẫn trống. "Bốn thửa cạnh mười là bốn trăm," cậu nói. "Anh cần bốn trăm lẻ một. Thế mà hai mươi nhân hai mươi lại *đúng* bốn trăm. Cứ như nó cố tình trêu mình ấy."
-
-Alice nhặt bốn hòn đá dẹt vuông vắn ở lề đường và đặt chúng thành một hình vuông. Rồi cô đẩy chúng sát vào nhau cho đến khi không còn khe hở.
-
-Bạn đã thấy chỗ trống trong bảng. Còn những số thửa nào nữa mà bạn sẽ không buồn bắt tay vào? Bạn nghĩ một lát rồi hãy đọc tiếp.
-
-"Chúng đã là một hình vuông rồi," Alice nói. "Bốn hình vuông bằng nhau thì *lúc nào* cũng thành một hình vuông, hai nhân hai. Mà anh lại đòi một hình vuông khác chỉ hơn có một. Lấy đâu ra? Một, bốn, chín, mười sáu. Từ số này sang số kia là ba bước, rồi năm, rồi bảy. Khoảng cách cứ rộng ra mãi. Hai số chính phương không bao giờ ở sát vách nhau."
-
-"Không với một thì có đấy," giáo sư nói. Ông ngồi trên cái két thứ hai của bà công chứng viên và gọt táo.
-
-"Thế thì thửa nhỏ có cạnh bằng không. Ai lại để cả trang trại cho người ta vì cái đó hả ông?"
-
-"Cũng từng có rồi," bà công chứng viên nói.
-
-![Hình 3. Bốn hình vuông bằng nhau là một hình vuông. Còn từ số chính phương này sang số tiếp theo, khoảng cách là 3, 5, 7, 9 và cứ thế, không bao giờ là 1 nữa.](figs/3-gaps.svg)
-
-"Vậy chín cũng loại," Oliver nói. "Chín thửa là ba nhân ba. Mười sáu cũng loại. Số nào chính nó là số chính phương thì loại hết." Cậu tính nhẩm trên ngón tay. "Bốn mươi chín loại, sáu mươi tư loại. Sáu mươi mốt không phải số chính phương. Sáu mươi mốt thì được."
-
-## Hai nhà láng giềng
-
-Cậu không xông thẳng vào. Cậu rón rén đến từ bên cạnh, như Euclid rình chim.
-
-Sáu mươi thửa thì xong trước khi cậu cắn miếng bánh mì tiếp theo. "Cạnh bốn," cậu nói, miệng còn đầy bánh. "Sáu mươi nhân mười sáu là chín trăm sáu mươi. Mà ba mươi mốt nhân ba mươi mốt là chín trăm sáu mươi mốt!" Sáu mươi hai thửa thì hết nốt lát bánh. Cạnh nhỏ là tám, cạnh lớn là sáu mươi ba. Mới mười rưỡi sáng. Chú út đã sang tận nơi, bắt tay từng người một và thấy cái gì cũng thích.
-
-"Sáu mươi thì là bốn," Oliver nói, "sáu mươi hai thì là tám. Mà sáu mươi mốt nằm chính giữa. Vậy là sáu. Hoặc năm, hoặc bảy. Anh cá phần bánh pút-đinh của anh, đến hết thứ Bảy, là sáu."
-
-"Em rất sẵn lòng," Alice nói.
-
-Cậu viết lên cát. Sáu nhân sáu, nhân sáu mươi mốt, là hai nghìn một trăm chín mươi sáu. Thêm một. Cậu tìm một số mà nhân với chính nó thì ra 2.197, và mặt cậu mỗi lúc một rạng rỡ.
-
-"Mười ba," cậu nói. "Mười ba, mười ba, mười ba! Ra rồi, xem này, vừa khít. Mười ba nhân mười ba nhân..." Cậu dừng lại.
-
-"Đấy là ba số mười ba," Alice nói.
-
-"Ừ."
-
-"Thế thì nó không phải thửa ruộng. Nó là cái hộp."
-
-Họ ngắm nó một lúc. Cái hộp ấy rất đẹp. Bốn mươi sáu nhân bốn mươi sáu thì bé quá, bốn mươi bảy nhân bốn mươi bảy thì to quá, và ở giữa chẳng có gì.
-
-"Em thích vị va-ni nhất," Alice nói.
-
-## Đến bốn mươi
-
-Họ thử năm, rồi thử bảy. Họ thử tám, nhỡ đâu sáu mươi mốt lại giống nhà láng giềng lớn hơn. Rồi họ cứ lần lượt mà làm.
-
-Alice giữ danh sách, và cô chỉ ghi mỗi lần lệch bao nhiêu. Cạnh một thì thừa ba mét vuông, vì tám nhân tám là sáu mươi tư. Thế cũng chưa đến nỗi nào. Cạnh năm thì thiếu bốn. Cạnh hai mươi mốt thì thiếu năm. Còn lại đều tệ hơn. Thừa đúng một mét vuông thì không thấy, mà cũng chẳng có vẻ gì là nó đang đến.
-
-![Hình 4. Các cạnh nhỏ từ 1 đến 40, và mỗi cạnh lệch bao nhiêu. Chỉ vẽ những cạnh lệch chưa đến mười. Không có gì nằm trên đường gạch đứt.](figs/4-misses.svg)
-
-"Nó chẳng có *lý do* gì mà làm thế," Oliver nói. Lúc này đã xế chiều, và cát dính đến tận khuỷu tay cậu. "Sáu mươi thì dễ, sáu mươi hai cũng dễ. Sao thằng ở giữa lại khác?"
-
-"Ông cụ có biết không nhỉ?" Alice hỏi. "Biết là nó khó thế này ấy."
-
-"Ông ấy từng đặt cả thợ làm bánh răng làm cho một thửa ruộng," bà công chứng viên nói. "Ông ấy không phải người dễ nản. Phẩy. Tuy vậy, ghi một số nhỏ hơn thì cũng được mà."
-
-Ông cả đi qua, dây xích vắt trên vai. Ông nhìn bãi cát, nhìn mười ba, mười ba, mười ba. "Trẻ con," ông nói với không khí, rồi đi tiếp. Theo sau ông là cái bánh xe. Tách, tách, tách. Bà hai dừng lại và đọc cả danh sách, từ trên xuống dưới. Cả ngày hôm ấy bà là người đầu tiên đọc hết.
-
-"Tôi đi vòng quanh cả trang trại rồi," bà nói. "Nó chẳng vuông thêm tí nào." Rồi bà lại đẩy xe đi, tách, tách.
-
-::: {.play #one-metre}
-![](figs/play-still.svg)
-
-**Một mét vuông ấy.** Bạn chọn có bao nhiêu thửa bằng nhau, rồi kéo dài cạnh của chúng. Cái mốc cho biết tổng lệch bao nhiêu so với một hình vuông. Bạn có đưa được nó đến lá cờ không? Bạn bắt đầu với 7. Rồi thử 13, xem mình chịu được bao lâu. Trên giấy: lấy cạnh nhỏ nhân với chính nó, nhân với số thửa, rồi tìm số chính phương gần nhất.
-:::
+Có một điều theo Alice về tận nhà. Với hai thửa ruộng, trong sổ cô có ba đáp số, $(3;\ 2)$, $(17;\ 12)$ và $(99;\ 70)$, mà cô chỉ đo mỗi cặp đầu tiên. Hai cặp kia tự hiện ra khi cô nghịch với nó. Chẳng lẽ một đáp số lại sinh được đáp số khác?
 
 ## Bí mật toán học
 
-Giả sử có $d$ thửa bằng nhau với cạnh $y$, và thửa lớn có cạnh $x$. Khi ấy di chúc đòi
+> **Phương trình Pell.** Cho $d$ là một số nguyên dương không phải số chính phương. Ta tìm các số nguyên $x$ và $y$ sao cho $x^2-d\,y^2=1$.
+>
+> Các nghiệm $(1;\ 0)$ và $(-1;\ 0)$ gọi là nghiệm **tầm thường**.
+>
+> **Nếu $d=c^2$ là số chính phương** thì phương trình chỉ có nghiệm tầm thường.
+>
+> **Nếu $x,y>0$ là một nghiệm** thì $0<\dfrac xy-\sqrt d=\dfrac1{y\,(x+y\sqrt d)}<\dfrac1{2\sqrt d\;y^2}$.
 
-$$x^2-dy^2=1$$
+Cách đọc các ký hiệu: $d$ đã cho, còn $x$ và $y$ là ẩn. Chuỗi ở dòng cuối nói rằng phân số $x/y$ lớn hơn căn một chút, và phần hơn ấy nhỏ hơn $1$ chia cho $2\sqrt d\;y^2$. Bước cuối đúng vì $x$ lớn hơn $y\sqrt d$, nên $x+y\sqrt d$ lớn hơn $2y\sqrt d$. Trong phương trình, $x$ và $y$ cũng có thể âm, nhưng bình phương lên thì không còn dấu nữa, nên chỉ cần biết các nghiệm dương.
 
-với các số nguyên. Đây là **phương trình Pell**. Với $d$ nào nó cũng có nghiệm $x=1$, $y=0$, và nghiệm ấy thì chẳng ai cần. Ta tìm nghiệm có $y\ge1$.
+## Sổ tay của Alice
 
-**Nếu $d$ là số chính phương thì không có nghiệm nào.** Đặt $d=n^2$. Khi ấy $dy^2=(ny)^2$ chính nó cũng là số chính phương, và
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Phương trình Pell | Một thửa lớn, $d$ thửa nhỏ, thừa một viên gạch | Tìm những hình vuông gần khít nhau |
+| $d$ không được là số chính phương | Viên gạch bị vác đi quanh hình vuông | Biết khi nào không có gì để tìm |
+| Độ lệch | Một số không bao giờ bằng 0 | Nói một cặp số gần đúng đến đâu |
+| Phân số sát căn | Những điểm men theo đường xiên | Tính với $\sqrt d$ bằng số nguyên |
+| Đáp số nhỏ nhất | Cột xuyên qua mép giấy | Đừng nhìn hàng xóm mà đoán $d$ |
 
-$$1=x^2-(ny)^2=(x-ny)(x+ny).$$
+## Thử nghĩ xem
 
-Hai số nguyên có tích bằng 1 thì cùng bằng 1 hoặc cùng bằng $-1$. Vậy chúng bằng nhau, suy ra $ny=0$ và $y=0$. Đó là lý lẽ của Alice, viết bằng chữ.
+1. Một ông chủ trại khác để lại mười sáu thửa ruộng bằng nhau và cùng một bản di chúc. Ba người cháu sẽ tìm được gì?
+2. Với $99$ thửa ruộng thì chẳng ai phải đi tìm. Vì sao?
+3. Oliver kéo mọi cạnh trong đáp số $(3;\ 2)$ dài gấp mười lần. $(30;\ 20)$ có còn là đáp số cho hai thửa ruộng không?
 
-Nếu $d$ không phải số chính phương thì ta thấy một điều khác. Ta chia cho $x+y\sqrt d$, rồi chia cho $y$:
-
-$$\frac xy-\sqrt d=\frac1{y\,(x+y\sqrt d)}.$$
-
-Vế phải là một số nhỏ. Vậy **một thửa ruộng tốt gần như là một căn bậc hai.** Với 60 ta có $31/4=7{,}75$, còn $\sqrt{60}=7{,}746$ sau khi làm tròn. Nếu có người biết tìm những phân số nằm sát một căn bậc hai, thì có khi người ấy cũng biết tìm ruộng. Trong túi Alice có một tờ giấy dính dáng đến chuyện này, nhưng hôm nay mới là thứ Hai.
-
-Độ lớn của $d$ không cho biết gì về độ lớn của đáp số. Với 60, cạnh nhỏ chỉ cần là 4, với 62 là 8. Với 13 đã phải là 180. Với 61, nó lớn hơn mọi con số mà hôm nay có người viết lên cát.
-
-## Thử tại nhà: thêm một đồng xu
-
-Bạn cần giấy kẻ ô và vài đồng xu. Bạn vẽ năm hình vuông cạnh 4. Tất cả là bao nhiêu ô? Giờ bạn vẽ một hình vuông mỗi cạnh 9 ô. Cắt năm hình vuông kia ra và lát kín nó. Còn trống đúng một ô, và bạn đặt đồng xu vào đó. Rồi bạn nhờ ai đó làm y như vậy với bốn hình vuông, và khi nói lý do cho người ấy thì bạn nhẹ nhàng thôi nhé.
-
-## Câu đố
-
-1. Tìm thửa lớn cho 8, 15, 24 và 35 thửa bằng nhau có cạnh một mét. Tiếp theo là bao nhiêu thửa?
-2. Mười thửa bằng nhau. Cạnh nhỏ bé hơn mười. Hai cạnh là bao nhiêu?
-3. Có hai số chính phương liền nhau cách nhau đúng 61. Đó là hai số nào?
-
-::: answers
-**1.** Các cạnh là 3, 4, 5 và 6. Sau 35 là 48, với cạnh 7. Nếu số thửa kém một số chính phương đúng một thì cạnh nhỏ bằng một là đủ. **2.** Cạnh nhỏ 6, cạnh lớn 19, vì $10\cdot36+1=361$. **3.** $30^2=900$ và $31^2=961$. Khoảng cách ngay sau $n^2$ là $2n+1$. Điều này chẳng giúp gì cho tờ di chúc, nhưng Oliver đã vui được mười lăm phút.
+::: {.answers}
+**Lời giải.** 1. Chỉ được nghiệm tầm thường. Mười sáu hình vuông bằng nhau ghép thành một hình vuông có cạnh gấp bốn, mà không số chính phương nào lớn hơn một số chính phương khác đúng $1$, trừ $1$ và $0$. 2. Vì $99$ là $100-1$. Lấy các thửa nhỏ cạnh $1$: gộp lại được $99$ mét vuông, thêm một nữa là $10^2$. Với mọi $d=c^2-1$, trong đó $c$ ít nhất bằng $2$, đáp số nhỏ nhất là $(c;\ 1)$. 3. Không. Độ lệch được tính bằng các bình phương nên lớn lên một trăm lần: $900-800=100$. Một mét vuông thì không lớn theo các cạnh. Bởi thế bản di chúc nói về số nguyên, không phải về hình dạng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Công chứng viên không đọc cả dấu phẩy. Hoặc có khi cũng có một người như thế, ở đâu đó. Và không ai đo ruộng đúng đến mức chắc chắn được từng mét vuông, dùng dây xích cũng không, đi ủng quá rộng lại càng không. Trong chương này, những mét đất chính xác như những con số.
+**Người chẳng liên quan gì.** John Pell là nhà toán học Anh sống ở thế kỷ 17, và phương trình mang tên ông là do nhầm lẫn. Leonhard Euler tưởng rằng một cách giải là của Pell, trong khi cách ấy do một người Anh khác tìm ra, William Brouncker. Nhà toán học Hendrik Lenstra viết rằng những cố gắng đổi tên phương trình "đều đã thất bại". Dù vậy, trong một cuốn sách đại số của Johann Rahn mà Pell có giúp viết, phương trình này có xuất hiện, nên có lẽ Euler cũng không nhầm hẳn. Cái tên cứ thế ở lại, như viên gạch chưa ai tìm được chỗ đặt.
 
-## Trên bến tàu
+*Nguồn: H. W. Lenstra, "Solving the Pell equation", trong Algorithmic Number Theory, MSRI Publications 44, 2008; MacTutor, "Pell's equation" và "John Pell".*
 
-Trong lúc chờ trời tối, Alice nhảy lò cò trên những hòn đá phẳng trước kho thóc. Đầu tiên là ba bước, rồi năm, rồi bảy, và cô vừa nhảy vừa hát một câu cho khỏi đếm nhầm.
+**Số sáu mươi mốt không phải tình cờ.** Năm 1657, Pierre de Fermat, sống ở miền nam nước Pháp, gửi lời thách đố tới các nhà toán học ở Anh và ở các nước khác. Một trong những ví dụ của ông chính là phương trình Pell với $61$. Ông viết rằng ông chờ lời giải, và nếu nước Anh cùng những miền khác của xứ Gaule không giải được thì xứ Gaule vùng Narbonne sẽ giải. Xứ Gaule vùng Narbonne chính là quê ông. Nếu là số $60$, đáp số $(31;\ 4)$ đã nằm trên bàn trước bữa trưa. Ông lại chọn số bên cạnh.
 
-::: verse
-| Một lên bốn, bước ba thôi,
-| năm, rồi bảy, chín, cứ đòi thêm hai.
-| Vuông càng lớn, cách càng dài,
-| gõ tường sát vách chẳng ai là vuông.
-:::
-
-Sáu giờ, hai quả chuông kêu, một quả ở xa và một quả ở gần. Chúng ở trên quả đồi thứ nhất và quả đồi thứ năm. Alice ghi lại giờ. Trên cây lê, quả chuông thứ tám im phăng phắc, và có con chim sáo đậu trên đó.
-
-"Còn năm ngày," bà công chứng viên nói. Bà lên dây đồng hồ báo thức rồi đặt nó xuống dưới ô.
-
-Mặt trời đã thấp. Nắng chiếu xiên dọc tường kho thóc, và bỗng nhiên người ta thấy rõ từng cái đinh trên cánh cửa cũ, từng vết xước. Và thấy cả việc có người đã viết lên đó.
-
-Đó là phấn, đã nhạt lắm. Chắc nó ở đấy nhiều năm rồi.
-
-"Hai," Oliver đọc. "Ba và hai. Mười bảy và mười hai. Chín mươi chín và bảy mươi." Cậu lại gần hơn. "Bảng của anh đây mà! Hai thửa, ba và hai. Nhưng làm sao ông cụ ra được mười bảy?"
-
-Có nhiều hàng lắm. Dưới cùng, gần như khuất sau bụi tầm ma, là hàng cuối, và nó bắt đầu bằng số 61.
-
-Phần còn lại của hàng ấy không có. Ai đó đã xóa đi, mà không phải bằng tay áo. Chỗ ấy gỗ trắng ra và nhẵn như mặt đĩa.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Tên của nhầm người**
-
-Nhà toán học Anh John Pell (1611 đến 1685) "không dính dáng gì đến phương trình này", nhà toán học Hendrik Lenstra viết. Cái tên ấy do Leonhard Euler đặt, trong một bài viết năm 1732 và 1733. Người ta thường cho rằng ông nhầm Pell với William Brouncker, người đã tìm ra một cách giải. Ở Ấn Độ, người ta đã nghiên cứu phương trình này từ một nghìn năm trước Pell. Nhiều tác giả đã thử đặt cho nó một cái tên hợp hơn. Lenstra bảo những cố gắng ấy "lúc nào cũng hóa ra vô ích".
-
-*Nguồn: H. W. Lenstra, bài về cách giải phương trình Pell, trong tuyển tập số 44 của viện MSRI (2008); J. Miller, trang về những lần dùng đầu tiên của các từ trong toán học, MacTutor; MacTutor, trang "Phương trình Pell".*
-:::
-
-::: card
-**Lời của chính họ · Lời thách đấu từ miền Nam nước Pháp**
-
-Năm 1657, Pierre de Fermat gửi một lời thách đấu đến các nhà toán học châu Âu. Họ phải giải phương trình này bằng số nguyên, và một trong những ví dụ của ông là số 61. Ông viết: "Chúng tôi chờ những lời giải ấy, và nếu nước Anh, xứ Gallia Bỉ hay xứ Gallia Celt không đưa ra được, thì xứ Gallia Narbonne sẽ đưa ra." Đó là tên gọi thời La Mã của những vùng đất thuộc nước Pháp và quanh nước Pháp. Gallia Narbonne là vùng quanh Toulouse, và Fermat sống ở chính nơi ấy. Vậy là ông chẳng nghi ngờ chút nào xem ai sẽ thắng.
-
-*Nguồn: MacTutor History of Mathematics, trang "Phương trình Pell".*
-:::
-
-::: links
-**Truyện sau:** 8.2, *Hai thửa ruộng sinh ra thửa thứ ba*, nơi Oliver nhân chéo hai hàng trên cửa kho và một hàng thứ ba rơi ra.
-
-**Quay lại:** T1 7.5, *Hoa văn trong những căn bậc hai*, để xem lại đơn đặt hàng của ông lão, và T1 6.1, *Xe gạch không chịu nằm yên*, để xem lại những hình vuông bằng gạch.
-
-**Bưu thiếp từ ga S15** (Đa thức và phương trình bậc hai): *"Alice thân mến, $x^2-1$ lúc nào cũng là $(x-1)(x+1)$. Dấu ngoặc chúng tôi bán theo đôi. Nếu thửa ruộng của bạn không ra, bạn kiểm tra xem có đủ cả hai chưa. Edmund & Sons, chi nhánh Dấu Ngoặc."*
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Oliver thân mến, thử đến bốn mươi chưa phải là chứng minh. Nhưng thế đã hơn phần lớn mọi người bốn mươi lần thử. Edmund & Sons, chi nhánh Vì Sao."*
-
-**Trong Math3 Handbook:** T1, mục 8.1, định nghĩa `def:pell-equation`.
-:::
+*Nguồn: MacTutor, "Pell's equation".*
