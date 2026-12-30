@@ -23,6 +23,10 @@ Alice packed the forty largest heights, because she thought that large numbers a
 
 Professor Abel packed no field at all. He held the map at arm's length, took off his spectacles and looked at it until it was properly blurred. Now there were four large blocks, high, low, low, high. He wrote this down in $34$ numbers, and six places were left over.
 
+"Four blocks are four numbers," said Oliver.
+
+"If somebody has tidied the valley into blocks for you, and everybody knows it," said the professor. His own way asks for no order at all. It works for any table, and that costs a little more.
+
 To compare the three bags, take for each field how far the packed map misses the true height, where an empty field counts as $0$. Square all the misses, take their average, and then the root. This is the professor's measure from the fair, shared out among the fields. We call it the typical miss.
 
 | Who | What is in the bag | Numbers | Typical miss |
@@ -31,11 +35,11 @@ To compare the three bags, take for each field how far the packed map misses the
 | Alice | the forty largest | 40, and no places | 5.60 m |
 | Professor Abel | the blurred map | 34 | 4.58 m |
 
-![Figure 2. The three packed maps. White fields are empty.](figs/02-en.svg)
+![Figure 2. The three packed maps. Fields with a stroke are empty.](figs/02-en.svg)
 
 ## A piece instead of a page
 
-How does one write down a blurred map? One does not choose fields. One takes the valley apart into pieces of which each covers the whole valley, as we took a machine apart into players.
+How does one write down any blurred map? One does not choose fields. One takes the valley apart into pieces of which each covers the whole valley, as we took a machine apart into players.
 
 A piece is a strip of eight numbers along the left edge, a strip of eight numbers along the top, and one weight. The height in a field is the weight times the number at its left times the number above it. In the first piece all the numbers on the strips are $1$ and the weight is $20$. So it says that the whole valley is $20$ metres high. As a map this is poor, but it treats everybody alike.
 
@@ -43,7 +47,9 @@ The second piece has the weight $10$, and each of its strips is four times $1$ a
 
 ![Figure 3. The second piece. Each field is 10 times the number at its left times the number above it.](figs/03-en.svg)
 
-The professor had not invented these strips. A table of heights can also be read as a machine, which takes in eight numbers and gives eight. So it has its two crosses, and the strips are the arms of the crosses. An arm has the length $1$, but a strip of eight ones has the length $\sqrt8$. If you shorten both strips to the length $1$, you must make the weight $8$ times as large to get the same heights, and then it is the singular value.
+The professor had not invented these strips. A table of heights can also be read as a machine, which takes in eight numbers and gives eight. So it has its two crosses, and the strips are the arms of the crosses. The test is the dot product of chapter 10, which must be $0$ for a right angle. The first strip with the second gives four times $1$ and four times $-1$, together $0$, and with every other pair of the five the plus and the minus cancel as well.
+
+An arm has the length $1$, but a strip of eight numbers $1$ or $-1$ has the length $\sqrt8$. If you shorten both strips of a piece to the length $1$, you divide by $\sqrt8$ twice. To get the same heights, the weight must become $\sqrt8\cdot\sqrt8=8$ times as large, and then it is the singular value.
 
 | Piece | Weight on the map | Singular value | What it adds to a field |
 |---|---|---|---|
@@ -73,11 +79,11 @@ Two pieces fit into the bag. Four pieces already cost more than the $64$ heights
 
 To find the typical miss we went through all $64$ fields. That was unnecessary. What is missing from the small map is exactly what stayed at home, the pieces three, four and five. Together they are a table too, and we know its crosses and its pulls already, $32$, $16$ and $8$.
 
-So we can read off both measures from the fair. The operator norm of the error is the longest pull that is left, $32$, which is simply the next singular value. No field misses by more than that. The Frobenius norm is the root of the sum of the squares:
+So we can read off both measures from the fair. The operator norm of the error is the longest pull that is left, $32$, which is simply the next singular value. No single field can miss by more than that, and here the worst one misses by $7$. The Frobenius norm is the root of the sum of the squares:
 
 $$\sqrt{32^2+16^2+8^2}=\sqrt{1344}\approx36.66$$
 
-Shared out among the $64$ fields, which means divided by the root of $64$, this is $4.58$ again. One can also ask how much came along. Of the sum of all squares it is $96$ percent.
+Shared out among the $64$ fields, which means divided by the root of $64$, this is $4.58$ again. One can also ask how much came along. The squares of all five singular values add up to $33\,344$, and the first two of them to $32\,000$. That is $96$ percent.
 
 ![Figure 5. The five singular values. The orange ones are in the bag, and the grey ones are the error.](figs/05-en.svg)
 
@@ -85,11 +91,11 @@ Shared out among the $64$ fields, which means divided by the root of $64$, this 
 
 Oliver was sure that a clever person could find two better strips for the left and two better ones for the top. He looked for them until his supper was cold. It cannot be done, and one can see why.
 
-Begin with a map of one piece, and let anybody choose its strips. As a machine it has only one ear. Of an arrow that comes in it measures one number, how far the arrow goes along the upper strip, and everything else depends on this. Now take the two strongest arms of the true valley, those that are pulled by $160$ and by $80$, and look at all the arrows in the flat sheet that these two span. A sheet has two directions. For one ear that is too much, so there is an arrow in the sheet for which it hears $0$, and the map answers $0$. But the valley pulls every arrow of this sheet at least $80$ times, because $80$ is the weaker of the two arms. For this arrow the map is wrong by at least $80$.
+Begin with a map of one piece, and let anybody choose its strips. As a machine this is a band with a single player, as in 13.3, and he has one ear. Of an arrow that comes in he measures one number, how far it goes along the upper strip, and everything else depends on this. Now take the two strongest arms of the true valley, those that become $160$ and $80$ times as long, and look at all the arrows in the flat sheet that these two span. A sheet has two directions. For one ear that is too much, so there is an arrow in the sheet for which it hears $0$, and the map answers $0$. Give this arrow the length $1$. The valley makes every arrow of the sheet at least $80$ times as long, because $80$ is the pull of the weaker arm. So the valley answers with an arrow of length $80$ or more, the map answers $0$, and the error of the map has an operator norm of at least $80$.
 
-![Figure 6. A map of one piece answers 0 on the dashed line, whichever strips one chooses. The valley pulls the arrow on this line at least 80 times.](figs/06-en.svg)
+![Figure 6. A map of one piece answers 0 on the dashed line, whichever strips one chooses. The valley makes the arrow on this line at least 80 times as long.](figs/06-en.svg)
 
-With two pieces there are two ears, and one takes the three strongest arms. Three directions are too many for two ears. Again there is an arrow with the answer $0$, and the valley pulls it at least $32$ times. So no map of two pieces has an error smaller than $32$, and the professor's has exactly $32$.
+With two pieces there are two ears, and one takes the three strongest arms. Three directions are too many for two ears. Again there is an arrow with the answer $0$, and the valley makes it at least $32$ times as long. So no map of two pieces has an error smaller than $32$, and the professor's has exactly $32$.
 
 By the other measure, the sum of the squares, his map also beats all maps of at most two pieces. For that one needs a second argument, which is longer, and it is not in this tale. And notice who is taking part in the contest: maps that are put together from at most two pieces. About somebody who packs forty numbers in quite another way, the proof says nothing.
 
@@ -125,15 +131,15 @@ The true heights there are $9$, $7$, $11$ and $13$.
 |
 | He had the hills, he had the plain,
 |     He had them neat and small.
-| The pond was left out of the train
+| The pond had missed the morning train
 |     And got him after all.
 :::
 
 In this field the map was wrong by $3$ metres. That is less than the typical miss, and no promise had been broken. But a sum of squares counts metres, and it has never heard of water. To the map all misses of $3$ metres are equal. To the professor one of them came up to the hip.
 
-So a small piece need not be unimportant. It is only small. If you want to know where the hills are, two pieces are enough. If you want to walk at night, take a list of the ponds with you. Nobody can say which pieces may stay at home before he knows what the map is for.
+So a small piece need not be unimportant. If you want to know where the hills are, two pieces are enough. If you want to walk at night, take a list of the ponds with you. Nobody can say which pieces may stay at home before he knows what the map is for.
 
-The talk was given in borrowed trousers. Its subject was accuracy.
+The professor gave his talk in borrowed trousers. Its subject was accuracy.
 
 ## The road so far
 
@@ -141,7 +147,7 @@ The talk was given in borrowed trousers. Its subject was accuracy.
 
 On Sunday the bag stood open to dry, and Euclid lay in it. He filled it completely, although nobody had chosen him for his weight.
 
-Alice wrote in her notebook what she had wanted to know. One may leave out as much as the question allows, and the first singular value that stays at home says how wrong one will be at most. But she did not quite trust the valley. It had been put in order by a gardener, so that five pieces were enough for everything. In the world outside, nobody puts the numbers in order first. Does it work for a real photograph?
+Alice wrote in her notebook what she had wanted to know. One may leave out as much as the question allows, and before one packs, one can read the error from the singular values that stay at home. The first of them is the longest pull of the error, and the root of all their squares is the measure of the professor. But she did not quite trust the valley. It had been put in order by a gardener, so that five pieces were enough for everything. In the world outside, nobody puts the numbers in order first. Does it work for a real photograph?
 
 ## The mathematical secret
 

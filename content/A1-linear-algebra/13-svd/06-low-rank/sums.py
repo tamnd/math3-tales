@@ -48,7 +48,7 @@ if __name__ == '__main__':
     assert bill == [(17, 17, 11), (34, 7, 4.58), (51, 3, 2.24), (68, 1, 1), (85, 0, 0)]
     # the error without looking
     assert 32 * 32 + 16 * 16 + 8 * 8 == 1344 and round(sqrt(1344), 2) == 36.66 and isclose(sqrt(1344) / 8, typical(first(2)))
-    assert sum(w * w for w in WEIGHTS) == 521 and round(100 * 500 / 521) == 96
+    assert sum(v * v for v in SIGMA) == 33344 and 160 * 160 + 80 * 80 == 32000 and round(100 * 32000 / 33344) == 96
     # each arrow in the sheet of the two best arms is pulled at least 80
     assert min(hypot(160 * cos(i * pi / 180), 80 * sin(i * pi / 180)) for i in range(360)) >= 80
     assert [round(100 * share(s, 2)) for s in (FAST, SLOW, EQUAL)] == [96, 55, 40]

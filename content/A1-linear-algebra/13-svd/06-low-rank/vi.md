@@ -5,7 +5,7 @@ form: 2
 
 Thung lũng Ngăn Nắp do một ông thợ vườn xếp đặt, và ông này không chịu nổi con số nào chỉ xuất hiện có một lần.
 
-Ông chia thung lũng thành tám hàng, mỗi hàng tám thửa ruộng, rồi đắp hoặc đào cho mỗi thửa có một độ cao tròn mét, tính từ sàn hầm nhà máy xay. Khi ông làm xong, độ cao nào đã có mặt thì có mặt đúng tám lần, và nghe nói ông mất trong niềm mãn nguyện. Ông chỉ quên mỗi nước. Mặt nước cao hơn sàn hầm $8$ mét, thửa nào thấp hơn thế thì nước tràn vào. Cho nên thung lũng Ngăn Nắp có tám cái ao, cái nào cũng sâu một mét.
+Ông chia thung lũng thành tám hàng, mỗi hàng tám thửa ruộng, rồi đắp hoặc đào cho độ cao mỗi thửa chẵn mét, tính từ sàn hầm nhà máy xay. Khi ông làm xong, độ cao nào đã có mặt thì có mặt đúng tám lần, và nghe nói lúc nhắm mắt ông mãn nguyện lắm. Ông chỉ quên mỗi nước. Mặt nước cao hơn sàn hầm $8$ mét, thửa nào thấp hơn thế thì nước tràn vào. Cho nên thung lũng Ngăn Nắp có tám cái ao, cái nào cũng sâu một mét.
 
 ![Hình 1. Độ cao của thung lũng Ngăn Nắp, tính bằng mét. Các thửa màu xanh cao 7 mét và nằm dưới nước.](figs/01-vi.svg)
 
@@ -23,6 +23,10 @@ Alice thì xếp bốn mươi độ cao lớn nhất, vì cô cho rằng số l�
 
 Giáo sư Abel không chọn thửa ruộng nào cả. Ông giơ bản đồ ra xa hết tầm tay, bỏ kính, rồi nhìn cho đến khi mọi thứ nhòe đi vừa đủ. Lúc này chỉ còn bốn khối lớn: cao, thấp, thấp, cao. Ông ghi lại điều ấy bằng $34$ con số, trong túi còn thừa sáu chỗ.
 
+"Bốn khối thì bốn số là đủ chứ ạ," Oliver nói.
+
+"Đủ, nếu đã có người xếp thung lũng thành khối sẵn cho cậu, và ai cũng biết thế," giáo sư đáp. Cách của ông thì không cần ai xếp sẵn. Bảng số nào cũng dùng được, nên tốn hơn một chút.
+
 Muốn so ba cái túi, ta xem ở từng thửa bản đồ mang theo lệch độ cao thật bao nhiêu, thửa bỏ trống thì tính là $0$. Bình phương mọi độ lệch, lấy trung bình, rồi lấy căn. Đây chính là cách đo của giáo sư ở hội chợ, đem chia đều cho các thửa. Ta gọi kết quả là độ lệch điển hình.
 
 | Ai xếp | Trong túi có gì | Bao nhiêu số | Độ lệch điển hình |
@@ -31,11 +35,11 @@ Muốn so ba cái túi, ta xem ở từng thửa bản đồ mang theo lệch đ
 | Alice | bốn mươi số lớn nhất | 40, chưa kể vị trí | 5,60 m |
 | Giáo sư Abel | bản đồ nhòe | 34 | 4,58 m |
 
-![Hình 2. Ba tấm bản đồ đã xếp vào túi. Thửa màu trắng là thửa bỏ trống.](figs/02-vi.svg)
+![Hình 2. Ba tấm bản đồ đã xếp vào túi. Thửa có gạch chéo là thửa bỏ trống.](figs/02-vi.svg)
 
 ## Mỗi mảnh trải khắp thung lũng
 
-Một tấm bản đồ nhòe thì ghi lại bằng cách nào? Không phải bằng cách chọn thửa này bỏ thửa kia. Ta tách thung lũng thành nhiều mảnh chồng lên nhau, mảnh nào cũng trải khắp thung lũng, giống như hôm nọ ta tách một cỗ máy thành các nhạc công.
+Một tấm bản đồ nhòe bất kỳ thì ghi lại bằng cách nào? Không phải bằng cách chọn thửa này bỏ thửa kia. Ta tách thung lũng thành nhiều mảnh chồng lên nhau, mảnh nào cũng trải khắp thung lũng, giống như hôm nọ ta tách một cỗ máy thành các nhạc công.
 
 Một mảnh gồm một dải tám số dọc mép trái, một dải tám số dọc mép trên và một trọng số. Độ cao ở một thửa bằng trọng số nhân với số ở bên trái rồi nhân với số ở phía trên. Trong mảnh thứ nhất, mọi số trên hai dải đều là $1$ và trọng số là $20$. Nghĩa là cả thung lũng cao $20$ mét. Làm bản đồ thì như thế hơi sơ sài, nhưng được cái không thiên vị ai.
 
@@ -43,7 +47,9 @@ Mảnh thứ hai có trọng số $10$, mỗi dải gồm bốn số $1$ rồi �
 
 ![Hình 3. Mảnh thứ hai. Ở mỗi thửa, lấy 10 nhân với số bên trái rồi nhân với số phía trên.](figs/03-vi.svg)
 
-Hai dải số ấy không phải do giáo sư nghĩ ra. Một bảng độ cao cũng có thể xem là một cỗ máy, nhận vào tám số và trả ra tám số. Vì thế bảng cũng có hai chữ thập, và các dải chính là các cánh của hai chữ thập ấy. Một cánh dài $1$, còn dải gồm tám số $1$ thì dài $\sqrt8$. Muốn rút cả hai dải về độ dài $1$ mà độ cao vẫn như cũ thì phải tăng trọng số lên $8$ lần, và khi đó trọng số chính là giá trị kỳ dị.
+Hai dải số ấy không phải do giáo sư nghĩ ra. Một bảng độ cao cũng có thể xem là một cỗ máy, nhận vào tám số và trả ra tám số. Vì thế bảng cũng có hai chữ thập, và các dải chính là các cánh của hai chữ thập ấy. Thử bằng tích vô hướng như ở chương 10: vuông góc thì phải ra $0$. Dải thứ nhất với dải thứ hai cho bốn số $1$ và bốn số $-1$, cộng lại bằng $0$. Lấy hai dải nào khác trong năm mảnh, cộng và trừ cũng bù nhau như thế.
+
+Một cánh dài $1$, còn dải gồm tám số $1$ hoặc $-1$ thì dài $\sqrt8$. Rút cả hai dải của một mảnh về độ dài $1$ nghĩa là hai lần chia cho $\sqrt8$. Muốn độ cao vẫn như cũ thì trọng số phải lớn gấp $\sqrt8\cdot\sqrt8=8$, và khi đó trọng số chính là giá trị kỳ dị.
 
 | Mảnh | Trọng số trên bản đồ | Giá trị kỳ dị | Thêm vào mỗi thửa |
 |---|---|---|---|
@@ -73,11 +79,11 @@ Túi chứa được hai mảnh. Bốn mảnh thì đã tốn hơn cả $64$ đ�
 
 Để tính độ lệch điển hình, ta đã đi qua đủ $64$ thửa. Thật ra không cần. Những gì thiếu trên tấm bản đồ nhỏ chính là những gì để lại ở nhà: mảnh thứ ba, thứ tư và thứ năm. Ba mảnh ấy gộp lại cũng là một bảng số, mà chữ thập và lực kéo của bảng ấy thì ta đã biết sẵn: $32$, $16$ và $8$.
 
-Vậy cứ thế mà đọc ra hai số đo đã gặp ở hội chợ. Chuẩn toán tử của sai số là lực kéo lớn nhất còn sót lại, tức là $32$, và đó chỉ đơn giản là giá trị kỳ dị kế tiếp. Không thửa nào lệch quá con số này. Chuẩn Frobenius là căn của tổng các bình phương:
+Vậy cứ thế mà đọc ra hai số đo đã gặp ở hội chợ. Chuẩn toán tử của sai số là lực kéo lớn nhất còn sót lại, tức là $32$, và đó chỉ đơn giản là giá trị kỳ dị kế tiếp. Không thửa nào lệch quá con số này, và ở đây thửa lệch nhiều nhất chỉ lệch $7$. Chuẩn Frobenius là căn của tổng các bình phương:
 
 $$\sqrt{32^2+16^2+8^2}=\sqrt{1344}\approx36{,}66$$
 
-Đem chia đều cho $64$ thửa, nghĩa là chia cho căn của $64$, ta lại được $4{,}58$. Cũng có thể hỏi phần mang theo được là bao nhiêu. Tính theo tổng các bình phương thì được $96$ phần trăm.
+Đem chia đều cho $64$ thửa, nghĩa là chia cho căn của $64$, ta lại được $4{,}58$. Cũng có thể hỏi phần mang theo được là bao nhiêu. Bình phương cả năm giá trị kỳ dị rồi cộng lại được $33\,344$, riêng hai số đầu được $32\,000$. Vậy là $96$ phần trăm.
 
 ![Hình 5. Năm giá trị kỳ dị. Các thanh màu cam nằm trong túi, các thanh màu xám là sai số.](figs/05-vi.svg)
 
@@ -85,17 +91,17 @@ $$\sqrt{32^2+16^2+8^2}=\sqrt{1344}\approx36{,}66$$
 
 Oliver tin chắc rằng người nào thật khéo sẽ tìm được hai dải tốt hơn cho mép trái và hai dải tốt hơn cho mép trên. Cậu tìm đến lúc cơm tối nguội ngắt. Không thể tìm được đâu, và có thể hiểu vì sao.
 
-Hãy bắt đầu với bản đồ chỉ có một mảnh, dải số thì ai muốn chọn thế nào cũng được. Xem như một cỗ máy, tấm bản đồ này chỉ có một cái tai. Mũi tên nào đi vào, máy cũng chỉ đo đúng một số, là mũi tên ấy đi được bao xa dọc theo dải trên, rồi mọi thứ khác đều tính từ số ấy. Bây giờ lấy hai cánh mạnh nhất của thung lũng thật, hai cánh được kéo $160$ lần và $80$ lần, rồi xét mọi mũi tên nằm trên mặt phẳng chứa hai cánh ấy. Mặt phẳng có hai chiều, một cái tai nghe không xuể. Thế nào trên đó cũng có một mũi tên mà cái tai nghe ra số $0$, và bản đồ trả lời $0$. Nhưng thung lũng thật kéo mọi mũi tên trên mặt phẳng ấy ít nhất $80$ lần, vì $80$ là cánh yếu hơn trong hai cánh. Với mũi tên này, bản đồ sai ít nhất là $80$.
+Hãy bắt đầu với bản đồ chỉ có một mảnh, dải số thì ai muốn chọn thế nào cũng được. Xem như một cỗ máy, tấm bản đồ này là một ban nhạc chỉ có một nhạc công, như ở truyện 13.3, và ông ấy có một cái tai. Mũi tên nào đi vào, ông cũng chỉ đo đúng một số, là mũi tên ấy đi được bao xa dọc theo dải trên, rồi mọi thứ khác đều tính từ số ấy. Bây giờ lấy hai cánh mạnh nhất của thung lũng thật, hai cánh được kéo giãn gấp $160$ và gấp $80$, rồi xét mọi mũi tên nằm trên mặt phẳng chứa hai cánh ấy. Mặt phẳng có hai chiều, một cái tai nghe không xuể. Thế nào trên đó cũng có một mũi tên mà cái tai nghe ra số $0$, và bản đồ trả lời $0$. Lấy mũi tên ấy dài $1$. Thung lũng thật kéo giãn mọi mũi tên trên mặt phẳng ấy ít nhất là gấp $80$, vì $80$ là lực kéo của cánh yếu hơn. Vậy thung lũng trả ra một mũi tên dài từ $80$ trở lên, còn bản đồ trả ra $0$, nên sai số của bản đồ có chuẩn toán tử ít nhất là $80$.
 
-![Hình 6. Dù chọn dải số nào, bản đồ một mảnh cũng trả lời 0 trên một đường nét đứt. Còn thung lũng kéo mũi tên trên đường ấy ít nhất 80 lần.](figs/06-vi.svg)
+![Hình 6. Dù chọn dải số nào, bản đồ một mảnh cũng trả lời 0 trên một đường nét đứt. Còn thung lũng kéo giãn mũi tên trên đường ấy ít nhất là gấp 80.](figs/06-vi.svg)
 
-Có hai mảnh thì có hai cái tai, ta lấy ba cánh mạnh nhất. Ba chiều mà chỉ có hai tai thì vẫn không nghe xuể. Lại có một mũi tên được trả lời là $0$, trong khi thung lũng kéo ít nhất $32$ lần. Vậy không bản đồ hai mảnh nào có sai số nhỏ hơn $32$, mà sai số ở bản đồ của giáo sư đúng bằng $32$.
+Có hai mảnh thì có hai cái tai, ta lấy ba cánh mạnh nhất. Ba chiều mà chỉ có hai tai thì vẫn không nghe xuể. Lại có một mũi tên được trả lời là $0$, trong khi thung lũng kéo giãn ít nhất là gấp $32$. Vậy không bản đồ hai mảnh nào có sai số nhỏ hơn $32$, mà sai số ở bản đồ của giáo sư đúng bằng $32$.
 
 Đo theo cách kia, bằng tổng các bình phương, bản đồ này cũng thắng mọi bản đồ có nhiều nhất hai mảnh. Muốn chứng minh điều đó thì cần một lập luận khác, dài hơn, và truyện này không kể. Cũng nên để ý ai được dự cuộc thi: những bản đồ ghép từ nhiều nhất hai mảnh. Còn ai xếp bốn mươi con số theo một lối hoàn toàn khác thì phép chứng minh không nói gì về người ấy.
 
 ## Trước khi xếp túi
 
-Cái túi nhỏ có đủ hay không, cứ nhìn dãy giá trị kỳ dị là biết. Ở bảng dưới, lần nào ta cũng giữ hai mảnh.
+Cái túi nhỏ có đủ hay không, cứ nhìn bộ giá trị kỳ dị là biết. Ở bảng dưới, lần nào ta cũng giữ hai mảnh.
 
 | Các giá trị kỳ dị | Mang theo được | Nghĩa là gì |
 |---|---|---|
@@ -103,9 +109,9 @@ Cái túi nhỏ có đủ hay không, cứ nhìn dãy giá trị kỳ dị là b
 | 100; 90; 80; 70; 60 | 55% | Giảm chậm, gần một nửa bị thiếu |
 | 70; 70; 70; 70; 70 | 40% | Mảnh nào cũng đáng giá như nhau |
 
-![Hình 7. Ba dãy giá trị kỳ dị. Màu cam là hai mảnh được giữ lại.](figs/07-vi.svg)
+![Hình 7. Ba bộ giá trị kỳ dị. Màu cam là hai mảnh được giữ lại.](figs/07-vi.svg)
 
-Ở dãy cuối, đến một cách chọn tốt nhất duy nhất cũng không có. Nếu mảnh cuối cùng được giữ và mảnh đầu tiên bị bỏ nặng bằng nhau thì đổi chỗ chúng cho nhau, sai số vẫn thế. Người khác sẽ mang theo một tấm bản đồ khác, tốt đúng bằng tấm của bạn.
+Ở bộ cuối, đến một cách chọn tốt nhất duy nhất cũng không có. Nếu mảnh cuối giữ lại và mảnh đầu bỏ đi mà nặng bằng nhau thì đổi chỗ chúng cho nhau, sai số vẫn thế. Người khác sẽ mang theo một tấm bản đồ khác, tốt đúng bằng tấm của bạn.
 
 ## Giáo sư đi dạo
 
@@ -119,26 +125,26 @@ Cái túi nhỏ có đủ hay không, cứ nhìn dãy giá trị kỳ dị là b
 **Trong túi có gì**
 
 | Bản đồ ghi chỗ này khô,
-| Giáo sư cứ thế bước vô giữa đồng.
-| Đồi cao bãi thấp thuộc lòng,
-| Cái ao thì bỏ ở trong thư phòng.
-| Thêm vài ba bước là xong,
-| Ao kia nhớ hộ, ngập hông ông rồi.
+| Giáo sư cất bước, chẳng dò nông sâu.
+| Đồi cao, bãi thấp thuộc làu,
+| Cái ao bỏ lại phía sau, ở nhà.
+| Nhởn nhơ thêm một bước xa:
+| Ùm! Ông đứng giữa ao nhà người ta.
 :::
 
-Ở thửa ấy bản đồ sai $3$ mét. Như thế còn ít hơn độ lệch điển hình, và chẳng có lời hứa nào bị phá vỡ. Nhưng tổng các bình phương chỉ biết đếm mét, còn nước là gì thì con số ấy chưa nghe nói bao giờ. Với tấm bản đồ, lệch $3$ mét ở đâu cũng như nhau. Với giáo sư, có một chỗ lệch $3$ mét ngập đến tận hông.
+Ở thửa ấy bản đồ sai $3$ mét. Như thế còn ít hơn độ lệch điển hình, và chẳng ai thất hứa. Nhưng tổng các bình phương chỉ biết đếm mét, còn nước là gì thì con số ấy chưa nghe nói bao giờ. Với tấm bản đồ, lệch $3$ mét ở đâu cũng như nhau. Với giáo sư, có một chỗ lệch $3$ mét, và chỗ ấy ngập đến hông.
 
 Cho nên mảnh nhỏ chưa chắc đã là mảnh không quan trọng. Muốn biết đồi nằm ở đâu thì hai mảnh là đủ. Muốn đi đêm thì hãy mang thêm danh sách các ao. Khi chưa biết tấm bản đồ dùng vào việc gì, không ai nói được mảnh nào có thể để ở nhà.
 
-Buổi nói chuyện vẫn diễn ra, trong một chiếc quần đi mượn. Đề tài là sự chính xác.
+Giáo sư vẫn nói chuyện đúng hẹn, trong một chiếc quần đi mượn. Đề tài là sự chính xác.
 
 ## Con đường đã đi
 
 ![Hình 9. Cách xếp một cái túi nhỏ.](figs/09-vi.svg)
 
-Chủ nhật, cái túi mở miệng nằm phơi, và mèo Euclid nằm trong túi. Mèo vừa khít cái túi, dù chẳng ai chọn theo trọng số.
+Chủ nhật, cái túi mở miệng nằm phơi, và mèo Euclid nằm trong túi. Mèo vừa khít cái túi, dù chẳng ai đem mèo lên cân.
 
-Alice ghi vào sổ điều cô muốn biết từ hôm trước. Câu hỏi cho phép bỏ bao nhiêu thì bỏ bấy nhiêu, và giá trị kỳ dị đầu tiên bị để ở nhà cho biết ta sai nhiều nhất là bao nhiêu. Nhưng cô chưa tin hẳn cái thung lũng này. Một ông thợ vườn đã xếp mọi thứ ngay ngắn, nên năm mảnh là đủ cho tất cả. Ngoài đời thì chẳng ai xếp sẵn các con số cho ta. Với một bức ảnh thật, cách này có dùng được không?
+Alice ghi vào sổ điều cô muốn biết từ hôm trước. Tùy ta hỏi gì mà bỏ nhiều hay bỏ ít, và chưa xếp túi đã đọc được sai số từ những giá trị kỳ dị để ở nhà. Số đầu tiên trong đó là lực kéo lớn nhất của sai số, còn căn của tổng các bình phương là số đo của giáo sư. Nhưng cô chưa tin hẳn cái thung lũng này. Một ông thợ vườn đã xếp mọi thứ ngay ngắn, nên năm mảnh là đủ cho tất cả. Ngoài đời thì chẳng ai xếp sẵn các con số cho ta. Với một bức ảnh thật, cách này có dùng được không?
 
 ## Bí mật toán học
 
@@ -183,6 +189,6 @@ Alice ghi vào sổ điều cô muốn biết từ hôm trước. Câu hỏi cho
 
 *Nguồn: C. Eckart và G. Young, "The Approximation of One Matrix by Another of Lower Rank", Psychometrika 1, 1936, trang 211 đến 218, trang đầu và phần tóm tắt.*
 
-**Tìm ra trước khi được tìm ra.** Định lý mang tên Eckart và Young, nhưng G. W. Stewart cho rằng gọi như thế là không đúng. Erhard Schmidt đã chứng minh nó từ năm 1907, trong một công trình về phương trình tích phân. Ở đó, thay cho bảng số là một hàm hai biến, có thể ví như một thung lũng có vô số thửa ruộng, và Schmidt hỏi rằng chỉ với vài mảnh thì ghép lại được giống đến đâu. Eckart và Young tìm lại kết quả ấy cho các bảng số. Năm 1960, Leon Mirsky chỉ ra rằng vẫn ma trận $A_k$ ấy thắng theo mọi cách đo không thay đổi khi ta xoay các mũi tên, tức là thắng cả theo chuẩn hạt nhân của vị giám khảo thứ ba ở hội chợ.
+**Tìm ra trước khi được tìm ra.** Định lý mang tên Eckart và Young, nhưng G. W. Stewart cho rằng gọi như thế là không đúng. Erhard Schmidt đã chứng minh định lý này từ năm 1907, trong một công trình về phương trình tích phân. Ở đó, thay cho bảng số là một hàm hai biến, có thể ví như một thung lũng có vô số thửa ruộng, và Schmidt hỏi rằng chỉ với vài mảnh thì ghép lại được giống đến đâu. Eckart và Young tìm lại kết quả ấy cho các bảng số. Năm 1960, Leon Mirsky chỉ ra rằng vẫn ma trận $A_k$ ấy thắng theo mọi cách đo mà phép xoay không làm thay đổi, tức là thắng cả theo chuẩn hạt nhân của vị giám khảo thứ ba ở hội chợ.
 
 *Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 551 đến 566.*

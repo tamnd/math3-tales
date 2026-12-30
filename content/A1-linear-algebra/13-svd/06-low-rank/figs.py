@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         key='heights in metres', pond='under water (below 8)', names=['Oliver', 'Alice', 'Professor Abel'], miss='typical miss', left='left strip', top='upper strip', weight='weight 10', pieces=['1 piece', '2 pieces', '3 pieces', '4 pieces', '5 pieces'],
         worst='largest miss', bag='in the bag', home='stayed at home', next='longest pull of the error', silent='the map answers 0', goes='goes in', out='comes out of the valley', least='at least 80', fall=['falls fast', 'falls slowly', 'all equal'],
-        came='came along', water='water, 8 m', packed='the packed map, 10 m', road=[('Take it apart', 'pieces in order of weight'), ('Read the bill', 'k(m + n + 1) numbers'), ('Read the error', 'the next σ'), ('Ask what for', 'hills or ponds?'), ('Choose k', 'and pack Aₖ')],
+        came='came along', empty='empty', low='height', water='water, 8 m', packed='the packed map, 10 m', road=[('Take it apart', 'pieces in order of weight'), ('Read the bill', 'k(m + n + 1) numbers'), ('Read the error', 'the next σ'), ('Ask what for', 'hills or ponds?'), ('Choose k', 'and pack Aₖ')],
         titles=['Eight times eight fields with their heights from 7 to 37 metres. Eight fields are blue and lie under water',
                 'Three packed maps: five full rows, the forty largest heights, and four large blocks',
                 'A strip of four ones and four minus ones at the left and on top, and the table with four blocks of 10 and −10',
@@ -22,15 +22,15 @@ TEXT = {
                 'Five boxes: take it apart, read the bill, read the error, ask what for, choose k']),
     'vi': dict(
         key='độ cao tính bằng mét', pond='dưới nước (thấp hơn 8)', names=['Oliver', 'Alice', 'Giáo sư Abel'], miss='độ lệch điển hình', left='dải bên trái', top='dải phía trên', weight='trọng số 10', pieces=['1 mảnh', '2 mảnh', '3 mảnh', '4 mảnh', '5 mảnh'],
-        worst='lệch nhiều nhất', bag='trong túi', home='để ở nhà', next='lực kéo lớn nhất của sai số', silent='bản đồ trả lời 0', goes='đi vào', out='đi ra từ thung lũng', least='ít nhất 80', fall=['giảm nhanh', 'giảm chậm', 'bằng nhau cả'],
-        came='mang theo được', water='mặt nước, 8 m', packed='bản đồ mang theo, 10 m', road=[('Tách ra', 'các mảnh xếp theo trọng số'), ('Tính chi phí', 'k(m + n + 1) con số'), ('Đọc sai số', 'giá trị σ kế tiếp'), ('Hỏi để làm gì', 'xem đồi hay tránh ao?'), ('Chọn k', 'rồi xếp Aₖ vào túi')],
+        worst='lệch nhiều nhất', bag='trong túi', home='để ở nhà', next='lực kéo lớn nhất của sai số', silent='bản đồ trả lời 0', goes='đi vào', out='thung lũng trả ra', least='ít nhất 80', fall=['giảm nhanh', 'giảm chậm', 'bằng nhau cả'],
+        came='mang theo được', empty='bỏ trống', low='độ cao', water='mặt nước, 8 m', packed='bản đồ mang theo, 10 m', road=[('Tách ra', 'các mảnh xếp theo trọng số'), ('Tính chi phí', 'k(m + n + 1) con số'), ('Đọc sai số', 'giá trị σ kế tiếp'), ('Hỏi để làm gì', 'xem đồi hay tránh ao?'), ('Chọn k', 'rồi xếp Aₖ vào túi')],
         titles=['Tám hàng tám cột thửa ruộng với độ cao từ 7 đến 37 mét. Tám thửa màu xanh nằm dưới nước',
                 'Ba tấm bản đồ đã xếp: năm hàng đầy đủ, bốn mươi độ cao lớn nhất, và bốn khối lớn',
                 'Dải bốn số 1 và bốn số −1 ở bên trái và phía trên, cùng bảng gồm bốn khối 10 và −10',
                 'Năm tấm bản đồ, từ một mặt phẳng đều đến thung lũng đầy đủ, thửa lệch nhiều nhất là 17, 7, 3, 1 và 0',
                 'Năm thanh: 160 và 80 màu cam, 32, 16 và 8 màu xám',
                 'Hình tròn có đường nét đứt nơi bản đồ trả lời 0, và elip của thung lũng với hai cánh 160 và 80. Không mũi tên nào trong elip ngắn hơn 80',
-                'Ba hàng, mỗi hàng năm thanh. Hai thanh màu cam giữ được 96, 55 và 40 phần trăm',
+                'Ba bộ, mỗi bộ năm thanh. Hai thanh màu cam giữ được 96, 55 và 40 phần trăm',
                 'Bốn thửa cao 9, 7, 11 và 13. Đường nét đứt ở mức 10, mặt nước ở mức 8. Giáo sư đứng dưới nước ở thửa thứ hai',
                 'Năm ô: tách ra, tính chi phí, đọc sai số, hỏi để làm gì, chọn k']),
 }
@@ -42,6 +42,8 @@ def field(s, m, x, y, d, num=None, wet=False):
         for j, v in enumerate(row):
             pond = wet and v < WATER
             s.rect(x + j * d, y + i * d, d, d, BLUE if pond else EARTH, None, opacity=.55 if pond else (0 if v == 0 else .08 + v / 50))
+            if v == 0:
+                s.line(x + j * d + 5, y + i * d + d - 5, x + j * d + d - 5, y + i * d + 5, GREY, 1)
             if num:
                 s.text(x + j * d + d / 2, y + i * d + d / 2 + 5, num(v), size=14)
     n = len(m)
@@ -53,12 +55,11 @@ def field(s, m, x, y, d, num=None, wet=False):
 def valley(t, num):
     s = Sheet(700, 316)
     field(s, VALLEY, 60, 12, 36, num, True)
-    s.text(400, 60, t['key'], at='start', bold=True)
-    for k, v in enumerate((37, 25, 13, 9)):
-        s.rect(400, 80 + 34 * k, 40, 26, EARTH, GREY, 1, opacity=.08 + v / 50)
-        s.text(452, 99 + 34 * k, num(v), at='start', size=15)
-    s.rect(400, 80 + 34 * 4, 40, 26, BLUE, GREY, 1, opacity=.55)
-    s.text(452, 99 + 34 * 4, f"7, {t['pond']}", at='start', size=15)
+    s.text(400, 28, t['key'], at='start', bold=True)
+    for k, v in enumerate((37, 35, 25, 23, 13, 11, 9, 7)):
+        pond = v < WATER
+        s.rect(400, 42 + 33 * k, 40, 26, BLUE if pond else EARTH, GREY, 1, opacity=.55 if pond else .08 + v / 50)
+        s.text(452, 61 + 33 * k, f"7, {t['pond']}" if pond else num(v), at='start', size=15)
     return s
 
 
@@ -89,7 +90,11 @@ def piece(t, num):
 
 
 def sums(t, num):
-    s = Sheet(700, 210)
+    s = Sheet(700, 252)
+    for i, v in enumerate((10, 20, 30, 0)):
+        x = 130 + 100 * i
+        s.rect(x, 222, 30, 20, EARTH if v else BLUE, GREY, 1, opacity=.08 + v / 50 if v else .55)
+        s.text(x + 38, 238, f'{num(v)} m' if v else t['pond'], at='start', size=14)
     for k in range(1, 6):
         x = 16 + 137 * (k - 1)
         m = first(k)
