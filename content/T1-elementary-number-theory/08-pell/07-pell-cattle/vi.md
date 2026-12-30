@@ -108,7 +108,7 @@ Oliver tính xem đọc thế thì mất bao lâu. Mỗi giây một chữ số 
 
 Chính Alice đã tìm ra cách cứu bà. Con số không phải là dãy chữ số của nó. Dãy chữ số chỉ là một cách viết, và còn những cách khác. Đọc số một với một trăm số không theo sau thì hụt hơi, nhưng nói "mười mũ một trăm" thì vẫn là số ấy, mà chỉ hết bốn chữ.
 
-Đàn bò có cái tên ngắn nào như thế không? Trong con số dài có ẩn một số chính phương: nó bằng $4\,729\,494\cdot9314^2$. Vậy ta viết được phương trình như sau:
+Đàn bò có cái tên ngắn nào như thế không? Con số đứng trước $t^2$ có chứa một số chính phương: nó bằng $4\,729\,494\cdot9314^2$. Vậy ta viết được phương trình như sau:
 
 $$h^2-4\,729\,494\,(9314\,t)^2=1$$
 

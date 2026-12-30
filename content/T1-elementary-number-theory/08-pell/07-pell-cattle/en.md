@@ -108,7 +108,7 @@ Oliver worked out how long this would take. With one digit in each second she wo
 
 It was Alice who found a mercy for her. A number is not its digits. The digits are one way to write it, and there are others. A one with a hundred zeros takes a breath and a half to read, but if we say "ten to the hundredth", we have said the same number in four words.
 
-Is there such a short name for the herd? The long number has a square in it: it is $4{,}729{,}494\cdot9{,}314^2$. So we may write the equation like this:
+Is there such a short name for the herd? The number in front of $t^2$ has a square in it: it is $4{,}729{,}494\cdot9{,}314^2$. So we may write the equation like this:
 
 $$h^2-4{,}729{,}494\,(9{,}314\,t)^2=1$$
 
