@@ -9,17 +9,17 @@ from sums import pin, sieve, way
 
 TEXT = {
     'en': dict(titles=['The curve of the cork with the tangent at 10', 'One place under three glasses', 'The errors divided by the step', 'The root and its tangent at 4', 'The graph of the distance from 0 under glasses', 'Threads from a pin and their slopes', 'The steps of the tale'],
-               way='way (m)', time='time (s)', tangent='tangent', cork='cork', view=['5 seconds', '1 second', '1 tenth of a second'], view0='to each side:',
+               way='distance (m)', time='time (s)', tangent='tangent', cork='cork', view=['5 seconds', '1 second', '1 tenth of a second'], view0='to each side:',
                err='error divided by h', h='h (s)', ruler="Oliver's ruler", gap='0.25 too high', root='root', area='area', side='side', at0='at 0', at0s='at 0, stronger', at1='beside the 0',
                pin='pin', thread='slope of the thread', road=[
-                   ('A line', 'in place of the curve'), ('Its error', 'small, but is that enough?'), ('Divided by h', 'what the glass shows'), ('Only one line', 'stands every glass'),
+                   ('A line', 'in place of the curve'), ('Its error', 'small, but is that enough?'), ('Divided by h', 'what the glass shows'), ('Only one line', 'with error/h going to 0'),
                    ('Same as f′', 'both or neither'), ('Thread', 'a slope without a jump')]),
-    'vi': dict(titles=['Đường đi của nút bấc và tiếp tuyến tại 10', 'Một chỗ dưới ba tấm kính', 'Các sai số chia cho bước đi', 'Căn bậc hai và tiếp tuyến tại 4', 'Đồ thị của khoảng cách đến 0 dưới kính', 'Các sợi chỉ từ cái đinh và độ dốc của chúng', 'Các bước của câu chuyện'],
+    'vi': dict(titles=['Đồ thị quãng đường của nút bấc và tiếp tuyến tại 10', 'Một điểm dưới ba tấm kính', 'Các sai số chia cho bước đi', 'Căn bậc hai và tiếp tuyến tại 4', 'Đồ thị của khoảng cách đến 0 dưới kính', 'Các sợi chỉ từ cái đinh và độ dốc của chúng', 'Các bước của câu chuyện'],
                way='quãng đường (m)', time='thời gian (s)', tangent='tiếp tuyến', cork='nút bấc', view=['5 giây', '1 giây', '1 phần mười giây'], view0='mỗi phía:',
                err='sai số chia cho h', h='h (s)', ruler='thước của Oliver', gap='cao hơn 0,25', root='căn bậc hai', area='diện tích', side='cạnh', at0='tại 0', at0s='tại 0, kính mạnh hơn', at1='bên cạnh số 0',
                pin='đinh', thread='độ dốc của sợi chỉ', road=[
-                   ('Đường thẳng', 'thay cho đường cong'), ('Sai số', 'nhỏ, nhưng đã đủ chưa?'), ('Chia cho h', 'phần thấy được trong kính'), ('Chỉ một đường', 'chịu được mọi tấm kính'),
-                   ('Cũng là f′', 'có cả hai hoặc không'), ('Sợi chỉ', 'độ dốc không nhảy')]),
+                   ('Đường thẳng', 'thay cho đường cong'), ('Sai số', 'nhỏ, nhưng đã đủ chưa?'), ('Chia cho h', 'phần thấy được trong kính'), ('Chỉ một đường', 'sai số chia h tiến về 0'),
+                   ('Cũng là f′', 'cùng có hoặc cùng không'), ('Sợi chỉ', 'độ dốc không nhảy')]),
 }
 
 
