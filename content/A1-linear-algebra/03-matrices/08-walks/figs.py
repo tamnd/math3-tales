@@ -22,14 +22,14 @@ TEXT = {
         places=['quảng trường', 'rừng', 'cầu', 'lâu đài'], path='đường đi sơ cấp, độ dài 3', walk='hành trình, độ dài 4', after='sau 3 con đường', then='sau 4 con đường', last='con đường cuối',
         length='độ dài hành trình', number='số hành trình', turns='số vòng ba con đường', slide='đường trượt', start='từ', to='đến', only='chỉ từ D đến A',
         road=[('Bản đồ', 'nơi chốn, con đường'), ('Bảng M', 'có đường thì ghi 1'), ('Hai cách đi', 'có trở lại hay không'), ('Trước một đoạn', 'hàng nhân cột'),
-              ('Lũy thừa', 'từng độ dài'), ('Đường chéo', 'con đường, tam giác')],
+              ('Lũy thừa', 'từng độ dài'), ('Đường chéo chính', 'con đường, tam giác')],
         titles=['Bốn nơi A, B, C, D và năm con đường AB, AC, BC, BD, CD',
                 'Bên trái là đường đi sơ cấp A, B, C, D với ba mũi tên. Bên phải là hành trình A, B, A, B, D với bốn mũi tên',
                 'Có năm hành trình đến rừng và năm hành trình đến cầu. Từ mỗi nơi có một con đường lên lâu đài, cả thảy là mười',
                 'Các cột cho độ dài từ 1 đến 5, cao 0, 2, 2, 10 và 18',
                 'Hai tam giác ABC và BCD tô hai màu. Ở các nơi có ghi các số 2, 4, 4, 2',
                 'Bản đồ có đường trượt từ D đến A, bên cạnh là bảng có thêm số 1 ở hàng D, cột A',
-                'Sáu bước: bản đồ, bảng, hai cách đi, trước một đoạn, lũy thừa, đường chéo']),
+                'Sáu bước: bản đồ, bảng, hai cách đi, trước một đoạn, lũy thừa, đường chéo chính']),
 }
 NAMES = 'ABCD'
 

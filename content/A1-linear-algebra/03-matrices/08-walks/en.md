@@ -20,7 +20,7 @@ Oliver wanted to begin drawing at once. Alice first made a table out of the map.
 | C, bridge | 1 | 1 | 0 | 1 |
 | D, castle | 0 | 1 | 1 | 0 |
 
-A net of places and roads like this is called a **graph**, and the table is its **adjacency matrix**. (Adjacent means lying next to each other.) We call it $M$. The first row tells what one sees from the square: a road to the wood, a road to the bridge, nothing else. If you add up a row, you get the number of roads that begin there. Because one can walk each road in both directions, the table is its own mirror image in the diagonal, which means that $M$ is symmetric.
+A net of places and roads like this is called a **graph**, and the table is its **adjacency matrix**. (Adjacent means lying next to each other.) We call it $M$. The first row tells what one sees from the square: a road to the wood, a road to the bridge, nothing else. If you add up a row, you get the number of roads that begin there. Because one can walk each road in both directions, the table is its own mirror image in the main diagonal, which means that $M$ is symmetric.
 
 The envelope can now be thrown away, for everything that we need is in the table. It does not say that the wood is dark or that the bridge is long. It only says what is joined to what.
 
@@ -42,8 +42,8 @@ One needs two words here. A **walk** is any row of roads in which each road begi
 | On Wednesday I looked for a way that was new,
 | And stood in the square, because there were but two.
 |
-| On Thursday I went through the wood to the bridge,
-| On Friday the other way, bit by a midge.
+| On Thursday the wood and the bridge, one by one,
+| On Friday the bridge and the wood, and was done.
 | On Saturday morning I turned round and ran
 | For a letter, and thus a new system began.
 :::
@@ -56,7 +56,7 @@ Professor Abel had been sitting on the edge of the well and proposed to multiply
 
 $$M^2=\begin{pmatrix}2&1&1&2\\1&3&2&1\\1&2&3&1\\2&1&1&2\end{pmatrix}\qquad M^3=\begin{pmatrix}2&5&5&2\\5&4&5&5\\5&5&4&5\\2&5&5&2\end{pmatrix}$$
 
-In row A and column D of $M^2$ there is a 2. Those are Monday and Tuesday. In the same place of $M^3$ there is again a 2, and those are Thursday and Friday. Is this an accident?
+In row A and column D of $M^2$ this gives $0\cdot0+1\cdot1+1\cdot1+0\cdot0=2$. Something has come out of the 0 after all, and it is Monday and Tuesday. In the same place of $M^3$ there is again a 2, and those are Thursday and Friday. Is this an accident?
 
 ## Who stood where, one road before
 
@@ -90,9 +90,9 @@ Oliver looked for his tenth walk and found it, because now he knew that there wa
 
 ## What else the tables know
 
-The numbers on the diagonal of $M^2$ are 2, 3, 3, 2. They count the walks of length two from a place back to itself, and there is only one way to do that: go out along a road and come back along it. So these are the numbers of roads at each place.
+The numbers on the main diagonal of $M^2$ are 2, 3, 3, 2. They count the walks of length two from a place back to itself, and there is only one way to do that: go out along a road and come back along it. So these are the numbers of roads at each place.
 
-On the diagonal of $M^3$ there are 2, 4, 4, 2. To be home again after three roads, one has to go round a triangle. From the square there are two such rounds, A, B, C, A and A, C, B, A, and they are the same triangle in two directions. Each triangle can also begin at any of its three corners, so it is counted $3\cdot2=6$ times in all. The sum is $2+4+4+2=12$, and $12:6=2$. There are two triangles on the map.
+On the main diagonal of $M^3$ there are 2, 4, 4, 2. To be home again after three roads, one has to go round a triangle. From the square there are two such rounds, A, B, C, A and A, C, B, A, and they are the same triangle in two directions. Each triangle can also begin at any of its three corners, so it is counted $3\cdot2=6$ times in all. The sum is $2+4+4+2=12$, and $12:6=2$. There are two triangles on the map.
 
 ![Figure 5. The two triangles A, B, C and B, C, D. The green numbers count the walks that come home after three roads.](figs/05-en.svg)
 
@@ -147,7 +147,7 @@ With up to five roads Thomas has $2+2+10+18=32$ ways, enough for a month, and fo
 >
 > adds up over all places from which the last road can lead to $j$.
 >
-> **If all roads go both ways and none leads from a place to itself:** the diagonal of $M^2$ holds the number of roads at each place, and the sum of the diagonal of $M^3$ is six times the number of triangles.
+> **If all roads go both ways and none leads from a place to itself:** the main diagonal of $M^2$ holds the number of roads at each place, and the sum of the main diagonal of $M^3$ is six times the number of triangles.
 
 The two small letters behind a bracket are an address: $(M^k)_{ij}$ is the entry of $M^k$ in row $i$ and column $j$. In our map $i$ was the square, number 1, and $j$ was the castle, number 4. The dots stand for the places between.
 
@@ -158,8 +158,8 @@ The two small letters behind a bracket are an address: $(M^k)_{ij}$ is the entry
 | Adjacency matrix $M$ | From at the side, to at the top | Work with a net that nobody can draw |
 | Walk and path | Thomas goes back for a letter | Know what is counted |
 | Entry of $M^k$ | The two places one road before the castle | Count without a list |
-| Diagonal of $M^2$ | Out along a road and back along it | Count the roads at each place |
-| Diagonal of $M^3$ | Round a triangle, home after three | Count triangles |
+| Main diagonal of $M^2$ | Out along a road and back along it | Count the roads at each place |
+| Main diagonal of $M^3$ | Round a triangle, home after three | Count triangles |
 | First table without the 0 | The castle appears in $M^2$ | Find the distance |
 | Not symmetric | The slide on the tea tray | One-way roads, links, currents |
 

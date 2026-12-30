@@ -3,9 +3,9 @@ title: Người đưa thư muốn đi mọi ngả
 form: 2
 ---
 
-Thứ hai, bác đưa thư Thomas lên lâu đài theo lối rừng. Thứ ba, bác đi lối cầu. Trưa thứ tư, Alice và Oliver thấy bác vẫn còn ở quảng trường làng, tay cầm mấy lá thư của lâu đài, đứng yên một chỗ. Bác đã tự hứa mỗi ngày phải đi một lối mới, mà cả hai lối đều đi rồi. Trên lâu đài, người ta bắt đầu ngó ra cửa sổ.
+Thứ hai, bác đưa thư Thomas lên lâu đài theo lối rừng. Thứ ba, bác đi lối cầu. Trưa thứ tư, cô bé Alice và cậu bé Oliver thấy bác vẫn còn ở quảng trường làng, tay cầm mấy lá thư của lâu đài, đứng yên một chỗ. Bác đã tự hứa mỗi ngày phải đi một lối mới, mà cả hai lối đều đi rồi. Trên lâu đài, người ta bắt đầu ngó ra cửa sổ.
 
-Bác lật một chiếc phong bì, vẽ bản đồ cho hai đứa xem. Có bốn nơi và năm con đường. Từ quảng trường có thể đi thẳng vào rừng hoặc đi thẳng đến cầu, từ mỗi nơi ấy lại có đường lên thẳng lâu đài, và giữa rừng với cầu cũng có một con đường. "Sao cứ phải đi hai đường nhỉ?" bác nói. "Đi ba đường cũng được chứ. Mười đường cũng được." Nếu đi ba con đường thì có mấy cách lên lâu đài? Bốn con đường thì sao, mười con đường thì sao? Có biết được mà không cần đi hết không?
+Bác lật một chiếc phong bì, vẽ bản đồ cho hai bạn xem. Có bốn nơi và năm con đường. Từ quảng trường có thể đi thẳng vào rừng hoặc đi thẳng đến cầu, từ mỗi nơi ấy lại có đường lên thẳng lâu đài, và giữa rừng với cầu cũng có một con đường. "Sao cứ phải đi hai đường nhỉ?" bác nói. "Đi ba đường cũng được chứ. Mười đường cũng được." Nếu đi ba con đường thì có mấy cách lên lâu đài? Bốn con đường thì sao, mười con đường thì sao? Có biết được mà không cần đi hết không?
 
 ![Hình 1. Bản đồ của bác Thomas. A là quảng trường, B là rừng, C là cầu, D là lâu đài.](figs/01-vi.svg)
 
@@ -20,7 +20,7 @@ Oliver muốn vẽ ngay. Alice thì chép bản đồ thành một cái bảng t
 | C, cầu | 1 | 1 | 0 | 1 |
 | D, lâu đài | 0 | 1 | 1 | 0 |
 
-Một mạng gồm những nơi chốn và những con đường nối chúng như thế gọi là một **đồ thị**, còn cái bảng là **ma trận kề** của đồ thị. "Kề" là ở ngay cạnh nhau. Ta gọi ma trận này là $M$. Hàng đầu cho biết đứng ở quảng trường thì thấy gì: một con đường vào rừng, một con đường ra cầu, ngoài ra không còn gì. Cộng một hàng lại, ta được số con đường bắt đầu từ nơi ấy. Đường nào cũng đi được cả hai chiều, nên hai bên đường chéo của bảng giống nhau như soi gương. Ta nói $M$ là ma trận đối xứng.
+Một mạng gồm những nơi chốn và những con đường nối chúng như thế gọi là một **đồ thị**, còn cái bảng là **ma trận kề** của đồ thị. "Kề" là ở ngay cạnh nhau. Ta gọi ma trận này là $M$. Hàng đầu cho biết đứng ở quảng trường thì thấy gì: một con đường vào rừng, một con đường ra cầu, ngoài ra không còn gì. Cộng một hàng lại, ta được số con đường bắt đầu từ nơi ấy. Đường nào cũng đi được cả hai chiều, nên hai bên đường chéo chính của bảng giống nhau như soi gương. Ta nói $M$ là ma trận đối xứng.
 
 Bây giờ vứt phong bì đi cũng được, vì mọi thứ cần dùng đã nằm trong bảng. Bảng không nói rừng tối hay cầu dài. Bảng chỉ nói nơi nào nối với nơi nào.
 
@@ -50,7 +50,7 @@ Oliver bảo như vậy không tính, vì bác vào rừng những hai lần. B�
 | Mà lưng càng mỏi rã,
 | Bác lại càng cười vang:
 | "Quay về mà cũng tính,
-| Lối mới có hàng tràng!"
+| Thì lối còn thênh thang!"
 :::
 
 ## Oliver hết giấy
@@ -61,7 +61,7 @@ Giáo sư Abel nãy giờ ngồi trên thành giếng. Ông đề nghị đem c�
 
 $$M^2=\begin{pmatrix}2&1&1&2\\1&3&2&1\\1&2&3&1\\2&1&1&2\end{pmatrix}\qquad M^3=\begin{pmatrix}2&5&5&2\\5&4&5&5\\5&5&4&5\\2&5&5&2\end{pmatrix}$$
 
-Ở hàng A, cột D của $M^2$ là số 2. Đó là thứ hai và thứ ba. Cũng chỗ ấy trong $M^3$ lại là số 2, và đó là thứ năm và thứ sáu. Chuyện này có phải tình cờ không?
+Ở hàng A, cột D của $M^2$, ta được $0\cdot0+1\cdot1+1\cdot1+0\cdot0=2$. Thế là từ chỗ có số 0 vẫn ra được một số khác 0, và đó chính là thứ hai với thứ ba. Cũng chỗ ấy trong $M^3$ lại là số 2, và đó là thứ năm và thứ sáu. Chuyện này có phải tình cờ không?
 
 ## Trước đó một đoạn đường, bác đứng ở đâu
 
@@ -77,7 +77,7 @@ Cứ như thế ta được số tiếp theo, với mọi cặp nơi chốn. $M$
 
 ![Hình 3. Trước lâu đài một đoạn đường: có 5 hành trình độ dài ba đến rừng và 5 đến cầu. Vậy có 10 hành trình độ dài bốn đến lâu đài.](figs/03-vi.svg)
 
-Với bác Thomas, ta chỉ cần hàng đầu, và muốn tính tiếp bao lâu cũng được. Dưới chữ B, ta luôn viết tổng các số ở A, C và D của dòng trên. Dưới chữ D, ta viết tổng của B và C.
+Với bác Thomas, ta chỉ cần hàng đầu, và muốn tính tiếp bao lâu cũng được. Dưới chữ B, ta luôn viết tổng các số ở A, C và D của hàng trên. Dưới chữ D, ta viết tổng của B và C.
 
 | Độ dài | đến A | đến B | đến C | đến D, lâu đài |
 |---|---:|---:|---:|---:|
@@ -87,7 +87,7 @@ Với bác Thomas, ta chỉ cần hàng đầu, và muốn tính tiếp bao lâu
 | 4 | 10 | 9 | 9 | 10 |
 | 5 | 18 | 29 | 29 | 18 |
 
-Ai tính tiếp đến dòng thứ mười thì thấy dưới chữ D là 2330. Bác Thomas nhìn xuống đôi ủng của mình và bảo trước mắt đi ba, bốn con đường là được rồi.
+Ai tính tiếp đến hàng thứ mười thì thấy dưới chữ D là 2330. Bác Thomas nhìn xuống đôi ủng của mình và bảo trước mắt đi ba, bốn con đường là được rồi.
 
 Oliver đi tìm hành trình thứ mười và tìm ra, vì bây giờ cậu biết chắc là có. Từ quảng trường đi C, D, C, D. Hành trình này qua lâu đài một lần, quay xuống cầu rồi mới lên lại. Bác Thomas bảo hôm nào đi lối ấy thì lâu đài nhận thư muộn hơn một chút.
 
@@ -95,9 +95,9 @@ Oliver đi tìm hành trình thứ mười và tìm ra, vì bây giờ cậu bi�
 
 ## Các bảng ấy còn biết gì nữa
 
-Trên đường chéo của $M^2$ là các số 2, 3, 3, 2. Chúng đếm những hành trình độ dài hai từ một nơi về lại chính nơi ấy. Muốn thế chỉ có một kiểu: đi ra theo một con đường rồi về cũng theo con đường đó. Vậy đây là số con đường ở mỗi nơi.
+Trên đường chéo chính của $M^2$ là các số 2, 3, 3, 2. Chúng đếm những hành trình độ dài hai từ một nơi về lại chính nơi ấy. Muốn thế chỉ có một kiểu: đi ra theo một con đường rồi về cũng theo con đường đó. Vậy đây là số con đường ở mỗi nơi.
 
-Trên đường chéo của $M^3$ là các số 2, 4, 4, 2. Muốn sau ba con đường lại về đến nhà thì phải đi vòng quanh một tam giác. Từ quảng trường có hai vòng như thế, A, B, C, A và A, C, B, A, thật ra là một tam giác đi theo hai chiều. Mỗi tam giác lại có thể bắt đầu từ đỉnh nào trong ba đỉnh cũng được, nên cả thảy được đếm $3\cdot2=6$ lần. Tổng đường chéo là $2+4+4+2=12$, mà $12:6=2$. Trên bản đồ có hai tam giác.
+Trên đường chéo chính của $M^3$ là các số 2, 4, 4, 2. Muốn sau ba con đường lại về đến nhà thì phải đi vòng quanh một tam giác. Từ quảng trường có hai vòng như thế, A, B, C, A và A, C, B, A, thật ra là một tam giác đi theo hai chiều. Mỗi tam giác lại có thể bắt đầu từ đỉnh nào trong ba đỉnh cũng được, nên cả thảy được đếm $3\cdot2=6$ lần. Tổng các số trên đường chéo chính là $2+4+4+2=12$, mà $12:6=2$. Trên bản đồ có hai tam giác.
 
 ![Hình 5. Hai tam giác A, B, C và B, C, D. Số màu xanh cho biết từ mỗi nơi có mấy hành trình trở về sau ba con đường.](figs/05-vi.svg)
 
@@ -129,13 +129,13 @@ Vậy là có thể biết số hành trình mà không cần đi hết. Chỉ c
 **Hỏi rừng, hỏi cầu**
 
 | Ai lên đến cửa lâu đài,
-| Đoạn liền trước đó chỉ hai lối vào.
-| Hỏi rừng, rừng đáp: "Năm!" Nào,
-| Hỏi cầu, cầu đáp: "Năm, vào mà xem!"
-| Mười ngay, chẳng phải đếm thêm.
-| Rừng, cầu cũng hỏi như em, hỏi hoài:
-| Hỏi lui một đoạn, rồi hai,
-| Về nơi xuất phát, gặp ai? Chính mình!
+| Đoạn liền trước đó chỉ hai ngả đường.
+| Rừng: "Năm lối đến, tỏ tường."
+| Cầu thêm năm lối, mười đường chẳng sai.
+| Rừng, cầu hỏi lại, lần hai:
+| "Lui thêm một đoạn, gặp ai đứng chờ?"
+| Hỏi lui cho đến bao giờ
+| Gặp mình đứng đó, bên bờ giếng xưa.
 :::
 
 Chỉ dùng nhiều nhất năm con đường, bác Thomas đã có $2+2+10+18=32$ lối đi, đủ cho cả tháng, và để dành cho ngày thứ ba mươi hai bác đã mua sẵn đôi ủng mới. Tưởng thế là hết chuyện. Nhưng trên cửa nhà kho gạch đỏ có dán một mẩu giấy, chữ của giáo sư: chiều thứ bảy mở cửa, nhớ mang giấy, kéo và một cái bánh quy, sẽ không có ai giảng giải gì cả. Không ai giảng giải thì với những cỗ máy này, ta tự tìm ra được gì?
@@ -152,7 +152,7 @@ Chỉ dùng nhiều nhất năm con đường, bác Thomas đã có $2+2+10+18=3
 >
 > cộng qua mọi nơi mà từ đó con đường cuối cùng có thể đến $j$.
 >
-> **Nếu đường nào cũng đi được hai chiều và không có đường nào nối một nơi với chính nơi ấy:** đường chéo của $M^2$ cho biết số con đường ở mỗi nơi, còn tổng các số trên đường chéo của $M^3$ bằng sáu lần số tam giác.
+> **Nếu đường nào cũng đi được hai chiều và không có đường nào nối một nơi với chính nơi ấy:** đường chéo chính của $M^2$ cho biết số con đường ở mỗi nơi, còn tổng các số trên đường chéo chính của $M^3$ bằng sáu lần số tam giác.
 
 Hai chữ nhỏ viết sau dấu ngoặc là một địa chỉ: $(M^k)_{ij}$ là phần tử ở hàng $i$, cột $j$ của $M^k$. Trên bản đồ của chúng ta, $i$ là quảng trường, số 1, còn $j$ là lâu đài, số 4. Dấu ba chấm thay cho những nơi ở giữa.
 
@@ -163,8 +163,8 @@ Hai chữ nhỏ viết sau dấu ngoặc là một địa chỉ: $(M^k)_{ij}$ l�
 | Ma trận kề $M$ | "Từ" ở bên cạnh, "đến" ở trên đầu | Làm việc với mạng không vẽ nổi |
 | Hành trình và đường đi sơ cấp | Bác Thomas quay về lấy thư | Biết mình đang đếm cái gì |
 | Phần tử của $M^k$ | Hai nơi đứng trước lâu đài một đoạn đường | Đếm mà không phải liệt kê |
-| Đường chéo của $M^2$ | Ra một con đường, về cũng con đường ấy | Đếm số con đường ở mỗi nơi |
-| Đường chéo của $M^3$ | Vòng quanh tam giác, ba con đường là về nhà | Đếm số tam giác |
+| Đường chéo chính của $M^2$ | Ra một con đường, về cũng con đường ấy | Đếm số con đường ở mỗi nơi |
+| Đường chéo chính của $M^3$ | Vòng quanh tam giác, ba con đường là về nhà | Đếm số tam giác |
 | Bảng đầu tiên hết số 0 | Lâu đài hiện ra trong $M^2$ | Tìm khoảng cách |
 | Không đối xứng | Trượt xuống bằng khay trà | Đường một chiều, liên kết, dòng chảy |
 
@@ -180,6 +180,6 @@ Hai chữ nhỏ viết sau dấu ngoặc là một địa chỉ: $(M^k)_{ij}$ l�
 
 ## Ghi chú lịch sử
 
-**Bài toán mang tên người đưa thư.** Vòng đi nào ngắn nhất mà qua mỗi con đường ít nhất một lần rồi trở về nhà? Đó là một câu hỏi khác trên cùng những tấm bản đồ này. Nó có tên riêng: bài toán người đưa thư Trung Hoa. Năm 1962, trên một tạp chí toán học Trung Quốc, tác giả Kwan Mei-Ko viết về lộ trình tốt nhất cho một người đưa thư. Từ bài báo ấy, Alan Goldman ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ gợi ý cái tên này cho Jack Edmonds, lúc đó cũng làm việc tại đây. Edmonds thấy tên dễ nhớ nên dùng luôn. Bác Thomas hẳn sẽ không thích bài toán này. Bác có bao giờ tìm đường ngắn nhất đâu.
+**Bài toán mang tên người đưa thư.** Vòng đi nào ngắn nhất mà qua mỗi con đường ít nhất một lần rồi trở về nhà? Đó là một câu hỏi khác trên cùng những tấm bản đồ này. Câu hỏi ấy có tên riêng: bài toán người đưa thư Trung Hoa. Năm 1962, trên một tạp chí toán học Trung Quốc, tác giả Kwan Mei-Ko viết về lộ trình tốt nhất cho một người đưa thư. Từ bài báo ấy, Alan Goldman ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ gợi ý cái tên này cho Jack Edmonds, lúc đó cũng làm việc tại đây. Edmonds thấy tên dễ nhớ nên dùng luôn. Bác Thomas hẳn sẽ không thích bài toán này. Bác có bao giờ tìm đường ngắn nhất đâu.
 
 *Nguồn: P. E. Black (chủ biên), Dictionary of Algorithms and Data Structures, mục "Chinese postman problem", National Institute of Standards and Technology.*
