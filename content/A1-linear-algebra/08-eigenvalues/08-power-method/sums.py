@@ -1,6 +1,4 @@
 """Numbers of A1 8.8: slips that go round through a sealed crate, the Rayleigh quotient, the race of two parts and the crates that spoil it."""
-from math import hypot
-
 A = ((2, 1), (1, 2))
 SWAP, TURN = ((0, 1), (1, 0)), ((0, -1), (1, 0))
 
@@ -64,5 +62,6 @@ if __name__ == '__main__':
     c = ((4, 1), (2, 3))
     assert slips(c, (1, 0), 3) == [(1, 0), (4, 2), (18, 14), (86, 78)] and go(c, (1, 1)) == (5, 5) and go(c, (1, -2)) == (2, -4)
     d = ((2, 0), (0, 1))
-    assert slips(d, (1, 1), 6)[-1] == (64, 1) and slips(d, (0, 1), 3)[-1] == (0, 1) and hypot(64, 1) > 64 and [left(1, 2, k) < .01 for k in (6, 7)] == [False, True]
+    assert slips(d, (1, 1), 6)[-1] == (64, 1) and slips(d, (0, 1), 3)[-1] == (0, 1)
+    assert [left(1, 2, k) < .01 for k in (6, 7)] == [False, True]
     print('ok')

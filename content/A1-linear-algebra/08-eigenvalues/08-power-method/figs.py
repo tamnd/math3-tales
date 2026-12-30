@@ -1,86 +1,179 @@
-"""The pictures of A1 8.8: the red boat on the chart, the fog, the twelve boats, the start, the still of the play."""
-from kit import *
+"""Pictures of A1 8.8: a sealed crate, slips as arrows, a race of two parts, a perpendicular, three speeds and three failures."""
+from math import hypot
 
-SHARES = [(.8, .6), (1.2, -.6), (1.6, .8), (2, -2), (2.3, .3), (2.6, -.7), (2.9, .9), (3.2, -.4), (3.5, .6), (3.8, -.8), (4.1, .2), (0, 4)]
-COLOURS = [HULL[i] for i in (2, 3, 1, 0, 5, 1, 2, 3, 5, 1, 2, 4)]
-ROAD = 'stroke-dasharray="1 9"'
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import SWAP, TURN, A, left, slips
+
+TEXT = {
+    'en': dict(slot_in='IN', slot_out='OUT', seal='sealed', sep=', ', line='line of (1, 1)', start='start', passes='pass', strong='part along (1, 1)', weak='part along (1, −1)',
+               x='x', ax='Ax', foot='2.8 x', of='line of x', share='share of the wrong part', number='number of passes',
+               speeds=['1.01 and 0.99', '5 and 4', '3 and 1'], fails=['no strong part', '1 and −1', 'i and −i'],
+               notes=['the arrow stands still', 'it jumps to and fro', 'it goes round'], strongest='the strongest line',
+               road=[('Put in any arrow', 'by dice'), ('Out and in again', 'the strongest part wins'), ('Cut the slip', 'only the line counts'),
+                     ('Rayleigh quotient', 'one fair number'), ('Has it stopped?', 'if not, once more'), ('A second start', 'does it agree?')],
+               titles=['A crate with two slots, a slip that goes in and a slip that comes out', 'Arrows of the slips that turn towards the diagonal',
+                       'Bars for the two parts of the slip in the passes 0 to 4', 'A perpendicular from the tip of Ax to the line of x',
+                       'Three curves for the share of the wrong part', 'Three machines for which the method fails', 'The road to the strongest eigenvalue']),
+    'vi': dict(slot_in='VÀO', slot_out='RA', seal='niêm phong', sep='; ', line='đường thẳng của (1; 1)', start='đầu', passes='lượt', strong='phần dọc theo (1; 1)',
+               weak='phần dọc theo (1; −1)', x='x', ax='Ax', foot='2,8 x', of='đường thẳng của x', share='tỷ lệ của phần sai', number='số lượt',
+               speeds=['1,01 và 0,99', '5 và 4', '3 và 1'], fails=['không có phần mạnh', '1 và −1', 'i và −i'],
+               notes=['mũi tên đứng yên', 'nhảy qua nhảy lại', 'đi vòng tròn'], strongest='đường thẳng mạnh nhất',
+               road=[('Chọn một mũi tên', 'gieo xúc xắc'), ('Ra thì cho vào lại', 'phần mạnh nhất thắng'), ('Cắt phiếu', 'chỉ cần phương'),
+                     ('Thương Rayleigh', 'một số công bằng'), ('Đã dừng chưa?', 'chưa thì làm tiếp'), ('Thử phiếu khác', 'có ra cùng số không?')],
+               titles=['Cái thùng có hai khe, một tờ phiếu đi vào và một tờ phiếu đi ra', 'Các mũi tên của những tờ phiếu ngả về đường chéo',
+                       'Độ dài hai phần của tờ phiếu từ lượt 0 đến lượt 4', 'Đường vuông góc từ đầu mũi tên Ax xuống đường thẳng của x',
+                       'Ba đường cong cho tỷ lệ của phần sai', 'Ba cỗ máy làm phương pháp thất bại', 'Con đường đến trị riêng mạnh nhất']),
+}
 
 
-def place(share, nights):
-    """Where a boat is, in squares east and north of the middle."""
-    a, b = share; b /= 2**nights
-    return 2*a-b, a+b
+def slip(s, x, y, words):
+    s.rect(x, y, 76, 38, '#fff', INK, 1.5)
+    s.text(x + 38, y + 25, words, bold=True)
 
 
-def post(x, y, s=1.0):
-    """The iron post with the little gate, (x, y) at the water."""
-    return (f'<g transform="translate({x} {y}) scale({s})"><rect x="-5" y="-46" width="10" height="50" fill="#55524c" stroke="{INK}" stroke-width="1.5"/>'
-            f'<path d="M-11 -46 L-11 -60 A11 11 0 0 1 11 -60 L11 -46 Z" fill="none" stroke="{INK}" stroke-width="3"/>' + line(0, -71, 0, -46, INK, 2) + '</g>')
+def crate(t, num):
+    s = Sheet(700, 270)
+    for k in range(5):
+        s.rect(220, 42 + 38 * k, 260, 38, '#dfc08f', '#8a6a3a', 1.5)
+    s.line(300, 42, 300, 232, GREY, 2.5)
+    s.line(400, 42, 400, 232, GREY, 2.5)
+    for x, y in ((234, 54), (466, 54), (234, 220), (466, 220), (350, 54), (234, 137 - 38), (466, 137 - 38)):
+        s.dot(x, y, INK, 3)
+    s.dot(350, 100, '#b3261e', 22)
+    s.ring(350, 100, 15, None, '#7d1a14', 1.5, dash='')
+    s.text(350, 145, t['seal'], size=14)
+    for x, word in ((226, 'slot_in'), (422, 'slot_out')):
+        s.rect(x, 164, 52, 12, INK, r=3)
+        s.text(x + 26, 189, t[word], bold=True, size=15)
+    slip(s, 24, 151, f'(1{t["sep"]}0)')
+    slip(s, 600, 151, f'(2{t["sep"]}1)')
+    s.arrow(110, 170, 212, 170, BLUE, 4, head=14)
+    s.arrow(488, 170, 590, 170, ORANGE, 4, head=14)
+    return s
 
 
-def hull(x, y, c, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-128 -20 C-60 -8 60 -8 134 -26 L108 26 L-104 26 Z" fill="{c}" stroke="{INK}" stroke-width="2"/><path d="M-118 -4 C-60 6 60 6 124 -8" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/></g>'
+def fan(t, num):
+    s, x0, y0, r = Sheet(700, 390), 130, 340, 300
+    s.line(x0, y0, x0 + 450, y0, GREY, 1.2)
+    s.line(x0, y0, x0, 60, GREY, 1.2)
+    s.line(x0, y0, x0 + 292, y0 - 292, GREY, 2, '7 5')
+    s.text(x0 + 278, y0 - 306, t['line'], at='end')
+    for k, (a, b) in enumerate(slips(A, (1, 0), 4)):
+        n = hypot(a, b)
+        x, y = x0 + r * a / n, y0 - r * b / n
+        s.arrow(x0, y0, x, y, BLUE if k == 0 else ORANGE, 3)
+        if k < 3:
+            s.text(x + 14, y + (22 if k == 0 else 5), f'{t["start"] if k == 0 else k}: ({a}{t["sep"]}{b})', at='start', bold=True)
+        else:
+            ly = y0 - 222 if k == 3 else y0 - 248
+            s.line(x + 5, y - 2, x + 92, ly - 4, GREY, 1)
+            s.text(x + 98, ly, f'{k}: ({a}{t["sep"]}{b})', at='start', bold=True)
+    return s
 
-# ---- 1. the red boat on the old chart
-b = []; X, Y, u = 70, 300, 104
-b.append(f'<rect x="{X-44}" y="22" width="706" height="318" fill="#f3e9d0" stroke="{WOOD}" stroke-width="3"/>')
-for i in range(7): b.append(line(X+u*i, 40, X+u*i, Y+26, '#dccfae', 1.2))
-for i in range(3): b.append(line(X-30, Y-u*i, X+u*6.2, Y-u*i, '#dccfae', 1.2))
-b.append(line(X, Y, X+u*4.7, Y-u*2.35, GOLD, 6, ROAD))
-for n in range(6):
-    x, y = place((2, -2), n); b.append(arrow(X, Y, X+u*x, Y-u*y, RED if n == 5 else '#d98f74', 3 if n == 5 else 2, 13))
-for n, (dx, dy) in enumerate(((8, 24), (24, 6), (26, 4))):
-    x, y = place((2, -2), n); b.append(text(X+u*x+dx, Y-u*y+dy, 'I II III'.split()[n], 18, RED, 'middle'))
-b += [boat(X+u*4.06+26, Y-u*1.94-16, HULL[0], .62), post(X, Y+8, .72)]
-b += [text(X+u*i, Y+44-18 if i else Y+26, i, 17, '#7a6a45') for i in range(1, 6)]
-save('1-chart.svg', 760, 360, b, 'An old chart with an iron post in the middle. Six arrows run from the post to the places of the red boat on six evenings. They turn less each time and come near to a dotted road that goes two squares east for each square north')
 
-# ---- 2. Sunday morning in the fog
-b = ['<rect width="760" height="400" fill="#dfe6e8"/>', '<rect y="250" width="760" height="150" fill="#b9d0d8"/>']
-b += [f'<g opacity=".5">{boat(92, 236, HULL[2], 1.5)}</g>', f'<g opacity=".2">{boat(262, 206, HULL[3], 1.0)}</g>', f'<g opacity=".1">{boat(400, 194, HULL[1], .7)}</g>']
-b += [f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{k}" fill="#f4f7f7" opacity=".55"/>' for x, y, r, k in ((120, 180, 190, 26), (350, 236, 250, 20), (640, 120, 200, 34), (300, 90, 240, 30), (690, 220, 150, 26))]
-b += [f'<path d="M{x} {y} q10 -7 20 0 t20 0" fill="none" stroke="#fff" stroke-width="2.4"/>' for x, y in ((40, 330), (150, 372), (620, 362), (690, 318), (330, 384))]
-b += [person('alice', 520, 352, 1.12, -1, 30), person('nell', 430, 356, 1.0, 1, 4), person('oliver', 344, 350, 1.06, -1, 4)]
-b += [line(468, 262, 520, 356, WOOD, 7), f'<ellipse cx="526" cy="368" rx="8" ry="19" transform="rotate(-28 526 368)" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<circle cx="301" cy="269" r="13" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="301" cy="269" r="9" fill="#fff"/>' + arrow(301, 276, 301, 262, RED, 2, 7)]
-b += [hull(430, 326, '#8a5a3a', 1.12), '<path d="M250 352 C330 366 520 366 610 350 L610 400 L250 400 Z" fill="#b9d0d8"/>', '<path d="M262 356 q14 -8 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" fill="none" stroke="#fff" stroke-width="2.4"/>']
-b += [f'<path d="M{760-k} 120 A{k} {k} 0 0 1 {760-k*.7:.0f} {120-k*.7:.0f} M{760-k} 120 A{k} {k} 0 0 0 {760-k*.7:.0f} {120+k*.7:.0f}" fill="none" stroke="#8a979b" stroke-width="4" stroke-linecap="round" opacity="{.75-k/220:.2f}"/>' for k in (30, 60, 90)]
-save('2-fog.svg', 760, 400, b, 'A rowing boat in thick fog. Oliver sits in the bow with a compass, Nell rows, Alice counts. The call from the pier comes out of the white on the right. In front of them a yellow boat comes out of the fog, and behind it two more are almost invisible')
+def race(t, num):
+    s = Sheet(700, 370)
+    s.rect(60, 16, 26, 14, BLUE)
+    s.text(94, 29, t['strong'], at='start')
+    s.rect(360, 16, 26, 14, ORANGE)
+    s.text(394, 29, t['weak'], at='start')
+    u = 6.4
+    for k in range(5):
+        y = 56 + 62 * k
+        s.text(74, y + 24, f'{t["passes"]} {k}', at='end', bold=True)
+        s.line(88, y - 4, 88, y + 40, GREY, 1.2)
+        s.bar(88, y, u * 3 ** k, 16, BLUE)
+        s.bar(88, y + 20, u, 16, ORANGE)
+        s.text(88 + u * 3 ** k + 9, y + 14, num(3 ** k), at='start', size=15)
+        s.text(88 + u + 9, y + 34, '1', at='start', size=15)
+    return s
 
-# ---- 3. the twelve boats, Monday and Sunday
-b = []; X, u = 236, 46
-for Y, nights in ((262, 0), (552, 6)):
-    b += [f'<rect x="12" y="{Y-250}" width="676" height="280" fill="#e2eff4"/>']
-    for i in range(-4, 10): b.append(line(X+u*i, Y-250, X+u*i, Y+30, '#cfe0e7', 1))
-    for i in range(6): b.append(line(12, Y-u*i, 688, Y-u*i, '#cfe0e7', 1))
-    b.append(line(X, Y, X+u*9.3, Y-u*4.65, GOLD, 5, ROAD))
-    if not nights: b.append(line(X, Y, X-u*4.6, Y-u*4.6, '#7c3aed', 2, 'stroke-dasharray="6 7" opacity=".6"'))
-    b.append(post(X, Y+6, .5))
-    order = sorted(range(12), key=lambda i: place(SHARES[i], nights)[1], reverse=True)
-    for i in order:
-        x, y = place(SHARES[i], nights); b.append(boat(X+u*x+(0 if i < 11 or not nights else -17), Y-u*y-5, COLOURS[i], .46 if i < 11 else .36))
-save('3-twelve.svg', 700, 594, b, 'Two charts. On Monday eleven boats lie loosely on both sides of a dotted road, and a small purple boat lies on another road to the northwest. On Sunday the eleven lie on the dotted road and the purple boat lies beside the post in the middle')
 
-# ---- 4. the start
-b = ['<rect width="760" height="430" fill="#e6f1f5"/>', '<rect y="250" width="760" height="180" fill="#a9cfdd"/>', '<path d="M0 250 C60 214 130 212 190 250 Z" fill="#bcd0a4"/>', '<path d="M610 250 C660 206 730 204 760 222 L760 250 Z" fill="#bcd0a4"/>']
-b += [f'<g opacity=".8">{boat(x, 244-(i % 3)*5, HULL[i % 6], .52)}</g>' for i, x in enumerate(range(206, 612, 34))]
-b += [boat(x, y, c, .72 if c != HULL[4] else .5) for x, y, c in ((404, 316, HULL[2]), (468, 300, HULL[0]), (530, 322, HULL[3]), (596, 302, HULL[1]), (660, 324, HULL[5]), (720, 304, HULL[2]), (500, 362, HULL[5]), (566, 372, HULL[1]), (632, 366, HULL[2]), (698, 374, HULL[3]), (738, 346, HULL[1]), (436, 364, HULL[4]))]
-b += [f'<path d="M{x} {y} q8 -6 16 0 t16 0" fill="none" stroke="#fff" stroke-width="2"/>' for x, y in ((420, 402), (560, 408), (680, 412), (500, 420))]
-b += [f'<rect x="0" y="372" width="372" height="16" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>'] + [f'<rect x="{x}" y="388" width="13" height="42" fill="#8a6a42"/>' for x in (30, 130, 230, 330)]
-b += [f'<rect x="{x}" y="28" width="11" height="346" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>' for x in (58, 330)]
-b += [line(52, 40, 352, 40, INK, 3)]
-b += [f'<path d="M76 92 Q104 124 130 110 T196 104 T262 114 T322 96 Q306 170 318 236 Q288 206 258 220 T200 234 T138 224 T82 240 Q92 160 76 92 Z" fill="#fff" stroke="{INK}" stroke-width="2"/>']
-b += [f'<path d="M{x} {y} Q{x+10} {y+62} {x+dx} {z} L{x+dx+34} {z-6} Q{x+42} {y+64} {x+36} {y+2} Z" fill="{RED}" opacity=".9"/>' for x, y, dx, z in ((116, 113, 0, 226), (188, 107, 4, 235), (258, 113, 0, 220))]
-b += [line(76, 92, 62, 52, INK, 1.6), line(322, 96, 340, 54, INK, 1.6)]
-b += [person('oliver', 128, 372, .98, 1, 26), person('alice', 212, 372, .98, -1, 40), line(150, 283, 196, 283, '#55524c', 7), person('sorrel', 290, 372, .98, 1, 52), cat(38, 372, .62, '#22211f')]
-save('4-start.svg', 760, 430, b, 'Sunday at noon. On the pier Oliver and Alice pull one long iron pin together, and the red and white starting sail falls from between two masts. Sorrel lifts her arm, the cat watches, and the boats begin to run')
+def foot(t, num):
+    s = Sheet(700, 370)
+    x0, y0, u = 90, 330, 66
 
-# ---- the still of the play
-b = []; X, Y, u = 320, 262, 40
-b.append('<rect width="640" height="340" fill="#e2eff4"/>')
-for i in range(-8, 9): b.append(line(X+u*i, 0, X+u*i, 340, '#c9dce4', 1))
-for i in range(-2, 6): b.append(line(0, Y-u*i, 640, Y-u*i, '#c9dce4', 1))
-b += [line(X, Y, X+u*7.8, Y-u*3.9, GOLD, 5, ROAD), line(X, Y, X-u*4, Y+u*2, GOLD, 5, ROAD), post(X, Y+6, .55)]
-trail = [place((2, 3), n) for n in range(6)]
-b += [f'<circle cx="{X+u*x:.1f}" cy="{Y-u*y:.1f}" r="5" fill="{RED}" opacity=".55"/>' for x, y in trail] + [boat(X+u*trail[0][0], Y-u*trail[0][1]-8, HULL[0], .7)]
-save('play-still.svg', 640, 340, b, 'The bay with the iron post in the middle and a dotted road through it. A red boat lies one square east and five north, and dots show its places in the next nights, nearer to the road each time')
+    def p(x, y):
+        return x0 + u * x, y0 - u * y
+
+    s.line(*p(-.4, 0), *p(7.6, 0), GREY, 1.2)
+    s.line(*p(0, -.3), *p(0, 4.6), GREY, 1.2)
+    s.line(*p(0, 0), *p(7.4, 3.7), GREY, 1.5, '6 5')
+    s.text(p(7.3, 0)[0], p(0, 4.05)[1], t['of'], at='middle', size=15)
+    s.line(*p(5, 4), *p(5.6, 2.8), INK, 2, '4 4')
+    a, b, c = p(5.6 - .22, 2.8 - .11), p(5.6 - .33, 2.8 + .11), p(5.6 - .11, 2.8 + .22)
+    s.curve([a, b, c], INK, 1.5)
+    s.arrow(*p(0, 0), *p(5, 4), ORANGE, 4)
+    s.arrow(*p(0, 0), *p(2, 1), BLUE, 5)
+    s.dot(*p(5.6, 2.8), INK, 5)
+    s.text(p(2, 0)[0] - 6, p(0, .62)[1], f'{t["x"]} = (2{t["sep"]}1)', at='start', bold=True)
+    s.text(p(4.8, 0)[0], p(0, 4.2)[1], f'{t["ax"]} = (5{t["sep"]}4)', at='end', bold=True)
+    s.text(p(5.6, 0)[0] + 4, p(0, 2.35)[1], f'{t["foot"]} = ({num(5.6)}{t["sep"]}{num(2.8)})', at='start', bold=True)
+    return s
+
+
+def speeds(t, num):
+    s = Sheet(700, 350)
+    x0, y0, u, v = 80, 290, 21, 230
+    for q in (0, .5, 1):
+        s.line(x0, y0 - v * q, x0 + 25 * u, y0 - v * q, '#e6e6e6' if q else GREY, 1.3)
+        s.text(x0 - 10, y0 - v * q + 5, f'{round(100 * q)} %', GREY, at='end', size=14)
+    s.line(x0, y0, x0, y0 - v - 8, GREY, 1.3)
+    s.text(20, 28, t['share'], at='start')
+    for k in range(5, 26, 5):
+        s.line(x0 + u * k, y0, x0 + u * k, y0 + 5, GREY, 1.3)
+        s.text(x0 + u * k, y0 + 22, num(k), GREY, size=14)
+    s.text(x0 + 25 * u, y0 + 46, t['number'], at='end')
+    for (small, large), word, colour, at in zip(((.99, 1.01), (4, 5), (1, 3)), t['speeds'], (GREY, BLUE, ORANGE), ((13, -22), (6, -4), (3, -3)), strict=True):
+        pts = [(x0 + u * k, y0 - v * left(small, large, k)) for k in range(26)]
+        s.curve(pts, colour, 1.8)
+        for x, y in pts:
+            s.dot(x, y, colour, 3.5)
+        k = at[0]
+        s.text(pts[k][0] + (0 if k == 13 else 12), pts[k][1] + at[1], word, at='middle' if k == 13 else 'start', bold=True)
+    return s
+
+
+def failures(t, num):
+    s = Sheet(700, 310)
+    for i in range(3):
+        x0, y0, r = 118 + 232 * i, 130, 88
+        s.line(x0 - 104, y0, x0 + 104, y0, '#d8d8d8', 1.2)
+        s.line(x0, y0 - 104, x0, y0 + 104, '#d8d8d8', 1.2)
+        if i == 0:
+            s.line(x0 - 84, y0 + 84, x0 + 84, y0 - 84, GREY, 2, '7 5')
+            s.arrow(x0, y0, x0 + 62, y0 + 62, ORANGE, 4)
+            s.text(x0 - 102, y0 - 112, t['strongest'], at='start', size=14)
+            s.text(x0 + 66, y0 + 80, f'(1{t["sep"]}−1)', size=15)
+        else:
+            path = slips(SWAP if i == 1 else TURN, (1, 0), 1 if i == 1 else 3)
+            for k, (a, b) in enumerate(path):
+                s.arrow(x0, y0, x0 + r * a, y0 - r * b, BLUE if k == 0 else ORANGE, 4)
+        if i == 1:
+            pts = [(x0 + 78, y0 - 26), (x0 + 72, y0 - 52), (x0 + 52, y0 - 72), (x0 + 26, y0 - 78)]
+            s.curve(pts, INK, 1.8)
+            s.arrow(*pts[-2], *pts[-1], INK, 1.8, head=9)
+            s.arrow(*pts[1], *pts[0], INK, 1.8, head=9)
+        if i == 2:
+            for q in range(4):
+                s.arc(x0, y0, 58, 90 * q + 14, 90 * q + 72, INK, 1.8)
+            for dx, dy, ex, ey in ((22, -54, 14, -57), (-54, -22, -57, -14), (-22, 54, -14, 57), (54, 22, 57, 14)):
+                s.arrow(x0 + dx, y0 + dy, x0 + ex, y0 + ey, INK, 1.8, head=9)
+        s.text(x0, 264, t['fails'][i], bold=True)
+        s.text(x0, 288, t['notes'][i])
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = crate, fan, race, foot, speeds, failures, road
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

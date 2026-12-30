@@ -107,7 +107,7 @@ In the last machine the arrow turns so slowly that it seems to stand still. Some
 
 ## The arrow that stood still
 
-At a quarter to six Oliver wanted to do it all again with a slip of his own choice. He put in $(1,-1)$. Out came $(1,-1)$. He put it in again, and again it came back the same.
+At a quarter to six Oliver wanted to do it all again with a start of his own choice. He wrote $(1,-1)$ on the back of a used slip and put it in. Out came $(1,-1)$. He put it in again, and again it came back the same.
 
 "It has stopped at once!" he cried. "The number is one!" And he painted a neat $1$ on the lid.
 
