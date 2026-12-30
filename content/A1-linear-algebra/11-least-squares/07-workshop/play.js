@@ -32,12 +32,12 @@ Tales.start('covered-sunday', (box, lang) => {
     kids.push(el('path', { d: 'M' + pts.join(' L'), fill: 'none', stroke: GREEN, 'stroke-width': 4, 'stroke-linecap': 'round' }));
     SEEN.forEach((y, t) => kids.push(dot(t, y, INK)));
     if (lifted) {
-      kids.push(line(X(LAST), Y(TREE[LAST]), X(LAST), Y(v), RED, 5, { 'stroke-dasharray': '2 9' }), dot(LAST, TREE[LAST], INK), text(X(LAST) + 14, Y(TREE[LAST]) + 6, '8', INK, 18, 'start'));
+      kids.push(line(X(LAST), Y(TREE[LAST]), X(LAST), Y(v), RED, 5, { 'stroke-dasharray': '2 9' }), dot(LAST, TREE[LAST], INK), text(X(LAST) + 20, Y(TREE[LAST]) + 6, '8', INK, 18, 'start'));
     } else {
       // the hand covers the whole column, so its place gives no hint
       kids.push(el('rect', { x: X(LAST) - 15, y: Y(9) - 4, width: 30, height: Y(0) - Y(9) + 2, rx: 14, fill: SKIN, stroke: INK, 'stroke-width': 1.6 }), text(X(LAST), Y(1.8) + 7, '?', INK, 22));
     }
-    kids.push(dot(LAST, v, GREEN), text(X(LAST) + 14, Y(v) + (v < 0.5 ? -8 : 6), num(v, 2), GREEN, 18, 'start'));
+    kids.push(dot(LAST, v, GREEN), text(X(LAST) + 20, Y(v) + (v < 0.5 ? -8 : 6), num(v, 2), GREEN, 18, 'start'));
     svg.replaceChildren(...kids);
     picks.forEach((b, d) => b.setAttribute('aria-pressed', String(d === degree)));
     hand.textContent = lifted ? (vi ? 'Che lại' : 'Cover it again') : (vi ? 'Nhấc bàn tay' : 'Lift the hand');
