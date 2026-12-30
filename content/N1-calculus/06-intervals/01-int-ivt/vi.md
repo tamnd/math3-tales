@@ -1,256 +1,204 @@
 ---
 title: Con đường không bỏ sót độ cao nào
+form: 2
+quote: "Cánh cửa đề một nghìn mét thì tôi có rồi. Giờ chỉ còn thiếu một nghìn mét."
+by: "Bác Imsoll dẫn đường, lưng cõng cánh cửa"
 ---
 
-::: riddle
-| Hỏi tôi ở chỗ nào đây,
-| tôi im. Mà tránh mặt này được sao.
-| Đi từ thấp, đến nơi cao,
-| một lần, ba bận, thế nào cũng qua.
+Căn lều được cõng từ thung lũng lên thành bốn mươi ba mảnh, và mảnh duy nhất đã hoàn chỉnh là tấm biển đồng gắn trên cửa. Biển đề: **1000 m**. Chẳng ai hỏi ý kiến quả núi trước. Hội leo núi đã trả tiền đồng, tính theo từng chữ, nên phần còn lại là việc của bác Imsoll dẫn đường: căn lều phải đứng bên con đường mòn, ở độ cao đúng một nghìn mét.
 
-*Chương 6. Căn lều ở độ cao nghìn mét*
+Bác Imsoll là một ông già quàng khăn xám, xong việc này mới làm sang việc khác. Bác đặt cánh cửa xuống. Rồi bác ngồi lên cánh cửa. Rồi bác mới kể cho Alice và Oliver nghe những gì người ta biết về con đường. Đường bắt đầu ở một cây cầu, độ cao 800 mét. Đường kết thúc ở một nhà nguyện, độ cao 1300 mét. Trên bản đồ, đường dài 3200 mét, và chưa ai từng ghi lại các độ cao ở giữa.
+
+"800 thì thấp quá, 1300 thì cao quá," Oliver nói. "Vậy là 1000 phải nằm đâu đó dọc đường."
+
+"Cháu thấy nó ở đấy rồi à?" bác Imsoll hỏi.
+
+Oliver chưa thấy. Cậu chỉ chắc chắn thế, giống như trong bóng tối ta chắc chắn vẫn còn một bậc thang nữa, ngay trước khi bước hụt. Một con đường đi từ 800 lên 1300 có buộc phải qua 1000 không? Biết đâu đường lại bỏ sót đúng cái độ cao mà người ta đang cần? Và nếu quả có chỗ ấy, làm sao tìm ra mà không phải đo cả con đường?
+
+## Nửa đường, rồi nửa của nửa đường
+
+Gọi $x$ là khoảng cách từ cây cầu, tính bằng mét trên bản đồ, và $h(x)$ là độ cao của con đường tại chỗ ấy. Như vậy $h$ là một **hàm số**: mỗi chỗ ứng với đúng một độ cao. Ta mới biết hai giá trị, $h(0)=800$ và $h(3200)=1300$.
+
+![Hình 1. Tất cả những gì biết được vào buổi sáng: hai độ cao. Đường nét đứt là độ cao ghi trên tấm biển. Con đường có buộc phải gặp đường nét đứt không?](figs/01-vi.svg)
+
+Oliver được giao chiếc cao kế. Đó là một chiếc khí áp kế đã được dạy cho nói bằng mét: càng lên cao, không khí đè xuống càng nhẹ. Cậu muốn cứ mỗi bước lại ngó cao kế một lần. Nhưng bác Imsoll bảo cậu đi thẳng đến giữa đường, đến $x=1600$. Ở đó cao kế chỉ 993. Chưa tới 1000.
+
+Mới đọc một lần mà đã bớt được nửa công việc. Nửa đầu của con đường đi từ chỗ chưa tới đến một chỗ cũng chưa tới, nên không ai nói được gì về nửa ấy. Nửa sau đi từ chỗ chưa tới đến chỗ đã vượt, nên cũng đáng tin như cả con đường lúc đầu. Oliver giữ lại nửa sau, đi đến giữa nửa ấy và nhìn cao kế lần nữa.
+
+| Đoạn đang giữ | Điểm giữa | Độ cao ở đó | Giữ tiếp |
+|---|---:|---:|---|
+| 0 đến 3200 | 1600 | 993, chưa tới | nửa bên phải |
+| 1600 đến 3200 | 2400 | 1062, đã vượt | nửa bên trái |
+| 1600 đến 2400 | 2000 | 987, chưa tới | nửa bên phải |
+| 2000 đến 2400 | 2200 | 1014, đã vượt | nửa bên trái |
+| 2000 đến 2200 | 2100 | 996, chưa tới | nửa bên phải |
+| 2100 đến 2200 | 2150 | 1006, đã vượt | nửa bên trái |
+
+Cách làm này gọi là **chia đôi**, và chỉ có một quy tắc: giữ lại nửa có đầu trái chưa tới 1000 và đầu phải đã tới hoặc đã vượt 1000. Dù cao kế ở điểm giữa chỉ bao nhiêu, vẫn luôn có một nửa như thế. Nếu điểm giữa chưa tới 1000, điểm ấy thành đầu trái mới. Nếu đã tới hoặc đã vượt, điểm ấy thành đầu phải mới.
+
+![Hình 2. Những đoạn Oliver giữ lại. Đoạn dưới dài bằng nửa đoạn trên. Đầu trái chưa tới 1000, đầu phải đã tới hoặc đã vượt.](figs/02-vi.svg)
+
+Đọc thêm ba lần, ở 2125, 2112,5 và 2118,75, cậu được 1001, 998,5 và 999,75. Đoạn còn lại đi từ 2118,75 đến 2125, tức là dài 6,25 mét. Căn lều dài 7 mét. Đặt một căn lều 7 mét trùm lên một đoạn 6,25 mét thì chỗ cần tìm nằm ở đâu trong đoạn cũng được che kín.
+
+"Thế là xong," bác Imsoll nói rồi đứng dậy khỏi cánh cửa.
+
+## Vì sao chỗ ấy không trốn được
+
+Với thợ dựng lều, đến đây là xong. Với Alice thì chưa. Căn lều che kín chỗ cần tìm, nhưng trước hết chỗ ấy phải có thật đã. Chia đôi một nghìn lần thì được một nghìn đoạn ngắn, mà không đoạn nào nói rằng bên trong có một nơi cao đúng 1000. Một bảng số dài cho ta lý do để hy vọng, chưa phải là một chứng minh.
+
+Vậy ta chia tiếp, không phải bằng chân mà trong ý nghĩ, và không bao giờ dừng. Đoạn sau nằm trong đoạn trước, và độ dài của chúng giảm dần về 0. Ở truyện 1.6 ta đã gặp những đoạn lồng nhau như thế: có đúng một điểm nằm trong tất cả các đoạn. Gọi điểm ấy là $c$. Con đường tại $c$ cao bao nhiêu?
+
+Giả sử có người bảo: "994 mét." Tức là còn thấp hơn 6 mét. Bây giờ mới cần đến việc con đường không có chỗ nhảy bậc, và cần nhớ lại điều đó nghĩa là gì ở Chương 5. Đó là một cuộc cá cược. Bạn ra một sai số, nhỏ bao nhiêu tùy bạn, và tôi phải tìm được một quãng đường quanh $c$ mà trên đó độ cao chỉ lệch khỏi $h(c)$ ít hơn sai số ấy. Nếu lần nào tôi cũng tìm được, hàm số **liên tục** tại $c$.
+
+Alice ra sai số 5 mét. Con đường liên tục, nên phải có một quãng như thế, chẳng hạn 20 mét về mỗi phía của $c$. Trên cả quãng ấy, độ cao nằm giữa 989 và 999. Nghĩa là cả quãng ấy đều chưa tới 1000.
+
+![Hình 3. Nếu độ cao tại $c$ là 994 thì cả một quãng quanh $c$ đều chưa tới 1000. Nhưng khi chia đủ nhỏ, cả đoạn sẽ nằm gọn trong quãng ấy, mà đầu phải của đoạn thì không được phép chưa tới.](figs/03-vi.svg)
+
+Trong khi đó các đoạn của ta cứ khép lại quanh $c$. Sau tám lần chia, đoạn chỉ còn dài 12,5 mét và vẫn chứa $c$, nên cả đoạn nằm gọn trong quãng kia. Thế thì đầu phải của đoạn cũng chưa tới 1000. Mà điều này không thể xảy ra, vì theo quy tắc, không đầu phải nào chưa tới 1000 cả.
+
+Nếu quãng quanh $c$ ngắn hơn 20 mét, ta chia thêm vài lần nữa, và chia thì bao nhiêu lần cũng được. Nếu có người không nói 994 mà nói 999,9, Alice ra sai số 0,05 thay vì 5. Còn nếu có người bảo $c$ cao quá 1000 thì chuyện y như vậy xảy ra ở phía bên kia: đầu trái cũng sẽ vượt 1000, mà không đầu trái nào vượt cả. Độ cao tại $c$ không thể thấp hơn 1000, cũng không thể cao hơn 1000. Chỉ còn lại một con số.
+
+Trên con đường này, chỗ ấy ở $x=2120$. Không lần chia nào rơi trúng vào đó, vì cắt 3200 thành một nửa, một phần tư, một phần tám và tiếp nữa thì không bao giờ gặp 2120. Các đoạn chỉ khép lại quanh chỗ ấy từ hai phía. Như thế đã đủ để chứng minh rằng chỗ ấy có thật.
+
+Trong lý lẽ này không có gì dính dáng đến núi. Lý lẽ ấy dùng được cho mọi hàm số không có chỗ nhảy bậc trên một đoạn có đủ hai đầu, và cho mọi giá trị nằm giữa hai giá trị ở hai đầu. Đây là **định lý giá trị trung gian**. "Trung gian" nghĩa là ở giữa, và định lý hứa rằng không giá trị nào ở giữa bị bỏ sót.
+
+## Ba con đường bỏ sót thật
+
+Lý lẽ trên dùng đến ba điều. Bỏ đi một điều là lời hứa mất hiệu lực.
+
+| Ta đã dùng | Nếu thiếu | Hỏng ở đâu |
+|---|---|---|
+| Độ cao không nhảy bậc | Tại một chỗ, đường nhảy từ 996 lên 1010 | Quanh $c$ không có quãng nào mà mọi độ cao đều gần $h(c)$ |
+| Con đường liền một mạch | Một khúc đường bị rào lại | $c$ có thể nằm trong khúc bị rào |
+| Trục số có đủ mọi điểm | Có người chỉ cho dùng phân số để ghi khoảng cách | Các đoạn khép lại quanh một điểm không có mặt |
+
+![Hình 4. Ba cách để bỏ sót một độ cao: nhảy bậc, thiếu một khúc, và trục số chỉ có phân số.](figs/04-vi.svg)
+
+Cách thứ ba nghe xa vời, nhưng lại lâu đời nhất. Lấy hàm số $x^2$ với $x$ từ 1 đến 2. Giá trị đi từ 1 đến 4, nên số 2 nằm ở giữa. Nếu chỉ được dùng phân số, đường cong sẽ đi từ dưới 2 lên trên 2 mà không lúc nào bằng 2, vì không phân số nào có bình phương bằng 2. Đó là lý do Chương 1 đã tốn bao công sức để lấp các lỗ hổng trên trục số. Người đi đường được yên tâm là nhờ những lỗ hổng ấy đã được lấp.
+
+## Hai chỗ còn tốt hơn
+
+Tối đầu tiên, căn lều đã đứng đó, đủ bốn mươi ba mảnh, tấm biển nằm trên cửa. Gió tìm thấy căn lều ngay lập tức. Gần đấy lại chẳng có suối, thế là Oliver bị sai xuống dốc lấy nước. Cậu mang theo cả cao kế, vì đã quen tay.
+
+::: {.verse}
+**Tấm biển trên cửa**
+
+| Tiền đồng đã trả đủ,
+| Biển đồng đã gắn xong.
+| "Một nghìn mét", biển bảo,
+| Lều đâu dám cãi không.
+|
+| Chia đôi rồi chia nữa,
+| Đến chín lượt mới ra.
+| Bốn mươi ba mảnh gỗ
+| Ghép thành một mái nhà.
+|
+| Oliver xuống dốc
+| Tìm nước, gặp suối trong.
+| Cao kế: "Một nghìn mét!"
+| Cậu giấu kín trong lòng.
+|
+| Thấp hơn một quãng nữa,
+| Đầy nắng với dâu tươi.
+| "Có ít nhất một chỗ",
+| Nghe kỹ mới buồn cười.
 :::
 
-::: sofar
-**Chuyện đã qua.** Oliver và Alice đang đi ngược một dòng sông không bao giờ ngừng, vì có ai đó ở đầu nguồn đã hỏi họ: tại một khoảnh khắc, nước chảy nhanh bao nhiêu? Tuần trước họ ở nhà đo nước, nơi có một cây bút vẽ dòng sông suốt ngày mà không nhấc lên lần nào. Từ cửa sổ nhà ấy, tối nào cũng thấy một ngọn đèn trên sườn núi, cho đến thứ Tư. Từ thứ Năm trên ấy tối om. Bây giờ họ mang theo một gói đồ gửi cho chủ của ngọn đèn.
+Con đường đâu phải một cái thang. Đường leo qua một cái gò cao 1026 mét, xuống một chỗ trũng 974 mét, rồi mới leo tiếp. Vì thế đường ở độ cao 1000 mét tới ba lần: cách cây cầu chừng 1056 mét, rồi 1550 mét, rồi 2120 mét.
+
+![Hình 5. Toàn bộ con đường. Đường gặp độ cao trên tấm biển ba lần, còn cách chia đôi chỉ tìm ra một. Tính đến vạch xám thì cả hai đầu đều chưa tới 1000.](figs/05-vi.svg)
+
+Chỗ này đáng nhìn kỹ, vì đây là những điều định lý không nói. Định lý nói rằng có *ít nhất một* chỗ. Định lý không nói có bao nhiêu chỗ, cũng không nói bạn sẽ gặp chỗ nào.
+
+Hãy nhìn thêm 1800 mét đầu, tính đến vạch xám. Quãng ấy bắt đầu ở 800 và kết thúc ở 974. Cả hai đầu đều chưa tới, nên định lý im lặng, và buổi sáng Oliver không trông cậy vào nửa đường đã bỏ đi là phải. Nhưng im lặng không có nghĩa là "không có". Trong 1800 mét ấy, con đường ở độ cao 1000 hai lần.
+
+## Một phương trình cũng leo con đường này
+
+Người không có lều để dựng thì cần định lý này làm gì? Đây là một phương trình mà các mẹo học ở trường đều chịu thua:
+
+$$x^3-x-1=0$$
+
+Gọi vế trái là $p(x)$. Ta có $p(1)=-1$, còn thấp hơn 0, và $p(2)=5$, đã vượt 0. Một đa thức chỉ gồm phép nhân và phép cộng nên không có chỗ nhảy bậc. Vậy ở đâu đó giữa 1 và 2, đa thức bằng đúng 0. Ta biết điều này khi còn chưa tìm được gì. Và chia đôi sẽ đưa ta đến gần chỗ ấy bao nhiêu tùy ý:
+
+| Đoạn đang giữ | Điểm giữa | Giá trị $p$ ở đó, khoảng |
+|---|---:|---:|
+| 1 đến 2 | 1,5 | 0,875 |
+| 1 đến 1,5 | 1,25 | −0,297 |
+| 1,25 đến 1,5 | 1,375 | 0,225 |
+| 1,25 đến 1,375 | 1,3125 | −0,052 |
+| 1,3125 đến 1,375 | 1,34375 | 0,083 |
+| 1,3125 đến 1,34375 | 1,328125 | 0,015 |
+
+Sau sáu bước, đáp số nằm giữa 1,3125 và 1,328125. Đáp số ấy vào khoảng 1,3247. Số làm cho hàm số bằng 0 gọi là **nghiệm** của hàm số.
+
+![Hình 6. Đường cong $x^3-x-1$ đi từ dưới 0 lên trên 0. Đường cong không nhảy bậc, nên phải cắt trục ngang ở đâu đó giữa 1 và 2.](figs/06-vi.svg)
+
+Chia đôi hai mươi lần thì một đoạn dài 1 còn ngắn hơn một phần triệu, vì $2^{20}$ lớn hơn một triệu. Nhiều chương trình máy tính làm việc theo cách này, hoặc khởi đầu theo cách này. Cách này chỉ có một điểm yếu, và Oliver đã biết điểm yếu ấy từ chiếc cao kế. Khi đã gần đích, số chỉ gần bằng 1000, và một sai số nhỏ của dụng cụ có thể biến "chưa tới" thành "đã vượt". Một khi độ chênh còn nhỏ hơn sai số, chia đôi thêm chỉ là đi bộ thêm.
+
+## Con đường đã đi
+
+![Hình 7. Từ hai lần đọc đến một chỗ chắc chắn có thật. Ô cuối là những điều định lý để ngỏ.](figs/07-vi.svg)
+
+Buổi tối, bác Imsoll đọc lại tờ chỉ dẫn, xem có dòng nào nhắc đến nước không. Không có. Alice viết vào mặt sau tờ giấy:
+
+::: {.verse}
+**Chia đôi**
+
+| Đầu này chưa tới nghìn cao,
+| Đầu kia đã vượt, bước vào giữa ngay.
+| Nửa nào còn chỗ đổi thay,
+| Giữ nguyên nửa ấy, nửa này bỏ qua.
+| Chia hoài, chỗ ấy hiện ra,
+| Độ cao chẳng lệch, đúng là một nghìn.
+| Gặp đường đứt khúc thì xin
+| Đi xem tận chỗ, chớ tin lời đồn.
+| Hai đầu cùng thấp, đừng buồn:
+| Biết đâu ở giữa có cồn đất cao.
 :::
 
-Căn lều nằm bên đường, ở độ cao đúng một nghìn mét. Bác trông thước nước nói chắc như vậy, và mảnh giấy dán trên gói đồ cũng ghi vậy. Người ta chỉ biết có thế.
-
-"Lều thấp lắm," bác nói. "Đêm thứ Tư tuyết trên vách đá đổ xuống, dày ba mét, phủ kín cả con đường. Lều ở dưới đó. Bà ấy có mỗi một ngọn đèn, và đèn cũng là bếp sưởi. Dầu đủ đến thứ Bảy."
-
-"Mà hôm nay là Chủ nhật," Alice nói.
-
-"Thế thì đào thôi," Oliver nói. Cậu đã cầm sẵn cái xẻng.
-
-"Đào ở đâu?" bác hỏi.
-
-Họ đang đứng trước cửa nhà bác. Trước mặt họ, tuyết dốc lên rồi mất vào trong mây, trắng lẫn vào trắng. Cứ cách một quãng lại có một đầu cọc nhô ra khỏi tuyết. Con đường chỉ còn lại chừng ấy để mà nhìn. Cọc không ghi số, lều không có ống khói nào đáng kể, và chẳng có tấm biển nào.
-
-"Đường bắt đầu từ đây," bác nói. "Chỗ này cao tám trăm mét so với mặt biển. Đường hết ở trên sống núi, ngay cửa nhà ông dẫn đường, chỗ ấy một nghìn ba trăm. Đào một cái hố mất một tiếng. Còn con đường dài hai nghìn không trăm bốn mươi tám mét."
-
-Oliver nhìn cái xẻng của mình.
-
-"Nhưng bác cho mượn được cái này," bác nói. Bác mang ra một cái hộp da. Trong hộp là một mặt kính tròn, có một cây kim và một vòng số tính bằng mét. "Kính đo độ cao. Càng lên cao thì không khí ở trên đầu mình càng ít, và cái kính này cảm thấy được. Treo nó lên cọc, nó sẽ nói con đường dưới tuyết cao bao nhiêu. Ba mét tuyết bác trừ sẵn rồi."
-
-Cái kính được treo lên cây cọc cạnh cửa, và cây kim không làm gì cả.
-
-"Nó đang nghĩ," bác nói. "Lần nào cũng phải để nó ngoài lạnh mười lăm phút thì kim mới đứng yên. Gõ vào là nó nghĩ lại từ đầu."
-
-Họ chờ mười lăm phút. Rồi kim chỉ 800, còn trên đầu Euclid có một chỏm tuyết.
-
-![Hình 1. Con đường từ nhà đo nước lên sống núi. Chỉ có các đầu cọc nhô ra khỏi tuyết. Ở trong mây con đường làm gì thì không ai nhìn thấy.](figs/1-slope.svg)
-
-## Cái thang bằng cọc
-
-"Cứ ba mươi hai mét có một cây cọc," Oliver nói, vì cậu đã hỏi. "Sáu mươi tư đoạn, vậy là sáu mươi lăm cọc. Cọc đầu và cọc cuối mình biết rồi. Còn sáu mươi ba. Mình treo kính lên từng cọc, cọc nào kính chỉ một nghìn thì đào."
-
-"Sáu mươi ba lần mười lăm phút," Alice nói. "Là mười lăm tiếng bốn mươi lăm phút. Bốn rưỡi đã tối rồi."
-
-"Thì mình mang hai cái đèn."
-
-"Thế nếu không cọc nào chỉ một nghìn?"
-
-"Kiểu gì chẳng có một cọc."
-
-"Có thật không?" Alice hỏi. Cô chỉ vào trong nhà. Bên cạnh cái trống có cái thang lên gác xép. "Một bậc ở chín mươi xăng-ti-mét, bậc sau ở một trăm hai mươi. Nếu cái lều của anh nằm ở đúng một mét thì chẳng có bậc nào cho nó. Cái thang bỏ sót nó. Mấy cây cọc của anh cũng là một cái thang. Cọc này chín trăm chín mươi mấy, cọc sau một nghìn mấy, còn một nghìn thì chẳng ở đâu."
-
-Oliver nhìn cái thang rất lâu. Cậu đặt tay lên một bậc, rồi lên bậc tiếp theo. Ở giữa hai bậc, tay cậu lơ lửng trong không khí, chẳng tựa vào đâu.
-
-"*Cọc* thì bỏ sót được," cậu nói. "Đường thì không."
-
-"Vì sao?"
-
-"Vì anh đi bộ trên đường. Anh có nhảy từ cọc này sang cọc kia đâu. Anh bắt đầu ở dưới này, chỗ này thấp quá. Cuối cùng anh ở trên kia, chỗ kia cao quá. Ở giữa thì lên xuống thế nào cũng được, kệ. Nhưng chân anh lúc nào cũng ở trên đường, mà đường thì không có chỗ nào hẫng. Nó giống cây bút." Cậu chỉ cái trống, nơi nét xanh vẫn đang bò. "Cây bút không thể đi từ mực nước thấp lên mực nước cao mà bỏ qua khúc giữa. Muốn bỏ qua thì nó phải nhấc lên."
-
-Bác trông thước nước gật đầu, như thể có người vừa khen con bác.
-
-"Vậy là có một chỗ như thế," giáo sư nói. Ông đang cài cúc áo khoác. "Tốt. Biết được điều ấy trước khi đi vào tuyết là đáng giá. Chúng ta không biết nó *ở đâu*, nhưng biết là không ai quên làm ra nó."
-
-![Hình 2. Cái thang có một bậc dưới vạch đỏ và một bậc trên vạch đỏ, không có bậc nào nằm đúng vạch. Con đường lúc đầu ở dưới vạch, lúc cuối ở trên vạch, nên nó phải cắt vạch.](figs/2-ladder.svg)
-
-## Dưới và trên
-
-Phải treo kính bao nhiêu lần thì tìm ra chỗ ấy? Có sáu mươi ba cây cọc, mà chỗ ấy lại có thể nằm giữa hai cọc. Bạn hãy đặt ngón tay lên Hình 1, vào nơi bạn sẽ đo đầu tiên, rồi hẵng đọc tiếp.
-
-Oliver không đo ở cọc thứ nhất. Cậu cũng chẳng nói vì sao. Cậu vừa đếm vừa đi qua nó, đi qua cả cọc thứ hai, và mọi người phải chạy theo cậu.
-
-"Sao anh không dừng?" Alice gọi.
-
-"Vì cọc đầu *chắc chắn* là thấp quá rồi! Mất mười lăm phút để nghe một điều mình đã biết. Anh muốn nghe điều mình chưa biết cơ." Cậu lấy đầu gối rẽ tuyết mà đi. "Anh ra chính giữa. Nếu ở đấy thấp quá thì khỏi cần nửa dưới nữa. Nếu cao quá thì khỏi cần nửa trên. Nó nói gì thì nói, nửa con đường cũng biến mất. Có mười lăm phút thôi đấy!"
-
-Đi trong mây thấy đường dài. Đứng ở cọc này chỉ nhìn được đến cọc sau.
-
-"Hai mươi chín," Oliver đếm. "Ba mươi."
-
-"Đầu gối em bảo là mình đang xuống dốc," Alice nói. "Mà xuống một lúc lâu rồi."
-
-"Đừng nói chuyện với anh, anh đang đếm. Ba mươi mốt. Ba mươi hai. Đây rồi!"
-
-Cậu treo kính lên, và cả nhóm giậm chân suốt mười lăm phút. Cây kim bò, rồi dừng. Nó chỉ 993.
-
-"Dưới," Oliver nói. "Thiếu bảy mét! Còn sống núi thì trên. Ở đây dưới, ở kia trên, khoảng giữa không có chỗ nào hẫng. Vậy thế nào cũng có một chỗ từ đây lên sống núi. Đi thôi."
-
-Alice đã cắt một dải giấy dài ở cuối cuốn sổ. Cô vẽ con đường lên đó, rồi ghi dấu trừ ở đầu bên trái, nghĩa là dưới, và dấu cộng ở đầu bên phải, nghĩa là trên. Bây giờ cô ghi thêm một dấu trừ vào chính giữa.
-
-Họ lại đo ở chính giữa của đoạn còn lại, chỗ cọc bốn mươi tám: 1.062. Trên. Thế là phải quay xuống. Cọc bốn mươi: 987, dưới. Cọc bốn mươi tư: 1.014, trên. Họ đi lên rồi lại đi xuống, và lần nào quãng đường cũng chỉ còn một nửa.
-
-"Lần nào cũng một kiểu," Alice nói giữa hai lần đo. Cô hà hơi vào ngón tay. "Bên trái là dấu trừ, bên phải là dấu cộng. Anh làm cho đoạn đường ngắn lại, nhưng hai cái dấu ấy thì anh giữ chặt."
-
-"Mẹo chỉ có thế thôi," Oliver nói. "Miễn là một đầu ở dưới, một đầu ở trên, thì nó không chạy đi đâu được. Như con cừu bị hai con chó kẹp ở giữa."
-
-| Lần đo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| Cách đầu đường, m | 1.024 | 1.536 | 1.280 | 1.408 | 1.344 | 1.376 | 1.360 | 1.352 | 1.356 |
-| Độ cao, m | 993 | 1.062 | 987 | 1.014 | 997 | 1.005 | 1.001 | 999 | 1.000 |
-| Dưới hay trên | − | + | − | + | − | + | + | − | |
-
-Ba lần cuối cái kính không treo trên cọc nữa. Oliver đếm bước chân ra từng mét, rồi giơ kính lên bằng bàn tay đeo găng. Lần thứ bảy kính chỉ 1.001, và suýt nữa thì cậu đào luôn. Lần thứ tám kính chỉ 999. Chỗ ấy ở thấp hơn tám mét đường.
-
-"Giữa hai dấu chân này," cậu nói, "có một nghìn." Cậu đứng vào chính giữa. Lại mười lăm phút, và không ai gõ vào kính.
-
-Kính chỉ 1.000. Không hơn một sợi tóc, không kém một sợi tóc.
-
-"Chín lần," Alice nói. "Không phải sáu mươi ba. Anh có biết anh đã đi bao nhiêu không? Hai nghìn không trăm bốn mươi tư mét. Thiếu bốn mét là đủ cả con đường, vậy mà anh chỉ biết có chín chỗ trên đó."
-
-"Anh cần có một chỗ thôi," Oliver nói, và cậu cắm xẻng xuống.
-
-![Hình 3. Dải giấy của Alice. Ở mỗi hàng, đoạn màu vàng có dấu trừ ở đầu trái và dấu cộng ở đầu phải. Đo ở chính giữa thì bỏ đi được một nửa.](figs/3-strip.svg)
-
-## Cái ghế băng
-
-Họ thay nhau đào. Xuống một mét là tuyết. Xuống hai mét là tuyết. Xuống ba mét thì cái xẻng chạm vào gỗ, và Oliver hét to đến nỗi trên vách đá lại rơi thêm một ít.
-
-"Mái lều!" cậu hét. "Có ai không! Có ai ở dưới ấy không!"
-
-Họ lấy găng tay quét cho sạch. Đấy là một tấm gỗ bào, dài, hẹp, sơn xanh. Đầu này có một cái tay vịn bằng sắt, và đầu kia cũng có một cái.
-
-"Mái này nhỏ nhỉ," giáo sư nói rất dè dặt.
-
-Đấy là một cái ghế băng. Trên lưng ghế có tấm biển đồng, và Alice lấy tay áo lau nó.
-
-> *Edmund & Sons, chi nhánh Ghế băng. Ngắm cảnh từ độ cao đúng 1.000 mét. Hai đồng cho mỗi nửa giờ đã bắt đầu. Dưới tuyết cũng tính.*
-
-Một lúc lâu không ai nói gì. Cảnh để ngắm là một bức tường trắng, cách mắt hai mươi xăng-ti-mét. Euclid nhảy xuống hố, xoay hai vòng rồi ngồi lên ghế. Thế là mất hai đồng.
-
-"Nhưng chỗ này *đúng* mà," Oliver nói. "Chính nó cũng viết thế! Một nghìn, không sai một tẹo. Mà bác ấy bảo lều ở đúng một nghìn." Cậu đào sang trái một ít, đào sang phải một ít, và ở đâu cũng là đường. "Hay là họ dời lều đi rồi."
-
-"Chẳng ai dời lều cả," Alice nói. Cô đang nhìn dải giấy. Cô từ từ đặt một ngón tay lên đó, trước cái dấu trừ ở giữa một chút. "Anh Oliver. Nửa dưới anh làm gì với nó rồi?"
-
-"Anh bỏ đi rồi."
-
-"Vì sao?"
-
-"Vì nó..." Cậu ngừng lại. "Đầu đường là dưới, ở giữa cũng là dưới. Vậy thì ở đấy không có chỗ nào..."
-
-"Đầu gối em đã xuống dốc," Alice nói. "Trước cọc ba mươi hai. Em có bảo, mà anh thì đang đếm. Đã xuống lâu như thế thì trước đó phải lên rồi chứ." Cô lấy bút chì vẽ một nét, từ đầu bên trái đi lên quá vạch đỏ, xuống lại chỗ chính giữa, rồi lên lần nữa tới sống núi. "Anh nói câu nào cũng đúng. Từ đây lên sống núi có một chỗ cao một nghìn. *Có* thật. Mình đang ngồi trên nó đấy. Anh đâu có nói là chỉ có một chỗ ấy thôi."
-
-Oliver ngồi xuống cạnh con mèo.
-
-"Có chứ," một lúc sau cậu nói. "Chỉ là anh không nói ra miệng."
-
-"Loại ấy đắt nhất," giáo sư nói. "Điều gì nói ra miệng thì ít nhất còn có người cãi lại." Ông cũng ngồi xuống, và ngồi bốn thì ấm hơn. "Cháu hỏi có chỗ nào như thế không, và cháu nhận được một câu trả lời đúng: *có*. Câu trả lời ấy không phải là *ở đây*, cũng không phải là *chỉ ở đây*. Ông biết có những người lớn đã đào bao nhiêu năm ở đúng độ cao."
-
-![Hình 4. Con đường đi từ chỗ thấp quá đến chỗ cao quá cắt vạch ít nhất một lần. Nó cũng có thể cắt ba lần. Cách chia đôi tìm ra một chỗ cắt và không nói rằng còn chỗ khác.](figs/4-three.svg)
-
-::: {.play #over-under}
-![](figs/play-still.svg)
-
-**Dưới hay trên?** Mây che mất con đường. Hãy treo kính ít lần nhất có thể, đến khi kính chỉ đúng 1.000. Có ba con đường. Trên một con đường, việc chia đôi không bao giờ xong: bạn có nói được con đường ấy bị làm sao không? Trên giấy, một người vẽ một nét từ góc dưới bên trái lên góc trên bên phải mà không nhấc bút, rồi che đi. Người kia nói một chỗ, và chỉ được nghe "dưới" hoặc "trên".
-:::
+"Mai bác lại xuống núi," bác Imsoll nói. Hôm nay bác rời cây cầu lúc tám giờ và đến nhà nguyện lúc bốn giờ chiều. Mai bác cũng rời nhà nguyện lúc tám giờ, mà bác xuống dốc thì nhanh hơn lên dốc. Liệu có một chỗ nào mà cả hai ngày bác đều đi qua vào cùng một giờ không? Oliver bảo không, và đem quả trứng bữa sáng của mình ra cược. Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 
-Con đường là một hàm $f$. Với mỗi khoảng cách $x$ tính từ đầu đường, nó cho một độ cao $f(x)$. Con đường không có chỗ hẫng là một hàm **liên tục**. Khi đó ta có:
+> **Định lý giá trị trung gian.** Cho $f$ liên tục trên đoạn $[a,b]$ và $y$ là một số nằm giữa $f(a)$ và $f(b)$. Khi đó tồn tại $c\in[a,b]$ sao cho $f(c)=y$.
+>
+> **Trường hợp riêng.** Nếu $f$ liên tục trên $[a,b]$ và $f(a)<0<f(b)$, hoặc $f(a)>0>f(b)$, thì $f$ có nghiệm trong $[a,b]$.
+>
+> **Phương pháp chia đôi.** Sau $n$ lần chia, đoạn còn lại dài $\dfrac{b-a}{2^n}$. Độ dài ấy không quá $\tau$ ngay khi $2^n\ge\dfrac{b-a}{\tau}$.
+>
+> **Ảnh của một khoảng là một khoảng.** Nếu $f$ liên tục trên một khoảng $I$ thì tập hợp mọi giá trị của $f$ lại là một khoảng, hoặc chỉ là một điểm.
 
-> **Định lý giá trị trung gian.** Cho $f$ liên tục trên cả đoạn $[a,b]$, và $h$ là một số nằm giữa $f(a)$ và $f(b)$. Khi đó có ít nhất một $c$ trong $[a,b]$ sao cho $f(c)=h$.
+Cách đọc các ký hiệu: $[a,b]$ là đoạn từ $a$ đến $b$, gồm mọi số từ $a$ đến $b$, kể cả hai đầu. Dấu $\in$ đọc là "thuộc". Chữ Hy Lạp $\tau$ đọc là "tau", là sai số mà ta chấp nhận. Chữ **khoảng** trong câu cuối dùng theo nghĩa rộng: một phần của trục số không có lỗ hổng, lấy cả hai đầu, bỏ đầu, hay dài vô tận đều được.
 
-Cách chia đôi của Oliver cũng chính là chứng minh. Cậu bắt đầu với $[a,b]$, một đầu ở dưới $h$ và đầu kia ở trên. Cậu đo ở chính giữa rồi giữ lại nửa nào vẫn có một đầu ở dưới, một đầu ở trên. Sau $n$ lần đo, đoạn đường còn dài
+Câu cuối chính là định lý nói lại bằng lời khác. Hàm số đã nhận hai giá trị thì cũng nhận mọi giá trị ở giữa, nên tập các giá trị không có lỗ hổng. Nếu $f(a)$ lớn hơn $f(b)$, chứng minh vẫn như cũ, chỉ đổi chỗ "chưa tới" và "đã vượt". Chứng minh kết thúc đúng như trong truyện. Gọi $c$ là điểm nằm trong mọi đoạn. Nếu $f(c)<y$ thì $f$ nhỏ hơn $y$ trên cả một quãng quanh $c$, và một đoạn đủ ngắn sẽ nằm gọn trong quãng ấy cùng với đầu phải của đoạn. Nếu $f(c)>y$ thì đến lượt đầu trái. Cả hai đều không thể xảy ra, nên $f(c)=y$.
 
-$$\frac{b-a}{2^n}.$$
+## Sổ tay của Alice
 
-Các đoạn này nằm lồng vào nhau, và độ dài của chúng đi về 0. Vì vậy có đúng một chỗ $c$ nằm trong tất cả các đoạn. Các đầu trái tiến về $c$, mà ở đó độ cao không bao giờ vượt quá $h$. Các đầu phải cũng tiến về $c$, mà ở đó độ cao không bao giờ kém $h$. Tại $c$ con đường không có chỗ hẫng. Vậy $f(c)$ không ở trên, cũng không ở dưới, và chỉ còn lại đúng $h$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Giá trị trung gian | Đường từ 800 lên 1300 phải gặp độ cao trên tấm biển | Biết chắc có chỗ cần tìm, có nghiệm, trước khi đi tìm |
+| Chia đôi | Đoạn giữ lại có một đầu chưa tới, một đầu đã tới | Tìm chỗ ấy chính xác đến đâu tùy ý |
+| Vì sao có chỗ ấy | Một điểm còn thấp sẽ kéo cả quãng xung quanh thấp theo | Tin vào lý lẽ chứ không chỉ tin bảng số |
+| Ba điều kiện | Bậc nhảy, khúc đường bị rào, trục số chỉ có phân số | Biết khi nào không có lời hứa |
+| Ít nhất một | Con suối và bụi dâu cũng ở độ cao 1000 | Tìm được một chỗ rồi vẫn nhớ có thể còn chỗ khác |
+| Hai đầu cùng thấp | Cái gò nằm giữa 800 và 974 | Im lặng không có nghĩa là không có |
 
-Trong định lý không có chữ nào thừa.
+## Thử nghĩ xem
 
-*Không có chỗ hẫng.* Cái thang bắt đầu ở dưới một mét và kết thúc ở trên một mét, vậy mà nó bỏ sót đúng một mét.
+1. Mùa xuân bạn thấp hơn bạn mình, đến mùa thu bạn đã cao hơn. Có hôm nào hai người cao đúng bằng nhau không? Bạn đã dùng điều gì?
+2. Hàm số $x^5-3x+1$ nhận các giá trị $-25$, $3$, $1$, $-1$, $27$ tại $x=-2,-1,0,1,2$. Bạn chắc chắn được bao nhiêu nghiệm?
+3. Cao kế có thể sai nửa mét. Oliver đọc được 999,75 và bảo "chưa tới". Có thể sai ở đâu, và vì sao với căn lều thì không hề gì?
 
-*Trên cả đoạn.* Nếu con đường có một cái lỗ thì độ cao cần tìm có thể thiếu đúng ở đó. Ai chỉ biết có phân số thì hãy nhìn $f(x)=x^2$ từ 1 đến 2. Nó bắt đầu bằng 1, kết thúc bằng 4, và không ở đâu bằng 2, vì không phân số nào có bình phương bằng 2. Trục số cần có đủ mọi điểm của nó.
-
-*Ít nhất một.* Định lý nói rằng có một chỗ. Nó không nói ở đâu, và không nói có mấy chỗ.
-
-## Câu đố
-
-1. Thứ nào dưới đây chắc chắn có lúc bằng đúng 10? Nước trong bồn tắm lúc nãy sâu 4 xăng-ti-mét, bây giờ sâu 30. Trên đồng cỏ lúc nãy có 6 con cừu, bây giờ có 14. Buổi trưa 12 độ, nửa đêm 3 độ.
-2. Oliver phải đo bao nhiêu lần thì đoạn đường chỉ còn dài một mét? Và bao nhiêu lần thì nó ngắn hơn một xăng-ti-mét?
-3. Có số $x$ nào mà $x^3+x=5$ không? Hãy tìm hai số nguyên kẹp nó ở giữa. Rồi chia đôi hai lần.
-
-::: answers
-**1.** Nước và nhiệt độ. Hai thứ ấy không có chỗ hẫng. Còn cừu thì có thể qua cổng một lúc ba con, từ 9 thành 12, và thế là chưa lúc nào có 10 con. **2.** Vì $2048$ là $2^{11}$, sau mười một lần đo đoạn đường còn dài một mét. Sau mười bảy lần nó vẫn dài hơn một xăng-ti-mét rưỡi một chút, sau mười tám lần thì chưa đến tám mi-li-mét. Thêm bảy lần đo là đoạn đường ngắn đi hơn một trăm lần. **3.** Với $x=1$ ta được 2, ở dưới. Với $x=2$ ta được 10, ở trên. Với $1{,}5$ ta được $4{,}875$, ở dưới. Với $1{,}75$ ta được hơn 7, ở trên. Vậy có một nghiệm nằm giữa $1{,}5$ và $1{,}75$. Nó vào khoảng $1{,}516$.
+::: {.answers}
+**Lời giải.** 1. Có, nếu ta coi người ta cao lên chứ không nhảy vọt lên. Lấy chiều cao của bạn trừ chiều cao của người kia. Hiệu ấy âm vào mùa xuân, dương vào mùa thu và thay đổi liên tục, nên có lúc bằng 0. 2. Ba. Dấu đổi giữa $-2$ và $-1$, giữa $0$ và $1$, giữa $1$ và $2$, mỗi lần đổi dấu phải có một nghiệm. Ở những đoạn không đổi dấu thì định lý im lặng, nên từ riêng bảng này ta chỉ nói được "ít nhất ba". 3. Độ cao thật có thể đã nhỉnh hơn 1000 một chút. Khi đó cậu giữ nhầm nửa, và chỗ cần tìm nằm ngay bên ngoài nửa ấy. Nhưng cậu chỉ có thể nhầm ở nơi độ cao lệch khỏi 1000 không quá nửa mét. Vì thế căn lều chỉ đứng chệch chỗ đúng một chút, và độ cao chỉ sai chừng nửa mét. Không vị khách nào nhận ra.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Kính đo độ cao là đồ có thật. Nó là một cái khí áp kế. Nhưng chênh nhau một mét thì với nó là quá ít. Một cơn gió hay một cánh cửa đóng sầm còn mạnh hơn, nên Oliver không thể nhìn ra được một mét ở chỗ 999. Và cậu gặp may. Thường thì chia đôi chẳng bao giờ trúng đúng độ cao cần tìm. Nó chỉ làm đoạn đường ngắn lại, và người ta dừng khi đoạn đường ngắn hơn cái xẻng. Tuyết lở thật cũng không dày như nhau ở mọi chỗ. Ở đây nó phủ lên con đường như một tấm chăn.
+**Vị linh mục chứng minh điều ai cũng biết.** Bernard Bolzano, một linh mục ở Praha, muốn được giới học giả biết đến nhiều hơn. Ông bèn quyết định in vài bài viết có nhan đề dễ gây chú ý. Một bài ra năm 1817, nhan đề mở đầu bằng mấy chữ "Chứng minh thuần túy giải tích". Trong đó ông chứng minh định lý giá trị trung gian chỉ bằng các con số, không dựa vào hình vẽ một đường cắt một đường khác. Ông còn phải hỏi trước đã: một con số là gì? Kế hoạch đặt nhan đề không thành công. Mãi sau khi ông mất vào năm 1848, các ý tưởng của ông mới được nhiều người biết. Hẳn ông sẽ mến bác Imsoll, người không chịu tin có một chỗ khi chưa ai nêu được lý do.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Bernard Bolzano", MacTutor History of Mathematics, Đại học St Andrews.*
 
-Họ lên tới sống núi khi trời chỉ còn chút sáng. Trước nhà ông dẫn đường có một cái sàn gỗ, là bến cho xe trượt tuyết, và trong cửa sổ có một ngọn đèn. Suốt quãng đường lên, Oliver chỉ nói đúng một câu. Cậu nói: "Bốn đồng." Vì vậy Alice đặt một bài hát để đi cho đều chân, và cô hát nó vào trong khăn quàng cho đến khi họ đứng trên sàn gỗ.
+**Chiếc cao kế năm 1648.** Ngày 19 tháng 9 năm 1648, Florin Périer mang một ống thủy tinh chứa thủy ngân lên Puy de Dôme, một ngọn núi ở Pháp. Người nhờ ông làm việc này là Blaise Pascal, em vợ ông. Dưới thung lũng, cột thủy ngân cao 26 inch và ba vạch rưỡi, mỗi inch có mười hai vạch. Trên đỉnh núi, cột ấy chỉ còn 23 inch và 2 vạch. Périer viết rằng kết quả này khiến mọi người ngây ngất vì thán phục và kinh ngạc. Một ống thứ hai ở lại thung lũng, có một linh mục trông suốt cả ngày. Nếu trên đường lên núi thủy ngân hạ xuống mà không nhảy bậc, thì trên sườn núi có một chỗ cột thủy ngân cao đúng 25 inch, dù không ai nhìn vào ống đúng lúc ấy.
 
-::: verse
-| Đi từ chỗ thấp lên cao,
-| bước đều, không nhảy, lẽ nào bỏ qua.
-| Thế nào cũng gặp cửa nhà,
-| dù ba mét tuyết, vẫn là nằm đây.
-|
-| Đào lên mà chẳng ai hay,
-| xin đừng trách núi, hãy quay lại nhìn.
-| Đường qua vạch đỏ một nghìn,
-| qua rồi một bận, cứ tìm bận hai.
-:::
-
-Người dẫn đường là một ông già quàng khăn xám. Tên ông là Imsoll. Ông bày xúp lên bàn, và ông làm việc gì xong việc ấy, đầu tiên là đĩa, rồi đến thìa, rồi đến bánh mì.
-
-"Tuần nào tôi cũng ghé đấy," ông nói. "Tôi không nhìn xem nó ở đâu. Chân tôi thuộc đường. Nhưng bây giờ chân tôi ở cao quá ba mét."
-
-Alice đẩy dải giấy sang bên kia bàn. Cô đã vẽ con đường theo trí nhớ của hai đầu gối, có một cái gò và một chỗ trũng. "Lều ở độ cao một nghìn mét ạ," cô nói.
-
-Ông Imsoll nhìn dải giấy, lâu bằng thời gian ăn hết một lát bánh mì.
-
-"Một nghìn nào?" ông hỏi.
-
-Oliver gục đầu xuống bàn.
-
-"Tôi thì tôi không đếm," ông Imsoll nói. "Thứ Hai nào tôi cũng qua đấy, thứ Ba nào cũng qua. Lên thì mang bánh mì, xuống thì mang thư. Tôi chỉ ghi giờ thôi." Ông với tay lên cái kệ sau lưng, lấy ra một cuốn sổ mỏng màu xám và đặt nó giữa mấy cái đĩa. "Không biết có dùng được vào việc gì không."
-
-Giáo sư treo cái kính lên cây đinh cạnh cửa. Mười lăm phút sau, kính chỉ 1.300. Đúng đến từng mét, và đấy là lần cuối cùng nó đúng.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Cái ống đi lên núi**
-
-Năm 1648 Blaise Pascal muốn biết có phải ở trên cao thì có ít không khí hơn không. Ông thử trên một tháp nhà thờ cao ở Paris, và kết quả không chắc chắn. Ông bèn nhờ anh rể là Florin Périer thử trên một ngọn núi. Ngày 19 tháng 9, Périer đổ thủy ngân vào hai ống thủy tinh giống nhau. Ở cả hai ống, thủy ngân đứng ở mức 26 inch và ba vạch rưỡi. Một ống ở lại Clermont, có cha Chastin trông suốt ngày. Ống kia lên đỉnh Puy de Dôme. Trên đỉnh, thủy ngân chỉ còn đứng ở mức 23 inch và 2 vạch, thấp hơn ba inch có lẻ. Périer đo lại ở năm chỗ khác nhau trên đỉnh, cả trong một nhà nguyện nhỏ lẫn ngoài gió.
-
-*Nguồn: F. Cajori, "History of Determinations of the Heights of Mountains", Isis 12, 1929, penelope.uchicago.edu.*
-:::
-
-::: card
-**Có người đã nhầm · Không hẫng, hay là không bỏ sót?**
-
-Con đường không có chỗ hẫng thì không bỏ sót độ cao nào. Nói ngược lại có đúng không? Nếu một hàm không bao giờ bỏ sót giá trị nào ở giữa hai giá trị khác, thì nó có liên tục không? Nhiều nhà toán học thế kỷ mười chín tin rằng hai điều ấy là một. Năm 1875 Jean Gaston Darboux chỉ ra là không phải. Có cả một họ hàm lớn không bao giờ bỏ sót giá trị nào, mà trong họ ấy vẫn có hàm không liên tục. Họ hàm này có một cái tên mà bạn sẽ gặp ở chương sau: đó là các đạo hàm. Việc mọi đạo hàm đều có tính chất ấy ngày nay gọi là định lý Darboux.
-
-*Nguồn: L. Olsen, "A New Proof of Darboux's Theorem", The American Mathematical Monthly 111, 2004.*
-:::
-
-::: links
-**Truyện sau:** 6.2, *Cùng một chỗ, cùng một giờ*. Trong đêm cái kính hóa rồ. Chỉ còn lại một cuốn sổ xám ghi toàn giờ.
-
-**Quay lại:** 4.1, *Một nửa, rồi một nửa của một nửa*. Các bậc ở đó và các đoạn đường ở đây ngắn dần theo cùng một kiểu.
-
-**Bưu thiếp từ ga G1** (Tô pô): *"Oliver thân mến, ở đây cậu muốn kéo muốn uốn cả đất nước thế nào cũng được. Chỉ cấm xé. Vì vậy con đường của cậu ở đây cũng phải đi qua một nghìn, kể cả khi có người kéo nó dài ra như sợi mì. Edmund & Sons, chi nhánh Mì sợi."*
-
-**Trong Math3 Handbook:** N1, mục 6.1, định lý `thm:intermediate-value`, thuật toán `alg:bisection`, hệ quả `cor:int-image-interval`, ví dụ `ex:int-roots`, chỗ dễ nhầm `pit:int-same-sign`.
-:::
+*Nguồn: F. Cajori, "History of Determinations of the Heights of Mountains", Isis 12, 1929.*

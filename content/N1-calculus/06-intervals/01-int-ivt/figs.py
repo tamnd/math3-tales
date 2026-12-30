@@ -1,98 +1,207 @@
-"""The pictures of N1 6.1: the slope with a cloud on it, the ladder and the path, the strip of Alice, and one or three crossings."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
-from sums import GAP, LONG, H, halving
+"""The seven pictures of N1 6.1, drawn from the heights of the path and from the halvings in sums.py."""
+from math import sqrt
 
-SKY, SNOW, STONE, CLOUD = '#dce6ee', '#f6f8fa', '#b9b6ad', '#eef1f3'
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import GAP, READINGS, H, height, p, places
+
+TEXT = {
+    'en': dict(
+        x='metres from the bridge (map)', y='height (m)', bridge='bridge', chapel='chapel', plate='the plate: 1,000', unknown='nobody knows',
+        low='too low', high='not too low', kept='piece that is kept', if994='if the height at c were 994', stretch='stretch around c: all between 989 and 999',
+        piece='piece after eight halvings', end='its right end', jump='a jump', closed='a missing piece', fractions='only fractions', closed2='closed', no2='2 is left out',
+        thousand='1,000', ends='both ends too low', hump='hump 1,026', hollow='hollow 974', root='root, about 1.325', ox='x', oy='p(x)',
+        road=[('Two ends', 'too low, too high'), ('Halve', 'keep the changing half'), ('One place c', 'in all the pieces'),
+              ('No jump', 'so c is not too low'), ('h(c) = 1,000', 'nothing else is left'), ('Still open', 'how many? which one?')],
+        titles=['Two axes with only two points, the bridge at 800 metres and the chapel at 1,300, and a dashed line at 1,000',
+                'Six bars, each half as long as the one above, close in on one place',
+                'A line at height 1,000, and below it a band around 994. The path near c lies in the band, and the short piece lies inside the stretch',
+                'Three small graphs: a jump over the dashed line, a missing piece at the dashed line, and the curve of x squared with a small hole at height 2',
+                'The path with a hump and a hollow. It meets the line at 1,000 three times',
+                'The curve of x cubed minus x minus 1 between 1 and 2 crosses the axis at about 1.325',
+                'Six boxes: two ends, halve, one place, no jump, the height is 1,000, what is still open']),
+    'vi': dict(
+        x='khoảng cách từ cây cầu (m)', y='độ cao (m)', bridge='cây cầu', chapel='nhà nguyện', plate='tấm biển: 1000', unknown='chưa ai biết',
+        low='chưa tới', high='đã tới hoặc vượt', kept='đoạn đang giữ', if994='nếu độ cao tại c là 994', stretch='quãng quanh c: độ cao từ 989 đến 999',
+        piece='đoạn sau tám lần chia', end='đầu phải của đoạn', jump='nhảy bậc', closed='thiếu một khúc', fractions='chỉ có phân số', closed2='bị rào', no2='bỏ sót 2',
+        thousand='1000', ends='hai đầu đều chưa tới 1000', hump='gò 1026', hollow='trũng 974', root='nghiệm, khoảng 1,325', ox='x', oy='p(x)',
+        road=[('Hai đầu', 'chưa tới, đã vượt'), ('Chia đôi', 'giữ nửa có đổi thay'), ('Một điểm c', 'nằm trong mọi đoạn'),
+              ('Không nhảy bậc', 'nên c không còn thấp'), ('h(c) = 1000', 'chẳng còn số nào khác'), ('Còn để ngỏ', 'mấy chỗ? chỗ nào?')],
+        titles=['Hai trục chỉ có hai điểm, cây cầu ở 800 mét và nhà nguyện ở 1300 mét, cùng một đường nét đứt ở 1000',
+                'Sáu thanh, thanh dưới dài bằng nửa thanh trên, khép lại quanh một chỗ',
+                'Đường ngang ở độ cao 1000, bên dưới là một dải quanh 994. Con đường gần c nằm trong dải, đoạn ngắn nằm gọn trong quãng',
+                'Ba đồ thị nhỏ: một chỗ nhảy qua đường nét đứt, một khúc thiếu ở đường nét đứt, và đường cong x bình phương có một lỗ nhỏ ở độ cao 2',
+                'Con đường có một cái gò và một chỗ trũng, gặp đường 1000 ba lần',
+                'Đường cong x mũ ba trừ x trừ 1 giữa 1 và 2 cắt trục ngang ở khoảng 1,325',
+                'Sáu ô: hai đầu, chia đôi, một điểm, không nhảy bậc, độ cao bằng 1000, điều còn để ngỏ']),
+}
 
 
-def house(x, y, s=1.0, wall=WOOD):
-    """A house in the snow; (x, y) is the middle of its base."""
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><rect x="-26" y="-34" width="52" height="34" fill="{wall}" stroke="{INK}" stroke-width="1.8"/>'
-            f'<path d="M-34 -32 L0 -60 L34 -32 Z" fill="{SNOW}" stroke="{INK}" stroke-width="1.8"/><rect x="4" y="-26" width="14" height="12" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
-            f'<rect x="-18" y="-24" width="13" height="24" fill="{INK}"/></g>')
+def mountain(s, t, num, h=300):
+    """The axes of the path. It returns the function that puts a place and a height on the sheet."""
+    x0, y0, wide, high = 78, h, 580 / 3200, (h - 50) / 560
+
+    def at(x, y):
+        return x0 + x * wide, y0 - (y - 780) * high
+    for y in range(800, 1301, 100):
+        s.line(*at(0, y), *at(3200, y), PALE, 1)
+        s.text(x0 - 10, at(0, y)[1] + 5, y if t['thousand'] == '1000' or y < 1000 else f'{y:,}', '#666', at='end', size=14)
+    for x in range(0, 3201, 400):
+        s.line(at(x, 0)[0], y0, at(x, 0)[0], y0 + 5, GREY, 1.2)
+        s.text(at(x, 0)[0], y0 + 21, x, '#666', size=14)
+    s.line(x0, y0, at(3200, 0)[0], y0, GREY, 1.5)
+    s.line(x0, y0, x0, 30, GREY, 1.5)
+    s.text(x0 + 290, y0 + 44, t['x'], size=15)
+    s.text(x0 - 60, 20, t['y'], at='start', size=15)
+    s.line(*at(0, 1000), *at(3200, 1000), ORANGE, 2.5, '8 6')
+    return at
 
 
-def cloud(blobs):
-    """One white cloud made of circles."""
-    return ''.join(f'<circle cx="{x}" cy="{y}" r="{r+1.6}" fill="#a9b6c0"/>' for x, y, r in blobs)+''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{CLOUD}"/>' for x, y, r in blobs)
+def two_heights(t, num):
+    s = Sheet(700, 352)
+    at = mountain(s, t, num)
+    s.text(at(3200, 1000)[0], at(0, 1000)[1] - 9, t['plate'], at='end', bold=True)
+    s.dot(*at(0, 800), BLUE, 8)
+    s.dot(*at(3200, 1300), BLUE, 8)
+    s.text(at(0, 800)[0] + 16, at(0, 800)[1] - 8, t['bridge'], at='start')
+    s.text(at(3200, 1300)[0] - 16, at(0, 1300)[1] - 8, t['chapel'], at='end')
+    s.text(*at(1300, 1160), t['unknown'], '#666', size=18, italic=True)
+    s.text(at(1300, 0)[0], at(0, 890)[1], '?', '#666', size=40)
+    return s
 
 
-def smooth(points):
-    """A round curve through the points."""
-    d = f'M{points[0][0]:.1f} {points[0][1]:.1f}'
-    for i in range(len(points)-1):
-        p0, p1, p2, p3 = points[max(i-1, 0)], points[i], points[i+1], points[min(i+2, len(points)-1)]
-        d += f' C{p1[0]+(p2[0]-p0[0])/6:.1f} {p1[1]+(p2[1]-p0[1])/6:.1f} {p2[0]-(p3[0]-p1[0])/6:.1f} {p2[1]-(p3[1]-p1[1])/6:.1f} {p2[0]:.1f} {p2[1]:.1f}'
-    return d
+def strips(t, num):
+    s, x0, k = Sheet(700, 344), 66, 570 / 3200
+    s.text(x0 + 285, 22, t['kept'], bold=True)
+    for i, (a, b, m, v) in enumerate(READINGS[:6]):
+        y = 44 + i * 38
+        s.rect(x0 + float(a) * k, y, float(b - a) * k, 20, BLUE, opacity=.3, r=2)
+        s.line(x0 + float(a) * k, y, x0 + float(a) * k, y + 20, BLUE, 4)
+        s.line(x0 + float(b) * k, y, x0 + float(b) * k, y + 20, ORANGE, 4)
+        s.dot(x0 + float(m) * k, y + 10, INK, 4)
+        s.text(x0 - 34, y + 16, i + 1, '#666')
+    y = 44 + 6 * 38
+    s.line(x0, y, x0 + 570, y, GREY, 1.5)
+    for x in range(0, 3201, 400):
+        s.line(x0 + x * k, y, x0 + x * k, y + 5, GREY, 1.2)
+        s.text(x0 + x * k, y + 21, x, '#666', size=14)
+    s.line(x0, y + 44, x0, y + 58, BLUE, 4)
+    s.text(x0 + 12, y + 56, t['low'], at='start', size=15)
+    s.line(x0 + 160, y + 44, x0 + 160, y + 58, ORANGE, 4)
+    s.text(x0 + 172, y + 56, t['high'], at='start', size=15)
+    s.text(x0 + 570, y + 56, t['x'], at='end', size=15)
+    return s
 
 
-# 1: the slope, with the cloud
-W, HH = 640, 400
-X, Y = lambda m: 84+m*478/LONG, lambda h: 356-(h-800)*.5
-top = [(X(i*GAP), Y(h)) for i, h in enumerate(H)]
-body = [f'<rect width="{W}" height="{HH}" fill="{SKY}"/>', f'<path d="M330 230 L520 26 L566 60 L640 18 V230 Z" fill="{STONE}" opacity=".55"/>']
-body += [f'<path d="M0 {Y(800)} L'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in top)+f' L640 {Y(1300)} V{HH} H0 Z" fill="{SNOW}" stroke="{INK}" stroke-width="1.6"/>']
-body += [line(x, y+2, x, y-9, WOOD, 2.6) for x, y in top]
-blobs = [(214, 290, 48), (262, 250, 58), (322, 236, 66), (386, 226, 64), (440, 196, 58), (300, 290, 56), (374, 280, 60), (448, 256, 50), (490, 206, 36), (244, 306, 44), (420, 300, 40), (178, 318, 26)]
-body += [cloud(blobs)]
-body += [line(96, Y(1000), 560, Y(1000), RED, 2.2, 'stroke-dasharray="7 6"'), text(328, Y(1000)-10, '1000 m ?', 24, RED)]
-body += [house(36, Y(800)+1, .92), house(600, Y(1300)+1, .8), text(48, 386, '800 m', 19), text(594, 142, '1300 m', 19)]
-body += [person('oliver', 104, Y(800)-4, .5, 1, 20), person('alice', 86, Y(800)+1, .5, 1), cat(126, Y(808)-2, .36)]
-save('1-slope.svg', W, HH, body, 'A snowy slope from a house at 800 metres to a house at 1,300 metres. A cloud hides the middle, and the ends of the poles look out of the snow')
+def too_low(t, num):
+    s, cx, k, v = Sheet(700, 360), 350, 8.6, 12
 
-# 2: the ladder leaves one height out, the path does not
-W, HH = 640, 330
-y = lambda c: 292-c*1.72                                                       # noqa: E731   centimetres on the ladder
-R = y(100)
-body = [f'<rect x="20" y="{y(0)}" width="250" height="12" fill="{SOFT}"/>', line(96, y(-3), 96, y(158), WOOD, 8), line(186, y(-3), 186, y(158), WOOD, 8)]
-body += [line(96, y(c), 186, y(c), WOOD, 8) for c in (30, 60, 90, 120, 150)]
-body += [text(210, y(90)+8, '90', 21, INK, 'start'), text(210, y(120)+6, '120', 21, INK, 'start'), text(28, R-8, '100', 21, RED, 'start')]
-body += [line(28, R, 250, R, RED, 2.6, 'stroke-dasharray="7 6"')]
-pts = [(330, 272), (384, 226), (430, 196), (474, 176), (516, 92), (560, 72), (606, 36)]
-body += [f'<path d="{smooth(pts)}" fill="none" stroke="{BLUE}" stroke-width="5" stroke-linecap="round"/>', line(316, R, 624, R, RED, 2.6, 'stroke-dasharray="7 6"')]
-body += [f'<circle cx="330" cy="272" r="7" fill="{BLUE}"/>', f'<circle cx="606" cy="36" r="7" fill="{BLUE}"/>', f'<circle cx="497.5" cy="{R}" r="9" fill="{PAPER}" stroke="{RED}" stroke-width="3"/>']
-body += [text(330, 304, '800', 21), text(590, 28, '1300', 21, INK, 'end'), text(320, R-8, '1000', 21, RED, 'start')]
-save('2-ladder.svg', W, HH, body, 'On the left a ladder with rungs at 90 and 120 and a dashed line at 100 between them. On the right a path that crosses the dashed line')
+    def at(x, y):
+        return cx + x * k, 250 - (y - 989) * v
+    s.rect(at(-20, 0)[0], at(0, 999)[1], 40 * k, 10 * v, BLUE, opacity=.14)
+    s.line(60, at(0, 1000)[1], 640, at(0, 1000)[1], ORANGE, 2.5, '8 6')
+    s.text(640, at(0, 1000)[1] - 9, t['thousand'], at='end', bold=True)
+    for y in (989, 994, 999):
+        s.line(at(-20, 0)[0] - 6, at(0, y)[1], at(-20, 0)[0], at(0, y)[1], INK, 1.5)
+        s.text(at(-20, 0)[0] - 12, at(0, y)[1] + 5, y, at='end', size=15)
+    s.curve([at(i / 2, 994 + .16 * (i / 2) + .9 * ((i / 40)**3 - i / 40)) for i in range(-46, 47)], INK, 3)
+    s.dot(*at(0, 994), INK, 6)
+    s.text(cx - 20, at(0, 994)[1] - 30, t['if994'], at='middle', bold=True)
+    s.line(cx, at(0, 994)[1], cx, 272, GREY, 1.5, '3 4')
+    s.text(cx - 12, 268, 'c', italic=True, bold=True)
+    s.size(at(-20, 0)[0], 316, at(20, 0)[0], 316, t['stretch'])
+    a, b = -5.2, 7.3
+    s.line(at(a, 0)[0], 282, at(b, 0)[0], 282, BLUE, 7)
+    s.line(at(b, 0)[0], 274, at(b, 0)[0], 290, ORANGE, 5)
+    s.text(at(b, 0)[0] + 12, 288, t['end'], at='start', size=15)
+    s.text(at(a, 0)[0] - 10, 288, t['piece'], at='end', size=15)
+    s.text(640, 34, t['y'], at='end', size=15)
+    s.line(at(b, 0)[0], 274, at(b, 0)[0], at(b, 994 + .16 * b)[1], GREY, 1.5, '3 4')
+    return s
 
-# 3: the strip, one row for each piece
-row = halving(0, LONG, 1000)
-W, HH, L, U = 640, 396, 60, 520/LONG
-a, b, body = 0, LONG, []
-for i in range(7):
-    top_ = 26+48*i
-    m, h = row[i]
-    xa, xb, xm = L+a*U, L+b*U, L+float(m)*U
-    body += [f'<rect x="{L}" y="{top_}" width="520" height="26" fill="{PAPER}" stroke="{SOFT}" stroke-width="1.4"/>', f'<rect x="{xa:.1f}" y="{top_}" width="{xb-xa:.1f}" height="26" fill="{GOLD}" opacity=".75"/>']
-    body += [text(xa-10, top_+21, '−', 25, BLUE), text(xb+11, top_+21, '+', 25, RED), text(18, top_+20, str(i+1), 18)]
-    body += [f'<circle cx="{xm:.1f}" cy="{top_+13}" r="{6 if i < 5 else 4}" fill="{BLUE if h < 1000 else RED}"/>']
-    a, b = (m, b) if h < 1000 else (a, m)
-body += [text(L, 376, '0', 18), text(L+260, 376, '1024 m', 18), text(L+520, 376, '2048 m', 18), line(L, 350, L, 358), line(L+260, 350, L+260, 358), line(L+520, 350, L+520, 358)]
-save('3-strip.svg', W, HH, body, 'Seven rows with a yellow piece that gets half as long from row to row. Each piece has a minus at its left end and a plus at its right end')
 
-# 4: once or three times
-W, HH, R = 640, 300, 150
-body = []
-for x0, pts, hits in ((20, [(0, 250), (60, 226), (120, 190), (170, 118), (230, 84), (278, 40)], [148.5]),
-                      (342, [(0, 250), (50, 196), (92, 104), (124, 96), (160, 186), (184, 196), (214, 140), (240, 84), (278, 40)], None)):
-    q = [(x0+u, v) for u, v in pts]
-    body += [f'<path d="{smooth(q)}" fill="none" stroke="{INK}" stroke-width="4.6" stroke-linecap="round"/>', line(x0-6, R, x0+286, R, RED, 2.4, 'stroke-dasharray="7 6"')]
-    # the crossings, found on the curve itself
-    found = []
-    for i in range(len(q)-1):
-        p0, p1, p2, p3 = q[max(i-1, 0)], q[i], q[i+1], q[min(i+2, len(q)-1)]
-        c1, c2 = (p1[0]+(p2[0]-p0[0])/6, p1[1]+(p2[1]-p0[1])/6), (p2[0]-(p3[0]-p1[0])/6, p2[1]-(p3[1]-p1[1])/6)
-        bez = [tuple((1-t)**3*p1[k]+3*t*(1-t)**2*c1[k]+3*t*t*(1-t)*c2[k]+t**3*p2[k] for k in (0, 1)) for t in (j/200 for j in range(201))]
-        found += [u for u, v in zip(bez, bez[1:], strict=False) if (u[1]-R)*(v[1]-R) <= 0 and u[1] != v[1]]
-    assert len(found) == (1 if hits else 3)
-    body += [f'<circle cx="{u:.1f}" cy="{R}" r="9" fill="{GOLD if hits or k == 2 else PAPER}" stroke="{RED}" stroke-width="3"/>' for k, (u, _) in enumerate(found)]
-    body += [text(x0+4, 280, '−', 28, BLUE), text(x0+258, 40, '+', 28, RED)]
-u = found[2][0]
-body += [f'<path d="M{u-13:.0f} 206 h34 M{u-9:.0f} 206 v12 M{u+17:.0f} 206 v12 M{u-13:.0f} 194 h34" stroke="{GREEN}" stroke-width="5" fill="none" stroke-linecap="round"/>', arrow(u+3, 188, u+1, 164, GREEN, 2)]
-save('4-three.svg', W, HH, body, 'Two paths from under a dashed line to over it. The first crosses the line once, the second three times. The bench stands at the third crossing')
+def three_ways(t, num):
+    s = Sheet(700, 262)
+    for i, word in enumerate((t['jump'], t['closed'], t['fractions'])):
+        x0 = 24 + i * 226
+        s.rect(x0, 34, 200, 180, SAND, opacity=.6, r=6)
+        s.text(x0 + 100, 24, word, bold=True)
+        level = 124
+        s.line(x0 + 8, level, x0 + 192, level, ORANGE, 2.5, '8 6')
+        s.text(x0 + 14, level - 8, '2' if i == 2 else t['thousand'], at='start', size=15)
+        if i == 0:
+            s.curve([(x0 + 14, 190), (x0 + 50, 172), (x0 + 104, 136)], BLUE, 3)
+            s.curve([(x0 + 104, 94), (x0 + 150, 76), (x0 + 188, 50)], BLUE, 3)
+            s.dot(x0 + 104, 136, BLUE, 5)
+            s.ring(x0 + 104, 94, 5, colour=BLUE, width=2, dash='')
+            s.text(x0 + 112, 158, num(996), at='start', size=15)
+            s.text(x0 + 96, 88, '1,010' if t['thousand'] == '1,000' else '1010', at='end', size=15)
+        elif i == 1:
+            s.curve([(x0 + 14, 192), (x0 + 50, 170), (x0 + 78, 148)], BLUE, 3)
+            s.curve([(x0 + 128, 100), (x0 + 156, 78), (x0 + 188, 50)], BLUE, 3)
+            s.line(x0 + 80, 206, x0 + 126, 206, INK, 4)
+            s.text(x0 + 103, 198, t['closed2'], size=14)
+        else:
+            def at(x, x0=x0):
+                return x0 + 24 + (x - 1) * 160, 168 - (x * x - 1) * 44
+            pts = [at(1 + j / 60) for j in range(61)]
+            s.curve([q for q in pts if q[0] < at(sqrt(2))[0] - 4], BLUE, 3)
+            s.curve([q for q in pts if q[0] > at(sqrt(2))[0] + 4], BLUE, 3)
+            s.ring(*at(sqrt(2)), 5, colour=INK, width=2, dash='')
+            s.text(at(sqrt(2))[0] + 12, at(sqrt(2))[1] + 22, t['no2'], at='start', size=15)
+    s.text(12, 242, t['x'].split(' (')[0], at='start', size=15)
+    s.arrow(12 + len(t['x'].split(' (')[0]) * 7.6 + 10, 237, 680, 237, GREY, 1.5, head=8)
+    return s
 
-# the play on paper: a covered line, and one place that is named
-W, HH = 620, 220
-pts = [(40, 190), (120, 160), (190, 66), (250, 92), (330, 150), (400, 128), (470, 60), (580, 26)]
-body = [f'<path d="{smooth(pts)}" fill="none" stroke="{BLUE}" stroke-width="4"/>', f'<rect x="96" y="12" width="420" height="196" fill="{CLOUD}" stroke="{INK}" stroke-width="1.6"/>', line(30, 110, 590, 110, RED, 2.4, 'stroke-dasharray="7 6"')]
-body += [line(306, 92, 306, 208, INK, 1.6, 'stroke-dasharray="3 5"'), text(306, 80, '− / + ?', 30), text(44, 170, '−', 28, BLUE), text(556, 66, '+', 28, RED), arrow(306, 178, 306, 116, GOLD, 4, 12)]
-save('play-still.svg', W, HH, body, 'A line from the bottom left to the top right is covered in the middle, and somebody asks if it is under or over at one place')
+
+def whole_path(t, num):
+    s = Sheet(700, 352)
+    at = mountain(s, t, num)
+    s.rect(at(0, 0)[0], 40, at(1800, 0)[0] - at(0, 0)[0], 260, GREY, opacity=.1)
+    s.line(at(1800, 0)[0], 40, at(1800, 0)[0], 300, GREY, 2)
+    s.text(at(900, 0)[0], 60, t['ends'], size=15)
+    s.curve([at(i * GAP, v) for i, v in enumerate(H)], BLUE, 3.5)
+    for q in places(1000):
+        s.dot(*at(float(q), 1000), ORANGE, 7)
+        s.text(at(float(q), 0)[0] + (0 if q < 2000 else 10), at(0, 1000)[1] + (28 if q != 1550 else -14), num(float(round(q))), bold=True)
+    s.text(at(1300, 0)[0] - 24, at(0, 1026)[1] - 18, t['hump'], size=15)
+    s.text(at(1800, 0)[0] + 8, at(0, 974)[1] + 34, t['hollow'], at='start', size=15)
+    s.dot(*at(0, 800), BLUE, 6)
+    s.dot(*at(1800, float(height(1800))), INK, 6)
+    s.dot(*at(3200, 1300), BLUE, 6)
+    return s
+
+
+def cubic(t, num):
+    s = Sheet(700, 330)
+    at = s.plane(120, 240, 440, xs=(0, 1), ys=(-1, 5), grid=False, numbers=False, unit_y=36, names=(t['ox'], t['oy']))
+    for j in (-1, 1, 2, 3, 4, 5):
+        s.line(*at(0, j), *at(1, j), PALE, 1)
+        s.text(110, at(0, j)[1] + 5, num(j), '#666', at='end', size=14)
+    s.text(110, 245, '0', '#666', at='end', size=14)
+    for q in (1, 1.25, 1.5, 1.75, 2):
+        s.line(at(q - 1, 0)[0], 236, at(q - 1, 0)[0], 244, GREY, 1.5)
+        s.text(at(q - 1, 0)[0], 300, num(q), '#666', size=14)
+    s.curve([at(i / 60, p(1 + i / 60)) for i in range(61)], BLUE, 3.5)
+    s.dot(*at(0, -1), BLUE, 6)
+    s.dot(*at(1, 5), BLUE, 6)
+    s.dot(*at(.324718, 0), ORANGE, 7)
+    s.text(at(.3247, 0)[0] + 20, 266, t['root'], at='start', bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+PICTURES = [two_heights, strips, too_low, three_ways, whole_path, cubic, road]
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{i:02d}', lang, t['titles'][i - 1])
+
+
+if __name__ == '__main__':
+    both(draw, TEXT)
