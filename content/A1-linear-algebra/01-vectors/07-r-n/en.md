@@ -82,7 +82,7 @@ The **angle** comes from the dot product, as in the plane:
 
 $$\cos\theta=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$$
 
-Neither list may be $\mathbf 0$, for one cannot divide by 0. And there is one more care to take. A cosine is never larger than 1 and never smaller than −1, and nobody has promised this for a fraction of long lists. But the inequality of Cauchy and Schwarz promises it, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$. Its proof uses only that a sum of squares is never negative, and so it holds in each $\mathbb R^n$.
+Neither list may be $\mathbf 0$, for one cannot divide by 0. And there is one more care to take. A cosine is never larger than 1 and never smaller than −1, and nobody has promised this for a fraction of long lists. But the inequality of Cauchy and Schwarz promises it, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$. Its proof uses only sums. Take $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$ and work out the size of $\mathbf x-t\mathbf y$. The square of it comes out as $\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$. This is a sum of squares, so it is never negative, and that is the inequality. Nobody asked how long the lists are, and so it holds in each $\mathbb R^n$.
 
 For Monday and Wednesday the dot product is 33, and the squares of the lengths are 30 and 42. The cosine is $33/\sqrt{30\cdot42}\approx0.93$, and the angle is about 22°. A small angle says that the two days have nearly the same mixture, even if one basket is larger. The baskets $(4,0,2,0)$ and $(0,1,0,3)$ have nothing in common. Their dot product is 0, and they are orthogonal.
 

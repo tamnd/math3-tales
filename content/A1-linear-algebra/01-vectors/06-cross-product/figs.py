@@ -2,7 +2,7 @@
 from math import cos, hypot, radians, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import DOOR, U, V, W, cross, dot
 
 WALL, WOOD, SKIN, GREEN, STEEL = '#efe3cc', '#9a7b4f', '#f0c8a0', '#3b7d4f', '#8b949b'
@@ -89,7 +89,7 @@ def hand(t, num):
         s.rect(x - 40, y - 34 + 18 * k, 78 - 5 * k, 19, SKIN, INK, 2, 9)
     turn(s, x + 8, y + 72, 74, 18, ORANGE)
     s.arrow(x - 60, y - 20, x - 60, y - 96, BLUE, 5, head=16)
-    for cx, deep, against, words in ((350, 42, True, t['out']), (586, 82, False, t['into'])):
+    for cx, deep, against in ((350, 42, True), (586, 82, False)):
         s.rect(cx - 74, 196, 148, 98, '#d9b67c', INK, 2, 4)
         screw(s, cx, 196, deep)
         s.rect(cx - 6, 197, 12, deep - 14, '#b98f50', opacity=.55)

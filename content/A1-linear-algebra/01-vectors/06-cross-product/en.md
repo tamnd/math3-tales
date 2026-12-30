@@ -105,9 +105,9 @@ This is the **triple product**. If $\mathbf w$ is on the other side of the mat, 
 
 Oliver wanted to fetch a cloth for the carpet. He ran to the door and pushed it close to the hinge, as hard as he could. The door opened as slowly as a door in a dream.
 
-A force turns a door better if it works far from the hinge. The measure of the turning is called **torque** and is also a cross product: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Here $\mathbf r$ goes from the hinge to the hand, and $\mathbf F$ is the force of the hand. Force is measured in newtons, and 10 newtons is about the weight of a litre of water.
+A force turns a door better if it works far from the hinge. The measure of the turning is called **torque** and is also a cross product: $\boldsymbol\tau=\mathbf r\times\mathbf F$. The sign $\boldsymbol\tau$ is the Greek letter tau. Here $\mathbf r$ goes from the hinge to the hand, and $\mathbf F$ is the force of the hand. Force is measured in newtons, and 10 newtons is about the weight of a litre of water.
 
-| Where and how the hand pushes | Distance | Force | Torque |
+| Where and how the hand pushes | Distance | Force | Torque (N·m) |
 |---|---:|---:|---:|
 | At the handle, across the door | 0.8 m | 10 N | 8 |
 | Close to the hinge, across the door | 0.1 m | 10 N | 1 |

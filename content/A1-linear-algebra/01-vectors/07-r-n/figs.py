@@ -2,7 +2,7 @@
 from math import cos, radians, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, INK, ORANGE, SAND, Sheet, both
 from sums import GRAMS, KILOS, MONDAY, SIZES, TUESDAY, WEDNESDAY, WEEK, angle, lean, size
 
 WALL, RED, YELLOW, WHITE = '#e9e2ee', '#c0392b', '#e0b400', '#ffffff'

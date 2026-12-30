@@ -79,7 +79,7 @@ def the_map(t, num):
     x, y = p(24, 10)
     s.ring(x, y, 17, 17, INK, 2, '4 4')
     s.text(x - 20, y - 16, pair(t, (24, 10)), at='end', bold=True, size=17)
-    for q, v, colour, name, side in ((A, FLY_A, BLUE, 'A', 1), (B, FLY_B, ORANGE, 'B', -1)):
+    for q, v, colour, side in ((A, FLY_A, BLUE, 1), (B, FLY_B, ORANGE, -1)):
         s.line(*p(*q[:2]), *p(*at(q, v, 4)[:2]), colour, 3)
         for k in range(5):
             a, b = p(*at(q, v, k)[:2])

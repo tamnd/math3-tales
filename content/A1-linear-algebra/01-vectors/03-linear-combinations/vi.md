@@ -121,7 +121,7 @@ Vậy chỉ đếm số vector thì chưa biết ta đi được đến đâu. M
 | Ai pha trộn | Các vector | Các hệ số |
 |---|---|---|
 | Màn hình | Đèn nhỏ màu đỏ, xanh lá và xanh lam trong mỗi điểm sáng | Mỗi đèn sáng đến mức nào |
-| Người nuôi ngựa | Các chất có trong một ki-lô-gam yến mạch, cỏ khô hay ngô | Lấy mỗi thứ bao nhiêu ki-lô-gam |
+| Người nuôi ngựa | Các chất có trong một kilôgam yến mạch, cỏ khô hay ngô | Lấy mỗi thứ bao nhiêu kilôgam |
 | Đàn ống | Âm của từng ống | Mỗi ống kêu to đến mức nào |
 
 Vậy trong ba chiếc đèn có bao nhiêu màu? Có bao nhiêu danh sách ba số từ 0 đến 10 thì có bấy nhiêu, tức là nhiều vô hạn. Chỉ tính số nguyên thì có 1.331. Nhưng nếu có một con mèo nằm trên đèn xanh lam thì chỉ còn những danh sách kết thúc bằng số 0.

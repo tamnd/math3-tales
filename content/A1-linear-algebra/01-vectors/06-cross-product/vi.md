@@ -105,9 +105,9 @@ $$(\mathbf u\times\mathbf v)\cdot\mathbf w=(0;0;6)\cdot(1;1;2)=12$$
 
 Oliver định đi lấy giẻ lau thảm. Cậu chạy ra cửa và đẩy hết sức vào chỗ sát bản lề. Cánh cửa mở ra chậm rì như cửa trong một giấc mơ.
 
-Một lực làm cửa quay dễ hơn khi nó tác dụng ở xa bản lề. Đại lượng đo tác dụng làm quay ấy gọi là **mômen lực**, và nó cũng là một tích có hướng: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Ở đây $\mathbf r$ đi từ bản lề đến bàn tay, còn $\mathbf F$ là lực của bàn tay. Lực đo bằng niutơn, viết tắt là N, và 10 niutơn xấp xỉ trọng lượng của một lít nước.
+Một lực làm cửa quay dễ hơn khi nó tác dụng ở xa bản lề. Đại lượng đo tác dụng làm quay ấy gọi là **mômen lực**, và nó cũng là một tích có hướng: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Ký hiệu $\boldsymbol\tau$ là chữ Hy Lạp, đọc là tô. Ở đây $\mathbf r$ đi từ bản lề đến bàn tay, còn $\mathbf F$ là lực của bàn tay. Lực đo bằng niutơn, viết tắt là N, và 10 niutơn xấp xỉ trọng lượng của một lít nước.
 
-| Tay đẩy ở đâu, theo hướng nào | Khoảng cách | Lực | Mômen lực |
+| Tay đẩy ở đâu, theo hướng nào | Khoảng cách | Lực | Mômen lực (N·m) |
 |---|---:|---:|---:|
 | Ở tay nắm, vuông góc với cánh cửa | 0,8 m | 10 N | 8 |
 | Sát bản lề, vuông góc với cánh cửa | 0,1 m | 10 N | 1 |

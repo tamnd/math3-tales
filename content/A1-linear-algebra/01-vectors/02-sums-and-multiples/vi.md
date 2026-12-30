@@ -5,7 +5,7 @@ form: 2
 
 Tiếng quát tháo ngoài quảng trường là của Boris và Magnus, hai người khỏe nhất làng, được cả làng gọi là hai người khổng lồ. Boris tóc đen, mặc áo xanh. Magnus tóc vàng, mặc áo cam, có bộ ria mép mà trước mỗi việc hệ trọng anh đều chải lại. Hai người đã nhận lời dời bức tượng ở giữa quảng trường sang một chỗ khô ráo hơn. Đó là tượng một nhân vật nổi tiếng, nhưng mưa đã rửa trôi mất cái tên, nên bây giờ không ai biết ông ấy nổi tiếng đến mức nào.
 
-Mỗi người buộc một sợi dây vào tượng và kéo với lực 1.000 niu-tơn. Niu-tơn là đơn vị đo lực đẩy và lực kéo. Có 1.000 niu-tơn thì nhấc giữ được một vật nặng khoảng 100 ki-lô-gam. Tấm biển dưới bệ ghi rằng phải kéo mạnh hơn 1.700 niu-tơn thì tượng mới trượt. Oliver đọc biển, lấy 1.000 cộng 1.000, rồi bảo mọi người đứng lùi ra.
+Mỗi người buộc một sợi dây vào tượng và kéo với lực 1.000 niutơn. Niutơn là đơn vị đo lực đẩy và lực kéo. Muốn giữ một vật nặng khoảng 100 kilôgam lơ lửng trên không thì cần 1.000 niutơn. Tấm biển dưới bệ ghi rằng phải kéo mạnh hơn 1.700 niutơn thì tượng mới trượt. Oliver đọc biển, lấy 1.000 cộng 1.000, rồi bảo mọi người đứng lùi ra.
 
 Nhưng bức tượng không trượt. Boris kéo sang phía đông, vì xưa nay anh vẫn kéo như thế. Magnus kéo sang phía tây, vì anh không muốn đứng sau lưng Boris. Họ kéo như vậy từ bữa sáng, còn trên mũ bức tượng, một con bồ câu đang ngủ.
 
@@ -85,11 +85,11 @@ $$2\mathbf a=(6;2),\qquad \tfrac12\mathbf a=(1{,}5;\ 0{,}5),\qquad -\mathbf a=(-
 
 Con số đứng trước gọi là **vô hướng**, vì nó không có hướng riêng, chỉ kéo dài hay thu ngắn mũi tên. Nhân với $2$ thì mũi tên dài gấp đôi. Nhân với $\tfrac12$ thì còn một nửa. Nhân với một số âm thì mũi tên còn quay ngược hướng. Nhân với $0$ thì chỉ còn $\mathbf 0$, vector duy nhất có độ dài bằng 0 và không có hướng xác định.
 
-Giáo sư Abel quen vector không từ lâu. Chủ nhật nào ông cũng đi bộ mười ki-lô-mét quanh làng rồi về đúng cửa nhà mình. Cộng tất cả các bước dời trong chuyến đi ấy lại thì được $\mathbf 0$. Hai bàn chân ông không đồng ý, vì tổng các bước dời chỉ cho biết chuyến đi kết thúc ở đâu, chứ không cho biết ông đã đi bao xa.
+Giáo sư Abel quen vector không từ lâu. Chủ nhật nào ông cũng đi bộ mười kilômét quanh làng rồi về đúng cửa nhà mình. Cộng tất cả các bước dời trong chuyến đi ấy lại thì được $\mathbf 0$. Hai bàn chân ông không đồng ý, vì tổng các bước dời chỉ cho biết chuyến đi kết thúc ở đâu, chứ không cho biết ông đã đi bao xa.
 
 ## Sợi dây còn thiếu
 
-Bức tượng vẫn chưa đến nơi. Góc khô ráo của quảng trường nằm chếch lên phía bắc, và Alice đã đo hướng đến đó. Cô bảo tổng hai lực phải là $\mathbf w=(4;3)$, với 1 ứng với 400 niu-tơn. Boris đã cởi áo khoác và đang kéo $\mathbf a=(3;1)$. Vậy phần Magnus là bao nhiêu?
+Bức tượng vẫn chưa đến nơi. Góc khô ráo của quảng trường nằm chếch lên phía bắc, và Alice đã đo hướng đến đó. Cô bảo tổng hai lực phải là $\mathbf w=(4;3)$, với 1 ứng với 400 niutơn. Boris đã cởi áo khoác và đang kéo $\mathbf a=(3;1)$. Vậy phần Magnus là bao nhiêu?
 
 Ta cần mũi tên đưa ta từ $\mathbf a$ đến $\mathbf w$. Đó là **hiệu** $\mathbf w-\mathbf a$, và ta tính theo từng thành phần:
 
@@ -97,7 +97,7 @@ $$\mathbf w-\mathbf a=(4-3;\ 3-1)=(1;\ 2)$$
 
 ![Hình 5. Hiệu là mũi tên còn thiếu. Nó bắt đầu ở ngọn của a và kết thúc ở ngọn của w.](figs/05-vi.svg)
 
-Đây lại là phép lấy ngọn trừ gốc. Thử lại bằng phép cộng: $(3;1)+(1;2)=(4;3)$. Vậy khi đã biết đích và sợi dây thứ nhất, ta không phải đoán sợi dây thứ hai. Tổng $(4;3)$ có độ dài $\sqrt{4^2+3^2}=5$, tức là 2.000 niu-tơn, lớn hơn con số 1.700 trên tấm biển. Bức tượng trượt về chỗ mới, còn con bồ câu tỉnh dậy, phàn nàn ầm ĩ.
+Đây lại là phép lấy ngọn trừ gốc. Thử lại bằng phép cộng: $(3;1)+(1;2)=(4;3)$. Vậy khi đã biết đích và sợi dây thứ nhất, ta không phải đoán sợi dây thứ hai. Tổng $(4;3)$ có độ dài $\sqrt{4^2+3^2}=5$, tức là 2.000 niutơn, lớn hơn con số 1.700 trên tấm biển. Bức tượng trượt về chỗ mới, còn con bồ câu tỉnh dậy, phàn nàn ầm ĩ.
 
 ## Những quy tắc không ai phải học lại
 
@@ -182,12 +182,12 @@ Hai vạch đơn trong $|c|$ là giá trị tuyệt đối, tức là độ lớ
 
 ## Thử nghĩ xem
 
-1. Boris kéo với lực 1.000 niu-tơn, một em bé kéo với lực 100 niu-tơn. Lực tổng cộng lớn nhất và nhỏ nhất là bao nhiêu?
+1. Boris kéo với lực 1.000 niutơn, một em bé kéo với lực 100 niutơn. Lực tổng cộng lớn nhất và nhỏ nhất là bao nhiêu?
 2. Ba người khỏe như nhau cùng kéo một chiếc vòng, hai người cạnh nhau cách nhau một góc 120°. Chiếc vòng sẽ thế nào?
 3. Tổng của hai mũi tên có thể dài hơn từng mũi tên mà vẫn ngắn hơn hai độ dài cộng lại không? Câu trả lời nằm trong bảng các góc.
 
 ::: {.answers}
-**Lời giải.** 1. Lớn nhất là 1.100 niu-tơn, khi cả hai kéo cùng hướng. Nhỏ nhất là 900, khi em bé kéo ngược hướng với Boris. Một mình em bé không làm cho tổng bằng không được, vì tổng chỉ bằng không khi mũi tên này đúng bằng mũi tên kia quay ngược lại. 2. Chiếc vòng đứng yên. Ở góc 120°, hai người kéo bằng một người, và lực ấy ngược hướng hoàn toàn với người thứ ba. 3. Có thể. Ở góc 60° và 90°, tổng dài 1.732 và 1.414, đều lớn hơn 1.000 và nhỏ hơn 2.000.
+**Lời giải.** 1. Lớn nhất là 1.100 niutơn, khi cả hai kéo cùng hướng. Nhỏ nhất là 900, khi em bé kéo ngược hướng với Boris. Một mình em bé không làm cho tổng bằng không được, vì tổng chỉ bằng không khi mũi tên này đúng bằng mũi tên kia quay ngược lại. 2. Chiếc vòng đứng yên. Ở góc 120°, hai người kéo bằng một người, và lực ấy ngược hướng hoàn toàn với người thứ ba. 3. Có thể. Ở góc 60° và 90°, tổng dài 1.732 và 1.414, đều lớn hơn 1.000 và nhỏ hơn 2.000.
 :::
 
 ## Ghi chú lịch sử

@@ -46,7 +46,9 @@ The place is Red Roof Village: the landing, the square with the statue, the atti
 | 1.7 | Units change distances. One must choose them | The nearest apple is the nearest apple | Grams and kilograms |
 | 1.7 | One linear equation in ℝⁿ gives a hyperplane | A plane has two dimensions | All shopping lists that cost 10 |
 | 1.7 | The cross product does not come along | All rules go up | Three hands and one missing thumb |
-| Workshop | The ideas of the seven tales, with lamps, an ant, a pen and a torch | | The laboratory, the puzzles and the notebook |
+| Workshop | A light is a combination with weights from 0 to 10, and some lights are outside the span | Each colour can be made with enough turning | A play: five colour cards, three lamps, and a button that says "It cannot be done" |
+| Workshop | Three trips give the same sum in each of the six orders | The ant is lost if it changes the order | An ant goes to a grain of sugar on squared paper |
+| Workshop | A shadow is a projection only if the light falls straight on the wall | A torch near the pencil gives the same shadow | A pencil, a far torch and five angles |
 
 ## What changes in the draft
 
@@ -57,4 +59,4 @@ The place is Red Roof Village: the landing, the square with the statue, the atti
 
 ## The door
 
-The workshop ends with the question of Chapter 2: if we know where the mixture is, can we find out how much of each arrow went into it?
+The workshop ends at the shop of Mr Edmund, where Chapter 2 begins, with the question of that chapter: if we know where the mixture is, can we find out how much of each arrow went into it?

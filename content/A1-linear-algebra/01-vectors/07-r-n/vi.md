@@ -3,7 +3,7 @@ title: Sinh vật sống trong một trăm chiều
 form: 2
 ---
 
-Từ sau bữa tối, Oliver đi tìm chiều thứ tư, và cậu đã lục cả phía sau ghế sô pha. Không phải buổi chiều ngày thứ Tư, thứ ấy thì cứ chờ là đến. Trong căn phòng, ba con số cho biết một vật ở đâu: tới trước bao nhiêu, sang ngang bao nhiêu, lên cao bao nhiêu. Vậy con số thứ tư, cậu nghĩ, phải là một lối đi thứ tư, và ai đó đã cất nó ở chỗ chẳng mấy khi quét bụi. Cậu chui ra với một chiếc khuy áo, nửa cái bánh quy và con mèo.
+Từ sau bữa tối, Oliver đi tìm chiều thứ tư, và cậu đã lục cả phía sau ghế sô pha. Đây không phải buổi chiều ngày thứ Tư, vì buổi chiều ấy cứ ngồi chờ là nó đến. Trong căn phòng, ba con số cho biết một vật ở đâu: tới trước bao nhiêu, sang ngang bao nhiêu, lên cao bao nhiêu. Vậy con số thứ tư, cậu nghĩ, phải là một lối đi thứ tư, và ai đó đã cất nó ở chỗ chẳng mấy khi quét bụi. Cậu chui ra với một chiếc khuy áo, nửa cái bánh quy và con mèo.
 
 Cậu có lý do để vội. Sáng nay giáo sư Abel đã bắt tay một sinh vật sống trong một trăm chiều, và nó vẫn còn ở trong nhà. Giáo sư có một tờ giấy ghi đủ một trăm con số của nó, và Alice ngồi bên lò sưởi đọc to lên. Số thứ nhất là 138, chiều cao tính bằng xentimét. Số thứ hai là 34, cỡ giày. Số thứ ba là 4, số miếng bánh ngọt ăn lúc uống trà. Số thứ tư là 1, số cái bàn làm đổ trong tuần. Oliver từ từ quay sang nhìn tấm gương trên lò sưởi.
 
@@ -77,7 +77,7 @@ Mũi tên $(1;1;1;1)$ có độ dài $\sqrt4=2$. Khoảng cách giữa hai bộ 
 
 $$\cos\theta=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$$
 
-Cả hai bộ số đều phải khác $\mathbf 0$, vì không chia cho 0 được. Còn một điều nữa phải cẩn thận. Côsin không bao giờ lớn hơn 1 hay nhỏ hơn −1, mà chẳng ai hứa trước rằng phân số lập từ những bộ số dài cũng thế. Người đứng ra bảo đảm là bất đẳng thức Cauchy-Schwarz, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$. Chứng minh của nó chỉ dùng việc tổng các bình phương không bao giờ âm, nên nó đúng trong mọi $\mathbb R^n$.
+Cả hai bộ số đều phải khác $\mathbf 0$, vì không chia cho 0 được. Còn một điều nữa phải cẩn thận. Côsin không bao giờ lớn hơn 1 hay nhỏ hơn −1, mà chẳng ai hứa trước rằng phân số lập từ những bộ số dài cũng thế. Người đứng ra bảo đảm là bất đẳng thức Cauchy-Schwarz, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$. Muốn chứng minh, chỉ cần tính toán. Lấy $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$ rồi tính bình phương độ dài của $\mathbf x-t\mathbf y$, ta được $\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$. Đây là một tổng các bình phương nên không bao giờ âm, và đó chính là bất đẳng thức. Suốt phép tính, chẳng ai hỏi bộ số dài bao nhiêu, nên bất đẳng thức đúng trong mọi $\mathbb R^n$.
 
 Với ngày thứ hai và ngày thứ tư, tích vô hướng là 33, bình phương hai độ dài là 30 và 42. Côsin là $33/\sqrt{30\cdot42}\approx0{,}93$, và góc khoảng 22°. Góc nhỏ cho biết hai ngày ấy mua các thứ theo tỉ lệ gần giống nhau, dù một giỏ có thể đầy hơn. Hai giỏ $(4;0;2;0)$ và $(0;1;0;3)$ thì chẳng có món nào chung. Tích vô hướng của chúng bằng 0, và hai bộ số ấy vuông góc.
 

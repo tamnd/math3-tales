@@ -76,7 +76,7 @@ $$\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$$
 
 Khi góc lớn hơn 90°, cái bóng ngả về phía sau. Côsin lúc ấy là số âm, và công thức vẫn đúng. Với sợi dây của Alice, $\cos\theta=10/(\sqrt{20}\cdot\sqrt{10})\approx0{,}707$, nên góc bằng 45°. Sách giáo khoa phổ thông thường lấy công thức có côsin này làm định nghĩa của tích vô hướng, rồi mới suy ra cách tính theo thành phần.
 
-Bây giờ ta lấy cùng một lực kéo 100 niu-tơn và đặt nó theo năm hướng:
+Bây giờ ta lấy cùng một lực kéo 100 niutơn và đặt nó theo năm hướng:
 
 | Góc với con đường | Côsin | Phần dọc theo đường | Chiếc xe được gì |
 |---:|---:|---:|---|
@@ -165,7 +165,7 @@ Lúc cô đứng thẳng dậy, trên nền trời chiều có hai vệt trắng
 >
 > **Cauchy-Schwarz:** $|\mathbf u\cdot\mathbf v|\le\|\mathbf u\|\,\|\mathbf v\|$. **Bất đẳng thức tam giác:** $\|\mathbf u+\mathbf v\|\le\|\mathbf u\|+\|\mathbf v\|$.
 
-Dấu chấm trong $\mathbf u\cdot\mathbf v$ là dấu của tích vô hướng. Chữ $\theta$ là một chữ cái Hy Lạp, đọc là "tê-ta", dùng để chỉ góc giữa hai mũi tên. Góc này nằm trong khoảng từ 0° đến 180°.
+Dấu chấm trong $\mathbf u\cdot\mathbf v$ là dấu của tích vô hướng. Chữ $\theta$ là một chữ cái Hy Lạp, đọc là têta, dùng để chỉ góc giữa hai mũi tên. Góc này nằm trong khoảng từ 0° đến 180°.
 
 ## Sổ tay của Alice
 
@@ -181,11 +181,11 @@ Dấu chấm trong $\mathbf u\cdot\mathbf v$ là dấu của tích vô hướng.
 ## Thử nghĩ xem
 
 1. Hai mũi tên $(3;4)$ và $(8;-6)$ bắt đầu từ cùng một điểm. Góc giữa chúng là bao nhiêu?
-2. Một lực kéo 50 niu-tơn làm với con đường góc 60°, biết $\cos60^\circ=\tfrac12$. Bao nhiêu trong đó giúp được chiếc xe? Hai lực kéo như thế, mỗi bên đường một lực, có giúp nhiều hơn một lực 50 niu-tơn kéo thẳng về phía trước không?
+2. Một lực kéo 50 niutơn làm với con đường góc 60°, biết $\cos60^\circ=\tfrac12$. Bao nhiêu trong đó giúp được chiếc xe? Hai lực kéo như thế, mỗi bên đường một lực, có giúp nhiều hơn một lực 50 niutơn kéo thẳng về phía trước không?
 3. Tích vô hướng của hai mũi tên là 12, độ dài của chúng là 3 và 4. Ta biết gì về hai mũi tên ấy?
 
 ::: {.answers}
-**Lời giải.** 1. $3\cdot8+4\cdot(-6)=0$, vậy góc giữa chúng là góc vuông. 2. Một nửa, tức là 25 niu-tơn. Hai lực như thế cho 25 và 25 dọc theo đường, cộng lại là 50, vừa bằng một lực kia. Hai phần ngang đường ngược hướng nhau nên triệt tiêu. 3. Hai độ dài cho $3\cdot4=12$, vậy tích vô hướng đã lớn hết mức. Côsin bằng 1, và hai mũi tên cùng hướng.
+**Lời giải.** 1. $3\cdot8+4\cdot(-6)=0$, vậy góc giữa chúng là góc vuông. 2. Một nửa, tức là 25 niutơn. Hai lực như thế cho 25 và 25 dọc theo đường, cộng lại là 50, vừa bằng một lực kia. Hai phần ngang đường ngược hướng nhau nên triệt tiêu. 3. Hai độ dài cho $3\cdot4=12$, vậy tích vô hướng đã lớn hết mức. Côsin bằng 1, và hai mũi tên cùng hướng.
 :::
 
 ## Ghi chú lịch sử
