@@ -15,25 +15,25 @@ TEXT = {
                times='moments', places='places', lunchtitle='at lunch', turntitle='turning round at house 3', onepoint='one point: not open', edge='3 is reached, 3.1 is not: not open', uopen='open',
                attic='c  attic', landing='b  landing', kitchen='a  kitchen', door='front door', none='nothing', refuse='not on the list',
                home='home', tonight='tonight', who='who comes to the kitchen?', bad='{b} is not open: torn', good='{a} is open, and so are the others',
-               road=[('A map', 'from X to Y'), ('Paint a piece', 'an open set V of Y'), ('Who arrives?', 'the set f⁻¹(V)'), ('Look in the list', 'is it open in X?'), ('Paint the next', 'a basis is enough'), ('No piece is bad', 'f is continuous')],
+               road=[('A map', 'from X to Y'), ('Paint a piece', 'an open set V of Y'), ('Who arrives?', 'the set f⁻¹(V)'), ('Look in the list', 'is it open in X?'), ('Paint the next', 'a basis is enough'), ('No piece is bad', 'f is continuous'), ('One bad piece', 'f is torn')], yes='yes', no='no',
                titles=['Two rows of houses with the gate at 0. The first postman passes all houses. The second vanishes at house 2 and stands at house 4.',
                        'Two graphs of place against time with a painted strip from 3.5 to 4.5 and the moments that lead into it.',
                        'Two pairs of lines. An open piece of time goes to one point at lunch, and to a piece with one end included when the postman turns round.',
                        'A house with the rooms a, b, c from bottom to top, and four small houses with the rooms that can be rented together.',
                        'Two nights of the dolls with arrows from home to bed. The rooms that lead to the kitchen are marked.',
-                       'Six boxes: a map, paint a piece, who arrives, look in the list, paint the next, no piece is bad.']),
-    'vi': dict(first='người đưa thư thứ nhất', second='người đưa thư thứ hai', gate='cổng', tile='gạch đỏ', noon='12 giờ', lunch='2 đến 3 giờ, ăn trưa', hour='{} giờ', jump='lúc 2 giờ',
-               time='giờ', street='vị trí', hears='V', whens='các thời điểm', room='hai bên đều còn chỗ: mở', noroom='trước 2 giờ hết chỗ: không mở', keyd='mép đứt: không thuộc tập', keys='mép liền: thuộc tập',
+                       'A chart: a map, paint a piece, who arrives, look in the list. Yes leads to the next piece and at last to a continuous map, no leads to a torn map.']),
+    'vi': dict(first='người đưa thư thứ nhất', second='người đưa thư thứ hai', gate='cổng', tile='gạch đỏ', noon='12 giờ trưa', lunch='2 đến 3 giờ, ăn trưa', hour='{} giờ', jump='lúc 2 giờ',
+               time='giờ', street='vị trí', hears='V', whens='các thời điểm', room='hai bên đều còn khoảng trống: mở', noroom='thiếu khoảng trước 2 giờ: không mở', keyd='mép đứt: không thuộc tập', keys='mép liền: thuộc tập',
                times='thời gian', places='vị trí', lunchtitle='lúc ăn trưa', turntitle='quay lại ở nhà số 3', onepoint='một điểm: không mở', edge='tới 3 mà không tới 3,1: không mở', uopen='mở',
                attic='c  gác mái', landing='b  chiếu nghỉ', kitchen='a  bếp', door='cửa vào', none='không gì cả', refuse='không có trong danh sách',
                home='ở nhà', tonight='đêm nay', who='ai đến ngủ ở bếp?', bad='{b} không mở: rách', good='{a} mở, các tập khác cũng vậy',
-               road=[('Một ánh xạ', 'từ X đến Y'), ('Tô một mảng', 'tập mở V của Y'), ('Ai đến đó?', 'tập f⁻¹(V)'), ('Tra danh sách', 'có mở trong X không?'), ('Tô mảng khác', 'chỉ cần một cơ sở'), ('Không mảng nào hỏng', 'f liên tục')],
+               road=[('Một ánh xạ', 'từ X đến Y'), ('Tô một mảng', 'tập mở V của Y'), ('Ai đến đó?', 'tập f⁻¹(V)'), ('Tra danh sách', 'có mở trong X không?'), ('Tô mảng khác', 'chỉ cần một cơ sở'), ('Mảng nào cũng tốt', 'f liên tục'), ('Một mảng hỏng', 'f bị rách')], yes='có', no='không',
                titles=['Hai dãy nhà, cổng ở số 0. Người đưa thư thứ nhất đi qua mọi nhà. Người thứ hai biến mất ở nhà số 2 và hiện ra ở nhà số 4.',
                        'Hai đồ thị vị trí theo thời gian, có dải sơn từ 3,5 đến 4,5 và các thời điểm dẫn vào dải ấy.',
                        'Hai cặp đường thẳng. Một khoảng thời gian mở đi vào một điểm lúc ăn trưa, và vào một khoảng có lấy một đầu khi người đưa thư quay lại.',
                        'Ngôi nhà có ba phòng a, b, c từ dưới lên, và bốn ngôi nhà nhỏ với những phòng thuê được cùng nhau.',
                        'Hai đêm của búp bê, mũi tên đi từ nhà đến chỗ ngủ. Các phòng dẫn đến bếp được đánh dấu.',
-                       'Sáu ô: một ánh xạ, tô một mảng, ai đến đó, tra danh sách, tô mảng khác, không mảng nào hỏng.']),
+                       'Sơ đồ: một ánh xạ, tô một mảng, ai đến đó, tra danh sách. Nếu có thì tô mảng khác, cuối cùng ánh xạ liên tục. Nếu không thì ánh xạ bị rách.']),
 }
 
 
@@ -117,7 +117,7 @@ def forward(t, num):
             for n in (1, 2, 3, 4):
                 s.line(x(n), y - 5, x(n), y + 5, GREY, 2)
                 s.text(x(n), y - 19 if y == 70 else y + 24, n, size=14)
-            s.text(x(4.3) + 4, y - 12, t[name], size=14, at='end' if y == 184 else 'end') if y == 184 else None
+            s.text(x(4.3) + 6, y + 5, t[name], at='start', size=14)
         s.rect(x(a), 63, x(b) - x(a), 14, ORANGE, opacity=.55)
         for v in (a, b):
             edge(s, x(v), 58, x(v), 82, False, 3)
@@ -173,9 +173,30 @@ def nights(t, num):
     return s
 
 
+def chart(s, boxes, links, w=196, h=62):
+    """Boxes with a title and a short line at (x, y), and arrows between them. An arrow leaves on the side that looks at the other box."""
+    for x, y, fill, (title, line) in boxes:
+        s.rect(x, y, w, h, fill, INK, r=9)
+        s.text(x + w / 2, y + 26, title, bold=True)
+        s.text(x + w / 2, y + 47, line, size=14)
+    for i, j, words in links:
+        (x1, y1), (x2, y2) = boxes[i][:2], boxes[j][:2]
+        if y1 == y2:
+            right = x2 > x1
+            a, b = (x1 + w + 4, x2 - 4) if right else (x1 - 4, x2 + w + 4)
+            s.arrow(a, y1 + h / 2, b, y2 + h / 2, INK, 2)
+            s.text((a + b) / 2, y1 + h / 2 - 9, words, size=14, bold=True)
+        else:
+            a, b = (y1 + h + 4, y2 - 4) if y2 > y1 else (y1 - 4, y2 + h + 4)
+            s.arrow(x1 + w / 2, a, x2 + w / 2, b, INK, 2)
+            s.text((x1 + x2 + w) / 2 + 12, (a + b) / 2 + 5, words, at='start', size=14, bold=True)
+
+
 def road(t, num):
-    s = Sheet(700, 212)
-    s.road(t['road'])
+    s = Sheet(700, 312)
+    at = [(12, 14), (252, 14), (492, 14), (492, 126), (252, 126), (12, 126), (492, 238)]
+    chart(s, [(x, y, PALE if i > 4 else SAND, words) for i, ((x, y), words) in enumerate(zip(at, t['road'], strict=True))],
+          [(0, 1, ''), (1, 2, ''), (2, 3, ''), (3, 4, t['yes']), (4, 1, ''), (4, 5, ''), (3, 6, t['no'])])
     return s
 
 

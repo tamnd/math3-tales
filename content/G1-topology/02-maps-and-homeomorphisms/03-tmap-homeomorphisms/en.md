@@ -28,11 +28,11 @@ They were not joking. In Topolia nobody ever laughs about a ring, and everybody 
 
 ## The clay moves
 
-The cup was still soft. Weyla did not pull at the finger. She pressed the bottom of the cup up with her thumb until the hollow for the tea was gone and the cup was a thick lump with a handle. Then she stroked the lump, a little at a time, into the handle, until the clay had the same thickness all round. She tore nothing off and stuck nothing together. The finger had been in the hole from the beginning to the end, and now it was wearing a ring.
+The clay was still soft, and that was why it had closed round the finger. Weyla did not pull. She pressed the bottom of the cup up with her thumb until the hollow for the tea was gone and the cup was a thick lump with a handle. Then she stroked the lump, a little at a time, into the handle, until the clay had the same thickness all round. She tore nothing off and stuck nothing together. The finger had been in the hole from the beginning to the end, and now it was wearing a ring.
 
-![Figure 1. The hollow for the tea is only a dent, and it goes away. The hole with the finger stays.](figs/01-en.svg)
+![Figure 1. The cup is cut open and seen from the side. The hollow for the tea is only a dent, and it goes away. The hole with the finger stays.](figs/01-en.svg)
 
-So the hollow that makes a cup a cup does not count. It has a bottom, and one can press it flat. A cup without a handle can be pressed into a ball in the same way. The hole in the handle goes *through*. That one can press a cup into a ring we have now seen. That nobody will ever press it into a ball is true as well, but with our eyes we can see only that Weyla did not manage it. The proof needs tools from a later volume, and we do not pretend to have it here.
+So the hollow that makes a cup a cup does not count. It has a bottom, and one can press it flat. A cup without a handle can be pressed into a ball in the same way. The hole in the handle goes *through*. That one can press a cup into a ring we have now seen. That nobody will ever press it into a ball is true as well, but no eye can look at all the ways in which people might try. The proof needs tools from a later volume, and we do not pretend to have it here.
 
 The clay suggests the rule, but it is not the rule. For when is a thing that moves "the same" as before? Alice said it with crumbs. Each crumb of clay has a place in the cup and a place in the ring. This is a map $f$ from the points of the cup to the points of the ring, and it can do three things right:
 
@@ -42,11 +42,11 @@ The clay suggests the rule, but it is not the rule. For when is a thing that mov
 
 A map that does all three is a **homeomorphism**. If there is one between $X$ and $Y$, the two spaces are **homeomorphic**, and one writes $X\cong Y$. The first point forbids gluing, and the second forbids tearing. The third looks as if it had come along by mistake. We shall see that it earns its bread.
 
-The film from the cup to the ring does not occur in this list. Only the beginning and the end are compared. Oliver tested that at once with a second ring of clay. He cut it, tied a knot in it, and joined the same two ends again.
+The three conditions say nothing about the way on which the clay went from cup to ring. Only the beginning and the end are compared. Oliver tested that at once with a second ring of clay. He cut it, tied a knot in it, and joined the same two ends again.
 
 ![Figure 2. A ring and a ring with a knot. Points with the same number are partners. No crumb has new neighbours.](figs/02-en.svg)
 
-Nobody can knead the knot out in this room. But number the crumbs, and each has its partner, and beside the cut lie the same two neighbours as before. So the ring with the knot is homeomorphic to the ring without it. The knot is not a property of the ring. It belongs to the way in which the ring lies in the room. If one can knead one thing into another without tearing and gluing, the two are homeomorphic. The other way round it need not be so.
+No kneading takes this knot out. That is a theorem, and we borrow it. But number the crumbs, and each has its partner, and beside the cut lie the same two neighbours as before. Where the clay passes over itself it does not touch itself, so nobody gets a new neighbour there either. The ring with the knot is homeomorphic to the ring without it. The knot is not a property of the ring. It belongs to the way in which the ring lies in the room. When a copy of one space lies in another like this, one speaks of an **embedding**, and the same ring can be embedded in the room with a knot or without one. If one can knead one thing into another without tearing and gluing, the two are homeomorphic. The other way round it need not be so.
 
 ## A strip with a bad way home
 
@@ -76,7 +76,7 @@ So the third condition does not follow from the first two. The smallest example 
 
 Perhaps Weyla had only bent it clumsily, and a cleverer map would do? One can try for a hundred years, and to have found nothing proves nothing. To say "no" one needs a reason that holds for all maps at once.
 
-Oliver found it with a pair of scissors. If he takes a point out of a circle, what is left is still in one piece. If he takes a point out of the middle of the strip, what is left falls into two. Now suppose there were a homeomorphism from the strip to the circle. It would carry the strip without its middle point to the circle without one point, there and back without a tear. Then two pieces would be the same as one.
+Oliver found it with a pair of scissors. If he takes a point out of a circle, what is left is still in one piece. If he takes a point out of the middle of the strip, what is left falls into two. Now suppose there were a homeomorphism from the strip to the circle. It would carry the strip without its middle point to the circle without one point, there and back without a tear. But then the way back would bring something in one piece to something in two pieces, and that is a tear. So there is no such homeomorphism, neither a clumsy one nor a clever one.
 
 ![Figure 4. Take one point away and count the pieces.](figs/04-en.svg)
 
@@ -94,7 +94,7 @@ Here $|x|$ is the distance from the middle. The nearer $x$ comes to a wall, the 
 |---|---:|---:|---:|---:|---:|
 | Place on the road | 0 | 1 | 9 | 99 | 999 |
 
-There is a way back as well, $y\mapsto\dfrac{y}{1+|y|}$. From $99$ it goes to $\frac{99}{100}$, as it should. Both formulas are continuous, for nowhere does one divide by $0$. So the whole road fits in the pantry, and $(-1,1)\cong\mathbb R$. Whoever walks through the pantry in steps of the road never comes to the wall.
+There is a way back as well, $y\mapsto\dfrac{y}{1+|y|}$. From $99$ it goes to $\frac{99}{100}$, as it should. Both formulas are continuous, for nowhere does one divide by $0$. So the whole road fits in the pantry, and $(-1,1)\cong\mathbb R$. Whoever walks along the road, one metre at each step, has a partner in the pantry whose steps get shorter and shorter, and who never comes to the wall.
 
 ![Figure 5. The points of the pantry and their partners on the road. Near the walls the partners fly far apart.](figs/05-en.svg)
 
@@ -102,11 +102,11 @@ A circle without *one* point is an endless road too. Put a hoop upright, so that
 
 ![Figure 6. The lamp stands at the top of the hoop. Each ray meets the hoop in one more point and the line in one place, and these two are partners.](figs/06-en.svg)
 
-If the hoop has radius $1$, the partner of the place $2$ is the point $\left(\frac45,\frac35\right)$, and the partner of $-3$ is $\left(-\frac35,\frac45\right)$. The further out the place, the nearer its partner is to the lamp. Put the missing point back, and you have a circle, which is no road, for the scissors cut every road in two.
+Let the hoop have radius $1$. The partner of the place $2$ is the point $\left(\frac45,\frac35\right)$. It is on the hoop, for $\frac{16}{25}+\frac{9}{25}=1$. It is also on the ray: from the lamp to this point the light goes $\frac45$ sideways and $\frac25$ down, which is two steps sideways for one step down, and so it meets the line at $2$. The further out the place, the nearer its partner is to the lamp. A little change of the point changes its place only a little, and the other way round, as long as one stays away from the lamp. Put the missing point back, and you have a circle, which is no road, for the scissors cut every road in two.
 
 | A homeomorphism always keeps | It need not keep |
 |---|---|
-| how many points there are | length, width, volume |
+| the number of points, if it is finite | length, width, volume |
 | which sets are open, which are closed | straight or bent, corners |
 | into how many pieces a space falls | whether it fits in a pantry |
 | what is left when one takes a point away | whether it is knotted in the room |
@@ -122,8 +122,8 @@ If the hoop has radius $1$, the partner of the place $2$ is the point $\left(\fr
 
 | Each point has one, and only one,
 | And nothing tears: is all now done?
-| Not yet. Turn round and come back through:
-| The way back must be whole there too.
+| Not yet. Turn round, go home, and then
+| Find neighbours side by side again.
 |
 | The strip of brass went round with grace
 | And brought its ends round face to face.
@@ -153,15 +153,17 @@ Alice was still thinking about the strip. What had been wrong with it? An open p
 > **Two homeomorphisms:** $x\mapsto\dfrac{x}{1-|x|}$ from $(-1,1)$ to $\mathbb R$, and $(u,v)\mapsto\dfrac{u}{1-v}$ from the circle without $(0,1)$ to $\mathbb R$, with the way back
 >
 > $$t\mapsto\left(\frac{2t}{t^2+1},\ \frac{t^2-1}{t^2+1}\right).$$
+>
+> **Embedding:** a map $f:X\to Y$ that is a homeomorphism from $X$ to its image $f(X)$, which has the open sets of a part of $Y$.
 
-How to read the signs: $[0,1)$ contains the numbers from $0$ to $1$, with $0$ and without $1$. In $(-1,1)$ both ends are missing. The arrow $\mapsto$ says where one point goes. For any set $V$ the sign $f^{-1}(V)$ means the inverse image, and only if $f$ is a bijection is there also a map $f^{-1}$ that goes back. The circle is the set of points $(u,v)$ with $u^2+v^2=1$, and the map of the lamp is called the **stereographic projection**. If $f$ is a homeomorphism from $X$ to its image in $Y$, which need not be the whole of $Y$, then $f$ is an **embedding**: a copy of $X$ lies in $Y$. The knotted ring is a ring that is embedded in the room. The bent strip is not embedded in the plane, although $w$ is continuous and no two points meet.
+How to read the signs: $[0,1)$ contains the numbers from $0$ to $1$, with $0$ and without $1$. In $(-1,1)$ both ends are missing. The arrow $\mapsto$ says where one point goes. For any set $V$ the sign $f^{-1}(V)$ means the inverse image, and only if $f$ is a bijection is there also a map $f^{-1}$ that goes back. The circle is the set of points $(u,v)$ with $u^2+v^2=1$, and the map of the lamp is called the **stereographic projection**. The bent strip is no embedding in the plane, although $w$ is continuous and no two points meet: its way back is torn.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Homeomorphism $X\cong Y$ | Crumbs with numbers, there and back | Say "the same" without a ruler |
-| The film is only a hint | The ring with the knot | Do not confuse kneading with matching |
+| Kneading is only a hint | The ring with the knot | Do not confuse kneading with matching |
 | The way back must be tested | One degree above and below the seam | Do not stop at a continuous bijection |
 | Size is not kept | The road in the pantry | Know what topology does not see |
 | Topological property | Scissors: take a point away and count | Prove that two spaces differ |
@@ -174,7 +176,7 @@ How to read the signs: $[0,1)$ contains the numbers from $0$ to $1$, with $0$ an
 3. Oliver finds a continuous bijection from a space $X$ to a space $Y$ and concludes that $Y$ must be the same as $X$. What must he still do? Give an example in which he is wrong.
 
 ::: {.answers}
-**Answers.** 1. The map $x\mapsto\frac{x}{1-x}$ does it. It sends $\frac12$ to $1$ and $\frac9{10}$ to $9$. The way back is $y\mapsto\frac{y}{1+y}$, and both are continuous, because $1-x$ and $1+y$ are never $0$ here. 2. Take away the point of the T where the three strokes meet, and three pieces are left. Whichever point one takes from an O, one piece is left. So no homeomorphism can exist. C is homeomorphic to I: straighten it, and each point has its partner, there and back without a tear. 3. He must show that the way back is continuous. With the strip $[0,1)$ and the circle it is not, and there no other map helps either.
+**Answers.** 1. The map $x\mapsto\frac{x}{1-x}$ does it. It sends $\frac12$ to $1$ and $\frac9{10}$ to $9$. The way back is $y\mapsto\frac{y}{1+y}$, and both are continuous, because $1-x$ and $1+y$ are never $0$ here. 2. Take away the point of the T where the three strokes meet, and three pieces are left. Whichever point one takes from an O, one piece is left. So no homeomorphism can exist. C is homeomorphic to I: straighten it, and each point has its partner, there and back without a tear. 3. He must show that the way back is continuous. With the strip $[0,1)$ and the circle it is not. There no other map helps either, as the scissors have shown.
 :::
 
 ## History notes
@@ -183,6 +185,6 @@ How to read the signs: $[0,1)$ contains the numbers from $0$ to $1$, with $0$ an
 
 *Source: J. J. O'Connor and E. F. Robertson, "Georg Cantor", MacTutor.*
 
-**The word.** Henri Poincaré used the word homeomorphic in his paper Analysis situs of 1895, for figures "of the same form" from the point of view of this science. His rule was stricter than ours. The points must correspond one to one, and the functions that carry them there and back must have continuous derivatives. A corner would already be too much for him. The rule of this tale asks only that nothing tears, and so a square and a circle are the same.
+**The word.** Henri Poincaré used the word homeomorphic in his paper Analysis situs of 1895, for figures "of the same form" from the point of view of this science. His rule was stricter than ours. The points must correspond one to one, and the functions that carry them there and back must have continuous derivatives. A corner would already be too much for him. The rule of this tale asks only that nothing tears, and so the outline of a square and a circle are the same.
 
 *Source: H. Poincaré, Papers on Topology: Analysis Situs and Its Five Supplements, translated by J. Stillwell, § 2.*

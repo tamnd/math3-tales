@@ -1,32 +1,32 @@
 """Pictures of tale 2.3: a cup that turns to a ring, a knot, a strip and a circle, scissors, a pantry and a lamp on a hoop."""
-from math import cos, pi, sin
+from math import cos, hypot, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import grow, hoop, shrink
 
 TEXT = {
-    'en': dict(cup='a cup', dent='the hollow shrinks', lump='a lump with a handle', ring='a ring', finger='the orange dot is the finger', seam='the cut', plain='the ring', knot='the ring with the knot',
-               strip='the strip', circle='the circle', bend='bend', u='U', uu='the picture of U', noroom='no room below the seam', oneless='one point taken out', one='one piece', two='two pieces',
+    'en': dict(cup='a cup, cut open', dent='the hollow shrinks', lump='a lump with a handle', ring='a ring', finger='the orange dot is the finger', seam='the cut', plain='the ring', knot='the ring with the knot',
+               strip='the strip', circle='the circle', bend='bend', u='U', uu='the image of U', noroom='on the circle, but not in the image of U', oneless='one point taken out', one='one piece', two='two pieces',
                pantry='the pantry', road_='the road without an end', lamp='the lamp', line='the line', place='place', hoop_='the hoop',
-               road=[('One partner each', 'nothing left over, no glue'), ('Continuous there', 'no tear on the way'), ('Continuous back', 'no tear on the way home'), ('All three: X ≅ Y', 'the same for topology'), ('Nothing found?', 'this proves nothing'), ('A property differs', 'then X and Y are not the same')],
+               found='found', road=[('Two spaces, X and Y', 'are they the same?'), ('Look for a map', 'one partner for each point'), ('Look for a property', 'that such maps must keep'), ('No tear, there and back', 'X and Y are homeomorphic'), ('Nothing found yet', 'this proves nothing'), ('Only one of them has it', 'they are not homeomorphic')],
                titles=['Four stages in clay. The hollow of a cup gets shallower and is gone, and the lump goes into the handle, in which a finger stays.',
                        'Twelve numbered beads on a plain ring and on a knotted ring, in the same order.',
                        'A strip from 0 to 1 with its first quarter painted, and the circle into which it is bent, with the painted quarter above the seam.',
                        'A circle without one point is one arc. A strip without its middle point is two strips.',
                        'Points of a short line from minus 1 to 1 are joined to the whole numbers from minus 9 to 9 on a long line.',
                        'A lamp on top of a hoop with rays through points of the hoop to the places 0, 1, 2 and minus 3 of a line through the middle.',
-                       'Six boxes: one partner each, continuous there, continuous back, all three, nothing found, a property differs.']),
-    'vi': dict(cup='chiếc cốc', dent='lòng cốc nông dần', lump='cục đất có quai', ring='chiếc nhẫn', finger='chấm màu cam là ngón tay', seam='chỗ cắt', plain='chiếc nhẫn', knot='chiếc nhẫn có nút thắt',
-               strip='dải đồng', circle='đường tròn', bend='uốn', u='U', uu='ảnh của U', noroom='dưới mối nối hết chỗ', oneless='bỏ đi một điểm', one='một mảnh', two='hai mảnh',
-               pantry='phòng để thức ăn', road_='con đường không có điểm cuối', lamp='ngọn đèn', line='đường thẳng', place='vị trí', hoop_='chiếc vòng',
-               road=[('Mỗi điểm một bạn', 'không thừa, không dán'), ('Đi liên tục', 'lượt đi không rách'), ('Về liên tục', 'lượt về không rách'), ('Đủ cả ba: X ≅ Y', 'với tô pô là một'), ('Chưa tìm ra?', 'chưa chứng minh được gì'), ('Khác một tính chất', 'thì X và Y không là một')],
+                       'A chart. Two spaces: on the left one looks for a map that does not tear there or back, on the right for a property that only one of them has. Nothing found proves nothing.']),
+    'vi': dict(cup='chiếc cốc cắt đôi', dent='lòng cốc nông dần', lump='cục đất có quai', ring='chiếc nhẫn', finger='chấm màu cam là ngón tay', seam='chỗ cắt', plain='chiếc nhẫn', knot='chiếc nhẫn có nút thắt',
+               strip='dải đồng', circle='đường tròn', bend='uốn', u='U', uu='ảnh của U', noroom='thuộc đường tròn, nhưng ngoài ảnh của U', oneless='bỏ đi một điểm', one='một mảnh', two='hai mảnh',
+               pantry='buồng kho', road_='con đường dài vô tận', lamp='ngọn đèn', line='đường thẳng', place='vị trí', hoop_='chiếc vòng',
+               found='tìm được', road=[('Hai không gian X, Y', 'có là một không?'), ('Tìm một ánh xạ', 'mỗi điểm đúng một bạn'), ('Tìm một tính chất', 'mà ánh xạ ấy phải giữ'), ('Đi, về đều không rách', 'X và Y đồng phôi'), ('Chưa tìm ra', 'chưa chứng minh được gì'), ('Chỉ một bên có', 'X và Y không đồng phôi')],
                titles=['Bốn chặng nặn đất sét. Lòng cốc nông dần rồi mất, cục đất dồn vào quai, và ngón tay vẫn ở trong quai.',
                        'Mười hai hạt có đánh số trên một chiếc nhẫn trơn và trên một chiếc nhẫn có nút thắt, theo cùng thứ tự.',
                        'Dải từ 0 đến 1 với một phần tư đầu được tô màu, và đường tròn uốn từ dải ấy, phần tô màu nằm phía trên mối nối.',
                        'Đường tròn bỏ một điểm là một cung. Dải đồng bỏ điểm giữa là hai dải.',
                        'Các điểm của một đoạn ngắn từ âm 1 đến 1 được nối với các số nguyên từ âm 9 đến 9 trên một đường dài.',
                        'Ngọn đèn trên đỉnh vòng, các tia đi qua những điểm của vòng đến các vị trí 0, 1, 2 và âm 3 của đường thẳng qua giữa vòng.',
-                       'Sáu ô: mỗi điểm một bạn, đi liên tục, về liên tục, đủ cả ba, chưa tìm ra, khác một tính chất.']),
+                       'Sơ đồ. Hai không gian: bên trái tìm một ánh xạ đi và về đều không rách, bên phải tìm một tính chất chỉ một bên có. Chưa tìm ra thì chưa chứng minh được gì.']),
 }
 
 
@@ -89,6 +89,11 @@ def knot(t, num):
         s.dot(x, y, '#fff', 12)
         s.ring(x, y, 12, 12, BLUE, 2, '')
         s.text(x, y + 5, k + 1, size=14)
+    x, y = at(shift - pi / n)
+    x1, y1 = at(shift - pi / n + .01)
+    long = hypot(x1 - x, y1 - y) / 13
+    s.line(x - (y1 - y) / long, y + (x1 - x) / long, x + (y1 - y) / long, y - (x1 - x) / long, ORANGE, 4)
+    s.text(x + 18, y + 5, t['seam'], at='start', size=14)
     s.text(ox, 304, t['knot'], bold=True)
     return s
 
@@ -200,9 +205,30 @@ def lamp(t, num):
     return s
 
 
+def chart(s, boxes, links, w=196, h=62):
+    """Boxes with a title and a short line at (x, y), and arrows between them. An arrow leaves on the side that looks at the other box."""
+    for x, y, fill, (title, line) in boxes:
+        s.rect(x, y, w, h, fill, INK, r=9)
+        s.text(x + w / 2, y + 26, title, bold=True)
+        s.text(x + w / 2, y + 47, line, size=14)
+    for i, j, words in links:
+        (x1, y1), (x2, y2) = boxes[i][:2], boxes[j][:2]
+        if y1 == y2:
+            right = x2 > x1
+            a, b = (x1 + w + 4, x2 - 4) if right else (x1 - 4, x2 + w + 4)
+            s.arrow(a, y1 + h / 2, b, y2 + h / 2, INK, 2)
+            s.text((a + b) / 2, y1 + h / 2 - 9, words, size=14, bold=True)
+        else:
+            a, b = (y1 + h + 4, y2 - 4) if y2 > y1 else (y1 - 4, y2 + h + 4)
+            s.arrow(x1 + w / 2, a, x2 + w / 2, b, INK, 2)
+            s.text((x1 + x2 + w) / 2 + 12, (a + b) / 2 + 5, words, at='start', size=14, bold=True)
+
+
 def road(t, num):
-    s = Sheet(700, 212)
-    s.road(t['road'], w=214)
+    s = Sheet(700, 312)
+    at = [(243, 14), (12, 126), (474, 126), (12, 238), (243, 238), (474, 238)]
+    chart(s, [(x, y, PALE if i in (3, 5) else SAND, words) for i, ((x, y), words) in enumerate(zip(at, t['road'], strict=True))],
+          [(0, 1, ''), (0, 2, ''), (1, 3, t['found']), (1, 4, ''), (2, 4, ''), (2, 5, t['found'])], w=214)
     return s
 
 

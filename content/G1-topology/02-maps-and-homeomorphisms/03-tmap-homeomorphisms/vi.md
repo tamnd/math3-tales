@@ -3,33 +3,33 @@ title: Chiếc cốc cũng là chiếc nhẫn
 form: 2
 ---
 
-Sáng thứ Ba, ăn sáng xong được một lúc, Oliver đính hôn với một chiếc cốc. Cậu chỉ định xem ngón tay mình có chui lọt quai cốc không. Lọt, đến đốt ngón tay rồi quá thêm một chút, và sau đó thì không rút ra được nữa. Cậu còn đang kéo thì hàng xóm từ ngoài đường ùa vào, bắt bàn tay còn rảnh của cậu và chúc mừng cậu có nhẫn.
+Hôm thứ Ba, ăn sáng xong được một lúc, Oliver đính hôn với một chiếc cốc. Cậu chỉ định xem ngón tay mình có chui lọt quai cốc không. Lọt, đến đốt ngón tay rồi quá thêm một chút, và sau đó thì không rút ra được nữa. Cậu còn đang kéo thì hàng xóm từ ngoài đường ùa vào, bắt bàn tay còn rảnh của cậu và chúc mừng cậu có nhẫn.
 
 ::: {.verse}
 **Đính hôn**
 
-| Thử quai một ngón vào xem,
-|     Vào êm, rút lại chẳng thêm lối về.
-| Láng giềng kéo đến chật hè:
-|     "Nhẫn xinh, duyên thắm, bánh chè mừng anh!"
+| Ngón tay chui thử vào quai,
+|     Vào êm một mạch, kéo hoài chẳng ra.
+| Láng giềng kéo đến đầy nhà:
+|     "Nhẫn xinh vừa khít, thật là đẹp đôi!"
 |
-| Cậu rằng: "Cốc đựng trà xanh!"
-|     Họ cười: "Lòng cốc mong manh lắm rồi.
-| Ấn tay một cái là thôi,
-|     Còn quai có lỗ, muôn đời nhẫn đây."
+| Cậu kêu: "Cốc uống trà thôi!"
+|     Họ cười: "Lòng cốc lõm chơi ấy mà.
+| Ấn tay một cái phẳng ra,
+|     Còn quai có lỗ, vẫn là nhẫn đây."
 :::
 
-Họ không đùa. Ở Topolia chẳng ai đem nhẫn ra đùa bao giờ, và ai ở đó cũng coi chiếc cốc và chiếc nhẫn là một. Từ mấy hôm nay cô bé Alice vẫn muốn biết sao lại thế được. Cô kéo chiếc bàn đất sét lại gần.
+Họ không đùa. Ở Topolia chẳng ai đem nhẫn ra đùa bao giờ, và ai ở đó cũng coi chiếc cốc và chiếc nhẫn là một. Từ mấy hôm nay cô bé Alice vẫn muốn biết sao lại thế được. Cô kéo chiếc bàn nặn đất lại gần.
 
 ## Đất sét chuyển mình
 
-Chiếc cốc vẫn còn mềm. Bà Weyla không kéo ngón tay. Bà lấy ngón cái đẩy đáy cốc lên cho đến khi chỗ đựng trà biến mất, chiếc cốc thành một cục đất đặc có quai. Rồi bà vuốt cục đất, mỗi lần một ít, dồn vào quai, cho đến khi đất dày đều cả vòng. Bà không xé rời chỗ nào, cũng không dán chỗ nào vào chỗ nào. Từ đầu đến cuối ngón tay vẫn ở trong lỗ, và giờ thì đang đeo một chiếc nhẫn.
+Đất vẫn còn mềm, và chính vì mềm nên đã ôm chặt lấy ngón tay. Bà Weyla không kéo. Bà lấy ngón cái đẩy đáy cốc lên cho đến khi chỗ đựng trà biến mất, chiếc cốc thành một cục đất đặc có quai. Rồi bà vuốt cục đất, mỗi lần một ít, dồn vào quai, cho đến khi đất dày đều cả vòng. Bà không xé rời chỗ nào, cũng không dán chỗ nào vào chỗ nào. Từ đầu đến cuối ngón tay vẫn ở trong lỗ, và giờ thì đang đeo một chiếc nhẫn.
 
-![Hình 1. Lòng cốc chỉ là một chỗ lõm, rồi mất đi. Cái lỗ có ngón tay thì còn mãi.](figs/01-vi.svg)
+![Hình 1. Chiếc cốc được cắt đôi và nhìn từ bên cạnh. Lòng cốc chỉ là một chỗ lõm, rồi mất đi. Cái lỗ có ngón tay thì còn mãi.](figs/01-vi.svg)
 
-Vậy lòng cốc, thứ làm nên chiếc cốc, lại không đáng kể. Chỗ ấy có đáy, ấn phẳng được. Một chiếc cốc không quai cũng có thể ấn thành quả bóng theo cách ấy. Còn cái lỗ ở quai thì *xuyên qua*. Rằng có thể nặn cốc thành nhẫn thì ta vừa thấy. Rằng không ai nặn được cốc thành quả bóng thì cũng đúng, nhưng bằng mắt ta chỉ thấy bà Weyla chưa làm được. Muốn chứng minh phải có dụng cụ của một tập sau, và ở đây ta không làm ra vẻ đã có.
+Vậy lòng cốc, thứ làm nên chiếc cốc, lại không đáng kể. Chỗ ấy có đáy, ấn phẳng được. Một chiếc cốc không quai cũng có thể ấn thành quả bóng theo cách ấy. Còn cái lỗ ở quai thì *xuyên qua*. Cốc nặn thành nhẫn được, ta vừa thấy. Còn nặn cốc thành quả bóng thì không ai làm nổi. Điều này cũng đúng, nhưng không con mắt nào nhìn hết được mọi cách người ta có thể thử. Muốn chứng minh phải có dụng cụ của một cuốn sau, và ở đây ta không làm ra vẻ đã có.
 
-Đất sét gợi ra quy tắc, nhưng chưa phải là quy tắc. Một vật đang chuyển mình thì đến lúc nào vẫn còn "là một" với lúc trước? Alice nói bằng những hạt đất. Mỗi hạt có một chỗ trong chiếc cốc và một chỗ trong chiếc nhẫn. Đó là một ánh xạ $f$ từ các điểm của cốc đến các điểm của nhẫn, và có ba điều ánh xạ này có thể làm đúng:
+Đất sét gợi ra quy tắc, nhưng chưa phải là quy tắc. Một vật đang chuyển mình thì đến lúc nào vẫn còn "là một" với lúc trước? Alice nói bằng những hạt đất. Mỗi hạt có một chỗ trong chiếc cốc và một chỗ trong chiếc nhẫn. Đó là một ánh xạ $f$ từ các điểm của cốc đến các điểm của nhẫn, và ta đòi ánh xạ này ba điều:
 
 - Mỗi điểm của nhẫn đến từ đúng một điểm của cốc. Không thừa điểm nào, và không có hai hạt bị ép vào một điểm. Ánh xạ như thế gọi là một **song ánh**, và có đường về là $f^{-1}$, đưa mỗi hạt trở lại chỗ cũ.
 - Lượt đi liên tục: mỗi tập mở của nhẫn có ảnh ngược mở trong cốc. Từ truyện 2.1, "không rách" nghĩa là như thế.
@@ -37,13 +37,13 @@ Vậy lòng cốc, thứ làm nên chiếc cốc, lại không đáng kể. Ch�
 
 Ánh xạ làm được cả ba điều là một **phép đồng phôi**. Nếu có một phép đồng phôi giữa $X$ và $Y$ thì hai không gian **đồng phôi** với nhau, và ta viết $X\cong Y$. Điều thứ nhất cấm dán, điều thứ hai cấm xé. Điều thứ ba trông như đi lạc vào đây. Rồi ta sẽ thấy điều ấy cũng có việc để làm.
 
-Trong bản danh sách này không có cuốn phim từ chiếc cốc đến chiếc nhẫn. Người ta chỉ so lúc đầu với lúc cuối. Oliver thử điều ấy ngay với chiếc nhẫn đất thứ hai. Cậu cắt nhẫn, thắt một nút, rồi nối lại đúng hai đầu vừa cắt.
+Ba điều ấy không nhắc gì đến quãng đường nặn từ cốc sang nhẫn. Người ta chỉ so lúc đầu với lúc cuối. Oliver thử điều ấy ngay với chiếc nhẫn đất thứ hai. Cậu cắt nhẫn, thắt một nút, rồi nối lại đúng hai đầu vừa cắt.
 
 ![Hình 2. Một chiếc nhẫn và một chiếc nhẫn có nút thắt. Hai điểm cùng số là một đôi. Không hạt nào phải đổi hàng xóm.](figs/02-vi.svg)
 
-Trong căn phòng này không ai nặn cho mất cái nút được. Nhưng cứ đánh số các hạt mà xem: hạt nào cũng có bạn của mình, và hai bên chỗ cắt vẫn là hai người hàng xóm cũ. Vậy chiếc nhẫn có nút đồng phôi với chiếc nhẫn không có nút. Nút thắt không phải là tính chất của chiếc nhẫn, mà thuộc về cách chiếc nhẫn nằm trong căn phòng. Nếu nặn được vật này thành vật kia mà không xé, không dán, thì hai vật đồng phôi. Chiều ngược lại thì chưa chắc.
+Nặn kiểu gì cái nút này cũng không mất. Đó là một định lý mà ta mượn tạm ở đây. Nhưng cứ đánh số các hạt mà xem: hạt nào cũng có bạn của mình, và hai bên chỗ cắt vẫn là hai người hàng xóm cũ. Ở chỗ sợi đất vắt qua chính nó, hai đoạn không chạm nhau, nên ở đó cũng chẳng ai có hàng xóm mới. Vậy chiếc nhẫn có nút đồng phôi với chiếc nhẫn không có nút. Nút thắt không phải là tính chất của chiếc nhẫn, mà thuộc về cách chiếc nhẫn nằm trong không gian. Khi một bản sao của không gian này nằm trong không gian kia như thế, ta có một **phép nhúng**, và cùng một chiếc nhẫn có thể nhúng vào không gian có nút hoặc không có nút. Nếu nặn được vật này thành vật kia mà không xé, không dán, thì hai vật đồng phôi. Chiều ngược lại thì chưa chắc.
 
-## Dải đồng hỏng lượt về
+## Dải đồng: đi thì êm, về thì rách
 
 Giờ đến điều kiện thứ ba. Mỗi điểm đã có đúng một bạn, lượt đi không rách chỗ nào, thì lượt về còn hỏng vào đâu được?
 
@@ -63,7 +63,7 @@ Trên mối nối một độ và dưới mối nối một độ là hai ngư�
 
 ![Hình 3. Mảnh U mở trong dải đồng. Ảnh của U trên đường tròn thì không mở tại mối nối. Mép đứt không thuộc tập, mép liền thuộc tập.](figs/03-vi.svg)
 
-Các tập mở cũng nói như vậy. Gọi $U$ là một phần tư đầu của dải, từ $0$ đến $\frac14$, không lấy $\frac14$. Tập này mở trong dải đồng, vì bên trái $0$ không có dải nên chẳng thiếu gì. Với lượt về $w^{-1}$, ta phải hỏi những điểm nào của đường tròn đi đến $U$. Đó là một phần tư đường tròn, có mối nối làm mép, và mối nối thuộc tập này. Nhưng ngay dưới mối nối là những điểm của đường tròn nằm ngoài tập. Ở phía ấy mối nối hết chỗ, nên tập này không mở.
+Các tập mở cũng nói như vậy. Gọi $U$ là một phần tư đầu của dải, từ $0$ đến $\frac14$, không lấy $\frac14$. Tập này mở trong dải đồng, vì bên trái $0$ không có dải nên chẳng thiếu gì. Với lượt về $w^{-1}$, ta phải hỏi những điểm nào của đường tròn đi đến $U$. Đó là một phần tư đường tròn, có mối nối làm mép, và mối nối thuộc tập này. Nhưng ngay dưới mối nối là những điểm của đường tròn nằm ngoài tập. Ở phía ấy, sát mối nối không còn khoảng nào thuộc tập, nên tập này không mở.
 
 Vậy điều kiện thứ ba không suy ra được từ hai điều kiện đầu. Ví dụ nhỏ nhất chỉ cần hai điểm. Cho mọi tập con của $\{0;1\}$ đều mở, rồi đưa mỗi điểm đến chính điểm ấy, trong không gian chỉ có $\varnothing$, $\{1\}$ và $\{0;1\}$ là mở. Lượt đi liên tục, vì nơi đi có đủ mọi tập thì ánh xạ nào cũng liên tục. Lượt về hỏi đến $\{0\}$, mà tập này không có trong danh sách thứ hai.
 
@@ -71,40 +71,40 @@ Vậy điều kiện thứ ba không suy ra được từ hai điều kiện đ�
 
 Biết đâu bà Weyla uốn vụng, còn một ánh xạ khéo hơn thì được? Có thể thử suốt một trăm năm, mà không tìm ra thì vẫn chưa chứng minh được gì. Muốn nói "không" phải có một lý do đúng cho mọi ánh xạ cùng một lúc.
 
-Oliver tìm ra lý do ấy bằng một chiếc kéo. Bỏ một điểm khỏi đường tròn, phần còn lại vẫn là một mảnh. Bỏ một điểm ở giữa dải đồng, phần còn lại rời thành hai. Giả sử có một phép đồng phôi từ dải đồng đến đường tròn. Phép ấy sẽ đưa dải đồng thiếu điểm giữa đến đường tròn thiếu một điểm, cả đi lẫn về đều không rách. Thế thì hai mảnh sẽ giống hệt một mảnh.
+Oliver tìm ra lý do ấy bằng một chiếc kéo. Bỏ một điểm khỏi đường tròn, phần còn lại vẫn là một mảnh. Bỏ một điểm ở giữa dải đồng, phần còn lại rời thành hai. Giả sử có một phép đồng phôi từ dải đồng đến đường tròn. Phép ấy sẽ đưa dải đồng thiếu điểm giữa đến đường tròn thiếu một điểm, cả đi lẫn về đều không rách. Nhưng như thế thì lượt về phải đưa một mảnh liền đến hai mảnh rời, mà đó chính là rách. Vô lý. Vậy không có phép đồng phôi nào, dù vụng hay khéo.
 
 ![Hình 4. Bỏ đi một điểm rồi đếm số mảnh.](figs/04-vi.svg)
 
 "Một mảnh" nghĩa chính xác là gì thì đến Chương 4 mới nói. Nhưng cách lập luận thì đã dùng được rồi: tìm một điều mà phép đồng phôi nào cũng phải giữ, rồi chỉ ra rằng không gian này có, không gian kia không có. Một điều như thế gọi là một **tính chất tô pô**.
 
-## Căn phòng nhỏ và con đường dài
+## Căn buồng nhỏ và con đường dài
 
-"Thế thì ít ra kích thước cũng được giữ chứ," Oliver nói, rồi đi đo phòng để thức ăn. Phòng rộng hai mét. Cậu viết $-1$ lên tường trái, $0$ ở giữa và $1$ lên tường phải, rồi tưởng tượng bỏ hai bức tường đi, chỉ còn các điểm nằm giữa. Một con đường không có điểm cuối thì chắc hẳn không thể là một với căn phòng này. Nhưng bà Weyla viết lên cửa:
+"Thế thì ít ra kích thước cũng được giữ chứ," Oliver nói, rồi đi đo buồng kho. Buồng rộng hai mét. Cậu viết $-1$ lên tường trái, $0$ ở giữa và $1$ lên tường phải, rồi tưởng tượng bỏ hai bức tường đi, chỉ còn các điểm nằm giữa. Một con đường dài vô tận thì chắc hẳn không thể là một với căn buồng này. Nhưng bà Weyla viết lên cửa:
 
 $$f(x)=\frac{x}{1-|x|}$$
 
-Ở đây $|x|$ là khoảng cách từ $x$ đến giữa phòng. Càng đến gần tường, số nằm dưới dấu gạch càng nhỏ, và người ta càng đi đến chỗ xa.
+Ở đây $|x|$ là khoảng cách từ $x$ đến giữa buồng. Càng đến gần tường, số nằm dưới dấu gạch càng nhỏ, và người ta càng đi đến chỗ xa.
 
-| Vị trí trong phòng | 0 | 0,5 | 0,9 | 0,99 | 0,999 |
+| Vị trí trong buồng | 0 | 0,5 | 0,9 | 0,99 | 0,999 |
 |---|---:|---:|---:|---:|---:|
 | Vị trí trên đường | 0 | 1 | 9 | 99 | 999 |
 
-Cũng có đường về, $y\mapsto\dfrac{y}{1+|y|}$. Từ $99$ ta về đúng $\frac{99}{100}$. Cả hai công thức đều liên tục, vì không chỗ nào phải chia cho $0$. Vậy cả con đường nằm gọn trong phòng để thức ăn, và $(-1;1)\cong\mathbb R$. Ai đi trong phòng mà mỗi bước ứng với một bước trên đường thì chẳng bao giờ đến được tường.
+Cũng có đường về, $y\mapsto\dfrac{y}{1+|y|}$. Từ $99$ ta về đúng $\frac{99}{100}$. Cả hai công thức đều liên tục, vì không chỗ nào phải chia cho $0$. Vậy cả con đường nằm gọn trong buồng kho, và $(-1;1)\cong\mathbb R$. Ai đi trên đường, mỗi bước một mét, thì có một người bạn đi trong buồng với những bước mỗi lúc một ngắn, chẳng bao giờ đến được tường.
 
-![Hình 5. Các điểm trong phòng và bạn của chúng trên con đường. Càng gần tường, các bạn càng tản ra xa nhau.](figs/05-vi.svg)
+![Hình 5. Các điểm trong buồng và bạn của chúng trên con đường. Càng gần tường, các bạn càng tản ra xa nhau.](figs/05-vi.svg)
 
-Đường tròn thiếu *một* điểm cũng là con đường không có điểm cuối. Dựng đứng một chiếc vòng sao cho một đường thẳng chạy qua chính giữa, và đặt một ngọn đèn của bà Clara lên điểm cao nhất. Mỗi điểm khác của chiếc vòng nằm trên một tia sáng, và tia ấy cắt đường thẳng tại một vị trí. Vị trí ấy là bạn của điểm. Chỉ điểm đặt đèn là không có bạn, và đó chính là điểm ta bỏ đi.
+Đường tròn thiếu *một* điểm cũng là con đường dài vô tận. Dựng đứng một chiếc vòng sao cho một đường thẳng chạy qua chính giữa, và đặt một ngọn đèn của bà Clara lên điểm cao nhất. Mỗi điểm khác của chiếc vòng nằm trên một tia sáng, và tia ấy cắt đường thẳng tại một vị trí. Vị trí ấy là bạn của điểm. Chỉ điểm đặt đèn là không có bạn, và đó chính là điểm ta bỏ đi.
 
 ![Hình 6. Ngọn đèn đứng trên đỉnh vòng. Mỗi tia gặp vòng thêm một điểm và gặp đường thẳng tại một vị trí, hai nơi ấy là một đôi.](figs/06-vi.svg)
 
-Nếu vòng có bán kính $1$ thì bạn của vị trí $2$ là điểm $\left(\frac45;\frac35\right)$, và bạn của $-3$ là $\left(-\frac35;\frac45\right)$. Vị trí càng xa thì điểm bạn càng gần ngọn đèn. Trả lại điểm còn thiếu, ta có một đường tròn, mà đường tròn thì không phải là con đường, vì con đường nào cũng bị chiếc kéo chia làm hai.
+Cho vòng có bán kính $1$. Bạn của vị trí $2$ là điểm $\left(\frac45;\frac35\right)$. Điểm này nằm trên vòng, vì $\frac{16}{25}+\frac{9}{25}=1$. Điểm này cũng nằm trên tia sáng: từ ngọn đèn đến đó, ánh sáng đi ngang $\frac45$ và đi xuống $\frac25$, tức là cứ ngang hai phần thì xuống một phần, nên gặp đường thẳng tại $2$. Vị trí càng xa thì điểm bạn càng gần ngọn đèn. Điểm nhích đi một chút thì vị trí cũng chỉ nhích đi một chút, và ngược lại, miễn là đừng đến chỗ ngọn đèn. Trả lại điểm còn thiếu, ta có một đường tròn, mà đường tròn thì không phải là con đường, vì con đường nào cũng bị chiếc kéo chia làm hai.
 
 | Phép đồng phôi luôn giữ | Không nhất thiết giữ |
 |---|---|
-| có bao nhiêu điểm | độ dài, bề rộng, thể tích |
+| số điểm, nếu số ấy hữu hạn | độ dài, bề rộng, thể tích |
 | tập nào mở, tập nào đóng | thẳng hay cong, có góc hay không |
-| không gian rời thành mấy mảnh | có nằm gọn trong phòng hay không |
-| còn lại gì khi bỏ đi một điểm | có nút thắt trong căn phòng hay không |
+| không gian rời thành mấy mảnh | có nằm gọn trong buồng kho hay không |
+| còn lại gì khi bỏ đi một điểm | có bị thắt nút trong không gian hay không |
 
 ## Con đường đã đi
 
@@ -116,14 +116,14 @@ Nếu vòng có bán kính $1$ thì bạn của vị trí $2$ là điểm $\left
 **Có đi có về**
 
 | Mỗi người đúng một bạn thôi,
-|     Đường đi chẳng rách, đã rồi việc chưa?
+|     Đường đi chẳng rách, đủ rồi hay chưa?
 | Chưa đâu, quay lại cho vừa,
 |     Lượt về cũng phải như xưa, vẹn toàn.
 |
-| Dải đồng uốn lại thành vòng,
-|     Hai đầu sát cạnh, tưởng không chia lìa.
-| Đường về một bước sẻ chia,
-|     Đầu này bên ấy, đầu kia cuối trời.
+| Dải đồng uốn một vòng tròn,
+|     Hai đầu sát cạnh, tưởng còn có nhau.
+| Quay về mỗi đứa một đầu,
+|     Đứa ngay mối nối, đứa đâu cuối trời.
 :::
 
 Oliver đeo chiếc nhẫn cho đến bữa tối thì đất khô và nhẫn tự vỡ. Cuộc đính hôn chấm dứt, và cậu chịu đựng việc ấy rất can đảm.
@@ -143,17 +143,19 @@ Alice vẫn nghĩ về dải đồng. Chỗ hỏng là ở đâu nhỉ? Một m�
 > **Hai phép đồng phôi:** $x\mapsto\dfrac{x}{1-|x|}$ từ $(-1;1)$ đến $\mathbb R$, và $(u;v)\mapsto\dfrac{u}{1-v}$ từ đường tròn thiếu điểm $(0;1)$ đến $\mathbb R$, với đường về
 >
 > $$t\mapsto\left(\frac{2t}{t^2+1};\ \frac{t^2-1}{t^2+1}\right).$$
+>
+> **Phép nhúng:** một ánh xạ $f:X\to Y$ là phép đồng phôi từ $X$ đến ảnh $f(X)$, với $f(X)$ mang các tập mở của một phần của $Y$.
 
-Cách đọc các ký hiệu: $[0;1)$ gồm các số từ $0$ đến $1$, có $0$ và không có $1$. Trong $(-1;1)$ cả hai đầu mút đều thiếu. Mũi tên $\mapsto$ cho biết một điểm đi đến đâu. Với một tập $V$ bất kỳ, ký hiệu $f^{-1}(V)$ chỉ ảnh ngược, và chỉ khi $f$ là song ánh mới có thêm một ánh xạ $f^{-1}$ đi về. Đường tròn là tập các điểm $(u;v)$ có $u^2+v^2=1$, và ánh xạ của ngọn đèn gọi là **phép chiếu nổi**. Nếu $f$ là phép đồng phôi từ $X$ đến ảnh của $X$ trong $Y$, ảnh này không nhất thiết là cả $Y$, thì $f$ là một **phép nhúng**: một bản sao của $X$ nằm trong $Y$. Chiếc nhẫn có nút là một chiếc nhẫn được nhúng vào căn phòng. Dải đồng bị uốn thì không được nhúng vào mặt phẳng, dù $w$ liên tục và không có hai điểm nào gặp nhau.
+Cách đọc các ký hiệu: $[0;1)$ gồm các số từ $0$ đến $1$, có $0$ và không có $1$. Trong $(-1;1)$ cả hai đầu mút đều thiếu. Mũi tên $\mapsto$ cho biết một điểm đi đến đâu. Với một tập $V$ bất kỳ, ký hiệu $f^{-1}(V)$ chỉ ảnh ngược, và chỉ khi $f$ là song ánh mới có thêm một ánh xạ $f^{-1}$ đi về. Đường tròn là tập các điểm $(u;v)$ có $u^2+v^2=1$, và ánh xạ của ngọn đèn gọi là **phép chiếu nổi**. Phép uốn dải đồng không phải là phép nhúng vào mặt phẳng, dù $w$ liên tục và không có hai điểm nào gặp nhau: lượt về của $w$ bị rách.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Phép đồng phôi $X\cong Y$ | Các hạt đánh số, có đi có về | Nói "là một" mà không cần thước |
-| Cuốn phim chỉ là gợi ý | Chiếc nhẫn có nút thắt | Không lẫn việc nặn với việc ghép đôi |
+| Việc nặn đất chỉ là gợi ý | Chiếc nhẫn có nút thắt | Không lẫn việc nặn với việc ghép đôi |
 | Phải thử cả lượt về | Một độ trên và một độ dưới mối nối | Không dừng lại ở song ánh liên tục |
-| Kích thước không được giữ | Con đường trong phòng để thức ăn | Biết tô pô không thấy những gì |
+| Kích thước không được giữ | Con đường trong buồng kho | Biết tô pô không thấy những gì |
 | Tính chất tô pô | Chiếc kéo: bỏ một điểm rồi đếm | Chứng minh hai không gian khác nhau |
 | Đường tròn thiếu một điểm | Ngọn đèn trên chiếc vòng | Trải đường tròn ra, trừ một điểm |
 
@@ -164,15 +166,15 @@ Cách đọc các ký hiệu: $[0;1)$ gồm các số từ $0$ đến $1$, có $
 3. Oliver tìm được một song ánh liên tục từ không gian $X$ đến không gian $Y$ và kết luận rằng $X$ và $Y$ là một. Cậu còn phải làm gì? Cho một ví dụ mà cậu sai.
 
 ::: {.answers}
-**Lời giải.** 1. Ánh xạ $x\mapsto\frac{x}{1-x}$ làm được việc đó. Ánh xạ này đưa $\frac12$ đến $1$ và $\frac9{10}$ đến $9$. Đường về là $y\mapsto\frac{y}{1+y}$, và cả hai đều liên tục, vì ở đây $1-x$ và $1+y$ không bao giờ bằng $0$. 2. Bỏ điểm của chữ T nơi ba nét gặp nhau thì còn lại ba mảnh. Bỏ điểm nào của chữ O cũng còn lại một mảnh. Vậy không thể có phép đồng phôi. Chữ C đồng phôi với chữ I: duỗi thẳng ra, điểm nào cũng có bạn, cả đi lẫn về đều không rách. 3. Cậu phải chứng minh rằng lượt về cũng liên tục. Với dải đồng $[0;1)$ và đường tròn thì không phải vậy, và ở đó cũng không có ánh xạ nào khác cứu được.
+**Lời giải.** 1. Ánh xạ $x\mapsto\frac{x}{1-x}$ làm được việc đó. Ánh xạ này đưa $\frac12$ đến $1$ và $\frac9{10}$ đến $9$. Đường về là $y\mapsto\frac{y}{1+y}$, và cả hai đều liên tục, vì ở đây $1-x$ và $1+y$ không bao giờ bằng $0$. 2. Bỏ điểm của chữ T nơi ba nét gặp nhau thì còn lại ba mảnh. Bỏ điểm nào của chữ O cũng còn lại một mảnh. Vậy không thể có phép đồng phôi. Chữ C đồng phôi với chữ I: duỗi thẳng ra, điểm nào cũng có bạn, cả đi lẫn về đều không rách. 3. Cậu phải chứng minh rằng lượt về cũng liên tục. Với dải đồng $[0;1)$ và đường tròn thì không phải vậy, và ở đó cũng không có ánh xạ nào khác cứu được, như chiếc kéo đã cho thấy.
 :::
 
 ## Ghi chú lịch sử
 
-**"Tôi thấy điều đó, nhưng tôi không tin."** Năm 1877 Georg Cantor viết cho Richard Dedekind rằng ông đã tìm được một cách ghép đôi một-một giữa các điểm của đoạn từ $0$ đến $1$ và các điểm của một không gian có số chiều $p$ bất kỳ. Ông nói thêm rằng ông thấy điều đó mà không tin. Vậy chỉ riêng các điểm thì không phân biệt nổi đường thẳng với hình vuông. Trong truyện này, đó là lý do điều kiện thứ nhất chưa đủ. Còn phải có gì đó giữ hàng xóm ở cạnh nhau, cả đi lẫn về.
+**"Tôi thấy điều đó, nhưng tôi không tin."** Năm 1877 Georg Cantor viết cho Richard Dedekind rằng ông đã tìm được một cách ghép đôi một-một giữa các điểm của đoạn từ $0$ đến $1$ và các điểm của một không gian có số chiều $p$ bất kỳ. Ông nói thêm rằng ông thấy điều đó mà không tin. Vậy chỉ dựa vào các điểm, ta không phân biệt nổi đoạn thẳng với hình vuông. Trong truyện này, đó là lý do điều kiện thứ nhất chưa đủ. Còn phải có gì đó giữ hàng xóm ở cạnh nhau, cả đi lẫn về.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Georg Cantor", MacTutor.*
 
-**Một cái tên.** Henri Poincaré dùng từ đồng phôi trong bài Analysis situs năm 1895, cho những hình "cùng dạng" dưới con mắt của môn này. Quy tắc của ông chặt hơn quy tắc của ta. Các điểm phải ứng với nhau một-một, và các hàm đưa điểm đi và về phải có đạo hàm liên tục. Đối với ông, một cái góc đã là quá nhiều. Quy tắc của truyện này chỉ đòi không rách, nên hình vuông và đường tròn là một.
+**Một cái tên.** Henri Poincaré dùng từ đồng phôi trong bài Analysis situs năm 1895, cho những hình "cùng dạng" dưới con mắt của môn này. Quy tắc của ông chặt hơn quy tắc của ta. Các điểm phải ứng với nhau một-một, và các hàm đưa điểm đi và về phải có đạo hàm liên tục. Đối với ông, một cái góc đã là quá nhiều. Quy tắc của truyện này chỉ đòi không rách, nên đường viền của hình vuông và đường tròn là một.
 
 *Nguồn: H. Poincaré, Papers on Topology: Analysis Situs and Its Five Supplements, bản dịch của J. Stillwell, § 2.*

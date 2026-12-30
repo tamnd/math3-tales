@@ -15,6 +15,8 @@ The machine at the door gives the same button for everything. Paint an open set 
 
 The second machine was the pride of the shed. One put a glove in, it hummed for a quarter of an hour, and out came the glove. It is called the **identity**. What arrives in the paint is what was in the paint before, so an open set has itself as its inverse image.
 
+Two bricks do not make a town. The other bricks stood on the shelves: machines that add a fixed number, that double, that square. Each of them has to be tested once, and then never again.
+
 ![Figure 1. The two bricks. The constant machine answers with everything or nothing, the identity with the painted set itself.](figs/01-en.svg)
 
 ::: {.verse}
@@ -23,7 +25,7 @@ The second machine was the pride of the shed. One put a glove in, it hummed for 
 | Give me your hat and I'll give you a button.
 | Give me a clock or a cold leg of mutton,
 | Give me a whale, or a wish, or a drum:
-| Out of my drawer will the same button come.
+| Out of the drawer the same button will come.
 |
 | Nothing I do ever jumps or goes wrong.
 | I have one answer, it isn't too long.
@@ -35,7 +37,7 @@ The second machine was the pride of the shed. One put a glove in, it hummed for 
 
 On the next shelf stood a machine that doubles each number, $f(x)=2x$, and one that adds three, $g(x)=x+3$. Alice put the funnel of the second under the drawer of the first. Now $3$ became $6$ and $6$ became $9$. The new machine is called $g\circ f$, "first $f$, then $g$", and one reads it from the right, because the number meets $f$ first. The order counts: with the machines the other way round, $3$ comes out as $12$.
 
-Each of the two is continuous. One interval taken back through "add three" slides three steps to the left, and taken back through "double" it becomes half as long. It stays an open interval both times, and the open intervals are enough for the test. But does the pair need a test of its own? Alice painted the numbers between $7$ and $11$ and asked back through the pipe. The last machine must answer first.
+Each of the two is continuous, and one test settles it, because the open intervals are enough. If the answers of "add three" fill an open interval, the numbers that went in fill the same interval three steps further to the left. If the answers of "double" fill an open interval, the numbers that went in fill one that is half as long. Both times the inverse image is an open interval. But does the pair need a test of its own? Alice painted the numbers between $7$ and $11$ and asked back through the pipe. The last machine must answer first.
 
 ![Figure 2. The number runs from the top to the bottom, the question runs from the bottom to the top. Dashed edges do not belong to the intervals.](figs/02-en.svg)
 
@@ -71,11 +73,11 @@ Behind the shed a brook runs through the garden, four metres wide by Oliver's ta
 
 Let $x$ be the place over the brook. The left half has the height $f(x)=1+\frac x2$ metres, for $x$ from $0$ to $2$. The right half was meant to have the height $g(x)=3-\frac x2$, for $x$ from $2$ to $4$. At the middle, $f(2)=2$ and $g(2)=2$. As it was built, the right half gave $2.54$, and so the place $2$ had two heights. A map gives one answer for each point, so this bridge was not even a map.
 
-The carpenters sawed for an afternoon, and then the halves agreed at the only place that they share. Is the whole continuous now? For this question closed sets are more handy than open ones. A set is closed if the rest is open, and a map is continuous if each closed set has a closed inverse image. Alice chose the heights from $1.5$ to $1.8$, with both ends. On the left half these are the places from $1$ to $1.6$, on the right half the places from $2.4$ to $3$. The whole bridge has both pieces together, and two closed sets together are closed. In general, if $h$ is the whole map and $F$ is closed:
+The carpenters sawed for an afternoon, and then the halves agreed at the only place that they share. Is the whole continuous now? For this question closed sets are more handy than open ones. A set is closed if the rest is open, and a map is continuous if each closed set has a closed inverse image. Alice chose the heights from $1.5$ to $1.8$, with both ends. On the left half these are the places from $1$ to $1.6$, on the right half the places from $2.4$ to $3$. The whole bridge has both pieces together, and two closed sets together are closed. In general, if $h$ is the whole map and $F$ is closed (the sign $\cup$ puts two sets together):
 
 $$h^{-1}(F)=f^{-1}(F)\cup g^{-1}(F).$$
 
-There is a trap in it, and we have met it already. Each piece is closed in its own half. It is closed in the whole bridge only because the half itself is a closed set, with its end at $2$. The first half of the postman's afternoon has no end: it stops short of 2 o'clock. Ask when he is somewhere between the gate and house 2, and the answer is that whole half. In the half it is closed, and in the afternoon it is not.
+There is a trap in it, and the second postman falls into it. Cut his afternoon into the part before 2 o'clock, without 2, and the part from 2 on. Ask when he is somewhere from the gate to house 2, both included. The answer is the whole first part. In that part alone the answer is a closed set, because nothing is left over. In the whole afternoon it is not closed, because the rest begins with 2 o'clock itself and has no room before it. So what is closed in a part need not be closed in the whole. It is, if the part itself is closed, and the two halves of the bridge are: each of them has its end at $2$.
 
 This is the **pasting lemma**: if two closed parts cover the space, and a continuous map on each of them, and the two maps agree wherever the parts overlap, then together they are one continuous map.
 
@@ -83,7 +85,7 @@ This is the **pasting lemma**: if two closed parts cover the space, and a contin
 
 "Then I shall make it out of small pieces," said Oliver, "and none of them will be too heavy for me."
 
-With three closed pieces it works, and with three hundred. Oliver went further. He wanted planks as thin as a point, one for each place over the brook. A single point is a closed set. A map on a single point cannot tear, there is nobody to be torn from. No two planks overlap, so there is nothing to agree about. Each condition is fulfilled, and one may put each plank at any height one likes. What Oliver had built was a cloud of dust. Every rule there is, even the wildest, is a bridge in this sense.
+With three closed pieces it works, and with three hundred. Oliver went further. He wanted planks as thin as a point, one for each place over the brook. A single point is a closed set. A map on a single point cannot tear, there is nobody to be torn from. No two planks overlap, so there is nothing to agree about. Each condition is fulfilled, and one may put each plank at any height one likes. What Oliver had built was a cloud of dust. Every rule there is, even the wildest, can be built from such planks, and nobody would call the result a bridge.
 
 ![Figure 5. On the left infinitely many closed pieces, each one a point. On the right open pieces that overlap and agree there.](figs/05-en.svg)
 
@@ -100,7 +102,7 @@ The reason is in the list. Finitely many closed sets together are closed, but in
 
 It began to rain, and everybody looked at the roof. It has two slopes. Over each place the left slope would have the height $f(x)$ and the right slope $g(x)$, if both went on for ever, and the roof is always the lower of the two. Is that continuous? One need not cut it at the ridge.
 
-For a map $m$ whose answers are numbers there is a smaller test. An open interval from $a$ to $b$ is what two endless **rays** share: all numbers above $a$, and all numbers below $b$. An inverse image respects what sets share, so it is enough to ask where $m$ is above $a$ and where it is below $b$. Sets like the rays, which give a basis when one takes what a few of them share, are called a **subbasis**.
+For a map $m$ whose answers are numbers there is a smaller test. An open interval from $a$ to $b$ is what two endless **rays** share: all numbers above $a$, and all numbers below $b$. An inverse image respects what sets share, so it is enough to ask where $m$ is above $a$ and where it is below $b$. A **basis** is a stock of open sets from which all others are put together, as the open intervals are for the line. The rays are a still smaller stock: first one takes what a few of them share, and that gives the basis. Such a stock is called a **subbasis**.
 
 Now ask the roof. The lower of two numbers is above $1.5$ if *both* are, and below $1.5$ if *one* of them is.
 
@@ -119,8 +121,8 @@ The carpenters sang while they put away their tools, because they were paid by t
 
 | Put good machines in one long row,
 |     The row is good as well.
-| Just ask the last one first, and so
-|     Go back, and all will tell.
+| You ask the last one first, and go
+|     Back up to where things fell.
 |
 | A bridge in halves will bear your feet
 |     If neither lacks its end,
@@ -171,11 +173,11 @@ $$\{\min(f,g)>a\}=\{f>a\}\cap\{g>a\},\qquad \{\min(f,g)<b\}=\{f<b\}\cup\{g<b\}.$
 3. For the *higher* of the two slopes, $\max(f,g)$: where is it above $a$, and where is it below $b$? Is it continuous?
 
 ::: {.answers}
-**Answers.** 1. Yes. Both pieces are closed sets, each formula is continuous, and at the only common place $0$ both give $0$. With $x^2+1$ the place $0$ gets the two heights $0$ and $1$, so it is not a map. Whichever of the two one chooses, the path has a step. 2. Cut each open set down to $\{b,c\}$: this gives $\varnothing$, $\{b\}$ and $\{b,c\}$. In the house neither $\{b\}$ nor $\{b,c\}$ is open. 3. It is above $a$ where at least one of the two is, and below $b$ where both are. The first is two open sets together, the second is what two open sets share. Both are open, so it is continuous.
+**Answers.** 1. Yes. Both pieces are closed sets, each formula is continuous, and at the only common place $0$ both give $0$. With $x^2+1$ the place $0$ gets the two heights $0$ and $1$, so it is not a map. Whether one keeps the height $0$ there or the height $1$, the path has a step. 2. Cut each open set down to $\{b,c\}$: this gives $\varnothing$, $\{b\}$ and $\{b,c\}$. In the house neither $\{b\}$ nor $\{b,c\}$ is open. 3. It is above $a$ where at least one of the two is, and below $b$ where both are. The first is two open sets together, the second is what two open sets share. Both are open, so it is continuous.
 :::
 
 ## History notes
 
-**Fifty-four centimetres.** At Laufenburg, on the Rhine, Germany and Switzerland built a bridge towards each other. Switzerland measures its heights from the level of the Mediterranean, Germany from the level of the North Sea, and between the two there is a difference of 27 centimetres. This was known, and it was to be corrected. But the Swiss side was lowered by 27 centimetres, where it should have been raised, and so the halves were 54 centimetres apart. The mistake was found in December 2003, and the bridge opened as planned a year later. Each side had built well. Only the condition at the place where they meet had gone wrong, and in the pasting lemma it is the only condition that the two sides have to discuss.
+**Fifty-four centimetres.** At Laufenburg, on the Rhine, Germany and Switzerland built a bridge towards each other. Switzerland measures its heights from the level of the Mediterranean, Germany from the level of the North Sea, and between the two there is a difference of 27 centimetres. This was known, and it was to be corrected. But the Swiss side was lowered by 27 centimetres, where it should have been raised, and so the halves were 54 centimetres apart. The mistake was found in December 2003, and the bridge opened as planned a year later. Each side had built well. What had gone wrong was the condition of the pasting lemma at the place where they meet: one place, one height.
 
 *Source: SRF, fact check "5 Technik-Fails: Von der Panta Rhei bis zur Hochrheinbrücke".*

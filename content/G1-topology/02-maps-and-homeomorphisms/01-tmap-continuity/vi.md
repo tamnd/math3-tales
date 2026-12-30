@@ -3,9 +3,9 @@ title: Người đưa thư biến mất
 form: 2
 ---
 
-Ở nhà bà Weyla, muốn ngồi xuống đâu cũng phải hỏi trước, vì thứ gì cũng có thể là một mô hình. Chiếc ghế để chân là tòa thị chính. Đĩa đựng bơ là bản thiết kế một bể bơi, và ngay sáng đầu tiên Oliver đã phết mứt lên một mái nhà. Bà Weyla là kiến trúc sư, em gái bà Clara làm đèn. Bà cũng có mái tóc hoa râm như chị, móng tay lúc nào cũng dính đất sét, và bà ít nói đến mức mỗi lần bà mở miệng cả nhà đều quay lại nhìn.
+Ở nhà bà Weyla, muốn ngồi xuống đâu cũng phải hỏi trước, vì thứ gì cũng có thể là một mô hình. Chiếc ghế để chân là tòa thị chính. Đĩa đựng bơ là bản thiết kế một bể bơi, và ngay sáng đầu tiên Oliver đã phết mứt lên một mái nhà. Bà Weyla là kiến trúc sư, em gái bà Clara làm đèn, và ba người khách đang trọ nhà bà là Alice, Oliver và giáo sư Abel. Bà cũng có mái tóc hoa râm như chị, móng tay lúc nào cũng dính đất sét, và bà ít nói đến mức mỗi lần bà mở miệng cả nhà đều quay lại nhìn.
 
-Trên chiếc bàn dài của bà có một cái cốc đất sét, một quả bóng, một chiếc nhẫn và một ngôi nhà búp bê ba phòng. Cô bé Alice đi thẳng đến chỗ cái cốc. Từ hôm ở bến cảng cô đã mang theo một câu hỏi. Người Topolia bảo rằng cái cốc đất sét và chiếc nhẫn là một, và có thể đi từ cái này sang cái kia mà không xé đất, cũng không dán đất. Làm thế nào được?
+Trên chiếc bàn dài của bà có một cái cốc đất sét, một quả bóng, một chiếc nhẫn và một ngôi nhà búp bê ba phòng. Cô bé Alice đi thẳng đến chỗ cái cốc. Từ hôm ở bến cảng cô đã mang theo một câu hỏi. Dân xứ Topolia bảo rằng cái cốc đất sét và chiếc nhẫn là một, và có thể đi từ cái này sang cái kia mà không xé đất, cũng không dán đất. Làm thế nào được?
 
 Bà Weyla nghĩ một lúc, lau tay, rồi chỉ ra ngoài cửa sổ. Muốn hỏi cách làm một việc sao cho không rách, trước hết phải biết rách là gì. Mà dưới phố lúc ấy, một chỗ rách đang đi ngang qua, vai đeo túi thư.
 
@@ -17,34 +17,34 @@ Phố có hai người đưa thư. Người thứ nhất đi từ 12 giờ trưa
 
 ![Hình 1. Hai người đưa thư trên cùng một con phố. Không ai từng thấy người thứ hai ở quãng giữa nhà số 2 và nhà số 4.](figs/01-vi.svg)
 
-Ở nhà số 3 có một bà cụ tin rằng cả đời chưa ai viết thư cho mình.
+Ở nhà số 3 có một bà cụ mà thư từ toàn nằm trong túi người thứ hai. Bà tin rằng cả đời chưa ai viết thư cho mình.
 
 ::: {.verse}
 **Bà cụ nhà số ba**
 
 | Hai giờ nghe bước chân đi,
 |     Tôi ra mở cửa, còn gì nữa đâu.
-| Số hai thấy bác vuốt râu,
-|     Thoắt thôi bác đã gật đầu số tư.
+| Ngó sang thấy bác vuốt râu,
+|     Thoắt thôi bác đã ở đầu nhà tư.
 | Cô dì chắc có gửi thư,
 |     Nhà tôi thì vẫn y như mọi ngày.
-| Chẳng nhanh mà cũng chẳng chầy,
+| Chẳng nhanh, chẳng chậm, lạ thay,
 |     Đếm hai rồi bốn, bác này quên ba.
 :::
 
-Một quy tắc cho biết mỗi thời điểm người ấy ở đâu gọi là một **ánh xạ**. Ta viết $f:X\to Y$ khi mỗi điểm $x$ của $X$, ở đây là một thời điểm trong buổi chiều, ứng với một điểm $f(x)$ của $Y$, ở đây là một chỗ trên phố. Cả hai người đều là ánh xạ. Người thứ nhất là $h$, và $h(1)=1$. Người thứ hai là $q$, với $q(1{,}9)=1{,}9$ và $q(2)=4$. Hai người khác nhau ở đâu thì đứng cách ba nhà cũng biết. Nhưng viết điều đó ra thế nào?
+Một quy tắc cho biết mỗi thời điểm người ấy ở đâu gọi là một **ánh xạ**. Ta viết $f:X\to Y$ khi mỗi điểm $x$ của $X$, ở đây là một thời điểm trong buổi chiều, ứng với một điểm $f(x)$ của $Y$, ở đây là một chỗ trên phố. Cuộc đi của mỗi người là một ánh xạ: cho một thời điểm, trả về một chỗ trên phố. Ánh xạ của người thứ nhất là $h$, và $h(1)=1$. Ánh xạ của người thứ hai là $q$, với $q(1{,}9)=1{,}9$ và $q(2)=4$. Hai người khác nhau ở đâu thì nhìn từ xa cũng biết. Nhưng viết điều đó ra thế nào?
 
 "Ông ấy nhảy," Oliver nói. "Đang ở đây mà đã sang tận hai nhà bên kia, chẳng mất chút thời gian nào."
 
-Đúng vậy, nhưng nói thế là phải nhờ đến thước dây của Oliver. Không có thước thì chẳng ai biết nhà số 4 cách xa nhà số 2. Ở Topolia, mỗi không gian chỉ mang theo một thứ, đó là danh sách các **tập mở**. Trên một con phố hay trong một buổi chiều, một tập là mở nếu quanh mỗi điểm của tập, cả hai phía, đều còn một chút chỗ vẫn thuộc tập ấy. (Ở cổng vườn và lúc 12 giờ trưa thì chỉ có một phía, và chỉ cần xét phía đó.) Ở những nơi lạ hơn, có khi chẳng có phía nào cả, và lúc ấy chính danh sách quy định tập nào mở. Nếu ánh xạ này làm rách cái gì, danh sách phải nhận ra.
+Đúng vậy, nhưng nói thế là phải nhờ đến thước dây của Oliver. Không có thước thì chẳng ai biết nhà số 4 cách xa nhà số 2. Ở Topolia, mỗi không gian chỉ mang theo một thứ, đó là danh sách các **tập mở**. Danh sách không nói hai chỗ cách nhau bao xa. Nó chỉ cho biết thế nào là một khoảng nhỏ quanh một điểm, và ta sẽ thấy rằng chỗ rách lộ ra chính vì thiếu khoảng nhỏ ấy. Trên một con phố hay trong một buổi chiều, một tập là mở nếu quanh mỗi điểm của tập, cả hai phía, đều còn một khoảng nhỏ vẫn thuộc tập ấy. (Ở cổng vườn và lúc 12 giờ trưa thì chỉ có một phía, và chỉ cần xét phía đó.) Ở những nơi lạ hơn, có khi chẳng có phía nào cả. Lúc ấy phải có người viết ra danh sách, như bà Weyla sẽ làm cho ngôi nhà búp bê. Nếu ánh xạ này làm rách cái gì, danh sách phải nhận ra.
 
 ## Hỏi xem ai đến
 
 Alice chấm bút vào sơn xanh rồi tô một mảng phố, từ $3{,}5$ đến $4{,}5$, chừa lại hai đầu mút. Đó là một tập mở, và cô gọi mảng ấy là $V$. Cô không đi theo ai cả. Cô đứng cạnh mảng sơn và chỉ hỏi một câu: người đưa thư ở đây vào những lúc nào?
 
-![Hình 2. Một mảng phố sơn xanh và các thời điểm dẫn vào đó. Mép đứt là mép không thuộc tập, mép liền là mép thuộc tập. Với người thứ hai, các thời điểm bắt đầu đúng lúc 2 giờ, phía trước không còn chỗ.](figs/02-vi.svg)
+![Hình 2. Một mảng phố sơn xanh và các thời điểm dẫn vào đó. Mép đứt là mép không thuộc tập, mép liền là mép thuộc tập. Với người thứ hai, tập thời điểm bắt đầu đúng lúc 2 giờ, ngay trước đó không còn khoảng nào.](figs/02-vi.svg)
 
-Người thứ nhất đi qua mảng sơn từ 3 giờ 45 đến 4 giờ 15, không kể hai đầu. Mỗi thời điểm ở giữa đều còn một chút trước và một chút sau, nên tập các thời điểm ấy là mở. Người thứ hai ở trong mảng sơn từ 2 giờ đến 2 giờ 30. Và chính lúc 2 giờ cũng thuộc tập, vì khi ấy ông đứng ở nhà số 4. Nhưng trước đó một chút, dù một chút ấy ngắn đến đâu, ông vẫn còn bên nhà số 2, chẳng ở gần mảng sơn. Vậy thời điểm 2 giờ không còn chỗ ở phía trước. Tập ấy không mở, và vết rách bị bắt quả tang.
+Người thứ nhất đi qua mảng sơn từ 3 giờ 45 đến 4 giờ 15, không kể hai đầu. Mỗi thời điểm ở giữa đều còn một khoảng nhỏ phía trước và một khoảng nhỏ phía sau, nên tập các thời điểm ấy là mở. Người thứ hai ở trong mảng sơn từ 2 giờ đến 2 giờ 30, không kể lúc 2 giờ 30. Nhưng chính lúc 2 giờ thì thuộc tập, vì khi ấy ông đứng ở nhà số 4. Trước đó một chút, dù một chút ấy ngắn đến đâu, ông vẫn còn bên nhà số 2, chẳng ở gần mảng sơn. Vậy ngay trước 2 giờ không còn khoảng nào thuộc tập. Tập ấy không mở, và vết rách bị bắt quả tang.
 
 Tập tất cả các điểm được $f$ đưa vào $V$ gọi là **ảnh ngược** của $V$, viết là
 
@@ -56,15 +56,15 @@ Tô một mảng thì chưa đủ. Nếu Alice tô rộng hơn, từ $1{,}5$ đ�
 
 ## Sao không đi theo người ta?
 
-Cách này nghe vòng vèo quá. Oliver muốn lấy một tập mở các thời điểm rồi xem người đưa thư ở đâu trong những lúc ấy. Cậu chọn quãng từ 2 giờ 15 đến 2 giờ 45 và chạy theo người thứ nhất, người chẳng làm rách gì. Cậu gặp ông ngồi trên bờ tường với chiếc bánh mì. Mọi thời điểm ấy đều đi vào một điểm duy nhất là $2$, mà một tập chỉ có một điểm thì chẳng còn chút chỗ nào xung quanh. Theo cách thử của Oliver, cứ ăn trưa là rách.
+Cách này nghe vòng vèo quá. Oliver muốn lấy một tập mở các thời điểm rồi xem người đưa thư ở đâu trong những lúc ấy. Cậu chọn quãng từ 2 giờ 15 đến 2 giờ 45 và chạy theo người thứ nhất, người chẳng làm rách gì. Cậu gặp ông ngồi trên bờ tường với chiếc bánh mì. Mọi thời điểm ấy đều đi vào một điểm duy nhất là $2$, mà tập chỉ có một điểm thì quanh điểm ấy chẳng còn khoảng nào. Theo cách thử của Oliver, cứ ăn trưa là rách.
 
 ![Hình 3. Người thứ nhất không làm gì sai, vậy mà thử theo chiều xuôi vẫn hỏng. Cả một khoảng thời gian mở đi vào một điểm.](figs/03-vi.svg)
 
-Quay lại giữa đường cũng thế. Ai đi đến nhà số 3, sực nhớ quên một lá thư rồi vòng về, thì đã qua những chỗ trước $3$ và chính chỗ $3$, nhưng không qua chỗ nào sau đó. Đi theo chiều xuôi thì cứ chỗ nào người ta đổi ý, chỗ ấy lại có một cái mép.
+Quay lại giữa đường cũng thế. Ai đi đến nhà số 3, sực nhớ quên một lá thư rồi vòng về, thì đã qua những chỗ trước $3$ và chính chỗ $3$, nhưng không qua chỗ nào sau đó. Đi theo chiều xuôi, chỉ cần người ta đổi ý là tập đã có thể có thêm một cái mép.
 
-Còn một lý do nữa để hỏi ngược. Hãy coi mảng sơn là một lời yêu cầu: ông ấy phải ở gần nhà số 4. Câu trả lời là một quãng thời gian quanh thời điểm đang xét, trong đó yêu cầu được đáp ứng. Bên đến muốn đòi chặt bao nhiêu cũng được, bên đi phải tìm ra một chút chỗ. Khi nói "ông ấy không nhảy", ta muốn nói đúng điều này: yêu cầu về chỗ đứng dù hẹp đến đâu, vẫn có một chút thời gian giữ được yêu cầu ấy.
+Còn một lý do nữa để hỏi ngược. Cứ coi mảng sơn như một lời dặn: ông ấy phải ở gần nhà số 4. Đáp lại là một quãng thời gian quanh thời điểm đang xét, suốt quãng ấy ông làm đúng lời dặn. Nơi đến đòi hẹp đến mấy, nơi đi vẫn phải tìm được một quãng như thế. Ta bảo "ông ấy không nhảy", nghĩa là: dù bắt ông đứng trong một mảng phố hẹp đến đâu, vẫn có một khoảng thời gian ông ở yên trong đó.
 
-Có thể nói như vậy cho riêng một điểm. Ánh xạ $f$ **liên tục tại** $x$ nếu với mỗi tập mở $V$ chứa $f(x)$ có một tập mở $U$ chứa $x$ mà $f$ đưa cả $U$ vào $V$. Lúc $1$ giờ và lúc $3$ giờ, người đưa thư thứ hai không có lỗi gì. Lỗi duy nhất của ông nằm ở lúc $2$ giờ. Nếu ánh xạ tốt tại mọi điểm thì mỗi điểm của $f^{-1}(V)$ góp vào một tập mở nhỏ của mình, và tất cả gộp lại vừa đúng thành $f^{-1}(V)$. Các tập mở gộp lại vẫn mở. Vậy ánh xạ liên tục tại mọi điểm thì liên tục. Ngược lại, nếu ánh xạ liên tục thì chính $f^{-1}(V)$ là khoảng chỗ mà mỗi điểm của tập ấy cần.
+Có thể nói như vậy cho riêng một điểm. Ánh xạ $f$ **liên tục tại** $x$ nếu với mỗi tập mở $V$ chứa $f(x)$ có một tập mở $U$ chứa $x$ mà $f$ đưa cả $U$ vào $V$. Lúc $1$ giờ và lúc $3$ giờ, người đưa thư thứ hai không có lỗi gì. Lỗi duy nhất của ông nằm ở lúc $2$ giờ. Nếu ánh xạ tốt tại mọi điểm thì mỗi điểm của $f^{-1}(V)$ góp vào một tập mở nhỏ $U$ của mình. Không $U$ nào thò ra ngoài $f^{-1}(V)$, vì $f$ đưa cả $U$ vào $V$, và cũng không thiếu điểm nào, vì điểm nào cũng đã góp. Gộp lại, ta được đúng $f^{-1}(V)$, mà các tập mở gộp lại vẫn mở. Vậy ánh xạ liên tục tại mọi điểm thì liên tục. Ngược lại, giả sử ánh xạ liên tục. Khi ấy $f^{-1}(V)$ mở, và điểm nào trong đó cũng có thể lấy chính tập này làm $U$.
 
 ## Ngôi nhà không có gì xa
 
@@ -82,7 +82,7 @@ Có ba con búp bê, mỗi con ở một phòng. Một ánh xạ từ ngôi nhà
 | $a$, $a$, $b$ | $\{a,b\}$ | $\{a,b,c\}$ | $\{a,b,c\}$ | có |
 | $a$, $c$, $c$ | $\{a\}$ | $\{a\}$ | $\{a,b,c\}$ | có |
 
-Đêm đầu, búp bê ở bếp và búp bê ở chiếu nghỉ chỉ đổi chỗ cho nhau, lịch sự hết mức. Thế mà vẫn rách, vì $\{b\}$ không có trong danh sách. Đêm cuối, búp bê ở chiếu nghỉ leo hẳn lên gác mái mà chẳng có gì rách. Điều này không thước dây nào, không cây bút chì nào nói cho ta biết được. Danh sách thì biết.
+Đêm đầu, búp bê ở bếp và búp bê ở chiếu nghỉ chỉ đổi chỗ cho nhau, lịch sự hết mức. Thế mà vẫn rách, vì $\{b\}$ không có trong danh sách. Đêm cuối, búp bê ở chiếu nghỉ leo hẳn lên gác mái mà chẳng có gì rách. Búp bê leo bao nhiêu bậc thang không quan trọng. Chỉ có danh sách quyết định.
 
 Có 27 cách cho ba con búp bê đi ngủ, và 10 cách trong số đó liên tục. Đó là những cách mà không con nào vượt con nào trên cầu thang.
 
@@ -106,7 +106,7 @@ Thấy mọi sự đều tùy ở danh sách, Oliver đâm thương người đ�
 
 ![Hình 6. Cách thử một ánh xạ.](figs/06-vi.svg)
 
-Không ai phải tô phố đến hết đời. Tập mở nào của con phố cũng là hợp của những khoảng mở, và các thời điểm dẫn vào một hợp chính là hợp của các thời điểm dẫn vào từng phần. Vậy chỉ cần thử các khoảng mở, và nói chung là thử các tập của một **cơ sở**, tức bộ gạch nhỏ dùng để xây mọi tập mở mà Chương 1 đã kể. Cũng có thể thử bằng tập đóng, là tập mà phần còn lại mở. Ai không đến $V$ thì đến phần còn lại, nên ảnh ngược của bên này mở thì ảnh ngược của bên kia đóng.
+Không ai phải tô phố đến hết đời. Tập mở nào của con phố cũng là hợp của những khoảng mở, và các thời điểm dẫn vào một hợp chính là hợp của các thời điểm dẫn vào từng phần. Vậy chỉ cần thử các khoảng mở, và nói chung là thử các tập của một **cơ sở**, tức bộ gạch nhỏ dùng để xây mọi tập mở mà Chương 1 đã kể. Cũng có thể thử bằng **tập đóng**, là tập mà phần còn lại mở. Quãng phố từ cổng đến nhà số 2, lấy cả hai đầu, là một tập đóng: phần còn lại bắt đầu từ sau nhà số 2, và chỗ nào ở đó cũng còn một khoảng nhỏ cả hai phía. Ai không đến $V$ thì đến phần còn lại, nên ảnh ngược của bên này mở thì ảnh ngược của bên kia đóng.
 
 Alice sơn quy tắc lên mặt sau cổng vườn cho hai người đưa thư đọc.
 
@@ -114,13 +114,13 @@ Alice sơn quy tắc lên mặt sau cổng vườn cho hai người đưa thư �
 **Viết sau cổng vườn**
 
 | Đừng chạy theo người ta,
-| Người ngồi, rồi người ngoảnh.
-| Ra đứng ở cuối đường,
-| Tô màu xanh một mảnh.
+| Lúc ngồi, lúc đi vội.
+| Tô một mảng xanh rồi
+| Đứng bên mà chờ đợi.
 |
 | Rồi hỏi chiếc đồng hồ:
 | Giờ nào người bước tới?
-| Đủ chỗ cả hai bên
+| Hai bên còn khoảng trống
 | Thì tô sang mảnh mới.
 |
 | Một mảnh tốt chưa đủ,
@@ -143,12 +143,12 @@ Trước mắt có chuyện gấp hơn. Alice nhẩm xem một ngày ở Topolia
 >
 > 1. $f$ liên tục.
 > 2. $f^{-1}(F)$ đóng trong $X$ với mọi tập đóng $F$ của $Y$.
-> 3. $f$ liên tục tại mọi điểm $x$: với mỗi lân cận $V$ của $f(x)$ có một lân cận $U$ của $x$ sao cho $f(U)\subseteq V$.
+> 3. $f$ liên tục tại mọi điểm $x$: với mỗi tập mở $V$ chứa $f(x)$ có một tập mở $U$ chứa $x$ sao cho $f(U)\subseteq V$.
 > 4. $f^{-1}(B)$ mở với mọi tập $B$ thuộc một cơ sở của $Y$.
 >
 > **Hai đầu mút:** nếu $X$ có tô pô rời rạc hoặc $Y$ có tô pô tầm thường thì mọi ánh xạ $X\to Y$ đều liên tục.
 
-Cách đọc các ký hiệu: $\{x\in X: f(x)\in V\}$ là tập tất cả các $x$ của $X$ mà $f(x)$ nằm trong $V$. Tập $f(U)$ là **ảnh** của $U$, gồm mọi chỗ mà $f$ đưa các điểm của $U$ tới, còn $\subseteq$ nghĩa là "là một phần của". Lân cận của $x$ là tập chứa một tập mở có $x$ ở trong. Chứng minh dựa vào một điều: ảnh ngược tôn trọng mọi phép toán trên tập hợp.
+Cách đọc các ký hiệu: $\{x\in X: f(x)\in V\}$ là tập tất cả các $x$ của $X$ mà $f(x)$ nằm trong $V$. Tập $f(U)$ là **ảnh** của $U$, gồm mọi chỗ mà $f$ đưa các điểm của $U$ tới, còn $\subseteq$ nghĩa là "là một phần của". Ở dòng 3, nhiều sách nói **lân cận** thay cho tập mở. Lân cận của $x$ là tập bất kỳ chứa một tập mở có $x$ ở trong. Chứng minh dựa vào một điều: ảnh ngược tôn trọng mọi phép toán trên tập hợp.
 
 $$f^{-1}\Bigl(\bigcup_i V_i\Bigr)=\bigcup_i f^{-1}(V_i),\qquad f^{-1}\Bigl(\bigcap_i V_i\Bigr)=\bigcap_i f^{-1}(V_i),\qquad f^{-1}(Y\setminus V)=X\setminus f^{-1}(V).$$
 
@@ -159,7 +159,7 @@ $$f^{-1}\Bigl(\bigcup_i V_i\Bigr)=\bigcup_i f^{-1}(V_i),\qquad f^{-1}\Bigl(\bigc
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Ảnh ngược $f^{-1}(V)$ | Alice đứng đợi bên mảng sơn xanh | Hỏi xem ai đến |
-| Ánh xạ liên tục | Nơi đến đòi thế nào, nơi đi vẫn còn chút chỗ | Nói "không rách" mà không cần thước |
+| Ánh xạ liên tục | Nơi đến đòi hẹp đến mấy, nơi đi vẫn có một quãng đáp ứng | Nói "không rách" mà không cần thước |
 | Không thử bằng ảnh | Người đưa thư ngồi ăn trưa | Tránh một phép thử loại cả ánh xạ tốt |
 | Chỉ cần danh sách | Những con búp bê trên cầu thang | Thử ánh xạ ở nơi không có xa gần |
 | Liên tục tại một điểm | 2 giờ, và chỉ lúc 2 giờ | Tìm ra chỗ rách |
@@ -172,7 +172,7 @@ $$f^{-1}\Bigl(\bigcup_i V_i\Bigr)=\bigcup_i f^{-1}(V_i),\qquad f^{-1}\Bigl(\bigc
 3. Hãy thử người đưa thư thứ hai bằng một tập đóng: quãng phố từ cổng đến nhà số 2, lấy cả hai đầu. Bạn thấy gì?
 
 ::: {.answers}
-**Lời giải.** 1. Chỉ có mảng thứ hai. Ông ở đó từ 2 giờ đến 3 giờ, kể cả lúc 2 giờ. Ở mảng đầu ông có mặt từ 12 giờ trưa đến 1 giờ, không kể hai đầu. Ở mảng cuối ông có mặt từ 2 giờ đến 4 giờ, không kể hai đầu, vì nhà số 4 không thuộc mảng sơn, nên vết rách vẫn giấu được mình. 2. Ba ánh xạ: ánh xạ để nguyên mọi thứ tại chỗ, và hai ánh xạ đưa cả hai gian về một gian. Phép đổi chỗ thì hỏng, vì chỉ có $0$ đi đến $1$, mà $\{0\}$ không mở. 3. Ông ở đó từ 12 giờ trưa đến trước 2 giờ, còn đúng 2 giờ thì ông đã ở nhà số 4. Tập thời điểm này không đóng: có thể đến gần 2 giờ bao nhiêu tùy ý, vậy mà 2 giờ lại không thuộc tập. Vết rách lại bị bắt.
+**Lời giải.** 1. Chỉ có mảng thứ hai. Ông ở đó từ 2 giờ đến 3 giờ, kể cả lúc 2 giờ. Ở mảng đầu ông có mặt từ 12 giờ trưa đến 1 giờ, không kể hai đầu. Ở mảng cuối ông có mặt từ 2 giờ đến 4 giờ, không kể hai đầu, vì nhà số 4 không thuộc mảng sơn, nên vết rách vẫn giấu được mình. 2. Ba ánh xạ: ánh xạ để nguyên mọi thứ tại chỗ, và hai ánh xạ đưa cả hai gian về một gian. Phép đổi chỗ thì hỏng, vì chỉ có $0$ đi đến $1$, mà $\{0\}$ không mở. 3. Ông ở đó từ 12 giờ trưa đến trước 2 giờ, còn đúng 2 giờ thì ông đã ở nhà số 4. Tập thời điểm này không đóng, vì phần còn lại không mở: phần ấy bắt đầu từ đúng 2 giờ, và ngay trước 2 giờ không còn khoảng nào thuộc phần ấy. Vết rách lại bị bắt.
 :::
 
 ## Ghi chú lịch sử

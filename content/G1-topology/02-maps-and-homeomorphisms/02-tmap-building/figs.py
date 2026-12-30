@@ -11,27 +11,27 @@ TEXT = {
                notopen='from 2 to 2:30: not open, there is no room before 2', isopen='from 2 to 2:30: open, nothing before 2 belongs to B', clock='o\'clock', before='as it was built', after='after the repair',
                two='two heights', one='one height, 2', gap='54 cm', bank='left bank', bankr='right bank', dust='a plank for each point', free='each at any height', openp='open pieces', agree='equal where they overlap',
                l='left slope', r='right slope', above='above 1.5: both slopes are', below='below 1.5: at least one slope is', place='place over the brook', height='height',
-               road=[('Bricks', 'constant, identity'), ('In a row', 'first f, then g'), ('Only a part', 'open sets U ∩ A'), ('Two halves', 'closed, and they agree'), ('Many pieces', 'any number, if open'), ('Numbers', 'only the rays')],
+               road=[('Bricks', 'each tested once'), ('A larger map', 'how is it made?'), ('Its values are numbers', 'test only the rays'), ('In a row', 'first f, then g'), ('On a part', 'open sets U ∩ A'), ('In pieces', 'equal where they overlap'), ('Closed pieces', 'finitely many'), ('Open pieces', 'any number')],
                titles=['Two machines. The first gives one button for a hat, a clock and an umbrella. The second gives back a glove.',
                        'Three lines of numbers. The number 3 goes to 6 and 9. The interval from 7 to 11 leads back to 4 to 8 and to 2 to 4.',
                        'The piece of time from 2 to half past two in the whole afternoon and in the part from 2 to 4.',
                        'Two bridges. In the first the right half is 54 centimetres higher at the middle. In the second the halves meet at the height 2.',
                        'A cloud of points at wild heights, and a curve that is covered by three overlapping pieces.',
                        'Two crossing slopes and the lower of the two. The places where it is above and below 1.5 are marked.',
-                       'Six boxes: bricks, in a row, only a part, two halves, many pieces, numbers.']),
+                       'A chart. Bricks lead to a larger map. It is made in a row, on a part, or in pieces, which are closed and finitely many or open. If its values are numbers, one tests the rays.']),
     'vi': dict(const='máy hằng', ident='máy đồng nhất', button='một chiếc cúc', glove='vẫn chiếc găng ấy', inyes='cúc nằm trong mảng sơn: mọi thứ dẫn đến', inno='cúc nằm ngoài mảng sơn: không gì dẫn đến',
                idback='mảng sơn dẫn về chính mảng sơn', dbl='nhân đôi', add='cộng ba', number='con số đi', question='câu hỏi về', back='về', whole='cả buổi chiều', part='phần B, từ 2 đến 4 giờ',
-               notopen='từ 2 giờ đến 2 giờ 30: không mở, trước 2 giờ hết chỗ', isopen='từ 2 giờ đến 2 giờ 30: mở, trước 2 giờ không có gì thuộc B', clock='giờ', before='lúc mới dựng', after='sau khi sửa',
+               notopen='từ 2 giờ đến 2 giờ 30: không mở, thiếu khoảng trước 2 giờ', isopen='từ 2 giờ đến 2 giờ 30: mở, trước 2 giờ không có gì thuộc B', clock='giờ', before='lúc mới dựng', after='sau khi sửa',
                two='hai độ cao', one='một độ cao, 2', gap='54 cm', bank='bờ trái', bankr='bờ phải', dust='mỗi điểm một tấm ván', free='cao thấp tùy ý', openp='các mảnh mở', agree='chỗ chồng lên nhau thì bằng nhau',
-               l='mái trái', r='mái phải', above='trên 1,5: cả hai mái đều trên', below='dưới 1,5: ít nhất một mái ở dưới', place='vị trí trên con suối', height='độ cao',
-               road=[('Gạch', 'hằng, đồng nhất'), ('Nối thành hàng', 'f trước, g sau'), ('Lấy một phần', 'tập mở là U ∩ A'), ('Hai nửa', 'đóng, và khớp nhau'), ('Nhiều mảnh', 'bao nhiêu cũng được, nếu mở'), ('Giá trị là số', 'chỉ cần các tia')],
+               l='dốc trái', r='dốc phải', above='trên 1,5: cả hai dốc đều trên', below='dưới 1,5: ít nhất một dốc ở dưới', place='vị trí trên con suối', height='độ cao',
+               road=[('Gạch', 'mỗi viên thử một lần'), ('Ánh xạ lớn hơn', 'được dựng thế nào?'), ('Giá trị là số', 'chỉ cần thử các tia'), ('Nối thành hàng', 'f trước, g sau'), ('Lấy một phần', 'tập mở là U ∩ A'), ('Ghép từ các mảnh', 'chỗ chồng phải khớp'), ('Các mảnh đóng', 'chỉ hữu hạn mảnh'), ('Các mảnh mở', 'bao nhiêu tùy ý')],
                titles=['Hai chiếc máy. Máy thứ nhất nhả một chiếc cúc cho cả mũ, đồng hồ và ô. Máy thứ hai trả lại chiếc găng.',
                        'Ba trục số. Số 3 đi đến 6 rồi 9. Khoảng từ 7 đến 11 dẫn về khoảng từ 4 đến 8 rồi khoảng từ 2 đến 4.',
                        'Quãng thời gian từ 2 giờ đến 2 giờ 30 trong cả buổi chiều và trong phần từ 2 đến 4 giờ.',
                        'Hai cây cầu. Ở cây thứ nhất nửa phải cao hơn 54 xentimét tại giữa cầu. Ở cây thứ hai hai nửa gặp nhau ở độ cao 2.',
                        'Một đám điểm cao thấp tùy ý, và một đường cong được phủ bởi ba mảnh chồng lên nhau.',
-                       'Hai mái dốc cắt nhau và phần thấp hơn. Những chỗ cao trên 1,5 và dưới 1,5 được đánh dấu.',
-                       'Sáu ô: gạch, nối thành hàng, lấy một phần, hai nửa, nhiều mảnh, giá trị là số.']),
+                       'Hai dốc cắt nhau và phần thấp hơn. Những chỗ cao trên 1,5 và dưới 1,5 được đánh dấu.',
+                       'Sơ đồ. Từ gạch dựng ánh xạ lớn hơn: nối thành hàng, lấy một phần, hoặc ghép từ các mảnh, hữu hạn mảnh đóng hoặc các mảnh mở. Nếu giá trị là số thì chỉ cần thử các tia.']),
 }
 
 
@@ -187,7 +187,10 @@ def dust(t, num):
     s.text(170, 26, t['dust'], bold=True)
     s.text(170, 256, t['free'], size=15)
     for k in range(76):
-        s.dot(24 + 3.9 * k, 126 + 72 * sin(k * k * 1.7 + k), INK, 2.6)
+        x, y = 24 + 3.9 * k, 122 + 70 * sin(k * k * 1.7 + k)
+        s.line(x, y, x, 226, PALE, 1)
+        s.line(x - 1.6, y, x + 1.6, y, INK, 5)
+    s.line(20, 227, 322, 227, GREY, 2)
     s.line(350, 20, 350, 250, PALE, 2)
     s.text(526, 26, t['openp'], bold=True)
     s.text(526, 256, t['agree'], size=15)
@@ -218,14 +221,36 @@ def roof(t, num):
                 edge(s, p(e, 0)[0], 288, 306, e in (0, 4))
             s.rect(p(u, 0)[0], 293, 58 * (v - u), 14, INK, opacity=.35)
         s.text(x0 + 116, 352, t[words], size=15)
-        s.text(p(4, 0)[0], p(0, 3)[1] - 12, t['l'], size=14)
-        s.text(p(.75, 0)[0] + 2, p(0, 3)[1] - 12, t['r'], size=14)
+        for v, name in ((.65, 'l'), (3.35, 'r')):
+            s.text(p(v, 0)[0], p(0, 1.95)[1], t[name], size=14)
+            s.arrow(*p(v, 1.88), *p(v, 1.42), INK, 1.5, head=8)
     return s
 
 
+def chart(s, boxes, links, w=196, h=62):
+    """Boxes with a title and a short line at (x, y), and arrows between them. An arrow leaves on the side that looks at the other box."""
+    for x, y, fill, (title, line) in boxes:
+        s.rect(x, y, w, h, fill, INK, r=9)
+        s.text(x + w / 2, y + 26, title, bold=True)
+        s.text(x + w / 2, y + 47, line, size=14)
+    for i, j, words in links:
+        (x1, y1), (x2, y2) = boxes[i][:2], boxes[j][:2]
+        if y1 == y2:
+            right = x2 > x1
+            a, b = (x1 + w + 4, x2 - 4) if right else (x1 - 4, x2 + w + 4)
+            s.arrow(a, y1 + h / 2, b, y2 + h / 2, INK, 2)
+            s.text((a + b) / 2, y1 + h / 2 - 9, words, size=14, bold=True)
+        else:
+            a, b = (y1 + h + 4, y2 - 4) if y2 > y1 else (y1 - 4, y2 + h + 4)
+            s.arrow(x1 + w / 2, a, x2 + w / 2, b, INK, 2)
+            s.text((x1 + x2 + w) / 2 + 12, (a + b) / 2 + 5, words, at='start', size=14, bold=True)
+
+
 def road(t, num):
-    s = Sheet(700, 212)
-    s.road(t['road'], w=208)
+    s = Sheet(700, 312)
+    at = [(12, 14), (252, 14), (492, 14), (12, 126), (252, 126), (492, 126), (252, 238), (492, 238)]
+    chart(s, [(x, y, PALE if i == 1 else SAND, words) for i, ((x, y), words) in enumerate(zip(at, t['road'], strict=True))],
+          [(0, 1, ''), (1, 2, ''), (1, 3, ''), (1, 4, ''), (1, 5, ''), (5, 6, ''), (5, 7, '')])
     return s
 
 
