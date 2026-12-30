@@ -116,15 +116,15 @@ A number like this, beyond which the bed never goes, is called a **bound**. In t
 
 ## What nobody knows
 
-The picture shows that the bound is too careful. Below $1000$ no first silent gate is farther than 13, and this happens only once, in the hall of 479. In more than half of these halls the bed stops at gate 2. But if you wait for the right hall, it goes farther and farther:
+The picture shows that the bound is too careful. Below $1000$ no first silent gate is farther than 13, and this happens only once, in the hall of 479. In more than half of these halls the bed stops at gate 2. But if you wait for the right hall, it goes farther and farther. The table shows the first hall in which it goes to each gate:
 
-| First hall in which the bed goes to gate ... | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
+| Gate | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
 |---|---|---|---|---|---|---|---|---|---|
-| Size of the hall | 23 | 71 | 311 | 479 | 1559 | 5711 | 10 559 | 18 191 | 31 391 |
+| Hall | 23 | 71 | 311 | 479 | 1559 | 5711 | $10\,559$ | $18\,191$ | $31\,391$ |
 
 There is no last distance. For each number of steps there is a hall in which the bed goes farther. We take this on trust now, for its proof needs the next chapter and one more fact about primes.
 
-What is the true bound? In 1957 David Burgess proved that for large $p$ the first silent gate comes before a power of $p$ with an exponent only a little above $0.152$. The square root is the power with the exponent $0.5$. What does the exponent do? It tells what part of the digits is left. If $p$ has $100$ digits, its square root has $50$, and its power with the exponent $0.152$ has only $16$. As of December 2026 no better exponent has a proof that referees have checked. Mathematicians expect much less. If a famous unproved conjecture is true, the generalized Riemann hypothesis, then the gate lies below $2(\ln p)^2$, where $\ln$ is the natural logarithm. It is about $2.3$ times the number of digits. For a prime with 100 digits this is about 106 000. That is a small number for a computer, and it is good news for the way back from the echo, which needs a shut gate to begin.
+What is the true bound? In 1957 David Burgess proved that for large $p$ the first silent gate comes before a power of $p$ with an exponent only a little above $0.152$. The square root is the power with the exponent $0.5$. What does the exponent do? It tells what part of the digits is left. If $p$ has $100$ digits, its square root has $50$, and its power with the exponent $0.152$ has only $16$. As of December 2026 no better exponent has a proof that referees have checked. Mathematicians expect much less. If a famous unproved conjecture is true, the generalized Riemann hypothesis, then the gate lies below $2(\ln p)^2$, where $\ln$ is the natural logarithm. It is about $2.3$ times the number of digits. For a prime with 100 digits this is about $106\,000$. That is a small number for a computer, and it is good news for the way back from the echo, which needs a shut gate to begin.
 
 In the hall of 479 Gunnakarr carried his bed to gate 13. The oldest goat, who has the bell 13, was already lying there. She had gone straight to it, without a bed and without a theorem.
 
