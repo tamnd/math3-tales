@@ -3,14 +3,14 @@ from math import cos, hypot, radians, sin
 
 from kit import cat
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import DOWN, EDGE, FLY, ON, PENCIL, on_the_desk
+from sums import DOWN, EDGE, FLY, ON, PENCIL
 
 GREEN, RED, WOOD, PEN = '#398d76', '#a65d5d', '#b08a5b', '#e0a63a'
 SLOPE = 48.19
 TEXT = {
     'en': dict(
         front='from the front', side='from the side', edge='bottom edge of the sheet', ok='90°', bad='not 90°', sheet='sheet', a='a, along the edge', b='b, across it',
-        pencil='pencil (1, 2, 2)', mix='3a − 2b', fly='fly (3, 3, 0)', on='(2, 1, −2) on the sheet', off='(1, 2, 2) along the pencil', W='W: the sheet', perp='W⊥: the pencil line',
+        pencil='pencil (1, 2, 2)', mix='a + 2b', fly='fly (3, 3, 0)', on='(2, 1, −2) on the sheet', off='(1, 2, 2) along the pencil', W='W: the sheet', perp='W⊥: the pencil line',
         neither='neither here nor there', back='back wall', wall='side wall', shared='this edge lies in both', out='complement of the back wall', floor='floor',
         x='the fly', w='its part on the sheet', z='its pencil part', sep=', ', ask='A asks three questions', forget='A does not hear it',
         row='row space', null='null space', col='column space', left='null space of Aᵀ', inp='arrows x, 3 dimensions', outp='answers b, 3 dimensions', dim='dim ',
@@ -25,10 +25,10 @@ TEXT = {
                 'Five steps: two tests, complement, one splitting, dimensions, four rooms']),
     'vi': dict(
         front='nhìn từ phía trước', side='nhìn từ bên hông', edge='mép dưới tờ giấy', ok='90°', bad='không phải 90°', sheet='tờ giấy', a='a, dọc mép giấy', b='b, cắt ngang',
-        pencil='bút chì (1; 2; 2)', mix='3a − 2b', fly='ruồi (3; 3; 0)', on='(2; 1; −2) trên giấy', off='(1; 2; 2) dọc bút chì', W='W: tờ giấy', perp='W⊥: đường của bút chì',
+        pencil='bút chì (1; 2; 2)', mix='a + 2b', fly='ruồi (3; 3; 0)', on='(2; 1; −2) trên giấy', off='(1; 2; 2) dọc bút chì', W='W: tờ giấy', perp='W⊥: đường của bút chì',
         neither='không ở trên cái nào', back='tường sau', wall='tường bên', shared='cạnh này nằm trong cả hai', out='phần bù của tường sau', floor='sàn',
         x='con ruồi', w='phần trên tờ giấy', z='phần bút chì', sep='; ', ask='A hỏi ba câu', forget='A không nghe thấy',
-        row='không gian hàng', null='không gian không', col='không gian cột', left='không gian không của Aᵀ', inp='mũi tên x, 3 chiều', outp='câu trả lời b, 3 chiều', dim='số chiều ',
+        row='không gian hàng', null='không gian nghiệm', col='không gian cột', left='không gian nghiệm của Aᵀ', inp='mũi tên x, 3 chiều', outp='câu trả lời b, 3 chiều', dim='số chiều ',
         road=[('Hai lần thử', 'trên đường cắt nhau'), ('Phần bù', 'vuông góc với cả W'), ('Một cách tách', 'giấy và bút chì'),
               ('Số chiều', 'cộng lại bằng n'), ('Bốn căn phòng', 'hai cặp vuông góc')],
         titles=['Cây bút chì trên bàn dốc. Nhìn từ trước thì vuông góc với mép giấy, nhìn từ bên hông thì nghiêng, và mèo Euclid đang ngắm cây bút',
@@ -36,7 +36,7 @@ TEXT = {
                 'Tờ giấy, đường thẳng của cây bút xuyên qua tờ giấy, và con ruồi không ở trên cái nào. Đường tới con ruồi đi trên giấy rồi đi theo hướng cây bút',
                 'Hai bức tường và sàn nhà. Cạnh chung của hai bức tường được đánh dấu, và một mũi tên đi thẳng ra từ tường sau',
                 'Ma trận cho 3, 3, 6 với con ruồi, 3, 3, 6 với phần trên giấy và 0, 0, 0 với phần bút chì',
-                'Bốn căn phòng: bên trái là không gian hàng vuông góc với không gian không, bên phải là không gian cột và không gian không của ma trận chuyển vị',
+                'Bốn căn phòng: bên trái là không gian hàng vuông góc với không gian nghiệm, bên phải là không gian cột và không gian nghiệm của ma trận chuyển vị',
                 'Năm bước: hai lần thử, phần bù, một cách tách, số chiều, bốn căn phòng']),
 }
 
@@ -87,16 +87,21 @@ def desk(t, num):
     return s
 
 
-def look(v, x0, y0, k=46):
-    """A place of space on the picture: the sheet is drawn as a floor that one sees from above, the pencil goes up."""
-    a, b, h = on_the_desk(v)
-    return x0 + k * (a * .9 + b * .5), y0 + k * (a * .25 - b * .42) - k * .92 * h
+def look(v, x0, y0, k=60):
+    """A place of space on the picture, seen from the front and from one side: the third number is the height above the floor."""
+    r, f = (2 * v[0] - v[1]) / 5 ** .5, (v[0] + 2 * v[1]) / 5 ** .5
+    turn, up = radians(-35), radians(15)
+    near = r * sin(turn) + f * cos(turn)
+    return x0 + k * (f * sin(turn) - r * cos(turn)), y0 - k * (v[2] * cos(up) - near * sin(up))
 
 
-def floor(s, x0, y0, size, k=46):
-    def at(a, b):
-        return x0 + k * (a * .9 + b * .5), y0 + k * (a * .25 - b * .42)
-    s.poly([at(-size, -size), at(size, -size), at(size, size), at(-size, size)], fill='#fffdf7', stroke=INK, width=1.8)
+def steep(s, x0, y0, left, right, high, low, k=60):
+    """The sheet on the steep desk, with the wooden side of the desk under it."""
+    def at(a, b, drop=0):
+        u, v = 5 ** .5, 45 ** .5
+        return look((2 * a / u + 2 * b / v, -a / u + 4 * b / v, -5 * b / v - drop), x0, y0, k)
+    s.poly([at(-right, low), at(-right, high), at(-right, high, (low - high) * 5 / 45 ** .5)], fill=WOOD, stroke=INK, width=1.5, opacity=.55)
+    s.poly([at(left, high), at(-right, high), at(-right, low), at(left, low)], fill='#fffdf7', stroke=INK, width=1.8)
 
 
 def small_corner(s, p, q, r, k=.16):
@@ -111,45 +116,43 @@ def times(c, v):
 
 
 def two_lines(t, num):
-    s, x0, y0 = Sheet(700, 340), 340, 210
-    floor(s, x0, y0, 3.2)
+    s, x0, y0 = Sheet(700, 370), 410, 168
+    steep(s, x0, y0, 5.2, 3, -1.8, 3.3)
     o = (x0, y0)
-    for v, colour, name, m, place in ((EDGE, BLUE, t['a'], 1.7, (6, 8, 'start')), (DOWN, GREEN, t['b'], 2.6, (8, 0, 'start'))):
-        p, q = look(times(-m, v), x0, y0), look(times(m, v), x0, y0)
+    for v, colour, name, m, place in ((EDGE, BLUE, t['a'], 1.9, (240, 170, 'middle')), (DOWN, GREEN, t['b'], 2.35, (408, 278, 'start'))):
+        p, q = look(times(-m * (.5 if v is EDGE else .6), v), x0, y0), look(times(m, v), x0, y0)
         s.line(*p, *q, colour, 1.5, '6 5')
         e = look(v, x0, y0)
         s.arrow(x0, y0, *e, colour, 3)
-        s.text(q[0] + place[0], q[1] + place[1], name, colour, at=place[2], size=16, bold=True)
-    m = times(.36, (6, -5, 2))
-    s.arrow(x0, y0, *look(m, x0, y0), ORANGE, 2.5)
-    e = look(m, x0, y0)
-    s.text(e[0] - 26, e[1] + 24, t['mix'], ORANGE, at='middle', size=16, bold=True)
+        s.text(place[0], place[1], name, colour, at=place[2], size=16, bold=True)
+    e = look(ON, x0, y0)
+    s.arrow(x0, y0, *e, ORANGE, 2.5)
+    s.text(e[0] - 12, e[1] + 4, t['mix'], ORANGE, at='end', size=16, bold=True)
     top = look(PENCIL, x0, y0)
     pencil(s, x0, y0, *top, 10)
     for v in (EDGE, DOWN):
         small_corner(s, o, look(v, x0, y0), top)
-    s.text(top[0] + 16, top[1] + 14, t['pencil'], '#9a6a10', at='start', size=16, bold=True)
+    s.text(top[0] - 14, top[1] + 4, t['pencil'], '#9a6a10', at='end', size=16, bold=True)
     return s
 
 
 def fly(t, num):
-    s, x0, y0 = Sheet(700, 430), 290, 290
-    floor(s, x0, y0, 3.6)
-    down, up = look(times(-1, PENCIL), x0, y0), look(times(1.7, PENCIL), x0, y0)
+    s, x0, y0 = Sheet(700, 392), 430, 165
+    steep(s, x0, y0, 2.6, 3.1, -1.9, 3.6)
+    up = look(times(1.45, PENCIL), x0, y0)
     s.line(x0, y0, *up, PEN, 2.5, '7 5')
-    s.line(down[0], y0 + 94, down[0], y0 + 134, PEN, 2.5, '7 5')
     pencil(s, x0, y0, *look(PENCIL, x0, y0), 9)
     foot, f = look(ON, x0, y0), look(FLY, x0, y0)
     s.arrow(x0, y0, *foot, BLUE, 3)
     s.arrow(*foot, *f, '#c08a1c', 3)
     small_corner(s, foot, (x0, y0), f, .14)
     fly_at(s, f[0], f[1] - 8)
-    s.text(f[0] + 20, f[1] - 8, t['fly'], at='start', size=17, bold=True)
-    s.text(f[0] + 20, f[1] + 14, t['neither'], '#666', at='start', size=15)
-    s.text(foot[0] - 40, foot[1] + 40, t['on'], BLUE, at='start', size=16, bold=True)
-    s.text(foot[0] + 12, (foot[1] + f[1]) / 2 + 20, t['off'], '#9a6a10', at='start', size=16, bold=True)
-    s.text(up[0] - 12, up[1] + 16, t['perp'], '#9a6a10', at='end', size=16, bold=True)
-    s.text(150, 290, t['W'], at='start', size=16, bold=True)
+    s.text(f[0] - 20, f[1] - 14, t['fly'], at='end', size=17, bold=True)
+    s.text(f[0] - 20, f[1] + 8, t['neither'], '#666', at='end', size=15)
+    s.text((x0 + foot[0]) / 2 + 14, (y0 + foot[1]) / 2 + 22, t['on'], BLUE, at='start', size=16, bold=True)
+    s.text((foot[0] + f[0]) / 2 - 38, (foot[1] + f[1]) / 2 + 24, t['off'], '#9a6a10', at='end', size=16, bold=True)
+    s.text(up[0] - 14, up[1] + 6, t['perp'], '#9a6a10', at='end', size=16, bold=True)
+    s.text(x0 + 36, y0 - 40, t['W'], at='start', size=16, bold=True)
     return s
 
 
@@ -165,7 +168,7 @@ def walls(t, num):
     s.text(208, 120, t['wall'], GREEN, size=16, bold=True)
     s.arrow(450, 150, 340, 195, ORANGE, 3.5)
     s.dot(450, 150, INK, 4)
-    s.text(462, 146, t['out'], ORANGE, at='start', size=16, bold=True)
+    s.text(456, 132, t['out'], ORANGE, at='middle', size=16, bold=True)
     s.text(420, 290, t['floor'], '#666', size=15)
     return s
 

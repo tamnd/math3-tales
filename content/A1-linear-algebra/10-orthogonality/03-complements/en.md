@@ -11,7 +11,7 @@ Oliver stood the pencil straight up, like a lamp post. Then he laid the iron squ
 
 "Ninety degrees," he said. "Supper is safe."
 
-Euclid had been asleep on the encyclopaedia. He got up, walked round the desk, and looked at the pencil from the side. Then he put out one paw, and the pencil rolled down the page, over the lip and under the bookcase.
+The cat Euclid had been asleep on the encyclopaedia. He got up, walked round the desk, and looked at the pencil from the side. Then he put out one paw, and the pencil rolled down the page, over the lip and under the bookcase.
 
 ![Figure 1. The same pencil from the front and from the side. The first test finds a right angle, and the second one does not.](figs/01-en.svg)
 
@@ -28,7 +28,7 @@ Alice wrote it down in numbers. The bottom edge runs in the direction $\mathbf a
 
 But why does the last line say "yes"? There are endless directions on a sheet of paper, and she had tried two. Must one not try the others?
 
-Every direction on the sheet is a mixture of $\mathbf a$ and $\mathbf b$. Take $3\mathbf a-2\mathbf b$. The product is linear, so the pencil's answer to the mixture is the same mixture of its answers: $3\cdot0-2\cdot0=0$. No mixture of noughts is anything but nought. So two tests do the work of endlessly many. The two lines must cross, though. If both had run along the bottom edge, their mixtures would never leave this edge, and the pencil could have leaned as it liked.
+Every direction on the sheet is a mixture of $\mathbf a$ and $\mathbf b$, or a linear combination, as it is called in Chapter 1. Take $\mathbf a+2\mathbf b=(2,1,-2)$. The product is linear, so the pencil's answer to the mixture is the same mixture of its answers: $0+2\cdot0=0$. The numbers agree: $1\cdot2+2\cdot1+2\cdot(-2)=0$. No mixture of noughts is anything but nought. So two tests do the work of endlessly many. The two lines must cross, though. If both had run along the bottom edge, their mixtures would never leave this edge, and the pencil could have leaned as it liked.
 
 ![Figure 2. The pencil (1, 2, 2) is square to two lines that cross, and so to every line on the sheet.](figs/02-en.svg)
 
@@ -38,16 +38,16 @@ Every direction on the sheet is a mixture of $\mathbf a$ and $\mathbf b$. Take $
 | The pencil passed the test they set
 |     Along the paper's edge.
 | "It's square," said Oliver. "I'll bet
-|     My supper and my sledge."
+|     The soup, the pie, the veg."
 |
 | The cat walked round. The cat sat down.
 |     The cat put out a paw,
 | And showed them, with a little frown,
 |     The slope that no one saw.
 |
-| For what is square to one may fall,
-|     However straight and true.
-| But it is square to one and all,
+| One line is not a test at all,
+|     For many tilts will do.
+| A pencil's square to one and all
 |     When square to crossing two.
 :::
 
@@ -67,15 +67,19 @@ And yet the two rooms are enough for the fly. Measured from the foot of the penc
 
 $$\frac{\langle\mathbf n,\mathbf x\rangle}{\langle\mathbf n,\mathbf n\rangle}=\frac{3+6+0}{1+4+4}=\frac99=1$$
 
-So the fly has exactly one pencil arrow in it. Take that away, and $(3,3,0)-(1,2,2)=(2,1,-2)$ is left. This rest is square to the pencil, because $2+2-4=0$, so it lies on the sheet:
+So the way to the fly contains exactly one pencil arrow. Take that off, and $(3,3,0)-(1,2,2)=(2,1,-2)$ is left. This rest is an old friend, the mixture $\mathbf a+2\mathbf b$ of the two lines, so it lies on the sheet:
 
 $$(3,3,0)=(2,1,-2)+(1,2,2)$$
 
-To reach the fly, one walks on the paper for a while and then climbs along the pencil. Every place in space can be reached so. First ask how much pencil there is in it, and the rest belongs to the paper. If the second room has more than one direction, one asks each direction in turn, provided that they are square to each other. Tale 10.5 shows how to find such directions.
+Was that luck? No. The rest is always square to the pencil, for the whole pencil part has been taken off it. Here $2+2-4=0$. And whatever is square to the pencil lies on the sheet. For if $x+2y+2z=0$, then $y=-\tfrac x2-z$, and one can write down the mixture at once:
+
+$$(x,y,z)=\tfrac x2\,\mathbf a-z\,\mathbf b$$
+
+To reach the fly, one walks on the paper for a while and then climbs along the pencil. Every place in space can be reached so. First ask how much pencil there is in it, and the rest belongs to the paper. In a larger space one can begin with the world $W$ itself. One asks each of its directions in turn, provided that they are square to each other, and what is left at the end is square to all of $W$. So it lies in $W^\perp$ by the very meaning of this name. Tale 10.5 shows how to find such directions.
 
 Can two people reach the fly by two different ways of this kind? Then the two walks on the paper would differ by some arrow, and the two climbs would differ by the same arrow turned round. That arrow would lie in both rooms. But an arrow in both rooms is square to itself, so its length is $0$. There is only one way. This is also why the rooms share nothing but the point where the pencil stands.
 
-Now they could count. The sheet has dimension $2$, the line of the pencil has dimension $1$, and $2+1=3$, the dimension of space. This is no accident. Take the two directions $\mathbf a$ and $\mathbf b$ of the sheet and the one direction $\mathbf n$ of the pencil. Their mixtures reach every place, and each place in one way only, so the three together are a basis of space. And all bases of a space have equally many members (Chapter 5). In a space with $10$ dimensions, a world $W$ of dimension $7$ has a complement of dimension $3$. Nobody can see either of them, but we know how large they are. And what is square to $W^\perp$? Everything in $W$ is, and the room we ask for has dimension $10-3=7$, as large as $W$. So it is $W$ again.
+Now they could count. The sheet has dimension $2$, the line of the pencil has dimension $1$, and $2+1=3$, the dimension of space. This is no accident. Take the two directions $\mathbf a$ and $\mathbf b$ of the sheet and the one direction $\mathbf n$ of the pencil. Their mixtures reach every place, and each place in one way only, so the three together are a basis of space. And all bases of a space have equally many members (Chapter 5). In a space with $10$ dimensions, a world $W$ of dimension $7$ has a complement of dimension $3$. Nobody can see either of them, but we know how large they are. And what is square to $W^\perp$? Everything in $W$ is, so $W$ lies inside the room we ask for. But this room has dimension $10-3=7$, no more than $W$ has. So $W$ fills it, and the room is $W$ again.
 
 | The world W | Its complement | Dimensions |
 |---|---|---|
@@ -102,9 +106,11 @@ To multiply $A$ by $\mathbf x$ is to ask $\mathbf x$ these three questions. For 
 
 ![Figure 5. The matrix gives the same answer for the fly and for the part of the fly on the sheet.](figs/05-en.svg)
 
-In the house with four rooms, all mixtures of the rows were called the **row space**, and everything that is sent to $\mathbf 0$ was the **null space**. Read the equation $A\mathbf x=\mathbf 0$ row by row. It says that $\mathbf x$ is square to the first row, square to the second and square to the third. So it is square to every mixture of rows. The null space is the orthogonal complement of the row space, for every matrix, because this is what the equation says. The matrix forgets just the part of $\mathbf x$ that is square to all its questions.
+In the house with four rooms (Chapter 5), all mixtures of the rows were called the **row space**, and everything that is sent to $\mathbf 0$ was the **null space**. Read the equation $A\mathbf x=\mathbf 0$ row by row. It says that $\mathbf x$ is square to the first row, square to the second and square to the third. So it is square to every mixture of rows. The null space is the orthogonal complement of the row space, for every matrix, because this is what the equation says. The matrix forgets just the part of $\mathbf x$ that is square to all its questions.
 
-The other two rooms are on the side of the answers. One is the **column space**, the mixtures of the columns, and these are the answers $A\mathbf x$ that can occur. Here too there is a right angle. The third question was the sum of the first two, so every list of answers must have $b_1+b_2=b_3$. That is one right angle: $\mathbf b$ must be square to $(1,1,-1)$. Nothing more is asked of it, for the lists with this right angle make a sheet of $3-1=2$ dimensions. The columns $(2,0,2)$ and $(-1,1,0)$ lie in this sheet and point in different directions, so their mixtures fill it. One small sum now tells us whether $A\mathbf x=\mathbf b$ has a solution at all. For $(3,3,6)$ the sum is $3+3-6=0$, and a solution exists. For $(3,3,7)$ it is $-1$, and one may stop looking.
+The other two rooms are on the side of the answers. One is the **column space**, the mixtures of the columns, and these are the answers $A\mathbf x$ that can occur. Here too there is a right angle. The third question was the sum of the first two, so every list of answers must have $b_1+b_2=b_3$. That is one right angle: $\mathbf b$ must be square to $(1,1,-1)$. The multiples of $(1,1,-1)$ are the fourth room. They are the lists that are square to every column. The columns of $A$ are the rows of the transpose $A^{\mathsf T}$, so this room is the null space of $A^{\mathsf T}$, written $N(A^{\mathsf T})$.
+
+Nothing more is asked of $\mathbf b$, for the lists with this right angle make a sheet of $3-1=2$ dimensions. The columns $(2,0,2)$ and $(-1,1,0)$ lie in this sheet and point in different directions, so their mixtures fill it. One small sum now tells us whether $A\mathbf x=\mathbf b$ has a solution at all. For $(3,3,6)$ the sum is $3+3-6=0$, and a solution exists. For $(3,3,7)$ it is $-1$, and one may stop looking.
 
 ![Figure 6. The four rooms stand in two pairs, and each pair is square and fills its whole space.](figs/06-en.svg)
 
@@ -112,7 +118,7 @@ The other two rooms are on the side of the answers. One is the **column space**,
 
 ![Figure 7. From two tests to the four rooms of a matrix.](figs/07-en.svg)
 
-So there was a list after all, and it was short. What is outside a sheet of paper is made of one new direction, the direction of the pencil, and of mixtures of it with the sheet. Oliver found the pencil at last, together with two others and a biscuit. He stood it on the desk in the direction $(1,2,2)$, tried the iron square along the edge and then across it, and both times it fitted. He had to hold the pencil, because a thing that is square to a steep desk does not stay there by itself. Euclid watched this with interest.
+So there was a list after all, and it was short. What is outside a sheet of paper is made of one new direction, the direction of the pencil, and of mixtures of it with the sheet. Oliver found the pencil at last, together with two others and a biscuit. He stood it on the desk in the direction $(1,2,2)$, tried the iron square along the edge and then across it, and both times it fitted. He had to hold the pencil, because a thing that is square to a steep desk does not stay there by itself. The bet was settled fairly. Oliver had lost with the first pencil and won with the second, so he ate half of his supper, and Euclid, who had found the mistake, got the half with the fish.
 
 The fly had meanwhile gone to the window. One could see the old road from there, and the clock tower, which does not stand beside the road but some way off in the field. The part of the fly on the sheet had been the place straight below it, seen from the paper. Is that also the nearest place? And which point of the road is nearest to the tower, if one does not want to try every stone?
 
@@ -130,7 +136,7 @@ The fly had meanwhile gone to the window. One could see the old road from there,
 >
 > **Four rooms:** for a matrix $A$ with $m$ rows and $n$ columns, $N(A)=C(A^{\mathsf T})^\perp$ in $\mathbb R^n$, and $N(A^{\mathsf T})=C(A)^\perp$ in $\mathbb R^m$. So $A\mathbf x=\mathbf b$ has a solution exactly when $\mathbf b$ is square to every $\mathbf y$ with $A^{\mathsf T}\mathbf y=\mathbf 0$.
 
-The sign $\in$ means "is in", and the curly brackets are read as "all $\mathbf x$ with this property". To "span" $W$ means that the mixtures of these vectors fill $W$. $C(A)$ is the room of all mixtures of the columns, $C(A^{\mathsf T})$ is the same for the rows, $N(A)$ is the null space, and $\dim$ is the dimension.
+The sign $\in$ means "is in", and the curly brackets are read as "all $\mathbf x$ with this property". To "span" $W$ means that the mixtures of these vectors fill $W$. $C(A)$ is the room of all mixtures of the columns, $C(A^{\mathsf T})$ is the same for the rows, $N(A)$ and $N(A^{\mathsf T})$ are the null spaces of the two matrices, and $\dim$ is the dimension.
 
 ## Alice's notebook
 

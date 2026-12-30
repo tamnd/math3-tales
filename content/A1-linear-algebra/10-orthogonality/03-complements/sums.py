@@ -27,9 +27,14 @@ if __name__ == '__main__':
     assert times((EDGE, DOWN), PENCIL) == (0, 0) and times((EDGE, DOWN), UPRIGHT) == (0, -1)
     assert round(degrees(acos(2 / 3))) == 48  # between straight up and the pencil, so also the slope of the desk
     # a mixture of the two lines
-    c, d = 3, -2
+    c, d = 1, 2
     mixed = tuple(c * p + d * q for p, q in zip(EDGE, DOWN, strict=True))
-    assert mixed == (6, -5, 2) and dot(mixed, PENCIL) == 0
+    assert mixed == (2, 1, -2) == ON and dot(mixed, PENCIL) == 0
+    # whatever is square to the pencil is x/2 times a less z times b
+    for x in range(-4, 5, 2):
+        for z in range(-3, 4):
+            y = -x // 2 - z
+            assert dot((x, y, z), PENCIL) == 0 and tuple(x // 2 * p - z * q for p, q in zip(EDGE, DOWN, strict=True)) == (x, y, z)
     # the fly
     assert dot(FLY, PENCIL) == 9 == dot(PENCIL, PENCIL) and tuple(p + q for p, q in zip(ON, OFF, strict=True)) == FLY
     assert dot(ON, PENCIL) == 0 and dot(ON, OFF) == 0 and ON == tuple(p - 2 * -1 * q for p, q in zip((2, -1, 0), (0, 1, -1), strict=True))
