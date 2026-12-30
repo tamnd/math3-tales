@@ -18,7 +18,7 @@ TEXT = {
                 'A long band of 871 teeth is as long as 30 bands of 29 teeth and one tooth more',
                 'Six steps: the mouse, convergents, the rule, the hole, crosswise, the equation']),
     'vi': dict(
-        days=['lúc đầu', 'sáng thứ nhất', 'sáng thứ hai', 'sáng thứ ba'], eaten='đã bị gặm', small='nhỏ quá', large='lớn quá', exact='đúng', dist='khoảng cách tới 67/29',
+        days=['lúc đầu', 'sáng đầu', 'sáng ngày 2', 'sáng ngày 3'], eaten='đã bị gặm', small='nhỏ quá', large='lớn quá', exact='đúng', dist='khoảng cách tới 67/29',
         floor='tầng', new='tầng mới', last='vừa có', before='trước đó', times='nhân', plus='cộng', hole='tất cả phần dưới', gives='= (7t + 2) / (3t + 1)',
         seven='từ giản phân vừa có: 7/3', two='từ giản phân trước đó: 2/1', big='bánh lớn: 67 răng', little='bánh nhỏ: 29 răng', turns='13 vòng', turns2='30 vòng', one='thêm một răng', teeth='răng',
         road=[('Con chuột', 'gặm từ dưới lên'), ('Giản phân', 'những tầng trên'), ('Quy tắc', 'nhân rồi cộng'), ('Cái lỗ', 'vì sao đúng'), ('Nhân chéo', 'luôn lệch 1'), ('67x − 29y = 1', 'x = 13, y = 30')],
