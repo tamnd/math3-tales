@@ -189,7 +189,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 11.3 | Ask with a Coin | Hỏi bằng cách tung đồng xu | At least every second question unmasks the liar. They ask twenty times |
 | 11.4 | Three Out of Four | Ba trên bốn | A better question, with a look at the last square before the 1. Who gets through is prime, almost surely |
 | 11.5 | A Letter That Anyone Can Check | Lá thư ai cũng kiểm được | "Almost surely" is not enough for the lock. They write down a reason for a prime |
-| 11.6 | The Smaller One | Số nhỏ hơn | Three ways to break a number. One of them needs only seven steps for 2,021,027, because 1008 has only small parts. The door opens |
+| 11.6 | The Smaller One | Phần nhỏ hơn | Three ways to break a number. One of them needs only seven steps for 2,021,027, because 1008 has only small parts. The door opens |
 | 11.7 | Why the Box Stayed Shut | Vì sao chiếc hộp vẫn đóng | With six hundred digits they would stand here for ever. A lock for the whole world is made from this |
 
 ### Chapter 12: Six Locks and Six Evenings | Sáu ổ khóa, sáu buổi tối
