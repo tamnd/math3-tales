@@ -41,7 +41,8 @@ if __name__ == '__main__':
     # the steered bill
     run = steer(F(3, 2), 40)
     assert [i for i, (x, _) in enumerate(run, 1) if x < 0][:4] == [4, 10, 16, 22]
-    assert [f'{float(run[i - 1][1]):.3f}' for i in (3, 4, 9, 10, 15, 16, 20)] == ['1.533', '1.033', '1.522', '1.272', '1.514', '1.348', '1.482']
+    assert [f'{float(run[i - 1][1]):.3f}' for i in (3, 4, 9, 10)] == ['1.533', '1.033', '1.522', '1.272']
+    assert [f'{float(run[i - 1][1]):.3f}' for i in range(11, 21)] == ['1.331', '1.383', '1.431', '1.474', '1.514', '1.348', '1.385', '1.419', '1.451', '1.482']
     ups, downs = [[0, *accumulate(F(1, k) for k in range(j, 200, 2))] for j in (1, 2)]
     near = [(i + j, i, j) for i in range(60) for j in range(3, 9) if abs(ups[i] - downs[j] - F(3, 2)) < F(1, 50)]
     assert min(near) == (20, 17, 3)                                       # no path needs fewer than 20 slips

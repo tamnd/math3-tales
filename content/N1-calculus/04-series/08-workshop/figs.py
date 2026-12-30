@@ -10,7 +10,7 @@ TEXT = {
                        'A strip in blue and orange pieces of 1/3, 1/9 and 1/27, and a small white rest',
                        'A path that climbs in orange steps over the line at 1.5 and falls in blue steps below it',
                        'A curved line with a small ring where one point is missing']),
-    'vi': dict(table='mặt bàn', edge='mép bàn', cm='cm', you='bạn', friend='người kia', rest='còn lại', used='số phiếu đã dùng', total='tổng', goal='đích: 1,5', hole='thiếu một điểm', left='từ bên trái', right='sang bên phải',
+    'vi': dict(table='mặt bàn', edge='mép bàn', cm='cm', you='bạn', friend='người kia', rest='còn lại', used='số phiếu đã dùng', total='tổng riêng', goal='đích: 1,5', hole='thiếu một điểm', left='từ bên trái', right='sang bên phải',
                titles=['Bốn quyển sách chồng lên nhau, quyển trên nhô xa hơn quyển dưới. Quyển trên cùng nằm hẳn ngoài mép bàn',
                        'Một dải giấy gồm các mẩu xanh và cam dài 1/3, 1/9 và 1/27, cùng một mẩu trắng nhỏ còn lại',
                        'Một đường leo bằng những bước cam qua vạch 1,5 rồi tụt xuống bằng những bước xanh',

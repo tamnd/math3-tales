@@ -7,7 +7,7 @@ Tales.start('ordered-bill', (box, lang) => {
   const slip = up => up ? 1 / (2 * ups + 1) : -1 / (2 * downs + 2);
   const name = up => up ? (ups ? `+1/${2 * ups + 1}` : '+1') : `−1/${2 * downs + 2}`;
   const take = up => { const v = slip(up); path.push({ at: total() + v, up }); if (up) ups++; else downs++; };
-  const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Đường đi của tổng sau từng tờ phiếu. Vạch đứt nét nằm ở 1,5.' : 'The path of the total after each slip. The dashed line is at 1.5.' });
+  const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Đường đi của tổng riêng sau từng tờ phiếu. Vạch đứt nét nằm ở 1,5.' : 'The path of the total after each slip. The dashed line is at 1.5.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const X0 = 60, X1 = 620, LOW = 285, HIGH = 25;
   const text = (x, y, s, at, fill = INK, size = 16) => el('text', { x, y, 'text-anchor': at, 'font-size': size, fill }, s);
@@ -30,7 +30,7 @@ Tales.start('ordered-bill', (box, lang) => {
   }
   function tell() {
     const t = total(), far = Math.abs(t - GOAL), done = far < NEAR && downs >= NEED;
-    let s = vi ? `Đã dùng ${path.length} tờ: ${ups} phiếu thu, ${downs} phiếu hoàn. Tổng ${num(t, 3)}, cách đích ${num(far, 3)}. ` : `${path.length} slips used: ${ups} charges, ${downs} refunds. Total ${num(t, 3)}, distance to the goal ${num(far, 3)}. `;
+    let s = vi ? `Đã dùng ${path.length} tờ: ${ups} phiếu thu, ${downs} phiếu hoàn. Tổng riêng ${num(t, 3)}, cách đích ${num(far, 3)}. ` : `${path.length} slips used: ${ups} charges, ${downs} refunds. Total ${num(t, 3)}, distance to the goal ${num(far, 3)}. `;
     if (done && path.length === 20) s += vi ? 'Tới đích, sau 20 tờ. Hãy thử một lối khác: có lối nào ít tờ hơn không?' : 'You are there, after 20 slips. Try another way: is there one with fewer slips?';
     else if (done) s += vi ? 'Tới đích. Có làm được với ít tờ hơn không?' : 'You are there. Can it be done with fewer slips?';
     else if (far < NEAR) s += vi ? `Đủ gần rồi, nhưng phải có ít nhất ${NEED} phiếu hoàn.` : `Near enough, but you need at least ${NEED} refunds.`;
