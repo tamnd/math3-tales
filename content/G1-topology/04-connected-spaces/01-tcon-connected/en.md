@@ -24,7 +24,7 @@ Say that he belongs to the east. Then he needs a little room on all sides, and a
 
 ![Figure 1. The baker B lives on the line. Each room round him, large or small, has places on both sides.](figs/01-en.svg)
 
-In Topolia such a set of residents has a name. A set is **open** if each of its residents has some room on all sides that still belongs to the set. So the fourth wish says that both parts must be open, and Oliver's east was not.
+In Topolia such a set of residents has a name. A set is **open** if each of its residents has some room on all sides that still belongs to the set. Where the land itself ends, at a coast or at the end of a road, nobody asks for room beyond the end. Books call such a room a **neighbourhood**. So the fourth wish says that both parts must be open, and Oliver's east was not.
 
 | Who gets the line? | What goes wrong |
 |---|---|
@@ -66,15 +66,15 @@ If $E$ belongs to the west, it is not yet the younger child's door, and it has r
 
 It does not matter how the parts look. Each division in the world has such a place $E$ on this road, and there the baker lives.
 
-A division as the King wants it is called a **separation** of the space: two open parts, neither of them empty, with nothing in common and with nothing left out. A space that has no separation is called **connected**. The Kingdom of Topolia is connected. The geographers had been asked for a thing that does not exist, and when the King heard this he was so relieved on their behalf that he ordered cake.
+A division as the King wants it is called a **separation** of the space: two open parts, neither of them empty, with nothing in common and with nothing left out. A space that has no separation is called **connected**. The kingdom on the map is connected, for a road joins any two of its houses. The geographers had been asked for a thing that does not exist, and when the King heard this he was so relieved on their behalf that he ordered cake.
 
-Look at what the reason needs. There has to be a road between the two houses. Two islands with water between them, where only the land counts, have no such road, and there the four wishes come true at once. And the road must have no gap. If one place is missing, the first stretch may end exactly in the hole, where nobody lives who could complain. Even a road that has a place for each fraction is not good enough. You can cut it at $\sqrt2$, which is not a fraction, and all four wishes are fulfilled.
+Look at what the reason needs. There has to be a road between the two houses. Two islands with water between them, where only the land counts, have no such road, and there the four wishes come true at once. And the road must have no gap. If one place is missing, the first stretch may end exactly in the hole, where nobody lives who could complain. Even a road that has a place for each fraction is not good enough. No fraction is equal to $\sqrt2$, so nobody lives at that spot. You can cut the road there, and all four wishes are fulfilled.
 
 ## A country on a list
 
 So far we have drawn the kingdom on paper, and paper makes us think of gaps and distances. The four wishes speak only of open sets. To give a country it is enough to write down which sets are open.
 
-Here is a very small one. It has two places, the hall $H$ and the cupboard $C$. The cupboard has no window, and its door opens into the hall. The list says: open are the empty set, the set $\{H\}$ and the whole $\{H,C\}$. Whoever stands in the cupboard and wants some room must take the hall as well. Can the King divide this country? There are only two places, so the parts would have to be $\{H\}$ and $\{C\}$. But $\{C\}$ is not on the list. The country has two places, you can count them, and it is connected.
+Here is a very small one. It has two places, the hall $H$ and the cupboard $C$. The cupboard is so narrow that whoever stands in it and wants some room must take the hall as well. Somebody in the hall needs nothing from the cupboard. So the list says: open are the empty set, the set $\{H\}$ and the whole $\{H,C\}$. Can the King divide this country? There are only two places, so the parts would have to be $\{H\}$ and $\{C\}$. But $\{C\}$ is not on the list. The country has two places, you can count them, and it is connected.
 
 | Country | Its open sets, besides $\varnothing$ and the whole | A separation |
 |---|---|---|
@@ -94,11 +94,13 @@ Each house is open, since everybody in it has some room, and this room lies in t
 
 The empty set and the whole space are open and closed in each country. Any other set that is both is a part for the King, and what is left over is the second part. So a space is connected exactly when no other set is open and closed.
 
-There is a third way to say it, and it is the handiest. Each resident gets a flag, red or blue. The rule is that each resident has a little room in which all flags have his colour. Then the red ones are an open set, and the blue ones too. If both colours occur, that is a separation. So in a connected country all the flags have one colour. We shall call this the **flag test**.
+There is a third way to say it, and Alice liked it best, because one can play it. Each resident gets a flag, red or blue. The rule is that each resident has a little room in which all flags have his colour. Then the red ones are an open set, and the blue ones too. If both colours occur, that is a separation. So in a connected country all the flags have one colour. We shall call this the **flag test**.
 
 It means that you can go from the small to the large. If a thing never changes within a little room round each resident, then in a connected country it is the same everywhere, for people who have never met. In a country in two pieces it may well be red here and blue there.
 
-The flag test also lets us build large connected sets from small ones. Let two connected sets have one place in common. Inside each of them all flags agree with the flag of this place, so all of them agree. And let $A$ be a connected set, and $p$ a place such that each room round $p$, however small, has some resident of $A$ in it. In a small room round $p$ all flags are like the flag of $p$. Somebody of $A$ is in this room, so $p$ has the flag of $A$. You may add such places to $A$, one of them or all, and the set stays connected.
+The flag test also lets us build large connected sets from small ones. Let two connected sets have one place in common. Inside each of them all flags agree with the flag of this place, so all of them agree.
+
+The second way adds single places at the edge. Let $A$ be a connected set, and $p$ a place such that each room round $p$, however small, has some resident of $A$ in it. In a small room round $p$ all flags are like the flag of $p$. Somebody of $A$ is in this room, so $p$ has the flag of $A$. You may add such places to $A$, one of them or all, and the set stays connected.
 
 ![Figure 5. Two ways to build. A common place carries the colour across, and a place at the edge gets the colour of its neighbours.](figs/05-en.svg)
 
@@ -110,7 +112,9 @@ It did, and the reason is the King's trouble turned round. The temperature chang
 
 ![Figure 6. The water goes from 20 to 80 degrees. It may even fall back on the way, but it cannot avoid 50.](figs/06-en.svg)
 
-The same reason works for each continuous map: **the image of a connected space is connected**. Whoever could divide the image could divide the space that it came from. On the line this is the **intermediate value theorem**. The connected sets of numbers are the ones without holes, the intervals: as soon as a number between two of its numbers is missing, one can cut the set there. A continuous function on an interval has an image without holes, so it takes each value between any two of its values.
+The same reason works far from any kettle. A map $f$ gives each place $x$ of one space a place $f(x)$ of another, and it is continuous if each room round $f(x)$, however small, catches all that comes from some room round $x$. The places $f(x)$ together are the **image**. Suppose that somebody divides the image into a red part and a blue part. Then give each $x$ the flag of $f(x)$. A small enough room round $x$ lands in the part of one colour, so the rule of the flags is kept, and both colours occur. Then the first space is divided too. So **the image of a connected space is connected**.
+
+On the line this is the **intermediate value theorem**. The connected sets of numbers are the ones without holes, the intervals: as soon as a number between two of its numbers is missing, one can cut the set there. A continuous function on an interval has an image without holes, so it takes each value between any two of its values.
 
 Without "continuous" it is false. There were five cakes on the King's plate. The next time anybody looked there were three, and there had never been four, because the King takes cakes in pairs.
 
@@ -120,15 +124,15 @@ What is it for? You can find out that an equation has a solution without knowing
 
 ![Figure 7. From the four wishes to the thermometer.](figs/07-en.svg)
 
-The King may still give his children the crown and the sceptre. The land stays in one piece, not because the geographers are stupid, and not because there are guards at a border, but because on each road from one part to the other there would be a baker with no country.
+The King may still give his children the crown and the sceptre. The land stays in one piece, and neither better geographers nor three more months would help. On each road from one part to the other there would be a baker with no country.
 
 ::: {.verse}
 **All of One Colour**
 
 | Give each a flag of blue or red,
 |     And let the neighbours see
-| That all around the kitchen, bed
-|     And door the flags agree.
+| That round each cottage, barn and shed
+|     The colours all agree.
 |
 | Then walk as far as roads will run,
 |     Through town and field and dew:
@@ -140,7 +144,7 @@ The King ate the next cake all by itself, to show that he could. If a land canno
 
 ## The mathematical secret
 
-> **Connected.** A separation of a topological space $X$ is a pair of open sets $U,V$ with $U\neq\varnothing$, $V\neq\varnothing$, $U\cap V=\varnothing$ and $U\cup V=X$. The space is connected if it has no separation. A subset is connected if it is connected with the subspace topology.
+> **Connected.** A separation of a topological space $X$ is a pair of open sets $U,V$ with $U\neq\varnothing$, $V\neq\varnothing$, $U\cap V=\varnothing$ and $U\cup V=X$. The space is connected if it has no separation. A subset is connected if it is connected with the subspace topology, in which only the part of each open set that lies in the subset counts.
 >
 > **Three equal tests.** $X$ is connected $\iff$ only $\varnothing$ and $X$ are both open and closed $\iff$ each continuous map $X\to\{0,1\}$ is constant, where $\{0,1\}$ has the discrete topology.
 >

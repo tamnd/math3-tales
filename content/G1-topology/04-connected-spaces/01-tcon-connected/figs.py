@@ -6,10 +6,11 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import COLD, HOT, WARM, halving, water
 
 DASH = '7 5'
+RED = '#9b2f3f'
 KING = ('bernard', dict(coat='#9b2f3f', hair='#e9e6de'))
 
 TEXT = {
-    'en': dict(west='west part', east='east part', b='B', small='a smaller room', key_open='dashed edge: open, the edge does not belong to it', key_closed='solid edge: closed, the edge belongs to it',
+    'en': dict(west='west part', east='east part', b='B', small='a smaller room', key_open='dashed edge: open, the edge does not belong to it', key_line='the new line: to which part does it belong?',
                if_w='If E is west', if_e='If E is east', elder="elder child's door", younger="younger child's door", goes='still west here', sooner='east already here',
                hall='hall', cup='cupboard', c1='Hall and cupboard', c2='Two rooms', c3='Three rooms', one='connected', cut='a separation', no='no separation',
                obs='Observatory', his='House of History', corr='corridor', with_c='With the corridor: one piece', without='Without it: two sets, each open and closed',
@@ -18,17 +19,17 @@ TEXT = {
                titles=['A kingdom with a border from north to south. A baker lives on the border and each room round him has places on both sides', 'A road from the west to the east, and two cases for the place where the first stretch ends',
                        'Three small countries with the bubbles that are their open sets', 'Two houses with a corridor and the same two houses without it', 'Two connected sets with a common point, and a set with a point at its edge',
                        'A curve of the temperature that goes from 20 to 80 degrees and passes 50', 'The steps of the tale'],
-               road=[('Four wishes', 'two open parts'), ('The baker', 'each line fails'), ('The road', 'no place for E'), ('Connected', 'no separation'), ('Flag test', 'one colour only'), ('Kettle', 'no value is skipped')]),
-    'vi': dict(west='phần phía tây', east='phần phía đông', b='B', small='một khoảng nhỏ hơn', key_open='viền đứt: tập mở, không kể đường viền', key_closed='viền liền: tập đóng, kể cả đường viền',
+               road=[('Four wishes', 'two open parts'), ('The baker', 'each line tried'), ('The road', 'no place for E'), ('Connected', 'no separation'), ('Flag test', 'one colour only'), ('Kettle', 'no value is skipped')]),
+    'vi': dict(west='phần phía tây', east='phần phía đông', b='B', small='một vùng nhỏ hơn', key_open='viền đứt: tập mở, không kể đường viền', key_line='vạch mới: thuộc về phần nào?',
                if_w='Nếu E thuộc phía tây', if_e='Nếu E thuộc phía đông', elder='cửa nhà người con lớn', younger='cửa nhà người con nhỏ', goes='chỗ này vẫn là tây', sooner='chỗ này đã là đông',
-               hall='sảnh', cup='tủ', c1='Sảnh và tủ', c2='Hai phòng', c3='Ba phòng', one='liên thông', cut='một cách chia', no='không chia được',
+               hall='sảnh', cup='tủ', c1='Sảnh và tủ', c2='Hai phòng', c3='Ba phòng', one='liên thông', cut='một phép tách', no='không có phép tách',
                obs='Đài thiên văn', his='Nhà lịch sử', corr='hành lang', with_c='Có hành lang: một mảnh', without='Không có: hai tập, tập nào cũng vừa mở vừa đóng',
-               common='Một chỗ chung', edge='Một chỗ ở mép', p='p', a='A', blue='Cờ ở chỗ chung quyết định cho cả hai tập.', pt='Quanh p, khoảng nào cũng có người của A.',
+               common='Một chỗ chung', edge='Một chỗ ở mép', p='p', a='A', blue='Cờ ở chỗ chung quyết định cho cả hai tập.', pt='Quanh p, vùng nào cũng có người của A.',
                time='thời gian', temp='nhiệt độ', deg='°C', below='dưới 50', above='trên 50', here='đúng 50',
-               titles=['Vương quốc có đường biên từ bắc xuống nam. Bác thợ bánh ở ngay trên đường biên, khoảng nào quanh bác cũng có chỗ ở cả hai phía', 'Con đường từ tây sang đông, và hai trường hợp cho chỗ mà chặng đầu kết thúc',
+               titles=['Vương quốc có đường biên từ bắc xuống nam. Bác thợ bánh ở ngay trên đường biên, vùng nào quanh bác cũng có chỗ ở cả hai phía', 'Con đường từ tây sang đông, và hai trường hợp cho chỗ mà chặng đầu kết thúc',
                        'Ba xứ nhỏ cùng những bong bóng là các tập mở', 'Hai ngôi nhà khi có hành lang và khi không có hành lang', 'Hai tập liên thông có một điểm chung, và một tập có một điểm ở mép',
                        'Đường nhiệt độ đi từ 20 lên 80 độ và qua mức 50', 'Các bước của câu chuyện'],
-               road=[('Bốn điều ước', 'hai phần đều mở'), ('Bác thợ bánh', 'vạch nào cũng hỏng'), ('Con đường', 'E không có chỗ'), ('Liên thông', 'không chia được'), ('Phép thử cờ', 'chỉ có một màu'), ('Ấm nước', 'không nhảy cóc')]),
+               road=[('Bốn điều muốn', 'hai phần đều mở'), ('Bác thợ bánh', 'vạch đã thử đều hỏng'), ('Con đường', 'E không có chỗ'), ('Liên thông', 'không chia được'), ('Phép thử cờ', 'chỉ có một màu'), ('Ấm nước', 'không nhảy cóc')]),
 }
 
 
@@ -61,19 +62,19 @@ def border(t, num):
         s.body[-1] = f'<g clip-path="url(#land-{name})">{s.body[-1]}</g>'
     s.poly(land, stroke=INK, width=2.5)
     top, bottom = min(p[1] for p in land if abs(p[0] - 300) < 12), max(p[1] for p in land if abs(p[0] - 300) < 12)
-    s.line(300, top, 300, bottom, INK, 2.5)
+    s.line(300, top, 300, bottom, RED, 4)
     for r in (62, 28):
         s.add(f'<circle cx="300" cy="165" r="{r}" fill="#fff" fill-opacity=".55" stroke="{INK}" stroke-width="2" stroke-dasharray="{DASH}"/>')
-    s.line(300, 103, 300, 227, INK, 2.5)
+    s.line(300, 103, 300, 227, RED, 4)
     s.dot(300, 165, INK, 11, t['b'])
-    s.text(178, 175, t['west'], bold=True)
-    s.text(436, 175, t['east'], bold=True)
+    s.text(168, 175, t['west'], bold=True)
+    s.text(434, 175, t['east'], bold=True)
     s.line(320, 145, 520, 62, GREY, 1.2)
     s.text(526, 60, t['small'], at='start', size=15)
     s.line(90, 325, 140, 325, INK, 2.5, DASH)
     s.text(150, 330, t['key_open'], at='start', size=15)
-    s.line(90, 351, 140, 351, INK, 2.5)
-    s.text(150, 356, t['key_closed'], at='start', size=15)
+    s.line(90, 351, 140, 351, RED, 4)
+    s.text(150, 356, t['key_line'], at='start', size=15)
     king(s, 610, 300, 1.0, -1, 20)
     return s
 
@@ -123,14 +124,14 @@ def countries(t, num):
     s.text(350, 215, t['cut'], size=15)
     s.text(350, 238, '{H} | {C}', size=15, bold=True)
     s.text(580, 28, t['c3'], bold=True)
-    bubble(580, 118, 106, 72, BLUE)
-    bubble(552, 152, 70, 29, BLUE)
-    bubble(520, 152, 24, 21, BLUE)
-    bubble(634, 92, 24, 21, BLUE)
-    s.add(f'<ellipse cx="577" cy="122" rx="92" ry="26" fill="{BLUE}" fill-opacity=".06" stroke="{INK}" stroke-width="1.8" stroke-dasharray="{DASH}" transform="rotate(-28 577 122)"/>')
-    for x, y, name in ((520, 158, '1'), (598, 160, '2'), (634, 98, '3')):
-        s.text(x, y, name, bold=True)
-    s.path('M560 40 Q604 100 664 160', stroke=ORANGE, width=3)
+    bubble(580, 120, 112, 74, BLUE)
+    bubble(548, 120, 66, 50, BLUE)
+    bubble(612, 120, 66, 36, BLUE)
+    bubble(580, 120, 20, 20, BLUE)
+    bubble(643, 120, 20, 20, BLUE)
+    for x, name in ((516, '2'), (580, '1'), (643, '3')):
+        s.text(x, 126, name, bold=True)
+    s.line(618, 40, 618, 200, ORANGE, 3)
     s.text(580, 215, t['cut'], size=15)
     s.text(580, 238, '{1, 2} | {3}', size=15, bold=True)
     return s
