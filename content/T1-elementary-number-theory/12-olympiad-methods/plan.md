@@ -27,7 +27,7 @@ T1, Chapter 12, sections 12.1 to 12.6 and the workshop. This page is for writers
 | 12.4 | A primitive prime divisor of $2^n-1$ is a prime that divides none of the earlier ones. Its order is $n$ | New means larger than all before | The wall of portraits |
 | 12.4 | A guest comes back every $d$ years, and $p\equiv1\pmod n$ in its first year | Guests come as they like | 3 comes every second year |
 | 12.4 | Take the shares of the old years away. What is left has a new face, except when it is only an old guest that came twice | Five years prove the sixth | The empty frame of year 6 |
-| 12.4 | The theorem of Bang and Zsigmondy, with its two kinds of exceptions | There are no exceptions, or there are many | The list in the lid of the clock |
+| 12.4 | The theorem of Bang and Zsigmondy, with its two kinds of exceptions | There are no exceptions, or there are many | The list of exceptions, and the cat in the frame |
 | 12.4 | Use: $2^n-1=3^k$ has only $n=2$, and the primes never end | It is a curiosity | A year without a new face is a rare thing |
 | 12.5 | If an equation holds in whole numbers, it holds on each wheel. If it fails on one wheel, it has no solution | One must try all numbers | 1,732 dice |
 | 12.5 | On the wheel of 7 the cubes are 0, 1 and 6. Two of them never make 3 or 4 | Cubes can stand anywhere | The gap in the lock |
