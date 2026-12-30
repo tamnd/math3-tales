@@ -51,7 +51,7 @@ The unfinished gate takes four numbers. The first column says where $(1,0)$ goes
 ::: {.play #gate-maker}
 ![](figs/play-en.svg)
 
-**Can you make a gate that forgets what you want it to forget?** There are four tasks. Set the four numbers, guess how much the gate forgets, and press one of the three buttons. On paper: write four numbers from −5 to 5 into a square of two rows and two columns, and draw the two columns as arrows that begin at one point. If the arrows lie on different lines, the gate forgets nothing. If they lie on one line, it forgets one direction. If both arrows have no length, it forgets everything.
+**Can you make a gate that forgets what you want it to forget?** There are four tasks. Set the four numbers, guess how much the gate forgets, and press one of the three buttons. The blue arrow on the right is the first column, the orange one is the second, and gold marks what comes out as zero. On paper: write four numbers from −5 to 5 into a square of two rows and two columns, and draw the two columns as arrows that begin at one point. If the arrows lie on different lines, the gate forgets nothing. If they lie on one line, it forgets one direction. If both arrows have no length, it forgets everything.
 :::
 
 The third task has a surprise at the end. If you have no computer at hand, send some arrows twice through the gate with the columns $(2,1)$ and $(-4,-2)$.

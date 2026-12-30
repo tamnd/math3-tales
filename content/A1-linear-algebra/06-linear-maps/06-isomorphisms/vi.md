@@ -22,7 +22,7 @@ Một người chỉ nhìn vé thì làm sao biết các đường cong đang ra
 
 ![Hình 1. Hai lối đi đến tổng. Có thể cộng hai đường cong rồi viết vé, hoặc cộng hai tấm vé rồi mới đi lấy đường cong.](figs/01-vi.svg)
 
-Vậy việc phát vé là một cánh cổng tuyến tính, đi từ không gian các đường cong $a+bx+cx^2$ sang không gian $\mathbb R^3$ gồm các danh sách ba số. Mà đây là một cánh cổng đặc biệt. Không có hai đường cong nào chung một vé, và không có tấm vé nào thiếu đường cong. Một cánh cổng như thế gọi là một **đẳng cấu**, và hai không gian nối với nhau bằng một đẳng cấu thì gọi là **đẳng cấu** với nhau. Kí hiệu là $\cong$. Với các đường cong trên móc và các danh sách ba số, ta viết $\mathcal P_2\cong\mathbb R^3$. Số $2$ chỉ lũy thừa cao nhất của $x$.
+Vậy việc phát vé là một cánh cổng tuyến tính, đi từ không gian các đường cong $a+bx+cx^2$ sang không gian $\mathbb R^3$ gồm các danh sách ba số. Mà đây là một cánh cổng đặc biệt. Không có hai đường cong nào chung một vé, và không có tấm vé nào thiếu đường cong. Một cánh cổng như thế gọi là một **đẳng cấu**, và hai không gian nối với nhau bằng một đẳng cấu thì gọi là **đẳng cấu** với nhau. Ký hiệu là $\cong$. Với các đường cong trên móc và các danh sách ba số, ta viết $\mathcal P_2\cong\mathbb R^3$. Số $2$ chỉ lũy thừa cao nhất của $x$.
 
 ::: {.verse}
 **Phòng giữ áo**
@@ -132,7 +132,7 @@ Khuya rồi mà Alice còn ngồi ở quầy, nghĩ về Làng Mái Đỏ, về 
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Đẳng cấu | Đường cong trên móc, và những tấm vé cộng với nhau y như thế | Làm việc trong thế giới dễ hơn |
 | Đơn ánh | Không có hai đường cong chung một vé | Không mất gì |
@@ -153,7 +153,7 @@ Khuya rồi mà Alice còn ngồi ở quầy, nghĩ về Làng Mái Đỏ, về 
 
 ## Ghi chú lịch sử
 
-**Những tinh thể cùng một dạng.** Eilhard Mitscherlich học tiếng Ba Tư và muốn đi Ba Tư cùng một đoàn sứ của Napoléon. Biến cố năm 1814 làm chuyến đi ấy tan vỡ. Ông bèn học y, vì thầy thuốc được đi lại tự do ở phương Đông, và ở đó môn hóa học đã giữ chân ông. Tại Berlin, ông nhận thấy một số muối phosphat và arsenat kết tinh theo cùng một dạng, dù chứa những nguyên tố khác nhau. Tháng 12 năm 1819, Viện Hàn lâm Berlin được nghe lí thuyết của ông về hiện tượng đồng hình. Trong nhiều thứ tiếng, "đồng hình" và "đẳng cấu" là cùng một từ. Hai chất, một dạng: hai không gian chung một quyển vé cũng là ý ấy.
+**Những tinh thể cùng một dạng.** Eilhard Mitscherlich học tiếng Ba Tư và muốn đi Ba Tư cùng một đoàn sứ của Napoléon. Biến cố năm 1814 làm chuyến đi ấy tan vỡ. Ông bèn học y, vì thầy thuốc được đi lại tự do ở phương Đông, và ở đó môn hóa học đã giữ chân ông. Tại Berlin, ông nhận thấy một số muối phosphat và arsenat kết tinh theo cùng một dạng, dù chứa những nguyên tố khác nhau. Tháng 12 năm 1819, Viện Hàn lâm Berlin được nghe lý thuyết của ông về hiện tượng đồng hình. Trong nhiều thứ tiếng, "đồng hình" và "đẳng cấu" là cùng một từ. Hai chất, một dạng: hai không gian chung một quyển vé cũng là ý ấy.
 
 *Nguồn: mục từ "Mitscherlich, Eilhardt", Bách khoa toàn thư Britannica, bản in lần thứ 11, tập 18, 1911.*
 

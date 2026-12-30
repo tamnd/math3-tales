@@ -124,7 +124,7 @@ Còn cái ô thì sao? Nhìn dấu chấm thì không ai dựng lại được n
 | Câu đầu: cổng nuốt những gì?
 | Hạt nhân giữ hết từ khi chưa vào.
 | Câu sau: cổng trả thứ nào?
-| Ảnh là tất cả, đón chào đằng xa.
+| Hễ ra là ảnh, ghi vào sổ ta.
 | Hai đầu vào, một đầu ra,
 | Hiệu hai đầu ấy thuộc nhà hạt nhân.
 :::

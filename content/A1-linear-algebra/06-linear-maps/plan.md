@@ -31,16 +31,16 @@ The place is a hall behind Edmund's shop. The floor is squared, one step to a sq
 | 6.4 | Column j of the matrix is the image of basis vector j, in coordinates | The numbers go into the rows | Two folded pages and one card |
 | 6.4 | Each linear map between finite-dimensional spaces has a matrix, also the derivative | Matrices are only for arrows | A card for the slope gate |
 | 6.4 | One gate after the other is a product, and the first gate stands on the right | The product goes from left to right | Two gates in a row |
-| 6.5 | A vector stays, and its coordinates change with the basis | A new basis moves the vector | One brass nail, two floors |
+| 6.5 | A vector stays, and its coordinates change with the basis | A new basis moves the vector | One arrow, seen from the wall and from a hammock |
 | 6.5 | The columns of P are the new basis in old coordinates, so P turns new numbers into old ones | P goes from old to new | Oliver holds the dictionary the wrong way round |
 | 6.5 | The matrix in the new basis is P^-1 A P, read from the right | The order does not matter | The road with three steps |
 | 6.5 | Similar matrices are one map in two languages. They share the trace and the rank, but this is not enough | Equal trace and rank are enough | Two plans for one gate, and one pair of false twins |
 | 6.5 | A basis that fits the map makes the matrix short | A basis is a formality | A slanted mirror |
 | 6.6 | An isomorphism is linear, loses nothing and misses nothing, and its way back is linear too | It means "equal" | A cloakroom with coats and tickets |
 | 6.6 | Two finite-dimensional spaces are isomorphic exactly when their dimensions are equal | One must search for a clever map | Rooms of dimension 4 |
-| 6.6 | There are many isomorphisms, and each one comes from a basis | There is one right one | Two cloakroom clerks |
-| 6.6 | A pairing that is not linear does not count | One to one is enough | The cube gate |
-| 6.6 | For a square matrix, seven sentences say the same | They are seven tests | A ring of bells |
+| 6.6 | There are many isomorphisms, and each one comes from a basis | There is one right one | Edmund and another man write the tickets in two orders |
+| 6.6 | A pairing that is not linear does not count | One to one is enough | Oliver cubes the last number of each ticket |
+| 6.6 | For a square matrix, seven sentences say the same | They are seven tests | Seven bells on one rope |
 | 6.7 | Turning, stretching and leaning are linear, and each has a small matrix | A picture is moved point by point with a new rule each time | The village on the screen |
 | 6.7 | Several steps make one matrix, and the order matters | Order is a matter of taste | A turned and stretched tower |
 | 6.7 | A flattened picture does not come back | One can stretch it again | The house that became a line |
@@ -55,11 +55,11 @@ The place is a hall behind Edmund's shop. The floor is squared, one step to a sq
 | 6.1 | Where does a thing go that comes out as nothing? |
 | 6.2 | How much is lost, and can one count it? |
 | 6.3 | How does one write a gate down? |
-| 6.4 | Two people measure one gate and write two different cards. Who is wrong? |
+| 6.4 | Two people draw one gate and bring two different plans. Who is wrong? |
 | 6.5 | Can two whole worlds be one world with two descriptions? |
-| 6.6 | What can one build when one can turn and stretch a whole village with a few numbers? |
+| 6.6 | What can one do with a whole village when one holds the ticket of each corner? |
 | 6.7 | How much larger or smaller does a gate make a field? The workshop asks it again and opens Chapter 7 |
 
 ## The workshop
 
-Three experiments: apples and a pair of scales from the kitchen, a play about the streets of a gate, and a play in which the reader builds a gate that forgets nothing, one direction or everything. Then come ten puzzles, one table and one poem.
+Three experiments: a bag of flour and sugar on the kitchen scales, a pack of cards that leans, and a play in which the reader builds a gate that forgets nothing, one direction or everything. Then come nine puzzles, one table and one poem.

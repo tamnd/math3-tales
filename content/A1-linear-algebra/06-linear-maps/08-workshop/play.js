@@ -20,7 +20,7 @@ Tales.start('gate-maker', (box, lang) => {
     { ask: vi ? 'Làm một cánh cổng quên đúng cái hướng mà mọi thứ đi ra theo.' : 'Make a gate that forgets exactly the direction in which everything comes out.', ok: g => g.lost === 1 && same(g.k, g.i),
       won: g => vi ? `Mọi thứ đi ra theo hướng ${pair(g.i)}, và đó chính là hướng mà cổng quên. Điều bất ngờ: qua cổng này hai lần thì không còn lại gì.` : `Everything comes out in the direction ${pair(g.i)}, and that is the one that the gate forgets. Now the surprise: whoever goes through this gate twice comes out as nothing.` },
     { ask: vi ? 'Làm một cánh cổng quên tất cả.' : 'Make a gate that forgets everything.', ok: g => g.lost === 2,
-      won: () => vi ? 'Chỉ có đúng một cánh cổng như thế: cổng có bốn số 0. Chỉ cần một số khác 0 là đã có một hướng đi qua được.' : 'There is only one such gate, the one with four zeros. A single number that is not 0 lets one direction through.' }
+      won: () => vi ? 'Chỉ có đúng một cánh cổng như thế: cổng có bốn số 0. Chỉ cần một số khác 0 là đã có ít nhất một hướng đi qua được.' : 'There is only one such gate, the one with four zeros. A single number that is not 0 lets at least one direction through.' }
   ];
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': vi ? 'Bên trái là những điểm đi vào cổng, bên phải là những điểm đi ra' : 'On the left the points that go into the gate, on the right the points that come out' });
   const goal = el('p', {}), say = el('p', { class: 'say', 'aria-live': 'polite' });

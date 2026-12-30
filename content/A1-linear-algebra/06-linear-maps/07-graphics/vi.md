@@ -29,7 +29,7 @@ Tấm thẻ của cánh cổng là một ma trận, như ở chỗ ông Edmund: 
 
 $$R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
 
-Vậy góc $(3,4)$ tới $3(0,1)+4(-1,0)=(-4,3)$. Với góc quay $\theta$ bất kì cũng làm như thế. Khi ấy hai cột là $(\cos\theta,\sin\theta)$ và $(-\sin\theta,\cos\theta)$. Lí do là thế này: theo định nghĩa, $\cos\theta$ và $\sin\theta$ chính là số bước sang phải và số bước lên của mũi tên dài $1$ nằm ở góc $\theta$, còn mũi tên thứ hai thì quay thêm một phần tư vòng nữa.
+Vậy góc $(3,4)$ tới $3(0,1)+4(-1,0)=(-4,3)$. Với góc quay $\theta$ bất kỳ cũng làm như thế. Khi ấy hai cột là $(\cos\theta,\sin\theta)$ và $(-\sin\theta,\cos\theta)$. Lý do là thế này: theo định nghĩa, $\cos\theta$ và $\sin\theta$ chính là số bước sang phải và số bước lên của mũi tên dài $1$ nằm ở góc $\theta$, còn mũi tên thứ hai thì quay thêm một phần tư vòng nữa.
 
 Trên bàn phím còn nhiều phím khác. Alice đã thử tất cả với một ngôi nhà nhỏ.
 
@@ -156,14 +156,14 @@ Trong ma trận lớn, $A$ là khối bốn con số, $\mathbf t$ là cột củ
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Chỉ dời các góc | Năm góc tháp, rồi kẻ lại các đoạn thẳng | Dời cả bức hình bằng vài con số |
 | Tích các cổng | Mười tấm thẻ nhân thành một | Nhiều bước mà chỉ tốn công một bước |
 | Không có lối về | Hai góc rơi vào cùng một chấm | Biết việc gì không gỡ lại được |
 | Tọa độ thuần nhất | Ngôi làng trên lá 1 của cỗ bài bị xô nghiêng | Tịnh tiến cũng bằng ma trận |
 | Số thứ ba bằng $0$ | Con gà chỉ gió vẫn chỉ hướng cũ | Phân biệt hướng với vị trí |
-| Quay quanh một chỗ | Đến chỗ cột đèn, quay, rồi trở về | Quay quanh một điểm bất kì |
+| Quay quanh một chỗ | Đến chỗ cột đèn, quay, rồi trở về | Quay quanh một điểm bất kỳ |
 | Phối cảnh | Hai cột đèn sau tấm kính | Vẽ chiều sâu trên màn hình phẳng |
 
 ## Thử nghĩ xem

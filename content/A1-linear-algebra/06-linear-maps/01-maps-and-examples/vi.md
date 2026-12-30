@@ -75,10 +75,10 @@ Theo Oliver thì cả sảnh chỉ có cổng này là tử tế. Mấy cổng k
 
 | Cậu bưng khay trống rỗng,
 | Đi thật khẽ, thật êm.
-| Đẩy Không qua cổng đỏ,
-| Không nhích một bước thêm.
+| Đẩy vào cánh cổng đỏ,
+| Cái Không dịch sang bên.
 |
-| "Không làm gì có cẳng,
+| "Cái Không đâu có cẳng,
 | Sao lại bước đi đâu?
 | Cổng giữ hai điều hẹn
 | Phải để yên từ đầu."
@@ -137,8 +137,8 @@ Vậy là Oliver có câu trả lời. Nếu cổng tuyến tính thì buộc l�
 | Dài ba vẫn đúng là dài gấp ba.
 | Cổng dời một bước, loại ra:
 | Số không mà cũng đi xa khỏi nhà.
-| Cổng cong giữ gốc đó mà,
-| Chổi kia đang thẳng hóa ra cái vòng.
+| Cổng cong giữ gốc thật thà,
+| Nhưng cây chổi thẳng hóa ra cong vòng.
 | Một điều giữ được, chưa xong,
 | Giữ hai điều trọn mới hòng gọi tên.
 :::

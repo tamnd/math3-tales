@@ -117,8 +117,8 @@ Chẳng có cánh cổng nào làm ra của cải từ tay không. Chỉ có m�
 
 | Vào bao nhiêu hướng, ghi xong,
 | Trừ đi số hướng hóa không mất rồi.
-| Số còn lại đúng mười mươi
-| Bằng bao nhiêu hướng tới nơi bên kìa.
+| Bên kia cổng, đếm lại coi:
+| Vừa bằng số ấy, chẳng đòi thêm đâu.
 :::
 
 Ăn xúp xong, ông Edmund nảy ra ý mới. Ông sẽ soạn một cuốn danh mục để muốn biết mũi tên nào qua cổng thành gì thì cứ việc tra. Đến tối ông đã viết hết ba quyển, mà vẫn còn ở những mũi tên dài một bước. Có cách nào chép cả một cánh cổng vào một mẩu giấy nhỏ không?

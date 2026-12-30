@@ -32,7 +32,7 @@ Hãy thử với một câu hỏi thứ hai không giúp được gì. Cái túi
 
 ### Cỗ bài bị xô nghiêng
 
-Đặt một cỗ bài dày lên bàn, lấy bút chì kẻ một đường thẳng đứng trên cạnh cỗ bài. Áp cái thước vào cạnh rồi đẩy cho cỗ bài nghiêng đi. Mỗi lá xê sang phải một đoạn tỉ lệ với độ cao của nó, lá dưới cùng thì nằm yên. Nhìn từ phía trước, đó chính là cổng xô nghiêng, và vạch bút chì vẫn thẳng.
+Đặt một cỗ bài dày lên bàn, lấy bút chì kẻ một đường thẳng đứng trên cạnh cỗ bài. Áp cái thước vào cạnh rồi đẩy cho cỗ bài nghiêng đi. Mỗi lá xê sang phải một đoạn tỷ lệ với độ cao của nó, lá dưới cùng thì nằm yên. Nhìn từ phía trước, đó chính là cổng xô nghiêng, và vạch bút chì vẫn thẳng.
 
 Giờ đẩy thêm một lần nữa, mạnh đúng như lần đầu. Nếu lần đầu có ma trận $\begin{pmatrix}1&\frac12\\0&1\end{pmatrix}$ thì cả hai lần gộp lại là
 
@@ -51,7 +51,7 @@ Cánh cổng làm dở cần bốn con số. Cột thứ nhất cho biết $(1,0
 ::: {.play #gate-maker}
 ![](figs/play-vi.svg)
 
-**Bạn có làm được một cánh cổng chỉ quên những gì bạn muốn nó quên không?** Có bốn nhiệm vụ. Hãy chỉnh bốn con số, đoán xem cổng quên bao nhiêu, rồi bấm một trong ba nút. Chơi trên giấy: viết bốn số từ −5 đến 5 vào một ô vuông có hai hàng, hai cột, rồi vẽ hai cột thành hai mũi tên cùng xuất phát từ một điểm. Nếu hai mũi tên nằm trên hai đường thẳng khác nhau, cổng không quên gì. Nếu chúng nằm trên cùng một đường thẳng, cổng quên một hướng. Nếu cả hai mũi tên đều có độ dài bằng 0, cổng quên tất cả.
+**Bạn có làm được một cánh cổng chỉ quên những gì bạn muốn nó quên không?** Có bốn nhiệm vụ. Hãy chỉnh bốn con số, đoán xem cổng quên bao nhiêu, rồi bấm một trong ba nút. Ở hình bên phải, mũi tên xanh là cột thứ nhất, mũi tên cam là cột thứ hai; màu vàng đánh dấu những gì ra thành số không. Chơi trên giấy: viết bốn số từ −5 đến 5 vào một ô vuông có hai hàng, hai cột, rồi vẽ hai cột thành hai mũi tên cùng xuất phát từ một điểm. Nếu hai mũi tên nằm trên hai đường thẳng khác nhau, cổng không quên gì. Nếu chúng nằm trên cùng một đường thẳng, cổng quên một hướng. Nếu cả hai mũi tên đều có độ dài bằng 0, cổng quên tất cả.
 :::
 
 Làm xong nhiệm vụ thứ ba sẽ gặp một điều bất ngờ. Nếu không có máy tính, hãy cho vài mũi tên đi hai lần qua cánh cổng có hai cột $(2,1)$ và $(-4,-2)$.
@@ -74,7 +74,7 @@ Làm xong nhiệm vụ thứ ba sẽ gặp một điều bất ngờ. Nếu khô
 
 ## Sổ tay của cả chương
 
-| Ý | Nội dung | Chỗ cần cẩn thận |
+| Ý tưởng | Nội dung | Chỗ cần cẩn thận |
 |---|---|---|
 | Ánh xạ tuyến tính | $T(\mathbf u+\mathbf v)=T(\mathbf u)+T(\mathbf v)$ và $T(c\,\mathbf u)=c\,T(\mathbf u)$ | Chỉ có $T(\mathbf 0)=\mathbf 0$ thì chưa đủ |
 | Hạt nhân | Tất cả những gì ra thành $\mathbf 0$ | Hạt nhân nằm ở phía đi vào |

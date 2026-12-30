@@ -66,7 +66,7 @@ Oliver cũng viết hai kết quả vào ngoặc, nhưng viết theo hàng ngang
 
 Với cổng tuyến tính, ta còn có thể làm ngược lại. Hãy nói trước $(1,0)$ phải rơi vào đâu, $(0,1)$ phải rơi vào đâu. Chọn hai chỗ nào cũng được, kể cả hai lần cùng một chỗ. Khi ấy có một cổng tuyến tính làm đúng như thế, và chỉ một mà thôi, vì mọi mũi tên khác đều ghép từ hai mũi tên này nên phải đi theo.
 
-Ông Edmund thích lắm, và nghĩ ngay ra tấm biển treo cửa: *Nhận làm cổng theo yêu cầu. Chỉ cần mang đến hai mũi tên.* Một bà cụ đặt cổng quay một phần tư vòng. Mũi tên $(1,0)$ phải tới $(0,1)$, còn $(0,1)$ phải tới $(-1,0)$. Bà chưa kịp cụp ô thì hai cột đã nằm trên giấy. Có người đặt cho cả hai mũi tên rơi vào cùng một chỗ thì cũng được như ý, và cả mặt phẳng đi ra thành một đường thẳng.
+Ông Edmund thích lắm, và nghĩ ngay ra tấm biển treo cửa: *Nhận làm cổng theo yêu cầu. Chỉ cần mang đến hai mũi tên.* Một bà cụ đặt cổng quay một phần tư vòng. Mũi tên $(1,0)$ phải tới $(0,1)$, còn $(0,1)$ phải tới $(-1,0)$. Bà chưa kịp cụp ô thì hai cột đã nằm trên giấy. Có người đặt cho cả hai mũi tên rơi vào cùng một chỗ thì cũng được như ý, và cả mặt phẳng đi ra thành một đường thẳng, hoặc thành một điểm nếu chỗ ấy chính là số không.
 
 ![Hình 3. Hai đơn đặt hàng. Hai mũi tên cơ sở đi tới chỗ khách muốn, còn tổng (1, 1) của chúng thì không được chọn nữa.](figs/03-vi.svg)
 
@@ -116,9 +116,9 @@ Vậy những mũi tên quan trọng là các mũi tên của một cơ sở, v�
 | Mũi tên thứ nhất tới đâu,
 | Chép thành cột một, đứng đầu trang ghi.
 | Mũi tên thứ hai ra gì,
-| Cột hai chép vậy, kém chi cột đầu.
+| Chép sang cột kế, có chi khó đâu.
 | Mũi tên khác gửi vào sau,
-| Lấy hai cột ấy ghép màu mà ra.
+| Lấy hai cột ấy trộn nhau là ra.
 | Hai cổng nối, nhớ giùm ta:
 | Đổi sau lên trước, dễ mà khác nhau.
 :::
@@ -131,7 +131,7 @@ Thứ Hai, bưu điện đưa đến bản vẽ một cánh cổng ông Edmund �
 >
 > **Cách dùng.** Nếu $\mathbf x$ là cột tọa độ của $\mathbf v$ thì $A\mathbf x$ là cột tọa độ của $T(\mathbf v)$.
 >
-> **Tự do chọn.** Với các vector $\mathbf w_1,\ldots,\mathbf w_n$ bất kì trong $W$, có đúng một ánh xạ tuyến tính $T$ sao cho $T(\mathbf b_j)=\mathbf w_j$ với mọi $j$.
+> **Tự do chọn.** Với các vector $\mathbf w_1,\ldots,\mathbf w_n$ bất kỳ trong $W$, có đúng một ánh xạ tuyến tính $T$ sao cho $T(\mathbf b_j)=\mathbf w_j$ với mọi $j$.
 >
 > **Hai cổng nối nhau.** Nếu $T$ có ma trận $A$ và $S$ có ma trận $B$ thì "qua $T$ trước, qua $S$ sau" có ma trận $BA$. Ở quãng giữa, hai cổng phải dùng chung một cơ sở.
 
@@ -139,7 +139,7 @@ Tọa độ của một vector là những con số cho biết phải lấy mỗ
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Cơ sở quyết định hết | Cuốn sổ dày chỉ còn hai dòng | Biết cả cánh cổng sau vài lần đẩy |
 | Cột thứ $j$ | Chỗ mũi tên thứ $j$ rơi xuống | Ghi lại một cánh cổng |
@@ -160,10 +160,10 @@ Tọa độ của một vector là những con số cho biết phải lấy mỗ
 
 ## Ghi chú lịch sử
 
-**Cái nào làm trước?** Năm 1854, Arthur Cayley viết rằng kí hiệu $xy$ chỉ việc làm liền hai phép, phép $y$ trước, phép $x$ sau, và nói chung $xy$ khác $yx$. Đó đúng là thứ tự của chúng ta, cái làm trước đứng bên phải. Bốn năm sau, ông công bố một công trình trong đó ma trận được cộng và nhân như những đối tượng riêng. Bản thân cái tên thì có trước: bạn ông là James Joseph Sylvester đã dùng từ "ma trận" từ năm 1850.
+**Cái nào làm trước?** Năm 1854, Arthur Cayley viết rằng ký hiệu $xy$ chỉ việc làm liền hai phép, phép $y$ trước, phép $x$ sau, và nói chung $xy$ khác $yx$. Đó đúng là thứ tự của chúng ta, cái làm trước đứng bên phải. Bốn năm sau, ông công bố một công trình trong đó ma trận được cộng và nhân như những đối tượng riêng. Bản thân cái tên thì có trước: bạn ông là James Joseph Sylvester đã dùng từ "ma trận" từ năm 1850.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Arthur Cayley", kho tư liệu lịch sử toán học MacTutor.*
 
-**Một tuần suy nghĩ.** Mùa hè năm 1925, Werner Heisenberg đưa cho Max Born một bài báo có một quy tắc lạ để nhân các bảng số của nguyên tử. Đổi thứ tự thì kết quả cũng đổi. Born không sao dứt ra khỏi quy tắc ấy. Trong bài diễn từ Nobel, ông kể rằng sau một tuần suy nghĩ, ông chợt nhớ đến một lí thuyết đại số đã học ở thầy Rosanes tại Breslau. Quy tắc lạ kia là phép nhân ma trận, cũng chính là phép gộp hai cánh cổng của ông Edmund thành một.
+**Một tuần suy nghĩ.** Mùa hè năm 1925, Werner Heisenberg đưa cho Max Born một bài báo có một quy tắc lạ để nhân các bảng số của nguyên tử. Đổi thứ tự thì kết quả cũng đổi. Born không sao dứt ra khỏi quy tắc ấy. Trong bài diễn từ Nobel, ông kể rằng sau một tuần suy nghĩ, ông chợt nhớ đến một lý thuyết đại số đã học ở thầy Rosanes tại Breslau. Quy tắc lạ kia là phép nhân ma trận, cũng chính là phép gộp hai cánh cổng của ông Edmund thành một.
 
 *Nguồn: M. Born, "Cách giải thích thống kê của cơ học lượng tử", diễn từ Nobel, 11 tháng 12 năm 1954, NobelPrize.org.*

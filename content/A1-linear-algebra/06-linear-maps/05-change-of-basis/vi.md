@@ -90,7 +90,7 @@ Hai ma trận vuông $A$ và $B$ có $B=P^{-1}AP$ được gọi là **đồng d
 | Tổng trên đường chéo | $2+2=4$ | $3+1=4$ | bằng nhau |
 | Hạng | $2$ | $2$ | bằng nhau |
 
-Tổng các số trên đường chéo từ góc trên bên trái xuống góc dưới bên phải gọi là **vết**. Hai ma trận đồng dạng luôn có vết bằng nhau, và hạng cũng bằng nhau. Với hạng thì lí do rất ngắn: hạng đếm số hướng đi ra, mà số hướng ấy là chuyện của cánh cổng, không phải chuyện của tờ giấy. Với vết thì có một quy tắc nhỏ: vết của $XY$ bằng vết của $YX$, vì cả hai cùng là tổng của những tích như nhau. Vậy chữ $P$ ở bên phải có thể đi vòng sang bên trái, gặp $P^{-1}$ ở đó, và hai bên triệt tiêu nhau.
+Tổng các số trên đường chéo từ góc trên bên trái xuống góc dưới bên phải gọi là **vết**. Hai ma trận đồng dạng luôn có vết bằng nhau, và hạng cũng bằng nhau. Với hạng thì lý do rất ngắn: hạng đếm số hướng đi ra, mà số hướng ấy là chuyện của cánh cổng, không phải chuyện của tờ giấy. Với vết thì có một quy tắc nhỏ: vết của $XY$ bằng vết của $YX$, vì cả hai cùng là tổng của những tích như nhau. Vậy chữ $P$ ở bên phải có thể đi vòng sang bên trái, gặp $P^{-1}$ ở đó, và hai bên triệt tiêu nhau.
 
 Ông Edmund định xếp mọi bản vẽ cùng vết, cùng hạng vào một ngăn, coi như một cổng. Alice đặt lên bàn hai bản:
 
@@ -134,7 +134,7 @@ $P^{-1}$ đọc là "$P$ nghịch đảo". Đó là ma trận xóa đi việc m�
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Tọa độ mới | Một mũi tên nhìn từ bên tường và từ trên võng | Phân biệt mũi tên với các con số của nó |
 | $P$ | Hai mũi tên của võng làm hai cột | Đổi số mới ra số cũ |

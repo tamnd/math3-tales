@@ -61,7 +61,7 @@ Edmund looked at the small piece of paper with suspicion. Could it really hold t
 
 For linear gates one can even turn the business round. Say where $(1,0)$ shall land and where $(0,1)$ shall land. You may choose any two places you like, even the same place twice. Then there is one linear gate that does it, and only one, because every other arrow has to follow as a mixture.
 
-This pleased Edmund, who saw a sign for the window: *Gates made to order. Bring two arrows.* An old lady wanted a gate that makes a quarter turn. The arrow $(1,0)$ must go to $(0,1)$, and $(0,1)$ must go to $(-1,0)$. The two columns were on paper before she had closed her umbrella. Whoever orders the same place for both arrows gets what he asked for as well, and the whole plane comes out flat on one line.
+This pleased Edmund, who saw a sign for the window: *Gates made to order. Bring two arrows.* An old lady wanted a gate that makes a quarter turn. The arrow $(1,0)$ must go to $(0,1)$, and $(0,1)$ must go to $(-1,0)$. The two columns were on paper before she had closed her umbrella. Whoever orders the same place for both arrows gets what he asked for as well, and the whole plane comes out flat on one line, or in the single point zero if zero is the place he ordered.
 
 ![Figure 3. Two orders for the window. The two basis arrows go where the customer wants them, and their sum (1, 1) has no choice left.](figs/03-en.svg)
 
