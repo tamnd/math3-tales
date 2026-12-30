@@ -52,7 +52,7 @@ Oliver rút ra một kết luận nghe có lý. Mặt đồng hồ bảy vạch 
 
 Nhưng không phải thế. Câu hỏi về $p$ và $q$ nằm đối diện với câu hỏi về $q$ và $p$ qua đường chéo, như người đứng trước gương. Và phần lớn các ô trong gương có cùng màu với ô thật. Bảng có $91$ cặp số nguyên tố thì ở $63$ cặp, hai câu trả lời giống nhau. Nếu tung đồng xu thì chỉ được chừng $45$ cặp.
 
-Ở $28$ cặp còn lại, hai câu trả lời trái ngược, mà những cặp này cũng không nằm lung tung. Các hàng $5$, $13$, $17$, $29$, $37$ và $41$ không có vòng tròn nào. Tám hàng kia thì có vòng tròn ở đúng những chỗ mà hai trong tám số ấy gặp nhau. Các số $5,13,17,29,37,41$ có gì chung? Đem chia cho bốn thì số nào cũng dư $1$. Còn tám số kia, $3,7,11,19,23,31,43,47$, đều dư $3$.
+Ở $28$ cặp còn lại, hai câu trả lời trái ngược, mà những cặp này cũng không nằm lung tung. Các hàng $5$, $13$, $17$, $29$, $37$ và $41$ không có vòng tròn nào. Tám hàng kia thì có vòng tròn ở đúng những chỗ mà hai trong tám số ấy gặp nhau. Các số $5,13,17,29,37,41$ có gì chung? Đem chia cho $4$ thì số nào cũng dư $1$. Còn tám số kia, $3,7,11,19,23,31,43,47$, đều dư $3$.
 
 | $p$ chia 4 dư | $q$ chia 4 dư | Hai câu trả lời |
 |:---:|:---:|:---|
@@ -61,26 +61,26 @@ Nhưng không phải thế. Câu hỏi về $p$ và $q$ nằm đối diện vớ
 | 3 | 1 | giống nhau |
 | 3 | 3 | trái ngược |
 
-Số bảy chia bốn dư $3$, số mười một cũng dư $3$. Hai người gác đồi đã giận nhau vì đúng một trong $28$ cặp mà bên nào cũng nói thật, vậy mà hai lời vẫn trái nhau.
+Số bảy chia cho $4$ dư $3$, số mười một cũng dư $3$. Hai người gác đồi đã giận nhau vì đúng một trong $28$ cặp mà bên nào cũng nói thật, vậy mà hai lời vẫn trái nhau.
 
-Đến lúc này giáo sư Abel mới cho biết tên. Với hai số nguyên tố lẻ khác nhau $p$ và $q$, hai câu trả lời giống nhau, trừ khi cả hai số chia bốn đều dư $3$, lúc ấy chúng trái ngược. Đó là **luật tương hỗ bậc hai**: "bậc hai" vì nói về bình phương, "tương hỗ" vì bên này hỏi bên kia và bên kia hỏi lại. Viết gọn trong một dòng:
+Đến lúc này giáo sư Abel mới cho biết tên. Với hai số nguyên tố lẻ khác nhau $p$ và $q$, hai câu trả lời giống nhau, trừ khi cả hai số chia cho $4$ đều dư $3$, lúc ấy chúng trái ngược. Đó là **luật tương hỗ bậc hai**: "bậc hai" vì nói về bình phương, "tương hỗ" vì bên này hỏi bên kia và bên kia hỏi lại. Viết gọn trong một dòng:
 
 $$\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}.$$
 
-Vế trái bằng $1$ khi hai câu trả lời giống nhau và bằng $-1$ khi chúng khác nhau. Vế phải chỉ cần biết số mũ chẵn hay lẻ. Bỏ vạch $0$ đi thì $\frac{p-1}2$ là một nửa số vạch còn lại. Khi $p$ chia bốn dư $1$, số vạch còn lại chia hết cho bốn nên một nửa của nó là số chẵn: với $13$ là $6$. Khi $p$ chia bốn dư $3$ thì một nửa ấy là số lẻ: với $11$ là $5$. Mà một tích chỉ lẻ khi cả hai thừa số đều lẻ. Với $7$ và $11$ thì tích là $3\cdot5=15$, và $(-1)^{15}=-1$. Với $5$ và $11$ thì tích là $2\cdot5=10$, và $(-1)^{10}=1$.
+Vế trái bằng $1$ khi hai câu trả lời giống nhau và bằng $-1$ khi chúng khác nhau. Vế phải chỉ cần biết số mũ chẵn hay lẻ. Bỏ vạch $0$ đi thì $\frac{p-1}2$ là một nửa số vạch còn lại. Khi $p$ chia cho $4$ dư $1$, số vạch còn lại chia hết cho bốn nên một nửa của nó là số chẵn: với $13$ là $6$. Khi $p$ chia cho $4$ dư $3$ thì một nửa ấy là số lẻ: với $11$ là $5$. Mà một tích chỉ lẻ khi cả hai thừa số đều lẻ. Với $7$ và $11$ thì tích là $3\cdot5=15$, và $(-1)^{15}=-1$. Với $5$ và $11$ thì tích là $2\cdot5=10$, và $(-1)^{10}=1$.
 
 Oliver đã sẵn sàng tin luật này suốt đời. Giáo sư hỏi cậu còn bỏ sót bao nhiêu số nguyên tố. Oliver đành nhận là gần như tất cả. Truyện sau sẽ bắt đầu đi tìm một lý do đúng cho cả những số ấy. Còn bây giờ, ta hãy xem luật ấy làm được gì đã.
 
 ## Đi xuống cầu thang
 
-Số $5$ có là số chính phương trên mặt $41$ vạch không? Có thể đi thử hai mươi bình phương. Cũng có thể lật ngược câu hỏi: $41$ có là số chính phương trên mặt $5$ vạch không? Số $5$ chia bốn dư $1$ nên hai câu trả lời giống nhau. Trên mặt nhỏ, $41$ dừng ở $1$, tức là $1\cdot1$. Câu trả lời là có, trên cả hai mặt. Quả thật $13\cdot13=169=5+4\cdot41$.
+Số $5$ có là số chính phương trên mặt $41$ vạch không? Có thể đi thử hai mươi bình phương. Cũng có thể lật ngược câu hỏi: $41$ có là số chính phương trên mặt $5$ vạch không? Số $5$ chia cho $4$ dư $1$ nên hai câu trả lời giống nhau. Trên mặt nhỏ, $41$ dừng ở $1$, tức là $1\cdot1$. Câu trả lời là có, trên cả hai mặt. Quả thật $13\cdot13=169=5+4\cdot41$.
 
 Bây giờ hãy hỏi một câu mà đi bộ thì chẳng ai buồn trả lời: $219$ có là số chính phương trên mặt $383$ vạch không?
 
 Số $219=3\cdot73$ không phải số nguyên tố, mà luật chỉ nói về số nguyên tố. Vậy ta hỏi về $3$, hỏi về $73$, rồi nhân hai dấu với nhau. Việc này được phép, như ta đã biết từ Hang Tiếng Vọng ở chương trước, nhưng có một điều lạ: không nhân với không lại là có. Trên mặt bảy vạch, cả $3$ lẫn $5$ đều không phải số chính phương. Tích của chúng là $15$ dừng ở $1$, và $1$ thì phải.
 
-- Với $3$: cả $3$ và $383$ chia bốn đều dư $3$, nên câu trả lời đổi ngược. Trên mặt ba vạch, $383$ dừng ở $2$, trên mặt này đó không phải số chính phương. Ngược với không là có.
-- Với $73$: số này chia bốn dư $1$, nên câu trả lời giữ nguyên. Trên mặt $73$ vạch, $383$ dừng ở $18=2\cdot3\cdot3$. Thừa số $3\cdot3$ là số chính phương trên mọi mặt như thế, nên cho câu trả lời có. Vậy chỉ còn câu hỏi về số $2$.
+- Với $3$: cả $3$ và $383$ chia cho $4$ đều dư $3$, nên câu trả lời đổi ngược. Trên mặt ba vạch, $383$ dừng ở $2$, trên mặt này đó không phải số chính phương. Ngược với không là có.
+- Với $73$: số này chia cho $4$ dư $1$, nên câu trả lời giữ nguyên. Trên mặt $73$ vạch, $383$ dừng ở $18=2\cdot3\cdot3$. Thừa số $3\cdot3$ là số chính phương trên mọi mặt như thế, nên cho câu trả lời có. Vậy chỉ còn câu hỏi về số $2$.
 
 ![Hình 4. Từ 383 đi xuống đến hai câu hỏi nhỏ. Mũi tên có dấu chéo thì đổi ngược câu trả lời.](figs/04-vi.svg)
 
@@ -117,7 +117,7 @@ Số $97$ đứng ở một giờ, vậy $3$ là số chính phương trên mặ
 ::: {.verse}
 **Hai số nguyên tố hỏi nhau**
 
-| Cứ chia bốn mà xem:
+| Cứ chia cho $4$ mà xem:
 | có một bên dư một
 | thì hai lời giống nhau,
 | hỏi bên nào cũng tốt.
@@ -153,7 +153,7 @@ Dấu $a\equiv b\pmod p$, đọc là "$a$ đồng dư với $b$ modulo $p$", ngh
 | $\left(\frac ap\right)$ | Một chữ "có" hoặc "không", bên dưới là mặt đồng hồ | Hỏi "có là số chính phương không" bằng một dấu, không phải phân số |
 | Hai câu hỏi | Hai ngọn đồi gọi nhau | Hiểu vì sao cả hai người đều đúng |
 | Luật của hai ngọn đồi | Cái bảng tự soi gương | Đổi câu hỏi này thành câu hỏi kia |
-| Cả hai chia bốn đều dư 3 | Những vòng tròn trong bảng | Trường hợp duy nhất hai câu trả lời trái nhau |
+| Cả hai chia cho $4$ đều dư 3 | Những vòng tròn trong bảng | Trường hợp duy nhất hai câu trả lời trái nhau |
 | Tách, lật, đi vòng | Cầu thang từ 383 đi xuống | Trả lời mà không cần tìm số nào |
 | Giữ con số, đổi mặt đồng hồ | Chiếc đồng hồ mười hai giờ | Một quy tắc cho mọi số nguyên tố |
 
@@ -164,7 +164,7 @@ Dấu $a\equiv b\pmod p$, đọc là "$a$ đồng dư với $b$ modulo $p$", ngh
 3. Với những số nguyên tố $p$ nào thì $5$ là số chính phương trên mặt $p$ vạch? Vì sao ở đây chỉ cần đồng hồ năm giờ, còn với $3$ phải cần mười hai giờ?
 
 ::: {.answers}
-**Lời giải.** 1. Không. Số $29$ chia bốn dư $1$, nên lật ngược mà câu trả lời giữ nguyên, và ta hỏi về $43$ trên mặt $29$ vạch. Số này dừng ở $14=2\cdot7$. Ở đó $2$ không phải số chính phương vì $29$ chia tám dư $5$, còn $7$ thì phải, vì $6\cdot6=7+29$. Không nhân với có là không. 2. Cả hai số chia bốn đều dư $3$. Trên mặt $23$ vạch, số $47$ dừng ở $1$, và đó là số chính phương. Vậy $23$ không phải số chính phương trên mặt $47$ vạch. 3. Với $p=5$ thì không, vì $5$ dừng ở $0$. Với các số khác: có, nếu $p$ chia năm dư $1$ hoặc $4$. Số $5$ chia bốn dư $1$, nên lật ngược lúc nào câu trả lời cũng giữ nguyên, và $p$ chia bốn dư bao nhiêu không còn quan trọng nữa.
+**Lời giải.** 1. Không. Số $29$ chia cho $4$ dư $1$, nên lật ngược mà câu trả lời giữ nguyên, và ta hỏi về $43$ trên mặt $29$ vạch. Số này dừng ở $14=2\cdot7$. Ở đó $2$ không phải số chính phương vì $29$ chia cho $8$ dư $5$, còn $7$ thì phải, vì $6\cdot6=7+29$. Không nhân với có là không. 2. Cả hai số chia cho $4$ đều dư $3$. Trên mặt $23$ vạch, số $47$ dừng ở $1$, và đó là số chính phương. Vậy $23$ không phải số chính phương trên mặt $47$ vạch. 3. Với $p=5$ thì không, vì $5$ dừng ở $0$. Với các số khác: có, nếu $p$ chia cho $5$ dư $1$ hoặc $4$. Số $5$ chia cho $4$ dư $1$, nên lật ngược lúc nào câu trả lời cũng giữ nguyên, và $p$ chia cho $4$ dư bao nhiêu không còn quan trọng nữa.
 :::
 
 ## Ghi chú lịch sử

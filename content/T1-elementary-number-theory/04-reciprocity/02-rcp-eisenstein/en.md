@@ -141,7 +141,7 @@ Oliver laid her slate on its side. Then he put it straight again and looked out 
 
 > **The floor:** $\lfloor x\rfloor$ is the largest integer that is not greater than $x$.
 >
-> **Gauss's lemma:** let $p$ be an odd prime, $h=\frac{p-1}2$, and let $p$ not divide $a$. If $\mu$ of the numbers $a,2a,\ldots,ha$ leave a remainder greater than $\frac p2$ on division by $p$, then $\left(\frac ap\right)=(-1)^\mu$.
+> **Gauss's lemma:** let $p$ be an odd prime, $h=\frac{p-1}2$, and let $p$ not divide $a$. If $\mu$ of the numbers $a,2a,\ldots,ha$ leave a remainder greater than $\frac p2$ when they are divided by $p$, then $\left(\frac ap\right)=(-1)^\mu$.
 >
 > **Eisenstein's lemma:** if $a$ is also odd, then
 > $$\left(\frac ap\right)=(-1)^T\qquad\text{with}\qquad T=\sum_{k=1}^{h}\Bigl\lfloor\frac{ka}p\Bigr\rfloor.$$

@@ -68,7 +68,7 @@ Bây giờ có thể bỏ hai số $7$ và $11$ đi. Lấy hai số nguyên tố
 - **Hàng cây.** Ở cột $x$, hàng $y$, ta so $qx$ với $py$, như đã so $7x$ với $11y$. Vậy mỗi tiếng của quả chuông thứ nhất ứng với một cây dưới sợi dây căng từ góc ruộng về phía $(p,q)$, mỗi tiếng của quả chuông thứ hai ứng với một cây trên sợi dây. Không cây nào nằm đúng trên dây.
 - **Thửa ruộng.** Cho nên hai số tiếng chuông cộng lại bằng số cây của cả ruộng, là $\frac{p-1}2\cdot\frac{q-1}2$.
 
-Nếu số này chẵn, hai số đếm cùng chẵn hoặc cùng lẻ, và hai câu trả lời giống nhau. Nếu nó lẻ, hai câu trả lời trái nhau. Đó là trọn vẹn luật tương hỗ bậc hai, đúng cho mọi cặp số nguyên tố lẻ khác nhau. Hai hôm trước nó còn là một điều nhìn thấy trong bảng. Hôm nay nó đã được chứng minh.
+Nếu số này chẵn, hai số đếm cùng chẵn hoặc cùng lẻ, và hai câu trả lời giống nhau. Nếu nó lẻ, hai câu trả lời trái nhau. Đó là trọn vẹn luật của hai ngọn đồi, đúng cho mọi cặp số nguyên tố lẻ khác nhau. Hai hôm trước nó còn là một điều nhìn thấy trong bảng. Hôm nay nó đã được chứng minh.
 
 ![Hình 3. Từ tiếng chuông đến luật, qua ba bước.](figs/03-vi.svg)
 
