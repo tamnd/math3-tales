@@ -17,7 +17,7 @@ Giáo sư Abel đánh số cho màu. Đen là $0$, trắng là $1$, các màu x�
 
 Cậu chưa chịu thua. Cậu bảo cứ quét mười màu xám thành mười dải thì mỗi bước nhảy chỉ còn bé tí. Bé thật, nhưng có tới mười một bước.
 
-Thứ khách đòi thì toán học đã có sẵn tên gọi. Một bức tranh là **liên tục** nếu những chỗ gần nhau có sắc độ gần nhau, và có thể nói cho thật chính xác. Bạn hãy chỉ vào một chỗ bất kỳ, rồi cho biết sắc độ được phép đổi bao nhiêu, chẳng hạn $\frac1{100}$. Khi ấy quanh chỗ đó, về mọi phía, phải có một vùng nhỏ mà trong đó sắc độ đổi ít hơn thế. Người học toán gọi vùng ấy là một **lân cận** của chỗ đó. Nó nhỏ xíu cũng được, nhưng phải có. Ở bờ đảo đen trên bản đồ của Oliver thì không có vùng nào như vậy. Bạn vẽ nhỏ đến đâu, sắc độ trong đó vẫn đổi tới $\frac12$.
+Thứ khách đòi thì toán học đã có sẵn tên gọi. Một bức tranh là **liên tục** nếu những chỗ gần nhau có sắc độ gần nhau, và có thể nói cho thật chính xác. Bạn hãy chỉ vào một chỗ bất kỳ, rồi cho biết sắc độ được phép đổi bao nhiêu, chẳng hạn $\frac1{100}$. Khi ấy quanh chỗ đó, về mọi phía, phải có một vùng nhỏ mà trong đó sắc độ đổi ít hơn thế. Người học toán gọi vùng ấy là một **lân cận** của chỗ đó. Vùng ấy nhỏ xíu cũng được, nhưng phải có. Ở bờ đảo đen trên bản đồ của Oliver thì không có vùng nào như vậy. Bạn vẽ nhỏ đến đâu, sắc độ trong đó vẫn đổi tới $\frac12$.
 
 Vậy thứ bác Victor tìm là một hàm, tức một quy tắc gán cho mỗi chỗ $x$ trên bản đồ một số $f(x)$ từ $0$ đến $1$. Hàm phải bằng $0$ trên cả hòn đảo đen, bằng $1$ trên cả hòn đảo trắng, và liên tục ở khắp nơi, kể cả ở hai bờ đảo.
 
@@ -87,7 +87,7 @@ Bây giờ hãy nhìn chỗ hai đảo chạm nhau. Chỗ ấy thuộc đảo tr
 
 ![Hình 5. Bên trái, đảo đen mất bờ và chạm vào đảo trắng. Bên phải, hai tập đóng cứ gần nhau mãi mà không bao giờ chạm.](figs/05-vi.svg)
 
-Một tập chứa tất cả những điểm mà nó đến gần bao nhiêu cũng được thì gọi là tập **đóng**. Tập đóng có đủ bờ của mình. Nếu một chỗ có cả hai khoảng cách đều bằng $0$ thì chỗ ấy thuộc cả hai hòn đảo đóng, mà điều đó không thể xảy ra, vì hai đảo không có điểm chung. Vậy cần đúng hai điều kiện: hai hòn đảo là tập đóng, và chúng không gặp nhau.
+Một tập là **đóng** nếu chỗ nào mà các điểm của tập đến gần bao nhiêu cũng được thì chỗ ấy cũng thuộc tập. Tập đóng có đủ bờ. Nếu một chỗ có cả hai khoảng cách đều bằng $0$ thì chỗ ấy thuộc cả hai hòn đảo đóng, mà điều đó không thể xảy ra, vì hai đảo không có điểm chung. Vậy cần đúng hai điều kiện: hai hòn đảo là tập đóng, và chúng không gặp nhau.
 
 Có cần thêm một eo biển rộng ít nhất chừng nào đó không? Phần bên phải của Hình 5 cho thấy là không. Một con đường thẳng chạy mãi về bên phải, và một bờ biển ở phía trên sà xuống dần: đi được $x$ kilômét thì bờ biển chỉ còn cao hơn con đường $\frac1x$ kilômét. Sau $10$ kilômét, khoảng hở nhiều nhất là $0{,}1$, sau một nghìn kilômét nhiều nhất là $0{,}001$, và không bao giờ khép lại. Con đường màu đen, bờ biển màu trắng, ở giữa thì tổng hai khoảng cách rất nhỏ nhưng không chỗ nào bằng $0$. Bức tranh dốc dần lên, và không cái chân mèo nào phai màu đều đều mà vẽ nổi. Ngón tay phải bước ngắn dần đi, nhưng quanh chỗ nào cũng vẫn còn một vùng nhỏ để bước.
 
@@ -95,7 +95,7 @@ Có cần thêm một eo biển rộng ít nhất chừng nào đó không? Ph�
 
 Cuối buổi, bác Victor làm một việc quen tay của nghề mình. Bác vẽ một đường viền mảnh qua tất cả những chỗ có sắc độ $\frac12$, một đường qua những chỗ $\frac14$, một đường qua những chỗ $\frac34$. Bản đồ thời tiết có những đường như thế cho nhiệt độ, bản đồ leo núi thì có cho độ cao.
 
-Gọi $U_{1/4}$ là tập tất cả những chỗ có sắc độ nhỏ hơn $\frac14$, tức là đậm hơn màu $\frac14$. Đó là hòn đảo đen cùng một vành nước sẫm bao quanh. Quanh mỗi chỗ của $U_{1/4}$ đều có một vùng nhỏ mà ở đó sắc độ vẫn còn nhỏ hơn $\frac14$, vì bức tranh liên tục. Một tập như thế, quanh mỗi chỗ của tập đều có một vùng nhỏ nằm trọn trong tập, gọi là tập **mở**. Trong hình, tập mở có viền nét đứt, vì đường viền không thuộc về tập. Đảo đen nằm trong $U_{1/4}$, tập này nằm trong $U_{1/2}$, và tập ấy lại nằm trong $U_{3/4}$.
+Gọi $U_{1/4}$ là tập tất cả những chỗ có sắc độ nhỏ hơn $\frac14$, tức là đậm hơn màu $\frac14$. Đó là hòn đảo đen cùng một vành nước sẫm bao quanh. Quanh mỗi chỗ của $U_{1/4}$ đều có một vùng nhỏ mà ở đó sắc độ vẫn còn nhỏ hơn $\frac14$, vì bức tranh liên tục. Một tập như thế, quanh mỗi chỗ của tập đều có một vùng nhỏ nằm trọn trong tập, gọi là tập **mở**. Trong hình, tập mở có viền nét đứt, vì mép không thuộc về tập. Đảo đen nằm trong $U_{1/4}$, tập này nằm trong $U_{1/2}$, và tập ấy lại nằm trong $U_{3/4}$.
 
 ![Hình 6. Ba đường viền 1/4, 1/2 và 3/4. Về phía đảo đen của mỗi đường nét đứt, sắc độ ở mọi chỗ đều nhỏ hơn số của đường ấy.](figs/06-vi.svg)
 
@@ -137,7 +137,7 @@ Lần này khách giữ tấm bản đồ lại. Tối đến, giáo sư Abel la
 >
 > liên tục từ $X$ vào $[0,1]$. Hàm bằng $0$ ở đúng các điểm của $A$ và bằng $1$ ở đúng các điểm của $B$. Với mỗi $r$ thỏa mãn $0<r\le1$, tập $U_r=\{x:f(x)<r\}$ là mở và chứa $A$, và nếu $r<s$ thì $\overline{U_r}\subseteq U_s$.
 
-Cách đọc các ký hiệu. $[0,1]$ là tập tất cả các số từ $0$ đến $1$, kể cả hai đầu. $d(x,A)$ là số lớn nhất không vượt quá khoảng cách nào từ $x$ đến một điểm của $A$. Với một hòn đảo đóng trên giấy, đó là độ dài con đường ngắn nhất. Dấu ngoặc nhọn gom tất cả những $x$ thỏa mãn điều kiện viết sau dấu hai chấm. Dấu gạch trên đầu một tập, $\overline{U_r}$, chỉ **bao đóng** của tập ấy: chính tập đó cùng với mọi điểm mà nó đến gần bao nhiêu cũng được. Dấu $\subseteq$ nói rằng tập bên trái nằm trong tập bên phải, hoặc bằng tập ấy. Câu cuối cùng đúng vì các điểm của $\overline{U_r}$ có sắc độ nhiều nhất là $r$, mà $r$ nhỏ hơn $s$. Nếu một trong hai tập là rỗng thì chẳng cần công thức nào: cứ tô tất cả bằng màu của tập kia.
+Cách đọc các ký hiệu. $[0,1]$ là tập tất cả các số từ $0$ đến $1$, kể cả hai đầu. $d(x,A)$ là số lớn nhất không vượt quá khoảng cách nào từ $x$ đến một điểm của $A$. Với một hòn đảo đóng trên giấy, đó là độ dài con đường ngắn nhất. Dấu ngoặc nhọn gom tất cả những $x$ thỏa mãn điều kiện viết sau dấu hai chấm. Dấu gạch trên đầu một tập, $\overline{U_r}$, chỉ **bao đóng** của tập ấy: chính tập đó cùng với mọi chỗ mà các điểm của tập đến gần bao nhiêu cũng được. Dấu $\subseteq$ nói rằng tập bên trái nằm trong tập bên phải, hoặc bằng tập ấy. Câu cuối cùng đúng vì các điểm của $\overline{U_r}$ có sắc độ nhiều nhất là $r$, mà $r$ nhỏ hơn $s$. Nếu một trong hai tập là rỗng thì chẳng cần công thức nào: cứ tô tất cả bằng màu của tập kia.
 
 ## Sổ tay của Alice
 

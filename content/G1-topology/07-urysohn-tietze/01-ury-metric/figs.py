@@ -14,7 +14,7 @@ TEXT = {
                        'A black disc without its shore touches a white one, and a white coast comes down to a black road', 'Three dashed outlines with the numbers 1/4, 1/2 and 3/4 and the four boats', 'Six steps of the tale']),
     'vi': dict(black='đen', white='trắng', shade='sắc độ', way='đường ngón tay đi', edge='chỗ gợn', sea='một màu xám', cm='cm', gap='còn thiếu 1/4', fair='trên biển: không gợn',
                boat='thuyền {}', lost='bờ đã bị bỏ đi', here='Chỗ này sắc độ nào?', road='con đường y = 0, đen', coast='bờ biển y = 1/x, trắng', never='luôn còn khoảng hở', inside='mọi chỗ trong này đậm hơn 1/2',
-               key1='tập đóng: bờ thuộc về đảo', key2='tập mở: đường viền không thuộc về tập',
+               key1='tập đóng: bờ thuộc về đảo', key2='tập mở: mép không thuộc về tập',
                road_=[('Một màu xám', 'hai chỗ gợn'), ('Con mèo', 'đo một đầu, còn chỗ gợn'), ('Hai khoảng cách', 'phần của phía đen'), ('Bước nhỏ', 'sắc độ đổi ít'), ('Đóng, không gặp nhau', 'tổng không bằng 0'), ('Đường viền', 'sắc độ nhỏ hơn r')],
                titles=['Bản đồ có đảo đen và đảo trắng giữa biển xám, và đồ thị có hai bước nhảy', 'Dấu chân mèo phai dần, và đồ thị dừng ở 3/4 rồi nhảy',
                        'Bốn con thuyền với đường nối đến điểm gần nhất trên bờ của hai đảo', 'Vùng biển có đủ màu xám từ đen đến trắng, và đồ thị không có bước nhảy',

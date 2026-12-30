@@ -13,23 +13,23 @@ Hôm qua, màu xám sinh ra từ khoảng cách. Đến cuối buổi, bác Vict
 
 Một nửa của cái gì? Chẳng của thứ gì đo được. Đó là đường đầu tiên nằm giữa đen và trắng, con số chỉ nói có vậy.
 
-Ta cần lại hai từ của hôm qua. Một tập là **mở** nếu quanh chỗ nào của tập cũng có một khoảng nằm trọn trong tập. Một tập là **đóng** nếu tập chứa đủ mọi chỗ mà mình đến gần bao nhiêu cũng được. Những chỗ ở bên trong đường vẽ của bác Victor, không kể chính đường ấy, làm thành một tập mở, ta gọi là $U_{1/2}$. Lấy tập ấy cùng với đường viền thì được **bao đóng** của tập, viết là $\overline{U_{1/2}}$. Đảo đen là tập đóng, vùng đất trắng cũng vậy. Cả tấm bản đồ bỏ vùng đất trắng đi là tập mở, và bác Victor gọi đó là $U_1$, vì số của màu trắng là $1$.
+Ta cần lại hai từ của hôm qua. Một tập là **mở** nếu quanh chỗ nào của tập cũng có một vùng nhỏ nằm trọn trong tập. Một tập là **đóng** nếu chỗ nào mà các điểm của tập đến gần bao nhiêu cũng được thì chỗ ấy cũng thuộc tập. Những chỗ ở bên trong đường vẽ của bác Victor, không kể chính đường ấy, làm thành một tập mở, ta gọi là $U_{1/2}$. Đường viền là mép của tập. Lấy tập ấy cùng với mép thì được **bao đóng** của tập, viết là $\overline{U_{1/2}}$. Đảo đen là tập đóng, vùng đất trắng cũng vậy. Cả tấm bản đồ bỏ vùng đất trắng đi là tập mở. Đó là tất cả những chỗ còn chưa tới màu trắng, mà màu trắng mang số $1$, nên bác Victor gọi tập ấy là $U_1$.
 
-![Hình 1. Tờ phim đầu tiên trên tấm bản đồ mới. Viền liền nét thuộc về tập, viền nét đứt thì không.](figs/01-vi.svg)
+![Hình 1. Tờ phim đầu tiên trên tấm bản đồ mới. Mép vẽ liền nét thuộc về tập, mép vẽ nét đứt thì không.](figs/01-vi.svg)
 
-Vậy đảo đen nằm trong $U_{1/2}$, còn $U_{1/2}$ cùng đường viền của mình nằm trong $U_1$. Hai bên đường viền đều còn chỗ. Còn bao nhiêu thì không ai được hỏi.
+Vậy đảo đen nằm trong $U_{1/2}$, còn $U_{1/2}$ kể cả mép nằm trong $U_1$. Hai bên đường viền đều còn chỗ. Còn bao nhiêu thì không ai được hỏi.
 
 ## Chỗ trống từ đâu mà có
 
 Bác Victor vẽ được vì bác nhìn thấy mặt biển. Alice hỏi, nếu gặp một thế giới không ai nhìn thấy được thì bác làm sao. Ở đó, phải có ai hứa trước rằng sẽ còn chỗ, và lời hứa ấy có tên. Một không gian là **chuẩn tắc** nếu mỗi điểm riêng lẻ là một tập đóng, và nếu hai tập đóng bất kỳ không có điểm chung luôn nằm trong hai tập mở cũng không có điểm chung. Mặt giấy của tấm bản đồ là chuẩn tắc, và không gian nào có khoảng cách cũng vậy. Nhưng lời hứa thì phát biểu được mà không cần đến khoảng cách.
 
-Lời hứa ấy cho đúng cái bước mà bác Victor cần. Lấy một tập đóng $F$ nằm trong một tập mở $W$. Phần nằm ngoài $W$ cũng là tập đóng và không có điểm chung với $F$. Vậy có một tập mở $V$ bao quanh $F$ và một tập mở $O$ bao quanh phần nằm ngoài $W$, mà $V$ và $O$ không có điểm chung. Liệu $V$ cùng đường viền của mình có vươn tới một chỗ nào ngoài $W$ không? Không, vì chỗ ấy nằm trong $O$, và quanh đó có một khoảng không chứa điểm nào của $V$. Thế nên
+Lời hứa ấy cho đúng cái bước mà bác Victor cần. Lấy một tập đóng $F$ nằm trong một tập mở $W$. Quanh mỗi chỗ của $W$ có một vùng nhỏ nằm trọn trong $W$, nên phần nằm ngoài $W$ không đến gần tùy ý một chỗ nào của $W$. Vậy phần nằm ngoài $W$ là tập đóng. Phần ấy cũng không có điểm chung với $F$. Vậy có một tập mở $V$ bao quanh $F$ và một tập mở $O$ bao quanh phần nằm ngoài $W$, mà $V$ và $O$ không có điểm chung. Liệu $V$, kể cả mép, có vươn tới một chỗ nào ngoài $W$ không? Không, vì chỗ ấy nằm trong $O$, và quanh đó có một vùng nhỏ không chứa điểm nào của $V$. Thế nên
 
 $$F\subseteq V\subseteq\overline V\subseteq W.$$
 
-Dấu $\subseteq$ nghĩa là tập bên trái nằm trong tập bên phải. Nói thành lời: giữa một tập đóng và một tập mở bao quanh, lúc nào cũng còn chỗ cho một đường viền nữa, kể cả nét viền.
+Dấu $\subseteq$ nghĩa là tập bên trái nằm trong tập bên phải. Nói thành lời: giữa một tập đóng và một tập mở bao quanh, lúc nào cũng còn chỗ cho một đường viền nữa, tính cả mép. (Nếu $F$ vừa đóng vừa mở thì đường viền mới có thể lại chính là $F$. Nhưng một tập như thế không có mép nào cả.)
 
-![Hình 2. Bước vẽ. Tập đóng F nằm trong tập mở W, và đường viền mới V lọt vào giữa, vì V và O không có điểm chung.](figs/02-vi.svg)
+![Hình 2. Bước vẽ. Tập đóng F nằm trong tập mở W, và đường viền mới V lọt vào giữa, vì V và O không có điểm chung. Đường chấm là mép của O.](figs/02-vi.svg)
 
 ## Chồng phim dày lên
 
@@ -44,26 +44,26 @@ Một đường trên mặt biển tạo ra hai khe, một khe giữa đảo đe
 | 3 | 1/8, 3/8, 5/8, 7/8 | 4 | 8 | 1/8 |
 | 8 | các số lẻ trên 256 | 128 | 256 | 1/256 |
 
-Sau lượt nào, chồng phim cũng tuân theo một luật: nếu $r<s$ thì $\overline{U_r}\subseteq U_s$. Tập mang số nhỏ nằm trong tập mang số lớn, kể cả đường viền.
+Sau lượt nào, chồng phim cũng tuân theo một luật: nếu $r<s$ thì $\overline{U_r}\subseteq U_s$. Tập mang số nhỏ nằm trong tập mang số lớn, kể cả mép.
 
-Oliver không tin mấy chữ "lúc nào cũng". Hai khe, bốn khe, tám khe, tất cả trên một mặt bàn! "Chưa tới lượt thứ mười là hết chỗ," cậu nói, và cược một cái bánh. Cậu còn mang giấy tới, một dải giấy kẻ có $100$ ô vuông từ đầu đen đến đầu trắng, và đường viền chỉ được chạy theo những vạch in sẵn. Bác Victor nhận lời cược, và bác thua. Giữa hai đầu có $99$ vạch in. Sáu lượt cần $63$ đường viền, vẫn vừa. Bảy lượt cần tới $127$.
+Oliver không tin mấy chữ "lúc nào cũng". "Chưa tới lượt thứ mười là hết chỗ," cậu nói, và cược một cái bánh. Cậu mang tới một dải giấy kẻ ô, trên đó đường viền chỉ được chạy theo $99$ vạch in sẵn giữa đầu đen và đầu trắng. Sáu lượt cần $63$ đường viền, vẫn vừa. Bảy lượt cần tới $127$, thế là không đủ vạch.
 
-Bác trả bánh. Nhưng dải giấy có $99$ vạch là một thế giới có vạch cuối cùng, còn mặt biển thì không. Trong một không gian chuẩn tắc, lời hứa vẫn giữ với khe hẹp nhất y như với khe rộng nhất, nên không có lượt nào là lượt cuối.
+Bác Victor trả bánh. Nhưng dải giấy chỉ có chỗ ở các vạch, còn mặt biển thì đâu cũng có chỗ. Trong một không gian chuẩn tắc, lời hứa vẫn giữ với khe hẹp nhất y như với khe rộng nhất, nên không có lượt nào là lượt cuối.
 
 ::: {.verse}
 **Thêm một đường nữa**
 
 | Kẻ vào giữa một đường thôi,
-| Nhìn ra đã thấy hai nơi còn chờ.
-| Kẻ hai, còn bốn, ai ngờ,
-| Kẻ thêm bốn nữa, lại chờ tám nơi.
-| Việc này kẻ mãi không ngơi,
-| Mà từng bậc nhỏ dần rồi cũng tan.
+| Một khe đã hóa ra đôi, lạ đời.
+| Hai khe, kẻ tiếp cho tôi,
+| Thành ra bốn chỗ, kẻ rồi tám khe.
+| Việc này chẳng hết, ai dè,
+| Nhưng khe cứ hẹp, màu nhòe vào nhau.
 :::
 
 ## Từ đường viền đến màu
 
-Sau ba lượt, bác Victor tô thử một bản. Mỗi chỗ nhận số nhỏ nhất trong các đường viền ôm lấy mình, còn chỗ nào không đường viền nào ôm thì nhận số $1$. Được tám màu xám, và giữa hai màu cạnh nhau, chỗ gợn cao $\frac18$. Ngay hòn đảo cũng mới là $\frac18$, còn hơi nhạt. Sau năm lượt có $32$ màu xám, và hòn đảo đã xuống $\frac1{32}$. Sau tám lượt, hai màu cạnh nhau chỉ hơn kém $\frac1{256}$. Nhiều bức ảnh trên màn hình được lưu với đúng $256$ màu xám từ đen đến trắng, và ít con mắt nào tìm ra chỗ gợn giữa hai màu cạnh nhau.
+Sau ba lượt, bác Victor tô thử một bản. Mỗi chỗ nhận số nhỏ nhất trong các đường viền ôm lấy chỗ ấy, còn chỗ nào nằm ngoài mọi đường viền thì nhận số $1$. Được tám màu xám, tính cả trắng, và giữa hai màu cạnh nhau, chỗ gợn cao $\frac18$. Ngay hòn đảo cũng mới là $\frac18$, còn hơi nhạt. Sau năm lượt có $32$ màu xám, và hòn đảo đã xuống $\frac1{32}$. Sau tám lượt, hai màu cạnh nhau chỉ hơn kém $\frac1{256}$. Nhiều bức ảnh trên màn hình được lưu với đúng $256$ màu xám từ đen đến trắng, và ở đó khó mà thấy chỗ gợn giữa hai màu cạnh nhau.
 
 ![Hình 4. Cũng tấm bản đồ ấy, tô sau 1, 2, 3 và 5 lượt.](figs/04-vi.svg)
 
@@ -77,21 +77,21 @@ Ngón tay của khách tinh hơn con mắt. Muốn chiều ngón tay ấy thì p
 | 4 | 5/16 | không | 5/16 và 3/8 |
 | 5 | 11/32 | có | 5/16 và 11/32 |
 
-Qua mỗi lượt, đoạn vừa rồi chỉ còn lại một nửa. Giả sử các câu trả lời cứ thế mãi, có rồi không, có rồi không. Khi ấy có đúng một số nằm trong tất cả các đoạn, là số $\frac13$. Không tờ phim nào mang số ấy, vì mẫu của các số trên phim là $2$, $4$, $8$, $16$ và cứ thế nhân đôi, mà không số nào trong đó là bội của $3$. Con bọ rùa không cần một tờ phim riêng. Mọi đường viền mang số lớn hơn đều ôm lấy bọ rùa, mọi đường viền mang số nhỏ hơn đều để bọ rùa ở ngoài, và giữa hai loại ấy chỉ còn chỗ cho đúng một số. Số đó là **sắc độ** $f(x)$ của chỗ $x$.
+Qua mỗi lượt, đoạn vừa rồi chỉ còn lại một nửa. Giả sử các câu trả lời cứ thế mãi, có rồi không, có rồi không. Khi ấy có đúng một số nằm trong tất cả các đoạn, là số $\frac13$. Không tờ phim nào mang số ấy. Mẫu của các số trên phim là $2$, $4$, $8$, $16$ và cứ thế nhân đôi. Nếu $\frac13$ bằng $\frac k{16}$ thì $16$ phải bằng ba lần $k$, mà không số nào trong dãy ấy là ba lần một số nguyên. Con bọ rùa không cần một tờ phim riêng. Mọi đường viền mang số lớn hơn đều ôm lấy bọ rùa, mọi đường viền mang số nhỏ hơn đều để bọ rùa ở ngoài, và giữa hai loại ấy chỉ còn chỗ cho đúng một số. Số đó là **sắc độ** $f(x)$ của chỗ $x$.
 
 ![Hình 5. Mỗi câu trả lời giữ lại một nửa đoạn. Số 1/3 ở lại trong mọi đoạn.](figs/05-vi.svg)
 
-Trên đảo đen, đường viền nào cũng ôm mọi chỗ, xuống đến những số nhỏ nhất, nên sắc độ là $0$. Còn một chỗ trên vùng đất trắng không nằm trong đường viền nào, nên sắc độ là $1$.
+Trên đảo đen, đường viền nào cũng ôm mọi chỗ, xuống đến những số nhỏ nhất, nên sắc độ là $0$. Còn trên đất trắng thì chỗ nào cũng nằm ngoài mọi đường viền, nên sắc độ là $1$.
 
 ## Không còn chỗ gợn nào
 
-Giờ đến lượt ngón tay. Ngón tay đặt cạnh con bọ rùa, và khách cho phép sắc độ đổi $\frac18$. Ta cần một khoảng quanh bọ rùa mà trong đó sắc độ không đổi quá chừng ấy. Bọ rùa ở trong $U_{3/8}$. Bọ rùa không ở trong $\overline{U_{1/4}}$, vì tập này, kể cả đường viền, nằm trong $U_{5/16}$, mà bọ rùa ở ngoài $U_{5/16}$. Điều nào cũng chừa ra một khoảng quanh bọ rùa, vì tập thứ nhất mở và tập thứ hai đóng. Trong phần chung của hai khoảng, chỗ nào cũng ở bên trong đường viền $\frac38$ và bên ngoài đường viền $\frac14$. Vậy mọi sắc độ ở đó đều từ $\frac14$ đến $\frac38$, hơn kém nhau nhiều nhất $\frac18$.
+Giờ đến lượt ngón tay. Ngón tay đặt cạnh con bọ rùa, và khách cho phép sắc độ đổi $\frac18$. Ta cần một vùng nhỏ quanh bọ rùa mà trong đó sắc độ không đổi quá chừng ấy. Bọ rùa ở trong $U_{3/8}$, mà tập này mở, nên ở phía ấy có một vùng nhỏ. Giờ xét phía kia. Con vật ở ngoài $U_{5/16}$, còn $U_{1/4}$, kể cả mép, nằm trong $U_{5/16}$. Vậy nó cũng không đậu trên mép ấy, tức là nó ở ngoài tập đóng $\overline{U_{1/4}}$. Phần nằm ngoài một tập đóng là mở, nên ở phía này cũng có một vùng nhỏ. Trong phần chung của hai vùng, chỗ nào cũng ở bên trong đường viền $\frac38$ và bên ngoài đường viền $\frac14$. Vậy mọi sắc độ ở đó đều từ $\frac14$ đến $\frac38$, hơn kém nhau nhiều nhất $\frac18$.
 
 ![Hình 6. Con bọ rùa có chỗ trống giữa hai đường viền 1/4 và 3/8. Mọi sắc độ trong vòng tròn nhỏ đều từ 1/4 đến 3/8.](figs/06-vi.svg)
 
-Nếu khách chỉ cho phép $\frac1{1000}$ thì lấy hai đường viền ở một lượt sau, và cách nói vẫn thế. Vậy bức tranh **liên tục**: quanh mỗi chỗ đều có một khoảng đáp ứng được đòi hỏi, dù đòi hỏi khắt khe đến đâu. Mà chẳng ai phải đo gì cả.
+Nếu khách chỉ cho phép $\frac1{1000}$ thì lấy hai đường viền ở một lượt sau, và cách nói vẫn thế. Vậy bức tranh **liên tục**: quanh mỗi chỗ đều có một vùng nhỏ đáp ứng được đòi hỏi, dù đòi hỏi khắt khe đến đâu. Mà chẳng ai phải đo gì cả.
 
-Luật về nét viền mới là thứ gánh việc nặng. Thử tưởng tượng có người lười, vẽ mấy đường viền chồng lên nhau, để $\frac14$, $\frac12$ và $\frac34$ dùng chung một đoạn nét. Các tập vẫn nằm trong nhau đấy. Nhưng ngón tay nào băng qua đoạn chung ấy sẽ nhảy từ một sắc độ nhiều nhất là $\frac14$ lên một sắc độ ít nhất là $\frac34$.
+Điều quyết định ở đây chính là luật về mép. Thử tưởng tượng có người lười, vẽ mấy đường viền chồng lên nhau, để $\frac14$, $\frac12$ và $\frac34$ dùng chung một đoạn nét. Các tập vẫn nằm trong nhau đấy. Nhưng ngón tay nào băng qua đoạn chung ấy sẽ nhảy từ một sắc độ nhiều nhất là $\frac14$ lên một sắc độ ít nhất là $\frac34$.
 
 ![Hình 7. Ba đường viền dùng chung một đoạn nét. Đi theo mũi tên, đến đó sắc độ nhảy vọt.](figs/07-vi.svg)
 
@@ -107,13 +107,13 @@ Thế thì có phải lúc nào cũng còn chỗ không? Giáo sư Abel lấy tr
 | {Ben, Cora} | không | có | có |
 | cả ba nhà | có | có | có |
 
-Một tập là đóng nếu phần nằm ngoài tập ấy là mở. Tập {Ann} đóng, vì {Ben, Cora} có trong danh sách, và {Cora} cũng đóng vì lẽ tương tự. Hai tập ấy không có điểm chung. Bây giờ thử tô nhà Ann màu đen, nhà Cora màu trắng. Tập mở nào chứa Ann cũng chứa Ben, nên trong khoảng nào quanh Ann cũng có Ben. Sắc độ của Ben chỉ được khác sắc độ của Ann ít hơn mọi đòi hỏi, tức là không được khác chút nào. Cũng vì lẽ ấy, Ben có cùng sắc độ với Cora. Trên con phố này, bức tranh nào không có chỗ gợn thì chỉ có một màu.
+Một tập là đóng nếu phần nằm ngoài tập ấy là mở. Tập {Ben} không đóng, vì {Ann, Cora} không có trong danh sách, nên chỉ riêng điều ấy con phố đã không chuẩn tắc. Nửa sau của lời hứa cũng hỏng. {Ann} đóng, vì {Ben, Cora} có trong danh sách, và {Cora} cũng đóng vì lẽ tương tự. Hai tập ấy không có điểm chung. Nhưng tập mở nào chứa Ann cũng chứa Ben, và tập mở nào chứa Cora cũng thế. Bây giờ thử tô nhà Ann màu đen, nhà Cora màu trắng. Trong vùng nào quanh Ann cũng có Ben. Đòi sai lệch nhỏ đến đâu Ben cũng phải theo, nên Ben và Ann phải cùng một sắc độ. Cũng vì lẽ ấy, Ben có cùng sắc độ với Cora. Trên con phố này, bức tranh nào không có chỗ gợn thì chỉ có một màu.
 
 ![Hình 8. Các tập mở khác rỗng của con phố. Tập nào cũng chứa Ben.](figs/08-vi.svg)
 
 Vậy không thể bỏ lời hứa của không gian chuẩn tắc, mà đòi như vậy cũng không phải là đòi quá. Nếu có một bức tranh không gợn, bằng $0$ trên $A$ và bằng $1$ trên $B$, thì những chỗ có sắc độ nhỏ hơn $\frac12$ và những chỗ có sắc độ lớn hơn $\frac12$ là hai tập mở không có điểm chung, một tập bao quanh $A$, một tập bao quanh $B$. Đường viền cho ra bức tranh, và bức tranh trả lại đường viền.
 
-Đó là **bổ đề Urysohn**. Bổ đề là một kết quả giúp việc, dùng trên đường đi tới một điều khác, nhưng bổ đề này làm ra những con số trong một thế giới vốn không có số nào. Bổ đề khởi đầu chỉ với các tập mở và kết thúc bằng một hàm nhận giá trị từ $0$ đến $1$. Những bức tranh tiếp theo của bác Victor đều bắt đầu từ đó. Đường viền cũng không nhất thiết phải giống nét bác vẽ. Alice vẽ những đường cong khác và được một vùng biển khác, cũng mượt không kém.
+Đó là **bổ đề Urysohn**. Bổ đề là một kết quả giúp việc, dùng trên đường đi tới một điều khác, nhưng bổ đề này làm ra những con số trong một thế giới vốn không có số nào. Những bức tranh tiếp theo của bác Victor đều bắt đầu từ đó. Đường viền cũng không nhất thiết phải giống nét bác vẽ. Alice vẽ những đường cong khác và được một vùng biển khác, cũng mượt không kém.
 
 ## Con đường đã đi
 
@@ -122,12 +122,12 @@ Vậy không thể bỏ lời hứa của không gian chuẩn tắc, mà đòi n
 ::: {.verse}
 **Bọ rùa một phần ba**
 
-| Không ai hỏi chuyện xa gần,
-| Chỉ xem trong với ngoài phân rõ ràng.
-| Phim trong chồng lớp thẳng hàng,
+| Xa gần chẳng hỏi làm chi,
+| Trong, ngoài cứ hỏi rồi ghi rõ ràng.
+| Từng tờ chồng lớp thẳng hàng,
 | Bọ rùa đậu chốn chẳng mang số nào.
 | Tờ ôm, tờ bỏ, ghép vào,
-| Một phần ba hiện, lẽ nào còn sai.
+| Một phần ba hiện, tài sao là tài!
 :::
 
 Trời gần tối, giáo sư Abel đặt chìa khóa lên bàn. Chẳng ai cầm. Bác Victor đang nhìn vào góc nhà sau lò sưởi, nơi có một khung tranh lớn úp mặt vào tường. Bác xoay khung tranh lại, có vẻ không vui lắm. Đó là một bức tranh núi. Thung lũng đã vẽ xong, tuyết trên đỉnh đã vẽ xong, còn ở giữa thì trống trơn. Với mấy tấm bản đồ, bác chỉ cần đen và trắng. Ở đây, những phần đã xong lại có đủ mọi sắc độ. Một bức tranh người ta đã vẽ dở thì có vẽ tiếp cho trọn được không?
@@ -150,7 +150,7 @@ Cách đọc các ký hiệu. $f:X\to[0,1]$ nói rằng $f$ gán cho mỗi đi�
 |---|---|---|
 | Không gian chuẩn tắc | Còn chỗ cho một đường viền nữa | Bước $F\subseteq V\subseteq\overline V\subseteq W$ |
 | Chia đôi rồi lại chia đôi | Một đường tạo ra hai khe | Mỗi số $\frac k{2^n}$ có một đường viền |
-| $\overline{U_r}\subseteq U_s$ khi $r<s$ | Không hai đường viền nào chung một đoạn nét | Sắc độ không nhảy |
+| $\overline{U_r}\subseteq U_s$ khi $r<s$ | Không có hai đường viền nào chung nét | Sắc độ không nhảy |
 | $f(x)=\inf\{r:x\in U_r\}$ | Con bọ rùa không có tờ phim riêng | Mỗi chỗ có một sắc độ |
 | Ba ngôi nhà | Ben có mặt trong mọi tập mở khác rỗng | Không chuẩn tắc thì có khi chỉ còn một màu |
 
@@ -170,6 +170,6 @@ Cách đọc các ký hiệu. $f:X\to[0,1]$ nói rằng $f$ gán cho mỗi đi�
 
 ## Ghi chú lịch sử
 
-**Ba năm làm tô pô.** Pavel Urysohn sinh ở Odessa năm 1898. Mùa hè năm 1921, ông bắt đầu làm những câu hỏi tô pô mà Egorov, một giáo sư ở Moskva, đặt ra cho ông. Năm 1924, ông cùng người bạn Pavel Aleksandrov đi thăm Hilbert, Hausdorff và Brouwer, rồi hai người thuê một ngôi nhà nhỏ bên bờ biển Brittany. Ngày 17 tháng 8, họ ra bơi khi biển động, và Urysohn chết đuối. Ông mới hai mươi sáu tuổi, và chỉ có ba năm làm tô pô. Brouwer và Aleksandrov trông nom những bản thảo ông để lại. Bổ đề với những đường viền mang tên ông.
+**Ba năm làm tô pô.** Pavel Urysohn sinh ở Odessa năm 1898. Mùa hè năm 1921, ông bắt tay vào những bài toán tô pô mà Egorov, một giáo sư ở Moskva, giao cho. Năm 1924, ông cùng người bạn Pavel Aleksandrov đi thăm Hilbert, Hausdorff và Brouwer, rồi hai người thuê một ngôi nhà nhỏ bên bờ biển Brittany. Ngày 17 tháng 8, họ ra bơi khi biển động, và Urysohn chết đuối. Ông mới hai mươi sáu tuổi, và chỉ có ba năm làm tô pô. Brouwer và Aleksandrov trông nom những bản thảo ông để lại. Bổ đề với những đường viền mang tên ông.
 
 *Nguồn: J J O'Connor và E F Robertson, Pavel Samuilovich Urysohn, MacTutor History of Mathematics Archive, Đại học St Andrews, mathshistory.st-andrews.ac.uk.*

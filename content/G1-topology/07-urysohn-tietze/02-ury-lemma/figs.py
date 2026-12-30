@@ -4,14 +4,14 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import ASK, HOUSES, LADY, OPEN, H, W, coast, curve, line, shore
 
 TEXT = {
-    'en': dict(black='black', white='white', solid=['solid edge: closed,', 'the edge belongs to the set'], dash=['dashed edge: open,', 'the edge does not belong', 'to the set'], out='open, round everything outside W', rounds=['before the first round: the gap', 'after round 1', 'after round 2', 'after round 3'],
+    'en': dict(black='black', white='white', solid=['solid edge: closed,', 'the edge belongs to the set'], rim='edge of O', away='outside', dash=['dashed edge: open,', 'the edge does not belong', 'to the set'], out='open, round everything outside W', rounds=['before the first round: the gap', 'after round 1', 'after round 2', 'after round 3'],
                paints=['round 1: 2 greys', 'round 2: 4 greys', 'round 3: 8 greys', 'round 5: 32 greys'], round='round {}', yes='yes', no='no', lady='the ladybird', room='room',
                shared='the three outlines meet at the arrow', shade='shade', leap='leap', along='along the arrow', houses=HOUSES, everyone='all',
                road_=[('One outline', 'only inside and outside'), ('Normal', 'the promise of room'), ('Halve the gaps', '1/2, then 1/4 and 3/4'), ('The shade', 'the ladybird has 1/3'), ('No edge', 'closures lie inside'), ('Three houses', 'no room, one grey')],
                titles=['A black island in a sea with white land round it, and one dashed outline with the number one half', 'A closed set in an open set, with a new outline between them', 'Four maps with one, two, four and eight outlines',
                        'Four maps with two, four, eight and thirty-two greys', 'Six intervals, each half as long as the one before, round the number one third', 'A ladybird in a small circle between the outlines 1/4 and 3/8',
                        'Three outlines that share a piece of edge, and a graph with a leap', 'Three houses with four loops, and the house of Ben is in each loop', 'Six steps of the tale']),
-    'vi': dict(black='đen', white='trắng', solid=['viền liền: tập đóng,', 'viền thuộc về tập'], dash=['viền đứt: tập mở,', 'viền không thuộc về tập'], out='tập mở, bao quanh phần ngoài W', rounds=['trước lượt 1: một khe', 'sau lượt 1', 'sau lượt 2', 'sau lượt 3'],
+    'vi': dict(black='đen', white='trắng', solid=['mép liền nét: tập đóng,', 'mép thuộc về tập'], rim='mép của O', away='ở ngoài', dash=['mép nét đứt: tập mở,', 'mép không thuộc về tập'], out='tập mở, bao quanh phần ngoài W', rounds=['trước lượt 1: một khe', 'sau lượt 1', 'sau lượt 2', 'sau lượt 3'],
                paints=['lượt 1: 2 màu', 'lượt 2: 4 màu', 'lượt 3: 8 màu', 'lượt 5: 32 màu'], round='lượt {}', yes='có', no='không', lady='con bọ rùa', room='khoảng trống',
                shared='ba đường viền nhập làm một ở chỗ mũi tên', shade='sắc độ', leap='nhảy', along='dọc theo mũi tên', houses=('Ann', 'Ben', 'Cora'), everyone='cả ba nhà',
                road_=[('Một đường viền', 'chỉ có trong và ngoài'), ('Chuẩn tắc', 'lời hứa còn chỗ'), ('Chia đôi các khe', '1/2, rồi 1/4 và 3/4'), ('Sắc độ', 'bọ rùa có 1/3'), ('Không gợn', 'bao đóng nằm bên trong'), ('Ba ngôi nhà', 'hết chỗ, một màu')],
@@ -98,7 +98,7 @@ def blob(cx, cy, rx, ry, wave, n=120):
 
 
 def step(t, num):
-    s = Sheet(700, 320)
+    s = Sheet(700, 350)
     s.rect(20, 14, 660, 292, '#efe6d6', INK, 1.5)
     whole = 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in blob(350, 160, 246, 122, .05))
     s.path(whole + ' Z', WET)
@@ -111,15 +111,17 @@ def step(t, num):
     s.poly(inner, stroke=INK, width=3)
     s.text(350, 167, 'F', size=22, italic=True, bold=True)
     s.text(474, 167, 'V', size=22, italic=True, bold=True)
-    s.text(577, 167, 'W', size=22, italic=True, bold=True)
+    s.text(536, 167, 'W', size=22, italic=True, bold=True)
     s.text(640, 167, 'O', size=22, italic=True, bold=True)
-    s.text(34, 292, 'O: ' + t['out'], at='start', size=15)
+    s.text(24, 334, 'O: ' + t['out'], at='start', size=15)
+    s.line(500, 329, 545, 329, GREY, 3, '3 5')
+    s.text(553, 334, t['rim'], at='start', size=15)
     return s
 
 
 def grows(t, num):
     s = Sheet(700, 540)
-    spots = {(1, 1): 262, (2, 1): 285, (2, 3): 262, (3, 1): 285, (3, 3): 82, (3, 5): 192, (3, 7): 330}
+    spots = {(1, 1): 262, (2, 1): 172, (2, 3): 262, (3, 1): 172, (3, 3): 12, (3, 5): 192, (3, 7): 330}
     for n in range(4):
         x0, y0 = 14 + 342 * (n % 2), 10 + 266 * (n // 2)
         m = Map(s, x0, y0, 16.5)
@@ -142,6 +144,8 @@ def paints(t, num):
         s.rect(x0, y0, W * m.u, H * m.u, PAPER)
         for k in range(2 ** n - 1, 0, -1):
             m.ring(k / 2 ** n, grey(k / 2 ** n))
+        for r in (0, 1):  # the two shores
+            m.ring(r, stroke=INK if r or n == 1 else GREY, width=1.6)
         m.frame()
         s.text(x0 + 165, y0 + 250, t['paints'][i], size=15)
     return s
@@ -179,6 +183,7 @@ def window(t, num):
     def bend(x, y):
         return x + 26 * sin(y / 62) + 9 * sin(y / 23)
     ys = [12 + 306 * k / 90 for k in range(91)]
+    s.poly([(bend(510, y), y) for y in ys] + [(686, 318), (686, 12)], fill='#f3e6d2')
     lines = {'1/4': 200, '5/16': 300, '3/8': 510}
     s.poly([(bend(200, y), y) for y in ys] + [(bend(510, y), y) for y in reversed(ys)], fill='#fff')
     for name, x in lines.items():
@@ -191,6 +196,9 @@ def window(t, num):
     x, y = 90, 60
     s.text(x, y, 'U', size=20, italic=True, at='end')
     s.text(x + 1, y + 6, '1/4', size=14, at='start')
+    s.text(598, 60, t['away'], size=15, at='middle')
+    s.text(596, 86, 'U', size=20, italic=True, at='end')
+    s.text(597, 92, '3/8', size=14, at='start')
     s.rect(14, 12, 672, 306, 'none', INK, 1.5)
     return s
 

@@ -81,6 +81,7 @@ if __name__ == '__main__':
     assert [r[:2] for r in ASK[:5]] == [(F(1, 2), True), (F(1, 4), False), (F(3, 8), True), (F(5, 16), False), (F(11, 32), True)]
     assert [r[2:] for r in ASK[:5]] == [(0, F(1, 2)), (F(1, 4), F(1, 2)), (F(1, 4), F(3, 8)), (F(5, 16), F(3, 8)), (F(5, 16), F(11, 32))]
     assert all(r[2] < LADY < r[3] and r[3] - r[2] == F(1, 2 ** (i + 1)) for i, r in enumerate(ASK))
+    assert frozenset({'Ann', 'Cora'}) not in OPEN
     assert all(3 * k != 2 ** n for n in range(40) for k in (2 ** n // 3, 2 ** n // 3 + 1))  # no outline has the number 1/3
     # the window round the ladybird: 1/4 < 5/16 < 1/3 < 3/8, and it is 1/8 wide
     assert F(1, 4) < F(5, 16) < LADY < F(3, 8) and F(3, 8) - F(1, 4) == F(1, 8)
