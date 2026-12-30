@@ -3,7 +3,7 @@ title: Mỗi ngôi nhà một danh sách màu xám
 form: 2
 ---
 
-Trả lại người gửi cũng không được, vì phong bì chẳng ghi ai gửi. Ông Edmund đặt lá thư lên bàn bác Victor rồi lau trán. Leo một trăm linh bốn bậc thang, và làm trưởng bưu cục ba mươi năm ông chưa gặp chuyện nào như thế. Ba ô vuông tô màu: đen, xám vừa, trắng. Ngoài ra không một chữ.
+Trả lại người gửi cũng không được, vì phong bì chẳng ghi ai gửi. Ông Edmund đặt lá thư lên bàn bác Victor rồi lau trán. Một trăm linh bốn bậc thang! Mà làm trưởng bưu cục ba mươi năm, ông chưa gặp chuyện nào như thế. Ba ô vuông tô màu: đen, xám vừa, trắng. Ngoài ra không một chữ.
 
 Giáo sư Abel ngắm lá thư, có vẻ rất thích thú. Ông nói ở Topolia có hai bức tranh vẽ đường Ven Hồ, cả hai đều của bác Victor, và cả hai đang treo ở bưu cục. Có lẽ nên bắt đầu từ đó.
 
@@ -28,7 +28,7 @@ Oliver thấy thế là xong. Nhà khác nhau, danh sách khác nhau, bưu cục
 
 ## Hai người đưa thư trước một cửa nhà
 
-Ông Edmund tính cẩn thận, ông muốn thử đã. Ông viết hai lá thư. Lá thứ nhất có địa chỉ $1$ và $0{,}5$, tức là nhà gác cổng. Lá thứ hai có địa chỉ $0{,}999$ và $0{,}469$, tức là ngôi nhà cuối cùng trước bức tường, ở $t=0{,}99$. Hai người đưa thư cùng xuất phát, tay này cầm thư, tay kia cầm bản sao nhỏ của hai bức tranh. Mười lăm phút sau, cả hai cùng đứng trước cửa nhà gác cổng và ngả mũ chào nhau.
+Ông Edmund tính cẩn thận, ông muốn thử đã. Ông viết hai lá thư. Lá thứ nhất có địa chỉ $1$ và $0{,}5$, tức là nhà gác cổng. Lá thứ hai có địa chỉ $0{,}999$ và $0{,}469$, tức là một ngôi nhà sát bức tường, ở $t=0{,}99$. Hai người đưa thư cùng xuất phát, tay này cầm thư, tay kia cầm bản sao nhỏ của hai bức tranh. Mười lăm phút sau, cả hai cùng đứng trước cửa nhà gác cổng và ngả mũ chào nhau.
 
 "Họ nhìn nhầm à?" ông Edmund hỏi.
 
@@ -38,14 +38,14 @@ Không con mắt nào phân biệt được sắc độ $1$ với sắc độ $0
 
 Càng về phía bức tường càng tệ. Hãy xem nhà $0{,}9$, rồi $0{,}99$, rồi $0{,}999$. Đi theo con đường thì chúng xa nhà gác cổng dần, xa đến hết mức. Danh sách của chúng lại càng lúc càng gần danh sách của nhà gác cổng.
 
-| Nhà | Bức 1 | Bức 2 | Bức 3 |
-|---:|---:|---:|---:|
-| 0 | 1 | 0,5 | 0 |
-| 0,9 | 0,905 | 0,206 | 1 |
-| 0,99 | 0,999 | 0,469 | 1 |
-| 0,999 | 1,000 | 0,497 | 1 |
+| Nhà | Bức 1 | Bức 2 |
+|---:|---:|---:|
+| 0 | 1 | 0,5 |
+| 0,9 | 0,905 | 0,206 |
+| 0,99 | 0,999 | 0,469 |
+| 0,999 | 1,000 | 0,497 |
 
-(Cột cuối sẽ được giải thích ngay sau đây.) Đặt sắc độ thứ nhất lên một trục, sắc độ thứ hai lên trục kia, thì mỗi nhà thành một điểm. Con đường hiện ra thành một cái vòng. Hai bức tranh đã uốn con đường đến mức đuôi gần chạm vào đầu, còn bức tường thì biến mất. Danh sách nào cũng khác nhau, vậy mà chúng vẫn nói sai về chuyện nhà nào gần nhà nào.
+Đặt sắc độ thứ nhất lên một trục, sắc độ thứ hai lên trục kia, thì mỗi nhà thành một điểm. Con đường hiện ra thành một cái vòng. Hai bức tranh đã uốn con đường đến mức đuôi gần chạm vào đầu, còn bức tường thì biến mất. Danh sách nào cũng khác nhau, vậy mà chúng vẫn nói sai về chuyện nhà nào gần nhà nào.
 
 ![Hình 2. Mỗi nhà là một điểm có hai sắc độ. Cuối đường tiến sát lại nhà gác cổng. Vòng tròn rỗng đánh dấu chỗ bị thiếu.](figs/02-vi.svg)
 
@@ -54,17 +54,17 @@ Càng về phía bức tường càng tệ. Hãy xem nhà $0{,}9$, rồi $0{,}99
 
 | Hai người đứng trước một nhà,
 | Ai cầm thư cũng ngỡ là đúng nơi.
-| Hai thư màu xám một đôi,
-| Nhìn qua tưởng một, một trời một phương.
-| Vòng hồ dài suốt con đường,
-| Cuối đường, đầu phố, bức tường chắn ngang.
+| Đem hai tờ giấy so chơi,
+| Xám nào cũng giống, rối bời cả đôi.
+| Con đường quanh nước xa xôi,
+| Đầu này, đầu nọ, tường ngồi chắn ngang.
 :::
 
 ## Bức tranh thứ ba
 
 Giáo sư Abel nhờ bác Victor vẽ thêm một bức nữa. Nhà gác cổng phải đen, cả nửa đường phía bức tường phải trắng, và từ đen sang trắng không được có chỗ gợn. Bác Victor vẽ mất năm phút. Nói bằng số: sắc độ của nhà $t$ là $2t$ cho đến giữa đường, và từ đó trở đi là $1$.
 
-Bây giờ hãy nhìn cột cuối của bảng. Nhà gác cổng có số $0$. Những nhà gần bức tường đều có số $1$. Ai đọc được sắc độ thứ ba nhỏ hơn $\frac12$ thì chỉ có thể đang ở một phần tư đầu của con đường, dù hai sắc độ kia đọc sai đến đâu. Bức tranh mới đã cắt cái vòng ra.
+Bây giờ nhà gác cổng có số $0$, còn các nhà $0{,}9$; $0{,}99$ và $0{,}999$ đều có số $1$. Ai đọc được sắc độ thứ ba nhỏ hơn $\frac12$ thì chỉ có thể đang ở một phần tư đầu của con đường, dù hai sắc độ kia đọc sai đến đâu. Bức tranh mới đã cắt cái vòng ra.
 
 ![Hình 3. Bức tranh thứ ba dọc theo con đường. Chỉ một phần tư đầu có sắc độ nhỏ hơn 1/2.](figs/03-vi.svg)
 
@@ -74,9 +74,9 @@ Trong phong bì là chiếc chìa khóa của một ngăn kéo. Chìa khóa đã
 
 ## Bức tranh thứ ba làm được gì
 
-Nhờ đâu mà một bức tranh giúp được ta? Nhờ bức tranh đen ở một chỗ $x$, và trắng trên cả một tập $F$ gồm những chỗ không được để lẫn với $x$. Tập $F$ phải **đóng**, tức là chứa đủ mọi chỗ mà $F$ đến gần bao nhiêu cũng được. Nếu không, chính $x$ có thể là một chỗ như thế, và bức tranh đành phải nhảy ở đó.
+Nhờ đâu mà một bức tranh giúp được ta? Nhờ bức tranh đen ở một chỗ $x$ và trắng ở mọi chỗ ta sợ nhầm với $x$. Gọi tập những chỗ ấy là $F$. Tập $F$ phải **đóng**: chỗ nào mà các điểm của $F$ đến gần bao nhiêu cũng được thì chỗ ấy cũng thuộc $F$. Nếu không, chính $x$ có thể là một chỗ như thế, và bức tranh đành phải nhảy ở đó.
 
-Ta đòi điều này cho cả một thế giới. Xét một thế giới mà mỗi điểm riêng lẻ là một tập đóng, và với mỗi tập đóng $F$, mỗi điểm $x$ ở ngoài $F$, đều có một bức tranh có sắc độ $0$ tại $x$ và sắc độ $1$ trên cả $F$. Thế giới như vậy gọi là **hoàn toàn chính quy**. Bên nào đen bên nào trắng không quan trọng, vì họa sĩ đổi đen với trắng lúc nào cũng được.
+Ta đòi điều này cho cả một thế giới. Xét một thế giới mà mỗi điểm riêng lẻ là một tập đóng, và với mỗi tập đóng $F$, mỗi điểm $x$ ở ngoài $F$, đều có một bức tranh có sắc độ $0$ tại $x$ và sắc độ $1$ trên cả $F$. Thế giới như vậy gọi là **hoàn toàn chính quy**.
 
 Có những thế giới quá ít tranh. Trên con phố của Ann, Ben và Cora, tập mở nào có nhà ở trong thì cũng có nhà Ben, nên bức tranh nào cũng chỉ có một màu xám. Cả ba nhà nhận cùng một địa chỉ. Người đưa thư ở nhà cho khỏe.
 
@@ -84,7 +84,7 @@ Nhưng thế giới **chuẩn tắc** nào, tức là nơi hai tập đóng khô
 
 ![Hình 4. Từ một bức tranh đến hai tập mở: đậm hơn 1/3 và nhạt hơn 2/3.](figs/04-vi.svg)
 
-Vậy ta có một cái thang. Ở hàng nào mỗi điểm riêng lẻ cũng là tập đóng, và có được một hàng thì có được mọi hàng ở trên.
+Vậy ta có một cái thang. Trong thế giới **Hausdorff**, hai điểm bất kỳ luôn nằm trong hai tập mở không có điểm chung. Trong thế giới **chính quy**, điều ấy đúng cho một điểm và một tập đóng. Ở hàng nào mỗi điểm riêng lẻ cũng là tập đóng, và có được một hàng thì có được mọi hàng ở trên.
 
 | Thế giới | Tách cái gì | Bằng cái gì |
 |---|---|---|
@@ -95,19 +95,19 @@ Vậy ta có một cái thang. Ở hàng nào mỗi điểm riêng lẻ cũng l�
 
 Ngày trước người ta đánh số các bậc này. Chính quy là $T_3$, chuẩn tắc là $T_4$, rồi người ta tìm ra một bậc nằm ở giữa. Bậc ấy tên là $T_{3\frac12}$ thật.
 
-Không bỏ được bậc nào. Có một thế giới chính quy gồm nhiều điểm mà bức tranh nào ở đó cũng chỉ có một màu xám, nhưng dựng được thế giới ấy rất khó, và ta không làm ở đây. Còn muốn thấy bậc giữa hoàn toàn chính quy và chuẩn tắc thì hãy đi xuống bãi biển.
+Các bậc này có khác nhau thật không? Có, nhưng ví dụ là những thế giới kỳ lạ. Có một thế giới chính quy mà bức tranh nào ở đó cũng chỉ có một màu xám, và việc dựng ra khó đến mức ta không làm ở đây. Còn muốn thấy một thế giới hoàn toàn chính quy mà không chuẩn tắc thì hãy đi xuống bãi biển.
 
-## Bãi biển có những khoảng hẹp
+## Bãi biển có những vùng thật hẹp
 
-Coi bãi biển là một đường thẳng, còn đất liền nằm phía trên. Với một ngôi nhà trên đất liền, các khoảng nhỏ quanh nhà vẫn như thường lệ, là những hình tròn nhỏ có nhà ở giữa. Nhưng một ngôi nhà nằm ngay trên bãi biển thì chỉ có những khoảng rất lạ: chính ngôi nhà, cùng với phần trong của một hình tròn chạm vào bãi biển đúng ở chỗ ấy. Khoảng như thế không chứa ngôi nhà nào khác của bãi biển. Thế giới này không chuẩn tắc. Ở đây ta không chứng minh điều đó. Nhưng dễ thấy nhà nào trên bãi biển cũng có bức tranh của mình.
+Coi bãi biển là một đường thẳng, còn đất liền nằm phía trên. Với một ngôi nhà trên đất liền, các vùng nhỏ quanh nhà vẫn như thường lệ, là những hình tròn nhỏ có nhà ở giữa. Nhưng một ngôi nhà nằm ngay trên bãi biển thì chỉ có những vùng nhỏ rất lạ: chính ngôi nhà, cùng với phần trong của một hình tròn chạm vào bãi biển đúng ở chỗ ấy. Vì thế, trong vùng của một nhà trên bãi, chỉ có đúng nhà ấy là nhà trên bãi. Thế giới này không chuẩn tắc, nhưng ở đây ta không chứng minh. Tuy vậy, nhà nào trên bãi cũng có bức tranh của mình.
 
-Gọi $r$ là bán kính của đường tròn chạm bãi biển tại ngôi nhà và đi qua chỗ ta muốn tô. Sắc độ của chỗ ấy là $r$, nhưng nhiều nhất là $1$. Ngôi nhà nhận số $0$, còn mọi chỗ khác trên bãi biển nhận số $1$, vì không có đường tròn nào như thế đi qua chúng. Với ngôi nhà ở $0$, một chỗ cách sang bên $0{,}3$ và cao hơn bãi biển $0{,}1$ có
+Qua mỗi chỗ trên đất liền có đúng một đường tròn chạm bãi biển tại ngôi nhà. Sắc độ của chỗ ấy là bán kính $r$ của đường tròn này, nhưng nhiều nhất là $1$. Ngôi nhà nhận số $0$, còn mọi chỗ khác trên bãi biển nhận số $1$, vì không có đường tròn nào như thế đi qua chúng. Với ngôi nhà ở $0$, một chỗ cách sang bên $0{,}3$ và cao hơn bãi biển $0{,}1$ có
 
 $$r=\frac{0{,}3^2+0{,}1^2}{2\cdot0{,}1}=0{,}5.$$
 
-![Hình 5. Các khoảng của một ngôi nhà trên bãi biển chính là các đường viền trong bức tranh của nhà ấy. Mọi nhà khác trên bãi biển đều trắng.](figs/05-vi.svg)
+![Hình 5. Các vùng nhỏ của một ngôi nhà trên bãi biển là phần nằm trong các đường viền của bức tranh nhà ấy. Mọi nhà khác trên bãi biển đều trắng.](figs/05-vi.svg)
 
-Các khoảng của ngôi nhà cũng chính là các đường viền của bức tranh. Nếu muốn có số $1$ ngay khi ra khỏi một khoảng nhỏ bán kính $0{,}1$ thì chia $r$ cho $0{,}1$ trước đã.
+Vậy mỗi vùng nhỏ của ngôi nhà là phần nằm trong một đường viền của bức tranh. Vì sao không còn chỗ gợn thì xem ở cuối truyện, sau phần đọc ký hiệu.
 
 ## Tất cả các bức tranh cùng một lúc
 
@@ -115,13 +115,13 @@ Một địa chỉ tốt cần bao nhiêu bức tranh? Ở đường Ven Hồ, b
 
 Địa chỉ có một sắc độ là một điểm trên đoạn từ $0$ đến $1$. Có hai sắc độ thì là một điểm trong hình vuông, có ba thì là một điểm trong khối lập phương. Nếu có vô hạn sắc độ, ta vẫn cứ gọi là **khối lập phương**. Hai địa chỉ được coi là gần nhau khi chúng gần nhau ở hữu hạn sắc độ mà ai đó đã chọn, chọn thế nào cũng được.
 
-Trong một thế giới hoàn toàn chính quy, địa chỉ này giữ được tất cả. Hai điểm $x$ và $y$ khác nhau có danh sách khác nhau, vì $\{y\}$ là tập đóng, nên có bức tranh bằng $0$ tại $x$ và bằng $1$ tại $y$. Chuyện gần xa cũng được giữ. Cho $U$ là một tập mở quanh $x$. Phần nằm ngoài $U$ là tập đóng, nên có bức tranh bằng $0$ tại $x$ và bằng $1$ ở ngoài $U$. Ai đọc được số nhỏ hơn $\frac12$ trong riêng bức này thì chắc chắn đang ở trong $U$. Mẹo ở đường Ven Hồ chính là thế, và $U$ khi ấy là nửa đầu của con đường.
+Trong một thế giới hoàn toàn chính quy, địa chỉ này giữ được tất cả. Hai điểm $x$ và $y$ khác nhau có danh sách khác nhau, vì $\{y\}$ là tập đóng, nên có bức tranh bằng $0$ tại $x$ và bằng $1$ tại $y$. Chuyện gần xa cũng được giữ. Cho $U$ là một tập mở quanh $x$. Phần nằm ngoài $U$ là tập đóng, nên có bức tranh bằng $0$ tại $x$ và bằng $1$ ở ngoài $U$. Ai đọc được số nhỏ hơn $\frac12$ trong riêng bức này thì chắc chắn đang ở trong $U$. Mẹo ở đường Ven Hồ chính là thế. Khi ấy $U$ là nửa đầu của con đường, và sắc độ nhỏ hơn $\frac12$ còn đưa người đưa thư vào hẳn một phần tư đầu.
 
 ![Hình 6. Đường Ven Hồ trong khối lập phương có ba sắc độ. Sắc độ thứ ba nhấc cuối đường ra xa nhà gác cổng. Cái vòng xám dưới đáy là con đường khi chỉ có hai sắc độ đầu.](figs/06-vi.svg)
 
-Vậy một thế giới như thế nằm trong khối lập phương dưới dạng một bản sao y hệt, chỉ có tên các điểm là đổi. Chiều ngược lại cũng đúng. Mỗi phần của khối lập phương đều hoàn toàn chính quy, vì các sắc độ trong danh sách vốn đã là những bức tranh.
+Vậy một thế giới như thế có một bản sao y hệt trong khối lập phương, chỉ có tên các điểm là đổi. Chiều ngược lại cũng đúng: mỗi phần của khối lập phương đều hoàn toàn chính quy. Các sắc độ trong danh sách vốn đã là những bức tranh, và chỉ cần ghép vài bức là được bức tranh ta cần.
 
-Điện thoại tìm đường trong những tòa nhà lớn cũng nhờ ý này. Ở trong nhà khó bắt được tín hiệu vệ tinh, nhưng điện thoại bắt được nhiều máy phát sóng, máy mạnh máy yếu. Trước đó đã có người đi khắp tòa nhà và ghi lại danh sách độ mạnh ở từng chỗ. Điện thoại đem danh sách của mình so với các danh sách ấy. Nếu hai chỗ xa nhau có danh sách gần giống nhau thì điện thoại cũng đến nhầm cửa nhà gác cổng. Thêm một máy phát nữa sẽ giúp được, nếu sóng của máy ấy mạnh ở chỗ này mà yếu ở chỗ kia.
+Điện thoại tìm đường trong những tòa nhà lớn cũng nhờ ý này. Ở trong nhà khó bắt được tín hiệu vệ tinh, nhưng điện thoại bắt được nhiều máy phát sóng, máy mạnh máy yếu. Điện thoại đem danh sách này so với những danh sách mà trước đó có người đã đi ghi lại ở từng chỗ. Nếu hai chỗ xa nhau có danh sách gần giống nhau thì điện thoại cũng đến nhầm cửa nhà gác cổng. Thêm một máy phát nữa sẽ giúp được, nếu sóng của máy ấy mạnh ở chỗ này mà yếu ở chỗ kia.
 
 ## Con đường đã đi
 
@@ -133,12 +133,12 @@ Vậy một thế giới như thế nằm trong khối lập phương dưới d�
 | Nhà tôi không số, không tên,
 | Treo tranh đủ bức, nhìn lên từng màu.
 | Bức này đen tựa đêm sâu,
-| Bức kia trắng tựa hoa cau trước nhà.
-| Xám kia xám nọ ghép ra,
-| Cầm danh sách ấy mà qua đúng đường.
+| Bức kia trắng tựa tuyết đầu mùa đông.
+| Ghép thêm màu xám là xong,
+| Cầm danh sách ấy, thong dong tới nhà.
 :::
 
-Bác Victor tra chìa vào ngăn kéo. Cây thước nằm trong đó, mép còn dính chút sơn đen. Bác cầm lên, ngắm một lúc, rồi dùng thước khuấy tách trà. Xong bác dồn hết mọi thứ lại trên chiếc bàn lớn: chồng phim trong, các lớp sơn của bức tranh núi, sáu cây cọ, chiếc phong bì. Alice kéo ghế lại gần. Sau năm câu chuyện, nếu được sờ vào mọi thứ trên bàn, ta sẽ tìm thấy gì?
+Bác Victor tra chìa vào ngăn kéo. Cây thước của Oliver nằm trong đó, sạch bong. Bác cầm lên, ngắm một lúc, rồi dùng thước khuấy tách trà. Xong bác dồn hết mọi thứ lại trên chiếc bàn lớn: chồng phim trong, các lớp màu của bức tranh núi, sáu cây cọ, chiếc phong bì. Alice kéo ghế lại gần. Sau năm câu chuyện, nếu được sờ vào mọi thứ trên bàn, ta sẽ tìm thấy gì?
 
 ## Bí mật toán học
 
@@ -150,15 +150,19 @@ Bác Victor tra chìa vào ngăn kéo. Cây thước nằm trong đó, mép còn
 >
 > **Nhúng vào khối lập phương.** Một không gian là hoàn toàn chính quy khi và chỉ khi không gian ấy đồng phôi với một không gian con của một khối lập phương $[0,1]^J$.
 
-Cách đọc các ký hiệu. $x\notin F$ nghĩa là điểm $x$ không nằm trong tập $F$, còn $y\in F$ nghĩa là $y$ nằm trong $F$. $f:X\to[0,1]$ là một hàm cho mỗi điểm của $X$ một số từ $0$ đến $1$, tức là một bức tranh. $J$ là một tập tên gọi, mỗi sắc độ trong danh sách có một tên, và $[0,1]^J$ là tập mọi danh sách có một số từ $0$ đến $1$ cho mỗi tên trong $J$. Khi chứng minh, ta lấy $J$ là tập tất cả các bức tranh của $X$. "Đồng phôi" nghĩa là ghép được các điểm từng đôi một, sao cho tập mở ứng với tập mở theo cả hai chiều. Không gian con là một phần của không gian, với chuyện gần xa lấy từ không gian lớn.
+Cách đọc các ký hiệu. $x\notin F$ nghĩa là điểm $x$ không nằm trong tập $F$, còn $y\in F$ nghĩa là $y$ nằm trong $F$. $f:X\to[0,1]$ là một hàm cho mỗi điểm của $X$ một số từ $0$ đến $1$, tức là một bức tranh. $J$ là một tập tên gọi, mỗi sắc độ trong danh sách có một tên, và $[0,1]^J$ là tập mọi danh sách có một số từ $0$ đến $1$ cho mỗi tên trong $J$. Khi chứng minh, ta lấy $J$ là tập tất cả các bức tranh của $X$. "Đồng phôi" nghĩa là ghép được các điểm từng đôi một, sao cho tập mở ứng với tập mở theo cả hai chiều. Không gian con là một phần của không gian. Tập mở của không gian con là phần chung của phần ấy với các tập mở của cả không gian.
+
+*Bãi biển.* Một chỗ lệch sang bên $u$ và cao hơn bãi biển $v$. Tâm đường tròn của chỗ ấy cao hơn ngôi nhà đúng $r$, nên $u^2+(v-r)^2=r^2$, từ đó $r=\frac{u^2+v^2}{2v}$. Trên đất liền, công thức này không nhảy ở đâu cả. Trong vùng bán kính $\frac1{100}$ của ngôi nhà, mọi sắc độ đều nhỏ hơn $\frac1{100}$, và đòi hỏi khắt khe hơn thì cứ lấy vùng nhỏ hơn. Còn một ngôi nhà khác trên bãi thì sao? Nếu vùng của nhà ấy thật nhỏ, mọi chỗ trong vùng đều thấp và lệch xa sang bên, đến mức đường tròn của chúng có bán kính lớn hơn $1$. Vậy sắc độ bằng $1$ trong cả vùng ấy. Nếu muốn có số $1$ ngay khi ra khỏi vùng bán kính $0{,}1$ của ngôi nhà thì chia $r$ cho $0{,}1$ trước đã.
+
+*Từ khối lập phương trở về.* Cho $x$ là một danh sách trong một phần của khối lập phương, và $F$ là một tập đóng của phần ấy, không chứa $x$. Khi đó có hữu hạn tên và một số $d>0$ sao cho mỗi danh sách trong $F$ khác $x$ ít nhất $d$ ở một trong các tên đó. Với một danh sách $y$, lấy độ lệch lớn nhất trong hữu hạn độ lệch này, chia cho $d$, và nếu được số lớn hơn $1$ thì lấy $1$. Đó là một bức tranh bằng $0$ tại $x$ và bằng $1$ trên $F$.
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Địa chỉ là danh sách sắc độ | Đen, xám vừa, trắng trên phong bì | Tìm một điểm nhờ các hàm số |
 | Danh sách khác nhau vẫn chưa đủ | Hai người đưa thư trước một cửa nhà | Chuyện gần xa có thể bị mất |
-| $0$ tại $x$ và $1$ trên $F$ | Bức tranh thứ ba cắt cái vòng ra | Một sắc độ cho biết ta ở đúng khoảng |
+| $0$ tại $x$ và $1$ trên $F$ | Bức tranh thứ ba cắt cái vòng ra | Một sắc độ cho biết ta ở đúng vùng |
 | Hoàn toàn chính quy nằm giữa chính quy và chuẩn tắc | Cái thang có bậc $T_{3\frac12}$ | Biết mình được dùng gì |
 | Thế giới nào như thế cũng là một phần của khối lập phương | Con đường trong khối lập phương | Các thế giới lạ được xem xét ở cùng một nơi |
 
@@ -178,6 +182,6 @@ Cách đọc các ký hiệu. $x\notin F$ nghĩa là điểm $x$ không nằm tr
 
 ## Ghi chú lịch sử
 
-**Một đề nghị bị nghi ngờ.** Andrei Tikhonov còn là sinh viên ở Moskva khi ông tìm ra, vào khoảng năm 1926, rằng với những danh sách vô hạn số thì "gần nhau" nên hiểu thế nào: gần nhau ở hữu hạn số, chọn những số nào cũng được. Nhà tô pô học lớn Pavel Aleksandrov về sau nhớ lại rằng lúc ấy ông đã nghi ngờ đề nghị này ra sao, vì những khoảng đòi hỏi ít như thế có vẻ rộng quá mức. Tikhonov đã đúng. Trong một bài báo năm 1930, ông dùng các khối lập phương và chỉ ra những thế giới nào nằm vừa trong đó. Đó là các thế giới hoàn toàn chính quy, và nhiều sách gọi chúng là không gian Tikhonov.
+**Một đề nghị bị nghi ngờ.** Andrei Tikhonov còn là sinh viên ở Moskva khi ông tìm ra, muộn nhất là năm 1926, rằng với những danh sách vô hạn số thì "gần nhau" nên hiểu thế nào: gần nhau ở hữu hạn số, chọn những số nào cũng được. Nhà tô pô học lớn Pavel Aleksandrov về sau kể rằng hồi ấy chính Aleksandrov cũng khó tin đề nghị này, vì những lân cận đòi hỏi ít như thế trông quá rộng. Tikhonov đã đúng. Trong một bài báo năm 1930, ông dùng các khối lập phương và chỉ ra những thế giới nào nằm vừa trong đó. Đó là các thế giới hoàn toàn chính quy, và nhiều sách gọi chúng là không gian Tikhonov.
 
 *Nguồn: J J O'Connor và E F Robertson, Andrei Nikolaevich Tikhonov, MacTutor History of Mathematics Archive, Đại học St Andrews. A. Tychonoff, Über die topologische Erweiterung von Räumen, Mathematische Annalen 102 (1930), 544-561.*

@@ -28,7 +28,7 @@ Oliver was satisfied. Different houses, different lists, and with that the post 
 
 ## Two postmen in one doorway
 
-Edmund is a careful man, and he wanted a test. He wrote two letters. The first had the address $1$ and $0.5$, which is the gatehouse. The second had $0.999$ and $0.469$, which is the last house before the wall, at $t=0.99$. Two postmen went off at the same time, each with a letter in the one hand and a small copy of the paintings in the other. A quarter of an hour later both of them stood in the doorway of the gatehouse and lifted their caps to each other.
+Edmund is a careful man, and he wanted a test. He wrote two letters. The first had the address $1$ and $0.5$, which is the gatehouse. The second had $0.999$ and $0.469$, which is a house close to the wall, at $t=0.99$. Two postmen went off at the same time, each with a letter in the one hand and a small copy of the paintings in the other. A quarter of an hour later both of them stood in the doorway of the gatehouse and lifted their caps to each other.
 
 "Did they read badly?" Edmund asked.
 
@@ -38,14 +38,14 @@ No eye can tell the shade $1$ from the shade $0.999$, and on a small envelope $0
 
 It gets worse near the wall. Take the houses $0.9$, then $0.99$, then $0.999$. They move away from the gatehouse, along the road, as far as they can. Their lists come nearer and nearer to the list of the gatehouse.
 
-| House | Painting 1 | Painting 2 | Painting 3 |
-|---:|---:|---:|---:|
-| 0 | 1 | 0.5 | 0 |
-| 0.9 | 0.905 | 0.206 | 1 |
-| 0.99 | 0.999 | 0.469 | 1 |
-| 0.999 | 1.000 | 0.497 | 1 |
+| House | Painting 1 | Painting 2 |
+|---:|---:|---:|
+| 0 | 1 | 0.5 |
+| 0.9 | 0.905 | 0.206 |
+| 0.99 | 0.999 | 0.469 |
+| 0.999 | 1.000 | 0.497 |
 
-(The last column will be explained in a moment.) Put the first shade on one axis and the second on another, and each house becomes a point. The road lies there as a ring. The two paintings have bent it until its end nearly touches its beginning, and the wall is gone. All lists are different, and still the lists tell something false about what is near.
+Put the first shade on one axis and the second on another, and each house becomes a point. The road lies there as a ring. The two paintings have bent it until its end nearly touches its beginning, and the wall is gone. All lists are different, and still the lists tell something false about what is near.
 
 ![Figure 2. Each house as a point with two shades. The end of the road comes up to the gatehouse. The empty ring marks the missing place.](figs/02-en.svg)
 
@@ -54,8 +54,8 @@ It gets worse near the wall. Take the houses $0.9$, then $0.99$, then $0.999$. T
 
 | Two postmen stood at one front door,
 | Each sure that he was right.
-| They put their lists together, four
-| Small greys in morning light.
+| They laid the lists down on the floor,
+| Four greys in morning light.
 |
 | One road, one lake, one way to run,
 | One long way round for all.
@@ -67,7 +67,7 @@ It gets worse near the wall. Take the houses $0.9$, then $0.99$, then $0.999$. T
 
 Professor Abel asked Victor for one more painting. It should be black at the gatehouse and white on the whole half of the road that lies towards the wall, and on the way from the one to the other it should have no edge. Victor needed five minutes. In numbers: the shade of the house $t$ is $2t$ up to the middle of the road, and $1$ from there on.
 
-Now look at the last column of the table. The gatehouse has $0$. The houses near the wall have $1$, all of them. If somebody reads a third shade below $\frac12$, he can only be on the first quarter of the road, however badly he reads the other two. The new painting has cut the ring open.
+Now the gatehouse has $0$, and the houses $0.9$, $0.99$ and $0.999$ all have $1$. If somebody reads a third shade below $\frac12$, he can only be on the first quarter of the road, however badly he reads the other two. The new painting has cut the ring open.
 
 ![Figure 3. The third painting along the road. A shade below 1/2 is found only on the first quarter.](figs/03-en.svg)
 
@@ -79,7 +79,7 @@ Inside was the key to a drawer. It had been lying on this table for days, and no
 
 What is it that makes a painting helpful? It is black at one place $x$, and it is white on a whole set $F$ of places that must not be mixed up with $x$. The set $F$ has to be **closed**, which means that it contains each place to which it comes arbitrarily near. Otherwise $x$ itself could be such a place, and then the painting would have to leap there.
 
-Let us ask for this in general. Take a world in which each single point is closed, and in which for each closed set $F$ and each point $x$ outside it there is a painting with the shade $0$ at $x$ and the shade $1$ on all of $F$. Such a world is called **completely regular**. Which of the two is black does not matter, for a painter can swap black and white.
+Let us ask for this in general. Take a world in which each single point is closed, and in which for each closed set $F$ and each point $x$ outside it there is a painting with the shade $0$ at $x$ and the shade $1$ on all of $F$. Such a world is called **completely regular**.
 
 There are worlds with too few paintings. In the street of Ann, Ben and Cora each open set that has a house in it also has Ben in it, and so each painting has only one grey. All three houses get the same address. The postman might as well stay at home.
 
@@ -87,7 +87,7 @@ But each **normal** world, where two closed sets without a common point always l
 
 ![Figure 4. From a painting to two open sets: darker than 1/3 and paler than 2/3.](figs/04-en.svg)
 
-So there is a ladder. In each row single points are closed, and each row gives all rows above it.
+So there is a ladder. In a **Hausdorff** world any two points lie in two open sets without a common point. In a **regular** world this holds for a point and a closed set. In each row single points are closed, and each row gives all rows above it.
 
 | World | What is kept apart | By what |
 |---|---|---|
@@ -98,19 +98,19 @@ So there is a ladder. In each row single points are closed, and each row gives a
 
 These steps used to be numbered. Regular was $T_3$, normal was $T_4$, and then something was found in between. It is really called $T_{3\frac12}$.
 
-No step can be left out. There is a regular world with many points in which each painting has one single grey, but it is hard to build, and we leave it out here. For the step between completely regular and normal, walk down to the sea.
+Are these really different steps? They are, but the examples are odd worlds. There is a regular one in which each painting has one single grey, and it is so hard to build that we leave it out. For a world that is completely regular and not normal, walk down to the sea.
 
 ## A beach with narrow rooms
 
-Take the beach as a straight line and the land above it. For a house on the land the small rooms are the usual ones, small discs round it. But a house on the beach has only rooms of an odd kind: the house itself, together with the inside of a disc that touches the beach exactly there. Such a room contains no other house of the beach. This world is not normal. We don't prove that here. But one can easily see that each beach house has its painting.
+Take the beach as a straight line and the land above it. For a house on the land the small rooms are the usual ones, small discs round it. But a house on the beach has only rooms of an odd kind: the house itself, together with the inside of a disc that touches the beach exactly there. So each beach house is the only one in its rooms. This world is not normal, but we don't prove that here. Still, each beach house has its painting.
 
-Let $r$ be the radius of the circle that touches the beach at the house and goes through the place we want to paint. The shade of the place is $r$, but at most $1$. The house gets $0$, and all other places of the beach get $1$, since no such circle goes through them. For a house at $0$, a place $0.3$ to the side and $0.1$ above the beach has
+Through each place on the land goes exactly one circle that touches the beach at the house. The shade of the place is the radius $r$ of this circle, but at most $1$. The house gets $0$, and all other places of the beach get $1$, since no such circle goes through them. For a house at $0$, a place $0.3$ to the side and $0.1$ above the beach has
 
 $$r=\frac{0.3^2+0.1^2}{2\cdot0.1}=0.5.$$
 
 ![Figure 5. The rooms of one beach house are the outlines of its painting. All other houses on the beach are white.](figs/05-en.svg)
 
-The rooms of the house are at the same time the outlines of the painting. If one wants $1$ already outside a small room of radius $0.1$, one divides $r$ by $0.1$ first.
+So the outlines of the painting are the rooms of the house. Why no edge is left stands at the end, after the signs.
 
 ## All paintings at once
 
@@ -118,13 +118,13 @@ How many paintings does a good address need? On Lake Road three were enough. In 
 
 An address with one shade is a point on a line from $0$ to $1$. With two shades it is a point in a square, with three a point in a cube, and we go on saying **cube** if there are infinitely many shades. Two addresses count as near when they are near in finitely many shades that somebody has chosen, however he has chosen them.
 
-In a completely regular world this address keeps everything. Different points $x$ and $y$ have different lists, because $\{y\}$ is a closed set and some painting is $0$ at $x$ and $1$ at $y$. And nearness is kept too. Let $U$ be an open set round $x$. Everything outside $U$ is closed, so some painting is $0$ at $x$ and $1$ outside $U$. Whoever reads less than $\frac12$ in this one painting is in $U$ for certain. That was the trick on Lake Road, and there $U$ was the first half of the road.
+In a completely regular world this address keeps everything. Different points $x$ and $y$ have different lists, because $\{y\}$ is a closed set and some painting is $0$ at $x$ and $1$ at $y$. And nearness is kept too. Let $U$ be an open set round $x$. Everything outside $U$ is closed, so some painting is $0$ at $x$ and $1$ outside $U$. Whoever reads less than $\frac12$ in this one painting is in $U$ for certain. That was the trick on Lake Road. There $U$ was the first half of the road, and a shade below $\frac12$ put the postman even into the first quarter.
 
 ![Figure 6. Lake Road in a cube with three shades. The third shade lifts the end of the road away from the gatehouse. The grey ring on the floor is the road with the first two shades only.](figs/06-en.svg)
 
-So such a world lies in a cube as an exact copy of itself, and only the names of the points have changed. It also works backwards. Each part of a cube is completely regular, for the shades in the lists are paintings already.
+So such a world lies in a cube as an exact copy of itself, and only the names of the points have changed. It also works backwards: each part of a cube is completely regular. For the shades in the lists are paintings already, and a few of them can be put together into the one that is needed.
 
-Phones find their way through large buildings with this idea. A satellite is hard to hear indoors, but the phone hears many radio transmitters, each one strong or weak. Somebody has walked through the building before and has written down the list of strengths for each place. The phone compares its own list with these. And if two far places have nearly the same list, it ends up in the doorway of the gatehouse. One more transmitter helps, if it is strong at the one place and weak at the other.
+Phones find their way through large buildings with this idea. A satellite is hard to hear indoors, but the phone hears many radio transmitters, each one strong or weak. The phone compares this list with the lists that somebody has written down before, place by place. If two far places have nearly the same list, it ends up in the doorway of the gatehouse. One more transmitter helps, if it is strong at the one place and weak at the other.
 
 ## The road so far
 
@@ -144,7 +144,7 @@ Phones find their way through large buildings with this idea. A satellite is har
 | Will bring you here tonight.
 :::
 
-Victor turned the key in the drawer. There lay the ruler, with a little black paint still on its edge. He took it out, looked at it, and used it to stir his tea. Then he pushed everything together on the big table: the clear sheets, the coats of the mountain picture, the six brushes, the envelope. Alice pulled a stool nearer. What does one find on a table after five tales, if one is allowed to touch everything?
+Victor turned the key in the drawer. There lay Oliver's ruler, wiped clean. He took it out, looked at it, and used it to stir his tea. Then he pushed everything together on the big table: the clear sheets, the coats of the mountain picture, the six brushes, the envelope. Alice pulled a stool nearer. What does one find on a table after five tales, if one is allowed to touch everything?
 
 ## The mathematical secret
 
@@ -156,7 +156,11 @@ Victor turned the key in the drawer. There lay the ruler, with a little black pa
 >
 > **Embedding in a cube.** A space is completely regular exactly when it is homeomorphic to a subspace of a cube $[0,1]^J$.
 
-How to read the signs. $x\notin F$ means that the point $x$ is not in the set $F$, and $y\in F$ means that $y$ is in it. $f:X\to[0,1]$ is a function that gives each point of $X$ a number from $0$ to $1$, a painting. $J$ is a set of names, one for each shade in the list, and $[0,1]^J$ is the set of all lists that have a number from $0$ to $1$ for each name in $J$. For the proof one takes all paintings of $X$ as $J$. "Homeomorphic" means that the points can be matched one to one so that open sets go to open sets in both directions. A subspace is a part of a space, with the nearness that it has from the whole.
+How to read the signs. $x\notin F$ means that the point $x$ is not in the set $F$, and $y\in F$ means that $y$ is in it. $f:X\to[0,1]$ is a function that gives each point of $X$ a number from $0$ to $1$, a painting. $J$ is a set of names, one for each shade in the list, and $[0,1]^J$ is the set of all lists that have a number from $0$ to $1$ for each name in $J$. For the proof one takes all paintings of $X$ as $J$. "Homeomorphic" means that the points can be matched one to one so that open sets go to open sets in both directions. A subspace is a part of a space. Its open sets are the open sets of the whole space, cut down to this part.
+
+*The beach.* A place lies $u$ to the side of the house and $v$ above the beach. The centre of its circle lies $r$ above the house, so $u^2+(v-r)^2=r^2$, and this gives $r=\frac{u^2+v^2}{2v}$. On the land nothing in this formula leaps. In a room of radius $\frac1{100}$ the house has only shades below $\frac1{100}$ around it, and so on for each smaller demand. And another beach house? All places in a very small room of its own lie so low, and so far to the side, that their circles are larger than $1$. So the shade is $1$ in this whole room. If one wants $1$ already outside a small room of radius $0.1$, one divides $r$ by $0.1$ first.
+
+*Back from the cube.* Let $x$ be a list in a part of a cube, and let $F$ be a closed set of this part without $x$. Then there are finitely many names and a number $d>0$ so that each list in $F$ differs from $x$ by at least $d$ in one of these names. For a list $y$ take the largest of these finitely many differences, divide it by $d$, and take $1$ if the result is above $1$. This is a painting with $0$ at $x$ and $1$ on $F$.
 
 ## Alice's notebook
 

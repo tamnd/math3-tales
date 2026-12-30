@@ -45,6 +45,11 @@ if __name__ == '__main__':
     assert [t for t in grid if max(abs(a - b) for a, b in zip(grey(t), (0, .5, 1), strict=True)) < 1e-9] == [.5]
     # the beach (handbook: the Moore plane is completely regular, but not normal, 06 and exr:ury-moore-cr)
     assert [round(tangent(*p), 3) for p in BEACH] == [.125, .5, 1]
+    # why the beach painting has no edge at another beach house: in its room of radius q at a, all circles are larger than 1
+    for a in (.5, 1, 3):
+        q = a * a / 100
+        room = [(a + q * m / 20, q + q * k / 20) for m in range(-20, 21) for k in range(-20, 21) if 0 < m * m + k * k < 400]
+        assert all((u * u + v * v) / (2 * v) > 1 for u, v in room if v > 0)
     # question 1: painting 3 is below 1/3 for t < 1/6 and above 2/3 for t > 1/3
     assert all((three(t) < 1 / 3) == (t < 1 / 6) or abs(t - 1 / 6) < 1e-9 for t in grid)
     assert all((three(t) > 2 / 3) == (t > 1 / 3) for t in grid)

@@ -1,4 +1,4 @@
-from kit import cat, person
+from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import one, three, two
 
@@ -10,7 +10,7 @@ TEXT = {
                        'Circles that touch the beach at one house', 'The road as a curve in a cube, with its end above its beginning', 'Six steps of the tale']),
     'vi': dict(p='bức {}', gate='nhà gác cổng', wall='bức tường', house='nhà', first='sắc độ trong bức 1', second='sắc độ trong bức 2', third='sắc độ trong bức 3', quarter='nhỏ hơn 1/2', shade='sắc độ', x='x', f='tập đóng F', d='đậm hơn 1/3', w='nhạt hơn 2/3',
                beach='bãi biển', at='ngôi nhà: 0', r='r = 1/4, 1/2, 3/4, 1', white='trắng: 1', end='cuối đường', letter='lá thư', up='sắc độ 3', ax='sắc độ 1', ay='sắc độ 2',
-               road_=[('Hai bức tranh', 'danh sách khác nhau'), ('Hai người đưa thư', 'gần mà lại xa'), ('Bức tranh thứ ba', 'đây là 0, đằng kia là 1'), ('Đủ tranh', 'hoàn toàn chính quy'), ('Lấy hết các bức', 'danh sách vô hạn'), ('Trong khối lập phương', 'một bản sao y hệt')],
+               road_=[('Hai bức tranh', 'danh sách khác nhau'), ('Hai người đưa thư', 'gần mà lại xa'), ('Bức tranh thứ ba', 'đây là 0, đằng kia là 1'), ('Đủ tranh', 'hoàn toàn chính quy'), ('Lấy hết các bức', 'danh sách vô hạn'), ('Vào khối lập phương', 'một bản sao y hệt')],
                titles=['Hai dải của con đường với sắc độ trong hai bức tranh', 'Con đường thành cái vòng trong hình vuông của hai sắc độ', 'Sắc độ thứ ba tăng từ 0 đến 1 trên nửa đầu con đường', 'Một bức tranh có điểm đen và tập trắng, cùng hai tập mở sinh ra từ đó',
                        'Các đường tròn chạm bãi biển tại một ngôi nhà', 'Con đường là một đường cong trong khối lập phương, cuối đường ở phía trên đầu đường', 'Sáu bước của truyện']),
 }
@@ -70,16 +70,16 @@ def ring(t, num):
     def at(v):
         return x0 + side * one(v), y0 - side * two(v)
     square(s, x0, y0, side, num, t)
-    s.curve([at(k / 200 * .985) for k in range(201)], BLUE, 4)
+    s.curve([at(k / 200 * .98) for k in range(201)], BLUE, 4)
     for v, name in TICKS[1:]:
         x, y = at(v)
         s.dot(x, y, BLUE, 5)
         s.text(x + 22 * (.5 - one(v)) * 2, y + 6 + 22 * (two(v) - .5) * 2, name, size=14)
     x, y = at(0)
-    hollow(s, *at(.988), BLUE, 6)
-    s.dot(x, y - 5, ORANGE, 8)
-    s.text(x + 18, y - 8, t['gate'], at='start', size=15)
-    s.text(x + 18, y + 24, t['end'], at='start', size=15)
+    hollow(s, *at(.982), BLUE, 6)
+    s.dot(x, y, ORANGE, 8)
+    s.text(x + 18, y + 1, t['gate'], at='start', size=15)
+    s.text(x + 18, y + 26, t['end'], at='start', size=15)
     s.add(person('oliver', 90, 330, .9))
     return s
 
@@ -131,7 +131,7 @@ def beach(t, num):
     s = Sheet(700, 330)
     cx, base, unit = 350, 270, 118
     for r, v in ((1, .8), (.75, .62), (.5, .42), (.25, .2)):
-        s.add(f'<circle cx="{cx}" cy="{base - r * unit:.1f}" r="{r * unit:.1f}" fill="{shade(v)}" stroke="{INK}" stroke-width="1.5"/>')
+        s.add(f'<circle cx="{cx}" cy="{base - r * unit:.1f}" r="{r * unit:.1f}" fill="{shade(v)}" stroke="{INK if r > .3 else '#fff'}" stroke-width="1.8" stroke-dasharray="6 4"/>')
         s.text(cx, base - 2 * r * unit + 18, num(r), INK if r > .5 else '#fff', size=14)
     s.line(30, base, 670, base, ORANGE, 4)
     s.dot(cx, base, INK, 8)
@@ -159,6 +159,9 @@ def cube(t, num):
     s.poly([at(0, 0, 1), at(1, 0, 1), at(1, 1, 1), at(0, 1, 1)], 'none', GREY, 1.5)
     grid = [k / 200 * .985 for k in range(201)]
     s.curve([at(one(v), two(v), 0) for v in grid], GREY, 2)
+    for k in range(1, 16):
+        v = k / 16
+        s.line(*at(one(v), two(v), 0), *at(one(v), two(v), three(v)), PALE, 1.5)
     s.curve([at(one(v), two(v), three(v)) for v in grid], BLUE, 4)
     s.line(*at(1, .5, 0), *at(1, .5, 1), ORANGE, 2, '5 5')
     s.dot(*at(1, .5, 0), ORANGE, 8)
@@ -177,7 +180,6 @@ def cube(t, num):
     s.text(x, y + 24, t['ax'], size=14)
     s.text(at(1, .1, 0)[0] + 14, at(1, .1, 0)[1] + 16, t['ay'], at='start', size=14)
     s.text(at(0, 0, .5)[0] - 10, at(0, 0, .5)[1], t['up'], at='end', size=14)
-    s.add(cat(90, 330, 1))
     return s
 
 
