@@ -7,7 +7,7 @@ A = [(5, 6, 2), (3.7, 7.6, 1.4)]  # the black island: x, y, radius
 B = [(22, 6, 3), (24.3, 4.2, 2)]  # the white island
 GAP = 12  # between the two shores
 CAT = 16  # the paw of the cat loses 1/16 of its black for each centimetre
-BOATS = [(5, 11), (11, 6), (14, 10), (17, 6)]
+BOATS = [(5, 11), (11, 6), (14, 10), (18, 2)]
 
 
 def to(island, x, y):
@@ -32,14 +32,14 @@ LEVELS = (.25, .5, .75)
 WARM = (10, 22)  # the degrees of the two weather stations
 
 if __name__ == '__main__':
-    assert ROWS == [(2.2, 14.7, .13), (4, 8, .33), (7.8, 5.9, .57), (10, 2, .83)], ROWS
-    assert share(4, 8) == F(1, 3) and share(10, 2) == F(5, 6)
+    assert ROWS == [(2.2, 14.7, .13), (4, 8, .33), (7.8, 5.9, .57), (11.6, 2.7, .81)], ROWS
+    assert share(4, 8) == F(1, 3)
     # the nearest points of the shores are (7, 6) and (19, 6)
     assert to(A, 7, 6) == 0 and to(B, 19, 6) == 0 and to(B, 7, 6) == to(A, 19, 6) == GAP
     # the trail of the cat along the shortest way
     assert [cat(7 + s, 6) for s in (0, 4, 8, 12)] == [0, .25, .5, .75]
-    # the north point of the white shore: the trail would arrive there with another shade
-    assert round(cat(22, 9), 2) == .95 and to(B, 22, 9) == 0
+    # 1/12 for each centimetre is right for a strait of 12 cm, but not for one of 3 cm
+    assert GAP * F(1, 12) == 1 and 3 * F(1, 12) == F(1, 4)
     # Oliver's stripes: ten greys between black and white make eleven edges
     assert 10 + 1 == 11
     # a ship far away: 1000 cm and 1010 cm

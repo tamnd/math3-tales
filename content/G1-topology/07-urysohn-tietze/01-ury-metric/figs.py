@@ -66,18 +66,24 @@ def ring(centre, inside):
     return out
 
 
-DARK = {k: ring(A[0][:2], lambda x, y, k=k: shade(x, y) < k / 32) for k in range(1, 16)}
-PALEST = {k: ring(B[0][:2], lambda x, y, k=k: shade(x, y) >= k / 32) for k in range(17, 32)}
+N = 76  # greys in the finished sea, so many that no stripe can be seen
+DARK = {k: ring(A[0][:2], lambda x, y, k=k: shade(x, y) < k / N) for k in range(1, N // 2)}
+PALEST = {k: ring(B[0][:2], lambda x, y, k=k: shade(x, y) >= k / N) for k in range(N // 2 + 1, N)}
 
 
-def paint(s, step=1):
+def thin(pts):
+    """Each fourth point, and all points on the frame."""
+    return [p for i, p in enumerate(pts) if i % 4 == 0 or not (.01 < p[0] < W - .01 and .01 < p[1] < H - .01)]
+
+
+def paint(s):
     """All greys: the dark half in rings round the black island, the pale half in rings round the white one."""
     x, y = at(0, H)
     s.rect(x, y, W * U, H * U, grey(.5))
     for k in sorted(DARK, reverse=True):
-        s.poly([at(*p) for p in DARK[k]], fill=grey((k - .5) / 32))
+        s.poly([at(*p) for p in thin(DARK[k])], fill=grey((k - .5) / N))
     for k in sorted(PALEST):
-        s.poly([at(*p) for p in PALEST[k]], fill=grey((k + .5) / 32))
+        s.poly([at(*p) for p in thin(PALEST[k])], fill=grey((k + .5) / N))
 
 
 def frame(s):
@@ -155,8 +161,8 @@ def boats(t, num):
     land(s, A, grey(0))
     land(s, B, PAPER)
     names(s, t)
-    spot = {(0, 0): (12, 8, .5), (0, 1): (4, -10, .22), (1, 0): (0, -8, .5), (1, 1): (0, -8, .42), (2, 0): (8, 20, .55), (2, 1): (6, -10, .5)}
-    for i, (p, row) in enumerate(zip(BOATS[:3], ROWS, strict=False)):
+    spot = {(0, 0): (12, 8, .5), (0, 1): (4, -10, .22), (1, 0): (0, -8, .5), (1, 1): (0, -8, .42), (2, 0): (8, 20, .55), (2, 1): (6, -10, .5), (3, 0): (0, 22, .42), (3, 1): (17, 12, .5)}
+    for i, (p, row) in enumerate(zip(BOATS, ROWS, strict=True)):
         for j, (island, colour, d) in enumerate(((A, INK, row[0]), (B, ORANGE, row[1]))):
             q = near(island, *p)
             s.line(*at(*p), *at(*q), colour, 2.2, '7 5' if j else '')
@@ -164,12 +170,6 @@ def boats(t, num):
             dx, dy, k = spot[i, j]
             m = at(p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k)
             s.text(m[0] + dx, m[1] + dy, num(d), at='start' if (i, j) == (0, 0) else 'middle', size=15, bold=True)
-    # boat 4 is on the same line as boat 2, so its distances stand below the line
-    for x in (7, 17, 19):
-        s.line(*at(x, 5.8), *at(x, 3.9), GREY, 1.2)
-    for x, colour, dash, d in ((7, INK, '', ROWS[3][0]), (19, ORANGE, '7 5', ROWS[3][1])):
-        s.line(*at(x, 4.1), *at(17, 4.1), colour, 2.2, dash)
-        s.text(at((x + 17) / 2, 0)[0], at(0, 3.2)[1], num(d), size=15, bold=True)
     for i, p in enumerate(BOATS):
         s.dot(*at(*p), BLUE, 12, str(i + 1))
     frame(s)
@@ -223,9 +223,9 @@ def outlines(t, num):
     land(s, B, PAPER)
     for r in LEVELS:
         if r < .5:
-            pts = open_part(DARK[8], 0)
+            pts = open_part(DARK[N // 4], 0)
         elif r > .5:
-            pts = open_part(PALEST[24], W)
+            pts = open_part(PALEST[3 * N // 4], W)
         else:
             pts = [at(cut(y / 4), y / 4) for y in range(4 * H + 1)]
         for colour, width in ((PAPER, 6), (ORANGE, 3)):

@@ -35,11 +35,11 @@ And after $12$ centimetres came the white shore. The last print was at $\frac34$
 
 ![Figure 2. The trail of the cat fades evenly, but it reaches the white shore with the shade 3/4.](figs/02-en.svg)
 
-A paw that loses its paint faster would save this one path and spoil the others. At the north point of the white island, for example, the trail would arrive with $0.95$. The paint on a paw knows how far it has come. It does not know how far it still has to go.
+A paw that loses one twelfth for each centimetre would arrive white, just in time. But that number belongs to this strait. In a strait of three centimetres the same paw would come to the white shore with $\frac14$, and further on there will be a sea that is too narrow for every such number. The paint on a paw shows how far the cat has come. It does not show how far he still has to go.
 
 ## Two distances
 
-So Alice measured both. Call the black island $A$ and the white one $B$. The **distance** $d(x,A)$ of a place $x$ from an island is the length of the shortest way to it, and on the island itself it is $0$. A boat at sea has two such numbers. Boat 2 has $4$ centimetres to black and $8$ to white. Of these $12$ centimetres the black part is $4$, a third, so its water gets the shade $\frac13$. This works for each boat, and it is one formula for the whole map:
+So Alice measured both. Call the black island $A$ and the white one $B$. The **distance** $d(x,A)$ of a place $x$ from an island is the length of the shortest way to it, and on the island itself it is $0$. Victor put four paper boats on the sea and numbered them. Each boat has two distances. Boat 2, for example, has $4$ centimetres to black and $8$ to white. Of these $12$ centimetres the black part is $4$, a third, so its water gets the shade $\frac13$. This works for boats 1, 3 and 4 as well, and it is one formula for the whole map:
 
 $$f(x)=\frac{d(x,A)}{d(x,A)+d(x,B)}.$$
 
@@ -48,7 +48,7 @@ $$f(x)=\frac{d(x,A)}{d(x,A)+d(x,B)}.$$
 | 1 | 2.2 cm | 14.7 cm | 0.13 |
 | 2 | 4 cm | 8 cm | 0.33 |
 | 3 | 7.8 cm | 5.9 cm | 0.57 |
-| 4 | 10 cm | 2 cm | 0.83 |
+| 4 | 11.6 cm | 2.7 cm | 0.81 |
 
 ![Figure 3. Four boats and their two distances. The line to the nearest shore is the one that counts.](figs/03-en.svg)
 
@@ -66,7 +66,7 @@ What is the worst that a step can do to the shade? It goes straight away from bl
 
 $$\frac t{d(x,A)+d(x,B)}.$$
 
-On this map the sum is nowhere less than $12$, the width of the strait. A step of a millimetre therefore changes the shade by $\frac1{120}$ at most. The customer allows $\frac1{100}$? Then a millimetre of room is enough at each place, at the shores as well as on the open water.
+On this map the sum is nowhere less than $12$. The way from black to the boat and on to white leads from one island to the other, and the strait is $12$ centimetres wide. A step of a millimetre therefore changes the shade by $\frac1{120}$ at most. The customer allows $\frac1{100}$? Then a millimetre of room is enough at each place, at the shores as well as on the open water.
 
 ::: {.verse}
 **What the Boatman Answered**
@@ -86,13 +86,13 @@ On this map the sum is nowhere less than $12$, the width of the strait. A step o
 
 All of this hangs on one thing: the sum under the line must never be $0$. Oliver wanted to see it happen. He asked Victor for a small strait, then a smaller one, and at last he pushed the white island against the black one until they touched. They must not share a point, so he took the shore away from the black island. It kept all its land but lost the thin line at its rim.
 
-Now look at the place where they touch. It belongs to the white island, so its shade must be $1$. But the black island comes as near to it as one likes, so its distance from black is $0$ too, and the formula says $\frac00$. The formula is not to blame. On the left of this place everything is black, however near one looks, and no paint in the world gets from $0$ to $1$ in no room at all.
+Now look at the place where they touch. It belongs to the white island, so its shade must be $1$. But the black island comes as near to it as one likes. No way to it is the shortest now, so one takes the number down to which the lengths go. This is $0$, and the formula says $\frac00$. The formula is not to blame. On the left of this place everything is black, however near one looks, and no paint in the world gets from $0$ to $1$ in no room at all.
 
 ![Figure 5. On the left the black island has lost its shore and touches the white one. On the right two closed sets come nearer and nearer and never touch.](figs/05-en.svg)
 
 A set that contains all the points to which it comes arbitrarily near is **closed**. A closed set has its shore. If both distances of a place are $0$, then the place belongs to both closed islands, and that cannot be, since they have no common point. So the two conditions are these: the islands are closed, and they do not meet.
 
-Is a strait of some fixed width needed too? The right side of Figure 5 shows that it is not. A straight road runs to the right without end, and a coast comes down towards it, $\frac1x$ above the road after $x$ kilometres. After $10$ kilometres the gap is at most $0.1$, after a thousand it is at most $0.001$, and it never closes. The road is black, the coast is white, and between them the sum is small but nowhere $0$. The painting becomes steeper and steeper, and the finger needs shorter and shorter steps, but at each place there is some room.
+Is a strait of some fixed width needed too? The right side of Figure 5 shows that it is not. A straight road runs to the right without end, and a coast comes down towards it, $\frac1x$ above the road after $x$ kilometres. After $10$ kilometres the gap is at most $0.1$, after a thousand it is at most $0.001$, and it never closes. The road is black, the coast is white, and between them the sum is small but nowhere $0$. The painting becomes steeper and steeper, and no paw that fades at a fixed speed could make it. The finger needs shorter and shorter steps, but at each place there is some room.
 
 ## Read from the outlines
 
@@ -100,18 +100,18 @@ At the end Victor did something that belongs to his trade. He drew a thin outlin
 
 Let $U_{1/4}$ be all places that are darker than $\frac14$. It is the black island with a belt of dark water. Around each of its places there is some room that is still darker than $\frac14$, because the painting is continuous. A set with this property, some room around each of its places, is **open**. In the pictures an open set has a dashed edge, since its edge does not belong to it. The black island lies in $U_{1/4}$, this lies in $U_{1/2}$, and this lies in $U_{3/4}$.
 
-![Figure 6. The outlines of 1/4, 1/2 and 3/4. Inside a dashed line everything is darker than its number.](figs/06-en.svg)
+![Figure 6. The outlines of 1/4, 1/2 and 3/4. On the side of the black island, everything before a dashed line is darker than its number.](figs/06-en.svg)
 
 | Boat | In $U_{1/4}$? | In $U_{1/2}$? | In $U_{3/4}$? | So the shade is |
 |---|---|---|---|---|
 | 1 | yes | yes | yes | less than 1/4 |
-| 2 | no | yes | yes | from 1/4 up to 1/2 |
-| 3 | no | no | yes | from 1/2 up to 3/4 |
+| 2 | no | yes | yes | 1/4 or more, less than 1/2 |
+| 3 | no | no | yes | 1/2 or more, less than 3/4 |
 | 4 | no | no | no | 3/4 or more |
 
-Three outlines already tell a quarter from a quarter. With an outline for each number, the paint is not needed at all. The shade of a place is the number at which the outlines begin to contain it.
+Three outlines already tell a quarter from a quarter. With an outline for each number, the paint is not needed at all. The outlines with larger numbers than the shade contain the place, and the others do not.
 
-The rule of the two distances works for other things than paint. If one weather station reports $10$ degrees and another $22$, and nothing is known between them, one can give a village the share that boat 2 has, one third of the way, and guess $14$ degrees. With more stations one weighs in the same spirit, near ones more and far ones less.
+The rule of the two distances works for other things than paint. If one weather station reports $10$ degrees and another $22$, and nothing is known between them, one can give a village the share that boat 2 has, one third of the way, and guess $14$ degrees. With more stations one does the same, and near ones count more than far ones.
 
 ## The road so far
 
@@ -125,10 +125,10 @@ The rule of the two distances works for other things than paint. If one weather 
 | He never asked how far the white
 | Was still for him to find.
 |
-| So measure back, and measure on,
-| And let the two agree.
-| Then every edge on land is gone,
-| And every edge at sea.
+| Two numbers, one for either shore,
+| And one part out of three:
+| Then there is no edge any more
+| On land or on the sea.
 :::
 
 The customer kept the map. In the evening Professor Abel wiped the ruler clean, and he did not give it back to Oliver. He put it into a drawer, turned the key and put the key into his waistcoat. "And tomorrow we paint without it," he said. Victor looked at the map. The distances had made the paint, and the paint had made the outlines. But if nobody can measure, there are no distances. Can one begin at the other end, with the outlines?
@@ -169,6 +169,6 @@ How to read the signs. $[0,1]$ is the set of all numbers from $0$ to $1$, with b
 
 ## History notes
 
-**The captain with the lines.** In September 1699 the astronomer Edmond Halley sailed out to explore the shores of the Atlantic, and he came back a year later. A compass needle does not point exactly to the north, and the error is not the same in each place. Halley published charts of this variation of the compass. They were the first charts on which lines were drawn through the places with an equal value. A sailor could find his line and read the number on it. Victor's outlines with $\frac14$, $\frac12$ and $\frac34$ are lines of the same kind, only that they carry a shade of grey.
+**The captain with the lines.** In September 1699 the astronomer Edmond Halley sailed out to explore the shores of the Atlantic, and he came back a year later. A compass needle does not point exactly to the north, and the error is not the same in each place. Halley published charts of this variation of the compass. They were the first charts with lines through the places where this error is the same. A sailor could find his line and read the number on it. Victor's outlines with $\frac14$, $\frac12$ and $\frac34$ are lines of the same kind, only that they carry a shade of grey.
 
 *Source: J J O'Connor and E F Robertson, Edmond Halley, MacTutor History of Mathematics Archive, University of St Andrews, mathshistory.st-andrews.ac.uk.*
