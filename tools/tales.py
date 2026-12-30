@@ -17,7 +17,9 @@ uv run tools/tales.py atlas                 make docs/atlas.md again from world/
 
 import argparse
 import fcntl
+import hashlib
 import html
+import inspect
 import json
 import os
 import re
@@ -702,6 +704,49 @@ def build_pdf(volume, lang, version):
     return target, int(pages[1]) if pages else 0
 
 
+def digest(*parts):
+    """One checksum of texts, bytes and files. The length of each part goes in too, so that two lists never look the same."""
+    total = hashlib.sha256()
+    for part in parts:
+        data = part.read_bytes() if isinstance(part, Path) else part.encode() if isinstance(part, str) else part
+        total.update(b"%d:" % len(data) + data)
+    return total.hexdigest()
+
+
+def shared_key(kind):
+    """What all books of a kind depend on: the versions of the tools, the templates and the code that makes the book."""
+    pins = [line for line in (ROOT / "EDITION").read_text(encoding="utf-8").splitlines() if not line.startswith("handbook_tag")]
+    files = [ROOT / "web/epub.css"] if kind == "epub" else [p for p in sorted((ROOT / "tex").iterdir()) if p.is_file()]
+    code = [inspect.getsource(f) for f in (tool, whole_numbers, assemble, place, cover, metadata, {"epub": build_epub, "pdf": build_pdf}[kind])]
+    return digest("\n".join(pins), *files, *code)
+
+
+def book_key(volume, lang, kind, shared):
+    """The checksum of all that a book is made of, but not of the version that is printed in it."""
+    used = []
+
+    def picture(tale, name):
+        used.append(tale.path / "figs" / name)
+        return used[-1].relative_to(ROOT).as_posix()
+
+    text = assemble(volume, lang, picture)
+    return digest(shared, text, json.dumps(metadata(volume, lang, "")), ROOT / "figs/covers" / f"{volume.code}-{lang}.svg", *used)
+
+
+def last_release(folder):
+    """The file books.json of the last release, with only the books whose file is there and has the right checksum."""
+    path = Path(folder or "") / "books.json"
+    data = json.loads(path.read_text(encoding="utf-8")) if folder and path.exists() else {}
+    if data.get("format") != 1:
+        return {"books": {}, "pages": {}}
+    data["books"] = {n: b for n, b in data["books"].items() if (path.parent / n).is_file() and digest_file(path.parent / n) == b["sha256"]}
+    return data
+
+
+def digest_file(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
 def build(args):
     vols = volumes(args.names)
     BUILD.mkdir(exist_ok=True)
@@ -709,32 +754,53 @@ def build(args):
     if "web" in kinds:
         build_web(vols, args.version)
     report = {v.code: {"title": v.meta["title"]["en"], "handbook": v.meta["handbook"], "level": v.level, "tales": len(v.tales) - v.workshops,
-                       "all": sum(k[0] == v.code for k in handbook()), "chapters": len(v.chapters), "pages": {}, "files": {}} for v in vols}
+                       "all": sum(k[0] == v.code for k in handbook()), "chapters": len(v.chapters), "pages": {}, "files": {}, "since": {}} for v in vols}
     jobs = [(k, v, lang) for k in ("pdf", "epub") if k in kinds for v in vols for lang in LANGS]
+    last, shared, books, made = last_release(args.reuse)["books"], {k: shared_key(k) for k in ("pdf", "epub")}, {}, []
 
     def one(job):
         kind, volume, lang = job
-        if kind == "epub":
-            return job, build_epub(volume, lang, args.version), 0
-        return job, *build_pdf(volume, lang, args.version)
+        name, key = volume.file(lang, kind), book_key(volume, lang, kind, shared[kind])
+        old = last.get(name)
+        if old and old["key"] == key:
+            shutil.copy(Path(args.reuse) / name, BUILD / name)
+            return job, old, False
+        path, pages = (build_epub(volume, lang, args.version), 0) if kind == "epub" else build_pdf(volume, lang, args.version)
+        return job, {"key": key, "sha256": digest_file(path), "version": args.version, "pages": pages}, True
 
     with ThreadPoolExecutor(WORKERS) as pool:
-        for (kind, volume, lang), path, pages in pool.map(one, jobs):
+        for (kind, volume, lang), book, new in pool.map(one, jobs):
+            path = BUILD / volume.file(lang, kind)
+            books[path.name] = book
             report[volume.code]["files"][f"{lang}.{kind}"] = path.name
+            report[volume.code]["since"][f"{lang}.{kind}"] = book["version"]
             if kind == "pdf":
-                report[volume.code]["pages"][lang] = pages
-            print(f"{path.name}: {path.stat().st_size // 1024} KB" + (f", {pages} pages" if pages else ""))
+                report[volume.code]["pages"][lang] = book["pages"]
+            if new:
+                made.append(path.name)
+            print(f"{path.name}: {path.stat().st_size // 1024} KB" + (f", {book['pages']} pages" if book["pages"] else "")
+                  + ("" if new else f", not changed since {book['version']}"))
+    if jobs:
+        print(f"books: {len(made)} made, {len(jobs) - len(made)} taken from the last release")
+    (BUILD / "made.txt").write_text("".join(f"{name}\n" for name in made), encoding="utf-8")
+    (BUILD / "books.json").write_text(json.dumps({"format": 1, "books": books, "pages": {}}, indent=1) + "\n", encoding="utf-8")
     (BUILD / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
     return False
+
+
+def numbers(version):
+    return [int(n) for n in re.findall(r"\d+", version)]
 
 
 def notes(args):
     report = json.loads((BUILD / "report.json").read_text(encoding="utf-8"))
     base = f"https://github.com/tamnd/math3-tales/releases/download/{args.version}"
-    print("| Volume | Handbook | Tales | Pages | English | Vietnamese |\n| --- | --- | --- | --- | --- | --- |")
+    print("| Volume | Handbook | Tales | Pages | English | Vietnamese | Changed in |\n| --- | --- | --- | --- | --- | --- | --- |")
     for code, r in report.items():
         links = [" · ".join(f"[{k.upper()}]({base}/{r['files'][f'{lang}.{k}']})" for k in ("pdf", "epub") if f"{lang}.{k}" in r["files"]) for lang in LANGS]
-        print(f"| {code} {r['title']} | {r['handbook']} | {r['tales']} of {r['all']} | {r['pages'].get('en', '')} | {links[0]} | {links[1]} |")
+        changed = max(r["since"].values(), key=numbers, default="")
+        print(f"| {code} {r['title']} | {r['handbook']} | {r['tales']} of {r['all']} | {r['pages'].get('en', '')} | {links[0]} | {links[1]} | {changed} |")
+    print("\nA book that did not change is the same file as in the release of the last column, and has the number of that release on its second page.")
     print(f"\nThe web edition, with the plays: [math3-tales-web.zip]({base}/math3-tales-web.zip). Unzip it and open `index.html`. It needs no network.\n")
     print("These tales are drafts. The numbers are checked by programs. No second person and no test reader has read them yet. "
           "If a sentence stops you, please open an issue.")
@@ -753,11 +819,20 @@ def chrome():
 
 def plays(args):
     """Open each page of the web edition without a window. A play that starts marks its box with data-ready."""
-    browser, bad = chrome(), 0
-    pages = sorted((BUILD / "web").glob("??/*/*.html"))
+    browser, bad, web = chrome(), 0, BUILD / "web"
+    pages = sorted(web.glob("??/*/*.html"))
     if args.names:  # "A1" is a volume, "A1/09" is a chapter, "A1/09-02" is a tale
         starts = tuple(n.lower() + ("" if "/" in n else "/") for n in args.names)
         pages = [p for p in pages if f"{p.parent.name}/{p.stem}".lower().startswith(starts)]
+    kit = digest(*sorted((web / "kit").iterdir()))
+
+    def key(page):
+        folder = web / page.parent.name / page.stem
+        return digest(kit, page, *(p for p in sorted(folder.rglob("*")) if p.is_file()))
+
+    keys = {str(p.relative_to(web)): key(p) for p in pages}
+    known = last_release(args.reuse)["pages"]
+    pages, everything = [p for p in pages if known.get(name := str(p.relative_to(web))) != keys[name]], len(pages)
     turn = (Path(tempfile.gettempdir()) / "math3-tales-plays.lock").open("w")
     fcntl.flock(turn, fcntl.LOCK_EX)  # several checkouts on one computer take turns
 
@@ -785,8 +860,13 @@ def plays(args):
                 bad += 1
                 print(f"{page.relative_to(BUILD)}: {boxes} plays, {ready} started" + (f", {wide[1]} px too wide for a phone" if wide else ""))
     shutil.rmtree(BUILD / "chrome", ignore_errors=True)
-    print(f"tales plays: {len(pages)} pages, {bad} bad")
-    return bool(bad) or not pages
+    path = BUILD / "books.json"
+    if path.exists() and not bad:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        path.write_text(json.dumps(data | {"pages": keys}, indent=1) + "\n", encoding="utf-8")
+    same = everything - len(pages)
+    print(f"tales plays: {len(pages)} pages, {bad} bad" + (f", {same} are the same as in the last release" if same else ""))
+    return bool(bad) or not everything
 
 
 def look(args):
@@ -905,9 +985,11 @@ def main():
     p.add_argument("names", nargs="*")
     p.add_argument("--only", default="web,epub,pdf")
     p.add_argument("--version", default="draft")
+    p.add_argument("--reuse", metavar="FOLDER", help="the files of the last release: a book whose content did not change is taken from there")
     p.set_defaults(run=build)
     p = sub.add_parser("plays")
     p.add_argument("names", nargs="*", help="A1 for a volume, A1/09 for a chapter, A1/09-02 for a tale; no name for all pages")
+    p.add_argument("--reuse", metavar="FOLDER", help="the files of the last release: a page that is the same as there is not opened again")
     p.set_defaults(run=plays)
     p = sub.add_parser("look")
     p.add_argument("names", nargs="+", help="A1/09 for a chapter, A1/09-02 for a tale")
