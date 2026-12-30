@@ -87,5 +87,5 @@ if __name__ == '__main__':
         way.append(x)
     assert way == [(0, 1), (-1, 1), (-1, 0), (0, -1), (1, -1), (1, 0)]
     # puzzle 9: two orders with one weight and one price
-    assert go(SCALES, (0, 18, 0)) == go(SCALES, (11, 0, 5)) == (36, 54)
+    assert go(SCALES, (0, 20, 0)) == go(SCALES, (11, 2, 5)) == (40, 60)
     print('all sums agree')

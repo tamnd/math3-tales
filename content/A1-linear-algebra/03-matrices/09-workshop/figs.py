@@ -5,13 +5,13 @@ from sums import HOUSE, MIRROR, NEXT, ROOF, SLEEP, WIND, det, go, positions
 TEXT = {
     'en': dict(
         cut1='first cut', cut2='second cut', out='6 wide, 3 high', up='pattern side up', down='smooth side up', start='start',
-        turn='turn', over='turn over',
+        turn='turn', over='turn over', wishes=['in the mirror', 'asleep', 'in the wind', 'two steps to the right', 'a higher roof'],
         titles=['Five dashed houses beside the small house, numbered from 1 to 5: in the mirror, lying, leaning, two steps to the right, and with a higher roof',
                 'A leaning window is cut twice and its pieces are moved, until it is a rectangle, 6 wide and 3 high',
                 'Eight positions of a biscuit with a bitten corner, four with the pattern side up and four with the smooth side up, joined by arrows']),
     'vi': dict(
-        cut1='nhát cắt thứ nhất', cut2='nhát cắt thứ hai', out='rộng 6, cao 3', up='mặt có hoa văn ở trên', down='mặt nhẵn ở trên', start='bắt đầu',
-        turn='quay', over='lật',
+        cut1='nhát cắt thứ nhất', cut2='nhát cắt thứ hai', out='rộng 6, cao 3', up='mặt hoa ngửa lên', down='mặt nhẵn ngửa lên', start='bắt đầu',
+        turn='quay', over='lật', wishes=['trong gương', 'nằm ngủ', 'trong gió', 'sang phải hai bước', 'mái cao hơn'],
         titles=['Năm ngôi nhà nét đứt bên cạnh ngôi nhà nhỏ, đánh số từ 1 đến 5: trong gương, nằm, nghiêng, dời sang phải hai ô, và mái cao hơn',
                 'Một khung cửa nghiêng được cắt hai lần và ghép lại thành hình chữ nhật rộng 6, cao 3',
                 'Tám tư thế của chiếc bánh quy bị cắn một góc, bốn tư thế mặt hoa văn ở trên, bốn tư thế mặt nhẵn ở trên, nối với nhau bằng mũi tên']),
@@ -33,14 +33,15 @@ def dashed(s, points, colour=INK):
 
 
 def wishes(t, num):
-    s, u, left = Sheet(700, 200), 32, 28
+    s, u, left = Sheet(700, 216), 32, 28
     goals = [[go(m, p) for p in HOUSE] for m in (MIRROR, SLEEP, WIND)] + [list(NEXT), list(ROOF)]
     for n, (goal, (a, b)) in enumerate(zip(goals, ((-2, 2), (-2, 2), (0, 3), (0, 4), (0, 2)), strict=True), 1):
         p = net(s, left - a * u, 158, u, (a, b), (0, 4))
         s.poly([p(q) for q in HOUSE], BLUE, BLUE, 1.5, .25)
         dashed(s, [p(q) for q in goal])
         s.dot(*p((0, 0)), INK, 4.5)
-        s.text(left + (b - a) * u / 2, 188, str(n), size=18, bold=True)
+        s.text(left + (b - a) * u / 2, 186, str(n), size=18, bold=True)
+        s.text(left + (b - a) * u / 2, 207, t['wishes'][n - 1], size=14)
         left += (b - a) * u + 24
     return s
 
@@ -71,6 +72,7 @@ def scissors(t, num):
             poly(((x, 3), (9, 3), (9, 6)), BLUE)
             poly(((3, 4), (6, 5), (x, 6), (3, 6)), SAND)
             poly(((6, 5), (9, 6), (x, 6)), BLUE)
+            s.poly([p(q) for q in ((3, 4), (9, 6), (3, 6))], 'none', ORANGE, 3.5)
             s.text(left + 3 * u, 212, t['out'], bold=True)
     for x in (232, 424):
         s.arrow(x - 8, 110, x + 22, 110, INK, 2.5)

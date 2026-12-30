@@ -22,15 +22,13 @@ Oliver wanted to begin drawing at once. Alice first made a table out of the map.
 
 A net of places and roads like this is called a **graph**, and the table is its **adjacency matrix**. (Adjacent means lying next to each other.) We call it $M$. The first row tells what one sees from the square: a road to the wood, a road to the bridge, nothing else. If you add up a row, you get the number of roads that begin there. Because one can walk each road in both directions, the table is its own mirror image in the main diagonal, which means that $M$ is symmetric.
 
-The envelope can now be thrown away, for everything that we need is in the table. It does not say that the wood is dark or that the bridge is long. It only says what is joined to what.
+One could do without the envelope now, for everything that we need is in the table. It does not say that the wood is dark or that the bridge is long. It only says what is joined to what.
 
 ## Thomas forgets a letter
 
 On Thursday Thomas took three roads, wood, bridge, castle. On Friday he took bridge, wood, castle. Then there was trouble, because on Saturday he had just reached the wood when he noticed that a letter was still lying on the well in the square. He went back for it, came to the wood a second time and went on to the castle. He was very pleased. That was four roads, and he had never gone this way before.
 
-Oliver said that it did not count, because he had been in the wood twice. Thomas said that his feet had counted it.
-
-One needs two words here. A **walk** is any row of roads in which each road begins where the last one ended. It may use a place or a road again. Thomas's walk on Saturday was A, B, A, B, D. A **path** may not come to any place twice. From A to D there are only four paths, the ones that Thomas had walked from Monday to Friday. In this tale we count walks, and the number of roads in a walk is called its **length**. If a road is used twice, it counts twice.
+Oliver said that this was no new way, because Thomas had been in the wood twice. Does it count or does it not? That depends on what one wants to count, and so one needs two words. A **walk** is any row of roads in which each road begins where the last one ended. It may use a place or a road again. Thomas's walk on Saturday was A, B, A, B, D. A **path** may not come to any place twice. From A to D there are only four paths, the ones that Thomas had walked from Monday to Friday. In this tale we count walks, and the number of roads in a walk is called its **length**. If a road is used twice, it counts twice.
 
 ![Figure 2. On the left the path A, B, C, D. On the right the walk of Saturday, A, B, A, B, D. The road between A and B is used three times.](figs/02-en.svg)
 
@@ -43,34 +41,34 @@ One needs two words here. A **walk** is any row of roads in which each road begi
 | And stood in the square, because there were but two.
 |
 | On Thursday the wood and the bridge, one by one,
-| On Friday the bridge and the wood, and was done.
+| On Friday the bridge, then the wood in the sun.
 | On Saturday morning I turned round and ran
 | For a letter, and thus a new system began.
 :::
 
 ## Oliver runs out of paper
 
-There were ten walks of length four. Oliver found eight of them, then nine, then the third one again. He had filled the envelope, the back of a bill and his left sleeve, and he could not say whether he was finished. That is the trouble with drawing. When nobody finds another one, it does not mean that there is no other one.
+How many walks of length four lead to the castle? Oliver wanted to write them all down. He began with A, B, A, B, D, found eight, then nine, and then the third one again. He had filled the envelope, the back of a bill and his left sleeve, and he could not say whether he was finished. That is the trouble with lists. When nobody finds another one, it does not mean that there is no other one.
 
-Professor Abel had been sitting on the edge of the well and proposed to multiply the table by itself. Oliver did not think much of this. In row A and column D there is a 0, and no multiplication, he said, makes something out of 0. But a matrix is not multiplied entry by entry. One goes along a row of the first and down a column of the second:
-
-$$M^2=\begin{pmatrix}2&1&1&2\\1&3&2&1\\1&2&3&1\\2&1&1&2\end{pmatrix}\qquad M^3=\begin{pmatrix}2&5&5&2\\5&4&5&5\\5&5&4&5\\2&5&5&2\end{pmatrix}$$
-
-In row A and column D of $M^2$ this gives $0\cdot0+1\cdot1+1\cdot1+0\cdot0=2$. Something has come out of the 0 after all, and it is Monday and Tuesday. In the same place of $M^3$ there is again a 2, and those are Thursday and Friday. Is this an accident?
+Professor Abel had been sitting on the edge of the well, and he proposed to look only at the last road. The castle can be reached only from the wood or from the bridge. So whoever comes to the castle after three roads stood in the wood or on the bridge after two. With two roads one comes to the wood in one way, A, C, B, and to the bridge in one way, A, B, C. Each of these two walks goes on to the castle in one way, and there are no others. So there are $1+1=2$ walks of length three, and Thomas knows them both, from Friday and from Thursday.
 
 ## Who stood where, one road before
 
-Think of the last road. The castle can be reached only from the wood or from the bridge. So whoever comes to the castle after three roads stood in the wood or on the bridge after two. We need only ask how many ways led there. In the first row of $M^2$ there is a 1 for the wood and a 1 for the bridge. Each of these walks goes on to the castle in one way, and there are no others. So there are $1+1=2$.
-
-Now look at what the multiplication does. The first row of $M^2$ is $(2,1,1,2)$, the walks of length two from the square to A, B, C and D. The last column of $M$ is $(0,1,1,0)$, and it says from where a road leads to the castle:
+Now the same question for all four places and not only for two. After two roads Thomas can also be back on the square, in two ways, or already at the castle, in two ways. In the order A, B, C, D the walks of length two make the row $(2,1,1,2)$. From where does a road lead to the castle? The last column of $M$ says it, $(0,1,1,0)$. Multiply the numbers that belong to the same place, and add:
 
 $$2\cdot0+1\cdot1+1\cdot1+2\cdot0=2$$
 
-It is the same question. The numbers 0 let through nobody who has no road, and the numbers 1 let through everybody who has one. Row times column adds up over all places where one could have stood one road before.
+The numbers 0 let through nobody who has no road, and the numbers 1 let through everybody who has one. But this is a row times a column, as in tale 3.2. The row $(2,1,1,2)$ itself comes about in the same way, out of the first row of $M$ and the four columns of $M$. And what is right for the square is right for the other three places. This is why one would multiply the table by itself.
 
-This gives the next number each time, for each pair of places. $M$ itself counts the walks of length one, $M^2=M\cdot M$ those of length two, $M^3=M^2\cdot M$ those of length three, and so on. **The entry of $M^k$ in row $i$ and column $j$ is the number of walks of length $k$ from place $i$ to place $j$.**
+Oliver did not think much of this. In row A and column D there is a 0, and no multiplication, he said, makes something out of 0. But a matrix is not multiplied entry by entry. One goes along a row of the first and down a column of the second:
 
-![Figure 3. One road before the castle: 5 walks of length three lead to the wood and 5 to the bridge. So 10 walks of length four lead to the castle.](figs/03-en.svg)
+$$M^2=\begin{pmatrix}2&1&1&2\\1&3&2&1\\1&2&3&1\\2&1&1&2\end{pmatrix}\qquad M^3=\begin{pmatrix}2&5&5&2\\5&4&5&5\\5&5&4&5\\2&5&5&2\end{pmatrix}$$
+
+In row A and column D of $M^2$ this gives $0\cdot0+1\cdot1+1\cdot1+0\cdot0=2$. Something has come out of the 0 after all, and it is the two ways of Monday and Tuesday. In the same place of $M^3$ there is again a 2, and those are the ways of Thursday and Friday.
+
+Each further multiplication adds one road, for each pair of places. $M$ itself counts the walks of length one, $M^2=M\cdot M$ those of length two, $M^3=M^2\cdot M$ those of length three, and so on. **The entry of $M^k$ in row $i$ and column $j$ is the number of walks of length $k$ from place $i$ to place $j$.**
+
+![Figure 3. One road before the castle: 5 walks of length three lead to the wood and 5 to the bridge, and each dashed arrow stands for all five. So 10 walks of length four lead to the castle.](figs/03-en.svg)
 
 For Thomas we need only the first row, and we can go on as long as we like. Under B we always write the sum of what stood under A, C and D in the line above. Under D we write the sum of B and C.
 
@@ -84,34 +82,34 @@ For Thomas we need only the first row, and we can go on as long as we like. Unde
 
 Whoever continues to the tenth line finds 2,330 under D. Thomas looked at his boots and said that three or four roads would do for the present.
 
-Oliver looked for his tenth walk and found it, because now he knew that there was one. It was C, D, C, D after the square. It passes the castle and turns round. Thomas said that on such a day the castle would get its letters a little later.
+Oliver looked for his tenth walk and found it, because now he knew that there was one. It was A, C, D, C, D, which comes to the castle, turns round and comes to it again. Thomas said that on such a day the castle would get its letters a little later.
 
 ![Figure 4. The number of walks from the square to the castle for each length.](figs/04-en.svg)
 
 ## What else the tables know
 
-The numbers on the main diagonal of $M^2$ are 2, 3, 3, 2. They count the walks of length two from a place back to itself, and there is only one way to do that: go out along a road and come back along it. So these are the numbers of roads at each place.
+The numbers on the main diagonal of $M^2$ are 2, 3, 3, 2. They count the walks of length two from a place back to itself, and there is only one kind of way to do that: go out along a road and come back along the same one. So these are the numbers of roads at each place.
 
-On the main diagonal of $M^3$ there are 2, 4, 4, 2. To be home again after three roads, one has to go round a triangle. From the square there are two such rounds, A, B, C, A and A, C, B, A, and they are the same triangle in two directions. Each triangle can also begin at any of its three corners, so it is counted $3\cdot2=6$ times in all. The sum is $2+4+4+2=12$, and $12:6=2$. There are two triangles on the map.
+On the main diagonal of $M^3$ there are 2, 4, 4, 2. To be home again after three roads, one has to go round a triangle. From the square there are two such rounds, A, B, C, A and A, C, B, A, and they are the same triangle in two directions. Each triangle can also begin at any of its three corners, so it is counted $3\cdot2=6$ times in all. The sum is $2+4+4+2=12$, and a sixth of 12 is 2. There are two triangles on the map.
 
 ![Figure 5. The two triangles A, B, C and B, C, D. The green numbers count the walks that come home after three roads.](figs/05-en.svg)
 
-The tables also know how far apart two places are. By the **distance** we mean the smallest number of roads from one to the other. In row A and column D, $M$ has a 0 and $M^2$ has a 2, so the castle is at distance 2. The first table in which the 0 has gone gives the distance.
+The tables also know how far apart two different places are. By the **distance** we mean the smallest number of roads from one to the other. Take the tables $M$, $M^2$, $M^3$ in turn, and look at the same entry in each. In row A and column D, $M$ has a 0 and $M^2$ has a 2, so the castle is at distance 2. The first table that has no 0 there gives the distance. With four places one need not look further than $M^3$, because a shortest way comes to no place twice and so has three roads at most. If the 0 is still there, no way leads from the one place to the other.
 
 One must be careful with a 0. Thomas has a sister who lives in a hamlet of two houses with one road between them. After one road he is at the other house, after two he is back, after three he is over there again. So for the other house the tables show 1, 0, 1, 0, 1, 0 for ever. A 0 in $M^k$ says only that there is no walk of *exactly* $k$ roads. It does not say that one cannot get there.
 
 ## The slide, and larger nets
 
-In winter the children of the castle slide on tea trays from the castle down to the square. Up that way nobody can go. Alice wrote this road into the table, a 1 in row D and column A, and in row A and column D the 0 stayed. The table is no longer symmetric. With one-way roads one must remember that the row is *from* and the column is *to*. Everything else stays right, because we asked only from where a road leads to the last place.
+In winter the children of the castle slide on tea trays from the castle down to the square. Up that way nobody can go. Alice wrote this road into the table, a 1 in row D and column A, and in row A and column D the 0 stayed. The table is no longer symmetric. With one-way roads one must remember that the row is *from* and the column is *to*. The counting stays right, because we asked only from where a road leads to the last place. Only the two rules about the main diagonal need roads that go both ways.
 
 ![Figure 6. The slide goes only down. In the table it is one entry and not two.](figs/06-en.svg)
 
-Nobody needs a table for four places if he has a morning and an envelope. But not every net can be drawn. A country has thousands of stations, and there are more pages with links than anybody can look at. A table does not become unclear when it grows, and a computer can multiply it.
+Nobody needs a table for four places if he has a morning and an envelope. But not every net can be drawn. A country has thousands of stations, and there are more pages with links than anybody can look at. A table of that size is no pleasure to look at either, but a computer can multiply it.
 
 | Places | A road from one to the other | An entry of $M^2$ tells |
 |---|---|---|
 | Stations | A train that goes straight there | In how many ways one can get there with one change |
-| People | They know each other | How many friends two people have in common |
+| People | They know each other | How many friends two different people have in common |
 | Pages | A link | In how many ways two clicks lead there |
 
 ## The road so far
@@ -133,7 +131,7 @@ So one can know the number of walks without walking them. It is enough to ask, e
 | They asked the place from which they came.
 :::
 
-With up to five roads Thomas has $2+2+10+18=32$ ways, enough for a month, and for the thirty-second day he has already bought new boots. That seemed to be all. But on the door of the red brick shed there was a note in the professor's writing: open on Saturday afternoon, bring paper, scissors and a biscuit, there will be no explanations. What can one find out with these machines when nobody explains anything?
+With up to five roads Thomas has $2+2+10+18=32$ ways, enough for a month, and for the thirty-second day he has already bought new boots. That seemed to be all. But on the door of the red brick shed there was a note in the professor's writing: open next Saturday afternoon, bring paper, scissors and a biscuit, first you try and only then you ask. What can one find out about these machines with one's own hands?
 
 ## The mathematical secret
 
@@ -160,7 +158,7 @@ The two small letters behind a bracket are an address: $(M^k)_{ij}$ is the entry
 | Entry of $M^k$ | The two places one road before the castle | Count without a list |
 | Main diagonal of $M^2$ | Out along a road and back along it | Count the roads at each place |
 | Main diagonal of $M^3$ | Round a triangle, home after three | Count triangles |
-| First table without the 0 | The castle appears in $M^2$ | Find the distance |
+| First table without a 0 there | The castle appears in $M^2$ | Find the distance of two different places |
 | Not symmetric | The slide on the tea tray | One-way roads, links, currents |
 
 ## Think about it
@@ -175,6 +173,6 @@ The two small letters behind a bracket are an address: $(M^k)_{ij}$ is the entry
 
 ## History notes
 
-**A problem named after a postman.** What is the shortest round by which a postman uses each road at least once and is home again? This is another question about the same maps, and it has a name of its own, the Chinese postman problem. Kwan Mei-Ko had written about the best route for a postman, in a Chinese journal of mathematics, in 1962. Because of this article Alan Goldman, at the National Bureau of Standards of the United States, suggested the name to Jack Edmonds, who was working there. Edmonds liked how catchy it was, and kept it. Thomas would not have liked the problem. He was never looking for the shortest way.
+**A problem named after a postman.** What is the shortest round by which a postman uses each road at least once and is home again? This is another question about the same maps, and it has a name of its own, the Chinese postman problem. Kwan Mei-Ko had written about the best route for a postman, in a Chinese journal of mathematics, in 1962. Because of this article Alan Goldman, at the National Bureau of Standards of the United States, suggested the name to Jack Edmonds, who was working there. Edmonds liked how catchy it was, and kept it.
 
 *Source: P. E. Black (ed.), Dictionary of Algorithms and Data Structures, "Chinese postman problem", National Institute of Standards and Technology.*

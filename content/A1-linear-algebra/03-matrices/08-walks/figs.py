@@ -7,7 +7,7 @@ from sums import M2, M3, M4, M5, ROADS, WITH_SLIDE, M
 GREEN = '#4d7c5a'
 TEXT = {
     'en': dict(
-        places=['square', 'wood', 'bridge', 'castle'], path='path, length 3', walk='walk, length 4', after='after 3 roads', then='after 4 roads', last='the last road',
+        places=['square', 'wood', 'bridge', 'castle'], path='path, length 3', walk='walk, length 4', after='after 3 roads', then='after 4 roads', last='the last road', five='5 walks',
         length='length of the walk', number='walks', turns='rounds of three roads', slide='slide', start='from', to='to', only='only from D to A',
         road=[('Map', 'places and roads'), ('Table M', '1 for a road'), ('Walk or path', 'twice or not'), ('One road before', 'row times column'),
               ('Powers', 'walks of each length'), ('Diagonals', 'roads and triangles')],
@@ -19,13 +19,13 @@ TEXT = {
                 'The map with a slide from D to A, and beside it the table with a new 1 in row D and column A',
                 'Six steps: map, table, walk or path, one road before, powers, diagonals']),
     'vi': dict(
-        places=['quảng trường', 'rừng', 'cầu', 'lâu đài'], path='đường đi sơ cấp, độ dài 3', walk='hành trình, độ dài 4', after='sau 3 con đường', then='sau 4 con đường', last='con đường cuối',
-        length='độ dài hành trình', number='số hành trình', turns='số vòng ba con đường', slide='đường trượt', start='từ', to='đến', only='chỉ từ D đến A',
-        road=[('Bản đồ', 'nơi chốn, con đường'), ('Bảng M', 'có đường thì ghi 1'), ('Hai cách đi', 'có trở lại hay không'), ('Trước một đoạn', 'hàng nhân cột'),
-              ('Lũy thừa', 'từng độ dài'), ('Đường chéo chính', 'con đường, tam giác')],
-        titles=['Bốn nơi A, B, C, D và năm con đường AB, AC, BC, BD, CD',
+        places=['quảng trường', 'rừng', 'cầu', 'lâu đài'], path='đường đi sơ cấp, độ dài 3', walk='hành trình, độ dài 4', after='sau 3 đoạn', then='sau 4 đoạn', last='đoạn cuối', five='5 hành trình',
+        length='độ dài hành trình', number='số hành trình', turns='số vòng khép kín gồm ba đoạn', slide='đường trượt', start='từ', to='đến', only='chỉ từ D đến A',
+        road=[('Bản đồ', 'nơi chốn, đoạn đường'), ('Bảng M', 'có đường thì ghi 1'), ('Hai cách đi', 'có trở lại hay không'), ('Trước một đoạn', 'hàng nhân cột'),
+              ('Lũy thừa', 'từng độ dài'), ('Đường chéo chính', 'đếm đoạn đường, tam giác')],
+        titles=['Bốn nơi A, B, C, D và năm đoạn đường AB, AC, BC, BD, CD',
                 'Bên trái là đường đi sơ cấp A, B, C, D với ba mũi tên. Bên phải là hành trình A, B, A, B, D với bốn mũi tên',
-                'Có năm hành trình đến rừng và năm hành trình đến cầu. Từ mỗi nơi có một con đường lên lâu đài, cả thảy là mười',
+                'Có năm hành trình đến rừng và năm hành trình đến cầu. Từ mỗi nơi có một đoạn đường lên lâu đài, cả thảy là mười',
                 'Các cột cho độ dài từ 1 đến 5, cao 0, 2, 2, 10 và 18',
                 'Hai tam giác ABC và BCD tô hai màu. Ở các nơi có ghi các số 2, 4, 4, 2',
                 'Bản đồ có đường trượt từ D đến A, bên cạnh là bảng có thêm số 1 ở hàng D, cột A',
@@ -107,6 +107,8 @@ def last_stop(t, num):
     s.text(46, 130, 'A', size=20, bold=True)
     s.arrow(70, 112, 142, 74, GREY, 2.5, dash='6 5')
     s.arrow(70, 134, 142, 172, GREY, 2.5, dash='6 5')
+    for y in (60, 200):
+        s.text(94, y, t['five'], '#666', size=14)
     s.text(245, 22, t['after'], '#666', size=15)
     s.text(579, 80, t['then'], '#666', size=15)
     s.text(420, 236, t['last'], ORANGE, size=15, bold=True)
