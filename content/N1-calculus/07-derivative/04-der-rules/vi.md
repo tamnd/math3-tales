@@ -80,7 +80,7 @@ Sau vách bếp là dãy bánh răng. Trên trục bánh xe nước có một b�
 
 Không thể là $4+3$ được, vì cặp thứ hai lấy *mỗi* vòng trong bốn vòng kia mà làm thành ba. Xe đạp cũng vậy: $44$ răng ở đĩa trước và $11$ răng ở líp sau thì mỗi vòng đạp cho $4$ vòng bánh xe. Mỗi vòng bánh xe đi $2{,}1$ mét, nên mỗi vòng đạp đi được $8{,}4$ mét.
 
-Với bánh tròn, chỗ nào thừa số cũng như nhau. Nhưng bà thợ xay còn mấy bánh kéo cái sàng, có hình vỏ ốc sên, chỗ hẹp chỗ rộng. Khi trục thứ nhất ở $x$ thì trục thứ hai ở $y=x^2$. Khi trục thứ hai ở $y$ thì trục thứ ba ở $y^3$. Bây giờ thừa số phụ thuộc vào chỗ đang đứng. Tại $x=1$, cặp thứ nhất có thừa số $2x=2$. Lúc ấy trục thứ hai cũng ở $1$, và tại đó cặp thứ hai có thừa số $3y^2=3$. Cả dãy có thừa số $6$ không?
+Với bánh tròn, chỗ nào thừa số cũng như nhau. Nhưng bà thợ xay còn hai bánh kéo cái sàng, có hình vỏ ốc sên, chỗ hẹp chỗ rộng. Khi trục thứ nhất ở $x$ thì trục thứ hai ở $y=x^2$. Khi trục thứ hai ở $y$ thì trục thứ ba ở $y^3$. Bây giờ thừa số phụ thuộc vào chỗ đang đứng. Tại $x=1$, cặp thứ nhất có thừa số $2x=2$. Lúc ấy trục thứ hai cũng ở $1$, và tại đó cặp thứ hai có thừa số $3y^2=3$. Cả dãy có thừa số $6$ không?
 
 | Trục thứ nhất | Trục thứ hai | Trục thứ ba | Độ thay đổi của trục ba, chia cho của trục một |
 |---:|---:|---:|---:|
@@ -96,7 +96,7 @@ $$\bigl(f(g(x))\bigr)'=f'(g(x))\cdot g'(x).$$
 
 ## Khi bánh giữa đứng yên
 
-Vì sao lúc nào cũng thế? Ai cũng muốn viết tỉ số của cả dãy thành tích của hai tỉ số, rồi giản ước độ thay đổi của bánh giữa. Nhưng bánh giữa có thể đứng yên trong khi bánh đầu vẫn quay. Khi ấy độ thay đổi bằng $0$, và ta đã chia cho $0$. Chiếc kim run của Chương 7.3 thậm chí cứ đi qua mức cũ hết lần này đến lần khác trên đường tiến về bản lề.
+Vì sao lúc nào cũng thế? Ai cũng muốn viết tỉ số của cả dãy thành tích của hai tỉ số, rồi giản ước độ thay đổi của bánh giữa. Nhưng bánh giữa có thể đứng yên trong khi bánh đầu vẫn quay. Khi ấy độ thay đổi bằng $0$, và ta đã chia cho $0$. Cây kim rung của Chương 7.3 thậm chí cứ đi qua mức cũ hết lần này đến lần khác trên đường tiến về bản lề.
 
 Lúc này sợi chỉ của Chương 7.2 giúp được. Cho bánh giữa ở $b=g(a)$. Với hàm số bên ngoài, ta có độ dốc $q(y)$ của sợi chỉ căng từ điểm $b$, và
 
@@ -142,11 +142,11 @@ Người ta cắt Oliver ra khỏi tấm bột, và chiếc bánh cuộn đượ
 > **Quy tắc đạo hàm của hàm hợp.** Nếu $g$ khả vi tại $a$ và $f$ khả vi tại $g(a)$ thì $f(g(x))$ khả vi tại $a$, và
 > $$\bigl(f\circ g\bigr)'(a)=f'\bigl(g(a)\bigr)\cdot g'(a).$$
 
-Kí hiệu $f\circ g$ nghĩa là "$g$ trước, $f$ sau", nên phải đọc từ phải sang. Đặt $u=g(x)$ và $y=f(u)$, người ta còn viết $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$. Trông như thể $du$ được giản ước. Cách viết ấy giúp ta nhớ, còn chứng minh thì đi đường khác.
+Ký hiệu $f\circ g$ nghĩa là "$g$ trước, $f$ sau", nên phải đọc từ phải sang. Đặt $u=g(x)$ và $y=f(u)$, người ta còn viết $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$. Trông như thể $du$ được giản ước. Cách viết ấy giúp ta nhớ, còn chứng minh thì đi đường khác.
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Đạo hàm của tích | Hai dải, và một góc biến mất | Diện tích, và mọi thứ kiểu "cái này nhân cái kia" |
 | $\left(\frac1g\right)'$ | Tấm bột mỏng dần | Thương, kiểu "cái này trên mỗi cái kia" |
@@ -170,6 +170,6 @@ Kí hiệu $f\circ g$ nghĩa là "$g$ trước, $f$ sau", nên phải đọc t�
 
 *Nguồn: Vitruvius, "The Ten Books on Architecture", bản dịch của M. H. Morgan, Quyển X, Chương V, Project Gutenberg.*
 
-**Quy tắc không kèm lí do.** Trong một bản thảo ngày 21 tháng 11 năm 1675, Gottfried Wilhelm Leibniz ghi lại quy tắc đạo hàm của tích. Mùa thu năm sau, ông có quy tắc cho lũy thừa, kể cả khi số mũ là phân số. Năm 1684, ông in các quy tắc cho lũy thừa, tích và thương trên tạp chí Acta Eruditorum, nhưng không kèm chứng minh. Jacob Bernoulli gọi bài ấy là một câu đố hơn là một lời giải thích. Chữ $d$ trong bài đến nay vẫn dùng: trong $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$, chữ ấy xuất hiện sáu lần.
+**Quy tắc không kèm lý do.** Trong một bản thảo ngày 21 tháng 11 năm 1675, Gottfried Wilhelm Leibniz ghi lại quy tắc đạo hàm của tích. Mùa thu năm sau, ông có quy tắc cho lũy thừa, kể cả khi số mũ là phân số. Năm 1684, ông in các quy tắc cho lũy thừa, tích và thương trên tạp chí Acta Eruditorum, nhưng không kèm chứng minh. Jacob Bernoulli gọi bài ấy là một câu đố hơn là một lời giải thích. Chữ $d$ trong bài đến nay vẫn dùng: trong $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$, chữ ấy xuất hiện sáu lần.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Gottfried Wilhelm von Leibniz", MacTutor.*

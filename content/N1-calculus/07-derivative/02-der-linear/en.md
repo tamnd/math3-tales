@@ -49,7 +49,7 @@ Now we can say what is meant. A function has a **straight-line approximation** a
 
 Oliver had a better line. He laid a ruler through two marks, the one of ten seconds and the one of eleven. This line has the slope $2.1$. It is right at both ends, and the tangent is right at one only. Twice right, he said, is more than once.
 
-After one second his ruler wins, in fact: its error there is $0$. After a tenth of a second it says $10.21$, the cork is at $10.201$, and the tangent is nine times nearer. Of course both errors go to $0$ when $h$ does. Each line through the point has that much. So "the error goes to $0$" is a cheap condition. What counts is the error in comparison with $h$.
+After one second his ruler wins, in fact: its error there is $0$. After a tenth of a second it says $10.21$, the cork is at $10.201$, and the tangent is nine times nearer. Both errors go to $0$ when $h$ does, but each line through the point has that much. So "the error goes to $0$" is a cheap condition. What counts is the error in comparison with $h$.
 
 | $h$ in seconds | Tangent: error divided by $h$ | Oliver's ruler: error divided by $h$ |
 |---:|---:|---:|

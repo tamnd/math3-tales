@@ -105,7 +105,7 @@ $$\bigl(\sqrt[n]y\bigr)'=\frac1{n\,\bigl(\sqrt[n]y\bigr)^{n-1}}=\frac1n\,y^{\fra
 
 Chẳng hạn, tại $8$ căn bậc ba có đạo hàm $\frac1{3\cdot2^2}=\frac1{12}$. Dạng cuối cùng trông như quy tắc lũy thừa với số mũ $\frac1n$. Nhờ quy tắc của hàm hợp ở Chương 7.4, quy tắc ấy đúng cho mọi phân số: $x^{\frac pq}$ là lũy thừa bậc $p$ của căn bậc $q$, và với $x>0$ ta được $(x^r)'=r\,x^{r-1}$ cho mỗi số hữu tỉ $r$.
 
-## Cuốn sổ của người bà
+## Cuốn sổ của bà nội
 
 Trên giá còn một cuốn sổ thứ hai, của bà nội bà thợ xay. Cụ không bắt đầu với cối đứng yên, và cụ mở cửa nước mạnh tay hơn. Sau $t$ giờ cụ có $t+t^3$ bao. Lúc nào thì cụ có $s$ bao? Phải giải $t+t^3=s$ để tìm $t$, mà phương trình này không có công thức nào đơn giản. Oliver đã định cất cuốn sổ lên giá.
 
@@ -141,7 +141,7 @@ Bao thứ mười nằm lên xe trượt sớm hơn giờ đi năm phút. Cạnh
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Hàm số ngược | Cuốn sổ đọc từ phải sang trái | Hỏi "bao giờ?" thay vì "bao nhiêu?" |
 | Độ dốc $\frac1m$ | Tam giác bị lật | Tốc độ của hàm ngược |

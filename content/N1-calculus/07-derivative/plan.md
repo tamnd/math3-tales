@@ -35,7 +35,7 @@ N1, Chapter 7, sections 7.1 to 7.6 and the workshop. This page is for writers. T
 | 7.6 | Higher derivatives of polynomials, 1/x, the product | | The cork, a table |
 | 7.6 | The classes C¹, C² and so on, a ladder with real steps | Smooth once is smooth for ever | Three starts of the sledge |
 | 7.6 | At a joint each order needs its own check with the quotient | The two formulas agree at the joint, so all is well | The third start and the fourth |
-| Workshop | The two sides of an instant, a strip of paper as a tangent, the skin of a square of butter, and cups of water | | The day after |
+| Workshop | The two sides of an instant, a mirror that finds a right angle to the tangent, the skin of a cube of sugar | Two sides that agree are enough | The Sunday on which the mill stands still |
 
 ## Things that must agree
 
@@ -45,6 +45,7 @@ N1, Chapter 7, sections 7.1 to 7.6 and the workshop. This page is for writers. T
 - 7.4: gears between the wheel and the stone, 48 teeth to 12, then 36 to 12, so 12 turns for one. The two snail wheels are x² and y³. The dough is 40 by 30 centimetres, and it grows by 1 and by 2 centimetres a second. Its area grows by 110 square centimetres a second.
 - 7.5: after t hours the miller has t²/4 sacks, so t = 2√s. After six hours it is nine sacks, and the next sack takes about 20 minutes. The sledge waits 25 minutes.
 - 7.6: the sledge starts at 0. The four starts are 2t, t², t³/3 and the glued one. The cup shows the speed of the speed: the tea stands slantwise while the sledge gets faster.
-- The answer goes to the wheelwright on this sledge. There are two posts on the road, and a clerk writes the time at each. This opens Chapter 8.
+- The sledge carries nine sacks and then the tenth, and also Professor Abel with his tea, Alice and Oliver. The mule of the miller draws it. It stops at four letter boxes, one for each start.
+- At the bottom of the hill there are two posts, one kilometre apart, with a wood between them. At each post a clerk writes the time to the second. The sledge needs 200 seconds. The clerk says that at one instant at least it went at 5 metres a second exactly. This opens Chapter 8.
 - Largest values are for Chapter 8 and Chapter 9. How far one gets with a given speed is for Chapters 10 and 11.
 - In Vietnamese the guest is "bà thợ xay" and the wheelwright "bác thợ đóng bánh xe". The channel is "máng nước", the cork "nút bấc", the sledge "xe trượt".

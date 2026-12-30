@@ -67,9 +67,9 @@ This is useful because it saves work. The postage for a letter to the wheelwrigh
 
 ## The sentence does not turn round
 
-Oliver learned the sentence by heart, and because it was short he learned it in both directions. No jump, he said, then there is a speed. But the red mark did not jump. At ten it was at $0$ metres, and shortly after ten it was still very near to $0$. The line of the wheel is continuous, and at the corner it has no derivative. So the second direction is false.
+Oliver learned the sentence by heart, and because it was short he learned it in both directions. No jump, he said, then there is a speed. But the red mark did not jump. At ten it was at $0$ metres, and shortly after ten it was still close to $0$. The line of the wheel is continuous, and at the corner it has no derivative. So the second direction is false.
 
-The corner is not the only way to break it. The twelfth plate has a crack that shows another. With the middle of the plate as $0$ it runs like the graph of the cube root $\sqrt[3]x$, the number whose third power is $x$. This line has no jump. But near $0$ it goes up very steeply. The quotient at $0$ is $\frac{\sqrt[3]h}h$:
+The corner is not the only way to break it. The twelfth plate has a crack that shows another. With the middle of the plate as $0$ it runs like the graph of the cube root $\sqrt[3]x$, the number whose third power is $x$. This line has no jump. But near $0$ it goes up more and more steeply. The quotient at $0$ is $\frac{\sqrt[3]h}h$:
 
 | $h$ | $1$ | $\frac18$ | $\frac1{1000}$ | $\frac1{1000000}$ |
 |---|---:|---:|---:|---:|

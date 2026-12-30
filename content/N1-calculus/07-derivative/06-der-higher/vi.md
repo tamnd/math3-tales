@@ -21,7 +21,7 @@ Trà không để ý tới cột số thứ nhất, chỉ để ý tới cột t
 
 ![Hình 1. Ba chiếc chén trên cùng một xe trượt đang đi sang phải. Chỉ khi tốc độ thay đổi, mặt trà mới nghiêng.](figs/01-vi.svg)
 
-Mặt trà nghiêng bao nhiêu? Ở đây ta tin lời vật lí một câu: với gia tốc $a$, mặt trà có độ dốc khoảng $\frac a{10}$. Với $a=2$, độ dốc là $\frac15$. Trong chiếc chén rộng $8$ xentimét, trà ở thành sau khi ấy cao hơn lúc đầu $0{,}8$ xentimét. Chén đầy tới miệng thì không giữ nổi chừng ấy.
+Mặt trà nghiêng bao nhiêu? Ở đây ta tin lời vật lý một câu: với gia tốc $a$, mặt trà có độ dốc khoảng $\frac a{10}$. Với $a=2$, độ dốc là $\frac15$. Trong chiếc chén rộng $8$ xentimét, trà ở thành sau khi ấy cao hơn lúc đầu $0{,}8$ xentimét. Chén đầy tới miệng thì không giữ nổi chừng ấy.
 
 Nút bấc của Chương 7.1 cũng có gia tốc. Quãng đường là $\frac{t^2}{10}$, tốc độ là $\frac t5$, và đạo hàm của tốc độ là $\frac15$, khoảnh khắc nào cũng như nhau. Mỗi giây, nút bấc nhanh thêm một phần năm mét trên giây. Sau đó là gì nữa? Đạo hàm của hằng số $\frac15$ là $0$.
 
@@ -107,13 +107,13 @@ Các lần khởi hành của con la cho thấy nấc nào cũng là nấc thậ
 
 Vì sao phải đòi đạo hàm liên tục? Vì không phải lúc nào cũng được như vậy. Hàm số $x^2\sin\frac1x$ của Chương 7.3, với giá trị $0$ tại $0$, có đạo hàm ở mọi điểm, và tại $0$ đạo hàm bằng $0$. Nhưng ở gần $0$, độ dốc cứ đu đưa giữa gần $-1$ và gần $1$, hết lần này đến lần khác. Vậy đạo hàm có mặt ở mọi điểm mà vẫn không liên tục. (Đạo hàm của sin là cos, điều này Chương 16 sẽ chứng minh.)
 
-Tất cả những thứ ấy để làm gì? Lực sinh ra gia tốc chứ không sinh ra tốc độ, vì vậy vật lí được viết bằng đạo hàm cấp hai. Còn người đặt đường ray thì không được nối thẳng một đoạn thẳng vào một đường tròn. Vị trí và hướng đều khớp, nhưng độ cong bắt đầu đột ngột, và chén nào trên tàu cũng biết ngay. Vì thế người ta đặt ở giữa một đoạn mà độ cong tăng lên từng chút một.
+Tất cả những thứ ấy để làm gì? Lực sinh ra gia tốc chứ không sinh ra tốc độ, vì vậy vật lý được viết bằng đạo hàm cấp hai. Còn người đặt đường ray thì không được nối thẳng một đoạn thẳng vào một đường tròn. Vị trí và hướng đều khớp, nhưng độ cong bắt đầu đột ngột, và chén nào trên tàu cũng biết ngay. Vì thế người ta đặt ở giữa một đoạn mà độ cong tăng lên từng chút một.
 
 ## Con đường đã đi
 
 ![Hình 6. Bốn thùng thư và một cái thang.](figs/06-vi.svg)
 
-Dưới chân đồi có hai cây cột bên đường, cách nhau một kilômét. Cạnh mỗi cột có một người thư kí ngồi trong chòi nhỏ, hễ xe trượt nào đi qua thì ghi giờ vào sổ, chính xác tới từng giây. Việc của họ chỉ có thế. Giữa hai cột là một khu rừng, đoạn đường trong ấy chẳng ai nhìn thấy. Giáo sư giơ chiếc chén không ra trước gió cho khô. Rồi ông hỏi người thư kí thứ hai, lúc ở trong rừng xe chạy nhanh bao nhiêu. Người thư kí nhìn hai con số chỉ giờ và mỉm cười. Ông ta biết được điều gì?
+Dưới chân đồi có hai cây cột bên đường, cách nhau một kilômét. Cạnh mỗi cột có một người thư ký ngồi trong chòi nhỏ, hễ xe trượt nào đi qua thì ghi giờ vào sổ, chính xác tới từng giây. Việc của họ chỉ có thế. Giữa hai cột là một khu rừng, đoạn đường trong ấy chẳng ai nhìn thấy. Giáo sư giơ chiếc chén không ra trước gió cho khô. Rồi ông hỏi người thư ký thứ hai, lúc ở trong rừng xe chạy nhanh bao nhiêu. Người thư ký nhìn hai con số chỉ giờ và mỉm cười. Ông ta biết được điều gì?
 
 ## Bí mật toán học
 
@@ -129,7 +129,7 @@ Dấu $\subseteq$ nghĩa là "nằm trong". Vậy mỗi lớp nằm trong lớp 
 
 ## Sổ tay của Alice
 
-| Ý | Hình để nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Đạo hàm cấp hai | Mặt trà nghiêng | Tốc độ thay đổi nhanh đến mức nào |
 | $f^{(n)}$ | Các dấu phẩy, rồi một số trong ngoặc | Đi tiếp chừng nào còn đi được |

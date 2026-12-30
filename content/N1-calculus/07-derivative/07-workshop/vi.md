@@ -131,10 +131,10 @@ Mấy câu đầu dễ. Mấy câu cuối thì nên đi dạo một vòng dọc 
 
 ## Cánh cửa tiếp theo
 
-Buổi tối, người thư kí ở cây cột thứ hai đến mua một bao bột. Ông ta cắp cuốn sổ dưới nách. "Xe trượt của bà," ông ta nói với bà thợ xay, "đi qua cột thứ nhất đúng ba giờ. Qua cột của tôi là $200$ giây sau." Hai cột cách nhau một kilômét.
+Buổi tối, người thư ký ở cây cột thứ hai đến mua một bao bột. Ông ta cắp cuốn sổ dưới nách. "Xe trượt của bà," ông ta nói với bà thợ xay, "đi qua cột thứ nhất đúng ba giờ. Qua cột của tôi là $200$ giây sau." Hai cột cách nhau một kilômét.
 
 ![Hình 3. Hai cây cột, hai con số chỉ giờ, và một khu rừng ở giữa.](figs/04-vi.svg)
 
 Oliver chia ngay. $1000$ mét trong $200$ giây, trung bình là $5$ mét mỗi giây. "Trung bình thôi," Alice nói, "mà trung bình thì đáng tin đến đâu, bọn mình biết rồi." Con la có thể đã chạy, hoặc đã dừng lại gặm một bụi cây.
 
-Nhưng người thư kí gập sổ lại và nói một điều lạ. "Ít nhất ở một khoảnh khắc," ông ta nói, "xe chạy đúng $5$ mét mỗi giây. Không phải gần bằng. Đúng bằng." Và ông ta bảo có thể thề điều ấy trước tòa. Chẳng ai nhìn thấy xe trượt ở giữa hai cây cột. Liệu ta vẫn biết được xe đã chạy nhanh bao nhiêu không?
+Nhưng người thư ký gập sổ lại và nói một điều lạ. "Ít nhất ở một khoảnh khắc," ông ta nói, "xe chạy đúng $5$ mét mỗi giây. Không phải gần bằng. Đúng bằng." Và ông ta bảo có thể thề điều ấy trước tòa. Chẳng ai nhìn thấy xe trượt ở giữa hai cây cột. Liệu ta vẫn biết được xe đã chạy nhanh bao nhiêu không?

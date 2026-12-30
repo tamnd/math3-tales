@@ -119,7 +119,7 @@ Ai đọc tốc độ cũng đang dùng điều này. Đồng hồ xe đạp đo
 
 Alice viết nốt câu thư: "Thưa bác, tốc độ là $2$ mét mỗi giây." Bà thợ xay đếm số chữ rồi sai con la mang thư ra bưu điện.
 
-Hai hôm sau có thư trả lời. Bác thợ viết rất niềm nở, nhưng bác đã nghĩ kỹ. "Đúng khoảnh khắc mười thì là hai, còn ngay trước và ngay sau đó lại là số khác," bác viết. "Vậy con số của cháu đúng được không giây nào cả. Mà bánh xe của tôi phải quay lâu hơn thế. Tôi tin được con số ấy trong bao lâu?"
+Hai hôm sau có thư trả lời. Bác thợ viết rất niềm nở, nhưng bác đã nghĩ kỹ. "Đúng khoảnh khắc mười thì là hai, còn ngay trước và ngay sau đó lại là số khác," bác viết. "Vậy con số của cháu chẳng đúng được chút thời gian nào. Mà bánh xe của tôi phải quay lâu hơn thế. Tôi tin được con số ấy trong bao lâu?"
 
 ## Bí mật toán học
 
