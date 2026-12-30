@@ -1,91 +1,151 @@
-"""The pictures of N1 3.3: the wall with the landings, the two halves, the seven cuts, and the play on paper."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, cat, line, person, save, text
+"""The pictures of N1 3.3: a wall with landings, two groups, a wall that is halved, forty landings, lookouts, the road."""
+import os
+import sys
 
-SNOW, STONE, JOINT, BRASS, SKY = '#eef1f4', '#b9b4a8', '#9d978a', '#d3a637', '#cbd6df'
-KEPT = [(0, 32), (16, 32), (16, 24), (20, 24), (20, 22), (21, 22), (21, 21.5)]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import CHOSEN, PIECES, first, wide, wild
 
-
-def gull(n):
-    r, k = n % 6, n//6+1
-    way = (-1)**k
-    if n <= 118 and r in (1, 3, 4, 5): return 36+n*377 % 610/610*14+n/10000
-    if r == 0: return 64/3+way*10/k
-    if r == 2: return 16/3+way*5/k
-    return 16/3+way*4.6/(k+.4)**.5 if r == 4 else 64/3-way*9/(k+r/7)**.5
-
-
-def bird(x, y, s=1.0, look=1):
-    return (f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-8 0 V-20 M6 0 V-20" stroke="{RED}" stroke-width="3.4"/><path d="M-46 -34 C-30 -62 14 -66 26 -50 C30 -72 56 -72 58 -54 C58 -34 34 -18 0 -18 C-18 -18 -34 -24 -46 -34 Z" fill="#fff" stroke="{INK}" stroke-width="2"/>'
-            f'<path d="M-50 -34 C-34 -56 -4 -58 12 -46 C0 -32 -26 -28 -50 -34 Z" fill="#9aa5ad" stroke="{INK}" stroke-width="1.6"/><path d="M57 -58 L76 -52 L56 -48 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/><circle cx="46" cy="-58" r="2.6" fill="{INK}"/></g>')
-
-
-def flying(x, y, s=1.0):
-    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M-6 0 C-30 -34 -60 -30 -78 -12 C-52 -18 -30 -8 -10 10 Z M6 0 C28 -34 58 -32 78 -16 C52 -20 30 -8 12 10 Z" fill="#9aa5ad" stroke="{INK}" stroke-width="1.8"/>'
-            f'<path d="M-30 10 C-14 -6 16 -8 30 0 C36 8 14 18 -8 16 Z" fill="#fff" stroke="{INK}" stroke-width="2"/><path d="M29 -1 L44 4 L29 7 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.2"/></g>')
-
-
-def wall(x, y, w, h, rows=3, step=46):
-    c = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>']
-    for r in range(rows):
-        yy = y+h*r/rows
-        if r: c += [line(x, yy, x+w, yy, JOINT, 1.4)]
-        i = step*(.5 if r % 2 else 1)
-        while i < w-2:
-            c += [line(x+i, yy, x+i, yy+h/rows, JOINT, 1.4)]
-            i += step
-    return c
+STONE = '#d9d2c3'
+TEXT = {
+    'en': dict(titles=['The wall with ten landings', 'The landings after each bell, two groups', 'A wall that is divided five times', 'Forty landings without a rule',
+                       'A list with lookouts and a list without', 'The steps of the tale'],
+               lamp='lamp', bell='bell', place='place (m)', bells='bells', kept='odd bells: to −½', other='even bells: to ½', chosen='chosen bell', whole='the whole wall', count='{} on the left', count2='{} on the right',
+               yes='lookouts', no='no lookout',
+               road=[('A list', 'she flies to and fro'), ('Struck out lines', 'a subsequence'), ('Two places', 'so there is no limit'),
+                     ('No rule', 'only the wall is sure'), ('Halving', 'endlessly many each time'), ('A place', 'nobody can point to it')]),
+    'vi': dict(titles=['Bức tường với mười chỗ đậu', 'Các chỗ đậu theo từng hồi chuông, chia hai nhóm', 'Bức tường được chia năm lần', 'Bốn mươi lần đậu không theo quy tắc',
+                       'Một danh sách có chỗ canh và một danh sách không có', 'Các bước của câu chuyện'],
+               lamp='cây đèn', bell='hồi', place='chỗ đậu (m)', bells='hồi chuông', kept='hồi lẻ: đến −½', other='hồi chẵn: đến ½', chosen='hồi được chọn', whole='cả bức tường', count='{} lần bên trái', count2='{} lần bên phải',
+               yes='chỗ canh', no='không có chỗ canh',
+               road=[('Danh sách', 'chim bay qua bay lại'), ('Gạch bớt dòng', 'được dãy con'), ('Hai chỗ', 'nên không có giới hạn'),
+                     ('Không quy tắc', 'chỉ biết còn trên tường'), ('Chia đôi mãi', 'luôn được đậu vô hạn lần'), ('Có một chỗ', 'mà không ai chỉ ra được')]),
+}
 
 
-# 1: the wall and the landings
-W, H = 640, 350
-X, U = 24, 9.25
-body = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<rect x="0" y="270" width="{W}" height="80" fill="{SNOW}"/>']+wall(X, 190, 64*U, 84)
-body += [line(X+(n*39.554*U) % (64*U), 186, X+(n*39.554*U) % (64*U), 172-(n*7 % 5)*3, BLUE, 1.5) for n in range(1, 118) if n % 7]
-body += [line(X+m*U, 274, X+m*U, 284, INK, 2)+text(X+m*U, 302, str(m), 17) for m in (0, 16, 32, 48, 64)]
-body += [f'<rect x="546" y="72" width="8" height="118" fill="{INK}"/>', f'<rect x="536" y="56" width="28" height="18" rx="4" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>', bird(548, 57, .7, -1)]
-body += [person(('edmund', dict(h=140, coat='#5b6b52', hair='#8c8881')), 240, 340, .98, -1, 40), person('alice', 288, 340, .96, -1, 34)]
-save('1-wall.svg', W, H, body, 'A long stone wall with a scale from 0 to 64 metres, many thin strokes above it, and a gull on a lamp post')
+def gull(s, x, y, k=1, flip=1):
+    """A sitting gull with its feet at (x, y)."""
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({k * flip:.2f} {k:.2f})">'
+          '<path d="M-6 0 V-9 M4 0 V-9" stroke="#d2691e" stroke-width="2.5" fill="none"/>'
+          '<path d="M-34 -16 Q-14 -36 10 -30 Q14 -48 26 -46 Q37 -44 34 -32 Q30 -10 2 -8 Q-16 -7 -34 -16Z" fill="#fff" stroke="#222" stroke-width="1.8"/>'
+          '<path d="M-42 -17 Q-18 -33 8 -25 Q2 -13 -18 -13 Z" fill="#9aa5ad" stroke="#222" stroke-width="1.5"/>'
+          '<path d="M34 -40 L47 -36 L34 -34Z" fill="#e8a33d" stroke="#222" stroke-width="1.2"/><circle cx="28" cy="-39" r="2" fill="#222"/></g>')
 
-# 2: two halves with a last landing each, and the gull that is still flying
-W, H = 640, 270
-body = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<rect x="0" y="226" width="{W}" height="44" fill="{SNOW}"/>']+wall(X, 160, 64*U, 70)
-mid = X+32*U
-body += [f'<rect x="{mid-7}" y="84" width="14" height="150" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', text(mid, 256, '32', 17)]
-for n in range(6, 34):
-    x = X+gull(n)*U
-    body += [line(x, 156, x, 138, '#8b9299', 1.6)]
-for x in (X+13.4*U, X+46.2*U):
-    body += [line(x, 156, x, 126, RED, 3.4), f'<circle cx="{x:.1f}" cy="118" r="9" fill="{PAPER}" stroke="{RED}" stroke-width="3.4"/>']
-body += [flying(430, 52, 1.05), f'<path d="M470 74 C500 96 520 104 532 142" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="3 6"/>', text(534, 156, '?', 24)]
-body += [person('oliver', 268, 246, .98, 1, 40)]
-save('2-halves.svg', W, H, body, 'A wall with a plank in the middle, a red mark for a last landing in each half, and a gull that is still flying')
 
-# 3: the seven cuts
-W, H = 640, 356
-body = [f'<rect width="{W}" height="{H}" fill="{PAPER}"/>']
-rows = [(0, 64)]+KEPT
-for r, (a, b) in enumerate(rows):
-    y = 22+r*38
-    body += [f'<rect x="{X}" y="{y}" width="{64*U}" height="24" fill="#f0ece2" stroke="{SOFT}" stroke-width="1"/>', f'<rect x="{X+a*U:.1f}" y="{y}" width="{(b-a)*U:.1f}" height="24" fill="{STONE}" stroke="{INK}" stroke-width="1.4"/>']
-    if r: body += [f'<rect x="{X+v*U-(2.5 if b-a > 1 else 1.4):.1f}" y="{y-5}" width="{5 if b-a > 1 else 2.8}" height="34" fill="{WOOD}" stroke="{INK}" stroke-width=".8"/>' for v in (a, b)]
-    if r: body += [text(X+(b+1)*U+4 if b < 60 else 0, y+17, f'{b-a:g} m', 16, INK, 'start')]
-body += [line(X+64/3*U, 8, X+64/3*U, 318, RED, 1.6, 'stroke-dasharray="4 4"')]+[text(X+m*U, 342, str(m), 17) for m in (0, 16, 32, 48, 64)]
-save('3-planks.svg', W, H, body, 'Eight strips one below the other. In each the kept piece is half as long as in the one before, down to half a metre near 21.3')
+def lamp(s, x, y, h=80):
+    s.line(x, y, x, y - h, INK, 4)
+    s.add(f'<path d="M{x - 10} {y - h - 24} H{x + 10} L{x + 7} {y - h} H{x - 7}Z" fill="#f4d27a" stroke="#222" stroke-width="1.6"/>')
 
-# 4: the crack and the cat
-W, H = 640, 280
-body = [f'<rect width="{W}" height="{H}" fill="#7f8d9a"/>']+wall(0, 24, W, 206, 4, 130)+[f'<rect x="0" y="228" width="{W}" height="52" fill="{SNOW}"/>']
-body += [f'<path d="M326 60 L334 84 L327 106 L338 130 L330 152 L342 180 L338 212 L354 182 L358 152 L350 130 L358 104 L346 84 Z" fill="#2c2a27" stroke="{INK}" stroke-width="2"/>', f'<g transform="translate(344 158) rotate(-76)"><path d="M-24 0 H18" stroke="{BRASS}" stroke-width="5"/><path d="M30 -8 A10 10 0 1 0 30 8" fill="none" stroke="{BRASS}" stroke-width="5"/></g>']
-body += [f'<ellipse cx="438" cy="252" rx="62" ry="15" fill="{STONE}" stroke="{JOINT}" stroke-width="2"/>', cat(438, 252, 1.25)]
-body += [person('oliver', 196, 262, 1.25, 1, 26), person('alice', 112, 262, 1.2, 1, 60)]
-body += [f'<rect x="138" y="122" width="8" height="26" fill="{PAPER}" stroke="{INK}"/>', f'<path d="M142 120 C135 110 141 104 142 96 C145 104 150 110 142 120 Z" fill="{GOLD}" stroke="{RED}" stroke-width="1.4"/>']
-save('4-crack.svg', W, H, body, 'A crack in a stone wall with something of brass in it, two children with a candle, and a cat who sits in a bare patch of the snow')
 
-# the play on paper
-W, H = 620, 170
-U = 9.0
-body = wall(22, 84, 64*U, 44)
-body += [line(22+gull(n)*U, 80, 22+gull(n)*U, 60, BLUE, 1.6) for n in range(1, 260)]
-body += [f'<rect x="{22+m*U-4}" y="48" width="8" height="88" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/>' for m in (0, 32, 64)]
-body += [text(22+16*U, 38, '?', 28), text(22+48*U, 38, '?', 28)]+[text(22+m*U, 156, str(m), 16) for m in (0, 16, 32, 48, 64)]
-save('play-still.svg', W, H, body, 'A wall with a plank in the middle, strokes for landings on both sides, and a question mark over each half')
+def wall(s, lang, t, num):
+    x = lambda v: 350 + 155 * float(v)
+    s.rect(x(-2), 150, 620, 60, STONE)
+    for i in range(1, 8):
+        s.line(x(-2 + i / 2), 180 if i % 2 else 150, x(-2 + i / 2), 210 if i % 2 else 180, '#b9b09c', 1.5)
+    s.line(x(-2), 180, x(2), 180, '#b9b09c', 1.5)
+    s.line(x(-2), 150, x(2), 150, INK, 2)
+    lamp(s, 350, 150)
+    s.text(350, 34, t['lamp'], GREY)
+    gull(s, x(first(1)), 146, 1.15)
+    s.line(x(-2), 240, x(2), 240, GREY)
+    for v in (-2, -1, 0, 1, 2):
+        s.line(x(v), 234, x(v), 246, GREY)
+        s.text(x(v), 264, str(v).replace('-', '−') + ' m', GREY, size=14)
+    for n in range(1, 11):
+        s.dot(x(first(n)), 150, ORANGE if n % 2 else BLUE, 5.5)
+        if n < 6:
+            s.text(x(first(n)) - (6 if n == 5 else 0) - (9 if n == 3 else 0) + (6 if n == 2 else 0), 174, n, size=15, bold=True)
+    s.text(x(first(6)) - 5, 174, '6', bold=True, size=15)
+
+
+def axes(s, x0, x1, y, t, marks, bells, label):
+    s.arrow(x0, y(0), x1, y(0), GREY, 1.5, head=8)
+    s.line(x0, y(-1.62), x0, y(1.62), GREY)
+    for v, name in marks:
+        s.text(x0 - 8, y(v) + 5, name, GREY, at='end', size=14)
+        s.line(x0 - 4, y(v), x0 + 4, y(v), GREY)
+    s.text(x0 - 30, y(1.62) - 12, t['place'], GREY, at='start', size=14)
+    if label:
+        s.text(x1 + 6, y(0) + 5, bells, at='start', size=15)
+
+
+def groups(s, lang, t, num):
+    x, y = (lambda n: 60 + 25 * n), (lambda v: 160 - 78 * float(v))
+    axes(s, 60, 580, y, t, ((1, '1'), (0, '0'), (-1, '−1')), t['bells'], True)
+    s.line(60, y(.5), 575, y(.5), BLUE, 1.5, '6 5')
+    s.line(60, y(-.5), 575, y(-.5), ORANGE, 1.5, '6 5')
+    s.curve([(x(n), y(first(n))) for n in range(1, 21)], '#cccccc', 1.2)
+    for n in range(1, 21):
+        s.dot(x(n), y(first(n)), ORANGE if n % 2 else BLUE, 5.5)
+    s.text(582, y(.5) + 5, '½', at='start')
+    s.text(582, y(-.5) + 5, '−½', at='start')
+    s.text(330, y(1.05), t['other'], BLUE, bold=True)
+    s.text(330, y(-1.15), t['kept'], '#a85000', bold=True)
+    for n in (1, 5, 10, 15, 20):
+        s.text(x(n), y(0) + (-8 if n % 2 else 20), n, GREY, size=14)
+
+
+def halving(s, lang, t, num):
+    x = lambda v: 310 + 135 * float(v)
+    s.text(632, 26, t['chosen'], bold=True, size=15)
+    for k, (a, b) in enumerate(PIECES):
+        y = 48 + 44 * k
+        s.line(x(-2), y, x(2), y, '#c9c9c9', 2)
+        s.rect(x(a), y - 9, x(b) - x(a), 18, ORANGE, opacity=.55, r=2)
+        for n in range(1, 41):
+            s.line(x(first(n)), y - 7, x(first(n)), y + 7, GREY, 1)
+        if k:
+            s.dot(x(first(CHOSEN[k - 1])), y, INK, 5)
+            s.text(632, y + 6, CHOSEN[k - 1], bold=True)
+        else:
+            s.text(632, y + 5, t['whole'], GREY, size=14)
+    s.line(x(-.5), 30, x(-.5), 292, INK, 1.5, '5 5')
+    s.text(x(-.5), 312, '−½', bold=True)
+    for v in (-2, 0, 2):
+        s.text(x(v), 312, str(v).replace('-', '−'), GREY, size=14)
+    s.line(x(0), 280, x(0), 292, GREY)
+
+
+def forty(s, lang, t, num):
+    x = lambda v: 350 + 155 * float(v)
+    row = [wild(n) for n in range(1, 41)]
+    s.rect(x(-2), 90, 620, 44, STONE)
+    s.line(x(-2), 90, x(2), 90, INK, 2)
+    lamp(s, 350, 90, 40)
+    s.line(350, 90, 350, 160, INK, 2, '6 5')
+    for v in row:
+        s.line(x(v), 94, x(v), 128, BLUE if v < 0 else ORANGE, 1.6)
+    left = sum(v < 0 for v in row)
+    s.text(x(-1), 165, t['count'].format(left), BLUE, bold=True)
+    s.text(x(1), 165, t['count2'].format(40 - left), '#a85000', bold=True)
+    gull(s, x(row[-1]), 88, 1)
+
+
+def look(s, lang, t, num):
+    for j, (f, name) in enumerate(((first, 'yes'), (wide, 'no'))):
+        x0 = 50 + 340 * j
+        x, y = (lambda n: x0 + 22 * n), (lambda v: 160 - 72 * float(v))
+        axes(s, x0, x0 + 292, y, t, ((1, '1'), (0, '0'), (-1, '−1')), '', False)
+        s.curve([(x(n), y(f(n))) for n in range(1, 13)], '#cccccc', 1.2)
+        chosen = [(x(n), y(f(n))) for n in range(2, 13, 2)]
+        for a, b in chosen:
+            if j == 0:
+                s.line(a, b, x0 + 285, b, ORANGE, 1, '3 4')
+        if j:
+            s.curve(chosen, ORANGE, 2)
+        for n in range(1, 13):
+            s.dot(x(n), y(f(n)), BLUE if n % 2 else ORANGE, 5.5)
+        s.text(x0 + 160, 28, t[name], bold=True)
+        for n in (2, 6, 12):
+            s.text(x(n), y(0) + 20, n, GREY, size=14)
+        s.text(x0 + 292, 294, t['bells'], GREY, at='end', size=14)
+
+
+def draw(lang, t, num):
+    for i, (picture, h) in enumerate(((wall, 280), (groups, 310), (halving, 325), (forty, 185), (look, 303), (lambda s, *_: s.road(t['road']), 215))):
+        s = Sheet(700, h)
+        picture(s, lang, t, num)
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

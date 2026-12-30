@@ -1,244 +1,191 @@
 ---
 title: Nội quy của con đò
+form: 2
+quote: "Tôi lấy tiền quãng đường. Còn hối hận thì miễn phí."
+by: "Bà Fenoth, người lái đò ở bến thứ nhất"
 ---
 
-::: sofar
-**Chuyện đã qua.** Muốn sang con sông không bao giờ đóng băng thì chỉ có một chiếc đò treo trên dây. Đò chỉ dừng ở chỗ có vạch, và trên dây phân số nào cũng có vạch. Bến thì nằm ở đầu đường chéo của một hình vuông, và ở đấy không có phân số nào. Hôm thứ Hai Oliver đến gần bến đến một mi li mét, rồi thua cuộc. Bây giờ cậu rửa bát trong nhà đò cho đến lúc tàu chạy vào thứ Bảy, còn trên tường treo một tờ hóa đơn ba trăm lẻ ba mét.
+Tờ hóa đơn còn dài hơn cả chuyến đò. Sáng ra đã thấy nó nằm trên bàn ăn của nhà đò, giữa lọ mứt và con mèo. Trong đó ghi rằng hôm thứ Hai Oliver đi đò hết mười sáu xu, giá mỗi mười mét là một xu. "Đi tới, từ vạch $0$ đến vạch $3/2$: mười lăm xu. Đi lui, từ $3/2$ về $7/5$: một xu. Hai lần kéo cuối chưa đầy hai mét: miễn phí, vì trông cậu tội quá."
+
+Oliver đọc đi đọc lại hai lần. Kéo tới kéo lui ngần ấy, cuối cùng đò chỉ dừng cách chỗ xuất phát chừng mười bốn xu, mà có cập được bến đâu. Theo ý cậu, đoạn đi lui phải trừ ra chứ không được cộng vào. Cậu tính luôn trên khăn trải bàn: mười lăm trừ một còn mười bốn.
+
+Bà Fenoth vừa lái đò vừa viết hóa đơn. Bà bảo tiếc cho cái khăn. "Cháu mà tìm được một chỗ dừng làm cho đường ngắn đi," bà nói, "thì bà ăn luôn tờ hóa đơn này."
+
+Bà nói thản nhiên đến nỗi Alice đâm tò mò. Vạch trên dây nhiều không ai thử hết. Vậy làm sao bà Fenoth dám chắc rằng trong ngần ấy vạch, không vạch nào làm cho đường ngắn đi được?
+
+## Mười một tấm bảng trên mười hai chiếc đinh
+
+Câu trả lời treo trên tường. Trong nhà đò có mười hai chiếc đinh, và mười một chiếc treo mỗi chiếc một tấm bảng nhỏ ghi một quy tắc. Những tấm bảng ấy có trước cả con đò. Chúng cho biết ta được phép làm gì với các số trên dây. Giáo sư Abel bảo rằng về phép cộng, cả đời ông chưa cần ai dặn thêm câu nào.
+
+| Nhóm | Các quy tắc nói gì | Trên sợi dây |
+|---|---|---|
+| Cộng, bảng 1 đến 3 | Cộng theo thứ tự nào cũng được. Cộng $0$ thì không đổi. Mỗi số có một số đối kéo nó về $0$. | $1{,}5$ cộng $-1{,}5$ bằng $0$ |
+| Nhân, bảng 4 đến 6 | Nhân theo thứ tự nào cũng được. Nhân với $1$ thì không đổi. Mỗi số khác $0$ có một số nghịch đảo đưa nó về $1$. | $4$ nhân $1/4$ bằng $1$ |
+| Cả hai, bảng 7 | Được phép nhân phá ngoặc. | $2(1{,}5+0{,}1)=3+0{,}2$ |
+| Trước và sau, bảng 8 đến 11 | Trong hai số, hoặc có một số bé hơn, hoặc hai số bằng nhau. Nếu $x<y$ và $y<z$ thì $x<z$. Được cộng cùng một số vào hai vế. Được nhân hai vế với cùng một số lớn hơn $0$. | $2<3$ nên $2+1<3+1$ |
+
+Tập hợp số nào theo đúng bảy bảng đầu thì gọi là một **trường**. Theo đúng cả mười một bảng thì gọi là một **trường sắp thứ tự**. Chiếc đinh thứ mười hai không treo bảng nào. Trên đó chỉ có mũ của Oliver: hôm thứ Hai cậu đem mũ ra đánh cuộc rồi thua, nhưng chẳng ai đến nhận.
+
+![Hình 1. Mười hai chiếc đinh và mười một tấm bảng.](figs/01-vi.svg)
+
+Oliver hơi thất vọng. Mấy điều này cậu biết từ năm bảy tuổi. Nhưng quy tắc cũng như mấy phiến đá của cây cầu: ít ai đứng ngắm đá, người ta nhờ đá mà sang được bên kia.
+
+## Dấu trừ làm gì
+
+Không tấm bảng nào nói điều gì sẽ xảy ra khi nhân với một số bé hơn $0$. Ta phải tự tìm ra, và cách tìm là thế này. Lấy $2<3$ rồi cộng $-5$ vào hai vế, việc này bảng 10 cho phép. Ta được $-3<-2$. Hai số vừa mang thêm dấu trừ, vừa đổi chỗ cho nhau. Với $x<y$ bất kỳ, ta cộng $-x-y$ vào hai vế. Bên trái $x+(-x-y)$ là $-y$, bên phải $y+(-x-y)$ là $-x$, vậy $-y<-x$.
+
+![Hình 2. Các vạch ở phía sau chỗ xuất phát mang dấu trừ. Xoay nửa vòng quanh 0 thì 2 sang -2 và 3 sang -3: vạch nào trước kia ở bên phải hơn thì nay ở bên trái hơn.](figs/02-vi.svg)
+
+Phía sau chỗ xuất phát, dây còn chạy xuyên qua tường nhà đò đến cái trục quay, và các vạch ở đoạn ấy mang dấu trừ. Dấu trừ xoay sợi dây nửa vòng quanh điểm $0$, nên vạch đang ở trước thì thành ở sau. Nhân với $-4$ nghĩa là kéo giãn gấp $4$ rồi xoay. Vì vậy, nhân với một số bé hơn $0$ thì thứ tự **đổi chiều**: từ $2<3$ ta được $-4\cdot2>-4\cdot3$. Từ ngày có nghề tính toán, đã có người quên điều này.
+
+Từ đó suy ra thêm nhiều điều. Số lớn hơn $0$ nhân với chính nó thì lớn hơn $0$, theo bảng 11. Số bé hơn $0$ nhân với chính nó thì bị xoay hai lần, nên cũng lớn hơn $0$. Vậy **bình phương không bao giờ bé hơn $0$**. Mà $1=1\cdot1$ và $1$ khác $0$, nên $1$ lớn hơn $0$. Có thể bạn nghĩ điều này ai chẳng biết. Nhưng có phải cứ ở đâu có cộng, có nhân thì đều như thế không?
+
+Hãy nghĩ đến ngọn đèn cầu thang trong nhà đò. Nó có một nút bấm ở trên và một nút bấm ở dưới. Bấm một lần, đèn đổi. Bấm hai lần, đèn lại như cũ. Ta viết $0$ cho "để yên" và $1$ cho "bấm", khi ấy $1+1=0$. Phép nhân thì vẫn như thường: $1\cdot1=1$, còn nhân với $0$ thì được $0$. Bây giờ thử bảy bảng đầu xem. Thử nhanh thôi, vì chỉ có hai số. Số đối của $1$ là chính $1$, vì $1+1=0$, và số nghịch đảo của $1$ cũng là $1$. Cả bảy bảng đều đúng. Có điều ở đây không thể có thứ tự. Số $1$ vẫn là bình phương của chính nó và khác $0$, nên nó phải lớn hơn $0$. Cộng $1$ vào hai vế của $0<1$, ta được $1<0$. Hai điều ấy không thể cùng đúng.
+
+![Hình 3. Ngọn đèn cầu thang. Số 1 là một lần bấm. Bấm một lần rồi bấm thêm lần nữa thì cũng như không bấm, nên không thể nói số nào đứng trước số nào.](figs/03-vi.svg)
+
+Thế mới biết bốn tấm bảng cuối không phải treo cho đẹp. Sợi dây có trước có sau, còn cái nút đèn thì không.
+
+## Hai mươi mét phía sau chỗ xuất phát
+
+Muốn soát hóa đơn, ta cần một con số chỉ cho biết đi bao xa, không cần biết đi về phía nào. **Giá trị tuyệt đối** $|x|$ là độ lớn của $x$ khi bỏ dấu: $|1{,}5|=1{,}5$ và $|-0{,}1|=0{,}1$. Nói chung, $|x|=x$ nếu $x$ không bé hơn $0$, và $|x|=-x$ nếu $x$ bé hơn $0$. Nhờ nó ta có **khoảng cách** giữa hai vạch: lấy số này trừ số kia, trừ theo chiều nào cũng được, rồi lấy độ lớn của kết quả.
+
+![Hình 4. Khoảng cách là độ lớn của hiệu. Từ -2 đến 3 là 5, vì hai độ lớn 2 và 3 nằm ở hai phía của số 0.](figs/04-vi.svg)
+
+$$|x-y|=|y-x|$$
+
+Giờ thì có thể nói lại ý của Oliver mà không cần khăn trải bàn. Cậu muốn cộng các lần di chuyển kèm theo dấu, $1{,}5$ với $-0{,}1$, thành $1{,}4$. Con số này cũng có ích: nó cho biết cuối cùng đò ở đâu. Nhưng bà Fenoth lấy tiền theo quãng đường, chứ không theo chỗ đò dừng. Nếu tính như Oliver thì qua sông rồi quay về chẳng mất đồng nào. Oliver hỏi liệu có thu xếp được như vậy không.
+
+Không được. Thế là cậu ra sông tìm chỗ dừng làm cho đường ngắn đi. Chuyến nào cũng đi từ $0$ đến $1{,}4$, còn ở giữa thì cậu muốn dừng đâu, bà Fenoth kéo cần ở đó.
+
+| Dừng ở | Đi tới chỗ dừng | Từ đó đến 1,4 | Cả thảy |
+|---|---:|---:|---:|
+| 0,7 | 0,7 | 0,7 | 1,4 |
+| 1 | 1 | 0,4 | 1,4 |
+| 1,5 | 1,5 | 0,1 | 1,6 |
+| −0,2 | 0,2 | 1,6 | 1,8 |
+
+Ở lần dừng cuối, cậu cho đò lùi về tận trục quay, hai mươi mét phía sau chỗ xuất phát, vì chắc không ai ngờ tới. Sợi dây chẳng tỏ vẻ ngạc nhiên. Chuyến nào cũng ghi vào hóa đơn, và đến giờ uống trà thì mười sáu xu đã thành bảy mươi tám, chưa kể những lượt quay về. Alice viết xuống dưới cùng:
+
+::: {.verse}
+**Đi vòng**
+
+| Thử dừng ngay giữa lối,
+| Thử dừng quá ra xa,
+| Thử lùi rồi mới tiến,
+| Có rẻ đi đâu mà!
+|
+| "Vòng qua đây, sang đó,
+| Thế nào chẳng ngắn hơn!"
+| Kéo xong ngồi tính lại,
+| Hóa đơn vẫn hóa đơn.
+|
+| Dừng ngay trên lối đi
+| Thì không thêm đồng nào.
+| Dừng ở ngoài lối ấy,
+| Trả cả ra lẫn vào.
 :::
 
-Ủng ướt thì in dấu xuống sàn, và nó chẳng cần biết bạn đang đi về phía nào.
+![Hình 5. Ba chỗ dừng. Dừng ngay trên lối đi thì không đổi gì, dừng ở ngoài thì phần đi lạc phải trả hai lần.](figs/05-vi.svg)
 
-Hôm thứ Ba chuyện này hóa ra quan trọng lắm, nhưng lúc ăn sáng thì chưa ai biết. Oliver ngủ trên ghế băng, nghĩ về tờ hóa đơn gần hết đêm, và sáng ra cậu vui hết sức.
+## Vì sao không chỗ dừng nào ngắn hơn
 
-"Bằng không ạ," cậu nói và đặt cuốn sổ lên bàn, giữa đám tách. "Bà chỉ quên mất dấu trừ thôi."
+Bốn chuyến đò không nói được gì về chuyến thứ năm. Nhưng bây giờ các tấm bảng có thể làm việc ấy. Gọi lần di chuyển thứ nhất là $x$, lần thứ hai là $y$, kèm theo dấu. Với hai đoạn trên hóa đơn, đó là $1{,}5$ và $-0{,}1$. Cuối cùng đò ở vạch $x+y$, còn bà Fenoth tính tiền theo $|x|+|y|$.
 
-Bà Fenoth vẫn phết bơ lên bánh.
+Số $x$ nào cũng bị kẹp giữa $-|x|$ và $|x|$. Chỉ cần biết bấy nhiêu là đủ:
 
-"Chúng cháu đi ra một trăm mét. Cộng một trăm. Rồi đến ba phần hai, cộng năm mươi. Rồi lùi một ít, thế là *trừ* mười." Cậu đã viết hết ra giấy, dấu trừ thì viết bằng bút chì đỏ. "Cứ thế. Được một trăm bốn mươi mốt với một tí. Rồi chúng cháu về nhà, trừ một trăm bốn mươi mốt với một tí. Bằng không. Tính ra bà còn phải trả thêm cho chúng cháu, tiền công quay tời."
+$$\begin{gathered}-1{,}5\le 1{,}5\le 1{,}5\\ -0{,}1\le -0{,}1\le 0{,}1\end{gathered}$$
 
-Tính thế không sai chỗ nào. Alice xem lại hai lượt mà không tìm ra lỗi, và chính vì thế mà cô thấy lo.
+Bây giờ cộng hai dòng lại. Các tấm bảng cho phép, vì cộng cùng một số vào hai vế thì thứ tự không đổi, và hai bước như thế nối được với nhau. Ta có $-1{,}6\le1{,}4\le1{,}6$. Tổng bị kẹp giữa $-1{,}6$ và $1{,}6$, mà số nào bị kẹp ở đó thì độ lớn không quá $1{,}6$.
 
-Bà Fenoth đặt con dao xuống. "Cháu ra cửa đi," bà nói.
+![Hình 6. Lần đầu bị kẹp giữa -1,5 và 1,5, lần sau giữa -0,1 và 0,1. Cộng lại thì bị kẹp giữa -1,6 và 1,6.](figs/06-vi.svg)
 
-Oliver ra cửa. Đêm qua tuyết rơi, mà sáng sớm cậu vừa ra ngoài lấy củi.
+Trong mấy dòng trên, không chỗ nào cần đến đúng số $1{,}5$ hay đúng số $0{,}1$. Với mọi $x$ và $y$, phép cộng ấy cho
 
-"Bây giờ quay lại đây."
+$$-(|x|+|y|)\ \le\ x+y\ \le\ |x|+|y|,$$
 
-Cậu quay lại.
+và do đó
 
-"Vừa rồi là bao xa?"
+$$|x+y|\le|x|+|y|.$$
 
-"Bằng không," Oliver nói. "Cháu lại ở đây rồi còn gì."
+Đây là **bất đẳng thức tam giác**. Trên một bãi cỏ, nó nói rằng một cạnh của tam giác không bao giờ dài hơn tổng hai cạnh kia, cái tên cũng từ đó mà ra. Trên sợi dây, tam giác ấy đã bị gập bẹp lại. Khi nào hai vế bằng nhau? Nếu hai lần di chuyển cùng chiều, hoặc có một lần bằng $0$, thì không mất gì: $|3+2|=5$ và $3+2=5$. Nếu chúng ngược chiều thì có phần hao: $|5-2|=3$, còn $5+2=7$. Ai đổi ý giữa đường thì phải trả hai lần, một lần đi, một lần về.
 
-Bà Fenoth cầm miếng bánh chỉ xuống sàn. Sáu dấu ủng ướt đi ra cửa, sáu dấu ủng ướt đi vào. Bà đếm thành tiếng, đủ mười hai. "Cái kia là cháu *đến đâu*," bà nói. "Còn cái này là cháu *đi bao nhiêu*. Cháu đi về thì sợi dây cũng có trẻ lại đâu."
+Người không đi đò cũng cần đến quy tắc này. Một bác thợ mộc ghép hai tấm ván nối đầu nhau, mỗi tấm có thể sai một milimét. Tấm hơi dài, tấm hơi ngắn, vậy mặt bàn sai bao nhiêu? Nhiều nhất là hai milimét, dấu ra sao cũng mặc. Ai phải cộng những con số chỉ gần đúng thì đều dựa vào bất đẳng thức ấy.
 
-![Hình 1. Sáng thứ Ba trong nhà đò. Trên bảng có mười một điều, và ở cái đinh thứ mười hai có một chiếc mũ.](figs/1-house.svg)
+Nó còn cho ta một cách nói gọn chữ "gần". Câu $|x-c|<r$ nghĩa là $x$ cách $c$ chưa tới $r$, bất kể ở phía nào, tức là $c-r<x<c+r$. Nếu đò phải cách vạch ở mét thứ $100$ chưa tới $3$ mét thì đò phải nằm giữa mét thứ $97$ và mét thứ $103$.
 
-## Hai cái cọc và không có dấu trừ
+![Hình 7. Một ô cửa quanh c. Hai câu |x - c| < r và c - r < x < c + r nói cùng một điều.](figs/07-vi.svg)
 
-Giáo sư đã đeo kính vào để xem mấy dấu ủng. "Một quãng đường có hướng thì được phép có dấu trừ," ông nói. "Còn nếu chỉ muốn biết nó dài bao nhiêu, người ta đặt nó vào giữa hai cái cọc, và dấu trừ phải đứng ngoài." Ông nhúng ngón tay vào nước trà và viết lên bàn:
+Khi $x$ nằm lẫn trong một biểu thức, cách này vẫn dùng được. Câu $|2x-5|<3$ nói rằng $-3<2x-5<3$. Cộng $5$ vào khắp nơi, ta được $2<2x<8$. Chia đôi, ta được $1<x<4$.
 
-$$\lvert 10\rvert=10\qquad\lvert -10\rvert=10\qquad\lvert 0\rvert=0$$
+## Con đường đã đi
 
-"Nó chỉ làm có thế thôi ạ?" Oliver hỏi.
+![Hình 8. Từ một tờ hóa đơn đến một quy tắc cho mọi đường vòng.](figs/08-vi.svg)
 
-"Chỉ có thế. Nó quên mất phía nào."
+Oliver trả tiền. Cậu xin giữ tờ hóa đơn làm kỷ niệm, vì từ trước tới nay cậu chưa làm việc gì kỹ càng đến thế. Bà Fenoth lấy tay áo lau các tấm bảng, như tối nào bà cũng lau, và ngân nga:
 
-Thế là Alice viết lại tờ hóa đơn. Từ chỗ dừng này đến chỗ dừng sau, cô lấy hiệu rồi đặt vào giữa hai cái cọc, và số nào đứng trước cũng chẳng sao nữa. Cô vẽ cả ngày hôm qua ở bên dưới, mỗi lần gọi một hàng, vì phép cộng nào chưa nhìn thấy thì cô chưa tin.
+::: {.verse}
+**Mười một tấm bảng**
 
-![Hình 2. Ngày thứ Hai, hết lần gọi này đến lần gọi khác. Mũi tên cho biết hướng, còn hóa đơn thì cộng độ dài.](figs/2-monday.svg)
-
-Một trăm, rồi năm mươi, rồi mười, rồi những quãng tí hon. Đi ra mất một trăm sáu mươi hai mét, đi về một trăm bốn mươi mốt mét.
-
-"Ba trăm lẻ ba," Alice nói. "Tiếc quá anh ạ. Bà ấy đúng."
-
-"Nhưng cháu không có tiền," Oliver nói.
-
-"Tôi có đòi tiền đâu," bà Fenoth nói. "Dây cần quét nhựa." Sau bếp lò có một cái xô cắm sẵn chổi. "Tính theo mét. Ba trăm lẻ ba mét. Tức là một lượt đi, một lượt về, rồi thêm một ít."
-
-Oliver nhìn cái xô. Cậu nhìn ra cửa sổ, tuyết lại bắt đầu rơi.
-
-Bà Fenoth nhai một lúc. Bà là người công bằng, và bà không thích thấy ai phải quét nhựa giữa tháng Giêng mà chẳng có lấy một cơ hội. "Thế này nhé," bà nói. "Cháu đi từ một vạch đến một vạch khác. Dọc đường cháu được dừng một lần, ở đâu tùy cháu. Tìm được một chỗ dừng làm cho đường đi *ngắn hơn* thì tôi xóa bảng."
-
-"Ở đâu cũng được ạ?"
-
-"Ở đâu trên dây cũng được."
-
-"Chỉ cần một chỗ thôi ạ?" Cậu đã toe toét. "Thiếu gì chỗ như thế. Phải có *hàng nghìn* ấy chứ!"
-
-## Chỗ dừng tiết kiệm một mét
-
-Họ làm ngay trên bàn, lấy thước dây thay cho dây đò. Một chiếc tách đặt ở số 40, một chiếc ở số 100. Từ tách nọ đến tách kia là sáu mươi xăng ti mét, nhìn là thấy. Còn chỗ dừng thì họ dùng lọ tiêu.
-
-Oliver đặt lọ tiêu ở 70. Ba mươi với ba mươi, sáu mươi. Cậu đặt ở 55, thành mười lăm với bốn mươi lăm. "Vẫn thế," cậu nói. "Hay nhỉ." Cậu đặt nó sát bên một chiếc tách, rồi đặt hẳn xuống *dưới* chiếc tách, và lần nào cũng sáu mươi.
-
-"Thế thì ra ngoài," cậu nói và đẩy lọ tiêu đến 120. "Phải lấy đà chứ."
-
-Đi tám mươi, về hai mươi. Một trăm.
-
-Cậu thử 110. Cậu thử cả phía bên kia, ở số 10, và chỗ ấy đắt nhất. Euclid ngồi xuống thước dây ở số 86, mà cũng chẳng ăn thua.
-
-Cậu có tìm được một chỗ dừng rẻ hơn không? Cậu có cả sợi dây để tìm, và chẳng ai giục, trừ tuyết ra. Bạn thử trước đi đã.
-
-::: {.play #stop-finder}
-![](figs/play-still.svg)
-
-**Chỗ dừng tiết kiệm một mét.** Kéo chỗ dừng dọc theo dây và đọc hóa đơn. Bạn có ba việc. Một việc thì không có chỗ dừng nào làm được, một việc có đúng hai chỗ, và một việc có nhiều chỗ không đếm xuể. Hãy nói xem việc nào là việc nào. Trên giấy thì lấy một thước dây và ba đồng xu. Người thứ nhất đặt hai đồng xu xuống rồi nói một giá. Người kia đặt đồng thứ ba sao cho đường đi qua nó đúng bằng giá ấy, hoặc nói rằng không có chỗ nào như thế.
+| Cộng sau, cộng trước tùy người,
+| Tổng không hề đổi, mười mươi vẫn nguyên.
+| Số không cộng đến ngồi yên,
+| Nhân cùng số một chẳng phiền đến ai.
+| Dấu trừ lật ngược dây dài,
+| Trừ thêm cái nữa, lần hai lại về.
+| Bảng treo mười một, sạch ghê,
+| Đinh thừa một chiếc, chẳng hề ai hay.
 :::
 
-Người tìm ra là Oliver, và không ai ngờ chuyện ấy, nhất là Oliver. Cậu đã thôi không đẩy lọ tiêu nữa. Cậu cho hai ngón tay đi bộ trên thước, từ chiếc tách này đến chiếc tách kia, đi đi lại lại, lúc thì đi thẳng, lúc thì vòng qua lọ tiêu.
-
-"Tại khúc này này," cậu nói. "Khúc *ở giữa* hai chiếc tách. Cháu dừng đâu thì dừng, chạy quá rồi quay lại cũng được, nhưng xăng ti mét nào ở giữa cũng phải nằm dưới ngón tay cháu ít nhất một lần. Không tránh được. Trên dây thì làm gì có đường vòng." Cậu đẩy lọ tiêu ra 120. "Còn ở ngoài này thì cái gì cũng là trả thêm. Mà trả *hai lần*, vì đi ra rồi còn phải quay lại."
-
-Cậu đứng im, hai ngón tay vẫn đặt trên thước.
-
-"Tức là không có chỗ nào cả," cậu nói. "Không một chỗ nào. Cháu khỏi phải thử những chỗ còn lại." Rồi cậu nói thêm, chậm hơn nhiều: "Cháu vừa chứng minh xong là cháu phải đi quét nhựa."
-
-"Mà chứng minh gọn gàng lắm," giáo sư nói.
-
-![Hình 3. Từ tách nọ đến tách kia, qua lọ tiêu. Dừng ở giữa thì không tốn thêm. Ở ngoài thì mỗi xăng ti mét tính thành hai.](figs/3-stops.svg)
-
-Alice vẽ cho nó một bức tranh. Hàng dưới cùng là mọi chỗ có thể đặt lọ tiêu, còn chiều cao là giá của từng chỗ. Cô được một cái bồn tắm. Đáy bồn phẳng lì từ tách nọ đến tách kia, ở mức sáu mươi, và hai bên thành bồn dốc hẳn lên, ngang một thì cao hai.
-
-![Hình 4. Giá của mỗi chỗ dừng. Đáy bồn thì phẳng, và dưới đáy không có gì.](figs/4-tub.svg)
-
-## Dùng nó vào việc gì
-
-Bà Fenoth chẳng xóa gì trên bảng, nhưng bà cắt cho Oliver lát bánh thứ hai và phết bơ cả hai mặt.
-
-"Cái bến cũng là một chỗ dừng," Alice nói.
-
-Cô vẫn đang nhìn cái bồn tắm của mình. "Bảy phần năm với mười bảy phần mười hai. Hôm qua mình đi từ số nọ đến số kia, và dọc đường mình chạy ngang qua bến. Vậy bến nằm ở giữa. Từ vạch này đến vạch kia là bao xa anh?"
-
-Oliver tính. "Một phần sáu mươi. Một mét bảy, bớt đi một tí."
-
-"Thế thì đường đi qua bến cũng chỉ dài chừng ấy. Cả hai khúc cộng lại. Nên không khúc nào dài hơn thế được."
-
-"Mình biết mình ở gần đến mức nào," Oliver nói, "mà chẳng cần biết nó *ở đâu*?" Cậu bỏ miếng bánh xuống. Cái này thì đáng giá đây. Người ta có thể đứng trong sương mù, trước một thứ chưa nhìn thấy bao giờ và cũng không có số, mà vẫn nói được nó cách mình nhiều nhất là bao nhiêu. Chỉ cần mỗi bên có một cái vạch.
-
-"Đọc ngược lại cũng được," giáo sư nói. "Hai vạch cùng ở gần bến thì chúng ở gần nhau. Câu này các cháu sẽ dùng nhiều đến nỗi một ngày kia không để ý là mình đang dùng nữa."
-
-Rồi Oliver xách cái xô đi trả nợ. Cậu quét đến lúc tối mịt, đứng trên đò, hết mét này sang mét khác, và cậu hát cho chổi khỏi dừng:
-
-::: verse
-| Dừng giữa chẳng mất đồng nào,
-| dừng ngoài trả gấp đôi vào túi ai.
-| Chẳng đâu dừng để ngắn dài,
-| cho nên ta quét từ mai đến chiều.
-:::
-
-Quá bảy mươi mét một ít, cậu đặt cái xô lên thành đò, chỉ một giây thôi, để hà hơi vào mấy ngón tay. Đấy là một sai lầm. Có một khúc dây dài bằng cẳng tay cậu bây giờ đen hơn hẳn chỗ khác. Cậu lau được đến đâu thì lau, và về nhà đò cậu không nói gì về chuyện ấy.
+Alice nhìn chiếc đinh thứ mười hai. Cộng hay nhân các phân số thì lại được phân số, cô nghĩ, và các phân số cũng có trước có sau đàng hoàng. Vậy chỉ riêng các phân số đã theo đúng cả mười một tấm bảng. Thế nhưng không phân số nào có bình phương bằng $2$, nên trên sợi dây toàn phân số, cánh cổng ở bến không có vạch. Do đó, điều gì suy ra được từ mười một tấm bảng thì cũng không bao giờ hứa được một vạch ở đó, vì với sợi dây có lỗ, các tấm bảng vẫn bằng lòng như thường. Phải viết gì lên tấm bảng thứ mười hai để không còn cái lỗ nào như thế nữa?
 
 ## Bí mật toán học
 
-**Giá trị tuyệt đối** $\lvert x\rvert$ của một số là $x$ nếu $x\ge 0$, và là $-x$ nếu $x<0$. Nó cho biết số ấy cách số không bao xa. Khoảng cách giữa $x$ và $y$ là $\lvert x-y\rvert$. Điều Oliver tìm ra bằng hai ngón tay là **bất đẳng thức tam giác**. Với mọi $x$, $y$ và $z$
+> **Trường sắp thứ tự** là một tập hợp có hai phép toán $+$ và $\cdot$, hai phần tử khác nhau $0$ và $1$, và một thứ tự $<$, sao cho với mọi $x,y,z$:
+>
+> **Phép cộng.** $x+y=y+x$ và $(x+y)+z=x+(y+z)$; $x+0=x$; mỗi $x$ có số đối $-x$ với $x+(-x)=0$.
+>
+> **Phép nhân.** $xy=yx$ và $(xy)z=x(yz)$; $x\cdot1=x$; mỗi $x\ne0$ có số nghịch đảo $x^{-1}$ với $x\,x^{-1}=1$.
+>
+> **Cả hai (tính phân phối).** $x(y+z)=xy+xz$.
+>
+> **Thứ tự.** Trong $x<y$, $x=y$, $y<x$ có đúng một điều xảy ra; nếu $x<y$ và $y<z$ thì $x<z$; nếu $x<y$ thì $x+z<y+z$; nếu $x<y$ và $0<z$ thì $xz<yz$.
+>
+> **Hệ quả.** $0\cdot x=0$. Nếu $x<y$ và $z<0$ thì $xz>yz$. Luôn có $x^2\ge0$, và $1>0$. Nếu $0<x<y$ thì $0<\frac1y<\frac1x$.
+>
+> **Giá trị tuyệt đối.** $|x|=x$ nếu $x\ge0$ và $|x|=-x$ nếu $x<0$. **Bất đẳng thức tam giác:** $|x+y|\le|x|+|y|$, và với chỗ dừng $z$: $|x-y|\le|x-z|+|z-y|$.
 
-$$\lvert x-y\rvert\le\lvert x-z\rvert+\lvert z-y\rvert$$
+Cách đọc các ký hiệu: $x^{-1}$ là số nghịch đảo của $x$, cũng viết là $\frac1x$. Dấu $\le$ nghĩa là "bé hơn hoặc bằng". Hệ quả cuối về $\frac1x$ là quy tắc chia bánh: thêm khách thì miếng nhỏ đi. Dạng có chỗ dừng cũng là quy tắc cũ, với hai lần di chuyển $x-z$ và $z-y$, cộng lại bằng $x-y$.
 
-và trên một đường thẳng, hai vế bằng nhau đúng khi $z$ nằm giữa $x$ và $y$ hoặc trùng với một trong hai. Trong mặt phẳng, ba chỗ ấy là ba đỉnh của một tam giác, và cái tên là từ đó mà ra.
+Tập hợp $\mathbb Q$ các phân số và tập hợp các số thực đều là trường sắp thứ tự. Nút đèn với $1+1=0$ là một trường không thể có thứ tự. Vì sao $0\cdot x=0$? Vì $0\cdot x=(0+0)\cdot x=0\cdot x+0\cdot x$, bớt ở mỗi vế một $0\cdot x$ thì xong.
 
-Muốn chứng minh nó, người ta cần ít đến bất ngờ. Tấm bảng trong nhà đò có mười một điều, và mọi phép tính ở trường đều suy ra được từ mười một điều ấy, kể cả bất đẳng thức này.
+## Sổ tay của Alice
 
-| Nội quy của con đò | Viết bằng chữ |
-|---|---|
-| 1. Đi thế này rồi thế kia cũng bằng đi thế kia rồi thế này. Nghỉ ở đâu tùy ý. | $x+y=y+x$, $\;(x+y)+z=x+(y+z)$ |
-| 2. Đứng yên tức là cộng với không. | $x+0=x$ |
-| 3. Đường ra nào cũng có đường về. | $x+(-x)=0$ |
-| 4. Ba lần hai bước là hai lần ba bước. Gộp lại thế nào tùy ý. | $xy=yx$, $\;(xy)z=x(yz)$ |
-| 5. Quãng đường lấy một lần là chính nó. | $x\cdot 1=x$ |
-| 6. Quãng đường nào khác không cũng co giãn được về một. | $x\cdot x^{-1}=1$ nếu $x\ne 0$ |
-| 7. Kéo giãn cả quãng tức là kéo giãn từng khúc. | $x(y+z)=xy+xz$ |
-| 8. Hai vạch thì có một vạch đến trước, không thì chúng là một. | $x<y$ hoặc $x=y$ hoặc $y<x$, chỉ đúng một |
-| 9. Ai đứng trước người đứng trước tôi thì đứng trước tôi. | $x<y$ và $y<z$ cho $x<z$ |
-| 10. Hai người cùng đi thêm một quãng thì ai trước vẫn trước. | $x<y$ cho $x+z<y+z$ |
-| 11. Hai quãng cùng giãn như nhau thì ai trước vẫn trước. | $x<y$ và $0<z$ cho $xz<yz$ |
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
+|---|---|---|
+| Trường sắp thứ tự | Mười một tấm bảng | Biết mình được phép làm gì |
+| Nhân với số bé hơn $0$ | Xoay nửa vòng quanh $0$ | Nhớ đổi chiều dấu $<$ cho kịp |
+| $1+1=0$ | Ngọn đèn cầu thang | Thấy rằng không phải ở đâu cũng có thứ tự |
+| $\lvert x-y\rvert$ | Quãng đường giữa hai vạch | Đo mà không cần biết chiều |
+| Bất đẳng thức tam giác | Dừng ở ngoài thì trả gấp đôi | Cộng các sai số cho yên tâm |
+| $\lvert x-c\rvert<r$ | Ô cửa quanh $c$ | Nói chữ "gần" bằng số |
 
-Một thế giới số mà cả mười một điều đều đúng, và trong đó $0$ khác $1$, gọi là một **trường có thứ tự**. Các phân số là một trường như thế. Cộng, trừ, nhân, chia hai phân số thì được phân số, miễn là đừng chia cho không.
+## Thử nghĩ xem
 
-## Thử tại nhà: kẻ nói dối với đồng xu
+1. Một con đò đi từ $-3$, ghé $6$, rồi tới $4$. Quãng đường dài bao nhiêu, đi thẳng thì dài bao nhiêu, và đoạn nào phải trả hai lần?
+2. Oliver giải $-4x<12$ và được $x<-3$. Hãy thử đáp số ấy với $x=0$ rồi sửa lại.
+3. Với những số $x$, $y$ nào thì $|x+y|$ bằng đúng $|x|+|y|$?
 
-Trải thước dây ra sàn, đặt một đồng xu ở 40 và một đồng ở 100. Một người nghĩ ra một chỗ thứ ba trên thước và chỉ nói cho bạn biết chỗ ấy cách đồng thứ nhất bao nhiêu, cách đồng thứ hai bao nhiêu. Người ấy được phép nói dối. Bạn có phát hiện ra không?
-
-Nếu câu trả lời là "20 và 40" thì bạn biết ngay chỗ ấy. Nếu là "20 và 30" thì là nói dối, vì hai số cộng lại ít nhất phải được 60. Còn "20 và 80" là chỗ số 20, ở phía ngoài. Nhưng "50 và 40" thì sao? Tổng đủ lớn rồi, thế mà trên thước vẫn không có chỗ nào như vậy. Trên sàn, ngay bên cạnh thước, thì lại có. Lấy hai sợi chỉ dài 50 và 40 xăng ti mét, giữ mỗi sợi ở đồng xu của nó, rồi kéo hai đầu kia lại với nhau.
-
-![Hình 5. Cách đồng này năm mươi, cách đồng kia bốn mươi. Trên thước không có chỗ ấy, còn bên cạnh thước thì có.](figs/5-strings.svg)
-
-## Câu đố
-
-1. Ban đêm con đò được phép nằm cách vạch 20 mét nhiều nhất là 3 mét. Hãy viết điều ấy bằng hai cái cọc, rồi viết không cần cọc. Với những $x$ nào thì $\lvert 2x-5\rvert<3$?
-2. Một người khách đi đò từ tuần đầu tháng Giêng kể rằng bến cách $7/5$ nhiều nhất 60 xăng ti mét và cách $17/12$ nhiều nhất một mét. Oliver trả lời thế nào mà không cần nhìn ra cửa sổ?
-3. Một người lái đò đi hai lượt. Anh ta đã đi 9 mét, và bây giờ cách chỗ xuất phát 1 mét. Hai lượt ấy thế nào?
-
-::: answers
-**1.** $\lvert x-20\rvert\le 3$, tức là $17\le x\le 23$. Ở câu sau, $-3<2x-5<3$, nên $2<2x<8$ và $1<x<4$. **2.** Không thể đúng. Từ $7/5$ đến $17/12$ là $1{,}67$ mét, và đi qua bến thì không thể ngắn hơn. Mà 60 xăng ti mét với một mét chỉ được $1{,}60$. **3.** Năm mét về một phía và bốn mét ngược lại. Khi ấy $\lvert x\rvert+\lvert y\rvert=9$ và $\lvert x+y\rvert=1$. Lượt nào trước, bắt đầu về phía nào, đều được cả.
+::: {.answers}
+**Lời giải.** 1. Quãng đường là $9+2=11$, đi thẳng là $7$. Đoạn từ $4$ đến $6$ phải trả hai lần, và $11-7=2\cdot2$. 2. Với $x=0$ ta có $0<12$ là đúng, nhưng $0<-3$ là sai. Cậu nhân với $-\frac14$ mà quên đổi chiều. Đáp số đúng là $x>-3$. 3. Khi $x$ và $y$ cùng dấu, hoặc khi ít nhất một số bằng $0$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Con đò chỉ chạy trên dây, nên Oliver mới dùng được hai ngón tay. Trong mặt phẳng thì có đường vòng tránh được khúc ở giữa hai chiếc tách, và ở đó cần một chứng minh khéo hơn. Dây thật mà kéo thì còn giãn ra, và đò thật thì tính tiền cả thời gian.
+**Quy tắc trong cuốn sách giáo khoa lâu đời.** Trong quyển I của bộ Cơ sở, Euclid chứng minh Mệnh đề 20: trong mọi tam giác, tổng hai cạnh bất kỳ lớn hơn cạnh còn lại. Ông không bảo rằng điều ấy ai chẳng thấy. Ông đặt cạnh thứ hai nối thẳng hàng với cạnh thứ nhất, rồi chỉ ra rằng góc đối diện với đoạn nối dài ấy lớn hơn góc kia. Heron ở Alexandria, sống vào thế kỷ thứ nhất, dùng chính mệnh đề này để tìm đường ngắn nhất từ một điểm đến một điểm khác mà phải chạm vào một đường thẳng cho trước. Đường tốt nhất chạm vào rồi rời đi theo hai góc bằng nhau. Trong mọi lối đi có ghé lại, đó là lối ít phí nhất.
 
-Giáo sư nói hai cái cọc chỉ quên mất phía nào. Với các số trên một đường thẳng thì đúng. Những con số có hai phần đang đợi bạn ở một quyển khác cũng có hai cái cọc, mà phía của chúng thì nhiều hơn hai.
+*Nguồn: D. E. Joyce, Euclid's Elements, quyển I, mệnh đề 20, kèm phần chú giải, Đại học Clark.*
 
-## Trên bến tàu
+**Bảng nội quy cho mọi con số.** Năm 1900, David Hilbert không dựng số thực từ phân số như những người trước ông. Ông viết ra những điều mà số thực phải tuân theo, thành mười tám tiên đề. Tiên đề là quy tắc ta đặt ra chứ không chứng minh. Mười sáu tiên đề trong đó tả đúng cái mà ngày nay ta gọi là trường có thứ tự. Ông đếm theo cách của mình, nên mười sáu tiên đề ấy không nói gì nhiều hơn mười một tấm bảng của nhà đò. Còn lại hai tiên đề, trong đó tiên đề về tính đầy đủ đòi hỏi đúng thứ mà các phân số không có. Chiếc đinh trống trong nhà đò đang đợi một điều như thế.
 
-Khi Oliver về, hai tay đen sì, Alice đang đứng trước tấm bảng có mười một điều. Cô còn chưa cởi áo khoác.
-
-"Em xem hết rồi," cô nói. "Em muốn tìm cái điều mà sợi dây vi phạm. Cộng hai vạch thì được một vạch. Gấp đôi một vạch thì được một vạch. Có vạch trước, có vạch sau. Nó giữ đủ, anh Oliver ạ. *Cả mười một điều.* Trên bảng viết gì thì sợi dây này làm đúng thế."
-
-"Mà nó vẫn không cập bến," Oliver nói.
-
-Họ nhìn tấm bảng một lúc.
-
-"Có cái đinh thứ mười hai kìa," Alice nói.
-
-Có thật. Nó nằm thẳng hàng với những cái kia, ở dưới cùng, và chiếc mũ của bà Fenoth treo trên đó.
-
-Oliver tìm dưới sàn, ngay chân tấm bảng. Cậu tìm sau bếp lò, tìm dưới ghế băng, và tìm được một cái khuy đồng, hai quả óc chó với Euclid. "Ở đây có rơi mất điều nào không ạ?" cậu hỏi.
-
-"Từ ngày tôi về đây thì không," bà Fenoth nói. "Hồi tôi đến, cái đinh ấy bỏ không. Tôi tưởng ai đếm nhầm. Treo mũ thì tiện."
-
-"Những Người Đo Đất Đầu Tiên," giáo sư nói khẽ, "không đếm nhầm đâu."
-
-Chuyến thư chiều có mang đến một cuộn giấy gửi từ Vương quốc Vì Sao, hơi nhàu, đóng dấu Edmund & Sons. Đó là bản Danh sách Điều Ước mà hai anh em viết ở đấy hồi mùa thu, về một đường thẳng không có kẽ hở. Alice mở nó ra và giơ lên cạnh tấm bảng. Cô lần ngón tay xuống từng dòng. Điều này có rồi. Điều này cũng có, chỉ là nói bằng chữ khác. Cuối cùng còn thừa ra một điều. Nét chữ của Oliver, kèm ba dấu chấm than. *Không được có lỗ!!!*
-
-"Đây rồi," Oliver nói. "Treo nó lên đi."
-
-Bà Fenoth đọc. Bà đọc gần, bà đọc xa, rồi bà lắc đầu.
-
-"Cái này không phải là nội quy," bà nói. "Nội quy thì tôi phải kiểm tra được. Tôi đi dọc sợi dây, tôi nhìn vào giữa hai vạch, và ở đấy có một vạch. Lúc nào cũng có. Tôi chưa thấy cái lỗ nào bao giờ. Cháu bảo tôi *nhìn* nó bằng cách nào?"
-
-Chẳng ai trả lời được. Bên ngoài con đò giật giật sợi dây, và dòng sông cứ chảy qua.
-
-"Đi ngược lên có một cái xưởng," một lúc sau bà Fenoth nói. Bà lấy chiếc mũ ở đinh xuống và đội lên đầu. "Nhà bện dây. Bà vợ khắc vạch bằng dao, và bà ấy không hỏi phân số gì đâu. Cháu bảo khắc ở đâu bà ấy khắc ở đấy." Bà mở cửa lò, bỏ thêm một khúc củi. "Cháu chỉ cần nói được là ở đâu thôi."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Con lừa và đống cỏ khô**
-
-Trong quyển I của bộ *Cơ sở*, Euclid chứng minh rằng hai cạnh của một tam giác cộng lại thì dài hơn cạnh thứ ba. Những người theo phái Epicurus cười ông. Chuyện ấy đến con lừa cũng biết, họ nói. Đặt cỏ khô ở một đỉnh và con lừa ở một đỉnh khác, nó chẳng dại gì đi theo hai cạnh. Về con lừa thì họ không nhầm. Nhưng biết một điều và biết vì sao lại thế là hai chuyện khác nhau, và Euclid muốn dùng càng ít quy tắc càng tốt. Cái gì chứng minh được thì ông chứng minh.
-
-*Nguồn: L. Spector, "Euclid's Elements, Book I, Proposition 20", TheMathPage; Euclid, "Elements", I.20.*
-:::
-
-::: card
-**Người ấy là ai? · Dấu hiệu mà ông không hề viết**
-
-Hai dấu $>$ và $<$ xuất hiện lần đầu trong một cuốn sách năm 1631 mang tên Thomas Harriot, cuốn *Artis Analyticae Praxis*. Khi ấy Harriot đã mất được mười năm. Lúc còn sống ông không in công trình toán học nào, và người khác làm cuốn sách từ giấy tờ ông để lại. Trong số giấy tờ còn đến ngày nay, hai dấu ấy không có lấy một lần. Ông dùng dấu khác. Vậy có lẽ chúng là của một người biên tập, có thể là Walter Warner. Dù là ai thì người ấy cũng không nói ra, và suốt một thời gian dài người ta cứ khen Harriot.
-
-*Nguồn: MacTutor, "Thomas Harriot"; J. Miller, "Earliest Uses of Symbols of Relation", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 1.3, *Vạch đầu tiên không quá nhỏ*. Có người cầm dao và khắc vào chỗ nào bạn muốn. Nhưng là chỗ nào?
-
-**Quay lại:** 1.1, *Bến đò không có vạch*. Ở đó con đò chạy tới chạy lui. Ở đây có người cộng lại.
-
-**Bưu thiếp từ ga A1** (Đại số tuyến tính): *"Alice thân mến, ở chỗ chúng tôi ba nơi ấy không nằm trên một sợi dây. Đi vòng là dài hơn thật, trừ khi đi đường thẳng. Edmund & Sons, chi nhánh Xứ Mũi Tên."*
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Oliver thân mến, một trăm chỗ dừng không rẻ hơn thì vẫn chỉ là một trăm chỗ dừng. Cháu có một lý do cho tất cả. Chúng tôi đã đặt nó lên kệ cạnh cánh cổng. Edmund & Sons, chi nhánh Vương quốc Vì Sao."*
-
-**Trong Math3 Handbook:** N1, mục 1.2, định nghĩa `def:reals-ordered-field` và `def:reals-absolute-value`, mệnh đề `prop:reals-order-rules` và định lý `thm:reals-triangle`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "The real numbers: Stevin to Hilbert", MacTutor History of Mathematics Archive.*

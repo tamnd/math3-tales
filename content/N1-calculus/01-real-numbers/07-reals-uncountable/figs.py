@@ -1,110 +1,198 @@
-"""The pictures of N1 1.7. The four steps with thirds are those of the example in the handbook."""
-from fractions import Fraction as F
-from math import sin
+import os
+import sys
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+from math import gcd
 
-EDGE, DARK, PALE, ROPE = '#8a7348', '#7a5c36', '#ecd3a4', '#d9c49a'
-FENOTH = ('officer', dict(coat='#2b4a8a', hair='#b9b4aa', h=126))
-TONES = ('#ecd3a4', '#f3dfb8', '#ecd3a4')
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import LIST, PAGE, diagonal, fractions, thirds
+
+GREEN, WOOD, DARK = '#6c8a4a', '#e2c79c', '#8a5a2b'
+
+TEXT = {
+    'en': dict(
+        parts='denominator', line='line', nobody='on no line', read='line', box='box', only='only fractions', full='all places', none='nobody here', here='passenger y',
+        new='new row', frac='fractions', roots='roots', prog='digits printed by a program', every='all places between 0 and 1', book='fits in a book', no='fits in no book',
+        steps=[('A list', 'the fractions have lines'), ('One is missing?', 'all others move on'), ('Three thirds', 'one of them is free'),
+               ('y in all boxes', 'y is on no line'), ('Put him in', 'then another is missing'), ('Uncountable', 'more places than recipes')],
+        titles=['The fractions from 0 to 1 in rows by their denominators, each with the number of its line',
+                'Four rows, each cut into thirds, with the place that is read and the third that is kept',
+                'Boxes that get shorter, a passenger outside each of them, and the place y in all of them',
+                'The same boxes on a line of fractions, where nobody is in all of them, and on the whole line, where somebody is',
+                'Five rows of digits with the diagonal marked, and the new row below',
+                'A book with the fractions, the roots and the places with a program, in a field of all places',
+                'The steps of the tale in six boxes']),
+    'vi': dict(
+        parts='mẫu số', line='dòng', nobody='không ở dòng nào', read='dòng', box='hộp', only='chỉ có phân số', full='mọi điểm', none='không có ai', here='người khách y',
+        new='hàng mới', frac='phân số', roots='căn', prog='số có chương trình tính', every='mọi số giữa 0 và 1', book='vừa một cuốn sổ', no='không sổ nào vừa',
+        steps=[('Một danh sách', 'phân số nào cũng có dòng'), ('Thiếu một người?', 'mọi người lùi xuống'), ('Chia ba', 'luôn có một phần trống'),
+               ('y trong mọi hộp', 'y không ở dòng nào'), ('Ghi thêm vào', 'thì lại thiếu người khác'), ('Không đếm được', 'số nhiều hơn cách tính')],
+        titles=['Các phân số từ 0 đến 1 xếp thành hàng theo mẫu số, mỗi phân số có số dòng của nó',
+                'Bốn hàng chia ba, với số được đọc và phần được giữ lại',
+                'Những hộp ngắn dần, mỗi hộp có một người khách ở ngoài, và điểm y nằm trong tất cả',
+                'Cùng những hộp ấy trên đường thẳng chỉ có phân số, không ai ở trong tất cả, và trên đường thẳng đủ, có một người',
+                'Năm hàng chữ số với đường chéo được đánh dấu, và hàng mới ở dưới',
+                'Cuốn sổ chứa phân số, căn và các số có chương trình tính, trong một cánh đồng gồm mọi số',
+                'Sáu ô ghi lại các bước của câu chuyện']),
+}
 
 
-def cup(x, y, c, s=1.0):
-    """A cup; (x, y) is the middle of its base."""
-    return (f'<path d="M{x-11*s:.1f} {y-20*s:.1f} H{x+11*s:.1f} L{x+8*s:.1f} {y:.1f} H{x-8*s:.1f} Z" fill="{c}" stroke="{INK}" stroke-width="1.4"/>'
-            f'<path d="M{x+11*s:.1f} {y-16*s:.1f} q{9*s:.1f} 1 {-1*s:.1f} {10*s:.1f}" fill="none" stroke="{INK}" stroke-width="{2*s:.1f}"/>')
+def man(s, x, y, colour):
+    """A small passenger whose feet stand at (x, y)."""
+    s.path(f'M{x - 6.5:.1f} {y}V{y - 14}Q{x:.1f} {y - 26} {x + 6.5:.1f} {y - 14}V{y}Z', colour)
+    s.dot(x, y - 28, colour, 6)
 
 
-def frac(x, y, t, c=INK, s=13):
-    if '/' not in t: return text(x, y+5, t, s+3, c)
-    p, q = t.split('/')
-    w = 4.5*max(len(p), len(q))+3
-    return text(x, y-3, p, s, c)+line(x-w, y+1, x+w, y+1, c, 1.3)+text(x, y+s, q, s, c)
+def listing(t, num):
+    s = Sheet(700, 316)
+
+    def at(v):
+        return 130 + float(v) * 520
+    s.text(100, 24, t['parts'], at='end', bold=True)
+    row = fractions(16)
+    for q in range(1, 7):
+        y = 48 + (q - 1) * 46
+        s.line(at(0), y, at(1), y, PALE, 3)
+        s.text(84, y + 5, q, at='end', bold=True)
+        for p in range(q + 1):
+            if gcd(p, q) == 1:
+                k = next(i for i, v in enumerate(row) if v * q == p) + 1
+                s.dot(at(p / q), y, BLUE, 13)
+                s.text(at(p / q), y + 5, k, 'white', bold=True, size=15)
+                if q > 1:
+                    s.text(at(p / q) + 19, y - 6, f'{p}/{q}', at='start', size=15)
+    s.text(at(0) + 20, 42, '0', at='start', size=15)
+    s.text(at(1) + 20, 42, '1', at='start', size=15)
+    return s
 
 
-def scrawl(x, y, w, c, n=1, s=2.0):
-    """Writing that nobody can read."""
-    k = max(2, int(w/11))
-    return f'<path d="M{x} {y} '+' '.join(f'q{w/k/4:.1f} {-3-3*abs(sin(i*2.3+n)):.1f} {w/k/2:.1f} 0 t{w/k/2:.1f} 0' for i in range(k))+f'" fill="none" stroke="{c}" stroke-width="{s}" stroke-linecap="round"/>'
+def zoom(t, num):
+    s = Sheet(700, 372)
+    x1, x2 = 120, 660
+    a, b = 0, 1
+    names = (('0', '1/3', '2/3', '1'), ('1/3', '4/9', '5/9', '2/3'), ('9/27', '10/27', '11/27', '12/27'), ('30/81', '31/81', '32/81', '33/81'))
+    for i, (x, (k, c, d)) in enumerate(zip(LIST, thirds(LIST), strict=True)):
+        y = 34 + i * 88
+        w = (x2 - x1) / 3
+        s.rect(x1 + k * w, y - 9, w, 18, ORANGE, opacity=.6)
+        s.line(x1, y, x2, y, INK, 2.5)
+        for j in range(4):
+            s.line(x1 + j * w, y - 11, x1 + j * w, y + 11, INK, 2)
+            s.text(x1 + j * w + (0 if j in (0, 3) else 0), y + 30, names[i][j], size=15)
+        px = x1 + float((x - a) / (b - a)) * (x2 - x1)
+        s.dot(px, y, INK, 7)
+        s.text(px, y - 16, num(float(x), len(str(float(x))) - 2), bold=True)
+        s.text(96, y + 5, f"{t['read']} {i + 1}", at='end', bold=True)
+        if i < 3:
+            s.line(x1 + k * w, y + 36, x1, y + 74, ORANGE, 1.5, '5 4')
+            s.line(x1 + (k + 1) * w, y + 36, x2, y + 74, ORANGE, 1.5, '5 4')
+        a, b = c, d
+    return s
 
 
-def board(x, y, h, c=WOOD):
-    return f'<rect x="{x-5:.1f}" y="{y-6}" width="10" height="{h+12}" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.3"/>'
+def dropped(t, num):
+    s = Sheet(700, 336)
+
+    def at(v):
+        return 70 + (float(v) - .17) * 1180
+    y0 = .3745
+    rows = thirds(LIST)
+    s.line(at(y0), 16, at(y0), 286, GREEN, 2.5)
+    for i, (x, (_, a, b)) in enumerate(zip(LIST, rows, strict=True)):
+        y = 56 + i * 66
+        s.line(20, y, 680, y, PALE, 2)
+        s.rect(at(a), y - 11, at(b) - at(a), 22, WOOD, DARK, 1.5, opacity=.85)
+        s.line(at(a), y - 15, at(a), y + 15, DARK, 4)
+        s.line(at(b), y - 15, at(b), y + 15, DARK, 4)
+        inside = a < x < b
+        assert not inside
+        man(s, at(x), y - 1, INK)
+        side = -1 if x < y0 else 1
+        s.text(at(x) + side * 16, y - 18, f"{t['line']} {i + 1}", at='end' if side < 0 else 'start', bold=True)
+    s.line(at(y0), 16, at(y0), 286, GREEN, 2.5)
+    man(s, at(y0), 306, GREEN)
+    s.text(at(y0) + 18, 304, f"y: {t['nobody']}", '#48662a', at='start', bold=True)
+    return s
 
 
-# ---- 1: the ferry house on Friday evening
-b = ['<rect width="760" height="390" fill="#d9c5a2"/>'] + [line(0, y, 760, y, '#c5af88', 1.4) for y in range(32, 290, 32)]
-b += ['<rect y="292" width="760" height="98" fill="#b3946a"/>'] + [line(0, y, 760, y, '#96784e', 1.3) for y in (316, 344, 372)]
-b += [f'<rect x="40" y="70" width="112" height="112" fill="#2f3f55" stroke="{DARK}" stroke-width="7"/>', line(96, 72, 96, 180, DARK, 4), line(42, 126, 150, 126, DARK, 4), '<circle cx="124" cy="98" r="9" fill="#f5e9c4"/>'] + [f'<circle cx="{x}" cy="{y}" r="1.6" fill="#fff"/>' for x, y in ((58, 90), (74, 112), (62, 150), (110, 150), (136, 164), (84, 84))]
-b += ['<circle cx="380" cy="96" r="150" fill="#f8e3a8" opacity=".35"/>', '<circle cx="380" cy="96" r="84" fill="#fbecc0" opacity=".5"/>', line(380, 0, 380, 66, INK, 2), f'<path d="M352 92 L364 66 H396 L408 92 Z" fill="{GREEN}" stroke="{INK}" stroke-width="1.6"/>', f'<ellipse cx="380" cy="94" rx="14" ry="8" fill="#fff6d6" stroke="{INK}"/>']
-b += [line(560, 84, 730, 84, DARK, 6)] + [cup(578+27*i, 81, ('#fff', '#9cc3d8', '#e8c9a0')[i % 3], .8) for i in range(6)] + [line(560, 134, 730, 134, DARK, 6)] + [cup(578+27*i, 131, ('#e8c9a0', '#fff', '#9cc3d8')[i % 3], .8) for i in range(6)]
-b += [person('abel', 120, 330, 1, 1, 6), person('oliver', 258, 330, 1, 1, 8), person('alice', 498, 330, 1, -1, 14), person(FENOTH, 640, 330, 1, -1, 34)]
-b += [f'<rect x="170" y="262" width="430" height="15" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>', line(190, 277, 184, 362, DARK, 9), line(580, 277, 586, 362, DARK, 9)]
-b += [f'<path d="M314 258 Q352 236 384 254 Q416 236 454 258 V262 H314 Z" fill="#fffdf3" stroke="{INK}" stroke-width="1.6"/>', line(384, 254, 384, 262, INK, 1.4), scrawl(328, 252, 44, INK, 1, 1.5), scrawl(398, 250, 44, INK, 2, 1.5), line(314, 262, 454, 262, '#7d2f2a', 5)]
-b += [cup(194, 262, '#fff', .9), cup(282, 262, '#9cc3d8', .9), cup(480, 262, '#fff', .9), cup(576, 262, '#e8c9a0', .9), cup(538, 262, '#fbe3a0', 1.05), f'<path d="M294 262 v-14 h4 v-5 h8 v5 h4 v14 Z" fill="#39507a" stroke="{INK}"/>']
-b += [line(530, 240, 527, 232, GOLD, 2), line(538, 238, 538, 229, GOLD, 2), line(546, 240, 549, 232, GOLD, 2), cat(420, 366, .95)]
-save('1-book.svg', 760, 390, b, 'A room at night with a lamp over a table. On the table lies a big open book with a bottle of ink. Four people stand round it, and there are five cups. Nobody stands at one of them. A black cat sits under the table')
+def gap(t, num):
+    s = Sheet(700, 316)
 
-# ---- 2: two halves and three thirds
-b = []
-for row, (n, k) in enumerate(((2, 1), (3, 1), (3, 1.5))):
-    y, w = 46+104*row, 540
-    ok = n == 3
-    x = 60+w*k/n
-    hit = [i for i in range(n) if i <= k <= i+1]
-    b += [f'<rect x="{60+w*i/n:.1f}" y="{y}" width="{w/n:.1f}" height="40" fill="{"#f3c7b4" if i in hit else "#cfe3c4"}"/>' for i in range(n)] + [board(60+w*i/n, y, 40) for i in range(n+1)]
-    b += [line(x, y-14, x, y+46, RED, 2.6), f'<circle cx="{x:.1f}" cy="{y-18}" r="7" fill="{RED}"/>'] + [text(60+w*(i+.5)/n, y+28, '✗' if i in hit else '✓', 24, RED if i in hit else GREEN) for i in range(n) if not (i in hit and k == 1.5)]
-    if k == 1.5: b.append(text(60+w*.41, y+28, '✗', 24, RED))
-    b.append(text(660, y+31, '✓' if ok else '?', 34, GREEN if ok else RED))
-save('2-board.svg', 700, 314, b, 'Above, a box is cut into two halves. The red place is on the board in the middle, and both halves are crossed out. Below, the box is cut into three. If the place is on a board, one piece is free, and if it is inside a piece, two are free')
+    def at(v):
+        return 190 + (float(v) - 1 / 3) * 1450
+    rows = thirds(fractions(9))
+    end = float(thirds(fractions(400))[-1][1])
+    for top, words, fine in ((30, t['only'], False), (182, t['full'], True)):
+        s.text(26, top + 79, words, at='start', bold=True)
+        for i, (_, a, b) in enumerate(rows[:4]):
+            s.rect(at(a), top - 14 + i * 20, at(b) - at(a), 14, WOOD, DARK, 1.2)
+            s.text(at(a) - 10, top - 2 + i * 20, f"{t['box']} {i + 1}", at='end', size=14)
+        y = top + 74
+        s.line(at(1 / 3), y, at(2 / 3), y, BLUE, 3.5, '' if fine else '2 5')
+        if fine:
+            s.dot(at(end), y, GREEN, 7)
+            s.text(at(end) + 6, y + 28, t['here'], '#48662a', bold=True)
+        else:
+            s.add(f'<circle cx="{at(end):.1f}" cy="{y}" r="8" fill="white" stroke="{ORANGE}" stroke-width="2.5"/>')
+            s.text(at(end) + 6, y + 28, t['none'], '#a8492e', bold=True)
+    return s
 
-# ---- 3: the four steps
-PLACES = (('0.2', F(1, 5)), ('0.5', F(1, 2)), ('0.35', F(7, 20)), ('0.39', F(39, 100)))
-ENDS = (('0', '1/3', '2/3', '1'), ('3/9', '4/9', '5/9', '6/9'), ('9/27', '10/27', '11/27', '12/27'), ('30/81', '31/81', '32/81', '33/81'))
-b, lo, hi = [], F(0), F(1)
-for i, (name, x) in enumerate(PLACES):
-    y, h = 36+104*i, (hi-lo)/3
 
-    def at(v, lo=lo, hi=hi):
-        return 80+560*float((v-lo)/(hi-lo))
-    free = next(j for j in range(3) if not lo+j*h <= x <= lo+(j+1)*h)
-    b += [f'<rect x="{at(lo+j*h):.1f}" y="{y}" width="{560/3:.1f}" height="32" fill="{"#a9c4ee" if j == free else TONES[j]}"/>' for j in range(3)] + [board(at(lo+j*h), y, 32) for j in range(4)]
-    b += [frac(at(lo+j*h), y+52, ENDS[i][j], BLUE if j in (free, free+1) else INK) for j in range(4)]
-    b += [line(at(x), y-10, at(x), y+36, RED, 2.6), f'<circle cx="{at(x):.1f}" cy="{y-14}" r="6" fill="{RED}"/>', text(at(x)+22 if len(name) < 4 else at(x)+26, y-8, name, 15, RED), text(34, y+24, str(i+1), 24)]
-    if i < 3: b += [f'<path d="M{at(lo+free*h):.1f} {y+70} L80 {y+98} H640 L{at(lo+(free+1)*h):.1f} {y+70} Z" fill="{BLUE}" opacity=".09"/>']
-    lo, hi = lo+free*h, lo+(free+1)*h
-save('3-thirds.svg', 700, 424, b, 'Four rows. In each row a box is cut into three. The place 0.2 is in the first piece and the second is kept. Then 0.5 is in the middle, 0.35 in the first piece and 0.39 in the middle. The kept piece of each row is the whole box of the next')
+def digits(t, num):
+    s = Sheet(700, 330)
+    x0, w, h = 250, 52, 42
+    for i, line in enumerate(PAGE):
+        y = 14 + i * h
+        s.text(x0 - 60, y + 28, f"{t['line']} {i + 1}", at='end', bold=True)
+        s.text(x0 - 10, y + 28, num(0, 1)[:2], at='end', size=20)
+        for j, d in enumerate(line):
+            if i == j:
+                s.rect(x0 + j * w + 3, y + 3, w - 6, h - 6, ORANGE, r=6, opacity=.55)
+            s.text(x0 + j * w + w / 2, y + 28, d, size=20, bold=i == j)
+        s.text(x0 + 5 * w + 16, y + 28, '…', size=20)
+    y = 14 + 5 * h + 32
+    s.line(x0 - 150, y - 16, x0 + 5 * w + 40, y - 16, GREY, 1.5)
+    s.text(x0 - 60, y + 28, t['new'], '#1f4f7a', at='end', bold=True)
+    s.text(x0 - 10, y + 28, num(0, 1)[:2], at='end', size=20)
+    for j, d in enumerate(diagonal(PAGE)):
+        s.rect(x0 + j * w + 3, y + 3, w - 6, h - 6, BLUE, r=6, opacity=.25)
+        s.text(x0 + j * w + w / 2, y + 28, d, size=20, bold=True)
+    s.text(x0 + 5 * w + 16, y + 28, '…', size=20)
+    return s
 
-# ---- 4: an old page
-b = ['<rect x="96" y="20" width="560" height="392" rx="6" fill="#7d2f2a"/>', f'<path d="M108 30 H372 V398 H108 Z" fill="#f3e6c4" stroke="{INK}"/>', f'<path d="M376 30 H644 V398 H376 Z" fill="#f7ecd0" stroke="{INK}"/>', line(374, 24, 374, 406, INK, 3)]
-for side, x0 in enumerate((122, 392)):
-    for i in range(19):
-        y = 48+17*i
-        b += [f'<circle cx="{x0+3}" cy="{y-3}" r="1.7" fill="#8a6a3c"/>', scrawl(x0+14, y, 90+(i*41+side*23) % 105, '#8a6a3c', i+7*side, 1.6)]
-for x in (130, 400):
-    b += [f'<rect x="{x}" y="368" width="196" height="24" rx="8" fill="{GOLD}" opacity=".32"/>', scrawl(x+10, 386, 40, RED, 3, 2.4), scrawl(x+62, 386, 56, RED, 5, 2.4), scrawl(x+130, 386, 50, RED, 4, 2.4)]
-b += [arrow(690, 380, 612, 380, RED, 3.2, 11), cat(700, 340, 1.05, look=-1), cup(48, 398, '#fbe3a0', 1.6), line(34, 356, 30, 344, GOLD, 2.4), line(48, 352, 48, 338, GOLD, 2.4), line(62, 356, 66, 344, GOLD, 2.4)]
-save('4-page.svg', 760, 424, b, 'An old open book with brown writing that one cannot read. The last line on each page is not like the others and is marked in gold and red. A cat sits beside it, and on the other side stands a cup with steam')
 
-# ---- 5: down the slope
-ROWS = ('314159', '271828', '145092', '577215', '161803', '500005')
-b = []
-for i, r in enumerate(ROWS):
-    y = 40+38*i
-    b += [text(96, y, str(i+1), 15, '#8a7348'), text(150, y, '0.', 24)]
-    for j, d in enumerate(r):
-        x = 184+46*j
-        if i == j: b.append(f'<circle cx="{x}" cy="{y-8}" r="17" fill="#f6d9cc" stroke="{RED}" stroke-width="2"/>')
-        b.append(text(x, y, d, 24, RED if i == j else INK))
-b += [line(130, 256, 440, 256, INK, 2), text(150, 294, '0.', 26, GREEN)]
-for j, r in enumerate(ROWS):
-    b.append(text(184+46*j, 294, '6' if r[j] == '5' else '5', 26, GREEN))
-b += [arrow(490, 60, 560, 246, RED, 3, 12), text(500, 296, '✓', 32, GREEN)]
-save('5-slope.svg', 620, 316, b, 'Six numbers with six digits each, one below the other. The first digit of the first, the second digit of the second and so on are marked in red: 3, 7, 5, 2, 0, 5. Below stands the new number 0.556556 in green')
+def field(t, num):
+    s = Sheet(700, 300)
+    s.rect(14, 14, 672, 272, ORANGE, None, r=10, opacity=.22)
+    s.text(500, 56, t['every'], '#a8492e', bold=True, size=18)
+    s.text(500, 82, t['no'], '#a8492e')
+    s.poly([(52, 66), (330, 66), (344, 56), (344, 246), (330, 258), (52, 258)], 'white', INK, 2)
+    s.rect(40, 66, 290, 192, '#eef3f8', INK, 2, r=3)
+    s.rect(40, 66, 16, 192, BLUE, INK, 1.5)
+    s.text(196, 92, t['prog'], bold=True)
+    s.rect(80, 108, 232, 104, 'white', GREY, 1.5, r=6)
+    s.text(196, 130, t['roots'], bold=True)
+    s.rect(112, 144, 168, 52, BLUE, None, r=6, opacity=.25)
+    s.text(196, 176, t['frac'], bold=True)
+    s.text(196, 240, t['book'], '#1f4f7a')
+    for i in range(70):
+        x, y = 372 + (i * .7549) % 1 * 296, 108 + (i * .5698) % 1 * 166
+        s.dot(x, y, ORANGE, 2.6)
+    return s
 
-# ---- the still of the play
-b = [f'<rect width="640" height="290" fill="{PAPER}"/>', f'<rect x="40" y="30" width="560" height="16" fill="{ROPE}" stroke="{EDGE}"/>', f'<rect x="{40+560/3:.1f}" y="24" width="{560/3:.1f}" height="28" fill="{BLUE}" opacity=".35"/>', f'<path d="M{40+560/3:.1f} 52 L80 110 H560 L{40+1120/3:.1f} 52 Z" fill="{BLUE}" opacity=".09"/>']
-b += [f'<rect x="{80+160*j}" y="112" width="160" height="56" fill="{"#f3c7b4" if j == 1 else TONES[j]}"/>'+text(160+160*j-(44 if j == 1 else 0), 148, str(j+1), 22, EDGE) for j in range(3)] + [board(80+160*j, 112, 56) for j in range(4)]
-b += [line(320, 96, 320, 176, RED, 2.8), f'<circle cx="320" cy="92" r="7" fill="{RED}"/>', text(350, 98, '0.5', 17, RED)]
-b += [f'<rect x="{90+160*j}" y="214" width="140" height="46" rx="10" fill="#fff" stroke="{INK}" stroke-width="1.6"/>'+text(160+160*j, 245, str(j+1), 22) for j in range(3)]
-save('play-still.svg', 640, 290, b, 'A rope with a marked box, and below it the same box larger and cut into three pieces. The place 0.5 is in the middle piece. Below are three buttons, 1, 2 and 3')
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['steps'], w=206)
+    return s
+
+
+PICTURES = [listing, zoom, dropped, gap, digits, field, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

@@ -1,304 +1,189 @@
 ---
 title: Người khách không có trong danh sách nào
+form: 2
+quote: "Ai cũng có tên trong danh sách. Ai không có, xin khiếu nại với người đứng cuối danh sách."
+by: "Thông báo của văn phòng đò"
 ---
 
-::: sofar
-**Chuyện đã qua.** Chập tối thứ Bảy thì tàu hơi nước đến, và trước lúc đó phà phải cập được vào một chỗ không phải phân số. Sáng mai sợi dây mới sẽ xong. Nhưng trong nhà đò còn có quyển sổ bến, và trên bìa in chữ vàng: *Chỉ cái gì có trong sổ mới được treo trên dây.* Thế là mỗi chỗ trên sợi dây mới phải có một dòng riêng. Bây giờ là tối thứ Sáu. Oliver có một cây bút, và cậu vừa viết số *1.*
+Cuốn sổ mà văn phòng đò gửi xuống bến thứ nhất có trang đầu mà không có trang cuối. Lá thư kèm theo viết rằng văn phòng muốn mọi việc vào nền nếp. Trên sợi dây đò, giữa vạch $0$ và vạch $1$, có rất nhiều điểm. Văn phòng đã quyết: từ nay mỗi điểm là chỗ của đúng một người khách, và khách nào cũng phải được ghi vào sổ, mỗi người một dòng. Bà Fenoth, người lái đò, muốn dùng bao nhiêu dòng cũng được. Bà chỉ phải lo sao cho đừng sót ai.
+
+"Dòng vô tận," Oliver nói, "khách vô tận. Thế là vừa khớp." Cậu gọt hai cây bút chì. Liệu có vừa khớp không?
+
+## Các phân số rất biết điều
+
+Họ bắt đầu với những người khách đứng ở phân số, và ngay đó đã có chuyện. Ai đứng đầu? Người ở $0$, điều đó rõ rồi. Thế ai đứng kế? Người ở $\frac1{100}$ chăng? Nhưng trước người ấy còn người ở $\frac1{200}$, rồi trước nữa là $\frac1{400}$. Giữa $0$ và phân số nào cũng còn một phân số khác. Vậy chẳng có ai đứng kế cả, và cứ men theo dây từ trái sang phải thì đến dòng $2$ cũng không tới nổi.
+
+Nhưng có ai bảo cuốn sổ phải đi theo sợi dây đâu. Alice đi theo mẫu số. Trước hết là $0$ và $1$, rồi đến các phần hai, các phần ba, các phần tư. Người khách nào đã có trong sổ, như $\frac24$ đã ghi dưới tên $\frac12$, thì không ghi lại nữa.
+
+| Dòng | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Phân số | 0 | 1 | 1/2 | 1/3 | 2/3 | 1/4 | 3/4 | 1/5 |
+
+![Hình 1. Các phân số xếp theo mẫu số. Chúng rải khắp sợi dây, vậy mà mỗi phân số vẫn có một dòng.](figs/01-vi.svg)
+
+Với mỗi mẫu số chỉ có hữu hạn phân số, nên phân số nào sớm muộn cũng đến lượt. Người khách ở $\frac37$ đứng ở dòng $16$. Một tập hợp mà các phần tử có thể ghi thành danh sách như thế, hết dòng này đến dòng khác, phần tử nào cũng có dòng của mình, gọi là tập **đếm được**. Phần tử có thể nhiều vô tận. Điều cần là với bất kỳ ai trong đó, bạn cũng nói được: "Bạn có một dòng, và dòng ấy mang số này."
+
+Cuốn sổ vô tận lại còn rất dễ tính. Có người bị quên thì mọi người khác lùi xuống một dòng, và người ấy vào dòng $1$. Có thêm một cuốn vô tận thứ hai thì lần lượt lấy một dòng ở cuốn này, một dòng ở cuốn kia, và lại được một cuốn duy nhất. Oliver thích điều ấy đến nỗi lấy luôn làm kế hoạch. "Mình cứ ghi," cậu nói. "Thiếu ai thì thêm người ấy. Cuối cùng là đủ hết."
+
+## Người thanh tra
+
+Gặp chuyện còn ngờ, văn phòng đò sẽ cử thanh tra xuống. Lần này gấp quá, chẳng mời được ai, nên Alice tự nhận luôn việc ấy, vì cô không tin kế hoạch của Oliver. Nhưng một cuốn sổ không có trang cuối thì làm sao chỉ ra được là còn thiếu? Lật cho hết thì không thể. Thế là cô lật ngược vấn đề. "Cứ cho là cậu ghi xong rồi," cô nói. "Sổ của cậu đây, dòng nào cũng có người. Cậu đọc cho tớ nghe, từng dòng một. Tớ sẽ tìm một người không có trong đó."
+
+Để làm việc ấy cô không cần danh sách nào, chỉ cần một cái hộp, tức là một khúc dây kể cả hai đầu. Lúc đầu hộp là cả khúc từ $0$ đến $1$. Cô chia hộp thành ba phần bằng nhau, phần nào cũng có đủ hai đầu. Oliver đọc lên một số. Cô giữ lại một phần không chứa số ấy, và bỏ hai phần kia đi.
+
+"Dòng một," Oliver đọc, "không phẩy hai." Số này nằm ở phần bên trái, từ $0$ đến $\frac13$. Alice giữ phần giữa, từ $\frac13$ đến $\frac23$. Sau này cô tìm thấy ai trong hộp này thì người ấy cũng không phải là khách của dòng $1$.
+
+Rồi cô lại chia phần ấy làm ba. Dòng $2$ là $0{,}5$, ở ngay chính giữa. Phần bên trái không chứa nó, nên cô giữ phần bên trái.
+
+| Dòng | Số Oliver đọc | Phần Alice giữ | Hộp mới |
+|---:|---:|---|---|
+| 1 | 0,2 | giữa | từ 1/3 đến 2/3 |
+| 2 | 0,5 | trái | từ 1/3 đến 4/9 |
+| 3 | 0,35 | giữa | từ 10/27 đến 11/27 |
+| 4 | 0,39 | trái | từ 30/81 đến 31/81, khoảng 0,370 đến 0,383 |
+
+![Hình 2. Bốn dòng trong sổ và những phần Alice giữ lại. Mỗi hàng là khúc tô màu của hàng trên, vẽ phóng to.](figs/02-vi.svg)
+
+Có khi nào cả ba phần đều chứa số ấy không? Không. Phần bên trái và phần bên phải không chạm nhau, nên không số nào nằm trong cả hai. Một số thì nằm trong một phần, hoặc trong hai phần nếu rơi đúng vào nơi chúng giáp nhau, hoặc không nằm trong phần nào nếu nó vốn đã ở ngoài hộp. Lúc nào cũng còn một phần trống. Nếu có nhiều phần trống thì Alice lấy phần ngoài cùng bên trái, cho khỏi cãi nhau.
+
+Việc đọc sổ tiếp tục từng dòng, và mỗi dòng làm hộp ngắn lại. Ta đã gặp những chiếc hộp như thế trong bưu kiện của giáo sư Abel. Hộp sau nằm trong hộp trước, và hộp nào cũng có đủ hai đầu. Khi ấy tiên đề về tính đầy đủ, quy tắc thứ mười hai của sợi dây, đã bảo đảm một điều: có một điểm $y$ nằm trong *tất cả* các hộp.
+
+Ai đứng ở $y$? Có phải người ở dòng $1$ không? Không, vì người ấy ở ngoài hộp $1$, còn $y$ ở trong. Người ở dòng $2$? Ở ngoài hộp $2$. Người ở dòng $1000$? Ở ngoài hộp $1000$. Với mỗi dòng đều có một cái hộp đã gạt người khách của dòng ấy ra, mà $y$ thì vẫn ở trong hộp đó. Vậy $y$ là một điểm giữa $0$ và $1$, ở đó có một người khách, và người ấy không đứng ở dòng nào cả.
+
+![Hình 3. Mỗi dòng trong sổ mất người khách của mình ở một cái hộp. Điểm y thì ở lại trong tất cả các hộp.](figs/03-vi.svg)
+
+## Còn một người nữa
+
+"Thì ghi người ấy vào," Oliver nói. Cậu cho mọi người khác lùi xuống một dòng và ghi người khách $y$ vào dòng $1$. Giờ thì sổ đã đủ.
+
+"Cậu đọc cho tớ nghe đi," Alice nói.
+
+Cô bắt đầu lại từ cả khúc dây. Dòng $1$ mới đưa cô sang một phần khác lúc nãy, các hộp cũng thành ra khác hẳn, và cuối cùng lại có một điểm nằm trong tất cả các hộp mà không có trong danh sách. Cậu ghi nốt người ấy. Cô bảo cậu đọc lại.
+
+::: {.verse}
+**Người đứng ngoài sổ**
+
+| "Ghi xong!" thầy ký vỗ bàn,
+| "Còn ai chưa có trong hàng này đây?"
+| Có người khẽ đáp: "Tôi, thầy."
+| Thầy ghi dòng một, cả dây lùi dần.
+| Thầy ngồi hỏi lại một lần:
+| "Còn ai?" "Tôi!" tiếng thật gần, đáp ngay.
+| Ghi rồi lại hỏi, lạ thay,
+| Phía sau lại một bàn tay giơ lên.
+| Thầy ngồi phịch xuống, bỏ quên
+| Bút chì trong chén, sổ bên cạnh mình.
+| Sổ không trang cuối, thật tình,
+| Mà ngoài cửa vẫn một hình người trông.
 :::
 
-"Con mòng biển," Oliver nói, và viết xuống.
+Oliver làm việc cẩn thận, lại kiên nhẫn. Nhưng hãy để ý thứ tự các nước đi. Trước hết phải có cả cuốn sổ, cuốn nào cũng được, với đủ mọi dòng. Sau đó Alice mới gọi tên một người khách không có trong ấy. Ghi thêm người này vào thì được, nhưng khi ấy đã là một cuốn sổ khác, và cuốn ấy lại bỏ sót một người khác. Không cuốn nào có đủ mọi người.
 
-Đó là thứ đầu tiên trên dây mà cậu nhớ ra. Hôm thứ Hai con mòng biển đậu cách cầu tàu hai mươi mét, nên dòng đầu là 0,2. Dòng hai là 0,5, vì phà đã dừng lần đầu tiên ở đấy. Dòng ba là 0,35. Ở đấy cậu đánh rơi chiếc găng bên trái. Dòng bốn là 0,39. Ở đấy cậu tìm lại được nó.
+Vậy không thể ghi các điểm giữa $0$ và $1$ thành một danh sách. Tập các điểm ấy là **không đếm được**. Cái "vô tận" này khác với cái "vô tận" của các phân số. Các phân số thì còn vừa trong sổ.
 
-"Anh cũng có thể bắt đầu từ đầu mà," Alice nói.
+## Vì sao với phân số lại không được
 
-"Làm gì có đầu. Sau số không thì chẳng có gì. Ý anh là, không có cái *ngay sau* nó." Cậu chấm bút. "Nhưng đứng theo thứ tự nào cũng được, miễn là ai cũng đến lượt. Ở khách sạn họ làm thế mà. Bây giờ chỉ làm đoạn đầu thôi, từ cầu tàu đến cây cọc trắng. Còn lại thì ăn tối xong ta làm."
+Đến đây Alice đâm ra nghi ngờ chính mình. Có phải cô đã chứng minh quá tay không? Nếu Oliver đọc cho cô danh sách các phân số thì cô cũng tìm ra một người không có trong ấy. Mà danh sách các phân số thì đã đủ rồi.
 
-Bà Fenoth đang dọn bàn. Họ có bốn người, và bà lấy trên giá xuống năm cái cốc. Tối nào bà cũng làm thế. Hôm thứ Hai Oliver tưởng bà đếm nhầm. Bây giờ thì cậu hỏi.
+![Hình 4. Bốn chiếc hộp đầu tiên tránh danh sách mọi phân số. Các hộp khép lại quanh một điểm không có phân số nào.](figs/04-vi.svg)
 
-"Ở đây người ta làm vậy," bà Fenoth nói. Bà đặt cái cốc thứ năm vào chỗ không có ai ngồi. "Tôi học của người trước tôi, ông ấy lại học của người trước ông ấy."
+Cả hai điều đều đúng. Điểm cô tìm được khi ấy không phải là phân số. Trên đường thẳng chỉ có phân số cũng có những chiếc hộp ấy, có điều chẳng có gì nằm trong tất cả các hộp. Nhờ quy tắc thứ mười hai mà cuối đường có một người khách đứng thật, và không quy tắc nào khác làm thay được.
 
-::: verse
-| Ghi người đến sớm, đến khuya,
-| kẻ sang người khó, chẳng chia chỗ nào.
-| Ghi xong, hãy đợi xem sao:
-| cốc, cốc, lại có ai vào nữa kìa.
+Việc chia làm ba cũng có lý do. Nếu chia đôi mà Oliver đọc $0{,}5$ thì cô bí ngay, vì số này nằm trong cả hai nửa. Bỏ hai đầu đi cũng không xong. Những hộp không có đầu có thể khép lại mà bên trong chẳng còn gì, cứ hỏi hạt đậu của Oliver thì biết.
+
+## Làm lại bằng chữ số
+
+Bà Fenoth vừa lau đèn vừa nghe. Bà không mặn mà với chuyện chia ba. Nhưng bà còn giữ trang đầu một cuốn sổ của ai đó ở bến thứ ba. Bà lia ngón tay trên trang giấy, từ góc trên bên trái xuống góc dưới bên phải.
+
+| Dòng | Số | Chữ số trên đường chéo | Chữ số mới |
+|---:|---|---:|---:|
+| 1 | 0,**2**7182 | 2 | 5 |
+| 2 | 0,3**5**355 | 5 | 4 |
+| 3 | 0,14**1**59 | 1 | 5 |
+| 4 | 0,500**0**0 | 0 | 5 |
+| 5 | 0,5773**5** | 5 | 4 |
+
+![Hình 5. Các chữ số trên đường chéo, và một hàng chữ số khác với mỗi dòng ở một vị trí.](figs/05-vi.svg)
+
+Lấy chữ số thứ nhất của dòng $1$, chữ số thứ hai của dòng $2$, chữ số thứ ba của dòng $3$, rồi đổi hết: chữ số $5$ thành $4$, còn chữ số nào khác thì thành $5$. Ta được $0{,}54554\ldots$ Số này không ở dòng $1$, vì chữ số thứ nhất khác. Cũng không ở dòng $2$, vì chữ số thứ hai khác. Cách làm này gọi là **lập luận đường chéo**. Chỉ có một điều phải cẩn thận: có những số mang hai địa chỉ, như $1=0{,}999\ldots$ Khi nào thì có chuyện ấy? Một số chỉ có thêm địa chỉ thứ hai nếu đến một bước nào đó nó nằm đúng ranh giới của hai hộp, nên chọn hộp nào cũng được. Chọn hộp bên phải thì số ấy là đầu trái của hộp, và từ đó trở đi toàn chữ số $0$. Chọn hộp bên trái thì nó là đầu phải, và từ đó trở đi toàn chữ số $9$. Hàng mới chỉ gồm chữ số $4$ và $5$, nên chỉ có một địa chỉ.
+
+## Những người còn lại là ai?
+
+Các phân số ghi vừa một cuốn sổ. Giả sử những điểm không có phân số cũng ghi vừa một cuốn thứ hai, thì ta trộn hai cuốn, lần lượt mỗi cuốn một dòng, và được tất cả trong một cuốn. Điều đó không thể có. Vậy phần lớn khách đứng ở những điểm không có phân số. Người ở $\sqrt2-1$ là một trong số đó, và những người như thế thì đông vô kể.
+
+Hay họ đều đứng ở các căn? Không, vì căn của các phân số cũng ghi vừa một cuốn sổ. Muốn gọi tên một căn như thế chỉ cần ba số nguyên dương: với $\sqrt[n]{p/q}$ thì đó là $n$, $p$ và $q$. Trước hết ghi những căn có tổng ba số ấy bằng $3$, rồi những căn có tổng bằng $4$, cứ thế mãi. Mỗi tổng chỉ ứng với hữu hạn căn, nên căn nào sớm muộn cũng đến lượt.
+
+Còn một cuốn sổ dày hơn nữa. Một số cũng có thể cho bằng cách tính ra các chữ số của nó, mà cách tính nào máy làm theo được thì gọi là một chương trình máy tính. Chương trình là một văn bản có hữu hạn chữ cái. Mọi văn bản như thế có thể ghi thành danh sách: trước hết là những văn bản một chữ cái, rồi hai chữ cái, cứ thế mãi, cùng độ dài thì xếp theo bảng chữ cái. Vậy các chương trình ghi vừa một cuốn sổ, và những số có chữ số do một chương trình nào đó in ra được cũng vậy. Phần còn lại thì không. Với phần lớn các số, không có chương trình nào, công thức nào hay cách tính nào cho ra được các chữ số. Bạn muốn bao nhiêu chữ số của $\pi$, máy tính cũng in ra được, nhưng $\pi$ là một trong những ngoại lệ.
+
+![Hình 6. Những thứ ghi vừa một cuốn sổ: phân số, căn, các số có chương trình tính ra chữ số. Tất cả các số gộp lại thì không vừa.](figs/06-vi.svg)
+
+## Con đường đã đi
+
+![Hình 7. Từ danh sách các phân số đến người khách không có trong danh sách nào.](figs/07-vi.svg)
+
+Bà Fenoth gửi trả cuốn sổ cho văn phòng, còn trắng nguyên, kèm một lá thư lịch sự. Bà viết rằng không cuốn sổ nào đủ dài, kể cả cuốn không có trang cuối. Con tem đã dán, giấy lại còn chỗ, nên bà viết thêm mấy dòng:
+
+::: {.verse}
+**Thư gửi văn phòng**
+
+| Sổ các ông đã tới,
+| Xin gửi lại cho rồi.
+| Giấy trắng và bìa đẹp,
+| Nhưng không vừa, thế thôi.
+|
+| Các ông cứ đọc hết,
+| Dòng nào cũng đọc lên,
+| Tôi sẽ thưa ngay với:
+| Còn một người thiếu tên.
+|
+| Tên người này dài lắm,
+| Đọc cả đời chưa xong.
+| Vé thì mua đủ cả,
+| Xin các ông yên lòng.
 :::
 
-"Thế ai đến ạ?" Alice hỏi.
-
-"Đến giờ thì chưa có ai," bà Fenoth nói, và cắt bánh mì.
-
-![Hình 1. Tối thứ Sáu trong nhà đò. Bốn người, một quyển sổ, và năm cái cốc.](figs/1-book.svg)
-
-## Quyển sổ tự viết tiếp
-
-Đó là một quyển sổ tốt. Nó mua ở cửa hàng Edmund, và nó không có trang cuối. Nếu người ta viết đủ nhiều dòng để nó hiểu ý, thì nó tự viết tiếp, và người ta nghe tiếng sột soạt như có chuột trong vách.
-
-Sau chiếc găng thì đến các phân số, tất cả. Chúng đã có lần xếp hàng ở khách sạn, một phần hai, một phần ba, hai phần ba, một phần tư, ba phần tư, và không ai bị bỏ sót. Rồi Oliver nghĩ đến những hình vuông. "Cái bến không phải là phân số, mà nó cần một dòng," cậu nói. "Vậy các căn cũng phải vào hết. Một phân số, một căn, một phân số, một căn. Thế thì chẳng ai phải đợi."
-
-Quyển sổ sột soạt. Alice lật trang, mười trang, một trăm, một nghìn, và chẳng thấy hở chỗ nào.
-
-"Ba phần bảy," cô nói.
-
-"Trang một."
-
-"Căn của một phần hai."
-
-"Trang một, gần trên cùng."
-
-"Cạnh của một cái hộp bột. Hộp nhỏ, chứa nửa lít."
-
-Oliver tìm, và nó không có. Cậu chẳng lo lấy một giây. Cậu viết một quy tắc mới, *một phân số, một căn, một cạnh hộp*, và quyển sổ tự xóa sạch các trang rồi viết lại từ đầu. "Em thấy chưa? Thiếu cái gì thì anh cho vào cái ấy. Bây giờ còn thiếu gì nào?"
-
-"Em không biết," Alice nói.
-
-"Đấy nhé."
-
-"Cái gì đến lần lượt thì ghi sổ được hết," bà Fenoth nói. "Từ năm mới đến giờ tôi có mười một người sang và mười một người về, trên giá còn hai mươi năm như thế nữa. Chưa có cái gì mà không ghi được." Bà nói thế như người ta nói nước thì ướt. Cây bút để ký tên đã nằm sẵn bên đĩa của bà.
-
-Oliver thổi cho mực khô. "*Đủ* rồi," cậu nói. "Alice, nói là đủ rồi đi."
-
-Alice đang nhìn cái cốc thứ năm.
-
-## Mẹo của người đánh trống
-
-"Anh có nhớ ông đánh trống không?" cô nói.
-
-Cậu nhớ. Mùa thu, ở khách sạn, có một người đánh trống có danh sách mọi điệu trống trên đời. Alice đã đổi nhịp đầu của điệu thứ nhất, nhịp hai của điệu thứ hai, cứ thế, rồi cô đánh cái điệu vừa hiện ra. Nó không có trong danh sách. Nó khác mỗi điệu ở ít nhất một nhịp.
-
-"Đấy là trống," Oliver nói.
-
-"Còn đây là chữ số." Cô kéo một tờ giấy lại. "Em lấy chữ số đầu của số thứ nhất, bớt đi một. Chữ số thứ hai của số thứ hai, bớt đi một. Gặp số không thì em viết số chín. Thế là em có một số khác hẳn mọi số của anh. Ít nhất là ở một chữ số."
-
-Cô viết. Con mòng biển là 0,2, vậy chữ số đầu là 1. Một nửa là 0,50, vậy chữ số thứ hai là 9. Từ 0,350 cũng ra số 9, và từ 0,3900 thêm một số nữa.
-
-"Không phẩy một chín chín chín," Oliver đọc. "Mà nếu cứ thế mãi thì sao? Toàn số chín, mãi mãi?" Cậu bắt đầu cười. "Cái này anh biết. Sáng nay nó treo trên tường! *Không phẩy một, rồi cứ chín mãi* là không phẩy hai, chỉ là gọi bằng cái tên kia thôi. Con mòng biển của anh đấy, Alice. Nó ở *dòng một*."
-
-Alice nhìn tờ giấy của mình. Anh nói đúng. Trống thì không có chuyện một điệu mang hai tên.
-
-"Chữa được thôi," cô nói chậm rãi. "Không dùng số không, không dùng số chín. Nhưng thế thì lúc nào em cũng phải lo chuyện tên. Em muốn một cái chẳng dính gì đến chuyện viết. Em muốn chính *cái chỗ ấy*."
-
-Chiếc hộp thứ tám đứng cạnh lọ đường. Euclid đặt một chân lên nó. Nó kêu lục cục.
-
-"Giữa hai tấm ván," Alice nói.
-
-Cô lấy thước dây trên tường xuống, đặt ngang bàn, từ ổ bánh mì đến cây đèn, và coi đó là đoạn đầu của sợi dây. Một bao diêm đứng ở số không, một bao ở số một. "Em đi tìm một chỗ không có trong sổ của anh. Em sẽ đi từng dòng. Cứ mỗi dòng em lại làm cái hộp nhỏ đi, sao cho chỗ của anh nằm ở *ngoài*. Anh đọc đi."
-
-"Không phẩy hai."
-
-"Thế thì em lấy nửa bên phải. Con mòng biển không ở trong ấy."
-
-"Còn nếu anh viết một phần hai ở dòng một thì sao?" Oliver nói. Cậu không định chơi xấu, cậu muốn biết. "Thì nó ngồi trên tấm ván ở giữa. Mà ván thì thuộc về hộp. *Đừng bỏ hai đầu.* Nó ở trong nửa trái và cả trong nửa phải, em chẳng tống nó đi đâu được."
-
-Đó là câu của chính cậu, và là một câu hay. Alice ngồi đấy với hai bao diêm và không biết đặt chúng vào đâu.
-
-Cô phải cắt cái hộp thế nào để bao giờ cũng có một phần không dính đến chỗ ấy, dù nó ngồi ở đâu? Hãy nghĩ trước khi mở trò chơi, vì trong đó hộp đã cắt sẵn rồi. Trò chơi có quyển sổ của Oliver, và sau đó bạn có thể tự viết một quyển.
-
-::: {.play #missing-passenger}
-![](figs/play-still.svg)
-
-**Ai không có trong sổ?** Ở phần một bạn là Alice. Cứ mỗi dòng của quyển sổ bạn giữ lại một phần của cái hộp, và chỗ ghi ở dòng ấy không được nằm trong đó. Hãy làm mười dòng. Ở phần hai bạn là Oliver. Bạn viết số nào từ 0 đến 1 cũng được, và cứ mỗi dòng trò chơi đáp lại bằng một cái hộp. Hãy cố trúng vào hộp. Trên giấy thì cần hai người và một dải giấy dài. Một người nói một chỗ, người kia xé dải giấy sao cho chỗ ấy không nằm trên mảnh còn lại. Ai chịu thua trước?
-:::
-
-"Làm ba," Alice nói.
-
-Cô nói với con dao cắt bánh. Rồi cô cầm hai bao diêm đặt lại, và cô cần thêm hai bao nữa.
-
-"Em cắt nó làm *ba*. Nếu chỗ của anh nằm giữa một phần thì nó ở trong một phần. Nếu nó ngồi trên ván thì nó ở trong hai phần. Nhưng nó không thể ở trong cả ba, vì phần đầu với phần cuối có chạm nhau đâu. Vậy lúc nào cũng có một phần trống!"
-
-![Hình 2. Cắt làm hai nửa thì cái chỗ có thể ngồi trên tấm ván giữa, và nó ở trong cả hai. Cắt làm ba thì lúc nào cũng có một phần trống.](figs/2-board.svg)
-
-"Không phẩy hai," Oliver nói.
-
-"Nó ở phần đầu. Em lấy phần bên cạnh. Từ một phần ba đến hai phần ba."
-
-"Không phẩy năm."
-
-"Ở giữa. Em lấy phần bên trái. Từ một phần ba đến bốn phần chín. Tiếp đi."
-
-"Chiếc găng của anh. Không phẩy ba lăm."
-
-"Phần đầu. Em lấy phần thứ hai." Tay cô đã dời mấy bao diêm. Bây giờ chúng cách nhau chưa đến bốn xăng ti mét. "Từ mười phần hai mươi bảy đến mười một."
-
-"Chỗ kia của chiếc găng. Không phẩy ba chín."
-
-"Ở giữa. Em lấy phần đầu." Cô giơ một bao diêm lên, vì chẳng còn chỗ mà đặt nữa. "Và cứ thế. Mỗi dòng trong sổ của anh thì em có một cái hộp, và *đúng dòng ấy* không ở trong đó."
-
-![Hình 3. Bốn dòng của quyển sổ. Mỗi lần hộp được cắt làm ba, và một phần không dính đến chỗ ấy được giữ lại. Mỗi hàng là phần được giữ của hàng trên, chỉ phóng to ra.](figs/3-thirds.svg)
-
-Quyển sổ thôi sột soạt. Chỉ còn tiếng lò sưởi tí tách.
-
-"Hộp nào cũng nằm trong hộp trước," Oliver nói. Cậu nói chậm, vì cậu thấy câu chuyện đi về đâu và cậu không muốn đến đấy. "Và hộp nào cũng có đủ hai tấm ván."
-
-"Vâng."
-
-"Thế thì có một cái gì đó ở trong tất cả. Ông ấy bảo thế. Chính em đã *chứng minh* như thế, bằng chỉ."
-
-"Vâng. Và nó không phải con mòng biển, vì con mòng biển không ở trong hộp một. Nó không phải một nửa, vì một nửa không ở trong hộp hai." Cô đặt ngón tay lên quyển sổ, đâu đó ở quãng giữa. "Anh nói một dòng đi. Nó cũng không ở dòng ấy. Nếu nó ở dòng một nghìn thì nó phải ở ngoài hộp một nghìn, mà nó lại ở trong *tất cả*."
-
-## Không ai làm được
-
-Oliver chưa chịu thua. "Thì anh viết nó vào!" cậu nói. "Nó là gì cũng mặc. Anh ghi nó ở dòng một, còn những người khác lùi xuống một dòng, như ở khách sạn. Thế là nó có trong sổ."
-
-"Thế thì đấy là quyển sổ khác," Alice nói. "Và em lại bắt đầu từ dòng một."
-
-Cậu dời tất cả xuống. Cô cắt. Lại có một người không có trong danh sách. Cậu cho cả người này vào, rồi người sau, rồi cả một hàng dài cùng một lúc, cứ cách một dòng lại một người. Đến cuối thì cô chẳng cần cắt nữa. Cô chỉ nhìn anh, và cậu tự thấy.
-
-"Có vô hạn dòng cơ mà," cậu nói.
-
-"Thế mà vẫn không đủ."
-
-"Nhưng với *phân số* thì đủ!"
-
-"Phân số thì xếp hàng," Alice nói. "Còn những cái này thì không."
-
-Giáo sư Abel đã bỏ kính ra. "Cái gì lần lượt vào được một quyển sổ như thế, người ta gọi là *đếm được*," ông nói. "Còn cái gì không vào được quyển nào thì gọi là không đếm được. Ngày trước ông vẫn cắt mấy cái hộp ấy trên bảng, rồi đến tối thì lau đi." Ông nhìn cái thước dây và bốn bao diêm. "Ông chưa bao giờ nghĩ đến người phải giữ quyển sổ."
-
-Đã quá mười một giờ. Bà Fenoth không nói gì một lúc lâu. Bà là người công bằng, và bà đã theo dõi từng nhát cắt. "Vậy không phải tại thiếu thời gian," cuối cùng bà nói.
-
-"Không ạ," Alice nói.
-
-"Cũng không phải tại thiếu mực."
-
-"Không ạ. Một trăm năm cũng không được, một trăm quyển sổ cũng không được. Chẳng ai làm được cả." Cô nói thế, và mãi lúc ấy cô mới nghe thấy mình vừa nói gì. *Chỉ cái gì có trong sổ mới được treo trên dây.* Sáng mai sợi dây tốt nhất trên sông sẽ nằm ở cầu tàu, với một cái vạch mà họ đã mất cả tuần mới có. Chập tối thì tàu hơi nước đến bờ bên kia, và chẳng ai bước lên.
-
-Cô đã muốn mình đúng biết bao. Bây giờ thì cô đúng.
-
-Oliver gục đầu xuống quyển sổ. Khi cậu ngẩng lên, trên trán cậu có số 0,39 viết ngược.
-
-## Dòng cuối cùng
-
-Giáo sư rửa cốc, và không ai ngăn ông. Alice lật ngược các trang, qua những hình vuông, qua chiếc găng, về đến chỗ bắt đầu có mực cũ. Mực ở đấy màu nâu. Cô chỉ muốn biết những người khác đã làm thế nào, những người trước bà Fenoth, và trước cả người trước bà Fenoth. Ngày ấy họ ghi vào sổ cả khách qua sông, cả bò, và một lần có cả một cây đàn ống.
-
-Họ viết nhỏ và ngay ngắn, ba mươi chín dòng một trang. Euclid nằm vắt ngang phía dưới, và khi cô đẩy nó lên một chút thì thấy còn dòng thứ bốn mươi. Chẳng có ai đứng ở đó. Chỉ có mấy chữ.
-
-Cô lật trang. Ba mươi chín cái tên, và mấy chữ ấy. Một trăm năm sau, nét chữ của người khác, ba mươi chín con bò, và mấy chữ ấy.
-
-"Bà Fenoth ơi," Alice nói. "Cuối mỗi trang viết gì thế ạ?"
-
-"*Và một người nữa,*" bà Fenoth nói, chẳng cần nhìn. "Nghĩa là phải lật sang trang."
-
-Không ai nói gì.
-
-"Thật thế ạ?" Alice hỏi.
-
-Bà Fenoth đặt con dao xuống. Bà đi vòng qua bàn, đọc dòng cuối của một trang, rồi của trang sau. Trang cuối cùng trước những trang trống cũng có mấy chữ ấy, mà sau nó thì có gì để lật sang đâu. Rồi bà nhìn cái cốc thứ năm.
-
-"Họ *biết* rồi," Oliver nói.
-
-"Họ không thể biết chuyện này được," Alice nói. "Chuyện cắt làm ba ấy. Nhưng họ biết danh sách không phải là con đò. Mình ghi hết những người đã đến, thế là đúng, phải làm thế. Rồi lại có người gõ cửa." Cô nói nhanh hơn. "Họ không viết là *ai*. Họ làm sao viết được. Họ chỉ viết là có một dòng."
-
-"Và ai đến cũng được lên," Oliver nói. "Vì *đấy* chính là chỗ của người ta."
-
-"Ai không có trên trang thì dòng cuối là nói về người ấy."
-
-![Hình 4. Hai trang cũ của quyển sổ bến. Trang nào cũng để dòng cuối cho một người khác.](figs/4-page.svg)
-
-Bà Fenoth ngồi xuống trước quyển sổ, cầm lấy cây bút mà bốn tiếng trước bà đã định dùng để ký. Bà không vội. Trên trang có con mòng biển và chiếc găng, bà lần ngón tay xuống tận dưới cùng, nơi quyển sổ vì hăng hái quá đã viết cả một con số. Bà gạch nó đi. Rồi bà viết mấy chữ ấy vào, và ở dưới là tên bà.
-
-"Bây giờ treo được chưa ạ?" Oliver hỏi.
-
-"Có trong sổ thì được treo," bà Fenoth nói. "Mà người ấy có trong sổ rồi." Bà gập bìa lại, và cái khóa đồng kêu tách một tiếng. "Hai mươi năm nay tối nào tôi cũng đọc dòng ấy. *Lật sang trang.*" Bà lắc đầu. Rồi bà làm một việc chưa bao giờ làm. Bà rót trà vào cái cốc thứ năm.
-
-Oliver tìm thấy cuốn sổ tay của mình dưới ổ bánh mì, và viết câu của ngày hôm nay: *Để trống một dòng.*
+Tối hôm ấy Oliver ngồi bên cái thùng, ngắm sợi dây mới rất lâu. Phần lớn các điểm trên đó không có cách tính, nên mai sau cũng không ai viết ra giấy được một điểm như thế là điểm nào. "Thế thợ bện dây làm cách nào mà đặt chúng vào được?" cậu hỏi. Hỏi như vậy là phải. Ai đó đã làm ra tất cả những điểm ấy, từ một thứ gì đó. Từ thứ gì? Ngay tối ấy cậu viết thư hỏi thợ bện.
 
 ## Bí mật toán học
 
-Một tập gọi là **đếm được** nếu có thể ghi các phần tử của nó thành danh sách, một ở dòng 1, một ở dòng 2, cứ thế, sao cho phần tử nào cũng có dòng của mình. Danh sách được phép dài mãi.
+> **Đếm được.** Một tập hợp là **đếm được** nếu nó hữu hạn, hoặc nếu có thể ghi các phần tử của nó thành danh sách $x_1,x_2,x_3,\ldots$ sao cho phần tử nào cũng có mặt. Nếu không thì tập ấy là **không đếm được**.
+>
+> **Định lý.** Cho $x_1,x_2,x_3,\ldots$ là một danh sách bất kỳ các số thực. Khi đó có một số thực $y$ trong $[0;1]$ không nằm trong danh sách. Vậy $[0;1]$ không đếm được, và tập $\mathbb R$ mọi số thực cũng không đếm được.
+>
+> **Chứng minh.** Đặt $I_0=[0;1]$. Khi đã có $I_{n-1}$, chia nó thành ba đoạn bằng nhau. Điểm $x_n$ nằm trong nhiều nhất hai đoạn. Gọi $I_n$ là đoạn ngoài cùng bên trái không chứa $x_n$. Đó là một dãy đoạn lồng nhau, nên có một số $y$ nằm trong tất cả. Với mỗi $n$, $y$ thuộc $I_n$ còn $x_n$ thì không. Vậy $y\ne x_n$ với mọi $n$.
+>
+> **Hệ quả.** Tập các số hữu tỉ đếm được. Vậy tập các số vô tỉ không đếm được.
 
-**Tập các số thực không đếm được.** Với mỗi danh sách $x_1,x_2,x_3,\dots$ các số thực, có một số từ 0 đến 1 không nằm trong đó.
+Cách đọc các ký hiệu: $x_n$ là số ở dòng $n$. $I_n$ là hộp có được sau dòng $n$. $y\ne x_n$ nghĩa là hai số ấy khác nhau.
 
-*Vì sao?* Bắt đầu với $I_0=[0,1]$. Cắt hộp làm ba phần đóng bằng nhau. Chỗ $x_1$ ở trong nhiều nhất hai phần, vì phần đầu và phần cuối không chạm nhau. Giữ một phần không có $x_1$ và gọi nó là $I_1$. Lại cắt phần này làm ba, giữ một phần không có $x_2$, và cứ thế. Các hộp lồng nhau và đóng, nên theo truyện trước có một số $y$ với
+Vì sao từ một khúc nhỏ lại suy ra được cả $\mathbb R$? Nếu có danh sách mọi số thực thì ta gạch bỏ các số ở ngoài $[0;1]$ và được một danh sách của $[0;1]$. Một phần của tập đếm được bao giờ cũng đếm được.
 
-$$y\in I_n\quad\text{và}\quad x_n\notin I_n\quad\text{với mọi }n.$$
+Hộp $I_n$ dài $\frac1{3^n}$, và độ dài này xuống thấp hơn bất kỳ số nào lớn hơn $0$. Vậy với mỗi danh sách, cách làm trên cho ra đúng một điểm $y$. Quy tắc chọn khác, chẳng hạn luôn lấy phần trống ngoài cùng bên phải, có thể cho một điểm khác.
 
-Vậy $y$ khác mọi $x_n$. Chứng minh không hỏi ai đã làm danh sách và làm thế nào. Nó đúng cho mọi danh sách, nên không có danh sách nào đủ cả.
+Chữ "phần lớn" ở đây có nghĩa chính xác: bỏ khỏi các số thực một tập đếm được thì phần còn lại vẫn không đếm được. Chữ ấy không có nghĩa là tính ra được bao nhiêu phần trăm. Và giữa hai điểm bất kỳ vẫn có phân số, dù theo nghĩa này phân số hiếm đến đâu.
 
-| Cái gì phải vào sổ | Vào được không? | Cách làm |
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
 |---|---|---|
-| các số tự nhiên | được | chúng vốn đã xếp hàng |
-| mọi phân số | được | xếp theo mẫu số |
-| căn bậc hai của chúng | được | $\sqrt q$ vào dòng của $q$ |
-| hai danh sách cùng lúc | được | luân phiên, một bên này, một bên kia |
-| mọi chỗ từ 0 đến 1 | không | lúc nào cũng thiếu ai đó |
+| Đếm được | Cuốn sổ mà ai cũng có một dòng | So sánh các tập vô hạn |
+| Chia ba | Cái hộp né từng người khách | Tìm một người không có tên |
+| Có danh sách rồi mới có $y$ | Bàn tay đưa lên ở phía sau | Hiểu vì sao ghi thêm cũng không xong |
+| Đường chéo | Ngón tay đi từ góc trên bên trái xuống góc dưới bên phải | Chứng minh lại bằng các hàng chữ số |
+| Không đếm được | Những số không có cách tính | Biết rằng phần lớn các số không có chương trình |
 
-Từ đó suy ra một điều lạ. Các phân số thì vào sổ được, còn tất cả các chỗ gộp lại thì không. Vậy chính những chỗ kia mới là quá nhiều. Giữa hai chỗ nào trên dây cũng có một phân số, thế mà phân số lại là số ít.
+## Thử nghĩ xem
 
-## Thử tại nhà: con số chưa ai viết
+1. Dòng $5$ trong sổ của Oliver là $0{,}38$. Alice giữ phần nào?
+2. Oliver nói: "Các số thập phân hữu hạn, như $0{,}5$ hay $0{,}375$, cũng không ghi thành danh sách được." Cậu nói có đúng không?
+3. Oliver đổi quy tắc đường chéo thành "cộng $1$ vào mỗi chữ số, $9$ thì thành $0$". Hãy tìm một danh sách mà hàng mới là địa chỉ của một số đã có trong danh sách.
 
-Nhờ ai đó viết giấu mười con số, số nọ dưới số kia. Mỗi số có mười chữ số sau dấu phẩy, tùy ý họ. Bạn sẽ nói ra một số không có trong đó, mà ở mỗi dòng bạn chỉ nhìn đúng một chữ số.
-
-Bạn nhìn chữ số đầu của số thứ nhất, chữ số thứ hai của số thứ hai, cứ thế theo đường dốc xuống. Với mỗi chữ số bạn viết số 5. Chỉ khi chính nó là 5 thì bạn viết 6. Rồi đọc to số của bạn và để họ tìm. Nó khác mỗi dòng ở ít nhất một chỗ. Và vì nó không có số 0, không có số 9, nên nó không có cái tên thứ hai nào để một trong mười số kia nấp vào.
-
-![Hình 5. Sáu số, mỗi số sáu chữ số. Bạn chỉ nhìn theo đường dốc, và số ở dưới không nằm trên dòng nào trong sáu dòng.](figs/5-slope.svg)
-
-Với mười dòng thì đây chỉ là một trò nhỏ. Nhưng khi các dòng dài mãi không hết thì nó vẫn đúng.
-
-## Câu đố
-
-1. Alice đang giữ cái hộp từ $\frac{30}{81}$ đến $\frac{31}{81}$. Ở dòng năm ghi 0,38. Tính từ bên trái, phần đầu tiên cô được giữ là phần nào?
-2. Oliver có quyển sổ mới. Ở dòng $n$ ghi số $\frac1n$. Nếu Alice luôn giữ phần trống đầu tiên từ bên trái thì sau dòng 1 và sau dòng 2 cô có hộp nào? Và số ở trong mọi hộp của cô có phải phân số không?
-3. Ông Edmund chào bán quyển sổ thứ hai, và bảo rằng trong đó có mọi chỗ từ 0 đến 1 mà *không phải* phân số. Oliver làm sao biết điều ấy không thể đúng mà chẳng cần mở sổ?
-
-::: answers
-**1.** Ba phần đi từ 90 đến 91, từ 91 đến 92 và từ 92 đến 93, tất cả chia cho 243. Vì $0{,}38\cdot243=92{,}34$ nên chỗ ấy ở phần cuối. Cô giữ phần đầu, từ $\frac{90}{243}$ đến $\frac{91}{243}$. **2.** Số 1 ở phần cuối, nên cô giữ $[0,\frac13]$. Số $\frac12$ không hề ở trong đó, nên cô giữ $[0,\frac19]$. Lần nào cô cũng giữ phần đầu, và số ở trong tất cả là 0. Đó là một phân số, và nó không có trong sổ. **3.** Cậu đã có quyển sổ ghi mọi phân số. Cậu lấy luân phiên một dòng từ quyển này, một dòng từ quyển kia, và được một quyển có mọi chỗ. Không có quyển nào như thế.
+::: {.answers}
+**Lời giải.** 1. Hộp đi từ $\frac{30}{81}\approx0{,}3704$ đến $\frac{31}{81}\approx0{,}3827$, các phần giáp nhau ở khoảng $0{,}3745$ và $0{,}3786$. Vậy $0{,}38$ nằm trong phần bên phải. Phần trái và phần giữa đều trống, nên cô giữ phần trái. 2. Không. Có hữu hạn số có một chữ số sau dấu phẩy, hữu hạn số có hai chữ số, v.v. Vậy có thể ghi chúng theo số chữ số. 3. Chẳng hạn dòng $1$ là $0{,}4999\ldots$, còn mọi dòng khác có chữ số $9$ trên đường chéo, như $0{,}9999\ldots$ Hàng mới là $0{,}5000\ldots$, mà đó chính là số ở dòng $1$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không quyển sổ nào tự viết tiếp, và không ai cắt mãi một cái hộp được. Alice cũng chẳng cần làm thế. Với mỗi dòng cô nói được hộp nào thuộc về nó, thế là đủ.
+**Điều mà nhan đề không nói.** Năm 1873, Georg Cantor chỉ ra rằng các phân số ghi được thành danh sách. Đến tháng Mười hai năm ấy, ông chứng minh được rằng các số thực thì không. Chứng minh in năm 1874, trong một bài báo mà nhan đề chỉ nhắc đến "số đại số". Đó là nghiệm của những phương trình có hệ số nguyên, như $x^2=2$. Cantor chỉ ra rằng chúng cũng ghi được thành danh sách. Vậy hầu hết các số còn chẳng phải là nghiệm của phương trình nào như thế. Lập luận đường chéo là chứng minh thứ hai, ông tìm ra nhiều năm sau. Năm 1936, Alan Turing viết về những số có chữ số do một cái máy in ra được. Ông cũng dùng một danh sách và đường chéo của nó, lần này là danh sách các máy.
 
-Dòng *Và một người nữa* giúp được con đò, nhưng không giúp được danh sách. Nếu coi nó là dòng bốn mươi thì Alice lại tìm ra một người khác. Nó không phải là một cái tên trong danh sách. Nó là lời hứa rằng danh sách không quyết định ai được lên đò.
-
-Nếu thử đúng cách này trên sợi dây cũ của Edmund, với mọi phân số ở trong sổ, thì cũng được hộp trong hộp. Nhưng chẳng có vạch nào ở trong tất cả. Vậy chỉ cắt làm ba thôi thì chưa đủ. Phải có một sợi dây không có lỗ.
-
-## Trên bến tàu
-
-Sáng thứ Bảy, trời còn tối thì có người gõ cửa.
-
-Oliver ra đến cửa đầu tiên. Cậu ngủ trên ghế băng, chân vẫn đi ủng. Ngoài cửa là cậu bé kéo xe, và sau lưng em là một sợi dây nặng bằng bốn con bò. Phải sáu con chó với hai bà cô mới kéo được nó đến đây.
-
-"Dây mới ạ," cậu bé nói. "Của bà ấy. Có cái vạch. Trả tiền rồi ạ."
-
-"Vào đi, có trà đấy," Oliver nói. "Thừa một cốc."
-
-"Em không vào được. Em còn phải dỡ sợi kia xuống."
-
-Oliver nhìn qua vai em. Sau chiếc xe trượt là một chiếc xe trượt thứ hai. Trên đó có một sợi dây, to đúng bằng thế, dài đúng bằng thế, và cuộn theo chiều ngược lại.
-
-"Của ông ấy ạ," cậu bé nói. Em lấy trong mũ ra một mẩu giấy và đọc to, mà đọc cũng chẳng lâu. "*Treo sợi của tôi.*" Em lật mặt sau. "Còn mặt sau thì bà ấy viết: *Cứ thử xem.*"
-
-Bà Fenoth khoác áo ra cửa. Bà nhìn hai sợi dây, rồi nhìn lên cái vòng sắt trên cầu tàu. Chỉ có một cái vòng.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Đến hôm nay mới xong**
-
-Ngày 7 tháng 12 năm 1873, Georg Cantor viết thư cho Richard Dedekind. Trong thư có một chứng minh rằng không danh sách nào chứa được mọi số thực. Ông viết rất dè dặt: "only today do I believe myself to have finished with the thing", mãi hôm nay tôi mới tin là mình đã xong việc ấy. Bài báo ra năm 1874, nhưng nhan đề lại nói chuyện khác: "Về một tính chất của tập hợp mọi số đại số thực". Mà đó là những số *vào được* danh sách. Có nhà sử học cho rằng Cantor cố ý chọn nhan đề ấy, để Leopold Kronecker, một biên tập viên của tạp chí, khỏi phản đối.
-
-*Nguồn: A. Kanamori, "Set Theory from Cantor to Cohen".*
-:::
-
-::: card
-**Người ấy là ai? · Người có vài con số một**
-
-Joseph Liouville (1809 đến 1882) đi tìm một số không phải là nghiệm của phương trình nào có hệ số nguyên, dù phương trình dài đến đâu. Năm 1844 ông có những số đầu tiên. Năm 1851 ông đưa ra một số có thể viết xuống được: 0,110001000000000000000001 và cứ thế. Ở các vị trí 1, 2, 6, 24, 120 là số 1, còn lại toàn là số 0. Bao nhiêu công sức cho mỗi một con số. Rồi đến Cantor. Nghiệm của mọi phương trình như thế xếp được vào một danh sách, vậy hầu như số nào cũng thuộc loại mà Liouville đã đi tìm.
-
-*Nguồn: MacTutor, "Joseph Liouville"; MathWorld, "Liouville's Constant".*
-:::
-
-::: links
-**Truyện sau:** 1.8, *Hai thợ bện, một sợi dây*. Hai sợi dây nằm trên tuyết, mà chỉ có một cái vòng.
-
-**Quay lại:** 1.6, *Những chiếc hộp khép dần*. Ở đó Alice đã chứng minh rằng có ai đó ở trong mọi hộp. Lúc ấy cô chưa biết mình sẽ cần nó để làm gì.
-
-**Bưu thiếp từ ga S4** (Số lớn): *"Oliver thân mến, chúng tôi cũng có một quyển sổ. Sau mỗi số chúng tôi viết số tiếp theo. Chưa xong, nhưng đến giờ thì chưa thiếu ai. Edmund & Sons, chi nhánh Hải Đăng."*
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Alice thân mến, ông đánh trống gửi lời chào. Ông bỏ danh sách rồi, giờ chuyển sang gõ kẻng ba góc. Cái ấy chỉ có một tiếng. Edmund & Sons, chi nhánh Vương quốc Vì Sao."*
-
-**Trong Math3 Handbook:** N1, mục 1.7, định lý `thm:reals-uncountable` và ví dụ `ex:reals-uncountable-run`. Cách thứ hai, bằng chữ số, ở bài tập `exr:reals-diagonal`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Georg Cantor" và "The real numbers: Attempts to understand", MacTutor History of Mathematics Archive.*

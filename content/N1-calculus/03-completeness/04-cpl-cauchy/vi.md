@@ -1,235 +1,176 @@
 ---
 title: Chúng xích lại gần nhau
+form: 2
+quote: "Nĩa vừa hoặc không vừa. Còn vừa với cái gì thì nĩa không chịu trách nhiệm."
+by: "Bản hướng dẫn sử dụng, mục 4"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cái cờ lê đã trở về, con hải âu vẫn tiếp tục đậu, và có mười một cái chạc đồng cho mười một âu nước. Tối thứ Tư, ông Kolumm vặn cái đầu tiên vào quanh quả đấm trong âu 5. Nước ở đó không nhúc nhích suốt bốn mươi giờ, và ông gọi thế là đã dừng. Bây giờ là sáng thứ Năm, còn tàu phải khởi hành lúc tám giờ sáng thứ Bảy. Tiếp theo là âu 8. "Âu ấy vừa cho vừa lấy lại," ông Kolumm đã nói thế.
+Bưu điện mang tới một cái hộp dẹt, bên trong xếp toàn nĩa. Nĩa bằng đồng, cái nào cũng có hai răng, và không cái nào làm ra để ăn. Văn phòng cảng đã chịu thua, không hỏi nước dừng *ở đâu* nữa. Bây giờ họ chỉ muốn biết nước *có dừng hay không*. Họ mua bộ nĩa để làm việc đó, và yêu cầu người giữ âu bắt đầu từ âu thứ tám.
+
+Âu thứ tám vừa cho vào vừa lấy ra. Hồi chuông 1, ông Kolumm cho vào một mét nước, hồi 2 ông tháo ra nửa mét, hồi 3 cho vào một phần ba, hồi 4 tháo ra một phần tư. Nước cứ lên rồi lại xuống.
+
+| Hồi chuông | Việc xảy ra (m) | Độ cao của vạch (m) |
+|---:|---|---:|
+| 1 | vào 1 | 1,000 |
+| 2 | ra 1/2 | 0,500 |
+| 3 | vào 1/3 | 0,833 |
+| 4 | ra 1/4 | 0,583 |
+| 5 | vào 1/5 | 0,783 |
+| 10 | ra 1/10 | 0,646 |
+| 11 | vào 1/11 | 0,737 |
+
+Các vạch này không theo một chiều nào, nên định lý của âu thứ nhất chẳng giúp được gì. Muốn đánh cược như ở chương trước thì phải nói ra nước sẽ về đâu, mà điều đó không ai biết. Nhưng những cái nĩa không hỏi nước về đâu. Mỗi cái có một độ rộng, chẳng hạn mười xentimét giữa hai răng. Ta áp nĩa vào hai vạch phấn. Nếu cả hai vạch lọt vào giữa hai răng thì nĩa vừa. Cặp vạch cách nhau đúng bằng độ rộng của nĩa thì không lọt.
+
+![Hình 1. Nĩa mười xentimét áp vào hai cặp vạch của âu thứ tám. Cặp vạch về sau thì vừa, cặp vạch lúc đầu thì không.](figs/01-vi.svg)
+
+## Hai vạch bất kỳ trong số các vạch về sau
+
+Vừa một cặp thì chưa nói lên điều gì. Bản hướng dẫn đòi nhiều hơn hẳn. Một người chọn nĩa, hẹp tùy ý. Sau đó ông Kolumm nói ra một hồi chuông. Kể từ hồi ấy, nĩa phải vừa với *hai vạch bất kỳ*, dù hai vạch có liền nhau hay không.
+
+Với nĩa mười xentimét, cô bé Alice chọn hồi chuông 10. Làm sao cô biết được? Cô đi theo dòng nước. Sau hồi 10, nước dâng $\frac1{11}$. Rồi nước rút, nhưng chỉ rút $\frac1{12}$. Rút ít hơn dâng, nên không xuống lại tới vạch 10. Rồi nước dâng $\frac1{13}$, lại ít hơn, nên không lên tới vạch 11. Bước sau đi ngược lại một phần của bước trước, không bao giờ đi ngược lại trọn vẹn. Do đó mọi vạch về sau đều ở giữa vạch 10 và vạch 11, chuông có điểm thêm bao nhiêu hồi cũng vậy. Hai vạch này cách nhau $\frac1{11}$ mét, tức là chừng chín xentimét. Nĩa vừa với mọi cặp.
+
+![Hình 2. Từ hồi chuông 10 trở đi, mọi vạch của âu thứ tám đều nằm giữa vạch 10 và vạch 11.](figs/02-vi.svg)
+
+Với nĩa một xentimét, cô chọn hồi 100, vì $\frac1{101}$ nhỏ hơn một phần trăm. Độ rộng nào cũng làm được. Với nĩa rộng $\varepsilon$, ta lấy một hồi chuông $N$ sao cho $\frac1{N+1}<\varepsilon$.
+
+Dãy số làm được như thế với mọi cái nĩa gọi là **dãy Cauchy**: với mỗi $\varepsilon>0$ có một $N$ sao cho
+
+$$|a_m-a_n|<\varepsilon\qquad\text{với mọi }m,n\ge N.$$
+
+Trong câu này không hề nhắc đến đích. Chỉ có các vạch và khoảng cách giữa chúng.
+
+::: {.verse}
+**Lời của cái nĩa**
+
+| Chọn hai vạch về sau,
+| Áp tôi vào mà đo.
+| Vạch sẽ dừng ở đâu,
+| Tôi không hề hỏi dò.
+|
+| Tôi chỉ xem hai vạch
+| Cách nhau rộng hay không.
+| Còn đường về bến đỗ,
+| Đừng hỏi nĩa bằng đồng.
 :::
 
-Trên bánh xe của âu 8 có một ông thợ thiếc tí hon, và cứ đến hồi chuông là ông tung một đồng xu.
+## Những mẩu vụn của âu thứ chín
 
-Ông to bằng bàn tay, đội cái mũ sơn, và làm việc này rất nghiêm túc. Đồng xu bay lên, lật ba vòng rồi rơi xuống một cái đĩa thiếc. Nếu là mặt ngửa thì bánh xe cho nước vào. Nếu là mặt sấp thì bánh xe cho nước ra.
+Cậu Oliver nghĩ có thể làm nhanh hơn. Vạch nào cũng gần vạch kế tiếp thì chắc là đủ rồi. Cậu sang âu thứ chín để thử.
 
-"Cái đó là của Văn phòng," ông Kolumm nói. "Trên ấy họ không thống nhất được. Một nửa đòi cho vào, nửa kia đòi cho ra. Nên họ làm thế này. Được cái là không ai trách ai được."
+Ở âu thứ chín ông Kolumm chỉ cho nước vào: một mét, rồi nửa mét, rồi một phần ba, đến hồi chuông $n$ là $\frac1n$. Mỗi hồi chỉ được một mẩu, càng về sau càng như vụn bánh. Sau hồi 100, mỗi bước chưa tới một xentimét. Cái nĩa hẹp vừa với mọi cặp vạch liền nhau, và Oliver đã bắt đầu viết giấy chứng nhận. Lúc ấy Alice lấy cái nĩa *nửa mét* áp vào vạch 10 và vạch 20.
 
-"Thế mỗi lần bao nhiêu nước ạ?" Alice hỏi.
+| Từ hồi | Đến hồi | Nước dâng thêm (m) |
+|---:|---:|---:|
+| 1 | 2 | 0,500 |
+| 10 | 20 | 0,669 |
+| 20 | 40 | 0,681 |
+| 100 | 200 | 0,691 |
+| 1000 | 2000 | 0,693 |
 
-"Vẫn cái băng như ở âu 1. Bằng đồng, có lỗ vuông. Đầu tiên là một lỗ nguyên, rồi một phần hai, rồi một phần ba. Ông ta chỉ được quyết định *chiều* thôi."
+Cả bảng không có cặp nào vừa. Ở hàng đầu, nước dâng đúng nửa mét, mà đúng nửa mét là đã không lọt. Những cặp kiểu này thì không thể vừa được. Từ hồi $n$ đến hồi $2n$ có $n$ bước, và bước nhỏ nhất là bước cuối, $\frac1{2n}$. Cộng lại, nước dâng ít nhất
 
-Cạnh thước đo là các vạch phấn, mỗi hồi chuông một vạch.
+$$n\cdot\frac1{2n}=\frac12.$$
 
-| Hồi chuông | 1 | 2 | 3 | 4 | 5 | 6 | 117 | 118, bây giờ |
-|---|---|---|---|---|---|---|---|---|
-| Đồng xu | ngửa | sấp | sấp | ngửa | sấp | sấp | ngửa | sấp |
-| Vạch, tính bằng mét | 1 | 0,75 | 0,639 | 0,701 | 0,661 | 0,634 | 0,650 | 0,650 |
+Vì thế không có hồi chuông nào để từ đó cái nĩa này luôn vừa. Các bước tiến đến $0$ mà nước vẫn dâng mãi. Chỉ có điều là rất lâu: sau $12\,367$ hồi chuông, tức là hơn năm trăm ngày, nước mới cao mười mét. Nhưng không có độ cao nào mà nước không vượt qua. Bước nhỏ thì chưa đủ. Nĩa phải vừa với *mọi* cặp, kể cả những cặp ở rất xa nhau.
 
-![Hình 1. Ông thợ thiếc tí hon trên âu 8. Đồng xu quyết định cái lỗ tiếp theo cho nước vào hay cho nước ra.](figs/1-coin.svg)
+![Hình 3. Âu thứ chín. Các bước cũng nhỏ dần như ở âu thứ tám, nhưng cứ số hồi chuông gấp đôi thì nước lại cao thêm ít nhất nửa mét.](figs/03-vi.svg)
 
-Oliver xoa tay. "Hai câu hỏi," cậu nói. "Có phải nó chỉ dâng lên không?"
+::: {.verse}
+**Âu thứ chín**
 
-"Không," Alice nói.
-
-"Có..." Cậu dừng lại. Câu thứ nhất mà trả lời là không thì chẳng còn câu thứ hai. Ngón cái, sợi tóc và cái nắp của cậu cần thứ nước không bao giờ lùi. Cậu nhìn ông thợ thiếc, và ông thợ thiếc tung xu. Mặt ngửa.
-
-"Mình còn không tính được nữa cơ," Alice nói. "Ở âu 1 thì con số đã nằm đó, chỉ là mình không biết. Còn con số này thì *chưa có*. Ông ấy phải tung ra đã!"
-
-"Những trường hợp như thế tôi có một quy tắc," ông Kolumm nói.
-
-## Quy tắc của người coi âu
-
-Đó là quy tắc của đêm thứ Bảy, và ông đã sửa cho tốt hơn. Khi trong một giờ nước nhích chưa đến một ngón tay thì coi như dừng rồi. Khi nó không đi chút nào thì là đã dừng. Ông làm âu 5 theo cách ấy.
-
-"Nhưng cách ấy làm gãy một cái chạc rồi mà!" Oliver nói.
-
-"Lần ấy nó có đi," ông Kolumm nói. "Tám mi-li-mét. Bây giờ tôi thận trọng hơn. Ở âu 5 là *không có gì*. Đã năm mươi tư giờ nay."
-
-"Cháu không thích," Oliver nói. "Lại là ngọn đồi có đèn. Trên đó bậc sau nhỏ hơn bậc trước, và cuối cùng mỗi bậc không dày bằng ngón tay. Thế mà nó vẫn vượt qua mọi độ cao. Nếu bác đứng đó với quy tắc của bác thì bác đã lắp chạc vào một thứ cứ lên mãi."
-
-"Ở đây không có đồi," ông Kolumm nói. Ông chỉ cây bút về phía bức tường của âu 5, ở phía dưới. "Ở đây *không có gì cả*."
-
-Ta dừng lại ở đây một lát. Có hai bức tường: nước trong âu 5 không nhúc nhích hơn hai ngày rồi, còn nước trong âu 8 cứ mỗi hồi chuông lại nhúc nhích, lên hay xuống là tùy đồng xu. Bạn muốn lắp chạc vào âu nào hơn?
-
-Ông Kolumm không cần nghĩ lâu. Ông để mặc âu 8. Suốt ngày hôm ấy họ chở than cho tàu *Early Bird*, và cứ đến hồi chuông thì ông thợ thiếc lại tung xu. Bảy giờ tối có xúp lúa mạch.
-
-Có tiếng gì như tiếng một cái chuông nhỏ vừa bị xúc phạm.
-
-Mọi người đặt thìa xuống.
-
-## Không có gì cả, suốt sáu mươi tư giờ
-
-"Một xăng-ti-mét rưỡi," ông Kolumm nói. Ông đứng ở âu 5 với cái đèn lồng, tay kia cầm hai mảnh đồng. "Trong một lần. Sau sáu mươi tư giờ không có gì." Ông không giận. Trông ông như người vừa bị chính cột số của mình nói dối.
-
-Alice đã chép các vạch phấn lên cuốn sổ đặt trên đầu gối. Ở âu 5, nước chỉ nhúc nhích vào vài hồi chuông.
-
-| Hồi chuông | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128, bây giờ |
-|---|---|---|---|---|---|---|---|---|
-| Vạch, tính bằng mét | 2 | 3 | 3,5 | 3,75 | 3,875 | 3,938 | 3,969 | 3,984 |
-
-"Nó ngủ," Oliver nói. "Lần sau ngủ lâu gấp đôi lần trước. Rồi nó dậy và làm được một nửa lần trước."
-
-"Văn phòng tiết kiệm đồng," ông Kolumm nói, giọng bằng phẳng. "Mười cái chạc. Mà mười một cái âu."
-
-Không ai ăn hết chỗ xúp.
-
-![Hình 2. Bên trái là âu 5, bên phải là âu 8. Bên trái nằm im hàng giờ rồi nhảy một cái. Bên phải run lên ở mỗi hồi chuông mà vẫn ở nguyên chỗ.](figs/2-sleep.svg)
-
-Đêm ấy Alice ngủ không ngon. Dưới gối cô có hai mảnh của cái chạc gãy, vì ông Kolumm định vứt chúng đi. Buổi sáng, cô ra âu 8 trước mọi người. Khi Oliver mang bánh mì đến, cô đang áp hai mảnh đồng vào tường, trên một ngón tay, dưới một ngón tay, như thể bức tường bị đau răng.
-
-"Em làm gì ở đấy?"
-
-"Em đang hỏi cái chạc," cô nói. "Bác Kolumm hỏi nước đã đi bao xa kể từ hồi chuông *vừa rồi*. Nhưng cái chạc có hỏi thế đâu! Nước đi kiểu gì nó cũng mặc. Nhảy một cái hay đi trăm bước nhỏ thì với nó như nhau cả. Nó chỉ hỏi nước có ra khỏi chỗ không. Anh xem này."
-
-Cô đặt mảnh đồng lên các vạch phấn. Vạch của hồi chuông thứ nhất nằm ngoài, vạch thứ hai cũng thế. Cô đẩy một chút. Từ hồi chuông 15 trở đi, vạch nào cũng nằm trong, cái nọ đè lên cái kia, sát đến nỗi trông như một vệt trắng duy nhất.
-
-"Đây không phải chuyện của hai vạch cạnh nhau," Alice nói. "*Tất cả* các vạch muộn phải nằm vừa. Vạch nào với vạch nào cũng vừa. Vạch hai mươi với vạch một trăm, và vạch một trăm với vạch sáng nay."
-
-"Và với cả vạch ngày mai," Oliver nói. "Mà vạch ấy thì em chưa có."
-
-"Chưa có," Alice nói. "Vì thế em mới đứng đây."
-
-![Hình 3. Cái chạc áp lên các vạch phấn của âu 8. Những vạch đầu nằm ngoài. Từ một hồi chuông nào đó trở đi, tất cả đều nằm vừa, vạch nào với vạch nào cũng vừa.](figs/3-fork.svg)
-
-## Điều đồng xu không làm được
-
-Họ ngồi xuống mép âu và ăn bánh mì. Phía trên, ông thợ thiếc tung xu. Mặt sấp.
-
-"Ông ấy muốn làm gì thì làm," Oliver nói, miệng đầy bánh. "Khổ thế chứ."
-
-"Ông ấy chỉ muốn gì được nấy về *chiều* thôi," Alice nói. "Về cỡ thì không. Lỗ đã đục sẵn cả rồi." Cô ngừng nhai. "Anh Oliver. Ông ấy làm được điều tệ nhất là gì?"
-
-"Lần nào cũng ngửa. Một trăm lần, một nghìn lần. Khi ấy nước dâng lên bằng tất cả những cái lỗ còn lại."
-
-"Thế tất cả những cái lỗ còn lại là bao nhiêu?"
-
-Lúc ấy là hồi chuông 142, nên cái lỗ tiếp theo rộng một phần một trăm bốn mươi ba mét, và cao cũng bằng ngần ấy. Oliver cầm phấn. Hôm Chủ nhật cậu đã thấy những ô vuông này không bao giờ lấp kín cánh cửa, và bây giờ cậu muốn biết cho thật chính xác.
-
-"Một phần 143, nhân với một phần 143. Số ấy bé hơn một chút so với một phần 142 nhân với một phần 143. Mà số *này* thì bằng một phần 142 trừ một phần 143. Hay quá!" Cậu viết nhanh hơn. "Cái tiếp theo bé hơn một phần 143 trừ một phần 144. Cái sau bắt đầu bằng đúng thứ mà cái trước lấy đi. Chúng ăn lẫn nhau! Mọi thứ ở giữa đều hết. Vậy tất cả cộng lại, mãi mãi mãi mãi, vẫn bé hơn một phần 142."
-
-"Bảy mi-li-mét," Alice nói.
-
-"Lên bảy mi-li-mét, nếu lần nào cũng ngửa. Xuống bảy mi-li-mét, nếu lần nào cũng sấp. Còn lẫn lộn thì ít hơn."
-
-Hai anh em nhìn nhau. Rồi họ nhìn cái chạc, nó chừa trên một ngón tay và dưới một ngón tay. Một ngón tay là mười mi-li-mét.
-
-"Ông ấy *không thể* ra được," Alice nói. "Tung thế nào cũng vậy! Mình không biết nước đi đâu. Chính *ông ấy* cũng không biết. Mà nó không ra được."
-
-"Nhưng nó có dừng lại không?" một giọng hỏi. Ông Kolumm đứng sau lưng họ, và ông đứng đó đã được một lúc. Tay ông không cầm bút. "Nó ở trong chạc. Tốt. Trong ấy nó có thể run mãi, lên một ngón tay, xuống một ngón tay."
-
-"Thế thì bác lấy cái chạc hẹp hơn," Alice nói. "Cái chỉ chừa một mi-li-mét. Với cái ấy thì phải đợi đến hồi chuông 1.000. Sau đó vạch nào cũng nằm vừa. Còn một phần mười mi-li-mét thì đợi đến hồi chuông 10.000. Chạc *nào* cũng có hồi chuông của nó. Bác nói cái chạc, cháu nói hồi chuông."
-
-"Thế còn cái chỗ?" ông Kolumm nói. "Cái chỗ ấy ở đâu?"
-
-Trong một lát chỉ còn nghe tiếng nước. Câu hỏi đúng là ở đó. Các vạch mỗi lúc một xích lại gần nhau. Nhưng có gì ở đó để chúng xích lại gần không?
-
-"Con hải âu," Oliver nói chậm rãi.
-
-Nó đang ngồi trên mũ của ông thợ thiếc, trông như thể nó đợi điều này từ lâu.
-
-"Các vạch đều nằm trên tường," cậu nói, "mà tường có hai đầu, và lúc nào cũng có thêm vạch mới. Vậy có một chỗ mà chúng quay lại. Mãi mãi, muốn gần bao nhiêu cũng được. Cái đó mình *có* rồi. Từ hôm thứ Tư! Với con hải âu thì chỉ được đến thế. Nó vừa ở gần khe, lát sau đã ở bên cái khuy cổ áo. Nhưng *những* vạch này không làm thế được. Các vạch muộn đều gần nhau. Vậy chỉ cần một vạch trong số đó gần chỗ ấy..."
-
-"Thì tất cả đều gần," Alice nói. "Tất cả."
-
-Ông Kolumm nhìn người này rồi nhìn người kia. Rồi ông nhìn bức tường, và nhìn ông thợ thiếc đang tung xu. Mặt ngửa.
-
-"Vậy là nó có chỗ," ông nói. "Mà không ai biết chỗ ấy. Cả Văn phòng cũng không." Ông nói câu này có phần thích thú.
-
-"Đấy chính là điều Cauchy muốn nói," giáo sư nói. Tay ông cũng cầm bánh mì, và ông đã quên nó. "Đừng hỏi các số hạng đang đi đâu. Hãy hỏi chúng có gần nhau không. Câu ấy trả lời được mà không cần đến tận nơi."
-
-## Mười cái chạc
-
-Thứ Sáu, họ làm hết các âu. Ở mỗi âu, họ không hỏi nước đã đi bao xa nữa. Họ hỏi nó còn đi được bao xa, *tất cả cộng lại*.
-
-Ở âu 5, Oliver cộng mọi thứ còn đến sau hồi chuông 128: một nửa cú nhảy vừa rồi, rồi một nửa của nửa ấy, rồi lại một nửa. Tất cả cộng lại vừa bằng cú nhảy vừa rồi, một xăng-ti-mét rưỡi. "Mà chỉ lên thôi," cậu nói. "Ở đấy nó không bao giờ xuống. Vậy phải lắp chạc cao hơn! Bác đừng để quả đấm ở giữa, bác Kolumm ạ. Để nó ở dưới cùng, thế là phía trên có hai ngón tay." Ông Kolumm tra quy định. Không cấm. Và vì cú nhảy sau bằng nửa cú nhảy trước, Oliver còn nói được cả cái chỗ: đúng bốn mét. Ông Kolumm cầm bút mực.
-
-Với âu 8 thì không có con số nào. Ông viết vào cột, bằng mực: *Đã dừng. Chỗ chưa quyết định.*
-
-Đến tối, mỗi âu từ 1 đến 10 đều có một cái chạc. Các chốt đã mở, và những cái đinh trên tường nhà bánh xe đều trống.
-
-::: {.play #one-fork}
-![](figs/play-still.svg)
-
-**Cái chạc giữ được ở đâu?** Chọn một âu, một cái chạc và một hồi chuông, rồi vặn chạc vào quanh quả đấm ở hồi chuông ấy. Sau đó cho nước chạy. Ở âu 8, lần nào ông thợ thiếc cũng tung xu lại từ đầu. Hãy thử tìm cho mỗi cái trong ba cái chạc một hồi chuông, trước hết ở âu 5, rồi ở âu 8. Sau đó lên ngọn đồi có đèn mà thử. Trước khi cho nước chạy, hãy nhìn bước cuối cùng: nó có nói cho bạn biết chuyện gì sắp xảy ra không? Trên giấy, bạn cần một đồng xu, giấy kẻ ô và hai dải giấy làm hai càng của chạc.
+| Bước chân nhỏ lại dần dần,
+| Đêm qua nước nhích một phân mà thôi.
+| Ai nhìn cũng bảo: mệt rồi,
+| Chắc mai đứng hẳn, chịu ngồi nghỉ ngơi.
+| Cộng từ mười đến hai mươi:
+| Vụn gom nửa mét, nước trồi hẳn lên!
+| Đếm sang bốn chục, đừng quên:
+| Lại hơn nửa mét chồng trên mực này.
 :::
+
+## Đích đến từ đâu mà ra
+
+Giờ đến điều văn phòng muốn biết. Ở âu thứ tám, nĩa nào cũng vừa. Từ đó có suy ra được là nước sẽ dừng không?
+
+Chiều ngược lại thì dễ. Nếu các vạch có đích $L$ thì từ một hồi chuông nào đó, vạch nào cũng cách $L$ chưa tới năm xentimét. Muốn đi từ một vạch như thế sang một vạch khác, ta có thể đi qua $L$, và đường ấy ngắn hơn năm cộng năm xentimét. Do đó nĩa mười xentimét vừa. Các vạch cùng đến gần một đích thì cũng gần nhau.
+
+Nhưng biết đâu các vạch xúm lại quanh một kẽ hở? Càng lúc càng sát nhau, mà ở giữa chẳng có số nào? Để trả lời, ta gọi con hải âu của câu chuyện trước.
+
+*Bước một: các vạch không rời khỏi bức tường.* Lấy nĩa một mét. Từ một hồi chuông nào đó, mọi vạch đều cách vạch của hồi ấy chưa tới một mét. Trước hồi ấy chỉ có hữu hạn vạch, trong đó có một vạch cao nhất và một vạch thấp nhất. Vì vậy tất cả các vạch nằm giữa hai độ cao cố định.
+
+*Bước hai: có một chỗ.* Danh sách nào không rời bức tường thì có một chỗ $L$ mà nó quay lại gần hết lần này đến lần khác. Đó là định lý Bolzano-Weierstrass, dùng cho hải âu hay cho vạch phấn đều được.
+
+*Bước ba: mọi vạch đều về đó.* "Hết lần này đến lần khác" thì chưa đủ, ta muốn "từ một hồi nào đó thì luôn luôn". Lấy nĩa năm xentimét, và gọi $N$ là hồi chuông mà từ đó nĩa này vừa với mọi cặp. Sau hồi $N$ có một vạch cách $L$ chưa tới năm xentimét, vì các vạch cứ quay lại gần $L$ mãi. Mọi vạch khác sau hồi $N$ lại cách *vạch ấy* chưa tới năm xentimét. Vì thế chúng cách $L$ chưa tới mười xentimét.
+
+![Hình 4. Một vạch về sau nằm gần L, và mọi vạch về sau khác nằm gần vạch ấy. Vì vậy tất cả đều gần L.](figs/04-vi.svg)
+
+Ở đây năm với năm là mười, còn nói chung thì một nửa $\varepsilon$ với một nửa $\varepsilon$ là $\varepsilon$. Ta được **tiêu chuẩn Cauchy**: một dãy số thực hội tụ khi và chỉ khi nó là dãy Cauchy. Âu thứ tám nhận được giấy chứng nhận. Nước ở đó dừng ở khoảng $0{,}693$ mét. Chỉ cần nhìn hai vạch liền nhau là thấy, vì mọi vạch về sau đều nằm giữa hai vạch ấy: vạch $1000$ ở khoảng $0{,}6926$, vạch $1001$ ở khoảng $0{,}6936$. Nhưng để cấp giấy thì không ai cần biết trước con số này.
+
+## Chưa xong mà đã biết được gì
+
+Bộ nĩa còn làm được một việc nữa. Chúng cho biết một đáp số còn dở dang tốt đến đâu.
+
+Ở âu thứ nhất có tổng $1+\frac14+\frac19+\cdots$, và không ai biết tổng ấy tiến đến đâu. Sau hồi 10, vạch nằm ở khoảng $1{,}5498$. Còn có thể thêm bao nhiêu nữa? Mỗi phần thêm vào đều nhỏ, và nhỏ theo một kiểu cộng lại được:
+
+$$\frac1{11^2}<\frac1{10}-\frac1{11},\qquad\frac1{12^2}<\frac1{11}-\frac1{12},$$
+
+rồi tiếp tục như vậy. Cộng các vế phải lại, $\frac1{11}$ triệt tiêu với $\frac1{11}$, $\frac1{12}$ triệt tiêu với $\frac1{12}$, và còn lại một số nhỏ hơn $\frac1{10}$. Vì vậy từ hồi 10 trở đi nước thêm chưa tới mười xentimét, chuông điểm bao nhiêu hồi cũng thế, và chỗ dừng nằm giữa $1{,}549$ và $1{,}650$. Trong ô thứ mười chín của tờ khai ngày trước, giờ đã có thể ghi một câu khá hơn hai chữ "đâu đó".
+
+## Các vạch trên bức tường toàn phân số
+
+Có một bức tường mà ở đó tiêu chuẩn này không còn đúng. Các cạnh của tấm vải vuông ở âu thứ nhất là $2$, $\frac32$, $\frac{17}{12}$, $\frac{577}{408}$. Đó là những phân số. Chúng giảm dần đến $\sqrt2$ mà không bao giờ xuống thấp hơn, nên hai cạnh bất kỳ về sau đều nằm giữa $\sqrt2$ và cạnh đầu tiên trong số các cạnh về sau. Vì thế cái nĩa nào cũng vừa kể từ một bước nào đó. Nhưng đích của chúng là $\sqrt2$, mà $\sqrt2$ không phải là phân số. Nếu bức tường chỉ biết các phân số thì quả là có một đám xúm lại quanh kẽ hở.
+
+Tranh vẽ bức tường ấy ba lần, mỗi lần lấy một mẩu nhỏ hơn và phóng to hơn. Ở mỗi hàng lại có một cạnh nằm gần $\sqrt2$ hơn nữa. Có những phân số gần $\sqrt2$ bao nhiêu tùy ý, nhưng không phân số nào bằng $\sqrt2$.
+
+![Hình 5. Các cạnh của tấm vải xúm lại gần nhau. Ngay chỗ đáng lẽ là đích thì không có phân số nào.](figs/05-vi.svg)
+
+Trong chứng minh trên, chính chỗ của con hải âu đã giúp ta, và có chỗ ấy là vì trục số không có kẽ hở. Có thể làm ngược lại. Ban đầu chỉ có các phân số. Hễ ở đâu có phân số xúm lại quanh một kẽ hở thì ta đặt vào đó một số mới. Bằng cách ấy có thể dựng nên *toàn bộ* các số thực. Nhiều dãy phân số có thể cho cùng một số. Dãy $1{,}4$; $1{,}41$; $1{,}414$ và tiếp nữa là một dãy như thế, còn các cạnh của tấm vải là một dãy khác. Ta so phân số thứ nhất với cạnh thứ nhất, thứ hai với thứ hai, rồi cứ thế. Hai dãy phân số cho cùng một số mới nếu khoảng cách giữa chúng tiến đến $0$. Ở đây số ấy là $\sqrt2$.
+
+## Con đường đã đi
+
+![Hình 6. Từ cái nĩa không biết đích đến chính cái đích.](figs/06-vi.svg)
+
+Ông Kolumm gửi giấy chứng nhận của âu thứ tám đi, còn bộ nĩa thì giữ lại. Tối đến ông mang nĩa lên âu thứ mười một, nhà ông ở ngay phía trên. Ông thử cái hẹp, thử cái rộng, cuối cùng thử cả cái một mét. Không có hồi chuông nào để từ đó một cái nĩa chịu vừa. Nước ở âu thứ mười một lên xuống mãi, không bao giờ dừng. Với văn phòng thì đến đây là xong hồ sơ. Nhưng ông Kolumm phải ngủ ở đó. Với một chỗ nước không bao giờ yên, chẳng lẽ không nói được điều gì?
 
 ## Bí mật toán học
 
-Dãy $(a_n)$ là một **dãy Cauchy** nếu các số hạng muộn của nó gần nhau: với mỗi $\varepsilon>0$ có một $N$ sao cho $|a_m-a_n|<\varepsilon$ với *mọi* $m,n\ge N$. Cái chạc là $\varepsilon$, hồi chuông là $N$, và không giới hạn nào được nhắc tên.
-
+> **Dãy Cauchy.** Với mỗi $\varepsilon>0$ có một $N$ sao cho $|a_m-a_n|<\varepsilon$ với mọi $m,n\ge N$.
+>
 > **Tiêu chuẩn Cauchy.** Một dãy số thực hội tụ khi và chỉ khi nó là dãy Cauchy.
+>
+> **Các bước nhỏ đi đủ nhanh.** Nếu $0\le r<1$ và $|a_{n+1}-a_n|\le C\,r^n$ với mọi $n$ thì $(a_n)$ là dãy Cauchy, và giới hạn $L$ của dãy thỏa mãn
+> $$|a_n-L|\le\frac{C\,r^n}{1-r}.$$
 
-Một chiều thì dễ. Nếu mọi số hạng muộn cách giới hạn chưa đến $\frac\varepsilon2$ thì chúng cách nhau chưa đến $\varepsilon$. Chiều kia thì đi theo đường của Oliver. Dãy Cauchy bị chặn, vì từ một $N$ nào đó mọi số hạng cách $a_N$ chưa đến 1, còn trước đó chỉ có hữu hạn số hạng. Vậy theo 3.3 có một dãy con đi về một số $x$. Các số hạng muộn thì gần các số hạng muộn của dãy con, mà những số này gần $x$. Vậy cả dãy đi về $x$.
+Phần thứ ba dùng cho những dãy có các bước nhỏ đi theo một tỉ lệ cố định $r$, hoặc nhanh hơn. Số $C$ cho biết bước đầu lớn nhất là bao nhiêu. Lấy ví dụ các bước $\frac12,\frac14,\frac18$ mét và tiếp nữa. Sau bước $\frac18$ còn $\frac1{16},\frac1{32}$ và những bước sau đó. Mỗi bước lấp một nửa chỗ còn thiếu, nên tất cả cộng lại được $\frac18$, bằng hai lần bước kế tiếp.
 
-Các bước đi về 0 thì chưa đủ. Các tổng $h_n=1+\frac12+\dots+\frac1n$ có bước là $\frac1n$, nhưng $h_{2n}-h_n\ge n\cdot\frac1{2n}=\frac12$. Bạn bắt đầu muộn đến đâu thì đến lúc muộn gấp đôi, bạn cũng đi xa thêm nửa mét. Tuy vậy, nếu các bước nhỏ đi đủ nhanh thì lại đủ. Nếu $|a_{n+1}-a_n|\le C\,r^n$ với $r<1$ thì tất cả các bước sau $n$ cộng lại nhiều nhất là $\frac{C\,r^n}{1-r}$, và số này đi về 0.
+Với tỉ lệ khác thì cần tổng $1+r+r^2+\cdots+r^k$. Nhân tổng ấy với $1-r$, mọi thứ triệt tiêu, chỉ còn $1-r^{k+1}$, tức là nhiều nhất bằng $1$. Do đó tổng nhiều nhất bằng $\frac1{1-r}$, dù có bao nhiêu bước. Với $r=\frac12$ ta được $2$, với $r=\frac13$ ta được $\frac32$. Ở âu thứ chín, các bước không nhỏ đi theo một tỉ lệ cố định, nên không áp dụng được.
 
-Tiêu chuẩn này cần sợi dây không có lỗ. Các phân số của Heron cho $\sqrt2$ xích lại gần nhau, nhưng giữa các phân số không có chỗ nào dành cho chúng.
+## Sổ tay của Alice
 
-## Câu đố
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Dãy Cauchy | Cái nĩa vừa với hai vạch bất kỳ về sau | Hỏi có dừng không mà chưa cần biết dừng ở đâu |
+| Bước nhỏ thì chưa đủ | Những mẩu vụn của âu thứ chín, từ hồi 10 đến hồi 20 | Nhớ xét cả những cặp ở xa nhau |
+| Bị chặn, có một chỗ, tất cả về đó | Bức tường, con hải âu, một nửa với một nửa | Ba bước của chứng minh |
+| Sai số khi chưa biết đích | Nước thêm chưa tới mười xentimét | Biết một tổng còn dở dang tốt đến đâu |
+| Xúm lại quanh kẽ hở | Tấm vải trên bức tường toàn phân số | Thấy vì sao cần số thực |
 
-1. Ở âu 1, sau hồi chuông nào thì mọi vạch về sau cách nhau chưa đến một mi-li-mét? Hãy dùng phép cộng của Oliver.
-2. Ông thợ thiếc nhận một băng mới. Các lỗ bây giờ cho vào hoặc cho ra 1, $\frac12$, $\frac14$, $\frac18$ và cứ thế. Nước dừng ở giữa những vạch nào? Đồng xu có đưa được nó đến mọi chỗ ở giữa không?
-3. Một băng mới nữa có 1, $\frac12$, $\frac13$, $\frac14$ và cứ thế. Chứng minh rằng có một thứ tự sấp ngửa làm nước tràn ra, dù bức tường cao bao nhiêu.
+## Thử nghĩ xem
 
-::: answers
-**1.** Sau hồi chuông 1.000. Tất cả những gì đến sau đó cộng lại bé hơn $\frac1{1000}$ mét. **2.** Nếu lần tung đầu tiên cũng là ngửa thì nước ở ít nhất $1-\frac12-\frac14-\dots=0$ và nhiều nhất 2. Chỗ nào ở giữa cũng đến được: ở mỗi hồi chuông, lấy mặt ngửa nếu nước ở dưới chỗ ấy, lấy mặt sấp nếu nước ở trên. Phần còn lại lúc nào cũng lớn bằng bước vừa rồi, nên nước vẫn còn đến được đó. **3.** Lần nào cũng ngửa. Từ hồi chuông $n$ đến hồi chuông $2n$ nước thêm ít nhất nửa mét, và điều đó lặp đi lặp lại. Với cái băng như thế thì cỡ của các lỗ không cho biết gì, và mọi thứ tùy vào đồng xu.
+1. Muốn chứng minh một dãy *không phải* dãy Cauchy thì phải chỉ ra điều gì?
+2. Các vạch là $1,\frac12,\frac13,\frac14$ và tiếp tục như vậy. Từ hồi chuông nào thì nĩa một xentimét vừa với hai vạch bất kỳ?
+3. Lúc đầu nước cao $1$ mét. Các bước là $-\frac13,+\frac19,-\frac1{27},+\frac1{81}$ và tiếp nữa, bước sau bằng một phần ba bước trước. Oliver dừng lại sau bước $\frac1{81}$. Cậu còn cách chỗ nước dừng nhiều nhất bao nhiêu?
+
+::: {.answers}
+**Lời giải.** 1. Chỉ cần một cái nĩa, tức là một độ rộng mà không hồi chuông nào dùng được: sau hồi nào cũng còn một cặp vạch không vừa. Ở âu thứ chín, đó là nĩa nửa mét với cặp vạch $n$ và $2n$. 2. Từ hồi 100. Mọi vạch về sau nằm giữa $0$ và $\frac1{100}$, và không vạch nào bằng $0$, nên hai vạch bất kỳ cách nhau chưa tới $\frac1{100}$. 3. Bước kế tiếp dài $\frac1{243}$, và mỗi bước sau bằng một phần ba bước trước. Theo phần thứ ba ở trên, tổng $1+\frac13+\frac19+\cdots$ nhiều nhất bằng $\frac32$. Vì thế tất cả các bước còn lại cộng vào nhiều nhất là $\frac1{243}\cdot\frac32=\frac1{162}$. Oliver còn cách chưa tới một phần trăm, mà cậu chưa hề hỏi đích ở đâu.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Đồng xu thiếc sớm muộn cũng rơi đứng, và không bánh xe nào cho ra đúng lượng nước của một cái lỗ rộng bảy mi-li-mét. Cũng chẳng ai xây một cái âu mà chỗ dừng của nó lại do bốc thăm. Nhưng các nhà toán học thích thứ như thế, vì ở đó thấy rõ nhất tiêu chuẩn này làm được gì: nó nói về một giới hạn mà không ai tính được, kể cả về nguyên tắc, trước khi mọi đồng xu được tung.
+**Người đến sớm bốn năm.** Tiêu chuẩn này mang tên Augustin-Louis Cauchy. Nhưng Bernard Bolzano ở Praha đã nêu tiêu chuẩn này trong bài viết năm 1817, bốn năm trước Cauchy. Theo MacTutor, khó có khả năng Cauchy đã đọc Bolzano. Năm 1906, Maurice Fréchet viết về "các điều kiện của Cauchy", còn cụm từ "dãy Cauchy" trong tiếng Anh xuất hiện trên sách báo năm 1920. Tiêu chuẩn mang tên người thứ hai tìm ra. Những cái nĩa chẳng lấy làm phiền.
 
-Những cái chạc hẹp hơn của Alice cũng không có. Ông Kolumm sẽ phải tự làm, và ông đã xin bản vẽ.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Bernard Bolzano", MacTutor. J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)".*
 
-## Trên bến tàu
+**Âu thứ tám và âu thứ chín ở Bologna.** Trong một cuốn sách năm 1650, Pietro Mengoli chứng minh rằng tổng $1+\frac12+\frac13+\cdots$ lớn hơn mọi số, dù các số hạng tiến đến $0$. Cũng trong sách ấy có tổng của âu thứ tám, và ông tìm ra giá trị của nó, con số ngày nay ta gọi là logarit tự nhiên của $2$, khoảng $0{,}693$. Tổng của âu thứ nhất thì ông không tìm được. Năm 1735 Leonhard Euler tìm ra: $\frac{\pi^2}6$, khoảng $1{,}6449$. Con số ấy nằm đúng chỗ mà cái nĩa đã chỉ, giữa $1{,}549$ và $1{,}650$.
 
-"Mười," ông Kolumm nói. Ông lấy ngón tay xoay cái đinh trống cuối cùng. "Mười cái chạc, mười cái âu."
-
-"Có mười một âu mà bác," Alice nói.
-
-Ông Kolumm không nói gì. Thế là cô rút cái chạc gãy trong túi ra và một mình đi lên cầu thang. Tường âu 11 là bức tường duy nhất cô chưa thấy. Nó đầy vết phấn. Cô áp cái chạc vào đám phấn thấp nhất, rồi áp vào đám phấn cao nhất, và giữa hai đám là hai mét đá sạch trơn.
-
-Cô đi xuống, khá chậm.
-
-"Nó chẳng vừa ở đâu cả," cô nói. "Các vạch muộn cũng không. Có hai chỗ. Lên, xuống, lên, xuống. Bác Kolumm ơi, cái âu ấy *không bao giờ* dừng đâu. Thế tàu ra ở trên cùng bằng cách nào ạ?"
-
-"Xúp nguội mất rồi," ông Kolumm nói. Hôm Chủ nhật ông cũng nói y như thế, nhưng lần này thì chẳng có xúp nào.
-
-Dưới kia, bên tàu *Early Bird*, người ta đang nhóm lò. Oliver cầm hai mảnh đồng gõ nhịp lên mấy cái đinh trống.
-
-::: verse
-| Đừng tra hỏi chúng về đâu,
-| hỏi xem chúng có gần nhau không nào.
-| Kẻ nằm ngủ kỹ hôm nao
-| nửa đêm bật dậy nhảy cao một lần.
-| Kẻ run mà vẫn ở gần,
-| chạc kia giữ được, chẳng cần hỏi thêm.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Định lý này của ai? · Các điều kiện của Cauchy**
-
-Năm 1906, nhà toán học Pháp Maurice Fréchet viết về những tập hợp mà phần tử không nhất thiết là số. Với một dãy các phần tử như thế, ông dùng cụm từ "les conditions de Cauchy", nghĩa là các điều kiện của Cauchy. Ông không nói tìm chúng ở đâu trong sách của Cauchy. Cụm từ tiếng Anh "Cauchy sequence", tức dãy Cauchy, có trong một bài báo của K. W. Lamson năm 1920. Người sưu tầm những lần dùng đầu tiên của các từ toán học tìm thấy nó khi tra các tạp chí cũ. Người ấy không nói rằng trước đó chưa ai viết.
-
-*Nguồn: "Earliest Known Uses of Some of the Words of Mathematics (C)", do Jeff Miller sưu tầm.*
-:::
-
-::: card
-**Có thật đấy · Vị linh mục và những bước nhỏ**
-
-Năm 1650, Pietro Mengoli in ở Bologna một cuốn sách về phép cộng các phân số. Trong đó ông chứng minh rằng $1+\frac12+\frac13+\frac14+\cdots$ lớn hơn bất cứ số nào bạn nêu ra, dù các bước đi về 0. Ông cũng xét những phân số ấy với dấu cộng và dấu trừ xen kẽ, $1-\frac12+\frac13-\frac14+\cdots$. Tổng này thì dừng lại, và ông tìm ra chỗ dừng là logarit của 2. Vậy ngọn đồi và cái âu vừa cho vừa lấy lại đã nằm cạnh nhau trong một cuốn sách.
-
-*Nguồn: "Pietro Mengoli", MacTutor History of Mathematics.*
-:::
-
-::: links
-**Truyện sau:** 3.5, *Âu nước không chịu yên*. Không còn cái chạc nào, và âu cuối cùng có hai chỗ.
-
-**Quay lại:** 3.3, *Con hải âu luôn quay lại*, để xem vì sao phải có cái chỗ ấy. Và 2.7, để xem ngọn đồi nơi những bước nhỏ chẳng giúp được ai.
-
-**Bưu thiếp từ ga N7** (Giải tích hàm): *"Alice thân mến, ở đây đến cả các bài hát cũng xích lại gần nhau. Chúng tôi có mười nghìn bài, và những bài về sau thì khó mà phân biệt. Bây giờ chúng tôi đang tìm bài hát mà chúng xích lại gần. Đã đặt mua rồi. Edmund & Sons, chi nhánh Hợp Xướng."*
-
-**Trong Math3 Handbook:** N1, mục 3.4, định nghĩa `def:cauchy-sequence`, định lý `thm:cauchy-criterion`, cạm bẫy `pit:cpl-steps-to-zero` và mệnh đề `prop:cpl-geometric-steps`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Pietro Mengoli" và "Leonhard Euler", MacTutor.*

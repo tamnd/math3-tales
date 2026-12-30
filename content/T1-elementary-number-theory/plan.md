@@ -196,11 +196,11 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 12.1 | The First Prime Gives It Away | Số nguyên tố đầu tiên làm lộ hết | Does any number divide two to its own power, less one? They look at its smallest prime and laugh |
+| 12.1 | The First Prime Gives It Away | Ước nguyên tố nhỏ nhất làm lộ hết | Does any number divide two to its own power, less one? They look at its smallest prime and laugh |
 | 12.2 | How Deep the Three Sits | Số ba nằm sâu đến đâu | They need not work out a giant. They count how many threes are in it, and one more comes from the exponent |
-| 12.3 | The Jump to the Smaller Twin | Cú nhảy sang người anh em nhỏ hơn | A pair of numbers has a partner, the partner has a partner, and each jump goes down until the riddle is open |
+| 12.3 | The Jump to the Smaller Twin | Cú nhảy sang người song sinh nhỏ hơn | A pair of numbers has a partner, the partner has a partner, and each jump goes down until the riddle is open |
 | 12.4 | Each Year a New Face | Mỗi năm một gương mặt mới | In almost each term there is a prime that has not been there before. The keepers know the few exceptions by heart |
-| 12.5 | Look at It by Sevens | Nhìn nó theo bảy | A sum of cubes that looks possible, until somebody counts by seven or by nine |
+| 12.5 | Look at It by Sevens | Thử trên bánh xe bảy răng | A sum of cubes that looks possible, until somebody counts by seven or by nine |
 | 12.6 | All Twelve | Đủ cả mười hai | A bag of riddles from many countries, one for each keeper. The last lock opens, and all twelve bells ring |
 
 ## Vietnamese words
