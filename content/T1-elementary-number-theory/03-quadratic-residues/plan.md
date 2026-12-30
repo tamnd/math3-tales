@@ -16,7 +16,7 @@ One word for one thing in the whole chapter: a hall has a size, a caller calls a
 | 3.2 | It ends at 1 for each residue, and an equation of degree (p − 1)/2 has no room for more, so nonresidues give −1 (the criterion of Euler) | A check of a few cases is enough | The table of fifth powers modulo 11 |
 | 3.2 | The Legendre symbol writes this as 1, −1 or 0. It is not a fraction | One can reduce it like a fraction | The three signs on the gate |
 | 3.2 | The symbol of a product is the product of the symbols, so prime factors and −1 are enough | Each number needs its own test | Gate 12 of the hall of 13 |
-| 3.2 | Repeated squaring makes the test short. It does not give the root | A yes shows the caller | Five steps for gate 5 in the hall of 19 |
+| 3.2 | Repeated squaring makes the test short. It does not give the root | A yes shows the caller | Five calls for gate 5 in the hall of 101 |
 | 3.2 | If the end is neither 1 nor −1, the size is not a prime | The test works in each hall | 2 to the power 7 modulo 15 |
 | 3.3 | −1 is a residue exactly when p leaves 1 modulo 4 | One must try each hall | The last gate, behind which there is grass |
 | 3.3 | In such a hall the half factorial is a root of −1 | A test can never give a root | One times two up to six |
