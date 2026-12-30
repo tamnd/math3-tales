@@ -1,228 +1,191 @@
 ---
 title: Những con đường gặp nhau trên trời
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Tối thứ Năm. Cuối cùng chiếc xe cũng lên đến đỉnh đồi bắc, chở theo ba ngọn đèn, năm giỏ táo và chiếc tách của cô Clara. Bên dưới là toàn bộ khu vườn khóa kín, nơi mèo Euclid bây giờ đang ở, và có ai đó đang cầm đèn đi dọc hàng giậu. Trước nửa đêm nhà thiên văn Henry chưa cần đến hai ô cửa sổ nhỏ, mà ở mỗi ô có một chiếc ống đồng để ngắm hướng. Trưa thứ Bảy thì sông cấm thuyền.
+Oliver đội một cái nồi trên đầu, vì hai chiếc máy bay sắp rơi xuống làng. Cậu đã thấy hai vệt trắng lao về phía nhau ngay trên ống khói. Thế là cậu vớ thêm cái ô, chạy một mạch lên đài thiên văn trên đồi phía bắc. Cô bé Alice ôm sổ chạy theo sau, còn giáo sư Abel cứ thong thả đi bộ: hai vệt trắng ấy ông cũng nhìn rồi.
+
+Lên đến đỉnh đồi, Oliver trèo lên một gốc cây cụt, vung ô lên trời. "Họ sắp đâm vào nhau rồi!" cậu hét. Hai vệt trắng cắt qua nhau. Chẳng có gì rơi xuống, trừ một giọt nước mưa nằm trong nếp ô từ hồi tháng Tư.
+
+![Hình 1. Oliver trên gốc cây cụt và hai vệt máy bay.](figs/01-vi.svg)
+
+::: {.verse}
+**Oliver cảnh báo bầu trời**
+
+| Cậu vung ô, giậm gót,
+| Hét: "Quay lại ngay thôi!"
+| Con cừu đang gặm cỏ
+| Lặng lẽ bỏ xuống đồi.
+|
+| Anh trước chín cây số,
+| Anh sau cao đúng mười,
+| Lại muộn hơn một phút:
+| Về ăn tối cả rồi.
+|
+| Thấy hai đường bắt chéo
+| Trên nền trời xanh lơ,
+| Hãy hỏi đường cao thấp,
+| Rồi hỏi phút, hỏi giờ.
 :::
 
-"Một ống thì cho biết hướng nào," bác Henry nói. "Hai ống thì cho biết chỗ nào. Người ta vẫn tìm tàu như thế." Bác nói thì thầm, vì đứng gần kính viễn vọng thì lúc nào bác cũng thì thầm.
+Hai con đường cắt nhau trên mặt đất thì có ngã tư, và ta đứng vào đó được. Hai vệt trắng cắt nhau trên trời, vậy mà chẳng có chỗ nào như thế. Phải viết một con đường trên trời ra sao để nhìn vào là biết chính xác điều đó?
 
-Alice chạy đến cửa sổ bên trái và trèo lên một chiếc thùng. Oliver chạy đến cửa sổ bên phải. Dưới kia, trong bóng tối, ngọn đèn đung đưa dọc hàng giậu, đi đến cuối rồi dừng lại. Rồi nó bắt đầu chớp. Ngắn, ngắn, dài, ngắn.
+## Một điểm, một mũi tên và một chiếc đồng hồ
 
-"Nó lại làm thế kìa!" Alice kêu. Cô đưa ống ngắm trúng ngọn đèn, vặn chặt con ốc rồi vồ lấy cuốn sổ. Không, không, một, không.
+Đài thiên văn có máy bộ đàm, và mỗi phi công cho biết mình đang ở đâu, bay thế nào. Với mỗi máy bay, giáo sư ghi ba con số: bao nhiêu kilômét về phía đông, bao nhiêu kilômét về phía bắc, và độ cao tính bằng kilômét. Gốc tọa độ đặt ở đài thiên văn, còn thời gian $t$ tính bằng phút.
 
-"Anh cũng thấy rồi!" Oliver gọi từ phía bên kia. Cậu đã ngắm trúng từ lâu, một đốm sáng nhỏ màu vàng nằm đúng giữa ống. "Nó nhấp nháy loạn cả lên!"
+$$A:\ (0;0;9)+t\,(12;5;0)\qquad\qquad B:\ (9;-26;10)+t\,(5;12;0)$$
 
-"Được bao nhiêu cái rồi?" cô Clara hỏi.
+Ở mỗi máy bay, bộ số thứ nhất là một **điểm**. Điểm ấy cho biết máy bay ở đâu vào lúc 0 phút. Bộ số thứ hai là một vector, gọi là **vector chỉ phương**. Vector ấy cho biết mỗi phút phải cộng thêm bao nhiêu. Sau $t$ phút, máy bay đã đi bước dời ấy $t$ lần. Cho $t$ chạy qua mọi số thực, cả tới lẫn lui, ta được mọi điểm của đường thẳng. Vậy một đường thẳng không có điểm cuối chỉ cần một điểm và một mũi tên:
 
-"Cháu đếm không kịp!" Oliver nói. Cậu chẳng lo. Ốc của cậu đã vặn chặt, mà cậu lại nhanh hơn Alice.
+$$\mathbf x=\mathbf p+t\,\mathbf v,\qquad \mathbf v\neq\mathbf 0$$
 
-![Hình 1. Hai ô cửa sổ cách nhau mười mét, mỗi ô có một đốm sáng. Cửa sổ cao hơn mặt sông 45 mét.](figs/1-windows.svg)
+Mũi tên ấy không được là $\mathbf 0$, vì khi đó máy bay sẽ đứng yên một chỗ mãi mãi, và ta chỉ có một điểm chứ không có đường thẳng. Số $t$ gọi là **tham số**. Ở đây tham số là chiếc đồng hồ.
 
-## Dấu chéo giữa khoảng trắng
+| Thời gian | Máy bay A | Máy bay B |
+|---:|---|---|
+| 0 phút | $(0;0;9)$ | $(9;-26;10)$ |
+| 1 phút | $(12;5;9)$ | $(14;-14;10)$ |
+| 2 phút | $(24;10;9)$ | $(19;-2;10)$ |
+| 3 phút | $(36;15;9)$ | $(24;10;10)$ |
+| 4 phút | $(48;20;9)$ | $(29;22;10)$ |
 
-Dưới mỗi ống có hai cây thước đồng, một cây nằm và một cây đứng. Khi ngọn đèn đã nói xong, bác Henry soi nến vào hai cây thước bên trái rồi hai cây bên phải, và đọc lên như người ta đọc tin thời tiết.
+![Hình 2. Bản đồ nhìn từ trên xuống. Số bên mỗi chấm là số phút.](figs/02-vi.svg)
 
-"Trái," bác nói. "Sang phải một, tới trước mười, xuống hai. Phải. Sang phải một, tới trước hai mươi, và một."
+Trên bản đồ, cả hai vệt đều đi qua chỗ cách đài 24 kilômét về phía đông và 10 kilômét về phía bắc. Nhưng A đến đó sau 2 phút, còn B sau 3 phút. Vậy họ không đến cùng lúc. Họ cũng chẳng ở cùng độ cao, vì A bay ở 9 kilômét, B ở 10 kilômét. Oliver đã nhìn bầu trời như nhìn một tấm bản đồ, mà bản đồ thì không có độ cao. Hai máy bay gần nhau nhất sau 2,5 phút. Khi ấy A ở $(30;12{,}5;9)$, B ở $(21{,}5;4;10)$, và mũi tên nối hai máy bay, $(8{,}5;8{,}5;-1)$, dài hơn 12 kilômét.
 
-Oliver ghi lại hết, tính bằng mét, trước tiên là sang phải, rồi tới trước, rồi lên cao:
+![Hình 3. Vẫn hai đường bay ấy nhìn từ bên cạnh. Vệt này đi phía trên vệt kia. Số bên mỗi chấm là số phút: phút thứ 3 nằm ngay trên phút thứ 2.](figs/03-vi.svg)
 
-$$\text{trái: }(1;10;-2)\qquad\text{phải: }(1;20;1)$$
+Có hai câu hỏi khác nhau, không được lẫn lộn. Hai *đường thẳng* có điểm chung không? Muốn biết, ta cho mỗi đường một đồng hồ riêng, $t$ và $s$, rồi tìm xem có cặp thời điểm nào cho cùng một chỗ hay không. Phía đông cho $12t=9+5s$, phía bắc cho $5t=-26+12s$. Để $s$ biến mất, ta nhân phương trình đầu với 12 và phương trình sau với 5:
 
-Giáo sư đã trải bản đồ lên bàn. Trên đó có ngọn đồi, dòng sông và bức tường, còn bên trong bức tường là một khoảng trắng to tướng, vì suốt ba mươi năm chẳng ai vào được đấy mà vẽ.
+$$144t=108+60s,\qquad25t=-130+60s$$
 
-"Em bắt đầu từ cửa sổ của em," Alice nói, "rồi sang phải một, tới trước mười. Rồi lại thế. Rồi lại thế." Mỗi bước cô chấm một chấm. Chẳng ai phải bảo mà mấy cái chấm cũng tự xếp hàng. Oliver bắt đầu lùi sang phải mười mét, và cứ sang phải một thì tới trước hai mươi. Chấm của cậu thưa hơn.
+Trừ hai phương trình cho nhau thì được $119t=238$, vậy $t=2$, rồi từ $24=9+5s$ suy ra $s=3$. Không còn cặp thời điểm nào khác. Mà vào hai thời điểm ấy thì độ cao là 9 và 10, nên không có điểm chung. Còn hai *máy bay* có gặp nhau không? Muốn thế, hai đường phải có điểm chung, và hai phi công còn phải đến đó cùng một lúc.
 
-Sau hai mươi bước của cô và mười bước của cậu, hai chiếc bút chì húc vào nhau.
+## Hai đường thẳng có thể nằm thế nào
 
-"Đây rồi!" Oliver nói. Cậu vẽ một dấu chéo đỏ thật to vào giữa khoảng trắng. Nó nằm cách hai mươi mét về bên phải và hai trăm mét về phía trước, và đó là thứ đầu tiên có người đặt vào khu vườn ấy sau ba mươi năm. Hai anh em nhảy vòng quanh bàn, còn bác Henry đi theo sau, xin họ thở ít đi một chút.
+Trong không gian, hai đường thẳng khác phương mà không có điểm chung gọi là hai đường thẳng **chéo nhau**. Con đường và cây cầu vượt phía trên là hai đường chéo nhau. Trên một mặt giấy thì không thể có chuyện này, vì ở đó hai đường khác phương luôn cắt nhau. Tất cả có bốn trường hợp:
 
-![Hình 2. Tấm bản đồ. Mỗi chấm là một bước của con đường, và trang giấy được kéo giãn sang bên cho rộng chỗ. Hai con đường cắt nhau ở (20; 200).](figs/2-map.svg)
+| Hai đường thẳng | Phương | Điểm chung | Ví dụ |
+|---|---|---|---|
+| Cắt nhau | Khác phương | Một | Hai con phố ở ngã tư |
+| Song song | Cùng phương | Không có | Hai thanh ray đường tàu |
+| Trùng nhau | Cùng phương | Mọi điểm | Một con đường có hai tên |
+| Chéo nhau, chỉ có trong không gian | Khác phương | Không có | Con đường và cây cầu phía trên |
 
-Giáo sư đang gọt một quả táo. "Thế nó cao bao nhiêu?" ông hỏi.
+![Hình 4. Bốn trường hợp của hai đường thẳng. Trường hợp thứ tư cần có không gian.](figs/04-vi.svg)
 
-"Cái gì cao ạ?" Oliver nói.
+Riêng hàng thứ ba phải cẩn thận. Đường bay của A cũng có thể viết là $(24;10;9)+t\,(24;10;0)$. Điểm xuất phát khác, mũi tên dài gấp đôi, thế mà vẫn là đường thẳng ấy. Chỉ có chiếc đồng hồ bắt đầu vào lúc khác và chạy theo nhịp khác. Vậy hai cách viết trông khác nhau vẫn có thể là cùng một đường thẳng.
 
-"Dấu chéo của cháu."
+## Đường thẳng là một phương trình
 
-"Nó ở trên bản đồ mà," Oliver nói. "Dấu chéo trên bản đồ thì làm gì có cao."
+Trên bản đồ còn có một con đường mòn thẳng đi ngang qua chân đồi, $(1;3)+t\,(2;-1)$. Ở đây $x=1+2t$ và $y=3-t$. Alice lấy số thứ nhất cộng hai lần số thứ hai, và chiếc đồng hồ biến mất:
 
-"Ừ," giáo sư nói. "Không có." Và ông gọt tiếp.
+$$x+2y=(1+2t)+2\,(3-t)=7$$
 
-Hai con đường có gặp nhau không? Cả hai cửa sổ đều cao hơn mặt sông 45 mét, và bạn đã biết ba con số của mỗi bước. Bạn hãy đi theo cả hai con đường đến dấu chéo xem sao. Rồi hãy đọc tiếp.
+Vậy điểm nào của đường mòn cũng có $x+2y=7$. Ngược lại, lấy một điểm bất kỳ có $x+2y=7$. Người đi trên đường mòn đến điểm ấy vào lúc nào? Từ $y=3-t$ suy ra $t=3-y$. Vào lúc đó, số thứ nhất của đường mòn là $1+2t=1+2(3-y)=7-2y$, đúng bằng $x$ của điểm ta lấy. Vậy điểm ấy nằm trên đường mòn. Đường mòn và phương trình có đúng những điểm như nhau. Vế trái là tích vô hướng của $\mathbf n=(1;2)$ với $(x;y)$. Tích vô hướng của hai mũi tên bằng 0 khi chúng vuông góc với nhau, và ở đây $\mathbf n\cdot(2;-1)=2-2=0$. Vì thế bước đi dọc đường mòn không làm $x+2y$ thay đổi, và biểu thức ấy mãi mãi bằng 7. Mũi tên $\mathbf n$ vuông góc với đường mòn, gọi là **vector pháp tuyến** của đường mòn.
 
-::: {.play #roads}
-![](figs/play-still.svg)
+![Hình 5. Đường mòn x + 2y = 7 và vector pháp tuyến (1; 2).](figs/05-vi.svg)
 
-**Hai con đường.** Đẩy một ngọn đèn dọc theo mỗi con đường, và tự chọn chỗ đứng nhìn. Trên bản đồ chúng có gặp nhau không? Nhìn từ bên cạnh thì sao? Trên giấy, bạn lập cho mỗi con đường một bảng ba con số sau 0, 5, 10, 15 và 20 bước. Mỗi bước của Alice cộng thêm (1; 10; −2), mỗi bước của Oliver cộng thêm (1; 20; 1). Rồi tìm xem có dòng nào nằm trong cả hai bảng không.
+## Cây bút chì đứng trên tờ giấy
+
+Lúc ấy mưa thật bắt đầu rơi, và ba người vào trong nhà. Phía trên cầu thang của đài thiên văn có một mái kính nghiêng, phẳng như tờ giấy. Mái dừng lại ở bức tường, nhưng ta có thể tưởng tượng mái rộng ra mãi. Một bề mặt phẳng lì, trải mãi không có mép, gọi là **mặt phẳng**.
+
+Có thể tả một mặt phẳng bằng hai cây bút mực. Đặt hai cây bút nằm trên tờ giấy, cùng bắt đầu từ một điểm $\mathbf p$ và không cùng phương. Đó là hai mũi tên $\mathbf u$ và $\mathbf v$. Với $\mathbf p+s\,\mathbf u+t\,\mathbf v$, ta đến được mọi điểm của tờ giấy. Nếu hai cây bút mực nằm trên cùng một đường thẳng, ta chỉ đến được các điểm của đường thẳng ấy.
+
+Nhưng chỉ một cây bút chì cũng đủ, nếu bút đứng vuông góc trên tờ giấy. Mọi mũi tên nằm trong tờ giấy đều vuông góc với cây bút chì ấy. Đó là vector pháp tuyến $\mathbf n$ của mặt phẳng. Điểm $\mathbf x$ nằm trong mặt phẳng khi và chỉ khi mũi tên từ $\mathbf p$ đến $\mathbf x$ vuông góc với $\mathbf n$:
+
+$$\mathbf n\cdot(\mathbf x-\mathbf p)=0$$
+
+![Hình 6. Hai cách giữ một mặt phẳng: hai cây bút mực nằm trong mặt phẳng, hoặc một cây bút chì đứng vuông góc.](figs/06-vi.svg)
+
+Mái kính tựa trên ba điểm $(3;0;0)$, $(0;2;0)$ và $(0;0;1)$, tính bằng mét. Đó là mặt phẳng
+
+$$2x+3y+6z=6$$
+
+Cả ba điểm đều khớp: $2\cdot3=6$, $3\cdot2=6$ và $6\cdot1=6$. Ba con số đứng trước, $(2;3;6)$, là một vector pháp tuyến. Hai mũi tên nằm trong mái là $(-3;2;0)$ và $(-3;0;1)$, tích vô hướng của chúng với $(2;3;6)$ là $-6+6=0$ và $-6+6=0$. Mọi mũi tên khác nằm trong mái đều là tổ hợp tuyến tính của hai mũi tên này, nên tích vô hướng với $(2;3;6)$ cũng bằng 0.
+
+Trong không gian, nếu ba con số đứng trước không cùng bằng 0 thì một phương trình như thế luôn là một mặt phẳng chứ không bao giờ là đường thẳng. Lấy $\mathbf p$ là một điểm khớp với phương trình, thì phương trình nói rằng $\mathbf n\cdot\mathbf x$ bằng $\mathbf n\cdot\mathbf p$, và ta lại gặp cây bút chì đứng thẳng ấy. Ngay cả $x+2y=7$ cũng là một mặt phẳng trong không gian. Phương trình không nhắc đến độ cao $z$, nên $z$ là bao nhiêu cũng được, và trên con đường mòn mọc lên một bức tường. Muốn có một đường thẳng trong không gian, ta cần hai phương trình như thế cùng lúc, tức là hai mặt phẳng cắt nhau.
+
+## Từ đèn đến mái kính bao xa?
+
+Bên ngoài, trên một cái cột cao hơn mái có ngọn đèn thắp sáng để đêm tối người ta còn biết đường tìm đến đài thiên văn. Đèn ở điểm $(1;1;1)$. Oliver muốn biết đèn cách mặt kính bao xa, vì tay cậu vẫn còn cầm ô. Cậu thay tọa độ của điểm vào phương trình. Vế trái được $2+3+6=11$, trong khi vế phải của mái kính là 6. Cậu bèn nói đèn cách mái 5 mét.
+
+Ai nhìn cũng thấy chưa đến một mét. Phương trình của mái kính còn có thể viết là $4x+6y+12z=12$, và cũng phép tính ấy lại cho 10. Vậy 5 không thể là khoảng cách. Con số ấy phụ thuộc vào độ dài của vector pháp tuyến.
+
+Đường ngắn nhất từ đèn đến mặt kính đi theo hướng pháp tuyến, vì mọi đường đi thẳng khác tới mặt kính đều là cạnh huyền của một tam giác vuông. Vậy ta lấy mũi tên từ một điểm của mái đến ngọn đèn, rồi tìm bóng của mũi tên ấy, tức hình chiếu, trên phương pháp tuyến. Từ $(3;0;0)$, mũi tên ấy là $(-2;1;1)$. Độ dài hình chiếu bằng tích vô hướng của mũi tên với $(2;3;6)$, chia cho độ dài của $(2;3;6)$:
+
+$$\frac{2\cdot(-2)+3\cdot1+6\cdot1}{\sqrt{2^2+3^2+6^2}}=\frac{5}{7}\approx0{,}71$$
+
+![Hình 7. Mái kính trong không gian và khi nhìn từ bên cạnh. Khoảng cách đo theo hướng pháp tuyến.](figs/07-vi.svg)
+
+Đèn cách mặt kính 71 xentimét. Số 5 ở trên tử chính là số 5 của Oliver. Tích vô hướng của $\mathbf n$ với mũi tên từ $\mathbf p$ đến $\mathbf q$ là $\mathbf n\cdot\mathbf q-\mathbf n\cdot\mathbf p$, và với ngọn đèn $\mathbf q$ thì đó là $11-6$. Cậu chỉ quên chia cho 7. Với phương trình nhân đôi, ta được $10/14$, vẫn là số ấy.
+
+Nhiều chương trình vẽ căn phòng trên màn hình tính toán bằng đường thẳng và mặt phẳng. Tia sáng là một đường thẳng, bức tường là một mặt phẳng, và chương trình tìm số $t$ mà tại đó tia sáng chạm vào tường. Còn ở các đài kiểm soát không lưu, người và máy hỏi đường bay của mọi máy bay đúng hai câu trong truyện này: ở đâu và vào lúc nào.
+
+## Con đường đã đi
+
+![Hình 8. Từ hai vệt trắng đến khoảng cách tới mái kính.](figs/08-vi.svg)
+
+Mưa gõ trống trên mặt kính, còn Oliver đem cái nồi ra hứng một chỗ dột. Alice đọc to cho át tiếng mưa:
+
+::: {.verse}
+**Cách giữ một đường thẳng**
+
+| Một nơi đứng, một mũi tên,
+|     Đồng hồ xuôi ngược: vẽ nên con đường.
+| Phố và cầu chẳng chung phương,
+|     Chéo nhau, đi mãi, vẫn nhường nhau qua.
+|
+| Hai cây bút mực nằm ra,
+|     Khác phương thì tới đâu mà chẳng xong.
+| Bút chì đứng một mình trông,
+|     Bút nghiêng là mặt phẳng cùng nghiêng theo.
+|
+| Đèn cao, cột đứng cheo leo,
+|     Đường về mái kính phải theo bút chì.
+| Được năm, chớ vội ghi gì:
+|     Bút dài những bảy, vậy thì phải chia.
 :::
 
-## Năm mươi mét thang
-
-Alice là người thôi nhảy trước. Cô đang nhìn cuốn sổ, nhìn con số cuối cùng của mỗi bước, con số mà chưa ai dùng đến.
-
-"Của em đi xuống," cô nói. "Mỗi bước hai mét. Hai mươi bước là xuống bốn mươi, mà em bắt đầu ở bốn mươi lăm. Em đến nơi thì cao hơn mặt sông năm mét. Được đấy. Một hàng giậu trên cái dốc thoai thoải." Cô đặt ngón tay lên dòng bên kia. "Còn của anh thì đi *lên*."
-
-"Có mỗi một thôi mà," Oliver nói.
-
-"Mười lần một. Năm mươi lăm." Cô nhìn cậu. "Anh Oliver, ngọn đèn của anh cao hơn chỗ mình đứng mười mét. Nó cao hơn ngọn đèn của em những năm mươi mét!"
-
-"Thế thì người làm vườn có thang," Oliver nói.
-
-"Thang năm mươi mét?"
-
-"Thang dài," Oliver nói, nhưng giọng đã nhỏ hơn. Rồi cậu gõ ngón tay xuống bản đồ. "Nhưng chúng cắt nhau cơ mà! Em nhìn đi! Cả hai đều ở *đây*!"
-
-Alice nhặt hai chiếc bút chì khỏi tấm bản đồ. Cô giơ một chiếc dưới ngọn nến, và chiếc kia chếch chếch ở phía trên, cách một quãng xa. Chúng không chạm nhau. Ở giữa còn đủ chỗ để lùa cả một quả táo qua. Vậy mà trên giấy có hai cái bóng, và hai cái bóng làm thành một dấu chéo.
-
-"Lại là bức tường của anh đấy," cô nói. "Bức tường hồi chiều! Nó chỉ cho thấy cái gì đi dọc theo con đường. Còn bản đồ thì chỉ cho thấy cái gì đi dọc theo mặt đất. Ánh sáng của nó rọi thẳng từ trên xuống, và cái gì đi lên cao thì nó bỏ mất. Trên bản đồ, đường nào mà chẳng cắt đường nào. Cắt nhau đâu có nghĩa là *gặp nhau*."
-
-![Hình 3. Vẫn hai con đường ấy, thêm con số thứ ba. Bóng của chúng trên bản đồ cắt nhau, còn giữa hai con đường là 50 mét không khí.](figs/3-space.svg)
-
-Oliver quay lại cửa sổ bên phải và nhìn dọc theo chiếc ống.
-
-Đốm sáng vẫn ở đó. Nó vẫn nhấp nháy loạn cả lên. Nhưng ngọn đèn trong vườn đã nói xong một trăm cái của nó và tắt từ mười lăm phút trước rồi. Lại còn một chuyện nữa không ổn. Ốc vẫn chặt, chẳng ai đụng vào ống, thế mà đốm sáng không còn nằm ở giữa. Nó đã trèo ra khỏi mép trên.
-
-"Bác Henry ơi," Oliver nói, "trên kia có ai cầm đèn không ạ?"
-
-Bác Henry cúi xuống nhìn vào ống. Bác nín thở, vì quen rồi.
-
-"Đấy là sao Altair," bác nói. "Nó đang mọc. Đêm nào nó cũng mọc." Bác nghĩ là nên thêm một câu tử tế. "Ngôi sao ấy tốt lắm. Cháu ngắm trúng phóc."
-
-"Nó cách đây bao xa ạ?"
-
-"Nếu chạy nhanh như ánh sáng à? Gần mười bảy năm."
-
-Oliver ngồi xuống chiếc thùng.
-
-"Vậy là đường của cháu không sai," lát sau cậu nói. "Nó đi qua phía trên khu vườn, rồi cứ thế không chịu dừng lại."
-
-## Con gà mái
-
-Họ còn được thử thêm một lần, vì ở dưới kia, cạnh con đường trắng, ngọn đèn lại sáng lên.
-
-"Xuống nữa!" Alice kêu. "Nữa đi! Bên trái cái cây to ấy, anh thấy chưa? Không phải sao đâu, nó đang *đi*!"
-
-Oliver hạ ống xuống một nấc, hai nấc, ba nấc. Cậu tìm thấy bức tường. Cậu tìm thấy hàng giậu. Cậu tìm thấy một thứ gì vàng vàng, nhấp nhô lên xuống. "Đứng yên nào," cậu bảo nó, "làm ơn đứng yên nào," và cậu đặt tay lên con ốc.
-
-Rồi ô cửa sổ xám ngắt.
-
-Một đám mây đã đi ngược thung lũng lên, thấp, béo, sực mùi mưa. Nó ngồi xuống đồi bắc như con gà mái ngồi lên quả trứng. Không còn ngọn đèn, không còn khu vườn, cũng không còn dòng sông. Oliver thò tay ra ngoài cửa sổ, và ở đầu cánh tay chẳng còn thấy bàn tay đâu.
-
-![Hình 4. Mười một giờ mười lăm, đêm thứ Năm.](figs/5-cloud.svg)
-
-Họ đợi đến nửa đêm, rồi đợi đến một giờ. Bác Henry đóng mái lại, lấy khăn mềm lau kính viễn vọng, mặc dù chẳng ai thở vào nó cả. Rồi bác ghi chữ "mây" vào một cuốn sổ to, và trên trang ấy đó không phải là chữ "mây" duy nhất.
-
-Oliver cầm cục tẩy. Cậu tẩy dấu chéo đỏ khỏi khoảng trắng, rồi tẩy luôn cả con đường màu xanh.
-
-"Đường của em thì để lại," Alice nói. "Đường của em đúng mà. Ngọn đèn đã ở đâu đó trên ấy."
-
-"*Đâu đó*," Oliver nói. "Nó là đường thẳng. Nó làm gì có đầu có cuối. Thế thì khác gì không biết."
-
-"Vẫn còn ít hơn là khắp mọi nơi," Alice nói. Nhưng khuya rồi, và nghe câu ấy chẳng thấy được bao nhiêu.
+Trên đường xuống đồi, Alice vẫn nghĩ về cây bút chì. Nếu ai đó cho ta hai cây bút mực nằm trên tờ giấy, hẳn phải có một cây bút chì đứng vuông góc với cả hai. Nhìn thì thấy rồi. Nhưng tính ra cây bút ấy bằng cách nào? Giáo sư bảo chuyện ấy cần một cái tuốc nơ vít, và cái bàn trong phòng làm việc của ông đã chờ tuốc nơ vít từ lễ Phục sinh.
 
 ## Bí mật toán học
 
-Muốn có một **đường thẳng**, ta cần một điểm để bắt đầu và một mũi tên để chỉ hướng. Bạn đi một bước, hai bước, nửa bước, hay lùi một bước. Mỗi số bước $t$ cho một điểm của đường thẳng:
+> **Đường thẳng** trong $\mathbb R^2$ hoặc $\mathbb R^3$: mọi điểm $\mathbf x=\mathbf p+t\,\mathbf v$, trong đó $\mathbf v\neq\mathbf 0$ và $t$ chạy qua mọi số thực.
+>
+> **Hai đường thẳng** cắt nhau, song song, trùng nhau, hoặc, trong $\mathbb R^3$, **chéo nhau**.
+>
+> **Mặt phẳng** trong $\mathbb R^3$: mọi điểm $\mathbf p+s\,\mathbf u+t\,\mathbf v$, trong đó không vector nào trong $\mathbf u$, $\mathbf v$ là bội của vector kia.
+>
+> **Mặt phẳng theo vector pháp tuyến:** mọi điểm $\mathbf x$ thỏa $\mathbf n\cdot(\mathbf x-\mathbf p)=0$, trong đó $\mathbf n\neq\mathbf 0$. Viết ra là $ax+by+cz=d$, với $\mathbf n=(a;b;c)$ và $d=\mathbf n\cdot\mathbf p$. Trong $\mathbb R^2$, $ax+by=d$ là một đường thẳng.
+>
+> **Khoảng cách** từ điểm $\mathbf q$ đến mặt phẳng ấy: $\dfrac{|\mathbf n\cdot\mathbf q-d|}{\|\mathbf n\|}$.
 
-$$\mathbf{x}=\mathbf{p}+t\,\mathbf{d}$$
+Chữ $\mathbf x$ chỉ một điểm bất kỳ của đường thẳng hay mặt phẳng, còn $\mathbf p$ là một điểm đã biết. Hai vạch đôi $\|\ \|$ là độ dài của mũi tên. Hai vạch đơn bỏ đi dấu trừ, dấu này xuất hiện khi $\mathbf q$ nằm ở phía bên kia mặt phẳng. Sách phổ thông thường chuyển $d$ sang vế trái và viết $ax+by+cz+d=0$, nên $d$ ở đó trái dấu với $d$ ở đây.
 
-| Bước | Alice, $(0;0;45)+t(1;10;-2)$ | Oliver, $(10;0;45)+s(1;20;1)$ |
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| $-1$ | $(-1;-10;47)$ | $(9;-20;44)$ |
-| $0$ | $(0;0;45)$ | $(10;0;45)$ |
-| $1$ | $(1;10;43)$ | $(11;20;46)$ |
-| $10$ | $(10;100;25)$ | $(20;200;55)$ |
-| $20$ | $(20;200;5)$ | $(30;400;65)$ |
+| Đường thẳng | Một nơi đứng, một mũi tên, một chiếc đồng hồ | Viết cả con đường bằng hai bộ số |
+| Hai đường chéo nhau | Con đường và cây cầu phía trên | Biết rằng chỗ cắt trên bản đồ có thể không có thật trong không gian |
+| Mặt phẳng với hai mũi tên | Hai cây bút mực trên tờ giấy | Đến được mọi điểm của mặt phẳng |
+| Vector pháp tuyến | Cây bút chì đứng vuông góc | Giữ mặt phẳng bằng một mũi tên và thử xem một điểm có nằm trong đó không |
+| Khoảng cách đến mặt phẳng | Đường đi thẳng theo cây bút chì | Đo từ một điểm đến mặt phẳng, nhớ chia cho độ dài vector pháp tuyến |
 
-Ở bước 0 ta đứng ngay cửa sổ. Ở bước $-1$ ta đứng đâu đó phía sau nó, vì đường thẳng đi lùi cũng được. Mỗi con đường đếm bước của riêng mình, cho nên mới có hai chữ, $t$ và $s$. Hai đường thẳng gặp nhau nếu có một điểm nằm trên cả hai, và khi ấy *mọi* con số của nó phải khớp. Ở đây có ba số thì hai số khớp.
+## Thử nghĩ xem
 
-Trên giấy, hai đường thẳng khác nhau thì hoặc cắt nhau, hoặc đi song song mãi mãi. Trong không gian còn có một chuyện nữa. Hai đường thẳng có thể trượt qua nhau mà không hề song song. Chúng gọi là hai đường thẳng **chéo nhau**. Con đường trên cầu vượt và con đường bên dưới ngày nào cũng làm thế.
+1. Điểm $(7;0;1)$ có nằm trên đường thẳng $(1;3;1)+t\,(2;-1;0)$ không? Còn điểm $(3;3;1)$ thì sao?
+2. Giả sử cả hai máy bay đều bay ở độ cao 9 kilômét, còn mọi thứ khác giữ nguyên. Khi ấy hai đường bay có cắt nhau không? Hai máy bay có đâm vào nhau không?
+3. Hai mặt phẳng có vector pháp tuyến là $(1;2;2)$ và $(2;4;4)$. Vị trí tương đối của chúng ra sao?
 
-Muốn có một **mặt phẳng**, ta cần một điểm và hai mũi tên không cùng phương. Với $s$ bước theo mũi tên này và $t$ bước theo mũi tên kia, bạn đến được mọi chỗ trên đó:
-
-$$\mathbf{x}=\mathbf{p}+s\,\mathbf{a}+t\,\mathbf{b}$$
-
-Đó chính là công thức pha màu ở truyện 1.3, có thêm một chỗ bắt đầu. Còn một cách thứ hai, chỉ cần một mũi tên: một cột cờ $\mathbf{n}$ đứng vuông góc với sàn. Một mũi tên nằm dọc trên sàn đúng khi tích vô hướng của nó với cột cờ bằng 0. Thế là cả một cái sàn thu lại thành một dòng ngắn, $\mathbf{n}\cdot\mathbf{x}=c$. Với cột cờ $(0;0;1)$ và số 5, dòng ấy nói rằng độ cao bằng 5, và đó là một khu vườn bằng phẳng.
-
-## Thử tại nhà: dấu chéo không có thật
-
-Bạn cần hai chiếc bút chì, một tờ giấy và một ngọn đèn ở phía trên. Giơ một chiếc bút cách tờ giấy một gang tay, chiếc kia cách chiếc thứ nhất một gang nữa, chếch đi.
-
-![Hình 5. Hai cái bóng cắt nhau. Hai chiếc bút thì không.](figs/4-pencils.svg)
-
-Đưa hai cái bóng lại gần nhau cho đến khi thành dấu chéo, nhưng đừng để hai chiếc bút chạm nhau. Bây giờ đưa một chiếc lên xuống dưới ngọn đèn. Dấu chéo còn ở đó được bao lâu? Rồi nhắm một mắt lại và nhìn hai chiếc bút thẳng từ trên xuống. Chúng lại cắt nhau! Mở mắt kia ra, hoặc nghiêng đầu sang bên một chút. Mỗi con mắt là một ô cửa sổ, và có hai ô thì ta biết được đồ vật ở chỗ nào.
-
-## Câu đố
-
-1. Một con thuyền xuất phát từ $(1;3)$, mỗi giờ đi thêm $(2;-1)$. Sau hai giờ nó ở đâu, và một giờ trước khi xuất phát thì nó ở đâu? Với mỗi chỗ ấy, bạn hãy tính $x+2y$. Bạn nhận ra điều gì, và vì sao phải như thế?
-2. Hai con thuyền rời bến cùng một lúc và cứ đi thẳng. Thuyền thứ nhất bắt đầu ở $(0;0)$, mỗi phút đi thêm $(2;1)$. Thuyền thứ hai bắt đầu ở $(6;1)$, mỗi phút đi thêm $(0;1)$. Hai đường đi có cắt nhau không? Hai con thuyền có đâm nhau không?
-3. Giả sử bác Henry biết chắc rằng cả khu vườn bằng phẳng và cao hơn mặt sông 5 mét. Khi ấy họ cần mấy chiếc ống?
-
-::: answers
-**1.** Sau hai giờ ở $(5;1)$, và một giờ trước khi xuất phát ở $(-1;4)$. Lúc nào cũng được 7. Mỗi bước làm $x+2y$ thay đổi $2-2=0$, vì mũi tên $(1;2)$ vuông góc với hướng đi của thuyền. **2.** Hai đường đi cắt nhau ở $(6;3)$. Nhưng thuyền thứ hai đến đó sau hai phút, còn thuyền thứ nhất thì sau ba phút. Muốn đâm nhau thì phải khớp cả chỗ lẫn giờ. **3.** Một chiếc. Đường của Alice chỉ có một lần ở độ cao 5 mét, sau 20 bước, và ở đó nó xuyên qua mặt đất. Một đường thẳng và một mặt sàn gặp nhau ở một điểm, miễn là đường thẳng không chạy song song với sàn. Nhưng trong làng chẳng ai biết khu vườn nhấp nhô ra sao, cho nên họ mới cần ô cửa sổ thứ hai.
+::: {.answers}
+**Lời giải.** 1. Điểm thứ nhất thì có, với $t=3$: $1+2\cdot3=7$, $3-3=0$, còn độ cao vẫn là 1. Điểm thứ hai thì không. Thành phần đầu đòi $t=1$, nhưng khi đó thành phần thứ hai là 2. 2. Hai đường bay cắt nhau tại $(24;10;9)$. Hai máy bay không đâm vào nhau, vì A đến đó sau 2 phút còn B sau 3 phút. 3. Vector pháp tuyến thứ hai gấp đôi vector thứ nhất, nên hai cây bút chì cùng chỉ một hướng. Hai mặt phẳng song song với nhau, hoặc trùng nhau.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hai ô cửa sổ cách nhau mười mét là quá gần, khi ngọn đèn ở xa hai trăm mét. Chỉ cần một chiếc ống lệch nửa độ, dấu chéo đã nhảy đi khoảng ba mươi mét. Thước của bác Henry tốt hơn mọi cây thước bán ngoài tiệm, mà đến bác cũng ước gì hai ô cửa sổ xa nhau hơn. Con số 50 mét ở Hình 3 là đo thẳng đứng. Đường ngắn nhất từ con đường này sang con đường kia thì đi chếch và chưa đến mười mét, và ở truyện 1.6 bạn sẽ tìm được mũi tên chỉ dọc theo nó. Altair là một ngôi sao có thật, ở khoảng cách có thật. Khi ở gần chân trời, trông nó vàng và nhấp nháy, vì ta nhìn nó qua rất nhiều không khí. Nhưng mùa hè, từ một ngọn đồi phía bắc, có thấy nó mọc hay không thì còn tùy ngọn đồi ở đâu, mà chuyện ấy không có trong tập bản đồ nào.
+**Ba trăm mét không khí.** Những người canh giữ bầu trời không chờ đến khi hai máy bay ở cùng một điểm. Sổ tay dành cho kiểm soát viên không lưu ở Hoa Kỳ có quy định riêng cho hai chuyến bay theo thiết bị mà đường bay có thể cắt nhau. Hai máy bay ấy phải bay ở hai độ cao khác nhau. Đến độ cao $41\,000$ feet, khoảng cách ấy thường là 1000 feet, tức khoảng 300 mét. Cao hơn nữa thì là 2000 feet. Vệt này đi phía trên vệt kia, còn trên bản đồ ta thấy một dấu cộng. Khi ấy hai đường bay chéo nhau: chúng khác phương và không có điểm chung.
 
-## Trên bến tàu
-
-Bến tàu thật thì ở tít bên dưới, trong mây. Nhưng cầu thang đài thiên văn có một chiếu nghỉ, và ở chỗ chiếu nghỉ ấy họ ngồi quanh một cây nến với chỗ táo còn lại, coi như đó là bến tàu. Để đỡ im lặng, cô Clara đã đặt mấy câu vè.
-
-::: verse
-| Hai con đường thẳng rủ nhau đi,
-| bản đồ hẹn gặp, chẳng sai gì.
-| "Chào bạn!" đường này vui miệng gọi,
-| ngoảnh lại, ô hay, có thấy chi!
-| Một đường đi thấp, đường kia bổng,
-| vắt vẻo trên mây hát thầm thì.
-:::
-
-Không ai cười, nhưng Oliver lấy thêm một quả táo.
-
-Alice để hai trang giấy trên đầu gối, những số không và số một của đêm qua và của đêm nay. Cả hai đều bắt đầu bằng ngắn, ngắn, dài, ngắn. Cô dò từng trang, mỗi trang một ngón tay. Rồi cô dò lại lần nữa, và mặt cô mỗi lúc một dài ra.
-
-"Vẫn là một tin ấy mà," cô nói. "Cháu chắc chắn vẫn là tin ấy. Thế mà cháu chép sai. Hai trang khác nhau ở chín chỗ."
-
-"Vậy là cháu chép đúng chín mươi mốt chỗ," cô Clara nói.
-
-"Nhưng cháu không biết là *chỗ nào*," Alice nói. "Nó vòng qua góc trang rồi ngược lên mép. Cháu nhìn chẳng ra cái gì cả."
-
-"Phải bày nó ra," giáo sư nói, "trên một thứ gì thật rộng. Ở nhà ông có một cái bàn rộng." Ông nghĩ đến cái bàn. "Nó có bốn chân. Nói cho đúng thì ba chân rưỡi."
-
-"Kính viễn vọng của tôi có ba chân," bác Henry nói. "Ba chân thì lúc nào cũng tìm được mặt sàn. Bốn chân thì thế nào cũng có một chân cứng đầu."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Hai ô cửa sổ rất xa nhau**
-
-Năm 1838, nhà thiên văn Friedrich Wilhelm Bessel công bố khoảng cách đến một ngôi sao. Đó là ngôi sao 61 Cygni. Hai ô cửa sổ của cùng một ngôi nhà thì không đủ cho việc này. Bessel đã dùng đường đi của Trái Đất quanh Mặt Trời. Trong nửa năm, nó chở chiếc kính viễn vọng sang phía bên kia, xa khoảng 300 triệu ki-lô-mét, và khi ấy một ngôi sao gần trông như đã xê dịch một chút xíu. Ông đưa ra góc 0,314 giây, mà một giây là một độ chia làm 3.600 phần. Tính ra khoảng 10 năm ánh sáng. Con số ngày nay của góc ấy là 0,292.
-
-*Nguồn: "Friedrich Wilhelm Bessel", MacTutor.*
-:::
-
-::: card
-**Có thật đấy · Hai chiếc máy bay ở cùng một chỗ**
-
-Hôm nào trời quang, bạn hãy nhìn lên. Đôi khi có hai vệt trắng cắt nhau trên trời, và trên bản đồ thì hai chiếc máy bay gần như nằm cùng một chỗ. Chính con số thứ ba giữ chúng cách xa nhau. Ở Mỹ, quy định cho kiểm soát viên không lưu ghi rõ hai chiếc bay bằng thiết bị phải cách nhau bao nhiêu theo chiều cao. Đó là 1.000 feet, khoảng 300 mét, cho đến độ cao 41.000 feet. Trên nữa thì là 2.000 feet. Chiếc nào không được phép bay theo những bậc hẹp thì phải cách 2.000 feet ngay từ độ cao 29.000 feet.
-
-*Nguồn: Cục Hàng không Liên bang Mỹ (FAA), Order JO 7110.65, "Air Traffic Control", chương 4, mục 5.*
-:::
-
-::: links
-**Truyện sau:** 1.6, *Chiếc đinh vít bí ẩn*, nơi một cái chân bàn làm ngược lại điều người ta bảo.
-
-**Quay lại:** 1.4, *Người kéo xe vô ích*. Bức tường trắng ở đó và tấm bản đồ ở đây làm cùng một việc.
-
-**Bưu thiếp từ ga G4** (Đa tạp): *"Oliver thân mến, ở đây đường nào cũng cong, và không tấm bản đồ nào rộng hơn một trang. Trên một trang nhỏ, chúng tôi vẽ mỗi con đường bằng một điểm và một mũi tên. Rồi chúng tôi lật trang và vẽ lại từ đầu. Edmund & Sons, chi nhánh Thợ làm bản đồ."*
-
-**Bưu thiếp từ ga S16** (Hình học Euclid): *"Alice thân mến, trên giấy của chúng tôi, hai con đường hoặc gặp nhau, hoặc đi song song, và không có cách thứ ba. Xin cháu đừng gửi cầu vượt đến đây. Edmund & Sons, chi nhánh Đo đạc."*
-
-**Trong Math3 Handbook:** A1, mục 1.5, các định nghĩa `def:line` và `def:plane`, cùng mệnh đề `prop:point-plane-distance` về khoảng cách từ một điểm đến một mặt phẳng.
-:::
+*Nguồn: Federal Aviation Administration, Order JO 7110.65, Air Traffic Control, chương 4, mục 5.*

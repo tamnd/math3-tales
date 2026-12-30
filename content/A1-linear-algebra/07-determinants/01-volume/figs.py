@@ -1,118 +1,256 @@
-"""The pictures of A1 7.1. The field has the sides (3, 1) and (1, 2), as in sums.py."""
-from kit import BLUE, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+"""The nine pictures of A1 7.1, drawn from the numbers of the garden, the frame, the field and the shed."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import FIELD, FLAT, FRAME, SHED, TURNS, U, V, area, det
 
-GRASS, HILL, SKY, BRASS = '#cfe0b4', '#b9cf97', '#dfeaf2', '#c9a13b'
-GWEN = ('nell', dict(coat='#5b6b8c', hair='#3a2a22'))
-GREGORY = ('edmund', dict(coat='#7c6a45', hair='#cbb58b'))
-QUEENIE = ('clara', dict(coat='#a8503a', hair='#e6dfd0'))
-
-
-def poly(points, fill, stroke=INK, w=1.6, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in points)}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
-
-
-def grid(P, x0, x1, y0, y1, c='#8aa071', w=1):
-    """The lines of the squares between the corners (x0, y0) and (x1, y1)."""
-    return [line(*P(x, y0), *P(x, y1), c, w) for x in range(x0, x1+1)]+[line(*P(x0, y), *P(x1, y), c, w) for y in range(y0, y1+1)]
-
-
-def goose(x, y, s=1.0, look=1):
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look:.2f} {s:.2f})"><path d="M-3 0 v8 M5 0 v8" stroke="#d97706" stroke-width="2.4"/><path d="M-20 -14 C-14 4 14 6 18 -8 C20 -18 6 -20 -4 -17 C-10 -16 -14 -16 -20 -14 Z" fill="#fffdf7" stroke="{INK}" stroke-width="1.4"/>'
-            f'<path d="M14 -9 C12 -22 13 -32 18 -36" fill="none" stroke="{INK}" stroke-width="8.4" stroke-linecap="round"/><path d="M14 -9 C12 -22 13 -32 18 -36" fill="none" stroke="#fffdf7" stroke-width="5.8" stroke-linecap="round"/><path d="M20 -39 L30 -35 L20 -33 Z" fill="#d97706"/><circle cx="19" cy="-37.4" r="1.3" fill="{INK}"/></g>')
-
-
-def plate(x, y, s, size=17, w=40):
-    """A small brass plate with a number, held by two screws."""
-    return f'<rect x="{x-w/2:.1f}" y="{y-13:.1f}" width="{w}" height="26" rx="4" fill="{BRASS}" stroke="{INK}"/><circle cx="{x-w/2+5:.1f}" cy="{y:.1f}" r="1.6" fill="#7a5e1c"/><circle cx="{x+w/2-5:.1f}" cy="{y:.1f}" r="1.6" fill="#7a5e1c"/>'+text(x, y+6, s, size, INK)
-
-
-def columns(x, y, m, colors, size=17, dx=26, dy=25):
-    """Numbers in columns between two brackets; (x, y) is the middle."""
-    n, k = len(m), len(m[0]); W, H = k*dx, n*dy
-    g = f'<path d="M{x-W/2+6:.1f} {y-H/2:.1f} h-8 v{H} h8 M{x+W/2-6:.1f} {y-H/2:.1f} h8 v{H} h-8" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return g+''.join(text(x+(j-(k-1)/2)*dx, y+(i-(n-1)/2)*dy+6, m[i][j], size, colors[j]) for i in range(n) for j in range(k))
-
-
-def sheet(x, y, m, colors, number, tilt=0):
-    """One old drawing: four numbers, a small field and the brass number."""
-    P = lambda a, b: (x-52+a*11, y+30-b*11)
-    a, b = (m[0][0], m[1][0]), (m[0][1], m[1][1])
-    g = f'<g transform="rotate({tilt} {x} {y})"><rect x="{x-70}" y="{y-48}" width="140" height="96" fill="#f3e6bf" stroke="{INK}"/>'+poly([P(0, 0), P(*a), P(a[0]+b[0], a[1]+b[1]), P(*b)], GRASS, INK, 1)
-    return g+arrow(*P(0, 0), *P(*a), colors[0], 2.4, 6)+arrow(*P(0, 0), *P(*b), colors[1], 2.4, 6)+columns(x+34, y-14, m, colors, 14, 20, 19)+plate(x+38, y+30, number, 14, 34)+'</g>'
+GRASS = '#7fa65a'
+TEXT = {
+    'en': dict(before='Before the gate', after='After the gate', one='1 sack', many='? sacks', east='east', north='north', first='first side', second='second side',
+               area='area', garden='garden', box='box 4 × 3 = 12', left='turn to the left', right='turn to the right', front='The front of the map', back='The back of the map',
+               turns='the second side turns', flat='flat', det='det', land='The square and two points', line='After the gate', lower='lower', upper='upper', floor='floor 4', height='height 1.5', same='same height', comma=',',
+               road=[('Two sides', 'the columns of A'), ('ad − bc', 'the box less the rest'), ('Size', 'how many times'),
+                     ('Sign', 'which way it turns'), ('Zero', 'flat, no way back')],
+               titles=['A square with the side 1 becomes a leaning field with the sides (3, 1) and (1, 2)',
+                       'Three frames with boards of 2 and 5: upright with area 10, leaning with area 6 and flat with area 0. A cat sits in the first two',
+                       'A box, 4 wide and 3 high, round the leaning garden. The six pieces outside have the areas 1.5, 1.5, 1, 1, 1 and 1',
+                       'Six squares in a rectangle become six equal leaning pieces', 'Above, a garden and its mirror image with opposite turns. Below, five frames with the determinants 6, 10, 0, -6 and -10',
+                       'A square becomes a line segment, and the points (2, 0) and (0, 1) land together on (2, 4)',
+                       'A field with four corners is cut into triangles with the areas 5.5 and 10.5',
+                       'An upright shed and a leaning shed with the same floor and the same height',
+                       'Five steps: two sides, ad minus bc, size, sign, zero']),
+    'vi': dict(before='Trước khi qua cổng', after='Sau khi qua cổng', one='1 bao', many='? bao', east='đông', north='bắc', first='cạnh thứ nhất', second='cạnh thứ hai',
+               area='diện tích', garden='mảnh vườn', box='khung 4 × 3 = 12', left='quay sang trái', right='quay sang phải', front='Mặt trước bản đồ', back='Mặt sau bản đồ',
+               turns='cạnh thứ hai quay dần', flat='bẹp', det='det', land='Hình vuông và hai điểm', line='Sau khi qua cổng', lower='dưới', upper='trên', floor='nền 4', height='cao 1,5', same='cao bằng nhau', comma=',',
+               road=[('Hai cạnh', 'hai cột của A'), ('ad − bc', 'khung trừ phần ngoài'), ('Độ lớn', 'gấp bao nhiêu lần'),
+                     ('Dấu', 'quay trái hay phải'), ('Số 0', 'bẹp, không đường về')],
+               titles=['Hình vuông cạnh 1 thành mảnh vườn nghiêng có hai cạnh (3, 1) và (1, 2)',
+                       'Ba cái khung ghép từ thanh gỗ dài 2 và 5: đứng thẳng có diện tích 10, nghiêng có diện tích 6, bẹp có diện tích 0. Con mèo ngồi trong hai khung đầu',
+                       'Khung rộng 4, cao 3 vây quanh mảnh vườn nghiêng. Sáu mảnh bên ngoài có diện tích 1,5; 1,5; 1; 1; 1 và 1',
+                       'Sáu ô vuông trong một hình chữ nhật thành sáu mảnh nghiêng như nhau', 'Bên trên là mảnh vườn và ảnh trong gương, quay ngược chiều nhau. Bên dưới là năm khung có định thức 6, 10, 0, -6 và -10',
+                       'Hình vuông thành một đoạn thẳng, hai điểm (2, 0) và (0, 1) cùng rơi vào (2, 4)',
+                       'Thửa ruộng bốn góc được cắt thành hai tam giác có diện tích 5,5 và 10,5',
+                       'Nhà kho thẳng và nhà kho nghiêng có cùng nền và cùng chiều cao',
+                       'Năm bước: hai cạnh, ad trừ bc, độ lớn, dấu, số 0']),
+}
 
 
-# ---- 1: the house of the surveyor
-b = ['<rect width="760" height="400" fill="#efe3cb"/><rect y="322" width="760" height="78" fill="#cfae83"/>', *(line(0, y, 760, y, '#bd9a6d', 1.4) for y in (344, 370))]
-b += [f'<rect x="560" y="64" width="150" height="120" fill="{SKY}" stroke="{WOOD}" stroke-width="8"/><path d="M564 160 C600 118 660 112 706 140 V180 H564 Z" fill="{HILL}"/>', line(635, 64, 635, 184, WOOD, 5), '<rect x="664" y="104" width="16" height="16" fill="#b7a48a" stroke="#6d5a44"/><path d="M664 104 v-6 h4 v6 M676 104 v-6 h4 v6" fill="#b7a48a" stroke="#6d5a44"/>']
-b += [line(20, 46, 540, 40, '#8a6a48', 2)]
-for i, x in enumerate((44, 142, 248, 352, 452)):
-    h, c = (92, 78, 98, 74, 88)[i], ('#f0dfb0', '#eadba9', '#f3e6bf', '#e6d49c', '#f0dfb0')[i]
-    b += [f'<rect x="{x}" y="{46-i}" width="76" height="{h}" fill="{c}" stroke="#a48c58"/><rect x="{x+12}" y="{40-i}" width="6" height="14" fill="{WOOD}"/><rect x="{x+58}" y="{40-i}" width="6" height="14" fill="{WOOD}"/>']
-    q = [(x+12, 46-i+h-16), (x+12+(30, 22, 40, 26, 18)[i], 46-i+h-16-(6, 14, 4, 18, 22)[i])]; r = ((10, 34, 8, 30, 36)[i], (34, 12, 40, 10, 16)[i])
-    b += [poly([q[0], q[1], (q[1][0]+r[0], q[1][1]-r[1]), (q[0][0]+r[0], q[0][1]-r[1])], HILL, '#6f8a4e', 1.2), f'<rect x="{x+56}" y="{46-i+h-14}" width="14" height="8" rx="2" fill="{BRASS}"/>']
-b += [person(GREGORY, 86, 366, 1.12, 1, 6), person(QUEENIE, 690, 366, 1.12, -1, 10), person(GWEN, 376, 330, 1.14, -1, -30)]
-b += [f'<path d="M190 330 L176 398 M560 330 L574 398" stroke="#6d4f30" stroke-width="9"/><path d="M196 262 H548 L590 334 H154 Z" fill="{WOOD}" stroke="{INK}"/>']
-b += ['<g transform="translate(262 300) scale(1 .62)">'+sheet(0, 0, ((3, 1), (1, 2)), (BLUE, RED), '5', -6)+'</g>', '<g transform="translate(470 300) scale(1 .62)">'+sheet(0, 0, ((1, 3), (2, 1)), (RED, BLUE), '−5', 5)+'</g>']
-b += [f'<rect x="318" y="322" width="112" height="7" rx="2" fill="{BRASS}" stroke="{INK}" transform="rotate(-2 370 324)"/>', person('oliver', 150, 384, 1.1, 1, 16), person('alice', 612, 390, 1.12, -1, 12)]
-save('1-house.svg', 760, 400, b, 'The room of a surveyor with old drawings of fields hanging on a line; on the table lie two drawings of the same field, one with a 5 in brass and one with a minus 5; a goose keeper and an old woman point at them, Oliver and Alice look on')
-
-# ---- 2: from the book to the hill
-b = [f'<rect width="760" height="350" fill="{PAPER}"/>', f'<rect x="24" y="96" width="196" height="196" rx="6" fill="#fffdf7" stroke="{INK}"/><path d="M24 96 q98 12 196 0" fill="none" stroke="{SOFT}"/>']
-P = lambda x, y: (62+x*96, 256-y*96)
-b += [poly([P(0, 0), P(1, 0), P(1, 1), P(0, 1)], GRASS), arrow(*P(0, 0), *P(1, 0), BLUE, 4, 11), arrow(*P(0, 0), *P(0, 1), RED, 4, 11), f'<circle cx="{P(0, 0)[0]}" cy="{P(0, 0)[1]}" r="6" fill="{INK}"/>', goose(P(.5, .5)[0], P(.5, .5)[1]+14, .95)]
-b += [f'<path d="M262 300 V170 C262 96 392 96 392 170 V300 H372 V176 C372 122 282 122 282 176 V300 Z" fill="#b98b5a" stroke="{INK}" stroke-width="1.8"/><rect x="284" y="176" width="86" height="124" fill="#f6efe0"/>', columns(327, 216, ((3, 1), (1, 2)), (BLUE, RED), 21, 32, 32), arrow(228, 274, 254, 274, SOFT, 3, 9), arrow(400, 274, 426, 274, SOFT, 3, 9)]
-P = lambda x, y: (452+x*66, 292-y*66)
-b += [f'<rect x="{P(0, 4)[0]-14}" y="{P(0, 4)[1]-14+14}" width="{4*66+28}" height="{4*66+14}" rx="6" fill="{HILL}"/>', *grid(P, 0, 4, 0, 4, '#9ab278'), poly([P(0, 0), P(3, 1), P(4, 3), P(1, 2)], GRASS, INK, 2)]
-b += [arrow(*P(0, 0), *P(3, 1), BLUE, 4, 11), arrow(*P(0, 0), *P(1, 2), RED, 4, 11), f'<circle cx="{P(0, 0)[0]}" cy="{P(0, 0)[1]}" r="6" fill="{INK}"/>']
-save('2-gate.svg', 760, 350, b, 'On the left a square in a book with a goose on it and two arrows from one corner, in the middle a gate with the numbers 3 and 1 in the first column and 1 and 2 in the second, on the right the leaning field that comes out, on a grid of squares')
-
-# ---- 3: the box around the field
-P = lambda x, y: (56+x*92, 316-y*92)
-b = [f'<rect width="760" height="350" fill="{PAPER}"/>', poly([P(0, 0), P(4, 0), P(4, 3), P(0, 3)], '#fffdf7')]
-for pts, c in (([(3, 0), (4, 0), (4, 1), (3, 1)], '#e9c46a'), ([(0, 2), (1, 2), (1, 3), (0, 3)], '#e9c46a'), ([(0, 0), (3, 0), (3, 1)], '#a9c4e8'), ([(4, 3), (1, 3), (1, 2)], '#a9c4e8'), ([(0, 0), (1, 2), (0, 2)], '#efb3a3'), ([(4, 3), (3, 1), (4, 1)], '#efb3a3')): b.append(poly([P(*p) for p in pts], c))
-b += [poly([P(0, 0), P(3, 1), P(4, 3), P(1, 2)], GRASS, INK, 2.6), *grid(P, 0, 4, 0, 3, '#6b7a55', 1)]
-b += [text(*P(3.5, .43), 1, 22), text(*P(.5, 2.43), 1, 22), text(*P(2.18, .26), '3/2', 18), text(*P(1.82, 2.64), '3/2', 18), text(*P(.27, 1.27), 1, 20), text(*P(3.73, 1.62), 1, 20), goose(P(1.45, 1.5)[0], P(1.45, 1.5)[1]+12, .95), goose(P(2.45, 1.5)[0], P(2.45, 1.5)[1]+12, .95)]
-for i, (c, n, s) in enumerate((('#fffdf7', '', '4 · 3 = 12'), ('#e9c46a', '2 ·', '1 = 2'), ('#a9c4e8', '2 ·', '3/2 = 3'), ('#efb3a3', '2 ·', '1 = 2'))):
-    y = 84+i*46
-    b += [f'<rect x="478" y="{y-20}" width="30" height="28" fill="{c}" stroke="{INK}"/>', text(530, y, ('' if i == 0 else '− ')+(n+' '+s).strip(), 22, INK, 'start')]
-b += [line(478, 246, 710, 246, INK, 2), poly([(480, 288), (506, 280), (512, 262), (486, 270)], GRASS), text(530, 286, '= 5', 26, INK, 'start')]
-save('3-box.svg', 760, 350, b, 'The leaning field inside a box of 4 by 3 squares; around it lie two small squares, two flat triangles and two steep triangles; 12 minus 2 minus 3 minus 2 is 5; two geese stand on the two whole squares in the field')
-
-# ---- 4: the two walks
-b = [f'<rect width="760" height="330" fill="{PAPER}"/>']
-for x0, who, look, first, order, num in ((50, GREGORY, 1, BLUE, ((3, 1), (4, 3), (1, 2)), '5'), (430, QUEENIE, 1, RED, ((1, 2), (4, 3), (3, 1)), '−5')):
-    P = lambda x, y, x0=x0: (x0+x*68, 276-y*68)
-    b += [*grid(P, 0, 4, 0, 3, '#c9c3b0'), poly([P(0, 0), P(3, 1), P(4, 3), P(1, 2)], GRASS, SOFT, 1.4)]
-    cx, cy = P(2, 1.5); walk = [(0, 0), *order]
-    pts = [(cx+(P(*p)[0]-cx)*1.13, cy+(P(*p)[1]-cy)*1.13) for p in walk]
-    pairs = [*zip(pts, pts[1:]+pts[:1], strict=True)]
-    for i, (p, q) in enumerate(pairs):
-        s, t = .04, .95
-        b.append(arrow(p[0]+(q[0]-p[0])*s, p[1]+(q[1]-p[1])*s, p[0]+(q[0]-p[0])*t, p[1]+(q[1]-p[1])*t, first if i == 0 else (RED if first == BLUE else BLUE) if i == 1 else SOFT, 4 if i < 2 else 2.4, 11 if i < 2 else 8))
-    b += [f'<circle cx="{P(0, 0)[0]}" cy="{P(0, 0)[1]}" r="6" fill="{INK}"/>', plate(cx+4, cy, num, 22, 58), person(who, P(1.85, .1)[0] if who == GREGORY else P(.28, 1.3)[0], P(1.85, .02)[1]+6 if who == GREGORY else P(.28, 1.3)[1], .56, look, -40)]
-save('4-walks.svg', 760, 330, b, 'The same field twice: on the left Gregory walks along the wall first and has the field on his left hand, number 5; on the right Queenie walks along the hedge first and has it on her right hand, number minus 5')
-
-# ---- 5: a crate that leans
-def V(ox, oy, k=46):
-    return lambda x, y, z: (ox+k*(x+.45*y), oy-k*(z+.34*y))
+def plus(p, q):
+    return p[0] + q[0], p[1] + q[1]
 
 
-def crate(P, u, v, w, fills):
-    """The three faces of the box with the edges u, v, w that one can see, and the three hidden edges."""
-    add = lambda *ps: tuple(sum(c) for c in zip(*ps, strict=True))
-    O = (0, 0, 0)
-    g = [poly([P(*O), P(*u), P(*add(u, w)), P(*w)], fills[0]), poly([P(*u), P(*add(u, v)), P(*add(u, v, w)), P(*add(u, w))], fills[1]), poly([P(*w), P(*add(u, w)), P(*add(u, v, w)), P(*add(v, w))], fills[2])]
-    return g+[line(*P(*v), *P(*q), INK, 1.2, 'stroke-dasharray="4 4"') for q in (O, add(u, v), add(v, w))]
+def patch(s, at, u, v, o=(0, 0), opacity=.35, sides=True):
+    """The parallelogram with the sides u and v, whose first corner is o."""
+    s.poly([at(*p) for p in (o, plus(o, u), plus(plus(o, u), v), plus(o, v))], GRASS, GRASS, 1.5, opacity)
+    if sides:
+        s.arrow(*at(*o), *at(*plus(o, u)), BLUE, 4, head=14)
+        s.arrow(*at(*o), *at(*plus(o, v)), ORANGE, 4, head=14)
 
 
-b = [f'<rect width="760" height="280" fill="{PAPER}"/>', *crate(V(70, 236, 62), (2, 0, 0), (0, 3, 0), (0, 0, 2), ('#e3c08c', '#c99f66', '#f0d9b0'))]
-P = V(410, 236, 56)
-b += [arrow(316, 150, 392, 150, SOFT, 4, 12), *crate(P, (2, 0, 0), (1, 3, 0), (1, 1, 2), ('#e3c08c', '#c99f66', '#f0d9b0')), arrow(*P(0, 0, 0), *P(2, 0, 0), BLUE, 4, 11), arrow(*P(0, 0, 0), *P(1, 3, 0), RED, 4, 11), arrow(*P(0, 0, 0), *P(1, 1, 2), GREEN, 4, 11)]
-save('5-crate.svg', 760, 280, b, 'A box that stands straight, and the same box pushed over; three arrows from one corner are the edges of the leaning box')
+def two_maps(t, num):
+    s, k = Sheet(700, 345), 62
+    for x0, u, v, title, word, xs, ys in ((50, (1, 0), (0, 1), t['before'], t['one'], (0, 2), (0, 3)), (330, U, V, t['after'], t['many'], (0, 4), (0, 3))):
+        at = s.plane(x0, 282, k, xs, ys, names=(t['east'], t['north']))
+        patch(s, at, u, v)
+        s.text(x0 + xs[1] * k / 2 + 20, 20, title, bold=True)
+        x, y = at((u[0] + v[0]) / 2, (u[1] + v[1]) / 2)
+        s.text(x, y + 6, word, size=17)
+    for x, y, p in ((330 + 3 * k + 10, 282 - k + 20, U), (330 + k - 10, 282 - 2 * k - 8, V)):
+        s.text(x, y, f'({p[0]}, {p[1]})', at='start' if p == U else 'end', bold=True)
+    s.arrow(226, 190, 292, 190, INK, 4, head=15)
+    s.rect(140, 332, 16, 5, BLUE)
+    s.text(162, 340, t['first'], at='start', size=15)
+    s.rect(380, 332, 16, 5, ORANGE)
+    s.text(402, 340, t['second'], at='start', size=15)
+    return s
 
-# ---- the still picture of the play
-P = lambda x, y: (230+x*42, 190-y*42)
-b = [f'<rect width="460" height="330" rx="12" fill="{HILL}"/>', *grid(P, -5, 5, -3, 4, '#a3ba82'), line(*P(-5, 0), *P(5, 0), '#7d9560', 2), line(*P(0, -3), *P(0, 4), '#7d9560', 2), poly([P(0, 0), P(3, 1), P(4, 3), P(1, 2)], GRASS, INK, 2)]
-b += [arrow(*P(0, 0), *P(3, 1), BLUE, 4, 11), arrow(*P(0, 0), *P(1, 2), RED, 4, 11), f'<circle cx="{P(0, 0)[0]}" cy="{P(0, 0)[1]}" r="6" fill="{INK}"/>', plate(60, 40, '?', 22, 58), goose(P(-2.6, -1.8)[0], P(-2.6, -1.8)[1], 1, 1), goose(P(-4, -2.2)[0], P(-4, -2.2)[1], .8, 1)]
-b += [text(P(3.3, .7)[0], P(3.3, .7)[1], '(3, 1)', 15, BLUE), text(P(.4, 2.3)[0], P(.4, 2.3)[1], '(1, 2)', 15, RED)]
-save('play-still.svg', 460, 330, b, 'A field with the sides (3, 1) and (1, 2) on a grid, a brass plate with a question mark, and two geese who wait')
+
+def frames(t, num):
+    s, k = Sheet(700, 300), 38
+    for x0, (u, v), cat in zip((60, 230, 415), FRAME, (1, .62, 0), strict=True):
+        def at(x, y, x0=x0):
+            return x0 + x * k, 235 - y * k
+        for i in range(2):
+            for j in range(int(v[1])):
+                o, step = (i + v[0] / 5 * j * 5 / max(v[1], 1), j), (v[0] / max(v[1], 1), 1)
+                s.poly([at(*p) for p in (o, plus(o, (1, 0)), plus(plus(o, (1, 0)), step), plus(o, step))], GRASS, '#fff', 1.5, .4)
+        if cat:
+            s.add(kit.cat(at(1 + v[0] * .13, 0)[0], 233, cat))
+        s.poly([at(*p) for p in ((0, 0), u, plus(u, v), v)], stroke=kit.WOOD, width=8)
+        for p in ((0, 0), u, plus(u, v), v):
+            s.dot(*at(*p), INK, 4)
+        s.text(at(1 + v[0] / 2 if v[0] < 5 else 3.5, 0)[0], 285, f"{t['area']} {num(det(u, v))}", bold=True)
+        if v[1]:
+            s.text(at(1, 0)[0], 262, '2', size=15)
+            x, y = at(v[0] / 2, v[1] / 2)
+            s.text(x - 14, y, '5', size=15, at='end')
+    s.text(at(1, 0)[0], 262, '2', size=15)
+    s.text(at(4.5, 0)[0], 262, '5', size=15)
+    s.text(at(3.5, 0)[0], 218, t['flat'], size=15)
+    return s
+
+
+def box(t, num):
+    s, k = Sheet(700, 370), 92
+
+    def at(x, y):
+        return 160 + x * k, 316 - y * k
+
+    outside = [([(0, 0), (3, 0), (3, 1)], 1.5, (2.05, .32)), ([(3, 0), (4, 0), (4, 1), (3, 1)], 1, (3.5, .5)), ([(3, 1), (4, 1), (4, 3)], 1, (3.68, 1.6)),
+               ([(1, 3), (4, 3), (1, 2)], 1.5, (1.95, 2.65)), ([(0, 2), (1, 2), (1, 3), (0, 3)], 1, (.5, 2.5)), ([(0, 0), (0, 2), (1, 2)], 1, (.32, 1.4))]
+    for points, size, where in outside:
+        s.poly([at(*p) for p in points], '#d9d3c4', GREY, 1.5, .55)
+        x, y = at(*where)
+        s.text(x, y + 6, num(size))
+    patch(s, at, U, V)
+    s.rect(*at(0, 3), 4 * k, 3 * k, stroke=INK, width=2.5)
+    x, y = at(2, 1.5)
+    s.text(x, y - 4, t['garden'], bold=True)
+    s.text(x, y + 18, '12 − 7 = 5', bold=True)
+    s.text(at(2, 3)[0], 22, t['box'], bold=True)
+    s.text(at(1.5, 0)[0], 342, '3')
+    s.text(at(3.5, 0)[0], 342, '1')
+    s.text(at(4, .5)[0] + 14, at(4, .5)[1] + 5, '1', at='start')
+    s.text(at(4, 2)[0] + 14, at(4, 2)[1] + 5, '2', at='start')
+    x, y = at(*U)
+    s.text(x + 8, y + 20, '(3, 1)', at='start', size=14)
+    x, y = at(*V)
+    s.text(x - 6, y - 8, '(1, 2)', at='end', size=14)
+    return s
+
+
+def meadow(t, num):
+    s, k = Sheet(700, 340), 34
+    for x0, y0, u, v, title in ((40, 230, (1, 0), (0, 1), t['before']), (260, 300, U, V, t['after'])):
+        def at(x, y, x0=x0, y0=y0):
+            return x0 + x * k, y0 - y * k
+        for i in range(3):
+            for j in range(2):
+                patch(s, at, u, v, (i * u[0] + j * v[0], i * u[1] + j * v[1]), .42 if (i + j) % 2 else .2, False)
+        s.arrow(*at(0, 0), *at(*u), BLUE, 3.5)
+        s.arrow(*at(0, 0), *at(*v), ORANGE, 3.5)
+        if x0 > 100:
+            for i in range(3):
+                for j in range(2):
+                    x, y = at((i + .5) * 3 + j + .5, i + .5 + (j + .5) * 2)
+                    s.text(x, y + 5, '5', size=15, bold=True)
+        s.text(x0 + (51 if x0 < 100 else 190), 24, title, bold=True)
+    s.text(91, 262, f"{t['area']} 6", bold=True)
+    s.text(530, 300, f"{t['area']} 6 × 5 = 30", bold=True)
+    s.arrow(170, 196, 240, 196, INK, 4, head=15)
+    return s
+
+
+def turn(s, x, y, r, a, b):
+    """An arc with a head, from the angle a to the angle b in degrees."""
+    from math import cos, radians, sin
+    s.arc(x, y, r, a, b, INK, 2)
+    e, way = radians(b), 1 if b > a else -1
+    px, py = x + r * cos(e), y - r * sin(e)
+    dx, dy = -sin(e) * way, -cos(e) * way
+    s.poly([(px + 9 * dx, py + 9 * dy), (px + 5 * dy, py - 5 * dx), (px - 5 * dy, py + 5 * dx)], INK)
+
+
+def mirror(t, num):
+    from math import atan2, degrees
+    s, k = Sheet(700, 492), 42
+    a, b = degrees(atan2(U[1], U[0])), degrees(atan2(V[1], V[0]))
+    for x0, side, title, word in ((90, 1, t['front'], t['left']), (610, -1, t['back'], t['right'])):
+        def at(x, y, x0=x0, side=side):
+            return x0 + side * x * k, 190 - y * k
+        patch(s, at, U, V)
+        turn(s, x0, 190, 52, *((a, b - 9) if side > 0 else (180 - a, 180 - b + 9)))
+        s.text(x0 + side * 84, 28, title, bold=True)
+        s.text(x0 + side * 84, 218, word, size=15)
+        s.text(x0 + side * 2.6 * k, 190 - 1.55 * k, f"{t['det']} = {num(5 * side)}", size=15, bold=True)
+    s.line(350, 40, 350, 215, GREY, 2, '7 6')
+    k = 19
+    for i, v in enumerate(TURNS):
+        x0, y0 = (36, 200, 385, 530, 632)[i], 350
+        def at(x, y, x0=x0, y0=y0):
+            return x0 + x * k, y0 - y * k
+        if v == (-5, 0):
+            s.line(*at(-5, 0), *at(2, 0), GRASS, 9)
+        patch(s, at, (2, 0), v)
+        s.text(x0 + (19 if i != 2 else -19), 242, f"{t['det']} = {num(det((2, 0), v))}", bold=True, size=15)
+    s.arrow(40, 476, 660, 476, GREY, 2)
+    s.text(240, 466, t['turns'], size=15)
+    return s
+
+
+def squashed(t, num):
+    s = Sheet(700, 340)
+    at = s.plane(60, 285, 62, (0, 2), (0, 2))
+    patch(s, at, (1, 0), (0, 1))
+    s.text(122, 28, t['land'], bold=True)
+    q = s.plane(400, 285, 41, (0, 5), (0, 6))
+    s.line(*q(0, 0), *q(3, 6), GRASS, 13)
+    s.arrow(*q(0, 0), *q(*FLAT[1]), ORANGE, 7, head=18)
+    s.arrow(*q(0, 0), *q(*FLAT[0]), BLUE, 3, head=11)
+    s.text(500, 14, t['line'], bold=True)
+    for p, dx, dy in (((2, 0), -48, -13), ((0, 1), 10, -20)):
+        x, y = at(*p)
+        s.add(f'<circle cx="{x}" cy="{y}" r="7" fill="#fff" stroke="{INK}" stroke-width="3"/>')
+        s.text(x + dx, y + dy, f'({p[0]}, {p[1]})', at='start', size=15)
+    x, y = q(2, 4)
+    s.add(f'<circle cx="{x}" cy="{y}" r="8" fill="#fff" stroke="{INK}" stroke-width="3"/>')
+    s.text(x + 18, y + 14, '(2, 4)', at='start', bold=True)
+    s.arrow(200, 272, x - 14, y + 4, GREY, 2, '6 5')
+    s.arrow(76, 218, x - 14, y - 4, GREY, 2, '6 5')
+    return s
+
+
+def halves(t, num):
+    s, k = Sheet(700, 380), 58
+    at = s.plane(200, 335, k, (0, 5), (0, 5))
+    small, large = area(FIELD)
+    s.poly([at(*p) for p in (FIELD[0], FIELD[1], FIELD[2])], BLUE, None, opacity=.22)
+    s.poly([at(*p) for p in (FIELD[0], FIELD[2], FIELD[3])], ORANGE, None, opacity=.22)
+    s.poly([at(*p) for p in FIELD], stroke=INK, width=2.5)
+    s.line(*at(0, 0), *at(*FIELD[2]), INK, 2.5, '8 6')
+    for p, dx, dy, side in ((FIELD[1], 10, 18, 'start'), (FIELD[2], 10, 0, 'start'), (FIELD[3], -8, -10, 'end')):
+        x, y = at(*p)
+        s.dot(x, y, INK, 5)
+        s.text(x + dx, y + dy, f'({p[0]}, {p[1]})', at=side, size=15, bold=True)
+    s.dot(*at(0, 0), INK, 5)
+    for p, word, size in (((3.35, 1.72), t['lower'], small), ((1.9, 3.35), t['upper'], large)):
+        x, y = at(*p)
+        s.text(x, y, word, size=15)
+        s.text(x, y + 21, num(size), size=17, bold=True)
+    return s
+
+
+def sheds(t, num):
+    s, k = Sheet(700, 290), 60
+    top = 1.5
+    for x0, lean in ((120, (0, 0)), (400, SHED[2])):
+        def at(x, y, z, x0=x0):
+            return x0 + (x + .5 * y) * k, 230 - (z + .42 * y) * k
+        floor = [(0, 0), SHED[0][:2], plus(SHED[0][:2], SHED[1][:2]), SHED[1][:2]]
+        up = [(p[0] + lean[0], p[1] + lean[1]) for p in floor]
+        low, high = [at(*p, 0) for p in floor], [at(*p, top) for p in up]
+        s.poly(low, GRASS, GREY, 1.5, .45)
+        s.line(*low[3], *high[3], GREY, 1.5, '5 5')
+        s.poly([low[0], low[1], high[1], high[0]], BLUE, INK, 2, .16)
+        s.poly([low[1], low[2], high[2], high[1]], BLUE, INK, 2, .3)
+        s.poly(high, ORANGE, INK, 2, .3)
+        s.text((low[0][0] + low[1][0]) / 2, 256, t['floor'], size=15)
+    s.size(104, 230, 104, 230 - top * k)
+    s.text(92, 190, t['height'], at='end', size=15)
+    s.text(240, 282, f"4 × {num(1.5)} = 6", bold=True)
+    s.text(540, 282, f"4 × {num(1.5)} = 6", bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (two_maps, frames, box, meadow, mirror, squashed, halves, sheds, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

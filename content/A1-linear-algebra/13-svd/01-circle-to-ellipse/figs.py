@@ -1,156 +1,274 @@
-"""The pictures of A1 13.1: the egg under the door, the wrong rods, three crosses, the holes, and the shadow of a ring."""
-from math import atan2, cos, degrees, pi, radians, sin
+"""The eight pictures of A1 13.1: discs, a loaf, and the cross that stays a cross."""
+from math import atan2, cos, degrees, hypot, pi, radians, sin, sqrt
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, SOFT, arrow, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import FLAT, S1, S2, SLANT, TABLE, WIDE, A, corner, cross, go, gram
 
-STONE, JOINT, WALL, BRASS, CLOAK, CLAY = '#f4f0e4', '#d9d2bf', '#e3dcc9', '#b98d3c', '#8d8c88', '#e9d3b4'
-GATE = ((3, 4), (0, 5))
-
-
-def go(p, m=GATE):
-    return tuple(a*p[0]+b*p[1] for a, b in m)
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def nail(x, y, r=5):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
-
-
-def lantern(x, y):
-    return f'<path d="M{x-7} {y+6} q7 -12 14 0" fill="none" stroke="{INK}" stroke-width="2"/><rect x="{x-9}" y="{y+6}" width="18" height="22" rx="3" fill="#ffd95e" stroke="{INK}" stroke-width="2"/><path d="M{x-11} {y+6} h22 M{x-11} {y+28} h22" stroke="{INK}" stroke-width="3"/>'
-
-
-def keeper(x, y, s=1.0, look=1, glow=0):
-    """The keeper of the hall: a grey cloak with a hood, and the lantern in one hand."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += f'<circle cx="46" cy="-74" r="{glow}" fill="#ffe9a8" opacity=".35"/><circle cx="46" cy="-74" r="{glow*.55:.0f}" fill="#ffe9a8" opacity=".45"/>' if glow else ''
-    g += '<path d="M-7 -8 V-2 h7 M8 -8 V-2 h7" fill="none" stroke="#4a4a55" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<path d="M-13 -100 C-22 -70 -26 -30 -27 -9 H25 C24 -36 20 -72 13 -100 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/><path d="M3 -98 C5 -64 6 -34 6 -9" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
-    g += f'<circle cx="1" cy="-118" r="15.5" fill="{SKIN}"/><path d="M9 -130 C2 -124 -4 -112 -8 -104 C-14 -108 -14 -128 -4 -133 Z" fill="#f2efe6"/>'
-    g += f'<path d="M13 -132 C2 -146 -24 -140 -23 -112 C-22 -100 -18 -96 -14 -92 L12 -96 C4 -99 -8 -102 -9 -114 C-9 -126 2 -132 13 -132 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/>'
-    g += f'<circle cx="6" cy="-119" r="1.7" fill="{INK}"/><circle cx="12.5" cy="-119" r="1.7" fill="{INK}"/><path d="M5 -110 h7" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    g += f'<path d="M8 -90 L40 -92" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M8 -90 L40 -92" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="-92" r="4.6" fill="{SKIN}"/>'
-    return g+lantern(46, -90)+'</g>'
-
-
-def lastgate(x, y, s=1.0):
-    """The last gate, 330 high at s = 1, with two lines that meet at a square corner, a gap under the door, writing and a black number."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-128 0 V-210 A128 128 0 0 1 128 -210 V0 H104 V-210 A104 104 0 0 0 -104 -210 V0 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>'
-    g += f'<path d="M-104 -10 V-210 A104 104 0 0 1 104 -210 V-10 Z" fill="#cdbb8f" stroke="{INK}" stroke-width="1.6"/><rect x="-104" y="-10" width="208" height="10" fill="{INK}"/>'
-    g += line(-104, -56, 94, -254, INK, 2.2)+line(104, -56, -94, -254, INK, 2.2)
-    g += ''.join(f'<path d="M{116*cos(radians(a)):.1f} {-210-116*sin(radians(a)):.1f} l{7*sin(radians(a)):.1f} {7*cos(radians(a)):.1f}" stroke="{INK}" stroke-width="2.4"/>' for a in range(8, 176, 7))
-    return g+'</g>'
+CRUST, DOUGH = '#8a5a24', '#f0d9ae'
+DOUBLE = ((2, 0), (0, 2))
+TEXT = {
+    'en': dict(
+        disc='The disc', before='In', after='Out', half1='half the length', half2='half the width', turned='turned by', right='right angle', narrow='too narrow',
+        wide='too wide', eigen='eigenvectors: they keep their line', long='long half axis', short='short half axis', names=('wide', 'leaning', 'twice as large', 'flat: (0, 1) goes to 0'), all3='three singular values', two='2 and 0',
+        machine='Machine', table='Squared lengths', eig='Its eigenvalues', sing='Singular values', roots='roots', lines='singular values', ball='ball', ell='ellipsoid',
+        first='first arm', second='second arm', cols='columns with columns', sym='symmetric',
+        shed='In the shed', paper='On paper', r=[('A cross on a disc', 'two arms, right angle'), ('Turn it', 'a little each time'), ('It stays a cross', 'too narrow, right, too wide')],
+        q=[('Table of the machine', 'four numbers'), ('Squared lengths', 'symmetric table'), ('Eigenvalues', '45 and 5, take the roots')], end='Singular values', endline='6.71 and 2.24',
+        titles=['A disc of radius 1, and what four machines make of it: a wide ellipse, a leaning ellipse, a larger disc and a line',
+                'A round loaf with two arrows at a right angle, and the long loaf that comes out, with two arrows of length 5 close together',
+                'Three crosses go in, turned by 0, 45 and 90 degrees. They come out with 36.9, 90 and 143.1 degrees between the arms',
+                'The arms v1 and v2 of a disc go to the long and the short half axis of an ellipse',
+                'An ellipse with its two axes, and two other lines on which the eigenvectors lie',
+                'From the matrix 3 0 / 4 5 to the symmetric matrix 25 20 / 20 25, to 45 and 5, and to 6.71 and 2.24',
+                'A disc becomes a line of length 4, and a ball becomes an ellipsoid with three half axes',
+                'Two roads lead to the singular values: turning a cross, or the symmetric table and its eigenvalues']),
+    'vi': dict(
+        disc='Hình tròn', before='Đi vào', after='Đi ra', half1='nửa chiều dài', half2='nửa chiều rộng', turned='xoay', right='góc vuông', narrow='quá hẹp',
+        wide='quá rộng', eigen='vector riêng: ở nguyên trên đường cũ', long='nửa trục dài', short='nửa trục ngắn', names=('rộng gấp ba', 'ngả sang phải', 'to gấp đôi', 'xẹp: (0; 1) thành 0'), all3='ba giá trị kỳ dị', two='2 và 0',
+        machine='Cỗ máy', table='Bình phương độ dài', eig='Trị riêng', sing='Giá trị kỳ dị', roots='lấy căn', lines='giá trị kỳ dị', ball='quả cầu', ell='elipxoit',
+        first='cánh thứ nhất', second='cánh thứ hai', cols='cột nhân cột', sym='đối xứng',
+        shed='Trong nhà kho', paper='Trên giấy', r=[('Chữ thập trên bìa', 'hai cánh vuông góc'), ('Xoay dần', 'mỗi lần một chút'), ('Vẫn là chữ thập', 'hẹp, vuông, rồi rộng')],
+        q=[('Bảng của cỗ máy', 'bốn con số'), ('Bình phương độ dài', 'bảng đối xứng'), ('Trị riêng', '45 và 5, rồi lấy căn')], end='Giá trị kỳ dị', endline='6,71 và 2,24',
+        titles=['Hình tròn bán kính 1 và bốn hình mà bốn cỗ máy làm ra: elip nằm ngang, elip ngả sang phải, hình tròn lớn hơn và một đoạn thẳng',
+                'Ổ bánh tròn có hai mũi tên vuông góc, và ổ bánh dài chui ra, có hai mũi tên dài 5 nằm sát nhau',
+                'Ba chữ thập đi vào, xoay 0, 45 và 90 độ. Khi đi ra, góc giữa hai cánh là 36,9, 90 và 143,1 độ',
+                'Hai cánh v1 và v2 của hình tròn biến thành nửa trục dài và nửa trục ngắn của elip',
+                'Một elip cùng hai trục của nó, và hai đường thẳng khác chứa các vector riêng',
+                'Từ ma trận 3 0 / 4 5 đến ma trận đối xứng 25 20 / 20 25, đến 45 và 5, rồi đến 6,71 và 2,24',
+                'Hình tròn thành đoạn thẳng dài 4, và quả cầu thành elipxoit có ba nửa trục',
+                'Hai con đường dẫn đến giá trị kỳ dị: xoay chữ thập, hoặc bảng đối xứng và trị riêng của nó']),
+}
+ONE = ((1, 0), (0, 1))
 
 
-CAT = ('<circle cx="0" cy="-.28" r=".3" fill="#6f7d8c"/><path d="M-.29 -.36 L-.27 -.76 L-.05 -.54 Z M.05 -.54 L.27 -.76 L.29 -.36 Z" fill="#6f7d8c"/><path d="M-.36 .62 C-.44 .16 -.2 -.02 0 -.02 C.2 -.02 .44 .16 .36 .62 Z" fill="#6f7d8c"/>'
-       '<circle cx="-.11" cy="-.32" r=".05" fill="#fff"/><circle cx=".11" cy="-.32" r=".05" fill="#fff"/><path d="M-.12 -.17 q.06 .08 .12 0 q.06 .08 .12 0" fill="none" stroke="#fff" stroke-width=".04" stroke-linecap="round"/>')
+def blob(s, m, cx, cy, u, fill=DOUGH, stroke=CRUST, opacity=1):
+    """What the machine m makes of the disc, with its middle at (cx, cy)."""
+    points = [go(m, (cos(i * pi / 90), sin(i * pi / 90))) for i in range(180)]
+    s.poly([(cx + x * u, cy - y * u) for x, y in points], fill, stroke, 2, opacity)
 
 
-def plate(x, y, k, m=((1, 0), (0, 1)), flat=1.0):
-    """The round plate with the painted cat after the gate m; a hand is k wide. flat squeezes the picture for a floor that is seen from the side."""
-    (a, b), (c, d) = m
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k} {k*flat:.2f}) matrix({a} {-c} {-b} {d} 0 0)">'
-    return g+f'<circle r="1" fill="{CLAY}"/><circle r=".86" fill="none" stroke="#fff" stroke-width=".05"/>{CAT}<circle r="1" fill="none" stroke="{INK}" stroke-width="1.8" vector-effect="non-scaling-stroke"/></g>'
+def ray(s, p, cx, cy, u, colour, width=3, dash=''):
+    s.arrow(cx, cy, cx + p[0] * u, cy - p[1] * u, colour, width, dash)
 
 
-def field(x, y, w, h, cx, cy, k):
-    """A piece of the floor with squares of chalk and the nail at (cx, cy)."""
-    g = rect(x, y, w, h, STONE, f'rx="6" stroke="{SOFT}" stroke-width="1.4"')
-    n = int(max(w, h)/k)+2
-    for i in range(-n, n+1):
-        if x < cx+k*i < x+w: g += line(cx+k*i, y, cx+k*i, y+h, '#b9b19c' if i == 0 else JOINT, 1.1)
-        if y < cy-k*i < y+h: g += line(x, cy-k*i, x+w, cy-k*i, '#b9b19c' if i == 0 else JOINT, 1.1)
-    return g
+def square(s, p, q, cx, cy, d=12):
+    """The small square that marks a right angle between the directions p and q."""
+    a, b = ((v[0] / hypot(*v) * d, -v[1] / hypot(*v) * d) for v in (p, q))
+    s.poly([(cx + a[0], cy + a[1]), (cx + a[0] + b[0], cy + a[1] + b[1]), (cx + b[0], cy + b[1])], stroke=INK, width=1.5, closed=False)
 
 
-if __name__ == '__main__':
-    # ---- 1: the gate lays an egg
-    W, H = 760, 430
-    b = [rect(0, 0, W, H, WALL), rect(0, 300, W, 130, STONE), line(0, 300, W, 300, SOFT, 1.6)]
-    b += [line(380+(x-380)*1.0, 300, 380+(x-380)*1.9, H, JOINT, 1.2) for x in range(-40, 801, 60)]+[line(0, y, W, y, JOINT, 1.2) for y in (328, 366)]
-    b += [lastgate(380, 300, .86)]
-    b += [plate(312, 340, 17, flat=.5), nail(312, 340, 3.4)]
-    b += [f'<path d="M300 322 q4 -8 0 -14 M313 320 q4 -8 0 -14 M326 322 q4 -8 0 -14" fill="none" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>']
-    b += [f'<clipPath id="under"><rect x="0" y="300" width="{W}" height="130"/></clipPath><g clip-path="url(#under)">{plate(468, 352, 17, GATE, .62)}</g>', nail(468, 352, 3.4)]
-    b += [cat(250, 372, 1.25, INK, 1), f'<path d="M262 352 q18 -2 28 -8" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>']
-    b += [person('alice', 178, 388, 1.3, 1, 20), person('oliver', 92, 384, 1.3, 1, 6), person('abel', 626, 384, 1.24, -1, 30), keeper(706, 378, 1.15, -1, 60)]
-    save('1-egg.svg', W, H, b, 'The last gate with its two lines. Euclid has pushed a round plate with a painted cat under the left side of the door. From under the right side comes a long slanting plate with a stretched cat. Alice, Oliver, the professor and the keeper look on')
+def plate(s, m, x, y):
+    s.matrix(x - 31, y, m, 28, 24, lambda i, j: (SAND, 1))
 
-    # ---- 2: the wrong rods
-    W, H = 760, 430
-    b = [rect(0, 0, W, H, PAPER), field(10, 40, 280, 350, 150, 215, 18), field(334, 20, 412, 400, 418, 320, 15)]
-    b += [plate(150, 215, 18, GATE).replace(CAT, ''), plate(418, 320, 15, GATE).replace(CAT, '')]
-    for (x, y, k, f) in ((150, 215, 18, lambda p: p), (418, 320, 15, go)):
-        for p, c, w in (((3, 3), BLUE, 6), ((-3, 3), RED, 3.6)):
-            q = f(p)
-            b += [arrow(x, y, x+k*q[0], y-k*q[1], c, w, 15)]
-        b += [nail(x, y)]
-    b += [text(262, 182, '3, 3', 21, BLUE), text(62, 160, '−3, 3', 21, RED), text(660, 98, '21, 15', 21, BLUE), text(506, 100, '3, 15', 21, RED)]
-    b += [arrow(296, 215, 328, 215, INK, 3.4, 13)]
-    save('2-wrong-rods.svg', W, H, b, 'On the left the egg with two rods along its axes, 3, 3 and minus 3, 3, at a right angle. On the right the same egg and what the gate makes of the rods: 21, 15, which is too flat, and 3, 15, which leans to the same side')
 
-    # ---- 3: three crosses
-    W, H = 760, 480
-    b = [rect(0, 0, W, H, PAPER)]
-    for i, (f, lab) in enumerate(((0, '51.3°'), (degrees(atan2(3, 1)), '90°'), (90, '128.7°'))):
-        x0 = 14+250*i
-        b += [field(x0, 14, 232, 150, x0+116, 89, 40), field(x0, 212, 232, 254, x0+116, 339, 17.5)]
-        b += [f'<circle cx="{x0+116}" cy="89" r="40" fill="{CLAY}" opacity=".7" stroke="{INK}" stroke-width="1.4"/>', plate(x0+116, 339, 17.5, GATE).replace(CAT, '')]
-        u, v = (cos(radians(f)), sin(radians(f))), (-sin(radians(f)), cos(radians(f)))
-        for p, c, w in ((u, BLUE, 5.5), (v, RED, 3.4)):
-            q = go(p)
-            b += [line(x0+116, 89, x0+116-40*p[0], 89+40*p[1], c, w*.55, 'opacity=".45"'), arrow(x0+116, 89, x0+116+58*p[0], 89-58*p[1], c, w, 13)]
-            b += [line(x0+116, 339, x0+116-17.5*q[0], 339+17.5*q[1], c, w*.55, 'opacity=".45"'), arrow(x0+116, 339, x0+116+17.5*q[0], 339-17.5*q[1], c, w, 13)]
-        b += [nail(x0+116, 89), nail(x0+116, 339), arrow(x0+116, 170, x0+116, 205, INK, 3, 12)]
-        b += [rect(x0+148, 428, 76, 30, '#fffdf7', f'rx="6" stroke="{INK}" stroke-width="1.4"'), text(x0+186, 450, lab, 20)]
-    save('3-three-crosses.svg', W, H, b, 'Three times a round plate with a cross above, and below it the egg with the cross that comes out. At first the corner between the blue and the red rod is 51.3 degrees, with the cross turned by 71.6 degrees it is 90 degrees and lies along the axes of the egg, and after a quarter turn it is 128.7 degrees')
+def machines(t, num):
+    s, u = Sheet(700, 460), 36
+    for m, x, y in ((ONE, 80, 100), (WIDE, 280, 100), (SLANT, 530, 100), (DOUBLE, 230, 300), (FLAT, 500, 300)):
+        blob(s, m, x, y, u, SAND, INK)
+        for p in ((1, 0), (0, 1)):
+            q = go(m, p)
+            if any(q):
+                ray(s, q, x, y, u, ORANGE if p[0] else BLUE)
+        if m == ONE:
+            s.text(x, 182, t['disc'], bold=True)
+        else:
+            plate(s, m, x, 156 if y == 100 else 382)
+            s.text(x + 44, 184 if y == 100 else 410, t['names'][(WIDE, SLANT, DOUBLE, FLAT).index(m)], at='start', size=15)
+        if m == FLAT:
+            s.dot(x, y, BLUE, 5)
+    for x, y, c, w in ((30, 300, ORANGE, '(1, 0)'), (30, 326, BLUE, '(0, 1)')):
+        s.arrow(x, y, x + 30, y, c, 3)
+        s.text(x + 40, y + 5, w.replace(',', ';') if num(.5) == '0,5' else w, at='start', size=15)
+    return s
 
-    # ---- 4: three pairs of holes
-    W, H = 760, 360
-    b = [rect(0, 0, W, H, STONE)]
-    P = lambda u, v: (400+(u*150+v*62), 316-v*76)
-    b += [line(*P(u, -1), *P(u, 4.2), JOINT, 1.4) for u in range(-5, 6)]+[line(0, 316-76*v, W, 316-76*v, JOINT, 1.4) for v in range(5)]
-    b += [rect(0, 0, W, 34, WALL), rect(330, 0, 420, 24, '#cdbb8f'), rect(330, 24, 420, 10, INK), line(0, 34, 330, 34, SOFT, 2)]
-    b += [f'<ellipse cx="{P(0, 1)[0]+20}" cy="{P(0, 1)[1]+4}" rx="330" ry="140" fill="#ffe9a8" opacity=".5"/>']
-    for v in (.25, 1.35, 2.45):
-        for u in (-.5, .5):
-            x, y = P(u, v)
-            s = 1-.12*v
-            b += [f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{24*s:.1f}" ry="{12*s:.1f}" fill="#3b3a36"/><ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{24*s:.1f}" ry="{12*s:.1f}" fill="none" stroke="{BRASS}" stroke-width="3"/>']
-    x, y = P(-.5, 1.35)
-    b += [line(x, y+3, x+10, y-104, INK, 9), line(x, y+3, x+10, y-104, GOLD, 6), f'<path d="M{x-20:.1f} {y-34:.1f} l-12 -8 M{x+26:.1f} {y-38:.1f} l12 -8 M{x-26:.1f} {y-14:.1f} l-14 0" stroke="{INK}" stroke-width="2" stroke-linecap="round"/>']
-    b += [f'<g transform="translate(72 236) scale(1.7)">{lantern(0, 0)}</g>']
-    b += [f'<g transform="translate({X} {Y}) rotate({r})"><ellipse rx="19" ry="12" fill="none" stroke="#a79f8a" stroke-width="1.4" stroke-dasharray="3 5"/></g>' for X, Y, r in ((180, 160, 20), (610, 300, -10), (640, 90, 0))]
-    b += [f'<path d="M690 236 c-9 14 -11 20 -11 26 a11 11 0 0 0 22 0 c0 -6 -2 -12 -11 -26 Z" fill="#8fc1dc" stroke="{BLUE}" stroke-width="1.6"/>']
-    save('4-holes.svg', W, H, b, 'The floor before the last gate in the light of the lantern. Three pairs of holes with rims of brass lie one behind the other, from the front to the door. In one hole stands a brass rod. A drop of water is falling')
 
-    # ---- 5: the shadow of a ring in the sun
-    W, H = 760, 360
-    b = [rect(0, 0, W, H, '#eef4f7'), f'<path d="M40 330 L170 210 L740 210 L700 330 Z" fill="#fffdf7" stroke="{SOFT}" stroke-width="2"/>']
-    b += [f'<circle cx="86" cy="62" r="32" fill="#ffd95e" stroke="{GOLD}" stroke-width="2"/>']+[line(86+42*cos(a*pi/6), 62+42*sin(a*pi/6), 86+56*cos(a*pi/6), 62+56*sin(a*pi/6), GOLD, 3) for a in range(12)]
-    # the ring is seen at a slant; all rays of the sun go along (.75, .66)
-    cx, cy = 300, 112
-    A, B = (30, -46), (56, 22)
-    ring = lambda t: (cx+A[0]*cos(t)+B[0]*sin(t), cy+A[1]*cos(t)+B[1]*sin(t))
-    far = lambda t: 240+62*cos(t)+10*sin(t)  # how far the ray goes from this point of the ring to the paper
-    shad = lambda t: (ring(t)[0]+.75*far(t), ring(t)[1]+.66*far(t))
-    pt = lambda f: ' '.join(f'{u:.1f},{v:.1f}' for u, v in (f(i*pi/36) for i in range(72)))
-    b += [line(*ring(t), *shad(t), '#e0b84a', 1.6, 'stroke-dasharray="7 7"') for t in (pi/2, 3*pi/2, 0, pi)]
-    b += [f'<polygon points="{pt(shad)}" fill="#ddd8cc" stroke="{INK}" stroke-width="5" opacity=".75"/>', f'<polygon points="{pt(ring)}" fill="#fff" fill-opacity=".45" stroke="{BRASS}" stroke-width="7"/>']
-    for t, c, w in ((.5, BLUE, 4.5), (.5+pi/2, RED, 2.8)):
-        b += [line(*ring(t), *ring(t+pi), c, w), line(*shad(t), *shad(t+pi), c, w, 'opacity=".75"')]
-    b += [f'<path d="M{cx+22} 40 q34 -2 46 26" fill="none" stroke="{INK}" stroke-width="2.4"/>', arrow(cx+66, 62, cx+70, 74, INK, 2.4, 11)]
-    save('5-shadow.svg', W, H, b, 'The sun shines through a ring with two crossed threads that is held at a slant. On the paper below lies its shadow, a long ellipse, and the corner between the shadows of the threads is not square')
+def loaf(t, num):
+    s, u, y = Sheet(700, 455), 26, 200
+    blob(s, ONE, 100, y, u)
+    ray(s, (1, 0), 100, y, u, ORANGE)
+    ray(s, (0, 1), 100, y, u, BLUE)
+    square(s, (1, 0), (0, 1), 100, y, 9)
+    s.text(100, y + 58, t['before'], bold=True)
+    s.arrow(165, y, 235, y, INK, 3)
+    cx = 410
+    blob(s, A, cx, y, u)
+    p, q = go(A, (1, 0)), go(A, (0, 1))
+    ray(s, p, cx, y, u, ORANGE)
+    ray(s, q, cx, y, u, BLUE)
+    s.text(cx + p[0] * u + 10, y - p[1] * u + 4, '5', at='start', size=17, bold=True)
+    s.text(cx + q[0] * u - 12, y - q[1] * u - 4, '5', at='end', size=17, bold=True)
+    s.arc(cx, y, 44, degrees(atan2(p[1], p[0])), 90)
+    s.text(cx + 24, y - 52, num(corner(p, q), 1) + '°', size=14)
+    s.text(cx - 92, y + 70, t['after'], bold=True, at='end')
+    n = hypot(1, 3)                       # the long axis has the direction (1, 3), the short axis (3, -1)
+    lx, ly, sx, sy = u * S1 / n, 3 * u * S1 / n, 3 * u * S2 / n, u * S2 / n
+    ox, oy = 90, 30                       # both measuring lines stand beside the loaf
+    s.size(cx + ox, y + oy, cx + ox + lx, y + oy - ly)
+    s.text(cx + ox + lx / 2 + 14, y + oy - ly / 2 + 10, f"{num(S1, 2)}  {t['half1']}", at='start')
+    dx, dy = -lx - 9, ly + 27
+    s.size(cx + dx, y + dy, cx + dx + sx, y + dy + sy)
+    s.text(cx + dx + sx + 14, y + dy + sy + 5, f"{num(S2, 2)}  {t['half2']}", at='start')
+    return s
 
-    # ---- the play
-    b = [rect(0, 0, 460, 270, PAPER), field(12, 40, 170, 190, 97, 135, 52), field(204, 14, 244, 244, 326, 136, 17)]
-    b += [f'<circle cx="97" cy="135" r="52" fill="{CLAY}" opacity=".7" stroke="{INK}" stroke-width="1.4"/>', plate(326, 136, 17, GATE).replace(CAT, '')]
-    f = radians(22)
-    for p, c, w in (((cos(f), sin(f)), BLUE, 5), ((-sin(f), cos(f)), RED, 3)):
-        q = go(p)
-        b += [arrow(97, 135, 97+52*p[0], 135-52*p[1], c, w, 13), arrow(326, 136, 326+17*q[0], 136-17*q[1], c, w, 13)]
-    b += [nail(97, 135), nail(326, 136), text(400, 240, '37°', 20)]
-    save('play-still.svg', 460, 270, b, 'On the left a round plate with a cross of a blue and a red rod, a little turned. On the right the egg with the two rods that come out, and the corner between them is 37 degrees')
+
+def three(t, num):
+    s, u, r = Sheet(700, 462), 21, 34
+    for k, turn in enumerate((0, 45, 90)):
+        x = 105 + 228 * k
+        c = radians(turn)
+        a, b = (cos(c), sin(c)), (-sin(c), cos(c))
+        s.text(x, 24, f"{t['turned']} {turn}°", bold=True)
+        blob(s, ONE, x, 76, r, SAND, INK)
+        ray(s, a, x, 76, r, ORANGE)
+        ray(s, b, x, 76, r, BLUE)
+        square(s, a, b, x, 76, 8)
+        s.arrow(x, 120, x, 148, INK, 2.5)
+        p, q = cross(A, turn)
+        blob(s, A, x, 285, u, SAND, INK)
+        ray(s, p, x, 285, u, ORANGE)
+        ray(s, q, x, 285, u, BLUE)
+        lo, hi = (degrees(atan2(v[1], v[0])) for v in (p, q))
+        hi += 360 if hi < lo else 0
+        if turn == 45:
+            square(s, p, q, x, 285, 13)
+        else:
+            s.arc(x, 285, 24, lo, hi, width=2)
+        angle = next(v[3] for v in TABLE if v[0] == turn)
+        s.text(x + 60, 330, num(angle, 1) + '°', size=17, bold=True, at='start')
+        s.text(x + 60, 352, (t['narrow'], t['right'], t['wide'])[k], at='start', size=15)
+    for x, c, w in ((190, ORANGE, t['first']), (370, BLUE, t['second'])):
+        s.arrow(x, 444, x + 30, 444, c, 3)
+        s.text(x + 40, 449, w, at='start', size=15)
+    return s
+
+
+def special(t, num):
+    s, u, y = Sheet(700, 400), 26, 200
+    a, b = (sqrt(.5), sqrt(.5)), (-sqrt(.5), sqrt(.5))
+    s.text(130, 24, t['before'], bold=True)
+    blob(s, ONE, 130, y, 62, SAND, INK)
+    ray(s, a, 130, y, 62, ORANGE, 4)
+    ray(s, b, 130, y, 62, BLUE, 4)
+    square(s, a, b, 130, y)
+    s.text(188, y - 46, 'v₁', at='start', size=18, bold=True)
+    s.text(74, y - 48, 'v₂', at='end', size=18, bold=True)
+    s.arrow(210, y + 40, 270, y + 40, INK, 3)
+    cx = 470
+    s.text(cx + 40, 392, t['after'], bold=True, at='start')
+    blob(s, A, cx, y, u, SAND, INK)
+    p, q = go(A, a), go(A, b)
+    ray(s, p, cx, y, u, ORANGE, 4)
+    ray(s, q, cx, y, u, BLUE, 4)
+    square(s, p, q, cx, y)
+    s.text(cx + 92, y - p[1] * u + 34, f"σ₁u₁: {num(S1, 2)}", at='start', size=17, bold=True)
+    s.text(cx + 92, y - p[1] * u + 56, t['half1'], at='start', size=15)
+    s.text(cx + q[0] * u - 12, y - q[1] * u - 8, f"σ₂u₂: {num(S2, 2)}", at='end', size=17, bold=True)
+    s.text(cx + q[0] * u - 12, y - q[1] * u + 14, t['half2'], at='end', size=15)
+    return s
+
+
+def famous(t, num):
+    s, u, cx, y = Sheet(700, 430), 27, 210, 215
+    blob(s, A, cx, y, u, SAND, INK)
+    for (a, b), k in (((1, -2), 7.2), ((0, 1), 7)):
+        n = hypot(a, b) / k
+        s.line(cx - a / n * u, y + b / n * u, cx + a / n * u, y - b / n * u, GREY, 2.5, '8 6')
+    a, b = (sqrt(.5), sqrt(.5)), (-sqrt(.5), sqrt(.5))
+    ray(s, go(A, a), cx, y, u, ORANGE, 4)
+    ray(s, go(A, b), cx, y, u, BLUE, 4)
+    square(s, go(A, a), go(A, b), cx, y)
+    s.text(cx - 100, y - 172, '(1, −2)' if num(.5) == '0.5' else '(1; −2)', at='end', size=15)
+    s.text(cx - 12, y - 176, '(0, 1)' if num(.5) == '0.5' else '(0; 1)', at='end', size=15)
+    for k, (c, w, d) in enumerate(((GREY, t['eigen'], '8 6'), (ORANGE, f"{t['long']}: {num(S1, 2)}", ''), (BLUE, f"{t['short']}: {num(S2, 2)}", ''))):
+        yy = 180 + 36 * k
+        if k == 0:
+            s.line(385, yy, 420, yy, c, 2.5, d)
+        else:
+            s.arrow(385, yy, 420, yy, c, 4)
+        s.text(432, yy + 5, w, at='start', size=15)
+    return s
+
+
+def paper(t, num):
+    s = Sheet(700, 190)
+    s.text(76, 28, t['machine'], bold=True)
+    s.matrix(32, 56, A, 42, 40, lambda i, j: (ORANGE if j == 0 else BLUE, .2))
+    s.arrow(140, 98, 226, 98, INK, 2.5)
+    s.text(183, 84, 'AᵀA', bold=True)
+    s.text(302, 28, t['table'], bold=True)
+    s.matrix(256, 56, gram(A), 44, 40, lambda i, j: (GREY, .3 if i != j else .12))
+    s.text(306, 172, t['sym'], size=15)
+    s.text(163, 172, t['cols'], size=14)
+    s.arrow(368, 98, 416, 98, INK, 2.5)
+    s.text(468, 28, t['eig'], bold=True)
+    s.cell(434, 56, 66, 40, '45', ORANGE, .2)
+    s.cell(434, 101, 66, 40, '5', BLUE, .2)
+    for y in (76, 121):
+        s.arrow(510, y, 580, y, INK, 2.5)
+    s.text(545, 64, '√', size=18, bold=True)
+    s.text(545, 109, '√', size=18, bold=True)
+    s.text(627, 28, t['sing'], bold=True)
+    s.cell(592, 56, 72, 40, num(S1, 2), ORANGE, .45, bold=True)
+    s.cell(592, 101, 72, 40, num(S2, 2), BLUE, .45, bold=True)
+    return s
+
+
+def flat(t, num):
+    s = Sheet(700, 250)
+    s.line(350, 14, 350, 236, PALE, 1.5)
+    blob(s, ONE, 60, 110, 34, SAND, INK)
+    ray(s, (1, 0), 60, 110, 34, ORANGE, 3.5)
+    ray(s, (0, 1), 60, 110, 34, BLUE, 3.5)
+    s.arrow(108, 110, 150, 110, INK, 2.5)
+    s.line(170, 110, 306, 110, INK, 6)
+    s.arrow(238, 110, 306, 110, ORANGE, 4)
+    s.dot(238, 110, BLUE, 5)
+    s.size(170, 136, 306, 136, '4', gap=6)
+    s.text(175, 214, f"{t['lines']}: {t['two']}", size=15)
+
+    def ball(cx, cy, a, b, c, name, turn=0):
+        s.add(f'<g transform="rotate({turn} {cx} {cy})">')
+        s.add(f'<ellipse cx="{cx}" cy="{cy}" rx="{a}" ry="{b}" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')
+        s.add(f'<path d="M{cx - a} {cy}A{a} {c} 0 0 0 {cx + a} {cy}" fill="none" stroke="{INK}" stroke-width="1.3"/>')
+        s.add(f'<path d="M{cx - a} {cy}A{a} {c} 0 0 1 {cx + a} {cy}" fill="none" stroke="{INK}" stroke-width="1.3" stroke-dasharray="5 5"/>')
+        s.arrow(cx, cy, cx + a, cy, ORANGE, 3.5)
+        s.arrow(cx, cy, cx, cy - b, BLUE, 3.5)
+        s.arrow(cx, cy, cx - c * .85, cy + c * .85, GREY, 3.5)
+        s.add('</g>')
+        s.text(cx, 190, name, size=15)
+
+    ball(418, 110, 34, 34, 11, t['ball'])
+    s.arrow(466, 110, 508, 110, INK, 2.5)
+    ball(600, 110, 78, 46, 17, t['ell'], -18)
+    s.text(520, 222, t['all3'], size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 354)
+    w, h = 196, 68
+    for row, (head, steps, colour) in enumerate(((t['shed'], t['r'], ORANGE), (t['paper'], t['q'], BLUE))):
+        y = 34 + row * 212
+        s.text(12, y - 12 if row == 0 else y + h + 24, head, at='start', bold=True)
+        for i, (a, b) in enumerate(steps):
+            x = 12 + i * 240
+            s.rect(x, y, w, h, colour, INK, r=9, opacity=.12)
+            s.text(x + w / 2, y + 29, a, bold=True)
+            s.text(x + w / 2, y + 51, b, size=14)
+            if i < 2:
+                s.arrow(x + w + 4, y + h / 2, x + 236, y + h / 2, INK, 2)
+        x = 12 + 480 + w / 2
+        s.arrow(x, y + h + 4 if row == 0 else y - 4, x, 136 if row == 0 else 212, INK, 2)
+    s.rect(492, 140, w, 68, SAND, INK, r=9)
+    s.text(590, 169, t['end'], bold=True)
+    s.text(590, 191, t['endline'], size=15)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (machines, loaf, three, special, famous, paper, flat, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
