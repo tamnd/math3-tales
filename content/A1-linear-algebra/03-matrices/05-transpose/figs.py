@@ -10,30 +10,30 @@ TEXT = {
     'en': dict(
         goods=['tea', 'sugar', 'candles'], parcels=['small', 'large'], mirror='main diagonal', order='order', things='goods', home='not (5, 2)', ask='parcels?',
         through=['through K', 'through Kᵀ'], order_l='parcels', goods_l='goods', price_g='price of goods', price_p='price of parcels',
-        bill='bill: 68 coins', both=['K', 'Kᵀ'], price='price', large='large', before='before', after='after the turn', places=['village', 'mill', 'harbour'], km='km',
+        bill='bill: 100 coins', cosine='cosine ≈ 0.66', both=['K', 'Kᵀ'], price='price', large='large', before='before', after='after the turn', places=['village', 'mill', 'harbour'], km='km',
         small_a='small parcel', large_a='large parcel',
         road=[('Two books', 'rows become columns'), ('Not a way back', '41 small parcels'), ('Goods and prices', 'one bill, two ways'),
               ('A product', 'the order turns'), ('Symmetric', 'its own mirror image'), ('KᵀK', 'lengths and angles')],
         titles=['A table with the rows tea, sugar and candles, and beside it the turned table in which these rows are columns',
                 'The order 5, 2 becomes the goods 9, 16, 8, and the turned table makes 41, 98 from them and not 5, 2',
-                'Goods run from left to right and prices run from right to left, and both bills are 68',
-                'The number 19 comes from a row of C and a column of K, and after the turn from a row of K turned and a column of C turned',
+                'Goods run from left to right and prices run from right to left, and both bills are 100',
+                'The number 25 comes from a row of C and a column of K, and after the turn from a row of K turned and a column of C turned',
                 'A triangle of roads with 3, 5 and 4 kilometres and the symmetric table of the same numbers',
-                'Two arrows with the lengths root of 5 and root of 29 and an angle of about 48 degrees',
+                'Two arrows with the lengths root of 5 and root of 29 and the cosine 0.66 for the angle between them',
                 'Six steps: two books, not a way back, goods and prices, a product, symmetric, K turned times K']),
     'vi': dict(
         goods=['trà', 'đường', 'nến'], parcels=['nhỏ', 'lớn'], mirror='đường chéo chính', order='đơn hàng', things='món hàng', home='không phải (5, 2)', ask='số gói?',
         through=['qua K', 'qua Kᵀ'], order_l='số gói', goods_l='số món hàng', price_g='giá món hàng', price_p='giá gói',
-        bill='hóa đơn: 68 đồng xu', both=['K', 'Kᵀ'], price='giá tiền', large='gói lớn', before='trước', after='sau khi chuyển vị', places=['làng', 'cối xay', 'bến cảng'], km='km',
+        bill='hóa đơn: 100 đồng xu', cosine='cô-sin ≈ 0,66', both=['K', 'Kᵀ'], price='giá tiền', large='gói lớn', before='trước', after='sau khi chuyển vị', places=['làng', 'cối xay', 'bến cảng'], km='km',
         small_a='gói nhỏ', large_a='gói lớn',
         road=[('Hai cuốn sổ', 'hàng thành cột'), ('Không phải đường về', '41 gói nhỏ'), ('Hàng và giá', 'một hóa đơn, hai cách'),
               ('Chuyển vị một tích', 'thứ tự đảo ngược'), ('Đối xứng', 'giống ảnh trong gương'), ('KᵀK', 'độ dài và góc')],
         titles=['Bảng có các hàng trà, đường, nến, và bên cạnh là bảng chuyển vị, trong đó các hàng này thành cột',
                 'Đơn hàng 5, 2 thành món hàng 9, 16, 8, rồi bảng chuyển vị cho ra 41, 98 chứ không phải 5, 2',
-                'Món hàng đi từ trái sang phải, giá tiền đi từ phải sang trái, hai hóa đơn đều là 68',
-                'Số 19 do một hàng của C nhân một cột của K, sau khi chuyển vị thì do một hàng của K chuyển vị nhân một cột của C chuyển vị',
+                'Món hàng đi từ trái sang phải, giá tiền đi từ phải sang trái, hai hóa đơn đều là 100',
+                'Số 25 do một hàng của C nhân một cột của K, sau khi chuyển vị thì do một hàng của K chuyển vị nhân một cột của C chuyển vị',
                 'Tam giác đường đi dài 3, 5 và 4 ki-lô-mét cùng bảng đối xứng ghi các số ấy',
-                'Hai mũi tên có độ dài căn 5 và căn 29, góc khoảng 48 độ',
+                'Hai mũi tên có độ dài căn 5 và căn 29, cô-sin của góc ở giữa là 0,66',
                 'Sáu bước: hai cuốn sổ, không phải đường về, hàng và giá, chuyển vị một tích, đối xứng, K chuyển vị nhân K']),
 }
 
@@ -126,7 +126,7 @@ def nineteen(t, num):
 
     line(60, (CARD, K, c), ((1, None, BLUE), (None, 1, ORANGE), (1, 1, GREEN)), ('C', 'K', 'CK'), t['before'])
     line(250, (turned(K), turned(CARD), turned(c)), ((1, None, ORANGE), (None, 1, BLUE), (1, 1, GREEN)), ('Kᵀ', 'Cᵀ', '(CK)ᵀ'), t['after'])
-    for i, (colour, word) in enumerate(((BLUE, t['price']), (ORANGE, t['large']), (GREEN, '19'))):
+    for i, (colour, word) in enumerate(((BLUE, t['price']), (ORANGE, t['large']), (GREEN, num(c[1][1])))):
         s.rect(566, 160 + i * 34, 22, 22, colour, colour, 1, r=4, opacity=.38)
         s.text(598, 177 + i * 34, word, at='start', size=17)
     return s
@@ -170,7 +170,7 @@ def arrows(t, num):
     s.arrow(x, y, x + LENGTHS[0] * u * cos(a), y - LENGTHS[0] * u * sin(a), BLUE, 4)
     s.arc(x, y, 48, 0, ANGLE, INK, 2)
     s.dot(x, y, INK, 5)
-    s.text(x + 58, y - 18, '48°', at='start', bold=True)
+    s.text(x + 62, y - 20, t['cosine'], at='start', bold=True)
     s.text(x + LENGTHS[0] * u * cos(a) + 12, y - LENGTHS[0] * u * sin(a) + 4, t['small_a'] + ', √5', BLUE, at='start', bold=True)
     s.text(x + 250, y + 28, t['large_a'] + ', √29', ORANGE, bold=True)
     s.text(560, 40, 'KᵀK', bold=True, size=18)

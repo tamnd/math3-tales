@@ -58,13 +58,13 @@ An hour later there were small parcels on the counter, on the stairs and on the 
 
 ![Figure 2. The order goes through the table, and then through the turned table. It does not come home.](figs/02-en.svg)
 
-What had gone wrong? Look at how the 41 is made: $1\cdot9+2\cdot16+0\cdot8$. That is tea times tea and sugar times sugar. Nobody who wants to open parcels multiplies tins of tea by tins of tea. The transpose does not undo anything. It only lets rows and columns change places. For an inverse we would need a square table in any case, and even then the two are usually different: the shear to the right is undone by a shear to the left, and not by a shear upwards.
+What had gone wrong? Look at how the 41 is made: $1\cdot9+2\cdot16+0\cdot8$. That is tea times tea and sugar times sugar. Nobody who wants to open parcels multiplies tins of tea by tins of tea. The transpose only lets rows and columns change places, and that is usually not the way back. For an inverse we would need a square table in any case. Even then the two are different as a rule: the shear to the right is undone by a shear to the left, and not by a shear upwards. There are exceptions. The quarter turn has the rows $(0,-1)$ and $(1,0)$, and its transpose, with the rows $(0,1)$ and $(-1,0)$, really is the quarter turn back.
 
-## Goods go out, prices come back
+## What the second book is for
 
-So what is the second book good for? The professor's answer was to put something else into it, and he took the price list from the wall. A tin of tea costs 4 coins, a bag of sugar 1 and a candle 2. What does a small parcel cost? One tea, two sugar, no candles, that is $4+2+0=6$. A large one costs $8+3+8=19$. For this we need everything that is in one parcel, and just that is a row in the second book:
+So what is the second book good for? The professor's answer was to put something else into it, and he took the price list from the wall. A tin of tea costs 4 coins, a bag of sugar 3 and a candle 2. What does a small parcel cost? One tea, two sugar, no candles, that is $4+6+0=10$. A large one costs $8+9+8=25$. For this we need everything that is in one parcel, and just that is a row in the second book:
 
-$$\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}\begin{pmatrix}4\\1\\2\end{pmatrix}=\begin{pmatrix}6\\19\end{pmatrix}$$
+$$\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}\begin{pmatrix}4\\3\\2\end{pmatrix}=\begin{pmatrix}10\\25\end{pmatrix}$$
 
 The first book turns numbers of parcels into numbers of goods. The second one turns prices of goods into prices of parcels. The goods go one way and the prices go the other way, and it is the same six numbers that carry both.
 
@@ -72,8 +72,8 @@ Now the bill can be written in two ways.
 
 | Who | What he multiplies | The bill |
 |---|---|---:|
-| The clerk of the shelves | Goods and prices of goods: $9\cdot4+16\cdot1+8\cdot2$ | 68 |
-| The clerk of the parcels | Parcels and prices of parcels: $5\cdot6+2\cdot19$ | 68 |
+| The clerk of the shelves | Goods and prices of goods: $9\cdot4+16\cdot3+8\cdot2$ | 100 |
+| The clerk of the parcels | Parcels and prices of parcels: $5\cdot10+2\cdot25$ | 100 |
 
 ![Figure 3. Above, the order becomes goods. Below, the prices of the goods become prices of the parcels. Both ways give one bill.](figs/03-en.svg)
 
@@ -81,7 +81,7 @@ It has to be so. Both clerks add up the same coins. One goes along the shelves, 
 
 Such a bill is a **dot product**, as in Chapter 1: multiply the numbers that belong together and add. With the transpose it can be written as a product of matrices. A list of numbers is a table with one column, its transpose is one row, and a row times a column is one number:
 
-$$\begin{pmatrix}4&1&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+1\cdot16+2\cdot8=68$$
+$$\begin{pmatrix}4&3&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+3\cdot16+2\cdot8=100$$
 
 Mind the order. A column times a row, the other way round, is not a number but a table with nine entries.
 
@@ -89,21 +89,21 @@ Mind the order. A column times a row, the other way round, is not a number but a
 
 The parcels must be weighed too. On a card at the scales there is a second machine: from goods it makes weight and price. If $K$ goes first and the card $C$ second, then $CK$ makes weight and price from parcels at once:
 
-$$CK=\begin{pmatrix}1&2&1\\4&1&2\end{pmatrix}\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}=\begin{pmatrix}5&12\\6&19\end{pmatrix}$$
+$$CK=\begin{pmatrix}1&2&1\\4&3&2\end{pmatrix}\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}=\begin{pmatrix}5&12\\10&25\end{pmatrix}$$
 
 The clerk of the parcels wants this in his own way, on its side. May he turn each of the two tables and multiply? If he leaves them in their order, he gets a table with three rows and three columns, and there are no three parcels. The right way is
 
 $$(CK)^{\mathsf T}=K^{\mathsf T}C^{\mathsf T}$$
 
-and the reason is in each single number. The 19 comes from the row "price" of $C$ and the column "large" of $K$. In a product the rows come from the left table and the columns from the right one. After the turn "large" is a row and "price" is a column. So the table with "large" must stand on the left now, and that is $K^{\mathsf T}$.
+and the reason is in each single number. The 25 comes from the row "price" of $C$ and the column "large" of $K$. In a product the rows come from the left table and the columns from the right one. After the turn "large" is a row and "price" is a column. So the table with "large" must stand on the left now, and that is $K^{\mathsf T}$.
 
-![Figure 4. The number 19 before and after the turn. What was a row is a column, so the two tables change places.](figs/04-en.svg)
+![Figure 4. The number 25 before and after the turn. What was a row is a column, so the two tables change places.](figs/04-en.svg)
 
-Oliver, who was still sitting among his parcels, now saw why the two bills must agree without counting any coins. The goods are $K\mathbf x$, where $\mathbf x$ is the order, and the prices are $\mathbf p$. One bill is $(K\mathbf x)^{\mathsf T}\mathbf p$. Turn the product inside, and it reads $\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p$, and that is the other bill. This time he was right, and he said so to each clerk separately.
+Oliver, who was still sitting among his parcels, now saw why the two bills must agree without counting any coins. The goods are $K\mathbf x$, where $\mathbf x$ is the order, and the prices are $\mathbf p$. The first clerk multiplies goods by prices. As a row times a column this is $(K\mathbf x)^{\mathsf T}\mathbf p$. Now use the rule for the product $K\mathbf x$. Its transpose is $\mathbf x^{\mathsf T}K^{\mathsf T}$, so the same bill is $\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p$. In a product of three we may begin with the last two. $K^{\mathsf T}\mathbf p$ is the list of the parcel prices, 10 and 25, and $\mathbf x^{\mathsf T}$ is the row with 5 and 2. Their product is the bill of the second clerk. This time Oliver was right, and he said so to each clerk separately.
 
 ## Tables that are their own mirror image
 
-Edmund has three shops, and the clerks keep a table of the roads between them, in kilometres.
+Besides the shop in the village Edmund has a stall at the mill and another one at the harbour. The clerks keep a table of the roads between these places, in kilometres.
 
 | From, to | Village | Mill | Harbour |
 |---|---:|---:|---:|
@@ -123,25 +123,25 @@ But one product is always symmetric, whatever table you begin with: the mirror i
 
 $$K^{\mathsf T}K=\begin{pmatrix}5&8\\8&29\end{pmatrix}$$
 
-Each number here is the dot product of two parcels. If we think of a parcel as an arrow, with as many steps in the direction "tea" as it has tins, then 5 and 29 are the squares of the lengths, and the 8 tells us the angle. In Chapter 1 the cosine of an angle was the dot product divided by the two lengths. Here that is $\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66$, and the angle is about $48^\circ$. If two parcels had no goods in common, there would be 0 instead of the 8, and the arrows would stand at a right angle. So this small table keeps all lengths and angles, and we shall need it in Chapter 11, when we look for the best answer to a question that has none.
+Each number here is the dot product of two parcels. The small one with itself gives $1\cdot1+2\cdot2+0\cdot0=5$, and the small one with the large one gives $1\cdot2+2\cdot3+0\cdot4=8$. Think of a parcel as an arrow in a room. Each tin of tea is a step to the right, each bag of sugar a step forwards, and each candle a step upwards. Then 5 and 29 are the squares of the two lengths, and the 8 tells us about the angle. In Chapter 1 the cosine of an angle was the dot product divided by the two lengths. Here that is $\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66$. The cosine is 1 for two arrows in the same direction and 0 for a right angle, so our two parcels lie somewhere between. If they had no goods in common, there would be 0 instead of the 8, and the arrows would stand at a right angle. So this small table keeps all lengths and angles, and we shall need it in Chapter 11, when we look for the best answer to a question that has none.
 
-![Figure 6. The two parcels as arrows, drawn in the sheet of paper in which they both lie. The table of their dot products gives the lengths and the angle.](figs/06-en.svg)
+![Figure 6. The two parcels as arrows. The 5 and the 29 in the table give their lengths, and with the 8 we get the cosine of the angle between them.](figs/06-en.svg)
 
 ## The road so far
 
 ![Figure 7. From two books to the table that is its own mirror image.](figs/07-en.svg)
 
-Neither book was wrong, and the shop needs both: one for the goods that go out, and one for the prices that come back. The same thing happens in much larger shops. When a computer program learns, numbers run forwards through its matrices, and the corrections run backwards through their transposes.
+Neither book was wrong, and the shop needs both: one for the goods that go out, and one for the prices that come back. The same thing happens in much larger shops. When a computer program learns, numbers run forwards through its matrices and an answer comes out. If the answer is wrong, the program must find out how much each number on the way had to do with the mistake. For this it goes back and multiplies by the transposes, as the second clerk does with the prices.
 
 ::: {.verse}
-**Sixty-Eight Coins**
+**One Hundred Coins**
 
 | Down the road went the sugar, the candles, the tea,
 | In seven brown parcels, as neat as could be.
 | Up the road came the money, in one heavy sack,
 | For the parcels go out and the prices come back.
 | One clerk did the sum from the shelf to the door,
-| The other went backwards from door to the store,
+| The other by parcels, laid out on the floor,
 | And each of them found, to his deepest regret,
 | That the other was right, and he hasn't smiled yet.
 :::

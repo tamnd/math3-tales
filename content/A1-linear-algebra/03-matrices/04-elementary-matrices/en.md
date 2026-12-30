@@ -9,7 +9,7 @@ They had expected a man with a large chest and an apron. Edmund came with a ciga
 
 "I shall have to take it apart," he said, "and put it together again."
 
-Oliver knew about that. He had once taken a clock apart, and he still had the piece that was left over. Is it possible to take any machine to pieces with three small tools, down to nothing, and to build it again with no screw left over?
+Oliver knew about that. He had once taken a clock apart, and he still had the piece that was left over. Is it possible to take any machine to pieces with three small tools, until only the machine that does nothing is left, and to build it again with no screw left over?
 
 ## Three tools
 
@@ -39,22 +39,22 @@ The row $(-1,1)$ of the tool is a recipe: take $-1$ times the first row of the m
 **The Cigar Box**
 
 | The first of my tools lets two rows change their places.
-| They never object, and they do not pull faces.
+| Just use it once more, and it leaves you no traces.
 | The second one stretches a row, or it squeezes.
 | It turns to whatever small number one pleases,
 | But never to zero, for zero's a hole,
 | And no one can bring back a row that it stole.
 | The third one takes this row, say three times or four,
-| And adds it to that one. There aren't any more.
+| And adds it to that one. The box holds no more.
 :::
 
-## Oliver finds a zero, and then the wrong side
+## A zero, and then the wrong side
 
 The second tool has a dial for the number $c$, and between 1 and $-1$ there is a pin, so that the dial cannot stand on 0. Oliver thought that this was a fault, and he had a file with him. When the pin was gone he set 0 and tried it on the first row of an old machine that nobody needed. The row became $(0,0)$. He turned the dial to 2, to 5, to 1000. The row stayed $(0,0)$.
 
 The pin was no fault. Two times nothing is nothing, and so is a thousand times nothing. All three tools have a way back, and that is the reason why they are in the box. With $c=0$ the second tool becomes the press of the last tale, and a press has no lever.
 
-Then he was allowed to hand Edmund the third tool, and he put it on the machine from the right side instead of the left. Something happened, but not to the rows:
+Alice was allowed to hand Edmund the third tool, and she put it on the machine from the right side instead of the left. Something happened, but not to the rows:
 
 $$\begin{pmatrix}2&1\\2&2\end{pmatrix}\begin{pmatrix}1&0\\-1&1\end{pmatrix}=\begin{pmatrix}1&1\\0&2\end{pmatrix}$$
 
@@ -85,7 +85,7 @@ $$A^{-1}=E_3E_2E_1=\begin{pmatrix}1&-\frac12\\-1&1\end{pmatrix}$$
 
 This also tells us why the double table $[A\mid I]$ works, which we used for the inverse. On the left half the tools turn $A$ into $I$. On the right half the same tools work on $I$, and what they leave there is $E_3E_2E_1I$, which is $E_3E_2E_1$. The right half has only kept a list of the tools.
 
-(If there is a 0 in the corner, as in $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, nothing can be taken away with it. Then the first tool is needed: change the rows first. This is not needed every time, and here it was not.)
+(If there is a 0 in the corner, as in $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, nothing can be taken away with it. Then the quickest way is to use the first tool and let the two rows change places. Here it was not needed.)
 
 ## And together again
 
@@ -97,7 +97,9 @@ On squared paper you can watch these three at work, from right to left. The hous
 
 ![Figure 5. A stretch, a shear to the right, a shear upwards. The last house is the work of the whole machine.](figs/05-en.svg)
 
-There was no screw left over. Alice took the same machine apart in another order and needed three tools too, but they were different ones. So the pieces are not fixed, as the pieces of a clock are. What is fixed is that it can be done.
+There was no screw left over, for the last one held the lever. Oliver pulled it, very gently, and a large house went in and a small one came out.
+
+Alice took the same machine apart on paper, in another order. She began with half of row 1, which gave $\begin{pmatrix}1&\frac12\\2&2\end{pmatrix}$. Then she took 2 times row 1 away from row 2, and at the end half of row 2 away from row 1. That was the identity again, after three tools, but not the same three. So a machine can have more than one set of pieces.
 
 ## Which machines can be built like this?
 
@@ -105,7 +107,9 @@ Precisely those that have a way back, and both halves of this sentence have a re
 
 If a machine is a product of tools, each tool can be undone, and so can the product, the last one first.
 
-Now take a square machine that has a way back, and start to take it apart. What could stop us? In Chapter 2 we worked on the rows until each row either began with a 1, further to the right than the 1 above it, or had only zeros. If a square table has no row of zeros at the end, the 1s fill the main diagonal, and we have reached $I$. So the only other end is a row of zeros. A machine with a zero row gives out 0 in that place, whatever goes in, and so it never reaches all places. It cannot have a way back. But our tools have destroyed nothing. So the fault was in the machine from the beginning, and it had no way back at all. This is just what happens to the press in good clothes from the last tale:
+Now take a square machine that has a way back, and start to take it apart. What could stop us? In Chapter 2 we worked on the rows until each row either began with a 1 or had only zeros, and the 1s went down like a staircase, each one further to the right than the 1 above it. If a square table has no row of zeros at the end, there is a 1 for each row and for each column, and the 1s must stand on the main diagonal. Below them are only zeros. The numbers above them can be cleared with the third tool, as Edmund cleared the 1 beside the corner. Then we have reached $I$.
+
+The only other end is a row of zeros. A machine with such a row gives out 0 in that place, whatever goes in. So there are arrows that it can never give out, for example each arrow with a 1 in that place. But a machine with a way back can give out every arrow $\mathbf b$: put in $A^{-1}\mathbf b$, and $A$ makes $\mathbf b$ of it, because $AA^{-1}=I$. So a machine with a row of zeros has no way back. Our tools cannot be the reason, because each of them can be undone. The fault was in the machine from the beginning. This is just what happens to the press in good clothes from the last tale:
 
 $$\begin{pmatrix}1&0\\-2&1\end{pmatrix}\begin{pmatrix}1&2\\2&4\end{pmatrix}=\begin{pmatrix}1&2\\0&0\end{pmatrix}$$
 
@@ -113,7 +117,7 @@ Edmund looked at the lower row, shut the box, and said that there would be no ch
 
 ![Figure 6. On the left a machine that comes apart to the identity. On the right a press, which ends with a row of zeros.](figs/06-en.svg)
 
-For larger machines the box is the same. A tool with three rows is the $3\times3$ identity with one small change. There are more steps, but there is no fourth tool.
+For larger machines the box is the same. A tool with three rows is the $3\times3$ identity with one small change. There are more steps, but the tools are of the same three kinds.
 
 ![Figure 7. The three tools for machines with three rows. Only the coloured numbers differ from the identity.](figs/07-en.svg)
 
@@ -169,16 +173,16 @@ Here $E_1$ is the first tool that was used, $E_2$ the second one, and $E_k$ the 
 
 ## Think about it
 
-1. Take the machine $\begin{pmatrix}0&2\\1&3\end{pmatrix}$ apart. Which tool must be the first?
+1. Take the machine $\begin{pmatrix}0&2\\1&3\end{pmatrix}$ apart. Which tool do you take first?
 2. What do you get if you use $\begin{pmatrix}1&0\\3&1\end{pmatrix}$ and then $\begin{pmatrix}1&0\\2&1\end{pmatrix}$? Guess first and then multiply.
 3. Oliver says: "Two rows can change places without the first tool. The other two tools are enough." Try it with the rows $u$ and $v$: add row 2 to row 1, then take row 1 away from row 2, then add row 2 to row 1. What is still missing?
 
 ::: {.answers}
-**Answers.** 1. The corner is 0, so the rows must change places first. That gives $\begin{pmatrix}1&3\\0&2\end{pmatrix}$. Then take half of row 2, and then subtract 3 times row 2 from row 1. 2. Both add multiples of row 1 to row 2, first 3 and then 2. Together that is 5: $\begin{pmatrix}1&0\\5&1\end{pmatrix}$. 3. The rows go from $u$, $v$ to $u+v$, $v$, then to $u+v$, $-u$, and then to $v$, $-u$. They have changed places, but one of them has the wrong sign. Multiply row 2 by $-1$ with the second tool, and it is done. Oliver is right, but the first tool is quicker.
+**Answers.** 1. The corner is 0, so the quickest way is to let the rows change places first. That gives $\begin{pmatrix}1&3\\0&2\end{pmatrix}$. Then take half of row 2, and then subtract 3 times row 2 from row 1. 2. Both add multiples of row 1 to row 2, first 3 and then 2. Together that is 5: $\begin{pmatrix}1&0\\5&1\end{pmatrix}$. 3. The rows go from $u$, $v$ to $u+v$, $v$, then to $u+v$, $-u$, and then to $v$, $-u$. They have changed places, but one of them has the wrong sign. Multiply row 2 by $-1$ with the second tool, and it is done. Oliver is right, but the first tool is quicker.
 :::
 
 ## History notes
 
-**A turn made of three shears.** How does a computer turn a picture? One way uses only the third tool. A shear is easy for a picture made of small dots, because each row of dots is only pushed to the side. Three shears, sideways, up and down, and sideways again, can turn a picture. Alan Paeth wrote about this in the book *Graphics Gems* of 1990. If the dots were infinitely small, the turn would be perfect. Real dots have a size, so the edges become a little jagged. A turn does not look like three pushes, but it can be taken apart into them.
+**A turn made of three shears.** How does a computer turn a picture? One way uses only the third tool. A shear is easy for a picture made of small dots, because each row of dots is only pushed to the side. Three shears, sideways, up and down, and sideways again, can turn a picture. Alan Paeth wrote about this in the book *Graphics Gems* of 1990. If the dots were infinitely small, the turn would be perfect. Real dots have a size, so the edges become a little jagged.
 
 *Source: "Rotation by Sampling and Shear", course notes on image processing, which refer to A. W. Paeth, "A Fast Algorithm for General Raster Rotation", Graphics Gems, 1990.*

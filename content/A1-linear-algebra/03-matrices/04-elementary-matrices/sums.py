@@ -43,6 +43,7 @@ if __name__ == '__main__':
     assert product(((1, 0), (-2, 1)), SLY) == ((1, 2), (0, 0))
     assert product(SWAP, ((0, 1), (1, 1))) == ((1, 1), (0, 1))
     # Alice takes the same machine apart in another way
+    assert product(THIRD, A) == ((1, F(1, 2)), (2, 2))
     assert product(((1, F(-1, 2)), (0, 1)), ((1, 0), (-2, 1)), THIRD, A) == I
     # the area of the window: a flip changes the sign, a stretch by c multiplies by c, adding a row changes nothing
     assert (area(SWAP), area(WIDE), area(LEAN), area(LIFT), area(A)) == (-1, 2, 1, 1, 2)

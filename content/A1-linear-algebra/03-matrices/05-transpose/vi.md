@@ -57,13 +57,13 @@ Một tiếng sau, gói nhỏ chất đầy quầy, đầy cầu thang, và ch�
 
 ![Hình 2. Đơn hàng đi qua bảng, rồi đi qua bảng chuyển vị, mà không về được chỗ cũ.](figs/02-vi.svg)
 
-Sai ở đâu? Hãy xem số 41 từ đâu ra: $1\cdot9+2\cdot16+0\cdot8$. Nghĩa là lấy trà nhân với trà, đường nhân với đường. Muốn mở gói ra thì có ai đem hộp trà nhân với hộp trà bao giờ. Chuyển vị không xóa được việc gì cả, chỉ cho hàng và cột đổi chỗ. Muốn có nghịch đảo thì trước hết bảng phải vuông, mà ngay cả khi bảng vuông, chuyển vị và nghịch đảo thường vẫn khác nhau: phép trượt sang phải được xóa bằng phép trượt sang trái, chứ không phải phép trượt lên trên.
+Sai ở đâu? Hãy xem số 41 từ đâu ra: $1\cdot9+2\cdot16+0\cdot8$. Nghĩa là lấy trà nhân với trà, đường nhân với đường. Muốn mở gói ra thì có ai đem hộp trà nhân với hộp trà bao giờ. Chuyển vị chỉ cho hàng và cột đổi chỗ, và thường thì đó không phải đường về. Muốn có nghịch đảo thì trước hết bảng phải vuông. Mà ngay cả khi bảng vuông, chuyển vị và nghịch đảo thường vẫn khác nhau: muốn xóa phép trượt sang phải thì phải trượt sang trái, chứ không phải trượt lên trên. Cũng có ngoại lệ. Phép quay một phần tư vòng có hai hàng $(0,-1)$ và $(1,0)$. Chuyển vị có hai hàng $(0,1)$ và $(-1,0)$, và đó đúng là phép quay ngược lại một phần tư vòng.
 
-## Hàng đi ra, giá đi về
+## Cuốn sổ thứ hai dùng để làm gì
 
-Vậy cuốn sổ thứ hai dùng để làm gì? Giáo sư Abel trả lời bằng cách đưa vào đó một thứ khác. Ông gỡ bảng giá trên tường xuống. Một hộp trà giá 4 đồng xu, một túi đường 1 đồng, một cây nến 2 đồng. Gói nhỏ giá bao nhiêu? Một trà, hai đường, không có nến, tức là $4+2+0=6$. Gói lớn giá $8+3+8=19$. Muốn tính như vậy, ta phải biết mọi thứ nằm trong cùng một gói, và đó chính là một hàng trong cuốn sổ thứ hai:
+Giáo sư Abel bảo hãy đưa vào cuốn sổ thứ hai một thứ khác. Ông gỡ bảng giá trên tường xuống. Một hộp trà giá 4 đồng xu, một túi đường 3 đồng, một cây nến 2 đồng. Gói nhỏ giá bao nhiêu? Một trà, hai đường, không có nến, tức là $4+6+0=10$. Gói lớn giá $8+9+8=25$. Muốn tính như vậy, ta phải biết mọi thứ nằm trong cùng một gói, và đó chính là một hàng trong cuốn sổ thứ hai:
 
-$$\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}\begin{pmatrix}4\\1\\2\end{pmatrix}=\begin{pmatrix}6\\19\end{pmatrix}$$
+$$\begin{pmatrix}1&2&0\\2&3&4\end{pmatrix}\begin{pmatrix}4\\3\\2\end{pmatrix}=\begin{pmatrix}10\\25\end{pmatrix}$$
 
 Cuốn thứ nhất đổi số gói thành số món hàng. Cuốn thứ hai đổi giá món hàng thành giá gói. Món hàng đi một chiều, giá tiền đi chiều ngược lại, và cả hai chiều đều dùng chung sáu con số ấy.
 
@@ -71,8 +71,8 @@ Bây giờ hóa đơn có hai cách tính.
 
 | Ai tính | Nhân những gì | Hóa đơn |
 |---|---|---:|
-| Ông coi kệ | Số món hàng với giá món hàng: $9\cdot4+16\cdot1+8\cdot2$ | 68 |
-| Ông coi gói | Số gói với giá gói: $5\cdot6+2\cdot19$ | 68 |
+| Ông coi kệ | Số món hàng với giá món hàng: $9\cdot4+16\cdot3+8\cdot2$ | 100 |
+| Ông coi gói | Số gói với giá gói: $5\cdot10+2\cdot25$ | 100 |
 
 ![Hình 3. Phía trên, đơn hàng đổi thành số món hàng. Phía dưới, giá món hàng đổi thành giá gói. Hai đường cho cùng một hóa đơn.](figs/03-vi.svg)
 
@@ -80,7 +80,7 @@ Không thể khác được. Hai ông cộng cùng một đống tiền. Một �
 
 Một hóa đơn như thế là một **tích vô hướng**, như ở Chương 1: nhân những số đi với nhau rồi cộng lại. Nhờ chuyển vị, ta viết được tích ấy thành phép nhân ma trận. Một danh sách số là bảng có một cột, chuyển vị thì thành một hàng, và một hàng nhân một cột thì ra một số:
 
-$$\begin{pmatrix}4&1&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+1\cdot16+2\cdot8=68$$
+$$\begin{pmatrix}4&3&2\end{pmatrix}\begin{pmatrix}9\\16\\8\end{pmatrix}=4\cdot9+3\cdot16+2\cdot8=100$$
 
 Nhớ giữ đúng thứ tự. Nếu lấy cột nhân hàng thì ra cả một bảng chín số, chứ không phải một số.
 
@@ -88,21 +88,21 @@ Nhớ giữ đúng thứ tự. Nếu lấy cột nhân hàng thì ra cả một 
 
 Các gói hàng còn phải đem cân. Trên tấm thẻ cạnh cái cân có cỗ máy thứ hai, đổi số món hàng thành khối lượng và giá tiền. Nếu $K$ làm trước và tấm thẻ $C$ làm sau thì $CK$ cho ngay khối lượng và giá của từng loại gói:
 
-$$CK=\begin{pmatrix}1&2&1\\4&1&2\end{pmatrix}\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}=\begin{pmatrix}5&12\\6&19\end{pmatrix}$$
+$$CK=\begin{pmatrix}1&2&1\\4&3&2\end{pmatrix}\begin{pmatrix}1&2\\2&3\\0&4\end{pmatrix}=\begin{pmatrix}5&12\\10&25\end{pmatrix}$$
 
 Ông coi gói muốn có bảng này theo kiểu của mình, tức là bảng chuyển vị. Chuyển vị từng bảng rồi nhân với nhau có được không? Nếu giữ nguyên thứ tự, ông sẽ được một bảng ba hàng ba cột, trong khi chỉ có hai loại gói. Cách đúng là
 
 $$(CK)^{\mathsf T}=K^{\mathsf T}C^{\mathsf T}$$
 
-và lý do nằm ngay trong từng con số. Số 19 là do hàng "giá tiền" của $C$ nhân với cột "gói lớn" của $K$. Trong phép nhân, hàng lấy từ bảng bên trái, cột lấy từ bảng bên phải. Sau khi chuyển vị, "gói lớn" thành hàng còn "giá tiền" thành cột. Vậy bây giờ bảng có "gói lớn" phải đứng bên trái, mà đó là $K^{\mathsf T}$.
+và lý do nằm ngay trong từng con số. Số 25 là do hàng "giá tiền" của $C$ nhân với cột "gói lớn" của $K$. Trong phép nhân, hàng lấy từ bảng bên trái, cột lấy từ bảng bên phải. Sau khi chuyển vị, "gói lớn" thành hàng còn "giá tiền" thành cột. Vậy bây giờ bảng có "gói lớn" phải đứng bên trái, mà đó là $K^{\mathsf T}$.
 
-![Hình 4. Số 19 trước và sau khi chuyển vị. Hàng đã thành cột, nên hai bảng đổi chỗ cho nhau.](figs/04-vi.svg)
+![Hình 4. Số 25 trước và sau khi chuyển vị. Hàng đã thành cột, nên hai bảng đổi chỗ cho nhau.](figs/04-vi.svg)
 
-Oliver vẫn ngồi giữa đống gói hàng. Đến đây cậu chợt hiểu vì sao hai hóa đơn phải bằng nhau mà không cần đếm đồng xu nào. Số món hàng là $K\mathbf x$, trong đó $\mathbf x$ là đơn hàng, còn giá là $\mathbf p$. Hóa đơn thứ nhất là $(K\mathbf x)^{\mathsf T}\mathbf p$. Chuyển vị tích trong ngoặc thì được $\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p$, và đó là hóa đơn thứ hai. Lần này cậu đúng, và cậu đi báo cho từng ông thư ký một.
+Oliver vẫn ngồi giữa đống gói hàng. Đến đây cậu chợt hiểu vì sao hai hóa đơn phải bằng nhau mà không cần đếm đồng xu nào. Số món hàng là $K\mathbf x$, trong đó $\mathbf x$ là đơn hàng, còn giá là $\mathbf p$. Ông thứ nhất nhân số món hàng với giá. Viết thành một hàng nhân một cột, đó là $(K\mathbf x)^{\mathsf T}\mathbf p$. Bây giờ áp dụng quy tắc cho tích $K\mathbf x$. Chuyển vị của tích này là $\mathbf x^{\mathsf T}K^{\mathsf T}$, vậy cũng hóa đơn ấy là $\mathbf x^{\mathsf T}K^{\mathsf T}\mathbf p$. Trong tích ba thừa số, ta được phép nhân hai thừa số cuối trước. $K^{\mathsf T}\mathbf p$ là danh sách giá gói, 10 và 25, còn $\mathbf x^{\mathsf T}$ là hàng ghi 5 và 2. Nhân lại thì được hóa đơn của ông thứ hai. Lần này Oliver đúng, và cậu đi báo cho từng ông thư ký một.
 
 ## Những bảng giống hệt ảnh trong gương
 
-Ông Edmund có ba cửa hàng. Hai ông thư ký giữ một bảng ghi đường đi giữa ba nơi, tính bằng ki-lô-mét.
+Ngoài cửa hàng trong làng, ông Edmund còn một quầy ở cối xay và một quầy ở bến cảng. Hai ông thư ký giữ một bảng ghi đường đi giữa ba nơi ấy, tính bằng ki-lô-mét.
 
 | Từ, đến | Làng | Cối xay | Bến cảng |
 |---|---:|---:|---:|
@@ -122,18 +122,18 @@ Nhưng có một tích lúc nào cũng đối xứng, dù bắt đầu từ bả
 
 $$K^{\mathsf T}K=\begin{pmatrix}5&8\\8&29\end{pmatrix}$$
 
-Mỗi số ở đây là tích vô hướng của hai gói. Hãy coi một gói là một mũi tên, có bao nhiêu hộp trà thì đi bấy nhiêu bước theo hướng "trà", đường và nến cũng thế. Khi ấy 5 và 29 là bình phương độ dài của hai mũi tên, còn số 8 cho biết góc giữa hai mũi tên. Ở Chương 1, cô-sin của góc bằng tích vô hướng chia cho hai độ dài. Ở đây là $\frac{8}{\sqrt5\,\sqrt{29}}\approx0{,}66$, nên góc khoảng $48^\circ$. Nếu hai gói không có món nào chung thì ở chỗ số 8 sẽ là số 0, và hai mũi tên vuông góc. Vậy cái bảng nhỏ này giữ được mọi độ dài và mọi góc. Ta sẽ cần đến bảng này ở Chương 11, khi đi tìm lời giải tốt nhất cho một bài toán không có lời giải.
+Mỗi số ở đây là tích vô hướng của hai gói. Gói nhỏ với chính gói nhỏ cho $1\cdot1+2\cdot2+0\cdot0=5$, gói nhỏ với gói lớn cho $1\cdot2+2\cdot3+0\cdot4=8$. Hãy coi một gói là một mũi tên trong căn phòng. Mỗi hộp trà là một bước sang phải, mỗi túi đường là một bước tới trước, mỗi cây nến là một bước lên cao. Khi ấy 5 và 29 là bình phương độ dài của hai mũi tên, còn số 8 cho biết về góc giữa hai mũi tên. Ở Chương 1, cô-sin của góc bằng tích vô hướng chia cho hai độ dài. Ở đây là $\frac{8}{\sqrt5\,\sqrt{29}}\approx0{,}66$. Hai mũi tên cùng hướng thì cô-sin bằng 1, vuông góc thì cô-sin bằng 0, vậy hai gói hàng nằm đâu đó ở giữa. Nếu hai gói không có món nào chung thì ở chỗ số 8 sẽ là số 0, và hai mũi tên vuông góc. Vậy cái bảng nhỏ này giữ được mọi độ dài và mọi góc. Ta sẽ cần đến bảng này ở Chương 11, khi đi tìm lời giải tốt nhất cho một bài toán không có lời giải.
 
-![Hình 6. Hai gói hàng là hai mũi tên, vẽ trên tờ giấy chứa cả hai. Bảng các tích vô hướng cho biết độ dài và góc.](figs/06-vi.svg)
+![Hình 6. Hai gói hàng là hai mũi tên. Số 5 và số 29 trong bảng cho biết độ dài, thêm số 8 thì tính được cô-sin của góc giữa hai mũi tên.](figs/06-vi.svg)
 
 ## Con đường đã đi
 
 ![Hình 7. Từ hai cuốn sổ đến cái bảng giống hệt ảnh của mình trong gương.](figs/07-vi.svg)
 
-Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho hàng đi ra, một cuốn cho giá đi về. Ở những nơi lớn hơn nhiều cũng thế. Khi một chương trình máy tính học, các con số chạy tới qua các ma trận, còn phần sửa sai chạy lui qua các ma trận chuyển vị.
+Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho hàng đi ra, một cuốn cho giá đi về. Ở những nơi lớn hơn nhiều cũng thế. Khi một chương trình máy tính học, các con số chạy tới qua các ma trận rồi cho ra câu trả lời. Nếu trả lời sai, chương trình phải tìm xem mỗi con số trên đường góp bao nhiêu vào lỗi ấy. Muốn vậy, chương trình đi ngược lại và nhân với các ma trận chuyển vị, như ông thư ký thứ hai làm với giá tiền.
 
 ::: {.verse}
-**Sáu mươi tám đồng xu**
+**Một trăm đồng xu**
 
 | Sáng, hàng ra khỏi cửa,
 | Nào nến, đường, nào trà.
@@ -142,7 +142,7 @@ Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho h�
 |
 | Ông cộng từ kệ xuống,
 | Ông cộng từ gói lên.
-| Cùng ra sáu mươi tám,
+| Cùng ra một trăm chẵn,
 | Buồn thiu cả hai bên.
 :::
 

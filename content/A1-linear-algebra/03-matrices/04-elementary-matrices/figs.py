@@ -7,7 +7,7 @@ from sums import BIG, FIRST, LEAN, LIFT, SECOND, SLY, STATES, SWAP, THIRD, WIDE,
 HOUSE = ((0, 0), (2, 0), (2, 1), (1, 2), (0, 1))
 TEXT = {
     'en': dict(
-        tools=['1. change places', '2. multiply', '3. add a multiple'], tool='tool', machine='machine', result='result',
+        tools=['1. change places', '2. multiply', '3. add a multiple'], tool='tool', changed='what it changed', machine='machine', result='result',
         recipe=['1 × row 1 + 0 × row 2', '−1 × row 1 + 1 × row 2'], left='on the left: rows', right='on the right: columns',
         steps=['row 2 − row 1', 'row 1 − row 2', '½ of row 1'], house=['the house', 'twice as wide', 'shear to the right', 'shear upwards'],
         minus='row 2 − 2 × row 1', good='comes apart', bad='a row of zeros',
@@ -23,7 +23,7 @@ TEXT = {
                 'Three matrices with three rows that differ from the identity only in the coloured numbers',
                 'Six steps: three tools, a tool is a matrix, left and right, come apart, build again, every machine with a way back']),
     'vi': dict(
-        tools=['1. đổi chỗ', '2. nhân', '3. cộng bội'], tool='đồ nghề', machine='cỗ máy', result='kết quả',
+        tools=['1. đổi chỗ', '2. nhân', '3. cộng bội'], tool='đồ nghề', changed='chỗ thay đổi', machine='cỗ máy', result='kết quả',
         recipe=['1 × hàng 1 + 0 × hàng 2', '−1 × hàng 1 + 1 × hàng 2'], left='bên trái: hàng', right='bên phải: cột',
         steps=['hàng 2 − hàng 1', 'hàng 1 − hàng 2', '½ hàng 1'], house=['ngôi nhà', 'rộng gấp đôi', 'trượt sang phải', 'trượt lên trên'],
         minus='hàng 2 − 2 × hàng 1', good='tháo được', bad='hàng toàn số 0',
@@ -93,9 +93,11 @@ def sides(t, num):
             if k:
                 s.text(x - 16, 116, '=' if last else '×', size=20)
         s.text(x0 + 160, 40, word, bold=True)
-    s.line(350, 24, 350, 190, PALE, 2)
+    s.line(350, 24, 350, 170, PALE, 2)
     s.line(230, 192, 260, 192, BLUE, 6)
     s.text(268, 197, t['tool'], at='start', size=15)
+    s.line(400, 192, 430, 192, ORANGE, 6)
+    s.text(438, 197, t['changed'], at='start', size=15)
     return s
 
 

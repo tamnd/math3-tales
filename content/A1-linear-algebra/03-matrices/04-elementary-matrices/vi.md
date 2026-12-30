@@ -9,7 +9,7 @@ Hai bạn cứ nghĩ sẽ có một người đeo tạp dề, xách cái thùng 
 
 "Phải tháo tung ra thôi," ông nói, "rồi lắp lại."
 
-Chuyện ấy thì Oliver biết. Cậu từng tháo một cái đồng hồ, và cậu vẫn còn giữ cái bánh răng bị thừa. Liệu chỉ với ba món đồ nhỏ, ta có tháo được mọi cỗ máy cho đến khi không còn gì, rồi lắp lại mà không thừa một con ốc nào không?
+Chuyện ấy thì Oliver biết. Cậu từng tháo một cái đồng hồ, và cậu vẫn còn giữ cái bánh răng bị thừa. Liệu chỉ với ba món đồ nhỏ, ta có tháo được mọi cỗ máy cho đến khi chỉ còn cỗ máy không làm gì, rồi lắp lại mà không thừa một con ốc nào không?
 
 ## Ba món đồ nghề
 
@@ -48,13 +48,13 @@ Hàng $(-1,1)$ của món đồ là một công thức pha: lấy $-1$ lần hà
 | Lục thêm một lượt, chỉ lòi sợi len.
 :::
 
-## Oliver gặp số 0, rồi đứng nhầm phía
+## Gặp số 0, rồi đứng nhầm phía
 
 Món thứ hai có một núm vặn để chọn số $c$. Giữa 1 và $-1$ có một cái chốt, nên núm không dừng ở số 0 được. Oliver nghĩ đó là chỗ hỏng, mà trong túi cậu lại sẵn cái giũa. Giũa xong cái chốt, cậu vặn về 0 rồi thử lên hàng đầu của một cỗ máy cũ không ai dùng. Hàng ấy thành $(0,0)$. Cậu vặn sang 2, sang 5, sang 1000. Hàng ấy vẫn là $(0,0)$.
 
 Cái chốt không hỏng. Hai lần 0 là 0, một nghìn lần 0 cũng là 0. Món nào trong hộp cũng có đường về, và chính vì thế mới được nằm trong hộp. Với $c=0$, món thứ hai trở thành cỗ máy ép ở truyện trước, mà máy ép thì không có cần gạt.
 
-Lát sau Oliver được phép đưa món thứ ba cho ông Edmund, và cậu gắn vào bên phải cỗ máy chứ không phải bên trái. Có chuyện xảy ra thật, nhưng không phải với các hàng:
+Lát sau Alice được phép đưa món thứ ba cho ông Edmund, và cô gắn vào bên phải cỗ máy chứ không phải bên trái. Có chuyện xảy ra thật, nhưng không phải với các hàng:
 
 $$\begin{pmatrix}2&1\\2&2\end{pmatrix}\begin{pmatrix}1&0\\-1&1\end{pmatrix}=\begin{pmatrix}1&1\\0&2\end{pmatrix}$$
 
@@ -85,7 +85,7 @@ $$A^{-1}=E_3E_2E_1=\begin{pmatrix}1&-\frac12\\-1&1\end{pmatrix}$$
 
 Nhờ đó ta cũng hiểu vì sao bảng đôi $[A\mid I]$, cách tìm nghịch đảo ở truyện trước, lại cho kết quả đúng. Ở nửa trái, các món đồ biến $A$ thành $I$. Ở nửa phải, cũng những món ấy làm việc trên $I$, và để lại $E_3E_2E_1I$, tức là $E_3E_2E_1$. Nửa phải chỉ ghi lại danh sách đồ nghề đã dùng mà thôi.
 
-(Nếu ở góc là số 0, như trong $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, thì không thể dùng số ấy để khử số nào. Lúc ấy mới cần món thứ nhất: đổi chỗ hai hàng đã. Không phải lần nào cũng cần, và lần này thì không.)
+(Nếu ở góc là số 0, như trong $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, thì không thể dùng số ấy để khử số nào. Lúc ấy nhanh nhất là dùng món thứ nhất, đổi chỗ hai hàng. Lần này thì không cần.)
 
 ## Lắp lại
 
@@ -97,7 +97,9 @@ Trên giấy kẻ ô, ta xem được ba món này làm việc, lần lượt t�
 
 ![Hình 5. Kéo giãn sang ngang, trượt sang phải, trượt lên trên. Ngôi nhà cuối cùng là kết quả của cả cỗ máy.](figs/05-vi.svg)
 
-Không thừa một con ốc nào. Alice thử tháo chính cỗ máy ấy theo một thứ tự khác, cũng hết ba món, nhưng là ba món khác. Vậy các mảnh ghép không cố định như bánh răng đồng hồ. Điều cố định là lúc nào cũng tháo được.
+Không thừa một con ốc nào, vì con cuối cùng dùng để giữ cái cần gạt. Oliver kéo cần thật nhẹ, và một ngôi nhà lớn đi vào, một ngôi nhà nhỏ đi ra.
+
+Alice thử tháo chính cỗ máy ấy trên giấy, theo một thứ tự khác. Cô bắt đầu bằng cách lấy nửa hàng 1, được $\begin{pmatrix}1&\frac12\\2&2\end{pmatrix}$. Rồi cô lấy hàng 2 trừ 2 lần hàng 1, cuối cùng lấy hàng 1 trừ nửa hàng 2. Vẫn ra ma trận đơn vị, vẫn hết ba món, nhưng không phải ba món lúc nãy. Vậy một cỗ máy có thể tháo ra thành những bộ mảnh ghép khác nhau.
 
 ## Những cỗ máy nào lắp được như thế?
 
@@ -105,7 +107,9 @@ Không thừa một con ốc nào. Alice thử tháo chính cỗ máy ấy theo 
 
 Nếu cỗ máy là tích của các món đồ nghề, thì món nào cũng xóa được, nên cả tích cũng xóa được, món cuối xóa trước.
 
-Bây giờ lấy một cỗ máy vuông có đường về và bắt đầu tháo. Điều gì có thể khiến ta phải dừng? Ở Chương 2, ta biến đổi cho đến khi mỗi hàng hoặc bắt đầu bằng số 1 nằm lui về bên phải so với số 1 của hàng trên, hoặc gồm toàn số 0. Bảng vuông mà cuối cùng không có hàng nào toàn số 0 thì các số 1 lấp đầy đường chéo chính, và ta đã tới $I$. Vậy chỉ còn một kết cục khác: gặp một hàng toàn số 0. Nhưng máy có một hàng toàn số 0 thì ở chỗ ấy lúc nào cũng trả ra 0, đưa gì vào cũng vậy, nên không tới được mọi nơi. Máy ấy không thể có đường về. Mà đồ nghề của ta có làm hỏng gì đâu. Vậy lỗi nằm sẵn trong máy từ đầu, và máy ấy vốn không có đường về. Cỗ máy ép ăn mặc tử tế ở truyện trước gặp đúng cảnh này:
+Bây giờ lấy một cỗ máy vuông có đường về và bắt đầu tháo. Điều gì có thể khiến ta phải dừng? Ở Chương 2, ta biến đổi cho đến khi mỗi hàng hoặc bắt đầu bằng số 1, hoặc gồm toàn số 0, và các số 1 ấy đi xuống như bậc thang, số nào cũng nằm lui về bên phải so với số 1 ở trên. Bảng vuông mà cuối cùng không có hàng nào toàn số 0 thì hàng nào, cột nào cũng có một số 1 như vậy, nên các số 1 phải nằm trên đường chéo chính. Bên dưới chúng chỉ có số 0. Những số còn lại ở phía trên thì khử bằng món thứ ba, như ông Edmund đã khử số 1 cạnh góc. Thế là ta tới $I$.
+
+Chỉ còn một kết cục khác: gặp một hàng toàn số 0. Cỗ máy có hàng như thế thì ở chỗ ấy lúc nào cũng trả ra 0, đưa gì vào cũng vậy. Vậy có những mũi tên không bao giờ đi ra, chẳng hạn mọi mũi tên mang số 1 ở chỗ ấy. Trong khi đó, cỗ máy có đường về thì cho ra được mọi mũi tên $\mathbf b$: cứ đưa $A^{-1}\mathbf b$ vào, $A$ sẽ biến thành $\mathbf b$, vì $AA^{-1}=I$. Cho nên máy có một hàng toàn số 0 không có đường về. Đồ nghề của ta không gây ra chuyện ấy, vì việc món nào làm cũng xóa được. Vậy lỗi nằm sẵn trong máy từ đầu. Cỗ máy ép ăn mặc tử tế ở truyện trước gặp đúng cảnh này:
 
 $$\begin{pmatrix}1&0\\-2&1\end{pmatrix}\begin{pmatrix}1&2\\2&4\end{pmatrix}=\begin{pmatrix}1&2\\0&0\end{pmatrix}$$
 
@@ -113,7 +117,7 @@ $$\begin{pmatrix}1&0\\-2&1\end{pmatrix}\begin{pmatrix}1&2\\2&4\end{pmatrix}=\beg
 
 ![Hình 6. Bên trái là cỗ máy tháo được đến ma trận đơn vị. Bên phải là máy ép, cuối cùng ra một hàng toàn số 0.](figs/06-vi.svg)
 
-Máy lớn hơn vẫn dùng cái hộp ấy. Với ba hàng, mỗi món đồ là ma trận đơn vị $3\times3$ thay đổi một chút. Số bước nhiều hơn, nhưng không có món thứ tư.
+Máy lớn hơn vẫn dùng cái hộp ấy. Với ba hàng, mỗi món đồ là ma trận đơn vị $3\times3$ thay đổi một chút. Số bước nhiều hơn, nhưng đồ nghề vẫn chỉ có ba loại ấy.
 
 ![Hình 7. Ba món đồ nghề cho máy ba hàng. Chỉ những số được tô màu là khác ma trận đơn vị.](figs/07-vi.svg)
 
@@ -173,16 +177,16 @@ Cái cúc là cúc áo của ông. Trong lúc ông ngồi khâu lại, Alice đ�
 
 ## Thử nghĩ xem
 
-1. Hãy tháo cỗ máy $\begin{pmatrix}0&2\\1&3\end{pmatrix}$. Phải dùng món nào đầu tiên?
+1. Hãy tháo cỗ máy $\begin{pmatrix}0&2\\1&3\end{pmatrix}$. Bạn dùng món nào đầu tiên?
 2. Dùng $\begin{pmatrix}1&0\\3&1\end{pmatrix}$ rồi dùng $\begin{pmatrix}1&0\\2&1\end{pmatrix}$ thì được gì? Đoán trước, rồi hãy nhân.
 3. Oliver bảo: "Không cần món thứ nhất cũng đổi chỗ được hai hàng, chỉ cần hai món kia." Hãy thử với hai hàng $u$ và $v$: cộng hàng 2 vào hàng 1, rồi lấy hàng 2 trừ hàng 1, rồi lại cộng hàng 2 vào hàng 1. Còn thiếu gì nữa?
 
 ::: {.answers}
-**Đáp án.** 1. Góc trên bên trái là số 0, nên phải đổi chỗ hai hàng trước, được $\begin{pmatrix}1&3\\0&2\end{pmatrix}$. Sau đó lấy nửa hàng 2, rồi lấy hàng 1 trừ 3 lần hàng 2. 2. Cả hai món đều cộng bội của hàng 1 vào hàng 2, trước là 3, sau là 2. Gộp lại là 5: $\begin{pmatrix}1&0\\5&1\end{pmatrix}$. 3. Hai hàng đi từ $u$, $v$ đến $u+v$, $v$, rồi $u+v$, $-u$, rồi $v$, $-u$. Hai hàng đã đổi chỗ, nhưng một hàng bị sai dấu. Dùng món thứ hai nhân hàng 2 với $-1$ là xong. Oliver nói đúng, chỉ có điều dùng món thứ nhất thì nhanh hơn.
+**Đáp án.** 1. Góc trên bên trái là số 0, nên nhanh nhất là đổi chỗ hai hàng trước, được $\begin{pmatrix}1&3\\0&2\end{pmatrix}$. Sau đó lấy nửa hàng 2, rồi lấy hàng 1 trừ 3 lần hàng 2. 2. Cả hai món đều cộng bội của hàng 1 vào hàng 2, trước là 3, sau là 2. Gộp lại là 5: $\begin{pmatrix}1&0\\5&1\end{pmatrix}$. 3. Hai hàng đi từ $u$, $v$ đến $u+v$, $v$, rồi $u+v$, $-u$, rồi $v$, $-u$. Hai hàng đã đổi chỗ, nhưng một hàng bị sai dấu. Dùng món thứ hai nhân hàng 2 với $-1$ là xong. Oliver nói đúng, chỉ có điều dùng món thứ nhất thì nhanh hơn.
 :::
 
 ## Ghi chú lịch sử
 
-**Một phép quay ghép từ ba phép trượt.** Máy tính quay một tấm hình bằng cách nào? Có một cách chỉ dùng món đồ nghề thứ ba. Với tấm hình ghép từ những chấm nhỏ, phép trượt rất dễ làm, vì chỉ phải đẩy từng hàng chấm sang bên. Trượt ngang, trượt dọc, rồi trượt ngang lần nữa là quay được tấm hình. Alan Paeth viết về cách này trong cuốn *Graphics Gems* năm 1990. Nếu các chấm nhỏ vô cùng thì phép quay sẽ hoàn hảo. Chấm thật có kích thước, nên mép hình hơi lởm chởm. Nhìn một phép quay, ít ai ngờ đó là ba lần đẩy, vậy mà tháo ra thì đúng thế.
+**Một phép quay ghép từ ba phép trượt.** Máy tính quay một tấm hình bằng cách nào? Có một cách chỉ dùng món đồ nghề thứ ba. Với tấm hình ghép từ những chấm nhỏ, phép trượt rất dễ làm, vì chỉ phải đẩy từng hàng chấm sang bên. Trượt ngang, trượt dọc, rồi trượt ngang lần nữa là quay được tấm hình. Alan Paeth viết về cách này trong cuốn *Graphics Gems* năm 1990. Nếu các chấm nhỏ vô cùng thì phép quay sẽ hoàn hảo. Chấm thật có kích thước, nên mép hình hơi lởm chởm.
 
 *Nguồn: "Rotation by Sampling and Shear", tài liệu môn xử lý ảnh, có dẫn A. W. Paeth, "A Fast Algorithm for General Raster Rotation", Graphics Gems, 1990.*

@@ -3,8 +3,8 @@ from math import acos, degrees, sqrt
 
 K = ((1, 2), (2, 3), (0, 4))  # rows: tea, sugar, candles. Columns: small parcel, large parcel
 ORDER = ((5,), (2,))
-PRICES = ((4,), (1,), (2,))
-CARD = ((1, 2, 1), (4, 1, 2))  # rows: weight, price. Columns: tea, sugar, candles
+PRICES = ((4,), (3,), (2,))
+CARD = ((1, 2, 1), (4, 3, 2))  # rows: weight, price. Columns: tea, sugar, candles
 ROADS = ((0, 3, 5), (3, 0, 4), (5, 4, 0))
 RIGHT, UP = ((1, 1), (0, 1)), ((1, 0), (1, 1))
 WIDE, SWAP = ((2, 0), (0, 1)), ((0, 1), (1, 0))
@@ -30,15 +30,17 @@ if __name__ == '__main__':
     assert turned(K) == ((1, 2, 0), (2, 3, 4)) and turned(turned(K)) == K
     assert GOODS == ((9,), (16,), (8,))
     assert WRONG == ((41,), (98,))
-    assert PARCEL_PRICES == ((6,), (19,))
-    assert product(turned(PRICES), GOODS) == ((68,),) == product(turned(PARCEL_PRICES), ORDER)
-    assert product(PRICES, turned(GOODS)) == ((36, 64, 32), (9, 16, 8), (18, 32, 16))
+    assert PARCEL_PRICES == ((10,), (25,))
+    assert product(turned(PRICES), GOODS) == ((100,),) == product(turned(PARCEL_PRICES), ORDER)
+    assert product(PRICES, turned(GOODS)) == ((36, 64, 32), (27, 48, 24), (18, 32, 16))
     both = product(CARD, K)
-    assert both == ((5, 12), (6, 19)) and turned(both) == product(turned(K), turned(CARD))
+    assert both == ((5, 12), (10, 25)) and turned(both) == product(turned(K), turned(CARD))
     assert len(product(turned(CARD), turned(K))) == 3
     assert turned(RIGHT) == UP
+    quarter = ((0, -1), (1, 0))
+    assert product(turned(quarter), quarter) == ((1, 0), (0, 1)) != product(UP, RIGHT)
     assert turned(ROADS) == ROADS
-    assert GRAM == ((5, 8), (8, 29)) and 48 < ANGLE < 48.5
+    assert GRAM == ((5, 8), (8, 29)) and round(8 / LENGTHS[0] / LENGTHS[1], 2) == .66
     assert product(WIDE, SWAP) == ((0, 2), (1, 0)) and product(SWAP, WIDE) == ((0, 1), (2, 0))
     # the questions
     assert turned(((1, 0, 2), (3, -1, 4))) == ((1, 3), (0, -1), (2, 4))
