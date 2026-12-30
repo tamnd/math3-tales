@@ -103,7 +103,7 @@ def shelf(t, num):
     s.arrow(60, y, 60, y - 6 * u, GREY, 1.5, head=9)
     for k in range(6):
         s.line(56, y - k * u, 64, y - k * u, GREY)
-        s.text(46, y - k * u + 5, str(k), GREY, size=14)
+        s.text(46, y - k * u + (5 if k else -5), str(k), GREY, size=14)
     s.text(60, y - 6 * u - 12, t['up'], GREY, size=14)
     s.rect(20, y, 660, 4, GREY)
     s.rect(x - 40, y - 5 * u, 80, 5 * u, SAND, GREY)
