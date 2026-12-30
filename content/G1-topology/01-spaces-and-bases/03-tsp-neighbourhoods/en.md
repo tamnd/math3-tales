@@ -3,7 +3,7 @@ title: The Walk That Arrived Everywhere
 form: 2
 ---
 
-Henry's birthday was at four o'clock, and by six Oliver had been to eleven houses. There were twelve in the town, so the next one had to be right. It was. Henry stood in the door with a paper crown on his head, and behind him Alice, who had simply followed the smell of cake, was already at her second piece.
+Henry's birthday was at four o'clock, and by six Oliver had been to eleven houses. There were twelve in the town, so the next one had to be right. It was. Henry the astronomer, who had taken a house in Topolia for the summer, stood in the door with a paper crown on his head, and behind him Alice, who had simply followed the smell of cake, was already at her second piece.
 
 Oliver put the invitation on the table. It said: *My house lies in a neighbourhood of the library.* He had taken this to mean that Henry lived near the library, and he had begun there and walked round it in circles, with a present under his arm. Henry was hurt. He had checked the sentence twice before he posted it, and each word of it was true. How can a sentence about a place be true and still lead nowhere?
 
@@ -21,11 +21,11 @@ Now this town had a short list of districts. There was the empty one, there was 
 | bakery and post office | no | the library is not in it |
 | the whole town | yes | it is a district by the first law |
 
-The second row shows that a neighbourhood does not have to be a district. The last row shows what was wrong with the card. The whole town is a neighbourhood of the library, and everybody lives in the whole town. Henry had told his guests that his house was somewhere.
+The second row shows that a neighbourhood does not have to be a district. The last row shows what was wrong with the card. The whole town is a neighbourhood of the library, and everybody lives in the whole town. So Henry had only told his guests that he lived in the town.
 
 ![Figure 1. The town with twelve houses. The set with the solid orange edge is a neighbourhood of the library, because the dashed district lies in it. It is not a district.](figs/01-en.svg)
 
-He could have said more. "My house does *not* lie in *each* neighbourhood of the library" would have saved Oliver two doors, because the library and the bakery do lie in each of them. But that is all. For Henry's house itself, and for the nine houses that are left, the only neighbourhood is the whole town. No sentence made of districts can tell one of these ten houses from another. The green door would have helped, but a door is not on the list.
+He could have said more. "My house does *not* lie in *each* neighbourhood of the library" would have saved Oliver two doors, because the library and the bakery do lie in each of them. But that is all. For Henry's house itself, and for the nine houses that are left, the only neighbourhood is the whole town. No sentence made of districts can tell one of these ten houses from another. Henry had the only green roof in town, and to write this would have helped, but a list of districts says nothing about roofs.
 
 ::: {.verse}
 **The Invitation**
@@ -58,7 +58,7 @@ It even works the other way round. One can forget the districts, and tell for ea
 3. The part that two neighbourhoods of a point share is one again. For this one lets the two districts inside them cross.
 4. In each neighbourhood of a point there is one that is a neighbourhood of all its own points. This is the district inside.
 
-Whoever hands over neighbourhoods with these four properties has handed over exactly one list of districts, for he can look up which sets are neighbourhoods of all their points.
+Whoever hands over neighbourhoods with these four properties has handed over exactly one list of districts. One gets the list back by a test: a set is a district if it is a neighbourhood of each of its own points. This is useful when one knows what lies round each single point and has no list yet.
 
 ## When has one arrived?
 
@@ -70,15 +70,15 @@ Oliver thought that a walk arrives where it ends. But this one has no end, and n
 
 Henry named the district from $-\frac1{100}$ to $\frac1{100}$, without its ends. Alice answered with step $101$, because $\frac1{101}$ is inside and all later steps are too. Henry named a smaller one, and she named a later step. She has an answer to each district, and that is all that is meant by arriving:
 
-**A walk converges to a point if, for each neighbourhood of the point, it is in this neighbourhood from some step on.** The point is then a **limit** of the walk, and one writes $x_n\to x$. It makes no difference whether one says "each neighbourhood" or "each district round the point", because each neighbourhood has such a district inside.
+**A walk converges to a point if, for each neighbourhood of the point, it is in this neighbourhood from some step on.** The point is then a **limit** of the walk, and one writes $x_n\to x$. To test it, one needs to look only at the districts that contain the point, because each neighbourhood has such a district inside.
 
-Here "each" does the work that was missing on the invitation. In one neighbourhood of $0$, the whole road, is each walk from its first step on.
+The important word is "each", and it was missing on the invitation. One single neighbourhood proves nothing. The whole road is a neighbourhood of $0$ too, and every walk is in it from the first step on.
 
 The words "from some step on" are needed as well. The walk $1,\frac12,1,\frac13,1,\frac14$ and so on is in each district round $0$ again and again. But each second step is at $1$, so it always leaves again. It converges to nothing.
 
 ![Figure 3. Two walks on the road. The steps go to the right, the numbers go up, and the pale strip is a district round 0. The first walk stays in it from step 6 on. The second one leaves it again and again.](figs/03-en.svg)
 
-A calculator lives on such promises. Ask for the number whose square is $2$, and it gives $1.4$, then $1.41$, then $1.414$, as many digits as one pays for. No step is the number itself, because its digits never end. But whoever says how exactly he wants it gets a step from which on it is good enough.
+A calculator can do no more than that either. Ask for the number whose square is $2$, and it gives $1.4$, then $1.41$, then $1.414$, as many digits as one pays for. No step is the number itself, because its digits never end. But whoever says how exactly he wants it gets a step from which on it is good enough.
 
 ## The man who was on time everywhere
 
@@ -101,23 +101,29 @@ Then he went to the street without end, with the houses $1,2,3$ and so on. There
 | any walk | a town with the indiscrete topology | each house |
 | $1,2,3,3,3$ and so on | a town with the discrete topology | the house where it stays |
 
+The walk $1,2,1,3,1,4$ comes back to house $1$ again and again. Each other house has a district without house $1$, and this walk can never stay in it. A district round house $1$ is different: it leaves out finitely many houses, and one day they are all behind the walk.
+
 In the last row each house is a district for itself. To be in $\{3\}$ from some step on means to stand still in house $3$. So in a discrete town only those walks converge that stop walking. The more districts a town has, the harder it is to arrive.
 
 ## A place that no walk finds
 
 A closed set was one with its outside open. With walks one can say what this is good for: **if a walk stays in a closed set and converges, all its limits are in the set.** For suppose that a limit were outside. The outside is a district round this limit. So from some step on the walk would have to be outside, and it is never there.
 
-Therefore the numbers from $0$ to $1$ with both ends keep what they have. Without the end $0$ they lose the walk $\frac12,\frac13,\frac14$ and so on. Oliver now had an idea to get rid of the word "district". A set is closed if no walk leads out of it. He would have liked this, and on the road it is true.
+So no walk through the numbers from $0$ to $1$, with both ends, can arrive outside them. If one takes the end $0$ away, the walk $\frac12,\frac13,\frac14$ and so on leads out, for it stays in the set and arrives at $0$. Oliver now had an idea to get rid of the word "district". A set is closed if no walk leads out of it. He would have liked this, and on the road it is true.
 
-It is not true everywhere. Take the road once more, with a person at each number, but give it another list. Imagine a register, a book with a first line, a second line, a third and so on without end, and one person in each line. A district is now empty, or it leaves out only people who fit into one register. The laws hold. For the third law one needs that two registers fit into one, and they do: one writes a line from the first, then a line from the second, and so on in turn. This is called the **cocountable topology**.
+It is not true everywhere. Take the road once more, with a person at each number, but give it another list. Imagine a register, a book with a first line, a second line, a third and so on without end, and one person in each line. A district is now empty, or it leaves out only people who fit into one register. This is the street without end once more, only that a district may leave out many more people.
+
+The laws hold. The whole road leaves out nobody. A union leaves out even fewer people than its districts do. For the third law one needs that two registers fit into one, and they do: one writes a line from the first, then a line from the second, and so on in turn. This is called the **cocountable topology**.
 
 Who arrives in this town? Let a walk converge to $x$. Write all the people whom it visits into a register, but leave out $x$ if he is among them. The people who are not in the register are a district round $x$. From some step on the walk has to be in it, and there the only one whom it ever visits is $x$. So only those walks arrive that in the end stand still at their goal.
 
-Look now at the numbers from $0$ to $1$ with both ends. No walk leads out of them. But they are not closed. Georg Cantor proved that these numbers do not fit into any register, so what they leave as outside is not a district. Their closure is even the whole road. A quiet district would have to leave all of them out, and no register is long enough. The person at $7$ is disturbed by this set, and no walk in the set arrives at $7$.
+Look now at the numbers from $0$ to $1$ with both ends. No walk leads out of them. But they are not closed, because they do not fit into any register. Georg Cantor found out why. Let somebody bring a register and say that they are all in it. Then one makes a new number after the point, digit by digit. Its first digit is $4$, but if the number in the first line has a $4$ there, one takes $5$. Its second digit is chosen in the same way against the second line, and so on. The new number lies between $0$ and $1$, and it differs from the number in each line. So it is missing in the register.
 
-![Figure 5. Left: a limit outside a closed set would have a district without any step of the walk. Right: in the town of the register no walk leads from the set to 7, and still 7 is in its closure.](figs/05-en.svg)
+So the outside of this set is not a district. Its closure is even the whole road. A quiet district would have to leave out all numbers from $0$ to $1$, and no register is long enough. The person at $7$ is disturbed by this set, and no walk in the set arrives at $7$.
 
-On the road, walks are good enough. If a set disturbs $0$, one takes somebody from it between $-1$ and $1$, then somebody between $-\frac12$ and $\frac12$, then between $-\frac13$ and $\frac13$, and this is a walk in the set that converges to $0$. Each district round $0$ has one of these rooms inside. In the town of the register no such row of rooms will do. There are too many districts for the steps $1,2,3$, and the districts know more than the walks.
+![Figure 5. Left: a limit outside a closed set would have a district without any step of the walk. Right: the numbers from 0 to 1 fit into no register. So each district round 7 meets them, and still no walk leads from them to 7.](figs/05-en.svg)
+
+On the road, walks are good enough. If a set disturbs $0$, one takes somebody from it between $-1$ and $1$, then somebody between $-\frac12$ and $\frac12$, then between $-\frac13$ and $\frac13$, and this is a walk in the set that converges to $0$. Each district round $0$ has one of these rooms inside. In the town of the register no row of rooms round $7$ can do this. Take one person out of each room of the row, but not $7$, and write them all into a register. The district that leaves out this register contains none of the rooms. A walk has a step $1$, a step $2$, a step $3$ and so on, and here such a row is always too short.
 
 ## The road so far
 
@@ -178,6 +184,6 @@ The small number in $x_n$ is the number of the step, and $n_0$ is the step from 
 
 ## History notes
 
-**The mathematician who wrote a farce.** Felix Hausdorff wanted to become a composer, and his parents talked him out of it. He became a mathematician, but his friends were almost all writers and artists, and under the name Paul Mongré he published books of philosophy and poems. In 1904 a farce of his came out, and in 1912 it was performed with great success. Two years later, in 1914, he published a book about sets. In it he defined neighbourhoods by four axioms, without a word about distance. A neighbourhood of this kind is what Henry had written on his card.
+**The mathematician who wrote a farce.** Felix Hausdorff wanted to become a composer, and his parents talked him out of it. He became a mathematician, but his friends were almost all writers and artists, and under the name Paul Mongré he published books of philosophy and poems. In 1904 a farce of his came out, and in 1912 it was performed with great success. Two years later, in 1914, he published a book about sets. In it he defined neighbourhoods by four axioms, without a word about distance. They are not quite the four of this tale. Hausdorff also demanded that two different points have separate rooms. Henry's town would not have passed, and his guests would have been grateful for it.
 
-*Source: J. J. O'Connor and E. F. Robertson, "Felix Hausdorff" and "A history of Topology", MacTutor.*
+*Source: J. J. O'Connor and E. F. Robertson, "Felix Hausdorff" and "A history of Topology", MacTutor. J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (T)".*

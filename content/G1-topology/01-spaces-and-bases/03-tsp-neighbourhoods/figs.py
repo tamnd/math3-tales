@@ -10,29 +10,29 @@ TEXT = {
         walks=['1, 1/2, 1/3 and so on', '1, 1/2, 1, 1/3 and so on'], step='step', strip='a district round 0', stays='stays inside from step 6 on', leaves='leaves it again and again',
         out='not in the district', on='and so on', goal='the district round house 5', behind='from step 9 on always inside',
         closed='a closed set', limit='a limit outside?', road2='the town of the register', shut='closure: the whole road',
-        set01='the set from 0 to 1', reg=['its district leaves out', 'only a register of people:', 'it always meets the set'],
+        set01='the set from 0 to 1', reg=['No register has them all.', 'So each district round 7', 'meets the set.'], book='a register', missing='not in it:', steps='a walk in the set',
         road=[('An invitation', 'true, but no help'), ('A neighbourhood', 'has a district inside'), ('Open', 'one for each point'),
               ('Convergence', 'you a district, I a step'), ('Many limits', 'in each house at once'), ('Closed sets', 'walks do not suffice')],
         titles=['Twelve houses. A dashed line runs round the library and the bakery, a solid orange line round these two and the post office',
                 'A square board on a table. The patch round the first ant lies on the board. The patch round the second ant, on the edge, sticks out over the table',
                 'Two graphs of walks. In the first one the dots go down into a strip round 0 and stay there. In the second one each other dot is at 1',
                 'A row of houses 1 to 12. The houses 2, 3 and 8 are outside the district round house 5. An arrow for the walk goes along the row',
-                'Left: a closed set with steps of a walk and a point outside in a dashed district. Right: the road with the set from 0 to 1 and the point 7',
+                'Left: a closed set with steps of a walk and a point outside in a dashed district. Right: the road with the set from 0 to 1 and the point 7. Below it a register with the lines 0.41, 0.70 and 0.33 and a number that is missing',
                 'Six steps: invitation, neighbourhood, open, convergence, many limits, closed sets']),
     'vi': dict(
         library='thư viện', bakery='tiệm bánh', post='bưu điện', henry='Henry', district='nét đứt: khu phố', near='nét liền: một lân cận của thư viện',
         board='tấm thớt', first='con kiến thứ nhất', second='con kiến thứ hai', table='mặt bàn', inside='toàn là thớt', over='dính một phần mặt bàn',
-        walks=['1, 1/2, 1/3, cứ thế mãi', '1, 1/2, 1, 1/3, cứ thế mãi'], step='bước', strip='một khu phố quanh 0', stays='ở hẳn bên trong từ bước 6', leaves='cứ đi ra mãi',
-        out='không thuộc khu phố', on='cứ thế mãi', goal='khu phố chứa nhà số 5', behind='từ bước 9 luôn ở bên trong',
+        walks=['1, 1/2, 1/3, ...', '1, 1/2, 1, 1/3, ...'], step='bước', strip='một khu phố quanh 0', stays='ở hẳn bên trong từ bước 6', leaves='cứ đi ra mãi',
+        out='không thuộc khu phố', on='còn nữa', goal='khu phố chứa nhà số 5', behind='từ bước 9 luôn ở bên trong',
         closed='một tập đóng', limit='giới hạn ở ngoài?', road2='thị trấn của cuốn sổ', shut='bao đóng: cả con đường',
-        set01='tập các số từ 0 đến 1', reg=['khu phố nào của số 7 cũng chỉ', 'bỏ ra một cuốn sổ người,', 'nên luôn gặp tập này'],
+        set01='tập các số từ 0 đến 1', reg=['Không cuốn sổ nào ghi hết.', 'Vậy khu phố nào chứa 7', 'cũng gặp tập này.'], book='một cuốn sổ', missing='còn thiếu:', steps='chuyến đi trong tập',
         road=[('Tấm thiệp mời', 'đúng mà vô ích'), ('Lân cận', 'có khu phố bên trong'), ('Tập mở', 'điểm nào cũng có một khu'),
               ('Hội tụ', 'bác một khu, cháu một bước'), ('Nhiều giới hạn', 'cùng lúc đến mọi nhà'), ('Tập đóng', 'chuyến đi thì chưa đủ')],
         titles=['Mười hai ngôi nhà. Đường nét đứt bao quanh thư viện và tiệm bánh, đường liền màu cam bao quanh hai nhà ấy và bưu điện',
                 'Tấm thớt vuông trên mặt bàn. Miếng tròn quanh con kiến thứ nhất nằm trọn trên thớt. Miếng tròn quanh con kiến thứ hai, ở trên mép, thò ra mặt bàn',
                 'Hai đồ thị của chuyến đi. Ở đồ thị thứ nhất các chấm đi xuống vào dải quanh 0 rồi ở lại. Ở đồ thị thứ hai cứ cách một chấm lại có một chấm ở số 1',
                 'Dãy nhà từ 1 đến 12. Các nhà 2, 3 và 8 nằm ngoài khu phố chứa nhà số 5. Mũi tên chỉ chuyến đi dọc theo dãy nhà',
-                'Bên trái: một tập đóng với các bước của chuyến đi và một điểm ở ngoài, trong khu phố nét đứt. Bên phải: con đường với tập từ 0 đến 1 và điểm 7',
+                'Bên trái: một tập đóng với các bước của chuyến đi và một điểm ở ngoài, trong khu phố nét đứt. Bên phải: con đường với tập từ 0 đến 1 và điểm 7. Bên dưới là cuốn sổ có các dòng 0,41, 0,70 và 0,33 cùng một số còn thiếu',
                 'Sáu bước: tấm thiệp mời, lân cận, tập mở, hội tụ, nhiều giới hạn, tập đóng']),
 }
 
@@ -155,25 +155,40 @@ def lost(t, num):
     # left: a closed set and a limit outside
     s.text(116, 32, t['closed'], bold=True)
     s.add(f'<ellipse cx="116" cy="160" rx="92" ry="84" fill="{BLUE}" fill-opacity=".16" stroke="{BLUE}" stroke-width="3"/>')
-    for x, y in ((56, 180), (92, 128), (122, 184), (148, 138), (168, 172), (181, 152), (190, 164)):
+    for i, (x, y) in enumerate(((56, 180), (92, 128), (122, 184), (148, 138), (168, 172), (181, 152))):
         s.dot(x, y, INK, 4.5)
+        s.text(x, y - 10, str(i + 1), size=14)
+    s.text(116, 270, t['steps'], size=15)
     patch(s, 290, 160, 34, ORANGE)
     s.dot(290, 160, ORANGE, 6)
     s.text(282, 218, t['limit'], size=15)
     s.line(352, 24, 352, 290, GREY, 1.2, '3 5')
-    # right: the road with the list of the register
+    # right: the road with the list of the register, and a register with the number that it does not have
     at = lambda v: 392 + 36 * v
     s.text(532, 32, t['road2'], bold=True)
-    s.line(372, 160, 690, 160, GREY, 1.6)
-    s.line(at(0), 160, at(1), 160, BLUE, 7)
+    s.line(372, 98, 690, 98, GREY, 1.6)
+    s.line(at(0), 98, at(1), 98, BLUE, 7)
     for v in (0, 1, 7):
-        s.dot(at(v), 160, ORANGE if v == 7 else BLUE, 7)
-        s.text(at(v), 190, num(v))
-    s.text(372, 112, t['set01'], at='start', size=15)
-    s.line(at(.5), 118, at(.5), 150, GREY, 1.2)
+        s.dot(at(v), 98, ORANGE if v == 7 else BLUE, 7)
+        s.text(at(v), 126, num(v))
+    s.text(372, 72, t['set01'], at='start', size=15)
+    s.text(438, 160, t['book'], size=15)
+    s.rect(376, 170, 124, 78, '#fbf3e4', INK, 1.5, r=5)
+    comma = num(.5)[1]
+    for i, digits in enumerate(('413', '704', '332')):
+        y = 190 + 23 * i
+        s.text(396, y, str(i + 1), size=14, colour=GREY)
+        s.text(424, y, '0' + comma, size=15)
+        for k, d in enumerate(digits):
+            s.text(440 + 13 * k, y, d, size=15, bold=k == i, colour=ORANGE if k == i else INK)
+    new = ''.join('5' if d == '4' else '4' for d in ('413'[0], '704'[1], '332'[2]))
+    s.text(376, 272, t['missing'], at='start', size=15)
+    s.text(464, 272, '0' + comma, size=15)
+    for k, d in enumerate(new):
+        s.text(480 + 13 * k, 272, d, size=15, bold=True, colour=ORANGE)
     for i, words in enumerate(t['reg']):
-        s.text(688, 218 + 20 * i, words, at='end', size=15)
-    s.text(688, 290, t['shut'], at='end', size=15, bold=True)
+        s.text(520, 188 + 21 * i, words, at='start', size=14)
+    s.text(520, 272, t['shut'], at='start', size=14, bold=True)
     return s
 
 
