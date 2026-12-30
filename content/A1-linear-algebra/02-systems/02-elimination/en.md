@@ -152,7 +152,7 @@ The ginger went back to its shelf. It never spoke about the matter.
 | If what you found fits them again.
 :::
 
-Mr Edmund had watched everything, and he had become pale. The notes on the counter were no longer his notes. There were zeros in them, and sacks of less than nothing, and not one of these three weighings had ever stood on his scales. The answer had come out of the changed notes. How can we be sure that the change of the notes has not changed the answer?
+Mr Edmund had watched everything, and he had become pale. The notes on the counter were no longer his notes. There were zeros in them, and sacks of less than nothing, and two of the three weighings had never stood on his scales. The answer had come out of the changed notes. How can we be sure that the change of the notes has not changed the answer?
 
 ## The mathematical secret
 

@@ -8,7 +8,7 @@ Tales.start('cake-receipts', (box, lang) => {
   const slider = el('input', { type: 'range', min: -2, max: 12, step: 0.5, value: x, 'aria-label': vi ? 'Giá một chiếc bánh táo' : 'Price of an apple cake', oninput: () => { x = +slider.value; guess = ''; draw(); } });
   const press = (word, act) => el('button', { type: 'button', onclick: act }, word);
   const tabs = second.map(([a, p, c], i) => press(vi ? `${a} táo, ${p} lê: ${c} đồng` : `${a} apple, ${p} pear: ${c} coins`, () => { j = i; guess = ''; draw(); }));
-  const guesses = [['none', vi ? 'Không có' : 'None'], ['one', vi ? 'Đúng một' : 'Exactly one'], ['endless', vi ? 'Vô số' : 'Endlessly many']].map(([key, word]) => ({ key, button: press(word, () => { guess = key; draw(); }) }));
+  const guesses = [['none', vi ? 'Không có' : 'None'], ['one', vi ? 'Đúng một' : 'Exactly one'], ['endless', vi ? 'Vô số' : 'Infinitely many']].map(([key, word]) => ({ key, button: press(word, () => { guess = key; draw(); }) }));
   const line = (x1, y1, x2, y2, c, w, more) => el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w, ...more });
   const text = (a, b, s, c = INK, size = 16, anchor = 'middle') => el('text', { x: a, y: b, fill: c, 'font-size': size, 'text-anchor': anchor }, s);
   const cake = (a, b, c, s) => el('g', {}, el('circle', { cx: a, cy: b, r: 13, fill: c, 'fill-opacity': .25, stroke: c, 'stroke-width': 2 }), text(a, b + 5.5, s, INK, 15));

@@ -146,7 +146,7 @@ Bao gừng được đưa về kệ. Từ đó đến nay nó chưa bao giờ nh
 | Đem ra phiếu cũ, hỏi cho thật tường.
 :::
 
-Ông Edmund đứng xem từ đầu đến cuối, mặt mỗi lúc một tái. Mấy tờ phiếu trên quầy đâu còn là phiếu của ông. Trong đó có số $0$, có cả những bao nặng chưa bằng không, và chiếc cân của ông chưa hề cân lần nào như thế. Đáp số lại lấy ra từ những tờ phiếu đã bị sửa. Làm sao chắc được rằng khi sửa phiếu, ta không sửa luôn cả đáp số?
+Ông Edmund đứng xem từ đầu đến cuối, mặt mỗi lúc một tái. Mấy tờ phiếu trên quầy đâu còn là phiếu của ông. Trong đó có số $0$, có cả những bao nặng chưa bằng không, và trong ba lần cân ấy thì hai lần chiếc cân của ông chưa hề biết đến. Đáp số lại lấy ra từ những tờ phiếu đã bị sửa. Làm sao chắc được rằng khi sửa phiếu, ta không sửa luôn cả đáp số?
 
 ## Bí mật toán học
 

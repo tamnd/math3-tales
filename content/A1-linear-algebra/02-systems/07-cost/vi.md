@@ -5,7 +5,7 @@ form: 2
 
 Oliver nghĩ rằng việc nhiều gấp đôi thì làm lâu gấp đôi, mà cậu vốn hào phóng, nên cậu cho Alice đúng gấp đôi thời gian.
 
-Giáo sư đã soạn sẵn hai chồng phương trình. Chồng của Oliver có mười phương trình với mười ẩn. Chồng của Alice có hai mươi phương trình với hai mươi ẩn. Chỗ nào cũng có một con số, và chẳng con số nào dễ chịu. Ngày ấy chưa có máy tính, muốn tính thì phải có **người tính toán**. Mỗi người được phát một cây bút chì nhọn và một đĩa bánh quy.
+Giáo sư đã soạn sẵn hai chồng phương trình. Chồng của Oliver có mười phương trình với mười ẩn. Chồng của Alice có hai mươi phương trình với hai mươi ẩn. Chỗ nào cũng có một con số, và chẳng con số nào dễ chịu. Ngày ấy có hẳn một nghề gọi là **người tính toán**. Mỗi thí sinh được phát một cây bút chì nhọn và một đĩa bánh quy.
 
 Luật chơi đặt ra rất nhanh. Một **bước** là một phép cộng, trừ, nhân hoặc chia. Mỗi người làm mười bước một phút. Khi Oliver xong thì xem đồng hồ. Alice thắng nếu cô không dùng quá gấp đôi thời gian ấy.
 

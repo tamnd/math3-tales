@@ -16,7 +16,7 @@ You know the baker from tale 2.4, who never tells a price. One apple cake and on
 ::: {.play #cake-receipts}
 ![Figure 1. Both receipts are lines. The point is a price list: 7 coins for an apple cake and 3 for a pear cake. It lies on both lines, so it fits both receipts.](figs/01-en.svg)
 
-**The baker's receipts.** Choose a second receipt. Guess first how many price lists fit: none, one, or endlessly many. Then move the point along the blue line and collect the lists that fit. On paper, draw the line $x+y=10$ on squared paper, with $x$ for the apple cake and $y$ for the pear cake. One player draws a second line. The other player says how many points lie on both, and names one if there is one.
+**The baker's receipts.** Choose a second receipt. Guess first how many price lists fit: none, one, or infinitely many. Then move the point along the blue line and collect the lists that fit. On paper, draw the line $x+y=10$ on squared paper, with $x$ for the apple cake and $y$ for the pear cake. One player draws a second line. The other player says how many points lie on both, and names one if there is one.
 :::
 
 The point can also walk below nought. There a cake has a negative price, and the baker would pay you for taking it away. The equations have nothing against this. Only the baker has.
@@ -85,7 +85,7 @@ There are four bad pairs: $a$ and $b$, $e$ and $f$, $d$ and $f$, $d$ and $e$. In
 
 3. The second purchase has one book more, and it costs $8$ coins more. So the book costs $8$ coins and a pen costs $2$.
 
-4. The first has endlessly many, because the second equation is three times the first. The second has none, because one sum cannot be $4$ and $6$. The third has exactly one: $x=5$, $y=-1$.
+4. The first has infinitely many, because the second equation is three times the first. The second has none, because one sum cannot be $4$ and $6$. The third has exactly one: $x=5$, $y=-1$.
 
 5. With $x$ steps of the first kind and $y$ of the second we need $x+3y=9$ and $2x+y=8$. This gives $x=3$ and $y=2$. It is the column picture of tale 2.1.
 
@@ -97,7 +97,7 @@ There are four bad pairs: $a$ and $b$, $e$ and $f$, $d$ and $f$, $d$ and $e$. In
 
 9. About $3\cdot3\cdot3=27$ times as long.
 
-10. Two equations give at most two pivots. So at least one of the three unknowns has no pivot and is free, if there is a solution at all. Then there are endlessly many. With two equations and three unknowns there are none or endlessly many, and never exactly one.
+10. Two equations give at most two pivots. So at least one of the three unknowns has no pivot and is free, if there is a solution at all. Then there are infinitely many. With two equations and three unknowns there are none or infinitely many, and never exactly one.
 :::
 
 ## The notebook of the chapter
@@ -110,7 +110,7 @@ There are four bad pairs: $a$ and $b$, $e$ and $f$, $d$ and $f$, $d$ and $e$. In
 | Row operations | Each step can be taken back | Are the answers still the old ones? |
 | Rank | A fourth note that only repeats | How many equations say something new? |
 | Free unknown | The point that slides along the line | How do we write down all the answers? |
-| Homogeneous system | Balloons and sacks that hold each other in the air | In which direction do the answers slide? |
+| Homogeneous system | Balloons and iron weights that hold each other in the air | In which direction do the answers slide? |
 | Network | Water that runs round and round | Which pipes must be measured? |
 | Cost | A tower of square layers of tiles | How long will it take? |
 | Pivot and condition | A letter weighed with a horse, and two nearly equal pencil lines | Can we trust the answer? |

@@ -108,9 +108,9 @@ Có bốn cặp phố không nên chọn: $a$ và $b$, $e$ và $f$, $d$ và $f$,
 | Bức tranh theo cột | Mỗi mũi tên đi mấy bước thì tới đích | Mỗi thứ cần bao nhiêu? |
 | Phép khử | Lấy đi hàng như nhau ở hai đĩa cân | Làm sao bỏ bớt từng ẩn một? |
 | Phép biến đổi hàng | Bước nào cũng đi ngược lại được | Đáp số có còn là đáp số cũ không? |
-| Hạng | Tờ ghi chép thứ tư chỉ nhắc lại chuyện cũ | Bao nhiêu phương trình nói điều mới? |
+| Hạng | Tờ phiếu thứ tư chỉ nhắc lại chuyện cũ | Bao nhiêu phương trình nói điều mới? |
 | Ẩn tự do | Điểm tròn trượt dọc đường thẳng | Viết ra mọi đáp số bằng cách nào? |
-| Hệ thuần nhất | Bóng bay và bao hàng giữ nhau lơ lửng | Các đáp số trượt theo hướng nào? |
+| Hệ thuần nhất | Bóng bay và quả cân giữ nhau lơ lửng | Các đáp số trượt theo hướng nào? |
 | Mạng lưới | Nước chạy vòng quanh mãi | Phải đo những ống nào? |
 | Chi phí | Tòa tháp gồm những lớp gạch vuông | Mất bao lâu thì tính xong? |
 | Chọn phần tử trụ, điều kiện xấu | Lá thư cân chung với con ngựa, và hai nét chì gần trùng nhau | Đáp số có tin được không? |

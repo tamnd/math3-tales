@@ -141,12 +141,12 @@ Buổi trưa tàu nhổ neo, giấy tờ ghi đúng khối lượng từng bao. 
 ::: {.verse}
 **Đọc ngang, đọc dọc**
 
-| Mỗi hàng vẽ một đường ngay,
-| Số nào hợp, đứng đường này thẳng băng.
-| Hai đường gặp chỗ công bằng,
-| Đứng nơi ấy, cả hai đằng cùng ưng.
-| Cột là một bước, xin đừng
-| Quên xem mấy bước thì dừng đúng nơi.
+| Mỗi hàng kẻ một đường dài,
+| Số nào mà hợp, đứng ngoài được đâu.
+| Nơi hai đường ấy gặp nhau,
+| Đó là đáp số từ đầu ta mong.
+| Cột là bước, đếm cho xong,
+| Sáu trà, bốn quế, thong dong đến nơi.
 | Đủ trà, đủ quế, đủ rồi,
 | Mũi tên đến đích, ta ngồi nghỉ chân.
 | Đọc ngang, đọc dọc, một lần,
