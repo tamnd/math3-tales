@@ -74,7 +74,7 @@ def surface(s, cx, cy, size, f, nu, nv, view, colour, seams=(), opacity=1.0, cen
         for a, b in zip(p, p[1:], strict=False):
             x1, y1, x2, y2 = cx + size * a[0], cy - size * a[1], cx + size * b[0], cy - size * b[1]
             things.append(((a[2] + b[2]) / 2 + before, f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{c}" stroke-width="{width}" stroke-opacity="1"/>'))
-    s.add(f'<g stroke-width=".6" fill-opacity="{opacity}" stroke-opacity="{opacity if opacity == 1 else opacity / 2}" stroke-linejoin="round" stroke-linecap="round">' + ''.join(t for _, t in sorted(things, key=lambda t: t[0])) + '</g>')
+    s.add(f'<g stroke-width=".6" fill-opacity="{opacity}" stroke-opacity="{opacity if opacity == 1 else opacity / 2}" stroke-linejoin="round" stroke-linecap="round">' + ''.join(t for _, t in sorted(things, key=lambda t: round(t[0], 6))) + '</g>')
 
 
 def torus(u, v):

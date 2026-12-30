@@ -371,8 +371,8 @@ def check_form2(tale, lang, body, faults):
 def check_quote(path, meta, faults):
     """The quotation under the title: one or two short sentences of somebody in the tales, and who says them."""
     quote, by = str(meta.get("quote") or ""), str(meta.get("by") or "")
-    if bool(quote) != bool(by):
-        faults.add(path, 1, "the front matter needs both 'quote' and 'by', or none of them")
+    if not quote or not by:
+        faults.add(path, 1, "the front matter needs 'quote' and 'by': the quotation under the title")
     if len(quote) > 170 or len(by) > 70:
         faults.add(path, 1, f"the quotation is too long: {len(quote)} letters of 170, and {len(by)} of 70 for the name")
     if quote and re.search(r'["\u201c\u201d|\n]|^[#>*-]', quote + by):
@@ -399,8 +399,6 @@ def check_tale(tale, level, first, faults):
             faults.add(path, 1, "the two languages do not have the same form")
         if form == 2:
             check_quote(path, meta, faults)
-            if bool(meta.get("quote")) != bool(tale.text("en")[0].get("quote")):
-                faults.add(path, 1, "only one of the two languages has a quotation")
             check_form2(tale, lang, body, faults)
         elif level != "elementary":
             need |= {"sofar": 1, "answers": 1}
