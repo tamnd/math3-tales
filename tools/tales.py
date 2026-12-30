@@ -34,6 +34,8 @@ from pathlib import Path
 
 import yaml
 
+import width
+
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 BUILD = ROOT / "build"
@@ -230,6 +232,9 @@ def check_maths(path, faults):
         for name in re.findall(r"(?<!\\)(?:\\\\)*\\([A-Za-z]+)", line):
             if name not in maths_commands():
                 faults.add(path, n, f"the maths command '\\{name}' is not in style/maths.txt: use one that is, or test it in the PDF and on the web and add it")
+    for n, points, limit in width.displays(path.read_text(encoding="utf-8")):
+        if points > limit:
+            faults.add(path, n, "this formula is probably too wide for the page of the PDF: split it with aligned or gathered")
 
 
 def heading_id(text):

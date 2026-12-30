@@ -144,7 +144,7 @@ In the evening the cook counted plates. One dancer had needed one step, and one 
 >
 > **The step clock.** If $d=\operatorname{ord}_n(a)$, then
 >
-> $$a^m\equiv1\pmod n\iff d\mid m,\qquad a^i\equiv a^j\pmod n\iff i\equiv j\pmod d.$$
+> $$\begin{gathered}a^m\equiv1\pmod n\iff d\mid m,\\a^i\equiv a^j\pmod n\iff i\equiv j\pmod d.\end{gathered}$$
 >
 > **Rings of equal size.** The order of $a$ divides $\varphi(n)$, the number of units modulo $n$. So $a^{\varphi(n)}\equiv1\pmod n$ for each unit $a$.
 >

@@ -56,7 +56,7 @@ Một phương trình kiểu này có khi không có nghiệm, có khi có bảy
 
 Với nấc $21$ thì chẳng có gì bị mất đi cả. Nói "$14x-21$ là bội của $35$" cũng như nói "$2x-3$ là bội của $5$", vì ta chia được cả đẳng thức $14x-21=35k$ cho $7$, trong đó $k$ là số vòng, rồi lại nhân với $7$ để quay về. Với năm ô thì $2$ khả nghịch, nghĩa là bước $2$ gỡ lại được, vì $2$ và $5$ không có ước chung nào ngoài $1$. Thử vài số là thấy $3$ gỡ được $2$, bởi $3\cdot2=6\equiv1$. Vậy ta nhân cả hai vế với $3$. Vế trái chỉ còn $x$, vế phải là $9$, tức là $4$. Có đúng một nghiệm:
 
-$$14x\equiv21\pmod{35}\quad\Longleftrightarrow\quad2x\equiv3\pmod5\quad\Longleftrightarrow\quad x\equiv9\equiv4\pmod5$$
+$$14x\equiv21\pmod{35}\iff2x\equiv3\pmod5\iff x\equiv9\equiv4\pmod5$$
 
 Mũi tên có hai đầu, vì bước nào cũng đi ngược lại được. Dọc đường không nghiệm nào bị mất, cũng không nghiệm giả nào lọt vào.
 
