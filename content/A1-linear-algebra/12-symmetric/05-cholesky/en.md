@@ -20,7 +20,7 @@ So Oliver carved the left half on Monday, with half a mouth at one end of the se
 | But where one half would like to pour,
 |     The other has a handle.
 | I've turned it round, I've turned it back
-|     By one small piece of candle.
+|     And burned up half a candle.
 |
 | The halves are just alike, you see,
 |     And that is all the trouble.
@@ -111,7 +111,7 @@ Take two independent random numbers $z_1$ and $z_2$ with the average $0$, whose 
 
 $$x_1=2z_1\qquad\text{and}\qquad x_2=z_1+\sqrt2\,z_2$$
 
-Both contain $z_1$, so they tend to be large together. And how much? The product $z_1z_2$ is $0$ on average, since it is positive as often as negative. So the average of $x_1^2$ is $4$, that of $x_1x_2$ is $2$, and that of $x_2^2$ is $1+2=3$. These are exactly the numbers of $A$.
+Both contain $z_1$, so they tend to be large together. And how much? The product $z_1z_2$ is $0$ on average, because the positive and the negative products cancel. So the average of $x_1^2$ is $4$, that of $x_1x_2$ is $2$, and that of $x_2^2$ is $1+2=3$. These are exactly the numbers of $A$.
 
 ![Figure 6. Left: 200 pairs of independent random numbers. Right: the same pairs after the half has worked on them. The cloud leans to one side.](figs/06-en.svg)
 

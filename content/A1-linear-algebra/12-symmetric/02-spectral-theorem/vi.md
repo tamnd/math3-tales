@@ -19,9 +19,9 @@ $$K=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$$
 
 Alice giữ hai ấm lại, kéo cả hai sang phải một bước rồi buông tay. Chúng cùng chạy sang trái, cùng chạy về, như hai người khiêng chung một chiếc thang. Lần sau cô kéo chúng lại gần nhau, mỗi ấm một bước. Lần này chúng tách ra rồi lại nhập vào, ấm này là ảnh trong gương của ấm kia, và chạy nhanh hơn lần trước.
 
-Vì sao hai cách xuất phát này gọn gàng như vậy? Vì lời đáp nằm trên cùng đường thẳng với cú đẩy, nên lò xo kéo hai ấm về dọc theo chính đường ấy. Không có gì lôi chúng ra khỏi đường, và chúng ở lại đó mãi. Lò xo kéo mạnh gấp ba thì chuyển động nhanh hơn, nhưng không nhanh gấp ba. Trong lúc bên kia lắc được một vòng, bên này lắc được $\sqrt3\approx1{,}73$ vòng.
+Vì sao hai cách xuất phát này gọn gàng như vậy? Vì lời đáp nằm trên cùng đường thẳng với cú đẩy, nên lò xo kéo hai ấm về dọc theo chính đường ấy. Không có gì lôi chúng ra khỏi đường, và chúng ở lại đó mãi. Lò xo kéo mạnh gấp ba thì chuyển động nhanh hơn, nhưng không nhanh gấp ba. Trong lúc lần trước lắc được một lượt, lần này lắc được $\sqrt3\approx1{,}73$ lượt. Muốn hiểu vì sao, hãy tưởng tượng một đoạn phim quay lần lắc chậm, rồi chiếu nhanh gấp $\sqrt3$ lần. Tốc độ nào cũng lớn gấp $\sqrt3$, mà thời gian để đổi tốc độ lại ngắn đi $\sqrt3$ lần. Muốn vậy phải có lực lớn gấp $\sqrt3\cdot\sqrt3=3$ lần.
 
-| Xuất phát | Hai ấm trà làm gì | Giá trị riêng $\lambda$ | Số vòng trong cùng thời gian, $\sqrt\lambda$ |
+| Xuất phát | Hai ấm trà làm gì | Giá trị riêng $\lambda$ | Số lượt lắc trong cùng thời gian, $\sqrt\lambda$ |
 |---|---|---|---|
 | $(1;1)$ | Đi cùng nhau | $1$ | $1$ |
 | $(1;-1)$ | Một ấm sang phải, một ấm sang trái | $3$ | $1{,}73$ |
@@ -99,7 +99,7 @@ Trong tích này, $Q^{\mathsf T}$ xóa đi đúng những gì $Q$ làm. Bình th
 
 Hai ấm trà chẳng chứng minh được gì cho năm mươi ấm. Nhưng đã có **định lý phổ**: mọi ma trận đối xứng gồm các số thực đều viết được thành $Q\Lambda Q^{\mathsf T}$, với $Q$ trực giao và $\Lambda$ gồm các số thực. Danh sách những số trong $\Lambda$ gọi là **phổ** của ma trận.
 
-Vì sao lúc nào cũng có đủ các phương vuông góc? Truyện trước cho biết một ma trận đối xứng có ít nhất một vector riêng $\mathbf q$. Bây giờ hãy xét căn phòng gồm mọi mũi tên vuông góc với $\mathbf q$. Nếu $\mathbf w$ ở trong căn phòng ấy thì lời đáp cho nó cũng ở trong đó:
+Vì sao lúc nào cũng có đủ các phương vuông góc? Ma trận vuông nào cũng có ít nhất một giá trị riêng, nếu ta chấp nhận cả những số có $i$. Với ma trận đối xứng, truyện trước cho biết đó là số thực, nên có ít nhất một vector riêng $\mathbf q$ vẽ được ra giấy. Bây giờ hãy xét căn phòng gồm mọi mũi tên vuông góc với $\mathbf q$. Nếu $\mathbf w$ ở trong căn phòng ấy thì lời đáp cho nó cũng ở trong đó:
 
 $$(A\mathbf w)\cdot\mathbf q=\mathbf w\cdot(A\mathbf q)=\lambda\,(\mathbf w\cdot\mathbf q)=0$$
 

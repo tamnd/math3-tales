@@ -19,7 +19,7 @@ $$K=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$$
 
 Alice stopped the teapots, pulled both of them one step to the right, and let go. They ran to the left together, and back together, like two people who carry one ladder. Then she pulled them one step towards each other. Now they went apart and came back, each the mirror image of the other, and they were quicker.
 
-Why do these two starts stay tidy? If the answer lies on the same line as the push, the springs pull the teapots back along this line. Nothing leads away from the line, so they stay on it for ever. And if the springs pull three times as hard, the motion is quicker, though not three times. It makes $\sqrt3\approx1.73$ swings while the other one makes a single swing.
+Why do these two starts stay tidy? If the answer lies on the same line as the push, the springs pull the teapots back along this line. Nothing leads away from the line, so they stay on it for ever. And if the springs pull three times as hard, the motion is quicker, though not three times. It makes $\sqrt3\approx1.73$ swings while the other one makes a single swing. To see this, imagine a film of the slow swing that runs $\sqrt3$ times too fast. Each speed is $\sqrt3$ times as large, and it has to change in a time that is $\sqrt3$ times as short. That takes $\sqrt3\cdot\sqrt3=3$ times the force.
 
 | Start | What the teapots do | Eigenvalue $\lambda$ | Swings in the same time, $\sqrt\lambda$ |
 |---|---|---|---|
@@ -99,7 +99,7 @@ In this product, $Q^{\mathsf T}$ undoes what $Q$ does. Usually it is hard work t
 
 Two teapots prove nothing about fifty. But here is the **spectral theorem**: each symmetric matrix of real numbers can be written as $Q\Lambda Q^{\mathsf T}$, with an orthogonal $Q$ and real numbers in $\Lambda$. The list of these numbers is called the **spectrum** of the matrix.
 
-Why are there always enough perpendicular directions? A symmetric matrix has at least one eigenvector $\mathbf q$, as we know from the last tale. Now look at the room of all arrows that are perpendicular to $\mathbf q$. If $\mathbf w$ lies in this room, then its answer lies there too:
+Why are there always enough perpendicular directions? Every square matrix has at least one eigenvalue, if numbers with an $i$ are allowed. In a symmetric matrix it is real, as we know from the last tale, so there is at least one eigenvector $\mathbf q$ that we can draw. Now look at the room of all arrows that are perpendicular to $\mathbf q$. If $\mathbf w$ lies in this room, then its answer lies there too:
 
 $$(A\mathbf w)\cdot\mathbf q=\mathbf w\cdot(A\mathbf q)=\lambda\,(\mathbf w\cdot\mathbf q)=0$$
 

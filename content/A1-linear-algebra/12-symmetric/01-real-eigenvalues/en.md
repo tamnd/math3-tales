@@ -107,11 +107,11 @@ $$(A\mathbf x)\cdot\mathbf y=\mathbf x\cdot(A\mathbf y)$$
 
 ![Figure 6. The same two arrows, multiplied twice. For the springs both ways give 3. For a matrix that is not symmetric they give 14 and 9.](figs/06-en.svg)
 
-It is true because of the fold. Multiply everything out, and the left side is the sum of all pieces $a_{ij}x_jy_i$. On the right side the same two numbers $x_j$ and $y_i$ meet the number $a_{ji}$. In a symmetric matrix these are equal, piece by piece. If only one pair of numbers in the matrix is not equal, you can find two arrows for which the rule fails. So this rule belongs to the symmetric matrices, and to no others.
+It is true because of the fold. Multiply everything out, and the left side is the sum of all pieces $a_{ij}x_jy_i$. On the right side the same two numbers $x_j$ and $y_i$ meet the number $a_{ji}$. In a symmetric matrix these are equal, piece by piece. If only one pair of numbers in the matrix is not equal, take the two arrows of length $1$ on the axes $i$ and $j$ of that pair. They pick out exactly these two numbers, and the rule fails. So this rule belongs to the symmetric matrices, and to no others.
 
 ## Why no i can get in
 
-Suppose that there is an eigenvalue $\lambda$ with an $i$ in it, and an eigenvector $\mathbf v$ with it: $A\mathbf v=\lambda\mathbf v$. Now write $-i$ in place of each $i$. This gives the **conjugate**, marked with a bar, which is the mirror image of a number across the line of ordinary numbers. The matrix has no $i$, so it does not change, and we get $A\bar{\mathbf v}=\bar\lambda\bar{\mathbf v}$.
+Suppose that there is an eigenvalue $\lambda$ with an $i$ in it, and an eigenvector $\mathbf v$ with it: $A\mathbf v=\lambda\mathbf v$. Now write $-i$ in place of each $i$. This gives the **conjugate**, marked with a bar, which is the mirror image of a number across the line of the ordinary numbers, which are called real. The matrix has no $i$, so it does not change, and we get $A\bar{\mathbf v}=\bar\lambda\bar{\mathbf v}$.
 
 ![Figure 7. A number and its mirror image. They can only be equal on the line of the real numbers.](figs/07-en.svg)
 
@@ -145,7 +145,7 @@ Oliver now had a rule and wanted to use it backwards. If the eigenvalues are rea
 
 ![Figure 9. One rule gives both results. The first line of each box is the thing, and the second line is what we know about it.](figs/09-en.svg)
 
-Oliver wrote to Frederick on one of his own slips. The pushes with a straight answer are $(1,1)$ and $(1,-1)$. With fifty teapots the numbers will still be real, and pushes with different numbers will still be perpendicular. Nothing will swing itself off the rail. On the back of the slip stood this:
+Oliver wrote to Frederick on one of his own slips. The pushes with a straight answer are $(1,1)$ and $(1,-1)$. With fifty teapots the numbers will still be real, and pushes with different numbers will still be perpendicular. No $i$ will ever swing a teapot off the rail. On the back of the slip stood this:
 
 ::: {.verse}
 **The Fold**

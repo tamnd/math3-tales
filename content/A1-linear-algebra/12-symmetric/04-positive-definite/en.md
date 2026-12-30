@@ -44,7 +44,7 @@ The soup needed no table. It found the direction $(1,-1)$ at once, ran down ther
 
 ## Bowl, trough and saddle
 
-The height is a quadratic form, $\mathbf x\cdot A\mathbf x$, and in the last tale we saw that on its own axes it is $\lambda_1u^2+\lambda_2v^2$. The plate has the matrix $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ with the eigenvalues $3$ and $-1$. That is what the minus sign does: along one axis the clay goes down instead of up. The surface is called a **saddle**, because a rider sits on the way down and has a rise in front and behind.
+The height is a quadratic form, $\mathbf x\cdot A\mathbf x$, and in the last tale we saw that on its own axes it is $\lambda_1u^2+\lambda_2v^2$. The plate has the matrix $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ with the eigenvalues $3$ and $-1$. That is what the minus sign does: along one axis the clay goes down instead of up. The surface is called a **saddle**, because the legs of a rider hang down on both sides, and there is a rise in front and behind.
 
 If all eigenvalues are positive, each step away from the middle goes up. Then the symmetric matrix $A$ is called **positive definite**. In one line: $\mathbf x\cdot A\mathbf x>0$ for every arrow $\mathbf x$ except the zero arrow. Between the bowl and the saddle stands the **trough**. It goes down nowhere, but it is level along one line. Its matrix is only **positive semidefinite**: the value is never negative, but it can be $0$ away from the middle.
 
@@ -71,7 +71,7 @@ There are infinitely many directions, and nobody can walk them all. Fortunately 
 
 ![Figure 3. The five tests with the numbers of a bowl and of the soup plate. For each matrix they all give the same answer.](figs/03-en.svg)
 
-These are not five kinds of bowl. They are five doors to the same room, and whoever gets through one of them could have taken any other. The corners work because a part of a bowl is a bowl. If you allow only points with $y=0$, the marble must come home there too, and that is the form of the smaller square. The determinant of each such square is the product of its eigenvalues, so it must be positive.
+These are not five kinds of bowl. They are five doors to the same room, and whoever gets through one of them could have taken any other. The corners work because a part of a bowl is a bowl. If you allow only points with $y=0$, the marble must come home there too, and that is the form of the smaller square. The determinant of each such square is the product of its eigenvalues, so it must be positive. It works the other way round too, because each pivot is one corner determinant divided by the one before it. Here $\tfrac32$ is $3$ divided by $2$. If all corners are positive, so are all pivots, and then the form is a sum of squares with positive numbers in front.
 
 ![Figure 4. The corner squares of a matrix with three rows. Their determinants are 2, 3 and 4, so this matrix is positive definite.](figs/04-en.svg)
 

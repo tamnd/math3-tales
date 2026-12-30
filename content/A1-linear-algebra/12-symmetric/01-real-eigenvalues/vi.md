@@ -107,7 +107,7 @@ $$(A\mathbf x)\cdot\mathbf y=\mathbf x\cdot(A\mathbf y)$$
 
 ![Hình 6. Cùng hai mũi tên, nhân theo hai cách. Với lò xo, cả hai cách đều cho 3. Với một ma trận không đối xứng, ta được 14 và 9.](figs/06-vi.svg)
 
-Quy tắc đúng là nhờ nếp gấp. Nhân hết ra, vế trái là tổng của mọi mảnh $a_{ij}x_jy_i$. Ở vế phải, vẫn hai số $x_j$ và $y_i$ ấy nhưng lại gặp số $a_{ji}$. Trong ma trận đối xứng, hai số $a$ này bằng nhau, nên từng mảnh bằng nhau. Chỉ cần một cặp số trong ma trận không bằng nhau là đã có hai mũi tên làm quy tắc sai. Vì thế quy tắc này là của riêng các ma trận đối xứng.
+Quy tắc đúng là nhờ nếp gấp. Nhân hết ra, vế trái là tổng của mọi mảnh $a_{ij}x_jy_i$. Ở vế phải, vẫn hai số $x_j$ và $y_i$ ấy nhưng lại gặp số $a_{ji}$. Trong ma trận đối xứng, hai số $a$ này bằng nhau, nên từng mảnh bằng nhau. Nếu trong ma trận có một cặp số không bằng nhau, hãy lấy hai mũi tên dài $1$ nằm trên trục thứ $i$ và trục thứ $j$ ứng với cặp ấy. Hai vế khi đó cho đúng hai số này, và quy tắc sai. Vì thế quy tắc này là của riêng các ma trận đối xứng.
 
 ## Vì sao không chữ i nào lọt vào được
 
@@ -145,7 +145,7 @@ Có quy tắc trong tay, Oliver muốn dùng nó theo chiều ngược lại. C�
 
 ![Hình 9. Một quy tắc cho cả hai kết quả. Dòng đầu mỗi ô là sự vật, dòng sau là điều ta biết về nó.](figs/09-vi.svg)
 
-Oliver viết câu trả lời lên một mẩu giấy của chính ông Frederick. Những cú đẩy được trả lời thẳng là $(1;1)$ và $(1;-1)$. Có năm mươi ấm thì các giá trị riêng vẫn là số thực, và những cú đẩy có giá trị riêng khác nhau vẫn vuông góc. Sẽ không ấm nào tự lắc đến mức văng khỏi ray. Mặt sau mẩu giấy là bài thơ này:
+Oliver viết câu trả lời lên một mẩu giấy của chính ông Frederick. Những cú đẩy được trả lời thẳng là $(1;1)$ và $(1;-1)$. Có năm mươi ấm thì các giá trị riêng vẫn là số thực, và những cú đẩy có giá trị riêng khác nhau vẫn vuông góc. Sẽ không có chữ $i$ nào hất một ấm trà văng khỏi ray. Mặt sau mẩu giấy là bài thơ này:
 
 ::: {.verse}
 **Nếp gấp**

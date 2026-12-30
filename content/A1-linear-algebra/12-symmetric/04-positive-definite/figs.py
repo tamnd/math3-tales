@@ -7,7 +7,7 @@ from sums import BOWL, CORNERS, FLAT, LOWEST, NARROW, PLATE, B, det, form, way_d
 SHELL = (239, 227, 200)
 TEXT = {
     'en': dict(
-        c=',', walks=['left and right', 'front and back', 'slant', 'the other slant'], middle='middle', height='The height above the table, seen from the side. One dot for each step.',
+        c=',', walks=['left and right', 'front and back', 'slant', 'the other slant'], middle='middle', height='The height above or below the middle, seen from the side. One dot for each step.',
         kinds=['bowl', 'trough', 'saddle'], definite=['positive definite', 'semidefinite', 'indefinite'], values='eigenvalues', to='and',
         tests=['every direction', 'eigenvalues', 'A = RᵀR', 'corner determinants', 'pivots'], good=['x² + y² + (x + y)²', '3 and 1', 'R has 3 rows', '2 and 3', '2 and 3/2'],
         bad=['−2 at (1, −1)', '3 and −1', 'no such R', '1 and −3', '1 and −3'], bowl='the bowl', plate='the soup plate', low='lowest point', heights='height above the lowest point', steps='steps', det='determinant',
@@ -20,7 +20,7 @@ TEXT = {
                 'Two maps: in the nearly round bowl the way to the middle has 4 steps, and in the narrow bowl it goes to and fro in 35 steps',
                 'The road from the form as a height over the signs of the eigenvalues and the five tests to the lowest point']),
     'vi': dict(
-        c=';', walks=['trái và phải', 'trước và sau', 'đường chéo', 'đường chéo kia'], middle='chính giữa', height='Độ cao so với mặt bàn, nhìn từ bên cạnh. Mỗi chấm là một bước.',
+        c=';', walks=['trái và phải', 'trước và sau', 'đường chéo', 'đường chéo kia'], middle='chính giữa', height='Độ cao so với giữa đĩa, nhìn từ bên cạnh. Mỗi chấm là một bước.',
         kinds=['bát', 'máng', 'yên ngựa'], definite=['xác định dương', 'nửa xác định dương', 'không xác định dấu'], values='giá trị riêng', to='và',
         tests=['mọi hướng', 'giá trị riêng', 'A = RᵀR', 'định thức con chính', 'phần tử trụ'], good=['x² + y² + (x + y)²', '3 và 1', 'R có 3 hàng', '2 và 3', '2 và 3/2'],
         bad=['−2 tại (1; −1)', '3 và −1', 'không có R', '1 và −3', '1 và −3'], bowl='chiếc bát', plate='đĩa xúp', low='điểm thấp nhất', heights='cao hơn điểm thấp nhất', steps='bước', det='định thức',

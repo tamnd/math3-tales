@@ -172,4 +172,4 @@ Dấu $\ge$ nghĩa là "lớn hơn hoặc bằng", và các giá trị riêng đ
 
 **Đoán đủ gần là được.** John William Strutt, sau này là Huân tước Rayleigh, bắt đầu viết cuốn sách về âm thanh trong một chuyến đi trên sông Nin, mùa đông 1872 sang 1873. Tập một ra mắt năm 1877. Trong đó, ông tính xem một dao động kéo dài bao lâu, từ một hình dạng chỉ là giả định. Ông viết rằng kết quả chỉ khác sự thật những lượng phụ thuộc vào bình phương các sai lệch của hình dạng. Ông cũng viết rằng kết quả nằm giữa dao động lâu nhất và dao động mau nhất vốn có của vật. Năm 1904, ông nhận giải Nobel nhờ tìm ra khí argon.
 
-*Nguồn: J. W. Strutt, Baron Rayleigh, "The Theory of Sound", tập 1, 1877, mục 88 và 89, và MacTutor, University of St Andrews, tiểu sử Lord Rayleigh.*
+*Nguồn: J. W. Strutt, Baron Rayleigh, "The Theory of Sound", tập 1, 1877, mục 88 và 89, và MacTutor, Đại học St Andrews, tiểu sử Lord Rayleigh.*

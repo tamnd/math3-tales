@@ -175,4 +175,4 @@ $a_{ij}$ và $\ell_{ij}$ là các số ở hàng $i$, cột $j$ của $A$ và c�
 
 **Người sĩ quan và cách làm gọn.** André-Louis Cholesky là một sĩ quan Pháp làm nghề đo đạc đất đai. Năm 1905, ông về cơ quan bản đồ của quân đội. Ở đó người ta đang tìm một cách vừa đơn giản, vừa nhanh, vừa chính xác để khớp cả một lưới tam giác lớn bằng phương pháp bình phương tối thiểu. Ông đã nghĩ ra cách ấy. Mùa đông 1907 sang 1908, ông đo các tam giác giữa tuyết trên núi đảo Crete. Ông mất vì vết thương ngày 31 tháng 8 năm 1918. Năm 1924, thiếu tá Benoit, một đồng đội, công bố phương pháp này, nhưng ít ai để ý. Mãi đến năm 1948, Fox, Huskey và Wilkinson mới khảo sát nó trong một bài báo.
 
-*Nguồn: MacTutor, University of St Andrews, tiểu sử André-Louis Cholesky.*
+*Nguồn: MacTutor, Đại học St Andrews, tiểu sử André-Louis Cholesky.*

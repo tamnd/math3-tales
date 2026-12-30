@@ -115,7 +115,7 @@ If you kept the fourth bowl, do not be sad. All four numbers of its matrix are p
 | 2 | $A=Q\Lambda Q^{\mathsf T}$: measure along the axes, stretch, put together again | Two teapots and their two tunes | If an eigenvalue repeats, you must choose perpendicular axes yourself |
 | 3 | A symmetric matrix draws an egg, with the half axes $\sqrt{c/\lambda}$ | The paper turns, and the egg lies still | The large eigenvalue belongs to the short axis |
 | 4 | All eigenvalues are positive exactly when the surface is a bowl | A marble that comes home | Positive entries prove nothing, and a corner determinant $0$ hides what comes after it |
-| 5 | A bowl splits into two halves, $A=LL^{\mathsf T}$ | A mould and its mirror image | If the root of a number that is not positive turns up, the matrix is no bowl |
+| 5 | A bowl splits into two halves, $A=LL^{\mathsf T}$ | A mould and its mirror image | If a number under a root is not positive, the matrix is no bowl |
 | 6 | The Rayleigh quotient finds the axes by a contest | An arrow that is not taken to either side | The contest is fair only for symmetric matrices |
 
 ::: {.verse}

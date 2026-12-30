@@ -71,7 +71,7 @@ Có vô số hướng, không ai đi thử hết được. May thay, có năm c�
 
 ![Hình 3. Năm cách kiểm tra với các số của một chiếc bát và của đĩa xúp. Với mỗi ma trận, cả năm cách cho cùng một câu trả lời.](figs/03-vi.svg)
 
-Đây không phải là năm loại bát. Đây là năm cánh cửa vào cùng một căn phòng, ai qua được một cửa thì cửa nào cũng qua được. Cách dùng định thức đúng là vì một phần của chiếc bát vẫn là bát. Nếu chỉ cho phép những điểm có $y=0$ thì viên bi vẫn phải về đáy, và phần ấy có ma trận là hình vuông nhỏ hơn. Định thức của mỗi hình vuông như vậy bằng tích các giá trị riêng của nó, nên phải dương.
+Đây không phải là năm loại bát. Đây là năm cánh cửa vào cùng một căn phòng, ai qua được một cửa thì cửa nào cũng qua được. Cách dùng định thức đúng là vì một phần của chiếc bát vẫn là bát. Nếu chỉ cho phép những điểm có $y=0$ thì viên bi vẫn phải về đáy, và phần ấy có ma trận là hình vuông nhỏ hơn. Định thức của mỗi hình vuông như vậy bằng tích các giá trị riêng của nó, nên phải dương. Chiều ngược lại cũng đúng, vì mỗi phần tử trụ bằng một định thức chia cho định thức đứng ngay trước. Ở đây $\tfrac32$ là $3$ chia cho $2$. Mọi định thức ở góc đều dương thì mọi phần tử trụ cũng dương, và dạng toàn phương là tổng các bình phương với những số dương đứng trước.
 
 ![Hình 4. Các hình vuông ở góc của một ma trận ba hàng. Định thức của chúng là 2, 3 và 4, nên ma trận này xác định dương.](figs/04-vi.svg)
 
