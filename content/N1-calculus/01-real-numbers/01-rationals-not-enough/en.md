@@ -17,7 +17,7 @@ Oliver looked across at the landing, where a table stood ready with a pancake on
 
 ## A crowd of marks
 
-The river is a hundred metres wide, and Fenoth called this distance one length. Two white posts stand on this bank, one length apart, and two on the other bank, so that the four of them are the corners of a square. The rope starts at the first post, which is mark $0$, and goes to the post at the opposite corner, where the gate is. After that it runs on for a while over the reeds, out of habit.
+The river is a hundred metres wide, and Fenoth called this distance one length. Two white posts stand on this bank, one length apart, and two on the other bank, so that the four of them are the corners of a square. The rope starts at the first post, which is mark $0$, and goes to the post at the opposite corner, where the gate is. After that it runs on for a while over the reeds, where the water is shallow but still deep enough for a ferry that has gone too far.
 
 ![Figure 1. The crossing from above. The number on a mark says how many lengths it is from the start, measured along the rope.](figs/01-en.svg)
 
@@ -52,7 +52,7 @@ Euclid the cat had no opinion about bolts. He looked at the four centimetres, di
 | "Not yet," said she who ran the boat.
 | "Not yet," the gate replied.
 | The cat said nothing, shook one paw,
-| And dined on the other side.
+| And dined the other side.
 |
 | For near is near enough for cats,
 | For pancakes and for tea,
@@ -82,7 +82,7 @@ That is a great saving of rope. A mark can now be tried without a ferry: multipl
 | 17/12 | 289 | 288 | 1 too many |
 | 41/29 | 1681 | 1682 | 1 too few |
 
-One tile! Oliver found this rather personal. A hundred tiles would have been bad luck, but one tile looked like a joke that somebody was making on purpose. He asked the ferry's calculator, which said $1.41421356$. But that is a mark like the others, namely $141\,421\,356$ over $100\,000\,000$, and its square is a little less than $2$. The calculator had not arrived. It had only run out of window.
+One tile! Oliver found this rather personal. A hundred tiles would have been bad luck, but one tile looked like a joke that somebody was making on purpose. He asked the ferry's calculator, which said $1.41421356$. But that is a mark like the others, namely $141\,421\,356$ over $100\,000\,000$, and its square is a little less than $2$. The calculator had not arrived. It had stopped because its window was full.
 
 ## Why no fraction will do
 
@@ -90,23 +90,23 @@ You cannot try all fractions, but you can sort them into two baskets. First shor
 
 **The top is odd**, as in $7/5$. An odd number times itself is odd: $7\cdot7=49$. But $2b^2$ is twice something, so it is even. An odd number of tiles is never the same as an even number of tiles. The whole basket is out.
 
-**The top is even**, as in $24/17$, and then the bottom is odd. Here $a^2=576$ and $2b^2=578$, both of them even, so we have to look one step deeper. Halve them both: $288$ and $289$. Half of $a^2$ is still even, because an even top is $2c$ for some whole number $c$, its square is $4c^2$, and half of that is $2c^2$. The other half is $b^2$, and an odd bottom has an odd square. Even against odd once more. The second basket is out too.
+**The top is even**, as in $24/17$, and then the bottom is odd. Here $a^2=576$ and $2b^2=578$, both of them even, so we have to look one step deeper. Halve them both: $288$ and $289$. Half of $a^2$ is still even, because an even top is $2c$ for some whole number $c$, its square is $4c^2$, and half of that is $2c^2$. Half of $2b^2$ is $b^2$, and an odd bottom has an odd square. Even against odd once more. The second basket is out too.
 
 ![Figure 5. Two baskets hold all the fractions. In each of them an even number would have to be equal to an odd one.](figs/05-en.svg)
 
 There is no third basket. The number $x$ with $x^2=2$ is not a fraction, and the gate has no mark. No sixth try would have helped, nor a six-millionth.
 
-It is not the fault of rope or of slanting. If the square on the rope had the area $9/4$, the gate would stand exactly at $3/2$. Some landings are lucky. A landing with area $2$ is not, and it stands at the end of the plainest square in the world.
+It is not the fault of rope or of slanting. If the square on the rope had the area $9/4$, the gate would stand exactly at $3/2$. This landing has no such luck, although it stands at the corner of the plainest square in the world.
 
 ## No last mark
 
-Oliver had a second plan. If the gate has no mark, then stop at the last mark before it, and let the blacksmith make a longer ring. It is a sensible plan. It needs only that there be a last mark.
+Oliver had a second plan. If the gate has no mark, then stop at the last mark before it, and let the blacksmith make a longer ring, for a long ring forgives a small miss. It is a sensible plan. It needs only that there be a last mark.
 
 Alice knew a recipe that takes a mark $a/b$ and gives another:
 
 $$\frac ab\ \longrightarrow\ \frac{2a+2b}{a+2b}$$
 
-It turns $7/5$ into $24/17$. Look at the tiles before and after. Before, $49-50=-1$. After, $576-578=-2$. The number has doubled, but the sign has stayed, and this happens always. When you multiply out, the terms with $ab$ cancel, and
+For $7/5$ the new top is $14+10=24$ and the new bottom is $7+10=17$. Look at the tiles before and after. Before, $49-50=-1$. After, $576-578=-2$. The number has doubled, but the sign has stayed, and this happens always. Multiply out: the large square is $4a^2+8ab+4b^2$, and the two small ones together are $2a^2+8ab+8b^2$. Take the second from the first. The terms with $ab$ cancel, and what is left is
 
 $$(2a+2b)^2-2(a+2b)^2=2\,(a^2-2b^2).$$
 
@@ -120,7 +120,7 @@ Call any mark the last one before the gate, and the recipe hands you a later one
 
 ![Figure 6. The recipe from both sides. From the left and from the right the marks come nearer to the gate, and none of them is the nearest.](figs/06-en.svg)
 
-After four steps from each side the ferry can stop at $41/29$ or at $58/41$, and these are $1/1189$ of a length apart, about eight centimetres. Four steps later it would be less than a tenth of a millimetre. A blacksmith would be content with that, and so would an engineer, for whom $1.4142$ is a perfectly good answer. A computer has to be more careful. It stores a fraction when you ask for the root of $2$, so a program that waits until the square is exactly $2$ may wait for ever. This is why programs ask whether two numbers are near enough and not whether they are equal.
+Let the recipe start at $1$ on one side and at $2$ on the other. After four steps from each side the ferry can stop at $41/29$ or at $58/41$, and these are $1/1189$ of a length apart, about eight centimetres. Four steps later it would be less than a tenth of a millimetre. A blacksmith would be content with that, and so would an engineer, for whom $1.4142$ is a perfectly good answer. A computer has to be more careful. When you ask it for the root of $2$, the number that it stores is a fraction, and we have just seen that the square of a fraction is never $2$. So a program that waits until the square is exactly $2$ may wait for ever. This is why programs ask whether two numbers are near enough and not whether they are equal.
 
 And how wide is the hole at the gate? Any piece of rope with a width has marks in it. So the hole has no width at all. You could not find it with a glass, or push a thread through it. It is exactly wide enough to keep out a ferry.
 

@@ -2,7 +2,7 @@
 title: Bến đò không có vạch
 form: 2
 quote: "Đò này chưa để lạc ai bao giờ. Khách kẹt ở đâu, nhà đò biết chính xác đến từng sợi tóc."
-by: "Bảng thông báo trên con đò ở bến đầu tiên"
+by: "Bảng thông báo trên con đò ở bến thứ nhất"
 ---
 
 Con đò trên sông Dài có nội quy cho đủ mọi việc, trừ việc cập bến. Đò treo vào một sợi dây to, căng chéo từ bờ này sang bờ kia, vì nước sông thứ gì cũng đẩy xuôi, và đã lâu rồi con đò thôi không cãi nhau với nước nữa. Đứng cạnh sợi dây là bà Fenoth, người lái đò, mặc chiếc áo khoác mười một túi. Đứng cạnh bà Fenoth là một cái cần sắt, trên treo tấm biển: "Xin đừng tựa vào đây."
@@ -17,7 +17,7 @@ Oliver nhìn sang bến. Ở đó đã bày sẵn một cái bàn với một ch
 
 ## Một đám đông toàn vạch
 
-Sông rộng một trăm mét, và bà Fenoth gọi quãng ấy là một sải sông. Bờ bên này có hai cột trắng cách nhau một sải, bờ bên kia cũng hai cột như thế, bốn cột làm thành bốn góc của một hình vuông. Dây bắt đầu từ cột thứ nhất, chỗ ấy là vạch $0$, rồi chạy chéo tới cột ở góc đối diện, nơi có cánh cổng. Qua cổng rồi, dây còn chạy thêm một quãng trên bãi sậy, chắc là do quen chân.
+Sông rộng một trăm mét, và bà Fenoth gọi quãng ấy là một sải sông. Sải tay người chỉ hơn mét rưỡi, nhưng sông thì dài tay hơn người. Bờ bên này có hai cột trắng cách nhau một sải, bờ bên kia cũng hai cột như thế, bốn cột làm thành bốn góc của một hình vuông. Dây bắt đầu từ cột thứ nhất, chỗ ấy là vạch $0$, rồi chạy chéo tới cột ở góc đối diện, nơi có cánh cổng. Qua cổng rồi, dây còn chạy thêm một quãng trên bãi sậy. Nước ở đó nông, nhưng vẫn đủ cho một con đò lỡ đi quá đà.
 
 ![Hình 1. Khúc sông nhìn từ trên cao. Số ghi ở mỗi vạch cho biết vạch ấy cách chỗ xuất phát mấy sải, đo dọc theo dây.](figs/01-vi.svg)
 
@@ -57,7 +57,7 @@ Mèo Euclid thì chẳng bận tâm đến then. Chú nhìn quãng bốn xentim�
 | Với mèo, gần là đủ,
 | Với bánh cũng thế mà.
 | Với then, gần là trượt,
-| Cả đò chưa ai qua.
+| Khách ngửi bánh từ xa.
 :::
 
 ## Con số của bến đò
@@ -70,7 +70,7 @@ Hình vuông mới chứa vừa đúng bốn nửa như thế, vậy diện tíc
 
 $$x^2=2.$$
 
-Thế là đỡ được khối công kéo đò. Từ giờ muốn thử một vạch thì cứ ngồi trên bờ, lấy số ấy nhân với chính nó rồi xem có ra $2$ hay không. Với $7/5$ ta được $49/25$, mà $2$ thì phải là $50/25$, vậy còn thiếu một phần hai mươi lăm. Với phân số $a/b$ nói chung, câu hỏi là $a^2$ và $2b^2$ có phải cùng một số nguyên hay không. Nói bằng gạch lát: có $a$ hàng gạch, mỗi hàng $a$ viên, ta có xếp lại được thành hai hình vuông bằng nhau, mỗi hình $b$ hàng, mỗi hàng $b$ viên, hay không?
+Thế là đỡ được khối công kéo đò. Từ giờ muốn thử một vạch thì cứ ngồi trên bờ, lấy số ấy nhân với chính nó rồi xem có ra $2$ hay không. Với $7/5$ ta được $49/25$, mà $2$ thì phải là $50/25$, vậy còn thiếu một phần hai mươi lăm. Với phân số $a/b$ nói chung, câu hỏi là $a^2$ có bằng $2b^2$ hay không. Nói bằng gạch lát thì thế này. Ta có một hình vuông gồm $a$ hàng gạch, mỗi hàng $a$ viên. Gỡ hết ra, liệu có xếp lại được vừa khéo thành hai hình vuông bằng nhau, mỗi hình $b$ hàng, mỗi hàng $b$ viên?
 
 ![Hình 4. Vạch 7/5 tính bằng gạch. Hình vuông lớn có 49 viên, hai hình vuông nhỏ cần 50 viên.](figs/04-vi.svg)
 
@@ -82,7 +82,7 @@ Thế là đỡ được khối công kéo đò. Từ giờ muốn thử một v
 | 17/12 | 289 | 288 | thừa 1 |
 | 41/29 | 1681 | 1682 | thiếu 1 |
 
-Có mỗi một viên gạch! Oliver thấy như mình bị trêu. Lệch một trăm viên thì còn bảo là xui, chứ lệch đúng một viên, lần nào cũng một viên, thì trông như có ai cố tình đùa. Cậu hỏi cái máy tính bỏ túi của nhà đò, và máy đáp $1{,}41421356$. Nhưng đó cũng chỉ là một vạch như mọi vạch khác, vạch $141\,421\,356$ trên $100\,000\,000$, và bình phương của nó hơi nhỏ hơn $2$. Máy tính cũng chưa cập bến. Nó chỉ hết chỗ trên màn hình.
+Có mỗi một viên gạch! Oliver thấy như mình bị trêu. Lệch một trăm viên thì còn bảo là xui, chứ lệch đúng một viên, lần nào cũng một viên, thì trông như có ai cố tình đùa. Cậu hỏi cái máy tính bỏ túi của nhà đò, và máy đáp $1{,}41421356$. Nhưng đó cũng chỉ là một vạch như mọi vạch khác, vạch $141\,421\,356$ trên $100\,000\,000$, và bình phương của nó nhỏ hơn $2$ một chút xíu. Máy tính cũng chưa cập bến. Nó dừng lại vì màn hình đã đầy.
 
 ## Vì sao không phân số nào vừa
 
@@ -92,21 +92,21 @@ Không ai thử hết được mọi phân số, nhưng ta chia được chúng 
 
 **Tử là số chẵn**, như $24/17$, và khi ấy mẫu là số lẻ. Ở đây $a^2=576$, $2b^2=578$, cả hai đều chẵn, nên ta phải nhìn sâu thêm một bước. Chia đôi cả hai: $288$ và $289$. Một nửa của $a^2$ vẫn là số chẵn, vì tử chẵn thì viết được thành $2c$ với $c$ là số nguyên, bình phương lên là $4c^2$, chia đôi còn $2c^2$. Một nửa của $2b^2$ là $b^2$, mà mẫu lẻ thì bình phương cũng lẻ. Lại chẵn chọi với lẻ. Rổ thứ hai cũng bị loại.
 
-![Hình 5. Hai cái rổ đựng hết mọi phân số. Ở rổ nào, một số chẵn cũng phải bằng một số lẻ thì mới xong.](figs/05-vi.svg)
+![Hình 5. Hai cái rổ đựng hết mọi phân số. Rổ nào cũng đòi một số chẵn phải bằng một số lẻ.](figs/05-vi.svg)
 
 Không có rổ thứ ba. Số $x$ với $x^2=2$ không phải là phân số, và cánh cổng không có vạch. Thử lần thứ sáu cũng vô ích, mà thử lần thứ sáu triệu cũng vậy.
 
-Lỗi không phải tại sợi dây, cũng không phải tại căng chéo. Nếu hình vuông dựng trên dây có diện tích $9/4$ thì cổng sẽ nằm đúng ở vạch $3/2$. Có những bến gặp may. Bến có diện tích $2$ thì không, dù bến ấy nằm ở góc của hình vuông giản dị nhất trần đời.
+Lỗi không phải tại sợi dây, cũng không phải tại căng chéo. Nếu hình vuông dựng trên dây có diện tích $9/4$ thì cổng sẽ nằm đúng ở vạch $3/2$. Bến này không gặp may như thế, dù nó nằm ở góc của hình vuông giản dị nhất trần đời.
 
 ## Không có vạch cuối cùng
 
-Oliver còn một kế nữa. Cổng không có vạch thì ta dừng ở vạch cuối cùng trước cổng, rồi nhờ thợ rèn làm cho cái vòng dài hơn. Kế ấy nghe rất phải. Chỉ cần trước cổng có một vạch cuối cùng.
+Oliver còn một kế nữa. Cổng không có vạch thì ta dừng ở vạch cuối cùng trước cổng, rồi nhờ thợ rèn làm cho cái vòng dài hơn, vì vòng dài thì hụt một chút cũng không sao. Kế ấy nghe rất phải. Có điều, muốn dùng nó thì trước cổng phải có một vạch cuối cùng đã.
 
 Alice biết một công thức biến vạch $a/b$ thành một vạch khác:
 
 $$\frac ab\ \longrightarrow\ \frac{2a+2b}{a+2b}$$
 
-Công thức này biến $7/5$ thành $24/17$. Hãy đếm gạch trước và sau. Trước: $49-50=-1$. Sau: $576-578=-2$. Con số tăng gấp đôi, còn dấu thì giữ nguyên, và lần nào cũng thế. Khi khai triển, các số hạng có $ab$ triệt tiêu, còn lại
+Với $7/5$, tử mới là $14+10=24$, mẫu mới là $7+10=17$. Hãy đếm gạch trước và sau. Trước: $49-50=-1$. Sau: $576-578=-2$. Hiệu số tăng gấp đôi, còn dấu thì giữ nguyên, và lần nào cũng thế. Cứ khai triển mà xem: hình vuông lớn là $4a^2+8ab+4b^2$, hai hình vuông nhỏ cộng lại là $2a^2+8ab+8b^2$. Lấy số trước trừ số sau, các số hạng có $ab$ triệt tiêu, còn lại
 
 $$(2a+2b)^2-2(a+2b)^2=2\,(a^2-2b^2).$$
 
@@ -120,7 +120,7 @@ Ai chỉ vào một vạch và gọi đó là vạch cuối cùng trước cổn
 
 ![Hình 6. Công thức chạy từ hai phía. Từ bên trái và từ bên phải, các vạch tiến lại gần cổng, nhưng không vạch nào là vạch gần nhất.](figs/06-vi.svg)
 
-Sau bốn bước từ mỗi phía, đò có thể dừng ở $41/29$ hoặc ở $58/41$. Hai vạch này cách nhau $1/1189$ sải, khoảng tám xentimét. Thêm bốn bước nữa thì chưa tới một phần mười milimét. Thợ rèn thấy thế là vừa ý, kỹ sư cũng vậy: với kỹ sư, $1{,}4142$ là một câu trả lời rất tốt. Máy tính thì phải cẩn thận hơn. Khi ta hỏi căn bậc hai của $2$, máy chỉ lưu một phân số, nên một chương trình đứng đợi cho bình phương bằng đúng $2$ có thể sẽ đợi mãi mãi. Bởi vậy người viết chương trình hỏi hai số có đủ gần nhau hay chưa, chứ không hỏi chúng có bằng nhau hay không.
+Cho công thức bắt đầu từ $1$ ở phía này và từ $2$ ở phía kia. Sau bốn bước từ mỗi phía, đò có thể dừng ở $41/29$ hoặc ở $58/41$. Hai vạch này cách nhau $1/1189$ sải, khoảng tám xentimét. Thêm bốn bước nữa thì chưa tới một phần mười milimét. Thợ rèn thấy thế là vừa ý, kỹ sư cũng vậy: với kỹ sư, $1{,}4142$ là một câu trả lời rất tốt. Máy tính thì phải cẩn thận hơn. Khi ta hỏi căn bậc hai của $2$, con số máy lưu lại là một phân số, mà ta vừa thấy bình phương của phân số không bao giờ bằng $2$. Vì thế một chương trình cứ đợi cho bình phương bằng đúng $2$ có thể sẽ đợi mãi mãi. Bởi vậy người viết chương trình hỏi hai số có đủ gần nhau hay chưa, chứ không hỏi chúng có bằng nhau hay không.
 
 Thế cái lỗ ở cổng rộng bao nhiêu? Khúc dây nào có bề rộng thì trong đó đã có vạch rồi. Vậy cái lỗ không có chút bề rộng nào. Soi kính lúp cũng không thấy, luồn sợi chỉ cũng không qua. Nó chỉ rộng vừa đủ để chặn một con đò.
 
@@ -135,10 +135,10 @@ Bà Fenoth cho đò quay về. Chỗ xuất phát thì có vạch, vì $0$ cũng
 
 | Giữa hai vạch có vạch chen,
 | Chen rồi lại thấy vạch len kín dần.
-| Đông như thế, đủ mười phân,
-| Ngỡ đâu trước cổng có phần một ai.
-| Kẻ thì sớm, kẻ quá dài,
-| Kẻ nào cũng gặp một vài kẻ hơn.
+| Đông vui như thể hội xuân,
+| Ngỡ đâu đúng cổng có phần một ai.
+| Kẻ còn thiếu, kẻ đã dài,
+| Vạch nào cũng có một vài gần hơn.
 | Hai bên kéo đến dập dồn,
 | Chen vai thích cánh vẫn còn một khe.
 | Khe không bề rộng, ai dè,
@@ -191,6 +191,6 @@ Chuyện hai cái rổ thường được kể thành một chứng minh phản 
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "The Indian Sulbasutras", MacTutor History of Mathematics Archive.*
 
-**Ba con số trên một phiến đất sét.** Phiến YBC 7289 trong bộ sưu tập của Đại học Yale có từ thời Babylon cổ. Trên đó vẽ một hình vuông với hai đường chéo. Cạnh ghi số $30$, còn bên đường chéo là $1;24,51,10$ và $42;25,35$, viết theo hệ đếm sáu mươi. Số thứ nhất là $1+\frac{24}{60}+\frac{51}{3600}+\frac{10}{216000}$, khoảng $1{,}414213$, số thứ hai gấp số ấy ba mươi lần. Vậy từ thuở ấy đã có người tìm được cho đường chéo này một vạch chỉ lệch chưa tới một phần triệu. Số ấy là phân số, nên cũng chỉ là thêm một vạch trước cổng mà chưa phải vạch cuối cùng.
+**Ba con số trên một phiến đất sét.** Phiến YBC 7289 trong bộ sưu tập của Đại học Yale có từ thời Babylon cổ. Trên đó vẽ một hình vuông với hai đường chéo. Cạnh ghi số $30$, còn bên đường chéo là $1;24,51,10$ và $42;25,35$, viết theo hệ đếm sáu mươi. Số thứ nhất là $1+\frac{24}{60}+\frac{51}{3600}+\frac{10}{216000}$, khoảng $1{,}414213$, số thứ hai gấp số ấy ba mươi lần. Vậy từ thuở ấy đã có người biết một vạch chỉ cách cổng chưa tới một phần triệu sải. Số ấy là phân số, nên cũng chỉ là thêm một vạch trước cổng mà chưa phải vạch cuối cùng.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Pythagoras's theorem in Babylonian mathematics", MacTutor History of Mathematics Archive.*

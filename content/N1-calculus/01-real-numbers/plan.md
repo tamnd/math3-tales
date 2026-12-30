@@ -18,7 +18,7 @@ One length is 100 metres. The river is one length wide. The rope starts at the p
 | 1.2 | Eleven rules say all that sums, products and order can do | Rules are only for school | The board in the ferry house |
 | 1.2 | Consequences: a factor below zero turns the order round, squares are never negative, 1 is above 0 | These are rules of their own | A picture in the water, a lamp with a switch |
 | 1.2 | Not each system with sums and products can have an order | More or less is always possible | The switch with 1 + 1 = 0 |
-| 1.2 | Size without side, and distance as the size of a difference | The way back counts as minus | The bill for Monday |
+| 1.2 | Size without side, and distance as the size of a difference | The way back counts as minus | The bill for the last two pulls |
 | 1.2 | Triangle inequality, with the reason and with the case of equality | A clever stop makes the way shorter | Oliver pays for each try |
 | 1.2 | The fractions obey all eleven rules and still have the hole | The rules know about the hole | An empty twelfth nail |
 | 1.3 | Upper bound, bounded | A bound must be near | Lost socks on the rope |
@@ -51,6 +51,14 @@ One length is 100 metres. The river is one length wide. The rope starts at the p
 ## Things that must agree
 
 - Marks and metres: 1 is 100 m, 3/2 is 150 m, 7/5 is 140 m, 17/12 is about 141.67 m, 41/29 is about 141.38 m, the landing is about 141.42 m.
+- Monday of week 1 (1.1): five stops, the last one at 41/29. Only the cat gets off.
+- Tuesday (1.2): the bill of 16 pennies is for the pulls from 7/5 to 3/2 and back to 7/5. Pieces under two metres are free. Four trips on foot cost 62 pennies more, 78 together.
+- Wednesday (1.3): washing day and the order. Thursday: the new rope comes in a crate. Its tooth bites at the first place that no red sock has passed, but nobody knows yet that this is the gate, so the old rope stays over the river.
+- Friday (1.4): the bell cord, and the cat on the old rope.
+- Week 2 (1.5): one side of the garden is cut from a thin sample rope with the unit 10 metres. The ferry rope stays whole. The goat gets only what is left over at the end.
+- Week 3 (1.6, 1.7): the parcel and the passenger book. Oliver writes to the makers.
+- Week 4 (1.8): the second crate comes, from the other shed. Both ropes are tried, and the first passengers arrive.
+- The morning after (1.9): the bill for the ropes, 144 pennies to each shed.
 - The board has twelve nails. The eleven rules hang there in 1.2, and the twelfth is hung up in 1.3.
 - A tale says each idea of an earlier tale again in one clause. Nobody needs the tale before.
 - In Vietnamese the guest is "bà Fenoth", the ferry "con đò", the marks "vạch", the landing "bến".

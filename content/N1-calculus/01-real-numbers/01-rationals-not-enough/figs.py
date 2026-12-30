@@ -33,7 +33,7 @@ TEXT = {
         half='nửa hình vuông', halfarea='diện tích 1/2', big='hình vuông dựng trên dây', four='4 nửa, diện tích 2', one='cạnh 1', rope='sợi dây',
         large='một hình vuông 7 × 7', small='hai hình vuông 5 × 5', sum1='49 viên', sum2='25 + 25 = 50 viên',
         basket=['Tử là số lẻ', 'Tử là số chẵn'], like=['1/1, 3/2, 7/5, 41/29 ...', '2/1, 4/3, 10/7, 24/17 ...'],
-        left=['a² là số lẻ', 'nửa của a² chẵn'], right=['2b² là số chẵn', 'nửa của 2b² lẻ'], never='không bao giờ bằng',
+        left=['a² là số lẻ', 'nửa của a² chẵn'], right=['2b² là số chẵn', 'nửa của 2b² lẻ'], never='không bao giờ bằng nhau',
         early='các vạch trước cổng', late='các vạch sau cổng', zoom='chỗ giữa, phóng to 100 lần',
         steps=[('Đánh cuộc', 'mỗi phân số một vạch'), ('Đám đông', 'khe nào cũng có vạch'), ('Cánh cổng', 'x² = 2'),
                ('Hai cái rổ', 'chẵn không bằng lẻ'), ('Công thức', 'không có vạch cuối'), ('Cái lỗ', 'không bề rộng, không vạch')],
@@ -52,6 +52,7 @@ def crossing(t, num):
     s.rect(0, 74, 700, 224, WATER)
     s.rect(0, 0, 700, 74, '#e4ecd4')
     s.rect(0, 298, 700, 74, '#e4ecd4')
+    s.path('M466 76v-28q4 -14 20 -14h214v42z', fill=WATER)
     x0, y0, side = 230, 298, 224
 
     def at(q):
@@ -76,12 +77,13 @@ def crossing(t, num):
     s.line(x + 8, y + 8, x + 26, y + 22, GREY, 1.2)
     s.text(x + 30, y + 34, '3/2', at='start', size=17, bold=True)
     x, y = at(1.4)
-    s.line(x - 7, y - 7, x + 7, y + 7, INK, 3)
-    s.line(x + 8, y + 8, x + 40, y + 40, GREY, 1.2)
+    s.line(x + 1, y + 1, x + 9, y + 9, INK, 3)
+    s.line(x + 9, y + 9, x + 40, y + 40, GREY, 1.2)
     s.text(x + 44, y + 52, '7/5', at='start', size=17, bold=True)
     x, y = at(ROOT)
-    s.dot(x, y, ORANGE, 6)
-    s.text(x - 14, y - 16, t['gate'], '#a8492e', at='end', size=17, bold=True)
+    s.line(x, y, x - 13, y - 13, ORANGE, 4)
+    s.dot(x - 13, y - 13, ORANGE, 5)
+    s.text(x - 22, y - 18, t['gate'], '#a8492e', at='end', size=17, bold=True)
     s.add(kit.person(FENOTH, 270, 268, .42), kit.person('oliver', 292, 268, .42))
     s.path('M246 266h66l-9 14h-48z', fill='#7a4a2b')
     s.text(x0 - 14, y0 + 26, t['start'], size=16, at='middle')
