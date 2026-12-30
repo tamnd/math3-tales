@@ -1,7 +1,7 @@
 """The seven pictures of N1 4.4, drawn from the wages, the fireworks and the limping bill in sums.py."""
 from itertools import pairwise
 
-from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import DAYS, PARTS, VOLCANO, limp, part, root
 
 GREEN = '#398d76'
@@ -9,27 +9,27 @@ TEXT = {
     'en': dict(
         day='day', cost='cost of the day, coins', bill='the bill', near='the neighbour, 2/3 each time', ratios='ratio to the item before', to='from day n to day n + 1', item='item', coins='coins',
         stone='from stone n to stone n + 1', line='r = 0.9', ratio='ratios', roots='roots', number='number of the item',
-        road=[('Ask each item', 'what part of the last?'), ('Limit below 1', 'a neighbour grows'), ('Limit above 1', 'there is no total'),
-              ('Limit equal to 1', 'the test is silent'), ('Ratios that jump', 'take the mean factor'), ('Stop in time', 'next item / (1 − r)')],
+        road=[('Each item', 'what part of the last?'), ('Ratios that jump', 'try the n-th roots'), ('Where do they go?', 'the limit q'),
+              ('q less than 1', 'there is a total'), ('q equal to 1', 'nothing is known yet'), ('q greater than 1', 'there is no total')],
         titles=['Columns for the days 1 to 8. Column n has n boxes, and each box is half as high as in the column before',
                 'Bars for the days 3 to 10 and a line of steps above them that shrinks by one third each time',
                 'Dots that fall from 1 towards 1/2, with lines at 1, 2/3 and 1/2',
                 'Bars that rise to about 2756 at items 9 and 10 and then fall to nearly 0 at item 30',
                 'Dots 1/2, 2/3, 3/4 and so on that rise towards the line at 1 and pass the line at 0.9',
                 'Two rows of dots. The upper row jumps between 2 and 1/8, the lower one comes nearer and nearer to 1/2',
-                'Six boxes with arrows: ask each item, limit below 1, limit above 1, limit equal to 1, ratios that jump, stop in time']),
+                'First the ratios, or the roots if the ratios jump, then their limit q, and from there three arrows. With q less than 1 there is a total, with q equal to 1 nothing is known, with q greater than 1 there is no total']),
     'vi': dict(
-        day='ngày', cost='tiền công cả ngày, đồng', bill='hóa đơn', near='hàng xóm, mỗi lần còn 2/3', ratios='tỉ số với khoản trước', to='từ ngày n sang ngày n + 1', item='khoản thứ', coins='đồng',
+        day='ngày', cost='tiền công cả ngày, đồng', bill='hóa đơn', near='tờ hàng xóm, mỗi lần còn 2/3', ratios='tỉ số với khoản trước', to='từ ngày n sang ngày n + 1', item='khoản thứ', coins='đồng',
         stone='từ phiến n sang phiến n + 1', line='r = 0,9', ratio='tỉ số', roots='căn', number='thứ tự của khoản',
-        road=[('Hỏi từng khoản', 'bằng mấy phần khoản trước?'), ('Giới hạn dưới 1', 'hàng xóm mọc ra'), ('Giới hạn trên 1', 'không có tổng'),
-              ('Giới hạn bằng 1', 'tiêu chuẩn im lặng'), ('Tỉ số nhảy lung tung', 'lấy số nhân trung bình'), ('Dừng đúng lúc', 'khoản kế tiếp / (1 − r)')],
+        road=[('Mỗi khoản', 'mấy phần khoản trước?'), ('Tỉ số nhảy lung tung', 'thử căn bậc n'), ('Chúng tiến về đâu?', 'giới hạn q'),
+              ('q nhỏ hơn 1', 'có tổng'), ('q bằng 1', 'chưa biết được gì'), ('q lớn hơn 1', 'không có tổng')],
         titles=['Các cột cho ngày 1 đến ngày 8. Cột n có n ô, mỗi ô cao bằng nửa ô của cột trước',
                 'Các cột cho ngày 3 đến ngày 10 và một đường bậc thang phía trên, mỗi lần giảm một phần ba',
                 'Các chấm giảm từ 1 về 1/2, với các vạch ở mức 1, 2/3 và 1/2',
                 'Các cột lên tới khoảng 2756 ở khoản 9 và 10 rồi giảm gần về 0 ở khoản 30',
                 'Các chấm 1/2, 2/3, 3/4, ... lên dần tới vạch 1 và vượt qua vạch 0,9',
                 'Hai dãy chấm. Dãy trên nhảy giữa 2 và 1/8, dãy dưới càng lúc càng gần 1/2',
-                'Sáu ô nối bằng mũi tên: hỏi từng khoản, giới hạn dưới 1, trên 1, bằng 1, tỉ số nhảy, dừng đúng lúc']),
+                'Đầu tiên là các tỉ số, hoặc các căn nếu tỉ số nhảy lung tung, rồi giới hạn q của chúng, từ đó có ba mũi tên. q nhỏ hơn 1 thì có tổng, q bằng 1 thì chưa biết gì, q lớn hơn 1 thì không có tổng']),
 }
 
 
@@ -71,10 +71,10 @@ def own(t, num):
         s.rect(x + 9, y0 - v * h, w - 28, v * h, BLUE, INK, 1, opacity=.85)
         s.text(x + 30, y0 + 20, i + 3, size=14)
         top *= 2 / 3
-    s.rect(400, 60, 18, 18, BLUE, INK, 1, opacity=.85)
-    s.text(426, 75, t['bill'], at='start', size=15)
-    s.rect(400, 90, 18, 18, ORANGE, ORANGE, 2, opacity=.18)
-    s.text(426, 105, t['near'], at='start', size=15)
+    s.rect(400, 26, 18, 18, BLUE, INK, 1, opacity=.85)
+    s.text(426, 41, t['bill'], at='start', size=15)
+    s.rect(400, 56, 18, 18, ORANGE, ORANGE, 2, opacity=.18)
+    s.text(426, 71, t['near'], at='start', size=15)
     return s
 
 
@@ -138,9 +138,30 @@ def limping(t, num):
     return s
 
 
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
 def map_(t, num):
     s = Sheet(700, 214)
-    s.road(t['road'])
+    a, b, c, d, e, g = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (-1, 1, *d, BLUE), (0, 1, *e), (1, 1, *g, ORANGE)], [(0, [1]), (1, [2]), (2, [3, 4, 5])])
     return s
 
 

@@ -45,10 +45,12 @@ if __name__ == '__main__':
     assert F(3, 8) / (1 - F(2, 3)) == F(9, 8) and F(1, 2) + F(1, 2) + F(9, 8) == F(17, 8) == F(2125, 1000)
     assert all(day(3 + j) <= F(3, 8) * F(2, 3) ** j for j in range(60))
     assert all(sum(day(k) for k in range(1, n + 1)) == 2 - F(n + 2, 2 ** n) for n in range(1, 40))
+    assert all(day(n) == F(n + 1, 2 ** (n - 1)) - F(n + 2, 2 ** n) for n in range(1, 60)) and F(99, 100) ** 2 == F(9801, 10000)
     # the volcano
     assert [round(float(volcano(n)), 1) for n in (1, 2, 3, 5, 9, 10, 15, 20)] == [10.0, 50.0, 166.7, 833.3, 2755.7, 2755.7, 764.7, 41.1]
     assert part(volcano, 9) == 1 and part(volcano, 19) == F(1, 2) and all(part(volcano, n) < F(1, 2) for n in range(20, 80))
     assert 82 < 2 * float(volcano(20)) < 82.3 and 22025 < exp(10) - 1 < 22026
+    assert round(float(volcano(6)), 1) == 1388.9 and [n for n in range(1, 40) if volcano(n) > 1000] == list(range(6, 15))
     # a ratio with a limit above 1; two bills with the limit 1
     assert all(part(lambda n: F(2 ** n, n), n) == F(2 * n, n + 1) for n in range(1, 40))
     assert F(999, 1000) < F(1000, 1001) and all(F(n, n + 1) > F(99, 100) for n in range(100, 300))
