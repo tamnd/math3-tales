@@ -1,206 +1,180 @@
 ---
 title: Ngọn đèn đi mãi
+form: 2
+quote: "Tôi chỉ bán cho họ bốn mét dây. Thế mà tuần nào họ cũng quay lại mua thêm."
+by: "Ông bán dây bên bờ sông"
 ---
 
-::: sofar
-**Chuyện đã qua.** Thuyền thư nằm trong cửa âu thấp nhất, và thư từ đều khô ráo, chỉ trừ một bao. Trong đêm, màn sương thủng một lỗ, và qua đó họ thấy một hàng đèn leo lên ngọn đồi cạnh các cửa âu. Bậc nào cũng ngắn hơn bậc trước. Oliver nói rằng hàng đèn ấy thế nào cũng phải dừng ở đâu đó, rồi cậu ngủ thiếp đi.
+Cái diều làm bằng tấm khăn trải bàn đẹp thứ nhì của bà chủ quán, trên khăn còn nguyên một vết nước xốt, nên đứng xa mấy cũng nhận ra.
+
+Bà Palsev treo vào diều một ngọn đèn. Bà có lý do của bà. Đèn nào trên luồng cũng đi về một chỗ, bà bảo, đèn sinh ra là để thế. Nhưng người hoa tiêu cũng muốn có một người bạn không bao giờ đến chỗ cuối cùng. Tối nào bà cũng thả thêm một ít dây. Tối thứ $n$, ngọn đèn treo cao $\sqrt n$ mét so với bờ: tối đầu một mét, tối thứ tư hai mét, tối thứ chín ba mét.
+
+![Hình 1. Ngọn đèn trên cái diều. Tối thứ n, đèn cao bằng căn bậc hai của n, tính bằng mét.](figs/01-vi.svg)
+
+Bà chủ quán lạnh lùng ngước lên. Hóa đơn cái khăn bà đã gửi thẳng cho cái diều. "Bước ngắn thế kia," bà nói, "chẳng mấy chốc sẽ dừng, và tôi sẽ lấy lại khăn."
+
+Bà chủ quán nói có đúng không? Từ tối 100 sang tối 101, đèn lên thêm 5 xentimét. Từ tối 10 000 sang tối 10 001, đèn lên thêm nửa xentimét. Bước cứ ngắn dần, ngắn đến đâu cũng được. Đàn ngỗng trong sương cũng đi những bước ngày một ngắn, và chúng chưa bao giờ vượt qua mét thứ 20.
+
+## Hãy nói cao bao nhiêu
+
+Tấm thẻ cược vẫn treo trên tường, nhưng với ngọn đèn này thì thẻ vô dụng. Không ai nói được đèn đi về chỗ nào, nên không ai hỏi được gần bao nhiêu. Alice gạch một chữ và viết chữ khác lên trên: *Hãy nói **cao** bao nhiêu, tôi sẽ nói từ ngày nào trở đi tôi luôn ở cao hơn thế.*
+
+Bà chủ quán nói 3 mét. Đèn cao hơn 3 mét khi $\sqrt n$ lớn hơn 3, tức là khi $n$ lớn hơn 9. Từ tối 10 trở đi đèn ở cao hơn, và luôn luôn như vậy, vì đèn không bao giờ xuống nữa.
+
+![Hình 2. Đèn vượt mức 3 vào tối 10, và mọi điểm về sau đều ở trên mức ấy.](figs/02-vi.svg)
+
+Bà chủ quán lại nói 100 mét. Khi đó $n$ phải lớn hơn 10 000, vậy là tối 10 001. Tính ra là hơn 27 năm nữa. Bà chủ quán bảo để bà ghi vào lịch.
+
+| Độ cao được nêu $M$ | 3 | 10 | 100 | 1000 |
+|---|---|---|---|---|
+| Cao hơn kể từ tối | 10 | 101 | 10 001 | 1 000 001 |
+
+Với mỗi độ cao $M$ đều có câu trả lời: tối nào sau tối $M^2$ cũng được. Vậy không độ cao nào là trần của ngọn đèn. Ta nói rằng dãy **tiến ra vô cực**, và viết
+
+$$a_n\to\infty.$$
+
+Nhiều sách viết đầy đủ là $+\infty$. Trong truyện này, $\infty$ luôn là $+\infty$.
+
+Những bước ngắn quả có làm ngọn đèn chậm lại. Mét đầu tiên mất một tối, mét thứ hai mất thêm 3 tối, mét thứ ba thêm 5, rồi 7, rồi 9. Nhưng mét nào cũng chỉ cần một số hữu hạn buổi tối, mà buổi tối thì không bao giờ thiếu. Đàn ngỗng thì khác. Với chúng có một mức, là 20, mà không ngày nào vượt qua được.
+
+![Hình 3. Mỗi mét mới mất bao nhiêu buổi tối. Mét sau cần nhiều hơn mét trước hai tối, nhưng không mét nào cần đến vô hạn tối.](figs/03-vi.svg)
+
+::: {.verse}
+**Cái diều**
+
+| Hoa tiêu bảo: "Cứ nói ra,
+| Cao bao nhiêu mấy, đèn nhà cũng lên."
+| Tôi nêu trăm mét. Đáp liền:
+| "Còn hăm bảy hạ, đứng yên mà chờ."
+|
+| Râu dài, mũ rách, mắt mờ,
+| Đèn qua trăm mét đúng giờ, lạ ghê.
+| Tôi xin nghìn mét. "Chớ về,
+| Mang thêm ít bánh, ta kề vai ngồi."
 :::
 
-Con tàu cuối cùng của mùa đông không ghé vào đón những ai nó không nhìn thấy. Nó chỉ ra khỏi nhánh sông lớn một lần, vào thứ Bảy, lúc chập tối. Nếu trên các cửa âu có một ngọn đèn đỏ cháy ở phía trên sương thì nó rẽ vào. Nếu không có, nó đi thẳng về thị trấn và nằm ở đó đến tháng Ba.
+## Cái diều xuống uống trà
 
-Tấm bảng trên bến ghi như vậy, và dưới tấm bảng là bốn mươi mốt bao thư.
+Oliver cũng tự làm một cái diều bằng áo gối. Diều này bay nhanh hơn nhiều. Tối 2 diều cao 2 mét, tối 4 cao 4 mét, tối 100 cao 100 mét. Nhưng tối lẻ là tối có trà với bánh mận, và khi ấy diều nằm trên cỏ cạnh cậu:
 
-"Phía trên sương," bác Palsev nói. "Chứ không phải trong sương."
+$$0,\ 2,\ 0,\ 4,\ 0,\ 6,\ 0,\ 8,\ \ldots$$
 
-Cái lỗ trong màn sương đã khép lại. Màu xám đặc như cháo phủ kín mặt nước. Nhưng người thủy thủ thấp đã trèo lên tận đỉnh cái cần cẩu trên bến, cao mười mét, và ngồi giữa trời quang. "Ở đây có trời này!" bác ta gọi xuống. "Sương cao sáu mét! Mà nó đang dâng, vì trời đang lạnh đi!"
+Dãy này có tiến ra vô cực không? Độ cao nào diều cũng vượt qua. Ai nói 10 mét thì đến tối 12 diều đã cao hơn. Không tấm thảm nào đủ dài cho dãy này, vậy dãy không bị chặn. Nhưng tấm thẻ không viết "có lúc cao hơn". Tấm thẻ viết "từ ngày ấy trở đi luôn cao hơn". Mà tối 13 lại có trà.
 
-"Thế thì ta kéo đèn lên bằng cái móc," người thủy thủ cao nói. Bác ta không ưa cái cảnh người thấp lại ở cao hơn mình.
+![Hình 4. Cái diều của Oliver. Độ cao nào diều cũng vượt qua hết lần này đến lần khác, và lần nào cũng trở về mặt cỏ.](figs/04-vi.svg)
 
-Họ làm thử. Đó là một cái cần cẩu hơi nước cũ, và nó không nâng, nó nhảy cóc. Hơi thứ nhất chẳng ăn thua gì. Hơi thứ hai nó nâng cái đèn đỏ lên hai mét, rồi hết hơi, và đèn lại rơi xuống bến. Nó thở. Rồi nó nâng lên bốn mét, và lại hạ xuống. Rồi sáu mét, và xuống.
+Vậy **không bị chặn** và **tiến ra vô cực** là hai chuyện khác nhau. Dãy tiến ra vô cực thì không bị chặn, nhưng chiều ngược lại thì sai. Sự khác nhau này ta đã gặp ở mấy ngọn đèn nhảy qua nhảy lại.
 
-"Đấy nhé!" người thủy thủ cao nói. "Tiếp theo là tám, rồi mười. Cứ dựng cho tôi cái cẩu cao hơn, muốn cao bao nhiêu nó cũng lên được!"
+## Không phải số, cũng không phải chỗ
 
-"Và ngay sau đó nó lại ở dưới đất," bác Palsev nói. "Lần nào cũng thế. Con tàu biết nghĩ sao đây? Lúc thì có đèn, lúc thì không." Bác lắc đầu. "Tôi không hỏi nó có lên được đến đấy một lần hay không. *Từ lúc nào trở đi thì nó ở lại trên ấy?*"
+Oliver bèn hỏi từ đây đến vô cực còn bao xa. Câu ấy không trả lời được. Nếu vô cực là một chỗ cách đây một quãng nào đó thì ngọn đèn phải đến gần được, và ta chơi được trò cược cũ: "gần hơn 1 mét". Nhưng tối 10 000 đèn chẳng gần vô cực hơn tối đầu tiên chút nào. Phía trên đèn vẫn còn chừng ấy bầu trời.
 
-Cái đèn lại rơi xuống mặt đá một lần nữa, và lần này kính của nó nứt. Bác Palsev đã chán chuyện nứt vỡ lắm rồi. Bác tháo nó ra khỏi móc.
+Vậy $\infty$ không phải là một số, và cũng không phải là một chỗ. Khi viết $\lim a_n=\infty$, ta chỉ nói gọn một câu: *với mỗi độ cao đều có một ngày mà kể từ đó dãy luôn ở trên độ cao ấy.* Theo nghĩa của trò cược cũ, dãy vẫn không có giới hạn. Dãy phân kỳ. Nhưng dãy phân kỳ mà vẫn có trật tự, và nhờ thế ta vẫn tính toán được.
 
-## Một hàng đèn biết mệt
+## Trông đèn to bằng nào
 
-Vậy là chỉ còn ngọn đồi.
+Từ dưới nhìn lên, ngọn đèn trông mỗi lúc một nhỏ. Xa gấp đôi thì trông nhỏ đi một nửa. Vậy ở độ cao $a_n$, đèn trông chỉ bằng $\frac1{a_n}$ lúc còn cao một mét. (Oliver nằm trên cỏ, ngay bên dưới đèn.)
 
-Con đường đi lên bên cạnh các cửa âu, và cứ ba bước lại có một cái cọc treo đèn. Trên cọc đầu tiên có một tấm biển sắt tây. *Ngọn đèn số $n$ treo cao $\sqrt n$ mét so với mặt nước.* Alice đọc to lên. Ngọn số 1 treo ở một mét. Ngọn số 2 ở 1,41, ngọn số 3 ở 1,73, và ngọn số 4 ở hai mét.
+| Tối thứ | 1 | 4 | 100 | 10 000 |
+|---|---|---|---|---|
+| Độ cao $\sqrt n$ | 1 | 2 | 10 | 100 |
+| Cỡ nhìn thấy $\frac1{\sqrt n}$ | 1 | 0,5 | 0,1 | 0,01 |
 
-"Bậc thứ nhất là bốn mươi mốt xăng-ti-mét," Oliver nói, "rồi ba mươi hai, rồi hai mươi bảy. Cứ bé dần bé dần, và cuối cùng chẳng còn gì. Đêm qua anh đã bảo mà. Một hàng như thế thì phải mệt chứ. Nó sẽ nghỉ ở đâu đó, y như mấy ngọn đèn trên sông." Cậu ngước nhìn vào màu xám. "Chắc là ở năm mét. Mà sương thì cao sáu mét. Vậy là trên đồi này chẳng có ngọn nào nhô ra khỏi sương cả, và mình khỏi phải leo."
+Số $\frac1{a_n}$ gọi là **nghịch đảo** của $a_n$. Độ cao tiến ra vô cực thì cỡ nhìn thấy dần tới 0. Hai trò cược thật ra là một: muốn $\frac1{a_n}$ nhỏ hơn $\varepsilon$ thì cứ nêu độ cao $\frac1\varepsilon$.
 
-"Thế anh quàng khăn vào làm gì?" Alice hỏi.
+Còn chiều ngược lại? Một vật trông nhỏ dần, nhỏ dần về 0, thì có phải đang bay lên cao không? Hãy lấy $b_n=\frac{(-1)^n}n$, dãy này dần tới 0. Lấy một chia cho từng số ấy, ta được
 
-"Vì anh muốn xem nó dừng ở đâu."
+$$-1,\ 2,\ -3,\ 4,\ -5,\ \ldots$$
 
-Cậu cầm cái đèn đỏ, Alice cầm hộp diêm, giáo sư cầm cái ô. Euclid không cầm gì cả và đi trước.
+![Hình 5. Số một chia cho một dãy dần tới 0 mà đổi dấu. Kết quả đi xa theo hai hướng, mỗi lần một hướng. Các số nhỏ ở vạch giữa là n.](figs/05-vi.svg)
 
-![Hình 1. Ngọn đồi bên cạnh các cửa âu. Đèn treo cách đều nhau dọc con đường, và bậc nào cũng ngắn hơn bậc trước. Sương nằm trên mặt nước, và ở bên trái cái cần cẩu nhô ra khỏi sương.](figs/1-hill.svg)
+Vật ấy tối chẵn thì treo diều, tối lẻ thì buộc mỏ neo. Vậy dãy này không tiến ra $\infty$. Dãy cũng không tiến ra $-\infty$, vì như thế có nghĩa là: với mỗi độ sâu đều có một ngày mà kể từ đó dãy luôn ở dưới độ sâu ấy. Chiều ngược lại chỉ đúng khi mọi $b_n$ đều **dương**. Khi ấy $b_n$ nhỏ mới có nghĩa là $\frac1{b_n}$ lớn.
 
-Sau mười sáu ngọn đèn, họ đã lên được bốn mét, và giáo sư phải ngồi xuống một tảng đá.
+## Ngọn đèn này chịu được những gì
 
-"Mỗi mét thì mất mấy ngọn đèn nhỉ?" ông hỏi, khi đã thở lại được. "Ông có cảm giác mét vừa rồi dài hơn mét trước nó."
+Muốn chặn một dãy tiến ra vô cực không phải dễ. Có ba chuyện có thể xảy ra với ngọn đèn, và chuyện nào đèn cũng chịu được.
 
-"Dài hơn thật ạ," Oliver nói. Đằng nào cậu cũng đang đếm, vì cậu chờ đến chỗ hết. "Từ một mét lên hai mét mất ba ngọn. Từ hai lên ba mất năm. Từ ba lên bốn mất bảy." Cậu ngừng lại. "Và mét tiếp theo sẽ mất chín."
+**Gió.** Có những tối gió ghìm đèn xuống, nhưng không bao giờ thấp hơn chỗ $\sqrt n$ của đèn quá 5 mét. Bà chủ quán nêu 100 mét. Khi đó ta lấy tối dành cho 105 mét, tức là tối $105^2+1=11\,026$. Từ tối ấy, chỗ của đèn cao hơn 105, nên dù có gió đèn vẫn cao hơn 100. Với độ cao $M$ thì lấy tối dành cho $M+5$.
 
-"Vậy là càng lúc càng khó," Alice nói.
+**Một thừa số.** Có người đo bằng đơn vị khác, nên mọi độ cao đều bị nhân với một số cố định, chẳng hạn $\frac1{10}$. Khi nào $\frac{\sqrt n}{10}$ lớn hơn 3? Khi $\sqrt n$ lớn hơn 30, tức là từ tối 901. Thừa số ấy thay đổi theo từng tối cũng được. Miễn là nó không bao giờ nhỏ hơn $\frac12$ thì với độ cao 100, ta lấy tối dành cho 200. Nhưng một thừa số tự nó dần tới 0 thì có thể chặn được đèn.
 
-"Ừ. Lần nào cũng thêm hai ngọn nữa."
+**Một láng giềng.** Định lý kẹp cần đến hai láng giềng. Khi dãy tiến ra vô cực thì chỉ cần một, ở **phía dưới**. Thứ gì luôn ở trên ngọn đèn thì cũng tiến ra vô cực. Hãy lấy
 
-Họ nhìn lên. Trên ấy chỉ có màu xám, trong màu xám có một đốm vàng, và sau đốm vàng là một đốm mờ hơn. Các bậc của hàng đèn này nhỏ dần về không. Có phải vì thế mà có một độ cao không ngọn đèn nào vượt qua được? Bạn hãy nghĩ đã rồi hẵng đọc tiếp, và nhớ mang theo bốn con số của Oliver: 3, 5, 7, 9.
+$$\frac{n^2+1}{n+5}.$$
 
-## Cứ nói cao bao nhiêu
+Với $n\ge5$, mẫu số $n+5$ không quá $n+n=2n$, vì 5 không quá $n$. Mẫu số lớn lên thì phân số nhỏ đi. Vậy phân số lớn hơn $\frac{n^2}{2n}=\frac n2$, mà $\frac n2$ thì vượt qua mọi độ cao. Chẳng hạn với $n=10$, phân số là $\frac{101}{15}$, khoảng 6,7, và lớn hơn 5.
 
-Ngọn số 25 treo ở năm mét. Đấy là chỗ đáng lẽ hàng đèn phải dừng. Oliver đi một vòng quanh cái cọc, như thể đằng sau nó có gì. Rồi cậu đi đến ngọn số 26. Nó treo cao hơn mười xăng-ti-mét.
+![Hình 6. Từ n = 5 trở đi phân số ở trên n/2, mà n/2 tiến ra vô cực. Ở n = 5 hai giá trị rất sát nhau: 2,6 và 2,5.](figs/06-vi.svg)
 
-"Chín ngọn," cậu nói. "Anh đã *nói* là chín ngọn, và đúng là chín ngọn." Cậu ngồi phịch xuống tuyết, ngay giữa đường. "Mét sau là mười một. Rồi mười ba. Đến mét thứ một trăm thì là một trăm chín mươi chín. Nhiều đấy. Nhiều kinh khủng. Nhưng có phải là *vô tận* đâu, Alice! Lần nào cũng lâu hơn, và lần nào cũng tới nơi. Anh cứ tưởng nó phải dừng vì bậc bé quá. Nhưng có ai phát bậc cho nó theo suất đâu. Nó muốn bao nhiêu bậc chẳng được!"
+## Hai cái diều
 
-"Vậy là không có chỗ cao nhất," Alice nói.
+Bây giờ hai cái diều cùng lên một tối, cái khăn trải bàn và một cái mới không thích uống trà, và cả hai cùng tiến ra vô cực. "Thế thì hiệu của hai độ cao là vô cực trừ vô cực," Oliver nói, "và bằng 0. Cùng một thứ cả mà."
 
-"Không có. Ai bảo có, anh cứ đi tiếp cho đến khi vượt qua chỗ ấy." Cậu đã bắt đầu tính. "Sáu mét, thế là ba mươi sáu. Ngọn ngay sau thì cao hơn. *Ba mươi bảy!*"
+Alice lấy ba cặp diều.
 
-"Chín mét!" người thủy thủ thấp gọi từ tít bên dưới. Nghe như bác ta nói qua một cái gối. "Trời lạnh thêm rồi! Sương lên chín mét!"
+| Diều thứ nhất | Diều thứ nhì | Hiệu |
+|---|---|---|
+| $n+3$ | $n$ | luôn bằng 3 |
+| $n^2$ | $n$ | $n^2-n\to\infty$ |
+| $n$ | $n^2$ | $n-n^2\to-\infty$ |
 
-"Tám mươi mốt," Oliver nói. "Vậy là số tám mươi hai!" Cậu đứng dậy, và họ leo. Cậu chẳng cần nhìn xem mình đang ở đâu, vì cậu vẫn đếm. Đến ngọn số 60 thì tiếng gọi lại vang lên. "Mười một! Đến cằm tôi rồi! Và nó thôi không dâng nữa!"
+![Hình 7. Ba cặp diều. Cặp nào cũng cùng lên mãi, nhưng khoảng cách giữa hai diều mỗi cặp một khác. Các số bên dưới là n. Ở cặp thứ hai và thứ ba, khi n = 1 cả hai diều cùng ở độ cao 1, nên hình vuông che mất hình tròn.](figs/07-vi.svg)
 
-"Một trăm hai mươi hai!"
+Cả hai diều tiến ra vô cực, còn hiệu thì có thể là bất cứ thứ gì. Thay 3 bằng số nào cũng được. Vậy "vô cực trừ vô cực" không có một kết quả cố định. Phải xem chính hai cái diều ấy là diều nào.
 
-"Sao cháu tính nhanh thế?" giáo sư vừa thở vừa hỏi.
+Với $0\cdot\infty$ cũng thế. Ta đã gặp dải mép rộng $\frac1n$ và dài $n$, diện tích luôn bằng 1. Nếu dài $n^2$ thì diện tích là $\frac1n\cdot n^2=n$, tiến ra vô cực. Nếu rộng $\frac1{n^2}$ và dài $n$ thì diện tích là $\frac1n$, dần tới 0. Những dạng như thế gọi là **dạng vô định**: giới hạn của từng phần không quyết định được giới hạn của kết quả. Thường thì nên chia, hoặc đặt thừa số chung. Với cặp thứ hai, $n^2-n=n(n-1)$. Từ $n=2$ trở đi, thừa số $n-1$ ít nhất là 1, nên tích ít nhất là $n$, và tiến ra vô cực.
 
-"Cháu nhân nó với chính nó rồi lấy ngọn ngay sau. Cháu chẳng phải nghĩ gì cả, cứ thế là..." Oliver đứng sững lại. Cậu đứng đột ngột đến nỗi Euclid đâm sầm vào chân cậu. "*Chẳng phải nghĩ gì cả*," cậu nhắc lại chậm rãi.
+## Con đường đã đi
 
-Cảnh này cậu đã thấy rồi. Hôm ấy là thứ Ba, trong quán trọ, và cậu ngồi ở phía bên kia bàn.
+![Hình 8. Từ một chữ bị gạch đi đến hai cái diều.](figs/08-vi.svg)
 
-"Một người nói ra một thứ, còn anh nói con số mà từ đó trở đi nó đúng," cậu nói. "Đấy là lời cá. *Vẫn* là lời cá ấy. Chỉ khác là sương nói cao bao nhiêu, chứ không nói gần bao nhiêu. Và nó muốn nói gì cũng được. Nó cứ việc nói một trăm mét, anh sẽ nói mười nghìn lẻ một." Cậu cười. "Nó chẳng bao giờ hết độ cao. Còn anh chẳng bao giờ hết đèn."
+Tiến ra vô cực nghĩa là từ một ngày nào đó trở đi luôn ở trên độ cao đã nêu, độ cao nào cũng vậy. Như thế là mạnh hơn không bị chặn. Từ đó có quy tắc cho tổng, cho tích và cho nghịch đảo, nhưng không có quy tắc nào cho $\infty-\infty$ và $0\cdot\infty$.
 
-"Thế nếu nó bảo: nói cho ta một ngọn đèn cao hơn *mọi* màn sương?" Alice hỏi.
-
-Oliver mở miệng ra rồi lại ngậm vào.
-
-"Không có ngọn nào như thế," cậu nói. "Chẳng ai có ngọn đèn ấy cả. Nhưng mình đâu có cá chuyện ấy. Nó phải nói độ cao của nó ra trước đã." Cậu im lặng suốt một quãng từ đèn này sang đèn kia. "Hôm ở quán trọ anh đã đòi em đúng cái ấy. Một sợi thừng cho mọi thứ. Rồi anh còn reo lên là anh thắng."
-
-"Anh reo to lắm," Alice nói.
-
-![Hình 2. 36 ngọn đèn đầu tiên nhìn từ bên cạnh. Từ mét này lên mét sau mất 3, 5, 7, 9 rồi 11 ngọn đèn. Lần nào cũng lâu hơn, và lần nào cũng tới nơi.](figs/2-metres.svg)
-
-## Số một trăm hai mươi hai
-
-Đến ngọn số 100, màu xám ngả sang trắng. Đến ngọn số 115, nó có một viền xanh. Rồi họ trèo ra khỏi sương như người ta trèo ra khỏi bồn tắm.
-
-Trên ấy trời vẫn còn sáng, sáng một chút thôi. Mặt trời đỏ nằm trên một biển trắng trải đến tận cùng thế giới, và từ biển trắng thò ra đúng một cái đầu bé tí đội mũ, đang hát. Hàng đèn vẫn đi tiếp lên đồi, 122, 123, 124, ngọn nào cũng cao hơn một chút, ngọn nào cũng ở giữa trời quang. Không ngọn nào chìm trở lại.
-
-Oliver treo cái đèn đỏ lên cọc mang số 122. Alice quẹt diêm. Rồi họ chờ, và không ai nói gì.
-
-Giáo sư là người nghe thấy trước. Đó là tiếng còi, trầm và khá xa. Nó vang lên lần nữa. Rồi một cột buồm mọc lên từ biển trắng, rồi cột thứ hai, trên đỉnh có hai ngọn đèn. Chúng đứng yên một lúc. Rồi, rất chậm, chúng rẽ vào.
-
-![Hình 3. Ba hàng và một màn sương. Bên trái là đèn trên đồi, và từ một ngọn trở đi tất cả đều ở trên sương. Ở giữa là cần cẩu, nó vượt lên hết lần này đến lần khác mà không ở lại lần nào. Bên phải là một hàng biết mệt thật.](figs/3-three.svg)
-
-::: {.play #fog-line}
-![](figs/play-still.svg)
-
-**Sương nói cao bao nhiêu.** Bạn hãy kéo mặt sương, rồi nói xem từ ngọn đèn nào trở đi tất cả đều ở trên sương. Sau đó sương đi tìm một ngọn ở phía sau mà vẫn chìm bên dưới. Có ba hàng: ngọn đồi, cần cẩu, và một ngọn đồi biết mệt. Ở hai hàng trong số đó, có những độ cao mà chẳng ai có đèn. Khi ấy hãy bấm nút "Không có ngọn nào". Trên giấy, một người nói một độ cao, người kia nói một con số, và cả hai cùng nhân.
-:::
+Sáng hôm sau là thứ hai. Như mọi thứ hai, bà Palsev mang tấm bưu thiếp của Người Đi Bộ đến và đặt lên bàn, cạnh ổ bánh mì. Bà không bỏ tẩu ra khỏi miệng. Mực trên thiếp chưa khô. Một tấm thiếp còn ướt mực thì gửi từ cách đây bao xa?
 
 ## Bí mật toán học
 
-Dãy $(a_n)$ **tiến ra vô cực** nếu với *mỗi* độ cao $M$ đều có một số $N$ sao cho $a_n>M$ với mọi $n\ge N$. Người ta viết $a_n\to\infty$. Đó là lời cá ở quán trọ với câu hỏi kia: không phải gần bao nhiêu, mà là cao bao nhiêu. Với $\sqrt n$, số $N$ nào lớn hơn $M^2$ cũng là câu trả lời.
+> Dãy $(a_n)$ **tiến ra vô cực** khi với mỗi số $M$ có một chỉ số $N$ sao cho
+>
+> $$a_n>M\quad\text{với mọi }n\ge N.$$
+>
+> Ta viết $a_n\to\infty$ hoặc $\lim a_n=\infty$. Dãy tiến ra $-\infty$ khi $-a_n\to\infty$.
+>
+> **Nghịch đảo.** Nếu $a_n\to\infty$ thì $\frac1{a_n}\to0$. Nếu $b_n\to0$ và mọi $b_n>0$ thì $\frac1{b_n}\to\infty$.
+>
+> **Quy tắc.** Cho $a_n\to\infty$. Khi đó $a_n+b_n\to\infty$ nếu $(b_n)$ bị chặn dưới. Ta cũng có $a_nb_n\to\infty$ nếu $b_n\ge c$ với một số cố định $c>0$. Và $b_n\to\infty$ nếu $b_n\ge a_n$ với mọi $n$.
 
-Ở đây có hai chỗ dễ nhầm, và ngày thứ Bảy có đủ cả hai.
+Cách đọc ký hiệu: $M$ là độ cao được nêu, $N$ là ngày. "Bị chặn dưới" nghĩa là có một số $K$ sao cho $b_n\ge K$ với mọi $n$. Ký hiệu $\infty$ không thay cho số nào, và ta không được làm tính với ký hiệu ấy.
 
-*Bậc càng lúc càng bé, vậy thì nó dừng.* Không phải. Ở đây
+**Chứng minh.** Với nghịch đảo thứ nhất, cho $\varepsilon>0$ và lấy ngày của độ cao $\frac1\varepsilon$. Từ đó trở đi $0<\frac1{a_n}<\varepsilon$. Với nghịch đảo thứ hai, cho $M>0$. Từ một ngày nào đó trở đi $0<b_n<\frac1M$, nên $\frac1{b_n}>M$. Với tổng, lấy ngày mà kể từ đó $a_n>M-K$. Với tích, cho $M>0$ và lấy ngày của độ cao $\frac Mc$: khi đó $a_nb_n>\frac Mc\cdot c=M$. Với so sánh, ngày của $(a_n)$ cũng dùng được cho $(b_n)$.
 
-$$\sqrt{n+1}-\sqrt n=\frac{1}{\sqrt{n+1}+\sqrt n}\to0,$$
+## Sổ tay của Alice
 
-vậy mà dãy vẫn leo qua mọi độ cao. Chỉ nhìn bậc lớn hay bé thì chưa quyết định được gì.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $a_n\to\infty$ | Ngọn đèn trên diều và một độ cao được nêu | Nói chính xác thế nào là "đi mãi" |
+| Không bị chặn thì yếu hơn | Cái diều xuống uống trà | Kiểm tra câu "từ ngày ấy trở đi luôn" |
+| $\infty$ không phải là số | Tối nào phía trên đèn cũng còn chừng ấy bầu trời | Khỏi làm tính với vô cực |
+| Nghịch đảo | Ngọn đèn trông nhỏ dần | Đổi qua lại giữa "rất lớn" và "gần 0" |
+| Một láng giềng ở dưới | Phân số ở trên $\frac n2$ | Chứng minh $a_n\to\infty$ trong một dòng |
+| $\infty-\infty$ và $0\cdot\infty$ | Hai cái diều, một dải mép | Biết khi nào phải nhìn kỹ hơn |
 
-*Nó vượt qua mọi độ cao, vậy thì nó tiến ra vô cực.* Cũng không phải. Cần cẩu, với $0,2,0,4,0,6$ và cứ thế, vượt qua mọi độ cao, nhưng nhảy xong lần nào là nằm dưới đất lần ấy. Một dãy như thế chỉ là không bị chặn mà thôi. "Có lần cao hơn $M$" thì chưa đủ. "Cao hơn $M$ từ $N$ trở đi" mới là lời hứa.
+## Thử nghĩ xem
 
-> $\infty$ không phải là một vạch trên thước. Chẳng có ngọn đèn nào treo ở đó. Ký hiệu ấy chỉ nói rằng độ cao nào rồi cũng bị vượt qua hẳn.
+1. Hãy chứng tỏ $n^2-10n$ tiến ra vô cực, mặc dù dãy bắt đầu bằng $-9,-16,-21$.
+2. Hãy tìm hai dãy cùng tiến ra vô cực mà hiệu của chúng không có giới hạn, cũng không tiến ra $\infty$ hay $-\infty$.
+3. Một dãy tiến ra vô cực có buộc phải tăng ở mỗi bước không?
 
-Vì vậy một dãy với $a_n\to\infty$ không có giới hạn, và nó *phân kỳ*. Với các số lớn hơn không, ta có thể lộn ngược mọi thứ: nếu $a_n\to\infty$ thì $\frac1{a_n}\to0$, và nếu $a_n>0$ và $a_n\to0$ thì $\frac1{a_n}\to\infty$. Gần bao nhiêu và cao bao nhiêu là cùng một câu hỏi nhìn từ hai phía. Nhưng với $\infty-\infty$ và $0\cdot\infty$ thì không có quy tắc nào cả. Cả $\sqrt{n+1}$ lẫn $\sqrt n$ đều ra vô cực, và hiệu của chúng về 0. Cả $2n$ lẫn $n$ cũng ra vô cực, và hiệu của chúng lại ra vô cực.
-
-## Câu đố
-
-1. Đèn treo ở độ cao $n^2-10n$ mét. Mười ngọn đầu tiên nằm dưới nước hoặc ngang mặt nước. Dãy ấy có tiến ra vô cực không? Từ ngọn nào trở đi thì tất cả đều cao hơn 1.000 mét?
-2. Dãy $\frac{(-1)^n}{n}$ về 0. Bây giờ lấy một chia cho từng số hạng của nó. Dãy mới có tiến ra vô cực không?
-3. Hãy tìm hai dãy cùng tiến ra vô cực mà hiệu của chúng cứ nhảy qua nhảy lại giữa 0 và 1.
-
-::: answers
-**1.** Có. Số hạng ấy là $n(n-10)$. Từ $n=10$ trở đi nó leo lên, và nó vượt qua mọi độ cao, vì từ $n=20$ trở đi nó ít nhất bằng $10n$. Ngọn số 37 treo ở 999 mét, ngọn số 38 ở 1.064 mét. Vậy câu trả lời là 38. Mười ngọn đầu tiên không ảnh hưởng gì. **2.** Không. Dãy mới là $-1,2,-3,4,-5$ và cứ thế. Nó nhảy giữa rất cao và rất thấp, và chẳng ở lại phía trên độ cao nào. Chỉ được lộn ngược như thế khi các số hạng đều lớn hơn 0. **3.** Chẳng hạn dãy thứ nhất là $n+1$ khi $n$ chẵn và $n$ khi $n$ lẻ, còn dãy thứ hai đơn giản là $n$. Cả hai đều vượt qua mọi độ cao và ở lại trên đó. Hiệu của chúng là 1, 0, 1, 0, mãi mãi.
+::: {.answers}
+**Lời giải.** 1. Số hạng là $n(n-10)$. Với $n\ge11$, thừa số thứ nhì ít nhất là 1, nên số hạng ít nhất là $n$, mà $n$ thì vượt qua mọi độ cao. 2. Chẳng hạn $n+(-1)^n$ và $n$. Hiệu nhảy giữa $-1$ và 1. 3. Không. Lấy $n+2\cdot(-1)^n$, tức là $-1,4,1,6,3,8,\ldots$. Cứ hai bước thì có một bước đi xuống, nhưng số hạng ít nhất là $n-2$, nên dãy vẫn tiến ra vô cực.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ngọn đồi nào có vô hạn đèn, và ngọn đồi này có một nghìn. Ngọn cuối cùng treo ở 31,6 mét. Nếu sương dâng đến 32 mét thì nó đã thắng. Với con tàu thì 122 ngọn là đủ, còn với chữ "vô cực" thì chẳng ngọn đồi nào đủ. Chữ ấy nói về quy tắc trên tấm biển, không nói về những cái cọc. Sương thật cũng không phẳng như bị cắt ngang giống trong hình, và cần của một cái cẩu thật thì phải hết ở đâu đó.
+**Số tám nằm ngang.** Người đưa ký hiệu $\infty$ vào toán học là John Wallis, năm 1655, trong một cuốn sách về các đường conic. Ông cắt một hình phẳng thành vô số dải mỏng và cho mỗi dải $\frac1\infty$ của toàn bộ chiều cao. Ngày nay thầy cô sẽ gạch đỏ chỗ này, vì như thế là làm tính với $\infty$. Nhưng nhờ những dải ấy ông tìm được nhiều kết quả đúng, rất lâu trước khi có người viết ra trò cược với $N$ và $\varepsilon$. Người ta kể rằng ông chọn ký hiệu này vì có thể chạy dọc theo đường cong ấy vô số lần.
 
-## Trên bến tàu
+*Nguồn: J. Miller, "Earliest Uses of Symbols of Calculus", và J. J. O'Connor và E. F. Robertson, "John Wallis", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-Bốn mươi mốt bao thư sang tàu trong nửa tiếng. Hai người thủy thủ cao và thấp ném, và lần này họ chẳng cần phải đồng ý với nhau về chuyện gì. Bác Palsev đứng bên cạnh đếm. Đến bao thứ bốn mươi mốt, bác giơ tay chặn lại, lấy ống tay áo lau nó, rồi cũng cho nó đi nốt.
+**Lá thư trong bữa tối.** Lúc đầu Wallis không phải là nhà toán học mà là mục sư. Một buổi tối trong thời Nội chiến Anh, đang bữa ăn thì có người đưa cho ông xem một lá thư viết bằng mật mã. Thư nói về việc chiếm thành phố Chichester, ngày 27 tháng 12 năm 1642. Ông giải xong trong hai tiếng đồng hồ, vào thời mà hầu như chưa ai biết nghề này. Từ đó ông đọc thư mật cho phe Nghị viện, và năm 1649 ông trở thành giáo sư hình học ở Oxford. Ông giữ ghế ấy hơn năm mươi năm.
 
-"Trên tàu này còn chỗ đấy," bác nói. "Mai nó lên các cửa âu. Tôi thì không đi. Tôi chỉ đi ở chỗ nào có đèn thôi." Bác đưa cho Alice cuốn sổ nhỏ. "Cháu viết nó. Vậy thì cháu giữ."
-
-Alice định nói gì đó. Nhưng bác Palsev đã ngậm cái tẩu vào miệng rồi, và khi ấy thì không nói chuyện với bác được nữa.
-
-Oliver ngồi trên một cọc buộc thuyền, viết bưu thiếp. Mặt trước vẽ một quả trứng.
-
-*Bà chủ quán thân mến, cháu thua rồi. Bây giờ cháu biết vì sao. Cháu đã đòi một sợi thừng cho mọi thứ, nhưng người ra giá thì phải ra giá trước. Cháu phải đứng sang phía bên kia mới thấy. Nhờ bà viết tên cháu lên tường. Không cần viết to đâu ạ. Oliver. T.B. Cháu đã nghĩ ra một thứ còn nhỏ hơn hạt anh túc. Cũng chẳng ăn thua gì.*
-
-Bài hát họ hát trong lúc bốc hàng chỉ có một khổ. Sương vẫn nằm kia, và biết đâu nó nghe được.
-
-::: verse
-| Đồi cao đèn bước ngắn dần,
-| Sương cười: "Rồi cũng đến phần nghỉ thôi."
-| Càng lên càng chậm, sương ơi,
-| Mà nào có mét nào rơi dọc đường.
-| Cao bao nhiêu, cứ nói, sương,
-| Ta xin nói số, chẳng nhường một ly.
-| Từ đèn số ấy trở đi,
-| Ngọn nào cũng đứng trên mi suốt đời.
-:::
-
-Trời tối hẳn, Alice cầm đèn đi một quãng dọc con đường, vì Euclid biến đâu mất. Nó đang ngồi cạnh một cái cọc gỗ. Cái cọc cao bằng nó, còn mới, và chưa ai nhắc gì đến. Trên cọc có một con số, ngoài ra không có gì: 32.768.
-
-Cô lấy sổ ra và lật về thứ Bảy tuần trước. Ở đó ghi 65.536. Cô viết con số mới xuống bên dưới và ngắm hai con số một lúc. Rồi cô nghe Oliver gọi.
-
-Cậu đang nằm sấp bên mép cửa âu thấp nhất. Con tàu lớn nằm bên ngoài, trước cánh cổng, và phải chờ, vì trong âu nước đang dâng. Nó dâng từ trưa. Cứ đúng mỗi giờ, người thủy thủ cao lại cắm một que diêm vào khe tường, cho có việc mà làm.
-
-"Mỗi giờ nó dâng một ít đi," Oliver nói. "Em xem này. Một gang tay, rồi nửa gang, rồi chưa được từng ấy."
-
-"Vậy là nó sẽ dừng," Alice nói. "Trước khi tràn ra ngoài."
-
-Oliver nhìn những que diêm. Cậu nghĩ đến sợi chỉ sáng trên đồi, và đến ngọn đèn số hai mươi sáu.
-
-"Giá mà là sáng nay thì anh nói chắc được đấy," cậu nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Không có con số nào như thế**
-
-Nhà toán học G. H. Hardy viết một cuốn giáo trình tên là *A Course of Pure Mathematics*. Trong đó ông cho $n$ đi qua các số 1, 2, 3 và cứ thế, mỗi giây một số. Dù ta nghĩ ra một số lớn đến đâu, ông viết, chẳng hạn 2.147.483.647, rồi cũng đến lúc $n$ lớn hơn số ấy. Ông gọi điều đó là "$n$ tiến ra vô cực". Rồi ông dặn người đọc: "Không có số nào là 'vô cực'". Đẳng thức $n=\infty$ thì "hoàn toàn vô nghĩa". Đứng một mình, ký hiệu ấy không có nghĩa gì. Nó chỉ có nghĩa trong một câu nói, và chỉ sau khi đã có người nói rõ cả câu ấy nghĩa là gì.
-
-*Nguồn: G. H. Hardy, "A Course of Pure Mathematics", bản in lần thứ ba, 1921, mục 55, Project Gutenberg.*
-:::
-
-::: card
-**Đi xem thử · Ngọn đồi cho thuyền**
-
-Ở Devizes, nước Anh, có một con kênh leo lên đồi. Thuyền thì không biết leo, nên ở đó có 29 cửa âu, cái nọ nối tiếp cái kia. Chúng nâng một con thuyền lên 72 mét trên quãng đường chừng ba ki-lô-mét. Ở Caen Hill, 16 cửa âu đứng thành một hàng dốc. Ai muốn đi hết cả dãy thì mất năm đến sáu tiếng. Mỗi cửa âu mỗi lần dùng khoảng 123.000 lít nước. Quanh đó không có nguồn nước nào lớn, nên người ta phải bơm nước lên. Cũng có thể đi bộ bên cạnh các cửa âu, trên con đường dọc bờ kênh.
-
-*Nguồn: Canal & River Trust, "Caen Hill Locks", canalrivertrust.org.uk.*
-:::
-
-::: links
-**Truyện sau:** 3.1, *Mực nước không bao giờ tràn*. Nước dâng lên từng giờ mà vẫn ở dưới mép. Có chắc là nó phải dừng ở đâu đó không?
-
-**Quay lại:** 2.2, *Cứ nói gần bao nhiêu*. Ở đó Oliver đã thua chính lời cá mà ở đây cậu thắng.
-
-**Bưu thiếp từ ga G8** (Hình học Riemann): *"Oliver thân mến, từ ngọn núi của chúng tôi nhìn xuống thấy được mặt trên của đám sương chỗ cháu. Trông như một cái sàn nhà. Chúng tôi đã cắm biển: xin đừng bước lên. Edmund & Sons, chi nhánh miền núi."*
-
-**Trong Math3 Handbook:** N1, mục 2.7, định nghĩa `def:tends-to-infinity`, lỗi thường gặp `pit:seq-unbounded-not-infinity`, mệnh đề `prop:seq-reciprocal-infinity` và `prop:seq-infinity-rules`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "John Wallis", MacTutor History of Mathematics Archive, University of St Andrews.*
