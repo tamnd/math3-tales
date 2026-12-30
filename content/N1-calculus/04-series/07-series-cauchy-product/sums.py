@@ -38,6 +38,8 @@ if __name__ == '__main__':
     triangle = {(i, k) for i in range(9) for k in range(9) if i + k <= 8}
     assert square <= triangle and side ** 2 < PAID[8] < sum(halves[:9]) ** 2 < 4
     assert all(max(i, k) > 4 for i in range(20) for k in range(20) if i + k > 8)
+    assert 3 + 4 + 6 + 8 == (1 + 2) * (3 + 4) == 21
+    assert 2 - side == F(1, 16) and 4 - PAID[8] <= 2 * 2 * (2 - side) == F(1, 4)          # the two edges outside the square
     # digits and dice
     assert 23 * 14 == 322 == 2 * 100 + 11 * 10 + 12 and 2 * 4 + 3 * 1 == 11
     assert [dice(t) for t in range(2, 13)] == [1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1]

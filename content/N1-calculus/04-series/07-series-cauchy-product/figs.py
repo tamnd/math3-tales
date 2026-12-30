@@ -7,28 +7,28 @@ NAMES = ['1', '1/2', '1/4', '1/8', '1/16', '1/32', '1/64']
 TEXT = {
     'en': dict(
         metres='metres', column='column', row='row', line='line', whole='the whole floor: 4', square='the square: 3.754', triangle='the triangle: 3.957',
-        ones='ones 12', tens='tens 11', hundreds='hundreds 2', first='first die', second='second die', seven='total 7',
+        ones='ones: 12', tens='tens: 11', hundreds='hundreds: 2', first='first die', second='second die', seven='total 7',
         mayor='the floor of the mayor', his='the floor of Oliver', number='number of the line', size='size of the line',
-        road=[('Two endless sums', 'A and B'), ('Each with each', 'a floor of slabs'), ('Along the slant', 'each line has an end'),
-              ('Squeeze', 'square, triangle, floor'), ('The total is A · B', 'one must be absolute'), ('If none is', 'the lines may not go to 0')],
+        road=[('Two endless sums', 'they converge to A and B'), ('Each with each', 'a floor of slabs'), ('Along the slant', 'each line has an end'),
+              ('Neither is absolute', 'the lines may not go to 0'), ('One is absolute', 'the total is A · B')],
         titles=['A square floor with sides of 2 metres. The strips halve in both directions, and the slabs carry their prices',
                 'A table with 5 rows and 5 columns and slanted lines numbered 0 to 4',
                 'A table with 9 rows and 9 columns. The triangle of the lines 0 to 8 is coloured, and a square of 5 by 5 lies in it',
                 'Left, a table with 2, 8, 3 and 12. Right, a table with 36 totals, and the six sevens are on one slant',
                 'Two rows of bars. One goes to 0, the other stays above 1',
-                'Six boxes with arrows: two endless sums, each with each, along the slant, squeeze, the total, if none is']),
+                'Two endless sums that converge, then each with each, then along the slant. If one of the two converges absolutely, the total is A times B. If neither does, the lines may not go to 0']),
     'vi': dict(
         metres='mét', column='cột', row='hàng', line='đường', whole='cả mặt sàn: 4', square='hình vuông: 3,754', triangle='tam giác: 3,957',
-        ones='đơn vị 12', tens='chục 11', hundreds='trăm 2', first='con thứ nhất', second='con thứ hai', seven='tổng 7',
-        mayor='mặt sàn của ông trưởng làng', his='mặt sàn của Oliver', number='số của đường', size='độ lớn của đường',
-        road=[('Hai tổng vô tận', 'A và B'), ('Số nào cũng gặp nhau', 'một mặt sàn lát đá'), ('Theo đường xiên', 'đường nào cũng có chỗ hết'),
-              ('Kẹp ở giữa', 'vuông, tam giác, mặt sàn'), ('Tổng là A · B', 'cần một chuỗi tuyệt đối'), ('Nếu không có', 'đường có thể không về 0')],
+        ones='hàng đơn vị: 12', tens='hàng chục: 11', hundreds='hàng trăm: 2', first='con thứ nhất', second='con thứ hai', seven='tổng 7',
+        mayor='mặt sàn của ông trưởng làng', his='mặt sàn của Oliver', number='đường số', size='độ lớn của đường',
+        road=[('Hai chuỗi hội tụ', 'có tổng A và B'), ('Số nào cũng gặp số nào', 'một mặt sàn lát đá'), ('Theo đường xiên', 'đường nào cũng có điểm cuối'),
+              ('Không có chuỗi nào', 'đường có thể không về 0'), ('Có một chuỗi', 'hội tụ tuyệt đối: tổng A · B')],
         titles=['Mặt sàn vuông cạnh 2 mét. Các dải hẹp đi một nửa theo cả hai chiều, trên phiến đá có ghi giá',
                 'Bảng 5 hàng 5 cột với các đường xiên đánh số từ 0 đến 4',
                 'Bảng 9 hàng 9 cột. Tam giác gồm các đường 0 đến 8 được tô màu, trong đó có hình vuông 5 nhân 5',
                 'Bên trái, bảng có 2, 8, 3 và 12. Bên phải, bảng 36 tổng, sáu số bảy nằm trên một đường xiên',
                 'Hai hàng cột. Một hàng tiến về 0, hàng kia luôn trên 1',
-                'Sáu ô nối bằng mũi tên: hai tổng vô tận, số nào cũng gặp nhau, theo đường xiên, kẹp ở giữa, tổng, nếu không có']),
+                'Hai chuỗi hội tụ, rồi số nào cũng gặp số nào, rồi đi theo đường xiên. Nếu một trong hai chuỗi hội tụ tuyệt đối thì tổng là A nhân B. Nếu không chuỗi nào như thế thì các đường có thể không về 0']),
 }
 
 
@@ -144,9 +144,30 @@ def bars(t, num):
     return s
 
 
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
 def map_(t, num):
     s = Sheet(700, 214)
-    s.road(t['road'])
+    a, b, c, d, e = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (0, 1, *d, ORANGE), (1, 1, *e, BLUE)], [(0, [1]), (1, [2]), (2, [3, 4])])
     return s
 
 
