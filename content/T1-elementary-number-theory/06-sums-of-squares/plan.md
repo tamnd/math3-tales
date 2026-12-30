@@ -1,66 +1,63 @@
 # Plan: The Floor of Two Squares
 
-T1, Chapter 6, sections 6.1 to 6.6. This page is for writers. It tells the end. The joints are in [the plan of the volume](../plan.md).
+T1, Chapter 6, sections 6.1 to 6.6 and the workshop. This page is for writers. The place is the green at the foot of the sixth hill of the Bell Hills, with a shed, a barn and a cart. The guest is Rennagrun, the floor layer.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Each village sends one tile for each of its people. The floor layer lays each load as two square floors, one for the dancers and one for the band, and no tile may be left over. For some loads there is no way to do it, and he has believed for thirty years that he is not good enough |
-| Clock | The midsummer dance is on Saturday, day 41, when the lamps are lit. The chapter starts on Monday, day 36 |
-| Mystery | Why does it work for 13 and not for 11? And why two floors? |
-| Low point | 6.3. They can read from the label of a load that it cannot be laid. Five villages of the twelve hear it, load their tiles again and drive away in the dark |
-| Rescue | 6.4 and 6.5. A girl from the smallest village asks why there must be two floors. With four floors each load is good |
-| Tool | Count by four, then look at the parts of the number, then allow more floors |
-| Door riddle | It is printed over 6.1. The answer is three, the number of tiles that are left over when a load is carried off by fours |
-| Way out | At midnight the clock of the seventh hill strikes a quarter too early |
+Each village of the Bell Hills dances once a year. It sends one tile for each person who lives there, with the name on the lower side. Rennagrun lays the tiles as two squares: one floor for the dancers and one for the band. No tile may stay on the cart, because it is somebody.
 
-## The quest of the volume
+The question of the chapter: which loads can he lay, and how can he know it before he kneels down? The answer: the remainder by 4 and the prime factors decide it for two floors, and four floors are always enough.
 
-| Line | Answer |
-| --- | --- |
-| The wish on page one | On day 83 all the bells ring together. The paper of 5.8 lets the bells be heard on the fifth hill, but it is valid only when the midsummer floor has been laid |
-| The locked door | Nothing new. No tale says more about the old floor than its two sides |
-| What they carry | The silver key, the ticket, the paper with the stamp, the notebook with the strokes 1, 1, 4, 1 and 8, and from 6.1 on a bag with 13 small tiles. In 6.6 a sixth number comes to the strokes, an 8 |
+## The knowledge list
 
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday, day 36 | 6.1 The Load That Will Not Lie Down | Nine loads stand on the green. Rennagrun, the floor layer, wants to give up. Oliver bets that he can lay them all before lunch. He can do 5, 10, 13 and 17, and he cannot do the others. Alice sees that a square leaves nothing or one over four, so two squares never leave three. The loads of 7, 11 and 15 were never his fault | but 21 and 28 do not leave three, and they do not lie down either. And the Forty-ones will come only for a promise |
-| Tuesday, day 37 | 6.2 The Windmills on the Floor | Eleven children of the Forty-ones have made windmills of 41 tiles, all different. In the first dance each windmill dances with the one that has the same outline, and the thin one stays alone. In the second dance each one swaps the sides of its sails, and again one stays alone. This one is two squares. Oliver sees that it must always be so | so each prime that leaves one can be laid, and Rennagrun may promise it. But most loads are not prime |
-| Wednesday, day 38 | 6.3 Two Good Loads Make a Good One | The Sixty-fives are five houses of 13 people. The piper wants a floor of one tile, and the brass band wants sixteen. Both can have it. Oliver finds how two good loads are crossed. Alice finds that a bad prime must come twice. Now they can read each label | so they must tell five villages that it will never work. The five drive away. This is the loss of the chapter |
-| Thursday, day 39 | 6.4 Numbers with a Street and a Lane | They look for the five villages in the market town, where the number of a house is made from its street and its lane. There is no house with the number 3 or 7. The horse of the post goes in slanting steps and comes to 5, and no slanting step comes to 3. All who cannot find their house are sent to the well | and at the well sit the five villages, and a girl asks why there must be two floors |
-| Friday, day 40 | 6.5 Four Squares Are Always Enough | With four floors all twelve loads lie down. Rennagrun wants a promise for all loads that will ever come. The kiln burns three trays for the choir of forty-three, and Oliver learns to get from three trays to one | so each load of the world is good, but each floor needs a lamp |
-| Saturday, day 41 | 6.6 The Loads That Need a Fourth | Oliver has bought three lamps for each load, on one cord that nobody may cut. Alice counts by eight and sees that three are not enough for 7, 15 and 28. Edmund has only two single lamps. The girl asks the same with cubes of sugar. All help with the old floor, the paper is valid, and the bells are heard on the fifth hill. At night a baby is born to the Twenty-eights | at midnight the clock of the seventh hill strikes a quarter too early |
+| 6.1 Primes as two squares | A load is a sum of two squares, $n=x^2+y^2$, and one of the two floors may be empty | One must try for long enough | Eleven tiles, and always two are left |
+| 6.1 | A square leaves 0 or 1 when it is divided by 4. An odd square is one tile and four equal rectangles round it | The remainder of a square can be anything | Oliver carries the floors away with a tray for four tiles |
+| 6.1 | So a sum of two squares never leaves 3. This is a proof for all sizes at once | The large loads could behave in another way | The table of the loads |
+| 6.1 | Remainder 1 is no promise: 21 and 33 fail. Both are composite | No obstacle means that it works | Oliver loses the bet with 21 |
+| 6.1 | Fermat: a prime that leaves 1 is always a sum of two squares | A list of cases is a proof | The primes to 61 |
+| 6.1 | The proof: a number with $a^2\equiv-1$, more pairs than chairs, two guests on one chair, subtract, and the sum is too small to be anything but $p$ | One must find the squares by luck | Sixteen guests with cards sit down on thirteen chairs |
+| 6.1 | Use: a right triangle with whole sides, and a test for primes | It is only good for floors | The rope with 5, 12 and 13 |
+| 6.2 Zagier's proof | If each dancer has a partner except some, the number of those who are alone is even or odd together with the whole number | One must know who is alone to know that somebody is | Gloves in a box |
+| 6.2 | The windmills of $p$: $x^2+4yz=p$. A windmill with square arms is a floor of two squares | A new picture cannot help | A windmill lies on the barn floor |
+| 6.2 | First dance: turn the arms, $(x,y,z)\to(x,z,y)$. Alone is only a mill with square arms | | 13 has three mills |
+| 6.2 | Second dance: keep the outline and choose the other middle square. Alone is only the cross | An outline has only one middle | Euclid sits on another tile, and the mill has another middle |
+| 6.2 | For a prime there is one cross only. So the number of mills is odd, and in the first dance somebody is alone | The proof must find the two squares | The whole proof in four lines |
+| 6.2 | It breaks for 21: two crosses. For 11 there is no mill at all | Prime is only a decoration | The four mills of 21 |
+| 6.2 | The two dances in turn lead from the cross to the squares | A proof of existence helps nobody to find | The walk for 17 |
+| 6.3 Two squares for all | The product of two sums of two squares is one: walk on a tilted grid | For a product one must start again | A crate with the label 5 × 13 |
+| 6.3 | Turn to the left or to the right: 65 has two floors | There is only one way | $16+49$ and $64+1$ |
+| 6.3 | A prime $q$ that leaves 3 divides $x^2+y^2$ only if it divides $x$ and $y$ | 7 can hide in a sum of squares that 7 does not divide | The coloured table for 7 and for 5 |
+| 6.3 | So such primes come in pairs, and each pair makes a floor with larger tiles | A bad prime spoils each load | 245 is 5 with tiles of seven by seven |
+| 6.3 | The theorem: each prime that leaves 3 has an even exponent | Two bad loads make a bad load, or a good one | The table of the crates |
+| 6.3 | The number of floors: divisors that leave 1 minus divisors that leave 3, times 4 | Larger loads have more floors | 65 has 16, and 57 of the first 100 loads have none |
+| 6.3 | On the average a load has $\pi$ floors: points in a circle | The wild numbers have no average | A plate on squared paper |
+| 6.4 Gaussian integers | A number $a+bi$ is an address, and $i$ is a quarter turn, so $i^2=-1$ | $\sqrt{-1}$ is a mystery | A parcel comes back from the village |
+| 6.4 | The norm $a^2+b^2$ is the area of the tile, and norms multiply | | The tilted tile of area 5 |
+| 6.4 | 5 falls apart as $(2+i)(2-i)$, and 3 does not. Units are the four turns | Prime is prime, wherever one is | Five is no prime in this village |
+| 6.4 | Division with a remainder: the nearest corner of the tilted grid is never far | Division needs an order of size on a line | $5+3i$ by $2+i$ |
+| 6.4 | So there is only one factorization, and this can fail in another grid | Unique factorization is true everywhere | 6 in the village with long blocks |
+| 6.4 | A second proof of Fermat: 13 divides $(5+i)(5-i)$ and neither factor | | 13 meets a product |
+| 6.4 | The reason for the count of 6.3, and a fast way to find the squares | | The four choices for 65 |
+| 6.5 Four squares | Each number is a sum of four squares, and some can be 0 | Four works for small loads only | The village of seven sends a cake again |
+| 6.5 | Products again: Euler's identity. So primes are enough | Three squares have it too | 3 and 21 |
+| 6.5 | Some multiple of $p$ is a sum of four squares: two rows of guests on $p$ chairs | One starts with $p$ itself | 14 is $9+4+1+0$ |
+| 6.5 | An even multiple can be halved | | 14 becomes 7 |
+| 6.5 | An odd multiple shrinks: small remainders, multiply, divide by $m^2$ | It could stop before 1 | 21 becomes 7 |
+| 6.5 | The number of ways, and a use: to prove that a secret number is not negative | | A locked box |
+| 6.6 Three squares, Waring | Squares leave 0, 1 or 4 by 8, so three squares never leave 7 | The fourth rope is laziness | Three ropes in the shed |
+| 6.6 | 28 fails too: a multiple of 4 has three even sides, so one can halve | Only the remainder 7 is bad | 28 becomes 7 |
+| 6.6 | Exactly $4^a(8b+7)$ fail. The other half is a hard theorem, and the tale says so | What has no obstacle is proved | The map to 100 |
+| 6.6 | Waring: nine cubes, nineteen fourth powers. Where 4, 9 and 19 come from | Cubes are like squares | 7, 23 and 79 |
+| 6.6 | Hilbert: for each power some number is enough | | |
+| 6.6 | Enough for all and enough from some place on are two questions. For cubes the second is open: between 4 and 7 | A question about small numbers must have an answer | 23 and 239 |
 
-The batons are a pile that stays (6.1), a promise (6.2), a list with five names (6.3), a question (6.4), a bill for lamps (6.5) and a clock (6.6).
+## The doors
 
-## Who finds what
+6.1 asks if there is a proof in which nothing is calculated (windmills). 6.2 asks what happens to a load that is not prime. 6.3 asks why the tilted floor has a say about primes. 6.4 asks who helps the loads that no two squares can hold. 6.5 asks if the fourth floor is necessary. 6.6 opens the workshop. The workshop opens Chapter 7: which fraction with a small denominator comes nearest to a number that is no fraction?
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 6.1 | Alice | Oliver, who thinks that it is only a matter of trying |
-| 6.2 | Oliver | Alice, who wants to make a twelfth windmill |
-| 6.3 | Oliver crosses the loads, and Alice reads the labels | Oliver, who thinks that two bad loads make a bad one |
-| 6.4 | Alice | Oliver, who looks for the house with the number 7 |
-| 6.5 | The girl from the Sevens, and then Oliver | Alice, who thinks that one can take every third tile away |
-| 6.6 | Alice | Oliver, who has bought three lamps for each village |
+## What the tales share
 
-## Things that must agree
-
-- Day 36 is a Monday. In this week nobody rings on Monday, the ninth bell on Tuesday, the first and the third on Wednesday, the second and the fifth on Thursday, nobody on Friday, the first and the fourth on Saturday. The bells ring at six in the evening. The green lies at the foot of the sixth hill, and the sixth bell does not ring in this week.
-- Rennagrun is the floor layer, a man of about sixty with leather patches on his knees. He says sorry to people, to tiles and to the cat. After Friday evening he does not say it any more, and nobody speaks of it before 6.6. A search of the web on 2026-12-29 found nobody with this name.
-- The other people have a trade or the number of their village: the girl from the Sevens, the piper of the Sixty-fives, the postman, the tile maker.
-- A tile has the name of a person on its lower side. So a tile that is left over is a person who does not dance. A square floor may be empty. Then the band sits in the grass.
-- The twelve loads: 5, 7, 10, 11, 13, 15, 17, 21 and 28 stand there on Monday. 41 comes on Tuesday, 45 and 65 on Wednesday. With two squares it is impossible for 7, 11, 15, 21 and 28. With three it is impossible for 7, 15 and 28.
-- The bag with 13 small tiles, nine and four, was the practice bag of Rennagrun. Oliver gets it in 6.1, and he uses it again in 9.4.
-- The old midsummer floor has two squares, and the sides are 28 and 15 tiles. The winter lifts it, and it is laid again each year on the last day. Its tiles lie in two heaps under a sail. The picture on the stamp shows it. The registrar has said that nobody may add them, and nobody does.
-- 41 has eleven windmills. The thin one is a square of 1 with four sails of 1 by 10. The one that is two squares has a square of 5 and four sails of 2 by 2.
-- 65 is 64 and 1, and it is 49 and 16. 45 is 36 and 9.
-- In the market town the number of a house is street times street plus lane times lane, counted from the well.
-- The choir of forty-three comes from the market town. Three trays are 129 tiles, laid with the sides 10, 5, 2 and 0. One tray is laid with 5, 4, 1 and 1.
-- The Twenty-eights are twenty-nine people from Saturday evening on, and 29 is 25 and 4.
-- There are thirteen loads on Saturday, the twelve villages and the choir, and so thirty-nine lamps: sun, moon and star on one cord. One lamp is too many in the end, and it stands in the grass.
-- With three squares the choir is laid with 5, 3 and 3.
-- The cake with the words *For next year* stands on the fence from Wednesday to Saturday. The girl eats the last two words, and they cut it.
-- The clock of the seventh hill strikes midnight at a quarter to twelve. Rennagrun says that the gear cutter blames the year.
-- The deep bell strikes eight times, on Saturday evening after ten. Alice writes an 8. Nobody explains it.
+- Rennagrun is "bác Rennagrun" and "thợ lát sàn" in each Vietnamese tale.
+- Loads, floors, tiles: "xe gạch", "sàn", "viên gạch". The remainder by 4 is "số dư khi chia cho 4".
+- A floor with 0 tiles is allowed and is called empty.
+- 6.1 takes from Chapter 3 that $-1$ is a square modulo a prime that leaves 1 by 4. 6.2 does not need it. 6.3 needs the other half: $-1$ is not a square if the prime leaves 3.

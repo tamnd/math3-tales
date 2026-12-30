@@ -1,234 +1,186 @@
 ---
 title: Xe gạch không chịu nằm yên
+form: 2
+quote: "Tôi chưa trách viên gạch nào bao giờ. Tôi từng trách hồ dán, trách đầu gối, và có một lần trách con ngỗng."
+by: "Bác Rennagrun, khi được hỏi về những lần làm hỏng"
 ---
 
-::: riddle
-| Quỳ từ mờ sáng tới trưa,
-| hai vuông thì thiếu, lại thừa mấy viên.
-| Cứ đem từng bốn bớt liền,
-| còn bao nhiêu đấy mới nên nỗi này?
+Bác Rennagrun xin lỗi viên gạch, lật ngửa lên, rồi đọc cái tên ở mặt dưới. Hóa ra là ông chủ lò bánh mì.
 
-*Chương 6. Sàn nhảy hai hình vuông*
+Ở Vùng Đồi Chuông, mỗi năm mỗi làng mở hội nhảy một lần, mà muốn nhảy thì phải có sàn. Vậy là mỗi người trong làng góp một viên gạch vuông, mặt dưới ghi tên mình, rồi bác Rennagrun đem lát. Bác là thợ lát sàn, chừng sáu mươi tuổi, hai đầu gối quần vá da, gặp ai cũng xin lỗi: xin lỗi người, xin lỗi gạch, xin lỗi cả con mèo. Lệ làng thì nghiêm lắm. Phải có hai sàn, cả hai đều vuông, một sàn cho người nhảy và một sàn cho ban nhạc. Không được cắt viên nào, cũng không được bỏ viên nào lại trên xe, vì mỗi viên là một con người.
+
+Làng mười ba người thì dễ chịu: chín viên cho người nhảy, bốn viên cho ban nhạc. Nhưng gạch của làng mười một người đã nằm ngổn ngang trên bãi cỏ từ sáu giờ sáng. Lát chín viên và một viên thì ông chủ lò bánh phải ngồi lại trên xe. Lát bốn viên và bốn viên thì ba người phải ngồi lại, trong đó có cả ông trưởng làng.
+
+"Hồi xưa xe nào cha bác cũng lát được," bác Rennagrun kể với Alice và Oliver. "Ông có bàn tay trời cho. Chắc bác không có."
+
+Có cách nào lát mười một viên mà bác chưa nghĩ ra chăng? Hay là chẳng có cách nào hết? Mà nếu không có thì làm sao biết được là không có?
+
+## Chín và bốn
+
+Một sàn vuông mỗi cạnh ba viên cần $3\times3=9$ viên gạch. Nếu mỗi cạnh có $x$ viên thì cần $x\times x=x^2$ viên. Số $x^2$ gọi là **bình phương** của $x$, và những số như $0$, $1$, $4$, $9$, $16$ gọi là **số chính phương**. Hai sàn cộng lại cần $x^2+y^2$ viên. Xe mười ba viên là xe tốt, vì $13=3^2+2^2$. Ta nói $13$ là **tổng của hai bình phương**.
+
+![Hình 1. Mười ba viên gạch lát được hai sàn vuông. Với mười một viên, khéo nhất cũng còn thừa một.](figs/01-vi.svg)
+
+Một trong hai cạnh có thể bằng $0$. Có năm làng chín người chỉ có một sàn ba nhân ba, không có sàn thứ hai, nên ban nhạc đứng chơi dưới cỏ và than phiền về lũ kiến. Vì thế $9=3^2+0^2$ cũng được tính là tổng của hai bình phương.
+
+Alice mượn cuốn sổ ghi các xe gạch của bác Rennagrun. Cột cuối cho biết vào ngày bác khéo tay nhất, trên xe còn lại mấy viên.
+
+| Xe gạch | Người nhảy | Ban nhạc | Còn trên xe |
+|---:|---:|---:|---:|
+| 5 | 4 | 1 | 0 |
+| 7 | 4 | 1 | 2 |
+| 10 | 9 | 1 | 0 |
+| 11 | 9 | 1 | 1 |
+| 13 | 9 | 4 | 0 |
+| 15 | 9 | 4 | 2 |
+| 17 | 16 | 1 | 0 |
+| 20 | 16 | 4 | 0 |
+
+Xưa nay bác Rennagrun vẫn tin rằng gặp xe gạch bướng thì phải kiên nhẫn hơn. Alice thì ngồi đếm. Có mười một viên thì cạnh $4$ là quá dài, vì cần tới $16$ viên. Vậy cạnh nào cũng chỉ có thể là $0$, $1$, $2$ hoặc $3$. Nếu một sàn lấy $9$, $4$, $1$ hoặc $0$ viên thì phần cho sàn kia là $2$, $7$, $10$ hoặc $11$ viên, mà trong bốn số này không có số nào là số chính phương. Mười một viên thì chịu, bác chịu mà cha bác cũng chịu.
+
+Chuyện mười một viên thế là xong. Nhưng giả sử có thị trấn gửi đến $1003$ viên thì sao? Phải thử $32$ cạnh, và sau cả buổi chiều, ta biết rõ về số $1003$ mà chẳng biết thêm gì về số nào khác. Alice muốn tìm một lý do.
+
+## Cái khay bốn viên
+
+Trong lúc đó Oliver đang bê những sàn cũ về nhà kho. Cậu có một cái khay chở đúng bốn viên gạch, và cậu rất ghét phải đi với một cái khay chưa đầy. Sàn cạnh $4$ thì đi bốn chuyến. Sàn cạnh $6$ thì chín chuyến. Nhưng sàn cạnh $3$ mất hai chuyến, cộng thêm một chuyến cho đúng một viên. Sàn cạnh $5$ mất sáu chuyến, rồi cũng lại thêm một chuyến cho đúng một viên.
+
+"Lúc nào cũng thừa một," cậu nói. "Chẳng bao giờ thừa hai hay ba. Cháu nghĩ chúng cố tình đấy."
+
+Một số chia cho $4$ có thể dư $0$, $1$, $2$ hoặc $3$, và ta dễ nghĩ rằng các số chính phương cũng có đủ bốn số dư ấy. Có thật chúng chỉ dư $0$ hoặc $1$ không, hay tại Oliver bê chưa đủ nhiều sàn? Alice vẽ một sàn cạnh chẵn và một sàn cạnh lẻ.
+
+![Hình 2. Bên trái, sàn cạnh 6 được chia thành những khay bốn viên. Bên phải, sàn cạnh 7 gồm một viên ở giữa và bốn hình chữ nhật bằng nhau.](figs/02-vi.svg)
+
+Nếu cạnh là số chẵn, sàn tách thành từng ô hai nhân hai, mỗi ô là một khay đầy. Nếu cạnh là số lẻ, hãy đặt ngón tay lên viên chính giữa. Quanh đó có bốn hình chữ nhật, hình này xoay một phần tư vòng thì thành hình kế tiếp. Vậy bốn hình bằng nhau, và dù mỗi hình có bao nhiêu viên thì cả bốn hình cũng gấp bốn lần số ấy, nên xếp vừa đầy các khay. Chỉ còn viên chính giữa ở lại.
+
+Số chẵn viết là $2k$, số lẻ viết là $2k+1$, trong đó $k$ là một số nguyên. Hình vẽ nói điều sau đây, và nói một lần cho mọi sàn:
+
+$$(2k)^2=4k^2,\qquad(2k+1)^2=4k(k+1)+1$$
+
+Trong hình thì $k=3$, mỗi hình chữ nhật có $3\times4=12$ viên, và $49=4\times12+1$.
+
+Bây giờ lát hai sàn. Mỗi sàn dư $0$ hoặc $1$. Cộng lại, hai sàn dư $0$, $1$ hoặc $2$.
+
+![Hình 3. Mặt đồng hồ bốn vạch của Chương 2. Số chính phương dừng ở 0 hoặc ở 1, nên hai số chính phương cộng lại không bao giờ dừng ở 3.](figs/03-vi.svg)
+
+Hai bình phương cộng lại không thể dư $3$. Mà $11=4+4+3$ thì dư $3$. Các số $7$ và $15$ cũng thế, số $1003$ cũng thế, và chẳng ai phải thử $32$ cạnh nữa. Một số dư như vậy gọi là một **vật cản**: nó nhỏ, kiểm tra trong nháy mắt là xong, vậy mà chặn được vô số con số.
+
+Bác Rennagrun nhờ Alice nói lại, rồi nói lại lần nữa. Bác nhìn bàn tay phải của mình một lúc lâu. Rồi bác xin lỗi nó.
+
+## Oliver đem chuyện rửa bát ra cược
+
+Oliver suy ra ngay phần còn lại. Số dư xấu là $3$. Vậy xe nào dư $0$, $1$ hoặc $2$ thì là xe tốt, và cậu đem một tuần rửa bát ra cược điều đó.
+
+Chiếc xe kế tiếp chở $21$ viên, mà $21=5\times4+1$. Cậu lát $16$ viên, còn $5$. Cậu lát $9$ viên, còn $12$. Cậu lát $4$ viên, còn $17$, rồi đi tìm cái tạp dề. Số dư $3$ là một cánh cổng khóa. Nhưng cổng mở không có nghĩa là chắc chắn sẽ có người đi qua.
+
+Thế là Alice viết ra mọi xe gạch từ $5$ đến $61$ có số dư $1$, rồi tìm những xe trở chứng.
+
+![Hình 4. Những xe gạch dư 1. Số nguyên tố có khung đậm, và số nào trong đó cũng lát được. Các xe 21, 33 và 57 thì không.](figs/04-vi.svg)
+
+Ba xe hỏng là $21=3\times7$, $33=3\times11$ và $57=3\times19$. Đó là những hợp số, tức là tích của những số nhỏ hơn. Cũng có hợp số tốt, chẳng hạn $45=36+9$. Còn các số nguyên tố $5$, $13$, $17$, $29$, $37$, $41$, $53$ và $61$ thì tốt cả, không trừ số nào. Từ đó Alice đoán: *số nguyên tố nào chia cho $4$ dư $1$ thì cũng là tổng của hai bình phương.*
+
+Tám số nguyên tố tốt mới chỉ là tám số. Biết đâu số thứ chín lại giở quẻ. Có lý do gì khiến một số nguyên tố không thể làm khác đi không?
+
+## Mười sáu vị khách, mười ba cái ghế
+
+Hãy lấy số $13$, và giả vờ như ta chưa biết đáp án. Ở Chương 3 ta đã thấy: nếu một số nguyên tố chia cho $4$ dư $1$ thì có một số mà bình phương của nó kém một bội của số nguyên tố ấy đúng $1$ đơn vị. Với $13$, số đó là $5$, vì $25=2\times13-1$. Ta cần đúng một điều này, và cần thêm ít khách.
+
+Mỗi vị khách cầm một tấm thẻ ghi hai số $x$ và $y$, cả hai đều từ $0$ đến $3$. Có $4\times4=16$ tấm thẻ như thế, không tấm nào giống tấm nào. Có $13$ cái ghế, đánh số từ $0$ đến $12$. Vị khách cầm thẻ $(x,y)$ tính $5x-y$, chia cho $13$, rồi ngồi vào ghế mang số dư. Khách $(1,0)$ ngồi ghế $5$. Khách $(0,1)$ tính ra $-1$, mà từ $0$ lùi một bước là ghế $12$.
+
+![Hình 5. Ghế của từng vị khách. Có mười sáu khách mà chỉ có mười ba ghế. Hai khách ở ô màu cam cùng ngồi ghế 0.](figs/05-vi.svg)
+
+Mười sáu khách, mười ba ghế. Dù quy tắc thế nào thì cũng phải có người ngồi lên đùi người khác. Đó là **nguyên lý Dirichlet**, và cũng là lý do các nhà hát bán vé có đánh số. Ở đây hai khách $(3,2)$ và $(0,0)$ ngồi chung ghế $0$. Lấy thẻ nọ trừ thẻ kia, ta được hiệu là $3$ và $2$, mà $3^2+2^2=13$.
+
+May mắn chăng? Có bốn cái ghế phải chở hai khách.
+
+| Ghế | Hai vị khách | Hiệu | Tổng các bình phương |
+|---:|---|---|---|
+| 0 | $(3,2)$ và $(0,0)$ | $3$ và $2$ | $9+4=13$ |
+| 2 | $(3,0)$ và $(1,3)$ | $2$ và $-3$ | $4+9=13$ |
+| 10 | $(2,0)$ và $(0,3)$ | $2$ và $-3$ | $4+9=13$ |
+| 12 | $(3,3)$ và $(0,1)$ | $3$ và $2$ | $9+4=13$ |
+
+Không thể là may mắn được, và lý do như sau. Gọi hai hiệu là $X$ và $Y$. Hai khách ngồi chung ghế, nên $5X-Y$ là bội của $13$. Nói cách khác, $Y$ và $5X$ có cùng số dư. Khi đó $Y^2$ và $25X^2$ cũng có cùng số dư, và
+
+$$X^2+Y^2\quad\text{có cùng số dư với}\quad X^2+25X^2=26X^2$$
+
+Mà $26X^2$ là bội của $13$. Vậy $X^2+Y^2$ cũng là bội của $13$. Đây chính là chỗ số $5$ ra tay.
+
+Bội này lớn đến đâu? Các số trên thẻ chạy từ $0$ đến $3$, nên hiệu không bao giờ vượt quá $3$, và $X^2+Y^2$ nhiều nhất là $9+9=18$. Tổng cũng khác $0$, vì hai tấm thẻ khác nhau. Hãy tìm các bội của $13$ nằm giữa $1$ và $18$. Chỉ có một, chính là $13$.
+
+![Hình 6. Tổng là bội của 13, lớn hơn 0 và nhiều nhất là 18. Chỉ còn lại số 13.](figs/06-vi.svg)
+
+Trong lập luận này chẳng có gì là của riêng số $13$. Với một số nguyên tố $p$ chia cho $4$ dư $1$, ta cho các số trên thẻ chạy từ $0$ đến $m$, trong đó $m$ là số nguyên lớn nhất có $m^2<p$. Khi đó có $(m+1)^2$ vị khách, nhiều hơn $p$, nên phải có hai người chung ghế. Tổng $X^2+Y^2$ là bội của $p$, và nhiều nhất là $2m^2$, tức là nhỏ hơn $2p$. Vậy tổng ấy bằng $p$. Điều Alice đoán nay đã thành định lý, đúng cho số nguyên tố thứ chín và cho tất cả các số sau đó.
+
+Thế vì sao với $11$ thì chứng minh không chạy? Khách ở đó cũng phải ngồi chung ghế. Nhưng không có bình phương nào kém một bội của $11$ đúng $1$ đơn vị, nên không có quy tắc xếp ghế nào làm cho tổng thành bội. Với $21$ cũng vậy.
+
+## Sợi dây ba mươi khoảng
+
+Điều này có ích ngay ở công trường bên cạnh. Sàn nhà cần góc vuông, và thợ lát sàn dựng góc vuông bằng một sợi dây. Người thợ thắt nút cách đều nhau, rồi căng dây thành tam giác có các cạnh $3$, $4$ và $5$. Vì $3^2+4^2=5^2$ nên góc đối diện với cạnh $5$ là góc vuông. Những bộ ba như thế từ đâu ra? Nếu cạnh dài là $u^2+v^2$ thì hai cạnh ngắn có thể là $u^2-v^2$ và $2uv$:
+
+$$(u^2-v^2)^2+(2uv)^2=(u^2+v^2)^2$$
+
+Từ $5=2^2+1^2$ ta được $3$ và $4$. Từ $13=3^2+2^2$ ta được $5$ và $12$, cùng một sợi dây có $5+12+13=30$ khoảng. Vậy số nguyên tố nào chia cho $4$ dư $1$ cũng là cạnh dài nhất của một tam giác vuông có ba cạnh nguyên.
+
+![Hình 7. Hai sàn 9 và 4 cho ta tam giác có các cạnh 5, 12 và 13.](figs/07-vi.svg)
+
+## Con đường đã đi
+
+![Hình 8. Một số dư nhỏ khóa cổng đối với 3. Với các số nguyên tố dư 1, khách và ghế mở được cổng.](figs/08-vi.svg)
+
+Từ nay bác Rennagrun đếm gạch bằng khay trước khi quỳ xuống. Nếu thừa ba viên, bác còn chẳng buồn lấy miếng đệm gối từ trên xe. Xe mười một viên được chở về, không thiếu một ai, kèm lá thư nói rằng chuyện này không phải lỗi của người nào. Alice viết cho bác một quy tắc lên nắp hộp hồ dán:
+
+::: {.verse}
+**Khay bốn viên**
+
+| Cạnh sàn là chẵn, may sao,
+| Bê về chẳng sót viên nào lại đây.
+| Cạnh sàn là lẻ, mới hay
+| Còn viên chính giữa ngồi ngây một mình.
+|
+| Hai sàn gộp lại phân minh:
+| Dư không, dư một, hết mình là hai.
+| Thấy ba viên đứng thở dài,
+| Thì thôi, đứng dậy, trách ai bây giờ?
 :::
 
-::: sofar
-**Chuyện đã qua.** Trên Đồi Chuông có mười một quả chuông, mỗi quả kêu theo những ngày của mình, và Alice muốn nghe cả mười một quả trong cùng một buổi tối. Trên quả đồi thứ năm, muốn nghe thì phải có giấy của văn phòng. Tờ giấy ấy giờ cô đã có. Con dấu trên giấy vẽ một sàn nhảy gồm hai hình vuông, một lớn một nhỏ, và giấy chỉ có hiệu lực khi cái sàn ấy đã nằm trên mặt đất. Hôm nay là thứ Hai, ngày 36, còn thứ Bảy là đêm hội giữa hè.
-:::
-
-"Xin lỗi," người đàn ông nói với viên gạch, rồi nhích nó sang trái.
-
-Ông quỳ trong bãi cỏ ướt. Đầu gối quần ông vá bằng da, và trên miếng da lại có miếng vá nữa. Trước mặt ông là một hình vuông chín viên gạch ngay ngắn, ba nhân ba, và bên cạnh còn hai viên. Ông nhìn hai viên ấy. Ông đặt viên này chồng lên viên kia, ngắm nghía, rồi lại nhấc xuống.
-
-"Xin lỗi," ông nói. Lần này là nói với Euclid, vì nó ngồi đúng vào chỗ viên gạch phải nằm.
-
-Bãi cỏ ở dưới chân quả đồi thứ sáu. Nó rộng, phẳng, và có người vừa cắt cỏ. Dọc hàng rào là chín đống gạch, đống nào cũng cắm một tấm biển ghi số. 5, 7, 10, 11, 13, 15, 17, 21, 28.
-
-"Chúng cháu tìm cái sàn nhảy cho hội giữa hè ạ," Alice nói, và cô chìa tờ giấy có con dấu ra.
-
-Ông chùi tay rồi mới cầm. "Ồ, con dấu này rõ đẹp," ông nói. "Hai mươi tám với mười lăm. Đấy là hai cạnh. Nó ở đằng kia, dưới tấm bạt, hai đống. Mùa đông làm nó phồng lên nên năm nào tôi cũng lát lại, vào ngày cuối cùng. Cái ấy thì chưa bao giờ gây chuyện." Ông trả lại tờ giấy. "Có điều các cháu phải tìm người khác thôi. Tôi nghỉ đây. Rennagrun. Xin lỗi."
-
-![Hình 1. Bãi cỏ dưới chân quả đồi thứ sáu. Chín viên gạch thành một mặt sàn, còn thừa hai viên.](figs/1-green.svg)
-
-## Viên gạch nào cũng có tên
-
-Phải một lúc lâu họ mới hiểu ra, vì câu nào ông cũng bắt đầu bằng một lời xin lỗi.
-
-Hội giữa hè, mỗi làng nhảy trên sàn riêng của mình. Muốn có sàn thì làng phải gửi gạch, mỗi người một viên, từ cụ già nhất đến đứa bé nhất. Làng mười một người gửi mười một viên. Ông Rennagrun lát chúng thành hai hình vuông nằm cạnh nhau, một cái cho người nhảy, một cái cho ban nhạc.
-
-"Thế nếu thừa một viên thì sao ạ?" Oliver hỏi.
-
-Ông Rennagrun nhặt một trong hai viên lên và lật lại. Mặt dưới có một cái tên, viết bằng bút lông, nét chữ của một người còn đang tập viết. "Thì thừa *cô bé này*," ông nói.
-
-Mọi người im lặng một lúc.
-
-"Làng Mười Một nhảy dưới cỏ ba mươi năm nay rồi," ông Rennagrun nói. "Làng Bảy cũng vậy. Tôi bảo họ là sàn chưa xong hẳn. Họ tử tế lắm. Họ còn mang bánh cho tôi." Ông đặt viên gạch về chỗ cũ, cái tên úp xuống dưới. "Cha tôi ngày trước lát những cái sàn này, mà tôi chưa nghe ông cụ bảo thừa viên nào bao giờ. Tôi thì không có tay. Phải biết lúc nào nên thôi chứ."
-
-"Ông lát được bao nhiêu xe ạ?" Alice hỏi.
-
-"Được vài xe. Những xe nhỏ."
-
-"Hừm," Oliver nói. Cậu đã xắn tay áo lên rồi. "Hai hình vuông. Có gì mà khó? Cứ thử đủ lâu là được. Cháu cá một tuần rửa bát là trước bữa trưa cả chín xe đều nằm xuống."
-
-"Tôi chẳng muốn thắng vụ cá ấy đâu," ông Rennagrun nói.
-
-## Buổi sáng của Oliver
-
-Lúc đầu mọi việc rất trôi chảy. Năm viên là một hình vuông bốn và một hình vuông một. "Ban nhạc là một anh đánh trống," Oliver nói. Mười là chín với một. Mười bảy là mười sáu với một. Đến mười ba thì cậu phải thử hai lần, vì lần đầu cậu lấy to quá, rồi hóa ra là chín với bốn, và nó nằm đấy như thể từ xưa đến nay vẫn nằm thế.
-
-Lúc ấy là chín rưỡi.
-
-"Ai học nghề cũng bắt đầu bằng xe mười ba," ông Rennagrun nói. Ông lấy trong tạp dề ra một cái túi nhỏ. Trong túi có mười ba viên gạch chỉ to bằng cái bánh quy, chín viên xanh, bốn viên trắng. "Cha tôi cho tôi đấy. Tôi xếp mất một phút. Hồi ấy tôi nghĩ, nghề này sướng thật." Ông chìa cái túi ra. "Cháu cầm lấy. Cháu có tay."
-
-Oliver cất túi vào túi áo và cố không lộ vẻ khoái chí quá. Rồi cậu sang xe bảy.
-
-Một sàn bốn viên thì còn ba. Một sàn một viên thì còn sáu. Cậu đổi chỗ hai cái sàn, cho ban nhạc sàn bốn, và vẫn còn ba. Cậu sang xe mười một. Bớt chín, còn hai. Bớt bốn, còn bảy. Bớt một, còn mười.
-
-"Hình vuông thì chỉ có ngần ấy cái," cậu nói. "Một, bốn, chín. Cháu thử hết rồi."
-
-"Ừ," ông Rennagrun nói. "Mỗi năm tôi thử hai lần. Nhưng lần nào tôi cũng nghĩ là mình bỏ sót cái gì. Người ta vẫn hay bỏ sót mà."
-
-Giữa trưa, xe hai mươi mốt nằm tung tóe khắp bãi cỏ. Một giờ thì hết bánh mì, và người nói "Xin lỗi" bây giờ là Oliver, vì cậu vừa giẫm lên bà của ai đó.
-
-## Cái khay
-
-Nãy giờ Alice đi theo sau dọn dẹp. Cứ mỗi lần cậu bỏ cuộc với một đống gạch, cô lại mang nó về chỗ tấm biển, và cô dùng cái khay của ông Rennagrun. Khay ấy vừa đúng bốn viên. Lấy năm thì viên thứ năm rơi.
-
-Vậy là cô đi một chuyến bốn viên, rồi lại một chuyến bốn viên, và chuyến cuối thì còn bao nhiêu mang bấy nhiêu. Đến đống thứ ba, cô bắt đầu để ý xem còn bao nhiêu. Sau đống thứ chín cô ngồi lên hàng rào và viết ra mặt sau của một tấm biển.
-
-| Xe gạch | 5 | 7 | 10 | 11 | 13 | 15 | 17 | 21 | 28 |
-|---|---|---|---|---|---|---|---|---|---|
-| Trên tay ở chuyến cuối | 1 | 3 | 2 | 3 | 1 | 3 | 1 | 1 | 0 |
-| Có nằm xuống được không? | có | không | có | không | có | không | có | không | không |
-
-"Bớt từng bốn, còn ba," cô nói. Hai tuần nay cô nói mấy chữ ấy suốt, về những gian hang và những cánh cổng, và cô không ngờ lại gặp chúng trên một bãi cỏ.
-
-Bạn nhìn cái bảng một lát rồi hãy đọc tiếp. Xe nào thì bạn bỏ cuộc ngay từ đầu?
-
-"Cứ lúc nào trên tay em còn ba là không được," Alice nói. "Bảy, mười một, mười lăm. Cho em mấy cái *được* xem nào."
-
-Lần này cô không cần cả một xe. Cô chỉ cần một mặt sàn thôi. Cô mang đi cái sàn mười sáu viên còn nằm đó từ xe mười bảy: bốn chuyến, và cuối cùng tay cô không còn gì. Cô mang cái sàn chín viên. Hai chuyến, và một viên.
-
-"Anh xếp cho em một cái năm nhân năm đi," cô nói.
-
-Oliver xếp. Sáu chuyến và một viên. "Lúc nào cũng là một hoặc không còn gì," Alice nói. "Sao không bao giờ là hai nhỉ?"
-
-Ông Rennagrun quỳ gối lê lại gần. Hình như đi đâu ông cũng đi kiểu ấy. Ông nhìn cái sàn hai mươi lăm viên như người khác nhìn một khuôn mặt. "Cháu dọn nó từ ngoài mép," ông nói. "Tôi thì tôi dọn từ giữa." Rồi ông đặt một ngón tay lên viên gạch chính giữa, và đẩy những viên khác ra xa nó: một khối hai nhân ba, vòng qua góc lại một khối hai nhân ba, rồi một khối nữa, rồi một khối nữa. Có bốn khối, giống hệt nhau, đứng quanh viên gạch ở giữa như bốn cánh của một cối xay gió.
-
-![Hình 2. Cạnh chẵn thì mặt sàn rời ra thành từng bốn viên. Cạnh lẻ thì có một viên ở chính giữa, quanh nó là bốn khối bằng nhau.](figs/2-floors.svg)
-
-"Bốn khối giống nhau," Alice nói. "Vậy là tất cả chỗ ấy lên khay hết, không thừa viên nào. Chỉ còn viên ở giữa. Còn nếu *không có* giữa, vì cạnh là số chẵn, thì chẳng còn gì cả!" Cô nói mỗi lúc một nhanh. "Một mặt sàn để lại không viên nào, hoặc một viên. Sàn *nào* cũng thế. Ông lát to bằng cả quả đồi này cũng thế! Vậy hai mặt sàn để lại không, hoặc một, hoặc hai."
-
-"Và không bao giờ là ba," Oliver nói chậm rãi.
-
-"Không bao giờ là ba."
-
-Trên bãi cỏ lặng đi. Ông Rennagrun nhìn xe mười một và tấm biển của nó. Ông nhìn cái khay.
-
-"Cái khay ấy tôi có ba mươi năm rồi," ông nói.
-
-"Không phải tại tay ông đâu ạ," Alice nói. "Không ai làm được. Ông có thử đến chín mươi tuổi cũng vậy. Cha của ông cũng đâu có làm được."
-
-"Ông cụ chẳng nói bao giờ." Ông Rennagrun ngẫm nghĩ. "Có một năm ông cụ bảo là dân làng Mười Một thích cỏ."
-
-![Hình 3. Hai mặt sàn để lại trên tay nhiều nhất là hai viên. Alice có ba.](figs/3-tray.svg)
-
-## Điều cái khay không nói
-
-"Thế là rốt cuộc mình vẫn thắng," Oliver reo lên. "Ba xe còn ba thì loại, mà cái ấy không phải lỗi tại anh. Nhưng xe hai mươi mốt còn *một!* Vậy là phải được. Còn xe hai mươi tám thì chẳng thừa gì. Anh chỉ cần..." Và cậu lại lao vào.
-
-Cậu lấy hai mươi mốt bớt mười sáu, còn năm. Bớt chín, còn mười hai. Bớt bốn, còn mười bảy. Bớt một, còn hai mươi. Cậu ngồi bệt xuống gót chân. Rồi cậu làm xe hai mươi tám, và cũng chẳng khá hơn.
-
-"Nhưng nó còn một mà," cậu nói với cái khay.
-
-"Ông e rằng cái khay chỉ biết đúng một từ," giáo sư nói. Ông ngồi trên đống gạch của làng Mười Lăm đã khá lâu, miệng ngậm một cọng cỏ. "Khi nó nói ba, thế nghĩa là không. Khi nó nói số khác, thế chẳng có nghĩa gì cả. Ngày xưa ông có một thầy giáo cũng như vậy."
-
-Thế là tuần rửa bát thuộc về Oliver. Nhưng cậu không bực như mọi khi, vì cậu vừa nhận ra một điều. Cậu lấy phấn viết một danh sách lên hàng rào, và trong đó cậu chỉ ghi những xe còn một và *không chia được*, tức là không có số nào nhỏ hơn vừa khít vào nó. 5, 13, 17, 29, 37, 41, 53. Cậu thử hết trên giấy, và xe nào cũng nằm xuống ngay, cho đến tận 101.
-
-"Hai mươi mốt là ba lần bảy," cậu nói. "Nó chia được. Có khi vì thế mà nó hỏng. Mấy số trên hàng rào của cháu không chia được, và số nào cũng xong."
-
-"Tất cả à?" ông Rennagrun hỏi.
-
-"Tất cả những số cháu đã thử ạ."
-
-::: {.play #last-trip}
-![](figs/play-still.svg)
-
-**Chuyến cuối.** Bạn chọn một xe gạch và mang nó đi từng bốn viên một. Rồi bạn nói xem nó có nằm xuống thành hai mặt sàn được không. Xe nào còn ba thì cái khay nói đúng. Bạn có tìm được xe nhỏ nhất còn một mà vẫn không lát được không? Nếu chơi trên giấy, bạn lấy một nắm đậu, bớt đi từng bốn hạt, rồi thử xếp chúng thành hai hình vuông.
-:::
+Bác Rennagrun đã đi theo từng vị khách đến tận ghế, và bác tin họ. Nhưng bác là người chỉ yên tâm với thứ mình có thể đi vòng quanh mà ngắm. Còn mấy phép nhân này toàn diễn ra trên không trung. Chẳng lẽ không có chứng minh nào lát được ra sàn cho người ta nhìn?
 
 ## Bí mật toán học
 
-Bình phương của một số chẵn thì chia hết cho 4, vì $(2k)^2=4k^2$. Bình phương của một số lẻ thì dư 1, vì
+> **Bình phương và số 4.** Với mọi số nguyên $x$, số $x^2$ chia cho $4$ dư $0$ (nếu $x$ chẵn) hoặc dư $1$ (nếu $x$ lẻ). Vì vậy, nếu $n\equiv3\pmod 4$ thì $n\ne x^2+y^2$ với mọi số nguyên $x$ và $y$.
+>
+> **Định lý (Fermat).** Một số nguyên tố lẻ $p$ là tổng của hai bình phương khi và chỉ khi $p\equiv1\pmod 4$. Ngoài ra $2=1^2+1^2$.
+>
+> **Chứng minh khi $p\equiv1\pmod 4$.** Lấy $a$ sao cho $a^2\equiv-1\pmod p$, và $m$ sao cho $m^2<p<(m+1)^2$. Trong $(m+1)^2>p$ cặp $(x,y)$ với $0\le x,y\le m$, có hai cặp cho cùng một giá trị $ax-y$ modulo $p$. Gọi $X$ và $Y$ là các hiệu của hai cặp đó. Khi đó $Y\equiv aX$, nên $X^2+Y^2\equiv(1+a^2)X^2\equiv0\pmod p$, và $0<X^2+Y^2\le2m^2<2p$. Vậy $X^2+Y^2=p$.
 
-$$(2k+1)^2=4k(k+1)+1.$$
+Cách đọc các ký hiệu: $n\equiv3\pmod 4$, đọc là "$n$ đồng dư với $3$ modulo $4$", nghĩa là $n$ chia cho $4$ dư $3$. Tương tự, $a^2\equiv-1\pmod p$ nghĩa là $a^2$ kém một bội của $p$ đúng $1$ đơn vị. Cụm từ "khi và chỉ khi" hứa theo cả hai chiều: các số nguyên tố lẻ tốt là những số dư $1$, và ngoài ra không còn số nào khác. Số $p$ không thể bằng $m^2$, vì số nguyên tố không phải là số chính phương.
 
-Đó chính là bốn khối và viên gạch ở giữa. Vậy một tổng $x^2+y^2$ khi chia cho 4 dư 0, 1 hoặc 2. **Một số dư 3 không bao giờ là tổng của hai bình phương.**
+## Sổ tay của Alice
 
-Nửa còn lại nói về hàng rào của Oliver, và nó sâu hơn nhiều. **Mỗi số nguyên tố $p$ chia 4 dư 1 đều là tổng của hai bình phương.** Đây là một chứng minh bằng những mẩu giấy, cho $p=13$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổng của hai bình phương | Một sàn cho người nhảy, một sàn cho ban nhạc | Nói rõ thế nào là một xe gạch tốt |
+| Số dư của bình phương | Một viên và bốn hình chữ nhật bằng nhau | Bình phương chỉ dư $0$ hoặc $1$ |
+| Vật cản | Ba viên gạch trên xe | Loại vô số xe gạch trong một lần |
+| Nguyên lý Dirichlet | Mười sáu khách trên mười ba ghế | Biết là có hai thứ trùng nhau mà không cần tìm |
+| Định lý Fermat | Những số nguyên tố có khung đậm | Số nguyên tố dư $1$ thì chắc chắn lát được |
 
-Trong hang có một quy tắc về cửa sau (3.3). Nếu $p$ dư 1 thì $-1$ là số chính phương modulo $p$. Với 13, nó là bình phương của 5, vì $5\cdot5+1=26$. Bây giờ ta lấy tất cả các cặp $(u,v)$ mà $u$ và $v$ là 0, 1, 2 hoặc 3. Có mười sáu cặp. Ta gửi cặp $(u,v)$ đến ghế $5u-v$ ở cái bàn tròn mười ba ghế. Mười sáu vị khách mà chỉ có mười ba ghế, nên có hai vị phải ngồi chung. Đó là $(0,0)$ và $(3,2)$. Hiệu của chúng là $x=3$, $y=2$, và ta có $5x\equiv y$. Vậy
+## Thử nghĩ xem
 
-$$x^2+y^2\equiv x^2+25x^2=26x^2\equiv0\pmod{13}.$$
+1. Một xe gạch chia cho $4$ dư $2$, và đó là xe tốt. Bạn biết gì về cạnh của hai sàn?
+2. Nếu lệ làng đòi ba sàn vuông chứ không phải hai, số dư $3$ có còn là vật cản không?
+3. Giả sử các số trên thẻ chỉ chạy từ $0$ đến $2$. Bước nào trong chứng minh cho số $13$ bị hỏng?
 
-Số $x^2+y^2$ chia hết cho 13. Nó khác 0, và nó nhỏ hơn $2\cdot13$, vì $x$ và $y$ lớn nhất là 3. Chỉ có một số như thế, và đó là chính số 13.
-
-![Hình 4. Mười sáu cặp tìm chỗ ở cái bàn mười ba ghế. Hai cặp gặp nhau ở ghế 0.](figs/4-chairs.svg)
-
-Với số nguyên tố khác, ta lấy mọi $u$ và $v$ nhỏ hơn $\sqrt p$, kể cả số không. Lúc nào số cặp cũng nhiều hơn số ghế. Mẹo với những cái ghế này gọi là *bổ đề Thue*. Chứng minh cần cánh cửa sau phải mở. Với 21 thì không có cửa sau, và ở đó cả chuyện này đổ sụp.
-
-## Thử tại nhà: hình vuông lẻ
-
-Bạn xếp 25 đồng xu thành hình vuông năm nhân năm. Lấy đồng ở chính giữa ra. Bạn có đẩy được 24 đồng còn lại ra thành bốn khối bằng nhau mà không nhấc đồng nào lên không? Rồi thử với 49 đồng. Nếu nhà bạn có người hay đếm gạch trong nhà tắm, giờ bạn có thể hỏi người ấy bớt từng bốn viên thì còn mấy, và bạn đã biết câu trả lời nếu nền nhà là hình vuông.
-
-## Câu đố
-
-1. Một làng có 1.999 người. Bạn nói gì với làng ấy?
-2. Lát xe 53 và xe 61, theo hàng rào của Oliver.
-3. Một xe gạch để lại hai viên trên tay, và nó nằm xuống được thành hai mặt sàn. Bạn biết gì về hai cạnh?
-
-::: answers
-**1.** Rằng không phải lỗi của họ. 1.999 dư ba, vì 1.996 chia hết cho bốn. **2.** $53=49+4$ và $61=36+25$. **3.** Cả hai cạnh đều lẻ. Mỗi mặt sàn có một viên ở chính giữa, và đó là hai viên trên tay.
+::: {.answers}
+**Lời giải.** 1. Cả hai cạnh đều lẻ. Mỗi sàn phải dư $1$, vì $0+0=0$ và $0+1=1$ đều khác $2$. 2. Không. Ba sàn cạnh lẻ cho số dư $1+1+1=3$. Chẳng hạn $11=9+1+1$. 3. Chỉ có chín khách cho mười ba ghế. Khi đó có thể không ai phải ngồi chung, và ta không có hai tấm thẻ nào để trừ. Với quy tắc $5x-y$, chuyện đó xảy ra thật.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Thợ lát sàn thật thì sẽ cắt gạch. Và hiếm có ai suốt ba mươi năm cứ thử mãi một việc mà mình đã thử đủ mọi cách. Nhưng cũng hiếm có ai chịu thôi trước khi được nghe lý do.
+**Lá thư ngày Giáng sinh.** Ngày 25 tháng 12 năm 1640, Pierre de Fermat viết cho Marin Mersenne rằng số nguyên tố nào chia cho $4$ dư $1$ cũng là tổng của hai bình phương. Ông nói mình có một chứng minh không thể bác bỏ. Nhưng ông không gửi. Khoảng mười lăm năm trước đó, Albert Girard đã mô tả những số là tổng của hai bình phương. Một chứng minh đầy đủ phải chờ đến Leonhard Euler, công bố năm 1760, khi cả hai người viết và nhận thư đã mất từ lâu. Một điều phỏng đoán có thể nằm trên xe hơn một trăm năm rồi mới có người tìm ra lý do.
 
-## Trên bến tàu
+*Nguồn: H. L. Chan, "Windmills of the minds", arXiv 2112.02556; R. Bacher, arXiv 2210.07657; Euler Archive, E241.*
 
-Họ ngủ trên đống cỏ khô cạnh bãi. Ông Rennagrun mang theo tấm biển số 11 và ôm nó trong lòng.
+**Thừa ra hai sàn.** Một số nguyên tố dư $1$ chỉ lát được theo một cách duy nhất, nếu không kể thứ tự của hai sàn. Trong một bài báo năm 1758, Euler dùng điều này để thử xem một số có phải là số nguyên tố không. Ông xét số $1\,000\,009$. Cặp sàn thứ nhất thì dễ thấy: $1000^2+3^2$. Nhưng còn cặp thứ hai: $972^2+235^2$. Vậy số này không phải là số nguyên tố. Quả thật nó bằng $293\times3413$. Nhìn hai cặp sàn, ta biết một số có thể tách thành thừa số, dù chưa tìm ra thừa số nào.
 
-"Ông sẽ nói gì với họ ạ?" Alice hỏi.
-
-"Rằng sàn chưa xong," ông nói. Rồi ông lắc đầu. "Không. Rằng *không thể* xong được. Xin lỗi. Tôi còn phải tập nói."
-
-::: verse
-| Cạnh chẵn thì hết sạch trơn,
-| cạnh lẻ còn lại một hòn giữa sân.
-| Hai sàn nhiều nhất hai phần,
-| thừa ba thì chớ phân vân mà nài.
-:::
-
-Tối nay không có chuông. Thay vào đó có một cậu bé đi chiếc xe đạp quá to so với mình, mang theo một bức thư của làng Bốn Mươi Mốt. Dân làng Bốn Mươi Mốt kiêu hãnh lắm. Xưa nay họ luôn giữ sao cho mình là một con số không ai chia được, và hễ có đám cưới thì phải có người dọn đi.
-
-"*Trưa mai chúng tôi đến,*" ông Rennagrun đọc to. "*Hai lần chúng tôi đã mang gạch đến mà về không. Năm nay chúng tôi chỉ dỡ gạch xuống nếu ông hứa. Mà không phải hứa cho năm nay. Chúng tôi muốn lời hứa cho mọi năm mà chúng tôi còn một và không chia được. Có hay không.*"
-
-Ông buông bức thư xuống.
-
-"Cháu có cái hàng rào," Oliver nói. "Nó đi đến tận một trăm lẻ một."
-
-"Rồi sau đó?" ông Rennagrun hỏi.
-
-Oliver nhìn hàng rào. Sau số một trăm lẻ một là một cái cọc, và sau cái cọc là đồng trống.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Bức thư Giáng sinh không có chứng minh**
-
-Khoảng năm 1625, Albert Girard nhận ra những số nguyên tố nào là tổng của hai bình phương. Pierre de Fermat viết chuyện ấy cho Marin Mersenne đúng ngày Giáng sinh năm 1640. Ông khẳng định mình có một chứng minh "không thể bác bỏ", nhưng trong thư không có chứng minh nào. Khoảng một trăm năm sau nó mới xuất hiện, trong thư từ và bài viết của Leonhard Euler vào quãng năm 1750. Nhà toán học Roland Bacher, người kể lại chuyện này năm 2022, vì thế gọi Fermat là "lão già láu cá". Rồi chính ông thêm một chứng minh nữa của mình.
-
-*Nguồn: R. Bacher, "Một chứng minh kiểu Don Quixote cho định lý hai bình phương của Fermat", arXiv 2210.07657; H. L. Chan, "Những cối xay gió của trí óc", arXiv 2112.02556.*
-:::
-
-::: card
-**Người ấy là ai? · Axel Thue và quyển sách nhầm**
-
-Hồi còn đi học ở Na Uy, Axel Thue thích vật lý. Một hôm cậu thấy quảng cáo một quyển sách về con lắc và hình học, và cậu gửi mua. Quảng cáo in sai. Quyển sách không nói về con lắc. Nó nói về Poncelet, một người nghiên cứu hình học. Thue vẫn đọc, và cậu mê luôn. Tác giả sách, Elling Holst, về sau thành thầy dạy toán của cậu ở một trường tại Oslo. Mẹo với những cặp số và những cái ghế trong truyện này mang tên cậu bé có quyển sách nhầm ấy.
-
-*Nguồn: MacTutor History of Mathematics, "Axel Thue"; Math3 Handbook, T1, mục 6.1.*
-:::
-
-::: links
-**Truyện sau:** 6.2, *Những cối xay gió trên sàn*, nơi mười một đứa trẻ đi tìm bạn nhảy, và lúc nào cũng có một đứa đứng một mình.
-
-**Quay lại:** T1 3.3, *Hai cánh cổng đặc biệt*, để xem lại cửa sau, và T1 1.1, *Ngọn tháp có chiếc bàn tròn*, để xem lại những cái ghế quanh bàn tròn.
-
-**Bưu thiếp từ ga S7** (Xưởng gạch lát): *"Oliver thân mến, ở đây chúng tôi lát những nền nhà sáu góc, và chưa ai kêu ca gì. Gạch xanh của bạn cũng đến rồi. Có chín viên. Edmund & Sons, chi nhánh Nhà Tắm."*
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Alice thân mến, 'tôi thử hết rồi' là một chứng minh, nếu chỉ có ba cái để thử. Nhờ bạn nói lại với người đang quỳ. Edmund & Sons, chi nhánh Vì Sao."*
-
-**Trong Math3 Handbook:** T1, mục 6.1, định lý `thm:sqs-two-squares-prime` và bổ đề Thue `thm:sqs-thue`.
-:::
+*Nguồn: Euler Archive, E228, "On numbers which are the sum of two squares".*
