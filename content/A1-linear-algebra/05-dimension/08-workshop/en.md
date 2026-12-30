@@ -27,7 +27,7 @@ You need a table, a knife, a fork, a spoon and one dry pea. Put the three things
 
 Send the pea one knife along. Can it come home with the spoon and the fork only?
 
-It can, and always. Push the spoon until it points through the pea, and push the fork until it points through the starting place. If one of them is too short, go on along its line with your finger. The two lines are not parallel, so they cross somewhere. The pea goes along the spoon to the crossing, and from there along the fork home. That is a round trip in which not everything stood still, and so three arrows on a table are always dependent.
+It can, and always. Push the spoon until it points through the pea, and push the fork until it points through the starting place. If one of them is too short, go on along its line with your finger. The two lines are not parallel, so they cross somewhere. The pea goes along the spoon to the crossing, and from there along the fork home. That is a round trip in which not everything stood still, and so three such arrows on a table are dependent. If two of them did lie along one line, these two would already make a round trip without the third.
 
 ![Figure 2. On the left the pea goes one knife along, one spoon along and one fork back, and it is home. On the right it has climbed along the spoon, and knife and fork cannot bring it down.](figs/02-en.svg)
 
@@ -52,7 +52,7 @@ What you count here are free choices, and so these numbers are dimensions. A pic
 
 ![Figure 3. A picture with equal sides, a picture with equal top and bottom, and their sum. Two opposite corners are added and the other two are taken away, and the result is 0 each time.](figs/03-en.svg)
 
-There is a test that finds the pictures which are no such sum. Add the two orange corners and take away the two blue ones. If left and right are equal, each orange corner has a blue one beside it with the same number, and the result is $0$. If top and bottom are equal, each orange corner has such a blue one above it or below it, and the result is $0$ again. So it is $0$ for every sum. Now light one single lamp in a corner. The test gives $1$, and we know that no two such pictures make it, although we have not tried any.
+There is a test that finds the pictures which are no such sum. Add the two orange corners and take away the two blue ones. If left and right are equal, each orange corner has a blue one beside it with the same number, and the result is $0$. If top and bottom are equal, each orange corner has such a blue one above it or below it, and the result is $0$ again. So it is $0$ for every sum. Now light one single lamp in an orange corner. The test gives $1$, and we know that no two such pictures make it, although we have not tried any.
 
 The test also works the other way round. The pictures that pass it have $8$ free choices, because three corners decide the fourth. The sums are a part of them and have dimension $8$ too, and a part with the full dimension is the whole. So every picture that passes the test is a sum.
 

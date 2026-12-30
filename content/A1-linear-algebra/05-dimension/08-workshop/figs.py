@@ -99,7 +99,7 @@ def pea(t, num):
     s.dot(up[0] + 4, up[1] - 9, BRASS, 9)
     s.text(up[0] - 12, up[1] - 8, t['pea'], at='end', size=15)
     s.text(492, 292, t['knife'], size=15)
-    s.text(452, 200, t['fork2'], at='end', size=15)
+    s.text(514, 206, t['fork2'], at='start', size=15)
     s.text(596, 142, t['spoon'], at='end', size=15)
     return s
 
