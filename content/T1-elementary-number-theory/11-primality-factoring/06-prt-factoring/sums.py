@@ -68,6 +68,13 @@ RHO2003, TAIL2003 = shape(2003)
 assert TAIL2003 == 38 and len(RHO2003) - TAIL2003 == 15 and 45 == 3 * 15 and shape(1009)[1] == 0 and len(shape(1009)[0]) == 49
 assert sum(prime(q) for q in range(2, 1010)) == 169
 
+slow, quick, met = 2, 2, 0
+while True:
+    slow, quick, met = (slow * slow + 1) % 1009, ((quick * quick + 1)**2 + 1) % 1009, met + 1
+    if slow == quick:
+        break
+assert met == 49 and 38 == 5 * 7 + 3 and 91 == 13 * 7 and 41 * 43 == 1763 == 1649 + 114 and 41**2 == 1681 and 43**2 == 1849
+
 no = 1.0
 for i in range(23):
     no *= (365 - i) / 365

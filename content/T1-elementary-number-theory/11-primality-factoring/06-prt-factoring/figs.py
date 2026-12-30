@@ -2,41 +2,41 @@
 from math import cos, pi, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import DOOR, RHO2003, TAIL2003
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import RHO2003, TAIL2003
 
 TEXT = {
     'en': dict(
-        tiles='tiles', perhaps='perhaps', shoes='two pairs of shoes', a='10 · 10 − 3 · 3', b='7 · 13', hidden='hidden table, {} places', after='after 5040 steps', hit='on 1', miss='on 46',
+        tiles='tiles', perhaps='perhaps', shoes='two pairs of shoes', a='10 · 10 − 3 · 3', b='7 · 13', hidden='hidden table, {} places', after='after 5040 steps', hit='the cup stands on 1', miss='the cup stands on 46', door='2,021,027',
         start='start', tail='38 places on the way in', loop='circle of 15', meet='after 45 rounds both are here', rest='leftover', no='no square', yes='a square',
         road=[('Tiles', 'the difference of squares'), ('Hidden table', 'walks along unseen'), ('A number of steps', 'small primes in p − 1'),
-              ('Two walkers', 'meet in the circle'), ('Two leftovers', 'make one square'), ('1009', 'the door is open')],
+              ('Two walkers', 'meet in the circle'), ('1009', 'the door is open'), ('Two leftovers', 'for larger numbers')],
         titles=['A door in a hill with the number 2021027. Before it Alice with a box of tiles, Professor Abel with a paper and Oliver with shoes',
                 'On the left a square of 10 by 10 with a corner of 3 by 3 missing, on the right the rectangle of 7 by 13',
-                'Two dials. On the one with 1009 places the cup stands on 1 after 5040 steps, on the one with 2003 places on 46',
+                'Two rows of places. In the one with 1009 places the cup stands on 1 after 5040 steps, in the one with 2003 places on 46',
                 'A tail of 38 points that begins at 2 and leads into a circle of 15 points',
                 '41 squared has the rest 32 and 43 squared the rest 200. Neither is a square, but together they are 80 squared',
-                'Six steps: tiles, hidden table, a number of steps, two walkers, two rests, 1009']),
+                'Six steps: tiles, hidden table, a number of steps, two walkers, 1009, two leftovers']),
     'vi': dict(
-        tiles='gạch', perhaps='có lẽ', shoes='hai đôi giày', a='10 · 10 − 3 · 3', b='7 · 13', hidden='bàn ẩn {} chỗ', after='sau 5040 bước', hit='ở số 1', miss='ở số 46',
+        tiles='gạch', perhaps='có lẽ', shoes='hai đôi giày', a='10 · 10 − 3 · 3', b='7 · 13', hidden='bàn ẩn {} chỗ', after='sau 5040 bước', hit='cốc đứng ở chỗ 1', miss='cốc đứng ở chỗ 46', door='2 021 027',
         start='xuất phát', tail='đường vào: 38 chỗ', loop='vòng tròn 15 chỗ', meet='sau 45 lượt, cả hai ở đây', rest='thừa', no='không chính phương', yes='số chính phương',
-        road=[('Lát gạch', 'hiệu hai bình phương'), ('Bàn ẩn', 'lặng lẽ đi theo'), ('Đoán số bước', 'khi p − 1 toàn số nhỏ'),
-              ('Hai người đi', 'gặp nhau trong vòng'), ('Hai phần thừa', 'thành một bình phương'), ('1009', 'cửa mở')],
+        road=[('Lát gạch', 'hiệu hai bình phương'), ('Bàn ẩn', 'lặng lẽ đi theo'), ('Đoán số bước', 'p − 1 toàn ước nhỏ'),
+              ('Hai người đi bộ', 'gặp nhau trong vòng'), ('1009', 'cửa mở'), ('Hai phần thừa', 'cho những số lớn hơn')],
         titles=['Cánh cửa trên sườn đồi mang số 2021027. Trước cửa là Alice với hộp gạch, giáo sư Abel với tờ giấy và Oliver với hai đôi giày',
                 'Bên trái là hình vuông 10 nhân 10 khuyết góc 3 nhân 3, bên phải là hình chữ nhật 7 nhân 13',
-                'Hai mặt bàn. Ở bàn 1009 chỗ, sau 5040 bước cốc đứng ở số 1, ở bàn 2003 chỗ thì đứng ở số 46',
+                'Hai hàng chỗ ngồi. Ở bàn 1009 chỗ, sau 5040 bước cốc đứng ở số 1, ở bàn 2003 chỗ thì đứng ở số 46',
                 'Một cái đuôi 38 điểm bắt đầu từ 2, dẫn vào vòng tròn 15 điểm',
                 '41 bình phương thừa 32, 43 bình phương thừa 200. Cả hai không chính phương, nhân lại được 80 bình phương',
-                'Sáu bước: lát gạch, bàn ẩn, đoán số bước, hai người đi, hai phần thừa, 1009']),
+                'Sáu bước: lát gạch, bàn ẩn, đoán số bước, hai người đi bộ, 1009, hai phần thừa']),
 }
 
 
 def door(t, num):
     s = Sheet(700, 310)
     s.path('M0 280Q90 90 330 40Q600 20 700 150V280Z', fill='#dfe8d6', stroke='#8fa77f', width=1.5)
-    s.path('M268 280V130a72 60 0 0 1 144 0V280Z', fill='#8a5a33', stroke=INK, width=2)
+    s.path('M268 280V130a72 60 0 0 1 144 0V280Z', fill='#c9a06a', stroke=INK, width=2)
     s.rect(280, 138, 120, 40, '#f4ecd8', INK, 1.5, 4)
-    s.text(340, 165, num(DOOR), size=20, bold=True)
+    s.text(340, 165, t['door'], size=20, bold=True)
     s.dot(394, 214, '#d8b440', 6)
     s.line(0, 280, 700, 280, INK, 2)
     s.add(kit.person('alice', 96, 280, 1.25))
@@ -78,24 +78,25 @@ def tiles(t, num):
 
 
 def hidden(t, num):
-    s = Sheet(700, 320)
-    for cx, p, k, words, colour in ((178, 1009, 1, t['hit'], ORANGE), (522, 2003, 46, t['miss'], BLUE)):
-        cy, r = 180, 92
-        s.dot(cx, cy, PALE, r)
-        s.ring(cx, cy, r, r, INK, 1.5, dash='')
-        s.text(cx, 30, t['hidden'].format(p), bold=True)
-        s.text(cx, cy + 6, t['after'], size=15)
-        s.text(cx - 13, cy - r - 12, 0, size=15)
-        s.line(cx, cy - r - 6, cx, cy - r + 6, INK, 2)
-        for i in range(36):
-            q = 2 * pi * i / 36
-            s.line(cx + (r - 5) * sin(q), cy - (r - 5) * cos(q), cx + r * sin(q), cy - r * cos(q), GREY, 1)
-        q = 2 * pi * max(k / p, .022)
-        x, y = cx + r * sin(q), cy - r * cos(q)
-        s.dot(x, y, colour, 9)
-        s.arrow(x + 60, y - 22, x + 13, y - 5, GREY, 1.6, head=9)
-        s.text(x + 64, y - 20, words, at='start', bold=True)
-        s.text(cx, 304, f'{p - 1} = ' + ('2·2·2·2·3·3·7' if p == 1009 else '2·7·11·13'), size=16)
+    s = Sheet(700, 330)
+    s.text(350, 26, t['after'], bold=True)
+    for y, p, k, words, colour in ((92, 1009, 1, t['hit'], ORANGE), (240, 2003, 46, t['miss'], BLUE)):
+        s.text(30, y - 32, t['hidden'].format(p), at='start', bold=True)
+        s.text(670, y - 32, f'{p - 1} = ' + ('2·2·2·2·3·3·7' if p == 1009 else '2·7·11·13'), at='end', size=16)
+        x = 50
+        for place in (0, 1, 2, 3, None, 45, 46, 47, None, p - 1):
+            if place is None:
+                for i in range(3):
+                    s.dot(x - 10 + 10 * i, y + 4, GREY, 2.4)
+            else:
+                here = place == k
+                s.dot(x, y + 4, colour if here else '#fff', 23)
+                s.ring(x, y + 4, 23, 23, INK, 1.5, dash='')
+                s.text(x, y + 10, place, colour='#fff' if here else INK, size=16, bold=here)
+                if here:
+                    s.arrow(x, y + 56, x, y + 32, colour, 2.4, head=9)
+                    s.text(x - 20 if k == 1 else x, y + 74, words, at='start' if k == 1 else 'middle', bold=True)
+            x += 66
     return s
 
 

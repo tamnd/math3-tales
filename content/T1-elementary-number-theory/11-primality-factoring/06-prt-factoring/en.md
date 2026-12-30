@@ -5,9 +5,9 @@ quote: "They always tell me the big one first. People are proud of big ones. I h
 by: "The door in the hill"
 ---
 
-Three people came up to the door that evening, and none of them wanted to say what the others should do. Alice carried a box of square tiles. Professor Abel had a piece of paper in his pocket on which only the word "perhaps" was written. Oliver had brought two pairs of shoes.
+Three people came up to the door that evening. Each of them had a way of his own to look for the answer, and they had made it a race: whoever had a part first was to say it to the door. Alice carried a box of square tiles. Professor Abel had a piece of paper in his pocket on which only the word "perhaps" was written. Oliver had brought two pairs of shoes.
 
-On the door it still said $2{,}021{,}027$, and under it that the door listens to one answer each evening. Everybody knew since the first strip of paper that this number is composite. Nobody had told them its parts. One could divide by all primes, one after the other, until something fits. On a small door that would be a long evening. On a large one nobody would live to see the end.
+On the door it still said $2{,}021{,}027$, and under it that the door listens to one answer each evening. From the guard's question everybody knew that this number is composite. Nobody had told them its parts. One could divide by all primes, one after the other, until something fits. For this door that would be a long evening. For a much longer number nobody would live to see the end.
 
 Can one find a divisor without trying out the divisors?
 
@@ -15,7 +15,7 @@ Can one find a divisor without trying out the divisors?
 
 ## Alice lays tiles
 
-They practised first with $91$, for which one can see everything. Alice laid a square of $10$ times $10$ tiles. That is $100$, so $9$ too many. She took a square of $3$ times $3$ out of the corner. A strip $3$ tiles wide was left over at the side, and she cut it off and put it below. Now there was a rectangle, $7$ tiles high and $13$ tiles long.
+They practised first with $91$, for which one can see everything. Alice laid a square of $10$ times $10$ tiles. That is $100$, so $9$ too many. She took a square of $3$ times $3$ out of the lower right corner. Below, a strip was left over, $3$ tiles high and $7$ tiles long. She cut it off, turned it and put it at the right side. Now there was a rectangle, $7$ tiles high and $13$ tiles long.
 
 ![Figure 2. A square of 100 tiles without a square of 9 tiles becomes a rectangle, 7 by 13.](figs/02-en.svg)
 
@@ -31,13 +31,13 @@ For the door Alice had to begin at $1422$, since $1421^2$ is still too small.
 | ... | ... | 81 more times no |
 | 1506 | 247,009 | yes, $497^2$ |
 
-After the $85$th square she had it. And why just there? $1506$ is the middle between the two parts, and $497$ is the way from the middle to each of them. If the parts are close together, the middle lies close above the root of $n$, and one finds it at once. If one part is small and the other huge, Alice lays tiles until she is old.
+After the $85$th square she had it. And why just there? $1506$ is the middle between the two parts, and $497$ is the way from the middle to each of them. If the parts are close together, the middle lies close above the root of $n$, and one finds it at once. If one part is small and the other huge, Alice has to lay tiles for a long time.
 
 ## The professor guesses a number of steps
 
 Professor Abel remembered the walks with the cup. At a table with a prime number $p$ of places, one can start at $1$ and multiply by $2$ again and again. After $p-1$ steps one stands on $1$, as Fermat says, and so also after twice as many, three times as many and so on.
 
-Now $p$ is hidden in $n$, and nobody has seen its table. But one does not have to see it. We calculate at the large table with $n$ places. If you divide the place there by $p$, the remainder is the place at the hidden table. **Each walk at the large table is at the same time a walk at the hidden one.** Suppose we take $L$ steps, and by chance $L$ is a multiple of $p-1$. Then the cup stands on $1$ at the hidden table. So $p$ divides $2^L-1$. It also divides $n$. And a number that is in both is brought to light by the greatest common divisor!
+Now $p$ is hidden in $n$, and nobody has seen its table. But one does not have to see it. We calculate at the large table with $n$ places. If you divide the place there by $p$, the remainder is the place at the hidden table. Take $n=91$ with the hidden $p=7$: whoever stands on $38$ at the table with $91$ places stands on $3$ at the table with $7$ places, because $38=5\cdot7+3$. A round of $91$ is exactly $13$ rounds of $7$, so nothing gets out of step. **Each walk at the large table is at the same time a walk at the hidden one.** Suppose we take $L$ steps, and by chance $L$ is a multiple of $p-1$. Then the cup stands on $1$ at the hidden table. So $p$ divides $2^L-1$. It also divides $n$. And a prime that divides both also divides their greatest common divisor, which we can calculate!
 
 With $91$ he took $L=1\cdot2\cdot3=6$. $2^6-1=63$, and $\gcd(63,91)=7$. The part $7$ was caught because $7-1=6$. The part $13$ was not, since $12$ does not go into $6$. That was good luck, for if both had been caught, the gcd would have been $91$ and nobody would be any wiser.
 
@@ -47,13 +47,13 @@ $$L=1\cdot2\cdot3\cdot4\cdot5\cdot6\cdot7=5040,\qquad 2^{5040}\equiv6055,\qquad 
 
 ![Figure 3. After 5040 steps the cup stands on 1 at the hidden table with 1009 places, but not at the one with 2003.](figs/03-en.svg)
 
-It worked, because $1008=2\cdot2\cdot2\cdot2\cdot3\cdot3\cdot7$ is made of small primes only and goes into $5040$. The other part would have been a disappointment: $2002=2\cdot7\cdot11\cdot13$, and there are no $11$ and $13$ in $5040$. This is **Pollard's $p-1$ method**. It stands or falls with the small primes in $p-1$.
+It worked, because $1008=2\cdot2\cdot2\cdot2\cdot3\cdot3\cdot7$ is made of small primes only and goes into $5040$. The other part would have been a disappointment: $2002=2\cdot7\cdot11\cdot13$, and there are no $11$ and $13$ in $5040$. This is **Pollard's $p-1$ method**. It works if all primes in $p-1$ are small.
 
 ## Oliver walks in a circle
 
 Oliver's rule was simple. Take a number, square it, add $1$, and always calculate the remainder modulo $n$. From $2$ that gives $5$, then $26$, and then it goes wild. At the hidden table there are only $p$ places. So the walk must at some time come to a place where it has already been, and from there on it runs in a circle. The large table does not show that, because there the two places are different. But their difference is a multiple of $p$. The gcd once more!
 
-How do you notice a circle that you cannot see? You send two walkers, and that is why there were two pairs of shoes. The slow one takes one step in each round, the quick one two. If both are in the circle, the quick one catches up by one place in each round, until they stand on the same place. So after each round one asks for the gcd of $n$ and the difference of the two.
+How do you notice a circle that you cannot see? You send two walkers, and that is why there were two pairs of shoes. The slow one takes one step in each round, the quick one two. When both are in the circle, the quick one is some places behind the slow one. In each round the slow one goes one place on and the quick one two, so the gap gets one place smaller, until they stand on the same place. So after each round one asks for the gcd of $n$ and the difference of the two.
 
 With $91$ the slow one stands on $5$ after the first round, and the quick one on $26$. The difference is $21$, and $\gcd(21,91)=7$. Done, in a single round.
 
@@ -61,25 +61,25 @@ With $91$ the slow one stands on $5$ after the first round, and the quick one on
 
 At the hidden table with $2003$ places, one might fear, it takes about $2003$ steps before a place comes twice. It is much sooner. In a class of $23$ children it is already a little more likely than not that two have the same birthday, although the year has $365$ days. For a walk that jumps about at random, some number near the root of $p$ is usually enough, and the root of $2003$ is almost $45$. That Oliver's rule jumps about like chance is something one observes, and nobody has proved it properly. The picture of the walk has a tail and a circle, like the Greek letter $\rho$, and so this is called **Pollard's rho method**.
 
-After $45$ rounds the slow walker stood on $505{,}057$ and the quick one on $280{,}721$. The difference is $224{,}336=112\cdot2003$. Oliver saw the $2003$, ran up to the door and shouted it, so loudly that a lamp went on in the factory.
+After $45$ rounds the slow walker stood on $505{,}057$ and the quick one on $280{,}721$. The difference is $224{,}336=112\cdot2003$. At the hidden table with $1009$ places the two would have met only after $49$ rounds, so the larger part came first. Oliver saw the $2003$, ran up to the door and shouted it, so loudly that a lamp went on in the factory.
 
 The door was silent. Then it coughed. "The smaller one," it said, and said no more that evening.
 
 ::: {.verse}
 **One Answer Each Evening**
 
-| He ran with two pairs of shoes round the bend,
+| He ran with two pairs of old shoes round the bend,
 |     He had it, he had it, he shouted it, too.
-| The door gave a cough. It was all at an end
-|     Till tomorrow at seven. It said so. It's true.
+| The door gave a cough. It was all at an end.
+|     "Tomorrow," it said, "and the small one will do."
 |
 | They sat on the stairs and they looked at the sign.
-|     It said there "the smaller", as plain as could be.
-| The others were quiet. They thought: It was mine,
-|     The small one. But nobody listened to me.
+|     It asked for the smaller, as plain as could be.
+| The others said nothing. Each thought: I had mine,
+|     The small one. But somebody ran before me.
 :::
 
-For Alice and Professor Abel each had the $1009$ on their paper. On that evening it was of no more use.
+Alice and Professor Abel had just finished too, and each of them had $1009$ on the paper. On that evening it was of no more use.
 
 ## Which way for which number?
 
@@ -93,13 +93,13 @@ They had all night to compare.
 
 None of the three knows beforehand whether it will be quick. To know that, one would have to know the parts. That is why one tries them all, and in this order of patience: a few squares, a few powers, then the walkers. By dividing they would have needed $169$ primes up to $1009$. On this door that would have been possible as well. But if the smaller part has $20$ digits, there are far too many primes to try, while the walkers need some ten thousand million rounds, and a computer can manage that.
 
-For parts of $100$ digits none of them helps, unless the parts have one of these weaknesses. There one goes back to Alice's tiles, with a trick. For $1649$ no square fits at first. $41^2$ is too large by $32$, and $43^2$ by $200$. Neither is a square, but multiplied they are:
+For parts of $100$ digits none of them helps, unless the parts have one of these weaknesses. There one goes back to Alice's tiles, with a trick. Take $1649$. The first squares do not fit: $41^2=1681$ is too large by $32$, and $43^2=1849$ by $200$. Neither $32$ nor $200$ is a square, but their product is one:
 
 $$32\cdot200=6400=80^2$$
 
 ![Figure 5. Two leftovers that are not squares give one together.](figs/05-en.svg)
 
-So $(41\cdot43)^2$ and $80^2$ stand on the same place, and $41\cdot43$ leaves $114$. Then $1649$ divides $114^2-80^2=34\cdot194$, but neither of the two. It is spread over both, like $561$ in the strip of paper, and $\gcd(34,1649)=17$. The largest computers do just that: they collect millions of such leftovers with small primes only, and look for some that give a square together. It is quicker than everything else we have for large numbers without a special weakness. It is still slow.
+At the table with $1649$ places $41^2$ stands on $32$ and $43^2$ on $200$. So $(41\cdot43)^2$ stands on $32\cdot200$, the same place as $80^2$. And $41\cdot43=1763$ leaves $114$. So $1649$ divides $114^2-80^2=34\cdot194$, but neither $34$ nor $194$. Its parts are spread over both, like those of $561$ on the strip of paper, and $\gcd(34,1649)=17$. The quickest known ways for large numbers without a special weakness build on this idea. A computer collects millions of such leftovers that have small primes only, and looks for some that give a square together. For a well chosen number with $600$ digits even that is far too slow.
 
 ## The road so far
 
@@ -108,20 +108,20 @@ So $(41\cdot43)^2$ and $80^2$ stand on the same place, and $41\cdot43$ leaves $1
 ::: {.verse}
 **The Hidden Table**
 
-| The table that I cannot see
-|     Is part of one I can.
-| Each step I take is watched for me
-|     By some much smaller man.
+| There is a table none can see
+|     Inside the one we know.
+| Each step the cup takes here with me
+|     It also takes below.
 |
-| And when he stops, or when he stands
-|     Where he has stood before,
-| I count the gap with both my hands,
-|     And have him at the door.
+| And when below it comes to stand
+|     Where it has stood before,
+| The gap up here puts in my hand
+|     The number for the door.
 :::
 
 The next evening Alice stepped forward and said: "One thousand and nine." She said it in a normal voice. There was a click, and the door opened without a creak, as if it had only been waiting for good manners. Behind it was a small, dry room with a table, and on the table an iron box with a slit for letters. On its lid there was a number too, but it had $617$ digits and went three times round the edge.
 
-They had tiles, a "perhaps" and two pairs of shoes. They worked until it was light. Alice found no square, Professor Abel's gcd remained $1$, and Oliver's walkers came back with holes in their soles. Everything that had opened the door slid off the box. Was that number only longer, or had somebody chosen it with care?
+They tried all three ways until it was light. Alice found no square, Professor Abel's gcd remained $1$, and Oliver's walkers came back with holes in their soles. Nothing that had worked on the door worked on the box. Was that number only longer, or had somebody chosen it with care?
 
 ## The mathematical secret
 
@@ -145,7 +145,7 @@ Why does the second one hold? By Fermat $a^{p-1}\equiv1\pmod p$. If $L=(p-1)m$, 
 | Hidden table | Each step at the large table is also one at the small | Calculate with $p$ without knowing it |
 | $p-1$ method | A guessed number of steps ends on $1$ | Find $p$ if $p-1$ has small primes only |
 | Rho method | Two walkers in a circle | Find a part that is not too large |
-| Two squares | $32$ and $200$ make $80^2$ | Take the largest numbers apart, slowly |
+| Two squares | $32$ and $200$ make $80^2$ | Take large numbers apart, slowly |
 
 ## Think about it
 
@@ -159,6 +159,6 @@ Why does the second one hold? By Fermat $a^{p-1}\equiv1\pmod p$. If $L=(p-1)m$, 
 
 ## History notes
 
-**Twenty-one digits.** In 1903 Frank Nelson Cole published how to take $2^{67}-1$ apart. It is the number $147{,}573{,}952{,}589{,}676{,}412{,}927$, and he was the first who could write it as a product: $193{,}707{,}721\cdot761{,}838{,}257{,}287$. He used remainders of squares for it, so he was a relative of Alice with her tiles. We let two walkers run on his number, with Oliver's rule and from the same start. They found the smaller part after $5528$ rounds, which takes a computer less than a second. The answer is one line long, and everybody can check it by multiplying. It is only the finding that takes so long.
+**Twenty-one digits.** In 1903 Frank Nelson Cole published how to take $2^{67}-1$ apart. It is the number $147{,}573{,}952{,}589{,}676{,}412{,}927$, and he was the first who could write it as a product: $193{,}707{,}721\cdot761{,}838{,}257{,}287$. He used remainders of squares for it, so he was a relative of Alice with her tiles. We let two walkers run on his number, with Oliver's rule and from the same start. They found the smaller part after $5528$ rounds, which takes a computer less than a second. The answer is one line long, and everybody can check it by multiplying.
 
 *Source: MacTutor History of Mathematics, "Frank Nelson Cole". The rounds were counted by the program of this chapter.*
