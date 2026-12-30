@@ -1,61 +1,85 @@
-"""Every number of N1 4.6 that a reader can check. The two sheets, the pieces of Alice, the slips of Oliver, the puzzles and the cards."""
+"""Every number of N1 4.6: the bill of the gate in the order of Alice and in the order of Oliver, the two purses, and the total that Oliver orders."""
 from fractions import Fraction as F
-from itertools import accumulate, islice
-from math import isclose, log
+from itertools import accumulate, count, islice
+from math import isclose, log, pi
 
 
-def shepherd():
-    """The years in the order of the shepherd: one of the valley, and then two of the mason."""
-    k = 1
-    while True:
-        yield from (2*k-1, 4*k-2, 4*k)
-        k += 1
+def alice(n):
+    """The first n slips in the order of the swings: +1, -1/2, +1/3, ..."""
+    return [F((-1) ** (k + 1), k) for k in range(1, n + 1)]
 
 
-pay = lambda n: F(100, n) if n % 2 else F(-100, n)
-hers, his = list(range(1, 30001)), list(islice(shepherd(), 30000))
-A, B = [list(accumulate(float(pay(n)) for n in years)) for years in (hers, his)]
-two = lambda xs: [round(float(x), 2) for x in xs]
-assert two(map(pay, hers[:6])) == [100, -50, 33.33, -25, 20, -16.67] and two(A[:6]) == [100, 50, 83.33, 58.33, 78.33, 61.67]
-assert two(map(pay, his[:6])) == [100, -50, -25, 33.33, -16.67, -12.5] and two(B[:6]) == [100, 50, 25, 58.33, 41.67, 29.17]
-assert round(100*log(2), 2) == 69.31 and round(50*log(2), 2) == 34.66
-assert abs(A[-1]-100*log(2)) < .01 and abs(B[-1]-50*log(2)) < .01
-line = {n: i for i, n in enumerate(his, 1)}
-assert [line[n] for n in (3, 8, 20, 99, 100)] == [4, 6, 15, 148, 75]
-assert len(line) == len(his) and all(n in line for n in range(1, 20001))      # each year stands there, and only once
-# scissors
-for k in range(1, 2000):
-    a, b, c = (pay(n) for n in his[3*k-3:3*k])
-    assert a+b == a/2 == pay(2*k-1)/2 and c == pay(2*k)/2
-assert two([50, 25, F(100, 3)-F(50, 3), 12.5, 10, F(25, 3)]) == [50, 25, 16.67, 12.5, 10, 8.33]
-assert [sum(n % 2 for n in his[:m]) for m in (30, 3000)] == [10, 1000]
+def oliver_():
+    """One charge, and then two refunds."""
+    for k in count(1):
+        yield from (F(1, 2 * k - 1), F(-1, 4 * k - 2), F(-1, 4 * k))
 
 
-def slips(goal, n):
-    """The rule of Oliver, as a row of ups and downs, and the total after n slips."""
-    total, i, j, row = 0., 0, 0, ''
+def oliver(n):
+    return list(islice(oliver_(), n))
+
+
+def totals(slips):
+    return list(accumulate(slips))
+
+
+def ordered(goal, n):
+    """The rule of Oliver: a charge while the total is not above the goal, else a refund."""
+    total, up, down, row = 0.0, 1, 2, []
     for _ in range(n):
-        if total <= goal: total, i, row = total+100/(2*i+1), i+1, row+'+'
-        else: total, j, row = total-50/(j+1), j+1, row+'-'
-    return row, total
+        if total <= goal:
+            slip, up = 1 / up, up + 2
+        else:
+            slip, down = -1 / down, down + 2
+        total += slip
+        row.append((slip, total))
+    return row
 
 
-assert slips(150, 15)[0] == '+++-+++++-+++++' and slips(0, 50)[0] == '+----'*10
-assert all(abs(slips(goal, 200000)[1]-goal) < .02 for goal in (0, 50, 150))
-assert isclose(log(2)+log(1/4)/2, 0, abs_tol=1e-12)                           # one up and four down comes to nothing exactly
-assert 12+12 == 24 and 90-1 == 89
-# the puzzles
-assert line[51] == 3*25+1 == 76 and line[50] == 38 and 51 == 2*26-1 and 50 == 2*25
-halves = [100*(-1)**k/2**k for k in range(60)]
-assert isclose(sum(halves), 200/3) and isclose(sum(map(abs, halves)), 200)
-assert sum(100/n for n in range(1, 10**6, 2)) > 700
-# where the story is not quite true
-assert round(A[99], 2) == 68.82
-# the play
-up, down = [100/4**i for i in range(30)], [50/4**i for i in range(30)]
-assert isclose(sum(up), 400/3) and isclose(sum(down), 200/3) and 100-sum(down) > 0 and sum(up) < 150 and 100-50+25-sum(down[1:]) > 50
-assert [round(60/n, 2) for n in (1, 3, 5, 7, 9)] == [60, 20, 12, 8.57, 6.67] and [60/n for n in (2, 4, 6, 8, 10)] == [30, 15, 10, 7.5, 6]
-# the cards: with 100 dollars, one payment falls short in the one order and ten in the other
-short = lambda bills: sum(100-t < 0 for t in accumulate(bills))
-assert short([9.9]*10+[100]) == 1 and short([100]+[9.9]*10) == 10 and 1837-1827 == 10
-print('4.6: all sums are right')
+def show(x, d=3):
+    return f'{float(x):.{d}f}'
+
+
+if __name__ == '__main__':
+    A, O = totals(alice(3000)[:300]), totals(oliver(300))
+    a = totals([float(x) for x in alice(300000)])
+    o = totals([float(x) for x in oliver(300000)])
+    assert [show(a[n - 1]) for n in (3, 30, 300, 3000)] == ['0.833', '0.677', '0.691', '0.693']
+    assert [show(o[n - 1]) for n in (3, 30, 300, 3000)] == ['0.250', '0.334', '0.345', '0.346']
+    assert show(log(2)) == '0.693' and show(log(2) / 2) == '0.347' and abs(o[-1] - log(2) / 2) < 1e-4
+    assert [str(x) for x in oliver(9)] == ['1', '-1/2', '-1/4', '1/3', '-1/6', '-1/8', '1/5', '-1/10', '-1/12']
+    assert all(O[3 * m - 1] == A[2 * m - 1] / 2 for m in range(1, 101))               # the scissors
+    assert [F(1) - F(1, 2), F(1, 3) - F(1, 6), F(1, 5) - F(1, 10)] == [F(1, 2), F(1, 6), F(1, 10)]
+    first = oliver(3000)
+    assert len(set(first)) == 3000 and set(alice(1000)) <= set(first)                 # each slip once, and none is lost
+    assert sum(x > 0 for x in alice(300)) == 150 and sum(x > 0 for x in first[:300]) == 100
+    # the purses
+    plus = lambda n: sum(1 / k for k in range(1, 2 * n, 2))
+    minus = lambda n: sum(1 / k for k in range(2, 2 * n + 1, 2))
+    assert [show(plus(n), 2) for n in (10, 1000, 100000)] == ['2.13', '4.44', '6.74']
+    assert [show(minus(n), 2) for n in (10, 1000, 100000)] == ['1.46', '3.74', '6.05']
+    assert all(F(1, 2 * k - 1) > F(1, 2 * k) for k in range(1, 100))
+    p2 = lambda n: sum(1 / k ** 2 for k in range(1, 2 * n, 2))
+    m2 = lambda n: sum(1 / k ** 2 for k in range(2, 2 * n + 1, 2))
+    assert [show(p2(n)) for n in (10, 1000, 100000)] == ['1.209', '1.233', '1.234']
+    assert [show(m2(n)) for n in (10, 1000, 100000)] == ['0.387', '0.411', '0.411']
+    assert isclose(pi ** 2 / 8 - pi ** 2 / 24, pi ** 2 / 12) and show(pi ** 2 / 12) == '0.822'
+    assert [show(x, 4) for x in (pi ** 2 / 8, pi ** 2 / 24, pi ** 2 / 12)] == ['1.2337', '0.4112', '0.8225']
+    sq = 0.0
+    for k in range(1, 100000):                                                        # two charges and then two refunds, with squares
+        sq += 1 / (4 * k - 3) ** 2 + 1 / (4 * k - 1) ** 2 - 1 / (4 * k - 2) ** 2 - 1 / (4 * k) ** 2
+    assert show(sq) == '0.822'
+    # the total 2
+    row = ordered(2, 200000)
+    up = [i for i, (s, _) in enumerate(row, 1) if s < 0]
+    assert up[0] == 9 and show(row[7][1]) == '2.022' and isclose(row[7][0], 1 / 15) and show(row[8][1]) == '1.522'
+    assert up[1] == 23 and show(row[21][1]) == '2.004' and isclose(row[21][0], 1 / 41) and show(row[22][1]) == '1.754'
+    print(up[:5], [show(row[n - 1][1], 4) for n in up[:5]], [show(row[n - 2][1], 4) for n in up[:5]])
+    assert max(abs(t - 2) for _, t in row[10000:]) < .002, max(abs(t - 2) for _, t in row[10000:])
+    zero = ordered(0, 11)
+    assert [show(t) for _, t in zero[:6]] == ['1.000', '0.500', '0.250', '0.083', '-0.042', '0.292']
+    # the brackets
+    assert sum((1 - 1) for _ in range(50)) == 0 and 1 + sum((-1 + 1) for _ in range(50)) == 1
+    # a powers bill for the questions
+    assert sum(F(1, 2 ** k) for k in range(0, 60, 2)) < F(4, 3) and isclose(4 / 3 - 2 / 3, 2 / 3)
+    print('ok')
