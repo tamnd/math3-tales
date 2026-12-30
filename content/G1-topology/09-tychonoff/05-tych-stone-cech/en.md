@@ -7,7 +7,7 @@ A road does not fit into the suitcase if its ends are missing, and so Bernard th
 
 The road past the palace has milestones, $0$ at the gate, $1,2,3,\dots$ to the east and $-1,-2,-3,\dots$ to the west. It is not compact. Spread one rug from $-1$ to $1$, one from $-2$ to $2$, one from $-3$ to $3$ and so on, and no finite number of them covers the road.
 
-The inn was called the Inn at Infinity, and Bernard made one rule for it. *A rug that lies in the inn has to cover the whole road as well, except for some finite stretch.* That was all he needed. If somebody covers the road and the inn with open rugs, one of them lies in the inn. What it leaves bare lies in a finite stretch with both its ends, and for such a stretch finitely many rugs are enough. Now the road is compact.
+The inn was called the Inn at Infinity, and Bernard made one rule for it. *A rug that lies in the inn has to cover the whole road as well, except for some finite stretch.* That was all he needed. If somebody covers the road and the inn with open rugs, one of them lies in the inn. What it leaves bare lies in a finite stretch with both its ends, and for such a stretch finitely many rugs are enough. So the road together with the inn is compact.
 
 Oliver and Alice tried it. They stood back to back at milestone $0$, and Oliver went west, and Alice went east. How they came to the end before supper is not known. But at supper time they opened the door of the inn, he from one side and she from the other, and each of them thought that the other must have turned round.
 
@@ -17,9 +17,9 @@ Oliver and Alice tried it. They stood back to back at milestone $0$, and Oliver 
 **The Inn at Infinity**
 
 | He took the road that leads due west,
-|     She took the road due east.
-| They walked until they needed rest,
-|     And tea, to say the least.
+|     She took the one due east,
+| And both of them, as you have guessed,
+|     Were hoping for a feast.
 |
 | One inn was standing at the end,
 |     One lamp, one step, one door.
@@ -27,7 +27,7 @@ Oliver and Alice tried it. They stood back to back at milestone $0$, and Oliver 
 |     I left an hour before."
 :::
 
-This is the **one-point compactification** of Chapter 5. It adds as little as possible. It took the residents one evening to find out that it is too little.
+This is the **one-point compactification** of Chapter 5. It adds as little as possible. Before long the landlord thought that it was too little.
 
 ## The wall beside the road
 
@@ -35,7 +35,7 @@ A wall runs along the road, and every summer it is painted anew. A shade is a nu
 
 In the first summer the wall was black in the far west and white in the far east. At the gate it was grey, at milestone $9$ it had the shade $0.95$, and at milestone $-9$ the shade $0.05$. The landlord wanted to have the same painting on the wall of his inn. Guests from the east asked for white, and guests from the west asked for black. Whatever he took, there was a jump. The painting could not go on into the inn.
 
-![Figure 2. The first summer. The shade comes close to white in the east and to black in the west, so one inn cannot have a shade that fits both.](figs/02-en.svg)
+![Figure 2. The first summer. The shade comes close to white in the east and to black in the west, so one inn cannot have a shade that fits both. (There is only one inn. It is drawn twice because both directions lead to it.)](figs/02-en.svg)
 
 Bernard built a second inn, and now there was a West Inn, which was black, and an East Inn, which was white. This went well for one year. In the second summer the wall was painted in waves, white at each even milestone, black at each odd milestone, and grey between them, and so on without end. Which shade has the East Inn? The wall is white again and again as one goes east, and it is black again and again. Alice said that somebody should decide whether infinity is even or odd. The landlord did not know.
 
@@ -57,13 +57,13 @@ They began with the ordinary places. The place $x$ on the road gets an address w
 | $100$ | about $0.995$ | $1$ | $0.5$ |
 | $101$ | about $0.995$ | $0$ | $0.5$ |
 
-So the road has moved into a palace. There is a door for each painting, and behind each door hangs a string from $0$ to $1$. No corridor could hold so many doors, but Tychonoff's theorem does not mind, and the palace is compact. The road lies in it like a thread, and it is still the same road, because there are enough paintings: for each place and each open stretch round it, there is a painting that is white at this place and black outside the stretch. (This is what Chapter 7 calls **completely regular**.)
+So the road has moved into a palace. There is a door for each painting, and behind each door hangs a string from $0$ to $1$. No corridor could hold so many doors, but Tychonoff's theorem does not mind, and the palace is compact. The road lies in it like a thread, and it has not been torn or glued anywhere, because there are enough paintings. For each place and each open stretch round it, there is a painting that is white at this place and black outside the stretch. (This is what Chapter 7 calls **completely regular**.)
 
-And now comes the whole trick. Add to the thread all addresses that it comes near to. In the words of Chapter 1, take the closure. The result is called the **Stone-Čech compactification**, and for a space $X$ it is written $\beta X$. It is a closed part of a compact palace, and so it is compact.
+The trick is in the next step. Add to the thread all addresses that it comes near to, which means that every district round the address contains a place of the road. In Chapter 1 this was called taking the closure. The result is called the **Stone-Čech compactification**, and for a space $X$ it is written $\beta X$. It is a closed part of a compact palace, and so it is compact.
 
 ## What a new end looks like
 
-A new point is an address like all others, that is, a list with one shade for each painting. Not every list is admitted. The postman tells us which ones are, because a district names finitely many doors: *choose any finite number of paintings and any small error. Then somewhere on the road there has to be a place where the wall has nearly these shades, in all the chosen paintings at once.* Such a list describes something that the road really does, again and again or further and further out.
+A new point is an address like all others, that is, a list with one shade for each painting. Not every list is admitted. Every district round it must contain a place of the road, and a district names only finitely many doors. So the test is this: *choose any finite number of paintings and any small error. Then somewhere on the road there has to be a place where the wall has nearly these shades, in all the chosen paintings at once.* Such a list describes something that the road really does, again and again or further and further out.
 
 Try it with the three doors.
 
@@ -73,11 +73,11 @@ Try it with the three doors.
 
 ![Figure 4. Each column is an address, seen at three of its doors. The two columns on the right belong to new ends. No column of the road is exactly like them, but some come as near as one likes.](figs/04-en.svg)
 
-The next picture shows the thread itself, though only at two doors. To the right it swings up and down between white and black for ever, and it gets closer and closer to the edge without touching it. To the left it does the same. The closure adds the two edges.
+The next picture shows the thread itself, though only at two doors. To the right it swings up and down between white and black for ever, and it gets closer and closer to the edge without touching it. To the left it does the same. The closure adds the two edges, from black to white.
 
 ![Figure 5. The road at two doors: across, the shade of the first summer, and upwards, the shade of the waves. The even ends in the east lie over one corner and the odd ends over another. Nothing of the road is near the cross.](figs/05-en.svg)
 
-With all the doors there are of course many more ends than these edges show, for the other doors tell them apart.
+Not every end is even or odd. The wall is also grey again and again, and so there are ends of the road where the waves have the shade $0.3$. And with all the doors there are many more ends than the edges show, because the other doors tell them apart.
 
 ## Every painting goes on
 
@@ -85,21 +85,21 @@ Now ask for the shade of any painting $u$ at any new end. One need not think at 
 
 It goes on in one way only. Suppose two people had continued the same painting in different ways, and at some new end they had different shades. Different shades can be parted by two open patches, and so the two people would still disagree at all places near this end. But near each new end there are places of the road, and there both have the old wall.
 
-Even more is true. The road may carry a point of any compact Hausdorff space $K$ at each place, for example the position of a clock hand on its circle. This map $f$ goes on to $\beta X$ too, and again in one way only. For one can paint $K$ as well as the road, and each painting $g$ of $K$ gives a painting of the road, namely the shade of $g$ at the point $f(x)$. At a new end all these paintings have their shades, and together they are a list for $K$. But $K$ is compact and has no missing ends. So the list belongs to a point that $K$ already has, and there the clock hand goes.
+Not only shades go on. Let a clock with one hand hang at each place of the road, and let the hand never jump as one walks along. Where does it point at a new end? Two numbers from $0$ to $1$ describe the tip of the hand: how high it is, and how far to the right it is. Each of the two is a painting of the road, and so each goes on to the new end. There we read a height and a distance to the right. Do they belong to a point on the rim of the clock? They do, because at all places near the end the tip is on the rim, and the rim is closed. So the hand points there. In place of the rim one can take any compact Hausdorff space, and the secret below says how.
 
 ## Even ends and odd ends
 
-It becomes simplest if one takes away the road and leaves the milestones $1,2,3,\dots$ alone, each of them an open set by itself. Now nothing can jump, and every way to paint the milestones is allowed. It is enough to look at black and white. Such a painting names a set $A$ of milestones, the white ones. A new end has to be white or black in it. So it says yes or no to each set $A$.
+For the question about even and odd one can take away the road and leave the milestones $1,2,3,\dots$ alone, each of them an open set by itself. Now nothing can jump, and every way to paint the milestones is allowed. It is enough to look at black and white. Such a painting names a set $A$ of milestones, the white ones. A new end has to be white or black in it. So it says yes or no to each set $A$.
 
-We know somebody who does that. It is the voice from the speaking tube, and it keeps the same three rules, because any three answers have to be true together somewhere on the road. The points of $\beta\mathbb N$ are exactly the **ultrafilters** on $\mathbb N$. A milestone is a voice that speaks the plain truth about itself. The new ends are voices that say no to each single milestone, and so to each finite number of them. They are called **free**.
+Any few of these answers are true together at some milestone, since an end is something that the milestones come near to. No milestone is in $A$ and also outside $A$, and each is in one of the two. So exactly one of them gets a yes. A milestone that is in $A$ and in $B$ is in their common part, and a milestone in $A$ is in every wider set. These are the three rules of the voice from the speaking tube. The new end *is* such a voice. The points of $\beta\mathbb N$ are exactly the **ultrafilters** on $\mathbb N$. A milestone is a voice that speaks the plain truth about itself. The new ends are voices that say no to each single milestone, and so to each finite number of them. They are called **free**.
 
 ![Figure 6. The milestones and the new ends. The even milestones and the even ends together are one set that is open and closed, and the odd ones are the rest.](figs/06-en.svg)
 
-So the landlord can be helped. The even numbers get a yes, or else the odd numbers do, and never both. *Each new end is even or odd.* Infinity as a whole is neither, because there are ends of both kinds. In the same way each end has a remainder when one divides by $3$, and an even end that is divisible by $3$ is divisible by $6$, like every honest number.
+So the landlord gets an answer, as long as he asks only about the milestones. The even numbers get a yes, or else the odd numbers do, and never both. *Each new end of the milestones is even or odd.* Infinity as a whole is neither, because there are ends of both kinds. In the same way each end has a remainder when one divides by $3$, and an even end that is divisible by $3$ is divisible by $6$, like every honest number.
 
 This is also good for something. The sequence $-1,1,-1,1,\dots$ has no limit. But at each even end it has the value $1$ and at each odd end the value $-1$. Every bounded sequence gets a value at every new end in this way, and if it has an ordinary limit, then all the new ends give that limit.
 
-How many ends are there? More than there are points on a line (the exact number is $2^{\mathfrak c}$, where $\mathfrak c$ counts the points of the line, but we do not prove it). And nobody can show you one of them by a rule. That they exist is paid for with the ultrafilter lemma, in the second line of Bernard's bill.
+How many ends are there? More than there are points on a line (the exact number is $2^{\mathfrak c}$, where $\mathfrak c$ counts the points of the line, but we do not prove it). But do not ask to see one. That they exist is paid for with the ultrafilter lemma, the second line of Bernard's bill, and without an axiom of this kind one cannot prove that there is even a single one. So no rule in this book will ever point to one.
 
 ## Where it stops
 
@@ -107,9 +107,9 @@ How many ends are there? More than there are points on a line (the exact number 
 |---|---|---|---|
 | Points added to the road | one | two | more than the line has |
 | What it is | a circle | a string with both its ends | all lists that the road comes near to |
-| Paintings that go on | those with the same shade far in the west and far in the east | those with some shade in the west and some shade in the east | all |
+| Paintings that go on | those that settle towards one and the same shade in the west and in the east | those that settle towards one shade in the west and towards one shade in the east | all |
 
-![Figure 7. Three ways to end a road. From the third one gets the second and the first, if one glues new ends together.](figs/07-en.svg)
+![Figure 7. Three ways to end a road. Glue all the new ends in the west into one inn and all those in the east into another, and the third becomes the second. Glue the two inns together, and it becomes the first.](figs/07-en.svg)
 
 Three warnings belong to it. A painting has shades from $0$ to $1$. The number on the milestone itself grows without bound, and it gets no value at any new end. Next, there have to be enough paintings. In the foggy room with its two armchairs each painting has the same shade on both chairs, so the two chairs get the same address, and the room is not found again in the palace. And if a space is compact already, and Hausdorff, then the thread is closed from the beginning and nothing new is added.
 
@@ -141,7 +141,7 @@ Bernard folded the road with all its ends and laid it on top of the palace, and 
 >
 > **The natural numbers.** $\beta\mathbb N$ is the space of all ultrafilters on $\mathbb N$. The sets $\hat A=\{\mathcal U:A\in\mathcal U\}$ are a basis of its topology, and each of them is open and closed.
 
-To embed $X$ means to find it again without any change as a part of the other space. The line over $e(X)$ is the sign of the closure, and $\bar f$ is the continued map. The set $\hat A$ contains the milestones of $A$ and all new ends that say yes to $A$. A part of a space is dense if every nonempty open set contains a point of it. We have not proved that $\beta\mathbb N$ has $2^{\mathfrak c}$ points.
+To embed $X$ means to find it again without any change as a part of the other space. The line over $e(X)$ is the sign of the closure, and $\bar f$ is the continued map. The set $\hat A$ contains the milestones of $A$ and all new ends that say yes to $A$. A part of a space is dense if every nonempty open set contains a point of it. For a general $K$ one paints $K$ itself. Each painting $g$ of $K$ gives the painting of $X$ with the shade $g(f(x))$ at $x$. At an end all these shades make up an address in the palace of $K$, and $K$ is closed there, so the address is that of a point of $K$. We have not proved that $\beta\mathbb N$ has $2^{\mathfrak c}$ points.
 
 ## Alice's notebook
 
@@ -173,6 +173,6 @@ To embed $X$ means to find it again without any change as a part of the other sp
 
 *Source: MacTutor History of Mathematics, "Eduard Čech".*
 
-**The other name.** Marshall Stone was an American, and he came to the same thing from another side. He wanted to understand more deeply what lay below his results on spectral theory, and he studied Boolean algebras, in which one calculates with sets as Alice does with yes and no. MacTutor finds the theory of this compactification already in his two papers of 1934. His long paper about it appeared in 1937, in the same year as Čech's. So one of the two came with walls and paintings, and the other with even and odd.
+**The other name.** Marshall Stone was an American, and he came to the same thing from another side. He wanted to understand more deeply what lay below his results on spectral theory, and he studied Boolean algebras, in which one calculates with sets as Alice does with yes and no. MacTutor finds the theory of this compactification already in his two papers of 1934. His long paper about it appeared in 1937, in the same year as Čech's.
 
 *Sources: MacTutor History of Mathematics, "Marshall Harvey Stone"; M. H. Stone, "Applications of the theory of Boolean rings to general topology", Transactions of the American Mathematical Society 41 (1937), pages 375 to 481.*

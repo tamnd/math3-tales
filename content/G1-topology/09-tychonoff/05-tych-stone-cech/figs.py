@@ -8,10 +8,10 @@ from sums import EVEN_END, NOWHERE, ODD_END, PLACES, fade, waves
 WOOD = '#c9a57a'
 TEXT = {
     'en': dict(
-        inn='Inn at Infinity', gate='gate', west='west', east='east', inns='the inn: which shade?', again='and so on', white='white', black='black', even='even', odd='odd',
+        inn='Inn at Infinity', gate='gate', west='west', east='east', inns='one inn, two ways to it: which shade?', again='and so on', white='white', black='black', even='even', odd='odd',
         rows=['first summer', 'waves', 'all grey'], place='place on the road', evens='even end', odds='odd end', ends='new ends', stones='milestones',
         across='first summer', up='waves', gone='nothing near', evenset='even: one set, open and closed', oddset='odd: the rest',
-        one='one inn', two='two inns', all='all the ends', added=['1 new point', '2 new points', 'one end for each list'],
+        one='one inn', two='two inns', all='all the ends', added=['1 new point', '2 new points', 'one end for|each admitted list'], edge=['west edge', 'east edge'],
         road=[('One inn', 'the road is a circle'), ('Two summers', 'one inn, two inns, too few'), ('A list of shades', 'a door for each painting'),
               ('The closure', 'what the road comes near'), ('Every painting', 'read one line of the list'), ('Even or odd', 'each end says yes or no')],
         titles=['A circle with milestones. At the bottom is the gate, at the top the inn, and Oliver and Alice come to it from two sides',
@@ -23,12 +23,12 @@ TEXT = {
                 'A circle, a string with two marked ends, and a string with a cloud of points at each end',
                 'Six steps from one inn to the even and odd ends']),
     'vi': dict(
-        inn='Quán Vô Tận', gate='cổng', west='tây', east='đông', inns='quán trọ: sáng bao nhiêu?', again='cứ thế mãi', white='trắng', black='đen', even='chẵn', odd='lẻ',
-        rows=['mùa hè thứ nhất', 'tranh sóng', 'toàn xám'], place='chỗ trên đường', evens='cuối chẵn', odds='cuối lẻ', ends='điểm cuối mới', stones='các cột mốc',
+        inn='Quán Vô Tận', gate='cổng', west='tây', east='đông', inns='một quán, hai lối vào: sáng bao nhiêu?', again='cứ thế mãi', white='trắng', black='đen', even='chẵn', odd='lẻ',
+        rows=['mùa hè thứ nhất', 'tranh sóng', 'toàn xám'], place='chỗ trên đường', evens='điểm cuối chẵn', odds='điểm cuối lẻ', ends='điểm cuối mới', stones='các cột mốc',
         across='mùa hè thứ nhất', up='tranh sóng', gone='gần đây không có gì', evenset='chẵn: một tập vừa mở vừa đóng', oddset='lẻ: phần còn lại',
-        one='một quán', two='hai quán', all='mọi điểm cuối', added=['1 điểm mới', '2 điểm mới', 'mỗi bản kê một điểm cuối'],
+        one='một quán', two='hai quán', all='mọi điểm cuối', added=['1 điểm mới', '2 điểm mới', 'mỗi bản kê được nhận|là một điểm cuối'], edge=['mép tây', 'mép đông'],
         road=[('Một quán trọ', 'con đường thành đường tròn'), ('Hai mùa hè', 'một quán, hai quán, vẫn ít'), ('Bản kê độ sáng', 'mỗi bức tranh một cửa'),
-              ('Bao đóng', 'thêm mọi thứ ở sát bên'), ('Mọi bức tranh', 'đọc một dòng trong bản kê'), ('Chẵn hay lẻ', 'điểm cuối đáp có hoặc không')],
+              ('Bao đóng', 'mọi địa chỉ đến gần được'), ('Mọi bức tranh', 'đọc một dòng trong bản kê'), ('Chẵn hay lẻ', 'điểm cuối đáp có hoặc không')],
         titles=['Một đường tròn có cột mốc. Dưới cùng là cổng, trên cùng là quán trọ, Oliver và Alice đến quán từ hai phía',
                 'Một bức tường có độ sáng đi từ đen ở phía tây đến trắng ở phía đông, bên dưới là đồ thị của độ sáng',
                 'Một bức tường sơn thành sóng, trắng ở mốc chẵn, đen ở mốc lẻ, kéo dài về phía đông',
@@ -170,6 +170,9 @@ def thread(t):
         s.line(x - 8, y - 8 * d, x + 8, y + 8 * d, INK, 3)
     s.dot(*at(.5, 1), BLUE, 6)
     s.text(x, 328, t['gone'], size=15)
+    for v in (0, 1):
+        s.text(at(v, 0)[0], 334, t['edge'][v], ORANGE, size=15, bold=True)
+        s.text(at(v, 0)[0], 353, t['ends'], size=15)
     s.text(x, 18, '0', size=15, bold=True)
     s.text(x, 358, t['across'] + ' \u2192', bold=True)
     s.text(x0 - 16, y0 + a / 2, t['up'] + ' \u2191', at='end', bold=True)
@@ -200,7 +203,7 @@ def betan(t):
 
 
 def three(t):
-    s = Sheet(700, 250)
+    s = Sheet(700, 258)
     s.ring(122, 120, 72, colour=WOOD, width=7, dash='')
     s.dot(122, 48, ORANGE, 9)
     s.line(250, 120, 430, 120, WOOD, 7)
@@ -214,7 +217,8 @@ def three(t):
         s.ring(x, 120, 29, 72, colour=ORANGE, width=1.5, dash='')
     for x, words, low in ((122, t['one'], t['added'][0]), (340, t['two'], t['added'][1]), (583, t['all'], t['added'][2])):
         s.text(x, 24, words, bold=True)
-        s.text(x, 236, low, size=15)
+        for k, part in enumerate(low.split('|')):
+            s.text(x, 226 + 20 * k, part, size=15)
     return s
 
 
