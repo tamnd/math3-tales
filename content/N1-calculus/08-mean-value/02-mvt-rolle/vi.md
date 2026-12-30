@@ -1,229 +1,159 @@
 ---
 title: Lên rồi lại xuống
+form: 2
+quote: "Ném lên bảy cái, rơi xuống sáu cái. Từ đó tôi không nhìn trần nhà nữa."
+by: "Bác đầu bếp, sau hôm chủ nhật ăn bánh rán"
 ---
 
-::: sofar
-**Chuyện đã qua.** Oliver đánh xe nhanh quá, mà không ai trông thấy. Chừng nào vụ này chưa khép lại, cổng thị trấn còn đóng, và chiếc xe trượt duy nhất chở bột mì còn nằm giữa sân với một dấu niêm phong. Muốn khép một vụ thì phải có nhân chứng, hoặc phải có lý lẽ. Tối thứ Hai, Alice gửi lên cho bà thẩm phán một câu hỏi, trong cái hộp thiếc treo bằng dây: *Làm sao để khép một vụ bằng lý lẽ ạ?*
+Cái bánh đầu tiên là để tập. Bây giờ bánh vẫn còn dính trên trần nhà. Đến cái thứ hai, Oliver tung nhẹ tay hơn. Bánh rời chảo, lật một vòng trên không rồi rơi trúng chảo, mặt vàng quay lên. Cậu khoái chí tuyên bố: suốt một giây từ chảo về chảo, cái bánh lúc nào cũng đang bay, không đứng yên lấy một lần. Alice đang cầm đĩa đứng chờ. Cô bé bảo có một lần. "Đứng yên thì nó phải ở trên kia chứ," Oliver nói và chỉ cái nĩa lên trần.
+
+Có thứ gì lúc nào cũng đang bay mà vẫn có lúc đứng yên không?
+
+## Khoảnh khắc trên cao nhất
+
+Bánh đã lên không trung thì chỉ còn nghe lời trái đất. Lúc rời chảo, bánh bay năm mét một giây, và cứ mỗi giây trái đất lại bớt đi mười mét một giây. Ta đo độ cao $h$ kể từ mặt chảo. Sau $t$ giây, bánh ở độ cao $h(t)=5t-5t^2$ mét. Vận tốc là đạo hàm, $h'(t)=5-10t$. Vận tốc này tính theo chiều lên, nên khi bánh rơi thì vận tốc âm.
+
+| Thời gian (giây) | 0 | 0,2 | 0,4 | 0,5 | 0,6 | 0,8 | 1 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Độ cao (mét) | 0 | 0,80 | 1,20 | **1,25** | 1,20 | 0,80 | 0 |
+| Vận tốc (mét một giây) | 5 | 3 | 1 | **0** | −1 | −3 | −5 |
+
+![Hình 1. Cái bánh và vận tốc của bánh tại bảy thời điểm. Càng gần chỗ cao nhất mũi tên càng ngắn, qua chỗ ấy thì mũi tên quay đầu.](figs/01-vi.svg)
+
+Tại thời điểm $0{,}5$ giây, vận tốc bằng $0$. Vậy là Alice đúng. Nhưng Oliver cũng không sai hẳn, vì đứng yên tại một thời điểm chưa phải là ở lại. Một thời điểm không dài chút nào. Trước lúc lên tới chỗ cao nhất một phần mười giây, bánh còn thấp hơn năm xentimét, và sau đó một phần mười giây cũng thế. Bánh chẳng nghỉ trên ấy được tí nào. Chỉ có một lần vận tốc của bánh bằng $0$, và phải qua con số ấy thì mới từ bay lên đổi thành rơi xuống được.
+
+::: {.verse}
+**Lời cái bánh**
+
+| "Tôi bay một mạch lên trời,
+| Rồi quay trở xuống, nào ngơi phút nào."
+| Bánh ơi, ở tít trên cao,
+| Có nơi vận tốc tụt vào số không.
+| Ở nơi lên xuống giao thông,
+| Dừng mà chẳng nghỉ, bánh không ngờ à?
+| Bánh nghe, bánh chẳng nói ra,
+| Nửa vàng nửa trắng, thật thà rơi luôn.
 :::
 
-Chín giờ sáng thứ Ba, cái hộp xuống. Alice lại đang đứng dưới ô cửa sổ, và cái hộp hạ đúng vào tay cô, cứ như chưa từng đi đâu cả. Nó đã được liếm sạch. Bên trong là mẩu giấy của cô, mặt sau có ai viết mấy dòng, chữ nhỏ bằng hạt đậu lăng:
+## Không ai nhìn thấy con mèo
 
-> *Tôi không biết. Ba mươi năm nay chưa ai làm được. Người ta cũng đem lý lẽ đến, nhưng lần nào rốt cuộc cũng phải có người đã trông thấy. Hãy chỉ cho tôi một việc đã xảy ra, không ai thấy, mà vẫn chắc chắn. Rồi tôi sẽ đọc tiếp.*
->
-> *J.*
+Với cái bánh thì ta có công thức, mà đã có công thức thì ai cũng tìm ra được thời điểm ấy. Cái bánh thứ ba lại có kẻ hâm mộ. Mèo Euclid đang ngồi trên bàn bếp, cách sàn đúng một mét, thấy bánh bay ngang liền nhảy theo, chui tọt vào rèm cửa. Trong nếp rèm xảy ra chuyện gì thì không ai thấy, chỉ nghe sột soạt. Bốn giây sau mèo ta từ trong rèm bước ra, ngồi lại trên bàn, cách sàn đúng một mét, vẻ mặt như chưa hề đi đâu.
 
-"Một việc không ai thấy," Oliver nói. "Thế thì làm sao mà biết được?"
+Có thời điểm nào độ cao của mèo không tăng mà cũng không giảm không? Ta chẳng có công thức nào, chỉ biết lúc đầu và lúc cuối. Thế mà đủ. Hãy tìm chỗ cao nhất của chuyến đi.
 
-"Bà ấy hỏi đúng chỗ đó đấy," Alice nói.
+Chỗ ấy chắc chắn có, vì độ cao của một con mèo không nhảy cóc, và bốn giây này tính cả lúc đầu lẫn lúc cuối. Đó là định lý giá trị lớn nhất và nhỏ nhất của Chương 6. Bây giờ chia ra ba trường hợp:
 
-"Tôi giúp một tay được không?" có tiếng nói bên chuồng ngựa.
+- **Có lúc mèo ở cao hơn mặt bàn.** Khi ấy chỗ cao nhất cao hơn một mét. Lúc đầu và lúc cuối mèo đều ở đúng một mét, nên chỗ cao nhất phải nằm ở giữa. Đó là một cái đỉnh, bước sang bên nào cũng được, và quy tắc Fermat ở truyện trước nói: hệ số góc bằng $0$.
+- **Mèo không lúc nào cao hơn, nhưng có lúc thấp hơn.** Ta lấy chỗ thấp nhất. Chỗ này cũng không nằm ở hai đầu, nên hệ số góc ở đó cũng bằng $0$.
+- **Không cao hơn mà cũng không thấp hơn.** Thế thì mèo ở nguyên độ cao một mét suốt bốn giây, và thời điểm nào độ cao cũng đứng yên.
 
-Đó là Edmund, cùng với một cái bàn gấp. Trên bàn dựng một tấm biển: *Edmund & Sons, chi nhánh Nhân Chứng. Mỗi nửa giờ hai xu, chưa đủ nửa giờ cũng tính là nửa giờ.*
+Không có trường hợp thứ tư. Trong cả ba, ở đâu đó giữa hai đầu hệ số góc bằng $0$.
 
-"Tôi có mấy vị đã trông thấy cậu đánh xe," ông nói. "Khổ nỗi các vị ấy trông thấy từ mười rưỡi đến mười một giờ."
+![Hình 2. Ba chuyến đi từ một mét về lại một mét. Chuyến nào cũng có một chỗ nằm ngang ở giữa.](figs/02-vi.svg)
 
-"Từ mười rưỡi đến mười một giờ cháu ở đây rồi," Oliver nói.
+Lập luận này chẳng cần biết đang nói về mèo. Với hàm số $f$ trên quãng thời gian từ $a$ đến $b$, ta chỉ dùng ba điều: $f$ không có chỗ nhảy, có hệ số góc tại mỗi điểm bên trong, và $f(a)=f(b)$. Khi đó có một điểm $c$ nằm giữa $a$ và $b$ mà $f'(c)=0$. Đây là **định lý Rolle**.
 
-"Chuyện ấy các vị ấy cũng xin thề." Edmund liếc mẩu giấy trong tay Alice. "Còn nếu bà trên kia muốn một việc không ai thấy thì tôi cũng có. Tôi có ba vị chẳng thấy gì hết. Giá một nửa."
+## Điều định lý không nói
 
-Trong túi tiền có mười hai xu, và giáo sư giữ chặt miệng túi. "Để chúng tôi tự tìm trước đã," ông nói.
+Về sau Alice tìm được vết móng trên rèm, đem thước ra đo, nhờ thế ta mới biết chuyến đi ra sao. Độ cao là $f(t)=1+\frac15t(t-2{,}6)(t-4)$ mét.
 
-## Sợi dây không bao giờ dừng
+| Giây thứ | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| Độ cao của mèo (mét) | 1 | 1,96 | 1,48 | 0,76 | 1 |
 
-Họ tìm suốt buổi sáng. Tuyết trên mái chuồng ngựa rơi xuống, nhưng Euclid đang ngồi nhìn. Một quả trứng biến mất, nhưng con ngựa lùn đã thấy hết, mà cằm nó còn dính lòng đỏ. Mười một giờ, Alice chịu thua, và cô bỏ mẩu giấy trở lại vào hộp. Cô đã viết thêm: "Chưa ạ." Hai tay cô nâng cái hộp lên. Sợi dây đón lấy.
+Mèo leo lên, tuột xuống quá mép bàn, rồi lại leo lên. Hệ số góc là $\frac15(3t^2-13{,}2t+10{,}4)$ và bằng $0$ hai lần, vào khoảng giây $1{,}03$ và giây $3{,}37$. Định lý chỉ hứa là có ít nhất một thời điểm. Có mấy thời điểm thì định lý không nói, ở đâu cũng không nói. Giống như bác hàng xóm bảo rằng có người ở phố này đang giữ cái ô của bạn.
 
-Bánh xe sau cửa sổ kêu cót két. Cái hộp đi lên. Alice đếm, thói quen cô học được ở cối xay. "Một, hai, ba," và nó đi qua ngọn đèn sắt. "Bốn, năm..." Nó vượt bậu cửa sổ và mất hút. Rồi nó lại hiện ra, đang đi xuống. "Chín," lại ngọn đèn. "Mười hai," Alice nói, và cái hộp nằm trong tay cô. Mẩu giấy vẫn ở trong. Dưới mấy chữ của cô bây giờ có thêm: *Tôi hiểu.*
+![Hình 3. Chuyến đi trong rèm. Có hai thời điểm mà hệ số góc bằng 0, một ở chỗ cao nhất và một ở chỗ thấp nhất.](figs/03-vi.svg)
 
-"Nhanh thế!" Oliver gọi với lên cửa sổ. "Bà viết lúc nó treo ở trên ấy ạ?"
+Đọc ngược lại cũng không được. Cái xe gặp đèn đỏ thì dừng, đèn xanh lại đi tiếp. Có một lúc vận tốc của xe bằng $0$, mà xe có quay về chỗ cũ bao giờ đâu. Thấy một chỗ nằm ngang chưa đủ để kết luận là đã trở về.
 
-"Nó có treo ở đâu đâu," một giọng nói đáp.
+## Quả bóng và cái đồng hồ
 
-Họ chưa nghe giọng ấy bao giờ. Nó không to. Nó vọng ra từ đâu đó sau bậu cửa sổ, và là cái giọng đã quen được người ta ghi lại.
+Định lý Rolle giống như một bản hợp đồng, điều kiện nào ghi trong đó cũng có lý do. Oliver tìm được kẻ vi phạm cho từng điều một.
 
-"Tôi viết bằng tay trái, trong lúc nó đi ngang," bà thẩm phán nói. "Tay phải tôi kéo. Trời lạnh thế này, dây ướt hễ dừng là đóng băng dính luôn vào bánh xe. Nên tôi không cho nó dừng. Ba mươi năm nay tôi kéo sợi dây này, lên rồi xuống, và nó chưa đứng yên lấy một lần."
+Cậu ném quả bóng cao su xuống sàn với vận tốc bốn mét một giây rồi bắt lại ở đúng độ cao lúc bóng rời tay. Lúc rơi bóng chỉ nhanh lên, đến sáu mét một giây. Lúc nảy lên bóng chậm dần, từ sáu còn bốn. Giữa chừng không lúc nào vận tốc bằng $0$. Ngay tại mặt sàn, vận tốc đổi phắt từ $-6$ sang $6$, và ở đúng thời điểm ấy không có vận tốc nào cả: đường cong độ cao có một góc nhọn. Điều kiện "có hệ số góc tại mỗi điểm bên trong" bị vi phạm, dù chỉ ở một điểm duy nhất.
 
-"Không một lần nào ạ?" Alice hỏi.
+Đồng hồ ở nhà ga hiện số giờ tính từ nửa đêm. Con số tăng đều, mỗi giờ một đơn vị, và đến nửa đêm thì từ gần $24$ rơi về $0$. Vậy đầu ngày và cuối ngày đồng hồ hiện cùng một số, mà ở giữa chẳng lúc nào đứng yên. Đổi lại, đồng hồ này có một chỗ nhảy.
 
-"Có thì tôi phải biết. Ngoài tôi ra không ai đụng vào nó."
+![Hình 4. Quả bóng trở về độ cao cũ mà không lúc nào nằm ngang. Đồng hồ trở về số cũ mà cũng không lúc nào nằm ngang.](figs/04-vi.svg)
 
-Alice nhìn cái hộp, rồi nhìn ô cửa sổ. Trên mặt cô có cái gì đó bỗng lặng hẳn đi. Giáo sư thấy thế thì lùi lại hai bước, như người ta lùi khỏi con ngựa sắp nhảy.
+| | Hai đầu bằng nhau | Không có chỗ nhảy | Có hệ số góc tại mỗi điểm bên trong | Có điểm bên trong với hệ số góc 0 |
+|---|---|---|---|---|
+| Bánh thứ hai | có | đúng | có | có, một |
+| Mèo | có | đúng | có | có, hai |
+| Quả bóng | có | đúng | **không** | không |
+| Đồng hồ | có | **sai** | có | không |
+| Bánh thứ nhất | **không** | đúng | có | không hứa gì |
 
-![Hình 1. Cái hộp đi từ tay Alice lên đến ô cửa sổ rồi trở về. Lượt nào nó cũng đi qua ngọn đèn. Bà thẩm phán kéo không ngừng tay.](figs/1-rope.svg)
+Ở dòng cuối ta dừng đồng hồ ngay trước lúc bánh chạm trần. Đến tận lúc ấy bánh vẫn còn đang bay lên.
 
-"Thưa bà thẩm phán," Alice nói, "vừa nãy nó ở đây, phải không ạ? Trong tay cháu?"
+## Đếm mà không cần tìm
 
-"Phải."
+Một định lý không bao giờ chịu nói chỗ thì dùng vào việc gì? Dùng để biết rằng có thứ không tồn tại. Oliver muốn tìm một số mà cộng với lũy thừa bậc năm của chính số ấy thì được $1$, tức là $x^5+x=1$. Cậu không biết công thức nào cho số này. Đặt $f(x)=x^5+x-1$. Tại $0$ hàm số bằng $-1$, tại $1$ bằng $1$. Hàm số không có chỗ nhảy, nên ở giữa phải có chỗ bằng $0$. Đó là định lý giá trị trung gian của Chương 6. Máy tính tìm ra chỗ ấy, vào khoảng $0{,}7549$.
 
-"Và bây giờ nó lại ở đây."
+Nhưng còn số nào khác không? Có phải tìm cả trong các số âm, rồi cả những số lớn hơn một triệu không? Giả sử có hai số như thế. Tại cả hai số đường cong đều ở độ cao $0$, nên ở đâu đó giữa hai số đường cong phải nằm ngang. Nhưng hệ số góc là $f'(x)=5x^4+1$. Lũy thừa bậc bốn không bao giờ âm, nên hệ số góc ở đâu cũng ít nhất là $1$. Không có chỗ nằm ngang thì cũng không có hai số. Oliver được nghỉ tay.
 
-"Thì cháu đang cầm nó đấy thôi."
+![Hình 5. Bên trái là đường cong không có chỗ nằm ngang, nên chỉ gặp độ cao 0 một lần. Bên phải là đường cong gặp độ cao 0 ba lần, và giữa hai lần gặp liền nhau luôn có một chỗ nằm ngang.](figs/05-vi.svg)
 
-"Thế thì nó đã đứng yên," Alice nói. "Vừa xong. Ở đâu đó trên kia, sau bậu cửa sổ. Bà không thấy, cháu cũng không thấy. Không ai thấy cả, mà vẫn chắc chắn."
+Điều này đúng với mọi đường cong có hệ số góc ở khắp nơi: giữa hai chỗ đường cong bằng $0$ có một chỗ hệ số góc bằng $0$. Đường cong bằng $0$ tại ba chỗ thì có ít nhất hai chỗ nằm ngang. Máy tính đi tìm nghiệm của một phương trình rất cần biết trước điều này, nếu không thì chẳng lúc nào biết chắc là đã tìm đủ.
 
-Trên kia im lặng. Nghe rõ cả tiếng con ngựa nhai.
+## Con đường đã đi
 
-"Không chấp nhận," bà thẩm phán nói. "Nói tiếp đi."
+![Hình 6. Từ cái bánh rán đến con số mà Oliver không phải tìm nữa.](figs/06-vi.svg)
 
-Trước khi Alice nói tiếp thì đến lượt bạn. Bà thẩm phán cầm sợi dây trong tay suốt, và không lúc nào cho nó nghỉ. Bà có đúng không? Nếu bạn cho là bà nhầm, thì cái hộp đã đứng yên vào lúc nào?
+Bốn giờ kém mười lăm, cái bánh thứ nhất cũng trở về. Bánh bong khỏi trần, lật một vòng rồi rơi trúng chảo. Việc này định lý Rolle không chịu trách nhiệm, vì trên kia bánh đã bị trần nhà chặn lại đánh bẹp một cái. Nhưng lần này Oliver nhận ngay, không cãi câu nào, rằng dọc đường bánh có đứng yên.
 
-## Lúc nào thì không ai nói được
+::: {.verse}
+**Ông Rolle cần gì**
 
-"Nó không đứng yên được đâu," Oliver nói nhỏ. "Đứng thì nó đã đóng băng dính vào bánh xe rồi."
-
-"Đóng băng thì phải mất thời gian," Alice nói. "Em có bảo đứng yên mất thời gian đâu." Cô ngồi xuống càng xe trượt, cạnh dấu niêm phong, và vẽ lên mặt sau bức thư. Giây thì đi sang phải, mét thì đi lên. Cô bắt đầu ở một mét, vì tay cô ở đó, và đến giây mười hai cô phải trở về đúng một mét. "Ở giữa muốn đi thế nào cũng được," cô nói. "Nhưng em bắt đầu ở đây, và em hết cũng ở đây, cao bằng nhau."
-
-Cô vẽ quả đồi của cái hộp. Nó đi qua ngọn đèn, ở năm mét rưỡi, hai lần.
-
-"Có một lúc nó ở cao nhất," cô nói. "Em biết thế dù em không thấy. Cái hộp không nhảy cóc, và mười hai giây ấy có đủ hai đầu. Chuyện này mình gặp trên sống núi rồi, chuyện lá cờ ấy."
-
-"Chỗ cao nhất lúc nào cũng có," Oliver nói, "và chẳng bao giờ tìm ra."
-
-"Em không cần tìm ra. Em chỉ cần nó có. Bây giờ đến món súp." Cô gõ bút lên đỉnh đồi. "Trước lúc cao nhất, hộp không ở cao hơn, và sau lúc ấy cũng không cao hơn. Em bước được sang cả hai bên, sớm hơn một chút và muộn hơn một chút. Vậy ở đó phẳng. Mà phẳng nghĩa là gì, khi giây đi sang phải còn mét đi lên?"
-
-Oliver mở miệng rồi lại ngậm vào. Rồi cậu nói chậm rãi: "Một giây được không mét."
-
-"Vận tốc bằng không," Alice nói. "Thế là đứng yên."
-
-"Trong bao lâu?"
-
-"Chẳng bao lâu cả. Trước đó một phần mười giây nó còn đang lên, chỉ còn chưa đầy hai mi-li-mét nữa. Sau đó một phần mười giây nó đã đang xuống. Nhưng ở giữa có một khoảnh khắc nó thôi lên mà chưa xuống." Cô giơ hình vẽ về phía ô cửa sổ, dù xa thế thì chẳng ai thấy gì. "Đấy không phải là nghỉ, thưa bà. Bà nói đúng, bà chưa ngừng tay bao giờ. Nhưng sợi dây của bà có đứng yên. Ba mươi năm nay, lần nào nó cũng đứng yên."
-
-![Hình 2. Độ cao của cái hộp theo từng giây. Lúc đầu và lúc cuối nó cao bằng nhau, nên ở giữa có một lúc nó cao nhất. Ở đó thanh gỗ nằm ngang, và vận tốc bằng không.](figs/2-hill.svg)
-
-Một lúc lâu chẳng có gì xảy ra. Rồi trên bậu cửa sổ có cái gì động đậy. Đó là một bàn tay đeo găng len hở ngón, và nó đẩy cái hộp, lúc này đã lên lại trên ấy, sang bên một chút.
-
-"Để tôi thử bắt bẻ cháu xem," bà thẩm phán nói.
-
-## Bà thẩm phán kéo đủ kiểu
-
-Bà kéo lên thật nhanh, rồi thả xuống chậm như rót mật.
-
-"Thế thì đỉnh đến sớm hơn," Alice nói. "Nhưng vẫn có đỉnh."
-
-Bà kéo lên nửa chừng, cho hạ một chút, kéo lên đến bậu cửa sổ, lại cho hạ, rồi lại kéo.
-
-"Ít nhất năm lần ạ," Alice nói. "Mỗi đỉnh một lần, mỗi chỗ trũng một lần. Trở qua trở lại nhiều hơn thì đứng yên cũng nhiều hơn thôi."
-
-Bà thả cho cái hộp trôi xuống trước, gần chạm tai Euclid, rồi mới kéo lên quá bậu cửa sổ và cho về. "Hai lần," Alice nói. "Một lần dưới tay cháu, một lần trên tay cháu."
-
-Rồi một lúc lâu bà không động gì đến sợi dây. Cái hộp nằm trong tay Alice. "Thế này thì nó đứng yên suốt," Alice nói, "mà như thế đâu phải là mẹo, thưa bà. Đấy là nghỉ." Có tiếng *rắc*, vì bây giờ sợi dây đóng băng dính thật, và bà thẩm phán phải hà hơi vào bánh xe mãi nó mới chịu quay. Euclid bỏ đi tìm chỗ ấm hơn.
-
-"Chấp nhận, đến chỗ này thôi," bà thẩm phán nói, nghe hơi đứt hơi. "Còn thế này thì sao."
-
-Bà kéo hết sức. Cái hộp vọt lên, qua ngọn đèn, qua ô cửa sổ. Phía trên cửa sổ có một thanh xà chìa ra khỏi tường. *Cạch.* Và nó đã trên đường xuống, cũng nhanh y như thế, Alice phải đỡ bằng cả hai tay lẫn cái cằm.
-
-"Lên hết tốc lực," bà thẩm phán nói, "xuống hết tốc lực. Nó đứng yên ở đâu nào?"
-
-Oliver nhìn Alice. Alice nhìn cái hộp. Nó bị móp một chỗ.
-
-Cô vẽ. Nét bút đi thẳng lên, đến thanh xà thì quay, rồi đi thẳng xuống. Cô đặt thanh gỗ mỏng lên chỗ nhọn, và thanh gỗ bập bênh. Nằm thế này cũng được, thế kia cũng được. Cô nhớ đến cái cánh quạt trong bếp bác thợ xay.
-
-"Không đâu cả ạ," Alice nói.
-
-"À há."
-
-"Nó không đứng yên. Ở chỗ thanh xà nó không có vận tốc. Không phải là vận tốc bằng không. Mà là không có. Đấy là chỗ gãy." Cô đặt cái hộp xuống tuyết. "Đáng lẽ cháu phải nói trước. Lý lẽ của cháu chỉ dùng được khi từ lúc rời tay đến lúc về tay, lúc nào hộp cũng có vận tốc. Có gì đập vào nó thì cháu chẳng biết gì nữa."
-
-"Vậy lý lẽ của cháu có lỗ thủng," bà thẩm phán nói.
-
-"Nó có bờ ạ," Alice nói. "Đến bờ thì nó vẫn đúng. Và bây giờ cháu biết bờ ở đâu rồi."
-
-![Hình 3. Bốn lần kéo của bà thẩm phán. Lần nào cũng bắt đầu và kết thúc trong tay Alice. Ở ba lần đầu, chỗ nào thanh gỗ nằm ngang thì hộp đứng yên. Lần thứ tư hộp đập vào thanh xà, và nó không đứng yên lúc nào.](figs/3-rides.svg)
-
-Sau bậu cửa sổ có tiếng gì đó. Mãi họ mới hiểu ra là bà thẩm phán đang cười. Bà không có nhiều dịp để tập.
-
-"Cháu có biết mỗi khi tôi tìm ra một lỗ thủng thì người ta nói gì không?" bà nói. "Họ bảo làm gì có lỗ nào. Ba mươi năm nay vẫn thế. Cháu là người đầu tiên tự chỉ bờ cho tôi." Có tiếng giấy sột soạt. "Chấp nhận. Cái hộp đã đứng yên, và không ai trông thấy. Một việc có thể chắc chắn mà không cần nhân chứng. Tôi phải viết thêm một trang mới rồi."
-
-Sau chuồng ngựa, Edmund gấp cái bàn lại. "Chẳng cần ai cả," ông nói. "Đến ba vị kia cũng không cần. Thế này thì ế hàng mất."
-
-::: {.play #level-lath}
-![](figs/play-still.svg)
-
-**Đừng đứng yên lúc nào.** Bạn là bà thẩm phán. Hãy kéo năm cái chấm lên xuống. Cái hộp đi từ bàn tay rồi về lại bàn tay. Bạn có làm được một đường đi mà nó không đứng yên lúc nào không? Có làm được một đường mà nó đứng yên đúng hai lần không? Rồi thử với những đường có chỗ gãy. Trên giấy thì bạn vẽ một đường không có chỗ gãy từ mép trái sang mép phải, lúc hết cao bằng lúc đầu. Đố một người bạn đặt được cây thước nằm ngang lên đó.
+| Đầu và cuối bằng nhau,
+| Dọc đường không nhảy cóc,
+| Mỗi điểm nằm bên trong
+| Đều có một độ dốc.
+|
+| Thế thì phải có chỗ
+| Nằm ngang như mặt sàn.
+| Hỏi ông rằng: "Chỗ nào?"
+| Ông nhún vai, cười khan.
+|
+| Có khi hai, ba chỗ,
+| Ông cũng chẳng mách đâu.
+| Chỉ hứa là có một,
+| Miễn hai đầu bằng nhau.
 :::
+
+Thế nếu lúc cuối không cao bằng lúc đầu? Khi ấy chẳng chỗ nào buộc phải nằm ngang. Nhưng hai đầu hẳn vẫn nói được điều gì đó về những hệ số góc ở giữa. Sáng thứ hai, bên cạnh cái bánh rán cuối cùng có một lá thư gửi Oliver. Trên thư có hai con dấu đóng cách nhau chín kilômét, và thư nói về một việc chẳng ai trông thấy.
 
 ## Bí mật toán học
 
-Độ cao của cái hộp là một hàm $f$, còn thời gian chạy từ $a$ đến $b$. Điều Alice nói là một định lý.
-
-> **Định lý Rolle.** Cho $f$ liên tục trên đoạn $[a,b]$ và có đạo hàm tại mọi điểm ở giữa $a$ và $b$. Nếu $f(a)=f(b)$ thì có một điểm $c$ ở giữa $a$ và $b$ sao cho $f'(c)=0$.
-
-Chứng minh chỉ có hai bước, và cả hai đều là người quen cũ. Hàm liên tục trên một đoạn có đủ hai đầu thì có giá trị lớn nhất và giá trị nhỏ nhất. Nếu cả hai giá trị ấy đều nằm ở hai đầu thì chúng bằng nhau, vì hai đầu cao như nhau. Khi ấy hàm không hề nhúc nhích, và điểm nào cũng dùng được. Còn lại thì có một trong hai giá trị nằm ở phía trong, bước được sang cả hai bên, và ở đó quy tắc Fermat bảo rằng độ dốc bằng không.
-
-Định lý không nói $c$ ở đâu, cũng không nói có bao nhiêu điểm như thế. Với cái hộp hôm thứ Ba, $f(t)=1+\frac{t(12-t)}{6}$, thì ta tính ra được. Độ dốc là $2-\frac t3$, và nó bằng không ở giây thứ 6.
-
-Định lý này đọc ngược lại cũng được. *Nếu độ dốc không bao giờ bằng không thì không độ cao nào xuất hiện hai lần.* Câu ấy có ích khi ta đếm nghiệm. Lấy phương trình $x^5+x=1$. Với $x=0$ vế trái nhỏ quá, với $x=1$ thì lớn quá, vậy ở giữa có một nghiệm. Có nghiệm thứ hai không? Nếu có thì $x^5+x-1$ bằng không hai lần, và ở giữa hai lần ấy độ dốc của nó phải bằng không. Nhưng độ dốc là $5x^4+1$, không bao giờ nhỏ hơn 1. Vậy có đúng một nghiệm, và ta biết điều đó mà chưa hề tìm ra nó.
-
-![Hình 4. Bên trái, đường cong bằng không ở hai chỗ, nên ở giữa có chỗ nó nằm ngang. Bên phải, đường cong lúc nào cũng đi lên. Nó không thể trở về số không.](figs/4-once.svg)
-
-Chiều ngược lại thì sai. Một đường cong có chỗ nằm ngang chưa chắc đã có hai độ cao bằng nhau. $x^3$ nằm ngang ở 0, mà nó không bao giờ gặp lại một độ cao cũ.
-
-## Câu đố
-
-1. Hàm $x^3-x$ bằng không ở $-1$, ở 0 và ở 1. Nó phải có ít nhất bao nhiêu chỗ nằm ngang? Hãy tìm chúng.
-2. Oliver đi từ lò sưởi ra chuồng ngựa rồi trở về. Có phải đã có lúc cậu đứng yên không? Cậu bảo: "Không, anh đi vòng quanh cái giếng mà." Cậu nói đúng không?
-3. Độ dốc của $x^4+x-10$ là $4x^3+1$, và chỉ có một chỗ nó bằng không. Phương trình $x^4+x=10$ có nhiều nhất bao nhiêu nghiệm?
-
-::: answers
-**1.** Ít nhất hai, một chỗ ở giữa $-1$ và 0, một chỗ ở giữa 0 và 1. Độ dốc là $3x^2-1$, bằng không ở khoảng $-0{,}577$ và $0{,}577$. **2.** Cậu nói đúng, cậu không nhất thiết phải đứng yên. Định lý nói về một con số, độ cao chẳng hạn. Đi vòng tròn thì đường đi có hai con số: đã đi về phía đông bao xa, đã đi về phía bắc bao xa. Con số nào cũng có lúc đứng yên, nhưng không cùng một lúc. **3.** Hai. Nếu có ba nghiệm thì phải có hai chỗ nằm ngang, mỗi chỗ ở giữa hai nghiệm cạnh nhau. Mà có đúng hai nghiệm, vì ở $-2$ vế trái là 14, ở 0 là 0, ở 2 là 18.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một cái hộp thiếc thật đập vào thanh xà thì quay lại trong một khoảng thời gian có thật, dù rất ngắn. Nó móp vào, nó chậm lại, và rốt cuộc vẫn có một khoảnh khắc nó đứng yên. Vết móp là từ đấy mà ra. Chỗ gãy chỉ có trên hình vẽ, khi ta không nhìn kỹ lắm. Tay người kéo dây cũng không cho ra một quả đồi đẹp đẽ có sẵn công thức. Nhưng Alice có cần công thức đâu.
-
-## Trên bến tàu
-
-Buổi tối họ ngồi bên lò sưởi, Oliver tung cái mũ lên trần nhà rồi bắt lấy, rồi lại tung. Một lúc sau, Alice viết gì đó lên bức tường cạnh giá treo áo, chỗ khách trọ hay ghi tên. Sáu tuần trước có ai đã viết ở đấy: *Sắp đến.*
-
-::: verse
-| Tung cái mũ lên trời cao,
-| mũ bay lên rồi rơi xuống.
-| Hẳn nó có lúc đứng yên,
-| lúc nào thì không ai biết.
-|
-| Nó không nghỉ, không dừng chân,
-| không mắc vào đinh vào vách,
-| thế mà giữa đường nó đứng,
-| đứng mà chẳng mất chút nào.
-:::
-
-Chín giờ tối, ngoài kia có tiếng cót két. Cái hộp treo trước cửa sổ bếp, trong ánh đèn, xoay xoay trên móc. Trong hộp có mẩu giấy mới, và lần này mấy hạt đậu lăng to hơn một chút.
-
-> *Các cháu đã chỉ cho tôi một số không. Tôi thì cần cái khác. Chín ki-lô-mét trong nửa giờ, tính trung bình là mười tám. Xưa nay chưa con số trung bình nào phạm luật cả. Nhưng bây giờ tôi tò mò rồi.*
+> **Định lý Rolle.** Cho $f$ liên tục trên đoạn $[a;b]$ và khả vi trong khoảng $(a;b)$, với $a<b$ và $f(a)=f(b)$. Khi đó có một điểm $c$ thuộc $(a;b)$ sao cho $f'(c)=0$.
 >
-> *Thế còn mười tám?*
+> **Đếm nghiệm.** Cho $f$ khả vi trên một khoảng. Giữa hai nghiệm khác nhau của $f$ có một nghiệm của $f'$. Nếu $f'$ không có nghiệm thì $f$ có nhiều nhất một nghiệm. Nếu $f$ có $n$ nghiệm thì $f'$ có ít nhất $n-1$ nghiệm.
 
-"*Thế còn mười tám* nghĩa là sao?" Oliver hỏi.
+Liên tục nghĩa là không có chỗ nhảy, khả vi nghĩa là có hệ số góc, còn nghiệm là chỗ hàm số bằng $0$. Ngoặc vuông đòi hai đầu cũng không được có chỗ nhảy. Ngoặc tròn chỉ đòi hệ số góc ở bên trong, vì ở hai đầu không ai cần đến. Định lý cho ít nhất một điểm $c$, và có thể còn nhiều hơn.
 
-Không ai trả lời cậu. Giáo sư lau kính, còn Alice nhìn lên trần nhà, chỗ cái mũ vừa ở đó.
+## Sổ tay của Alice
 
-## Hai tấm thẻ trong ngăn kéo của giáo sư
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Vận tốc $0$ tại một thời điểm | Cái bánh ở chỗ cao nhất | Biết rằng quay đầu chưa phải là ở lại |
+| Định lý Rolle | Mèo ra khỏi rèm ở đúng độ cao mặt bàn | Từ hai đầu bằng nhau suy ra một chỗ nằm ngang |
+| Chỗ cao nhất hoặc thấp nhất, rồi Fermat | Có một trong hai chỗ không nằm ở đầu mút | Hiểu vì sao định lý luôn đúng |
+| Các điều kiện | Góc nhọn của quả bóng, cú rơi của đồng hồ | Biết lúc nào không được hứa gì |
+| Không có chỗ nằm ngang thì có nhiều nhất một nghiệm | Oliver nghỉ tay | Đếm nghiệm mà không cần tìm nghiệm |
 
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
+## Thử nghĩ xem
 
-::: card
-**Có người đã nhầm · Người không tin vào nó**
+1. Đường cong $f(x)=x^2-6x+5$ bằng $0$ tại $1$ và tại $5$. Chỗ nằm ngang mà định lý Rolle hứa ở đâu?
+2. Phương trình $x^3+2x+3=0$ có bao nhiêu nghiệm thực?
+3. Đường cong $|x|$ có độ cao $1$ tại $-1$ và tại $1$. Ở đâu đường cong này nằm ngang?
 
-Định lý trong truyện này mang tên Michel Rolle. Năm 1691 ông in nó ở Paris, trong một cuốn sách về giải phương trình. Ông dùng nó để biết các nghiệm nằm ở quãng nào. Rolle không ưa môn giải tích mới ra đời. Ông gọi nó là một mớ ngụy biện khéo léo. Năm 1703 ông than rằng từ khi người ta trộn những đại lượng vô cùng bé vào hình học thì hình học không còn chính xác nữa. Ngày nay sách giải tích nào cũng có định lý của ông. Mãi đến năm 1846 nó mới được gọi bằng cái tên ấy, do Giusto Bellavitis, một người Ý, đặt cho. Lúc đó Rolle đã mất hơn một trăm năm.
-
-*Nguồn: MacTutor History of Mathematics, "Michel Rolle".*
+::: {.answers}
+**Lời giải.** 1. Hệ số góc là $2x-6$, bằng $0$ tại $3$. Ở đây chỗ ấy nằm đúng chính giữa, nhưng định lý không hứa điều đó. 2. Đúng một nghiệm. Hệ số góc $3x^2+2$ không bao giờ bằng $0$, nên có nhiều nhất một nghiệm, và $-1$ là nghiệm vì $-1-2+3=0$. 3. Không ở đâu cả. Bên trái hệ số góc bằng $-1$, bên phải bằng $1$, còn tại $0$ thì không có hệ số góc. Điều kiện có hệ số góc tại mỗi điểm bên trong bị vi phạm tại $0$.
 :::
 
-::: card
-**Đến mà xem · Sao Hỏa quay đầu**
+## Ghi chú lịch sử
 
-Bình thường sao Hỏa bò chầm chậm giữa các ngôi sao theo một hướng, mỗi đêm một chút. Nhưng cứ khoảng hai năm một lần, nó chậm lại, đi lùi mấy tuần, rồi lại quay đầu. Nếu tuần nào cũng chụp ảnh thì thấy đường đi của nó thành một cái vòng. Bản thân sao Hỏa chẳng hề quay đầu. Trái Đất chạy ở làn trong và vượt lên trước, nên từ đây nhìn ra, sao Hỏa có vẻ tụt lại. Muốn thấy thì đêm nào quang mây bạn hãy đánh dấu chỗ của sao Hỏa lên một tấm bản đồ sao. Mỗi lần quay đầu, có một khoảnh khắc nó đứng yên giữa các ngôi sao.
+**Định lý của một người không tin giải tích.** Michel Rolle công bố định lý này năm 1691, trong một công trình chứng minh cho "phương pháp thác nước" của ông để giải phương trình. Từ một phương trình ông lập ra phương trình thứ hai, từ phương trình thứ hai lập ra phương trình thứ ba, và nghiệm của phương trình trước bị nghiệm của phương trình sau ngăn cách. Ngày nay ta gọi phương trình thứ hai là đạo hàm. Còn phép tính vô cùng bé mới ra đời hồi ấy thì ông gọi là một mớ ngụy biện khéo léo, và tin rằng phép tính ấy có thể dẫn đến sai lầm. Từ đó đến nay định lý đã đổi phe. Phần lớn sách giải tích dùng định lý Rolle để chứng minh định lý giá trị trung bình, và định lý vẫn đếm nghiệm như đã làm cho ông ngày trước.
 
-*Nguồn: NASA, Astronomy Picture of the Day, ngày 16 tháng 12 năm 2003 và ngày 22 tháng 4 năm 2006.*
-:::
-
-::: links
-**Truyện sau:** 8.3, *Khoản phạt không có nhân chứng*. Oliver tìm cách cho thấy chẳng ai chứng minh được gì. Và cậu tìm ra một điều.
-
-**Quay lại:** 7.3, *Chỗ gãy trên bánh xe*. Ở đó một cánh quạt gãy đúng chỗ gãy. Còn ở đây, bờ của một lý lẽ nằm ở đó.
-
-**Bưu thiếp từ ga S13** (Dữ liệu và ngẫu nhiên): *"Alice thân mến, hôm qua lúc bảy giờ sáng và bảy giờ tối trời lạnh bằng nhau. Chúng tôi bán cái khoảnh khắc ở giữa, lúc trời thôi ấm lên mà chưa lạnh đi. Khách trả tiền rồi mới hỏi nó là lúc nào. Edmund & Sons, chi nhánh Nhiệt Kế."*
-
-**Trong Math3 Handbook:** N1, mục 8.2, định lý `thm:rolle`, ví dụ `ex:mvt-one-root`, chỗ dễ nhầm `pit:mvt-rolle-converse`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Michel Rolle", MacTutor History of Mathematics Archive.*
