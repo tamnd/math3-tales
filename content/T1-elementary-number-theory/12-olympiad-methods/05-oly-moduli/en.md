@@ -11,13 +11,13 @@ Oliver had been building since breakfast. A cube with 12 dice along each edge ta
 
 Alice walked round it. Seen from the front it was a full cube. Behind the four front dice there was nothing at all but the cat.
 
-Urradom had not built anything. She had only let the dice run past a wheel with seven teeth, looked at her thumb, and laid down her tools. How can one know from three dice left over that nobody will ever do it?
+Urradom had not built anything. She had only let the dice run past a wheel with seven teeth, felt with her thumb at which tooth it stopped, and laid down her tools. How can one know from three dice left over that nobody will ever do it?
 
 ![Figure 1. The bench on the fifth landing. Oliver's second cube has a front and no back.](figs/01-en.svg)
 
 ## Seven teeth are enough
 
-The next slip was already on the wall. It asked the same for a crate that stands in the cellar, and the number of dice in it was a 7 with thirty zeros and a 3 behind it. With the tray, Oliver could still have tried all sizes up to 12. With the crate nobody can. "Three over again," said Urradom.
+The next slip was already on the wall. It asked the same for a crate that stands in the cellar, and the number of dice in it was a 7, then thirty zeros, then a 3. With the tray, Oliver could still have tried all sizes up to 12. With the crate nobody can. "Three over again," said Urradom.
 
 Her wheel has seven teeth, with the numbers 0 to 6. If one lets a heap of dice run past it, one for each tooth, then the full turns do not count, and all that remains is the place where the wheel stops. It is the remainder after division by 7. The 1,732 dice make 247 full turns and three teeth more. So the tray stops at 3.
 
@@ -46,12 +46,12 @@ In the lock of the door sat a brass disc with seven places, and at five of them 
 | He built a cube two high, two wide,
 |     And then he stood before it.
 | It had a front, it had no back.
-|     The cat went in to explore it.
+|     The cat went to explore it.
 |
 | "It's full," he said, and beamed with pride.
-|     The cat looked out with grace.
+|     The cat lay down in there.
 | A cube is full with dice inside,
-|     Not whiskers, in each place.
+|     And not with cat and air.
 :::
 
 ## Not every wheel can speak
@@ -60,13 +60,15 @@ Oliver was impressed and wanted a wheel of his own. He took one with ten teeth, 
 
 ![Figure 4. Where cubes can stop on six wheels. The wheels of 5, 10 and 11 let them stop anywhere. Those of 7, 9 and 13 leave places empty.](figs/04-en.svg)
 
-Why is 7 so good? We know from an earlier evening that on the dial of a prime $p$ the power $x^{p-1}$ stops at 1, unless $x$ stops at 0. That was Fermat's little theorem. Here $p-1=6$, so $x^6$ is at 1. But $x^6$ is the square of $x^3$. So the cube stops at a place whose own square stops at 1. On the wheel of 7 the squares of 1 to 6 stop at 1, 4, 2, 2, 4 and 1, so there are only two such places, 1 and 6. The cubes have so little choice because 6 is a multiple of 3. That gives a recipe: for cubes, take a prime that is one more than a multiple of 3, for instance 7 or 13. For fifth powers take 11.
+Why is 7 so good? We know from an earlier evening that on the dial of a prime $p$ the power $x^{p-1}$ stops at 1, unless $x$ stops at 0. That was Fermat's little theorem. Here $p-1=6$, so $x^6$ is at 1. But $x^6$ is the square of $x^3$. So the cube stops at a place whose own square stops at 1. On the wheel of 7 the squares of 1 to 6 stop at 1, 4, 2, 2, 4 and 1, so there are only two such places, 1 and 6. This works because 6 is a multiple of 3, so that $x^6$ is a power of $x^3$. On the wheels of 5 and 11 it does not work, for 4 and 10 are no multiples of 3, and there the cubes reach every place. That gives a recipe: for cubes, take a prime that is one more than a multiple of 3, for instance 7 or 13. For fifth powers take 11.
 
 The wheel of 9 is no prime, but it is just as good, and for this one can see the reason with dice. Cut a cube with the edge 4 into 3 and 1. This gives a cube of 27, three slabs of 9, three rods of 3 and one single die. All of it except the last die can be counted in nines: $27+27+9=63$. So it stops at 1.
 
 ![Figure 5. A cube with the edge 4, cut at 3. The three slabs together are 27 dice, the three rods are 9, and only the single die is not counted in nines.](figs/05-en.svg)
 
-It is the same for each edge. If the edge is a multiple of 3 and a remainder $r$, then the cube, the three slabs and the three rods are all multiples of 9, and only the small cube $r^3$ in the corner counts. Since $r$ is 0, 1 or 2, a cube stops at 0, 1 or 8.
+Try the edge 5, cut into 3 and 2. The slabs are now 2 dice thick, so each has $3\cdot3\cdot2=18$ dice, and each rod has $3\cdot2\cdot2=12$. In the corner is a small cube of 8. Together that is $27+54+36+8=125$. The first three are multiples of 9, so the cube stops at 8.
+
+It is the same for each edge. Cut it into a multiple of 3 and a remainder $r$. The large cube has the factor $3\cdot3\cdot3$. Each slab has the factor $3\cdot3$. Each rod has the factor 3, and there are three of them. So all of these are multiples of 9, and only the small cube $r^3$ in the corner counts. Since $r$ is 0, 1 or 2, a cube stops at 0, 1 or 8.
 
 ## Three cubes, and what a wheel cannot say
 
@@ -82,9 +84,9 @@ A wheel can say *no*, and then it is no for ever. It can never say *yes*. It has
 | The heap stops at a bright place | We know nothing yet |
 | There is a solution | No wheel will ever show a gap |
 
-![Figure 6. The numbers 1 to 99 in rows of nine. The two dark columns stop at 4 and 5, and none of them is a sum of three cubes. All the others are, and 33 and 42 were the last to be found.](figs/06-en.svg)
+![Figure 6. The numbers 1 to 99 in rows of nine. The two dark columns stop at 4 and 5, and none of them is a sum of three cubes. All the others are, if cubes of negative numbers are allowed, and 33 and 42 were the last to be found.](figs/06-en.svg)
 
-How far apart *not forbidden* and *found* can be is shown by the number 33. No wheel forbids it. Yet for 64 years people looked for three cubes that give 33, where negative ones are allowed. In 2019 Andrew Booker found them, with numbers of 16 digits. The 42 followed in the same year. For 114 nobody knows, as of December 2026, whether there is an answer.
+How far apart *not forbidden* and *found* can be is shown by the number 33. No wheel forbids it. Yet for more than sixty years people looked for three cubes that give 33, where negative ones are allowed. In 2019 Andrew Booker found them, with numbers of 16 digits. The 42 followed in the same year. For 114 nobody knows, as of December 2026, whether there is an answer.
 
 ## A wheel that opens a door
 
@@ -94,7 +96,7 @@ If $y=1$, then $3^x=3$, and that is the first answer. If $y$ is 2 or more, then 
 
 $$2^y=3^{2t}-1=(3^t-1)(3^t+1)$$
 
-Two numbers whose product is a power of 2 are powers of 2 themselves. These two differ by only 2. But on the ladder 2, 4, 8, 16 the rungs are further and further apart, and only 2 and 4 are at that distance. So $3^t=3$, and we are at $9-8=1$. There is no third answer.
+Two numbers whose product is a power of 2 are powers of 2 themselves. The smaller one is at least $3-1=2$, so it is not 1. And the two differ by only 2. But on the ladder 2, 4, 8, 16 the rungs are further and further apart, and only 2 and 4 are at that distance. So $3^t=3$, and we are at $9-8=1$. There is no third answer.
 
 ![Figure 7. The powers of 2 on a line. Only 2 and 4 are at the distance 2.](figs/07-en.svg)
 
@@ -162,7 +164,7 @@ Which modulus should one choose for $k$-th powers? If $p$ is a prime with $p\equ
 
 ## History notes
 
-**The neighbours 8 and 9.** In 1342 Levi ben Gerson, who lived in the south of France, wrote a treatise on the harmony of numbers at the request of the bishop of Meaux. The question came from music, and it was about numbers whose only prime factors are 2 and 3. He proved that the only such neighbours are 1 and 2, 2 and 3, 3 and 4, 8 and 9. In 1844 Eugène Catalan supposed that 8 and 9 are the only neighbours among all powers. Preda Mihăilescu proved it in 2002. For the powers of 2 and 3, one look at the wheel of 4 had been enough.
+**The neighbours 8 and 9.** In 1342 Levi ben Gerson, who lived in the south of France, wrote a treatise on the harmony of numbers at the request of the bishop of Meaux. The question came from music, and it was about numbers whose only prime factors are 2 and 3. He proved that the only such neighbours are 1 and 2, 2 and 3, 3 and 4, 8 and 9. In 1844 Eugène Catalan supposed that 8 and 9 are the only neighbours among all powers. Preda Mihăilescu proved it in 2002. In two such neighbours one is a power of 2 and the other a power of 3. So this tale has found all four pairs: two of them with the wheel of 4, the splitting and the ladder, and the other two in question 3.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Levi ben Gerson" and "Eugène Charles Catalan", MacTutor History of Mathematics; E. W. Weisstein, "Catalan's Conjecture", MathWorld.*
 

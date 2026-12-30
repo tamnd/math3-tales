@@ -1,5 +1,5 @@
 ---
-title: Nhìn nó theo bảy
+title: Thử trên bánh xe bảy răng
 form: 2
 quote: "Ngón cái của tôi không biết chữ, nhưng chưa đếm sai bao giờ."
 by: "Bà Urradom, thợ làm bánh răng ở chiếu nghỉ thứ năm"
@@ -11,7 +11,7 @@ Oliver đã xếp từ sáng sớm. Khối lập phương mỗi cạnh 12 viên 
 
 Alice đi vòng ra sau xem. Nhìn từ đằng trước thì đó là một khối lập phương đặc. Nhưng sau bốn viên ở mặt trước chẳng có gì cả, ngoài con mèo.
 
-Bà Urradom không xếp viên nào. Bà chỉ cho số xúc xắc chạy qua một bánh xe bảy răng, nhìn ngón cái của mình rồi cất đồ nghề. Từ ba viên thừa ra, làm sao biết được rằng sẽ không ai xếp nổi?
+Bà Urradom không xếp viên nào. Bà chỉ cho số xúc xắc chạy qua một bánh xe bảy răng, đưa ngón cái dò xem bánh xe dừng ở răng nào, rồi cất đồ nghề. Từ ba viên thừa ra, làm sao biết được rằng sẽ không ai xếp nổi?
 
 ![Hình 1. Bàn thợ ở chiếu nghỉ thứ năm. Khối thứ hai của Oliver có mặt trước mà không có phần sau.](figs/01-vi.svg)
 
@@ -38,20 +38,20 @@ Cái khay dừng ở 3. Vậy nó không thể thành hai khối lập phương,
 
 ![Hình 3. Chiếc đĩa trong ổ khóa. Hai khối lập phương chỉ dừng được ở những chỗ sáng. Ở 3 và 4 là khe hở, và then cửa trượt qua đó.](figs/03-vi.svg)
 
-Trong ổ khóa có một chiếc đĩa đồng chia bảy chỗ, năm chỗ có gắn chốt. Bà Urradom xoay cho số 3 lên trên cùng. Chỗ ấy không có chốt, và then cửa trượt qua. Cánh cửa được mở bằng một lời giải không hề tồn tại.
+Trong ổ khóa có một chiếc đĩa đồng chia bảy chỗ, năm chỗ có gắn chốt. Bà Urradom xoay cho số 3 lên trên cùng. Chỗ ấy không có chốt, và then cửa trượt qua. Cửa mở ra nhờ một lời giải không hề có.
 
 ::: {.verse}
 **Mặt trước của khối**
 
 | Rộng hai viên, dựng cao hai,
-| Cậu lùi ba bước ngắm hoài không thôi.
-| Đằng sau chẳng có gì, ôi,
-| Mèo chui vào đó tìm nơi ngả lưng.
+| Cậu khen mình khéo, ngắm hoài chẳng thôi.
+| Mặt sau quên xếp mất rồi,
+| Mèo chui vào đó, kiếm nơi ngả lưng.
 |
 | "Đặc rồi!" cậu nói tưng bừng.
 | Mèo nằm trong ấy, tưởng chừng nhà ta.
-| Đặc thì ở khắp trong nhà
-| Phải toàn xúc xắc, không là bộ râu.
+| Đặc là từ ruột đặc ra,
+| Chứ đâu đặc những râu và đuôi đen.
 :::
 
 ## Không phải bánh xe nào cũng biết nói
@@ -60,13 +60,15 @@ Oliver phục lắm và muốn có bánh xe của riêng mình. Cậu lấy mộ
 
 ![Hình 4. Những chỗ một lập phương có thể dừng trên sáu bánh xe. Bánh xe 5, 10 và 11 cho dừng ở mọi chỗ. Bánh xe 7, 9 và 13 để lại chỗ trống.](figs/04-vi.svg)
 
-Vì sao số 7 lại tốt như thế? Từ một buổi tối trước, ta biết rằng trên mặt số của một số nguyên tố $p$, lũy thừa $x^{p-1}$ dừng ở 1, trừ khi $x$ dừng ở 0. Đó là định lý Fermat nhỏ. Ở đây $p-1=6$, nên $x^6$ dừng ở 1. Mà $x^6$ là bình phương của $x^3$. Vậy lập phương dừng ở một chỗ có bình phương dừng ở 1. Trên bánh xe 7, bình phương của các số từ 1 đến 6 dừng ở 1, 4, 2, 2, 4 và 1, nên chỉ có hai chỗ như thế là 1 và 6. Các lập phương có ít chỗ để chọn vì 6 là bội của 3. Từ đó có một công thức: với lập phương, hãy lấy một số nguyên tố hơn một bội của 3 đúng một đơn vị, chẳng hạn 7 hay 13. Với lũy thừa bậc năm thì lấy 11.
+Vì sao số 7 lại tốt như thế? Từ một buổi tối trước, ta biết rằng trên mặt số của một số nguyên tố $p$, lũy thừa $x^{p-1}$ dừng ở 1, trừ khi $x$ dừng ở 0. Đó là định lý Fermat nhỏ. Ở đây $p-1=6$, nên $x^6$ dừng ở 1. Mà $x^6$ là bình phương của $x^3$. Vậy chỗ dừng của lập phương, đem bình phương lên, sẽ về 1. Trên bánh xe 7, bình phương của các số từ 1 đến 6 dừng ở 1, 4, 2, 2, 4 và 1, nên chỉ có hai chỗ như thế là 1 và 6. Làm được thế vì 6 là bội của 3, nên $x^6$ là một lũy thừa của $x^3$. Trên bánh xe 5 và 11 thì không được, vì 4 và 10 không là bội của 3, và ở đó lập phương đến được mọi chỗ. Từ đó có một bí quyết: với lập phương, hãy lấy một số nguyên tố hơn một bội của 3 đúng một đơn vị, chẳng hạn 7 hay 13. Với lũy thừa bậc năm thì lấy 11.
 
 Số 9 không phải số nguyên tố, nhưng bánh xe 9 cũng tốt như vậy, và ở đây có thể thấy lý do ngay trên những viên xúc xắc. Cắt cạnh 4 của một khối lập phương thành 3 và 1. Ta được một khối 27 viên, ba tấm 9 viên, ba thanh 3 viên và một viên lẻ. Trừ viên cuối cùng, tất cả đều đếm được theo từng nhóm chín: $27+27+9=63$. Vậy khối ấy dừng ở 1.
 
 ![Hình 5. Khối lập phương cạnh 4, cắt tại 3. Ba tấm gộp lại là 27 viên, ba thanh là 9 viên, chỉ viên lẻ là không đếm được theo nhóm chín.](figs/05-vi.svg)
 
-Cạnh nào cũng thế. Nếu cạnh gồm một bội của 3 và số dư $r$ thì khối lớn, ba tấm và ba thanh đều có số viên là bội của 9, chỉ còn khối nhỏ $r^3$ ở góc là đáng kể. Vì $r$ bằng 0, 1 hoặc 2 nên lập phương dừng ở 0, 1 hoặc 8.
+Thử cạnh 5, cắt thành 3 và 2. Bây giờ mỗi tấm dày 2 viên nên có $3\cdot3\cdot2=18$ viên, còn mỗi thanh có $3\cdot2\cdot2=12$ viên. Ở góc là một khối nhỏ 8 viên. Cộng lại ta được $27+54+36+8=125$. Ba số đầu là bội của 9, nên khối này dừng ở 8.
+
+Cạnh nào cũng thế. Hãy cắt cạnh thành một bội của 3 và số dư $r$. Số viên của khối lớn có thừa số $3\cdot3\cdot3$. Mỗi tấm có thừa số $3\cdot3$. Mỗi thanh có thừa số 3, mà có tới ba thanh. Vậy tất cả đều là bội của 9, chỉ còn khối nhỏ $r^3$ ở góc là đáng kể. Vì $r$ bằng 0, 1 hoặc 2 nên lập phương dừng ở 0, 1 hoặc 8.
 
 ## Ba khối, và điều bánh xe không nói được
 
@@ -82,9 +84,9 @@ Bánh xe có thể nói *không*, và đã nói không thì mãi mãi là không
 | Đống xúc xắc dừng ở chỗ sáng | Ta chưa biết gì cả |
 | Đã có một nghiệm | Không bánh xe nào chỉ vào khe hở |
 
-![Hình 6. Các số từ 1 đến 99 xếp thành hàng chín số. Hai cột tối dừng ở 4 và 5, không số nào trong đó là tổng của ba lập phương. Mọi số khác đều là tổng của ba lập phương, và 33 cùng 42 là hai số cuối cùng được tìm ra.](figs/06-vi.svg)
+![Hình 6. Các số từ 1 đến 99 xếp thành hàng chín số. Hai cột tối dừng ở 4 và 5, không số nào trong đó là tổng của ba lập phương. Mọi số khác đều là tổng của ba lập phương, kể cả lập phương của số âm, và 33 cùng 42 là hai số cuối cùng được tìm ra.](figs/06-vi.svg)
 
-Từ *không bị cấm* đến *tìm được* có thể xa đến đâu, cứ xem số 33 thì biết. Không bánh xe nào cấm nó. Vậy mà suốt 64 năm người ta đi tìm ba lập phương có tổng bằng 33, kể cả lập phương của số âm. Năm 2019 Andrew Booker tìm ra, với những con số 16 chữ số. Số 42 theo sau ngay trong năm ấy. Với số 114, tính đến tháng 12 năm 2026, chưa ai biết có lời giải hay không.
+Từ *không bị cấm* đến *tìm được* có thể xa đến đâu, cứ xem số 33 thì biết. Không bánh xe nào cấm nó. Vậy mà hơn sáu mươi năm người ta đi tìm ba lập phương có tổng bằng 33, kể cả lập phương của số âm. Năm 2019 Andrew Booker tìm ra, với những con số 16 chữ số. Số 42 theo sau ngay trong năm ấy. Với số 114, tính đến tháng 12 năm 2026, chưa ai biết có lời giải hay không.
 
 ## Bánh xe mở được cửa
 
@@ -94,11 +96,11 @@ Nếu $y=1$ thì $3^x=3$, đó là lời giải thứ nhất. Nếu $y$ từ 2 t
 
 $$2^y=3^{2t}-1=(3^t-1)(3^t+1)$$
 
-Hai số có tích là lũy thừa của 2 thì chính chúng cũng là lũy thừa của 2. Hai số này chỉ cách nhau 2. Nhưng trên chiếc thang 2, 4, 8, 16, các bậc càng lên càng xa nhau, và chỉ có 2 với 4 là cách nhau đúng 2. Vậy $3^t=3$, và ta trở lại với $9-8=1$. Không có lời giải thứ ba.
+Hai số có tích là lũy thừa của 2 thì chính chúng cũng là lũy thừa của 2. Số nhỏ ít nhất là $3-1=2$, nên không phải là 1. Hai số này lại chỉ cách nhau 2. Nhưng trên chiếc thang 2, 4, 8, 16, các bậc càng lên càng xa nhau, và chỉ có 2 với 4 là cách nhau đúng 2. Vậy $3^t=3$, và ta trở lại với $9-8=1$. Không có lời giải thứ ba.
 
 ![Hình 7. Các lũy thừa của 2 trên một đường thẳng. Chỉ có 2 và 4 cách nhau 2.](figs/07-vi.svg)
 
-Lần này bánh xe không đưa ra đáp số. Nó cho ta biết $x$ chẵn, và đó là chỗ nắm tay để kéo phương trình ra làm đôi.
+Lần này bánh xe không đưa ra đáp số. Nó cho ta biết $x$ chẵn, và đó là tay nắm để tách phương trình làm hai.
 
 ## Con đường đã đi
 
@@ -108,21 +110,21 @@ Lần này bánh xe không đưa ra đáp số. Nó cho ta biết $x$ chẵn, v�
 **Lời bánh xe**
 
 | "Bạn lớn bao nhiêu, tôi chẳng rõ,"
-| Bánh xe quay, nói với đống đồng.
+| Bánh xe dừng lại, nói thong dong.
 | "Chỗ dừng của bạn, tôi ghi đó,
-| Phần còn lại mặc, coi như không.
+| Ngoài ra tôi chẳng giữ trong lòng.
 |
 | Dừng nơi khe hở thì thôi nhé,
 | Về đi, thử nữa cũng hoài công.
-| Còn dừng chỗ sáng, đừng ơn vội:
-| Bạn đã làm gì đâu mà mong!"
+| Còn dừng chỗ sáng, đừng mừng vội:
+| Việc còn nguyên đó, đã gì xong!"
 :::
 
 Bà Urradom tặng Oliver chiếc bánh xe 7, và cậu đeo ngay lên cổ. Năm chiếu nghỉ đã nằm lại bên dưới. Phía trên chỉ còn đoạn thang cuối cùng, và qua một lỗ trên trần buông xuống mười hai sợi dây chuông. Oliver xoay bánh xe, sẵn sàng cho mọi thứ. Alice đếm lại những gì đã học: một mặt số, một độ sâu, một người song sinh, một phần riêng, một bánh xe. Nếu câu đố không nói nó cần thứ nào thì làm sao mà biết?
 
 ## Bí mật toán học
 
-> **Lời từ chối của một môđun.** Cho phương trình $F(x,y,\dots)=N$ với hệ số nguyên. Nếu phương trình có nghiệm nguyên thì với mỗi $m\ge1$, đồng dư thức $F(x,y,\dots)\equiv N\pmod m$ cũng có nghiệm. Vậy chỉ cần có một $m$ làm cho đồng dư thức vô nghiệm thì phương trình không có nghiệm nguyên.
+> **Khi một môđun nói không.** Cho phương trình $F(x,y,\dots)=N$ với hệ số nguyên. Nếu phương trình có nghiệm nguyên thì với mỗi $m\ge1$, phương trình đồng dư $F(x,y,\dots)\equiv N\pmod m$ cũng có nghiệm. Vậy chỉ cần có một $m$ làm cho phương trình đồng dư vô nghiệm thì phương trình không có nghiệm nguyên.
 >
 > **Lập phương.** Với mọi số nguyên $x$ ta có $x^3\equiv0,\,1,\,-1\pmod7$ và $x^3\equiv0,\,1,\,-1\pmod9$. Do đó
 >
@@ -133,7 +135,7 @@ Bà Urradom tặng Oliver chiếc bánh xe 7, và cậu đeo ngay lên cổ. Nă
 >
 > **Bình phương.** $x^2\equiv0,1\pmod4$, nên $x^2+y^2\not\equiv3\pmod4$. Tương tự $x^2\equiv0,1,4\pmod8$, nên $x^2+y^2+z^2\not\equiv7\pmod8$.
 
-Cách đọc ký hiệu: $a\equiv b\pmod m$ nói rằng $a$ và $b$ dừng ở cùng một chỗ trên bánh xe $m$, tức là $m$ là ước của $a-b$. Ta đọc là "$a$ đồng dư với $b$ modulo $m$". Gạch chéo trong $\not\equiv$ có nghĩa là "không". Trên bánh xe 7, chỗ số 6 cũng là $-1$; trên bánh xe 9, chỗ của $-1$ là số 8.
+Cách đọc ký hiệu: $a\equiv b\pmod m$ nói rằng $a$ và $b$ dừng ở cùng một chỗ trên bánh xe $m$, tức là $m$ là ước của $a-b$. Ta đọc là "$a$ đồng dư với $b$ modulo $m$", và bản thân số $m$ gọi là môđun. Gạch chéo trong $\not\equiv$ có nghĩa là "không". Trên bánh xe 7, chỗ số 6 cũng là $-1$; trên bánh xe 9, chỗ của $-1$ là số 8.
 
 Mệnh đề đảo của câu thứ nhất thì sai. Có phương trình có nghiệm modulo mọi $m$ mà vẫn không có nghiệm nguyên.
 
@@ -162,7 +164,7 @@ Với lũy thừa bậc $k$ thì nên chọn môđun nào? Nếu $p$ là số ng
 
 ## Ghi chú lịch sử
 
-**Hai người hàng xóm 8 và 9.** Năm 1342, Levi ben Gerson, sống ở miền nam nước Pháp, viết một cuốn sách về sự hài hòa của các con số theo lời nhờ của giám mục thành Meaux. Câu hỏi nảy ra từ âm nhạc, và nói về những số chỉ có ước nguyên tố là 2 và 3. Ông chứng minh rằng các cặp liền nhau như thế chỉ có 1 và 2, 2 và 3, 3 và 4, 8 và 9. Năm 1844, Eugène Catalan phỏng đoán rằng trong tất cả các lũy thừa, chỉ có 8 và 9 liền nhau. Preda Mihăilescu chứng minh điều đó năm 2002. Riêng với lũy thừa của 2 và 3 thì chỉ cần liếc qua bánh xe 4.
+**Hai người hàng xóm 8 và 9.** Năm 1342, Levi ben Gerson, sống ở miền nam nước Pháp, viết một cuốn sách về sự hài hòa của các con số theo lời nhờ của giám mục thành Meaux. Câu hỏi nảy ra từ âm nhạc, và nói về những số chỉ có ước nguyên tố là 2 và 3. Ông chứng minh rằng các cặp liền nhau như thế chỉ có 1 và 2, 2 và 3, 3 và 4, 8 và 9. Năm 1844, Eugène Catalan phỏng đoán rằng trong tất cả các lũy thừa, chỉ có 8 và 9 liền nhau. Preda Mihăilescu chứng minh điều đó năm 2002. Trong hai số liền nhau như thế, một số là lũy thừa của 2, số kia là lũy thừa của 3. Vậy truyện này đã tìm đủ cả bốn cặp: hai cặp nhờ bánh xe 4, phép tách và chiếc thang, hai cặp còn lại ở câu hỏi 3.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Levi ben Gerson" và "Eugène Charles Catalan", MacTutor History of Mathematics; E. W. Weisstein, "Catalan's Conjecture", MathWorld.*
 

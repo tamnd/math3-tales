@@ -20,8 +20,8 @@ TEXT = {
                 'Six steps from three dice left over to the splitting of an equation']),
     'vi': dict(
         dice='1732 viên', far='1003 = 9 · 111 + 4', edge='cạnh x', stop='chỗ dừng của x³', gap='khe hở', bolt='then cửa', two='hai khối đến được', wheel='bánh xe', slabs='3 tấm: 27', rods='3 thanh: 9', one='lẻ 1', cube='khối: 27', sum='64 = 9 · 7 + 1',
-        never='không bao giờ là ba khối', last='tìm ra năm 2019', road=[('Thừa ba viên', 'cái khay dừng ở 3'), ('Khối dừng ở 0, 1, 6', 'bảy cạnh nói thay tất cả'), ('Khe hở', 'hai khối: không 3, không 4'),
-              ('Chọn bánh xe', '7 và 9, đừng lấy 10'), ('Không bao giờ có', '1730 qua mà vẫn hỏng'), ('Chỗ nắm tay', 'x chẵn thì tách được')],
+        never='không là tổng ba lập phương', last='tìm ra năm 2019', road=[('Thừa ba viên', 'cái khay dừng ở 3'), ('Khối dừng ở 0, 1, 6', 'bảy cạnh nói thay tất cả'), ('Khe hở', 'hai khối: không 3, không 4'),
+              ('Chọn bánh xe', '7 và 9, đừng lấy 10'), ('Chẳng nói được có', '1730 lọt qua, vô nghiệm'), ('Tay nắm', 'x chẵn thì tách được')],
         titles=['Bà thợ tóc đỏ cầm bánh xe bảy răng, khay xúc xắc, một khối to và bức vách bốn viên có con mèo phía sau',
                 'Hai hàng số từ 0 đến 6. Mũi tên đi từ 0 về 0, từ 1, 2, 4 về 1, từ 3, 5, 6 về 6',
                 'Chiếc đĩa bảy chỗ. Các chỗ 0, 1, 2, 5, 6 có chốt, 3 và 4 thì không, then cửa đứng ở chỗ số 3',
@@ -78,9 +78,9 @@ def bench(t, num):
 
 
 def arrows(t, num):
-    s, x0, u = Sheet(700, 232), 170, 76
+    s, x0, u = Sheet(700, 232), 186, 76
     for y, words in ((40, t['edge']), (188, t['stop'])):
-        s.text(120, y + 6, words, at='end', size=16)
+        s.text(142, y + 6, words, at='end', size=16)
     for x, y in enumerate(CUBES7):
         s.arrow(x0 + x * u, 60, x0 + y * u, 166, ORANGE, 2.5)
     for v in range(7):
@@ -157,11 +157,11 @@ def nines(t, num):
         s.cell(x, y, 43, 27, n, INK if dark else ORANGE if late else BLUE, .75 if dark else .8 if late else .12, '#fff' if dark else INK, bold=late)
     for j in range(9):
         s.text(x0 + j * w + 21, 24, (j + 1) % 9, ORANGE if (j + 1) % 9 in DARK9 else GREY, size=15, bold=(j + 1) % 9 in DARK9)
-    s.rect(478, 100, 28, 22, INK, r=4, opacity=.75)
-    s.text(516, 116, t['never'], at='start', size=15)
-    s.rect(478, 140, 28, 22, ORANGE, r=4, opacity=.8)
-    s.text(516, 156, t['last'], at='start', size=15)
-    s.text(478, 24, t['far'], at='start', size=16)
+    s.rect(464, 100, 28, 22, INK, r=4, opacity=.75)
+    s.text(499, 116, t['never'], at='start', size=15)
+    s.rect(464, 140, 28, 22, ORANGE, r=4, opacity=.8)
+    s.text(499, 156, t['last'], at='start', size=15)
+    s.text(464, 24, t['far'], at='start', size=16)
     return s
 
 
