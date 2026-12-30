@@ -8,28 +8,28 @@ TEXT = {
     'en': dict(
         x='metres from the bridge (map)', y='height (m)', bridge='bridge', chapel='chapel', plate='the plate: 1,000', unknown='nobody knows',
         low='too low', high='not too low', kept='piece that is kept', if994='if the height at c were 994', stretch='stretch around c: all between 989 and 999',
-        piece='piece after eight halvings', end='its right end', jump='a jump', closed='a missing piece', fractions='only fractions', closed2='closed', no2='2 is left out',
+        piece='piece after eight halvings', end='right end, too low: forbidden', jump='a jump', closed='a missing piece', fractions='only fractions', closed2='fence', no2='2 is left out',
         thousand='1,000', ends='both ends too low', hump='hump 1,026', hollow='hollow 974', root='root, about 1.325', ox='x', oy='p(x)',
         road=[('Two ends', 'too low, too high'), ('Halve', 'keep the changing half'), ('One place c', 'in all the pieces'),
               ('No jump', 'so c is not too low'), ('h(c) = 1,000', 'nothing else is left'), ('Still open', 'how many? which one?')],
         titles=['Two axes with only two points, the bridge at 800 metres and the chapel at 1,300, and a dashed line at 1,000',
                 'Six bars, each half as long as the one above, close in on one place',
                 'A line at height 1,000, and below it a band around 994. The path near c lies in the band, and the short piece lies inside the stretch',
-                'Three small graphs: a jump over the dashed line, a missing piece at the dashed line, and the curve of x squared with a small hole at height 2',
+                'Three small graphs: a jump over the dashed line, a missing piece at the dashed line, and the curve of x squared as a row of single points with a hole at height 2',
                 'The path with a hump and a hollow. It meets the line at 1,000 three times',
                 'The curve of x cubed minus x minus 1 between 1 and 2 crosses the axis at about 1.325',
                 'Six boxes: two ends, halve, one place, no jump, the height is 1,000, what is still open']),
     'vi': dict(
         x='khoảng cách từ cây cầu (m)', y='độ cao (m)', bridge='cây cầu', chapel='nhà nguyện', plate='tấm biển: 1000', unknown='chưa ai biết',
         low='chưa tới', high='đã tới hoặc vượt', kept='đoạn đang giữ', if994='nếu độ cao tại c là 994', stretch='quãng quanh c: độ cao từ 989 đến 999',
-        piece='đoạn sau tám lần chia', end='đầu phải của đoạn', jump='nhảy bậc', closed='thiếu một khúc', fractions='chỉ có phân số', closed2='bị rào', no2='bỏ sót 2',
-        thousand='1000', ends='hai đầu đều chưa tới 1000', hump='gò 1026', hollow='trũng 974', root='nghiệm, khoảng 1,325', ox='x', oy='p(x)',
+        piece='đoạn sau tám lần chia', end='đầu phải chưa tới: trái quy tắc', jump='nhảy bậc', closed='thiếu một khúc', fractions='chỉ có phân số', closed2='bị rào', no2='bỏ sót 2',
+        thousand='1000', ends='hai đầu đều chưa tới 1000', hump='gò 1026', hollow='chỗ trũng 974', root='nghiệm, khoảng 1,325', ox='x', oy='p(x)',
         road=[('Hai đầu', 'chưa tới, đã vượt'), ('Chia đôi', 'giữ nửa có đổi thay'), ('Một điểm c', 'nằm trong mọi đoạn'),
-              ('Không nhảy bậc', 'nên c không còn thấp'), ('h(c) = 1000', 'chẳng còn số nào khác'), ('Còn để ngỏ', 'mấy chỗ? chỗ nào?')],
+              ('Không nhảy bậc', 'nên c không thấp hơn'), ('h(c) = 1000', 'chẳng còn số nào khác'), ('Còn để ngỏ', 'mấy chỗ? chỗ nào?')],
         titles=['Hai trục chỉ có hai điểm, cây cầu ở 800 mét và nhà nguyện ở 1300 mét, cùng một đường nét đứt ở 1000',
                 'Sáu thanh, thanh dưới dài bằng nửa thanh trên, khép lại quanh một chỗ',
                 'Đường ngang ở độ cao 1000, bên dưới là một dải quanh 994. Con đường gần c nằm trong dải, đoạn ngắn nằm gọn trong quãng',
-                'Ba đồ thị nhỏ: một chỗ nhảy qua đường nét đứt, một khúc thiếu ở đường nét đứt, và đường cong x bình phương có một lỗ nhỏ ở độ cao 2',
+                'Ba đồ thị nhỏ: một chỗ nhảy qua đường nét đứt, một khúc thiếu ở đường nét đứt, và đường cong x bình phương chỉ gồm những điểm rời, có một lỗ hổng ở độ cao 2',
                 'Con đường có một cái gò và một chỗ trũng, gặp đường 1000 ba lần',
                 'Đường cong x mũ ba trừ x trừ 1 giữa 1 và 2 cắt trục ngang ở khoảng 1,325',
                 'Sáu ô: hai đầu, chia đôi, một điểm, không nhảy bậc, độ cao bằng 1000, điều còn để ngỏ']),
@@ -111,10 +111,10 @@ def too_low(t, num):
     s.size(at(-20, 0)[0], 316, at(20, 0)[0], 316, t['stretch'])
     a, b = -5.2, 7.3
     s.line(at(a, 0)[0], 282, at(b, 0)[0], 282, BLUE, 7)
-    s.line(at(b, 0)[0], 274, at(b, 0)[0], 290, ORANGE, 5)
+    s.line(at(b, 0)[0], 274, at(b, 0)[0], 290, INK, 5)
     s.text(at(b, 0)[0] + 12, 288, t['end'], at='start', size=15)
     s.text(at(a, 0)[0] - 10, 288, t['piece'], at='end', size=15)
-    s.text(640, 34, t['y'], at='end', size=15)
+    s.text(at(-20, 0)[0] - 12, at(0, 999)[1] - 22, t['y'], at='end', size=15)
     s.line(at(b, 0)[0], 274, at(b, 0)[0], at(b, 994 + .16 * b)[1], GREY, 1.5, '3 4')
     return s
 
@@ -143,9 +143,10 @@ def three_ways(t, num):
         else:
             def at(x, x0=x0):
                 return x0 + 24 + (x - 1) * 160, 168 - (x * x - 1) * 44
-            pts = [at(1 + j / 60) for j in range(61)]
-            s.curve([q for q in pts if q[0] < at(sqrt(2))[0] - 4], BLUE, 3)
-            s.curve([q for q in pts if q[0] > at(sqrt(2))[0] + 4], BLUE, 3)
+            # single points, because only the fractions are allowed
+            for q in (at(1 + j / 26) for j in range(27)):
+                if abs(q[0] - at(sqrt(2))[0]) > 5:
+                    s.dot(*q, BLUE, 2.4)
             s.ring(*at(sqrt(2)), 5, colour=INK, width=2, dash='')
             s.text(at(sqrt(2))[0] + 12, at(sqrt(2))[1] + 22, t['no2'], at='start', size=15)
     s.text(12, 242, t['x'].split(' (')[0], at='start', size=15)

@@ -23,7 +23,7 @@ Let $x$ be the distance from the bridge in metres, measured on the map, and let 
 
 Oliver was given the height glass. This is a barometer that has been taught to say metres: the higher you stand, the less air presses on it. He would have liked to look at it at every step. But Imsoll sent him to the middle of the path, to $x=1600$, and there the glass said 993. That is too low.
 
-One reading, and half of the work was gone. The first half of the path runs from too low to too low, so nobody can say what it does. The second half runs from too low to too high, so it is as promising as the whole path was. Oliver kept the second half, walked to *its* middle, and looked at the glass again.
+One reading, and only half of the path was left to look at. The first half runs from too low to too low, so nobody can say what it does. The second half runs from too low to too high, so it is as promising as the whole path was. Oliver kept the second half, walked to *its* middle, and looked at the glass again.
 
 | Piece that is kept | Its middle | Height there | So we keep |
 |---|---:|---:|---|
@@ -44,37 +44,35 @@ Three more readings, at 2125, 2112.5 and 2118.75, gave 1,001, 998.5 and 999.75. 
 
 ## Why the place cannot hide
 
-Builders are finished at this point. Alice was not. If the hut covers the right place, then there must *be* a right place. A thousand halvings would give a thousand short pieces, and none of them says that somewhere in it the height is exactly 1,000. A long table is a good reason to hope, and it is not a proof.
+Alice was not finished. The hut covers the right place only if there *is* a right place. A thousand halvings would give a thousand short pieces, and none of them says that somewhere in it the height is exactly 1,000.
 
-So let us go on halving, not with our feet but in our thoughts, and never stop. Each piece lies inside the one before it, and their lengths go down to 0. In tale 1.6 we met such pieces, and there is exactly one place that lies in all of them. Call it $c$. How high is the path at $c$?
+So let us go on halving, not with our feet but in our thoughts, and never stop. Each piece lies inside the one before it, and their lengths go down to 0. Is there a place that lies in all of them? The left ends only move to the right, the right ends only move to the left, and no left end ever passes a right end. The line has no hole, so between all the left ends and all the right ends there is a point. And there are not two such points, because in the end the pieces are shorter than the distance between the two. This is tale 1.6 once more. Call the point $c$. How high is the path at $c$?
 
 Suppose somebody says: "994 metres." That is 6 metres too low. Now we use that the path has no jump, and we remember what this means from Chapter 5. It is a bet. You name an error, as small as you like, and I must answer with a stretch of path around $c$ on which the height differs from $h(c)$ by less than your error. If I can always answer, the function is **continuous** at $c$.
 
 Alice named an error of 5 metres. Since the path is continuous, there is such a stretch, say 20 metres to each side of $c$. On all of it the height is between 989 and 999. So on all of it the path is too low.
 
-![Figure 3. If the height at $c$ were 994, a whole stretch around $c$ would be too low. But a short enough piece lies inside the stretch, and its right end may not be too low.](figs/03-en.svg)
+![Figure 3. If the height at $c$ were 994, a whole stretch around $c$ would be too low. Then the right end of a short piece is too low as well, and the rule forbids that.](figs/03-en.svg)
 
 But our pieces close in on $c$. After eight halvings the piece is 12.5 metres long, and $c$ lies in it, so the whole piece lies inside the stretch. Then its right end is too low. And that is impossible, because by our rule no right end is ever too low.
 
-If the stretch is shorter than 20 metres, we need a few more halvings, and there is no shortage of them. If somebody says 999.9 instead of 994, Alice names an error of 0.05 instead of 5. And if somebody says that $c$ is too high, the same thing happens on the other side: then the left end would be too high as well, and no left end ever is. The height at $c$ cannot be below 1,000, and it cannot be above 1,000. Only one number is left.
-
-Here the place was at $x=2120$. No halving ever lands on it, because 2120 is not reached by cutting 3,200 into halves, quarters, eighths and so on. The pieces only close in on it from both sides. That was enough to prove that it is there.
+If the stretch is shorter than 20 metres, we halve a few more times. If somebody says 999.9 instead of 994, Alice names an error of 0.05 instead of 5. And if somebody says that $c$ is too high, the same thing happens on the other side: then the left end would be too high as well, and no left end ever is. The height at $c$ cannot be below 1,000, and it cannot be above 1,000. Only one number is left.
 
 Nothing in this reason has to do with a mountain. It works for each function without a jump on a piece with two ends, and for each value between the two end values. This is the **intermediate value theorem**. "Intermediate" means between, and the promise is that no value between is left out.
 
 ## Three paths that do leave it out
 
-The reason used three things, and if you take away one of them, the promise is empty.
+The reason used three things. Without any one of them it fails.
 
 | We used | Without it | What goes wrong |
 |---|---|---|
 | The height has no jump | At one place the path steps from 996 to 1,010 | Around $c$ there is no stretch where all heights are close to $h(c)$ |
-| The path is in one piece | A piece of it is closed | $c$ can lie in the closed piece |
+| The path is in one piece | A piece of it is fenced off | $c$ can lie behind the fence |
 | Each point of the line is there | Somebody allows only fractions as distances | The pieces close in on a point that is not there |
 
 ![Figure 4. Three ways to miss a height: a jump, a missing piece, and a line that has only fractions.](figs/04-en.svg)
 
-The third one looks far-fetched, but it is the oldest of them. Take the function $x^2$ from $x=1$ to $x=2$. It goes from 1 to 4, so 2 lies between. If only fractions were allowed, the curve would pass from below 2 to above 2 and would never be equal to 2, because no fraction has the square 2. This is why Chapter 1 took so much trouble to fill the holes in the line. The path of a walker is safe because the holes are filled.
+The third one looks far-fetched, but it is the oldest of them. Take the function $x^2$ from $x=1$ to $x=2$. It goes from 1 to 4, so 2 lies between. If only fractions were allowed, the curve would pass from below 2 to above 2 and would never be equal to 2, because no fraction has the square 2. This is why Chapter 1 took so much trouble to fill the holes in the line.
 
 ## Two better places
 
@@ -88,58 +86,42 @@ On the first evening the hut stood, all forty-three pieces of it, with its plate
 | It said the hut was standing at
 |     One thousand, and no more.
 |
-| They cut the path to half and half,
-|     They worked till it was late,
-| And built it, board by numbered board,
-|     To satisfy a plate.
-|
 | Then down went Oliver to look
 |     For water, found a spring,
 | And read "One thousand" on the glass,
 |     And did not say a thing.
 |
 | And lower down he found a third,
-|     With sun and berries too.
-| "One place at least," the rule had said.
-|     It had not mentioned two.
+|     With berries in the sun.
+| The rule had promised one at least.
+|     It had not said "just one".
 :::
 
-The path is not a ladder. It climbs over a hump of 1,026 metres, goes down into a hollow of 974 metres, and climbs again. So it is at 1,000 metres three times: at about 1056, at 1550 and at 2120 metres from the bridge.
+The path climbs over a hump of 1,026 metres, goes down into a hollow of 974 metres, and climbs again. So it is at 1,000 metres three times: at about 1056, at 1550 and at 2120 metres from the bridge.
 
-![Figure 5. The whole path. It meets the height of the plate three times, and the halving found only one of the places. Up to the grey line both ends are too low.](figs/05-en.svg)
+![Figure 5. The whole path. It meets the height of the plate three times, and the halving found only one of the places. Of the part left of the grey line, both ends are too low.](figs/05-en.svg)
 
-This is worth a careful look, because it shows what the theorem does not say. It says that there is *at least one* place. It does not say how many there are, and it does not say which one you will find.
-
-And look at the first 1,800 metres of the path, up to the grey line. They begin at 800 and end at 974. Both ends are too low, so the theorem is silent, and Oliver was right not to trust the first half that he threw away in the morning. "Silent" is not the same as "no". In those 1,800 metres the path is at 1,000 twice.
+The theorem says that there is *at least one* place. It does not say how many there are, and it does not say which one you will find. And look at the first 1,800 metres, up to the grey line. They begin at 800 and end at 974. Both ends are too low, so the theorem says nothing about them. That does not mean "no": in those 1,800 metres the path is at 1,000 twice.
 
 ## An equation climbs the same path
 
-What does somebody want with this who has no hut to build? Here is an equation that no trick from school will open:
+Here is an equation that no trick from school will open:
 
 $$x^3-x-1=0$$
 
-Call the left side $p(x)$. Then $p(1)=-1$ is too low, $p(2)=5$ is too high, and a polynomial, which is only made of multiplying and adding, has no jumps. So somewhere between 1 and 2 it is exactly 0. We know this before we have found anything. And halving finds it as closely as we want:
+Call the left side $p(x)$. Then $p(1)=-1$ is too low, $p(2)=5$ is too high, and a polynomial, which is only made of multiplying and adding, has no jumps. So somewhere between 1 and 2 it is exactly 0. We know this before we have found anything.
 
-| Piece that is kept | Its middle | $p$ there, about |
-|---|---:|---:|
-| 1 to 2 | 1.5 | 0.875 |
-| 1 to 1.5 | 1.25 | −0.297 |
-| 1.25 to 1.5 | 1.375 | 0.225 |
-| 1.25 to 1.375 | 1.3125 | −0.052 |
-| 1.3125 to 1.375 | 1.34375 | 0.083 |
-| 1.3125 to 1.34375 | 1.328125 | 0.015 |
-
-After six steps the answer is between 1.3125 and 1.328125. It is about 1.3247. A number at which a function is 0 is called a **root**, or a zero, of the function.
+And halving finds it as closely as we want. At 1.5 the value is 0.875, so we keep the piece from 1 to 1.5. At 1.25 it is about −0.297, so we keep the piece from 1.25 to 1.5. After six steps the answer is between 1.3125 and 1.328125. It is about 1.3247. A number at which a function is 0 is called a **root**, or a zero, of the function.
 
 ![Figure 6. The curve of $x^3-x-1$ goes from below 0 to above 0. It has no jump, so it meets the axis between 1 and 2.](figs/06-en.svg)
 
-Twenty halvings make a piece of length 1 shorter than a millionth, because $2^{20}$ is more than a million. Many computer programs work in this way, or start in this way. They have only one weakness, and Oliver knew it from the height glass. Near the goal the reading is almost 1,000, and then a small error of the instrument decides whether it says "too low" or "too high". When the readings are smaller than the errors, more halving is only more walking.
+Twenty halvings make a piece of length 1 shorter than a millionth, because $2^{20}$ is more than a million. Many computer programs work in this way. They have one weakness, and Oliver knew it from the height glass. Near the goal the height is almost 1,000. When it differs from 1,000 by less than the glass can be wrong, the glass can no longer say which half to keep.
 
 ## The road so far
 
 ![Figure 7. From two readings to a certain place. The last box is what the theorem leaves open.](figs/07-en.svg)
 
-In the evening Imsoll read the instructions once more, to see whether they said anything about water. They did not. Alice wrote on the back of the page:
+In the evening Alice wrote on the back of the instructions:
 
 ::: {.verse}
 **Half and Half**
@@ -148,15 +130,15 @@ In the evening Imsoll read the instructions once more, to see whether they said 
 | Look in the middle, and you know
 | Which half has two such ends again.
 | Keep that one, and go on. And then
-| The halves close in upon a place
-| And leave its height no other space.
+| The halves close in upon one spot.
+| Too low? It's not. Too high? It's not.
 | But if the path has made a jump,
-| Or both your ends lie by a hump,
+| Or two low ends enclose a hump,
 | The rule has nothing more to say.
 | So take your boots, and walk the way.
 :::
 
-"Tomorrow I go down again," said Imsoll. He had left the bridge at eight o'clock and had reached the chapel at four. He would leave the chapel at eight o'clock, too, and he walks down faster than he walks up. Would there be a place where he comes past at the same hour on both days? Oliver said no, and he put his breakfast egg on it. That is the next story.
+"On Monday I walk up to the chapel," said Imsoll. "I leave the bridge at eight and am there at four. On Tuesday I come down again, and I leave at eight, too." He walks down faster than he walks up. Would there be a place where he comes past at the same hour on both days? Oliver said no, and he put his breakfast egg on it. That is the next story.
 
 ## The mathematical secret
 
@@ -168,7 +150,7 @@ In the evening Imsoll read the instructions once more, to see whether they said 
 >
 > **Intervals go to intervals.** If $f$ is continuous on an interval $I$, then all its values together are again an interval, or a single point.
 
-How to read the signs: $[a,b]$ is the closed interval, which means all numbers from $a$ to $b$ with both ends. The sign $\in$ says "is in". The Greek letter $\tau$, read "tau", is the error that you allow. An **interval** is a piece of the line without a hole. It can be closed, open, or endless.
+How to read the signs: $[a,b]$ is the closed interval, which means all numbers from $a$ to $b$ with both ends. The sign $\in$ says "is in". The Greek letter $\tau$, read "tau", is the error that you allow. An **interval** is a piece of the line without a hole. It can have both its ends, or miss them, or go on without end.
 
 The last statement is the theorem said once more. If two values are taken, each value between them is taken too, so the set of all values has no hole. If $f(a)$ is larger than $f(b)$, the proof is the same with "too low" and "too high" exchanged. And the proof ends as in the tale. Let $c$ be the point that lies in all pieces. If $f(c)<y$, then $f$ is below $y$ on a whole stretch around $c$, and a short enough piece with its right end lies in that stretch. If $f(c)>y$, the left end does the same. Both are impossible, so $f(c)=y$.
 
@@ -179,7 +161,7 @@ The last statement is the theorem said once more. If two values are taken, each 
 | Intermediate value | From 800 to 1,300 the path has to meet the height on the plate | Know that a place or a root exists before you look for it |
 | Halving | Each kept piece has one end too low and one end not | Find it as closely as you want |
 | Why there is a place | A too low place would bring its whole stretch with it | Trust the promise, not only the table |
-| The three conditions | A step, a closed piece, a line of fractions | Know when there is no promise |
+| The three conditions | A step, a fence, a line of fractions | Know when there is no promise |
 | At least one | The spring and the berries lie at 1,000 too | Do not stop thinking after the first one |
 | Two low ends | A hump between 800 and 974 | "Silent" does not mean "no" |
 
@@ -195,7 +177,7 @@ The last statement is the theorem said once more. If two values are taken, each 
 
 ## History notes
 
-**The priest who proved what everybody knew.** Bernard Bolzano, a priest in Prague, wanted to be better known among scholars. So he decided to publish some papers "which, by their titles, would be more suited to arouse attention". One of them came out in 1817, and its title starts with the words "Pure analytic proof". In it he proves the intermediate value theorem with numbers alone, and does not lean on a picture of a line that crosses another line. He even had to ask first what a number is. The plan with the title did not work. His ideas became well known only after his death in 1848. He would have liked Imsoll, who did not believe in a place that nobody could give a reason for.
+**The priest who proved what everybody knew.** Bernard Bolzano, a priest in Prague, wanted to be better known among scholars. So he decided to publish some papers "which, by their titles, would be more suited to arouse attention". One of them came out in 1817, and its title starts with the words "Pure analytic proof". In it he proves the intermediate value theorem with numbers alone, and does not lean on a picture of a line that crosses another line. The plan with the title did not work. His ideas became well known only after his death in 1848.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Bernard Bolzano", MacTutor History of Mathematics, University of St Andrews.*
 

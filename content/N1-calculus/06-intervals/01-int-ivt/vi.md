@@ -5,9 +5,9 @@ quote: "Cánh cửa đề một nghìn mét thì tôi có rồi. Giờ chỉ cò
 by: "Bác Imsoll dẫn đường, lưng cõng cánh cửa"
 ---
 
-Căn lều được cõng từ thung lũng lên thành bốn mươi ba mảnh, và mảnh duy nhất đã hoàn chỉnh là tấm biển đồng gắn trên cửa. Biển đề: **1000 m**. Chẳng ai hỏi ý kiến quả núi trước. Hội leo núi đã trả tiền đồng, tính theo từng chữ, nên phần còn lại là việc của bác Imsoll dẫn đường: căn lều phải đứng bên con đường mòn, ở độ cao đúng một nghìn mét.
+Căn lều được cõng từ thung lũng lên thành bốn mươi ba mảnh, và mảnh duy nhất đã hoàn chỉnh là tấm biển đồng gắn trên cửa. Biển đề: **1000 m**. Chẳng ai hỏi ý kiến quả núi trước. Hội leo núi đã trả tiền đồng, tính theo từng chữ, nên phần còn lại là việc của bác Imsoll, người dẫn đường: căn lều phải đứng bên con đường mòn, ở độ cao đúng một nghìn mét.
 
-Bác Imsoll là một ông già quàng khăn xám, xong việc này mới làm sang việc khác. Bác đặt cánh cửa xuống. Rồi bác ngồi lên cánh cửa. Rồi bác mới kể cho Alice và Oliver nghe những gì người ta biết về con đường. Đường bắt đầu ở một cây cầu, độ cao 800 mét. Đường kết thúc ở một nhà nguyện, độ cao 1300 mét. Trên bản đồ, đường dài 3200 mét, và chưa ai từng ghi lại các độ cao ở giữa.
+Bác Imsoll là một ông già quàng khăn xám, xong việc này mới sang việc khác. Bác đặt cánh cửa xuống. Rồi bác ngồi lên cánh cửa. Rồi bác mới kể cho Alice và Oliver nghe những gì người ta biết về con đường. Đường bắt đầu ở một cây cầu, độ cao 800 mét. Đường kết thúc ở một nhà nguyện, độ cao 1300 mét. Trên bản đồ, đường dài 3200 mét, và chưa ai từng ghi lại các độ cao ở giữa.
 
 "800 thì thấp quá, 1300 thì cao quá," Oliver nói. "Vậy là 1000 phải nằm đâu đó dọc đường."
 
@@ -21,9 +21,9 @@ Gọi $x$ là khoảng cách từ cây cầu, tính bằng mét trên bản đ�
 
 ![Hình 1. Tất cả những gì biết được vào buổi sáng: hai độ cao. Đường nét đứt là độ cao ghi trên tấm biển. Con đường có buộc phải gặp đường nét đứt không?](figs/01-vi.svg)
 
-Oliver được giao chiếc cao kế. Đó là một chiếc khí áp kế đã được dạy cho nói bằng mét: càng lên cao, không khí đè xuống càng nhẹ. Cậu muốn cứ mỗi bước lại ngó cao kế một lần. Nhưng bác Imsoll bảo cậu đi thẳng đến giữa đường, đến $x=1600$. Ở đó cao kế chỉ 993. Chưa tới 1000.
+Oliver được giao chiếc cao kế. Đó là một chiếc khí áp kế người ta đã dạy nói bằng mét: càng lên cao, không khí đè xuống càng nhẹ. Cậu muốn cứ mỗi bước lại ngó cao kế một lần. Nhưng bác Imsoll bảo cậu đi thẳng đến giữa đường, đến $x=1600$. Ở đó cao kế chỉ 993. Chưa tới 1000.
 
-Mới đọc một lần mà đã bớt được nửa công việc. Nửa đầu của con đường đi từ chỗ chưa tới đến một chỗ cũng chưa tới, nên không ai nói được gì về nửa ấy. Nửa sau đi từ chỗ chưa tới đến chỗ đã vượt, nên cũng đáng tin như cả con đường lúc đầu. Oliver giữ lại nửa sau, đi đến giữa nửa ấy và nhìn cao kế lần nữa.
+Mới đọc một lần mà chỉ còn phải xét nửa con đường. Nửa đầu đi từ chỗ chưa tới đến một chỗ cũng chưa tới, nên không ai nói được gì về nửa ấy. Nửa sau đi từ chỗ chưa tới đến chỗ đã vượt, nên cũng đáng hy vọng như cả con đường lúc đầu. Oliver giữ lại nửa sau, đi đến giữa nửa ấy và nhìn cao kế lần nữa.
 
 | Đoạn đang giữ | Điểm giữa | Độ cao ở đó | Giữ tiếp |
 |---|---:|---:|---|
@@ -44,27 +44,25 @@ Cách làm này gọi là **chia đôi**, và chỉ có một quy tắc: giữ l
 
 ## Vì sao chỗ ấy không trốn được
 
-Với thợ dựng lều, đến đây là xong. Với Alice thì chưa. Căn lều che kín chỗ cần tìm, nhưng trước hết chỗ ấy phải có thật đã. Chia đôi một nghìn lần thì được một nghìn đoạn ngắn, mà không đoạn nào nói rằng bên trong có một nơi cao đúng 1000. Một bảng số dài cho ta lý do để hy vọng, chưa phải là một chứng minh.
+Alice thì chưa thấy xong. Căn lều che kín chỗ cần tìm, nhưng chỗ ấy phải có thật cái đã. Chia đôi một nghìn lần thì được một nghìn đoạn ngắn, mà không đoạn nào nói rằng bên trong có một nơi cao đúng 1000.
 
-Vậy ta chia tiếp, không phải bằng chân mà trong ý nghĩ, và không bao giờ dừng. Đoạn sau nằm trong đoạn trước, và độ dài của chúng giảm dần về 0. Ở truyện 1.6 ta đã gặp những đoạn lồng nhau như thế: có đúng một điểm nằm trong tất cả các đoạn. Gọi điểm ấy là $c$. Con đường tại $c$ cao bao nhiêu?
+Vậy ta chia tiếp, không phải bằng chân mà trong ý nghĩ, và không bao giờ dừng. Đoạn sau nằm trong đoạn trước, độ dài giảm dần về 0. Có điểm nào nằm trong tất cả các đoạn không? Đầu trái chỉ dời sang phải, đầu phải chỉ dời sang trái, và không đầu trái nào vượt qua một đầu phải. Trục số không có lỗ hổng, nên giữa mọi đầu trái và mọi đầu phải phải có một điểm. Hai điểm như thế thì không thể có, vì đến lúc nào đó đoạn sẽ ngắn hơn khoảng cách giữa hai điểm. Đây chính là truyện 1.6. Gọi điểm ấy là $c$. Con đường tại $c$ cao bao nhiêu?
 
-Giả sử có người bảo: "994 mét." Tức là còn thấp hơn 6 mét. Bây giờ mới cần đến việc con đường không có chỗ nhảy bậc, và cần nhớ lại điều đó nghĩa là gì ở Chương 5. Đó là một cuộc cá cược. Bạn ra một sai số, nhỏ bao nhiêu tùy bạn, và tôi phải tìm được một quãng đường quanh $c$ mà trên đó độ cao chỉ lệch khỏi $h(c)$ ít hơn sai số ấy. Nếu lần nào tôi cũng tìm được, hàm số **liên tục** tại $c$.
+Giả sử có người bảo: "994 mét." Tức là còn thấp hơn 6 mét. Bây giờ mới cần đến việc con đường không có chỗ nhảy bậc, và cần nhớ lại điều đó nghĩa là gì ở Chương 5. Đó là một cuộc cá cược. Bạn đưa ra một sai số, nhỏ bao nhiêu tùy bạn, và tôi phải tìm được một quãng đường quanh $c$ mà trên đó độ cao chỉ lệch khỏi $h(c)$ ít hơn sai số ấy. Nếu lần nào tôi cũng tìm được, hàm số **liên tục** tại $c$.
 
-Alice ra sai số 5 mét. Con đường liên tục, nên phải có một quãng như thế, chẳng hạn 20 mét về mỗi phía của $c$. Trên cả quãng ấy, độ cao nằm giữa 989 và 999. Nghĩa là cả quãng ấy đều chưa tới 1000.
+Alice đưa ra sai số 5 mét. Con đường liên tục, nên phải có một quãng như thế, chẳng hạn 20 mét về mỗi phía của $c$. Trên cả quãng ấy, độ cao nằm giữa 989 và 999. Nghĩa là cả quãng ấy đều chưa tới 1000.
 
-![Hình 3. Nếu độ cao tại $c$ là 994 thì cả một quãng quanh $c$ đều chưa tới 1000. Nhưng khi chia đủ nhỏ, cả đoạn sẽ nằm gọn trong quãng ấy, mà đầu phải của đoạn thì không được phép chưa tới.](figs/03-vi.svg)
+![Hình 3. Nếu độ cao tại $c$ là 994 thì cả một quãng quanh $c$ đều chưa tới 1000. Khi ấy đầu phải của một đoạn đủ ngắn cũng chưa tới, mà quy tắc không cho phép thế.](figs/03-vi.svg)
 
 Trong khi đó các đoạn của ta cứ khép lại quanh $c$. Sau tám lần chia, đoạn chỉ còn dài 12,5 mét và vẫn chứa $c$, nên cả đoạn nằm gọn trong quãng kia. Thế thì đầu phải của đoạn cũng chưa tới 1000. Mà điều này không thể xảy ra, vì theo quy tắc, không đầu phải nào chưa tới 1000 cả.
 
-Nếu quãng quanh $c$ ngắn hơn 20 mét, ta chia thêm vài lần nữa, và chia thì bao nhiêu lần cũng được. Nếu có người không nói 994 mà nói 999,9, Alice ra sai số 0,05 thay vì 5. Còn nếu có người bảo $c$ cao quá 1000 thì chuyện y như vậy xảy ra ở phía bên kia: đầu trái cũng sẽ vượt 1000, mà không đầu trái nào vượt cả. Độ cao tại $c$ không thể thấp hơn 1000, cũng không thể cao hơn 1000. Chỉ còn lại một con số.
+Nếu quãng quanh $c$ ngắn hơn 20 mét, ta chia thêm vài lần nữa. Nếu có người không nói 994 mà nói 999,9, Alice đưa ra sai số 0,05 thay vì 5. Còn nếu có người bảo $c$ cao quá 1000 thì chuyện y như vậy xảy ra ở phía bên kia: đầu trái cũng sẽ vượt 1000, mà không đầu trái nào vượt cả. Độ cao tại $c$ không thể thấp hơn 1000, cũng không thể cao hơn 1000. Chỉ còn lại một con số.
 
-Trên con đường này, chỗ ấy ở $x=2120$. Không lần chia nào rơi trúng vào đó, vì cắt 3200 thành một nửa, một phần tư, một phần tám và tiếp nữa thì không bao giờ gặp 2120. Các đoạn chỉ khép lại quanh chỗ ấy từ hai phía. Như thế đã đủ để chứng minh rằng chỗ ấy có thật.
-
-Trong lý lẽ này không có gì dính dáng đến núi. Lý lẽ ấy dùng được cho mọi hàm số không có chỗ nhảy bậc trên một đoạn có đủ hai đầu, và cho mọi giá trị nằm giữa hai giá trị ở hai đầu. Đây là **định lý giá trị trung gian**. "Trung gian" nghĩa là ở giữa, và định lý hứa rằng không giá trị nào ở giữa bị bỏ sót.
+Lý lẽ này chẳng dính gì đến núi, mà dùng được cho mọi hàm số không có chỗ nhảy bậc trên một đoạn có đủ hai đầu, và cho mọi giá trị nằm giữa hai giá trị ở hai đầu. Đây là **định lý giá trị trung gian**. "Trung gian" nghĩa là ở giữa, và định lý hứa rằng không giá trị nào ở giữa bị bỏ sót.
 
 ## Ba con đường bỏ sót thật
 
-Lý lẽ trên dùng đến ba điều. Bỏ đi một điều là lời hứa mất hiệu lực.
+Lý lẽ trên dùng đến ba điều. Thiếu một điều là hỏng.
 
 | Ta đã dùng | Nếu thiếu | Hỏng ở đâu |
 |---|---|---|
@@ -74,95 +72,79 @@ Lý lẽ trên dùng đến ba điều. Bỏ đi một điều là lời hứa m
 
 ![Hình 4. Ba cách để bỏ sót một độ cao: nhảy bậc, thiếu một khúc, và trục số chỉ có phân số.](figs/04-vi.svg)
 
-Cách thứ ba nghe xa vời, nhưng lại lâu đời nhất. Lấy hàm số $x^2$ với $x$ từ 1 đến 2. Giá trị đi từ 1 đến 4, nên số 2 nằm ở giữa. Nếu chỉ được dùng phân số, đường cong sẽ đi từ dưới 2 lên trên 2 mà không lúc nào bằng 2, vì không phân số nào có bình phương bằng 2. Đó là lý do Chương 1 đã tốn bao công sức để lấp các lỗ hổng trên trục số. Người đi đường được yên tâm là nhờ những lỗ hổng ấy đã được lấp.
+Cách thứ ba nghe xa vời, nhưng lại lâu đời nhất. Lấy hàm số $x^2$ với $x$ từ 1 đến 2. Giá trị đi từ 1 đến 4, nên số 2 nằm ở giữa. Nếu chỉ được dùng phân số, đường cong sẽ đi từ dưới 2 lên trên 2 mà không lúc nào bằng 2, vì không phân số nào có bình phương bằng 2. Đó là lý do Chương 1 đã tốn bao công sức để lấp các lỗ hổng trên trục số.
 
 ## Hai chỗ còn tốt hơn
 
-Tối đầu tiên, căn lều đã đứng đó, đủ bốn mươi ba mảnh, tấm biển nằm trên cửa. Gió tìm thấy căn lều ngay lập tức. Gần đấy lại chẳng có suối, thế là Oliver bị sai xuống dốc lấy nước. Cậu mang theo cả cao kế, vì đã quen tay.
+Tối đầu tiên, căn lều đã đứng đó, đủ bốn mươi ba mảnh, tấm biển nằm trên cửa. Gió thì mò đến ngay. Gần đấy lại chẳng có suối, thế là Oliver bị sai xuống dốc lấy nước. Cậu mang theo cả cao kế, vì đã quen tay.
 
 ::: {.verse}
 **Tấm biển trên cửa**
 
 | Tiền đồng đã trả đủ,
-| Biển đồng đã gắn xong.
+| Biển đồng đã gắn rồi.
 | "Một nghìn mét", biển bảo,
-| Lều đâu dám cãi không.
-|
-| Chia đôi rồi chia nữa,
-| Đến chín lượt mới ra.
-| Bốn mươi ba mảnh gỗ
-| Ghép thành một mái nhà.
+| Lều nào dám trả lời.
 |
 | Oliver xuống dốc
 | Tìm nước, gặp suối trong.
 | Cao kế: "Một nghìn mét!"
 | Cậu giấu kín trong lòng.
 |
-| Thấp hơn một quãng nữa,
-| Đầy nắng với dâu tươi.
+| Xuôi thêm một quãng nữa,
+| Lại "Một nghìn", dâu tươi.
 | "Có ít nhất một chỗ",
 | Nghe kỹ mới buồn cười.
 :::
 
-Con đường đâu phải một cái thang. Đường leo qua một cái gò cao 1026 mét, xuống một chỗ trũng 974 mét, rồi mới leo tiếp. Vì thế đường ở độ cao 1000 mét tới ba lần: cách cây cầu chừng 1056 mét, rồi 1550 mét, rồi 2120 mét.
+Con đường leo qua một cái gò cao 1026 mét, xuống một chỗ trũng 974 mét, rồi mới leo tiếp. Vì thế đường ở độ cao 1000 mét tới ba lần: cách cây cầu chừng 1056 mét, rồi 1550 mét, rồi 2120 mét.
 
-![Hình 5. Toàn bộ con đường. Đường gặp độ cao trên tấm biển ba lần, còn cách chia đôi chỉ tìm ra một. Tính đến vạch xám thì cả hai đầu đều chưa tới 1000.](figs/05-vi.svg)
+![Hình 5. Toàn bộ con đường. Đường gặp độ cao trên tấm biển ba lần, còn cách chia đôi chỉ tìm ra một. Phần đường bên trái vạch xám có cả hai đầu đều chưa tới 1000.](figs/05-vi.svg)
 
-Chỗ này đáng nhìn kỹ, vì đây là những điều định lý không nói. Định lý nói rằng có *ít nhất một* chỗ. Định lý không nói có bao nhiêu chỗ, cũng không nói bạn sẽ gặp chỗ nào.
-
-Hãy nhìn thêm 1800 mét đầu, tính đến vạch xám. Quãng ấy bắt đầu ở 800 và kết thúc ở 974. Cả hai đầu đều chưa tới, nên định lý im lặng, và buổi sáng Oliver không trông cậy vào nửa đường đã bỏ đi là phải. Nhưng im lặng không có nghĩa là "không có". Trong 1800 mét ấy, con đường ở độ cao 1000 hai lần.
+Định lý nói rằng có *ít nhất một* chỗ. Định lý không nói có bao nhiêu chỗ, cũng không nói bạn sẽ gặp chỗ nào. Hãy nhìn thêm 1800 mét đầu, tính đến vạch xám. Quãng ấy bắt đầu ở 800 và kết thúc ở 974. Cả hai đầu đều chưa tới, nên định lý không nói gì. Nhưng thế không có nghĩa là "không có": trong 1800 mét ấy, con đường ở độ cao 1000 hai lần.
 
 ## Một phương trình cũng leo con đường này
 
-Người không có lều để dựng thì cần định lý này làm gì? Đây là một phương trình mà các mẹo học ở trường đều chịu thua:
+Đây là một phương trình mà các mẹo học ở trường đều chịu thua:
 
 $$x^3-x-1=0$$
 
-Gọi vế trái là $p(x)$. Ta có $p(1)=-1$, còn thấp hơn 0, và $p(2)=5$, đã vượt 0. Một đa thức chỉ gồm phép nhân và phép cộng nên không có chỗ nhảy bậc. Vậy ở đâu đó giữa 1 và 2, đa thức bằng đúng 0. Ta biết điều này khi còn chưa tìm được gì. Và chia đôi sẽ đưa ta đến gần chỗ ấy bao nhiêu tùy ý:
+Gọi vế trái là $p(x)$. Ta có $p(1)=-1$, còn thấp hơn 0, và $p(2)=5$, đã vượt 0. Một đa thức chỉ gồm phép nhân và phép cộng nên không có chỗ nhảy bậc. Vậy ở đâu đó giữa 1 và 2, đa thức bằng đúng 0. Ta biết điều này khi còn chưa tìm được gì.
 
-| Đoạn đang giữ | Điểm giữa | Giá trị $p$ ở đó, khoảng |
-|---|---:|---:|
-| 1 đến 2 | 1,5 | 0,875 |
-| 1 đến 1,5 | 1,25 | −0,297 |
-| 1,25 đến 1,5 | 1,375 | 0,225 |
-| 1,25 đến 1,375 | 1,3125 | −0,052 |
-| 1,3125 đến 1,375 | 1,34375 | 0,083 |
-| 1,3125 đến 1,34375 | 1,328125 | 0,015 |
-
-Sau sáu bước, đáp số nằm giữa 1,3125 và 1,328125. Đáp số ấy vào khoảng 1,3247. Số làm cho hàm số bằng 0 gọi là **nghiệm** của hàm số.
+Và chia đôi sẽ đưa ta đến gần chỗ ấy bao nhiêu tùy ý. Tại 1,5 giá trị là 0,875, nên ta giữ đoạn từ 1 đến 1,5. Tại 1,25 giá trị vào khoảng −0,297, nên ta giữ đoạn từ 1,25 đến 1,5. Sau sáu bước, đáp số nằm giữa 1,3125 và 1,328125. Đáp số ấy vào khoảng 1,3247. Số $x$ làm cho $p(x)=0$ gọi là **nghiệm** của phương trình $p(x)=0$.
 
 ![Hình 6. Đường cong $x^3-x-1$ đi từ dưới 0 lên trên 0. Đường cong không nhảy bậc, nên phải cắt trục ngang ở đâu đó giữa 1 và 2.](figs/06-vi.svg)
 
-Chia đôi hai mươi lần thì một đoạn dài 1 còn ngắn hơn một phần triệu, vì $2^{20}$ lớn hơn một triệu. Nhiều chương trình máy tính làm việc theo cách này, hoặc khởi đầu theo cách này. Cách này chỉ có một điểm yếu, và Oliver đã biết điểm yếu ấy từ chiếc cao kế. Khi đã gần đích, số chỉ gần bằng 1000, và một sai số nhỏ của dụng cụ có thể biến "chưa tới" thành "đã vượt". Một khi độ chênh còn nhỏ hơn sai số, chia đôi thêm chỉ là đi bộ thêm.
+Chia đôi hai mươi lần thì một đoạn dài 1 còn ngắn hơn một phần triệu, vì $2^{20}$ lớn hơn một triệu. Nhiều chương trình máy tính làm việc theo cách này. Cách này có một điểm yếu, và Oliver đã biết điểm yếu ấy từ chiếc cao kế. Khi đã gần đích, độ cao gần như bằng 1000. Đến lúc độ cao lệch khỏi 1000 ít hơn mức cao kế có thể sai, cao kế không còn cho biết phải giữ nửa nào nữa.
 
 ## Con đường đã đi
 
 ![Hình 7. Từ hai lần đọc đến một chỗ chắc chắn có thật. Ô cuối là những điều định lý để ngỏ.](figs/07-vi.svg)
 
-Buổi tối, bác Imsoll đọc lại tờ chỉ dẫn, xem có dòng nào nhắc đến nước không. Không có. Alice viết vào mặt sau tờ giấy:
+Buổi tối, Alice viết vào mặt sau tờ chỉ dẫn:
 
 ::: {.verse}
 **Chia đôi**
 
-| Đầu này chưa tới nghìn cao,
-| Đầu kia đã vượt, bước vào giữa ngay.
-| Nửa nào còn chỗ đổi thay,
-| Giữ nguyên nửa ấy, nửa này bỏ qua.
-| Chia hoài, chỗ ấy hiện ra,
-| Độ cao chẳng lệch, đúng là một nghìn.
-| Gặp đường đứt khúc thì xin
-| Đi xem tận chỗ, chớ tin lời đồn.
-| Hai đầu cùng thấp, đừng buồn:
-| Biết đâu ở giữa có cồn đất cao.
+| Đầu này còn thấp, đầu kia
+| Đã cao quá mức, ta chia đôi liền.
+| Nửa nào một dưới một trên
+| Thì ta giữ lấy, bước lên nửa này.
+| Chia hoài còn lại chỗ đây:
+| Không cao, không thấp, đúng ngay một nghìn.
+| Đường mà nhảy bậc thì xin
+| Xỏ giày đi ngó, đừng tin luật này.
+| Hai đầu cùng thấp, ai hay
+| Giữa đường có mọc gò này gò kia.
 :::
 
-"Mai bác lại xuống núi," bác Imsoll nói. Hôm nay bác rời cây cầu lúc tám giờ và đến nhà nguyện lúc bốn giờ chiều. Mai bác cũng rời nhà nguyện lúc tám giờ, mà bác xuống dốc thì nhanh hơn lên dốc. Liệu có một chỗ nào mà cả hai ngày bác đều đi qua vào cùng một giờ không? Oliver bảo không, và đem quả trứng bữa sáng của mình ra cược. Đó là câu chuyện tiếp theo.
+"Thứ hai bác lên nhà nguyện," bác Imsoll nói. "Tám giờ rời cây cầu, bốn giờ chiều thì tới. Thứ ba bác xuống, cũng đi từ tám giờ." Mà bác xuống dốc thì nhanh hơn lên dốc. Liệu có một chỗ nào mà cả hai ngày bác đều đi qua vào cùng một giờ không? Oliver bảo không, và đem quả trứng bữa sáng của mình ra cược. Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 
 > **Định lý giá trị trung gian.** Cho $f$ liên tục trên đoạn $[a,b]$ và $y$ là một số nằm giữa $f(a)$ và $f(b)$. Khi đó tồn tại $c\in[a,b]$ sao cho $f(c)=y$.
 >
-> **Trường hợp riêng.** Nếu $f$ liên tục trên $[a,b]$ và $f(a)<0<f(b)$, hoặc $f(a)>0>f(b)$, thì $f$ có nghiệm trong $[a,b]$.
+> **Trường hợp riêng.** Nếu $f$ liên tục trên $[a,b]$ và $f(a)<0<f(b)$, hoặc $f(a)>0>f(b)$, thì phương trình $f(x)=0$ có nghiệm trong $[a,b]$.
 >
 > **Phương pháp chia đôi.** Sau $n$ lần chia, đoạn còn lại dài $\dfrac{b-a}{2^n}$. Độ dài ấy không quá $\tau$ ngay khi $2^n\ge\dfrac{b-a}{\tau}$.
 >
@@ -186,7 +168,7 @@ Câu cuối chính là định lý nói lại bằng lời khác. Hàm số đã
 ## Thử nghĩ xem
 
 1. Mùa xuân bạn thấp hơn bạn mình, đến mùa thu bạn đã cao hơn. Có hôm nào hai người cao đúng bằng nhau không? Bạn đã dùng điều gì?
-2. Hàm số $x^5-3x+1$ nhận các giá trị $-25$, $3$, $1$, $-1$, $27$ tại $x=-2,-1,0,1,2$. Bạn chắc chắn được bao nhiêu nghiệm?
+2. Hàm số $x^5-3x+1$ nhận các giá trị $-25$, $3$, $1$, $-1$, $27$ tại $x=-2,-1,0,1,2$. Phương trình $x^5-3x+1=0$ chắc chắn có ít nhất mấy nghiệm?
 3. Cao kế có thể sai nửa mét. Oliver đọc được 999,75 và bảo "chưa tới". Có thể sai ở đâu, và vì sao với căn lều thì không hề gì?
 
 ::: {.answers}
@@ -195,7 +177,7 @@ Câu cuối chính là định lý nói lại bằng lời khác. Hàm số đã
 
 ## Ghi chú lịch sử
 
-**Vị linh mục chứng minh điều ai cũng biết.** Bernard Bolzano, một linh mục ở Praha, muốn được giới học giả biết đến nhiều hơn. Ông bèn quyết định in vài bài viết có nhan đề dễ gây chú ý. Một bài ra năm 1817, nhan đề mở đầu bằng mấy chữ "Chứng minh thuần túy giải tích". Trong đó ông chứng minh định lý giá trị trung gian chỉ bằng các con số, không dựa vào hình vẽ một đường cắt một đường khác. Ông còn phải hỏi trước đã: một con số là gì? Kế hoạch đặt nhan đề không thành công. Mãi sau khi ông mất vào năm 1848, các ý tưởng của ông mới được nhiều người biết. Hẳn ông sẽ mến bác Imsoll, người không chịu tin có một chỗ khi chưa ai nêu được lý do.
+**Vị linh mục chứng minh điều ai cũng biết.** Bernard Bolzano, một linh mục ở Praha, muốn được giới học giả biết đến nhiều hơn. Ông bèn quyết định in vài bài viết có nhan đề dễ gây chú ý. Một bài ra năm 1817, nhan đề mở đầu bằng mấy chữ "Chứng minh thuần túy giải tích". Trong đó ông chứng minh định lý giá trị trung gian chỉ bằng các con số, không dựa vào hình vẽ một đường cắt một đường khác. Kế hoạch đặt nhan đề không thành công. Mãi sau khi ông mất vào năm 1848, các ý tưởng của ông mới được nhiều người biết.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Bernard Bolzano", MacTutor History of Mathematics, Đại học St Andrews.*
 
