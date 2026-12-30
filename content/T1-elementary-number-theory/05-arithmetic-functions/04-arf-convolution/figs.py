@@ -1,4 +1,4 @@
-"""The eight pictures of T1 5.4: the book room, the folded strip, page 12, the dice, nine cards in heaps, page 6 with epsilon, the undoing book, the road."""
+"""The seven pictures of T1 5.4: the book room, the folded strip, page 12, nine cards in heaps, page 6 with epsilon, the undoing book, the road."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import BOOKMARK, STRIP, TRIPLES, divisors, eps, ident, one, sigma
@@ -10,16 +10,16 @@ TEXT = {
     'en': dict(
         twelve='each pair makes 12', nine='each pair makes 9', self='the 3 is its own partner', fold='fold',
         first='page d of', second='page 12/d of', times='product', second6='page 6/d of', first6='page d of',
-        seven='each pair makes 7', dice='two dice, sum 7', ab='same a · b', bc='same b · c', nine_cards='9 cards', row='page n', must='must be',
-        road=[('The folded strip', 'd and n/d are partners'), ('Multiply, then add', 'f ∗ g'), ('Books of books', 'τ, σ and id'), ('Order, brackets', 'both are free'), ('ε and the way back', 'if f(1) is not 0'), ('Prime powers', 'they are enough')],
-        titles=['Shelves of books, and the registrar with a large key on a cushion', 'The strip of 12 and the strip of 9, folded in the middle', 'Page 12 of the mixture of id and 1', 'The strip 1 to 6 folded, and the six throws of two dice with the sum 7',
+        ab='same a · b', bc='same b · c', nine_cards='9 cards', row='page n', must='must be',
+        road=[('The folded strip', 'd and n/d are partners'), ('Multiply, then add', 'f ∗ g'), ('Books of books', 'τ, σ and id'), ('Order, brackets', 'both are free'), ('ε and the way back', 'if f(1) is not 0'), ('Prime powers', 'are enough to compare')],
+        titles=['Shelves of books, and the registrar with a large key on a cushion', 'The strip of 12 and the strip of 9, folded in the middle', 'Page 12 of the mixture of id and 1',
                 'The nine triples with product 6, in two kinds of heaps', 'Page 6 of the mixture of sigma and epsilon', 'The rows 1 to 6 of the undoing book', 'The steps of the tale']),
     'vi': dict(
         twelve='mỗi cặp có tích 12', nine='mỗi cặp có tích 9', self='3 cặp với chính mình', fold='nếp gập',
         first='trang d của', second='trang 12/d của', times='tích', second6='trang 6/d của', first6='trang d của',
-        seven='mỗi cặp có tổng 7', dice='hai xúc xắc, tổng 7', ab='cùng a · b', bc='cùng b · c', nine_cards='9 thẻ', row='trang n', must='phải bằng',
-        road=[('Băng giấy gập đôi', 'd bắt cặp với n/d'), ('Nhân rồi cộng', 'f ∗ g'), ('Sổ làm từ sổ', 'τ, σ và id'), ('Đổi chỗ, đặt ngoặc', 'thế nào cũng được'), ('ε và đường về', 'nếu f(1) khác 0'), ('Lũy thừa nguyên tố', 'chỉ cần thử ở đó')],
-        titles=['Những giá sách, và bà trưởng phòng bưng chiếc chìa khóa lớn trên gối', 'Băng giấy của 12 và băng giấy của 9, gập đôi ở giữa', 'Trang 12 khi trộn id với 1', 'Băng giấy từ 1 đến 6 gập đôi, và sáu cách gieo hai con xúc xắc được tổng 7',
+        ab='cùng a · b', bc='cùng b · c', nine_cards='9 thẻ', row='trang n', must='phải bằng',
+        road=[('Băng giấy gập đôi', 'd bắt cặp với n/d'), ('Nhân rồi cộng', 'f ∗ g'), ('Sổ làm từ sổ', 'τ, σ và id'), ('Đổi chỗ, đặt ngoặc', 'thế nào cũng được'), ('ε và quyển sổ gỡ', 'nếu f(1) khác 0'), ('Hai quyển nhân tính', 'chỉ xem trang 2, 3, 4, 5, 7, ...')],
+        titles=['Những giá sách, và bà trưởng phòng bưng chiếc chìa khóa lớn trên gối', 'Băng giấy của 12 và băng giấy của 9, gập đôi ở giữa', 'Trang 12 khi trộn id với 1',
                 'Chín bộ ba số có tích bằng 6, xếp chồng theo hai kiểu', 'Trang 6 khi trộn sigma với epsilon', 'Các hàng từ 1 đến 6 của quyển sổ gỡ', 'Các chặng của câu chuyện']),
 }
 
@@ -104,22 +104,6 @@ def page(t, n, f, g, names, first, second, off=False):
     return s
 
 
-def dice(t, num):
-    s = Sheet(700, 270)
-    fold(s, 24, 44, [1, 2, 3, 4, 5, 6], t['seven'], '', t, 50)
-    s.line(372, 20, 372, 250, PALE, 2)
-    s.text(536, 32, t['dice'], bold=True)
-    pips = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, 1), (-1, 1), (1, -1)], 5: [(-1, -1), (1, 1), (-1, 1), (1, -1), (0, 0)], 6: [(-1, -1), (1, 1), (-1, 1), (1, -1), (-1, 0), (1, 0)]}
-    for i in range(6):
-        x, y = 402 + 98 * (i % 3), 66 + 92 * (i // 3)
-        for k, v in enumerate((i + 1, 6 - i)):
-            s.rect(x + 40 * k, y, 36, 36, [BLUE, ORANGE][k], INK, 1.3, r=6, opacity=.3)
-            for dx, dy in pips[v]:
-                s.dot(x + 40 * k + 18 + 10 * dx, y + 18 + 10 * dy, INK, 3.4)
-        s.text(x + 38, y + 58, f'{i + 1} + {6 - i}')
-    return s
-
-
 def heaps(t, num):
     s = Sheet(700, 316)
     for x0, title, key, c in ((14, 'ab', lambda a, b, c: a * b, BLUE), (366, 'bc', lambda a, b, c: b * c, ORANGE)):
@@ -169,7 +153,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    pictures = (shelf, strip, lambda t, num: page(t, 12, ident, one, ('id', '1'), t['first'], t['second']), dice, heaps,
+    pictures = (shelf, strip, lambda t, num: page(t, 12, ident, one, ('id', '1'), t['first'], t['second']), heaps,
                 lambda t, num: page(t, 6, sigma, eps, ('σ', 'ε'), t['first6'], t['second6'], True), undoing, road)
     for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)

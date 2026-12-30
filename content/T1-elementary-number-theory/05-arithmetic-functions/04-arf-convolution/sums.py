@@ -58,7 +58,7 @@ if __name__ == '__main__':
     assert mix(phi, {n: one[n] + mu[n] for n in N}) == {n: ident[n] + mix(phi, mu)[n] for n in N}
     assert len(TRIPLES) == 9 and [sum(a * b == d for a, b, c in TRIPLES) for d in (1, 2, 3, 6)] == [1, 2, 2, 4]
     assert [sum(b * c == e for a, b, c in TRIPLES) for e in (6, 3, 2, 1)] == [4, 2, 2, 1]
-    assert sum(a + b == 7 for a in range(1, 7) for b in range(1, 7)) == 6
+    assert sorted(a * b for a in divisors(4) for b in divisors(3)) == STRIP and sigma[4] * sigma[3] == 7 * 4 == 28
     g = undo(one)
     assert [g[n] for n in range(1, 7)] == BOOKMARK and g == mu and mix(one, g) == eps
     assert mix(mix(sigma, one), g) == sigma and undo({n: 3 for n in N})[1] == Fraction(1, 3) and omega[1] == 0 and log(1) == 0
