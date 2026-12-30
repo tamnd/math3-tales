@@ -1,0 +1,17 @@
+# The maths commands that a tale may use. Each one works in the PDF (tex/tales.sty) and in the web edition and the EPUB (pandoc).
+# tales.py check reports each other command, because one unknown command stops the PDF of the whole book. Test a new one in both before you add it.
+aleph alpha angle approx approxeq arccos arcsin arctan arg asymp bar because begin beta big Big bigcap bigcup bigg Bigg biggl Biggl biggr Biggr bigl
+Bigl bigoplus bigotimes bigr Bigr bigstar binom bmod boldsymbol bot Box boxed breve bullet cap cdot cdotp cdots check checkmark chi circ colon color
+complement cong cos cosh cot csc cup dag ddagger ddot ddots deg delta Delta det dfrac diamond Diamond digamma dim displaystyle div dot dots dotsb
+dotsc dotsm downarrow ell emptyset end enspace epsilon equiv eta exists exp flat forall frac gamma Gamma gcd ge geq gg hat hbar hdots hline hom
+hookrightarrow hspace iff iiint iint Im implies in inf infty int iota kappa ker lambda Lambda land langle lbrace lceil ldots le leadsto left leftarrow
+Leftarrow leftrightarrow Leftrightarrow leq lessgtr lfloor lg lhd lim liminf limits limsup ll ln lnot log longleftrightarrow Longleftrightarrow
+longmapsto longrightarrow Longrightarrow lor ltimes lvert lVert mapsto mathbb mathbf mathbin mathcal mathfrak mathit mathop mathrel mathrm mathscr
+mathsf mathtt max measuredangle mid middle min mod models mp mu nabla natural ne nearrow neg negthinspace neq ngeq ni nleq nmid nolimits not notin
+nparallel nsubseteq nu odot oint omega Omega operatorname oplus otimes overbrace overleftarrow overline overrightarrow overset parallel partial perp
+phantom phi Phi pi Pi pm pmb pmod pod Pr prec preceq prod propto psi Psi qquad quad rangle rbrace rceil Re rfloor rho right rightarrow Rightarrow
+rightsquigarrow rtimes rvert rVert searrow sec setminus sharp sigma Sigma sim simeq sin sinh smallsetminus sphericalangle sqcup sqrt sqsubseteq
+stackrel star subset subseteq subsetneq substack succeq sum sup supset supseteq surd tag tan tanh tau text textbf textit textrm tfrac therefore theta
+Theta thinspace tilde times to top triangle triangleleft trianglelefteq twoheadrightarrow underbrace underline underset unlhd uparrow updownarrow
+upsilon Upsilon varepsilon varnothing varphi varpi varrho varsigma vartheta vdash vdots vec vee vert Vert wedge widehat widetilde wp xi Xi xrightarrow
+zeta
