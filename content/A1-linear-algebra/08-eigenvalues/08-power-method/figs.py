@@ -19,7 +19,7 @@ TEXT = {
                speeds=['1,01 và 0,99', '5 và 4', '3 và 1'], fails=['không có phần mạnh', '1 và −1', 'i và −i'],
                notes=['mũi tên đứng yên', 'nhảy qua nhảy lại', 'đi vòng tròn'], strongest='đường thẳng mạnh nhất',
                road=[('Chọn một mũi tên', 'gieo xúc xắc'), ('Ra thì cho vào lại', 'phần mạnh nhất thắng'), ('Cắt phiếu', 'chỉ cần phương'),
-                     ('Thương Rayleigh', 'một số công bằng'), ('Đã dừng chưa?', 'chưa thì làm tiếp'), ('Thử phiếu khác', 'có ra cùng số không?')],
+                     ('Thương Rayleigh', 'một số công bằng'), ('Đã dừng chưa?', 'chưa thì làm tiếp'), ('Thử phiếu khác', 'kết quả có như cũ?')],
                titles=['Cái thùng có hai khe, một tờ phiếu đi vào và một tờ phiếu đi ra', 'Các mũi tên của những tờ phiếu ngả về đường chéo',
                        'Độ dài hai phần của tờ phiếu từ lượt 0 đến lượt 4', 'Đường vuông góc từ đầu mũi tên Ax xuống đường thẳng của x',
                        'Ba đường cong cho tỷ lệ của phần sai', 'Ba cỗ máy làm phương pháp thất bại', 'Con đường đến trị riêng mạnh nhất']),

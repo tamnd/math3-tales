@@ -15,7 +15,7 @@ How can the largest eigenvalue be found, if nobody may see the machine?
 
 ## What comes out goes in again
 
-An eigenvector, you will remember, is an arrow that the machine only makes longer or shorter, and the eigenvalue $\lambda$ is the number by which its length is multiplied: $A\mathbf v=\lambda\mathbf v$. Usually we have the four numbers of the machine $A$ and solve an equation. Here we have a grunt and some paper.
+An eigenvector, you will remember, is an arrow that the machine only makes longer or shorter, and the eigenvalue $\lambda$ is the number by which its length is multiplied: $A\mathbf v=\lambda\mathbf v$. Here nobody knows the numbers of the machine $A$. We have a grunt and some paper.
 
 Oliver went on pushing. In the third column Alice wrote what you get when the second number is divided by the first.
 
@@ -28,7 +28,7 @@ Oliver went on pushing. In the third column Alice wrote what you get when the se
 | 4 | (41, 40) | 0.976 | 2.929 |
 | 5 | (122, 121) | 0.992 | 2.976 |
 
-The slips themselves grow without any manners. But look at the other two columns. The two numbers on a slip become nearly equal, so the arrow turns towards the direction of $(1,1)$. And each slip is nearly three times as large as the one before.
+The slips themselves grow fast. But look at the other two columns. The two numbers on a slip become nearly equal, so the arrow turns towards the direction of $(1,1)$. And each slip is nearly three times as large as the one before.
 
 ![Figure 2. The first five slips as arrows, all drawn with the same length. They turn towards the dashed line of (1, 1), and each step is smaller than the one before.](figs/02-en.svg)
 
@@ -63,11 +63,11 @@ The machine does not mix the two parts. Each pass multiplies the first one by $3
 
 $$\tfrac12\cdot3^k\begin{pmatrix}1\\1\end{pmatrix}+\tfrac12\cdot1^k\begin{pmatrix}1\\-1\end{pmatrix}$$
 
-Oliver was sorry for the second part and supposed that it had been eaten. It has not. It is as large as on the first slip, which is why the two numbers on every slip still differ by exactly $1$. But the first part has become so large that a difference of $1$ hardly turns the arrow. So the arrow comes as near as you like to the line of $(1,1)$ and never lies on it.
+Oliver supposed that the second part had been eaten. It is as large as on the first slip, which is why the two numbers on every slip still differ by exactly $1$. But the first part has become so large that a difference of $1$ hardly turns the arrow. So the arrow comes as near as you like to the line of $(1,1)$ and never lies on it.
 
 ![Figure 3. The two parts after each pass. The blue part triples. The orange part stays, and only its share gets smaller.](figs/03-en.svg)
 
-In a machine with more numbers there are more parts, and each has its own eigenvalue. The part whose eigenvalue is largest in size leaves all the others behind.
+A machine with more numbers has more parts, one for each eigenvector, if it has enough of them (see tale 8.4). The part whose eigenvalue is largest in size leaves the others behind.
 
 ## Cutting the slip
 
@@ -75,13 +75,13 @@ By pass 40 each number on the slip would have nineteen digits, and the slot is o
 
 ## One fair number
 
-Now for the paint. When $(5,4)$ goes in, $(14,13)$ comes out. The first number has become $2.8$ times as large, the second $3.25$ times. For a perfect eigenvector the two would agree. This arrow is only nearly one, so its two numbers quarrel about $\lambda$, and somebody has to decide.
+Now for the paint. When $(5,4)$ goes in, $(14,13)$ comes out. The first number has become $2.8$ times as large, the second $3.25$ times. For a perfect eigenvector the two would agree. This arrow is only nearly one, so its two numbers disagree about $\lambda$.
 
 The fairest judge is the **Rayleigh quotient**. Multiply each number that goes in by the number that comes out in the same place, and add. Then divide by the sum of the squares of the numbers that went in:
 
 $$R(\mathbf x)=\frac{\mathbf x\cdot A\mathbf x}{\mathbf x\cdot\mathbf x},\qquad\text{here}\quad\frac{5\cdot14+4\cdot13}{5\cdot5+4\cdot4}=\frac{122}{41}\approx2.9756$$
 
-What is fair about it? No multiple of $\mathbf x$ comes closer to $A\mathbf x$ than $R(\mathbf x)$ times $\mathbf x$. You find it when you drop a perpendicular from the tip of $A\mathbf x$ to the line of $\mathbf x$. And if $\mathbf x$ is an eigenvector, the tip lies on that line already, and the quotient is exactly $\lambda$.
+What is fair about it? No multiple of $\mathbf x$ comes closer to $A\mathbf x$ than $R(\mathbf x)$ times $\mathbf x$. You find it when you drop a perpendicular from the tip of $A\mathbf x$ to the line of $\mathbf x$, and the dot product, the sum of products of numbers in the same place, measures just this shadow (see tale 1.4). And if $\mathbf x$ is an eigenvector, the tip lies on that line already, and the quotient is exactly $\lambda$.
 
 ![Figure 4. The slip x = (2, 1) and its result Ax = (5, 4). The best multiple of x is 2.8 times x, at the foot of the perpendicular.](figs/04-en.svg)
 
@@ -111,21 +111,21 @@ At a quarter to six Oliver wanted to do it all again with a start of his own cho
 
 "It has stopped at once!" he cried. "The number is one!" And he painted a neat $1$ on the lid.
 
-The arrow stood still, that is true, and so it is an eigenvector, and $1$ is an eigenvalue. But it is not the largest. His slip had no part along $(1,1)$ at all, and three times nothing is nothing. The strongest runner cannot win a race that he has not entered. Standing still proves that an arrow is an eigenvector. It does not prove that it is the strongest one.
+The arrow stood still, that is true, and so it is an eigenvector, and $1$ is an eigenvalue. But it is not the largest. His slip had no part along $(1,1)$ at all, and three times nothing is nothing. The strongest runner cannot win a race that he has not entered. So standing still proves only that an arrow is an eigenvector.
 
-There is a cheap remedy. Start with numbers thrown by dice, and do it twice. Even a crumb of the strong part is enough, for the crumb is tripled each time. In a computer the small errors of rounding often drop such a crumb by accident, but nobody should rely on that.
+There is a cheap remedy. Start with numbers thrown by dice, and do it twice. Even a crumb of the strong part is enough, for the crumb is tripled each time.
 
 Two other crates spoil the game in a different way. In both of them no runner is ever in front.
 
 ![Figure 6. Three ways to fail. On the left the start has no strong part. In the middle and on the right two eigenvalues have the same size.](figs/06-en.svg)
 
-The one in the middle exchanges the two numbers on the slip. Its eigenvalues are $1$ and $-1$, equal in size, so the arrow jumps to and fro for ever. The one on the right makes a quarter turn. Its eigenvalues $i$ and $-i$ both have the size $1$, and the arrow goes round for ever. A negative eigenvalue alone does no harm. With $-3$ and $1$ the arrow turns to face the other way in every pass, but its line still comes to rest.
+The one in the middle exchanges the two numbers on the slip. Its eigenvalues are $1$ and $-1$, equal in size, so the arrow jumps to and fro for ever. The one on the right makes a quarter turn. Its eigenvalues $i$ and $-i$ (see tale 8.6) both have the size $1$, and the arrow goes round for ever. A negative eigenvalue alone does no harm. With $-3$ and $1$ the arrow turns to face the other way in every pass, but its line still comes to rest.
 
 ## Finding the others
 
-Is the smaller eigenvalue lost, then? No. Subtract three times the slip that went in from the slip that came out. That is the machine $A-3I$, and you can use it without breaking the seal. Its eigenvalues are $3-3=0$ and $1-3=-2$. The old winner is out of the race, the new one shows $-2$, and $-2+3=1$.
+Is the smaller eigenvalue lost, then? No. Subtract three times the slip that went in from the slip that came out. That is the machine $A-3I$, and you can use it without breaking the seal. Every eigenvector keeps its line, and its number is $3$ smaller: $3-3=0$ and $1-3=-2$. The old winner is out of the race, the new one shows $-2$, and $-2+3=1$.
 
-When the machine is open there is an even better way. Choose a number $\sigma$ (say "sigma") near the eigenvalue you want, and use the inverse of $A-\sigma I$. It has the eigenvalues $1/(\lambda-\sigma)$, and whoever is nearest to $\sigma$ becomes a giant. With $\sigma=0.9$ our eigenvalue $1$ turns into $10$ and our $3$ into $0.476$, so in each pass the wrong share is multiplied by less than $0.05$. This is **inverse iteration**.
+When the machine is open there is an even better way. Choose a number $\sigma$ (say "sigma") near the eigenvalue you want, and use the inverse of $A-\sigma I$, the machine that undoes it. What was multiplied by $\lambda-\sigma$ is now divided by it, so the eigenvalues are $1/(\lambda-\sigma)$, and whoever is nearest to $\sigma$ becomes a giant. With $\sigma=0.9$ our eigenvalue $1$ turns into $10$ and our $3$ into $0.476$, so in each pass the wrong share is multiplied by less than $0.05$. This is **inverse iteration**.
 
 ## Who needs a sealed crate?
 
@@ -153,9 +153,9 @@ Oliver scraped off the $1$ and painted a $3$. There was a little paint left, so 
 |     You want is there to read.
 |
 | But if it stands at once stock-still,
-|     Then try another start.
-| The strongest never won, nor will,
-|     Where it has got no part.
+|     Don't paint. Begin anew.
+| The strongest cannot win until
+|     It's in the running too.
 :::
 
 The crate caught the train. All that anybody knew about it was one number and one direction, and nobody had touched the wax. Alice put the used slips in her pocket. But what if there is no machine in the house? How many eigenvectors can you find at home, with a stocking, a pen and three pots of beans?
@@ -172,7 +172,7 @@ The crate caught the train. All that anybody knew about it was one number and on
 >
 > **Speed:** the error of the direction is multiplied by about $|\lambda_2/\lambda_1|$ in each pass.
 
-In the long bracket each quotient is smaller than $1$ in size, so its powers die away and only $c_1\mathbf v_1$ is left. The factor $\lambda_1^k$ in front changes the length and perhaps the sense of the arrow, but not its line.
+In the long bracket each quotient is smaller than $1$ in size, so its powers die away and only $c_1\mathbf v_1$ is left. The factor $\lambda_1^k$ in front changes the length and perhaps the sense of the arrow, but not its line. If an eigenvalue is complex, read $|\lambda|$ as its modulus.
 
 ## Alice's notebook
 

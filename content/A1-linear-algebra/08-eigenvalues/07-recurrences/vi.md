@@ -55,21 +55,21 @@ $$M=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad M\begin{pmatrix}\text{này}\\\te
 
 ![Hình 3. Một vòng tay quay. Tổng lên hàng trên, số ở hàng trên lúc trước chuyển xuống hàng dưới.](figs/03-vi.svg)
 
-Ở tháng thứ $1$ mũi tên là $(1;0)$, vì tháng trước đó chưa có thỏ. Rồi đến $(1;1)$, $(2;1)$, $(3;2)$, $(5;3)$ và cứ thế. Sau $k-1$ vòng, số ở trên là $F_k$. Cả lịch sử của trại thỏ chỉ là một ma trận dùng đi dùng lại, mà gặp thứ ấy thì ta biết phải làm gì. Ta tìm các trị riêng của nó, tức là tìm những mũi tên mà cỗ máy chỉ kéo dài chứ không làm lệch.
+Ở tháng thứ $1$ mũi tên là $(1;0)$, vì tháng trước đó chưa có thỏ. Rồi đến $(1;1)$, $(2;1)$, $(3;2)$, $(5;3)$ và cứ thế. Sau $k-1$ vòng, số ở trên là $F_k$. Cả lịch sử của trại thỏ chỉ là một ma trận dùng đi dùng lại, mà gặp thứ ấy thì ta biết phải làm gì. Ta tìm các trị riêng của nó, tức là tìm những mũi tên mà cỗ máy chỉ kéo giãn chứ không làm lệch.
 
 ## Hai con số của trại thỏ
 
-Vết của $M$ là $1$, định thức là $-1$, nên phương trình đặc trưng là
+Vết của $M$ là $1$, định thức là $1\cdot0-1\cdot1=-1$, nên phương trình đặc trưng (xem mục 8.2) là
 
 $$\lambda^2-\lambda-1=0,\qquad\varphi=\frac{1+\sqrt5}2\approx1{,}618,\qquad\psi=\frac{1-\sqrt5}2\approx-0{,}618$$
 
-Số thứ nhất là **tỷ lệ vàng** $\varphi$ nổi tiếng (đọc là "phi"), số thứ hai ký hiệu là $\psi$ (đọc là "psi"). Hai vector riêng là $(\varphi;1)$ và $(\psi;1)$. Có thể thử lại bằng chính phương trình: cỗ máy biến $(\varphi;1)$ thành $(\varphi+1;\varphi)$, mà $\varphi^2=\varphi+1$, nên đó đúng là $\varphi$ lần mũi tên cũ.
+Số thứ nhất là **tỷ lệ vàng** $\varphi$ nổi tiếng (đọc là "phi"), số thứ hai ký hiệu là $\psi$ (đọc là "psi"). Để tìm vector riêng, hãy thử một mũi tên $(x;1)$. Cỗ máy biến mũi tên ấy thành $(x+1;\,x)$. Ở hàng dưới, số $1$ đã thành $x$, vậy chỉ có thể là gấp $x$ lần. Thế thì ở hàng trên, $x+1$ phải bằng $x$ lần $x$. Đó lại chính là phương trình của ta, nên $x$ là $\varphi$ hoặc $\psi$, và hai vector riêng là $(\varphi;1)$ và $(\psi;1)$.
 
-Với trại thỏ thì điều này nghĩa là gì? Nếu tháng này đúng bằng $\varphi$ lần tháng trước thì tháng sau cũng bằng $\varphi$ lần tháng này, và cứ thế mãi. Số $\varphi$ là nhịp tăng đều đặn của một đàn thỏ như vậy. Không trại nào khởi đầu đúng như thế được, vì $\varphi$ không phải là phân số. Nhưng khởi đầu nào cũng tách được theo hai vector riêng. Vì $\varphi-\psi=\sqrt5$, trang sổ đầu tiên là
+Với trại thỏ thì điều này nghĩa là gì? Nếu tháng này đúng bằng $\varphi$ lần tháng trước thì tháng sau cũng bằng $\varphi$ lần tháng này, và cứ thế mãi. Số $\varphi$ là nhịp tăng đều đặn của một đàn thỏ như vậy. Không trại nào khởi đầu đúng như thế được, vì $\varphi$ không phải là phân số. Nhưng khởi đầu nào cũng tách được theo hai vector riêng. Với trang sổ đầu tiên, $(1;0)$, hai số ở hàng dưới phải triệt tiêu nhau, nên hai phần được lấy $c$ lần và $-c$ lần. Hai số ở hàng trên phải cho $1$, nên $c\,(\varphi-\psi)=1$, mà $\varphi-\psi=\sqrt5$, vậy $c=1/\sqrt5$:
 
 $$\begin{pmatrix}1\\0\end{pmatrix}=\frac1{\sqrt5}\begin{pmatrix}\varphi\\1\end{pmatrix}-\frac1{\sqrt5}\begin{pmatrix}\psi\\1\end{pmatrix}$$
 
-Mỗi tháng, phần thứ nhất được nhân với $\varphi$, phần thứ hai được nhân với $\psi$. Đọc con số ở hàng trên, ta được **công thức Binet**:
+Mỗi tháng, phần thứ nhất được nhân với $\varphi$, phần thứ hai được nhân với $\psi$. Sau $k-1$ tháng, số ở hàng trên của phần thứ nhất đi từ $\varphi$ đến $\varphi^k$, của phần thứ hai đi từ $\psi$ đến $\psi^k$. Đó là **công thức Binet**:
 
 $$F_k=\frac{\varphi^k-\psi^k}{\sqrt5}$$
 
@@ -87,7 +87,7 @@ Bác khỏi phải lo. Hai phần kia phần nào cũng lẻ, nhưng hiệu củ
 | 6 | 8,0249 | 0,0249 | 8 |
 | 12 | 144,0014 | 0,0014 | 144 |
 
-Hãy nhìn cột thứ ba. Vì $\psi$ nằm giữa $-1$ và $0$ nên các lũy thừa của nó teo dần về không. Phần thứ hai lúc nào cũng nhỏ hơn một nửa. Vậy ta có thể bỏ nó đi và lấy số nguyên gần $\varphi^k/\sqrt5$ nhất. Nhờ thế mà tính được tháng thứ $100$, khỏi cần chín mươi chín tháng trước đó.
+Hãy nhìn cột thứ ba. Vì $\psi$ nằm giữa $-1$ và $0$ nên các lũy thừa của nó teo dần về $0$. Ngay từ tháng đầu, phần thứ hai đã có độ lớn nhỏ hơn một nửa. Vậy ta có thể bỏ nó đi và lấy số nguyên gần $\varphi^k/\sqrt5$ nhất. Nhờ thế mà tính được tháng thứ $100$, khỏi cần chín mươi chín tháng trước đó.
 
 Còn đàn thỏ lớn nhanh cỡ nào? Lấy mỗi tháng chia cho tháng liền trước: $1$; $2$; $1{,}5$; $1{,}667$; $1{,}6$; $1{,}625$; $1{,}615$; $1{,}619$. Các thương số tiến gần đến $\varphi$, nhưng không tiến từ một phía. Chúng nhảy qua nhảy lại, lúc lớn hơn, lúc nhỏ hơn, vì $\psi$ là số âm nên lũy thừa của nó mỗi tháng lại đổi dấu. Cứ mỗi tháng, bước nhảy chỉ còn khoảng $0{,}38$ lần bước trước, và $0{,}38$ chính là $|\psi|/\varphi$.
 
@@ -101,7 +101,7 @@ Còn đàn thỏ lớn nhanh cỡ nào? Lấy mỗi tháng chia cho tháng liề
 
 ## Quy luật khác, vẫn cỗ máy ấy
 
-Những điều trên không riêng gì cho thỏ. Hệ thức nào có dạng $a_{k+2}=p\,a_{k+1}+q\,a_k$ cũng thành một ma trận có $p$ và $q$ ở hàng đầu, còn hàng thứ hai chỉ lo chép lại. Phương trình đặc trưng của nó là $\lambda^2-p\lambda-q=0$, nhìn hệ thức là viết ra được.
+Những điều trên không riêng gì cho thỏ. Hệ thức nào có dạng $a_{k+2}=p\,a_{k+1}+q\,a_k$ cũng thành một ma trận có $p$ và $q$ ở hàng đầu, còn hàng thứ hai chỉ lo chép lại. Phương trình đặc trưng của nó là $\lambda^2-p\lambda-q=0$, vì vết là $p$ và định thức là $-q$.
 
 | Hệ thức | Dãy số | Trị riêng | Công thức |
 |---|---|---|---|
@@ -109,9 +109,9 @@ Những điều trên không riêng gì cho thỏ. Hệ thức nào có dạng $
 | $a_{k+2}=a_{k+1}+2a_k$ | 0, 1, 1, 3, 5, 11 | 2 và −1 | $(2^k-(-1)^k)/3$ |
 | $a_{k+2}=4a_{k+1}-4a_k$ | 0, 1, 4, 12, 32, 80 | 2, nghiệm kép | $k\,2^{k-1}$ |
 
-Dòng thứ hai là của giống thỏ mỗi tháng sinh hai đôi. Trong năm đầu, giống này gần với con số Oliver đoán hơn thỏ của bác Edmund, vì ở đây nhịp tăng đúng là $2$. Dòng thứ ba có trị riêng kép mà chỉ có một hướng vector riêng. Vậy là thiếu mất một phần, và thừa số $k$ xen vào, như mọi lần thiếu vector riêng.
+Hàng thứ hai là của giống thỏ mỗi tháng sinh hai đôi. Trong năm đầu, giống này gần với con số Oliver đoán hơn thỏ của bác Edmund, vì ở đây nhịp tăng đúng là $2$. Hàng thứ ba có trị riêng kép mà chỉ có một hướng vector riêng. Vậy là thiếu mất một phần, và thừa số $k$ xen vào, như ở mục 8.5.
 
-Người ta dùng cách này cho bao nhiêu việc ngoài chuyện chuồng thỏ. Có mấy cách lên một cầu thang nếu mỗi bước lên một hoặc hai bậc? Sổ tiết kiệm có bao nhiêu tiền khi tháng nào cũng gửi thêm và được cộng lãi? Trong hồ sẽ có bao nhiêu cá con, cá lứa và cá già? Có ba lứa tuổi thì dùng mũi tên có ba số. Lần nào thì số phận cũng do trị riêng có môđun lớn nhất quyết định. Lớn hơn $1$ thì các con số tăng lên, nhỏ hơn $1$ thì chúng lụi dần.
+Người ta dùng cách này cho bao nhiêu việc ngoài chuyện chuồng thỏ. Có mấy cách lên một cầu thang nếu mỗi bước lên một hoặc hai bậc? Sổ tiết kiệm có bao nhiêu tiền khi tháng nào cũng gửi thêm và được cộng lãi? Trong hồ sẽ có bao nhiêu cá con, cá lứa và cá già? Có ba lứa tuổi thì dùng mũi tên có ba số. Nếu khởi đầu có phần ứng với trị riêng có môđun lớn nhất thì phần ấy quyết định số phận. Môđun lớn hơn $1$ thì về lâu dài các con số tăng lên, nhỏ hơn $1$ thì chúng lụi dần.
 
 ## Điều cuốn sổ không ghi
 
@@ -166,7 +166,7 @@ Vậy là cỗ máy nói được sang năm sẽ ra sao, miễn là quy luật v
 
 ## Thử nghĩ xem
 
-1. Em lên năm bậc cầu thang, mỗi bước lên một hoặc hai bậc. Có bao nhiêu cách lên? Hãy tìm hệ thức trước: bước cuối cùng là một bậc hay hai bậc.
+1. Bạn lên năm bậc cầu thang, mỗi bước lên một hoặc hai bậc. Có bao nhiêu cách lên? Hãy tìm hệ thức trước: bước cuối cùng là một bậc hay hai bậc.
 2. Tìm công thức cho dãy $0,1,5,19,65,\dots$ có hệ thức $a_{k+2}=5a_{k+1}-6a_k$.
 3. Quy luật của bác Edmund thay đổi: từ nay, mỗi tháng sau khi thỏ con ra đời và trước khi đếm, một nửa số đôi bị chết, thỏ non cũng như thỏ lớn. Về lâu dài mỗi tháng đàn thỏ được nhân với số nào?
 

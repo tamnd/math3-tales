@@ -27,7 +27,7 @@ Alice đặt bản đồ thật cạnh bản đồ cao su. Trên mỗi tấm, c�
 
 Thì ra vì thế mà Oliver ướt quần. Tiệm bánh trên cao su nằm ở $(2;1)$, mà ngoài thị trấn thật, chỗ ấy là cái ao.
 
-Cao su giãn đều, nên chỉ cần biết hai dòng đầu của bảng là suy ra mọi dòng khác. Nơi nào cách tòa thị chính $x$ ô về phía đông và $y$ ô về phía bắc thì sẽ dời đến $x$ lần $(2;1)$ cộng $y$ lần $(1;2)$. Viết bằng ma trận:
+Cao su giãn đều, nên chỉ cần biết hai dòng đầu của bảng là suy ra mọi dòng khác. Nơi nào cách tòa thị chính $x$ ô về phía đông và $y$ ô về phía bắc thì sẽ dời đến $x$ lần $(2;1)$ cộng $y$ lần $(1;2)$. Viết thành **ma trận**, tức là một bảng số có hai cột cho biết $(1;0)$ và $(0;1)$ dời đến đâu (xem mục 3.1), ta được:
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x+y\\x+2y\end{pmatrix}$$
 
@@ -80,7 +80,7 @@ Số $\lambda$ cho biết cuộc sống trên con đường ấy thay đổi ra 
 
 ![Hình 4. Một mũi tên và sáu trị riêng. Mũi tên xanh đi vào, mũi tên cam đi ra trên cùng một đường thẳng.](figs/04-vi.svg)
 
-Oliver mừng vì có được một mũi tên tốt. Thật ra cậu có nhiều hơn cậu tưởng. Nhà ga ở $(1;1)$, nhưng trên cùng con đường còn có tiệm mũ ở $(2;2)$, và tiệm mũ dời đến $(6;6)$, cũng xa gấp ba. Loại máy này đối xử với mũi tên dài và mũi tên ngắn như nhau: trước khi vào máy, $\mathbf v$ được kéo dài $c$ lần thì kết quả cũng dài ra $c$ lần.
+Oliver có nhiều mũi tên tốt hơn cậu tưởng. Nhà ga ở $(1;1)$, nhưng trên cùng con đường còn có tiệm mũ ở $(2;2)$, và tiệm mũ dời đến $(6;6)$, cũng xa gấp ba. Loại máy này đối xử với mũi tên dài và mũi tên ngắn như nhau: trước khi vào máy, $\mathbf v$ được kéo giãn $c$ lần thì kết quả cũng dài ra $c$ lần. Lý do nằm ngay trong công thức: khi cả $x$ và $y$ lớn gấp $c$ lần thì $2x+y$ và $x+2y$ cũng lớn gấp $c$ lần.
 
 $$A(c\mathbf v)=c\,A\mathbf v=c\lambda\mathbf v=\lambda(c\mathbf v)$$
 
@@ -88,7 +88,7 @@ Vậy nhân một vector riêng với số nào khác $0$, ta lại được m�
 
 ![Hình 5. Con đường đến nhà ga. Mọi nhà trên đường đều có trị riêng 3, kể cả những nhà ở phía bên kia tòa thị chính.](figs/05-vi.svg)
 
-Có một mũi tên phải mời ra ngoài, đó là mũi tên dài bằng không. Một người chẳng bao giờ rời tòa thị chính thì thấy bản đồ nào cũng đúng, và cũng vì thế mà không kể được gì về bản đồ. Với vector không, $A\mathbf 0=\lambda\mathbf 0$ đúng cho mọi $\lambda$, nên nếu nhận nó thì số nào cũng thành trị riêng. Vì vậy vector riêng phải khác vector không. Còn *con số* $\lambda$ thì được phép bằng $0$, như ở con đường bị ép bẹp vừa rồi.
+Có một mũi tên phải mời ra ngoài, đó là mũi tên dài bằng $0$. Một người chẳng bao giờ rời tòa thị chính thì thấy bản đồ nào cũng đúng, và cũng vì thế mà không kể được gì về bản đồ. Với vector $\mathbf 0$, $A\mathbf 0=\lambda\mathbf 0$ đúng cho mọi $\lambda$, nên nếu nhận nó thì số nào cũng thành trị riêng. Vì vậy vector riêng phải khác vector $\mathbf 0$. Còn *con số* $\lambda$ thì được phép bằng $0$, như ở con đường bị ép bẹp vừa rồi.
 
 ## Máy nào cũng có con đường như thế chăng?
 
@@ -103,9 +103,9 @@ Có một mũi tên phải mời ra ngoài, đó là mũi tên dài bằng khôn
 | Xô nghiêng một chồng giấy | Cạnh đáy | 1 |
 | Quay một phần tư vòng | Không có | Không có số thực nào |
 
-Trong gương đặt trên sàn, cây cột đứng thẳng sẽ chúc xuống, nên nó có $\lambda=-1$. Giữa trưa, bóng của cây cột chỉ còn một điểm, nên nó có $\lambda=0$. Cỗ máy ấy không thể làm ngược lại được, vì nhìn một điểm thì không ai biết cây cột từng cao bao nhiêu. Nói chung, một ma trận vuông có trị riêng $0$ đúng khi nó không có nghịch đảo: đã có một mũi tên rơi vào điểm không, là chỗ của vector không, thì không cách nào trả cả hai về chỗ cũ.
+Trong gương đặt trên sàn, cây cột đứng thẳng sẽ chúc xuống, nên nó có $\lambda=-1$. Giữa trưa, vào ngày mặt trời đứng đúng trên đỉnh đầu, bóng của cây cột chỉ còn một điểm, nên nó có $\lambda=0$. Cỗ máy ấy không thể làm ngược lại được, vì nhìn một điểm thì không ai biết cây cột từng cao bao nhiêu. Nói chung, một ma trận vuông có trị riêng $0$ khi và chỉ khi nó không có **nghịch đảo**, tức là không có cỗ máy nào trả mọi thứ về như cũ (xem mục 3.3). Một nửa điều này dễ thấy: khi có một mũi tên rơi vào điểm $0$, là chỗ của vector $\mathbf 0$, thì không cách nào trả cả hai về chỗ cũ. Nửa kia, rằng ngoài ra không còn gì làm mất đường về, thì mục 8.2 sẽ cho thấy.
 
-Chồng giấy bị xô nghiêng chỉ giữ được cạnh đáy, còn mọi đường khác đều ngả đi. Phép quay một phần tư vòng thì không thiên vị ai. Nó quay tất cả, nên chẳng ai còn ở trên đường của mình. Oliver xoay tờ giấy mãi, phòng khi mũi tên đang trốn ở đâu đó, nhưng không có mũi tên nào trốn cả.
+Chồng giấy bị xô nghiêng chỉ giữ được cạnh đáy, còn mọi đường khác đều ngả đi. Phép quay một phần tư vòng thì không thiên vị ai. Nó quay tất cả, nên chẳng ai còn ở trên đường của mình.
 
 ## Người ta tìm chúng để làm gì
 
@@ -153,7 +153,7 @@ Alice vẫn chưa bằng lòng. Họ tìm được hai con đường tốt chỉ
 >
 > **Nhân với một số:** nếu $c\ne0$ thì $c\mathbf v$ cũng là vector riêng, với cùng $\lambda$.
 >
-> **Số không:** vector $\mathbf v$ phải khác $\mathbf 0$. Số $\lambda$ có thể bằng $0$, và điều này xảy ra đúng khi $A$ không có nghịch đảo.
+> **Số không:** vector $\mathbf v$ phải khác $\mathbf 0$. Số $\lambda$ có thể bằng $0$, và điều này xảy ra khi và chỉ khi $A$ không có nghịch đảo.
 >
 > **Những cỗ máy họ hàng:** nếu $A\mathbf v=\lambda\mathbf v$ thì $A^k\mathbf v=\lambda^k\mathbf v$ và $(A+cI)\mathbf v=(\lambda+c)\mathbf v$. Nếu $A$ có nghịch đảo thì $A^{-1}\mathbf v=\dfrac1\lambda\mathbf v$.
 
@@ -167,7 +167,7 @@ Hãy đọc $A\mathbf v=\lambda\mathbf v$ là: "đối với $\mathbf v$, cỗ m
 | Trị riêng | Con đường dài gấp 3 | Nói điều gì xảy ra trên đường thẳng ấy |
 | Phép thử | (2; 1) thành (5; 4), mà 2,5 khác 4 | Thử một mũi tên bằng một phép nhân |
 | Nhân với một số | Mọi nhà trên cùng con đường | Nghĩ đến cả đường thẳng, không phải từng mũi tên |
-| Không tính vector không | Người chẳng bao giờ rời tòa thị chính | Để trị riêng thật sự cho ta biết điều gì đó |
+| Không tính vector $\mathbf 0$ | Người chẳng bao giờ rời tòa thị chính | Để trị riêng thật sự cho ta biết điều gì đó |
 | Trị riêng 0 | Bóng cây cột giữa trưa | Nhận ra cỗ máy không làm ngược lại được |
 | Không có đường nào | Phép quay một phần tư vòng | Đừng tưởng máy nào cũng có |
 
@@ -178,7 +178,7 @@ Hãy đọc $A\mathbf v=\lambda\mathbf v$ là: "đối với $\mathbf v$, cỗ m
 3. Oliver bảo rằng $(1;1)$ và $(1;-1)$ đều là vector riêng của $A$, nên tổng của chúng là $(2;0)$ cũng thế. Hãy thử xem cậu nói có đúng không.
 
 ::: {.answers}
-**Lời giải.** 1. Mọi mũi tên, trừ vector không. Mũi tên nào cũng ở nguyên trên đường thẳng của mình, với trị riêng $5$. 2. Vẫn ở $(1;-1)$. Trị riêng của nó là $1$, mà $1^2=1$. 3. Cỗ máy đưa $(2;0)$ đến $(4;2)$, không còn trên đường thẳng cũ. Hai mũi tên có trị riêng khác nhau, phần này dài ra nhiều hơn phần kia, nên tổng bị ngả đi.
+**Lời giải.** 1. Mọi mũi tên, trừ vector $\mathbf 0$. Mũi tên nào cũng ở nguyên trên đường thẳng của mình, với trị riêng $5$. 2. Vẫn ở $(1;-1)$. Trị riêng của nó là $1$, mà $1^2=1$. 3. Cỗ máy đưa $(2;0)$ đến $(4;2)$, không còn trên đường thẳng cũ. Hai mũi tên có trị riêng khác nhau, phần này dài ra nhiều hơn phần kia, nên tổng bị ngả đi.
 :::
 
 ## Ghi chú lịch sử

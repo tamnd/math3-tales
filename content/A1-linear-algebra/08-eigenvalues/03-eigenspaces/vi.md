@@ -36,15 +36,15 @@ Làm sao đếm được một gia đình không bao giờ hết người? Và t
 
 ## Ai được ở sau cánh cửa
 
-Bác gác cổng không nhớ mặt ai cả. Bác chỉ có một quy định. Mũi tên $\mathbf v$ được vào cửa $\lambda$ nếu $A\mathbf v=\lambda\mathbf v$, tức là $(A-\lambda I)\mathbf v=\mathbf 0$. Ở đây $I$ là ma trận không thay đổi gì, nên $A-\lambda I$ là ma trận $A$ sau khi mỗi số trên đường chéo bị trừ đi $\lambda$. Vậy muốn biết ai ở sau cửa thì không cần gõ. Chỉ cần giải một hệ phương trình.
+Bác gác cổng không nhớ mặt ai cả. Bác chỉ có một quy định. Mũi tên $\mathbf v$ được vào cửa $\lambda$ nếu $A\mathbf v=\lambda\mathbf v$, tức là $(A-\lambda I)\mathbf v=\mathbf 0$. Ở đây $I$ là ma trận không thay đổi gì, nên $A-\lambda I$ là ma trận $A$ sau khi mỗi số trên đường chéo chính bị trừ đi $\lambda$. Vậy muốn biết ai ở sau cửa thì không cần gõ. Chỉ cần giải một hệ phương trình.
 
 | Cửa $\lambda$ | Hệ $(A-\lambda I)\mathbf v=\mathbf 0$ | Ai ở đó |
 |---:|---|---|
 | 3 | $-x+y=0$ và $x-y=0$ | Mọi mũi tên có $y=x$ |
 | 1 | $x+y=0$ và $x+y=0$ | Mọi mũi tên có $y=-x$ |
-| 2 | $y=0$ và $x=0$ | Chỉ có vector không |
+| 2 | $y=0$ và $x=0$ | Chỉ có vector $\mathbf 0$ |
 
-Dòng thứ ba cho thấy điều gì xảy ra khi ta nhầm số. Sau cửa số Hai không có ai ngoài vector không, mà vector không thì bác gác cổng nào cũng cho qua, nên chẳng chứng tỏ được gì. Nếu giải ra chỉ có vector không thì $\lambda$ không phải là trị riêng.
+Dòng thứ ba cho thấy điều gì xảy ra khi ta nhầm số. Sau cửa số Hai không có ai ngoài vector $\mathbf 0$, mà vector $\mathbf 0$ thì bác gác cổng nào cũng cho qua, nên chẳng chứng tỏ được gì. Nếu giải ra chỉ có vector $\mathbf 0$ thì $\lambda$ không phải là trị riêng.
 
 Tất cả các nghiệm gộp lại gọi là **không gian riêng** ứng với $\lambda$, ký hiệu $E_\lambda$. Vector không được tính vào đây, dù nó không phải là vector riêng. Nó giống tấm thảm chùi chân trước cửa. Chẳng ai gọi tấm thảm là người trong nhà, nhưng thiếu nó thì nhà chưa ra nhà, và ta sẽ thấy ngay vì sao.
 
@@ -54,9 +54,9 @@ Oliver cứ sợ các mũi tên ở rải rác khắp các xó xỉnh. Đại s�
 
 $$A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v=\lambda\mathbf u+\lambda\mathbf v=\lambda(\mathbf u+\mathbf v)$$
 
-Tổng của chúng cũng ở nhà ấy. Nhân một mũi tên với số nào thì kết quả cũng ở nhà ấy, kể cả nhân với $0$ để được vector không nằm trên tấm thảm. Một tập hợp mũi tên có tính chất này là một **không gian**: một đường thẳng qua gốc tọa độ, một mặt phẳng qua gốc tọa độ, hoặc một thứ cùng loại mà lớn hơn. Không bao giờ có chuyện chỉ được nửa đường thẳng, hay được hai đường thẳng mà thiếu phần nằm giữa chúng.
+Bước đầu tiên đúng là nhờ cách làm việc của ma trận. Nó lấy mỗi cột một phần rồi cộng lại, nên gặp một tổng thì nó lấy lần lượt phần của từng mũi tên cũng được (xem mục 3.1). Vậy tổng của chúng cũng ở nhà ấy. Nhân một mũi tên với số nào thì kết quả cũng ở nhà ấy, kể cả nhân với $0$ để được vector $\mathbf 0$ nằm trên tấm thảm. Một tập hợp mũi tên có tính chất này là một **không gian**: một đường thẳng qua gốc tọa độ, một mặt phẳng qua gốc tọa độ, hoặc một thứ cùng loại mà lớn hơn. (Nhà không có ai thì chỉ còn tấm thảm.) Không bao giờ có chuyện chỉ được nửa đường thẳng, hay được hai đường thẳng mà thiếu phần nằm giữa chúng.
 
-Nhờ vậy mới đếm được. Không ai đếm nổi số mũi tên, nhưng ta đếm được cần mấy hướng độc lập để đi tới tất cả bọn họ. Con số ấy là **số chiều**. Ở nhà số Ba, một hướng là đủ, vì mũi tên nào trong nhà cũng là một bội của $(1;1)$. Tiếng nói sau cánh cửa đã đúng. Oliver gạch ba trăm mười hai cái tên và ghi vào đó số "1".
+Nhờ vậy mới đếm được. Không ai đếm nổi số mũi tên, nhưng ta đếm được cần mấy hướng độc lập để đi tới tất cả bọn họ. Con số ấy là **số chiều** (xem mục 5.4). Ở nhà số Ba, một hướng là đủ, vì mũi tên nào trong nhà cũng là một bội của $(1;1)$. Tiếng nói sau cánh cửa đã đúng. Oliver gạch ba trăm mười hai cái tên và ghi vào đó số "1".
 
 ## Ngôi nhà rộng bằng cả một mặt phẳng
 
@@ -76,7 +76,7 @@ Alice liền cắm một cọng rơm xiên xiên vào khối bột. Cọng rơm 
 
 ![Hình 3. Bên trái, cộng hai mũi tên cùng nhà, tổng vẫn ở trong nhà. Bên phải, hai mũi tên thuộc hai nhà khác nhau, và tổng bị lệch hướng.](figs/03-vi.svg)
 
-Ngoài hành lang cũng vậy. Lấy $(1;1)$ ở nhà số Ba và $(1;-1)$ ở nhà số Một. Tổng của chúng là $(2;0)$ đi đến $(4;2)$, thế là đã lệch. **Trong cùng một nhà thì cộng thoải mái. Cộng người của hai nhà thì tổng chẳng thuộc nhà nào.**
+Ngoài hành lang cũng vậy. Lấy $(1;1)$ ở nhà số Ba và $(1;-1)$ ở nhà số Một. Tổng của chúng là $(2;0)$ đi đến $(4;2)$, thế là đã lệch. **Trong cùng một nhà thì cộng thoải mái. Nhưng lấy ở hai nhà mỗi nhà một mũi tên khác vector $\mathbf 0$ mà cộng, thì tổng chẳng thuộc nhà nào.**
 
 | Cỗ máy | Nhà số | Ai ở đó | Số chiều |
 |---|---:|---|---:|
@@ -98,9 +98,9 @@ Nếu ba số xu cộng lại bằng $0$ thì quà cũng bằng $0$, và chẳng
 
 ## Không mũi tên nào có hai địa chỉ
 
-Cuối ngày, Oliver lo mình đã đếm ai đó hai lần. Lo thế là thừa. Nếu $\mathbf v$ vừa ở nhà số $2$ vừa ở nhà số $5$ thì cỗ máy phải biến nó thành $2\mathbf v$ mà cũng phải thành $5\mathbf v$, và chỉ vector không mới làm nổi việc ấy.
+Cuối ngày, Oliver lo mình đã đếm ai đó hai lần. Lo thế là thừa. Nếu $\mathbf v$ vừa ở nhà số $2$ vừa ở nhà số $5$ thì cỗ máy phải biến nó thành $2\mathbf v$ mà cũng phải thành $5\mathbf v$, và chỉ vector $\mathbf 0$ mới làm nổi việc ấy.
 
-Còn hơn thế nữa. Mũi tên của một nhà không bao giờ ghép được từ mũi tên của các nhà khác. Ta nói: các vector riêng ứng với những trị riêng khác nhau thì **độc lập tuyến tính**. Giả sử có ba mũi tên của các nhà số $2$, $3$ và $5$ mà cộng lại bằng không. (Muốn nhân mỗi mũi tên với một số trước khi cộng thì cứ nhân, chúng vẫn ở nhà mình.) Ta có:
+Còn hơn thế nữa. Mũi tên của một nhà không bao giờ ghép được từ mũi tên của các nhà khác. Ta nói: các vector riêng ứng với những trị riêng khác nhau thì **độc lập tuyến tính**. Giả sử có ba mũi tên của các nhà số $2$, $3$ và $5$ mà cộng lại bằng $0$. (Muốn nhân mỗi mũi tên với một số trước khi cộng thì cứ nhân, chúng vẫn ở nhà mình.) Ta có:
 
 $$\mathbf u+\mathbf v+\mathbf w=\mathbf 0$$
 
@@ -108,9 +108,9 @@ Hãy cho cả dòng ấy qua máy, rồi trừ đi $5$ lần dòng cũ. Mũi tê
 
 $$-3\mathbf u-2\mathbf v=\mathbf 0$$
 
-Làm lại lần nữa với số $3$ thì $\mathbf v$ cũng biến mất. Còn lại $3\mathbf u=\mathbf 0$. Nhưng $\mathbf u$ khác vector không, vậy chuyện này không thể xảy ra. Cách làm chỉ cần các trị riêng khác nhau, vì khi ấy những thừa số còn lại không bao giờ bằng không.
+Làm lại lần nữa với số $3$ thì $\mathbf v$ cũng biến mất. Còn lại $3\mathbf u=\mathbf 0$. Nhưng $\mathbf u$ khác vector $\mathbf 0$, vậy chuyện này không thể xảy ra. Cách làm chỉ cần các trị riêng khác nhau, vì khi ấy những thừa số còn lại không bao giờ bằng $0$.
 
-Từ đó có quy tắc cuối cùng của cuộc điều tra. Nhà nào cũng mang đến những hướng mới của riêng mình, mà không gian $n$ chiều chỉ có $n$ hướng độc lập để chia. Vậy số chiều của tất cả các không gian riêng cộng lại không vượt quá $n$. Máy nhào bột dùng hết ba chiều: $2+1$. Máy ngoài hành lang dùng hết hai chiều: $1+1$.
+Từ đó có quy tắc cuối cùng của cuộc điều tra. Nhà nào cũng mang đến những hướng mới của riêng mình, mà không gian $n$ chiều chỉ đủ chỗ cho $n$ hướng độc lập, như Chương 5 đã cho thấy. Vậy số chiều của tất cả các không gian riêng cộng lại không vượt quá $n$. Máy nhào bột dùng hết ba chiều: $2+1$. Máy ngoài hành lang dùng hết hai chiều: $1+1$.
 
 ## Điều cái đĩa biết
 
@@ -133,12 +133,12 @@ Oliver nộp lại tấm bìa. Hội đồng chưa bao giờ nhận được b�
 |     Đếm xem mấy hướng đủ đi khắp nhà.
 | Nhà là đường thẳng kéo xa,
 |     Là sàn phẳng lặng, hoặc là không gian.
-| Cùng nhà cộng lại vẫn ngoan
-|     Ở yên chốn cũ, chẳng bàn chuyện đi.
-| Khác nhà cộng lại tức thì
-|     Tổng xoay, chẳng cửa nào ghi tên mình.
-| Bao nhiêu nhà, gộp cho tinh,
-|     $n$ chiều là hết, xin trình thế thôi.
+| Cùng nhà, cộng cứ thả giàn,
+|     Tổng còn ở đúng trong gian nhà mình.
+| Khác nhà cộng lại thình lình
+|     Tổng xoay, ngơ ngác làm thinh ngoài hè.
+| Gom bao nhiêu hướng đem về
+|     Nhiều thì $n$ hướng, chẳng hề nhiều hơn.
 :::
 
 Có một dòng trong báo cáo làm Alice mất ngủ. Nhà số Ba có một hướng, nhà số Một có một hướng, cộng lại là hai. Mà mặt phẳng cũng chỉ có hai chiều. Vậy mũi tên nào trên mặt phẳng, dù ngoan hay không, cũng phải ghép được từ một mũi tên nhà số Ba và một mũi tên nhà số Một. Nếu đúng thế thì cỗ máy còn việc gì để làm nữa?
@@ -153,14 +153,14 @@ Có một dòng trong báo cáo làm Alice mất ngủ. Nhà số Ba có một h
 >
 > **Đếm chung:** tổng số chiều của mọi không gian riêng của $A$ không vượt quá $n$.
 
-Chữ $N$ chỉ không gian không: tất cả những mũi tên bị cỗ máy đưa về vector không. Chữ rank là hạng của ma trận, tức là số phương trình thật sự nói thêm được điều mới. Không gian con là một tập hợp mũi tên mà cộng hay nhân với một số vẫn không ra khỏi đó.
+Chữ $N$ chỉ không gian không: tất cả những mũi tên bị cỗ máy đưa về vector $\mathbf 0$. Chữ rank là hạng của ma trận, tức là số phương trình thật sự nói thêm được điều mới. Không gian con là một tập hợp mũi tên mà cộng hay nhân với một số vẫn không ra khỏi đó.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Không gian riêng | Tất cả những ai ở sau một cánh cửa | Có mọi vector riêng của một số cùng lúc |
-| Chỉ ra vector không | Tấm thảm sau cửa số Hai | Biết rằng $\lambda$ bị nhầm |
+| Chỉ ra vector $\mathbf 0$ | Tấm thảm sau cửa số Hai | Biết rằng $\lambda$ bị nhầm |
 | Tổng vẫn ở trong nhà | Những thanh quế trên sàn | Biết gia đình ấy là đường thẳng, mặt phẳng hay lớn hơn |
 | Số chiều | Số 1 thay cho 312 cái tên | Đếm một gia đình không bao giờ hết người |
 | Cộng người của hai nhà | Cọng rơm cắm xiên | Nhớ rằng tổng như thế bị lệch hướng |
@@ -173,7 +173,7 @@ Chữ $N$ chỉ không gian không: tất cả những mũi tên bị cỗ máy 
 3. Một cỗ máy ba hàng có các trị riêng $1$, $2$ và $7$. Mỗi không gian riêng có mấy chiều?
 
 ::: {.answers}
-**Lời giải.** 1. Chỉ khi đúng một trong hai phần bằng không. Nếu có cả hai, phần này dài gấp $2$ còn phần kia dài gấp $5$, nên tổng dốc lên. 2. Sau cửa số $1$ là mặt sàn, vì mũi tên trên sàn chính là bóng của mình. Số chiều là $2$. Sau cửa số $0$ là đường thẳng đứng, một chiều, vì bóng của mũi tên thẳng đứng chỉ là một điểm. 3. Mỗi không gian một chiều. Không gian riêng nào cũng có ít nhất một chiều, mà cộng lại không được quá $3$.
+**Lời giải.** 1. Chỉ khi đúng một trong hai phần bằng $0$. Nếu có cả hai, phần này dài gấp $2$ còn phần kia dài gấp $5$, nên tổng dốc lên. 2. Sau cửa số $1$ là mặt sàn, vì mũi tên trên sàn chính là bóng của mình. Số chiều là $2$. Sau cửa số $0$ là đường thẳng đứng, một chiều, vì bóng của mũi tên thẳng đứng chỉ là một điểm. 3. Mỗi không gian một chiều. Không gian riêng nào cũng có ít nhất một chiều, mà cộng lại không được quá $3$.
 :::
 
 ## Ghi chú lịch sử

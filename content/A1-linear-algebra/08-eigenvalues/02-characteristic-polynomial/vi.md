@@ -21,7 +21,7 @@ Nếu $\mathbf v$ là vector riêng và núm xoay chỉ đúng trị riêng củ
 
 $$A\mathbf v-\lambda\mathbf v=\mathbf 0,\qquad\text{tức là}\qquad(A-\lambda I)\mathbf v=\mathbf 0$$
 
-Ở đây $I$ là ma trận không thay đổi gì: trên đường chéo toàn số một, chỗ khác toàn số không. Vậy bản thân chiếc đài cũng là một cỗ máy, cỗ máy $A-\lambda I$. Muốn có nó, chỉ cần lấy mỗi số trên đường chéo trừ đi $\lambda$, các số khác để yên.
+Ở đây $I$ là ma trận không thay đổi gì: trên đường chéo chính toàn số $1$, chỗ khác toàn số $0$. Vậy bản thân chiếc đài cũng là một cỗ máy, cỗ máy $A-\lambda I$. Muốn có nó, chỉ cần lấy mỗi số trên đường chéo chính trừ đi $\lambda$, các số khác để yên.
 
 Người ta dò đài thì thường dừng ở chỗ nghe to nhất. Oliver cũng vậy, và có một lúc căn xưởng không còn là chỗ dành cho người có tai. Mãi rồi cậu mới quen được với việc đi tìm chỗ im lặng.
 
@@ -50,7 +50,7 @@ Có điều phải bỏ một mũi tên vào thì đài mới im được, mà b
 
 ![Hình 2. Hình vuông có chữ R, nhìn qua mặt đài ở sáu vị trí của núm xoay. Ở số 1 và số 3, nó bẹp dí. Ở số 2, chữ R bị lật ngược.](figs/02-vi.svg)
 
-Alice ghi lại diện tích của từng hình. **Định thức** của ma trận chính là diện tích ấy, kèm dấu trừ nếu hình bị lật.
+Alice ghi lại diện tích của từng hình. **Định thức** của ma trận chính là diện tích ấy, kèm dấu trừ nếu hình bị lật (xem mục 7.1).
 
 | Núm $\lambda$ | $A-\lambda I$ | Diện tích có dấu | Trên mặt kính |
 |---:|:---:|---:|---|
@@ -60,37 +60,37 @@ Alice ghi lại diện tích của từng hình. **Định thức** của ma tr�
 | 3 | $\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$ | 0 | Bẹp |
 | 4 | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | 3 | Rộng như ở số 0 |
 
-Những chỗ bị bẹp là những chỗ ta cần, và lý do thì đơn giản. Chừng nào hình vuông còn diện tích, hai mũi tên khác nhau không bao giờ rơi vào cùng một điểm. Vector không rơi vào điểm không, vậy không mũi tên nào khác rơi vào đó được, và đài chẳng có dịp nào để im.
+Những chỗ bị bẹp là những chỗ ta cần, và lý do thì đơn giản. Chừng nào hình vuông còn diện tích, cỗ máy còn làm ngược lại được (xem mục 7.6), nên hai mũi tên khác nhau không bao giờ rơi vào cùng một điểm. Vector $\mathbf 0$ rơi vào điểm $0$, vậy không mũi tên nào khác rơi vào đó được, và đài chẳng có dịp nào để im.
 
-Khi hình vuông bẹp xuống, các mũi tên bắt đầu rơi chồng lên nhau. Ở $\lambda=1$, hai cạnh của hình vuông là $(1;0)$ và $(0;1)$ đều rơi vào $(1;1)$. Hai mũi tên rơi vào cùng một điểm thì hiệu của chúng rơi vào điểm không. Hiệu ấy là $(1;-1)$. Ở số $1$ nó im lặng, vậy nó là vector riêng với $\lambda=1$. Ở $\lambda=3$, hai cạnh rơi vào hai điểm đối nhau là $(-1;1)$ và $(1;-1)$, nên lần này tổng của chúng rơi vào điểm không. Tổng ấy là $(1;1)$, với $\lambda=3$.
+Khi hình vuông bẹp xuống, các mũi tên bắt đầu rơi chồng lên nhau. Ở $\lambda=1$, hai cạnh của hình vuông là $(1;0)$ và $(0;1)$ đều rơi vào $(1;1)$. Hai mũi tên rơi vào cùng một điểm thì hiệu của chúng rơi vào điểm $0$. Hiệu ấy là $(1;-1)$. Ở số $1$ nó im lặng, vậy nó là vector riêng với $\lambda=1$. Ở $\lambda=3$, hai cạnh rơi vào hai điểm đối nhau là $(-1;1)$ và $(1;-1)$, nên lần này tổng của chúng rơi vào điểm $0$. Tổng ấy là $(1;1)$, với $\lambda=3$.
 
-Vậy $\lambda$ là trị riêng đúng khi $\det(A-\lambda I)=0$. Mũi tên đã biến khỏi câu hỏi. Chỉ còn một ẩn duy nhất, và ẩn ấy là một con số.
+Vậy $\lambda$ là trị riêng khi và chỉ khi $\det(A-\lambda I)=0$. Mũi tên đã biến khỏi câu hỏi. Chỉ còn một ẩn duy nhất, và ẩn ấy là một con số.
 
 ## Đường cong cắt trục
 
-Cũng chẳng cần ai ngồi xoay núm. Với ma trận hai hàng, định thức bằng tích hai số trên đường chéo trừ đi tích hai số còn lại. Khi núm chỉ số $\lambda$, nó bằng:
+Với ma trận hai hàng, định thức bằng tích hai số trên đường chéo chính trừ đi tích hai số còn lại. Khi núm chỉ số $\lambda$, nó bằng:
 
 $$(2-\lambda)(2-\lambda)-1\cdot1=\lambda^2-4\lambda+3=(\lambda-1)(\lambda-3)$$
 
 ![Hình 3. Diện tích trên mặt kính ứng với mỗi vị trí của núm xoay. Đường cong chỉ bằng 0 ở số 1 và số 3.](figs/03-vi.svg)
 
-Đường cong bằng không ở $1$, ở $3$, và không ở số nào khác. Vậy cỗ máy này không có trị riêng thứ ba, có tìm bao lâu cũng thế. Điều ấy thì viên phấn không bao giờ nói cho Oliver biết được. Tám mươi ba lần hỏng chỉ chứng tỏ rằng tám mươi ba đường ấy không đúng.
+Đường cong bằng $0$ ở $1$, ở $3$, và không ở số nào khác. Vậy cỗ máy này không có trị riêng thứ ba, có tìm bao lâu cũng thế. Điều ấy thì viên phấn không bao giờ nói cho Oliver biết được. Tám mươi ba lần hỏng chỉ chứng tỏ rằng tám mươi ba đường ấy không đúng.
 
-Biểu thức vừa rồi gọi là **đa thức đặc trưng** của $A$. Nhiều sách viết nó như sau:
+Biểu thức vừa rồi gọi là **đa thức đặc trưng** của $A$. Đa thức là một tổng những lũy thừa, trước mỗi lũy thừa có một số, và bậc của nó là số mũ lớn nhất (xem mục 4.2). Nhiều sách viết đa thức này như sau:
 
 $$p_A(\lambda)=\det(\lambda I-A)$$
 
 Phép trừ ở đây đổi chiều, để đa thức luôn bắt đầu bằng $\lambda^n$, với $n$ là số hàng. Với hai hàng, kết quả vẫn như cũ. Với ba hàng, mọi dấu đều đổi. Dù viết cách nào thì các nghiệm cũng giống nhau, mà ta chỉ cần nghiệm.
 
-Biết con số rồi thì tìm mũi tên rất nhanh. Thay $\lambda=3$ vào $(A-\lambda I)\mathbf v=\mathbf 0$. Cả hai hàng đều nói cùng một điều là $y=x$, và đó là đường thẳng chứa $(1;1)$. Một hàng bị thừa không phải do tình cờ. Nếu hàng nào cũng nói thêm được điều mới thì chỉ còn lại vector không.
+Biết con số rồi thì tìm mũi tên rất nhanh. Thay $\lambda=3$ vào $(A-\lambda I)\mathbf v=\mathbf 0$. Cả hai hàng đều nói cùng một điều là $y=x$, và đó là đường thẳng chứa $(1;1)$. Một hàng bị thừa không phải do tình cờ. Nếu hàng nào cũng nói thêm được điều mới thì chỉ còn lại vector $\mathbf 0$.
 
 ## Hai con số trên tấm biển đồng
 
-Làm đến cỗ máy thứ ba thì Alice bắt đầu nhìn ra phương trình trước khi tính xong. Hãy lấy một tấm biển hai hàng bất kỳ. Tích thứ nhất cho $\lambda^2$, và dọc đường thì hai số trên đường chéo được cộng lại:
+Làm đến cỗ máy thứ ba thì Alice nhận ra rằng nhìn tấm biển là đọc được phương trình. Hãy lấy một tấm biển hai hàng bất kỳ. Tích thứ nhất cho $\lambda^2$, và dọc đường thì hai số trên đường chéo chính được cộng lại:
 
 $$\det\begin{pmatrix}\lambda-a&-b\\-c&\lambda-d\end{pmatrix}=\lambda^2-(a+d)\lambda+(ad-bc)$$
 
-Tổng các số trên đường chéo, ở đây là $a+d$, gọi là **vết** của ma trận, còn $ad-bc$ là định thức. Bây giờ hãy so với một đa thức có hai nghiệm là $\lambda_1$ và $\lambda_2$:
+Tổng các số trên đường chéo chính, ở đây là $a+d$, gọi là **vết** của ma trận, còn $ad-bc$ là định thức. Bây giờ hãy so với một đa thức có hai nghiệm là $\lambda_1$ và $\lambda_2$:
 
 $$(\lambda-\lambda_1)(\lambda-\lambda_2)=\lambda^2-(\lambda_1+\lambda_2)\lambda+\lambda_1\lambda_2$$
 
@@ -100,11 +100,11 @@ Hai đa thức ấy là một. Vậy tổng các trị riêng bằng vết, và 
 
 Riêng chuyện cái tích thì có thể nhìn tận mắt. Cỗ máy này kéo mọi thứ dài gấp $3$ dọc theo một đường thẳng và để yên đường thẳng kia, nên diện tích nào cũng lớn gấp $3\times1$ lần. Còn cái tổng thì rất hợp để bắt lỗi: trị riêng tính ra mà cộng lại không bằng vết thì phải làm lại từ đầu.
 
-Oliver đọc tấm biển còn nhanh hơn nữa. Trên đường chéo ghi $2$ và $2$, thế là cậu tuyên bố trị riêng là $2$ và $2$. Tổng thì đúng, nhưng tích là $4$ chứ không phải $3$. Nói chung, các số trên đường chéo không phải là trị riêng. Chúng chỉ có cùng tổng mà thôi.
+Oliver đọc tấm biển còn nhanh hơn nữa. Trên đường chéo chính ghi $2$ và $2$, thế là cậu tuyên bố trị riêng là $2$ và $2$. Tổng thì đúng, nhưng tích là $4$ chứ không phải $3$. Nói chung, các số trên đường chéo chính không phải là trị riêng. Chúng chỉ có cùng tổng mà thôi.
 
 ## Hai, một, hoặc không có
 
-Với hai hàng, ta có một phương trình bậc hai, và số nghiệm tùy thuộc vào biệt thức, tức là số nằm dưới dấu căn: vết bình phương trừ $4$ lần định thức. Giáo sư đem ra thêm hai cỗ máy nữa. Một cỗ xô nghiêng chồng giấy, một cỗ quay mọi thứ một phần tư vòng.
+Với hai hàng, ta có một phương trình bậc hai. Viết $\operatorname{tr}$ cho vết thì hai nghiệm là $\tfrac12\bigl(\operatorname{tr}\pm\sqrt{\operatorname{tr}^2-4\det}\bigr)$, nên số nghiệm tùy thuộc vào biệt thức, tức là số nằm dưới dấu căn. Giáo sư đem ra thêm hai cỗ máy nữa. Một cỗ xô nghiêng chồng giấy, một cỗ quay mọi thứ một phần tư vòng.
 
 | Cỗ máy | Đa thức | Dưới dấu căn | Trị riêng thực |
 |---|:---:|---:|---|
@@ -118,17 +118,17 @@ Với hai hàng, ta có một phương trình bậc hai, và số nghiệm tùy 
 
 ## Máy lớn hơn, và một cái bẫy
 
-Với ba hàng cũng không phải nghĩ ra điều gì mới. Định thức của $\lambda I-A$ gồm những tích, mà $\lambda$ chỉ đứng trên đường chéo, mỗi hàng một lần. Vậy trong một tích có nhiều nhất ba chữ $\lambda$:
+Với ba hàng cũng không phải nghĩ ra điều gì mới. Định thức của $\lambda I-A$ là tổng của những tích, mỗi tích lấy ở mỗi hàng một số (xem mục 7.4), mà $\lambda$ chỉ đứng trên đường chéo chính, mỗi hàng một lần. Vậy trong một tích có nhiều nhất ba chữ $\lambda$:
 
 $$A=\begin{pmatrix}2&1&0\\1&3&1\\0&1&2\end{pmatrix},\qquad p_A(\lambda)=\lambda^3-7\lambda^2+14\lambda-8=(\lambda-1)(\lambda-2)(\lambda-4)$$
 
 ![Hình 6. Một cỗ máy có ba hàng. Đường cong cắt trục ở 1, 2 và 4.](figs/06-vi.svg)
 
-Máy có $n$ hàng thì đa thức có bậc $n$, mà một đa thức bậc $n$ có nhiều nhất $n$ nghiệm. Vậy có nhiều nhất $n$ trị riêng. Tổng và tích vẫn giữ lời: $1+2+4=2+3+2$.
+Máy có $n$ hàng thì đa thức có bậc $n$, mà một đa thức bậc $n$ có nhiều nhất $n$ nghiệm: mỗi nghiệm $\lambda_1$ cho phép tách ra một thừa số $(\lambda-\lambda_1)$, và mỗi thừa số dùng mất một bậc. Vậy có nhiều nhất $n$ trị riêng. Tổng và tích vẫn giữ lời: $1+2+4=2+3+2$.
 
-Có những cỗ máy không bắt ta làm gì cả. Nếu phía dưới đường chéo toàn số không thì định thức bằng tích các số trên đường chéo. Khi ấy đa thức tự tách thành những thừa số như $(\lambda-2)(\lambda-5)$, và trị riêng nằm ngay trên đường chéo, đúng chỗ Oliver mong.
+Có những cỗ máy không bắt ta làm gì cả. Nếu phía dưới đường chéo chính toàn số $0$ thì định thức bằng tích các số trên đường chéo chính (xem mục 7.3). Khi ấy đa thức tự tách thành những thừa số như $(\lambda-2)(\lambda-5)$, và trị riêng nằm ngay trên đường chéo chính, đúng chỗ Oliver mong.
 
-Chuyện đó làm cậu nảy ra một ý, và là một ý dở. Cậu vốn biết cách tạo ra số không ở dưới đường chéo: lấy một hàng trừ đi một bội của hàng khác, như khi giải hệ phương trình. Thế là cậu lấy hàng thứ hai trừ đi một nửa hàng thứ nhất:
+Chuyện đó làm cậu nảy ra một ý. Cậu vốn biết cách tạo ra số $0$ ở dưới đường chéo chính: lấy một hàng trừ đi một bội của hàng khác, như khi giải hệ phương trình. Thế là cậu lấy hàng thứ hai trừ đi một nửa hàng thứ nhất:
 
 | | Trước | Sau |
 |---|:---:|:---:|
@@ -166,17 +166,17 @@ Cuộc tìm kiếm bắt đầu từ những mũi tên và kết thúc ở hai c
 
 ## Bí mật toán học
 
-> Cho $A$ là ma trận $n\times n$. Số $\lambda$ là trị riêng của $A$ đúng khi $\det(A-\lambda I)=0$.
+> Cho $A$ là ma trận $n\times n$. Số $\lambda$ là trị riêng của $A$ khi và chỉ khi $\det(A-\lambda I)=0$.
 >
 > **Đa thức đặc trưng:** $p_A(\lambda)=\det(\lambda I-A)$. Nó bắt đầu bằng $\lambda^n$, và nghiệm của nó là các trị riêng, vậy có nhiều nhất $n$ trị riêng.
 >
-> **Hai hàng:** $p_A(\lambda)=\lambda^2-\operatorname{tr}(A)\,\lambda+\det A$, trong đó $\operatorname{tr}(A)$ là vết, tức là tổng các số trên đường chéo. Nếu hai nghiệm là $\lambda_1$ và $\lambda_2$ thì $\lambda_1+\lambda_2=\operatorname{tr}A$ và $\lambda_1\lambda_2=\det A$.
+> **Hai hàng:** $p_A(\lambda)=\lambda^2-\operatorname{tr}(A)\,\lambda+\det A$, trong đó $\operatorname{tr}(A)$ là vết, tức là tổng các số trên đường chéo chính. Nếu hai nghiệm là $\lambda_1$ và $\lambda_2$ thì $\lambda_1+\lambda_2=\operatorname{tr}A$ và $\lambda_1\lambda_2=\det A$.
 >
-> **Trị riêng thực khi có hai hàng:** có hai nếu $(\operatorname{tr}A)^2-4\det A$ dương, có một nếu bằng không, không có nếu âm.
+> **Trị riêng thực khi có hai hàng:** có hai nếu $(\operatorname{tr}A)^2-4\det A$ dương, có một nếu bằng $0$, không có nếu âm.
 >
-> **Ma trận tam giác:** trị riêng là các số trên đường chéo.
+> **Ma trận tam giác:** trị riêng là các số trên đường chéo chính.
 
-Nói bằng lời: lấy đường chéo trừ đi $\lambda$, hỏi khi nào diện tích bằng không, rồi giải ra $\lambda$. Sau đó thay từng nghiệm vào $(A-\lambda I)\mathbf v=\mathbf 0$ để tìm mũi tên.
+Nói bằng lời: lấy đường chéo chính trừ đi $\lambda$, hỏi khi nào diện tích bằng $0$, rồi giải ra $\lambda$. Sau đó thay từng nghiệm vào $(A-\lambda I)\mathbf v=\mathbf 0$ để tìm mũi tên.
 
 ## Sổ tay của Alice
 

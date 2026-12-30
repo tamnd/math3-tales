@@ -54,9 +54,9 @@ Oliver had been afraid that the arrows lived in all sorts of odd corners. The al
 
 $$A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v=\lambda\mathbf u+\lambda\mathbf v=\lambda(\mathbf u+\mathbf v)$$
 
-The sum lives in the same house. So does every multiple, and that includes the multiple with $0$, which is the zero vector on the mat. A set of arrows with this property is a **space**: a line through the origin, a plane through the origin, or something larger of the same kind. It is never half a line, and never two lines without what lies between them.
+The first step is the recipe of a matrix. It takes so much of each column and adds, so for a sum it may take the two shares one after the other (see tale 3.1). The sum lives in the same house. So does every multiple, and that includes the multiple with $0$, which is the zero vector on the mat. A set of arrows with this property is a **space**: a line through the origin, a plane through the origin, or something larger of the same kind. (If nobody lives there, it is only the mat.) It is never half a line, and never two lines without what lies between them.
 
-This is what makes a census possible. Nobody can count the arrows, but we can count the independent directions that are needed to reach them all. This number is the **dimension**. Behind Number Three one direction is enough, because every arrow there is a multiple of $(1,1)$. The voice behind the door was right. Oliver crossed out three hundred and twelve names and wrote "1".
+This is what makes a census possible. Nobody can count the arrows, but we can count the independent directions that are needed to reach them all. This number is the **dimension** (see tale 5.4). Behind Number Three one direction is enough, because every arrow there is a multiple of $(1,1)$. The voice behind the door was right. Oliver crossed out three hundred and twelve names and wrote "1".
 
 ## A house as large as a plane
 
@@ -76,7 +76,7 @@ Alice then stuck a straw into the dough at a slant. The straw was $(1,0,1)$, one
 
 ![Figure 3. On the left, two arrows of one family are added, and the sum stays in the family. On the right, the arrows come from two families, and the sum turns.](figs/03-en.svg)
 
-It was the same in the corridor. From Number Three take $(1,1)$ and from Number One take $(1,-1)$. Their sum $(2,0)$ goes to $(4,2)$ and has turned. **Within one family you may add as you like. Across two families the sum belongs to nobody.**
+It was the same in the corridor. From Number Three take $(1,1)$ and from Number One take $(1,-1)$. Their sum $(2,0)$ goes to $(4,2)$ and has turned. **Within one family you may add as you like. But add one arrow from each of two families, neither of them zero, and the sum belongs to no family.**
 
 | Machine | House | Who lives there | Dimension |
 |---|---:|---|---:|
@@ -110,7 +110,7 @@ $$-3\mathbf u-2\mathbf v=\mathbf 0$$
 
 Do it again with the number $3$, and $\mathbf v$ goes away as well. What remains is $3\mathbf u=\mathbf 0$. But $\mathbf u$ is not zero, so this cannot happen. The trick needs only that the numbers are different, because then the factors that are left over are never zero.
 
-From this comes the last rule of the census. Every house brings its own new directions, and a space with $n$ dimensions has only $n$ of them to give away. So the dimensions of all the eigenspaces together are at most $n$. The dough machine uses up its three with $2+1$. The green machine uses its two with $1+1$.
+From this comes the last rule of the census. Every house brings its own new directions, and a space with $n$ dimensions has room for only $n$ independent ones, as Chapter 5 has shown. So the dimensions of all the eigenspaces together are at most $n$. The dough machine uses up its three with $2+1$. The green machine uses its two with $1+1$.
 
 ## What a plate knows
 

@@ -23,7 +23,7 @@ Most arrows are not like that. Oliver put $(3,1)$ on the counter, a perfectly or
 
 $$\begin{pmatrix}3\\1\end{pmatrix}=2\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}1\\-1\end{pmatrix}$$
 
-There were two pieces of the first kind and one of the second. The first clerk took the $2$, puffed, and wrote down $6$. The second clerk took the $1$, considered it from every side, and wrote down $1$. At the last desk the parts were tied together again:
+How did she find the $2$ and the $1$? She wanted $a$ pieces of the first kind and $b$ of the second. The upper numbers say $a+b=3$ and the lower ones say $a-b=1$, so $a=2$ and $b=1$. The first clerk took the $2$, puffed, and wrote down $6$. The second clerk took the $1$, considered it from every side, and wrote down $1$. At the last desk the parts were tied together again:
 
 $$6\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}1\\-1\end{pmatrix}=\begin{pmatrix}7\\5\end{pmatrix}$$
 
@@ -31,7 +31,7 @@ The green machine gives $2\cdot3+1=7$ and $3+2\cdot1=5$. It is the same arrow.
 
 ![Figure 2. The arrow (3, 1) is two steps along the first friend and one step along the second. The machine multiplies the first part by 3 and leaves the second.](figs/02-en.svg)
 
-It has to be the same. A machine of this kind does to a sum what it does to the parts, so we may cut the arrow first and stretch afterwards. And on its own line, each part meets a machine that is only a number. The mixing was never inside the machine. It came from describing the arrow by steps to the east and to the north, when it would rather be described by steps along $\mathbf v_1$ and $\mathbf v_2$.
+It has to be the same. A matrix does to a sum what it does to the parts (see tale 3.1), so we may cut the arrow first and stretch afterwards. And on its own line, each part meets a machine that is only a number. The mixing was never inside the machine. It came from describing the arrow by steps to the east and to the north, when it would rather be described by steps along $\mathbf v_1$ and $\mathbf v_2$.
 
 ::: {.verse}
 **The Second Window**
@@ -62,11 +62,11 @@ We read this from the right, because the arrow stands on the right in $A\mathbf 
 
 ![Figure 3. The three desks in the order of the formula. The arrow comes in from the right and leaves on the left.](figs/03-en.svg)
 
-A matrix that can be written in this way is called **diagonalizable**, and to write it so is to **diagonalize** it. The word is long, but the idea is short: look at the machine from the directions of its own eigenvectors, and it does nothing but stretch.
+A matrix that can be written in this way is called **diagonalizable**, and to write it so is to **diagonalize** it. The idea is short: look at the machine from the directions of its own eigenvectors, and it does nothing but stretch.
 
-Why is the formula right? Compare $AP$ with $PD$, column by column. In $AP$ the machine is applied to $\mathbf v_1$ and to $\mathbf v_2$. In $PD$ these columns are multiplied by $3$ and by $1$. For eigenvectors that is the same thing, so $AP=PD$. Multiply both sides by $P^{-1}$ on the right, and there is $A=PDP^{-1}$.
+Why is the formula right? Compare $AP$ with $PD$, column by column. The columns of $AP$ are what the machine makes of the columns of $P$ (see tale 3.2), and these are $\mathbf v_1$ and $\mathbf v_2$. In $PD$ these columns are multiplied by $3$ and by $1$. For eigenvectors that is the same thing, so $AP=PD$. Multiply both sides by $P^{-1}$ on the right, and there is $A=PDP^{-1}$.
 
-On Tuesday the clerks changed seats for the sake of the view, and nobody told the girl with the knife. The $2$ was now multiplied by $1$ and the $1$ by $3$, so $(3,1)$ came out as $(5,-1)$, and the customers complained. The clerks may sit as they like, but each column of $P$ must stand in the same place as its number in $D$. The length of the columns is free. If we used $(5,5)$ in the place of $(1,1)$, the girl would count fewer pieces, and the result would not change.
+On Tuesday the clerks changed seats for the sake of the view, and nobody told the girl with the knife. The $2$ was now multiplied by $1$ and the $1$ by $3$, so $(3,1)$ came out as $(5,-1)$, and the customers complained. The clerks may sit as they like, but each column of $P$ must stand in the same place as its number in $D$. The length of a column is free, as long as it is not $0$. If we used $(5,5)$ in the place of $(1,1)$, the girl would count fewer pieces, and the result would not change.
 
 ## Ten machines for the price of one
 
@@ -102,11 +102,11 @@ Oliver now wanted to replace every machine in the shed by clerks. It would be qu
 
 If a machine has $n$ different eigenvalues, all is well, because eigenvectors with different eigenvalues are always independent. Two of them cannot share a line, since no line is stretched by two different numbers at once, and for more of them the same reason works step by step. But this is not necessary. The machine that doubles everything has only one eigenvalue, and yet it needs no cutting at all.
 
-The last two columns are there because people mix them up. To be undone, a machine must not have the eigenvalue $0$. To be done by clerks, it must have enough eigenvectors. The table shows that one has nothing to do with the other. A clerk who multiplies by zero is still a clerk, and an idle one.
+The last two columns are there because people mix them up. To be undone, a machine must not have the eigenvalue $0$. To be done by clerks, it must have enough eigenvectors. The table shows that one has nothing to do with the other. A clerk who multiplies by zero is still a clerk.
 
 ## Two rooms and a door
 
-On Thursday the stove in the front office went out, and the clerks found some work of their own. The front office had $26$ degrees and the back office $10$. The door between them stood open, and in each hour a fifth of the air changed sides:
+On Thursday the stove in the front office went out, and the clerks found some work of their own. The front office had $26$ degrees and the back office, which is just as large, had $10$. The door between them stood open, and in each hour a fifth of the air changed sides:
 
 $$M=\begin{pmatrix}0.8&0.2\\0.2&0.8\end{pmatrix}$$
 
@@ -135,8 +135,8 @@ On Friday the green machine came back, and the thin clerk was allowed to sit dow
 | Stay as they are. The clerks will do
 | Their hundred sums, each on his own,
 | And leave the neighbour's part alone.
-| But if too few good friends you find,
-| No desk can serve you of this kind.
+| But with too few good friends in town
+| The first desk pulls its shutter down.
 :::
 
 So the clerks can do the work of the machine, because it is not a mixture when you see it along its own arrows. Only the sideways push still troubled Alice. The push and the machine that doubles everything have one eigenvalue each. One of them has arrows in plenty, and the other has too few. If the number does not tell them apart, what does?

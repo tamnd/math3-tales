@@ -23,7 +23,7 @@ TEXT = {
                inn='trước: dài bằng nhau', outt='sau khi qua máy', back='phía bên kia', hatter='tiệm mũ',
                machines=['Tấm gương', 'Bóng giữa trưa', 'Xô nghiêng', 'Quay 1/4 vòng'], stay=['giữ 2 đường', 'giữ 2 đường', 'giữ 1 đường', 'không giữ đường nào'],
                axle='dọc theo trục', town='một thành phố', later='sau khi xoay', keep='λ = 1',
-               road=[('Mũi tên v', 'khác vector không'), ('Cỗ máy', 'tính Av'), ('Còn thẳng hàng?', 'các số cùng gấp λ lần'),
+               road=[('Mũi tên v', 'khác vector 0'), ('Cỗ máy', 'tính Av'), ('Còn thẳng hàng?', 'các số cùng gấp λ lần'),
                      ('Vector riêng', 'cùng cả đường thẳng'), ('Trị riêng λ', 'số lần gấp lên')],
                titles=['Một thị trấn vuông và chính nó khi bị kéo dài theo đường chéo', 'Năm mũi tên trước và sau khi qua máy',
                        'Mười hai mũi tên trên đường tròn và ảnh của chúng trên elip', 'Một mũi tên và việc sáu trị riêng làm với nó',

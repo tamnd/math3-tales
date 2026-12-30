@@ -23,7 +23,7 @@ Phần lớn mũi tên không được như thế. Oliver đặt lên quầy mũ
 
 $$\begin{pmatrix}3\\1\end{pmatrix}=2\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}1\\-1\end{pmatrix}$$
 
-Vậy là có hai khúc loại thứ nhất và một khúc loại thứ hai. Ông thứ nhất nhận số $2$, thở phì phò, viết ra số $6$. Ông thứ hai nhận số $1$, xem xét nó đủ mọi mặt, rồi viết ra số $1$. Ở bàn cuối, người ta buộc hai phần lại với nhau:
+Cô tìm ra số $2$ và số $1$ bằng cách nào? Cô cần $a$ khúc loại thứ nhất và $b$ khúc loại thứ hai. Hàng trên nói $a+b=3$, hàng dưới nói $a-b=1$, vậy $a=2$ và $b=1$. Ông thứ nhất nhận số $2$, thở phì phò, viết ra số $6$. Ông thứ hai nhận số $1$, xem xét nó đủ mọi mặt, rồi viết ra số $1$. Ở bàn cuối, người ta buộc hai phần lại với nhau:
 
 $$6\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}1\\-1\end{pmatrix}=\begin{pmatrix}7\\5\end{pmatrix}$$
 
@@ -31,7 +31,7 @@ Cỗ máy xanh thì cho $2\cdot3+1=7$ và $3+2\cdot1=5$. Vẫn là mũi tên ấ
 
 ![Hình 2. Mũi tên (3; 1) gồm hai bước theo người bạn thứ nhất và một bước theo người bạn thứ hai. Cỗ máy nhân phần thứ nhất với 3 và để yên phần thứ hai.](figs/02-vi.svg)
 
-Không thể khác được. Loại máy này làm gì với một tổng thì cũng làm đúng như thế với từng phần, nên ta được phép cắt trước rồi kéo sau. Mà trên đường thẳng riêng của mình, phần nào cũng chỉ gặp một con số. Sự lộn xộn chưa bao giờ nằm trong cỗ máy. Nó sinh ra vì ta cứ đo mũi tên bằng những bước về phía đông và phía bắc, trong khi mũi tên này muốn được đo bằng những bước theo $\mathbf v_1$ và $\mathbf v_2$.
+Không thể khác được. Ma trận làm gì với một tổng thì cũng làm đúng như thế với từng phần (xem mục 3.1), nên ta được phép cắt trước rồi kéo sau. Mà trên đường thẳng riêng của mình, phần nào cũng chỉ gặp một con số. Sự lộn xộn chưa bao giờ nằm trong cỗ máy. Nó sinh ra vì ta cứ đo mũi tên bằng những bước về phía đông và phía bắc, trong khi mũi tên này muốn được đo bằng những bước theo $\mathbf v_1$ và $\mathbf v_2$.
 
 ::: {.verse}
 **Ô cửa thứ hai**
@@ -54,7 +54,7 @@ Không thể khác được. Loại máy này làm gì với một tổng thì c
 
 ## Ba chiếc bàn xếp hàng
 
-Việc của cô gái ở bàn đầu và việc của bàn cuối cũng viết được thành ma trận. Xếp hai người bạn thành hai cột của ma trận $P$. Khi ấy $P$ là việc buộc gói: nó biến "hai khúc loại một, một khúc loại hai" thành mũi tên $(3;1)$. Ma trận nghịch đảo $P^{-1}$ là việc cắt gói ra. Ở giữa là hai ông nhân viên. Vì hai ông không bao giờ nói chuyện với nhau, ma trận $D$ của họ chỉ có số trên đường chéo, còn lại toàn số không:
+Việc của cô gái ở bàn đầu và việc của bàn cuối cũng viết được thành ma trận. Xếp hai người bạn thành hai cột của ma trận $P$. Khi ấy $P$ là việc buộc gói: nó biến "hai khúc loại một, một khúc loại hai" thành mũi tên $(3;1)$. Ma trận nghịch đảo $P^{-1}$ là việc cắt gói ra. Ở giữa là hai ông nhân viên. Vì hai ông không bao giờ nói chuyện với nhau, ma trận $D$ của họ chỉ có số trên đường chéo chính, còn lại toàn số $0$:
 
 $$P=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad D=\begin{pmatrix}3&0\\0&1\end{pmatrix},\qquad A=PDP^{-1}$$
 
@@ -64,9 +64,9 @@ Công thức này đọc từ phải sang trái. Trong $A\mathbf x=PDP^{-1}\math
 
 Ma trận nào viết được như thế gọi là ma trận **chéo hóa được**, và viết nó ra như thế gọi là **chéo hóa** nó. Tên nghe lạ tai, nhưng ý thì ngắn: nhìn cỗ máy theo hướng các vector riêng của nó, ta thấy nó chỉ biết kéo giãn.
 
-Vì sao công thức đúng? Hãy so $AP$ với $PD$, từng cột một. Trong $AP$, cỗ máy tác dụng lên $\mathbf v_1$ và $\mathbf v_2$. Trong $PD$, hai cột ấy được nhân với $3$ và $1$. Với vector riêng, hai việc đó là một, vậy $AP=PD$. Nhân cả hai vế với $P^{-1}$ ở bên phải, ta được $A=PDP^{-1}$.
+Vì sao công thức đúng? Hãy so $AP$ với $PD$, từng cột một. Các cột của $AP$ là kết quả khi cho các cột của $P$ qua máy (xem mục 3.2), mà các cột ấy là $\mathbf v_1$ và $\mathbf v_2$. Trong $PD$, hai cột ấy được nhân với $3$ và $1$. Với vector riêng, hai việc đó là một, vậy $AP=PD$. Nhân cả hai vế với $P^{-1}$ ở bên phải, ta được $A=PDP^{-1}$.
 
-Hôm thứ Ba, hai ông đổi chỗ cho nhau để ngắm cảnh, mà chẳng ai báo cho cô gái cầm dao. Thế là số $2$ bị nhân với $1$, số $1$ bị nhân với $3$, mũi tên $(3;1)$ trở ra thành $(5;-1)$, và khách phàn nàn. Hai ông muốn ngồi thế nào cũng được, nhưng mỗi cột của $P$ phải đứng đúng vị trí của trị riêng tương ứng trong $D$. Còn độ dài của các cột thì tùy ý. Nếu dùng $(5;5)$ thay cho $(1;1)$, cô gái sẽ đếm được ít khúc hơn, mà kết quả không đổi.
+Hôm thứ Ba, hai ông đổi chỗ cho nhau để ngắm cảnh, mà chẳng ai báo cho cô gái cầm dao. Thế là số $2$ bị nhân với $1$, số $1$ bị nhân với $3$, mũi tên $(3;1)$ trở ra thành $(5;-1)$, và khách phàn nàn. Hai ông muốn ngồi thế nào cũng được, nhưng mỗi cột của $P$ phải đứng đúng vị trí của trị riêng tương ứng trong $D$. Còn độ dài của mỗi cột thì tùy ý, miễn là khác $0$. Nếu dùng $(5;5)$ thay cho $(1;1)$, cô gái sẽ đếm được ít khúc hơn, mà kết quả không đổi.
 
 ## Mười cỗ máy giá bằng một
 
@@ -86,7 +86,7 @@ Giữa hai vòng, gói hàng vừa được buộc xong đã bị đem về bàn
 | 3 | 54 | 1 | (55; 53) |
 | 10 | 118.098 | 1 | (118.099; 118.097) |
 
-Với mười vòng, ông thứ nhất chỉ cần tính $2\cdot3^{10}=118\,098$. Nói chung $A^k=PD^kP^{-1}$, mà muốn lũy thừa $D$ thì chỉ việc lũy thừa từng số trên đường chéo. Bảng này còn cho thấy mũi tên đang đi về đâu. Phần thứ hai vẫn bé như cũ trong khi phần thứ nhất cứ lớn mãi, nên mũi tên càng lúc càng ngả sát về đường thẳng của $\mathbf v_1$.
+Với mười vòng, ông thứ nhất chỉ cần tính $2\cdot3^{10}=118\,098$. Nói chung $A^k=PD^kP^{-1}$, mà muốn lũy thừa $D$ thì chỉ việc lũy thừa từng số trên đường chéo chính. Bảng này còn cho thấy mũi tên đang đi về đâu. Phần thứ hai vẫn bé như cũ trong khi phần thứ nhất cứ lớn mãi, nên mũi tên càng lúc càng ngả sát về đường thẳng của $\mathbf v_1$.
 
 ## Khi không đủ bạn
 
@@ -106,7 +106,7 @@ Có hai cột cuối trong bảng là vì người ta hay lẫn chúng với nha
 
 ## Hai căn phòng và một cánh cửa
 
-Hôm thứ Năm, lò sưởi ở phòng ngoài tắt, và hai ông tự tìm ra việc cho mình. Phòng ngoài đang $26$ độ, phòng trong $10$ độ. Cánh cửa ở giữa để ngỏ, và cứ mỗi giờ lại có một phần năm không khí hai bên đổi chỗ cho nhau:
+Hôm thứ Năm, lò sưởi ở phòng ngoài tắt, và hai ông tự tìm ra việc cho mình. Phòng ngoài đang $26$ độ, phòng trong rộng đúng bằng phòng ngoài thì $10$ độ. Cánh cửa ở giữa để ngỏ, và cứ mỗi giờ lại có một phần năm không khí hai bên đổi chỗ cho nhau:
 
 $$M=\begin{pmatrix}0{,}8&0{,}2\\0{,}2&0{,}8\end{pmatrix}$$
 
@@ -127,14 +127,14 @@ Hôm thứ Sáu, cỗ máy xanh trở về, và ông nhân viên gầy được 
 ::: {.verse}
 **Nội quy ba chiếc bàn**
 
-| Bàn đầu cắt gọn từng phần,
-|     Bàn hai chỉ việc đem nhân, chuyển liền.
-| Bàn ba buộc lại vẹn tuyền,
-|     Đọc từ bên phải đọc lên, đừng nhầm.
-| Trăm vòng vẫn chỉ âm thầm
-|     Hai ông ngồi tính, tay cầm bút thôi.
-| Bạn thân mà thiếu, than ôi,
-|     Bàn đầu chẳng có ai ngồi, đành thua.
+| Bàn đầu cắt gói làm đôi,
+|     Bàn hai, hai vị chỉ ngồi nhân thôi.
+| Bàn ba buộc lại là rồi,
+|     Nhớ từ bên phải mà coi sang dần.
+| Trăm vòng, cắt chỉ một lần,
+|     Buộc thì một bận, còn nhân một lèo.
+| Nếu mà thiếu bạn đi theo,
+|     Bàn đầu đành đóng, chỉ treo biển chờ.
 :::
 
 Vậy là hai ông nhân viên làm được việc của cỗ máy, vì khi nhìn theo những mũi tên của chính nó, cỗ máy chẳng trộn lẫn gì cả. Alice chỉ còn băn khoăn về máy xô nghiêng. Máy xô nghiêng và máy gấp đôi, mỗi cỗ chỉ có một trị riêng. Vậy mà một cỗ thừa vector riêng, còn cỗ kia thì thiếu. Con số đã không phân biệt được chúng thì cái gì phân biệt được?
@@ -143,13 +143,13 @@ Vậy là hai ông nhân viên làm được việc của cỗ máy, vì khi nh�
 
 > Ma trận $A$ cỡ $n\times n$ gọi là **chéo hóa được** nếu $A=PDP^{-1}$, với $D$ là ma trận đường chéo và $P$ là ma trận có nghịch đảo.
 >
-> **Khi nào:** đúng khi $A$ có $n$ vector riêng độc lập tuyến tính. Chúng là các cột của $P$, còn các trị riêng tương ứng nằm trên đường chéo của $D$ theo cùng thứ tự.
+> **Khi nào:** khi và chỉ khi $A$ có $n$ vector riêng độc lập tuyến tính. Chúng là các cột của $P$, còn các trị riêng tương ứng nằm trên đường chéo chính của $D$ theo cùng thứ tự.
 >
 > **Đủ nhưng không cần:** nếu $A$ có $n$ trị riêng khác nhau thì $A$ chéo hóa được.
 >
 > **Lũy thừa:** $A^k=PD^kP^{-1}$. Nếu $\mathbf x=c_1\mathbf v_1+\dots+c_n\mathbf v_n$ thì $A^k\mathbf x=c_1\lambda_1^k\mathbf v_1+\dots+c_n\lambda_n^k\mathbf v_n$.
 
-Hãy đọc $PDP^{-1}$ từ phải sang trái: cắt thành từng phần, kéo giãn từng phần, buộc lại. Ma trận đường chéo có số không ở mọi chỗ ngoài đường chéo, nên mỗi số trên đó làm việc một mình.
+Hãy đọc $PDP^{-1}$ từ phải sang trái: cắt thành từng phần, kéo giãn từng phần, buộc lại. Ma trận đường chéo có số $0$ ở mọi chỗ ngoài đường chéo chính, nên mỗi số trên đó làm việc một mình.
 
 ## Sổ tay của Alice
 
@@ -175,6 +175,6 @@ Hãy đọc $PDP^{-1}$ từ phải sang trái: cắt thành từng phần, kéo 
 
 ## Ghi chú lịch sử
 
-**Trước khi có ma trận.** Năm 1826, Augustin Louis Cauchy nghiên cứu những biểu thức bậc hai, chẳng hạn $2x^2+2xy+2y^2$. Ông tìm những hướng mới để số hạng hỗn hợp $xy$ biến mất, và nhờ đó tìm ra trị riêng, rồi chéo hóa được cái mà ông gọi là "tableau", nghĩa là một bảng số. Ông còn chứng minh rằng bảng số thực nào có hai bên đường chéo giống nhau thì luôn làm được như vậy. Theo các nhà viết sử của MacTutor, cả ông lẫn Jacques Sturm đều không nhận ra những ý tưởng ấy tổng quát đến mức nào. Bài khảo cứu về lý thuyết ma trận của Arthur Cayley mãi đến năm 1858 mới ra đời. Vậy là hai ông nhân viên đã ngồi làm việc hơn ba mươi năm trước khi có người mô tả cỗ máy cho đàng hoàng.
+**Trước khi có ma trận.** Năm 1826, Augustin Louis Cauchy nghiên cứu những biểu thức bậc hai, chẳng hạn $2x^2+2xy+2y^2$. Ông tìm những hướng mới để số hạng hỗn hợp $xy$ biến mất, và nhờ đó tìm ra trị riêng, rồi chéo hóa được cái mà ông gọi là "tableau", nghĩa là một bảng số. Ông còn chứng minh rằng bảng số thực nào có hai bên đường chéo chính giống nhau thì luôn làm được như vậy. Theo các nhà viết sử của MacTutor, cả ông lẫn Jacques Sturm đều không nhận ra những ý tưởng ấy tổng quát đến mức nào. Bài khảo cứu về lý thuyết ma trận của Arthur Cayley mãi đến năm 1858 mới ra đời. Vậy là hai ông nhân viên đã ngồi làm việc hơn ba mươi năm trước khi có người mô tả cỗ máy cho đàng hoàng.
 
 *Nguồn: MacTutor, "Matrices and determinants".*

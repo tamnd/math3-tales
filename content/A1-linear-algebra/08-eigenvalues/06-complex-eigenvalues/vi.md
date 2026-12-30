@@ -38,7 +38,7 @@ Muốn là vector riêng thì vào theo đường thẳng nào phải ra theo đ
 
 Bây giờ hãy xét hai lần qua cổng liền nhau. Hai lần là nửa vòng, mà quay nửa vòng thì mũi tên $\mathbf v$ nào cũng thành $-\mathbf v$. Việc này thì có con số hẳn hoi, dùng chung cho mọi mũi tên, là $-1$. Vậy qua cổng hai lần chính là số $-1$. Nếu qua cổng một lần cũng là một con số, thì con số ấy nhân hai lần liền phải thành $-1$. Cái nhãn đòi đúng điều đó.
 
-## Một bước phía trên số không
+## Một bước phía trên số $0$
 
 Một số như thế nằm ở đâu? Hãy vẽ trục số quen thuộc và đặt ngón tay lên số $1$. Nhân với $-1$ thì ngón tay sang đến số $-1$. Ta có thể coi đó là một cú nhảy. Ta cũng có thể coi đó là nửa vòng quay quanh số $0$, và nửa vòng thì chia làm hai lượt được. Hết lượt đầu, ngón tay không còn ở trên trục số nữa. Nó ở phía trên số $0$ một bước. Con số ở chỗ ấy tên là $i$.
 
@@ -78,7 +78,7 @@ Trong thị trấn còn mấy cái cổng tròn nữa, có cái làm người ta
 
 $$C=\begin{pmatrix}a&-b\\b&a\end{pmatrix},\qquad\lambda=a\pm bi$$
 
-Mũi tên $(1;0)$ đi đến $(a;b)$, đúng chỗ của số $a+bi$ trên mặt phẳng. Khoảng cách từ đó đến số $0$ là $r=\sqrt{a^2+b^2}$, gọi là **môđun** của số phức. Góc hợp với tia đi từ $0$ qua $1$ là $\theta$. Cổng đối xử với mọi mũi tên như nhau: quay đi một góc $\theta$ và nhân độ dài với $r$.
+Mũi tên $(1;0)$ đi đến $(a;b)$, đúng chỗ của số $a+bi$ trên mặt phẳng. Khoảng cách từ đó đến số $0$ là $r=\sqrt{a^2+b^2}$, gọi là **môđun** của số phức. Góc hợp với tia đi từ $0$ qua $1$ là $\theta$. Mũi tên $(0;1)$ đi đến $(-b;a)$, tức là $(a;b)$ quay thêm một phần tư vòng. Vậy hai mũi tên ngắn ấy vẫn vuông góc và vẫn dài bằng nhau. Cả hình vuông giữa chúng quay đi một góc $\theta$ và to ra $r$ lần mà không méo, nên mũi tên nào cũng quay và dài ra như thế.
 
 | Cổng | Trị riêng | $r$ | $\theta$ | Độ dài 1 sau tám lần qua cổng |
 |---|---|---:|---:|---:|
@@ -92,11 +92,11 @@ Oliver cứ tưởng hễ trị riêng là số phức thì cỗ máy đưa ta �
 
 ## Lúc nào cũng có đôi
 
-Vì sao có $a+bi$ là lại có $a-bi$? Nhãn của một cỗ máy thực là một phương trình chỉ gồm số thực. Trong đó không có gì phân biệt được $i$ với $-i$, vì điều duy nhất ta biết về $i$ là $i^2=-1$, mà $-i$ cũng thế. Vậy nếu $a+bi$ là nghiệm thì ảnh của nó trong gương, $a-bi$, cũng là nghiệm. Hai số ấy gọi là hai số phức liên hợp.
+Vì sao có $a+bi$ là lại có $a-bi$? Hãy xem cổng làm to. Nhãn của nó ghi $\lambda^2-2\lambda+2=0$. Thay $1+i$ vào thì được $2i-2-2i+2=0$. Thay $1-i$ vào thì được đúng dòng ấy, chỉ có mỗi $i$ đổi thành $-i$, tức là $-2i-2+2i+2$, và cũng bằng $0$. Cỗ máy thực nào cũng thế. Nhãn của nó chỉ có số thực, còn khi tính ta chỉ dùng đến $i^2=-1$, mà $-i$ cũng có tính chất ấy. Vậy nếu $a+bi$ là nghiệm thì ảnh của nó trong gương, $a-bi$, cũng là nghiệm. Hai số ấy gọi là hai số phức liên hợp.
 
 ![Hình 5. Trị riêng của ba cái cổng. Số nào cũng có người anh em sinh đôi ở bên dưới trục số, và đường tròn nét đứt ngăn đôi vùng làm to với vùng làm nhỏ.](figs/05-vi.svg)
 
-Từ đó suy ra hai điều. Nếu cỗ máy có hai hàng thì tổng của cặp số là $2a$, tích là $a^2+b^2$, nên cứ xem vết và định thức là tìm được cả hai. Còn nếu số hàng là số lẻ thì xếp cặp thế nào cũng không hết. Ít nhất một trị riêng phải đứng một mình, và nó là số thực. Vì thế mọi phép quay trong không gian đều có trục. Quay quả bóng một phần tư vòng thì có một đường thẳng qua tâm vẫn ở nguyên chỗ cũ, và vì phép quay không đổi độ dài, cũng không biến vật nào thành ảnh trong gương của nó, trị riêng của đường thẳng ấy là $1$.
+Từ đó suy ra hai điều. Nếu cỗ máy có hai hàng thì tổng của cặp số là $2a$, tích là $a^2+b^2$, nên cứ xem vết và định thức là tìm được cả hai. Còn nếu số hàng là số lẻ thì xếp cặp thế nào cũng không hết. Ít nhất một trị riêng phải đứng một mình, và nó là số thực. Vì thế mọi phép quay trong không gian đều có trục. Hãy quay quả bóng một phần tư vòng. Ma trận có ba hàng, nên ít nhất một trị riêng là số thực. Nhân cả ba trị riêng thì được định thức. Với phép quay, định thức là $1$, vì thể tích không đổi và không có gì biến thành ảnh trong gương. Cặp số phức có tích $a^2+b^2=1$, vì độ dài không đổi. Vậy trị riêng thứ ba là $1$, và đường thẳng của nó là trục quay: mũi tên nào trên đó cũng nằm yên. Quay góc khác thì cũng vậy. Khi quay nửa vòng, cặp ấy là $-1$ và $-1$, tích vẫn bằng $1$.
 
 Lại thêm một điều nữa: từ nay không trị riêng nào bị thiếu. Dùng số phức thì cỗ máy $n$ hàng nào cũng có đúng $n$ trị riêng, miễn là nghiệm kép được tính hai lần. Chứng minh điều này là chuyện của một cuốn sách khác.
 
@@ -114,7 +114,7 @@ Nó chính là cổng tròn nhìn qua một ô kính méo. Cỗ máy thực hai 
 
 ## Chiếc xích đu dừng dần
 
-Những thứ đung đưa đều là cỗ máy loại này. Chiếc xích đu có vị trí và có tốc độ. Ở điểm thấp nhất, tốc độ lớn nhất mà độ lệch bằng không. Lát sau, độ lệch lớn nhất mà tốc độ bằng không. Vậy cặp (vị trí; tốc độ) cứ quay vòng vòng, và vì không khí cản lại, nó cũng nhỏ dần. Giả sử với đơn vị đo chọn cho tiện, mỗi giây cặp số ấy đi qua một cỗ máy có trị riêng $\pm0{,}95i$. Thế thì mỗi giây là một phần tư vòng, đu qua đu lại đủ một lượt mất bốn giây, và sau lượt ấy xích đu chỉ còn lên xa bằng $0{,}95^4\approx0{,}81$ lần lúc trước.
+Một vật đung đưa nhè nhẹ là một cỗ máy loại này. Chiếc xích đu có vị trí và có tốc độ. Ở điểm thấp nhất, tốc độ lớn nhất mà độ lệch bằng $0$. Lát sau, độ lệch lớn nhất mà tốc độ bằng $0$. Vậy cặp (vị trí; tốc độ) cứ quay vòng vòng, và vì không khí cản lại, nó cũng nhỏ dần. Giả sử với đơn vị đo chọn cho tiện, mỗi giây cặp số ấy đi qua một cỗ máy có trị riêng $\pm0{,}95i$. Thế thì mỗi giây là một phần tư vòng, đu qua đu lại đủ một lượt mất bốn giây, và sau lượt ấy xích đu chỉ còn lên xa bằng $0{,}95^4\approx0{,}81$ lần lúc trước.
 
 ![Hình 7. Độ lệch của xích đu theo từng giây. Góc quay cho biết một lượt đu mất bao lâu, môđun cho biết nó tắt nhanh hay chậm.](figs/07-vi.svg)
 
@@ -130,15 +130,15 @@ Oliver mở sổ ra, gạch hai chữ "không có" và viết "$i$ và $-i$". Tr
 **Lời của cái cổng**
 
 | Tìm ta trên trục, ích gì?
-|     Hai lần qua cổng, người thì ngược ngay.
-| Một lần là nửa việc này,
-|     Số i đứng ở tầng ngay trên đầu.
-| Âm i ở dưới tầng sâu,
-|     Máy toàn số thực, đi đâu cũng cùng.
-| Góc quay định nhịp xoay vòng,
-|     Môđun hơn một là phồng lớn lên.
-| Nhỏ hơn thì tắt dần thêm,
-|     Vừa tròn là một, quay êm suốt đời.
+|     Hai lần qua cổng, mặt thì ra sau.
+| Một lần là nửa, ở đâu?
+|     Số $i$ đứng đó, trên đầu số không.
+| Trừ $i$ ở dưới, soi chung,
+|     Máy toàn số thực thì cùng có đôi.
+| Góc cho biết nhịp quay rồi,
+|     Môđun hơn một thì người to ra.
+| Kém thì mỗi bước một nhòa,
+|     Bằng thì quay mãi, chẳng già, chẳng non.
 :::
 
 Vậy là cái cổng có những con số của nó. Chúng chỉ không nằm trên trục số, và vì $i^4=1$ nên cứ bốn lần là Euclid có sữa. Một bác nông dân tên Edmund đứng đợi sau con mèo từ nãy, tay kẹp cuốn sổ. Bác kể rằng lúc đầu bác chỉ có một đôi thỏ, còn bây giờ có bao nhiêu thì bác không dám chắc. Ở đây có cỗ máy nào tính được sang năm bác sẽ có mấy đôi không?
@@ -153,7 +153,7 @@ Vậy là cái cổng có những con số của nó. Chúng chỉ không nằm 
 >
 > **Đếm:** ma trận cỡ $n\times n$ có đúng $n$ trị riêng phức, tính cả bội.
 
-Dấu $\pm$ nghĩa là có hai số, một số lấy dấu cộng, một số lấy dấu trừ. Trong $(1;\mp i)$ thì thứ tự dấu ngược lại: mũi tên $(1;-i)$ đi với $a+bi$, mũi tên $(1;i)$ đi với $a-bi$. Thứ tự này đúng khi $b$ khác $0$.
+Dấu $\pm$ nghĩa là có hai số, một số lấy dấu cộng, một số lấy dấu trừ. Trong $(1;\mp i)$ thì thứ tự dấu ngược lại: mũi tên $(1;-i)$ đi với $a+bi$, mũi tên $(1;i)$ đi với $a-bi$. Thứ tự này khi và chỉ khi $b$ khác $0$.
 
 ## Sổ tay của Alice
 
@@ -179,6 +179,6 @@ Dấu $\pm$ nghĩa là có hai số, một số lấy dấu cộng, một số l
 
 ## Ghi chú lịch sử
 
-**Người đo đất tìm ra chỗ của số i.** Caspar Wessel là người Na Uy, làm nghề đo đất và vẽ bản đồ cho Viện Hàn lâm Đan Mạch. Cả đời ông viết đúng một bài báo toán. Bài được đọc trước Viện ngày 10 tháng 3 năm 1797, mà không phải do ông đọc, vì ông không phải là viện sĩ, rồi được in năm 1799. Trong đó lần đầu tiên số phức có một ý nghĩa hình học. Năm 1806, Jean Robert Argand tìm lại được ý ấy, và vì người ta đọc bài của Argand nên mặt phẳng số phức mang tên ông này. Mãi đến năm 1895 mới có người để ý đến bài của Wessel. Vậy là cái bậc phía trên số không đã được vẽ ra gần một trăm năm mà chẳng ai cảm ơn ông, người đã đến được đó nhờ nghề đo đất.
+**Người đo đất tìm ra chỗ của số i.** Caspar Wessel là người Na Uy, làm nghề đo đất và vẽ bản đồ cho Viện Hàn lâm Đan Mạch. Cả đời ông viết đúng một bài báo toán. Bài được đọc trước Viện ngày 10 tháng 3 năm 1797, mà không phải do ông đọc, vì ông không phải là viện sĩ, rồi được in năm 1799. Trong đó lần đầu tiên số phức có một ý nghĩa hình học. Năm 1806, Jean Robert Argand tìm lại được ý ấy, và vì người ta đọc bài của Argand nên mặt phẳng số phức mang tên ông này. Mãi đến năm 1895 mới có người để ý đến bài của Wessel. Vậy là cái bậc phía trên số $0$ đã được vẽ ra gần một trăm năm mà chẳng ai cảm ơn ông, người đã đến được đó nhờ nghề đo đất.
 
 *Nguồn: MacTutor, "Caspar Wessel".*

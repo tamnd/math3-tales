@@ -16,10 +16,18 @@ Before you touch anything, make a guess: how many such lines does the machine ha
 ::: {.play #rubber-sheet}
 ![](figs/play-still-en.svg)
 
-**The rubber sheet.** Choose a machine, guess the number of its lines, and look for them by turning the blue arrow. The button "One more pass" puts the orange arrow in again. On paper: draw a cross with east and north, choose an arrow $(x,y)$, and draw the arrow $(2x+y,\ x+2y)$ beside it. Try twelve directions, like the hours of a clock.
+**The rubber sheet.** Choose a machine, guess the number of its lines, and look for them by turning the blue arrow. The button "One more pass" puts the orange arrow in again. On paper: draw a cross with east and north, choose an arrow $(x,y)$, and draw the arrow that the table below makes of it. Try twelve directions, like the hours of a clock.
 :::
 
-Three things are worth finding. The crooked press has two lines, but they do not stand at a right angle. In the mirror one of the arrows comes out backwards, and it counts. And on the rubber map the button "One more pass" always takes you to the same line, unless you start exactly on the other one.
+| Machine | What it makes of $(x,y)$ |
+|---|---|
+| The rubber map | $(2x+y,\ x+2y)$ |
+| The sideways push | $(x+y,\ y)$ |
+| The mirror | $(x,\ -y)$ |
+| The crooked press | $(2x,\ x+y)$ |
+| The quarter turn | $(-y,\ x)$ |
+
+When you have found all the lines you can, look at three things more closely. Do the two lines of the crooked press stand at a right angle? What happens in the mirror to an arrow that points straight up, and does it count? And where does the button "One more pass" take you on the rubber map, if you press it again and again? The answers stand below the puzzles.
 
 ### Experiment 2. The stocking
 
@@ -47,7 +55,7 @@ You need three pots, a bag of dried beans, and a sheet of paper. Put 25 beans in
 - Second pot: do nothing.
 - Third pot: count the beans, and take one away for every five.
 
-If the number cannot be divided by five, round to the nearest bean. What do you think, how many beans will be in each pot after six rounds? Write it down before you start.
+If the number cannot be divided by five, round to the nearest bean. What do you think, how many beans will be in each pot after six rounds? Cover the table, and write your guess down before you start.
 
 | Round | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -57,7 +65,7 @@ If the number cannot be divided by five, round to the nearest bean. What do you 
 
 ![Figure 2. The beans in the three pots after each round.](figs/02-en.svg)
 
-The three pots together are one arrow with three numbers, and the round is a machine with the eigenvalues $1.2$, $1$ and $0.8$. A part with an eigenvalue above $1$ grows, with $1$ it stays as it is, and with a positive number below $1$ it dies out. At the start the first pot had 33 % of all beans, and after six rounds it has 70 %. If you had the patience and enough beans, its share would come as near to 100 % as you like, although nobody ever took a bean from the second pot. This is the power method, made of beans.
+The three pots together are one arrow with three numbers, and the round is a machine with the eigenvalues $1.2$, $1$ and $0.8$. A part with an eigenvalue above $1$ grows, with $1$ it stays as it is, and with a positive number below $1$ it dies out. (Real beans are rounded, so a very small heap stops getting smaller: two beans have no fifth to give away.) At the start the first pot had 33 % of all beans, and after six rounds it has 70 %. If you had the patience and enough beans, its share would come as near to 100 % as you like, although nobody ever took a bean from the second pot. This is the power method, made of beans.
 
 Now begin once more with the first pot empty. One bean for every five of nothing is nothing, and the first pot stays empty for ever. This time the second pot wins, with the eigenvalue $1$. A part that is missing at the start never comes in.
 
@@ -77,7 +85,7 @@ The first ones are easy. The last ones need two ideas at the same time.
 10. A locked machine has the eigenvalues $2$ and $-3$. Which one does the power method find, and what does the arrow do on the way? How do you find the other one without opening the machine?
 
 ::: {.answers}
-**Answers.** 1. $(1,0)$ with $3$ and $(0,1)$ with $-2$. The arrow $(1,1)$ goes to $(3,-2)$ and is not one. 2. $(1,1)$ goes to $(5,5)$, so $\lambda=5$. $(1,-2)$ goes to $(2,-4)$, so $\lambda=2$. $(1,0)$ goes to $(4,2)$ and has turned. 3. Two numbers with the sum $7$ and the product $10$ are $5$ and $2$. 4. Only one: $(1,0)$ and its multiples. Two would be needed, so it cannot be diagonalized. 5. $4I$, the machine that makes everything four times as large. For $D=4I$ we have $PDP^{-1}=4PP^{-1}=4I$, whatever $P$ is. 6. $(2,-1)=(1,1)+(1,-2)$. After three passes this is $125\,(1,1)+8\,(1,-2)=(133,109)$. 7. The eigenvalues are $1\pm i$. The machine stretches by $\sqrt2$ and turns by $45^\circ$. Eight times $45^\circ$ is a full turn, and $(\sqrt2)^8=16$, so the arrow is $(16,0)$. 8. The equation $\lambda^2-3\lambda+2=0$ has the solutions $1$ and $2$. The list is $1,3,7,15,31,\dots$, and $a_k=2^{k+1}-1$ if we begin to count at $k=0$. 9. From $A^2=A$ follows $\lambda^2=\lambda$, so only $0$ and $1$. The shadow at noon has both. 10. It finds $-3$, because $3$ is greater than $2$. The arrow turns to face the other way in each pass, and its line comes to rest. For the other one add twice the arrow that went in to the arrow that came out. This is $A+2I$, with the eigenvalues $4$ and $-1$. Now $4$ wins, and $4-2=2$.
+**Answers.** Experiment 1. The rubber map keeps two lines, the one at $45^\circ$ with $\lambda=3$ and the one at $-45^\circ$ with $\lambda=1$. The sideways push keeps only the east line, with $\lambda=1$. The mirror keeps the east line with $\lambda=1$ and the north line with $\lambda=-1$: the arrow that points up comes out backwards, but on its own line, so it counts. The crooked press keeps the line at $45^\circ$ with $\lambda=2$ and the north line with $\lambda=1$, and these two are not at a right angle. The quarter turn keeps none. On the rubber map "One more pass" takes you to the line at $45^\circ$, unless you start exactly on the other one. Puzzles. 1. $(1,0)$ with $3$ and $(0,1)$ with $-2$. The arrow $(1,1)$ goes to $(3,-2)$ and is not one. 2. $(1,1)$ goes to $(5,5)$, so $\lambda=5$. $(1,-2)$ goes to $(2,-4)$, so $\lambda=2$. $(1,0)$ goes to $(4,2)$ and has turned. 3. Two numbers with the sum $7$ and the product $10$ are $5$ and $2$. 4. Only one: $(1,0)$ and its multiples. Two would be needed, so it cannot be diagonalized. 5. $4I$, the machine that makes everything four times as large. For $D=4I$ we have $PDP^{-1}=4PP^{-1}=4I$, whatever $P$ is. 6. $(2,-1)=(1,1)+(1,-2)$. After three passes this is $125\,(1,1)+8\,(1,-2)=(133,109)$. 7. The eigenvalues are $1\pm i$. The machine stretches by $\sqrt2$ and turns by $45^\circ$. Eight times $45^\circ$ is a full turn, and $(\sqrt2)^8=16$, so the arrow is $(16,0)$. 8. The equation $\lambda^2-3\lambda+2=0$ has the solutions $1$ and $2$. The list is $1,3,7,15,31,\dots$, and $a_k=2^{k+1}-1$ if we begin to count at $k=0$. 9. From $A^2=A$ follows $\lambda^2=\lambda$, so only $0$ and $1$. The shadow at noon has both. 10. It finds $-3$, because $3$ is greater than $2$. The arrow turns to face the other way in each pass, and its line comes to rest. For the other one add twice the arrow that went in to the arrow that came out. This is $A+2I$, with the eigenvalues $4$ and $-1$. Now $4$ wins, and $4-2=2$.
 :::
 
 ## The notebook of the chapter
@@ -98,25 +106,20 @@ The first ones are easy. The last ones need two ideas at the same time.
 ::: {.verse}
 **What Was in the Drawer**
 
-| Most arrows lean, but some stay true.
-|     The true ones wear a number.
-| If that is nought, they're lost to view,
-|     Like spoons in kitchen lumber.
+| I went to the drawer for a spoon and some string
+|     And came on an arrow instead.
+| I pulled at a stocking. Most arrows would swing,
+|     But two of them went straight ahead.
 |
-| Subtract the number, and the square
-|     Falls flat: that is the sign.
-| Then find out all who live down there
-|     And count them, line by line.
+| Each of those two has a number to wear.
+|     Subtract it: the square will go flat.
+| Count up the arrows that vanish in there.
+|     If they are enough, then that's that.
 |
-| Enough of them? The work is light,
-|     Just multiply, no more.
-| Too few? You'll never set it right,
-|     And $k$ comes through the door.
-|
-| But if no arrow keeps its way,
-|     It's $i$ that turns the wheel.
-| Put in, take out, and day by day
-|     The strongest gets its meal.
+| If they're too few, there's a $k$ at the door.
+|     If there are none, $i$ turns the wheel.
+| Put in what comes out, and then do it once more:
+|     The strongest is what you'll reveal.
 :::
 
 ## The next door

@@ -75,7 +75,7 @@ The town has more round gates, and some of them change your size as well. They l
 
 $$C=\begin{pmatrix}a&-b\\b&a\end{pmatrix},\qquad\lambda=a\pm bi$$
 
-The arrow $(1,0)$ goes to $(a,b)$, which is the point where the number $a+bi$ lives. Its distance from $0$ is $r=\sqrt{a^2+b^2}$, called the **modulus**, and the angle that it makes with the line of $1$ is $\theta$. Every arrow is treated in the same way: it is turned by $\theta$ and becomes $r$ times as long.
+The arrow $(1,0)$ goes to $(a,b)$, which is the point where the number $a+bi$ lives. Its distance from $0$ is $r=\sqrt{a^2+b^2}$, called the **modulus**, and the angle that it makes with the line of $1$ is $\theta$. The arrow $(0,1)$ goes to $(-b,a)$, which is $(a,b)$ after a further quarter turn. So the two short arrows are still at a right angle and still equally long. The whole square between them is turned by $\theta$ and made $r$ times as large in one piece, and every arrow is carried along with it.
 
 | Gate | Eigenvalues | $r$ | $\theta$ | Length 1 after eight passes |
 |---|---|---:|---:|---:|
@@ -89,13 +89,13 @@ Oliver had expected that a complex eigenvalue always means going round in a circ
 
 ## Always in pairs
 
-Why does the number $a-bi$ always come with $a+bi$? The label of a real machine is an equation with real numbers only. Nothing in it can tell $i$ from $-i$, because all that we know about $i$ is $i^2=-1$, and that is true of $-i$ too. So if $a+bi$ solves the equation, its mirror image $a-bi$ does so as well.
+Why does the number $a-bi$ always come with $a+bi$? Take the growing gate. Its label says $\lambda^2-2\lambda+2=0$. Put in $1+i$, and you get $2i-2-2i+2=0$. Put in $1-i$, and you get the same line with every $i$ turned into $-i$, that is $-2i-2+2i+2$, and this is $0$ too. It is so for every real machine. Its label has real numbers only, and for the sums all that counts is $i^2=-1$, which is true of $-i$ as well. So if $a+bi$ solves the equation, its mirror image $a-bi$ does so too.
 
 ![Figure 5. The eigenvalues of the three gates. Each has its twin under the line, and the dashed circle divides growing from shrinking.](figs/05-en.svg)
 
-Two things follow. If a machine has two rows, the sum of the pair is $2a$ and the product is $a^2+b^2$, so you can read both numbers from the trace and the determinant. And if the number of rows is odd, the pairs cannot use up all the eigenvalues. One at least must stay alone, and it is real. That is why every turning in space has an axis. Turn a ball by a quarter turn. One line through its middle must keep its place, and since a turning changes no length and turns nothing into its mirror image, the number of this line is $1$.
+Two things follow. If a machine has two rows, the sum of the pair is $2a$ and the product is $a^2+b^2$, so you can read both numbers from the trace and the determinant. And if the number of rows is odd, the pairs cannot use up all the eigenvalues. One at least must stay alone, and it is real. That is why every turning in space has an axis. Turn a ball by a quarter turn. The matrix has three rows, so one number at least is real. Multiplied together, the three numbers give the determinant. For a turning this is $1$, because it changes no volume and makes no mirror image. The pair has the product $a^2+b^2=1$, because no length changes. So the third number is $1$, and its line is the axis: every arrow on it stays where it is. Any other angle gives the same result. In a half turn the pair is $-1$ and $-1$, with the product $1$ again.
 
-It also becomes true that nobody is ever missing. With complex numbers, every machine with $n$ rows has exactly $n$ eigenvalues, if a number that solves the equation twice is counted twice. The proof of this belongs to another book.
+And no number is missing any more. With complex numbers, every machine with $n$ rows has exactly $n$ eigenvalues, if a number that solves the equation twice is counted twice. The proof of this belongs to another book.
 
 ## A turn in disguise
 
@@ -111,7 +111,7 @@ It is the round gate, seen through a crooked window. The same holds for every re
 
 ## A swing that comes to rest
 
-Things that swing are such machines. A swing has a place and a speed. At the lowest point it has all its speed and no distance, a moment later all its distance and no speed. So the pair (place, speed) goes round and round, and since the air slows it down, it also shrinks. Suppose that in convenient units one second multiplies the pair by the matrix with the eigenvalues $\pm0.95i$. Then each second is a quarter turn, a whole swing takes four seconds, and after it the swing goes only $0.95^4\approx0.81$ times as far as before.
+A thing that swings gently is such a machine. A swing has a place and a speed. At the lowest point it has all its speed and no distance, a moment later all its distance and no speed. So the pair (place, speed) goes round and round, and since the air slows it down, it also shrinks. Suppose that in convenient units one second multiplies the pair by the matrix with the eigenvalues $\pm0.95i$. Then each second is a quarter turn, a whole swing takes four seconds, and after it the swing goes only $0.95^4\approx0.81$ times as far as before.
 
 ![Figure 7. How far the swing is from the middle, second by second. The angle gives the time of one swing, and the modulus tells how fast it dies away.](figs/07-en.svg)
 
@@ -131,13 +131,13 @@ Oliver opened the book again, crossed out "none" and wrote "$i$ and $-i$". Someb
 | Go through me twice, and then, my friend,
 |     You stand reversed, with minus sign.
 |
-| "So once is i, one step upstairs,
-|     And minus i, one step below.
+| "So once is $i$, one step upstairs,
+|     And minus $i$, one step below.
 | In real machines they live in pairs,
 |     And where one goes, the two must go.
 |
 | "The angle tells how fast you spin,
-|     The length, if you will grow or fade:
+|     The modulus, if you grow or fade:
 | Above one, out. Below one, in.
 |     At one, for ever on parade."
 :::

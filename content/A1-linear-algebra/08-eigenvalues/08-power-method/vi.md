@@ -15,7 +15,7 @@ Làm sao tìm được trị riêng lớn nhất, khi không ai được nhìn t
 
 ## Cái gì ra thì cho vào lại
 
-Vector riêng, như ta đã biết, là mũi tên mà cỗ máy chỉ làm cho dài ra hay ngắn lại, và trị riêng $\lambda$ là con số nhân vào độ dài ấy: $A\mathbf v=\lambda\mathbf v$. Bình thường ta có bốn con số của cỗ máy $A$ rồi giải một phương trình. Lần này ta chỉ có tiếng ụt ịt và mấy tờ giấy.
+Vector riêng, như ta đã biết, là mũi tên mà cỗ máy chỉ làm cho dài ra hay ngắn lại, và trị riêng $\lambda$ là con số nhân vào độ dài ấy: $A\mathbf v=\lambda\mathbf v$. Lần này không ai biết các con số của cỗ máy $A$. Ta chỉ có tiếng ụt ịt và mấy tờ giấy.
 
 Oliver cứ thế nhét tiếp. Ở cột thứ ba, Alice ghi thương của số thứ hai chia cho số thứ nhất.
 
@@ -28,7 +28,7 @@ Oliver cứ thế nhét tiếp. Ở cột thứ ba, Alice ghi thương của s�
 | 4 | (41; 40) | 0,976 | 2,929 |
 | 5 | (122; 121) | 0,992 | 2,976 |
 
-Các con số trên phiếu lớn lên chẳng nể nang ai. Nhưng hãy nhìn hai cột còn lại. Hai số trên cùng một phiếu gần bằng nhau, nghĩa là mũi tên ngả dần về phương của $(1;1)$. Và phiếu sau gấp gần ba lần phiếu trước.
+Các con số trên phiếu lớn rất nhanh. Nhưng hãy nhìn hai cột còn lại. Hai số trên cùng một phiếu gần bằng nhau, nghĩa là mũi tên ngả dần về phương của $(1;1)$. Và phiếu sau gấp gần ba lần phiếu trước.
 
 ![Hình 2. Năm phiếu đầu tiên vẽ thành mũi tên, tất cả đều vẽ dài bằng nhau. Chúng ngả về đường nét đứt của (1; 1), và bước sau nhỏ hơn bước trước.](figs/02-vi.svg)
 
@@ -49,7 +49,7 @@ Cách làm này gọi là **phương pháp lũy thừa**, vì sau $k$ lượt, t
 
 ## Cuộc đua của hai phần
 
-Tờ thông báo cấm Oliver chứ không cấm chúng ta, nên ta hãy ngó vào thùng một lần. Cỗ máy có hai hàng $(2;1)$ và $(1;2)$. Nó kéo $(1;1)$ dài gấp ba và để yên $(1;-1)$. Tờ phiếu nào cũng tách được thành một phần dọc theo $(1;1)$ và một phần dọc theo $(1;-1)$. Ở tờ phiếu đầu tiên của Oliver, hai phần bằng nhau:
+Tờ thông báo cấm Oliver chứ không cấm chúng ta, nên ta hãy ngó vào thùng một lần. Cỗ máy có hai hàng $(2;1)$ và $(1;2)$. Cỗ máy ấy kéo giãn $(1;1)$ gấp ba và để yên $(1;-1)$. Tờ phiếu nào cũng tách được thành một phần dọc theo $(1;1)$ và một phần dọc theo $(1;-1)$. Ở tờ phiếu đầu tiên của Oliver, hai phần bằng nhau:
 
 $$\begin{pmatrix}1\\0\end{pmatrix}=\tfrac12\begin{pmatrix}1\\1\end{pmatrix}+\tfrac12\begin{pmatrix}1\\-1\end{pmatrix}$$
 
@@ -57,11 +57,11 @@ Cỗ máy không trộn hai phần với nhau. Mỗi lượt, phần thứ nhấ
 
 $$\tfrac12\cdot3^k\begin{pmatrix}1\\1\end{pmatrix}+\tfrac12\cdot1^k\begin{pmatrix}1\\-1\end{pmatrix}$$
 
-Oliver thương phần thứ hai, cậu tưởng nó bị ăn mất rồi. Không phải. Nó vẫn lớn đúng như trên tờ phiếu đầu tiên, chính vì thế mà hai số trên phiếu nào cũng hơn kém nhau đúng $1$. Có điều phần thứ nhất đã lớn đến mức hơn kém $1$ hầu như không làm mũi tên lệch đi nữa. Vậy là mũi tên đến gần đường thẳng của $(1;1)$ bao nhiêu cũng được, mà không bao giờ nằm hẳn trên đó.
+Oliver tưởng phần thứ hai bị ăn mất rồi. Thật ra phần ấy vẫn lớn đúng như trên tờ phiếu đầu tiên, chính vì thế mà hai số trên phiếu nào cũng hơn kém nhau đúng $1$. Có điều phần thứ nhất đã lớn đến mức hơn kém $1$ hầu như không làm mũi tên lệch đi nữa. Vậy là mũi tên đến gần đường thẳng của $(1;1)$ bao nhiêu cũng được, mà không bao giờ nằm hẳn trên đó.
 
 ![Hình 3. Hai phần sau mỗi lượt. Phần màu xanh gấp ba. Phần màu cam giữ nguyên, chỉ có tỷ lệ của nó là nhỏ đi.](figs/03-vi.svg)
 
-Cỗ máy nào nhận nhiều số hơn thì có nhiều phần hơn, mỗi phần một trị riêng. Phần có trị riêng với giá trị tuyệt đối lớn nhất sẽ bỏ xa tất cả các phần khác.
+Cỗ máy nào nhận nhiều số hơn thì có nhiều phần hơn, mỗi vector riêng một phần, miễn là máy có đủ vector riêng (xem mục 8.4). Phần có trị riêng với giá trị tuyệt đối lớn nhất sẽ bỏ xa các phần khác.
 
 ## Cắt phiếu cho vừa khe
 
@@ -69,13 +69,13 @@ Cỗ máy nào nhận nhiều số hơn thì có nhiều phần hơn, mỗi ph�
 
 ## Một con số công bằng
 
-Giờ đến chuyện sơn. Nhét $(5;4)$ vào thì $(14;13)$ thò ra. Số thứ nhất gấp $2{,}8$ lần, số thứ hai gấp $3{,}25$ lần. Nếu là vector riêng thật thì hai tỷ số ấy phải bằng nhau. Mũi tên này mới chỉ gần đúng, nên hai con số của nó cãi nhau xem $\lambda$ là bao nhiêu, và phải có người đứng ra phân xử.
+Giờ đến chuyện sơn. Nhét $(5;4)$ vào thì $(14;13)$ thò ra. Số thứ nhất gấp $2{,}8$ lần, số thứ hai gấp $3{,}25$ lần. Nếu là vector riêng thật thì hai tỷ số ấy phải bằng nhau. Mũi tên này mới chỉ gần đúng, nên hai con số cãi nhau xem $\lambda$ là bao nhiêu.
 
 Người phân xử công bằng nhất là **thương Rayleigh**. Lấy mỗi số đi vào nhân với số đi ra ở cùng vị trí rồi cộng lại. Sau đó chia cho tổng bình phương của các số đi vào:
 
 $$R(\mathbf x)=\frac{\mathbf x\cdot A\mathbf x}{\mathbf x\cdot\mathbf x},\qquad\text{ở đây}\quad\frac{5\cdot14+4\cdot13}{5\cdot5+4\cdot4}=\frac{122}{41}\approx2{,}9756$$
 
-Công bằng ở chỗ nào? Trong tất cả các bội của $\mathbf x$, bội gần $A\mathbf x$ nhất chính là $R(\mathbf x)$ lần $\mathbf x$. Muốn tìm nó, từ đầu mũi tên $A\mathbf x$ ta hạ đường vuông góc xuống đường thẳng của $\mathbf x$. Còn khi $\mathbf x$ là vector riêng thì đầu mũi tên đã nằm sẵn trên đường thẳng ấy, và thương đúng bằng $\lambda$.
+Công bằng ở chỗ nào? Trong tất cả các bội của $\mathbf x$, bội gần $A\mathbf x$ nhất chính là $R(\mathbf x)$ lần $\mathbf x$. Muốn tìm nó, từ đầu mũi tên $A\mathbf x$ ta hạ đường vuông góc xuống đường thẳng của $\mathbf x$. Tích vô hướng, tức là tổng các tích của những số cùng vị trí, đo đúng cái bóng ấy (xem mục 1.4). Còn khi $\mathbf x$ là vector riêng thì đầu mũi tên đã nằm sẵn trên đường thẳng ấy, và thương đúng bằng $\lambda$.
 
 ![Hình 4. Phiếu x = (2; 1) và kết quả Ax = (5; 4). Bội gần nhất là 2,8 lần x, ở chân đường vuông góc.](figs/04-vi.svg)
 
@@ -105,27 +105,27 @@ Sáu giờ kém mười lăm, Oliver muốn làm lại từ đầu với một t
 
 "Đứng yên ngay rồi!" cậu reo lên. "Số cần tìm là một!" Rồi cậu nắn nót sơn số $1$ lên nắp thùng.
 
-Mũi tên đứng yên là thật, nên nó đúng là vector riêng, và $1$ đúng là trị riêng. Nhưng đó không phải trị riêng lớn nhất. Tờ phiếu của cậu không có chút phần nào dọc theo $(1;1)$, mà ba lần không thì vẫn là không. Người chạy nhanh nhất cũng không thắng được cuộc đua mà mình không có mặt. Đứng yên chứng tỏ mũi tên là vector riêng. Nó không chứng tỏ đó là vector riêng mạnh nhất.
+Mũi tên đứng yên là thật, nên nó đúng là vector riêng, và $1$ đúng là trị riêng. Nhưng đó không phải trị riêng lớn nhất. Tờ phiếu của cậu không có chút phần nào dọc theo $(1;1)$, mà $3\cdot0$ thì vẫn là $0$. Người chạy nhanh nhất cũng không thắng được cuộc đua mà mình không có mặt. Vậy đứng yên chỉ chứng tỏ được rằng mũi tên là một vector riêng.
 
-Cách chữa rất rẻ. Hãy gieo xúc xắc để chọn các số ban đầu, và làm hai lần. Chỉ cần một mẩu nhỏ của phần mạnh là đủ, vì mỗi lượt mẩu ấy lại gấp ba. Trong máy tính, sai số làm tròn thường vô tình đánh rơi vào đó một mẩu như thế, nhưng không nên trông cậy vào chuyện ấy.
+Cách chữa rất rẻ. Hãy gieo xúc xắc để chọn các số ban đầu, và làm hai lần. Chỉ cần một mẩu nhỏ của phần mạnh là đủ, vì mỗi lượt mẩu ấy lại gấp ba.
 
 Có hai cái thùng khác làm hỏng trò chơi theo kiểu khác. Ở cả hai thùng, không ai vượt lên dẫn đầu.
 
 ![Hình 6. Ba kiểu thất bại. Bên trái, phiếu đầu tiên không có phần mạnh. Ở giữa và bên phải, hai trị riêng lớn bằng nhau.](figs/06-vi.svg)
 
-Thùng ở giữa đổi chỗ hai số trên phiếu. Các trị riêng của nó là $1$ và $-1$, có giá trị tuyệt đối bằng nhau, nên mũi tên nhảy qua nhảy lại mãi. Thùng bên phải quay một phần tư vòng. Các trị riêng $i$ và $-i$ đều có môđun $1$, và mũi tên cứ đi vòng tròn mãi. Còn nếu chỉ có trị riêng âm thì không sao. Với $-3$ và $1$, mỗi lượt mũi tên quay ngược đầu lại, nhưng đường thẳng của nó vẫn dừng.
+Thùng ở giữa đổi chỗ hai số trên phiếu. Các trị riêng của nó là $1$ và $-1$, có giá trị tuyệt đối bằng nhau, nên mũi tên nhảy qua nhảy lại mãi. Thùng bên phải quay một phần tư vòng. Các trị riêng $i$ và $-i$ (xem mục 8.6) đều có môđun $1$, và mũi tên cứ đi vòng tròn mãi. Còn nếu chỉ có trị riêng âm thì không sao. Với $-3$ và $1$, mỗi lượt mũi tên quay ngược đầu lại, nhưng đường thẳng của nó vẫn dừng.
 
 ## Tìm những trị riêng khác
 
-Vậy trị riêng nhỏ hơn thì đành chịu mất sao? Không. Hãy lấy tờ phiếu đi ra trừ đi ba lần tờ phiếu đi vào. Đó là cỗ máy $A-3I$, và ta dùng được nó mà không phải bóc niêm phong. Các trị riêng của nó là $3-3=0$ và $1-3=-2$. Kẻ thắng cũ bị loại, kẻ thắng mới cho $-2$, và $-2+3=1$.
+Vậy trị riêng nhỏ hơn thì đành chịu mất sao? Không. Hãy lấy tờ phiếu đi ra trừ đi ba lần tờ phiếu đi vào. Đó là cỗ máy $A-3I$, và ta dùng được cỗ máy ấy mà không phải bóc niêm phong. Vector riêng nào cũng giữ đường thẳng của mình, chỉ có trị riêng bớt đi $3$: $3-3=0$ và $1-3=-2$. Kẻ thắng cũ bị loại, kẻ thắng mới cho $-2$, và $-2+3=1$.
 
-Khi được phép mở máy, ta còn cách hay hơn. Chọn một số $\sigma$ (đọc là "xích-ma") gần trị riêng cần tìm, rồi dùng nghịch đảo của $A-\sigma I$. Các trị riêng của nó là $1/(\lambda-\sigma)$, nên trị riêng nào gần $\sigma$ nhất sẽ hóa thành khổng lồ. Với $\sigma=0{,}9$, trị riêng $1$ của ta thành $10$, còn trị riêng $3$ thành $0{,}476$, nên mỗi lượt tỷ lệ phần sai được nhân với một số nhỏ hơn $0{,}05$. Cách này gọi là **lặp nghịch đảo**.
+Khi được phép mở máy, ta còn cách hay hơn. Chọn một số $\sigma$ (đọc là "xích-ma") gần trị riêng cần tìm, rồi dùng nghịch đảo của $A-\sigma I$, tức là cỗ máy làm ngược lại nó. Chỗ nào trước kia nhân với $\lambda-\sigma$ thì nay chia cho số ấy, vậy các trị riêng là $1/(\lambda-\sigma)$, và trị riêng nào gần $\sigma$ nhất sẽ hóa thành khổng lồ. Với $\sigma=0{,}9$, trị riêng $1$ của ta thành $10$, còn trị riêng $3$ thành $0{,}476$, nên mỗi lượt tỷ lệ phần sai được nhân với một số nhỏ hơn $0{,}05$. Cách này gọi là **lặp nghịch đảo**.
 
 ## Ai cần đến cái thùng niêm phong?
 
 "Chỉ hai tờ phiếu là đọc được cả cỗ máy," giáo sư nhận xét. "Nhét $(1;0)$ và $(0;1)$ vào thì có ngay hai cột của nó."
 
-Ông nói đúng. Một cái thùng mà mỗi phiếu chỉ có hai số thì chẳng có bí mật gì đáng mất công đến thế. Nhưng có những cỗ máy mà mỗi phiếu ghi một triệu số. Bảng đầy đủ sẽ có một triệu nhân một triệu ô, không ai viết nổi đa thức đặc trưng của nó, nói gì đến giải. Thường thì hầu hết các ô đều bằng không. Nếu mỗi hàng chỉ có mười ô khác không, một lượt chỉ tốn mười triệu phép nhân, và máy tính làm xong trong một cái chớp mắt. Những cỗ máy như thế không ai tháo ra cả. Người ta chỉ nhét phiếu vào. Mạng web là một cỗ máy như vậy: mỗi trang là một số trên phiếu, và vector riêng mạnh nhất cho biết trang nào quan trọng đến đâu. Ta sẽ gặp nó ở Chương 9.
+Ông nói đúng. Một cái thùng mà mỗi phiếu chỉ có hai số thì chẳng có bí mật gì đáng mất công đến thế. Nhưng có những cỗ máy mà mỗi phiếu ghi một triệu số. Bảng đầy đủ sẽ có một triệu nhân một triệu ô, không ai viết nổi đa thức đặc trưng của nó, nói gì đến giải. Thường thì hầu hết các ô đều là số $0$. Nếu mỗi hàng chỉ có mười ô khác $0$, một lượt chỉ tốn mười triệu phép nhân, và máy tính làm xong trong một cái chớp mắt. Những cỗ máy như thế không ai tháo ra cả. Người ta chỉ nhét phiếu vào. Mạng web là một cỗ máy như vậy: mỗi trang là một số trên phiếu, và vector riêng mạnh nhất cho biết trang nào quan trọng đến đâu. Ta sẽ gặp nó ở Chương 9.
 
 ## Con đường đã đi
 
@@ -146,7 +146,7 @@ Oliver cạo số $1$ đi và sơn số $3$. Sơn còn thừa một ít, nên c�
 |     Đổi tờ phiếu khác, chớ tin vội vàng.
 :::
 
-Cái thùng kịp chuyến tàu. Người ta chỉ biết về nó một con số và một phương, còn sáp niêm phong thì chưa ai đụng đến. Alice cất những tờ phiếu đã dùng vào túi. Nhưng nếu trong nhà không có cỗ máy nào thì sao? Với một chiếc tất, một cây bút và ba chậu đậu, em tìm được mấy vector riêng ngay tại nhà?
+Cái thùng kịp chuyến tàu. Người ta chỉ biết về nó một con số và một phương, còn sáp niêm phong thì chưa ai đụng đến. Alice cất những tờ phiếu đã dùng vào túi. Nhưng nếu trong nhà không có cỗ máy nào thì sao? Với một chiếc tất, một cây bút và ba chậu đậu, bạn tìm được mấy vector riêng ngay tại nhà?
 
 ## Bí mật toán học
 

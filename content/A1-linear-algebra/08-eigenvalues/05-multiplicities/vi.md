@@ -20,7 +20,7 @@ $$B=\begin{pmatrix}2&0\\0&2\end{pmatrix},\qquad T=\begin{pmatrix}2&1\\0&2\end{pm
 | Câu hỏi | Máy của bác thợ bánh $B$ | Máy của ông thợ may $T$ |
 |---|---|---|
 | Phương trình | $(\lambda-2)^2=0$ | $(\lambda-2)^2=0$ |
-| Tổng đường chéo (vết) | 4 | 4 |
+| Tổng đường chéo chính (vết) | 4 | 4 |
 | Định thức | 4 | 4 |
 | Đưa (1; 0) đến đâu | (2; 0) | (2; 0) |
 | Đưa (0; 1) đến đâu | (0; 2) | (1; 2) |
@@ -57,15 +57,15 @@ Máy của bác thợ bánh có hai ghế và hai khách. Máy của ông thợ 
 | Chiếc khăn nằm lặng lẽ.
 :::
 
-Bữa tối này có hai quy tắc. Quy tắc thứ nhất: bàn nào cũng có ít nhất một khách. Sở dĩ có cái bàn ấy là vì $\det(A-\lambda I)=0$, mà cỗ máy có định thức bằng không thì thế nào cũng đưa một mũi tên khác không về số không. Mũi tên đó chính là khách.
+Bữa tối này có hai quy tắc. Quy tắc thứ nhất: bàn nào cũng có ít nhất một khách. Sở dĩ có cái bàn ấy là vì $\det(A-\lambda I)=0$, mà cỗ máy có định thức bằng $0$ thì thế nào cũng đưa một mũi tên khác vector $\mathbf 0$ về vector $\mathbf 0$. Mũi tên đó chính là khách.
 
-Quy tắc thứ hai: khách không bao giờ nhiều hơn ghế. Giả sử có hai vị khách độc lập với nhau đến bàn Số Hai. Ta mô tả mọi mũi tên bằng những bước theo hai vị ấy, và nếu không gian còn chiều nào nữa thì thêm những bước theo vài hướng khác. Nhìn như vậy, trên hai hướng đầu cỗ máy chỉ biết nhân đôi, nên đường chéo của nó bắt đầu bằng $2$ và $2$, bên dưới toàn số không. Thế thì thừa số $(\lambda-2)$ có mặt trong phương trình ít nhất hai lần, vì thay cách mô tả không làm thay đổi phương trình. Nói gọn lại, khách nào đến cũng mang theo ghế của mình:
+Quy tắc thứ hai: khách không bao giờ nhiều hơn ghế. Giả sử có hai vị khách độc lập với nhau đến bàn Số Hai. Ta mô tả mọi mũi tên bằng những bước theo hai vị ấy, và nếu không gian còn chiều nào nữa thì thêm những bước theo vài hướng khác. Nhìn như vậy, trên hai hướng đầu cỗ máy chỉ biết nhân đôi, nên đường chéo chính của nó bắt đầu bằng $2$ và $2$, bên dưới toàn số $0$. Thế thì thừa số $(\lambda-2)$ có mặt trong phương trình ít nhất hai lần, vì thay cách mô tả không làm thay đổi định thức (xem mục 7.6), nên cũng không làm thay đổi phương trình. Nói gọn lại, khách nào đến cũng mang theo ghế của mình:
 
 $$1\le\text{bội hình học}\le\text{bội đại số}$$
 
 ## Khi ghế nào cũng có người
 
-Giờ ta nói được khi nào một cỗ máy **chéo hóa được**, nghĩa là có đủ vector riêng để tách mọi mũi tên ra thành từng phần. Cỗ máy $n$ hàng cần $n$ vector riêng độc lập tuyến tính. Nếu phương trình của nó chỉ có nghiệm thực thì cái nhãn kê ra tất cả $n$ ghế. Khách ở những bàn khác nhau thì luôn độc lập với nhau. Vậy cỗ máy chéo hóa được đúng khi ghế nào cũng có người ngồi. Còn một ghế trống thì nó **không chéo hóa được**. Tiếng Anh gọi cỗ máy như thế là "defective", nghĩa là thiếu, nhưng nó chỉ thiếu khách chứ không hỏng hóc gì.
+Giờ ta nói được khi nào một cỗ máy **chéo hóa được**, nghĩa là có đủ vector riêng để tách mọi mũi tên ra thành từng phần. Cỗ máy $n$ hàng cần $n$ vector riêng độc lập tuyến tính. Nếu phương trình của nó chỉ có nghiệm thực thì cái nhãn kê ra tất cả $n$ ghế. Khách ở những bàn khác nhau thì luôn độc lập với nhau. Vậy cỗ máy chéo hóa được khi và chỉ khi ghế nào cũng có người ngồi. Còn một ghế trống thì nó **không chéo hóa được**. Tiếng Anh gọi cỗ máy như thế là "defective", nghĩa là thiếu, nhưng nó chỉ thiếu khách chứ không hỏng hóc gì.
 
 | Cỗ máy | Bàn số | Ghế | Khách | Chéo hóa được? |
 |---|---:|---:|---:|---|
@@ -82,7 +82,7 @@ Mà phải nhìn cho kỹ, vì không phải lúc nào ghế trống cũng dễ 
 
 $$H=\begin{pmatrix}3&1\\-1&1\end{pmatrix}$$
 
-Vết của nó là $4$, định thức là $3\cdot1-1\cdot(-1)=4$, nên nhãn vẫn là $(\lambda-2)^2=0$. Bớt $2$ ở mỗi số trên đường chéo. Hàng đầu nói $x+y=0$, hàng sau nói $-x-y=0$, cũng thế thôi, và chỉ có một khách là $(1;-1)$. Lúc nào cũng đếm khách theo một cách: giải hệ $(A-\lambda I)\mathbf v=\mathbf 0$ rồi đếm số hướng tự do.
+Vết của nó là $4$, định thức là $3\cdot1-1\cdot(-1)=4$, nên nhãn vẫn là $(\lambda-2)^2=0$. Bớt $2$ ở mỗi số trên đường chéo chính. Hàng đầu nói $x+y=0$, hàng sau nói $-x-y=0$, cũng thế thôi, và chỉ có một khách là $(1;-1)$. Lúc nào cũng đếm khách theo một cách: giải hệ $(A-\lambda I)\mathbf v=\mathbf 0$ rồi đếm số hướng tự do.
 
 ## Người khách thứ hai ở đâu
 
@@ -90,7 +90,7 @@ Alice không ưa cái ghế trống. Cô sửa một con số trong máy của �
 
 $$\begin{pmatrix}2&1\\0&2+\varepsilon\end{pmatrix}$$
 
-Bây giờ có hai số khác nhau là $2$ và $2+\varepsilon$, và có hai khách là $(1;0)$ và $(1;\varepsilon)$. Người khách thứ hai không hề trốn dưới gầm bàn. Khi $\varepsilon$ nhỏ dần, mũi tên thứ hai hạ xuống sát mũi tên thứ nhất như lưỡi kéo khép lại, và khi $\varepsilon$ bằng $0$ thì hai mũi tên thành một.
+Bây giờ có hai số khác nhau là $2$ và $2+\varepsilon$, và có hai khách là $(1;0)$ và $(1;\varepsilon)$. Có thể thử lại người khách thứ hai: cỗ máy đưa mũi tên ấy đến $(2+\varepsilon;\ 2\varepsilon+\varepsilon^2)$, đúng bằng $2+\varepsilon$ lần mũi tên cũ. Khi $\varepsilon$ nhỏ dần, mũi tên thứ hai hạ xuống sát mũi tên thứ nhất như lưỡi kéo khép lại, và khi $\varepsilon$ bằng $0$ thì hai mũi tên thành một.
 
 ![Hình 4. Vector riêng thứ hai khi ε = 1, khi ε = 0,5, khi ε = 0,1, và cuối cùng khi ε = 0.](figs/04-vi.svg)
 
@@ -109,15 +109,15 @@ Liệu ta vẫn biết được sau một trăm lần qua máy thì ra gì chăn
 | 4 | 32 | 16 | 2 |
 | 5 | 80 | 32 | 2,5 |
 
-Số thứ hai cứ gấp đôi, đúng như mong đợi. Số thứ nhất cũng gấp đôi, nhưng mỗi lần lại được số thứ hai cho thêm quà. Sau $k$ lần nó đã nhận $k$ món, và món nào đến lúc này cũng lớn bằng nhau, bằng $2^{k-1}$:
+Số thứ hai cứ gấp đôi, đúng như mong đợi. Số thứ nhất cũng gấp đôi, nhưng mỗi lần lại được số thứ hai cho thêm quà. Sau $k$ lần nó đã nhận $k$ món. Món nhận sớm thì nhỏ nhưng được gấp đôi nhiều lần. Món nhận muộn thì lớn nhưng ít được gấp đôi. Vì vậy cuối cùng món nào cũng bằng nhau, bằng $2^{k-1}$. Chẳng hạn sau 3 lần, số thứ nhất đã nhận $1$, $2$ và $4$, đến lúc này đều thành $4$, cộng lại là $12$. Nói chung:
 
 $$T^k=\begin{pmatrix}2^k&k\,2^{k-1}\\0&2^k\end{pmatrix}$$
 
-Vậy là có thêm một thừa số mới, thừa số $k$. Thấy nó là biết có ghế trống. Mũi tên ngả dần về phía vị khách duy nhất, nhưng cứ thong thả mà ngả, vì mỗi lần qua máy thương số ở cột cuối chỉ tăng $0{,}5$.
+Vậy là có thêm một thừa số mới, thừa số $k$. Thấy nó là biết có ghế trống. Mũi tên ngả dần về phía vị khách duy nhất, nhưng ngả chậm, vì mỗi lần qua máy thương số ở cột cuối chỉ tăng $0{,}5$.
 
 ![Hình 5. Hướng của mũi tên (0; 1) sau 0 đến 8 lần qua máy của ông thợ may. Nó tiến gần đường thẳng của (1; 0), mỗi bước lại ngắn hơn bước trước.](figs/05-vi.svg)
 
-$T$ cũng chẳng phải trường hợp kỳ quặc cá biệt. Nhìn theo $(1;-1)$ và $(1;0)$ thì cỗ máy $H$ ban nãy chính là $T$. Nói chung, cỗ máy nào có toàn trị riêng thực cũng mô tả lại được sao cho các trị riêng nằm trên đường chéo, ngoài ra toàn số không, chỉ trừ vài số một nằm sát phía trên đường chéo, cứ mỗi ghế trống một số. Đó gọi là **dạng Jordan**. Chứng minh thì để dành cho một cuốn sách sau, còn tên thì cứ biết từ bây giờ.
+$T$ cũng chẳng phải trường hợp kỳ quặc cá biệt. Nhìn theo $(1;-1)$ và $(1;0)$ thì cỗ máy $H$ ban nãy chính là $T$. Nói chung, cỗ máy nào có toàn trị riêng thực cũng mô tả lại được sao cho các trị riêng nằm trên đường chéo chính, ngoài ra toàn số $0$, chỉ trừ vài số $1$ nằm sát phía trên đường chéo chính, cứ mỗi ghế trống một số. Đó gọi là **dạng Jordan**. Chứng minh thì để dành cho một cuốn sách sau, còn tên thì cứ biết từ bây giờ.
 
 ## Cánh cửa đóng êm
 
@@ -125,7 +125,7 @@ Phía trên nhiều cánh cửa có gắn một cỗ máy thiếu khách như th
 
 $$\begin{pmatrix}0&1\\-1&-2\end{pmatrix},\qquad(\lambda+1)^2=0$$
 
-Ở số $-1$ có hai ghế và một khách là $(1;-1)$. Mở cửa ra một khoảng bằng $1$ rồi buông tay, sau thời gian $t$ cửa còn mở $(1+t)e^{-t}$. Phần $e^{-t}$ là do số $-1$, còn chữ $t$ đứng cạnh là món quà của chiếc ghế trống. Chương 9 sẽ kể cách tìm ra những công thức như vậy.
+Ở số $-1$ có hai ghế và một khách là $(1;-1)$. Mở cửa ra một khoảng bằng $1$ rồi buông tay, sau thời gian $t$ cửa còn mở $(1+t)e^{-t}$. Phần $e^{-t}$, cứ mỗi giây lại nhỏ đi cùng một số lần, là do số $-1$, còn chữ $t$ đứng cạnh là món quà của chiếc ghế trống. Chương 9 sẽ kể cách tìm ra những công thức như vậy.
 
 ![Hình 6. Ba cánh cửa cùng được mở ra một khoảng bằng 1 rồi buông tay. Hãm yếu thì cửa đu qua đu lại, hãm mạnh thì cửa bò rất lâu, ở giữa là mức hãm có chiếc ghế trống.](figs/06-vi.svg)
 
@@ -140,14 +140,14 @@ Bác thợ bánh nhận thùng bên trái, ông thợ may nhận thùng bên ph�
 ::: {.verse}
 **Cái nhãn nói gì**
 
-| Nhãn kia cho biết ghế ngồi,
-|     Còn bao nhiêu khách, nhãn thôi, không bàn.
-| Giải xong hệ ấy rõ ràng,
-|     Đếm xem mấy hướng, mấy đàng tự do.
-| Khách không nhiều ghế, đừng lo,
-|     Ít ra một vị đến cho ấm bàn.
-| Đủ người, chéo hóa nhẹ nhàng,
-|     Thiếu người, k lại chen ngang trong này.
+| Nhãn ghi số ghế mà thôi,
+|     Còn bao nhiêu khách đến ngồi, không ghi.
+| Muốn tường, trừ số ấy đi,
+|     Giải ra mấy hướng, đếm thì biết ngay.
+| Ít ra một khách tới đây,
+|     Nhiều thì vừa đủ ghế này, không hơn.
+| Đủ người, chéo hóa gọn trơn,
+|     Thiếu người, có chữ $k$ vờn quanh ta.
 :::
 
 Vậy là hai cỗ máy có thể cùng phương trình mà vẫn khác nhau, và cái phân biệt chúng là số khách. Trong lúc mọi người khuân thùng, con mèo Euclid chui qua một cái cổng tròn phía sau nhà ga. Nhãn trên cổng ghi $\lambda^2+1=0$. Không số thực nào thỏa mãn phương trình đó. Lẽ nào có cái bàn không một ai ngồi?
@@ -162,7 +162,7 @@ Vậy là hai cỗ máy có thể cùng phương trình mà vẫn khác nhau, v�
 >
 > **Luôn luôn:** $1\le$ bội hình học $\le$ bội đại số.
 >
-> **Chéo hóa được:** nếu cả $n$ nghiệm của $p_A$, tính cả bội, đều là số thực thì $A$ chéo hóa được đúng khi hai bội bằng nhau với mọi trị riêng. Chỉ cần một trị riêng có hai bội khác nhau là $A$ **không chéo hóa được**.
+> **Chéo hóa được:** nếu cả $n$ nghiệm của $p_A$, tính cả bội, đều là số thực thì $A$ chéo hóa được khi và chỉ khi hai bội bằng nhau với mọi trị riêng. Chỉ cần một trị riêng có hai bội khác nhau là $A$ **không chéo hóa được**.
 
 Bội đại số đọc ra từ đa thức, bội hình học có được nhờ giải một hệ phương trình. Hạng là số phương trình thật sự nói thêm điều mới trong hệ ấy, nên $n$ trừ đi hạng chính là số hướng tự do.
 

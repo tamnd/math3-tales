@@ -50,7 +50,7 @@ But an arrow must be put in before the radio can be silent about it, and which a
 
 ![Figure 2. The square with the letter R, seen through the radio at six places on the dial. At 1 and at 3 it goes flat. At 2 the letter is inside out.](figs/02-en.svg)
 
-Alice wrote down the area of each picture. The **determinant** of a matrix is this area, with a minus sign if the picture is turned over.
+Alice wrote down the area of each picture. The **determinant** of a matrix is this area, with a minus sign if the picture is turned over (see tale 7.1).
 
 | Dial $\lambda$ | $A-\lambda I$ | Area with its sign | On the glass |
 |---:|:---:|---:|---|
@@ -60,7 +60,7 @@ Alice wrote down the area of each picture. The **determinant** of a matrix is th
 | 3 | $\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$ | 0 | Flat |
 | 4 | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | 3 | As large as at 0 |
 
-The flat places are the ones we want, and the reason is simple. While the square still has an area, two different arrows never land on the same point. The zero arrow lands on zero, so no other arrow can land there, and the radio has nothing to be silent about.
+The flat places are the ones we want, and the reason is simple. While the square still has an area, the machine can be undone (see tale 7.6), so two different arrows never land on the same point. The zero arrow lands on zero, so no other arrow can land there, and the radio has nothing to be silent about.
 
 When the square goes flat, arrows begin to land on top of each other. At $\lambda=1$ both sides of the square, $(1,0)$ and $(0,1)$, land on $(1,1)$. If two arrows land on the same point, their difference lands on zero. That difference is $(1,-1)$. It is silent at $1$, so it is an eigenvector with $\lambda=1$. At $\lambda=3$ the two sides land on opposite points, $(-1,1)$ and $(1,-1)$, so this time their sum lands on zero. It is $(1,1)$, with $\lambda=3$.
 
@@ -68,7 +68,7 @@ So a number $\lambda$ is an eigenvalue exactly when $\det(A-\lambda I)=0$. The a
 
 ## The curve that crosses zero
 
-Nobody has to turn the dial by hand either. For a matrix with two rows, the determinant is the product on the diagonal minus the product of the other two numbers. At the place $\lambda$ on the dial it is
+For a matrix with two rows, the determinant is the product on the diagonal minus the product of the other two numbers. At the place $\lambda$ on the dial it is
 
 $$(2-\lambda)(2-\lambda)-1\cdot1=\lambda^2-4\lambda+3=(\lambda-1)(\lambda-3)$$
 
@@ -76,7 +76,7 @@ $$(2-\lambda)(2-\lambda)-1\cdot1=\lambda^2-4\lambda+3=(\lambda-1)(\lambda-3)$$
 
 The curve is zero at $1$ and at $3$ and at no other number, so this machine has no third eigenvalue, however long we search. This is something that chalk could never have told Oliver. Eighty-three failures prove only that eighty-three lines were wrong.
 
-The expression is called the **characteristic polynomial** of $A$. Most books write it as
+The expression is called the **characteristic polynomial** of $A$. A polynomial is a sum of powers, each with a number in front, and its degree is the highest power in it (see tale 4.2). Most books write this one as
 
 $$p_A(\lambda)=\det(\lambda I-A)$$
 
@@ -86,7 +86,7 @@ Once the number is known, the arrow is quickly found. Put $\lambda=3$ into $(A-\
 
 ## Two numbers on the brass plate
 
-After three machines Alice began to see the equation before she had worked it out. Take any plate with two rows. The first product gives $\lambda^2$, and on the way the numbers of the diagonal are added:
+After three machines Alice saw that the equation can be read off the plate. Take any plate with two rows. The first product gives $\lambda^2$, and on the way the numbers of the diagonal are added:
 
 $$\det\begin{pmatrix}\lambda-a&-b\\-c&\lambda-d\end{pmatrix}=\lambda^2-(a+d)\lambda+(ad-bc)$$
 
@@ -104,7 +104,7 @@ Oliver read the plate more quickly still. The diagonal said $2$ and $2$, so he a
 
 ## Two, one or none
 
-For two rows the equation is a quadratic one, and its solutions depend on the number under the square root, the trace squared minus $4$ times the determinant. The professor fetched two more machines. One pushes a pile of paper sideways, and one turns everything by a quarter.
+For two rows the equation is a quadratic one. If we write $\operatorname{tr}$ for the trace, its solutions are $\tfrac12\bigl(\operatorname{tr}\pm\sqrt{\operatorname{tr}^2-4\det}\bigr)$, so everything depends on the number under the square root. The professor fetched two more machines. One pushes a pile of paper sideways, and one turns everything by a quarter.
 
 | Machine | Polynomial | Under the root | Real eigenvalues |
 |---|:---:|---:|---|
@@ -114,21 +114,21 @@ For two rows the equation is a quadratic one, and its solutions depend on the nu
 
 ![Figure 5. Three machines and their curves. One crosses the axis twice, one touches it, and one stays above it.](figs/05-en.svg)
 
-The third curve never comes down to the axis. A machine that turns everything keeps no line, and now the equation says so too. What becomes of the missing numbers is a question for 8.6.
+The third curve never comes down to the axis. A machine that turns everything keeps no line, and now the equation says so too. What becomes of the missing numbers is a question for tale 8.6.
 
 ## Larger machines, and a trap
 
-With three rows nothing new has to be invented. The determinant of $\lambda I-A$ is made of products, and $\lambda$ stands only on the diagonal, once in each row. So no product can hold more than three of them:
+With three rows nothing new has to be invented. The determinant of $\lambda I-A$ is a sum of products that take one number from each row (see tale 7.4), and $\lambda$ stands only on the diagonal, once in each row. So no product can hold more than three of them:
 
 $$A=\begin{pmatrix}2&1&0\\1&3&1\\0&1&2\end{pmatrix},\qquad p_A(\lambda)=\lambda^3-7\lambda^2+14\lambda-8=(\lambda-1)(\lambda-2)(\lambda-4)$$
 
 ![Figure 6. A machine with three rows. The curve crosses the axis at 1, 2 and 4.](figs/06-en.svg)
 
-A machine with $n$ rows has a polynomial of degree $n$, and such a polynomial has at most $n$ zeros. So there are at most $n$ eigenvalues. The sum and the product still behave: $1+2+4=2+3+2$.
+A machine with $n$ rows has a polynomial of degree $n$, and such a polynomial has at most $n$ zeros. For each zero $\lambda_1$ lets you split off a factor $(\lambda-\lambda_1)$, and each factor uses up one of the $n$ powers. So there are at most $n$ eigenvalues. The sum and the product still behave: $1+2+4=2+3+2$.
 
-Some machines need no work at all. If there are only zeros below the diagonal, the determinant is the product of the diagonal. Then the polynomial falls apart into factors such as $(\lambda-2)(\lambda-5)$, and the eigenvalues do stand on the diagonal, where Oliver had wanted them.
+Some machines need no work at all. If there are only zeros below the diagonal, the determinant is the product of the diagonal (see tale 7.3). Then the polynomial falls apart into factors such as $(\lambda-2)(\lambda-5)$, and the eigenvalues do stand on the diagonal, where Oliver had wanted them.
 
-This gave him an idea, and it was a bad one. He knew how to make zeros below a diagonal. You subtract a multiple of one row from another, as we do when we solve equations. So he took half of the first row from the second:
+This gave him an idea. He knew how to make zeros below a diagonal. You subtract a multiple of one row from another, as we do when we solve equations. So he took half of the first row from the second:
 
 | | Before | After |
 |---|:---:|:---:|
@@ -139,7 +139,7 @@ This gave him an idea, and it was a bad one. He knew how to make zeros below a d
 
 The area was saved, but the eigenvalues were those of some other machine. Row operations keep the solutions of a system of equations. They do not keep what comes out of the machine, and an eigenvector is an arrow that agrees with what comes out. So first subtract $\lambda$, and only then sweep.
 
-And who needs all this? An engineer who describes a small footbridge by two or three moving parts writes an equation of this kind, and its solutions give the rhythms at which the bridge likes to sway. For a machine with a thousand rows nobody writes the polynomial down, because it is slow to find and a tiny error in it can move its zeros a long way. Computers use other ways, and one of them waits in 8.8. The equation is for small machines, and for knowing why there can be only so many eigenvalues.
+And who needs all this? An engineer who describes a small footbridge by two or three moving parts writes an equation of this kind, and its solutions give the rhythms at which the bridge likes to sway. For a machine with a thousand rows nobody writes the polynomial down, because it is slow to find and a tiny error in it can move its zeros a long way. Computers use other ways, and one of them waits in tale 8.8. The equation is for small machines, and for knowing why there can be only so many eigenvalues.
 
 ## The road so far
 

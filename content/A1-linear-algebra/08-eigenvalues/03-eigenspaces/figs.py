@@ -15,7 +15,7 @@ TEXT = {
                titles=['Three doors with the numbers 3, 1 and 2, and Oliver with a clipboard', 'A cube of dough becomes a tower, twice as wide and five times as high',
                        'A sum in one family and a sum over two families', 'A plane through the origin and the line that stands on it',
                        'A round plate and a brick with their quiet axes', 'The road from an eigenvalue to its dimension']),
-    'vi': dict(doors=['y = x', 'y = −x', 'không có ai'], mat='vector không', before='trước', after='sau', candle='gấp 5', cinnamon='trên sàn: gấp 2',
+    'vi': dict(doors=['y = x', 'y = −x', 'không có ai'], mat='vector 0', before='trước', after='sau', candle='gấp 5', cinnamon='trên sàn: gấp 2',
                one='cùng nhà: 2 và 2', two='khác nhà: 2 và 5', goes='đi vào', out='đi ra', floor='nhìn từ trên xuống', side='nhìn từ bên cạnh',
                plane='x + y + z = 0', p1='trị riêng 1', line='đường thẳng chứa (1; 1; 1)', p4='trị riêng 4',
                plate='cái đĩa: 1 + 2', brick='viên gạch: 1 + 1 + 1', upright='vuông góc', inside='mọi đường trong mặt đĩa',
@@ -131,7 +131,7 @@ def purse(t, num):
     s.text(x + 16, y + 24, t['p4'], at='start')
     s.text(30, 60, t['plane'], at='start', bold=True)
     s.text(30, 82, t['p1'], at='start')
-    s.line(95, 92, 195, 185, GREY, 1)
+    s.line(95, 92, 222, 210, GREY, 1)
     return s
 
 

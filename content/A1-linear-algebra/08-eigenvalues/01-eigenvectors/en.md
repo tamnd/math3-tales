@@ -27,7 +27,7 @@ Alice put the true map beside the rubber one. On both maps she drew an arrow fro
 
 There was the reason for the wet trousers. The rubber bakery was at $(2,1)$, and in the true town that is the place of the pond.
 
-The rubber had stretched evenly, so the first two lines of the table decide all the others. A place that is $x$ squares east and $y$ squares north goes to $x$ times $(2,1)$ plus $y$ times $(1,2)$. In the notation of matrices:
+The rubber had stretched evenly, so the first two lines of the table decide all the others. A place that is $x$ squares east and $y$ squares north goes to $x$ times $(2,1)$ plus $y$ times $(1,2)$. Written as a **matrix**, a table whose columns say where $(1,0)$ and $(0,1)$ land (see tale 3.1), it looks like this:
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x+y\\x+2y\end{pmatrix}$$
 
@@ -80,11 +80,11 @@ The number $\lambda$ tells you what happens to life in that street. If $\lambda$
 
 ![Figure 4. One arrow and six eigenvalues. The blue arrow goes in, and the orange one comes out on the same line.](figs/04-en.svg)
 
-Oliver had been pleased to own one good arrow. He owned more than he thought. The station is at $(1,1)$, but there is also a hatter at $(2,2)$, and he went to $(6,6)$, three times as far out. A machine of this kind treats a long arrow and a short one alike: if $\mathbf v$ is made $c$ times as long before the machine, the result is $c$ times as long after it.
+Oliver had more good arrows than he thought. The station is at $(1,1)$, but there is also a hatter at $(2,2)$, and he went to $(6,6)$, three times as far out. A machine of this kind treats a long arrow and a short one alike: if $\mathbf v$ is made $c$ times as long before the machine, the result is $c$ times as long after it. The reason is in the formula: if $x$ and $y$ are both $c$ times as large, then so are $2x+y$ and $x+2y$.
 
 $$A(c\mathbf v)=c\,A\mathbf v=c\lambda\mathbf v=\lambda(c\mathbf v)$$
 
-So every multiple of an eigenvector is an eigenvector with the same $\lambda$. It is never one arrow. It is always at least a whole street.
+So every multiple of an eigenvector, except the one with $0$, is an eigenvector with the same $\lambda$. There is never only one of them. There is at least a whole street.
 
 ![Figure 5. The street to the station. Every house in it has the same eigenvalue 3, also the houses on the other side of the town hall.](figs/05-en.svg)
 
@@ -103,9 +103,9 @@ By now Oliver was sure that every machine hides two good streets, and that one o
 | Sideways push of a pile of paper | The bottom edge | 1 |
 | Quarter turn | None | None among the ordinary numbers |
 
-In the mirror a pole that stands up hangs down, so its $\lambda$ is $-1$. At noon the shadow of that pole is one point, so its $\lambda$ is $0$. That machine can never be undone, because nobody can tell from one point how high the pole was. In general, a square matrix has the eigenvalue $0$ exactly when it has no inverse: some arrow has landed on zero, where the zero arrow lands too, and nobody can send both back.
+In the mirror a pole that stands up hangs down, so its $\lambda$ is $-1$. At noon, on a day when the sun stands straight overhead, the shadow of that pole is one point, so its $\lambda$ is $0$. That machine can never be undone, because nobody can tell from one point how high the pole was. In general, a square matrix has the eigenvalue $0$ exactly when it has no **inverse**, that is, no machine that undoes it (see tale 3.3). One half of this is easy: if some arrow has landed on zero, where the zero arrow lands too, nobody can send both back. The other half, that nothing else can spoil the way back, comes out in tale 8.2.
 
-A pile of paper that is pushed sideways keeps only its bottom edge, since every other line leans over. And a quarter turn has no favourites. It turns everybody, so nobody stays on their line. Oliver turned the paper for some time, in case the arrow was hiding, but it was not.
+A pile of paper that is pushed sideways keeps only its bottom edge, since every other line leans over. And a quarter turn has no favourites. It turns everybody, so nobody stays on their line.
 
 ## Why anybody looks for them
 

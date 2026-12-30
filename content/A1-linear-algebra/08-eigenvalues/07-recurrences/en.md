@@ -62,17 +62,17 @@ In month $1$ the arrow is $(1,0)$, for the month before had no rabbits. Then com
 
 ## The two numbers of the farm
 
-The trace of $M$ is $1$ and the determinant is $-1$, so the characteristic equation is
+The trace of $M$ is $1$ and the determinant is $1\cdot0-1\cdot1=-1$, so the characteristic equation (see tale 8.2) is
 
 $$\lambda^2-\lambda-1=0,\qquad\varphi=\frac{1+\sqrt5}2\approx1.618,\qquad\psi=\frac{1-\sqrt5}2\approx-0.618$$
 
-The first one is the famous **golden ratio** $\varphi$ (say "fie"), and the second one is called $\psi$ (say "psi"). The eigenvectors are $(\varphi,1)$ and $(\psi,1)$. You can check it with the equation: the machine makes $(\varphi+1,\varphi)$ out of $(\varphi,1)$, and since $\varphi^2=\varphi+1$, this is $\varphi$ times the old arrow.
+The first one is the famous **golden ratio** $\varphi$ (say "fie"), and the second one is called $\psi$ (say "psi"). For the eigenvectors try an arrow $(x,1)$. The machine makes $(x+1,\,x)$ out of it. Below, the $1$ has become $x$, so the factor can only be $x$. Then above, $x+1$ must be $x$ times $x$. This is our equation once more, so $x$ is $\varphi$ or $\psi$, and the eigenvectors are $(\varphi,1)$ and $(\psi,1)$.
 
-What does it mean for the farm? If this month were exactly $\varphi$ times last month, then next month would be $\varphi$ times this month, and so on for ever. The number $\varphi$ is the rate at which such a crowd can grow evenly. No real farm can start like this, because $\varphi$ is not a fraction. But every start can be taken apart into the two eigenvectors. Because $\varphi-\psi=\sqrt5$, the first page is
+What does it mean for the farm? If this month were exactly $\varphi$ times last month, then next month would be $\varphi$ times this month, and so on for ever. The number $\varphi$ is the rate at which such a crowd can grow evenly. No real farm can start like this, because $\varphi$ is not a fraction. But every start can be taken apart into the two eigenvectors. For the first page, $(1,0)$, the lower numbers must cancel, so the two shares are opposite, $c$ and $-c$. The upper numbers must give $1$, so $c\,(\varphi-\psi)=1$, and since $\varphi-\psi=\sqrt5$, the share $c$ is $1/\sqrt5$:
 
 $$\begin{pmatrix}1\\0\end{pmatrix}=\frac1{\sqrt5}\begin{pmatrix}\varphi\\1\end{pmatrix}-\frac1{\sqrt5}\begin{pmatrix}\psi\\1\end{pmatrix}$$
 
-Each month multiplies the first part by $\varphi$ and the second part by $\psi$. When we read off the number on top, we have **Binet's formula**:
+Each month multiplies the first part by $\varphi$ and the second part by $\psi$. After $k-1$ months the upper number of the first part has grown from $\varphi$ to $\varphi^k$, and that of the second from $\psi$ to $\psi^k$. This is **Binet's formula**:
 
 $$F_k=\frac{\varphi^k-\psi^k}{\sqrt5}$$
 
@@ -90,7 +90,7 @@ He need not worry. The two parts are both ugly, but their difference is always w
 | 6 | 8.0249 | 0.0249 | 8 |
 | 12 | 144.0014 | 0.0014 | 144 |
 
-Look at the third column. Since $\psi$ lies between $-1$ and $0$, its powers shrink towards nothing. The second part is always smaller than one half. So you may leave it out and take the whole number that is nearest to $\varphi^k/\sqrt5$. This is how you find month $100$ without the ninety-nine months before it.
+Look at the third column. Since $\psi$ lies between $-1$ and $0$, its powers shrink towards nothing. The second part is smaller in size than one half from the first month on. So you may leave it out and take the whole number that is nearest to $\varphi^k/\sqrt5$. This is how you find month $100$ without the ninety-nine months before it.
 
 And how fast does the crowd grow? Divide each month by the month before: $1$, $2$, $1.5$, $1.667$, $1.6$, $1.625$, $1.615$, $1.619$. The quotients come closer to $\varphi$, but they do not come from one side. They jump above it and below it in turn, because $\psi$ is negative and its powers change their sign each month. The jumps get smaller by a factor of about $0.38$, which is $|\psi|/\varphi$.
 
@@ -104,7 +104,7 @@ Edmund's neighbour had begun with one pair, and in the next month he had bought 
 
 ## Other rules, same machine
 
-Nothing here depended on rabbits. Every rule of the form $a_{k+2}=p\,a_{k+1}+q\,a_k$ becomes a matrix with $p$ and $q$ in its first row and a copying second row. Its characteristic equation is $\lambda^2-p\lambda-q=0$, and you can read it off from the rule.
+Nothing here depended on rabbits. Every rule of the form $a_{k+2}=p\,a_{k+1}+q\,a_k$ becomes a matrix with $p$ and $q$ in its first row and a copying second row. Its characteristic equation is $\lambda^2-p\lambda-q=0$, for the trace is $p$ and the determinant is $-q$.
 
 | Rule | Numbers | Eigenvalues | Formula |
 |---|---|---|---|
@@ -112,9 +112,9 @@ Nothing here depended on rabbits. Every rule of the form $a_{k+2}=p\,a_{k+1}+q\,
 | $a_{k+2}=a_{k+1}+2a_k$ | 0, 1, 1, 3, 5, 11 | 2 and −1 | $(2^k-(-1)^k)/3$ |
 | $a_{k+2}=4a_{k+1}-4a_k$ | 0, 1, 4, 12, 32, 80 | 2, twice | $k\,2^{k-1}$ |
 
-The second line belongs to rabbits that have two pairs of young each month. In their first year they come closer to Oliver's guess than his own rabbits did, for here the number $2$ is really the growth. The third line has a double eigenvalue with only one direction of eigenvectors. So one part is missing, and a factor $k$ comes in, as always in such a case.
+The second line belongs to rabbits that have two pairs of young each month. In their first year they come closer to Oliver's guess than his own rabbits did, for here the number $2$ is really the growth. The third line has a double eigenvalue with only one direction of eigenvectors. So one part is missing, and a factor $k$ comes in, as in tale 8.5.
 
-People use this for much more than hutches. How many ways are there to climb a staircase in steps of one and two? How large is a savings account when some money is paid in and the interest is added? How many young, grown and old fish will be in the lake? For three ages you take an arrow with three numbers. In each case the eigenvalue with the largest size tells the fate. Above $1$ the numbers grow, and below $1$ they die out.
+People use this for much more than hutches. How many ways are there to climb a staircase in steps of one and two? How large is a savings account when some money is paid in and the interest is added? How many young, grown and old fish will be in the lake? For three ages you take an arrow with three numbers. If the start has a part that belongs to the eigenvalue with the largest size, this part tells the fate. With a size above $1$ the numbers grow in the long run, and below $1$ they die out.
 
 ## What the notebook leaves out
 
@@ -142,7 +142,7 @@ On the last page of the notebook, where there was no room for a cabbage, Edmund 
 | It leaps above, it leaps below,
 |     But shrinks at every hop,
 | And after half a year or so
-|     You cannot see it stop.
+|     You'd never hear it drop.
 :::
 
 So a machine can tell what will be in a year, if the rule holds. Something else had caught Alice's eye. Edmund had never heard of $\varphi$. He had only turned the handle, month after month, and in the end the number stood there in his quotients. If turning is enough, could you find the largest eigenvalue of a machine that is locked, and of which you do not know a single number?

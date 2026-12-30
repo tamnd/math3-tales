@@ -54,7 +54,7 @@ For the baker's machine there are two chairs and two guests. For the tailor's th
 
 There are two rules at this dinner. The first is that at least one guest comes to every table. A table stands there only because $\det(A-\lambda I)=0$, and a machine with determinant zero sends some arrow to zero, although it is not zero itself. That arrow is the guest.
 
-The second rule is that there are never more guests than chairs. Suppose that two independent guests come to table Two. Describe every arrow by steps along these two, and by steps in some other directions if there are more dimensions. Seen in this way the machine only doubles along the first two directions, so it has $2$ and $2$ on its diagonal and zeros below them. The factor $(\lambda-2)$ is then in the equation at least twice, because a new description does not change the equation. In short, each guest brings a chair:
+The second rule is that there are never more guests than chairs. Suppose that two independent guests come to table Two. Describe every arrow by steps along these two, and by steps in some other directions if there are more dimensions. Seen in this way the machine only doubles along the first two directions, so it has $2$ and $2$ on its diagonal and zeros below them. The factor $(\lambda-2)$ is then in the equation at least twice, because a new description does not change a determinant (see tale 7.6), and so it does not change the equation either. In short, each guest brings a chair:
 
 $$1\le\text{geometric multiplicity}\le\text{algebraic multiplicity}$$
 
@@ -85,7 +85,7 @@ Alice did not like the empty chair. She changed one number of the tailor's machi
 
 $$\begin{pmatrix}2&1\\0&2+\varepsilon\end{pmatrix}$$
 
-Now there are two different numbers, $2$ and $2+\varepsilon$, and two guests, $(1,0)$ and $(1,\varepsilon)$. The second one was not hiding under the table. If $\varepsilon$ gets smaller, the second arrow comes down towards the first like the blade of a pair of scissors, and when $\varepsilon$ is $0$, they are one arrow.
+Now there are two different numbers, $2$ and $2+\varepsilon$, and two guests, $(1,0)$ and $(1,\varepsilon)$. You can test the second one: the machine sends it to $(2+\varepsilon,\ 2\varepsilon+\varepsilon^2)$, and this is $2+\varepsilon$ times the arrow. If $\varepsilon$ gets smaller, the second arrow comes down towards the first like the blade of a pair of scissors, and when $\varepsilon$ is $0$, they are one arrow.
 
 ![Figure 4. The second eigenvector for ε = 1, 0.5 and 0.1, and at last for ε = 0.](figs/04-en.svg)
 
@@ -104,11 +104,11 @@ Can we still say what a hundred passes will do? For the baker's machine it is ea
 | 4 | 32 | 16 | 2 |
 | 5 | 80 | 32 | 2.5 |
 
-The second number doubles, as it should. The first number also doubles, but in every pass it is given a present by the second. After $k$ passes it has received $k$ presents, and they have all grown to the same size, $2^{k-1}$:
+The second number doubles, as it should. The first number also doubles, but in every pass it is given a present by the second. After $k$ passes it has received $k$ presents. An early present is small, but it is doubled in many passes. A late one is large, but it is doubled in few. So in the end all are of the same size, $2^{k-1}$. In pass 3, for example, the first number was given $1$, $2$ and $4$, which have become $4$, $4$ and $4$, and that makes $12$. In general:
 
 $$T^k=\begin{pmatrix}2^k&k\,2^{k-1}\\0&2^k\end{pmatrix}$$
 
-A new factor $k$ has come in. This is the sign by which you know an empty chair. The arrow leans over more and more towards the only guest, but it takes its time, since the quotient in the last column grows only by $0.5$ in each pass.
+A new factor $k$ has come in. This is the sign by which you know an empty chair. The arrow leans over more and more towards the only guest, but slowly, since the quotient in the last column grows only by $0.5$ in each pass.
 
 ![Figure 5. The direction of the arrow (0, 1) after 0 to 8 passes through the tailor's machine. It comes closer to the line of (1, 0), in smaller and smaller steps.](figs/05-en.svg)
 
@@ -120,7 +120,7 @@ A machine with an empty chair hangs above many doors. A door closer is a spring 
 
 $$\begin{pmatrix}0&1\\-1&-2\end{pmatrix},\qquad(\lambda+1)^2=0$$
 
-It has two chairs at the number $-1$ and one guest, $(1,-1)$. If the door is opened by $1$ and let go, it stands at $(1+t)e^{-t}$ after the time $t$. The part $e^{-t}$ comes from the number $-1$, and the $t$ beside it is the present of the empty chair. How to find such formulas is told in Chapter 9.
+It has two chairs at the number $-1$ and one guest, $(1,-1)$. If the door is opened by $1$ and let go, it stands at $(1+t)e^{-t}$ after the time $t$. The part $e^{-t}$, which shrinks by the same factor in every second, comes from the number $-1$, and the $t$ beside it is the present of the empty chair. How to find such formulas is told in Chapter 9.
 
 ![Figure 6. Three doors that were opened to 1 and let go. The weak brake lets the door swing through, the strong one makes it creep, and between them is the brake with the empty chair.](figs/06-en.svg)
 
@@ -147,7 +147,7 @@ The baker got the left crate and the tailor the right one, and each was content.
 |
 | If every chair is filled, then send
 |     For clerks. They will be able.
-| If not, you'll find a k, my friend,
+| If not, you'll find a $k$, my friend,
 |     Left over on the table.
 :::
 

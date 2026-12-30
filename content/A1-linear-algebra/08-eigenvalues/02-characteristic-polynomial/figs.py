@@ -17,10 +17,10 @@ TEXT = {
     'vi': dict(tried='83 đường phấn', kept='hướng được giữ nguyên', near='đường số 21', dial='núm xoay', flat='bẹp', over='bị lật',
                first='ảnh của (1; 0)', second='ảnh của (0; 1)', area='diện tích có dấu', trace='vết', dete='định thức', summ='tổng', prod='tích',
                plate='tấm biển', values='các trị riêng', green='máy xanh', push='máy xô nghiêng', turn='máy quay 1/4 vòng',
-               road=[('Cỗ máy A', 'các số trên tấm biển'), ('A − λI', 'trừ λ trên đường chéo'), ('Diện tích = 0', 'hình vuông bị bẹp'),
+               road=[('Cỗ máy A', 'các số trên tấm biển'), ('A − λI', 'trừ λ trên đường chéo chính'), ('Diện tích = 0', 'hình vuông bị bẹp'),
                      ('Giải ra λ', 'nhiều nhất n trị riêng'), ('Giải ra v', 'thay từng λ vào')],
                titles=['Nửa vòng tròn đầy đường phấn, hai đường nét đứt nằm ở khe giữa', 'Hình vuông có chữ R ứng với sáu số trên núm xoay',
-                       'Đường cong diện tích bằng không ở 1 và 3', 'Tấm biển của cỗ máy, vết và định thức của nó',
+                       'Đường cong diện tích bằng 0 ở 1 và 3', 'Tấm biển của cỗ máy, vết và định thức của nó',
                        'Ba đường cong: hai nghiệm, một nghiệm, không có nghiệm', 'Đường cong bậc ba có nghiệm 1, 2 và 4',
                        'Con đường từ tấm biển đến các vector riêng']),
 }
@@ -127,6 +127,7 @@ def three(t, num):
             s.dot(*q(z, 0), ORANGE, 7)
         s.text(40 + 228 * i + 80, 325, name, bold=True)
         s.text(q(ends[1], 0)[0] + 14, 226, 'λ', size=15)
+        s.text(q(0, 0)[0], 48, 'p(λ)', size=15)
     return s
 
 
