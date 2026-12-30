@@ -154,7 +154,7 @@ Vậy là nhìn được vào bên trong một con số chưa ai tính ra. Tích
 >
 > **Công thức Legendre:** $v_p(n!)=\displaystyle\sum_{k\ge1}\Bigl\lfloor\frac n{p^k}\Bigr\rfloor=\frac{n-s_p(n)}{p-1}$, trong đó $s_p(n)$ là tổng các chữ số của $n$ viết trong cơ số $p$.
 >
-> **Định lý Kummer:** $v_p\dbinom{m+n}m$ bằng số lần nhớ khi cộng $m$ và $n$ trong cơ số $p$.
+> **Định lý Kummer:** $\displaystyle v_p\binom{m+n}m$ bằng số lần nhớ khi cộng $m$ và $n$ trong cơ số $p$.
 
 Cách đọc các ký hiệu: tổng theo $k\ge1$ trông như vô hạn, nhưng khi $p^k>n$ thì các số hạng đều bằng 0. Dạng thứ hai cho thấy ngay $v_p(n!)$ nhỏ hơn $\frac n{p-1}$. Vậy trong $n!$ có ít hơn $n$ thừa số 2, ít hơn $n/2$ thừa số 3 và ít hơn $n/4$ thừa số 5.
 

@@ -30,13 +30,13 @@ def stair(x):
 
 def widest(lo, hi):
     """The largest (q - p)/p for neighbouring primes p, q with lo <= p < hi."""
-    return max(((q - p) / p, p, q) for p, q in zip(PRIMES, PRIMES[1:]) if lo <= p < hi)
+    return max(((q - p) / p, p, q) for p, q in zip(PRIMES, PRIMES[1:], strict=False) if lo <= p < hi)
 
 
 def last_dark(num, den):
     """The last n up to a million with no prime p, n < p <= n + n * num / den."""
     out = 0
-    for p, q in zip(PRIMES, PRIMES[1:]):
+    for p, q in zip(PRIMES, PRIMES[1:], strict=False):
         if p > 1_000_000:
             break
         n = min(q - 1, (q * den - 1) // (den + num))

@@ -69,7 +69,7 @@ def dancer(t, num):
         return cx + k * r * sin(a), cy - k * r * cos(a)
     s.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{GREY}" stroke-width="2"/>')
     walk = [pow(5, k, 13) for k in range(5)]
-    for k, (a, b) in enumerate(zip(walk, walk[1:])):
+    for a, b in zip(walk, walk[1:], strict=False):
         (x1, y1), (x2, y2) = at(a, .96), at(b, .96)
         d = ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** .5
         s.arrow(x1, y1, x2 - (x2 - x1) * 10 / d, y2 - (y2 - y1) * 10 / d, BLUE, 3)

@@ -46,7 +46,8 @@ if __name__ == '__main__':
         assert block >= Fraction(1, 2)
     assert all(harmonic(x) > log(x) and harmonic(x) >= log(x + 1) for x in range(1, 400))
     squares = sum(Fraction(1, m * m) for m in range(2, 300))
-    assert squares < 1 and round(sum(1 / m ** 2 for m in range(2, 10 ** 6)), 3) == .645 and isqrt(10 ** 6) == 1000 and [sum(_sieve[:10 ** k + 1]) for k in (2, 4, 6)] == [25, 1229, 78_498]
+    assert squares < 1 and round(sum(1 / m ** 2 for m in range(2, 10 ** 6)), 3) == .645
+    assert isqrt(10 ** 6) == 1000 and [sum(_sieve[:10 ** k + 1]) for k in (2, 4, 6)] == [25, 1229, 78_498]
     assert all(Fraction(1, m * (m - 1)) == Fraction(1, m - 1) - Fraction(1, m) > Fraction(1, m * m) for m in range(2, 200))
     # the cupboard
     product = prod(Fraction(p, p - 1) for p in (2, 3, 5, 7))

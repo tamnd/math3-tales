@@ -159,7 +159,7 @@ Now we can look into a number that nobody has worked out. The product over the g
 >
 > **Formula of Legendre:** $v_p(n!)=\displaystyle\sum_{k\ge1}\Bigl\lfloor\frac n{p^k}\Bigr\rfloor=\frac{n-s_p(n)}{p-1}$, where $s_p(n)$ is the sum of the digits of $n$ in base $p$.
 >
-> **Theorem of Kummer:** $v_p\dbinom{m+n}m$ is the number of carries when $m$ and $n$ are added in base $p$.
+> **Theorem of Kummer:** $\displaystyle v_p\binom{m+n}m$ is the number of carries when $m$ and $n$ are added in base $p$.
 
 How to read the signs: the sum over $k\ge1$ looks endless, but as soon as $p^k>n$ the terms are 0. From the second form one sees at once that $v_p(n!)$ is smaller than $\frac n{p-1}$. So a factorial has fewer than $n$ twos, fewer than $n/2$ threes and fewer than $n/4$ fives.
 

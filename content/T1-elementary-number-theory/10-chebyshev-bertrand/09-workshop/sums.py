@@ -1,6 +1,6 @@
 """The numbers of the workshop of T1 Chapter 10: the lantern with less oil, three bowls, paper strips and the puzzles."""
 from bisect import bisect_right
-from math import comb, factorial, isqrt, log, log10, prod
+from math import comb, factorial, isqrt, log, prod
 
 TOP = 1_300_000
 _sieve = bytearray([1]) * (TOP + 1)

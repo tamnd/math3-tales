@@ -2,7 +2,7 @@
 from math import log, log10
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import PI, PRIMES, loads, lower, pi, upper
 
 PEN = '#2a6fbb'

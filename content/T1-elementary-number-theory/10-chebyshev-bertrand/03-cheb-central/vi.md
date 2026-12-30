@@ -141,7 +141,7 @@ Giáo sư ngắm chiếc xe một lúc. Số ở giữa không thể nhỏ hơn 
 
 ## Bí mật toán học
 
-> Với $n\ge1$, đặt $N=\dbinom{2n}n=\dfrac{(2n)!}{n!\,n!}$. Khi đó $\dfrac{4^n}{2n}\le N<4^n$.
+> Với $n\ge1$, đặt $\displaystyle N=\binom{2n}n=\frac{(2n)!}{n!\,n!}$. Khi đó $\dfrac{4^n}{2n}\le N<4^n$.
 >
 > Với số nguyên tố $p$: $\ v_p(N)=\displaystyle\sum_{p^k\le2n}\Bigl(\Bigl\lfloor\frac{2n}{p^k}\Bigr\rfloor-2\Bigl\lfloor\frac n{p^k}\Bigr\rfloor\Bigr)$, và mỗi dấu ngoặc bằng 0 hoặc 1.
 >

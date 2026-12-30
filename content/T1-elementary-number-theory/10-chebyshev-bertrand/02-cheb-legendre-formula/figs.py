@@ -2,7 +2,7 @@
 from math import comb
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import DIGITS, carries, digits, layers, v
 
 GOLD, STONE = '#b98a17', '#e9e4d8'

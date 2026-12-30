@@ -141,7 +141,7 @@ The professor looked at the cart for a while. The number in the middle must be l
 
 ## The mathematical secret
 
-> For $n\ge1$ let $N=\dbinom{2n}n=\dfrac{(2n)!}{n!\,n!}$. Then $\dfrac{4^n}{2n}\le N<4^n$.
+> For $n\ge1$ let $\displaystyle N=\binom{2n}n=\frac{(2n)!}{n!\,n!}$. Then $\dfrac{4^n}{2n}\le N<4^n$.
 >
 > For a prime $p$: $\ v_p(N)=\displaystyle\sum_{p^k\le2n}\Bigl(\Bigl\lfloor\frac{2n}{p^k}\Bigr\rfloor-2\Bigl\lfloor\frac n{p^k}\Bigr\rfloor\Bigr)$, and each bracket is 0 or 1.
 >

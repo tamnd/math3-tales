@@ -2,7 +2,7 @@
 from math import log, log2
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import COUNT, PRIMES, WIDE, stair
 
 TEXT = {
@@ -119,7 +119,7 @@ def area(t, num):
 
 def steps(t, num):
     s = Sheet(700, 310)
-    for i, (k, (share, p, q)) in enumerate(WIDE.items()):
+    for i, (share, p, q) in enumerate(WIDE.values()):
         x, h, r = 60 + 122 * i, 600 * share, 100 * share
         s.rect(x, 226 - h, 80, h, ORANGE if i < 2 else BLUE)
         s.text(x + 40, 218 - h, num(r, 0 if r > 5 else 1 if r > .2 else 2) + ('%' if t['dec'] == '.' else ' %'), size=17, bold=True)

@@ -1,7 +1,7 @@
 """The seven pictures of T1 10.1, drawn from the primes in sums.py."""
-import kit
 from math import log
 
+import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import BLOCKS, COUNT, PRIMES, pi, psi, theta
 

@@ -74,7 +74,8 @@ if __name__ == '__main__':
     assert all(abs(psi(x) - log(lcm(*range(1, x + 1)))) < 1e-6 for x in range(1, 300))
     assert [round(theta(x), 1) for x in (100, 1000)] == [83.7, 956.2]
     assert [round(psi(x), 1) for x in (100, 1000)] == [94.0, 996.7]
-    assert [m for m in range(2, 101) if m not in PRIMES[:25] and any(p ** e == m for p in PRIMES[:4] for e in range(2, 7))] == [4, 8, 9, 16, 25, 27, 32, 49, 64, 81]
+    powers = [m for m in range(2, 101) if m not in PRIMES[:25] and any(p ** e == m for p in PRIMES[:4] for e in range(2, 7))]
+    assert powers == [4, 8, 9, 16, 25, 27, 32, 49, 64, 81]
     assert pi(50) == 15
     # the history card: the 100 numbers before 10,000,000 and the 100 after
     prime = lambda m: all(m % p for p in PRIMES[:pi(isqrt(m))])
