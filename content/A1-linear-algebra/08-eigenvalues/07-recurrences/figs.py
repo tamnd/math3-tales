@@ -16,7 +16,7 @@ TEXT = {
                young='một đôi non', grown='một đôi trưởng thành', month='tháng thứ', number='số đôi', double='gấp đôi', add='tháng này + tháng trước',
                this='tháng này', last='tháng trước', before='lúc đầu', after='sau một vòng', top='tổng: 3 + 2', copy='số trên cũ',
                quotient='số thỏ tháng này : tháng trước', edmund='trại của bác Edmund', other='trại của ông hàng xóm', line='đường thẳng của (φ; 1)',
-               road=[('Hệ thức truy hồi', 'tháng này + tháng trước'), ('Hai số, một mũi tên', 'hệ thức thành ma trận'), ('Trị riêng φ và ψ', 'đều đặn, và dao động'),
+               road=[('Hệ thức truy hồi', 'tháng này + tháng trước'), ('Hai số, một mũi tên', 'hệ thức thành ma trận'), ('Trị riêng φ và ψ', 'một lớn đều, một nhảy'),
                      ('Công thức', 'đi thẳng đến tháng 100'), ('Về lâu dài', 'chỉ còn lại φ')],
                titles=['Sáu tháng của đàn thỏ, mỗi tháng một hàng', 'Gấp đôi và cộng, từ tháng thứ 1 đến tháng thứ 8',
                        'Mũi tên của tháng thứ 4 thành mũi tên của tháng thứ 5', 'Các thương số nhảy qua nhảy lại hai bên tỷ lệ vàng',

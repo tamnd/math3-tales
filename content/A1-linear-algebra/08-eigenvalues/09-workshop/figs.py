@@ -5,22 +5,24 @@ from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import MACHINES, POTS, STOCKING, P, go, passes
 
 TEXT = {
-    'en': dict(goes='goes in', comes='comes out', stay='a line that stays', before='before the pull', after='pulled', length='{} cm', beans='beans', round='round',
+    'en': dict(goes='goes in', comes='comes out', stay='a line that stays', name='the rubber map', sep=', ', before='before the pull', after='pulled', length='{} cm', beans='beans', round='round',
                pots=['first pot, times 1.2', 'second pot, times 1', 'third pot, times 0.8'], half='half', hour='hour',
                squares=['square 1', 'square 2', 'square 3'], people='people in the squares 1, 2 and 3',
                road=[('8.1 Eigenvector', 'an arrow keeps its line'), ('8.2 Polynomial', 'find the numbers'), ('8.3 Eigenspace', 'all arrows of a number'),
-                     ('8.4 Diagonal form', 'enough arrows'), ('8.5 Multiplicities', 'too few arrows'), ('8.6 Complex pair', 'everything turns'),
-                     ('8.7 Recurrences', 'powers tell the future'), ('8.8 Power method', 'the strongest line wins')],
+                     ('8.4 Diagonalization', 'one multiplication each'), ('8.5 Multiplicities', 'the Jordan form helps'), ('8.6 Complex numbers', 'stretch and turn'),
+                     ('8.7 Recurrences', 'month 100 in one step'), ('8.8 Power method', 'the strongest line wins')],
+               ask='Are there enough independent eigenvectors?', cases=['yes', 'too few', 'none is real'], use='Use it again and again',
                titles=['A blue arrow goes into the rubber map and an orange one comes out', 'A circle with eight arrows on a stocking becomes long',
-                       'Three rows of dots that grow, stay and die out', 'Eight boxes, one for each tale, joined by arrows', 'Three squares in a ring and a table of six hours']),
-    'vi': dict(goes='đi vào', comes='đi ra', stay='đường thẳng ở yên', before='trước khi kéo', after='đang kéo', length='{} cm', beans='số hạt', round='lượt',
+                       'Three rows of dots that grow, stay and die out', 'Eight boxes, one for each tale, and between them a question with three answers', 'Three squares in a ring and a table of six hours']),
+    'vi': dict(goes='đi vào', comes='đi ra', stay='đường được giữ nguyên', name='bản đồ cao su', sep='; ', before='trước khi kéo', after='đang kéo', length='{} cm', beans='số hạt', round='lượt',
                pots=['chậu thứ nhất, nhân 1,2', 'chậu thứ hai, nhân 1', 'chậu thứ ba, nhân 0,8'], half='một nửa', hour='giờ',
                squares=['quảng trường 1', 'quảng trường 2', 'quảng trường 3'], people='số người ở quảng trường 1, 2 và 3',
-               road=[('8.1 Vector riêng', 'mũi tên giữ đường thẳng'), ('8.2 Đa thức', 'tìm các trị riêng'), ('8.3 Không gian riêng', 'mọi mũi tên của một số'),
-                     ('8.4 Dạng chéo', 'đủ mũi tên'), ('8.5 Các bội', 'thiếu mũi tên'), ('8.6 Cặp số phức', 'mọi mũi tên đều quay'),
-                     ('8.7 Truy hồi', 'lũy thừa đoán trước'), ('8.8 Lũy thừa', 'đường mạnh nhất thắng')],
+               road=[('8.1 Vector riêng', 'mũi tên giữ đường thẳng'), ('8.2 Đa thức đặc trưng', 'tìm các trị riêng'), ('8.3 Không gian riêng', 'mọi vector riêng của một số'),
+                     ('8.4 Chéo hóa', 'mỗi phương một phép nhân'), ('8.5 Các bội', 'cần đến dạng Jordan'), ('8.6 Trị riêng phức', 'kéo giãn và quay'),
+                     ('8.7 Hệ thức truy hồi', 'đi thẳng đến tháng 100'), ('8.8 Phương pháp lũy thừa', 'đường mạnh nhất thắng')],
+               ask='Có đủ vector riêng độc lập không?', cases=['đủ', 'thiếu', 'không có số thực'], use='Cho máy chạy nhiều lượt',
                titles=['Mũi tên xanh đi vào bản đồ cao su và mũi tên cam đi ra', 'Vòng tròn có tám mũi tên trên chiếc tất dài ra',
-                       'Ba đường gồm các chấm: tăng lên, giữ nguyên và lụi dần', 'Tám ô, mỗi ô một truyện, nối nhau bằng mũi tên', 'Ba quảng trường nối thành vòng và bảng của sáu giờ']),
+                       'Ba đường gồm các chấm: tăng lên, giữ nguyên và lụi dần', 'Tám ô, mỗi ô một mục, và ở giữa là một câu hỏi có ba câu trả lời', 'Ba quảng trường nối thành vòng và bảng của sáu giờ']),
 }
 
 
@@ -37,14 +39,15 @@ def still(t, num):
             s.line(*p(*go(m, a)), *p(*go(m, b)), '#e3dcc9', 1.3)
     s.line(*p(-3, -3), *p(3, 3), INK, 1.5, '6 5')
     s.add('</g>')
-    v = cos(20 * pi / 180), sin(20 * pi / 180)
+    v = 1, .5
     w = go(m, v)
     s.arrow(*p(0, 0), *p(*w), ORANGE, 6, head=16)
     s.arrow(*p(0, 0), *p(*v), BLUE, 4)
-    for x, y, words, at in ((w[0] + .15, w[1] - .1, t['comes'], 'start'), (v[0] + .1, v[1] - .35, t['goes'], 'start')):
+    for x, y, words, at in ((w[0] + .15, w[1] - .1, f'{t["comes"]}: ({num(2.5)}{t["sep"]}2)', 'start'), (v[0] + .1, v[1] - .35, f'{t["goes"]}: (1{t["sep"]}{num(.5)})', 'start')):
         s.text(*p(x, y), words, at=at, bold=True)
-    s.text(16, 34, t['stay'], at='start', bold=True)
-    s.line(16, 48, 110, 48, INK, 1.5, '6 5')
+    s.text(16, 34, t['name'], at='start', bold=True)
+    s.line(16, 58, 60, 58, INK, 1.5, '6 5')
+    s.text(70, 63, t['stay'], at='start')
     return s
 
 
@@ -90,8 +93,24 @@ def beans(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 330)
-    s.road(t['road'])
+    s = Sheet(700, 448)
+    x, w, h = (12, 252, 492), 196, 64
+    for i, (title, line) in enumerate(t['road']):
+        left, top = x[i % 3], (14, 224, 370)[i // 3]
+        s.rect(left, top, w, h, SAND, INK, r=9)
+        s.text(left + w / 2, top + 27, title, bold=True, size=15)
+        s.text(left + w / 2, top + 49, line, size=14)
+    for k in range(2):
+        s.arrow(x[k] + w + 4, 46, x[k + 1] - 4, 46, INK, 2)
+    s.arrow(590, 82, 590, 110, INK, 2)
+    s.rect(12, 114, 676, 46, '#fff', BLUE, 2, r=9)
+    s.text(350, 143, t['ask'], bold=True)
+    for left, word in zip(x, t['cases'], strict=True):
+        s.arrow(left + w / 2, 164, left + w / 2, 220, INK, 2)
+        s.text(left + w / 2 + 12, 196, word, at='start', size=15)
+    s.arrow(110, 292, 110, 366, INK, 2)
+    s.arrow(150, 292, 300, 366, INK, 2)
+    s.text(250, 325, t['use'], at='start', size=15)
     return s
 
 

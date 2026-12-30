@@ -15,7 +15,7 @@ Tales.start('rubber-sheet', (box, lang) => {
   const pick = el('select', { name: 'machine', 'aria-label': vi ? 'Chọn cỗ máy' : 'Choose a machine', onchange: () => { k = +pick.value; deg = 20; passes = 0; found = new Set(); guess = null; draw(); } },
     ...machines.map((q, i) => el('option', { value: i }, q.name)));
   const again = el('button', { type: 'button', onclick: next }, vi ? 'Thêm một lượt' : 'One more pass');
-  const guesses = [0, 1, 2].map(n => el('button', { type: 'button', 'aria-label': vi ? `Em đoán có ${n} đường thẳng` : `My guess is ${n} ${n === 1 ? 'line' : 'lines'}`, onclick: () => { guess = n; draw(); } }, String(n)));
+  const guesses = [0, 1, 2].map(n => el('button', { type: 'button', 'aria-label': vi ? `Bạn đoán có ${n} đường thẳng` : `My guess is ${n} ${n === 1 ? 'line' : 'lines'}`, onclick: () => { guess = n; draw(); } }, String(n)));
   function out() { const [p, q, r, s] = machines[k].m, x = Math.cos(deg * RAD), y = Math.sin(deg * RAD); return [p * x + q * y, r * x + s * y]; }
   // the exact lines are known, so an arrow that is only near a line does not count as found
   const onLine = () => machines[k].lines.findIndex(([line]) => Math.abs(Math.sin((deg - line) * RAD)) < 1e-6);
@@ -42,12 +42,12 @@ Tales.start('rubber-sheet', (box, lang) => {
       : (vi ? `Vào ở ${D(deg)}, ra ở ${D(Math.atan2(w[1], w[0]) / RAD)}. Mũi tên đã quay ${near}.` : `In at ${D(deg)}, out at ${D(Math.atan2(w[1], w[0]) / RAD)}. The arrow has turned by ${near}.`))
       + (found.size ? (vi ? ` Số đường thẳng đã tìm được: ${found.size}.` : ` Lines found: ${found.size}.`) : '');
     guesses.forEach((b, n) => b.setAttribute('aria-pressed', String(guess === n)));
-    verdict.textContent = guess === null ? (vi ? 'Cỗ máy này có mấy đường thẳng ở yên? Hãy đoán trước.' : 'How many lines stay in this machine? Guess first.')
-      : found.size < lines.length ? (vi ? `Em đoán ${guess}. Hãy tìm tiếp: vẫn còn đường thẳng chưa tìm ra.` : `Your guess is ${guess}. Keep looking: there is a line that you have not found.`)
-      : (vi ? `Em đoán ${guess}. Cỗ máy này ${lines.length ? `có đúng ${lines.length}` : 'không có'} đường thẳng${lines.length ? '' : ' nào'} ở yên${guess === lines.length ? ', em đoán đúng' : ''}.` : `Your guess is ${guess}. This machine has ${['no line that stays', 'exactly 1 line that stays', 'exactly 2 lines that stay'][lines.length]}${guess === lines.length ? ', and you are right' : ''}.`);
+    verdict.textContent = guess === null ? (vi ? 'Cỗ máy này có mấy đường được giữ nguyên? Hãy đoán trước.' : 'How many lines stay in this machine? Guess first.')
+      : found.size < lines.length ? (vi ? `Bạn đoán ${guess}. Hãy tìm tiếp: vẫn còn đường thẳng chưa tìm ra.` : `Your guess is ${guess}. Keep looking: there is a line that you have not found.`)
+      : (vi ? `Bạn đoán ${guess}. Cỗ máy này ${lines.length ? `giữ nguyên đúng ${lines.length} đường` : 'không giữ nguyên đường nào'}${guess === lines.length ? ', bạn đoán đúng' : ''}.` : `Your guess is ${guess}. This machine has ${['no line that stays', 'exactly 1 line that stays', 'exactly 2 lines that stay'][lines.length]}${guess === lines.length ? ', and you are right' : ''}.`);
   }
   const drag = e => { if (e.type === 'pointerdown') svg.setPointerCapture(e.pointerId); else if (!e.buttons) return;
     const r = svg.getBoundingClientRect(); set(Math.round(Math.atan2(r.top + r.height / 2 - e.clientY, e.clientX - r.left - r.width / 2) / RAD)); };
   svg.addEventListener('pointerdown', drag); svg.addEventListener('pointermove', drag);
-  box.append(svg, say, el('div', { class: 'row' }, slider), el('div', { class: 'row' }, pick, again), verdict, el('div', { class: 'row' }, vi ? 'Em đoán:' : 'My guess:', ...guesses)); draw();
+  box.append(svg, say, el('div', { class: 'row' }, slider), el('div', { class: 'row' }, pick, again), verdict, el('div', { class: 'row' }, vi ? 'Bạn đoán:' : 'My guess:', ...guesses)); draw();
 });

@@ -5,9 +5,9 @@ form: 2
 
 The crate had been nailed shut in seven places, tied with wire, and sealed with red wax by a man who took sealing seriously. On the left side it had a slot marked IN, and on the right side a slot marked OUT. If you pushed in a slip of paper with two numbers on it, something inside turned over with a grunt, and another slip with two numbers came out.
 
-On the lid there was a printed notice. The crate must not be opened. The crate must not be shaken. And before it may travel, the largest eigenvalue of the machine inside must be painted on the lid. The train left at six minutes past six.
+On the lid there was a printed notice. The crate must not be opened. The crate must not be shaken. And before it may travel, the largest eigenvalue of the machine inside must be painted on the lid. In small print it said that largest means largest in size, so that $-5$ beats $3$. The train left at six minutes past six.
 
-Oliver pushed in a slip with $(1,0)$, and he got back $(2,1)$. That had been the last clean slip in the factory. So he took the slip that had just come out, and pushed it in again.
+Oliver pushed in a slip with $(1,0)$, and he got back $(2,1)$. His had been the last clean slip in the factory. So he took the slip that had just come out, and pushed it in again.
 
 How can the largest eigenvalue be found, if nobody may see the machine?
 
@@ -47,15 +47,15 @@ This is called the **power method**, because after $k$ passes the slip is $A^k\m
 | It had grown long, it had grown stout,
 |     It leaned more than before.
 |
-| I've served a duke, I've served a bank,
-|     I'm strong, I'm made of pine,
-| But no one yet, if I am frank,
-|     Has fed me soup of mine.
+| A cook may stir from nine to nine
+|     And send his soup away.
+| But I must eat each soup of mine
+|     And cook the next. Good day!
 :::
 
 ## A race of two parts
 
-Let us look into the crate for once, since the notice forbids it to Oliver and not to us. The machine is the one with the rows $(2,1)$ and $(1,2)$. It makes $(1,1)$ three times as long and leaves $(1,-1)$ as it is. Every slip can be split into a part along $(1,1)$ and a part along $(1,-1)$. Oliver's first slip has equal shares of both:
+Let us look into the crate for once, since the notice forbids it to Oliver and not to us. The machine is the one with the rows $(2,1)$ and $(1,2)$. It makes $(1,1)$ three times as long and leaves $(1,-1)$ as it is. Every slip can be split into a part along $(1,1)$ and a part along $(1,-1)$. Oliver's first slip takes one half of each:
 
 $$\begin{pmatrix}1\\0\end{pmatrix}=\tfrac12\begin{pmatrix}1\\1\end{pmatrix}+\tfrac12\begin{pmatrix}1\\-1\end{pmatrix}$$
 
@@ -63,25 +63,29 @@ The machine does not mix the two parts. Each pass multiplies the first one by $3
 
 $$\tfrac12\cdot3^k\begin{pmatrix}1\\1\end{pmatrix}+\tfrac12\cdot1^k\begin{pmatrix}1\\-1\end{pmatrix}$$
 
-Oliver supposed that the second part had been eaten. It is as large as on the first slip, which is why the two numbers on every slip still differ by exactly $1$. But the first part has become so large that a difference of $1$ hardly turns the arrow. So the arrow comes as near as you like to the line of $(1,1)$ and never lies on it.
+Oliver supposed that the second part had been eaten. It is as large as on the first slip, which is why the two numbers on every slip still differ by exactly $1$. But divide the second part by the first. That gives $1$ at the start, then $\tfrac13$, then $\tfrac19$. Let us call this quotient the **share** of the second part. The smaller it is, the less the second part can turn the arrow away from $(1,1)$. So the arrow comes as near as you like to the line of $(1,1)$ and never lies on it.
 
-![Figure 3. The two parts after each pass. The blue part triples. The orange part stays, and only its share gets smaller.](figs/03-en.svg)
+![Figure 3. The two parts after each pass. The blue part triples. The orange part stays as it is, so its share gets smaller.](figs/03-en.svg)
 
 A machine with more numbers has more parts, one for each eigenvector, if it has enough of them (see tale 8.4). The part whose eigenvalue is largest in size leaves the others behind.
 
 ## Cutting the slip
 
-By pass 40 each number on the slip would have nineteen digits, and the slot is only as wide as a thumb. A computer has the same trouble, for its numbers are written in boxes of a fixed size. But only the direction of the arrow matters, and a direction does not change when both numbers are divided by the same number. So after each pass Alice divided the slip by its larger number. Instead of $(5,4)$ she put in $(1,\ 0.8)$, and instead of $(14,13)$ she put in $(1,\ 0.929)$. This is called **normalizing**. The race is the same, but it is run on the spot.
+By pass 40 each number on the slip would have nineteen digits, and the slot is only as wide as a thumb. A computer has the same trouble, for its numbers are written in boxes of a fixed size. But only the direction of the arrow matters, and a direction does not change when both numbers are divided by the same number. So after each pass Alice divided the slip by its larger number. Instead of $(5,4)$ she wrote $(1,\ 0.8)$ on the back and put that in, and instead of $(14,13)$ it was $(1,\ 0.929)$. This is called **normalizing**. The race is the same, but it is run on the spot.
 
 ## One fair number
 
-Now for the paint. When $(5,4)$ goes in, $(14,13)$ comes out. The first number has become $2.8$ times as large, the second $3.25$ times. For a perfect eigenvector the two would agree. This arrow is only nearly one, so its two numbers disagree about $\lambda$.
+Now for the paint. When $(2,1)$ goes in, $(5,4)$ comes out. The first number has become $2.5$ times as large, the second $4$ times. For a perfect eigenvector the two would agree. This arrow is not one yet, so its two numbers disagree about $\lambda$.
 
-The fairest judge is the **Rayleigh quotient**. Multiply each number that goes in by the number that comes out in the same place, and add. Then divide by the sum of the squares of the numbers that went in:
+We want one number $r$ for both. So let us ask which multiple $r\,(2,1)$ comes closest to $(5,4)$. Drop a perpendicular from the tip of $(5,4)$ to the line of $(2,1)$. At its foot, what is left over, $(5-2r,\ 4-r)$, stands at a right angle to $(2,1)$. So their dot product, the sum of the products of numbers in the same place, is zero (see tale 1.4):
 
-$$R(\mathbf x)=\frac{\mathbf x\cdot A\mathbf x}{\mathbf x\cdot\mathbf x},\qquad\text{here}\quad\frac{5\cdot14+4\cdot13}{5\cdot5+4\cdot4}=\frac{122}{41}\approx2.9756$$
+$$2\,(5-2r)+1\,(4-r)=0,\qquad\text{so}\quad r=\frac{2\cdot5+1\cdot4}{2\cdot2+1\cdot1}=\frac{14}{5}=2.8$$
 
-What is fair about it? No multiple of $\mathbf x$ comes closer to $A\mathbf x$ than $R(\mathbf x)$ times $\mathbf x$. You find it when you drop a perpendicular from the tip of $A\mathbf x$ to the line of $\mathbf x$, and the dot product, the sum of products of numbers in the same place, measures just this shadow (see tale 1.4). And if $\mathbf x$ is an eigenvector, the tip lies on that line already, and the quotient is exactly $\lambda$.
+Look at the fraction. On top is the slip that went in, times the slip that came out. Below is the slip that went in, times itself. The same calculation works for any slip $\mathbf x$, and the number has a name, the **Rayleigh quotient**:
+
+$$R(\mathbf x)=\frac{\mathbf x\cdot A\mathbf x}{\mathbf x\cdot\mathbf x}$$
+
+If $\mathbf x$ is an eigenvector, the tip of $A\mathbf x$ lies on the line already, nothing is left over, and the quotient is exactly $\lambda$.
 
 ![Figure 4. The slip x = (2, 1) and its result Ax = (5, 4). The best multiple of x is 2.8 times x, at the foot of the perpendicular.](figs/04-en.svg)
 
@@ -89,11 +93,11 @@ What is fair about it? No multiple of $\mathbf x$ comes closer to $A\mathbf x$ t
 |---|---:|---:|---:|---:|---:|---:|
 | Rayleigh quotient | 2 | 2.8 | 2.975610 | 2.997260 | 2.999695 | 2.999966 |
 
-After five passes the judge says $3$ and is wrong only in the fifth decimal place.
+After five passes the quotient says $3$ and is wrong only in the fifth decimal place.
 
 ## How long must you turn?
 
-Let the two parts be equally long at the start, and divide the wrong part by the strong one. This is its share. In our crate the share is multiplied by $\tfrac13$ in each pass. In general it is multiplied by $|\lambda_2/\lambda_1|$, where $\lambda_1$ is the eigenvalue of largest size and $\lambda_2$ comes next.
+That depends on the share of the wrong part. Let it be $1$ at the start, so that both parts are equally long. In our crate the share is multiplied by $\tfrac13$ in each pass. In general it is multiplied by $|\lambda_2/\lambda_1|$, where $\lambda_1$ is the eigenvalue of largest size and $\lambda_2$ comes next.
 
 | The two largest eigenvalues | Quotient | Share left after 5 passes | Passes until less than 1 % is left |
 |---|---:|---:|---:|
@@ -125,13 +129,17 @@ The one in the middle exchanges the two numbers on the slip. Its eigenvalues are
 
 Is the smaller eigenvalue lost, then? No. Subtract three times the slip that went in from the slip that came out. That is the machine $A-3I$, and you can use it without breaking the seal. Every eigenvector keeps its line, and its number is $3$ smaller: $3-3=0$ and $1-3=-2$. The old winner is out of the race, the new one shows $-2$, and $-2+3=1$.
 
-When the machine is open there is an even better way. Choose a number $\sigma$ (say "sigma") near the eigenvalue you want, and use the inverse of $A-\sigma I$, the machine that undoes it. What was multiplied by $\lambda-\sigma$ is now divided by it, so the eigenvalues are $1/(\lambda-\sigma)$, and whoever is nearest to $\sigma$ becomes a giant. With $\sigma=0.9$ our eigenvalue $1$ turns into $10$ and our $3$ into $0.476$, so in each pass the wrong share is multiplied by less than $0.05$. This is **inverse iteration**.
+When the machine is open there is an even faster way. Choose a number $\sigma$ (say "sigma") near the eigenvalue you want, and use the inverse of $A-\sigma I$, the machine that undoes it (see tale 3.3). What was multiplied by $\lambda-\sigma$ is now divided by it, so the eigenvalues are $1/(\lambda-\sigma)$. With $\sigma=0.9$ our $1$ turns into $1/0.1=10$ and our $3$ into $1/2.1\approx0.476$. Now the old loser is far in front. Let us make two passes with $(1,0)$ and cut the slip each time:
+
+$$(A-0.9\,I)^{-1}\approx\begin{pmatrix}5.238&-4.762\\-4.762&5.238\end{pmatrix},\qquad\begin{pmatrix}1\\0\end{pmatrix}\to\begin{pmatrix}1\\-0.909\end{pmatrix}\to\begin{pmatrix}1\\-0.995\end{pmatrix}$$
+
+After two passes this is nearly $(1,-1)$. The method is called **inverse iteration**.
 
 ## Who needs a sealed crate?
 
 "You could have read the machine from two slips," the professor remarked. "Put in $(1,0)$ and $(0,1)$, and you have its two columns."
 
-He was right. A crate with two numbers on each slip has no secrets worth this trouble. But there are machines with a million numbers on each slip. The full table would have a million times a million entries, and nobody can write down its characteristic polynomial, let alone solve it. Often almost all the entries are zero. If there are ten others in each row, one pass costs only ten million multiplications, and a computer does them in the time you need to blink. Such a machine is never taken apart. It is only fed. The web is one: each page is a number on the slip, and the strongest eigenvector says how important the pages are. We shall meet it in Chapter 9.
+He was right. A crate with two numbers on each slip has no secrets worth this trouble. But there are machines with a million numbers on each slip. The full table would have a million times a million entries, and nobody can write down its characteristic polynomial, let alone solve it. Often almost all the entries are zero. If there are ten others in each row, one pass costs only ten million multiplications, and a computer does them in the time you need to blink. Such a machine is never taken apart. It is only fed. The web is one. Each page has a number on the slip, its importance, and a page is important when important pages point to it. So the machine makes each number out of the numbers of other pages, and we look for the slip that comes out in the same proportions as it went in. That is an eigenvector, and we shall meet it in Chapter 9.
 
 ## The road so far
 
@@ -149,8 +157,8 @@ Oliver scraped off the $1$ and painted a $3$. There was a little paint left, so 
 |
 | The slip grows long? Then cut it small.
 |     Its line is what you need.
-| Hold in and out together: all
-|     You want is there to read.
+| Divide what's out by in, that's all:
+|     The number's there to read.
 |
 | But if it stands at once stock-still,
 |     Don't paint. Begin anew.
@@ -198,6 +206,6 @@ In the long bracket each quotient is smaller than $1$ in size, so its powers die
 
 ## History notes
 
-**The watchmaker who only added and halved.** On 22 July 1592 the Swiss instrument maker Jost Bürgi gave Emperor Rudolf II in Prague a handwritten book. It showed how to make a table of sines without any geometry. Write down a column of numbers, nearly any numbers, then add and halve them by a fixed rule, and do the same with the result again and again. Very soon the column shows the sines of equally spaced angles. Some days later the emperor gave him 3,000 taler. Bürgi did not say why the method worked. The authors of the paper named below print a modern proof: his rule is a matrix, and the sines are the eigenvector of its largest eigenvalue.
+**The instrument maker who only added and halved.** On 22 July 1592 the Swiss instrument maker Jost Bürgi gave Emperor Rudolf II in Prague a handwritten book. It showed how to make a table of sines without any geometry. A sine tells how high a point of a circle lies when you go up by a given angle, and astronomers needed these numbers every day. Write down a column of numbers, nearly any numbers, then add and halve them by a fixed rule, and do the same with the result again and again. Very soon the numbers of the column stand in the same proportions as the sines of equally spaced angles. Some days later the emperor gave him 3,000 taler. Bürgi did not say why the method worked. The authors of the paper named below print a modern proof: his rule is a matrix, and the sines are the eigenvector of its largest eigenvalue.
 
 *Source: Menso Folkerts, Dieter Launert and Andreas Thom, "Jost Bürgi's Method for Calculating Sines", arXiv 1510.03180.*

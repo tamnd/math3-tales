@@ -14,7 +14,7 @@ TEXT = {
                titles=['A crate with two slots, a slip that goes in and a slip that comes out', 'Arrows of the slips that turn towards the diagonal',
                        'Bars for the two parts of the slip in the passes 0 to 4', 'A perpendicular from the tip of Ax to the line of x',
                        'Three curves for the share of the wrong part', 'Three machines for which the method fails', 'The road to the strongest eigenvalue']),
-    'vi': dict(slot_in='VÀO', slot_out='RA', seal='niêm phong', sep='; ', line='đường thẳng của (1; 1)', start='đầu', passes='lượt', strong='phần dọc theo (1; 1)',
+    'vi': dict(slot_in='VÀO', slot_out='RA', seal='niêm phong', sep='; ', line='đường thẳng của (1; 1)', start='phiếu đầu', passes='lượt', strong='phần dọc theo (1; 1)',
                weak='phần dọc theo (1; −1)', x='x', ax='Ax', foot='2,8 x', of='đường thẳng của x', share='tỷ lệ của phần sai', number='số lượt',
                speeds=['1,01 và 0,99', '5 và 4', '3 và 1'], fails=['không có phần mạnh', '1 và −1', 'i và −i'],
                notes=['mũi tên đứng yên', 'nhảy qua nhảy lại', 'đi vòng tròn'], strongest='đường thẳng mạnh nhất',
@@ -44,7 +44,7 @@ def crate(t, num):
     s.text(350, 145, t['seal'], size=14)
     for x, word in ((226, 'slot_in'), (422, 'slot_out')):
         s.rect(x, 164, 52, 12, INK, r=3)
-        s.text(x + 26, 189, t[word], bold=True, size=15)
+        s.text(x + 26, 193, t[word], bold=True, size=15)
     slip(s, 24, 151, f'(1{t["sep"]}0)')
     slip(s, 600, 151, f'(2{t["sep"]}1)')
     s.arrow(110, 170, 212, 170, BLUE, 4, head=14)
@@ -84,8 +84,8 @@ def race(t, num):
         s.line(88, y - 4, 88, y + 40, GREY, 1.2)
         s.bar(88, y, u * 3 ** k, 16, BLUE)
         s.bar(88, y + 20, u, 16, ORANGE)
-        s.text(88 + u * 3 ** k + 9, y + 14, num(3 ** k), at='start', size=15)
-        s.text(88 + u + 9, y + 34, '1', at='start', size=15)
+        s.text(88 + u * 3 ** k + 9, y + 14, num(3 ** k / 2), at='start', size=15)
+        s.text(88 + u + 9, y + 34, num(.5), at='start', size=15)
     return s
 
 
@@ -150,10 +150,10 @@ def failures(t, num):
             for k, (a, b) in enumerate(path):
                 s.arrow(x0, y0, x0 + r * a, y0 - r * b, BLUE if k == 0 else ORANGE, 4)
         if i == 1:
-            pts = [(x0 + 78, y0 - 26), (x0 + 72, y0 - 52), (x0 + 52, y0 - 72), (x0 + 26, y0 - 78)]
-            s.curve(pts, INK, 1.8)
-            s.arrow(*pts[-2], *pts[-1], INK, 1.8, head=9)
-            s.arrow(*pts[1], *pts[0], INK, 1.8, head=9)
+            s.arc(x0, y0, 74, 16, 68, INK, 1.8)
+            s.arrow(x0 + 33, y0 - 66, x0 + 23, y0 - 70, INK, 1.8, head=11)
+            s.arc(x0, y0, 44, 22, 74, INK, 1.8)
+            s.arrow(x0 + 40, y0 - 21, x0 + 43, y0 - 11, INK, 1.8, head=11)
         if i == 2:
             for q in range(4):
                 s.arc(x0, y0, 58, 90 * q + 14, 90 * q + 72, INK, 1.8)

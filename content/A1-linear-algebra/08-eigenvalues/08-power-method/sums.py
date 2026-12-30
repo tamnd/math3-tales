@@ -55,6 +55,12 @@ if __name__ == '__main__':
     assert go(b, (1, 0)) == (-1, 1) and go(b, (-1, 1)) == (2, -2) and rayleigh(b, (-1, 1)) == -2
     # inverse of A - 0.9 I: 10 and 0.476
     assert round(1 / (1 - .9), 6) == 10 and round(1 / (3 - .9), 3) == .476
+    e = ((1.1 / .21, -1 / .21), (-1 / .21, 1.1 / .21))
+    assert [round(q, 3) for q in (*e[0], *e[1])] == [5.238, -4.762, -4.762, 5.238]
+    y = go(e, (1, 0))
+    y = (1, y[1] / y[0])
+    z = go(e, y)
+    assert round(y[1], 3) == -.909 and round(z[1] / z[0], 3) == -.995
     # a negative number that is the largest in size: -3 and 1
     n = ((-1, -2), (-2, -1))
     assert go(n, (1, 1)) == (-3, -3) and go(n, (1, -1)) == (1, -1) and slips(n, (1, 0), 3)[1:] == [(-1, -2), (5, 4), (-13, -14)]
