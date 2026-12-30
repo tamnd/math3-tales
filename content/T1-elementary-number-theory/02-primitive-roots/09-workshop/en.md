@@ -128,4 +128,4 @@ Alice looked at the six numbers for a while. Then she took the rest of the chalk
 
 The products were 1, 4, 9, 3, 12, 10, and then the same ones backwards: 10, 12, 3, 9, 4, 1. The clear stones are the squares. Each of them comes twice, and the other six stones never come. With the list of dancer 2 one could have seen it before, because the squares are the stones at the even beats: whoever goes $i$ steps twice has gone $2i$.
 
-"And in the large yard?" asked Oliver. That one has 101 stones, and he looked at the soup spoon, which was bent already. Which numbers on the dial are squares, and can one hear it without trying them all?
+"And in the largest yard?" asked Oliver. That one has 101 stones, and he looked at the soup spoon, which was bent already. Which numbers on the dial are squares, and can one hear it without trying them all?

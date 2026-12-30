@@ -7,7 +7,7 @@ by: "Professor Abel, about the silver key"
 
 Oliver had put butter on the key, and it still did not turn.
 
-The lock hangs in the hall of the dance school, and it has two round plates. On the left plate one lays a dial of the school, with only those stones that can be undone, the units. On the right plate one lays a clock with as many hours as there are units. Then one puts the silver key between them. The key turns if there is a dancer who makes the two plates go around together, one stone for each hour, until each unit has been visited. For the big yard with 13 stones dancer 2 does it: he visits twelve stones in twelve hours, and the key turns as if it had been waiting for this.
+The lock hangs in the hall of the dance school, and it has two round plates. On the left plate one lays a dial of the school, with only those stones that can be undone, the units. On the right plate one lays a clock with as many hours as there are units. Then one puts the silver key between them. The key turns if there is a dancer who makes the two plates go around together, one stone for each hour, until each unit has been visited. For the yard with 13 stones dancer 2 does it: he visits twelve stones in twelve hours, and the key turns as if it had been waiting for this.
 
 Such a dancer is a **primitive root** modulo $n$: his order, the number of steps until he is home on stone 1, is $\varphi(n)$, the number of all units.
 

@@ -52,7 +52,7 @@ Với vũ công số 5 thì không, vì bước của anh gỡ lại được. T
 
 Những số gỡ lại được như vậy gọi là **phần tử khả nghịch**, và số dùng để gỡ là nghịch đảo của nó. Ở chương 1, ta đã biết cách nhận ra chúng: $a$ khả nghịch modulo $n$ khi $a$ và $n$ không có ước chung nào ngoài 1, và chỉ khi đó. Mười ba là số nguyên tố, nên các phiến từ 1 đến 12 đều khả nghịch.
 
-Còn người không gỡ lại được thì sao? Sân sau có một mặt số chỉ gồm mười hai phiến đá. Vũ công số 2 hăm hở lên đường ở đó: 1, 2, 4, 8. Tiếp theo là $16$, bớt mười hai, còn 4. Từ đó về sau chị cứ đi từ 4 sang 8 rồi từ 8 về 4. Hai số 2 và 12 có ước chung là 2, nên phiến nào chị giẫm lên cũng mang số chẵn, mà 1 lại là số lẻ. Đến tối, giáo sư Abel phải mang bánh mì ra tận nơi cho chị.
+Còn người không gỡ lại được thì sao? Sân sau có một mặt số chỉ gồm mười hai phiến đá. Vũ công số 2 hăm hở lên đường ở đó: 1, 2, 4, 8. Tiếp theo là $16$, bớt mười hai, còn 4. Từ đó về sau anh cứ đi từ 4 sang 8 rồi từ 8 về 4. Hai số 2 và 12 có ước chung là 2, nên phiến nào anh giẫm lên cũng mang số chẵn, mà 1 lại là số lẻ. Đến tối, giáo sư Abel phải mang bánh mì ra tận nơi cho anh.
 
 ![Hình 4. Vũ công số 2 trên mặt số mười hai phiến đá. Hai mũi tên cùng đi vào phiến 4, và không mũi tên nào dẫn về phiến 1.](figs/04-vi.svg)
 

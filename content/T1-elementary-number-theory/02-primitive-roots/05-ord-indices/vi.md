@@ -79,7 +79,7 @@ Không có bảng vẫn thử được. Những phiến được dùng đến �
 
 ## Đi thì nhanh, về thì chậm
 
-Mọi chuyện đều dễ dàng, miễn là đã có người lập sẵn bảng. Sân lớn sau trường có 101 phiến đá, và vũ công số 2 ghé đủ một trăm phiến trong đó. Ở nhịp 69 anh đứng đâu? Không cần nhảy đủ 69 nhịp. Bình phương một phiến đá thì nhịp của nó tăng gấp đôi, nên sáu lần bình phương đưa ta đến các nhịp 2, 4, 8, 16, 32 và 64. Mà $69=64+4+1$, nên ta nhân ba phiến đá ở ba nhịp ấy: $79\cdot16\cdot2=2528$, tức là phiến 3.
+Mọi chuyện đều dễ dàng, miễn là đã có người lập sẵn bảng. Cái sân lớn nhất, ở sau trường, có 101 phiến đá, và vũ công số 2 ghé đủ một trăm phiến trong đó. Ở nhịp 69 anh đứng đâu? Không cần nhảy đủ 69 nhịp. Bình phương một phiến đá thì nhịp của nó tăng gấp đôi, nên sáu lần bình phương đưa ta đến các nhịp 2, 4, 8, 16, 32 và 64. Mà $69=64+4+1$, nên ta nhân ba phiến đá ở ba nhịp ấy: $79\cdot16\cdot2=2528$, tức là phiến 3.
 
 Bây giờ hỏi ngược lại. Vũ công số 2 đứng trên phiến 3 ở nhịp nào? Phép bình phương không giúp được gì, mà nhìn bảng của sân này cũng không thấy dấu hiệu nào. Những phiến nằm sát nhau lại có nhịp cách xa nhau.
 

@@ -80,7 +80,7 @@ One can test a stone even without the list. The stones that are used at beat 3 a
 
 ## Quickly there, slowly back
 
-All this is comfortable as long as somebody has written the list. The large yard behind the school has 101 stones, and dancer 2 visits a hundred of them. Where is he at beat 69? One need not dance 69 beats. Squaring a stone doubles its beat, so six squarings lead to the beats 2, 4, 8, 16, 32 and 64. And $69=64+4+1$, so the stones of these three beats are multiplied: $79\cdot16\cdot2=2528$, and that is stone 3.
+All this is comfortable as long as somebody has written the list. The largest yard, behind the school, has 101 stones, and dancer 2 visits a hundred of them. Where is he at beat 69? One need not dance 69 beats. Squaring a stone doubles its beat, so six squarings lead to the beats 2, 4, 8, 16, 32 and 64. And $69=64+4+1$, so the stones of these three beats are multiplied: $79\cdot16\cdot2=2528$, and that is stone 3.
 
 Now ask it the other way round. At which beat is dancer 2 on stone 3? The squares do not help, and the list for this yard gives no hint either. Stones that lie side by side have beats that lie far apart.
 

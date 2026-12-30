@@ -128,4 +128,4 @@ Alice nhìn sáu con số ấy một lúc. Rồi cô lấy mẩu phấn còn l�
 
 Các tích là 1, 4, 9, 3, 12, 10, rồi lại chính những số ấy theo chiều ngược lại: 10, 12, 3, 9, 4, 1. Những phiến kêu trong là các số chính phương trên mặt số. Phiến nào trong số đó cũng xuất hiện hai lần, còn sáu phiến kia không xuất hiện lần nào. Có bảng nhịp của vũ công số 2 thì đã thấy được từ trước, vì các số chính phương nằm ở những nhịp chẵn: đi $i$ bước hai lần là đi $2i$ bước.
 
-"Còn ở sân lớn thì sao?" Oliver hỏi. Sân ấy có 101 phiến, và cậu nhìn chiếc muôi trong tay, nó đã cong rồi. Những số nào trên mặt số là số chính phương, và có thể nghe ra điều đó mà không phải thử hết tất cả không?
+"Còn ở sân lớn nhất thì sao?" Oliver hỏi. Sân ấy có 101 phiến, và cậu nhìn chiếc muôi trong tay, nó đã cong rồi. Những số nào trên mặt số là số chính phương, và có thể nghe ra điều đó mà không phải thử hết tất cả không?
