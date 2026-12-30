@@ -10,25 +10,25 @@ TEXT = {
     'en': dict(
         one='left arm', two='right arm', three='sum', well='well', cords='cords and wheels', full='each within 1', half='each within 0.5', wrong='wrong by up to', time='hours after noon', height='height (cm)', window='window: 6 minutes',
         lock='the lock opens', width='width 3', depth='depth 2', area='6 square metres', a='strip', corner='corner', before='hours before noon', bank1='240 + 10s', bank2='240 − 10s',
-        road=[('Look at the parts', 'has each one a limit?'), ('Sum, product', 'share the closeness'), ('Quotient', 'lower limit not 0'), ('0/0', 'find another form'), ('No limit?', 'try to squeeze it')],
-        titles=['Two pens with floats in their wells, and between them a third pen without a float, joined to them by cords over wheels',
+        road=[('Look at the parts', 'has each one a limit?'), ('Sum, product', 'share the closeness'), ('Quotient', "bottom's limit not 0"), ('0/0', 'find another form'), ('No limit?', 'try to squeeze it')],
+        titles=['Two pens with floats in their wells. Between them a third pen without a float hangs from a beam, and cords over wheels join the beam to the two others',
                 'Two pairs of bars. Two mistakes of nearly 1 make nearly 2. Two mistakes of nearly a half make nearly 1',
                 'The heights of the left arm, the right arm and the sum around noon, with the same window of 6 minutes and their bands',
                 'The left arm falls from 140 to 135, the right arm rises from 96 to 101, and the sum stays at 236',
                 'A rectangle of 3 by 2 with a thin strip on the top, a thin strip on the right side and a small corner',
                 'A quick wave whose height goes to 0 between two straight lines that meet at 240 at noon',
-                'Five steps: look at the parts, sum and product, quotient, zero over zero, squeeze']),
+                'Look at the parts first. Then there are four cases: sum and product, quotient, zero over zero, and a part without a limit']),
     'vi': dict(
-        one='nhánh trái', two='nhánh phải', three='tổng', well='giếng', cords='dây và ròng rọc', full='mỗi bút sai dưới 1', half='mỗi bút sai dưới 0,5', wrong='sai nhiều nhất gần', time='số giờ sau trưa', height='mực nước (cm)', window='khoảng: 6 phút',
+        one='nhánh trái', two='nhánh phải', three='tổng', well='giếng', cords='dây và ròng rọc', full='mỗi bút lệch dưới 1', half='mỗi bút lệch dưới 0,5', wrong='lệch nhiều nhất gần', time='số giờ sau trưa', height='mực nước (cm)', window='khoảng: 6 phút',
         lock='mở cống', width='rộng 3', depth='sâu 2', area='6 mét vuông', a='dải', corner='góc', before='số giờ trước trưa', bank1='240 + 10s', bank2='240 − 10s',
-        road=[('Nhìn từng phần', 'phần nào có giới hạn?'), ('Tổng, tích', 'chia sai số ra'), ('Thương', 'giới hạn dưới khác 0'), ('0/0', 'tìm dạng viết khác'), ('Không giới hạn?', 'thử kẹp lại')],
-        titles=['Hai cây bút có phao trong giếng, ở giữa là cây bút thứ ba không có phao, nối với hai cây kia bằng dây qua ròng rọc',
-                'Hai cặp thanh. Hai chỗ sai gần 1 cộng lại gần 2. Hai chỗ sai gần một nửa cộng lại gần 1',
+        road=[('Nhìn từng phần', 'mọi phần có giới hạn?'), ('Tổng, tích', 'chia sai số ra'), ('Thương', 'giới hạn của mẫu khác 0'), ('0/0', 'tìm dạng viết khác'), ('Không giới hạn?', 'thử kẹp lại')],
+        titles=['Hai cây bút có phao trong giếng. Ở giữa, cây bút thứ ba không có phao, treo dưới một thanh ngang nối với hai cây kia bằng dây qua ròng rọc',
+                'Hai cặp thanh. Hai độ lệch gần 1 cộng lại gần 2. Hai độ lệch gần một nửa cộng lại gần 1',
                 'Mực nước nhánh trái, nhánh phải và tổng quanh giữa trưa, cùng một khoảng 6 phút và các dải của chúng',
                 'Nhánh trái tụt từ 140 xuống 135, nhánh phải lên từ 96 đến 101, còn tổng đứng yên ở 236',
                 'Hình chữ nhật 3 nhân 2 có thêm một dải mỏng ở trên, một dải mỏng bên phải và một góc nhỏ',
-                'Làn sóng nhanh có độ cao tiến về 0, nằm giữa hai đường thẳng gặp nhau ở 240 lúc trưa',
-                'Năm bước: nhìn từng phần, tổng và tích, thương, không trên không, kẹp']),
+                'Làn sóng nhanh có độ cao tiến đến 0, nằm giữa hai đường thẳng gặp nhau ở 240 lúc trưa',
+                'Trước hết nhìn từng phần. Sau đó có bốn trường hợp: tổng và tích, thương, không trên không, và phần không có giới hạn']),
 }
 
 
@@ -60,8 +60,8 @@ def room(t, num):
     for x, word, height in ((130, t['one'], 140), (570, t['two'], 96), (350, t['three'], 236)):
         s.rect(x - 55, 100, 110, 110, SAND, INK, 2, r=6)
         s.line(x + 22, 100, x + 22, 210, BRASS, 4)
-        s.text(x, 90, word, bold=True)
-        s.line(x - 55, 175 - height / 6, x + 55, 170 - height / 6, BLUE, 2.5)
+        s.text(x, 66 if x == 350 else 90, word, bold=True)
+        s.line(x - 55, 175 - height / 6, x + (0 if x == 350 else 55), 170 - height / 6, BLUE, 2.5)
         s.text(x - 18, 200, str(height), size=15)
     for x, side in ((130, -1), (570, 1)):
         a = x + side * 82
@@ -76,7 +76,10 @@ def room(t, num):
         s.dot(x - side * 110, 40, '#fff', 5)
         s.line(a, y, a, 32, INK, 1.4)
         s.line(a, 32, x - side * 110, 32, INK, 1.4)
-        s.line(x - side * 110 + (9 if side < 0 else -9), 40, 350 - (60 if side < 0 else -60), 132, INK, 1.4)
+        s.line(x - side * 110 + (9 if side < 0 else -9), 40, 350 + side * 62, 82, INK, 1.4)
+    s.line(286, 82, 414, 82, INK, 4)
+    s.line(350, 82, 350, 131, INK, 3)
+    s.dot(350, 131, ORANGE, 4.5)
     s.text(350, 28, t['cords'], size=15)
     s.add(kit.person('alice', 300, 346, .8), kit.person('oliver', 410, 346, .8, -1))
     return s
@@ -116,7 +119,7 @@ def windows(t, num):
 
 def lock(t, num):
     s = Sheet(700, 330)
-    p = graph(s, 80, 270, 500, 220, (-1, 1), (80, 250), (-1, 0, 1), (96, 140, 236), num, (t['time'], t['height']))
+    p = graph(s, 80, 270, 470, 220, (-1, 1), (80, 250), (-1, 0, 1), (96, 140, 236), num, (t['time'], t['height']))
     x = p(0, 80)[0]
     s.line(x, 270, x, 60, INK, 1.6, '6 5')
     s.text(x, 40, t['lock'], size=15)
@@ -125,10 +128,10 @@ def lock(t, num):
             y = f((a + b) / 2)
             s.line(*p(a, y), *p(b, y), colour, 3)
             ring(s, p(0, y), colour)
-        s.text(590, p(1, f(1))[1] + 5, f'{num(f(1))} {word}', at='start', size=15)
+        s.text(560, p(1, f(1))[1] + 5, f'{num(f(1))} {word}', at='start', size=15)
     s.line(*p(-1, 236), *p(1, 236), ORANGE, 3.5)
     ring(s, p(0, 236), ORANGE)
-    s.text(590, p(1, 236)[1] + 5, f'236 {t["three"]}', at='start', size=15, bold=True)
+    s.text(560, p(1, 236)[1] + 5, f'236 {t["three"]}', at='start', size=15, bold=True)
     return s
 
 
@@ -163,8 +166,15 @@ def channel(t, num):
 
 
 def road(t, num):
+    """One box above, and an arrow from it to each of the four cases."""
     s = Sheet(700, 215)
-    s.road(t['road'], w=200)
+    for i, (title, line) in enumerate(t['road']):
+        x, y, w = (250, 12, 200) if i == 0 else (6 + (i - 1) * 174, 134, 166)
+        s.rect(x, y, w, 68, SAND, INK, r=9)
+        s.text(x + w / 2, y + 29, title, bold=True)
+        s.text(x + w / 2, y + 51, line, size=14)
+        if i:
+            s.arrow(350 + (i - 2.5) * 40, 84, x + w / 2, 130, INK, 2)
     return s
 
 
