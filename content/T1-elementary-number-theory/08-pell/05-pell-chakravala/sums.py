@@ -64,6 +64,10 @@ if __name__ == '__main__':
     assert len(FLOORS) == 22 and len(SIXTY_ONE) == 14 and len(skipped) == 8
     assert skipped == [i for i in range(21) if FLOORS[i + 1][0] == 1]
     assert [FLOORS[i][1:3] for i in skipped[:3]] == [(7, 1), (125, 16), (1070, 137)]
+    # the numbers of the proof, and thirteen, where the rule of Oliver fails
+    assert 49 - 61 == (7 + 8) * (7 - 8) + 3 and 8 * 5 - 1 * 39 == 1
+    t13, s13 = tower(13), {w[1:3] for w in THIRTEEN}
+    assert [f[0] for f in t13[:6]] == [3, 1, 1, 1, 1, 6] and t13[2][0] == 1 and t13[1][1:3] == (4, 1) and (4, 1) in s13
     x, y = wheel(67)[3][1:3]
     assert (x, y) == (221, 27) and (x * x + 67 * y * y) // 2 == 48842 and x * y == 5967
     assert handle(67, 8, 1, -3) == 7

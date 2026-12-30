@@ -15,7 +15,7 @@ TEXT = {
                        'Twenty-two floors in two rows. Each has its number, and each floor before a 1 is white.',
                        'Six boxes: a wrong pair, marry it, make it smaller, ask window two, turn again, the pair for 61.'],
                road=[('A wrong pair', '8, 1 and the miss 3'), ('Marry it to (m, 1)', 'the handle says m'), ('Make it smaller', 'divide by the old miss'),
-                     ('Ask window two', 'if it is whole, all are'), ('Turn again', 'm near the root'), ('The giant for 61', '13 turns, not 22 floors')]),
+                     ('Ask window two', 'if it is whole, all are'), ('Turn again', 'm² near 61'), ('The giant for 61', '13 turns, not 22 floors')]),
     'vi': dict(sep='; ', before='trước khi quay', after='sau một lượt', miss_word='độ lệch', root='√61', miss='độ lệch mới', handle='tay quay m', best='ta lấy',
                second='ô thứ hai', third='ô thứ ba', first='ô thứ nhất', divides='chia hết cho 3', times='bỏ y² đi', start='đầu', turns='lượt', floor='tầng', good='ô thứ ba khi có 13 thửa ruộng',
                titles=['Bánh xe có tay quay và ba ô cửa sổ, vẽ hai lần. Trước khi quay, ba ô hiện 8, 1 và 3, sau khi quay hiện 39, 5 và −4.',
@@ -26,7 +26,7 @@ TEXT = {
                        'Hai mươi hai tầng xếp thành hai hàng. Mỗi tầng có số của mình, tầng nào đứng trước số 1 thì màu trắng.',
                        'Sáu ô: một cặp sai, đem cưới, rút gọn, hỏi ô thứ hai, quay tiếp, cặp số cho 61.'],
                road=[('Một cặp sai', '8, 1 và độ lệch 3'), ('Cưới với (m; 1)', 'tay quay chọn m'), ('Rút gọn', 'chia cho độ lệch cũ'),
-                     ('Hỏi ô thứ hai', 'nó nguyên thì cả ba nguyên'), ('Quay tiếp', 'm gần căn nhất'), ('Số khổng lồ của 61', '13 lượt, không phải 22 tầng')]),
+                     ('Hỏi ô thứ hai', 'nguyên thì cả ba nguyên'), ('Quay tiếp', 'm² gần 61 nhất'), ('Số khổng lồ của 61', '13 lượt thay vì 22 tầng')]),
 }
 
 
