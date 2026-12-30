@@ -1,139 +1,240 @@
-"""The pictures of G1 5.5: the hat cupboard, the view from the tower, the ball of glass with its lamp, a cut through the ball."""
-from math import pi, sqrt, tan
+"""The seven pictures of G1 5.5: the ribbon, the hole, the knot, the lamp, four worlds, three knots and the road."""
+from math import cos, pi, sin
 
-from kit import *
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import DIGITS, bead
 
-SKY, FIELD, DUST, NIGHT, FLOOR = '#eef3ee', '#dfe6cf', '#e9dcc0', '#453f4c', '#8a7358'
-LEATHER, LIGHT = '#8a4b2a', '#fff3c4'
+GREEN = '#3f8f5b'
+TEXT = {
+    'en': dict(
+        east='east', west='west', room='room', case='goes into the suitcase', hole='a hole', zoom='50 times larger', bites='bites at fractions', knot='the knot', rug='one rug over the knot', bare='left bare: from -10 to 10',
+        lamp='lamp', place='its place on the line', bead='bead', plus='and one point',
+        worlds=['string without its ends', 'string with one end', 'the plane', 'street of houses'], become=['circle', 'string with both ends', 'surface of a ball', '1, 1/2, 1/3, ... and 0'],
+        three=[('The line', 'kept apart'), ('The fractions', 'the rugs always meet'), ('String with both ends', 'alone')],
+        road=[('Hand luggage', 'room and a suitcase'), ('The fractions', 'a hole in each pocket'), ('The knot', 'one more point'),
+              ('Its rugs', 'leave a compact piece'), ('The lamp', 'a line is a ring'), ('A good knot', 'keeps its distance')],
+        titles=['A wall with two windows. A ribbon hangs out of both. The piece from 2 to 4 is marked, with the resident at 3',
+                'A row of fractions with a hole at the square root of 2. Bites at 1.4, 1.41, 1.414 and 1.4142 come near to the hole',
+                'The line with its two sides led up to a knot. A dashed rug covers the knot and both sides beyond 10 and -10',
+                'A ring across a line with a lamp at the top. Rays from the lamp through beads at the places 0, 1, 2, 3 and -2',
+                'Four worlds above and what they become with one more point below',
+                'Three knots: on a ring with two rugs that do not meet, over the fractions with a rug that leaves only single places bare and meets the other rug, and alone beside a string']),
+    'vi': dict(
+        east='đông', west='tây', room='chỗ trống', case='vào được vali', hole='lỗ thủng', zoom='phóng to 50 lần', bites='miếng cắn ở các phân số', knot='nút thắt', rug='một tấm thảm phủ nút thắt', bare='để hở: từ -10 đến 10',
+        lamp='đèn', place='chỗ của hạt trên đường thẳng', bead='hạt cườm', plus='thêm một điểm',
+        worlds=['dây mất hai đầu', 'dây còn một đầu', 'mặt phẳng', 'dãy nhà'], become=['đường tròn', 'dây đủ hai đầu', 'mặt quả cầu', '1, 1/2, 1/3, ... và 0'],
+        three=[('Đường thẳng', 'giữ được khoảng cách'), ('Các phân số', 'thảm luôn chồng nhau'), ('Dây đủ hai đầu', 'ở một mình')],
+        road=[('Hành lý xách tay', 'chỗ trống và vali'), ('Các phân số', 'túi nào cũng thủng'), ('Nút thắt', 'thêm một điểm'),
+              ('Thảm của nút thắt', 'để hở phần compact'), ('Ngọn đèn', 'đường thẳng là vòng'), ('Nút thắt tốt', 'giữ khoảng cách')],
+        titles=['Bức tường có hai cửa sổ. Dải ruy băng thò ra ngoài cả hai. Đoạn từ 2 đến 4 được đánh dấu, cư dân ở số 3',
+                'Dãy phân số có lỗ thủng ở căn bậc hai của 2. Các miếng cắn ở 1,4; 1,41; 1,414 và 1,4142 tới gần lỗ',
+                'Đường thẳng có hai phía dẫn lên một nút thắt. Tấm thảm nét đứt phủ nút thắt và cả hai phía ngoài 10 và -10',
+                'Chiếc vòng cắt ngang đường thẳng, trên đỉnh có đèn. Các tia từ đèn qua hạt cườm tới những chỗ 0, 1, 2, 3 và -2',
+                'Bốn thế giới ở trên và những gì chúng trở thành khi thêm một điểm ở dưới',
+                'Ba nút thắt: trên vòng với hai tấm thảm không chồng nhau, giữa các phân số với một tấm chỉ để hở vài chỗ lẻ và chồng lên tấm kia, và một mình cạnh sợi dây']),
+}
 
-def house(x, y, c, s=1.0, w=1.5):
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})"><rect x="-13" y="-20" width="26" height="20" fill="#fff" stroke="{INK}" stroke-width="{w}"/>'
-            f'<path d="M-17 -19 L0 -35 L17 -19 Z" fill="{c}" stroke="{INK}" stroke-width="{w}" stroke-linejoin="round"/><rect x="-4" y="-12" width="8" height="12" fill="{WOOD}"/></g>')
-def mill(x, y, s=1.0):
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-11 0 L-7 -36 L7 -36 L11 0 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/><path d="M-9 -35 L0 -47 L9 -35 Z" fill="{RED}" stroke="{INK}" stroke-width="1.4"/><rect x="-3.5" y="-11" width="7" height="11" fill="{WOOD}"/>'
-    return g+''.join(f'<path d="M0 -36 L{24*cos(radians(a)):.1f} {-36-24*sin(radians(a)):.1f} L{24*cos(radians(a+17)):.1f} {-36-24*sin(radians(a+17)):.1f} Z" fill="{SOFT}" stroke="{INK}" stroke-width="1.2"/>' for a in (20, 110, 200, 290))+'</g>'
-def case(x, y, w, h, c=LEATHER):
-    """A closed suitcase from the front; (x, y) is the middle of its base."""
-    g = f'<path d="M{x-w*.14} {y-h} C{x-w*.14} {y-h-13} {x+w*.14} {y-h-13} {x+w*.14} {y-h}" fill="none" stroke="{INK}" stroke-width="4"/><rect x="{x-w/2}" y="{y-h}" width="{w}" height="{h}" rx="5" fill="{c}" stroke="{INK}" stroke-width="2"/>'
-    return g+line(x-w/2, y-h*.64, x+w/2, y-h*.64, INK, 2)+''.join(f'<rect x="{x+k*w*.28-5}" y="{y-h*.64-5}" width="10" height="10" rx="2" fill="{GOLD}" stroke="{INK}"/>' for k in (-1, 1))
-def hat(x, y, c, tall):
-    return f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="18" ry="4.5" fill="{c}" stroke="{INK}" stroke-width="1.2"/><path d="M{x-10:.1f} {y-1:.1f} L{x-9:.1f} {y-tall:.1f} Q{x:.1f} {y-tall-5:.1f} {x+9:.1f} {y-tall:.1f} L{x+10:.1f} {y-1:.1f} Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/>'
-def trail(points, c, w, extra=''):
-    return f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in points)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round" {extra}/>' if len(points) > 1 else ''
 
-# the ball: it is one step tall and stands on the ground at 0; the lamp is at (0, 0, 1)
-def glass(x, y):
-    n = 1+x*x+y*y
-    return x/n, y/n, 1-1/n
-class View:
-    """The world from the front and a little from above, without perspective: straight lines stay straight, the ball stays round."""
-    def __init__(self, x, y, step, up): self.x, self.y, self.step, self.s, self.c = x, y, step, sin(radians(up)), cos(radians(up))
-    def at(self, x, y, z=0.0): return self.x+self.step*x, self.y-self.step*(y*self.s+z*self.c)
-    def front(self, p): return -p[1]*self.c+(p[2]-.5)*self.s > 0    # on the half of the ball that we see
-    def on(self, p, c, w, back=.25):
-        """A curve on the glass; the part behind the ball is faint."""
-        g, run = '', [p[0]]
-        for a, b in zip(p, p[1:], strict=False):
-            run.append(b)
-            if self.front(a) != self.front(b) or b is p[-1]: g += trail([self.at(*q) for q in run], c, w, '' if self.front(a) else f'opacity="{back}"'); run = [b]
-        return g
-    def ball(self, turn, k, c, w, fill='#ffffff', dim=.25):
-        X, Y = self.at(0, 0, .5)
-        g = f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="{self.step/2}" fill="{fill}"/>'
-        for m in range(-9, 10):
-            t = [tan(pi/2*(i/60)*.995) for i in range(-60, 61)]
-            for flip in (0, 1): g += self.on([glass(*turned(*((m*k, u) if flip else (u, m*k)), turn)) for u in t], c, w, dim)
-        return g+f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="{self.step/2}" fill="none" stroke="{INK}" stroke-width="2"/>'
-    def lamp(self, r=5.0):
-        x, y = self.at(0, 0, 1)
-        return ''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r*k}" fill="#ffd45e" opacity="{o}"/>' for k, o in ((5, .18), (3, .3)))+f'<ellipse cx="{x:.1f}" cy="{y+1:.1f}" rx="{r*1.6}" ry="{r*.8}" fill="none" stroke="{GOLD}" stroke-width="{r*.5}"/><circle cx="{x:.1f}" cy="{y-1:.1f}" r="{r*.8}" fill="#fff" stroke="{GOLD}" stroke-width="1.4"/>'
-def turned(x, y, a): return x*cos(a)-y*sin(a), x*sin(a)+y*cos(a)
+def end(s, x, y, there, colour=INK):
+    """The end of a string: a full dot if it belongs to the string, an empty one if not."""
+    s.dot(x, y, colour, 7)
+    if not there:
+        s.dot(x, y, '#fff', 4.5)
 
-# 1. the hat cupboard
-b = ['<rect width="760" height="392" fill="#efe7d6"/>']+[line(0, y, 760, y, '#e0d5be', 1.4) for y in range(36, 330, 42)]
-b += [f'<rect y="336" width="760" height="56" fill="{DUST}"/>', line(0, 336, 760, 336, INK, 1.8)]
-x0, y0, L = 268, 306, 212
-b += [f'<rect x="244" y="28" width="288" height="308" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', '<rect x="256" y="40" width="264" height="284" fill="#33292a"/>', '<clipPath id="inside"><rect x="256" y="40" width="264" height="284"/></clipPath>', f'<g clip-path="url(#inside)"><circle cx="520" cy="250" r="190" fill="{LIGHT}" opacity=".07"/><circle cx="520" cy="250" r="110" fill="{LIGHT}" opacity=".09"/></g>']
-b += [f'<path d="M244 28 L140 10 L140 354 L244 336 Z" fill="#c49b67" stroke="{INK}" stroke-width="2"/><path d="M229 50 L155 38 L155 326 L229 314 Z" fill="none" stroke="{WOOD}" stroke-width="3"/>']
-zig = [(168, 72), (214, 112), (170, 152), (214, 192), (170, 232)]            # the folding ruler on the door
-b += [trail(zig, INK, 11), trail(zig, '#f2d675', 8)]+[line(p[0]+(q[0]-p[0])*i/8, p[1]+(q[1]-p[1])*i/8-3.6, p[0]+(q[0]-p[0])*i/8, p[1]+(q[1]-p[1])*i/8, INK, .9) for p, q in zip(zig, zig[1:], strict=False) for i in range(1, 8)]+[f'<circle cx="{x}" cy="{y}" r="2.6" fill="{INK}"/>' for x, y in zig]
-for i in range(16): a = radians(5.5+5.3*i-2.6); b.append(line(x0, y0, x0+L*cos(a), y0-L*sin(a), '#8d7a68', 1.1, 'opacity=".55"'))
-C = [RED, GREEN, BLUE, GOLD, '#7c3aed', RED, GREEN, BLUE, GOLD]
-tips = [(x0+L*cos(radians(4+10.3*i)), y0-L*sin(radians(4+10.3*i))) for i in range(9)]
-for (x, y), c in zip(tips, C, strict=True): b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="15.5" fill="{c}" fill-opacity=".7" stroke="{c}" stroke-width="1.6"/>', line(x0, y0, x, y, '#d9b98c', 4), f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{GOLD}" stroke="{INK}" stroke-width="1.2"/>']
-b += [f'<circle cx="{x0}" cy="{y0}" r="6" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>', hat(tips[8][0]+3, tips[8][1]-4, '#2f2320', 24), hat(tips[5][0]+2, tips[5][1]-4, '#5b6f8a', 15), hat(tips[2][0]+2, tips[2][1]-4, '#8a4b5a', 19)]
-b += [person('oliver', 92, 380, 1.24, 1, 32), person('alice', 588, 380, 1.24, -1, 28), person('bernard', 684, 380, 1.24, -1), case(646, 382, 62, 42)]
-cx, cy = 588-1.24*(7+34*cos(radians(28))), 380+1.24*(-104+36+6-34*sin(radians(28)))
-b += [f'<circle cx="{cx:.1f}" cy="{cy-28:.1f}" r="{r}" fill="#ffd45e" opacity="{o}"/>' for r, o in ((34, .16), (19, .3))]
-b += [f'<rect x="{cx-4:.1f}" y="{cy-20:.1f}" width="8" height="20" fill="#fff" stroke="{INK}" stroke-width="1.2"/><path d="M{cx:.1f} {cy-38:.1f} C{cx+8:.1f} {cy-27:.1f} {cx+4:.1f} {cy-20:.1f} {cx:.1f} {cy-20:.1f} C{cx-4:.1f} {cy-20:.1f} {cx-8:.1f} {cy-27:.1f} {cx:.1f} {cy-38:.1f} Z" fill="#f59e0b"/>']
-save('1-cupboard.svg', 760, 392, b, 'A dark cupboard in a wall. Many pegs of the same length come out of one corner, with a hook and a small round rug at the end of each and thinner pegs between them. A folding ruler is nailed to the door; a girl with a candle, a boy and a man with a suitcase look in')
 
-# 2. from the top of the tower
-def fenced(x, y, r, c, what):
-    posts = [(x+r*cos(radians(a)), y-3+r*.36*sin(radians(a))) for a in range(0, 360, 20)]
-    ring = f'<ellipse cx="{x}" cy="{y-3}" rx="{r}" ry="{r*.36:.1f}" fill="{c}" fill-opacity=".28" stroke="{c}" stroke-width="{max(1.4, r/20):.1f}"/>'
-    h = max(3, r*.13)
-    return ring+''.join(line(px, py, px, py-h, INK, max(.8, r/36)) for px, py in posts if py < y-3)+what+''.join(line(px, py, px, py-h, INK, max(.8, r/36)) for px, py in posts if py >= y-3)
-b = ['<rect width="760" height="400" fill="#dcebf2"/>', '<path d="M0 128 C90 84 160 92 230 116 C320 74 420 80 500 112 C590 78 690 84 760 110 L760 180 L0 180 Z" fill="#9db7cf"/>']
-b += ['<path d="M0 158 C120 112 210 128 300 152 C400 118 520 122 610 150 C670 134 720 134 760 142 L760 220 L0 220 Z" fill="#a9c08a"/>', f'<rect y="180" width="760" height="150" fill="{FIELD}"/>']
-b += [f'<path d="M330 330 C380 270 470 250 430 216 C400 194 372 186 386 166 C392 156 384 150 380 143 L385 143 C392 150 402 156 396 167 C386 186 420 192 452 212 C500 248 440 280 420 330 Z" fill="{DUST}" stroke="#b9a77f" stroke-width="1.4"/>']
-b += [fenced(516, 141, 17, BLUE, house(516, 141, INK, .3, 2.4)), fenced(170, 146, 19, RED, house(170, 146, GREEN, .34, 2.4)), fenced(296, 184, 26, GREEN, house(296, 184, BLUE, .5, 2)), fenced(628, 188, 28, GOLD, house(628, 188, RED, .54, 2))]
-b += [fenced(212, 236, 50, BLUE, mill(212, 238, .95)), fenced(552, 262, 58, RED, house(552, 264, GREEN, 1.06)+f'<rect x="558" y="226" width="7" height="13" fill="{RED}" stroke="{INK}" stroke-width="1.2"/>')]
-wall, edge = '#cbbfa6', f'stroke="{INK}" stroke-width="2"'
-b += [f'<path d="M0 0 H760 V400 H0 Z M64 318 H696 V120 C696 20 560 26 380 26 C200 26 64 20 64 120 Z" fill="{wall}" fill-rule="evenodd" {edge}/>', f'<rect x="46" y="314" width="668" height="16" fill="#efe7d6" {edge}/>']
-b += [line(x, y, x+34, y, '#b3a688', 2) for x, y in ((10, 60), (22, 120), (8, 200), (20, 270), (712, 80), (722, 160), (708, 230), (300, 350), (430, 372), (560, 352), (90, 366))]
-b += [person('oliver', 118, 396, 1.36, 1, 42), person('alice', 652, 396, 1.36, -1, -10), '<ellipse cx="188" cy="196" rx="16" ry="11" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4 4"/>', cat(700, 316, .8, INK, -1)]
-save('2-tower.svg', 760, 400, b, 'A view from a high window over fields, a road, a mill, houses, green hills and blue hills. Each house has a round fence with a coloured garden. A boy draws a ring in the air; a girl and a black cat look on')
+def knot(s, x, y, r=9):
+    s.dot(x, y, ORANGE, r)
+    s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.8"/>')
 
-# 3. the lamp
-V = View(330, 318, 116, 27); turn = radians(24); clip = '<clipPath id="floor"><rect y="236" width="760" height="164"/></clipPath>'
-b = [clip, f'<rect width="760" height="240" fill="{NIGHT}"/>', f'<rect y="236" width="760" height="164" fill="{FLOOR}"/>', line(0, 236, 760, 236, INK, 2)]
-b += [f'<rect x="452" y="46" width="112" height="122" fill="#dcebf2" stroke="{INK}" stroke-width="3"/><path d="M452 128 C480 108 530 112 564 124 L564 168 L452 168 Z" fill="#a9c08a"/><path d="M500 168 C512 146 498 134 506 118 L511 118 C506 134 524 146 522 168 Z" fill="{LIGHT}"/>']
-b += [f'<path d="M498 46 L452 46 L452 168 L498 168 Z" fill="#6f5a45" stroke="{INK}" stroke-width="2"/><path d="M564 46 L604 34 L604 180 L564 168 Z" fill="#8a7055" stroke="{INK}" stroke-width="2"/>']+[line(456, y, 494, y, INK, 1.2) for y in range(58, 168, 12)]+[line(568, y, 600, y-3, INK, 1.2) for y in range(58, 168, 12)]
-cx, cy = V.at(0, 0)
-b += ['<g clip-path="url(#floor)">']+[f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r*.46}" fill="{LIGHT}" opacity="{o}"/>' for r, o in ((420, .16), (300, .22), (200, .3))]
-for m in range(-14, 15):
-    for flip in (0, 1):
-        p = [turned(*((m/2, u) if flip else (u, m/2)), turn) for u in (-9, 9)]
-        b.append(line(*V.at(*p[0]), *V.at(*p[1]), BLUE, 1.2, 'opacity=".6"'))
-way = [turned(.10*sin(u*3), u, 1.76) for u in [i/20 for i in range(181)]]
-b += [trail([V.at(*p) for p in way], RED, 4), '</g>']
-homes = [((1.02, -.28), RED), ((-.93, .32), GREEN), ((1.62, .36), BLUE), ((-1.55, -.42), GOLD), ((2.35, -.32), GREEN), ((-2.3, .3), RED), ((.42, -.62), BLUE), ((-.62, -.58), RED), ((3.05, .3), GOLD)]
-lampx, lampy = V.at(0, 0, 1)
-b += [line(lampx, lampy, *V.at(*p), '#ffd45e', 1.6, 'opacity=".75"') for p, _ in homes]
-b += [house(*V.at(*p), c, .46, 2) for p, c in homes]
-b += [V.ball(turn, .5, BLUE, 1.0, '#fffbe9', .22), V.on([glass(*p) for p in way], RED, 3, .3)]
-for p, c in homes:
-    q = glass(*p); n = 1+p[0]**2+p[1]**2
-    b.append(f'<g opacity="{1 if V.front(q) else .3}">{house(*V.at(*q), c, .46/n**.7, 2)}</g>')
-b.append(V.lamp(5))
-b += [person('alice', 218, 356, 1.24, 1, 0), person('abel', 606, 330, 1.1, -1), person('bernard', 680, 340, 1.1, -1), cat(560, 344, .8, INK, -1)]
-b += ['<g transform="translate(392 366) rotate(84)">', person('oliver', 0, 0, 1.05, 1, 40), '</g>']
-save('3-lamp.svg', 760, 400, b, 'A dark room with a ball of painted glass and a tiny lamp on its top. The curved net on the glass throws a straight net with small houses and a red road on the floor. A girl has a finger on the glass, a boy lies on the floor, two old men and a black cat look on, and one shutter is open')
 
-# 4. a cut through the ball
-S, X0, Y0, R = 140, 450, 236, 2
-P = lambda t: (X0+S*t/(1+t*t), Y0-S*t*t/(1+t*t))
-b = [line(X0-S*R, Y0, X0+S*R, Y0, BLUE, 6)]+[arrow(X0+s*S*R, Y0, X0+s*442, Y0, RED, 6, 17) for s in (-1, 1)]
-b += [f'<circle cx="{X0}" cy="{Y0-S/2}" r="{S/2}" fill="#eef4f8"/>']+[line(X0, Y0-S, X0+S*t, Y0, GOLD, 2.2) for t in (1, 2, 3, -2)]
-arc = lambda a, z, c, w: trail([P(tan(a+(z-a)*i/60)) for i in range(61)], c, w)
-e = pi/2-1e-6; f = atan2(R, 1)
-b += [arc(-f, f, BLUE, 6), arc(f, e, RED, 6), arc(-e, -f, RED, 6)]
-for s in (-1, 1): b += [line(X0+s*S*R, Y0+13, X0+s*S*R, Y0-30, INK, 5), line(X0+s*S*R-9, Y0-20, X0+s*S*R+9, Y0-20, INK, 3)]
-b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.2" fill="#fff" stroke="{INK}" stroke-width="1.8"/>' for t in (0, 1, 2, 3, -2) for x, y in (P(t), (X0+S*t, Y0))]
-b += [text(X0+S*t, Y0+36, str(t), 21) for t in (0, 1, 2, 3)]
-for t, y, s in ((1, 190, '1/2'), (2, 108, '4/5'), (3, 64, '9/10')): px, py = P(t); b += [trail([(X0-84, y), (X0-S/2-2 if t == 1 else X0-52, py), (px, py)], '#8d8a80', 1.3, 'stroke-dasharray="4 4"'), text(X0-92, y+6, s, 19, INK, 'end')]
-b += [f'<circle cx="{X0}" cy="{Y0-S}" r="{r}" fill="#ffd45e" opacity="{o}"/>' for r, o in ((26, .2), (15, .35))]+[f'<circle cx="{X0}" cy="{Y0-S}" r="6.5" fill="#fff" stroke="{GOLD}" stroke-width="3"/>', person('oliver', 118, Y0-2, .74, 1, 25), person('alice', 58, Y0-2, .74, 1, 10)]
-save('4-cut.svg', 900, 290, b, 'A circle stands on a line at 0, with a lamp on its top. Rays from the lamp cross the circle at 1/2, 4/5 and 9/10 of its height and meet the line at 1, 2 and 3. A small red arc at the lamp belongs to the two endless red parts of the line outside a fence')
+def window(t, num):
+    s = Sheet(700, 330)
+    s.rect(90, 14, 520, 270, SAND, GREY, 1.5)
+    for x, name in ((90, t['west']), (520, t['east'])):
+        s.rect(x, 70, 90, 120, '#dcebf5', INK, 2.5)
+        s.line(x + 45, 70, x + 45, 190, INK, 1.5)
+        s.text(x + 45, 58, name, size=15)
+    y = 168
+    s.path(f'M8 {y + 62}C40 {y + 60} 60 {y + 8} 104 {y}H596C640 {y + 8} 660 {y + 60} 692 {y + 62}', 'none', '#c9566b', 13)
+    def at(v):
+        return 350 + 74 * (v - 3)
+    for v in range(1, 6):
+        s.line(at(v), y - 7, at(v), y + 7, INK, 2)
+        s.text(at(v), y + 30, str(v), bold=v == 3)
+    s.rect(at(2), y - 6, at(4) - at(2), 12, ORANGE, INK, 2)
+    s.line(at(2), y - 14, at(2), y + 14, INK, 4)
+    s.line(at(4), y - 14, at(4), y + 14, INK, 4)
+    s.add(kit.person(('dealer', dict(coat='#3f8f5b')), 350, y - 7, .62, 1, 60))
+    for side in (-1, 1):
+        s.arrow(350 + 18 * side, y - 32, 350 + 66 * side, y - 32, GREY, 2)
+        s.text(350 + 22 * side, y - 42, t['room'], at='start' if side > 0 else 'end', size=15)
+    s.path(f'M{at(2)} {y + 40}V{y + 50}H{at(4)}V{y + 40}', 'none', INK, 2)
+    s.text(350, y + 74, t['case'], bold=True)
+    s.line(20, 284, 680, 284, INK, 2)
+    return s
 
-# the still picture of the play
-V = View(136, 196, 170, 30); turn = radians(20); d = [turned(0, i/24, -2.15) for i in range(73)]
-b = [V.ball(turn, .5, '#7d9cc0', 1.1), V.on([glass(*p) for p in d], RED, 3.6, .35), V.lamp(5)]
-x, y = V.at(*glass(*d[-1])); b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="{RED}" stroke="#fff" stroke-width="1.6"/>')
-X0, Y0, u = 404, 116, 30
-b += [f'<clipPath id="plan"><circle cx="{X0}" cy="{Y0}" r="98"/></clipPath><circle cx="{X0}" cy="{Y0}" r="98" fill="{FIELD}"/><g clip-path="url(#plan)">']
-for m in range(-4, 5):
-    for flip in (0, 1): p = [turned(*((m, w) if flip else (w, m)), turn) for w in (-5, 5)]; b.append(line(X0+u*p[0][0], Y0-u*p[0][1], X0+u*p[1][0], Y0-u*p[1][1], '#7d9cc0', 1.2))
-b += ['</g>', f'<circle cx="{X0}" cy="{Y0}" r="98" fill="none" stroke="{INK}" stroke-width="2"/>', trail([(X0+u*p[0], Y0-u*p[1]) for p in d], RED, 3.6), f'<circle cx="{X0}" cy="{Y0}" r="4.5" fill="{INK}"/><circle cx="{X0+u*d[-1][0]:.1f}" cy="{Y0-u*d[-1][1]:.1f}" r="5.5" fill="{RED}" stroke="#fff" stroke-width="1.6"/>']
-save('play-still.svg', 540, 220, b, 'On the left a ball of glass with a curved net and a lamp on its top, and a red path that climbs towards the lamp. On the right the ground from above with a straight net and the same path')
-assert abs(hypot(*[a-c for a, c in zip(glass(3, 0), (0, 0, 1), strict=True)])-1/sqrt(10)) < 1e-12
+
+def hole(t, num):
+    s = Sheet(700, 300)
+    root = 2 ** .5
+    for y, left, scale, bites, digits in ((86, 1.4, 28000, DIGITS[:2], 2), (218, 1.414, 1400000, DIGITS[2:], 4)):
+        x0 = 90 if digits == 2 else 190
+        def at(v, x0=x0, left=left, scale=scale):
+            return x0 + scale * (float(v) - left)
+        hx = at(root)
+        for k in range(-20, 70):
+            if 24 < x0 + 10 * k < 676 and abs(x0 + 10 * k - hx) > 9:
+                s.dot(x0 + 10 * k, y, GREY, 2.6)
+        s.add(f'<circle cx="{hx:.1f}" cy="{y}" r="8" fill="#fff" stroke="{INK}" stroke-width="2" stroke-dasharray="4 3"/>')
+        s.text(hx + 12, y - 40, '√2: ' + t['hole'], bold=True, at='start')
+        s.arrow(hx + 8, y - 36, hx + 2, y - 12, GREY, 2)
+        for k, v in enumerate(bites):
+            s.add(f'<circle cx="{at(v):.1f}" cy="{y}" r="6" fill="{ORANGE}" stroke="{INK}" stroke-width="1.6"/>')
+            s.text(at(v) + 8, y + 27, num(float(v), digits - (k == 0)), size=15, at='end')
+        a, b = (at(v) for v in bites)
+        s.path(f'M{a} {y - 14}Q{(a + b) / 2} {y - 56} {b - 4} {y - 14}', 'none', ORANGE, 2)
+    s.line(490 - 4, 98, 40, 194, PALE, 2)
+    s.line(490 + 4, 98, 660, 194, PALE, 2)
+    s.text(660, 250, t['zoom'], at='end', size=14)
+    s.text(350, 284, t['bites'], bold=True)
+    return s
+
+
+def tie(t, num):
+    s = Sheet(700, 312)
+    y, u = 220, 22
+    side = 'M{a} 220H{b}C{c} 220 {d} 60 350 60'
+    for k in (1, -1):
+        s.path(side.format(a=350 + 10 * u * k, b=350 + 13 * u * k, c=350 + 15.8 * u * k, d=350 + 12 * u * k), 'none', BLUE, 34, 1, 'stroke-opacity=".2"')
+        s.path(side.format(a=350 + 10 * u * k, b=350 + 13 * u * k, c=350 + 15.8 * u * k, d=350 + 12 * u * k), 'none', GREY, 2.5, 1, 'stroke-dasharray="3 6"')
+        s.line(350 + 10 * u * k, y - 19, 350 + 10 * u * k, y + 19, INK, 2.2, '5 4')
+        s.line(350, y, 350 + 13 * u * k, y, INK, 5)
+        for v in (11, 12, 13):
+            s.add(f'<circle cx="{350 + v * u * k}" cy="{y}" r="5" fill="#fff" stroke="{INK}" stroke-width="2"/>')
+    knot(s, 350, 60, 11)
+    for v in (-10, -5, 0, 5, 10):
+        s.line(350 + v * u, y - 7, 350 + v * u, y + 7, INK, 2)
+        s.text(350 + v * u, y + 42, str(v).replace('-', '−'), size=15)
+    s.text(350, 30, t['knot'] + ' ∞', bold=True)
+    s.text(350, 112, t['rug'], bold=True, colour=BLUE)
+    s.text(350, 296, t['bare'].replace('-', '−'), size=15)
+    s.path(f'M{350 - 10 * u} {y + 50}V{y + 58}H{350 + 10 * u}V{y + 50}', 'none', INK, 1.5)
+    return s
+
+
+def lamp(t, num):
+    s = Sheet(700, 300)
+    cx, cy, u = 330, 158, 104
+    s.line(16, cy, 684, cy, INK, 3)
+    s.add(f'<circle cx="{cx}" cy="{cy}" r="{u}" fill="none" stroke="{BLUE}" stroke-width="5"/>')
+    for v in (0, 1, 2, 3, -2):
+        x, y = (float(q) for q in bead(v))
+        far = (cx + u * v, cy) if abs(v) >= 1 else (cx, cy + u)
+        s.line(cx, cy - u, *far, ORANGE, 1.6)
+        s.dot(cx + u * x, cy - u * y, BLUE, 7.5)
+        if v != 1:
+            s.line(cx + u * v, cy - 7, cx + u * v, cy + 7, INK, 3)
+        s.text(cx + u * v + (12 if v in (0, 1) else 0), cy + 26, str(v).replace('-', '−'), bold=True, at='start' if v in (0, 1) else 'middle')
+    knot(s, cx, cy - u, 11)
+    s.text(cx - 18, cy - u - 12, t['lamp'] + ' = ∞', bold=True, at='end')
+    s.text(cx + 122, cy - 88, t['bead'], at='start', size=15)
+    s.arrow(cx + 118, cy - 92, cx + 94, cy - 68, GREY, 1.8)
+    s.text(676, cy + 60, t['place'], at='end', size=15)
+    s.arrow(cx + 2 * u, cy + 46, cx + 2 * u, cy + 32, GREY, 1.8)
+    s.arrow(640, cy, 690, cy, INK, 3)
+    s.arrow(60, cy, 10, cy, INK, 3)
+    return s
+
+
+def worlds(t, num):
+    s = Sheet(700, 330)
+    top, low = 66, 214
+    for i, (old, new) in enumerate(zip(t['worlds'], t['become'], strict=True)):
+        cx = 88 + 175 * i
+        s.text(cx, 132, old, size=15)
+        s.text(cx, 310, new, bold=True, size=15)
+        s.arrow(cx, 142, cx, 164, ORANGE, 2.5)
+        if i < 2:
+            s.line(cx - 56, top, cx + 56, top, BLUE, 5)
+            end(s, cx - 56, top, i == 1)
+            end(s, cx + 56, top, False)
+        elif i == 2:
+            s.poly([(cx - 74, top + 32), (cx + 40, top + 32), (cx + 74, top - 32), (cx - 40, top - 32)], BLUE, None, opacity=.22)
+            for k in (-1, 0, 1):
+                s.arrow(cx + 34 * k, top - 22 * k + 0, cx + 34 * k + (50 if k > 0 else -50 if k < 0 else 0), top - 22 * k, BLUE, 1.6) if k else None
+            s.dot(cx, top, INK, 3)
+        if i == 0:
+            s.add(f'<circle cx="{cx}" cy="{low + 16}" r="46" fill="none" stroke="{BLUE}" stroke-width="5"/>')
+            knot(s, cx, low - 30)
+        elif i == 1:
+            s.line(cx - 56, low + 16, cx + 56, low + 16, BLUE, 5)
+            end(s, cx - 56, low + 16, True)
+            knot(s, cx + 56, low + 16)
+        elif i == 2:
+            s.add(f'<circle cx="{cx}" cy="{low + 16}" r="46" fill="{BLUE}" fill-opacity=".22" stroke="{BLUE}" stroke-width="2.5"/>')
+            s.add(f'<ellipse cx="{cx}" cy="{low + 16}" rx="46" ry="13" fill="none" stroke="{BLUE}" stroke-width="1.5"/>')
+            knot(s, cx, low - 30)
+        else:
+            for k in range(1, 5):
+                x = cx - 82 + 34 * k
+                s.poly([(x - 9, top + 12), (x - 9, top - 4), (x, top - 14), (x + 9, top - 4), (x + 9, top + 12)], SAND, INK, 1.6)
+                s.text(x, top + 32, str(k), size=14)
+            s.text(cx + 76, top + 8, '...', size=18)
+            for k in range(1, 40):
+                s.dot(cx - 66 + 132 / k, low + 16, BLUE, 6 if k < 4 else 4 if k < 8 else 2.5)
+            knot(s, cx - 66, low + 16)
+            for k, name in ((1, '1'), (2, '1/2'), (3, '1/3')):
+                s.text(cx - 66 + 132 / k, low + 42, name, size=14)
+            s.text(cx - 66, low + 42, '0', size=14)
+    return s
+
+
+def three(t, num):
+    s = Sheet(700, 276)
+    for i, (head, below) in enumerate(t['three']):
+        cx = 120 + 230 * i
+        s.text(cx, 28, head, bold=True)
+        s.text(cx, 262, below, size=15)
+    cx, cy, r = 120, 148, 64
+    s.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{BLUE}" stroke-width="4"/>')
+    for mid, wide, colour in ((-pi / 2, .7, ORANGE), (.9, .45, GREEN)):
+        ps = [(cx + r * cos(mid + wide * k / 20), cy + r * sin(mid + wide * k / 20)) for k in range(-20, 21)]
+        outer = [(cx + (r + 13) * (x - cx) / r, cy + (r + 13) * (y - cy) / r) for x, y in ps]
+        inner = [(cx + (r - 13) * (x - cx) / r, cy + (r - 13) * (y - cy) / r) for x, y in ps]
+        s.path('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in outer + inner[::-1]) + 'Z', colour, INK, 1.8, .28, 'stroke-dasharray="5 4"')
+    knot(s, cx, cy - r)
+    s.dot(cx + r * cos(.9), cy + r * sin(.9), GREEN, 7)
+    cx = 350
+    for k in range(-10, 11):
+        s.dot(cx + 9.5 * k, 190, GREY, 2.8)
+    s.dot(cx - 28.5, 190, GREEN, 5.5)
+    knot(s, cx, 82)
+    s.path(f'M{cx - 72} 160H{cx + 14}V220H{cx - 72}Z', GREEN, INK, 1.8, .28, 'stroke-dasharray="5 4"')
+    holes = ''.join(f'M{cx + 9.5 * k - 8} 190a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z' for k in (-3, 3, 7))
+    s.path(f'M{cx - 18} 66H{cx + 18}C{cx + 26} 130 {cx + 104} 140 {cx + 104} 206H{cx - 104}C{cx - 104} 140 {cx - 26} 130 {cx - 18} 66Z{holes}', ORANGE, INK, 1.8, .28, 'fill-rule="evenodd" stroke-dasharray="5 4"')
+    cx = 580
+    s.line(cx - 70, 190, cx + 70, 190, BLUE, 5)
+    for x in (cx - 70, cx + 70):
+        end(s, x, 190, True)
+    knot(s, cx, 96)
+    s.ring(cx, 96, 26, colour=INK, width=1.8, dash='5 4')
+    s.add(f'<circle cx="{cx}" cy="96" r="26" fill="{ORANGE}" fill-opacity=".28"/>')
+    s.line(236, 44, 236, 240, PALE, 1.5)
+    s.line(466, 44, 466, 240, PALE, 1.5)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 210)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    titles = [*t['titles'], ' '.join(a for a, _ in t['road'])]
+    for i, (picture, title) in enumerate(zip((window, hole, tie, lamp, worlds, three, way), titles, strict=True), 1):
+        picture(t, num).save(f'{i:02d}', lang, title)
+
+
+both(draw, TEXT)

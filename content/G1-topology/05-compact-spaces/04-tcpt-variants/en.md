@@ -1,313 +1,170 @@
 ---
-title: Suitcases That Are Nearly the Same
+title: Three Notes in the Lid
+form: 2
 ---
 
-::: sofar
-**The story so far.** The palace in the north wants one packed suitcase by Thursday evening. A world may go into Bernard's suitcase only if, out of *any* rugs that cover it, a few are always enough. Oliver and Alice have carried rugs since Tuesday, and there is wool in both of Oliver's shoes. It is Wednesday. At the foot of the library steps stands a man with three kinds of suitcases and a sign: *NO RUGS*.
+The quicker test had been lying under Bernard's nose for forty years. In the lid of the suitcase there is a pocket for ties. Bernard owns no tie, so he had never looked into it. Alice did, and she found three notes in the faded ink of some earlier librarian. Each of them promised to tell whether a world can be packed, and two of them could do without a customer and his rugs.
+
+| Note | What one has to do | The world passes if |
+|---|---|---|
+| The crowd | Let infinitely many guests into the world | They always press together round some point |
+| The numbered rugs | Accept only covers with a rug number 1, a rug number 2 and so on | A few of the rugs are always enough |
+| The bookworm | Let a worm bite at place after place, one bite for each number | Some of its bites, in their order, always arrive somewhere |
+
+The word "always" stands in each note, so none of them is settled by one lucky try. Three words need care. The crowd **presses round** a point $p$ if in each neighbourhood of $p$, that is, in each open set over $p$, there is a guest besides $p$ itself. The bites **arrive** at $p$ if, whatever rug you lay over $p$, from some bite on all of them are under it. And from a list of bites one may leave out as many as one likes, as long as infinitely many remain and the order stays the same.
+
+![Figure 1. The three notes in the lid: a crowd, numbered rugs, and a bookworm.](figs/01-en.svg)
+
+## The worm is invited to dinner
+
+Alice took the third note first, because the worm was at hand. She put it on a string of one metre with both its ends. The worm asked whether there was glue in it, and began. It bit here, it bit there, it came back and bit beside its first bite. It kept no plan, and it did not stop. Must some of these bites arrive somewhere?
+
+Cut the string in the middle, in thought. Infinitely many bites cannot all be missing from both halves, so at least one half has infinitely many of them. Keep this half, and halve it again. Again one of the halves has infinitely many.
+
+| Halvings | Length of the piece that is kept | Bites in it |
+|---:|---:|---|
+| 0 | 100 cm | infinitely many |
+| 1 | 50 cm | infinitely many |
+| 3 | 12.5 cm | infinitely many |
+| 7 | about 8 mm | infinitely many |
+| 10 | about 1 mm | infinitely many |
+
+The pieces lie one inside the other, and each of them has its ends. In a compact world such closed pieces have a point $p$ in common. Now take one bite from the first piece, a later one from the second, a still later one from the third, and so on. After ten halvings these bites are within one millimetre of $p$, after twenty within a thousandth of a millimetre. They arrive at $p$. The worm may be as wild as it likes, on this string there is always a point near which it bites again and again, as near as you please.
+
+![Figure 2. Halve the string and keep a half with infinitely many bites. The pieces close in on one point.](figs/02-en.svg)
+
+On the string without its ends the worm can escape. It bites at $\frac12$, at $\frac13$, at $\frac14$ and so on. These bites arrive nowhere, for the only place where they could arrive has been taken off. On the endless line it escapes even more simply, with bites at $1$, $2$, $3$ and so on. So the third note gives the same answer as the rugs for our three old customers.
+
+::: {.verse}
+**The Worm's Table Manners**
+
+| I take a bite, I take a bite,
+|     I never count or measure.
+| I dine all day, I dine all night,
+|     I wander at my pleasure.
+|
+| But on a string that has two ends
+|     There is a place that sees me
+| Come back and back, as to old friends,
+|     Whatever else may please me.
 :::
 
-"Half price," said the man, "and you will never sweep up wool again."
+"Then we can burn the rugs!" said Oliver, who had carried most of them. Professor Abel took the matches from him. Three right answers are not yet a proof. In Topolia there are worlds without a ruler, and one must also try the notes on these.
 
-He had suitcases of leather, of bamboo and of tin. "You test the leather ones with dust," he said, "and the bamboo ones with a cricket. For the tin ones you do need rugs, but only rugs that have numbers on them."
+## Shoes in boxes
 
-"Your sign says that there are no rugs," said Alice.
+The first such world stood in the hall. It is a row of shoeboxes with the numbers $1,2,3$ and so on without end, and in each box there are a left shoe and a right shoe. An open set of this world consists of whole boxes: whoever takes one shoe has taken the other with it.
 
-"The sign is about the bamboo ones, miss."
+Now a crowd of shoes comes together. It has at least one shoe in it, say the left one from box 5. Look at the right shoe from box 5. Each open set over it contains the whole box, and so it contains the left shoe. A guest besides the point itself is there, and that is all the first note asks. So the shoes press together round a point. It is a crowd of two, but the note does not count heads. The first note says yes.
 
-"And Bernard's suitcase?" asked Oliver.
+The second note says no. Let rug number 1 be box 1, rug number 2 be box 2, and so on. All together they cover the shoes, and none of them can be sent back. The third note says no as well, for if the worm takes one bite in each box, no bites arrive anywhere. **The crowd test is weaker than the test with the numbered rugs.**
 
-"Bernard's!" The man took off his hat. "There is none better. But who has the time to lay *every* kind of rug? Have you ever seen them all?"
+![Figure 3. The shoeboxes. Each rug over the right shoe in box 5 also covers the left one.](figs/03-en.svg)
 
-Oliver had not seen them all. He only felt as if he had carried them.
+## The shelf that no list can finish
 
-![Figure 1. Leather, bamboo and tin. The cricket sits on the bamboo suitcase, and the cat has seen it.](figs/1-stall.svg)
+After that one trusts at least the other two notes. But there is a shelf in the cellar of the library which is longer than it looks. Its books stand in a row, and from each book to the next runs a piece of dusty board like a piece of string. After endlessly many books there comes another book, and there the row goes on.
 
-## The cricket
+Three things about this shelf I must ask you to believe, for the proofs do not fit into this evening. The books in front of any one book can be numbered with $1,2,3$ and so on. All the books of the shelf together cannot, whatever list one tries, and there is no last one. And from its beginning up to any one book the shelf is like a string with both ends. The rest we can see for ourselves.
 
-The man reached into his waistcoat and put something on the edge of the cart. It was a cricket made of tin, with a key in its back. Euclid, who had been asleep under the cart, was not asleep any more.
+Send the worm there. It bites once for each number. The books in front of its first bite make a list, those in front of its second bite another one, and so on. These lists can be joined into one: write down the first book of list 1, then the second of list 1 and the first of list 2, then one more from each of the lists 1, 2 and 3, and no book is forgotten. One list does not use up the shelf. So there is a book $b$ behind all bites, and up to $b$ we are on a string with both ends. There some of the bites arrive. The third note says yes, and the second note says yes as well, because it follows from the third, as the next section shows.
 
-"He hops," said the man, "and he never stops hopping. There is nothing else to him. Hop one, hop two, hop three, and each hop takes him to some place in the world that you want to pack. You may tell him where to hop, or you may let him go where he likes."
+And the rugs? A customer brings, for each place of the shelf, the rug "everything in front of this place". Each place lies in front of another one, so everything is covered. Now keep a few. The longest of them ends at some place, and from there on the shelf is bare. It does not go into the suitcase. With one bite for each number the worm never comes far enough to notice.
 
-"And when is the world a good one?"
+![Figure 4. After endlessly many books the row goes on, farther than any list. All bites of the worm lie in front of one book b, but any few rugs leave the rest of the shelf bare.](figs/04-en.svg)
 
-"When he can't help *arriving*. Look at all his hops. Forget as many of them as you please. If you can do it so that the rest go to some place in the world, nearer and nearer, then he has arrived there. If he arrives however he hops, the lid stays shut. If he can hop in such a way that he arrives nowhere, up it flies."
+| World | The crowd | The numbered rugs | The worm | All rugs: compact? |
+|---|---|---|---|---|
+| String with both ends | yes | yes | yes | yes |
+| String without its ends | no | no | no | no |
+| Shoeboxes | yes | no | no | no |
+| The long shelf | yes | yes | yes | no |
 
-Oliver still had the string with the two brass knobs in his pocket. They tried it at once. The cricket hopped to the knob 1, then to the knob 0, then to 1 again, and to 0, and so on without end.
+A row of shoeboxes and one shelf have thus cost the three notes their good name.
 
-"He doesn't arrive," said Oliver. "He only goes to and fro."
+## Who follows from whom
 
-"Forget every second hop," said Alice.
+The notes are not worthless, however. Some of the answers can be had from others.
 
-Oliver forgot every second hop. Then the cricket was always at the knob 0. "Oh," he said.
+| A world that passes | also passes | because |
+|---|---|---|
+| all rugs | the numbered rugs | a numbered cover is a cover too |
+| the worm | the numbered rugs | the worm can bite where the first rugs leave the world bare |
+| the numbered rugs | the crowd | a crowd that presses nowhere gives rugs of which no few are enough |
 
-So he wound the key once more and told the cricket to go where he liked, and now there was no order in it at all. He was here and there, at the left and at the right, and the cat's head went to and fro as if somebody were playing tennis. "And what do I forget *now*?"
+The last line is the shortest. Suppose that a crowd presses nowhere. Take guests number 1, 2, 3 and so on from it, and let rug number $n$ be the whole world without the guests from number $n$ on. This is an open set, for each of its points has a neighbourhood with no other guest in it. These rugs cover all, but the largest of any few still leaves guests bare.
 
-Nobody told him. He watched the string for a while. Then he put a finger on the middle of it.
+Now the worm. Suppose that a cover has the rugs number 1, 2, 3 and so on, and that no few of them are enough. Then the worm can take its first bite at a place that rug 1 leaves bare, its second at a place that the rugs 1 and 2 leave bare, and its bite number $n$ at a place that the first $n$ rugs leave bare. If the world passes the third note, some of the bites arrive at a point $p$. This $p$ lies under some rug, perhaps under rug number 40. So from some bite on all the chosen bites are under rug 40. But from bite number 40 on, each bite was made where rug 40 is not. That cannot be, so a few rugs were enough after all.
 
-"He hops for ever," he said slowly. "So in one of the two halves he is for ever as well. Perhaps in both, but in one of them for certain. I'll take that half, and I'll forget the other." He put a finger on the middle of the half. "And now again. And again. After ten times the piece is shorter than a thousandth of the string, and he *still* comes back to it for ever. In the end there's only one place left where he can be."
+![Figure 5. What follows from what. No arrow leads from the notes back to the rugs, and the worm and the rugs do not decide about each other.](figs/05-en.svg)
 
-"That is how one catches a lion," said Professor Abel, who had been sitting on the top step for some time with the last of his tea.
+Even a compact world need not pass the test of the worm. The usual example is a product with infinitely many factors, and it does not fit into this evening. It is the reason why the picture has no arrow from the rugs to the worm.
 
-Then they took the string that had lost its two ends. This time Oliver told the cricket exactly where to hop: to $\tfrac12$, to $\tfrac13$, to $\tfrac14$, and on in this way. It was the same trick as with the professor's rugs on Tuesday, only that now it had legs. They could forget as many hops as they wanted. The rest always made for the missing knob, and the missing knob was not in the world. The peg jumped out of the bamboo, and the lid flew up.
+## As soon as there is a ruler
 
-![Figure 2. Above, he hops without any order, but in one of the halves he is for ever, and in one half of that half again. Below, all the hops make for a knob that is not there.](figs/2-cricket.svg)
+Then Alice laid Oliver's ruler on the table, and the quarrel was over. **In a world with a distance, where a ruler tells for any two points how far apart they are, all four tests give the same answer.** So on the line, in the plane and in every world in which one can measure, the worm alone is enough. The reason goes in two steps, and in both of them the worm is the witness.
 
-After that they tested everything. They let the cricket loose on the brass ring, on the marble and on the sheet from this morning, and the peg stayed in. They let him loose on the line that never ends, where he went 1, 2, 3, and the man had to run after him with his hat. Alice wrote two columns into the notebook. In one she wrote what Bernard's suitcase said, and in the other what the bamboo suitcase said.
+First: whatever cover the customer brings, there is a coin of a certain size such that wherever you lay it, it lies completely under one rug. If not even the tiniest size worked, there would be a coin of size $\frac1n$ for each $n$ that fits under no rug, and the worm could bite at the middle of each. Some of the bites arrive at a point $p$. A rug lies over $p$, and it has some room there. A tiny coin close to $p$ fits into this room, and we had said that it fits nowhere.
 
-"They're the same in every line!" said Oliver.
+Second: a few coins of this size cover the world. Lay a coin, then a second whose middle is not yet covered, then a third, and go on. If this never ended, the middles would all be at least one coin radius apart, and no bites at such places could ever arrive. On our string of one metre, with coins that reach 5 cm to each side, one is finished after 21 coins at the latest. Now each coin lies under one rug. Take one such rug for each coin, and a few rugs cover the world.
 
-"And they always will be," said the man. "In each world with a ruler, my bamboo one does exactly what his does. Not nearly. Exactly. I'll give it to you in writing."
+![Figure 6. Coins of one size cover the string. On the string a coin covers 5 cm to each side of its middle. Each coin lies under one rug, so a few rugs are enough.](figs/06-en.svg)
 
-He wrote it on the back of a label. Oliver thanked him and put the label in his pocket without reading it, because he had just heard what it said.
+## The road so far
 
-"And in a world *without* a ruler?" asked Alice.
+![Figure 7. From the notes in the lid to the coins on the string.](figs/07-en.svg)
 
-"There, miss," said the man, and he looked her in the eye, "I couldn't say."
+Without a ruler, the rugs have the last word. With a ruler, the worm knows as much as they do, and it is much easier to invite.
 
-## The Street of Twins
+::: {.verse}
+**What the Notes Are Worth**
 
-"The leather ones cost even less than the bamboo ones," said Oliver.
-
-"Those you test with dust. Throw infinitely many grains into the world. If they always *crowd* somewhere, it's a good world. And they crowd at a place if each garden of that place, even the smallest, has a grain in it that lies somewhere else than at the place itself." The man pushed a small leather suitcase across the cart. It was shut, and nothing stuck out of it. "The Street of Twins," he said. "In every house there are two of them, and no rug has ever been woven that covers one twin and not the other."
-
-"How long is the street?"
-
-"It goes on for ever."
-
-"Then how can it be shut?"
-
-"Throw some dust," said the man, and for the first time he did not look at Oliver.
-
-Oliver took one single grain between his fingers and let it fall on a twin in the third house. Then he looked at the other twin, on whom there was nothing. He took a garden of that twin, a small one, and then a smaller one. And in each of them lay the grain.
-
-"One grain," he said, "and it's a crowd."
-
-He thought of the two bakers from Tuesday. They could not have separate gardens either, but they had at least a house each.
-
-"If I give one rug to each house," he said, "then the street is covered, and I can't spare a single rug, because there's no end to the houses. So it has no business in a suitcase. The dust doesn't notice that. The dust thinks that it's a crowd, and it's only twins!"
-
-The man looked at him with new respect. He took the leather suitcase and put it back under the cart. "That one is for people without twins," he said.
-
-"You see?" said Oliver to Alice. "I do look closely."
-
-Then he took out his purse. He had come to Topolia at the end of June to buy a ruler, and all this time he had carried the money for it from one end of the country to the other. The bamboo suitcase cost exactly as much. Oliver thought about it for as long as it takes to count the money. What did he want a ruler for, in a country where nobody measures anything?
-
-"I'll take the bamboo one," he said.
-
-## The road past all the numbers
-
-The man counted the money, and then he counted it again, and it seemed to trouble him a little. "I'll put in a world for you," he said. "It's the road where I was born. I have kept it in bamboo for years, and it has never so much as creaked. I shouldn't think that the palace has one."
-
-It looked like any road. It had a beginning, and there were houses on it: number 1, number 2, number 3, and so on.
-
-"And at the end?" asked Oliver.
-
-"It has no end. But when you have gone past all of those, you come to the blacksmith."
-
-"Past *all* the numbers?"
-
-"Somebody has to live there," said the man.
-
-The blacksmith had a next-door neighbour on the far side, and that neighbour had one too, and so it went on again. But on the near side he had nobody. Whatever numbered house you named, a million or a billion, there were others between it and the smith. That is why every garden of the blacksmith, even the smallest, reached back past one of the numbered houses and had all the later ones in it.
-
-"And after all of *his* neighbours?"
-
-"The miller. And then his neighbours. And after them there is somebody else. My mother put it like this. Make a list of houses, she said, a first, a second, a third. Make it as long as you like, let it go on for ever. There's still a house on our road that comes after every house on your list."
-
-Oliver wound up the cricket.
-
-Along the numbered houses, 1, 2, 3, the cricket arrived at the blacksmith's. From the smith to the miller and on to whoever came after, always in great leaps, he arrived in front of a door which nobody had told them about. Then Oliver had an idea and sent him *back*. "Always back, and never forward! Then he'll never arrive." But from the smith's the cricket had to choose a numbered house, and he chose number one thousand. After that there were at most 999 hops left in him, and then he sat at number 1 and could not go any farther.
-
-"On my road nobody can walk home for ever," said the man. "Everybody gets there."
-
-He tied some string around the suitcase, and while he tied it he sang what the children on that road sing on the way to school. They are always late.
-
-::: verse
-| I passed by one, I passed by two, I passed by all the rest,
-| and there, behind the numbered doors, I was the blacksmith's guest.
-| He gave me soup, he gave me bread, he pointed down the lane:
-| "That way," he said, "is one, two, three, and all of it again."
+| The first is content with a crowd in a pack,
+| The second wants numbers on every rug's back,
+| The third sends a worm and it waits for a bite,
+| And all three were fooled by a shelf in one night.
+|
+| But if in the world there's no ruler to find,
+| Then none of the three has the suitcase's mind.
+| So keep all the rugs, for you never can tell,
+| And bring me a ruler, and all will be well.
 :::
 
-![Figure 3. The beginning of the road. Behind all the numbered houses lives the blacksmith, and behind all of his neighbours lives the miller. Each garden of the blacksmith has nearly all the numbers in it.](figs/3-road.svg)
-
-"To and fro is no good either," said Oliver. "You just forget the hops that go back. He arrives, whatever he does!" He pushed in the peg himself. The bamboo did not creak.
-
-Here are both of them, the string and the road. Catch the cricket on the first, and try to get away on the second.
-
-::: {.play #cricket}
-![](figs/play-still.svg)
-
-**Where does he arrive?** On the string, always choose a half in which the cricket hops for ever. On the road, go to the next house, or go on in the same way for ever. On paper, draw a line of 16 cm and put 20 dots on it, wherever you like. Keep the half with more dots, and do this three times. How many dots are left at least, and how long is the piece? (At least 3, and 2 cm.)
-:::
-
-## Rugs do not stand in a queue
-
-Bernard turned the bamboo suitcase round in the evening light, and he praised the weaving. Then he undid the string.
-
-"The palace lays rugs," he said. "It says so in the letter. *On arrival the rugs will be laid.* They have their own, and they have people who do nothing else." So he took the road out of the bamboo suitcase, moved it into the brown one, house number 1 first, and shut the locks.
-
-*Click*, *click*.
-
-Oliver was smiling. He was still smiling when he had counted to seven.
-
-*Click*, said the brown suitcase, and the lid stood open by a hand's breadth.
-
-"But he *arrives!*" said Oliver. "Always!" He put the road back into the bamboo, and it stayed shut. He put it into the brown one, and it opened. He did it four times. After the fourth time nobody said anything for a while.
-
-Alice was sitting on the floor in front of the open suitcase. She had fetched the basket with the rugs, and she was not looking at the cricket at all.
-
-"One for each house," she said. "And the rug of a house covers all the houses that come *before* it. Is everybody covered?"
-
-Oliver thought about it. "There's always a next house, and the rug of that one covers you. So yes. Everybody."
-
-"Then keep a few."
-
-He kept five, from very far along the road. One of the five was the longest, and the other four lay underneath it. And the house to which the longest rug belonged stood there without any rug, because a rug like that covers only what comes before. He did not have to try it with a hundred. He knew this. It was the string from Tuesday, the one that had lost its ends.
-
-"But then why doesn't the cricket *notice?*" he said.
-
-Alice picked it up. It hopped in her hand, and she turned it over as if the answer might be written underneath. "What does he do?" she said. "Hop one, hop two, hop three. When he comes home, what has he got?" And then she said, much more quietly, "A list."
-
-"So?"
-
-"He told us himself, Oliver. The man did. *There's still a house that comes after every house on your list.* The cricket can hop for ever, and all of his hops together are only a list, and after it there's a house. So he never gets out of the beginning. He says that he always arrives, and that's true, and it's only about the beginning." She put the cricket down. "Rugs don't stand in a queue. There's one at every house, all at the same time. They know about the whole road."
-
-![Figure 4. A few rugs, and the house of the longest one is bare. In front of it the road is as long as it was at the start.](figs/4-rugs.svg)
-
-Oliver put his hand into his pocket and took out the label, and at last he read it. It was very neat handwriting.
-
-*As good as Bernard's in each world with a ruler.*
-
-"With a ruler," he said.
-
-He ran down the steps two at a time. The place where the cart had stood was swept clean. It would have been easier if the man had cheated him. But he had said it, and he had written it down, and Alice had even asked.
-
-"You knew," said Oliver to Professor Abel when he had come up again.
-
-"I knew the road," said the professor. "I did not know what you had paid. I would have spoken then, and I am sorry."
-
-Oliver sat down and wrote it into his notebook, because that was what one did, and it took him a long time.
-
-> *A cricket can only bring you a list. There are worlds that are longer than every list.*
-
-He had given away his ruler for a suitcase that is only good if you have a ruler. Alice did not say this. He saw that she was not saying it, and he was grateful to her.
-
-## The back of the letter
-
-"It doesn't matter," said Alice. "The brown one is still full of good things. We'll send the ring and the marble and the sheet and the skin of the doughnut. What exactly did they ask for?"
-
-Bernard had to think where the letter was. Since yesterday it had marked a page in the catalogue. On the front it said what they had all read on Tuesday: *One suitcase, packed. On arrival the rugs will be laid.* And because Alice is a person who turns letters over, she turned it over.
-
-There were two lines on the back.
-
-*It is Topolia, of course, that we mean. All of it, please, with everybody in it.*
-
-It was so quiet that they could hear the cricket under the desk.
-
-"How far does Topolia go to the north?" asked Alice.
-
-"On," said Bernard.
-
-"And to the south?"
-
-"On."
-
-She did not ask about the east. Oliver looked at the big map on the wall, and he saw for the first time that nobody had drawn an edge to it. He did not want to, but he could see the rugs. There was a round one on the steps of the library, and a larger one around that, and a larger one, and so on for ever. Of any few, one would be the largest, and outside it somebody would be standing in a field with nothing over his head and nothing under his feet. Even the bamboo suitcase would not take it. The cricket only had to walk north.
-
-"The coach leaves tomorrow evening," said Bernard.
+Bernard put the notes back into the pocket and wrote underneath, for the next forty years: "Only with a ruler." Then he looked at his list. All three notes agree with the rugs about the endless line, and it stays out. But people live on it, and they would like to travel too. What about the resident of an endless line?
 
 ## The mathematical secret
 
-Here are the four suitcases. A **sequence** is a list of points $x_1,x_2,x_3,\ldots$, and a **subsequence** is what is left if you forget some of the terms, but not so many that the list ends.
+> **Three relatives.** A space is **limit point compact** if each infinite subset has a limit point, **countably compact** if each open cover with sets $U_1,U_2,U_3,\dots$ has a finite subcover, and **sequentially compact** if each sequence has a subsequence that converges.
+>
+> **What follows.** A compact space is countably compact. A sequentially compact space is countably compact. A countably compact space is limit point compact. None of these arrows can be turned round in general.
+>
+> **With a ruler.** In a metric space all four are the same.
 
-| Suitcase | Name | The rule |
+A limit point of a set is a point $p$ for which each open set over $p$ contains a point of the set other than $p$. A subsequence is what remains when one leaves bites out. The long shelf is called the long ray, or, if only the books count, the space $[0,\omega_1)$.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| Brown | **Compact** | Out of any rugs that cover the space, a few are enough |
-| Tin | **Countably compact** | The same, but only for rugs $U_1,U_2,U_3,\ldots$ that can be numbered |
-| Bamboo | **Sequentially compact** | Each sequence has a subsequence that converges to a point of the space |
-| Leather | **Limit point compact** | Each infinite set has a limit point in the space |
+| Limit point compact | A crowd that must press somewhere | A first, weak test |
+| Countably compact | Rugs with numbers | Pass from the worm to the crowd |
+| Sequentially compact | The worm on the string with two ends | Find solutions as limits of better and better tries |
+| Shoeboxes | The other shoe is always there | See that the crowd test is too kind |
+| Long shelf | A worm that cannot reach the end | See that numbers $1,2,3,\dots$ may be too few |
+| Metric space | Coins of one size | Use whichever test is easiest |
 
-Whatever goes into the brown suitcase or into the bamboo one goes into the tin one. Whatever goes into the tin one goes into the leather one. In a world with a ruler, in a *metric space*, all four are the same. Without a ruler they come apart:
+## Think about it
 
-| World | Brown | Bamboo | Tin | Leather |
-|---|---|---|---|---|
-| The string with both knobs | Yes | Yes | Yes | Yes |
-| The string without its ends | No | No | No | No |
-| The dealer's road | **No** | Yes | Yes | Yes |
-| The Street of Twins | No | No | No | **Yes** |
-| A wall with one light switch for each point of the string | Yes | **No** | Yes | Yes |
+1. On the string $[0,1]$ the worm bites in turn at $\frac12$, $\frac12$, $\frac13$, $\frac23$, $\frac14$, $\frac34$, and so on. Where can some of the bites arrive?
+2. An endless street has houses with the numbers $1,2,3$ and so on, and each set of houses is open. What do the three notes say?
+3. A world has only five points. Why does it pass the test of the worm, whatever its open sets are?
 
-The last line shows that the brown suitcase does not simply beat the bamboo one. A point of this world is a position of all the switches. At hop $n$, let the switch of the number $t$ show the $n$-th binary digit of $t$. However you choose among the hops, there is a number whose switch goes on and off for ever. So the cricket does not arrive. That the world is compact all the same is the great theorem of Chapter 9.
-
-**Why a ruler makes them equal.** Suppose that the cricket always arrives, and let any rugs cover the world. The proof sends him out twice.
-
-First, there is one size $\varepsilon$ such that the disc of radius $\varepsilon$ around *each* place fits into a single rug. If there were no such size, then for each $n$ there would be a place $x_n$ whose disc of radius $\tfrac1n$ fits into no rug. Send the cricket to $x_1,x_2,x_3,\ldots$, and he arrives at some place $x$. A rug lies over $x$, and it reaches past $x$ by some width. But the late hops are very close to $x$ and their discs are very small, so these discs do fit into that rug.
-
-Second, a few discs of radius $\varepsilon$ cover the world. If they never did, the cricket could always hop to a place outside all the discs around his earlier hops. Then any two of his hops would be at least $\varepsilon$ apart, and he would arrive nowhere.
-
-So take a few discs, and for each disc one rug that contains it. That is a few rugs. Both steps speak about size, and without a ruler there is no size.
-
-**The dealer's road.** Its name is $[0,\omega_1)$, the space of the countable ordinals. The blacksmith's house is called $\omega$ and the miller's $\omega\cdot2$. Two facts decide everything. In each set of houses there is a first one, and this is why nobody can walk back for ever. And after each list of houses there is another house. So choose from the hops a list that never goes back. The first house that none of these hops has passed is the place where the cricket arrives. Alice's rugs are the sets
-
-$$U_\alpha=\{\,\beta : \beta<\alpha\,\},$$
-
-and of finitely many, the one with the largest $\alpha$ is the only one that counts. It misses $\alpha$.
-
-## Puzzles
-
-1. On a string from −2 to 2, the cricket's hop number $n$ goes to $1+\tfrac1n$ if $n$ is even, and to $-1-\tfrac1n$ if $n$ is odd. At which places can he arrive? Is he ever at one of them?
-2. Throw infinitely many grains of dust on the line that never ends, so that they crowd nowhere.
-3. The cricket is at the third house after the blacksmith, and he may only hop towards the beginning. Can he hop for ever? Can you say before he starts how many hops he will make at the most?
-
-::: answers
-**1.** At 1 and at −1, and he is never at either of them. Forget the odd hops, or forget the even ones. **2.** One grain on each whole number, for example. A garden shorter than one step to each side has no other grain in it. **3.** He cannot hop for ever. After at most three hops he is at the blacksmith's or before it, and with one more hop he must be at a numbered house, say the house $k$. From there he has at most $k-1$ hops. But you cannot give the number in advance, because he may choose $k$ as large as he likes.
+::: {.answers}
+**Answers.** 1. At $0$ and at $1$. Every second bite goes to $0$, and the others go to $1$. All bites together arrive nowhere, and the note does not ask this. 2. All three say no. The set that contains only house $p$ is a rug over $p$ without any other guest, so nobody presses anywhere. One rug for each house shows the second. The bites at $1,2,3$ and so on show the third. 3. The worm bites infinitely often, but there are only five places. So it bites at one of them again and again, and these bites arrive there.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody can drive along the dealer's road, and no picture shows more than its first piece. All the houses in our picture and in the game can still be put into one list, although it takes some skill. The road as a whole is longer than that. Mathematicians prove that it exists, but nobody can give a name to each of its houses.
+**Two swimmers.** The notion of a compact space in the sense of the rugs is due to Pavel Aleksandrov and Pavel Urysohn. They began to study topology together near Moscow in the summer of 1922. Aleksandrov had for a time given up mathematics and had been a theatre producer. In 1924 the two visited Hausdorff in Bonn. Every day they swam across the Rhine, which was far from safe and displeased Hausdorff. In August they took a holiday in a fishing village in Brittany. On the morning of 17 August Urysohn began to write a new paper, and later that day he drowned in the Atlantic. Aleksandrov spent part of the next two years on preparing his friend's work for publication.
 
-The dealer also says that the cricket "arrives", and he means that some of the hops converge. Dust is more modest. It only has to crowd. In a world with a ruler, a crowd at a place always contains hops that walk up to it. In general this is not so, and then even lists are not enough to say what "near" means. Mathematicians use other things in their place, which are called nets and filters, and they come in Chapter 8.
-
-## On the landing
-
-It got dark on the stairs. Oliver sat down on the bamboo suitcase, and it held him without a creak.
-
-"At least it's good for sitting on," he said.
-
-Alice sat down beside him. There was room for two. Through the window on the landing they could see the roof of the library, and above the roof a tower, and at the top of the tower a small light.
-
-"Does somebody live up there?" she asked.
-
-"No," said Bernard from below. "One goes up there to see how far it goes on."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Two swimmers**
-
-Paul Alexandroff and Paul Urysohn began to study topological spaces together in the summer of 1922, near Moscow. In the summer of 1924 they visited Felix Hausdorff in Bonn. He was fascinated by their mathematics and much less by the rest of their day, because every day they swam across the Rhine, which was far from safe. In August they went on to a fishing village in Brittany. On the morning of the 17th Urysohn began to write a new paper. Later that day he drowned in the sea. He was 26. Alexandroff spent parts of the next two years on preparing his friend's work for print.
-
-*Source: MacTutor, "Pavel Sergeevich Aleksandrov" and "Pavel Samuilovich Urysohn".*
-:::
-
-::: card
-**It really exists · How to catch a lion**
-
-In 1938 the *American Mathematical Monthly* printed sixteen methods for catching a lion in the Sahara. In the fourth, you halve the desert, keep the half with the lion, and halve again, until the fence around him is as short as you like. The author was given as H. Pétard of Princeton. Behind him were Ralph Boas and Frank Smithies, who had first invented a certain E. S. Pondiczery, and he then asked for a pen name. In 1944 Boas used the name Pondiczery for a serious paper, and a theorem about very large products is still partly named after a man who never lived.
-
-*Source: H. Pétard, American Mathematical Monthly 45 (1938), p. 446; MacTutor, "Ralph Philip Boas".*
-:::
-
-::: links
-**Next tale:** 5.5, *A Small Tidy World round Every House*. In the morning they climb the tower.
-
-**Look back:** 5.1, *A Thousand Rugs to Cover the World*, for the rugs that lie underneath the last one. 5.2, *Two People Cannot Be in the Same Place*, for the two bakers. N3 (*The Valley of Exact Promises*) is a land with a ruler, and there the bamboo suitcase is as good as the brown one.
-
-**A postcard from the Valley of Exact Promises:** *"We sell only bamboo here. In all these years nobody has brought one back. Is it true that you have customers without a ruler? Edmund & Sons, Valley Branch."*
-
-**In the Math3 Handbook:** G1, section 5.4, theorem `thm:tcpt-variants` and proposition `prop:tcpt-omega-one`; N3, theorem `thm:cpt-sequential-equivalence`.
-:::
+*Source: J J O'Connor and E F Robertson, "Pavel Sergeevich Aleksandrov", MacTutor History of Mathematics Archive.*

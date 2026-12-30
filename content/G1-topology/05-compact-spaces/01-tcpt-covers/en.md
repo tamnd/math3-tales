@@ -1,240 +1,185 @@
 ---
-title: A Thousand Rugs to Cover the World
+title: A Thousand Rugs and One Bare Millimetre
+form: 2
 ---
 
-::: riddle
-| I have more points than you can count,
-| and yet, whatever you do,
-| of all the rugs you spread on me
-| I only need a few.
+Bernard's library owns eleven thousand books and one suitcase, and it is the suitcase that has a waiting list. It is brown, it has two brass locks, and it has room for two shirts and a pair of shoes. Yet people come to the desk with whole worlds and ask him to pack them. Some of these worlds go in. Others stay out, and it is no use sitting on the lid. In his forty years as a librarian Bernard has kept a list.
 
-*Chapter 5. The Last Coach North*
+| Brought to the desk | How many points it has | Did it go in? |
+|---|---|---|
+| A village of three houses | 3 | yes |
+| A string with both its ends | infinitely many | yes |
+| A brass ring | infinitely many | yes |
+| A string without its two end points | infinitely many, but two fewer | no |
+| A line that never ends | infinitely many | no |
+
+Alice had come with Oliver to bring back a book. She read the list and forgot the book. The string with its ends has infinitely many points, and it went in. The string without them had lost only two points, and it stayed out. So the suitcase does not count points, and it does not seem to care much about size.
+
+What does it look at?
+
+## The rule above the desk
+
+It looks at the wrapping. A world is delicate, and it must lie under rugs before it is packed. In this library a rug is an **open set**, that is, a part of the world in which each resident has some room on all sides. If a point lies under a rug, then a small piece of the world all round it lies under the same rug. So the edge of a rug does not belong to the rug. In the pictures such an edge is dashed. Only the world itself counts. A rug over the end point of a string must cover a small piece of string beside it. On the other side it hangs over into the empty air, and that is allowed.
+
+The rugs may overlap, and there may be infinitely many of them. If each point of the world lies under at least one rug, the rugs together are called an **open cover**.
+
+The customer brings the rugs. Bernard has no say in the choice, and he may do only one thing: he may send rugs home. He may not cut a rug, move it, or fetch one of his own. When he has finished, two things must be true. The rugs that are left can be counted to the end. And still no point is bare. What is left is then called a **finite subcover**.
+
+![Figure 1. Seven rugs come to the desk with a string. Four go home, and the string is still covered. A dashed edge does not belong to the rug.](figs/01-en.svg)
+
+Over the desk hangs the rule, in Bernard's best handwriting. **A world goes into the suitcase if, whatever open cover anybody brings, finitely many of its rugs already cover the world.** A world of this kind is called **compact**.
+
+Everything in this sentence depends on the word "whatever". Take the line that never ends. You can cover it with a single rug, as long as the line itself, and one is certainly a finite number. This does not help the line at all, because the next customer brings the rug from $-1$ to $1$, the rug from $-2$ to $2$, the rug from $-3$ to $3$, and so on. Each place of the line lies under some of them. But keep any few, and the longest of these, perhaps the one from $-1000$ to $1000$, leaves the place $1000$ bare, and all places behind it. The line stays out.
+
+![Figure 2. Two customers with the same endless line. The first cover is one rug. From the second, no finite number of rugs is enough.](figs/02-en.svg)
+
+So one good cover proves nothing, and one bad cover is enough. If you want a world to stay out, you have to find one mean customer. If you want it to go in, you must be ready for all of them.
+
+## A thousand rugs
+
+Oliver does not like to believe a list that somebody else has made. He took a string of one metre and measured it with the ruler in his pocket. The ruler came from home, for nobody in Topolia owns one. Then he took off the two end points, the point $0$ and the point $1$, and nothing else. What remains is written $(0,1)$, with round brackets, because the ends are missing. It still looked like a metre of string.
+
+He had chosen his rugs himself. Rug number 1 went from $\frac12$ to $1$, rug number 2 from $\frac13$ to $1$, rug number 3 from $\frac14$ to $1$. In general, rug number $n$ went from $\frac1{n+1}$ to $1$.
+
+Do they cover the string? Alice pointed at places with her pencil. The place $0.3$ lies under rug 3, because $\frac14$ is smaller than $0.3$. The place $0.01$ lies under rug 100, because $\frac1{101}$ is smaller than $0.01$. However near the lost end she pointed, some rug reached farther. So all the rugs together were an open cover, and now a few of them had to do the work.
+
+Each of these rugs covers everything that the earlier ones cover. So if you keep a few, only the last of them matters.
+
+| The last rug that is kept | It begins at | The bare piece at the lost end |
+|---:|---|---|
+| 1 | $\frac12$ | 50 cm |
+| 9 | $\frac1{10}$ | 10 cm |
+| 99 | $\frac1{100}$ | 1 cm |
+| 1000 | $\frac1{1001}$ | about 1 mm |
+
+Oliver tried it all the same. He carried rugs until the evening, and by then he was laying them from the top of a ladder. After rug number 1000 he climbed down, crept under the pile and looked at the lost end through Bernard's magnifying glass. One millimetre was bare. Drawn a thousand times larger, this millimetre is a metre of string again, so it has as many points as the whole, and all of them were cold. "One more," said Oliver, and he went on saying it until the library closed.
+
+![Figure 3. The first five of Oliver's rugs. Each comes nearer to the lost end, and none of them reaches it.](figs/03-en.svg)
+
+::: {.verse}
+**One More**
+
+| He laid a rug, he laid a score,
+| He laid nine hundred ninety-nine.
+| Less string lay bare than just before,
+| And all the rest was warm and fine.
+|
+| "One more," he said, "and then we close!"
+| But every rug, when it was spread,
+| Stopped short of someone's frozen toes,
+| And there were always toes ahead.
 :::
 
-::: sofar
-**The story so far.** Oliver came to Topolia to buy a ruler and found a country that has none. He and Alice have crossed a kingdom that the king could not cut in two. Now a letter from the palace in the north has brought them to the royal library.
+## The two ends come back
+
+Now tie the points $0$ and $1$ on again. The string with both ends is written $[0,1]$, with square brackets. Two points seem very little beside infinitely many. But $0$ is a resident now and wants to lie under a rug too, so somebody has to bring one. And a rug that covers $0$ cannot cover $0$ alone. It also covers a small piece of string beside it.
+
+Perhaps this rug reaches 2 cm along the string, to $\frac1{50}$. Then you need Oliver's rugs only as far as number 50, which begins at $\frac1{51}$. The rug over $0$, rug 50 and a rug over $1$ are enough, three rugs in all. If the mean customer brings a rug that reaches only a millionth part of the string, you keep rug number one million, and again you have three. The rug over $0$ takes away infinitely many worries at one stroke, and only the point $0$ could ask for it.
+
+![Figure 4. The point 0 is back. The rug over it reaches to 1/50, rug 50 begins at 1/51, and three rugs cover the string.](figs/04-en.svg)
+
+This is one cover, though, and the rule says "whatever". We need a reason that works for rugs that nobody has seen yet.
+
+## Alice walks along the string
+
+Let any open cover of the string $[0,1]$ lie there. Alice starts at $0$ with a green pencil. She colours a place green if the piece of string from $0$ to this place can be covered with finitely many of the rugs. The point $0$ is green, because one rug covers it, and this rug makes a first small piece green too. How far does the green go?
+
+Suppose that it stops at some place $c$. This $c$ lies under a rug as well, and the rug reaches a little back to the left and a little on to the right. Back on the left the string is still green. Perhaps 17 rugs were enough to come there. Take the rug over $c$ as the eighteenth. Then $c$ is green, and so is a small piece on its right, if there is any string on its right. So the green did not stop at $c$ after all. The only place where it can stop is the end point $1$, and there the same step makes $1$ green. The whole string is covered by finitely many rugs.
+
+![Figure 5. The green cannot stop at c. The rug over c joins the green piece and carries it past c.](figs/05-en.svg)
+
+Nobody asked what the rugs looked like. This is the theorem of Heine and Borel: **a piece of the line with both its ends is compact.** Alice used two facts. The string has no gaps, so there is an exact place $c$ where the green would stop. And this place lies under a rug that reaches to its left. On $(0,1)$ her walk has no first point to stand on, and on the endless line it has no last one.
+
+## Streets for people who have no ruler
+
+A string on a table makes us think of lengths. The rule never mentions a length. It needs only the list of open sets, the **topology**. On the string the ruler makes this list. In a street of houses with the numbers $1,2,3$ and so on there is no ruler, and the shop may choose the list freely, as long as it keeps three rules. The empty rug and the rug over the whole street are in stock. Rugs of the list, however many, may be sewn together into one rug of the list. And what two rugs of the list both cover is a rug of the list as well.
+
+| The street | The rugs in stock | Compact? | Why |
+|---|---|---|---|
+| Three houses | any list at all | yes | A rug covers each house or misses it. That makes at most $2\cdot2\cdot2=8$ different rugs, so no cover is infinite |
+| Houses without end | each set of houses | no | Somebody brings one rug for each house, and nobody can do without his own |
+| The same houses without end | the empty rug, and each rug that misses only finitely many houses | yes | A first rug that is not empty misses perhaps five houses, and five more rugs are enough |
+
+![Figure 6. The same endless street with two stocks of rugs. Above, each house has a rug of its own. Below, one large rug misses only the houses 2, 5 and 6. Of the three other rugs, only the part over these houses is drawn.](figs/06-en.svg)
+
+The second street and the third have the same houses. Only the list of open sets is different, and it decides whether the street can be packed.
+
+## What the rugs leave bare
+
+One can also tell the story from below, where the cold points are. What a rug leaves bare is called a **closed set**. A set is closed, then, if everything outside it makes an open set. A point that lies in several bare sets lies under none of their rugs.
+
+Oliver's bare pieces go from the lost end to $\frac12$, to $\frac13$, to $\frac14$, each inside the one before. Any few of them have common points, namely those of the shortest one. All of them together have none on $(0,1)$, since each point is covered at some time. Give the point $0$ back, and it lies in every one of them.
+
+This is no accident. Take closed sets in a compact world, and suppose that all of them together have no common point. Then each point lies outside at least one of them, so it lies under that one's rug, and the rugs cover the world. A few rugs are enough, because the world is compact. So those few closed sets have no common point either. Read this backwards: **if any finitely many of some closed sets in a compact world have a common point, then all of them have a common point.** This is what the rule is good for. If a search goes through closed pieces, each inside the one before and none of them empty, there is something to be found.
+
+![Figure 7. The bare pieces, each inside the one before. With the point 0 they have one common point, and without it they have none.](figs/07-en.svg)
+
+## The road so far
+
+![Figure 8. From the rugs to the points that nobody loses.](figs/08-en.svg)
+
+The suitcase holds infinitely many points, but it never has to deal with infinitely many rugs. Whatever rugs somebody lays over a world that goes in, a few of them do the work of all.
+
+::: {.verse}
+**The Rule above the Desk**
+
+| You bring the rugs, I send them back,
+|     And that is all I do.
+| I never cut, I never sew,
+|     I only keep a few.
+|
+| And if, whatever rugs you bring,
+|     A few can do it all,
+| Your world goes in with all its points,
+|     However great or small.
+|
+| But if one pile of rugs is found
+|     Where no few rugs suffice,
+| Then take your world back home again.
+|     I shall not try it twice.
 :::
 
-The librarian of Topolia was called Bernard. He had worked in the royal library for forty years, and he could find any book without looking in the catalogue. The only thing he could never find was his spectacles, because he was always wearing them.
-
-But what surprised Oliver most was not Bernard's memory. It was the suitcase beside his desk. It was made of brown leather, it had two brass locks, and it hardly looked big enough for the clothes of a weekend.
-
-"In this suitcase," said Bernard, "one can carry a number of infinite worlds. The palace has asked for it, packed, and the last coach north leaves on Thursday evening. Whatever does not close properly gets lost on the way."
-
-It was Tuesday. Oliver glanced under the desk, in case the suitcase had a false bottom. On the top shelf behind them another suitcase went *click* and opened by a hand's breadth.
-
-"It does that," said Bernard, without looking up. "We shall come to it."
-
-Bernard opened it and took out a brass ring, a glass marble, a square sheet of paper and a piece of string.
-
-"Before a world goes into a suitcase, it must be properly wrapped in rugs. There is only one rule for that."
-
-![Figure 1. Bernard's suitcase, and the four worlds that have a place in it.](figs/1-suitcase.svg)
-
-## The rule of the suitcase
-
-A rug in Topolia is an *open set*. It has no hem, so it does not cover a point that lies exactly at its edge. To cover a point, a rug must reach past it on both sides, if only by a little.
-
-Packing takes two people.
-
-The first **lays the rugs**. They may use as many as they like, even infinitely many, of any size, as long as every point of the world is under at least one rug.
-
-The second **tidies up**. They may keep only a *finite* number of the rugs, and the world must still be covered.
-
-"If the one who tidies up can always do it, *however* cunningly the other has laid the rugs," said Bernard, "then the world may go into the suitcase."
-
-He put two pieces of string on the desk. Each was exactly one yard long, and they looked the same. The first had a brass knob at each end, marked 0 and 1. From the second, he had taken the two ends away.
-
-"How much did you cut off?" asked Oliver.
-
-"Two points."
-
-"Two points at each end?"
-
-"One point at each end."
-
-Oliver laughed. "Then there is nothing missing at all! If one of them goes in, so does the other."
-
-Professor Abel, in the corner, quietly took out his chalk and wrote that sentence on the blackboard.
-
-## The string that lost its ends
-
-The professor offered to lay the rugs. His first rug reached from $\tfrac12$ to 1. The second reached from $\tfrac13$ to 1, and the third from $\tfrac14$ to 1. So it went on for ever, and each rug crept a little nearer to 0.
-
-"We should check that there are no holes," said Alice. "What about the point 0.001?"
-
-"The thousandth rug starts at $\tfrac1{1001}$," Oliver worked out. "That covers it. Every point has some rug that covers it."
-
-So the rugs were fairly laid. Now it was Oliver's turn to tidy up.
-
-He kept the first five. At the end near 0, a piece of length $\tfrac16$ was bare.
-
-He kept a hundred. A piece of length $\tfrac1{101}$ was bare.
-
-He took a deep breath and asked for a million.
-
-"Bare: $\tfrac1{1{,}000{,}001}$," said Alice. "And Oliver, each rug covers all the rugs before it. You are carrying a million of them, and the only one you are using is the last."
-
-Oliver put down his imaginary pile. It did not matter if he took few or many, he saw. If the number was finite, then there was a last rug, and every rug stopped before it got to 0.
-
-![Figure 2. The rugs creep towards 0. Each one stops before it gets there.](figs/2-rugs.svg)
-
-## Two points are given back
-
-"And now the string that still has its ends," said Bernard.
-
-The professor laid the same rugs again. But this time the points 0 and 1 belonged to the string, so he had to cover them too. He chose the two smallest rugs that he could find. Each reached only $\tfrac1{100}$ past its knob.
-
-"That is mean," said Oliver.
-
-"The rule does not forbid it."
-
-Oliver did some sums on a sheet of paper. The rug at 0 covered every point below $\tfrac1{100}$. The hundredth rug started at $\tfrac1{101}$. The two of them overlapped!
-
-"I need a hundred rugs, and the two at the ends. A hundred and two!"
-
-"Three," said Alice.
-
-"Why three?"
-
-"One at 0, the hundredth, and one at 1. The other ninety-nine are lying underneath the hundredth."
-
-Out of infinitely many rugs, three were enough.
-
-"And if I take the ninety-ninth instead of the hundredth?" asked Oliver. "It is a smaller rug to carry."
-
-Alice checked. The ninety-ninth rug began just after $\tfrac1{100}$. The rug at 0 ended just before $\tfrac1{100}$.
-
-"One point is bare," she said.
-
-"But that is only one point!"
-
-"Ten minutes ago," said Professor Abel, "you said the same thing."
-
-Now you can tidy up, and then change sides and lay the rugs.
-
-::: {.play #rugs}
-![](figs/play-still.svg)
-
-**Bernard's packing table.** Choose a string, and then choose how many rugs to keep. On paper, try this question: if the rug at 0 reaches only one thousandth past the knob, which rug do you need?
-:::
-
-## Alice's finger
-
-"But that was only *one* way of laying the rugs," said Oliver. "Bernard said that it has to work for *all* of them."
-
-This time Alice thought for quite a while. Then she put her finger on the knob marked 0.
-
-"My finger is going to run along the string. The rule is that the piece behind it must always be covered by finitely many rugs. At 0 that is easy, because one is enough. Then I go on, as far as I possibly can."
-
-"And then you get stuck somewhere," said Oliver.
-
-"Suppose I do. The place where I am stuck is a point of the string, so some rug covers it. And every rug reaches past on both sides. I pick up that one rug, and I can go on."
-
-"So you never get stuck."
-
-"Not until I run out of string."
-
-Bernard took off his spectacles and polished them. It was his way of clapping. Then he rolled up the first string and laid it in the suitcase next to the brass ring, and while he packed he hummed, as he had done for forty years.
-
-::: verse
-| Lay your rugs in any way, as many as you choose.
-| If always some few rugs can stay, and not one point you lose,
-| then shut the locks and catch the coach, your world is fit to bring.
-| But snip one end, and pack again: you'll never shut that string.
-:::
-
-"How many is a few?" asked Oliver.
-
-"Any number that you can finish counting," said Bernard, and he shut the locks, *click*, *click*.
-
-He tried three times to pack the string that had lost its ends. Each time a little piece stuck out at the end near 0.
-
-![Figure 3. Alice's finger. Wherever it stops, some rug reaches past it on both sides, so it can go on.](figs/3-finger.svg)
-
-Professor Abel wrote in Oliver's notebook:
-
-> *A world is tidy not because it is small, but because there is no way to slip out of it.*
+While Bernard wrote "string, with ends" into his list, loud whispering came from the reading room. Two readers wanted to be left in peace by each other, and each of them asked for an open set of his own. Can one always keep two points apart?
 
 ## The mathematical secret
 
-A family of open sets that covers a space $X$ is called an **open cover** of $X$. The space $X$ is **compact** if from *every* open cover we can choose finitely many sets that still cover $X$.
+> **Compact.** An open cover of a space $X$ is a collection of open sets whose union is $X$. The space $X$ is compact if each open cover of $X$ has a finite subcover, that is, if finitely many sets of the cover already have the union $X$.
+>
+> **Heine and Borel.** Each interval $[a,b]$ in $\mathbb R$ is compact. The spaces $(0,1)$ and $\mathbb R$ are not.
+>
+> **Finite and discrete.** A space with finitely many open sets is compact, so each finite space is compact. If each set is open, the space is compact exactly when it is finite.
+>
+> **Closed sets.** $X$ is compact exactly when this holds: if any finitely many sets of a family of closed sets have a common point, then the whole family has a common point.
 
-The interval $[0,1]$ is compact. The interval $(0,1)$ is not, and the professor's rugs prove it:
+The union is what the sets cover together. A subcover is made only by leaving sets out. To test a part of a larger space, you may use open sets of the larger space, because only what they cover of the part matters.
 
-$$U_n=\left(\tfrac1{n+1},\,1\right),\qquad n=1,2,3,\ldots$$
+## Alice's notebook
 
-Together they cover all of $(0,1)$, but the first $n$ of them always miss the piece $\left(0,\tfrac1{n+1}\right]$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Open cover | Rugs that somebody else brings | Say something about a world in many small pieces |
+| Finite subcover | The few rugs that Bernard keeps | Come to an end |
+| Compact | It works for whatever cover | Treat an infinite world as if it were finite |
+| $(0,1)$ is not compact | A thousand rugs and one bare millimetre | See that short is not enough |
+| $[0,1]$ is compact | The green pencil goes past each stop | Have a first example that one can trust |
+| Closed sets | Narrower and narrower, but never empty | Know that a point is there before one finds it |
 
-The definition says nothing about length, area or the number of points. The two strings are equally long and both have infinitely many points, and yet only one of them goes into the suitcase.
+## Think about it
 
-| Goes into the suitcase | Does not |
-|---|---|
-| The brass ring (a circle) | The ring with one point missing |
-| The marble with its surface | The marble with its surface peeled off |
-| The sheet of paper with all four edges | A sheet of paper that never ends |
-| Every world with finitely many points | The whole number line |
+1. A village has infinitely many houses, but its shop sells only four different rugs. Is the village compact?
+2. The string without its ends is covered by the rugs from $\frac1{n+1}$ to $1$. Somebody keeps the rugs number 4, 17 and 60. Which piece is bare?
+3. A string from $0$ to $1$ has both ends, but the point $\frac12$ is missing. Find rugs that show that it is not compact.
 
-## The hottest place in the world
-
-Compactness is good for more than packing. Suppose that the temperature on the ground changes continuously, with no jumps. The surface of the Earth is a sphere, and a sphere is compact. So mathematics promises that at this moment there *is* a hottest place, although nobody knows where it is.
-
-On the string that has lost its ends, nobody can promise this. Imagine that the temperature at the point $x$ is $\tfrac1x$ degrees. The nearer to 0, the hotter it gets, and for each place there is a hotter one.
-
-## A game for two
-
-Draw a line 10 cm long, with both ends. The first player thinks of a rule for the rugs, such as "each point has a rug 2 cm wide, with its middle exactly at that point". The second player must cover the line with as few rugs as possible. Then change places. After that, rub out one end of the line and play again. Can the player who lays the rugs win now?
-
-## Puzzles
-
-1. A string has lost only the end marked 1, and still has the end marked 0. Does it go into the suitcase?
-2. A world has only seven points. What is the largest number of rugs that the tidier needs to keep?
-3. With the rule "2 cm wide, with its middle at the point", how many rugs are needed at least to cover a line of 10 cm with both ends?
-
-::: answers
-**1.** No. The rugs can creep towards 1 in the same way. One missing point is enough. **2.** Seven, one for each point. **3.** Six. Five rugs have a total width of only 10 cm, and a rug has no hem, so five of them always leave at least one point bare.
+::: {.answers}
+**Answers.** 1. Yes. Each cover uses at most four different rugs, so it is finite already. 2. Only rug 60 counts. The points up to $\frac1{61}$ are bare, and $\frac1{61}$ is one of them, because the edge of the rug does not belong to it. 3. Rug number $n$ takes all points that are more than $\frac1{n+1}$ away from $\frac12$. Each point of the string is at some distance from $\frac12$, so it lies under one of the rugs. But finitely many rugs leave a piece on each side of the hole bare. Alice's walk fails here too: the green would stop at a place that does not exist.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No world goes into a real suitcase. "It goes into the suitcase" is only Bernard's name for the definition above. And Alice's finger uses something that she did not say aloud: if you go "as far as you possibly can", there has to be a point where that is. On the number line there always is one. In the Kingdom of Fractions, beyond the hills to the east, there may be a hole there instead.
+**The man who had forgotten why.** Maurice Fréchet brought the word "compact" into mathematics in 1906. It did not yet mean Bernard's rule. It said that infinitely many points of a set must come close to at least one limit point. Not everybody liked the word. Schoenflies would have preferred "without gaps" or "closable". At the end of his life Fréchet tried to explain where the word came from. He supposed that he had not wanted to call a thing compact if it was a solid core with a single thread going off to infinity. But he added that he had completely forgotten the reasons for his choice.
 
-## On the landing
+*Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor History of Mathematics Archive.*
 
-The children were already at the door when Oliver turned round with one last question.
+**The theorem with too many fathers.** In his thesis of 1894 Émile Borel proved that infinitely many small intervals that cover a piece of a line can be replaced by finitely many of them. In 1895 Cousin carried this over to covers of every kind, and hardly anybody noticed. Eduard Heine had used a similar idea in 1872 for another theorem, and Schoenflies saw the likeness and joined the two names. But Dirichlet had proved Heine's theorem in his lectures already in 1852, and he had used covers more openly. These lectures were not printed until 1904.
 
-"Bernard, if you have two suitcases, can you put them together into one?"
-
-Bernard looked at the suitcase, and then at the boy, and slowly put his spectacles back on.
-
-"Sit down," he said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · He forgot why**
-
-The word *compact* for spaces like these comes from Maurice Fréchet, who used it in his thesis of 1906. Late in his life somebody wanted to know why he had chosen it. He supposed that he had not wanted a solid core with a thread running off to infinity to be called compact. But he added that this was only a guess, because he had completely forgotten the reasons for his choice.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter C, MacTutor, after J.-P. Pier.*
-:::
-
-::: card
-**How it happened · Two meanings and one word**
-
-Fréchet's "compact" was not yet Bernard's rule. It said that infinitely many points must crowd together somewhere. The rule with the rugs was written down for spaces in general by Paul Alexandroff and Paul Urysohn in 1924, and they called it *bicompact*. For worlds that have a ruler, the two say the same. For others they do not, and tale 5.4 is about somebody who mixes them up. Later the shorter word won, with the meaning of the longer one.
-
-*Source: Math3 Handbook, G1, notes to Chapter 5, with the papers cited there.*
-:::
-
-::: links
-**Next tale:** 5.2, *Two People Cannot Be in the Same Place*. Oliver's question is answered in 5.3, *Joining the Wonderful Suitcases*, and for infinitely many suitcases in Chapter 9, in the palace of Tychonoff.
-
-**Look back:** N3 (Real Analysis), where Alice's finger is called the Heine-Borel theorem.
-
-**A postcard from Sorgenfrey Street:** *"We have a piece from 0 to 1 here as well, with both its ends. But our rugs are sewn in another way, with a hem on the left and none on the right. Bernard's suitcase will not close on it."*
-
-**In the Math3 Handbook:** G1, section 5.1, definition `def:tcpt-compact`; N3, theorem `thm:cpt-heine-borel`.
-:::
+*Source: Manya Raman-Sundström, "A pedagogical history of compactness", arXiv 1006.4131, 2014.*
