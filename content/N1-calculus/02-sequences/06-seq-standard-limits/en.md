@@ -1,228 +1,203 @@
 ---
 title: The Pilot's Little Book
+form: 2
+quote: "They have never finished the cake. My whole family lives on the rest."
+by: "A mouse in the kitchen of the inn"
 ---
 
-::: sofar
-**The story so far.** The mail boat is through the gap in the beam, without a light, and Oliver did it. Now three boats lie in a pool with two gates at the end. The gate at mark 1 is the lock, and the gate at mark 0 is the weir. There are lamps in front of them. The pilot's little book said where they lead. But a wave has come in, and the last column has run off the page.
+Palsev's book had been in the river four times, and it was drying over the stove between two socks.
+
+It was the size of a matchbox. On each page stood one sequence, and next to it the place where it goes. These were her neighbours for the fog: when she met a formula that she did not know, she looked for two old friends in the book, one on each side. "Four pages are enough for most weather," she said. "A fifth would not fit into the pocket."
+
+On the table stood a cake. A card was stuck in it with a fork, and it was the rule of the house: *One guest each day. The guest eats half of what is there.* The guest was Oliver, and he read the card twice.
+
+![Figure 1. The cake on the first days. Each day half of the rest is eaten.](figs/01-en.svg)
+
+## Page one: the slow ones
+
+The first page was easy to read, except for a spot of fish oil. At the top stood $\frac1n$, which goes to 0. Below it stood $\frac1{n^2}$, $\frac1{n^3}$ and so on. They are between 0 and $\frac1n$, so the squeeze takes them to 0 too. Alice recognized the geese.
+
+At the bottom stood $\frac1{\sqrt n}$, and next to it: *lazy.* The root $\sqrt n$ is the positive number whose square is $n$. If one wants it to be less than 0.01, one has to wait until $n$ is above 10,000. But it comes. Each sequence of this page is 1 divided by a number that grows above every bound.
+
+## Page two: the cake
+
+After $n$ days there is $\left(\frac12\right)^n$ of the cake left. It had weighed one kilogram. After ten days it is about a gram, and after twenty days about a milligram, which one eats with tweezers. That this goes to 0 surprised nobody at the table.
+
+But next to it lay a cheese, and from it each guest cuts only a tenth. So 0.9 of it is left each day. Does it disappear as well? One could think that a guest who is so polite never gets anywhere.
+
+| Days $n$ | 1 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|
+| Cake $0.5^n$, rounded | 0.5 | 0.031 | 0.001 | 0.000001 | almost nothing |
+| Cheese $0.9^n$, rounded | 0.9 | 0.59 | 0.349 | 0.122 | 0.005 |
+
+![Figure 2. What is left of the cake and of the cheese. The cheese only needs more time.](figs/02-en.svg)
+
+The table looks good for the mice. A reason would be better, and it must work for 0.999 too. Palsev turned the page over. It is easier to see that something grows than that something shrinks, so she looked at $\frac1{0.9}=\frac{10}9$. This is a bit more than 1, namely $1+\frac19$. How big does $\left(1+\frac19\right)^n$ get?
+
+Think of money in a bank. It starts with 1, and each day it gets a ninth **of what is there**. There is always at least the first 1, so each day at least $\frac19$ is added. After $n$ days there is at least $1+\frac n9$. For any growth $h$ in place of $\frac19$ this reads
+
+$$(1+h)^n\ge1+nh.$$
+
+It is called **Bernoulli's inequality**. On the right is the amount with **simple interest**: each day the same step $h$ is added. On the left is the amount with **compound interest**: the interest of the earlier days earns interest too. The right side is much too small, but it is a neighbour that can never be too large.
+
+![Figure 3. The growth with h = 0.25. The real amount is never below the staircase with equal steps. (With h = 1/9 the difference would be hard to see on so few days.)](figs/03-en.svg)
+
+And the staircase with equal steps passes every number, like the raft without a rope. So for the cheese
+
+$$0.9^n\le\frac1{1+\frac n9}=\frac9{9+n}.$$
+
+The right side goes to 0, and the cheese is squeezed. For day 90 it promises that at most $\frac1{11}$ is left. In truth it is less than a ten-thousandth. The bound is rough, but it holds for all days.
+
+The same trick works for each $r$ between 0 and 1, because $\frac1r$ is then $1+h$ with some positive $h$. If $r$ is negative, as $-0.9$, the sign jumps, but the size goes to 0 all the same. And outside?
+
+| $r$ | What $r^n$ does |
+|---|---|
+| between $-1$ and 1 | goes to 0 |
+| 1 | stays 1 |
+| $-1$ | jumps: $-1,1,-1,1$ |
+| above 1 or below $-1$ | is not bounded, by Bernoulli |
+
+::: {.verse}
+**Half a Cake**
+
+| "Take half," the landlady had said.
+| I ate, and dreamed of cake in bed.
+| Next day again I took my half,
+| And thought I heard the baker laugh.
+|
+| On day eleven, with a lens,
+| I shared the crumb with all her hens.
+| They left one half, as good hens do,
+| And there is half of that for you.
 :::
 
-Ink does not come out of a cat. Alice had tried it with soap, and now Euclid was only blue a little more evenly. He was walking up and down on the table and left a paw print at each step, and each of them was clearer than anything in the last column.
+## Page three: roots that calm down
 
-"What did it say there?" asked Alice.
+The third page had $\sqrt[n]{1000}$. This is the number that gives 1,000 when one multiplies it by itself $n$ times. For $n=3$ it is 10. For $n=10$ it is about 1.995, for $n=100$ about 1.072, and for $n=1000$ about 1.007. It goes to 1.
 
-"Where the row goes," said Palsev.
+Bernoulli knows why. Write the root as $1+h$. Then $1000=(1+h)^n\ge1+nh$, so $h$ is at most $\frac{999}n$. A thousand has to be reached in $n$ steps, and with many steps each one may be tiny. The same works for each fixed number above 1. For a number below 1, such as $\frac1{1000}$, the root is 1 divided by $\sqrt[n]{1000}$, and it goes to $\frac11=1$ too.
 
-"Yes. But what?"
+![Figure 4. The roots of 1,000. The more steps there are, the nearer each step is to 1. The picture begins at n = 3, because 1,000 and 31.6 are too high for it.](figs/04-en.svg)
 
-"I've never learned it by heart," said Palsev. "One has a book for that."
+## Page three, lower half: a tug of war
 
-The pool behind the beam was long. Three hundred ropes hung over it, close together. The marks on them were large marks, and from one to the next it was twenty metres. At the far end stood a wall in the water. On the right of it was the way into the lock, at mark 1. On the left of it was the way to the weir, at mark 0. The lamps did not always lead to the lock. On some nights they hung there for the weir keeper, who had to go down in a flat barge and break the ice off the gates. Then the lamps led where the weir keeper wanted to go, and nobody else should.
+Then Oliver saw $\sqrt[n]{n}$. He laughed, because here the number under the root grows too. The root pulls down and the $n$ below it pulls up, and he bet that the $n$ would win. The loser had to wash the plates. The first trials were on his side.
 
-"There are four rows," said Palsev. "Each night has one. The rules are still here, and the first marks too." She held the page to the stove.
+| $n$ | 1 | 2 | 3 | 4 | 5 | 10 | 100 | 1,000 |
+|---|---|---|---|---|---|---|---|---|
+| $\sqrt[n]n$, rounded | 1 | 1.414 | 1.442 | 1.414 | 1.380 | 1.259 | 1.047 | 1.007 |
 
-| Row | The rule for rope $n$ | The first marks | It goes to |
-|---|---|---|---|
-| 1 | a half, and always half of the one before | 0.5, 0.25, 0.13, 0.06, 0.03 | (blue) |
-| 2 | the $n$-th root of 100 | 100, 10, 4.64, 3.16, 2.51 | (blue) |
-| 3 | the $n$-th root of $n$ | 1, 1.41, 1.44, 1.41, 1.38 | (blue) |
-| 4 | $n$ times $n$, and then halved $n$ times | 0.5, 1, 1.13, 1, 0.78 | (blue) |
+Up to 3 it rises. After that it falls and falls, and goes to 1. Oliver washed the plates.
 
-"What's the seventh root of seven?" asked the long sailor through the hatch.
+![Figure 5. The root wins. The largest value is at n = 3, and then it goes down towards 1.](figs/05-en.svg)
 
-"It's the number that you have to take seven times as a factor, and then it makes seven," said Alice.
+Can Bernoulli prove it? Write $\sqrt[n]n=1+h$ again. He gives $n\ge1+nh$, so $h\le\frac{n-1}n$. This is almost 1 and no help at all. He left out the interest on the interest, and here we need it.
 
-"I'd have said the same," said the long sailor.
+So multiply out, first for $n=3$:
 
-## The third lamp
+$$(1+h)(1+h)(1+h)=1+3h+3h^2+h^3.$$
 
-They put the lantern of the rowing boat on the mast of the mail boat, and at nine o'clock they cast off.
+Where do the three $h^2$ come from? In each of the three brackets one chooses either the 1 or the $h$, and multiplies the three choices. One gets $h^2$ if the $h$ is chosen in exactly two brackets: in the first and second, in the first and third, or in the second and third. These are three **pairs**, so there are three $h^2$. With $n$ brackets there are $\frac{n(n-1)}2$ pairs, because the first of the two can be chosen in $n$ ways and the other in $n-1$, and then each pair has been counted twice. For five brackets this gives ten pairs.
 
-At the first rope the lamp hung at 1. That was good, for it was straight in front of the lock. At the second it hung at 1.41. At the third it hung at 1.44, and from there one could see something black and jagged on the right.
+![Figure 6. Five brackets and their ten pairs. Each pair gives one h².](figs/06-en.svg)
 
-"Row three," said Palsev. "What's behind mark 2?"
+All other terms are positive, so we may drop them:
 
-"Rocks," said the short sailor. He lived in this place in the summer.
+$$n=(1+h)^n>\frac{n(n-1)}2\,h^2,\qquad\text{so}\qquad h^2<\frac2{n-1}.$$
 
-"It's going up!" said Oliver. "One, and then more, and then still more. And of course it is! It's the root of the number of the rope, and the number gets bigger and bigger. In the end we're taking the root of three hundred! It leads us away from the lock and onto the rocks. We have to turn back."
+Now $h$ is less than $\sqrt{\frac2{n-1}}$, and this goes to 0. For $n=201$ it says: less than 0.1. (The truth is about 0.027.) So the root wins. The number of pairs grows like $n^2$, and that is faster than $n$.
 
-"I can still turn here," said Palsev. "Up to rope ten. After that the water is stronger than the engine. Then we go where the lamps go."
+## Page four: a race
 
-She had taken the pipe out of her mouth. She did that only when she was really asking.
+The last page was about races. On one track runs a power like $n^2$, on the other a growth like $2^n$. Who is ahead? Look at the quotient $\frac{n^2}{2^n}$:
 
-The fourth lamp came out of the fog. It hung at 1.41.
+| $n$ | 1 | 2 | 3 | 4 | 5 | 10 | 20 |
+|---|---|---|---|---|---|---|---|
+| $\frac{n^2}{2^n}$ | 0.5 | 1 | 1.125 | 1 | about 0.78 | about 0.098 | about 0.0004 |
 
-"One lamp," said Oliver. "It can do that." But he said it more quietly.
+![Figure 7. The quotient first rises, and after n = 3 the growth takes over.](figs/07-en.svg)
 
-![Figure 1. The pool with its two gates, and the first lamps of tonight's row. The lock is at mark 1 and the weir at mark 0. The lamps go to the right first, towards the rocks.](figs/1-pool.svg)
+Again it begins in the wrong direction. But then $2^n$ wins, and the reason is again a choice of brackets. In $2^n=(1+1)^n$ choose three brackets instead of two. There are $\frac{n(n-1)(n-2)}6$ such **triples**, for $n=10$ for example 120, and $2^{10}=1024$ is more than that. The number of triples grows like $n^3$, and that is faster than $n^2$. So $\frac{n^2}{2^n}$ goes to 0. For higher powers one chooses more brackets, and the calculation is in the mathematical secret below.
 
-"What's pulling at this lamp?" asked the professor. He had never been in this pool either.
+How long can the wrong direction last? Palsev had one more line for this, underlined: $\frac{n^{10}}{1.1^n}$. At $n=10$ it is about 4 billion. It rises up to $n=105$, and there it is about 7 million billion. That is its peak. At $n=300$ it is still about 2 million million, which is 0.03 per cent of the peak. At $n=1000$ it is about 0.000000000004.
 
-"Two things," said Alice slowly. "The number under the root is getting bigger. That pulls it up. And it's always a higher root. That pulls it down." She thought of the two sailors and their planks. "They're both pulling, and neither of them ever stops."
+![Figure 8. The quotient of the tenth power and 1.1ⁿ, in per cent of its peak at n = 105. Far from the peak the values are still huge numbers, but small against the peak.](figs/08-en.svg)
 
-"And who wins?"
+So a table of a hundred lines can point in the wrong direction. A proof speaks about all $n$.
 
-That was the question, and there were six ropes left for it. The number of the rope grows without end. The root wants to go down to one. What do you think: does the lamp come back to 1, does it stop somewhere before, or does it even go down to 0, over the weir? You have the first marks. They are not enough, and you know that since Monday.
+## How to use the book
 
-## The debt of the brother-in-law
+Take $\frac{3\cdot2^n+n^2}{2^n+5}$. The strongest runner is $2^n$, so divide by it:
 
-"It never gets to the weir," said Alice. "That's one thing at least. If the lamp hung below one, then I'd be multiplying a number below one by itself. It gets smaller then, and never makes seven. So it's always above one."
+$$\frac{3+\frac{n^2}{2^n}}{1+5\cdot\left(\frac12\right)^n}\to\frac{3+0}{1+0}=3.$$
 
-"Then it may stop at one and a third," said Oliver. "There's no gate at one and a third. There's a wall."
+Page four took care of the top, page two of the bottom, and the rules of the washing line did the rest. Many limits of quotients are found like this: look for the strongest part and divide by it.
 
-Rope five. 1.38. The engine was coughing. Alice looked at the basket of sandwiches from the inn, and then she thought of the landlady's brother-in-law, who came nearer and nearer to paying.
+## The road so far
 
-"He owes her one crown," she said. "Each day a certain part comes on top. Always the same part, but always a part of *everything* that he owes by then. After $n$ days he owes $n$ crowns. How large is this part?"
+![Figure 9. Four pages, and two tricks that prove them.](figs/09-en.svg)
 
-"What has that got to do with the lamp?" asked the long sailor.
+Bernoulli counts simple interest only, and that is enough for powers and for roots of a fixed number. For $\sqrt[n]n$ and for the races one counts pairs, triples or more. The first terms of a sequence prove nothing about its limit.
 
-"It *is* the lamp. If the lamp hangs at 1.38, then I multiply by 1.38 five times and get five. The one is the crown. The 0.38 is what comes on top each day." She was already writing. "I want to know if this part can stay large. Let's say it's a tenth. A tenth each day, for a thousand days."
-
-"Then he owes one crown and a thousand tenths," said Oliver. "That's a hundred and one. He's *supposed* to owe a thousand. So a tenth isn't enough, and it can even be more!"
-
-"That's what comes on top for the one crown. But each tenth gets a tenth on top too. What came on Monday has grown a bit on Tuesday. And on Wednesday. And on Thursday." She drew a point for each day and began to join them. "One hundredth for Monday with Tuesday. One hundredth for Monday with Wednesday. One for *each pair of days!* How many pairs are there in a thousand days?"
-
-Rope seven. 1.32.
-
-Oliver counted it like handshakes. Each of the thousand days shakes hands with the 999 others, and then he took half of it, because he had counted each handshake twice. "Four hundred and ninety-nine thousand five hundred," he said, and he stopped for a moment. "One hundredth for each. That's nearly *five thousand* crowns!"
-
-"And he owes only a thousand," said Alice. "And I haven't even counted the threes. So it isn't a tenth. It's less."
-
-"And if we say a hundredth?"
-
-"Then the days have to be more. It doesn't matter what you say! The days get more, and the pairs of days get more *much faster*. If he may owe only one crown for each day, then the part has to melt away. It has to go to nothing." She put the pencil down. "The lamp goes to one. Straight on, please."
-
-![Figure 2. The debt after three days. On the left is the crown, then come three days, then three pairs of days, and one small thing for all three days together. On the right the points are ten days, and each line is a pair. There are 45.](figs/2-pairs.svg)
-
-Rope nine. Palsev looked at the paper with the thousand days, and then she looked at Oliver.
-
-"You wanted to turn round," she said.
-
-"I would like it even now," said Oliver honestly. "But I can't find a mistake."
-
-Rope ten. She put the pipe back into her mouth, and the river took them.
-
-## Two metres of room
-
-The lamps came back, but they took their time. 1.26 at rope 10. 1.16 at rope 20. The entrance of the lock was seven metres wide and the boat three, so there were two metres of room on each side. Two metres were one tenth of a mark.
-
-"From rope 202 on we're nearer than that," said Alice. "I promise it. There the pairs alone would be too much."
-
-At rope 39 Oliver read 1.099. "We're nearer *already*," he said reproachfully.
-
-"I've only counted the pairs. With the threes it would be sooner. But I wanted it to be true, and it didn't have to be sharp."
-
-On the left something large began to breathe. That was the weir. One did not see it, but the fog moved in and out over there, and it was colder on that side. The lamps went on along the wall, one after the other, always a little too far on the right, and always less. At rope 300 it was thirty-eight centimetres. Then on both sides there were wet stones, the engine was suddenly very loud, and the water was as smooth as a plate.
-
-It was the lock.
-
-![Figure 3. The four rows of the book. The gold strip is the lock, and the blue strip is the weir. Row 2 comes from far above. Rows 3 and 4 climb at first and look like sisters.](figs/3-four.svg)
-
-::: {.play #crown-debt}
-![](figs/play-still.svg)
-
-**Set the daily part.** Choose how many days it lasts, and then look for the part that has to come on top each day so that the debt is right at the end. The bar shows where the debt comes from: from the crown, from the single days, from the pairs of days, and from the rest. With one button the brother-in-law owes as many crowns as there are days. With the other one it is always a hundred. On paper take ten days and a tenth, and count the pairs.
-:::
+Behind page four there was something after all. It was the cover, and on the cover, in pencil, one more lamp. Next to it stood no number, but an arrow that pointed up, and the words: *I hung it on a kite.* Where does a lamp go if it does not come near to any place?
 
 ## The mathematical secret
 
-These are the four limits of the book. One meets them again and again.
+> **The four pages.** For a fixed $k=1,2,3,\ldots$ and fixed numbers $r$ and $c>0$:
+>
+> $$\frac1{n^k}\to0,\qquad r^n\to0\ \text{ if }|r|<1,$$
+>
+> $$\sqrt[n]c\to1,\qquad\sqrt[n]n\to1,$$
+>
+> $$\frac{n^k}{r^n}\to0\ \text{ if }r>1.$$
+>
+> **Bernoulli's inequality.** For $h\ge0$ and $n=1,2,3,\ldots$
+>
+> $$(1+h)^n\ge1+nh.$$
 
-- $r^n\to0$ if $|r|<1$.
-- $\sqrt[n]{c}\to1$ for each fixed $c>0$.
-- $\sqrt[n]{n}\to1$.
-- $\dfrac{n^k}{r^n}\to0$ for each fixed $k$, if $r>1$.
+How to read the signs: $r^n$ is $r$ multiplied by itself $n$ times. The root $\sqrt[n]c$ is the positive number whose $n$-th power is $c$. The number $k$ is fixed, while $n$ runs. In $n^k$ the running number is below, and in $r^n$ it is above, and that decides the race.
 
-For all of them one writes a number above 1 as $1+h$ and multiplies out. (In the first row this number is $\frac1{|r|}$.) For $h>0$ this gives
+**Proof of Bernoulli's inequality.** For $n=1$ both sides are $1+h$. If it is true for $n$, multiply by $1+h$:
 
-$$(1+h)^n=1+nh+\frac{n(n-1)}{2}h^2+\dots$$
+$$(1+h)^{n+1}\ge(1+nh)(1+h)=1+(n+1)h+nh^2\ge1+(n+1)h.$$
 
-There is a term for each day, and one for each pair of days, and so on. All terms are positive, so one may leave out as many as one likes, and then it is $\ge$.
+**Proof for** $r^n$. For $r=0$ all is 0. Else write $\frac1{|r|}=1+h$ with $h>0$. Then $|r^n|=\frac1{(1+h)^n}\le\frac1{1+nh}<\frac1{nh}$, and this goes to 0.
 
-For the first two rows the single days are enough. For the third they are not, and this is where Oliver was stuck. For $\sqrt[n]n=1+h$ the pairs say $n>\frac{n(n-1)}{2}h^2$, and so
+**Proof for** $\sqrt[n]c$. If $c\ge1$, the root is $1+h_n$ with $0\le h_n\le\frac{c-1}n\to0$. If $c<1$, then $\frac1c>1$, and $\sqrt[n]c$ is one divided by $\sqrt[n]{1/c}$, which goes to $\frac11=1$.
 
-$$0<h<\sqrt{\frac{2}{n-1}}\;.$$
+**Proof for** $\frac{n^k}{r^n}$. Write $r=1+h$. From all products with $k+1$ times the $h$ we get, for $n>2k$,
 
-The right side goes to 0, the left side is 0, and $h$ is a boat between two boats. For the last row one takes the groups of $k+1$ days. Their number grows faster than $n^k$.
+$$r^n>\frac{n(n-1)\cdots(n-k)}{(k+1)!}\,h^{k+1}>\left(\frac n2\right)^{k+1}\frac{h^{k+1}}{(k+1)!},$$
 
-> A power of $n$ grows. $r^n$ with $r>1$ grows faster in the end, however small the start is.
+because each of the $k+1$ factors is more than $\frac n2$. So $\frac{n^k}{r^n}$ is less than a fixed number divided by $n$. Here $(k+1)!$ is $1\cdot2\cdots(k+1)$, the number of orders of $k+1$ things. One divides by it, because the same $k+1$ brackets can be chosen one after another in so many orders.
 
-"In the end" may be late. The first marks prove nothing here, neither the climb of row 3 nor the climb of row 4.
+## Alice's notebook
 
-## Puzzles
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $r^n\to0$ for $\lvert r\rvert<1$ | Half of the cake, a tenth of the cheese | See that what shrinks by a fixed part disappears |
+| Bernoulli's inequality | A staircase with equal steps | Turn growth into a simple neighbour |
+| $\sqrt[n]c\to1$ | 1,000 in many small steps | Forget a fixed factor under a root |
+| $\sqrt[n]n\to1$ | The tug of war | Know that the root is stronger than $n$ |
+| Pairs of brackets | Five points and ten lines | Get more when Bernoulli is too weak |
+| $\frac{n^k}{r^n}\to0$ | A peak at 105, and then down to 0 | Know who wins, whatever the start says |
 
-1. From which $n$ on is $0.9^n$ less than one hundredth? What does the plain estimate with single days promise, if you use $\frac1{0.9}>1.1$?
-2. Where does $\dfrac{2^n+3^n}{4^n}$ go? And where does $\sqrt[n]{5n}$ go?
-3. The row $\dfrac{n^{10}}{1.1^n}$ is about 0.9 at rope 1, and at rope 2 it is about 930 times as large. It goes to 0. Where does it turn round?
+## Think about it
 
-::: answers
-**1.** From 44 on. The estimate says $\left(\frac1{0.9}\right)^n>1+0.1\,n$. This is at least 100 from $n=990$ on. That is late, but it is true, and for a limit this is enough. **2.** To 0, because it is $\left(\frac12\right)^n+\left(\frac34\right)^n$. The second one goes to 1, because it is $\sqrt[n]5\cdot\sqrt[n]n$, and both factors go to 1. **3.** From one rope to the next it is multiplied by $\left(1+\frac1n\right)^{10}$ and divided by 1.1. As long as the first is larger, it climbs. That is so up to $n=104$. The largest term is the one at $n=105$, and it is more than 7,000,000,000,000,000. After this it falls, and in the end it falls to nothing.
+1. After how many days does Bernoulli promise that less than 0.01 of the cheese is left? When is it really so? (Use a calculator.)
+2. Where does $\sqrt[n]{5n}$ go?
+3. Where does $\frac{n^3+2^n}{3^n}$ go?
+
+::: {.answers}
+**Answers.** 1. The bound $\frac9{9+n}$ is less than 0.01 for $n$ above 891, so from day 892 on. Really it is so from day 44 on: $0.9^{43}$ is about 0.0108 and $0.9^{44}$ about 0.0097. 2. It is $\sqrt[n]5\cdot\sqrt[n]n$, and both parts go to 1, so it goes to 1. 3. Split it: $\frac{n^3}{3^n}+\left(\frac23\right)^n$. Page four and page two send both parts to 0, so it goes to 0.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody would hang lamps in front of a lock by the rule of the $n$-th root of $n$. A straight row would be kinder. Row 2 has its first lamp at mark 100, almost two kilometres from the lock, and in the book there is a note about it: *behind the cheese shop*. And no bank knows a debt that is told in advance how large it must be. Alice turned the question round. She did not ask how large the debt becomes. She asked what part it may have at most, so that it does not become too large. This turn is the whole art of the proof.
+**A book of which only the praise is left.** Omar Khayyam lived in Persia about nine hundred years ago. He is famous for his poems, but in his algebra he also tells of another work of his. There he had shown how to find the sides of "the square-square, quatro-cube, cubo-cube" and so on "to any length", which means the fourth root, the fifth, the sixth and all others. This, he says, "has not been made before now". The work is lost. Historians think that he used the expansion of $(1+h)^n$ into all its products, the same one from which Palsev took her pairs.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Omar Khayyam", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-It was almost two in the morning. They lay in the lowest lock, the gate behind them was shut, and Alice had the book on her knees. She wrote the last column new.
+**A race between people and food.** In 1798 Thomas Malthus wrote: "Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio." He took Britain with 7 million people and let them double in each 25 years: 14, 28, 56, 112 million. For the food he allowed the same step each time, enough for 14, 21, 28, 35 million. The mathematics of this race is Bernoulli's staircase, and it is right. The assumptions were less sure. Since then harvests have grown much faster than he thought possible, and families in many countries have become smaller.
 
-"Row three, *one*. Row two, *one* as well. That's the debt that is always a hundred, and the single days are enough for it."
-
-"Row one goes over the weir," said Oliver. "A half and a half and a half. That's for the weir keeper."
-
-"And row four?" asked Palsev. "It climbs up to the third and then it turns round. Just like tonight's."
-
-That was true. It gave Alice a cold feeling in her stomach. 0.5, 1, 1.13, 1. If someone saw only the lamps two to four, in the fog and in a hurry, they could take the one row for the other. "Two pull at that one too," she said. "$n$ times $n$ pulls it up. But the halving pulls harder, and it doesn't stop at one. At rope 20 it's eight millimetres from the weir."
-
-She wanted to write a zero. There was already something there. Euclid had walked over the page, and in the last column of row four was a round blue paw print. She looked at it for a while, and then she left it.
-
-The sailors were singing outside, low, because it was so late. It was the song that the landlady sings when she is doing her accounts.
-
-::: verse
-| A little part on every day,
-| it hardly shows at all.
-| But day with day makes pairs, and pairs
-| soon climb above the wall.
-| So if you owe me just one crown
-| for every day gone by,
-| the daily part must melt away,
-| or else the debt would fly.
-:::
-
-"Look up there," said Oliver.
-
-The fog had a hole. Beside the lock a hill went up into the night, and on the hill there were lamps, one above the other. The first step was high, the second one was lower, and the third was lower again. He followed them with his finger. Farther up they stood so close together that they were only a thread of light.
-
-"It's getting less each time," he said, and he was very tired and very sure. "So they stop somewhere. Up there, where the thread is."
-
-Alice opened her mouth. Then she thought of rope three, and of how sure he had been there too, and she let him sleep.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The tent maker's roots**
-
-Omar Khayyam was born in 1048 in Nishapur, in Persia. His name means "tent maker". Many people know him for his poems. But he also led an observatory for 18 years, and he wrote a book on algebra. In it he says that the Indians can find the sides of squares and cubes, and that he has gone further. He has shown how to find the sides "of the square-square, quatro-cube, cubo-cube, etc. to any length, which has not been made before now". So he meant roots of any order. His work on this is lost. Historians think that he used the expansion that Alice uses, the one with single days, pairs, and threes.
-
-*Source: "Omar Khayyam", MacTutor History of Mathematics, University of St Andrews.*
-:::
-
-::: card
-**In their own words · A slight acquaintance with numbers**
-
-In 1798 Thomas Malthus published a book on population in London. He wrote: "Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio. A slight acquaintance with numbers will shew the immensity of the first power in comparison of the second." By the first he meant a doubling every twenty-five years. By the second he meant that the same amount of food is added each time. He gave each kind a century. Seven million people become 112 million, and the food is enough for 35 million. The food was only his guess, and he said that it was a high one. But that a doubling wins in the end against equal steps is no guess.
-
-*Source: Thomas Malthus, "An Essay on the Principle of Population", 1798, chapters 1 and 2, Project Gutenberg.*
-:::
-
-::: links
-**Next tale:** 2.7, *The Lamp That Goes Away*. The steps up the hill get smaller and smaller, and Oliver is sure that they end somewhere.
-
-**Look back:** 2.5, *The Boat between Two Boats*. There a dark boat was squeezed, and here it is the daily part of a debt.
-
-**A postcard from the station S21** (The Masked Ball): *"Dear Alice, at our ball everybody shakes hands with everybody. With ten guests it was charming. With a thousand we were not finished at breakfast. Edmund & Sons, Mask Branch."*
-
-**In the Math3 Handbook:** N1, section 2.6, propositions `prop:geometric-sequence-limit`, `prop:seq-root-of-constant`, `prop:seq-nth-root-n` and `prop:seq-power-over-exp`.
-:::
+*Source: T. R. Malthus, "An Essay on the Principle of Population", 1798, Project Gutenberg.*

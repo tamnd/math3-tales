@@ -1,212 +1,158 @@
 ---
 title: Doubling Instead of Walking
+form: 2
+quote: "I was at four hundred and twelve. Then somebody asked me whether I took sugar."
+by: "Oliver, over a cold cup"
 ---
 
-::: sofar
-**The story so far.** The great day is day 83, and tomorrow after breakfast eleven runners carry it to the hills. They have the red wax and the iron seal. But the seal has an empty line for the number of the year, and without that number no hill believes a letter. The year nought had number 1. Each new year takes the number of the old one, three times, and throws away the ninety-sevens. This is the year one thousand.
+The table on the upper floor has ninety-seven chairs and one salt cellar, and both numbers are the fault of Domgrun's grandfather. He wanted no quarrel over the salt. So he made a rule. *After each great feast the count begins anew. On evening 0 the salt stands before chair 1. Whoever has it passes it on the next evening to the chair with three times his number, counted round the table.*
+
+The salt goes from $1$ to $3$, $9$, $27$ and $81$. Three times $81$ is $243$, which is two rounds and $49$, so on evening $5$ it is at chair $49$. After $k$ evenings it stands on $3^k$ modulo $97$, where $3^k$ is the product of $k$ threes.
+
+![Figure 1. The table with ninety-seven chairs and the first five moves of the salt.](figs/01-en.svg)
+
+The last great feast was yesterday, so tonight is evening $0$. The next one is on evening $1000$. Domgrun wants the soup to be carried first to the guest who will have the salt then. The cards with the names are written today, and so she needs the number of his chair by tea time. Oliver sharpened a pencil and began to multiply by three. Is there a way to evening $1000$ that does not go through all the evenings before it?
+
+## The evening in the middle
+
+Suppose that somebody knew the chair of evening $500$, and let it be $a$. From there it is another $500$ evenings, and these multiply by $3^{500}$ once more. So the chair of evening $1000$ is $a\cdot a$. Alice wrote this down and had only half the way left. Evening $500$ comes from evening $250$, and that from evening $125$.
+
+The number $125$ is odd. But evening $124$ comes from evening $62$, and then one more passing on is to be done by hand: square and multiply by three. In this way Alice went down to evening $1$, where the salt is at chair $3$, and then up again with numbers.
+
+One step, slowly. On evening $3$ the salt is at chair $27$. Evening $6$ is twice as far, so its chair is $27\cdot27=729$. That is seven rounds and $50$, for $7\cdot97=679$. Evening $7$ is one more passing on: $3\cdot50=150$, and this is chair $53$. All the other steps go like this one.
+
+| Evening | 1 | 3 | 7 | 15 | 31 | 62 | 125 | 250 | 500 | 1000 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Step | | $a^2\cdot3$ | $a^2\cdot3$ | $a^2\cdot3$ | $a^2\cdot3$ | $a^2$ | $a^2\cdot3$ | $a^2$ | $a^2$ | $a^2$ |
+| Chair $a$ | 3 | 27 | 53 | 85 | 44 | 93 | 48 | 73 | 91 | 36 |
+
+![Figure 2. Fourteen products to evening 1000. Each arrow is a squaring, and a blue disc is one more passing on, times three.](figs/02-en.svg)
+
+There are nine squarings and five products with $3$, so fourteen products in place of $999$. The method is called **repeated squaring**. The evening is doubled each time, and the chair is squared. Oliver, who had looked over her shoulder, had doubled the chair as well and come from $91$ to $85$. But five hundred more evenings do not carry the salt on by $91$ chairs. They multiply it.
+
+The numbers stay small because one goes back to the table after each product. A chair is at most $96$, so a square is at most $9216$. Without this one would have to write down $3^{1000}$, which has $478$ digits, and divide it at the end.
+
+::: {.verse}
+**Halves**
+
+| He went from chair to chair all day
+|     And wrote down every one.
+| She halved the way, and halved the way,
+|     And halved it, and was done.
+|
+| Four hundred steps and twelve he had
+|     When somebody poured tea.
+| The way is long, but not so bad
+|     When half of it goes free.
 :::
 
-"And last year?" asked Alice. "If I had last year's number, I'd need one step."
+## Domgrun and her weights
 
-"My father did one step each New Year's Eve," said Karrdom. "Then he wrote the number on a slip of paper. When he died I got the slip, and I put it in a safe place."
+Domgrun trusts no result that has been found in one way only. She has a pair of scales with the weights $1,2,4,8$ and so on, each twice the one before, and each just once. She put $1000$ on the scales: $512+256+128+64+32+8$. Then she squared nine times and got the chairs of these evenings.
 
-"Where?"
+| Evening | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256 | 512 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Chair | 3 | 9 | 81 | 62 | 61 | 35 | 61 | 35 | 61 | 35 |
 
-Karrdom put his thumb on his belt. It was a very safe place.
+![Figure 3. The weights that make 1000, and the chairs that belong to them. The product of the six chairs is the chair of evening 1000.](figs/03-en.svg)
 
-So one had to begin at the beginning. It was half past nine in the evening, the dishes were washed, and Oliver stood at the foot of the stairs with a piece of chalk. The stairs of the tower go up to the bell in forty steps. Mistress Domgrun had allowed the chalk because he had promised to wash the stairs too.
+The product of the six is $62\cdot35\cdot61\cdot35\cdot61\cdot35$. And $61\cdot35=2135=22\cdot97+1$ is on chair $1$. So two pairs fall out, and $62\cdot35=2170=22\cdot97+36$ is left. That is chair $36$ again. This way also has nine squarings and five products.
 
-"One step, one year," he said. "I reckon better when I walk."
+How long does such a way get? With each doubling of the evening only one or two products are added.
 
-He wrote a 1 on the floor, where the year nought was. He went up a step and wrote 3. 9. 27. 81. On the fifth step he stood still for a moment. Three times 81 is 243, and there are two ninety-sevens in it. 49. Then 50, then 53.
+| Evening | Walking | Doubling |
+|---:|---:|---:|
+| 100 | 99 | 8 |
+| 1000 | 999 | 14 |
+| 1 000 000 | 999 999 | 25 |
+| 1 000 000 000 | 999 999 999 | 41 |
 
-"It's hardly moving," said Alice.
+There is a trap in the shortcut that suggests itself next. Whole rounds may be left out, so why not make the $1000$ smaller first? Oliver took off ten rounds of $97$, kept evening $30$, and found chair $47$. But only the chairs go in rounds of $97$. By Fermat's little theorem $3^{96}$ is $1$, so the salt is back after $96$ evenings, and evenings may be left out in rounds of $96$. This leaves evening $40$, and there the salt is at $36$.
 
-"It's getting warm," said Oliver, and wrote 62.
+## Locks and tests
 
-![Figure 1. Half past nine. One step is one year, and on each step stands its number.](figs/1-stairs.svg)
+The lock called RSA, which is used for letters on the internet, needs such powers with an exponent of perhaps $600$ digits. How many weights would Domgrun need for that? Ten doublings make $1024$, so ten weights do for about three digits, and some $2000$ weights do for all. That makes at most $4000$ products. A computer does them before you have found your glasses.
 
-## Half of the work
+Even a prime test comes out of it that is quicker than Wilson's. If $n$ is an odd prime, $2^{n-1}$ leaves $1$ at $n$. For $91$ Alice found $2^{90}\equiv64$ in nine products. So $91$ is not a prime, and she knew it without having seen a divisor. In the other direction one must be careful: $2^{340}$ does leave $1$ at $341$, and $341=11\cdot31$. Who fails the test is no prime. Who passes it may be one.
 
-Alice sat down on the lowest step with the professor's watch. He needed about twenty seconds for a year. A thousand times twenty seconds are five hours and a half, and a bit, and that was without the way down again. At the top he would have to turn around, go down, and begin once more on the first step, beside the old numbers. He would have to do that twenty-four times.
+## The way back
 
-She looked up. He was humming.
+"I want the salt before my own chair at the feast," said Domgrun, "and I sit on chair $1$." Then it must start on another chair $x$, with $36x\equiv1\pmod{97}$. This is the inverse of $36$. It was not too late, for the salt had not started yet. Trying could take ninety-six products. Alice took Euclid's algorithm of the rope tale and wrote below each remainder how many times $36$ it is, up to rounds.
 
-"We'll share it," she called. "You do the first five hundred, and I'll do the rest!"
+| Remainder | 97 | 36 | 25 | 11 | 3 | 2 | 1 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| times $36$ | 0 | 1 | $-2$ | 3 | $-8$ | 27 | $-35$ |
 
-"You can't," came from above. "You don't know what's standing at five hundred. You'd have to wait for me."
+The $25$ is $97-2\cdot36$, so $-2$ times $36$. The $11$ is $36-25$, so $1-(-2)=3$ times. What is done above is done below as well. This is called the **extended Euclidean algorithm**. At the end $1$ is $-35$ times $36$, and $-35$ is chair $62$.
 
-That was true. She put her chin on her knees. Euclid came down the stairs, stepped on 27, and carried a little of it away with him.
+![Figure 4. The two rows go down together. Each number is the last but one, less the last one times the number below.](figs/04-en.svg)
 
-What would she do, if she had her half? She would get some number from Oliver, whatever it was. She would take it three times, and again three times, five hundred times over. Then the ninety-sevens go, and one may throw them away at any moment, that had been so since Monday. So her half was nothing but one large number, five hundred threes, all multiplied together. She could make it ready beforehand. When Oliver came, she would only need to multiply once.
+This too is quick, for a remainder is less than half of the last but one. Take $36$ after $97$: it is less than half, and the next one, $25$, is smaller still. Take $25$ after $36$: it is more than half, so it goes in only once, and what is left is less than half. Domgrun carried the salt cellar to chair $62$ and told nobody.
 
-And how does one make it ready? One begins with 1 and takes it three times, five hundred times over.
+## The road so far
 
-"But that's what *he's* doing," said Alice.
+![Figure 5. From one salt cellar to a way with fourteen products.](figs/05-en.svg)
 
-She got up. "Oliver! It's the same! Your half and my half are the *same half!* You only need to go to five hundred, and then it's that number times itself!"
+At tea Oliver was at evening $412$ and chair $16$. He drank with one hand. At a quarter to twelve at night he came to evening $1000$ and to chair $36$, so all three had the same number, and he had a list on forty sheets.
 
-"Twenty-three," said Oliver's voice. "Don't talk to me, I'm at twenty-three!"
+::: {.verse}
+**The Salt**
 
-She sat down again. Half of the night was saved, and nobody wanted it. Then she thought that five hundred has a half too.
-
-*1000, 500, 250, 125,* she wrote on the back of a letter. There it stopped, because 125 has no half. She looked at it crossly. And yet Oliver was standing up there and went from each year to the next one without any trouble at all, just by going one step.
-
-How would you go on? You may double the year, or you may go one step. How many moves do you need to a thousand?
-
-::: {.play #year-walk}
-![](figs/play-still.svg)
-
-**The way to the year.** You begin at year 1, with the number 3. "Double" takes the number times itself, and then you are at twice the year. "One more" takes it three times, and then you are one year further. Reach the year that is asked for, in as few moves as you can. If you get stuck, begin at the end and think backwards. On paper, write the years in one row and the numbers below them, and throw away the ninety-sevens after each move.
+| To one, to three, to nine it goes,
+|     And on, night after night.
+| The man on five sees, down the rows,
+|     The salt go out of sight.
+|
+| And seven looks, and ten looks too,
+|     Each evening, for their share.
+| The soup is hot, the salt is due
+|     On any other chair.
 :::
 
-## Fourteen moves
+The list knew something that the fourteen products did not. On evening $48$ the salt was at chair $1$ again, and from there everything repeated itself. It sees $48$ chairs, half of the $96$ that are not chair $0$, and chair $62$ is one of them. The guests on $5$, $7$ and $10$ have been eating soup without salt since the days of the grandfather.
 
-"One twenty-five is 62 and 62 and *one more*," said Alice to the cat.
+![Figure 6. The ninety-seven chairs, written in rows. The filled ones get the salt. There are forty-eight of them, and forty-eight others wait. Chair 0, with a dashed edge, is left out of the count.](figs/06-en.svg)
 
-62 is two times 31. 31 is 15 and 15 and one more. 15 is 7 and 7 and one more, and 7 is 3 and 3 and one more. And 3 is 1 and 1 and one more, and in year 1 stands a 3, even she could do that by heart. She had written the row from the top to the bottom. She only had to go up it again.
-
-She laid the letter on the step and began. Year 3 was 27. Then times itself. 27 times 27 is 729, those are seven ninety-sevens, and 50 is left. That was year 6. One more, 150, and 53 is left. That was year 7.
-
-She turned around. On the seventh step, in chalk, right at the left edge, stood 53.
-
-Now nothing could hold her. Year 15 was 85. Year 31 was 44. For year 62 she needed 44 times 44, and it left 93, and she looked at the 93 for a while and thought of Oliver's wheel, where six was the same as one back. 93 was the same as four back. Four back, times four back, is sixteen. She did not have to multiply 93 by 93. She multiplied four by four, and one more, 48, and that was year 125.
-
-48, and then 73, and then 91. That was year 500.
-
-91 was the same as six back.
-
-"Thirty-six," said Alice.
-
-![Figure 2. Alice's way. A blue arrow takes the number times itself, a red one takes it three times. Nine blue ones, five red ones.](figs/2-way.svg)
-
-In the kitchen Mistress Domgrun had just poured the tea. The clock behind the brooms said eight minutes past ten.
-
-"You have made fourteen moves," said the professor. He held the letter near to his nose, and then he held it farther away. "He will make a thousand. If I were a hill, which one of you would I believe?"
-
-"I've got fewer places for a mistake," said Alice. "But if I make one, it gets multiplied by itself." She thought about this with her cup in both hands. Then she went out once more with the candle, although it was warm in the kitchen. She did not go up to Oliver. She read the steps, always the first number on the left. Step 7, 53. Step 15, 85. Step 31, 44. He had walked, and she had jumped, and wherever both of them had been there stood the same number.
-
-"Oliver," she called. "Do you want to know what comes out?"
-
-It was quiet for a moment up there.
-
-"*No!*" said Oliver.
-
-So she drank her tea. Then she held the wax into the candle, and Karrdom pressed the seal into it with his whole weight, and Alice wrote the number into the line with a needle. Eleven letters. *Day 83.* And on each a small red 36. At eleven she went to sleep.
-
-## The wall beside the bell
-
-Somebody pulled at her foot. It was grey outside, and it was Oliver, and he was white all over with chalk, even his eyebrows.
-
-"It's thirty-six," he said.
-
-"I know."
-
-"Of course you know. That's not it. You've got to come up."
-
-They went up the forty steps, and on each of them stood twenty-five numbers, from one edge to the other. Up there the bell hung in the first light, and Euclid slept on the beam. On the wall beside the rope Oliver had written down each time what he had when he got to the top, year 40, year 80, and so on, so that he could not lose his way. There was room for six numbers side by side.
-
-"I wanted to write the last one," he said. "Year one thousand. And then I saw that it's *there* already. Right up at the front. It's the very first one. I had it when I got up here the first time. At a quarter to ten!"
-
-Alice held up the candle, though one no longer needed it. 36, 35, 96, 61, 62, 1. And below that 36, 35, 96, 61, 62, 1. And below that once more.
-
-![Figure 3. The wall beside the bell. Oliver wrote one number each time he got to the top, from left to right.](figs/3-wall.svg)
-
-"The one came again," said Oliver. "In year forty-eight, on the stairs. I thought I'd made a mistake, and I did it all over again. But in year ninety-six it came once more, and at a hundred and forty-four. Always after forty-eight. Twenty times. And after a one it has to go on as it did at the beginning, there's nothing else it can do."
-
-"Like around a table," said Alice.
-
-"With forty-eight chairs. And if I'd thrown away the forty-eights... a thousand, there are twenty of them in it, that's nine hundred and sixty..." He counted on his white fingers. Then he sat down on the floor beneath the bell. "Forty," he said. "Forty would've been left. Once up the stairs."
-
-Alice sat down beside him. She had been in bed by eleven, and she had thirty-six too, and yet she looked at the wall and was a little envious. One does not see a thing like that when one jumps.
-
-"Why forty-eight?" she asked.
-
-Oliver did not know. Below, somebody was banging on a pot, and that meant porridge.
+Forty-eight and forty-eight: can that be chance? Why did the salt visit only half of the chairs?
 
 ## The mathematical secret
 
-To compute $a^e$ modulo $n$, nobody multiplies $e$ times. Alice's rule is called **square and multiply**. She uses only
+> **Repeated squaring.** Let $e=2f$ or $e=2f+1$. Then $a^e=(a^f)^2$ or $a^e=(a^f)^2\cdot a$. After each product one takes the remainder modulo $n$.
+>
+> **The cost.** Let $e$ have $L$ binary digits, and let $s$ of them be $1$. Then $L-1$ squarings and $s-1$ products with $a$ are enough, at most $2\log_2e$ together.
+>
+> **Smaller exponents.** If $\gcd(a,n)=1$ and $e\equiv e'\pmod{\varphi(n)}$, then $a^e\equiv a^{e'}\pmod n$. The exponent may be reduced modulo $\varphi(n)$, and in general not modulo $n$.
+>
+> **The inverse by Euclid's algorithm.** Begin with the pairs $(n,0)$ and $(a,1)$. From two pairs $(r,c)$ and $(r',c')$ make $(r-qr',\,c-qc')$, where $q$ is the whole quotient of $r$ and $r'$. For each pair $r\equiv ca\pmod n$. When $r=1$, its $c$ is the inverse of $a$.
 
-$$a^{2k}=(a^k)^2,\qquad a^{2k+1}=(a^k)^2\cdot a$$
+How to read the signs: $a^e$ is said "a to the power e", and $e$ is the exponent. Binary digits are the digits $0$ and $1$ when one counts in twos. For $1000$ they are $1111101000$, which says what weights are on the scales. The number $\log_2e$ says how often one must double to get from $1$ to $e$. A dash as in $e'$ makes a second name out of the first.
 
-and she throws away the $n$s after each move, so no number on the way is ever larger than $n^2$. She halves the exponent until it is 1. Written with twos, 1000 is 1111101000, and her way can be read from it. The first 1 is the start. After that each digit is one squaring, and each digit 1 brings one more multiplication by $a$. This makes 9 squarings and 5 multiplications.
+## Alice's notebook
 
-In general there are at most $2\log_2 e$ moves. For a walk the exponent counts, and for Alice only its length counts. If $e$ has 600 decimal digits, she needs at most about 4,000 moves. A walker who had started with the first star would not have got anywhere worth talking about.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Repeated squaring | The evening in the middle | Reach large powers in few steps |
+| Binary digits | Domgrun's weights | See which squares are needed |
+| Remainder after each product | Never beyond $9216$ | Keep the numbers small |
+| Exponent modulo $\varphi(n)$ | Evenings in rounds of 96 | Shorten the exponent without a mistake |
+| Euclid with a second row | The salt starts at chair 62 | Find an inverse without trying |
 
-It is the third fast machine of this week. The first one divides: to find the inverse of $a$ modulo $n$, use Euclid's algorithm, and its number of steps too is only a few times the length of $n$. The second one puts dials together. If you know $x$ modulo $m$ and modulo $n$, begin with $x_1$ and add the right number of $m$s, exactly as Oliver did with 11, 23 and 83. You never need a list of all the chairs.
+## Think about it
 
-What Oliver has found on his wall is of another kind. He did not go faster. He saw that the powers of 3 modulo 97 come back to 1 after 48 steps. Hence only $1000 \bmod 48=40$ counts. But he could only know this after he had walked once around. Who can say it beforehand? This question gets a chapter of its own.
+1. Find $3^{45}$ modulo $101$. The halves are $45,22,11,5,2,1$. How many products do you need?
+2. Find the inverse of $7$ modulo $20$ with the two rows.
+3. The two dials can be joined step by step too. A number leaves $2$ at $3$, $3$ at $5$ and $2$ at $7$. Begin with $2$, add threes until it is right at $5$, and then add fifteens until it is right at $7$.
 
-## Try it at home: a thousand days, one per cent
-
-You need two people and two calculators. Somebody lends you one coin, and each day it becomes one per cent more. So each day is times 1.01. How many coins are there after 1,000 days?
-
-One of you walks and presses "times 1.01" again and again. The other one goes Alice's way with the years 1, 3, 7, 15, 31, 62, 125, 250, 500, 1000, and writes down the number after each move. Guess before you begin. The walker will be somewhere near day 50 when the other one has finished. Then you may tell the walker that it is about 20,959 coins, or you may ask first whether the walker wants to know.
-
-## Puzzles
-
-1. What number did the year 100 have? Alice needs eight moves.
-2. Alice has a second way. She only doubles, and writes down the numbers of the years 1, 2, 4, 8 and so on up to 512: 3, 9, 81, 62, 61, 35, 61, 35, 61, 35. Then she says: "A thousand is 512 and 256 and 128 and 64 and 32 and 8." Which six numbers must she multiply? And why does she need only one multiplication for it, once she has noticed that 35 times 61 is 2,135?
-3. To year 15 Alice needs six moves: 1, 2, 3, 6, 7, 14, 15. Now you may add *any* two years that you have already, and not only double or go one step. Can you do it with five?
-
-::: answers
-**1.** The years 1, 3, 6, 12, 25, 50, 100 have the numbers 3, 27, 50, 75, 94, 9, 81. (94 is three back, so its square is 9.) **2.** For 512, 256, 128, 64, 32 and 8 the numbers are 35, 61, 35, 61, 35 and 62. 2,135 is $22\cdot 97+1$, so a 35 and a 61 together are 1. Two such pairs drop out, and $35\cdot 62=2170=22\cdot 97+36$ is left. **3.** 1, 2, 3, 6, 12, 15. At the end one adds 12 and 3. The first card tells more about this.
+::: {.answers}
+**Answers.** 1. The chairs are $3$, then $9$, $41$, $94$, $49$ and $32$, for the exponents $1,2,5,11,22,45$. These are five squarings and three products with $3$, eight in all. 2. The remainders are $20,7,6,1$, and below them stand $0,1,-2,3$. So the inverse is $3$, and $3\cdot7=21$. 3. $2$, $5$, $8$: the number $8$ is right at $3$ and at $5$. Then $8$, $23$: the number $23$ is right at $7$ too, for $23=3\cdot7+2$. Fifteens change nothing at $3$ and at $5$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Fourteen moves are not the best. With the freedom of the third puzzle one can come to a thousand with twelve. For a computer it is hardly ever worth while to look for the shortest way, because the search takes longer than the two moves.
+**Is there a shorter way?** Repeated squaring takes six products to $x^{15}$. Five are enough: $x^2$, $x^3$, $x^6$, $x^{12}$ and $x^{15}$, for $15=12+3$. Such a row of exponents, where each is the sum of two earlier ones or twice an earlier one, is called an addition chain. A guess of 1937 names a number of steps that is always enough for $2^n-1$, and in 2005 Neill Clift reported that it holds for all $n$ below $5{,}784{,}689$. A sharper guess says that fewer steps are never enough. He refuted this one on 1 July 2024.
 
-That there was room on the wall for exactly six numbers was luck. With five or seven the same numbers would have stood there, but the ones would have run down the wall at a slant, and at that hour Oliver might not have seen it.
+*Source: Achim Flammenkamp, "Shortest Addition Chains", web page.*
 
-And Alice's way has a weakness that no hill knows about. "One more" takes time. If you stand at the door with a good watch, you can hear when she does one move and when she does two, and so you can hear the exponent. In a year number this does not matter. In a secret key it does, and careful programs do the second move always, even if they throw it away.
-
-## On the landing
-
-The professor was already sitting at the horse trough, or still. On the table inside lay eleven letters in a row, and in front of them stood eleven bowls.
-
-Alice gave him back the watch. "He's found something," she said. "There's a table with forty-eight chairs hidden in the ninety-seven. We don't know why."
-
-"Oh," said the professor, and looked at Oliver, who had fallen asleep with his cheek on the edge of the trough. There was a white print of a cheek on the stone. "Then let him sleep. He has been around it twenty times."
-
-::: verse
-| Has the year a half? Then go
-| to the half, and square it so.
-| Has it none? Then don't be sore,
-| take the half, and then one more.
-| Fourteen jumps, and you are there.
-| But the walker knows the stair.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Nobody knows yet · The shortest way**
-
-Begin with 1. Each new number must be the sum of two numbers that you have, or twice one of them. How many steps do you need to $n$? In 1937 Arnold Scholz asked whether the number $2^n-1$ always takes at most $n-1$ steps more than $n$ itself. Neill Clift reported in 2005 that this is true for all $n$ below 5,784,689. For all $n$ nobody can prove it. A sharper guess said that it is always exactly $n-1$ steps more. On 1 July 2024 Clift showed that this is wrong. For $n=30{,}978{,}119$ he found a way that is one step shorter.
-
-*Source: Achim Flammenkamp, "Shortest Addition Chains", Bielefeld University.*
-:::
-
-::: card
-**At work today · Seventeen multiplications**
-
-Many digital signatures work with the RSA method. To check one, a computer raises a large number to a fixed power and throws away the multiples of another large number. The recommended exponent is 65,537. Written with twos it is a 1, then fifteen noughts, then a 1. So sixteen squarings and one multiplication are enough. Dan Boneh reckons that with an exponent chosen at random there would be about 1,000 multiplications. The number 3 would be faster still, but there are attacks against keys with such a small exponent.
+**Seventeen products.** Everybody who locks a letter with RSA has to raise to a public exponent. Often it is $65{,}537$. The number looks chosen by chance, but in binary digits it is $10000000000000001$, for it is $2^{16}+1$. Domgrun would need two weights only. That makes sixteen squarings and one more product. Dan Boneh pointed out in 1999 that this costs $17$ products, against roughly $1000$ for an exponent chosen at random.
 
 *Source: Dan Boneh, "Twenty Years of Attacks on the RSA Cryptosystem", Notices of the American Mathematical Society 46, 1999.*
-:::
-
-::: links
-**Next tale:** 1.8, *The Chairs That Form a Club*, in which the runners look for their coats, and at night something strikes that nobody has counted on.
-
-**Look back:** 1.1, *The Tower with a Round Table*. "Throw away the full rounds before you count" is the reason that Alice never meets a number above 9,216.
-
-**A postcard from the station D12** (Algorithms): *"Dear Alice, we look for one name in a book of a million. We open it in the middle and tear off the wrong half. After twenty times tearing we have it. The book we have no longer. Edmund & Sons, Torn Book Branch."*
-
-**A postcard from the station F5** (Computability): *"Dear Oliver, we have walkers too. Some come home, and some walk for ever, and it is proved that no machine can always tell you beforehand which. Bring good shoes. Edmund & Sons, Good Shoes Branch."*
-
-**In the Math3 Handbook:** T1, section 1.7, algorithms `alg:zn-power-mod`, `alg:zn-inverse` and `alg:zn-crt`, and proposition `prop:zn-power-cost`.
-:::

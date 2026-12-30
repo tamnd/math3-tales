@@ -1,228 +1,197 @@
 ---
 title: Hai con thuyền chung một dây
+form: 2
+quote: "Đời chiếc tất chỉ có hai cảnh, khô với ướt. Đời tôi thì chạy đi chạy lại giữa hai cảnh ấy."
+by: "Bà chủ quán, miệng đang ngậm cái kẹp phơi đồ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Chập tối thứ Bảy, con thuyền thư phải có mặt ở các cửa âu, mà sương mù vẫn chưa tan. Đêm qua, Oliver đã chỉ cho hai người thủy thủ thấy rằng một con thuyền không thể nghỉ ở hai chỗ. Sáng ra, bác Palsev thấy thuyền nặng quá. Sau khúc quanh tới có một quãng cạn dài bốn cây số. Vậy nên một chiếc sà lan chở đá cũ, không cột buồm, không tay lái, phải nhận một nửa số thư.
+Sáng ra bà chủ quán buộc sợi dây vào hai cột buồm, đến trưa thì trên dây đã có hai mươi ba chiếc tất. Tất của hai ban kèn đồng. Vì sao lại lẻ một chiếc thì không vị trưởng bến nào trả lời được.
+
+Sợi dây nối thuyền thư với chiếc thuyền thứ hai, chiếc đã nhận bớt một nửa số thư. Cả hai thuyền vẫn còn xê dịch chút ít dọc bờ kè, tối sau ít hơn tối trước. Chuyện rắc rối nằm ở đấy. Hai cột buồm mà xích lại gần quá thì dây chùng quá thấp, và tất rơi xuống sông. Hai cột mà dạt ra xa quá thì nghe phựt một tiếng, và cả dây tất cũng xuống sông.
+
+"Tôi không cần biết thuyền ở đâu," bà chủ quán nói. "Tôi chỉ cần biết sợi dây sẽ thế nào."
+
+Dây phơi bao giờ cũng hơi võng, nên dài hơn quãng từ cột này đến cột kia một chút. Nhưng tất ướt hay khô là do quãng ấy. Từ đây, hễ nói "sợi dây" là nói **khoảng cách giữa hai cột buồm**.
+
+![Hình 1. Dây phơi căng giữa hai con thuyền. Ta đo khoảng cách từ cột buồm này đến cột buồm kia.](figs/01-vi.svg)
+
+Các buổi tối được đếm từ ngày buộc dây. Bà Palsev đã ghi lại cả hai thuyền, tính bằng mét dọc bờ kè:
+
+$$a_n=14+\frac2n,\qquad b_n=26-\frac3n.$$
+
+| Tối thứ | 1 | 2 | 5 | 10 | 100 |
+|---|---|---|---|---|---|
+| Thuyền thư | 16 | 15 | 14,4 | 14,2 | 14,02 |
+| Thuyền thứ hai | 23 | 24,5 | 25,4 | 25,7 | 25,97 |
+| Sợi dây | 7 | 9,5 | 11 | 11,5 | 11,95 |
+
+Thuyền thư đi về 14, thuyền thứ hai đi về 26. Sợi dây có vẻ đi về $26-14=12$. Nhưng bảng chỉ ghi năm buổi tối, còn bà chủ quán hỏi về mọi buổi tối.
+
+## Mỗi thuyền một nửa
+
+Bà sẵn sàng chơi trò cược của quán. Sợi dây 12 mét được phép sai 10 xentimét, không hơn. Từ tối nào thì chắc chắn được như vậy?
+
+Alice không tính sợi dây. Cô bé đến từng thuyền và xin mỗi thuyền một nửa: "Thuyền có giữ được cách chỗ của mình dưới 5 xentimét không?" Thuyền nào cũng có giới hạn, nên thuyền nào cũng phải trả lời. Thuyền thư lệch khỏi chỗ của mình $\frac2n$ mét, và số này nhỏ hơn 0,05 từ tối 41 trở đi. Thuyền thứ hai lệch $\frac3n$ mét, và số này nhỏ hơn 0,05 từ tối 61 trở đi. Truyện trước đã dạy ta dùng ngày muộn hơn trong hai ngày. Từ tối 61 trở đi, cả hai lời hứa đều giữ được.
+
+Thế thì sợi dây cũng ổn. Trường hợp xấu nhất là một cột buồm lệch gần 5 xentimét về một phía, còn cột kia lệch gần 5 xentimét về phía ngược lại. Cộng lại vẫn chưa đến 10.
+
+![Hình 2. Hai con thuyền và sợi dây ở giữa. Khi cả hai cột buồm đã vào trong dải hẹp của mình, chiều dài sợi dây gần như không đổi.](figs/02-vi.svg)
+
+Nếu bà chủ quán đòi 1 xentimét, mỗi thuyền nhận nửa xentimét. Nếu bà nêu $\varepsilon$, mỗi thuyền nhận $\frac\varepsilon2$. Thuyền nào cũng trả lời được mọi con số, nên cũng trả lời được con số này.
+
+![Hình 3. Sai số cho phép được đem chia: mỗi thuyền một nửa. Kể từ ngày muộn hơn trong hai ngày, sợi dây giữ đúng lời hứa.](figs/03-vi.svg)
+
+Còn nếu tính thẳng sợi dây thì sai số là $\frac5n$, và chỉ cần đến tối 51. Vậy cách của Alice chưa tìm ra tối sớm nhất. Nhưng cô bé chỉ dùng một điều là thuyền nào cũng có giới hạn, còn công thức cụ thể ra sao thì không quan trọng. Vì thế kết quả đúng cho mọi cặp thuyền, và ta không bao giờ phải làm lại nữa:
+
+$$\lim(b_n-a_n)=\lim b_n-\lim a_n,\qquad\lim(a_n+b_n)=\lim a_n+\lim b_n.$$
+
+Có ba thuyền thì mỗi thuyền nhận một phần ba. Chỉ cần số thuyền cố định. Giả sử ngày 1 có một thuyền, ngày 2 có hai thuyền, ngày $n$ có $n$ thuyền, và mỗi thuyền lệch $\frac1n$ mét. Khi đó độ lệch của từng thuyền dần tới 0, nhưng cộng tất cả lại thì ngày nào cũng là $n\cdot\frac1n=1$ mét.
+
+::: {.verse}
+**Dây phơi**
+
+| Tất rằng: "Dây chỉ được chùng
+| Mười phân, hơn nữa là cùng xuống sông."
+| Hai thuyền nghe thế bằng lòng:
+| "Mỗi bên năm nhé, chia xong, chẳng phiền."
+|
+| Hai thuyền giữ đúng lời nguyền,
+| Hăm ba chiếc tất nằm yên trên dây.
+| Đếm xuôi đếm ngược cả ngày,
+| Vẫn thừa một chiếc, chẳng hay của ai.
 :::
 
-"Bốn mươi mốt là số lẻ," người thủy thủ cao nói.
+## Tấm bạt
 
-"Có phải lỗi của tôi đâu," người thủy thủ thấp nói.
+Thư từ cũng sợ nước như tất, nên người ta căng một tấm bạt che số thư trên chiếc thuyền thứ hai. Tấm bạt là hình chữ nhật, căng trên mấy cây sào còn đang được dời chỗ. Cuối cùng bạt sẽ rộng 2 mét và dài 1,5 mét, tức là 3 mét vuông. Còn hôm nay bạt vẫn quá lớn, rộng 2,3 mét và dài 1,7 mét. Trong các hình, chiều rộng đi từ trái sang phải, chiều dài đi từ dưới lên trên.
 
-Họ đứng trước đống bao thư từ sáu giờ sáng. Hai mươi bao nằm bên trái, hai mươi bao nằm bên phải, một bao nằm chính giữa, và chẳng ai muốn nó về phía mình. Cuối cùng bác Palsev cắp cái bao vào nách, mang sang thuyền thư rồi ngồi lên. Thế là thuyền thư có hai mươi mốt bao, sà lan có hai mươi bao, và hôm ấy là thứ Năm.
+Oliver tính nhẩm sai số. Chiều rộng sai 0,3 và chiều dài sai 0,2, vậy diện tích sai $0{,}3\cdot0{,}2=0{,}06$ mét vuông. Chẳng đáng là bao. Rồi cậu nhân $2{,}3\cdot1{,}7=3{,}91$. Diện tích sai những 0,91.
 
-Hai người thủy thủ cầm sào sang sà lan. Thế là chẳng còn ai chống thuyền thư, nên bác Palsev phải đốt cái máy hơi nước nhỏ trong thuyền. Bác không thích thế. Nó ăn than, và chẳng bao giờ cười chuyện gì. Oliver sang sà lan, vì phải có người xướng số các sợi thừng. Alice và giáo sư ở lại với bác Palsev. Euclid ngắm tấm ván giữa hai con thuyền một hồi lâu, rồi chọn con thuyền có bếp lò.
+Bấy nhiêu diện tích ở đâu chui ra? Phải vẽ ra mới thấy. So với tấm bạt khi đã căng xong, tấm bạt hôm nay thừa ra hai **dải mép**, một dải ở trên và một dải ở bên cạnh.
 
-Ở quãng cạn, thừng ngang sông được đếm lại từ một, vì đèn ở đây khác. Mỗi sợi thừng treo *hai* ngọn. Dòng sông đã đào hai cái rãnh vào lòng cát, và giữa hai rãnh là một dải cát dài, chỉ thấp hơn mặt nước một chút. Rãnh bên trái dành cho thuyền thư, rãnh bên phải dành cho sà lan.
+![Hình 4. Tấm bạt hôm nay và tấm bạt khi đã căng xong. Sai số là hai dải mép dài. Riêng cái góc thì chỉ có 0,06.](figs/04-vi.svg)
 
-"Tôi muốn có một sợi dây giữa hai thuyền," bác Palsev nói. "Bảy mét, từ mạn tôi sang mạn các anh, và năm cái đèn lồng trên đó. Thế thì tôi thấy được dải cát, và thấy được các anh. Nhưng đèn lồng bằng thủy tinh. Hai thuyền xa nhau quá bảy mét thì dây đứt. Gần nhau dưới năm mét thì dây chùng xuống, và đèn đi bơi."
+Dải 1, ở mép trên, rộng 2,3 và dài 0,2. Dải 2, ở mép bên, rộng 0,3 và dài 1,5. Bây giờ ta đặt chữ cho các con số. Chiều rộng hôm nay là $a_n=2{,}3$, lúc căng xong là $a=2$. Chiều dài hôm nay là $b_n=1{,}7$, lúc căng xong là $b=1{,}5$. Khi đó
 
-"Vậy là sáu ạ," Oliver nói.
+$$a_nb_n-ab=a_n(b_n-b)+b(a_n-a),$$
 
-"Sáu là vừa ý tôi. Hơn kém một mét thì tôi chịu được. *Từ sợi thừng nào trở đi thì tôi treo được đèn?*"
+$$3{,}91-3=2{,}3\cdot0{,}2+1{,}5\cdot0{,}3=0{,}46+0{,}45=0{,}91.$$
 
-## Nửa cho bên này, nửa cho bên kia
+Rồi người ta dời dần mấy cây sào, để $a_n$ đi về $a$ và $b_n$ đi về $b$. Hai dải mép có biến mất không? Dải 2 có chiều dài cố định là $b$, còn chiều rộng co về 0, nên sẽ mất dần. Dải 1 thì khó hơn. Chiều dài của dải co về 0, nhưng chiều rộng $a_n$ lại thay đổi từng ngày. Liệu chiều rộng có lớn nhanh đến mức dải ấy chẳng bao giờ nhỏ đi không?
 
-Oliver xướng các vạch, Alice ghi lại. Ở sợi thừng thứ nhất, thuyền thư ở vạch 4, rồi ở 10, ở 6,67 và ở 9. Sà lan ở 20, ở 11, ở 16 và ở 12,5.
+Tấm thảm của truyện trước giúp ta ở chỗ này. Dãy có giới hạn thì bị chặn, nên $a_n$ mãi mãi nhỏ hơn một con số cố định nào đó, chẳng hạn 5 mét. Khi ấy diện tích dải 1 không quá 5 lần chiều dài của dải. Ai muốn diện tích dưới 0,01 thì chờ đến khi chiều dài dưới $\frac{0{,}01}{5}=0{,}002$, và ngày ấy sẽ đến, vì chiều dài dần tới 0. Vậy diện tích tấm bạt mỗi ngày đi về diện tích lúc căng xong:
 
-| Thừng | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|
-| Thuyền thư | 4 | 10 | 6,67 | 9 | 7,2 | 8,67 |
-| Sà lan | 20 | 11 | 16 | 12,5 | 15,2 | 13 |
-| Khoảng giữa | 16 | 1 | 9,33 | 3,5 | 8 | 4,33 |
+$$\lim(a_nb_n)=\lim a_n\cdot\lim b_n.$$
 
-Ở sợi thứ hai, giữa hai thuyền chỉ còn một mét, và hai người thủy thủ phải lấy chân đẩy thuyền thư ra. Đến sợi thứ ba thì họ phải gào lên mới nghe thấy nhau.
+Không có tấm thảm thì hỏng. Hãy lấy một dải dài $n$ mét và rộng $\frac1n$ mét. Dải mỏng đến mức nào cũng được, mà ngày nào diện tích cũng bằng 1.
 
-"Không bao giờ được đâu!" Oliver gào. "Thuyền bên ấy lắc, thuyền bên này cũng lắc, mà lúc nào cũng ngược nhau! *Một* con thuyền không đứng yên được đã đủ khổ rồi. Sợi dây thì chịu cả hai. Nó lãnh mọi cái sai của bên ấy và mọi cái sai của bên này!"
+![Hình 5. Những dải mỗi lúc một mỏng hơn và dài hơn. Chiều rộng dần tới 0, chiều dài không bị chặn, và diện tích vẫn là 1.](figs/05-vi.svg)
 
-Điều đó thì cậu nói đúng. Thuyền thư đi về 8, và ở sợi thừng số $n$ nó còn lệch 4 chia cho $n$. Sà lan đi về 14, và nó lệch 6 chia cho $n$. Khi bên này sang trái thì bên kia sang phải. Mỗi thuyền rồi sẽ yên. Khoảng ở giữa có yên theo không, hay hai cái sai nhỏ cứ cộng lại mãi thành một cái sai to? Bạn nghĩ sao?
+## Chia nồi súp
 
-Alice nhìn sợi dây. Nó nằm thành cuộn trên sàn thuyền, năm cái đèn lồng đứng xung quanh.
+Bữa trưa có 12 lít súp. Cái muôi múc được $b_n$ lít, vì ông đầu bếp vẫn còn đang gõ lại cho đúng cỡ. Muôi nửa lít thì được $\frac{12}{0{,}5}=24$ suất. Muôi nhỏ hơn một chút, 0,4 lít, thì được 30 suất.
 
-"Nó phải gần đến bao nhiêu nhỉ?" cô nói. "Bác Palsev bảo một mét. Đấy là cho sợi dây." Cô như đang nói với chính mình. "Nhưng sợi dây có làm được gì đâu. Nó chỉ treo ở đấy thôi. Vậy mình phải hỏi *hai con thuyền*. Mà nếu xin mỗi bên một mét thì có khi thành hai mét." Cô đưa hai tay lên miệng làm loa. "ANH OLIVER! NỬA MÉT! TỪ SỢI THỪNG NÀO THÌ BÊN ẤY LUÔN CÁCH MƯỜI BỐN CHƯA ĐẾN NỬA MÉT?"
+Nhưng nếu cái muôi co dần về 0 thì số suất chạy đi mất hút. Với muôi 0,01 lít sẽ có 1200 suất, và mỗi vị khách được một cái thìa hơi ướt.
 
-Phải đợi một lúc. Trong sương mù nghe rõ ba người đang cùng làm một phép chia.
+![Hình 6. 12 lít súp chia được bao nhiêu suất. Quanh 0,5 lít đường cong đi êm. Gần 0, đường cong vọt ra khỏi hình.](figs/06-vi.svg)
 
-"TỪ SỢI MƯỜI BA!"
+Kết quả của phép chia gọi là **thương**. Với thương thì có một điều kiện: giới hạn của mẫu số phải **khác 0**. Có điều kiện ấy rồi, mẫu số sẽ tự tránh xa số 0. Nếu $b_n$ đi về 0,5 thì từ một ngày nào đó $b_n$ cách 0,5 dưới 0,25, tức là lớn hơn 0,25.
 
-"Bên mình thì từ sợi số 9 đã cách tám chưa đến nửa mét," Alice nói. "Vậy ta đợi sợi đến sau. Từ sợi 13 trở đi, mỗi thuyền lệch chưa đến nửa mét. Hai thuyền có cùng lệch về phía xấu nhất thì cũng mặc. Nửa với nửa là một. Không thể hơn được."
+Khi ấy cái muôi sai một chút thì $\frac1{b_n}$ cũng chỉ sai một chút, vì
 
-Bác Palsev liếc nhìn cô. Rồi bác rút bao diêm trong áo dầu ra.
+$$\frac1{b_n}-\frac1{0{,}5}=\frac{0{,}5-b_n}{0{,}5\,b_n},$$
 
-Đến sợi thừng 13 họ treo đèn lồng lên. Sợi dây đung đưa một chút, rồi ít hơn một chút. Năm đốm vàng xếp hàng trên dải cát.
+mà mẫu số ở vế phải luôn lớn hơn $0{,}5\cdot0{,}25=0{,}125$. Vậy sai số của $\frac1{b_n}$ không quá 8 lần sai số của cái muôi, và cũng dần tới 0. Chia cho $b_n$ tức là nhân với $\frac1{b_n}$, mà phép nhân thì ta đã biết làm. Do đó
 
-![Hình 1. Quãng cạn. Sợi dây với năm cái đèn lồng treo giữa hai con thuyền, và bên dưới nó là cát.](figs/1-rope.svg)
+$$\lim\frac{a_n}{b_n}=\frac{\lim a_n}{\lim b_n},\qquad\text{nếu }\lim b_n\ne0.$$
 
-"Sợi mười một là đủ rồi," một giọng nói vọng ra từ sương mù. Oliver đã tính tiếp. "Lúc ấy hai thuyền chưa cùng lệch hết mức. Đến sợi mười một thì đã chưa đến một mét."
+## Nhờ thế ta được gì
 
-"Anh có hỏi em sợi đầu tiên đâu?" Alice gọi.
+Có những quy tắc này rồi, phần lớn trường hợp ta khỏi cần đến tấm thẻ cược. Trong giấy tờ của bà Palsev có một dãy trông rất khó chịu:
 
-Bên sà lan im lặng một thoáng.
+$$c_n=\frac{3n^2+n}{n^2+5}.$$
 
-"Nửa mét," Oliver gọi. "Cho sợi dây."
+Cả tử số lẫn mẫu số đều lớn lên mãi, không bị chặn, nên chưa thể dùng ngay quy tắc chia. Bà Palsev chia cả tử lẫn mẫu cho $n^2$, và phân số không đổi:
 
-"Vậy một phần tư cho bên anh, một phần tư cho bên em. Mười bảy và hai mươi lăm. Tức là từ sợi hai mươi lăm."
+$$c_n=\frac{3+\frac1n}{1+\frac5{n^2}}.$$
 
-"Một hạt anh túc!"
+Bây giờ thứ gì cũng có giới hạn. Phân số $\frac1n$ dần tới 0. Theo quy tắc nhân, $\frac5{n^2}=5\cdot\frac1n\cdot\frac1n$ cũng dần tới 0. Vậy tử số đi về 3, mẫu số đi về 1, mà 1 thì khác 0. Dãy đi về $\frac31=3$.
 
-"Nửa hạt cho bên anh," Alice gọi, "nửa hạt cho bên em."
+| $n$ | 1 | 10 | 100 | 1000 |
+|---|---|---|---|---|
+| $c_n$, làm tròn | 0,67 | 2,952 | 3,0085 | 3,001 |
 
-Cậu thò tay vào túi, sờ chiếc phong bì nhỏ. Nửa hạt anh túc. Cậu không nghĩ là *cả thứ ấy* cũng chia được. Nhưng tất nhiên là chia được, vì nó chỉ là một con số.
+Ở đây không thấy $\varepsilon$, cũng không thấy $N$. Ta đã dùng hai chữ ấy một lần để chứng minh các quy tắc, và một lần là đủ.
 
-![Hình 2. Phía trên là thuyền thư và sà lan ở các sợi thừng từ 1 đến 24. Phía dưới là khoảng giữa hai thuyền. Mỗi thuyền được một dải nửa mét về mỗi bên, còn sợi dây được một dải một mét. Từ sợi thừng 13 trở đi, tất cả đều nằm trong dải.](figs/2-halves.svg)
+## Quy tắc chỉ đọc theo một chiều
 
-## Một góc bằng quyển vở
+Sang tuần sau, tối nào cũng có một chiếc tàu hơi nước đi qua, làm cả hai thuyền chao theo sóng. Thuyền thư nhảy qua nhảy lại giữa mét 12 và mét 16, thuyền thứ hai giữa mét 24 và mét 28, cùng một nhịp. Oliver nhìn sợi dây. Lần nào cũng đúng 12 mét.
 
-Đến sợi thừng 30 thì tuyết rơi, và tuyết kêu xèo xèo trên mấy cái đèn lồng.
+![Hình 7. Cả hai thuyền đều nhảy, mà lần nào sợi dây cũng dài 12 mét. Sợi dây có giới hạn, còn hai thuyền thì không.](figs/07-vi.svg)
 
-"Căng bạt lên," bác Palsev nói.
+Vậy dây nằm yên chưa chứng tỏ thuyền nằm yên. Quy tắc nói rằng: **nếu** cả hai phần có giới hạn thì tổng của chúng có giới hạn. Quy tắc không nói gì về chiều ngược lại. Trước khi viết $\lim a_n+\lim b_n$, phải biết chắc hai giới hạn ấy tồn tại. Nếu không thì tổng ấy chẳng có nghĩa gì.
 
-Tấm bạt được luồn dây, căng giữa hai con thuyền như một mái nhà. Một cạnh của nó là khoảng giữa hai thuyền, và cạnh ấy đang đi về sáu mét. Cạnh kia chạy dọc theo mạn thuyền, và ở đấy người thủy thủ thấp cứ kéo dây, mỗi lần kéo một ít hơn. Cạnh ấy đi về bốn mét. Vậy rốt cuộc sẽ cần hai mươi bốn mét vuông bạt. Phần thừa phải gấp lại, không thì tuyết sẽ đọng vào đó.
+## Con đường đã đi
 
-Ở sợi thừng 33, một cạnh dài 6,3 mét và cạnh kia dài 4,2 mét.
+![Hình 8. Từ một nửa sai số đến các quy tắc tính giới hạn.](figs/08-vi.svg)
 
-"Thế là thừa bao nhiêu?" bác Palsev hỏi.
+Thuyền nào cũng lắng dần về một chỗ thì sợi dây cũng vậy, vì sai số cho phép có thể đem chia. Phép nhân cũng dùng được, vì dãy có giới hạn thì không thể chạy mất. Phép chia dùng được khi mẫu số không đi về 0.
 
-"Gần như chẳng thừa gì ạ," Oliver nói. Cậu vừa đi qua tấm ván sang xin ít súp. "Một cạnh lệch 0,3 và một cạnh lệch 0,2. Phải nhân lên. Vậy là 0,06." Cậu lấy hai tay ướm cho mọi người xem. Đó là một góc to chừng quyển vở học sinh.
-
-Người thủy thủ thấp gấp lại một góc to chừng quyển vở học sinh. Chẳng ăn thua gì. Một đống tuyết trượt từ giữa tấm bạt xuống nồi súp.
-
-Alice kéo căng tấm bạt ở đúng bốn mét. Phía ấy thừa ra một dải chỉ rộng bằng gang tay, nhưng dài bằng *cả cái mái*. Rồi cô kéo cạnh kia về sáu mét. Ở đấy cũng thừa ra một dải.
-
-"Không phải một góc đâu," cô nói. "Là hai cái dải. Cái góc chỉ là chỗ hai dải chồng lên nhau thôi."
-
-Họ đo. Một dải 6,3 nhân 0,2, dải kia 4 nhân 0,3. Cộng lại là 2,46 mét vuông, và từng ấy chỗ thì chứa được khối tuyết.
-
-"Rồi sao nữa?" Oliver hỏi. "Có khi nào nó vừa khít không?"
-
-"Hai cái dải không dài thêm được," Alice nói chậm rãi. "Hay ở chỗ ấy. Dải này dài nhất cũng chỉ bằng sợi dây, mà sợi dây dài bảy mét. Chúng chỉ mỏng đi thôi." Cô nhìn anh. "Chính là chỗ rơm của anh hôm qua đấy. Một dải dài mà *không có* bề rộng thì chẳng là gì cả."
-
-Oliver thấy rằng chỗ rơm ấy chỉ là của cậu một phần, vì chính cô mới là người đo. Nhưng cậu tự tay gấp hai cái dải, gấp dải này rồi gấp dải kia, và lần này nồi súp vẫn là nồi súp.
-
-![Hình 3. Tấm bạt nhìn từ trên xuống, các số viết với dấu chấm thập phân. Phần cần dùng là 6 nhân 4. Phần thừa không phải một góc nhỏ mà là hai dải, và cái góc thuộc về một trong hai dải ấy. Hai dải được vẽ rộng hơn thật.](figs/3-cloth.svg)
-
-## Một sợi dây rất yên
-
-Sau sợi thừng 300, Oliver chẳng còn việc gì để làm. Không ai cần nghe các vạch nữa, vì chỉ việc nhìn mấy cái đèn lồng. Chúng treo ở đấy như trong phòng khách. Không cái nào nhúc nhích. Cậu ghi vào sổ *tất cả đều yên*, rồi ghi lại lần nữa.
-
-"Trà có hay đi dạo không cháu?" giáo sư hỏi sau lưng cậu.
-
-Ông đã đặt tách trà lên nắp bếp lò. Nó trượt sang trái. Nó lịch sự đợi ở đấy một lúc. Rồi nó trượt sang phải.
-
-Oliver nhìn đèn lồng. Yên. Cậu nhìn tách trà. Cậu nhìn qua mạn thuyền, nơi cả tiếng đồng hồ rồi cậu không nhìn, và thấy vạch trên sợi thừng tới: 10. Ở sợi trước đó họ đã ở 6. Sáu, mười, sáu, mười. "SÀ LAN ƠI!" cậu hét. "CÁC BÁC ĐANG Ở ĐÂU?"
-
-"MƯỜI SÁU!" người thủy thủ cao hét lại. "TRƯỚC ĐÓ MƯỜI HAI! TƯỞNG CẬU BIẾT RỒI!"
-
-Mười hai trừ sáu là sáu. Mười sáu trừ mười là sáu. Hai cái rãnh đâu có yên. Chúng lắc từ bên này sang bên kia, chẳng bớt đi chút nào, nhưng chúng lắc *cùng nhau*. Sợi dây không hề hay biết.
-
-Rồi đáy thuyền thì biết. Có một tiếng động dài, êm và khó nghe, và mọi thứ không buộc đều đi về phía mũi. Thuyền thư đã ngồi lên cát.
-
-Mất một giờ mới đưa được nó ra. Người thủy thủ cao đẩy, còn người thủy thủ thấp chỉ chỗ đẩy. Không ai bị sao cả. Chỉ có ngọn đèn lớn trên cột buồm bị một vết nứt chạy dọc mặt kính từ trên xuống dưới. Bác Palsev nhìn vết nứt khá lâu, và không nói gì về nó.
-
-"Thế mà cháu ghi là *tất cả đều yên*," Oliver nói.
-
-"Thì đúng là yên," bác Palsev nói. "Cháu hỏi sợi dây xem *sợi dây* thế nào mà." Bác kéo sụp mũ xuống trán. "Lần sau hãy hỏi mấy con thuyền."
-
-::: {.play #half-each}
-![](figs/play-still.svg)
-
-**Chia mức gần.** Sợi dây cần một mức gần, và bạn chia mức ấy cho hai con thuyền. Trò chơi cho biết từ sợi thừng nào mỗi thuyền hứa được phần của mình, và sợi đến sau mới tính. Chia đôi có phải là cách tốt nhất không? Có ba cặp thuyền. Trong một cặp, sợi dây yên mà không con thuyền nào yên. Trên giấy, hai người mỗi người đẩy một đồng xu dọc theo cái thước, còn người thứ ba chỉ nhìn khoảng giữa hai đồng xu.
-:::
+Đến tối, sương xuống. Sương dày đến nỗi Oliver không nhìn thấy cái thìa mình vừa rửa xong. Đâu đó ngoài kia, thuyền thư đang ngược luồng, không đèn đóm, ở giữa hai chiếc thuyền khác. Các quy tắc trong truyện này cần biết giới hạn của từng phần, mà về một con thuyền không ai trông thấy thì chẳng ai nói được điều gì. Hay là vẫn nói được?
 
 ## Bí mật toán học
 
-Nếu $a_n\to a$ và $b_n\to b$ thì ta tính với các giới hạn y như tính với các số hạng:
+> Cho $a_n\to a$ và $b_n\to b$, và cho $c$ là một số cố định. Khi đó
+>
+> $$a_n+b_n\to a+b,\qquad a_n-b_n\to a-b,$$
+>
+> $$c\,a_n\to c\,a,\qquad a_nb_n\to ab,$$
+>
+> $$\frac{a_n}{b_n}\to\frac ab,\qquad\text{nếu }b\ne0\text{ và }b_n\ne0\text{ với mọi }n.$$
 
-$$a_n+b_n\to a+b,\qquad a_n-b_n\to a-b,\qquad a_nb_n\to ab,\qquad \frac{a_n}{b_n}\to\frac ab .$$
+Quy tắc cho $c\,a_n$ là quy tắc nhân với một cạnh không bao giờ đổi. Điều kiện "$b_n\ne0$ với mọi $n$" có mặt vì thương nào cũng phải tính được. Khi $b\ne0$ thì chỉ hữu hạn số $b_n$ có thể bằng 0, như với cái muôi. Ta bỏ những số ấy ra, và giới hạn không đổi.
 
-Điều cuối cùng chỉ đúng khi $b\ne0$ và không có $b_n$ nào bằng 0.
+Cách đọc ký hiệu: $a_n\to a$ cùng nghĩa với $\lim a_n=a$. Chữ $a$ không có số nhỏ bên dưới là giới hạn, một số cố định. Dấu $\ne$ đọc là "khác".
 
-Chứng minh cho tổng chính là câu Alice hét qua mặt nước. Có người nói ra một $\varepsilon$ cho tổng. Ta xin mỗi dãy $\frac{\varepsilon}{2}$ và nhận được hai chỉ số $N_1$ và $N_2$. Từ chỉ số đến sau trở đi,
+**Chứng minh cho tổng.** Cho $\varepsilon>0$. Từ một $N_1$ nào đó trở đi, $|a_n-a|<\frac\varepsilon2$. Từ một $N_2$ nào đó trở đi, $|b_n-b|<\frac\varepsilon2$. Kể từ số lớn hơn trong hai số ấy,
 
 $$|(a_n+b_n)-(a+b)|\le|a_n-a|+|b_n-b|<\frac\varepsilon2+\frac\varepsilon2=\varepsilon.$$
 
-Chứng minh cho tích là tấm bạt:
+**Chứng minh cho tích.** Dãy $(a_n)$ bị chặn, nên $|a_n|\le B$ với một số $B>0$. Hai dải mép cho ta
 
-$$a_nb_n-ab=a_n(b_n-b)+b(a_n-a).$$
+$$|a_nb_n-ab|\le B\,|b_n-b|+|b|\,|a_n-a|.$$
 
-Có hai cái dải. Bề rộng của cả hai đều đi về 0. Chiều dài của dải thứ hai thì cố định. Chiều dài của dải thứ nhất có thay đổi, nhưng nó không vượt quá một mức nào đó, vì mọi dãy hội tụ đều bị chặn. Chỗ rơm trong truyện trước dùng để làm việc này.
+Từ một ngày nào đó trở đi, $|b_n-b|<\frac{\varepsilon}{2B}$ và $|a_n-a|<\frac{\varepsilon}{2|b|+1}$. Khi đó dải nào cũng nhỏ hơn $\frac\varepsilon2$. Số $1$ dưới mẫu có mặt chỉ vì $b$ có thể bằng 0, mà không ai chia được cho 0.
 
-Với thương thì $b_n$ không được đến gần 0. Nếu $b\neq0$ thì từ một chỉ số nào đó trở đi, $b_n$ luôn cách 0 hơn một nửa $|b|$, nên $\frac1{b_n}$ không thể lớn quá một mức nào đó. Nếu $b=0$ thì không ai hứa gì cả.
+**Thương.** Chỉ cần xét $\frac1{b_n}$, vì $\frac{a_n}{b_n}=a_n\cdot\frac1{b_n}$. Từ một ngày nào đó trở đi $|b_n|>\frac{|b|}2$, và khi ấy
 
-> Mọi quy tắc này đều bắt đầu bằng "nếu cả hai có giới hạn".
+$$\left|\frac1{b_n}-\frac1b\right|=\frac{|b_n-b|}{|b_n|\,|b|}\le\frac{2}{|b|^2}\,|b_n-b|.$$
 
-Không thể đọc ngược chúng. Sợi dây đã yên, còn hai con thuyền thì không.
+Thừa số đứng trước là một số cố định, nên cả vế phải dần tới 0.
 
-## Câu đố
+## Sổ tay của Alice
 
-1. Hai con thuyền ở $a_n=5+\dfrac3n$ và $b_n=9-\dfrac2n$. Khoảng giữa chúng đi về đâu? Có người đòi một phần mười mét cho khoảng ấy. Bạn xin mỗi thuyền bao nhiêu, và bạn nói sợi thừng nào?
-2. $\dfrac{2n^2+n}{n^2+3}$ đi về đâu? Phần trên không yên, phần dưới cũng không yên. Phải làm gì trước khi dùng các quy tắc?
-3. Hãy tìm hai dãy không yên mà *tích* của chúng lại yên.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Giới hạn của tổng và hiệu | Mỗi thuyền một nửa sai số | Tính từng phần một |
+| Giới hạn của tích | Hai dải mép của tấm bạt | Thấy sai số của một tích nằm ở đâu |
+| Tấm thảm trong phép nhân | Dải dài $n$ và rộng $\frac1n$ | Biết vì sao cả hai giới hạn phải tồn tại |
+| Giới hạn của thương | Cái muôi không được co về 0 | Xem mẫu số trước đã |
+| Chia cho lũy thừa cao nhất | $\frac{3+1/n}{1+5/n^2}$ | Đổi một phân số có tử và mẫu lớn mãi thành những phần có giới hạn |
+| Chỉ một chiều | Hai thuyền nhảy mà dây vẫn yên | Khỏi tách một giới hạn ra những phần không có |
 
-::: answers
-**1.** Nó đi về $9-5=4$. Hãy xin mỗi thuyền một phần hai mươi. Thuyền thứ nhất hứa được từ sợi 61, thuyền thứ hai từ sợi 41, vậy hãy nói 61. Thật ra từ 51 đã đủ. **2.** Chia cả trên lẫn dưới cho $n^2$. Ta được $\dfrac{2+\frac1n}{1+\frac3{n^2}}$, và bây giờ cả hai phần đều có giới hạn, trên là 2, dưới là 1. Vậy nó đi về 2. Với $n=10$ nó bằng khoảng 2,039, và với $n=100$ khoảng 2,009. **3.** Chẳng hạn 2, $\frac12$, 2, $\frac12$, cứ thế, và $\frac12$, 2, $\frac12$, 2, cứ thế. Tích luôn bằng 1. Hai dãy ấy lắc cùng nhau, như hai cái rãnh.
+## Thử nghĩ xem
+
+1. Sợi dây đi về 12 và thuyền thư đi về 14. Thuyền thứ hai có chắc chắn có giới hạn không?
+2. Dãy $\frac{5n+1}{n^2}$ đi về đâu? Còn với $\frac{n^2}{5n+1}$, phép thử của truyện trước cho biết điều gì?
+3. Oliver tách $n\cdot\frac1n$ thành "giới hạn của $n$ nhân với 0, vậy bằng 0". Sai ở đâu?
+
+::: {.answers}
+**Lời giải.** 1. Có. Thuyền thứ hai bằng thuyền thư cộng với sợi dây, $b_n=a_n+(b_n-a_n)$. Cả hai phần có giới hạn nên tổng có giới hạn: $14+12=26$. 2. Chia cho $n^2$: $\frac{5/n+1/n^2}{1}\to\frac01=0$. Phân số kia không bị chặn: vì $5n+1\le6n$ nên phân số ấy ít nhất là $\frac n6$. Vậy dãy đó không có giới hạn. 3. Dãy $n$ không có giới hạn, nên không được dùng quy tắc nhân. Kết quả đúng là 1, vì số hạng nào cũng bằng 1.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chẳng dòng sông nào đào được hai cái rãnh lắc cùng nhau thật khớp, và cũng chẳng cái rãnh nào theo quy tắc "4 chia cho $n$". Một sợi dây bảy mét giữa hai con thuyền còn kéo cả hai lại, nên chúng không lắc tự do được. Trong truyện, sợi dây cứ treo đó như thể nó không nặng chút nào. Và một mái bạt buộc vào hai con thuyền đang lắc thì không phải hình chữ nhật. Trong phép tính nó là hình chữ nhật, và ở đó hai cái dải là hoàn toàn chính xác.
+**Người họ hàng giàu có và một giải thưởng.** Simon Lhuilier sinh ở Geneva năm 1750. Một người họ hàng hứa để lại cho ông cả một gia tài nếu ông chịu theo nghề trong nhà thờ. Ông từ chối, vì ông muốn làm toán. Về sau ông làm gia sư ở Ba Lan. Năm 1784, Viện Hàn lâm ở Berlin treo giải cho một lý thuyết rõ ràng về vô hạn trong toán học, và Lhuilier đoạt giải. Bài luận của ông được in năm 1786. Trong đó, ở trang 31, có ký hiệu "lim." với một dấu chấm phía sau.
 
-## Trên bến tàu
-
-Quãng cạn hết ở sợi thừng 400, và sau đó nước lại sâu và đen. Họ buộc thuyền vào hai cái cọc. Tuyết đã ngừng, và hai người thủy thủ dạy Alice một bài hát về chuyện làm chung.
-
-::: verse
-| Hai thuyền chung một sợi dây,
-| mỗi thuyền xin nửa, đợi ngày muộn hơn.
-| Nửa kia chớ có giận hờn,
-| gộp vào vừa đủ, chẳng cơn cớ gì.
-| Dây im, chớ vội khen chi,
-| đôi thuyền có thể cùng đi một vòng.
-| Cùng sang phải, trái, song song,
-| đèn treo phẳng lặng mà lòng chẳng yên.
-:::
-
-Hát xong họ cãi nhau xem ngày mai ai lái sà lan, vì từ đây đã có chỗ mà lái. Họ cãi đến lúc súp nguội. Thế là bác Palsev cởi dây chiếc thuyền chèo nhỏ vẫn treo sau thuyền thư từ đầu đến giờ, rồi cho người thủy thủ thấp ngồi vào đó, cùng sáu bao thư và một cái đèn lồng.
-
-"Một thuyền bên trái tôi, một thuyền bên phải tôi," bác nói. "Ba thuyền đi ngang nhau. Thế thì không ai lạc được."
-
-"Còn ai đi giữa ạ?" Alice hỏi.
-
-"Người có bao nặng nhất và ngọn đèn sáng nhất." Bác Palsev ngước nhìn cột buồm, nơi vết nứt chạy qua ánh sáng như một sợi tóc. Bác không nói tiếp.
-
-Xung quanh yên lặng. Nếu nín thở, người ta nghe thấy ở tận phía trước có thứ gì không yên lặng. Nó nghe như một đường phố, hay như rất nhiều người cùng nói *suỵt*.
-
-"Cái gì thế ạ?" Oliver thì thầm.
-
-"Đập tràn," bác Palsev nói. "Trước đập có một thanh xà nổi chắn ngang sông, để không ai trôi vào đó. Trên thanh xà có một khe hở, và khe rộng bốn mét." Bác ngồi xuống cái bao thứ bốn mươi mốt. "Ta phải đi trúng cái khe ấy."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người gia sư viết chữ "lim"**
-
-Simon Lhuilier quê ở Genève, và suốt mười một năm ông làm gia sư trong lâu đài của một hoàng thân Ba Lan ở Pulawy. Năm 1784, Viện Hàn lâm Berlin treo một giải thưởng. Viện muốn có một nền móng vững cho phép tính mới, một lý thuyết tốt về cái vô hạn trong toán học. Lhuilier gửi đến một bài luận xây trên khái niệm giới hạn. Ông đoạt giải, và năm 1786 bài ấy được in ở Berlin. Trong đó có những định lý đầu tiên về giới hạn trông giống như ngày nay. Trong đó cũng có ký hiệu mà ta vẫn viết: "lim". Ông đã tập trước rồi. Cuốn sách giáo khoa tiếng Ba Lan của ông, in năm 1780, đã có một mục về giới hạn.
-
-*Nguồn: "Simon Antoine Jean Lhuilier", MacTutor History of Mathematics, Đại học St Andrews.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Hai con tàu, một tấm lưới**
-
-Có những tấm lưới đánh cá do hai con tàu cùng kéo, mỗi tàu một bên. Người ta gọi đó là kéo lưới đôi. Miệng lưới mở rộng bao nhiêu là tùy khoảng cách giữa hai tàu. Vậy nên thuyền trưởng phải canh khoảng cách ấy, chứ không chỉ canh đường đi của tàu mình. Họ đọc nó trên ra-đa, hoặc căng một sợi dây giữa hai tàu. Tàu hiện đại có hệ thống điện tử để làm việc này. Lưới có khi rất lớn, rộng tới 240 mét. Với tấm lưới, hai con tàu đang ở đâu không quan trọng. Quan trọng là chúng cách nhau bao xa.
-
-*Nguồn: Seafish, Fishing Gear Database, "Pelagic Pair Trawl", seafish.org.*
-:::
-
-::: links
-**Truyện sau:** 2.5, *Con thuyền kẹp giữa hai thuyền*. Ngọn đèn tắt, và Oliver phải mở khe cho một con thuyền mà cậu không nhìn thấy.
-
-**Quay lại:** 2.3, *Không thể cập hai bến*. Chỗ rơm trong truyện ấy ở đây giữ cho tấm bạt khỏi tuột.
-
-**Bưu thiếp từ ga A3** (Nhóm): *"Alice thân mến, trong phòng khiêu vũ của chúng tôi có hai người nhảy với nhau, cả tối luôn cách nhau đúng một bước. Ở đây chẳng ai bảo là họ đứng yên. Edmund & Sons, chi nhánh Phòng Khiêu Vũ."*
-
-**Trong Math3 Handbook:** N1, mục 2.4, định lý `thm:limit-algebra`, ví dụ `ex:seq-rational-limit`, lỗi thường gặp `pit:seq-algebra-needs-limits`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Simon Antoine Jean Lhuilier", và J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics Archive, University of St Andrews.*
