@@ -7,24 +7,24 @@ from sums import GOLD, ROOT, WHEELS
 GREEN, BRASS = '#398d76', '#b58b45'
 TEXT = {
     'en': dict(
-        cut='cut edge', side='short edge', bits=['first bit', 'second bit', 'third bit'], two='2 times', once='1 time', little='Too Little', much='Too Much', floor='floor',
-        again='the same shape again', long='long side √2 + 1', short='1', here='√2', gap='gap', square='square', gold='long side φ',
-        road=[('Half a tile', 'the cut edge is √2'), ('The same bit', 'comes back for ever'), ('Two bells', 'little, much, little'), ('The gap', '1 by both bottoms'), ('Any list', 'makes one number'), ('Only ones', 'the slowest tower')],
+        cut='cut edge', side='short edge', bits=['first bit', 'second bit', 'third bit'], two='2 times', once='1 time', **{'and': '+'}, little='Too Little', much='Too Much', floor='floor',
+        again='the same shape again', long='long side √2 + 1', short='1', here='√2', gap='gap', rest='φ − 1/2', gold='side φ', steps=['whole square without a strip: 1', 'the corner is taken away twice: + 1/4', 'blue square: 1 + 1/4 = 5/4', 'φ = 1/2 + √5/2'],
+        road=[('Half a tile', 'the cut edge is √2'), ('The same bit', 'comes back for ever'), ('Two bells', 'little, much, little'), ('The gap', '1 / (29 · 70)'), ('Any list', 'makes one number'), ('Only ones', 'the slowest tower')],
         titles=['A square tile cut from corner to corner, and three strips: the short edge fits once in the cut edge, and each bit twice in the one before',
                 'A rectangle with sides 1 and root of 2 plus 1. Two squares are cut off, and the piece that remains has the same shape',
                 'Points that jump below and above a level line and come nearer to it: 1, 3/2, 7/5, 17/12, 41/29',
                 'Three number lines, each one enlarged from the one above, with the root of 2 between two neighbours',
-                'A golden rectangle with squares that become smaller and turn round one point',
+                'A square with the side φ. A half strip on the right and one below are taken away, and a blue square with the side φ − 1/2 remains',
                 'Six steps: half a tile, the same bit, two bells, the gap, any list, only ones']),
     'vi': dict(
-        cut='đường cắt', side='cạnh ngắn', bits=['mẩu thứ nhất', 'mẩu thứ hai', 'mẩu thứ ba'], two='2 lần', once='1 lần', little='Thiếu', much='Thừa', floor='tầng',
-        again='lại đúng hình dáng ấy', long='cạnh dài √2 + 1', short='1', here='√2', gap='khe', square='hình vuông', gold='cạnh dài φ',
-        road=[('Nửa viên gạch', 'đường cắt dài √2'), ('Mẩu thừa cũ', 'cứ quay trở lại'), ('Hai quả chuông', 'thiếu, thừa, thiếu'), ('Cái khe', '1 chia cả hai mẫu'), ('Danh sách bất kỳ', 'cho đúng một số'), ('Toàn số một', 'tháp chậm nhất')],
+        cut='đường cắt', side='cạnh ngắn', bits=['mẩu thứ nhất', 'mẩu thứ hai', 'mẩu thứ ba'], two='2 lần', once='1 lần', **{'and': 'và'}, little='Thiếu', much='Thừa', floor='tầng',
+        again='lại đúng hình dáng ấy', long='cạnh dài √2 + 1', short='1', here='√2', gap='khe', rest='φ − 1/2', gold='cạnh φ', steps=['hình vuông lớn bớt một dải: 1', 'góc bị cắt hai lần: + 1/4', 'hình vuông xanh: 1 + 1/4 = 5/4', 'φ = 1/2 + √5/2'],
+        road=[('Nửa viên gạch', 'đường cắt dài √2'), ('Mẩu thừa cũ', 'cứ quay trở lại'), ('Hai quả chuông', 'thiếu, thừa, thiếu'), ('Cái khe', '1 / (29 · 70)'), ('Danh sách bất kỳ', 'cho đúng một số'), ('Toàn số một', 'tháp chậm nhất')],
         titles=['Viên gạch vuông cắt theo đường chéo, và ba dải: cạnh ngắn đặt được một lần trong đường cắt, mỗi mẩu đặt được hai lần trong mẩu trước',
-                'Hình chữ nhật có hai cạnh 1 và căn hai cộng 1. Cắt đi hai hình vuông, miếng còn lại có cùng hình dáng',
+                'Hình chữ nhật có hai cạnh 1 và căn bậc hai của 2 cộng 1. Cắt đi hai hình vuông, miếng còn lại có cùng hình dáng',
                 'Các điểm nhảy xuống dưới rồi lên trên một đường ngang và tiến gần đường ấy: 1, 3/2, 7/5, 17/12, 41/29',
                 'Ba trục số, trục sau phóng to từ trục trước, căn bậc hai của 2 nằm giữa hai giản phân cạnh nhau',
-                'Hình chữ nhật vàng với các hình vuông nhỏ dần, xoay quanh một điểm',
+                'Hình vuông cạnh φ. Cắt nửa dải bên phải và nửa dải phía dưới, còn lại hình vuông xanh cạnh φ − 1/2',
                 'Sáu bước: nửa viên gạch, mẩu thừa cũ, hai quả chuông, cái khe, danh sách bất kỳ, toàn số một']),
 }
 
@@ -48,7 +48,7 @@ def tile(t, num):
             s.rect(x0 + j * part * k, y0 + 24, part * k, 20, next_colour[i], INK, 1.2, opacity=.4)
         left = whole - times * part
         s.rect(x0 + times * part * k, y0 + 24, left * k, 20, SAND, INK, 1.2)
-        s.text(x0 + whole * k + 14, y0 + 40, f'{word}, + {rest}', at='start', size=15) if whole < 1.2 else s.text(x0 + whole * k, y0 + 62, f'{word}, + {rest}', at='end', size=15)
+        s.text(x0 + whole * k + 14, y0 + 40, f"{word} {t['and']} {rest}", at='start', size=15) if whole < 1.2 else s.text(x0 + whole * k, y0 + 62, f"{word} {t['and']} {rest}", at='end', size=15)
     return s
 
 
@@ -129,14 +129,22 @@ def glass(t, num):
 
 
 def gold(t, num):
-    s, h, x, y = Sheet(700, 310), 230, 160, 24
-    w = h * GOLD
-    spiral(s, x, y, w, h, 1, 8, (BRASS, BLUE, GREEN, ORANGE))
-    s.text(x + h / 2, y + h / 2 + 6, '1', size=22, bold=True)
-    s.text(x + h + (w - h) / 2, y + (w - h) / 2 + 6, '1', size=20, bold=True)
-    s.text(x + h + .19 * h, y + (w - h) + .19 * h + 6, '1', size=18, bold=True)
-    s.text(x + w / 2, y + h + 30, t['gold'])
-    s.text(x - 18, y + h / 2 + 6, '1')
+    """The square on the golden number: half a strip away on the right, half a strip away below."""
+    s, k, x, y = Sheet(700, 310), 150, 60, 24
+    side, half = GOLD * k, k / 2
+    s.rect(x, y, side, side, 'none', INK, 2)
+    s.rect(x, y, side - half, side - half, BLUE, INK, 1.5, opacity=.45)
+    s.rect(x + side - half, y, half, side - half, ORANGE, INK, 1.2, opacity=.35)
+    s.rect(x, y + side - half, side - half, half, ORANGE, INK, 1.2, opacity=.35)
+    s.rect(x + side - half, y + side - half, half, half, ORANGE, INK, 1.2, opacity=.8)
+    s.text(x + (side - half) / 2, y + (side - half) / 2 + 6, t['rest'], bold=True)
+    s.text(x + side - half / 2, y + (side - half) / 2 + 6, '1/2')
+    s.text(x + (side - half) / 2, y + side - half / 2 + 6, '1/2')
+    s.text(x + side - half / 2, y + side - half / 2 + 6, '1/4', bold=True)
+    s.text(x + side / 2, y + side + 26, t['gold'])
+    x1 = x + side + 40
+    for n, line in enumerate(t['steps']):
+        s.text(x1, y + 40 + 44 * n, line, at='start', bold=n == 3)
     return s
 
 

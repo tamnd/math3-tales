@@ -80,7 +80,7 @@ One can see the whole tower at a glance. Draw a rectangle that is $67$ long and 
 
 ## The recipe without paper
 
-You do not need strips. Take any number, write down its whole part and keep the rest. If there is a rest, divide $1$ by it, and begin again with the number that you get.
+Take any number, write down its whole part and keep the rest. If there is a rest, divide $1$ by it, and begin again with the number that you get.
 
 | Number | Whole part | Rest | $1$ divided by the rest |
 |---:|---:|---:|---:|
