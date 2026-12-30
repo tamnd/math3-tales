@@ -1,244 +1,201 @@
 ---
-title: Bí mật của con số không
+title: Bí mật của số 0
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Trưa thứ Bảy là họp chợ, và trước lúc ấy phải tìm lại hết những giá tiền mà mưa đã rửa trôi. Hai đứa trẻ giờ có một tờ mẫu đơn làm được việc đó. Ở quầy bánh, chúng phát hiện ra có những câu hỏi có vô số câu trả lời, và các câu trả lời ấy chỉ khác nhau bởi những thay đổi không ai nhận ra. Ông Edmund nghe chuyện ấy rất chăm chú, vì ông đã nhận làm mười giỏ quà, mà số mứt ông hứa lại nhiều hơn số mứt ông có.
+Cái cân trong vườn giáo sư Abel không đứng trên thứ gì cả. Đó chỉ là một chiếc đòn dài và nhẹ, có ba cái móc, hai móc ở hai đầu và một móc ở giữa, lơ lửng phía trên luống xà lách, cao ngang đỉnh đầu Oliver. Một quả bóng bay lớn buộc ở móc giữa nâng vừa đúng sức nặng của chiếc đòn, nên chiếc đòn cứ lơ lửng, không lên mà cũng không xuống.
+
+Trên cỏ có một hộp quả cân bằng sắt, quả nào cũng như quả nào, và một hộp bóng bay nhỏ. Mỗi quả bóng kéo lên mạnh đúng bằng một quả cân kéo xuống. Quả cân thì treo dưới móc. Bóng thì buộc dây vào móc, còn quả bóng nổi phía trên đòn. Giáo sư chỉ hỏi một câu. Treo gì lên các móc để chiếc đòn vẫn đứng yên?
+
+![Hình 1. Chiếc đòn lơ lửng. Móc trái treo x quả cân, móc phải treo y quả, móc giữa treo z quả.](figs/01-vi.svg)
+
+Oliver trả lời trước tiên. Cậu không treo gì bên trái, không treo gì bên phải, cũng không treo gì ở giữa. Chiếc đòn đứng yên. Cậu cúi chào luống xà lách.
+
+## Hai điều kiện để đứng yên
+
+Không ai bảo cậu sai được. Nhưng một chiếc đòn có thể mất thăng bằng theo hai kiểu, và cô bé Alice muốn viết cả hai ra giấy.
+
+Đòn có thể **nghiêng**. Chuyện này xảy ra khi một đầu nặng hơn đầu kia. Móc giữa không làm đòn nghiêng, vì móc ấy nằm đúng điểm mà đòn xoay quanh. Vậy hai đầu phải nặng như nhau: $x=y$, hay $x-y=0$.
+
+Đòn cũng có thể **bay lên hoặc chìm xuống**. Chuyện này xảy ra khi mọi thứ treo trên đó có tổng khác $0$. Vậy phải có $x+y+z=0$. Ở đây một quả bóng tính là $-1$, vì bóng làm ngược lại việc của quả cân.
+
+$$x-y=0,\qquad x+y+z=0.$$
+
+Vế phải lần nào cũng là $0$. Hệ có mọi vế phải bằng $0$ gọi là **hệ thuần nhất**. Hệ như thế lúc nào cũng có nghiệm, chính là nghiệm của Oliver: mọi ẩn đều bằng $0$. Người ta gọi đó là **nghiệm tầm thường**. Nghiệm này luôn đúng, và chẳng cho ta biết gì về chiếc đòn. Điều cần hỏi là ngoài ra còn nghiệm nào nữa.
+
+Alice thử. Cô treo một quả cân bên trái, đòn nghiêng. Cô treo thêm một quả bên phải, đòn nằm ngang lại nhưng từ từ chìm xuống luống xà lách. Thế là cô buộc bóng vào móc giữa.
+
+| Trái $x$ | Phải $y$ | Giữa $z$ | $x-y$ | $x+y+z$ | Chiếc đòn ra sao |
+|---:|---:|---:|---:|---:|---|
+| 1 | 0 | 0 | 1 | 1 | nghiêng và chìm |
+| 1 | 1 | 0 | 0 | 2 | nằm ngang, chìm |
+| 1 | 1 | −1 | 0 | 1 | nằm ngang, chìm chậm hơn |
+| 1 | 1 | −2 | 0 | 0 | đứng yên |
+
+![Hình 2. Lần thử đầu, lần thứ hai và lần cuối trong bảng. Chỉ lần cuối cho số 0 ở cả hai phương trình.](figs/02-vi.svg)
+
+Bây giờ đòn mang hai quả cân, hai quả bóng, mà vẫn đứng yên như lúc đầu. Vậy ngoài nghiệm tầm thường vẫn còn một nghiệm nữa.
+
+Nhìn dạng bậc thang thì biết trước được điều ấy. Có ba ẩn mà chỉ có hai phương trình. Vậy có nhiều nhất hai phần tử trụ, và ít nhất một ẩn được tự do. Ẩn tự do muốn chọn số nào cũng được, thế thì ta chọn một số khác $0$. Hệ thuần nhất nào có số ẩn nhiều hơn số phương trình cũng vậy: ngoài nghiệm tầm thường, bao giờ cũng còn nghiệm khác.
+
+![Hình 3. Sau một bước khử, hai cột đầu có phần tử trụ. Ẩn thứ ba tự do.](figs/03-vi.svg)
+
+## Muốn lấy mấy lần cũng được
+
+Một cách treo đã giữ đòn đứng yên thì treo gấp đôi lên, đòn vẫn đứng yên. Số $0$ nhân mấy lần vẫn là $0$. Vậy $(2;2;-4)$ đúng, $(3;3;-6)$ cũng đúng, và cả cách treo ngược lại $(-1;-1;2)$ cũng đúng, mỗi đầu một quả bóng, ở giữa hai quả cân. Tất cả đều có dạng
+
+$$\begin{pmatrix}x\\y\\z\end{pmatrix}=t\begin{pmatrix}1\\1\\-2\end{pmatrix}.$$
+
+Hai cách treo khác nhau mà đều giữ đòn đứng yên thì treo chung cũng được, vì $0+0=0$. Để xem tận mắt, hai bạn đặt chiếc đòn vào giữa hai cây cọc. Giờ đòn trượt lên trượt xuống được như cánh cửa sổ kéo, nhưng không nghiêng được nữa. Chỉ còn điều kiện thứ hai, $x+y+z=0$. Có một phần tử trụ, nên $y$ và $z$ đều tự do. Ta lần lượt cho từng ẩn bằng 1.
+
+| Chọn | Khi đó | Trên đòn có |
+|---|---|---|
+| $y=1$, $z=0$ | $x=-1$ | bên phải một quả cân, bên trái một quả bóng |
+| $y=0$, $z=1$ | $x=-1$ | ở giữa một quả cân, bên trái một quả bóng |
+
+Hai nghiệm này gọi là các **nghiệm đặc biệt**, mỗi ẩn tự do ứng với một nghiệm. Ở nhiều giáo trình, cả bộ như thế gọi là *hệ nghiệm cơ bản*. Muốn có $y=5$ và $z=2$ thì treo nghiệm thứ nhất năm lần, nghiệm thứ hai hai lần, còn $x$ tự khắc đúng. Mọi nghiệm đều dựng được như thế từ $n-r$ nghiệm đặc biệt, với $n$ là số ẩn và $r$ là hạng. Bởi vì ta luôn có thể treo các nghiệm đặc biệt đủ số lần để mỗi ẩn tự do nhận đúng giá trị mình muốn. Khi ấy các ẩn có phần tử trụ không còn gì để chọn nữa, vì các hàng đã định sẵn cả rồi.
+
+Hóa đơn của bà bán bánh thì không như vậy. Giá $7$ và $3$ khớp với hộp $10$ đồng, giá $2$ và $8$ cũng khớp. Cộng hai bảng giá lại thì được $9$ và $11$, và hộp bánh thành $20$ đồng. Vế phải khác $0$ thì cũng cộng dồn lên, mà mười cộng mười đâu còn là mười.
+
+::: {.verse}
+**Số 0**
+
+| Mười mà trừ đi mười,
+| Còn lại đúng mình tôi.
+| Nhân tôi lên hai lượt,
+| Vẫn chỉ là tôi thôi.
+|
+| Cộng tôi với chính tôi,
+| Chẳng thấy tôi lớn lên.
+| Cắt đôi tôi ra thử,
+| Nửa nào cũng còn nguyên.
+|
+| Muốn tìm tôi, xin mời
+| Ra hàng bánh mà coi:
+| Giữa chiếc bánh vòng ấy,
+| Chỗ trống chính là tôi.
 :::
 
-Mứt không có hàng sau.
+## Một vòng về lại chỗ cũ
 
-Ông Edmund giơ đèn lên sát cái kệ, và cả bọn cùng ngó vào. Phía trước là một vệt gỗ sạch, nơi cho đến chiều nay ba mươi lọ mứt còn đứng vai kề vai như một dàn đồng ca. Phía sau chỉ có bụi, mà là bụi lâu năm. Hôm thứ Hai ông Edmund đếm hàng trước rồi nhân đôi, vì cái kệ sâu vừa đúng hai lọ.
+Nhìn theo cột thì chuyện này có một dáng khác. Mỗi móc có hai con số, một số cho nghiêng và một số cho chìm. Một quả cân ở móc trái ứng với $(1;1)$, ở móc phải ứng với $(-1;1)$, ở móc giữa ứng với $(0;1)$. Ta vẽ chúng thành những bước chân. Cách treo giữ đòn đứng yên chính là bước thứ nhất một lần, bước thứ hai một lần, rồi bước thứ ba đi giật lùi hai lần:
 
-"Hàng sau tôi ăn hồi mùa đông mất rồi," ông nói. "Mỗi lần có một lọ thôi. Đứng đằng trước nhìn thì đâu có thấy."
+$$1\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}-1\\1\end{pmatrix}-2\begin{pmatrix}0\\1\end{pmatrix}=\begin{pmatrix}0\\0\end{pmatrix}.$$
 
-Dưới sàn là mười cái giỏ, giỏ nào cũng đã dán nhãn. Năm giỏ đã đầy, mỗi giỏ có hai cây nến, sáu lọ mứt và một lọ mật ong. Năm giỏ kia mới chỉ có rơm. Vậy mà cả mười giỏ đều bán rồi. Mười người khách đã trả tiền từ hôm thứ Tư, và ai cũng có ở nhà một tờ nhãn y như vậy. Ông Edmund đặt tờ thứ mười một lên quầy. Tờ này ông giữ lại để dán cửa kính.
+![Hình 4. Một bước cho móc trái, một bước cho móc phải, và hai bước lùi cho hai quả bóng. Đi hết thì về đúng chỗ xuất phát.](figs/04-vi.svg)
 
-*Giỏ quà bất ngờ. Có mứt. Chín món. 1,8 ki-lô-gam. 26 đồng. Bên trong có gì, mở ra sẽ biết.*
+Vậy mỗi nghiệm của hệ thuần nhất là bản chỉ đường cho một vòng về lại chỗ cũ. Hễ có một vòng như thế (không kể chuyện đứng yên một chỗ) thì móc nào có mặt trong vòng ấy cũng bỏ đi được, vì các móc kia làm đòn nghiêng, đòn chìm thay cho móc ấy. Ở đây, hai quả cân ở giữa làm đúng việc mà một quả bên trái cùng một quả bên phải làm.
 
-"Nhãn đã trả tiền thì điều ghi trên nhãn là sự thật," ông Percy nói. Ông ta ngồi trên một cái thùng gỗ, ăn hạt dẻ trong một túi giấy. Ông ta mua hai túi, và túi nào cũng đòi biên lai.
+Tháo móc giữa đi thì không còn vòng nào như thế. Khi ấy chỉ còn $x-y=0$ và $x+y=0$, và cả hai ẩn đều phải bằng $0$. Lúc này cột nào cũng có phần tử trụ, và đáp số của Oliver là đáp số duy nhất.
 
-"Vậy là bác phải lấy bớt mứt trong mấy giỏ đầy ra," Alice nói, "rồi bỏ thứ khác vào bù. Mà xong rồi vẫn phải là chín món, 1,8 ki-lô-gam và 26 đồng."
+## Cái mũ
 
-"Một sự thay đổi không ai nhận ra," ông Edmund nói, mắt sáng lên hy vọng.
+Đến trưa, giáo sư treo mũ lên móc trái. Ông cất cả bữa trưa trong mũ, nên cái mũ nặng bằng hai quả cân. Bây giờ bên trái mang $x+2$ chứ không phải $x$, và hai điều kiện thành $(x+2)-y=0$ và $(x+2)+y+z=0$. Chuyển các số sang phải thì vế phải không còn là $0$ nữa:
 
-![Hình 1. Tối thứ Năm trong cửa hàng. Năm giỏ đã đầy, năm giỏ mới chỉ có rơm. Mứt từng đứng một hàng, còn phía sau nó là cả một mùa đông.](figs/1-shelf.svg)
+$$x-y=-2,\qquad x+y+z=-2.$$
 
-## Không đổi lấy không
+Hai bạn phải làm cho đòn đứng yên trở lại. Oliver buộc hai quả bóng vào cái mũ, và thế là đủ. Alice treo hai quả cân bên phải, bốn quả bóng ở giữa. Cách này cũng đúng.
 
-Giáo sư đẩy cây đèn vào giữa quầy, và Alice ghi lại mỗi loại góp bao nhiêu vào ba dòng của tờ nhãn. Giá tiền thì lấy từ tờ mẫu đơn, còn khối lượng thì in ngay trên lọ.
+![Hình 5. Hai cách giữ cái mũ. Lấy cách này trừ cách kia thì cái mũ biến mất.](figs/05-vi.svg)
 
-| | Số món | Khối lượng, tính bằng 100 gam | Giá, tính bằng đồng |
-|---|---|---|---|
-| Một cây nến | 1 | 1 | 1 |
-| Một lọ mứt | 1 | 2 | 3 |
-| Một lọ mật ong | 1 | 4 | 6 |
+| | Trái | Phải | Giữa | Mũ |
+|---|---:|---:|---:|---|
+| Alice | 0 | 2 | −4 | có |
+| Oliver | −2 | 0 | 0 | có |
+| Alice trừ Oliver | 2 | 2 | −4 | không |
 
-"Lấy ra một lọ mứt, bỏ vào một cây nến," Oliver nói.
+Hãy nhìn hàng cuối. Lần nào cũng có cái mũ, nên trừ đi thì mũ mất. Phần còn lại là một cách treo cho chiếc đòn không treo mũ, và đúng là $(1;1;-2)$ lấy hai lần. Với hai nghiệm bất kỳ cũng phải như thế. Hai nghiệm có cùng một vế phải, mà một số trừ chính số ấy thì bằng $0$.
 
-"Vẫn chín món," Alice nói. "Nhưng giỏ nhẹ quá, mà cũng rẻ quá."
+Từ đó ta có một quy tắc cho mọi hệ có nghiệm. Tìm *một* nghiệm, nghiệm nào cũng được. Rồi cộng vào đó tất cả các nghiệm của hệ thuần nhất. Không nghiệm nào ra sai, vì vế phải chỉ cộng thêm $0$. Cũng không sót nghiệm nào, vì mọi nghiệm khác chỉ hơn kém nghiệm của ta một nghiệm thuần nhất. Với cái mũ, tất cả đáp số là
 
-"Lấy ra hai lọ mứt, bỏ vào một cây nến với một lọ mật ong."
+$$(-2;0;0)+t\,(1;1;-2).$$
 
-"Vẫn chín món. Giờ thì lại nặng quá, đắt quá."
+Bây giờ ta cũng biết hướng trượt ở quầy bánh từ đâu ra. Giả sử hộp có một bánh táo và một bánh lê *không mất đồng nào*. Khi ấy ta có $x+y=0$, và nghiệm là $t(1;-1)$: bên này tăng bao nhiêu thì bên kia giảm bấy nhiêu. Hộp nào có số bánh táo bằng số bánh lê thì đổi giá kiểu ấy, giá cả hộp vẫn y nguyên. Cộng những thay đổi ấy vào bảng giá $(5;5)$ thì được mọi bảng giá.
 
-Oliver im lặng một lúc, và nhìn là biết cậu vừa nghĩ ra điều gì, vì hai tai cậu đỏ lên. Cậu đến bên giỏ đầy thứ nhất và không lấy gì ra. Cậu bưng cái không có gì ấy thật cẩn thận đi ngang cửa hàng, đặt lên kệ. Rồi cậu lại lấy từ trên kệ xuống một cái không có gì, bưng về cũng cẩn thận như thế, và đặt vào giỏ.
+![Hình 6. Đường thẳng ứng với hộp giá 0 đồng đi qua gốc tọa độ. Dời đường ấy theo mũi tên (5; 5) thì được đường thẳng ứng với hộp giá 10 đồng.](figs/06-vi.svg)
 
-"Không lấy gì ra," cậu nói, "cũng không bỏ gì vào. Số món đúng, khối lượng đúng, giá tiền đúng. Một phép đổi không ai nhận ra! Giỏ nào cũng dùng được, nhãn nào cũng dùng được. Cháu bán một đồng thôi."
+## Ngọn lửa không làm mất thứ gì
 
-Ông Percy kiểm tra lại. "Hợp lệ," ông ta nói. "Không, không và không."
+Giáo sư đun nước pha trà trên một ngọn lửa ga nhỏ, và bảo rằng ngọn lửa cũng đang giải một hệ như thế. Khí ga ấy là methane. Hạt nhỏ nhất của khí này, gọi là phân tử, có một nguyên tử carbon và bốn nguyên tử hydrogen. Trong không khí có oxygen, cứ hai nguyên tử đi thành một cặp. Ngọn lửa biến chúng thành hai thứ mới: carbon dioxide, gồm một carbon và hai oxygen, và nước, gồm hai hydrogen và một oxygen.
 
-"Nhưng trong giỏ này vẫn còn sáu lọ," ông Edmund nói, "mà giỏ kia thì vẫn chẳng có lọ nào."
+Lửa xếp lại các nguyên tử, nhưng không sinh thêm và không làm mất nguyên tử nào. Giả sử $a$ phân tử methane và $b$ cặp oxygen cháy thành $c$ phân tử carbon dioxide và $d$ phân tử nước. Với mỗi loại nguyên tử, số đi vào trừ số đi ra phải bằng $0$:
 
-"Đó là một phép đổi rất thật thà," giáo sư nói. "Lúc nào ta cũng gặp nó đầu tiên. Nó chào ta một tiếng, rồi ta ngó qua vai nó xem trong nhà còn ai nữa không."
+| Nguyên tử | Vào | Ra | Phương trình |
+|---|---:|---:|---|
+| Carbon | $a$ | $c$ | $a-c=0$ |
+| Hydrogen | $4a$ | $2d$ | $4a-2d=0$ |
+| Oxygen | $2b$ | $2c+d$ | $2b-2c-d=0$ |
 
-## Một đồng
+Có bốn ẩn và ba phương trình, nên ngoài nghiệm tầm thường phải còn nghiệm khác. (Nghiệm tầm thường là ngọn lửa đã tắt.) Ta chọn $a=1$ thì các phương trình định luôn phần còn lại: $c=1$, $d=2$ và $b=2$. Vậy chỉ có một ẩn tự do, và mọi nghiệm khác đều là bội của $(1;2;1;2)$. Vì thế nhà hóa học chỉ cần viết một công thức, dùng cho lửa nhỏ hay lửa to đều được.
 
-Alice đã kẻ hai cột, một cột *lấy ra*, một cột *bỏ vào*. Giờ cô gạch chữ *lấy ra* đi và viết vào đó một dấu trừ. Thế là chỉ còn một câu hỏi, và cô đọc được hết trong một hơi. Bao nhiêu cây nến, bao nhiêu lọ mứt, bao nhiêu lọ mật ong, để dòng nào trên nhãn cộng lại cũng bằng không?
+![Hình 7. Một methane và hai cặp oxygen cho một carbon dioxide và hai phân tử nước. Loại nguyên tử nào cũng có số lượng bằng nhau ở hai bên.](figs/07-vi.svg)
 
-"Cái gì lấy ra thì mang dấu trừ," cô nói. "Được rồi. Trước hết mình chỉ xét số món với khối lượng thôi."
+## Con đường đã đi
 
-Việc ấy nhanh lắm. Lấy ra ba lọ mứt, bỏ vào hai cây nến và một lọ mật ong. Ba món đổi ba món, sáu trăm gam đổi sáu trăm gam. Ông Percy tự tay bóc dấu niêm phong đầu tiên, vì đó không phải việc của thường dân, và ông Edmund đã cầm sẵn mỗi tay một lọ mứt.
+![Hình 8. Từ hệ có vế phải bằng 0 đến mọi nghiệm của một hệ bất kỳ.](figs/08-vi.svg)
 
-"Thế còn giá tiền?" ông Percy hỏi, rồi cắn tách một hạt dẻ.
+::: {.verse}
+**Cái mũ và chiếc đòn**
 
-Ba lọ mứt là chín đồng. Hai cây nến với một lọ mật ong là tám đồng.
-
-"Một đồng," Alice nói. "Hụt mất đúng một đồng."
-
-"Tôi giấu thêm một đồng tiền vào đám rơm được không?" ông Edmund hỏi.
-
-"Thế thì thành mười món," ông Percy nói.
-
-![Hình 2. Lấy ra ba lọ mứt, bỏ vào hai cây nến và một lọ mật ong. Số món khớp, khối lượng khớp, nhưng giá tiền hụt một đồng.](figs/2-short.svg)
-
-Họ thử làm hai lần liền, thì hụt hai đồng. Họ thử làm ngược lại, thì dư một đồng. Oliver điền vào tờ mẫu đơn, vì tờ mẫu không bao giờ biết mệt. Bên phải là số không trong cả ba ô, và cuối cùng nó thành ra thế này.
-
-$$\left[\begin{array}{ccc|c}1&0&0&0\\0&1&0&0\\0&0&1&0\end{array}\right]$$
-
-"Nến không, mứt không, mật ong không," Oliver đọc, rồi cúi chào như trên sân khấu. "Không đổi lấy không! Cháu nói rồi mà. Không có phép đổi nào khác, mà sau này cũng chẳng có đâu. Tiền tư vấn là một đồng ạ."
-
-Ông Edmund trả hai lọ mứt lại vào giỏ. Ông đặt chúng lên trên cùng, cho có vẻ nhiều.
-
-## Loại thứ tư
-
-Cửa hàng im phăng phắc. Chỉ nghe tiếng rơm, và tiếng ông Percy lục tìm mấy hạt dẻ cuối cùng dưới đáy túi.
-
-Alice nhìn cái túi.
-
-"Một túi hạt dẻ nặng bao nhiêu ạ?" cô hỏi.
-
-"Một trăm gam," ông Edmund nói. "Giá hai đồng. Nhưng giỏ quà thì ai bỏ hạt dẻ. Xưa nay vẫn là nến, mứt và mật ong."
-
-"Trên nhãn đâu có ghi trong giỏ phải có gì," Alice nói. "Vậy là có một phép đổi. Bây giờ thì nhất định phải có."
-
-"Cháu đã tính đâu," ông Percy nói.
-
-"Chưa ạ."
-
-"Thế sao cháu biết?"
-
-"Cháu không biết đó là phép đổi *nào*," Alice nói. "Cháu chỉ biết là có." Và trông cô cũng ngạc nhiên gần bằng ông ta.
-
-Cô nói có đúng không? Có thể nào biết chắc là có một phép đổi khi chưa ai nhìn thấy nó? Và đó là phép đổi nào? Bạn thử đi rồi hãy đọc tiếp.
-
-::: {.play #sealed-basket}
-![](figs/play-still.svg)
-
-**Cái giỏ đã dán nhãn.** Lúc đầu giỏ được xếp đúng như ông Edmund đã xếp. Hãy lấy bớt món này, bỏ thêm món kia, cho đến khi cả ba dòng của nhãn lại khớp. Trước hết hãy thử với ba loại, rồi thêm túi hạt dẻ làm loại thứ tư. Bạn bớt được mấy lọ mứt? Nếu chơi trên giấy, hãy viết dấu cộng cho món bỏ vào, dấu trừ cho món lấy ra, rồi cộng riêng từng dòng.
+| Mũ treo, giữ được một lần,
+| Cách nào cũng được, chẳng cần khéo tay.
+| Lấy thêm cách khác về đây,
+| Đem trừ cách trước, mũ bay mất rồi.
+| Còn cân với bóng mấy đôi,
+| Treo lên đòn trống, đòn ngồi lặng im.
+| Bộ này khỏi phải đi tìm,
+| Cộng vào cách cũ, cứ thêm mặc lòng.
 :::
 
-"Giống chuyện cái bánh mì sữa thôi," Alice nói. Cô vẽ ba đường kẻ, và ở đầu mỗi đường cô vẽ một bàn tay nhỏ. "Mỗi dòng trên nhãn nắm chặt được một loại. Nếu em biết hết các loại kia rồi thì dòng ấy bảo em loại này phải lấy bao nhiêu. Ba dòng, ba bàn tay. Có nến, mứt với mật ong thì tay nào cũng nắm được một loại, không ai nhúc nhích được. Nhưng giờ có tới bốn loại."
+"Muốn lấy mấy lần cũng được" là quy tắc của các con số, còn Oliver thì muốn thấy tận mắt. Giáo sư lấy lại mũ, và chiếc đòn lại trống không. Oliver treo bốn mươi quả cân bên trái, bốn mươi quả bên phải, rồi buộc tám mươi quả bóng vào móc giữa, chung một sợi dây với quả bóng lớn. Hai phương trình đều đúng cả, nhưng sợi dây thì mảnh. Dây đứt đánh phựt một tiếng nhỏ. Tám mươi quả bóng nhỏ cùng quả bóng lớn bay qua tường, về phía thành phố, còn chiếc đòn nằm xuống giữa luống xà lách cùng toàn bộ đống sắt.
 
-"Mà loại thứ tư thì không còn tay nào nắm," Oliver nói chậm rãi.
+Giáo sư nhìn theo chùm bóng một lúc lâu. "Phương trình chỉ hứa là các thứ triệt tiêu nhau," ông nói. "Còn sợi dây thì có ai hứa gì đâu."
 
-"Nên nó tự do. Em cứ nói đại *một túi hạt dẻ*, thế là ba loại kia phải theo. Mà một túi hạt dẻ thì đâu phải là không có gì. Vậy nó không phải phép đổi của anh. Nó là một phép đổi khác."
-
-"Thế nếu là xà phòng thì sao?"
-
-"Cũng vậy. Bốn loại mà chỉ có ba dòng. Là cái gì cũng được."
-
-Ông Percy ngừng nhai. Ông ta lật đến cuối cuốn tiểu thuyết, xem trang cuối là trang bao nhiêu, rồi gấp lại. "Trong tiểu thuyết," ông ta nói, "không ai ở trang chín mươi mà biết là có hung thủ, trong khi không biết hung thủ là ai." Ông ta nghĩ một lát. "Mà nói cho đúng thì lúc nào người ta chẳng biết."
-
-"Để anh tìm ra trước," Oliver nói, và bắt đầu lấy mứt ra, bỏ hạt dẻ vào. Cậu làm nhanh lắm, và chẳng lần nào đúng. Còn Alice thì nhìn hai phép đổi đã hỏng. Một là phép đổi có mật ong, hụt một đồng. Hai là một phép đổi nho nhỏ cô vừa thử cho biết hạt dẻ thì thế nào: lấy ra một cây nến, bỏ vào một túi hạt dẻ. Số món khớp, khối lượng khớp, và dư một đồng.
-
-"Cả hai đều sai," cô nói. "Mà cùng sai một đồng. Một cái sai bên này, một cái sai bên kia."
-
-Cô làm lần lượt cả hai. Lấy ra ba lọ mứt, bỏ vào hai cây nến và một lọ mật ong. Rồi lấy một trong hai cây nến ấy ra, bỏ vào một túi hạt dẻ.
-
-![Hình 3. Hai phép đổi đều sai. Một cái hụt một đồng, một cái dư một đồng, và gộp lại thì không ai nhận ra.](figs/3-both.svg)
-
-"Lấy ra ba lọ mứt," Alice đọc. "Bỏ vào một cây nến, một lọ mật ong và một túi hạt dẻ. Ba món đổi ba món. Sáu đổi sáu. Chín đồng đổi chín đồng."
-
-"Hai nghi phạm làm chứng cho nhau," ông Percy nói, và ghi vào sổ.
-
-Ông Edmund bấm đốt ngón tay. Ba cây nến, ba lọ mứt, hai lọ mật ong, một túi hạt dẻ. Chín món. Mỗi giỏ đầy bớt ra ba lọ, và bỏ ba lọ ấy vào cái giỏ rơm bên cạnh. "Đủ rồi," ông thì thầm. "Đủ cho cả mười giỏ! Vừa khít hàng trước!" Rồi trong mắt ông lóe lên một thứ mà cả bọn nhận ra ngay, chính là thứ đã ăn hết hàng sau hồi mùa đông. "Thế nếu mình làm *thêm một lần nữa*?"
-
-"Thì vẫn đúng," Oliver nói. "Không cộng không bằng không. Bốn cây nến, ba lọ mật ong, hai túi hạt dẻ, và không còn lọ mứt nào."
-
-"Thế là sẽ dư ra ba mươi lọ để cho..."
-
-"*Có mứt*," ông Percy nói, và đặt ngón tay lên tờ nhãn.
-
-Ông Edmund thở dài, và họ bắt tay vào xếp giỏ.
-
-Họ xếp đến lúc đồng hồ điểm mười một giờ. Oliver bưng, Alice đếm, còn giáo sư thắt nơ, việc mà chẳng ai ngờ ông biết làm. Xong được chín giỏ thì hết hạt dẻ. Cần mười túi, mà trên kệ chỉ có chín.
-
-Không ai nói gì. Họ chỉ nhìn vào túi áo khoác của ông thanh tra, và từ trong đó, túi hạt dẻ thứ hai cũng đang nhìn ra.
-
-"Túi này chưa bóc," ông Percy nói, giọng cứng đơ. Ông ta tự tay đặt nó vào giỏ cuối cùng, rồi đòi một tờ biên lai.
-
-Trong đám rơm của cái giỏ thấp nhất, sát chân tường, có cái gì đó sột soạt. Ai cũng quay sang nhìn Euclid. Nhưng Euclid đang ngủ trên quầy, nằm đè lên tờ nhãn thứ mười một.
+Còn Alice nghĩ đến cái vòng đi về đúng chỗ xuất phát. Trên giấy, đó là một vòng mũi tên mà cộng lại bằng $0$. Ngoài đời, liệu có thứ gì cứ chạy vòng quanh như thế mà người đứng ngoài không hề hay biết?
 
 ## Bí mật toán học
 
-Một hệ phương trình tuyến tính được gọi là **thuần nhất** nếu mọi vế phải đều bằng không. Gọi $c$, $j$, $h$ và $n$ lần lượt là số nến, số lọ mứt, số lọ mật ong và số túi hạt dẻ được bỏ vào, món nào lấy ra thì mang dấu trừ. Khi ấy câu hỏi của Alice là hệ sau.
+> **Hệ thuần nhất** có dạng $A\mathbf x=\mathbf 0$. Hệ này luôn có **nghiệm tầm thường** $\mathbf x=\mathbf 0$.
+>
+> **Bội và tổng:** nếu $A\mathbf u=\mathbf 0$ và $A\mathbf v=\mathbf 0$ thì $A(s\mathbf u+t\mathbf v)=\mathbf 0$ với mọi số $s$ và $t$.
+>
+> **Khi nào có nghiệm khác?** Với $n$ ẩn và hạng $r$ thì có $n-r$ ẩn tự do, mỗi ẩn cho một **nghiệm đặc biệt**. Nếu $r=n$ thì chỉ có nghiệm tầm thường. Nếu số ẩn nhiều hơn số phương trình thì $r<n$.
+>
+> **Mọi nghiệm của $A\mathbf x=\mathbf b$:** nếu $\mathbf p$ là một nghiệm thì tất cả các nghiệm là
+>
+> $$\mathbf x=\mathbf p+\mathbf h,\qquad A\mathbf h=\mathbf 0.$$
+>
+> Thật vậy, nếu $\mathbf q$ cũng là nghiệm thì $A(\mathbf q-\mathbf p)=\mathbf b-\mathbf b=\mathbf 0$.
 
-$$\begin{aligned}c+j+h+n&=0\\c+2j+4h+n&=0\\c+3j+6h+2n&=0\end{aligned}$$
+Chữ $\mathbf 0$ in đậm là một cột toàn số $0$. Chữ $\mathbf p$ là một nghiệm riêng, tức một cách giữ cái mũ, còn $\mathbf h$ là một nghiệm của hệ thuần nhất, tức một cách treo cho chiếc đòn không treo mũ.
 
-Hệ như thế lúc nào cũng có nghiệm, vì ta có thể cho mọi ẩn bằng không. Đó là phép đổi của Oliver, và nó có tên là **nghiệm tầm thường**. Cho nên ở đây ta không bao giờ hỏi *có* nghiệm hay không. Ta hỏi còn nghiệm nào khác nữa không.
+## Sổ tay của Alice
 
-Những thứ được tính là không thì ghép lại được với nhau. Nếu có hai phép đổi không ai nhận ra, thì làm cả hai liên tiếp cũng không ai nhận ra, làm phép thứ nhất hai lần cũng không, làm ngược lại cũng không.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hệ thuần nhất | Chiếc đòn lơ lửng phải đứng yên | Hỏi xem những gì triệt tiêu nhau |
+| Nghiệm tầm thường | Ba cái móc trống | Đáp số lúc nào cũng có |
+| Nghiệm khác 0 | Mỗi đầu một quả cân, ở giữa hai quả bóng | Tìm ra thay đổi không ai nhận thấy |
+| Nghiệm đặc biệt | Mỗi ẩn tự do một cách treo | Dựng mọi nghiệm từ vài nghiệm |
+| Nghiệm là bản chỉ đường | Vòng đi trở về chỗ xuất phát | Biết có một cột là thừa |
+| Một nghiệm cộng mọi nghiệm thuần nhất | Trừ đi thì cái mũ biến mất | Có một nghiệm là tìm được tất cả |
 
-**Định lý.** Tổng của hai nghiệm và bội của một nghiệm của hệ thuần nhất lại là nghiệm. Và nếu một hệ thuần nhất có nhiều ẩn hơn số phương trình thì nó luôn có một nghiệm khác nghiệm tầm thường.
+## Thử nghĩ xem
 
-Lý do của phần thứ hai chính là ba bàn tay của Alice. Trong bảng cuối cùng, mỗi phương trình có nhiều nhất một số 1 dẫn đầu, nên nó nắm được nhiều nhất một ẩn. Nếu số ẩn nhiều hơn số phương trình thì sẽ có một ẩn thừa ra, và ẩn ấy tự do. Ta cho nó bằng 1, và các ẩn kia phải theo. Ở cửa hàng, tờ mẫu đơn kết thúc như sau, và hạt dẻ là ẩn tự do.
+1. Tìm mọi nghiệm của $2x+3y=0$. Phương trình $2x+3y=12$ có một nghiệm là $(3;2)$. Tìm tất cả các nghiệm còn lại.
+2. Một hệ thuần nhất có năm ẩn và ba phương trình. Hệ có ít nhất bao nhiêu ẩn tự do? Có thể không có ẩn tự do nào không?
+3. Nguyên tử hydrogen đi thành cặp, nguyên tử oxygen cũng vậy. Chúng cháy với nhau thành nước, mỗi phân tử nước có hai hydrogen và một oxygen. Cần bao nhiêu mỗi thứ?
 
-$$\left[\begin{array}{cccc|c}1&0&0&-1&0\\0&1&0&3&0\\0&0&1&-1&0\end{array}\right]$$
-
-Với $n=1$ ta được $c=1$, $j=-3$ và $h=1$. Đó là phép đổi của tối thứ Năm, và mọi phép đổi khác đều là bội của nó.
-
-Định lý nói rằng có một phép đổi, chứ không nói đó là phép đổi nào. Nghe thì có vẻ ít. Nhưng ai đã biết chắc một thứ là có thật thì sẽ đi tìm nó theo một cách khác. Nhà hóa học cân bằng một phản ứng cũng là đi tìm một phép đổi không làm mất nguyên tử nào. Và ở Chương 5, bạn sẽ dùng định lý này để đo xem một không gian rộng bao nhiêu.
-
-## Thử tại nhà: bốn tờ tiền sau lưng
-
-Bạn cần vài đồng xu hoặc mẩu giấy ghi các giá trị 1, 2 và 5. Đưa cho một người bốn tờ 2, bảo người ấy đếm và cộng lại. Có bốn tờ, và tổng là 8. Rồi bạn lấy lại, quay lưng đi và lén đổi thành ba tờ 1 và một tờ 5. Đưa lại cho người ấy đếm. Vẫn bốn tờ, và tổng vẫn là 8.
-
-Giờ bạn hãy thử tìm một phép đổi khác cũng giữ nguyên số tờ và tổng tiền. Có ba loại mà chỉ có hai dòng, nên chắc chắn phải có. Nhưng bạn sẽ chỉ tìm thấy phép đổi vừa rồi, phép đổi ấy làm hai lần, hoặc phép đổi ấy làm ngược lại.
-
-## Câu đố
-
-1. Trên một hộp bút có ghi trong hộp có mấy món và tất cả giá bao nhiêu. Một cây bút chì giá 1 đồng, một cục tẩy 3 đồng, một cái gọt bút chì 4 đồng. Có chắc là có một phép đổi không ai nhận ra không? Hãy tìm phép đổi nhỏ nhất với số món nguyên.
-2. Oliver nói: "Hai loại mà nhãn có tới ba dòng, thế thì chỉ có không đổi lấy không." Một tờ nhãn ghi số món, khối lượng, và khối lượng tính cả giỏ. Trong giỏ chỉ có nến và túi hạt dẻ. Oliver nói có đúng không?
-3. Giả sử một túi hạt dẻ giá 3 đồng chứ không phải 2 đồng. Có chắc là vẫn có một phép đổi giữa nến, mứt, mật ong và hạt dẻ không? Hãy tìm một phép đổi dùng một túi hạt dẻ, và nói xem ông Percy sẽ nghĩ gì.
-
-::: answers
-**1.** Có, vì có ba loại mà chỉ có hai dòng. Lấy ra ba cục tẩy, bỏ vào một cây bút chì và hai cái gọt: ba món đổi ba món, 9 đồng đổi 9 đồng. **2.** Không đúng. Một cây nến và một túi hạt dẻ đều nặng 100 gam, nên đổi cây nến lấy túi hạt dẻ thì không dòng nào nhận ra. Dòng thứ ba không nói gì mới, vì cái giỏ lúc nào cũng nặng như nhau. Nhiều dòng thôi chưa đủ, các dòng còn phải nói những điều khác nhau. **3.** Chắc chắn có, dù hạt dẻ giá bao nhiêu. Bỏ vào một túi hạt dẻ, ba cây nến và hai lọ mật ong, lấy ra sáu lọ mứt: bên nào cũng sáu món, 1.200 gam và 18 đồng. Khi ấy trong giỏ có năm cây nến, không lọ mứt nào, ba lọ mật ong và một túi hạt dẻ, và ông Percy đặt ngón tay lên tờ nhãn.
+::: {.answers}
+**Lời giải.** 1. Nghiệm của phương trình đầu là $t(3;-2)$. Vậy nghiệm của phương trình sau là $(3;2)+t(3;-2)$. 2. Hạng nhiều nhất là $3$, nên có ít nhất $5-3=2$ ẩn tự do. Không thể không có ẩn nào. 3. Với $a$ cặp hydrogen, $b$ cặp oxygen và $c$ phân tử nước, ta có $2a-2c=0$ và $2b-c=0$. Đáp số nguyên nhỏ nhất là $a=2$, $b=1$, $c=2$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Định lý hứa một phép đổi bằng các con số, mà số thì có thể là một nửa, có thể nhỏ hơn không, có thể rất lớn. Nó không hứa rằng phép đổi ấy xếp vừa vào giỏ. Nếu loại thứ tư là một bánh xà phòng 300 gam giá 2 đồng thì phải lấy ra năm cây nến, mà trong giỏ chỉ có hai. Và định lý chỉ đúng khi vế phải là số không. Một tờ nhãn đòi hỏi điều gì đó thì vẫn có thể là bất khả thi dù số loại nhiều hơn số dòng, chẳng hạn nếu dòng đầu hứa chín món còn dòng thứ hai hứa mười món. À, còn điều này: cửa hàng thật thì phải ghi hạt dẻ lên nhãn, vì có người ăn vào là bị bệnh. Sáng hôm sau ông Edmund đã ghi thêm lên cả mười giỏ, và đến từng nhà để hỏi.
+**Chín đồng vàng và mười một đồng bạc.** Trong sách *Cửu chương toán thuật* của Trung Hoa có bài toán về hai chồng tiền. Chín đồng vàng nặng bằng mười một đồng bạc. Gọi $g$ và $s$ là sức nặng của một đồng vàng và một đồng bạc. Riêng câu ấy là một phương trình thuần nhất, $9g-11s=0$, và chỉ cho biết $g=11t$, $s=9t$ với một số $t$ nào đó. Sau đó người ta đổi một đồng ở chồng này lấy một đồng ở chồng kia, và chồng có nhiều vàng hóa ra nhẹ hơn $13$ đơn vị. Lúc này vế phải khác $0$, và chỉ còn một đáp số: đồng vàng nặng $35{,}75$ đơn vị, đồng bạc nặng $29{,}25$ đơn vị.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Nine Chapters on the Mathematical Art", MacTutor.*
 
-Bờ sông tối om, và ngọn đèn trên bến vẽ một con đường vàng trên mặt nước. Hai tay Oliver dính mật ong đến tận khuỷu.
+**Tài sản và món nợ.** Ở Ấn Độ, khoảng 1400 năm trước, Brahmagupta đã đặt ra quy tắc tính với số $0$ và số âm. Số dương ông gọi là tài sản, số âm ông gọi là món nợ. Nợ trừ $0$ thì vẫn là nợ, ông viết, và $0$ trừ $0$ thì bằng $0$. Lấy $0$ chia cho $0$, ông cũng có quy tắc: bằng $0$. Ngày nay ta không nhận quy tắc này. Số $t$ nào cũng thỏa mãn $0\cdot t=0$, nên phép chia $0$ cho $0$ chẳng có đáp số duy nhất.
 
-::: verse
-| Đổi không lấy lại không thôi,
-| Giỏ nào cũng khớp, nhãn ngồi lặng im.
-| Ba dòng, bốn loại, khó kìm,
-| Ắt còn phép thật, chịu tìm là ra.
-:::
-
-"Còn mứt cho bữa sáng không bác?" Alice hỏi.
-
-"Hết rồi," ông Edmund nói. "Nhưng bác có thể mời cháu không gì cả, đổi lấy không gì cả."
-
-Oliver bật cười, rồi ra vòi nước nhỏ bên bậc thang để rửa tay. Cậu ấn cần. Vòi nước ho một tiếng. Nó nhả ra ba giọt, giọt này rồi đến giọt kia, rồi im bặt.
-
-"Chắc nó ngủ rồi," Oliver nói.
-
-Cậu ấn lần nữa. Sâu dưới quảng trường có tiếng ùng ục, và nghe không giống tiếng ngủ chút nào.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Zero**
-
-Trong tiếng Phạn, ký hiệu chỉ sự không có gì được gọi là *sunya*, nghĩa là trống rỗng. Sang tiếng Ả Rập, nó thành *sifr*. Năm 1202, Leonardo xứ Pisa, người mà ta quen gọi là Fibonacci, chuyển nó thành từ Latin *zephirum* trong cuốn sách dạy tính của ông. Trong sách của người Ý, nó thành *zeuro* và *zepiro*, và trong các bản chép tay ở thế kỷ mười bốn thì đã có *zero*. Từ này được in lần đầu ở Florence năm 1491. Từ *cipher* trong tiếng Anh cũng có gốc là từ tiếng Phạn ấy.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (Z)", MacTutor.*
-:::
-
-::: card
-**Có người đã nhầm · Của cải và món nợ**
-
-Vào thế kỷ thứ bảy, nhà toán học Ấn Độ Brahmagupta viết ra cách tính với số không. Ông gọi số dương là của cải, số âm là món nợ. "Món nợ trừ đi không là món nợ," ông viết, và "Lấy không trừ đi món nợ thì được của cải." Những quy tắc ấy đến nay vẫn đúng. Rồi ông thử chia cho cả số không, và viết: "Không chia cho không bằng không." Câu này thì sai. Nhưng trong những người mà ta biết, ông là người đầu tiên thử mở rộng phép tính sang số không và các số nhỏ hơn không.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Brahmagupta" và "A history of Zero", MacTutor, 2000.*
-:::
-
-::: links
-**Truyện sau:** 2.6, *Thành phố của những đường ống*, nơi nước phải từ đâu đó mà ra.
-
-**Quay lại:** 2.4, *Một câu hỏi có vô số câu trả lời*. Thay đổi cộng một và trừ một ở đó cũng là một phép đổi.
-
-**Bưu thiếp từ ga S10** (Số nguyên và số hữu tỉ): *"Alice thân mến, trừ ba lọ mứt thì có gì mà lo. Ở chỗ chúng tôi, kệ còn xếp tiếp xuống dưới số không. Lần sau gửi số âm, nhớ gửi kèm áo ấm. Edmund & Sons, chi nhánh Hầm Băng."*
-
-**Bưu thiếp từ ga D2** (Tổ hợp): *"Oliver thân mến, chín món thuộc bốn loại thì có 220 cách xếp giỏ. Ba cách hợp với nhãn của cháu, mà một trong ba cách ấy không có mứt. Chúng tôi đã mở xem hết. Edmund & Sons, chi nhánh Phường Hội."*
-
-**Trong Math3 Handbook:** A1, mục 2.5, mệnh đề `prop:homogeneous-closed` và hệ quả `cor:more-unknowns`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "A history of Zero", MacTutor.*
