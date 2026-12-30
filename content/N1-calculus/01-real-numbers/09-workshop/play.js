@@ -60,7 +60,7 @@ Tales.start('unlisted-passenger', (box, lang) => {
   const put = button(() => { if (page.length && page.length < FULL) { page.unshift(read().name); added++; moved = true; } });
   const back = button(() => { page = [0.2]; added = 0; moved = false; }), clean = button(() => { page = []; added = 0; moved = false; });
   back.textContent = vi ? 'Bắt đầu lại với 0,2' : 'Begin again with 0.2'; clean.textContent = vi ? 'Sổ trắng' : 'Empty book';
-  const slide = el('input', { type: 'range', min: 0, max: 100, step: 1, value: 50, 'aria-label': vi ? 'Chỗ của dòng tiếp theo, từ 0 đến 1' : 'The place for the next line, from 0 to 1', oninput: e => { place = +e.target.value / 100; draw(); } });
+  const slide = el('input', { type: 'range', min: 0, max: 100, step: 1, value: 50, 'aria-label': vi ? 'Điểm của dòng tiếp theo, từ 0 đến 1' : 'The place for the next line, from 0 to 1', oninput: e => { place = +e.target.value / 100; draw(); } });
   box.append(svg, say, el('div', { class: 'row' }, el('label', {}, vi ? 'Dòng tiếp theo ' : 'Next line ', slide), write), el('div', { class: 'row' }, put, back, clean));
   draw();
 });

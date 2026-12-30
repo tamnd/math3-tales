@@ -5,7 +5,7 @@ quote: "Please put everything back in its place. If you have forgotten the place
 by: "Notice in the kitchen of the ferry house"
 ---
 
-When a ferry arrives for the first time in its life, somebody has to pay for the rope. The bill came the next morning, on two sheets of paper, one from each of the two sheds. The rope makers are married, and they agree on one thing only: both must be paid the same.
+When a ferry arrives for the first time in its life, somebody has to pay for the rope. The bill came the next morning, on two sheets of paper, one from each of the two sheds. Each sheet asked for $144$ pennies. The rope makers are married, and they agree on one thing only: both must be paid the same.
 
 Fenoth, the ferrywoman, pushed the breakfast aside and emptied her cash box on the kitchen table. By evening Alice and Oliver had used the pennies, the bill and the passenger book for things that were not on the bill. You can do them too. You need some pennies, two sheets of paper, and somebody who likes to read numbers aloud.
 
@@ -13,7 +13,7 @@ Fenoth, the ferrywoman, pushed the breakfast aside and emptied her cash box on t
 
 ### First experiment: two equal squares
 
-Each rope maker wanted the money laid out as a square, so that one could see at a glance that nothing was missing. The two squares had to be equal, for the sake of peace at home. Fenoth keeps her own pennies in one large square. So she looked for a large square that can be laid out again as two equal small ones, without a penny too many and without a penny too few. Behind the house lives a goat with a contract. Whatever is left over belongs to him.
+Each rope maker wanted the money laid out as a square, so that one could see at a glance that nothing was missing. The two squares had to be equal, for the sake of peace at home. For $144$ pennies this is easy: $12$ rows with $12$ in each. But Fenoth keeps her own pennies in one large square, and she wanted to bring that to the table. So she looked for a large square that can be laid out again as two equal small ones, without a penny too many and without a penny too few. Behind the house lives a goat with a contract. Whatever is left over belongs to him.
 
 Take pennies, buttons or dry beans. Lay a square of $3$ rows with $3$ in each, and make two equal squares of it. They can have $2$ rows of $2$ each. That needs $8$, and one penny is left over. Now guess: is there a large square with which it comes out even? Try them up to $7$ rows of $7$ before you read on.
 
@@ -31,21 +31,21 @@ It never comes out even. If it did, the rows of the large square, divided by the
 
 Each line comes from the line above it. Add the two old numbers of rows, and you have the new small square: $3+2=5$. Add the small number once more, and you have the new large one: $5+2=7$. Why the miss is always one penny, and why the penny is in turn left over and missing, is a puzzle on this page.
 
-Fenoth laid $289$ pennies on the table and paid $144$ to each shed. The last penny was carried out to the goat. He turned it over with his lip, found no grass on the back either, and kept it.
+The bill was for $144$ and $144$, which is $288$ together, so Fenoth took the third line. She laid $17$ rows of $17$ on the table, paid both sheds, and carried the last penny out to the goat. He turned it over with his lip, to see whether there was grass on the back.
 
 ### Second experiment: the river in a sheet of paper
 
-The bill was written on ordinary paper of the size A4, which is $210$ millimetres wide and $297$ long. Take two such sheets. Fold the first one so that a short side comes to lie exactly along a long side. The crease runs slantwise from a corner to the long side opposite. It is the diagonal of a square whose side is the short side of the sheet. So this sheet has a river in it, $210$ millimetres wide, and the crease is the ferry rope.
+The bill was written on ordinary paper of the size A4, which is $210$ millimetres wide and $297$ long. Take two such sheets. Fold the first one so that the short side at the top comes to lie exactly along the long side on the right. The crease starts at the corner between these two sides and runs slantwise to the long side on the left. It is the diagonal of a square whose side is the short side of the sheet. So this sheet has a river in it, $210$ millimetres wide, and the crease is the ferry rope.
 
 Now lay the crease along the long side of the second sheet. How well will it fit?
 
-![Figure 2. The crease in the first sheet is the diagonal of a square. It is as long as the long side of the second sheet, as far as anybody can see.](figs/02-en.svg)
+![Figure 2. The blue short side is folded over onto the blue part of the long side. The crease is the diagonal of a square, and as far as anybody can see it is as long as the long side of the second sheet.](figs/02-en.svg)
 
-You will hardly find a gap. The long side of the paper is as long as the way from the start of the rope to the gate, and there is a reason for it. Cut a sheet in half across its long side. You get a smaller sheet of the same shape. If the short side of the large sheet is $1$ and its long side is $x$, then the half sheet has the sides $\frac x2$ and $1$. The same shape means that the long side is the same number of times the short one:
+You will hardly find a gap. If the short side counts as one length, then the long side is almost as long as the way from the start of the rope to the gate, and there is a reason for it. Cut a sheet in half across its long side. You get a smaller sheet of the same shape. If the short side of the large sheet is $1$ and its long side is $x$, then the half sheet has the sides $\frac x2$ and $1$. The same shape means that the long side is the same number of times the short one:
 
 $$\frac x1=\frac1{x/2},\quad\text{so}\quad x^2=2.$$
 
-Whoever wants to halve paper again and again, and always get the same shape, needs a side that ends at the gate. But a paper maker has a ruler with millimetres, and that is a rope with fractions. He has to stop at the nearest mark. Shorten $297/210$ and you get $99/70$. This is the last line of the penny table, so the sheet is too long, as the $9801$ pennies were too many. The crease should have about $296.98$ millimetres, and the sheet has $297$. The difference is less than a fiftieth of a millimetre, and no fold is as exact as that. The paper maker does what the cat did on the first day at the landing. It is near enough, and he steps across.
+Whoever wants to halve paper again and again, and always get the same shape, needs a side that ends at the gate. But a paper maker has a ruler with millimetres, and that is a rope with fractions. He has to stop at the nearest mark. Shorten $297/210$ and you get $99/70$. This is the last line of the penny table, so the sheet is too long, as the $9801$ pennies were too many. The crease should have about $296.98$ millimetres, and the sheet has $297$. The difference is less than a fiftieth of a millimetre, and no fold is as exact as that. The paper maker does what the cat did on the first day at the landing: he takes the last little bit in his stride.
 
 (If your paper has another size, cut two sheets of $21$ by $29.7$ centimetres.)
 
@@ -60,7 +60,13 @@ This time you are the one who writes the book. On line $1$ stands $0.2$. This pl
 
 **Can you add three more lines so that she still names 0.5?** Say first what you will try. Then put the passenger whom she names into the book and let her have it read again. How often must you do this until nobody is missing?
 
-On paper: draw a line of $81$ millimetres and let the whole millimetres be the places. The thirds are then $27$, $9$, $3$ and $1$ millimetre long. A friend names four places, one after the other, and you keep the thirds. The first one is $20$. The friend wants you to end with the middle at $40.5$.
+On paper it is a game for two. You are Alice, and a friend writes the book.
+
+1. Draw a line of $81$ millimetres. It is your first box, and the whole millimetres on it are the places.
+2. The friend names a place. The first one has to be $20$.
+3. You cut your box into three equal parts. Keep the leftmost part in which the place does not lie, not even at an end. This part is your new box.
+4. Do steps 2 and 3 four times in all. Your boxes are then $27$, $9$, $3$ and $1$ millimetre long.
+5. The friend wins if the middle of your last box is at $40.5$. If it is anywhere else, you win.
 :::
 
 Here is what happens. Read it when you have tried.
@@ -73,7 +79,7 @@ Here is what happens. Read it when you have tried.
 | 0.2, 0.4, 0.45, 0.49 | middle, four times | 0.494 to 0.506 | 0.5 |
 | the 0.5, then these four | left, five times | 0 to 0.004 | 0.002 |
 
-If you read out $0.5$ itself, she runs away from it. To hold her there you must read a place in the left third of her box each time, so that she keeps the middle one. Line $2$ has to be from $0.34$ to $0.44$, line $3$ from $0.45$ to $0.48$, and line $4$ can only be $0.49$. On the line of $81$ millimetres these are $27$ to $35$, $36$ to $38$, and $39$. With hundredths there is no fifth line that holds her.
+On the first page you read out $0.5$ itself, and she runs away from it. To hold her there you must read a place in the left third of her box each time, so that she keeps the middle one. Line $2$ has to be from $0.34$ to $0.44$, line $3$ from $0.45$ to $0.48$, and line $4$ can only be $0.49$. On the line of $81$ millimetres these are $27$ to $35$, $36$ to $38$, and $39$. With hundredths there is no fifth line that holds her.
 
 And it does not help to put her passenger into the book. He gets line $1$, the book is read again, the boxes become others, and at the end there stands somebody else. The game has only a few lines. A book with endless lines has no last box, so Alice cannot take the middle of it. There she needs the twelfth rule of the rope, the completeness axiom: closed boxes, each inside the one before, always have a place in common.
 
@@ -97,8 +103,8 @@ And it does not help to put her passenger into the book. He gets line $1$, the b
 3. For example $\frac{17}{12}$. It is about $1.4167$, and its square is $\frac{289}{144}$, a little more than $2$. The number $\sqrt2+\frac1{1000}$ is about $1.4152$. If it were a fraction, one could subtract $\frac1{1000}$, and $\sqrt2$ would be a fraction, too.
 4. Compare the squares. They are $5+2\sqrt6$ and $10$, so the question is whether $2\sqrt6$ is less than $5$. The squares of these are $24$ and $25$. So $\sqrt{10}$ is larger.
 5. The next line has $a+2b$ and $a+b$ rows. Now $(a+2b)^2-2(a+b)^2=a^2+4ab+4b^2-2a^2-4ab-2b^2=2b^2-a^2$. So the difference keeps its size and changes its sign. If it was $1$, it is now $-1$, and one penny is missing. In the line after that it is $1$ again.
-6. She keeps the right third only if the place lies in both of the others, and that is where they meet. On line $1$ this is $\frac13$. Later the ends of her box have $3$, $9$, $27$ and so on below the line, and in the place where the left and the middle third meet, the $3$ cannot be shortened away. A hundredth, shortened or not, never has a bottom that $3$ divides.
-7. No. Each ribbon covers a fraction inside its piece, and two ribbons never cover the same one there. All fractions stand in a book. Go through it line by line, and enter each ribbon when the first fraction inside it comes up. Each ribbon gets a line.
+6. She keeps the right third only if the place lies in both of the others, and that is where they meet. On line $1$ this is $\frac13$. Later her box begins at a place such as $\frac k9$ and has the length $\frac19$. Its left and its middle third meet at $\frac k9+\frac1{27}=\frac{3k+1}{27}$. The top $3k+1$ cannot be divided by $3$, so nothing can be shortened, and the $27$ stays below. With $3$, $27$, $81$ and so on in place of $9$ it is the same. But a fraction with $100$ below it never gets a bottom that $3$ divides, shortened or not.
+7. No. Each ribbon covers a fraction inside its piece, and two ribbons never cover the same one there. All fractions of the whole rope fit in one book: first those whose top and bottom add up to $1$, then to $2$, then to $3$ and so on, each with a plus and with a minus. For each sum there are only a few, so each fraction gets a line. Go through this book line by line, and enter each ribbon when the first fraction inside it comes up. Each ribbon gets a line.
 8. No. A fraction up to $1$ lies in all the heaps, and $1$ itself does, too. A fraction beyond $1$ is not in the heap of $1+\frac1n$ when $n$ is large enough. So exactly the fractions $q\le1$ are left, and this heap has a last one. The left shed accepts it when you sweep out the $1$. Then it is the heap of $1$.
 9. Yes. Suppose that the places were different, with the distance $d$ between them. From some number on, all boxes of both parcels are shorter than $\frac d2$. Take two boxes with such a number and a place that they have in common. From there it is less than $\frac d2$ to each of the two places, so by way of it one gets from one to the other in less than $d$. But a stop never makes a way shorter.
 :::
@@ -132,15 +138,15 @@ Fenoth had written this down in her own way, with a needle. The coat that she we
 | A sock, a stamp, a currant bun,
 | A bolt without a ring,
 |
-| A bill for sixteen pence, unpaid,
+| A bill for ferry pence, all paid,
 | A snail, a crust, a key,
 | And, safe at last, the thing mislaid
 | By Oliver: a pea.
 |
-| But something never seemed to stay.
-| It slipped between the seams.
-| It had no name, and so, they say,
-| She met it just in dreams.
+| But something fell out every time
+| She turned, or ran, or sat.
+| It had no name. It had no rhyme.
+| She blamed it on the cat.
 |
 | She sewed a twelfth one late last night.
 | She reached inside: it's there,

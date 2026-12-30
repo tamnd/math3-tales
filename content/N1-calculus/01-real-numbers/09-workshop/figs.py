@@ -10,16 +10,16 @@ GREEN, WOOD, DARK, COPPER, COAT, POCKET = '#4d7c5a', '#e2c79c', '#8a5a2b', '#c98
 
 TEXT = {
     'en': dict(
-        left='1 left over', short='1 missing', crease='crease', first='first sheet', second='second sheet', book='The book', names='She names', bank='bank', church='church', whistle=False,
+        left='1 left over', short='1 missing', crease='crease', fold='fold', first='first sheet', second='second sheet', book='The book', names='She names', bank='bank', church='church', whistle=False,
         titles=['Nine pennies as two squares of four and one penny more, and forty-nine pennies as two squares of twenty-five with one place empty',
-                'Two sheets of paper, one with a slanting crease that is the diagonal of a square, the other with its long side marked in the same colour',
+                'Two sheets of paper, one with an arrow that folds its short side onto its long side and with a slanting crease that is the diagonal of a square, the other with its long side marked in the same colour',
                 'A page with the line 0.2, and a line from 0 to 1 in thirds, the middle one coloured, with a passenger at 0.5',
                 'A coat with twelve pockets: in eleven of them there is something to see, and the last one is new',
                 'A river in the evening, with lamps that crowd towards the far bank, and a church on the hill behind it']),
     'vi': dict(
-        left='thừa 1', short='thiếu 1', crease='nếp gấp', first='tờ thứ nhất', second='tờ thứ hai', book='Sổ khách', names='Cô gọi tên', bank='bờ sông', church='nhà thờ', whistle=True,
+        left='thừa 1', short='thiếu 1', crease='nếp gấp', fold='gấp', first='tờ thứ nhất', second='tờ thứ hai', book='Sổ khách', names='Cô gọi tên', bank='bờ sông', church='nhà thờ', whistle=True,
         titles=['Chín xu xếp thành hai hình vuông bốn xu và thừa một xu, bốn mươi chín xu xếp thành hai hình vuông hai mươi lăm xu thì trống một chỗ',
-                'Hai tờ giấy, một tờ có nếp gấp chéo là đường chéo của một hình vuông, tờ kia có cạnh dài tô cùng màu',
+                'Hai tờ giấy, một tờ có mũi tên gấp cạnh ngắn lên cạnh dài và có nếp gấp chéo là đường chéo của một hình vuông, tờ kia có cạnh dài tô cùng màu',
                 'Trang sổ có dòng 0,2, và đoạn từ 0 đến 1 chia ba, phần giữa tô màu, có người khách ở 0,5',
                 'Chiếc áo khoác mười hai túi: mười một túi có đồ thò ra, chiếc cuối cùng là túi mới',
                 'Dòng sông buổi tối, dãy đèn dày dần về phía bờ bên kia, và ngôi nhà thờ trên ngọn đồi sau bờ']),
@@ -60,7 +60,12 @@ def sheets(t, num):
     s.path(f'M{x} {top}H{x + w}L{x} {top + w}Z', PALE, opacity=.8)
     s.line(x, top + w, x + w, top + w, GREY, 1.5, '6 5')
     s.line(x, top + w, x + w, top, ORANGE, 4)
-    s.text(x + w / 2 + 14, top + w / 2 + 30, t['crease'], '#a8492e', at='start', bold=True)
+    s.line(x, top, x + w, top, BLUE, 5)
+    s.line(x + w, top, x + w, top + w, BLUE, 5)
+    s.path(f'M{x + 22} {top + 14}Q{x + w * .72:.1f} {top + w * .28:.1f} {x + w - 16:.1f} {top + w - 34:.1f}', stroke=GREY, width=2.5, extra='stroke-dasharray="7 5"')
+    s.arrow(x + w - 21, top + w - 48, x + w - 13, top + w - 24, GREY, 2.5)
+    s.text(x + 34, top + 64, t['fold'], at='start', bold=True)
+    s.text(x + w * .3, top + w - 12, t['crease'], '#a8492e', at='start', bold=True)
     s.text(x + w / 2, top - 8, '210', bold=True)
     s.text(x - 10, top + w / 2 + 5, '210', at='end', bold=True)
     s.text(x + w / 2, top + h + 28, t['first'])
@@ -163,7 +168,8 @@ def lamps(t, num):
         s.add(f'<circle cx="{x:.1f}" cy="{y - 42}" r="{r:.1f}" fill="#ffe08a"/>')
         s.line(x, y + 14, x, y + 14 + 4 * r, '#f2c14e', max(.8, r / 2), '4 4')
     s.add(kit.person('oliver', 52, 214, .8), kit.person('alice', 98, 214, .8, 1, 10))
-    s.text(560, 284, t['bank'], 'white', bold=True)
+    s.text(484, 280, t['bank'], 'white', at='end', bold=True)
+    s.arrow(490, 275, 530, 275, 'white', 2.5)
     s.text(594, 44, t['church'], 'white', at='end', bold=True)
     return s
 
