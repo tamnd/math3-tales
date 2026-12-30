@@ -20,7 +20,7 @@ TEXT = {
                road=[('8.1 Vector riêng', 'mũi tên giữ đường thẳng'), ('8.2 Đa thức đặc trưng', 'tìm các trị riêng'), ('8.3 Không gian riêng', 'mọi vector riêng của một số'),
                      ('8.4 Chéo hóa', 'mỗi phương một phép nhân'), ('8.5 Các bội', 'cần đến dạng Jordan'), ('8.6 Trị riêng phức', 'kéo giãn và quay'),
                      ('8.7 Hệ thức truy hồi', 'đi thẳng đến tháng 100'), ('8.8 Phương pháp lũy thừa', 'đường mạnh nhất thắng')],
-               ask='Có đủ vector riêng độc lập không?', cases=['đủ', 'thiếu', 'không có số thực'], use='Cho máy chạy nhiều lượt',
+               ask='Có đủ vector riêng độc lập không?', cases=['đủ', 'thiếu', 'toàn số phức'], use='Cho máy chạy nhiều lượt',
                titles=['Mũi tên xanh đi vào bản đồ cao su và mũi tên cam đi ra', 'Vòng tròn có tám mũi tên trên chiếc tất dài ra',
                        'Ba đường gồm các chấm: tăng lên, giữ nguyên và lụi dần', 'Tám ô, mỗi ô một mục, và ở giữa là một câu hỏi có ba câu trả lời', 'Ba quảng trường nối thành vòng và bảng của sáu giờ']),
 }
@@ -94,7 +94,7 @@ def beans(t, num):
 
 def road(t, num):
     s = Sheet(700, 448)
-    x, w, h = (12, 252, 492), 196, 64
+    x, w, h = (12, 246, 480), 208, 64
     for i, (title, line) in enumerate(t['road']):
         left, top = x[i % 3], (14, 224, 370)[i // 3]
         s.rect(left, top, w, h, SAND, INK, r=9)
@@ -102,7 +102,7 @@ def road(t, num):
         s.text(left + w / 2, top + 49, line, size=14)
     for k in range(2):
         s.arrow(x[k] + w + 4, 46, x[k + 1] - 4, 46, INK, 2)
-    s.arrow(590, 82, 590, 110, INK, 2)
+    s.arrow(584, 82, 584, 110, INK, 2)
     s.rect(12, 114, 676, 46, '#fff', BLUE, 2, r=9)
     s.text(350, 143, t['ask'], bold=True)
     for left, word in zip(x, t['cases'], strict=True):
