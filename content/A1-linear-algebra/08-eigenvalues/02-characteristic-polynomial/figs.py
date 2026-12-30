@@ -1,70 +1,162 @@
-"""The pictures of A1 8.2: the bent pattern board, the turns between two degrees, the squares that go flat."""
-from math import atan2, cos, degrees, radians, sin
+"""Pictures of A1 8.2: chalk lines, a square on the glass of a radio, and curves that cross zero."""
+from math import cos, radians, sin
 
-from kit import *
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BIG, DIAL, PUSH, TRIES, TURN, A, det, go, minus, p
 
-A = lambda x, y: (4*x + y, 2*x + 3*y)          # the pattern board of Nell after the storm
+TEXT = {
+    'en': dict(tried='83 chalk lines', kept='kept by the machine', near='number 21', dial='dial', flat='flat', over='turned over',
+               first='image of (1, 0)', second='image of (0, 1)', area='area with its sign', trace='trace', dete='determinant', summ='sum', prod='product',
+               plate='the plate', values='the eigenvalues', green='green machine', push='sideways push', turn='quarter turn',
+               road=[('Machine A', 'the numbers of the plate'), ('A − λI', 'subtract on the diagonal'), ('Area = 0', 'the square goes flat'),
+                     ('Solve for λ', 'at most n eigenvalues'), ('Solve for v', 'put each λ back')],
+               titles=['A half circle of chalk lines with two dashed lines between them', 'A square with a letter, for six numbers on the dial',
+                       'The curve of the area with zeros at 1 and 3', 'The plate of the machine, its trace and its determinant',
+                       'Three curves: two zeros, one zero, no zero', 'A curve of degree three with the zeros 1, 2 and 4',
+                       'The road from the plate to the eigenvectors']),
+    'vi': dict(tried='83 đường phấn', kept='đường được giữ nguyên', near='đường số 21', dial='núm xoay', flat='bẹp', over='bị lật',
+               first='ảnh của (1; 0)', second='ảnh của (0; 1)', area='diện tích có dấu', trace='vết', dete='định thức', summ='tổng', prod='tích',
+               plate='tấm biển', values='các trị riêng', green='máy xanh', push='máy xô nghiêng', turn='máy quay 1/4 vòng',
+               road=[('Cỗ máy A', 'các số trên tấm biển'), ('A − λI', 'chiếc đài trừ đi λ'), ('Diện tích = 0', 'hình vuông bị bẹp'),
+                     ('Giải ra λ', 'nhiều nhất n trị riêng'), ('Giải ra v', 'thay từng λ vào')],
+               titles=['Nửa vòng tròn đầy đường phấn, hai đường nét đứt nằm ở khe giữa', 'Hình vuông có chữ R ứng với sáu số trên núm xoay',
+                       'Đường cong diện tích bằng 0 ở 1 và 3', 'Tấm biển của cỗ máy, vết và định thức của nó',
+                       'Ba đường cong: hai nghiệm, một nghiệm, không có nghiệm', 'Đường cong bậc ba có nghiệm 1, 2 và 4',
+                       'Con đường từ tấm biển đến các vector riêng']),
+}
 
-def poly(p, fill, c=INK, w=2, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{fill}" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
 
-def turn(d):
-    v = (cos(radians(d)), sin(radians(d))); w = A(*v)
-    return degrees(atan2(v[0]*w[1]-v[1]*w[0], v[0]*w[0]+v[1]*w[1]))
+def chalk(t, num):
+    s = Sheet(700, 390)
+    x, y, r = 350, 350, 270
 
-# ---- 1. the loft: the small sail on the table, the large sail on the floor, the same scale for both
-sail = [(0, 0), (0, 1.35), (.8, .1)]
-b = ['<rect y="318" width="760" height="52" fill="#e9dcc0"/>', '<path d="M0 60 L380 8 L760 60" fill="none" stroke="#cdbb95" stroke-width="10"/>']
-fx, fy, u = 236, 304, 43
-b += [f'<rect x="214" y="58" width="300" height="262" fill="#cdb48a" stroke="{WOOD}" stroke-width="5"/>']
-b += [line(214, y, 514, y, '#bfa577', 1) for y in range(84, 320, 26)]
-b += [poly([(fx+u*4*x, fy-u*4*y) for x, y in sail], 'none', '#fff', 2, 'stroke-dasharray="6 6"')]
-b += [poly([(fx+u*p, fy-u*q) for p, q in (A(*s) for s in sail)], '#fffdf7', RED, 3, 'fill-opacity=".9"')]
-b += [f'<rect x="66" y="226" width="112" height="10" fill="{WOOD}"/>', line(78, 236, 78, 330, WOOD, 7), line(166, 236, 166, 330, WOOD, 7)]
-b += [f'<rect x="80" y="150" width="84" height="76" fill="#fff" stroke="{SOFT}"/>', poly([(100+u*x, 218-u*y) for x, y in sail], '#dfe9f7', BLUE, 2.5)]
-tip = (fx+u*A(0, 1.35)[0], fy-u*A(0, 1.35)[1])
-b += [line(100, 218-u*1.35, 196, 92, INK, 4), line(196, 92, tip[0], tip[1], INK, 4), f'<circle cx="196" cy="92" r="6" fill="{GOLD}" stroke="{INK}"/><circle cx="{tip[0]:.1f}" cy="{tip[1]:.1f}" r="5" fill="#fff" stroke="{INK}"/>']
-b += ['<path d="M208 0 C216 34 196 60 206 84" fill="none" stroke="#6b4a2b" stroke-width="11" stroke-linecap="round"/><path d="M210 40 C226 44 240 34 250 22" fill="none" stroke="#6b4a2b" stroke-width="5" stroke-linecap="round"/>']
-b += [f'<ellipse cx="{x}" cy="{y}" rx="13" ry="7" fill="{GREEN}" transform="rotate({r} {x} {y})"/>' for x, y, r in ((254, 18, -30), (238, 24, 30), (190, 44, 20), (226, 60, 40), (184, 70, -20), (262, 34, 20))]
-b += [person('nell', 566, 344, 1.12, -1, 12), person('oliver', 632, 346, 1.12, -1), person('alice', 32, 346, 1.12, 1)]
-b += ['<path d="M664 344 L664 322 C680 312 728 312 744 322 L744 344 Z" fill="#fff" stroke="#bdb8aa" stroke-width="1.5"/><path d="M664 332 L744 332" stroke="#d8d2c2"/>', cat(704, 318, .85, look=-1)]
-save('1-loft.svg', 760, 370, b, 'A small sail on a table, and beside it the large sail that the bent board draws: it leans over to the right; the dashed sail is the one that Nell wants; the cat lies on a folded sail')
+    def end(angle, k=1.0):
+        return x + k * r * cos(radians(angle)), y - k * r * sin(radians(angle))
+    for k in range(1, TRIES + 1):
+        a = k * 180 / TRIES
+        s.line(*end(a, .12), *end(a), INK if k == 21 else '#a9a9a9', 2 if k == 21 else 1)
+    for a in (45, 135):
+        s.line(x, y, *end(a, 1.13), ORANGE, 2.5, '7 5')
+    s.dot(x, y, INK, 5)
+    s.text(670, 40, t['kept'], at='end', bold=True)
+    s.line(600, 48, end(45, 1.1)[0] + 6, end(45, 1.1)[1] - 2, GREY, 1)
+    s.text(678, 200, t['near'], at='end')
+    s.line(605, 190, end(180 * 21 / TRIES)[0] + 3, end(180 * 21 / TRIES)[1] + 2, GREY, 1)
+    s.text(30, 60, t['tried'], at='start', bold=True)
+    s.line(110, 68, end(150)[0] - 3, end(150)[1] - 2, GREY, 1)
+    return s
 
-# ---- 2. the turns for whole degrees
-X, Y = (lambda d: 60+50*(d+68)), (lambda t: 118-15*t)
-b = [line(40, 118, 530, 118, INK, 1.4)]
-for t in (-6, -3, 3, 6): b += [line(40, Y(t), 530, Y(t), SOFT, 1), text(34, Y(t)+4, f'{abs(t)}°', 12, INK, 'end')]
-b.append(text(34, 122, '0', 12, INK, 'end'))
-b.append(f'<rect x="{X(-64)}" y="22" width="50" height="196" fill="#fbe6d2"/>'); b.append(line(X(-64), 118, X(-63), 118, INK, 1.4))
-for d in range(-68, -58):
-    c = RED if d in (-64, -63) else INK
-    b += [line(X(d), 118, X(d), Y(turn(d)), c, 1.5), f'<circle cx="{X(d)}" cy="{Y(turn(d)):.1f}" r="5" fill="{c}"/>', text(X(d), 236, f'{-d}°', 13, c)]
-b += [text(X(-63.5), 46, '?', 26, RED)]
-save('2-between.svg', 560, 246, b, 'The turn of the line for each whole degree from 68 to 59 below east: from about 6 degrees to one side to 7 degrees to the other side, and the change of side is between 64 and 63')
 
-# ---- 3. the squares
-b = []; u = 17
-for k, lam in enumerate(range(6)):
-    f = lambda x, y, lam=lam: (A(x, y)[0]-lam*x, A(x, y)[1]-lam*y)
-    P = [f(0, 0), f(1, 0), f(1, 1), f(0, 1)]; xs, ys = [p[0] for p in P], [p[1] for p in P]
-    cx = 92+176*(k % 3); cy = 92+162*(k//3)
-    ox, oy = cx-u*(min(xs)+max(xs))/2, cy+u*(min(ys)+max(ys))/2
-    area = (4-lam)*(3-lam)-2; c = BLUE if area > 0 else (RED if area == 0 else GOLD)
-    b += [line(ox+u*i, cy-62, ox+u*i, cy+52, '#ece6d6', 1) for i in range(-9, 10) if abs(ox+u*i-cx) < 80]
-    b += [line(cx-80, oy-u*j, cx+80, oy-u*j, '#ece6d6', 1) for j in range(-9, 10) if -62 <= oy-u*j-cy <= 52]
-    if area: b.append(poly([(ox+u*x, oy-u*y) for x, y in P], c, c, 2, 'fill-opacity=".22"'))
-    else:
-        b.append(line(ox+u*min(P, key=lambda p: (p[1], p[0]))[0], oy-u*min(ys), ox+u*max(P, key=lambda p: (p[1], p[0]))[0], oy-u*max(ys), c, 5))
-    b += [f'<circle cx="{ox:.1f}" cy="{oy:.1f}" r="3.4" fill="{INK}"/>', text(cx-74, cy-46, f'{lam}', 19, c, 'start', 'font-weight="bold"')]
-save('3-squares.svg', 536, 306, b, 'What is left of a square of one foot after 0, 1, 2, 3, 4 and 5 times the line are taken away; for 2 and for 5 only a line is left')
+def glass(t, num):
+    s, u = Sheet(700, 560), 34
+    centre = {0: (.0, .0), .5: (.0, .0), 1: (-.2, -.2), 2: (.0, .0), 3: (0, 0), 4: (.9, .9)}
+    for i, lam in enumerate(DIAL):
+        cx, cy = 120 + 230 * (i % 3), 135 + 250 * (i // 3)
+        m = minus(A, lam)
+        s.dot(cx, cy, SAND, 95)
+        s.ring(cx, cy, 95, 95, INK, 1.5, '')
+        mid = go(m, (.5, .5))
+        dx, dy = mid if lam in (0, .5, 1, 4) else centre[lam]
+        if lam == 2:
+            dx, dy = .5, .5
+        ox, oy = cx - dx * u, cy + dy * u
 
-# ---- the still picture of the play
-b = []; u = 26; f = lambda x, y: (A(x, y)[0]-x, A(x, y)[1]-y)
-b += [line(40+u*i, 16, 40+u*i, 224, SOFT, 1) for i in range(0, 8)] + [line(40, 224-u*j, 40+u*7, 224-u*j, SOFT, 1) for j in range(0, 9)]
-b += [poly([(66+u*x, 198-u*y) for x, y in (f(0, 0), f(1, 0), f(1, 1), f(0, 1))], BLUE, BLUE, 2.5, 'fill-opacity=".22"'), f'<circle cx="66" cy="198" r="4" fill="{INK}"/>']
-b += [line(250, 150, 420, 150, INK, 1.4)]
-pts = [(250+25*l+10, 150-11*((4-l)*(3-l)-2)) for l in [i/10 for i in range(0, 64)]]
-pts = [p for p in pts if p[1] > 14]
-b += [f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="{GOLD}" stroke-width="3"/>']
-b += [f'<circle cx="{260+25}" cy="{150-44}" r="7" fill="{BLUE}"/>'] + [f'<circle cx="{260+25*l}" cy="150" r="5" fill="{RED}"/>' for l in (2, 5)] + [line(260+25*l, 146, 260+25*l, 154, INK, 1.2) + text(260+25*l, 200, str(l), 13) for l in range(7)]
-save('play-still.svg', 440, 240, b, 'The square that is left after 1 is taken away has the size 4; the curve of the sizes meets the line at 2 and at 5')
+        def at(v, ox=ox, oy=oy):
+            return ox + v[0] * u, oy - v[1] * u
+        a, b = go(m, (1, 0)), go(m, (0, 1))
+        flat = abs(det(m)) < 1e-9
+        s.line(cx - 80, oy, cx + 80, oy, GREY, 1)
+        s.line(ox, cy - 72, ox, cy + 72, GREY, 1)
+        if not flat:
+            s.poly([at(q) for q in ((0, 0), a, go(m, (1, 1)), b)], fill=BLUE, opacity=.15, stroke=GREY, width=1)
+            # the letter R is drawn by the same matrix. The sheet has y down, so the off-diagonal numbers change their sign
+            s.add(f'<g transform="translate({at((0, 0))[0]:.1f} {at((0, 0))[1]:.1f}) matrix({m[0][0]} {-m[1][0]} {-m[0][1]} {m[1][1]} 0 0)">'
+                  f'<text x="{u / 2}" y="{-u * .17}" font-size="{u * .9:.0f}" font-weight="600" fill="{INK}" text-anchor="middle">R</text></g>')
+        same = lam == 1
+        s.arrow(*at((0, 0)), *at(a), ORANGE, 6 if same else 3.5)
+        s.arrow(*at((0, 0)), *at(b), BLUE, 2.5 if same else 3.5)
+        s.text(cx, cy + 122, f'{t["dial"]}: {num(lam)}' + (', ' + t['flat'] if flat else ', ' + t['over'] if det(m) < 0 else ''), bold=flat)
+    s.arrow(130, 543, 172, 543, ORANGE, 3.5)
+    s.text(182, 548, t['first'], at='start')
+    s.arrow(390, 543, 432, 543, BLUE, 3.5)
+    s.text(442, 548, t['second'], at='start')
+    return s
+
+
+def curve(t, num):
+    s = Sheet(700, 370)
+    q = s.plane(150, 270, 100, xs=(0, 4), ys=(-1, 3), unit_y=62, names=(t['dial'] + ' λ', t['area']), num=num)
+    s.curve([q(k / 20, p(A, k / 20)) for k in range(0, 84)], BLUE)
+    for lam in (1, 3):
+        s.dot(*q(lam, 0), ORANGE, 8)
+        s.text(q(lam, 0)[0] + (16 if lam == 1 else -16), 257, f'λ = {lam}', at='start' if lam == 1 else 'end', bold=True)
+    for lam in (0, 2, 4):
+        s.dot(*q(lam, p(A, lam)), BLUE, 5)
+    return s
+
+
+def plate(t, num):
+    s = Sheet(700, 230)
+    s.rect(40, 60, 150, 116, '#efe3c2', INK, r=8)
+    s.matrix(64, 74, [['2', '1'], ['1', '2']], w=46, h=40, fill=lambda i, j: (ORANGE, .3) if i == j else ('#ffffff', .8), brackets=False)
+    s.text(115, 45, t['plate'], bold=True)
+    s.text(355, 95, f'{t["trace"]}: 2 + 2 = 4')
+    s.text(355, 160, f'{t["dete"]}: 2·2 − 1·1 = 3')
+    s.arrow(206, 90, 262, 90, INK, 2)
+    s.arrow(206, 155, 250, 155, INK, 2)
+    s.arrow(458, 90, 500, 90, INK, 2)
+    s.arrow(468, 155, 500, 155, INK, 2)
+    s.text(590, 45, t['values'], bold=True)
+    s.text(590, 95, f'{t["summ"]}: 3 + 1 = 4')
+    s.text(590, 160, f'{t["prod"]}: 3 · 1 = 3')
+    s.text(350, 212, 'λ² − 4λ + 3 = (λ − 3)(λ − 1)', bold=True)
+    return s
+
+
+def three(t, num):
+    s = Sheet(700, 340)
+    for i, (m, name, ends) in enumerate(((A, t['green'], (0, 4)), (PUSH, t['push'], (-1, 3)), (TURN, t['turn'], (-2, 2)))):
+        x0 = 40 + 228 * i - 40 * ends[0]
+        q = s.plane(x0, 235, 40, xs=ends, ys=(-1, 4), grid=False, num=num, numbers=False)
+        for k in range(ends[0], ends[1] + 1):
+            s.line(q(k, 0)[0], 232, q(k, 0)[0], 238, GREY, 1.2)
+            if k:
+                s.text(q(k, 0)[0], 256, num(k), GREY, size=14)
+        s.curve([q(k / 25, p(m, k / 25)) for k in range(25 * ends[0], 25 * ends[1] + 1) if p(m, k / 25) <= 4.2], BLUE)
+        for z in {0: (1, 3), 1: (1,), 2: ()}[i]:
+            s.dot(*q(z, 0), ORANGE, 7)
+        s.text(40 + 228 * i + 80, 325, name, bold=True)
+        s.text(q(ends[1], 0)[0] + 14, 226, 'λ', size=15)
+        s.text(q(0, 0)[0], 48, 'p(λ)', size=15)
+    return s
+
+
+def cubic(t, num):
+    s = Sheet(700, 370)
+    q = s.plane(140, 220, 100, xs=(0, 5), ys=(-8, 12), unit_y=14, step=20, names=('λ', 'p(λ)'), numbers=False, grid=False)
+    for k in range(1, 6):
+        s.line(q(k, 0)[0], 216, q(k, 0)[0], 224, GREY, 1.2)
+        s.text(q(k, 0)[0] + (12 if k in (2,) else 0), 244, num(k), INK if k in (1, 2, 4) else GREY, size=15, bold=k in (1, 2, 4))
+    for v in (-8, 12):
+        s.line(136, q(0, v)[1], 144, q(0, v)[1], GREY, 1.2)
+        s.text(130, q(0, v)[1] + 5, num(v), GREY, at='end', size=14)
+    s.line(*q(5, 12), 136, q(0, 12)[1], PALE, 1)
+    s.curve([q(k / 40, p(BIG, k / 40)) for k in range(201)], BLUE)
+    for z in (1, 2, 4):
+        s.dot(*q(z, 0), ORANGE, 8)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = chalk, glass, curve, plate, three, cubic, road
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

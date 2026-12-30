@@ -1,229 +1,194 @@
 ---
-title: The Screw That Went the Wrong Way
+title: The Mysterious Screw
+form: 2
 ---
 
-::: sofar
-**The story so far.** On two nights the lamp in the locked garden has sent a hundred flashes, long and short, and nobody can read them. Alice wrote them in a line that goes round the edge of the page and up the side, and the two nights are different in nine places. Now it is Friday. There is a cloud on the hill and rain in the air, and tomorrow at noon the river shuts. One has to lay the flashes out, and for this the professor has a large table.
+At twenty past four the cat Euclid got up from the table in the professor's study, stretched himself, and moved to the window. Nobody asked him why. Under the table lay Professor Abel, who was holding the loose leg. On the table knelt Oliver with a screwdriver. The leg had been loose since Easter, and a long screw went down into it through the table top.
+
+Oliver turned the screwdriver with great care. The screw turned with it, and moved, and he was content. After the ninth turn he had it in his hand. The leg fell to one side, the table went after it, and then came Oliver, two inkpots and the tea.
+
+![Figure 1. The table, one moment before twenty-one minutes past four.](figs/01-en.svg)
+
+::: {.verse}
+**The Cat Leaves in Time**
+
+| The cat gave a look at the table and chair,
+|     And one at the boy on his knees.
+| He thought for a second, and got out of there
+|     With a stretch, and in time, if you please.
+|
+| The screw was turned left, and it rose like the sun,
+|     The table leg started to lean,
+| The inkpots went down to the floor one by one
+|     And painted the carpet dark green.
+|
+| So right sends it down, and then left sends it up,
+|     Though round goes the hand like a wheel,
+| And tea on the carpet and half a blue cup
+|     Are proof that the difference is real.
 :::
 
-Twenty-three buttons lay on the table when it bowed.
+From under the table came a dry voice. "I am still holding the leg," it said.
 
-It did this quite slowly. Clara had lent them her button box, and Alice was laying the first of the two messages in rows, black for long and white for short. Oliver only leaned over to see. The table went down at one corner, politely, like a waiter. The buttons went the same way. The box went after them.
+That is a strange thing about a screw. The hand goes round, always in one flat circle. But the screw goes up or down, and up and down are not in the circle at all. How can a turning in a plane say in which direction, out of the plane, something has to go?
 
-Then it was very quiet, except for one white button, which rolled on for a while.
+## The turn and the third direction
 
-"It does that," said the professor. "It has done it since my grandfather."
+Usual screws are all cut in the same way. Look at the screw from above. If you turn it with the clock, it goes down into the wood. If you turn it against the clock, it comes up. Oliver had turned it against the clock.
 
-Alice looked at the floor. There were buttons under the chairs, under the shelves and in both of the professor's slippers. "It had just started to look like something," she said.
+One can carry this rule about without a screw. Close the right hand as if it held a stick, and stretch the thumb. If the fingers go round like the turn, the thumb shows where the screw goes. This is the **right-hand rule**. The left hand shows the wrong side. Oliver tried it with his left hand at once, because in his right he had the screw.
 
-"Like what?" asked Oliver.
+| Turn, seen from above | The screw | The right thumb |
+|---|---|---|
+| Against the clock | Comes up out of the wood | Up |
+| With the clock | Goes down into the wood | Down |
 
-"I don't know! It had *just started*!"
+![Figure 2. The right hand, a screw that comes out, and a screw that goes in.](figs/02-en.svg)
 
-## To the right is tight
+Now take two arrows on the table top instead of a turn. From one point go $\mathbf u=(2,0,0)$ and $\mathbf v=(1,3,0)$. The third entry is the height above the table, and here it is 0. The short way round from $\mathbf u$ to $\mathbf v$ is a turn, against the clock. So the pair has a third direction, and it goes up.
 
-The leg at that corner was as thick as Oliver's arm. At the top it turned into a wooden screw, and the screw went up through the table and looked out on the other side. There one saw its round end with a groove across, like a wooden coin. It was loose. Between the leg and the table was a gap, and one could put a finger into it.
+We look for an arrow $\mathbf w=(w_1,w_2,w_3)$ which makes a right angle with both. Two arrows make a right angle when their dot product is 0. With $\mathbf u$ this gives $2w_1=0$, so $w_1=0$. With $\mathbf v$ it gives $w_1+3w_2=0$, so $w_2=0$ too. Only $(0,0,w_3)$ is left. The arrow stands upright on the table. But it may still be long or short, and it may go up or down.
 
-"So it has to go up," said Oliver.
+## Two choices
 
-"It has to go up," said the professor. He took off his jacket. They pushed a fat book under each of the three honest legs, so that the fourth one hung free, and lay down under the table on their backs. "There is an old rule," said the professor into the dark. "To the right is tight."
+Two things are still open, and mathematicians have fixed them in this way. The right hand chooses the side. And the length is the area of the parallelogram that the two arrows make, like a mat which they hold between them. This arrow is called the **cross product** of $\mathbf u$ and $\mathbf v$ and is written $\mathbf u\times\mathbf v$.
 
-The leg was stiff, and they could only turn it with their bare hands. So they took it in turns, always to the right. For an hour nobody heard anything but breathing, and now and then a word that the professor asked Oliver to forget. Alice crawled round and collected buttons. When she had been behind the last shelf, she put her finger into the gap.
+Our mat has the base 2 and the height 3, so its area is 6. The product goes up:
 
-Two fingers fitted in.
+$$\mathbf u\times\mathbf v=(0,0,6),\qquad \mathbf v\times\mathbf u=(0,0,-6)$$
 
-"It's going *down*," she said.
+If we go from $\mathbf v$ to $\mathbf u$, the fingers go round the other way, and the thumb points down. So the order counts: $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. With numbers one may turn a product round. Here one gets the opposite arrow, as with a screw that is turned the wrong way.
 
-"It can't," said Oliver from below. "We're turning it to the right."
+![Figure 3. The mat of the two arrows. u × v goes up, and v × u goes down. Both are drawn at half their length.](figs/03-en.svg)
 
-Alice looked at the table top. The wooden coin was moving, and the groove on it went round like the hand of a clock. But like the hand of a clock that has had enough. "You're turning it to the left!" she cried. "I can see it!"
+## How to calculate it
 
-"To the right!"
+For arrows that do not lie flat on a table there is a formula. It is made so that both right angles come out:
 
-"To the *left*!"
+$$\mathbf u\times\mathbf v=(u_2v_3-u_3v_2,\ \ u_3v_1-u_1v_3,\ \ u_1v_2-u_2v_1)$$
 
-![Figure 1. Friday, about noon. Three legs stand on books, and the fourth hangs free.](figs/1-table.svg)
+For each entry of the answer, cover this entry in both arrows. Four numbers are left. Multiply them crosswise and subtract. Only in the middle entry one subtracts the other way round, as the table shows. Alice tried it with $(1,1,2)\times(2,0,0)$:
 
-"Then come down here and look!" shouted Oliver, and he shot out from under the table. Alice lay down in his place, and he climbed on a chair and looked from above. The professor, who had not been asked, went on turning.
+| Entry | Covered | Calculation | Result |
+|---|---|---|---:|
+| First | 1 and 2 | $1\cdot0-2\cdot0$ | 0 |
+| Second | 1 and 0 | $2\cdot2-1\cdot0$ | 4 |
+| Third | 2 and 0 | $1\cdot0-1\cdot2$ | −2 |
 
-For a while nobody said anything.
+So the product is $(0,4,-2)$. There is a test for every such calculation. The dot product with $(1,1,2)$ is $4-4=0$, and with $(2,0,0)$ it is 0 as well. This is always so. If one multiplies out $\mathbf u\cdot(\mathbf u\times\mathbf v)$, one gets six terms, two from each entry. The first entry gives $+u_1u_2v_3$ and the second gives $-u_2u_1v_3$, and these two cancel. The other four cancel in the same way.
 
-"Now it goes to the right," said Alice from below.
+The length must be the area of the mat. Look at the first mat again, with $\mathbf u=(2,0,0)$ and $\mathbf v=(1,3,0)$. The shadow of $\mathbf v$ on $\mathbf u$ has the length 1, for $\mathbf u\cdot\mathbf v=2$, and this is divided by the length 2 of $\mathbf u$. The square of $\mathbf v$ is 10. The height stands at a right angle to the shadow, so by Pythagoras its square is $10-1=9$. The square of the base is 4, and $4\cdot9=36=6^2$. The same steps with any two arrows give
 
-"Now it goes to the left," said Oliver from above. He got down from the chair, looked under the table, and got up again. "But he hasn't *changed* anything!"
+$$(\text{area})^2=\|\mathbf u\|^2\left(\|\mathbf v\|^2-\frac{(\mathbf u\cdot\mathbf v)^2}{\|\mathbf u\|^2}\right)=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2$$
 
-![Figure 2. One turn and two clocks. Whoever lies below sees the leg go with the clock. Whoever stands above sees it go against the clock.](figs/2-clocks.svg)
+If one squares the three entries of the formula, adds them and sorts the terms, just this right side comes out. We leave out the sorting. It is long but contains no trick.
 
-## The thumb
+One can also write the area with the angle $\theta$ between the arrows. In a right triangle, the side opposite an angle divided by the longest side is called the **sine** of the angle. Here this is the height divided by $\|\mathbf v\|$. So the height is $\|\mathbf v\|\sin\theta$, and the area is $\|\mathbf u\|\,\|\mathbf v\|\sin\theta$. If the angle is larger than 90°, the arrow $\mathbf v$ leans the other way, and we take the sine of $180^\circ-\theta$, the angle on that side.
 
-"That's a silly rule," said Alice. She was sitting on the floor now with dust in her hair. "It's only true for the one who's lying down."
+Does the formula also choose the side of the right hand? For our two arrows it gives $(0,0,2\cdot3-0\cdot1)=(0,0,6)$, which goes up, as it should. Now turn and stretch the two arrows slowly into any other pair, so that they are never parallel on the way. The product changes slowly too, and it is never $\mathbf 0$, for the mat always has an area. So it cannot jump to the other side, and it stays with the thumb.
 
-The professor had come out as well. He looked for his pocket knife and then for an apple. "Where do you want the leg to go?" he asked.
+If the arrows are parallel, the mat has no width, and the product is $\mathbf 0$. This must be so, for two parallel arrows do not say which way to turn, and many directions make a right angle with both.
 
-"Up!" said both of them.
+![Figure 4. The area is base times height. For parallel arrows nothing is left of the mat.](figs/04-en.svg)
 
-"Ah," said the professor. "So there is something about which you agree."
+There is one more trap, and Oliver found it. He moved the brackets in a product of three arrows, as one may do with numbers. Let $\mathbf f=(1,0,0)$ go forwards and $\mathbf l=(0,1,0)$ to the left. Then $\mathbf f\times\mathbf l$ goes up, and $\mathbf f\times(\mathbf f\times\mathbf l)=(0,-1,0)$ goes to the right. But $(\mathbf f\times\mathbf f)\times\mathbf l=\mathbf 0$, because $\mathbf f$ is parallel to itself. The brackets must stay where they are.
 
-Oliver thought about that. He took a tin of screws from the shelf, ordinary ones made of iron, and began to turn one into a slice of apple. "It's odd," he said. "My hand goes round and round. But the screw goes straight on."
+## A pencil for every sheet, and a box
 
-He turned the slice round, so that the screw went towards him. He held it over his head and turned it into the apple from below. He always held it with his right hand, his fingers went round it, and his thumb lay along it. And then he saw it.
+The first use is in geometry. Two arrows in a plane that are not parallel give, by their cross product, a normal of the plane, that is, an arrow at right angles to it. In the glass roof of the observatory lie the arrows $(-3,2,0)$ and $(-3,0,1)$, and their product is $(2,3,6)$. So the equation of the roof begins with $2x+3y+6z$. Nobody has to guess the normal now.
 
-"It goes where my thumb goes," he said. "Alice! Always! It doesn't matter where you look from. My fingers show how it turns, and my thumb shows where it goes. One turn, one arrow. You can stand on your head!"
+The second use is a box. Let a third arrow $\mathbf w=(1,1,2)$ stand crooked on the mat. The three arrows make a crooked box, like a pile of books that somebody has pushed. Its volume is the area of the mat times the height, and the height is only the part of $\mathbf w$ in the direction of $\mathbf u\times\mathbf v$. The dot product multiplies the area 6 by this part, which is 2:
 
-Alice took the screw and tried it out, with the thumb up, with the thumb down and with the thumb at the professor. It was so.
+$$(\mathbf u\times\mathbf v)\cdot\mathbf w=(0,0,6)\cdot(1,1,2)=12$$
 
-"So once more," she said. "The leg has to go up. Thumb up." She stuck her right thumb up beside the leg and looked at how the fingers curled. "So it has to turn like *this*."
+![Figure 5. The crooked box. Its volume is the area 6 times the height 2.](figs/05-en.svg)
 
-They looked at her fingers. It was the way in which Oliver and the professor had been turning for an hour.
+This is the **triple product**. If $\mathbf w$ is on the other side of the mat, it has a minus sign, and the volume is the number without the sign. If it is 0, the box is flat, and the three arrows lie in one plane.
 
-Now it was worse than before. The rule was right, and it did not matter who looked from where. The turn was right as well. And the leg went down. What is wrong here? Look at the two screws in Figure 3. One is from the tin and the other is the leg. Then read on.
+## Oliver and the door
 
-![Figure 3. On the left a screw from the tin, on the right the leg. Each hand has its thumb up.](figs/3-screws.svg)
+Oliver wanted to fetch a cloth for the carpet. He ran to the door and pushed it close to the hinge, as hard as he could. The door opened as slowly as a door in a dream.
 
-## The mirror
+A force turns a door better if it works far from the hinge. The measure of the turning is called **torque** and is also a cross product: $\boldsymbol\tau=\mathbf r\times\mathbf F$. The sign $\boldsymbol\tau$ is the Greek letter tau. Here $\mathbf r$ goes from the hinge to the hand, and $\mathbf F$ is the force of the hand. Force is measured in newtons, and 10 newtons is about the weight of a litre of water. The unit N·m is the newton metre, newtons times metres.
 
-Oliver was lying under the table again. The gap was two fingers wide, and that was the good thing about the lost hour: for the first time one saw the thread. He held the iron screw beside it. He held it nearer. Then he laughed so hard that he bumped his head.
+| Where and how the hand pushes | Distance | Force | Torque (N·m) |
+|---|---:|---:|---:|
+| At the handle, across the door | 0.8 m | 10 N | 8 |
+| Close to the hinge, across the door | 0.1 m | 10 N | 1 |
+| Close to the hinge, across the door | 0.1 m | 80 N | 8 |
+| At the handle, towards the hinge | 0.8 m | 10 N | 0 |
 
-"It leans the wrong way!" he called. "On the iron one the grooves go up to the right. On the leg they go up to the left! There's nothing wrong with us. It's a *mirror screw*!"
+![Figure 6. The door from above. The mat between r and F shows the torque. The second mat is small, and the third is as large as the first.](figs/06-en.svg)
 
-"Perhaps you've got yours upside down," said Alice.
+The torque is the area of the mat between $\mathbf r$ and $\mathbf F$. Close to the hinge the mat is narrow, and Oliver needed eight times the force, 80 newtons. If one pushes towards the hinge, the two arrows are parallel, and nothing turns. And the arrow $\boldsymbol\tau$ itself? It lies along the hinge, up or down, just as a screw in the hinge would move if it turned with the door. The door turns in one plane, and a single arrow at a right angle to this plane is enough to show the plane, the way round and the strength. In this way one describes the turning of wheels, tops and planets.
 
-He turned it upside down. The grooves still went up to the right. He turned it back, and they still went up to the right.
+## The road so far
 
-"It doesn't help," he said. "You can turn it as you like. You'd have to pull it through a mirror." And he took his *left* hand, put it round the leg with the thumb up, and turned the way his fingers curled. The gap closed a little. It was no more than a fingernail, but it closed.
+![Figure 7. From a screw to a door.](figs/07-en.svg)
 
-"My grandfather made this table," said the professor thoughtfully. "He could not bear it when people borrowed his table legs."
+At six o'clock the table stood on four legs. Alice had turned the screw, with the clock. The cat came back and lay down in the old place, and she read:
 
-## The hole that was for nothing
+::: {.verse}
+**The Third Arrow**
 
-It went well until the gap was as thin as a coin. Then the leg stuck. Oliver pulled until his hands slipped off, and the professor pulled until his glasses slipped off.
-
-"What's the hole for?" asked Alice.
-
-There was a hole right through the leg, a little below the table. "For nothing," said the professor. "It has always been there."
-
-Alice went away and came back with the broom. The stick fitted into the hole as if the two had known each other for a long time.
-
-Oliver took hold of it close to the leg, because that was where the turning had to happen, and pushed. Nothing happened. "Further out," said Alice. "On a door the handle isn't beside the hinge either." He went to the very end and pushed as hard as he could, in the direction in which he happened to be standing. The leg groaned, but it stayed. Then he pushed *along* the stick, towards the leg. This was only an attempt, and he had a bump from it until Sunday.
-
-"You're far enough out," said Alice, "but you're pushing askew. A bit of it goes along the stick, and that does nothing. Like Ivo! Only the other way round. This time it's the bit *square* to it that counts!"
-
-She moved his elbow a little. He pushed again, no harder than before.
-
-*Knock*, said the leg.
-
-![Figure 4. The broom in the hole for nothing. Oliver at its end, and Alice at his elbow.](figs/4-broom.svg)
-
-They pulled the books out. The table stood. Oliver leaned on it, first with one elbow and then with both. Then he lay down on it. It stood like a table.
-
-::: {.play #screw}
-![](figs/play-still.svg)
-
-**The third arrow.** You see the broom from above. Move the hand along the stick and turn the push. The third arrow comes up out of the table or goes down into it. On paper, you draw a stick 12 squares long and an arrow of 10 squares at its end, in any direction you like. Complete them to a parallelogram and count its squares. When are there most of them, and when are there none?
+| Two arrows lie flat, and a third one will stand
+|     On both of them, upright and true.
+| Just curl from the first to the next your right hand,
+|     And the thumb is the answer for you.
+|
+| The length of the third is the size of the mat.
+|     When both lie along a straight way,
+| The mat has no width, not enough for a cat,
+|     And zero is all you can say.
+|
+| Exchange the two arrows, and up becomes down.
+|     Move brackets, and all may be lost.
+| Push close to the hinge like the strongest in town:
+|     It opens, but count what it cost.
 :::
+
+This product lives in space, with three directions. On a flat sheet there is no room for the third arrow. Oliver at once asked for the opposite. What if there were four directions, or a hundred? The professor said that he had shaken hands with a creature from a hundred dimensions that very morning, and he went to look for a dry chair.
 
 ## The mathematical secret
 
-There are two arrows here. The first, $\mathbf{r}$, goes from the middle of the leg to the hand. The second, $\mathbf{F}$, is the push. The two make a third arrow, and it is called their **cross product**, $\mathbf{r}\times\mathbf{F}$. It has three properties, and together they fix it.
+> **Cross product** of $\mathbf u$ and $\mathbf v$ in $\mathbb R^3$: $\mathbf u\times\mathbf v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)$.
+>
+> **Direction:** $\mathbf u\times\mathbf v$ is orthogonal to $\mathbf u$ and to $\mathbf v$. If it is not $\mathbf 0$, the right hand shows its side.
+>
+> **Length:** $\|\mathbf u\times\mathbf v\|=\|\mathbf u\|\,\|\mathbf v\|\sin\theta$ is the area of the parallelogram, where $\theta$ is the angle between $\mathbf u\neq\mathbf 0$ and $\mathbf v\neq\mathbf 0$.
+>
+> **Rules:** $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. The product is $\mathbf 0$ exactly when one of the two is a multiple of the other. In general, $\mathbf u\times(\mathbf v\times\mathbf w)\neq(\mathbf u\times\mathbf v)\times\mathbf w$.
+>
+> **Triple product:** $(\mathbf u\times\mathbf v)\cdot\mathbf w$ is the volume of the box of the three arrows, with a sign.
 
-- It stands square to both arrows.
-- Its length is the area of the parallelogram that the two arrows span. In letters this is $\lVert\mathbf{r}\rVert\,\lVert\mathbf{F}\rVert\sin\theta$, where $\theta$ is the angle between them.
-- Let the fingers of the right hand curl from the first arrow to the second one. Then the thumb shows its side.
+The cross × makes an arrow of two arrows, and the dot makes a number. The small numbers count the entries: $u_2$ is the second entry of $\mathbf u$. The letter $\theta$, theta, is an angle between 0° and 180°.
 
-![Figure 5. Three pushes of 100 newtons, seen from above. The tinted area tells how strongly each of them turns the leg.](figs/5-areas.svg)
+## Alice's notebook
 
-| Hand | Push | Third arrow |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| 0.3 m out, $(0.3,0,0)$ | square, $(0,-100,0)$ | $(0,0,-30)$ |
-| 1.2 m out, $(1.2,0,0)$ | askew, $(60,-80,0)$ | $(0,0,-96)$ |
-| 1.2 m out, $(1.2,0,0)$ | along the stick, $(-100,0,0)$ | $(0,0,0)$ |
-| 1.2 m out, $(1.2,0,0)$ | square, $(0,-100,0)$ | $(0,0,-120)$ |
+| Right-hand rule | A thumb and a screw | Choose one of the two sides |
+| Cross product | An arrow that stands upright on two others | Find the normal of a plane |
+| Its length | The mat between two arrows | Calculate an area, and see if arrows are parallel |
+| Triple product | A pile of books that is pushed | Calculate a volume, and see if three arrows lie in one plane |
+| Torque | A hand at the door handle | Say how much, and about which axis, a force turns |
 
-The last turn needed 100, and so 96 was not enough. The minus says that the arrow points down. An ordinary screw would have followed it. A left-handed screw goes against it, and so the leg went up.
+## Think about it
 
-The three numbers of the third arrow come from the numbers of the other two:
+1. Calculate $(1,2,0)\times(3,1,0)$. Why does the arrow go down?
+2. Two arrows have the cross product $\mathbf 0$, and neither of them is $\mathbf 0$. What do you know about them?
+3. Why is there a handle on the side of the door that is far from the hinge, and none beside the hinge?
 
-$$(a_1,a_2,a_3)\times(b_1,b_2,b_3)=(a_2b_3-a_3b_2,\;a_3b_1-a_1b_3,\;a_1b_2-a_2b_1)$$
-
-Each place leaves out its own number and uses the two others. If you swap $\mathbf{a}$ and $\mathbf{b}$, each difference is taken the other way round, and the arrow changes sides:
-
-$$\mathbf{b}\times\mathbf{a}=-(\mathbf{a}\times\mathbf{b})$$
-
-With numbers that we are used to, $3\cdot5$ is the same as $5\cdot3$. Here one has to say which arrow comes first.
-
-And now the two roads from last night, which passed each other in the air. Their arrows were $(1,10,-2)$ and $(1,20,1)$. The formula gives $(50,-3,10)$, and this arrow stands square to both roads. You can check it with the dot product: $50-30-20=0$ and $50-60+10=0$. The shortest way from one road to the other goes in exactly this direction.
-
-## Try it at home: one lid, two clocks
-
-You need an empty jar of clear glass with a screw lid. Open it, close it again, and watch the lid from above. It closes with the clock. Now hold the jar over your head, look up at the lid through the bottom, and close it once more. It closes against the clock! Then hold your right hand beside it, with the thumb in the direction in which the lid moves when it closes. Do the fingers curl as the lid turns, above your head and on the table?
-
-Afterwards go to a door and push it open with one finger. Do it once at the handle and once a hand's width from the hinge. Do not hold on to the frame while you do it.
-
-## Puzzles
-
-1. Work out $(-3,2,0)\times(-3,0,1)$. Check with the dot product that your arrow is square to both. What comes out if you swap the two?
-2. A sail is a triangle with the corners $(0,0)$, $(1,2)$ and $(3,1)$, in metres. How large is it? Give the corners a third number, 0, and use the cross product.
-3. Clara stands on a ladder and screws a bulb into a socket on the ceiling. It is an ordinary thread. Does she turn with the clock or against it, as she sees it? And what does a mouse see that looks down through a hole in the ceiling?
-
-::: answers
-**1.** $(2,3,6)$, because $2\cdot1-0\cdot0=2$, $0\cdot(-3)-(-3)\cdot1=3$ and $(-3)\cdot0-2\cdot(-3)=6$. Check: $-6+6+0=0$ and $-6+0+6=0$. Swapped it is $(-2,-3,-6)$. **2.** The cross product of $(1,2,0)$ and $(3,1,0)$ is $(0,0,-5)$. Its length 5 is the area of the parallelogram, and the triangle is half of it: 2.5 square metres. The minus only says from which side one looks at the sail. **3.** The bulb has to go up, so the right thumb points up. Clara looks from below, like Oliver under the table, and she turns with the clock. The mouse looks from above and sees it go against the clock.
+::: {.answers}
+**Answers.** 1. It is $(0,0,1\cdot1-2\cdot3)=(0,0,-5)$. Seen from above, the short way round from $(1,2,0)$ to $(3,1,0)$ goes with the clock, and then the right thumb points down. 2. The mat between them has no area. So they lie along one line, and one is a multiple of the other. They may point in opposite directions. 3. The torque is the distance times the part of the force across the door. Far from the hinge, a small force is enough.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A left-handed screw has nothing to do with left-handed people, and it is not harder to make than the other kind. Almost all screws in the world go to the right only because everybody has agreed on it. The professor's grandfather had his own reasons. The right hand in the rule for the cross product is an agreement as well. If all the books used the left hand, each third arrow would point to the other side, and the table would still stand. The numbers in the third column are newton metres. How many of them a wooden leg needs depends on the wood, the weather and the soap. And two people who turn something for an hour do look at it now and then. Probably.
+**A question every morning.** Around 1843 the children of William Rowan Hamilton asked him the same thing each morning: "Well, Papa can you multiply triplets?" He had to answer that he could only add and subtract them. On 16 October 1843, on a walk along the Royal Canal in Dublin, he found a multiplication for four numbers instead, and he cut it into the stone of a bridge. In 1881 J. Willard Gibbs worked with two products of vectors in space. One gives a number, and he called it the direct product. The other gives an arrow, and he called it the skew product and wrote it with the cross. It is the product of this tale. It does multiply triplets, but there is no division that undoes it, for many different arrows give the same product.
 
-## On the landing
+*Source: MacTutor History of Mathematics, University of St Andrews, "Hamilton"; J. Miller, Earliest Uses of Symbols of Matrices and Vectors.*
 
-In the evening it was raining a little, and they sat on the landing under the professor's umbrella. The lamp in the garden did not come on. Clara had heard about the two clocks and wanted to know who had been right.
+**The pedal that turns the other way.** On a usual bicycle the right pedal has a normal thread, that is, the groove of a normal screw. The left pedal has a thread that is cut the other way round. It goes in against the clock. This is not a whim, for left pedals with a normal thread kept coming out while people rode. For the left pedal one must use the left hand: if its fingers go round with the turn, its thumb shows where the pedal goes. So the right-hand rule is not a law of nature. It is an agreement, like the thread of a usual screw, and all must keep it.
 
-"Both of us," said Alice.
-
-"Neither of us," said Oliver.
-
-::: verse
-| "It's right!" called the one who was lying below.
-| "It's left!" called the one on the table. "I know!"
-| They both saw it turn, and they both had a clock,
-| and neither would give up a tick or a tock.
-| Then somebody asked them which way it should go,
-| and up was just up, from above and below.
-:::
-
-Later they counted the buttons back into the box, so that they could start early in the morning. They counted twice, and they looked in both of the slippers. One button was missing.
-
-"A white one," said Clara. "I know them all."
-
-Nobody had an idea where it could be. In the corner beside the hearth stood the cat's basket. It had been empty since Monday, and Oliver did not like to look at it, so he did not look.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · The left pedal**
-
-Look at a bicycle. The right pedal has an ordinary thread and the left one a left-handed thread. This was the answer to a real problem: the left pedals of riders kept coming unscrewed. The pedal axle sits in its hole with a tiny bit of room, and with each turn of the crank it rolls round in there a little. While it rolls round one way, it turns itself the other way. Hold a pencil loosely in your fist and move its end in a circle with the other hand. You will feel how the pencil turns in your fist, against the circle.
-
-*Source: Sheldon Brown and John Allen, "Bicycle Pedals", and Jobst Brandt, "Left Hand Threads on Bicycles", 2004.*
-:::
-
-::: card
-**How it happened · A quarrel about arrows**
-
-In 1881 Josiah Willard Gibbs in America had the first half of a small book about arrows printed privately. It had two products, one that makes a number and one that makes an arrow. In 1890 the Scottish professor Peter Guthrie Tait wrote that this was "a sort of hermaphrodite monster". He wanted to keep the older reckoning with quaternions, where both products sit in one. Gibbs answered calmly in the journal *Nature* in April 1891. A small book that was printed for a few people many years ago, he wrote, was not a subject of any great importance. What mattered was which ideas are the basic ones.
-
-*Source: Josiah Willard Gibbs, "On the Rôle of Quaternions in the Algebra of Vectors", Nature 43, 1891.*
-:::
-
-::: links
-**Next tale:** 1.7, *A Creature with a Hundred Dimensions*, where a hundred buttons look back.
-
-**Look back:** 1.5, *Roads That Meet in the Sky*, and the gap between two roads. And 1.4, *The Man Who Pulled for Nothing*, where only the bit along the road counted.
-
-**A postcard from the station C8** (Classical Mechanics): *"Dear Alice, take the arrow from the Sun to a planet and the arrow of its flight, and make the third. It has not moved for as long as we have been open. We hang our coats on it. Edmund & Sons, Clockwork Branch."*
-
-**A postcard from the station A9** (Lie Algebras): *"Dear Oliver, here everything changes its sign if you swap it. Please write on each parcel which arrow was first. We have sent the same umbrella back four times. Edmund & Sons, Branch of Quiet Turns."*
-
-**In the Math3 Handbook:** A1, section 1.6, definition `def:cross-product`, proposition `prop:cross-orthogonal` about the right angles and the area, remark `rem:right-hand` about the right hand, and proposition `prop:triple-product`, where three arrows make the volume of a box.
-:::
+*Source: S. Brown and J. Allen, Bicycle Pedals, sheldonbrown.com.*

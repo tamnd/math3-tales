@@ -1,264 +1,171 @@
 ---
-title: Một triệu con số
+title: Cậu bé và đám khói
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Người giữ sảnh không cho ai đẩy cánh cổng cuối cùng chừng nào chưa có người *biết* sau đó là gì. Bức ảnh cũ của cô Eleanor cho thấy điều ấy. Nó có một triệu con số, và đến bốn giờ ba mươi ba phút chiều thứ Bảy thì hai mươi mảnh nặng nhất có thể qua hết sợi dây. Sợi cáp điện báo chạy dọc trần đại sảnh, ngay bên cánh cổng. Hôm nay là thứ Bảy. Sáu giờ chiều đại sảnh đóng cửa cả năm.
+Anh điện báo viên chưa từ chối bức ảnh nào bao giờ, vì đến tận chiều hôm ấy vẫn chưa có ai nhờ anh gửi ảnh.
+
+Hôm ấy là ngày hội mùa hè. Cô Eleanor vác máy ảnh lên ngọn đồi phía bắc và chụp gọn cả thị trấn vào một tấm: những mái nhà đỏ, con sông, con đường lát đá, ngọn hải đăng trắng. Đằng trước là Oliver đang thả diều. Một tờ báo lớn bên kia dãy núi muốn in tấm ảnh ngay tối nay. Anh điện báo viên sẵn lòng thôi. Anh lấy tờ mẫu điện, chấm bút vào mực rồi hỏi tấm ảnh nói gì, xin đọc cho anh từng chữ và từng số.
+
+Tấm ảnh nói nhiều lắm. Một tấm ảnh không màu là một bảng số. Người ta chia ảnh thành những ô vuông nhỏ gọi là điểm ảnh, và mỗi điểm ảnh có một số cho biết chỗ ấy sáng đến đâu, từ $0$ là đen đến $255$ là trắng. Tấm ảnh của cô Eleanor có $120$ hàng và $160$ cột, tức là $19\,200$ con số.
+
+![Hình 1. Tấm ảnh chụp từ ngọn đồi phía bắc. Bên phải là 64 con số trong khung nhỏ, chỗ mái nhà, bức tường và ô cửa sổ gặp nhau. Số 146 ở góc vẫn còn là đồng cỏ phía sau nhà.](figs/01-vi.svg)
+
+Anh điện báo viên mỗi giây gửi được hai số, và không ai giục được anh nhanh hơn. Gửi cả bảng thì mất hai giờ bốn mươi phút. Thế mà năm giờ là đường dây phải nhường cho đường sắt, còn bây giờ đã bốn rưỡi.
+
+## Mảnh thứ nhất
+
+"Vậy ta chỉ gửi những mảnh nặng thôi," cô bé Alice nói.
+
+Một mảnh của tấm ảnh cũng làm y như một mảnh của thung lũng Ngăn Nắp. Có một dải $120$ số cho mép trái, một dải $160$ số cho mép trên và một trọng số. Muốn biết một điểm ảnh sáng bao nhiêu thì nhân ba số với nhau: trọng số, số ở đầu hàng bên trái và số ở đầu cột phía trên. Vậy chỉ cần $120+160+1=281$ con số là đã nói được một điều gì đó về cả $19\,200$ điểm ảnh.
+
+Dĩ nhiên không phải muốn nói gì cũng được. Trong một mảnh, hàng nào cũng giống hàng nào, chỉ sáng hơn hoặc tối hơn. Nhìn mảnh nặng nhất của tấm ảnh thì thấy ngay. Phía trên có một dải sáng, đó là bầu trời, phía dưới là những dải tối hơn. Biết được là đang ban ngày, thế thôi.
+
+![Hình 2. Mảnh nặng nhất. Mỗi điểm ảnh là tích của số trên dải bên trái, số trên dải phía trên và trọng số.](figs/02-vi.svg)
+
+Các mảnh sau sửa chỗ còn sai, mảnh sau sửa ít hơn mảnh trước. Cộng năm mảnh đầu thì đã thấy nhà cửa và ngọn hải đăng hiện ra, nhưng còn nhòe. Đến mảnh thứ mười, đường nét rõ hơn và đếm được cả cửa sổ.
+
+![Hình 3. Tổng của 1, 5, 10 và 20 mảnh đầu tiên.](figs/03-vi.svg)
+
+Anh điện báo viên lập bảng tính. Độ lệch điển hình vẫn tính như ở thung lũng, chỉ khác là bây giờ đo bằng bậc sáng.
+
+| Số mảnh | Bao nhiêu số | So với cả bảng | Thời gian gửi | Độ lệch điển hình |
+|---|---|---|---|---|
+| 1 | 281 | 1,5% | 2 phút 21 giây | 29,4 |
+| 5 | 1405 | 7,3% | 11 phút 43 giây | 17,9 |
+| 10 | 2810 | 14,6% | 23 phút 25 giây | 11,6 |
+| 20 | 5620 | 29,3% | 46 phút 50 giây | 7,8 |
+| đủ 120 | $33\,720$ | 175,6% | 4 giờ 41 phút | 0 |
+
+Nửa giờ thì vừa cho mười mảnh. Hàng cuối ghi ra để nhắc nhau. Gửi đủ mọi mảnh thì tấm ảnh lại đúng hoàn toàn, nhưng tốn hơn cả gửi thẳng, và cứ từ $69$ mảnh trở lên là đã tốn hơn rồi.
+
+Bảng tính coi số nào cũng như số nào, thế là hơi ưu ái các dải. Độ sáng là số nguyên, nhiều nhất ba chữ số, còn số trên dải là số thập phân. Có thể làm tròn đến bốn chữ số sau dấu phẩy, độ lệch điển hình sau mười mảnh vẫn là $11{,}6$. Vậy hãy tính bốn chữ số cho mỗi số trên dải và ba chữ số cho mỗi độ sáng. Khi ấy mười mảnh tốn khoảng $11\,200$ chữ số, cả bảng tốn $57\,600$. Tức là chừng một phần năm, chứ không phải một phần bảy như trong bảng tính.
+
+::: {.verse}
+**Bên bàn điện báo**
+
+| Dải ngang, dải dọc nhân nhau,
+| Ban đầu chỉ thấy một màu nhá nhem.
+| Thêm vài dải nữa mà xem,
+| Hiện ra mái ngói, hiện thêm ngọn đèn.
+| Dây diều vắt chéo bên trên,
+| Gửi mười mảnh vẫn chưa nên hình gì.
 :::
 
-Bác Thomas đứng trên thang, miệng ngậm hai cái kẹp. Bác kẹp một cái vào sợi cáp bên trái chiếc khăn lau màu xanh, một cái bên phải. Rồi bác trèo xuống, ngồi lên cái giỏ úp ngược và đặt ngón tay lên cần đồng.
+## Vì sao ít mảnh mà đủ
 
-Bên cạnh bác, tấm bảng xám đứng trên một chiếc xe đẩy. Bác William đã đẩy nó suốt đại sảnh, mất một tiếng rưỡi, và cứ đến chỗ rẽ bác lại dặn cánh tay cầm phấn co khuỷu vào. Cô Eleanor không đến được. Số báo thứ Bảy chẳng đợi ai, một cánh cổng nó cũng không đợi. "Mang cái vòm của cô về đây nhé," cô đã dặn thế.
+Muốn đúng từng điểm ảnh thì phải có $120$ mảnh, vậy sao chỉ mười mảnh đã xem được? Vì trong một tấm ảnh, chỗ này thường giống chỗ kia. Hãy nhìn một hàng bất kỳ rồi nhìn hàng ngay bên dưới. Hai hàng gần như giống hệt nhau. Trên trời chúng chỉ khác nhau chút xíu, còn bức tường thì từ trên xuống dưới vẫn là bức tường. Nếu hai hàng bằng nhau hoàn toàn thì hàng thứ hai không cần thêm mảnh nào, còn nếu chỉ gần bằng nhau thì thêm một mảnh nhẹ là đủ. Vì thế trọng số giảm rất nhanh. Nếu rút mỗi dải về độ dài $1$ như một mũi tên thì trọng số chính là giá trị kỳ dị của bảng. Ở tấm ảnh này, ba trọng số đầu là $24\,439$, $2076$, $1707$, đến mảnh thứ mười chỉ còn $605$.
 
-Người giữ sảnh ngồi trước cổng với cuốn sổ to. Trang cuối cùng có hai dòng chữ và vết một giọt nước. Còn đủ chỗ cho một dòng nữa.
+Không phải ảnh nào cũng được như vậy. Sáng hôm ấy cô Eleanor trượt chân ngoài bãi biển và bấm nhầm một tấm toàn cát, mà trong cát thì mỗi hạt sáng một kiểu. Hàng trên chẳng cho biết gì về hàng dưới. Mảnh thứ nhất cho màu xám trung bình, còn sau đó trọng số gần như không giảm: $17\,652$, $1714$, $1666$, đến mảnh thứ mười vẫn còn $1483$.
 
-*Chào buổi sáng. Máy ngủ ngon. Tôi thì không. Mảnh thứ nhất đây. Zita. (14)*
+![Hình 4. Thị trấn và bãi cát, mỗi bên mười mảnh. Các thanh là trọng số của mảnh 2 đến mảnh 20, thanh màu cam là những mảnh được gửi đi.](figs/04-vi.svg)
 
-Lúc ấy là mười một giờ.
+| Số mảnh | Độ lệch điển hình, thị trấn | Độ lệch điển hình, bãi cát |
+|---|---|---|
+| 1 | 29,4 | 73,4 |
+| 10 | 11,6 | 64,8 |
+| 20 | 7,8 | 56,3 |
 
-![Hình 1. Máy điện báo mắc vào sợi cáp, giữa những chiếc khăn lau. Tấm bảng đang đợi.](figs/1-hall.svg)
+Thứ lộn xộn thì vài dải số không gói nổi. Đừng trách phương pháp. Cát vốn chẳng có gì nói gọn được, vì biết một hàng cũng chẳng giúp ta tả hàng khác.
 
-## Những cái sọc
+## Đám cháy hóa ra là con diều
 
-Mười sáu phút bốn mươi giây liền chẳng có gì để xem. Cái cần kêu tạch tạch. Hai nghìn lẻ một con số thì mất chừng ấy thời gian, mà mới có cột chưa có hàng thì chẳng làm được gì. Rồi cả hai cánh tay chạy khắp tấm bảng một lượt, phấn với than, và khi chúng dừng lại thì ai cũng xán đến gần.
+Năm giờ kém năm, gửi xong. Sáu giờ, câu trả lời theo dây điện quay về, cả phòng điện báo xúm lại đọc.
 
-"Khăn lau của bác đấy," Oliver nói với người giữ sảnh.
+THỊ TRẤN RẤT ĐẸP. HẢI ĐĂNG RẤT ĐẸP. CÁI GÌ CHÁY SAU NGÔI NHÀ THỨ HAI.
 
-Toàn là sọc. Sọc nằm, sọc đứng, chỗ nào chúng gặp nhau thì sẫm hơn một chút.
+Hãy xem lại tấm mười mảnh ở Hình 3. Phía trên ngôi nhà thứ hai từ trái sang có một đám mây xám lơ lửng. Đó là con diều. Còn sợi dây diều, vốn chạy chéo qua tấm ảnh xuống tận tay Oliver, thì hầu như chẳng thấy đâu. Tờ báo lớn đã xếp chữ xong cả hàng tít. Trong ảnh cũng có Oliver, đứng một mình giữa đồng cỏ, một tay chìa ra, và người ta tưởng đó là cậu bé đã báo cháy.
 
-"Một mảnh thì chỉ có thể như thế," Alice nói. "Hàng nào cũng là một hàng ấy, chỉ sáng hơn hoặc tối hơn. Thành ra sọc ngang với sọc dọc, hết."
+Sao lại đúng là sợi dây? Alice đem thử với những hình vuông nhỏ, mỗi hình tám hàng tám cột. Cho đơn giản, cô ghi $1$ vào điểm nằm trên đường kẻ và $0$ vào chỗ giấy trống.
 
-Sau mảnh thứ hai thì các sọc nằm trội hẳn lên. Chúng to bản, một sáng một tối, một sáng một tối, chạy suốt từ mép này sang mép kia.
+![Hình 5. Ba đường kẻ và số mảnh cần cho mỗi đường.](figs/05-vi.svg)
 
-Oliver lùi một bước khỏi cánh cổng.
+Đường nằm ngang chỉ là một mảnh. Dải bên trái cho biết đường kẻ ở hàng nào, dải phía trên cho biết từ cột nào đến cột nào. Đường thẳng đứng cũng là một mảnh. Nhưng với đường chéo, mỗi hàng có số $1$ ở một cột riêng, và ở cột ấy mọi hàng khác đều là $0$. Vậy không hàng nào pha trộn được từ các hàng còn lại, hạng là $8$ (chương 5), và tám hàng cần đủ tám mảnh. Với cách ghi của Alice, tám mảnh ấy lại nặng bằng nhau, chẳng ai nói được nên gửi mảnh nào trước. Còn nếu ghi $255$ cho giấy trắng và $0$ cho đường kẻ đen như trong ảnh thì có một mảnh nặng dành cho nền giấy, bảy mảnh kia vẫn nặng bằng nhau. Con diều cũng toàn cạnh chéo. Trong tấm ảnh, những thứ này vừa gầy vừa nhỏ, nên các mảnh của chúng rất nhẹ và mãi về sau mới được gửi. Sợi dây chiếm chưa đến một phần trăm số điểm ảnh.
 
-"Sóng," cậu nói. "*Nước* đấy."
+Cách đo không sai. Phép đo ấy coi mọi điểm ảnh như nhau rồi cộng các bình phương, và tính như thế thì tấm ảnh nhận được là tốt. Nhưng người ở tòa báo đâu có nhìn mọi điểm ảnh như nhau. Họ nhìn cậu bé trước tiên, rồi nhìn theo hướng tay cậu chỉ.
 
-Không ai nói gì. Một giọt nước rơi xuống cạnh cái thang. Người giữ sảnh áp cả bàn tay lên cánh cửa, như người ta vỗ yên một con ngựa.
+"Gửi tiếp mười mảnh nữa đi," cô Eleanor nói.
 
-Mảnh thứ ba đến, rồi mảnh thứ tư, và đến mười hai giờ hai mươi ba phút thì có mảnh thứ năm. Bây giờ phía trên những con sóng là một dải sáng, trong dải sáng có một ô vuông tối. Còn giữa đám sóng thì có cái cọc, trên đầu cọc là một thanh ngang ngắn.
+Gửi được ngay, vì đường sắt đã dùng xong đường dây. Những gì gửi lúc trước không bỏ phí, mảnh mới cứ việc cộng thêm vào mảnh cũ. Lại mất hai mươi ba phút hai mươi lăm giây nữa. Trong lúc chờ, Alice ngồi đếm trên tấm ảnh gốc rồi tự tay viết thêm một dòng vào mẫu điện: *kẻ một sợi dây sẫm màu từ hàng 15, cột 46 đến hàng 97, cột 104*. Trong đó có bốn con số. Anh điện báo viên gửi chúng hết hai giây.
 
-"Cái bơm nước," bác William nói.
+![Hình 6. Con diều và đoạn đầu sợi dây sau 10, 20 và 40 mảnh, cuối cùng là trong ảnh gốc.](figs/06-vi.svg)
 
-"Giữa sông ạ?" Oliver hỏi.
+Vậy đường chéo chỉ tốn kém khi ta nói bằng hàng và cột. Nói bằng cách khác thì chỉ tốn bốn con số.
 
-"Thì bác cũng đang hỏi thế. Cả đời bác đi dựng bơm. Ai lại dựng bơm ở *giữa* sông?"
+## Trắng hơn cả trắng
 
-Alice nghiêng đầu. Những con sóng ấy thẳng tắp, con nào cũng rộng bằng con nào. Nước không làm được thế. "Có người đi lên đi xuống ở đó," cô nói. "Đẩy cái máy cắt cỏ."
+Bên kia núi còn hỏi thêm một câu. Theo mười mảnh đầu tiên, có điểm trên ngọn hải đăng phải sáng tới $264$, mà thang độ sáng ở chỗ họ chỉ đến $255$.
 
-"Cỏ," Oliver nói, và cậu thở phào một hơi thật dài. "Cỏ rồi! Còn cái sáng sáng là bức tường. Thế thì cái ô vuông..."
+Chẳng ai tính nhầm cả. Các mảnh không biết gì về cái thang ấy. Chúng được cộng dồn, mảnh này sáng quá, mảnh sau lại làm tối bớt, và khi còn thiếu mảnh thì tổng có thể vượt ra ngoài, ở đầu trên hoặc đầu dưới. Ta chỉ việc cắt đi. Số nào trên $255$ thì ghi $255$, số nào dưới $0$ thì ghi $0$. Ảnh thật không có số nào nằm ngoài thang, nên cắt như thế thì điểm ảnh gần đúng hơn, còn điểm nào vốn nằm trong thang thì giữ nguyên.
 
-"Khoan đã," Alice nói.
+Họ còn muốn có ảnh màu. Một tấm ảnh màu là ba bảng số cùng cỡ, một bảng cho màu đỏ, một bảng cho màu lục, một bảng cho màu lam, bảng nào gửi riêng bảng nấy. Vậy là tốn gấp ba, mỗi bảng mười mảnh thì hết $8430$ số. Không nhất thiết phải lấy số mảnh bằng nhau cho cả ba bảng. Ba bảng của thị trấn này khá giống nhau, nhưng chỉ ở bảng đỏ thì mái nhà mới sáng lên.
 
-Họ đứng ăn bánh mì. Đến hai giờ kém mười lăm, với mảnh thứ mười, ô vuông có hai cái vai tròn. Đến mảnh thứ mười lăm thì sau bức tường đã có cây, trước mặt có một luống đất với những thứ gì trông như vụn bánh. Sát bên vòm cổng còn một cái cọc nữa, bé thôi, đầu cọc màu sáng.
+![Hình 7. Hai ngôi nhà có màu và ba bảng số làm nên chúng. Ở bảng đỏ, mái nhà sáng.](figs/07-vi.svg)
 
-Bốn giờ ba mươi ba phút rưỡi, cái cần im bặt.
+## Đây có phải cách tốt nhất không?
 
-*Hai mươi. Tôi hết rồi. Có phải con bò không? Zita. (11)*
+Tấm ảnh của chúng ta còn nhỏ. Ảnh lớn có một nghìn hàng, một nghìn cột, tức là một triệu con số. Muốn gửi hết, anh điện báo viên phải ngồi gõ hơn năm ngày năm đêm. Ở cỡ này, một mảnh tốn $1000+1000+1=2001$ số. Mười mảnh là $20\,010$ số, chỉ bằng hai phần trăm cả bảng, trong khi ở ảnh nhỏ là gần mười lăm phần trăm. Đó là vì bảng số lớn lên theo cả hai chiều, còn mỗi dải chỉ dài ra theo một chiều.
 
-![Hình 2. Tấm bảng sau 1, 2, 3, 5, 10 và 20 mảnh.](figs/2-pieces.svg)
+Oliver đề nghị đi đăng ký sáng chế. Đã chứng minh rồi còn gì, không ai làm tốt hơn được nữa. Giáo sư bảo cậu đọc lại phép chứng minh, lần này đọc thật chậm. Ở đó chỉ nói rằng trong các tổng có nhiều nhất mười mảnh, không tổng nào gần bảng số hơn, nếu ta đo độ lệch bằng lực kéo lớn nhất hoặc bằng các bình phương. Còn những cách không dùng dải số thì phép chứng minh không nhắc đến.
 
-## Loại nét khó gửi
+Thật ra máy ảnh thời nay đi theo một lối khác. Cách quen thuộc nhất gọi là JPEG. Cách này cắt ảnh thành những ô vuông nhỏ, mỗi ô tám hàng tám cột. Cứ mỗi ô mà đi tìm dải số tốt nhất thì ba mảnh đã tốn $51$ số, bốn mảnh tốn $68$ số, nhiều hơn cả $64$ điểm ảnh. Vì vậy JPEG chẳng tìm gì hết. Cách này có sẵn $64$ mẫu cố định, dùng chung cho mọi tấm ảnh trên đời, và chỉ gửi đi mỗi mẫu có mặt bao nhiêu trong ô ấy. Mỗi mẫu là một kiểu sóng: đi ngang qua ô thì độ sáng giảm rồi lại tăng, có mẫu đổi chậm, có mẫu cứ mỗi điểm ảnh lại đổi. Các mẫu thì không phải gửi, vì bên nhận đã cất sẵn trong ngăn kéo từ lâu. Trong $64$ con số, nhiều số nhỏ đến mức bỏ đi cũng được.
 
-"Một cái vòm," người giữ sảnh nói. "Vòm đẹp. Tôi có một trăm mười một cái như thế."
+![Hình 8. Bốn trong 64 mẫu cố định. Mẫu đầu đi từ sáng đến tối, mẫu thứ hai từ sáng đến tối rồi sáng lại. Mẫu thứ ba là tích của hai mẫu đầu, mẫu thứ tư cứ mỗi điểm ảnh lại đổi.](figs/08-vi.svg)
 
-Đúng vậy thật. Alice giơ đèn lên cánh cổng cuối cùng, nơi có hai nét mảnh chạy chéo qua cửa từ góc này sang góc kia. Rồi cô giơ đèn lên tấm bảng. Cái vòm trên bảng chỉ một màu tối. Từng sọc cỏ nhìn thấy được, lá trên cây cũng gần như đếm được, vậy mà ở chỗ đáng lẽ có hai nét ấy thì như thể ai đã lấy tay áo quệt qua.
+Phân tích giá trị kỳ dị thì làm dải riêng cho từng bảng số, nên phải gửi cả dải đi cùng. Cách ấy đáng công ở những nơi chẳng ai có sẵn ngăn kéo mẫu. Hãy nghĩ đến một cửa hàng ghi mỗi khách một hàng, mỗi thứ hàng hóa một cột. Nhiều hàng sẽ gần như pha trộn từ vài kiểu giỏ đồ, kiểu nhà có con nhỏ, kiểu nhà có vườn. Chẳng ai biết trước những kiểu ấy, nhưng các mảnh nặng nhất sẽ cho ta thấy.
 
-"Hay là ba mươi năm trước chưa có hai nét ấy," bác Thomas nói.
+## Con đường đã đi
 
-"Lúc nào cũng có," người giữ sảnh nói.
+![Hình 9. Từ tấm ảnh đến bức điện.](figs/09-vi.svg)
 
-"Mà cái bơm cũng mất cần rồi," bác William nói. "Bơm thì *phải* có cần. Cái cần nó chúc xuống, xiên xiên."
+Rốt cuộc tờ báo lớn cũng in tấm ảnh, có đủ diều và dây diều. Bên dưới có dòng chữ nhỏ cho biết không hề có đám cháy nào. Cô Eleanor cắt ra, treo trong nhà kho gạch đỏ, giữa mấy cỗ máy. Mèo Euclid ngắm rất lâu, nhất là chỗ mặt biển, nơi có thể đoán là có cá.
 
-"Thêm mười mảnh nữa nhé?" Oliver nói.
-
-Alice đã tính rồi. Mười mảnh là hai giờ bốn mươi sáu phút bốn mươi lăm giây, thế thì đến bảy giờ hai mươi. Nhưng có chuyện khác làm cô bận tâm hơn. Thân bơm rõ mà cần bơm thì mất. Bức tường rõ mà hai nét thì mất. Không phải tại to hay nhỏ. Thanh ngang trên đầu bơm có to hơn cái cần đâu.
-
-Bạn nghĩ sao? Một bức ảnh có một nghìn hàng, mỗi hàng một nghìn chấm, trong đó chỉ có đúng một nét mảnh, còn lại tối hết. Nếu nét ấy nằm ngang thì cần mấy mảnh? Nếu nó đứng thì mấy? Còn nếu nó đi từ góc này sang góc kia?
-
-::: {.play #straight-first}
-![](figs/play-still.svg)
-
-**Hai mươi mảnh.** Hãy chọn một bức ảnh, rồi chọn xem bao nhiêu mảnh qua được sợi dây. Bên dưới ghi đã gửi bao nhiêu con số và trung bình mỗi chấm lệch bao nhiêu. Cỏ, cái bơm, vòm cổng đến vào lúc nào? Cái gì mãi không rõ? Rồi hãy thử bức chỉ có một nét xiên. Cuối cùng thì xin ô vuông nhỏ. Trên giấy: tô tám chấm trong bảng tám nhân tám, lần đầu tô cả một hàng, lần sau tô từ góc này sang góc kia. Có bao nhiêu hàng khác nhau?
-:::
-
-Alice quỳ xuống vẽ một cái bảng nhỏ lên sàn. Cô viết các số một vào cùng một hàng. "Nếu nó nằm thì một mảnh thôi," cô nói. "Một hàng, các hàng khác đều là không. Nó đứng thì cũng một mảnh. Dài bao nhiêu cũng được." Rồi cô xóa đi và viết các số một theo đường xiên, hàng đầu một số, hàng thứ hai nhích sang một ô, hàng thứ ba lại nhích sang một ô. "Còn bây giờ thì chẳng hàng nào giống hàng nào."
-
-Oliver nhìn ngược cái bảng. "Em biết cái này. Đây là cánh cổng chẳng làm gì cả! Vào một, ra một."
-
-"Các bánh của nó chỉ số mấy?"
-
-"Một. Bánh nào cũng một. Ở đó chẳng có gì dài ra, chẳng có gì..." Cậu ngừng lại. "*Bằng nhau* hết. Thế thì làm gì có mảnh nặng nhất."
-
-"Nghìn chấm là nghìn mảnh, mảnh nào cũng nhẹ như mảnh nào," Alice nói. "Mà mình thì dặn là chỉ lấy những mảnh nặng thôi. Nên mấy thứ xiên xiên cứ phải đứng cuối hàng, đợi mọi người qua hết."
-
-![Hình 3. Một nét nằm, một nét đứng và một nét xiên. Bên dưới là số mảnh mà mỗi nét cần.](figs/3-lines.svg)
-
-Họ nhìn lên cánh cổng cuối cùng. Người làm ra nó đã vẽ lên đó đúng hai nét không chịu chui qua sợi dây.
-
-## Bốn mươi nhân bốn mươi
-
-"Vậy thì mình không tháo nó ra nữa," Oliver nói.
-
-"Là sao?"
-
-"Hôm qua ấy. Tấm thẻ bé của cô Zita. Có sáu mươi tư chấm, mà năm mảnh lại tốn *nhiều hơn* số chấm. Cái gì nhỏ thì cứ thế mà gửi. Từng chấm một, để nguyên." Ngón tay cậu đã đếm trên bảng. "Mình có cần cả bức đâu. Mình cần góc này. Bốn mươi hàng, bốn mươi chấm. Một nghìn sáu trăm, chưa bằng *một* mảnh! Mười ba phút!"
-
-"Hai mươi giây nữa," Alice nói.
-
-Cậu chỉ cho bác Thomas ô vuông bắt đầu từ đâu. Đến phút cuối cậu lại dịch nó sang trái một chút.
-
-"Cái vòm ở bên phải cơ mà," bác Thomas nói.
-
-"Cháu biết ạ. Nhưng cháu muốn cả cái cọc kia nữa. Ai lại đi sơn trắng đầu cọc?"
-
-Bác Thomas gửi đi. Lúc ấy là năm giờ kém mười chín.
-
-*Sẵn lòng. Còn một khách trước. Khách mừng thọ bà cô. Bà cô dài lắm. Zita. (16)*
-
-Thế là sợi dây hát trên đầu họ, mà không phải hát cho họ. Nó hát cho bà cô. Bác William siết một con ốc vốn đã chặt. Bác Thomas nghe tiếng tạch tạch mà biết bà cô tròn chín mươi tuổi và có một con vẹt. Alice đã vuốt phẳng tờ giấy gói bánh mì, áp nó lên tấm bảng, để dành cho cô Eleanor, rồi lấy nắm tay miết đi miết lại cho phấn và than dính sang. Bức ảnh in vào giấy bị ngược, nhưng giấy mỏng, nhìn từ mặt sau thì lại đúng. Cô gập đôi tờ giấy và cất vào túi áo.
-
-"Ông có ba câu rồi," giáo sư nói, nãy giờ ông vẫn đi đi lại lại. "Còn thiếu câu thứ tư."
-
-"Thơ về cái gì ạ?" Oliver hỏi.
-
-"Có câu thứ tư thì ông mới biết."
-
-Năm giờ ba mươi mốt, sợi dây nghỉ lấy hơi.
-
-*Bà cô vui lắm. Góc của các bạn đây. Zita. (10)*
-
-Euclid đang ngủ trên vạt áo choàng của người giữ sảnh. Giờ nó ngồi dậy. Nó không nhìn tấm bảng, cũng chẳng nhìn cái cần. Nó nhìn cái khe dưới cánh cửa.
-
-Sáu giờ kém mười lăm, còn thiếu vài giây, cánh tay vẽ ô vuông ấy lên một chỗ trống trên bảng, vẽ thật to, mỗi chấm rộng bằng ngón tay cái. Bức tường đến trước. Rồi đến cái vòm, và trên vòm, từ góc này sang góc kia, có hai nét sáng cắt nhau.
-
-"Đúng cánh này rồi," người giữ sảnh nói khẽ.
-
-Nhưng Oliver không nhìn cái vòm.
-
-"Đấy không phải cái cọc," cậu nói.
-
-Nó đội mũ. Dưới vành mũ có một vệt nhạt, và đó là một khuôn mặt. Nó mặc áo khoác, có một cánh tay, và ở đầu cánh tay là cái bình có vòi dài.
-
-![Hình 4. Ô vuông nhỏ, gửi từng chấm một.](figs/4-square.svg)
-
-"Có người đang tưới cây," Alice nói.
-
-Rồi tất cả cùng hiểu ra một lúc, cả bác Thomas, ngón tay vẫn để trên cần. Ở phía bên kia cánh cổng này, muốn có nước thì phải xách bằng bình.
-
-"Chẳng ai đi tưới sông cả," Oliver nói.
-
-Giáo sư đã tìm được câu thứ tư.
-
-::: verse
-| Cái gì ngang dọc đến ngay,
-| bức tường, bãi cỏ, như bày thẳng hàng.
-| Nét xiên thì cứ lang thang,
-| cuối cùng mới đến người đang đứng chờ.
-:::
-
-"Thế có phải là biết không?" người giữ sảnh hỏi.
-
-Alice nghĩ cho thật kỹ, vì ở đây phải thế. "Ảnh này ba mươi năm rồi ạ," cô nói. "Có khi người ta đã dời cái bơm đi. Nhưng bên này bãi cỏ có một bức tường, còn sông thì ở dưới kia, sau bức tường bên kia." Cô đặt tay lên mép dưới cùng của bức ảnh. "Sông không ở đây. Điều ấy thì chúng cháu biết."
-
-Người giữ sảnh cầm bút chì viết một chữ vào trang cuối cùng. Oliver đọc ngược. Chữ ấy là *Cỏ*.
-
-Rồi người giữ sảnh gập cuốn sổ, kẹp vào nách, và đặt bàn tay kia lên cánh cửa.
-
-"Nào?" người giữ sảnh nói. "Một mình tôi thì đẩy không nổi đâu."
+Anh điện báo viên cất giữ cả $5624$ con số, và khá tự hào về chúng. Anh chỉ còn muốn biết một điều. Anh không có máy ảnh, cũng không có cỗ máy bằng đồng. Nhưng ở nhà anh có bàn bếp, có cái kéo, và chủ nhật anh được nghỉ. Ở nhà có tự làm thử những chuyện này được không?
 
 ## Bí mật toán học
 
-Giả sử một bức ảnh có $m$ hàng, mỗi hàng $n$ chấm. Nó là một ma trận $A$ có $mn$ con số. Tổng $A_k$ của $k$ mảnh nặng nhất chỉ cần
+> Một ảnh không màu là một ma trận $A$ có $m$ hàng, $n$ cột, các phần tử nằm từ $0$ đến $255$. Với $A=U\Sigma V^{\mathsf T}$, ảnh ghép từ $k$ mảnh là
+>
+> $$A_k=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\dots+\sigma_k\mathbf u_k\mathbf v_k^{\mathsf T}$$
+>
+> **Số con số phải gửi:** $k(m+n+1)$ thay cho $mn$. Chỉ có lợi khi $k<\dfrac{mn}{m+n+1}$.
+>
+> **Độ lệch điển hình của một điểm ảnh:** $\sqrt{\dfrac{\sigma_{k+1}^2+\dots+\sigma_r^2}{mn}}$.
+>
+> **Trong mọi ma trận có hạng không quá $k$,** không ma trận nào có độ lệch điển hình nhỏ hơn.
+>
+> **Sau cùng,** phần tử nào dưới $0$ thì ghi $0$, phần tử nào trên $255$ thì ghi $255$.
 
-$$k\,(m+n+1)$$
+Dải $\mathbf u_1$ đứng ở mép trái, dải $\mathbf v_1^{\mathsf T}$ nằm ở mép trên, còn $\sigma_1$ là trọng số. Cả hai dải được chia tỉ lệ sao cho khi xem là mũi tên thì chúng dài $1$. Số $r$ là hạng, tức là số mảnh có trọng số khác $0$.
 
-con số, mỗi mảnh gồm một cột, một hàng và một sức nặng. Với bức ảnh của cô Eleanor thì $m=n=1000$:
+## Sổ tay của Alice
 
-| Số mảnh | Con số | So với cả bức ảnh |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| 1 | 2.001 | 0,2 % |
-| 5 | 10.005 | 1 % |
-| 20 | 40.020 | 4 % |
-| 499 | 998.499 | 99,8 % |
-| 500 | 1.000.500 | nhiều hơn cả bức |
+| Ảnh là bảng số | Ô cửa sổ làm bằng những con số nhỏ | Tính toán được với ảnh |
+| Một mảnh | Một dải bên trái, một dải phía trên | Nói về mọi điểm ảnh bằng ít con số |
+| Vì sao ít mảnh mà vẫn xem được | Một hàng và hàng ngay bên dưới | Biết trước ít mảnh có đủ không |
+| Bãi cát | Mười mảnh vẫn là nồi cháo xám | Nhận ra thứ không gói gọn được |
+| Đường chéo | Tám hàng, không hàng nào pha trộn được từ các hàng kia | Biết cái gì đến sau cùng |
+| Gửi thêm sau | Đám mây thành con diều | Làm ảnh rõ hơn mà không phải gửi lại |
+| Mẫu cố định | Ngăn kéo của bên nhận | Biết khi nào nên dùng cách khác |
 
-Cách này có lợi khi các giá trị kỳ dị giảm nhanh. Theo truyện 13.6, không ma trận hạng $k$ nào gần hơn $A_k$, và phần còn thiếu là $\sigma_{k+1}^2+\dots+\sigma_r^2$.
+## Thử nghĩ xem
 
-**Nét thẳng thì rẻ.** Một nét nằm dọc theo hàng chỉ có một hàng khác không, nên nó có hạng 1. Một nét theo cột cũng thế, một hình chữ nhật cũng thế, cả một bãi cỏ toàn sọc cũng thế, vì ở đó hàng nào cũng là bội của cùng một hàng.
+1. Một tấm ảnh có $200$ hàng và $300$ cột. Mười mảnh cần bao nhiêu con số, bằng mấy phần của cả ảnh?
+2. Có người chụp một tấm khăn trải bàn toàn sọc thẳng đứng. Cần mấy mảnh để có ảnh đúng hoàn toàn? Nếu cầm máy nghiêng đi thì sao?
+3. Sau năm mảnh, một điểm ảnh có giá trị $-12$. Giá trị thật nằm từ $0$ đến $255$. Vì sao ghi $0$ vào đó thì chắc chắn ảnh gần đúng hơn?
 
-**Nét xiên thì đắt.** Nét đi từ góc này sang góc kia chính là ma trận đơn vị $I$ cỡ $n$. Mọi giá trị kỳ dị của nó đều bằng 1. Vậy mỗi mảnh chỉ giữ được một trong $n$ phần, và
-
-$$\lVert I-B\rVert_F^2\ \ge\ n-k\qquad\text{với mọi } B \text{ có hạng } k.$$
-
-Lấy 20 trong 1.000 mảnh thì thiếu 980 trong 1.000 phần, và cách chọn 20 mảnh tốt nhất cũng chẳng hơn gì nhiều cách chọn khác. Ảnh nhiễu, trong đó mỗi chấm được gieo bằng xúc xắc, cũng tệ gần bằng thế.
-
-**Ô vuông nhỏ** tốn 1.600 con số, còn một mảnh của cả bức tốn 2.001. Vậy chỗ nào có cái gì vừa nhỏ vừa xiên mà lại quan trọng thì người ta gửi thẳng các chấm.
-
-## Câu đố
-
-1. Bàn cờ có tám hàng, mỗi hàng tám ô, ô sáng là 1 và ô tối là 0. Nó cần mấy mảnh? Nếu nó có một nghìn hàng và một nghìn cột thì cần mấy mảnh?
-2. Một bức ảnh có 300 hàng, mỗi hàng 400 chấm. Từ bao nhiêu mảnh trở đi thì các mảnh tốn hơn chính bức ảnh?
-3. Một cái khung mảnh chạy quanh mép bức ảnh, bên trong toàn là 0. Cái khung ấy cần mấy mảnh?
-
-::: answers
-**1.** Hai. Chỉ có hai loại hàng, và chúng không phải bội của nhau. Có một nghìn hàng thì vẫn là hai. **2.** Một mảnh tốn 701 con số, bức ảnh tốn 120.000. 171 mảnh tốn 119.871, còn 172 mảnh tốn 120.572. Vậy là từ 172 trở đi. **3.** Hai. Hàng trên cùng và hàng dưới cùng giống nhau, còn mọi hàng ở giữa cũng giống nhau.
+::: {.answers}
+**Lời giải.** 1. $10\cdot(200+300+1)=5010$ trong số $60\,000$ con số, khoảng $8{,}4$ phần trăm. 2. Một mảnh là đủ, vì mọi hàng đều bằng nhau. Cầm máy nghiêng thì trong ảnh các sọc chạy chéo, các hàng không còn giống nhau nữa, và phải cần nhiều mảnh, dù tấm khăn vẫn là tấm khăn ấy. 3. Giá trị thật là $0$ hoặc lớn hơn. Vậy số $0$ nằm giữa $-12$ và giá trị thật, hoặc chính là giá trị thật, nên $0$ gần hơn.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Bây giờ Oliver tin rằng cậu và Alice đã phát minh ra cách thu nhỏ ảnh tốt nhất trên đời. Không phải thế. Định dạng JPEG thông dụng cắt bức ảnh thành những ô tám nhân tám chấm, rồi so mỗi ô với 64 hoa văn lúc nào cũng như nhau. Vì thế nó không phải gửi các hoa văn, và đỡ được rất nhiều. Những mảnh nặng nhất là lựa chọn tốt nhất cho *một* bức ảnh, khi phải gửi kèm cả cột lẫn hàng. Về khoản ấy thì không gì hơn được chúng, và ở Chương 14 bạn sẽ thấy chúng còn làm được việc gì khác.
+**Tô màu theo số.** Ngày 28 tháng 11 năm 1964, tàu thăm dò Mariner 4 lên đường, đi $228$ ngày thì đến sao Hỏa. Tấm ảnh đầu tiên về đến Phòng thí nghiệm Sức đẩy Phản lực ở California dưới dạng những con số. Nhân viên bộ phận viễn thông nóng ruột, không chờ được đến lúc các con số được xử lý thành ảnh. Có cái máy in các con số ấy ra dải giấy, họ gắn các dải cạnh nhau lên một tấm bảng rồi tô tay, như trong trò tô màu theo số. Hình ảnh truyền hình đầu tiên về sao Hỏa mà người ta được ngắm là một bảng số tô bằng tay. Người ta đóng khung bảng số ấy, đem tặng William H. Pickering, giám đốc phòng thí nghiệm.
 
-Bức ảnh trong các hình và trong trò chơi nhỏ hơn bức của cô Eleanor. Nó được vẽ theo vài quy tắc, có 120 hàng, mỗi hàng 160 chấm, nên ô vuông nhỏ của nó là 36 nhân 36 chấm. Còn ảnh màu thì gồm ba bảng như vậy, một cho màu đỏ, một cho màu lục, một cho màu lam.
+*Nguồn: NASA Photojournal, PIA14033, "First TV Image of Mars (Hand Colored)".*
 
-## Trên bến tàu
+**Một giáo sư gồm mười hai mảnh.** Thuật toán hiệu quả đầu tiên để tính các giá trị kỳ dị do Gene Golub và William Kahan công bố năm 1965. Năm 2006, Cleve Moler viết về chuyện ấy và cảm ơn Golub bằng một tấm ảnh. Ông lấy một tấm ảnh màu chụp Golub, $897$ hàng và $598$ cột, xếp ba bảng đỏ, lục, lam chồng lên nhau thành một bảng $2691$ hàng, rồi cho xem tổng của $12$, $50$ và $120$ mảnh trong số $598$ mảnh. Với mười hai mảnh, theo ông, đã nhận ra được Gene, nhất là khi ta nheo mắt. Với năm mươi mảnh thì bắt đầu đọc được công thức trên tấm bảng sau lưng.
 
-Họ cùng đẩy, cả sáu người. Cánh cổng ngân lên, trầm, đúng nốt của nó, rồi mở ra nhẹ như thể thứ Bảy nào cũng được tra dầu.
-
-Lúc ấy là sáu giờ kém tám. Có ánh sáng, nhiều đến nỗi thoạt đầu chỉ thấy ánh sáng. Có mùi đất ướt. Rồi có cỏ, thành những sọc to bản thẳng băng, một sáng một tối. Có một bức tường, nhưng là nhìn từ *bên trong*. Và ở giữa là cái bơm, cần bơm chúc xuống xiên xiên, rõ từng li.
-
-"Đến giờ tôi mới tin là nó có cần," bác William nói.
-
-Bên vòm cổng, đúng chỗ trong ô vuông nhỏ, có ai đó đang đứng, tay cầm bình tưới. Cái bình hơi nghiêng đi. Nước chảy vào một chiếc giày, mà chẳng ai làm gì cả.
-
-Người ấy nhìn Alice, nhìn Oliver, nhìn giáo sư. Rồi người ấy nhìn qua vai họ vào chỗ tối, nhìn khá lâu, như thể phải còn một người nữa.
-
-Euclid len qua chân mọi người, đuôi dựng thẳng. Nó không vội. Nó đi như kẻ về đến nhà, vòng qua chiếc giày ướt, rồi ngồi xuống.
-
-"Tôi phải đóng cổng đây," người giữ sảnh nói sau lưng họ. "Sáu giờ rồi."
-
-Bác Thomas và bác William ở lại bên trong, vì phải có người mang máy điện báo về. Người giữ sảnh sẽ đưa hai bác ra bằng lối nhà ông Edmund. Alice định nói lời cảm ơn, nhưng chỉ còn thấy một bàn tay cầm đèn, rồi chỉ còn cánh cửa. Họ nghe tiếng then ngắn cài vào, một lát sau là tiếng then dài.
-
-Trên bãi cỏ im phăng phắc. *Tõm*, cái bình nói.
-
-![Hình 5. Phía bên kia cánh cổng cuối cùng.](figs/5-garden.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Sao Hỏa tô theo số**
-
-Tháng 7 năm 1965, tàu thăm dò Mariner 4 bay ngang Sao Hỏa và gửi về những bức ảnh của nó, dưới dạng các hàng số dài. Phải có máy tính biến chúng thành bức ảnh chính thức, mà những người ở bộ phận viễn thông của Phòng thí nghiệm Sức đẩy Phản lực thì nóng ruột không đợi nổi. Một cỗ máy đã in các con số lên những dải giấy. Họ dán các dải giấy cạnh nhau lên một tấm bảng và tô màu bằng tay, từng số một, như trẻ con tô tranh. Thế là một hành tinh hiện ra từ một bảng số. Tấm bảng được đóng khung và tặng cho giám đốc phòng thí nghiệm, William H. Pickering.
-
-*Nguồn: NASA Photojournal, ảnh PIA14033, bức ảnh truyền hình đầu tiên của Sao Hỏa, tô màu bằng tay.*
-:::
-
-::: card
-**Người ấy là ai? · Giáo sư SVD**
-
-Muốn tìm ra các mảnh nặng, máy tính cần một công thức tốt. Gene Golub, giáo sư ở Stanford, và William Kahan công bố cách làm hiệu quả đầu tiên năm 1965. Cleve Moler viết một bài về Golub và gọi bài ấy là "Giáo sư SVD". Trong bài có ảnh biển số xe của Golub, và có một bức ảnh chụp chính Golub được tháo ra thành 598 mảnh. Với 12 mảnh thì nhận ra được ông, nheo mắt thì càng dễ. Với 50 mảnh thì bắt đầu đọc được toán trên tấm bảng sau lưng ông. Với 120 mảnh thì hầu như không còn khác gì.
-
-*Nguồn: Cleve Moler, "Professor SVD", các bài viết kỹ thuật của MathWorks, 2006.*
-:::
-
-::: links
-**Truyện sau:** 14.1, *Bông hoa không ai có*, nơi trên kệ có một chiếc tách mà chưa ai uống bằng nó bao giờ.
-
-**Quay lại:** 13.6, *Sợi dây chở được bao nhiêu*, để xem vì sao không gì hơn được những mảnh nặng nhất. Và 6.7, về buổi tối họ đứng trước cánh cổng cuối cùng lần đầu tiên.
-
-**Bưu thiếp từ ga C20** (Toán học của Trái Đất và bầu trời): *"Alice thân mến, tháp của chúng tôi cứ mười phút lại chụp ảnh bầu trời một lần. Gió thì rẻ. Mỗi đám mây nhỏ cong queo thì tốn cả gia tài. Edmund & Sons, chi nhánh Thời Tiết."*
-
-**Trong Math3 Handbook:** A1, mục 13.7, nhận xét `rem:jpeg`, với một bức ảnh thử có 128 hàng và các chỗ sai khi lấy 1, 5, 20 và 50 mảnh.
-:::
+*Nguồn: C. Moler, "Professor SVD", MathWorks, 2006.*

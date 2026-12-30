@@ -1,218 +1,173 @@
 ---
-title: Những cây thước hoàn hảo
+title: Những chiếc thước hoàn hảo
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cây đàn lớn phải ra khỏi góc nhà, vì ở trong góc hai tay của cô Eleanor cứ nghiêng vào nhau. Mặt trong nắp đàn có một tờ giấy sáu dòng, dặn cây đàn phải đứng thế nào. Dòng đầu tiên viết: *Ba theo thanh này, bốn theo thanh kia.* Thứ bảy là đêm diễn.
+Bác thợ xây William đang đứng giữa ao vịt, nước ngập đến đầu gối, hai tay ôm một tấm ván, còn mười một con vịt thì nhìn bác như nhìn người đến đòi tiền thuê nhà. Tấm ván còn mới nguyên, dài đúng năm mét. Đáng lẽ một đầu ván phải gác lên cây cọc bên bờ ao, đầu kia gác lên bậc cửa nhà vịt. Nhà vịt đứng ngoài kia, trên bốn cái chân ngâm dưới nước.
+
+Thước dây căng ngang ao thì võng xuống nước, nên bác William đo vòng. Từ cây cọc, bác đi dọc bờ ao ba mét theo hướng chiếc thước thứ nhất. Đến đó bác rẽ, đi dọc chiếc cầu gỗ cũ bốn mét theo hướng chiếc thước thứ hai, thế là tới nhà vịt. (Lũ vịt không chịu đi cầu ấy, vì mèo Euclid nằm ngủ ở đó. Thế nên mới cần tấm ván.) Rồi bác hỏi Oliver phải cưa tấm ván dài bao nhiêu, và Oliver trả lời ngay mà không cần dừng chân. Ba với bốn thành năm. Chuyện ấy cậu biết từ lâu rồi.
+
+Bây giờ cậu cùng cô bé Alice bước qua cổng, và nhìn thấy phép tính của mình đã làm được những gì.
+
+"Bác đo bằng hai chiếc thước tốt nhất trên đời đấy," bác William nói vọng từ dưới nước lên, tay chỉ vào bãi cỏ. Hai chiếc thước vẫn nằm đó, chụm đầu vào cây cọc. Chiếc nào cũng có giấy chứng nhận lồng khung kính. Tờ thứ nhất ghi rằng thước dài đúng một mét. Tờ thứ hai cũng ghi như thế về chiếc kia.
+
+![Hình 1. Ao vịt nhìn từ trên cao. Đi ba mét theo thước thứ nhất rồi bốn mét theo thước thứ hai thì tới nhà vịt, nhưng tấm ván năm mét thì không tới.](figs/01-vi.svg)
+
+## Điều mà giấy chứng nhận không ghi
+
+Alice đọc đi đọc lại hai tờ giấy. Tờ nào cũng đúng cả, nhưng tờ nào cũng chỉ nói về một chiếc thước. Không có chữ nào cho biết hai chiếc nằm với nhau thế nào. Cô mượn thước đo góc của Oliver, thứ lúc nào cậu cũng có trong túi, và đo được góc giữa hai chiếc thước là $60°$.
+
+Gọi hai chiếc thước là $\mathbf b_1$ và $\mathbf b_2$, tức là hai mũi tên có độ dài $1$. Đường tới nhà vịt là $3\mathbf b_1+4\mathbf b_2$. Muốn biết độ dài thì nhân mũi tên này với chính mình, như đã làm với hai bản nhạc của cô Eleanor. Nhân ra thì phần nào cũng phải nhân với mọi phần, nên $3\cdot4=12$ xuất hiện hai lần:
+
+$$\|3\mathbf b_1+4\mathbf b_2\|^2=9+16+2\cdot12\,\langle\mathbf b_1,\mathbf b_2\rangle$$
+
+Số $25$ của Oliver có ở đó, nhưng phía sau còn một phần thứ ba mà cậu quên tính. Hai thước cùng dài $1$ nên tích $\langle\mathbf b_1,\mathbf b_2\rangle$ chính là côsin của góc giữa chúng. Với góc $60°$, tích ấy là $\tfrac12$, phần thứ ba là $12$, và đường tới nhà vịt dài $\sqrt{37}$ mét.
+
+Hai chiếc thước đều bắt đầu ở cây cọc, nhưng trên đường đi thì chặng thứ hai bắt đầu ở nơi chặng thứ nhất kết thúc. Vậy $60°$ là góc mà bác William rẽ khỏi hướng đi thẳng. Còn góc của tam giác ở nơi bác rẽ là $180°-60°=120°$, rộng hơn góc vuông, mà góc rộng thì cạnh đối diện dài.
+
+| Góc giữa hai thước | Phần thứ ba | Đường thẳng tới nơi | Tấm ván 5 mét |
+|---:|---:|---:|---|
+| 60° | +12 | √37 ≈ 6,08 m | rơi xuống ao |
+| 90° | 0 | √25 = 5 m | vừa khít |
+| 120° | −12 | √13 ≈ 3,61 m | chui qua cửa, thò sang tận bên kia phòng |
+
+![Hình 2. Vẫn ba mét ấy và bốn mét ấy, với ba góc khác nhau giữa hai chiếc thước. Góc ấy tính từ đường nét đứt, tức là từ hướng đi thẳng.](figs/02-vi.svg)
+
+Vậy ba với bốn đúng là thành năm, nhưng chỉ khi chúng gặp nhau ở một góc vuông. Hai chiếc thước đều hoàn hảo mà ghép lại vẫn có thể thành một cặp tồi.
+
+::: {.verse}
+**Ba với bốn**
+
+| Ba với bốn thành năm
+| Khi góc vuông mà thôi.
+| Khép vào, năm hóa hụt,
+| Ván xuống ao mất rồi.
+|
+| Xòe ra, năm dài quá,
+| Ván thò tận giữa nhà.
+| Vịt đang ngồi ăn tối
+| Phải bưng bát chạy ra.
+|
+| Trước khi cưa tấm ván,
+| Xin hỏi góc bao nhiêu.
+| Thước nào cũng đúng cỡ,
+| Đặt lệch vẫn sai nhiều.
 :::
 
-Sáng thứ hai, họ cuốn tấm thảm lên. Năm người cuốn thì xong ngay, nhưng đợi cho bụi lắng xuống lại mất gần một tiếng.
+## Giấy chứng nhận cho cả hai
 
-Từ cái đinh đồng ở giữa sân khấu, hai thanh đồng chạy ra trên mặt gỗ. Cứ một mét lại có một khấc, sắc như mới. Một thanh chạy về phía sau, hơi chếch sang phải. Thanh kia chạy dọc mép trước, thẳng như máng nước.
+Tờ giấy phải ghi những gì để không ai ngã xuống ao nữa? Bác William lau khô tay, còn Alice cầm bút. Có hai chiếc thước thì có bốn tích, vì chiếc nào cũng phải nhân với chính mình và với chiếc kia. Một bảng nhỏ là ghi đủ.
 
-"Bà của bác William tự tay làm đấy," giáo sư nói. "Người ta kể là bộ đầu tiên bà đem trả, vì nó dài hơn bằng bề dày một sợi tóc."
+![Hình 3. Hai bảng tích. Bên trái là hai chiếc thước của bác William, bên phải là một cặp thước tin được.](figs/03-vi.svg)
 
-"Vậy một mét là đây," Oliver nói, và cậu đặt bàn chân xuống cạnh cái khấc, vì ai mà chẳng làm thế.
+Hai số $1$ trên đường chéo chính, tức là đường từ góc trên bên trái xuống góc dưới bên phải, cho biết mỗi thước dài $1$. Các số $0$ bên cạnh cho biết hai thước vuông góc với nhau. Những vector có bảng như vậy gọi là **trực chuẩn**: "trực" là vuông góc, "chuẩn" là độ dài bằng $1$. Bảng có thể lớn hơn. Ba chiếc thước trực chuẩn cho ba số $1$ và sáu số $0$.
 
-Alice đang chơi một trò. Cái ghế của cô Eleanor đứng cách đinh hai mét về bên phải, một mét về phía sau, và không ai được xê dịch nó. "Nhà nó ở đâu nhỉ?" cô nói. "Ở khấc nào?" Cô căng một sợi dây từ ghế tới từng thanh, sao cho dây gặp thanh đồng thật vuông. Dây chạm khấc số hai ở thanh này, và cũng khấc số hai ở thanh kia. Cô bèn đứng vào chỗ cái đinh, đi hai mét theo thanh thứ nhất, rồi hai mét theo hướng thanh thứ hai, và ngoảnh tìm cái ghế.
+Phải đủ cả hai điều. Hai chiếc thước trên bãi cỏ dài đúng $1$ nhưng nằm nghiêng nhau. Hai mũi tên $(1;1)$ và $(1;-1)$ thì vuông góc, nhưng mỗi mũi tên dài tới $\sqrt2$, nên ai đếm ba lần mũi tên ấy là đã đi quá ba mét.
 
-Nó ở sau lưng cô, cách hơn một mét.
+Bác William vào nhà kho lấy một chiếc ê ke sắt, bắt vít hai cây thước vào đó. Giờ chúng thành một chiếc khung sắt, đặt đâu cũng vuông.
 
-"Chắc mình đếm nhầm," Alice nói, rồi không nghĩ đến nữa. Tiếc thật, vì nếu nghĩ thêm một chút thì cả bọn đã đỡ mất một buổi sáng.
+## Con ếch ngồi ở đâu?
 
-## Năm mét dây điện
+Có con ếch ngồi trong cỏ, cách cây cọc hai mét về phía đông và một mét về phía bắc, tức là ở $\mathbf v=(2;1)$. Alice đặt khung sắt hơi xoay, nên hai chiếc thước chỉ theo hướng
 
-Cô Clara đến lo chuyện đèn. Trên đàn phải có một ngọn đèn nhỏ cho ông Arthur nhìn thấy trang nhạc, mà ổ điện thì nằm dưới sàn, ngay cạnh cái đinh.
+$$\mathbf q_1=\left(\tfrac35;\tfrac45\right),\qquad\mathbf q_2=\left(-\tfrac45;\tfrac35\right)$$
 
-"Cần bao nhiêu dây?" cô hỏi. "Cô không thích phải cắt hai lần."
+Chiếc nào cũng dài $1$, vì $\tfrac{9}{25}+\tfrac{16}{25}=1$, và tích của hai chiếc là $-\tfrac{12}{25}+\tfrac{12}{25}=0$. Phải đi bao xa theo mỗi chiếc thước thì tới con ếch? Nói cách khác, hai số $c_1$ và $c_2$ trong $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$ là bao nhiêu? Hai số ấy gọi là **tọa độ** của con ếch theo cặp thước này. Ở những chương trước, muốn tìm chúng ta phải giải một hệ phương trình. Lần này Alice chỉ hỏi con ếch hai câu. Cô lấy tích của $\mathbf v$ với từng chiếc thước:
 
-"Ba theo thanh này, bốn theo thanh kia," Oliver nói. Cậu còn chẳng buồn lấy sổ ra. "Ba lần ba là chín, bốn lần bốn là mười sáu. Cộng lại hai mươi lăm, vậy là năm mét ạ. Đúng năm mét."
+| Câu hỏi | Nhân từng vị trí | Trả lời |
+|---|---|---:|
+| Thước thứ nhất và con ếch | 3/5 · 2 + 4/5 · 1 | 2 |
+| Thước thứ hai và con ếch | −4/5 · 2 + 3/5 · 1 | −1 |
 
-Cô Clara cắt năm mét. Cô cắm một đầu vào ổ, đưa đầu kia cho Oliver. Bác William đi ba khấc dọc thanh phía trước, quay người, rồi lấy thước gập đo bốn mét theo hướng thanh kia. Bác vạch xuống sàn một dấu thập bằng phấn.
+Đi hai mét theo thước thứ nhất, rồi lùi một mét theo thước thứ hai, và con ếch ngồi ngay đó, chẳng ngờ có khách đến từ phía ấy.
 
-Oliver cầm dây đi tới dấu phấn. Rồi cậu đứng lại, vì sợi dây đã đứng lại.
+![Hình 4. Con ếch và khung sắt đặt xoay. Bóng của con ếch trên mỗi chiếc thước là một tọa độ.](figs/04-vi.svg)
 
-"Kéo đi," cô Clara nói.
+Đây vẫn là câu hỏi dành cho hợp âm hôm trước. Trong $\langle\mathbf q_1,\mathbf v\rangle=c_1\langle\mathbf q_1,\mathbf q_1\rangle+c_2\langle\mathbf q_1,\mathbf q_2\rangle$, tích đầu bằng $1$, tích sau bằng $0$, nên chỉ còn lại $c_1$. Không phải giải gì hết, và dùng thước thứ nhất thì không cần biết thước thứ hai nằm đâu.
 
-"Cháu *đang* kéo đây ạ."
+Hỏi như thế với hai chiếc thước nằm nghiêng thì hỏng. Tọa độ đúng của nhà vịt là $3$ và $4$, vậy mà thước thứ nhất đáp $3+4\cdot\tfrac12=5$, thước thứ hai đáp $4+3\cdot\tfrac12=5{,}5$. Chiếc nào cũng tính lẫn cả một nửa phần của chiếc kia. Ai đi $5$ theo thước này rồi $5{,}5$ theo thước kia sẽ vượt qua nhà vịt và sang tới cánh đồng bên cạnh.
 
-Từ tay cậu tới dấu phấn còn hơn một mét. Alice đo: một mét hai mươi tám phân. Đâu đó sau lưng họ có người đang ngân nga. Không phải cô Clara, vì cô Clara đang ngậm cái tua vít.
+![Hình 5. Trên hai thước nằm nghiêng, hai cái bóng dài 5 và 5,5, trong khi số đúng là 3 và 4.](figs/05-vi.svg)
 
-![Hình 1. Ba mét dọc thanh phía trước, bốn mét theo hướng thanh kia, và sợi dây quá ngắn.](figs/1-short.svg)
+Cũng có khi các vector vuông góc với nhau nhưng độ dài không bằng $1$. Vẫn hỏi như thế được, chỉ cần chia câu trả lời cho bình phương độ dài của vector được hỏi. Với $(1;2;3)$ và ba vector $(1;1;1)$, $(1;-1;0)$, $(1;1;-2)$, ba câu trả lời là $6$, $-1$ và $-3$. Đem chia cho $3$, $2$ và $6$, ta được $2$, $-\tfrac12$ và $-\tfrac12$. Thử lại xem có đúng không: vị trí thứ nhất cho $2-\tfrac12-\tfrac12=1$, vị trí thứ hai cho $2+\tfrac12-\tfrac12=2$, vị trí thứ ba cho $2+0+1=3$. Với các vector trực chuẩn thì không phải chia, vì số chia luôn là $1$.
 
-Vậy là có kẻ sai, mà chỉ có ba kẻ để chọn: Oliver, sợi dây, hoặc hai thanh đồng. Là bạn thì bạn hỏi ai trước?
+## Trong hệ không có ai thừa
 
-"Đồng thì có đổi ý bao giờ," Alice nói. "Hay là ba lần ba lần cái gì nữa?"
+Từ hồi học về những viên gạch xây nên một thế giới, Alice vẫn còn một điều chưa yên tâm. Trong một hệ vector có thể lẫn một vector pha được từ những vector khác, có thêm vector ấy cũng chẳng tới được điểm nào mới. Với các vector trực chuẩn, có phải kiểm tra điều đó không?
 
-Oliver tính lại. Cậu tính ra giấy, rồi tính ngược từ dưới lên. Cô Clara đo dây, dài đúng năm mét, sai không quá bề ngang một ngón tay. Bác William lấy thước dò từng cái khấc, khấc nào cũng đúng.
+Nếu có một vector pha được từ các vector kia, ta chuyển hết sang một vế và được một cách pha cho ra vector $\mathbf 0$, dù các hệ số không cùng bằng $0$. Vậy hãy giả sử một cách pha nào đó cho ra vector $\mathbf 0$: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Lấy tích hai vế với $\mathbf q_1$. Bên trái chỉ còn $c_1$, bên phải là $0$. Vậy $c_1=0$, và làm tương tự thì các số kia cũng bằng $0$. Không vector nào pha được từ những vector còn lại, tức là chúng độc lập tuyến tính. Các vector chỉ trực giao, độ dài tùy ý, cũng độc lập như thế, miễn là không vector nào bằng $\mathbf 0$.
 
-"Thế là ai cũng đúng," bác William nói, "mà vẫn không khớp. Nghề xây gặp suốt."
+Trong không gian $n$ chiều, $n$ vector độc lập làm thành một cơ sở, nghĩa là pha chúng với nhau thì tới được mọi điểm, mỗi điểm đúng một cách (chương 5). Cho nên cứ có $n$ vector trực chuẩn ở đó là ta có một **cơ sở trực chuẩn**, và điểm nào cũng có tọa độ.
 
-Oliver ngồi bệt xuống sàn. Cậu khá chắc là mình không ngốc. Chắc đến nỗi cậu bắt đầu đi tìm xem cái sai còn có thể nằm ở chỗ nào khác.
+## Cây gậy dài nhất trong thùng
 
-"Phép tính của cháu đúng," cậu nói chậm rãi. "Nhưng nó có bảo là đường nào cũng tính được thế đâu. Nó chỉ đúng khi mình đi ba, rồi rẽ một góc như góc quyển sách, rồi mới đi bốn." Cậu đặt quyển sổ xuống chỗ cái đinh, cho một cạnh nằm dọc theo thanh phía trước.
+Trong kho, bác William có một chiếc thùng đựng gậy, rộng $1$ mét, dài $2$ mét, cao $2$ mét. Cây gậy dài nhất bỏ lọt vào thùng, nằm từ một góc đến góc xa nhất, dài bao nhiêu? Ba cạnh thùng vuông góc với nhau từng đôi một, nên tích của hai cạnh khác nhau đều bằng $0$ và chỉ còn các bình phương:
 
-Thanh kia không chạy theo cạnh còn lại của quyển sổ. Nó ngả hẳn sang một bên, mà ngả không ít.
+$$1^2+2^2+2^2=9=3^2$$
 
-"*Cái này* thì chưa ai đo," Oliver nói.
+![Hình 6. Dùng Pythagoras hai lần: lần đầu trên đáy thùng, lần sau lên tới góc xa nhất.](figs/06-vi.svg)
 
-## Ai đã dọn dẹp?
+Cây gậy dài $3$ mét. Đó là định lý Pythagoras cho ba hướng, và bao nhiêu hướng cũng được. Có thước trực chuẩn thì cứ nhìn tọa độ là tính được độ dài. Con ếch cũng cho thấy điều này: trên khung sắt đặt xoay là $2^2+(-1)^2=5$, còn tính theo đông và bắc là $2^2+1^2=5$.
 
-Họ đã soi từng mét đồng một, mà không một ai nhìn đến cái góc.
+## Ma trận mang theo giấy chứng nhận
 
-"Một thanh bị xê đi rồi," Alice nói. Mặt cô đỏ lên, vì cô vừa nhớ ra cái ghế. "Nhưng thanh nào?"
+Xếp các chiếc thước thành các cột của một ma trận $Q$. Chuyển vị là đổi cột thành hàng (chương 3), nên các hàng của $Q^{\mathsf T}$ cũng chính là những chiếc thước ấy, chỉ là nằm ngang. Mỗi số trong tích $Q^{\mathsf T}Q$ là một chiếc thước nhân với một chiếc thước. Vậy tích này chính là bảng trong giấy chứng nhận, và khi các cột trực chuẩn thì bảng ấy là ma trận đơn vị $I$, có $1$ trên đường chéo chính và $0$ ở mọi vị trí khác. Còn tích $Q^{\mathsf T}\mathbf v$ là hỏi $\mathbf v$ mọi câu cùng một lúc.
 
-Bác William quỳ xuống. Thanh chạy về phía sau có tám cái đinh vít, cả tám đều chặt. Thanh chạy dọc mép trước chẳng có cái vít nào. Nó chỉ móc vào cái đinh, và bác lấy một ngón tay đẩy là nó quay, như kim đồng hồ.
+![Hình 7. Bảng tích là một phép nhân ma trận, tọa độ của con ếch cũng thế.](figs/07-vi.svg)
 
-"Có người trải thảm," bác nói, "thấy một thanh đồng nằm xiên xiên giữa sân khấu. Thế là họ tháo vít ra, đặt lại cho ngay ngắn, dọc theo mép. Người ta là vậy. Cứ thấy cái gì xiên thì không để yên được, dù nó đang đúng."
+## Con đường đã đi
 
-"Thế trước kia nó ở đâu?" cô Clara nói. "Tôi trót cắt năm mét rồi."
+Giờ thì đến tấm ván. Bác William đặt khung sắt vào chân cọc, thước thứ nhất vẫn dọc theo bờ ao như cũ. Lần này cũng chẳng ai phải căng thước dây trên mặt nước. Bốn mét cầu gỗ gồm $4\cdot\tfrac12=2$ mét dọc theo bờ và $\sqrt{4^2-2^2}=\sqrt{12}\approx3{,}46$ mét thẳng ra mặt nước. Vậy tọa độ mới của nhà vịt là $3+2=5$ và $3{,}46$. Bình phương của chúng là $25$ và $12$, cộng lại được $37$, vậy ván phải dài $\sqrt{37}\approx6{,}08$ mét. Bác cưa một tấm mới, chừa thêm một gang tay cho bậc cửa. Tấm ván nằm im trên bậc, và lũ vịt lần lượt đi qua, như thể tấm ván ở đấy từ xưa.
 
-Và Oliver, tay đang cầm năm mét dây điện, nhìn xuống sợi dây.
+![Hình 8. Vẫn nhà vịt ấy, nay đo bằng hai thước vuông góc. Lần này Pythagoras cho độ dài đúng.](figs/08-vi.svg)
 
-"Nó có ngắn đâu ạ," cậu nói. "Ở đây chỉ có mình nó là đúng."
+![Hình 9. Từ hai chiếc thước tốt đến tọa độ mà không cần hệ phương trình.](figs/09-vi.svg)
 
-Cậu hiểu ra tất cả cùng một lúc, và nói nhanh đến mức bác William phải bảo cậu nói lại từ đầu. Đi ba mét theo thanh lỏng. Từ đó đi bốn mét theo hướng thanh có vít. Nếu hai thanh vuông góc thì ta đứng cách đinh năm mét. Nếu không vuông thì không phải năm. Vậy cứ xoay thanh lỏng, dấu phấn đi theo nó, cho đến khi đầu dây nằm đúng trên dấu phấn. Rồi dừng. Góc vuông ở đó, mà chẳng ai phải đo góc.
-
-Họ làm đúng như thế. Bác William xoay thanh đồng, mỗi lần một gang tay, còn Alice từ khấc thứ ba đi bốn mét rồi hô lên. Dấu phấn lại gần dần, gần dần. Khi thanh đồng chỉ chếch xuống hàng ghế đầu, về bên phải, thì sợi dây nằm vừa vặn trên dấu phấn, không thừa chút nào.
-
-"Có hai chỗ cơ," Alice nói.
-
-"Gì cơ?"
-
-"Nếu xoay thanh này nửa vòng, cho nó chỉ ra phía sau bên trái, thì cũng được năm mét. Ở đó nó vuông về phía bên kia. Sợi dây không phân biệt được đâu."
-
-Họ thử, và cô nói đúng. Thế là trong một lúc, họ có một thanh đồng mà những hai góc vuông. Người phân xử là bác William. Bên trái, mặt gỗ nhẵn thín. Bên phải, bác lấy tay áo quệt lớp bụi, và dưới thanh đồng hiện ra tám cái lỗ nhỏ thẳng hàng, lỗ nào cũng nằm đúng bên dưới một lỗ vít trên thanh.
-
-![Hình 2. Sợi dây làm trọng tài. Thanh lỏng quay quanh đinh và kéo dấu phấn theo. Chỉ ở hai chỗ dấu phấn mới cách đinh đúng năm mét.](figs/2-swing.svg)
-
-## Nhà cái ghế ở đâu?
-
-"Giờ trông nó xiên," cô Clara nói. "So với bức tường ấy."
-
-"Kệ bức tường ạ," Oliver nói. "Chúng chỉ cần vuông *với nhau* thôi."
-
-Alice quay lại chỗ cái ghế. Cô muốn biết một điều, nhưng không nói là điều gì. Cô căng sợi dây từ ghế tới thanh thứ nhất, thật vuông, và đọc khấc. *Một.* Cô làm thế với thanh kia. *Hai.* Rồi cô đứng vào chỗ cái đinh, nhắm mắt, đi một mét theo thanh thứ nhất, hai mét theo hướng thanh thứ hai, và đưa tay ra.
-
-Tay cô đặt lên cái ghế.
-
-"Sáng nay cháu cũng làm y như thế," cô nói, "mà lại đi ra tận đằng kia, chỗ tấm màn."
-
-"Chính xác thì cháu đã làm gì?" giáo sư hỏi, dù ông biết thừa.
-
-"Cháu hỏi riêng từng thanh. *Cái ghế ở chỗ nào của ngươi?* Nói cách khác là cháu xem bóng của nó. Hôm nay thanh nào cũng nói thật, mà chẳng cần hỏi thanh kia."
-
-"Còn sáng nay?"
-
-Alice nghĩ một lát. "Sáng nay chúng nó ngả vào nhau. Cháu đi theo thanh này thì cũng nhích theo thanh kia một ít, mà cháu không biết. Thế là đoạn ấy cháu đếm hai lần."
-
-"Dây của Sóng nghe lẫn một ít Hành Khúc," Oliver nói.
-
-![Hình 3. Buổi sáng hai thanh ngả vào nhau, và hai cái bóng của ghế, hai với hai, dẫn đến chỗ sai. Khi hai thanh vuông góc, bóng là một và hai, và đó cũng chính là số bước.](figs/3-stool.svg)
-
-Thật ra buổi sáng cũng tìm được cái ghế. Bao giờ cũng có đúng một cách đi theo thanh này một đoạn rồi theo thanh kia một đoạn. Nhưng muốn biết thì phải hỏi cả hai thanh cùng lúc, tức là hai phương trình với hai ẩn. Còn bây giờ chỉ là hai cái bóng. "Cháu muốn có một trăm cây thước như thế này," Alice nói, và cô nói thật lòng.
-
-Vừa lúc ấy cánh cửa lớn mở ra, và ông Thomas đưa thư đi xuống giữa hai dãy ghế, tay cầm tấm thiếp của ông Edmund. (*Có cần cột không? Tôi có một cái cột. E.*) Ông Thomas nghe hết câu chuyện mà chẳng ngạc nhiên chút nào. Nghề của ông ai cũng biết điều đó, ông bảo. Rồi ông vừa hát vừa lục túi tìm bút chì.
-
-::: verse
-| Hai thanh dài một như nhau,
-| Đặt cho vuông góc, trước sau rõ ràng.
-| Bóng rơi xuống mỗi thanh vàng
-| Là ra địa chỉ xóm làng, số nhà.
-:::
-
-Bây giờ đến lượt bạn xoay thanh lỏng. Sợi dây dài năm mét, và nó không biết nói dối.
-
-::: {.play #loose-strip}
-![](figs/play-still.svg)
-
-**Thanh đồng lỏng.** Xoay thanh đồng cho đến khi sợi dây chạm tới dấu phấn. Rồi chọn số bước khác và so chúng với hai cái bóng. Trên giấy: kẻ một đường thẳng, lấy một điểm cách đầu ba phân, từ đó đi bốn phân theo một hướng khác, rồi đo xem bạn cách điểm xuất phát bao xa. Chỉ được năm khi bạn đã rẽ một góc vuông.
-:::
+Oliver đặt tờ chứng nhận chung cho hai chiếc thước lên bàn giáo sư Abel để xin chữ ký. Giáo sư ký xong, đặt cây bút chì nằm trên tờ giấy, rồi lại dựng bút đứng lên. Hai chiếc thước là đủ cho cả tờ giấy. Nhưng cây bút chì đang chỉ tới một nơi mà không chiếc thước nào với tới. Bên ngoài một tờ giấy có những gì, và nơi ấy rộng đến đâu?
 
 ## Bí mật toán học
 
-Bây giờ hai thanh đồng có đủ mọi thứ ta mong ở một cây thước. Gọi chúng là $\mathbf q_1$ và $\mathbf q_2$, mỗi thanh lấy một mét. Trong một bộ như thế, mũi tên nào cũng dài $1$, và hai mũi tên bất kỳ đều vuông góc với nhau:
+> Các vector $\mathbf q_1,\dots,\mathbf q_k$ là **trực chuẩn** khi $\langle\mathbf q_i,\mathbf q_i\rangle=1$ với mọi $i$, và $\langle\mathbf q_i,\mathbf q_j\rangle=0$ khi $i\ne j$.
+>
+> **Chúng độc lập tuyến tính.** Nếu có đủ $n$ vector như thế trong $\mathbb R^n$, chúng là một cơ sở trực chuẩn.
+>
+> **Tọa độ:** nếu $\mathbf v=c_1\mathbf q_1+\dots+c_k\mathbf q_k$ thì $c_i=\langle\mathbf q_i,\mathbf v\rangle$.
+>
+> **Pythagoras:** khi đó ta cũng có $\|\mathbf v\|^2=c_1^2+\dots+c_k^2$.
+>
+> **Chỉ trực giao, và không vector nào bằng $\mathbf 0$:** $c_i=\dfrac{\langle\mathbf w_i,\mathbf v\rangle}{\langle\mathbf w_i,\mathbf w_i\rangle}$.
+>
+> **Viết bằng ma trận:** nếu các cột của $Q$ trực chuẩn thì $Q^{\mathsf T}Q=I$, và các tọa độ là $Q^{\mathsf T}\mathbf v$.
 
-| Nhân với | $\mathbf q_1$ | $\mathbf q_2$ |
+Chữ nhỏ $i$ và $j$ là số thứ tự của thước, nên $\mathbf q_i$ đọc là "chiếc thước số $i$". Ký hiệu $\mathbb R^n$ là không gian gồm mọi bộ $n$ số thực. Chữ $\mathsf T$ viết cao nghĩa là đổi hàng thành cột, cột thành hàng.
+
+## Sổ tay của Alice
+
+| Ý chính | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| $\mathbf q_1$ | $1$ | $0$ |
-| $\mathbf q_2$ | $0$ | $1$ |
+| Trực chuẩn | Bảng có 1 trên đường chéo chính, 0 ở bên cạnh | Biết cặp thước nào tin được |
+| Tọa độ | Bóng con ếch trên một chiếc thước | Tìm một điểm mà không giải phương trình |
+| Trực giao, độ dài khác 1 | Vẫn câu hỏi ấy, thêm một phép chia | Dùng được cả vector dài hơn |
+| Độc lập tuyến tính | Vector nào chỉ trả lời phần của mình | Chắc chắn có một cơ sở |
+| Pythagoras | Cây gậy dài trong thùng | Tính độ dài từ tọa độ |
+| $Q^{\mathsf T}Q=I$ | Ma trận mang theo giấy chứng nhận | Kiểm tra mọi điều bằng một phép nhân |
 
-Bộ như thế gọi là **trực chuẩn**. Nếu dùng nó đi tới được mọi chỗ thì nó là một **cơ sở trực chuẩn**. Trên sân khấu, $\mathbf q_1=(\frac45,-\frac35)$ và $\mathbf q_2=(\frac35,\frac45)$, số đầu đo dọc mép trước, số sau đo về phía sau.
+## Thử nghĩ xem
 
-Nếu một chỗ $\mathbf v$ là $c_1\mathbf q_1+c_2\mathbf q_2$, hãy nhân cả hai vế với $\mathbf q_1$. Ở vế phải, phần thứ nhất cho $c_1\cdot1$, phần thứ hai cho $c_2\cdot0$. Vậy số bước chính là cái bóng:
+1. Hai vector $(1;1)$ và $(1;-1)$ có trực chuẩn không? Nếu không thì sửa thế nào?
+2. Khung sắt với $\mathbf q_1=(\tfrac35;\tfrac45)$ và $\mathbf q_2=(-\tfrac45;\tfrac35)$ vẫn nằm trên cỏ. Một con vịt ngồi ở $(5;0)$. Tọa độ của con vịt là gì, và có đúng theo Pythagoras không?
+3. Trong một không gian mà chẳng ai vẽ được, một vector có tọa độ $1$, $2$, $2$ và $4$ theo bốn vector trực chuẩn. Vector ấy dài bao nhiêu?
 
-$$\mathbf v=\langle\mathbf v,\mathbf q_1\rangle\,\mathbf q_1+\langle\mathbf v,\mathbf q_2\rangle\,\mathbf q_2$$
-
-Với cái ghế, $\mathbf v=(2,1)$, ta được $2\cdot\frac45-1\cdot\frac35=1$ và $2\cdot\frac35+1\cdot\frac45=2$. Hai phép tính nhỏ đã làm thay việc của hai phương trình.
-
-Còn phép tính của Oliver thì giờ dùng được cho mọi chỗ, và trong bao nhiêu chiều cũng được:
-
-$$\lVert\mathbf v\rVert^2=c_1^2+c_2^2$$
-
-Còn một điều nữa mà mãi tối hôm ấy, lúc đang tắm, Alice mới nhận ra. Nếu mọi mũi tên trong một bộ đều vuông góc với nhau thì không mũi tên nào pha được từ những mũi tên khác. Bóng của nó trên từng mũi tên kia đều bằng không, mà pha toàn số không thì chẳng ra độ dài nào. Vậy những mũi tên khác không mà đôi một vuông góc thì bao giờ cũng độc lập.
-
-## Thử ở nhà: góc vuông không cần ê ke
-
-Lấy một sợi dây, thắt nút cách đều nhau thành mười hai đoạn, rồi buộc hai đầu lại. Rủ một người bạn cùng căng dây thành ba cạnh có ba, bốn và năm đoạn. Góc nằm giữa cạnh ba và cạnh bốn là góc vuông. Áp nó vào cánh cửa xem sao. Rồi áp vào cái giá sách mà bạn tự đóng.
-
-## Câu đố
-
-1. Cô Clara đặt một ngọn đèn ở $(1,7)$. Theo mỗi thanh thì nó ở bao xa? Hãy thử lại bằng khoảng cách từ nó tới cái đinh.
-2. Một xưởng khác bán hai cây thước $(1,1)$ và $(1,-1)$. Chúng vuông góc với nhau. Vì sao vẫn chưa hoàn hảo, và sửa thế nào?
-3. Dùng hai cây thước ở câu 2, chưa sửa, hãy tìm địa chỉ của $(5,1)$. Vẫn dùng bóng được, nhưng phải chia cho một số.
-4. Một con mèo ngồi ở chỗ năm theo thanh này, mười hai theo thanh kia. Nó cách đinh bao xa?
-
-::: answers
-**1.** $1\cdot\frac45-7\cdot\frac35=-3{,}4$ và $1\cdot\frac35+7\cdot\frac45=6{,}2$. Dấu trừ nghĩa là từ cái đinh phải đi ngược lại. Thử lại: $3{,}4^2+6{,}2^2=11{,}56+38{,}44=50=1^2+7^2$. **2.** Mỗi cây dài $\sqrt2$ chứ không phải $1$. Chia mỗi cây cho $\sqrt2$. **3.** Nhân với cây thước, rồi chia cho cây thước nhân với chính nó: $\frac{5+1}{2}=3$ và $\frac{5-1}{2}=2$. Thử lại: $3(1,1)+2(1,-1)=(5,1)$. **4.** $25+144=169$, vậy là $13$ mét. Thanh đồng phải dài lắm.
+::: {.answers}
+**Lời giải.** 1. Không. Chúng vuông góc vì $1-1=0$, nhưng mỗi vector dài $\sqrt2$. Chia cả hai cho $\sqrt2$ là được. 2. Hai câu trả lời là $\tfrac35\cdot5=3$ và $-\tfrac45\cdot5=-4$. Ta có $3^2+(-4)^2=25=5^2$, đúng theo Pythagoras. Lần này ba với bốn thành năm thật. 3. $1+4+4+16=25$, vậy vector ấy dài $5$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một thanh đồng dài đúng một mét đến từng sợi tóc thì chỉ đúng được một ngày. Trời nóng lên là đồng nở ra. Căng dây rồi nhìn bằng mắt cũng chẳng tìm được khấc *chính xác* đâu. Với lại sân khấu hơi dốc, ngày mai bạn sẽ được nghe, nên "năm mét" ở đây là năm mét đo dọc theo mặt gỗ.
+**Chữ "chuẩn" và cái ê ke.** Trong tiếng La-tinh, "norma" có thể là chiếc ê ke mà thợ mộc và thợ nề dùng để lấy góc vuông. Chữ ấy cũng có thể chỉ chính góc vuông, hoặc một tiêu chuẩn để người khác làm theo. Tiếng Anh của toán học giữ cả hai nghĩa: đường "normal" là đường vuông góc, còn chữ "normal" trong "orthonormal", tức trực chuẩn, là có độ dài đúng chuẩn bằng $1$. Chiếc ê ke sắt của bác William và những tờ chứng nhận của bác hóa ra cùng chung một gốc chữ.
 
-## Trên bến tàu
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ cái N, MacTutor, Đại học St Andrews.*
 
-Đến tối, bác William đã vặn xong tám cái vít mới vào tám cái lỗ cũ. Trên mặt gỗ có một dấu phấn mới, cách đinh 4,8 mét về bên phải và 1,4 mét về phía sau. Chẳng ai tự dưng lại chọn chỗ ấy. Nó không ở giữa, cũng chẳng ngay trước cái gì.
+**Mét ở trên tường.** Năm 1791, Viện Hàn lâm Khoa học ở Paris chọn một đơn vị mới: một phần mười triệu quãng đường từ Bắc Cực đến xích đạo. Dân chúng cần thời gian để quen, nên từ năm 1796 đến năm 1799, mười sáu chiếc mét bằng đá cẩm thạch được gắn ở những nơi công cộng trong thành phố. Ai có thước cũng có thể mang tới so. Một trong hai chiếc còn lại nằm trên tường nhà số 36 phố Vaugirard. Phiến đá ấy đảm bảo được độ dài của một chiếc thước, còn góc giữa hai chiếc thước thì người thợ phải tự lo.
 
-Cô Eleanor tự tay bê ghế ra đó. Cô ngồi xuống trước một cây đàn chưa có, đặt tay lên những phím đàn cũng chưa có, và lắng nghe nhà hát trống một lúc.
-
-"Được," cô nói. "Chỗ này."
-
-"Dòng thứ hai," Oliver nói, vì cậu đang cầm tờ giấy. "*Cột phải vuông góc với sàn.*"
-
-"Dòng ấy thì dễ," bác William nói. Bác rút trong túi ra một quả dọi rồi thả nó xuống. Bác đặt viên phấn lên sàn cho rảnh cả hai tay.
-
-Viên phấn ngẫm nghĩ một lát. Rồi nó bắt đầu lăn. Nó lăn dọc sân khấu, lúc đầu chậm thôi, qua cái đinh, qua cả Euclid, rồi rơi khỏi mép xuống hàng ghế đầu.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Sợi dây của người Ai Cập**
-
-Nhiều cuốn sách kể rằng thợ xây Ai Cập làm góc vuông bằng một sợi dây chia mười hai đoạn đều nhau, căng thành tam giác ba, bốn, năm. Sợi dây ấy dùng được thật, bạn vừa thấy đấy. Nhưng không có văn bản cổ nào nói họ đã dùng nó vào việc này. Đó là một lời đoán của nhà sử học Moritz Cantor, trong bộ lịch sử toán học đồ sộ của ông, năm 1880. Ông biết những người đo đất ở Ai Cập làm việc với dây và được gọi tên theo sợi dây, nên ông nghĩ chắc họ làm như thế. Các sách khác chép lại lời đoán, và ít lâu sau người ta quên mất rằng đó chỉ là lời đoán.
-
-*Nguồn: R. Cooke, The History of Mathematics: A Brief Course, chương về hình học Ai Cập.*
-:::
-
-::: card
-**Đến mà xem · Một mét trên tường**
-
-Năm 1791, Viện Hàn lâm Khoa học Pháp đề nghị một số đo mới, không do ông vua nào đặt ra: mét, bằng một phần mười triệu quãng đường từ Bắc Cực đến xích đạo. Nhưng chẳng ai cầm gậy ướm vào quãng đường đến xích đạo được. Thế là từ năm 1796 đến năm 1799, người ta gắn mười sáu thước mét bằng đá hoa lên tường nhà ở Paris, để người buôn bán và dân thường ra đó so gậy của mình. Nay còn hai cái. Một cái nằm trên tường nhà số 36 phố Vaugirard, đối diện vườn Luxembourg. Bạn cứ giơ tay lên mà ướm.
-
-*Nguồn: E. Sheridan, "The Last Meter: A Hidden Monument in Paris", Bonjour Paris, 2025.*
-:::
-
-::: links
-**Truyện sau:** 10.3, *Thế giới nằm ngoài một thế giới*. Cột phải vuông góc với một cái sàn không bằng phẳng.
-
-**Quay lại:** 5.5, *Người đưa thư có hai tấm bản đồ*, nơi một chỗ có hai địa chỉ, và 1.4, *Người kéo xe vô ích*, nơi các mũi tên lần đầu có bóng.
-
-**Bưu thiếp từ ga S16** (Khu vườn của người đo đất): *"Oliver thân mến, chỗ chúng tôi mỗi ngày làm bốn mươi góc vuông, chỉ với một sợi dây và hai cái cọc. Nếu cháu thấy cái nào cũ nằm lăn lóc thì gửi trả giúp. Edmund & Sons, chi nhánh Vườn."*
-
-**Bưu thiếp từ ga N7** (Đại dương hàm số): *"Alice thân mến, cháu muốn có một trăm cây thước, cây nào cũng vuông góc với nhau. Ở đây chưa ai đếm được đến cây cuối. Nhớ mang theo thuyền."*
-
-**Trong Math3 Handbook:** A1, mục 10.2, định nghĩa `def:orthogonal-set` và `def:orthonormal`, định lý `thm:orthogonal-independent`, và các mệnh đề `prop:orth-coordinates`, `prop:orth-parseval`.
-:::
+*Nguồn: E. Sheridan, "The Last Meter: A Hidden Monument in Paris", Bonjour Paris.*

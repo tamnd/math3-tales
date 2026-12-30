@@ -1,288 +1,205 @@
 ---
-title: Góc giữa hai điệu nhạc
+title: Đo góc giữa hai bản nhạc
+form: 2
 ---
 
-::: riddle
-| Nhân rồi cộng, chẳng còn gì,
-| Mà hai ta có nhỏ chi đâu nào.
-| Bớt đi một, một chẳng sao,
-| Đứng bên nhau dựng tường cao, nhà bền.
+Oliver mới có chiếc thước đo góc được ba tuần, mà cả làng đã chẳng còn mấy góc cho cậu đo. Cậu đo mái nhà thờ, đo một miếng pho mát, đo cả mũi giáo sư Abel, và giáo sư đã ngồi rất yên cho cậu đo. Chủ nhật ấy, cậu mang thước leo lên tầng hai nhà hát nhỏ ở quảng trường phía tây, nơi có một ô cửa sổ mở toang và ai đó đang chơi dương cầm.
 
-*Chương 10. Cây đàn nghe được tất cả*
+Người ấy là cô Eleanor. Ngày trước cô vẫn đi biểu diễn, cho đến khi tai cô thính quá, trong khán phòng có nốt nào sai cô cũng nghe thấy, kể cả tiếng ho, và cô đành nghỉ. Trên bàn cô có hai bản nhạc ngắn, một bản cho giọng trầm, một bản cho giọng cao. Cô định cho hát cả hai cùng một lúc trong bữa tiệc mừng mùa gặt, nhưng cứ lo bản này sẽ lấn mất bản kia.
+
+"Vậy thì cô cần biết góc giữa chúng," Oliver nói. "Hai thứ vướng nhau là vì chúng ngả về cùng một hướng." Nói rồi cậu áp thước lên hai bản nhạc.
+
+| Oliver đo cái gì | Góc | Đó là góc của ai |
+|---|---:|---|
+| Góc của tờ thứ nhất | 90° | Của tờ giấy |
+| Đuôi nốt nhạc và dòng kẻ bên dưới | 90° | Của nét mực |
+| Tờ thứ nhất và tờ thứ hai | 35° | Của mặt bàn |
+| Vẫn hai tờ ấy, sau một làn gió | 52° | Của gió |
+
+![Hình 1. Oliver đo hai tờ nhạc. Góc đo được là góc của giấy, có người mở cửa sổ là góc đã khác.](figs/01-vi.svg)
+
+Đo được bốn góc, mà chẳng góc nào là của bản nhạc. In hai bản ấy lên giấy tròn thì nhạc vẫn thế. Nhạc đâu có nằm trong giấy, nhạc ở trong không khí. Oliver cũng thử đo ở đấy rồi. Cậu trèo lên ghế, giơ thước lên trong lúc cô Eleanor đàn, nhưng tìm mãi không thấy cạnh nào để áp thước vào.
+
+Alice không mang thước đo góc. Cô bé mang bút chì, và cô nhớ bài học đầu tiên về mũi tên: có số trong tay thì chẳng cần nhìn cũng tìm ra góc.
+
+## Một góc vuông làm bằng số
+
+Alice lật mặt sau một tờ quảng cáo hòa nhạc cũ, vẽ hai cặp mũi tên. Với mỗi cặp, cô nhân hai số thứ nhất với nhau, nhân hai số thứ hai với nhau, rồi cộng lại. Tổng ấy là **tích vô hướng** ở chương 1.
+
+| Hai mũi tên | Nhân từng vị trí | Tổng | Góc trên giấy |
+|---|---|---:|---:|
+| (3; 1) và (1; 2) | 3 · 1 + 1 · 2 | 5 | 45° |
+| (2; 1) và (−1; 2) | 2 · (−1) + 1 · 2 | 0 | 90° |
+
+Cặp thứ hai vuông góc, và tổng các tích bằng $0$. Đó không phải chuyện tình cờ. Hãy nối hai đầu mũi tên lại. Ta được một tam giác, và cạnh thứ ba chính là mũi tên $\mathbf u-\mathbf v$. Ký hiệu $\|\mathbf u\|$ là độ dài của $\mathbf u$. Bình phương độ dài là một tổng các bình phương, nên ta bình phương $u_1-v_1$ và $u_2-v_2$ rồi cộng lại. Bình phương thứ nhất là $u_1^2-2u_1v_1+v_1^2$, bình phương thứ hai cũng có dạng ấy. Gom các bình phương lại thì được hai độ dài, còn các tích thì vào chung một dấu ngoặc:
+
+$$\|\mathbf u-\mathbf v\|^2=\|\mathbf u\|^2+\|\mathbf v\|^2-2\,(u_1v_1+u_2v_2)$$
+
+![Hình 2. Cùng một phép tính cho hai cặp mũi tên. Cạnh thứ ba chỉ theo đúng định lý Pythagoras khi tổng các tích bằng 0.](figs/02-vi.svg)
+
+Với cặp thứ nhất, cạnh thứ ba là $(2;-1)$, và $5=10+5-2\cdot5$. Với cặp thứ hai, cạnh ấy là $(3;-1)$, và $10=5+5-0$.
+
+Theo định lý Pythagoras thuận và đảo, góc là góc vuông khi và chỉ khi bình phương cạnh thứ ba bằng tổng bình phương hai cạnh kia, tức là khi và chỉ khi dấu ngoặc cuối cùng bằng $0$. Dấu ngoặc dương thì cạnh thứ ba ngắn hơn so với khi góc vuông, hai mũi tên ngả về phía nhau. Dấu ngoặc âm thì chúng ngả ra xa nhau. Muốn biết góc bao nhiêu độ, ta chia tổng cho hai độ dài, như ở chương 1. Kết quả là **côsin** của góc, bấm máy tính là đổi lại được ra độ: $1$ ứng với $0°$, $0$ ứng với $90°$, còn $-1$ ứng với $180°$. Cặp thứ nhất cho $5/(\sqrt{10}\cdot\sqrt5)\approx0{,}707$, đúng là côsin của $45°$.
+
+Quy tắc này không cần mắt, cũng không cần thấy góc. Chỉ cần hai bộ có số lượng số bằng nhau, còn mỗi bộ có bao nhiêu số thì tùy.
+
+## Tám lần ghi của hai chiếc âm thoa
+
+Cô Eleanor có hai chiếc âm thoa, một chiếc kêu trầm, một chiếc kêu bổng. Gõ vào âm thoa thì hai nhánh rung qua rung lại, đẩy không khí, và không khí đẩy vào tai ta. Trong lúc chiếc trầm rung trọn một vòng thì chiếc bổng rung được hai vòng. Alice chọn tám thời điểm cách đều nhau, mỗi thời điểm ghi lại nhánh âm thoa đang lệch khỏi chỗ đứng yên bao nhiêu, và coi chỗ lệch xa nhất là $1$. Một nhánh rung như thế vẽ nên một đường lượn sóng đều đặn, chính là đường hình sin trong lượng giác. Ta chỉ cần độ cao của đường ấy: khi đi được nửa thời gian từ lúc đứng yên đến lúc lệch xa nhất, độ cao là $\sqrt{1/2}$, khoảng $0{,}71$.
+
+| Thời điểm | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Tổng |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Âm trầm | 0 | 0,71 | 1 | 0,71 | 0 | −0,71 | −1 | −0,71 | |
+| Âm bổng | 0 | 1 | 0 | −1 | 0 | 1 | 0 | −1 | |
+| Tích | 0 | 0,71 | 0 | −0,71 | 0 | −0,71 | 0 | 0,71 | **0** |
+
+![Hình 3. Một vòng rung của âm trầm và hai vòng rung của âm bổng, cùng tám lần ghi của mỗi âm.](figs/03-vi.svg)
+
+Một bộ tám số là một mũi tên trong không gian tám chiều. Không ai vẽ được không gian ấy, nhưng phép tính với cạnh thứ ba thì vẫn làm được, chỉ dài hơn: trong ngoặc có tám tích thay vì hai. Dấu ngoặc bằng $0$, vậy hai âm vuông góc với nhau. Khi chẳng có góc nào để nhìn mà tổng ấy vẫn bằng $0$, người ta hay dùng chữ **trực giao**. Trực giao và vuông góc là một.
+
+Nhưng giữa hai lần ghi, âm thoa đâu có dừng. Alice ghi mười sáu lần, rồi nghĩ tới một nghìn lần. Nếu nhân mỗi tích với quãng thời gian ngắn từ lần ghi này đến lần ghi sau, tổng sẽ tiến dần đến một diện tích, là phần nằm giữa đường cong của các tích và đường kẻ giữa. Phần nằm dưới đường kẻ tính là âm. Tổng lấy trên mọi thời điểm như thế là một **tích phân**:
+
+$$\langle f,g\rangle=\int_0^{2\pi}f(t)\,g(t)\,dt$$
+
+Đọc là: tích phân từ $0$ đến $2\pi$ của $f$ nhân $g$. Ở đây $f(t)$ và $g(t)$ là độ lệch của hai âm tại thời điểm $t$, còn $dt$ là quãng thời gian ngắn đi kèm mỗi tích. Đơn vị thời gian thì ta được tự chọn. Ta chọn sao cho âm trầm rung hết một vòng trong thời gian $2\pi$, bằng quãng đường đi hết một vòng tròn bán kính $1$. Khi ấy độ lệch của âm trầm là sin của $t$, của âm bổng là sin của $2t$.
+
+![Hình 4. Tích của hai âm tại mọi thời điểm. Hai phần diện tích phía trên bằng hai phần phía dưới.](figs/04-vi.svg)
+
+Các diện tích bù hết cho nhau là có lý do. Ở phần tư thứ hai của vòng rung, âm trầm lùi lại qua đúng những vị trí vừa đi, còn âm bổng thì lệch về phía ngược lại, cứ xem thời điểm 2 và 4 trong bảng thì thấy. Vậy mỗi tích của phần tư thứ nhất đều quay lại với dấu trừ. Sang nửa vòng sau thì đổi vai: âm trầm làm ngược lại, ở phía bên kia chỗ đứng yên, còn âm bổng làm lại từ đầu. Thế là mọi dấu của nửa đầu đều đảo, và bốn phần diện tích lần lượt là dương, âm, âm, dương.
+
+## Ban nhạc không có thật
+
+Oliver thích lắm. Đã có quy tắc biến hai bản nhạc thành một con số thì cậu cũng nghĩ ra được một quy tắc nhanh hơn. Quy tắc của cậu là nhân hai số ghi đầu tiên với nhau, bỏ hết phần còn lại, rồi đi uống trà.
+
+Thật không may cho quy tắc ấy, đúng lúc đó ban kèn đồng của làng rẽ vào quảng trường. Bản hành khúc của họ mở đầu bằng một nhịp nghỉ, số ghi được là $0;5;5;5$. Oliver nhân ban kèn với chính ban kèn, được $0\cdot0=0$. Độ dài là căn bậc hai của tích ấy, vậy ban kèn có độ dài $0$, và theo quy tắc của cậu thì ngoài quảng trường chẳng có ai. Cái "chẳng có ai" ấy đi qua dưới cửa sổ mất mấy phút liền.
+
+![Hình 5. Quy tắc của Oliver chỉ nghe nhịp đầu. Cả một ban kèn đồng có độ dài bằng 0.](figs/05-vi.svg)
+
+::: {.verse}
+**Ban nhạc không có thật**
+
+| Ban kèn đi qua phố,
+| Trống giục, kèn vang trời.
+| Cậu làm xong phép tính:
+| "Ngoài đường không một người!"
+|
+| Nhịp đầu là nhịp nghỉ,
+| 0 nhân 0 là 0.
+| Số 0 ấy nện trống,
+| Vang từ tây sang đông.
+|
+| Muốn biết ai có mặt,
+| Phải nghe hết cả bài.
+| Chỉ được ghi số 0
+| Khi phố chẳng còn ai.
 :::
 
-::: sofar
-**Chuyện đã qua.** Người đàn ông có đồng xu tên là Arthur, ngày trước ông lật trang nhạc cho cô Eleanor, hồi cô còn biểu diễn. Hôm thứ bảy, người đưa thư mang đến cho ông một gói đồ. Trong gói là mấy tờ nhạc của đêm diễn cuối cùng. Cô Eleanor nhìn chúng rất lâu. Rồi cô hỏi ai giữ chìa khóa nhà hát.
+Quy tắc nào muốn cho ta độ dài và góc thì phải giữ ba lời hứa. Quy tắc giữ đủ ba lời hứa gọi là **tích trong**. Giá trị của tích trong với $\mathbf u$ và $\mathbf v$ viết là $\langle\mathbf u,\mathbf v\rangle$, như ta vừa viết cho hai âm thoa. Nhiều giáo trình gọi luôn tích trong là "tích vô hướng". Trong truyện này, tích vô hướng là tên của một tích trong cụ thể: nhân từng vị trí rồi cộng.
+
+| Lời hứa | Nói bằng lời | Vì sao cần |
+|---|---|---|
+| Đối xứng | Đổi chỗ hai vật, con số vẫn thế | Bắt đầu đo góc từ vật nào cũng được |
+| Tuyến tính | Âm mạnh gấp đôi thì số gấp đôi, hai âm cộng lại thì hai số cộng lại | Có thể hỏi một hợp âm từng phần một |
+| Xác định dương | Một vật với chính nó luôn cho số lớn hơn 0, trừ khi vật ấy bằng 0 ở mọi vị trí | Căn bậc hai của số ấy là độ dài |
+
+Có tích trong rồi thì độ dài là $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$, khoảng cách là độ dài của $\mathbf u-\mathbf v$, còn côsin của góc là $\langle\mathbf u,\mathbf v\rangle$ chia cho hai độ dài.
+
+Vẫn còn một chỗ đáng lo. Côsin không bao giờ lớn hơn $1$ hay nhỏ hơn $-1$. Nếu phép chia cho ra $1{,}3$ thì chẳng có góc nào cả. Alice vẽ cái bóng của $\mathbf v$ trên đường thẳng của $\mathbf u$. Cái bóng là một bội số $c\,\mathbf u$, còn phần còn lại $\mathbf v-c\,\mathbf u$ thì vuông góc với $\mathbf u$. Vậy theo Pythagoras, bình phương cái bóng cộng bình phương phần còn lại bằng $\|\mathbf v\|^2$. Bình phương thì không âm, nên cái bóng không bao giờ dài hơn $\mathbf v$.
+
+Cái bóng dài bao nhiêu? Phần còn lại vuông góc với $\mathbf u$ nghĩa là $\langle\mathbf u,\mathbf v\rangle-c\,\langle\mathbf u,\mathbf u\rangle=0$. Vậy $c$ bằng $\langle\mathbf u,\mathbf v\rangle/\|\mathbf u\|^2$, và $c\,\mathbf u$ dài $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. Số này không vượt quá $\|\mathbf v\|$. Nhân cả hai vế với $\|\mathbf u\|$:
+
+$$|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$$
+
+![Hình 6. Bóng của mũi tên có dài lắm cũng chỉ bằng chính mũi tên. Bất đẳng thức chỉ nói có thế.](figs/06-vi.svg)
+
+Với cặp mũi tên đầu tiên của Alice, điều này nói rằng $5$ không vượt quá $7{,}07$. Đó là **bất đẳng thức Cauchy-Schwarz**, sách phổ thông ở ta quen gọi là bất đẳng thức Bunyakovsky. Lý lẽ trên chỉ dùng ba lời hứa, nên với tích trong nào cũng vậy, hai vật khác $0$ luôn có một góc.
+
+## Vuông góc theo ai?
+
+Quy tắc tốt không chỉ có một. Giả sử trong hai số ghi được, số thứ nhất ứng với $2$ giây, số thứ hai ứng với $3$ giây. Vậy thì tích thứ nhất nên được tính hai lần, tích thứ hai nên được tính ba lần. Hai số $2$ và $3$ ấy gọi là **trọng số**. Lấy $(1;1)$ và $(3;-2)$. Tính đều nhau thì tổng là $3-2=1$. Tính theo trọng số $2$ và $3$ thì tổng là $6-6=0$. Vẫn hai bộ số ấy, theo quy tắc này thì trực giao, theo quy tắc kia thì không. Cho nên nói "vuông góc" thì cũng nên nói rõ theo quy tắc nào. Chỉ có điều trọng số phải dương. Nếu có một nhịp mang trọng số $0$ thì tiếng trống chỉ gõ đúng vào nhịp ấy sẽ có độ dài $0$, và biến mất như ban kèn dưới quy tắc của Oliver.
+
+Lấy tích phân làm quy tắc, Alice đo được cái mà thước của Oliver không đo được. Cô coi âm trầm là cạnh thứ nhất của góc, rồi đem các âm khác ra so.
+
+Trước hết cô cần tích trong của âm trầm với chính nó. Lấy một lần ghi và lần ghi sau đó một phần tư vòng rung, bình phương cả hai: $0^2+1^2=1$, còn $0{,}71^2+0{,}71^2$ cũng là $1$, chỉ lệch chút ít do làm tròn. Ở thời điểm nào cũng vậy. Hai bình phương gộp lại được $1$, nên trung bình mỗi bình phương là $\tfrac12$, nhân với thời gian $2\pi$ thì được $\pi$. Âm bổng nhân với chính âm bổng cũng cho $\pi$.
+
+Giờ cho cả hai âm thoa cùng kêu. Tích trong của âm trầm với âm chung ấy là $\pi+0$, còn âm chung với chính âm chung cho $\pi+0+0+\pi=2\pi$. Vậy côsin là $\pi/(\sqrt\pi\cdot\sqrt{2\pi})=1/\sqrt2\approx0{,}707$. Lại là $45°$, như ở cặp mũi tên đầu tiên.
+
+![Hình 7. Góc giữa các âm, tính từ âm trầm. Hai âm thoa cùng kêu thì nằm đúng ở giữa, tại 45 độ.](figs/07-vi.svg)
+
+## Hỏi hợp âm một câu
+
+Cô Eleanor bảo Oliver nhắm mắt lại. Cô tạo ra một âm thanh gồm $3$ phần âm trầm và $5$ phần âm bổng, còn Alice ghi lại thành bộ số $s$. Trong tay chỉ có bộ số của cả hai âm trộn lẫn, làm sao tìm lại được số $3$? Alice hỏi $s$ một câu thôi: lấy tích trong của $s$ với âm trầm. Nhờ tính tuyến tính, câu trả lời có hai phần,
+
+$$\langle s,\text{trầm}\rangle=3\,\langle\text{trầm},\text{trầm}\rangle+5\,\langle\text{bổng},\text{trầm}\rangle$$
+
+và phần sau bằng $0$ vì hai âm trực giao. Âm bổng có to đến đâu cũng không chen vào được tiếng nào. Câu trả lời là $3\pi$. Chia cho $\langle\text{trầm},\text{trầm}\rangle=\pi$ thì được $3$. Đem câu ấy hỏi với âm bổng, cũng chia cho $\pi$, thì được $5$.
+
+![Hình 8. Phía trên, hai âm trực giao nên hỏi âm nào chỉ âm ấy trả lời. Phía dưới, âm thứ hai ngả về âm thứ nhất nên câu trả lời sai.](figs/08-vi.svg)
+
+Khi các phần không trực giao, cách này hỏng. Trộn $1$ phần âm trầm với $1$ phần "cả hai cùng kêu", tức là âm nằm ở $45°$. Hỏi âm trầm thì lần này được $2$ chứ không phải $1$, vì âm nằm nghiêng kia cũng trả lời theo.
+
+## Con đường đã đi
+
+![Hình 9. Từ hai bộ số đến một góc, rồi từ góc vuông đến từng phần của hợp âm.](figs/09-vi.svg)
+
+Cô Eleanor lấy bộ số của hai bản nhạc, nhân từng cặp, cộng hết lại, và được $0$. Vậy cái góc mà Oliver trèo lên ghế để tìm là $90°$. Hai bản hát chung có hay không thì góc không nói được. Góc chỉ cho biết không bản nào có phần đi theo hướng của bản kia, nên từ tiếng hát chung vẫn tìm lại được trọn vẹn từng bản. Cô chỉ cần biết có thế, và cô ghi cả hai vào chương trình.
+
+::: {.verse}
+**Hỏi trầm, hỏi bổng**
+
+| Hai âm vuông góc với nhau,
+| Hỏi trầm, bổng có nói đâu nửa lời.
+| Ngả vào nhau một chút thôi,
+| Hỏi ai cũng thấy cả đôi ùa vào.
 :::
 
-Chẳng ai giữ chìa khóa cả, vì có ai khóa đâu. Nhà hát bên Quảng trường Đồng Hồ để ngỏ đã bao nhiêu năm, và không một ai bước vào.
-
-Hôm ấy là chủ nhật. Nắng lọt qua ô cửa sổ đầy bụi, rọi xuống chín trăm chiếc ghế trống, xuống cái sân khấu hơi dốc, và xuống một vật đen ở trong góc, dài như chiếc thuyền.
-
-"Hôm hội cũng có đàn mà," Oliver nói. "Cô chơi cây đó còn gì."
-
-"Cây ấy nhỏ, với lại hôm đó ai cũng mải nhìn đèn," cô Eleanor nói. "Còn cây này thì nó nghe."
-
-Cô nói như người ta nói về một con chó hay cắn.
-
-Dưới gầm đàn đã có người. Thoạt đầu chỉ thấy hai chiếc ủng, rồi theo sau hai chiếc ủng là một người mặc áo len kẻ xanh chui ra, cổ đeo cái khóa lên dây buộc vào sợi chỉ. Đó là cô Verity. Cô lên dây đàn từ sáu giờ sáng.
-
-"Hai trăm ba mươi dây, dây nào cũng đúng," cô nói. "Tôi nghe riêng từng dây một rồi."
-
-"Thế cả đám cùng kêu thì sao?" cô Eleanor hỏi.
-
-"Cả đám thì tôi chịu. Tai tôi mỗi lần chỉ nghe được một dây, ngoài ra không nghe thấy gì. Tiện lắm."
-
-Cô Eleanor thì nghe thấy tất cả cùng một lúc, và chưa bao giờ thấy thế là tiện. Cô ngồi xuống, đánh bốn phách bằng cả hai tay, rồi rụt tay lại như chạm phải bếp nóng.
-
-"Đấy," cô nói. "Vẫn còn đấy. Có cái gì đó nó nghiêng."
-
-Ông Arthur đặt cái va li nâu xuống, nhẹ hết sức. Alice nhìn cây đàn. Đàn nghiêng thật, nhưng trên sân khấu này cái gì chẳng nghiêng. Cô đoán cô Eleanor không định nói chuyện ấy.
-
-## Con mèo nói gì
-
-Euclid đã đi dọc chân tường, trèo lên nắp đàn rồi chui vào trong, vì cả tòa nhà chỉ còn chỗ đó là không có bụi. Bây giờ nó đang đứng trên dây đàn.
-
-"Đạp đi," cô Verity nói.
-
-Cô Eleanor đạp bàn đạp. Trong lòng đàn, hai trăm ba mươi miếng nỉ nhỏ nhấc khỏi dây, thế là dây nào cũng được tự do mà rung. Euclid thấy sàn dưới chân mình bỗng mềm oặt. Nó nghĩ sao nói vậy.
-
-*Meo.*
-
-Nó im. Nhưng cây đàn thì không. Từ đám dây, khe khẽ và chậm mất một nhịp, vọng lên đúng cái tiếng ấy: *meo*.
-
-Euclid phóng một phát ra khỏi đàn, và suốt ngày hôm đó nó ngồi ở hàng ghế cuối cùng.
-
-"Cây đàn *trả lời* nó kìa," Alice nói.
-
-"Dây nào nhặt phần của dây ấy trong tiếng meo," cô Verity nói, "còn lại thì để cho dây khác. Rồi tất cả cùng trả phần của mình ra. Dây đàn chỉ biết làm có thế thôi."
-
-![Hình 1. Mỗi dây chỉ rung theo phần của mình trong tiếng kêu. Gộp mọi phần lại thì lại thành tiếng meo.](figs/1-hall.svg)
-
-"Nhưng làm sao dây nó biết phần nào là của nó?" Oliver hỏi. "Nó phải nghe nguyên cả con mèo cơ mà."
-
-Giáo sư đang tìm một chiếc ghế không có bụi. Ông thôi không tìm nữa.
-
-"Câu đó," ông nói, "đáng bỏ ra một tuần."
-
-## Bốn con số bút chì
-
-Ông Arthur đã mở tờ cuối cùng của đêm diễn cuối cùng. Bên dưới dòng nhạc có bốn con số nhỏ viết bằng bút chì.
-
-"Ông phải biết cô ấy đang chơi đến đâu," ông nói. "Nên ông ghi lại từng phách to nhỏ thế nào. Không là như thường. Cộng là to hơn, trừ là nhỏ hơn. Đây là dòng cuối cùng cô ấy chơi."
-
-$$(10,\ -6,\ -4,\ 0)$$
-
-"Thế cô đã chơi gì?" giáo sư hỏi.
-
-"Hai điệu," cô Eleanor nói. "Tôi có hai tay mà. Tay trái đánh điệu Sóng: to, to, nhỏ, nhỏ. Tay phải đánh Hành Khúc: to, nhỏ, to, nhỏ." Cô viết ra giấy, to thì ghi $1$, nhỏ thì ghi $-1$.
-
-$$\text{Sóng}=(1,1,-1,-1)\qquad \text{Hành Khúc}=(1,-1,1,-1)$$
-
-"Vậy bốn con số kia là một ít Sóng với một ít Hành Khúc chồng lên nhau," Oliver nói. "Mỗi thứ bao nhiêu nhỉ?"
-
-"Cô cũng muốn biết lắm," cô Eleanor nói. "Đó là những nốt cuối cùng cô chơi trên sân khấu này. Đêm ấy cô nghe thấy có gì sai, mà đến giờ vẫn không biết là sai cái gì."
-
-Oliver nhìn số $10$. Ở phách đầu cả hai điệu đều to, nên trong đó có cả hai thứ. Cứ như ai đã rót hai loại sữa vào chung một cốc.
-
-"Phải có một sợi dây chỉ nhặt Sóng mà không đụng đến Hành Khúc," Alice nói.
-
-"Hay. Vậy trả lời ông câu này trước đã," giáo sư nói. "Điệu nào *khác* điệu Sóng nhất?"
-
-Bạn nghĩ thử đi rồi hãy đọc tiếp. Điệu nào có bốn phách cũng được.
-
-"Điệu ngược lại ạ," Oliver nói ngay. "Nhỏ, nhỏ, to, to. Phách nào cũng trái."
-
-Ai cũng cho là phải, trừ ông Arthur. Ông đã lật trang nhạc mười một năm.
-
-"Nếu cô ấy chơi điệu ngược lại," ông nói, "thì lúc nào ông cũng biết cô ấy đang ở đâu. Nghe nhỏ thì biết Sóng đang to. Nó kể cho ông *hết sạch* về điệu Sóng."
-
-"Vậy điệu ngược lại vẫn là điệu ấy, nhìn từ sau lưng," Alice nói chậm rãi. "Thế thì điệu khác nhất phải là điệu chẳng kể gì cho mình cả."
-
-Cô đặt Sóng và Hành Khúc lên nắp đàn, điệu này dưới điệu kia. Chỗ nào Sóng to thì Hành Khúc một lần to, một lần nhỏ. Chỗ nào Sóng nhỏ thì cũng lại một lần to, một lần nhỏ. Có nghe Hành Khúc suốt đêm thì đến sáng vẫn phải đoán mò về Sóng.
-
-"Giống nhau thì cho một điểm, khác nhau thì trừ một điểm," cô nói. "Phép nhân làm đúng việc đó. Rồi cộng lại."
-
-| Phách | 1 | 2 | 3 | 4 | Tổng |
-|---|---|---|---|---|---|
-| Sóng | 1 | 1 | −1 | −1 | |
-| Hành Khúc | 1 | −1 | 1 | −1 | |
-| Nhân lại | 1 | −1 | −1 | 1 | **0** |
-
-"Bằng không," Oliver nói. "Giống cái ông kéo xe sang ngang mà chẳng được tích sự gì. Nhưng ông ấy kéo *vuông góc* cơ mà." Cậu nhìn hai điệu nhạc, rồi nhìn hai bàn tay mình. "Ở đây thì góc nằm đâu?"
-
-"Vẫn nằm đúng chỗ ấy," giáo sư nói. "Cháu chưa bao giờ nhìn thấy góc giữa hai dãy số. Nhưng cháu có cách nhân chúng với nhau. Nhân ra không, thì góc là góc vuông."
-
-![Hình 2. Hai điệu nhạc, từng phách một: W là Sóng, M là Hành Khúc. Hai tích bằng cộng một, hai tích bằng trừ một, và tổng bằng không.](figs/2-beats.svg)
-
-## Sợi dây của Sóng
-
-Thế là Alice đã có sợi dây của mình. Cô lấy dãy số của ông Arthur nhân với Sóng, từng phách một, rồi cộng.
-
-$$10\cdot1+(-6)\cdot1+(-4)\cdot(-1)+0\cdot(-1)=8$$
-
-"Sóng nhân với chính nó được $4$," cô nói. "Vậy trong này có *hai* phần Sóng."
-
-"Thế còn Hành Khúc?" Oliver hỏi. "Trong đó cũng có Hành Khúc mà. Kiểu gì nó chẳng làm hỏng phép tính của em."
-
-"Không hỏng được. Phần của nó trong tổng bằng không, có to đến mấy cũng vậy. Góc vuông được việc là ở chỗ *đó*."
-
-Oliver tự tính với Hành Khúc xem có thật không: $10+6-4-0=12$, tức là ba lần $4$. Hai phần Sóng, ba phần Hành Khúc. Mất đúng một phút, mà cậu chẳng phải giải phương trình nào. Cậu viết lại cả phép tính, cốt để sướng mắt nhìn nó ra đúng.
-
-$$2\cdot(1,1,-1,-1)+3\cdot(1,-1,1,-1)=(5,\ -1,\ 1,\ -5)$$
-
-Nó không ra đúng. Dãy số của ông Arthur là $(10,-6,-4,0)$.
-
-"Ông ghi nhầm rồi ạ," Oliver nói với ông Arthur, cố cho thật lễ phép.
-
-"Ông không nhầm," ông Arthur nói.
-
-Alice lấy dãy này trừ dãy kia. Còn lại $(5,-5,-5,5)$, và đó không phải là lỗi của bút chì. Nó ngăn nắp quá. To, nhỏ, nhỏ, to, và gấp năm lần. Cô nhân nó với Sóng, được không. Cô nhân nó với Hành Khúc, lại được không.
-
-"Có một điệu thứ ba," cô nói. "Không có trong tờ nhạc nào. Nó vuông góc với cả hai điệu kia, và nó to nhất trong ba điệu."
-
-Không ai nói gì. Cô Eleanor rút hai cây bút chì đỏ ở sau tai ra, một cây, rồi cây nữa.
-
-"Vậy là *có* thật," cô nói. "Mỗi đêm nó một to hơn. Cô tưởng mình hóa điên, nên cô nghỉ."
-
-Họ gọi nó là Người Lạ, vì phải có cái tên mà gọi. Ông Arthur mở miệng định nói gì đó. Đúng lúc ấy đồng hồ ngoài quảng trường đánh mười một giờ, đánh thong thả lắm, và khi nó đánh xong thì ông đã ngậm miệng lại rồi.
-
-![Hình 3. Dãy số của ông Arthur là hai phần Sóng, ba phần Hành Khúc và năm phần Người Lạ. Phách nào cũng bằng tổng của ba cột bên dưới.](figs/3-shares.svg)
-
-## Cái góc nhà
-
-"Nhưng đó là chuyện bao nhiêu năm trước," Oliver nói. "Hôm nay cô mới chơi có bốn phách mà đã bảo có gì nghiêng. Cũng là Người Lạ ạ?"
-
-Cô Eleanor đánh lại bốn phách ấy, nghiêng đầu mà nghe. "Không. Đây là chuyện khác. Đây là chính hai điệu kia."
-
-"Hai điệu kia nghiêng sao được. Bọn cháu vừa tính xong. Bằng không mà."
-
-"Cô nghe thấy gì thì nói vậy thôi."
-
-Cô Verity được gọi vào. Cô xuống hàng ghế cuối, nghe một dây, rồi nghe dây kế tiếp, và một tiếng sau mới quay lại.
-
-"Dây trầm kêu to quá," cô nói. "Không phải tại dây. Tại cái góc nhà. Nốt trầm mà bắt đầu từ góc thì ba phía là tường, bao nhiêu tiếng dồn hết ra đằng trước. Dây trầm chỉ kêu ở phách đầu. Nên ở đây phách đầu phải tính gấp đôi."
-
-"Vậy ở đây," giáo sư nói, "phải nhân như thế."
-
-Oliver lấy một trang giấy sạch. Phách đầu gấp đôi, các phách khác như cũ:
-
-$$2\cdot1\cdot1+1\cdot(-1)+(-1)\cdot1+(-1)\cdot(-1)=1$$
-
-Ra một, chứ không ra không. Hai điệu nhạc trên giấy thì vuông góc, vào góc nhà lại không vuông góc nữa. Giáo sư tính ra góc. Được 78,5 độ.
-
-![Hình 4. Sóng và Hành Khúc trên giấy, rồi cũng hai điệu ấy trong góc nhà hát.](figs/4-angles.svg)
-
-"Bao nhiêu năm tôi cứ bảo người ta là có gì nghiêng," cô Eleanor nói. "Người ta đi ngắm lại mấy khung tranh."
-
-"Vậy là dây của Sóng nghe lẫn một ít Hành Khúc," Alice nói. "Dây của Hành Khúc thì nghe lẫn một ít Sóng. Phần nào tính ra cũng sai."
-
-"Thế thì phải đưa đàn ra khỏi góc," Oliver nói, và cậu cúi xuống tìm bánh xe.
-
-Ông Arthur bảo cách nhân ấy có một bài vè dễ nhớ. Ngày xưa đứng chờ lật trang, ông vẫn nhẩm.
-
-::: verse
-| Phách này nhân với phách này,
-| Cộng dồn cả dãy, xem tay còn gì.
-| Bằng không thì cứ yên đi:
-| Hai bên vuông góc, chẳng chi dính vào.
-:::
-
-Bây giờ cây đàn là của bạn. Bạn có thể tự viết một điệu nhạc, và có thể đẩy đàn vào góc rồi lại kéo ra.
-
-::: {.play #third-tune}
-![](figs/play-still.svg)
-
-**Điệu thứ ba.** Hãy tìm một điệu vuông góc với cả Sóng lẫn Hành Khúc mà không phải là im lặng. Rồi đẩy đàn vào góc và nhìn lại. Trên giấy: viết bốn con số dưới dãy của Sóng, nhân từng phách, rồi cộng. Ở trong góc thì phách đầu tính hai lần.
-:::
+Trên đường về, hai bạn nghe tiếng nước bắn tung trong sân nhà bác thợ xây William. Một tấm ván dài năm mét vừa rơi xuống ao vịt. Chỗ bắc ván bác đã đo bằng hai chiếc thước mới, chiếc nào cũng có giấy chứng nhận dài đúng một mét. Thế thì vì sao tấm ván lại hụt?
 
 ## Bí mật toán học
 
-Thứ Alice vừa làm ra gọi là **tích trong**. Đó là một quy tắc nhận vào hai thứ và trả ra một con số, viết là $\langle u,v\rangle$. Ở chỗ thoáng, quy tắc là
+> Một **tích trong** cho mỗi cặp vector của một không gian một số thực $\langle\mathbf u,\mathbf v\rangle$, theo ba quy tắc sau với mọi $\mathbf u,\mathbf v,\mathbf w$ và mọi số $a,b$:
+>
+> **Đối xứng:** $\langle\mathbf u,\mathbf v\rangle=\langle\mathbf v,\mathbf u\rangle$.
+>
+> **Tuyến tính:** $\langle a\mathbf u+b\mathbf v,\mathbf w\rangle=a\langle\mathbf u,\mathbf w\rangle+b\langle\mathbf v,\mathbf w\rangle$.
+>
+> **Xác định dương:** $\langle\mathbf v,\mathbf v\rangle>0$ khi $\mathbf v\ne\mathbf 0$.
+>
+> **Độ dài và góc:** $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$ và $\cos\theta=\dfrac{\langle\mathbf u,\mathbf v\rangle}{\|\mathbf u\|\,\|\mathbf v\|}$ với $\mathbf u,\mathbf v\ne\mathbf 0$.
+>
+> **Trực giao:** $\langle\mathbf u,\mathbf v\rangle=0$. Ta viết $\mathbf u\perp\mathbf v$.
+>
+> **Cauchy-Schwarz:** $|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$.
 
-$$\langle u,v\rangle=u_1v_1+u_2v_2+u_3v_3+u_4v_4$$
+Trong hai dấu ngoặc nhọn là hai vật được đem ra so, kết quả là một con số. Hai vạch đứng đôi chỉ độ dài, chữ $\theta$ (đọc là tê-ta) là góc, còn $\mathbf 0$ là vector gồm toàn số $0$. Tích vô hướng và tích phân là hai ví dụ, một bên $\mathbf u,\mathbf v$ là bộ số, một bên $\mathbf u,\mathbf v$ là hàm số.
 
-còn trong góc nhà thì là $2u_1v_1+u_2v_2+u_3v_3+u_4v_4$. Cả hai đều được phép. Quy tắc loại này chỉ cần giữ ba lời hứa.
+## Sổ tay của Alice
 
-| Lời hứa | Trong nhà hát |
-|---|---|
-| $\langle u,v\rangle=\langle v,u\rangle$ | Đặt điệu nào lên trên cũng thế |
-| $\langle u,\,v+cw\rangle=\langle u,v\rangle+c\,\langle u,w\rangle$ | Có thể tách một món trộn ra rồi hỏi riêng từng phần |
-| $\langle v,v\rangle>0$ nếu $v$ khác không | Điệu nào không im lặng thì có độ dài |
+| Ý chính | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổng các tích | Cạnh thứ ba của tam giác | Tìm góc từ hai bộ số |
+| Âm thanh là vector | Tám lần ghi của một âm thoa | Dùng độ dài và góc cho âm thanh |
+| Tích phân | Phần trên và phần dưới đường kẻ bằng nhau | Dùng mọi thời điểm của âm |
+| Ba lời hứa | Quy tắc chịu nghe ban kèn đến hết bài | Biết quy tắc nào cho độ dài và góc |
+| Cauchy-Schwarz | Cái bóng không dài hơn mũi tên | Chắc chắn rằng có góc |
+| Các phần trực giao | Hỏi một câu, một người đáp | Tách một hợp âm |
 
-Độ dài là $\lVert v\rVert=\sqrt{\langle v,v\rangle}$. Góc cũng từ quy tắc ấy mà ra:
+## Thử nghĩ xem
 
-$$\cos\theta=\frac{\langle u,v\rangle}{\lVert u\rVert\,\lVert v\rVert}$$
+1. Một âm thoa trầm thứ hai được gõ muộn hơn chiếc thứ nhất một phần tư vòng rung. Tám lần ghi của chiếc này là 1; 0,71; 0; −0,71; −1; −0,71; 0; 0,71. Chiếc này có trực giao với chiếc thứ nhất không? Vậy "trực giao" có phải là "khác cao độ" không?
+2. Oliver đưa ra quy tắc mới: $u_1v_1-u_2v_2$. Quy tắc ấy phạm lời hứa nào? Hãy thử $(1;1)$ với chính nó.
+3. Âm thanh $s$ có $\langle s,\text{trầm}\rangle=4\pi$ và $\langle s,\text{bổng}\rangle=-2\pi$, và chỉ gồm hai âm ấy. Hỏi $s$ là gì?
 
-Trong góc nhà, con số này là $\frac{1}{\sqrt5\cdot\sqrt5}=\frac15$, nên góc là 78,5 độ. Nếu nó bằng không, ta nói $u$ và $v$ **trực giao**, tức là vuông góc. Hai thứ có trực giao hay không, chỉ nhìn hai thứ ấy thì chưa trả lời được. Còn phải hỏi xem đang dùng quy tắc nào.
-
-Cách của Alice chạy được là nhờ lời hứa thứ hai. Nếu dãy số là $a\cdot\text{Sóng}+b\cdot\text{Hành Khúc}$, thì nhân với Sóng được $4a+0\cdot b$. Số $b$ chưa biết đã biến mất trước khi bạn phải đi tìm nó.
-
-Âm thanh trong không khí không phải chỉ có bốn phách. Lúc nào nó cũng có một giá trị, nên tổng biến thành tích phân: $\langle f,g\rangle=\int_0^{2\pi}f(t)\,g(t)\,dt$. Theo quy tắc này, $\sin t$ và $\sin 2t$ trực giao với nhau, và một nốt thuần với nốt cao hơn nó một quãng tám là hai bức tường của cùng một ngôi nhà.
-
-## Thử ở nhà: sợi dây biết trả lời
-
-Bạn cần một cây đàn piano thật. Đạp bàn đạp bên phải và giữ nguyên. Hát một nốt thật to vào phía dây đàn, rồi im. Cây đàn hát tiếp nốt của bạn. Bây giờ cũng nốt ấy, hát một lần bằng tiếng *a*, một lần bằng tiếng *u*. Đàn phân biệt được đấy. Nếu không có piano thì dùng ghi ta: lên hai dây cho cùng một nốt, vắt một mẩu giấy lên dây này rồi gảy dây kia. Mẩu giấy nhảy lên.
-
-## Câu đố
-
-1. Ông Arthur tìm thấy thêm một dãy nữa: $(7,3,-3,-7)$. Trong đó có bao nhiêu Sóng, bao nhiêu Hành Khúc? Có Người Lạ không?
-2. Hãy tìm một điệu không có dấu trừ nào mà vẫn vuông góc với cả Sóng lẫn Hành Khúc.
-3. Ông Edmund bán một cái hộp nghe rẻ tiền, không nghe được phách đầu. Nó dùng quy tắc $u_2v_2+u_3v_3+u_4v_4$. Nó thất hứa lời nào trong ba lời hứa?
-4. Đàn đang ở trong góc. Hãy tìm một điệu trực giao với cả hai điệu kia *ở đó*.
-
-::: answers
-**1.** Nhân với Sóng được $20$, vậy có năm phần Sóng. Nhân với Hành Khúc được $8$, vậy có hai phần Hành Khúc. Năm Sóng cộng hai Hành Khúc là vừa hết dãy, nên không có Người Lạ. **2.** Chẳng hạn $(1,1,1,1)$ hoặc $(3,1,1,3)$: phách đầu phải bằng phách cuối, và hai phách giữa phải bằng nhau. **3.** Lời thứ ba. Điệu $(1,0,0,0)$ không im lặng, thế mà với cái hộp thì độ dài của nó bằng không. **4.** Chẳng hạn $(1,0,0,2)$. Phách đầu tính gấp đôi, nên phách cuối phải to gấp đôi.
+::: {.answers}
+**Lời giải.** 1. Có, tổng các tích bằng $0$. Nhưng hai chiếc âm thoa cùng một cao độ. Vậy "trực giao" không có nghĩa là "khác cao độ", mà chỉ có nghĩa là tổng các tích bằng $0$. 2. Lời hứa xác định dương. Nhân $(1;1)$ với chính $(1;1)$ thì được $1-1=0$, dù mũi tên khác $\mathbf 0$. Với $(0;1)$ còn được $-1$. 3. Chia mỗi câu trả lời cho $\pi$: $s=4\,\text{trầm}-2\,\text{bổng}$. Dấu trừ nghĩa là âm thoa bổng bắt đầu rung về phía ngược lại.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không góc nhà nào làm một phách to lên đúng gấp đôi. Nhưng nốt trầm nghe to hơn khi nguồn tiếng đứng trong góc thì có thật, ai từng kê loa đều biết. Điệu nhạc thật có nhiều hơn bốn phách, và chẳng ai ghi độ to bằng số nguyên. Ngoài ra, mỗi dây đàn thật còn nhặt lẫn một chút những nốt sát bên nó, nên trong đàn thật các phần không tách ra sạch bong như ở đây.
+**Chiếc dương cầm biết nói "a".** Hermann von Helmholtz kể thí nghiệm này trong cuốn sách về cảm giác âm thanh. Nhấc bộ chặn tiếng của dương cầm lên cho mọi dây được rung tự do, rồi hát thật to nguyên âm "a" theo một nốt. Các dây sẽ đáp lại đúng nguyên âm ấy. Mỗi dây chỉ rung theo những phần hợp với mình trong giọng hát, và tất cả góp lại thành chữ "a". Alice hỏi hợp âm bằng một tổng các tích. Dây đàn cũng hỏi một câu như thế, bằng chính sự rung của mình.
 
-## Trên bến tàu
+*Nguồn: H. Helmholtz, "On the Sensations of Tone", bản tiếng Anh của A. J. Ellis.*
 
-Tối hôm ấy, lúc đậy nắp đàn, họ thấy có một tờ giấy dán ở mặt trong. Giấy cũ, mực đã ngả nâu. *Cây đàn này phải đứng thế nào*, tờ giấy viết, bên dưới là sáu dòng.
+**Một chữ của những góc nhìn thấy được.** Trong tiếng Anh, chữ "orthogonal" ban đầu chỉ những góc nhìn thấy được: năm 1571, một cuốn sách của Thomas Digges kể tên ba loại góc là "Orthogonall", "Obtuse" và "Acute", tức là vuông, tù và nhọn. Với hàm số thì chữ ấy trẻ hơn nhiều. Nhà toán học Maxime Bôcher kể rằng Felix Klein là người đầu tiên dùng chữ ấy như vậy, trong các bài giảng ở Göttingen mùa hè năm 1889. Từ năm 1571 đến năm 1889, góc đã biến mất mà chữ "vuông góc" vẫn còn.
 
-"Chữ của bà tôi đấy," bác William thợ xây nói. Người ta gọi bác đến vì mấy cái bánh xe. "Bà xây nhà hát này. Bà cứ bảo rồi chẳng ai thèm đọc đâu."
-
-Dòng đầu ngắn thôi: *Ba theo thanh này, bốn theo thanh kia.*
-
-"Thanh nào mới được?" Oliver hỏi.
-
-Trên bức tường bên ngoài có một tờ áp phích mới, hồ dán còn ướt. Ông Edmund nhanh tay thật, mà cũng thật thà.
-
-> *THỨ BẢY, TÁM GIỜ TỐI. ELEANOR CHƠI ĐÀN. (Nếu đến lúc đó nhà hát đã ngay ngắn.)*
-
-"Ai bảo ông ấy là tôi sẽ chơi?" cô Eleanor nói. Nhưng cô không xé tờ áp phích xuống. Alice lật một góc tấm thảm bụi bặm ở giữa sân khấu. Trên mặt gỗ bên dưới có một cái đinh đồng, và từ cái đinh, hai thanh đồng mảnh chạy hút vào bóng tối.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Một người hát vào đàn piano**
-
-Hermann von Helmholtz vừa là bác sĩ vừa là nhà vật lý, và ông muốn biết một nguyên âm được làm bằng gì. Trong cuốn sách về cảm giác âm thanh, ông bảo người đọc thử thế này: nhấc bộ chặn tiếng của đàn piano lên cho mọi dây được rung tự do, rồi hát thật to nguyên âm *a* ở một nốt nào đó của đàn, hướng giọng vào tấm cộng hưởng. Ông viết rằng dây đàn sẽ vọng lại rõ ràng đúng tiếng *a* ấy. Cây đàn tháo giọng hát ra, và mỗi dây giữ phần của mình.
-
-*Nguồn: H. L. F. Helmholtz, On the Sensations of Tone, bản dịch tiếng Anh của A. J. Ellis, phần nói về cộng hưởng (Internet Archive).*
-:::
-
-::: card
-**Từ này ở đâu ra? · Orthogonal**
-
-Trong tiếng Anh, chữ *orthogonal*, nghĩa là trực giao, đã có từ lâu. Năm 1571, Thomas Digges viết trong cuốn *Pantometria* rằng góc tạo bởi các đường thẳng có ba loại: "the Orthogonall, the Obtuse and the Acute Angle", tức là vuông, tù và nhọn. Hồi đó nó là chữ dành cho góc. Hơn ba trăm năm sau, người ta dùng nó cho cả hàm số. Nhà toán học Maxime Bôcher kể lại ai nói trước tiên: Felix Klein, trong một khóa giảng ở Göttingen mùa hè năm 1889. Từ đó hai đường cong có thể vuông góc với nhau mà chẳng có cái góc nào cả.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ O, MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 10.2, *Những cây thước hoàn hảo*. Hai thanh đồng, năm mét dây điện, và một chỗ đứng nhất định không chịu tới.
-
-**Quay lại:** 1.4, *Người kéo xe vô ích*, nơi tích của hai mũi tên lần đầu bằng không, và 4.2, *Khi một bài hát trở thành vector*.
-
-**Bưu thiếp từ ga N8** (Giải tích Fourier): *"Alice thân mến, ở đây nốt nào cũng có một dây riêng, nên dây nhiều lắm. Dây nào nhặt phần dây ấy, còn lại để nguyên. Mèo cứ việc ghé chơi. Edmund & Sons, chi nhánh Nốt Thuần."*
-
-**Bưu thiếp từ ga S7** (Xưởng gạch lát): *"Oliver thân mến, cháu tìm được một góc vuông trong điệu nhạc. Xưởng tôi có hai trăm cái, màu đỏ và màu xanh, mua cả tá thì rẻ hơn. Edmund & Sons, Gạch Góc."*
-
-**Trong Math3 Handbook:** A1, mục 10.1, định nghĩa `def:inner-product`, mệnh đề `prop:orth-pythagoras`, định lý `thm:orth-cauchy-schwarz` và chỗ dễ sai `pit:orth-depends-on-product`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ cái O, MacTutor, Đại học St Andrews.*

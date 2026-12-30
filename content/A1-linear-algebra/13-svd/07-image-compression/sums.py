@@ -1,121 +1,163 @@
-"""The numbers of A1 13.7: the times of Saturday, the picture of the garden, its heaviest pieces, straight and slanted lines."""
+"""The numbers of A1 13.7: a photograph of the town with 120 rows and 160 columns, its pieces, a page of sand, lines that lie, stand and slant, and the bill."""
+from functools import cache
+from math import sin, sqrt
 from operator import mul
 
-M, N = 120, 160                                           # rows and columns of our picture of the garden
-SQUARE = (24, 60, 92, 128)                                # first and last row, first and last column of the small square
+M, N = 120, 160
+KITE, HAND = (15, 46), (97, 104)                            # row and column of the kite, and of the hand that holds the cord
 
 
 def dice(i, j):
-    h = (i*374761393+j*668265263) & 0xffffffff
-    return ((((h ^ h >> 13)*1274126177) & 0xffffffff) >> 16) % 97
+    """A whole number from 0 to 255 that looks like chance, but is the same on each computer."""
+    h = (i * 374761393 + j * 668265263) & 0xffffffff
+    return ((((h ^ h >> 13) * 1274126177) & 0xffffffff) >> 16) % 256
 
 
-def garden(i, j):
-    """The brightness of row i and column j, from 0 for black to 255 for white. The play has the same rules."""
-    v = 208-i//2                                                                            # sky
-    if any((i-a)**2+(j-b)**2 < r*r for a, b, r in ((20, 24, 17), (22, 50, 12), (21, 142, 18), (23, 118, 9))): v = 66+dice(i, j)*70//96   # trees
-    if i >= 20: v = 118 if i < 22 else 174                                                  # the wall at the back
-    if i >= 46: v = 132 if (i-46)//5 % 2 else 106                                           # the mown lawn
-    if 80 <= i < 90 and 6 <= j < 154: v = 40+dice(i, j)*110//96                              # the long bed
-    if i >= 100: v = 236 if i < 102 else 62 if 75 <= j < 85 else 192                        # the wall at the river and its old gate
-    if i >= 109: v = 98 if i % 4 == 1 else 74                                               # the river
-    x, y = abs(j-118), abs(i-36)
-    if 28 <= i < 46 and x <= 8 and (i >= 36 or x*x+y*y <= 70): v = 118 if x == y else 62    # the arch and its two lines
-    if 56 <= i < 76 and 78 <= j < 82 or i in (54, 55) and 75 <= j < 85 or 57 <= i < 70 and 0 <= j-82-(i-57)//2 < 2: v = 48   # the pump
-    if i == 38 and 98 <= j < 106 or i in (36, 37) and 100 <= j < 104: v = 214               # a hat
-    if 39 <= i < 42 and 100 <= j < 104: v = 196                                             # a face
-    if 42 <= i < 54 and abs(2*j-203) <= 3+(i-42)//2 or i in (44, 45) and 103 <= j < 107: v = 62   # a coat and an arm
-    if 45 <= i < 50 and 106 <= j < 110 or 43 <= i < 48 and j == 157-i: v = 180              # a watering can
-    return v
+def town(i, j):
+    """The colour of the dot in row i and column j: red, green and blue, each from 0 to 255."""
+    c = (214 - i // 2, 226 - i // 3, 240 - i // 5)                                                            # sky
+    if i >= 44:
+        c = (112, 146, 176)                                                                                   # sea
+    if i >= 52:
+        c = (134, 156, 104)                                                                                   # meadow
+    if abs(i - 90 - 3 * sin(j / 22)) < 5:
+        c = (98, 134, 168)                                                                                    # river
+    if i >= 78 and abs(j - 74) < 5 + (i - 78) / 9:
+        c = (178, 170, 156) if (i // 3 + (j + i // 3 * 2) // 4) % 2 else (150, 142, 130)                      # the stone road
+    for left, top, wide, high in ((8, 62, 22, 12), (36, 60, 26, 14), (90, 62, 22, 12), (116, 64, 24, 12), (6, 102, 34, 18), (124, 100, 30, 20)):
+        mid, roof = left + wide / 2, high * .75
+        if top <= i < top + high and left <= j < left + wide:
+            c = (226, 214, 190)
+            if top + 3 <= i < top + 8 and (j - left) % 8 in (3, 4, 5):
+                c = (70, 72, 84)
+        if top - roof <= i < top and abs(j - mid) <= (wide / 2 + 2) * (.35 + .65 * (i - top + roof) / roof):
+            c = (176, 62, 46)
+    if 14 <= i < 62 and abs(j - 146) <= 3 + (i - 14) / 16:
+        c = (250, 248, 244)                                                                                   # the lighthouse
+    if 8 <= i < 14 and abs(j - 146) <= 4 - (14 - i) / 3 or i == 18 and abs(j - 146) <= 5:
+        c = (120, 50, 44)
+    t = (i - KITE[0]) / (HAND[0] - KITE[0])
+    if 0 <= t <= 1 and abs(j - KITE[1] - t * (HAND[1] - KITE[1])) < .9:
+        c = (74, 70, 76)                                                                                      # the cord
+    if abs(i - KITE[0]) / 8 + abs(j - KITE[1]) / 6 <= 1:
+        c = (196, 74, 52) if (i < KITE[0]) == (j < KITE[1]) else (240, 206, 110)
+    if (i - 98) ** 2 + (j - 110) ** 2 <= 6:
+        c = (222, 184, 150)                                                                                   # Oliver, who holds it
+    if 101 <= i < 109 and abs(j - 110) <= 2 or 98 <= i < 103 and 103 <= j < 110 and abs((i - 97) - (j - 104) * .8) <= 1:
+        c = (52, 84, 120)
+    if 109 <= i < 115 and j in (108, 109, 111, 112):
+        c = (60, 60, 70)
+    return tuple(max(0, min(255, v + dice(i, j) // 52 - 2)) for v in c)
+
+
+def grey(c):
+    return round(.3 * c[0] + .59 * c[1] + .11 * c[2])
 
 
 def dot(a, b):
     return sum(map(mul, a, b))
 
 
-def heaviest(a, k, extra=12, rounds=14):
-    """The k heaviest pieces of the table a, by the recipe of the tale: there and back, there and back. A piece is (weight, column, row)."""
-    square = [[dot(r, s) for s in a] for r in a]                                             # there and back in one step
-    b = [[1.0 if i == 0 else dice(i, j)-48.0 for j in range(len(a))] for i in range(k+extra)]
-    for _ in range(rounds):
-        for p in range(len(b)):
-            for q in range(p):
-                d = dot(b[p], b[q]); b[p] = [x-d*y for x, y in zip(b[p], b[q], strict=True)]
-            d = dot(b[p], b[p])**.5; b[p] = [x/d for x in b[p]]
-        last, b = b, [[dot(r, v) for r in square] for v in b]
-    rows, cols = [[dot(c, v) for c in zip(*a, strict=True)] for v in last], last
-    for _ in range(12):                                                                      # turn the rows until they are square to each other
+@cache
+def pieces(table):
+    """All pieces of a table: the weight, the left strip and the upper strip, heaviest first. The rows are turned in pairs until they are at right angles."""
+    rows = [list(map(float, r)) for r in table]
+    left = [[float(i == j) for j in range(len(rows))] for i in range(len(rows))]
+    for _ in range(30):
+        still = True
         for p in range(len(rows)):
-            for q in range(p+1, len(rows)):
+            for q in range(p + 1, len(rows)):
                 g, x, y = dot(rows[p], rows[q]), dot(rows[p], rows[p]), dot(rows[q], rows[q])
-                if g*g <= 1e-20*x*y: continue
-                z = (y-x)/(2*g); t = (1 if z >= 0 else -1)/(abs(z)+(1+z*z)**.5); c = 1/(1+t*t)**.5; s = t*c
-                for w in (rows, cols):
-                    w[p], w[q] = [c*e-s*f for e, f in zip(w[p], w[q], strict=True)], [s*e+c*f for e, f in zip(w[p], w[q], strict=True)]
-    all_ = sorted(((dot(r, r)**.5, c, r) for r, c in zip(rows, cols, strict=True)), key=lambda t: -t[0])
-    return [(w, c, [x/w for x in r]) for w, c, r in all_[:k]]
+                if g * g <= 1e-18 * x * y:
+                    continue
+                still = False
+                z = (y - x) / (2 * g)
+                t = (1 if z >= 0 else -1) / (abs(z) + sqrt(1 + z * z))
+                c = 1 / sqrt(1 + t * t)
+                s = t * c
+                for w in (rows, left):
+                    w[p], w[q] = [c * e - s * f for e, f in zip(w[p], w[q], strict=True)], [s * e + c * f for e, f in zip(w[p], w[q], strict=True)]
+        if still:
+            break
+    out = [(sqrt(dot(r, r)), u, r) for r, u in zip(rows, left, strict=True)]
+    return tuple(sorted(((w, tuple(u), tuple(v / w for v in r) if w > 1e-9 else r) for w, u, r in out), key=lambda p: -p[0]))
 
 
-def built(pieces, k):
-    """The sum of the first k pieces."""
-    return [[sum(w*c[i]*r[j] for w, c, r in pieces[:k]) for j in range(len(pieces[0][2]))] for i in range(len(pieces[0][1]))]
+def built(table, k, start=0):
+    """The sum of the pieces from start to k."""
+    some = pieces(table)[start:k]
+    return [[sum(w * u[i] * v[j] for w, u, v in some) for j in range(len(table[0]))] for i in range(len(table))]
 
 
-PICTURE = [[float(garden(i, j)) for j in range(N)] for i in range(M)]
-PIECES = heaviest(PICTURE, 20)
+def typical(table, k):
+    """The typical miss of a dot after k pieces. It comes from the weights that are left."""
+    return sqrt(sum(w * w for w, _, _ in pieces(table)[k:]) / (len(table) * len(table[0])))
 
 
-def clock(seconds):
-    return seconds//3600, seconds % 3600//60, seconds % 60
+def share(table, k):
+    all_ = [w * w for w, _, _ in pieces(table)]
+    return sum(all_[:k]) / sum(all_)
 
 
-def rank(rows):
-    """The number of pieces that a table of whole numbers needs, without rounding."""
-    from fractions import Fraction
-    rows, r = [[Fraction(x) for x in row] for row in rows], 0
-    for c in range(len(rows[0])):
-        p = next((i for i in range(r, len(rows)) if rows[i][c]), None)
-        if p is None: continue
-        rows[r], rows[p] = rows[p], rows[r]
-        for i in range(r+1, len(rows)):
-            f = rows[i][c]/rows[r][c]
-            if f: rows[i] = [x-f*y for x, y in zip(rows[i], rows[r], strict=True)]
-        r += 1
-    return r
+COLOUR = tuple(tuple(town(i, j) for j in range(N)) for i in range(M))
+PHOTO = tuple(tuple(grey(c) for c in row) for row in COLOUR)
+SANDY = tuple(tuple(dice(i + 500, j + 900) for j in range(N)) for i in range(M))
 
 
 def cost(m, n, k):
-    return k*(m+n+1)
+    return k * (m + n + 1)
 
+
+def clock(numbers):
+    """The time for so many numbers, two in a second, as hours, minutes and seconds."""
+    s = numbers / 2
+    return int(s // 3600), int(s % 3600 // 60), s % 60
+
+
+BILL = {k: (cost(M, N, k), round(100 * cost(M, N, k) / (M * N), 1), clock(cost(M, N, k))) for k in (1, 5, 10, 20)}
+WAVES = ((0, 1), (2, 0), (2, 1), (7, 7))                    # four of the 64 waves of a small square: how often it changes, downwards and to the right
 
 if __name__ == '__main__':
-    # Saturday. The wire carries two numbers in a second, and it starts at eleven.
-    def after(k): return clock(11*3600+int(1000.5*k))
-    assert divmod(cost(1000, 1000, 1)//2, 60) == (16, 40)
-    assert [after(k)[:2] for k in (1, 2, 5, 10, 20)] == [(11, 16), (11, 33), (12, 23), (13, 46), (16, 33)] and after(20) == (16, 33, 30)
-    assert clock(cost(1000, 1000, 10)//2) == (2, 46, 45) and clock(16*3600+33*60+30+cost(1000, 1000, 10)//2) == (19, 20, 15)
-    assert 40*40 == 1600 < cost(1000, 1000, 1) == 2001 and divmod(1600//2, 60) == (13, 20)
-    assert clock(17*3600+31*60+30+800) == (17, 44, 50)                          # the square is complete at a quarter to six, less a few seconds
-    assert 8*8 == 64 < cost(8, 8, 5) == 85                                       # the card of Friday
-    # The table in the secret.
-    assert [cost(1000, 1000, k) for k in (1, 5, 20, 499, 500)] == [2001, 10005, 40020, 998499, 1000500]
-    # Lines that lie, stand and slant, a chessboard and a frame.
-    n = 8
-    lie, stand = [[int(i == 3) for _ in range(n)] for i in range(n)], [[int(j == 3) for j in range(n)] for _ in range(n)]
-    slant = [[int(i == j) for j in range(n)] for i in range(n)]
-    board, frame = [[(i+j) % 2 for j in range(n)] for i in range(n)], [[int(i in (0, n-1) or j in (0, n-1)) for j in range(n)] for i in range(n)]
-    assert [rank(t) for t in (lie, stand, slant, board, frame)] == [1, 1, 8, 2, 2]
-    assert rank([[(i+j) % 2 for j in range(40)] for i in range(40)]) == 2
-    assert cost(300, 400, 1) == 701 and cost(300, 400, 171) == 119871 < 300*400 < cost(300, 400, 172) == 120572
-    # The picture of the garden: the heaviest pieces, what is still missing, and the small square.
-    weights = [w for w, _, _ in PIECES]
-    all_ = sum(x*x for r in PICTURE for x in r)
-    assert all(a > b for a, b in zip(weights, weights[1:], strict=False)) and weights[0]**2 > .96*all_
-    for k in (1, 5, 20):
-        b = built(PIECES, k)
-        missing = sum((x-y)**2 for r, s in zip(PICTURE, b, strict=True) for x, y in zip(r, s, strict=True))
-        assert abs(missing-(all_-sum(w*w for w in weights[:k]))) < 1e-6*all_     # what is missing is the sum of the squares of the wheels left out
-        print(k, 'pieces: a dot is wrong by', round((missing/M/N)**.5, 1), 'in the root of the mean square')
-    r0, r1, c0, c1 = SQUARE
-    assert (r1-r0, c1-c0) == (36, 36)
-    print('all numbers of 13.7 agree')
+    # the photograph as it is
+    dots = [v for r in PHOTO for v in r]
+    assert M * N == len(dots) == 19200 and clock(19200) == (2, 40, 0) and 0 <= min(dots) and max(dots) <= 255
+    # the bill
+    assert BILL == {1: (281, 1.5, (0, 2, 20.5)), 5: (1405, 7.3, (0, 11, 42.5)), 10: (2810, 14.6, (0, 23, 25)), 20: (5620, 29.3, (0, 46, 50))}
+    assert cost(M, N, 68) == 19108 < M * N < cost(M, N, 69)
+    # what is wrong after 1, 5, 10 and 20 pieces, counted dot by dot, and from the weights that are left
+    for k, miss in ((1, 29.4), (5, 17.9), (10, 11.6), (20, 7.8)):
+        b = built(PHOTO, k)
+        d = [x - y for r, s in zip(PHOTO, b, strict=True) for x, y in zip(r, s, strict=True)]
+        assert abs(sqrt(sum(v * v for v in d) / 19200) - typical(PHOTO, k)) < 1e-6
+        assert round(typical(PHOTO, k), 1) == miss
+    high = max((v, i, j) for i, r in enumerate(built(PHOTO, 10)) for j, v in enumerate(r))
+    assert round(high[0]) == 264 and high[1:] == (15, 148) and round(100 * share(PHOTO, 1)) == 97       # this dot is in the lighthouse
+    # the same ten pieces with four decimals in the strips, and the bill in digits
+    some = [(round(w), [round(x, 4) for x in u], [round(x, 4) for x in v]) for w, u, v in pieces(PHOTO)[:10]]
+    d = [PHOTO[i][j] - sum(w * u[i] * v[j] for w, u, v in some) for i in range(M) for j in range(N)]
+    assert round(sqrt(sum(v * v for v in d) / 19200), 1) == 11.6
+    digits = 4 * 10 * (M + N) + sum(len(str(w)) for w, _, _ in some)
+    assert 11200 <= digits < 11250 and 3 * M * N == 57600 and round(57600 / digits) == 5 and round(19200 / 2810) == 7
+    slope = (HAND[1] - KITE[1]) / (HAND[0] - KITE[0])
+    cord = sum(KITE[0] <= i <= HAND[0] and abs(j - KITE[1] - (i - KITE[0]) * slope) < .9 for i in range(M) for j in range(N))
+    assert cord == 147 and 100 * cord < M * N
+    assert [round(p[0]) for p in pieces(PHOTO)[:3]] == [24439, 2076, 1707] and round(pieces(PHOTO)[9][0]) == 605
+    # the message: twenty pieces and four numbers for the cord
+    assert cost(M, N, 20) + 4 == 5624 and cost(M, N, 120) == 33720 and round(100 * 33720 / 19200, 1) == 175.6 and clock(33720) == (4, 41, 0)
+    # sand
+    assert [round(typical(SANDY, k), 1) for k in (1, 10, 20)] == [73.4, 64.8, 56.3]
+    assert [round(p[0]) for p in pieces(SANDY)[:3]] == [17652, 1714, 1666] and round(pieces(SANDY)[9][0]) == 1483
+    # lines in a square of eight times eight dots
+    square = [(i, j) for i in range(8) for j in range(8)]
+    lie, stand, slant = (tuple(tuple(int(dark(i, j)) for _, j in square[8 * i:8 * i + 8]) for i in range(8)) for dark in
+                         (lambda i, j: i == 3, lambda i, j: j == 3, lambda i, j: i == j))
+    assert [sum(w > 1e-9 for w, _, _ in pieces(m)) for m in (lie, stand, slant)] == [1, 1, 8]
+    assert all(abs(w - 1) < 1e-12 for w, _, _ in pieces(slant))
+    white = tuple(tuple(255 - 255 * v for v in r) for r in slant)
+    assert [round(w, 6) for w, _, _ in pieces(white)] == [1785] + [255] * 7
+    # a million
+    assert [cost(1000, 1000, k) for k in (1, 10)] == [2001, 20010]
+    assert divmod(500000, 86400) == (5, 68000)
+    assert 3 * 2810 == 8430 and 3 * 19200 == 57600
+    # think about it
+    assert cost(200, 300, 10) == 5010 and round(100 * 5010 / 60000, 2) == 8.35 and cost(8, 8, 3) == 51 < 64 < cost(8, 8, 4)
