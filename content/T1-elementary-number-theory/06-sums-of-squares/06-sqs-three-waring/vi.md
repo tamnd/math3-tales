@@ -9,7 +9,7 @@ Trên sợi dây thứ tư của bác Rennagrun đang phơi bảy chiếc tất 
 
 Trước khi lát một sàn, bao giờ bác cũng căng một sợi dây quanh chỗ sẽ lát. Suốt ba mươi năm bác chỉ có hai sợi. Từ ngày có cái bánh thì bác có bốn, nhưng sợi thứ tư ít khi dùng đến, nên vợ bác căng nó sau nhà kho để phơi đồ. Hầu như ngày nào cũng tiện. Nhưng thỉnh thoảng lại có một xe gạch nhất định phải có sợi dây ấy, và bác đứng giữa bãi cỏ ôm một đống tất, chẳng biết để vào đâu.
 
-"Tuần trước mười lăm viên: phải cất tất. Thứ hai hai mươi ba viên: phải cất tất," bác nói. "Sáng nay mười bảy viên, bác cất mà hóa ra không cần. Giá có ai bảo cho bác biết *trước*."
+"Tuần trước mười lăm viên: phải cất tất. Hôm thứ hai thì hai mươi ba viên: phải cất tất," bác nói. "Sáng nay mười bảy viên, bác cất mà hóa ra không cần. Giá có ai bảo cho bác biết *trước*."
 
 Oliver đang cầm giúp hai chiếc, liền hỏi mười lăm và hai mươi ba giống nhau ở điểm gì. Câu hỏi ấy hay đấy chứ. Những xe gạch nào không chịu nằm trên ba sàn?
 
@@ -112,7 +112,7 @@ Bác Rennagrun đóng một tấm ván nhỏ lên nhà kho, ngay cạnh sợi d�
 | Ba dây cũng đủ quanh năm,
 | Dây tư phơi tất, gió nằm đong đưa.
 | Gạch đem chia bốn cho vừa,
-| Chia cho đến lúc bốn thừa mới thôi.
+| Chia cho đến lúc còn thừa mới thôi.
 |
 | Đem chia cho tám: ối trời,
 | Dư ra đúng bảy thì mời tất đi.
@@ -167,4 +167,4 @@ Chứng minh về vật cản là một phép xuống thang nhỏ. Nếu $n$ là
 
 **Ba mươi ba.** Nếu cho phép cả lập phương của số âm, ta có thể hỏi những số nào là tổng của ba lập phương. $29=3^3+1^3+1^3$ thì tìm ra ngay, còn $32$ thì không thể, vì chia cho $9$ dư $5$. Số $33$ dư $6$, nên không có gì ngăn cản. Vậy mà suốt 64 năm không ai tìm ra ba lập phương ấy. Năm 2019, Andrew Booker cho một máy tính lớn chạy ba tuần, và kết quả là ba số $8866128975287528$, $-8778405442862239$ và $-2736111468807040$: tổng các lập phương của chúng bằng $33$. Booker nhảy cẫng lên vì vui ngay trong phòng làm việc. Người em họ sau mỏ đá đã xin bản kê số gỗ cần dùng.
 
-*Nguồn: J. Pavlus, "Sum-of-Three-Cubes Problem Solved for 'Stubborn' Number 33", Quanta Magazine, 26 March 2019.*
+*Nguồn: J. Pavlus, "Sum-of-Three-Cubes Problem Solved for 'Stubborn' Number 33", Quanta Magazine, 26 tháng 3 năm 2019.*

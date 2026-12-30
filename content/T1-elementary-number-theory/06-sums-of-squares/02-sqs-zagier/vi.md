@@ -110,7 +110,7 @@ Số $21=3\times7$ không phải số nguyên tố nên có hai hình chữ th�
 
 ## Phải có người dẫn nhảy
 
-Oliver chưa hài lòng. Một chứng minh chỉ nói "có một chiếc" mà không nói chiếc nào thì cậu thấy giống tấm bản đồ kho báu chỉ ghi mỗi chữ *có*. Thứ Bảy này phải lát sàn, cậu cần chính chiếc cối ấy.
+Oliver chưa hài lòng. Một chứng minh chỉ nói "có một chiếc" mà không nói chiếc nào thì cậu thấy giống tấm bản đồ kho báu chỉ ghi mỗi chữ *có*. Thứ bảy này phải lát sàn, cậu cần chính chiếc cối ấy.
 
 Nhưng nhảy thì cậu biết. Cậu bắt đầu từ hình chữ thập, vì đó là chiếc cối ai cũng biết. Cậu nhảy điệu thứ nhất, rồi điệu thứ hai, rồi lại điệu thứ nhất, và ghi lại mình đang ở đâu.
 

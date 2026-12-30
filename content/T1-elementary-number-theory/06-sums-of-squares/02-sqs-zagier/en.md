@@ -116,7 +116,7 @@ But he could dance. He started at the cross, since it is the one mill that every
 
 ![Figure 6. The walk through the mills with 17 tiles. It begins at the cross and ends at the mill with square sails.](figs/06-en.svg)
 
-At each mill there is one partner in the first dance and at most one in the second. So the walk never has a choice, and it can never come back to a mill it has already left, because both doors of that mill have been used. The number of mills is finite, so the walk must stop, at a mill that has no partner. In the second dance the cross is the only mill of this kind. So the walk stops in the first dance, at square sails. For $17$ it stops at $(1,2,2)$, and $17=1^2+4^2$. The proof is a method now, and Rennagrun can use it with a piece of chalk. For large loads it is a slow one: for $1{,}153$ tiles Oliver would have to dance $158$ times.
+At each mill there is at most one partner in the first dance, and at most one in the second. So the walk never has a choice, and it can never come back to a mill it has already left, because both doors of that mill have been used. The number of mills is finite, so the walk must stop, at a mill that has no partner. In the second dance the cross is the only mill of this kind. So the walk stops in the first dance, at square sails. For $17$ it stops at $(1,2,2)$, and $17=1^2+4^2$. The proof is a method now, and Rennagrun can use it with a piece of chalk. For large loads it is a slow one: for $1{,}153$ tiles Oliver would have to dance $158$ times.
 
 And where does the walk go for $21$?
 
