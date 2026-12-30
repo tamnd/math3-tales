@@ -4,25 +4,25 @@ Tales.start('stern-clerk', (box, lang) => {
   const line = (a, b) => el('line', { x1: px(a[0]), y1: py(a[1]), x2: px(b[0]), y2: py(b[1]), stroke: '#4d7c5a', 'stroke-width': 4, opacity: .55 });
   // the same rules are in sums.py
   const list = [
-    { name: vi ? 'Hai con phố' : 'The two streets', rule: vi ? 'x = 0 hoặc y = 0' : 'x = 0 or y = 0', ok: (x, y) => x === 0 || y === 0,
+    { name: vi ? 'Hai con phố' : 'The two streets', rule: vi ? 'x = 0 hoặc y = 0' : 'x = 0 or y = 0', ok: (x, y) => x === 0 || y === 0, first: [[2, 0], [-3, 0]],
       draw: () => [line([-9.5, 0], [9.5, 0]), line([0, -6.8], [0, 6.8])],
       why: vi ? 'Lấy mỗi phố một người thì tổng nằm giữa đồng cỏ.' : 'One member from each street, and the sum lies in the meadow.' },
-    { name: vi ? 'Góc phần tư' : 'The quarter', rule: 'x ≥ 0, y ≥ 0', ok: (x, y) => x >= 0 && y >= 0,
+    { name: vi ? 'Góc phần tư' : 'The quarter', rule: 'x ≥ 0, y ≥ 0', ok: (x, y) => x >= 0 && y >= 0, first: [[2, 1], [1, 2]],
       draw: () => [el('rect', { x: X, y: 0, width: W - X, height: Y, fill: '#4d7c5a', opacity: .22 })],
       why: vi ? 'Mọi tổng đều ở nhà, nhưng −1 lần một thành viên thì rơi ra ngoài.' : 'All sums are at home, but −1 times a member is not.' },
-    { name: vi ? 'Hình tròn' : 'The disc', rule: 'x² + y² ≤ 4', ok: (x, y) => x * x + y * y <= 4,
+    { name: vi ? 'Hình tròn' : 'The disc', rule: 'x² + y² ≤ 4', ok: (x, y) => x * x + y * y <= 4, first: [[1, 0], [0, 1]],
       draw: () => [el('circle', { cx: X, cy: Y, r: 2 * U, fill: '#4d7c5a', opacity: .22 })],
       why: vi ? 'Mũi tên nào khác vector không cũng có một bội dài hơn 2.' : 'Each arrow that is not zero has a multiple longer than 2.' },
-    { name: vi ? 'Đường x + y = 1' : 'The line x + y = 1', rule: 'x + y = 1', ok: (x, y) => x + y === 1,
+    { name: vi ? 'Đường thẳng lệch gốc' : 'The line beside the zero', rule: 'x + y = 1', ok: (x, y) => x + y === 1, first: [[2, -1], [-1, 2]],
       draw: () => [line([-5.8, 6.8], [7.8, -6.8])],
       why: vi ? 'Vector không vắng mặt, và ở mọi tổng thì x + y = 2.' : 'The zero is missing, and each sum has x + y = 2.' },
-    { name: vi ? 'Các điểm nguyên' : 'The whole-number points', rule: vi ? 'x và y là số nguyên' : 'x and y are whole numbers', ok: (x, y) => Number.isInteger(x) && Number.isInteger(y),
+    { name: vi ? 'Các điểm nguyên' : 'The whole-number points', rule: vi ? 'x và y là số nguyên' : 'x and y are whole numbers', ok: (x, y) => Number.isInteger(x) && Number.isInteger(y), first: [[3, 1], [-1, 2]],
       draw: () => [],
       why: vi ? 'Tổng nào cũng tốt, bội nguyên nào cũng tốt. Chỉ một nửa là làm lộ chuyện.' : 'All sums are good, and so is each whole multiple. Only the half gives it away.' },
-    { name: vi ? 'Hai núm buộc nhau' : 'The knobs on a stick', rule: 'x = y', ok: (x, y) => x === y, good: true,
+    { name: vi ? 'Hai núm buộc nhau' : 'The knobs on a stick', rule: 'x = y', ok: (x, y) => x === y, good: true, first: [[2, 2], [-3, -3]],
       draw: () => [line([-6.8, -6.8], [6.8, 6.8])],
       why: vi ? '(r; r) + (s; s) = (r + s; r + s) và a(r; r) = (ar; ar). Lập luận bằng chữ, nên đúng với mọi thành viên.' : '(r, r) + (s, s) = (r + s, r + s) and a(r, r) = (ar, ar). This is an argument with letters, so it holds for all members.' },
-    { name: vi ? 'Ông vua một mình' : 'The king alone', rule: 'x = 0, y = 0', ok: (x, y) => x === 0 && y === 0, good: true,
+    { name: vi ? 'Ông vua một mình' : 'The king alone', rule: 'x = 0, y = 0', ok: (x, y) => x === 0 && y === 0, good: true, first: [[0, 0], [0, 0]],
       draw: () => [],
       why: vi ? '0 + 0 = 0 và a · 0 = 0. Đây là không gian con nhỏ nhất.' : '0 + 0 = 0 and a · 0 = 0. This is the smallest subspace.' }];
   const done = new Set();
@@ -82,8 +82,7 @@ Tales.start('stern-clerk', (box, lang) => {
     }
   }
   function reset() {
-    const m = members();
-    seen = false; out = null; hand = 0; u = m[Math.floor(m.length / 3)]; v = m[0];
+    seen = false; out = null; hand = 0; [u, v] = list[k].first;
     draw(); say.textContent = vi ? 'Chạm vào một điểm xanh để chọn u, rồi v, hoặc dùng các nút.' : 'Tap a green point to choose u, then v, or use the buttons.';
   }
   const times = (c, a) => a.map(x => c * x);
