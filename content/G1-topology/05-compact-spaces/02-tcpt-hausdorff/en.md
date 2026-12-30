@@ -23,21 +23,21 @@ Hardly anybody in Topolia has a ruler. A world there comes with a list of open s
 | Second | nothing, $\{a\}$, $\{a,b\}$ | no: each lamp for $b$ also lights $a$ |
 | Third | nothing, $\{a,b\}$ | no: there is one lamp, and it lights everybody |
 
-The chairs are the same in all three rooms, and in the second and the third there is no peace. The two readers there are different people, but the world has no words, that is, no open sets, in which to say so fairly.
+The chairs are the same in all three rooms, and in the second and the third there is no peace. The two readers there are different people. But the cupboard does not hold enough lamps to give each of them a light that leaves the other in the dark.
 
 ![Figure 2. Three rooms with the same two chairs and different lamps. Only in the first can the readers be kept apart.](figs/02-en.svg)
 
 ## The brothers Nought
 
-One may think that this is a disease of small rooms. But the long bench of the reading room runs through the hall like an endless line, and on it sat the brothers Nought. They were twins. They did not sit side by side. Each of them sat at the place $0$.
+One may think that this is a disease of small rooms. But the long bench of the reading room runs through the hall like an endless line. At the place $0$ it has one single chair, and on this chair sat the brothers Nought. Nought is another word for zero, so the name was their address as well. They were twins. They did not sit side by side. Each of them sat at the place $0$.
 
 You can build this bench yourself. Take a line, lift out the point $0$, and put two points in the empty place, one brother and the other. A lamp for the first brother lights him and a small piece of the bench on both sides of him, but not his twin. A lamp for the second does the same for the second. So each brother has a light of his own in which the other does not sit, and Bernard thought that the matter was settled.
 
-It was not. Give one brother a lamp that reaches $\frac1{10}$ to each side and the other a lamp that reaches $\frac1{100}$. The place $\frac1{200}$ lies in both lights. Take shorter lamps, and a place still nearer lies in both. Whatever two lamps you choose, the lights meet on the bench beside the brothers. The brothers found this rather cosy.
+It was not. Give one brother a lamp that reaches $\frac1{10}$ to each side and the other a lamp that reaches $\frac1{100}$. The place $\frac1{200}$ lies in both lights. Take shorter lamps, and a place still nearer lies in both. Whatever two lamps you choose, the shorter one lights a piece of the bench on both sides of $0$, and the longer one lights the same piece too. The brothers found this rather cosy.
 
 ![Figure 3. The twins at the place 0. Each lamp lights one twin only, and yet any two of the lights share the bench on both sides.](figs/03-en.svg)
 
-Then there was the bookworm. It ate its way along the bench, was at the place $1$, then at $\frac12$, at $\frac13$, at $\frac14$ and so on. In a world without a ruler, to **arrive** at a point means this: whatever lamp you put over the point, from some step on the worm stays in its light. The first brother said that the worm had arrived at him. The second said the same. Both were right, and Bernard had to pay the damage twice.
+Then there was the bookworm. It ate its way along the bench, was at the place $1$, then at $\frac12$, at $\frac13$, at $\frac14$ and so on. In a world without a ruler, to **arrive** at a point means this: whatever lamp you put over the point, from some step on the worm stays in its light. Such a light is also called a **neighbourhood** of the point. The first brother said that the worm had arrived at him. The second said the same. Both were right, and Bernard had to pay the damage twice.
 
 In a Hausdorff world he would have paid once. There one gives the two brothers lamps whose lights do not meet. If the worm arrived at both, it would have to sit in both lights at the same time in the end, and there is no such place. So **in a Hausdorff world a sequence arrives at one point at most.**
 
@@ -49,10 +49,10 @@ In a Hausdorff world he would have paid once. There one gives the two brothers l
 | "So if you come to visit him,
 |     You must have come to me."
 |
-| The worm went by a half, a third,
-|     A quarter and a bit,
-| And knocked at last at nought's front door,
-|     And both had answered it.
+| The worm came by a half, a third,
+|     A quarter, then a crumb.
+| "It comes to me!" each brother heard
+|     The other brother hum.
 :::
 
 ## A rug that Bernard brings himself
@@ -63,13 +63,13 @@ Not every part does. The string with both ends is packed, and if you take away t
 
 ![Figure 4. The closed part C of the string is orange. Bernard's own rug covers what lies outside. When it goes, C is still covered.](figs/04-en.svg)
 
-So **a closed part of a compact world is compact.** The large world has to be compact, for the endless line is closed in itself and is not compact at all.
+So **a closed part of a compact world is compact.** The large world has to be compact. The endless line is a closed part of itself, since nothing is outside it, and it is not compact at all.
 
 ## The smallest of a few lamps
 
 Is it also true the other way round? If a part $K$ goes into the suitcase, is it closed? In a Hausdorff world, yes, and here the lamps come back.
 
-Take the string $K=[0,1]$ and a reader $x$ who sits outside, at the place $1.2$. We have to find some room round $x$ that does not touch $K$. One sees it at once, but we want a reason that works without looking. Let $x$ quarrel with each point $y$ of the string separately. For each quarrel there is a pair of lamps whose lights do not meet, and we take half of the distance again.
+Take the string $K=[0,1]$ and a reader $x$ who sits outside, at the place $1.2$. We have to find some room round $x$ that does not touch $K$. Let $x$ quarrel with each point $y$ of the string separately. For each quarrel there is a pair of lamps whose lights do not meet, and we take half of the distance again.
 
 | The point $y$ of the string | Half of the distance to $1.2$ | The lamp for $y$ lights | The lamp for $x$ lights |
 |---|---|---|---|
@@ -81,39 +81,39 @@ There are infinitely many points $y$, so there are infinitely many quarrels. But
 
 ![Figure 5. Three lamps cover the string. The smallest lamp of x meets none of them, and so it does not touch the string.](figs/05-en.svg)
 
-If the string is not compact, the reason breaks at the word "smallest". Take away the end $0$ and let $x$ sit there. His quarrel with the point $\frac1{10}$ leaves him a lamp of $\frac1{20}$, the quarrel with $\frac1{100}$ a lamp of $\frac1{200}$. Of a few lamps one is the smallest. Of all these lamps none is the smallest, and no light remains.
+If the string is not compact, the reason breaks at the word "smallest". Take the string that has lost its end $0$, and let $x$ sit on the empty place, just outside the string. His quarrel with the point $\frac1{10}$ leaves him a lamp of $\frac1{20}$, the quarrel with $\frac1{100}$ a lamp of $\frac1{200}$. Of a few lamps one is the smallest. Of all these lamps none is the smallest, and no light is left that lies inside them all.
 
 And if the world is not Hausdorff, there are no pairs of lamps to begin with. In the second room with two chairs the part $\{a\}$ is compact, for it has only one point. It is not closed, because its outside $\{b\}$ is not among the lamps. So the words closed and compact do not mean the same, and each of the two theorems has its own condition.
 
 ## Rugs that travel backwards
 
-A machine takes the points of one world and gives points of another. If it is **continuous**, open sets can be carried back: the points that the machine sends into an open set form an open set themselves. Now put a compact world $X$ into the machine. A customer brings rugs for what comes out. Bernard carries each of them back through the machine and lays them over $X$. A few are enough there, and the same few are enough on the other side. **What a continuous machine makes of a compact world is compact.**
+A machine takes the points of one world and gives points of another. It is **continuous** if a small push at the point changes the result only a little. So if the result lies in an open set, the point may be pushed a little, and the result still lies there. In other words, the points that the machine sends into an open set form an open set themselves. Open sets can be carried back. Now put a compact world $X$ into the machine. A customer brings rugs for what comes out. Bernard carries each of them back through the machine and lays them over $X$. A few are enough there, and the same few are enough on the other side. **What a continuous machine makes of a compact world is compact.**
 
-![Figure 6. Four rugs cover what comes out. Carried back, they cover the string, and two of them are enough on both sides.](figs/06-en.svg)
+![Figure 6. Four rugs lie on the left, over what comes out. Below, each piece has the number of its rug, and some rugs come back in two pieces. The rugs 1 and 2 are enough on both sides.](figs/06-en.svg)
 
-This is worth more than it seems. Let the machine give a number for each place of the string, for example the temperature. The numbers that come out form a compact part of the line. So they do not run away without end, and the part is closed, so it contains its highest number. Hence there is a place on the string that is the warmest of all, and nobody has to measure infinitely many places to be sure of it. A string that has lost its end $0$ has no such luck. There the machine $\frac1x$ gives $10$, $100$, $1000$, and no highest number.
+Let the machine give a number for each place of the string, for example the temperature. The numbers that come out form a compact part of the line. Lay over it the rugs from $-1$ to $1$, from $-2$ to $2$ and so on. A few are enough, so none of the numbers lies beyond the largest of these few. The numbers do not run away. Then there is an exact height to which they reach up, because the line has no gaps. Does this height belong to them? If not, it would lie outside, and yet it would have some of the numbers as close as you like. But the part is closed, so a point outside has room round it. Hence the height is one of the numbers, and some place on the string is the warmest of all. Nobody has to measure infinitely many places to be sure of it. A string that has lost its end $0$ has no such luck. There the machine $\frac1x$ gives $10$, $100$, $1000$, and no highest number.
 
 ## The ring that would not open
 
-At last Bernard bent the string into a ring. If the string has its beginning $0$ but has lost its end $1$, then each point of the ring comes from exactly one point of the string, and the bending is continuous. And yet string and ring are not the same world. On the ring the places $0.99$ and $0$ are neighbours, while on the string they lie at the two ends. On the way back the ring must be torn open.
+At last Bernard bent a string into a ring. It was a string that has its beginning $0$ but has lost its end $1$. Each point of the ring comes from exactly one point of this string, and the bending is continuous. And yet string and ring are not the same world. On the ring the places $0.99$ and $0$ are neighbours, while on the string they lie at the two ends. On the way back the ring must be torn open.
 
-Now take the string with both ends and tie them together, so that $0$ and $1$ are one point. Here the way back does no harm. One could check this by hand, but there is a theorem that does it for us: **if a compact world goes into a Hausdorff world by a continuous machine, one to one, so that no point is left over, then the way back is continuous too.** The two worlds are then the same for a topologist, or **homeomorphic**.
+The string with both its ends makes a ring too. So the ring is made from a compact world, and this is why the brass ring went into the suitcase. But now $0$ and $1$ fall on one point, and nobody can say from which of the two it came. So Bernard laid the string with both ends on the table as a letter S, which touches itself nowhere. Each point of the S comes from exactly one point of the string, and the way back only pulls the S straight. One could check by hand that this way is continuous, but there is a theorem that does it for us: **if a compact world goes into a Hausdorff world by a continuous machine, one to one, so that no point is left over, then the way back is continuous too.** The two worlds are then the same for a topologist, or **homeomorphic**.
 
-The reason uses everything of this evening. The way back is continuous if closed parts come out of the machine as closed parts. Take a closed part of the compact world. It is compact, by the rug that Bernard brings himself. What the machine makes of it is compact, because rugs can be carried back. And a compact part of a Hausdorff world is closed, by the smallest lamp.
+The reason uses everything of this evening. For the way back, the rugs lie on the string, and they are carried over to the S. We have to show that an open set of the string becomes an open set of the S. What lies outside it then becomes what lies outside, because the machine is one to one and leaves nothing over. So it is enough to show that closed parts of the string become closed parts of the S. Take a closed part of the compact world. It is compact, by the rug that Bernard brings himself. What the machine makes of it is compact, because rugs can be carried back. And a compact part of a Hausdorff world is closed, by the smallest lamp.
 
-| Into the machine | Out of it | Compact in front? | Hausdorff behind? | Way back continuous? |
+| Into the machine | Out of it | Is what goes in compact? | Is what comes out Hausdorff? | Way back continuous? |
 |---|---|---|---|---|
 | string with one end | ring | no | yes | no, the ring is torn |
-| string, two ends tied together | ring | yes | yes | yes |
-| first room with two chairs | second room | yes | no | no, $\{b\}$ is open in front and not behind |
+| string with both ends | letter S | yes | yes | yes |
+| first room with two chairs | second room | yes | no | no, $\{b\}$ is open in the first room and not in the second |
 
-![Figure 7. Above, the string with one end becomes a ring, and the way back tears it. Below, both ends are tied together, and nothing is torn.](figs/07-en.svg)
+![Figure 7. Above, the string with one end becomes a ring, and the way back tears it. Below, the string with both ends becomes a letter S, and the way back only pulls it straight.](figs/07-en.svg)
 
 ## The road so far
 
 ![Figure 8. From two lamps to a way back that needs no check.](figs/08-en.svg)
 
-Compact means that a few are enough. Hausdorff means that two can be kept apart. Where both meet, each closed part can be packed and each packed part is closed, and one direction of a machine vouches for the other.
+In a world that is both compact and Hausdorff, each closed part can be packed and each packed part is closed, and one direction of a machine vouches for the other.
 
 ::: {.verse}
 **Good Night, Reading Room**
@@ -123,13 +123,13 @@ Compact means that a few are enough. Hausdorff means that two can be kept apart.
 | The ghost has gone home at the end of the night,
 | And the pudding is ready to eat.
 |
-| Of lamps without number not one is the least,
+| When lamps never end, each is less than the last,
 | And the dark comes as close as a hair.
-| But a few are enough for a ghost and a feast,
-| And the smallest leaves room for a chair.
+| But when only a few of the lights have been cast,
+| The smallest still lights up a chair.
 :::
 
-Two strings are packed by now, and a brass ring. The lady with the cookery book stood up, looked at the long wall of the reading room, which is a string wide and a string high, and asked what it would cost to take that home. Can one pack a whole wall?
+The string with both ends is packed by now, and so is the brass ring. The lady with the cookery book stood up, looked at the long wall of the reading room, which is a string wide and a string high, and asked what it would cost to take that home. Can one pack a whole wall?
 
 ## The mathematical secret
 
@@ -141,7 +141,7 @@ Two strings are packed by now, and a brass ring. The lady with the cookery book 
 >
 > **The way back.** A continuous bijection from a compact space to a Hausdorff space is a homeomorphism.
 
-$U\cap V$ is what the two sets have in common, and $\varnothing$ is the empty set. A bijection meets each point of $Y$ exactly once. The bench of the twins is called the line with two origins.
+$U\cap V$ is what the two sets have in common, and $\varnothing$ is the empty set. For a bijection, each point of $Y$ is the image of exactly one point of $X$. The bench of the twins is called the line with two origins.
 
 ## Alice's notebook
 
@@ -152,7 +152,7 @@ $U\cap V$ is what the two sets have in common, and $\varnothing$ is the empty se
 | Closed in compact | The extra rug that goes home again | Pack parts of a packed world |
 | Compact in Hausdorff | The smallest of a few lamps | Find room outside |
 | Continuous image | Rugs carried back | Know that a highest value exists |
-| Way back | The ring with its ends tied | Check one direction instead of two |
+| Way back | The letter S pulled straight | Check one direction instead of two |
 
 ## Think about it
 

@@ -9,35 +9,35 @@ LIGHT = '#f6d978'
 TEXT = {
     'en': dict(
         edge='A dashed edge does not belong to the light.', dark='3.5 is dark', room=['First room', 'Second room', 'Third room'], yes='kept apart', no='not kept apart',
-        one='the lamp of one brother', other='the lamp of the other', both='in both lights', enlarged='The two places, drawn one above the other',
+        one='the lamp of one brother', other='the lamp of the other', both='in both lights', enlarged='Two points at the place 0, drawn in two rows', same='the same places',
         part='the closed part C', own="Bernard's rug", outside='outside C', few='A few of the rugs that the customer brought', string='string',
         ylamps='lamps of points of the string', xlamps='lamps of x', least='the smallest', K='K', x='x', y='y', machine='number that the machine gives', place='place on the string', kept='kept', homes='sent home',
-        bend='bend', wayback='way back', torn='torn', tied='0 and 1 are one point', fine='nothing is torn', oneend='The end 1 is missing', twoends='Both ends, tied together',
+        bend='bend', wayback='way back', torn='torn', tied='touches itself nowhere', fine='nothing is torn', oneend='The end 1 is missing: a ring', twoends='Both ends are there: a letter S',
         road=[('Two lamps', 'that do not meet'), ('Twins', 'one worm, two bills'), ('One more rug', 'closed parts go in'),
-              ('The smallest lamp', 'packed parts are closed'), ('Rugs go back', 'a highest value exists'), ('The ring', 'one check, not two')],
+              ('The smallest lamp', 'packed parts are closed'), ('Rugs go back', 'a highest value exists'), ('The way back', 'one check, not two')],
         titles=['Two readers on the chairs 2 and 5. The lights reach from 0.5 to 3.5 and from 3.5 to 6.5',
                 'Three rooms with the chairs a and b. In the first each chair has its own light, in the second only a has, in the third one light covers both',
                 'A line with two points at the place 0. A lamp for each of them lights the same piece of the bench on both sides',
                 'A string with a closed part C in orange, three rugs over C and one large grey rug over the outside of C',
                 'The string from 0 to 1 under three lamps, the point x at 1.2 and its three lamps. The smallest reaches from 1.1 to 1.3',
-                'The graph of a machine that folds a string. Rugs beside the vertical axis are carried back to the string below',
-                'A string without the end 1 is bent into a ring and tears on the way back. A string with both ends tied is the ring itself',
+                'The graph of a machine that folds a string. Four numbered rugs beside the vertical axis are carried back to the string below',
+                'A string without the end 1 is bent into a ring and tears on the way back. A string with both ends is laid as a letter S and is pulled straight on the way back',
                 'Six steps from two lamps to the theorem about the way back']),
     'vi': dict(
         edge='Mép kẻ nét đứt không thuộc về vùng sáng.', dark='chỗ 3,5 thì tối', room=['Phòng một', 'Phòng hai', 'Phòng ba'], yes='tách được', no='không tách được',
-        one='đèn của người anh', other='đèn của người em', both='nằm trong cả hai', enlarged='Hai điểm cùng chỗ, vẽ điểm này trên điểm kia',
-        part='phần đóng C', own='tấm thảm của ông Bernard', outside='phía ngoài C', few='Vài tấm trong số thảm khách mang đến', string='sợi dây',
+        one='đèn của người anh', other='đèn của người em', both='nằm trong cả hai', enlarged='Hai điểm ở cùng chỗ 0, vẽ tách thành hai hàng', same='cùng một chỗ',
+        part='phần đóng C', own='Tấm thảm của ông Bernard', outside='phía ngoài C', few='Vài tấm trong số thảm khách mang đến', string='sợi dây',
         ylamps='đèn của các điểm trên dây', xlamps='đèn của x', least='ngọn nhỏ nhất', K='K', x='x', y='y', machine='con số máy cho ra', place='chỗ trên sợi dây', kept='giữ lại', homes='trả về',
-        bend='uốn', wayback='đường về', torn='bị xé', tied='0 và 1 là một điểm', fine='không gì bị xé', oneend='Đầu 1 đã mất', twoends='Đủ hai đầu, buộc vào nhau',
+        bend='uốn', wayback='đường về', torn='bị xé', tied='không tự chạm vào mình', fine='không gì bị xé', oneend='Đầu 1 đã mất: thành vòng', twoends='Đủ hai đầu: thành chữ S',
         road=[('Hai ngọn đèn', 'không gặp nhau'), ('Anh em sinh đôi', 'một con mọt, đền hai lần'), ('Thêm một tấm thảm', 'phần đóng xếp vào được'),
-              ('Ngọn đèn nhỏ nhất', 'phần compact thì đóng'), ('Thảm đi ngược', 'có giá trị cao nhất'), ('Chiếc vòng', 'chỉ xét một chiều')],
+              ('Ngọn đèn nhỏ nhất', 'phần compact thì đóng'), ('Thảm đi ngược', 'có giá trị cao nhất'), ('Đường về', 'chỉ xét một chiều')],
         titles=['Hai độc giả ở ghế 2 và ghế 5. Vùng sáng đi từ 0,5 đến 3,5 và từ 3,5 đến 6,5',
                 'Ba căn phòng có hai ghế a và b. Phòng một mỗi ghế có đèn riêng, phòng hai chỉ a có, phòng ba một ngọn đèn chiếu cả hai',
                 'Đường thẳng có hai điểm ở cùng chỗ 0. Đèn của mỗi điểm chiếu cùng một đoạn ghế ở hai bên',
                 'Sợi dây có phần đóng C màu cam, ba tấm thảm trên C và một tấm lớn màu xám trùm phía ngoài C',
                 'Sợi dây từ 0 đến 1 dưới ba ngọn đèn, điểm x ở 1,2 cùng ba ngọn đèn của x. Ngọn nhỏ nhất chiếu từ 1,1 đến 1,3',
-                'Đồ thị của cỗ máy gấp đôi sợi dây. Các tấm thảm bên trục đứng được mang ngược về sợi dây ở dưới',
-                'Dây mất đầu 1 được uốn thành vòng, đường về xé vòng ra. Dây đủ hai đầu buộc lại chính là chiếc vòng',
+                'Đồ thị của cỗ máy gấp đôi sợi dây. Bốn tấm thảm có đánh số bên trục đứng được mang ngược về sợi dây ở dưới',
+                'Dây mất đầu 1 được uốn thành vòng, đường về xé vòng ra. Dây đủ hai đầu được đặt thành chữ S, và đường về kéo thẳng ra',
                 'Sáu bước từ hai ngọn đèn đến định lý về đường về']),
 }
 
@@ -63,6 +63,10 @@ def readers(t, num):
     for v in range(8):
         s.line(at(v), 161, at(v), 171, INK, 1.5)
         s.text(at(v), 190, v, size=15)
+    for v, side in ((2, -1), (5, 1)):  # the chairs
+        x = at(v)
+        s.path(f'M{x + 15 * side} 165V132H{x - 13 * side}V165', 'none', '#9a7a4a', 5)
+        s.line(x + 15 * side, 134, x + 15 * side, 98, '#9a7a4a', 5)
     s.add(kit.person(('dealer', dict(coat='#4a5560')), at(2), 165, .88, 1, 10), kit.person('nell', at(5), 165, .88, -1, 10))
     s.line(at(3.5), 166, at(3.5), 300, GREY, 1.5)
     s.text(at(3.5), 324, t['dark'], bold=True)
@@ -109,8 +113,8 @@ def twins(t, num):
     s.text(at(1 / 40) + 6, 316, t['both'], bold=True, size=15)
     for x in (60, 640):
         s.line(x, 138, x, 242, GREY, 1.5, '3 5')
-    s.text(60, 200, '=', bold=True, size=20)
-    s.text(640, 200, '=', bold=True, size=20)
+    s.text(68, 196, t['same'], at='start', size=15)
+    s.text(632, 196, t['same'], at='end', size=15)
     return s
 
 
@@ -191,10 +195,13 @@ def machine(t, num):
         s.rect(x, py(b), 22, py(a) - py(b), colour, opacity=.3 if i < 2 else .2)
         for v in (a, b):
             s.line(x, py(v), x + 22, py(v), INK, 2, '4 4')
+        s.text(x + 11, (py(a) + py(b)) / 2 + 5, i + 1, size=15, bold=True)
         for p, q in back((a, b)):
             p, q = max(p, 0), min(q, 1)
             low = 296 + (i * 30 if i < 2 else 66)
-            lay(s, px(p) if p else px(0) - 16, px(q) if q < 1 else px(1) + 16, low, colour, 22, .3 if i < 2 else .2)
+            left, right = px(p) if p else px(0) - 16, px(q) if q < 1 else px(1) + 16
+            lay(s, left, right, low, colour, 22, .3 if i < 2 else .2)
+            s.text((left + right) / 2, low - 6, i + 1, size=15, bold=True)
             if i < 2:
                 for v in (p, q):
                     if 0 < v < 1:
@@ -204,8 +211,8 @@ def machine(t, num):
             s.line(x + 22, py(v), px(1 - v / 2), py(v), colour, 1.2, '2 5')
     s.text(118, py(.3) + 5, t['homes'], at='end', size=15)
     s.text(118, py(.7) + 5, t['homes'], at='end', size=15)
-    s.text(px(0) - 26, 302, t['kept'], at='end', size=15, bold=True)
-    s.text(px(0) - 26, 352, t['homes'], at='end', size=15)
+    s.text(px(0) - 34, 304, t['kept'], at='end', size=15, bold=True)
+    s.text(px(0) - 34, 357, t['homes'], at='end', size=15)
     s.text(px(.5), 400, t['place'], size=15, bold=True)
     return s
 
@@ -226,14 +233,20 @@ def ring(t, num):
             s.dot(190, c, '#fff', 5)
         s.text(30, c + 30, '0')
         s.text(190, c + 30, '1')
-        if full:
-            s.path(f'M38 {c - 6} C70 {c - 46} 150 {c - 46} 182 {c - 6}', stroke=GREY, width=2, extra='stroke-dasharray="6 5"')
         s.arrow(214, c, 286, c, INK)
         s.text(250, c - 12, t['bend'], size=15)
-        circle(360, c, 48, 0, 1)
-        s.dot(408, c, ORANGE, 8)
-        s.text(420, c + 6, '0' if not full else '0 = 1', at='start', size=15)
-        if not full:
+        if full:
+            r = 25
+            s.curve([(360 + r * cos(v), c - r - r * sin(v)) for v in (pi / 9 + (3 * pi / 2 - pi / 9) * k / 40 for k in range(41))]
+                    + [(360 + r * cos(v), c + r - r * sin(v)) for v in (pi / 2 - (3 * pi / 2 - pi / 9) * k / 40 for k in range(41))], INK, 4)
+            for name, side in (('0', 1), ('1', -1)):
+                p = 360 + side * r * cos(pi / 9), c - side * (r + r * sin(pi / 9))
+                s.dot(*p, ORANGE, 8)
+                s.text(p[0] + 16 * side, p[1] + 6, name, size=15)
+        else:
+            circle(360, c, 48, 0, 1)
+            s.dot(408, c, ORANGE, 8)
+            s.text(420, c + 6, '0', at='start', size=15)
             q = (360 + 48 * cos(2 * pi * .95), c - 48 * sin(2 * pi * .95))
             s.dot(*q, BLUE, 6)
             s.text(q[0] + 12, q[1] + 14, num(.99), at='start', size=15)
@@ -241,8 +254,10 @@ def ring(t, num):
         s.arrow(x0, c, x0 + 66, c, INK)
         s.text(x0 + 33, c - 12, t['wayback'], size=15)
         if full:
-            circle(620, c, 48, 0, 1)
-            s.dot(668, c, ORANGE, 8)
+            s.line(560, c, 676, c, INK, 4)
+            for x, name in ((560, '0'), (676, '1')):
+                s.dot(x, c, ORANGE, 8)
+                s.text(x, c + 30, name, size=15)
         else:
             p, q = circle(620, c, 48, 0, .86)
             s.dot(*p, ORANGE, 8)
