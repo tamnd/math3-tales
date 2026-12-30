@@ -1,269 +1,179 @@
 ---
 title: The Way Down Is the Way Up
+form: 2
+quote: "The height was right, and the soup was right. Only about the place there were three opinions."
+by: "Professor Abel, with a spoon"
 ---
 
-::: sofar
-**The story so far.** A hut stands beside the path at exactly a thousand metres, and three metres of snow lie on top of it. Its one lamp is also its stove, and the oil in it lasts until Saturday. On Thursday they measured the path from pole 32 to pole 16 with a saucer, a staff and a rope of eight metres. Now the flag stands on top of the hump, at 1,026 metres. In a grey book there are sixty-four numbers that say how much the path goes up or down, and Alice has sat down to add them.
+The order was clear: soup for one, at a height of one thousand metres. Imsoll had heard it from the fog with his own ears. He took the pot, opened the door of the hut, looked at the brass plate that said 1,000 m, and was there. Professor Abel was not.
+
+Then Imsoll remembered that the path is at one thousand metres three times. He went down through the fog to the next such place, 570 metres away, and called. A thistle stood there. He went on to the last one. There sat the professor on a stone, with the height glass on his knee, and it said 1,000 to the metre.
+
+"Exactly where I told you," he said, and he put the spoon in. The soup had gone cold at the thistle.
+
+::: {.verse}
+**Soup for One**
+
+| "I'm at a thousand!" It was true.
+|     The soup went out, still hot.
+| The door was at a thousand, too,
+|     But he was not.
+|
+| The next place was a thousand high.
+|     A thistle stood there, and a snail
+| Looked at the pot as it went by
+|     And left its trail.
+|
+| The third one had a man in it,
+|     Exactly, as he'd told.
+| He took the spoon, and thought a bit,
+|     And said: "It's cold."
 :::
 
-At half past two in the night Alice wrote the last height into the grey book. Then she looked for the thousand. It was in the fifth line.
+## From right to left
 
-She woke everybody up.
+Let $h(x)$ again be the height of the path at $x$ metres from the bridge. You can write it as a table with the place on the left and the height on the right. Whoever knows the place reads from left to right and gets one height. The professor had asked for the opposite: he gave a height, and he wanted to have a place. That is reading from right to left, and at 1,000 there stood three places:
 
-"One thousand!" she said. "Not nine hundred and ninety-nine, and not a thousand and one. It says one thousand, and beside it stands the place. Pole thirty-one."
+$$h(1056.25)=1000,\qquad h(1550)=1000,\qquad h(2120)=1000$$
 
-It was Friday. Imsoll had put on his boots before she had finished the sentence. He put the can with the oil on his back as well. He had not asked anybody whether it was time for that.
+A question with three answers is no order for soup. A table can be read backwards only if on its right side no number comes twice. Then to each height that occurs there belongs exactly one place, and this new function is called the **inverse** of $h$. It is written $h^{-1}$ and read "h inverse".
 
-## Soup behind a hill
+They made an agreement. In future the professor would shout only from the part of the path above the hollow, that is from $x=1800$ on. There the path has 974 metres, and from there it only goes up, to 1,300 metres at the chapel. No height comes twice on it. So this part has an inverse:
 
-Pole 31 was the first one below the middle of the path. They were there before the sun. They dug for an hour, and the hole was a good one, with straight walls. At the bottom of it there was path. On the left there was no hut, and on the right there was no hut, and there was no bench either.
+| Height in the shout | 980 m | 1,000 m | 1,100 m | 1,200 m | 1,300 m |
+|---|---:|---:|---:|---:|---:|
+| Place, about | 1,925 m | 2,120 m | 2,543 m | 2,859 m | 3,200 m |
 
-"But it says so," said Alice. She held the book down into the hole, as if the hole should read it. "Nine hundred and ninety-three. Nine hundred and ninety-four and three quarters. And here, *one thousand*. I added it twice."
+To give up a piece of the path is not a trick for lazy people. It is what everybody does who takes a square root. The function $x^2$ has the value 4 twice, at 2 and at $-2$. Only when we keep nothing but the $x$ from 0 on is there one answer, and we call it $\sqrt4$.
 
-"It's right, too," said Oliver. He was sitting on the edge and let his legs hang down. "We *are* at a thousand."
+![Figure 1. On the whole path the height 1,000 leads to three places. Above the hollow, to the right of the grey line, each height leads to one.](figs/01-en.svg)
 
-"Then where is she?"
+## Does it have to go up all the time?
 
-Imsoll leaned on his shovel. He looked up the slope to the flag and down the slope to where the house of the gauge must be. The hump was between him and it. "One doesn't put soup behind a hill," he said.
+A function is **strictly increasing** if each step to the right makes it larger: from $x<y$ follows $h(x)<h(y)$. Then no value can come twice, and there is an inverse. If each step to the right makes it smaller, it is strictly decreasing, and that is just as good.
 
-"What?"
+But is it necessary? Could a clever path go up and down and still never repeat a height? Suppose that it does so, and that it has no jump. Then somewhere it goes up and afterwards down, or down and afterwards up. Take the first case. There is a place in the middle that is higher than a place on its left and a place on its right. Choose a height a little below that of the middle, but above the other two. By the theorem of tale 6.1 the path takes this height on the way up. By the same theorem it takes it again on the way down. That is twice. The second case is the same upside down.
 
-"If I had a hut and soup, I'd want people to see it. From below."
+So a path without a jump never repeats a height only if it goes up all the time, or down all the time. For a path with a jump this is false. Go up from 0 to 1, jump to nearly 4, and go down to 3: you have been up and down, and no height came twice.
 
-Oliver lifted his head. "The *light*," he said. "They saw it each night. The keeper did, from his window. Down there!" He jumped up, and a piece of the good wall fell into the hole. "He can't have seen it here. The hump's in front of it. She must be on the *other* side, where the path goes up!"
+![Figure 2. Left: a hump without a jump takes some height twice. Right: with a jump one can go up and down and repeat nothing.](figs/02-en.svg)
 
-"And the bench of Mr Edmund?" asked Alice after a while.
+## A sheet of butter paper
 
-"Behind the hump too."
+Alice drew the curve of $x^2$, from $x=0$ to $x=1.5$, on the paper in which the butter had come, because one can see through it. The inverse has the two numbers of each point exchanged: from $(1.2,\,1.44)$ it makes $(1.44,\,1.2)$. She folded the sheet along the slanting line through the points $(1,1)$ and $(2,2)$, the line $y=x$, and rubbed. The pencil line came through, and there stood the curve of $\sqrt x$. The inverse is the **mirror image**, and nobody had to calculate it.
 
-They thought of Sunday, and of four crowns.
+![Figure 3. The curve of $x^2$ and its mirror image, the curve of $\sqrt x$. The fold is the dashed line.](figs/03-en.svg)
 
-"We could have known that before the first hole," said Oliver.
+You can see something else on the paper. Where the one curve is steep, the other is flat, and the reverse. On the path this is worth money. On the steepest piece one metre of height is only about 3 metres of path. Just above the hollow, where the path is almost level, one metre of height is 50 metres of path. If the height glass is wrong by half a metre, Imsoll finds the professor within 2 metres on the steep piece. Above the hollow he has to look over 25 metres, with the pot. Where the ground is level, a height says little about the place.
 
-"One mostly could," said the professor.
+Oliver had seen the sign $h^{-1}$ and had taken it for "one divided by $h$". He had calculated $\frac{1}{h(1000)}=\frac1{990}$ and had looked for the professor one millimetre from the bridge. The small $-1$ is an unlucky sign, but it is an old one. $h^{-1}(1000)$ is the place where the height is 1,000. For $f(x)=x^3$, $f^{-1}(8)$ is 2, and $\frac1{f(8)}$ is $\frac1{512}$.
 
-![Figure 1. From the window of the gauge house one sees a lamp on the near side of the hump. A lamp behind the hump would stay hidden. The flag stands on top.](figs/1-behind.svg)
+## How well must he read?
 
-## The list has two tongues
+The path does not jump. Does the way back jump either? If two shouts are almost the same, are the two places almost the same?
 
-Now it was Alice who sat in the snow, with the book on her knees and her chin on her fists.
+Play the bet once more, with the roles of place and height exchanged. Imsoll wants to be wrong by less than 50 metres of path. How well must the professor read? Say the shout belongs to the place 2120, at the height 1,000. Go 50 metres to each side:
 
-"I don't trust it any more," she said. "I asked it where the thousand is, and it gave me the wrong one."
+| Place | 2070 | 2120 | 2170 |
+|---|---:|---:|---:|
+| Height | 993 m | 1,000 m | 1,009.2 m |
 
-"You didn't ask it that," said Oliver. "You asked it nothing. You ran your finger down until you were pleased."
+If the shouted height is between 993 and 1,009.2, then the place is between 2070 and 2170. Why? If it were at 2070 or farther left, the height would be 993 or less, because the path only goes up. On the right it is the same. So the professor may be wrong by up to 7 metres, and Imsoll still finds him within 50. For another allowed error we go to other neighbours, and they always have different heights, one lower and one higher. So one can always answer the bet, and $h^{-1}$ is continuous.
 
-This was true, and it did not make things better.
+![Figure 4. The bet for the way back. The allowed stretch on the ground gives two heights, and each shout between them leads into the stretch.](figs/04-en.svg)
 
-He sat down beside her. "Look, on the left is the place, and on the right is how high it is there. That's a good list. You say a place, and you get *one* height. Always. But we don't know the place. We know the height. We'd like to say 'a thousand', and it should tell us where. So we've got to read it from right to left."
+## Where the bridge was
 
-"That's all the same. It's the same lines."
+Read the reason again, and look for the place where we used that the *path* has no jump. We did not use it at all. We used that it goes up all the time, and that there *is* a path 50 metres to the left and to the right.
 
-"Then try it. A thousand and seven."
+What happens if a piece is missing? Behind the hut there is a second path. It goes up evenly from 900 metres to 1,000 metres in its first kilometre. Then came a level footbridge over the gorge, one kilometre long. After it the path goes on, from 1,000 metres to 1,100. In spring the river took the bridge, together with the first post, so that the place at 1 kilometre is gone as well. What is left goes up all the time and has no jump. Each height from 900 to 1,100 occurs exactly once. In the list of the heights you do not see that something is missing.
 
-Alice put her finger on the right side and looked. "Pole thirty," she said. "That's nine hundred and sixty metres from the start." The finger went on, over the flag and down again on the other side. There it stopped. "And pole twenty-two. Seven hundred and four."
+But whoever shouts "999.9 metres" is at 0.999 kilometres, on this side of the gorge. Whoever shouts "1,000 metres" is at 2 kilometres, on the other side. Ten centimetres of height make a difference of one kilometre, and in between there is no way for a man with a pot.
 
-"Two."
+![Figure 5. Left: the path without its bridge has a gap on the ground. Right: its inverse has a jump at 1,000 metres.](figs/05-en.svg)
 
-"A thousand and twenty?"
+So what is wrong with the one is wrong with the other too, but it changes its form:
 
-"It'll be two again. On the way to the top you come past each height, and then you come past it once more on the way down. From left to right it's a list. From right to left it's got two tongues."
+| The path | The way back |
+|---|---|
+| Jumps over some heights | Has gaps: these heights have no place |
+| Has a gap on the ground | Jumps over the gap |
+| Is level for a while | Does not exist: one height has many places |
 
-There is a way to give the list only one tongue, and one needs nothing for it but the flag. What would you do with the page? Have a look at Figure 1 while you think.
+If the path is in one piece, has no jump and goes up all the time, all three are excluded, and the inverse has the same three properties.
 
-Alice looked up to where the red cloth was, and then at the book. Suddenly she took the page and folded it, sharply, along the line where it said 1,026.
+## Roots, and instruments
 
-"There," she said. "*That* side is before the flag, and *that* side is behind it. Before the flag the path only goes up. If it only goes up, it can't come past the same height again. So on this side each height is there once."
+Now we get something for nothing. For $x$ from 0 on, $x^3$ is continuous and strictly increasing. It begins at 0 and becomes larger than any number that you name. So by tale 6.1 it takes each value $y\ge0$, and it takes it only once. This place is the **cube root** $\sqrt[3]y$. So the cube root of 10 exists, although no fraction hits it (it is about 2.154), and if you change the 10 a little, the root changes a little. The same is true for each $x^n$, and so for all roots at once. If $n$ is odd, we may even keep the negative $x$, and $\sqrt[3]{-8}=-2$.
 
-"And the light tells us which side," said Oliver.
+It works too when there is no sign for the inverse. $f(x)=x^3+x$ goes up all the time, because both parts do. So the equation $x^3+x=y$ has exactly one solution for each $y$. For $y=2$ it is 1, for $y=10$ it is 2, and for $y=5$ it is about 1.516. The table is there, from right to left, even if nobody has given the inverse a name.
 
-She turned the front of the page away, with the wrong thousand on it, and put a thumb on it to be safe.
+And the height glass? It does not measure a height. It measures how strongly the air presses. The higher you go, the less the air presses, all the time and without a jump, and so the maker of the glass could write heights on its scale. Many instruments with a scale are such a table that is read backwards. The maker needed what we needed: always up or always down, and never level for a while.
 
-![Figure 2. At 1,007 metres the page gives two answers. If it is folded at the flag, each half gives only one.](figs/2-fold.svg)
+## The road so far
 
-## The other way round
+![Figure 6. When a table can be read backwards. The last box is the gorge.](figs/06-en.svg)
 
-They climbed over the hump. At the flag Imsoll stopped for a moment and looked at it, and then he came after them.
+Alice wrote on the back of the butter paper:
 
-"Now slowly," said Oliver. "Before the flag. A thousand."
+::: {.verse}
+**The Way Back**
 
-"It's not there," said Alice.
-
-"What do you mean?"
-
-"At six hundred and seventy-two it says nine hundred and ninety-nine. And eight metres on it says a thousand and one. There's no thousand in between."
-
-They both looked at the line where nothing stood. Then both of them began to grin.
-
-"The path leaves out no height," said Alice.
-
-"And the list only knows where we've put the staff. In the middle between nine-ninety-nine and a thousand and one is a thousand. So it's the middle between the places too. Four metres." Oliver folded the rope of eight metres one last time. "Six hundred and seventy-six. Four metres behind pole twenty-one."
-
-"And if the saucer was wrong?" asked Imsoll. He had a right to ask this. He had believed in his feet for forty years.
-
-"It was, a bit," said the professor. "Say that it was wrong by ten centimetres."
-
-Alice reckoned with her mittens. "Here it goes up two metres in eight metres. So ten centimetres up are forty centimetres along. Then the hut's forty centimetres further on or further back. The hole is a metre wide." She looked up. "A small mistake in the height makes a small mistake in the place. Is it always like that?"
-
-"Only if it really goes up," said Oliver. "If there was a level piece here, forty metres long and all of it at a thousand, the book couldn't tell us anything. Then we'd dig forty holes."
-
-"There's no level piece here," said Imsoll. "I'd have sat down on it."
-
-![Figure 3. On the left one asks the path how high a place is. On the right the same path lies on its side, and one asks it where a height is. It has no jump in either picture.](figs/3-mirror.svg)
-
-## The cat sits down
-
-They dug at six hundred and seventy-six metres, and there was path.
-
-Beside the path, the keeper had said. So they dug on the left, half a step away, and there was snow. They dug one step away. The sun went behind the ridge, the snow got blue and hard, and the shovels rang on it. Nobody spoke. At half past four one could not see the bottom of the hole.
-
-"It's right," said Oliver. He said it very quietly. "It's the right place. I was right on Sunday too."
-
-Imsoll put down the can. He had carried it down in the morning, and he began to think about how he would carry it up again.
-
-"Where's Euclid?" asked Alice.
-
-Euclid hated snow. All week he had sat on boots, on shovels, on the suitcase and on people, and never in the snow. Now he was sitting in it, five steps away from them on the left, where nobody had been. He had tucked in his paws. He looked as he looked at home beside the stove.
-
-Alice stood quite still. "Put the lamp out," she said.
-
-"It's *dark*," said Oliver.
-
-"That's why."
-
-The professor turned down the wick. First there was nothing at all. Then there was the sky, and then the edge of the hump. And then they saw that the snow under the cat was not blue. It was yellow. It was only a weak light, as if somebody had left a candle on at the bottom of a glass of milk. But it shone from below.
-
-They did not dig there. They used their hands. After an arm's length something came up to meet them out of the snow, brown and round and steaming. It was a wooden spoon.
-
-"You're late," said a voice under it. "It's Friday."
-
-![Figure 4. The lamp had burnt all the time. Only the snow above it had made it dark.](figs/4-glow.svg)
-
-## What was in the parcel
-
-The hut had one room, and the room was warm. On the table stood the lamp, and over the lamp stood a pot. Isselm was a small woman with a big apron. She put out a bowl for each one who came down through the hole. The fifth one had four legs, and she did not mind.
-
-"Why did your light go out?" asked Oliver, when he could speak again.
-
-"Mine?" said Isselm. "*Yours* went out. On Wednesday of last week, in the evening. I was looking out of the window, and all at once the whole valley was gone." She filled his bowl. "I thought that you were saving oil."
-
-Imsoll put the can beside the stove. Then he took the bread out of the basket, and under the bread was the letter with the one sentence. She read it standing. She read it for longer than one needs for one sentence. Then she put it behind the clock and gave him the biggest bowl.
-
-"What does it say?" whispered Oliver.
-
-"It says that the clock is right," whispered Alice. "You know that."
-
-"It was a long time for that."
-
-"And how did you find me?" asked Isselm.
-
-Oliver put down his spoon. "You're at exactly a thousand metres," he said. "First we thought that this is enough. But there are three places at a thousand metres. So we asked your clock, and it said that you're between two poles. And then we needed to know that there's a highest place, and one rope, and then we read the list backwards."
-
-"A thousand metres," said Isselm. "I could have told you that."
-
-Then she saw the parcel, and she was so pleased that she forgot the soup. She cut the string and put it into a drawer. She unfolded the paper. In it lay a board of oak, painted white, with black letters that somebody had taken trouble over. She held it up beside the lamp.
-
-*HUT. 1,000 METRES.*
-
-"I ordered it in spring," she said. "So that people can find me."
-
-For a time one only heard the clock. Then the professor began to cough, and he had to go and stand with his face to the wall.
-
-On the shelf by the door lay a guest book. Alice opened it, because she always did. The last entry was six weeks old. *Nearly there.* There was no name below it, and there never was one. She took the pencil and wrote on the next line: *We are there. At exactly 1,000 metres, on the near side.*
-
-::: {.play #backwards-path}
-![](figs/play-still.svg)
-
-**Read the path backwards.** Choose a path and cut out a piece of it, as long as you can. The turned picture on the right must give one answer for each height, and it must have no jump. How long is your piece? On paper you draw a path on thin paper. Turn the sheet over, hold it to the window, and turn it until the height lies along the bottom. Then go over it from left to right with a ruler that stands upright. It may never touch the line twice.
+| From place to height the way is plain.
+| From height to place you ask in vain
+| As long as any height comes twice.
+| Keep to the part that climbs. The price
+| Is what you lose. Then fold the sheet
+| So that the two old axes meet.
+| Now what was steep is lying flat,
+| And nothing jumps because of that,
+| Unless the bridge is gone. Then stop,
+| And do not let the dinner drop.
 :::
+
+In the evening the fog sank into the valley, and one could hear the river again. We now know much about a function on a piece of the line: it leaves nothing out, it has a highest place, one rope serves for all of it, and sometimes we can read it backwards. But all this was about *where*. Down there the river was running. "How fast is it just now?" asked Oliver. "Now" lasts no time at all, and in no time the water goes no distance at all. First there is the workshop of this chapter. Then we go down to the river.
 
 ## The mathematical secret
 
-A function $f$ is **strictly increasing** if $x<y$ always gives $f(x)<f(y)$. On the path this means that it only goes up. Then no height comes twice, and one can ask backwards. The answer is a new function, the **inverse** $f^{-1}$. It gives for each height $h$ the one place $x$ with $f(x)=h$. Before the flag, $f(676)=1000$, so $f^{-1}(1000)=676$.
+> **Inverse function.** If $f$ takes no value twice on its domain $D$, then $f^{-1}(v)=x$ means $f(x)=v$. The domain of $f^{-1}$ is the set of all values of $f$.
+>
+> **No value twice.** Let $f$ be continuous on an interval. Then $f$ takes no value twice if and only if $f$ is strictly increasing or strictly decreasing.
+>
+> **Continuity of the inverse.** If $f$ is continuous and strictly increasing on an interval $I$, then its values form an interval $J$, and $f^{-1}$ is continuous and strictly increasing on $J$. The same holds for "decreasing".
+>
+> **Roots.** For each $n\ge1$ and each $y\ge0$ there is exactly one $x\ge0$ with $x^n=y$, and $\sqrt[n]y$ is continuous in $y$.
 
-> **The inverse is continuous.** Let $f$ be continuous and strictly increasing on an interval. Then the heights $f(x)$ fill an interval too, and on it $f^{-1}$ is continuous and strictly increasing. The same holds for "decreasing" in place of "increasing".
+How to read the signs: the $-1$ in $f^{-1}$ is not a power. $f^{-1}(v)$ is a place, and $\frac1{f(v)}$ is 1 divided by a number. $\sqrt[n]y$ is read "the $n$th root of $y$". A function that takes no value twice is also called one-to-one, or **injective**.
 
-That the heights fill an interval is the theorem of Sunday. And why does the inverse not jump? Take a place $c$ and go $\varepsilon$ to the left and $\varepsilon$ to the right. On the left the path is truly lower than at $c$, and on the right it is truly higher. Between these two heights there is room above and below $f(c)$. Let $\delta$ be the smaller one of the two. Whoever is wrong by less than $\delta$ in the height is still between the two places, so wrong by less than $\varepsilon$ in the place.
+The proof of the third box, for a place $c$ inside $I$: let $v=f(c)$, and let $\varepsilon>0$ be so small that $c-\varepsilon$ and $c+\varepsilon$ lie in $I$. Then $f(c-\varepsilon)<v<f(c+\varepsilon)$. Take for $\delta$ the smaller of the two distances from $v$. Whoever is nearer to $v$ than $\delta$ has his place between $c-\varepsilon$ and $c+\varepsilon$. If $c$ is an end of the interval, one side is enough.
 
-If the path goes up *and* down, a height has two places. If it has a level piece, one height has infinitely many. And if it is not one piece, the inverse can jump. Think of a path that stops at a gorge at 900 metres and goes on at 900 metres on the other side. A hair lower, and one is on this side. A hair higher, and one is over there.
+## Alice's notebook
 
-There is also a surprise. If a path has no jump and never comes past the same height twice, it goes only up or only down. For whoever turns round comes past something again.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Inverse | A table read from right to left | From the height back to the place |
+| No value twice | Three places for one soup | See whether the way back exists |
+| Cut down the domain | Only shout from above the hollow | Make an inverse, as for $\sqrt x$ |
+| Mirror | Butter paper, folded at $y=x$ | Draw the inverse, and see steep and flat change |
+| Continuous inverse | Two neighbours, one lower and one higher | A small error in the height is a small error in the place |
+| Gap and jump | The river took the bridge | Ask first whether the path is in one piece |
 
-In this way many functions are made. The path $x^n$ rises from 0 without an end, so each number $h\ge0$ has exactly one $n$-th root, and roots do not jump. In Chapter 16 the logarithm is made like this.
+## Think about it
 
-One warning is about the notation. The little $-1$ in $f^{-1}$ is not an exponent. For $f(x)=x^3$ one has $f^{-1}(8)=2$, because $2^3=8$. But $\frac1{f(8)}$ is $\frac1{512}$. The one asks *where*. The other one is only a fraction.
+1. Somebody hides all of a clock except the hour hand. Can you read the time? And if only the minute hand is left?
+2. Which function is the inverse of $x^2$, if one keeps only the $x$ that are at most 0?
+3. A function on the piece from 0 to 1 is strictly increasing, but it jumps at $\frac12$. Does it have an inverse? What is the matter with it?
 
-## Puzzles
-
-1. Pole 20 stands at 990 metres and pole 21 at 999 metres. They are 32 metres apart, and between them the path rises evenly. How many metres behind pole 20 is it at 996?
-2. Let $f(x)=x^3+x$. Why has each height exactly one place? Find $f^{-1}(10)$ and also $\frac1{f(10)}$.
-3. A path has a gorge. It has the height $x$ for $0\le x<1$ and the height $x-1$ for $2\le x\le3$. Between 1 and 2 there is no path. Where is it at $0.99$? Where at $1$? Which condition of the theorem is missing?
-
-::: answers
-**1.** 996 is 6 metres above pole 20, out of 9 metres. So one goes $\frac69$ of the way, and that is $21\frac13$ metres. **2.** If $x$ gets bigger, $x^3$ and $x$ both get bigger, so the sum only rises. And it reaches each height, because it has no jump and no end above or below. $2^3+2=10$, so $f^{-1}(10)=2$. But $f(10)=1010$, so $\frac1{f(10)}=\frac1{1010}$. **3.** At $0.99$ one is at the place $0.99$, and at $1$ one is at the place $2$. The inverse jumps over the gorge. The path is not an interval, for it consists of two pieces.
+::: {.answers}
+**Answers.** 1. With the hour hand, yes, if you know whether it is morning or afternoon. In twelve hours it goes round once, all the time forward, so each position comes once. The minute hand is in the same position twelve times in twelve hours. It tells you the minutes and is silent about the hour. 2. It is $-\sqrt x$. The value 4 now belongs to $-2$, and the curve is the other half of the mirror image. 3. It has one, because no value comes twice. But the numbers that are jumped over have no place, so the inverse has a gap in its domain. Where it has a value, it is continuous, because in our reason we never used that the path has no jump.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real snow slides do not leave a hut as it was. Whoever is below one needs help within minutes and not on Friday, and a lamp in a closed room uses up the air. So please do not copy this. Three metres of snow let hardly any light through. We gave the lamp a weak light and the cat a good nose for warmth. And between two places in the list the path of Oliver rises evenly. A real path does this only more or less.
+**The sign with the little one.** In 1813 John Herschel wrote $\cos^{-1}$ for the inverse of the cosine in a paper in London, and a footnote over a whole page explained why. The idea is good: if doing something twice is written with a small 2, then undoing it deserves a small $-1$. A German named Burmann had already had it before him. On the continent of Europe people preferred the name $\arccos$. The two ways of writing still live side by side, and on many calculators the button says $\cos^{-1}$. So each year pupils take it for "one divided by the cosine", as Oliver did with the path. It took a whole page to explain it at the time, and the button has no room for a footnote.
 
-## On the landing
+*Source: "Earliest Uses of Symbols for Trigonometric and Hyperbolic Functions", MacTutor, after F. Cajori, "A History of Mathematical Notations", vol. 2.*
 
-On Saturday morning they nailed the sign to pole 21, with an arrow, high enough for three metres of snow. Then they climbed up to the ridge for the last time, to fetch their things. Oliver washed six plates, and with this the bet was over.
+**The height in the teapot.** Water boils sooner on a mountain than at the sea, because the air presses less on it. "Hints to Travellers", a book by the Royal Geographical Society for people on long journeys, describes a thermometer for this in 1921. It sits in the steam of boiling water, and since it was used almost only to find heights, it is usually called a hypsometer, from the Greek word for height. The traveller reads a temperature, finds the pressure in a table, and gets the height from the pressure. He goes backwards twice. The book prefers fine thermometers with marks for each fiftieth of a degree. The table can be read backwards, but a small error remains a small error only if one reads well.
 
-In the night the wind had blown the snow away beside the planks. A stake stood there. They must have walked past it twelve times. Alice bent down, and then she wrote below the other numbers: *2,048.* Nobody asked. Imsoll only said that it had stood there for six weeks.
-
-The professor hummed while he tied up his bag. Alice wrote that down too.
-
-::: verse
-| The page that says how high you are
-| can tell you also where.
-| You only turn it on its side
-| and look what is written there.
-|
-| But fold it where the path turns round,
-| or it gives two replies,
-| and one of them is soup and light,
-| and one of them is lies.
-:::
-
-"What's that?" asked Alice suddenly.
-
-They listened.
-
-"I don't hear anything," said Oliver.
-
-"That's what I mean."
-
-Imsoll had already gone to the edge of the planks, on the other side, where the ridge goes down to the river. All week something had been in a hurry down there, day and night, so that they had stopped hearing it. Now it was still. Far below stood the mill, as small as a box of matches, and beside it the big wheel. It did not turn. One of its blades pointed up into the sky.
-
-It was a little before half past nine.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · The little minus one**
-
-In 1813 John Herschel had a paper printed in the journal of the Royal Society in London. He needed a short sign for "the arc whose cosine is $e$", and he wrote $\cos^{-1}e$. He saw the danger at once and added a note: "This notation $\cos.^{-1}e$ must not be understood to signify $1/\cos.\,e$". Later he heard of a German, Bürmann, who had explained the same idea earlier. The sign has stayed, and it is on the keys of pocket calculators. So has the mistake against which the note was written.
-
-*Source: J. F. W. Herschel, Philosophical Transactions of the Royal Society 103, 1813, page 10; F. Cajori, "A History of Mathematical Notations", volume II, section 533, 1929.*
-:::
-
-::: card
-**Read on · A kettle that knows the height**
-
-*Hints to Travellers* was made by the Royal Geographical Society for people who went where the maps were empty. The second volume says how to measure the depth of snow with a walking stick, and what to do against snow blindness. It also describes a thermometer that one holds into the steam of boiling water. The higher one is, the less the air presses, and the less hot the water is when it boils. So one reads the rule backwards, from the warmth to the height. This thermometer has the name hypsometer. The book is old, and its medicine is too, so please do not follow all of its advice. It is free to read.
-
-*Source: E. A. Reeves (editor), "Hints to Travellers", volume II, tenth edition, Royal Geographical Society; Project Gutenberg, book 67668.*
-:::
-
-::: links
-**Next tale:** 7.1, *The Cork and the Stopwatch*. The wheel has broken, and the miller has figures which say that this was not possible.
-
-**Look back:** 6.1, *The Path Leaves Out No Height*. There they found out that there is a place. Now they also know which one, and that it is the only one before the flag.
-
-**A postcard from the station S12** (Geometry and Transformations): *"Dear Alice, we sell mirrors. Yesterday a customer read our bill in one of them, and now he wants us to pay him. Is that allowed? Edmund & Sons, Mirror Branch."*
-
-**In the Math3 Handbook:** N1, section 6.5, definition `def:strictly-monotone`, proposition `prop:int-injective-monotone`, theorem `thm:continuous-inverse`, example `ex:int-roots-inverse`, pitfall `pit:int-inverse-notation`.
-:::
+*Source: E. A. Reeves (editor), "Hints to Travellers, Scientific and General", vol. 2, Royal Geographical Society, 10th edition, 1921.*

@@ -31,8 +31,8 @@ The path of 6.1 and 6.4 is 3,200 m long on the map, with a post each 50 m. It is
 | 6.4 | Steep is not the same as bad: $\sqrt x$ is steep at 0 and one rope does it. An endless $x^2$ has no wall, and none does it | It is all about steepness | A table of four slopes |
 | 6.5 | An inverse reads the table from right to left. It exists when no value comes twice | Each table can be read backwards | The professor in the fog, and soup for three places |
 | 6.5 | Strictly increasing is enough. For a continuous function on an interval it is also necessary | One could go up and down and still never repeat a height | The hump, once more |
-| 6.5 | The graph of the inverse is the mirror image in the line $y=x$, so steep becomes flat | $f^{-1}$ is $1/f$ | A sheet that is folded at the diagonal |
-| 6.5 | The inverse is continuous too, if the path has no missing piece | This follows because the graph has no hole | The closed piece of path that nobody sees in the heights |
+| 6.5 | The graph of the inverse is the mirror image in the line $y=x$, so steep becomes flat | $f^{-1}$ is $1/f$ | Butter paper, folded at the diagonal |
+| 6.5 | The inverse is continuous too, if the path has no missing piece | This follows because the graph has no hole | A gorge whose level footbridge the river took away. The heights show no gap |
 | 6.5 | So each number not below 0 has an $n$th root, and it changes without a jump | Roots exist because a calculator shows them | $\sqrt[3]{10}$ and the equation $x^3+x=10$ |
 
 ## Own ways in and own endings
