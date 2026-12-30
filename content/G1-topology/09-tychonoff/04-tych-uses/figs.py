@@ -10,8 +10,8 @@ FILL = {'o': ORANGE, 'b': BLUE, 'w': '#ffffff', 'k': '#4a4a4a'}
 PEN = {'o': '#ffffff', 'b': '#ffffff', 'w': INK, 'k': '#ffffff'}
 TEXT = {
     'en': dict(
-        days=['Monday', 'Tuesday', 'Wednesday'], to='to door', door='door', orange='orange', blue='blue', left='only white is left', both='for both tiles',
-        k4='four pieces, each touches', k5='the three others',
+        days=['Monday', 'Tuesday', 'Wednesday'], to='to tile', door='door', orange='orange', blue='blue', left='only white is left', both='for both tiles',
+        k4='1, 2, 3, 4: each touches the rest',
         palace='the palace of all floors', cf='right on F', cg='right on G', cfg='right on F and G together', all='one floor in all sets',
         rule=['not alike', 'alike', 'at least one'], dark='dark', burn='burning', first='door 1', string='the string', gone='thrown away',
         road=[('Three mornings', 'right, and never the same'), ('Dead end', 'right, but no way on'), ('A palace of floors', 'each piece has a door'),
@@ -25,12 +25,12 @@ TEXT = {
                 'Ten doors with strings that get shorter: 1, a half, a third and so on',
                 'Six steps from the three mornings to the string']),
     'vi': dict(
-        days=['Thứ Hai', 'Thứ Ba', 'Thứ Tư'], to='tới cửa', door='cửa', orange='cam', blue='xanh', left='chỉ còn màu trắng', both='cho cả hai viên',
-        k4='bốn mảnh, mảnh nào cũng', k5='chạm ba mảnh kia',
+        days=['Thứ Hai', 'Thứ Ba', 'Thứ Tư'], to='tới viên', door='cửa', orange='cam', blue='xanh', left='chỉ còn màu trắng', both='cho cả hai viên',
+        k4='1, 2, 3, 4: hai mảnh nào cũng chạm nhau',
         palace='cung điện của mọi sàn nhà', cf='đúng trên F', cg='đúng trên G', cfg='đúng trên cả F và G', all='một sàn thuộc mọi tập',
         rule=['khác nhau', 'giống nhau', 'ít nhất một đèn sáng'], dark='tắt', burn='sáng', first='cửa 1', string='sợi dây', gone='bỏ đi',
         road=[('Ba buổi sáng', 'đều đúng, mỗi hôm mỗi khác'), ('Ngõ cụt', 'đúng mà không lát tiếp được'), ('Cung điện sàn nhà', 'mỗi mảnh một cửa'),
-              ('Một sàn cho tất cả', 'từ hữu hạn đến toàn bộ'), ('Cuốn sổ luật', 'cãi nhau luôn hữu hạn'), ('Trên sợi dây', 'Cantor và Hilbert')],
+              ('Một sàn cho tất cả', 'từ hữu hạn đến toàn bộ'), ('Cuốn sổ luật', 'chỗ cãi nhau luôn hữu hạn'), ('Trên sợi dây', 'Cantor và Hilbert')],
         titles=['Những viên gạch đầu tiên của ba sàn nhà, mỗi sàn hai hàng. Mỗi sàn bắt đầu bằng một màu khác, mũi tên cho biết sàn dài tới đâu',
                 'Bốn viên gạch. Viên 1 màu cam, viên 4 màu xanh. Viên 2 và viên 3 có dấu hỏi',
                 'Một sàn ghép bằng mảnh vỡ có bốn màu, trải ra ngoài khung. Một mảnh tròn nhỏ chạm ba mảnh khác',
@@ -114,11 +114,12 @@ def ballroom(t):
     s.dot(x, y, INK, 21)
     s.dot(x, y, FILL['k'], 18.5)
     s.add('</g>')
-    s.rect(14, 266, 268, 52, '#fff', INK, 1.5, r=8)
-    s.text(148, 288, t['k4'], size=15)
-    s.text(148, 308, t['k5'], size=15)
-    s.path(f'M282 280C340 270 {x - 60:.0f} {y + 60:.0f} {x - 18:.0f} {y + 16:.0f}', stroke='#fff', width=7)
-    s.path(f'M282 280C340 270 {x - 60:.0f} {y + 60:.0f} {x - 18:.0f} {y + 16:.0f}', stroke=INK, width=2.5)
+    s.text(x, y + 6, 4, '#fff', bold=True)
+    for i, c in enumerate(three):
+        px, py = (sum(p[k] for p in ring(*c)) / 6 for k in (0, 1))
+        s.text(px, py + 8, i + 1, PEN[paint[c]], size=22, bold=True)
+    s.rect(14, 286, 316, 32, '#fff', INK, 1.5, r=8)
+    s.text(172, 307, t['k4'], size=15)
     return s
 
 

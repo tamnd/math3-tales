@@ -3,7 +3,7 @@ from fractions import Fraction as F
 from itertools import product
 
 COLOURS = 'obw'                                   # orange, blue, white
-NIGHTS = {'mon': (0, 11), 'tue': (1, 27), 'wed': (2, 60)}   # where the pattern begins, and the door that the floor reaches
+NIGHTS = {'mon': (0, 11), 'tue': (1, 27), 'wed': (2, 60)}   # where the pattern begins, and the tile that the floor reaches
 DOORS = {'mon': 11, 'tue': 27, 'wed': 60}
 STATE = (1, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0)      # twelve lamps that keep the three rules of the book
 RULES = [((1, 2), lambda a, b: a != b), ((3, 7), lambda a, b: a == b), ((5, 8, 12), lambda a, b, c: a + b + c >= 1)]
@@ -68,6 +68,7 @@ if __name__ == '__main__':
         parts = sorted(piece(w) for w in product((0, 1), repeat=n))
         assert all(b - a == F(1, 3**n) for a, b in parts) and all(p[1] < q[0] for p, q in zip(parts, parts[1:], strict=False))
         assert all(parts[i + 1][0] - parts[i][1] >= F(1, 3**n) for i in range(len(parts) - 1))
+    assert F(2, 9) + F(2, 27) == F(24, 81) == piece(WORD)[0]
     # the palace of strings: with room n shrunk to 1/n, the doors after N add little: the sum of 1/n^2 for n > N is less than 1/N
     assert all(sum(1 / n**2 for n in range(big + 1, 20000)) < 1 / big for big in (1, 5, 10, 100))
     # The theorem on the whole floor is thm:tych-de-bruijn-erdos, the string is thm:tych-cantor-cube, and the four colours of a finite map are a known theorem
