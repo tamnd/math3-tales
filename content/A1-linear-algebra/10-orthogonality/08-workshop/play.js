@@ -1,9 +1,9 @@
 Tales.start('turn-mirror', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', RED = '#a65d5d', BLUE = '#2f6f9f', GOLD = '#b7791f', U = 36, X = 320, Y = 215;
   const POST = [3, 4], GOALS = [
-    { at: [5, 0], name: vi ? 'lối ra vườn' : 'the garden', short: vi ? 'lối ra vườn' : 'garden', tag: [vi ? 52 : 40, 34] },
+    { at: [5, 0], name: vi ? 'lối ra vườn' : 'the garden', short: vi ? 'lối ra vườn' : 'garden', tag: [vi ? 62 : 40, 38] },
     { at: [-5, 0], name: vi ? 'tủ để chổi' : 'the cupboard', short: vi ? 'tủ chổi' : 'cupboard', tag: [-40, 34] },
-    { at: [0, 5], name: vi ? 'hũ mứt mận' : 'the jar of plums', short: vi ? 'hũ mứt mận' : 'plums', tag: [vi ? -76 : -58, 2] },
+    { at: [0, 5], name: vi ? 'hũ mứt mận' : 'the jar of plums', short: vi ? 'hũ mứt mận' : 'plums', tag: [vi ? -90 : -58, 2] },
     { at: [4, 4], name: vi ? 'cái đèn' : 'the lamp', short: vi ? 'đèn' : 'lamp', tag: [48, 6] }];
   let turn = 80, goal = 0, verdict = false;
   const found = new Set();
