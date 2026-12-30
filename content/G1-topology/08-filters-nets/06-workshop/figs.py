@@ -8,7 +8,7 @@ RED = '#b3261e'
 TEXT = {
     'en': dict(
         m='row m', n='place n', hit='in the ring', miss='outside', named='the page (4, 4)', frame='all later pages', found='the page (4, 20)',
-        journals=['A', 'B', 'C'], under=['from page (10, 11) on', 'from page (5, 5) on', 'no page is good'],
+        journals=['A', 'B', 'C'], under=['from page (10, 11) on', 'from page (5, 5) on', 'no page wins'],
         left='a third: 9.9 cm', top='a third: 7.0 cm', first='upper left', second='lower right',
         kept='in the sieve', other='not in the sieve', empty='empty', shelf='found:', entry='entry', suitcase='the suitcase', more='. . .',
         titles=['A map of 25 rows with 25 pages. A frame begins at page (4, 4), and far to the right in it the page (4, 20) is red',
@@ -19,7 +19,7 @@ TEXT = {
                 'A long palace with towers in the snow, whose row of doors goes on to the right. In front a wheelbarrow full of keys and a suitcase']),
     'vi': dict(
         m='hàng m', n='ô thứ n', hit='trong vòng', miss='ngoài vòng', named='trang (4, 4)', frame='mọi trang đứng sau', found='trang (4, 20)',
-        journals=['A', 'B', 'C'], under=['kể từ trang (10, 11)', 'kể từ trang (5, 5)', 'không trang nào được'],
+        journals=['A', 'B', 'C'], under=['kể từ trang (10, 11)', 'kể từ trang (5, 5)', 'không có trang thắng'],
         left='một phần ba: 9,9 cm', top='một phần ba: 7,0 cm', first='trên bên trái', second='dưới bên phải',
         kept='trong rây', other='ngoài rây', empty='trống', shelf='đã tìm được:', entry='ghi số', suitcase='chiếc vali', more='. . .',
         titles=['Bản đồ 25 hàng, mỗi hàng 25 trang. Khung bắt đầu từ trang (4, 4), và trong khung, xa về bên phải, trang (4, 20) màu đỏ',
@@ -60,12 +60,18 @@ def refuted(t, num):
 
 
 def three(t, num):
-    s, u = Sheet(700, 270), 8
+    s, u = Sheet(700, 292), 8
     for k, (name, page) in enumerate((('A', (10, 11)), ('B', (5, 5)), ('C', None))):
         x0 = 22 + k * 228
         s.text(x0 + 100, 24, t['journals'][k], size=18, bold=True)
         chart(s, x0, 238, u, name, page)
-        s.text(x0 + 100, 260, t['under'][k], size=15)
+        for at, side in zip(page or (1, 1), 'mn', strict=True):
+            for i in sorted({1, at, SIDE}):
+                if side == 'm':
+                    s.text(x0 - 5, 238 - (i - .5) * u + 5, i, at='end', size=13)
+                else:
+                    s.text(x0 + (i - .5) * u, 254, i, size=13)
+        s.text(x0 + 100, 280, t['under'][k], size=15)
     return s
 
 
@@ -84,6 +90,20 @@ def quarters(t, num):
         s.line(x0 + a * w, y0 + (a + b / 2) * h, x0 + (a + b) * w, y0 + (a + b / 2) * h, GREY, 1.6)
         left, size = deeper, size / 2
     px, py = x0 + w / 3, y0 + h / 3
+    # the piece after four answers, larger, with the fifth answer in it
+    (a, b), (c4, d4) = CUTS[3], CUTS[4]
+    a, b, z = float(a), float(b), .4
+    x1, y1 = x0 + .55 * w, y0 + .56 * h
+    for q, p in (((a + b) * w + x0, a * h + y0), (x1 + z * w, y1)), ((a * w + x0, (a + b) * h + y0), (x1, y1 + z * h)):
+        s.line(*q, *p, GREY, 1.4, '3 4')
+    s.rect(x1, y1, z * w, z * h, '#fbe3cd', INK, 1.6)
+    e, g = (float(c4) - a) / b * z, float(d4) / b * z
+    s.rect(x1 + e * w, y1 + e * h, g * w, g * h, ORANGE, opacity=.5)
+    s.line(x1 + z / 2 * w, y1, x1 + z / 2 * w, y1 + z * h, GREY, 1.6)
+    s.line(x1, y1 + z / 2 * h, x1 + z * w, y1 + z / 2 * h, GREY, 1.6)
+    s.dot(x1 + (1 / 3 - a) / b * z * w, y1 + (1 / 3 - a) / b * z * h, BLUE, 5)
+    s.dot(x1 + 22, y1 + 20, ORANGE, 12)
+    s.text(x1 + 22, y1 + 25, 5, '#fff', size=14, bold=True)
     s.dot(px, py, BLUE, 5)
     s.line(px, y0 - 8, px, py, BLUE, 1.6, '4 4')
     s.line(x0 - 8, py, px, py, BLUE, 1.6, '4 4')
@@ -161,12 +181,19 @@ def palace(t, num):
     s.rect(0, 0, 700, 340, '#e9eff6')
     s.path('M0 212Q180 188 360 208T700 200V340H0Z', '#fff')
     s.rect(40, 118, 660, 92, SAND, INK, 2)
-    for x, w, h in ((40, 62, 88), (196, 50, 60), (352, 62, 96), (508, 50, 60), (650, 62, 88)):
+    towers = ((40, 62, 88), (196, 50, 60), (352, 62, 96), (508, 50, 60), (650, 62, 88))
+    for x, w, h in towers:
         s.rect(x, 118 - h + 30, w, h + 62, SAND, INK, 2)
         s.path(f'M{x - 6} {148 - h}L{x + w / 2} {148 - h - 44}L{x + w + 6} {148 - h}Z', BLUE, INK, 2)
         s.path(f'M{x + w / 2 - 10} {148 - h - 29}L{x + w / 2} {148 - h - 44}L{x + w / 2 + 10} {148 - h - 29}Q{x + w / 2} {148 - h - 23} {x + w / 2 - 10} {148 - h - 29}Z', '#fff', INK, 1)
-    for k in range(17):
-        x = 52 + k * 39
+    # the doors stand between the edges of the towers, so that no edge cuts a door
+    edges = [e for x, w, _ in towers for e in (x, x + w)]
+    doors = []
+    for a, b in zip(edges, edges[1:], strict=False):
+        some = round((b - a) / 38)
+        gap = (b - a - 24 * some) / (some + 1)
+        doors += [a + gap + i * (24 + gap) for i in range(some)]
+    for k, x in enumerate(doors):
         s.path(f'M{x} 210V174Q{x + 12} 158 {x + 24} 174V210Z', ORANGE if k % 3 == 1 else '#8a5a2b', INK, 1.6)
         s.dot(x + 18, 192, '#fff', 1.8)
     s.path('M0 214Q180 204 360 212T700 208V226Q520 220 360 226T0 224Z', '#fff')

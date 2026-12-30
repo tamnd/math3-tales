@@ -40,6 +40,7 @@ for name, entry in JOURNALS.items():
                 assert all(entry(p, q) < ring for p in range(m, m + 40) for q in range(n, n + 40))
 for r, page in zip(RINGS, ((4, 5), (10, 11), (20, 21)), strict=True):
     assert page in first('A', r) and sum(page) == 4 / r + 1
+assert (5, 4) in first('A', RINGS[0]) and (9, 12) in first('A', RINGS[1]) and outside('B', RINGS[2], 9, 9) == (9, 90)
 assert [first('B', r) for r in RINGS] == [[(2, 2)], [(5, 5)], [(10, 10)]]
 assert [first('C', r) for r in RINGS] == [[], [], []]
 A, B, C = JOURNALS.values()
