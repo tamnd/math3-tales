@@ -71,6 +71,12 @@ if __name__ == '__main__':
     assert [round(side(n), 4) for n in (1, 10, 100)] == [0.4142, 0.4881, 0.4988]
     assert all(0.5 - 1 / (8 * n) < side(n) < 0.5 for n in range(1, 2000))
     assert [side(10.0 ** k) for k in (8, 16, 17)] == [0.5, 2.0, 0.0]
+    # why the computer says 2 and 0: n * n + n is rounded before the root is taken
+    big, true = 10 ** 16, 10 ** 32 + 10 ** 16
+    kept = int(1e16 * 1e16 + 1e16)
+    assert len(str(true)) == 33 and 1.3e16 < kept - true < 1.4e16
+    assert (big * 100 + 116) ** 2 < kept * 10 ** 4 < (big * 100 + 117) ** 2 and float(big + 1) == big and float(big + 2) == big + 2
+    assert (big * 100 + 49) ** 2 < true * 10 ** 4 < (big * 100 + 50) ** 2 and 1e17 * 1e17 + 1e17 == 1e17 * 1e17
     # the postcards
     assert [float(card(k)) for k in (1, 8, 15)] == [64000, 500, 3.90625] and round(float(card(22)), 3) == 0.031
     # puzzles
@@ -86,5 +92,6 @@ if __name__ == '__main__':
     assert golden(6) == [1, 2, F(3, 2), F(5, 3), F(8, 5), F(13, 8)]
     phi = (1 + sqrt(5)) / 2
     g = golden(30)
+    assert [round(abs(float(a) - phi), 3) for a in g[1:3]] == [0.382, 0.118]
     assert all(abs(abs(b - phi) - abs(a - phi) / (a * phi)) < 1e-12 for a, b in zip(g, g[1:], strict=False))
     print('ok')

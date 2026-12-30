@@ -43,7 +43,7 @@ The place is an inn on the bank of a channel of the Long River, with the name At
 | 2.6 | Early terms can go the wrong way | What grows at first grows always | 0.5, 1, 1.125, 1, 0.78 |
 | 2.7 | $a_n \to \infty$: name how high, and I name the day | Small steps come to a stop | A lamp on a kite, $\sqrt{n}$ metres high |
 | 2.7 | Unbounded is not the same as going to infinity | High again and again is enough | The kite that comes down for tea |
-| 2.7 | $\infty$ is not a number and not a place | One can calculate with it | A harbour without a quay |
+| 2.7 | $\infty$ is not a number and not a place | One can calculate with it | As much sky above the lamp as before |
 | 2.7 | $1/a_n \to 0$ if $a_n \to \infty$, and back only for positive terms | It works back always | How big the lamp looks from the grass |
 | 2.7 | $\infty - \infty$ and $0 \cdot \infty$ have no fixed answer | $\infty - \infty = 0$ | Two kites, and three differences |
 | Workshop | One nearness without an answer is enough to say no | Bets with the page, on paper and in the play | The page takes the chair of the landlady |

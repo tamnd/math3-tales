@@ -138,7 +138,7 @@ Có điều ba hàng giảm theo những kiểu khác nhau. Vì $20+\frac{20}{n}
 
 Dãy số là một quy tắc có câu trả lời cho từng số 1, 2, 3, .... Câu trả lời có thể đến từ một công thức, từ số hạng liền trước, hoặc từ một lời mô tả. Thứ tự là một phần của dãy. Những số hạng đầu không quyết định dãy đi về đâu, và nói "mỗi lúc một gần" thì chưa chỉ ra được nơi ấy.
 
-Bà Palsev gõ chiếc tẩu rỗng vào thanh treo rèm. "Gần hơn thì chưa đủ," bà nói. "Bác muốn biết gần đến đâu." Trên tường cạnh bà có một tấm thẻ cũ lồng trong khung, và trên thẻ ghi một lời đánh cược về chính chuyện này. Liệu chữ "gần" có thể rõ ràng đến mức đem ra đánh cược được không?
+Bà Palsev gõ chiếc tẩu rỗng vào thanh treo rèm. "Gần hơn thì chưa đủ," bà nói. "Bác muốn biết gần đến đâu." Trên tường cạnh bà có một tấm thẻ cũ lồng trong khung, và trên thẻ ghi một lời cược về chính chuyện này. Liệu chữ "gần" có thể rõ ràng đến mức đem ra cược được không?
 
 ## Bí mật toán học
 

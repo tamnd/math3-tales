@@ -15,7 +15,7 @@ Tales.start('kitchen-bet', (box, lang) => {
   const rows = ROWS.map((r, k) => button(r.name, () => { row = k; open = false; }));
   const nears = NEAR.map((e, k) => button((vi ? 'gần hơn ' : 'nearer than ') + num(e, e < 1 ? 1 : 0) + ' m', () => { near = k; open = false; }));
   const days = [-100, -10, -1, 1, 10, 100].map(d => button((d < 0 ? '−' : '+') + Math.abs(d), () => { day = Math.min(MOST, Math.max(1, day + d)); open = false; }));
-  const bet = button(vi ? 'Đánh cược' : 'Bet', () => { if (!open && !wins()) plates++; open = true; });
+  const bet = button(vi ? 'Cược' : 'Bet', () => { if (!open && !wins()) plates++; open = true; });
   const wins = () => ROWS[row].best[near] > 0 && day >= ROWS[row].best[near];
   function draw() {
     const r = ROWS[row], e = NEAR[near], X = k => 118 + 32 * k, Y = v => 160 - 58 * v / e, kids = [], d = e < 1 ? 1 : 0;
@@ -39,10 +39,10 @@ Tales.start('kitchen-bet', (box, lang) => {
     if (!open) {
       say.textContent = vi ? `Ngày của bạn: ${day}. Từ ngày ấy trở đi, có phải đèn nào cũng cách mốc ${r.place} chưa tới ${want} m không?` : `Your day is ${day}. Is each lamp from that day on nearer to ${r.place} than ${want} m?`;
     } else if (wins()) {
-      const reason = row === 2 ? (vi ? ' Đèn nào cũng cách mốc 8 m. Hãy thử một độ gần khác.' : ' Each lamp is 8 m away. Now try another nearness.') : day === best ? (vi ? ' Đó là ngày sớm nhất thắng được.' : ' It is the earliest day that wins.') : (vi ? ' Có ngày sớm hơn cũng thắng.' : ' An earlier day wins too.');
+      const reason = row === 2 ? (vi ? ' Đèn nào cũng cách mốc 8 m. Hãy thử một khoảng cách khác.' : ' Each lamp is 8 m away. Now try another distance.') : day === best ? (vi ? ' Đó là ngày sớm nhất thắng được.' : ' It is the earliest day that wins.') : (vi ? ' Có ngày sớm hơn cũng thắng.' : ' An earlier day wins too.');
       say.textContent = (vi ? `Bạn thắng. Đèn ${day} cách mốc ${far} m, và về sau không đèn nào xa hơn.` : `You win. Lamp ${day} is ${far} m away, and no later lamp is farther.`) + reason + washed;
     } else {
-      const never = best ? '' : (vi ? ' Với hàng đèn này và độ gần này thì ngày nào cũng thua.' : ' For this row and this nearness each day loses.');
+      const never = best ? '' : (vi ? ' Với dãy đèn này và khoảng cách này thì ngày nào cũng thua.' : ' For this row and this distance each day loses.');
       say.textContent = (vi ? `Trang sách thắng. Đèn ${day} cách mốc ${far} m, chưa gần hơn ${want} m.` : `The page wins. Lamp ${day} is ${far} m away, and that is not nearer than ${want} m.`) + never + washed;
     }
   }
