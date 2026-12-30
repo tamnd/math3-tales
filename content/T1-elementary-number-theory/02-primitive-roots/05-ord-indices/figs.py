@@ -108,11 +108,19 @@ def fourth(t, num):
     s.arrow(left, base, left, 12, INK, 1.6)
     s.text(690, base + 42, t['stone'], at='end', bold=True, size=15)
     s.text(left + 10, 20, t['beat'], at='start', bold=True, size=15)
-    s.poly([(left + dx * a, base - dy * BIG[a]) for a in range(1, 101)], 'none', GREY, .6, 1, False)
     for a in range(1, 101):
         s.dot(left + dx * a, base - dy * BIG[a], BLUE, 3.4)
     for a in (2, 3, 4):
         s.dot(left + dx * a, base - dy * BIG[a], ORANGE, 6)
+    points = [(left + dx * a, base - dy * BIG[a]) for a in range(1, 101)]
+    for a, reach in ((3, 60), (2, 45), (4, 95)):         # a label in the free place that is nearest to its point
+        x, y, words = left + dx * a, base - dy * BIG[a], f'{t["stone"]} {a}: {t["beat"]} {BIG[a]}'
+        wide, spots = 8.3 * len(words), [(x + i, y - j) for i in range(14, reach + 200, 4) for j in range(4 if a == 3 else 14, 90, 4)]
+        free = [(p, q) for p, q in spots if not any(p - 7 < u < p + wide + 5 and q - 18 < v < q + 9 for u, v in points)]
+        p, q = min(free, key=lambda c: (c[0] - x) ** 2 + 2 * (c[1] - y) ** 2)
+        s.line(x + 5, y - 3, p - 4, q - 5, ORANGE, 1.4)
+        s.text(p, q, words, '#a8520a', at='start', size=14, bold=True)
+        points += [(p + i, q - 5) for i in range(0, int(wide), 8)]
     return s
 
 
@@ -131,7 +139,7 @@ def fifth(t, num):
         s.text(546, y + 20, f'{t["stone"]} {LEAPS[i]}', at='start', size=15)
     s.text(546, 320, f'{t["stone"]} {LEAPS[6]}', '#a8520a', at='start', size=16, bold=True)
     s.text(60, 354, f'{t["slip"]}: {t["stone"]}  ' + ', '.join(map(str, slip.values())), BLUE, at='start', size=15, bold=True)
-    s.text(546, 80, t['leap'], '#a8520a', at='start', size=15, bold=True)
+    s.text(546, 110, t['leap'], '#a8520a', at='start', size=15, bold=True)
     return s
 
 
