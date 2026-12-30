@@ -67,5 +67,9 @@ if __name__ == '__main__':
     propane = reduced([[3, 0, -1, 0], [8, 0, 0, -2], [0, 2, -2, -1]])
     assert propane[1] == [0, 1, 2] and [-row[3] * 4 for row in propane[0]] == [1, 5, 3]
     assert after(DIALS, (6, 4)) == (10, 16)
+    ways = {'ace': 5, 'adf': 7, 'be': 8}
+    assert all(sum(n for way, n in ways.items() if s in way) == FLOW[s] for s in STREETS)
+    assert [solve([([1, 1], 10), ([2, 2], 20)]), solve([([1, 1], 10), ([2, 2], 21)]), solve([([1, 1], 10), ([1, 2], 13)])] == ['endless', 'none', [7, 3]]
+    assert after(DIALS, (1, 1)) == (2, 3)
     print('square', [after(DIALS, p) for p in ((0, 0), (1, 0), (1, 1), (0, 1))], 'flat', [after(FLAT, p) for p in ((0, 0), (1, 0), (1, 1), (0, 1))])
     print('ok')

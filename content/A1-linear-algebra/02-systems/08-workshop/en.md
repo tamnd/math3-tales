@@ -3,29 +3,37 @@ title: The Workshop of the Scales
 form: 2
 ---
 
-Professor Abel had put five paper bags on the table in the laboratory and gone away, which he considered a form of teaching.
+Professor Abel had put five paper bags beside the kitchen scales in the laboratory and gone away, which he considered a form of teaching.
 
-Beside the bags lay a cake receipt, a town map without a town, and a tin of beans. Oliver looked into the tin, was disappointed, and put the lid back. There are three experiments here. The first one needs a finger, the second one needs the beans, and the third one needs somebody who can keep a secret. After them come ten puzzles.
+Beside the bags lay a cake receipt, a town map without a town, and a tin of beans. Oliver looked into the tin, was disappointed, and put the lid back. There are three experiments here, and for the second and the third you need another person. After them come ten puzzles.
 
 ## The laboratory
 
 ### How many price lists?
 
-You know the baker from tale 2.4, who never tells a price. One apple cake and one pear cake cost $10$ coins together. That is the first receipt, and it stays. The second receipt you may choose. Which prices fit both of them?
+You know such receipts from tale 2.4. These come from another shop, and nobody has asked this baker for a price yet. One apple cake and one pear cake cost $10$ coins together. That is the first receipt, and it stays. For the second one you have a choice of three:
+
+- two apple cakes and two pear cakes for $20$ coins,
+- two apple cakes and two pear cakes for $21$ coins,
+- one apple cake and two pear cakes for $13$ coins.
+
+Which prices fit both receipts?
 
 ::: {.play #cake-receipts}
-![Figure 1. Both receipts are lines. The point is a price list: 7 coins for an apple cake and 3 for a pear cake. It lies on both lines, so it fits both receipts.](figs/01-en.svg)
+![Figure 1. The first receipt with the third of the choices. Both receipts are lines. The point is a price list: 7 coins for an apple cake and 3 for a pear cake. It lies on both lines, so it fits both receipts.](figs/01-en.svg)
 
-**The baker's receipts.** Choose a second receipt. Guess first how many price lists fit: none, one, or infinitely many. Then move the point along the blue line and collect the lists that fit. On paper, draw the line $x+y=10$ on squared paper, with $x$ for the apple cake and $y$ for the pear cake. One player draws a second line. The other player says how many points lie on both, and names one if there is one.
+**The baker's receipts.** Choose a second receipt. Guess first how many price lists fit: none, one, or infinitely many. Then move the point along the blue line and collect the lists that fit. On paper, draw the line $x+y=10$ on squared paper, with $x$ for the apple cake and $y$ for the pear cake. One player draws the line of a second receipt. The other player says how many points lie on both, and names one if there is one.
 :::
 
-The point can also walk below nought. There a cake has a negative price, and the baker would pay you for taking it away. The equations have nothing against this. Only the baker has.
+With the first choice there are infinitely many price lists, because the second receipt only doubles the first. With the second choice there is none, for twice $10$ is not $21$. With the third there is exactly one: the second box has one pear cake more and costs $3$ coins more. So a pear cake costs $3$ and an apple cake $7$.
+
+The point can also walk below nought. There a cake has a negative price, and the baker would pay you for taking it away. The equations have nothing against this.
 
 ### Five bags of beans
 
-You need five paper bags, a pencil, some dry beans and a second person. Mark two bags with an $R$ for red, two with a $B$ for blue, and one with a $W$ for white. While you look out of the window, the other person fills the bags. Bags with the same letter must get the same number of beans.
+You need five paper bags, a pencil, some dry beans and a second person. Mark two bags with an $R$ for red, two with a $B$ for blue, and one with a $W$ for white. While you look out of the window, the other person fills the bags. Bags with the same letter must get the same number of beans, and on the kitchen scales you can test whether they weigh the same. Let $x$ be the number of beans in a red bag, $y$ in a blue one and $z$ in the white one.
 
-Now you may ask for three totals, for example "How many beans are in all the red bags together with the white one?" But each question must take in at least two bags, so that nobody can simply ask what is in a bag. Alice asked for these three.
+Now you may ask for three totals, for example "How many beans are in all the red bags together with the white one?" But each question must take in at least two colours, so that nobody can simply ask what is in a bag. Alice asked for these three.
 
 | Bags in the question | Equation | Beans |
 |---|---|---:|
@@ -47,7 +55,9 @@ Draw this map on a large sheet. It has five squares and six streets with arrows.
 
 ![Figure 3. The town with six streets. Each letter is the number of beans that walk along that street.](figs/03-en.svg)
 
-The second person thinks of numbers for the six streets that fit at every square, lays the beans on the streets and covers each street with a strip of paper. You want to know all six numbers. How many strips must you lift?
+First the second person needs numbers that fit at every square. For this, walk the beans one after the other along the arrows from $A$ to $E$, each on any way you like, and make a mark at each street that it uses. Say that $5$ beans take the way $a,c,e$, that $7$ take $a,d,f$ and that $8$ take $b,e$. Then $5+7=12$ beans have used street $a$, and $5+8=13$ have used street $e$. The numbers fit by themselves, because each bean that comes into a square also leaves it.
+
+The second person writes each number on its street and covers it with a strip of paper. You want to know all six numbers. How many strips must you lift?
 
 There are six unknowns, and each square gives an equation:
 
@@ -63,7 +73,7 @@ One of the five equations follows from the other four, as in the city of pipes. 
 
 But not any two. Suppose that $a=12$ is under the first strip. If you now lift $b$, you find $8$, and that was known, because $a+b=20$. Lift $c$ instead and find $5$. Then $d=12-5=7$, $e=8+5=13$ and $f=7$, and the town has no more secrets.
 
-There are four bad pairs: $a$ and $b$, $e$ and $f$, $d$ and $f$, $d$ and $e$. In each of them the two streets are the only ways between one part of the town and the rest. For $d$ and $e$, the squares $A$, $B$ and $C$ lie on one side, and $D$ and $E$ on the other. All twenty beans must cross over, so $d+e=20$, and after the first strip the second one tells you nothing new. For $d$ and $f$, the square $D$ is alone on its side. What walks in there walks out again, so $d=f$.
+Take $d$ and $e$, for example. The squares $A$, $B$ and $C$ lie on one side of these two streets, and $D$ and $E$ lie on the other. All twenty beans must cross over, so $d+e=20$, and after the first strip the second one tells you nothing new. Or take $d$ and $f$. What walks into the square $D$ walks out again, so $d=f$. There are four such bad pairs: $a$ and $b$, $e$ and $f$, $d$ and $f$, $d$ and $e$. In each of them the two streets are the only ways between one part of the town and the rest.
 
 ## Puzzles
 
@@ -125,8 +135,8 @@ There are four bad pairs: $a$ and $b$, $e$ and $f$, $d$ and $f$, $d$ and $e$. In
 |
 | One sack alone? Then you are done,
 |     Its weight is plain to see.
-| But nought and nought? There may be one
-|     Unknown that wanders free.
+| But nought and nought? Then look for one
+|     Whose weight may still be free.
 |
 | And nought upon the left-hand side
 |     With seven on the right?
@@ -138,9 +148,9 @@ There are four bad pairs: $a$ and $b$, $e$ and $f$, $d$ and $f$, $d$ and $e$. In
 
 Mr Edmund has his iron weights back, and he now weighs in one way only: first one sack of tea with one of cinnamon, and then two of tea with one of cinnamon. A sack of tea does not weigh the same in every delivery. So each ship brings him a new pair of numbers, and he works out the two sums again.
 
-The professor had watched this for a week. From a cupboard he took a small wooden box with four dials, and he set them to $1$, $1$, $2$ and $1$, the numbers of the sacks. Alice wrote $(6,4)$ on a slip of paper and pushed it in at one side. On the other side came out $(10,16)$. The box did what Mr Edmund did, only without sighing.
+The professor had watched this for a week. From a cupboard he took a small wooden box with four dials, and he set them to $1$, $1$, $2$ and $1$, the numbers of the sacks. Alice wrote $(6,4)$ on a slip of paper and pushed it in at one side. On the other side came out $(10,16)$, because the upper dials give $1\cdot6+1\cdot4=10$ and the lower ones $2\cdot6+1\cdot4=16$. The box did what Mr Edmund did, only without sighing.
 
-Then Oliver pushed in a drawing of a square, because he wanted to see what would happen. Out came a slanting one, a parallelogram. He turned the last dial from $1$ to $2$ and pushed the square in again. This time there was only a thin line on the paper, and the whole square had gone into it.
+Then Oliver pushed in a drawing of a square, because he wanted to see what would happen. Each point of a drawing is a pair of numbers too, and the box worked on all of them. The corner $(1,1)$ went to $(1+1,\,2+1)=(2,3)$. Out came a slanting square, a parallelogram. He turned the last dial from $1$ to $2$ and pushed the square in again. This time there was only a thin line on the paper, and the whole square had gone into it.
 
 ![Figure 4. The box with four dials. The first one makes a parallelogram from the square. In the second one only the last dial is different, and the square becomes a line.](figs/04-en.svg)
 

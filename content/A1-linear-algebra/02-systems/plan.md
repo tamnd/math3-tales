@@ -39,7 +39,7 @@ The question of the chapter comes from chapter 1: if we know where the mixture i
 | 2.6 | One equation follows from the others, so one flow is free. When in and out differ, there is no solution | | The table of the engineer |
 | 2.6 | The free part is water that runs round the ring | | Three maps |
 | 2.6 | A minus sign is a direction. Limits on the pipes cut the line of solutions | A negative answer is an error | The cross pipe |
-| 2.6 | One more measurement, but not each measurement helps. Electricity: the second law of Kirchhoff | | The water meter, the three lamps |
+| 2.6 | One more measurement, but not each measurement helps. Electricity: the second law of Kirchhoff | | The water meter |
 | 2.7 | Cost: count the operations, about 2n³/3. Double the size, 8 times the work | Twice as many equations take twice as long | The contest |
 | 2.7 | Why a cube: a pyramid of squares | | The tower of tiles |
 | 2.7 | Back substitution costs n², and a new right side costs little | | The second pile |

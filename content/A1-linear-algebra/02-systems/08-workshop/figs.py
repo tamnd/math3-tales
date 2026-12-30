@@ -13,7 +13,7 @@ TEXT = {
                 'A box with the dials 1, 1, 2, 1 makes a parallelogram from a square, and a box with 1, 1, 2, 2 makes a line']),
     'vi': dict(
         first='Hóa đơn thứ nhất', second='Hóa đơn thứ hai', a='T', p='L', coins='đồng', fits='7 và 3 khớp cả hai tờ', x='giá bánh táo', y='giá bánh lê',
-        bags=['D', 'X', 'T'], beans='hạt', enters='20 vào', leaves='20 ra', square='hình vuông', slanted='hình bình hành', thin='chỉ còn một đoạn',
+        bags=['Đỏ', 'Xanh', 'Trắng'], beans='hạt', enters='20 vào', leaves='20 ra', square='hình vuông', slanted='hình bình hành', thin='chỉ còn một đoạn',
         titles=['Hai đường x + y = 10 và x + 2y = 13 cắt nhau tại điểm (7; 3), bên cạnh là hai hóa đơn',
                 'Ba hàng túi: một đỏ, một xanh, một trắng có 12 hạt; hai đỏ thì 16 hạt; hai xanh thì 17 hạt',
                 'Năm quảng trường từ A đến E và sáu con phố từ a đến f có mũi tên, 20 vào ở A và 20 ra ở E',
@@ -42,7 +42,7 @@ def receipts(t, num):
 
 def bag(s, x, y, word, colour, opacity):
     s.path(f'M{x - 20} {y} L{x - 24} {y + 46} H{x + 24} L{x + 20} {y} L{x + 13} {y + 6} L{x + 6} {y} L{x} {y + 6} L{x - 6} {y} L{x - 13} {y + 6} Z', colour, INK, 1.8, opacity)
-    s.text(x, y + 33, word, size=17, bold=True)
+    s.text(x, y + 33, word, size=17 if len(word) == 1 else 14, bold=True)
 
 
 def beans(t, num):
@@ -83,12 +83,19 @@ def town(t, num):
     return s
 
 
+def pair(t, point):
+    """(1,2) in English and (1; 2) in Vietnamese."""
+    return f"({(',' if t['a'] == 'A' else '; ').join(map(str, point))})"
+
+
 def boxes(t, num):
     s = Sheet(700, 400)
     corners = ((0, 0), (1, 0), (1, 1), (0, 1))
     for top, dials, word, colour in ((14, DIALS, t['slanted'], BLUE), (208, FLAT, t['thin'], ORANGE)):
         s.poly([(60 + 36 * u, top + 100 - 36 * v) for u, v in corners], PALE, INK, 2)
-        s.text(78, top + 130, t['square'], size=15)
+        for (u, v), (x, y) in zip(corners, ((56, 118), (100, 118), (100, 56), (56, 56)), strict=True):
+            s.text(x, top + y, pair(t, (u, v)), size=14)
+        s.text(78, top + 140, t['square'], size=15)
         s.arrow(125, top + 82, 200, top + 82, INK, 2.5)
         s.rect(210, top + 15, 170, 134, '#d9b27c', INK, 2, r=8)
         for i, row in enumerate(dials):
@@ -105,7 +112,11 @@ def boxes(t, num):
             s.line(*out[0], *out[2], colour, 4)
         else:
             s.poly(out, colour, INK, 2, .4)
-        s.text(558, top + 135, word, at='start', size=15)
+        for corner in dict.fromkeys(after(dials, c) for c in corners):
+            x, y, left = x0 + k * corner[0], y0 - k * corner[1], corner in ((0, 0), (1, 2))
+            s.dot(x, y, colour, 4)
+            s.text(x - 9 if left else x + 9, y + 5, pair(t, corner), at='end' if left else 'start', size=14)
+        s.text(552, top + 150, word, at='start', size=15)
     s.line(30, 194, 670, 194, GREY, 1, '4 5')
     return s
 
