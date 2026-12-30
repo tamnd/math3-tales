@@ -3,7 +3,7 @@ title: Three Notes in the Lid
 form: 2
 ---
 
-The quicker test had been lying under Bernard's nose for forty years. In the lid of the suitcase there is a pocket for ties. Bernard owns no tie, so he had never looked into it. Alice did, and she found three notes in the faded ink of some earlier librarian. Each of them promised to tell whether a world can be packed, and none of them mentioned a customer with rugs that nobody has seen.
+The quicker test had been lying under Bernard's nose for forty years. In the lid of the suitcase there is a pocket for ties. Bernard owns no tie, so he had never looked into it. Alice did, and she found three notes in the faded ink of some earlier librarian. Each of them promised to tell whether a world can be packed, and two of them could do without a customer and his rugs.
 
 | Note | What one has to do | The world passes if |
 |---|---|---|
@@ -11,7 +11,7 @@ The quicker test had been lying under Bernard's nose for forty years. In the lid
 | The numbered rugs | Accept only covers with a rug number 1, a rug number 2 and so on | A few of the rugs are always enough |
 | The bookworm | Let a worm bite at place after place, one bite for each number | Some of its bites, in their order, always arrive somewhere |
 
-The word "always" stands in each note, so none of them is settled by one lucky try. Three words need care. The crowd **presses round** a point $p$ if in each open set over $p$ there is a guest besides $p$ itself. The bites **arrive** at $p$ if, whatever rug you lay over $p$, from some bite on all of them are under it. And from a list of bites one may leave out as many as one likes, as long as infinitely many remain and the order stays the same.
+The word "always" stands in each note, so none of them is settled by one lucky try. Three words need care. The crowd **presses round** a point $p$ if in each neighbourhood of $p$, that is, in each open set over $p$, there is a guest besides $p$ itself. The bites **arrive** at $p$ if, whatever rug you lay over $p$, from some bite on all of them are under it. And from a list of bites one may leave out as many as one likes, as long as infinitely many remain and the order stays the same.
 
 ![Figure 1. The three notes in the lid: a crowd, numbered rugs, and a bookworm.](figs/01-en.svg)
 
@@ -29,7 +29,7 @@ Cut the string in the middle, in thought. Infinitely many bites cannot all be mi
 | 7 | about 8 mm | infinitely many |
 | 10 | about 1 mm | infinitely many |
 
-The pieces lie one inside the other, and each of them has its ends. In a compact world such closed pieces have a point $p$ in common. Now take one bite from the first piece, a later one from the second, a still later one from the third, and so on. After ten halvings these bites are within one millimetre of $p$, after twenty within a thousandth of a millimetre. They arrive at $p$. The worm may be as wild as it likes, on this string it cannot avoid coming close to some point for ever.
+The pieces lie one inside the other, and each of them has its ends. In a compact world such closed pieces have a point $p$ in common. Now take one bite from the first piece, a later one from the second, a still later one from the third, and so on. After ten halvings these bites are within one millimetre of $p$, after twenty within a thousandth of a millimetre. They arrive at $p$. The worm may be as wild as it likes, on this string there is always a point near which it bites again and again, as near as you please.
 
 ![Figure 2. Halve the string and keep a half with infinitely many bites. The pieces close in on one point.](figs/02-en.svg)
 
@@ -49,27 +49,29 @@ On the string without its ends the worm can escape. It bites at $\frac12$, at $\
 |     Whatever else may please me.
 :::
 
-"Then we can burn the rugs!" said Oliver, who had carried most of them. Professor Abel took the matches from him. A test that agrees three times has been tested three times. In Topolia there are worlds without a ruler, and one must also try the notes on these.
+"Then we can burn the rugs!" said Oliver, who had carried most of them. Professor Abel took the matches from him. Three right answers are not yet a proof. In Topolia there are worlds without a ruler, and one must also try the notes on these.
 
 ## Shoes in boxes
 
 The first such world stood in the hall. It is a row of shoeboxes with the numbers $1,2,3$ and so on without end, and in each box there are a left shoe and a right shoe. An open set of this world consists of whole boxes: whoever takes one shoe has taken the other with it.
 
-Now a crowd of shoes comes together. It has at least one shoe in it, say the left one from box 5. Look at the right shoe from box 5. Each open set over it contains the whole box, and so it contains the left shoe. A guest besides the point itself is there, and that is all the first note asks. So the shoes press together round a point, although there are two of them in a box and an endless row of boxes outside. The first note says yes.
+Now a crowd of shoes comes together. It has at least one shoe in it, say the left one from box 5. Look at the right shoe from box 5. Each open set over it contains the whole box, and so it contains the left shoe. A guest besides the point itself is there, and that is all the first note asks. So the shoes press together round a point. It is a crowd of two, but the note does not count heads. The first note says yes.
 
-The second note says no. Let rug number 1 be box 1, rug number 2 be box 2, and so on. All together they cover the shoes, and no one can go home. **The crowd test is weaker than the test with the numbered rugs.**
+The second note says no. Let rug number 1 be box 1, rug number 2 be box 2, and so on. All together they cover the shoes, and none of them can be sent back. The third note says no as well, for if the worm takes one bite in each box, no bites arrive anywhere. **The crowd test is weaker than the test with the numbered rugs.**
 
 ![Figure 3. The shoeboxes. Each rug over the right shoe in box 5 also covers the left one.](figs/03-en.svg)
 
 ## The shelf that no list can finish
 
-After that one trusts at least the other two notes. But there is a shelf in the cellar of the library which is longer than it looks. Its books stand in a row, and between them there is dust, so that the whole is one unbroken line. In front of each book there are only so many books that one could number them all with $1,2,3$ and so on. Yet the shelf itself is so long that no list of this kind reaches all of its books, and it has no last one. That there is such a shelf is a theorem about very long orders, and I must leave out here how it is built.
+After that one trusts at least the other two notes. But there is a shelf in the cellar of the library which is longer than it looks. Its books stand in a row, and from each book to the next runs a piece of dusty board like a piece of string. After endlessly many books there comes another book, and there the row goes on.
 
-Send the worm there. It bites once for each number. In front of each bite there are only as many books as fit into a list, and all these lists together again fit into one list. So they do not use up the shelf, and there is a book $b$ behind all bites. The worm has spent its whole life in front of the book $b$. Up to $b$ the shelf behaves like a string with both ends, and this too I must ask you to believe. Therefore some of the bites arrive. The third note says yes, and the second note says yes as well.
+Three things about this shelf I must ask you to believe, for the proofs do not fit into this evening. The books in front of any one book can be numbered with $1,2,3$ and so on. All the books of the shelf together cannot, whatever list one tries, and there is no last one. And from its beginning up to any one book the shelf is like a string with both ends. The rest we can see for ourselves.
 
-And the rugs? A customer brings, for each place of the shelf, the rug "everything in front of this place". Each place lies in front of another one, so everything is covered. Now keep a few. The longest of them ends at some place, and from there on the shelf is bare. It does not go into the suitcase. A worm that bites only once for each number is too short-lived to notice.
+Send the worm there. It bites once for each number. The books in front of its first bite make a list, those in front of its second bite another one, and so on. These lists can be joined into one: write down the first book of list 1, then the second of list 1 and the first of list 2, then one more from each of the lists 1, 2 and 3, and no book is forgotten. One list does not use up the shelf. So there is a book $b$ behind all bites, and up to $b$ we are on a string with both ends. There some of the bites arrive. The third note says yes, and the second note says yes as well, because it follows from the third, as the next section shows.
 
-![Figure 4. All bites of the worm lie in front of one book b. But any few rugs leave the rest of the long shelf bare.](figs/04-en.svg)
+And the rugs? A customer brings, for each place of the shelf, the rug "everything in front of this place". Each place lies in front of another one, so everything is covered. Now keep a few. The longest of them ends at some place, and from there on the shelf is bare. It does not go into the suitcase. With one bite for each number the worm never comes far enough to notice.
+
+![Figure 4. After endlessly many books the row goes on, farther than any list. All bites of the worm lie in front of one book b, but any few rugs leave the rest of the shelf bare.](figs/04-en.svg)
 
 | World | The crowd | The numbered rugs | The worm | All rugs: compact? |
 |---|---|---|---|---|
@@ -78,11 +80,19 @@ And the rugs? A customer brings, for each place of the shelf, the rug "everythin
 | Shoeboxes | yes | no | no | no |
 | The long shelf | yes | yes | yes | no |
 
-Two halves of a pair of shoes and a shelf have thus cost the three notes their good name.
+A row of shoeboxes and one shelf have thus cost the three notes their good name.
 
 ## Who follows from whom
 
-The notes are not worthless, however. Some of the answers can be had from others. If a few are enough for whatever cover, then also for a numbered one, so each compact world passes the second note. In a moment we shall see that a world that passes the test of the worm passes the second note as well. And whoever passes the second passes the first. Here the reason is the same in short: if a crowd presses nowhere, take guests number 1, 2, 3 and so on from it, and let rug number $n$ be the whole world without the guests from number $n$ on. These rugs cover all, and no few of them do.
+The notes are not worthless, however. Some of the answers can be had from others.
+
+| A world that passes | also passes | because |
+|---|---|---|
+| all rugs | the numbered rugs | a numbered cover is a cover too |
+| the worm | the numbered rugs | the worm can bite where the first rugs leave the world bare |
+| the numbered rugs | the crowd | a crowd that presses nowhere gives rugs of which no few are enough |
+
+The last line is the shortest. Suppose that a crowd presses nowhere. Take guests number 1, 2, 3 and so on from it, and let rug number $n$ be the whole world without the guests from number $n$ on. This is an open set, for each of its points has a neighbourhood with no other guest in it. These rugs cover all, but the largest of any few still leaves guests bare.
 
 Now the worm. Suppose that a cover has the rugs number 1, 2, 3 and so on, and that no few of them are enough. Then the worm can take its first bite at a place that rug 1 leaves bare, its second at a place that the rugs 1 and 2 leave bare, and its bite number $n$ at a place that the first $n$ rugs leave bare. If the world passes the third note, some of the bites arrive at a point $p$. This $p$ lies under some rug, perhaps under rug number 40. So from some bite on all the chosen bites are under rug 40. But from bite number 40 on, each bite was made where rug 40 is not. That cannot be, so a few rugs were enough after all.
 
@@ -92,13 +102,13 @@ Even a compact world need not pass the test of the worm. The usual example is a 
 
 ## As soon as there is a ruler
 
-Then Alice laid Oliver's ruler on the table, and the quarrel was over. **In a world with a distance all four tests give the same answer.** So on the line, in the plane and in every world in which one can measure, the worm alone is enough. The reason goes in two steps, and in both of them the worm is the witness.
+Then Alice laid Oliver's ruler on the table, and the quarrel was over. **In a world with a distance, where a ruler tells for any two points how far apart they are, all four tests give the same answer.** So on the line, in the plane and in every world in which one can measure, the worm alone is enough. The reason goes in two steps, and in both of them the worm is the witness.
 
 First: whatever cover the customer brings, there is a coin of a certain size such that wherever you lay it, it lies completely under one rug. If not even the tiniest size worked, there would be a coin of size $\frac1n$ for each $n$ that fits under no rug, and the worm could bite at the middle of each. Some of the bites arrive at a point $p$. A rug lies over $p$, and it has some room there. A tiny coin close to $p$ fits into this room, and we had said that it fits nowhere.
 
 Second: a few coins of this size cover the world. Lay a coin, then a second whose middle is not yet covered, then a third, and go on. If this never ended, the middles would all be at least one coin radius apart, and no bites at such places could ever arrive. On our string of one metre, with coins that reach 5 cm to each side, one is finished after 21 coins at the latest. Now each coin lies under one rug. Take one such rug for each coin, and a few rugs cover the world.
 
-![Figure 6. Coins of one size cover the string. Each of them lies under one rug, so a few rugs are enough.](figs/06-en.svg)
+![Figure 6. Coins of one size cover the string. On the string a coin covers 5 cm to each side of its middle. Each coin lies under one rug, so a few rugs are enough.](figs/06-en.svg)
 
 ## The road so far
 
@@ -111,8 +121,8 @@ Without a ruler, the rugs have the last word. With a ruler, the worm knows as mu
 
 | The first is content with a crowd in a pack,
 | The second wants numbers on every rug's back,
-| The third sends a worm and it waits for the bite,
-| And each of them, one time or other, is right.
+| The third sends a worm and it waits for a bite,
+| And all three were fooled by a shelf in one night.
 |
 | But if in the world there's no ruler to find,
 | Then none of the three has the suitcase's mind.
@@ -137,7 +147,7 @@ A limit point of a set is a point $p$ for which each open set over $p$ contains 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Limit point compact | A crowd that must press somewhere | A first, weak test |
-| Countably compact | Rugs with numbers | The bridge between the others |
+| Countably compact | Rugs with numbers | Pass from the worm to the crowd |
 | Sequentially compact | The worm on the string with two ends | Find solutions as limits of better and better tries |
 | Shoeboxes | The other shoe is always there | See that the crowd test is too kind |
 | Long shelf | A worm that cannot reach the end | See that numbers $1,2,3,\dots$ may be too few |

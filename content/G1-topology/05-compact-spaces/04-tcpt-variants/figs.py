@@ -7,7 +7,7 @@ TEXT = {
     'en': dict(
         notes=[('The crowd', 'presses round a point'), ('The numbered rugs', 'a few are enough'), ('The bookworm', 'some bites arrive')],
         point='here they arrive', left='left', right='right', box='box', rug='a rug over the right shoe', guest='the guest',
-        bites='all bites', book='book b', few='a few rugs', bare='bare for ever',
+        bites='all bites', book='book b', few='a few rugs', bare='bare for ever', far='farther than any list', prod='an endless product',
         tests=['All rugs: compact', 'Numbered rugs', 'The worm', 'The crowd'], back='no way back: the long shelf', back2='no way back: the shoeboxes', key='An arrow means: whoever passes here passes there.',
         coins='coins of one size', rugs='rugs',
         road=[('Three notes', 'crowd, numbers, worm'), ('Halving', 'the worm arrives'), ('Shoeboxes', 'the crowd is weak'),
@@ -15,14 +15,14 @@ TEXT = {
         titles=['Three sheets of paper in the pocket of a suitcase lid: a crowd round a point, three numbered rugs, a worm with its bites',
                 'A string with many bites, halved four times. The kept pieces lie one inside the other and close in on a point',
                 'A row of shoeboxes with two shoes each. A dashed rug lies over the whole of box 5',
-                'A long line. All bites of the worm lie in front of book b. Below it three rugs that end, and behind them the shelf is bare',
+                'A long shelf. The books crowd towards a larger book, and after it the row starts again, many times. All bites of the worm lie in front of book b. Below it three rugs that end, and behind them the shelf is bare',
                 'Arrows from all rugs to the numbered rugs, from the worm to the numbered rugs, and from the numbered rugs to the crowd',
                 'A string under four rugs and twelve coins of the same size. Each coin has the colour of a rug that contains it',
                 'Six steps from the three notes to the ruler']),
     'vi': dict(
         notes=[('Đám đông', 'chen quanh một điểm'), ('Thảm đánh số', 'vài tấm là đủ'), ('Con mọt sách', 'một số miếng đi tới')],
         point='các miếng cắn đi tới đây', left='trái', right='phải', box='hộp', rug='tấm thảm phủ chiếc phải', guest='vị khách',
-        bites='mọi miếng cắn', book='cuốn b', few='vài tấm thảm', bare='để trống mãi',
+        bites='mọi miếng cắn', book='cuốn b', few='vài tấm thảm', bare='hở mãi', far='xa hơn mọi danh sách', prod='tích có vô số thừa số',
         tests=['Mọi bộ thảm: compact', 'Thảm đánh số', 'Con mọt', 'Đám đông'], back='không đi ngược được: kệ dài', back2='không đi ngược được: hộp giày', key='Mũi tên nghĩa là: qua được bên này thì qua được bên kia.',
         coins='đồng xu cùng một cỡ', rugs='thảm',
         road=[('Ba mẩu giấy', 'đám đông, thảm, mọt'), ('Chia đôi', 'con mọt đi tới nơi'), ('Hộp giày', 'phép đám đông yếu'),
@@ -30,7 +30,7 @@ TEXT = {
         titles=['Ba mẩu giấy trong túi của nắp vali: đám đông quanh một điểm, ba tấm thảm đánh số, con mọt với các miếng cắn',
                 'Sợi dây có nhiều miếng cắn, được chia đôi bốn lần. Các đoạn giữ lại lồng vào nhau và khép dần vào một điểm',
                 'Dãy hộp giày, mỗi hộp hai chiếc. Một tấm thảm nét đứt phủ trọn hộp 5',
-                'Một đường dài. Mọi miếng cắn của con mọt nằm trước cuốn b. Bên dưới có ba tấm thảm hết giữa chừng, sau đó kệ để trống',
+                'Một cái kệ dài. Sách dồn dần về một cuốn lớn, rồi sau cuốn ấy hàng sách lại bắt đầu, nhiều lần như thế. Mọi miếng cắn của con mọt nằm trước cuốn b. Bên dưới có ba tấm thảm hết giữa chừng, sau đó kệ bị hở',
                 'Mũi tên từ mọi bộ thảm sang thảm đánh số, từ con mọt sang thảm đánh số, và từ thảm đánh số sang đám đông',
                 'Sợi dây dưới bốn tấm thảm và mười hai đồng xu cùng cỡ. Mỗi đồng xu mang màu của một tấm thảm chứa trọn đồng ấy',
                 'Sáu bước từ ba mẩu giấy đến cây thước']),
@@ -84,7 +84,7 @@ def lid(t, num):
 
 
 def halving(t, num):
-    s = Sheet(700, 326)
+    s = Sheet(700, 340)
     pieces, chosen = halve([wild(n) for n in range(20000)], 4)
     def at(x):
         return 100 + 500 * float(x)
@@ -132,20 +132,24 @@ def shoes(t, num):
 
 
 def shelf(t, num):
-    s = Sheet(700, 316)
-    y = 96
+    s = Sheet(700, 326)
+    y = 104
     s.line(40, y, 640, y, INK, 5)
     s.arrow(600, y, 684, y, INK, 5, head=16)
     s.dot(40, y, INK, 7)
-    for k, x in enumerate((60, 84, 108, 132, 156, 180, 204, 228, 252, 276, 330, 364, 398, 432, 466, 500, 534, 568, 602)):
-        s.rect(x, y - 36 - 6 * (k % 3), 13, 36 + 6 * (k % 3), ('#c9a26d', '#a9b7c9', '#d9c7a3')[k % 3], INK, 1.2)
-    s.rect(304, y - 56, 16, 56, ORANGE, INK, 1.5)
-    s.text(312, 30, t['book'], bold=True)
+    for g in range(6):
+        start = 52 + 92 * g
+        for k in range(9):
+            left, right = (start + 76 * (1 - .66 ** j) for j in (k, k + 1))
+            s.rect(left, y - 34 - 5 * (k % 3), .62 * (right - left), 34 + 5 * (k % 3), ('#c9a26d', '#a9b7c9', '#d9c7a3')[k % 3], INK, 1)
+        s.rect(start + 77, y - 56, 11, 56, ORANGE if g == 2 else '#8b7355', INK, 1.5)
+    s.text(318, 38, t['book'], bold=True)
+    s.text(690, 38, t['far'], at='end', size=15)
     for k in range(1, 15):
-        bite(s, 292 - 230 / k ** .8, y)
+        bite(s, 298 - 236 / k ** .8, y)
     worm(s, 270, y + 34, .7)
-    s.line(44, y + 44, 300, y + 44, BLUE, 2)
-    for x in (44, 300):
+    s.line(44, y + 44, 308, y + 44, BLUE, 2)
+    for x in (44, 308):
         s.line(x, y + 38, x, y + 50, BLUE, 2)
     s.text(172, y + 64, t['bites'], bold=True)
     for k, end in enumerate((220, 380, 460)):
@@ -168,6 +172,8 @@ def map_(t, num):
     s.arrow(350, 188, 350, 228, INK, 3)
     s.text(226, 158, t['back'].split(': ')[0] + ':', at='end', size=14)
     s.text(226, 176, t['back'].split(': ')[1], at='end', size=14)
+    s.text(474, 158, t['back'].split(': ')[0] + ':', at='start', size=14)
+    s.text(474, 176, t['prod'], at='start', size=14)
     s.text(366, 214, t['back2'], at='start', size=14)
     s.text(350, 326, t['key'], size=15)
     return s
