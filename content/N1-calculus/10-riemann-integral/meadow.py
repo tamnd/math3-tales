@@ -126,4 +126,5 @@ def flow(s, boxes, arrows, w=196, h=66):
             s.arrow(x + shift, low, u - shift, v - 5 if v > y else v + h + 5, INK, 2)
 
 
-__all__ = ['BLUE', 'DARK', 'F', 'GRASS', 'GREY', 'INK', 'ORANGE', 'RUST', 'SAND', 'TENS', 'WATER', 'Field', 'big', 'depth', 'equal', 'flow', 'garden', 'inside', 'key', 'outside', 'whole']
+__all__ = ['BLUE', 'DARK', 'F', 'GRASS', 'GREY', 'INK', 'ORANGE', 'RUST', 'SAND', 'TENS', 'WATER', 'Field',
+           'big', 'depth', 'equal', 'flow', 'garden', 'inside', 'key', 'outside', 'whole']

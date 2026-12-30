@@ -4,7 +4,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from meadow import BLUE, DARK, GRASS, INK, ORANGE, RUST, WATER, Field, big, depth, flow, garden, key
+from meadow import BLUE, DARK, GRASS, INK, ORANGE, RUST, Field, depth, flow, garden, key
 from sheet import Sheet, both
 from sums import ALL, BAD, RED, WHITE
 
