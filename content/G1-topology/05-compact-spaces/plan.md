@@ -47,8 +47,8 @@ The question of the chapter: how can a suitcase with a finite size hold a world 
 | 5.6 Proper | A map is proper if each compact set comes from a compact set | A continuous map also pulls compact sets back | The machines that return the books |
 | 5.6 | It is asked of every compact set | One suitcase is enough | The machine 1/(1+x²) passes with [0.1, 1] and fails with [0, 1] |
 | 5.6 | Proper means: what goes to infinity comes out at infinity | Proper means that the machine is one to one | The knot goes to the knot |
-| 5.6 | A proper map to a locally compact Hausdorff space is closed. Compact fibres alone are not enough | A closed set always comes out closed | The machine 2^x, which drops the place 0 |
-| 5.6 | Use: a proper function that never goes below 0 has a lowest value, two proper maps in a row are proper | It is only a word | The lowest point of a valley |
+| 5.6 | A proper map to a locally compact Hausdorff space is closed. Compact fibres alone are not enough | A closed set always comes out closed | The machine 2^x, which drops the place 0, and a rug over the place 3 for the machine x² |
+| 5.6 | Use: a proper function that never goes below some fixed number has a lowest value, two proper maps in a row are proper | It is only a word | The lowest point of a valley |
 
 ## The scenes and the endings
 

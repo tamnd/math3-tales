@@ -7,7 +7,7 @@ One can, but first somebody has to move the jam. Behind the reading room Bernard
 
 Real rugs are too large for a kitchen table. So Alice cut up last week's newspaper, and each strip of paper was a rug. This page tells you what they did that evening, so that you can do it too.
 
-![Figure 1. The kitchen behind the reading room. The string lies on the table, and the tin stands beside Bernard.](figs/01-en.svg)
+![Figure 1. The kitchen behind the reading room. The jam has moved up to the cups, the string lies on the table, and the tin stands beside Bernard.](figs/01-en.svg)
 
 ## The laboratory
 
@@ -54,7 +54,11 @@ These are four strips, so he won six biscuits. Nobody can do better. No strip li
 
 With ten strips the suitcase always closes, because ten is already a finite number. The suitcase is tested only by a customer who may bring infinitely many. In the next round Oliver was the customer, and he wanted the whole tin. One cannot cut infinitely many strips. But one can write a rule on a card.
 
-So the game is now played with a pencil. The customer names a world and writes a rule for his rugs, and together they must cover this world. The librarian names the few that he keeps. Then the customer has to show him a bare place, or lose.
+So the game is now played with a pencil.
+
+1. The customer names a world and writes on a card which rugs he brings. Together they must cover this world.
+2. The librarian reads the card and names the few rugs that he keeps.
+3. If the customer can now show a bare place, he gets a biscuit. If he cannot, the librarian gets it.
 
 | World | What the card says | The librarian keeps | Bare |
 |---|---|---|---|
@@ -63,9 +67,9 @@ So the game is now played with a pencil. The customer names a world and writes a
 | The endless line | Rug number $n$ goes from $-n$ to $n$ | numbers 1 to 1000 | the place $1000$ |
 | String with both its ends | Rug number $n$ as above, one rug over $0$ up to $\frac1{50}$, one rug over $1$ | number 50 and the two others | nothing |
 
-The first two cards belong to the same world. The first customer was kind, and that does not help the string at all. **One lost game keeps a world out, for the rule is asked of every card that anybody can write.**
+The first two cards belong to the same world. The first customer was kind. The second was not, and his card decides. **One card on which the librarian must lose, whatever he keeps, is enough to keep a world out, for the rule is asked of every card that anybody can write.**
 
-The last card annoyed Oliver. He was sure that his rug over $0$ had only been too long. He might make it as short as he liked, said Alice, and she would still close the suitcase with three rugs. Now you are the librarian. The rug over $0$ ends at $\frac1{10}$. Which is the first of the numbered rugs that closes the gap? Say a number, and then try it.
+The last card annoyed Oliver. He was sure that his rug over $0$ had only been too long. He might make it as short as he liked, said Alice, and she would still close the suitcase with three rugs. Now you are the librarian. The rug over $0$ ends at $\frac1{10}$, and rug number $n$ still goes from $\frac1{n+1}$ to $1$. Which is the first of the numbered rugs that closes the gap? Say a number, and then try it.
 
 ::: {.play #last-rug}
 ![Figure 4. The rug over 0 ends at 1/10, and rug number 9 begins at 1/10. Below, the beginning of the string is drawn five times larger. One point is bare.](figs/04-en.svg)
@@ -81,7 +85,7 @@ On paper: rug number $n$ begins at $\frac1{n+1}$. Write this fraction beside the
 | $\frac1{200}$ | 199 | the point $\frac1{200}$ | 200 |
 | There is no such rug, for $0$ has been taken off | any $n$ | everything up to $\frac1{n+1}$ | none |
 
-Most people say $9$ the first time. Oliver filled the back of the card with noughts and made his rug shorter than a hair is thick. Alice read the card and named a very large number, and again there were three rugs. The shorter he made his rug, the larger was her number, but she never needed a fourth. If $0$ is there, some rug must cover it, and this rug always reaches a little way along the string. That little way is all she needs. (This was one kind of card. For all the others there is Alice's walk with the green pencil.)
+It is tempting to say $9$, but there the two edges only touch. Oliver filled the back of the card with noughts and made his rug shorter than a hair is thick. Alice read the card and named a very large number, and again there were three rugs. The shorter he made his rug, the larger was her number, but she never needed a fourth. If $0$ is there, some rug must cover it, and this rug always reaches a little way along the string. That little way is all she needs. (This was one kind of card. For all the others there is Alice's walk with the green pencil.)
 
 ### Third experiment: the endless line on the rim of a cup
 
@@ -91,7 +95,7 @@ You need a cup, a large sheet of paper, a ruler and a pencil. Bernard's cup is $
 2. Make dots on the line at $8$, $16$ and $24$ cm from the foot, to the right and to the left.
 3. Lay the ruler from the top to each of the dots, and mark the place where it crosses the rim.
 
-This is the lamp from the tale of the ribbon. There the line went through the middle of the ring. Here it runs along below, and that only sends the shadows twice as far. Each dot of the line has its own mark on the rim. Now guess. The whole rim measures $25.1$ cm. How much of it is left for everything that lies more than $80$ cm away, on both sides together?
+This is the lamp from the tale of the ribbon. There the line went through the middle of the ring. Here it runs along below, twice as far from the lamp, so the ruler also meets it twice as far out. Nothing else changes. Each dot of the line has its own mark on the rim. Now guess. The whole rim measures $25.1$ cm. How much of it is left for everything that lies more than $80$ cm away, on both sides together?
 
 | The dot is so far from the foot | From its mark along the rim to the top |
 |---:|---:|
@@ -102,13 +106,15 @@ This is the lamp from the tale of the ribbon. There the line went through the mi
 | 80 cm | 0.8 cm |
 | 8 m | 0.8 mm |
 
-![Figure 5. A cup on the line. The dots run away to the right, and their marks on the rim come near to the top.](figs/05-en.svg)
+![Figure 5. A cup on the line. Only the dots on the right are drawn. They run away, and their marks on the rim come near to the top.](figs/05-en.svg)
 
 It is $0.8$ cm on each side, $1.6$ cm together. On this scrap of rim there is room for the rest of the kitchen, for the street, for the sea, and for all that comes after it. Oliver did not believe it. He took the pencil and drew the line on, over the floor, through the door and down the corridor, until he had gone eight metres. When he came back and laid a long thread from his last dot to the top of the cup, it crossed the rim under the thick dot that Alice had made for the knot.
 
-Now take a small arc round the top, as small as you like. The dots of the line whose marks lie outside this arc end somewhere on the right and somewhere on the left, and both end points belong to them. So the arc leaves only a compact piece of the line bare. Such arcs are the rugs over the knot.
+Now take a small arc round the top, as small as you like. A dot whose mark lies outside this arc cannot be very far away. All these dots together form a piece of the line with both its ends. So the arc leaves only a compact piece of the line bare. Such arcs are the rugs over the knot.
 
 ## Puzzles
+
+Puzzles 1, 3 and 4 are quick. Puzzles 2, 5 and 9 need a little patience, and 6, 7 and 8 are the hard ones.
 
 1. Five worlds come to the desk. Which of them go into the suitcase? (a) The rim of a cup. (b) The plane without one point. (c) The points $1,\frac12,\frac13,\frac14$ and so on. (d) The same points together with $0$. (e) All points $(x,y)$ of the plane with $0\le x\le1$ and any $y$ at all.
 2. Take a strip of paper $32$ cm long, close your eyes and tap $33$ dots on it. Show that some two of them are at most $1$ cm apart, without measuring anything. Fold the strip.
@@ -128,9 +134,9 @@ Now take a small arc round the top, as small as you like. The dots of the line w
 3. None. The whole number $n$ lies under rug number $n$ and under no other. This customer is as mean as one can be.
 4. Two parts, yes. Any cover of the whole covers the first part, and a few rugs are enough for it, and a few others for the second part. A few and a few are still a few. With infinitely many parts, no: each point by itself is compact, and the endless line is made of points.
 5. The aisle is narrowest at the ceiling, where there are $\frac1{10}$ metres on each side. So a ladder of $20$ cm still touches, but any narrower one goes through. Without a ceiling, no ladder will do, for at $7$ metres there are only $2$ cm on each side, and it goes on like this.
-6. All eight. The resident $a$ has a lamp that does not light $b$ and another that does not light $c$. What both of them light is $a$ alone, and it is an open set. The same is true of $b$ and $c$. So each resident has a rug of his own, and from these one gets every part.
-7. A ring, yes: wind the line round it again and again. The line, no: what a continuous machine makes of a compact world is compact.
-8. The first. Far away on both sides $x^2-10x$ climbs above every height, so there is a lowest value, just as in the valley. (It is $-25$, at the place $5$.) The second machine puts all books between $-\frac12$ and $\frac12$, so one compact order is answered by everybody.
+6. All eight. The resident $a$ has a lamp that does not light $b$ and another that does not light $c$. What both of them light is $a$ alone. This is a rug of the shop too, for what two rugs both cover is always a rug. The same is true of $b$ and $c$. So each resident has a rug of his own, and from these one gets every part.
+7. A ring, yes: wind the line round it again and again, each metre of line on one metre of rim. Then points that are near on the line are near on the ring, so the machine is continuous. The line, no: what a continuous machine makes of a compact world is compact.
+8. The first. Far away on both sides $x^2-10x$ climbs above every height. At the place $0$ it has the height $0$, and the places that are no higher form a compact piece. In this piece there is a lowest value, just as in the valley. (It is $-25$, at the place $5$.) The second machine puts all books between $-\frac12$ and $\frac12$, so one compact order is answered by everybody.
 9. One string of two metres with both its ends. The knot sits in the middle, where the two lost ends are tied together. The two ends that remained are its ends.
 :::
 
@@ -157,15 +163,15 @@ Under the table she wrote what the six tales have in common. Among infinitely ma
 | There's always someone at the door
 |     When you had thought them past.
 |
-| But take a few. Then there is one
-|     That's smaller than the rest,
-| And one at which the work is done,
-|     And one that reaches best.
+| But take a few and lay them straight:
+|     The smallest can be found,
+| The last one in will shut the gate,
+|     With no one else around.
 |
-| So let them come with all their rugs,
+| So let them bring what rugs they own,
 |     By cartload and by pack.
-| We'll keep a few, and fill our mugs,
-|     And send the others back.
+| A few can do the job alone.
+|     We send the others back.
 :::
 
 By then the tin was empty. Oliver turned it upside down and looked for the smallest crumb. There was one, because there were only a few.

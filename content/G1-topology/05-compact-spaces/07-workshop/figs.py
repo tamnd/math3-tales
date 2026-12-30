@@ -8,22 +8,22 @@ from sums import BEST, CUP, LONG, STRIPS, TRAP
 RED, GREEN, WOOD = '#c8372d', '#398d76', '#c9a573'
 TEXT = {
     'en': dict(
-        tin='BISCUITS', oliver='Oliver keeps A, D, G, I', bernard='Bernard keeps A, D, F, I', point='13 is bare', none='nothing is bare', big='five times larger', bare='the point 1/10 is bare',
+        tin='BISCUITS', jam='JAM', oliver='Oliver keeps A, D, G, I', bernard='Bernard keeps A, D, F, I', point='13 is bare', none='nothing is bare', big='five times larger', bare='the point 1/10 is bare',
         zero='the rug over 0', nine='rug number 9', one='the rug over 1', top='top: the knot', foot='foot', rim='marks on the rim', red='red house', yellow='yellow house', district='districts',
-        titles=['A kitchen with a long table. A string and strips of paper lie on it. Oliver looks at the tin, Bernard stands beside it, and Alice lays the strips',
+        titles=['A kitchen with a long table. A string and strips of paper lie on it. Oliver looks at the tin, Bernard stands beside it, and Alice lays the strips. A jar of jam stands beside the cups on the shelf',
                 'Ten strips, A to J, over a string from 0 to 24. Their edges are dashed',
                 'Two strings with four strips each. Above, the point 13 is bare. Below, nothing is bare',
                 'The string from 0 to 1 with three rugs, and its beginning five times larger. The rug over 0 ends at 1/10, where rug number 9 begins',
-                'A circle stands on a line. Rulers go from its top to dots at 8, 16, 24 and 32 centimetres and cross the rim',
+                'A circle stands on a line. Rulers go from its top to dots at 8, 16 and 24 centimetres on the right and cross the rim',
                 'A postman with two letters before a red house and a yellow house. Three dashed frames surround both houses together']),
     'vi': dict(
-        tin='BÁNH QUY', oliver='Oliver giữ A, D, G, I', bernard='Ông Bernard giữ A, D, F, I', point='hở điểm 13', none='không hở chỗ nào', big='phóng to 5 lần', bare='hở điểm 1/10',
+        tin='BÁNH QUY', jam='MỨT', oliver='Oliver giữ A, D, G, I', bernard='Ông Bernard giữ A, D, F, I', point='hở điểm 13', none='không hở chỗ nào', big='phóng to 5 lần', bare='hở điểm 1/10',
         zero='tấm ở điểm 0', nine='tấm số 9', one='tấm ở điểm 1', top='đỉnh: nút thắt', foot='chân', rim='các vạch trên vành', red='nhà đỏ', yellow='nhà vàng', district='các khu',
-        titles=['Gian bếp có chiếc bàn dài. Trên bàn là sợi dây và những dải giấy. Oliver nhìn hộp bánh, ông Bernard đứng cạnh, Alice đang trải giấy',
+        titles=['Gian bếp có chiếc bàn dài. Trên bàn là sợi dây và những dải giấy. Oliver nhìn hộp bánh, ông Bernard đứng cạnh, Alice đang trải giấy. Lọ mứt đứng cạnh những cái cốc trên giá',
                 'Mười dải giấy từ A đến J trên sợi dây từ 0 đến 24. Mép dải kẻ nét đứt',
                 'Hai sợi dây, mỗi sợi có bốn dải giấy. Ở trên hở điểm 13. Ở dưới không hở chỗ nào',
                 'Sợi dây từ 0 đến 1 với ba tấm thảm, và đoạn đầu phóng to 5 lần. Tấm ở điểm 0 dừng ở 1/10, đúng chỗ tấm số 9 bắt đầu',
-                'Đường tròn đứng trên đường thẳng. Các đường kẻ từ đỉnh tới những chấm 8, 16, 24 và 32 xen-ti-mét cắt vành tròn',
+                'Đường tròn đứng trên đường thẳng. Các đường kẻ từ đỉnh tới những chấm 8, 16 và 24 xen-ti-mét ở bên phải cắt vành tròn',
                 'Bác đưa thư cầm hai lá thư trước nhà đỏ và nhà vàng. Ba khung nét đứt đều bao cả hai nhà']),
 }
 
@@ -42,7 +42,11 @@ def kitchen(t, num):
     s = Sheet(700, 330)
     s.rect(10, 10, 680, 280, SAND)
     s.line(10, 290, 690, 290, INK, 2)
-    s.line(230, 76, 470, 76, WOOD, 8)
+    s.line(230, 76, 536, 76, WOOD, 8)
+    s.rect(488, 32, 40, 40, '#b8324a', INK, 1.5, 5)
+    s.rect(485, 25, 46, 10, '#f2e3c4', INK, 1.5, 3)
+    s.rect(491, 44, 34, 18, '#fff', r=2)
+    s.text(508, 57, t['jam'], size=12, bold=True)
     for i, c in enumerate(('#8fb3d9', '#e3a45c', '#8db28f', '#d58b94', '#8fb3d9')):
         x = 252 + 46 * i
         s.path(f'M{x} 46H{x + 24}V62Q{x + 24} 72 {x + 14} 72H{x + 10}Q{x} 72 {x} 62Z', c, INK, 1.5)
@@ -66,7 +70,7 @@ def ten(t, num):
     def at(v):
         return 74 + 23 * v
     for i, (name, (a, b)) in enumerate(STRIPS.items()):
-        lay(s, at(a), at(b), 46 + 25 * i, ORANGE if name == 'E' else BLUE, 20, .25, name)
+        lay(s, at(a), at(b), 46 + 25 * i, BLUE, 20, .25, name)
     y = 302
     for v in range(LONG + 1):
         s.line(at(v), y - (9 if v % 4 == 0 else 5), at(v), y + (9 if v % 4 == 0 else 5), INK, 1.5)
@@ -134,13 +138,13 @@ def last(t, num):
 
 def cup(t, num):
     s = Sheet(700, 290)
-    u, cx, y = 15.6, 104, 240
+    u, cx, y = 22, 112, 240
     r = CUP * u
     s.add(f'<circle cx="{cx}" cy="{y - r:.1f}" r="{r}" fill="{BLUE}" fill-opacity=".08" stroke="{BLUE}" stroke-width="5"/>')
     s.arrow(cx, y, 694, y, INK, 3)
     s.arrow(cx, y, 6, y, INK, 3)
     top = y - 2 * r
-    for x in (8, 16, 24, 32):
+    for x in (8, 16, 24):
         far = 2 * atan(x / (2 * CUP))
         s.line(cx, top, cx + u * x, y, ORANGE, 1.8)
         s.dot(cx + r * sin(far), y - r + r * cos(far), BLUE, 7)
@@ -152,7 +156,7 @@ def cup(t, num):
     s.add(f'<circle cx="{cx}" cy="{top:.1f}" r="11" fill="none" stroke="{INK}" stroke-width="1.8"/>')
     s.text(cx - 8, top - 22, t['top'], bold=True)
     s.text(cx + 210, top - 6, t['rim'], BLUE, at='start', bold=True)
-    s.arrow(cx + 204, top - 8, cx + 74, top + 30, BLUE, 1.8)
+    s.arrow(cx + 204, top - 8, cx + 82, top + 30, BLUE, 1.8)
     return s
 
 
