@@ -139,7 +139,6 @@ def share(t, num):
         s.text(p(k, 0)[0], 328, '10' + ''.join('⁰¹²³⁴⁵⁶⁷⁸⁹'[int(d)] for d in str(round(log10(x)))), size=16)
     s.text(p(2, 0)[0], p(0, 45)[1], t['up'], at='start', size=16, bold=True)
     s.text(p(.4, 0)[0], p(0, 26)[1], num(25) + ' %', at='start', size=15)
-    s.text(p(10, 0)[0], p(0, 14.5)[1], num(100 * PI[10 ** 12] / 10 ** 12, 1) + ' %', size=15, bold=True)
     s.text(p(2, 0)[0], p(0, 2)[1], t['low'], at='end', size=16, bold=True)
     s.text(356, 354, t['share'], size=15)
     return s
