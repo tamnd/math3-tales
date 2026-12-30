@@ -1,271 +1,180 @@
 ---
 title: Cuộc thi giữa hai người tính toán
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Suốt một tuần, Alice và Oliver tính lại những con số mà mưa đã rửa trôi khỏi cuốn sổ giá của ông Edmund. Tối thứ Sáu, ông thanh tra cân lại từng thứ, và chẳng thứ nào khớp. Bây giờ hai mươi chuyến hàng mới đang từ ga lên, và phải tính lại từ đầu. Nếu ra đúng những khối lượng cũ thì kẻ nói dối là cái cân. Nếu không thì trưa nay không có chợ.
+Oliver nghĩ rằng việc nhiều gấp đôi thì làm lâu gấp đôi, mà cậu vốn hào phóng, nên cậu cho Alice đúng gấp đôi thời gian.
+
+Giáo sư đã soạn sẵn hai chồng phương trình. Chồng của Oliver có mười phương trình với mười ẩn. Chồng của Alice có hai mươi phương trình với hai mươi ẩn. Chỗ nào cũng có một con số, và chẳng con số nào dễ chịu. Ngày ấy có hẳn một nghề gọi là **người tính toán**. Mỗi thí sinh được phát một cây bút chì nhọn và một đĩa bánh quy.
+
+Luật chơi đặt ra rất nhanh. Một **bước** là một phép cộng, trừ, nhân hoặc chia. Mỗi người làm mười bước một phút. Khi Oliver xong thì xem đồng hồ. Alice thắng nếu cô không dùng quá gấp đôi thời gian ấy.
+
+## Đếm trước khi tính
+
+Cô bé Alice chưa tính ngay. Cô đếm đã, và bắt đầu với một chồng thật nhỏ: hai phương trình hai ẩn.
+
+Muốn tạo ra một số $0$, cô cần một phép chia để có số nhân. Tiếp đó là một phép nhân và một phép trừ cho số kế bên trong hàng, rồi thêm một nhân một trừ nữa cho vế phải. Cả thảy $5$ bước. Thế ngược cần thêm $4$ bước. Tổng cộng là $9$.
+
+Với ba phương trình thì thành $28$. Riêng ẩn thứ nhất đã phải khử ở hai hàng, mà hàng nào cũng dài hơn trước. Mới thêm một phương trình mà công việc đã gấp ba.
+
+| Số phương trình | Khử | Thế ngược | Tổng cộng | Mười bước một phút thì mất |
+|---:|---:|---:|---:|---|
+| 2 | 5 | 4 | 9 | gần một phút |
+| 3 | 19 | 9 | 28 | chừng 3 phút |
+| 10 | 705 | 100 | 805 | 80 phút rưỡi |
+| 20 | 5510 | 400 | 5910 | 9 giờ 51 phút |
+
+![Hình 1. Số bước với 10 và với 20 phương trình. Đoạn ngắn ở cuối mỗi thanh là phần thế ngược.](figs/01-vi.svg)
+
+Alice nhìn hàng cuối, rồi nhìn đĩa bánh quy. Gấp đôi thời gian của Oliver là $161$ phút. Cô thì cần gần mười tiếng.
+
+## Tòa tháp gạch
+
+Vì sao số bước tăng nhanh đến thế? Giáo sư không mang theo bảng, nhưng trong bếp có một thùng gạch lát.
+
+Với mười phương trình, phần tử trụ đầu tiên làm thay đổi mọi hàng bên dưới, và trong mỗi hàng là mọi số ở bên phải. Đó là một hình vuông chín nhân chín con số. Thế là ông xếp một hình vuông $9\times9$ viên gạch. Phần tử trụ thứ hai bớt được một hàng và một cột, nên ông xếp chồng lên một hình vuông $8\times8$. Rồi đến $7\times7$, cứ thế cho đến khi chỉ còn một viên. Công việc khử là một tòa tháp.
+
+![Hình 2. Mỗi phần tử trụ làm thay đổi một hình vuông các con số, hình sau nhỏ hơn hình trước. Chồng lại thì thành tòa tháp.](figs/02-vi.svg)
+
+Khi tháp đủ lớn và ta bỏ qua những bậc nhỏ, tháp là một hình chóp. Ta mượn của hình học một điều mà không chứng minh ở đây: thể tích hình chóp bằng một phần ba cái hộp có cùng đáy và cùng chiều cao. Hộp ấy dài $n$, rộng $n$, cao $n$, chứa $n^3=n\cdot n\cdot n$ viên gạch, nên tháp có khoảng $\tfrac13n^3$ viên. Mỗi viên tốn hai bước, một nhân và một trừ. Vậy phép khử cần khoảng
+
+$$\tfrac23\,n^3\ \text{bước}.$$
+
+Ta đã bỏ qua các phép chia, vế phải và phần thế ngược. Những thứ này chỉ là vài lớp phẳng, mỗi lớp cỡ một hình vuông. Khi $n$ lớn, mấy lớp ấy chẳng đáng kể.
+
+Bây giờ ta thấy gấp đôi thì chuyện gì xảy ra. Cái hộp chứa tháp dài gấp đôi, rộng gấp đôi, và cao cũng gấp đôi. Vậy số gạch trong hộp không phải gấp đôi mà gấp $2\cdot2\cdot2=8$ lần, còn tháp thì vẫn bằng một phần ba cái hộp. Với chồng nhỏ thì hệ số này bé hơn một chút, vì các lớp phẳng còn đáng kể: từ $805$ lên $5910$ là khoảng $7{,}3$ lần.
+
+![Hình 3. Cái hộp chứa tòa tháp. Tăng gấp đôi chiều dài, chiều rộng và chiều cao thì hộp lớn chứa được tám hộp nhỏ.](figs/03-vi.svg)
+
+::: {.verse}
+**Gấp đôi**
+
+| Nhà đông khách, gấp đôi rồi,
+| Bắc thêm cái bếp, cái nồi, mấy công.
+| Ẩn đông gấp bội, đừng mong
+| Làm thêm một buổi là xong việc này.
+| Mỗi hàng dài gấp đôi ngay,
+| Số hàng, số lượt cũng đầy gấp đôi.
+| Ba lần gấp ấy nhân rồi,
+| Thành ra gấp tám, mời ngồi thâu đêm.
 :::
 
-Tám giờ sáng thứ Bảy, con lừa Madam dừng trước cửa hàng ông Edmund, sau lưng là mười cái thùng, và nó không quan tâm đến cái nào cả. Mười thùng đầu đã nằm sẵn trên vỉa hè.
+## Chồng thứ hai thì rẻ
 
-"Hai mươi," bác đánh xe Ivo nói. "Thùng nào cũng có phiếu."
+Đã tám mươi phút, Oliver vẫn đang tính, còn Alice mới vừa khử xong ẩn thứ nhất. Giáo sư mang vào cho cô một tờ mới. Hai mươi phương trình trên đó vẫn y như cũ, chỉ các số ở vế phải là khác. Ông bảo đằng nào cô cũng đang ngồi đấy, hay là làm luôn tờ này.
 
-Ông Percy xáo xấp phiếu ba lần, vì ông ta công bằng. Rồi ông ta đọc to từng tờ, và cả ba cùng chép. *Hai đường, một hạt tiêu, ba trà, một mù tạt.* Trên mỗi phiếu có mười trong số hai mươi mặt hàng, và bên dưới ghi cả thùng nặng bao nhiêu.
+Cô không ném bánh quy vào ông, vì cô đã hiểu tòa tháp. Tháp là việc của vế trái. Ai đã ghi lại các số nhân thì không phải xây lại tháp. Với một vế phải mới, ta chỉ làm lại những gì xảy ra với *một* cột bên phải, rồi thế ngược. Với $20$ phương trình thì có $19+18+\dots+1=190$ số nhân, mỗi số nhân bây giờ chỉ tốn một phép nhân và một phép trừ, tất cả là $380$ bước.
 
-"Tôi cũng sẽ tính," ông Percy nói. "Không ai nhìn sang bên kia. Hai phép tính không quen biết nhau mà khai giống nhau thì đó là bằng chứng."
+| Việc phải làm với 20 phương trình | Tờ thứ nhất | Tờ thứ hai |
+|---|---:|---:|
+| Tòa tháp ở vế trái | 5130 | 0 |
+| Cột ở vế phải | 380 | 380 |
+| Thế ngược | 400 | 400 |
+| Tổng cộng | 5910 | 780 |
 
-"Vậy là một cuộc thi!" Oliver reo.
+Điều này có ích mỗi khi chỉ vế phải thay đổi. Trong các phương trình của một cây cầu, vế trái cho biết cầu được xây ra sao, vế phải cho biết trên cầu đang chở những gì. Cầu vẫn là cây cầu cũ, còn xe tải thì mỗi ngày một khác.
 
-"Là một thủ tục," ông Percy nói. Nhưng đến tám giờ mười lăm thì nửa làng đã đứng trên quảng trường, và cô Eleanor đã đặt sẵn bút chì lên giấy.
+## Để yên các số 0
 
-## Gấp đôi
+Thế còn bà kỹ sư với một trăm nghìn đường ống thì sao? Tính theo tòa tháp thì cần khoảng $667$ nghìn tỷ bước. Một cái máy làm được một tỷ bước mỗi giây cũng phải chạy hơn bảy ngày.
 
-"Trưa nay các em có xong không?" cô hỏi.
+Nhưng bảng của bà kỹ sư gần như trống trơn. Mỗi quảng trường chỉ gặp vài đường ống. Mọi chỗ khác trong hàng đều là $0$, mà chỗ nằm dưới phần tử trụ đã sẵn là $0$ thì chẳng tốn công nào nữa. Bảng như thế gọi là **thưa**. Hãy lấy một con phố dài, trong đó mỗi nhà chỉ nối với hai nhà bên cạnh. Mỗi phần tử trụ chỉ gặp đúng một hàng ở dưới, và trong hàng ấy chỉ một con số cùng vế phải thay đổi. Việc ấy tốn $5$ bước, thế ngược tốn thêm $3$ bước. Phố có một trăm nghìn nhà thì cần khoảng $800\,000$ bước, và máy làm xong trong chưa đến một phần nghìn giây.
 
-"Xong từ lâu ấy chứ," Oliver nói. "Hôm thứ Tư em tính mười mặt hàng bằng tờ mẫu đơn, có một mình, hết hai tiếng mười lăm phút. Giờ số mặt hàng gấp đôi thì thời gian gấp đôi. Nhưng bọn em có hai người, nên lại như cũ. Hai tiếng mười lăm phút."
+Có một điều phải coi chừng. Trong lúc khử, một chỗ đang là $0$ có thể bị một số khác $0$ chen vào. Hiện tượng này gọi là **lấp đầy**. Giả sử có một ngôi nhà ở giữa ngôi sao, nối với tất cả các nhà khác. Nếu khử ngôi nhà ấy trước thì mọi hàng khác đều phải trừ đi một bội của hàng ấy, và cả bảng đầy số. Nếu để đến sau cùng mới khử thì chỗ nào đang là $0$ vẫn là $0$. Vẫn bấy nhiêu phương trình, chỉ khác thứ tự khử.
 
-Bác William cược hẳn một bánh pho mát.
+![Hình 4. Cùng một ngôi sao với sáu ẩn. Khử nhà giữa trước thì cả 36 ô đều có số. Khử nhà giữa sau cùng thì vẫn chỉ có 16 ô.](figs/04-vi.svg)
 
-Ở bàn bên kia, ông Percy viết đều như máy khâu. Cứ năm giây ông ta đi một bước.
+## Ba chữ số
 
-![Hình 1. Sáng thứ Bảy, tám giờ mười lăm. Chỉ có Madam là không có việc gì cho đến trưa.](figs/1-square.svg)
+Rồi giáo sư muốn xem hai người cẩn thận đến đâu. Ông đưa thêm cho Oliver hai phương trình nhỏ.
 
-"Oliver này," giáo sư nói, "một dòng dài bao nhiêu?"
+$$0{,}0001\,x+y=1,\qquad x+y=2.$$
 
-"Hai mươi số ạ. Hôm thứ Tư thì..." Oliver nói, rồi im.
+Oliver đang vội, nên số nào cậu cũng làm tròn đến ba chữ số có nghĩa. **Làm tròn** là lấy số gần nhất chỉ có ba chữ số, không kể các số $0$ đứng trước hoặc đứng sau. Chẳng hạn $1234$ thành $1230$, còn $9999$ thành $10\,000$, vì số này gần hơn $9990$. Máy tính nào cũng làm tròn, chỉ là giữ được nhiều chữ số hơn. Phần tử trụ là $0{,}0001$, nên số nhân là $10\,000$. Ở hàng hai cậu được $-9999\,y=-9998$. Làm tròn thì cả hai số đều thành $-10\,000$. Vậy $y=1$. Thay vào phương trình đầu, cậu được $0{,}0001\,x=0$, tức là $x=0$. Nhưng thử vào phương trình thứ hai thì $0+1$ đâu có bằng $2$.
 
-"Đâu phải chỉ số dòng gấp đôi," Alice nói. "Mỗi dòng cũng dài gấp đôi nữa."
+Alice thì đổi hai hàng cho nhau trước. Lúc này phần tử trụ là $1$, số nhân chỉ là $0{,}0001$. Ở hàng hai cô được $0{,}9999\,y=0{,}9998$, làm tròn thì thành $1{,}00\,y=1{,}00$, nên $y=1$ và $x=1$. Đáp số chính xác là $x=1{,}00010\ldots$ và $y=0{,}99989\ldots$ Làm tròn đến ba chữ số thì cô đúng.
 
-Họ đếm thử trên lề một tờ báo. Muốn loại mặt hàng đầu tiên ra khỏi một dòng, Oliver cần một phép chia, rồi một phép nhân và một phép trừ cho mỗi số còn lại trong dòng. Hôm thứ Tư đó là 9 dòng, mỗi dòng 21 bước, tức là 189 bước. Hôm nay là 19 dòng, mỗi dòng 41 bước.
+![Hình 5. Phần tử trụ nhỏ cho số nhân lớn, và các số nhỏ ở hàng kia bị mất khi làm tròn.](figs/05-vi.svg)
 
-"Bảy trăm bảy mươi chín," Alice nói. "Gấp bốn rồi đấy. Mà đấy mới là đường thôi. Hôm thứ Tư anh loại chín mặt hàng. Hôm nay phải loại mười chín."
+Hai người làm tròn theo cùng một cách. Khi Oliver nhân với $10\,000$, hàng thứ nhất trở nên lớn đến nỗi các số của hàng thứ hai chìm mất. Số $2$ ở vế phải biến đi đâu không còn dấu vết. Cũng như đem cân một lá thư chung với một con ngựa.
 
-Số dòng gấp đôi, dòng dài gấp đôi, và số lượt cũng gấp đôi. Alice vẽ ra. Mỗi mặt hàng bị loại là một tờ giấy đặt lên chồng, nhỏ hơn tờ bên dưới một chút. Mười mặt hàng thành một cái tháp bậc thang nho nhỏ. Hai mươi mặt hàng thành một cái tháp rộng gấp đôi, sâu gấp đôi và cao gấp đôi.
+Phần tử trụ không được bằng $0$, điều ấy ta đã biết. Phần tử trụ cũng không nên quá bé khi bên dưới có số lớn hơn. Trước khi khử một cột, ta nhìn dọc xuống cột ấy, chọn số cách $0$ xa nhất, và đổi hàng chứa số ấy lên trên. Khi ấy không số nhân nào lớn hơn $1$ hay nhỏ hơn $-1$. Cách làm này gọi là **chọn phần tử trụ**.
 
-![Hình 2. Công việc xếp thành chồng giấy. Mỗi mặt hàng bị loại là một tờ, và chồng lớn chứa được gần tám chồng nhỏ.](figs/2-piles.svg)
+Không phải chuyện gì cũng chữa được bằng cách ấy. Hệ $x+y=2$, $x+1{,}01\,y=2{,}01$ có đáp số $x=1$, $y=1$. Sửa số cuối thành $2{,}02$ thì đáp số lại là $x=0$, $y=2$. Hai phương trình là hai đường thẳng gần như chạy sát nhau, nên một đường chỉ xê dịch một chút là chỗ cắt nhau đã chạy đi rất xa. Hệ như thế gọi là hệ có **điều kiện xấu**. Đổi hàng không giúp gì được. Phải cân thêm lần nữa, với những lượng khác hẳn trong các bao.
 
-"Tám," Oliver nói, giọng bé hẳn đi. "Không phải hai. Khoảng tám lần."
+## Con đường đã đi
 
-Họ cộng tất cả các tờ giấy lại, rồi cộng thêm quãng đường thế ngược từ dưới lên trên. Được 5.910 bước. Oliver mất mười giây cho một bước, Alice cũng vậy. Nếu chia đều nhau thì mất tám tiếng mười hai phút. Bốn rưỡi chiều mới xong.
+![Hình 6. Những điều cần nghĩ đến trước một phép tính lớn.](figs/06-vi.svg)
 
-"Còn ông Percy?"
+::: {.verse}
+**Dặn dò người chọn trụ**
 
-"Ông ấy nhanh gấp đôi mỗi đứa mình, nhưng ông ấy có một mình," Alice nói. "Cũng bốn rưỡi."
-
-"Vậy là hòa," Oliver nói. "Hai bên cùng thua."
-
-Bác William khẽ hỏi xem người ta muốn pho mát loại nào.
-
-## Trà chưa bao giờ gặp đinh
-
-Chẳng ai nói cho ông Percy biết. Ông ta đang ở dòng thứ năm, và trông rất hạnh phúc.
-
-Oliver bắt tay vào tính, nhanh hết sức có thể. Alice thì không. Cô đưa tờ giấy lớn có đủ hai mươi dòng ra xa một chút, rồi nheo mắt lại.
-
-"Mấy số không này anh làm gì với chúng?" cô hỏi.
-
-"Thì làm như với số không. Không nhân ba bằng không. Không trừ không bằng không." Cậu viết xuống. "Đấy, mất hai mươi giây."
-
-Mỗi thùng chỉ có mười mặt hàng, nên dòng nào cũng có mười số không. Chúng rơi vãi khắp tờ giấy như vụn bánh. Alice khoanh đỏ chữ *trà*, rồi khoanh mọi thứ từng chung thùng với trà. Đường. Hạt tiêu. Gạo. Rồi cô xem đến các thùng có gạo, thế là có thêm muối. Cô làm tiếp cho đến khi không còn món nào mới.
-
-"Mười," cô nói. "Anh Oliver, trà chưa bao giờ gặp đinh."
-
-"Thì việc gì nó phải gặp?"
-
-"Không, anh nhìn này! Mười món chỉ đi với nhau, và mười món kia cũng chỉ đi với nhau. Tại ông Percy xáo lẫn lên thôi."
-
-Cô lấy kéo cắt tờ giấy thành từng dải, mỗi thùng một dải, trà lên trên, đinh xuống dưới. Rồi cô cắt cả theo chiều kia, và dồn trà cùng các bạn của nó sang bên trái.
-
-![Hình 3. Cùng một bảng, vẽ hai lần. Mỗi chấm là một số, mỗi ô trống là một số không. Ông Percy đã xáo bảng bên trái, Alice đã xếp bảng bên phải.](figs/3-sorted.svg)
-
-"À, chuyện đó," bác Ivo nói. "Tàu bắc với tàu nam đấy mà. Trà với cả hội nhà nó từ phía bắc về. Đinh từ phía nam lên. Hai bên có bao giờ chung thùng đâu." Bác gãi gãi giữa hai tai Madam. "Có ai hỏi bác đâu."
-
-Vậy đây là hai bảng mười mặt hàng, không phải một bảng hai mươi.
-
-Làm thế thì đỡ được bao nhiêu? Bạn thử đi rồi hãy đọc tiếp.
-
-::: {.play #counting-steps}
-![](figs/play-still.svg)
-
-**Tờ hóa đơn.** Hãy chọn trong bảng có bao nhiêu mặt hàng và ai là người tính. Chồng giấy cho thấy khối lượng công việc, còn đồng hồ cho biết mấy giờ thì xong nếu bắt đầu lúc tám giờ mười lăm. Rồi cắt bảng làm đôi. Bảng lớn nhất mà ông Percy làm kịp trước buổi trưa là bảng nào? Nếu chơi trên giấy, hãy dùng quy tắc trong phần bí mật bên dưới cho 6 mặt hàng, rồi cho hai lần 3.
+| Trụ mà bé tí teo
+| Thì số nhân khổng lồ,
+| Mấy số nhỏ bên cạnh
+| Chìm nghỉm, chẳng ai ngờ.
+|
+| Nhìn xuống cột mà tìm
+| Số nào to hơn cả,
+| Đổi hàng ấy lên đầu,
+| Đổi thì đâu vất vả.
 :::
 
-"Một nửa," Oliver nói. Rồi cậu nhìn chồng giấy. "Không phải. Bảng nhỏ bằng nửa thì chỉ tốn *một phần tám* công. Mà mình có hai bảng. Hai phần tám. Là một phần tư!"
+Sau $80$ phút rưỡi, Oliver đặt bút xuống. Cả mười ẩn đều bằng $1$. Cậu cúi chào, lấy nốt chiếc bánh quy cuối cùng, rồi đưa Alice một cái gối tựa để cô ngồi nốt tám tiếng rưỡi còn lại.
 
-"Hơn một phần tư một chút," Alice nói, vì cô đã tính ra rồi. "Mỗi nửa 805 bước. Một nửa cho anh, một nửa cho em."
+Alice nhìn mười con số một của cậu hồi lâu. Người nào nghĩ ra mười phương trình có đáp số $1;1;1;\dots$ để dò lại cho nhàn thì rất có thể cũng nghĩ ra hai mươi phương trình theo kiểu ấy. Thử một đáp số thì chỉ là một hình vuông phẳng, không phải cả tòa tháp. Cô đặt số $1$ vào chỗ mỗi ẩn. Thế là chẳng phải nhân gì nữa, mỗi hàng chỉ việc cộng hai mươi con số rồi so với vế phải. Mất $38$ phút. Cả hai mươi tổng đều khớp. Giáo sư xác nhận rằng ẩn nào cũng có phần tử trụ, nên không có đáp số thứ hai. Alice mất $118$ phút rưỡi, mà luật cho đến $161$ phút. Cô đã thắng.
 
-"Mà mỗi bước mười giây." Oliver ngẩng lên. "Hai tiếng mười lăm phút. *Anh đã bảo mà!*"
+"Nhưng bạn ấy có tính đâu!" Oliver kêu lên. "Bạn ấy chỉ đoán thôi."
 
-"Cháu đã bảo thế," giáo sư nói. "Bây giờ cháu còn biết cả vì sao."
+"Alice đoán trong một giây và thử trong ba mươi tám phút," giáo sư nói. "Tôi từng gặp những người làm ngược lại."
 
-## Hai cây bút chì
-
-Lúc ấy là chín giờ kém hai mươi. Alice nhận tàu bắc, Oliver nhận tàu nam. Đến mười một giờ kém sáu, cả hai cùng đặt bút xuống, và cả quảng trường vỗ tay.
-
-Ông Percy ngẩng lên như thể vừa ở một xứ khác về. Ông ta đã đi được 1.910 bước, và đang bận với món thứ ba trong mười chín món.
-
-"Không thể được," ông ta nói. "Các cháu đâu có nhanh hơn tôi."
-
-"Bọn cháu chậm hơn nhiều ạ," Alice nói. "Chỉ là bọn cháu có ít việc hơn thôi."
-
-Cô cho ông ta xem các dải giấy. Rồi ông ta đọc lại tờ mẫu đơn của chính mình. Dòng thứ năm làm gì có đường. Thế mà ông ta vẫn loại đường ra khỏi đó, mất 41 bước, bằng nét chữ đẹp nhất của mình.
-
-"Tôi không tin lời nói suông," ông ta bảo. Ông ta thay hai mươi khối lượng vừa tìm được vào hai mươi tờ phiếu, và chỉ mất 380 bước. Thử lại một đáp số thì nhanh hơn đi tìm nó nhiều. Mười một giờ hai mươi sáu phút, ông ta đặt bút xuống.
-
-"Đúng," ông ta nói. "Đúng đến từng gam. Và đó chính là những khối lượng ghi trên nhãn hôm qua."
-
-Thế là bác William thắng cược, và miếng pho mát đầu tiên thuộc về ông Percy.
-
-## Nghi phạm cuối cùng
-
-Vậy kẻ nói dối là cái cân. Ông Percy lại đặt bao đường lên. Nhãn ghi năm ki-lô-gam.
-
-"Năm ki-lô-gam và năm mươi gam," ông ta nói.
-
-"Ghi luôn vào mẫu đơn không được sao?" ông Edmund hỏi. "*Xê xích năm mươi gam*. Mười một rưỡi rồi!"
-
-"Năm mươi gam có thể làm mù tạt nặng gấp ba hạt tiêu," ông Percy nói, và đóng nắp hộp lại trên con dấu xanh. Vì sao thì có ghi trong phần bí mật bên dưới.
-
-Ông ta viết năm cái tên lên một tờ mẫu đơn mới, rồi loại từng tên một: quả cân, cái cân, nhãn, phép tính, và cả bàn tay của chính mình.
-
-"Chẳng còn ai," ông Edmund nói. "Vậy là không bằng không."
-
-"Không phải ạ," Oliver nói. "Bên trái không còn gì, nhưng bên phải vẫn còn. Không bằng *năm mươi gam*. Bọn mình gặp chuyện này rồi, có cái..."
-
-"Có cái túi giấy!" Alice nói. "Mình không thiếu một chỗ sai. Mình thiếu một cái tên."
-
-Tờ mẫu đơn đã kín, nên ông Percy lật ra phía cuối cuốn sổ giá bị ướt. Rồi ông ta cứng đờ người.
-
-"Từ trước đến nay tôi chưa từng làm thế," ông ta nói. "Tôi vừa xem trang cuối."
-
-Trên trang ấy có chữ bút chì. "Chữ của cụ cố nhà tôi," ông Edmund nói, và ông Percy đọc to lên.
-
-*Không chìa vẫn lách qua khe, chẳng cân nào nổi, mà đè lệch cân. Bao dời, ta lại đến gần, hương hoa còn đó, dấu chân thì không.*
-
-Im đến mức nghe được cả tiếng một trang giấy lật. Cuốn tiểu thuyết của ông Percy nằm mở trên quầy, và không ai đứng gần nó. Một trang giấy dựng lên, nghĩ ngợi một lát, rồi nằm xuống phía bên kia.
-
-"Trang chín mươi tư," ông Percy nói. "Y như hôm thứ Ba. Tôi cứ tưởng tại truyện hồi hộp quá."
-
-Sau lưng ông ta, ngọn lửa trong đèn nghiêng sang một bên. Dưới sàn, Euclid đang ngồi, một chân đặt trên cọng rơm. Nó nhấc chân lên. Cọng rơm trượt từ phía tường ra, dừng lại dưới đĩa cân bên trái, và đĩa cân khẽ nhô lên, như lồng ngực của người đang ngủ.
-
-Ông Percy liếm ngón tay rồi hạ xuống sát sàn. Một bên ngón tay thấy lạnh.
-
-"*Gió lùa*," ông ta nói.
-
-Ông ta nằm sấp xuống, nguyên cả chiếc áo khoác dài màu xám, và bò ngược chiều gió, vào giữa những bao hàng lớn. Alice và Oliver bò theo. Dưới cánh cửa nhỏ, giữa gỗ và đá, có một khe hở rộng bằng ngón tay. Gió từ đó thổi ra, đều và nhẹ, và cái lỗ khóa có hình ngôi sao ngân nga mãi một nốt.
-
-![Hình 4. Đường đi của nghi phạm cuối cùng. Nó lách qua khe cửa, đi giữa các bao hàng đến đĩa cân.](figs/4-draught.svg)
-
-"Ông dời mấy cái bao này lúc nào?" ông Percy hỏi từ dưới sàn.
-
-"Đêm thứ Bảy tuần trước," ông Edmund nói. "Vì trời mưa. Cụ cố nhà tôi đặt chúng ở đó..." Ông nhìn dòng chữ bút chì.
-
-"Để trong này được yên," Alice nói.
-
-Oliver không nghe. Cậu đang nằm, mũi dí vào khe cửa. "Hoa diên vĩ," cậu nói. "*Vẫn* mùi hoa diên vĩ. Alice, không phải tại con mèo đâu. Mùi từ phía sau ra."
-
-"Phía sau chỉ có quả đồi thôi," ông Edmund nói.
-
-Đã mười hai giờ kém mười, và tất cả xúm vào. Khi bao cuối cùng đứng sát tường, ngọn lửa trong đèn thẳng như người lính gác.
-
-Ông Percy đặt bao đường lên cân. Năm ki-lô-gam. Rồi ông ta hà hơi lên con dấu, và tiếng đóng dấu vang đến tận nhà thờ. Nhà thờ đáp lại bằng mười hai tiếng chuông.
+Lúc ra về, họ đi ngang phòng thí nghiệm. Cửa để ngỏ, trên bàn có một cái cân nhà bếp, và trên cân chưa có gì.
 
 ## Bí mật toán học
 
-**Chi phí** của một phương pháp là số bước mà nó cần, viết theo cỡ $n$ của bài toán. Ở đây một bước là một phép chia, một phép nhân hoặc một phép trừ, còn $n$ là số phương trình, cũng là số ẩn.
+> **Số bước.** Khử một hệ $n$ phương trình $n$ ẩn, chỗ nào cũng có số khác $0$, cần khoảng $\tfrac23n^3$ bước. Tính cả vế phải và phần thế ngược thì đúng bằng số dưới đây. Công thức này không chứng minh ở đây, nhưng bạn có thể đem so với bảng.
+>
+> $$\frac{(n-1)\,n\,(4n+7)}{6}+n^2.$$
+>
+> **Gấp đôi.** Khi $n$ lớn, số ẩn gấp đôi thì số bước gấp khoảng $8$ lần.
+>
+> **Vế phải mới.** Nếu giữ lại các số nhân thì mỗi vế phải thêm vào chỉ cần $n(n-1)$ bước cho cột ấy và $n^2$ bước thế ngược, cộng lại là $2n^2-n$.
+>
+> **Hệ thưa** cần ít bước hơn nhiều, nếu thứ tự các ẩn giữ được những số $0$.
+>
+> **Chọn phần tử trụ.** Trong mỗi cột, lấy số cách $0$ xa nhất làm phần tử trụ. Trong phần lớn trường hợp, cách này giữ cho sai số làm tròn nhỏ.
+>
+> **Điều kiện xấu.** Nếu đổi các số một chút mà nghiệm đổi nhiều thì không cách tính nào chữa được.
 
-**Định lý.** Nếu trong bảng không có số nào bằng không, và dọc đường cũng không có số nào tình cờ thành không, thì phép khử đến dạng bậc thang tốn $\frac{(n-1)n(4n+7)}{6}$ bước, còn phần thế ngược tốn $n^2$ bước. Khi $n$ lớn, tổng ấy vào khoảng $\frac23n^3$ bước, trong đó $\frac13n^3$ là phép nhân. Vì thế bảng lớn gấp đôi thì tốn khoảng gấp tám.
+Ký hiệu $n^3$ nghĩa là $n\cdot n\cdot n$, một khối lập phương bằng gạch, còn $n^2$ nghĩa là $n\cdot n$, một hình vuông phẳng. Trong công thức đầu, mỗi phép cộng, trừ, nhân, chia đều tính là một bước.
 
-Lý do nằm ở chồng giấy của Alice. Nếu bên dưới còn $m$ dòng thì mỗi dòng cần một phép chia, rồi một phép nhân và một phép trừ cho mỗi số trong $m+1$ số còn lại. Đó là một tờ giấy có $m(2m+3)$ bước, và ta cộng các tờ lại:
+## Sổ tay của Alice
 
-$$\begin{aligned}\sum_{m=1}^{n-1}m(2m+3)&=2\left(1^2+2^2+\dots+(n-1)^2\right)\\&\quad+3\left(1+2+\dots+(n-1)\right)=\frac{(n-1)n(4n+7)}{6}\end{aligned}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $\tfrac23n^3$ bước | Tòa tháp gồm những lớp gạch vuông | Biết trước sẽ mất bao lâu |
+| Gấp đôi | Tám hộp nhỏ trong một hộp lớn | Đừng hứa với ai chỉ gấp đôi thời gian |
+| Vế phải mới | Tháp đứng yên, chỉ một cột thay đổi | Vẫn cái cân ấy, giải nhiều đơn hàng |
+| Hệ thưa | Con phố chỉ có nhà cạnh nhau quen nhau | Tính được với một trăm nghìn ẩn |
+| Chọn phần tử trụ | Đưa số lớn nhất của cột lên trên | Không làm mất số nhỏ khi làm tròn |
+| Điều kiện xấu | Hai nét bút chì gần như sát nhau | Biết là phải cân thêm lần khác |
 
-| Số mặt hàng | Số bước, cả đi lẫn về | Ông Percy, 5 giây một bước | Máy một tỉ bước mỗi giây |
-|---|---|---|---|
-| 10 | 805 | 1 giờ 7 phút | Xong ngay |
-| 20 | 5.910 | 8 giờ 13 phút | Xong ngay |
-| 40 | 45.020 | 62 giờ 32 phút | Xong ngay |
-| 1.000 | 668.165.500 | 106 năm không ngủ | 0,7 giây |
+## Thử nghĩ xem
 
-Khi chỉ quan tâm đến tốc độ tăng, người ta bỏ số $\frac23$ và mọi phần nhỏ hơn đi, rồi viết $O(n^3)$, đọc là "O lớn của $n$ mũ ba".
+1. Một cái máy cần $2$ giây cho một hệ lớn, chỗ nào cũng có số khác $0$. Số ẩn gấp đôi thì cần khoảng bao lâu? Gấp mười thì sao?
+2. Giải hệ $0{,}001x+y=2$, $x+y=3$ với ba chữ số, một lần không đổi hàng và một lần có đổi hàng. Đáp số nào khớp cả hai phương trình?
+3. Đã khử xong một trăm phương trình một trăm ẩn và giữ lại các số nhân. Thêm một vế phải nữa thì tốn bao nhiêu bước?
 
-Cái kéo của Alice đỡ được nhiều công như thế vì chi phí tăng nhanh hơn cỡ của bảng. Hai nửa tốn $2\cdot805=1610$ bước, còn cả bảng tốn 5.910. Cách này chỉ dùng được khi không thùng nào chứa hàng của cả hai chuyến tàu. Nhưng những bảng lớn trong đời thật hầu như lúc nào cũng đầy số không, nên người ta nghĩ về thứ tự trước đã.
-
-Tờ hóa đơn thứ hai là sai số nhỏ. Một gói hạt tiêu và một gói mù tạt, mỗi gói nặng 100 gam. Mười gói và mười gói nặng 2.000 gam, mười gói và *mười một* gói nặng 2.100. Nhưng giả sử cân sai năm mươi gam, chỉ ở lần thứ hai thôi:
-
-$$\begin{aligned}10x+10y&=2000\\10x+11y&=2150\end{aligned}$$
-
-Hiệu của chúng bảo rằng một gói mù tạt nặng 150 gam, và thế thì gói hạt tiêu chỉ còn 50. Hai phương trình nói gần như cùng một điều, nên hai đường thẳng gần như song song, và một sai số nhỏ khi đo thành một sai số lớn trong đáp số. Máy nhanh hơn cũng không giúp được. Phải đặt một câu hỏi tốt hơn.
-
-![Hình 5. Hai đường thẳng gần như song song. Chỉ cần một đường xê đi một chút là chỗ cắt nhau đã chạy rất xa.](figs/5-bags.svg)
-
-## Thử tại nhà: hóa đơn của riêng bạn
-
-Bạn cần một chiếc đồng hồ có kim giây. Hãy giải hai tờ phiếu đầu tiên của ông Edmund bằng tờ mẫu đơn, và ghi lại từng bước: $x+y=10$ và $2x+y=16$. Có 9 bước. Bây giờ, *trước khi* bắt đầu, hãy nói xem bạn sẽ mất bao lâu cho ba mặt hàng, với $x+y+z=12$, $2x+y+z=17$ và $x+2y+3z=23$. Có 28 bước.
-
-## Câu đố
-
-1. Với 40 mặt hàng trong một bảng, ông Percy cần mấy ngày làm việc, mỗi ngày tám tiếng?
-2. Bác Ivo bảo bạn rằng có bốn chuyến tàu chứ không phải hai, và mỗi chuyến chở năm trong hai mươi mặt hàng. Bây giờ có bao nhiêu bước, và một đứa trẻ làm một mình thì mất bao lâu?
-3. Cân vẫn sai 50 gam ở lần cân thứ hai. Lần này mười gói hạt tiêu và mười gói mù tạt nặng 2.000 gam, rồi *năm* gói hạt tiêu và mười gói mù tạt nặng 1.550 gam. Mỗi gói ra bao nhiêu? Vì sao kết quả tốt hơn ví dụ trong phần bí mật nhiều đến thế?
-
-::: answers
-**1.** Ông ta cần 45.020 bước. Đó là 62 tiếng rưỡi, gần tám ngày làm việc. **2.** Một bảng năm mặt hàng tốn $90+25=115$ bước, bốn bảng tốn 460. Mỗi bước mười giây thì hết 1 giờ 16 phút 40 giây. **3.** Hiệu là $5x=450$, nên gói hạt tiêu nặng 90 gam, gói mù tạt 110. Sai số 50 gam được chia cho năm gói, còn trong phần bí mật thì một gói phải gánh hết.
+::: {.answers}
+**Lời giải.** 1. Khoảng $8\cdot2=16$ giây, và khoảng $1000\cdot2=2000$ giây, tức là hơn nửa tiếng. 2. Không đổi hàng thì số nhân là $1000$, và $-999y=-1997$ thành $-999y=-2000$, nên $y=2{,}00$ và $x=0$. Đáp số này không khớp, vì $0+2$ không bằng $3$. Có đổi hàng thì $y=2{,}00$ và $x=1{,}00$, khớp cả hai phương trình, nếu kể cả sai số làm tròn. 3. $2\cdot100^2-100=19\,900$ bước, thay vì $681\,550$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một luồng gió nâng được năm mươi gam thì không còn là gió nhẹ. Nhưng mối nguy ấy có thật. Cân chính xác trong phòng thí nghiệm được đặt trong một ngôi nhà kính nhỏ có cửa, vì nếu không thì cân luôn cả hơi thở của người đứng cạnh. Và máy tính không chỉ tốn công cho các bước tính. Nó còn mất thời gian đi lấy số từ bộ nhớ, và nó cắt mỗi số sau khoảng mười sáu chữ số.
+**Một người, một tuần, 41 phương trình.** Từ năm 1873 đến năm 1911, Myrick Hascall Doolittle làm công việc tính toán cho Cục Đo đạc Bờ biển và Trắc địa Hoa Kỳ. Năm 1878 ông kể lại rằng mình đã giải một hệ $41$ phương trình trong một tuần, chỉ bằng giấy và bút chì. Để so sánh: năm 1946, bốn nhà toán học, trong đó có Alan Turing, cần chừng hai tuần cho $18$ phương trình, dù trên bàn có máy tính cơ. Doolittle không phải thần đồng tính nhẩm. Một đồng nghiệp đã làm lại đúng phép tính ấy để kiểm tra, cũng hết chừng ấy thời gian. Theo Grcar, ông nhanh là nhờ cách sắp xếp công việc cho hợp với việc tính tay.
 
-## Trên bến tàu
+*Nguồn: J. F. Grcar, "How ordinary elimination became Gaussian elimination", Historia Mathematica 38 (2011).*
 
-Chợ họp cho đến lúc lên đèn. *Cuộc thi bất phân thắng bại,* số báo đặc biệt của cô Eleanor viết. *Cân vô tội. Trời đẹp.*
+**Có thể ít bước hơn không?** Suốt một thời gian dài, tòa tháp được coi là ít nhất có thể. Năm 1969, Volker Strassen tìm ra một cách mới để nhân hai bảng số, và nhờ đó chỉ ra rằng phép khử không phải cách tốt nhất. Với những bảng rất lớn và đầy số, có thể làm xong với ít bước hơn.
 
-Buổi tối, cả bọn ngồi ở bến tàu. Ông Percy cắp chiếc hộp niêm phong dưới nách, đợi chuyến tàu của mình.
-
-::: verse
-| Hàng đôi, cột cũng thành đôi,
-| Vòng đi cũng gấp, hỡi ôi, tám lần.
-| Trước khi cắm cúi chuyên cần,
-| Nhìn xem bảng ấy có phần tách đôi.
-:::
-
-"Tôi mang cái bảng của tôi theo," ông Percy nói. "Còn đúng 4.000 bước. Tàu chạy sáu tiếng. Vừa đủ."
-
-"Nhưng mình biết đáp số rồi mà!" Oliver nói.
-
-"Cháu biết," ông Percy nói. Rồi ông ta nhấc mũ chào từng người, cuối cùng là Euclid, và chào nó lâu hơn một chút.
-
-"Giả sử có *một nghìn* mặt hàng," cậu nói. "Tất cả đi cùng một chuyến tàu." Môi cậu lẩm bẩm. "Hai trăm mười hai năm. Không nghỉ ăn trưa."
-
-"Việc ấy thì phải dùng máy," giáo sư nói. "Ông có mấy cái, trong nhà kho gạch đỏ sau nhà. Chúng làm việc ấy bằng bốn con số."
-
-"Một nghìn mặt hàng mà chỉ *bốn* con số ạ?"
-
-"Chúc ngủ ngon," giáo sư nói.
-
-Hai đứa nhìn theo ông. Trên làng, cửa hàng đã tắt đèn. Nhưng Alice đang vùi mũi vào ống tay áo, cái ống tay đã bò trên sàn nhà, và cô chẳng nghĩ gì đến các con số.
-
-"Anh Oliver," cô nói. "Đồi thì làm gì có mùi hoa diên vĩ."
-
-## Một tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Mười tám phương trình giải bằng tay**
-
-Sau chiến tranh, một hệ 18 phương trình được gửi đến Phòng thí nghiệm Vật lý Quốc gia ở Anh. James Wilkinson trước đó đã giải một hệ 12 phương trình. "Một hệ 18 phương trình khó nhằn đến bất ngờ," ông viết, nên họ cùng làm, bằng máy tính để bàn. "Tham gia chiến dịch có Fox, Goodwin, Turing và tôi." Alan Turing không hào hứng lắm, một phần vì "ông tin chắc rằng nó sẽ thất bại". Nhưng khi họ thử lại, phần lệch còn lại chỉ cỡ $10^{-10}$.
-
-*Nguồn: J. H. Wilkinson, "Some Comments from a Numerical Analyst", Journal of the ACM 18, 1971, trang 144 và 145.*
-:::
-
-::: links
-**Truyện sau:** 3.1, *Chiếc hộp chứa bốn con số*. Thứ Hai, giáo sư đi tìm chìa khóa nhà kho gạch đỏ.
-
-**Quay lại:** 2.4, *Một câu hỏi có vô số câu trả lời*. Ở đó có hai đường không bao giờ gặp nhau.
-
-**Bưu thiếp từ ga S4** (Số lớn): *"Oliver thân mến, chúng tôi đã đếm số bước của cháu cho một nghìn mặt hàng. Có 668.165.500 bước. Chúng tôi đếm trên cầu thang, và giờ chẳng ai muốn đi xuống nữa. Edmund & Sons, chi nhánh Hải Đăng."*
-
-**Trong Math3 Handbook:** A1, mục 2.7, định lý `prop:elimination-count`, hình `fig:elimination-cost` và lưu ý `pit:exact-is-not-true`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Volker Strassen", MacTutor.*

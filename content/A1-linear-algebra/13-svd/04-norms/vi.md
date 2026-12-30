@@ -1,288 +1,163 @@
 ---
-title: Chiếc căm tệ nhất
+title: Chỉ đủ chỗ cho một con số
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cánh cổng cuối cùng trong sảnh là hai cổng dẹt cùng làm một lúc. Ba cái giá đồng làm được việc của nó, nhưng Oliver đã làm hỏng cái ở giữa, và hai cái then rơi về chỗ cũ. Hai cái giá kia vẫn khỏe. Bác thợ xây William có một đêm, và bác bảo sẽ làm hai cái mới, vì như thế thì sẽ có một cái tốt hơn cái kia.
+Hội chợ làng năm nào cũng có giải cho củ cải dài nhất và luống cày thẳng nhất. Năm nay có hai bác nông dân đòi thêm một giải nữa, cho cỗ máy mạnh nhất.
+
+Hai bác đứng hai bên một chiếc bàn gỗ, không ai nhìn ai. Bác nông dân mang đến cỗ máy đã nuốt chiếc ô. Bác hàng xóm thì đánh bóng tấm biển trên máy mình đến mức soi vào cạo râu được. Đứng giữa là cô Eleanor. Ngày trước cô chơi dương cầm ở những phòng hòa nhạc lớn, đến giờ có ai đánh sai một nốt cách hai lần cửa đóng cô vẫn nghe ra. Nay cô làm chủ bút tờ báo của làng Mái Đỏ. Trên trang ba, cô đã chừa một dòng cho cỗ máy thắng giải, đủ chỗ cho một con số.
+
+Cô nhìn tấm biển bên này, nhìn tấm biển bên kia, rồi bật cười. Cả hai đều có một số 3, một số 4 và hai số 0. Máy của bác nông dân ghi 3 0 / 4 0, máy của bác hàng xóm ghi 0 3 / 4 0. Hai bác giận nhau cả tuần chỉ vì bốn con số giống hệt nhau.
+
+## Hai cỗ máy, bốn con số giống nhau
+
+Cô bé Alice cho một hình tròn bằng bìa đi qua từng máy. Các cột trên tấm biển cho biết mũi tên $(1;0)$ và mũi tên $(0;1)$ đi đến đâu. Với máy của bác nông dân, đó là $(3;4)$ và $(0;0)$, nên hình tròn thành một cái que, và các giá trị kỳ dị là $5$ và $0$. Với máy của bác hàng xóm, đó là $(0;4)$ và $(3;0)$. Hai mũi tên này vuông góc sẵn rồi, nên chúng chính là hai cánh của chữ thập đi ra, và các giá trị kỳ dị là $4$ và $3$.
+
+![Hình 1. Bốn con số giống nhau, đặt ở những chỗ khác nhau. Một máy cho ra cái que, máy kia cho ra hình elip.](figs/01-vi.svg)
+
+Thi bánh thì phải có ba giám khảo, nên thi máy cũng vậy. Ba giám khảo là Oliver, giáo sư Abel và Alice.
+
+## Ba giám khảo
+
+Oliver thích xem đồ vật bay. Cậu lấy những cái que dài $1$, đút vào máy theo mọi độ nghiêng nghĩ ra được, rồi ghi lại cái dài nhất chui ra. Máy của bác nông dân được $5$, máy của bác hàng xóm được $4$. Đó là giá trị kỳ dị lớn nhất. Con số cho biết một ma trận lớn cỡ nào gọi là **chuẩn**, và chuẩn của Oliver là **chuẩn toán tử**, còn gọi là chuẩn phổ. Ở máy của bác nông dân, không mũi tên nào dài ra quá gấp $5$. Ai đóng cái kệ ở phía sau máy thì biết phải đóng dài bao nhiêu.
+
+Giáo sư Abel không động đến máy. Ông bình phương mọi số trên tấm biển, cộng lại rồi khai căn, giống như khi tính độ dài một mũi tên. Được $\sqrt{9+16}=5$, và tấm biển kia cũng $5$. Đây là **chuẩn Frobenius**. Tính thế này chẳng cần chữ thập, cũng chẳng cần mặt số. Nhưng con số ấy không phải độ dài của thứ gì đi ra cả. Với máy 3 0 / 4 5, chuẩn này là $\sqrt{50}\approx7{,}07$, trong khi ta đã biết không mũi tên nào dài $1$ mà ra khỏi máy ấy lại dài hơn $6{,}71$.
+
+Alice muốn biết gộp mọi hướng lại thì máy kéo được bao nhiêu, nên cô cộng các giá trị kỳ dị. Được $5+0$ và $4+3$. Tổng này là **chuẩn hạt nhân**. Hai máy có cùng chuẩn Frobenius, nhưng máy thứ nhất dồn hết sức vào một hướng, cộng lại là thấy ngay. Thử bình phương tổng ấy: $(\sigma_1+\sigma_2)^2$ bằng $\sigma_1^2+\sigma_2^2$ cộng thêm $2\sigma_1\sigma_2$. Với bác nông dân là $25+0$, với bác hàng xóm là $25+24=49$. Phần cộng thêm chỉ bằng $0$ khi một trong hai lực kéo bằng $0$. Vì vậy, trong những máy có cùng chuẩn Frobenius, tổng nhỏ nhất thuộc về những máy chỉ có một nhạc công.
+
+| Giám khảo | Đo cái gì | Bác nông dân (5 và 0) | Bác hàng xóm (4 và 3) | Giải thuộc về |
+|---|---|---|---|---|
+| Oliver | lực kéo lớn nhất | 5 | 4 | bác nông dân |
+| Giáo sư Abel | bình phương mọi số trên biển, cộng lại, khai căn | 5 | 5 | cả hai |
+| Alice | tổng các giá trị kỳ dị | 5 | 7 | bác hàng xóm |
+
+![Hình 2. Đặt hai giá trị kỳ dị vuông góc với nhau. Oliver lấy cạnh góc vuông dài hơn, giáo sư lấy cạnh huyền, còn Alice đi dọc theo cả hai cạnh góc vuông.](figs/02-vi.svg)
+
+Với cỗ máy nào cũng vậy, số của Oliver nhỏ nhất, số của Alice lớn nhất, số của giáo sư nằm giữa, và có khi chúng bằng nhau. Nhìn hình thì hiểu vì sao. Cạnh huyền không bao giờ ngắn hơn một cạnh góc vuông, cũng không bao giờ dài hơn đường vòng qua cả hai cạnh. Riêng máy của bác nông dân có cạnh thứ hai bằng $0$, nên cả ba số bằng nhau.
+
+Nhưng giáo sư chỉ nhìn tấm biển, sao con số của ông lại dính dáng đến giá trị kỳ dị? Đó là vì phép xoay không làm con số ấy thay đổi. Xoay cả cỗ máy thì các số trên biển khác đi, nhưng mỗi cột là một mũi tên, mà xoay thì mũi tên vẫn dài như cũ. Vậy tổng các bình phương giữ nguyên. Đó là phép xoay cuối. Với phép xoay đầu, hãy lật tấm biển qua đường chéo chính để hàng thành cột. Trên biển vẫn là bốn bình phương ấy, nhưng ba cỗ máy giờ đứng theo thứ tự ngược lại (chương 3), và phép xoay đầu đã thành phép xoay cuối. Vậy phép xoay này cũng không làm tổng thay đổi. Bỏ cả hai phép xoay đi thì chỉ còn máy giữa, mà trên biển máy giữa là hai giá trị kỳ dị. Do đó các bình phương trên tấm biển ban đầu cộng lại đúng bằng $\sigma_1^2+\sigma_2^2$.
+
+![Hình 3. Máy 3 0 / 4 5 trước và sau khi xoay. Các số khác đi, hai cột vẫn dài 5, và tổng các bình phương vẫn là 50.](figs/03-vi.svg)
+
+::: {.verse}
+**Chấm giải**
+
+| Người chờ que phóng ra xa,
+| Người bình phương hết, rồi là lấy căn.
+| Người kia cộng lại băn khoăn:
+| Ba con số ấy, biết rằng ai hơn?
+| Hỏi ra mới rõ nguồn cơn:
+| Ba câu hỏi khác, chẳng hơn kém gì.
 :::
 
-Bác William không ngủ, và có giấy tờ làm chứng.
+Cô Eleanor có ba kết quả mà chỉ có một dòng báo. "Thế ai đúng?", cô hỏi. Giáo sư bảo còn tùy máy dùng làm gì. Muốn kéo một cái xe, và được đặt xe vào khe theo ý mình, thì chọn máy của bác nông dân rồi đặt xe nằm ngang: ở hướng ấy máy kéo mạnh gấp $5$, còn đặt đứng thì máy nhân với $0$. Muốn hướng nào cũng không mất thì chọn máy kia. Còn muốn so hai bảng số với nhau, từng con số một, thì cách của ông tiện nhất. Hai bác nhẩm lại: mỗi người thắng một lần, còn một lần cả hai cùng thắng. Thế là chẳng ai hơn ai, và họ lại nói chuyện với nhau.
 
-Chín giờ sáng thứ Năm, dưới chân cầu thang có hai cái giá, mỗi cái phủ một tấm khăn có ghim một tờ giấy. Bác còn chải cả đầu nữa, vì lần này bác đi cùng.
+## Quầy đoán mũi tên của Oliver
 
-Thế là năm người đẩy, và một con mèo ngồi xe. Đi đường như thế thì chẳng ai nói nhiều. Chỉ đến cổng số tám mươi tám người giữ sảnh mới đứng lại. Một sợi dây buộc mẩu vải đỏ chăng ngang lối.
+Cũng ở hội chợ, Oliver mở một quầy trò chơi. Khách đứng sau tấm rèm, lén cho một mũi tên vào máy. Cậu chỉ thấy cái đi ra. Rồi cậu đi theo đường quay về, như trong vụ chiếc ô, và nói khách đã cho vào mũi tên nào. Nói sai thì cậu mất một chiếc bánh gừng.
 
-"Xin đi vòng phía ngoài," người giữ sảnh nói. "Cổng này thật thà. Muốn đi qua bao nhiêu lần cũng được. Nhưng đi qua nó mà về nhà thì không được."
+Máy của cậu có tấm biển 10 0 / 0 0,1. Cô Eleanor cho vào $(1;0)$, và $(10;0)$ đi ra. Nhưng vạch nhỏ nhất trên thước của Oliver là $0{,}01$. Cậu đọc lệch một vạch, thành ra được $(10;0{,}01)$. Lệch $0{,}01$ so với độ dài $10$ là lệch một phần nghìn. Cậu chia số thứ nhất cho $10$, chia số thứ hai cho $0{,}1$, rồi dõng dạc tuyên bố $(1;0{,}1)$. Bây giờ độ lệch là $0{,}1$ so với độ dài $1$. Một phần nghìn đã thành một phần mười, và cô Eleanor nhăn mặt như thể vừa có ai ngồi phịch lên phím đàn.
 
-"Sao lại không ạ?" Oliver hỏi.
+![Hình 4. Lúc đi ra, độ lệch gần như không thấy. Trên đường về, so với mũi tên, độ lệch lớn lên một trăm lần. Trong hình, các độ lệch được vẽ to hơn thật, còn lại đều đúng tỉ lệ.](figs/04-vi.svg)
 
-Người giữ sảnh đặt hai thanh đồng lên sàn trước cổng, cùng xuất phát từ một cái đinh. Một thanh đi hai ô sang phải, thanh kia đi một ô sang phải và một ô lên trên. Giữa hai đầu thanh đặt lọt một ổ bánh mì. Rồi người giữ sảnh đẩy cả hai qua cổng. Ở phía bên kia chỉ còn thấy một thanh. Phải quỳ xuống mới nhìn ra là hai.
+Oliver không hề tính sai. Mũi tên nằm dọc theo cánh mạnh, trên đường về bị chia cho $10$. Độ lệch nằm dọc theo cánh yếu, ở đó đường về chia cho $0{,}1$, tức là phóng to lên mười lần. So với mũi tên, độ lệch đã lớn lên $10/0{,}1=100$ lần.
 
-"Mùa xuân có một người khách đi qua đây," người giữ sảnh nói. "Sang đến nơi, người ấy đứng yên không nhúc nhích, rồi hắt hơi một cái. Cái hắt hơi xê người ta đi mười trang sổ của tôi, không hơn. Lúc quay về, người ấy đứng cách cái mũ của mình gần một ô rưỡi."
+Con số ấy là **số điều kiện**: giá trị kỳ dị lớn nhất chia cho giá trị kỳ dị nhỏ nhất. Người ta ghi số ấy là $\kappa$, chữ kappa trong tiếng Hy Lạp. Sai số tương đối là sai số đem so với độ dài của chính vật được đo. Trên đường về, sai số tương đối lớn lên nhiều nhất là $\kappa$ lần. Không phải lần nào cũng tệ đến thế. Nếu mũi tên nằm dọc theo cánh yếu còn độ lệch nằm dọc theo cánh mạnh thì sai số tương đối còn nhỏ đi. Nhưng không ai biết trước mình sẽ đo lệch về phía nào.
 
-![Hình 1. Cổng tám mươi tám. Hai thanh cách xa nhau đi vào bên trái, và ở bên phải thì phải nhìn hai lần.](figs/1-eighty-eight.svg)
+| Máy giữa | κ | Lệch 1 phần 1000 thành nhiều nhất là | Có thể tin câu trả lời đến đâu |
+|---|---|---|---|
+| 1 và 1 | 1 | 1 phần 1000 | chính xác như cái thước |
+| 4 và 2 | 2 | 2 phần 1000 | gần được như thế |
+| 10 và 1 | 10 | 1 phần 100 | hai chữ số đầu là đáng đọc |
+| 10 và 0,1 | 100 | 1 phần 10 | chỉ chữ số đầu là đáng đọc |
+| 10 và 0,0001 | $100\,000$ | gấp 100 lần chính mũi tên | không tin được gì |
 
-## Sáu lớn hơn bốn
+![Hình 5. Bốn cỗ máy đầu tiên trong bảng, vẽ sao cho cánh dài bằng nhau. Elip càng dẹt thì κ càng lớn.](figs/05-vi.svg)
 
-Đến trước cánh cổng cuối cùng, bác gỡ hai tờ giấy ra, đặt cạnh nhau trên bậc đá.
+Ai định tính đường về thì nên nhìn $\kappa$ trước. Nếu $\kappa$ là $100$ thì kết quả đo mất đi chừng hai chữ số đáng tin, nếu là $100\,000$ thì mất chừng năm. Tính với nhiều chữ số hơn cũng không cứu được, chỉ có cách đo chính xác hơn.
 
-"Thứ nhất là hai cái bánh," bác nói. "Hai phẩy hai ba sáu rồi còn gì gì nữa thì bác chịu. Bác cắt theo đường chéo. Bánh dài là đường chéo của ba ô nhân sáu ô. Bánh ngắn là đường chéo của một ô nhân hai ô. Đường chéo thì không có số nào chạy theo sau. Nó *hết* là hết."
+::: {.verse}
+**Nốt lệch, lời cô Eleanor**
 
-Oliver mở miệng ra rồi lại ngậm vào. Vì chuyện này mà cậu đã làm gãy một cái bánh.
-
-"Thứ hai," bác William nói. "Có một đêm thôi, nên cái nào cũng sai. Bác gửi một thanh dài một ô sang phải, một thanh dài một ô lên trên, rồi đo xem chúng ra lệch chỗ bao nhiêu. Tính bằng trang giấy." Bác đã mượn một cuốn sổ cũ của người giữ sảnh để đo. Một trang dày bằng một phần nghìn của một ô, và muốn biết một khe rộng bao nhiêu thì cứ nhét từng trang vào mà đếm.
-
-| Thanh đi vào | Máy thứ nhất lệch | Máy thứ hai lệch |
-|---|---|---|
-| một ô sang phải | 6 sang phải, 0 lên trên | 4 sang phải, 4 lên trên |
-| một ô lên trên | 0 sang phải, 6 lên trên | 4 sang phải, 4 lên trên |
-
-"Thế được phép lệch bao nhiêu?" giáo sư hỏi.
-
-Bác William đến bên cánh cửa, lấy ngón cái lần theo mép. Cạnh mỗi cái then có một khe hở nhỏ. Bảy trang nhét vào được, trang thứ tám thì không.
-
-"Bảy," bác nói. "Vậy cái nào cũng dùng được. Cái thứ hai tốt hơn. Bốn ít hơn sáu."
-
-"Khoan đã," Alice nói. "Bốn sang phải *và* bốn lên trên! Thế thì đâu phải là bốn, đó là đường chéo chứ ạ." Cô tính. "Năm phẩy bảy. Vẫn ít hơn sáu."
-
-"Ông thì ông xếp tất cả thành một hàng dài," giáo sư nói. "Bốn con số, bình phương lên, cộng lại, rồi khai căn. Máy thứ nhất lệch tám trang rưỡi, máy thứ hai lệch tám trang." Ông gài bút chì lên tai. "Vậy là cách nào cũng bênh cái thứ hai."
-
-Họ nhấc máy thứ hai vào lỗ. *Cạch.* Oliver đặt hai cái giá ngoài, 71,6 và 45. Và cánh cổng bắt đầu ngân, hơi khàn, như một người đang cảm mà vẫn hát. Sau hai đường khắc, hai cái then cùng trượt ra. Chúng trượt, trượt mãi, rồi dừng.
-
-Còn thiếu đúng một ngón tay.
-
-"Đẩy đi," bác William nói.
-
-"Không ạ," Oliver nói. "Cháu không làm kiểu ấy nữa."
-
-## Bác gửi những thanh nào?
-
-Họ ngồi xuống bậc đá thành một hàng, và một lúc lâu chỉ nghe tiếng Euclid liếm lông.
-
-"Nó lệch có bốn trang," bác William nói. "Mà được phép bảy."
-
-"Bác đã gửi những gì qua ạ?" Oliver hỏi.
-
-"Một thanh sang phải, một thanh lên trên. Ai chẳng gửi thế."
-
-"Hai thanh là cho biết hết về một cánh cổng rồi," Alice nói. "Cái ấy mình biết từ lâu mà."
-
-"Chúng cho biết hết," Oliver nói chậm rãi. "Nhưng chúng không nói *to* lên. Mình vẫn phải hỏi." Cậu nhìn cánh cửa. "Hôm thứ Ba cháu có quả trứng đúng với con mèo sai, và cánh cổng nhận ra ngay. Nó nhìn từng điểm một. Vậy nó đâu chỉ nhìn hai thanh của bác, bác William. Nó nhìn *tất cả* các căm. Hết một vòng."
-
-Bây giờ bạn có thể vượt lên trước họ. Tờ ghi sai số cũng là một bảng như mọi bảng khác. Hãy lấy một chiếc căm dài một ô, chỉ vào chính giữa hướng sang phải và hướng lên trên, tức là vào khoảng (0,7; 0,7). Ở máy thứ nhất nó lệch bao nhiêu trang, còn ở máy thứ hai? Và ở máy thứ hai, căm nào là căm tốt nhất?
-
-::: {.play #worst-spoke}
-![](figs/play-still.svg)
-
-**Chiếc căm tệ nhất.** Đây là bốn cỗ máy, mỗi máy có một tờ ghi sai số tính bằng trang. Hãy xoay chiếc căm đủ một vòng. Mũi tên đỏ là chỗ lệch mà căm ấy gây ra, còn vòng tròn nét đứt có bán kính bảy trang. Rồi hãy nói xem máy có lắp được không. Có hai tờ giấy gần như giống hệt nhau, vậy mà chỉ một tờ là lắp được. Trên giấy: với các hàng 4 4 và 4 4, căm (x, y) lệch 4x + 4y sang phải và 4x + 4y lên trên. Hãy thử (1, 0), (0, 1), (0,7; 0,7) và (−0,7; 0,7).
+| Tôi đánh lệch một nốt,
+| Khẽ thôi, chẳng ai hay.
+| Đi ngược qua cỗ máy,
+| Nốt lệch vang cả ngày.
+|
+| Bản nhạc về vẫn nhỏ,
+| Nốt sai về thật to.
+| Thấy hai lực chênh quá,
+| Đừng tin vội, hãy đo.
 :::
 
-Họ lấy một thanh dài một ô, đặt lên cái đinh bên trái rồi xoay từng chút một. Oliver đẩy, còn bác William đếm trang.
+## Số nhỏ thì không đáng sợ
 
-Với máy thứ nhất thì chán ngắt. Sáu. Sáu. Sáu. Căm nào cũng lệch sáu trang, không căm nào hơn.
+Từ đó Oliver nghi ngờ mọi thứ nhỏ bé. Có một cỗ máy ghi 0,1 0 / 0 0,1, làm mọi thứ nhỏ đi mười lần. Định thức chỉ có $0{,}01$, trông như sắp ép bẹp cái gì đó đến nơi. Nhưng máy kéo hai hướng đều như nhau, nên $\kappa=1$. Trên đường về, mũi tên dài ra mười lần, độ lệch cũng dài ra mười lần, nên tỉ số giữa chúng vẫn như cũ.
 
-Với máy thứ hai thì bắt đầu ở năm phẩy bảy. Xoay thêm một chút là sáu rưỡi, rồi bảy rưỡi. Đến chính giữa hướng sang phải và hướng lên trên, bác William nhét trang thứ tám vào, và nó lọt.
+Ngược lại, máy ở quầy đoán có định thức $10\cdot0{,}1=1$, trông rất yên tâm. Định thức chỉ cho biết diện tích thay đổi ra sao, và ở đó một lực kéo lớn có thể che mất một lực kéo nhỏ. Bảng số chia một trăm con số cho mười có định thức với $99$ chữ số $0$ đứng sau dấu phẩy rồi mới đến chữ số $1$, thế mà vẫn vô hại.
 
-"Đây rồi," Oliver nói.
+![Hình 6. Định thức nhỏ mà κ = 1, định thức bằng 1 mà κ = 100. Cỗ máy thứ hai mới đáng ngại.](figs/06-vi.svg)
 
-Họ xoay tiếp, và các trang giấy lại lần lượt được rút ra. Năm, ba, một. Ở phía đường đi xuống, chính giữa hướng lên trên và hướng sang trái, bác William cầm đúng một trang ướm vào khe mà không sao nhét được.
+Còn một cách nữa để thấy mối nguy. Ở máy trong quầy đoán, chỉ cần đổi số $0{,}1$ đi $0{,}1$ là tấm biển thành 10 0 / 0 0, một cỗ máy ép bẹp mọi thứ. So với lực kéo $10$, đó chỉ là thay đổi một phần trăm, và một phần trăm chính là $1/\kappa$.
 
-"Căm này không lệch tí nào," bác nói. Giọng ấy bác thường chỉ dùng khi nói về pho mát. "Nó *hoàn hảo*. Bác làm ra đấy."
+## Con đường đã đi
 
-![Hình 2. Sai số của tất cả các căm khi đặt chung lại. Máy thứ nhất cho một vòng tròn sáu trang. Máy thứ hai cho một cái que, và hai đầu que thò ra ngoài số bảy.](figs/2-mistakes.svg)
+![Hình 7. Năm con số có thể hỏi ở một cỗ máy, và mỗi con số trả lời câu hỏi nào.](figs/07-vi.svg)
 
-Alice đếm trên ngón tay. "Nhưng thế thì máy thứ hai *đúng là* tốt hơn! Hơn một nửa số căm ở đó lệch ít hơn ở máy thứ nhất. Mà gộp tất cả lại thì nó vẫn tốt hơn. Cách xếp hàng dài của ông cũng bảo thế."
+Cô Eleanor chừa thêm chỗ trên trang ba để in cả bảng của ba giám khảo, câu hỏi in trước, con số in sau. Hai bác chia đôi giải thưởng. Rồi bác nông dân đẩy máy của mình sang quầy Oliver. Ở máy này phải lấy $5$ chia cho $0$, chẳng ra số nào cả. Các nhà toán học ghi $\kappa=\infty$.
 
-"Tính trung bình thì vậy," giáo sư nói.
-
-"Nhưng cửa có tính trung bình đâu," Oliver nói. Cậu đưa tay lên trán, chỗ vẫn còn một vết vàng vàng. "Em nhớ cái cửa xưởng của bác William không? Bên trái cao lắm. Ở bên ấy thì đội mũ cũng đi lọt. Còn bên phải thì cái xà sụt xuống. Tính trung bình thì rộng rãi. Anh đến đó hai lần, và cả hai lần anh chỉ gặp cái xà."
-
-Bác William gật đầu. Ở đầu thấp của cái xà có khắc mấy câu, và bác hát lên, vì nó có điệu hẳn hoi.
-
-::: verse
-| Bên này cao, chính giữa cao,
-| đội thêm cái mũ bước vào vẫn dư.
-| Chỉ riêng một chỗ thấp hư,
-| đêm nằm sờ trán lại như thấy xà.
-:::
-
-![Hình 3. Cửa xưởng của bác William. Đường nét đứt là độ cao trung bình.](figs/3-beam.svg)
-
-## Sai số cũng là một cỗ máy
-
-Alice vẫn nhìn tờ giấy thứ hai. Bốn và bốn, bên dưới là bốn và bốn.
-
-"Tao biết mày rồi," cô bảo nó. "Mày là đồ *dẹt*! Đưa gì vào thì cũng ra trên đường đi lên." Cô lấy cây bút chì trên tai giáo sư. "Sai số cũng là một cỗ máy. Vậy là nó có hai bánh. Ở tờ này thì mọi cái sai dồn hết vào một bánh. Tám và không. Còn ở tờ kia hai bánh đứng ở sáu và sáu."
-
-"Và bánh lớn chính là chiếc căm tệ nhất," Oliver nói.
-
-"Luôn luôn là vậy," giáo sư nói. "Người ta nói một cỗ máy lớn bao nhiêu là theo cách ấy. Không hỏi nó làm gì với phần đông các căm. Hỏi nó làm gì với căm bị nặng nhất. Cái đó gọi là *chuẩn*." Ông nhìn phép tính của chính mình, căn của tổng các bình phương, và khoanh quanh nó một nét thân ái. "Cái này cũng là một chuẩn. Nó tính nhanh hơn, và không bao giờ nói thiếu. Có điều nó bảo máy thứ nhất là tám rưỡi, và nếu nghe nó thì mình đã vứt máy ấy đi rồi."
-
-Họ nhấc máy thứ hai ra và đặt máy thứ nhất vào. *Cạch.* Cánh cổng ngân lên, và lần này nó không bị cảm. Hai cái then trượt. Then dài dừng với một tiếng thịch, bàn chân cũng cảm thấy. Then ngắn dừng với một tiếng tách, chẳng to hơn tiếng thìa cà phê.
-
-Mọi người chờ xem cái nào sẽ lại rơi xuống.
-
-Không cái nào rơi.
-
-"Hai," Oliver nói rất khẽ.
-
-## Có giống cổng tám mươi tám không?
-
-Cánh cổng ngân nga. Bây giờ chỉ còn việc đẩy. Oliver đã đưa tay ra.
-
-"Dừng lại!" Alice nói. "Mình còn phải *về* nữa. Nhỡ nó giống cổng tám mươi tám thì sao?"
-
-Giáo sư ngồi xuống bậc đá và viết ra hai bánh của cổng tám mươi tám. Bánh lớn đứng ở hai và một tí, bánh nhỏ đứng ở 0,005. Bánh lớn gấp bốn trăm lẻ hai lần bánh nhỏ.
-
-"Lúc đi, căm được kéo dài nhất là theo bánh lớn," Alice nói. "Còn lúc về thì lại dài nhất theo bánh *nhỏ*, vì các bánh lật ngược lại. Vậy một chỗ lệch mà nằm đúng phía bánh nhỏ thì về đến nhà nó thành khổng lồ."
-
-"So với chiếc căm thì lớn lên đến bốn trăm lẻ hai lần," giáo sư nói. "Một cái hắt hơi."
-
-"Thế còn cổng này?" Oliver hỏi.
-
-Hai con số này họ biết từ hôm thứ Hai, nhưng chưa ai đem chia cho nhau. Sáu phẩy bảy mốt và hai phẩy hai tư. Bác William không cần chia. Bác nhìn hai đường chéo của mình, ba ô nhân sáu ô và một ô nhân hai ô, rồi ướm cái ngắn dọc theo cái dài, một lần, hai lần, ba lần.
-
-"Ba," bác nói. "Vừa khít."
-
-"Vậy ở bên kia mình lệch một phần trăm thì về đến nhà nhiều nhất là ba phần trăm," Alice nói. "Thế thì sống được. Vẫn tìm thấy mũ."
-
-"Tôi vẫn bảo đây là một cánh cổng tốt mà," người giữ sảnh nói. "Tôi ghi vào sổ đây. *Hai then đều mở. Tính tình hiền lành.*" Người giữ sảnh mở trang cuối cùng, nơi mới chỉ có một dòng của hôm thứ Tư, và liếm đầu bút chì.
-
-Một giọt nước rơi xuống trang giấy.
-
-Nó rơi đúng chỗ người giữ sảnh định đặt bút. Nó làm thành một đốm tròn màu xám, và cái đốm loang ra.
-
-## Hình vẽ ở mặt sau
-
-Tất cả cùng ngước lên. Lần này không có khăn phơi nào che nữa.
-
-"Ở đây nhỏ giọt từ hôm thứ Hai," Alice nói. "Chỗ cầu thang thì không."
-
-Cô lật mặt sau tờ giấy thứ hai của bác William. Dọc đường cô đã đếm bước. Sảnh không chạy thẳng. Nó chạy qua chạy lại như dải ruy băng xếp trong ngăn kéo, và sau bốn ngày cô thuộc lòng các chỗ ngoặt. Bây giờ cô vẽ ra, mỗi đoạn một mũi tên, đầu cái này nối đuôi cái kia. Mười hai mũi tên dài, gần như triệt tiêu lẫn nhau, và mũi tên thứ mười ba thì ngắn. Tất cả hơn mười nghìn bước chân. Khi cô đặt thước từ đuôi mũi tên đầu đến đầu mũi tên cuối thì được một trăm bốn mươi.
-
-"Cách cầu thang một trăm bốn mươi bước," cô nói. "Chỉ có thế. Đi thẳng từ cửa hàng của ông Edmund ra."
-
-"Nhưng đi thẳng từ cửa hàng của ông Edmund ra thì làm gì có gì," Oliver nói. "Chỉ có mỗi..."
-
-Cậu không nói tiếp. Một giọt nữa rơi xuống.
-
-"Chúng ta đang ở dưới sông," giáo sư nói.
-
-![Hình 4. Đường đi trong sảnh, từng đoạn một. Mũi tên đỏ là những gì còn lại của mười nghìn bước chân.](figs/4-ribbon.svg)
-
-Không ai lùi lại, nhưng cũng không còn ai đứng tựa vào cánh cổng nữa.
-
-"Biết đâu đây đã là bờ bên kia rồi," Alice nói. "Đến tường vườn là một trăm mét. Nếu bước của em dài thì mình đến nơi rồi. Nếu bước em ngắn thì sau cánh cửa này là giữa lòng sông."
-
-Người giữ sảnh gập sổ lại cho khỏi ướt thêm. Rồi người giữ sảnh cầm cây đèn, đi qua mặt họ đến bên cánh cổng, quay lại, và ngồi bệt xuống sàn, lưng tựa vào cửa, đúng chỗ hai đường khắc cắt nhau.
-
-"Không ai được đẩy," người giữ sảnh nói.
-
-"Nhưng nó *mở* rồi mà!" Oliver kêu lên. "Mất của chúng cháu bốn ngày đấy! Thứ Bảy là đóng rồi!"
-
-"Mùa thu nước dâng lên qua sàn," người giữ sảnh nói. "Nước lên từ từ, cao bằng một bàn tay, rồi nước rút. Đó là khách. Tôi quen. Còn nước đi vào bằng cửa thì lại là chuyện khác. Khi ấy nó đến chỗ bốn cổng dẹt, đến chỗ cổng xô nghiêng, đến chỗ tất cả những cổng còn lại. Chúng có chạy được đâu." Ngọn đèn cháy rất yên. "Tôi có một trăm mười một cánh cổng. Nếu có ai biết sau cánh này là gì, tôi sẽ đẩy cùng các cháu. Nghĩ là biết thì không được. Phải *biết* cơ."
-
-Bác William áp bàn tay to lên mặt đồng, phía trên cao, quá cái mũ trùm của người giữ sảnh, và để yên ở đó một lúc.
-
-"Sao?" giáo sư hỏi.
-
-"Lạnh," bác William nói.
-
-Lạnh thì có thể là bất cứ thứ gì.
-
-![Hình 5. Hai then đã mở, và không ai đẩy.](figs/5-nobody-pushes.svg)
+Nhưng rèm đã kéo, đã có người cho một mũi tên vào, và $(3;4)$ vừa đi ra. Lúc vào có thể là $(1;0)$, có thể là $(1;3)$, có thể là một chiếc ô. Oliver nhìn chiếc bánh gừng cuối cùng. Nếu giá trị kỳ dị nhỏ nhất bằng $0$ thì người đoán thật thà phải trả lời sao đây?
 
 ## Bí mật toán học
 
-Một cỗ máy lớn bao nhiêu? Có hai câu trả lời hay. Câu thứ nhất hỏi về chiếc căm tệ nhất. Đó là **chuẩn phổ**, số lần lớn nhất mà $A$ có thể kéo dài một vật:
+> Cho $A$ có các giá trị kỳ dị $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
+>
+> **Chuẩn toán tử:** $\lVert A\rVert=\sigma_1$, và $\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$ với mọi $\mathbf x$.
+>
+> **Chuẩn Frobenius:** $\lVert A\rVert_F$ là căn của tổng bình phương mọi phần tử, và cũng bằng $\sqrt{\sigma_1^2+\dots+\sigma_p^2}$.
+>
+> **Chuẩn hạt nhân:** $\lVert A\rVert_*=\sigma_1+\dots+\sigma_p$.
+>
+> Phép xoay không làm thay đổi các số này, và $\lVert A\rVert\le\lVert A\rVert_F\le\lVert A\rVert_*$.
+>
+> **Số điều kiện:** nếu $A$ là ma trận vuông và $\sigma_n>0$ thì $\kappa(A)=\dfrac{\sigma_1}{\sigma_n}\ge1$. Nếu $A\mathbf x=\mathbf b$ và $A\hat{\mathbf x}=\hat{\mathbf b}$, với $\mathbf b\ne\mathbf 0$, thì
+>
+> $$\dfrac{\lVert\hat{\mathbf x}-\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\dfrac{\lVert\hat{\mathbf b}-\mathbf b\rVert}{\lVert\mathbf b\rVert}$$
+>
+> **Khoảng cách đến chỗ hỏng:** nếu $A$ là ma trận vuông thì ma trận ép bẹp gần nhất cách $A$ đúng $\sigma_n$, nghĩa là hiệu của hai ma trận có chuẩn toán tử bằng $\sigma_n$.
 
-$$\lVert A\rVert=\max_{\mathbf x\ne\mathbf 0}\frac{\lVert A\mathbf x\rVert}{\lVert\mathbf x\rVert}=\sigma_1.$$
+Hai vạch đứng là ký hiệu của độ dài hay độ lớn, chữ nhỏ ghi phía sau cho biết giám khảo nào đã đo. Dấu mũ chỉ những gì có dính sai số: $\hat{\mathbf b}$ là số đo có lệch, còn $\hat{\mathbf x}$ là kết quả tính từ số ấy. Chữ $p$ là số nhỏ hơn trong hai số: số hàng và số cột.
 
-Đó chính là bánh lớn, vì phép xoay đầu và phép xoay cuối không làm gì dài ra. Câu thứ hai coi cả bảng là một danh sách số dài và đo nó bằng Pythagoras. Đó là **chuẩn Frobenius**:
+Để hiểu điều cuối cùng, hãy lấy máy của bác hàng xóm với hai lực kéo $4$ và $3$. Thay đổi $3$ thì lực kéo nhỏ thành $0$, và máy ép bẹp mọi thứ. Thay đổi ít hơn thì không được. Thay đổi tấm biển tức là cộng thêm vào đó một bảng số khác. Nếu bảng cộng thêm có chuẩn toán tử nhỏ hơn $3$ thì đầu mút của mỗi mũi tên dài $1$ chỉ xê dịch một đoạn ngắn hơn $3$. Mà máy kéo mọi mũi tên ấy thành ít nhất là $3$, nên không mũi tên nào về đến $0$.
 
-$$\lVert A\rVert_F=\sqrt{\sum_{i,j}a_{ij}^2}=\sqrt{\sigma_1^2+\sigma_2^2+\dots+\sigma_p^2}.$$
+## Sổ tay của Alice
 
-Nó tính nhanh, và không bao giờ nhỏ hơn chuẩn thứ nhất. Với cánh cổng cuối cùng, $\sqrt{9+16+0+25}=\sqrt{50}\approx7{,}07$, và $\sigma_1^2+\sigma_2^2=45+5$ lại đúng là 50. Còn bánh lớn là 6,71.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chuẩn toán tử | Cái que dài nhất bay ra | Cam đoan đồ vật dài ra nhiều nhất bao nhiêu |
+| Chuẩn Frobenius | Cạnh huyền của tam giác | So hai bảng số theo từng con số |
+| Chuẩn hạt nhân | Đường đi dọc theo cả hai cạnh góc vuông | Xem sức kéo dồn vào một hướng hay chia ra nhiều hướng |
+| Phép xoay | Hai cột vẫn dài 5 | Biết rằng chuẩn thuộc về cỗ máy, không thuộc về cách đặt giấy |
+| Số điều kiện | Bản nhạc vẫn nhỏ, nốt lệch vang to | Biết sai số tương đối lớn lên nhiều nhất bao nhiêu lần |
+| Định thức | Diện tích có một cạnh mảnh và một cạnh dài | Không dùng để báo nguy được |
+| Giá trị kỳ dị nhỏ nhất | Thay đổi biến tấm biển của Oliver thành 10 0 / 0 0 | Biết cỗ máy ép bẹp gần nhất còn cách bao xa |
 
-| Sai số tính bằng trang | Số lớn nhất | Chuẩn Frobenius | Chuẩn phổ, chiếc căm tệ nhất |
-|---|---|---|---|
-| $\begin{pmatrix}6&0\\0&6\end{pmatrix}$ | 6 | 8,49 | **6** |
-| $\begin{pmatrix}4&4\\4&4\end{pmatrix}$ | 4 | 8 | **8** |
+## Thử nghĩ xem
 
-Bác William chỉ đo cái máy ở giữa, và thế là đủ. Sau nó là một phép xoay, trước nó cũng là một phép xoay. Hai phép xoay này không làm thay đổi chuẩn nào trong hai chuẩn, nên cả cánh cổng lệch bao nhiêu là do cái ở giữa lệch bấy nhiêu.
+1. Một cỗ máy có chín con số, với các giá trị kỳ dị $6$, $3$ và $2$. Ba giám khảo ghi những số nào, và $\kappa$ bằng bao nhiêu?
+2. Thước của Oliver có sai số tương đối $0{,}002$, máy của cậu có $\kappa=50$. Sai số tương đối của câu trả lời lớn nhất là bao nhiêu? Nếu mọi số trên biển đều nhỏ đi mười lần thì sao?
+3. Có một cỗ máy chỉ biết xoay. Với máy ấy, chuẩn của Oliver và $\kappa$ bằng bao nhiêu, và vì sao đó là cỗ máy tốt nhất cho quầy đoán?
 
-Đường về có các bánh $1/\sigma_i$, nên chuẩn của nó là $1/\sigma_n$. Ghép hai thứ lại, ta được **số điều kiện** của một cỗ máy có đường về:
-
-$$\kappa(A)=\lVert A\rVert\,\lVert A^{-1}\rVert=\frac{\sigma_1}{\sigma_n},\qquad\frac{\lVert\delta\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\frac{\lVert\delta\mathbf b\rVert}{\lVert\mathbf b\rVert}.$$
-
-Nói bằng lời: nếu thứ đi ra bị sai một phần nghìn, thì thứ đi vào mà ta tính ngược lại sai nhiều nhất $\kappa$ phần nghìn. Với cánh cổng chỉ biết xoay thì $\kappa$ là 1, và không thể nhỏ hơn. Với cánh cổng cuối cùng nó là 3, còn với cổng tám mươi tám là 402. Nếu $\kappa$ vào khoảng $10^k$ thì trên đường về phải tính trước là mất khoảng $k$ chữ số.
-
-Con số bằng đồng không cho biết gì về chuyện này. Cổng tám mươi tám có con số bằng đồng là $1\cdot1{,}01-1\cdot1=0{,}01$, trông rất đáng ngại. Nhưng một cánh cổng thu mọi thứ nhỏ lại mười lần theo cả hai chiều cũng có $0{,}1\cdot0{,}1=0{,}01$. Số điều kiện của nó là 1, và ở đó tha hồ mà hắt hơi.
-
-## Thử tại nhà: hai cái thước và một sợi tóc
-
-Đặt hai cái thước lên tờ giấy sao cho chúng cắt nhau vuông góc, rồi đánh dấu chỗ hai mép thước gặp nhau. Bây giờ dịch một cái thước sang bên một milimét, đừng xoay nó. Chỗ cắt nhau cũng dịch một milimét.
-
-Rồi đặt hai cái thước gần như song song, để chúng cắt nhau thật chậm. Đánh dấu chỗ cắt nhau, rồi lại dịch một cái thước một milimét. Lần này chỗ cắt nhau chạy một mạch. Hai phương trình hai ẩn chính là hai cái thước như thế, và cặp thước này là một cánh cổng kiểu tám mươi tám.
-
-## Câu đố
-
-1. Máy thứ ba thế này: một ô sang phải thì lệch 5 sang phải, một ô lên trên cũng lệch 5 sang phải. Nó không bao giờ lệch lên trên. Cánh cửa vẫn cho phép bảy trang. Máy này có lắp được không?
-2. Các bánh của một cánh cổng đứng ở 12, 4 và 3. Chuẩn phổ, chuẩn Frobenius và số điều kiện của nó là bao nhiêu?
-3. Các bánh của một cánh cổng đứng ở 1000 và ở 0,001. Bạn đã đo thứ đi ra, và mười chữ số là đúng. Khi tính ngược lại thứ đi vào, bạn có thể tin được khoảng bao nhiêu chữ số?
-
-::: answers
-**1.** Không, nhưng chỉ hụt một sợi tóc. Căm nằm chính giữa hướng sang phải và hướng lên trên lệch 5 nhân căn bậc hai của hai, tức khoảng 7,07. Bảng sai số có các hàng 5 5 và 0 0, hai bánh của nó là 7,07 và 0. **2.** 12, rồi 13, vì 144 + 16 + 9 bằng 169, và 12 chia 3 bằng 4. **3.** Khoảng bốn. Số điều kiện là một triệu, nên phải tính trước là mất sáu chữ số.
+::: {.answers}
+**Lời giải.** 1. Oliver ghi $6$, giáo sư ghi $\sqrt{36+9+4}=7$, Alice ghi $11$. $\kappa=6/2=3$. 2. Nhiều nhất là $50\cdot0{,}002=0{,}1$, tức là một phần mười. Các số nhỏ đi thì cũng vậy, vì cả hai giá trị kỳ dị cùng bị chia cho mười và tỉ số vẫn là $50$. 3. Mọi giá trị kỳ dị đều bằng $1$, nên chuẩn bằng $1$ và $\kappa=1$. Trên đường về, sai số tương đối không lớn lên chút nào.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Số điều kiện cũng là một chiếc căm tệ nhất. Nó cho biết chuyện có thể tệ đến đâu, chứ không nói là sẽ tệ đến thế. Phần lớn những cái hắt hơi ở cổng tám mươi tám đưa khách về gần cái mũ hơn là người giữ sảnh kể. Có điều trước khi hắt hơi thì không ai biết đó sẽ là loại hắt hơi nào.
+**Một tiếng mắng.** Người đặt tên cho số điều kiện là Alan Turing, năm 1948. Trong một bài báo năm ấy, ông nhận xét rằng chữ "ill-conditioned" (điều kiện xấu) đã có người dùng từ trước, đôi khi "chỉ như một tiếng mắng dành cho các ma trận hay phương trình". Nhưng phần nhiều, theo ông, chữ ấy mang nghĩa gần với điều mà ông định nghĩa bằng con số ngay sau đó. Trước kia, ai tính ra kết quả sai thì chỉ biết mắng phương trình.
 
-Và không phải cánh cửa nào trên đời cũng như cánh cửa này. Nếu ta cho cả một đám đông đi qua một cỗ máy, mà có một người bị cộc đầu cũng không sao, thì trung bình lại là câu hỏi đúng.
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ C, mục "Condition number", MacTutor, Đại học St Andrews.*
 
-## Trên bến tàu
+**Một hệ số trên trời.** Máy thu vệ tinh tìm vị trí của mình từ khoảng cách đến vài vệ tinh, và đây cũng là một đường quay về. Năm 1999, Richard Langley giải thích rằng sai số đo bị nhân với một hệ số chỉ phụ thuộc vào chỗ đứng của các vệ tinh. Khi chúng chen nhau trong một khoảng trời nhỏ, hệ số ấy lớn. Ông nêu một nơi hay gặp chuyện này: những con phố nằm giữa các tòa nhà cao. Máy thu có tốt đến mấy thì câu trả lời vẫn có thể kém, vì độ lệch rơi đúng vào cánh yếu.
 
-Buổi chiều tối họ ngồi thành một hàng trên bến và nhìn ra sông. Sông rộng, xám, và chẳng vội gì. Bờ bên kia là bức tường dài, chân tường ngâm trong nước. Từ đây ngày nào cũng thấy nó, nhưng chỉ thấy từ bên ngoài.
-
-"Thế nào cũng có người đã nhìn thấy nó từ *bên trong*," Alice nói.
-
-"Ai chứ?" Oliver nói. "Đã có ai sang đấy bao giờ."
-
-Sau lưng họ có tiếng kin kít. Bác William đẩy cái máy thứ hai dọc theo bến. Bác đã định quẳng nó xuống sông, bác bảo, nhưng nó hoàn hảo với một chiếc căm, mà thứ như thế thì ai nỡ vứt. Bác dựng nó trước bếp của cô Clara. Cô Clara, người đã mong một thứ kiểu này mấy năm rồi, phơi ngay lên đó sáu cái khăn lau bát.
-
-Đến bữa tối thì khăn khô, và chỉ hơi lệch một tí.
-
-"Ngày mai bà thắp đèn đến," giáo sư nói. "Bà ấy làm việc trong sảnh đó ba mươi mốt năm rồi."
-
-"Trong căn phòng tối ấy ạ," Oliver nói. "Từ đấy thì nhìn thấy gì được?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Một câu mắng**
-
-Một hệ phương trình bị gọi là "điều kiện xấu" (tiếng Anh: ill-conditioned) nếu một sai số nhỏ trong đó có thể thành một sai số lớn trong đáp số. Năm 1948, Alan Turing viết về việc làm tròn số trong những phép tính dài. Ông nhận xét rằng đôi khi người ta dùng từ ấy chỉ để mắng một ma trận hay một phương trình. Nhưng thường thì, ông viết tiếp, nó có vẻ mang một nghĩa gần với nghĩa mà ông sắp định nghĩa. Rồi ông cho câu mắng ấy một con số. Ông đặt ra những thước đo cho nó và gọi chúng là số điều kiện. Vậy là từ có trước, và người ta đã biết nỗi khổ này từ lâu trước khi nói được nó lớn bao nhiêu.
-
-*Nguồn: A. M. Turing, bài về sai số làm tròn trong các phép tính ma trận, 1948, trang 297, theo J. Miller, bộ sưu tập những lần dùng sớm nhất của các từ toán học, chữ C.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Những vệ tinh đứng quá gần nhau**
-
-Máy thu GPS tính ra chỗ đứng của mình từ khoảng cách đến vài vệ tinh, và khoảng cách nào cũng sai một chút. Vị trí tính ra sai bao nhiêu còn tùy các vệ tinh đứng ở đâu trên trời. Nếu chúng tản ra đều thì sai số vẫn nhỏ. Nếu chúng đứng sát nhau thì cùng một sai số về khoảng cách lại gây ra sai số lớn hơn về vị trí. Người ta gọi đó là độ suy giảm chính xác (tiếng Anh: dilution of precision). Đó là một hệ số để nhân vào, và nó chỉ phụ thuộc vào các hướng. Trong một con phố giữa những tòa nhà cao, hệ số ấy có thể lớn hơn sáu, vì ở đó chỉ nhìn thấy một mảnh trời hẹp.
-
-*Nguồn: R. B. Langley, Dilution of Precision, tạp chí GPS World, tháng 5 năm 1999.*
-:::
-
-::: links
-**Truyện sau:** 13.5, *Những cái móc trống*, trong đó một bà cụ phải trả lời bốn mươi lá thư của những cánh cổng hay quên.
-
-**Quay lại:** 13.2, *Ba cái giá phơi khăn*, nơi Oliver có quả trứng đúng và con mèo sai.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Alice thân mến, ở đây số nào chúng tôi cũng làm tròn, và làm rất tử tế. Nếu vẫn có chuyện không hay, việc đầu tiên là chúng tôi hỏi số điều kiện. Phần nhiều thì không phải lỗi của chúng tôi. Edmund & Sons, chi nhánh Làm Tròn."*
-
-**Trong Math3 Handbook:** A1, mục 13.4, các định nghĩa `def:spectral-norm`, `def:frobenius-norm` và `def:condition-number`, định lý `thm:norm-sigma`, công thức `eq:condition-bound`.
-:::
+*Nguồn: R. B. Langley, "Dilution of Precision", GPS World, tháng 5 năm 1999.*

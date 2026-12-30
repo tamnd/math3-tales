@@ -1,268 +1,165 @@
 ---
-title: Two Worlds with One Secret
+title: The Cloakroom of the Curves
+form: 2
 ---
 
-::: sofar
-**The story so far.** Oliver has his shadow back, rolled up and tied with a thread. But it has been through the green machine, and it is much too long and quite askew. What the machine does can be written down in four numbers, and it can be undone. Alice wants to push the shadow back through from behind. Tomorrow at six the hall closes.
-:::
+The cloakroom behind the hall takes anything that can be hung on a hook, and on the night of the concert it took curves. Behind the counter the room has no end, and every curve $a+bx+cx^2$ has a hook of its own there, with a spare one on it for bad weather. Edmund hung up what the guests had brought, and each guest received a ticket with three numbers. Professor Abel had come in $2+3x+5x^2$ and got the ticket $(2,3,5)$. The lady behind him had come in $1+4x^2$ and got $(1,0,4)$.
 
-On Friday morning they stood behind the green machine, and there was nothing there.
-
-There was the machine, of course. But on the front it had an opening and a grip and a blank plate, and on the back it was as smooth as a spoon. Alice felt it all over, as high as she could reach.
-
-"There's no handle," she said.
-
-"On none of them," said the keeper. "One goes in at the front and comes out behind. If people went in from behind, nobody would know any more what is *before* and what is *after*, and I could throw the book away."
-
-Alice took the rolled shadow all the same, set it against the smooth side and pushed. She leaned on it with her shoulder. The shadow bent in the middle, slid down slowly and lay on the white stone. It had one hand up.
-
-"I felt that," said Oliver. "I think."
-
-## A gate and its way back
-
-"We don't need the back," said Alice, and she was out of breath. "We need *another* machine. One that undoes this one. In the shed there was a way to work it out." She squatted down with her chalk. It took her a while, because she had to rub out a minus sign and put it in again somewhere else.
-
-$$\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$$
-
-"There," she said. "That undoes it."
-
-"That is a plate," said the professor.
-
-"Yes."
-
-"And how do you push a shadow through a plate?"
-
-Alice looked at the chalk on the floor. It was right, and it was as flat as chalk is.
-
-"Then where is the gate that this belongs to?" Oliver asked the keeper. "Is there one?"
-
-"The gates came in pairs, each with its way back." The keeper shook the lantern a little, as one does when one would rather talk about something else. "In my first year I had them standing face to face. It was tidy. Then somebody sent a rod through, just once. The gate sent it to the way back, and the way back sent it to the gate. That went on for nine days. In the end the rod was as thin as a needle, and nobody could sleep for the noise. Since then the ways back are no longer here."
-
-![Figure 1. The first year of the hall. Whatever the one gate did, the other one undid, and neither of them wanted to stop.](figs/1-pair.svg)
-
-"Where are they?"
-
-"Where nobody can send a rod through them by mistake." The keeper nodded at the curtain. "In the dark room. And on the morning when the green one stood here, there was one frame more in there."
-
-"But there are no arrows in there," said Alice. "Nothing fits. I tried it on Wednesday."
-
-"Just so," said the keeper contentedly.
-
-## The woman on the ladder
-
-On Fridays the lamplighter came. She was old, she smelled of lamp oil, and she stood on the seventh rung of a ladder with a measuring stick in her teeth. On the wall hung two garlands. She was busy with a third.
-
-"Don't shake it," she said. "I'm putting two together."
-
-She measured how high the first garland hung in the first square, and then the second one in the same square. She laid the two heights end to end and hung a lamp there. Then she climbed down, moved the ladder by one square and climbed up again.
-
-"Do you do that with each lamp?" asked Oliver.
-
-"With each lamp. Since there have been lamps. My knees could tell you something." She pointed down with the stick. "Read me what's on the slate, boy. I can't see it from here."
-
-On a hook hung a slate with chalk marks, one line for each garland. "Hangs at two, climbs one," read Oliver. "Hangs at three, climbs three. And under that there's nothing yet."
-
-"There'll be something when I'm done. I hang it first, and then I look what it has become."
-
-All round the room hung frames. There were dozens, narrow ones, each with its hum. Between them many hooks were empty, and there was dust on them.
-
-"Which of those is the way back of a green machine?" asked Alice.
-
-"Of a *what*?"
-
-"A machine that sends arrows," said Alice. "One step to the right it sends to two and one."
-
-"I don't know any arrows," said the lamplighter. "Garlands go in here and garlands come out. What one says about them outside I can't help." She moved the ladder. "And the empty hooks are for the gates that forget. They still write to me once a year that the way back will come later."
-
-After seven lamps the third garland was hanging. The lamplighter climbed down, looked up, moved her lips and wrote on the slate: *Hangs at five, climbs four.*
-
-Oliver said nothing. He looked at the slate, and then at the inside of his left hand. Something was still written there from yesterday, in chalk that had not quite come off.
-
-| On the slate | On Oliver's hand |
+| The curve on the hook | The ticket |
 |---|---|
-| hangs at 2, climbs 1 | the feet, $(2,1)$ |
-| hangs at 3, climbs 3 | from the feet to the head, $(3,3)$ |
-| hangs at 5, climbs 4 | the head, $(5,4)$ |
+| $2+3x+5x^2$ | $(2,3,5)$ |
+| $1+4x^2$ | $(1,0,4)$ |
+| $x$ | $(0,1,0)$ |
+| the flat curve $0$ | $(0,0,0)$ |
 
-"She has hung up my shadow," he said.
+After the concert it was raining, and there was only one cab. The professor and the lady decided to go home under one curve, namely the sum of the two. Edmund did not get up. He added the tickets, $(2,3,5)+(1,0,4)=(3,3,9)$, sent Oliver to the hook with that number, and Oliver came back with the spare curve $3+3x+9x^2$. It was the right one, to the last fold.
 
-## The same sum
+How can a man who looks only at tickets know what the curves are doing?
 
-"That's an accident," said Alice.
+## Coats and tickets
 
-"No. Look what I did yesterday. I started at the feet, I went three over and three up, and I was at the head. I added the first numbers, and I added the second numbers. And she needed seven lamps and a ladder, and she got the *same sum*." He held his hand up to the lamps. "She adds what it hangs at, and she adds what it climbs. It's just that she doesn't know it. She adds my numbers, only in lamps."
+A curve is not a list of three numbers. You can draw a curve, and you can stand under it when it rains. With a list you can do neither. But Edmund only has to add and to stretch, and for that the list will do. If he adds two curves, he gets the curve whose ticket is the sum of the tickets. If he makes a curve twice as high, all numbers on its ticket double.
 
-"What do you have there?" asked the lamplighter. "What don't I know?"
+![Figure 1. Two ways to the sum. One can add the curves and then write the ticket, or add the tickets and then fetch the curve.](figs/01-en.svg)
 
-"That you needn't go up there any more," said Oliver.
+Giving out tickets is therefore a linear gate, from the space of the curves $a+bx+cx^2$ to the space $\mathbb R^3$ of the lists of three numbers. And it is a gate of a special kind. No two curves have the same ticket, and there is no ticket without a curve. Such a gate is called an **isomorphism**, and two spaces that are joined by one are called **isomorphic**. The sign is $\cong$. For the curves on the hooks and the lists of three numbers one writes $\mathcal P_2\cong\mathbb R^3$. The $2$ stands for the highest power of $x$.
 
-She laughed so that the ladder shook. Then she stopped laughing and hung up two others, one that hung at one and climbed two, and one that hung at four and went *down* by one. She folded her arms.
+::: {.verse}
+**The Cloakroom**
 
-"Hangs at five, climbs one," said Oliver.
-
-She went up and down seven times. When she had finished she sat down on the lowest rung, wrote it on the slate, and looked at it for a long time.
-
-"Thirty-one years," she said.
-
-![Figure 2. On the left the arrows, on the right the garlands. What stands beside the nail stands beside the hook, and the sum comes out the same.](figs/2-dictionary.svg)
-
-"One step to the right is a level garland that hangs at one," said Alice. She had got up. "And one step up is the one that starts at nought and climbs by one. You make every arrow from those two steps, and she makes every garland from those two garlands. So each arrow has one garland and each garland has one arrow, and nobody is left over." She walked along the wall, and there she stopped. "But that one there is left over. The one that hangs through. It has *three* numbers."
-
-"There's a third step for it," said Oliver. "Not on a floor. Think of a pigeon over the harbour. So much to the right, so much forward, so much up."
-
-"Then the bent ones belong to the pigeons, and the straight ones belong to our floor," said Alice. "It only depends on how many keys there are." And after a while: "If I look for a way back, then I don't have to look for something that knows about arrows. I only have to say to her, in lamps, what I want."
-
-There were dozens of frames, and not one of them had a label. The green machine sends one step to the right to $(2,1)$ and one step up to $(1,1)$. The frame that undoes it hangs somewhere on this wall. Which garlands would you hold up to a frame to find out if it is the right one, and what has to come out? How many garlands do you need? Try it before you read on.
-
-::: {.play #right-frame}
-![](figs/play-still.svg)
-
-**Find the way back.** One of the five frames undoes the green machine. Hold up garlands, look at what comes out, and then take one of the frames. The field shows the same thing in arrows. Take care: one of the wrong ones behaves well, as long as one looks at it only once. On paper, use the rule "the new hanging height is the height minus the climb, and the new climb is twice the climb minus the height", and test it with 2, 1 and with 1, 1.
+| A coat is no ticket. A ticket's no coat.
+| You can't button up what the cloakroom man wrote.
+| But add up two tickets and go to the hook,
+| And there hangs the sum. There was no need to look.
 :::
 
-## Two and one goes to one and nought
+An isomorphism can also be used in the opposite direction, from the ticket to the curve, since each ticket belongs to exactly one curve. This way back is linear too, and nobody has to test it. Look at the ticket $(3,3,9)$ again. We know which curve gets this ticket: the sum of the two curves gets it, because the way there is linear. So on the way back the sum of the tickets leads to the sum of the curves. With other tickets, and with stretching, it goes in the same way.
 
-"The machine made two and one out of one and nought," said Alice. "So the way back must make one and nought out of two and one. In lamps: a garland that hangs at two and climbs by one goes in, and a level one has to come out, at the height of one."
+## Three bad cloakroom men
 
-The lamplighter hung it on her stick and went from frame to frame with it. Out came steep ones and falling ones and once nothing at all. At the ninth frame out came a level garland, and it hung at one.
+On the second evening Edmund had a cold, and three guests helped out at the counter.
 
-"That's it!" cried Oliver.
+The first one wanted to save ink and wrote only the first and the last number. Soon $2+3x+5x^2$ and $2+8x+5x^2$ both had the ticket $(2,5)$, and two gentlemen pulled at the same curve. The second one wrote a fourth number on each ticket, always a $0$, because it looked better. Nobody got a wrong curve. But a joker came to the counter with the ticket $(1,1,1,7)$, and there was no hook for it.
 
-"That's half of it," said Alice. "One rod says something about one rod. We had that on Wednesday." She asked for the second garland, the one that hangs at one and climbs by one. It should have come out as the one that starts at nought and climbs. It came out as nothing. The ninth frame had only looked right.
+The third one was Oliver. He cubed the last number, so that it made more of an impression. Two different numbers have different cubes, and each number is the cube of some number. So each curve had one ticket and each ticket had one curve. "Nobody can go wrong with that," he said.
 
-At the twenty-third frame both were right.
+Then the professor and the lady came again. Their tickets were $(2,3,125)$ and $(1,0,64)$. Oliver added them to $(3,3,189)$ and fetched the curve that belonged to it. But the sum of the two curves has $9$ at the end, and $9^3$ is $729$. The two went home under a curve that was much too flat, and both got wet.
 
-"Now it's certain," said Oliver. "For all of them. It keeps the two rules, and these two are keys." The lamplighter let him try garlands until he had the rule: if one hangs at $p$ and climbs by $q$, then what comes out hangs at $p-q$ and climbs by $2q-p$. Alice held her chalk plate against it, one minus one, minus one two. It was the same.
+![Figure 2. Three ways to be a bad cloakroom man: one ticket for two curves, a ticket without a curve, and tickets that do not add up.](figs/02-en.svg)
 
-The shadow itself could not go into the dark room, because a shadow in a dark room is something that one never finds again. They rolled it out on the white floor before the curtain, with its feet on $(2,1)$, where the green machine had left them. Alice called out its corners, one after the other. Oliver stood in the curtain and said each one again in lamps. The lamplighter hung them and held them to the frame, and what came out Oliver called back in arrows.
+So three things are needed. The gate has to be linear, or the tickets don't add up. It must lose nothing, so its kernel contains only zero. And it must miss nothing, so each ticket in the target space has to be reached.
 
-| Corner | Called in | In lamps | Through the frame | Called back |
-|---|---|---|---|---|
-| Feet | $(2,1)$ | $2+x$ | $1$ | $(1,0)$ |
-| Head | $(5,4)$ | $5+4x$ | $1+3x$ | $(1,3)$ |
-| Hand | $(6,4)$ | $6+4x$ | $2+2x$ | $(2,2)$ |
+## How many worlds are there?
 
-![Figure 3. Across to the lamps, through the frame, and back again. Nobody goes through the green machine from behind.](figs/3-frame.svg)
+The ceiling of the cloakroom is a leaning plane. It consists of all arrows with $z=x+y$. One of its arrows is $(1,2,3)$. Does this arrow need three numbers on its ticket? Two are enough, because the third can be worked out: $(x,y)$ belongs to $(x,y,x+y)$. The leaning plane is isomorphic to $\mathbb R^2$. You can read the ticket on the floor. It is the place straight under the tip of the arrow, or straight over it if the arrow points down through the floor.
 
-There were more corners than Oliver had expected, most of them on the fingers. Alice made a cross on the stone for each. When she had joined up the crosses, there stood a boy on the floor, thin where Oliver is thin, with one hand up. She laid the shadow on it. It drew itself together, one limb after the other, as one pulls up one's feet in bed. Then it fitted.
+![Figure 3. The leaning plane and the floor. Under the arrow (1, 2, 3) lies its ticket, the arrow (1, 2).](figs/03-en.svg)
 
-## One step
+But the plane is not equal to $\mathbb R^2$. Its arrows are lists of three numbers, they stand up in the room, and most of them are longer than the arrows on their tickets. The tickets know nothing about length. An isomorphism carries over what has to do with adding and stretching, and what follows from that. Everything else stays on the hook.
 
-"Stand on it," said Alice.
+When does a pair of spaces allow such tickets? For this there is an answer that is short enough for a door plate, as long as both have a finite dimension: exactly when the two **dimensions are equal**.
 
-Oliver went to the nail and looked down at his feet. The shadow had straight legs and a proper head and was three squares long. When he lowered his hand, the shadow lowered its hand, and it was not late. He hopped, and it hopped.
+The account book shows that they have to be. Of the directions that go in, none vanishes, and all directions of the far side come out. So $\dim V=0+\dim W$. And if the dimensions are equal, one can always make a gate to order: the first vector of a basis here goes to the first vector of a basis there, the second to the second, and so on. Each vector of the far side is a mixture of the basis there. The same mixture of the basis here is sent to it, so nothing is missed, and the rank is $\dim W$. The account book then says that the nullity is $\dim V-\dim W=0$, so nothing is lost either.
 
-It stood one square to the right of him.
+| World | One thing in it | Its ticket |
+|---|---|---|
+| Lists of four numbers | $(5,0,2,7)$ | $(5,0,2,7)$ |
+| Curves up to $x^3$ | $5+2x^2+7x^3$ | $(5,0,2,7)$ |
+| Matrices with $2$ rows and $2$ columns | $\begin{pmatrix}5&0\\2&7\end{pmatrix}$ | $(5,0,2,7)$ |
+| Cash books with four accounts, debts allowed | $5$, $0$, $2$ and $7$ crowns | $(5,0,2,7)$ |
 
-He took a step to the right. The shadow took one as well.
+![Figure 4. Four worlds of dimension 4 at one counter. All four things have the same ticket.](figs/04-en.svg)
 
-"That's from the red gate," said Oliver. "That was *before* the green one. We've only undone the last thing." He swallowed. "Well, then we'll undo the first. What is the way back of the red gate?"
+For each finite number of dimensions there is, from the point of view of the cloakroom, only one space, and $\mathbb R^n$ is its list of tickets.
 
-"One to the left," said Alice. "For everybody. Even for nothing." And because she had heard herself say it, she did not go on.
+That is why one learns to calculate with lists and can then calculate everywhere. Is one of the curves $1+2x$, $x+x^2$ and $1+3x+x^2$ a mixture of the others? Look at the tickets $(1,2,0)$, $(0,1,1)$ and $(1,3,1)$. The third is the sum of the first two, so the same is true of the curves.
 
-The lamplighter had come to the curtain. "For everybody, even for nothing?" she said. "I haven't got a frame that makes something from nothing. When I hold an empty stick up to one of mine, it stays empty. Each of them. I would have noticed."
+There is no single right system of tickets. Another cloakroom man may begin with $x^2$ and write $(5,3,2)$ for the professor's curve. Each basis gives its own tickets, and all of them work. But nobody should change the system in the middle of an evening, or old tickets lead to wrong hooks.
 
-"The nought stays where it is," said the keeper. "In here and in there. Each of the gates holds on to it."
+## Seven bells on one rope
 
-"All but the red one," said Oliver.
+An isomorphism from $\mathbb R^n$ to itself has a square matrix. For such a matrix Edmund has hung seven bells above the counter. They hang on one rope, and so either all of them ring or none.
 
-They all looked into the corner where the red gate had stood. There was a light patch on the stone, and a string from a paper label.
+| Bell | What it says about a matrix $A$ with $n$ rows and $n$ columns |
+|---|---|
+| 1 | The gate is an isomorphism |
+| 2 | There is an inverse matrix $A^{-1}$ |
+| 3 | Only the zero vector vanishes |
+| 4 | No column is a mixture of the others |
+| 5 | The columns together reach every place |
+| 6 | The rank is $n$ |
+| 7 | For each $\mathbf b$, $A\mathbf x=\mathbf b$ has exactly one solution |
 
-"Yesterday was Thursday," said the keeper.
+Why do they ring together? What comes out of the gate is always a mixture of the columns, and the arrow that went in says how much of each. Suppose that an arrow other than zero vanishes. Then a mixture of the columns is zero although not all its numbers are $0$, and one column can be built from the others: from $2\,\mathbf a+3\,\mathbf b=\mathbf 0$ you get $\mathbf b=-\frac23\,\mathbf a$. The same steps lead back. So bells 3 and 4 say the same thing.
 
-![Figure 4. Friday noon. It is all there, and it is one step away.](figs/4-one-step.svg)
+Bells 5 and 6 are a pair too. The mixtures of the columns are the image, and they reach every place exactly when the image has all $n$ directions, which means that the rank is $n$.
+
+The rope between the two pairs is the account book, $n=\text{nullity}+\text{rank}$. The nullity is $0$ exactly when the rank is $n$. In that case nothing is lost and nothing is missed. This is bell 1, there is a way back, which is bell 2, and each $\mathbf b$ is reached exactly once, which is bell 7. If the rank is smaller than $n$, something has vanished and some place is not reached, and all seven are silent. So it is enough to test one bell, and you may take the one that is easiest to reach.
+
+The matrix $\begin{pmatrix}1&3\\2&1\end{pmatrix}$ makes all seven ring. Its two columns do not lie on one line, and that is bell 4. The gate at the window, $\begin{pmatrix}1&1\\2&2\end{pmatrix}$, has two equal columns, and not one bell moves.
+
+![Figure 5. Seven bells, and the orange rope that ties them together. Pull at one and you hear them all.](figs/05-en.svg)
+
+The rope is there only when as many directions go in as there are on the far side, and only when there are finitely many. If the matrix is not square, some of the bells can ring without the others. The queue without an end, in which each person took one step back, also lost nobody and still had a free place at the front.
+
+## The road so far
+
+![Figure 6. From the coats to the seven bells.](figs/06-en.svg)
+
+Edmund can stay in his chair because tickets add up exactly as curves do. What he does with the tickets really happens to the curves, as long as it is only adding and stretching.
+
+::: {.verse}
+**Seven Bells**
+
+| Seven bells hang in a row.
+| One long rope runs to and fro.
+| Anyone who pulls at one
+| Hears the seven, or hears none.
+| Nothing vanished? Every place
+| Then is reached in all the space.
+| If the matrix is not square,
+| Look for the rope: it isn't there.
+:::
+
+Late at night Alice still sat at the counter and thought about her village, Red Roof Village, with its bell tower and its crooked lane. Each corner of a house is a place, and a place is a list of numbers. If curves can be hung on hooks and handled by their tickets, what could you do with a whole village of which you hold every ticket in your hand?
 
 ## The mathematical secret
 
-An **isomorphism** is a linear map $T\colon V\to W$ that is a perfect dictionary: different things of $V$ get different partners, and nothing in $W$ is left without one. If there is such a map, the two spaces are called isomorphic, and we write $V\cong W$. The dictionary of this tale is
+> **Isomorphism.** A linear map $T:V\to W$ is an isomorphism if it is injective and surjective. Then it has an inverse $T^{-1}:W\to V$, and $T^{-1}$ is linear too. If there is such a map, $V$ and $W$ are isomorphic, $V\cong W$.
+>
+> **One number decides.** Two vector spaces of finite dimension are isomorphic exactly when $\dim V=\dim W$. In particular each space of dimension $n$ is isomorphic to $\mathbb R^n$: choose a basis and send each vector to its list of coordinates.
+>
+> **Square matrices.** For an $n\times n$ matrix $A$ these are equivalent: $A$ is invertible; $A\mathbf x=\mathbf 0$ only for $\mathbf x=\mathbf 0$; the columns are linearly independent; the columns span $\mathbb R^n$; the rank is $n$; $A\mathbf x=\mathbf b$ has exactly one solution for each $\mathbf b$.
 
-$$T(a,b)=a+bx,\qquad\text{and for the pigeons}\qquad T(a,b,c)=a+bx+cx^2$$
+The box has six sentences and Edmund has seven bells, because "invertible" stands for bells 1 and 2 together. Injective means that two different things never come out as the same thing. Surjective means that each thing in $W$ comes out. The columns are linearly independent if none is a mixture of the others, and they span the space if every vector is a mixture of them.
 
-It does not matter if you add first and then translate, or the other way round. The way back is linear too, and nobody has to check that: it follows. So each question about sums and multiples may be carried into the other room, answered there and carried home.
+## Alice's notebook
 
-When do two spaces have a dictionary? If the number of dimensions is finite, one number decides:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Isomorphism | Curves on hooks, and tickets that add up in the same way | Work in the easier of two worlds |
+| Injective | No ticket for two curves | Nothing gets lost |
+| Surjective | No ticket without a curve | Nothing is missed |
+| Way back | From the ticket to the hook | Bring the answer home |
+| Equal dimension | One counter for four worlds | See at once whether two spaces are isomorphic |
+| Square matrix | Seven bells on one rope | Test one sentence and know seven |
 
-$$V\cong W\quad\text{exactly when}\quad\dim V=\dim W$$
+## Think about it
 
-Give each key of the one space a key of the other, and the two rules do the rest. This is why plates of numbers are enough for arrows, garlands and much else.
+1. Which of these are isomorphic: $\mathbb R^6$, the curves up to $x^5$, the curves up to $x^6$, the matrices with $2$ rows and $3$ columns?
+2. The gate $(x,y)\mapsto(x+y,\ x-y)$ is an isomorphism of the plane. What is its way back?
+3. The gate $(x,y)\mapsto(x,y,0)$ loses nothing. Why is it not an isomorphism from $\mathbb R^2$ to $\mathbb R^3$, and with which target space would it become one?
 
-And which gates from a space to itself have a way back? With an $n\times n$ plate $A$ you may ask what you like best, because it is always the same question. Does only nothing come out as nothing? Do the columns form good keys? Is there no place that stays empty? Is the rank $n$? If one answer is yes, then all of them are, and $A$ is **invertible**. If one is no, a hook stays empty.
-
-## Try it at home: the game of fifteen
-
-Put nine cards on the table with the numbers from 1 to 9, face up. Two players take one card in turn. Whoever first has three cards that make 15 together has won. Play it a few times. One has to add all the time and watch the other one too.
-
-![Figure 5. Nine cards in a row, and the same nine cards in a square.](figs/5-fifteen.svg)
-
-Then one of you secretly gets a slip of paper with the square from the picture, and marks on it which cards are gone. Each row, each column and each of the two long slants makes 15, and there is no other way to make it. So this player is playing noughts and crosses and never has to add anything. Change over, and see who wins now.
-
-## Puzzles
-
-1. The lamplighter hangs up a garland that hangs at 1 and climbs by 3. She takes it twice and adds one that hangs at 2 and falls by 1. Which arrow is this in the hall? What comes out if she holds it to the frame of the way back?
-2. Here are five worlds: arrows with four numbers, curves $a+bx+cx^2+dx^3$, plates with two rows and two columns, grey pictures with four dots, and the garlands $a+bx+cx^2$. Four of them share a secret. Which one does not, and how would you translate a curve into a plate?
-3. Somebody proposes other dictionaries. The first one writes the arrow $(a,b)$ as $a+(b+1)x$. The second one writes it as $(a+b)+bx$. In both of them each arrow has exactly one garland. Can Oliver use them?
-
-::: answers
-**1.** Twice $(1,3)$ and $(2,-1)$ make $(4,5)$. Out comes a garland that hangs at $4-5=-1$ and climbs by $10-4=6$. **2.** The garlands $a+bx+cx^2$ have three keys, and the others have four. For example $a+bx+cx^2+dx^3$ becomes the plate with the rows $a\ \ b$ and $c\ \ d$. Each other order is also a dictionary, if one keeps to it. **3.** Not the first one. There the arrow $(0,0)$ becomes $x$, so nothing becomes something, and sums come out wrong. The second one is good: sums stay sums, and one gets back with $a=p-q$, $b=q$. It is just a different one. There are many dictionaries between the same two worlds, and one must not mix them.
+::: {.answers}
+**Answers.** 1. The dimensions are $6$, $6$, $7$ and $6$. The curves up to $x^5$ need six numbers, since the number in front of $x^0=1$ counts too. So all are isomorphic to each other except the curves up to $x^6$. 2. If $(a,b)$ came out, then $a+b=2x$ and $a-b=2y$. So the way back is $(a,b)\mapsto\left(\frac{a+b}{2},\frac{a-b}{2}\right)$. For example $(3,2)$ goes to $(5,1)$, and from there back to $(3,2)$. 3. It misses everything that is not on the floor, for example $(0,0,1)$. If the target space is only the floor, that is the plane $z=0$, nothing is missed any more, and it is an isomorphism.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The dictionary knows only sums and multiples. Two garlands can be multiplied by each other, and an arrow has a length, and of that it says nothing. So an arrow is *not* a garland. In mathematics nobody has to walk through a dark room for a way back either: Alice's plate on the floor is already the whole gate. The rule with the equal number of keys needs a finite number of them. Where there are endlessly many, a space can have a dictionary with a mere part of itself. And the nine cards are not a space with two rules. There it is two games that share a secret.
-
-## On the landing
-
-They came up, three people with three shadows, and all the same people looked. Thomas greeted Oliver and then, after thinking about it, the shadow too.
-
-Oliver sat down on the edge of the jetty. The shadow sat down one step further on. Between the two of them was a strip of sunny wood, just as wide as a cat, and there lay Euclid.
-
-This time it was Oliver who made the verse. He said it to the water.
-
-::: verse
-| My shadow is home, with its head and its hand.
-| It hops when I hop, and it's lean where I'm lean.
-| But I sit on my board, and it won't understand,
-| and there's room for a cat in the gap in between.
-:::
-
-Alice wanted to say that one step is not much. Then she saw his face and did not say it.
-
-"Tomorrow is Saturday," said Oliver after a while.
-
-The professor turned the cold pipe in his hand. "Did you notice the light at the very end of the hall?" he asked. "It isn't yellow like a lantern. It's bluish, and it flickers."
-
-"The keeper said that somebody works there," said Alice. "All day long. Somebody who moves a church."
-
-"How far?" asked Oliver, and he turned round for the first time.
-
-"One step to the left," said Alice. "And then back again."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was that? · The man who wanted to go to Persia**
-
-Eilhardt Mitscherlich studied Persian in Heidelberg, and in 1813 he went to Paris to travel with an embassy that Napoleon meant to send to Persia. A year later that was over. He thought that a doctor could travel in the East as well, and so he began with chemistry in Göttingen. It held him, and he gave up the journey. In Berlin he saw that certain salts with phosphorus and the matching salts with arsenic crystallize in the same form, although they are not the same stuff. In December 1819 he presented this to the Academy as the theory of *isomorphism*.
+**Crystals of the same form.** Eilhard Mitscherlich had studied Persian and wanted to go to Persia with an embassy of Napoleon. The events of 1814 put an end to that plan. So he began to study medicine, because physicians could travel freely in the East, and during these studies chemistry took hold of him. In Berlin he found that certain phosphates and arsenates crystallize in the same form, although different elements are in them. In December 1819 the Berlin Academy heard of his theory of isomorphism, a word made from the Greek for "equal" and "form".
 
 *Source: "Mitscherlich, Eilhardt", Encyclopædia Britannica, 11th edition, volume 18, 1911.*
-:::
 
-::: card
-**How it happened · A country made of water**
+**Two coats on one ticket.** The word belonged to the crystals first. When mathematicians used it, they did not at once mean by it what we mean today. In 1870 Camille Jordan called one group isomorphic to another if products match, and he allowed several elements of the one to belong to a single element of the other. In his cloakroom two coats could hang on one ticket. Today the word is stricter, and it means exactly one ticket for each coat and one coat for each ticket.
 
-Bill Phillips came from a farm in New Zealand and studied in London after the war. There he built a machine in which water stands for money. Tanks are the households, the government and foreign trade, floats and valves are the rules, and one can watch income and spending flow. The first one cost about 400 pounds, and some of its parts came from an old Lancaster bomber. Phillips and Walter Newlyn found to their surprise that it calculated correctly to within two per cent. About 14 were built. One of them has been running again in New Zealand since 1991.
-
-*Source: "MONIAC and Bill Phillips", heritage record, Engineering New Zealand, engineeringnz.org.*
-:::
-
-::: links
-**Next tale:** 6.7, *The Village inside the Screen*, where somebody moves a church by one step, and the hall closes at six.
-
-**Look back:** 6.4, *The Book That Was Too Thick*. There the dark room got its keys. Here they turn out to fit in the hall too.
-
-**A postcard from the station F8** (Model Theory): *"Dear Alice, there are two kingdoms here with the same laws, down to the last comma. Whatever is true in the one is true in the other. And yet nobody has managed to draw up a list in which each citizen has a partner over there. We deliver to both. Edmund & Sons, Twin Kingdoms Branch."*
-
-**In the Math3 Handbook:** A1, section 6.6, definition `def:isomorphism`, proposition `prop:inverse-linear`, theorems `thm:isomorphic-iff-dimension` and `thm:invertible-matrix`.
-:::
+*Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (I)", MacTutor History of Mathematics Archive.*

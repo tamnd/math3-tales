@@ -1,68 +1,86 @@
-"""Every number of A1 9.5 that a reader can check."""
-from fractions import Fraction as F
-from math import atan, atan2, cos, degrees, factorial, hypot, isclose, log, log2, pi, sin, sqrt
+"""The numbers of A1 9.5: the hand of the old clock, the tea at minute five, a trolley and two handles."""
+from math import cos, cosh, e, exp, factorial, hypot, pi, sin, sinh
 
-J = ((0, -1), (1, 0))
+TURN = ((0, -1), (1, 0))
+VESSELS = ((-.15, .15), (.15, -.15))
+TROLLEY = ((0, 1), (0, 0))
+BACK = ((0, 0), (1, 0))
+ONE = ((1, 0), (0, 1))
+HOURS = 1.2
+STEPS = (1, 2, 4, 12, 72)
+TABLE = {1: (1, 1.2, 1.562), 2: (.64, 1.2, 1.36), 4: (.468, 1.092, 1.188), 12: (.389, .988, 1.062), 72: (.366, .941, 1.01)}
 
 
-def times(m, v): return tuple(sum(a*b for a, b in zip(r, v, strict=True)) for r in m)
+def mul(a, b):
+    return tuple(tuple(sum(a[i][k] * b[k][j] for k in range(2)) for j in range(2)) for i in range(2))
 
 
-def step(v, h, fixes, m=J):
-    """One push along the plate, and then each correction: the push goes through the plate again and is divided by 2, 3, 4, 5."""
-    push = tuple(h*x for x in times(m, v)); out = tuple(a+b for a, b in zip(v, push, strict=True))
-    for k in range(2, fixes+2):
-        push = tuple(h*x/k for x in times(m, push)); out = tuple(a+b for a, b in zip(out, push, strict=True))
+def add(a, b, s=1):
+    """The matrix a + s b."""
+    return tuple(tuple(a[i][j] + s * b[i][j] for j in range(2)) for i in range(2))
+
+
+def dot(m, x):
+    return tuple(row[0] * x[0] + row[1] * x[1] for row in m)
+
+
+def power(m, n):
+    out = ONE
+    for _ in range(n):
+        out = mul(m, out)
     return out
 
 
-def hour(teeth, fixes):
-    """The hand after one round: how long it is, and how many minutes it is fast (+) or slow (-)."""
-    h, v, turned = 2*pi/teeth, (1.0, 0.0), 0.0
-    for _ in range(teeth):
-        w = step(v, h, fixes); turned += atan2(v[0]*w[1]-v[1]*w[0], v[0]*w[0]+v[1]*w[1]); v = w
-    return hypot(*v), (turned/(2*pi)-1)*60
+def walk(n, t=HOURS, a=TURN, x=(1, 0)):
+    """The points of n steps with the matrix I + (t/n) a."""
+    out = [x]
+    for _ in range(n):
+        out.append(dot(add(ONE, a, t / n), out[-1]))
+    return out
 
 
-# the plate: quarter turn to the left, twice is a half turn, four times is nothing
-assert times(J, (3, 0)) == (0, 3) and times(J, (0, 3)) == (-3, 0) and times(J, times(J, (2, 5))) == (-2, -5)
-# the wheel with twelve teeth and straight pushes
-h = 2*pi/12
-assert .52 < h < .53 and round(sqrt(1+h*h), 3) == 1.129 and round(degrees(atan(h)), 1) == 27.6
-size = [sqrt(1+h*h)**k for k in range(13)]
-assert size[3] < 1.5 < size[4] and size[5] < 2 < size[6] and round(size[12], 2) == 4.28
-assert [round(100*x) for x in size[:5]] == [100, 113, 127, 144, 162]
-# the table: corrections, length in centimetres, minutes
-table = [hour(12, k) for k in range(5)]
-assert [round(100*a, 1) for a, _ in table] == [427.9, 111.8, 96.6, 99.8, 100.0] and round(100*table[4][0], 2) == 100.03
-assert round(table[0][1], 1) == -4.7 and round(table[1][1], 1) == 2.5
-assert round(table[2][1]*60) == 9 and round(table[3][1]*60) == -2 and abs(table[4][1]*60) < .1
-# if somebody presses the hand back to one metre after each push, the hand is still nearly five minutes slow
-assert round(12*atan(h)/(2*pi)*60) == 55
-# the fine wheel with a tooth for each second
-assert round(hour(3600, 0)[0], 4) == 1.0055 and round(hour(3600, 0)[0]**24, 2) == 1.14
-# one push of size 1: the stairs that get smaller
-v, stairs = (F(1), F(0)), [(F(1), F(0))]
-for k in range(6):
-    v = step((F(1), F(0)), F(1), k); stairs.append(v)
-assert stairs[1:5] == [(1, 1), (F(1, 2), 1), (F(1, 2), F(5, 6)), (F(13, 24), F(5, 6))] and stairs[5] == (F(13, 24), F(101, 120))
-assert abs(float(stairs[5][0])-cos(1)) < .0015 and abs(float(stairs[5][1])-sin(1)) < .0003 and isclose(hypot(*map(float, stairs[5])), 1, abs_tol=1e-3)
-# the wheels one half, one third, one quarter make the factorials
-assert F(1, 2)*F(1, 3)*F(1, 4)*F(1, 5) == F(1, factorial(5))
-# the series on the plate gives cosine and sine
-for t in (.3, 1, 2*pi/12, 2.5):
-    x, y = step((1.0, 0.0), t, 30)
-    assert isclose(x, cos(t)) and isclose(y, sin(t))
-# puzzles
-assert step((F(3), F(4)), F(1), 9, ((0, 0), (0, 0))) == (3, 4)
-k = log(2)/20
-pots = ((-k, k), (k, -k))
-for start, end in (((80, 20), (65, 35)), ((90, 10), (70, 30)), ((1, 0), (.75, .25)), ((0, 1), (.25, .75))):
-    assert all(isclose(a, b) for a, b in zip(step(start, 10, 20, pots), end, strict=True))
-N = ((0, 1), (0, 0))
-assert step((F(2), F(3)), F(5), 0, N) == step((F(2), F(3)), F(5), 6, N) == (17, 3)
-assert 5 < 1/log2(sqrt(1+h*h)) < 6
-# the play: at most 60 turns of the wheels in an hour, half a centimetre and fifteen seconds
-good = {(n, c) for n in (6, 12, 20, 30, 60) for c in range(6) if n*(1+c) <= 60 and abs(hour(n, c)[0]-1) <= .005 and abs(hour(n, c)[1]) <= .25}
-assert good == {(6, 5), (12, 3), (12, 4)}, good
-print('fine')
+def terms(t=HOURS, count=7, a=TURN, x=(1, 0)):
+    """The arrows of the series: t^k a^k x / k!."""
+    return [tuple(t ** k / factorial(k) * v for v in dot(power(a, k), x)) for k in range(count)]
+
+
+def expm(a, t=1, count=40):
+    out = ((0, 0), (0, 0))
+    for k in range(count):
+        out = add(out, power(a, k), t ** k / factorial(k))
+    return out
+
+
+def near(a, b, tol=1e-9):
+    return all(abs(p - q) < tol for r, s in zip(a, b, strict=True) for p, q in zip(r, s, strict=True))
+
+
+def tea(t):
+    g = exp(-.3 * t)
+    return ((1 + g) / 2, (1 - g) / 2), ((1 - g) / 2, (1 + g) / 2)
+
+
+FIRST_B = mul(expm(TROLLEY), expm(BACK))
+FIRST_A = mul(expm(BACK), expm(TROLLEY))
+BOTH = expm(add(TROLLEY, BACK))
+
+
+def rounded(x, d):
+    return tuple(round(v, d) + 0 for v in x)
+
+
+if __name__ == '__main__':
+    for n in STEPS:
+        x = walk(n)[-1]
+        assert rounded((*x, hypot(*x)), 3) == TABLE[n]
+    assert [round(hypot(*v), 4) for v in terms()[:6]] == [1, 1.2, .72, .288, .0864, .0207]
+    assert rounded((cos(1.2), sin(1.2)), 3) == (.362, .932) and near(expm(TURN, 1.2), ((cos(1.2), -sin(1.2)), (sin(1.2), cos(1.2))))
+    assert round(exp(1.2), 2) == 3.32 and 1.2 ** 9 / factorial(9) < 2e-5 and round(2 * pi, 2) == 6.28
+    assert all(near(tea(t), expm(VESSELS, t)) for t in (-1, 5, 10)) and rounded(tea(5)[0], 3) == (.612, .388)
+    assert rounded(dot(tea(5), (80, 20)), 1) == (56.7, 43.3) and rounded(dot(tea(5), (90, 10)), 1) == (58.9, 41.1)
+    assert rounded(dot(tea(-1), (80, 20)), 1) == (90.5, 9.5) and near(mul(tea(-1), tea(1)), ONE)
+    assert rounded(power(tea(5), 2)[0], 3) == (.525, .475) and rounded(dot(tea(10), (80, 20)), 1) == (51.5, 48.5)
+    assert round(exp(-1.5), 3) == .223 and round(30 * exp(-1.5), 1) == 6.7 and hypot(*terms(count=11)[9]) < 2e-5
+    assert expm(TROLLEY, 3) == ((1, 3), (0, 1))
+    assert dot(FIRST_B, (1, 1)) == (3, 2) and dot(FIRST_A, (1, 1)) == (2, 3) and rounded(dot(BOTH, (1, 1)), 2) == (2.72, 2.72)
+    assert near(BOTH, ((cosh(1), sinh(1)), (sinh(1), cosh(1)))) and round(e, 2) == 2.72

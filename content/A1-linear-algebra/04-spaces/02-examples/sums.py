@@ -1,38 +1,61 @@
-"""Check the numbers of A1 4.2."""
-from math import pi, sin
+"""The numbers of A1 4.2: lamps, a wall of lamps, two sounds and some polynomials."""
+from math import isclose, pi, sin
 
-# songs one after the other: the order matters, and only the empty song changes nothing
-BRIDGE, DUCK = ('do', 're', 'mi'), ('la', 'sol')
-assert BRIDGE + DUCK != DUCK + BRIDGE
-assert BRIDGE + () == BRIDGE and len(BRIDGE + DUCK) > len(BRIDGE)       # nothing that follows can take a note away
-
-# the hum in the notebook of Oliver, and the horn with the swapped wires
-LEFT = (0, 2, 3, 2, 0, -2, -3, -2)
-RIGHT = tuple(-x for x in LEFT)
-assert RIGHT == (0, -2, -3, -2, 0, 2, 3, 2)
-assert tuple(x + y for x, y in zip(LEFT, RIGHT, strict=True)) == (0,) * 8
-assert tuple(x + y for x, y in zip(LEFT, LEFT, strict=True)) == (0, 4, 6, 4, 0, -4, -6, -4)
-
-# half a turn later does the same for one tone, and not for two tones
-ts = [k * pi / 50 for k in range(100)]
-assert all(abs(sin(t) + sin(t + pi)) < 1e-9 for t in ts)
-assert all(abs(sin(2 * t) + sin(2 * (t + pi)) - 2 * sin(2 * t)) < 1e-9 for t in ts)
-
-# polynomials, with the number in front of 1, x, x^2
-assert tuple(a + b for a, b in zip((1, 2, 3), (4, 1, 2), strict=True)) == (5, 3, 5)
-
-# puzzle 1: half of one picture and half of the other
-A, B = (0, 10, 4), (10, 0, 4)
-assert tuple((a + b) / 2 for a, b in zip(A, B, strict=True)) == (5, 5, 4)
+LAMP, OTHER = (200, 60, 30), (55, 120, 10)  # red, green, blue; the knob of each goes from 0 to 255
+FULL = 255
+WALL_A = [[0, 3, 0], [0, 3, 0], [0, 3, 0]]  # an upright line
+WALL_B = [[0, 0, 0], [2, 2, 2], [0, 0, 0]]  # a line that lies down
+MOMENTS = [0, 1, 2, 3, 4]  # thousandths of a second
+P, Q = (1, 2, 3), (4, 1, 2)  # 1 + 2x + 3x^2 and 4 + x + 2x^2
+UP, DOWN = (0, 1, 1), (1, 0, -1)  # x + x^2 and 1 - x^2
 
 
-# puzzle 2: each number is the sum of the two before it
-def grows(s): return all(s[i] == s[i-1] + s[i-2] for i in range(2, len(s)))
+def add(u, v):
+    return tuple(a + b for a, b in zip(u, v, strict=True))
 
 
-F, L = (1, 1, 2, 3, 5, 8), (2, 1, 3, 4, 7, 11)
-S = tuple(a + b for a, b in zip(F, L, strict=True))
-assert grows(F) and grows(L) and S == (3, 2, 5, 7, 12, 19) and grows(S)
+def times(c, u):
+    return tuple(c * a for a in u)
 
-# how long a low tone is in the air: 343 metres in a second, 100 swings in a second
-assert abs(343 / 100 - 3.4) < .05
+
+def add_tables(a, b):
+    return [list(add(x, y)) for x, y in zip(a, b, strict=True)]
+
+
+def one(t):  # a hum, one wave takes 8 thousandths of a second
+    return sin(pi * t / 4)
+
+
+def two(t):  # half as strong, one wave takes 4 thousandths
+    return sin(pi * t / 2) / 2
+
+
+def value(p, x):
+    return sum(c * x ** k for k, c in enumerate(p))
+
+
+if __name__ == '__main__':
+    assert add(LAMP, OTHER) == (255, 180, 40)
+    assert times(2, LAMP) == (400, 120, 60) and 400 > FULL and min(times(-1, LAMP)) < 0
+    assert add(LAMP, times(-1, LAMP)) == (0, 0, 0)
+    assert add_tables(WALL_A, WALL_B) == [[0, 3, 0], [2, 5, 2], [0, 3, 0]]
+    assert [[(a + b) / 2 for a, b in zip(x, y, strict=True)] for x, y in zip(WALL_A, WALL_B, strict=True)] == [[0, 1.5, 0], [1, 2.5, 1], [0, 1.5, 0]]
+    assert 100 * 100 == 10_000
+    # the two sounds at five moments
+    assert [round(one(t), 2) for t in MOMENTS] == [0, .71, 1, .71, 0]
+    assert [round(two(t), 2) for t in MOMENTS] == [0, .5, 0, -.5, 0]
+    assert [round(one(t) + two(t), 2) for t in MOMENTS] == [0, 1.21, 1, .21, 0]
+    # polynomials: adding the lists and adding the values is the same
+    assert add(P, Q) == (5, 3, 5) and times(2, P) == (2, 4, 6)
+    for x in range(-5, 6):
+        assert value(P, x) + value(Q, x) == value(add(P, Q), x) and 2 * value(P, x) == value(times(2, P), x)
+    assert add(UP, DOWN) == (1, 1, 0)
+    # the questions
+    assert add((1, -1, 2), (0, 1, 0)) == (1, 0, 2)
+    assert isclose(one(1), 2 ** .5 / 2)
+    for t in range(20):  # the waves repeat, and an opposite that is late does not cancel
+        assert isclose(one(t), one(t + 8), abs_tol=1e-9) and isclose(two(t), two(t + 4), abs_tol=1e-9)
+    late = [one(t / 9) - one(t / 9 - .5) for t in range(72)]
+    very_late = [one(t / 9) - one(t / 9 - 3) for t in range(72)]
+    assert .1 < max(late) < 1 < max(very_late)
+    print('ok')
