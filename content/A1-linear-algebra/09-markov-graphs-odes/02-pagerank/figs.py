@@ -25,11 +25,11 @@ TEXT = {
         who=['Nhà thiên văn', 'Thợ bánh', 'Thuyền trưởng', 'Bác sĩ'], sisters=['Mận', 'Mơ'], from_='từ', to='đến', sum='tổng 1', half='một nửa', all='tất cả',
         faults=['Người không giới thiệu ai', 'Nhóm khép kín', 'Vòng lặp'], stop='cuộc đi tắc lại', caught='có vào mà không có ra', turn='qua lại mãi mãi', city='thành phố',
         no='không có bi đen', yes='có ba viên bi đen trong hai mươi viên', share='tỉ lệ số lần ghé, phần trăm',
-        memory='Ảnh hưởng còn lại của điểm xuất phát, phần trăm (nhiều nhất)', rounds='số vòng', votes='số phiếu', weight='trọng lượng, phần trăm',
-        cousin='mỗi anh em họ', number='số phiếu',
+        memory='Ảnh hưởng còn lại của điểm xuất phát, phần trăm (nhiều nhất)', rounds='số lượt', votes='số phiếu', weight='trọng lượng, phần trăm',
+        cousin='mỗi người anh em họ', number='số phiếu',
         weak='α = 0,5: mau quên điểm xuất phát', mid='α = 0,85', slow='α = 0,99: nhớ điểm xuất phát rất lâu',
         road=[('Lá phiếu', 'ai giới thiệu ai'), ('Ma trận M', 'mỗi cột có tổng 1'), ('Bước nhảy', 'ba viên bi đen'),
-              ('Một trạng thái dừng', 'G không còn số 0'), ('Phương pháp lũy thừa', 'hết vòng này đến vòng khác'), ('Bảng xếp hạng', 'ai được giới thiệu')],
+              ('Một trạng thái dừng', 'G không còn số 0'), ('Nhân nhiều lượt', 'phương pháp lũy thừa'), ('Bảng xếp hạng', 'chưa chắc ai giỏi')],
         titles=['Bốn người. Nhà thiên văn giới thiệu thợ bánh và bác sĩ, thợ bánh giới thiệu bác sĩ, bác sĩ giới thiệu thuyền trưởng, thuyền trưởng giới thiệu nhà thiên văn',
                 'Vẫn bốn người ấy với trọng lượng 2, 1, 2 và 2, trên mỗi mũi tên có phần đi theo mũi tên ấy',
                 'Ma trận M có bốn cột. Cột của nhà thiên văn có một nửa cho thợ bánh và một nửa cho bác sĩ',
@@ -39,7 +39,7 @@ TEXT = {
                 'Các thanh cho số phiếu và trọng lượng. Thợ bánh có 13 phiếu mà trọng lượng đứng cuối trong bốn người. Bác sĩ đứng đầu với 26 phần trăm',
                 'Sáu bước: lá phiếu, ma trận, bước nhảy, một trạng thái dừng, phương pháp lũy thừa, bảng xếp hạng']),
 }
-AT = [(170, 84), (530, 84), (170, 300), (530, 300)]  # Astronomer, Baker, Captain, Doctor
+AT = [(184, 84), (530, 84), (184, 300), (530, 300)]  # Astronomer, Baker, Captain, Doctor
 R = 42
 
 
@@ -138,11 +138,11 @@ def faults(t, num):
     s.arrow(75, 170, 142, 146, INK, 2.5)
     s.arrow(50, 115, 50, 154, INK, 2.5)
     x0 = 240
-    s.ring(x0 + 54, 135, 40, 62, GREY, 2)
-    s.text(x0 + 54, 140, t['city'], size=14)
+    s.ring(x0 + 56, 135, 47, 62, GREY, 2)
+    s.text(x0 + 56, 140, t['city'], size=14)
     person(x0 + 178, 90, t['sisters'][0], '#f3d9c0')
     person(x0 + 178, 180, t['sisters'][1], '#f3d9c0')
-    s.arrow(x0 + 96, 118, x0 + 151, 98, INK, 2.5)
+    s.arrow(x0 + 108, 114, x0 + 151, 98, INK, 2.5)
     s.arrow(x0 + 170, 115, x0 + 170, 154, ORANGE, 3)
     s.arrow(x0 + 186, 155, x0 + 186, 116, ORANGE, 3)
     x0 = 472

@@ -58,7 +58,7 @@ if __name__ == '__main__':
     two = {0: [1], 1: [0]}
     assert [x[0] for x in rounds(two, 1, 4, start=[1, 0])] == [1, 0, 1, 0, 1]
     # the marbles
-    assert ALPHA == F(85, 100) and (1 - ALPHA) / 4 == F(375, 10000)
+    assert ALPHA == F(85, 100) and (1 - ALPHA) / 4 == F(375, 10000) and ALPHA / 2 + F(375, 10000) == F(4625, 10000)
     assert percent(rank(FOUR), 2) == [27.67, 15.51, 28.14, 28.69] and TABLE[-1] == percent(rank(FOUR)) == [27.7, 15.5, 28.1, 28.7]
     assert percent(rank(SISTERS)) == [8.8, 6.2, 7.4, 11.5, 34.3, 31.7]
     assert TABLE == [[25, 25, 25, 25], [25, 14.4, 25, 35.6], [25, 14.4, 34, 26.6], [26.2, 14.9, 29.1, 29.9], [28.1, 15.4, 28.1, 28.3], [27.7, 15.5, 28.2, 28.7],

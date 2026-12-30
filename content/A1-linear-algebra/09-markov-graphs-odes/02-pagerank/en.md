@@ -32,7 +32,7 @@ Suppose that the Baker has the weight $1$. It came from the Astronomer, who gave
 
 ![Figure 2. The weights 2, 1, 2, 2 agree with themselves. What arrives at each person is what that person hands on.](figs/02-en.svg)
 
-The circle closes. A dictionary with circles says nothing, but here each arrow carries a number, and only one set of proportions fits all of them. Divided by their sum, the weights are $\tfrac27,\tfrac17,\tfrac27,\tfrac27$.
+The circle closes. A dictionary with circles says nothing, but here each arrow carries a number. Once the Baker had his $1$, every other weight followed from it, so only one set of proportions fits all the arrows. Divided by their sum, the weights are $\tfrac27,\tfrac17,\tfrac27,\tfrac27$.
 
 Look at the Baker and the Captain. Without the cousins, each of them has just one vote. Yet the Captain weighs twice as much, because he was the Doctor's only choice, and the Baker was one of the Astronomer's two. A vote counts for more if it comes from a person with weight, and if that person does not give away many.
 
@@ -40,11 +40,11 @@ Look at the Baker and the Captain. Without the cousins, each of them has just on
 
 Is there a way to find these weights without any cleverness? Oliver had none to spare that day, so he was the right person to try. He went to a door and asked: "Whom should I visit?" If the person had written two names, he took one of them at random. Then he went to that door and asked again.
 
-He did not know it, but he was now Arthur of the last tale, who goes from square to square and asks his coin. The four doors are the places. The table of his chances is a matrix whose columns add up to $1$, and we call it $M$. The column of each person says where Oliver goes from there.
+He did not know it, but he was now Arthur of the last tale, who goes from square to square and asks his coin. The four doors are the places. The table of his chances is a matrix whose columns add up to $1$, as Arthur's $P$ was, and we call it $M$. The column of each person says where Oliver goes from there.
 
 ![Figure 3. The matrix M. The Astronomer named two people, so each of them gets a half.](figs/03-en.svg)
 
-If Oliver goes on for long enough, his share of visits at each door settles, and the shares satisfy
+If Oliver goes on for long enough, his share of visits at each door settles, and the list $\mathbf r$ of these shares is a steady state:
 
 $$M\,\mathbf r=\mathbf r.$$
 
@@ -54,7 +54,7 @@ This method is called **PageRank**. It was made for the World Wide Web, where th
 
 ## Nine cups of tea
 
-It went well until he left those four streets. At the bottom of his paper the Doctor had added a second name in pencil, a Miss Fay Plum, and Oliver went to see her.
+It went well until he left those four streets. At the bottom of his paper the Doctor had added a second name in pencil, a Miss Fay Plum. The newspaper had not counted it, but Oliver went to see her.
 
 ::: {.verse}
 **The Misses Plum**
@@ -81,29 +81,31 @@ This was not the only door of that kind. The Clock Mender had written nothing at
 
 | Fault | In the city | What happens in the sum |
 |---|---|---|
-| A person who names nobody | The Clock Mender | Weight is lost in each round, and in the end all of it is gone |
+| A person who names nobody | The Clock Mender | Weight is lost in each round, and all of it goes unless a closed group keeps some |
 | A closed group | Fay and May | The group collects all of the weight |
 | A cycle | Fay and May, seen alone | The weight jumps to and fro and never settles |
 
-The last fault is the coin with two tails from the last tale. If Oliver starts at Fay's door, he is there at each even visit and never at an odd one.
+The last fault is the coin with two tails from the last tale. If Oliver starts with Fay, then his first, third and fifth visits are to her, and all the visits between them are to May.
 
-![Figure 4. Three faults. A walk can stop, it can be caught, or it can turn for ever.](figs/04-en.svg)
+![Figure 4. Three faults. The person with the question mark is the Clock Mender.](figs/04-en.svg)
 
 ## Three black marbles
 
-Professor Abel cured all of this with a small bag. He put in $17$ white marbles and $3$ black ones. At each door Oliver must take one marble without looking, and then put it back. If it is white, he follows a name, as before. If it is black, he forgets the names, opens the list of all the people in the city, and goes to a door that he picks at random. At the Clock Mender's he does not need a marble. There he always uses the list.
+Professor Abel had an answer in a small bag. He put in $17$ white marbles and $3$ black ones. At each door Oliver must take one marble without looking, and then put it back. If it is white, he follows a name, as before. If it is black, he forgets the names, opens the list of all the people in the city, and goes to a door that he picks at random. At the Clock Mender's he does not need a marble. There he always uses the list, so in $M$ the column of zeros becomes a column in which everybody has $1/n$, where $n$ is the number of people in the city.
 
-So with the chance $\alpha=\tfrac{17}{20}=0.85$ he follows a vote, and with the chance $0.15$ he jumps. With $n$ people in the city, the new table is
+So with the chance $\alpha=\tfrac{17}{20}=0.85$ he follows a vote, and with the chance $0.15$ he jumps. The new table is
 
 $$G=\alpha M+(1-\alpha)\,\frac{J}{n},$$
 
-where $J$ is a table full of ones. The first part is the votes. The second part gives the same small number to everybody.
+where $J$ is a table full of ones. The first part is the votes. The second part gives the same small number to everybody. Among the first four people this number is $0.15/4=0.0375$, and the column of the Astronomer, who named the Baker and the Doctor, becomes
 
-Now there is no zero left in $G$. From each door there is some chance to reach every other door in one step. We know from Arthur what this means: there is exactly one steady state, and the walk goes to it from every start. Three black marbles were enough to repair all three faults, and they did it for the same reason.
+$$0.85\begin{pmatrix}0\\1/2\\0\\1/2\end{pmatrix}+0.0375\begin{pmatrix}1\\1\\1\\1\end{pmatrix}=\begin{pmatrix}0.0375\\0.4625\\0.0375\\0.4625\end{pmatrix}.$$
+
+Now there is no zero left in $G$. From each door there is some chance to reach every other door in one step. We know from Arthur what this means: there is exactly one steady state, and the walk goes to it from every start. The list has repaired the silent door, and the black marbles have broken the cycle and opened the closed group.
 
 ![Figure 5. The city with the sisters. Without black marbles they take everything. With them, the others are on the map again.](figs/05-en.svg)
 
-The sisters still get more than most people would give them, $34$ and $32$ per cent. The marbles open the trap, but they do not make it small.
+The sisters still get $34$ and $32$ per cent, because every white marble keeps Oliver with them. An open trap is still a trap.
 
 ## Round and round
 
@@ -121,9 +123,9 @@ For four people one can find the steady state with a pencil. The Web has million
 
 The numbers are per cent. This is called the **power method**. A round is cheap, because one only has to go once along the arrows and then add the same small number to everybody.
 
-How many rounds are enough? In each round, $15$ per cent of the weight is laid in the same way for every start, so at most $85$ per cent of the error remains. That is $\alpha$. It would be faster to take more black marbles. But then Oliver listens less to the votes, and with nothing but black marbles everybody is equally famous.
+How many rounds are enough? Take the differences between the numbers of a round and the final ones, and call their sum, without signs, the error. In each round $15$ per cent of the weight is laid in the same way for every start, so at most $85$ per cent of the error remains. That is $\alpha$. More black marbles would be faster, but then Oliver listens less to the votes.
 
-![Figure 6. More white marbles hear the votes better, but the start is forgotten more slowly.](figs/06-en.svg)
+![Figure 6. More white marbles hear the votes better, but the start is forgotten more slowly. These are only the first 40 rounds.](figs/06-en.svg)
 
 | $\alpha$ | What the ranks say | Rounds until less than a millionth of the start remains |
 |---:|---|---:|
@@ -140,7 +142,7 @@ By midnight Eleanor could go back to her first question. The Doctor rubbed out h
 
 The cousins do help him a little, from $15.5$ to $19.2$ per cent, because the marbles sometimes send Oliver to a cousin. But the Baker had named the Doctor, so he hands on nearly all of this help. With twelve cousins, or a hundred, the Doctor stays before him.
 
-The Baker looked at the sum for some time, and then asked what would happen if he named a cousin instead. The answer is that he and this cousin would be a pair like the Misses Plum, and he would win. So the method can still be cheated by a closed group, and those who use it must look for such groups. There is another thing that it cannot do. It says who is recommended, and not who is good. A page can be first and wrong.
+The Baker looked at the sum for some time, and then asked what would happen if he named a cousin instead. The answer is that he and this cousin would be a pair like the Misses Plum, and he would win. So the method can still be cheated by a closed group, and those who use it must look for such groups. It also says only who is recommended. A page can be first and wrong.
 
 ## The road so far
 
@@ -157,8 +159,8 @@ The paper came out at five in the morning. The Doctor was on the front page and 
 | One for each name, and so it starts.
 | If one is silent, share it wide.
 | If two keep all the fame inside,
-| Take three black marbles, white the rest,
-| And jump when black comes from the chest.
+| Take marbles from a bag: on white
+| Obey the names, on black take flight.
 | Go round again, and round, until
 | The numbers in the list stand still.
 :::
@@ -175,13 +177,13 @@ The printer had wanted to put Alice's drawing beside it, but he had only straigh
 >
 > **Power method:** $\mathbf r_{k+1}=\alpha M\mathbf r_k+\dfrac{1-\alpha}{n}\mathbf 1$. The sum of all errors after $k$ rounds is at most $\alpha^k$ times the sum of the errors at the start.
 
-The sign $\mathbf 1$ is a column of ones, so the last term gives everybody the same amount. The short formula is right because the numbers in $\mathbf r$ add up to $1$. In the language of the last chapter, $\mathbf r$ is an eigenvector of $G$ with the eigenvalue $1$, and all the other eigenvalues have a size of at most $\alpha$.
+The sign $\mathbf 1$ is a column of ones, so the last term gives everybody the same amount. The short formula is right because each row of $J\mathbf r$ is the sum of all the numbers in $\mathbf r$, which is $1$, so $J\mathbf r=\mathbf 1$. In the language of the last chapter, $\mathbf r$ is an eigenvector of $G$ with the eigenvalue $1$, and all the other eigenvalues have a size of at most $\alpha$.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Weight of a vote | A half from the Astronomer, a whole from the Doctor | Count who votes, and not only how many |
+| Weight of a vote | A half from the Astronomer, a whole from the Doctor | Count who votes as well as how many |
 | PageRank as a steady state | The circle with 2, 1, 2, 2 | Make sense of a definition in a circle |
 | Random surfer | Oliver in front of a door | See a rank as a share of visits |
 | Closed group, silent person, cycle | Two sisters and nine cups of tea | Know where a walk without jumps fails |
