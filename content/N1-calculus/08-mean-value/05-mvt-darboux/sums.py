@@ -1,47 +1,68 @@
-"""The numbers of N1 8.5: the six strokes in the watchman's book, and a drive beside a grey sledge at twelve.
+"""The numbers of the tale "The Speed Leaves Out Nothing Either". The program stops at the first false claim."""
+from fractions import Fraction as F
+from math import cos, pi, sin
 
-Run: python3 sums.py
-"""
-import runpy
-from math import acos, cos, pi, sin
-from pathlib import Path
-
-DRIVE = runpy.run_path(str(Path(__file__).parent.parent/'03-mvt-mean-value'/'sums.py'))
-SONG = 12                                                                      # the runner sings at this speed, forwards and backwards
-BACK = DRIVE['times'](-SONG)
-STROKES = sorted(DRIVE['times'](SONG)+BACK)                                    # minutes after 10.00; only the order and the gaps are in the book
-drawn, drawn_speed = DRIVE['drawn'], DRIVE['drawn_speed']                      # somebody's drive, as in 8.3
-FAST = 7.5                                                                     # this drive is at eighteen here
+TWELVE = F(42, 13)  # the minute at which an even start from 5 to 18 km/h in six minutes reaches 12
 
 
-def gap(t):
-    """Kilometres before the grey sledge that goes at twelve."""
-    return drawn(t)-SONG/60*t
+def speed(m):
+    """Oliver's speed in km/h after m minutes, if he gets quicker evenly."""
+    return 5 + F(13, 6) * m
 
 
-LOW = 30/(2*pi)*acos(1-SONG/18)
+def gap(m):
+    """How many metres he is ahead of a sledge that drives at 12 km/h all the time."""
+    return F(325, 18) * m * m - F(350, 3) * m
 
 
-def wild(x):
-    return x*x*sin(1/x) if x else 0
+def shake(x):
+    return x * x * sin(1 / x) if x else 0.0
 
 
-def wild_slope(x):
-    return 2*x*sin(1/x)-cos(1/x) if x else 0
+def shake_slope(x):
+    return 2 * x * sin(1 / x) - cos(1 / x) if x else 0.0
+
+
+def dale(x):
+    """A path with the slope -1 at 0 and 3 at 2."""
+    return x * x - x + .3 * (1 - cos(pi * x)) / pi
+
+
+def dale_slope(x):
+    return 2 * x - 1 + .3 * sin(pi * x)
 
 
 if __name__ == '__main__':
-    assert [round(t, 2) for t in STROKES] == [1.78, 11.67, 13.89, 14.11, 16.78, 28.22] and [round(t, 2) for t in BACK] == [13.89, 14.11]
-    assert SONG*1000/60 == 200
-    # the drive of the picture: slower than twelve at first, at eighteen later, and at twelve at the lowest place of the gap
-    assert drawn_speed(0) == 0 and abs(drawn_speed(FAST)-18) < 1e-9 and abs(drawn_speed(LOW)-SONG) < 1e-9 and 0 < LOW < FAST
-    assert min(range(0, 7501), key=lambda i: gap(i/1000)) == round(LOW*1000) and gap(LOW) < gap(FAST) < 0
-    # the wild curve: slopes near 1 and near -1 as close to nought as one likes, and slope nought at nought itself
-    for n in (1, 10, 1000):
-        assert wild_slope(1/(2*pi*n)) == -1 or abs(wild_slope(1/(2*pi*n))+1) < 1e-9
-        assert abs(wild_slope(1/(2*pi*n+pi))-1) < 1e-9
-    assert all(abs(wild(h)/h) <= h for h in (.1, .01, .001))
-    # puzzle 3: x^2-x has the slope -1 at 0 and 3 at 2; it is level at 1/2, and the slope is 1 at 1
-    d = lambda x: 2*x-1                                                        # noqa: E731
-    assert (d(0), d(2), d(.5), d(1)) == (-1, 3, 0, 1)
+    assert speed(0) == 5 and speed(6) == 18 and speed(TWELVE) == 12
+    assert [round(float(gap(m)), 1) for m in range(7)] == [0, -98.6, -161.1, -187.5, -177.8, -131.9, -50]
+    h = F(1, 1000)
+    for k in range(1, 60):
+        m = F(k, 10)
+        rate = (gap(m + h) - gap(m - h)) / (2 * h)                             # metres a minute
+        assert rate == (speed(m) - 12) * 1000 / 60
+        assert gap(m) >= gap(TWELVE)
+    assert abs(float(TWELVE) - 3.23) < .01 and abs(float(gap(TWELVE)) + 188.5) < .05
+    assert abs(sum(speed(F(2 * k + 1, 20)) for k in range(60)) / 60 * F(1, 10) - F(115, 100)) < F(1, 1000)  # 1.15 km from the mill to the bridge
+    for n in (20, 200):                                                       # the four places of the table
+        assert abs(shake_slope(1 / (n * pi)) + 1) < 1e-9 and abs(shake_slope(1 / ((n + 1) * pi)) - 1) < 1e-9
+    assert [round(1 / (n * pi), 5) for n in (20, 21, 200, 201)] == [.01592, .01516, .00159, .00158]
+    for k in range(1, 4000):
+        x = k / 1000
+        assert abs(shake(x)) <= x * x and abs(shake(x) / x) <= x
+        e = x * x * 1e-5
+        assert abs((shake(x + e) - shake(x - e)) / (2 * e) - shake_slope(x)) < 1e-3
+    for e in (F(1, 10), F(1, 1000)):                                          # the three joints at 1
+        left = (1 - (1 - e) ** 2) / e
+        assert abs(left - 2) <= e
+        assert (2 * (1 + e) - 1 - 1) / e == 2                                  # 2x - 1: the slope 2 on the right as well
+        assert (2 * (1 + e) - 1) / e > 1 / e                                   # 2x: a step of 1, the quotient grows without end
+        assert ((1 + e) - 1) / e == 1                                          # x: another slope
+    assert abs(dale_slope(0) + 1) < 1e-9 and abs(dale_slope(2) - 3) < 1e-9
+    for k in range(1, 200):
+        x = k / 100
+        assert abs((dale(x + 1e-5) - dale(x - 1e-5)) / 2e-5 - dale_slope(x)) < 1e-6
+    # question 3: |x|^3 has the slope 3x|x|, which goes to 0
+    for x in (-.1, -.001, .001, .1):
+        e = abs(x) * 1e-4
+        assert abs((abs(x + e) ** 3 - abs(x - e) ** 3) / (2 * e) - 3 * x * abs(x)) < 1e-6
     print('ok')
