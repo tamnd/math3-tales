@@ -19,17 +19,17 @@ TEXT = {
                 'A circle with radius 5 on squared paper, with a small square round each point in it',
                 'Six steps: two good parts, good times good, one bad prime, bad primes in pairs, count the points, average']),
     'vi': dict(
-        left='quay sang trái', right='quay sang phải', forward='phía trước', side='bên trái', ends=['(4; 7): 16 + 49', '(8; −1): 64 + 1'],
+        left='quay sang trái', right='quay sang phải', forward='phía trước', side='bên trái', ends=['(4, 7): 16 + 49', '(8, −1): 64 + 1'],
         big='một viên gạch lớn', packs=['14 · 14 = 196', '7 · 7 = 49'], mod='số dư khi chia cho', no='xe xấu', yes='xe tốt', count='16 điểm: x² + y² = 65', plate='80 điểm, không kể tâm; diện tích 25π ≈ 78,5',
-        road=[('Hai phần tốt', 'quay trái hoặc phải'), ('Tốt × tốt', 'vẫn là tốt'), ('Một số xấu', 'phải ở cả hai cạnh'),
+        road=[('Hai thừa số tốt', 'quay trái hoặc phải'), ('Tốt × tốt', 'vẫn là tốt'), ('Một số xấu', 'phải ở cả hai cạnh'),
               ('Các số xấu', 'chỉ đi theo đôi'), ('Đếm số điểm', 'ước dư 1 trừ ước dư 3'), ('Trung bình', 'hình tròn cho số π')],
-        titles=['Hai đường đi của chiếc xe trên nền kẻ ô, cùng xuất phát từ góc với ba bước xiên, rồi một đường quay trái đến (4; 7), một đường quay phải đến (8; −1)',
+        titles=['Hai đường đi của chiếc xe trên nền kẻ ô, cùng xuất phát từ góc với ba bước xiên, rồi một đường quay trái đến (4, 7), một đường quay phải đến (8, −1)',
                 'Bốn viên gạch lớn và một viên gạch lớn, mỗi viên gồm bảy nhân bảy viên nhỏ',
                 'Hai bảng số dư. Với 7 chỉ ô ở góc có màu cam, với 5 có chín ô màu cam',
                 'Các thừa số nguyên tố của 45, 245, 63 và 1001 vẽ thành những quân tròn. Các quân màu cam giống nhau được nối trong 45, 245 và 63',
                 'Mười sáu điểm có tọa độ nguyên trên một đường tròn quanh gốc tọa độ',
                 'Hình tròn bán kính 5 trên giấy kẻ ô, mỗi điểm trong hình có một ô vuông nhỏ',
-                'Sáu bước: hai phần tốt, tốt nhân tốt, một số xấu, các số xấu đi theo đôi, đếm số điểm, trung bình']),
+                'Sáu bước: hai thừa số tốt, tốt nhân tốt, một số xấu, các số xấu đi theo đôi, đếm số điểm, trung bình']),
 }
 
 
@@ -61,6 +61,11 @@ def roads(t, num):
         s.arrow(*at(*last), *at(*p), BLUE, 3)
         last = p
     s.dot(*at(0, 0), INK, 6)
+    for path in (((0, 0), (2, 0), (2, 1)), ((6, 3), (5, 3), (5, 5))):  # the first step before and after the turn
+        for p, q in zip(path, path[1:], strict=False):
+            s.line(*at(*p), *at(*q), INK, 2, '3 3')
+    for x, y, words in ((1, -.55, '2'), (2.3, .3, '1'), (5.36, 3.2, '−1'), (4.65, 3.9, '2')):
+        s.text(*at(x, y), words, bold=True)
     s.text(500, at(0, 7)[1] + 5, t['left'], at='start', bold=True)
     s.text(500, at(0, 7)[1] + 29, t['ends'][0], at='start')
     s.text(500, at(0, 2)[1] + 5, t['right'], at='start', bold=True)
@@ -99,7 +104,7 @@ def two_tables(t, num):
                 s.rect(x0 + i * w, y0 + j * w, w - 3, w - 3, ORANGE if c == 0 else BLUE, None, r=4, opacity=.6 if c == 0 else .13)
                 s.text(x0 + i * w + w / 2 - 1.5, y0 + j * w + 23, c, size=15, bold=c == 0)
         s.text(x0 + q * w + 8, y0 - 8, 'x', at='start', italic=True)
-        s.text(x0 - 12, y0 + q * w + 16, 'y', italic=True)
+        s.text(x0 - 34, y0 + q * w / 2 + 5, 'y', italic=True)
     return s
 
 

@@ -17,9 +17,9 @@ Rennagrun said sorry to the wheel and then looked at the lid. Five was a good lo
 
 Alice chalked squares of one tile on the yard, and let the carter drive on them. He began at a corner. Three turns of the wheel took him three times two tiles forward and three times one tile to the left. Then he pulled the cart round by a quarter turn to the left and drove two turns more. Where did he stop?
 
-![Figure 1. Three turns of the wheel, a quarter turn, two turns more. With the quarter turn to the left the cart stops at 4 and 7. With the turn to the right it stops at 8 and 1 below the line.](figs/01-en.svg)
+![Figure 1. Three turns of the wheel, a quarter turn, two turns more. The first step is 2 forward and 1 to the left. After the turn to the left a step is 1 back and 2 to the left, and the cart stops at 4 and 7. With the turn to the right it stops at 8 and 1 below the line.](figs/01-en.svg)
 
-He stopped $4$ tiles forward and $7$ tiles to the left of the corner. Now measure how far he had come, and measure it twice.
+A step of the wheel is $2$ forward and $1$ to the left. After the quarter turn, what was forward is now left, and what was left is now backwards. So each of the last two steps is $1$ back and $2$ to the left. Together the five steps make $3\cdot2-2\cdot1=4$ tiles forward and $3\cdot1+2\cdot2=7$ tiles to the left. Now measure how far he had come, and measure it twice.
 
 First on the chalk squares. By the theorem of Pythagoras the square of the distance is $4^2+7^2$.
 
@@ -31,7 +31,7 @@ $$(2^2+1^2)\,(3^2+2^2)=65=4^2+7^2$$
 
 There were the two floors for the crate, sixteen and forty-nine. The carter said that he had always known the wheel was good for something. He turned back to the corner and did it all again, but with the quarter turn to the right, and he stopped at $8$ forward and $1$ to the right. So $65=64+1$ as well. The crate has two different pairs of floors, one for each way to turn.
 
-Nothing here depends on $5$ and $13$. Give the wheel any step, $a$ forward and $b$ to the side, and drive $c$ turns and then $d$ turns. This is the **product rule** for sums of two squares:
+The same works for other numbers. Let a step be $a$ forward and $b$ to the left. Drive $c$ turns, make a quarter turn to the left, and drive $d$ turns more. After the quarter turn a step is $b$ back and $a$ to the left, so the cart stops at $ac-bd$ forward and $bc+ad$ to the left. With the turn to the right we get the second line. This is the **product rule** for sums of two squares:
 
 $$\begin{gathered}(a^2+b^2)(c^2+d^2)=(ac-bd)^2+(ad+bc)^2\\(a^2+b^2)(c^2+d^2)=(ac+bd)^2+(ad-bc)^2\end{gathered}$$
 
@@ -49,13 +49,13 @@ Now a crate can also have bad primes in it, like $3$, $7$ or $11$, which leave $
 | $5\times7\times7=245$ | yes | $196+49$ |
 | $5\times7\times7\times7=1715$ | no | none |
 
-One seven spoils the crate, two sevens do not, and three sevens spoil it again. Eggs do not behave like that.
+One seven spoils the crate, two sevens do not, and three sevens spoil it again.
 
 What can two sevens do? Pack $49$ tiles into one large tile of seven by seven. Then the crate $5\times49$ holds five large tiles, and $5=2^2+1^2$. So lay two by two large tiles and one large tile. In small tiles the sides are $14$ and $7$.
 
 ![Figure 2. The crate with 245 tiles is the crate with 5 tiles, if each tile is a large one of seven by seven.](figs/02-en.svg)
 
-So two equal bad primes never do any harm. They hold hands and make each tile larger. But why should a *single* seven be so harmful? Could there not be a load with one seven in it that lies down all the same, by some lucky accident?
+So two equal bad primes never do any harm. They only make each tile larger. But why should a *single* seven be so harmful? Could there not be a load with one seven in it that lies down all the same?
 
 ## Seven cannot hide
 
@@ -65,23 +65,25 @@ Suppose that $7$ divides a sum $x^2+y^2$. Alice wanted to know which $x$ and $y$
 
 For $5$ there are nine such cells, for example $1$ and $2$, since $1+4=5$. For $7$ there is only the corner, where $x$ and $y$ are multiples of $7$ themselves. So if $7$ divides $x^2+y^2$, then it divides $x$ and it divides $y$. A seven cannot hide in the sum. It must be in both sides.
 
-A table for $7$ says nothing about $11$ or $19$, so here is the reason. Let $q$ be a prime that leaves $3$, and let $q$ divide $x^2+y^2$. Suppose that $q$ does not divide $x$. Then $x$ has an inverse modulo $q$: in Chapter 1 we saw that there is a number $u$ with $ux\equiv1$. Multiply the sum by $u^2$. It is still a multiple of $q$:
+A table for $7$ says nothing about $11$ or $19$, so here is the reason, first with $7$. Suppose that $7$ divides $x^2+y^2$ but not $x$, say that $x$ leaves $3$. Multiply both sides of the floors by $5$. The new sum is $25$ times the old one, so $7$ still divides it. But $5\times3=15$ leaves $1$, so now the first square leaves $1$. Then the second square must leave $6$. And no square leaves $6$ by $7$: they leave $0$, $1$, $2$ or $4$.
+
+Now let $q$ be any prime that leaves $3$ by $4$, and suppose that $q$ divides $x^2+y^2$ but not $x$. In Chapter 1 we saw that there is a number $u$ for which $ux$ leaves $1$ by $q$. For $q=7$ and $x=3$ it was the $5$. Multiply the sum by $u^2$, and it is still a multiple of $q$:
 
 $$u^2x^2+u^2y^2\equiv1+(uy)^2\equiv0\pmod q$$
 
-So the square of $uy$ is one less than a multiple of $q$. But in Chapter 3 we saw that for a prime that leaves $3$ there is no such square. So $q$ must divide $x$, and then it divides $y^2$ and therefore $y$ as well. This is the same fact that helped us in 6.1. There it brought two guests to one chair. Here its absence shuts a door.
+So the square of $uy$ is one less than a multiple of $q$. But in Chapter 3 we saw that for a prime that leaves $3$ there is no such square. So $q$ must divide $x$, and then it divides $y^2$ and therefore $y$ as well.
 
-And what follows for the crate? If $x$ and $y$ are both multiples of $7$, then $x^2+y^2$ is a multiple of $49$. So a good load with one seven in it has a second one. Take both sevens out, that is, divide $x$ and $y$ by $7$. The rest is a good load again, and if there is still a seven in it, there are again two. The bad primes of a good load leave it in pairs, and in the end none is left. A load with an odd number of sevens cannot do this. So it is not good, and no accident will help.
+And what follows for the crate? If $x$ and $y$ are both multiples of $7$, then $x^2+y^2$ is a multiple of $49$. So a good load with one seven in it has a second one. Take both sevens out, that is, divide $x$ and $y$ by $7$. The rest is a good load again, and if there is still a seven in it, there are again two. The bad primes of a good load leave it in pairs, and in the end none is left. A load with an odd number of sevens cannot do this, so it is not good.
 
 ## The rule for all loads
 
 Now both halves are together. *A number is a sum of two squares if and only if each of its primes that leave $3$ occurs an even number of times.*
 
-![Figure 4. The primes of four crates. The primes that leave 3 are orange. In 45 and 245 they hold hands. In 63 and 1001 one is alone.](figs/04-en.svg)
+![Figure 4. The primes of four crates. The primes that leave 3 are orange. In 45 and 245 they are joined in pairs. In 63 and 1001 one is alone.](figs/04-en.svg)
 
-Rennagrun now looks at the parts first. The load $1{,}001=7\times11\times13$ leaves $1$ and looks friendly, but $7$ is alone and so is $11$, and he does not kneel down. The load $90=2\times3\times3\times5$ has two threes, so it is good. He finds its floors as well: $10=3^2+1^2$, with tiles of three by three this is $9^2+3^2=90$. The old tray for four tells him less than this. Remember that $21$ passed the tray. Two bad primes can fool the tray together, because $3\times3=9$ leaves $1$, but they cannot fool each other.
+Rennagrun now looks at the parts first. The load $1{,}001=7\times11\times13$ leaves $1$ and looks friendly, but $7$ is alone and so is $11$, and he does not kneel down. The load $90=2\times3\times3\times5$ has two threes, so it is good. He finds its floors as well: $10=3^2+1^2$, with tiles of three by three this is $9^2+3^2=90$. The old tray for four tells him less than this. It could not stop $21$, because two remainders $3$ make $3\times3=9$, and that leaves $1$.
 
-There is a price for it, and it must be paid at the door. To use the rule you need the primes of the load. For a load with a few digits that is quickly done. For a number with several hundred digits nobody knows a fast way, and there the rule can stand in front of the crate and not be able to open it.
+There is a price. To use the rule you need the primes of the load. For a load with a few digits that is quickly done. For a number with several hundred digits nobody knows a fast way.
 
 ## How many floors are in a crate?
 
@@ -101,18 +103,17 @@ There are $16$. Here is the rule, and we only state it today: *write down all di
 
 For a prime that leaves $1$ we get $8$, and this is one pair of floors in eight positions. That is what Fermat wrote in his letter: a prime can be laid in one way only.
 
-The numbers in the last column jump about without any manners. Among the first $100$ loads, $57$ have no point at all, and $65$ and $85$ have $16$. One would not expect such a crowd to have a good average. But Professor Abel had found a dinner plate, put it on Alice's squared paper and drawn a line round it. The points of all loads up to $N$ are the points inside a circle whose radius is $\sqrt N$. There is one small square of paper to each point. So the number of points is about as large as the area of the circle, and this is $\pi N$.
+The numbers in the last column jump about. Among the first $100$ loads, $57$ have no point at all, and $65$ and $85$ have $16$. But what is their average? Professor Abel put a dinner plate on Alice's squared paper and drew a line round it. The points of a load $n$ are at the distance $\sqrt n$ from the middle. So the points of all loads from $1$ to $N$ are the points inside or on a circle whose radius is $\sqrt N$, without the middle point, which belongs to the load $0$. There is one small square of paper to each point. So the number of points is about as large as the area of the circle, and this is $\pi N$.
 
 ![Figure 6. Each point has its own small square. The squares cover about as much as the circle, so the number of points is close to its area.](figs/06-en.svg)
 
 | All loads up to | Points | Points for each load |
 |---:|---:|---:|
 | 100 | 316 | 3.16 |
-| 1,000 | 3,148 | 3.148 |
 | 10,000 | 31,416 | 3.1416 |
 | 1,000,000 | 3,141,548 | 3.141548 |
 
-Only the squares near the edge are cut or stick out, and the edge matters less and less as the plate grows. So a load has $\pi$ points on the average. Many loads have none, some have sixteen, and together they know the circle.
+Only the squares near the edge are cut or stick out, and the edge matters less and less as the plate grows. So a load has $\pi$ points on the average.
 
 ## The road so far
 
@@ -158,7 +159,7 @@ For the direction from right to left, write $n=k^2m$, where $m$ has no prime tha
 | Product rule | A cart with a bent wheel | Build the floors of a crate from its parts |
 | Two equal bad primes | A tile of seven by seven | They only make the tiles larger |
 | Lemma for primes that leave $3$ | One orange cell in the table for $7$ | They must be in both sides |
-| Theorem for all loads | Orange primes that hold hands | Decide from the parts |
+| Theorem for all loads | Orange primes joined in pairs | Decide from the parts |
 | Number of points | Sixteen points on a circle | Count the ways |
 | Average $\pi$ | A dinner plate on squared paper | See order in a wild row of numbers |
 
@@ -174,10 +175,10 @@ For the direction from right to left, write $n=k^2m$, where $m$ has no prime tha
 
 ## History notes
 
-**A book about squares.** In 1225 Leonardo of Pisa, called Fibonacci, finished his *Liber quadratorum*, which means the book of squares. The rule for the product of two sums of two squares is often named after him. But a more general rule of this kind is much older. The Indian mathematician Brahmagupta used it about a thousand years before Fermat's time, for the expression $b^2-na^2$. If you put $-1$ in the place of $n$, you get sums of two squares. We will need his version again in Chapter 8. A good step stays useful, even when it goes a little to the side.
+**A book about squares.** In 1225 Leonardo of Pisa, called Fibonacci, finished his *Liber quadratorum*, which means the book of squares. The rule for the product of two sums of two squares is often named after him. But a more general rule of this kind is much older. The Indian mathematician Brahmagupta used it about a thousand years before Fermat's time, for the expression $b^2-na^2$. If you put $-1$ in the place of $n$, you get sums of two squares. We will need his version again in Chapter 8.
 
 *Source: MacTutor, "Pell's equation" and "Fibonacci".*
 
-**A pair for thirteen.** Diophantus of Alexandria wanted to write $13$ as a sum of two squares each of which is larger than $6$. With whole numbers there is only $9+4$, so he allowed fractions, and found the sides $\tfrac{257}{101}$ and $\tfrac{258}{101}$. Put them to the test: $257^2+258^2=132{,}613$, and this is $13\times101^2$. Now $101$ leaves $1$ and is a good prime, and this is why there are such new floors for $13$: large tiles, cut in $101$ parts on each side, can be laid in more ways than the thirteen whole ones.
+**A pair for thirteen.** Diophantus of Alexandria wanted to write $13$ as a sum of two squares each of which is larger than $6$. With whole numbers there is only $9+4$, so he allowed fractions, and found the sides $\tfrac{257}{101}$ and $\tfrac{258}{101}$. Put them to the test: $257^2+258^2=132{,}613$, and this is $13\times101^2$. In tiles: cut each side of a tile in $101$ parts, and thirteen tiles become a load of $13\times101^2$ small ones. The prime $101$ leaves $1$, so by the rule for the points this larger load has more pairs of floors than $13$ has, and one pair is almost equal.
 
 *Source: MacTutor, "Diophantus".*
