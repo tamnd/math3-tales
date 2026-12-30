@@ -147,7 +147,7 @@ The merchant was content. But the oil was not the only thing Tullakarr had to ca
 >
 > $$\frac{\log2}2\cdot\frac n{\log n}\le\pi(n)<4\cdot\frac n{\log n}.$$
 >
-> It follows that $\pi(n)/n\to0$. It does not follow that $\pi(n)\big/\dfrac n{\log n}$ has a limit.
+> It follows that $\pi(n)/n\to0$. It does not follow that $\frac{\pi(n)}{n/\log n}$ has a limit.
 
 How to read the signs: $\pi(n)$ counts the primes up to $n$, and $\theta(n)$ is the sum of their logarithms, as in tale 10.1. The constants in the box are wider than those in the story, but they need no remainder. Above, $\sqrt n$ is less than $0.74\cdot\frac n{\log n}$ for each $n\ge2$, and $2\log4+0.74$ is less than 4. Below, half of the main term is enough to pay for the $-1$ as soon as $n$ is 8 or more, and the smaller cases one can check by hand. For an odd $n$ one takes the even number before it.
 
