@@ -7,11 +7,11 @@ Chiếc tủ kính ở sảnh hội quán có ba ổ khóa, và bên trong chẳ
 
 Oliver chạy đi báo bà thư ký là có trộm. Nhưng không mất thứ gì. Thứ bảy nào ông Cartan cũng tới. Ông là thợ làm rây, rây của hội quán đều mua của ông. Ông mở ba ổ khóa, phủi bụi tấm đệm, rồi khóa lại. Ông làm rất cẩn thận, và không hề cười.
 
-Những chiếc rây dứt khoát khác, loại nhỏ, thì ông sẵn lòng cho xem. Ông có cả một va li. Còn chiếc này, ông bảo, ông biết chắc là có. Nhưng làm sao biết chắc về một chiếc rây mình chưa từng thấy, và ông cần đến nó làm gì mà tuần nào cũng phủi bụi chỗ của nó?
+Những chiếc rây dứt khoát khác, loại nhỏ, thì ông sẵn lòng cho xem. Ông có cả một vali. Còn chiếc này, ông bảo, ông biết chắc là có. Nhưng làm sao biết chắc về một chiếc rây mình chưa từng thấy, và ông cần đến nó làm gì mà tuần nào cũng phủi bụi chỗ của nó?
 
 ## Chiếc rây không bao giờ nhún vai
 
-Ông Cartan lấy từ va li ra một chiếc rây nhỏ, và đặt lên bàn năm viên đá $a,b,c,d,e$. Cô bé Alice muốn chia chúng thành hai đống thế nào tùy ý. Chiếc rây sẽ giữ một trong hai đống, không bao giờ giữ cả hai, cũng không bao giờ bỏ cả hai.
+Ông Cartan lấy từ vali ra một chiếc rây nhỏ, và đặt lên bàn năm viên đá $a,b,c,d,e$. Cô bé Alice muốn chia chúng thành hai đống thế nào tùy ý. Chiếc rây sẽ giữ một trong hai đống, không bao giờ giữ cả hai, cũng không bao giờ bỏ cả hai.
 
 | Một đống | Đống kia | Chiếc rây giữ |
 |---|---|---|
@@ -28,7 +28,7 @@ Oliver tưởng mình đã nhìn ra mánh. Chiếc rây cho bỏ phiếu, đốn
 
 Câu hỏi trong thư viện cũng được trả lời ở đây. Với một chiếc rây dứt khoát thì không thêm vào được gì. Tập $A$ nào nó không giữ thì nằm hẳn ngoài một tập được giữ, nên thêm $A$ vào là tờ trống cũng vào theo. Còn nếu một bộ lọc *chưa* quyết định về $A$ thì vẫn còn chỗ: $A$ có điểm chung với mọi tập được giữ, vì nếu không thì có một tập được giữ nằm hẳn ngoài $A$, và "phần ngoài $A$" đã được giữ rồi. Vậy có thể thêm $A$ cùng mọi phần chung. Những bộ lọc hết chỗ đúng là những bộ lọc dứt khoát.
 
-Cũng có thể chia thành nhiều hơn hai phần. Sơn các viên đá thành đỏ, trắng, lam. Nếu đỏ không được giữ thì "trắng hoặc lam" được giữ. Nếu trắng cũng không được giữ thì "đỏ hoặc lam" được giữ, và phần chung là lam. Vậy trong hữu hạn phần, luôn có đúng một phần được giữ. Bây giờ chia năm viên đá thành năm đống, mỗi đống một viên. Đúng một đống được giữ, nên chiếc rây dứt khoát trên năm viên đá bao giờ cũng xây trên một viên. Có năm chiếc như vậy, và ông Cartan có đủ cả năm trong va li.
+Cũng có thể chia thành nhiều hơn hai phần. Sơn các viên đá thành đỏ, trắng, lam. Nếu đỏ không được giữ thì "trắng hoặc lam" được giữ. Nếu trắng cũng không được giữ thì "đỏ hoặc lam" được giữ, và phần chung là lam. Vậy trong hữu hạn phần, luôn có đúng một phần được giữ. Bây giờ chia năm viên đá thành năm đống, mỗi đống một viên. Đúng một đống được giữ, nên chiếc rây dứt khoát trên năm viên đá bao giờ cũng xây trên một viên. Có năm chiếc như vậy, và ông Cartan có đủ cả năm trong vali.
 
 ::: {.verse}
 **Chiếc rây dứt khoát**
@@ -93,9 +93,9 @@ Một chiếc rây như thế dùng để làm gì? Đặt nó lên một không
 
 Máy móc cũng không làm nó lưỡng lự được: ảnh của siêu lọc là siêu lọc, vì với mỗi tập $B$ các kết quả, hoặc những đầu vào dẫn tới $B$ được giữ, hoặc những đầu vào còn lại được giữ. Lấy một chiếc rây tự do trên các buổi tối $1,2,3,\ldots$ trong mười năm của ông Moore, cứ cho là mười năm ấy kéo dài mãi. Ảnh của nó trên hai căn lều cũng dứt khoát, mà trên hai điểm thì thế nghĩa là nó xây trên một trong hai căn. Đó là lều $0$ nếu các tối lẻ được giữ, là lều $1$ nếu các tối chẵn được giữ. Vậy là ông Moore đã tới nơi, có điều không ai biết là nơi nào. Ông rưng rưng trả lại chìa khóa, rồi hỏi nên sang lều nào lấy đôi dép.
 
-## Chiếc va li và những tấm thảm
+## Chiếc vali và những tấm thảm
 
-Chiếc va li của ông Bernard từ Chương 5 cũng để ở sảnh. Một không gian là compact nếu lấy những tấm thảm (tập mở) nào phủ kín sàn thì cũng chọn ra được hữu hạn tấm mà sàn vẫn kín. Ông Cartan quả quyết rằng nói bằng rây của ông cũng được, không cần tấm thảm nào: **một không gian là compact khi và chỉ khi mọi siêu lọc trên đó đều hội tụ.**
+Chiếc vali của ông Bernard từ Chương 5 cũng để ở sảnh. Một không gian là compact nếu lấy những tấm thảm (tập mở) nào phủ kín sàn thì cũng chọn ra được hữu hạn tấm mà sàn vẫn kín. Ông Cartan quả quyết rằng nói bằng rây của ông cũng được, không cần tấm thảm nào: **một không gian là compact khi và chỉ khi mọi siêu lọc trên đó đều hội tụ.**
 
 Trước hết, cho sàn nhà là compact. Giả sử có một chiếc rây dứt khoát không đi tới điểm nào. Khi ấy điểm $p$ nào cũng có một lân cận không được giữ, trong đó có một tấm thảm mở nằm dưới $p$, và tấm này cũng không được giữ. Tất cả các tấm ấy phủ kín sàn, vậy hữu hạn tấm đã đủ phủ kín. Không tấm nào được giữ, nên với mỗi tấm, phần sàn bên ngoài được giữ. Vậy phần chung của hữu hạn tập ấy cũng được giữ. Nhưng không có điểm nào nằm ngoài tất cả các tấm. Thế là tờ trống ở trong rây, mà điều ấy bị cấm.
 

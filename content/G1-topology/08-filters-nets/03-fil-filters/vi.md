@@ -123,7 +123,7 @@ Bây giờ mới rõ vì sao họa sĩ thích trò này. Khuôn tô cắt một 
 
 ![Hình 7. Từ một cái khung giơ trên bàn đến một luật cho mọi giới hạn.](figs/07-vi.svg)
 
-Victor mượn được rây, hớn hở ra về theo lối phòng để thức ăn. Trên bàn còn lại hai bản báo cáo về cùng một con kiến. Bản của ông Moore là cuốn nhật ký đầy số trang. Bản của Victor là một xấp giấy chẳng theo thứ tự nào. Ông thư ký hội quán nhăn mặt nhìn cả hai, vì mỗi chuyến đi chỉ được vào sổ một lần. Hai bản có nói cùng một điều không, và có thể từ bản này làm ra bản kia không?
+Victor mượn được rây, hớn hở ra về theo lối phòng để thức ăn. Trên bàn còn lại hai bản báo cáo về cùng một con kiến. Bản của ông Moore là cuốn nhật ký đầy số trang. Bản của Victor là một xấp giấy chẳng theo thứ tự nào. Bà thư ký hội quán nhăn mặt nhìn cả hai, vì mỗi chuyến đi chỉ được vào sổ một lần. Hai bản có nói cùng một điều không, và có thể từ bản này làm ra bản kia không?
 
 ## Bí mật toán học
 
