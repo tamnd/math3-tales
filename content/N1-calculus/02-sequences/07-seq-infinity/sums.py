@@ -33,6 +33,8 @@ if __name__ == '__main__':
     assert [tea(n) for n in range(1, 9)] == [0, 2, 0, 4, 0, 6, 0, 8]
     assert [round(1 / kite(n), 3) for n in (1, 4, 100, 10000)] == [1, 0.5, 0.1, 0.01]
     assert [1 / F((-1) ** n, n) for n in range(1, 6)] == [-1, 2, -3, 4, -5] == [anchor(n) for n in range(1, 6)]
+    # wind, factor
+    assert (first(105), first(30), first(200)) == (11026, 901, 40001)
     # one neighbour from below
     assert pull(5) == F(26, 10) and all(pull(n) > F(n, 2) for n in range(5, 2000)) and pull(4) < 2
     assert [round(float(pull(n)), 1) for n in (10, 100, 1000)] == [6.7, 95.2, 995.0]

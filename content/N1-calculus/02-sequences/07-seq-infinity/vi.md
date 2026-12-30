@@ -7,43 +7,45 @@ by: "Ông bán dây bên bờ sông"
 
 Cái diều làm bằng tấm khăn trải bàn đẹp thứ nhì của bà chủ quán, trên khăn còn nguyên một vết nước xốt, nên đứng xa mấy cũng nhận ra.
 
-Bà Palsev treo vào diều một ngọn đèn. Bà có lý do của bà. Đèn nào trên luồng cũng đi về một chỗ, bà bảo, đèn sinh ra là để thế. Nhưng người hoa tiêu cũng muốn có một người bạn không đi về đâu cả. Tối nào bà cũng thả thêm một ít dây. Tối thứ $n$, ngọn đèn ở cao $\sqrt n$ mét so với bờ: tối đầu một mét, tối thứ tư hai mét, tối thứ chín ba mét.
+Bà Palsev treo vào diều một ngọn đèn. Bà có lý do của bà. Đèn nào trên luồng cũng đi về một chỗ, bà bảo, đèn sinh ra là để thế. Nhưng người hoa tiêu cũng muốn có một người bạn không bao giờ đến chỗ cuối cùng. Tối nào bà cũng thả thêm một ít dây. Tối thứ $n$, ngọn đèn treo cao $\sqrt n$ mét so với bờ: tối đầu một mét, tối thứ tư hai mét, tối thứ chín ba mét.
 
 ![Hình 1. Ngọn đèn trên cái diều. Tối thứ n, đèn cao bằng căn bậc hai của n, tính bằng mét.](figs/01-vi.svg)
 
 Bà chủ quán lạnh lùng ngước lên. Hóa đơn cái khăn bà đã gửi thẳng cho cái diều. "Bước ngắn thế kia," bà nói, "chẳng mấy chốc sẽ dừng, và tôi sẽ lấy lại khăn."
 
-Bà nói có đúng không? Từ tối 100 sang tối 101, đèn lên thêm 5 xentimét. Từ tối 10 000 sang tối 10 001, đèn lên thêm nửa xentimét. Bước đi nhỏ dần, muốn nhỏ bao nhiêu cũng có lúc nhỏ đến thế. Đàn ngỗng trong sương cũng đi những bước ngày một ngắn, và chúng chưa bao giờ vượt qua mét thứ 20.
+Bà chủ quán nói có đúng không? Từ tối 100 sang tối 101, đèn lên thêm 5 xentimét. Từ tối 10 000 sang tối 10 001, đèn lên thêm nửa xentimét. Bước cứ ngắn dần, ngắn đến đâu cũng được. Đàn ngỗng trong sương cũng đi những bước ngày một ngắn, và chúng chưa bao giờ vượt qua mét thứ 20.
 
 ## Hãy nói cao bao nhiêu
 
-Tấm thẻ đánh cược vẫn treo trên tường, nhưng với ngọn đèn này thì thẻ vô dụng. Không ai nói được đèn đi về chỗ nào, nên không ai hỏi được gần bao nhiêu. Alice gạch một chữ và viết chữ khác lên trên: *Hãy nói **cao** bao nhiêu, tôi sẽ nói từ ngày nào trở đi tôi luôn ở cao hơn thế.*
+Tấm thẻ cược vẫn treo trên tường, nhưng với ngọn đèn này thì thẻ vô dụng. Không ai nói được đèn đi về chỗ nào, nên không ai hỏi được gần bao nhiêu. Alice gạch một chữ và viết chữ khác lên trên: *Hãy nói **cao** bao nhiêu, tôi sẽ nói từ ngày nào trở đi tôi luôn ở cao hơn thế.*
 
 Bà chủ quán nói 3 mét. Đèn cao hơn 3 mét khi $\sqrt n$ lớn hơn 3, tức là khi $n$ lớn hơn 9. Từ tối 10 trở đi đèn ở cao hơn, và luôn luôn như vậy, vì đèn không bao giờ xuống nữa.
 
 ![Hình 2. Đèn vượt mức 3 vào tối 10, và mọi điểm về sau đều ở trên mức ấy.](figs/02-vi.svg)
 
-Bà nói 100 mét. Khi đó $n$ phải lớn hơn 10 000, vậy là tối 10 001. Tính ra là hơn 27 năm nữa. Bà chủ quán bảo để bà ghi vào lịch.
+Bà chủ quán lại nói 100 mét. Khi đó $n$ phải lớn hơn 10 000, vậy là tối 10 001. Tính ra là hơn 27 năm nữa. Bà chủ quán bảo để bà ghi vào lịch.
 
 | Độ cao được nêu $M$ | 3 | 10 | 100 | 1000 |
 |---|---|---|---|---|
 | Cao hơn kể từ tối | 10 | 101 | 10 001 | 1 000 001 |
 
-Với mỗi độ cao $M$ đều có câu trả lời: tối nào sau tối $M^2$ cũng được. Vậy không có cái trần nào, kể cả một cái trần rất cao. Ta nói rằng dãy **tiến ra vô cực**, và viết
+Với mỗi độ cao $M$ đều có câu trả lời: tối nào sau tối $M^2$ cũng được. Vậy không độ cao nào là trần của ngọn đèn. Ta nói rằng dãy **tiến ra vô cực**, và viết
 
 $$a_n\to\infty.$$
 
-Những bước ngắn quả có làm ngọn đèn chậm lại. Mét đầu tiên mất một tối, mét thứ hai mất thêm 3 tối, mét thứ ba thêm 5, rồi 7, rồi 9. Nhưng mét nào cũng mua được bằng một số hữu hạn buổi tối, mà buổi tối thì không bao giờ thiếu. Đàn ngỗng thì khác. Với chúng có một mức, là 20, mà không ngày nào vượt qua được.
+Nhiều sách viết đầy đủ là $+\infty$. Trong truyện này, $\infty$ luôn là $+\infty$.
 
-![Hình 3. Mỗi mét mới mất bao nhiêu buổi tối. Mét sau đắt hơn mét trước, nhưng mét nào cũng có giá.](figs/03-vi.svg)
+Những bước ngắn quả có làm ngọn đèn chậm lại. Mét đầu tiên mất một tối, mét thứ hai mất thêm 3 tối, mét thứ ba thêm 5, rồi 7, rồi 9. Nhưng mét nào cũng chỉ cần một số hữu hạn buổi tối, mà buổi tối thì không bao giờ thiếu. Đàn ngỗng thì khác. Với chúng có một mức, là 20, mà không ngày nào vượt qua được.
+
+![Hình 3. Mỗi mét mới mất bao nhiêu buổi tối. Mét sau cần nhiều hơn mét trước hai tối, nhưng không mét nào cần đến vô hạn tối.](figs/03-vi.svg)
 
 ::: {.verse}
 **Cái diều**
 
-| "Cao bao nhiêu? Cứ nói ra,
-| Tôi liền đáp lại ngày mà đèn lên."
-| Tôi rằng: "Trăm mét!" Đáp liền:
-| "Chừng hăm bảy Tết, đứng yên mà chờ."
+| Hoa tiêu bảo: "Cứ nói ra,
+| Cao bao nhiêu mấy, đèn nhà cũng lên."
+| Tôi nêu trăm mét. Đáp liền:
+| "Còn hăm bảy hạ, đứng yên mà chờ."
 |
 | Râu dài, mũ rách, mắt mờ,
 | Đèn qua trăm mét đúng giờ, lạ ghê.
@@ -61,13 +63,13 @@ Dãy này có tiến ra vô cực không? Độ cao nào diều cũng vượt qu
 
 ![Hình 4. Cái diều của Oliver. Độ cao nào diều cũng vượt qua hết lần này đến lần khác, và lần nào cũng trở về mặt cỏ.](figs/04-vi.svg)
 
-Vậy **không bị chặn** và **tiến ra vô cực** là hai chuyện khác nhau. Dãy tiến ra vô cực thì không bị chặn, nhưng chiều ngược lại thì sai. Sự khác nhau này ta đã gặp ở mấy ngọn đèn nhảy qua nhảy lại. Ghé thăm chưa phải là ở lại, và với độ cao cũng thế.
+Vậy **không bị chặn** và **tiến ra vô cực** là hai chuyện khác nhau. Dãy tiến ra vô cực thì không bị chặn, nhưng chiều ngược lại thì sai. Sự khác nhau này ta đã gặp ở mấy ngọn đèn nhảy qua nhảy lại.
 
-## Bến không có cầu tàu
+## Không phải số, cũng không phải chỗ
 
-Oliver bèn hỏi từ đây đến vô cực còn bao xa. Câu ấy không trả lời được. Nếu vô cực là một chỗ cách đây một quãng nào đó thì ngọn đèn phải đến gần được, và ta chơi được trò cược cũ: "gần hơn 1 mét". Nhưng tối 10 000 đèn chẳng gần vô cực hơn tối đầu tiên chút nào. Phía trên đèn lúc nào cũng còn chừng ấy bầu trời, tức là còn cả bầu trời.
+Oliver bèn hỏi từ đây đến vô cực còn bao xa. Câu ấy không trả lời được. Nếu vô cực là một chỗ cách đây một quãng nào đó thì ngọn đèn phải đến gần được, và ta chơi được trò cược cũ: "gần hơn 1 mét". Nhưng tối 10 000 đèn chẳng gần vô cực hơn tối đầu tiên chút nào. Phía trên đèn vẫn còn chừng ấy bầu trời.
 
-Vậy $\infty$ không phải là một số. Đó là một cái bến không có cầu tàu, và không ai cập vào được. Khi viết $\lim a_n=\infty$, ta chỉ nói gọn một câu: *với mỗi độ cao đều có một ngày mà kể từ đó dãy luôn ở trên độ cao ấy.* Theo nghĩa của trò cược cũ, dãy vẫn không có giới hạn. Dãy phân kỳ. Nhưng dãy phân kỳ một cách có trật tự, và ta có thể làm việc với trật tự đó.
+Vậy $\infty$ không phải là một số, và cũng không phải là một chỗ. Khi viết $\lim a_n=\infty$, ta chỉ nói gọn một câu: *với mỗi độ cao đều có một ngày mà kể từ đó dãy luôn ở trên độ cao ấy.* Theo nghĩa của trò cược cũ, dãy vẫn không có giới hạn. Dãy phân kỳ. Nhưng dãy phân kỳ mà vẫn có trật tự, và nhờ thế ta vẫn tính toán được.
 
 ## Trông đèn to bằng nào
 
@@ -78,27 +80,31 @@ Từ dưới nhìn lên, ngọn đèn trông mỗi lúc một nhỏ. Xa gấp đ
 | Độ cao $\sqrt n$ | 1 | 2 | 10 | 100 |
 | Cỡ nhìn thấy $\frac1{\sqrt n}$ | 1 | 0,5 | 0,1 | 0,01 |
 
-Độ cao tiến ra vô cực thì cỡ nhìn thấy dần tới 0. Hai trò cược thật ra là một: muốn $\frac1{a_n}$ nhỏ hơn $\varepsilon$ thì cứ nêu độ cao $\frac1\varepsilon$.
+Số $\frac1{a_n}$ gọi là **nghịch đảo** của $a_n$. Độ cao tiến ra vô cực thì cỡ nhìn thấy dần tới 0. Hai trò cược thật ra là một: muốn $\frac1{a_n}$ nhỏ hơn $\varepsilon$ thì cứ nêu độ cao $\frac1\varepsilon$.
 
 Còn chiều ngược lại? Một vật trông nhỏ dần, nhỏ dần về 0, thì có phải đang bay lên cao không? Hãy lấy $b_n=\frac{(-1)^n}n$, dãy này dần tới 0. Lấy một chia cho từng số ấy, ta được
 
 $$-1,\ 2,\ -3,\ 4,\ -5,\ \ldots$$
 
-![Hình 5. Số một chia cho một dãy dần tới 0 mà đổi dấu. Kết quả đi xa theo hai hướng, mỗi lần một hướng.](figs/05-vi.svg)
+![Hình 5. Số một chia cho một dãy dần tới 0 mà đổi dấu. Kết quả đi xa theo hai hướng, mỗi lần một hướng. Các số nhỏ ở vạch giữa là n.](figs/05-vi.svg)
 
-Đó là một vật tối chẵn treo trên diều, tối lẻ buộc vào mỏ neo. Dãy này không tiến ra $\infty$ mà cũng không tiến ra $-\infty$. Đường về chỉ mở khi mọi $b_n$ đều **dương**. Khi ấy $b_n$ nhỏ mới có nghĩa là $\frac1{b_n}$ lớn.
+Vật ấy tối chẵn thì treo diều, tối lẻ thì buộc mỏ neo. Vậy dãy này không tiến ra $\infty$. Dãy cũng không tiến ra $-\infty$, vì như thế có nghĩa là: với mỗi độ sâu đều có một ngày mà kể từ đó dãy luôn ở dưới độ sâu ấy. Chiều ngược lại chỉ đúng khi mọi $b_n$ đều **dương**. Khi ấy $b_n$ nhỏ mới có nghĩa là $\frac1{b_n}$ lớn.
 
 ## Ngọn đèn này chịu được những gì
 
-Muốn chặn một dãy tiến ra vô cực không phải dễ. Nếu tối nào gió cũng đẩy đèn xuống, nhưng không bao giờ quá 5 mét, thì dãy vẫn tiến ra vô cực: với độ cao $M$, ta lấy ngày của $M+5$. Nếu đổi đơn vị đo, nhân mọi số với $\frac1{10}$, thì cũng chẳng ngăn được: ta lấy ngày của $10M$. Nhân với thừa số nào cũng vậy, miễn là các thừa số luôn lớn hơn một số dương cố định.
+Muốn chặn một dãy tiến ra vô cực không phải dễ. Có ba chuyện có thể xảy ra với ngọn đèn, và chuyện nào đèn cũng chịu được.
 
-Còn để kẹp thì chỉ cần một láng giềng, ở **phía dưới**. Thứ gì ở trên một ngọn đèn đi xa mãi thì cũng phải đi xa mãi. Hãy lấy
+**Gió.** Có những tối gió ghìm đèn xuống, nhưng không bao giờ thấp hơn chỗ $\sqrt n$ của đèn quá 5 mét. Bà chủ quán nêu 100 mét. Khi đó ta lấy tối dành cho 105 mét, tức là tối $105^2+1=11\,026$. Từ tối ấy, chỗ của đèn cao hơn 105, nên dù có gió đèn vẫn cao hơn 100. Với độ cao $M$ thì lấy tối dành cho $M+5$.
+
+**Một thừa số.** Có người đo bằng đơn vị khác, nên mọi độ cao đều bị nhân với một số cố định, chẳng hạn $\frac1{10}$. Khi nào $\frac{\sqrt n}{10}$ lớn hơn 3? Khi $\sqrt n$ lớn hơn 30, tức là từ tối 901. Thừa số ấy thay đổi theo từng tối cũng được. Miễn là nó không bao giờ nhỏ hơn $\frac12$ thì với độ cao 100, ta lấy tối dành cho 200. Nhưng một thừa số tự nó dần tới 0 thì có thể chặn được đèn.
+
+**Một láng giềng.** Định lý kẹp cần đến hai láng giềng. Khi dãy tiến ra vô cực thì chỉ cần một, ở **phía dưới**. Thứ gì luôn ở trên ngọn đèn thì cũng tiến ra vô cực. Hãy lấy
 
 $$\frac{n^2+1}{n+5}.$$
 
-Với $n\ge5$, mẫu số không quá $2n$. Vậy phân số lớn hơn $\frac{n^2}{2n}=\frac n2$, mà $\frac n2$ thì vượt qua mọi độ cao. Chỉ có thế.
+Với $n\ge5$, mẫu số $n+5$ không quá $n+n=2n$, vì 5 không quá $n$. Mẫu số lớn lên thì phân số nhỏ đi. Vậy phân số lớn hơn $\frac{n^2}{2n}=\frac n2$, mà $\frac n2$ thì vượt qua mọi độ cao. Chẳng hạn với $n=10$, phân số là $\frac{101}{15}$, khoảng 6,7, và lớn hơn 5.
 
-![Hình 6. Từ n = 5 trở đi phân số ở trên n/2, mà n/2 tiến ra vô cực.](figs/06-vi.svg)
+![Hình 6. Từ n = 5 trở đi phân số ở trên n/2, mà n/2 tiến ra vô cực. Ở n = 5 hai giá trị rất sát nhau: 2,6 và 2,5.](figs/06-vi.svg)
 
 ## Hai cái diều
 
@@ -112,11 +118,11 @@ Alice lấy ba cặp diều.
 | $n^2$ | $n$ | $n^2-n\to\infty$ |
 | $n$ | $n^2$ | $n-n^2\to-\infty$ |
 
-![Hình 7. Ba cặp diều. Cặp nào cũng cùng lên mãi, còn khoảng cách giữa hai diều thì muốn ra sao cũng được.](figs/07-vi.svg)
+![Hình 7. Ba cặp diều. Cặp nào cũng cùng lên mãi, nhưng khoảng cách giữa hai diều mỗi cặp một khác. Các số bên dưới là n. Ở cặp thứ hai và thứ ba, khi n = 1 cả hai diều cùng ở độ cao 1, nên hình vuông che mất hình tròn.](figs/07-vi.svg)
 
-Cả hai diều tiến ra vô cực, còn hiệu thì có thể là bất cứ thứ gì. Thay 3 bằng số nào cũng được. Vậy "vô cực trừ vô cực" không phải là phép tính có kết quả. Đó là một câu hỏi, và ta phải xem hai cái diều là diều nào. Ở đây $-\infty$ nghĩa là với mỗi độ sâu đều có một ngày mà kể từ đó dãy luôn ở dưới độ sâu ấy.
+Cả hai diều tiến ra vô cực, còn hiệu thì có thể là bất cứ thứ gì. Thay 3 bằng số nào cũng được. Vậy "vô cực trừ vô cực" không có một kết quả cố định. Phải xem chính hai cái diều ấy là diều nào.
 
-Với $0\cdot\infty$ cũng thế. Ta đã gặp dải mép rộng $\frac1n$ và dài $n$, diện tích luôn bằng 1. Nếu dài $n^2$ thì diện tích là $\frac1n\cdot n^2=n$, tiến ra vô cực. Nếu rộng $\frac1{n^2}$ và dài $n$ thì diện tích là $\frac1n$, dần tới 0. Những dạng như thế gọi là **dạng vô định**: giới hạn của từng phần không quyết định được giới hạn của kết quả. Ta phải chia, hoặc đặt thừa số chung, rồi các bạn cũ sẽ giúp. Với cặp thứ hai, $n^2-n=n(n-1)$, và thế là không ai còn phải hỏi nữa.
+Với $0\cdot\infty$ cũng thế. Ta đã gặp dải mép rộng $\frac1n$ và dài $n$, diện tích luôn bằng 1. Nếu dài $n^2$ thì diện tích là $\frac1n\cdot n^2=n$, tiến ra vô cực. Nếu rộng $\frac1{n^2}$ và dài $n$ thì diện tích là $\frac1n$, dần tới 0. Những dạng như thế gọi là **dạng vô định**: giới hạn của từng phần không quyết định được giới hạn của kết quả. Thường thì nên chia, hoặc đặt thừa số chung. Với cặp thứ hai, $n^2-n=n(n-1)$. Từ $n=2$ trở đi, thừa số $n-1$ ít nhất là 1, nên tích ít nhất là $n$, và tiến ra vô cực.
 
 ## Con đường đã đi
 
@@ -148,7 +154,7 @@ Cách đọc ký hiệu: $M$ là độ cao được nêu, $N$ là ngày. "Bị c
 |---|---|---|
 | $a_n\to\infty$ | Ngọn đèn trên diều và một độ cao được nêu | Nói chính xác thế nào là "đi mãi" |
 | Không bị chặn thì yếu hơn | Cái diều xuống uống trà | Kiểm tra câu "từ ngày ấy trở đi luôn" |
-| $\infty$ không phải là số | Bến không có cầu tàu | Khỏi làm tính với vô cực |
+| $\infty$ không phải là số | Tối nào phía trên đèn cũng còn chừng ấy bầu trời | Khỏi làm tính với vô cực |
 | Nghịch đảo | Ngọn đèn trông nhỏ dần | Đổi qua lại giữa "rất lớn" và "gần 0" |
 | Một láng giềng ở dưới | Phân số ở trên $\frac n2$ | Chứng minh $a_n\to\infty$ trong một dòng |
 | $\infty-\infty$ và $0\cdot\infty$ | Hai cái diều, một dải mép | Biết khi nào phải nhìn kỹ hơn |
@@ -165,10 +171,10 @@ Cách đọc ký hiệu: $M$ là độ cao được nêu, $N$ là ngày. "Bị c
 
 ## Ghi chú lịch sử
 
-**Số tám nằm ngang.** Người đưa ký hiệu $\infty$ vào toán học là John Wallis, năm 1655, trong một cuốn sách về các đường conic. Ông cắt một hình phẳng thành vô số dải mỏng và cho mỗi dải $\frac1\infty$ của toàn bộ chiều cao. Ngày nay thầy cô sẽ gạch đỏ chỗ này, vì như thế là làm tính với $\infty$. Nhưng nhờ những dải ấy ông tìm được nhiều kết quả đúng, rất lâu trước khi có người viết ra trò đánh cược với $N$ và $\varepsilon$. Người ta kể rằng ông chọn ký hiệu này vì có thể chạy dọc theo đường cong ấy vô số lần. Cái diều cũng làm được thế, nếu dây đủ dài.
+**Số tám nằm ngang.** Người đưa ký hiệu $\infty$ vào toán học là John Wallis, năm 1655, trong một cuốn sách về các đường conic. Ông cắt một hình phẳng thành vô số dải mỏng và cho mỗi dải $\frac1\infty$ của toàn bộ chiều cao. Ngày nay thầy cô sẽ gạch đỏ chỗ này, vì như thế là làm tính với $\infty$. Nhưng nhờ những dải ấy ông tìm được nhiều kết quả đúng, rất lâu trước khi có người viết ra trò cược với $N$ và $\varepsilon$. Người ta kể rằng ông chọn ký hiệu này vì có thể chạy dọc theo đường cong ấy vô số lần.
 
 *Nguồn: J. Miller, "Earliest Uses of Symbols of Calculus", và J. J. O'Connor và E. F. Robertson, "John Wallis", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-**Lá thư trong bữa tối.** Lúc đầu Wallis không phải là nhà toán học mà là mục sư. Một buổi tối trong thời Nội chiến Anh, đang bữa ăn thì có người đưa cho ông xem một lá thư viết bằng mật mã. Thư nói về việc chiếm thành phố Chichester, ngày 27 tháng 12 năm 1642. Ông giải xong trong hai tiếng đồng hồ, vào thời mà hầu như chưa ai biết nghề này. Từ đó ông đọc thư mật cho phe Nghị viện, và năm 1649 ông trở thành giáo sư hình học ở Oxford. Ông giữ ghế ấy hơn năm mươi năm. Có khi cả một chuỗi năm dài bắt đầu từ một buổi tối.
+**Lá thư trong bữa tối.** Lúc đầu Wallis không phải là nhà toán học mà là mục sư. Một buổi tối trong thời Nội chiến Anh, đang bữa ăn thì có người đưa cho ông xem một lá thư viết bằng mật mã. Thư nói về việc chiếm thành phố Chichester, ngày 27 tháng 12 năm 1642. Ông giải xong trong hai tiếng đồng hồ, vào thời mà hầu như chưa ai biết nghề này. Từ đó ông đọc thư mật cho phe Nghị viện, và năm 1649 ông trở thành giáo sư hình học ở Oxford. Ông giữ ghế ấy hơn năm mươi năm.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "John Wallis", MacTutor History of Mathematics Archive, University of St Andrews.*

@@ -13,8 +13,8 @@ TEXT = {
                t6='A fraction that stays above n/2', fraction='the fraction', half='n/2',
                t7='Three pairs of kites with three different gaps', gaps=['the gap stays 3', 'the gap grows upwards', 'the gap grows downwards'], first='first kite', second='second kite',
                t8='The road of tale 2.7',
-               road=[('name how high', 'in place of how near'), ('small steps', 'each metre has a price'), ('kite and tea', 'unbounded is less'),
-                     ('∞ is no number', 'a harbour, no quay'), ('two kites', '∞ − ∞ is a question'), ('a wet postcard', 'the workshop')]),
+               road=[('name how high', 'in place of how near'), ('small steps', 'but no ceiling'), ('kite and tea', 'unbounded is less'),
+                     ('∞ is no number', 'and no place'), ('two kites', '∞ − ∞ is not fixed'), ('a wet postcard', 'the workshop')]),
     'vi': dict(t1='Ngọn đèn treo trên cái diều, phía trên bờ sông', evening='tối', metre='m',
                t2='Căn bậc hai của n vượt mức 3 rồi ở luôn phía trên', metres='mét', named='độ cao được nêu: 3', from_='từ tối 10 trở đi: luôn cao hơn',
                t3='Số buổi tối cho mỗi mét mới', nth=['mét thứ 1', 'mét thứ 2', 'mét thứ 3', 'mét thứ 4', 'mét thứ 5'], count='tối', single='tối',
@@ -23,8 +23,8 @@ TEXT = {
                t6='Một phân số luôn ở trên n/2', fraction='phân số', half='n/2',
                t7='Ba cặp diều với ba kiểu khoảng cách', gaps=['cách nhau đúng 3', 'hiệu lên cao mãi', 'hiệu xuống sâu mãi'], first='diều thứ nhất', second='diều thứ nhì',
                t8='Con đường của truyện 2.7',
-               road=[('nói cao bao nhiêu', 'thay cho gần bao nhiêu'), ('bước đi ngắn', 'mét nào cũng có giá'), ('diều và trà', 'không bị chặn: yếu hơn'),
-                     ('∞ không là số', 'bến không cầu tàu'), ('hai cái diều', '∞ − ∞ là câu hỏi'), ('tấm thiếp ướt', 'phòng thí nghiệm')]),
+               road=[('nói cao bao nhiêu', 'thay cho gần bao nhiêu'), ('bước đi ngắn', 'nhưng không có trần'), ('diều và trà', 'không bị chặn: yếu hơn'),
+                     ('∞ không là số', 'cũng không là chỗ'), ('hai cái diều', '∞ − ∞ không cố định'), ('tấm thiếp ướt', 'phòng thí nghiệm')]),
 }
 
 
@@ -136,6 +136,9 @@ def draw(lang, t, num):
     for n, (x, y) in enumerate(spots, 1):
         s.dot(x, y, ORANGE if n % 2 == 0 else BLUE, 6.5)
         s.text(x + 11, y + (-6 if n % 2 == 0 else 14), num(anchor(n)), at='start', size=14)
+        s.line(x, 166, x, 174, INK, 1.5)
+        s.text(x, 188 if n % 2 == 0 else 162, str(n), GREY, size=13)
+    s.text(626, 175, 'n', GREY, 'start', 15)
     s.text(76, 48, t['up'], ORANGE, 'start', 16, True)
     s.text(76, 294, t['down'], BLUE, 'start', 16, True)
     s.save('05', lang, t['t5'])
