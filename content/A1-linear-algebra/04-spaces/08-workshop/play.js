@@ -9,13 +9,13 @@ Tales.start('stern-clerk', (box, lang) => {
       why: vi ? 'Lấy mỗi phố một người thì tổng nằm giữa đồng cỏ.' : 'One member from each street, and the sum lies in the meadow.' },
     { name: vi ? 'Góc phần tư' : 'The quarter', rule: 'x ≥ 0, y ≥ 0', ok: (x, y) => x >= 0 && y >= 0, first: [[2, 1], [1, 2]],
       draw: () => [el('rect', { x: X, y: 0, width: W - X, height: Y, fill: '#4d7c5a', opacity: .22 })],
-      why: vi ? 'Mọi tổng đều ở nhà, nhưng −1 lần một thành viên thì rơi ra ngoài.' : 'All sums are at home, but −1 times a member is not.' },
+      why: vi ? 'Tổng nào cũng ở trong, nhưng −1 lần một thành viên thì rơi ra ngoài.' : 'All sums are at home, but −1 times a member is not.' },
     { name: vi ? 'Hình tròn' : 'The disc', rule: 'x² + y² ≤ 4', ok: (x, y) => x * x + y * y <= 4, first: [[1, 0], [0, 1]],
       draw: () => [el('circle', { cx: X, cy: Y, r: 2 * U, fill: '#4d7c5a', opacity: .22 })],
-      why: vi ? 'Mũi tên nào khác vector không cũng có một bội dài hơn 2.' : 'Each arrow that is not zero has a multiple longer than 2.' },
+      why: vi ? 'Mũi tên nào khác vector 0 cũng có một bội dài hơn 2.' : 'Each arrow that is not zero has a multiple longer than 2.' },
     { name: vi ? 'Đường thẳng lệch gốc' : 'The line beside the zero', rule: 'x + y = 1', ok: (x, y) => x + y === 1, first: [[2, -1], [-1, 2]],
       draw: () => [line([-5.8, 6.8], [7.8, -6.8])],
-      why: vi ? 'Vector không vắng mặt, và ở mọi tổng thì x + y = 2.' : 'The zero is missing, and each sum has x + y = 2.' },
+      why: vi ? 'Thiếu vector 0, và ở mọi tổng thì x + y = 2.' : 'The zero is missing, and each sum has x + y = 2.' },
     { name: vi ? 'Các điểm nguyên' : 'The whole-number points', rule: vi ? 'x và y là số nguyên' : 'x and y are whole numbers', ok: (x, y) => Number.isInteger(x) && Number.isInteger(y), first: [[3, 1], [-1, 2]],
       draw: () => [],
       why: vi ? 'Tổng nào cũng tốt, bội nguyên nào cũng tốt. Chỉ một nửa là làm lộ chuyện.' : 'All sums are good, and so is each whole multiple. Only the half gives it away.' },
@@ -67,7 +67,7 @@ Tales.start('stern-clerk', (box, lang) => {
     const inside = list[k].ok(...out);
     if (!inside) seen = true;
     draw();
-    say.textContent = `${head} = ${show(out)}. ` + (inside ? (vi ? 'Kết quả vẫn ở nhà.' : 'This is at home.') : (vi ? 'Kết quả rơi ra ngoài!' : 'This is not at home!'));
+    say.textContent = `${head} = ${show(out)}. ` + (inside ? (vi ? 'Kết quả vẫn ở trong.' : 'This is at home.') : (vi ? 'Kết quả rơi ra ngoài!' : 'This is not at home!'));
   }
   function judge(yes) {
     const c = list[k];

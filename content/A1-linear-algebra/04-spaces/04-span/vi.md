@@ -88,7 +88,7 @@ Thế xe trống thì sao? Chuyện này bác William nghĩ đã bao nhiêu bu�
 
 ## Bộ gạch khác, cùng một thế giới
 
-Vector không cứ phải là mũi tên, nên gạch cũng vậy. Thế giới $\mathcal P_2$ sinh bởi $1$, $x$ và $x^2$, vì đa thức $3-2x+5x^2$ chẳng qua là $3$ lần viên thứ nhất, $-2$ lần viên thứ hai và $5$ lần viên thứ ba. Nhưng bác William từng quen một người xây đúng thế giới ấy bằng $1$, $1+x$ và $1+x+x^2$. Ông ta lo $x^2$ trước, rồi đến $x$, sau cùng mới đến số hạng tự do. Chỉ viên thứ ba có $x^2$, nên cần $5$ viên. Chúng mang theo $5x$, trong khi ta muốn $-2x$, vậy cần $-7$ viên thứ hai. Lúc này ở chỗ số hạng tự do có $5-7=-2$, mà ta muốn $3$, nên thêm $5$ viên thứ nhất.
+Đâu cứ phải là mũi tên mới thành vector, và gạch cũng vậy. Thế giới $\mathcal P_2$ sinh bởi $1$, $x$ và $x^2$, vì đa thức $3-2x+5x^2$ chẳng qua là $3$ lần viên thứ nhất, $-2$ lần viên thứ hai và $5$ lần viên thứ ba. Nhưng bác William từng quen một người xây đúng thế giới ấy bằng $1$, $1+x$ và $1+x+x^2$. Ông ta lo $x^2$ trước, rồi đến $x$, sau cùng mới đến số hạng tự do. Chỉ viên thứ ba có $x^2$, nên cần $5$ viên. Chúng mang theo $5x$, trong khi ta muốn $-2x$, vậy cần $-7$ viên thứ hai. Lúc này ở chỗ số hạng tự do có $5-7=-2$, mà ta muốn $3$, nên thêm $5$ viên thứ nhất.
 
 $$3-2x+5x^2=5\,(1+x+x^2)-7\,(1+x)+5\cdot1$$
 

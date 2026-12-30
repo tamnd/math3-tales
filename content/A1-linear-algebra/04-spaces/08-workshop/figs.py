@@ -11,7 +11,7 @@ TEXT = {
         titles=['The quarter of the plane with an arrow in it and its opposite outside', 'Sixteen biscuits in four rows and four columns, with the odd row and the odd column marked',
                 'Three pencils in the sun, seen from the side, with their shadows on the paper', 'Three planes with a grid from two arrows each, and one plane with an arrow and its line']),
     'vi': dict(
-        home='ở nhà', away='ở ngoài', count=['chẵn', 'lẻ'], up='sô-cô-la ngửa', down='sô-cô-la úp', turned='bị lật',
+        home='ở trong', away='ở ngoài', count=['chẵn', 'lẻ'], up='sô-cô-la ngửa', down='sô-cô-la úp', turned='bị lật',
         paper='tờ giấy', sun='về phía mặt trời', short='ngắn', long='dài', same='cùng một bóng', none='không có bóng',
         without='bỏ', alone='một mình',
         titles=['Góc phần tư của mặt phẳng với một mũi tên ở trong và mũi tên đối ở ngoài', 'Mười sáu cái bánh quy trong bốn hàng bốn cột, hàng lẻ và cột lẻ được đánh dấu',
@@ -140,7 +140,8 @@ def three_arrows(t, num):
         s.dot(x0, y0, INK, 4)
         left_out = f"{t['without']} {row(num, ARROWS[2 - k])}" if k < 3 else f"{row(num, ARROWS[0])} {t['alone']}"
         s.text(x0, 40, left_out, size=15, bold=True)
-        s.text(x0, 246, '  '.join(row(num, ARROWS[i]) for i in keep), size=14)
+        for i, dx in zip(keep, (-28, 28) if len(keep) == 2 else (0,), strict=True):
+            s.text(x0 + dx, 246, row(num, ARROWS[i]), colours[i], bold=True, size=14)
     return s
 
 

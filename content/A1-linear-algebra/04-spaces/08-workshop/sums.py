@@ -38,6 +38,11 @@ def shadow(x, y, z):
     return x - Q(z, 2), y
 
 
+def lamp(x, y, z, high=4):
+    """The shadow from a lamp that hangs at (0, 0, high), or None if the tip is as high as the lamp."""
+    return None if z >= high else (Q(x * high, high - z), Q(y * high, high - z))
+
+
 def times(matrix, v):
     return tuple(sum(a * x for a, x in zip(row, v, strict=True)) for row in matrix)
 
@@ -50,6 +55,9 @@ if __name__ == '__main__':
         # the buttons of the play find a bad example for each applicant that is not a subspace
         assert all(ok(*p) for p in out) == (name in GOOD), name
         assert all(abs(x) <= 8 and abs(y) <= 6 for x, y in out)
+    # the bad results that the text prints
+    bad = {'streets': (2, 3), 'quarter': (-3, -2), 'disc': (4, 0), 'line one': (0, 0), 'whole': (Q(3, 2), Q(1, 2))}
+    assert set(bad) | set(GOOD) == set(APPLICANTS) and not any(APPLICANTS[name](*p) for name, p in bad.items())
     whole = [p for p in grid if APPLICANTS['whole'](*p)]
     assert whole == grid and all(APPLICANTS['whole'](a * x, a * y) for x, y in whole for a in (-1, 2, 0))
 
@@ -67,6 +75,8 @@ if __name__ == '__main__':
     assert shadow(*SUN) == shadow(2, 0, 4) == (0, 0) and shadow(*SHORT) == shadow(*LONG) == MARK
     assert tuple(b - a for a, b in zip(SHORT, LONG, strict=True)) == SUN
 
+    assert lamp(1, 0, 2) == (2, 0) and lamp(2, 0, 4) is None
+
     # puzzles 1 to 3
     assert Q(3) ** -2 == Q(1, 9)
 
@@ -77,7 +87,7 @@ if __name__ == '__main__':
     assert half_way(a, half_way(b, v)) == half_way(a * b, v) and half_way(1, v) == v
     assert half_way(a, (u[0] + v[0], u[1] + v[1])) == tuple(p + q for p, q in zip(half_way(a, u), half_way(a, v), strict=True))
     assert half_way(2, u) == (6, 2) and tuple(2 * p for p in half_way(1, u)) == (6, 4)
-    assert all(isclose(-sin(t - pi), sin(t), abs_tol=1e-12) for t in (0, .3, 1, 2, 4))
+    assert all(isclose(-sin(pi * (t - 4) / 4), sin(pi * t / 4), abs_tol=1e-12) for t in range(9))
     # puzzle 5
     assert tuple(2 * p - q for p, q in zip((1, 1, 1), (1, 0, -1), strict=True)) == (1, 2, 3)
     # puzzle 6
