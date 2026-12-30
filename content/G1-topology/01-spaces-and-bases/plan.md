@@ -37,11 +37,11 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | 1.5 | It is the coarsest topology that has the family | One can add too few or too many | Three wishes become nine districts |
 | 1.5 | The order topology comes from the strips to the left and to the right | Order says nothing about near | A queue in front of an office |
 | 1.5 | The last place after all numbers, and a square in the order of a dictionary | Order topologies look like the line | A lady who always comes last, and a dictionary |
-| 1.6 The usual topology | Open in the plane by balls. The room at distance d is r minus d | A round tile near its edge has no room | Euclid on a rope |
-| 1.6 | The laws are proved here, and the smaller of two radii shows why finite is enough | The laws are only assumed | Two pegs |
-| 1.6 | Three rulers, three shapes of ball, one topology | Another ruler gives another space | A crow, a taxi and a lift |
-| 1.6 | A ruler that says only 0 or 1 gives the discrete topology | All rulers agree | The ruler of the lazy uncle |
-| 1.6 | What the topology forgets: size | Bounded is a word of topology | The ruler with a last mark |
+| 1.6 The usual topology | Open in the plane by balls. The room at distance d is r minus d | A round tile near its edge has no room | Euclid on a string |
+| 1.6 | A detour is never shorter. The laws are proved with it, and the smaller of two radii shows why finite is enough | The laws are only assumed | Two pegs, and a timetable |
+| 1.6 | Three rulers, three shapes of ball, one topology | Another ruler gives another space | A crow, a taxi and a crane |
+| 1.6 | A ruler that says only 0 or 1 gives the discrete topology | All rulers agree | The ruler at the station |
+| 1.6 | What the topology forgets: size | Bounded is a word of topology | Oliver's ruler ends at 30 |
 
 ## The scenes and the endings
 
@@ -52,5 +52,5 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | 1.3 | A birthday with an invitation that helps nobody | A walk that arrives at each house of a street | Who can hand over a list that nobody can finish? |
 | 1.4 | A cart with round tiles for a square floor | A guest from the left who never arrives | What can one build from any heap of scraps? |
 | 1.5 | A wheelbarrow of scraps at an office with nobody in it | A lady who always comes last arrives as the goal of a queue | What has been in Oliver's pocket all week? |
-| 1.6 | The ruler looks out of the pocket | Euclid eats a square dinner in a round lawn | Can one try this at the kitchen table? |
+| 1.6 | The ruler comes out of the pocket | Euclid on a string that he never pulls tight, and a moon that is 30 away | Can one try this at the kitchen table? |
 | Workshop | A table with seven cups | A town with seven districts that nobody can build | How can a clay cup become a ring? |
