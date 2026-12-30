@@ -5,7 +5,7 @@ form: 2
 
 Chưa ai từng ngủ gật trên trang sách ở thư viện của ông Ascoli, vì ở đó không có lấy một cuốn sách. Trên các kệ là những cỗ máy bằng đồng, mỗi cỗ to cỡ cái ấm trà. Bên trái máy có một khe để bỏ con số vào, phía trên có tay quay, bên phải có ô cửa nhỏ hiện ra câu trả lời. Các thư viện khác đặt trên bàn một ngọn đèn đọc sách. Ở đây, bàn nào cũng có một bình dầu tra máy.
 
-Ông thủ thư Ascoli đi dép nỉ, đội một chiếc mũ rộng vành, và cài lên vành mũ những tấm thẻ mục lục chưa kịp cất. Ông dẫn cô bé Alice và cậu bạn Oliver đến một chiếc kệ rất dài. Trên kệ là một dãy máy nối nhau không bao giờ hết. Máy thứ nhất trả lại đúng con số vừa nhận. Máy thứ hai nhân số ấy với chính nó. Máy thứ ba lấy ba lần số ấy nhân với nhau, và cứ thế tiếp tục: $x$, $x^2$, $x^3$.
+Ông thủ thư Ascoli đi dép nỉ, đội một chiếc mũ rộng vành, và cài lên vành mũ những tấm thẻ mục lục chưa kịp cất. Ông dẫn cô bé Alice và cậu bé Oliver đến một chiếc kệ rất dài. Trên kệ là một dãy máy nối nhau không bao giờ hết. Máy thứ nhất trả lại đúng con số vừa nhận. Máy thứ hai nhân số ấy với chính nó. Máy thứ ba lấy ba lần số ấy nhân với nhau, và cứ thế tiếp tục: $x$, $x^2$, $x^3$.
 
 Cỗ nào cũng chạy êm như ru. Ta vặn con số vào khác đi một chút thì câu trả lời cũng chỉ khác một chút. Một cỗ máy không bao giờ nhảy cóc như vậy gọi là **liên tục**. Nhưng ở chỗ cả dãy đang tiến tới lại có một cái móc treo tấm biển, và cỗ máy ghi trên biển thì có một cú nhảy.
 
@@ -13,7 +13,7 @@ Vì sao một dãy toàn máy chạy êm lại dẫn tới một cỗ máy biế
 
 ## Hai cỗ máy chung một tấm thẻ
 
-Trước hết Oliver muốn biết ở một thư viện như thế này người ta tìm máy bằng cách nào. Ở kệ dưới cùng, cậu để ý thấy hai cỗ máy. Một cỗ chỉ có độc một bánh răng. Cỗ kia có một nghìn một trăm bánh răng, một cái còi và một cái chuông. Nó cộng $1$ vào số của ta, nhân kết quả với chính kết quả ấy, trừ đi hai lần số ban đầu, trừ thêm $1$, rung chuông rồi mới chịu trả lời. Oliver chắc mẩm thẻ của hai cỗ máy này phải nằm ở hai đầu tủ mục lục.
+Trước hết Oliver muốn biết ở một thư viện như thế này người ta tìm máy bằng cách nào. Ở kệ dưới cùng, cậu để ý thấy hai cỗ máy. Một cỗ chỉ có độc một bánh răng. Cỗ kia có một nghìn một trăm bánh răng, một cái còi và một cái chuông. Máy này cộng $1$ vào số của ta, nhân kết quả với chính kết quả ấy, trừ đi hai lần số ban đầu, trừ thêm $1$, rung chuông rồi mới chịu trả lời. Oliver chắc mẩm thẻ của hai cỗ máy này phải nằm ở hai đầu tủ mục lục.
 
 Thế mà chúng chung một tấm thẻ. Đưa số $3$, máy nhỏ đáp ngay $9$, còn máy lớn đi từ $4$ lên $16$, xuống $10$, rồi về $9$. Đưa số nào vào cũng vậy, cả hai đều cho ra bình phương của số ấy. Ông Ascoli xếp máy theo câu trả lời, ngoài ra không xét gì khác. Toán học cũng làm đúng như thế: một cỗ máy hiểu theo nghĩa ấy gọi là một **hàm số**, và hai hàm số bằng nhau khi chúng trả lời giống nhau với mọi số đưa vào.
 
@@ -24,7 +24,7 @@ Thế mà chúng chung một tấm thẻ. Đưa số $3$, máy nhỏ đáp ngay 
 | 2 | 4 | 4 | 4 |
 | 3 | 9 | 9 | 6 |
 
-Máy nhân đôi cũng trả lời giống hai máy kia ở số $0$ và số $2$. Như vậy vẫn chưa đủ. Ở số $1$ nó nói khác, nên nó có thẻ riêng.
+Máy nhân đôi cũng trả lời giống hai máy kia ở số $0$ và số $2$. Như vậy vẫn chưa đủ. Ở số $1$, máy ấy đáp khác, nên phải có thẻ riêng.
 
 ![Hình 1. Một cỗ máy của thư viện. Con số đi vào bên trái, câu trả lời hiện ra ở ô cửa bên phải. Muốn biết máy thuộc tấm thẻ nào, chỉ cần xét các câu trả lời.](figs/01-vi.svg)
 
@@ -60,7 +60,7 @@ Nếu có ba số để đưa vào, mỗi máy là một điểm trong không gi
 
 Phiếu muốn dài bao nhiêu cũng được, nhưng phải có dòng cuối, nghĩa là chỉ có hữu hạn phép thử. Tô pô trên $Y^X$ sinh ra từ những tờ phiếu như thế gọi là **tô pô hội tụ điểm**. Ta đã gặp nó ở Chương 9 dưới một cái tên khác. Ở đó, một điểm của không gian tích là một cách chọn quà, mỗi phòng trong cung điện chọn một món, và một lân cận chỉ ra lệnh cho hữu hạn căn phòng. Một hàm số thì chọn một câu trả lời cho mỗi số đưa vào. Vậy mỗi số đưa vào là một căn phòng, và tô pô này chính là tô pô tích.
 
-Vì sao ông Ascoli không cho viết phiếu có vô hạn phép thử? Oliver viết thử một tờ: "Với mọi số $x$ lớn hơn $0$, câu trả lời phải gần $0$ hơn $x^2$." Cỗ máy lúc nào cũng đáp $0$ thì qua được. Bây giờ hãy xét dãy máy $x$, $\frac x2$, $\frac x3$, và cứ thế tiếp tục. Ai nhìn cũng bảo dãy này hạ dần xuống máy $0$. Nhưng máy số $n$ đem chia cho $n$, nên khi nhận số $\frac1n$ nó đáp $\frac1n\cdot\frac1n$. Số này bằng đúng $x^2$ chứ không nhỏ hơn. Thế là trượt. Máy nào trong dãy cũng trượt, nên theo tờ phiếu này cả dãy chẳng bao giờ đi tới đâu. Phiếu hữu hạn thì đòi hỏi vừa phải, nhờ vậy một dãy máy mới có thể qua được.
+Vì sao ông Ascoli không cho viết phiếu có vô hạn phép thử? Oliver viết thử một tờ: "Với mọi số $x$ lớn hơn $0$, câu trả lời phải gần $0$ hơn $x^2$." Cỗ máy lúc nào cũng đáp $0$ thì qua được. Bây giờ hãy xét dãy máy $x$, $\frac x2$, $\frac x3$, và cứ thế tiếp tục. Ai nhìn cũng bảo dãy này hạ dần xuống máy $0$. Nhưng máy số $n$ đem chia cho $n$, nên khi nhận số $\frac1n$ thì máy đáp $\frac1n\cdot\frac1n$. Số này bằng đúng $x^2$ chứ không nhỏ hơn. Thế là trượt. Máy nào trong dãy cũng trượt, nên theo tờ phiếu này cả dãy chẳng bao giờ đi tới đâu. Phiếu hữu hạn thì đòi hỏi vừa phải, nhờ vậy một dãy máy mới có thể qua được.
 
 ## Mỗi số chờ đến lượt của mình
 

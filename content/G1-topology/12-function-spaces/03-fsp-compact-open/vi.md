@@ -60,7 +60,7 @@ Nếu các thứ đưa vào không nằm trên một con đường thì đoạn 
 | $\frac xn$ trên con đường vô tận | 0 | có | có | không |
 | $\frac{\sin x}n$ trên con đường vô tận | 0 | có | có | có |
 
-Ngọn núi không qua nổi viên thanh tra thứ hai, vì ông ta có thể chọn trọn một ngày từ nửa đêm đến nửa đêm, và ở đó nó vẫn cao đúng $1$. Dãy nào qua được viên thứ ba thì cũng qua được viên thứ hai, và dãy nào qua được viên thứ hai thì cũng qua được viên thứ nhất, vì một số đưa vào riêng lẻ cũng là một tập compact. Nếu toàn bộ các số đưa vào làm thành một tập compact, viên thứ hai có thể chọn luôn tất cả, và khi ấy ông ta nghiêm ngang viên thứ ba.
+Ngọn núi không qua nổi viên thanh tra thứ hai, vì ông ta có thể chọn trọn một ngày từ nửa đêm đến nửa đêm, mà trong cả ngày ấy thì núi vẫn cao đúng $1$. Dãy nào qua được viên thứ ba thì cũng qua được viên thứ hai, và dãy nào qua được viên thứ hai thì cũng qua được viên thứ nhất, vì một số đưa vào riêng lẻ cũng là một tập compact. Nếu toàn bộ các số đưa vào làm thành một tập compact, viên thứ hai có thể chọn luôn tất cả, và khi ấy ông ta nghiêm ngang viên thứ ba.
 
 Viên thanh tra thứ hai vẫn giữ được tính liên tục. Trên mỗi đoạn, dãy hội tụ đều, nên theo cách đi qua ba tấm ván, giới hạn không nhảy ở đó. Mỗi dặm đường đều nằm trong một đoạn nào đó còn kéo dài thêm một chút, nên giới hạn không nhảy ở đâu cả.
 
@@ -76,7 +76,7 @@ Tập mọi cỗ máy liên tục chui lọt cánh cổng này được viết l
 
 ## Vì sao đoạn dưới cổng phải compact
 
-Xét dãy $\frac1x-\frac1n$ cho các dặm $x$ từ $1$ trở đi. Dãy này hội tụ đến $\frac1x$ theo cách nghiêm ngặt nhất, vì ở dặm nào độ lệch cũng là $\frac1n$. Bây giờ ta dựng một cánh cổng trái luật: "trên cả con đường từ dặm $1$ trở đi, câu trả lời phải lớn hơn $0$". Máy $\frac1x$ chui lọt. Máy số $100$ của dãy thì không, vì ở dặm $200$ nó đáp $\frac1{200}-\frac1{100}=-\frac1{200}$. Máy số $n$ cũng hỏng như vậy ở dặm $2n$. Cánh cổng này đuổi đi một dãy máy mà ngay cả nhà vua cũng hài lòng.
+Xét dãy $\frac1x-\frac1n$ cho các dặm $x$ từ $1$ trở đi. Dãy này hội tụ đến $\frac1x$ theo cách nghiêm ngặt nhất, vì ở dặm nào độ lệch cũng là $\frac1n$. Bây giờ ta dựng một cánh cổng trái luật: "trên cả con đường từ dặm $1$ trở đi, câu trả lời phải lớn hơn $0$". Máy $\frac1x$ chui lọt. Máy số $100$ của dãy thì không, vì ở dặm $200$ máy đáp $\frac1{200}-\frac1{100}=-\frac1{200}$. Máy số $n$ cũng hỏng như vậy ở dặm $2n$. Cánh cổng này đuổi đi một dãy máy mà ngay cả nhà vua cũng hài lòng.
 
 ![Hình 5. Đường cong 1/x luôn ở phía trên 0, nhưng khoảng hở bên dưới hẹp dần đến mức không còn gì. Máy số 5 của dãy là chính đường cong ấy hạ xuống một phần năm, và sau dặm 5 thì xuống dưới 0.](figs/05-vi.svg)
 
@@ -127,7 +127,7 @@ Các kỹ sư sống chung với viên thanh tra thứ hai. Hàm số $e^x$, dù
 | Người sau muốn ngắm thật lâu
 | Cả con đường ấy, bạc đầu chưa thôi.
 |
-| Người ba một khúc đủ rồi,
+| Người kia một khúc đủ rồi,
 | Dựng thêm cái cổng, mời ngồi xuống xem.
 | Đường cong lọt cổng êm êm,
 | Khỏi đo, khỏi đếm, ai thèm thước chi.

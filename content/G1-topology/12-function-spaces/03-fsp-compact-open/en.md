@@ -129,7 +129,7 @@ Ascoli bought a rubber stamp. Since that day each map for the endless road carri
 | One wants to see the whole road through
 |     And would be there, if he could.
 |
-| The third one says: "Give me a stretch
+| The new one says: "Give me a stretch
 |     With both its ends in view.
 | The gate stands open. If your sketch
 |     Stays in it, you are through."
