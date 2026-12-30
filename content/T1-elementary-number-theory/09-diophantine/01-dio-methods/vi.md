@@ -1,11 +1,11 @@
 ---
-title: Cửa hàng không thối tiền
+title: Tiệm không thối tiền
 form: 2
-quote: "Tiệm không thối tiền. Tiệm có cho lời khuyên, nhưng chưa ai trả lại đúng số."
+quote: "Tiệm không thối tiền. Tiệm có cho lời khuyên, nhưng chưa ai trả đúng giá lời khuyên ấy."
 by: "Tấm bảng nhỏ, treo dưới tấm bảng lớn ở quầy tính tiền"
 ---
 
-Ở cửa hàng duy nhất trong làng, ngay trên quầy tính tiền, có treo một tấm bảng: KHÔNG THỐI TIỀN, KHÔNG CHIA ĐÔI, KHÔNG CÃI. Làng này không cắt đôi bất cứ thứ gì. Bánh mì bán nguyên ổ, ván xẻ dài chẵn mét, còn hai người cùng thích một cái ghế thì một người đứng. Tiền chỉ có hai loại: đồng nhỏ giá $6$ và đồng lớn giá $10$. Người làng bảo làm gì có đồng tiền nào bé hơn, trừ khi ai đó lén đem tiền ra cắt.
+Ở cái tiệm duy nhất trong làng, ngay trên quầy tính tiền, có treo một tấm bảng: KHÔNG THỐI TIỀN, KHÔNG CHIA ĐÔI, KHÔNG CÃI. Làng này không cắt đôi bất cứ thứ gì. Bánh mì bán nguyên ổ, ván xẻ dài chẵn mét, còn hai người cùng thích một cái ghế thì một người đứng. Tiền chỉ có hai loại: đồng nhỏ giá $6$ và đồng lớn giá $10$. Người làng bảo làm gì có đồng tiền nào bé hơn, trừ khi ai đó lén đem tiền ra cắt.
 
 Cô bé Alice và cậu bạn Oliver theo giáo sư Abel vượt mấy ngọn đồi đến đây để giúp bác Hollakarr dựng một cái kho. Bác Hollakarr là thợ mộc, một người phụ nữ cao lớn, tóc đỏ búi gọn, mỗi bên tai gài một cây bút chì: một cây để vẽ, một cây để đánh mất. Bác giao cho hai bạn một túi tiền cùng tờ giấy ghi những thứ phải mua. Đứng đầu tờ giấy là một chiếc bản lề, giá $15$.
 
@@ -21,7 +21,7 @@ $$6x+10y=15$$
 
 Nếu được dùng phân số thì chẳng có gì phải bàn: hai đồng rưỡi loại nhỏ là vừa đúng $15$. Nhưng ở đây ai cho trả nửa đồng? Đáp số phải là **số nguyên**, tức là $0,1,2,3,\dots$ hoặc các số âm $-1,-2,-3,\dots$
 
-Lấy các ẩn và các số nguyên, cộng, trừ, nhân với nhau, ta được một phương trình. Nếu ta chỉ nhận nghiệm nguyên thì đó là một **phương trình Diophantus**, gọi theo tên Diophantus ở thành Alexandria. Vậy cái tên này không tả hình dáng của phương trình, mà cho biết ai được phép bước qua cửa. Đứng trước cửa bao giờ cũng có ba câu hỏi. Phương trình có nghiệm hay vô nghiệm? Nếu có thì vài nghiệm hay vô số? Và ta đã tìm đủ hết chưa?
+Một phương trình lập từ các ẩn và các số nguyên bằng phép cộng, trừ, nhân, mà ta chỉ nhận nghiệm nguyên, thì gọi là **phương trình Diophantus**, theo tên Diophantus ở thành Alexandria. Vậy cái tên này không tả hình dáng của phương trình, mà cho biết ai được phép bước qua cửa. Đứng trước cửa bao giờ cũng có ba câu hỏi. Phương trình có nghiệm hay vô nghiệm? Nếu có thì vài nghiệm hay vô số? Và ta đã tìm đủ hết chưa?
 
 Alice không đụng đến đồng tiền nào. Cô chỉ nhìn. Đồng nhỏ giá chẵn, đồng lớn cũng giá chẵn. Vậy đống nào cũng phải có giá chẵn, dù là hai đồng hay hai triệu đồng. Mà $15$ thì lẻ. Chứng minh chỉ có thế, và người đứng sau Oliver được bước lên một bước.
 
@@ -31,9 +31,9 @@ Ta hãy dừng lại một chút, vì cả chương này xoay quanh chuyện v�
 **Giá của chiếc bản lề**
 
 | Đồng sáu rồi đồng mười,
-| Cậu bày kín mặt bàn.
+| Cậu bày ra đầy quầy.
 | Sau lưng người nối đuôi,
-| Đứng chờ mà thở than.
+| Đứng mỏi rã chân tay.
 |
 | "Thêm đồng nữa!" Cậu thêm,
 | Tổng vẫn chẵn y nguyên.
@@ -43,7 +43,7 @@ Ta hãy dừng lại một chút, vì cả chương này xoay quanh chuyện v�
 
 ## Cùng một giá, có thối và không thối
 
-Món tiếp theo là hũ keo giá $14$. Số chẵn hẳn hoi, nên Oliver phấn chấn hẳn lên. Cậu thử $6+6$, $6+10$, rồi $10+10$, được $12$, $16$ và $20$. Chẳng cách nào ra $14$. Một bà khách đứng sau thấy thương, bèn đổi giúp: cậu đưa bà bốn đồng nhỏ, bà đưa lại cậu một đồng lớn, thế là vừa khít:
+Món tiếp theo là hũ keo giá $14$. Số chẵn hẳn hoi, nên Oliver phấn chấn hẳn lên. Cậu thử $6+6$, $6+10$, rồi $10+10$, được $12$, $16$ và $20$. Chẳng cách nào ra $14$. Một bà khách đứng sau thấy thương. Trong giỏ bà có hai hũ, mua hết $28$, mà bà chỉ cần một. Bà nhường cho cậu hũ kia: cậu đưa bà bốn đồng nhỏ, bà đưa lại cậu một đồng lớn, thế là vừa khít:
 
 $$6\cdot4+10\cdot(-1)=14$$
 
@@ -51,15 +51,15 @@ Số đồng tiền mà âm nghĩa là có đồng tiền đi ngược trở l�
 
 ![Hình 1. Các giá đến 30. Nếu được đưa lại tiền thì giá chẵn nào cũng trả được. Ở tiệm thì 2, 4, 8 và 14 cũng đành chịu, còn giá lẻ thì ai cũng chịu.](figs/01-vi.svg)
 
-Vì sao khi được đưa lại tiền thì mọi giá chẵn đều trả được? Hai đồng nhỏ đi, một đồng lớn về, ta được $12-10=2$. Cứ bước từng bước $2$ thì đến được mọi số chẵn. Số $2$ ấy là ước chung lớn nhất của $6$ và $10$, viết là $\gcd(6,10)$, và cặp tiền nào cũng có chuyện như vậy. Đống tiền nào cũng là bội của ước chung lớn nhất, và nếu được đưa lại thì ta ghép ra được chính ước chung ấy. Cho nên $ax+by=c$ có nghiệm nguyên khi và chỉ khi $\gcd(a,b)$ là ước của $c$.
+Vì sao khi được đưa lại tiền thì mọi giá chẵn đều trả được? Hai đồng nhỏ đi, một đồng lớn về, ta được $12-10=2$. Cứ bước từng bước $2$ thì đến được mọi số chẵn. Số $2$ ấy là ước chung lớn nhất của $6$ và $10$, viết là $\gcd(6,10)$ (ở trường thường viết là ƯCLN), và cặp tiền nào cũng có chuyện như vậy. Đống tiền nào cũng là bội của ước chung lớn nhất, và nếu được đưa lại thì ta ghép ra được chính ước chung ấy. Cách ghép là cứ lấy giá lớn trừ giá nhỏ, trừ đi trừ lại: $10-6=4$, rồi $6-4=2$, còn lại $4$ và $2$, trừ thêm lượt nữa là $2$ và $2$. Số nào gặp trên đường đi cũng là giá của một đống có đưa lại tiền, và số cuối cùng bao giờ cũng là ước chung lớn nhất. Cho nên $ax+by=c$ có nghiệm nguyên khi và chỉ khi $\gcd(a,b)$ là ước của $c$.
 
 Còn cách nào khác để trả $14$ không? Năm đồng nhỏ đổi ngang ba đồng lớn, bên nào cũng là $30$. Vậy cứ đặt thêm năm đồng nhỏ, lấy về ba đồng lớn, giá vẫn y như cũ.
 
 ![Hình 2. Mỗi chấm là một cách trả 14 bằng những đồng tiền nguyên. Các chấm nằm trên một đường thẳng, từ chấm này sang chấm kế tiếp là 5 bước sang phải và 3 bước xuống dưới. Góc tô màu là nơi không có đồng nào đi ngược về, và ở đó vắng tanh.](figs/02-vi.svg)
 
-Giữa các chấm ấy không còn cách trả nào bị bỏ sót. Giả sử hai đống tiền có giá bằng nhau. Bên này hơn về đồng nhỏ bao nhiêu thì bên kia phải bù bằng đồng lớn bấy nhiêu: $6\cdot(\text{hiệu})=10\cdot(\text{hiệu})$. Chia cả hai vế cho $2$ thì $3$ lần hiệu này bằng $5$ lần hiệu kia. Mà $3$ và $5$ nguyên tố cùng nhau, nên hiệu thứ nhất phải là bội của $5$. Có một nghiệm và một bước nhảy là có cả danh sách.
+Giữa các chấm ấy không còn cách trả nào bị bỏ sót. Giả sử hai đống tiền có giá bằng nhau. Bên này hơn bao nhiêu tiền về đồng nhỏ thì bên kia hơn bấy nhiêu tiền về đồng lớn. Viết theo số đồng thì là $6\cdot(\text{hiệu})=10\cdot(\text{hiệu})$. Chia cả hai vế cho $2$ thì $3$ lần hiệu này bằng $5$ lần hiệu kia, nên $5$ là ước của $3$ lần hiệu thứ nhất. Mà $3$ và $5$ nguyên tố cùng nhau, tức là không có ước chung nào ngoài $1$. Số $5$ không nằm trong số $3$ được thì phải nằm trong hiệu thứ nhất, vậy hiệu ấy là bội của $5$. Có một nghiệm và một bước nhảy là có cả danh sách.
 
-Tiền là trường hợp dễ, vì chưa có ẩn nào nhân với ẩn nào. Khi bình phương và tích bước vào thì hết luật chung cho mọi phương trình. Chỉ còn những cách hay dùng được, và phần còn lại của tờ giấy cần đúng ba cách như thế.
+Tiền là trường hợp dễ, vì chưa có ẩn nào nhân với ẩn nào. Khi bình phương và tích bước vào thì không còn luật chung nào cho mọi phương trình. Chỉ còn những cách hay dùng được, và phần còn lại của tờ giấy cần đúng ba cách như thế.
 
 ## Cách thứ nhất: viết thành một tích
 
@@ -71,7 +71,7 @@ Gạch mới ôm lấy hai cạnh của nền cũ, thành hình chữ L. Oliver 
 
 ![Hình 3. Cái nền 4 nhân 4, trong góc là nền cũ 1 nhân 1. Chữ L gồm những viên gạch mới biến thành một hình chữ nhật, hai cạnh là hiệu và tổng của hai cạnh nền.](figs/03-vi.svg)
 
-Trong ngôn ngữ đại số, đó là $x^2-y^2=(x-y)(x+y)$. Chữ L là một hình chữ nhật, thế là hết chuyện vô tận, vì $15$ viên gạch chỉ xếp được thành hai hình chữ nhật: $1\cdot15$ và $3\cdot5$. Nếu $x-y=3$ và $x+y=5$ thì $x=4$, $y=1$. Nếu hai cạnh là $1$ và $15$ thì nền được nới từ $7$ lên $8$. Danh sách đến đây là đủ.
+Trong ngôn ngữ đại số, đó là $x^2-y^2=(x-y)(x+y)$. Chữ L là một hình chữ nhật, và từ đây chẳng còn gì là vô tận nữa, vì $15$ viên gạch chỉ xếp được thành hai hình chữ nhật: $1\cdot15$ và $3\cdot5$. Nếu $x-y=3$ và $x+y=5$ thì $x=4$, $y=1$. Nếu hai cạnh là $1$ và $15$ thì nền được nới từ $7$ lên $8$. Danh sách đến đây là đủ.
 
 Oliver bớt đi một viên rồi hỏi: thế $14$ thì sao? Các cặp là $1\cdot14$ và $2\cdot7$. Với cặp đầu, cậu cần $x-y=1$ và $x+y=14$, tức là hai lần $x$ bằng $15$, và ta lại đứng trước tấm bảng KHÔNG CHIA ĐÔI. Hai cạnh của hình chữ nhật hơn kém nhau $2y$, nên hoặc cùng lẻ, hoặc cùng chẵn. Cùng lẻ thì tích lẻ. Cùng chẵn thì tích chia hết cho $4$. Một số chẵn mà không chia hết cho $4$, như $14$ hay $1002$, thì chẳng có cặp nào như vậy. Thế nên trên đời không có cái nền vuông nào nới thêm $1002$ viên mà vẫn vuông.
 
@@ -98,11 +98,11 @@ Nền vuông thì vô số, nhưng cứ xếp vào hộp thì chỉ có hai lo�
 | 1 | 0 | 1 |
 | 1 | 1 | 2 |
 
-Trong bảng vắng số $3$. Mà $1003=4\cdot250+3$. Vậy hai cái nền ấy không tồn tại, khỏi ai phải đi tìm. Ta nói phương trình $x^2+y^2=1003$ vô nghiệm **modulo** $4$, nghĩa là: dù chỉ xét phần dư sau khi đếm theo bốn, hai vế cũng đã không khớp.
+Trong bảng vắng số $3$. Mà $1003=4\cdot250+3$. Vậy hai cái nền ấy không tồn tại, không ai phải mất công đi tìm. Ta nói phương trình $x^2+y^2=1003$ vô nghiệm **modulo** $4$, nghĩa là: dù chỉ xét phần dư sau khi đếm theo bốn, hai vế cũng đã không khớp.
 
-Đếm theo số nào thì phải khéo chọn. Với lập phương, số bốn nói được ít, còn số chín nói được nhiều. Mỗi số nguyên có dạng $3k$, $3k+1$ hoặc $3k-1$, và lập phương của nó chia cho $9$ thì dư $0$, $1$ hoặc $8$. Cộng hai lập phương, ta được dư $0$, $1$, $2$, $7$ hoặc $8$. Mà $1003=9\cdot111+4$. Vậy $1003$ cũng không phải là tổng của hai lập phương.
+Đếm theo số nào thì phải khéo chọn. Với lập phương, số bốn nói được ít, còn số chín nói được nhiều. Mỗi số nguyên có dạng $3k$, $3k+1$ hoặc $3k-1$. Lập phương của $3k$ là bội của $9$, còn $(3k\pm1)^3=27k^3\pm27k^2+9k\pm1$ thì hơn hoặc kém một bội của $9$ đúng $1$ đơn vị. Vậy lập phương chia cho $9$ dư $0$, $1$ hoặc $8$. Cộng hai lập phương, ta được dư $0$, $1$, $2$, $7$ hoặc $8$. Mà $1003=9\cdot111+4$. Vậy $1003$ cũng không phải là tổng của hai lập phương.
 
-Nhưng mấy cái hộp chỉ biết nói "không". Thử lấy $21$ viên. Số này dư $1$, và bảng chẳng phản đối số $1$. Ấy vậy mà bớt đi $1$, $4$, $9$ hay $16$ viên thì còn lại $20$, $17$, $12$ hay $5$, toàn những số không phải bình phương. Số dư bị cấm là một chứng minh. Số dư được phép chỉ là một chữ "có thể".
+Nhưng mấy cái hộp chỉ biết nói "không". Thử lấy $21$ viên. Số này dư $1$, và bảng chẳng phản đối số $1$. Ấy vậy mà bớt đi $1$, $4$, $9$ hay $16$ viên thì còn lại $20$, $17$, $12$ hay $5$, toàn những số không phải bình phương. Số dư bị cấm là một chứng minh. Số dư được phép thì mới chỉ nói: "có thể".
 
 ## Cách thứ ba: chỉ ra rằng số quá lớn
 
@@ -110,14 +110,16 @@ Dòng cuối là chuyện sơn tường. Ba người thợ phải cùng nhau sơ
 
 $$\frac1x+\frac1y+\frac1z=1$$
 
-Đây vẫn là phương trình Diophantus, có điều nó mặc áo khoác: nhân hai vế với $xyz$ là các phân số biến mất. Oliver thở dài, vì bây giờ có tới ba ẩn. Nhưng ta cứ cho người nhanh nhất đứng đầu, tức là $x\le y\le z$. Nếu đến người nhanh nhất cũng cần $4$ ngày thì mỗi người sơn được nhiều nhất một phần tư, và bức tường còn trơ ra một mảng. Vậy $x$ không quá $3$. Đúng lúc ấy, danh sách vô tận co lại thành một danh sách ngắn.
+Đây vẫn là một phương trình Diophantus, chỉ khoác thêm mấy phân số: nhân hai vế với $xyz$ là chúng biến mất. Oliver thở dài, vì bây giờ có tới ba ẩn. Nhưng ta cứ cho người nhanh nhất đứng đầu, tức là $x\le y\le z$. Nếu đến người nhanh nhất cũng cần $4$ ngày thì mỗi người sơn được nhiều nhất một phần tư, và bức tường còn trơ ra một mảng. Vậy $x$ không quá $3$. Đúng lúc ấy, danh sách vô tận co lại thành một danh sách ngắn.
 
 | Người nhanh nhất | Phần để lại cho hai người kia | Nghiệm |
 |---|---|---|
 | $x=1$ | chẳng còn gì, và hai người thợ dỗi | không có |
-| $x=2$ | $\frac12$, nên $y$ không quá $4$ | $(2,3,6)$ và $(2,4,4)$ |
-| $x=3$ | $\frac23$, nên $y$ không quá $3$ | $(3,3,3)$ |
-| $x\ge4$ | nhiều quá, sơn không xuể | không có |
+| $x=2$ | $\frac12$, nên $y$ không quá $4$ | $(2;3;6)$ và $(2;4;4)$ |
+| $x=3$ | $\frac23$, nên $y$ không quá $3$ | $(3;3;3)$ |
+| $x\ge4$ | nhiều hơn sức của hai người | không có |
+
+Hai giới hạn của $y$ cũng đến theo lối ấy. Nếu người thứ nhất sơn nửa bức tường mà hai người kia đều cần hơn $4$ ngày, họ sơn được nhiều nhất hai phần năm, chưa đủ nửa còn lại. Nếu còn hai phần ba mà cả hai đều cần hơn $3$ ngày, họ sơn được nhiều nhất một nửa, chưa đủ hai phần ba.
 
 ![Hình 6. Ba cách chia bức tường. Mỗi số là số ngày người thợ ấy cần nếu làm một mình.](figs/06-vi.svg)
 
@@ -133,15 +135,15 @@ Liệu có một công thức chung nào, cứ bỏ phương trình Diophantus v
 **Khi có quá nhiều số để thử**
 
 | Số kia dằng dặc không cùng,
-| Thử từng số một thì chừng nào xong?
-| Tích ư? Thừa số có trong
-| Vài ba cặp nhỏ, đếm vòng là ra.
-| Đếm theo từng bốn cũng là
-| Nhốt đàn vô tận trong nhà bốn căn.
-| Hoặc tìm ra được rào ngăn,
-| Lớn không lọt được, còn phần nhỏ thôi.
-| Nhỏ thì thử hết từng đôi,
-| Biết là hết thật, mới ngồi uống trà.
+| Thử từng số một biết chừng nào thôi?
+| Một là viết tích mà coi:
+| Vài ba cặp số, đếm chơi cũng vừa.
+| Hai là đếm bốn, xem thừa:
+| Nền vuông dư 1, 0, chừa 2, 3.
+| Ba là chặn số lớn ra,
+| Còn vài số nhỏ, thử qua là tường.
+| Thử rồi, ngồi xuống bên đường,
+| Biết là hết thật, thêm đường vào trà.
 :::
 
 Còn chiếc bản lề thì vẫn chưa mua được. Bác Hollakarr nghe kể thì cười. Bác sống ở làng này từ bé, và chưa bao giờ mua một chiếc bản lề. Bác mua hai chiếc, giá $30$, trả bằng ba đồng lớn.
@@ -152,7 +154,7 @@ Trên đường về, Alice lại nghĩ đến chữ L. Nới cái nền $4$ nh�
 
 > **Phương trình Diophantus** là phương trình $f(x_1,\dots,x_n)=0$, trong đó $f$ là một đa thức có hệ số nguyên và các ẩn phải là số nguyên.
 >
-> **Phương trình bậc nhất.** Cho $a,b$ không cùng bằng $0$ và $g=\gcd(a,b)$. Phương trình $ax+by=c$ có nghiệm nguyên khi và chỉ khi $g$ là ước của $c$. Nếu $(x_0,y_0)$ là một nghiệm thì mọi nghiệm là
+> **Phương trình bậc nhất.** Cho $a,b$ không cùng bằng $0$ và $g=\gcd(a,b)$. Phương trình $ax+by=c$ có nghiệm nguyên khi và chỉ khi $g$ là ước của $c$. Nếu $(x_0;y_0)$ là một nghiệm thì mọi nghiệm là
 > $$x=x_0+\frac bg\,t,\qquad y=y_0-\frac ag\,t,\qquad t\in\mathbb Z.$$
 >
 > **Phân tích thành tích.** Nếu $n>0$ thì $x^2-y^2=n$ nghĩa là $(x-y)(x+y)=n$, và hai thừa số cùng chẵn hoặc cùng lẻ. Nếu $n$ chia cho $4$ dư $2$ thì phương trình vô nghiệm.
@@ -161,7 +163,7 @@ Trên đường về, Alice lại nghĩ đến chữ L. Nới cái nền $4$ nh�
 >
 > **Độ lớn.** Nếu một bất đẳng thức chỉ để lại hữu hạn trường hợp thì ta thử được hết.
 
-Cách đọc các ký hiệu: $t\in\mathbb Z$ nghĩa là $t$ chạy qua mọi số nguyên, kể cả số âm, và mỗi $t$ cho một nghiệm. Với hũ keo, $g=2$ và $(x_0,y_0)=(4,-1)$, nên các nghiệm là $(4+5t,\,-1-3t)$. Đó chính là hàng chấm trong Hình 2.
+Cách đọc các ký hiệu: $t\in\mathbb Z$ nghĩa là $t$ chạy qua mọi số nguyên, kể cả số âm, và mỗi $t$ cho một nghiệm. Với hũ keo, $g=2$ và $(x_0;y_0)=(4;-1)$, nên các nghiệm là $(4+5t;\,-1-3t)$. Đó chính là hàng chấm trong Hình 2.
 
 ## Sổ tay của Alice
 
@@ -181,7 +183,7 @@ Cách đọc các ký hiệu: $t\in\mathbb Z$ nghĩa là $t$ chạy qua mọi s�
 3. Chứng minh rằng $x^2=3y^2+2$ không có nghiệm nguyên. Hãy đếm theo ba.
 
 ::: {.answers}
-**Lời giải.** 1. Ước chung lớn nhất là $3$. Số này là ước của $21$, và chỉ cần đưa bốn đồng $9$, nhận về một đồng $15$: $36-15=21$. Mọi cách trả là $(4+5t,\,-1-3t)$. Còn $3$ không là ước của $20$, nên $20$ thì chịu. 2. Các cặp cùng chẵn là $2\cdot12$ và $4\cdot6$, cho ta $7^2-5^2$ và $5^2-1^2$. Vậy nền cũ có cạnh $5$ hoặc $1$. Các cặp $1\cdot24$ và $3\cdot8$ có một số lẻ, một số chẵn, nên không cho gì. 3. Mỗi số nguyên có dạng $3k$, $3k+1$ hoặc $3k-1$, và bình phương của nó chia cho $3$ dư $0$ hoặc $1$. Vế phải lại dư $2$. Vậy hai vế không thể bằng nhau.
+**Lời giải.** 1. Ước chung lớn nhất là $3$. Số này là ước của $21$, và chỉ cần đưa bốn đồng $9$, nhận về một đồng $15$: $36-15=21$. Mọi cách trả là $(4+5t;\,-1-3t)$. Còn $3$ không là ước của $20$, nên $20$ thì chịu. 2. Các cặp cùng chẵn là $2\cdot12$ và $4\cdot6$, cho ta $7^2-5^2$ và $5^2-1^2$. Vậy nền cũ có cạnh $5$ hoặc $1$. Các cặp $1\cdot24$ và $3\cdot8$ có một số lẻ, một số chẵn, nên không cho gì. 3. Mỗi số nguyên có dạng $3k$, $3k+1$ hoặc $3k-1$, và bình phương của nó chia cho $3$ dư $0$ hoặc $1$. Vế phải lại dư $2$. Vậy hai vế không thể bằng nhau.
 :::
 
 ## Ghi chú lịch sử
@@ -190,6 +192,6 @@ Cách đọc các ký hiệu: $t\in\mathbb Z$ nghĩa là $t$ chạy qua mọi s�
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Diophantus of Alexandria", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-**Không có công thức chung.** Năm 1900, David Hilbert đưa ra một danh sách bài toán nổi tiếng. Bài thứ mười hỏi một quy trình để sau hữu hạn bước thì biết được một phương trình Diophantus cho trước có nghiệm nguyên hay vô nghiệm. Ngày 3 tháng 1 năm 1970, Yuri Matiyasevich tin là mình đã có câu trả lời. Đến tối, ông tìm thấy một lỗi, và sáng hôm sau thì sửa được. Bài báo của ông trong năm ấy hoàn tất chứng minh rằng quy trình như thế không tồn tại. Người ta kể rằng trong đó có dùng ý tưởng của Julia Robinson. Bởi vậy ta vẫn phải góp nhặt từng cách làm, như trên tờ giấy đi chợ của bác Hollakarr.
+**Không có công thức chung.** Năm 1900, David Hilbert đưa ra một danh sách bài toán nổi tiếng. Bài thứ mười hỏi một quy trình để sau hữu hạn bước thì biết được một phương trình Diophantus cho trước có nghiệm nguyên hay vô nghiệm. Ngày 3 tháng 1 năm 1970, Yuri Matiyasevich tin là mình đã có câu trả lời. Đến tối, ông tìm thấy một lỗi, và sáng hôm sau thì sửa được. Bài báo của ông trong năm ấy hoàn tất chứng minh rằng quy trình như thế không tồn tại. Ý tưởng ông cần đến từ một bài báo năm 1969 của Julia Robinson. Bởi vậy ta vẫn phải góp nhặt từng cách làm, như trên tờ giấy đi chợ của bác Hollakarr.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Yuri Vladimirovich Matiyasevich", MacTutor History of Mathematics Archive, University of St Andrews.*

@@ -43,7 +43,7 @@ This is what the whole chapter is about. Oliver tried heaps one by one. Alice fo
 
 ## The same price, with and without change
 
-Next on the list was a pot of glue for $14$. That is even, so Oliver took heart. He tried $6+6$, $6+10$ and $10+10$. They made $12$, $16$ and $20$, and nothing made $14$. A woman in the queue took pity on him. He gave her four small coins, she gave him one large coin back, and that was the price exactly:
+Next on the list was a pot of glue for $14$. That is even, so Oliver took heart. He tried $6+6$, $6+10$ and $10+10$. They made $12$, $16$ and $20$, and nothing made $14$. A woman in the queue took pity on him. She had two pots in her basket, for $28$, and needed only one. She let him have the other. He gave her four small coins, she gave him one large coin back, and that was the price exactly:
 
 $$6\cdot4+10\cdot(-1)=14$$
 
@@ -51,13 +51,13 @@ A negative number of coins is a coin that comes back over the counter. The shop 
 
 ![Figure 1. The prices up to 30. If coins may come back, each even price can be paid. In the shop, 2, 4, 8 and 14 fail as well, and an odd price fails for everybody.](figs/01-en.svg)
 
-If change is allowed, why does each even price come out? Two small coins forward and one large coin back make $12-10=2$. With steps of $2$ you can reach each even number. This $2$ is the greatest common divisor of $6$ and $10$, written $\gcd(6,10)$, and the same happens with all pairs of coins. Each heap is a multiple of the greatest common divisor, and with change you can build that divisor itself. So $ax+by=c$ has an answer in integers if and only if $\gcd(a,b)$ divides $c$.
+If change is allowed, why does each even price come out? Two small coins forward and one large coin back make $12-10=2$. With steps of $2$ you can reach each even number. This $2$ is the greatest common divisor of $6$ and $10$, written $\gcd(6,10)$, and the same happens with all pairs of coins. Each heap is a multiple of the greatest common divisor, and with change you can build that divisor itself. To build it, take the smaller worth away from the larger one, again and again: $10-6=4$, then $6-4=2$, and with $4$ and $2$ you arrive at $2$ and $2$. Each number on this way is worth a heap with change, and the last one is always the greatest common divisor. So $ax+by=c$ has an answer in integers if and only if $\gcd(a,b)$ divides $c$.
 
 And are there other ways to pay $14$? Five small coins are worth as much as three large ones, $30$ in both cases. So put five small ones down, take three large ones back, and the price has not changed.
 
 ![Figure 2. Each dot is a way to pay 14 in whole coins. They lie on a line, and from one to the next it is 5 to the right and 3 down. In the shaded corner, where no coin comes back, there is no dot.](figs/02-en.svg)
 
-No payment hides between these dots. Suppose that two heaps are worth the same. Then what one has more in small coins, the other has more in large ones: $6\cdot(\text{difference})=10\cdot(\text{difference})$. Divide by $2$. Now $3$ times one difference is $5$ times the other, and $3$ and $5$ have no common divisor. So the first difference is a multiple of $5$. One answer and one step give the complete list.
+No payment hides between these dots. Suppose that two heaps are worth the same. Then what one has more in small coins, the other has more in large ones: $6\cdot(\text{difference})=10\cdot(\text{difference})$. Divide by $2$. Now $3$ times one difference is $5$ times the other, so $5$ divides $3$ times the first difference. The $5$ is not hidden in the $3$, for $3$ and $5$ have no common divisor. So it must sit in the first difference, and this is a multiple of $5$. One answer and one step give the complete list.
 
 Coins are the easy case, because no unknown is multiplied by an unknown. As soon as squares or products come in, there is no such rule for all equations. There are ways that often work, and the rest of the shopping list asked for three of them.
 
@@ -100,7 +100,7 @@ There are endlessly many square floors, but by the boxes there are only two kind
 
 A $3$ is not there. And $1003=4\cdot250+3$. So there are no such floors, and nobody has to look for them. We say that $x^2+y^2=1003$ has no answer **modulo** $4$, which means: not even when we look only at what is left after counting by four.
 
-The number to count by must be chosen well. For cubes, four says little, but nine says a lot. A number is $3k$, $3k+1$ or $3k-1$, and its cube leaves $0$, $1$ or $8$ when counted by nine. With two cubes you get $0$, $1$, $2$, $7$ or $8$. Now $1003=9\cdot111+4$. So $1003$ is not a sum of two cubes either.
+The number to count by must be chosen well. For cubes, four says little, but nine says a lot. A number is $3k$, $3k+1$ or $3k-1$. The cube of $3k$ is a multiple of nine, and $(3k\pm1)^3=27k^3\pm27k^2+9k\pm1$ is a multiple of nine and $1$ more or $1$ less. So a cube leaves $0$, $1$ or $8$ when counted by nine. With two cubes you get $0$, $1$, $2$, $7$ or $8$. Now $1003=9\cdot111+4$. So $1003$ is not a sum of two cubes either.
 
 But the boxes can only say no. Take $21$ tiles. They leave $1$, and the table has nothing against $1$. Still, take away $1$, $4$, $9$ or $16$ tiles, and $20$, $17$, $12$ or $5$ are left, and none of these is a square. A remainder that is forbidden is a proof. A remainder that is allowed is only a "perhaps".
 
@@ -117,7 +117,9 @@ This is a Diophantine equation in a coat: multiply by $xyz$, and the fractions a
 | $x=1$ | nothing, and two painters are offended | none |
 | $x=2$ | $\frac12$, so $y$ is at most $4$ | $(2,3,6)$ and $(2,4,4)$ |
 | $x=3$ | $\frac23$, so $y$ is at most $3$ | $(3,3,3)$ |
-| $x\ge4$ | too much | none |
+| $x\ge4$ | more than they can paint | none |
+
+The bounds for $y$ come in the same way. If the first painter does half of the wall and both others need more than $4$ days, they paint at most two fifths, and that is less than the other half. If two thirds are left and both need more than $3$ days, they paint at most a half, and that is less than two thirds.
 
 ![Figure 6. The three ways to share the wall. Each number is the number of days that a painter would need alone.](figs/06-en.svg)
 
@@ -137,7 +139,7 @@ Is there one recipe that opens them all, so that one could feed in any Diophanti
 | A product? Look at every pair
 | Of parts. There are not many there.
 | Or deal the endless crowd by four:
-| Four kinds there are, and not one more.
+| Two kinds of square, and not one more.
 | Or prove that what you want is small,
 | And then, indeed, you can try all.
 :::
@@ -188,6 +190,6 @@ How to read the signs: $t\in\mathbb Z$ says that $t$ runs through all integers, 
 
 *Source: J. J. O'Connor and E. F. Robertson, "Diophantus of Alexandria", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-**No recipe for all.** In 1900 David Hilbert asked, as the tenth problem of a famous list, for a process that decides in a finite number of steps whether a given Diophantine equation can be solved in integers. On 3 January 1970 Yuri Matiyasevich believed that he had the answer. By the evening he had found a flaw in his work, and the next morning he mended it. His paper of that year completed the proof that no such process exists. It is said to use ideas of Julia Robinson. So we go on collecting ways that work often, as on Hollakarr's shopping list.
+**No recipe for all.** In 1900 David Hilbert asked, as the tenth problem of a famous list, for a process that decides in a finite number of steps whether a given Diophantine equation can be solved in integers. On 3 January 1970 Yuri Matiyasevich believed that he had the answer. By the evening he had found a flaw in his work, and the next morning he mended it. His paper of that year completed the proof that no such process exists. A paper of Julia Robinson from 1969 had given him the idea that he needed. So we go on collecting ways that work often, as on Hollakarr's shopping list.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Yuri Vladimirovich Matiyasevich", MacTutor History of Mathematics Archive, University of St Andrews.*

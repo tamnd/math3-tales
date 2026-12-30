@@ -13,7 +13,7 @@ A ball of string was tied to the first nail. Euclid saw it, jumped at it, and ch
 
 ## A point that a staff can reach
 
-A point is called a **rational point** if both its coordinates are rational, that is, fractions of two whole numbers. The word has a trap in it. In everyday life rational people are sensible people. But there is nothing sensible about the point $(\frac7{13},-\frac{17}{13})$. The word only comes from *ratio*.
+A point is called a **rational point** if both its coordinates are rational, that is, fractions of two whole numbers. The word comes from *ratio*. The point $(\frac7{13},-\frac{17}{13})$ is rational, and $(\sqrt2,0)$ is not.
 
 Oliver believed that such points are pure luck. A circle has endlessly many points, he said, and fractions are close together everywhere, so the finer the marks, the more nails you hit. If you hit none, take finer marks. We shall see what a circle can do to this belief.
 
@@ -35,7 +35,7 @@ Why did a fraction come out, and not some ugly root? Because the $2$ went away. 
 
 ![Figure 2. Strings from the nail at (1, 1). Each slope that is a fraction gives one more rational point.](figs/02-en.svg)
 
-There is nothing special about slope $2$. Take any fraction $t$ as slope, and in the same way you get $s=0$ or $s=-\frac{2(1+t)}{1+t^2}$, which is a fraction again. So Alice took the string away from the cat and made a table.
+There is nothing special about slope $2$. Take any fraction $t$ as slope, and in the same way you get $s=0$ or $s=-\frac{2(1+t)}{1+t^2}$, which is a fraction again. So Alice won the string back from the cat and made a table.
 
 | Slope $t$ | $s$ | The new nail |
 |---:|---:|---|
@@ -65,11 +65,11 @@ There are endlessly many slopes, and so there are endlessly many nails. And is o
 
 ## What the string needs
 
-It works for more than circles. A curve whose equation has nothing higher than squares, or a product of two unknowns, is called a **conic**. Circles are conics, and so are ovals and the paths of thrown potatoes. One rational point on a conic, and each string from it with a rational slope finds the next.
+It works for more than circles. A curve is called a **conic** if its equation has degree two. That means: it may have $x^2$, $y^2$ and the product $xy$ in it, and nothing higher. Circles are conics, and so are ovals and the paths of thrown potatoes. If you have one rational point on a conic, then each string from it with a rational slope finds one more, unless it only touches the curve there.
 
 But it needs all that we used. The first nail must be rational. The slope must be rational. And the degree must be two, so that after taking out one $s$ only a simple equation is left. With cubes there remains an equation with a square in it, and its answers may be ugly again. Last, the curve must not be made of two straight lines, or a string could run along one of them and never leave it.
 
-There is a use for this in each drawing program. To turn a picture, a computer multiplies with two numbers, the coordinates of a point on the circle of radius $1$. If you take a rational point, for instance $(\frac35,\frac45)$, then fractions stay fractions, and nothing has to be rounded. And since the slope can be any fraction, there is a rational point as near as you like to the turn that you want.
+This has a use. When a computer turns a picture, it multiplies with two numbers, the coordinates of a point on the circle of radius $1$. If you take a rational point, for instance $(\frac35,\frac45)$, then fractions stay fractions, and nothing has to be rounded. And since the slope can be any fraction, there is a rational point as near as you like to the turn that you want.
 
 ![Figure 3. A square turned by the point (3/5, 4/5). All corners lie on whole numbers before the turn and after it.](figs/03-en.svg)
 
@@ -98,13 +98,15 @@ So there are two sorts of circles, those with endlessly many rational points and
 | $x^2+y^2=11$ | none | no: squares leave $0,1,3,4,5,9$, never $10$ |
 | $x^2+y^2=13$ | $(2,3)$ | $25=2\cdot13-1$ |
 
-If there is a nail, then $X^2+Y^2$ is a multiple of $n$. Divide by $Y$, in the sense of remainders, and you find a square that is one below a multiple of $n$. (If $Y$ itself is a multiple of $n$, then so are $X$ and $Z$, as with $3$.) So where there is no such square, there is no nail. The surprise is the other direction: where there is one, a nail exists. This is much harder, and we take it on trust here.
+If there is a nail, then $X^2+Y^2$ is a multiple of $n$, and from this you can make a square that is one below a multiple. Take $2^2+3^2=13$. Multiply both numbers by $9$, because $3\cdot9=27$ leaves the remainder $1$. The other one becomes $18$ and leaves $5$. And $5^2+1^2=26$ is a multiple of $13$ again, so $25$ is one below it. For a prime $n$ there is such a helper as the $9$ for each $Y$ that is not a multiple of $n$. (If $Y$ is a multiple of $n$, then so are $X$ and $Z$, as with $3$, and that cannot be.) So where there is no such square, there is no nail. The surprise is the other direction: where there is one, a nail exists. This is much harder, and we take it on trust here.
 
-The same holds for each equation $aX^2+bY^2=cZ^2$ with whole numbers. First take out all squares and common divisors from $a$, $b$, $c$. Then there are only a few tests. The signs must allow an answer. And for each prime that divides $a$, $b$ or $c$, the remainders must allow an answer that is not divisible all through. If one test fails, there is nothing to look for. If all tests are passed, there is an answer. This is **Legendre's theorem**.
+The same holds for each equation $aX^2+bY^2+cZ^2=0$ with whole numbers that are not $0$. (For the circle with $3$ we have $a=1$, $b=1$, $c=-3$.) First take out all squares and common divisors, until no two of $a$, $b$, $c$ have a common prime. Then there are only a few tests. The three signs must not be all the same. And let $p$ be a prime that divides one of the three. Then the part with this coefficient is a multiple of $p$ whatever you do, so the other two parts together must be a multiple of $p$ too. The test is passed if this can happen with two unknowns that are not multiples of $p$. If one test fails, there is nothing to look for. If all tests are passed, there is an answer besides $0,0,0$. This is **Legendre's theorem**.
 
-![Figure 5. Five equations and their tests. A crossed cell stops the search before it begins. Where all tests are passed, an answer exists.](figs/05-en.svg)
+Try it on $X^2+2Y^2=11Z^2$. The signs are $+$, $+$, $-$, which is allowed. The prime $2$ divides the middle part, so $X^2-11Z^2$ has to be even, and $X=Z=1$ gives $-10$. The prime $11$ divides the last part, so $X^2+2Y^2$ has to be a multiple of $11$, and $X=3$, $Y=1$ gives $11$. All tests are passed, so there must be an answer, and here it is near: $3^2+2\cdot1^2=11\cdot1^2$. Now $X^2+Y^2=3Z^2$. The prime $3$ asks for two squares that make a multiple of $3$ together, though neither $X$ nor $Y$ is a multiple of $3$. But then both squares leave $1$, and together they leave $2$. The test fails.
 
-Think how much this saves. The first question, about all fractions, has no end. The tests are finished in a minute. That small tests at each prime and a look at the signs together decide the great question is called the **Hasse principle**. It holds for equations with squares. For cubes it can fail: $3X^3+4Y^3+5Z^3=0$ passes each test, and still has no answer but $0,0,0$.
+![Figure 5. Five equations and their tests. A tick means that the test is passed. A crossed cell stops the search before it begins. Where all tests are passed, an answer exists.](figs/05-en.svg)
+
+Think how much this saves. The search through all fractions has no end. The tests have one, for only a few primes divide $a$, $b$ or $c$. That small tests at each prime and a look at the signs together decide the great question is called the **Hasse principle**. It holds for equations with squares. For cubes it can fail: $3X^3+4Y^3+5Z^3=0$ passes each test, and still has no answer but $0,0,0$.
 
 ## The road so far
 
@@ -162,10 +164,10 @@ How to read the signs: *squarefree* means that no square except $1$ divides the 
 
 ## History notes
 
-**The string without a string.** Diophantus of Alexandria did all this without a picture. In the ninth problem of his second book he takes the number $13=2^2+3^2$ and wants to split it into two other squares. He calls the first side $x+2$ and the second $2x-3$, adds the squares, and the $13$ goes away. What is left gives $x=\frac85$, and the squares belong to $\frac{18}5$ and $\frac15$. That is our string from a nail, with the slope $2$, only that nobody had yet drawn the circle to it.
+**The string without a string.** Diophantus of Alexandria did all this without a picture. In the ninth problem of his second book he takes the number $13=2^2+3^2$ and wants to split it into two other squares. He calls the first side $x+2$ and the second $2x-3$, adds the squares, and the $13$ goes away on both sides. What is left gives $x=\frac85$, and the squares belong to $\frac{18}5$ and $\frac15$. That is our string from a nail, with the slope $2$, only that nobody had yet drawn the circle to it.
 
 *Source: T. Heath, "Diophantus of Alexandria", second edition, Cambridge 1910, book II, problem 9.*
 
-**A principle from October.** In 1920 Helmut Hasse left Göttingen and went to Kurt Hensel in Marburg. In October of the same year he found the principle that now has his name: for equations made of squares, what holds at each prime and for the real numbers holds for the fractions too. It became part of his thesis of 1921. Legendre had written on such equations in 1785 already. So more than a century lies between the two names that stand next to each other in Alice's notebook.
+**A principle from October.** In 1920 Helmut Hasse left Göttingen and went to Kurt Hensel in Marburg. In October of the same year he found the principle that now has his name: if an equation made of squares passes the tests at all primes, and has an answer in real numbers, then it has one in fractions. It became part of his thesis of 1921. Legendre had written on such equations in 1785 already. So more than a century lies between the two names that stand next to each other in Alice's notebook.
 
 *Sources: MacTutor History of Mathematics, "Helmut Hasse" and "Adrien-Marie Legendre", University of St Andrews.*

@@ -17,7 +17,7 @@ Count the boxes. The small pile has $6^3=216$ and the large one $8^3=512$, toget
 
 ![Figure 1. Two piles of 6 · 6 · 6 and 8 · 8 · 8 boxes, and a barn for 9 · 9 · 9. One place stays free.](figs/01-en.svg)
 
-Then take one step more. Piles of nine and of ten have $729+1000=1729$ boxes, and a barn of twelve holds $1728$. This time one box stands outside in the grass. First one too few, then one too many! Oliver was certain that somewhere between too few and too many there must be a barn that fits.
+Then take one step more. Piles of nine and of ten have $729+1000=1729$ boxes, and a barn of twelve holds $1728$. This time one box stands outside in the grass. First one too few, then one too many! Oliver was certain that somewhere between these two barns there must be one that fits.
 
 | First pile | Second pile | Barn | What happens |
 |---:|---:|---:|---|
@@ -26,7 +26,7 @@ Then take one step more. Piles of nine and of ten have $729+1000=1729$ boxes, an
 | 64 | 94 | 103 | one box left over |
 | 71 | 138 | 144 | one place free |
 
-The barn in the last line holds almost three million boxes, and it misses by one. There are endlessly many barns that miss by one box only. But whole numbers have no "between". From one too few to one too many there is a jump of two, and nobody has to land in the middle.
+The barn in the last line holds almost three million boxes, and it misses by one. And there are endlessly many barns that miss by one box only. But they are different barns with different piles, and edges of whole metres. If you let one barn grow smoothly, its size passes through each value. From one row of whole edges to the next, the boxes jump: here from one too few, $-1$, to one too many, $+1$. Nothing forces such a jump to stop at $0$.
 
 It is not that cubes refuse to be added. With three piles it can be done at once: $3^3+4^3+5^3=6^3$. Only with two it never works.
 
@@ -38,7 +38,7 @@ Pierre de Fermat was a lawyer and did mathematics in his free hours. In a book o
 
 $$x^n+y^n=z^n$$
 
-has no solution in positive whole numbers. This is **Fermat's last theorem**. The word *last* misleads. He did not write it on his last day, he lived for almost thirty years more. It is called so because it was the last of his statements for which nobody had a proof.
+has no solution in positive whole numbers. This is **Fermat's last theorem**. It is called the last because it was the last of his statements for which nobody had a proof. (He lived for almost thirty years after he wrote it.)
 
 How can one believe such a thing? Look how thin the powers become.
 
@@ -95,11 +95,11 @@ But this road has an end. No test with remainders can ever say no here, for it i
 
 ## The long road
 
-After that it went exponent by exponent. Around 1825 Dirichlet and Legendre settled $5$. In 1839 Lamé settled $7$. Each new prime cost more pages than the one before, and there are endlessly many primes.
+After that it went exponent by exponent. Around 1825 the $5$ was settled, and in 1839 Gabriel Lamé settled the $7$. But there are endlessly many primes.
 
-So a plan for all primes at once was needed, and it was the plan of our twenty-five blocks. Take new numbers, and split $x^p+y^p$ into $p$ factors. If nothing is shared, each factor is a $p$-th power by itself, and then it should be soon done. In 1847 Lamé stood up in Paris and announced that he had done it. Another man in the room, Liouville, asked whether the new numbers split into primes in one way only. They do not. At $p=23$ it goes wrong.
+So a plan for all primes at once was needed, and it was the plan of our twenty-five blocks. Take new numbers, and split $x^p+y^p$ into $p$ factors. If nothing is shared, each factor is a $p$-th power by itself, and then it should be soon done. In 1847 Lamé stood up in Paris and announced that he had done it. Another man in the room asked whether the new numbers split into primes in one way only. They do not. At $p=23$ it goes wrong.
 
-Ernst Kummer had known this already, and he had a remedy. When a number has two splittings, he goes one step further down, to still finer parts that he called *ideal numbers*, and there it is one splitting again. With these he proved the theorem for a great many primes. Below $100$ only $37$, $59$ and $67$ escaped him.
+Ernst Kummer had known this already, and he had a remedy. Think of $36=4\cdot9=6\cdot6$. That looks like two splittings, but both fall into the same finer parts, $2\cdot2\cdot3\cdot3$. Kummer did the same with the new numbers. He went down to finer parts, which he called *ideal numbers*, and there it is one splitting again. With these he proved the theorem for a great many primes. Below $100$ only $37$, $59$ and $67$ escaped him.
 
 ![Figure 5. The road of 358 years, to scale. Long stretches are empty.](figs/05-en.svg)
 
@@ -111,7 +111,7 @@ Think of a large catalogue. In it stand curves of this sort that belong to a cer
 
 ![Figure 6. How the last step works. From an answer comes a curve that would have to be in the catalogue and cannot be in it.](figs/06-en.svg)
 
-Wiles spoke in June 1993. Then a gap was found in one step, and the whole proof hung on it for more than a year. In the autumn of 1994 he closed it, together with Richard Taylor. In 1995 it was in print. Whether Fermat had a proof of his own, nobody knows. None was found among his papers, except the one for $4$, by descent. The boxes in the barn may not care. But Kummer's finer parts and the curves of the last step have become everyday tools of mathematics, and curves of this kind protect messages today.
+Wiles spoke in June 1993. Then a gap was found in one step, and the whole proof hung on it for more than a year. In the autumn of 1994 he closed it, together with Richard Taylor. In 1995 it was in print. Whether Fermat had a proof of his own, nobody knows. None was found among his papers, except the one for $4$, by descent. The boxes in the barn may not care.
 
 ## Three different exponents
 
@@ -126,11 +126,11 @@ Oliver had one more idea. The barn need not be a cube. If the powers may be diff
 
 It is not difficult to bake such sums. Start with any two cubes, for example $1+8=9$, and multiply everything by $9^3$. On the left you get $9^3+18^3$, on the right $9\cdot9^3=9^4$. But this recipe always leaves something in common, here the $9$. Is there a sum without a common prime? The guess that there is none, if all three exponents are at least $3$, is **Beal's conjecture**. The condition is needed, for $1^3+2^3=3^2$ has a square in it, and no prime is common.
 
-A prize of a million dollars waits for the answer. In December 2026 a company, OpenAI, published a proof written for a computer, and a second, different proof written for people. The report that we read says that the first one passed a check by machine. The second one, as far as we know at the end of December 2026, had not yet been examined and printed by a journal. The rules of the prize ask for that, and we wait with them: here the question counts as open.
+There is a prize of a million dollars for the answer. A proof was announced in December 2026 and is not yet printed by a journal, as far as we can find. The last of the history notes tells what we know.
 
 ## The road so far
 
-![Figure 7. From the full barn to the finite list of exponents, and from there to the one proof for all.](figs/07-en.svg)
+![Figure 7. From the barn that is nearly full to the shorter list of exponents, and from there to the one proof for all.](figs/07-en.svg)
 
 At supper time Oliver had to come down, and the place in the corner was free again. It is still free.
 
@@ -159,9 +159,9 @@ Hollakarr locked the barn and gave the two friends the key of her workshop, wher
 >
 > **Remainders.** If $x^3+y^3=z^3$ in integers, then $3$ divides at least one of $x,y,z$.
 >
-> **Beal's conjecture** (counted as open at the end of 2026, a proof is being examined). If $x^i+y^j=z^k$ with positive integers and $i,j,k\geq3$, then some prime divides $x$, $y$ and $z$.
+> **Beal's conjecture** (a proof was announced in December 2026 and is not yet printed by a journal, as far as we can find). If $x^i+y^j=z^k$ with positive integers and $i,j,k\geq3$, then some prime divides $x$, $y$ and $z$.
 
-How to read the signs: $n=mk$ means that $n$ is the product of $m$ and $k$. *Conjecture* means a guess with good grounds and without an accepted proof. The case $4$ was proved with the stair. The odd primes we take on trust, from the handbook and from the papers of 1995.
+How to read the signs: $n=mk$ means that $n$ is the product of $m$ and $k$. *Conjecture* means a guess with good grounds. The case $4$ was proved with the stair. The odd primes we take on trust, from the handbook and from the papers of 1995.
 
 ## Alice's notebook
 
@@ -173,7 +173,7 @@ How to read the signs: $n=mk$ means that $n$ is the product of $m$ and $k$. *Con
 | $0+1=1$ | A pile without boxes | Why remainders cannot finish it |
 | Ideal numbers | Finer parts below two splittings | Repair the one splitting |
 | The curve that cannot be | An entry missing in the catalogue | One proof for all exponents |
-| Beal's conjecture | Baked sums share a prime | A question that is still open |
+| Beal's conjecture | Baked sums share a prime | A proof was announced in December 2026 and is not yet printed by a journal, as far as we can find |
 
 ## Think about it
 
@@ -199,6 +199,6 @@ How to read the signs: $n=mk$ means that $n$ is the product of $m$ and $k$. *Con
 
 *Source: MacTutor History of Mathematics, "Andrew John Wiles"; A. Wiles, "Modular elliptic curves and Fermat's Last Theorem", Annals of Mathematics 141 (1995).*
 
-**A prize with patience.** Beal's conjecture was made public in the Notices of the American Mathematical Society in December 1997, with a prize for its answer. The prize is now a million dollars. Its rules ask for more than a proof: a journal must have it examined and print it, and then two years must pass, after which mathematicians must widely accept it. Whoever sums three exponents needs a wider margin and a calm heart.
+**A prize with patience (as of 31 December 2026).** Beal's conjecture was made public in 1997, with a prize that is now a million dollars. Its rules ask for a proof that a journal has printed, and then for two more years in which mathematicians accept it. On 14 December 2026 the company OpenAI put a paper on the web that announces a proof. With it came a second, different proof, written for the checking program Lean. Andrew Sutherland of MIT ran the check of the second one again, and it passed. He adds that such a check does not settle whether the checked statements say what the papers claim. We have found no journal that has printed a proof. Whoever sums three exponents needs a wider margin and a calm heart.
 
-*Source: the rules of the Beal Prize of the American Mathematical Society, as reprinted by madan.org.il; NeoTeo, report on the two proofs of OpenAI, neoteo.com, 17 December 2026.*
+*Sources: the rules of the Beal Prize of the American Mathematical Society, as reprinted by madan.org.il; OpenAI, "Beal's conjecture and primes of order three", preprint, GitHub, 14 December 2026; A. V. Sutherland, "Verification files for Lean proofs of Beal's conjecture and Fermat's Last Theorem", MIT, 15 December 2026; P. Hall, "AI solves the Beal conjecture, a difficult generalization of Fermat's last theorem", Scientific American, 23 December 2026.*

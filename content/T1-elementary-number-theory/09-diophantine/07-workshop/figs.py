@@ -7,15 +7,15 @@ from sums import FOLDS, PRIMES, SLOPES, border, frame, nail
 TEXT = {
     'en': dict(
         slope='slope {}/{}', first='nail', legs='legs {}, long side {}', names=['the sheet', 'first fold', 'second fold', 'third fold'],
-        larger='third fold, larger', claim='The rule says 1.', true='It is 1.41.', floor='{} by {}', dark='dark {}', light='light {}',
+        larger='third fold, larger', claim='The rule says 1.', true='For legs of 1 it is 1.41.', floor='{} by {}', dark='dark {}', light='light {}',
         titles=['Two circles of radius 1. A string with the slope 1/2 leads to a triangle with the legs 3 and 4, a string with the slope 2/3 to one with the legs 5 and 12',
                 'Four right triangles with equal legs, each made from the one before by a fold, with the lengths 12 and 17, 5 and 7, 2 and 3, 1 and 1, and the last one enlarged',
                 'Three floors of tiles with dark borders: 5 by 7, 7 by 7 and 6 by 8', 'The numbers from 1 to 130 in five rows with the primes marked; the stretch from 114 to 126 has a frame around it']),
     'vi': dict(
-        slope='độ dốc {}/{}', first='đinh', legs='cạnh {}, cạnh dài {}', names=['tờ giấy', 'gấp lần 1', 'gấp lần 2', 'gấp lần 3'],
-        larger='gấp lần 3, phóng to', claim='Quy tắc nói là 1.', true='Thật ra là 1,41.', floor='{} nhân {}', dark='sẫm {}', light='sáng {}',
+        slope='độ dốc {}/{}', first='đinh', legs='cạnh {}, cạnh huyền {}', names=['tờ giấy', 'gập lần 1', 'gập lần 2', 'gập lần 3'],
+        larger='gập lần 3, phóng to', claim='Quy tắc nói là 1.', true='Cạnh 1 thì phải là 1,41.', floor='{} nhân {}', dark='sẫm {}', light='sáng {}',
         titles=['Hai đường tròn bán kính 1. Sợi dây có độ dốc 1/2 dẫn đến tam giác có hai cạnh góc vuông 3 và 4, sợi dây có độ dốc 2/3 dẫn đến tam giác có hai cạnh góc vuông 5 và 12',
-                'Bốn tam giác vuông có hai cạnh góc vuông bằng nhau, cái sau gấp ra từ cái trước, với các độ dài 12 và 17, 5 và 7, 2 và 3, 1 và 1, và cái cuối được phóng to',
+                'Bốn tam giác vuông có hai cạnh góc vuông bằng nhau, cái sau gập ra từ cái trước, với các độ dài 12 và 17, 5 và 7, 2 và 3, 1 và 1, và cái cuối được phóng to',
                 'Ba sàn gạch có viền sẫm: 5 nhân 7, 7 nhân 7 và 6 nhân 8', 'Các số từ 1 đến 130 xếp thành năm hàng, số nguyên tố được đánh dấu; đoạn từ 114 đến 126 có khung bao quanh']),
 }
 

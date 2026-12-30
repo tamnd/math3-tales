@@ -26,6 +26,7 @@ if __name__ == '__main__':
     assert (297, 210) == (99 * 3, 70 * 3)
     x, y2, z, m, n, r, s = 15, 272, 353, 17, 8, 4, 1
     assert x ** 4 + y2 ** 2 == z * z and x * x == m * m - n * n and y2 == 2 * m * n and z == m * m + n * n
+    assert (17 ** 2 - 8 ** 2, 2 * 17 * 8, 17 ** 2 + 8 ** 2) == (225, 272, 353) and 272 == 4 * (4 * 1 * 17)
     assert x * x + n * n == m * m and n == 2 * r * s and m == r * r + s * s
     assert y2 == 4 * r * s * (r * r + s * s) and square(r) and square(s) and not square(m)
     assert not any(square(a ** 4 + b ** 4) for a in range(1, 200) for b in range(1, a + 1))

@@ -48,7 +48,7 @@ def window(t, num):
     s.line(ox, oy - u, ox + u, oy - u, ORANGE, 2, '6 5')
     s.line(ox + u, oy, ox + u, oy - u, ORANGE, 2, '6 5')
     s.dot(ox + u, oy - u, INK, 7)
-    s.text(ox + u + 12, oy - u - 8, t['pair'].format(1, 1), at='start', bold=True)
+    s.text(ox + u - 2, oy - u - 18, t['pair'].format(1, 1), at='start', bold=True)
     s.text(ox + u / 2, oy - u - 8, '1', size=15)
     s.text(ox + u - 8, oy - u / 2 + 6, '1', size=15, at='end')
     s.path(f'M{ox + u} {oy - u}Q{ox + 10} {oy - 40} {ox - 22} {oy + 84}', stroke=BLUE, width=2)

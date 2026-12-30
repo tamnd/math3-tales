@@ -67,7 +67,7 @@ def dots(t, num):
         s.text(p(k, 0)[0], oy + 19, num(k), GREY, size=14)
     for k in (-4, -2, 2, 4):
         s.text(ox - 9, p(0, k)[1] + 5, num(k), GREY, at='end', size=14)
-    s.text(p(11, 0)[0] + 24, oy - 12, t['small'], size=15)
+    s.text(692, oy + 42, t['small'], at='end', size=15)
     s.text(ox + 12, 32, t['large'], at='start', size=15)
     s.line(*p(-6.6, (PRICE + 6 * 6.6) / 10), *p(10.3, (PRICE - 61.8) / 10), GREY, 1.5)
     ways = payments(PRICE, -6, 9)

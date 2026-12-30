@@ -12,7 +12,7 @@ def nearest(n):
     return r if n - r * r <= (r + 1) ** 2 - n else r + 1
 
 
-CUBES = {x: (x ** 3 - 2, nearest(x ** 3 - 2)) for x in range(2, 9)}
+CUBES = {x: (x ** 3 - 2, nearest(x ** 3 - 2)) for x in range(2, 11)}
 
 
 def times(u, v, d=2):
@@ -38,7 +38,6 @@ def search(k, bound):
 
 
 SEVENTEEN = search(17, 6000)
-SQUARES64 = sorted({n * n % 64 for n in range(64)})
 
 
 def seven(x):
@@ -60,18 +59,13 @@ POWERS = sorted({b ** e for b in range(1, 13) for e in range(2, 9) if b ** e <= 
 
 if __name__ == '__main__':
     assert 25 + 2 == 27 == 3 ** 3 and 5 * 5 == 25
-    assert {x: v[0] for x, v in CUBES.items()} == {2: 6, 3: 25, 4: 62, 5: 123, 6: 214, 7: 341, 8: 510}
-    assert {x: v[0] - v[1] ** 2 for x, v in CUBES.items()} == {2: 2, 3: 0, 4: -2, 5: 2, 6: -11, 7: 17, 8: -19}
-    assert [CUBES[x][1] for x in range(2, 9)] == [2, 5, 8, 11, 15, 18, 23]
+    assert {x: v[0] for x, v in CUBES.items()} == {2: 6, 3: 25, 4: 62, 5: 123, 6: 214, 7: 341, 8: 510, 9: 727, 10: 998}
+    assert {x: v[0] - v[1] ** 2 for x, v in CUBES.items()} == {2: 2, 3: 0, 4: -2, 5: 2, 6: -11, 7: 17, 8: -19, 9: -2, 10: -26}
+    assert [CUBES[x][1] for x in range(2, 11)] == [2, 5, 8, 11, 15, 18, 23, 27, 32]
     assert search(-2, 10000) == [(3, 5)]
     assert 10 ** 3 - 2 == 998 and 1001 ** 2 - 1000 ** 2 == 2001
     assert SEVENTEEN == [(-2, 3), (-1, 4), (2, 5), (4, 9), (8, 23), (43, 282), (52, 375), (5234, 378661)]
     assert 5234 ** 3 + 17 == 378661 ** 2
-    assert len(SQUARES64) == 12
-    share = 1
-    for m in (64, 63, 65, 11):
-        share *= len({n * n % m for n in range(m)}) / m
-    assert 1 / 121 < share < 1 / 119
     # the new numbers
     assert times((1, 1), (1, 1)) == (-1, 2) and cube((1, 1)) == (-5, 1) and cube((-1, 1)) == (5, 1)
     assert times((5, 1), (5, -1)) == (27, 0)

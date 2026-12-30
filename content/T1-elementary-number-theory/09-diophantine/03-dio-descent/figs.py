@@ -20,7 +20,7 @@ TEXT = {
     'vi': dict(
         floor='sàn', whole='số nguyên', half='mỗi bậc bằng nửa bậc trước', on='còn nữa', hits='Bậc thứ chín là bậc cuối.', never='Không có bậc cuối.',
         before='tam giác giấy', after='sau khi gập', side='cạnh', brace='thanh chéo', miss=lambda k: f'p² − 2q² = {k}'.replace('-', '−'),
-        first='x², y² đều là bình phương', second='một khung bên trong', third='u², v² đều là bình phương', smaller='nhỏ hơn', again='rồi lại thế', area='diện tích',
+        first='x², y² đều là bình phương', second='một khung bên trong', third='u², v² đều là bình phương', smaller='nhỏ hơn', again='cứ thế mãi', area='diện tích',
         road=[('Cái sàn', 'thang số nguyên phải hết'), ('Giả sử', 'có một đáp số'), ('Gập lại', 'ra cái nhỏ hơn, cùng loại'),
               ('Không có thang ấy', 'phép xuống thang vô hạn'), ('Hai cạnh bình phương', 'x⁴ + y⁴ = z²: không có'), ('Thửa ruộng', '5, 6, 7 được, còn 1 không')],
         titles=['Hai cầu thang: độ cao 40, 33, 27, 22, 16, 11, 7, 4, 1 xuống đến sàn, và độ cao 1, 1/2, 1/4, 1/8, 1/16 không bao giờ chạm sàn',

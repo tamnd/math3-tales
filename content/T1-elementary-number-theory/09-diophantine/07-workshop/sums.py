@@ -47,6 +47,8 @@ if __name__ == '__main__':
 
     FOLDS_ = [(12, 17), (5, 7), (2, 3), (1, 1)]
     assert FOLDS == FOLDS_ and [2 * q * q - p * p for q, p in FOLDS] == [-1, 1, -1, 1]
+    paper = [12 * (sqrt(2) - 1) ** k for k in range(4)]
+    assert [(round(q, 2), round(q * sqrt(2), 2)) for q in paper] == [(12, 16.97), (4.97, 7.03), (2.06, 2.91), (.85, 1.21)]
     print('folds', [(q, p, round(q * sqrt(2), 2), round(p - q * sqrt(2), 2)) for q, p in FOLDS])
     print('paper', [round(12 * (sqrt(2) - 1) ** k, 1) for k in range(4)])
 

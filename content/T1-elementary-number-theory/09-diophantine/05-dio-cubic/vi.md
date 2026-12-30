@@ -5,7 +5,7 @@ quote: "Ai cũng khen khối lập phương. Chẳng ai hỏi thăm khối gỗ 
 by: "Khối gỗ nằm chính giữa"
 ---
 
-Không ai đuổi được một khối lập phương chạy trên bàn, và con mèo Euclid cũng chẳng buồn thử. Nó ngồi xuống cạnh đống khối gỗ mà liếm chân. Thế là Oliver phải tự đi tìm cái tiếp theo. Cậu có một hình vuông hai mươi lăm khối, thêm hai khối nữa thì thành khối lập phương hai mươi bảy. Bây giờ cậu dỡ khối lập phương cạnh bốn ra, để riêng hai khối, rồi thử xếp sáu mươi hai khối còn lại thành hình vuông. Cậu dựng khối cạnh năm, cạnh sáu, cạnh bảy. Dựng xong khối cạnh mười thì trong nhà hết sạch khối gỗ, mà mèo cũng chẳng thấy đâu. (Người ta tìm được nó ở bên trong, đang ngủ. Khối cạnh mười ấy hơi rộng rãi thì phải.)
+Khối lập phương thì không chạy trên bàn cho ai đuổi, và con mèo Euclid cũng chẳng buồn thử. Mèo ngồi xuống cạnh đống khối gỗ mà liếm chân. Thế là Oliver phải tự đi tìm cái tiếp theo. Cậu có một hình vuông hai mươi lăm khối, thêm hai khối nữa thì thành khối lập phương hai mươi bảy. Bây giờ cậu dỡ khối lập phương cạnh bốn ra, để riêng hai khối, rồi thử xếp sáu mươi hai khối còn lại thành hình vuông. Cậu dựng khối cạnh năm, cạnh sáu, cạnh bảy. Dựng xong khối cạnh mười thì trong nhà hết sạch khối gỗ, mà mèo cũng chẳng thấy đâu. (Người ta tìm được nó ở bên trong, đang ngủ. Khối cạnh mười ấy hơi rộng rãi thì phải.)
 
 Có hình vuông nào khác thêm hai khối thì thành khối lập phương không, hay chỉ có mỗi cái này?
 
@@ -28,16 +28,18 @@ Cô bé Alice ghi lại xem Oliver đã đến gần được chừng nào.
 | 6 | 214 | 225 | thiếu 11 |
 | 7 | 341 | 324 | thừa 17 |
 | 8 | 510 | 529 | thiếu 19 |
+| 9 | 727 | 729 | thiếu 2 |
+| 10 | 998 | 1024 | thiếu 26 |
 
-Lúc đầu lần nào cũng chỉ lệch hai khối. Về sau độ lệch lớn dần, và chuyện ấy có lý do. Các bình phương lớn đứng cách nhau rất xa. Từ $1000^2$ đến $1001^2$ là $2001$ bước, mà ta thì cần trúng phóc vào một bình phương. Oliver kết luận rằng mười khối lập phương là đủ rồi. Chúng ta cho máy tính thử tiếp đến cạnh $10\,000$, và máy cũng không thấy gì. Xem ra mọi chuyện đã xong.
+Độ lệch lúc lớn lúc nhỏ. Đến cạnh chín thì lại chỉ lệch có hai khối. Nhưng các bình phương lớn đứng cách nhau rất xa. Từ $1000^2$ đến $1001^2$ là $2001$ bước, nên càng về sau càng khó trúng. Oliver kết luận rằng mười khối lập phương là đủ rồi. Chúng tôi cho máy tính thử tiếp đến cạnh $10\,000$, và máy cũng không thấy gì. Xem ra mọi chuyện đã xong.
 
-Chưa xong đâu. Hãy lấy mười bảy khối thay cho hai, và hỏi khi nào $x^3+17$ là bình phương. Máy tìm được $x=-2,-1,2,4,8,43,52$. Sau đó thì đến một trăm không có gì, đến một nghìn không có gì, đến năm nghìn vẫn không có gì. Thế rồi:
+Chưa xong đâu. Ta xoay câu hỏi đi một chút. Lần này các khối gỗ được thêm vào khối lập phương, và có mười bảy khối: khi nào $x^3+17$ là bình phương? (Ở đây $x$ có thể là số âm.) Máy tìm được $x=-2,-1,2,4,8,43,52$. Sau đó thì đến một trăm không có gì, đến một nghìn không có gì, đến năm nghìn vẫn không có gì. Thế rồi:
 
 $$5234^3+17=378661^2$$
 
-Ai dừng ở năm nghìn thì yên trí, mà lại sai. Tìm kiếm có thể tìm ra một nghiệm. Nhưng phía sau con số cuối cùng đã thử còn gì nữa không thì tìm kiếm đành chịu, không bao giờ nói được. Muốn biết điều ấy, ta cần một lý do.
+Ai dừng ở năm nghìn thì yên trí, mà lại sai. Cứ dò thì có thể gặp một nghiệm. Nhưng phía sau con số cuối cùng đã thử còn gì nữa không thì việc dò tìm không bao giờ nói được. Muốn biết điều ấy, ta cần một lý do.
 
-![Hình 2. Những cạnh x mà x³ + 17 là bình phương. Bảy nghiệm chen nhau ở đầu bên trái, nghiệm thứ tám đứng tít đằng xa.](figs/02-vi.svg)
+![Hình 2. Những cạnh x mà x³ + 17 là bình phương. Bảy nghiệm chen nhau ở đầu bên trái, nghiệm thứ tám đứng tít đằng xa. Người ta đã biết là không có nghiệm thứ chín, nhưng chứng minh thì quá khó đối với câu chuyện này.](figs/02-vi.svg)
 
 ## Một con số chưa từng có
 
@@ -49,11 +51,11 @@ Và bây giờ tổng kia tách được thành hai thừa số, vì các phần
 
 $$(y+\sqrt{-2})(y-\sqrt{-2})=y^2+2=x^3$$
 
-Ta cũng cần một thước đo độ lớn cho các số mới. **Chuẩn** của $a+b\sqrt{-2}$ là con số thông thường $a^2+2b^2$. Ngày thường, nói ai "chuẩn" là khen người ấy đúng mực. Ở đây chuẩn chỉ là một số đo, chẳng khen chê ai, và nó có một thói quen tốt: chuẩn của một tích bằng tích các chuẩn. Vì thế $1+\sqrt{-2}$ có chuẩn $3$, còn bình phương của nó có chuẩn $1+2\cdot4=9$.
+Ta cũng cần một thước đo độ lớn cho các số mới. **Chuẩn** của $a+b\sqrt{-2}$ là con số thông thường $a^2+2b^2$. Chuẩn có một tính chất hay: chuẩn của một tích bằng tích các chuẩn. (Chuẩn là tích của số ấy với người anh em sinh đôi $a-b\sqrt{-2}$, mà anh em sinh đôi của một tích thì bằng tích của các anh em sinh đôi.) Vì thế $1+\sqrt{-2}$ có chuẩn $3$, còn bình phương của nó có chuẩn $1+2\cdot4=9$.
 
 ## Vì sao mỗi thừa số đều là lập phương
 
-Hãy nhìn một số lập phương thông thường, $216=6^3$. Mỗi thừa số nguyên tố của nó có mặt đúng ba lần: $2,2,2,3,3,3$. Giờ ta chia sáu số ấy vào hai cái giỏ, sao cho hai giỏ không có số nguyên tố nào chung. Khi ấy mọi số hai phải vào cùng một giỏ, và mọi số ba cũng vậy. Trong mỗi giỏ, các số nguyên tố đi thành bộ ba, nên mỗi giỏ tự nó là một số lập phương: $8\cdot27$. Nếu hai giỏ có số nguyên tố chung thì có thể hỏng. $8=4\cdot2$ là số lập phương, mà $4$ không phải, $2$ cũng không phải.
+Hãy nhìn một số lập phương thông thường, $216=6^3$. Mỗi thừa số nguyên tố của nó có mặt đúng ba lần: $2,2,2,3,3,3$. Giờ ta chia sáu số ấy vào hai cái giỏ, sao cho hai giỏ không có số nguyên tố nào chung. Khi ấy mọi số hai phải vào cùng một giỏ, và mọi số ba cũng vậy. Trong mỗi giỏ, các số nguyên tố đi thành bộ ba, nên giỏ nào cũng cho một số lập phương: $8\cdot27$. Nếu hai giỏ có số nguyên tố chung thì có thể hỏng. $8=4\cdot2$ là số lập phương, mà $4$ không phải, $2$ cũng không phải.
 
 ![Hình 3. Các thừa số nguyên tố của 216 trong hai cái giỏ. Hai giỏ không có số nguyên tố chung thì giỏ nào cũng đựng một số lập phương. Số 8 cho thấy khi có số chung thì hỏng ra sao.](figs/03-vi.svg)
 
@@ -61,13 +63,21 @@ Hai thừa số $y+\sqrt{-2}$ và $y-\sqrt{-2}$ của chúng ta có ước chung
 
 $$y+\sqrt{-2}=(a+b\sqrt{-2})^3$$
 
-Lấy lựa chọn nhỏ nhất, $a=b=1$. Bình phương của nó ta đã có rồi. Nhân thêm một lần nữa với $1+\sqrt{-2}$ thì được $-5+\sqrt{-2}$. Chuẩn của số này là $25+2=27$. Đây rồi, khối lập phương của Oliver! Nó được làm từ một số có chuẩn $3$, lấy ba lần.
+Lấy lựa chọn nhỏ nhất, $a=b=1$. Bình phương của nó ta đã có rồi. Nhân thêm một lần nữa với $1+\sqrt{-2}$ thì được $-5+\sqrt{-2}$. Chuẩn của số này là $25+2=27$. Đây rồi, khối lập phương của Oliver! Số $1+\sqrt{-2}$ có chuẩn $3$, nên tích của ba số như thế có chuẩn $3\cdot3\cdot3=27$.
 
-Thế còn những số khác? Ta nhân ra trong trường hợp tổng quát rồi gom những gì đứng trước $\sqrt{-2}$. Ở vế trái có đúng một $\sqrt{-2}$. Vậy
+Thế còn những số khác? Ta nhân ra trong trường hợp tổng quát, trước hết là bình phương:
+
+$$(a+b\sqrt{-2})^2=(a^2-2b^2)+2ab\sqrt{-2}$$
+
+Giờ nhân thêm một lần nữa với $a+b\sqrt{-2}$. Đứng trước căn là $(a^2-2b^2)\cdot b$ và $2ab\cdot a$, cộng lại là $3a^2b-2b^3$. Phần không có căn là $(a^2-2b^2)\cdot a$ và $2ab\cdot b\cdot(-2)$, cộng lại là $a^3-6ab^2$. Vậy
+
+$$(a+b\sqrt{-2})^3=(a^3-6ab^2)+(3a^2b-2b^3)\sqrt{-2}.$$
+
+Số này phải là $y+\sqrt{-2}$, tức là có đúng một $\sqrt{-2}$. Vậy $y=a^3-6ab^2$ và $3a^2b-2b^3=1$, hay là
 
 $$b\,(3a^2-2b^2)=1.$$
 
-Tích của hai số nguyên chỉ bằng $1$ khi cả hai cùng bằng $1$ hoặc cùng bằng $-1$. Với $b=1$ ta cần $3a^2=3$, vậy $a=1$ hoặc $a=-1$. Với $b=-1$ ta cần $3a^2=1$, và điều đó không thể xảy ra. Chỉ có hai lựa chọn, và chúng cho $y=-5$ và $y=5$. Không cần dò đến tận cùng mọi con số. Câu hỏi vô tận đã co lại thành một tích bằng một.
+Tích của hai số nguyên chỉ bằng $1$ khi cả hai cùng bằng $1$ hoặc cùng bằng $-1$. Với $b=1$ ta cần $3a^2=3$, vậy $a=1$ hoặc $a=-1$. Với $b=-1$ ta cần $3a^2=1$, và điều đó không thể xảy ra. Chỉ có hai lựa chọn. Chúng cho $y=1-6=-5$ và $y=-1+6=5$, và cả hai lần $x$ đều bằng $3$. Không cần dò đến tận cùng mọi con số. Câu hỏi vô tận đã co lại thành một tích bằng một.
 
 ![Hình 4. Giá trị của b(3a² − 2b²) với a và b nhỏ. Nó phải bằng 1, và điều đó chỉ xảy ra hai lần.](figs/04-vi.svg)
 
@@ -79,9 +89,9 @@ Tích của hai số nguyên chỉ bằng $1$ khi cả hai cùng bằng $1$ ho�
 | Bốn thì xếp dở xếp dang,
 | Muốn vuông cạnh tám còn mang nợ hai.
 | Cạnh năm xếp đủ rộng dài,
-| Vuông mười một đủ, còn hai khối thừa.
-| Cạnh mười xếp đến giữa trưa,
-| Nhìn quanh chẳng thấy mèo vừa nằm đây.
+| Vuông mười một cạnh, còn hai ngoài rìa.
+| Cạnh mười xếp đến tận khuya,
+| Nhìn quanh chẳng thấy mèo kia nằm đây.
 | Cả chồng khối gỗ lặng ngay,
 | Có riêng một khối ngáy say khò khò.
 :::
@@ -96,7 +106,7 @@ $$27=3\cdot3\cdot3=(1+\sqrt{-26})(1-\sqrt{-26})$$
 
 Không mảnh nào trong số này tách nhỏ hơn được nữa. (Muốn tách thì phải có mảnh mang chuẩn $3$ hoặc $9$. Ở đây không số nào có chuẩn $3$, còn chuẩn $9$ thì chỉ có $3$ và $-3$, mà chúng không phải là ước của $1+\sqrt{-26}$.) Vậy những cái giỏ ở đây không giống giỏ ta quen, và $1+\sqrt{-26}$ không phải là số lập phương, dù hai thừa số chẳng có gì chung.
 
-Còn với $\sqrt{-2}$ thì sao? Ở đó thì yên tâm, và lý do có thể vẽ ra được. Ta đặt các số $a+b\sqrt{-2}$ lên một cái lưới, $a$ sang phải, $b$ lên cao, hàng nọ cách hàng kia $\sqrt2$. Khi chia một số cho số khác, kết quả rơi vào đâu đó trong lưới. Ta lấy mắt lưới gần nhất làm thương. Nếu mắt ấy luôn cách kết quả chưa đến $1$ thì số dư nhỏ hơn số chia. Khi đó ta chia tiếp được, hết lần này đến lần khác, như Euclid đã làm với số thông thường (ông Euclid người Hy Lạp, không phải con mèo), và từ đó suy ra chỉ có một cách phân tích. Chỗ tệ nhất là chính giữa một ô, sang phải nửa bước và lên cao nửa hàng. Bình phương khoảng cách ở đó là $\frac14+2\cdot\frac14=\frac34$, nhỏ hơn $1$. Với $\sqrt{-26}$, cũng chỗ ấy, bình phương khoảng cách là $\frac14+26\cdot\frac14=\frac{27}4$, xa quá mất rồi.
+Còn với $\sqrt{-2}$ thì sao? Ở đó thì yên tâm, và lý do có thể vẽ ra được. Ta đặt các số $a+b\sqrt{-2}$ lên một cái lưới, $a$ sang phải, $b$ lên cao, hàng nọ cách hàng kia $\sqrt2$. Khi chia một số cho số khác, kết quả rơi vào đâu đó trong lưới. Ta lấy mắt lưới gần nhất làm thương. Nếu mắt ấy luôn cách kết quả chưa đến $1$ thì số dư nhỏ hơn số chia. Khi đó ta chia tiếp được, hết lần này đến lần khác, như Euclid đã làm với số thông thường (ông Euclid người Hy Lạp, không phải con mèo), cho đến khi ra ước chung lớn nhất. Từ đó suy ra rằng số nguyên tố nào là ước của một tích thì cũng là ước của một thừa số, và như vậy chỉ có một cách phân tích. Chỗ tệ nhất là chính giữa một ô, sang phải nửa bước và lên cao nửa hàng. Bình phương khoảng cách ở đó là $\frac14+2\cdot\frac14=\frac34$, nhỏ hơn $1$. Với $\sqrt{-26}$, cũng chỗ ấy, bình phương khoảng cách là $\frac14+26\cdot\frac14=\frac{27}4$, xa quá mất rồi.
 
 ![Hình 5. Một ô của lưới √−2 và một ô của lưới √−26. Quanh mỗi mắt lưới là một hình tròn bán kính 1. Bên trái, các hình tròn phủ kín ô; bên phải, còn hở cả một khoảng lớn.](figs/05-vi.svg)
 
@@ -115,11 +125,11 @@ $$y^2+1=(x+2)(x^2-2x+4)$$
 
 Thừa số thứ hai là $(x-1)^2+3$, và vì $x$ lẻ nên nó chia cho $4$ dư $3$. Nếu mọi thừa số nguyên tố của nó đều dư $1$ thì tích cũng dư $1$. Vậy phải có một số nguyên tố dư $3$. Nhưng một số nguyên tố như thế không bao giờ là ước của số có dạng $y^2+1$. (Bình phương chia cho $7$ không bao giờ dư $6$, chia cho $11$ không bao giờ dư $10$, và với số nguyên tố nào thuộc loại này cũng vậy. Đó là một định lý cũ về các bình phương, ta đem ra dùng ở đây.) Cho nên phương trình không có nghiệm, bạn có tìm xa đến đâu cũng thế.
 
-Vậy mà phương trình không có nghiệm này lại là một trong những phương trình bận rộn nhất thế giới. Nếu chỉ tính số dư khi chia cho một số nguyên tố thì nó có rất nhiều nghiệm. Chẳng hạn với $11$, ta có thể lấy $x=2$ và $y=2$, vì $4$ và $15$ cho cùng số dư. Với một số nguyên tố có $78$ chữ số, các điểm của đúng đường cong này được dùng để ký những khoản thanh toán bằng Bitcoin.
+Nếu chỉ tính số dư khi chia cho một số nguyên tố thì cũng phương trình ấy lại có rất nhiều nghiệm. Chẳng hạn với $11$, ta có thể lấy $x=2$ và $y=2$, vì $4$ và $15$ cho cùng số dư.
 
-## Những gì đã biết, và tìm kiếm thì được việc gì
+## Những gì đã biết
 
-Louis Mordell chứng minh rằng với mỗi $k$ khác $0$, phương trình $y^2=x^3+k$ chỉ có hữu hạn nghiệm nguyên. Vậy bao giờ cũng có một nghiệm cuối cùng, nhưng chỉ riêng định lý thì không cho biết nó ở đâu. Tìm kiếm vẫn có ích, và có thể làm cho nhanh. Trước khi lấy căn, máy tính xem số dư khi chia cho $64$. Bình phương chỉ cho $12$ trong $64$ số dư, nên phần lớn các số bị loại ngay từ đầu. Thêm ba phép thử như thế nữa, với $63$, $65$ và $11$, thì cứ $120$ số chỉ còn lại chừng một số.
+Louis Mordell chứng minh rằng với mỗi $k$ khác $0$, phương trình $y^2=x^3+k$ chỉ có hữu hạn nghiệm nguyên. Vậy danh sách nghiệm bao giờ cũng có chỗ hết, nhưng chỉ riêng định lý thì không cho biết chỗ ấy ở đâu.
 
 Còn một cặp cuối cùng. $8$ và $9$ là hai số liền nhau, và cả hai đều là lũy thừa, $2^3$ và $3^2$. Có cặp thứ hai như vậy không? Năm 1844, Eugène Catalan nói là không, nhưng ông không chứng minh được. Lời ấy cứ là lời đoán cho đến năm 2002, khi Preda Mihăilescu chứng minh được nó.
 
@@ -135,9 +145,9 @@ Còn một cặp cuối cùng. $8$ và $9$ là hai số liền nhau, và cả ha
 **Số mới đến lớp**
 
 | Số mới vào lớp học,
-| Đứa nào cũng gọn gàng.
+| Đứa nào cũng thật thà.
 | Căn trừ hai giữ lời,
-| Phân tích chỉ một đàng.
+| Chỉ một cách tách ra.
 |
 | Căn trừ hai mươi sáu
 | Cũng cúi đầu, khoanh tay,
@@ -150,7 +160,7 @@ Còn một cặp cuối cùng. $8$ và $9$ là hai số liền nhau, và cả ha
 | Hỏi thêm câu: "Vì sao?"
 :::
 
-Bác Hollakarr cài lại hai cây bút chì lên vành tai. Bác bảo, thùng nào trong nhà kho của bác cũng là khối lập phương, to có nhỏ có, và chính nhà kho rồi cũng sẽ là một khối lập phương. Hai hình vuông cộng lại thường thành một hình vuông, sợi dây mười hai nút nào mà chẳng biết. Vậy thì hai khối lập phương cộng lại hẳn cũng thành một khối lập phương được. Có đúng thế không?
+Bác Hollakarr cài lại hai cây bút chì lên vành tai. Bác bảo, thùng nào trong nhà kho của bác cũng là khối lập phương cạnh một mét, và bác thích chồng chúng thành những khối lập phương lớn. Hai hình vuông cộng lại có thể thành một hình vuông, sợi dây mười hai nút nào mà chẳng biết. Vậy thì hai khối lập phương cộng lại hẳn cũng thành một khối lập phương được. Có đúng thế không?
 
 ## Bí mật toán học
 
@@ -197,6 +207,6 @@ Cách đọc các ký hiệu: $\sqrt{-2}$ là một số có bình phương bằ
 
 *Nguồn: MacTutor History of Mathematics, bài về Eugène Charles Catalan; P. Mihăilescu, "Primary cyclotomic units and a proof of Catalan's conjecture", Journal für die reine und angewandte Mathematik 572 (2004).*
 
-**Thêm bảy, và một đồng tiền.** Bản tiêu chuẩn về chữ ký của Bitcoin mô tả các điểm của nó trong một dòng: chúng nằm trên đường cong có phương trình $y^2=x^3+7$ trên các số nguyên modulo $p$. Số nguyên tố $p$ ở đây là $2^{256}-2^{32}-977$. Với số nguyên thì đường cong này chẳng có điểm nào, như ta đã chứng minh cho bác Hollakarr xem. Với số dư thì nó có nhiều điểm đến mức không ai chép ra hết được, và chữ ký nấp ở giữa đám đông ấy.
+**Thêm bảy, và một đồng tiền.** Bản tiêu chuẩn về chữ ký của Bitcoin mô tả các điểm của nó trong một dòng: chúng nằm trên đường cong có phương trình $y^2=x^3+7$ trên các số nguyên modulo $p$. Số nguyên tố $p$ ở đây là $2^{256}-2^{32}-977$. Với số nguyên thì đường cong này chẳng có điểm nào, như ta đã chứng minh cho bác Hollakarr xem. Với số dư thì nó có nhiều điểm đến mức không ai chép ra hết được.
 
 *Nguồn: Bitcoin Improvement Proposal 340, "Schnorr Signatures for secp256k1"; Certicom Research, "SEC 2: Recommended Elliptic Curve Domain Parameters", bản 2.0, 2010.*

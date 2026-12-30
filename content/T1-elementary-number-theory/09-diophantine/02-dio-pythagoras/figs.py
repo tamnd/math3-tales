@@ -8,7 +8,7 @@ from sums import children, frame, good, halves, point
 TEXT = {
     'en': dict(
         ours='the rope of Hollakarr: 12 knots', his="Oliver's rope: 15 knots", good='9 + 16 = 25', bad='16 + 25 = 41, not 36',
-        pair='the pair stays together', torn='torn apart: a common 2', prod=lambda b: f'({b} : 2)² = {b * b // 4}', frame=lambda f: ', '.join(map(str, f)),
+        pair='the pair stays together', torn='torn apart: a common 2', prod=lambda b: f'({b}/2)² = {b * b // 4}', frame=lambda f: ', '.join(map(str, f)),
         nail='nail', slope='slope', gens=['1st', '2nd', '3rd generation'],
         road=[('True corner', 'a² + b² = c²'), ('Primitive', 'no common divisor'), ('Two halves', 'their product is a square'),
               ('No pair is torn', 'so each half is a square'), ('m and n', 'one frame for each pair'), ('Circle and tree', 'the same list again')],
@@ -20,10 +20,10 @@ TEXT = {
                 'The road: true corner, primitive, two halves, no pair is torn, m and n, circle and tree']),
     'vi': dict(
         ours='dây của bác Hollakarr: 12 nút', his='dây của Oliver: 15 nút', good='9 + 16 = 25', bad='16 + 25 = 41, khác 36',
-        pair='đôi nào ở nguyên đôi ấy', torn='bị xé lẻ: 2 là ước chung', prod=lambda b: f'({b} : 2)² = {b * b // 4}', frame=lambda f: ', '.join(map(str, f)),
+        pair='đôi nào ở nguyên đôi ấy', torn='bị xé lẻ: 2 là ước chung', prod=lambda b: f'({b}/2)² = {b * b // 4}', frame=lambda f: ', '.join(map(str, f)),
         nail='đinh', slope='độ dốc', gens=['đời 1', 'đời 2', 'đời 3'],
         road=[('Góc vuông', 'a² + b² = c²'), ('Nguyên thủy', 'không còn gì để rút gọn'), ('Hai nửa', 'tích là một bình phương'),
-              ('Không xé lẻ đôi nào', 'nên mỗi nửa là bình phương'), ('m và n', 'mỗi cặp một khung'), ('Đường tròn và cây', 'vẫn danh sách ấy')],
+              ('Không xé lẻ đôi nào', 'mỗi nửa là bình phương'), ('m và n', 'mỗi cặp một khung'), ('Đường tròn và cây', 'vẫn danh sách ấy')],
         titles=['Tam giác có ba cạnh 3, 4, 5 với ba hình vuông trên ba cạnh, và tam giác 4, 5, 6 có các hình vuông không khớp',
                 'Các số nguyên tố trong hai giỏ: 3, 3 và 2, 2 với khung 5, 12, 13; còn 2, 2, 2 và 2 với khung 6, 8, 10',
                 'Bảng các khung với m từ 2 đến 7 và n từ 1 đến 6, những cặp không được nhận thì bị gạch',

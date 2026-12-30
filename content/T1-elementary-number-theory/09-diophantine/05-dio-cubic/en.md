@@ -28,16 +28,18 @@ Alice wrote down how near Oliver had come.
 | 6 | 214 | 225 | 11 too few |
 | 7 | 341 | 324 | 17 too many |
 | 8 | 510 | 529 | 19 too few |
+| 9 | 727 | 729 | 2 too few |
+| 10 | 998 | 1024 | 26 too few |
 
-At first it was always a matter of two blocks. Then the misses grow, and there is a reason for it. Large squares stand far apart. From $1000^2$ to $1001^2$ there are $2001$ steps, and a cube must hit one of the squares exactly. Oliver concluded that ten cubes were enough. We let a computer go on to cubes of side $10\,000$, and it found nothing either. So the matter seemed settled.
+The misses jump about. At side nine it was a matter of two blocks once more. But large squares stand far apart. From $1000^2$ to $1001^2$ there are $2001$ steps, so a hit becomes rare. Oliver concluded that ten cubes were enough. We let a computer go on to cubes of side $10\,000$, and it found nothing either. So the matter seemed settled.
 
-It is not. Take seventeen blocks instead of two, and ask when $x^3+17$ is a square. The search finds $x=-2,-1,2,4,8,43,52$. Then comes nothing at a hundred, nothing at a thousand, nothing at five thousand. And then:
+It is not. Turn the question round a little. This time the blocks are added to the cube, and there are seventeen of them: when is $x^3+17$ a square? (Here $x$ may also be negative.) The search finds $x=-2,-1,2,4,8,43,52$. Then comes nothing at a hundred, nothing at a thousand, nothing at five thousand. And then:
 
 $$5234^3+17=378661^2$$
 
 Whoever stopped at five thousand was sure, and wrong. A search can find an answer. That there is none behind the last number tried, it can never say. For this we need a reason.
 
-![Figure 2. The sides x for which x³ + 17 is a square. Seven answers stand close together at the left end, and the eighth is far away.](figs/02-en.svg)
+![Figure 2. The sides x for which x³ + 17 is a square. Seven answers stand close together at the left end, and the eighth is far away. It is known that there is no ninth, but the proof is too hard for this tale.](figs/02-en.svg)
 
 ## A number that did not exist
 
@@ -49,7 +51,7 @@ And now the sum does fall into two factors, for the middle parts cancel:
 
 $$(y+\sqrt{-2})(y-\sqrt{-2})=y^2+2=x^3$$
 
-We also need a size for the new numbers. The **norm** of $a+b\sqrt{-2}$ is the ordinary number $a^2+2b^2$. In everyday life a norm is what everybody does. Here it is only a measure, and it has one good habit: the norm of a product is the product of the norms. So $1+\sqrt{-2}$ has norm $3$, and its square has norm $1+2\cdot4=9$.
+We also need a size for the new numbers. The **norm** of $a+b\sqrt{-2}$ is the ordinary number $a^2+2b^2$. It has one good habit: the norm of a product is the product of the norms. (The norm is the number times its twin $a-b\sqrt{-2}$, and the twin of a product is the product of the twins.) So $1+\sqrt{-2}$ has norm $3$, and its square has norm $1+2\cdot4=9$.
 
 ## Why each factor is a cube
 
@@ -61,13 +63,21 @@ Do our two factors $y+\sqrt{-2}$ and $y-\sqrt{-2}$ have a common divisor? First,
 
 $$y+\sqrt{-2}=(a+b\sqrt{-2})^3$$
 
-Take the smallest try, $a=b=1$. We have its square already. Once more times $1+\sqrt{-2}$, and out comes $-5+\sqrt{-2}$. Its norm is $25+2=27$. There is Oliver's cube! It is made of one number of norm $3$, three times.
+Take the smallest try, $a=b=1$. We have its square already. Once more times $1+\sqrt{-2}$, and out comes $-5+\sqrt{-2}$. Its norm is $25+2=27$. There is Oliver's cube! The number $1+\sqrt{-2}$ has norm $3$, and three of them multiplied have the norm $3\cdot3\cdot3=27$.
 
-And are there others? Multiply out in general, and collect what stands before $\sqrt{-2}$. On the left there is exactly one $\sqrt{-2}$. So
+And are there others? Multiply out in general, first the square:
+
+$$(a+b\sqrt{-2})^2=(a^2-2b^2)+2ab\sqrt{-2}$$
+
+Now once more times $a+b\sqrt{-2}$. Before the root we get $(a^2-2b^2)\cdot b$ and $2ab\cdot a$, together $3a^2b-2b^3$. Without a root we get $(a^2-2b^2)\cdot a$ and $2ab\cdot b\cdot(-2)$, together $a^3-6ab^2$. So
+
+$$(a+b\sqrt{-2})^3=(a^3-6ab^2)+(3a^2b-2b^3)\sqrt{-2}.$$
+
+This has to be $y+\sqrt{-2}$, with exactly one $\sqrt{-2}$. So $y=a^3-6ab^2$ and $3a^2b-2b^3=1$, or
 
 $$b\,(3a^2-2b^2)=1.$$
 
-A product of two whole numbers is $1$ only if both are $1$ or both are $-1$. With $b=1$ we need $3a^2=3$, so $a=1$ or $a=-1$. With $b=-1$ we need $3a^2=1$, and that is impossible. So there are two choices, and they give $y=-5$ and $y=5$. No search to the end of all numbers is needed. The endless question has shrunk to a product that is one.
+A product of two whole numbers is $1$ only if both are $1$ or both are $-1$. With $b=1$ we need $3a^2=3$, so $a=1$ or $a=-1$. With $b=-1$ we need $3a^2=1$, and that is impossible. So there are two choices. They give $y=1-6=-5$ and $y=-1+6=5$, and $x$ is $3$ both times. No search to the end of all numbers is needed. The endless question has shrunk to a product that is one.
 
 ![Figure 4. The number b(3a² − 2b²) for small a and b. It must be 1, and this happens only twice.](figs/04-en.svg)
 
@@ -94,7 +104,7 @@ $$27=3\cdot3\cdot3=(1+\sqrt{-26})(1-\sqrt{-26})$$
 
 None of these pieces can be split further. (Such a part would have norm $3$ or $9$. No number here has norm $3$, and only $3$ and $-3$ have norm $9$, and they do not divide $1+\sqrt{-26}$.) So the baskets are different from the ones we know, and $1+\sqrt{-26}$ is no cube although nothing is shared.
 
-And with $\sqrt{-2}$? There it is safe, and the reason can be drawn. Put the numbers $a+b\sqrt{-2}$ on a grid, $a$ to the right and $b$ up, with rows at the distance $\sqrt2$. When you divide one number by another, the result falls somewhere into the grid. Take the nearest grid point as the quotient. If it is always less than $1$ away, the remainder is smaller than the divisor. Then one can divide again and again, as Euclid did with ordinary numbers (the Greek, not the cat), and from this it follows that there is one splitting only. The worst place is the middle of a box, half a step to the right and half a row up. Its distance has the square $\frac14+2\cdot\frac14=\frac34$, less than $1$. With $\sqrt{-26}$ the same place has the square $\frac14+26\cdot\frac14=\frac{27}4$, much too far.
+And with $\sqrt{-2}$? There it is safe, and the reason can be drawn. Put the numbers $a+b\sqrt{-2}$ on a grid, $a$ to the right and $b$ up, with rows at the distance $\sqrt2$. When you divide one number by another, the result falls somewhere into the grid. Take the nearest grid point as the quotient. If it is always less than $1$ away, the remainder is smaller than the divisor. Then one can divide again and again, as Euclid did with ordinary numbers (the Greek, not the cat), down to the greatest common divisor. From this it follows that a prime which divides a product divides one of its factors, and then there is one splitting only. The worst place is the middle of a box, half a step to the right and half a row up. Its distance has the square $\frac14+2\cdot\frac14=\frac34$, less than $1$. With $\sqrt{-26}$ the same place has the square $\frac14+26\cdot\frac14=\frac{27}4$, much too far.
 
 ![Figure 5. A box of the grid for √−2 and one for √−26. Around each grid point is a circle of radius 1. On the left the circles cover the box, on the right a large part stays free.](figs/05-en.svg)
 
@@ -113,11 +123,11 @@ $$y^2+1=(x+2)(x^2-2x+4)$$
 
 The second factor is $(x-1)^2+3$, and since $x$ is odd it leaves $3$ when divided by $4$. If all its primes left $1$, the product would leave $1$ too. So one of them leaves $3$. But such a prime never divides a number $y^2+1$. (Squares never leave $6$ when divided by $7$, never $10$ when divided by $11$, and so it goes for each prime of this kind. That is an old theorem about squares, and we use it here.) So there is no answer, however far you search.
 
-And yet this equation without an answer is one of the busiest in the world. If we count only the remainders by a prime, it has plenty of answers. By $11$, for example, $x=2$ and $y=2$ will do, since $4$ and $15$ leave the same. With a prime of $78$ digits, the points of exactly this curve are used to sign payments in Bitcoin.
+If we count only the remainders by a prime, the same equation has plenty of answers. By $11$, for example, $x=2$ and $y=2$ will do, since $4$ and $15$ leave the same.
 
-## What is known, and what a search is good for
+## What is known
 
-Louis Mordell proved that $y^2=x^3+k$ has only finitely many whole answers for each $k$ except $0$. So there is always a last one, but the theorem alone does not tell us where. A search is still useful, and it can be made quick. Before the computer takes a root, it looks at the remainder by $64$. Squares leave only $12$ of the $64$ remainders, so most numbers are thrown out at once. Three more tests of this kind, by $63$, $65$ and $11$, and only about one number in $120$ is left.
+Louis Mordell proved that $y^2=x^3+k$ has only finitely many whole answers for each $k$ except $0$. So the list always ends, but the theorem alone does not tell us where.
 
 One last pair. $8$ and $9$ are neighbours, and both are powers, $2^3$ and $3^2$. Is there a second pair like that? Eugène Catalan said no in 1844, and could not prove it. It stayed a guess until 2002, when Preda Mihăilescu proved it.
 
@@ -137,14 +147,14 @@ The blocks went back into their box. Nine sat on each layer, and one in the midd
 | The root of less two kept its word like a friend:
 | One number, one splitting, right through to the end.
 | But twenty-six came with its hat in its hand
-| And split twenty-seven two ways where we stand:
+| And took twenty-seven apart on demand:
 | In three equal threes, or in two, and this pair
 | Has nothing to do with the threes that are there.
 | So ask a new number, before you rely,
 | "How many ways, please?" And then ask it why.
 :::
 
-Hollakarr put her pencils back behind her ears. All the boxes for her barn were cubes, she said, large and small, and the barn itself was to be a cube too. Two squares together often make a square, every rope with twelve knots knows that. Then two cubes should be able to make a cube. Or not?
+Hollakarr put her pencils back behind her ears. Each box for her barn was a cube of one metre, she said, and she liked to stack them as large cubes. Two squares together can make a square, every rope with twelve knots knows that. Then two cubes should be able to make a cube. Or not?
 
 ## The mathematical secret
 
@@ -191,6 +201,6 @@ How to read the signs: $\sqrt{-2}$ is a number whose square is $-2$, and $k\neq0
 
 *Source: MacTutor History of Mathematics, "Eugène Charles Catalan"; P. Mihăilescu, "Primary cyclotomic units and a proof of Catalan's conjecture", Journal für die reine und angewandte Mathematik 572 (2004).*
 
-**Seven more, and a coin.** The standard for the signatures of Bitcoin describes its points in one line: they lie on the curve with the equation $y^2=x^3+7$ over the integers modulo $p$. The prime $p$ is $2^{256}-2^{32}-977$. In whole numbers the curve has no point at all, as we have shown for Hollakarr. In remainders it has so many that nobody could ever write them all down, and a signature is hidden among them.
+**Seven more, and a coin.** The standard for the signatures of Bitcoin describes its points in one line: they lie on the curve with the equation $y^2=x^3+7$ over the integers modulo $p$. The prime $p$ is $2^{256}-2^{32}-977$. In whole numbers the curve has no point at all, as we have shown for Hollakarr. In remainders it has so many that nobody could ever write them all down.
 
 *Source: Bitcoin Improvement Proposal 340, "Schnorr Signatures for secp256k1"; Certicom Research, "SEC 2: Recommended Elliptic Curve Domain Parameters", version 2.0, 2010.*

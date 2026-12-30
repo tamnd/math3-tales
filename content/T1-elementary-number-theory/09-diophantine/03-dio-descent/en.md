@@ -38,7 +38,7 @@ That is no deep secret. A child knows it from falling down the stairs. And yet t
 
 ## A door with a whole brace
 
-The gentleman ordered a door as well. It should be square, with a brace from corner to corner, like all barn doors. And since this is the village where nothing is cut in half, the side and the brace should both be whole. Call the side $q$ and the brace $p$. The brace is the long side of a right triangle with two legs $q$, so we need
+The gentleman ordered a door as well. It should be square, with a brace from corner to corner, as on many a barn door. And since this is the village where nothing is cut in half, the side and the brace should both be whole. Call the side $q$ and the brace $p$. The brace is the long side of a right triangle with two legs $q$. (If you write $\sqrt2=\frac pq$ and square both sides, you are asking for the same.) So we need
 
 $$p^2=q^2+q^2=2q^2.$$
 
@@ -52,7 +52,7 @@ Hollakarr had wanted such a door for years. She opened her book at the page of t
 | 29 | 41 | 1681 | 1682 | 1 |
 | 70 | 99 | 9801 | 9800 | 1 |
 
-Oliver was full of hope. The doors grow and grow, and the miss is still only $1$, which is next to nothing on a door as large as that. Somewhere further down the page, he thought, it had to come out even.
+Oliver was full of hope. The doors grow and grow, and the miss is still only $1$, which is next to nothing on a door as large as that. Somewhere further down the page, he thought, it had to come out exactly.
 
 Alice knew that a longer page would not help. It could find a door, if there is one. It could never say that there is none. So she did the opposite of searching. She supposed that somebody had such a door, with a whole $q$ and a whole $p$. She drew it on paper, and folded the paper along the brace. That was allowed. Folding is not cutting.
 
@@ -60,11 +60,11 @@ Now she had a triangle with two legs $q$ and the long side $p$. She folded once 
 
 ![Figure 2. The leg q is folded onto the long side p. In the corner a small triangle is left (orange). It has the same shape as the large one, and its sides are p − q and 2q − p.](figs/02-en.svg)
 
-Look at the small triangle in the corner that nothing covers. It has a right angle and two equal legs, just like the large one. One leg is the piece that sticks out, $p-q$. The other leg is as long, and it is also the piece that the fold has taken from the bottom. So from the bottom side $q$ there remains
+Look at the small triangle in the corner that nothing covers. It has a right angle where the corner of the paper came to lie, and it still has the pointed corner of the large triangle. So it has the same shape, with two equal legs. One leg is the piece that sticks out, $p-q$, and so the other leg is $p-q$ too. This other leg lay on the bottom side before the fold. So from the bottom side $q$ there remains
 
 $$q-(p-q)=2q-p,$$
 
-and this is the long side of the small triangle. If $p$ and $q$ are whole, then $p-q$ and $2q-p$ are whole too. So here is a second door, with a whole side and a whole brace, and it is smaller!
+and this is the long side of the small triangle. If $p$ and $q$ are whole, then $p-q$ and $2q-p$ are whole too. And $p-q$ is not $0$: $p^2=2q^2$ is larger than $q^2$, so $p$ is larger than $q$. So here is a second door, with a whole side and a whole brace, and it is smaller!
 
 And with the second door you can do the same. It gives a third one, the third gives a fourth, and all of them have whole sides that become smaller and smaller. That would be a stair of whole numbers without an end, just what the gentleman had ordered. But there is no such stair. So there was no such door at the top of it either.
 
@@ -76,7 +76,7 @@ In numbers: $\sqrt2$, the brace of a door with side $1$, is not a fraction of wh
 
 ![Figure 3. The near miss 12, 17 goes down step by step, always with a miss of 1. At the bottom stands a door with side 0 and brace 1.](figs/03-en.svg)
 
-The difference lies in the miss. Work out $p^2-2q^2$ on each step, and you find $1,-1,1,-1,1$. The rule keeps a miss of $1$, so the last step may be that strange door with side $0$ and brace $1$. It is no use as a door, but it is a perfect miss by $1$. A true door misses by $0$. All the doors under it miss by $0$ too, with a side that is never $0$, and so they have no floor to stand on.
+The difference lies in the miss. Work out $p^2-2q^2$ on each step, and you find $1,-1,1,-1,1$. The rule only changes the sign of a miss, and its size stays the same. So here the size is always $1$, and the last step may be that strange door with side $0$ and brace $1$. It is no use as a door, but it is a perfect miss by $1$. A true door misses by $0$. All the doors under it miss by $0$ too. So the side can never be $0$, since the brace would be $0$ as well, and $p$ is always larger than $q$. Such doors have no floor to stand on.
 
 By the way, you have a near miss at home. A sheet of A4 paper is $210$ by $297$ millimetres. Divide by three, and it is $70$ by $99$, the last row of the table. The makers want $\sqrt2$ between the sides, because then a sheet that is folded in the middle has the same shape as before. In whole millimetres nobody can give it to them, so they took a good miss.
 
@@ -92,15 +92,17 @@ Now to the question that had kept Oliver awake. A frame is a right triangle with
 
 $$x^4+y^4=z^2.$$
 
-Suppose somebody has one. If $x$ and $y$ have a common prime, we shrink the frame first, and the legs stay squares. So let it be primitive, with $y$ even. Then, as each primitive frame, it comes from a pair $m,n$:
+How near can one come? The frame $225,272,353$ has one square leg, $225=15^2$. Let us first take this one apart, with numbers only. Its pair is $17$ and $8$, because $17^2-8^2=225$, $2\cdot17\cdot8=272$ and $17^2+8^2=353$. Now read the first of these as $15^2+8^2=17^2$. So a second frame, $15,8,17$, sits inside the first. Its own pair is $4$ and $1$, for $8=2\cdot4\cdot1$ and $17=4^2+1^2$. So the other leg is $272=2\cdot17\cdot8=4\cdot(4\cdot1\cdot17)$. For $272$ to be a square, the product $4\cdot1\cdot17$ would have to be one. The $4$ is a square and the $1$ is a square, but the $17$ is not. That is where it breaks.
+
+Must it break each time? Suppose somebody has a frame with two square legs. If $x$ and $y$ have a common prime, we shrink the frame first, and the legs stay squares. So let it be primitive, with $y$ even. Then, as each primitive frame, it comes from a pair $m,n$:
 
 $$x^2=m^2-n^2,\quad y^2=2mn,\quad z=m^2+n^2$$
 
-Read the first equation again, as $x^2+n^2=m^2$. A second frame sits inside the first, with the sides $x$, $n$, $m$. It is primitive too, and $x$ is odd, so it has a pair of its own, $r,s$, with $n=2rs$ and $m=r^2+s^2$. Put both into $y^2=2mn$, and divide by $4$:
+Read the first equation again, as $x^2+n^2=m^2$. A second frame sits inside the first, with the sides $x$, $n$, $m$. It is primitive too, and $x$ is odd, so it has a pair of its own, $r,s$, with $n=2rs$ and $m=r^2+s^2$. Put both into $y^2=2mn$, and you get $y^2=2(r^2+s^2)\cdot2rs$. Divide by $4$:
 
 $$\left(\frac y2\right)^2=r\cdot s\cdot(r^2+s^2)$$
 
-Here a square is shared among three baskets, and no two of them have a common prime. So no pair of primes is torn apart, and each basket holds a square on its own: $r=u^2$, $s=v^2$ and $r^2+s^2=w^2$.
+Here a square is shared among three baskets, and no two of them have a common prime. For $r$ and $s$ this is so because they are the pair of a primitive frame. And a prime that divides $r$ and $r^2+s^2$ would also divide $s^2$, and so $s$. So no pair of primes is torn apart, and each basket holds a square on its own: $r=u^2$, $s=v^2$ and $r^2+s^2=w^2$.
 
 Oliver had followed all this with one finger on the paper, and now he was faster than the others. If $r$ is $u^2$ and $s$ is $v^2$, then $u^4+v^4=w^2$. "That is my frame!" he shouted. "It is inside itself!"
 
@@ -108,7 +110,7 @@ And so it was. The legs $u^2$ and $v^2$ are both squares again. The long side $w
 
 ![Figure 4. A frame with two square legs would hide a second frame, and that one a third, again with two square legs, but smaller.](figs/04-en.svg)
 
-How near can one come? The frame $225,272,353$ has one square leg, $225=15^2$. Let us walk down with it, and see where it breaks.
+Here is the walk with letters, and next to it the walk with numbers from before.
 
 | Step | In the proof | With 225, 272, 353 |
 |---|---|---|
@@ -118,9 +120,9 @@ How near can one come? The frame $225,272,353$ has one square leg, $225=15^2$. L
 | Its pair | $r,\ s$ | $4,\ 1$ |
 | Three baskets | $r,\ s,\ r^2+s^2$ | $4,\ 1,\ 17$ |
 
-Two baskets are fine, for $4$ and $1$ are squares. Only $17$ is not. So $272$ at the top is not a square, exactly because $2^4+1^4=17$ at the bottom is not one.
+So $272$ at the top is not a square, because $2^4+1^4=17$ at the bottom is not one.
 
-With this, fourth powers are done too. If $x^4+y^4=z^4$ had an answer, then $z^4$ would be the square of $z^2$, and squares are already forbidden.
+With this, fourth powers are done too. If $x^4+y^4=z^4$ had an answer, then $x^4+y^4$ would be the square of $z^2$. But we have just seen that $x^4+y^4$ is never a square.
 
 ## Fields with three straight sides
 
@@ -128,13 +130,13 @@ The stair also reaches people who measure land. Take a field that is a right tri
 
 ![Figure 5. Three fields with the areas 5, 6 and 7, drawn to one scale. All sides are fractions of whole numbers.](figs/05-en.svg)
 
-And the area $1$? Such a field would lead, by baskets once more, to fourth powers whose difference is a square, and a second stair forbids that. This stair we do not walk here, we take it from the handbook. If $1$ is impossible, so are $4$, $9$ and $16$, since a field of area $4$, made half as long and half as wide, has the area $1$. To say for each number whether it is congruent is still a hard problem.
+And the area $1$? There is no such field. The proof is a second stair, and it stands in the handbook. Then there is no field with the area $4$ either, since half as long and half as wide it would have the area $1$.
 
 ## The road so far
 
 ![Figure 6. From a floor to a proof that something does not exist.](figs/06-en.svg)
 
-Hollakarr built the stair with nine steps. She told the gentleman that he could go down it as often as he liked, and that made it longer than all others.
+Hollakarr built the stair with nine steps. The gentleman asked where the rest was. She told him that he could go down it as often as he liked, and so he did. At supper he was still counting.
 
 ::: {.verse}
 **The Frame inside the Frame**

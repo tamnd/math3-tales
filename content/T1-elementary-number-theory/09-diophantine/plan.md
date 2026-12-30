@@ -14,7 +14,7 @@ T1, Chapter 9, sections 9.1 to 9.6. This page is for writers. The place is a vil
 | 9.1 | No method works for all equations | There must be a recipe for all of them | The end of the shopping list |
 | 9.2 | A Pythagorean triple gives a right corner | Three whole numbers in a row are enough | A rope with twelve equal parts, and the hen house of Oliver |
 | 9.2 | Primitive means no common divisor; it does not mean simple | Primitive triples are small | The list of frames |
-| 9.2 | $a=m^2-n^2$, $b=2mn$, $c=m^2+n^2$ gives each primitive triple once | The list is only a collection of lucky finds | Two halves that are always squares |
+| 9.2 | $a=m^2-n^2$, $b=2mn$, $c=m^2+n^2$ gives each primitive triple once | The list is only a collection of lucky finds | Two halves, and when both are squares |
 | 9.2 | Triples are the points with rational coordinates on the unit circle | Geometry and lists of numbers are two subjects | A line through $(-1,0)$ |
 | 9.2 | The tree of the primitive triples | A list needs luck to be complete | Three children for each frame |
 | 9.3 | Infinite descent: a positive integer cannot get smaller for ever | A long search is the only way to show that there is nothing | The cellar stair |
@@ -27,10 +27,10 @@ T1, Chapter 9, sections 9.1 to 9.6. This page is for writers. The place is a vil
 | 9.5 | $y^2=x^3-2$ has only $x=3$, $y=\pm5$, by factors with $\sqrt{-2}$ | A long search is a proof | 25 blocks and 2 blocks make a cube |
 | 9.5 | Unique factorization must be proved for each new kind of number | New numbers obey the old rules | The number 27 with $\sqrt{-26}$ |
 | 9.5 | $y^2=x^3+7$ has no answer, by remainders | Each equation needs new numbers | The second order |
-| 9.5 | Search with a sieve; Mordell; Catalan | If the first thousand numbers are empty, all are | The answer 5234 for $k=17$ |
+| 9.5 | Search and its limits; Mordell; Catalan | If the first thousand numbers are empty, all are | The answer 5234 for $k=17$ |
 | 9.6 | The statement of Fermat's last theorem, and why 4 and the odd primes are enough | A cube is only a thicker square, so it must work too | Two full barns of boxes and one empty place |
 | 9.6 | Single exponents, Kummer, and the way through curves | One good trick opens all exponents | A road of 358 years |
-| 9.6 | The conjecture of Beal is open | Different exponents make it easier | $3^3+6^3=3^5$ |
+| 9.6 | The conjecture of Beal: a proof was announced in December 2026 and is not yet printed by a journal, as far as we can find | Different exponents make it easier | $3^3+6^3=3^5$ |
 
 ## The way in and the end of each tale
 
