@@ -4,7 +4,6 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import lamp, north, south
 
 WATER, NIGHT, GLOW = '#e3eef7', '#34465a', '#f6c945'
-PALSEV = ('clara', dict(coat='#e2b714', hair='#5a4632'))
 TEXT = {
     'en': dict(t1='A river from above with six lamps on posts', near='bank of the inn, 0 metres', far='the far bank', inn='inn', up='up the river', metres='metres',
                t2='Numbers go into a rule and places come out', number='number of the lamp', place='place in metres', rule='the rule',

@@ -1,212 +1,183 @@
 ---
 title: Name How Near
+form: 2
+quote: "In forty years I have not bought one plate. They only get cleaner."
+by: "The landlady, when she was asked about her costs"
 ---
 
-::: sofar
-**The story so far.** It is Tuesday, and the mail has to be at the locks on Saturday at dusk. The fog has not moved. The lamps on the ropes of the river hang at 40, 10, 26.7, 15, 24 and so on, and Alice has said that they go to twenty. Palsev, the pilot, has asked only one thing: "And how near?" On the wall of the inn there is a bet with the same question in it, and the landlady has lost it nine times.
+The card in the frame had been on the wall for forty years, and in that time none of the guests had won. One could see this from the plates. The card said:
+
+*Name how near, and I name the day from which I am always so near. The loser washes the dishes. The Walker.*
+
+Alice asked who the Walker was. The landlady did not know. The Walker had left on foot with a promise to come back, and since then a postcard came each Monday. The first had been posted 64 kilometres from the inn, the second 32 kilometres, and the third 16. They lay in a drawer, and each came from half as far away as the one before.
+
+But Palsev had come for the lamps. In the last tale each lamp was nearer to the mark 20 than the lamp before, but it was also nearer to the inn, so "nearer" did not say where the row goes. The card asks a better question: how near? She took the side of the Walker, and Oliver rolled up his sleeves. He did not mean it as a sign of what was to come.
+
+## The first rounds
+
+The game was about the new channel. Lamp $n$ is lit on day $n$, at $a_n=20+\frac{20}{n}$ metres, and Palsev claimed that the row goes to 20. The distance from lamp $n$ to the mark 20 is
+
+$$|a_n-20|=\frac{20}{n}.$$
+
+The two upright strokes mean the size of a difference without its sign, and that is a distance.
+
+"Five metres," said Oliver. "From day 5," said Palsev. He checked. Lamp 4 is exactly 5 metres away, and that is not nearer than 5. Lamp 5 is 4 metres away, lamp 6 is 3.3, and all later ones are nearer still, because 20 is divided by more and more. She had won.
+
+![Figure 1. Oliver names how near, and Palsev names the day. The boot on the table is his second try.](figs/01-en.svg)
+
+A picture shows what she had promised. Draw a band round the mark 20, five metres to each side. The first lamps hang outside the band. From day 5 on, all of them hang inside, and none ever leaves it again.
+
+![Figure 2. The band reaches 5 metres to each side of the mark 20. From day 5 on each lamp hangs inside.](figs/02-en.svg)
+
+Oliver understood that he had been generous. He took off a boot and laid it on the table: 30 centimetres. Then he took a spoon, which was 4 centimetres wide. Then he pulled out one of his own hairs and put it down beside the spoon.
+
+| What Oliver laid down | How near, in metres | Palsev's day |
+|---|---|---|
+| five metres of rope | 5 | 5 |
+| a boot | 0.3 | 67 |
+| the width of a spoon | 0.04 | 501 |
+| the width of a hair | 0.0001 | 200,001 |
+
+Day 200,001 is more than 547 years away. Oliver asked who was going to wait for it. Nobody had to. Palsev had not looked at the lamps at all, she had divided.
+
+## One answer for all of them
+
+To make $\frac{20}{n}$ less than 0.04, the number $n$ must be more than $\frac{20}{0.04}=500$. So she said 501. To make it less than 0.0001, $n$ must be more than 200,000. It is the same step each time, and it does not care which thing lies on the table.
+
+Mathematicians write $\varepsilon$ for the distance that is named. It is a Greek letter and is called epsilon. They write $N$ for the day in the answer. For any positive $\varepsilon$ we have
+
+$$\frac{20}{n}<\varepsilon\qquad\text{when}\qquad n>\frac{20}{\varepsilon}.$$
+
+So $N$ can be any whole number above $\frac{20}{\varepsilon}$. There always is one: in Chapter 1 we saw that no real number is larger than all whole numbers. And for each $n$ from $N$ on, the fraction $\frac{20}{n}$ is as small as it was at $N$, or smaller. That is why the lamps stay in the band.
+
+![Figure 3. A smaller distance gives a narrower band and a later day. The rule for the day stays the same.](figs/03-en.svg)
+
+This is more than a table with four lines, or with four thousand. A table tells us that Oliver has lost so far. The rule tells us that he cannot win, because it has its answer ready before he has looked for a thinner hair. Only the rule is a **proof**.
+
+Now the word can be fixed. The number 20 is the **limit** of the sequence, and the sequence **converges** to 20, when for each $\varepsilon$ there is such a day $N$. One writes
+
+$$a_n\to20.$$
+
+Look at what this does not say. No lamp has to hang at 20, and none does. This was the question at the start of the chapter: how can something come nearer and nearer without a last step? The bet answers it. It asks for no last step. It asks only for a day, again and again, for each distance that anybody can name.
+
+::: {.verse}
+**Oliver at the Sink**
+
+| I named a boot, she named a day.
+| I named a spoon, she did the same.
+| A hair! The day was far away,
+| But still a day, and still her game.
+|
+| There's always something still more thin,
+| And always, later, one more date.
+| Whoever names will never win.
+| I've washed the pattern off the plate.
 :::
 
-A poppy seed is one millimetre across. You do not see it on a shelf unless somebody has put it on a saucer, and the landlady had put it on a saucer.
+## A lazy day is as good
 
-It was the last thing on the shelf. On the left of it lay a mustard seed, a lentil, a pea, a hazelnut, a walnut, an egg, a roll and a loaf of bread. All of them were as hard as stone, except the egg, which the landlady changed on Sundays. Euclid sat under the shelf and looked up at the egg with great respect.
+The landlady played too, when she had a minute. She had no patience with fractions. To the boot, to the spoon and to the hair she gave the same answer: day one million. And she won each time.
 
-"Each one is half of the one before," said Alice. She had put her ruler on the walnut. "And there are days here."
+The card asks for a day from which it is always so near. It does not ask for the first one. If day 501 is right, day one million is right too. This is a great help when a row is crooked. The river has an older channel, where lamp $n$ hangs at
 
-There were. On the edge of the shelf, under each thing, somebody had written a day in the thin pencil. Under the loaf it was a Saturday in the middle of April. Under the roll it was the Saturday after that, and under the egg the next one. It went on like that, week after week, as far as the saucer.
+$$b_n=\frac{30n+10}{n+2}\ \text{ metres:}\qquad13.3,\quad17.5,\quad20,\quad21.7,\quad\ldots$$
 
-"It was the last evening of November," said the landlady. "The guest sat where you are sitting, Professor, and ate nothing. 'I am on my way,' says the guest, 'and I come nearer and nearer.' Nearer is cheap, I said. My brother-in-law comes nearer and nearer to paying. *How* near? 'Name it,' says the guest, 'and I name the day from which I am always nearer than that.' So I said: a loaf. From here to here." She showed them the length of the loaf. "And the guest wrote down that day in April, just like that. So I said a roll."
+Palsev says it goes to 30. How far is lamp $n$ from there?
 
-"And that was one week more," said Alice.
+$$30-\frac{30n+10}{n+2}=\frac{30n+60-30n-10}{n+2}=\frac{50}{n+2}.$$
 
-"Each time. And whoever names something and gets a day for it has lost, and writes a name on the wall. That was the price. At the poppy seed I went to bed."
+Now be lazy. If the 2 below the line is left out, the fraction gets larger, so the distance is less than $\frac{50}{n}$. To make $\frac{50}{n}$ less than 1 metre, take $n$ above 50, so day 51 is an answer. The exact first day is 49, and nobody pays Palsev for the two days.
 
-"Nearer to *what*?" asked the professor.
+![Figure 4. All days from 49 on are right answers for one metre in the old channel. The lazy sum gives day 51, and the landlady says one million.](figs/04-en.svg)
 
-"The guest never said to what," said the landlady. "That's what makes me so angry."
+These three moves work for a great many rows: write down the distance, replace it by something simple that is larger, and read off the day.
 
-![Figure 1. The shelf in the inn. Each thing is half as long as the one before it, and the last one lies on a saucer.](figs/1-shelf.svg)
+## A row that wins only sometimes
 
-## A metre to spare
+Oliver wanted to see the Walker's side lose for once. So he took the north arm of the last tale, where the lamps jump: 12, 28, 12, 28, .... Does this row go to 28? "Lamp 2 is there," he said, "and lamp 4, and lamp 1,000." It is true. Lamps hang at 28 again and again, at distance 0.
 
-Palsev put her cup down on the table. It was a cup that wanted to go to work.
+He then named one metre, and Palsev had no day. Whichever day she takes, a later lamp with an odd number hangs at 12, which is 16 metres off. The important word on the card is "always". To visit a place endlessly often is not enough. The lamps must stay.
 
-"I have no time for poppy seeds," she said. "I have a boat that needs ten metres of deep water, and the channel up there is twelve metres wide. That's one metre to spare on each side. I want to tie the wheel at twenty and drink my coffee. From which rope on may I do that?"
+![Figure 5. The jumping row. The band round 28 catches every second lamp, and the band round 20 catches none.](figs/05-en.svg)
 
-"From rope 8," said Oliver. "From there on they're all near twenty."
+| Place to try | Distance to lamps 1, 3, 5, ... | Distance to lamps 2, 4, 6, ... | A distance that wins for Oliver |
+|---|---|---|---|
+| 28 | 16 | 0 | 1 |
+| 20 | 8 | 8 | 8 |
+| 14 | 2 | 14 | 8 |
 
-"At rope 8 the lamp hangs at seventeen and a half. So I'm two and a half metres wrong, and the mail sits on the sand and waits for the spring."
+Is there any place that works? The marks 12 and 28 are 16 metres apart. From any place, the way to 12 and the way to 28 together are at least 16 metres. So one of the two is at least 8. If Oliver names 8 metres, then every second lamp at least is not so near, whatever the place is. The row has no limit at all, and one says that it **diverges**.
 
-"I mean fairly near."
+## The back of the card
 
-"I can't tie a wheel to *fairly*," said Palsev.
+Oliver had now won a round, and this went to his head. He took the frame from the wall and turned it round. Why should he always speak first? "You name the day," he told Palsev, "and then I name how near. One day that is good for everything!"
 
-Alice did not say anything. She was writing. Lamp number $n$ is wrong by twenty divided by $n$, once to this side and once to that. At rope 20 that is exactly one metre.
+She said day 1,000. That lamp is 2 centimetres from the mark 20. Oliver said one centimetre, and won. She said day one million. That lamp is 0.02 millimetres off. He said half of that, and won again. He would win against every day of the calendar. If a lamp has any distance to 20 at all, half of this distance beats it.
 
-"Then I scratch the paint," said Palsev.
+![Figure 6. The wrong order. The day comes first, and Oliver names half of the distance that is left.](figs/06-en.svg)
 
-"So from rope 21 on," said Alice. "All of them. Twenty over twenty-one is less than one, and after that it only gets less."
+So has he shown that the lamps do not go to 20? No. He has played another game. To win on this side of the card, all lamps from some day on would have to hang exactly at 20. That would be a last step, and the river has none.
 
-"Good," said Palsev, and went to look for her boots. "*That* is an answer."
+| Who speaks first | What the lamps must do | $20+\frac{20}{n}$ |
+|---|---|---|
+| the distance, then the day | come as near as anybody asks, and stay | wins |
+| the day, then the distance | hang exactly at the place from that day on | loses |
 
-"But why twenty?" said the landlady. She had sat down at the table, and there was a light in her eye. "I would take nineteen. I was married on the nineteenth. If you allow me two metres, then your lamps are near nineteen as well, from your rope 21 on. So they go to nineteen. Now *you* name how near, child, and I name the rope."
+The same two questions in the other order are another question. This is the most common way to go wrong with limits, and the Walker had known it. On the back of the card, in small letters, stood a line that no guest had read in forty years: *Wrong side. The dishes are in the kitchen.*
 
-It was true about the two metres. Alice looked at her numbers for some time.
+## The road so far
 
-"Half a metre," she said.
+![Figure 7. The way of the bet, from the named distance to the word "limit".](figs/07-en.svg)
 
-The landlady took the pencil. From rope 41 on every lamp hangs less than half a metre from twenty. But nineteen is a whole metre away from twenty, so from there on no lamp at all hangs less than half a metre from nineteen. She counted, and she crossed something out, and she gave the pencil back.
+"It goes to 20" now has a meaning that one can lose money on. Somebody names a distance, however small. If the row goes to 20, there is a day from which all its lamps are nearer than that. The distance comes first, and the day may depend on it.
 
-"That was at breakfast," she said. "That doesn't go on the wall."
-
-![Figure 2. The same lamps and two bets, both for half a metre. On the left the bet is on twenty, and from rope 41 on every lamp is inside. On the right the bet is on nineteen, and from the same rope on every lamp is outside.](figs/2-bets.svg)
-
-## A hair
-
-"Now me," said Oliver. "I'll break it. I'm good at small things."
-
-He pushed the plates aside. He was going to be the landlady, and Alice was going to be the guest, and the lamps were going to come nearer to twenty. If he could name a nearness for which she had no rope, she had lost. If not, he would write his name on the wall, and wash up as well.
-
-"Ten centimetres," said Oliver.
-
-"From rope 201," said Alice.
-
-"One centimetre."
-
-"From 2,001."
-
-Oliver pulled out one of his hairs. It hurt, and it was a tenth of a millimetre thick. He laid it on the table in front of her like somebody who lays down an ace.
-
-"From rope 200,001," said Alice.
-
-"Ha! There *is* no such rope! There are 3,276 of them from here to the locks. I've asked."
-
-"The river stops there," said Alice. "The rule doesn't. We aren't betting on the wood."
-
-That was the difficulty. She did not have to think at all. She divided twenty by whatever he said and took the next number. He could have gone on until the summer, and she would have gone on dividing. Oliver got up and walked round the table. The guest had not needed to think either, he remembered. *Just like that*, the landlady had said. And then he stood still, because he had it.
-
-"Very well," he said slowly. "You always have a rope. But each time it's a different one. That isn't fair. I want *one*. Tell me one rope from which on they are nearer than a metre, and nearer than a centimetre, and nearer than a hair, and nearer than everything that I'm ever going to say. One rope, once and for all."
-
-It became quiet at the table. Alice opened her mouth and closed it again.
-
-Is there such a rope on this river? And if there is none, who has won? Decide it before you read on, and look at the words of the bet while you do it.
-
-Alice took one rope after the other. At rope 201 the lamp was still ten centimetres wrong, or almost. At rope 200,001 it was still almost a hair wrong. "Whichever one I tell you," she said, "its lamp doesn't hang at twenty. None of them does. So it's wrong by something, and then you say *half of that*. There is no such rope."
-
-"Then I've won!" Oliver shouted.
-
-He shouted it so loudly that the egg rolled a little. Nobody said anything. The professor had taken his spectacles off. He was not looking at Oliver, but at the wall.
-
-"I have written this on the blackboard for forty years," he said. "All in one line. I have never noticed that there are two people in it. Who speaks first, Oliver?"
-
-Oliver read it. *Name how near, and I name the day.*
-
-First you, and then I.
-
-The guest had never promised a day that was good for everything. Alice had never promised such a rope. He had asked for something that was not in the bet, and he had not got it, and that is no victory. In the bet itself she had had an answer each time.
-
-"That's a trick," he said. But he said it quietly, and it was not one.
-
-::: {.play #rope-bet}
-![](figs/play-still.svg)
-
-**You are the guest.** Oliver names how near, and you name the rope from which on every lamp is that near. Then he looks for a lamp behind your rope that is outside the green band. It need not be the first good rope. A later one wins too. In some of the bets the lamps do not go to the place that is named, and then the right answer is that there is no such rope. On paper one player writes down a rule for a row and a place, and the other one names how near. If there are three good answers in a row, change places.
-:::
+Oliver dried his hands. Through the window came the sound of a brass band, and a little later the sound of a second one, from farther down the bank. Two harbours were waiting for the mail boat, and each of them had won the bet about her. Can a row go to two places?
 
 ## The mathematical secret
 
-The word "near" does no work until somebody puts a number to it. In mathematics this number has the name $\varepsilon$, "epsilon". It is what the first player says. The rope is called $N$, and it is what the second player answers.
+> A sequence $(a_n)$ **converges** to the number $L$ when for every $\varepsilon>0$ there is an index $N$ so that
+>
+> $$|a_n-L|<\varepsilon\qquad\text{for all }n\ge N.$$
+>
+> Then $L$ is a **limit** of the sequence, and one writes $a_n\to L$.
+>
+> A sequence that converges to no number **diverges**.
 
-The sequence $(a_n)$ has the **limit** $L$ if
+How to read the signs: $|a_n-L|$ is the distance between $a_n$ and $L$. The letter $\varepsilon$ is the distance that the first player names, and it must be positive. $N$ is the day that the second player names. "For all $n\ge N$" is the word "always" of the card. The arrow is read "goes to", or "tends to".
 
-> for each $\varepsilon>0$ there is a number $N$, so that $|a_n-L|<\varepsilon$ for all $n\ge N$.
+The band round $L$ reaches from $L-\varepsilon$ to $L+\varepsilon$. So the box says: each band round $L$, however narrow, contains all terms from some index on. Only finitely many may be outside.
 
-One writes $a_n\to L$, and one says that the sequence **converges** to $L$. If there is no such place $L$ at all, the sequence **diverges**.
+The order of the words counts: "for every $\varepsilon$ there is an $N$" lets $N$ depend on $\varepsilon$. With "there is an $N$ for every $\varepsilon$" one would mean the back of the card.
 
-Here is the whole answer for the river, for every $\varepsilon$ at once. The lamp $a_n$ is $\dfrac{20}{n}$ away from 20, and
+Here is a proof in full. Claim: $\frac1n\to0$. Let $\varepsilon>0$. Choose a whole number $N>\frac1\varepsilon$. For all $n\ge N$ we have $\left|\frac1n-0\right|=\frac1n\le\frac1N<\varepsilon$. This is the end of the proof.
 
-$$\frac{20}{n}<\varepsilon\qquad\text{exactly when}\qquad n>\frac{20}{\varepsilon}.$$
+## Alice's notebook
 
-So the second player divides 20 by $\varepsilon$ and takes any whole number above it. A proof that a sequence has a limit is a recipe of this kind. It makes an $N$ out of each $\varepsilon$, and it need not be the smallest one.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Limit | A bet: first the hair, then the day | Say "it goes there" without a last step |
+| $\varepsilon$ and $N$ | Half the width of the band, and the day it starts to hold | Write the bet down in letters |
+| Proof | A rule that answers before the thing lies on the table | Win against all distances at one time |
+| Any later $N$ | The landlady's day one million | Use simple, generous estimates |
+| "Always" | A band that catches every second lamp | See that visits are not enough |
+| Order of the questions | The back of the card | Not to ask for a last step by mistake |
 
-![Figure 3. Three strips, for one metre, for half a metre and for ten centimetres, each drawn as if it were equally wide. Each of them has its own rope.](figs/3-ropes.svg)
+## Think about it
 
-| Oliver says $\varepsilon$ | 1 m | 0.5 m | 0.1 m | 0.01 m | 0.0001 m |
-|---|---|---|---|---|---|
-| Alice says $N$ | 21 | 41 | 201 | 2,001 | 200,001 |
+1. In a row, all lamps hang exactly at 7. Does it have a limit? What does the second player answer?
+2. Oliver writes a program that looks at lamps 1 to 50 of the jumping row and asks: "From which day on are they within 1 metre of 28?" It answers: from day 50. What went wrong?
+3. Must a lamp of a row that goes to 20 always be nearer to 20 than the lamp before?
 
-The order of the two halves is the point on which Oliver lost. "For each $\varepsilon$ there is an $N$" lets the $N$ wait for the $\varepsilon$. "There is an $N$ for each $\varepsilon$ at once" is a much harder demand. It asks that all the lamps from rope $N$ on hang exactly at $L$. The east arm behind the inn can do that. The main river cannot, and it has a limit all the same.
-
-And to show that a row does *not* go to $L$, one good $\varepsilon$ is enough, one for which no rope helps. Alice needed only the half metre.
-
-## Puzzles
-
-1. The lamps of a row hang at $a_n=\dfrac{3n+1}{n+2}$. Somebody bets on the place 3 and names one hundredth. From which rope on are all the lamps nearer than that?
-2. The west arm has its lamps at 10, 30, 10, 30, for ever. Somebody bets on the place 20, because it is in the middle. What do you name? Does the row go to some other place?
-3. "Each lamp is nearer to 20 than the one before it, so the row goes to 20." Hang up a row of lamps for which the first half of the sentence is true and the second half is false.
-
-::: answers
-**1.** The lamp is $3-\dfrac{3n+1}{n+2}=\dfrac{5}{n+2}$ away from 3. This is less than $\dfrac1{100}$ when $n+2>500$. So the first good rope is 499, and each later one is a good answer too. **2.** Name ten metres, or anything less. No lamp is nearer than ten metres to 20. Another place does not help. Every place is at least ten metres away from one of the marks 10 and 30, and both of them come again behind each rope. The row diverges. **3.** For example $21+\dfrac1n$. The lamps hang at 22, 21.5, 21.33, 21.25, and each is nearer to 20 than the one before. But name one metre, and no rope helps. "Nearer and nearer" is what the brother-in-law of the landlady does.
+::: {.answers}
+**Answers.** 1. Yes, 7. All distances are 0, so day 1 is an answer to every $\varepsilon$. 2. Lamp 50 hangs at 28 and is the last one that the program sees. "From day 50 on" was tested on one lamp. The definition speaks about all later lamps, and no program can look at all of them. 3. No. Hang the odd lamps at $20+\frac1n$ and the even ones at $20+\frac2n$. Lamp 3 is $\frac13$ of a metre away and lamp 4 is $\frac12$, so it steps back a little. Still each distance is at most $\frac2n$, and the row goes to 20.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody can hang a lamp exactly to a hair, and no pilot needs it. The wind moves the lamps on their ropes by more than a centimetre. The bet is about the rule, and there each nearness has a meaning. A bet on days, as on the wall, has one more difference. Between two ropes there is nothing, but between two days there is a night, and the guest walks at night too. For a thing that changes at every moment one needs the same bet with a real number in the place of the rope. It comes later in this volume. And a real poppy seed can also be a little larger or smaller than a millimetre.
+**Ghosts.** For a long time people calculated with changes that were "vanishing", without a clear bet behind the word. In 1734 the bishop George Berkeley wrote a book against this. He did not say that the results were wrong. He said that nobody knew what these vanishing things were: neither finite quantities, nor infinitely small ones, nor yet nothing. "May we not call them ghosts of departed quantities?" he asked. The definition of this tale has no ghosts in it. All that it needs is a distance, a day, and all the days after that.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "George Berkeley", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-They left at noon. The landlady stood on the jetty with a basket. She had put sandwiches in it for five people, for a week, and while she tied it down she hummed something between her teeth. She had made it up in December, when she could not sleep.
+**As little as one could wish.** In 1821 Augustin-Louis Cauchy printed his lectures for the École Polytechnique in Paris. There the limit is a fixed value that a variable approaches so that it differs from it in the end "by as little as one could wish". Here somebody wishes, and the variable has to obey: this is close to our bet. But even with good words one can slip. In the same book Cauchy gave a false proof about endless sums of functions, and Niels Henrik Abel later found an example that broke it.
 
-::: verse
-| You name how near, I name the rope,
-| and all lamps after do.
-| You name it nearer, if you like,
-| and I name one for you.
-| But never ask me for the rope
-| before I've heard how near.
-| One rope for all is not the bet.
-| For each, one rope is here.
-:::
-
-"My name isn't on the wall yet," said Oliver.
-
-"The wall can wait," said the landlady. "Do you know why you've lost?"
-
-"Because Alice can divide."
-
-"Then it had better wait a little longer," she said, and she gave him a small envelope. "It's from the saucer. I have a whole jar of them in the kitchen. Perhaps you'll think of something smaller."
-
-He put the envelope into the pocket with the letter. The two sailors pushed off with their poles, left, right, left, right, along the east arm. The inn became a red spot and then a pink one, and then there was only fog.
-
-He did not say anything for twenty ropes. It was cold. Alice offered him a sandwich, and he shook his head. That had not happened since he was three. At rope 21 of the long row Palsev took a piece of line out of her oilskin, tied the wheel at twenty and poured out her coffee.
-
-It was almost dark when they made fast for the night at a tall post in the middle of nowhere. The sailors took a hammer each and went ashore. A little later one could hear them hammering, but it came from two different places.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · As little as one could wish**
-
-In 1821 Augustin-Louis Cauchy printed a book, the *Cours d'Analyse*, made from his lessons at the École Polytechnique. In it he says what a limit is. In English it reads: "When the values successively attributed to the same variable approach indefinitely a fixed value, eventually differing from it by as little as one could wish, that fixed value is called the limit of all the others." There is no $\varepsilon$ in this sentence and no $N$. But there is somebody who wishes, and "eventually" is the rope. The whole bet is in it, in words.
-
-*Source: "Cauchy's Calculus", MacTutor History of Mathematics, University of St Andrews.*
-:::
-
-::: card
-**Where the sign comes from · The letter for a mistake**
-
-Why does "how near" have the name $\varepsilon$? The historian Judith Grabiner points out that it is the first letter of the French word *erreur*, a mistake. Cauchy used $\varepsilon$ for "error" in some of his work on probability. One measures something, one calculates something, and $\varepsilon$ is how much it may be wrong. She finds it amusing that the sign for a mistake has become the sign for exactness. For whoever can say how small each mistake becomes, and from where on, has said something exact.
-
-*Source: J. V. Grabiner, "Who Gave You the Epsilon? Cauchy and the Origins of Rigorous Calculus", American Mathematical Monthly 90, 1983, pages 185 to 194.*
-:::
-
-::: links
-**Next tale:** 2.3, *You Cannot Land in Two Harbours*. Two sailors build two gangplanks for one boat, and each of them swears.
-
-**Look back:** 2.1, *The Lamps along the Channel*, where the row 40, 10, 26.7, 15 was found and the rule for it.
-
-**A postcard from the station F1** (The Kingdom of Why): *"Dear Oliver, for each guest there is a bed. That is an inn. There is one bed for all the guests. That is a very full bed. Edmund & Sons, Crossroads Branch."*
-
-**In the Math3 Handbook:** N1, section 2.2, definitions `def:sequence-limit` and `def:convergent-sequence`, example `ex:seq-limit-proofs`, pitfall `pit:seq-quantifier-order`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Cauchy's Calculus", MacTutor History of Mathematics Archive, University of St Andrews.*

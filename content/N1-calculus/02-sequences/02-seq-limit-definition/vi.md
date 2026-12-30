@@ -1,212 +1,183 @@
 ---
 title: Cứ nói gần bao nhiêu
+form: 2
+quote: "Bốn mươi năm nay tôi chưa phải mua thêm cái đĩa nào. Đĩa chỉ mỗi ngày một sạch hơn."
+by: "Bà chủ quán, khi có người hỏi về chi phí"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm nay là thứ Ba, và chập tối thứ Bảy thư phải có mặt ở các cửa âu. Sương mù vẫn chưa nhúc nhích. Những ngọn đèn trên các sợi thừng ngang sông treo ở 40; 10; 26,7; 15; 24, cứ thế, và Alice đã nói rằng chúng đi về hai mươi. Bác hoa tiêu Palsev chỉ hỏi đúng một câu: "Thế gần bao nhiêu?" Trên tường quán trọ có một lời đánh cược, trong đó cũng có câu hỏi ấy, và bà chủ quán đã thua chín lần.
+Tấm thẻ trong khung đã treo trên tường bốn mươi năm, và suốt bốn mươi năm ấy chưa người khách nào thắng cược. Cứ nhìn chồng đĩa trong quán là biết. Trên thẻ ghi:
+
+*Hãy nói gần bao nhiêu, tôi sẽ nói từ ngày nào trở đi tôi luôn ở gần đến thế. Ai thua thì rửa bát. Người Đi Bộ.*
+
+Cô bé Alice hỏi Người Đi Bộ là ai. Bà chủ quán không biết. Người ấy đã đi bộ rời khỏi quán, hứa sẽ quay lại, và từ đó thứ hai tuần nào cũng có một tấm bưu thiếp gửi về. Tấm đầu tiên gửi từ chỗ cách quán 64 kilômét, tấm sau từ chỗ cách 32 kilômét, tấm sau nữa từ chỗ cách 16 kilômét. Cả tập bưu thiếp nằm trong ngăn kéo, và tấm nào cũng gửi từ nơi chỉ còn cách quán một nửa so với tấm trước.
+
+Nhưng bà Palsev đến đây là vì những ngọn đèn. Trong truyện trước, đèn sau luôn gần mốc 20 hơn đèn trước, nhưng cũng gần quán trọ hơn, thành ra nói "gần hơn" thì chưa biết dãy đi về đâu. Tấm thẻ hỏi một câu hay hơn: gần bao nhiêu? Bà nhận chơi thay cho Người Đi Bộ, còn Oliver thì xắn tay áo lên. Lúc ấy cậu chưa biết là mình xắn sớm thật đúng lúc.
+
+## Mấy ván đầu tiên
+
+Cuộc chơi xoay quanh luồng nước mới. Đèn $n$ thắp vào ngày $n$, ở mét thứ $a_n=20+\frac{20}{n}$, và bà Palsev quả quyết rằng dãy đèn đi về 20. Khoảng cách từ đèn $n$ đến mốc 20 là
+
+$$|a_n-20|=\frac{20}{n}.$$
+
+Hai vạch đứng cho biết một hiệu lớn bao nhiêu, không kể dấu, và đó chính là khoảng cách.
+
+"Năm mét," Oliver nói. "Từ ngày 5," bà Palsev đáp. Cậu kiểm tra. Đèn 4 cách mốc đúng 5 mét, như thế chưa phải là gần hơn 5 mét. Đèn 5 cách 4 mét, đèn 6 cách 3,3 mét, và các đèn sau còn gần hơn nữa, vì 20 bị chia cho những số mỗi lúc một lớn. Bà thắng.
+
+![Hình 1. Oliver nói gần bao nhiêu, bà Palsev nói ngày. Chiếc ủng trên bàn là lần thử thứ hai của cậu.](figs/01-vi.svg)
+
+Vẽ ra thì thấy rõ bà đã hứa điều gì. Hãy kẻ một dải quanh mốc 20, mỗi phía rộng năm mét. Mấy ngọn đèn đầu treo ngoài dải. Từ ngày 5 trở đi, đèn nào cũng treo trong dải, và không đèn nào ra khỏi đó nữa.
+
+![Hình 2. Dải rộng 5 mét về mỗi phía của mốc 20. Từ ngày 5 trở đi, đèn nào cũng nằm trong dải.](figs/02-vi.svg)
+
+Oliver hiểu ra là mình đã quá rộng rãi. Cậu tháo một chiếc ủng đặt lên bàn: 30 xentimét. Rồi cậu lấy một cái thìa, bề ngang 4 xentimét. Sau cùng cậu nhổ một sợi tóc của mình, đặt xuống cạnh cái thìa.
+
+| Oliver đặt lên bàn | Gần bao nhiêu, tính bằng mét | Ngày của bà Palsev |
+|---|---|---|
+| năm mét dây thừng | 5 | 5 |
+| một chiếc ủng | 0,3 | 67 |
+| bề ngang cái thìa | 0,04 | 501 |
+| bề dày sợi tóc | 0,0001 | 200 001 |
+
+Ngày 200 001 còn hơn 547 năm nữa mới tới. Oliver hỏi ai sẽ ngồi chờ đến lúc đó. Chẳng ai phải chờ. Bà Palsev không hề nhìn đèn, bà chỉ làm một phép chia.
+
+## Một câu trả lời cho tất cả
+
+Muốn $\frac{20}{n}$ nhỏ hơn 0,04 thì $n$ phải lớn hơn $\frac{20}{0{,}04}=500$. Vì thế bà nói 501. Muốn nhỏ hơn 0,0001 thì $n$ phải lớn hơn 200 000. Lần nào cũng một bước ấy, và bước ấy không cần biết trên bàn đang đặt thứ gì.
+
+Các nhà toán học dùng chữ $\varepsilon$ để chỉ khoảng cách được nêu ra. Đó là một chữ cái Hy Lạp, đọc là epsilon. Ngày trong câu trả lời thì họ viết là $N$. Với mọi số dương $\varepsilon$, ta có
+
+$$\frac{20}{n}<\varepsilon\qquad\text{khi}\qquad n>\frac{20}{\varepsilon}.$$
+
+Do đó $N$ có thể là bất kỳ số nguyên nào lớn hơn $\frac{20}{\varepsilon}$. Số như thế luôn tồn tại: ở Chương 1 ta đã thấy không có số thực nào lớn hơn tất cả các số nguyên. Và với mỗi $n$ từ $N$ trở đi, phân số $\frac{20}{n}$ chỉ bằng hoặc nhỏ hơn lúc ở $N$. Nhờ vậy các ngọn đèn ở yên trong dải.
+
+![Hình 3. Khoảng cách nhỏ hơn thì dải hẹp hơn và ngày muộn hơn. Quy tắc tìm ngày vẫn là một.](figs/03-vi.svg)
+
+Quy tắc này hơn hẳn một cái bảng bốn dòng, hay bốn nghìn dòng. Bảng chỉ cho biết đến giờ Oliver vẫn thua. Quy tắc thì cho biết cậu không thể thắng, vì câu trả lời đã có sẵn trước khi cậu kịp tìm một sợi tóc mảnh hơn. Chỉ quy tắc mới là một **chứng minh**.
+
+Bây giờ có thể định nghĩa chữ "đi về" được rồi. Số 20 là **giới hạn** của dãy, và dãy **hội tụ** về 20, khi với mỗi $\varepsilon$ đều có một ngày $N$ như thế. Người ta viết
+
+$$a_n\to20.$$
+
+Hãy để ý điều mà định nghĩa không nói. Không ngọn đèn nào bắt buộc phải treo ở mét 20, và quả thật chẳng ngọn nào treo ở đó. Câu hỏi đầu chương là: làm sao đến gần mãi được mà không có bước cuối cùng? Lời đánh cược trả lời câu hỏi ấy. Người ta không đòi bước cuối cùng. Người ta chỉ đòi một ngày, hết lần này đến lần khác, cho mỗi khoảng cách mà ai đó có thể nêu ra.
+
+::: {.verse}
+**Oliver rửa bát**
+
+| Tôi đưa chiếc ủng lên bàn,
+| Bà nêu ngày sáu bảy, nhàn như không.
+| Tôi đem sợi tóc đo xong,
+| Ngày xa mấy kiếp vẫn trong lịch này.
+|
+| Mỏng rồi còn mỏng nữa đây,
+| Muộn rồi còn muộn, một ngày lại ra.
+| Đòi gần mấy cũng thua bà,
+| Tôi ngồi rửa bát, trôi hoa hết rồi.
 :::
 
-Một hạt anh túc rộng chừng một mi-li-mét. Đặt trên kệ thì chẳng ai trông thấy, trừ phi có người để nó lên một cái đĩa con, và bà chủ quán đã để nó lên một cái đĩa con.
+## Trả lời kiểu lười vẫn đúng
 
-Đó là vật cuối cùng trên kệ. Bên trái nó là một hạt cải, một hạt đậu lăng, một hạt đậu Hà Lan, một hạt phỉ, một quả óc chó, một quả trứng, một cái bánh con và một ổ bánh mì to. Tất cả đều đã cứng như đá, trừ quả trứng, vì Chủ nhật nào bà chủ quán cũng thay quả mới. Euclid ngồi dưới kệ, ngước nhìn quả trứng một cách vô cùng kính trọng.
+Lúc nào rảnh tay, bà chủ quán cũng vào chơi. Bà không đủ kiên nhẫn với phân số. Chiếc ủng, cái thìa hay sợi tóc, bà đều đáp như nhau: ngày một triệu. Và lần nào bà cũng thắng.
 
-"Cái nào cũng bằng nửa cái đứng trước," Alice nói. Cô đang đặt thước lên quả óc chó. "Mà ở đây còn ghi ngày này."
+Tấm thẻ đòi một ngày mà từ đó trở đi đèn luôn ở gần đến thế. Tấm thẻ không đòi ngày sớm nhất. Nếu ngày 501 đúng thì ngày một triệu cũng đúng. Điều này đỡ cho ta rất nhiều khi gặp một dãy rắc rối. Trên sông còn một luồng nước cũ hơn, ở đó đèn $n$ treo tại
 
-Đúng thế. Trên mép kệ, dưới mỗi vật, có người đã ghi một ngày bằng nét bút chì mảnh. Dưới ổ bánh mì là một ngày thứ Bảy giữa tháng Tư. Dưới cái bánh con là thứ Bảy tuần sau đó, dưới quả trứng là tuần sau nữa. Cứ thế, tuần này sang tuần khác, đến tận cái đĩa con.
+$$b_n=\frac{30n+10}{n+2}\ \text{ mét:}\qquad13{,}3;\quad17{,}5;\quad20;\quad21{,}7;\quad\ldots$$
 
-"Hôm ấy là tối cuối cùng của tháng Mười một," bà chủ quán kể. "Người khách ngồi đúng chỗ giáo sư đang ngồi, và không ăn gì cả. 'Tôi đang trên đường,' người khách nói, 'và tôi càng lúc càng gần.' Tôi bảo càng lúc càng gần thì rẻ quá. Ông em rể tôi cũng càng lúc càng gần đến ngày trả nợ đấy. Gần *bao nhiêu* cơ? 'Bà cứ nói đi,' người khách bảo, 'rồi tôi sẽ nói từ ngày nào trở đi tôi luôn ở gần hơn thế.' Thế là tôi nói: một ổ bánh mì. Từ đây đến đây." Bà giơ hai tay cho họ xem ổ bánh dài chừng nào. "Người khách viết ngay cái ngày tháng Tư ấy xuống, chẳng nghĩ ngợi gì. Thế là tôi nói: một cái bánh con."
+Bà Palsev nói dãy này đi về 30. Đèn $n$ còn cách đó bao xa?
 
-"Và thế là thêm một tuần," Alice nói.
+$$30-\frac{30n+10}{n+2}=\frac{30n+60-30n-10}{n+2}=\frac{50}{n+2}.$$
 
-"Lần nào cũng vậy. Ai nói ra một thứ mà bên kia có ngày cho nó là thua, và phải viết tên mình lên tường. Giao kèo là thế. Đến hạt anh túc thì tôi đi ngủ."
+Đến đây ta được phép lười. Bỏ số 2 dưới mẫu đi thì phân số lớn lên, nên khoảng cách nhỏ hơn $\frac{50}{n}$. Muốn $\frac{50}{n}$ nhỏ hơn 1 mét, chỉ cần $n$ lớn hơn 50, vậy ngày 51 là một câu trả lời. Ngày sớm nhất thật ra là 49, nhưng nói sớm được hai ngày thì cũng chẳng ai trả thêm tiền cho bà Palsev.
 
-"Nhưng gần *cái gì* mới được chứ?" giáo sư hỏi.
+![Hình 4. Ở luồng nước cũ, với khoảng cách một mét, mọi ngày từ 49 trở đi đều là câu trả lời đúng. Phép tính kiểu lười cho ngày 51, còn bà chủ quán nói một triệu.](figs/04-vi.svg)
 
-"Người khách không hề nói gần cái gì," bà chủ quán đáp. "Tôi tức là tức chỗ ấy."
+Ba bước ấy dùng được cho rất nhiều dãy: viết khoảng cách ra, thay bằng một biểu thức lớn hơn nhưng đơn giản hơn, rồi đọc ra ngày.
 
-![Hình 1. Cái kệ trong quán trọ. Vật nào cũng dài bằng nửa vật đứng trước nó, và vật cuối cùng nằm trên một cái đĩa con.](figs/1-shelf.svg)
+## Dãy đèn chỉ thỉnh thoảng mới đúng
 
-## Dư ra một mét
+Oliver muốn thấy phe Người Đi Bộ thua một lần. Cậu bèn chọn nhánh bắc trong truyện trước, nơi đèn nhảy qua nhảy lại: 12, 28, 12, 28, .... Dãy này có đi về 28 không? "Đèn 2 ở đúng đó," cậu nói, "đèn 4 cũng thế, đèn 1000 cũng thế." Quả vậy. Hết lần này đến lần khác lại có đèn treo ở mét 28, khoảng cách bằng 0.
 
-Bác Palsev đặt tách cà phê xuống bàn. Nghe tiếng tách cũng biết là nó muốn đi làm rồi.
+Rồi cậu nêu một mét, và bà Palsev không có ngày nào để đáp. Bà chọn ngày nào thì sau đó vẫn còn một ngọn đèn số lẻ treo ở mét 12, cách xa 16 mét. Chữ quan trọng trên tấm thẻ là chữ "luôn". Ghé qua một nơi vô số lần thì chưa đủ. Đèn phải ở lại đó.
 
-"Tôi không có thì giờ cho hạt anh túc," bác nói. "Thuyền tôi cần mười mét nước sâu, mà luồng trên kia rộng mười hai mét. Tức là mỗi bên dư ra một mét. Tôi muốn buộc tay lái ở vạch hai mươi rồi ngồi uống cà phê. Từ sợi thừng nào trở đi thì tôi buộc được?"
+![Hình 5. Dãy đèn nhảy. Trong hai ngọn liền nhau, dải quanh 28 chỉ giữ được một, còn dải quanh 20 không giữ được ngọn nào.](figs/05-vi.svg)
 
-"Từ sợi số 8 ạ," Oliver nói. "Từ đấy trở đi đèn nào cũng ở gần hai mươi."
+| Nơi thử | Khoảng cách tới đèn 1, 3, 5, ... | Khoảng cách tới đèn 2, 4, 6, ... | Oliver nêu số này là thắng |
+|---|---|---|---|
+| 28 | 16 | 0 | 1 |
+| 20 | 8 | 8 | 8 |
+| 14 | 2 | 14 | 8 |
 
-"Ở sợi số 8 đèn treo tại mười bảy mét rưỡi. Vậy là tôi lệch hai mét rưỡi, và thư từ sẽ nằm trên bãi cát chờ mùa xuân."
+Có nơi nào chịu được không? Mốc 12 và mốc 28 cách nhau 16 mét. Đứng ở đâu thì quãng đến 12 và quãng đến 28 cộng lại cũng ít nhất là 16 mét. Vậy một trong hai quãng ít nhất là 8. Nếu Oliver nêu 8 mét thì dù chọn nơi nào, trong hai ngọn đèn liền nhau vẫn có ít nhất một ngọn không gần được đến thế. Dãy này không có giới hạn, và người ta nói dãy **phân kỳ**.
 
-"Ý cháu là kha khá gần ạ."
+## Mặt sau tấm thẻ
 
-"Tôi không buộc tay lái vào chữ *kha khá* được," bác Palsev nói.
+Thắng được một ván, Oliver đâm ra cao hứng. Cậu gỡ cái khung xuống và lật lại. Sao lúc nào cậu cũng phải nói trước? "Bác nói ngày đi," cậu bảo bà Palsev, "rồi cháu mới nói gần bao nhiêu. Một ngày dùng được cho tất cả!"
 
-Alice không nói gì. Cô đang viết. Ngọn đèn số $n$ lệch đi hai mươi chia cho $n$, khi thì sang bên này, khi thì sang bên kia. Ở sợi thừng số 20, đó là đúng một mét.
+Bà nói ngày 1000. Đèn hôm ấy cách mốc 20 đúng 2 xentimét. Oliver nói một xentimét, và thắng. Bà nói ngày một triệu. Đèn hôm ấy cách 0,02 milimét. Cậu nói một nửa của số đó, và lại thắng. Với bất cứ ngày nào trên lịch cậu cũng sẽ thắng. Chỉ cần ngọn đèn còn cách mốc 20 một chút thôi, thì một nửa chút ấy đủ để Oliver thắng.
 
-"Thế thì xước sơn," bác Palsev nói.
+![Hình 6. Thứ tự ngược. Ngày được nói trước, rồi Oliver nêu một nửa khoảng cách còn lại.](figs/06-vi.svg)
 
-"Vậy là từ sợi số 21," Alice nói. "Tất cả các ngọn. Hai mươi phần hai mươi mốt thì bé hơn một, và sau đấy chỉ có bé đi thôi."
+Thế là cậu đã chứng tỏ được rằng đèn không đi về 20 chăng? Không phải. Cậu đã chơi một trò khác. Muốn thắng ở mặt này của tấm thẻ, từ một ngày nào đó trở đi mọi ngọn đèn phải treo đúng ở mét 20. Đó sẽ là một bước cuối cùng, mà con sông thì không có bước ấy.
 
-"Tốt," bác Palsev nói rồi đi tìm đôi ủng. "*Thế* mới là câu trả lời."
+| Nói trước, nói sau | Đèn phải làm gì | $20+\frac{20}{n}$ |
+|---|---|---|
+| khoảng cách trước, ngày sau | đến gần như người ta đòi, rồi ở lại | thắng |
+| ngày trước, khoảng cách sau | từ ngày ấy treo đúng tại chỗ | thua |
 
-"Nhưng sao lại là hai mươi?" bà chủ quán hỏi. Bà đã ngồi xuống cạnh bàn, và mắt bà sáng lên. "Tôi thì tôi chọn mười chín. Tôi cưới ngày mười chín. Nếu cho tôi hai mét thì từ sợi số 21 của cháu trở đi, đèn cũng ở gần mười chín cả. Vậy là chúng đi về mười chín. Nào, bây giờ *cháu* nói gần bao nhiêu, còn bà nói sợi thừng."
+Vẫn hai câu hỏi ấy, đổi thứ tự thì thành một câu hỏi khác. Đây là lỗi hay gặp nhất khi nói về giới hạn, và Người Đi Bộ đã biết trước. Ở mặt sau tấm thẻ có một dòng chữ nhỏ mà suốt bốn mươi năm chưa vị khách nào đọc: *Nhầm mặt rồi. Bát đĩa ở trong bếp.*
 
-Chuyện hai mét thì đúng thật. Alice nhìn các con số của mình một lúc.
+## Con đường đã đi
 
-"Nửa mét ạ," cô nói.
+![Hình 7. Đường đi của lời đánh cược, từ khoảng cách được nêu ra đến chữ "giới hạn".](figs/07-vi.svg)
 
-Bà chủ quán cầm lấy bút chì. Từ sợi số 41 trở đi, ngọn nào cũng cách hai mươi chưa đến nửa mét. Nhưng mười chín cách hai mươi trọn một mét, nên từ đấy trở đi chẳng còn ngọn nào cách mười chín dưới nửa mét. Bà đếm, bà gạch đi, rồi bà trả lại cái bút chì.
+Giờ thì câu "dãy đi về 20" đã rõ nghĩa đến mức có thể thua cược vì câu ấy. Ai đó nêu một khoảng cách, nhỏ bao nhiêu cũng được. Nếu dãy đi về 20, sẽ có một ngày mà từ đó trở đi mọi ngọn đèn đều gần hơn khoảng cách ấy. Khoảng cách được nói trước, còn ngày thì được phép tùy theo khoảng cách.
 
-"Đấy là lúc ăn sáng," bà nói. "Lúc ăn sáng thì không phải viết lên tường."
-
-![Hình 2. Cùng những ngọn đèn ấy và hai lời cá, đều là nửa mét. Bên trái cá vào hai mươi, và từ sợi 41 trở đi đèn nào cũng nằm trong. Bên phải cá vào mười chín, và cũng từ sợi ấy trở đi đèn nào cũng nằm ngoài.](figs/2-bets.svg)
-
-## Một sợi tóc
-
-"Đến lượt anh," Oliver nói. "Anh sẽ phá được. Mấy thứ bé tí là nghề của anh."
-
-Cậu đẩy chồng đĩa sang một bên. Cậu đóng vai bà chủ quán, Alice đóng vai người khách, còn đèn thì càng lúc càng gần hai mươi. Nếu cậu nói được một mức gần mà cô không có sợi thừng nào cho nó thì cô thua. Nếu không thì cậu sẽ viết tên mình lên tường, và rửa bát nữa.
-
-"Mười xăng-ti-mét," Oliver nói.
-
-"Từ sợi số 201," Alice nói.
-
-"Một xăng-ti-mét."
-
-"Từ sợi số 2.001."
-
-Oliver nhổ một sợi tóc của mình. Đau ra phết, và nó dày một phần mười mi-li-mét. Cậu đặt nó xuống bàn trước mặt em như người ta đặt xuống con át chủ bài.
-
-"Từ sợi số 200.001," Alice nói.
-
-"A ha! *Làm gì có* sợi ấy! Từ đây đến các cửa âu có 3.276 sợi thôi. Anh hỏi rồi."
-
-"Sông thì đến đấy là hết," Alice nói. "Quy tắc thì không. Mình có cá về mấy cái cọc gỗ đâu."
-
-Cái khó nằm ở đấy. Cô chẳng cần nghĩ gì cả. Cậu nói gì thì cô lấy hai mươi chia cho cái ấy, rồi lấy con số ngay sau. Cậu có nói đến mùa hè thì cô cũng cứ chia đến mùa hè. Oliver đứng dậy đi vòng quanh bàn. Người khách kia cũng chẳng cần nghĩ, cậu nhớ ra. *Chẳng nghĩ ngợi gì*, bà chủ quán bảo thế. Rồi cậu đứng sững lại, vì cậu đã tìm ra.
-
-"Được rồi," cậu nói chậm rãi. "Lúc nào em cũng có một sợi thừng. Nhưng mỗi lần lại là một sợi khác. Thế không công bằng. Anh muốn *một* sợi thôi. Em nói cho anh một sợi mà từ đấy trở đi đèn gần hơn một mét, gần hơn một xăng-ti-mét, gần hơn một sợi tóc, và gần hơn tất cả những gì anh có thể nói ra từ giờ đến già. Một sợi, một lần cho xong."
-
-Cả bàn im lặng. Alice mở miệng ra rồi lại ngậm vào.
-
-Trên dòng sông này có sợi thừng nào như thế không? Nếu không có thì ai thắng? Bạn hãy quyết định rồi hẵng đọc tiếp, và nhớ nhìn kỹ từng chữ trong lời đánh cược.
-
-Alice xét hết sợi này đến sợi khác. Ở sợi số 201 đèn vẫn còn lệch gần mười xăng-ti-mét. Ở sợi số 200.001 nó vẫn còn lệch gần một sợi tóc. "Em nói sợi nào thì đèn ở đấy cũng không treo đúng vạch hai mươi," cô nói. "Chẳng ngọn nào treo đúng cả. Nên nó lệch đi một tí, và anh sẽ bảo: *một nửa cái tí ấy*. Không có sợi nào như thế đâu."
-
-"Vậy là anh thắng!" Oliver reo lên.
-
-Cậu reo to đến nỗi quả trứng lăn đi một chút. Không ai nói gì. Giáo sư đã tháo kính ra. Ông không nhìn Oliver mà nhìn bức tường.
-
-"Ông viết câu này lên bảng bốn mươi năm rồi," ông nói. "Viết liền một dòng. Vậy mà ông chưa bao giờ để ý là trong đó có hai người. Ai nói trước hả Oliver?"
-
-Oliver đọc lại. *Cứ nói gần bao nhiêu, tôi sẽ nói từ ngày nào.*
-
-Bạn trước, rồi mới đến tôi.
-
-Người khách chưa bao giờ hứa một ngày dùng được cho mọi thứ. Alice cũng chưa bao giờ hứa một sợi thừng như thế. Cậu đã đòi một thứ không có trong lời cá, và cậu không được nhận nó, mà như vậy thì đâu phải là thắng. Còn trong chính lời cá thì lần nào cô cũng có câu trả lời.
-
-"Chơi ăn gian," cậu nói. Nhưng cậu nói rất khẽ, và chẳng có gì gian cả.
-
-::: {.play #rope-bet}
-![](figs/play-still.svg)
-
-**Bạn là người khách.** Oliver nói gần bao nhiêu, còn bạn nói từ sợi thừng nào trở đi mọi ngọn đèn đều gần như thế. Rồi cậu đi tìm một ngọn đèn ở phía sau sợi của bạn mà lại nằm ngoài dải xanh. Không cần phải là sợi đầu tiên dùng được. Sợi xa hơn cũng thắng. Trong vài lượt, đèn không đi về chỗ được cá, và khi ấy câu trả lời đúng là không có sợi nào. Trên giấy, một người viết quy tắc của một hàng cùng với một chỗ, người kia nói gần bao nhiêu. Trả lời đúng ba lần liền thì đổi vai.
-:::
+Oliver lau khô tay. Ngoài cửa sổ vọng vào tiếng một ban kèn đồng, rồi một lát sau lại có tiếng ban kèn thứ hai, từ quãng bờ phía dưới. Hai bến đang cùng đợi thuyền thư, và bến nào cũng đã thắng cược về con thuyền. Một dãy có thể đi về hai nơi được không?
 
 ## Bí mật toán học
 
-Chữ "gần" chưa làm được việc gì khi chưa có ai gắn cho nó một con số. Trong toán học, con số ấy tên là $\varepsilon$, đọc là "ép-xi-lon". Đó là điều người thứ nhất nói. Sợi thừng tên là $N$, và đó là điều người thứ hai trả lời.
+> Dãy $(a_n)$ **hội tụ** về số $L$ khi với mọi $\varepsilon>0$, tồn tại một chỉ số $N$ sao cho
+>
+> $$|a_n-L|<\varepsilon\qquad\text{với mọi }n\ge N.$$
+>
+> Khi đó $L$ là một **giới hạn** của dãy, và ta viết $a_n\to L$.
+>
+> Dãy không hội tụ về số nào cả thì gọi là dãy **phân kỳ**.
 
-Dãy $(a_n)$ có **giới hạn** $L$ nếu
+Cách đọc ký hiệu: $|a_n-L|$ là khoảng cách giữa $a_n$ và $L$. Chữ $\varepsilon$ là khoảng cách mà người chơi thứ nhất nêu ra, và phải là số dương. $N$ là ngày mà người chơi thứ hai đáp lại. "Với mọi $n\ge N$" chính là chữ "luôn" trên tấm thẻ. Mũi tên đọc là "dần tới", hay "tiến tới".
 
-> với mỗi $\varepsilon>0$ đều có một số $N$, sao cho $|a_n-L|<\varepsilon$ với mọi $n\ge N$.
+Dải quanh $L$ kéo từ $L-\varepsilon$ đến $L+\varepsilon$. Vậy khung trên nói rằng: dải nào quanh $L$, dù hẹp đến đâu, cũng chứa mọi số hạng kể từ một chỉ số nào đó. Chỉ được phép có hữu hạn số hạng nằm ngoài.
 
-Người ta viết $a_n\to L$, và nói rằng dãy **hội tụ** về $L$. Nếu không có chỗ $L$ nào như thế, dãy **phân kỳ**.
+Thứ tự các chữ rất quan trọng: "với mọi $\varepsilon$ tồn tại $N$" cho phép $N$ tùy theo $\varepsilon$. Còn "tồn tại $N$ dùng được cho mọi $\varepsilon$" là mặt sau của tấm thẻ.
 
-Với hàng đèn trên sông, đây là câu trả lời trọn vẹn cho mọi $\varepsilon$ cùng một lúc. Ngọn đèn $a_n$ cách vạch 20 một khoảng $\dfrac{20}{n}$, và
+Sau đây là một chứng minh trọn vẹn. Khẳng định: $\frac1n\to0$. Cho $\varepsilon>0$. Chọn một số nguyên $N>\frac1\varepsilon$. Với mọi $n\ge N$, ta có $\left|\frac1n-0\right|=\frac1n\le\frac1N<\varepsilon$. Chứng minh kết thúc ở đây.
 
-$$\frac{20}{n}<\varepsilon\qquad\text{đúng khi}\qquad n>\frac{20}{\varepsilon}.$$
+## Sổ tay của Alice
 
-Vậy người thứ hai chỉ việc lấy 20 chia cho $\varepsilon$ rồi chọn một số nguyên bất kỳ lớn hơn thương ấy. Chứng minh một dãy có giới hạn chính là viết ra một công thức nấu ăn kiểu này. Bỏ vào một $\varepsilon$ thì lấy ra được một $N$, và $N$ ấy không cần phải nhỏ nhất.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Giới hạn | Cuộc cược: sợi tóc trước, ngày sau | Nói "đi về đó" mà không cần bước cuối cùng |
+| $\varepsilon$ và $N$ | Nửa bề rộng của dải, và ngày dải bắt đầu giữ được đèn | Viết lời đánh cược bằng chữ cái |
+| Chứng minh | Quy tắc trả lời xong trước khi món đồ được đặt lên bàn | Thắng mọi khoảng cách cùng một lúc |
+| $N$ muộn hơn vẫn đúng | Ngày một triệu của bà chủ quán | Được ước lượng đơn giản và rộng tay |
+| Chữ "luôn" | Dải chỉ giữ được một trong hai ngọn liền nhau | Thấy rằng ghé qua thì chưa đủ |
+| Thứ tự hai câu hỏi | Mặt sau tấm thẻ | Khỏi lỡ miệng đòi một bước cuối cùng |
 
-![Hình 3. Ba dải, cho một mét, nửa mét và mười xăng-ti-mét, dải nào cũng được vẽ rộng như nhau. Mỗi dải có sợi thừng riêng của nó.](figs/3-ropes.svg)
+## Thử nghĩ xem
 
-| Oliver nói $\varepsilon$ | 1 m | 0,5 m | 0,1 m | 0,01 m | 0,0001 m |
-|---|---|---|---|---|---|
-| Alice nói $N$ | 21 | 41 | 201 | 2.001 | 200.001 |
+1. Có một dãy mà đèn nào cũng treo đúng ở mét 7. Dãy ấy có giới hạn không? Người chơi thứ hai sẽ đáp thế nào?
+2. Oliver viết một chương trình xét đèn 1 đến đèn 50 của dãy đèn nhảy và hỏi: "Từ ngày nào trở đi thì đèn cách 28 dưới 1 mét?" Máy trả lời: từ ngày 50. Sai ở đâu?
+3. Trong một dãy đi về 20, có phải đèn sau luôn gần 20 hơn đèn trước không?
 
-Oliver thua ở chỗ thứ tự của hai nửa câu. "Với mỗi $\varepsilon$ đều có một $N$" cho phép $N$ đợi nghe $\varepsilon$ đã. "Có một $N$ dùng cho mọi $\varepsilon$" thì đòi hỏi hơn nhiều. Nó đòi mọi ngọn đèn từ sợi $N$ trở đi phải treo đúng tại $L$. Nhánh đông sau quán trọ làm được việc ấy. Dòng sông chính thì không, vậy mà nó vẫn có giới hạn.
-
-Còn muốn chỉ ra rằng một hàng *không* đi về $L$ thì chỉ cần một $\varepsilon$ chọn khéo, một $\varepsilon$ mà không sợi thừng nào cứu được. Alice chỉ cần có nửa mét.
-
-## Câu đố
-
-1. Đèn của một hàng treo ở $a_n=\dfrac{3n+1}{n+2}$. Có người cá vào chỗ 3 và nói một phần trăm. Từ sợi thừng nào trở đi mọi ngọn đèn đều gần hơn thế?
-2. Nhánh tây có đèn ở 10, 30, 10, 30, mãi mãi. Có người cá vào chỗ 20, vì nó ở chính giữa. Bạn sẽ nói gần bao nhiêu? Hàng ấy có đi về một chỗ nào khác không?
-3. "Ngọn nào cũng gần 20 hơn ngọn đứng trước, vậy hàng đèn đi về 20." Hãy treo một hàng đèn làm cho nửa đầu của câu này đúng và nửa sau sai.
-
-::: answers
-**1.** Ngọn đèn cách 3 một khoảng $3-\dfrac{3n+1}{n+2}=\dfrac{5}{n+2}$. Khoảng này bé hơn $\dfrac1{100}$ khi $n+2>500$. Vậy sợi đầu tiên dùng được là 499, và sợi nào sau đó cũng là câu trả lời đúng. **2.** Hãy nói mười mét, hoặc bất cứ số nào nhỏ hơn. Không ngọn nào cách 20 dưới mười mét. Đổi sang chỗ khác cũng vô ích. Chỗ nào cũng cách ít nhất một trong hai vạch 10 và 30 từ mười mét trở lên, mà cả hai vạch ấy đều trở lại sau mọi sợi thừng. Dãy này phân kỳ. **3.** Chẳng hạn $21+\dfrac1n$. Đèn treo ở 22; 21,5; 21,33; 21,25, và ngọn nào cũng gần 20 hơn ngọn đứng trước. Nhưng bạn cứ nói một mét, và chẳng sợi thừng nào cứu được. "Càng lúc càng gần" là việc ông em rể của bà chủ quán vẫn làm.
+::: {.answers}
+**Lời giải.** 1. Có, giới hạn là 7. Mọi khoảng cách đều bằng 0, nên ngày 1 trả lời được cho mọi $\varepsilon$. 2. Đèn 50 treo ở mét 28 và là đèn cuối cùng mà chương trình nhìn thấy. Câu "từ ngày 50 trở đi" chỉ được thử trên một ngọn đèn. Định nghĩa nói về mọi ngọn đèn phía sau, mà không chương trình nào xem hết được chúng. 3. Không. Hãy treo các đèn lẻ ở $20+\frac1n$ và các đèn chẵn ở $20+\frac2n$. Đèn 3 cách mốc $\frac13$ mét, đèn 4 cách $\frac12$ mét, tức là lùi ra một chút. Dù vậy khoảng cách nào cũng không quá $\frac2n$, và dãy vẫn đi về 20.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai treo được đèn chính xác đến một sợi tóc, và cũng chẳng hoa tiêu nào cần thế. Gió đã đẩy đèn trên thừng đi hơn một xăng-ti-mét rồi. Lời cá nói về quy tắc, và ở đó thì gần bao nhiêu cũng có nghĩa. Lời cá theo ngày như ở trên tường còn khác một điểm nữa. Giữa hai sợi thừng thì chẳng có gì, nhưng giữa hai ngày lại có một đêm, và người khách đi cả ban đêm. Với những thứ thay đổi ở mọi khoảnh khắc, ta cần đúng lời cá này, nhưng thay sợi thừng bằng một số thực. Chuyện ấy sẽ đến sau, trong chính tập này. Còn hạt anh túc thật thì cũng có hạt to hơn, có hạt nhỏ hơn một mi-li-mét.
+**Những bóng ma.** Suốt một thời gian dài, người ta tính toán với những lượng thay đổi "đang biến mất" mà không có lời cược rõ ràng nào đứng sau chữ ấy. Năm 1734, giám mục George Berkeley viết hẳn một cuốn sách để phản đối. Ông không nói các kết quả là sai. Ông nói chẳng ai biết những lượng đang biến mất ấy là gì: không phải số hữu hạn, không phải số nhỏ vô cùng, mà cũng không phải là không có gì. "Hay ta nên gọi chúng là bóng ma của những lượng đã khuất?" ông hỏi. Định nghĩa trong truyện này không có bóng ma nào. Định nghĩa chỉ cần một khoảng cách, một ngày, và mọi ngày sau đó.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "George Berkeley", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-Họ đi lúc giữa trưa. Bà chủ quán đứng trên cầu tàu với một cái giỏ. Trong giỏ là bánh mì kẹp cho năm người ăn trong một tuần, và trong lúc buộc cái giỏ xuống sàn thuyền, bà cứ ngân nga gì đó trong miệng. Bà đặt ra bài ấy hồi tháng Mười hai, vào những đêm không ngủ được.
+**Nhỏ tùy theo ý muốn.** Năm 1821, Augustin-Louis Cauchy cho in các bài giảng của ông ở trường École Polytechnique tại Paris. Trong đó, giới hạn là một giá trị cố định mà một biến số tiến lại gần, để rốt cuộc chỉ còn khác giá trị ấy "ít đến mức nào tùy theo ý muốn". Có người muốn, và biến số phải chiều theo: như thế đã rất gần với cuộc cược của chúng ta. Nhưng có lời hay rồi vẫn có thể trượt chân. Cũng trong cuốn sách ấy, Cauchy đưa ra một chứng minh sai về tổng vô hạn các hàm số, và về sau Niels Henrik Abel tìm được một ví dụ bác bỏ.
 
-::: verse
-| Người nêu gần, kẻ nêu thừng,
-| từ đây đèn cứ ở chừng ấy thôi.
-| Gần hơn nữa? Cứ kêu đòi,
-| tôi xin nói tiếp một nơi bắt đầu.
-| Đừng đòi thừng trước mà sầu,
-| chưa nghe gần mấy, biết đâu mà tìm.
-| Mỗi lần một sợi, cứ tin,
-| chẳng đâu một sợi cho nghìn lần sau.
-:::
-
-"Cháu chưa viết tên lên tường," Oliver nói.
-
-"Bức tường đợi được," bà chủ quán nói. "Cháu có biết vì sao cháu thua không?"
-
-"Vì Alice biết làm tính chia ạ."
-
-"Thế thì cứ để nó đợi thêm ít lâu nữa," bà nói, rồi đưa cho cậu một chiếc phong bì bé tí. "Của cái đĩa con đấy. Trong bếp bà còn cả một lọ. Biết đâu cháu lại nghĩ ra thứ gì bé hơn."
-
-Cậu cất phong bì vào cái túi có lá thư. Hai người thủy thủ chống sào đẩy thuyền ra, trái, phải, trái, phải, dọc theo nhánh đông. Quán trọ thành một đốm đỏ, rồi một đốm hồng, rồi chỉ còn sương mù.
-
-Suốt hai mươi sợi thừng cậu không nói gì. Trời lạnh. Alice đưa cho cậu một cái bánh, và cậu lắc đầu. Từ hồi cậu lên ba đến giờ mới lại có chuyện ấy. Đến sợi thừng số 21 của hàng đèn dài, bác Palsev rút trong áo dầu ra một đoạn dây, buộc tay lái ở vạch hai mươi, rồi rót cà phê cho mình.
-
-Trời gần tối hẳn thì họ buộc thuyền nghỉ đêm vào một cái cọc cao giữa nơi đồng không mông quạnh. Hai người thủy thủ mỗi người cầm một cái búa đi lên bờ. Một lát sau nghe có tiếng búa, nhưng tiếng búa lại vọng về từ hai chỗ khác nhau.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Bé đến mức nào tùy ý**
-
-Năm 1821, Augustin-Louis Cauchy in cuốn *Cours d'Analyse*, soạn từ những bài giảng của ông ở Trường Bách khoa Paris. Trong đó ông nói giới hạn là gì. Dịch ra tiếng Việt, đại ý là: khi các giá trị lần lượt gán cho cùng một biến tiến mãi về một giá trị cố định, đến mức cuối cùng chỉ khác nó một lượng bé bao nhiêu tùy ta muốn, thì giá trị cố định ấy được gọi là giới hạn của tất cả các giá trị kia. Trong câu này không có $\varepsilon$, cũng không có $N$. Nhưng có một người đang "muốn", và chữ "cuối cùng" chính là sợi thừng. Cả lời đánh cược nằm trong đó, viết bằng lời.
-
-*Nguồn: "Cauchy's Calculus", MacTutor History of Mathematics, Đại học St Andrews.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Chữ cái của sự sai**
-
-Vì sao "gần bao nhiêu" lại mang tên $\varepsilon$? Nhà sử học Judith Grabiner chỉ ra rằng đó là chữ cái đầu của từ tiếng Pháp *erreur*, nghĩa là sai số. Trong một số công trình về xác suất, Cauchy đã dùng $\varepsilon$ để chỉ sai số. Người ta đo một thứ, tính một thứ, và $\varepsilon$ là mức có thể sai. Grabiner thấy thú vị ở chỗ ký hiệu của sự sai nay đã thành ký hiệu của sự chính xác. Vì ai nói được mỗi sai số sẽ bé đến đâu, và từ đâu trở đi, thì người ấy đã nói một điều chính xác.
-
-*Nguồn: J. V. Grabiner, "Who Gave You the Epsilon? Cauchy and the Origins of Rigorous Calculus", American Mathematical Monthly 90, 1983, trang 185 đến 194.*
-:::
-
-::: links
-**Truyện sau:** 2.3, *Không thể cập hai bến*. Hai người thủy thủ đóng hai tấm ván cầu cho một con thuyền, và ai cũng thề là mình đúng.
-
-**Quay lại:** 2.1, *Những ngọn đèn dọc luồng nước*, nơi họ tìm ra hàng 40; 10; 26,7; 15 và quy tắc của nó.
-
-**Bưu thiếp từ ga F1** (Vương quốc Vì Sao): *"Oliver thân mến, mỗi người khách đều có một cái giường. Đó là một quán trọ. Có một cái giường cho mọi người khách. Đó là một cái giường rất chật. Edmund & Sons, chi nhánh Ngã Tư."*
-
-**Trong Math3 Handbook:** N1, mục 2.2, định nghĩa `def:sequence-limit` và `def:convergent-sequence`, ví dụ `ex:seq-limit-proofs`, lỗi thường gặp `pit:seq-quantifier-order`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Cauchy's Calculus", MacTutor History of Mathematics Archive, University of St Andrews.*
