@@ -1,234 +1,189 @@
 ---
 title: The Tower Read from the Top
+form: 2
+quote: "The upper floors I leave to people who like stairs."
+by: "The mouse behind the skirting board"
 ---
 
-::: sofar
-**The story so far.** The worn wheels of the chimes had 67 and 29 teeth. Oliver and Alice found it with two strips of brass and what was left over of them, and the tower of the two numbers is 2, 3, 4, 2. But the plate for 67 is on loan to the fourth hill until Friday. Now it is Tuesday, day 44, and at six the chimes are to play a song for a baby.
+There is a mouse in Urradom's workshop, and it has a taste for paper with numbers on it. It is also lazy. The tower of the two old wheels hung on the wall from the ceiling to the floor, and the mouse did not climb. In the first night it ate the lowest number. In the second night it ate the number above it, for that was now the lowest, and in the third night one more.
+
+It was the tower $[2;3,4,2]$. The large wheel had $67$ teeth and the small one $29$. The roof holds the whole part of $\frac{67}{29}$, and what is left over is turned upside down for the next floor, and so on until nothing is left. On the third morning only the roof was still there.
+
+Oliver mourned for the lower floors. Alice looked at what had been left on each morning, and it had always been a tower, only a shorter one. A shorter tower is a fraction too. Urradom asked for all of them, for she had to cut wheels that day, and small wheels are cheap.
+
+What is a tower worth when its lowest floors are gone?
+
+## What the mouse left
+
+On the second morning the paper said $[2;3]$, and this is $2+\frac13=\frac73$. Wheels with $7$ and $3$ teeth would have nearly the ratio of the old pair, although three teeth are hardly a wheel. Here are all the mornings, the latest first. The last line is the tower that nobody had eaten yet.
+
+| What is left | Fraction | As a decimal | Distance from $\frac{67}{29}$ |
+|---|---:|---:|---:|
+| $[2]$ | $\frac21$ | $2$ | $0.31034$ |
+| $[2;3]$ | $\frac73$ | $2.33333$ | $0.02299$ |
+| $[2;3,4]$ | $\frac{30}{13}$ | $2.30769$ | $0.00265$ |
+| $[2;3,4,2]$ | $\frac{67}{29}$ | $2.31034$ | $0$ |
+
+The upper floors carry nearly everything. Without the lowest floor the fraction changes by less than three thousandths, and wheels with $30$ and $13$ teeth need fewer than half as many cuts. The fractions that one gets from the upper floors of a tower are called its **convergents**, because they run together towards its number. One writes the convergent that stops at floor $n$ as $\frac{p_n}{q_n}$, and the roof is floor $0$. So $\frac{p_0}{q_0}=\frac21$, $\frac{p_1}{q_1}=\frac73$ and $\frac{p_2}{q_2}=\frac{30}{13}$.
+
+![Figure 1. Four towers. The mouse eats from below, and each shorter tower is a fraction as well.](figs/01-en.svg)
+
+![Figure 2. The distance from the true ratio 67/29. The bar of 30/13 is so short that it looks like a line, and 67/29 has none.](figs/02-en.svg)
+
+Look at the third column. The first convergent is too small, the second is too large, the third is too small again. We shall soon see why this must be so.
+
+## A rule that does not go down to the cellar
+
+To work out a tower, one begins on its lowest floor and climbs. If somebody then hangs one more floor under it, everything has to be done again from the new cellar. Oliver had done it four times, and he no longer blamed the mouse.
+
+There is a quicker way, and it goes from the top to the bottom like the tower itself. Write down the floors in a row. To get the next numerator, the number above the line, multiply the new floor by the last numerator, and add the numerator before that. With the denominators, the numbers below the line, do the same.
+
+| Floor | | | $2$ | $3$ | $4$ | $2$ |
+|---|---:|---:|---:|---:|---:|---:|
+| $p$ | $0$ | $1$ | $2$ | $7$ | $30$ | $67$ |
+| $q$ | $1$ | $0$ | $1$ | $3$ | $13$ | $29$ |
+
+For the floor with the number $4$ the rule gives $4\cdot7+2=30$ above and $4\cdot3+1=13$ below. For the last floor, which has a $2$, it gives $2\cdot30+7=67$ and $2\cdot13+3=29$. The two columns on the left, $0,1$ and $1,0$, are there so that the rule has something to hold on to at the start. They make the roof come out right: $2\cdot1+0=2$ and $2\cdot0+1=1$.
+
+![Figure 3. The rule at work: the new floor times the last number, plus the number before it.](figs/03-en.svg)
+
+## Why the rule is right
+
+Cut a hole in the tower. Leave the two upper floors as they are, and hang under them one single number $t$, which stands for all that is below:
+
+$$2+\frac{1}{\displaystyle 3+\frac{1}{t}}$$
+
+Work it out in two steps. First $3+\frac1t=\frac{3t+1}{t}$. Turned over, this is $\frac{t}{3t+1}$. Then
+
+$$2+\frac{t}{3t+1}=\frac{2(3t+1)+t}{3t+1}=\frac{7t+2}{3t+1}.$$
+
+Look at the numbers that have come out. The $7$ and the $3$ are the last convergent, and the $2$ and the $1$ are the one before it. The upper floors know nothing about $t$, and yet they already say what to do with it: times the last, plus the one before the last.
+
+Now put something in the hole. If $t$ is $4$, we get $\frac{7\cdot4+2}{3\cdot4+1}=\frac{30}{13}$, and this is the rule. If a $2$ hangs under the $4$, then $t$ is $4+\frac12=\frac92$, and the same formula gives $\frac{67}{29}$, the whole tower.
+
+The next step works in the same way. Move the hole one floor down, so that $4+\frac1t$ stands where there was $4$. Multiply out, and then multiply above and below by $t$:
+
+$$\frac{7\left(4+\frac1t\right)+2}{3\left(4+\frac1t\right)+1}=\frac{30+\frac7t}{13+\frac3t}=\frac{30t+7}{13t+3}.$$
+
+Again there stand the last convergent, $30$ and $13$, times $t$, and the one before, $7$ and $3$, is added. Nothing in this step depends on the numbers $2$, $3$ and $4$. With other floors there are other numbers and the same step, so the rule holds on every floor of every tower.
+
+![Figure 4. The tower with a hole. All that hangs below the 3 is one number t.](figs/04-en.svg)
+
+::: {.verse}
+**The Mouse and the Tower**
+
+| A mouse ate the two, and it came for the four,
+|     And Oliver sat down to weep.
+| "Don't cry," said the tower. "There's less near the floor,
+|     But most of my worth I still keep.
+|
+| Thirty by thirteen is what you had left
+|     When only the two had been eaten,
+| And, seeing how little it lost by the theft,
+|     A tower like that is not beaten."
 :::
 
-"Sixty-six," said Urradom. "For sixty-six I've got a plate. And the small one with twenty-nine is finished. Sixty-six and sixty-seven are almost the same."
+## Neighbours miss each other by one tooth
 
-She had slept badly. One could see it by the magnifying glass, which sat on the back of her head.
+Take two neighbours in the row, for example $\frac{7}{3}$ and $\frac{30}{13}$, and multiply crosswise: $30\cdot3=90$ and $7\cdot13=91$. The two products differ by $1$. With the next pair it is the same, $67\cdot13=871$ and $30\cdot29=870$. And with the first pair, $7\cdot1=7$ and $2\cdot3=6$.
 
-"How long would that be right?" asked Alice.
+| Neighbours | Crosswise | Difference |
+|---|---|---:|
+| $\frac21$ and $\frac73$ | $7\cdot1-2\cdot3$ | $+1$ |
+| $\frac73$ and $\frac{30}{13}$ | $30\cdot3-7\cdot13$ | $-1$ |
+| $\frac{30}{13}$ and $\frac{67}{29}$ | $67\cdot13-30\cdot29$ | $+1$ |
 
-The large wheel of the chimes turns once in an hour. Alice took a pencil and made sixty-six teeth out of sixty-seven. In each hour one tooth was missing, and after twenty-nine hours these were twenty-nine teeth, and that was the whole small wheel. By Friday at six the chimes would be more than an hour late.
+It comes from the rule. Write $30$ as $4\cdot7+2$ and $13$ as $4\cdot3+1$. Then
 
-"At seven the soup is on the tables here," said the apprentice. "Then nobody hears the song."
+$$30\cdot3-7\cdot13=(4\cdot7+2)\cdot3-7\cdot(4\cdot3+1).$$
 
-"A quarter of an hour, then," said Urradom. "No more. Until Friday I can live with a quarter of an hour. And I want small wheels, with thick teeth. A hundred teeth I can't cut before six o'clock, and I still have to drink a coffee."
+The part $4\cdot7\cdot3$ stands on both sides and goes away. What remains is $2\cdot3-7\cdot1$, and this is the difference of the pair before, with the opposite sign. The $4$ has dropped out altogether. So whatever numbers stand on the floors, each pair has the difference of the pair before with the opposite sign. It starts with $1$, and so it can never be anything but $1$ or $-1$.
 
-So they looked for two small numbers that were almost 67 and 29. On the bench lay the paper with the tower.
+What is this good for? For three things.
 
-## Not down to the cellar
+*The neighbours are near.* To subtract fractions, one brings them to the same denominator, and the crosswise products appear above the line:
 
-$$\frac{67}{29}=2+\dfrac{1}{3+\dfrac{1}{4+\dfrac{1}{2}}}$$
+$$\frac73-\frac{30}{13}=\frac{7\cdot13-30\cdot3}{3\cdot13}=\frac{1}{39}.$$
 
-"How large is the thing right at the bottom?" asked the apprentice. He had his chin on the bench, so his eyes were as high as the last floor.
+The next two differ by $\frac1{13\cdot29}=\frac1{377}$. Two different fractions with these denominators can't be nearer to each other, for above the line there is a whole number, and it is not $0$. The denominators grow, so the steps get smaller. And because the sign changes each time, the row goes up, then down, then up.
 
-"Tiny," said Oliver. "It's a bit of a bit of a bit."
+*No convergent can be made shorter.* If a whole number went into $30$ and into $13$, it would go into $30\cdot3-7\cdot13$ too, and that is $-1$. Only $1$ goes into $-1$. So numerator and denominator are always **coprime**, that is, their only common divisor is $1$.
 
-"Then I wouldn't go down there," said the apprentice. "I never go down to the cellar if I only have to fetch something small."
+*An equation is solved before one asks.* Urradom has put the two wheels together. She turns the large one, and only in full turns. After how many turns does the small wheel stand exactly one tooth further than at the start? After $x$ turns, $67x$ teeth of the large wheel have gone by. The small wheel has made $y$ full turns and one tooth more, if $67x=29y+1$. The table has the answer already, in its last two columns: $x=13$ and $y=30$.
 
-The professor put down his cup. "Say that again," he said. But the apprentice had turned red, and he said nothing any more that morning.
+![Figure 5. After 13 turns of the large wheel, 871 teeth have gone by. That is 30 turns of the small wheel and one tooth.](figs/05-en.svg)
 
-They cut the tower off. If one stays right under the roof, only the 2 is left. That was the pair of the apprentice, two to one, and everybody knew how that had ended. With one floor more it was
+There are more answers, and one finds them by adding full rounds. After $29$ more turns of the large wheel and $67$ more of the small one, everything stands as before. So $(42,97)$ is an answer too, and $(71,164)$.
 
-$$2+\frac13=\frac73$$
+One condition is necessary. The two numbers of teeth must be coprime. With $134$ and $58$ teeth, both even, only an even number of teeth can go by, and no number of turns gives a surplus of one.
 
-"Seven teeth and three," said Urradom. "I can cut that while I'm drinking." She drank. "How wrong is it?"
+## The road so far
 
-Oliver calculated. By Friday the chimes would be forty-three minutes early.
+![Figure 6. From the mouse to an equation that is solved without a search.](figs/06-en.svg)
 
-"One floor more," said Urradom.
+The upper floors decide nearly everything, and each lower floor corrects them a little less. Two convergents that follow each other are enough to make the next one.
 
-![Figure 1. The same tower four times, and each time one goes down one floor further. Under it stands the fraction that comes out.](figs/1-floors.svg)
+::: {.verse}
+**The Rule**
 
-## Oliver on the stairs
-
-Now with a tower one has to begin at the bottom. That is the trouble with it. Oliver began with the 4, made a quarter of it, put it to the 3, turned that over and put it to the 2.
-
-$$\begin{aligned}3+\frac14&=\frac{13}4\\2+\frac4{13}&=\frac{30}{13}\end{aligned}$$
-
-"Thirty and thirteen," he said, and wiped his forehead.
-
-"And one floor more?" asked Urradom. "Just so that I know."
-
-"Then I have to begin again," said Oliver. "Now the bottom is somewhere else."
-
-He rubbed everything out. The rubber went back and forth, and the cat sneezed. He began with the 2, made a half of it, put it to the 4, turned it over. It was the third time now, and each time he had to carry everything up again from the bottom.
-
-"And if there were twenty floors?" asked the apprentice. He had recovered.
-
-Oliver did not answer. He sharpened his pencil, though it was sharp.
-
-Alice was not looking at the pencil at all. She was looking at the paper beside it, on which the finished fractions stood, one after the other, as Oliver had shouted them out. Over each of them she had written the floor that was new.
-
-| New floor | 2 | 3 | 4 |
-|---|---|---|---|
-| Large wheel | 2 | 7 | 30 |
-| Small wheel | 1 | 3 | 13 |
-
-"Oliver," she said slowly, "I don't think you have to go down there at all."
-
-Look at the table yourself before you read on. The last column has 30 and 13. Can you make them from the 4 and from what stands to the left of them, without a single fraction? And if you can, what comes in the next column, under the floor 2?
-
-## Four times the last one
-
-"Four sevens are twenty-eight," said Alice. "And two is thirty. And the two stands there as well! Right in front of the seven."
-
-"That's chance," said Oliver.
-
-"Then below. Four threes are twelve. And one is thirteen. The one is there too." She was talking faster now. "Four times the last one, plus the one before. For the top and for the bottom. Next comes the floor two. So two thirties are sixty, and seven are sixty-seven. And two thirteens and three are..."
-
-"Twenty-nine," said the apprentice, and he looked at the small wheel, which lay shining on the bench.
-
-Nobody had been in the cellar. And yet it was the right one, down to the last tooth.
-
-![Figure 2. Floor times the last number, plus the one before it. 4 times 7 and 2 is 30, and 4 times 3 and 1 is 13.](figs/2-machine.svg)
-
-"It works," said Urradom. "Good. I'll take it."
-
-"I won't," said Oliver. He had the pencil behind his ear, and his ears were red. "I've climbed those stairs three times. I want to know *why* I needn't have."
-
-That was only fair. For a while nothing was heard but four hundred wheels.
-
-"What did you do when the floor 4 came?" asked Alice. "Before that there was a 3 at the bottom. And then?"
-
-"Then it was no longer 3. It was 3 and a quarter."
-
-"And otherwise?"
-
-"Otherwise it's all as before." Oliver took the pencil out from behind his ear. "It's the same tower. Only at the bottom there's three and a quarter now instead of three. So I can take the seven, and wherever there's a 3 in it, I put three and a quarter. Seven was three twos and one. So now it's three and a quarter twos and one."
-
-"Seven and a half," said Alice.
-
-"And below there was simply the 3. So three and a quarter. Seven and a half teeth by three and a quarter."
-
-"I don't cut quarters," said Urradom.
-
-"Four times as many of both!" shouted Oliver. "Then it's thirty and thirteen! And the four times seven is what was there before, and the two more, that comes from the quarter. Four quarters of a two are a two."
-
-He sat down on the bucket. He looked like somebody who has carried coal up for four floors and then finds the lift.
-
-## One tooth
-
-"And now, how late?" asked Urradom. She already had the plate for thirty in her hand.
-
-One can compare two pairs of wheels if one lets them run for equally long. Oliver let the large wheel turn twenty-nine times. If it has thirty teeth, then 870 teeth go by. But in the same time the small wheel ought to have turned sixty-seven times, and with thirteen teeth that makes 871.
-
-$$\begin{aligned}29\cdot30&=870\\67\cdot13&=871\end{aligned}$$
-
-"One," said Alice. "One single tooth!"
-
-"In twenty-nine hours," said Oliver. "By Friday it's two and a half teeth. That's five minutes."
-
-"Five minutes," said Urradom, as other people say "strawberries".
-
-Oliver did the same with the pair before it, thirty and thirteen against seven and three. Thirty threes are ninety, and seven thirteens are ninety-one. One. He took seven and three against two and one. Six and seven. One again.
-
-"Do they always miss each other by one tooth?" asked Alice.
-
-"The neighbours do," said Oliver. And this time it was he who said it slowly.
-
-![Figure 3. By Friday evening: with 66 and 29 teeth more than an hour late, with 7 and 3 forty-three minutes early, with 30 and 13 only five minutes late.](figs/3-late.svg)
-
-::: {.play #cellar-stairs}
-![](figs/play-still.svg)
-
-**No cellar needed.** Set the floors of a tower and watch the two rows of numbers grow. Then try to find two neighbours that miss each other by more than one tooth. On paper: write the floors in a row, put 1 and 0 in front as a start, and always calculate floor times the last number, plus the one before it.
+| The floor times the last and the one just before:
+| That's all that you need for the following floor.
+| You do it on top and you do it below,
+| And that is as much as you will have to know.
+|
+| Now multiply crosswise the last and the new:
+| They miss by a one, and they always will do.
+| A plus and a minus, a minus, a plus,
+| Too much and too little, with hardly a fuss.
 :::
+
+In the fourth night the mouse ate the roof as well, and then it slept for two days. Urradom hung up a new strip, for a number that a customer had brought. She wrote and wrote. The paper had reached the ground long ago, it went across the workshop and out at the door, and she was still writing. If a tower has no lowest floor, where does a mouse begin?
 
 ## The mathematical secret
 
-If one cuts off the tower $[a_0;a_1,a_2,\dots]$ after floor number $n$, a fraction $\frac{p_n}{q_n}$ comes out. It is called the $n$-th **convergent**. Alice's rule makes them one after the other, without a step downwards:
+> **Convergents.** For a continued fraction $[a_0;a_1,a_2,\dots]$ put
+>
+> $$\begin{gathered}p_{-2}=0,\quad p_{-1}=1,\quad q_{-2}=1,\quad q_{-1}=0,\\p_n=a_np_{n-1}+p_{n-2},\qquad q_n=a_nq_{n-1}+q_{n-2}.\end{gathered}$$
+>
+> **Theorem 1.** Then $[a_0;a_1,\dots,a_n]=\dfrac{p_n}{q_n}$. More generally, for each $t>0$,
+>
+> $$[a_0;a_1,\dots,a_{n-1},t]=\frac{t\,p_{n-1}+p_{n-2}}{t\,q_{n-1}+q_{n-2}}.$$
+>
+> **Theorem 2.** For $n\ge0$ one has $p_nq_{n-1}-p_{n-1}q_n=(-1)^{n-1}$. Therefore $\gcd(p_n,q_n)=1$, and for $n\ge1$
+>
+> $$\frac{p_n}{q_n}-\frac{p_{n-1}}{q_{n-1}}=\frac{(-1)^{n-1}}{q_nq_{n-1}}.$$
+>
+> **Application.** If $a$ and $b$ are positive and coprime, and $\frac ab$ is the last convergent $\frac{p_n}{q_n}$, then $x=(-1)^{n-1}q_{n-1}$, $y=(-1)^{n-1}p_{n-1}$ solve $ax-by=1$. All solutions are $x+bm$, $y+am$ with whole numbers $m$.
 
-$$\begin{aligned}p_n&=a_n\,p_{n-1}+p_{n-2}\\q_n&=a_n\,q_{n-1}+q_{n-2}\end{aligned}$$
+The number at the foot says which floor is meant. The places $-1$ and $-2$ are the two columns on the left of the table. The sign $(-1)^{n-1}$ means $1$ when $n$ is odd and $-1$ when $n$ is even. In Theorem 1 the $t$ is the number in the hole, and it need not be whole. The solution with a negative $x$ becomes a positive one if one adds full rounds.
 
-So that the rule also works for the first floors, one puts two columns in front of the table, a 1 over a 0 and a 0 over a 1. They are not wheels. They are only the landing on which the stairs begin.
+## Alice's notebook
 
-| Floor | | | 2 | 3 | 4 | 2 |
-|---|---|---|---|---|---|---|
-| $p$ | 0 | 1 | 2 | 7 | 30 | 67 |
-| $q$ | 1 | 0 | 1 | 3 | 13 | 29 |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Convergent | The tower above the bite of the mouse | A smaller fraction that is nearly right |
+| The rule | Floor times the last, plus the one before | To go on without a new start |
+| The number in the hole | All floors below as one number $t$ | To see why the rule holds |
+| Crosswise difference | Two wheels that miss each other by one tooth | To know how near two neighbours are |
+| Coprime | What goes into both goes into $1$ | No convergent can be made shorter |
+| $ax-by=1$ | $13$ turns, and one tooth is over | To solve it without a search |
 
-Why does it always work? If a floor $a_{n+1}$ is added, the last floor $a_n$ becomes $a_n+\frac1{a_{n+1}}$, and nothing else in the tower changes. One puts that into the rule and multiplies above and below by $a_{n+1}$. Then the rule for the next floor stands there. That is what Oliver did with three and a quarter.
+## Think about it
 
-The tooth that is missing has a rule, too. If one multiplies two neighbours crosswise, one always gets
+1. Make the table for the tower $[2;3,1,4]$. Which two whole numbers solve $43x-19y=1$?
+2. The paper says $[2;3,4,\,?]$, and the mouse has eaten the last number, but one knows that it was at least $1$. Between which two fractions does the number lie?
+3. Which tower has the smallest denominators that are possible with six floors? How do they go on?
 
-$$p_n\,q_{n-1}-p_{n-1}\,q_n=\pm1$$
-
-and the sign changes from floor to floor. For if one puts the rule for $p_n$ and $q_n$ in, the parts with $a_n$ cancel each other. What is left is the same difference one floor higher, with the opposite sign. At the top it is 1, so it is 1 everywhere, or $-1$. Two things follow from this. Two neighbours are only $\frac1{q_nq_{n-1}}$ apart. And no convergent can be made simpler, because a common divisor of $p_n$ and $q_n$ would also have to divide the 1.
-
-## Try it at home: the tower of ones
-
-Write a tower that has nothing but ones, as many as you like, and work it out from the top. The rule then says: once the last one, plus the one before. You get 1, 2, 3, 5, 8, 13, 21, and you may know them. Now take squared paper and draw a rectangle of 13 by 8 boxes. Cut off the largest square, then again the largest one from the rest, and so on. How often does each square fit? Compare it with the floors, and look at the very end. The last square fits twice. In 7.1 you can read why a floor 2 is as good as two floors 1 and 1.
-
-## Puzzles
-
-1. The hand for the moon on the clock has the tower $[12;2,1,2,2]$. Find its fractions from the top. The last one tells you how many full moons come in how many years.
-2. Somebody says that $\frac{45}{16}$ and $\frac{20}7$ are neighbours in one tower. How can you see at once that this is wrong?
-3. In a tower the last two fractions are $\frac{14}5$ and $\frac{45}{16}$. Which floor was the last one, and which fraction came before $\frac{14}5$?
-
-::: answers
-**1.** $\frac{12}1,\frac{25}2,\frac{37}3,\frac{99}8,\frac{235}{19}$. In 19 years there are 235 full moons, almost exactly. **2.** Crosswise: $45\cdot7=315$ and $20\cdot16=320$. They miss each other by 5, and neighbours miss each other by 1. **3.** 45 is three times 14 and 3 more, 16 is three times 5 and 1 more. So the floor was 3, and before it stood $\frac31$. The whole tower is $[2;1,4,3]$.
+::: {.answers}
+**Answers.** 1. The numerators are $2,7,9,43$ and the denominators $1,3,4,19$. The last two give $43\cdot4-9\cdot19=172-171=1$, so $x=4$ and $y=9$. 2. The hole $t$ is at least $1$, and the number is $\frac{30t+7}{13t+3}$. For $t=1$ it is $\frac{37}{16}$, and for a very large $t$ it comes as near to $\frac{30}{13}$ as one likes. So it lies above $\frac{30}{13}$ and is at most $\frac{37}{16}$. 3. A tower in which each floor under the roof is $1$. Then each denominator is the sum of the two before it: $1,1,2,3,5,8$. These are the numbers of Fibonacci.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The axles of the chimes are fixed to the wall. So two wheels with 30 and 13 teeth only fit there if their teeth are more than twice as wide as those of the old ones. Urradom wanted thick teeth anyway. And there is a better pair that she could still have cut, 97 and 42. It does not come from cutting off the tower, and it has 139 teeth. What "better" means when a wheel must not become too large is a question of its own, and it comes on Thursday.
+**A clock maker's tree.** Whoever builds clocks wants wheels with few teeth and a good ratio. In 1858 the German mathematician Moriz Stern found a tree in which all positive fractions grow, each one exactly once. Two years later the French clock maker Achille Brocot found the same tree independently of him. Each new fraction in it is made from two old ones: the numerators are added, and the denominators are added. If you do this with $\frac21$ and $\frac73$ in our tale, and add $\frac73$ again and again, you get $\frac94$, $\frac{16}7$, $\frac{23}{10}$ and $\frac{30}{13}$. After four steps you stand on the next convergent, and $4$ is its floor.
 
-## On the landing
+*Source: Alexander Bogomolny, "Stern-Brocot Tree", Cut the Knot.*
 
-At six the first bell rang, and then the sixth. After that it was quiet, and the people on the seventh hill looked up. In the tower something cleared its throat. Then the chimes played, and they played the whole song, from the beginning to the end, and they did not once fall down the stairs.
+**A fraction for the fourth root of two.** In 1711 Isaac Newton and Roger Cotes, who prepared the second edition of Newton's great book, argued about water that flows out of a hole. They needed the number whose fourth power is $2$. Newton offered $\frac65$, $\frac{13}{11}$ and $\frac{25}{21}$, and Cotes gave $\frac{44}{37}$. The tower begins with $[1;5,3,1,1]$, and its convergents are $1$, $\frac65$, $\frac{19}{16}$, $\frac{25}{21}$, $\frac{44}{37}$. So Newton's $\frac{13}{11}$ is not one of them: it is $[1;5,2]$, with a $2$ where the tower has a $3$. Cotes had a method that finds fractions as convergents, and one author suggests that $\frac{44}{37}$ came from it.
 
-The baby slept through it. The grandmother did not. She stood in front of the clock with the bundle on her arm, and she looked at the two brass figures that walk around it. One was called Day, and she walked on the small ring. The other was called Night, and he walked on the large one.
-
-![Figure 4. In front of the clock on Tuesday evening. Day walks on the small ring, Night on the large one.](figs/4-evening.svg)
-
-"My mother saw them stand together," she said. "Both at the top, on the noon line, on the day when the clock began. She told me about it so often. When will they do it again?"
-
-"That's quite easy," said Oliver. "One only needs the right two numbers."
-
-Urradom looked up at the figures. She pushed the magnifying glass from the back of her head to her forehead, and she did not say anything.
-
-::: verse
-| I climbed up from the cellar
-| with a bucket and a light,
-| I climbed up from the cellar
-| three times before the night.
-| Then somebody said: Look up there,
-| the last two steps will do.
-| Take one as often as it says
-| and add the other, too.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · If he had lived**
-
-"If he had lived we might have known something." Isaac Newton said this about Roger Cotes, who had helped him with the second edition of his *Principia*. Cotes died in 1716, when he was 33 years old. He had published only one paper, the *Logometria* of 1714. In it he shows how to find good fractions for a number as convergents of its continued fraction. In 1711 he and Newton had written to each other about the fourth root of 2. Newton had used $\frac65$, $\frac{13}{11}$ and $\frac{25}{21}$. Cotes had $\frac{44}{37}$, and it is wrong by less than 0.00002.
-
-*Source: MacTutor History of Mathematics, "Roger Cotes".*
-:::
-
-::: card
-**How it happened · The tree of a clockmaker**
-
-From $\frac ab$ and $\frac cd$ one can make a new fraction, $\frac{a+c}{b+d}$. It always lies between the two. If one starts with $\frac01$ and $\frac10$ and always goes on like this, a tree grows on which each positive fraction hangs exactly once, and in its simplest form. Two people found it without knowing of each other: the German mathematician Moriz Stern in 1858 and the French clockmaker Achille Brocot in 1860. Alice's rule walks through this tree, and the floors say how many steps it goes in the same direction before it turns.
-
-*Source: A. Bogomolny, "Stern-Brocot Tree. Introduction", on Cut the Knot.*
-:::
-
-::: links
-**Next tale:** 7.3, *A Tower without a Last Floor*, where two brass figures have an appointment.
-
-**Look back:** T1 7.1, *What Is Left Over Is Divided Again*, for the bucket and the strips from which this tower came.
-
-**A postcard from the station C1** (Numerical Analysis): *"Dear Alice, with us nobody goes down to the cellar any more. We take the last two results and make the next one, a million times before lunch. Please bring the lift back. Edmund & Sons, Nearly Right Branch."*
-
-**In the Math3 Handbook:** T1, section 7.2, definition `def:cfr-convergent`, theorem `thm:cfr-recurrence` and proposition `prop:cfr-determinant`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Roger Cotes", MacTutor History of Mathematics Archive.*
