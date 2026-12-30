@@ -32,7 +32,7 @@ Nobody new came. Pirrakarr stood before the empty frame for a while. "So it is o
 
 | They hung a frame for someone new.
 |     The six o'clock bell rang.
-| There came a three, a three, a seven,
+| There came a seven, a three, a three,
 |     And empty it would hang,
 |
 | But Euclid, who is not a prime,
@@ -43,13 +43,13 @@ Nobody new came. Pirrakarr stood before the empty frame for a while. "So it is o
 
 ![Figure 2. The sixth year. There are three guests and no new face, for one of the guests came twice.](figs/02-en.svg)
 
-And the next evening somebody had to stoop in the doorway. It was 127, who is prime himself, and whom nobody had ever seen. "It goes on!" cried Pirrakarr. "Every year from now on!" In one evening he had believed *always*, and then *never*, and then *always* again. Whoever only looks can do no better.
+And the next evening somebody had to stoop in the doorway. It was 127, who is prime himself, and whom nobody had ever seen. "It goes on!" cried Pirrakarr. "Every year from now on!" In two evenings he had believed *always*, and then *never*, and then *always* again. Whoever only looks can do no better.
 
 ## When does a guest come back?
 
 Let us ask each guest when he comes. On the first landing we walked round a dial by doubling. On the dial of 7 we go from 1 to 2, to 4 and back to 1, so 7 divides $2^n-1$ after 3 steps, after 6, after 9, and in no other year. The number of steps until the first return was called the order of 2. Here it is the year of the first visit.
 
-![Figure 3. The guests of the first twenty years. A guest who came first in year d comes again in each multiple of d. The first visit is drawn large.](figs/03-en.svg)
+![Figure 3. Six of the guests over the first twenty years. A guest who came first in year d comes again in each multiple of d. The first visit is drawn large.](figs/03-en.svg)
 
 So each guest keeps his own time. The guest 3 comes every second year, 5 every fourth, 31 every fifth. A prime is a **new face** in year $n$ if the order of 2 on its dial is exactly $n$. In year 6 we would need a prime with a walk of six steps, and none was there.
 
@@ -57,34 +57,40 @@ The first landing also told us that the order of 2 divides $p-1$. So a new face 
 
 ![Figure 4. Looking for the faces of year 11. A new face is one more than a multiple of 11, and a prime. Of the three that are left, two divide 2,047.](figs/04-en.svg)
 
-## Take away the old ones
+## Divide out the old ones
 
-One can see where a new face should be without knowing it. Take year 10. The old guests are those of the years that divide 10. Year 2 sends 3, year 5 sends 31. We take them out:
+One can see where a new face should be without knowing it. Take year 10. The old guests are those of the years that divide 10. Year 2 sends 3, year 5 sends 31. We divide them out:
 
 $$1{,}023:3:31=11$$
 
-Something is left, and here it is a new face. In year 12 the years 2, 3, 4 and 6 send guests. Each earlier year has a *share*, the part that was left over when it was its own turn: 3 for year 2, 7 for year 3, 5 for year 4, and for year 6 the second 3. What is left is the share of year 12, and this is $4{,}095:(3\cdot7\cdot5\cdot3)=13$. It works in the same way for each year.
+Something is left, and here it is a new face. What is left when the shares of all earlier years that divide $n$ are divided out is called the *share* of year $n$. So we work from the first year up. The share of year 2 is 3, of year 3 it is 7, of year 4 it is $15:3=5$, and of year 6 it is $63:(3\cdot7)=3$, the second 3. The years 2, 3, 4 and 6 divide 12, and so the share of year 12 is $4{,}095:(3\cdot7\cdot5\cdot3)=13$.
 
 | Year $n$ | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | $2^n-1$ | 63 | 127 | 255 | 511 | 1,023 | 2,047 | 4,095 |
-| Old shares taken away | 3, 7 | none | 3, 5 | 7 | 3, 31 | none | 3, 7, 5, 3 |
+| Old shares divided out | 3, 7 | none | 3, 5 | 7 | 3, 31 | none | 3, 7, 5, 3 |
 | Share of the year | 3 | 127 | 17 | 73 | 11 | 2,047 | 13 |
 | New face | none | 127 | 17 | 73 | 11 | 23, 89 | 13 |
 
-![Figure 5. The numbers of the years 6, 10 and 12 as blocks. The grey blocks are the shares of earlier years. The last block is the share of the year itself, and in year 6 there is only an old guest in it.](figs/05-en.svg)
+![Figure 5. The numbers of the years 6, 10 and 12 as blocks. The grey blocks are the shares of earlier years. The coloured block is the share of the year itself. It is orange if a new face is in it. In year 6 it is blue, for there is only an old guest in it.](figs/05-en.svg)
 
-In year 6 something is left too, namely 3. But it is an old guest. How could he get into the share of a later year? Karrdom's rule on the second landing knows it. The three sits once in $2^2-1$. If we go from year 2 to year $2\cdot3$, the exponent gets a three, so the depth grows by one. This second 3 belongs to no earlier year, and it falls into the share of year 6. The guest 7 does the same in year $3\cdot7=21$, and 5 in year $4\cdot5=20$.
+In year 6 something is left too, namely 3. But it is an old guest. How could he get into the share of a later year? Karrdom's rule on the second landing knows it. The three sits once in $2^2-1$. If we go from year 2 to year $2\cdot3$, the exponent gets a three, so the depth grows by one. This second 3 belongs to no earlier year, and it falls into the share of year 6.
 
-An old guest $p$ who first came in year $d$ can therefore slip into the share of a later year only if that year is $d$ times $p$, or $d$ times $p$ times $p$, and so on. Each time he gets in once and no more. And because $d$ divides $p-1$, all the primes in $d$ are smaller than $p$. So he is the *largest* prime factor of the year. No year has two of those, so no more than one old guest can slip in.
+Let us watch the guest 7. He first came in year 3, with one seven.
+
+1. He comes again in the years 6, 9, 12, 15 and 18. The exponent $n$ has no factor 7 there, so the depth stays one. That one seven already belongs to the share of year 3, and nothing of it is left over.
+2. In year $3\cdot7=21$ the exponent gets a factor 7, and the depth grows to two. The second seven belongs to no earlier year. So it falls into the share of year 21.
+3. The count agrees: $2^{21}-1=7\cdot7\cdot127\cdot337$. Divide out the 7 of year 3 and the 127 of year 7, and the share $7\cdot337$ is left. The old guest is in it once, and 337 is new.
+
+It is the same for each old guest $p$ who first came in year $d$. He slips in only in the years $d\cdot p$, $d\cdot p\cdot p$ and so on, and each time only once. And since $d$ divides $p-1$, all the primes in $d$ are smaller than $p$. So $p$ is the *largest* prime factor of the year. A year has only one largest prime factor, so no more than one old guest can slip in.
 
 ## Too large for one old guest
 
 Now we know what a year without a new face must look like. Its share would have to be a single old guest, the largest prime factor of $n$. In year 6 this is just what happened: the share is 3, and the largest prime factor of 6 is 3. If the share is larger than that, something else must be in it, and this can only be a new face.
 
-![Figure 6. The share of each year beside the largest prime factor of the year, up to 30. The upper scale counts doublings. Only in year 6 are the two equal.](figs/06-en.svg)
+![Figure 6. The share of each year beside the largest prime factor of the year, up to 30. The scale counts doublings, so five lines up means 32 times as much. Only in year 6 are the two equal.](figs/06-en.svg)
 
-The shares go up and down, but on the whole they shoot up, while the largest prime factor of $n$ is never larger than $n$ itself. The share of year 7 is 127 against 7. The share of year 29 is above five hundred million against 29. The smallest share after year 6 is the 11 of year 10, and there the old guest would be 5. Up to 30 the picture shows it. That the share wins in *all* later years was proved in 1886 by the Danish mathematician Bang. His estimate is long, and we take it from him on trust. All the rest we have seen for ourselves.
+The shares go up and down, but on the whole they shoot up, while the largest prime factor of $n$ is never larger than $n$ itself. The share of year 7 is 127 against 7. The share of year 29 is above five hundred million against 29. The smallest share after year 6 is the 11 of year 10, and there the old guest would be 5. Up to 30 the picture shows it. That the share wins in *all* later years was proved in 1886 by the Danish mathematician Bang. His estimate is long, and we take it from him on trust. We take one more thing on trust, namely that the old shares divide out without a remainder in every year. Up to year 30 a computer has tried both.
 
 So the wall has a law, and the law has a hole: a new face comes in each year from the second on, except in year 6.
 
@@ -113,7 +119,7 @@ The reason can be seen in the middle column. We have $a^2-b^2=(a-b)(a+b)$, and $
 ::: {.verse}
 **What Is Left**
 
-| Take off the shares of older years
+| Divide the shares of old years out
 |     And see what still is there.
 | If it is more than one old guest,
 |     There's someone on the stair.
@@ -150,7 +156,7 @@ The share of year $n$ has a name too. It is $\Phi_n(2)$, the value at 2 of the $
 | New face | A large first dot in a row | To speak of the first time a prime comes |
 | Rhythm of a guest | Dots at equal distances | To know who comes in year $n$ |
 | One more than a multiple of $n$ | 23, 67, 89 in year 11 | To look for prime factors in few places |
-| The share of a year | Grey blocks taken away | To see that something new is left |
+| The share of a year | Grey blocks divided out | To see that something new is left |
 | The old guest who comes twice | 3 with another hat | To understand the hole in year 6 |
 | The list of exceptions | The cat in the frame | To name them each time the theorem is used |
 
@@ -161,7 +167,7 @@ The share of year $n$ has a name too. It is $\Phi_n(2)$, the value at 2 of the $
 3. Find the share of year 14 and the new face. The guests of year 2 and year 7 are known.
 
 ::: {.answers}
-**Answers.** 1. $3^4-1=80=2^4\cdot5$. The earlier numbers are 2, 8 and 26, and 5 divides none of them. So 5 is new. 2. In the years 9, 18 and 27. Yes, $73=8\cdot9+1$. 3. $2^{14}-1=16{,}383$. Taking away 3 and 127 leaves 43, which is a prime and one more than $3\cdot14$.
+**Answers.** 1. $3^4-1=80=2^4\cdot5$. The earlier numbers are 2, 8 and 26, and 5 divides none of them. So 5 is new. 2. In the years 9, 18 and 27. Yes, $73=8\cdot9+1$. 3. $2^{14}-1=16{,}383$. Dividing out 3 and 127 leaves 43, which is a prime and one more than $3\cdot14$.
 :::
 
 ## History notes
@@ -170,6 +176,6 @@ The share of year $n$ has a name too. It is $\Phi_n(2)$, the value at 2 of the $
 
 *Source: L. E. Dickson, "History of the Theory of Numbers", vol. I, 1919, chapter XVI; E. W. Weisstein, "Zsigmondy Theorem", MathWorld.*
 
-**Forty-seven at the door.** In 1603 Pietro Cataldi wrote that $2^n-1$ is a prime for $n=17$, $19$, $23$, $29$, $31$ and $37$. For 17 and 19 he was right. In 1640 Pierre de Fermat showed that he was wrong about 23 and 37. For 23 one can find it with the rule of this tale. The number is $8{,}388{,}607$, but a new face must be one more than a multiple of 23. The first such numbers are 24 and 47, and 47 is a prime and divides it. One has to knock at one door only.
+**Forty-seven at the door.** In 1603 Pietro Cataldi wrote that $2^n-1$ is a prime for $n=17$, $19$, $23$, $29$, $31$ and $37$. He was right about 17, 19 and 31, and wrong about 23, 29 and 37. In 1640 Pierre de Fermat found the mistakes at 23 and 37, and in 1738 Leonhard Euler found the one at 29. For 23 one can find it with the rule of this tale. The number is $8{,}388{,}607$, but a new face must be one more than a multiple of 23. The first such numbers are 24 and 47, and 47 is a prime and divides it. One has to try one number only.
 
 *Source: C. Caldwell, "Mersenne Primes: History, Theorems and Lists", The PrimePages.*

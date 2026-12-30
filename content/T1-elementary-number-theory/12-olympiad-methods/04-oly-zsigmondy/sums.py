@@ -64,6 +64,16 @@ if __name__ == '__main__':
     assert primes_of(3**4 - 1) == [2, 2, 2, 2, 5] and new_prime(3, 1, 4)
     assert first_year(73) == 9 and [n for n in range(1, 31) if 73 in GUESTS[n]] == [9, 18, 27]
     assert SHARE[14] == 43 and 2**14 - 1 == 16383 == 3 * 127 * 43
-    # the note on Cataldi
+    # the guest 7 in year 21: one seven in the years 3 to 18, two in year 21
+    assert [GUESTS[n].count(7) for n in range(3, 22, 3)] == [1, 1, 1, 1, 1, 1, 2] and GUESTS[21] == [7, 7, 127, 337] and first_year(337) == 21
+    # the shares divide out without a remainder up to year 30
+    for n in range(2, 31):
+        rest = 2**n - 1
+        for d in (d for d in range(1, n) if n % d == 0):
+            assert rest % SHARE[d] == 0
+            rest //= SHARE[d]
+        assert rest == SHARE[n]
+    # the note on Cataldi: right for 17, 19 and 31, wrong for 23, 29 and 37
+    assert [n for n in (17, 19, 23, 29, 31, 37) if primes_of(2**n - 1) == [2**n - 1]] == [17, 19, 31]
     assert (2**23 - 1) % 47 == 0 and 47 % 23 == 1 and 2**23 - 1 == 8388607 == 47 * 178481
     print('ok')

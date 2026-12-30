@@ -9,9 +9,9 @@ TEXT = {
     'en': dict(
         year='year', new='The new one', guests='guests', first='first visit', again='comes again', none='no large dot in year 6', guest='guest',
         cand='one more than a multiple of 11', prime='prime', divides='divides 2,047', no='does not divide 2,047', notprime='not a prime',
-        old='share of an earlier year', own='share of the year', oldguest='an old guest again', face='a new face',
+        old='share of an earlier year', own='share of the year', oldguest='an old guest again', ownold='its share, an old guest', face='a new face',
         share='share of the year', large='largest prime factor of n', scale='doublings', equal='equal',
-        road=[('An empty frame', '63 brings nobody new'), ('Each has a rhythm', 'the order of 2'), ('Take away the old', 'the share of the year'),
+        road=[('An empty frame', '63 brings nobody new'), ('Each has a rhythm', 'the order of 2'), ('Divide out the old', 'the share of the year'),
               ('Who can slip in', 'one old guest, once'), ('The share is larger', 'except in year 6'), ('A law with a hole', 'use it, name the hole')],
         titles=['Four portraits with the numbers 3, 7, 5 and 31 and an empty frame for year 6, with an old man holding a hammer',
                 'The guests 7, 3 and 3 stand before a frame in which a cat sits',
@@ -23,17 +23,17 @@ TEXT = {
     'vi': dict(
         year='năm', new='Người mới', guests='khách', first='đến lần đầu', again='trở lại', none='năm 6 không có chấm to', guest='khách',
         cand='hơn một bội của 11 đúng 1', prime='số nguyên tố', divides='là ước của 2047', no='không là ước của 2047', notprime='không là số nguyên tố',
-        old='phần của năm trước', own='phần riêng của năm', oldguest='lại là khách cũ', face='gương mặt mới',
+        old='phần của năm trước', own='phần riêng của năm', oldguest='lại là khách cũ', ownold='phần riêng, khách cũ', face='gương mặt mới',
         share='phần riêng của năm', large='ước nguyên tố lớn nhất của n', scale='số lần gấp đôi', equal='bằng nhau',
-        road=[('Khung tranh trống', '63 không có ai mới'), ('Ai cũng có nhịp', 'cấp của 2'), ('Bớt khách cũ đi', 'phần riêng của năm'),
-              ('Ai lọt vào được', 'một khách cũ, một lần'), ('Phần riêng lớn hơn', 'trừ năm thứ sáu'), ('Luật có lỗ hổng', 'dùng thì kể ngoại lệ')],
+        road=[('Khung tranh trống', '63 không có ai mới'), ('Ai cũng có nhịp', 'cấp của 2'), ('Chia bỏ khách cũ', 'phần riêng của năm'),
+              ('Ai lọt vào được', 'một khách cũ, một lần'), ('Phần riêng lớn hơn', 'trừ năm thứ sáu'), ('Có một ngoại lệ', 'nhớ nêu khi dùng')],
         titles=['Bốn bức chân dung mang số 3, 7, 5, 31 và một khung trống cho năm 6, cạnh ông già cầm búa',
                 'Ba vị khách 7, 3 và 3 đứng trước khung tranh có con mèo ngồi bên trong',
                 'Các hàng chấm của khách 3, 7, 5, 31, 127 và 17 qua các năm 1 đến 20. Chấm đầu mỗi hàng được vẽ to',
                 'Các số 12, 23, 34, 45, 56, 67, 78, 89. Số nguyên tố là 23, 67, 89, trong đó 23 và 89 là ước của 2047',
                 'Các khối: 63 là 3 nhân 7 nhân 3, 1023 là 3 nhân 31 nhân 11, 4095 là 3 nhân 7 nhân 5 nhân 3 nhân 13',
                 'Các cột cho phần riêng của năm 2 đến năm 30 và các chấm cho ước nguyên tố lớn nhất. Chỉ ở năm 6 cột và chấm cao bằng nhau',
-                'Sáu bước từ khung tranh trống đến định luật có một lỗ hổng']),
+                'Sáu bước từ khung tranh trống đến quy luật có một ngoại lệ']),
 }
 COLOUR = {3: '#e7b75f', 7: '#8fb7d9', 5: '#c9a7cf', 31: '#a9c98f'}
 
@@ -142,7 +142,7 @@ def shares(t, num):
         x = 176 + len(olds) * 66
         s.cell(x, y, 58, 40, SHARE[n], ORANGE if NEW[n] else BLUE, .55 if NEW[n] else .3, bold=True)
         s.text(x + 72, y + 26, t['face'] if NEW[n] else t['oldguest'], at='start', size=16)
-    for x, colour, op, words in ((20, GREY, .28, t['old']), (330, ORANGE, .55, t['own'])):
+    for x, colour, op, words in ((20, GREY, .28, t['old']), (262, ORANGE, .55, t['own']), (460, BLUE, .3, t['ownold'])):
         s.rect(x, 218, 24, 20, colour, r=4, opacity=op)
         s.text(x + 34, 233, words, at='start', size=15)
     return s
