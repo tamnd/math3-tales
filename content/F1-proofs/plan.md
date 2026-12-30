@@ -1,134 +1,65 @@
 # Plan: The Kingdom of Why
 
-F1, 12 chapters, 82 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
+F1 has 12 chapters and 82 sections. This page is for writers. It says what each chapter is about, so that several writers can work at the same time. The chapters share the world, the people and the voice of the author's drafts. They share no plot. How to write a chapter is in [chapter.md](../../docs/chapter.md).
 
-## The wish
+The question of the volume: how can one be sure of something, so sure that no later day can change it?
 
-A letter without a name came on the last day of summer, at the end of A1: "How fast does it flow at one instant?" It has the stamp of the station N1. Oliver and Alice want to go there. There is only one line to N1, and it goes through the Kingdom of Why. Twelve gates stand across the rails. At each gate the traveller must give a new kind of reason, and then the guard punches the ticket.
+The land is the Kingdom of Why. Its gates take no money. A gate opens only for a reason, and the people here find this normal. They ask "why?" as other people say "good morning", and they wait for the answer.
 
-The kingdom has no king. Its laws are signed "Because". Nothing is wiped out there, because a reason may be needed again. This is why old chalk is still on the walls.
+## The chapters
 
-## The autumn
+| Chapter | Title | Vietnamese title | Place and main objects | Guest | What the reader can explain afterwards |
+| --- | --- | --- | --- | --- | --- |
+| 1 | The Toll House of True and False | Trạm gác Đúng và Sai | A toll box that takes sentences, a board with two lamps, signs at a crossroads | Vernaxa, the guard of the train | What a statement is, how "not", "and", "or" and "if" decide its truth, and when a chain of reasons holds |
+| 2 | A Key for Every Door | Mỗi cánh cửa một chiếc chìa | A street of doors, a bag of keys, two signed papers | Kennax, the locksmith | What "every" and "some" promise, how to say the opposite, and why their order matters |
+| 3 | The Bridge of Because | Cây cầu Bởi Vì | A gorge, and a bridge in which each plank lies on others | Ponver, the bridge builder | What a proof is, five ways to build one, and how one bad case brings a claim down |
+| 4 | The House of Boxes | Ngôi nhà của những chiếc hộp | A house that moves out, boxes, two rope rings on the floor | Quonna, the packer | What a set is, how to calculate with sets, and why not each description makes a set |
+| 5 | The Cloakroom of the Opera | Phòng gửi áo của nhà hát | Coats, hooks, tickets | Loxenn, who kept the cloakroom for fifty years | What a function is, what it can lose, and when it can be read backwards |
+| 6 | The Town That Sorted Everybody | Thị trấn thích xếp loại | Guilds, a round cake, a procession | The mayor | What a relation is, how "the same in this way" cuts a set into classes, and how an order can leave two things without a comparison |
+| 7 | The Lamp That Lights the Next | Ngọn đèn thắp ngọn đèn sau | A staircase in a cliff with a lamp on each step | The keeper of the lamps | How two small facts prove a claim for all whole numbers, and how a rule can call itself |
+| 8 | The Two Jugs | Hai chiếc bình | A yard of stones, rods, carts, two jugs | The mason | What divides what, how to find the longest common measure, and which amounts two jugs can make |
+| 9 | The Lock That Everyone May Shut | Ổ khóa ai cũng đóng được | A post office, parcels, a clock with seven hours | The postmistress | Why primes are the bricks of the numbers, how to calculate with remainders, and how a lock can be public |
+| 10 | The List of All Drums | Danh sách mọi điệu trống | A hotel without a last room, a drummer with a list | The night porter | How to compare endless collections, and why some are larger than others |
+| 11 | The City Built from Nothing | Thành phố dựng từ con số không | An empty plain, a street of houses, an account book, a rail with a gap | The clerk of the works | How whole numbers, debts and fractions are built from almost nothing, and what fractions still miss |
+| 12 | The Gate That Said No | Cánh cổng nói không | The last gate, an old proof in chalk, brass letters | The keeper of the last gate | How to read and write a proof, how proofs go wrong, and what a machine can check |
 
-One chapter is one week, and the volume is one autumn. Week 1 begins on the Monday after the last day of summer. The line closes for the winter after Saturday of week 12. The two children, Professor Abel and Euclid live in the last coach of a small train.
+The people are described in [the world](../../docs/world.md). A tale says again in a few words who its guest is. A tale needs only one guest. A guest without a name stays without one.
 
-| Week | Chapter | Name of the adventure | Where |
-| --- | --- | --- | --- |
-| 1 | 1 Statements and connectives | The Toll House of True and False | The first gate, a crossroads in the fog, and three platforms |
-| 2 | 2 Quantifiers | A Key for Every Door | A town of doors, where everybody has signed something |
-| 3 | 3 Proofs | The Bridge of Because | A gorge with a bridge that is laid plank by plank |
-| 4 | 4 Sets | The House of Boxes | A large old house that is being cleared |
-| 5 | 5 Functions | The Cloakroom of the Opera | The opera, behind the counter |
-| 6 | 6 Relations, equivalence and order | The Town That Sorted Everybody | A town of guilds, before its procession |
-| 7 | 7 Induction and recursion | The Lamp That Lights the Next | A staircase up a cliff, with a lamp on each step |
-| 8 | 8 The integers and division | The Two Jugs | The stone yard at the top of the cliff |
-| 9 | 9 Primes and congruences | The Lock That Everyone May Shut | The post office of the kingdom |
-| 10 | 10 Cardinality | The List of All Drums | A small hotel, an annex of the Hotel without End |
-| 11 | 11 From ℕ to ℚ | The City Built from Nothing | An empty plain |
-| 12 | 12 Reading and writing proofs, with Lean | The Gate That Said No | The last gate, in the first snow |
+There is no draft of the author for F1 in the repository yet. The level is that of A1 and G1, and the handbook decides what is true.
 
-## The secret of the volume
+## The doors between the chapters
 
-Somebody was here before them, a long time ago. At each gate one line of old chalk is left, always in the same hand. Each line is a good line, or half of one. Alice copies the lines into her notebook, because she thinks that she knows the hand.
+The workshop of a chapter opens the next chapter with this question.
 
-The twelve lines together are one proof. It shows that no fraction has the square 2. Professor Abel wrote it as a student, when he wanted to go to N1 himself. The last gate read it and stayed shut, because line 6 says "this is easy" and gives no reason. He went home on foot. This is why he never says that something is easy. The children learn it in 12.2 and not before.
-
-Each chapter has exactly one line of the chalk. The travellers read it, somebody makes a guess, and they go on. In 3.4 the children meet the same proof for themselves. Nobody in the tale says that the chalk is that proof, but from Chapter 7 on a reader can see it.
-
-| Chapter | The line of chalk | Where it is |
+| From | To | The question |
 | --- | --- | --- |
-| 1 | Suppose that some fraction has the square 2 | Under the toll box |
-| 2 | Then there are two whole numbers, p above and q below, not both even | On the inside of a door that opens to a wall |
-| 3 | Multiply. Then p times p is twice q times q | On the underside of a plank of the bridge |
-| 4 | So p times p is even | In the lid of the empty box |
-| 5 | Remember: not both even | On a ticket in the pocket of a coat that nobody has fetched |
-| 6 | Then p is even too. This is easy | On the wall of the guild of the bakers. Under it stands a line of dots, as if the writer had waited for applause |
-| 7 | Write p as twice r | On step 41 of the staircase |
-| 8 | Then twice q times q is four times r times r | On a block of stone that nobody could sell |
-| 9 | Divide by two. Then q times q is twice r times r | On the back of a postage stamp of the kingdom |
-| 10 | So q times q is even, and q is even by the line about p | On the wallpaper of a room at the end of a corridor |
-| 11 | Both are even, and they are not both even | On a rail, at the edge of the gap |
-| 12 | So no fraction has the square 2 | On the last gate, and under it, in brass letters: "Not yet" |
+| 1 | 2 | A sentence about one door is true or false. What about a sentence about all doors at once? |
+| 2 | 3 | One bad key catches a boaster. But how does one show that something holds for all, when all is too many to try? |
+| 3 | 4 | A proof speaks about "all these things". What is such a heap of things? |
+| 4 | 5 | Two boxes are packed. How does one say what in the one belongs to what in the other? |
+| 5 | 6 | A hook joins a coat to one number. What if one thing is joined to many, or to itself? |
+| 6 | 7 | In a row with a first member, can one light all of it by lighting the first? |
+| 7 | 8 | One can climb by one step at a time. What can one reach by steps of three and of five? |
+| 8 | 9 | Some rods can be cut in equal parts and some cannot. Which are the ones that cannot? |
+| 9 | 10 | There is no last prime. How many are they, and is every endless heap as large as every other one? |
+| 10 | 11 | They have counted the numbers. But what is a number, and who made the first one? |
+| 11 | 12 | The whole city rests on proofs. Who checks a proof? |
+| 12 | | The gate is open. The last page looks back at all the chapters |
 
-## The small window
+## What the chapters share
 
-Eight chapters end at a small window with a grille. Behind it sits a clerk of the Clockwork Notary (F4). This is the volume's picture of Lean. The clerk reads each step, says "yes" or "no", and has no opinion on anything else. The clerk never explains a "no" and never praises a "yes". The tales show a short piece of real Lean code only if a machine has checked it, and the reader can skip it without a loss. The window is in 1.6, 2.6, 3.7, 5.7, 7.7, 10.9, 11.7 and 12.4 to 12.6.
-
-## The joints
-
-A writer may invent everything between the two ends of a chapter. The ends are fixed. The last scene of a chapter happens as this table says, and the next chapter starts from there.
-
-| Chapter | It begins with | The trouble and the clock | It ends with |
-| --- | --- | --- | --- |
-| 1 | Monday. The train stops before a gate in the fog. The box at the toll house takes no coins. It takes sentences that are true or false. Oliver pays with "This sentence is false", and the box jams | The wind has turned the signs at the crossroads, and each sign is an "if" or an "or". The train to the second gate leaves from one of three platforms on Saturday at midnight, and it does not wait | Saturday night. A chain of two sound steps leads to the right platform. The clerk at the small window says "yes", and the guard punches the first hole. In the morning they see a town in which every house has more doors than windows |
-| 2 | Sunday. A locksmith has promised: "For every door there is a key." The town has paid for: "There is a key for every door." Both have signed | The locksmith's case is heard on Saturday at noon. If the locksmith loses, the shop closes, and the only person who can open the second gate is the locksmith | Saturday. The sentences differ in their order only. Both have told the truth, and the town gets a shelf with room for all the keys. The gate opens. Behind it the rails end at a gorge |
-| 3 | Monday. The builder of the bridge lays a plank only on a reason. A plank without one falls, and one hears it for a long time | The wind comes through the gorge on Saturday evening. The train must be over before that | Saturday. The bridge holds the train. On the far side a carter buys the planks that were left over. The carter works for a house that must be empty in a week and asks for hands |
-| 4 | Monday. The house has nine floors, and all things go into boxes. A box remembers what is in it and nothing else | The new owner comes on Saturday at six. Until then each thing must be in its box and each box on a list | Saturday. The list of all the lists that do not name themselves cannot be written. The firm makes a rule: a new box is filled only from a box that is already there. The last box holds 312 coats for the opera |
-| 5 | Monday. The cloakroom of the opera has 312 coats, 312 hooks and no order. The old attendant has retired and has taken the system along | The first night of the season is on Saturday. After it, everybody wants the right coat at once | Saturday night. Each coat has gone home by a rule that can be read backwards. In the queue two ladies from the next town quarrel about who stands before whom, and each is right by her own rule |
-| 6 | Monday, in the next town. Everybody here belongs to exactly one guild, and people are proud of it. Only the baker's twin has been forgotten | The procession is on Saturday. Somebody must walk first, and nobody can say who | Saturday. Not everybody can be compared, and the procession goes as a net and not as a line. It ends at the foot of a cliff with a staircase. Nobody in town has seen its top |
-| 7 | Sunday evening. The keeper of the lamps can light the first lamp. Each lamp lights the next | The snow plough comes down the cliff on Saturday night and needs the light of each step. Nobody has counted the steps | Saturday night. All the lamps burn, also those that nobody can see. At the top is a yard full of stones, and one of them is one finger too long |
-| 8 | Monday. The mason sells stones in whole lengths only. The well of the yard has two jugs, of three and of five litres, and the mortar needs exactly four | The frost comes on Saturday night. Mortar that is not in the wall by then is lost | Saturday. The wall stands. In an old tally on the wall, written in twos, is the number 3233, and a note from the post office asks the finder to come |
-| 9 | Monday. In the post office of the kingdom somebody reads all the letters. 3233 is on the lid of a box that anyone can shut and nobody can open | A letter must reach the keeper of gate 10 by Saturday, and the reader of the letters may read it and still not understand it | Saturday. 3233 is 61 times 53, and who knows this can open the box. The keeper of gate 10 answers with an invitation: a drummer will show a list of all the drum patterns in the world |
-| 10 | Sunday. The hotel is full, and they get a room. The drummer has a list. Each pattern on it goes on without end, and the drummer says that none is missing | The hotel pays a prize on Saturday night for the list, if it is complete. Gate 10 has a keyhole on each side and two keepers who do not talk to each other | Saturday. Alice has played a pattern that is not on the list. The silver key has opened the gate with the two keyholes. Behind the gate there is nothing: no road, no house, no number |
-| 11 | Monday, on an empty plain. The clerk of the works has one word, "zero", and one tool, "next" | The station needs numbers for its clock, its debts and its half fares by Saturday, when the last train passes | Saturday. The city stands and has all the fractions. The rails have a gap that is thinner than any fraction, and it is where the square is 2. The train rolls over it, and all of them have heard the wheel click |
-| 12 | Sunday. The last gate has let nobody through for years. On it is an old proof in chalk, and under it: "Not yet" | It snows. After Saturday the line is closed until spring | Saturday. They have written the missing line, and the gate opens for all three. The train stops at a wide river which steams in the cold. It is the only river that has not frozen. The river boat takes them home for the holidays, and the ticket to N1 is good for January |
-
-## The silver key
-
-It opens the gate in 10.7. The gate has a keyhole on each side. From the left, all of the left side fits into a part of the right side. From the right, all of the right side fits into a part of the left side. Then the two sides fit exactly, one to one, and the key turns in both locks at the same time. In the Kingdom of Why, two collections are the same if they can be paired off. Nobody needs the key for any other lock in this volume. In 12 Oliver tries it on the last gate, and it does not fit.
-
-## People
-
-Only the people of [the world](../../docs/world.md) go from chapter to chapter, and with them one person of this volume, the guard Vernaxa. A chapter may have at most three new people of its own, and its plan names them. The name of a new person begins with a letter of this table and is made from the roots of the land, or the person has only a trade. Search for each name before you use it.
-
-| Chapter | Letters | Chapter | Letters |
-| --- | --- | --- | --- |
-| 1 | D | 7 | I |
-| 2 | K | 8 | J |
-| 3 | P | 9 | R |
-| 4 | L, Q | 10 | Y, Z |
-| 5 | F | 11 | U |
-| 6 | G | 12 | X |
-
-**Vernaxa** is the guard of the train and punches the ticket at each gate. She is short, wears a long green coat and a whistle, and answers each "Why?" with a true reason, also when it is no help. Her wish: she has gone up to the last gate in every autumn for thirty years and has never seen the river. In 12.6 she gets off the train for the first time. A search of the web on 2026-12-29 found no person or figure with this name.
-
-The clerk at the small window has no name, because nobody asks for it in a form that the clerk accepts.
-
-The Edmund of this land sells signs. All his signs are true, and few of them help. He has a shop in 1, 4 and 9.
-
-## Objects
-
-| Object | It appears in | What the later chapters must know |
-| --- | --- | --- |
-| The ticket | 1.6 | It is long and green and has room for twelve holes. Vernaxa makes one hole in the last tale of each chapter |
-| The box of the toll house | 1.1 | It is jammed for the whole volume. In 12.2 somebody hears it click |
-| The notebook of Alice | 1.1 | One line of chalk in each chapter. The reader can put them together |
-| The two signed papers | 2.4 | "For every door a key" and "a key for every door". They are quoted when somebody mixes up an order, in 10.6 and in 12.3 |
-| The plank that fell | 3.6 | The number 40. Forty good cases and then a bad one. It comes back in 7.1, when Oliver wants to trust a pattern |
-| The empty box | 4.1 | There is only one. It fits into each other box as a part. In 11.1 it is the zero |
-| The coat that nobody fetched | 5.4 | It is too small for the professor today, and he looks at it a little too long. It goes with the train. In 12.2 it is given back |
-| The jug of five litres | 8.5 | It goes with them and is a flower vase in N1 |
-| The list of the drummer | 10.5 | N1 1.7 uses it again |
-| The gap in the rails | 11.5 | N1 begins with it. The wheel clicks |
-
-## The ladder of the volume
-
-The question is always the same: how sure is sure?
-
-| Station | What the reader sees | What it is |
-| --- | --- | --- |
-| S16 | A string and two pegs, and a reason for each step of a drawing | A proof in geometry |
-| F1 3 | A plank holds, because it lies on two planks that hold | A proof |
-| F1 12 | A gate that does not accept the word "easy" | A complete proof, and a check of it by a machine |
-| F2 | A judge who hears what was said and not what was meant | A formal language |
-| F4 | A notary that signs nothing that it has not checked | A proof assistant |
-| F13 | How high must a proof climb | The strength of proofs |
-
-A second ladder goes through Chapter 10: when are two collections the same? It starts with a pair of socks in S1 and goes on to F3.
+- **Why before how.** A tale of this volume does not only show that something holds. It shows how one becomes sure of it. The reader sees the doubt first, then the reason.
+- **A plank lies on planks.** The picture of a proof is the same everywhere: each step lies on earlier steps, on a definition or on something given. The last picture of a tale shows what lies on what.
+- **Everyday words are not the words of logic.** "Or" allows both, "if" says nothing about the other case, "some" means at least one, and "all" over nothing is true. Each time a tale meets such a word, it says what the word means here, with an example in which the everyday meaning would be wrong.
+- **One case never proves "all".** Examples help to guess and to test. A tale that shows a pattern also says what is missing.
+- **Where it breaks.** Most tales show a wrong proof or a wrong guess that looks good, and the exact place where it fails.
+- **Notation.** The handbook decides. A symbol comes after the reader has the idea, and the tale reads it aloud once in words. In this volume $0$ is a natural number.
+- **The small window.** Eight chapters have a section on Lean, a program that checks proofs. Its picture is a small window with a grille. Behind it sits a clerk who reads each step and says "yes" or "no". The clerk has no opinion, gives no praise and never says why a claim matters. A tale at the window explains the idea of the check first. It shows at most three short pieces of real code, each at most eight lines, copied without a change from the same section of the handbook, where a machine has checked them. It says what each part of the line does, so that a reader who has never seen a program can follow.
+- **Two voices about machines.** No tale says that a machine makes people unnecessary, and no tale laughs at the machine. It checks that a proof is right. It cannot know if the statement says what was meant.
 
 ## The tales
 
-The English and the Vietnamese titles are a proposal. The writer of a chapter may change them. The scene is one line, and the plan of the chapter says the rest.
+The titles and the scenes are proposals. The writer of a chapter may change them, and the plan of the chapter says the rest. A tale stands alone: if it uses an object of another tale, it says in one sentence what the object is.
 
 ### Chapter 1: The Toll House of True and False | Trạm gác Đúng và Sai
 
@@ -204,9 +135,9 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 7.1 | The First Lamp and the Next | Ngọn đèn đầu và ngọn đèn kế | Two things are needed, and Oliver has only one of them. The plank from the gorge reminds him |
-| 7.2 | The Floor with One Tile Missing | Sàn nhà thiếu một viên gạch | A landing of 8 by 8 with one hole is laid with corners of three tiles, whichever tile is missing |
-| 7.3 | Stamps of Four and Five | Con tem bốn xu và con tem năm xu | From 12 on, each postage can be made. The step looks back four lamps and not one |
+| 7.1 | The First Lamp and the Next | Ngọn đèn đầu và ngọn đèn kế | Two things are needed, and Oliver has only one of them. Lamps 1 to 40 burn, and this says nothing about lamp 41 |
+| 7.2 | The Floor with One Tile Missing | Sàn nhà thiếu một viên gạch | Two equal staircases make a rectangle and give a sum. Then a landing of 8 by 8 with one hole is laid with corners of three tiles, whichever tile is missing |
+| 7.3 | Stamps of Four and Five | Con tem bốn xu và con tem năm xu | From 12 on, each postage can be made. The step looks back four amounts and not one, so it needs four beginnings |
 | 7.4 | The Smallest Culprit | Thủ phạm nhỏ nhất | If a step were dark, one of them would be the lowest dark step, and it has a lit one below it |
 | 7.5 | The Rule That Calls Itself | Quy tắc tự gọi tên mình | A letter says "do what the letter below says, twice". Oliver copies it for each step and runs out of paper |
 | 7.6 | The Triangle on the Landing | Tam giác trên chiếu nghỉ | Each number is the sum of the two above it, and the rows open a bracket |
@@ -221,7 +152,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 8.3 | The Last Cart | Chiếc xe cuối cùng | Each load fills some carts and leaves one rest, and the rest is smaller than a cart. Also for debts |
 | 8.4 | The Longest Rod That Fits Both | Cây thước dài nhất vừa cả hai | Alice cuts the short from the long, again and again, and the last piece is the answer |
 | 8.5 | The Two Jugs | Hai chiếc bình | Jugs of 3 and 5 make each litre. Jugs of 6 and 15 never make 4, and nobody has to try |
-| 8.6 | The Tally on the Wall | Những vạch khắc trên tường | The same number in tens, in twelves and in twos, and on the wall stands 3233 |
+| 8.6 | The Tally on the Wall | Những vạch khắc trên tường | The same number in tens, in twelves and in twos, and the mason reads it off by dividing again and again |
 
 ### Chapter 9: The Lock That Everyone May Shut | Ổ khóa ai cũng đóng được
 
@@ -245,7 +176,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 10.4 | The Hundred Endless Corridors | Trăm hành lang không có cuối | Endless corridors, one for each number, and one walk that passes all the doors |
 | 10.5 | The List of All Drums | Danh sách mọi điệu trống | Alice changes the first beat of the first pattern, the second beat of the second, and plays |
 | 10.6 | The Club That Has No Room | Câu lạc bộ không có phòng | One room for each club of guests? There is a club that no room can have |
-| 10.7 | The Gate with Two Keyholes | Cánh cổng có hai lỗ khóa | Each side fits into the other, and the silver key turns |
+| 10.7 | The Gate with Two Keyholes | Cánh cổng có hai lỗ khóa | Each side fits into a part of the other. The silver key turns in both locks, and the two sides fit exactly |
 | 10.8 | The Question the Hotel Cannot Answer | Câu hỏi khách sạn không trả lời được | Is there a size between the rooms and the drums? The rules of the house do not say, and this has been proved |
 | 10.9 | The Clerk and the Endless List | Người thư ký và danh sách không cuối | A list without an end fits on half a page, if one writes the rule |
 
@@ -253,27 +184,92 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 11.1 | Nothing, and the Next | Không có gì, và cái kế tiếp | The empty box is the zero. With "next" they get a street with as many houses as they want |
+| 11.1 | Nothing, and the Next | Không có gì, và cái kế tiếp | An empty box is the zero. With "next" they get a street with as many houses as they want |
 | 11.2 | Three Plus Two, with Reasons | Ba cộng hai, có lý do hẳn hoi | On this plain, plus is not there yet. They build it, and then they must show that 3 + 2 is 2 + 3 |
 | 11.3 | The Book of Debts | Cuốn sổ nợ | "Has 2, owes 5" and "has 4, owes 7" are the same account. So the numbers below zero come in |
 | 11.4 | The Half Fare | Nửa giá vé | One of two and three of six are the same ticket, and the sums must not care which one you show |
-| 11.5 | The Gap in the Rails | Khe hở trên đường ray | Fractions on the left, fractions on the right, no last one and no first one, and the wheel clicks |
-| 11.6 | The List of Wishes | Danh sách điều ước | They write down what a line without gaps must do, and post it to N1 |
+| 11.5 | The Gap in the Rails | Khe hở trên đường ray | Fractions on the left, fractions on the right, no last one and no first one, and each wheel clicks as it rolls over the place where the square is 2 |
+| 11.6 | The List of Wishes | Danh sách điều ước | They write down what a line without gaps must do, and that is the order for a rope that another land will make |
 | 11.7 | The Clerk Has Known Them All Along | Người thư ký đã biết từ lâu | The window has all the numbers in a drawer, and they were built in the same way |
 
 ### Chapter 12: The Gate That Said No | Cánh cổng nói không
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 12.1 | How to Read a Stranger's Proof | Cách đọc lời giải của người lạ | They read the old chalk on the gate with a pencil, one step after the other, and the hand stops at line 6 |
-| 12.2 | The Word That Skips a Step | Chữ nhảy cóc một bước | "This is easy." The coat, the chalk and the professor belong together |
-| 12.3 | Six Ways to Fall off a Bridge | Sáu cách ngã khỏi cầu | Before they knock, they look for the six common faults in their own page, and Oliver has made three |
+| 12.1 | How to Read a Stranger's Proof | Cách đọc lời giải của người lạ | On the gate stands an old proof in chalk that no fraction has the square 2. They read it with a pencil, one step after the other, and the hand stops at line 6 |
+| 12.2 | The Word That Skips a Step | Chữ nhảy cóc một bước | Line 6 says "this is easy" and gives no reason, and the gate has stayed shut for it. They write the page again, for a reader who does not know them |
+| 12.3 | Six Ways to Fall off a Bridge | Sáu cách ngã khỏi cầu | Before they knock, they look for the six common faults in their own page, and Oliver has made three of them |
 | 12.4 | From Chalk to Brass | Từ phấn sang đồng | The gate reads only the language of the clerk, so each line is cast in brass |
-| 12.5 | The Drawer of Old Reasons | Ngăn kéo những lý do cũ | The missing line has been in the kingdom all the time. One must know how to ask for it |
-| 12.6 | What the Clerk Cannot Know | Điều người thư ký không thể biết | The clerk checks that the proof is right, and not that it says what you meant. The gate opens, and there is the river |
+| 12.5 | The Drawer of Old Reasons | Ngăn kéo những lý do cũ | The missing line, "if the square is even, the number is even", has long been in the drawer. One must know how to ask for it |
+| 12.6 | What the Clerk Cannot Know | Điều người thư ký không thể biết | The clerk checks that the proof is right, and not that it says what you meant. A proof can be right and prove less than its title says |
 
-## What a writer must not do
+## Vietnamese words
 
-- Nobody praises a proof for being short or clever. The gate asks if a step is there.
-- The professor does not say before 12.2 that he has been here. In 5.4 and 7.4 he may be silent for one moment too long.
-- No tale says that a machine makes people unnecessary. 12.6 says what the clerk can check and what not.
+One thing has one name in the whole volume. The words for numbers and people are those of A1.
+
+| Idea | Write |
+| --- | --- |
+| statement, truth value, true, false | mệnh đề, giá trị chân lý, đúng, sai |
+| not, and, or | phủ định, và, hoặc |
+| if p then q, implication | nếu p thì q, phép kéo theo |
+| if and only if | khi và chỉ khi |
+| converse, contrapositive | mệnh đề đảo, mệnh đề phản đảo |
+| logically equivalent | tương đương logic |
+| truth table, tautology, valid argument | bảng chân trị, hằng đúng, lập luận hợp lệ |
+| predicate, domain of a predicate | vị từ, miền của biến |
+| for all, there exists, quantifier | với mọi, tồn tại, lượng từ |
+| there is exactly one | tồn tại duy nhất, có đúng một |
+| witness | vật chứng (the thing that shows "there exists") |
+| definition, theorem, lemma, proof | định nghĩa, định lý, bổ đề, chứng minh |
+| direct proof, proof by contradiction, proof by cases | chứng minh trực tiếp, chứng minh phản chứng, chứng minh theo trường hợp |
+| counterexample | phản ví dụ |
+| set, element, subset, empty set | tập hợp, phần tử, tập con, tập rỗng |
+| union, intersection, difference, complement | hợp, giao, hiệu, phần bù |
+| power set, Cartesian product, ordered pair | tập lũy thừa, tích Descartes, cặp có thứ tự |
+| indexed family of sets | họ tập hợp đánh theo chỉ số |
+| function, domain, codomain | hàm (hàm số if it is about numbers), tập xác định, tập đích |
+| image, preimage | ảnh, tạo ảnh |
+| composition, identity, inverse function | hàm hợp, hàm đồng nhất, hàm ngược |
+| injective, surjective, bijective | đơn ánh, toàn ánh, song ánh |
+| relation | quan hệ |
+| reflexive, symmetric, antisymmetric, transitive | phản xạ, đối xứng, phản đối xứng, bắc cầu |
+| equivalence relation, equivalence class | quan hệ tương đương, lớp tương đương |
+| partition, quotient set, representative | phân hoạch, tập thương, phần tử đại diện |
+| well defined | xác định tốt (say once: the answer does not depend on the member that one asks) |
+| partial order, total order, Hasse diagram | thứ tự bộ phận, thứ tự toàn phần, biểu đồ Hasse |
+| greatest element, maximal element | phần tử lớn nhất, phần tử cực đại |
+| upper bound, least upper bound | cận trên, cận trên đúng |
+| induction, base case, induction step, induction hypothesis | quy nạp, bước cơ sở, bước quy nạp, giả thiết quy nạp |
+| strong induction, well-ordering principle | quy nạp mạnh, nguyên lý sắp thứ tự tốt |
+| recursive definition | định nghĩa đệ quy |
+| binomial coefficient, binomial theorem | hệ số nhị thức, định lý nhị thức |
+| divides, divisor, multiple | chia hết, ước, bội |
+| quotient, remainder | thương, số dư |
+| greatest common divisor, Euclidean algorithm | ước chung lớn nhất, thuật toán Euclid |
+| Bézout's identity | đẳng thức Bézout |
+| base, digit | cơ số, chữ số |
+| prime, coprime, factorization into primes | số nguyên tố, nguyên tố cùng nhau, phân tích ra thừa số nguyên tố |
+| congruent modulo n, inverse modulo n | đồng dư modulo $n$, nghịch đảo modulo $n$ |
+| Chinese remainder theorem | định lý thặng dư Trung Hoa |
+| public key, private key | khóa công khai, khóa riêng |
+| cardinality, same size | lực lượng, cùng lực lượng (cùng cỡ in the story) |
+| finite, infinite, countable, uncountable | hữu hạn, vô hạn, đếm được, không đếm được |
+| diagonal argument | lập luận đường chéo |
+| continuum hypothesis, axiom of choice | giả thuyết continuum, tiên đề chọn |
+| Peano axioms, successor | hệ tiên đề Peano, số liền sau |
+| axiom, assumption | tiên đề, giả thiết |
+
+"Hợp" is a union and "hàm hợp" is a composition, so a tale that has both writes "hợp của hai tập hợp". "Đúng" means true and also exactly, so "đúng một" needs a second look beside "đúng" and "sai". "Hàm" also means jaw, and "ảnh" also means photograph: use the joke once or avoid it. "Không" is the word for no, not and zero, so write the number as $0$ and never put "không" where a reader can take a claim for its opposite. This volume lives from "not", so read each such sentence twice.
+
+## Facts that a writer must not change
+
+- In mathematics "or" allows both, and "if p then q" is true when p is false.
+- $n^2+n+41$ is prime for each whole number $n$ from 0 to 39, and for $n = 40$ it is $41^2 = 1681$.
+- "This sentence is false" is not a statement. It is not a statement with a secret value.
+- An 8 by 8 floor with any one tile missing can be laid with corners of three tiles.
+- With stamps of 4 and 5 each amount from 12 on can be made, and 11 cannot.
+- With jugs of 3 and 5 each whole number of litres can be measured, as far as there is a vessel for it. With jugs of 6 and 15 only multiples of 3 can.
+- $3233 = 61 \cdot 53$ is a toy key. A tale says that a real key has hundreds of digits, and that nobody has proved that such a lock is safe.
+- The continuum hypothesis can be neither proved nor refuted from the usual axioms of set theory, if these axioms do not contradict each other. This is a theorem and not an opinion.
+- No tale says that Lean proves everything, or that a proof which Lean accepts has a true meaning. It accepts a proof of exactly the statement that was typed.
+- Everything that is said about a real person or a real program stands in the history notes with its source.
