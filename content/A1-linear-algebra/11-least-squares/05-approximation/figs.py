@@ -10,14 +10,14 @@ TEXT = {
     'en': dict(
         form='TELEGRAM', rate='one penny for each number', dome='round roof', wall='battlements', shapes=('board 1', 'slope x', 'bowl x²'), mix='mixture',
         true='the roof', five='best at the five dots: 1.08 − 1.07x²', whole='best over the whole width: 1.03 − 0.74x²', gap='gap 0.29',
-        rest='Together they pull nowhere.', waves=['1 wave', '2 waves', '3 waves'], left='squares left', many=['3 waves', '25 waves'], horn='horn', place='place t', height='height',
+        rest='Together they pull nowhere.', up='height: sin t', right='to the right: cos t', waves=['1 wave', '2 waves', '3 waves'], left='squares left', many=['3 waves', '25 waves'], horn='horns', place='place t', height='height',
         quick='quick wave sin 3t', slow='slow wave −sin t', turn=['0', '¼', '½', '¾', '1 turn'],
         road=[('A curve', 'measured at some places'), ('A column', 'one number per place'), ('Shapes', 'columns too'),
               ('Least squares', 'the amounts'), ('Right angles', 'each amount alone'), ('A few numbers', 'a penny each')],
         titles=['The observatory with a dome, a telescope and a wall with battlements, beside a telegram form with three empty boxes',
                 'A flat line times 1.08, a slanted line times 0 and a parabola times -1.07 give a round roof',
                 'A half circle with five dots. One parabola passes near the dots and is low at the shoulders, the other follows the circle but ends 0.29 above the ground',
-                'Twelve equal arrows pull outwards from the rim of a circle, with a child at each',
+                'Twelve equal arrows pull outwards from the rim of a circle, with a child at each. For one child the height above the middle and the distance to the right are drawn',
                 'Three pictures of the wall with twelve dots and the sum of one, two and three waves. The squares left are 2.05, 0.71 and 0',
                 'The wall with the sum of 3 waves and of 25 waves. Beside the jumps the sum rises above the wall in both',
                 'The waves sin 3t and -sin t cross each other at the four places of looking, with the values 0, -1, 0, 1',
@@ -25,17 +25,17 @@ TEXT = {
     'vi': dict(
         form='ĐIỆN TÍN', rate='mỗi con số một xu', dome='mái vòm', wall='tường răng lược', shapes=('tấm ván 1', 'con dốc x', 'cái bát x²'), mix='hỗn hợp',
         true='mái vòm', five='tốt nhất ở năm chấm: 1,08 − 1,07x²', whole='tốt nhất trên cả bề rộng: 1,03 − 0,74x²', gap='hở 0,29',
-        rest='Cộng lại, không kéo về đâu cả.', waves=['1 sóng', '2 sóng', '3 sóng'], left='bình phương còn lại', many=['3 sóng', '25 sóng'], horn='sừng', place='chỗ đo t', height='chiều cao',
+        rest='Cộng lại, không kéo về đâu cả.', up='độ cao: sin t', right='sang phải: cos t', waves=['1 sóng', '2 sóng', '3 sóng'], left='tổng bình phương còn lại', many=['3 sóng', '25 sóng'], horn='cặp sừng', place='điểm đo t', height='chiều cao',
         quick='sóng nhanh sin 3t', slow='sóng chậm −sin t', turn=['0', '¼', '½', '¾', '1 vòng'],
-        road=[('Đường cong', 'đo ở vài chỗ'), ('Một cột', 'mỗi chỗ một số'), ('Các hình', 'cũng là các cột'),
+        road=[('Đường cong', 'đo ở vài điểm'), ('Một cột', 'mỗi điểm một số'), ('Các hình', 'cũng là các cột'),
               ('Bình phương tối thiểu', 'cho các lượng'), ('Vuông góc', 'tìm riêng từng lượng'), ('Vài con số', 'mỗi số một xu')],
-        titles=['Đài quan sát có mái vòm, ống kính và tường răng lược, bên cạnh tờ điện tín có ba ô trống',
+        titles=['Đài thiên văn có mái vòm, kính thiên văn và tường răng lược, bên cạnh tờ điện tín có ba ô trống',
                 'Một đường ngang nhân 1,08, một đường xiên nhân 0 và một parabol nhân -1,07 cho một mái vòm',
                 'Nửa đường tròn với năm chấm. Một parabol đi sát các chấm nhưng thấp ở hai vai, parabol kia theo sát đường tròn nhưng kết thúc cao hơn mặt đất 0,29',
-                'Mười hai mũi tên bằng nhau kéo ra ngoài từ vành một đường tròn, mỗi mũi tên có một đứa trẻ',
+                'Mười hai mũi tên bằng nhau kéo ra ngoài từ vành một đường tròn, mỗi mũi tên có một đứa trẻ. Với một đứa trẻ, độ cao so với tâm và khoảng cách sang phải được vẽ rõ',
                 'Ba hình bức tường với mười hai chấm và tổng của một, hai và ba sóng. Bình phương còn lại là 2,05; 0,71 và 0',
                 'Bức tường với tổng của 3 sóng và của 25 sóng. Cạnh bậc nhảy, tổng nào cũng vọt cao hơn tường',
-                'Hai sóng sin 3t và -sin t gặp nhau ở bốn chỗ nhìn, với các giá trị 0, -1, 0, 1',
+                'Hai sóng sin 3t và -sin t gặp nhau ở bốn lần nhìn, với các giá trị 0, -1, 0, 1',
                 'Sáu bước từ một đường cong đến vài con số']),
 }
 
@@ -119,11 +119,19 @@ def pulls(t, num):
     s.ring(x0, y0, r - 9, r - 9, SAND, 3, '')
     for a in TIMES:
         c, d = cos(a), sin(a)
-        s.line(x0, y0, x0 + r * c, y0 - r * d, GREY, 1)
         s.arrow(x0 + (r + 14) * c, y0 - (r + 14) * d, x0 + (r + 62) * c, y0 - (r + 62) * d, ORANGE, 4)
         s.dot(x0 + (r + 10) * c, y0 - (r + 10) * d, BLUE, 8)
+    # one child: the height above the middle and the distance to the right
+    c, d = r * cos(TIMES[1]), r * sin(TIMES[1])
+    s.line(x0 - r, y0, x0 + r, y0, GREY, 1.2)
+    s.line(x0, y0, x0 + c, y0 - d, GREY, 1.2, '4 4')
+    s.line(x0, y0, x0 + c, y0, INK, 5)
+    s.line(x0 + c, y0, x0 + c, y0 - d, BLUE, 5)
     s.dot(x0, y0, INK, 6)
-    s.text(420, 168, t['rest'], at='start', bold=True, size=16)
+    for y, colour, word in ((120, BLUE, t['up']), (152, INK, t['right'])):
+        s.line(420, y - 5, 450, y - 5, colour, 5)
+        s.text(462, y, word, at='start', size=16)
+    s.text(420, 212, t['rest'], at='start', bold=True, size=16)
     return s
 
 
@@ -155,8 +163,9 @@ def horns(t, num):
         s.line(x0, 160 - 85 * 1.18, x0 + 145, 160 - 85 * 1.18, GREY, 1.2, '4 4')
         s.text(x0 - (12 if i else 6), 160 - 85 * 1.18 + 2, num(1.18), at='end', size=14)
         s.text(x0 - 6, 160 - 85 + 8, 1, at='end', size=14)
-        s.ring(x0 + (24 if i == 0 else 6), 160 - 85 * 1.14, 13, 13, BLUE, 2, '')
-        s.text(x0 + (44 if i == 0 else 24), 160 - 85 * 1.14 - 14, t['horn'], BLUE, at='start', size=15, bold=True)
+        for x in ((24, 121) if i == 0 else (6, 139)):
+            s.ring(x0 + x, 160 - 85 * 1.14, 13, 13, BLUE, 2, '')
+        s.text(x0 + 72, 160 - 85 * 1.14 - 14, t['horn'], BLUE, size=15, bold=True)
     return s
 
 
