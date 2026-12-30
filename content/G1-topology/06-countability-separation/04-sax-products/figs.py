@@ -7,27 +7,27 @@ from sums import GROUPS, MOMENT, NOTES, QS, side, turn
 DASH = 'stroke-dasharray="7 6"'
 TEXT = {
     'en': dict(
-        houses='houses X', moments='moments Y', stamp='the stamp U × V', now='today', later='in 40 years', page1='page m of the houses', page2='page n of the moments',
-        roof='the clock on the roof', office='the other clock', only='only (3, −3) is on L', line='L', close='much closer', yes='yes', no='no', corner='the pair of a = 0.25', square='a common stamp in U_A and V_B',
+        houses='houses (X)', moments='moments (Y)', stamp='the stamp U × V', now='today', later='in 40 years', page1='page m of the houses', page2='page n of the moments',
+        roof='the clock on the roof', office='the other clock', only='only (3, −3) is on L', line='L', close='much closer', yes='yes', no='no', window='[3, 4) × [−3, −2)', corner='the pair of a = 0.25', square='in the band of A, outside the band of B',
         beach='the beach', water='over the water', door='the door',
         road=[('A stamp', 'open districts of pairs'), ('One difference', 'Hausdorff passes'), ('Diagonals', 'one book for all pairs'), ('Closed parts only', 'normal and Lindelöf'), ('Two clocks', 'a line of hermits'), ('Too few notes', 'some fence is missing')],
         titles=['A plane with houses to the right and moments upwards. A dashed rectangle stands over the interval U and beside the interval V, with one pair in it',
                 'The same house at two moments, each moment in its own dashed strip along the whole street',
                 'A table of page pairs with the numbers 1 to 15 along the diagonals. The pair 3 and 2 has the number 8',
                 'The falling line L with dashed squares above and to the right of three of its points. Each square meets L only in its lower left corner. The square of 3 is large',
-                'Left: the line L with the groups A and B and three representatives. Right: the square of the moment 0.25 with the representative at 0.3 and -0.2 inside',
+                'Left: the line L with the groups A and B, a band along each group, and four representatives. Right: the square of the moment 0.25 with the representative at 0.3 and -0.2 inside',
                 'Six boxes joined by arrows: a stamp, one difference, diagonals, closed parts only, two clocks, too few notes',
                 'A half plane over a beach. Two houses have round ponds that touch the beach at their doors, and a point over the water has two small circles around it']),
     'vi': dict(
-        houses='các ngôi nhà X', moments='các thời điểm Y', stamp='con dấu U × V', now='hôm nay', later='40 năm nữa', page1='trang m của các ngôi nhà', page2='trang n của các thời điểm',
-        roof='đồng hồ trên nóc', office='đồng hồ kia', only='chỉ (3; −3) nằm trên L', line='L', close='nhìn thật gần', yes='có', no='không', corner='cặp của a = 0,25', square='con dấu chung trong U_A và V_B',
+        houses='nhà (X)', moments='thời điểm (Y)', stamp='con dấu U × V', now='hôm nay', later='40 năm nữa', page1='trang m của các ngôi nhà', page2='trang n của các thời điểm',
+        roof='đồng hồ trên nóc', office='đồng hồ kia', only='chỉ (3; −3) nằm trên L', line='L', close='nhìn thật gần', yes='có', no='không', window='[3; 4) × [−3; −2)', corner='cặp của a = 0,25', square='trong dải của A, ngoài dải của B',
         beach='bờ biển', water='trên mặt nước', door='cửa nhà',
         road=[('Con dấu', 'khu mở của các cặp'), ('Khác một chỗ', 'Hausdorff truyền được'), ('Đường chéo', 'một cuốn cho mọi cặp'), ('Chỉ phần đóng', 'chuẩn tắc và Lindelöf'), ('Hai đồng hồ', 'một hàng ẩn sĩ'), ('Thiếu tờ khai', 'thiếu một hàng rào')],
         titles=['Mặt phẳng có các ngôi nhà theo chiều ngang và các thời điểm theo chiều dọc. Hình chữ nhật nét đứt đứng trên khoảng U và cạnh khoảng V, trong đó có một cặp',
                 'Cùng một ngôi nhà ở hai thời điểm, mỗi thời điểm nằm trong một dải nét đứt dài bằng cả con phố',
                 'Bảng các cặp trang với các số từ 1 đến 15 theo đường chéo. Cặp 3 và 2 mang số 8',
                 'Đường thẳng L dốc xuống với những hình vuông ở phía trên bên phải ba điểm của nó. Mỗi hình vuông chỉ gặp L ở góc dưới bên trái. Hình vuông của số 3 là lớn nhất',
-                'Bên trái: đường thẳng L với hai nhóm A, B và ba người đại diện. Bên phải: hình vuông của thời điểm 0,25 chứa người đại diện ở 0,3 và -0,2',
+                'Bên trái: đường thẳng L với hai nhóm A, B, mỗi nhóm một dải dọc theo nó, và bốn người đại diện. Bên phải: hình vuông của thời điểm 0,25 chứa người đại diện ở 0,3 và -0,2',
                 'Sáu ô nối bằng mũi tên: con dấu, khác một chỗ, đường chéo, chỉ phần đóng, hai đồng hồ, thiếu tờ khai',
                 'Nửa mặt phẳng phía trên bờ biển. Hai ngôi nhà có những mặt hồ tròn chạm bờ ở cửa nhà, một điểm trên mặt nước có hai vòng tròn nhỏ quanh nó']),
 }
@@ -150,33 +150,40 @@ def clocks(t, num):
         s.dot(*at(m, -m), ORANGE if m == MOMENT else BLUE, 7 if m == MOMENT else 4.5)
     x, y = at(MOMENT, -MOMENT)
     s.text(x - 14, y + 20, f'({MOMENT}, −{MOMENT})' if t['yes'] == 'yes' else f'({MOMENT}; −{MOMENT})', at='end', bold=True)
-    s.text(x + u + 14, y - u / 2 + 5, '[3, 4) × [−3, −2)', at='start', bold=True, size=15)
+    s.text(x + u + 14, y - u / 2 + 5, t['window'], at='start', bold=True, size=15)
     s.text(x + u + 14, y - u / 2 + 28, t['only'], at='start', size=15)
     return s
 
 
 def note(t, num):
     s = Sheet(700, 372)
-    x0, y0, u = 50, 60, 150
+    x0, y0, u = 40, 52, 122
 
     def at(a, b):
         return x0 + u * a, y0 - u * b
-    s.line(*at(-.15, .15), *at(1.72, -1.72), INK, 1.6)
-    s.text(*[v + d for v, d in zip(at(1.72, -1.72), (14, 6), strict=True)], 'L', bold=True, size=18)
-    for name, colour, shift in (('A', ORANGE, -1), ('B', BLUE, 1)):
+    s.line(*at(-.15, .15), *at(2.5, -2.5), INK, 1.6)
+    s.text(*[v + d for v, d in zip(at(2.5, -2.5), (14, 4), strict=True)], 'L', bold=True, size=18)
+    for name, colour, below in (('A', ORANGE, 5), ('B', BLUE, 12)):
         a, b = (float(v) for v in GROUPS[name])
-        d = 5 * shift
+        steps = [a + (b - a) * k / 60 for k in range(1, 60)]
+        sizes = [float(side(name, x)) for x in steps]
+        # The band of a group is the union of the stamps of its moments, drawn as one shape: the upper right corners, and back along L.
+        band = [at(a, -a), *(at(x + r, -x + r) for x, r in zip(steps, sizes, strict=True)), at(b, -b)]
+        s.poly(band, colour, opacity=.3)
         p, q = at(a, -a), at(b, -b)
-        s.line(p[0] + d, p[1] - d, q[0] + d, q[1] - d, colour, 6)
-        middle = (a + b) / 2
+        s.line(p[0] - below, p[1] + below, q[0] - below, q[1] + below, colour, 6)
+        middle = .25 if name == 'A' else 1.25
         x, y = at(middle, -middle)
-        s.text(x + (34 if shift > 0 else -34), y + (-14 if shift > 0 else 26), name, colour, bold=True, size=20)
-    names = '₁₂₃'
-    for k, (p, q) in enumerate(QS[:3]):
+        s.text(x - 36, y + 30, name, colour, bold=True, size=20)
+    names = '₁₂₃₄'
+    for k, (p, q) in enumerate(QS):
         x, y = at(float(p), float(q))
-        s.dot(x, y, INK, 5)
+        s.dot(x, y, INK, 4.5)
         answers = ', '.join(f'{n}: {t["yes"] if NOTES[n][k] else t["no"]}' for n in 'AB')
-        s.text(x + 26, y - 12, f'q{names[k]}  {answers}', at='start', size=14)
+        if k < 3:
+            s.text(x + 18, y - 8, f'q{names[k]}  {answers}', at='start', size=14)
+        else:
+            s.text(x - 34, y + 22, f'q{names[k]}  {answers}', at='end', size=14)
     a = .25
     r = float(side('A', a))
     zx, zy, size = 470, 262, 176
@@ -187,8 +194,8 @@ def note(t, num):
     s.line(zx - 36, zy - 36, zx + 36, zy + 36, INK, 1.6)
     s.dot(zx, zy, ORANGE, 7)
     q = [zx + size * (float(QS[0][0]) - a) / r, zy - size * (float(QS[0][1]) + a) / r]
-    s.dot(*q, INK, 11, 'q')
-    s.text(q[0], q[1] - 22, f'({num(.3, 1)}, −{num(.2, 1)})' if t['yes'] == 'yes' else f'({num(.3, 1)}; −{num(.2, 1)})', size=15)
+    s.dot(*q, INK, 5)
+    s.text(q[0], q[1] - 16, f'q₁ = ({num(.3, 1)}, −{num(.2, 1)})' if t['yes'] == 'yes' else f'q₁ = ({num(.3, 1)}; −{num(.2, 1)})', size=15)
     s.text(zx + 50, zy + 28, t['corner'], at='start', size=14)
     s.text(546, 330, t['square'], size=14)
     return s
