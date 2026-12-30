@@ -8,30 +8,30 @@ SHADES = ['#c9834e', '#7fa3c7', '#b9a14a', '#7fae96', '#b48bb0', '#c96f6a', '#8f
 TEXT = {
     'en': dict(
         notice=('Do not touch', 'the gaps'), hours='hours', coins='coins', before='before', after='after', noon='noon', time='hours after noon', level='level (cm)', pile='pile',
-        far='4 cm', q1='Limits from both sides?', q2='The same number?', yes='yes', no='no', r1='REMOVABLE', r2='JUMP', r3='ESSENTIAL', s1='one drop of ink', s2='a stair', s3='it trembles or runs away', bucket='a bucket',
-        road=[('Left side', 'has it a limit?'), ('Right side', 'has it a limit?'), ('Compare', 'the same number?'), ('The room', 'one of three'), ('It only rises?', 'then only jumps')],
+        far='4 cm', q1='Limits from both sides?', q2='The same number?', q3='Is the value that number?', yes='yes', no='no', r0='CONTINUOUS', s0='nothing to mend', r1='REMOVABLE', r2='JUMP', r3='ESSENTIAL', s1='one drop of ink', s2='a stair', s3='it trembles or runs away', bucket='a bucket',
+        road=[('Left side', 'has it a limit?'), ('Right side', 'has it a limit?'), ('Compare', 'the same number?'), ('The value', 'is it that number?'), ('It never sinks?', 'then only jumps')],
         titles=['Five numbered sheets on a wall. Oliver holds a brush before them, Alice looks at them. A notice hangs beside the door',
                 'A stair of prices: 2 coins up to one hour, 4 up to two, 6 up to three, 8 up to four',
                 'Two sheets. Before: a hole in the curve and a blot above it. After: the curve with a dot in its place',
                 'Two level lines at 230 and 238, and a drop at 234 at noon, 4 cm from each of them',
-                'A tree with two questions that leads to three rooms: removable, jump, essential',
+                'A tree with three questions. A no leads to one of three rooms: essential, jump, removable. Three times yes means continuous',
                 'The level of the barrel around noon. From 12 minutes before noon it is between 39 and 40, after the bucket it starts at 52',
                 'The level of the barrel through the afternoon, and at the left the jumps piled on each other',
                 'Steps of 50, 25, 12.5 and 6.25 cm at shorter and shorter intervals before two o’clock',
-                'Five steps: left side, right side, compare, the room, does it only rise']),
+                'Four steps: left side, right side, compare, the value. Below them a separate question: a curve that never sinks has only jumps']),
     'vi': dict(
-        notice=('Xin đừng chạm', 'vào khoảng hở'), hours='giờ', coins='đồng', before='trước', after='sau', noon='trưa', time='số giờ sau trưa', level='mực nước (cm)', pile='chồng',
-        far='4 cm', q1='Hai bên đều có giới hạn?', q2='Cùng một số?', yes='có', no='không', r1='BỎ ĐƯỢC', r2='BƯỚC NHẢY', r3='CỐT YẾU', s1='một giọt mực', s2='một bậc thang', s3='rung hoặc bỏ chạy', bucket='một xô nước',
-        road=[('Bên trái', 'có giới hạn không?'), ('Bên phải', 'có giới hạn không?'), ('So sánh', 'cùng một số?'), ('Vào phòng', 'một trong ba phòng'), ('Chỉ tăng?', 'thì chỉ có bước nhảy')],
+        notice=('Xin đừng chạm', 'vào khoảng hở'), hours='giờ', coins='đồng', before='trước', after='sau', noon='trưa', time='số giờ sau trưa', level='mực nước (cm)', pile='chồng sách',
+        far='4 cm', q1='Hai bên đều có giới hạn?', q2='Cùng một số?', q3='Giá trị cũng là số ấy?', yes='có', no='không', r0='LIÊN TỤC', s0='chẳng cần chữa', r1='BỎ ĐƯỢC', r2='BƯỚC NHẢY', r3='CỐT YẾU', s1='một giọt mực', s2='một bậc thang', s3='rung hoặc bỏ chạy', bucket='một xô nước',
+        road=[('Bên trái', 'có giới hạn không?'), ('Bên phải', 'có giới hạn không?'), ('So sánh', 'cùng một số?'), ('Giá trị', 'cũng là số ấy?'), ('Không bao giờ giảm?', 'thì chỉ có bước nhảy')],
         titles=['Năm tờ giấy có đánh số trên tường. Oliver cầm bút lông đứng trước, Alice đang nhìn. Cạnh cửa treo một tấm biển',
                 'Bậc thang giá tiền: 2 đồng đến hết một giờ, 4 đồng đến hết hai giờ, 6 đồng đến hết ba giờ, 8 đồng đến hết bốn giờ',
                 'Hai tờ giấy. Trước: đường cong có một lỗ và một vết mực ở phía trên. Sau: đường cong có một chấm đúng chỗ',
                 'Hai đường ngang ở 230 và 238, một giọt mực ở 234 lúc trưa, cách mỗi đường 4 cm',
-                'Cây hai câu hỏi dẫn tới ba phòng: bỏ được, bước nhảy, cốt yếu',
+                'Cây ba câu hỏi. Mỗi câu "không" dẫn tới một trong ba phòng: cốt yếu, bước nhảy, bỏ được. Ba lần "có" là liên tục',
                 'Mực nước trong thùng quanh giữa trưa. Từ 12 phút trước trưa nó nằm giữa 39 và 40, sau xô nước nó bắt đầu từ 52',
                 'Mực nước trong thùng suốt buổi chiều, và bên trái là các bước nhảy xếp chồng lên nhau',
                 'Các bậc 50; 25; 12,5 và 6,25 cm với những quãng nghỉ ngắn dần trước hai giờ',
-                'Năm bước: bên trái, bên phải, so sánh, vào phòng, có phải chỉ tăng không']),
+                'Bốn bước: bên trái, bên phải, so sánh, giá trị. Bên dưới là một câu hỏi riêng: đường cong không bao giờ giảm thì chỉ có bước nhảy']),
 }
 
 
@@ -147,31 +147,26 @@ def middle(t, num):
 
 
 def tree(t, num):
-    s = Sheet(700, 330)
-    s.rect(60, 20, 270, 50, '#fff', INK, 2, r=10)
-    s.text(195, 51, t['q1'], bold=True, size=17)
-    s.rect(60, 122, 270, 50, '#fff', INK, 2, r=10)
-    s.text(195, 153, t['q2'], bold=True, size=17)
-    s.arrow(195, 70, 195, 119, INK, 2.2)
-    s.text(207, 100, t['yes'], at='start')
-    s.arrow(330, 45, 446, 45, INK, 2.2)
-    s.text(388, 36, t['no'])
-    s.arrow(330, 147, 446, 147, INK, 2.2)
-    s.text(388, 138, t['no'])
-    s.arrow(195, 172, 195, 236, INK, 2.2)
-    s.text(207, 208, t['yes'], at='start')
-    for x, y, head, line, colour in ((450, 12, t['r3'], t['s3'], '#e9d5dd'), (450, 114, t['r2'], t['s2'], '#f3dfc4'), (90, 240, t['r1'], t['s1'], '#d5e6da')):
-        s.rect(x, y, 225 if x > 200 else 210, 66, colour, INK, 2, r=4)
-        c = x + (112 if x > 200 else 105)
-        s.text(c, y + 28, head, bold=True, size=17)
-        s.text(c, y + 52, line, size=15)
+    s = Sheet(700, 390)
+    for i, word in enumerate((t['q1'], t['q2'], t['q3'])):
+        y = 20 + i * 98
+        s.rect(60, y, 270, 50, '#fff', INK, 2, r=10)
+        s.text(195, y + 31, word, bold=True, size=17)
+        s.arrow(195, y + 50, 195, y + 95, INK, 2.2)
+        s.text(207, y + 78, t['yes'], at='start')
+        s.arrow(330, y + 25, 446, y + 25, INK, 2.2)
+        s.text(388, y + 16, t['no'])
+    for x, y, head, line, colour in ((450, 12, t['r3'], t['s3'], '#e9d5dd'), (450, 110, t['r2'], t['s2'], '#f3dfc4'), (450, 208, t['r1'], t['s1'], '#d5e6da'), (82, 314, t['r0'], t['s0'], '#fff')):
+        s.rect(x, y, 225, 66, colour, INK, 2, r=4)
+        s.text(x + 112, y + 28, head, bold=True, size=17)
+        s.text(x + 112, y + 52, line, size=15)
     return s
 
 
 def rain(t, num):
     s = Sheet(700, 340)
     p = graph(s, 80, 280, 580, 230, (-1, .6), (33, 56), (-1, -.5, -.2, 0, .5), (40, 52), num, (t['time'], t['level']))
-    s.text(72, p(0, 39)[1] + 13, num(39), at='end', size=14)
+    s.text(p(0, 39)[0] + 14, p(0, 39)[1] + 9, num(39), at='start', size=14)
     a, b = p(-.2, 40), p(0, 39)
     s.rect(80, a[1], b[0] - 80, b[1] - a[1], ORANGE, opacity=.35)
     s.rect(a[0], 50, b[0] - a[0], 230, BLUE, opacity=.15)
@@ -227,8 +222,12 @@ def endless(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'], w=208)
+    s = Sheet(700, 190)
+    s.road(t['road'][:4], each=4, w=150)
+    title, line = t['road'][4]
+    s.rect(250, 108, 200, 68, '#fff', INK, r=9)
+    s.text(350, 137, title, bold=True)
+    s.text(350, 159, line, size=14)
     return s
 
 

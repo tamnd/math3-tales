@@ -5,11 +5,11 @@ quote: "Please do not touch the gaps."
 by: "Notice at the door of the museum"
 ---
 
-Admission to the museum was one coin, and for this coin one was allowed to look at what was not there. Gelsoth had opened it in the loft of the gauge house, because the drawer with the spoiled sheets would not close any more. Now they hung on nails, each with its number, and at the door there was a notice about the gaps.
+Admission to the museum was one coin. Gelsoth had opened it in the loft of the gauge house, because the drawer with the spoiled sheets would not close any more. Now they hung on nails, each with its number, and at the door there was a notice about the gaps.
 
-![Figure 1. The loft on the first Sunday. Five sheets, and each of them is broken at one place.](figs/01-en.svg)
+![Figure 1. The loft on the first Sunday. Five sheets, and each of them is broken somewhere.](figs/01-en.svg)
 
-He was not satisfied, though. A museum should have rooms, one for each kind of thing. But all he could say of his sheets was that they were not continuous, and that is like putting the birds, the fish and the teapots into one room because none of them is a horse. How many kinds of breaks are there? And how can one tell, standing before a sheet, to which kind it belongs?
+He was not satisfied, though. A museum should have rooms, one for each kind of thing. But all he could say of his sheets was that they were not continuous, and that is like putting birds and teapots into one room because they are not horses. How many kinds of breaks are there? And how can one tell, standing before a sheet, to which kind it belongs?
 
 ## The price of two minutes
 
@@ -28,7 +28,7 @@ with a small minus for the left and a small plus for the right. When both exist 
 
 | For fifty-nine minutes you pay me two,
 | For sixty-one I ask for four from you.
-| "But just two minutes!" people say, and stare.
+| "But just two minutes!" people cry. "Unfair!"
 | I say: "Between them, madam, is a stair."
 |
 | It has no slope on which you slowly climb,
@@ -51,35 +51,33 @@ Alice went from nail to nail and asked every sheet the same two questions. Do yo
 
 The fifth sheet shows how many minutes a stream of $g$ cubic metres a minute needs to fill a basin of $12$ cubic metres. The curve $\frac{12}g$ leaves the paper at the top as $g$ goes to $0$. For a dry stream some tidy person had written $0$ minutes.
 
-Meanwhile Oliver had found a brush and a pot of ink. He thought that a break is a place where ink is missing, or where there is some in the wrong place, so a careful person could repair the whole museum by evening. He began with number two. He painted the blot over with white and put one fine dot at $240$. And it was true, the sheet was whole. Value and limit were the same number, and not even Alice could find the place again.
+Meanwhile Oliver had found a brush and a pot of ink. He thought that a break is a place where ink is missing, or where there is some in the wrong place, so a careful person could repair the whole museum by evening. He began with number two. He painted the blot over with white and put one fine dot at $240$. And the sheet was whole. Value and limit were the same number.
 
 ![Figure 3. Number two before and after. The two sides agree, so one drop at the right height is enough.](figs/03-en.svg)
 
 Gelsoth crossed it out of the catalogue with a sigh, and Oliver went on to number three. There the left side comes with $230$ and the right side with $238$. He was fair to both and put his drop in the middle, at $234$.
 
-We have met $234$ before, as a bad guess for the limit on Friday. As a drop of ink it is no better. It is $4$ centimetres away from all its neighbours on the left and $4$ from all its neighbours on the right. If somebody names a closeness of $3$, there is no window that helps. A higher drop would be nearer to the right side and further from the left, and a lower one the other way round. The two sides are $8$ apart, so at least one of them is always $4$ or more away from the drop. No ink can mend a jump, wherever one puts it.
+But $234$ is $4$ centimetres away from all its neighbours on the left and $4$ from all its neighbours on the right. If somebody names a closeness of $3$, there is no window that helps. A higher drop would be nearer to the right side and further from the left, and a lower one the other way round. The two sides are $8$ apart, so at least one of them is always $4$ or more away from the drop. No ink can mend a jump, wherever one puts it.
 
 ![Figure 4. Number three. A drop in the middle is too far from both sides.](figs/04-en.svg)
 
-This gave Alice the first room. If there is a limit $L$ and only the value is missing or wrong, the break is **removable**: put the value at $L$, and the function is continuous there. That is also how one fills a hole that arithmetic has made. The function $\frac{t^2-1}{t-1}$ has no value at $t=1$, but for all other $t$ it is $t+1$. Give it the value $2$ at $1$, and nobody will ever stumble there.
+This gave Alice the first room. If there is a limit $L$ and only the value is missing or wrong, the break is **removable**: put the value at $L$, and the function is continuous there. That is also how one fills a hole that arithmetic has made. The function $\frac{t^2-1}{t-1}$ has no value at $t=1$, but for all other $t$ it is $t+1$. Give it the value $2$ at $1$, and it is continuous there.
 
 The jumps have the second room. What remains goes into the third. There at least one side has no limit at all, because the curve trembles like number four or runs away like number five. Such a break is called **essential**. Oliver looked at number four for a while with the brush in his hand, and then he washed the brush.
 
-![Figure 5. Two questions, three rooms. If there is paper on one side only, ask that side alone.](figs/05-en.svg)
-
-One should be careful with the word jump. In talk, everything that breaks "jumps". In the museum a jump is a break with a limit on both sides, and the sheet of the quarrel is something else.
+![Figure 5. Three questions. Only a sheet that gets a yes each time is continuous there. If there is paper on one side only, ask that side alone.](figs/05-en.svg)
 
 ## A barrel that only fills
 
-Under a hole in the roof stood a rain barrel, $100$ centimetres deep, and a pen kept its level too. From morning to evening rain fell into it, sometimes a few drops, sometimes hard, and now and then somebody emptied a bucket into it. Nobody ever took anything out. So its curve never sinks: a later level is at least as high as an earlier one. Such a function is called **increasing**.
+Under a hole in the roof stood a rain barrel, $100$ centimetres deep, and a pen kept its level too. From morning to evening rain fell into it, sometimes a few drops, sometimes hard, and now and then somebody emptied a bucket into it. Nobody ever took anything out. So its curve never sinks: a later level is at least as high as an earlier one. Such a function is called **increasing**, even if it has level pieces.
 
 "This one will be terrible," said Oliver. "So many splashes, and all at different times!" He expected to find every kind of break in it, and perhaps a new one. Alice hung the sheet up and asked it her two questions.
 
 ![Figure 6. The barrel around noon. The levels before noon crowd below 40, and after the bucket they start from 52.](figs/06-en.svg)
 
-At noon somebody had poured in a bucket. Consider the levels before noon. They never went above the level at noon, so they have an upper bound. Among all upper bounds there is a smallest one, the **least upper bound**. On this sheet it is $40$. Now somebody names a closeness of $1$. Is $39$ an upper bound too? No, since $40$ is the smallest. So at some time before noon the level was above $39$, here twelve minutes before. From then on it could not go back below $39$, because the barrel never loses water, and it could not go above $40$. It was caught in the band until noon.
+At noon somebody had poured in a bucket. Consider the levels before noon. They never went above the level at noon, so they have an upper bound. By the completeness axiom of Chapter 1 there is a smallest one among all upper bounds, the **least upper bound**. On this sheet it is $40$. Now somebody names a closeness of $1$. Is $39$ an upper bound too? No, since $40$ is the smallest. So at some time before noon the level was above $39$, here twelve minutes before. From then on it could not go back below $39$, because the barrel never loses water, and it could not go above $40$. It was caught in the band until noon.
 
-The same words work for every closeness and at every time, on the sheet of every barrel. The left side always has a limit, the least upper bound of the levels before. The right side always has one as well, the greatest lower bound of the levels after. The curve has no way to tremble and no way to run off. **A function that only increases has a limit from each side at every inner place, and so the third room is closed to it.** The first room is closed too. The value lies between the two limits, and if they are equal, the value has no choice. What is left is the jump.
+The same words work for every closeness and at every time that has levels before it and after it. The left side always has a limit, the least upper bound of the levels before. The right side always has one as well, the greatest lower bound of the levels after. **An increasing function on an open interval has a limit from each side at every place, so the third room is closed to it.** The first room is closed too. The value lies between the two limits, and if they are equal, it is equal to them. What is left is the jump.
 
 A curve that only decreases, like the height of a burning candle, has the same property. Turn the sheet upside down.
 
@@ -96,21 +94,21 @@ But there may be many jumps. How many can one barrel hold? Two jumps never share
 | 1/2 cm | 199 |
 | 1/1000 cm | 99,999 |
 
-Ten jumps of more than $10$ centimetres would need more than $100$ centimetres. In the same way fewer than $100n$ jumps are larger than $\frac1n$ of a centimetre. For each size there is an end.
+Ten jumps of more than $10$ centimetres would need more than $100$ centimetres, so there are at most $9$. In the same way, $100n$ jumps of more than $\frac1n$ of a centimetre would need more than $100n\cdot\frac1n=100$ centimetres. So there are always fewer than $100n$ of them.
 
-This does not mean that the whole number of jumps has an end. Oliver proved it with a bucket and with some pride. At one o'clock he filled half of the empty barrel, $50$ centimetres in one splash. At half past one he filled half of the rest, $25$ centimetres. A quarter of an hour later came $12.5$, then after half of that time $6.25$, and so on. If he had been as quick as his plan, there would have been infinitely many jumps before two o'clock, and the barrel would not have run over.
+This does not mean that there are only finitely many jumps of all sizes together. Oliver made a plan for a dry day and an empty barrel. At one o'clock one fills half of it, $50$ centimetres in one splash. At half past one one fills half of the rest, $25$ centimetres. A quarter of an hour later comes $12.5$, then after half of that time $6.25$, and so on. No hand is quick enough for this. But on paper there are infinitely many jumps before two o'clock, and the barrel does not run over.
 
 ![Figure 8. Oliver's plan. Each bucket fills half of what is still empty, and each pause is half as long as the one before.](figs/08-en.svg)
 
-Even so, all the jumps can be written in one list. On the first page put the jumps larger than $1$ centimetre. There are at most $99$, so the page comes to an end. On the second page put the new ones larger than $\frac12$, on the third those larger than $\frac13$, and so on. Every page ends, and every jump finds its page. One of $0.3$ centimetres stands on the fourth page, because $0.3$ is greater than $\frac14$ and not greater than $\frac13$. Things that can be written in one list like this are called **countable**. So a curve that only rises is broken at a countable number of places at most, and everywhere else it is continuous.
+Even so, all the jumps can be written in one list. On the first page put the jumps larger than $1$ centimetre. There are at most $99$, so the page comes to an end. On the second page put the new ones larger than $\frac12$, on the third those larger than $\frac13$, and so on. Every page ends, and every jump finds its page. One of $0.3$ centimetres stands on the fourth page, because $0.3$ is greater than $\frac14$ and not greater than $\frac13$. Things that can be written in one list like this are called **countable**. The list may go on for ever, but each thing has its number in it. So a curve that never sinks is broken at a countable number of places at most, and everywhere else it is continuous.
 
-What is this good for? Prices by weight, taxes by income and the readings of a digital thermometer all go up in steps. If one knows that a rule never goes down, one knows beforehand that there is nothing worse in it than steps. One can write the steps down, take care near them, and be at ease in between.
+What is this good for? Postage goes up with the weight of a parcel, and a fare goes up with the distance. If a price never goes down, one knows beforehand that the only breaks in it are steps, and that all of them can stand in one list.
 
 ## The road so far
 
 ![Figure 9. What to ask a sheet in the museum.](figs/09-en.svg)
 
-In the evening the rain stopped, and one could hear the barrel think. What it thought was this, or something like it.
+In the evening the rain stopped, and the barrel had time for a song.
 
 ::: {.verse}
 **The Barrel**
@@ -130,15 +128,15 @@ The museum now has three rooms, and Gelsoth has written the names on the doors h
 
 ## The mathematical secret
 
-> Let $f$ have values on both sides of $a$, as near to $a$ as we like, and write
+> Let $f$ have values as near to $a$ as we like, on both sides of $a$ or on one side only, and write
 >
 > $$f(a^-)=\lim_{x\to a^-}f(x)\qquad f(a^+)=\lim_{x\to a^+}f(x)$$
 >
-> if these limits exist. A place $a$ of the domain where $f$ is not continuous is called a **discontinuity**. It is
+> if these limits exist. If $f$ has values near $a$ on one side only, we ask only for the limit from that side. A place $a$ of the domain where $f$ is not continuous is called a **discontinuity**. It is
 >
-> - **removable** if $f(a^-)=f(a^+)$, but $f(a)$ is another number,
+> - **removable** if $f(a^-)=f(a^+)$ (or the only limit we ask for exists), but $f(a)$ is another number,
 > - a **jump** if both limits exist and $f(a^-)\ne f(a^+)$; the size of the jump is $|f(a^+)-f(a^-)|$,
-> - **essential** if at least one of the two limits does not exist.
+> - **essential** if at least one limit that we ask for does not exist.
 >
 > **Increasing functions.** Let $f$ be increasing on an open interval, so that $f(x)\le f(y)$ whenever $x<y$. Then at each $a$ of the interval both limits exist, and
 >
@@ -146,7 +144,7 @@ The museum now has three rooms, and Gelsoth has written the names on the doors h
 >
 > So each discontinuity of $f$ is a jump, and there are at most countably many. The same holds for decreasing functions, with the order turned round.
 
-How to read the signs: $\sup\limits_{x<a}f(x)$ is the least upper bound of all values to the left of $a$, and $\inf\limits_{x>a}f(x)$ is the greatest lower bound of all values to the right. A place where $f$ has no value, but has a limit $L$, is no discontinuity in the strict sense. It is a gap in the domain, and one can fill it with $L$ in the same way as a removable break. Increasing here allows level pieces. If the values of $f$ are not bounded, cut the interval into pieces $[c_n,d_n]$ that grow and fill it. On each piece the count works as for the barrel, and one list can be made from all these lists.
+How to read the signs: $\sup\limits_{x<a}f(x)$ is the least upper bound of all values to the left of $a$, and $\inf\limits_{x>a}f(x)$ is the greatest lower bound of all values to the right. A place where $f$ has no value is no discontinuity in the strict sense. It is a gap in the domain. If there is a limit $L$, one can fill the gap with $L$. At noon on sheet number four there is no limit, so whatever number we write there, the break is essential. If the values of an increasing $f$ are not bounded, take a piece of the interval together with its two ends. On this piece the count works as for the barrel. Then take larger and larger pieces that fill the interval. From all these lists one list can be made.
 
 ## Alice's notebook
 
