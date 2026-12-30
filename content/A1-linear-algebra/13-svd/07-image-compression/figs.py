@@ -11,7 +11,7 @@ TOP, LEFT, SIDE = 57, 36, 8                                 # the small frame of
 TEXT = {
     'en': dict(
         eight='8 rows and 8 columns of the 19 200 numbers', left='left strip', top='upper strip', weight='weight 24 439', count=['1 piece', '5 pieces', '10 pieces', '20 pieces'], town='the town', sand='the sand',
-        axis='weight of the pieces 2 to 20', lines=['lies flat', 'stands upright', 'slants'], needs=['1 piece', '1 piece', '8 pieces'], late=['10 pieces', '20 pieces', '40 pieces', 'photograph'],
+        axis=['weight of the pieces 2 to 20', 'piece 1 is not drawn: it weighs'], lines=['lies flat', 'stands upright', 'slants'], needs=['1 piece', '1 piece', '8 pieces'], late=['10 pieces', '20 pieces', '40 pieces', 'photograph'],
         kite='kite', cord='cord', tables=['in colour', 'red table', 'green table', 'blue table'], bright='bright', dark='dark',
         road=[('Photograph', 'a table from 0 to 255'), ('Pieces', 'strip, strip, weight'), ('Heavy ones first', 'k(m + n + 1) numbers'), ('Cut off', 'below 0, above 255'), ('Look at it', 'and send more pieces')],
         titles=['A grey photograph of a small town with houses, a river, a lighthouse and a kite. A small frame at the second house is enlarged into 64 numbers',
@@ -21,11 +21,11 @@ TEXT = {
                 'Three squares of eight times eight dots with a flat line, an upright line and a slanted line. They need 1, 1 and 8 pieces',
                 'The same detail four times. With ten pieces it is a cloud, with twenty a blurred cord appears, with forty kite and cord can be seen',
                 'Two houses with red roofs in colour, and their red, green and blue tables in grey. In the red table the roofs are lighter than in the two others',
-                'Four squares of eight times eight dots with waves: slow to the right, twice downwards, mixed, and as fine as a chessboard',
+                'Four squares of eight times eight dots with waves: slow to the right, down and up again, both together, and as fine as a chessboard',
                 'Five boxes: photograph, pieces, heavy ones first, cut off, look at it']),
     'vi': dict(
         eight='8 hàng, 8 cột trong số 19 200 con số', left='dải bên trái', top='dải phía trên', weight='trọng số 24 439', count=['1 mảnh', '5 mảnh', '10 mảnh', '20 mảnh'], town='thị trấn', sand='bãi cát',
-        axis='trọng số của mảnh 2 đến mảnh 20', lines=['nằm ngang', 'thẳng đứng', 'chéo'], needs=['1 mảnh', '1 mảnh', '8 mảnh'], late=['10 mảnh', '20 mảnh', '40 mảnh', 'ảnh gốc'],
+        axis=['trọng số của mảnh 2 đến mảnh 20', 'không vẽ mảnh 1, trọng số'], lines=['nằm ngang', 'thẳng đứng', 'chéo'], needs=['1 mảnh', '1 mảnh', '8 mảnh'], late=['10 mảnh', '20 mảnh', '40 mảnh', 'ảnh gốc'],
         kite='con diều', cord='dây diều', tables=['ảnh màu', 'bảng đỏ', 'bảng lục', 'bảng lam'], bright='sáng', dark='tối',
         road=[('Tấm ảnh', 'bảng số từ 0 đến 255'), ('Tách mảnh', 'hai dải, một trọng số'), ('Mảnh nặng đi trước', 'k(m + n + 1) con số'), ('Cắt phần thừa', 'dưới 0 và trên 255'), ('Nhìn lại', 'rồi gửi thêm mảnh')],
         titles=['Ảnh xám chụp một thị trấn nhỏ có nhà, sông, hải đăng và con diều. Khung nhỏ ở ngôi nhà thứ hai được phóng to thành 64 con số',
@@ -35,7 +35,7 @@ TEXT = {
                 'Ba hình vuông tám hàng tám cột, có đường nằm ngang, đường thẳng đứng và đường chéo. Số mảnh cần là 1, 1 và 8',
                 'Cùng một góc ảnh, bốn lần. Mười mảnh thì là đám mây, hai mươi mảnh hiện sợi dây mờ, bốn mươi mảnh thì thấy cả diều lẫn dây',
                 'Hai ngôi nhà mái đỏ có màu, cùng ba bảng đỏ, lục, lam vẽ bằng màu xám. Ở bảng đỏ, mái nhà sáng hơn ở hai bảng kia',
-                'Bốn hình vuông tám hàng tám cột có hình sóng: đổi chậm sang phải, đổi hai lần xuống dưới, pha trộn, và nhỏ như bàn cờ',
+                'Bốn hình vuông tám hàng tám cột có hình sóng: đổi chậm sang phải, giảm rồi tăng từ trên xuống, cả hai cùng lúc, và nhỏ như bàn cờ',
                 'Năm ô: tấm ảnh, tách mảnh, mảnh nặng đi trước, cắt phần thừa, nhìn lại']),
 }
 
@@ -76,7 +76,7 @@ def heaviest(t, num):
     s, d = Sheet(700, 344), 2.2
     w, u, v = pieces(PHOTO)[0]
     side = 1 if sum(u) > 0 else -1
-    x, y = 206, 66
+    x, y = 192, 66
     photo(s, [[255 * side * e / max(map(abs, v)) for e in v]] * 10, x, y - 36, d)
     photo(s, [[255 * side * e / max(map(abs, u))] * 10 for e in u], x - 36, y, d)
     photo(s, built(PHOTO, 1), x, y, d)
@@ -84,9 +84,9 @@ def heaviest(t, num):
     s.text(x - 46, y + 60 * d, t['left'], at='end')
     s.text(x + 160 * d + 14, y + 60 * d, t['weight'], at='start', size=15, bold=True)
     for k in range(6):
-        s.rect(14 + 24 * k, 306, 24, 16, f'#{51 * k:02x}{51 * k:02x}{51 * k:02x}', GREY, .8)
+        s.rect(14 + 20 * k, 306, 20, 16, f'#{51 * k:02x}{51 * k:02x}{51 * k:02x}', GREY, .8)
     s.text(14, 298, t['dark'], at='start', size=14)
-    s.text(158, 298, t['bright'], at='end', size=14)
+    s.text(134, 298, t['bright'], at='end', size=14)
     return s
 
 
@@ -100,7 +100,7 @@ def grown(t, num):
 
 
 def sand(t, num):
-    s, d = Sheet(700, 420), 1.7
+    s, d = Sheet(700, 438), 1.7
     for n, (table, name) in enumerate(((PHOTO, t['town']), (SANDY, t['sand']))):
         x = 40 + 348 * n
         s.text(x + 80 * d, 22, f"{name}, {t['count'][2]}", bold=True)
@@ -109,7 +109,8 @@ def sand(t, num):
         s.line(x, base, x + 160 * d, base, INK, 1.5)
         for k, (w, _, _) in enumerate(pieces(table)[1:20]):
             s.rect(x + 14.2 * k + 2, base - w / 18, 10.4, w / 18, ORANGE if k < 9 else GREY)
-        s.text(x + 80 * d, base + 26, t['axis'], size=14)
+        s.text(x + 80 * d, base + 24, t['axis'][0], size=14)
+        s.text(x + 80 * d, base + 44, f"{t['axis'][1]} {round(pieces(table)[0][0]):,}".replace(',', ' '), size=14)
         s.text(x + 4, base - pieces(table)[1][0] / 18 - 6, num(round(pieces(table)[1][0])), at='start', size=14)
         s.text(x + 160 * d, base - pieces(table)[19][0] / 18 - 6, num(round(pieces(table)[19][0])), at='end', size=14)
     return s

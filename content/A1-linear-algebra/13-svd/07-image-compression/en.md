@@ -9,7 +9,7 @@ It was the day of the summer festival. Eleanor had carried her camera up the nor
 
 It said a great deal. A photograph without colours is a table. It is divided into small squares, the dots, and for each dot a number says how bright it is, from $0$ for black to $255$ for white. Eleanor's picture has $120$ rows and $160$ columns, and that makes $19\,200$ numbers.
 
-![Figure 1. The photograph from the north hill. On the right, 64 of its numbers. They belong to the small frame, where roof, wall and window meet.](figs/01-en.svg)
+![Figure 1. The photograph from the north hill. On the right, 64 of its numbers. They belong to the small frame, where roof, wall and window meet. The 146 in the corner is still a dot of the meadow behind the house.](figs/01-en.svg)
 
 The clerk sends two numbers in a second, and he does not let himself be hurried. For the whole table he would need two hours and forty minutes. But at five o'clock the wire belonged to the railway, and it was half past four.
 
@@ -23,7 +23,7 @@ Of course one cannot say anything one likes in this way. In a single piece every
 
 ![Figure 2. The heaviest piece. Each dot is the product of its number in the left strip, its number in the upper strip and the weight.](figs/02-en.svg)
 
-The next pieces correct what is still wrong, each a little less than the one before. If one adds the first five, there are houses. After ten the lighthouse stands firm on its feet, and the windows can be counted.
+The next pieces correct what is still wrong, each a little less than the one before. If one adds the first five, one sees houses and a lighthouse, but still blurred. After ten the edges are firmer, and the windows can be counted.
 
 ![Figure 3. The sum of the first 1, 5, 10 and 20 pieces.](figs/03-en.svg)
 
@@ -37,7 +37,9 @@ The clerk made out his bill. The typical miss is reckoned as in the valley, but 
 | 20 | 5620 | 29.3% | 46 min 50 s | 7.8 |
 | all 120 | $33\,720$ | 175.6% | 4 h 41 min | 0 |
 
-Ten pieces fitted into the half hour. The last line is there as a warning. With all its pieces the photograph is exact again, but it has become dearer than it was, and that begins already at $69$ pieces. Pieces are worth their price only as long as one is content with few.
+Ten pieces fitted into the half hour. The last line is there as a warning. With all its pieces the photograph is exact again, but it has become dearer than it was, and that begins already at $69$ pieces.
+
+The bill counts all numbers alike, and that is a little too kind to the strips. A brightness is a whole number with at most three digits, but a number in a strip has decimals. One may round it to four decimals, and the typical miss after ten pieces stays at $11.6$. So count four digits for each strip number and three for each brightness. Then ten pieces cost about $11\,200$ digits, and the whole table $57\,600$. That is about a fifth, and not a seventh as on the bill.
 
 ::: {.verse}
 **The Clerk at the Key**
@@ -49,13 +51,13 @@ Ten pieces fitted into the half hour. The last line is there as a warning. With 
 |
 | He sent nine more. The roofs were there,
 |     The windows, one by one.
-| A cord went slanting through the air,
-|     And cord there still was none.
+| The cord that climbed the summer air
+|     Had hardly yet begun.
 :::
 
 ## Why so few are enough
 
-Why should ten pieces do, where $120$ would be needed for the exact picture? It is because a photograph repeats itself. Look at any row and then at the row below it. They are nearly the same. In the sky they differ by a trifle, and a wall is a wall from top to bottom. If two rows are exactly equal, the second one needs no new piece at all, and if they are nearly equal, a light piece is enough. So the weights fall fast. If each strip is cut to length $1$ as an arrow, the weights are the singular values of the table. In this photograph they begin with $24\,439$, $2076$, $1707$, and the tenth is $605$.
+Why should ten pieces do, where $120$ would be needed for the exact picture? It is because neighbours in a photograph are alike. Look at any row and then at the row below it. They are nearly the same. In the sky they differ by a trifle, and a wall is a wall from top to bottom. If two rows are exactly equal, the second one needs no new piece at all, and if they are nearly equal, a light piece is enough. So the weights fall fast. If each strip is cut to length $1$ as an arrow, the weights are the singular values of the table. In this photograph they begin with $24\,439$, $2076$, $1707$, and the tenth is $605$.
 
 It does not work for every picture. Eleanor had slipped on the beach that morning and photographed the sand by mistake, and in the sand each grain has a brightness of its own. No row knows anything about the next. The first piece gives the average grey, and after it the weights hardly fall. They are $17\,652$, $1714$, $1666$, and the tenth is still $1483$.
 
@@ -67,7 +69,7 @@ It does not work for every picture. Eleanor had slipped on the beach that mornin
 | 10 | 11.6 | 64.8 |
 | 20 | 7.8 | 56.3 |
 
-A page of chance cannot be packed into a few strips. One should not hold this against the method. There is nothing in the sand that one could say more briefly.
+A page of chance cannot be packed into a few strips. That is not the fault of the method, for no row of the sand helps to describe another.
 
 ## The fire that was a kite
 
@@ -77,13 +79,13 @@ TOWN VERY FINE. LIGHTHOUSE VERY FINE. WHAT IS BURNING BEHIND THE SECOND HOUSE.
 
 Look at Figure 3 again, at the picture with ten pieces. Over the second house from the left there hangs a grey cloud. This is the kite. And of the cord, which runs right across the picture down to Oliver's hand, almost nothing has arrived. The large newspaper had already set the headline in type. Oliver was in the picture as well, alone in a meadow, with one arm stretched out, and they took him for the boy who had raised the alarm.
 
-Why the cord, of all things? Alice tried it with small squares of eight times eight dots.
+Why the cord, of all things? Alice tried it with small squares of eight times eight dots. To keep it simple she wrote $1$ for a dot on the line and $0$ for a dot of the paper.
 
 ![Figure 5. Three lines, and the number of pieces that each of them needs.](figs/05-en.svg)
 
-A line that lies flat is one piece. The left strip says in which row it is, and the upper strip says from where to where. A line that stands upright is one piece as well. But in a slanted line every row is dark at another place. No row is a lighter or darker copy of another, and so eight rows need eight pieces. These eight are even of equal weight, and nobody can say which of them to send first. The kite has slanted edges, too. In the photograph all this is thin and small, it weighs little, and it stands far back in the queue. The cord covers less than one dot in a hundred.
+A line that lies flat is one piece. The left strip says in which row it is, and the upper strip says from where to where. A line that stands upright is one piece as well. But in a slanted line every row has its $1$ at another place, where all the other rows have $0$. So no row can be mixed from the others, the rank is $8$ (Chapter 5), and eight rows need eight pieces. With Alice's numbers all eight have the same weight, and nobody can say which of them to send first. If one writes $255$ for white paper and $0$ for the black line, as in a photograph, there is one heavy piece for the paper, and the other seven are again of equal weight. The kite has slanted edges, too. In the photograph all this is thin and small, it weighs little, and it stands far back in the queue. The cord covers less than one dot in a hundred.
 
-The measure had not failed. It counts all dots alike and adds up squares, and by this count the picture was good. But an eye does not count dots. It follows the arm of a boy, asks what he is holding, and sees a fire.
+The measure had not failed. It counts all dots alike and adds up squares, and by this count the picture was good. But the people at the newspaper did not look at all dots alike. They looked first at the boy and at the place to which his arm pointed.
 
 "Send the next ten," said Eleanor.
 
@@ -95,9 +97,9 @@ So a slanted line is dear only as long as one speaks in rows and columns. In ano
 
 ## Whiter than white
 
-The people beyond the mountains had one more question. According to the first five pieces the lighthouse was to have the brightness $291$, and their scale ended at $255$.
+The people beyond the mountains had one more question. According to the first ten pieces a dot of the lighthouse was to have the brightness $264$, and their scale ended at $255$.
 
-This is no slip. The pieces know nothing about this scale. They are added up, one too bright, the next one darker again, and as long as some are missing, the sum can run over the edge at the top or at the bottom. One cuts it off. What is above $255$ becomes $255$, and what is below $0$ becomes $0$. The true picture has no number outside, so by cutting one can only come nearer to it.
+This is no slip. The pieces know nothing about this scale. They are added up, one too bright, the next one darker again, and as long as some are missing, the sum can run over the edge at the top or at the bottom. One cuts it off. What is above $255$ becomes $255$, and what is below $0$ becomes $0$. The true picture has no number outside, so by cutting a dot comes nearer to the truth, or it stays as it was, if it lay on the scale already.
 
 They would also have liked it in colour. A coloured photograph is three tables of the same size, one for red, one for green and one for blue, and each is sent for itself. That costs three times as much, with ten pieces each $8430$ numbers. One need not take the same number of pieces for each table. The three tables of this town resemble one another, but only in the red one are the roofs bright.
 
@@ -105,25 +107,15 @@ They would also have liked it in colour. A coloured photograph is three tables o
 
 ## Is this the best way?
 
-Our photograph is small. A large one has a thousand rows and a thousand columns, which is a million numbers. For that the clerk would sit at the key for more than five days and nights. Here a piece costs $1000+1000+1=2001$.
-
-| Pieces | Numbers | Part of a million |
-|---|---|---|
-| 10 | $20\,010$ | 2.00% |
-| 20 | $40\,020$ | 4.00% |
-| 50 | $100\,050$ | 10.01% |
-| 100 | $200\,100$ | 20.01% |
-| 500 | $1\,000\,500$ | 100.05% |
-
-The same number of pieces is a smaller part here than in the small picture, for the table grows in both directions at once, and a strip only in one.
+Our photograph is small. A large one has a thousand rows and a thousand columns, which is a million numbers. For that the clerk would sit at the key for more than five days and nights. Here a piece costs $1000+1000+1=2001$ numbers. Ten pieces are $20\,010$ numbers, only two percent of the whole, and in the small picture they were nearly fifteen. For the table grows in both directions at once, and a strip only in one.
 
 Oliver proposed to have the thing patented. After all it was proved that nobody could do better. The professor asked him to read the proof once more, and to read it slowly. It says that no other sum of at most ten pieces comes nearer to the table, if the misses are measured by the longest pull or by the squares. About ways that do without strips it says nothing.
 
-In most cameras there is in fact another way, which is called JPEG. It cuts the picture into small squares of eight times eight dots. For each square one could now look for the best strips. But three pieces already cost $51$ numbers, and four cost $68$, more than the $64$ dots. So JPEG looks for nothing. It has $64$ fixed patterns of waves, the same for every picture in the world, and it only sends how much of each pattern is in the square. Nobody needs to send the patterns, because the receiver has had them in his drawer for a long time. Many of the numbers are so small that they can be left out.
+The cameras of our own time do in fact go another way. The best known one is called JPEG. It cuts the picture into small squares of eight times eight dots. For each square one could now look for the best strips. But three pieces already cost $51$ numbers, and four cost $68$, more than the $64$ dots. So JPEG looks for nothing. It has $64$ fixed patterns, the same for every picture in the world, and it only sends how much of each pattern is in the square. The patterns are waves: across the square the brightness goes down and up again, in some slowly and in others at each dot. Nobody needs to send them, because the receiver has had them in his drawer for a long time. Many of the $64$ numbers are so small that they can be left out.
 
-![Figure 8. Four of the 64 fixed patterns. A square of the picture is made from them, each with its own weight.](figs/08-en.svg)
+![Figure 8. Four of the 64 fixed patterns. The first goes from light to dark, the second from light to dark and back. The third is the product of the first two, and the fourth changes at each dot.](figs/08-en.svg)
 
-The singular value decomposition measures the strips for this one table like a tailor, and one must send the suit together with the measurements. That is worth it where nobody has a drawer with ready patterns: for tables of flowers, of customers, of weather and of words.
+The singular value decomposition makes its strips for this one table, and therefore the strips must be sent as well. That is worth it where nobody has a drawer with ready patterns. Think of a shop that keeps a row for each customer and a column for each kind of goods. Many rows will be nearly mixtures of a few shopping lists, one for people with small children, one for people with a garden. Nobody knows these lists beforehand, but the heaviest pieces show them.
 
 ## The road so far
 
@@ -131,7 +123,7 @@ The singular value decomposition measures the strips for this one table like a t
 
 The large newspaper did print the picture, with kite and cord. Under it, in small type, stood that no fire had taken place. Eleanor cut it out and hung it in the red shed between the machines, and Euclid looked at it for a long time, especially at the sea, where one could suppose that there were fish.
 
-The clerk had filed all $5624$ numbers and was rather proud of them. He only wanted to know one thing. He had no camera, no brass machines and no professor, but he had a kitchen table, a pair of scissors and Sunday off. Can one try all this at home?
+The clerk had filed all $5624$ numbers and was rather proud of them. He only wanted to know one thing. He had neither a camera nor a brass machine, but at home he had a kitchen table and a pair of scissors, and Sunday was free. Can one try all this there?
 
 ## The mathematical secret
 
@@ -157,7 +149,7 @@ The strip $\mathbf u_1$ stands at the left edge, the strip $\mathbf v_1^{\mathsf
 | A piece | A strip at the left and a strip on top | Say something about all dots with few numbers |
 | Why it works | A row and the row below it | See beforehand whether few pieces are enough |
 | Sand | Ten pieces of grey porridge | Recognize what cannot be packed |
-| Slanted line | Eight rows, eight pieces | Know what comes last |
+| Slanted line | Eight rows, none a mixture of the others | Know what comes last |
 | Adding later | The cloud that became a kite | Make a picture better without beginning again |
 | Fixed patterns | The drawer of the receiver | Know when another way is better |
 

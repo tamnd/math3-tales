@@ -1,6 +1,6 @@
 """The numbers of A1 13.7: a photograph of the town with 120 rows and 160 columns, its pieces, a page of sand, lines that lie, stand and slant, and the bill."""
 from functools import cache
-from math import hypot, sin, sqrt
+from math import sin, sqrt
 from operator import mul
 
 M, N = 120, 160
@@ -115,7 +115,7 @@ def clock(numbers):
 
 
 BILL = {k: (cost(M, N, k), round(100 * cost(M, N, k) / (M * N), 1), clock(cost(M, N, k))) for k in (1, 5, 10, 20)}
-WAVES = ((0, 1), (2, 0), (3, 2), (7, 7))                    # four of the 64 waves of a small square: how often it changes, downwards and to the right
+WAVES = ((0, 1), (2, 0), (2, 1), (7, 7))                    # four of the 64 waves of a small square: how often it changes, downwards and to the right
 
 if __name__ == '__main__':
     # the photograph as it is
@@ -130,7 +130,14 @@ if __name__ == '__main__':
         d = [x - y for r, s in zip(PHOTO, b, strict=True) for x, y in zip(r, s, strict=True)]
         assert abs(sqrt(sum(v * v for v in d) / 19200) - typical(PHOTO, k)) < 1e-6
         assert round(typical(PHOTO, k), 1) == miss
-    assert round(max(v for r in built(PHOTO, 5) for v in r)) == 291 and round(100 * share(PHOTO, 1)) == 97
+    high = max((v, i, j) for i, r in enumerate(built(PHOTO, 10)) for j, v in enumerate(r))
+    assert round(high[0]) == 264 and high[1:] == (15, 148) and round(100 * share(PHOTO, 1)) == 97       # this dot is in the lighthouse
+    # the same ten pieces with four decimals in the strips, and the bill in digits
+    some = [(round(w), [round(x, 4) for x in u], [round(x, 4) for x in v]) for w, u, v in pieces(PHOTO)[:10]]
+    d = [PHOTO[i][j] - sum(w * u[i] * v[j] for w, u, v in some) for i in range(M) for j in range(N)]
+    assert round(sqrt(sum(v * v for v in d) / 19200), 1) == 11.6
+    digits = 4 * 10 * (M + N) + sum(len(str(w)) for w, _, _ in some)
+    assert 11200 <= digits < 11250 and 3 * M * N == 57600 and round(57600 / digits) == 5 and round(19200 / 2810) == 7
     slope = (HAND[1] - KITE[1]) / (HAND[0] - KITE[0])
     cord = sum(KITE[0] <= i <= HAND[0] and abs(j - KITE[1] - (i - KITE[0]) * slope) < .9 for i in range(M) for j in range(N))
     assert cord == 147 and 100 * cord < M * N
@@ -145,10 +152,12 @@ if __name__ == '__main__':
     lie, stand, slant = (tuple(tuple(int(dark(i, j)) for _, j in square[8 * i:8 * i + 8]) for i in range(8)) for dark in
                          (lambda i, j: i == 3, lambda i, j: j == 3, lambda i, j: i == j))
     assert [sum(w > 1e-9 for w, _, _ in pieces(m)) for m in (lie, stand, slant)] == [1, 1, 8]
-    assert all(abs(w - 1) < 1e-12 for w, _, _ in pieces(slant)) and hypot(1, 0) == 1
+    assert all(abs(w - 1) < 1e-12 for w, _, _ in pieces(slant))
+    white = tuple(tuple(255 - 255 * v for v in r) for r in slant)
+    assert [round(w, 6) for w, _, _ in pieces(white)] == [1785] + [255] * 7
     # a million
-    assert [cost(1000, 1000, k) for k in (1, 10, 20, 50, 100, 499, 500)] == [2001, 20010, 40020, 100050, 200100, 998499, 1000500]
-    assert divmod(500000, 86400) == (5, 68000) and clock(1000000)[0] == 138 and clock(40020) == (5, 33, 30) and clock(2001) == (0, 16, 40.5)
+    assert [cost(1000, 1000, k) for k in (1, 10)] == [2001, 20010]
+    assert divmod(500000, 86400) == (5, 68000)
     assert 3 * 2810 == 8430 and 3 * 19200 == 57600
     # think about it
     assert cost(200, 300, 10) == 5010 and round(100 * 5010 / 60000, 2) == 8.35 and cost(8, 8, 3) == 51 < 64 < cost(8, 8, 4)
