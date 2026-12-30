@@ -167,7 +167,7 @@ Còn chỗ phải cẩn thận của tích thì như sau. Ta đi từ $n$ nhỏ 
 
 1. Vì sao để chặn trên, ta cần các số nguyên tố giữa $n$ và $2n$ là số lớn? Nếu chỉ đậy nắp lên các số nhỏ thì hỏng ở đâu?
 2. Hàng rào dưới lớn lên không có giới hạn. Điều đó chứng minh lại định lý cũ nào?
-3. Giả sử có người tìm được một số có đúng các số nguyên tố như $\binom{2n}n$ và cũng lớn như thế, nhưng mỗi phu khuân vác được mang tới $(2n)^2$. Hàng rào dưới sẽ ra sao?
+3. Giả sử có người tìm được một số có đúng các số nguyên tố như $\binom{2n}n$ và cũng lớn như thế, nhưng mỗi phu khuân vác được vác tới $(2n)^2$. Hàng rào dưới sẽ ra sao?
 
 ::: {.answers}
 **Lời giải.** 1. Biết độ lớn của tích thì chỉ suy ra được số thừa số nếu thừa số nào cũng lớn hơn một mức đã biết. Dưới cùng một cái nắp có thể chứa rất nhiều thừa số nhỏ. Vì vậy các số nguyên tố đến $\sqrt n$ được đếm riêng, bằng một nhận xét đơn giản: có không quá $\sqrt n$ số như thế. 2. Định lý nói rằng có vô hạn số nguyên tố. Ở đây còn biết thêm đến mỗi mốc có ít nhất bao nhiêu. 3. Mỗi người vác được số dài gấp đôi, nên chỉ cần một nửa số người. Hàng rào giữ nguyên dáng, còn hằng số giảm một nửa.

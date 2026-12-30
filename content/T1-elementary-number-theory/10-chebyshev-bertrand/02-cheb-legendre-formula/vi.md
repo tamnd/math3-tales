@@ -17,7 +17,7 @@ Bà Tullakarr có một lon sơn vàng và muốn tô lại các chữ số 0. O
 
 Alice thử với một cái cổng nhỏ vừa trang vở. $1\cdot2\cdots10$ là $3\,628\,800$. Trong mười thừa số chỉ một số tận cùng bằng 0, thế mà tích lại có hai chữ số 0 ở cuối. Chữ số 0 thứ hai là do 2 và 5. Lúc đến, hai số này chẳng mang theo chữ số 0 nào, nhưng gặp nhau thì thành 10.
 
-Vậy mỗi chữ số 0 ở cuối là một thừa số 2 gặp một thừa số 5. Phải hỏi trong $100!$ có bao nhiêu thừa số 2, bao nhiêu thừa số 5, và một con số trả lời được câu hỏi ấy dù chưa ai tính con số ấy ra. Mỗi số nguyên dương phân tích ra thừa số nguyên tố theo một cách duy nhất, không kể thứ tự. Vì thế có thể nói số nguyên tố $p$ có mặt bao nhiêu lần trong số $n$. Con số ấy gọi là **số mũ** của $p$ trong $n$, viết là $v_p(n)$. Chẳng hạn $40=2\cdot2\cdot2\cdot5$, nên $v_2(40)=3$, $v_5(40)=1$ và $v_7(40)=0$.
+Vậy mỗi chữ số 0 ở cuối là một thừa số 2 gặp một thừa số 5. Phải hỏi trong $100!$ có bao nhiêu thừa số 2, bao nhiêu thừa số 5. Mỗi số nguyên dương phân tích ra thừa số nguyên tố theo một cách duy nhất, không kể thứ tự. Vì thế có thể nói số nguyên tố $p$ có mặt bao nhiêu lần trong số $n$. Con số ấy gọi là **số mũ** của $p$ trong $n$, viết là $v_p(n)$. Chẳng hạn $40=2\cdot2\cdot2\cdot5$, nên $v_2(40)=3$, $v_5(40)=1$ và $v_7(40)=0$.
 
 Khi nhân hai số, các thừa số nguyên tố của hai bên dồn vào một chỗ, không rơi mất thừa số nào:
 
@@ -31,11 +31,11 @@ Trong $30!$, tích của ba mươi mốc đầu tiên, có bao nhiêu thừa s�
 
 ![Hình 2. Trên mỗi mốc có số dấu bằng số thừa số 2 của mốc ấy. Đếm theo cột thì phải hỏi ba mươi mốc. Đếm theo hàng thì chỉ cần bốn con số.](figs/02-vi.svg)
 
-Có thể đếm theo cột. Khi ấy phải hỏi từng mốc xem có mấy thừa số 2, và với một trăm mốc thì mất cả buổi chiều. Nhưng cũng có thể đếm theo hàng. Ở hàng dưới cùng, cứ hai mốc có một dấu, vậy là $15$ dấu. Ở hàng trên nữa, cứ bốn mốc có một dấu, được $7$. Rồi cứ tám mốc một dấu, $3$, và cứ mười sáu mốc một dấu, $1$. Cộng lại:
+Có thể đếm theo cột. Khi ấy phải hỏi từng mốc xem có mấy thừa số 2. Nhưng cũng có thể đếm theo hàng. Ở hàng dưới cùng, cứ hai mốc có một dấu, vậy là $15$ dấu. Ở hàng trên nữa, cứ bốn mốc có một dấu, được $7$. Rồi cứ tám mốc một dấu, $3$, và cứ mười sáu mốc một dấu, $1$. Cộng lại:
 
 $$v_2(30!)=15+7+3+1=26.$$
 
-Khỏi phải hỏi từng mốc. Dấu thứ hai của mốc 12 không bị bỏ quên, cũng không bị tính hai lần, vì dấu ấy nằm ở hàng thứ hai, hàng của các bội của 4. Đếm cách nào thì cũng là đếm những dấu ấy, và toàn bộ lý do của quy tắc nằm ở đó. Quy tắc đúng với mọi số nguyên tố $p$ và mọi $n$:
+Dấu thứ hai của mốc 12 không bị bỏ quên, cũng không bị tính hai lần, vì dấu ấy nằm ở hàng thứ hai, hàng của các bội của 4. Đếm cách nào thì cũng là đếm những dấu ấy, và toàn bộ lý do của quy tắc nằm ở đó. Quy tắc đúng với mọi số nguyên tố $p$ và mọi $n$:
 
 $$v_p(n!)=\Bigl\lfloor\frac np\Bigr\rfloor+\Bigl\lfloor\frac n{p^2}\Bigr\rfloor+\Bigl\lfloor\frac n{p^3}\Bigr\rfloor+\cdots$$
 
@@ -51,7 +51,7 @@ Giờ thì quay lại cái cổng.
 | 7 | 14 + 2 | 16 |
 | 11 | 9 | 9 |
 
-Có 97 thừa số 2 mà chỉ có 24 thừa số 5. Mỗi chữ số 0 cần cả hai, nên phía ít hơn quyết định: đúng 24 chữ số 0. Người thợ đá là người ngay thẳng. Oliver đã bỏ quên những thừa số 5 đi cải trang, nấp trong 5, 15, 35 và nhiều số khác. Cậu lại tưởng 25, 50 và 75 cũng như các số khác, trong khi mỗi số ấy có tới hai thừa số 5.
+Có 97 thừa số 2 mà chỉ có 24 thừa số 5. Mỗi chữ số 0 cần cả hai, nên phía ít hơn quyết định: đúng 24 chữ số 0. Người thợ đá là người ngay thẳng. Oliver đã bỏ quên những thừa số 5 trong 5, 15, 35 và nhiều số khác, và không để ý rằng 25, 50, 75 mỗi số có tới hai.
 
 ![Hình 3. Một trăm mốc trước cổng. Mốc xanh có một thừa số 5, mốc cam có hai. Oliver chỉ nhìn cột cuối cùng.](figs/03-vi.svg)
 
@@ -85,11 +85,11 @@ Với số nguyên tố khác cũng gần như vậy. Một mảnh $p^j$ góp $p
 
 $$v_p(n!)=\frac{n-s_p(n)}{p-1}.$$
 
-Ở cái cổng thì $n$ là 100 và $p$ là 5. Trong cơ số 5 số ấy là $400$, tổng các chữ số là 4, và $(100-4)/4=24$. Vẫn là 24 thừa số 5 lúc nãy, mà đỡ công hơn.
+Ở cái cổng thì $n$ là 100 và $p$ là 5. Trong cơ số 5 số ấy là $400$, tổng các chữ số là 4, và $(100-4)/4=24$. Vẫn là 24 thừa số 5 lúc nãy.
 
 ## Một cách chọn, mấy lần nhớ
 
-Ngoài việc tô sơn vàng ra thì chuyện này dùng để làm gì? Giả sử bà Tullakarr có 30 ngọn đèn mà chỉ đủ dầu cho 10 ngọn. Xếp cả 30 ngọn thành hàng, có $30!$ thứ tự, rồi thắp mười ngọn đầu. Mười ngọn ấy đổi chỗ cho nhau thì vẫn là cách chọn cũ, hai mươi ngọn kia cũng thế. Vậy số cách chọn là hệ số nhị thức
+Giả sử bà Tullakarr có 30 ngọn đèn mà chỉ đủ dầu cho 10 ngọn. Xếp cả 30 ngọn thành hàng, có $30!$ thứ tự, rồi thắp mười ngọn đầu. Mười ngọn ấy đổi chỗ cho nhau thì vẫn là cách chọn cũ, hai mươi ngọn kia cũng thế. Vậy số cách chọn là hệ số nhị thức
 
 $$\binom{30}{10}=\frac{30!}{10!\cdot20!}=30\,045\,015.$$
 
@@ -112,9 +112,7 @@ Vậy câu hỏi là: khi cộng hai số thì tổng các chữ số hụt đi 
 | 16 và 16 | 2 | 1 | 601 080 390 | 1 |
 | 9 và 9 | 3 | 0 | 48 620 | 0 |
 
-Số lớn chưa chắc đã có nhiều thừa số 2. Số thứ ba dài chín chữ số mà chỉ có một thừa số 2, vì $16+16$ chỉ nhớ một lần.
-
-Alice vẽ mọi cách chọn với không quá 31 ngọn đèn, mỗi hàng ứng với một số ngọn đèn, và tô màu những ô có số cách chọn lẻ. Cô tưởng sẽ được một thứ như rắc tiêu. Hiện ra trên giấy lại là một tam giác lớn, bên trong có những bản nhỏ của chính tam giác ấy. Ô được khoanh là cách chọn 3 trong 8 ngọn đèn: 3 ngọn sáng, 5 ngọn tối. Số cách là 56, nên ô để trắng.
+Alice vẽ mọi cách chọn với không quá 31 ngọn đèn, mỗi hàng ứng với một số ngọn đèn, và tô màu những ô có số cách chọn lẻ. Hiện ra trên giấy là một tam giác lớn, bên trong có những bản nhỏ của chính tam giác ấy. Ô được khoanh là cách chọn 3 trong 8 ngọn đèn: 3 ngọn sáng, 5 ngọn tối. Số cách là 56, nên ô để trắng.
 
 ![Hình 6. Hàng 0 đến hàng 31 của tam giác các hệ số nhị thức. Ô xanh là số lẻ, tức là cộng trong cơ số 2 không nhớ. Ô được khoanh ở hàng 8 ứng với hai phần 3 và 5.](figs/06-vi.svg)
 

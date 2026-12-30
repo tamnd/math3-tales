@@ -17,7 +17,7 @@ Then Tullakarr found the mason's old bill. He had asked to be paid for twenty-fo
 
 Alice took a gate that was small enough for her notebook. $1\cdot2\cdots10$ is $3{,}628{,}800$. Only one of the ten factors ends in a zero, but the product ends in two. The second zero came from 2 and 5, who had nothing to show when they arrived, and made a 10 together.
 
-So a zero at the end is a 2 and a 5 that have met. We must ask how many twos and how many fives there are in $100!$, and this is a question that a number can answer although nobody has worked it out. Each whole number is a product of primes in only one way, whatever the order. So it makes sense to say how often a prime $p$ is in the number $n$. This count is called the **exponent** of $p$ in $n$ and is written $v_p(n)$. For example, $40=2\cdot2\cdot2\cdot5$, so $v_2(40)=3$, $v_5(40)=1$ and $v_7(40)=0$.
+So a zero at the end is a 2 and a 5 that have met. We must ask how many twos and how many fives there are in $100!$. Each whole number is a product of primes in only one way, whatever the order. So it makes sense to say how often a prime $p$ is in the number $n$. This count is called the **exponent** of $p$ in $n$ and is written $v_p(n)$. For example, $40=2\cdot2\cdot2\cdot5$, so $v_2(40)=3$, $v_5(40)=1$ and $v_7(40)=0$.
 
 When numbers are multiplied, their primes are poured together, and nothing is lost:
 
@@ -31,11 +31,11 @@ How many twos are in $30!$, the product of the first thirty stones? Alice drew a
 
 ![Figure 2. Above each stone stand as many marks as it has twos. Whoever counts by columns must ask thirty stones. Whoever counts by rows needs four numbers.](figs/02-en.svg)
 
-One can count the marks by columns. Then one has to ask each stone how many twos it has, and with a hundred stones this is a long afternoon. But one can also count by rows. In the lowest row there is a mark above each second stone, and there are $15$ of these. In the next row there is a mark above each fourth stone, that is $7$. Then each eighth stone, $3$, and each sixteenth, $1$. Together:
+One can count the marks by columns. Then one has to ask each stone how many twos it has. But one can also count by rows. In the lowest row there is a mark above each second stone, and there are $15$ of these. In the next row there is a mark above each fourth stone, that is $7$. Then each eighth stone, $3$, and each sixteenth, $1$. Together:
 
 $$v_2(30!)=15+7+3+1=26.$$
 
-Nobody had to be asked. The second mark of stone 12 is neither forgotten nor counted twice, because it stands in the second row, among the multiples of 4. Both ways count the same marks, and this is the whole reason for the rule. It is true for each prime $p$ and each $n$:
+The second mark of stone 12 is neither forgotten nor counted twice, because it stands in the second row, among the multiples of 4. Both ways count the same marks, and this is the whole reason for the rule. It is true for each prime $p$ and each $n$:
 
 $$v_p(n!)=\Bigl\lfloor\frac np\Bigr\rfloor+\Bigl\lfloor\frac n{p^2}\Bigr\rfloor+\Bigl\lfloor\frac n{p^3}\Bigr\rfloor+\cdots$$
 
@@ -51,7 +51,7 @@ Now we can go back to the gate.
 | 7 | 14 + 2 | 16 |
 | 11 | 9 | 9 |
 
-There are 97 twos and only 24 fives. For each zero one needs both, so the fives decide, and there are exactly 24 zeros. The mason was an honest man. Oliver had forgotten the fives that come in plain clothes, in 5, 15, 35 and so on, and he had taken 25, 50 and 75 for ordinary people, although each of them has two.
+There are 97 twos and only 24 fives. For each zero one needs both, so the fives decide, and there are exactly 24 zeros. The mason was an honest man. Oliver had forgotten the fives in 5, 15, 35 and so on, and he had not seen that 25, 50 and 75 have two each.
 
 ![Figure 3. The hundred stones of the gate. A blue stone has one five, an orange stone has two. Oliver had looked only at the last column.](figs/03-en.svg)
 
@@ -90,11 +90,11 @@ For another prime it is similar. A piece $p^j$ gives $p^{j-1}+\dots+p+1$, and th
 
 $$v_p(n!)=\frac{n-s_p(n)}{p-1}.$$
 
-At the gate $n$ is 100 and $p$ is 5. In base 5 the number is $400$ with the sum of digits 4, and $(100-4)/4=24$. These are the same 24 fives as before, with less work.
+At the gate $n$ is 100 and $p$ is 5. In base 5 the number is $400$ with the sum of digits 4, and $(100-4)/4=24$. These are the same 24 fives as before.
 
 ## A choice, and what it carries
 
-What is this good for, apart from gold paint? Suppose that Tullakarr has 30 lamps and oil for only 10 of them. Put all 30 in a line, in one of $30!$ orders, and light the first ten. The order among the ten makes no difference, and the order among the other twenty makes none either. So the number of choices is the binomial coefficient
+Suppose that Tullakarr has 30 lamps and oil for only 10 of them. Put all 30 in a line, in one of $30!$ orders, and light the first ten. The order among the ten makes no difference, and the order among the other twenty makes none either. So the number of choices is the binomial coefficient
 
 $$\binom{30}{10}=\frac{30!}{10!\cdot20!}=30{,}045{,}015.$$
 
@@ -117,9 +117,7 @@ This is the **theorem of Kummer**: the exponent of $p$ in $\binom{m+n}m$ is the 
 | 16 and 16 | 2 | 1 | 601,080,390 | 1 |
 | 9 and 9 | 3 | 0 | 48,620 | 0 |
 
-A large number need not have many twos. The third one has nine digits, and only one 2 in it, because $16+16$ carries only once.
-
-Alice drew all the choices with up to 31 lamps, a row for each number of lamps, and coloured a cell if the choice was odd. She expected a sort of pepper. What came out was a large triangle with smaller copies of itself inside. The marked cell is the choice of 3 lamps from 8, with 3 to light and 5 to leave dark. It has the number 56, so it stays white.
+Alice drew all the choices with up to 31 lamps, a row for each number of lamps, and coloured a cell if the choice was odd. What came out was a large triangle with smaller copies of itself inside. The marked cell is the choice of 3 lamps from 8, with 3 to light and 5 to leave dark. It has the number 56, so it stays white.
 
 ![Figure 6. Row 0 to row 31 of the triangle of binomial coefficients. A cell is blue if the number is odd, so if nothing is carried in base 2. The marked cell in row 8 is the choice with the parts 3 and 5.](figs/06-en.svg)
 
