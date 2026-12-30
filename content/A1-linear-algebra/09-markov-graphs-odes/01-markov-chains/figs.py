@@ -1,130 +1,245 @@
-"""The pictures of A1 9.1: the tree on the floor, Arthur at the fountain, the three shares, the coin, the still of the play."""
-from kit import INK, PAPER, RED, SOFT, arrow, cat, cos, line, paw, person, radians, save, sin, text
+"""The nine pictures of A1 9.1, drawn from the chances of Arthur with his coin."""
+from math import cos, radians, sin
 
-TINT = {'clock': '#8fb3d9', 'fountain': '#e3a45c', 'book': '#8db28f'}
-SQUARES = list(TINT)
-ARTHUR = ('dealer', dict(coat='#80868f', hair='#5d5850', legs='#4a4a55'))
-THOMAS = ('officer', dict(coat='#2f4f7f', hair='#a9764a'))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BOOK, CLOCK, FOUNTAIN, HEADS, SUGAR, TAILS, P, walk
 
-
-def clock_sign(x, y, r=14):
-    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="{INK}" stroke-width="2"/>' + line(x, y, x, y-r*.68, INK, 2) + line(x, y, x+r*.45, y+r*.2, INK, 2)
-
-
-def fountain_sign(x, y, r=14):
-    k = r/14
-    g = f'<g transform="translate({x} {y}) scale({k})">' + '<path d="M-13 6 L13 6 L9 13 L-9 13 Z" fill="#e9e4d8" stroke="#3b3a36" stroke-width="1.6"/>'
-    g += ''.join(f'<path d="M0 5 C{d*.4} -16 {d} -12 {d*1.3} 3" fill="none" stroke="#4f86b5" stroke-width="2" stroke-linecap="round"/>' for d in (-8, 8))
-    return g + '<path d="M0 5 L0 -13" stroke="#4f86b5" stroke-width="2" stroke-linecap="round"/></g>'
-
-
-def book_sign(x, y, r=14):
-    k = r/14
-    return (f'<g transform="translate({x} {y}) scale({k})"><path d="M0 -8 C-5 -12 -11 -11 -14 -9 L-14 9 C-10 7 -5 7 0 11 C5 7 10 7 14 9 L14 -9 C11 -11 5 -12 0 -8 Z" '
-            f'fill="#fff" stroke="{INK}" stroke-width="1.8"/><path d="M0 -8 L0 11" stroke="{INK}" stroke-width="1.6"/></g>')
-
-
-SIGN = {'clock': clock_sign, 'fountain': fountain_sign, 'book': book_sign}
-
-
-def case(x, y, s=1.0):
-    """The brown suitcase with brass corners, (x, y) at the middle of its base."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-10 -38 C-10 -48 10 -48 10 -38" fill="none" stroke="#5e3920" stroke-width="4"/>'
-    g += f'<rect x="-32" y="-38" width="64" height="38" rx="5" fill="#7a4a2b" stroke="{INK}" stroke-width="1.5"/>'
-    g += ''.join(f'<path d="M{a} {b} h{c} l{-c} {d} Z" fill="#c79a2b"/>' for a, b, c, d in ((-31, -37, 9, 9), (31, -37, -9, 9), (-31, -1, 9, -9), (31, -1, -9, -9)))
-    return g + '<rect x="-14" y="-26" width="28" height="13" fill="#fffdf7" stroke="#d8d2c2"/></g>'
-
-
-def iris(x, y, s=1.0, c='#4b57a8'):
-    g = f'<g transform="translate({x} {y}) scale({s})" stroke="{INK}" stroke-width="1.3">'
-    for a in (-52, 52):
-        g += f'<path d="M0 0 C-13 -12 -13 -32 0 -42 C13 -32 13 -12 0 0 Z" transform="rotate({a*.62})" fill="{c}" opacity=".85"/>'
-    g += f'<path d="M0 2 C-11 -12 -11 -36 0 -47 C11 -36 11 -12 0 2 Z" fill="{c}"/>'
-    for a in (118, 180, 242):
-        g += f'<path d="M0 -2 C-13 -10 -15 -30 0 -40 C15 -30 13 -10 0 -2 Z" transform="rotate({a})" fill="{c}"/><path d="M0 -8 L0 -24" transform="rotate({a})" stroke="#e8c44c" stroke-width="4" stroke-linecap="round"/>'
-    return g + '</g>'
+GREEN = '#398d76'  # the third square; each square also has its name or its icon
+SQUARES = [BLUE, ORANGE, GREEN]
+TEXT = {
+    'en': dict(
+        names=['Clock Square', 'Fountain Square', 'Book Square'], short=['Clock', 'Fountain', 'Book'], stay='stays', on='goes on',
+        hour='hour {}', first='hour 0', ends='The road ends in', door='the door', from_='from', to='to', sum='sum', y='chance of Clock Square', x='hours',
+        coins=['True coin', 'Two tails', 'Two heads'], start='start in',
+        road=[('The coin', 'the rule of one hour'), ('Matrix P', 'columns add to 1'), ('Powers of P', 'k hours ahead'),
+              ('A power without 0?', 'then the start is forgotten'), ('Steady state', 'out = in'), ('Where to wait', 'at the largest heap')],
+        titles=['Three squares in a ring. From each square one half of the chance stays and one half goes on to the next',
+                'A tree with two new branches at each tip, from one dot to 32 tips after five hours, and on through a door',
+                'Three heaps of sugar after 0, 1, 2 and 5 hours: 32, 0, 0; then 16, 16, 0; then 8, 16, 8; then 11, 10, 11',
+                'The matrix P with the first column in a frame. Each column adds up to 1',
+                'Three squares with one third each, and three equal streams of one sixth between them',
+                'Three charts of the chance of Clock Square for ten hours: the true coin goes to one third, two tails give 1, 0, 0 again and again, two heads stay at 1',
+                'Three curves that start at 1, 0 and 0 and come together at one third',
+                'Sunday: one quarter, one quarter and one half, and three equal streams of one eighth',
+                'Six steps: coin, matrix, powers, a power without zeros, steady state, the place to wait']),
+    'vi': dict(
+        names=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], short=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], stay='ở lại', on='đi tiếp',
+        hour='sau {} giờ', first='lúc đầu', ends='Nhánh kết thúc ở', door='cửa quán', from_='từ', to='đến', sum='tổng', y='khả năng ở Đồng Hồ', x='số giờ',
+        coins=['Đồng xu thật', 'Hai mặt sấp', 'Hai mặt ngửa'], start='bắt đầu ở',
+        road=[('Đồng xu', 'quy tắc của một giờ'), ('Ma trận P', 'mỗi cột có tổng 1'), ('Lũy thừa của P', 'nhìn trước k giờ'),
+              ('Còn số 0 không?', 'hết thì quên nơi xuất phát'), ('Trạng thái dừng', 'ra = vào'), ('Chỗ đợi', 'nơi có đống to nhất')],
+        titles=['Ba quảng trường nối thành vòng. Từ mỗi nơi, một nửa khả năng ở lại và một nửa sang nơi kế tiếp',
+                'Một cái cây cứ mỗi đầu nhánh lại mọc hai nhánh, từ một chấm đến 32 đầu nhánh sau năm giờ, rồi chui qua cửa',
+                'Ba đống đường sau 0, 1, 2 và 5 giờ: 32, 0, 0; rồi 16, 16, 0; rồi 8, 16, 8; rồi 11, 10, 11',
+                'Ma trận P, cột thứ nhất được đóng khung. Mỗi cột có tổng bằng 1',
+                'Ba quảng trường, mỗi nơi một phần ba, và ba dòng chảy một phần sáu bằng nhau',
+                'Ba biểu đồ khả năng ở Đồng Hồ trong mười giờ: đồng xu thật tiến tới một phần ba, hai mặt sấp lặp lại 1, 0, 0, hai mặt ngửa ở mãi mức 1',
+                'Ba đường xuất phát từ 1, 0 và 0 rồi nhập lại ở một phần ba',
+                'Chủ nhật: một phần tư, một phần tư và một nửa, cùng ba dòng chảy một phần tám bằng nhau',
+                'Sáu bước: đồng xu, ma trận, lũy thừa, lũy thừa không còn số 0, trạng thái dừng, chỗ đợi']),
+}
+CENTRES = [(350, 92), (556, 302), (144, 302)]
 
 
-# ---- 1. the tree on the floor
-W, H = 760, 430
-b = [f'<rect width="{W}" height="{H}" fill="#d9c19a"/>']
-b += [line(0, y, W, y, '#c3a877', 1.5) for y in range(43, H, 43)]
-b += [line(x, y, x, y+43, '#c3a877', 1.5) for y, xs in ((0, (210, 560)), (43, (90, 420, 690)), (86, (300, 610)), (129, (150, 480)), (172, (40, 360, 700)), (215, (240, 540)), (258, (120, 430, 650)), (301, (330,)), (344, (200, 580)), (387, (70, 460))) for x in xs]
-top, dy = 52, 74
-level = [(380, 0)]
-CH = '#fffdf7'
-for n in range(1, 5):
-    gap = 176/2**(n-1); nxt = []
-    for x, sq in level:
-        for go in (0, 1):
-            nx = x+(gap if go else -gap)
-            b.append(line(x, top+dy*(n-1)+18, nx, top+dy*n-18, CH, 3)); nxt.append((nx, (sq+go) % 3))
-    for x, sq in level:
-        b.append(f'<circle cx="{x}" cy="{top+dy*(n-1)}" r="21" fill="{TINT[SQUARES[sq]]}" stroke="{CH}" stroke-width="2.5"/>' + SIGN[SQUARES[sq]](x, top+dy*(n-1), 12))
-    level = nxt
-for x, sq in level:
-    b.append(f'<circle cx="{x}" cy="{top+dy*4}" r="17" fill="{TINT[SQUARES[sq]]}" stroke="{CH}" stroke-width="2"/>' + SIGN[SQUARES[sq]](x, top+dy*4, 10))
-    b += [line(x, top+dy*4+18, x+d, top+dy*4+34, CH, 2) for d in (-9, 9)]
-    b += [line(x+d, top+dy*4+34, x+d+e, H+4, CH, 1.3) for d in (-9, 9) for e in (-5, 5)]
-b += [cat(676, 184, 1.1, '#22211f', -1), paw(598, 196, .9, '#fff'), paw(566, 188, .9, '#fff')]
-b += [f'<rect x="62" y="96" width="46" height="13" rx="4" transform="rotate(-18 85 102)" fill="{CH}" stroke="{SOFT}"/>']
-save('1-tree.svg', W, H, b, 'A tree of chalk lines on a wooden floor. From one dot at the top each branch splits into two, four times, and then the branches run off the picture. Each dot has the sign of a square: a clock, a fountain or a book. A black cat sits beside the third row')
+def icon(s, k, x, y):
+    """A tower, a fountain or a row of books, about 50 wide, with its middle at (x, y)."""
+    if k == 0:
+        s.rect(x - 11, y - 12, 22, 38, '#c9b48f', INK, 1.5)
+        s.poly([(x - 15, y - 12), (x, y - 30), (x + 15, y - 12)], '#8d5a43', INK, 1.5)
+        s.add(f'<circle cx="{x}" cy="{y - 1}" r="7" fill="#fff" stroke="{INK}" stroke-width="1.5"/>')
+        s.line(x, y - 1, x, y - 6, width=1.5)
+        s.line(x, y - 1, x + 4, y + 1, width=1.5)
+    elif k == 1:
+        for d in (-22, -11, 11, 22):
+            s.path(f'M{x} {y + 10}C{x} {y - 26} {x + d} {y - 26} {x + d} {y + 10}', stroke='#5b9bd1', width=2)
+        s.path(f'M{x - 28} {y + 8}H{x + 28}Q{x + 24} {y + 24} {x + 10} {y + 24}H{x - 10}Q{x - 24} {y + 24} {x - 28} {y + 8}z', '#d9d6cf', INK, 1.5)
+    else:
+        for i, (c, h) in enumerate((('#9670b5', 38), ('#d9730d', 32), ('#2a6fbb', 42), ('#b58b45', 30), ('#398d76', 36))):
+            s.rect(x - 26 + i * 10.5, y + 22 - h, 9.5, h, c, INK, 1)
 
-# ---- 2. Monday at the fountain
-W, H = 760, 420
-b = [f'<rect width="{W}" height="{H}" fill="#eef4f6"/>']
-for x, w, h, c in ((0, 120, 190, '#e7d3b1'), (112, 104, 150, '#dcc3a0'), (560, 100, 160, '#e7d3b1'), (652, 110, 200, '#d9bf9b')):
-    b += [f'<rect x="{x}" y="{290-h}" width="{w}" height="{h}" fill="{c}"/>', f'<path d="M{x-6} {290-h} L{x+w/2} {290-h-40} L{x+w+6} {290-h} Z" fill="#b4533a"/>']
-    b += [f'<rect x="{x+w*f:.0f}" y="{290-h+24}" width="16" height="24" fill="#8fa9b5" stroke="#fff" stroke-width="2"/>' for f in (.22, .62)]
-b += ['<rect x="350" y="64" width="44" height="226" fill="#dccdb2"/>', '<path d="M342 66 L372 14 L402 66 Z" fill="#6f8a96"/>', f'<circle cx="372" cy="100" r="17" fill="#fff" stroke="{INK}" stroke-width="2"/>']
-b += [line(372, 100, 374.6, 87, INK, 2), line(372, 100, 363.4, 104.6, INK, 2.8), f'<rect y="290" width="{W}" height="130" fill="#d8cdb8"/>']
-b += [f'<path d="M{x} {y} h{w}" stroke="#c5b89f" stroke-width="2"/>' for x, y, w in ((20, 318, 90), (180, 344, 70), (590, 316, 110), (660, 360, 80), (60, 390, 120), (330, 408, 110), (560, 400, 90))]
-# the fountain
-b += [f'<ellipse cx="372" cy="338" rx="176" ry="30" fill="#f1ece2" stroke="{INK}" stroke-width="1.6"/>', '<ellipse cx="372" cy="332" rx="156" ry="21" fill="#9cc6da"/>']
-b += [f'<path d="M360 332 L364 236 L380 236 L384 332 Z" fill="#f1ece2" stroke="{INK}" stroke-width="1.4"/>', f'<path d="M326 226 L418 226 L398 242 L346 242 Z" fill="#f1ece2" stroke="{INK}" stroke-width="1.4"/>']
-b += [f'<path d="M372 222 C{372+d*.5} 176 {372+d} 190 {372+d*1.25} 326" fill="none" stroke="#6fa8c7" stroke-width="3" stroke-linecap="round"/>' for d in (-84, -46, 46, 84)]
-b += [f'<path d="M196 338 A176 30 0 0 0 548 338 L548 366 A176 30 0 0 1 196 366 Z" fill="#e6dfd1" stroke="{INK}" stroke-width="1.6"/>']
-b += [case(300, 408, 1.0), person(ARTHUR, 372, 402, 1.06, -1, 20), person('alice', 232, 404, 1.06, 1, 26), person('oliver', 158, 402, 1.06, 1, -62), person(THOMAS, 610, 404, 1.06, -1, 18)]
-b += [f'<circle cx="288" cy="296" r="19" fill="#d9dde0" stroke="{INK}" stroke-width="2"/>', iris(288, 299, .32)]
-b += ['<rect x="546" y="298" width="42" height="54" rx="3" fill="#8a3b2e" stroke="#3b3a36" stroke-width="1.6" transform="rotate(-6 567 325)"/>', f'<rect x="541" y="304" width="7" height="46" fill="#f4ead2" stroke="{INK}" transform="rotate(-6 567 325)"/>']
-b += [cat(706, 408, .85, '#22211f', -1)]
-save('2-fountain.svg', W, H, b, 'A square with a marble fountain and a clock tower behind it. A man in a long grey coat with a hat holds out a silver coin with a flower on it, and a brown suitcase stands beside him. Alice and Oliver look at the coin, and a postman comes with a thick book')
 
-# ---- 3. the shares
-W, H = 760, 400
-b = []; x0, y0, bw, hh = 88, 330, 40, 280
-x = (1.0, 0.0, 0.0)
-names = ['X', 'XI', 'XII'] + 'I II III IV V VI VII VIII'.split()
-for n, name in enumerate(names):
-    y = y0; X = x0+n*54
-    for sq, v in zip(SQUARES, x, strict=True):
-        y -= v*hh
-        b.append(f'<rect x="{X}" y="{y:.1f}" width="{bw}" height="{v*hh:.1f}" fill="{TINT[sq]}" stroke="{PAPER}" stroke-width="2"/>')
-    b.append(text(X+bw/2, y0+24, name, 16))
-    x = tuple(.5*x[i]+.5*x[i-1] for i in range(3))
-for k in (1, 2):
-    b.append(line(x0-10, y0-hh*k/3, x0+11*54+4, y0-hh*k/3, INK, 1.5, 'stroke-dasharray="2 6"'))
-b += [text(x0-16, y0-hh/3+6, '⅓', 20, INK, 'end'), text(x0-16, y0-hh*2/3+6, '⅔', 20, INK, 'end'), text(x0-16, y0-hh+6, '1', 18, INK, 'end'), line(x0-10, y0, x0+598, y0, INK, 2)]
-b += [SIGN[sq](x0+624, y0-hh*(i+.5)/3, 19) for i, sq in enumerate(SQUARES)] + [clock_sign(40, y0+18, 11)]
-save('3-shares.svg', W, H, b, 'Eleven bars, one for each stroke of the clock from ten at night to eight in the morning. Each bar is split into three colours for the three squares. The first bar has one colour, and after five or six strokes the three parts are nearly equal')
+def ring_map(s, t, heaps, streams, stays=None, radii=(56, 56, 56), centres=CENTRES):
+    for k, (x, y) in enumerate(centres):
+        r, c = radii[k], SQUARES[k]
+        s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" fill-opacity=".14" stroke="{c}" stroke-width="2.5"/>')
+        icon(s, k, x, y + (-10 if heaps else 0))
+        if heaps:
+            s.text(x, y + 36, heaps[k], size=18, bold=True)
+        nx, ny = centres[(k + 1) % 3]
+        d = ((nx - x) ** 2 + (ny - y) ** 2) ** .5
+        ux, uy = (nx - x) / d, (ny - y) / d
+        q = radii[(k + 1) % 3]
+        s.arrow(x + ux * (r + 8), y + uy * (r + 8), nx - ux * (q + 8), ny - uy * (q + 8), INK, 3, head=14)
+        mx, my = (x + ux * r + nx - ux * q) / 2, (y + uy * r + ny - uy * q) / 2
+        dx, dy, at = [(16, -8, 'start'), (0, 30, 'middle'), (-16, -8, 'end')][k]
+        s.text(mx + dx, my + dy, streams[k], at=at, size=18, bold=True)
+        ty = y + r + 24 if k else y - r - 10
+        s.text(x, ty, t['names'][k], bold=True)
+        if stays:
+            a = (0, 0, 180)[k]
+            cx, cy = x + (r + 16) * cos(radians(a)), y - (r + 16) * sin(radians(a))
+            s.arc(cx, cy, 20, a + 130, a - 118, INK, 2.5)
+            e = radians(a - 118)
+            ex, ey = cx + 20 * cos(e), cy - 20 * sin(e)
+            s.arrow(ex + 9 * cos(e + 1.1), ey - 9 * sin(e + 1.1), ex - 4 * cos(radians(a)), ey - 1, INK, 2.5, head=10)
+            s.text(cx + (30 if k < 2 else -30), cy + 6, stays[k], at='start' if k < 2 else 'end', size=18, bold=True)
 
-# ---- 4. the two sides of the coin
-W, H = 760, 300
-b = [f'<rect width="{W}" height="{H}" fill="#2d3550"/>'] + [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f2e6b8"/>' for x, y, r in ((40, 40, 2), (120, 90, 1.5), (380, 30, 2), (700, 50, 2), (640, 120, 1.5), (380, 270, 1.5), (60, 230, 1.6), (720, 240, 2))]
-for cx in (230, 530):
-    b += [f'<circle cx="{cx}" cy="150" r="112" fill="#cdd3d8" stroke="#8e979e" stroke-width="5"/>', f'<circle cx="{cx}" cy="150" r="97" fill="none" stroke="#aab2b8" stroke-width="2"/>']
-    b += [f'<circle cx="{cx+103*cos(radians(a)):.1f}" cy="{150+103*sin(radians(a)):.1f}" r="2.4" fill="#aab2b8"/>' for a in range(0, 360, 12) if a not in (24, 36, 200, 212, 224)]
-b += [iris(230, 156, 1.62), text(530, 197, '1', 138, '#5b646b')]
-b += [f'<path d="M206 {150+134} h48" stroke="#f2e6b8" stroke-width="5" stroke-linecap="round"/>', arrow(504, 284, 560, 284, '#f2e6b8', 5, 18)]
-save('4-coin.svg', W, H, b, 'Two sides of a silver coin against a night sky. On one side is an iris with three petals up and three petals down, on the other side is the number one')
 
-# ---- the still of the play
-W, H = 640, 330
-b = []
-for i, (sq, v) in enumerate(zip(SQUARES, (.25, .375, .375), strict=True)):
-    X = 60+i*200
-    b += [f'<rect x="{X}" y="60" width="120" height="200" rx="8" fill="#fff" stroke="{INK}" stroke-width="2"/>', f'<rect x="{X}" y="{260-200*v}" width="120" height="{200*v}" fill="{TINT[sq]}"/>']
-    b += [f'<rect x="{X}" y="60" width="120" height="200" rx="8" fill="none" stroke="{INK}" stroke-width="2"/>', SIGN[sq](X+60, 30, 18), text(X+60, 288, ('¼', '⅜', '⅜')[i], 24)]
-    if i < 2: b.append(arrow(X+128, 160, X+192, 160, RED, 4, 15))
-b.append(f'<path d="M520 300 C520 326 120 326 120 306" fill="none" stroke="{RED}" stroke-width="4"/>' + arrow(120, 318, 120, 294, RED, 4, 15))
-save('play-still.svg', W, H, b, 'Three boxes in a ring, for the square with the clock, the square with the fountain and the square with the books. They are filled to one quarter, three eighths and three eighths')
+def squares(t, num):
+    s = Sheet(700, 400)
+    ring_map(s, t, None, [f"1/2 {t['on']}"] * 3, ['1/2', '1/2', '1/2'])
+    s.text(462, 98 - 26, t['stay'], at='start', size=14)
+    return s
+
+
+def tree(t, num):
+    s = Sheet(700, 400)
+
+    def at(level, i):
+        return 40 + level * 98, 40 + (i + .5) * 300 / 2 ** level
+
+    here = {(0, 0): 0}
+    for level in range(5):
+        for i in range(2 ** level):
+            for tails in (0, 1):
+                here[level + 1, 2 * i + tails] = (here[level, i] + tails) % 3
+                s.line(*at(level, i), *at(level + 1, 2 * i + tails), GREY, 1.2)
+    for i in range(32):
+        x, y = at(5, i)
+        s.line(x, y, x + 40, y - 4, PALE, 1)
+        s.line(x, y, x + 40, y + 4, PALE, 1)
+    for (level, i), k in here.items():
+        s.dot(*at(level, i), SQUARES[k], (8, 7, 6, 5.5, 5, 4)[level])
+    for level in range(6):
+        s.text(40 + level * 98, 366, 2 ** level, bold=True)
+        s.text(40 + level * 98, 386, t['hour'].format(level) if level else t['first'], size=14)
+    s.rect(572, 34, 24, 312, '#c9a878', INK, 1.5)
+    s.text(606, 196, t['door'], at='start', size=14)
+    s.text(606, 366, '1024', at='start', bold=True)
+    s.text(606, 386, t['hour'].format(10), at='start', size=14)
+    s.text(40, 20, t['ends'] + ':', at='start', size=14)
+    for k, x in enumerate((180, 290, 420)):
+        s.dot(x, 15, SQUARES[k], 6)
+        s.text(x + 12, 20, t['short'][k], at='start', size=14)
+    return s
+
+
+def sugar(t, num):
+    s = Sheet(700, 250)
+    for panel, hour in enumerate((0, 1, 2, 5)):
+        x0 = 20 + panel * 172
+        s.text(x0 + 72, 24, t['hour'].format(hour) if hour else t['first'], bold=True)
+        for k in range(3):
+            x = x0 + k * 50
+            s.ring(x + 21, 190, 24, 9, SQUARES[k], 2, '')
+            for n in range(SUGAR[hour][k]):
+                s.rect(x + 1.5 + (n % 4) * 10, 178 - (n // 4) * 11, 9, 10, SQUARES[k], '#fff', 1, 1.5, .85)
+            s.text(x + 21, 222, SUGAR[hour][k], bold=True)
+        if panel:
+            s.line(x0 - 14, 36, x0 - 14, 214, PALE, 1.5)
+    for k, x in enumerate((180, 310, 470)):
+        s.rect(x, 234, 11, 11, SQUARES[k], r=2)
+        s.text(x + 17, 245, t['short'][k], at='start', size=14)
+    return s
+
+
+def matrix(t, num):
+    s, x0, y0, w, h, g = Sheet(700, 310), 240, 82, 92, 46, 40
+    s.text(x0 + 1.5 * w + g, y0 - 46, t['from_'], '#555', size=15, italic=True)
+    s.text(x0 - 26, y0 - 18, t['to'], '#555', at='end', size=15, italic=True)
+    for k in range(3):
+        words = t['short'][k]
+        s.text(x0 + k * (w + g) + w / 2, y0 - 18, words, bold=True, size=15)
+        s.text(x0 - 26, y0 + k * (h + 8) + 29, words, at='end', bold=True, size=15)
+        for i in range(3):
+            v = P[i][k]
+            s.cell(x0 + k * (w + g), y0 + i * (h + 8), w, h, '1/2' if v else '0', SQUARES[k] if v else SAND, .28 if v else 1)
+        s.text(x0 + k * (w + g) + w / 2, y0 + 3 * (h + 8) + 28, f"{t['sum']} 1", size=15)
+    high = 3 * (h + 8) - 8
+    for side, turn in ((x0 - 14, 8), (x0 + 2 * (w + g) + w + 14, -8)):
+        s.path(f'M{side + turn} {y0 - 6}H{side}V{y0 + high + 6}H{side + turn}', stroke=INK, width=2)
+    s.rect(x0 - 5, y0 - 5, w + 10, high + 10, stroke=INK, width=2.5, r=7)
+    s.text(x0 + 3 * (w + g) + 14, y0 + high / 2 + 6, 'P', size=20, bold=True, italic=True)
+    return s
+
+
+def rest(t, num):
+    s = Sheet(700, 400)
+    ring_map(s, t, ['1/3'] * 3, ['1/6'] * 3)
+    return s
+
+
+def sunday(t, num):
+    s = Sheet(700, 430)
+    ring_map(s, t, ['1/4', '1/4', '1/2'], ['1/8'] * 3, radii=(50, 50, 50 * 2 ** .5), centres=[(350, 86), (556, 310), (144, 310)])
+    return s
+
+
+def coins(t, num):
+    s = Sheet(700, 300)
+    for panel, m in enumerate((P, TAILS, HEADS)):
+        x0, base, high = 46 + panel * 224, 210, 150
+        s.text(x0 + 95, 26, t['coins'][panel], bold=True)
+        for v in (0, 1):
+            s.text(x0 - 8, base - v * high + 5, v, at='end', size=14)
+        s.line(x0, base, x0 + 190, base, GREY, 1.5)
+        for hour, x in enumerate(walk(m, CLOCK, 9)):
+            if x[0]:
+                s.rect(x0 + 3 + hour * 19, base - float(x[0]) * high, 14, float(x[0]) * high, BLUE, opacity=.75)
+            if hour % 3 == 0:
+                s.text(x0 + 10 + hour * 19, base + 20, hour, size=14)
+        s.line(x0, base - high / 3, x0 + 190, base - high / 3, ORANGE, 2, '6 5')
+        s.text(x0 + 95, base + 44, t['x'], size=14)
+    s.rect(230, 277, 14, 14, BLUE, opacity=.75)
+    s.text(252, 289, t['y'], at='start', size=14)
+    s.line(440, 284, 468, 284, ORANGE, 2, '6 5')
+    s.text(476, 289, '1/3', at='start', size=14)
+    return s
+
+
+def starts(t, num):
+    s, x0, base, u, high = Sheet(700, 350), 70, 290, 46, 230
+    for v, w in ((0, '0'), (.5, num(.5)), (1, '1')):
+        s.line(x0, base - v * high, x0 + 10 * u, base - v * high, PALE, 1)
+        s.text(x0 - 10, base - v * high + 5, w, at='end', size=14)
+    s.line(x0, base - high / 3, x0 + 10 * u, base - high / 3, GREY, 1.5, '6 5')
+    s.text(x0 + 10 * u + 10, base - high / 3 + 5, '1/3', at='start', size=16, bold=True)
+    for hour in range(11):
+        s.text(x0 + hour * u, base + 22, hour, size=14)
+    s.text(x0 + 5 * u, base + 48, t['x'], size=15)
+    s.text(x0 - 30, 32, t['y'], at='start', size=15)
+    for k, first in enumerate((CLOCK, FOUNTAIN, BOOK)):
+        points = [(x0 + h * u, base - float(x[0]) * high) for h, x in enumerate(walk(P, first, 10))]
+        s.curve(points, SQUARES[k], 2.5)
+        for p in points:
+            if k == 0:
+                s.dot(*p, SQUARES[k], 5)
+            elif k == 1:
+                s.rect(p[0] - 5, p[1] - 5, 10, 10, SQUARES[k])
+            else:
+                s.poly([(p[0] - 6, p[1] + 5), (p[0] + 6, p[1] + 5), (p[0], p[1] - 7)], SQUARES[k])
+    s.text(400, 74, t['start'] + ':', at='start', size=15)
+    for k in range(3):
+        y = 98 + k * 24
+        if k == 0:
+            s.dot(410, y - 5, SQUARES[k], 5)
+        elif k == 1:
+            s.rect(405, y - 10, 10, 10, SQUARES[k])
+        else:
+            s.poly([(404, y), (416, y), (410, y - 12)], SQUARES[k])
+        s.text(426, y, t['names'][k], at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((squares, tree, sugar, matrix, rest, coins, starts, sunday, road)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
