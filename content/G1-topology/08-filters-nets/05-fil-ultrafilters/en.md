@@ -57,9 +57,9 @@ Oliver offered to decide what was still open, one question after the other. He k
 | $3$ | $8$ | also $4,12,20,\ldots$ |
 | $10$ | $1024$ | each number below $1024$ |
 
-After infinitely many decisions each number has fallen out, as it should be. Is he finished? Alice asked about the heap $2,8,32,128,\ldots$, where one always multiplies by $4$. Infinitely many of its numbers are multiples of $8$, but infinitely many multiples of $8$ are outside it, for instance $16,64,256,\ldots$ It is the same with $16$, with $32$ and with each later decision. So this question was still open.
+After infinitely many decisions each number has fallen out, as it should be, for the sieve is not to be built on any number. Is he finished? Alice asked about the heap $2,8,32,128,\ldots$, where one always multiplies by $4$. Infinitely many of its numbers are multiples of $8$, but infinitely many multiples of $8$ are outside it, for instance $16,64,256,\ldots$ It is the same with $16$, with $32$ and with each later decision. So this question was still open.
 
-![Figure 2. The first five decisions of Oliver. Each row keeps fewer numbers. The orange heap 2, 8, 32 has numbers in each row, and so have the numbers outside it, such as 4, 16, 64.](figs/02-en.svg)
+![Figure 2. The first five decisions of Oliver. Each row keeps fewer numbers. Two dots stand where numbers are left out. In each row the orange heap 2, 8, 32, 128 has numbers, but there are also numbers outside it, for instance 16 and 64 in the row of 8.](figs/02-en.svg)
 
 That was no bad luck. Whatever list of decisions somebody makes, one can always find such a question. One picks a number from the first kept set, a larger one from the overlap of the first two, a still larger one from the overlap of the first three, and so on. One puts the first, third, fifth of these numbers into the heap and leaves out the second, fourth, sixth. The list has said nothing about this heap. All questions about all sets of numbers do not fit on a list 1, 2, 3.
 
@@ -67,9 +67,9 @@ That was no bad luck. Whatever list of decisions somebody makes, one can always 
 
 So nobody will ever finish such a sieve step by step. And still the label says "exists". This word is easily misunderstood. It does not say that somebody has seen the thing or could build it. It says that one can prove it, from the principles that mathematics has agreed on.
 
-The principle needed here is the **axiom of choice**, which already helped to fill the pages of the journal for the red card. In a form that suits our case, called Zorn's lemma, it runs like this: if in a collection of filters each growing chain can be continued by one that contains them all, then there is one to which nothing can be added. With filters this works. If they lie one inside the other, one throws them all together, and the three rules still hold. So each filter lies in an ultrafilter. Fréchet's filter does too, and there no number can be the one stone. Such a sieve is called **free**.
+The principle needed here is the **axiom of choice**, which already helped to fill the pages of the journal for the red card. In a form that suits our case, called Zorn's lemma, it runs like this: take a collection of filters, and in it a chain, which means filters of which each two lie one inside the other. If for each chain the collection has a filter that contains the whole chain, then the collection has a filter to which nothing can be added. Take the collection of all filters that contain a given one. For a chain one throws all its filters together. The three rules still hold, and the result contains the given filter, so it belongs to the collection. So each filter lies in an ultrafilter. Fréchet's filter does too, and this ultrafilter is built on no number, because Fréchet's filter can do without each single one. Such a sieve is called **free**.
 
-Which one? The proof does not say. It gives no rule by which one could find out whether the even numbers are kept. Without any form of choice the proof cannot be done at all: the usual other axioms do not suffice. So the case must stay empty, and the label must stay honest. Cartan dusts the cushion because he respects both.
+Which one? The proof does not say. If you want the even numbers to be kept, you may settle that first, as Oliver did, and let the lemma begin there. But this is one question, and for all of them together the proof gives no rule. Without any form of choice the proof cannot be done at all: the usual other axioms do not suffice. So the case stays empty. Cartan does not mind. He takes the label at its word, and he dusts the cushion.
 
 ![Figure 3. On the left the small sieve that is built on the stone c. On the right the glass case. What is in it can be proved and cannot be shown.](figs/03-en.svg)
 
@@ -79,7 +79,7 @@ Which one? The proof does not say. It gives no rule by which one could find out 
 | A cushion, red, without a dent,
 |     A label with a golden rim.
 | The boy took off his cap and bent:
-|     Perhaps the light was rather dim.
+|     But nothing there looked back at him.
 |
 | The man who dusted shook his head.
 |     He had the proof, he had the key.
@@ -91,13 +91,13 @@ Which one? The proof does not say. It gives no rule by which one could find out 
 
 What is such a sieve good for? Let it sit on a space, and let $p$ be a cluster point of it. An ordinary filter need not go there. The decisive one must. Let $N$ be a neighbourhood of $p$. If it were not kept, then everything outside $N$ would be kept, and this set does not meet $N$. But $N$ meets each kept set. So $N$ is kept, and the sieve goes to $p$. An ultrafilter converges to each of its cluster points.
 
-A machine cannot make it undecided either: the image of an ultrafilter is an ultrafilter, since for each set $B$ of results either the inputs that lead into $B$ are kept or the others. Take a free sieve on the evenings $1,2,3,\ldots$ of Mr Moore's ten years, if we let them last for ever. Its image on the two huts is decisive, and on two points this means that it is built on one of them. It is hut $0$ if the odd evenings are kept, and hut $1$ if the even ones are. So Moore has arrived, nobody knows where. He gave back his key with tears in his eyes and asked in which hut he should send for his slippers.
+A machine cannot make it undecided either: the image of an ultrafilter is an ultrafilter, since for each set $B$ of results either the inputs that lead into $B$ are kept or the others. Take a free sieve on the evenings $1,2,3,\ldots$ of Mr Moore, who still goes to and fro between his two huts. Its image on the two huts is decisive, and on two points this means that it is built on one of them. It is hut $0$ if the odd evenings are kept, and hut $1$ if the even ones are. So the sieve has arrived, though the label does not say where. Moore has not. He kept his key, walked on to the other hut, and only asked in which of the two the sieve would like to find his slippers.
 
 ## The suitcase and the rugs
 
-Bernard's suitcase from Chapter 5 stood in the hall as well. A space was compact when one could choose finitely many from any rugs (open sets) that cover its floor, and the floor was still covered. Cartan claimed that this can be said with his sieves, without a single rug: **a space is compact exactly when each ultrafilter on it converges.**
+Bernard's suitcase from Chapter 5 stood in the hall as well. A space was compact when one could choose finitely many from any rugs (open sets) that cover its floor, and the floor was still covered. The numbers from $0$ to $1$ with both ends are such a floor. Without the end $1$ they are not: rugs from $0$ to $\frac12$, to $\frac34$, to $\frac78$ and so on cover everything, but finitely many of them always leave a piece bare. Cartan claimed that this can be said with his sieves, without a single rug: **a space is compact exactly when each ultrafilter on it converges.**
 
-First let the floor be compact. Suppose that a decisive sieve goes to no point. Then each point $p$ has a neighbourhood that is not kept, and in it lies an open rug with $p$ on it, which is not kept either. All these rugs cover the floor, so finitely many of them do. None is kept, so the floor outside each one is kept. Then the overlap of these finitely many sets is kept. But no point lies outside all of these rugs. So the empty sheet is in the sieve, and that is forbidden.
+In plain words: a sieve that goes nowhere has slipped away through a hole, and a compact floor has none. First let the floor be compact. Suppose that a decisive sieve goes to no point. Then each point $p$ has a neighbourhood that is not kept, and in it lies an open rug with $p$ on it, which is not kept either. All these rugs cover the floor, so finitely many of them do. None is kept, so the floor outside each one is kept. Then the overlap of these finitely many sets is kept. But no point lies outside all of these rugs. So the empty sheet is in the sieve, and that is forbidden.
 
 Now the other way round. Suppose that some rugs cover the floor, but finitely many of them never do. For each finite choice a piece of floor stays bare. The bare piece of two choices together lies in both bare pieces. So the bare pieces are a filter base, and none is empty. Now Cartan went to the glass case. He needs a decisive sieve that keeps all these pieces, and only the label promises him one. If it went to a point $p$, there would be a rug on which $p$ lies. The rug is open, so it would be kept. But the floor outside the rug is one of the bare pieces, and is kept as well. That cannot be. So this sieve goes nowhere.
 
@@ -118,7 +118,7 @@ The fourth square is kept and lies in the ring, so the ring is kept. A smaller r
 
 ![Figure 5. The kept quarter after one, two, three and four cuts. After the fourth cut it lies in the dashed ring round p.](figs/05-en.svg)
 
-It fails when there are holes to escape through. On the whole line a decisive sieve can keep all rays $(r,\infty)$, and it goes to no number. The line is not compact. On the long road without its gate, sequences notice nothing: each of them has a subsequence with a limit. But the journal that notes all milestones has no cluster point there, and the road is not compact. Sequences are too short to see it. With journals it is right again: **a space is compact exactly when each net in it has a subnet with a limit.**
+It fails when there are holes to escape through. On the whole line the rays $(r,\infty)$ are a filter base, and so, by the label, there is a decisive sieve that keeps them all. It goes to no number, and the line is not compact. On the long road without its gate, sequences notice nothing. No list gets to the end of this road, so each sequence stays on a piece with two ends, and there it has a subsequence with a limit. But the journal that notes all milestones has no cluster point, and the road is not compact. With journals it is right again, for the sieve of a net lies in a decisive one, and where that one goes, a subnet goes too: **a space is compact exactly when each net in it has a subnet with a limit.**
 
 ## The road so far
 
@@ -162,6 +162,6 @@ The sign $X\setminus A$ stands for all points of $X$ that are not in $A$, and $A
 
 **The man behind the sieve.** The real Henri Cartan made no kitchen tools. In 1935 he was one of the founders of the group that wrote under the invented name Bourbaki. In 1937 he published two short notes in Paris, "Théorie des filtres" and "Filtres et ultrafiltres", the first of which has only four pages. In 1940 Bourbaki's volume on topology followed, in which limits are treated with filters. Cartan told later how such books came about: a draft was read aloud and taken apart, up to nine drafts for one chapter, "but we remained good friends". In the end everybody was tired. A sieve that decides each question at once would have been welcome there.
 
-**How much choice?** Does one get the whole axiom of choice back, if one only believes that each filter lies in an ultrafilter? J. D. Halpern and A. Levy proved that one does not. Their paper of 1971 speaks of ideals in Boolean algebras, which is the same principle in other clothes. So the label on the glass case asks for a belief that is smaller than the full axiom, and larger than none.
+**How much choice?** Does one get the whole axiom of choice back, if one only believes that each filter lies in an ultrafilter? J. D. Halpern and A. Levy proved that one does not. Their paper of 1971 states the principle in other words, those of algebra. So for the label on the glass case one has to believe less than the full axiom, but one does have to believe something.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Henri Paul Cartan" and "Bourbaki: the pre-war years", MacTutor History of Mathematics Archive; H. Cartan, Comptes Rendus de l'Académie des Sciences 205 (1937), pp. 595 to 598 and 777 to 779; J. L. Bell, "The Axiom of Choice", Stanford Encyclopedia of Philosophy.*

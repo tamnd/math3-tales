@@ -78,7 +78,10 @@ def decisions(t, num):
             inside = n % kept_after(k) == 0
             heap = n in (2, 8, 32, 128)
             fill = (ORANGE if heap else BLUE) if inside else '#fff'
-            s.rect(x - 20, y - 16, 40, 32, fill, INK if inside else PALE, 1.2, 5)
+            s.rect(x - 17, y - 16, 34, 32, fill, INK if inside else PALE, 1.2, 5)
+            if i and n - shown[i - 1] > 1:
+                s.dot(x - 25.5, y, GREY, 1.6)
+                s.dot(x - 20.5, y, GREY, 1.6)
             s.text(x, y + 6, n, '#fff' if inside else '#b9b9b9', size=15, bold=inside)
     for x, fill, words in ((40, ORANGE, t['heap']), (292, BLUE, t['other']), (540, '#fff', t['out'])):
         s.rect(x, 288, 22, 22, fill, GREY if fill == '#fff' else INK, 1.2, 4)
@@ -102,8 +105,10 @@ def case(t, num):
     s.line(404, 66, 434, 66, '#fff', 5)
     s.line(396, 72, 396, 110, '#fff', 5)
     s.rect(435, 152, 140, 32, RED, INK, 1.8, 14, .85)
-    for x in (430, 505, 580):
-        s.rect(x - 8, 194, 16, 18, ORANGE, INK, 1.4, 3)
+    for y in (80, 123, 166):
+        s.rect(620, y - 11, 20, 22, ORANGE, INK, 1.4, 3)
+        s.dot(630, y - 3, INK, 3)
+        s.line(630, y, 630, y + 5, INK, 2.4)
     s.rect(380, 226, 250, 84, '#fffdf6', '#c79a2b', 4, 4)
     for i, line in enumerate(t['label']):
         s.text(505, 250 + i * 23, line, size=16, bold=i == 2)
@@ -158,10 +163,11 @@ def square(t, num):
     # beside it the ring, five times larger
     zoom, cx, cy = 900, 540, 122
     x, y, side = quarters(4)[-1]
-    s.rect(cx + float(x - POINT[0]) * zoom, cy - float(y + side - POINT[1]) * zoom, float(side) * zoom, float(side) * zoom, BLUE, INK, 1.5, opacity=.58)
+    s.rect(cx + float(x - POINT[0]) * zoom, cy - float(y + side - POINT[1]) * zoom, float(side) * zoom, float(side) * zoom, BLUE, INK, 1.5, opacity=.9)
     s.ring(cx, cy, zoom / 10, zoom / 10, ORANGE, 3, '7 6')
+    s.dot(cx, cy, '#fff', 7)
     s.dot(cx, cy, RED, 5)
-    s.text(cx - 11, cy + 18, 'p', RED, size=17, bold=True, italic=True)
+    s.text(cx - 11, cy + 18, 'p', '#fff', size=17, bold=True, italic=True)
     s.line(p[0] + 16, p[1] - 28, cx - 50, cy - 76, GREY, 1.4, '3 4')
     s.line(p[0] + 16, p[1] + 28, cx - 50, cy + 76, GREY, 1.4, '3 4')
     s.text(cx, 238, t['ring'], size=15, bold=True)
