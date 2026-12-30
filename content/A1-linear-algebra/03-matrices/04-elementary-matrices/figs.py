@@ -26,7 +26,7 @@ TEXT = {
         tools=['1. đổi chỗ', '2. nhân', '3. cộng bội'], tool='đồ nghề', machine='cỗ máy', result='kết quả',
         recipe=['1 × hàng 1 + 0 × hàng 2', '−1 × hàng 1 + 1 × hàng 2'], left='bên trái: hàng', right='bên phải: cột',
         steps=['hàng 2 − hàng 1', 'hàng 1 − hàng 2', '½ hàng 1'], house=['ngôi nhà', 'rộng gấp đôi', 'trượt sang phải', 'trượt lên trên'],
-        minus='hàng 2 − 2 × hàng 1', good='tháo được', bad='hàng toàn số không',
+        minus='hàng 2 − 2 × hàng 1', good='tháo được', bad='hàng toàn số 0',
         big=['hàng 1 và hàng 3', 'đổi chỗ', '4 lần hàng 2', '', 'hàng 3 trừ', '2 lần hàng 1'],
         road=[('Ba món đồ nghề', 'đổi chỗ, nhân, cộng'), ('Đồ nghề là ma trận', 'dùng lên I'), ('Trái và phải', 'hàng hay cột'),
               ('Tháo ra', 'chỉ còn lại I'), ('Lắp lại', 'tháo sau lắp trước'), ('Mọi cỗ máy', 'có đường về')],
@@ -35,7 +35,7 @@ TEXT = {
                 'Món đồ ở bên trái làm đổi một hàng của cỗ máy, ở bên phải làm đổi một cột',
                 'Cỗ máy 2, 1, 2, 2 trở thành ma trận đơn vị sau ba bước',
                 'Ngôi nhà, rộng gấp đôi, rồi trượt sang phải, rồi trượt lên trên',
-                'Một cỗ máy tháo được đến ma trận đơn vị, còn máy ép thì ra một hàng toàn số không',
+                'Một cỗ máy tháo được đến ma trận đơn vị, còn máy ép thì ra một hàng toàn số 0',
                 'Ba ma trận ba hàng chỉ khác ma trận đơn vị ở những số được tô màu',
                 'Sáu bước: ba món đồ nghề, đồ nghề là ma trận, trái và phải, tháo ra, lắp lại, mọi cỗ máy có đường về']),
 }

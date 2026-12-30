@@ -21,7 +21,7 @@ Edmund works on the rows of the windows. Each of his tools does one small thing 
 | The second | One row is multiplied by a number $c$, but not by 0 | $\begin{pmatrix}\frac12&0\\0&1\end{pmatrix}$ | The second tool with $\frac1c$ |
 | The third | A multiple of one row is added to another row | $\begin{pmatrix}1&0\\-1&1\end{pmatrix}$ | The third tool with the opposite multiple |
 
-If you have solved equations by elimination, you know these three steps already. The new thing is in the third column of the table. Each tool is itself a machine, a square matrix. It is called an **elementary matrix**.
+If you have solved equations by elimination, as in Chapter 2, you know these three steps already. The new thing is in the third column of the table. Each tool is itself a machine, a square matrix. It is called an **elementary matrix**.
 
 ![Figure 1. The cigar box. Each tool differs from the identity matrix only a little.](figs/01-en.svg)
 
@@ -64,7 +64,7 @@ The second *column* was taken away from the first one. On the right side the col
 
 ## The machine comes apart
 
-Now Edmund began. His aim was the identity, because a machine that does nothing has nothing left to repair. He first made the number below the corner a zero, then the number above, and then he put the 1 in the corner.
+Now Edmund began. His aim was the identity, because a machine that does nothing has nothing left to repair. He first made the number below the upper left corner a zero, then the number beside the corner, and then he put the 1 in the corner.
 
 | Step | The tool | What is left of the machine |
 |---|---|---|
@@ -105,7 +105,7 @@ Precisely those that have a way back, and both halves of this sentence have a re
 
 If a machine is a product of tools, each tool can be undone, and so can the product, the last one first.
 
-Now take a square machine that has a way back, and start to take it apart. What could stop us? Only a row that has become all zeros, so that there is nothing to work with. A machine with a zero row gives out 0 in that place, whatever goes in, and so it never reaches all places. It cannot have a way back. But our tools have destroyed nothing. So the fault was in the machine from the beginning, and it had no way back at all. This is just what happens to the press in good clothes from the last tale:
+Now take a square machine that has a way back, and start to take it apart. What could stop us? In Chapter 2 we worked on the rows until each row either began with a 1, further to the right than the 1 above it, or had only zeros. If a square table has no row of zeros at the end, the 1s fill the main diagonal, and we have reached $I$. So the only other end is a row of zeros. A machine with a zero row gives out 0 in that place, whatever goes in, and so it never reaches all places. It cannot have a way back. But our tools have destroyed nothing. So the fault was in the machine from the beginning, and it had no way back at all. This is just what happens to the press in good clothes from the last tale:
 
 $$\begin{pmatrix}1&0\\-2&1\end{pmatrix}\begin{pmatrix}1&2\\2&4\end{pmatrix}=\begin{pmatrix}1&2\\0&0\end{pmatrix}$$
 

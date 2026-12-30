@@ -3,9 +3,9 @@ title: Không thừa một con ốc
 form: 2
 ---
 
-Trước khi bán trà, ông Edmund là thợ khóa, và đến giờ hễ có cánh cửa nào trở chứng, người ta vẫn cho gọi ông. Alice và Oliver gọi ông vì một cái cần gạt. Cần đã rời ra trong tay Oliver, còn cỗ máy của nó thì đứng đó, hàng cửa sổ trên có số 2 và 1, hàng dưới có 2 và 2, sau lưng thủng một lỗ.
+Trước khi bán trà, ông Edmund là thợ khóa, và đến giờ hễ có cánh cửa nào trở chứng, người ta vẫn cho gọi ông. Cô bé Alice và cậu bạn Oliver gọi ông vì một cái cần gạt. Cần đã rời ra trong tay Oliver, còn cỗ máy thì đứng đó, hàng cửa sổ trên có số 2 và 1, hàng dưới có 2 và 2, sau lưng thủng một lỗ.
 
-Hai đứa cứ nghĩ sẽ có một người đeo tạp dề, xách cái thùng to tướng. Ông Edmund đến với một hộp xì gà. Trong hộp có ba món đồ nghề. Ông bày chúng thành hàng trên bàn, nhìn cỗ máy, rồi lại nhìn cái hộp, như thể đang tự hỏi mình có mang thừa hay không.
+Hai bạn cứ nghĩ sẽ có một người đeo tạp dề, xách cái thùng to tướng. Ông Edmund đến với một hộp xì gà. Trong hộp có ba món đồ nghề. Ông bày chúng thành hàng trên bàn, nhìn cỗ máy, rồi lại nhìn cái hộp, như thể đang tự hỏi mình có mang thừa hay không.
 
 "Phải tháo tung ra thôi," ông nói, "rồi lắp lại."
 
@@ -21,13 +21,13 @@ Chuyện ấy thì Oliver biết. Cậu từng tháo một cái đồng hồ, v�
 | Thứ hai | Nhân một hàng với số $c$, trừ số 0 | $\begin{pmatrix}\frac12&0\\0&1\end{pmatrix}$ | Dùng món thứ hai với số $\frac1c$ |
 | Thứ ba | Cộng bội của một hàng vào hàng khác | $\begin{pmatrix}1&0\\-1&1\end{pmatrix}$ | Dùng món thứ ba với bội trái dấu |
 
-Bạn nào từng giải hệ phương trình bằng cách khử ẩn thì đã quen ba việc này. Điều mới nằm ở cột thứ ba của bảng. Mỗi món đồ nghề cũng là một cỗ máy, một ma trận vuông, gọi là **ma trận sơ cấp**.
+Bạn nào từng giải hệ phương trình bằng cách khử ẩn, như ở Chương 2, thì đã quen ba việc này. Điều mới nằm ở cột thứ ba của bảng. Mỗi món đồ nghề cũng là một cỗ máy, một ma trận vuông, gọi là **ma trận sơ cấp**.
 
 ![Hình 1. Hộp xì gà. Món nào cũng chỉ khác ma trận đơn vị một chút.](figs/01-vi.svg)
 
-Làm sao tìm được ma trận ấy? Ông Edmund chỉ cho xem. Ông lấy cỗ máy không làm gì cả, tức ma trận đơn vị $I$, rồi dùng món đồ lên chính *nó*. Nếu món thứ ba lấy hàng 2 trừ hàng 1, thì hai hàng $(1,0)$ và $(0,1)$ thành $(1,0)$ và $(-1,1)$. Cái hiện ra lúc này chính là món đồ nghề.
+Làm sao tìm được ma trận ấy? Ông Edmund chỉ cho xem. Ông lấy cỗ máy không làm gì cả, tức ma trận đơn vị $I$, rồi dùng món đồ lên *chính cỗ máy ấy*. Nếu món thứ ba lấy hàng 2 trừ hàng 1, thì hai hàng $(1,0)$ và $(0,1)$ thành $(1,0)$ và $(-1,1)$. Cái hiện ra lúc này chính là món đồ nghề.
 
-Còn vì sao với cỗ máy nào nó cũng làm đúng việc ấy? Hãy nhân nó vào bên trái rồi xem hàng 2 của kết quả:
+Còn vì sao với cỗ máy nào món đồ cũng làm đúng việc ấy? Hãy nhân món đồ vào bên trái rồi xem hàng 2 của kết quả:
 
 $$\begin{pmatrix}1&0\\-1&1\end{pmatrix}\begin{pmatrix}2&1\\2&2\end{pmatrix}=\begin{pmatrix}2&1\\0&1\end{pmatrix}$$
 
@@ -39,22 +39,22 @@ Hàng $(-1,1)$ của món đồ là một công thức pha: lấy $-1$ lần hà
 **Ba món trong hộp**
 
 | Món đầu đổi chỗ hai hàng,
-| Hàng nào cũng chịu, chẳng màng hơn thua.
-| Món hai kéo giãn như đùa,
-| Số nào cũng được, chỉ chừa không thôi.
-| Món ba nhân một hàng rồi
-| Cộng sang hàng khác, xong xuôi nhẹ nhàng.
-| Máy nào về được, đàng hoàng
-| Tháo ra, ráp lại, vẹn toàn như xưa.
+| Chẳng hàng nào giận, đôi đàng như nhau.
+| Món hai kéo giãn thật mau,
+| Nhân 0 thì mất, tìm đâu thấy hàng.
+| Món ba nhân một hàng ngang,
+| Cộng sang hàng khác, rõ ràng, thế thôi.
+| Đếm ba món, hộp hết rồi,
+| Lục thêm một lượt, chỉ lòi sợi len.
 :::
 
-## Oliver gặp số không, rồi gặp nhầm phía
+## Oliver gặp số 0, rồi đứng nhầm phía
 
 Món thứ hai có một núm vặn để chọn số $c$. Giữa 1 và $-1$ có một cái chốt, nên núm không dừng ở số 0 được. Oliver nghĩ đó là chỗ hỏng, mà trong túi cậu lại sẵn cái giũa. Giũa xong cái chốt, cậu vặn về 0 rồi thử lên hàng đầu của một cỗ máy cũ không ai dùng. Hàng ấy thành $(0,0)$. Cậu vặn sang 2, sang 5, sang 1000. Hàng ấy vẫn là $(0,0)$.
 
-Cái chốt không hỏng. Hai lần không là không, một nghìn lần không cũng là không. Món nào trong hộp cũng có đường về, và chính vì thế mới được nằm trong hộp. Với $c=0$, món thứ hai trở thành cỗ máy ép ở truyện trước, mà máy ép thì không có cần gạt.
+Cái chốt không hỏng. Hai lần 0 là 0, một nghìn lần 0 cũng là 0. Món nào trong hộp cũng có đường về, và chính vì thế mới được nằm trong hộp. Với $c=0$, món thứ hai trở thành cỗ máy ép ở truyện trước, mà máy ép thì không có cần gạt.
 
-Lát sau Oliver được phép đưa món thứ ba cho ông Edmund, và cậu gắn nó vào bên phải cỗ máy chứ không phải bên trái. Có chuyện xảy ra thật, nhưng không phải với các hàng:
+Lát sau Oliver được phép đưa món thứ ba cho ông Edmund, và cậu gắn vào bên phải cỗ máy chứ không phải bên trái. Có chuyện xảy ra thật, nhưng không phải với các hàng:
 
 $$\begin{pmatrix}2&1\\2&2\end{pmatrix}\begin{pmatrix}1&0\\-1&1\end{pmatrix}=\begin{pmatrix}1&1\\0&2\end{pmatrix}$$
 
@@ -64,7 +64,7 @@ Lần này *cột* thứ nhất bị trừ đi cột thứ hai. Đứng bên ph�
 
 ## Tháo máy
 
-Bây giờ ông Edmund bắt tay vào việc. Đích đến là ma trận đơn vị, vì cỗ máy không làm gì thì còn gì để sửa nữa. Trước hết ông biến số nằm dưới góc thành 0, rồi đến số nằm phía trên, cuối cùng đặt số 1 vào góc.
+Bây giờ ông Edmund bắt tay vào việc. Đích đến là ma trận đơn vị, vì cỗ máy không làm gì thì còn gì để sửa nữa. Trước hết ông biến số nằm dưới góc trên bên trái thành 0, rồi đến số nằm cạnh góc ấy, cuối cùng đặt số 1 vào góc.
 
 | Bước | Món đồ nghề | Cỗ máy còn lại |
 |---|---|---|
@@ -85,7 +85,7 @@ $$A^{-1}=E_3E_2E_1=\begin{pmatrix}1&-\frac12\\-1&1\end{pmatrix}$$
 
 Nhờ đó ta cũng hiểu vì sao bảng đôi $[A\mid I]$, cách tìm nghịch đảo ở truyện trước, lại cho kết quả đúng. Ở nửa trái, các món đồ biến $A$ thành $I$. Ở nửa phải, cũng những món ấy làm việc trên $I$, và để lại $E_3E_2E_1I$, tức là $E_3E_2E_1$. Nửa phải chỉ ghi lại danh sách đồ nghề đã dùng mà thôi.
 
-(Nếu ở góc là số 0, như trong $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, thì không thể dùng nó để khử số nào. Lúc ấy mới cần món thứ nhất: đổi chỗ hai hàng đã. Không phải lần nào cũng cần, và lần này thì không.)
+(Nếu ở góc là số 0, như trong $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, thì không thể dùng số ấy để khử số nào. Lúc ấy mới cần món thứ nhất: đổi chỗ hai hàng đã. Không phải lần nào cũng cần, và lần này thì không.)
 
 ## Lắp lại
 
@@ -93,9 +93,9 @@ Nhờ đó ta cũng hiểu vì sao bảng đôi $[A\mid I]$, cách tìm nghịch
 
 $$A=\begin{pmatrix}1&0\\1&1\end{pmatrix}\begin{pmatrix}1&1\\0&1\end{pmatrix}\begin{pmatrix}2&0\\0&1\end{pmatrix}=\begin{pmatrix}2&1\\2&2\end{pmatrix}$$
 
-Trên giấy kẻ ô, ta xem được ba món này làm việc, lần lượt từ phải sang trái. Ngôi nhà rộng ra gấp đôi. Rồi nó trượt sang phải, rồi trượt lên trên. Hình cuối cùng đúng là việc cỗ máy $A$ làm trong một tiếng thình.
+Trên giấy kẻ ô, ta xem được ba món này làm việc, lần lượt từ phải sang trái. Ngôi nhà rộng ra gấp đôi. Sau đó cả nhà trượt sang phải, rồi trượt lên trên. Hình cuối cùng đúng là việc cỗ máy $A$ làm trong một tiếng thình.
 
-![Hình 5. Kéo rộng, trượt sang phải, trượt lên trên. Ngôi nhà cuối cùng là kết quả của cả cỗ máy.](figs/05-vi.svg)
+![Hình 5. Kéo giãn sang ngang, trượt sang phải, trượt lên trên. Ngôi nhà cuối cùng là kết quả của cả cỗ máy.](figs/05-vi.svg)
 
 Không thừa một con ốc nào. Alice thử tháo chính cỗ máy ấy theo một thứ tự khác, cũng hết ba món, nhưng là ba món khác. Vậy các mảnh ghép không cố định như bánh răng đồng hồ. Điều cố định là lúc nào cũng tháo được.
 
@@ -105,19 +105,19 @@ Không thừa một con ốc nào. Alice thử tháo chính cỗ máy ấy theo 
 
 Nếu cỗ máy là tích của các món đồ nghề, thì món nào cũng xóa được, nên cả tích cũng xóa được, món cuối xóa trước.
 
-Bây giờ lấy một cỗ máy vuông có đường về và bắt đầu tháo. Điều gì có thể khiến ta phải dừng? Chỉ có một hàng đã thành toàn số không, không còn gì để làm tiếp. Nhưng máy có một hàng toàn số không thì ở chỗ ấy lúc nào cũng trả ra 0, đưa gì vào cũng vậy, nên không tới được mọi nơi. Máy ấy không thể có đường về. Mà đồ nghề của ta có làm hỏng gì đâu. Vậy lỗi nằm sẵn trong máy từ đầu, và nó vốn không có đường về. Cỗ máy ép ăn mặc tử tế ở truyện trước gặp đúng cảnh này:
+Bây giờ lấy một cỗ máy vuông có đường về và bắt đầu tháo. Điều gì có thể khiến ta phải dừng? Ở Chương 2, ta biến đổi cho đến khi mỗi hàng hoặc bắt đầu bằng số 1 nằm lui về bên phải so với số 1 của hàng trên, hoặc gồm toàn số 0. Bảng vuông mà cuối cùng không có hàng nào toàn số 0 thì các số 1 lấp đầy đường chéo chính, và ta đã tới $I$. Vậy chỉ còn một kết cục khác: gặp một hàng toàn số 0. Nhưng máy có một hàng toàn số 0 thì ở chỗ ấy lúc nào cũng trả ra 0, đưa gì vào cũng vậy, nên không tới được mọi nơi. Máy ấy không thể có đường về. Mà đồ nghề của ta có làm hỏng gì đâu. Vậy lỗi nằm sẵn trong máy từ đầu, và máy ấy vốn không có đường về. Cỗ máy ép ăn mặc tử tế ở truyện trước gặp đúng cảnh này:
 
 $$\begin{pmatrix}1&0\\-2&1\end{pmatrix}\begin{pmatrix}1&2\\2&4\end{pmatrix}=\begin{pmatrix}1&2\\0&0\end{pmatrix}$$
 
 Ông Edmund nhìn hàng dưới, đậy hộp lại và bảo lần này ông không lấy tiền công.
 
-![Hình 6. Bên trái là cỗ máy tháo được đến ma trận đơn vị. Bên phải là máy ép, cuối cùng ra một hàng toàn số không.](figs/06-vi.svg)
+![Hình 6. Bên trái là cỗ máy tháo được đến ma trận đơn vị. Bên phải là máy ép, cuối cùng ra một hàng toàn số 0.](figs/06-vi.svg)
 
 Máy lớn hơn vẫn dùng cái hộp ấy. Với ba hàng, mỗi món đồ là ma trận đơn vị $3\times3$ thay đổi một chút. Số bước nhiều hơn, nhưng không có món thứ tư.
 
 ![Hình 7. Ba món đồ nghề cho máy ba hàng. Chỉ những số được tô màu là khác ma trận đơn vị.](figs/07-vi.svg)
 
-Biết điều này còn có một cái lợi nữa. Muốn hiểu một tính chất của *mọi* cỗ máy có đường về, nhiều khi chỉ cần xem ba món đồ nghề. Lấy diện tích của một hình trên giấy làm ví dụ. Món thứ nhất lật mặt tờ giấy, diện tích giữ nguyên. Món thứ hai nhân mọi diện tích với $c$ (không kể dấu). Món thứ ba là phép trượt, mà phép trượt không đổi diện tích, cũng như chồng bài bị đẩy xiêu đi thì vẫn chừng ấy giấy. Vậy $A$, ghép từ hai phép trượt và một phép kéo gấp đôi, làm mọi diện tích tăng gấp đôi. Quả thật $ad-bc=2\cdot2-1\cdot2=2$.
+Biết điều này còn có một cái lợi nữa. Muốn hiểu một tính chất của *mọi* cỗ máy có đường về, nhiều khi chỉ cần xem ba món đồ nghề. Lấy diện tích của một hình trên giấy làm ví dụ. Món thứ nhất lật mặt tờ giấy, diện tích giữ nguyên. Món thứ hai nhân mọi diện tích với $c$ (không kể dấu). Món thứ ba là phép trượt, mà phép trượt không đổi diện tích, cũng như chồng bài bị đẩy xiêu đi thì vẫn chừng ấy giấy. Vậy $A$, ghép từ hai phép trượt và một phép kéo giãn gấp đôi, làm mọi diện tích tăng gấp đôi. Quả thật $ad-bc=2\cdot2-1\cdot2=2$.
 
 ## Con đường đã đi
 
@@ -156,7 +156,7 @@ Cái cúc là cúc áo của ông. Trong lúc ông ngồi khâu lại, Alice đ�
 >
 > **Tháo máy:** nếu $E_k\cdots E_2E_1A=I$ thì $A^{-1}=E_k\cdots E_2E_1$ và $A=E_1^{-1}E_2^{-1}\cdots E_k^{-1}$.
 >
-> **Những ma trận nào:** ma trận vuông khả nghịch khi và chỉ khi nó là tích của các ma trận sơ cấp. Nếu biến đổi hàng mà gặp một hàng toàn số không thì ma trận suy biến.
+> **Những ma trận nào:** ma trận vuông khả nghịch khi và chỉ khi ma trận ấy là tích của các ma trận sơ cấp. Nếu biến đổi hàng mà gặp một hàng toàn số 0 thì ma trận suy biến.
 
 Ở đây $E_1$ là món được dùng đầu tiên, $E_2$ là món thứ hai, $E_k$ là món cuối cùng. Ba dấu chấm thay cho các món ở giữa. Ma trận suy biến là ma trận vuông không có nghịch đảo, còn $\ne$ nghĩa là "khác".
 
@@ -168,8 +168,8 @@ Cái cúc là cúc áo của ông. Trong lúc ông ngồi khâu lại, Alice đ�
 | Dùng món đồ lên $I$ | Cỗ máy không làm gì cho thấy món đồ là gì | Tìm các số của một món đồ |
 | Trái và phải | Bên trái là hàng, bên phải là cột | Đặt món đồ đúng phía |
 | $E_3E_2E_1A=I$ | Món dùng đầu tiên đứng sát cỗ máy | Tiện đường tìm luôn nghịch đảo |
-| $A$ là một tích | Một phép kéo và hai phép trượt | Lắp cỗ máy từ những mảnh nhỏ |
-| Hàng toàn số không | Ông Edmund đậy hộp lại | Nhận ra ma trận suy biến |
+| $A$ là một tích | Một phép kéo giãn và hai phép trượt | Lắp cỗ máy từ những mảnh nhỏ |
+| Hàng toàn số 0 | Ông Edmund đậy hộp lại | Nhận ra ma trận suy biến |
 
 ## Thử nghĩ xem
 
