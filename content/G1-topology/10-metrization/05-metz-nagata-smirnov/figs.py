@@ -1,6 +1,6 @@
 """The eight pictures of G1 10.5, drawn from the paintings, the floors and the distances in sums.py."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import hermit, layer, rug, shade, stack
 
 GREEN = '#2f7d6b'
@@ -11,8 +11,8 @@ TEXT = {
         ballx='ball of radius r around x', bally='ball of radius 1/n around y', v='rug V of floor n',
         around=['open set around 0', 'open set around 0′'], both='both sets have these houses',
         ask=['Regular?', 'σ-locally finite basis?'], yes='yes', no='no', fits='a ruler fits', none='no ruler',
-        cities=[['City of Hermits', 'Long Street', 'harbour town', 'palace with rooms 1, 2, 3, ...'], ['Arrow Street', 'palace with a lamp|for each number'],
-                ['two stones with|the same open sets', 'street with two houses 0'], ['two such stones|beside Arrow Street']],
+        cities=[['City of Hermits', 'Long Street', 'harbour town', 'palace with rooms 1, 2, 3, ...'], ['Arrow Street', 'palace with a lamp|for each edge point'],
+                ['two stones with|the same open sets', 'street with two houses 0'], ['no city|of this chapter']],
         road=[('City of Hermits', 'too many for a list'), ('One weight per floor', 'the greatest difference'), ('Rugs on floors', 'σ-locally finite'),
               ('Regular', 'rug on rug, edge and all'), ('Balls of radius 1/n', 'floors from a ruler'), ('Nagata and Smirnov', 'exactly when')],
         titles=['Five houses with a hermit in each, each in its own dashed ring, and a table of five paintings with one black cell each',
@@ -24,13 +24,13 @@ TEXT = {
                 'A table with four fields: regular yes or no, floors yes or no. Each city of the chapter stands in one field',
                 'Six steps: City of Hermits, one weight per floor, rugs on floors, regular, balls of radius 1/n, Nagata and Smirnov']),
     'vi': dict(
-        house='nhà', painting='tranh của', shade='sắc độ', floor='tầng', middle='giữa tại',
+        house='nhà', painting='tranh của', shade='sắc độ', floor='tầng', middle='chính giữa:',
         sheets=['tờ 1', 'tờ 2', 'tờ 3', 'tổng có trọng số'], rug='tấm thảm từ 1 đến 4',
         ballx='quả cầu bán kính r quanh x', bally='quả cầu bán kính 1/n quanh y', v='tấm thảm V ở tầng n',
         around=['tập mở quanh 0', 'tập mở quanh 0′'], both='cả hai tập đều có các nhà này',
         ask=['Chính quy?', 'Cơ sở σ-hữu hạn địa phương?'], yes='có', no='không', fits='có thước vừa', none='không có thước',
-        cities=[['thành phố Ẩn Sĩ', 'Phố Dài', 'thị trấn bến cảng', 'cung điện có phòng 1, 2, 3, ...'], ['Phố Mũi Tên', 'cung điện có mỗi số|một ngọn đèn'],
-                ['hai viên đá có chung|mọi tập mở', 'phố có hai nhà số 0'], ['hai viên đá ấy|đặt cạnh Phố Mũi Tên']],
+        cities=[['thành phố Ẩn Sĩ', 'Phố Dài', 'thành phố cảng', 'cung điện có phòng 1, 2, 3, ...'], ['Phố Mũi Tên', 'cung điện mỗi điểm|mép thước một đèn'],
+                ['hai viên đá có chung|mọi tập mở', 'phố có hai nhà số 0'], ['không thành phố nào|trong chương']],
         road=[('Thành phố Ẩn Sĩ', 'không danh sách nào đủ'), ('Mỗi tầng một trọng số', 'lấy độ lệch lớn nhất'), ('Thảm xếp theo tầng', 'σ-hữu hạn địa phương'),
               ('Chính quy', 'thảm trên thảm, kể cả mép'), ('Quả cầu bán kính 1/n', 'từ thước ra các tầng'), ('Nagata và Smirnov', 'khi và chỉ khi')],
         titles=['Năm ngôi nhà, mỗi nhà một ẩn sĩ và một vòng đứt nét riêng, cùng bảng năm bức tranh, mỗi bức có một ô đen',
@@ -77,6 +77,8 @@ def floors(t, num):
     def x(v):
         return 110 + 275 * float(v)
     place = .8
+    for base in (44, 140, 236):
+        s.rect(10, base - 18, 680, 72, SAND, r=6, opacity=.75)
     s.rect(x(place) - 8, 20, 16, 296, ORANGE, opacity=.35)
     for n, colour in ((3, GREEN), (2, BLUE), (1, '#6b5b8c')):
         base = {3: 44, 2: 140, 1: 236}[n]
@@ -90,7 +92,6 @@ def floors(t, num):
                 ends(s, x(a), x(a), y, colour)
             if b < 2:
                 ends(s, x(b), x(b), y, colour)
-        s.line(x(0), base + 58, x(2), base + 58, PALE, 1.5)
     s.line(x(0), 324, x(2), 324, INK, 2)
     for v in (0, .5, 1, 1.5, 2):
         s.line(x(v), 319, x(v), 329, INK, 1.5)
@@ -207,8 +208,8 @@ def zeros(t, num):
 
 
 def lid(t, num):
-    s = Sheet(700, 350)
-    x, y, w, h = 140, 78, 272, 124
+    s = Sheet(700, 370)
+    x, y, w, h = 140, 78, 272, 134
     s.text(x + w, 24, t['ask'][1], bold=True)
     s.text(20, y + h - 6, t['ask'][0], at='start', bold=True)
     for i, word in enumerate((t['yes'], t['no'])):
@@ -217,7 +218,8 @@ def lid(t, num):
     for i, names in enumerate(t['cities']):
         a, b = x + w * (i % 2), y + h * (i // 2)
         s.rect(a, b, w - 6, h - 6, GREEN if i == 0 else SAND, INK, 2.5 if i == 0 else 1.2, 6, .22 if i == 0 else .6)
-        s.text(a + w / 2 - 3, b + 26, t['fits' if i == 0 else 'none'], bold=True, size=16)
+        if i < 3:
+            s.text(a + w / 2 - 3, b + 26, t['fits' if i == 0 else 'none'], bold=True, size=16)
         line = b + 47
         for name in names:
             for part in name.split('|'):

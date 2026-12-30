@@ -7,28 +7,28 @@ GREEN = '#2f7d6b'
 RED = '#c0392b'
 TEXT = {
     'en': dict(
-        brigade='brigade', house='house', street='Long Street', fire='fire at 0', zoom='any room around 0', many='infinitely many districts enter here',
+        brigade='brigade', house='house', street='Long Street', fire='fire at 0', whole='head brigade: the whole street', zoom='any room around 0', many='infinitely many districts enter here',
         room='room around 2.3', around='around', at='at 2.3', shares='share', total='together 1',
         round='round', step='step', order=['brigade 1', 'brigade 2', 'brigade 3'],
         three='at least 3 steps', one='1 step', gap='gap: at least 1 step', old=('old district of', 'the first brigade'), c='c: first brigade', d='c′: brigade behind it',
         road=[('Open cover', 'each house is served'), ('Locally finite', 'no crowd near a house'), ('Refinement', 'new ones inside old ones'),
               ('Shares', '0.7 and 0.3'), ('Queue and rounds', 'three steps, one step'), ('Theorem of Stone', 'a ruler gives this order')],
         titles=['A street from -5 to 5 with four pieces around 0, one above the other, and four people with helmets at the fire',
-                'The street from 0 to 1 with pieces that get shorter and shorter towards 0, and a small room around 0',
+                'The street from 0 to 1 with pieces that get shorter and shorter towards 0, a long piece that is the whole street, and a small room around 0',
                 'Overlapping pieces from n-1 to n+1 around 0, 1, 2, 3 and 4. The room from 1.8 to 2.8 is entered by those around 1, 2 and 3',
                 'Four triangles with the height 1 over 1, 2, 3 and 4. A line at 2.3 meets two of them at 0.7 and 0.3',
                 'Three rows for the rounds 2, 3 and 4 above the street from 0 to 3. In each row the pieces of brigades 1, 2 and 3 have gaps between them',
                 'Two small balls with the centres c and c prime. The dotted large ball of three steps around c does not contain c prime',
                 'Six steps: open cover, locally finite, refinement, shares, queue and rounds, theorem of Stone']),
     'vi': dict(
-        brigade='đội', house='nhà số', street='Phố Dài', fire='cháy ở 0', zoom='khoảng nào quanh 0 cũng vậy', many='vô hạn vùng lấn vào đây',
+        brigade='đội', house='nhà', street='Phố Dài', fire='cháy ở 0', whole='đội trưởng: cả con phố', zoom='quanh 0, khoảng nào cũng thế', many='vô hạn vùng lấn vào đây',
         room='khoảng quanh 2,3', around='quanh', at='ở 2,3', shares='phần việc', total='cộng lại bằng 1',
         round='vòng', step='bước', order=['đội 1', 'đội 2', 'đội 3'],
         three='ít nhất 3 bước', one='1 bước', gap='quãng cách: ít nhất 1 bước', old=('vùng cũ của', 'đội đứng trước'), c='c: đội đứng trước', d='c′: đội đứng sau',
         road=[('Phủ mở', 'nhà nào cũng có người lo'), ('Hữu hạn địa phương', 'gần nhà không có đám đông'), ('Phủ mịn hơn', 'vùng mới trong vùng cũ'),
               ('Chia phần việc', '0,7 và 0,3'), ('Xếp hàng, đi vòng', 'ba bước, một bước'), ('Định lý Stone', 'có thước thì có nền nếp')],
         titles=['Con phố từ -5 đến 5 với bốn đoạn quanh số 0 xếp chồng lên nhau, và bốn người đội mũ đứng bên đám cháy',
-                'Con phố từ 0 đến 1 với các đoạn ngắn dần về phía 0, và một khoảng nhỏ quanh số 0',
+                'Con phố từ 0 đến 1 với các đoạn ngắn dần về phía 0, một vùng dài là cả con phố, và một khoảng nhỏ quanh số 0',
                 'Các đoạn gối lên nhau từ n-1 đến n+1 quanh 0, 1, 2, 3 và 4. Các đoạn quanh 1, 2 và 3 lấn vào khoảng từ 1,8 đến 2,8',
                 'Bốn hình tam giác cao 1 trên các số 1, 2, 3 và 4. Đường dọc tại 2,3 cắt hai hình ở 0,7 và 0,3',
                 'Ba hàng cho vòng 2, 3 và 4 phía trên con phố từ 0 đến 3. Trong mỗi hàng, đoạn của các đội 1, 2 và 3 cách nhau một quãng',
@@ -77,12 +77,12 @@ def crowd(t, num):
 
 
 def tight(t, num):
-    s = Sheet(700, 230)
+    s = Sheet(700, 266)
 
     def x(v):
         return 90 + 560 * float(v)
-    s.rect(x(0) - 34, 66, 68, 96, ORANGE, opacity=.2)
-    for n in range(1, 60):
+    s.rect(x(0) - 34, 66, 68, 130, ORANGE, opacity=.2)
+    for n in range(1, 13):
         a, b = shrinking(n)
         y = 100 if n % 2 else 126
         if n < 6:
@@ -90,11 +90,15 @@ def tight(t, num):
             if n < 4:
                 s.text((x(a) + x(b)) / 2, y - 14 if n % 2 else y + 26, f'{t["brigade"]} {n}', size=15)
         else:
-            s.line(x(a), y, x(b), y, BLUE if n % 2 else GREEN, 7)
-    s.line(x(0) - 60, 180, x(1) + 24, 180, INK, 2)
+            s.add(f'<rect x="{x(a):.1f}" y="{y - 4}" width="{x(b) - x(a):.1f}" height="8" fill="{BLUE if n % 2 else GREEN}"/>')
+    for k in range(3):
+        s.dot(x(0) + 10 + 8 * k, 113, INK, 1.8)
+    s.line(x(0) - 60, 166, x(1) + 34, 166, GREY, 7)
+    s.text((x(.5) + x(1)) / 2, 190, t['whole'], size=15)
+    s.line(x(0) - 60, 216, x(1) + 34, 216, INK, 2)
     for v, words in ((0, '0'), (1 / 4, '1/4'), (1 / 3, '1/3'), (1 / 2, '1/2'), (1, '1')):
-        s.line(x(v), 175, x(v), 185, INK, 1.5)
-        s.text(x(v), 206, words, size=15)
+        s.line(x(v), 211, x(v), 221, INK, 1.5)
+        s.text(x(v), 242, words, size=15)
     s.text(24, 28, t['zoom'], at='start', size=16, bold=True)
     s.text(24, 50, t['many'], at='start', size=15)
     return s
@@ -148,7 +152,10 @@ def turns(t, num):
         for k in (1, 2, 3):
             for a, b in table[n, k][1]:
                 a = max(a, 0)
-                s.rect(x(a), y - 13, x(b) - x(a), 26, colours[k], colours[k], 2, 3, .3)
+                s.rect(x(a), y - 13, x(b) - x(a), 26, colours[k], opacity=.3)
+                for end in (a, b):
+                    if end:
+                        s.line(x(end), y - 13, x(end), y + 13, colours[k], 2.5, '4 4')
                 if n == 2:
                     s.text((x(a) + x(b)) / 2, y + 6, k, size=16, bold=True)
                 else:

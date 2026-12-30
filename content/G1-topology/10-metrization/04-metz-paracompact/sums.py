@@ -70,7 +70,7 @@ if __name__ == '__main__':
     tiny = [(-F(1, k), F(1, k)) for k in (2, 10, 100)]
     # (-n, n): house 0 lies in all of them; to keep only some of them does not help
     assert all(has(wide(n), 0) for n in range(1, 500))
-    # (1/(n+1), 1/n): each place in at most one, and still each room around 0 meets nearly all
+    # (1/(n+1), 1/n): each place in at most one (and in the whole street of the head brigade), and still each room around 0 meets nearly all
     assert all(sum(has(shrinking(n), F(j, 997)) for n in range(1, 1200)) <= 1 for j in range(998))
     assert not any(has(shrinking(n), 0) for n in range(1, 500))
     assert all(sum(meets(shrinking(n), room) for n in range(1, 500)) >= 398 for room in tiny)
@@ -83,6 +83,7 @@ if __name__ == '__main__':
     assert [n for n in range(-9, 10) if meets(block(n), (-F(1, 2), F(1, 2)))] == [-1, 0, 1]
     assert all(wide(abs(n) + 1)[0] <= block(n)[0] and block(n)[1] <= wide(abs(n) + 1)[1] for n in range(-50, 51))
     assert [float(share(n, F('2.3'))) for n in (1, 2, 3, 4)] == [0, .7, .3, 0]
+    assert share(2, F('2.3')) * 10 + share(3, F('2.3')) * 20 == 13                   # buckets of water
     # a room of 1 around a house meets the blocks (n-1, n+2) for at most five n
     assert max(sum(meets((F(n - 1), F(n + 2)), (F(j, 7) - 1, F(j, 7) + 1)) for n in range(-9, 10)) for j in range(-20, 21)) <= 5
     # Rudin's rounds on Long Street
@@ -90,6 +91,7 @@ if __name__ == '__main__':
     new = {k: v for k, v in new.items() if k[1] < 7}                                # the last brigade has no neighbour to the right
     assert not [k for k in new if k[0] == 1] and not [k for k in new if k[0] > 4]
     assert new[2, 1] == ([(0, F(1, 4))], [(-F(1, 4), F(1, 2))]) and new[2, 2] == ([(1, F(5, 4))], [(F(3, 4), F(3, 2))])
+    assert 1 - 3 * step(2) == F(1, 4) and 1 - 3 * step(3) == F(5, 8)               # the houses that brigade 1 can choose
     assert new[3, 1] == ([(F(1, 2), F(5, 8))], [(F(3, 8), F(3, 4))]) and new[3, 2] == ([(F(3, 2), F(13, 8))], [(F(11, 8), F(7, 4))])
     assert new[4, 1] == ([(F(3, 4), F(3, 4))], [(F(11, 16), F(13, 16))]) and new[4, 2] == ([(F(7, 4), F(7, 4))], [(F(27, 16), F(29, 16))])
     assert all(any(has(d, F(j, 64)) for d in done) for j in range(64 * 5))          # each house is served

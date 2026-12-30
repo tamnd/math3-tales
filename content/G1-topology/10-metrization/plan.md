@@ -27,7 +27,7 @@ The question of the chapter: which spaces have a ruler that fits their open sets
 | 10.3 | Without weights the ruler gives another list of open sets | The weights only keep the sum small | One lamp that walks down the corridor |
 | 10.3 | Uncountably many rooms with two points each: not first countable, so no ruler. Compact and metrizable are two properties | One can always choose better weights | A room for each point on the edge of Oliver's ruler, and a list of clerks |
 | 10.4 Paracompact spaces | An open cover: each house lies in a district | More brigades give more safety | A fire in a waste-paper basket and infinitely many brigades |
-| 10.4 | Locally finite: each place has a neighbourhood that meets only finitely many districts. The whole family can be infinite | Finite at each place is enough | Three decrees of the king, and the houses at $1,\frac12,\frac13,\dots$ |
+| 10.4 | Locally finite: each place has a neighbourhood that meets only finitely many districts. The whole family can be infinite | Finite at each place is enough | Three decrees of the king, and districts that get shorter towards house $0$ |
 | 10.4 | A refinement cuts districts smaller, and does not only cross some of them out | One can always throw away the extra districts | The districts $(-n,n)$ |
 | 10.4 | Paracompact: each open cover has a locally finite open refinement. Compact spaces and the real line have this | Paracompact is a second word for compact | Long Street, one block at a time |
 | 10.4 | Partition of unity: the brigades share one duty, and near each house only finitely many shares are not zero | Infinite sums are no danger | The duty table of the street |

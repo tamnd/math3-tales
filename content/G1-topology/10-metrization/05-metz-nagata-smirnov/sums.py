@@ -29,8 +29,8 @@ def distance(x, y, floors):
 
 
 def layer(k, x):
-    """Victor's painting number k for the rug (1, 4): black from 1 + 2^(1-k) to 4 - 2^(1-k), white outside (1, 4)."""
-    x, edge = F(x), F(2, 2 ** k)
+    """Victor's painting number k for the rug (1, 4): black on A_k, from 1 + 1/2^k to 4 - 1/2^k, white outside (1, 4)."""
+    x, edge = F(x), F(1, 2 ** k)
     return max(F(0), min(F(1), (x - 1) / edge, (4 - x) / edge))
 
 
@@ -92,6 +92,11 @@ if __name__ == '__main__':
     # Victor's stack for the rug (1, 4) is white outside the rug and at no place on it
     assert [layer(1, v) for v in (1, 2, 3, 4)] == [0, 1, 1, 0] and stack(F(3, 2)) > F(3, 4) - F(1, 2 ** 20)
     assert all((stack(F(j, 50)) > 0) == (1 < F(j, 50) < 4) for j in range(0, 260))
+    # A_n joins the rugs of floor n that lie in (1, 4) with both ends, and sheet n is black exactly there
+    for n in range(1, 6):
+        inside = [rug(n, k) for k in range(2 ** (n + 2) + 1) if 1 < rug(n, k)[0] and rug(n, k)[1] < 4]
+        assert (min(inside)[0], max(inside)[1]) == (1 + F(1, 2 ** n), 4 - F(1, 2 ** n))
+        assert all((layer(n, F(j, 64)) == 1) == any(a <= F(j, 64) <= b for a, b in inside) for j in range(320))
     # the way back: two places on a rug inside a ball of radius 1/n are nearer than 2/n; for the room 0.1 floor 21 is the first good one
     assert min(n for n in range(1, 99) if F(2, n) < F(1, 10)) == 21
     # in a finite city one floor is enough for each list, so only "regular" decides: exactly one of 29 lists has a ruler

@@ -9,7 +9,7 @@ TEXT = {
     'en': dict(
         who=[('Postman', 'postman'), ('Crow', 'crow'), ('Crane', 'crane')], lumps='lumps',
         things=dict(salt='salt', sugar='sugar', flour='flour', lentils='lentils'), sep=', ',
-        upper='upper corridor', lower='lower corridor', rest=['all lamps', 'after 8'], lamp='lamp', weight='weight', on='on', off='off', right='right', wrong='wrong',
+        upper='upper corridor', lower='lower corridor', rest='rest', lamp='lamp', weight='weight', on='on', off='off', right='right', wrong='wrong',
         gap='no fraction here',
         titles=['Three balls of radius 3 on squared paper: 25 lumps in a square on its corner, 29 in a circle, 49 in a square that lies flat',
                 'A map of salt, sugar, flour and lentils with the six distances',
@@ -18,7 +18,7 @@ TEXT = {
     'vi': dict(
         who=[('Người đưa thư', 'postman'), ('Con quạ', 'crow'), ('Cần cẩu', 'crane')], lumps='viên',
         things=dict(salt='muối', sugar='đường', flour='bột mì', lentils='đậu lăng'), sep='; ',
-        upper='hành lang trên', lower='hành lang dưới', rest=['mọi đèn', 'sau đèn 8'], lamp='đèn', weight='trọng số', on='sáng', off='tắt', right='đúng', wrong='sai',
+        upper='hành lang trên', lower='hành lang dưới', rest='phần còn lại', lamp='đèn', weight='trọng số', on='sáng', off='tắt', right='đúng', wrong='sai',
         gap='không có phân số nào',
         titles=['Ba quả cầu bán kính 3 trên giấy kẻ ô: 25 viên trong hình vuông đứng trên một góc, 29 viên trong hình tròn, 49 viên trong hình vuông nằm ngang',
                 'Bản đồ của muối, đường, bột mì và đậu lăng với sáu khoảng cách',
@@ -92,7 +92,8 @@ def two(t, num):
         s.text(x(n), 194, t['right'] if same else t['wrong'], size=15, bold=not same, colour=GREEN if same else ORANGE)
         s.text(x(n), 222, f'1/{2 ** n}', size=15)
     s.rect(590, 34, 92, 140, PALE, GREY, 1.5, 8)
-    s.text(636, 24, '9, 10, ...' if t['sep'] == ', ' else '9; 10; ...', size=15)
+    s.text(636, 24, '9, 10, ...', size=15)
+    s.text(636, 115, t['rest'], size=14, bold=True)
     for k, on in enumerate((1, 0, 1)):
         bulb(s, 608 + 28 * k, 70, on, 9)
         bulb(s, 608 + 28 * k, 150, 1 - on, 9)

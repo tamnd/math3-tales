@@ -28,13 +28,13 @@ Guess first: who needs the most sugar, and how much more than the others?
 
 ![Figure 1. The three balls of radius 3 in sugar. The middle lump is the bakery. A solid edge belongs to the ball, because here "at most 3" counts.](figs/01-en.svg)
 
-Do not clear the table yet. Each crossing that has a lump of the postman gets one from the crow, and each that has one from the crow gets one from the crane. Then let the postman go up to $6$. He now needs $85$ lumps, and all $49$ crossings of the crane are among his. This is the chain $d_\infty\le d_2\le d_1\le2d_\infty$ in sugar. The three rulers disagree about how much sugar one needs. But inside each ball of one ruler there is a ball of each of the others, and so they agree about what is open.
+Do not clear the table yet. Each crossing that has a lump of the postman gets one from the crow, and each that has one from the crow gets one from the crane. Then let the postman go up to $6$. He now needs $85$ lumps, and all $49$ crossings of the crane are among his. This is the chain $d_\infty\le d_2\le d_1\le2d_\infty$ in sugar. It works in the same way for each radius $r$, however small: the ball of the crane with half the radius lies in the ball of the postman, that one in the ball of the crow, and that one in the ball of the crane. So inside each ball of one ruler there is a ball of each of the others, and they agree about what is open. (These balls of sugar include their edge, "at most $r$", and those in the tales did not, "nearer than $r$". For the open sets this makes no difference, because a ball without its edge lies in the ball with it, and that one lies in each larger ball without its edge.)
 
 ### Second experiment: how far is salt from sugar?
 
 You need four things from the kitchen and a pencil. Nagata's shelf had salt, sugar, flour and lentils. No tape can say how far salt is from sugar. So make a ruler as Urysohn did, from pictures of the city. A question with a mark from $0$ to $1$ is such a picture. Their first question was "Is it white?" and their second "Is it fine?". The first has the weight $\frac12$, the second $\frac14$.
 
-With these two questions salt and sugar have the same marks, and their distance is $0$. That is forbidden for two different things. A cook also has a word for it. So a third question was needed, with the weight $\frac18$: "Is it sweet?"
+With these two questions salt and sugar have the same marks, and their distance is $0$. That is forbidden for two different things. Each cook who has ever mixed them up agrees. So a third question was needed, with the weight $\frac18$: "Is it sweet?"
 
 | Question | Weight | Salt | Sugar | Flour | Lentils |
 |---|---:|---:|---:|---:|---:|
@@ -50,14 +50,14 @@ Now ask your own questions about your own shelf, until no two things have the di
 
 ### Third experiment: two corridors
 
-Lay two rows of playing cards on the table, one below the other. They are two corridors of the palace in which each room has one lamp. A card with its face up is a lamp that is on. The rows go on without end, so for all the cards after the eighth put down one more card with the word "rest".
+You need playing cards. Two rows, one below the other, are two corridors of the palace in which each room has one lamp. A card with its face up is a lamp that is on. Lay eight cards for the upper corridor: up, down, up, up, down, down, up, down. Lay the same eight below them. The corridors go on without end, so put down one more card, the "rest", for all the lamps after the eighth. Write "right" on one side of it and "wrong" on the other, and begin with "right".
 
 A lamp in the lower corridor is *right* if it is like the lamp above it, otherwise it is *wrong*. The distance of the corridors is the sum of the weights of the wrong lamps, $\frac12$ for the first, $\frac14$ for the second, and so on. *Make the distance smaller than $\frac14$ with as few right lamps as possible.* Guess first how many lamps must be right. Is it a finite number at all?
 
 ::: {.play #two-corridors}
 ![Figure 3. The upper corridor never changes. In the lower one the lamps 1, 4 and 8 are right, and all others are wrong, also those after the eighth. The distance is 111/256, and that is too much.](figs/03-en.svg)
 
-On paper: turn the cards of the lower row and add the weights of the wrong ones. The card "rest" stands for all lamps after the eighth. They weigh together $\frac1{256}$, just as much as lamp $8$ alone.
+On paper: the upper row stays as it lies. In the lower row turn any cards you like, also the "rest", and add the weights of the wrong lamps. If the "rest" shows "wrong", all lamps after the eighth are wrong, and together they weigh $\frac1{256}$, just as much as lamp $8$ alone.
 :::
 
 These are the cases:
@@ -70,16 +70,18 @@ These are the cases:
 | All lamps from the third on, but lamp 8 is right | $\frac14-\frac1{256}=\frac{63}{256}$ | yes, with three right lamps |
 | All lamps from the fourth on | $\frac18$ | yes, also with three right lamps |
 
-So the first two lamps must be right, and of all the others one more, whichever you like. Infinitely many lamps may be wrong. All lamps from the third on weigh together exactly as much as the second lamp alone. That is why one of them has to help.
+So the first two lamps must be right, and of all the others one more, whichever you like. Infinitely many lamps may be wrong. All lamps from the third on weigh together exactly as much as the second lamp alone. All of them wrong is exactly $\frac14$, so one of them must be right to get below it.
 
 ## Puzzles
+
+Puzzles 1 and 2 need the first tale, puzzle 3 the second, puzzle 4 the third and puzzle 5 the fourth. Puzzle 6 needs the fifth, and the last two go through the whole chapter.
 
 1. A church stands $6$ blocks east and $8$ blocks north of the bakery. How far is it for the crow, the postman and the crane? Name a place for which all three say the same.
 2. Oliver measures two houses on a street by the square of the difference of their numbers: $d(x,y)=(x-y)^2$. Which promise of a metric is broken?
 3. On a shelf stand eight things. You may ask only questions with the answers yes $=1$ and no $=0$. How many questions do you need at least, so that no two things have the distance $0$? How large can a distance be then, if the weights are $\frac12,\frac14,\frac18,\dots$?
 4. Two corridors have the distance exactly $\frac12$. Which lamps are wrong? There are two solutions.
 5. In Long Street, brigade $n$ has the district from $n$ to $n+2$ without the ends, for each whole number $n$. How many districts contain house $2.5$, and how many contain house $2$? Are the three decrees kept, if the old districts were $(-n,n)$?
-6. A resident has the room $0.01$ in an open set. On which floor does Nagata find a rug that lies under him and does not leave this room, if floor $n$ comes from the balls of radius $\frac1n$?
+6. Floor $n$ of a library comes from the balls of radius $\frac1n$. A resident has the room $0.01$ in an open set. To which floor must Nagata go, so that he is sure to find a rug that has the resident on it and does not leave the open set?
 7. Does a ruler fit? Decide with the two questions on the lid. (a) A city with $100$ places in which each place alone is open. (b) A line on which only the empty set and the whole line are open. (c) A palace with rooms $1,2,3,\dots$, and in each room two stones, each of which is open alone.
 8. Oliver has written four sentences into his notebook, and all four are wrong. Find a city against each of them. (a) Each city with a ruler has a countable basis. (b) Each paracompact city has a ruler. (c) Each city with a ruler is compact. (d) A city with a ruler at each door has one ruler for all.
 
@@ -109,12 +111,12 @@ The spaghetti had been ready for some time. While they ate, Alice wrote the chap
 | The hermits | When exactly is there a ruler? | Regular, with a $\sigma$-locally finite basis | A ruler at each door is not enough |
 
 ::: {.verse}
-**With Sauce**
+**Beside the Plate**
 
-| The crow, the postman and the crane
-|     Each draw a different ball.
-| Ask what is open, ask again:
-|     One answer from them all.
+| The postman, crow and crane each lay
+|     A different kind of ball.
+| Ask what is open, and they say
+|     The same thing, one and all.
 |
 | No crowd may stand before a door,
 |     Or else one cannot add.
@@ -127,18 +129,18 @@ The spaghetti had been ready for some time. While they ate, Alice wrote the chap
 |     To write the answers down.
 :::
 
-Nagata put the box back on the shelf. It was no longer empty, and it no longer promised too much. He dusted it, first outside and then inside, and he was not surprised that nobody had asked for a receipt.
+Nagata put the box back on the shelf. It was no longer empty, and it no longer promised too much. He dusted it, first outside and then inside. How long his spaghetti is, nobody knows to this day, because there was none left.
 
 ## The next door
 
 Behind the last house of Topolia a path begins that belongs to another land. A sign said *Kingdom of Fractions*. On it each place is a fraction, such as $\frac75$ or $\frac{141}{100}$, and there are no other places.
 
-Oliver had his ruler in his hand and wished to try it. He began at $1$ and went to $1.4$, then to $1.41$, to $1.414$, to $1.4142$. Each of these is a fraction, and his foot always found ground. The steps were $0.4$, then $0.01$, then $0.004$, then $0.0002$. Nobody had ever walked more carefully towards something.
+Oliver had his ruler in his hand and wished to try it. He began at $1$ and went to $1.4$, then to $1.41$, to $1.414$, to $1.4142$. Each of these is a fraction, and his foot always found ground. The steps were $0.4$, then $0.01$, then $0.004$, then $0.0002$.
 
-![Figure 4. The walk in the Kingdom of Fractions. Each line shows a short piece of the line above, ten times as large. The ring marks a spot at which there is no fraction.](figs/04-en.svg)
+![Figure 4. The walk in the Kingdom of Fractions. Each line shows a short piece of the line above, ten times as large. The ring marks a spot at which there is no fraction. The step to 1.4142 is too short to be drawn here.](figs/04-en.svg)
 
 "I am nearly there," he called.
 
-Alice looked at the map. The square of $1.414$ is a little less than $2$, and the walk went on to the number whose square is exactly $2$. But no fraction has this square. So on the map there was no house at this spot and no spot either, only fractions on both sides, as near as one likes. Oliver's ruler was a good one, and it fitted the kingdom. It just did not know that anything was missing.
+Alice looked at the map. The square of $1.414$ is a little less than $2$, and the walk went on to the number whose square is exactly $2$. But no fraction has this square. (Shorten the fraction $\frac pq$ as far as possible. If $p^2=2q^2$, then $p$ is even, so $p^2$ can be divided by $4$, and then $q$ is even too. So one could have shortened it by $2$.) The kingdom has no place there, only fractions on both sides, as near as one likes. Oliver's ruler was a good one, and it fitted the kingdom. It just did not know that anything was missing.
 
 What if the steps come nearer and nearer to each other, and there is no place where they arrive?
