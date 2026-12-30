@@ -152,7 +152,7 @@ First there was something more urgent. Alice counted what a day in Topolia is ma
 
 How to read the signs: $\{x\in X: f(x)\in V\}$ is the set of all $x$ in $X$ for which $f(x)$ is in $V$. The set $f(U)$ is the **image** of $U$, all the places that $f$ reaches from $U$, and $\subseteq$ says "is a part of". Many books say **neighbourhood** in line 3. A neighbourhood of $x$ is any set that contains an open set around $x$. The proof uses that an inverse image respects everything one does with sets:
 
-$$f^{-1}\Bigl(\bigcup_i V_i\Bigr)=\bigcup_i f^{-1}(V_i),\qquad f^{-1}\Bigl(\bigcap_i V_i\Bigr)=\bigcap_i f^{-1}(V_i),\qquad f^{-1}(Y\setminus V)=X\setminus f^{-1}(V).$$
+$$\begin{aligned}f^{-1}\Bigl(\bigcup_i V_i\Bigr)&=\bigcup_i f^{-1}(V_i),\\ f^{-1}\Bigl(\bigcap_i V_i\Bigr)&=\bigcap_i f^{-1}(V_i),\\ f^{-1}(Y\setminus V)&=X\setminus f^{-1}(V).\end{aligned}$$
 
 Here $\bigcup$ puts sets together, $\bigcap$ keeps what they share, and $Y\setminus V$ is everything in $Y$ outside $V$.
 
