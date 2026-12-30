@@ -10,26 +10,26 @@ GELSOTH = ('bernard', dict(coat='#3d5a66', hair='#9b9b96'))
 TEXT = {
     'en': dict(
         river='river', nest='nest: 41 cm', water='water: 40 cm', wheel='wheel: 16', x='wheel (notches)', y='pond (cm)', noon='noon', hole='no value', blot='wrong value', jump='no limit', good='nothing missing', mill='mill (turns a minute)', pondcm='pond (cm)', click='only 16 is in the window', line='nest', to='to',
-        road=[('Take the value', 'f(a) at the place'), ('Bet', 'name a closeness'), ('Window', 'it may depend on a'), ('Build', 'sum, product, chain'), ('Use', 'nearly exact is enough')],
+        road=[('Is there a value?', 'f(a), at the place'), ('Is there a limit?', 'ask the neighbours'), ('The same number?', 'then continuous'), ('Built from good parts?', 'then no bet is needed'), ('No near neighbours?', 'then always continuous')],
         titles=['A pond with reeds and a duck on her nest. A gate with a wheel lets in water from the river. The water is at 40 cm, the nest at 41 cm',
                 'The curve of the pond height, with a band from 39 to 41 cm and a window from 15.21 to 16.81 notches',
                 'Four small curves: one with a hole, one with a blot away from the curve, one with a jump, one without a fault',
-                'The curve of the pond at 0, 1, 16 and 100 notches. Bands of the same height, windows that are narrower to the left',
+                'The curve of the pond at 100, 16, 1 and 0 notches. Bands of the same height, windows that are narrower to the right',
                 'Single points at whole notches. The window of half a notch around 16 holds only one point',
                 'Three scales for wheel, pond and mill. Intervals of 0.7 notches, 0.9 cm and 1 turn are joined',
                 'The curve of the pond passes below the line of 41 in a whole window around 16 notches',
-                'Five steps: take the value, bet, window, build, use']),
+                'Three questions in a row: is there a value, is there a limit, are they the same number. Two shortcuts: built from good parts, or no near neighbours']),
     'vi': dict(
         river='sông', nest='tổ: 41 cm', water='nước: 40 cm', wheel='bánh xe: 16', x='bánh xe (nấc)', y='nước ao (cm)', noon='trưa', hole='không có giá trị', blot='giá trị lệch', jump='không có giới hạn', good='không thiếu gì', mill='cối xay (vòng mỗi phút)', pondcm='nước ao (cm)', click='trong khoảng chỉ có số 16', line='tổ vịt', to='đến',
-        road=[('Lấy giá trị', 'f(a) tại chỗ đó'), ('Đánh cược', 'ra một sai số'), ('Tìm khoảng', 'có thể tùy theo a'), ('Ghép lại', 'tổng, tích, dây chuyền'), ('Đem dùng', 'gần đúng là đủ')],
+        road=[('Có giá trị không?', 'f(a), ngay tại chỗ đó'), ('Có giới hạn không?', 'hỏi các láng giềng'), ('Hai số bằng nhau?', 'thế là liên tục'), ('Ghép từ phần tốt?', 'khỏi cần đánh cược'), ('Không láng giềng gần?', 'luôn luôn liên tục')],
         titles=['Cái ao có lau sậy và chị vịt nằm trên tổ. Cửa cống có bánh xe cho nước sông vào. Nước ở mức 40 cm, tổ ở 41 cm',
                 'Đường cong mực nước ao, có dải từ 39 đến 41 cm và khoảng từ 15,21 đến 16,81 nấc',
                 'Bốn đường cong nhỏ: một đường có lỗ, một đường có vết mực nằm lệch, một đường có bước nhảy, một đường không thiếu gì',
-                'Đường cong mực nước ao tại 0, 1, 16 và 100 nấc. Các dải cao như nhau, các khoảng hẹp dần về bên trái',
-                'Các điểm rời ở những nấc nguyên. Khoảng nửa nấc quanh 16 chỉ chứa một điểm',
+                'Đường cong mực nước ao tại 100, 16, 1 và 0 nấc. Các dải cao như nhau, các khoảng hẹp dần về bên phải',
+                'Các điểm rời ở những nấc nguyên. Khoảng rộng nửa nấc mỗi bên quanh 16 chỉ chứa một điểm',
                 'Ba thang đo cho bánh xe, nước ao và cối xay. Các khoảng 0,7 nấc, 0,9 cm và 1 vòng được nối với nhau',
                 'Đường cong mực nước ao nằm dưới vạch 41 trong cả một khoảng quanh 16 nấc',
-                'Năm bước: lấy giá trị, đánh cược, tìm khoảng, ghép lại, đem dùng']),
+                'Ba câu hỏi nối nhau: có giá trị không, có giới hạn không, hai số có bằng nhau không. Hai lối tắt: ghép từ các phần tốt, hoặc không có láng giềng gần']),
 }
 
 
@@ -150,7 +150,7 @@ def four(t, num):
 
 def places(t, num):
     s = Sheet(700, 300)
-    for i, (a, xs, lo, hi) in enumerate(((0, (-.4, 3), 0, .01), (1, (0, 3.4), .81, 1.21), (16, (14.3, 17.7), 15.21, 16.81), (100, (97.7, 102.6), 98.01, 102.01))):
+    for i, (a, xs, lo, hi) in enumerate(((100, (97.7, 102.6), 98.01, 102.01), (16, (14.3, 17.7), 15.21, 16.81), (1, (0, 3.4), .81, 1.21), (0, (-.4, 3), 0, .01))):
         x0, v = 44 + i * 172, pond(a)
         p = graph(s, x0, 230, 120, 170, xs, (v - 3, v + 3), (a,), (v,), num)
         top, low = p(0, v + 1)[1], p(0, v - 1)[1]
@@ -211,8 +211,14 @@ def margin(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'], w=208)
+    """Three questions with arrows between them, and below them two shortcuts without arrows."""
+    s = Sheet(700, 200)
+    s.road(t['road'][:3], w=196)
+    for i, (title, line) in enumerate(t['road'][3:]):
+        x = 134 + i * 236
+        s.rect(x, 114, 196, 68, '#fff', INK, r=9)
+        s.text(x + 98, 143, title, bold=True)
+        s.text(x + 98, 165, line, size=14)
     return s
 
 

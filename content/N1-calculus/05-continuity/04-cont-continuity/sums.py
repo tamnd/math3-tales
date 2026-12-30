@@ -44,6 +44,7 @@ if __name__ == '__main__':
     # The chain from the wheel to the mill.
     assert mill(40) == 20 and round(sqrt(19 * 80), 2) == 38.99 and round(sqrt(21 * 80), 2) == 40.99
     assert mill(39.1) > 19 and mill(40.9) < 21 and [notch(F('39.1')), notch(F('40.9'))] == [F('15.2881'), F('16.7281')]
+    assert [round(mill(y), 1) for y in (39.1, 40.9)] == [19.1, 20.9] and [round(pond(x), 1) for x in (15.3, 16.7)] == [39.1, 40.9]
     assert all(abs(pond(x) - 40) < .9 and abs(mill(pond(x)) - 20) < 1 for x in near(16, .7))
     assert all(abs(mill(pond(x)) - 1.25 * x) < 1e-9 for x in near(16, 16)) and 1.25 * .8 == 1
     # The margin of the duck.
