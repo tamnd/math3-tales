@@ -101,6 +101,7 @@ Some people belong to one volume and go through all its chapters. A postcard may
 | Gelsoth | N1 | Keeper of the gauge for forty years. He writes down what he sees and no more |
 | Imsoll | N1 | The guide on the mountain path, an old man with a grey scarf who does one thing after the other |
 | Isselm | N1 | She keeps the hut in the next valley, a small woman with a big apron |
+| Lummane | N1 | A walker, thin and patient, in a grey coat and boots that have been mended many times, who goes half of the rest each day. A tale says "Lummane" or "they" |
 | Domgrun | T1 | Cook in the tower of the Bell Hills. She cannot see a thing without dividing it |
 | Karrdom | T1 | He looks after the ropes of all the bells. He is broad and slow and has a belt with eleven knots |
 | Lennadom | T1 | Mistress of the dance school on the second hill, tall and straight |
