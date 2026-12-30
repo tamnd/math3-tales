@@ -5,31 +5,31 @@ from sums import FIRST, LANE, OTHERS, closure
 ROOF, WALL, GREEN = '#b5523b', '#fbf3e4', '#398d76'
 TEXT = {
     'en': dict(
-        sets=['closed', 'open', 'neither'], inside='in the set', outside='not in the set', room='room of a person outside',
+        sets=['closed', 'open', 'neither'], inside='in the set', outside='not in the set', room='room of a person outside', hit='its room meets the set', free='free of the set',
         smallest='dashed: the smallest district of each house', hears='disturbed', quiet='quiet',
         rows=['the set M', 'closure', 'interior', 'boundary'], heads=['the set M', 'the others'], close='CLOSE', swap='SWAP', back='CLOSE gives sheet 4 again',
         frac='fractions only, or the other numbers only', full='all numbers',
         road=[('The others', 'closed: they are open'), ('Yes and yes', 'a gate with an AND'), ('Noise', 'no quiet district'),
               ('Closure', 'the smallest closed set'), ('Four rules', 'for noise'), ('Two stamps', 'at most 14 sheets')],
-        titles=['Three pieces of the road from 0 to 1, with both ends, without ends, and with the left end only. A person at 1.01 has room outside the first piece',
+        titles=['Three pieces of the road from 0 to 1, with both ends, without ends, and with the left end only. A person at 1.01 has room outside the first piece. Each room of 1 meets the third piece',
                 'Houses A, B, C and D with dashed districts AB, B, BC and D. A trumpet is in B. A, B and C are disturbed, D is quiet',
                 'Four number lines: the set from 0 to 1 without 1 and with the point 2, its closure, its interior and its boundary 0, 1, 2',
                 'Fourteen number lines in two columns of seven, all different',
                 'Two rows of seven numbered sheets with arrows CLOSE and SWAP in turn. From sheet 7 an arrow goes back to sheet 4',
                 'Six steps: the others, yes and yes, noise, closure, four rules, two stamps']),
     'vi': dict(
-        sets=['đóng', 'mở', 'không mở, không đóng'], inside='thuộc tập', outside='không thuộc tập', room='khoảng quanh một người ở ngoài',
+        sets=['đóng', 'mở', 'không mở, không đóng'], inside='thuộc tập', outside='không thuộc tập', room='khoảng quanh một người ở ngoài', hit='khoảng này gặp tập', free='không gặp tập',
         smallest='nét đứt: khu phố nhỏ nhất của mỗi nhà', hears='bị ồn', quiet='yên tĩnh',
-        rows=['tập M', 'bao đóng', 'phần trong', 'biên'], heads=['tập M', 'phần còn lại'], close='ĐÓNG', swap='ĐỔI', back='đóng dấu ĐÓNG thì lại được tờ 4',
+        rows=['tập M', 'bao đóng', 'phần trong', 'biên'], heads=['tập M', 'phần còn lại'], close='ĐÓNG', swap='ĐỔI', back='ấn dấu ĐÓNG thì lại được tờ 4',
         frac='chỉ có phân số, hoặc chỉ có các số còn lại', full='mọi số',
-        road=[('Phần còn lại', 'phần ấy mở thì tập đóng'), ('Có và có', 'tấm biển có chữ VÀ'), ('Tiếng ồn', 'không có khu yên tĩnh'),
+        road=[('Phần còn lại', 'phần ấy mở thì tập đóng'), ('Vừa mở vừa đóng', 'tấm biển có chữ VÀ'), ('Tiếng ồn', 'không có khu yên tĩnh'),
               ('Bao đóng', 'tập đóng nhỏ nhất'), ('Bốn quy tắc', 'của tiếng ồn'), ('Hai con dấu', 'nhiều nhất 14 tờ')],
-        titles=['Ba đoạn từ 0 đến 1 trên con đường: kể cả hai đầu, bỏ cả hai đầu, chỉ giữ đầu bên trái. Người ở 1,01 có khoảng nằm ngoài đoạn thứ nhất',
+        titles=['Ba đoạn từ 0 đến 1 trên con đường: kể cả hai đầu, bỏ cả hai đầu, chỉ giữ đầu bên trái. Người ở 1,01 có khoảng nằm ngoài đoạn thứ nhất. Khoảng nào quanh số 1 cũng gặp đoạn thứ ba',
                 'Các nhà A, B, C, D với các khu phố nét đứt AB, B, BC và D. Kèn ở nhà B. A, B và C bị ồn, D yên tĩnh',
                 'Bốn trục số: tập từ 0 đến 1 bỏ số 1 và thêm điểm 2, bao đóng, phần trong, và biên gồm 0, 1, 2',
                 'Mười bốn trục số xếp thành hai cột, mỗi cột bảy hàng, không hàng nào giống hàng nào',
                 'Hai dãy bảy tờ giấy đánh số, giữa chúng là các mũi tên ĐÓNG và ĐỔI xen kẽ. Từ tờ 7 có mũi tên trở về tờ 4',
-                'Sáu bước: phần còn lại, có và có, tiếng ồn, bao đóng, bốn quy tắc, hai con dấu']),
+                'Sáu bước: phần còn lại, vừa mở vừa đóng, tiếng ồn, bao đóng, bốn quy tắc, hai con dấu']),
 }
 
 
@@ -58,20 +58,23 @@ def key(s, y, t):
 
 
 def three(t, num):
-    s, x = Sheet(700, 330), (lambda v: 60 + 330 * v)
+    s, x = Sheet(700, 330), (lambda v: 46 + 300 * v)
     for i, (a, b) in enumerate(((1, 1), (0, 0), (1, 0))):
         y = 60 + 84 * i
-        s.line(24, y, 480, y, GREY, 1.5)
+        s.line(24, y, 460, y, GREY, 1.5)
         s.line(x(0), y, x(1), y, BLUE, 6)
         end(s, x(0), y, a)
         end(s, x(1), y, b)
         s.text(x(0), y + 28, '0')
         s.text(x(1), y + 28, '1')
-        s.text(506, y + 6, t['sets'][i], bold=True, at='start')
+        s.text(484, y + 6, t['sets'][i], bold=True, at='start')
     # the person outside the first set stands near 1; the room is drawn ten times larger than it is
     s.dot(x(1.1), 60, ORANGE, 6)
     s.line(x(1.05), 46, x(1.2), 46, ORANGE, 4)
     s.text(x(1.1), 34, num(1.01), size=15)
+    s.text(x(1.2), 37, t['free'], size=14, at='start')
+    s.line(x(.86), 214, x(1.14), 214, ORANGE, 4)
+    s.text(x(1.08), 204, t['hit'], size=14, at='start')
     s.line(24, 312 - 14, 60, 312 - 14, ORANGE, 4)
     s.text(70, 303, t['room'], size=15, at='start')
     end(s, 370, 298, True)
@@ -138,6 +141,8 @@ def sheets(t, num):
         for i, m in enumerate(chain):
             y = 62 + 46 * i
             s.text(x0 - 26, y + 6, str(i + 1), bold=True)
+            if i:
+                s.text(x0 - 26, y - 19, t['swap'] if i % 2 == 0 else t['close'], size=11, colour=GREEN if i % 2 == 0 else BLUE)
             s.line(x(-.35), y, x(5.35), y, PALE, 1.5)
             for p, v in SPOT.items():
                 if isinstance(v, tuple) and p in m:
