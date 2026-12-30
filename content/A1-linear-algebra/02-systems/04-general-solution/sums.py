@@ -48,6 +48,7 @@ if __name__ == '__main__':
     # two price lists and what is between them
     assert fits(PAIR, ALICE) and fits(PAIR, OLIVER)
     assert mix(ALICE, OLIVER, F(1, 2)) == (F(9, 2), F(11, 2))
+    assert mix(ALICE, OLIVER, F(-2, 5)) == (9, 1)  # a share below nought: outside the two lists
     assert all(fits(PAIR, mix(ALICE, OLIVER, F(k, 7))) for k in range(-7, 15))
     # three kinds of cake: the pivots are in columns 1 and 3, so the second unknown is free
     done, places = stairs(THREE)

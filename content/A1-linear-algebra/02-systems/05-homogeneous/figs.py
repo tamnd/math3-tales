@@ -10,8 +10,8 @@ TEXT = {
         weight='weight: +1', balloon='balloon: −1', tips='tips and sinks', sinks='level, sinks', still='stays still', free='free', pivot='pivot',
         left='left hook', right='right hook', back='middle, back', start='start = end', tip='for tipping', sink='for sinking', alice='Alice', oliver='Oliver', minus='minus', gone='no hat',
         x='price of an apple cake', y='price of a pear cake', zero='box for 0 coins', ten='box for 10 coins', shift='(5, 5)', slide='(1, −1)',
-        gas='methane', air='oxygen', smoke='carbon dioxide', water='water', count=['C', 'H', 'O'],
-        road=[('Ax = 0', 'nought is a solution'), ('r < n', 'there are others'), ('n − r of them', 'special solutions'),
+        gas='methane', air='pairs of oxygen', smoke='carbon dioxide', water='water', count=['C', 'H', 'O'],
+        road=[('Ax = 0', 'x = 0 is a solution'), ('r < n', 'there are others'), ('n − r of them', 'special solutions'),
               ('Sums, multiples', 'give all of them'), ('One solution p', 'of Ax = b'), ('x = p + h', 'all solutions')],
         titles=['A long beam under a balloon with three hooks, between the professor and Oliver, above the lettuces',
                 'Three beams: one weight tips it, two weights sink it, two weights and two balloons leave it still',
@@ -23,10 +23,10 @@ TEXT = {
                 'Six boxes from Ax = 0 to x = p + h']),
     'vi': dict(
         weight='quả cân: +1', balloon='bóng bay: −1', tips='nghiêng và chìm', sinks='nằm ngang, chìm', still='đứng yên', free='tự do', pivot='phần tử trụ',
-        left='móc trái', right='móc phải', back='móc giữa, lùi', start='đi = về', tip='số cho nghiêng', sink='số cho chìm', alice='Alice', oliver='Oliver', minus='trừ', gone='không còn mũ',
+        left='móc trái', right='móc phải', back='móc giữa, lùi', start='chỗ đi cũng là chỗ về', tip='độ nghiêng', sink='độ chìm', alice='Alice', oliver='Oliver', minus='trừ', gone='không còn mũ',
         x='giá bánh táo', y='giá bánh lê', zero='hộp giá 0 đồng', ten='hộp giá 10 đồng', shift='(5; 5)', slide='(1; −1)',
-        gas='metan', air='oxy', smoke='khí cacbonic', water='nước', count=['C', 'H', 'O'],
-        road=[('Ax = 0', 'số không là nghiệm'), ('r < n', 'còn nghiệm khác'), ('Có n − r', 'nghiệm đặc biệt'),
+        gas='methane', air='cặp oxygen', smoke='carbon dioxide', water='phân tử nước', count=['C', 'H', 'O'],
+        road=[('Ax = 0', 'x = 0 là nghiệm'), ('r < n', 'còn nghiệm khác'), ('Có n − r', 'nghiệm đặc biệt'),
               ('Tổng và bội', 'cho mọi nghiệm'), ('Một nghiệm p', 'của Ax = b'), ('x = p + h', 'mọi nghiệm')],
         titles=['Chiếc đòn dài dưới quả bóng, có ba cái móc, giữa giáo sư và Oliver, phía trên luống xà lách',
                 'Ba chiếc đòn: một quả cân làm nghiêng, hai quả cân làm chìm, hai quả cân với hai quả bóng thì đứng yên',
@@ -34,7 +34,7 @@ TEXT = {
                 'Một vòng khép kín gồm bốn mũi tên: lên phải, lên trái, rồi hai bước xuống',
                 'Cách treo của Alice trừ cách treo của Oliver: cái mũ biến mất, còn hai quả cân mỗi đầu và bốn quả bóng',
                 'Hai đường thẳng song song: x + y = 0 qua gốc và x + y = 10, dời theo mũi tên (5; 5)',
-                'Các phân tử trước và sau ngọn lửa: mỗi bên 1 cacbon, 4 hydro và 4 oxy',
+                'Các phân tử trước và sau ngọn lửa: mỗi bên 1 carbon, 4 hydrogen và 4 oxygen',
                 'Sáu ô từ Ax = 0 đến x = p + h']),
 }
 
@@ -166,7 +166,7 @@ def shifted(t, num):
     s.dot(*p(0, 0), INK, 5)
     s.dot(*p(5, 5), BLUE, 6)
     s.text(p(5, 0)[0] + 12, p(0, 5)[1] - 6, t['shift'], at='start', bold=True)
-    s.text(p(0, 0)[0] - 4, p(0, -1.6)[1], t['slide'], at='end', size=15)
+    s.text(p(2.4, 0)[0], p(0, -1.9)[1], t['slide'], at='start', size=15)
     s.text(p(6, 0)[0] + 10, p(0, -5.6)[1], t['zero'], colour='#4c7434', at='start', bold=True)
     s.text(p(9, 0)[0] + 14, p(0, 1.6)[1], t['ten'], colour=BLUE, at='start', bold=True)
     return s

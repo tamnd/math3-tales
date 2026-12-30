@@ -22,13 +22,13 @@ Let $x$ be the price of an apple cake and $y$ the price of a pear cake. Oliver t
 
 $$\left[\begin{array}{cc|c}1&1&10\\2&2&20\end{array}\right]\;\longrightarrow\;\left[\begin{array}{cc|c}1&1&10\\0&0&0\end{array}\right]$$
 
-The second row now said $0=0$. Oliver looked for his mistake, first on the paper and then under it. But there was none. The sentence $0=0$ is true. It only tells us nothing about cakes. The second box was the first box packed two times, so its receipt could only repeat the first receipt in a louder voice.
+The second row now said $0=0$. Oliver looked for his mistake, first on the paper and then under it. But there was none. The sentence $0=0$ is true. It only tells us nothing about cakes. The second box was only two first boxes under one lid, so its receipt could only repeat the first receipt in a louder voice.
 
 Oliver did not give up. If two receipts were not enough, he would collect more. He bought another box with one apple cake and one pear cake, ate both, and wrote down $10$ coins. He did this four times. After eight cakes he had four new receipts, they were all alike, and he had to sit down.
 
-![Figure 2. Every new receipt for the same pair becomes a row of zeros. The rank stays 1.](figs/02-en.svg)
+![Figure 2. Three receipts for the same pair, as an example. Every repetition becomes a row of zeros, and the rank stays 1.](figs/02-en.svg)
 
-A hundred such receipts would not help either. The number of receipts does not count. What counts is the rank, that is, the number of receipts that say something new. Here the rank is $1$.
+A hundred such receipts would not help either. The rank tells us how many facts are left when all repetitions are struck out, and here the rank is $1$.
 
 ::: {.verse}
 **The Research of Oliver**
@@ -44,9 +44,9 @@ A hundred such receipts would not help either. The number of receipts does not c
 |     So scientifically right.
 |
 | Eight cakes had gone. What had he learned?
-|     Not what they cost, the one, the other,
+|     Not what each kind of cake would cost,
 | But that a fact, though four times earned,
-|     Is still one fact, and not another.
+|     Is still one fact. The cakes were lost.
 :::
 
 ## All the answers at the same time
@@ -64,11 +64,11 @@ $$y=t,\qquad x=10-t.$$
 | 5 | 5 | 10 | 20 |
 | 10 | 0 | 10 | 20 |
 
-There are infinitely many answers, but they are not just any numbers. Together they form a straight line. If the pear cake becomes one coin dearer, the apple cake becomes one coin cheaper. One short formula names them all, and this formula is the **general solution**. For a system like this one, the general solution is the complete answer. Whoever writes only "five and five" has picked one point of the line and has forgotten the rest.
+There are infinitely many answers, but they are not just any numbers. Together they form a straight line. If the pear cake becomes one coin dearer, the apple cake becomes one coin cheaper. One short formula names them all, and this formula is the **general solution**. For a system like this one, the general solution is the complete answer. The answer "five and five" is only one point of the line.
 
 ![Figure 3. Every point on the line is a price list that fits both receipts.](figs/03-en.svg)
 
-## Not a single answer, or one
+## No answer, or exactly one
 
 Behind Oliver stood a lady with two receipts of her own. The first one was the same as his. On the second one, two apple cakes and two pear cakes cost $21$ coins. She also wanted to know the prices. Alice did the subtraction for her and got a last row that said $0=1$.
 
@@ -88,11 +88,11 @@ None, one, or infinitely many: Oliver missed something in this list. He wished t
 
 He took his two receipts again. Alice wrote a price list that fitted them, $7$ for apple and $3$ for pear. He wrote another one, $2$ and $8$. Two solutions! Now they only had to make sure that there was no third one.
 
-The professor laid the two lists beside each other and took the middle of the prices: $4.5$ for apple and $5.5$ for pear. This list fitted too. It could not be different. With the list of Alice each box costs the right sum, and with the list of Oliver it costs the same right sum. If every price is mixed half and half from both lists, then the sum of the box is also mixed half and half from both sums. But both sums are $10$, and half of ten and half of ten is ten.
+The professor laid the two lists beside each other and took the middle of the prices: $4.5$ for apple and $5.5$ for pear. This list fitted too, and there is a reason. Half of Alice's price list makes the first box cost $3.5+1.5=5$ coins. Half of Oliver's list makes it cost $1+4=5$ coins. Together this is $10$ again. The second box works in the same way, for it also costs the same with both lists.
 
-![Figure 4. Two price lists that fit, and the list in the middle. It fits too.](figs/04-en.svg)
+![Figure 4. Two price lists that fit, the list in the middle, and one that lies outside the two. They all fit.](figs/04-en.svg)
 
-The same is true for a mixture of one third and two thirds, and for every other mixture of the two. So if a linear system has two solutions, it also has the whole line through them. The system named after Oliver does not exist. This holds only for linear equations. The equation $x^2=9$ has exactly two solutions, $3$ and $-3$.
+The shares need not be halves. One third and two thirds will do, or any two shares that make one whole together. A share may even be negative. Take Alice's prices $1.4$ times and then take away $0.4$ times Oliver's prices. The apple cake costs $9.8-0.8=9$ coins, the pear cake costs $4.2-3.2=1$, and the box costs $14-4=10$. This point lies on the line outside the two lists. So if a linear system has two solutions, it also has the whole line through them. The system named after Oliver does not exist. This holds only for linear equations. The equation $x^2=9$ has exactly two solutions, $3$ and $-3$.
 
 ## Who is free?
 
@@ -102,13 +102,15 @@ Oliver already knew how it would end. There were three unknowns and two equation
 
 ![Figure 5. Pivots in columns 1 and 3. The second column has no pivot, so the pear cake is free.](figs/05-en.svg)
 
-The staircase has a long step here. Under the second column there is no pivot. The rule is this: an unknown whose column has a pivot is fixed by a row, as soon as the free ones are chosen. An unknown whose column has no pivot is free, for there is no row that could fix it. So here $y=t$ is free, $z=5$, and $x=15-t-5=10-t$. In one line this is
+The staircase has a long step here, and the second column has no pivot. The rule has two parts. An unknown whose column has no pivot is free, for no row begins with it: here this is $y$, the pear cake. An unknown whose column has a pivot is fixed by its row, as soon as the free ones are chosen: here these are $x$ and $z$. So we put $y=t$ and get $z=5$ and $x=15-t-5=10-t$. In one line this is
 
 $$\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}10\\0\\5\end{pmatrix}+t\begin{pmatrix}-1\\1\\0\end{pmatrix}.$$
 
 The first column is one answer, the one with $t=0$. The second column says how we slide from this answer to all the others: apple one coin down, pear one coin up, plum stays.
 
-Each unknown has either a pivot or freedom. So with $n$ unknowns and rank $r$ there are $n-r$ free ones, provided that there is an answer at all. Here this is $3-2=1$. From this a useful fact follows. If there are fewer equations than unknowns, there cannot be a pivot for each unknown, and then there is never exactly one answer.
+It is a habit that the pear cake is free and not the apple cake. We eliminate from the left, so the apple cake got the pivot. We could also choose the price of the apple cake, $x=t$, and then the pear cake would cost $10-t$. The line is the same. But nobody can choose the price of the plum cake, because it is $5$ in every answer.
+
+Each unknown is either fixed by a pivot or free. So with $n$ unknowns and rank $r$ there are $n-r$ free ones, provided that there is an answer at all. Here this is $3-2=1$. From this a useful fact follows. If there are fewer equations than unknowns, there cannot be a pivot for each unknown, and then there is never exactly one answer.
 
 ## What the world cuts off
 
@@ -125,20 +127,20 @@ These conditions are not in the equations. We add them at the end, because we kn
 ::: {.verse}
 **Look at the Last Row**
 
-| If nought is one, then go back home:
-|     No list of prices fits.
-| If nought is nought, then let it be,
-|     And count the stairs, my wits.
+| If nought is one, go home again:
+|     No price will ever do.
+| If nought is nought, strike out the row,
+|     It tells you nothing new.
 |
-| Each unknown has a stair to hold
-|     Or freedom, one of two.
-| The free ones may be what you like.
-|     The rest depend on you.
+| Then count the stairs. What has no stair
+|     Is free: choose what you please.
+| The rest depend on what is free
+|     And come from it with ease.
 :::
 
 Oliver could have collected receipts for the pair until winter. What he needed was a receipt that did *not* follow from the first one. A single apple cake was enough. So Alice went to the stall and asked what an apple cake cost. Six, said the baker. She was astonished that nobody had asked her before.
 
-Thus the pear cake costs $4$ coins, and all of Oliver's receipts are right. But Alice kept thinking about the second column of the formula, one coin down and one coin up. When you slide like this, the prices change, and still not one box becomes dearer or cheaper. Where does such a direction come from, and can one find it without the receipts?
+Thus the pear cake costs $4$ coins, and all of Oliver's receipts are right. But Alice kept thinking about the second column of the formula, one coin down and one coin up. When you slide like this, the prices change, and still no box with as many apple cakes as pear cakes becomes dearer or cheaper. Where does such a direction come from, and can one find it without the receipts?
 
 ## The mathematical secret
 
@@ -150,19 +152,19 @@ Thus the pear cake costs $4$ coins, and all of Oliver's receipts are right. But 
 >
 > **Infinitely many solutions:** there is no such row, and $r<n$. The $n-r$ unknowns whose columns have no pivot are **free variables**. The other unknowns are expressed by them, and this is the **general solution**.
 >
-> **Never exactly two:** if $A\mathbf p=\mathbf b$ and $A\mathbf q=\mathbf b$, then for each number $t$
+> **Never exactly two:** if $A\mathbf p=\mathbf b$ and $A\mathbf q=\mathbf b$, then for each number $s$
 >
-> $$A\big((1-t)\mathbf p+t\mathbf q\big)=(1-t)\mathbf b+t\mathbf b=\mathbf b.$$
+> $$A\big((1-s)\mathbf p+s\mathbf q\big)=(1-s)A\mathbf p+sA\mathbf q=(1-s)\mathbf b+s\mathbf b=\mathbf b.$$
 
-The sign $<$ means "is less than". Here $\mathbf p$ and $\mathbf q$ are two price lists. With $t=0$ the mixture is $\mathbf p$, with $t=1$ it is $\mathbf q$, and with $t=\tfrac12$ it is the list in the middle.
+The sign $<$ means "is less than". Here $\mathbf p$ and $\mathbf q$ are two price lists, and $s$ is the share of the second one. With $s=0$ the mixture is $\mathbf p$, with $s=1$ it is $\mathbf q$, and with $s=\tfrac12$ it is the list in the middle. The first equals sign holds because each entry of $A\mathbf p$ is a sum of numbers times prices: when the prices are mixed, the sums are mixed with the same shares.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Row $0=0$ | The same box packed two times | Notice that a fact is only repeated |
+| Row $0=0$  | Two first boxes under one lid | Notice that a fact is only repeated |
 | Row $0=1$ | 20 coins and 21 coins for the same box | Find a contradiction before you calculate on |
-| Free variable | A column without a stair | See what we may choose |
+| Free variable  | A column without a pivot | See what we may choose |
 | General solution | One price list, and a slide along the line | Name infinitely many answers in one line |
 | None, one, or infinitely many | The mixture of two good lists is a good list | Know which results are possible at all |
 | Conditions from the world | Eleven whole points on a piece of line | Throw out answers that make no sense |
@@ -183,6 +185,6 @@ The sign $<$ means "is less than". Here $\mathbf p$ and $\mathbf q$ are two pric
 
 *Source: J. J. O'Connor and E. F. Robertson, "Zhang Qiujian", MacTutor.*
 
-**Two equations that are one.** People had long believed that $n$ equations are always enough for $n$ unknowns. In a paper that appeared in 1748, Leonhard Euler gave a small example against this: $3x-2y=5$ and $4y=6x-10$. The second equation is only the first one, doubled and arranged differently. He needed this for a puzzle about curves that was called the paradox of Cramer. Oliver needed eight cakes for it.
+**Two equations that are one.** Mathematicians had commonly taken it for granted that $n$ equations are enough for $n$ unknowns. In a paper that appeared in 1748, Leonhard Euler gave a small example against this: $3x-2y=5$ and $4y=6x-10$. The second equation is only the first one, doubled and arranged differently. He needed this for a puzzle about curves that was called the paradox of Cramer.
 
 *Source: E. Sandifer, "Cramer's Paradox", How Euler Did It, Mathematical Association of America, August 2004.*

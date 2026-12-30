@@ -3,13 +3,13 @@ title: The Secret of Nought
 form: 2
 ---
 
-The scales in Professor Abel's garden were not standing on anything. They were a long light beam with three hooks, one at each end and one in the middle, and they hung in the air above the lettuces at the height of a table. A balloon at the middle hook carried the weight of the beam exactly, so that it had no reason to go up and no reason to come down.
+The scales in Professor Abel's garden were not standing on anything. They were a long light beam with three hooks, one at each end and one in the middle, and they hung in the air above the lettuces, as high as Oliver's shoulders. A large balloon, tied to the middle hook, carried the weight of the beam exactly.
 
-On the grass there was a box of little iron weights, all alike, and a box of little balloons. Each balloon pulled up just as strongly as one weight pulled down. The professor asked for one thing only. What can you hang on the hooks, so that the beam stays quite still?
+On the grass there was a box of little iron weights, all alike, and a box of little balloons. Each balloon pulled up just as strongly as one weight pulled down. A weight hangs below its hook. A balloon is tied to the hook with a string and floats above the beam. The professor asked for one thing only. What can you hang on the hooks, so that the beam stays quite still?
 
 ![Figure 1. The floating beam. On the left hook we hang x weights, on the right hook y, and in the middle z.](figs/01-en.svg)
 
-Oliver was the first with an answer. He hung nothing on the left, nothing on the right and nothing in the middle. The beam stayed still. He bowed to the lettuces. "It has no mistake in it," he said, "because it has nothing in it."
+Oliver was the first with an answer. He hung nothing on the left, nothing on the right and nothing in the middle. The beam stayed still. He bowed to the lettuces.
 
 ## Two laws for a quiet beam
 
@@ -32,9 +32,9 @@ Alice tried. She put a weight on the left, and the beam tipped. She put a second
 | 1 | 1 | −1 | 0 | 1 | it is level, and it sinks more slowly |
 | 1 | 1 | −2 | 0 | 0 | it stays still |
 
-![Figure 2. Three trials. Only the last one gives nought in both equations.](figs/02-en.svg)
+![Figure 2. The first, the second and the last trial of the table. Only the last one gives nought in both equations.](figs/02-en.svg)
 
-The beam now carried two weights and two balloons, and it was as quiet as before. "All noughts on the right" does not mean "all noughts in the answer".
+The beam now carried two weights and two balloons, and it was as quiet as before. So there is an answer besides the trivial one.
 
 The staircase would have told her beforehand. There are three unknowns and only two equations. So there are at most two pivots, and at least one unknown is free. We may choose it as we like, so we choose something that is not $0$. This is true for each homogeneous system with more unknowns than equations: it always has a solution besides the trivial one.
 
@@ -53,9 +53,9 @@ Two different quiet arrangements may also be hung up together, for nought and no
 | $y=1$, $z=0$ | $x=-1$ | a weight on the right, a balloon on the left |
 | $y=0$, $z=1$ | $x=-1$ | a weight in the middle, a balloon on the left |
 
-These two are called **special solutions**. There is one for each free unknown. If you want $y=5$ and $z=2$, you hang up the first one five times and the second one two times, and $x$ comes out right by itself. In this way all solutions are built from $n-r$ special ones, where $n$ is the number of unknowns and $r$ is the rank.
+These two are called **special solutions**. There is one for each free unknown. If you want $y=5$ and $z=2$, you hang up the first one five times and the second one two times, and $x$ comes out right by itself. In this way all solutions are built from $n-r$ special ones, where $n$ is the number of unknowns and $r$ is the rank. For we can always hang up the special ones so many times that the free unknowns come out as we want them. Then the unknowns with a pivot have no choice left, because the rows fix them.
 
-With the receipts of the baker it is different. The prices $7$ and $3$ fit the box for $10$ coins, and the prices $2$ and $8$ also fit it. Add them, and you get $9$ and $11$, and the box costs $20$. If the right side is not nought, it is added too. Only nought does not mind how often you take it.
+With the receipts of the baker it is different. The prices $7$ and $3$ fit the box for $10$ coins, and the prices $2$ and $8$ also fit it. Add them, and you get $9$ and $11$, and the box costs $20$. The right sides are added too, and ten and ten is not ten.
 
 ::: {.verse}
 **Nought**
@@ -67,8 +67,8 @@ With the receipts of the baker it is different. The prices $7$ and $3$ fit the b
 |
 | Add me to me. I do not grow.
 |     Cut me in half: I'm whole.
-| I'm in the ring, as bakers know,
-|     The middle of the roll.
+| The ring cake keeps me, bakers know,
+|     And sells me as its hole.
 :::
 
 ## A walk that ends at home
@@ -79,13 +79,13 @@ $$1\begin{pmatrix}1\\1\end{pmatrix}+1\begin{pmatrix}-1\\1\end{pmatrix}-2\begin{p
 
 ![Figure 4. One step for the left hook, one for the right hook, and two steps back for the balloons. The walk ends where it began.](figs/04-en.svg)
 
-So a solution of a homogeneous system is a recipe for a walk that comes home. If there is such a walk (standing still does not count), one of the hooks is not needed. A weight on the left and a weight on the right do together what two weights in the middle do.
+So a solution of a homogeneous system is a recipe for a walk that comes home. If there is such a walk (standing still does not count), then a hook that it uses is not needed, because the others can tip and sink the beam in its place. Here two weights in the middle do the same as one on the left and one on the right.
 
 Without the middle hook there is no such walk. Then $x-y=0$ and $x+y=0$ remain, and both unknowns must be $0$. Here each column has a pivot, and Oliver's answer is the only one.
 
 ## The hat
 
-At noon the professor hung his hat on the left hook. It was heavy, because he kept his lunch in it, and it weighed as much as two weights. Now the beam was tipping and sinking, and the right sides were no longer nought:
+At noon the professor hung his hat on the left hook. It was heavy, because he kept his lunch in it, and it weighed as much as two weights. On the left there was now $x+2$ instead of $x$, so the two laws said $(x+2)-y=0$ and $(x+2)+y+z=0$. If we bring the numbers to the right, the right sides are no longer nought:
 
 $$x-y=-2,\qquad x+y+z=-2.$$
 
@@ -105,7 +105,7 @@ From this we get a rule for all systems that have a solution. Find *one* solutio
 
 $$(-2,0,0)+t\,(1,1,-2).$$
 
-Now we also know where the baker's slide came from. If the box with one apple cake and one pear cake cost *nothing*, then we would have $x+y=0$, and the solutions would be $t(1,-1)$: as many coins up as down. These are the changes of price that no box notices. Add them to the price list $(5,5)$, and you have all the price lists.
+Now we also know where the baker's slide came from. If the box with one apple cake and one pear cake cost *nothing*, then we would have $x+y=0$, and the solutions would be $t(1,-1)$: as many coins up as down. A box with as many apple cakes as pear cakes does not notice such a change of price. Add them to the price list $(5,5)$, and you have all the price lists.
 
 ![Figure 6. The line for the box of 0 coins goes through nought. Moved by the arrow (5, 5), it becomes the line for the box of 10 coins.](figs/06-en.svg)
 
@@ -121,7 +121,7 @@ A flame arranges atoms in a new way, but it makes none and it loses none. Let $a
 | Hydrogen | $4a$ | $2d$ | $4a-2d=0$ |
 | Oxygen | $2b$ | $2c+d$ | $2b-2c-d=0$ |
 
-There are four unknowns and three equations, so there must be more than the trivial solution. (The trivial one is a flame that is out.) We choose $a=1$ and find $c=1$, $d=2$ and $b=2$. Every other solution is a multiple of $(1,2,1,2)$, and this is why a chemist may write one recipe for a small flame and for a large one.
+There are four unknowns and three equations, so there must be more than the trivial solution. (The trivial one is a flame that is out.) We choose $a=1$, and then the equations fix the rest: $c=1$, $d=2$ and $b=2$. So only one unknown is free, and every other solution is a multiple of $(1,2,1,2)$. This is why a chemist may write one recipe for a small flame and for a large one.
 
 ![Figure 7. One gas and two pairs of oxygen give one carbon dioxide and two waters. Each kind of atom occurs equally often on both sides.](figs/07-en.svg)
 
@@ -137,13 +137,13 @@ There are four unknowns and three equations, so there must be more than the triv
 | Then add a load that leaves it flat,
 |     And you have number two.
 |
-| Take one from two, and hats are gone.
-|     The load is left alone.
-| So start from one, and add thereon:
-|     The other ways are known.
+| Take one from two: the hats are gone,
+|     A load is left that's still.
+| So keep one way, and add it on
+|     As often as you will.
 :::
 
-"As often as you like" is a rule for numbers, and Oliver wished to see it with his own eyes. He hung forty weights on the left and forty on the right, and tied eighty balloons to the middle. The equations were satisfied. The string was not. It broke with a small sound, eighty-one balloons went over the garden wall towards the city, and the beam lay down among the lettuces with the hat, the lunch and all the iron.
+"As often as you like" is a rule for numbers, and Oliver wished to see it with his own eyes. The professor took his hat back, and the beam was empty again. Oliver hung forty weights on the left and forty on the right, and tied eighty balloons to the middle hook, on the same string as the large one. Both equations were satisfied, but the string was thin. It broke with a small sound. Eighty small balloons and the large one went over the garden wall towards the city, and the beam lay down among the lettuces with all the iron.
 
 The professor looked after the balloons for some time. "The equations promised that the loads would cancel," he said. "They promised nothing about the string."
 

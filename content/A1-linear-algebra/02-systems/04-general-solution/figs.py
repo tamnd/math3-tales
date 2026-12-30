@@ -7,27 +7,27 @@ APPLE, PEAR = '#c0503c', '#8a9a34'  # each cake also has its letter
 TEXT = {
     'en': dict(
         a='A', p='P', first='First receipt', second='Second receipt', coins='coins', rep='the same box again', new='nothing new', r='rank 1',
-        x='price of an apple cake', y='price of a pear cake', plus='pear 1 up', minus='apple 1 down', alice='Alice', oliver='Oliver', mid='half and half',
+        x='price of an apple cake', y='price of a pear cake', plus='pear 1 up', minus='apple 1 down', alice='Alice', oliver='Oliver', mid='half and half', out='outside',
         cols=['apple', 'pear', 'plum', 'coins'], pivot='pivot', free='free: no pivot', whole='whole prices', stop='price below zero', sep=',',
         q1=['Is there a row', '0 = c, with c not 0?'], q2=['Does each column', 'have a pivot?'], yes='yes', no='no',
         ends=[('No solution', 'contradiction'), ('One solution', 'r = n'), ('Infinitely many', 'n − r free')], start='Echelon form',
         titles=['Two boxes: one apple cake and one pear cake for 10 coins, two of each for 20 coins',
                 'Three equal rows 1 1 10 become one row with a pivot and two rows of zeros',
                 'The line x + y = 10 between the axes, with four marked price lists and a step of one down and one up',
-                'The points (7, 3) and (2, 8) on the line, with the middle point (4.5, 5.5)',
+                'The points (7, 3) and (2, 8) on the line, with the middle point (4.5, 5.5) and the point (9, 1) outside',
                 'A table with pivots in columns 1 and 3 and a free second column',
                 'The part of the line without negative prices has eleven whole points',
                 'A tree with two questions and three ends: no solution, one solution, infinitely many']),
     'vi': dict(
         a='T', p='L', first='Hóa đơn thứ nhất', second='Hóa đơn thứ hai', coins='đồng', rep='vẫn là hộp ấy', new='không có gì mới', r='hạng 1',
-        x='giá bánh táo', y='giá bánh lê', plus='lê tăng 1', minus='táo giảm 1', alice='Alice', oliver='Oliver', mid='mỗi bên một nửa',
-        cols=['táo', 'lê', 'mận', 'đồng'], pivot='phần tử trụ', free='tự do: không có trụ', whole='giá nguyên', stop='giá âm', sep=';',
+        x='giá bánh táo', y='giá bánh lê', plus='lê tăng 1', minus='táo giảm 1', alice='Alice', oliver='Oliver', mid='mỗi bên một nửa', out='nằm ngoài',
+        cols=['táo', 'lê', 'mận', 'đồng'], pivot='phần tử trụ', free='tự do: không có phần tử trụ', whole='giá nguyên', stop='giá âm', sep=';',
         q1=['Có hàng 0 = c', 'với c khác 0 không?'], q2=['Cột nào cũng có', 'phần tử trụ không?'], yes='có', no='không',
         ends=[('Vô nghiệm', 'mâu thuẫn'), ('Một nghiệm', 'r = n'), ('Vô số nghiệm', 'n − r ẩn tự do')], start='Dạng bậc thang',
         titles=['Hai hộp bánh: một bánh táo và một bánh lê giá 10 đồng, mỗi loại hai chiếc giá 20 đồng',
                 'Ba hàng 1 1 10 giống nhau trở thành một hàng có phần tử trụ và hai hàng số 0',
                 'Đường x + y = 10 nằm giữa hai trục, có bốn bảng giá được đánh dấu và một bước táo giảm 1, lê tăng 1',
-                'Hai điểm (7; 3) và (2; 8) trên đường thẳng, cùng điểm chính giữa (4,5; 5,5)',
+                'Hai điểm (7; 3) và (2; 8) trên đường thẳng, cùng điểm chính giữa (4,5; 5,5) và điểm (9; 1) nằm ngoài',
                 'Bảng có phần tử trụ ở cột 1 và cột 3, cột thứ hai tự do',
                 'Phần đường thẳng không có giá âm chứa mười một điểm nguyên',
                 'Sơ đồ có hai câu hỏi và ba kết cục: vô nghiệm, một nghiệm, vô số nghiệm']),
@@ -91,21 +91,21 @@ def all_answers(t, num):
     for x in (10, 7, 5, 0):
         s.dot(*p(x, 10 - x), BLUE, 6.5)
         s.text(p(x, 0)[0] + 12, p(0, 10 - x)[1] - 8, f"({x}{t['sep']} {10 - x})", at='start', size=15)
-    s.arrow(*p(3, 7), *p(2, 7), INK, 2, head=8)
-    s.arrow(*p(2, 7), *p(2, 8), INK, 2, head=8)
-    s.text(p(3.1, 0)[0], p(0, 7)[1] + 20, t['minus'], at='end', size=15)
-    s.text(p(2, 0)[0] - 8, p(0, 7.6)[1], t['plus'], at='end', size=15)
+    s.arrow(*p(7, 3), *p(6, 3), INK, 2, head=8)
+    s.arrow(*p(6, 3), *p(6, 4), INK, 2, head=8)
+    s.text(p(7.1, 0)[0], p(0, 3)[1] + 20, t['minus'], at='end', size=15)
+    s.text(p(6, 0)[0] - 8, p(0, 3.4)[1], t['plus'], at='end', size=15)
     return s
 
 
 def between(t, num):
     s = Sheet(700, 440)
     p = the_line(s, t)
-    mid = mix(ALICE, OLIVER, .5)
+    mid, out = mix(ALICE, OLIVER, .5), mix(ALICE, OLIVER, -.4)
     s.line(*p(*ALICE), *p(*OLIVER), ORANGE, 6)
-    for point, word, r in ((OLIVER, t['oliver'], 7), (mid, t['mid'], 7), (ALICE, t['alice'], 7)):
+    for point, word, r in ((OLIVER, t['oliver'], 7), (mid, t['mid'], 7), (ALICE, t['alice'], 7), (out, t['out'], 7)):
         s.dot(*p(*point), INK, r)
-        s.text(p(point[0], 0)[0] + 14, p(0, point[1])[1] - 8, f"{word} ({num(point[0])}{t['sep']} {num(point[1])})", at='start', bold=True)
+        s.text(p(point[0], 0)[0] + 14, p(0, point[1])[1] - 8, f"{word} ({num(round(point[0], 1))}{t['sep']} {num(round(point[1], 1))})", at='start', bold=True)
     return s
 
 
