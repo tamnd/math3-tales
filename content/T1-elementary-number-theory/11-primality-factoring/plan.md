@@ -58,7 +58,7 @@ The plate on the door says: "If I am prime, knock. If I am not prime, tell me th
 | 11.4 | A staircase on which each step is the square of the one above it | 2047 shouts the answer before anybody asks | Who will sign for a prime that is almost sure? |
 | 11.5 | A parcel comes back with one word on it | Oliver gives his word of honour as a proof | Who will tell the door its smaller part? |
 | 11.6 | Three people have one evening, and each has another way | Oliver finds 2003 first, shouts it, and the door coughs | Why does the next number not open? |
-| 11.7 | A box with a number of 600 digits behind the open door | Oliver makes a lock from 1009 and 1013 | Alice puts a letter in and remembers that she did not sign it |
+| 11.7 | A box with a 600-digit number behind the open door | Oliver makes a lock from 1009 and 1013 | Alice puts a letter in and remembers that she did not sign it |
 
 ## The numbers that must agree
 
