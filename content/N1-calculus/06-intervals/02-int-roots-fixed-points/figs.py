@@ -68,8 +68,8 @@ def two_days(t, num):
     s.line(x, y, x, 318, INK, 1.2, '4 4')
     s.line(90, y, x, y, INK, 1.2, '4 4')
     s.dot(x, y, INK, 7)
-    s.line(x + 5, y - 12, x + 22, y - 56, INK, 1.2)
-    s.text(x + 14, y - 64, t['meet'], at='start', bold=True)
+    s.line(x + 4, y - 12, x + 20, y - 74, INK, 1.2)
+    s.text(x + 2, y - 82, t['meet'], at='start', bold=True)
     s.text(at(14, 0)[0] + 20, at(0, 2500)[1] + 26, t['monday'], BLUE, at='start')
     s.text(at(9, 0)[0] + 16, at(0, 2600)[1] - 12, t['tuesday'], ORANGE, at='start')
     return s
