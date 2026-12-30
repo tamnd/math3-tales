@@ -50,6 +50,10 @@ if __name__ == '__main__':
     # the shelf
     assert times(turned(SHELF), SHELF) == one
     assert put(turned(SHELF), (0, 0, 3)) == (1, 2) and put(SHELF, (1, 2)) == (F(4, 3), F(2, 3), F(5, 3))
+    fly = (-2, 1, 2)
+    assert put(turned(SHELF), fly) == (F(-4, 3), F(4, 3)) and put(SHELF, (F(-4, 3), F(4, 3))) == (F(-4, 9), F(16, 9), F(4, 9)) != fly
+    # sum and difference of the pointers: the squares differ by four times the product
+    assert (sum(c * c for c in put(LEAN, (1, 1))), sum(c * c for c in put(LEAN, (-1, 1)))) == (5, 1)
     # the flip: its line is that of (2, 1), and twice is nothing
     assert put(FLIP, (2, 1)) == (2, 1) and put(FLIP, (-1, 2)) == (1, -2) and times(FLIP, FLIP) == one
     assert put(FLIP, (1, 1)) == (F(7, 5), F(1, 5))

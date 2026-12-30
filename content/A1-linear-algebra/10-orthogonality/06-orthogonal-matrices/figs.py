@@ -9,28 +9,28 @@ GREEN, RED, DOUGH, TIN = '#398d76', '#a65d5d', '#c98f56', '#5a6a7a'
 ONE = ((1, 0), (0, 1))
 TEXT = {
     'en': dict(
-        first='hand 1', second='hand 2', before='before', tin='the tin', m1='machine 1', m2='machine 2', m3='machine 3', m4='machine 4', turnedtin='the tin, turned over', line='stays', turn='turn', flip='flip',
-        plate='the plate', shelf='the shelf', runs='runs', error='error',
+        first='pointer 1', second='pointer 2', before='before', tin='the tin', m1='machine 1', m2='machine 2', m3='machine 3', m4='machine 4', turnedtin='the tin, turned over', line='stays', turn='turn', flip='flip',
+        plate='the plate', shelf='the shelf', fly='fly', runs='runs', error='error',
         road=[('The tin', 'every distance as before'), ('Determinant 1?', 'counts only the dough'), ('Perfect rulers', 'square, length 1'), ('QᵀQ = I', 'one table for all'), ('Qᵀ', 'the way back'), ('Turn or flip', 'determinant 1 or −1')],
-        titles=['A plate with squares, two brass hands and a gingerbread man, with Alice and Oliver beside it',
+        titles=['A plate with squares, two brass pointers and a gingerbread man, with Alice and Oliver beside it',
                 'The first machine makes the man lean, and the tin does not fit',
                 'The second machine turns the man and makes him larger than the tin',
                 'The third machine turns the man, and the tin fits',
-                'A machine with two hands in the room lays the man on a slanted shelf',
-                'The second hand is square to the first, so there are two places for it on the circle',
+                'A machine with two pointers in the room lays the man on a slanted shelf, and a fly in the room lands on the same shelf',
+                'The second pointer is square to the first, so there are two places for it on the circle',
                 'The fourth machine flips the man along the line of (2, 1), and he raises the other hand',
                 'An error of a thousandth grows in the first and second machine and stays the same in the third',
                 'Six steps: the tin, the determinant, perfect rulers, one table, the way back, turn or flip']),
     'vi': dict(
         first='kim 1', second='kim 2', before='lúc đầu', tin='cái khuôn', m1='máy thứ nhất', m2='máy thứ hai', m3='máy thứ ba', m4='máy thứ tư', turnedtin='cái khuôn đã lật', line='ở yên', turn='quay', flip='lật',
-        plate='mặt gỗ', shelf='giá nghiêng', runs='số lần chạy', error='sai số',
+        plate='mặt gỗ', shelf='giá nghiêng', fly='con ruồi', runs='số lần chạy', error='sai số',
         road=[('Cái khuôn', 'mọi khoảng cách như cũ'), ('Định thức bằng 1?', 'chỉ đếm bột bánh'), ('Thước hoàn hảo', 'vuông góc, dài 1'), ('QᵀQ = I', 'một bảng là đủ'), ('Qᵀ', 'đường về'), ('Quay hay lật', 'định thức 1 hoặc −1')],
         titles=['Mặt gỗ kẻ ô, hai cây kim đồng và người bánh gừng, Alice và Oliver đứng bên cạnh',
                 'Máy thứ nhất làm người bánh xiêu vẹo, khuôn không vừa',
                 'Máy thứ hai xoay người bánh và làm cậu ta to hơn khuôn',
                 'Máy thứ ba xoay người bánh, và khuôn vừa khít',
-                'Cỗ máy có hai cây kim trong không gian đặt người bánh lên giá nghiêng',
-                'Kim thứ hai vuông góc với kim thứ nhất, nên trên đường tròn chỉ có hai chỗ để chọn',
+                'Cỗ máy có hai cây kim trong không gian đặt người bánh lên giá nghiêng, và con ruồi cũng đậu xuống mặt giá ấy',
+                'Kim thứ hai vuông góc với kim thứ nhất, nên trên đường tròn chỉ có hai vị trí để chọn',
                 'Máy thứ tư lật người bánh qua đường thẳng của (2; 1), và cậu ta giơ tay bên kia',
                 'Sai số một phần nghìn lớn lên trong máy thứ nhất và máy thứ hai, còn trong máy thứ ba thì đứng yên',
                 'Sáu bước: cái khuôn, định thức, thước hoàn hảo, một bảng, đường về, quay hay lật']),
@@ -80,11 +80,11 @@ def tin(s, at, m=ONE, colour=TIN):
     s.poly(ring, stroke=colour, width=3)
 
 
-def squares(s, at, a, b, c, d):
+def squares(s, at, a, b, c, d, colour=PALE):
     for x in range(a, b + 1):
-        s.line(*at((x, c)), *at((x, d)), PALE, 1.2)
+        s.line(*at((x, c)), *at((x, d)), colour, 1.2)
     for y in range(c, d + 1):
-        s.line(*at((a, y)), *at((b, y)), PALE, 1.2)
+        s.line(*at((a, y)), *at((b, y)), colour, 1.2)
 
 
 def flat(x0, y0, u):
@@ -104,10 +104,10 @@ def kitchen(t, num):
     s = Sheet(700, 400)
     s.rect(150, 14, 400, 372, fill='#efe0c4', stroke='#8d6a3c', width=3, r=10)
     at = flat(350, 214, 92)
-    squares(s, at, -2, 2, -1, 2)
+    squares(s, at, -2, 2, -1, 2, '#b99f70')
     man(s, at)
     hands(s, at, ONE, t, (32, 30), (-84, 0))
-    s.text(at((1, 0))[0] + 22, at((1, 0))[1] + 6, '(1, 0)' if t['first'] == 'hand 1' else '(1; 0)', BLUE, at='start', size=15)
+    s.text(at((1, 0))[0] + 22, at((1, 0))[1] + 6, '(1, 0)' if t['first'] == 'pointer 1' else '(1; 0)', BLUE, at='start', size=15)
     s.add(person('alice', 76, 380, 1.2), person('oliver', 628, 380, 1.2, look=-1))
     return s
 
@@ -143,7 +143,7 @@ def shelf(t, num):
 
     def room(v):
         x, y, z = (float(c) for c in v)
-        return 500 + 82 * (.832 * x - .555 * y), 190 - 82 * (.239 * x + .358 * y + .902 * z)
+        return 525 + 82 * (.832 * x - .555 * y), 205 - 82 * (.239 * x + .358 * y + .902 * z)
 
     def at(p):
         return room(put(SHELF, p))
@@ -152,8 +152,17 @@ def shelf(t, num):
         s.line(*at((k, -1.9)), *at((k, 1.7)), '#d9c49c', 1.2)
         s.line(*at((-1.6, k)), *at((1.6, k)), '#d9c49c', 1.2)
     man(s, room, tuple(tuple(r) for r in SHELF))
-    hands(s, room, SHELF, t, (16, 28), (-78, -4))
-    s.text(500, 374, t['shelf'], size=16, bold=True)
+    hands(s, room, SHELF, t, (4, 34), (-74, 22))
+    fly = (-2, 1, 2)
+    down = put(SHELF, put(tuple(zip(*SHELF, strict=True)), fly))
+    f, d = room(fly), room(down)
+    s.line(*f, *d, RED, 2.5, '6 5')
+    s.dot(*d, RED, 5)
+    for k in (-1, 1):
+        s.add(f'<ellipse cx="{f[0] + 7 * k:.1f}" cy="{f[1] - 5:.1f}" rx="8" ry="4" transform="rotate({-28 * k} {f[0] + 7 * k:.1f} {f[1] - 5:.1f})" fill="#dfe6ea" stroke="{INK}" stroke-width="1.200"/>')
+    s.dot(*f, INK, 5)
+    s.text(f[0], f[1] - 18, t['fly'], size=16, bold=True)
+    s.text(525, 374, t['shelf'], size=16, bold=True)
     return s
 
 
