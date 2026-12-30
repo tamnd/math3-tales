@@ -67,7 +67,7 @@ Oliver had put his tenth into the wrong basket.
 
 On the basket one reads $o(h)$, and it is tempting to calculate with it as if it were a number. Oliver tried $o(h)-o(h)=0$. The copyist took $h^2$ out of the basket, and then $h^3$, and asked him to subtract. What remained was $h^2-h^3$, and that is not zero.
 
-The sign $o(h)$ is the name of a kind, as "a hat" is. "This is $o(h)$" means: this is one of those. Two pieces from the basket may be different, but their difference belongs into the basket again. For this there are rules, and each one is a bet won:
+The sign $o(h)$ is the name of a kind, as "a hat" is. "This is $o(h)$" means: this is one of those. Two pieces from the basket may be different, but their difference falls into the same basket again. For this there are rules, and each one is a bet won:
 
 - **Adding.** If each of two pieces stays below half of the share, both together stay below the share. So $o(h)+o(h)$ is $o(h)$ again, and the same with minus.
 - **Multiplying by a fixed number.** $100h^2$ has shown it. One only has to go nearer.
@@ -173,7 +173,7 @@ The idea for Peano's theorem with $n=2$: call the mistake $R=f-T_2$. Its slope $
 3. Oliver says: "The mistake is $o(h)$, and $h$ is one tenth, so the mistake is below one hundredth." What is wrong?
 
 ::: {.answers}
-**Answers.** 1. $5h^2+h^3$ goes into the basket $o(h)$, because its share of $h$ is $5h+h^2$ and goes to zero. $3h+h^2$ keeps a share near $3$, so it belongs into $O(h)$. 2. $(1+2x+x^2)(1+x+x^2)=1+3x+4x^2+o(x^2)$, so $T_2=1+3x+4x^2$. 3. The sign $o(h)$ gives no number for one distance. At $h=0.1$ the piece $100h^2$ is $1$, and it is $o(h)$ too. For a number he needs a promise.
+**Answers.** 1. $5h^2+h^3$ goes into the basket $o(h)$, because its share of $h$ is $5h+h^2$ and goes to zero. $3h+h^2$ keeps a share near $3$, so it belongs in $O(h)$. 2. $(1+2x+x^2)(1+x+x^2)=1+3x+4x^2+o(x^2)$, so $T_2=1+3x+4x^2$. 3. The sign $o(h)$ gives no number for one distance. At $h=0.1$ the piece $100h^2$ is $1$, and it is $o(h)$ too. For a number he needs a promise.
 :::
 
 ## History notes
