@@ -143,7 +143,7 @@ Thứ Sáu, Hội đồng nhận được thư trả lời: có, ở ba mươi l
 | Đem bình phương, cộng ngay lên,
 | Bằng không thì hết tiếng rền đêm khuya.
 | Có bao nhiêu số không kia,
-| Thì bao nhiêu mảnh tách lìa nhau ra.
+| Bấy nhiêu là mảnh tách lìa nhau ra.
 | Số sau nhỏ xíu, thế là
 | Chỉ vài cầu giữ cả nhà khỏi rời.
 :::
