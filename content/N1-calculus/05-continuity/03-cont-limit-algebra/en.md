@@ -1,228 +1,202 @@
 ---
 title: The Sheet with Three Pens
+form: 2
+quote: "The two of us do all the work, and he gets the best page."
+by: "The first pen, to the second, about the third"
 ---
 
-::: sofar
-**The story so far.** The inspector comes on Saturday, and she wants the water at noon for five days of her choice. A wire has cut noon out of each sheet, but Alice and Oliver know now what to do. They ask the line on both sides of the hole. If the two sides agree, there is a number, and if two tin walkers disagree, "hole" is the honest answer. On Tuesday evening Oliver scrubbed a pot, and behind the wall with the coats he heard somebody else write.
+The third pen had never touched the river. It stood in the back room of the gauge house, between two others, and it had no float and no well of its own. A set of cords and small wheels joined it to its neighbours, and when they moved, it moved.
+
+A little above the gauge house the Long River divides and flows round an island. The first pen writes the height of the left arm, and the second pen writes the height of the right arm. The man who built the machine had wanted to know how much water there was altogether. He had no better idea than to add the two heights, so the third pen writes their sum.
+
+![Figure 1. The back room. The third pen has no float. It writes the sum of the other two.](figs/01-en.svg)
+
+All three sheets had the same trouble with the brass wire, and at noon Gelsoth had written *hole* three times. By now he had filled two of the lines, *limit 140* for the left arm and *limit 96* for the right. The third line was still empty. Must he play a new bet for the third pen? Or can one work out its limit from the two that he has?
+
+## Half a finger each
+
+Let $A(t)$ and $B(t)$ be the heights of the two arms, $t$ hours after noon. On that day they were $140+5t$ and $96+2t$.
+
+"It must be $236$," said Oliver. "The thing only adds." The number was right. But a bet is not won by a number alone, and Gelsoth named a closeness of $1$ centimetre for the third pen. Then each of the other two must be right within $1$ centimetre, Oliver thought, and he went to look for a window in which they were.
+
+Alice wrote down what could happen in such a window. The left pen may stand at $140.9$, and the right pen may stand at $96.9$. Neither has broken the rule. Together they make $237.8$, and that is $1.8$ centimetres too much. The third pen has no mistakes of its own, but it inherits the mistakes of both.
+
+![Figure 2. The mistakes of two pens add up. If each may be wrong by 1, the sum can be wrong by nearly 2. If each has only a half, the sum stays within 1.](figs/02-en.svg)
+
+So the centimetre must be shared. Alice gave half a centimetre to each. The left arm rises $5$ centimetres an hour, so it keeps its half for $0.1$ hours on each side of noon, which is $6$ minutes. The right arm rises $2$ centimetres an hour and keeps its half for $0.25$ hours, or $15$ minutes. Which window should she name? In the shorter one both pens are good at the same time.
+
+| | Limit | May be wrong by | Good within |
+|---|---:|---:|---:|
+| Left arm | 140 | 0.5 cm | 6 minutes |
+| Right arm | 96 | 0.5 cm | 15 minutes |
+| Sum | 236 | 1 cm | 6 minutes |
+
+![Figure 3. The three sheets around noon. In the window of 6 minutes each arm stays in its narrow band, so the sum stays in the wide one.](figs/03-en.svg)
+
+Nothing here depended on $1$ centimetre, or on the straight lines. For a closeness $\varepsilon$, ask each pen for $\varepsilon/2$, and take the smaller of the two windows. If two functions have limits, their sum has a limit too, and it is the sum of the limits:
+
+$$\lim_{t\to0}\bigl(A(t)+B(t)\bigr)=140+96=236$$
+
+Gelsoth wrote it down. Alice wrote something else on the back of the card.
+
+::: {.verse}
+**The Third Pen**
+
+| I have no float, I am not wet,
+| I've never met the river yet.
+| I write what both my neighbours say
+| And add their blunders on the way.
+|
+| So if you want me one hair true,
+| Then give them half a hair, the two.
+| Let each be careful with a half,
+| And I shall draw a decent graph.
 :::
 
-Behind the coats there was a door, and behind the door it was so cold that Alice's word stood in the air in front of her.
+## Two that jump and one that rests
 
-"Oh," it was.
+Oliver liked the rule so much that he used it backwards as well. When the third pen is calm, he reasoned, the other two must be calm. A few days later its line ran straight through noon at $236$, as level as a table. So he wrote *limit 140* and *limit 96* for the two arms and did not bother to look.
 
-There were two drums in there, and on each drum there was a pen, and the two pens scratched along, each for itself. On the window the ice was as thick as a finger. "North arm," said Gelsoth, and pointed at the one, "south arm. The river divides above the house, round the island, and comes together again below. I've got a well in each arm. Here nobody lights a stove. A cold pen doesn't smear."
+He should have looked. On that day somebody had opened a lock between the arms at the stroke of noon. Five centimetres of water went from the left arm into the right one. The left pen fell from $140$ to $135$, and the right pen rose from $96$ to $101$.
 
-"And the one in the room?" asked Oliver.
+![Figure 4. The day of the lock. Both arms jump at noon, and their sum never moves.](figs/04-en.svg)
 
-"Look up."
+Neither arm has a limit at noon, and the sum has one, because the two jumps hide each other. The rule goes in one direction only. From two limits you get the limit of the sum. From the limit of a sum you learn nothing about its parts.
 
-From each pen a cord ran up to the ceiling, and there it went over wheels, in and out, and then through a hole in the wall. "When the one here goes up, the one by the stove goes up," said Gelsoth. "When the other one goes up, it goes up too. When both go up, it goes up by as much as both together. It has no water of its own. It only adds."
+## A gate and a rectangle
 
-"So it's a sum," said Alice. "All day long."
+Not everything on a river is added. Water runs through an open gate, and how much gets through depends on the area of the opening, width times depth. Suppose that near noon the width goes to $3$ metres and the depth to $2$ metres. Does the area go to $6$ square metres?
 
-"And that's what the book counts. Nobody in the office has ever asked about the two in here." He seemed to be a little sorry for them.
+![Figure 5. The opening of the gate. If both sides are a little too long, the area is too large by two strips and a small corner.](figs/05-en.svg)
 
-![Figure 1. The two rooms. In the cold one a pen writes the north arm and another one writes the south arm. A cord carries both to the pen by the stove, and that one writes the sum.](figs/1-rooms.svg)
+| Width | Depth | Area | Too much |
+|---:|---:|---:|---:|
+| 3.1 | 2.1 | 6.51 | 0.51 |
+| 3.01 | 2.01 | 6.0501 | 0.0501 |
+| 3.001 | 2.001 | 6.005001 | 0.005001 |
 
-## The burnt day
+The picture shows why. The extra area lies in one strip of length $2$, one strip of length $3$ and a corner. The strips keep their lengths, and only their thickness changes. When the thickness goes to $0$, a strip with a fixed length has an area that goes to $0$, and the corner is thin in both directions. So give each of the three pieces a third of the closeness, and the bet is won: **the limit of a product is the product of the limits**. If one factor is a fixed number such as $7$, we get a special case. Seven times a function goes to seven times its limit.
 
-Then Gelsoth told them why he had got up before six. He laid a sheet on the bench, and in the middle of it, round about noon, there was a hole. It was not a slit. It was as large as a plate, and its edge was brown.
+A quotient needs more care. A basin of $12$ cubic metres is filled by a stream. If the stream goes to $3$ cubic metres a minute, the time goes to $\frac{12}3=4$ minutes, and a small mistake in the stream does little harm: $2.99$ gives about $4.01$ minutes. But near a stream of $0$ the same small mistake is a disaster. A stream of $0.02$ needs $600$ minutes, and one of $0.01$ needs $1200$. So **the limit of a quotient is the quotient of the limits, if the lower limit is not $0$**. For a stream $g$ the time differs from $4$ minutes by
 
-"A spark," he said. "Out of the stove. From half past ten until two, all gone. If she says this day, you can ask your neighbours for a long time. There aren't any."
+$$\frac{12}g-4=\frac{4\,(3-g)}g$$
 
-He did have the two sheets from the cold room. Sparks do not come there. Alice held them against the ice on the window, and on both of them the line was a good line, with a slit. The north arm went to a hundred and fifty, from both sides. The south arm went to eighty-eight.
+and in a small enough window $g$ stays above $1.5$, half of its limit. Then this mistake is less than $\frac83$ of the mistake $3-g$ of the stream, and it goes to $0$ with it. A lower limit of $0$ offers no such half to stand on.
 
-"Two hundred and thirty-eight," said Oliver.
+With these rules most limits need no bet at all. The function $t$ goes to $2$ when $t$ goes to $2$, and a fixed number stays where it is. By sums and products $t^2+3t$ goes to $2^2+3\cdot2=10$. The same holds for each polynomial: its limit at a place is its value there. The rules hold at infinity too. In $\dfrac{3t^2+t}{t^2+5}$ both parts grow without end, so divide both by $t^2$ first. Then the top is $3+\dfrac1t$ and the bottom is $1+\dfrac5{t^2}$, and the limit is $\dfrac31=3$.
 
-"She'll say, says who?" said Gelsoth. He had begun to like this question.
+## What is nothing divided by nothing?
 
-"Then we bet on it," said Alice, "as on Monday. Only that I don't have the line of the sum. I have two others." She blew into her hands. "Name how near."
+If the upper limit and the lower limit are both $0$, the rule is silent. Oliver, who dislikes a silence, thought that $0/0$ must be $1$, since everything divided by itself is $1$. Then he thought that it must be $0$, since nothing shared out is nothing. Alice wrote down three fractions that are all $0/0$ at $t=0$.
 
-"A finger," said Oliver. "Two centimetres, for the sum."
+| At | $t/t$ | $t^2/t$ | $t/t^2$ |
+|---|---:|---:|---:|
+| $t=0.1$ | 1 | 0.1 | 10 |
+| $t=0.01$ | 1 | 0.01 | 100 |
+| Goes to | 1 | 0 | no number |
 
-"Then I give a finger to the north arm, and a finger to the south arm. For the north arm that's forty minutes. For the south arm it's twenty-four, because it's steeper. So I say twenty-four. In twenty-four minutes both of them are within a finger, and so..."
+He had been right twice, each time about another fraction. $0/0$ is not a number. It is a question, and one must look at the fraction itself to answer it. It is a race between the top and the bottom to reach $0$. Often a common factor can be taken out. For $t\ne2$ we have
 
-She stopped. She was not sure why.
+$$\frac{t^3-8}{t-2}=t^2+2t+4$$
 
-Look at it yourself, before the two do. The north arm is less than a finger away from 150, and the south arm is less than a finger away from 88. How far can the sum be from 238? And if it is too far, what must Alice give to each of the two, so that Oliver has no chance?
+because $(t-2)(t^2+2t+4)=t^3-8$. The right side goes to $4+4+4=12$, so the left side does too, although at $t=2$ it is $0/0$.
 
-Oliver had already taken the ruler. He did not want to win this time, he was only cold and wanted to have it behind him. "Twenty-three minutes before noon," he said. "The north arm is a bit more than one centimetre too low. The south arm is nearly two too low. That's more than three, together. You're out."
+## Between two banks
 
-"But each of them is inside!"
+The rules need parts that have limits. What can we do with a part that has none? On the sheet of the quarrel, the water went up and down between $230$ and $250$ faster and faster, and it had no limit at noon. On another day the waves were tired. They came just as fast, but $s$ hours before noon the water was never further than $10s$ centimetres from $240$.
 
-"Each of them, yes. But they're both late, and on the same side. It adds up." He held one hand over the other, a finger wide each, and together that was two fingers. Then he looked at his hands for a while. He put one of them down and folded his finger in the middle. "Half," he said. "You have a finger in all. So give each of them only half a finger! Then they may both be late as much as they want."
+![Figure 6. Tired waves between two straight banks. The banks meet at 240, and the waves have to go there too.](figs/06-en.svg)
 
-Alice laid the ruler on the sheets again. Half a finger, one centimetre. For the north arm that was twenty minutes, and for the south arm it was twelve.
+Draw the two lines $240-10s$ and $240+10s$. They are like the banks of a channel that becomes narrower and narrower, and the curve is a boat between them. Both banks go to $240$. When both are inside the band of the bet, everything between them is in the band as well. So the boat goes to $240$, however wildly it is steered. This is the **squeeze rule**: a function that stays between two others with the same limit has that limit too.
 
-"And I take the shorter time," she said, "because then it's good for both. Twelve minutes."
+A related rule keeps the order. If one curve is never above another and both have limits, then the first limit is not above the second. The two limits can be equal, though, even if the curves never touch. For $t\ne0$ the number $t^2$ is always greater than $0$, and its limit at $0$ is $0$.
 
-"And if I say half a centimetre?"
+## The machine says zero
 
-"Then each gets a quarter, and I look again."
+One more use, and here a wrong form of a right formula costs dear. A square garden has an area of $1$ square metre. The area grows by a small $x$. By how much does the side grow for each square metre? The side becomes $\sqrt{1+x}$, so the answer is
 
-"And if I say a hair?"
+$$\frac{\sqrt{1+x}-1}x$$
 
-"Then each of them gets half of a hair." She laughed, and it stood in the air as a small cloud. "You can name what you like. They always share it. If the two of them go somewhere, then the third one *has* to go to the sum. I don't have to see it at all."
+At $x=0$ this is $0/0$. Gelsoth has a brass machine that calculates with six decimals, and Oliver fed it smaller and smaller $x$, because a smaller $x$ must give a better answer.
 
-Gelsoth wrote it in the book by candlelight, with gloves. *Water at noon, 238.* After that he wrote something in the margin, and Oliver read it over his arm. *Burnt. But known.*
+| $x$ | The machine's root | The machine's answer | The answer in the other form |
+|---:|---:|---:|---:|
+| 0.1 | 1.048809 | 0.488 | 0.488088 |
+| 0.001 | 1.000500 | 0.500 | 0.499875 |
+| 0.000003 | 1.000001 | 0.333 | 0.500000 |
+| 0.0000005 | 1.000000 | 0.000 | 0.500000 |
 
-![Figure 2. Half a finger for the north arm, half a finger for the south arm, and a finger for the sum. Within twelve minutes both arms stay in their narrow strips, and then the sum cannot leave the wide one.](figs/2-shares.svg)
+In the last line the machine was asked for something that happens behind its sixth decimal, and it answered with a clean, shining zero. Oliver was ready to believe that the garden had stopped growing.
 
-## The loose tongue
+Professor Abel took the paper, multiplied the top and the bottom by $\sqrt{1+x}+1$ and gave it back without a word. On top there is now $(1+x)-1=x$, and the $x$ cancels:
 
-"And backwards?" asked the professor. He had come along with a blanket round him. Without Euclid he looked unfinished, but Euclid had put one paw over the threshold, had taken it back, and had stayed with the stove.
+$$\frac{\sqrt{1+x}-1}x=\frac1{\sqrt{1+x}+1}$$
 
-"Backwards how?" asked Oliver.
+The root lies between $1$ and $1+x$, and both go to $1$, so by the squeeze rule it goes to $1$. The fraction goes to $\frac1{1+1}=\frac12$. The two forms are the same function, and only one of them asks the machine to subtract two numbers that are nearly equal. The speed of a falling stone at one single moment is a $0/0$ of the same kind, distance over time, and it too must be written in another form before one can read it.
 
-"You know the two, and so you know the sum. Suppose I show you a sum that goes calmly to its place. What do you know about the two?"
+## The road so far
 
-"That they're calm as well," said Alice at once. "Where would it get it from?"
+![Figure 7. What to do with a limit that is built from parts.](figs/07-en.svg)
 
-Gelsoth scratched himself behind the ear. Then he went to the shelf and pulled out three sheets that were tied together with a cord. Where the river divides, he said, there is a tongue of wood in the water, and it decides how much goes into which arm. One winter the ice had torn it loose, and for a day it hung there on one hinge and flapped.
+The boat between the banks has a song too. The helmsman is not named in it, at his own request.
 
-On the sheet of the north arm the line looked as if somebody had tried out a new saw on it. The nearer to noon, the narrower the teeth. On the sheet of the south arm it was the same. No tin walker in the world could have agreed with another one there.
+::: {.verse}
+**Between the Banks**
 
-And the third sheet was as smooth as a tablecloth. Two hundred and forty, and nothing else, the whole day long.
-
-"But that's not possible," said Alice. She laid the two saws on top of each other against the window. And then she saw it. Where the one had a tooth, the other had a gap. "The tongue doesn't make any water," she said slowly. "What it takes from the one it gives to the other."
-
-"So the third one didn't notice anything," said Oliver.
-
-"I wrote *calm day*," said Gelsoth. "In here it sounded like two dogs."
-
-![Figure 3. The day of the loose tongue. The two arms jump about more and more wildly towards noon, but one always wins what the other one loses. The sum is a straight line.](figs/3-tongue.svg)
-
-## Twelve o'clock
-
-It was about half past eleven. Gelsoth had gone over and put coal on the stove for the middle of the day, and he had come back and shut the door, so that the warmth stayed where it was. They wanted to do it properly once, all of them. They wanted to see the two pens go over noon, and they wanted to know the sum before they had seen it.
-
-So they stood there, the two children and two old men, and their breath went up to the wheels. The north pen crept to its wire and climbed over it. The south pen climbed over its own. Both came down on the other side and went on where they had stopped. A hundred and forty, from the left and from the right. Ninety-six, from the left and from the right.
-
-"Two hundred and thirty-six," said Oliver. "I bet the pot."
-
-They stayed for more than half an hour, because Alice wanted a long piece on the right side too. At twenty to one she could not feel her toes any more. Gelsoth opened the door to the warm room.
-
-In that moment, the pen by the stove fell.
-
-It did not fall down. It fell a little way, not quite two centimetres on the paper, with a noise as if somebody had struck a match. Then it wrote on as though nothing had happened. Euclid came to meet them across the room, stretched first the front half and then the back half, and wanted to know if there would be lunch.
-
-Nobody took any notice of Euclid. They looked at the drum.
-
-On the left of the wire the line went to two hundred and thirty-six, just as Oliver had said. On the right of the wire it began at two hundred and forty-four. It ran along there for forty minutes, eight centimetres too high, and then came the step down.
-
-![Figure 4. Wednesday, from eleven to one. The two arms go calmly through noon. The pen by the stove jumps up by eight at noon, and down again at twenty to one. The dotted line is the true sum.](figs/4-jump.svg)
-
-"It jumped," said Oliver.
-
-"In forty years," said Gelsoth. He had to sit down. "In forty years it has never jumped."
-
-"Then the river has jumped?" asked Alice.
-
-"No!" said Oliver, and he was so quick that he had to think about it only afterwards. "No, it can't have. We *stood* there. The two arms went to their places, both of them, from both sides. If the river had jumped at noon, one of the arms would have had to jump. And if neither of them did, the sum doesn't either. That's what we've been doing all morning!"
-
-"Then that's not the sum," said Alice. She pointed at the drum.
-
-It took them a moment. The third pen adds, and it can do nothing else. For forty minutes it had added something that was not water.
-
-"Was anybody in here?" asked the professor.
-
-"Nobody," said Gelsoth. "We were all over there."
-
-::: {.play #two-shares}
-![](figs/play-still.svg)
-
-**Share the finger.** Oliver names how near the sum has to be. You give a part of it to each arm, and you say from which minute on. If your two parts are too large together, he finds a moment at which both arms are late. In one round the arms cannot do it at all, and the sum can. You can do it with two pencils. Two players each move a pencil by at most a finger, on one table, end to end, and the third one looks at how far the end of the second pencil goes.
+| The man who steers has lost his way,
+|     He swings to left, he swings to right.
+| The banks have not a word to say,
+|     But they draw closer, day and night.
+|
+| He thinks he chooses where to go.
+|     The channel narrows. So does he.
+| And where the banks have met below,
+|     One place is left, and there he'll be.
 :::
+
+Gelsoth filled the third line, and the page had no hole any more that was not explained. That evening he took the wire off to clean it. Under it, on the sheet of the left arm, the pen had written something at noon after all, and it was $140$. The number that should stand there and the number that does stand there were the same. What is such a place called, where nothing at all is wrong?
 
 ## The mathematical secret
 
-Suppose $f(x)\to K$ and $g(x)\to L$ when $x\to a$. Then
+> Let $f(x)\to L$ and $g(x)\to M$ as $x\to a$, with the same domain. The same rules hold for one-sided limits and at infinity.
+>
+> **Sum:** $f(x)+g(x)\to L+M$. **Multiple:** $c\,f(x)\to c\,L$ for each number $c$.
+>
+> **Product:** $f(x)\,g(x)\to L\,M$. **Quotient:** $\dfrac{f(x)}{g(x)}\to\dfrac LM$, if $M\ne0$.
+>
+> **Squeeze:** if $f(x)\le h(x)\le g(x)$ near $a$ and $L=M$, then $h(x)\to L$.
+>
+> **Order:** if $f(x)\le g(x)$ near $a$, then $L\le M$.
+>
+> **Why the sum works:** for $\varepsilon>0$ take $\delta=\min(\delta_1,\delta_2)$, where $\delta_1$ makes $|f(x)-L|<\varepsilon/2$ and $\delta_2$ makes $|g(x)-M|<\varepsilon/2$. Then
+>
+> $$\begin{gathered}|f(x)+g(x)-(L+M)|\\\le|f(x)-L|+|g(x)-M|<\tfrac\varepsilon2+\tfrac\varepsilon2=\varepsilon\end{gathered}$$
 
-$$f(x)+g(x)\to K+L,\qquad f(x)\cdot g(x)\to K\cdot L,\qquad \frac{f(x)}{g(x)}\to\frac KL\ \text{ if } L\ne0.$$
+How to read the signs: $f(x)\to L$ as $x\to a$ is a short way to write $\lim\limits_{x\to a}f(x)=L$. The sign $\min(\delta_1,\delta_2)$ is the smaller of the two numbers. "Near $a$" means in some window around $a$, without $a$ itself. For the quotient, take a window in which $g(x)$ is at least $|M|/2$ away from $0$. All these rules can also be sent along with a walker: they are the rules for sequences, one walker at a time.
 
-For the sum the proof is what Oliver did with his finger. The errors add up at worst, so $|f+g-(K+L)|\le|f-K|+|g-L|$. Give $\frac{\varepsilon}2$ to each, and take the smaller one of the two $\delta$. For the product and the quotient there is a shorter way. Send a tin walker. What he reads are two sequences, and for sequences we have known these rules since the two boats of Chapter 2. As it works for each walker, it works for the function.
+## Alice's notebook
 
-The small word at the end is important. In a quotient the lower part must not go to 0. If both parts go to 0, the rule says nothing, and one has to look:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Sum | Two half centimetres make one | Find a limit from the limits of the parts |
+| Not backwards | The lock: two jumps and a level line | Beware of a calm sum |
+| Product | A rectangle with two strips and a corner | See why mistakes stay small |
+| Quotient | A basin and a stream that dries up | Know when a fraction is dangerous |
+| $0/0$ | A race between top and bottom | Know that the work begins here |
+| Squeeze | A boat in a channel that narrows | Handle a part that has no limit |
 
-| $x$ | 1.9 | 1.99 | 2.01 | 2.1 |
-|---|---|---|---|---|
-| $\dfrac{x^3-8}{x-2}$ | 11.41 | 11.94 | 12.06 | 12.61 |
+## Think about it
 
-Here $x^3-8=(x-2)(x^2+2x+4)$. For $x\ne2$ one may cancel, and what is left goes to 12. This is how one gets rid of most holes of the kind $\frac00$.
+1. A fourth pen adds three others that all have limits. Gelsoth names $0.3$ centimetres for the sum. What does each of the three get, and which window does Alice name?
+2. The first function has a limit at noon and the second has none. Can their sum have a limit?
+3. The tired waves never go further than $10s$ from $240$. What if somebody only knows that the waves stay between $240-10s$ and $241+10s$?
 
-There is a **squeeze** too, as for the boats. If $g\le f\le h$ near $a$, and $g$ and $h$ go to the same $L$, then $f$ has to go there with them. It helps where the rules are silent. Take $x\cdot\sin\frac1x$ at the place 0. The second factor is the sheet of the quarrel, it has no limit, and so the rule for products cannot be used. But the whole thing lies between $-|x|$ and $|x|$, and it goes to 0.
-
-This is the trap of today. The rules begin with "suppose that both limits exist". If you split a sum into two parts that have no limits, you may not say that the sum has none. The loose tongue has shown it.
-
-## Puzzles
-
-1. $f$ goes to 4 and $g$ goes to 5 at the same place. Where do $f+g$, $f\cdot g$ and $\frac fg$ go?
-2. Where does $\frac{x^2-25}{x-5}$ go at 5? May you use the rule for quotients?
-3. Three arms flow together, and Oliver names half a centimetre for the sum of the three. What do you give to each of them?
-
-::: answers
-**1.** To 9, to 20 and to $\frac45$. **2.** To 10. You may not use the rule at once, because the lower part goes to 0. For $x\ne5$ the formula is $x+5$, and now it is easy. **3.** For example a sixth of a centimetre to each. Then take the shortest of the three times. It need not be shared fairly. If one arm is restless, give it more.
+::: {.answers}
+**Answers.** 1. For example $0.1$ centimetres each. She names the shortest of the three windows. Other shares would do too, if together they are not more than $0.3$. 2. No. If the sum had a limit, then the sum minus the first function would have one, by the rules. But the sum minus the first function is the second function. 3. Then the banks go to $240$ and $241$. The boat still has a whole centimetre to swing in, and the squeeze says only that a limit, if there is one, lies between $240$ and $241$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The heights of two arms do not add up to the height of a river. The water that flows adds up, so many litres in a second, and a real gauge works out this number from the height first. In this house the pen of each arm writes how much the arm adds to the water under the stove, and then the sum is right.
+**A machine that added waves.** The tide in a harbour can be written as a sum of many simple waves, some from the moon and some from the sun. From the late 19th century on, there were machines for this sum. Each wave had its own turning wheel, a single band ran over and under all the pulleys, and at its end a pen drew the tide. One such machine in Liverpool added forty waves. In the Second World War it helped to predict the tides for the landing in Normandy, for a place that its keepers were not told. According to Arthur Doodson, who worked there, the finished height was wrong by no more than 1.5 centimetres. When forty wheels share so small a mistake, each of them has very little for itself.
 
-A cord also stretches, and it stretches more in a warm room than in a cold one. So a real third pen would always be wrong by a hair. The rule of today says how good the two others have to be if the sum has to be good.
-
-## On the landing
-
-They hung the three sheets of the day side by side at the window, and then on top of each other, so that one could see all three lines at once. Two of them were calm. The third one had a step in it, and no rubbing helped. Outside it became dark, and on the slope the light in the hut went on, small and yellow. Gelsoth wrote it down. His hand was not quite steady.
-
-::: verse
-| Two pens sit freezing back to back
-| and never say good day.
-| The third one sits beside the stove
-| and adds up what they say.
-|
-| If one runs up when one runs down,
-| the third one cannot know.
-| It draws a straight and sleepy line
-| and says the day was slow.
-|
-| But if they both lie down to rest,
-| the third lies down as well.
-| So who has shaken it today,
-| when neither rang the bell?
-:::
-
-"The book counts only the third," said Gelsoth. "She'll see a jump. She'll say, Gelsoth, rivers don't jump. Either somebody turned the wheel up at the pond, or you've made this up."
-
-"And who can turn the wheel?" asked Alice.
-
-He did not answer. He put his hand to his collar, where the string was. There was only one key.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · Seven tonnes that add up**
-
-Before there were computers, machines added up the tide. For each part of it, one from the moon and one from the sun and so on, a wheel went up and down. A long metal band ran over and under all the wheels, and at its end there was a pen that drew the sum. Sir William Thomson designed the first one, and it was built by the firm of Alexander Légé in 1872 and 1873. It had ten parts. The largest had 62 and weighs seven tonnes. Heinrich Rauschelbach designed it, and it stands in the Deutsches Museum in Munich.
-
-*Source: P. L. Woodworth, Tide prediction machines at the Liverpool Tidal Institute, History of Geo- and Space Sciences 11, 2020.*
-:::
-
-::: card
-**How it happened · The tide of a beach without a name**
-
-In the Second World War, Arthur Doodson worked out tides with two such machines near Liverpool. For the landing of the Allies in 1944 he got only a few rough numbers for a place, and nobody told him which place it was. He put them into the machine and read off the sum. The beach was in Normandy. In July 1944, a few weeks after the landing, he told a newspaper in Liverpool how important the machines had been.
-
-*Source: P. L. Woodworth, the same article, 2020, on the tide predictions for D-Day.*
-:::
-
-::: links
-**Next tale:** 5.4, *A Little Here, a Little There*. Oliver borrows a pair of boots and turns the wheel.
-
-**Look back:** 2.4, *Two Boats on One Rope*. There two boats shared an error. Here two arms of a river share it.
-
-**A postcard from the station C6** (Signal Processing): *"Dear Alice, with us it is the other way round. We get one line and have to find out which pens have written it. Last week there were nine, and two of them had been asleep. Edmund & Sons, Noise Branch."*
-
-**In the Math3 Handbook:** N1, section 5.3, propositions `prop:cont-limit-algebra` and `prop:cont-squeeze`, example `ex:cont-limit-algebra`, pitfall `pit:cont-limit-rules-need-limits`.
-:::
+*Source: P. L. Woodworth, "Tide prediction machines at the Liverpool Tidal Institute", History of Geo- and Space Sciences 11 (2020).*

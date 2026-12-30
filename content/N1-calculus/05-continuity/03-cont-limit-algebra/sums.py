@@ -1,50 +1,74 @@
-"""Every number of N1 5.3 that a reader can check. The burnt day, the day of the loose tongue, Wednesday and the puzzles."""
+"""The numbers of N1 5.3: two arms of the river and their sum, a gate, three fractions, a narrow channel and a machine with six decimals."""
 from fractions import Fraction as F
-from math import isclose, pi, sin
+from math import isqrt, pi, sin, sqrt
 
 
-def first(t):
-    """The burnt day, first arm, t hours from noon."""
-    return 150+3*t
+def left(t):
+    return 140 + 5 * t
 
 
-def second(t):
-    return 88+5*t
+def right(t):
+    return 96 + 2 * t
 
 
-mins = [F(m, 60) for m in range(-90, 91) if m]
-assert first(0)+second(0) == 238
-# a finger for each arm: 40 minutes and 24 minutes, and the shorter time is not enough for the sum
-assert all(abs(first(t)-150) < 2 for t in mins if abs(t) < F(40, 60)) and abs(first(F(40, 60))-150) == 2
-assert all(abs(second(t)-88) < 2 for t in mins if abs(t) < F(24, 60)) and abs(second(F(24, 60))-88) == 2
-assert abs(first(F(24, 60))-150) == F(6, 5) and F(6, 5)+2 == F(16, 5) and F(16, 5) > 2
-t = F(-23, 60)
-assert abs(first(t)-150) < 2 and abs(second(t)-88) < 2 and abs(first(t)+second(t)-238) > 3
-# half a finger for each: 20 minutes and 12 minutes
-assert abs(first(F(20, 60))-150) == 1 and abs(second(F(12, 60))-88) == 1
-assert all(abs(first(t)+second(t)-238) < 2 for t in mins if abs(t) < F(12, 60))
-assert abs(first(F(12, 60))+second(F(12, 60))-238) == F(8, 5)
-# the loose tongue: what one arm wins the other one loses
-assert all(isclose((140+10*sin(k))+(100-10*sin(k)), 240) for k in range(50))
+def lock_left(t):
+    return 140 if t < 0 else 135
 
 
-# Wednesday
-def arms(t):
-    return 140+2*t, 96+t
+def lock_right(t):
+    return 96 if t < 0 else 101
 
 
-assert sum(arms(0)) == 236 and 236+8 == 244
-assert sum(arms(F(40, 60))) == 238 and 238+8 == 246                           # what the third pen writes at 12:40, before and after the fall
-assert sum(arms(-1)) == 233
-# the secret
-for h in (1e-3, 1e-4):
-    x = 2+h
-    assert abs((x**3-8)/(x-2)-12) < 7*h
-    assert abs(h*sin(1/h)) <= h
-assert [round((x**3-8)/(x-2), 2) for x in (1.9, 1.99, 2.01, 2.1)] == [11.41, 11.94, 12.06, 12.61]
-assert 2**2+2*2+4 == 12
-# the puzzles
-assert (4+5, 4*5, F(4, 5)) == (9, 20, F(4, 5))
-assert all(isclose((x*x-25)/(x-5), x+5) for x in (4.9, 5.1)) and 5+5 == 10
-assert F(1, 2)/3 == F(1, 6) and 3*F(1, 6) == F(1, 2)
-assert isclose(sin(pi), 0, abs_tol=1e-12)
+def tired(s):
+    """The tired wave, s hours before noon."""
+    return 240 + 10 * s * sin(pi / s)
+
+
+def machine_root(y):
+    """The square root of the fraction y, rounded to 6 decimals, as the brass machine does it."""
+    n = isqrt(int(y * 10 ** 14))
+    return F((n + 5) // 10, 10 ** 6)
+
+
+def machine(x):
+    return (machine_root(1 + x) - 1) / x
+
+
+STEPS = [F(1, 10), F(1, 1000), F(3, 10 ** 6), F(5, 10 ** 7)]
+
+
+def near(a, d, n=300):
+    return [a + s * d * F(k, n) for k in range(1, n) for s in (-1, 1)]
+
+
+if __name__ == '__main__':
+    # Each within 1 is not enough for the sum, each within a half is enough.
+    assert F('140.9') + F('96.9') - 236 == F('1.8')
+    assert F(1, 2) / 5 * 60 == 6 and F(1, 2) / 2 * 60 == 15
+    d = min(F(1, 10), F(1, 4))
+    assert all(abs(left(t) - 140) < F(1, 2) and abs(right(t) - 96) < F(1, 2) and abs(left(t) + right(t) - 236) < 1 for t in near(0, d))
+    assert all(left(t) + right(t) == 236 + 7 * t for t in near(0, F(1)))
+    assert all(lock_left(t) + lock_right(t) == 236 for t in near(0, F(1)))
+    # The product: two strips and a corner.
+    assert [F(3) * 2, F('3.1') * F('2.1'), F('3.01') * F('2.01'), F('3.001') * F('2.001')] == [6, F('6.51'), F('6.0501'), F('6.005001')]
+    assert F('6.51') - 6 == F('0.1') * 2 + 3 * F('0.1') + F('0.1') ** 2
+    # The quotient.
+    assert [F(12) / g for g in (F(3), F('0.02'), F('0.01'))] == [4, 600, 1200] and round(float(12 / F('3.01')), 2) == 3.99 and round(float(12 / F('2.99')), 2) == 4.01
+    for g in near(3, F(3, 2)):
+        assert g > F(3, 2) and abs(12 / g - 4) == 4 * abs(3 - g) / g and abs(12 / g - 4) <= F(8, 3) * abs(3 - g)
+    # Polynomials and fractions.
+    assert 2 * 2 + 3 * 2 == 10 and all((t ** 3 - 8) / (t - 2) == t * t + 2 * t + 4 for t in near(2, F(1))) and 4 + 4 + 4 == 12
+    assert [round(float((3 * t * t + t) / F(t * t + 5)), 3) for t in (10, 100, 1000)] == [2.952, 3.008, 3.001]
+    # Three fractions with 0/0 at noon.
+    assert [(t / t, t * t / t, t / (t * t)) for t in (F(1, 10), F(1, 100))] == [(1, F(1, 10), 10), (1, F(1, 100), 100)]
+    # The squeeze.
+    assert all(240 - 10 * k / 997 <= tired(k / 997) <= 240 + 10 * k / 997 for k in range(1, 998))
+    # The machine and the other form.
+    assert [round(float(machine(x)), 3) for x in STEPS] == [0.488, 0.5, 0.333, 0]
+    assert [round(1 / (sqrt(1 + x) + 1), 6) for x in STEPS] == [0.488088, 0.499875, 0.5, 0.5]
+    assert [float(machine_root(1 + x)) for x in STEPS] == [1.048809, 1.0005, 1.000001, 1.0]
+    for x in near(0, F(1)):
+        r = sqrt(1 + x)
+        assert min(1, 1 + x) <= r <= max(1, 1 + x) and abs((r - 1) / x - 1 / (r + 1)) < 1e-9
+    # Think about it: the closeness 0.3 for three pens.
+    assert F(3, 10) / 3 == F(1, 10)
