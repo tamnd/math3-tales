@@ -69,7 +69,7 @@ For the clock the pieces are arrows. The matrix $A$ turns an arrow to the left b
 
 A little more than three hands, $3.32$ to be exact. The products under the line grow faster than any powers of $t$ above it, so for each matrix and each time the sum arrives somewhere. Here it arrives at $(0.362,\,0.932)$, and there Alice made her cross, on the glass.
 
-The pieces that go right and left add up to the cosine of $t$, those that go up and down to the sine. So for this $A$
+The cosine and the sine of $t$ are the two coordinates of a point that starts at $(1,0)$ and walks the way $t$ along a circle of radius $1$. That is what the tip does here. So the pieces that go right and left add up to the cosine of $t$, and those that go up and down to the sine. So for this $A$
 
 $$e^{tA}=\begin{pmatrix}\cos t&-\sin t\\\sin t&\cos t\end{pmatrix}.$$
 
@@ -163,7 +163,7 @@ Oliver stayed with the handle. One can put any time into the matrix, and he put 
 >
 > **With eigenvectors:** if $A=PDP^{-1}$ and $D$ is diagonal, then $e^{tA}=Pe^{tD}P^{-1}$, and $e^{tD}$ has the numbers $e^{\lambda_it}$ on its diagonal.
 
-The sign $\sum$ says that one adds the pieces for $k=0,1,2$ and so on. The number $k!$ is $1\cdot2\cdots k$, with $0!=1$, and $A^0$ is $I$.
+The sign $\sum$ says that one adds the pieces for $k=0,1,2$ and so on. The number $k!$ is $1\cdot2\cdots k$, with $0!=1$, and $A^0$ is $I$. Why is there only one solution? Take any solution and turn its state at the time $t$ back by $t$, which gives $e^{-tA}\mathbf x(t)$. The two speeds cancel, so this never changes and is always the start $\mathbf x_0$.
 
 ## Alice's notebook
 

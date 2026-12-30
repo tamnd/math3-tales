@@ -80,7 +80,7 @@ Phải $54$ lượt thì mọi nhà mới chênh nhau dưới một độ. Phố
 | 1 với 4 | 0,83 | 20 |
 | 1 với 5 | 1,38 | 14 |
 
-Ống tốt nhất nối hai nhà vốn xa nhau nhất. Nhờ ống ấy dãy phố thành một vòng, và hai nhà bất kỳ cách nhau nhiều nhất hai ống. Chỉ cần thấy $\lambda_2$ lớn là biết điều đó, không phải đếm lượt nào. (Ống 2 với 5 và ống 3 với 5 đối xứng với 1 với 4 và 1 với 3, nên $\lambda_2$ cũng bằng. Chúng cần thêm vài lượt, vì hơi nóng bắt đầu ở nhà 1.)
+Ống tốt nhất nối hai nhà vốn xa nhau nhất. Nhờ ống ấy dãy phố thành một vòng, và hai nhà bất kỳ cách nhau nhiều nhất hai ống. Chỉ cần thấy $\lambda_2$ lớn là biết điều đó, không phải đếm lượt nào. (Các số này do máy tính ra. Ý nghĩa của chúng nằm trong truyện về những cây cầu.) (Ống 2 với 5 và ống 3 với 5 đối xứng với 1 với 4 và 1 với 3, nên $\lambda_2$ cũng bằng. Chúng cần thêm vài lượt, vì hơi nóng bắt đầu ở nhà 1.)
 
 ### Thí nghiệm thứ ba: cái thìa và hai con số
 
@@ -91,7 +91,7 @@ Vậy một chuyển động đung đưa có hai con số gần như chẳng ph�
 ::: {.play #pushed-lamp}
 ![Hình 5. Ngọn đèn với a = −0,15 và b = 1,5. Bên trái là vị trí theo thời gian, bên phải là đường đi trong mặt phẳng. Dải xám là mức một phần hai mươi.](figs/05-vi.svg)
 
-Làm trên giấy: ba lượt trong mười giây nghĩa là $10b\ge3\cdot2\pi$, vậy $b$ ít nhất là $1{,}89$. Còn một phần hai mươi nghĩa là $e^{10a}\le\frac1{20}$, vậy $a$ nhiều nhất là $-0{,}30$. Trong dòng thứ hai không có mặt số $b$. Và nếu $a$ lớn hơn $0$, dù chỉ một chút, thì chọn $b$ nào cũng vô ích.
+Làm trên giấy: ba lượt trong mười giây nghĩa là $10b\ge3\cdot2\pi$, vậy $b$ ít nhất là $1{,}89$. Còn một phần hai mươi nghĩa là $e^{10a}\le\frac1{20}$, vậy $a$ nhiều nhất là $-0{,}30$. (Ngọn đèn trong hình chỉ được $2{,}4$ lượt và còn $22$ phần trăm, nên chưa đạt cả hai.) Trong dòng thứ hai không có mặt số $b$. Và nếu $a$ lớn hơn $0$, dù chỉ một chút, thì chọn $b$ nào cũng vô ích.
 :::
 
 ## Câu đố
@@ -107,7 +107,7 @@ Làm trên giấy: ba lượt trong mười giây nghĩa là $10b\ge3\cdot2\pi$,
 9. Chiếc máy đưa trà của bà Clara đến phút thứ năm là $\begin{pmatrix}0{,}612&0{,}388\\0{,}388&0{,}612\end{pmatrix}$. Ông Arthur bảo ma trận này có thể là của ông. Ông nói có đúng không? Trạng thái dừng là gì?
 
 ::: {.answers}
-**Lời giải.** 1. Mỗi cột có tổng bằng $1$, nên sau ngày nắng trời mưa với xác suất $0{,}3$, sau ngày mưa trời nắng với xác suất $0{,}4$. Khi đã yên, hai dòng chảy bằng nhau: $0{,}3$ phần nắng bằng $0{,}4$ phần mưa. Vậy nắng chiếm $\frac47$, mưa chiếm $\frac37$, mỗi tuần bốn ngày nắng. 2. Cả hai cuối cùng đều $60$ độ. Thời gian đợi như nhau, vì cả hai lần đều chênh $60$ độ, mà chỉ có độ chênh là phải tắt. 3. Trạng thái dừng là mỗi góc $\frac14$. Nhưng nếu đánh số các góc theo vòng thì xuất phát từ một góc, sau một số chẵn phút con bọ luôn ở góc cùng tính chẵn lẻ với góc đầu, sau một số lẻ phút thì ở hai góc kia. Vì thế xác suất cứ nhảy qua nhảy lại, không yên được. Nếu thỉnh thoảng con bọ nghỉ, trật tự ấy bị phá, và bắt đầu ở đâu cũng tiến tới $\frac14$ mỗi góc. 4. Cho Chi nặng $2$. Chi chia $1$ cho An, $1$ cho Bình. An chuyển $1$ của mình cho Bình, nên Bình có $2$, và chuyển hết cho Chi. Thế là khớp. Tỉ lệ là $\frac15$, $\frac25$, $\frac25$: Bình và Chi nổi tiếng ngang nhau, dù Bình được hai người giới thiệu còn Chi chỉ một. 5. Năm trị riêng là năm đảo, ba số $0$ là ba phần rời nhau. Tổng là $4$, mà tổng này đếm mỗi cây cầu ở cả hai đầu, vậy có hai cây cầu. Bản đồ gồm hai cặp đảo, mỗi cặp một cây cầu, và một đảo đứng riêng. 6. Với tốc độ: $-2$ và $-0{,}5$, vì hai số ấy âm. Với từng bước: $-0{,}5$ và $0{,}5$, vì độ lớn của chúng nhỏ hơn $1$. 7. Lá trà ở $(e^{-2};\ e^{-5})\approx(0{,}135;\ 0{,}007)$. Phần thứ hai gần như đã hết, nên lá trà về giữa dọc theo đường của $(1;\ 0)$. Đến cuối, phần chậm hơn là phần dẫn đường. 8. $e^{tA}=I+0+0+\cdots=I$. Kim đứng nguyên, bất kể thời gian. Nếu là ma trận không thì kim nào cũng bị kéo tụt vào tâm mặt đồng hồ. 9. Ông nói đúng. Không có số âm, mỗi cột có tổng bằng $1$, nên đó là một ma trận ngẫu nhiên không có số $0$ nào. Trạng thái dừng là $(\frac12;\ \frac12)$: về lâu dài mỗi bình giữ một nửa lượng nhiệt.
+**Lời giải.** 1. Mỗi cột có tổng bằng $1$, nên sau ngày nắng trời mưa với xác suất $0{,}3$, sau ngày mưa trời nắng với xác suất $0{,}4$. Khi đã yên, hai dòng chảy bằng nhau: $0{,}3$ phần nắng bằng $0{,}4$ phần mưa. Vậy nắng chiếm $\frac47$, mưa chiếm $\frac37$, mỗi tuần bốn ngày nắng. 2. Cả hai cuối cùng đều $60$ độ. Thời gian đợi như nhau, vì cả hai lần đều chênh $60$ độ, mà chỉ có độ chênh là phải tắt. 3. Trạng thái dừng là mỗi góc $\frac14$. Nhưng nếu đánh số các góc theo vòng thì xuất phát từ một góc, sau một số chẵn phút con bọ luôn ở góc cùng tính chẵn lẻ với góc đầu, sau một số lẻ phút thì ở hai góc kia. Vì thế xác suất cứ nhảy qua nhảy lại, không yên được. Nếu thỉnh thoảng con bọ nghỉ, trật tự ấy bị phá, và bắt đầu ở đâu cũng tiến tới $\frac14$ mỗi góc. 4. Cho Chi nặng $2$. Chi chia $1$ cho An, $1$ cho Bình. An chuyển $1$ của mình cho Bình, nên Bình có $2$, và chuyển hết cho Chi. Thế là khớp. Tỉ lệ là $\frac15$, $\frac25$, $\frac25$: Bình và Chi nổi tiếng ngang nhau, dù Bình được hai người giới thiệu còn Chi chỉ một. 5. Năm trị riêng là năm đảo, ba số $0$ là ba phần rời nhau. Tổng là $4$, mà tổng này đếm mỗi cây cầu ở cả hai đầu, vậy có hai cây cầu. Bản đồ gồm hai cặp đảo, mỗi cặp một cây cầu, và một đảo đứng riêng. 6. Với tốc độ: $-2$ và $-0{,}5$, vì hai số ấy âm. Với từng bước: $-0{,}5$ và $0{,}5$, vì độ lớn của chúng nhỏ hơn $1$. 7. Lá trà ở $(e^{-2};\ e^{-5})\approx(0{,}135;\ 0{,}007)$. Phần thứ hai gần như đã hết, nên lá trà về giữa dọc theo đường của $(1;\ 0)$. Đến cuối, phần chậm hơn là phần dẫn đường. 8. $e^{tA}=I+0+0+\cdots=I$. Kim đứng nguyên, bất kể thời gian. Nếu là ma trận không thì kim nào cũng bị kéo tụt vào tâm mặt đồng hồ. 9. Ông nói đúng. Không có số âm, mỗi cột có tổng bằng $1$, nên đó là một ma trận ngẫu nhiên không có số $0$ nào. Trạng thái dừng là $(\frac12;\ \frac12)$: về lâu dài mỗi bình giữ một nửa lượng nhiệt. *Các đồng xu để Đài Phun Nước có một nửa.* Hai cách là $0;\ \frac12;\ 0$ với ba đống $1:2:1$, và $\frac12;\ \frac34;\ \frac12$ với ba đống $2:4:2$.
 :::
 
 ## Sổ tay của cả chương
@@ -123,7 +123,7 @@ Gần bốn giờ sáng, Alice chép cả chương vào một trang giấy, ông
 | Đồng hồ | Có một máy cho mọi điểm xuất phát không? | $e^{tA}=I+tA+\frac{t^2}2A^2+\cdots$ | Đưa mọi điểm xuất phát tới thời điểm $t$ | Không tính riêng từng số, và để ý thứ tự |
 | Bác gác đêm | Thứ gì trở về yên? | Các trị riêng | Tốc độ thì $\operatorname{Re}\lambda<0$, từng bước thì $\lvert\lambda\rvert<1$ | Lúc đầu có thể vọt lên |
 
-Dưới bảng, cô ghi điểm chung của cả sáu truyện. Tách điểm xuất phát theo các vector riêng, để mỗi phần tự đi, rồi hỏi từng phần xem nó ở lại, tắt đi hay lớn lên.
+Dưới bảng, cô ghi điểm chung của cả sáu truyện. Nếu có đủ vector riêng, hãy tách điểm xuất phát theo chúng, để mỗi phần tự đi, rồi hỏi từng phần xem nó ở lại, tắt đi hay lớn lên.
 
 ::: {.verse}
 **Thành phố không bao giờ ngủ**
@@ -132,7 +132,7 @@ Dưới bảng, cô ghi điểm chung của cả sáu truyện. Tách điểm xu
 | Mà ba đống vẫn ngang hàng như xưa.
 | Đẩy đèn, đèn lắc đong đưa,
 | Lắc dần nhỏ lại. Yên chưa? Yên rồi.
-| Cái gì yên cũng chia đôi:
+| Điểm đầu đem tách làm đôi:
 | Phần đi đi hẳn, phần ngồi ngồi lâu.
 | Phố này thức trọn đêm thâu,
 | Hỏi xem phần ở là đâu thì tường.

@@ -139,7 +139,7 @@ $$\mathbf q=\begin{pmatrix}1/4\\1/4\\1/2\end{pmatrix}.$$
 
 In the long run Arthur is in Book Square for half of the time. Oliver took the hat there, sat down on a pile of atlases, and at twenty past two put it on the right head. He might have waited longer. The matrix had told him the best place, and not the hour.
 
-The same sum works wherever something changes by chance and only its present place matters.
+The same equation $P\mathbf q=\mathbf q$ helps wherever something changes by chance, only its present place matters, and the chances themselves stay as they are.
 
 | What moves | The places | What the steady state tells you |
 |---|---|---|

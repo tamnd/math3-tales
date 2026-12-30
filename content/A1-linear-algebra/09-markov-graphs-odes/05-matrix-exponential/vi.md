@@ -68,7 +68,7 @@ Với chiếc đồng hồ, các số hạng là những mũi tên. Ma trận $A
 
 Hơn ba lần chiều dài kim, nói cho đúng là $3{,}32$ lần. Các tích dưới mẫu lớn nhanh hơn mọi lũy thừa của $t$ trên tử, nên với ma trận nào, thời gian nào, tổng cũng dừng ở một chỗ xác định. Ở đây chỗ ấy là $(0{,}362;\ 0{,}932)$, và Alice đánh dấu phấn của mình vào đó, trên mặt kính.
 
-Các số hạng sang phải, sang trái cộng lại thành cosin của $t$, các số hạng lên, xuống cộng lại thành sin. Vậy với ma trận $A$ này
+Cosin và sin của $t$ là hai tọa độ của một điểm xuất phát từ $(1;\ 0)$ và đi một quãng dài $t$ dọc theo đường tròn bán kính $1$. Đầu kim ở đây đi đúng như thế. Vậy các số hạng sang phải, sang trái cộng lại thành cosin của $t$, các số hạng lên, xuống cộng lại thành sin. Vậy với ma trận $A$ này
 
 $$e^{tA}=\begin{pmatrix}\cos t&-\sin t\\\sin t&\cos t\end{pmatrix}.$$
 
@@ -162,7 +162,7 @@ Oliver ở lại với cái tay quay. Thời gian nào cũng đặt vào ma tr�
 >
 > **Khi có đủ vector riêng:** nếu $A=PDP^{-1}$ và $D$ là ma trận đường chéo thì $e^{tA}=Pe^{tD}P^{-1}$, và trên đường chéo của $e^{tD}$ là các số $e^{\lambda_it}$.
 
-Dấu $\sum$ nghĩa là cộng các số hạng ứng với $k=0,1,2$ và cứ thế tiếp tục. Số $k!$ là $1\cdot2\cdots k$, quy ước $0!=1$, còn $A^0$ là $I$.
+Dấu $\sum$ nghĩa là cộng các số hạng ứng với $k=0,1,2$ và cứ thế tiếp tục. Số $k!$ là $1\cdot2\cdots k$, quy ước $0!=1$, còn $A^0$ là $I$. Vì sao chỉ có một nghiệm? Lấy một nghiệm bất kỳ, từ trạng thái ở thời điểm $t$ quay ngược lại đúng $t$, ta được $e^{-tA}\mathbf x(t)$. Hai tốc độ khử nhau, nên biểu thức này không bao giờ đổi và luôn bằng điểm xuất phát $\mathbf x_0$.
 
 ## Sổ tay của Alice
 

@@ -98,11 +98,11 @@ Clara said that not everything in her workshop comes to rest so well, and she pu
 | Saucer | Matrix | Eigenvalues | What a leaf does |
 |---|---|---|---|
 | Saddle | $\begin{pmatrix}1&1\\4&1\end{pmatrix}$ | $3$ and $-1$ | It comes nearer along one line and is carried off along the other |
-| Node | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | $-1$ and $-3$ | It comes to the middle, at last along the slower line |
+| Node | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | $-1$ and $-3$ | It comes to the middle, as a rule at last along the slower line |
 | Spiral | $\begin{pmatrix}-1&-4\\1&-1\end{pmatrix}$ | $-1\pm2i$ | It turns round the middle and comes in |
 | Centre | $\begin{pmatrix}0&1\\-4&0\end{pmatrix}$ | $\pm2i$ | It goes round for ever and comes back to its start |
 
-The reason stands in $e^{\lambda t}$. With a negative $\lambda$ this number dies away, with a positive one it grows without end. If $\lambda$ has a part with $i$, there is no real line that keeps its direction, and so the leaf must turn. The real part of $\lambda$ decides whether it comes in, and the number before the $i$ decides how fast it turns.
+The reason stands in $e^{\lambda t}$. With a negative $\lambda$ this number dies away, with a positive one it grows without end. If $\lambda$ has a part with $i$, the number with $i^2=-1$ from Chapter 8, there is no real line that keeps its direction, and so the leaf must turn. The real part of $\lambda$ decides whether it comes in, and the number before the $i$ decides how fast it turns.
 
 ## A lamp needs two numbers
 
@@ -112,7 +112,7 @@ Then everything fits. The place changes as the speed says. The speed changes bec
 
 $$\begin{aligned}x'&=v\\v'&=-4x\end{aligned}\qquad\text{so}\qquad\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&1\\-4&0\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.$$
 
-That is the matrix of the fourth saucer. From $10$ centimetres and at rest, the lamp moves as $x=10\cos2t$, with $t$ in seconds, and is back after $3.14$ seconds. An equation in which the pull decides how the speed changes becomes a system of our kind, as soon as one gives the speed a letter of its own.
+That is the matrix of the fourth saucer. From $10$ centimetres and at rest, the lamp moves as $x=10\cos2t$, with $t$ in seconds, and is back after $3.14$ seconds. The cosine is the first coordinate of a point that walks round a circle of radius $1$, so it goes to and fro between $1$ and $-1$. One way round is $2\pi\approx6.28$ long, and $2t$ gets there when $t$ is $3.14$. Every pull that is a fixed multiple of the place can be treated like this: give the speed a letter of its own, and the equation becomes a system of our kind.
 
 ![Figure 6. The lamp, its place in time, and its path in the plane of place and speed. The four numbers mark the same four moments. The scale for the speed is smaller, and so the long loop of the fourth saucer looks round here.](figs/06-en.svg)
 

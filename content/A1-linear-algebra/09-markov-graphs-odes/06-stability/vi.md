@@ -23,7 +23,7 @@ Nếu $\lambda$ âm thì $e^{\lambda t}$ tắt dần, nếu $\lambda$ dương th
 
 ![Hình 1. Ba số phận của một cú đẩy nhỏ: tắt dần, ở nguyên, hoặc lớn lên.](figs/01-vi.svg)
 
-Một trạng thái nghỉ gọi là **ổn định** nếu sau mỗi cú đẩy nhỏ mọi thứ đều tự trở về trạng thái ấy. (Nhiều sách gọi đây là *ổn định tiệm cận*.) Mặt nước lặng thì ổn định. Chậu hoa thì không, và sự im lặng trước khi có lời đồn cũng không. Cú đẩy ồn đến đâu không quan trọng. Quan trọng là sau đó mọi thứ đi về đâu.
+Một trạng thái nghỉ gọi là **ổn định** nếu sau mỗi cú đẩy nhỏ mọi thứ đều tự trở về trạng thái ấy. (Nhiều sách gọi đây là *ổn định tiệm cận*.) Mặt nước lặng thì ổn định. Chậu hoa thì không, và sự im lặng trước khi có lời đồn cũng không. Ồn hay êm không quan trọng. Quan trọng là sau cú đẩy, mọi thứ đi về đâu.
 
 ## Phần biết quay
 

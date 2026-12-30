@@ -92,11 +92,11 @@ Bà Clara bảo không phải thứ gì trong xưởng của bà cũng chịu y�
 | Đĩa | Ma trận | Trị riêng | Lá trà đi thế nào |
 |---|---|---|---|
 | Điểm yên ngựa | $\begin{pmatrix}1&1\\4&1\end{pmatrix}$ | $3$ và $-1$ | Lại gần theo một đường, rồi bị cuốn đi theo đường kia |
-| Nút | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | $-1$ và $-3$ | Vào giữa, đoạn cuối đi theo đường chậm hơn |
+| Nút | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | $-1$ và $-3$ | Vào giữa, đoạn cuối thường đi theo đường chậm hơn |
 | Tiêu điểm | $\begin{pmatrix}-1&-4\\1&-1\end{pmatrix}$ | $-1\pm2i$ | Vừa quay quanh điểm giữa vừa đi vào |
 | Tâm | $\begin{pmatrix}0&1\\-4&0\end{pmatrix}$ | $\pm2i$ | Quay mãi và lần nào cũng về đúng chỗ cũ |
 
-Lý do nằm trong $e^{\lambda t}$. Nếu $\lambda$ âm thì số này tắt dần, nếu $\lambda$ dương thì số này lớn mãi. Nếu trong $\lambda$ có phần chứa $i$ thì không có đường thẳng thực nào giữ được phương của mình, nên lá trà phải quay. Phần thực của $\lambda$ quyết định đi vào hay đi ra, còn số đứng trước $i$ quyết định quay nhanh hay chậm.
+Lý do nằm trong $e^{\lambda t}$. Nếu $\lambda$ âm thì số này tắt dần, nếu $\lambda$ dương thì số này lớn mãi. Nếu trong $\lambda$ có phần chứa $i$, tức số có $i^2=-1$ ở Chương 8, thì không có đường thẳng thực nào giữ được phương của mình, nên lá trà phải quay. Phần thực của $\lambda$ quyết định đi vào hay đi ra, còn số đứng trước $i$ quyết định quay nhanh hay chậm.
 
 ## Một ngọn đèn cần hai con số
 
@@ -106,7 +106,7 @@ Thế là mọi thứ khớp vào nhau. Vị trí thay đổi theo vận tốc. 
 
 $$\begin{aligned}x'&=v\\v'&=-4x\end{aligned}\qquad\text{nên}\qquad\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&1\\-4&0\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.$$
 
-Đó chính là ma trận của chiếc đĩa thứ tư. Nếu thả đèn từ chỗ lệch $10$ xentimét thì $x=10\cos2t$, với $t$ tính bằng giây, và sau $3{,}14$ giây đèn trở về chỗ cũ. Một phương trình mà lực kéo quyết định vận tốc thay đổi ra sao sẽ thành một hệ như của chúng ta, chỉ cần đặt cho vận tốc một chữ riêng.
+Đó chính là ma trận của chiếc đĩa thứ tư. Nếu thả đèn từ chỗ lệch $10$ xentimét thì $x=10\cos2t$, với $t$ tính bằng giây, và sau $3{,}14$ giây đèn trở về chỗ cũ. Cosin là tọa độ thứ nhất của một điểm đi vòng quanh đường tròn bán kính $1$, nên nó đi qua đi lại giữa $1$ và $-1$. Một vòng dài $2\pi\approx6{,}28$, và $2t$ đi hết một vòng khi $t$ là $3{,}14$. Lực kéo nào bằng một số cố định nhân với độ lệch cũng làm được như thế: đặt cho vận tốc một chữ riêng, phương trình sẽ thành một hệ như của chúng ta.
 
 ![Hình 6. Ngọn đèn, vị trí theo thời gian, và đường đi trong mặt phẳng vị trí và vận tốc. Bốn con số đánh dấu cùng bốn thời điểm. Trục vận tốc chia nhỏ hơn, nên vòng dài của chiếc đĩa thứ tư ở đây trông tròn.](figs/06-vi.svg)
 

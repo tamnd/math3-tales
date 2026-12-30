@@ -91,7 +91,7 @@ One can also give each bridge its own row, with $1$ at one end and $-1$ at the o
 
 ## Six bridges that were not enough
 
-A sum of squares is never negative, and it is $0$ only if every single square is $0$. So the city is silent only when the two ends of each bridge are equally warm. Then two baths that are joined are equal, and so are the neighbours of the neighbours, and so on as far as one can walk. This is the answer to the question about the baths. They all come to rest at one temperature if one can walk from each island to every other. If one cannot, each part comes to rest alone.
+A sum of squares is never negative, and it is $0$ only if every single square is $0$. So the city is silent only when the two ends of each bridge are equally warm. Then two baths that are joined are equal, and so are the neighbours of the neighbours, and so on as far as one can walk. And as long as one bridge grumbles, heat goes over it, and with short rounds the noise falls. This is the answer to the question about the baths. They all come to rest at one temperature if one can walk from each island to every other. If one cannot, each part comes to rest alone.
 
 "Then it is all right," said Oliver. "There are plenty of bridges, and plenty of bridges make a city hang together."
 
@@ -105,7 +105,7 @@ The parts of a graph that hang together are called its **connected components**.
 
 ## The bridge that everything hangs on
 
-The first zero is always there. The second eigenvalue, $\lambda_2$, says more than yes or no. It is $0$ if the graph is in parts, small if the graph almost falls into parts, and large if it holds together well. In each round of heat, the part of the differences that belongs to $\lambda_2$ is the slowest one to disappear.
+The first zero is always there. The second eigenvalue, $\lambda_2$, says more than yes or no. It is $0$ if the graph is in parts, small if the graph almost falls into parts, and large if it holds together well. The part of the differences that belongs to $\lambda_2$ loses only $\tfrac1{10}\lambda_2$ of itself in each round, and the other parts lose at least as much. So this part is the slowest one to disappear.
 
 | Six islands | Bridges | $\lambda_2$ | Rounds until the baths differ by less than 1 degree |
 |---|---:|---:|---:|
@@ -115,7 +115,7 @@ The first zero is always there. The second eigenvalue, $\lambda_2$, says more th
 | One ring of six | 6 | 1 | 36 |
 | Each joined to each | 15 | 6 | 5 |
 
-The reason lies again in the noise. Suppose that one half of the islands is warm and the other half is cold. If a single bridge joins the two halves, only that one grumbles, so the city can be far from equal and still almost silent. Nothing presses it to change. The eigenvector of $\lambda_2$ finds such halves by itself. Its positive numbers stand on one side and its negative numbers on the other, and the bridge between them is the one that Rowan should look at first.
+The reason lies again in the noise. Suppose that one half of the islands is warm and the other half is cold. If a single bridge joins the two halves, only that one grumbles, so the city can be far from equal and still almost silent. Nothing presses it to change. If there are two such halves, the eigenvector of $\lambda_2$ points to them. In the plan with two rings and one bridge, its positive numbers stand on one ring and its negative numbers on the other, and the bridge between them is the one that Rowan should look at first.
 
 ![Figure 6. The eigenvector of λ₂ for two rings and one bridge. The sign changes only on the weak bridge.](figs/06-en.svg)
 

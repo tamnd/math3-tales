@@ -80,7 +80,7 @@ It takes $54$ rounds until no two houses differ by a degree. The street has mone
 | 1 to 4 | 0.83 | 20 |
 | 1 to 5 | 1.38 | 14 |
 
-The best pipe joins the two houses that were farthest apart. It turns the street into a ring, and then no house is more than two pipes away from any other. A large $\lambda_2$ says the same without counting a single round. (The pipes from 2 to 5 and from 3 to 5 are the mirror images of 1 to 4 and 1 to 3, with the same $\lambda_2$. They need a few rounds more, because the heat starts in house 1.)
+The best pipe joins the two houses that were farthest apart. It turns the street into a ring, and then no house is more than two pipes away from any other. A large $\lambda_2$ says the same without counting a single round. (A machine calculated these numbers. The tale of the bridges tells what they mean.) (The pipes from 2 to 5 and from 3 to 5 are the mirror images of 1 to 4 and 1 to 3, with the same $\lambda_2$. They need a few rounds more, because the heat starts in house 1.)
 
 ### Third experiment: the spoon and the two numbers
 
@@ -91,7 +91,7 @@ So a swing has two numbers that do not have much to do with each other. In $\lam
 ::: {.play #pushed-lamp}
 ![Figure 5. A lamp with a = −0.15 and b = 1.5. On the left its place in time, on the right its path in the plane. The grey band is one twentieth.](figs/05-en.svg)
 
-On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at least $1.89$. One twentieth needs $e^{10a}\le\frac1{20}$, so $a$ must be at most $-0.30$. The number $b$ does not appear in the second line. And with an $a$ greater than $0$, however small, no $b$ in the world will save you.
+On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at least $1.89$. One twentieth needs $e^{10a}\le\frac1{20}$, so $a$ must be at most $-0.30$. (The lamp in the picture makes $2.4$ swings and keeps $22$ per cent, so it misses both.) The number $b$ does not appear in the second line. And with an $a$ greater than $0$, however small, no $b$ in the world will save you.
 :::
 
 ## Puzzles
@@ -107,7 +107,7 @@ On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at
 9. The machine that takes Clara's tea to minute five is $\begin{pmatrix}0.612&0.388\\0.388&0.612\end{pmatrix}$. Arthur says that it could be one of his. Is he right? What is its steady state?
 
 ::: {.answers}
-**Answers.** 1. Each column adds up to $1$, so after sun there is rain with $0.3$, and after rain there is sun with $0.4$. At rest the two streams are equal: $0.3$ of the sun is $0.4$ of the rain. So the shares are $\frac47$ and $\frac37$, four days of sun in a week. 2. Both end at $60$. It takes just as long, because the gap is $60$ degrees both times, and only the gap has to die. 3. The steady state is $\frac14$ in each corner. But from one corner the beetle is always at an even corner after an even number of minutes, and at an odd one after an odd number. So the chances jump to and fro and do not settle. If it sometimes rests, this order is broken, and each start goes to $\frac14$ in each corner. 4. Give Cleo $2$. She hands $1$ to Ada and $1$ to Ben. Ada hands her $1$ to Ben, so he has $2$, and he hands it to Cleo. That fits. The shares are $\frac15,\frac25,\frac25$: Ben and Cleo are equally famous, although Ben was named twice and Cleo once. 5. Five eigenvalues mean five islands, and three zeros mean three parts. The sum is $4$, and it counts each bridge at both of its ends, so there are two bridges. The map is two pairs of islands, each with a bridge, and one island alone. 6. For a speed $-2$ and $-0.5$, because they are negative. For a step $-0.5$ and $0.5$, because their size is less than $1$. 7. It is at $(e^{-2},e^{-5})\approx(0.135,\,0.007)$. The second part has nearly gone, so the leaf comes home along the line of $(1,0)$. The slower part shows the way at the end. 8. $e^{tA}=I+0+0+\cdots=I$. The hand stays where it is, whatever the time. Zero would throw each hand into the middle of the dial. 9. He is right. No number is negative and each column adds up to $1$, so it is a stochastic matrix with no zeros. Its steady state is $(\frac12,\frac12)$: in the long run half of the heat is in each vessel.
+**Answers.** 1. Each column adds up to $1$, so after sun there is rain with $0.3$, and after rain there is sun with $0.4$. At rest the two streams are equal: $0.3$ of the sun is $0.4$ of the rain. So the shares are $\frac47$ and $\frac37$, four days of sun in a week. 2. Both end at $60$. It takes just as long, because the gap is $60$ degrees both times, and only the gap has to die. 3. The steady state is $\frac14$ in each corner. But from one corner the beetle is always at an even corner after an even number of minutes, and at an odd one after an odd number. So the chances jump to and fro and do not settle. If it sometimes rests, this order is broken, and each start goes to $\frac14$ in each corner. 4. Give Cleo $2$. She hands $1$ to Ada and $1$ to Ben. Ada hands her $1$ to Ben, so he has $2$, and he hands it to Cleo. That fits. The shares are $\frac15,\frac25,\frac25$: Ben and Cleo are equally famous, although Ben was named twice and Cleo once. 5. Five eigenvalues mean five islands, and three zeros mean three parts. The sum is $4$, and it counts each bridge at both of its ends, so there are two bridges. The map is two pairs of islands, each with a bridge, and one island alone. 6. For a speed $-2$ and $-0.5$, because they are negative. For a step $-0.5$ and $0.5$, because their size is less than $1$. 7. It is at $(e^{-2},e^{-5})\approx(0.135,\,0.007)$. The second part has nearly gone, so the leaf comes home along the line of $(1,0)$. The slower part shows the way at the end. 8. $e^{tA}=I+0+0+\cdots=I$. The hand stays where it is, whatever the time. Zero would throw each hand into the middle of the dial. 9. He is right. No number is negative and each column adds up to $1$, so it is a stochastic matrix with no zeros. Its steady state is $(\frac12,\frac12)$: in the long run half of the heat is in each vessel. *The coins for Fountain Square.* The two ways are $0,\frac12,0$ with the heaps $1:2:1$, and $\frac12,\frac34,\frac12$ with the heaps $2:4:2$.
 :::
 
 ## The notebook of the chapter
@@ -123,7 +123,7 @@ Towards four in the morning Alice copied the whole chapter on one page, and Arth
 | The clock | Is there one machine for all starts? | $e^{tA}=I+tA+\frac{t^2}2A^2+\cdots$ | It takes each start to the time $t$ | Not number by number, and mind the order |
 | The watchman | What comes back to rest? | The eigenvalues | For a speed $\operatorname{Re}\lambda<0$, for a step $\lvert\lambda\rvert<1$ | First it may go up |
 
-Under the table she wrote what the six tales have in common. Divide the start into eigenvectors, let each part go by itself, and ask of each part whether it stays, dies or grows.
+Under the table she wrote what the six tales have in common. If there are enough eigenvectors, divide the start into them, let each part go by itself, and ask of each part whether it stays, dies or grows.
 
 ::: {.verse}
 **The City That Never Slept**

@@ -91,7 +91,7 @@ Cũng có thể cho mỗi cây cầu một hàng riêng, ghi $1$ ở một đầ
 
 ## Sáu cây cầu vẫn chưa đủ
 
-Tổng các bình phương không bao giờ âm, và chỉ bằng $0$ khi từng bình phương đều bằng $0$. Vậy thành phố chỉ im lặng khi hai đầu của mỗi cây cầu ấm bằng nhau. Khi ấy hai bể có cầu nối thì bằng nhau, bể kề bên của bể kề bên cũng bằng, cứ thế cho tới hết những nơi đi bộ đến được. Câu hỏi về các bể tắm được trả lời ở đây. Nếu từ mỗi đảo đi bộ được đến mọi đảo khác thì cuối cùng tất cả ấm bằng nhau. Nếu không, mỗi phần dừng ở nhiệt độ riêng của phần ấy.
+Tổng các bình phương không bao giờ âm, và chỉ bằng $0$ khi từng bình phương đều bằng $0$. Vậy thành phố chỉ im lặng khi hai đầu của mỗi cây cầu ấm bằng nhau. Khi ấy hai bể có cầu nối thì bằng nhau, bể kề bên của bể kề bên cũng bằng, cứ thế cho tới hết những nơi đi bộ đến được. Còn khi có một cây cầu càu nhàu thì nhiệt còn truyền qua cầu ấy, và nếu mỗi lượt đủ ngắn thì tiếng ồn cứ nhỏ dần. Câu hỏi về các bể tắm được trả lời ở đây. Nếu từ mỗi đảo đi bộ được đến mọi đảo khác thì cuối cùng tất cả ấm bằng nhau. Nếu không, mỗi phần dừng ở nhiệt độ riêng của phần ấy.
 
 "Thế thì yên tâm rồi," Oliver nói. "Mình có bao nhiêu là cầu. Nhiều cầu thì thành phố phải dính liền chứ."
 
@@ -105,7 +105,7 @@ Mỗi phần dính liền của đồ thị gọi là một **thành phần liê
 
 ## Cây cầu gánh cả thành phố
 
-Số $0$ đầu tiên lúc nào cũng có. Trị riêng thứ hai, $\lambda_2$, nói được nhiều hơn là có hay không. $\lambda_2$ bằng $0$ nếu đồ thị rời thành nhiều phần, nhỏ nếu đồ thị sắp rời, lớn nếu đồ thị gắn với nhau chắc chắn. Trong các độ chênh nhiệt độ, phần ứng với $\lambda_2$ là phần mất đi chậm nhất.
+Số $0$ đầu tiên lúc nào cũng có. Trị riêng thứ hai, $\lambda_2$, nói được nhiều hơn là có hay không. $\lambda_2$ bằng $0$ nếu đồ thị rời thành nhiều phần, nhỏ nếu đồ thị sắp rời, lớn nếu đồ thị gắn với nhau chắc chắn. Trong các độ chênh nhiệt độ, phần ứng với $\lambda_2$ mỗi lượt chỉ vơi đi $\tfrac1{10}\lambda_2$ lần chính nó, các phần khác vơi ít nhất cũng bằng thế. Vậy đó là phần mất đi chậm nhất.
 
 | Sáu hòn đảo | Số cầu | $\lambda_2$ | Số lượt để các bể chênh nhau dưới 1 độ |
 |---|---:|---:|---:|
@@ -115,7 +115,7 @@ Số $0$ đầu tiên lúc nào cũng có. Trị riêng thứ hai, $\lambda_2$, 
 | Một vòng sáu đảo | 6 | 1 | 36 |
 | Đảo nào cũng nối với nhau | 15 | 6 | 5 |
 
-Lý do lại nằm ở tiếng ồn. Giả sử một nửa số đảo ấm, nửa kia lạnh. Nếu chỉ có một cây cầu nối hai nửa thì chỉ cầu ấy càu nhàu, nên thành phố có thể rất không đều mà vẫn gần như im lặng. Chẳng có gì thúc nó thay đổi nhanh. Vector riêng ứng với $\lambda_2$ tự tìm ra hai nửa như thế. Các số dương nằm một bên, các số âm nằm bên kia, và cây cầu ở giữa là cây cầu Rowan nên kiểm tra trước hết.
+Lý do lại nằm ở tiếng ồn. Giả sử một nửa số đảo ấm, nửa kia lạnh. Nếu chỉ có một cây cầu nối hai nửa thì chỉ cầu ấy càu nhàu, nên thành phố có thể rất không đều mà vẫn gần như im lặng. Chẳng có gì thúc nó thay đổi nhanh. Nếu có hai nửa như thế, vector riêng ứng với $\lambda_2$ sẽ chỉ ra. Trong bản vẽ hai vòng một cầu, các số dương nằm ở vòng này, các số âm nằm ở vòng kia, và cây cầu ở giữa là cây cầu Rowan nên kiểm tra trước hết.
 
 ![Hình 6. Vector riêng ứng với λ₂ khi hai vòng có một cầu nối. Dấu chỉ đổi ở cây cầu yếu.](figs/06-vi.svg)
 

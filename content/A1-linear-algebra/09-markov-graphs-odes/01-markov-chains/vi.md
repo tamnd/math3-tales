@@ -139,7 +139,7 @@ $$\mathbf q=\begin{pmatrix}1/4\\1/4\\1/2\end{pmatrix}.$$
 
 Tính về lâu dài, Arthur ở quảng trường Sách một nửa thời gian. Oliver mang mũ tới đó, ngồi lên một chồng tập bản đồ, và hai giờ hai mươi phút thì đội được chiếc mũ lên đúng cái đầu của nó. Cậu cũng có thể đã phải đợi lâu hơn. Ma trận chỉ cho cậu chỗ đợi tốt nhất, chứ không cho biết giờ.
 
-Phép tính ấy dùng được ở mọi nơi có thứ gì đó thay đổi ngẫu nhiên mà chỉ hiện tại mới đáng kể.
+Phương trình $P\mathbf q=\mathbf q$ dùng được ở nơi nào có thứ gì đó thay đổi ngẫu nhiên, chỉ hiện tại mới đáng kể, và các xác suất thì trước sau không đổi.
 
 | Cái gì chuyển động | Những nơi có thể ở | Trạng thái dừng cho biết |
 |---|---|---|

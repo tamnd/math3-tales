@@ -23,7 +23,7 @@ A negative $\lambda$ makes $e^{\lambda t}$ die away, a positive one lets it grow
 
 ![Figure 1. Three fates of a small push: it dies away, it stays, or it grows.](figs/01-en.svg)
 
-A state of rest is called **stable** if everything comes back to it by itself after a small push. (Many books say *asymptotically stable* for this.) The still water is stable. The pot is not, and the silence before the rumour is not. How loud the push was does not matter. What matters is where the thing goes afterwards.
+A state of rest is called **stable** if everything comes back to it by itself after a small push. (Many books say *asymptotically stable* for this.) The still water is stable. The pot is not, and the silence before the rumour is not. How much noise the thing makes does not matter. What matters is where it goes after the push.
 
 ## The part that turns
 
