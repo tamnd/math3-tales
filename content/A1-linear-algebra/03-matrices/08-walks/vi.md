@@ -1,240 +1,185 @@
 ---
-title: Có bao nhiêu đường đến lâu đài?
+title: Người đưa thư muốn đi mọi ngả
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm nay là thứ Bảy, và đến trưa thì cây cầu kéo của lâu đài phải nằm xuống. Hai đứa trẻ đã biết hai cỗ máy bị mất nằm ở chỗ nào. Các dụng cụ nằm trong hộp xì gà, còn danh sách một trăm cặp quả nặng thì bà Delia đã có từ nửa đêm. Chỉ còn thiếu một thứ, đó là chuyến đi. Bảy giờ, xe ngựa của thư viện rời quảng trường. Người đánh xe là Jonas. Con ngựa của chú ăn một túi yến mạch cho mỗi chặng đường, và chưa bao giờ chú đi hai lần cùng một lối.
+Thứ hai, bác đưa thư Thomas lên lâu đài theo lối rừng. Thứ ba, bác đi lối cầu. Trưa thứ tư, Alice và Oliver thấy bác vẫn còn ở quảng trường làng, tay cầm mấy lá thư của lâu đài, đứng yên một chỗ. Bác đã tự hứa mỗi ngày phải đi một lối mới, mà cả hai lối đều đi rồi. Trên lâu đài, người ta bắt đầu ngó ra cửa sổ.
+
+Bác lật một chiếc phong bì, vẽ bản đồ cho hai đứa xem. Có bốn nơi và năm con đường. Từ quảng trường có thể đi thẳng vào rừng hoặc đi thẳng đến cầu, từ mỗi nơi ấy lại có đường lên thẳng lâu đài, và giữa rừng với cầu cũng có một con đường. "Sao cứ phải đi hai đường nhỉ?" bác nói. "Đi ba đường cũng được chứ. Mười đường cũng được." Nếu đi ba con đường thì có mấy cách lên lâu đài? Bốn con đường thì sao, mười con đường thì sao? Có biết được mà không cần đi hết không?
+
+![Hình 1. Bản đồ của bác Thomas. A là quảng trường, B là rừng, C là cầu, D là lâu đài.](figs/01-vi.svg)
+
+## Tấm bản đồ không có hình
+
+Oliver muốn vẽ ngay. Alice thì chép bản đồ thành một cái bảng trước đã. Cô viết tên các nơi ở bên cạnh và ở trên đầu. Có con đường đi thẳng từ nơi này đến nơi kia thì cô ghi 1, không có thì cô ghi 0.
+
+| Từ \ đến | A, quảng trường | B, rừng | C, cầu | D, lâu đài |
+|---|---:|---:|---:|---:|
+| A, quảng trường | 0 | 1 | 1 | 0 |
+| B, rừng | 1 | 0 | 1 | 1 |
+| C, cầu | 1 | 1 | 0 | 1 |
+| D, lâu đài | 0 | 1 | 1 | 0 |
+
+Một mạng gồm những nơi chốn và những con đường nối chúng như thế gọi là một **đồ thị**, còn cái bảng là **ma trận kề** của đồ thị. "Kề" là ở ngay cạnh nhau. Ta gọi ma trận này là $M$. Hàng đầu cho biết đứng ở quảng trường thì thấy gì: một con đường vào rừng, một con đường ra cầu, ngoài ra không còn gì. Cộng một hàng lại, ta được số con đường bắt đầu từ nơi ấy. Đường nào cũng đi được cả hai chiều, nên hai bên đường chéo của bảng giống nhau như soi gương. Ta nói $M$ là ma trận đối xứng.
+
+Bây giờ vứt phong bì đi cũng được, vì mọi thứ cần dùng đã nằm trong bảng. Bảng không nói rừng tối hay cầu dài. Bảng chỉ nói nơi nào nối với nơi nào.
+
+## Bác Thomas để quên một lá thư
+
+Thứ năm, bác Thomas đi ba con đường: rừng, cầu, lâu đài. Thứ sáu, bác đi cầu, rừng, lâu đài. Đến thứ bảy thì có chuyện. Vừa tới rừng, bác nhớ ra còn một lá thư bỏ quên trên thành giếng ở quảng trường. Bác quay về lấy, vào rừng lần nữa, rồi mới lên lâu đài. Bác thích lắm. Thế là bốn con đường, mà lối này bác chưa đi bao giờ.
+
+Oliver bảo như vậy không tính, vì bác vào rừng những hai lần. Bác Thomas bảo hai bàn chân bác có tính.
+
+Ở đây cần hai từ khác nhau. Một **hành trình** là một dãy con đường nối tiếp nhau, con đường sau bắt đầu ở nơi con đường trước kết thúc. Hành trình được phép trở lại nơi cũ và đi lại đường cũ. Hôm thứ bảy, bác Thomas đi hành trình A, B, A, B, D. Một **đường đi sơ cấp** thì không được qua nơi nào hai lần. Từ A đến D chỉ có bốn đường đi sơ cấp, đúng bốn lối bác đã đi từ thứ hai đến thứ sáu. (Nhiều sách giáo khoa gọi hành trình là *đường đi*.) Trong truyện này ta đếm các hành trình. Số con đường trong một hành trình gọi là **độ dài** của hành trình ấy. Con đường nào đi hai lần thì tính hai.
+
+![Hình 2. Bên trái là đường đi sơ cấp A, B, C, D. Bên phải là hành trình hôm thứ bảy, A, B, A, B, D. Con đường giữa A và B được đi ba lần.](figs/02-vi.svg)
+
+::: {.verse}
+**Một tuần của bác Thomas**
+
+| Thứ hai đi lối rừng,
+| Thứ ba đi lối cầu.
+| Thứ tư ra đứng ngó:
+| Còn lối nào nữa đâu!
+|
+| Thứ năm rừng rồi cầu,
+| Thứ sáu cầu rồi rừng.
+| Thứ bảy quên thư, chạy
+| Đi về mỏi cả lưng.
+|
+| Mà lưng càng mỏi rã,
+| Bác lại càng cười vang:
+| "Quay về mà cũng tính,
+| Lối mới có hàng tràng!"
 :::
 
-Bảy giờ, cỗ xe đứng ở quảng trường. Bảy giờ mười, nó vẫn đứng đó.
+## Oliver hết giấy
 
-Xe sơn vàng, mui phủ vải dầu đen. Trên ghế xà ích có một người râu rậm, mặc áo khoác xanh, bên cạnh là ba túi yến mạch. Con ngựa nhìn mấy cái túi. Người đánh xe nhìn con đường vào rừng. Rồi chú nhìn con đường ra cối xay.
+Có mười hành trình độ dài bốn. Oliver tìm được tám, rồi chín, rồi lại tìm ra cái thứ ba. Cậu đã viết kín chiếc phong bì, mặt sau một tờ hóa đơn và cả ống tay áo bên trái, mà vẫn không dám nói là đã hết. Vẽ thì khổ ở chỗ ấy. Không ai tìm thêm được cái nào không có nghĩa là không còn cái nào.
 
-"Chú Jonas ơi?" Alice nói. "Bảy giờ mười rồi ạ."
-
-"Chú đứng đây từ năm giờ," Jonas nói. "Chú đang tìm lối thứ ba."
-
-Chú là người ít lời, nên mãi hai đứa mới hỏi ra được đầu đuôi. Thư viện mỗi năm cho mượn sách một ngày, vậy mỗi năm chú đến lâu đài một lần. Đây là lần thứ năm. Hai năm đầu chú mang theo hai túi, hai năm sau chú mang ba. Cứ hết một chặng thì con ngựa ăn một túi. Không có túi là nó không đi tiếp, mà mang túi thừa về cũng không được, vì khi ấy nó biết là vẫn còn.
-
-"Thế sao chú không đi lại lối cũ ạ?" Oliver hỏi.
-
-Jonas nghĩ một lúc. "Thì lối ấy chú *đi rồi* còn gì," chú nói.
-
-Bác Thomas đã vẽ cho chú một tấm bản đồ ở mặt sau phong bì. Trên đó có bốn địa điểm là quảng trường, khu rừng, cối xay và lâu đài, với năm con đường nối chúng.
-
-![Hình 1. Thứ Bảy, bảy giờ mười. Con ngựa đã sẵn sàng.](figs/1-square.svg)
-
-"Ba túi là ba chặng," Oliver nói. "Từ quảng trường đến lâu đài. Chắc chẳng có mấy cách." Cậu bấm đốt ngón tay. Tay trái để đếm địa điểm, tay phải để đếm chặng, và cậu ra ba. Cậu đếm lại, ra một. Lần thứ ba cậu đếm thành tiếng, và ra bốn.
-
-"Lần nào cũng ra một số khác," cậu nói, "mà lần nào anh cũng thấy chắc chắn."
-
-Bây giờ đến lượt bạn. A là quảng trường, B là khu rừng, C là cối xay và D là lâu đài. Đường nào cũng đi được cả hai chiều, và được phép quay đầu đi ngược lại. Có bao nhiêu cách đi từ A đến D bằng đúng ba chặng? Bạn thử đi đã, rồi hãy đọc tiếp.
-
-![Hình 2. Phong bì của bác Thomas. Bốn địa điểm và năm con đường.](figs/2-map.svg)
-
-## Nơi áp chót
-
-Alice không đếm gì cả. Cô nhìn tòa lâu đài.
-
-"Khi chỉ còn *một* túi thì mình đang ở đâu nhỉ?" cô hỏi.
-
-"Làm sao anh biết được," Oliver nói. "Ở đâu chẳng được."
-
-"Không phải ở đâu cũng được. Lâu đài chỉ có hai con đường. Vậy đến túi cuối cùng thì mình đang ở trong rừng, hoặc đang ở cối xay. Hết, không còn chỗ nào nữa." Cô giơ hai ngón tay lên, và cô không cần đến ngón thứ ba. "Thế thì em đâu phải tìm đường đến lâu đài. Em chỉ cần biết có mấy cách đến khu rừng bằng hai túi, và mấy cách đến cối xay bằng hai túi. Rồi em cộng lại."
-
-"Em chỉ đẩy câu hỏi ra xa thôi."
-
-"Vâng," Alice nói. "Đẩy đến khi nào nó bé thì thôi."
-
-Đến khu rừng bằng hai túi thì phải đi qua một nơi có đường vào rừng, và nơi đó chỉ có thể là cối xay. Một cách. Đến cối xay bằng hai túi thì đi qua rừng. Một cách.
-
-"Một với một," Oliver nói. "Hai. A, B, C, D và A, C, B, D."
-
-Jonas gật đầu. "Rừng, cối xay, lâu đài," chú nói. "Đấy là năm ngoái. Cối xay, rừng, lâu đài. Đấy là năm kia."
-
-Vậy là lối thứ ba không có, mà chú tìm nó từ lúc năm giờ. Con ngựa đổi chân đứng.
-
-## Trên cánh cửa xe
-
-Cỗ xe chưa được rửa từ mùa hè năm ngoái. Oliver đặt ngón tay lên cánh cửa và viết vào lớp bụi.
-
-Giữa hai nơi mà có đường thì cậu viết số một, không có đường thì viết số không. Quảng trường có đường vào rừng và ra cối xay, nên hàng của quảng trường là 0 1 1 0. Nơi nào cậu cũng viết một hàng như thế.
-
-$$M=\begin{pmatrix}0&1&1&0\\1&0&1&1\\1&1&0&1\\0&1&1&0\end{pmatrix}$$
-
-"Bản đồ đấy," cậu nói. "Chỉ thiếu mấy cái cây. Giờ thì đến nơi áp chót của em, nhưng làm cho mọi chỗ. Không chỉ cho lâu đài." Cậu bắt đầu với những nơi mà từ quảng trường đi một túi là đến: 0 1 1 0. Với hai túi thì được 2 1 1 2. Số hai ở đầu là đi vào rừng rồi quay về, và ra cối xay rồi quay về. Với ba túi thì được 2 5 5 2.
-
-![Hình 3. Xuất phát từ quảng trường. Mỗi con số là tổng các con số ở bước trước, tại những nơi có đường nối đến.](figs/3-rows.svg)
-
-"Không được thừa túi nào," Alice nói chậm rãi. "Nhưng nếu thừa một túi thì sao nhỉ?"
-
-Oliver nhìn hàng cuối cùng. Cậu nhìn cột của lâu đài. Cột ấy ghi không, một, một, không, vì từ quảng trường hay từ chính lâu đài thì không đến đó được, chỉ từ rừng và từ cối xay mới được.
-
-"Hai nhân không," cậu nói. "Thêm năm nhân một. Thêm năm nhân một. Thêm hai nhân không. Là mười." Ngón tay cậu dừng lại trên cánh cửa. "Alice. Đây là một hàng, còn đây là một cột."
-
-"Ơ," Alice nói.
-
-"Từ hôm thứ Ba đến giờ mình có làm gì khác đâu! Máy này trước, rồi máy kia sau. Hôm đó mình đi từ mũi tên sang mũi tên, và phép tính cũng y như thế này. Bảng này nhân với chính nó là ra mọi cách đi bằng hai túi. Nhân thêm lần nữa là ra mọi cách đi bằng ba túi."
-
-Cậu viết tiếp cho đến khi chạm vào bánh xe.
+Giáo sư Abel nãy giờ ngồi trên thành giếng. Ông đề nghị đem cái bảng nhân với chính nó. Oliver không tin lắm. Ở hàng A, cột D là số 0, cậu nói, nhân kiểu gì thì 0 vẫn là 0. Nhưng nhân hai ma trận không phải là nhân từng ô với nhau. Ta đi dọc một hàng của ma trận thứ nhất và một cột của ma trận thứ hai:
 
 $$M^2=\begin{pmatrix}2&1&1&2\\1&3&2&1\\1&2&3&1\\2&1&1&2\end{pmatrix}\qquad M^3=\begin{pmatrix}2&5&5&2\\5&4&5&5\\5&5&4&5\\2&5&5&2\end{pmatrix}$$
 
-"Hàng của quảng trường, cột của lâu đài, số hai của mình kia rồi," Alice nói. "Còn số năm này là từ rừng ra cối xay, mà có ai hỏi đâu."
+Ở hàng A, cột D của $M^2$ là số 2. Đó là thứ hai và thứ ba. Cũng chỗ ấy trong $M^3$ lại là số 2, và đó là thứ năm và thứ sáu. Chuyện này có phải tình cờ không?
 
-"Trong này có hết," Oliver nói. "Kể cả những chỗ chẳng ai muốn đi."
+## Trước đó một đoạn đường, bác đứng ở đâu
 
-Jonas đã trèo xuống khỏi ghế. Chú đọc cánh cửa xe của mình từ trái sang phải. "Mười," chú nói. "Nếu có bốn túi."
+Hãy nghĩ đến con đường cuối cùng. Chỉ có thể lên lâu đài từ rừng hoặc từ cầu. Vậy ai đến lâu đài sau ba con đường thì sau hai con đường phải đang ở trong rừng hoặc trên cầu. Ta chỉ cần hỏi có mấy cách đến hai nơi ấy. Trong hàng đầu của $M^2$, ở cột rừng là số 1, ở cột cầu cũng là số 1. Mỗi hành trình ấy đi tiếp lên lâu đài theo đúng một cách, và ngoài ra không còn hành trình nào khác. Vậy có $1+1=2$.
 
-"Mười ạ," Oliver nói.
+Bây giờ hãy xem phép nhân làm gì. Hàng đầu của $M^2$ là $(2,1,1,2)$, tức là số hành trình độ dài hai từ quảng trường đến A, B, C và D. Cột cuối của $M$ là $(0,1,1,0)$, cho biết từ đâu có đường lên lâu đài:
 
-"Nhưng chú có ba. Tám giờ ông Edmund mới mở cửa hàng."
+$$2\cdot0+1\cdot1+1\cdot1+2\cdot0=2$$
 
-Lúc ấy là bảy giờ hai mươi. Bỗng có người hắng giọng phía sau. Giáo sư Abel ra vẫy tay tiễn họ, và ông đang đi dép trong nhà. "Không biết con ngựa nghĩ sao về yến mạch nấu cháo nhỉ?" ông hỏi.
+Vẫn là câu hỏi lúc nãy. Nơi nào không có đường thì số 0 chặn lại, nơi nào có đường thì số 1 cho đi qua. Hàng nhân cột là cộng lại theo mọi nơi có thể đứng trước đó một đoạn đường.
 
-Ông về nhà và quay lại với một cái túi giấy. Đó là bữa sáng của ông, cho khoảng một tuần.
+Cứ như thế ta được số tiếp theo, với mọi cặp nơi chốn. $M$ đếm các hành trình độ dài một, $M^2=M\cdot M$ đếm các hành trình độ dài hai, $M^3=M^2\cdot M$ đếm các hành trình độ dài ba, và cứ thế mãi. **Phần tử ở hàng $i$, cột $j$ của $M^k$ là số hành trình độ dài $k$ từ nơi $i$ đến nơi $j$.**
 
-## Cái hộp bỏ quên
+![Hình 3. Trước lâu đài một đoạn đường: có 5 hành trình độ dài ba đến rừng và 5 đến cầu. Vậy có 10 hành trình độ dài bốn đến lâu đài.](figs/03-vi.svg)
 
-Jonas không nói chú sẽ chọn lối nào trong mười lối. Chú đặt túi thứ tư cạnh ba túi kia. Chú nhìn con ngựa, con ngựa nhìn chú, và ai cũng thấy là nó bắt đầu sinh ý. Rồi họ đi vào rừng.
+Với bác Thomas, ta chỉ cần hàng đầu, và muốn tính tiếp bao lâu cũng được. Dưới chữ B, ta luôn viết tổng các số ở A, C và D của dòng trên. Dưới chữ D, ta viết tổng của B và C.
 
-Rừng tối và xanh. Con ngựa được ăn túi thứ nhất. Oliver thò tay xuống dưới ghế, rồi cậu thò tay xuống dưới cái ghế kia.
+| Độ dài | đến A | đến B | đến C | đến D, lâu đài |
+|---|---:|---:|---:|---:|
+| 1 | 0 | 1 | 1 | 0 |
+| 2 | 2 | 1 | 1 | 2 |
+| 3 | 2 | 5 | 5 | 2 |
+| 4 | 10 | 9 | 9 | 10 |
+| 5 | 18 | 29 | 29 | 18 |
 
-"Cái hộp," cậu nói.
+Ai tính tiếp đến dòng thứ mười thì thấy dưới chữ D là 2330. Bác Thomas nhìn xuống đôi ủng của mình và bảo trước mắt đi ba, bốn con đường là được rồi.
 
-Nó nằm trên thành đài phun nước. Cậu đã đặt nó ở đó vì cậu cần một ngón tay để viết lên bụi.
+Oliver đi tìm hành trình thứ mười và tìm ra, vì bây giờ cậu biết chắc là có. Từ quảng trường đi C, D, C, D. Hành trình này qua lâu đài một lần, quay xuống cầu rồi mới lên lại. Bác Thomas bảo hôm nào đi lối ấy thì lâu đài nhận thư muộn hơn một chút.
 
-"Phải quay lại thôi!" Alice kêu lên. "Chú Jonas ơi! Bọn cháu bỏ quên cây cầu ở quảng trường rồi!"
+![Hình 4. Số hành trình từ quảng trường đến lâu đài với từng độ dài.](figs/04-vi.svg)
 
-"Thì đang quay lại đây," Jonas nói.
+## Các bảng ấy còn biết gì nữa
 
-Chú đã cho xe quay đầu từ lúc nào. "Rừng, quảng trường, cối xay, lâu đài," chú nói. "Lối này chú chưa đi bao giờ."
+Trên đường chéo của $M^2$ là các số 2, 3, 3, 2. Chúng đếm những hành trình độ dài hai từ một nơi về lại chính nơi ấy. Muốn thế chỉ có một kiểu: đi ra theo một con đường rồi về cũng theo con đường đó. Vậy đây là số con đường ở mỗi nơi.
 
-Ở quảng trường, giáo sư ngồi trên thành đài phun nước. Lúc này ông đã đi giày. Ông ôm hộp xì gà trên đầu gối, và trên hộp xì gà là Euclid. "Trong mười cách thì có bốn cách đi qua đây lần nữa," ông nói. "Nên ông nghĩ cứ đợi một lát đã, rồi hẵng chạy theo."
+Trên đường chéo của $M^3$ là các số 2, 4, 4, 2. Muốn sau ba con đường lại về đến nhà thì phải đi vòng quanh một tam giác. Từ quảng trường có hai vòng như thế, A, B, C, A và A, C, B, A, thật ra là một tam giác đi theo hai chiều. Mỗi tam giác lại có thể bắt đầu từ đỉnh nào trong ba đỉnh cũng được, nên cả thảy được đếm $3\cdot2=6$ lần. Tổng đường chéo là $2+4+4+2=12$, mà $12:6=2$. Trên bản đồ có hai tam giác.
 
-Ông trèo lên xe. Một cái hộp và một con mèo thì vẫn đặt vừa trên đầu gối.
+![Hình 5. Hai tam giác A, B, C và B, C, D. Số màu xanh cho biết từ mỗi nơi có mấy hành trình trở về sau ba con đường.](figs/05-vi.svg)
 
-::: {.play #oat-walks}
-![](figs/play-still.svg)
+Các bảng ấy cũng biết hai nơi cách nhau bao xa. **Khoảng cách** ở đây là số con đường ít nhất cần đi từ nơi này đến nơi kia. Ở hàng A, cột D, $M$ có số 0 còn $M^2$ có số 2, nên lâu đài ở khoảng cách 2. Bảng đầu tiên mà số 0 không còn nữa chính là bảng cho ta khoảng cách.
 
-**Mấy túi yến mạch của Jonas.** Bạn là người đánh xe, và bạn xuất phát từ quảng trường. Hãy bấm vào một nơi có đường nối với chỗ bạn đang đứng. Mỗi chặng tốn một túi, và khi hết túi cuối cùng thì bạn phải có mặt ở nơi mà đề bài yêu cầu. Hãy tìm mọi cách đi, mỗi cách một lần. Khi nào bạn cho là đã hết thì bấm nút. Hàng số ở dưới cùng có thể giúp bạn. Nó cho biết có mấy cách đi đến từng nơi khi chỉ còn một túi. Có một đề bài mà không có cách đi nào cả.
+Nhưng phải cẩn thận với số 0. Bác Thomas có một người em gái sống ở một xóm chỉ có hai nhà, giữa hai nhà có một con đường. Đi một con đường thì sang nhà bên kia, đi hai thì về lại nhà mình, đi ba thì lại ở bên kia. Vì vậy, với nhà bên kia, các bảng cho 1, 0, 1, 0, 1, 0, cứ thế mãi. Số 0 trong $M^k$ chỉ nói rằng không có hành trình nào gồm *đúng* $k$ con đường. Như thế chưa phải là không đến được.
+
+## Đường trượt và những mạng lớn hơn
+
+Mùa đông, trẻ con trên lâu đài ngồi lên khay trà trượt một mạch từ lâu đài xuống quảng trường. Theo lối ấy thì không ai trèo lên được. Alice ghi con đường này vào bảng: thêm số 1 ở hàng D, cột A, còn ở hàng A, cột D vẫn là số 0. Bảng không đối xứng nữa. Khi có đường một chiều, phải nhớ rằng hàng là nơi *đi*, cột là nơi *đến*. Mọi điều khác vẫn đúng, vì ta chỉ hỏi từ đâu có đường đến nơi cuối cùng.
+
+![Hình 6. Đường trượt chỉ đi xuống. Trong bảng, đường ấy là một số 1 chứ không phải hai.](figs/06-vi.svg)
+
+Với bốn nơi thì chẳng cần đến bảng, miễn là có một buổi sáng rảnh và một chiếc phong bì. Nhưng có những mạng không vẽ nổi. Một nước có hàng nghìn nhà ga, còn số trang web nối với nhau thì nhiều đến mức không ai xem hết. Bảng có lớn lên cũng không rối, và máy tính nhân được bảng.
+
+| Nơi chốn | Con đường nối hai nơi | Một phần tử của $M^2$ cho biết |
+|---|---|---|
+| Nhà ga | Có tàu chạy thẳng | Có mấy cách đi mà đổi tàu đúng một lần |
+| Con người | Hai người quen nhau | Hai người có chung bao nhiêu người quen |
+| Trang web | Một liên kết | Có mấy cách đến đó sau hai lần bấm |
+
+## Con đường đã đi
+
+![Hình 7. Từ tấm bản đồ đến những cái bảng biết đếm.](figs/07-vi.svg)
+
+Vậy là có thể biết số hành trình mà không cần đi hết. Chỉ cần mỗi lần hỏi: trước đó một đoạn đường, ta có thể đứng ở đâu?
+
+::: {.verse}
+**Hỏi rừng, hỏi cầu**
+
+| Ai lên đến cửa lâu đài,
+| Đoạn liền trước đó chỉ hai lối vào.
+| Hỏi rừng, rừng đáp: "Năm!" Nào,
+| Hỏi cầu, cầu đáp: "Năm, vào mà xem!"
+| Mười ngay, chẳng phải đếm thêm.
+| Rừng, cầu cũng hỏi như em, hỏi hoài:
+| Hỏi lui một đoạn, rồi hai,
+| Về nơi xuất phát, gặp ai? Chính mình!
 :::
 
-## Giữa trưa
-
-Lối ngắn nhất đến lâu đài dài bảy cây số. Họ đi hết mười ba, và lúc mười giờ mười lăm thì con ngựa được ăn yến mạch nấu cháo bên bờ hào.
-
-Cây cầu đứng ở bờ bên kia và chỉ thẳng lên trời. Cạnh nó, trên tường thành, có một bà cụ nhỏ bé mặc áo khoác xanh lá, một ngón tay đeo cái đê khâu. Vắt ngang hào là một sợi dây phơi có treo cái giỏ. Thư của bà ra ngoài bằng cách ấy, và xúp của bác Thomas cũng thế.
-
-"Đứa nào là đứa dùng máy ép?" bà Delia gọi sang.
-
-Oliver giơ tay.
-
-"Cháu viết thư khá lắm," bà Delia nói, và bà kéo sợi dây.
-
-Cái giỏ chở hộp xì gà sang bên kia. Họ nghe tiếng bà trên cầu thang, rồi tiếng bà giữa đám bánh răng, rồi một lúc lâu không nghe gì cả. Alice lẩm nhẩm "ở giữa C và H". Giáo sư nhìn đồng hồ, còn Euclid nhìn mặt nước.
-
-Đúng trưa, đồng hồ trên tháp điểm chuông, và sau bức tường có cái gì kêu đánh *cách*.
-
-Cây cầu nghiêng đi. Nó nghiêng ra tận ngoài hào, ván cầu xô lệch cả, như một cỗ bài bị ai đẩy. Nó nghiêng lần thứ hai, và đầu cầu hạ xuống ngang mặt đường. Trông nó vẹo vọ. Nó nghiêng lần thứ ba. Đầu cầu không nhúc nhích, chỉ có các tấm ván tự kéo mình cho thẳng, kêu đánh rắc. Nó nằm đó, dài bốn mét, và nó chưa hề xoay một lần nào.
-
-"Giờ đến máy kéo dài," Oliver thì thầm.
-
-Cây cầu tự trượt ra khỏi mình, lớp đồng này chui ra từ lớp đồng kia, cho đến khi nó chạm vào bờ đá trước mặt con ngựa. Tám mét. Phía sau, hai quả nặng được kéo lên, hai rưỡi bên trái và hai bên phải.
-
-![Hình 4. Giữa trưa. Ba lần trượt và một lần kéo dài, lần lượt từng việc một.](figs/4-bridge.svg)
-
-Jonas cầm lấy dây cương. "Đoạn này thì năm nào cũng như năm nào," chú nói, và chú chẳng vui vẻ gì về chuyện ấy. Họ đi qua, và cây cầu không bập bênh.
+Chỉ dùng nhiều nhất năm con đường, bác Thomas đã có $2+2+10+18=32$ lối đi, đủ cho cả tháng, và để dành cho ngày thứ ba mươi hai bác đã mua sẵn đôi ủng mới. Tưởng thế là hết chuyện. Nhưng trên cửa nhà kho gạch đỏ có dán một mẩu giấy, chữ của giáo sư: chiều thứ bảy mở cửa, nhớ mang giấy, kéo và một cái bánh quy, sẽ không có ai giảng giải gì cả. Không ai giảng giải thì với những cỗ máy này, ta tự tìm ra được gì?
 
 ## Bí mật toán học
 
-Một tấm bản đồ gồm các địa điểm và các con đường gọi là một **đồ thị**. **Ma trận kề** $M$ của nó có một hàng và một cột cho mỗi địa điểm. Ở hàng $i$, cột $j$ là số 1 nếu có đường đi từ $i$ đến $j$, và là số 0 nếu không có.
+> Một **đồ thị** gồm những nơi chốn (gọi là đỉnh) và những con đường nối chúng (gọi là cạnh). Đánh số các đỉnh từ $1$ đến $n$. **Ma trận kề** $M$ có phần tử $1$ ở hàng $i$, cột $j$ nếu có một con đường đi thẳng từ $i$ đến $j$, và có phần tử $0$ nếu không. Nếu đường nào cũng đi được hai chiều thì $M$ đối xứng.
+>
+> Một **hành trình** độ dài $k$ là một dãy $k$ con đường nối tiếp nhau, con đường sau bắt đầu ở nơi con đường trước kết thúc. Một **đường đi sơ cấp** là hành trình không qua nơi nào hai lần.
+>
+> **Đếm hành trình:** với $k=1,2,3,\dots$, phần tử ở hàng $i$, cột $j$ của $M^k$ là số hành trình độ dài $k$ từ $i$ đến $j$. Lý do là tổng
+>
+> $$(M^{k+1})_{ij}=(M^k)_{i1}M_{1j}+(M^k)_{i2}M_{2j}+\dots+(M^k)_{in}M_{nj}$$
+>
+> cộng qua mọi nơi mà từ đó con đường cuối cùng có thể đến $j$.
+>
+> **Nếu đường nào cũng đi được hai chiều và không có đường nào nối một nơi với chính nơi ấy:** đường chéo của $M^2$ cho biết số con đường ở mỗi nơi, còn tổng các số trên đường chéo của $M^3$ bằng sáu lần số tam giác.
 
-Một **hành trình** là một chuyến đi qua các con đường, hết đường này đến đường khác. Nó được phép trở lại một nơi đã qua, và được phép dùng một con đường hai lần. Jonas cần mọi hành trình có đúng $n$ chặng, và tất cả đều nằm trong một cái bảng:
+Hai chữ nhỏ viết sau dấu ngoặc là một địa chỉ: $(M^k)_{ij}$ là phần tử ở hàng $i$, cột $j$ của $M^k$. Trên bản đồ của chúng ta, $i$ là quảng trường, số 1, còn $j$ là lâu đài, số 4. Dấu ba chấm thay cho những nơi ở giữa.
 
-$$(M^n)_{ij}=\text{số hành trình gồm }n\text{ chặng từ }i\text{ đến }j$$
+## Sổ tay của Alice
 
-Vì sao một phép nhân lại đếm được? Hãy lấy hai chặng từ $i$ đến $j$. Ở giữa là một địa điểm $k$ nào đó. Nếu cả hai con đường đều có thì $M_{ik}M_{kj}=1\cdot1=1$, còn nếu thiếu một đường thì tích ấy bằng 0. Bây giờ hãy cộng lại cho mọi địa điểm ở giữa:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Ma trận kề $M$ | "Từ" ở bên cạnh, "đến" ở trên đầu | Làm việc với mạng không vẽ nổi |
+| Hành trình và đường đi sơ cấp | Bác Thomas quay về lấy thư | Biết mình đang đếm cái gì |
+| Phần tử của $M^k$ | Hai nơi đứng trước lâu đài một đoạn đường | Đếm mà không phải liệt kê |
+| Đường chéo của $M^2$ | Ra một con đường, về cũng con đường ấy | Đếm số con đường ở mỗi nơi |
+| Đường chéo của $M^3$ | Vòng quanh tam giác, ba con đường là về nhà | Đếm số tam giác |
+| Bảng đầu tiên hết số 0 | Lâu đài hiện ra trong $M^2$ | Tìm khoảng cách |
+| Không đối xứng | Trượt xuống bằng khay trà | Đường một chiều, liên kết, dòng chảy |
 
-$$(M^2)_{ij}=\sum_kM_{ik}M_{kj}$$
+## Thử nghĩ xem
 
-Đó chính là hàng nhân cột. Với hành trình dài hơn thì ta cứ lặp lại câu hỏi của Alice. Hành trình nào gồm $n+1$ chặng cũng đi qua một nơi áp chót $k$. Đến đó thì có $(M^n)_{ik}$ cách, rồi $M_{kj}$ cho biết có đường cho chặng cuối hay không. Trong phép nhân ma trận, ta nhân dọc theo một lối đi và cộng các lối đi lại với nhau.
+1. Người ta đang sửa cầu ở phía quảng trường, nên con đường giữa A và C bị đóng. Hãy viết bảng mới. Từ quảng trường đến lâu đài có mấy hành trình độ dài hai, mấy hành trình độ dài ba?
+2. Hãy tìm số hành trình độ dài năm từ quảng trường đến lâu đài mà không nhân cả ma trận.
+3. Có người cộng $M+M^2+M^3$. Phần tử ở hàng A, cột D của tổng này đếm cái gì?
 
-![Hình 5. Mười hành trình bốn chặng từ A đến D. Năm hành trình có nơi áp chót là khu rừng, năm hành trình là cối xay.](figs/5-ten.svg)
-
-Không ai phải liệt kê các hành trình, và đó là cái hay của nó. Với sáu túi thì đã có 58 hành trình. Với một nghìn địa điểm thay vì bốn, quy tắc vẫn thế, chỉ có cái bảng to hơn. Mạng đường sắt hay các trang web nối với nhau bằng liên kết cũng là những tấm bản đồ như vậy.
-
-## Thử tại nhà: thành phố của riêng bạn
-
-Vẽ năm địa điểm lên giấy: cái giường của bạn, nhà bếp, cửa ra vào, hàng bánh, và một nơi bạn muốn đến. Nối vài nơi trong số đó với nhau. Rồi viết ra cái bảng gồm số không và số một.
-
-Bây giờ đặt ngón tay lên cái giường, và nhờ ai đó nói bạn được đi mấy bước, chẳng hạn ba. Cuối cùng bạn có thể ở đâu, và bằng mấy cách? Hãy viết cạnh mỗi nơi một con số. Bắt đầu với số 1 ở cái giường và số không ở mọi chỗ khác. Cứ mỗi bước, mỗi nơi nhận tổng các con số của những nơi nối với nó. Sau ba bước, hãy lấy ngón tay kiểm tra lại hai con số. Nếu ngón tay và cái bảng không khớp nhau thì có lẽ lỗi tại ngón tay.
-
-## Câu đố
-
-1. Trong $M^2$, hàng của khu rừng và cột của khu rừng gặp nhau ở số 3. Đó là ba hành trình nào? Đường chéo của $M^2$ nói cho bạn biết điều gì về một địa điểm?
-2. Có bao nhiêu hành trình bốn chặng từ quảng trường đến *khu rừng?* Bạn chỉ cần một hàng của $M^3$.
-3. Một cái cây đổ, và con đường giữa khu rừng và cối xay chỉ còn đi được theo chiều từ rừng ra cối xay. Con số nào trong $M$ thay đổi? Bây giờ Jonas có bao nhiêu cách đi ba chặng từ quảng trường đến lâu đài?
-
-::: answers
-**1.** Đi rồi quay về: BAB, BCB và BDB. Trên đường chéo của $M^2$ là số con đường ở mỗi địa điểm, vì đường nào cũng có thể đi ra rồi quay về. **2.** Nơi áp chót trước khu rừng là quảng trường, cối xay hoặc lâu đài. Hàng của quảng trường trong $M^3$ là 2 5 5 2, vậy có $2+5+2=9$. **3.** Ở hàng của cối xay, cột của khu rừng, số 1 biến thành số 0, và cái bảng không còn là ảnh trong gương của chính nó nữa. Chỉ còn lại ABCD, vậy có một cách.
+::: {.answers}
+**Đáp án.** 1. $\begin{pmatrix}0&1&0&0\\1&0&1&1\\0&1&0&1\\0&1&1&0\end{pmatrix}$. Một hành trình độ dài hai là A, B, D, và một hành trình độ dài ba là A, B, C, D. 2. Trước đó một đoạn đường, bác Thomas ở trong rừng hoặc trên cầu. Với bốn con đường, mỗi nơi ấy có 9 hành trình đến. Vậy có $9+9=18$. 3. Mọi hành trình từ quảng trường đến lâu đài gồm một, hai hoặc ba con đường. Tổng là $0+2+2=4$, đúng bốn lối đi từ thứ hai đến thứ sáu, không kể hôm bác đứng yên một chỗ.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Có ba chỗ. Thứ nhất, một hành trình không phải lúc nào cũng là một lối đi khôn ngoan. Trong mười hành trình có bốn hành trình đến lâu đài, quay đầu ngay trước cổng rồi lại trở lại. Nếu không nơi nào được đi qua hai lần thì chẳng có cách nào đi bốn chặng cả. Đếm riêng những lối đi như thế khó hơn nhiều, và lũy thừa của một cái bảng không làm được. Thứ hai, Jonas chỉ cần một hàng của cái bảng, mà Oliver viết kín cả cánh cửa. Nếu bạn chỉ muốn biết các cách đi từ quảng trường thì mỗi túi chỉ cần một hàng là đủ, như trong Hình 3. Thứ ba, ngựa thật không đếm túi. Nó sinh ý vì mùi chuồng, mà mùi ấy thì từ cối xay đã ngửi thấy rồi.
+**Bài toán mang tên người đưa thư.** Vòng đi nào ngắn nhất mà qua mỗi con đường ít nhất một lần rồi trở về nhà? Đó là một câu hỏi khác trên cùng những tấm bản đồ này. Nó có tên riêng: bài toán người đưa thư Trung Hoa. Năm 1962, trên một tạp chí toán học Trung Quốc, tác giả Kwan Mei-Ko viết về lộ trình tốt nhất cho một người đưa thư. Từ bài báo ấy, Alan Goldman ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ gợi ý cái tên này cho Jack Edmonds, lúc đó cũng làm việc tại đây. Edmonds thấy tên dễ nhớ nên dùng luôn. Bác Thomas hẳn sẽ không thích bài toán này. Bác có bao giờ tìm đường ngắn nhất đâu.
 
-## Trên bến tàu
-
-Thư viện của lâu đài là một căn phòng dài, và mỗi bạn đọc được mượn một cuốn sách. Oliver đọc các gáy sách từ đầu này đến đầu kia. Cậu chọn một cuốn mỏng màu xám, vì cái tên của nó: *Những điều luật của một thế giới*.
-
-Bà Delia đóng dấu vào sách. "Một tuần nữa phải trả," bà nói.
-
-"Nhưng một năm nữa xe mới lại đến cơ mà!"
-
-"Ngày nào bác Thomas chẳng đến," bà Delia nói. "Bác ấy có cái túi."
-
-Rồi bà trả lại hộp xì gà cho họ. Trong hộp có ba dụng cụ và một củ hành. Mùa thu người ta sẽ tháo nước hào, bà nói, và khi ấy bà sẽ tự đi lấy hai cỗ máy lên.
-
-::: verse
-| Muốn hay mấy lối lâu đài,
-| hỏi nơi áp chót: rừng ngoài, cối trong.
-| Lùi thêm chặng nữa là xong,
-| cộng hai ngả lại, ngựa mong lên đường.
-:::
-
-Ngựa về nhà thì chẳng cần yến mạch. Lượt về, nó tự chọn đường, còn Jonas thì nhìn sang phía khác. Oliver mở cuốn sách ra. Cậu cứ mong trong đó có một tấm bản đồ.
-
-"Không có bản đồ," cậu nói. "Đến một *địa điểm* cũng không có."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Người đưa thư Trung Hoa**
-
-Năm 1960, Mei-Ko Kwan 26 tuổi, là giảng viên trẻ ở Đại học Sư phạm Sơn Đông, Trung Quốc. Ông công bố một bài báo về một người đưa thư. Người đưa thư phải đi qua mọi con phố trong khu của mình rồi quay về bưu điện. Đi thế nào thì ngắn nhất? Bài báo viết bằng tiếng Trung, và hai năm sau nó được dịch sang tiếng Anh. Jack Edmonds đọc được và đem bài toán ấy ra ngoài Trung Quốc. Theo các tác giả của nguồn dưới đây, ông cũng là người đầu tiên gọi nó là bài toán người đưa thư Trung Hoa. Cái tên ấy không nói về người đưa thư. Nó được đặt để vinh danh Kwan.
-
-*Nguồn: M. Grötschel và Y. Yuan, "Euler, Mei-Ko Kwan, Königsberg, and a Chinese Postman", Documenta Mathematica, Extra Volume ISMP (2012), tr. 43 đến 50.*
-:::
-
-::: card
-**Chưa ai biết · Lối đi không bao giờ quay lại**
-
-Hãy đi trên giấy kẻ ô từ góc này sang góc khác, và đừng bao giờ giẫm lên một góc hai lần. Với một bước thì có 4 cách, rồi 12, 36, 100, 284, 780. Về lâu dài, cứ thêm một bước thì con số ấy lại nhân lên khoảng 2,638 lần. Nhưng chưa ai biết chính xác con số này. Trong tập bài giảng năm 2012, bốn nhà toán học viết rằng người ta mới chỉ chứng minh được nó nằm giữa 2,62 và 2,68. Còn trên giấy kẻ ô sáu cạnh, như tổ ong, thì người ta đã biết. Ở đó Hugo Duminil-Copin và Stanislav Smirnov chứng minh được nó bằng $\sqrt{2+\sqrt2}$.
-
-*Nguồn: R. Bauerschmidt, H. Duminil-Copin, J. Goodman và G. Slade, "Lectures on Self-Avoiding Walks", arXiv 1206.2092; H. Duminil-Copin và S. Smirnov, arXiv 1007.0575; OEIS, A001411.*
-:::
-
-::: links
-**Truyện sau:** 4.1, *Những điều luật của một thế giới*. Mười câu, và chẳng câu nào nói về cái gì cả.
-
-**Quay lại:** 3.2, *Hai cỗ máy không chịu đổi chỗ*. Ở đó hàng nhân cột nghĩa là máy này trước, máy kia sau.
-
-**Bưu thiếp từ ga D3** (Lý thuyết đồ thị): *"Oliver thân mến, ở đây chỉ có chấm và vạch, thế mà vẫn chẳng ai tìm được lối ra. Cánh cửa của cháu đã đến nơi. Chúng tôi không rửa nó đâu. Edmund & Sons, chi nhánh Mạng Lưới Đường."*
-
-**Bưu thiếp từ ga S21** (Phép đếm và xác suất): *"Alice thân mến, chúng tôi cũng đếm bằng ngón tay, nhưng chúng tôi đeo găng nên không ai thấy. Hãy luôn hỏi xem ai đến sau cùng. Edmund & Sons, chi nhánh Vũ Hội Hóa Trang."*
-
-**Trong Math3 Handbook:** A1, mục 3.8, định nghĩa `def:adjacency-matrix`, định lý `thm:walks`, ví dụ `ex:graph-walks`, và chỗ dễ sai `pit:walk-not-path`.
-:::
+*Nguồn: P. E. Black (chủ biên), Dictionary of Algorithms and Data Structures, mục "Chinese postman problem", National Institute of Standards and Technology.*
