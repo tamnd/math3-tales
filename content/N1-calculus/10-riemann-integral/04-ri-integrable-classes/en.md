@@ -1,224 +1,143 @@
 ---
 title: The Staircase and the Hill
+form: 2
+quote: "I never throw a mistake away. I put it in a crate with the others and see how high it gets."
+by: "Oliver, sweeping up after Mrs Rood"
 ---
 
-::: sofar
-**The story so far.** Between the boards and the sheets there is room for one number only, and it is 5,333⅓. So the meadow of Ulsemm costs 160 crowns. The judge has put her seal on it, for a river that keeps to the rule of Oliver. But the children have asked the river at fifteen posts only. The judge wants to know who told it about the rest.
+Oliver could not bear leftovers. Wherever Mrs Rood hung a sheet over one of Alice's boards, a piece of cloth stuck out beyond the board, and at the end of the day these pieces lay all over the meadow. He had brought a crate for them. It turned out to be the most useful thing on the cart.
+
+The second meadow on the list of the Road Office is called the Stair Meadow. Its road is $60$ metres long, and the river has bitten three steps out of the land. For the first $20$ metres the meadow is $10$ metres deep, then $25$ metres, and from the $45$th metre on it is $40$ metres deep. At a step itself the larger depth counts. Alice lays her boards inside, Mrs Rood hangs her sheets outside, and nobody may sign unless they win the bet: for each difference that Professor Abel names, there must be posts for which the sheets cover less than this much more than the boards. Then there is one area between them all, and it is called the integral. At the steps the edge jumps. Can the bet be won here?
+
+## The crate
+
+They put a post every ten metres, and Oliver picked up the leftover pieces. In most strips the board and the sheet are the same. Only the strip from $10$ to $20$ and the strip from $40$ to $50$ have a step in them or at their end, and there a piece of $15$ metres sticks out.
+
+| Strip | Board | Sheet | Leftover height |
+|---|---:|---:|---:|
+| 0 to 10 | 10 | 10 | 0 |
+| 10 to 20 | 10 | 25 | 15 |
+| 20 to 30, 30 to 40 | 25 | 25 | 0 |
+| 40 to 50 | 25 | 40 | 15 |
+| 50 to 60 | 40 | 40 | 0 |
+
+Each piece is as wide as a strip, $10$ metres. Oliver pushed them sideways into his crate, without lifting them, and they lay on top of each other without a gap. For the first piece begins at $10$ metres and ends at $25$, and the second begins just there. The full crate was $10$ metres wide and $30$ metres high. So the doubt is $300$ square metres.
+
+![Figure 1. The leftover pieces of the Stair Meadow, pushed sideways into a crate. It is as wide as one strip and as high as the way from the first depth to the last.](figs/01-en.svg)
+
+Now look at what the crate is made of. In this meadow the depth never falls on the way from the gate to the far end. So in each strip the board is as deep as the land at the left post and the sheet as deep as at the right post, and where one piece ends, the next one begins. This is so for each number of strips. The crate always reaches from the first depth to the last, from $10$ to $40$ metres, and no higher. Only its width changes, because it is the width of a strip.
+
+| Equal strips | Width of the crate | Height of the crate | Doubt |
+|---:|---:|---:|---:|
+| 6 | 10 | 30 | 300 |
+| 60 | 1 | 30 | 30 |
+| 600 | 0.1 | 30 | 3 |
+
+With $n$ strips the crate has $30\cdot\frac{60}n=\frac{1800}n$ square metres. If the professor names one square metre, $1801$ strips are enough. If he names less, she takes more. The bet is won. We did not need any formula for the river, only this: **if the depth never falls, or never rises, all the leftover pieces fit into one crate, and more strips make it as narrow as you like.** If it never rises, one goes along the road from the other end. Such a side is called **monotone**.
+
+![Figure 2. The crate for 6, 12 and 24 strips. Its height stays, its width goes to zero.](figs/02-en.svg)
+
+The steps did no harm at all. There may even be infinitely many of them. Here is a corner of land one metre long that Mrs Rood keeps for visitors. From $\frac12$ to $1$ it is one metre deep, from $\frac13$ to $\frac12$ it is half a metre deep, from $\frac14$ to $\frac13$ a third of a metre, and so on towards the gate. At the gate itself the depth is $0$. It has no first step: whichever step you stand on, there are more of them nearer to the gate. But the depth never falls, and it lies between $0$ and $1$. So with $n$ strips the crate is one metre high and $\frac1n$ wide, and the bet is won here too.
+
+![Figure 3. A staircase with infinitely many steps. They get lower and narrower towards the left, and all the leftover pieces together still fit into one crate.](figs/03-en.svg)
+
+## The hill
+
+The third meadow is a hill, or at least it looks like one from the river. It is the garden across the road, $60$ metres long and $\frac{x(60-x)}{100}$ metres deep. The depth rises from $0$ to $9$ metres and falls back to $0$. In six strips the leftover pieces are $5,3,1,1,3$ and $5$ metres high.
+
+One crate no longer works, because on the way back the pieces would lie over the old ones. Oliver fetched a second crate, one for the way up and one for the way down. Each is $9$ metres high. So a side that turns twice needs three crates and one that turns ten times needs eleven. As long as the number of turns is finite, the bet is won.
+
+![Figure 4. The garden with six strips needs two crates, one for the rising side and one for the falling side. Each is 9 metres high.](figs/04-en.svg)
+
+But water makes ripples. Think of an edge that goes up and down again and again, each ripple shorter and lower than the one before, infinitely many of them on the last metre before the gate. There are not enough crates in the world. For such an edge we need another reason, and it does not count crates. It looks at each single piece.
+
+![Figure 5. An edge with infinitely many ripples near the gate. No finite number of crates is enough, but near the gate the ripples get lower and lower.](figs/05-en.svg)
+
+## Every piece is low
+
+Take the garden once more, and look at how steep its edge is. It is steepest at the two ends. There the depth changes by $60$ centimetres for one metre of road, and nowhere by more. So in a strip that is one metre wide, the sheet is at most $0.6$ metres deeper than the board, and in a strip of width $w$ at most $0.6\,w$.
+
+The professor names one square metre. Alice thinks: the strips together are $60$ metres wide. If each leftover piece is lower than $\frac1{60}$ of a metre, then all of them together have less than $60\cdot\frac1{60}=1$ square metre. So she makes the strips narrower than $\frac1{36}$ of a metre, because $0.6\cdot\frac1{36}=\frac1{60}$. That takes more than $2160$ strips.
+
+![Figure 6. The leftover pieces of the garden for twelve strips. Each of them is lower than the bar on the right, so together they have less than the bar's height times 60 metres.](figs/06-en.svg)
+
+With the two crates, more than $1080$ strips would have been enough, because these know that the pieces lie one above the other. The new way is wasteful, but it needs neither up nor down. It needs only this: whatever height one names, there is **one width of strip that serves for the whole meadow**, so that no leftover piece is higher.
+
+When is there such a width? The edge must be continuous, which means that it has no jump: at each single place the depth changes as little as you like if you go only a short way. But how short may differ from place to place. A steep place asks for a narrow strip, a flat place is content with a wide one. We need a width that is good for all places together. An earlier chapter has a theorem about this. If the edge is continuous at each place of the road, **with both ends included**, then for each height one width serves everywhere. This is called uniform continuity. We take the theorem on trust here and do not prove it again.
+
+![Figure 7. The same height named at a steep place and at a flat place. The steep one needs a narrow strip, and the narrow strip serves for the flat one too.](figs/07-en.svg)
+
+So the bet is won for each continuous edge, ripples or not. The professor names a difference. Alice divides it by the length of the road. This gives a height, the theorem gives a width, and she cuts strips of that width or a little less. All the pieces are lower than this height, and together they have less than the difference that he named.
+
+And if an end is missing? At the last place on the list there is only a ditch. It begins at the gate and is $\frac1x$ metres deep, $x$ metres from it: one metre deep at $1$, ten metres at $0.1$, a hundred at $0.01$. Everywhere after the gate the edge is continuous. But at the gate itself $\frac1x$ has no value, and near it no width serves. In the first strip there is no deepest place, however narrow it is, so no sheet is long enough. Mrs Rood wrote "not for sale" beside it.
+
+::: {.verse}
+**Oliver's Crate**
+
+| Whatever hung over the edge of a board
+| He pushed to the side, and he piled it and stored.
+| It rose from the depth at the gate to the last,
+| And there it was full, and the sorting was past.
+|
+| Now cut every strip into ten, if you will:
+| The crate becomes thinner, its height will stand still.
+| The steps in the river might jump as they please,
+| They fitted inside, and he shut it with ease.
+|
+| But hills that go up and come down as they run
+| Need one crate for up and for down one more one.
+| And ripples past counting? He sat on the lid
+| And measured how low every single one slid.
 :::
 
-By Thursday the goat had learned how to open the gate.
+## The road so far
 
-In the night it had eaten the corner of a sheet, half a pencil and the word *granted* from the lower edge of the contract. The barley in the sack had thin white threads now. And on the meadow Alice stood with a rope and was hoarse.
+![Figure 8. Two reasons that do not need each other. One looks at the side as a whole, the other at each piece by itself, and both win the bet.](figs/08-en.svg)
 
-"Eighty-five!" she called.
-
-"Ninety-two and a quarter," said Oliver on the road. "It's right."
-
-"Eighty-seven!"
-
-"Ninety-five point six nine. That's right too." He let the rope drop. "Alice? How often do we want to do this?"
-
-She came back through the wet grass. "Between eighty-five and eighty-seven there's eighty-six," she said. "There's always another place. It can tell us the truth a thousand times, and in the thousand and first place it's got a bulge."
-
-"So we can't know."
-
-"Not by asking," said Alice.
-
-The small window over the bakery stood open. Out of it came the sound of a judge who was waiting.
-
-## Ten pieces of cloth
-
-"You there," said Ulsemm. "Before you two go on being clever. That's good linen."
-
-She meant what was left over. In each of the ten strips her sheet had looked out behind the clerk's board, on the side of the river. Now the boards were gone, and Ulsemm had cut off everything that had looked out, for a stable needs curtains too. So ten pieces lay in the meadow, all of them ten metres wide, as the strips were. The one by the gate was one metre long, the next one three, and the last one nineteen.
-
-"Put them where it can't get at them," said Ulsemm, and she looked at the goat. "At the far end, by the high fence. In one strip, and tidy."
-
-Oliver looked at the pieces. A wet sheet of ten metres by seventeen is not a handkerchief, and he could not carry it. But he could take it by the edge and pull it along, over the grass, straight on beside the road. It came no nearer to the road and went no further from it.
-
-The piece from the last strip lay there already. It went from 101 to 120 metres, counted from the road. He fetched the one next to it. It had been lying from 84 to 101, and there it lay now, one strip further on, from 84 to 101. Its upper edge touched the lower edge of the other one.
-
-"That's lucky," said Oliver.
-
-He fetched the third. It fitted under the second. When he came with the seventh, he no longer said that it was luck. He pulled the last one, one metre long, along the whole hundred metres of the road. It went into the one gap that was left, as a drawer goes into a cupboard.
-
-![Figure 1. Oliver tidies up. Each piece is only pulled along beside the road, not nearer to it and not further away. In the last strip they lie on top of each other like the drawers of a cupboard.](figs/1-drawers.svg)
-
-He stood there and got his breath back. The last strip was white from the bottom to the top, from 20 metres to 120, without a gap, and nothing lay double.
-
-"Tidy," said Ulsemm. It was the highest praise that she had.
-
-"Ten times a hundred," said Oliver. "A thousand. That's the doubt. That's *our doubt*, lying there!"
-
-## Who told the cupboard?
-
-That is fine, but the judge's question is still unanswered. So let us ask it in another way. What do you think? Suppose that the river keeps to no rule at all. It goes away from the road as it likes, now slowly and now in a leap, only it never comes back a step. Which of the pieces would be different then? And what about the cupboard?
-
-"I'd like to know why there's no gap," said Alice.
-
-Oliver squatted down at the place where two pieces met. "This one stops at 84," he said, "because the river's at 84 there, at post 80. And that one starts at 84. Because of the same post." He frowned. "It's the same post! For the one strip it's the far end, and for the next one it's the near end. So the one drawer *must* stop where the other one begins."
-
-"And the lowest begins at the fence by the gate. At 20."
-
-"And the highest stops at the fence at the end. At 120. So there are a hundred metres of drawers. Always!" He stood up. Then he said, much more slowly, "Alice, I didn't use the rule."
-
-"Where?"
-
-"Nowhere. One, three, five, seven, I didn't need any of it. If the river did something else, there'd be other drawers. This one would be fatter and that one thinner. But the cupboard would be the same!"
-
-Alice did not trust it. She looked along the bank as one looks along a street in which a dog lives. "And if it gets steep?" she asked. "You haven't seen what's between the posts. Perhaps there's a place where it goes straight out, like a wall. Forty metres in a single step. Then you've got a piece there that is *enormous*."
-
-"Then that drawer is forty metres high."
-
-"That's what I'm saying!"
-
-"And the others have only sixty left between them," said Oliver. "It can be as steep as it likes. It only takes it away from the others. It can't get out of the cupboard, for the cupboard stops at the fence."
-
-It took a moment. Then she began to laugh. "So a staircase would do too," she said. "A river with steps! Flat, and then a jump, and flat again. The drawers are all jumps, and there'd still be a hundred metres of them."
-
-"And that's why it's always ten thousand," said Oliver. He got the flour bag out of his pocket, with the list from yesterday. "The road is a hundred long, and the cupboard is a hundred high. I cut the road into $n$ pieces, and the cupboard gets $n$ times as narrow. That's all."
-
-$$\text{doubt}\;=\;\frac{100}n\cdot(120-20)\;=\;\frac{10000}n$$
-
-## A witness
-
-They had to shout it up to the window twice, because the goat was shouting too.
-
-"I understand," said the judge. "You say that the meadow has a size even if nobody has told the river anything. There is one number, and one can come as near to it as one likes, with posts and ropes. I should have sworn that a number needs a rule." It was not easy for her to say that. "But you do need one thing. The river must never come back. Who can tell me that?"
-
-"We've asked it at twenty-one posts," said Oliver, but in a small voice, because it was not an answer.
-
-"I can," said Ulsemm.
-
-She did not look up from her cloth. "Forty years," she said. "Every evening the goat and I go along the bank, from this end to that end. I've got one hand on the fence rope and the water on my left. I've never taken one step towards the road there. Not one. In some places it goes out steeply, and I puff. But back? Never. The goat would have noticed, it goes home at every chance it gets."
-
-"Granted," said the judge. "The meadow has one size. For the *number* on the paper I rely on the rule, and both sides have agreed to that. If one of you finds a place where the rope says something else, then come back."
-
-"If they find one, they can have the goat," said Ulsemm.
-
-## The nose on the old map
-
-The clerk of the court had a roll under his arm. "I don't want to be a nuisance," he said. "But it did not always run like that. This is the river before the great flood."
-
-He unrolled it on the bench. On the old map the river had a nose. Up to 60 it went away from the road, and then it turned round and came back.
-
-| Metres from the gate | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Metres to the river, before the flood | 20 | 27 | 45 | 70 | 95 | 113 | 120 | 116 | 103 | 81 | 50 |
-
-"Well, that one doesn't fit into your cupboard," said the clerk, and it sounded a little hopeful.
-
-Oliver put the first six pieces away with his finger. 7, 18, 25, 25, 18, 7. They went on top of each other, from 20 to 120, just as before. The seventh was four metres long and lay from 116 to 120. "It's full up there already," he said. Then he put it next to the cupboard. The eighth went under it, and the ninth, and the tenth. "It needs a second one! From 120 down to 50, that's seventy. A hundred up and seventy down. A hundred and seventy metres of drawers, by ten. The doubt is 1,700, and with ten times as many strips it's 170. It *does* fit. One only has to buy another cupboard."
-
-![Figure 2. The river before the flood. The green pieces belong to the way up, and they fill one column. The red ones belong to the way back, and they fill a second one.](figs/2-nose.svg)
-
-"And if it has a hundred noses?" asked the clerk. "Or if it wriggles, always smaller and smaller, and one can never count to the end? For such a river you will need very many cupboards."
-
-"Then I wouldn't stack them," said Alice.
-
-"I'd lay them side by side. Each stays in its own strip, and only goes down to the road." "Do you remember the slope with the Ice Wall? One rope length for the whole path. If the river doesn't jump anywhere, there's one width for all strips, and with it no piece is higher than this." She held up thumb and finger, a hand's width apart. "It doesn't matter how often it wriggles. Then all the waste together is a hem along the road. A hundred metres long, and that high."
-
-"And if the judge wants a thinner hem?"
-
-"Then we take narrower strips."
-
-"One can stand them on top of each other, if the river only goes one way," said Professor Abel. "Or one can lay them in a row, if it never jumps. Whoever can do one of the two has a size." He had the goat's rope in his hand, and he looked at the river for some time. "There are lines with which one can do neither."
-
-"Where?" asked Oliver at once.
-
-"Not here," said the professor, "and not before Saturday, I hope."
-
-::: {.play #guess-first}
-![](figs/play-still.svg)
-
-**Tidy it up.** There are three rivers, and one of them is a staircase. Guess first how many metres of drawers there will be, one on top of the other. Then tidy up. After that, take more strips. What changes in the cupboard, and what does not? On paper, draw a line that only rises, on squared paper, and push all the small boxes between inside and outside into the last column.
-:::
+The list was done, and three contracts lay on the table. Then the baker came along the road. He did not want a whole meadow, he wanted the first thirty metres of one, and the miller wanted the garden, but he had an old debt with the Road Office. If a meadow is cut up and sold in pieces, do the areas of the pieces make the area of the whole? And what is the area of land that is owed?
 
 ## The mathematical secret
 
-A function that only rises, or only falls, is called **monotone**. It may stand still in between, and it may jump. Cut the way from $a$ to $b$ into $n$ equal strips, by the places $x_0=a, x_1,\dots,x_n=b$. For a rising function the smallest value in a strip is at its left end and the largest at its right end. So the doubt is
-
-$$
-\begin{aligned}
-U-L&=\frac{b-a}n\bigl(f(x_1)-f(x_0)+f(x_2)-f(x_1)+\dots+f(x_n)-f(x_{n-1})\bigr)\\
-&=\frac{b-a}n\bigl(f(b)-f(a)\bigr).
-\end{aligned}
-$$
-
-Each value in the middle occurs twice, once with plus and once with minus. These are the edges at which two drawers touch. Only the first and the last are left. For large $n$ the doubt is as small as you like, and by the game of the judge the function has an integral.
-
-> **A line that only rises or only falls has an integral.** It may have any number of jumps, even infinitely many.
+> **Monotone functions.** If $f$ never falls on $[a,b]$, or never rises there, then $f$ is integrable on $[a,b]$. For $n$ equal pieces
 >
-> **A line without a jump has an integral.** More exactly: each function that is continuous on $[a,b]$, both ends included, is integrable.
+> $$U(f,P_n)-L(f,P_n)=\frac{(b-a)\,|f(b)-f(a)|}n.$$
+>
+> **Continuous functions.** If $f$ is continuous on the closed interval $[a,b]$, then $f$ is integrable on $[a,b]$.
+>
+> **The reason for the second line.** Let $\varepsilon>0$. There is a $\delta>0$ so that for all $x,y$ in $[a,b]$
+>
+> $$|x-y|<\delta\quad\text{gives}\quad|f(x)-f(y)|<\frac\varepsilon{b-a}.$$
+>
+> For equal pieces narrower than $\delta$, each $M_k-m_k$ is less than $\frac\varepsilon{b-a}$, and so $U(f,P)-L(f,P)<\varepsilon$.
 
-The second is Alice's hem. A continuous function on $[a,b]$ has one rope length for all places. So for each $\varepsilon>0$ there is one width of the strips, for which in *no* strip the largest and the smallest value differ by more than $\frac{\varepsilon}{b-a}$. Then the doubt is at most $\varepsilon$.
+How to read the signs: $P_n$ is the partition into $n$ equal pieces, $L$ and $U$ are its lower and upper sum. $m_k$ and $M_k$ are the infimum and the supremum of $f$ on the piece with the number $k$. $\varepsilon$ is the difference that is named, $\delta$ the width that answers it.
 
-The two ends matter. The function $\frac1x$ has no jump between 0 and 1, but near 0 it grows over all bounds. No sheet is long enough for the first strip. So there is no upper sum and no integral of this kind.
+Two theorems of earlier chapters stand behind the second part, and here they are taken on trust: a continuous function on a closed interval takes its smallest and its largest value on each piece, and it is uniformly continuous (the theorem of Heine and Cantor). The monotone case needs neither of them.
 
-## Puzzles
+There are more integrable functions than these. If $f$ is bounded and has jumps at finitely many places only, and is continuous elsewhere, one puts a post on each side of each jump, so close together that these few strips have hardly any area. On the rest $f$ is continuous. So $f$ is integrable.
 
-1. Another river is 30 metres from the road at the gate and 90 metres at the end, and in between it never comes back. The road is 100 metres long. With how many equal strips is the doubt certainly below 10 square metres?
-2. A staircase has infinitely many steps. From $\frac12$ to 1 it has the height 1, from $\frac13$ to $\frac12$ it has the height $\frac12$, from $\frac14$ to $\frac13$ the height $\frac13$, and so on, and at 0 it has the height 0. How large is the doubt with ten equal strips from 0 to 1? Has it an integral?
-3. The clerk cuts the river of the old map into 20 strips. How large is the doubt? And why would it not be so easy with 7?
+## Alice's notebook
 
-::: answers
-**1.** The cupboard is 60 metres high and $\frac{100}n$ wide. So $\frac{6000}n$ must be less than 10, and 601 strips are enough. **2.** It only rises from left to right, from 0 to 1. So the cupboard has the height 1 and the width $\frac1{10}$, and the doubt is $\frac1{10}$. With $n$ strips it is $\frac1n$, and so there is an integral, in spite of all the steps. **3.** The strips are 5 metres wide, and the drawers are again 170 metres together, so the doubt is 850. With 7 strips the tip of the nose lies *inside* a strip. In it the river goes up and comes back, so neither end shows the largest value, and one has to measure at the tip too.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Monotone functions are integrable | All leftover pieces in one crate | Win the bet without a formula |
+| Jumps can be harmless | A staircase without a first step | Not to fear a jump |
+| Finitely many turns | One crate for each way up or down | Most curves of daily life |
+| Continuous functions are integrable | Every piece lower than one bar | Curves with any number of ripples |
+| The closed interval | A ditch without a bottom at the gate | See where the theorem ends |
+
+## Think about it
+
+1. The depth is $\sqrt x$ for $x$ from $0$ to $4$. How many equal strips make the doubt less than a thousandth?
+2. A side rises, falls and rises again, each time by $5$ metres. How high are all the crates together, and what is the doubt at most for strips of width $w$?
+3. The ditch $\frac1x$ is cut off at $0.01$ and sold only from there to $1$. Is the bet won now?
+
+::: {.answers}
+**Answers.** 1. The depth rises from $0$ to $2$, so the crate has $2\cdot\frac4n=\frac8n$ square units. This is less than $\frac1{1000}$ for more than $8000$ strips. 2. Three crates of $5$ metres make $15$ metres, and the doubt is at most $15\,w$. If a strip holds a turn, its leftover piece is not higher than its share in the two crates together. 3. Yes, and for two reasons. From $0.01$ to $1$ the depth only falls, from $100$ metres to $1$. And it is continuous there with both ends.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody pulls a wet sheet of nineteen metres over the grass so that it stays straight. And Ulsemm cannot swear to it for each place. She takes a step, and then another one, and she does not see what the bank does under her foot. That the river *never* comes back is something we assume, as we assumed the rule before. Only it is much less. The less one has to assume, the less can be wrong.
+**Newton's crate.** In the first book of the *Principia*, Isaac Newton draws a curve with inscribed and circumscribed parallelograms on equal bases. In Lemma II he adds up the differences between them, and he gets one rectangle. It has the width of one base and the sum of all the heights. This rectangle, he writes, "becomes less than any given space" when its width is made smaller and smaller. So the figure inside, the figure outside and the curved figure between them become equal in the end. In Lemma III he allows unequal widths, and he takes the greatest of them as the width of the rectangle.
 
-## On the landing
-
-The contract got a new lower edge, and the word *granted* was written on it again, this time very high up. Ulsemm sat on the bench. She had kept the narrowest of the ten pieces, the one that was a metre wide, and she was cutting a long ribbon from it. While she cut, she sang.
-
-::: verse
-| One drawer is deep, one drawer is thin,
-| one jumps, and one is slow.
-| But each begins where one leaves off,
-| and that's all we need know.
-|
-| So never mind the how and why,
-| the steep bit and the bend.
-| The cupboard is exactly as high
-| as the start is from the end.
-:::
-
-"And now the money," said the clerk of the court. He opened the cash box of the town, looked in, and shut it again, because of the draught. "There are twelve crowns in it," he said. "And a button."
-
-It became quiet. It was almost noon on Thursday. Then somebody cleared their throat behind the fence. Three people stood there, each with a purse and each with a spade. They had been standing there for some time, and they did not look at each other.
-
-"We could put it together," said the first one. "If we share the meadow."
-
-"I'll take the piece in the middle," said the second quickly. "How big is that?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · All in one rectangle**
-
-Isaac Newton had the same cupboard. Near the beginning of his *Principia* there is a curve with boxes that stay below it and boxes that reach above it. What lies between them is a row of small boxes, all of the same width. Newton pushes them together in thought. The difference, he says, is "the rectangle under one of their bases Kb and the sum of their altitudes Aa". Because its breadth is made smaller and smaller, it "becomes less than any given space". In the next lemma the strips are not equally wide. There he takes a rectangle as wide as the widest of them, and everything goes in.
-
-*Source: I. Newton, Principia, Book I, Lemma II and III, translation by A. Motte, edition of 1846, Wikisource.*
-:::
-
-::: card
-**At work today · How high did you climb?**
-
-After a day in the mountains two friends compare their telephones. They have walked side by side, but one of them has climbed eighty metres more. How can that be? Each device has written down its own line, and each of the lines trembles a little. The total climb is a cupboard, and each small way up is a drawer in it. So a program must decide what is a hill and what is only trembling. The sports service Strava, for example, counts a climb only when it goes on for more than 10 metres, or for more than 2 metres if the device feels the pressure of the air. So the same mountain can give two numbers.
-
-*Source: Strava Help Center, "Elevation on Strava FAQs", 2026. The two friends are made up.*
-:::
-
-::: links
-**Next tale:** 10.5, *The Meadow Is Cut and Sold*. Three families want three pieces, and Oliver finds the size of the one in the middle without measuring it.
-
-**Look back:** 6.4, *One Rope Length for the Whole Slope*, for Alice's hem. 4.3, *The Bill of the Neighbour*, for sums that slide together.
-
-**A postcard from the station S24** (Precalculus): *"Dear Oliver, we sell stairs. You pay for the height from the cellar to the roof, and the number of steps is a present from us. Nobody has noticed yet that this is always the same price. Edmund & Sons, Stairs Branch."*
-
-**In the Math3 Handbook:** N1, section 10.4, theorems `thm:monotone-integrable` and `thm:continuous-integrable`, examples `ex:ri-infinitely-many-jumps` and `ex:ri-how-many-pieces`, pitfall `pit:ri-continuity-needs-closed`.
-:::
+*Source: I. Newton, "The Mathematical Principles of Natural Philosophy", translated by A. Motte, New York 1846, Book I, Section I, at Wikisource.*

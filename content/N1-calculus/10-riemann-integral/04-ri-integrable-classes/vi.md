@@ -1,222 +1,143 @@
 ---
 title: Cầu thang và ngọn đồi
+form: 2
+quote: "Chỗ sai tôi không vứt đi đâu cả. Tôi xếp hết vào một thùng, rồi xem nó cao đến đâu."
+by: "Oliver, đi dọn sau lưng bà Rood"
 ---
 
-::: sofar
-**Chuyện đã qua.** Giữa ván và vải chỉ còn chỗ cho đúng một số, đó là 5.333⅓. Vậy cánh đồng của bà Ulsemm giá 160 xu. Bà thẩm phán đã đóng dấu, cho một con sông biết nghe theo quy tắc của Oliver. Nhưng bọn trẻ mới hỏi con sông ở mười lăm cái cọc. Bà thẩm phán muốn biết những chỗ còn lại thì ai đã bảo nó.
+Oliver không chịu được cảnh đồ thừa vương vãi. Hễ bà Rood trải một tấm vải trùm lên một tấm ván của Alice là lại có một mẩu vải thừa ra ngoài ván, và cuối ngày những mẩu ấy nằm rải khắp cánh đồng. Cậu mang theo một cái thùng để đựng. Hóa ra trên xe chẳng có món nào được việc bằng cái thùng ấy.
+
+Cánh đồng thứ hai trong danh sách của Sở Đường Bộ tên là Đồng Bậc Thang. Mặt đường dài $60$ mét, còn phía sông thì đất bị nước gặm thành ba bậc. Trong $20$ mét đầu, đất sâu $10$ mét. Tiếp theo đất sâu $25$ mét, và từ mét thứ $45$ trở đi thì sâu $40$ mét. Ngay tại chỗ gãy bậc ta lấy chiều sâu lớn hơn. Cô bé Alice đặt ván ở trong, bà Rood trải vải ở ngoài, và muốn ký giấy thì phải thắng cuộc cược: giáo sư Abel nói ra độ chênh nào cũng phải có một hàng cọc để vải chỉ hơn ván ít hơn thế. Thắng được thì có đúng một diện tích nằm giữa mọi tấm ván và mọi tấm vải, gọi là tích phân. Mà ở các bậc thì mép đất nhảy vọt. Cược ở đây liệu có thắng được không?
+
+## Cái thùng
+
+Họ cắm mười mét một cọc, rồi Oliver đi nhặt những mẩu thừa. Phần lớn các dải có ván và vải như nhau. Chỉ dải từ $10$ đến $20$ và dải từ $40$ đến $50$ là có chỗ gãy bậc, ở bên trong hay ở ngay đầu dải, và ở đó có một mẩu cao $15$ mét thừa ra.
+
+| Dải | Ván | Vải | Mẩu thừa cao |
+|---|---:|---:|---:|
+| 0 đến 10 | 10 | 10 | 0 |
+| 10 đến 20 | 10 | 25 | 15 |
+| 20 đến 30, 30 đến 40 | 25 | 25 | 0 |
+| 40 đến 50 | 25 | 40 | 15 |
+| 50 đến 60 | 40 | 40 | 0 |
+
+Mẩu nào cũng rộng bằng một dải, tức là $10$ mét. Oliver đẩy ngang chúng vào thùng, không nhấc lên hạ xuống gì cả, thế mà chúng nằm chồng khít lên nhau. Vì mẩu thứ nhất đi từ mức $10$ mét đến mức $25$ mét, còn mẩu thứ hai bắt đầu đúng từ đó. Thùng đầy thì rộng $10$ mét, cao $30$ mét. Vậy phần còn ngờ là $300$ mét vuông.
+
+![Hình 1. Những mẩu thừa ở Đồng Bậc Thang được đẩy ngang vào thùng. Thùng rộng bằng một dải, cao bằng quãng từ chiều sâu đầu tiên đến chiều sâu cuối cùng.](figs/01-vi.svg)
+
+Ta thử xem vì sao cái thùng lại vừa như thế. Đi từ cổng đến đầu kia cánh đồng này, chiều sâu không lúc nào giảm. Vì vậy trong mỗi dải, ván sâu bằng đất ở cọc trái, vải sâu bằng đất ở cọc phải, và mẩu này kết thúc ở đâu thì mẩu sau bắt đầu ở đó. Chia bao nhiêu dải cũng thế. Thùng luôn đi từ chiều sâu đầu tiên đến chiều sâu cuối cùng, từ $10$ đến $40$ mét, không cao hơn. Chỉ có bề rộng của thùng thay đổi, vì đó là bề rộng của một dải.
+
+| Số dải bằng nhau | Thùng rộng | Thùng cao | Phần còn ngờ |
+|---:|---:|---:|---:|
+| 6 | 10 | 30 | 300 |
+| 60 | 1 | 30 | 30 |
+| 600 | 0,1 | 30 | 3 |
+
+Với $n$ dải thì thùng có $30\cdot\frac{60}n=\frac{1800}n$ mét vuông. Giáo sư nói một mét vuông thì $1801$ dải là đủ. Ông nói ít hơn thì cô chia thêm dải. Thế là thắng cược. Ta chẳng cần công thức nào của con sông, chỉ cần một điều: **nếu chiều sâu không lúc nào giảm, hoặc không lúc nào tăng, thì mọi mẩu thừa xếp vừa một thùng, và càng nhiều dải thì thùng càng hẹp, muốn hẹp đến đâu cũng được.** Nếu chiều sâu không lúc nào tăng thì ta đi dọc đường từ đầu kia lại. Một mép đất như thế gọi là **đơn điệu**.
+
+![Hình 2. Cái thùng khi có 6, 12 và 24 dải. Chiều cao giữ nguyên, bề rộng tiến về 0.](figs/02-vi.svg)
+
+Mấy chỗ gãy bậc chẳng gây hại gì. Có vô số bậc cũng vẫn được. Bà Rood có một góc đất dài một mét, giữ lại để cho khách xem. Từ $\frac12$ đến $1$ đất sâu một mét, từ $\frac13$ đến $\frac12$ sâu nửa mét, từ $\frac14$ đến $\frac13$ sâu một phần ba mét, và cứ thế về phía cổng. Ngay tại cổng thì chiều sâu bằng $0$. Cầu thang này không có bậc đầu tiên: bạn đứng ở bậc nào thì phía gần cổng vẫn còn những bậc nữa. Nhưng chiều sâu không lúc nào giảm, và luôn nằm giữa $0$ và $1$. Vậy với $n$ dải thì thùng cao một mét, rộng $\frac1n$ mét, và ở đây cũng thắng cược.
+
+![Hình 3. Cầu thang có vô số bậc. Càng về bên trái bậc càng thấp, càng hẹp, mà mọi mẩu thừa vẫn xếp vừa một thùng.](figs/03-vi.svg)
+
+## Ngọn đồi
+
+Mảnh đất thứ ba là một ngọn đồi, ít ra thì đứng từ dưới sông nhìn lên là thế. Đó là khu vườn bên kia đường, dài $60$ mét, sâu $\frac{x(60-x)}{100}$ mét. Chiều sâu tăng từ $0$ lên $9$ mét rồi lại giảm về $0$. Chia sáu dải thì các mẩu thừa cao $5,3,1,1,3$ và $5$ mét.
+
+Một thùng không đủ nữa, vì trên đường đi xuống các mẩu sẽ nằm đè lên chỗ của những mẩu cũ. Oliver lấy thêm thùng thứ hai, một thùng cho lúc lên, một thùng cho lúc xuống. Thùng nào cũng cao $9$ mét. Mép đất đổi chiều hai lần thì cần ba thùng, đổi chiều mười lần thì cần mười một thùng. Miễn là số lần đổi chiều hữu hạn thì thắng cược.
+
+![Hình 4. Khu vườn chia sáu dải thì cần hai thùng, một cho phía đi lên, một cho phía đi xuống. Thùng nào cũng cao 9 mét.](figs/04-vi.svg)
+
+Nhưng nước thì hay gợn sóng. Bạn hình dung một mép đất cứ lên rồi xuống, gợn sau ngắn hơn và thấp hơn gợn trước, và trong mét cuối cùng trước khi tới cổng có vô số gợn như thế. Thùng trên đời này không đủ để đựng. Với mép đất như vậy ta cần một lý do khác, một lý do không đếm thùng mà xem từng mẩu một.
+
+![Hình 5. Mép đất có vô số gợn sóng ở gần cổng. Bao nhiêu thùng cũng không đủ, nhưng càng gần cổng thì gợn càng thấp.](figs/05-vi.svg)
+
+## Mẩu nào cũng thấp
+
+Ta trở lại khu vườn và xem mép vườn dốc đến đâu. Dốc nhất là ở hai đầu. Ở đó cứ đi một mét đường thì chiều sâu đổi $60$ xentimét, những chỗ khác đều đổi ít hơn. Vậy trong một dải rộng một mét, vải chỉ sâu hơn ván nhiều nhất $0{,}6$ mét, và trong một dải rộng $w$ mét thì nhiều nhất $0{,}6\,w$.
+
+Giáo sư nói một mét vuông. Alice nghĩ: các dải cộng lại rộng $60$ mét. Nếu mẩu thừa nào cũng thấp hơn $\frac1{60}$ mét thì tất cả cộng lại chưa tới $60\cdot\frac1{60}=1$ mét vuông. Vậy cô chia các dải hẹp hơn $\frac1{36}$ mét, vì $0{,}6\cdot\frac1{36}=\frac1{60}$. Như thế phải có hơn $2160$ dải.
+
+![Hình 6. Các mẩu thừa của khu vườn khi chia mười hai dải. Mẩu nào cũng thấp hơn cái thanh bên phải, nên cộng lại chưa tới chiều cao của thanh nhân với 60 mét.](figs/06-vi.svg)
+
+Nếu dùng hai cái thùng thì chỉ cần hơn $1080$ dải, vì hai cái thùng biết rằng các mẩu nằm chồng lên nhau. Cách mới thì tốn hơn, nhưng chẳng cần biết lên hay xuống. Cách ấy chỉ cần một điều: với chiều cao nào được nói ra cũng có **một bề rộng dùng chung cho cả cánh đồng**, để không mẩu thừa nào cao hơn thế.
+
+Khi nào thì có một bề rộng như vậy? Mép đất phải liên tục, nghĩa là không có chỗ nhảy: ở từng chỗ một, nếu chỉ đi một quãng ngắn thì chiều sâu đổi ít bao nhiêu cũng được. Nhưng ngắn bao nhiêu thì mỗi chỗ một khác. Chỗ dốc đòi dải hẹp, chỗ thoai thoải thì dải rộng cũng được. Ta cần một bề rộng tốt cho mọi chỗ cùng một lúc. Một chương trước có định lý nói về việc này. Nếu mép đất liên tục tại mọi chỗ của con đường, **kể cả hai đầu**, thì với mỗi chiều cao có một bề rộng dùng được khắp nơi. Đó gọi là liên tục đều. Ở đây ta tin định lý ấy và không chứng minh lại.
+
+![Hình 7. Cùng một chiều cao, nói ra ở chỗ dốc và ở chỗ thoai thoải. Chỗ dốc cần dải hẹp, và dải hẹp ấy ở chỗ thoai thoải cũng dùng được.](figs/07-vi.svg)
+
+Vậy với mép đất liên tục nào ta cũng thắng cược, có gợn sóng hay không. Giáo sư nói ra độ chênh. Alice lấy độ chênh chia cho chiều dài con đường. Được một chiều cao, định lý cho cô một bề rộng, và cô chia dải theo bề rộng ấy hoặc hẹp hơn một chút. Mẩu nào cũng thấp hơn chiều cao kia, nên cộng lại chưa tới độ chênh mà ông đã nói.
+
+Còn nếu thiếu mất một đầu thì sao? Chỗ cuối cùng trong danh sách chỉ là một con mương. Mương bắt đầu từ cổng, ở chỗ cách cổng $x$ mét thì sâu $\frac1x$ mét: ở mét thứ $1$ sâu một mét, ở $0{,}1$ sâu mười mét, ở $0{,}01$ sâu một trăm mét. Qua khỏi cổng thì chỗ nào mép mương cũng liên tục. Nhưng ngay tại cổng thì $\frac1x$ không có giá trị, và gần cổng thì không bề rộng nào dùng được. Dải đầu tiên hẹp đến mấy cũng không có chỗ sâu nhất, nên chẳng tấm vải nào đủ dài. Bà Rood ghi bên cạnh: "không bán".
+
+::: {.verse}
+**Cái thùng của Oliver**
+
+| Vải thừa mỗi dải một phần,
+| cậu đem đẩy lại xếp dần vào nhau.
+| Mẩu này vừa hết ở đâu
+| là nơi mẩu kế bắt đầu nằm lên.
+|
+| Chia đôi từng dải bao lần,
+| thùng cao vẫn vậy, hẹp dần bề ngang.
+| Bậc kia có nhảy rõ ràng
+| cũng nằm gọn đáy, chẳng màng thùng thêm.
+|
+| Đồi lên rồi lại xuống mềm,
+| thêm thùng thứ nữa đặt bên cho vừa.
+| Gợn nhiều như thể hạt mưa
+| thì đo từng mẩu: mẩu thừa nào cao?
 :::
 
-Đến thứ Năm thì con dê đã biết tự mở cổng.
+## Con đường đã đi
 
-Đêm qua nó ăn mất một góc vải, nửa cây bút chì và hai chữ *chấp nhận* ở mép dưới tờ giao kèo. Lúa mạch trong bao đã mọc những sợi trắng mảnh. Còn trên cánh đồng, Alice cầm sợi dây đứng đó, giọng đã khản.
+![Hình 8. Hai lý do không cần đến nhau. Một lý do nhìn cả mép đất, một lý do xem từng mẩu, và cả hai đều thắng cược.](figs/08-vi.svg)
 
-"Tám mươi lăm!" cô gọi.
-
-"Chín mươi hai phẩy hai lăm," Oliver đáp từ ngoài đường. "Đúng."
-
-"Tám mươi bảy!"
-
-"Chín mươi lăm phẩy sáu chín. Cũng đúng." Cậu buông dây. "Alice này, mình còn định làm thế này bao nhiêu lần nữa?"
-
-Cô lội qua cỏ ướt quay về. "Giữa tám lăm và tám bảy còn tám sáu," cô nói. "Lúc nào cũng còn một chỗ nữa. Nó có thể nói thật với mình một nghìn lần, rồi đến chỗ thứ một nghìn lẻ một thì phình ra."
-
-"Vậy là không biết được."
-
-"Hỏi thì không biết được," Alice nói.
-
-Ô cửa sổ nhỏ trên lò bánh đang mở. Từ trong ấy vọng ra tiếng một bà thẩm phán đang đợi.
-
-## Mười mẩu vải
-
-"Này hai đứa," bà Ulsemm nói. "Khoan khôn ngoan tiếp đã. Vải của tôi là vải tốt đấy."
-
-Bà nói chỗ vải thừa. Ở mỗi dải trong mười dải, tấm vải của bà từng thò ra sau tấm ván của bác thư ký, về phía sông. Giờ ván đã dọn đi, còn bà Ulsemm thì cắt hết những chỗ thò ra, vì chuồng dê cũng cần rèm. Thế là trên cánh đồng có mười mẩu vải, mẩu nào cũng rộng mười mét, đúng bằng dải. Mẩu cạnh cổng dài một mét, mẩu sau ba mét, mẩu cuối cùng mười chín mét.
-
-"Cất vào chỗ nó không với tới," bà nói và nhìn con dê. "Tít cuối kia, cạnh hàng rào cao. Gọn trong một dải, cho ngay ngắn."
-
-Oliver ngắm mấy mẩu vải. Một tấm vải ướt mười mét nhân mười bảy đâu phải cái khăn tay, cậu không vác nổi. Nhưng cậu có thể nắm mép vải mà kéo trên cỏ, thẳng một mạch dọc theo đường. Nó không lại gần đường thêm, cũng không ra xa đường hơn.
-
-Mẩu của dải cuối cùng đã nằm sẵn ở đấy, từ mét 101 đến mét 120, tính từ mặt đường. Cậu kéo mẩu bên cạnh sang. Lúc nãy nó nằm từ 84 đến 101, giờ sang dải bên, nó vẫn nằm từ 84 đến 101. Mép trên của nó chạm mép dưới của mẩu kia.
-
-"May ghê," Oliver nói.
-
-Cậu kéo mẩu thứ ba. Nó vừa khít dưới mẩu thứ hai. Đến mẩu thứ bảy thì cậu không bảo là may nữa. Mẩu cuối cùng, dài một mét, cậu kéo suốt cả trăm mét đường. Nó chui vào đúng khe trống còn lại, như ngăn kéo chui vào tủ.
-
-![Hình 1. Oliver dọn vải. Mẩu nào cũng chỉ được kéo dọc theo đường, không lại gần, không ra xa. Trong dải cuối, chúng nằm chồng lên nhau như các ngăn kéo trong tủ.](figs/1-drawers.svg)
-
-Cậu đứng thở. Dải cuối trắng toát từ dưới lên trên, từ mét 20 đến mét 120, không hở chỗ nào, không chồng chỗ nào.
-
-"Ngay ngắn," bà Ulsemm nói. Bà không có lời khen nào cao hơn thế.
-
-"Mười nhân một trăm," Oliver nói. "Một nghìn. Đấy là khoảng ngờ. *Khoảng ngờ của mình* đang nằm kia kìa!"
-
-## Ai bảo cái tủ?
-
-Thế thì hay rồi, nhưng câu hỏi của bà thẩm phán vẫn còn nguyên. Vậy ta thử hỏi cách khác. Bạn nghĩ sao? Giả sử con sông chẳng theo quy tắc nào hết. Nó muốn lùi xa đường thế nào cũng được, lúc từ từ, lúc nhảy phắt một cái, chỉ có điều nó không bao giờ quay lại một bước. Khi ấy những mẩu nào sẽ khác đi? Còn cái tủ thì sao?
-
-"Em muốn biết vì sao không hở chỗ nào," Alice nói.
-
-Oliver ngồi xổm xuống chỗ hai mẩu gặp nhau. "Mẩu này dừng ở 84," cậu nói, "vì ở cọc 80 con sông cách đường 84 mét. Còn mẩu kia bắt đầu từ 84. Cũng vì cái cọc ấy." Cậu nhíu mày. "Cùng một cái cọc! Với dải này nó là đầu cuối, với dải sau nó là đầu trước. Thế nên ngăn này *phải* dừng đúng chỗ ngăn kia bắt đầu."
-
-"Ngăn thấp nhất bắt đầu từ hàng rào cạnh cổng. Ở 20."
-
-"Ngăn cao nhất dừng ở hàng rào cuối. Ở 120. Vậy là có một trăm mét ngăn kéo. Lúc nào cũng thế!" Cậu đứng dậy. Rồi cậu nói, chậm hơn nhiều: "Alice, anh có dùng quy tắc đâu."
-
-"Dùng ở đâu cơ?"
-
-"Chẳng ở đâu cả. Một, ba, năm, bảy, anh không cần số nào. Con sông mà làm khác thì ngăn kéo sẽ khác. Ngăn này dày lên, ngăn kia mỏng đi. Nhưng cái tủ thì vẫn thế!"
-
-Alice chưa tin. Cô nhìn dọc bờ sông như nhìn một con phố có nhà nuôi chó dữ. "Lỡ có chỗ dốc thì sao?" cô hỏi. "Anh đã thấy giữa hai cái cọc có gì đâu. Biết đâu có chỗ nó đâm thẳng ra như bức tường. Bốn mươi mét trong một bước. Thế là anh có một mẩu *khổng lồ*."
-
-"Thì ngăn ấy cao bốn mươi mét."
-
-"Em nói thế đấy!"
-
-"Và các ngăn khác chỉ còn sáu mươi để chia nhau," Oliver nói. "Nó dốc bao nhiêu cũng được, nó chỉ lấy bớt phần của các ngăn khác. Nó không thò ra ngoài tủ được, vì tủ hết ở hàng rào."
-
-Cô im một lúc rồi bật cười. "Vậy thì cầu thang cũng được," cô nói. "Một con sông có bậc! Phẳng, nhảy một cái, rồi lại phẳng. Ngăn kéo toàn là bước nhảy, và vẫn đủ một trăm mét."
-
-"Cho nên lúc nào cũng mười nghìn," Oliver nói. Cậu lôi cái túi bột ra, có danh sách hôm qua. "Đường dài một trăm, tủ cao một trăm. Anh cắt đường ra $n$ khúc thì tủ hẹp đi $n$ lần. Có thế thôi."
-
-$$\text{khoảng ngờ}\;=\;\frac{100}n\cdot(120-20)\;=\;\frac{10000}n$$
-
-## Một nhân chứng
-
-Họ phải hét lên cửa sổ hai lần, vì con dê cũng đang hét.
-
-"Tôi hiểu," bà thẩm phán nói. "Các cháu bảo rằng cánh đồng có diện tích, dù chẳng ai dặn con sông điều gì. Có đúng một số, và với cọc với dây thì muốn đến gần nó bao nhiêu cũng được. Vậy mà tôi cứ đinh ninh là có quy tắc mới có số." Nói ra câu ấy, bà chẳng dễ dàng gì. "Nhưng các cháu vẫn cần một điều. Con sông không được quay lại. Ai nói chắc với tôi điều ấy?"
-
-"Bọn cháu hỏi nó ở hai mươi mốt cái cọc rồi ạ," Oliver nói, nhưng nói bé thôi, vì đó không phải câu trả lời.
-
-"Tôi," bà Ulsemm nói.
-
-Bà không rời mắt khỏi tấm vải. "Bốn mươi năm," bà nói. "Tối nào tôi với con dê cũng đi dọc bờ sông, từ đầu này sang đầu kia, một tay vịn dây rào, nước ở bên trái. Chưa bao giờ tôi phải bước về phía đường một bước nào. Có chỗ bờ đi ra dốc lắm, tôi thở phì phò. Nhưng quay lại thì không. Con dê mà thấy thì biết ngay, hở ra là nó đòi về nhà."
-
-"Chấp nhận," bà thẩm phán nói. "Cánh đồng có đúng một diện tích. Còn *con số* trên giấy thì tôi dựa vào quy tắc, hai bên đã ưng quy tắc ấy rồi. Ai tìm được chỗ nào mà sợi dây nói khác thì cứ quay lại đây."
-
-"Tìm được thì tôi cho luôn con dê," bà Ulsemm nói.
-
-## Cái mũi trên tấm bản đồ cũ
-
-Bác thư ký tòa án cắp một cuộn giấy dưới nách. "Tôi không muốn làm phiền," bác nói. "Nhưng không phải lúc nào nó cũng chảy như thế. Đây là con sông trước trận lụt lớn."
-
-Bác trải cuộn giấy ra ghế. Trên tấm bản đồ cũ, con sông có một cái mũi. Đến mét 60 nó còn lùi xa đường, rồi nó vòng lại và quay về.
-
-| Số mét tính từ cổng | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Số mét ra đến sông, trước trận lụt | 20 | 27 | 45 | 70 | 95 | 113 | 120 | 116 | 103 | 81 | 50 |
-
-"Con này thì không vừa tủ của cháu đâu," bác nói, nghe như có phần hy vọng.
-
-Oliver lấy ngón tay cất sáu mẩu đầu. 7, 18, 25, 25, 18, 7. Chúng chồng lên nhau từ 20 đến 120, y như lúc nãy. Mẩu thứ bảy dài bốn mét, nằm từ 116 đến 120. "Trên ấy đầy rồi," cậu nói. Rồi cậu đặt nó ra cạnh tủ. Mẩu thứ tám chui vào dưới nó, rồi mẩu thứ chín, rồi mẩu thứ mười. "Phải có cái tủ thứ hai! Từ 120 xuống 50 là bảy mươi. Đi ra một trăm, đi về bảy mươi. Một trăm bảy mươi mét ngăn kéo, nhân mười. Khoảng ngờ là 1.700, còn với số dải gấp mười thì là 170. *Vừa* chứ ạ. Chỉ phải mua thêm một cái tủ."
-
-![Hình 2. Con sông trước trận lụt. Những mẩu xanh thuộc về đường đi ra, chúng lấp đầy một cột. Những mẩu đỏ thuộc về đường quay lại, chúng lấp đầy cột thứ hai.](figs/2-nose.svg)
-
-"Thế nó có một trăm cái mũi thì sao?" bác thư ký hỏi. "Hay nó cứ ngoằn ngoèo, càng lúc càng nhỏ, đếm mãi không hết? Con sông như thế thì cháu phải mua nhiều tủ lắm."
-
-"Thế thì cháu không xếp chồng nữa," Alice nói. "Cháu xếp cạnh nhau. Mẩu nào ở nguyên dải ấy, chỉ kéo xuống sát đường. Anh còn nhớ cái sườn núi có Tường Băng không? Một độ dài dây cho cả con đường. Nếu con sông không nhảy ở đâu cả thì có một bề rộng chung cho mọi dải, cắt theo nó thì không mẩu nào cao hơn từng này." Cô giơ ngón cái và ngón trỏ, cách nhau một gang. "Nó ngoằn ngoèo bao nhiêu lần cũng mặc. Tất cả chỗ vải thừa gộp lại chỉ là một đường viền dọc theo đường. Dài một trăm mét, và cao từng này."
-
-"Nếu bà thẩm phán muốn viền mỏng hơn thì sao?"
-
-"Thì mình lấy dải hẹp hơn ạ."
-
-"Xếp chồng được, nếu con sông chỉ đi một chiều," giáo sư Abel nói. "Hoặc xếp hàng được, nếu nó không bao giờ nhảy. Ai làm được một trong hai việc ấy thì có diện tích." Ông cầm sợi dây buộc dê và nhìn con sông khá lâu. "Có những đường mà cả hai việc đều không làm được."
-
-"Ở đâu ạ?" Oliver hỏi ngay.
-
-"Không phải ở đây," giáo sư nói, "và tôi mong là trước thứ Bảy thì chưa."
-
-::: {.play #guess-first}
-![](figs/play-still.svg)
-
-**Dọn vải.** Có ba con sông, một con là cầu thang. Bạn hãy đoán trước: chồng hết lên nhau thì được bao nhiêu mét ngăn kéo? Rồi bấm dọn. Sau đó lấy nhiều dải hơn. Cái tủ thay đổi ở chỗ nào, và chỗ nào thì không? Trên giấy thì bạn vẽ lên giấy kẻ ô một đường chỉ đi lên, rồi đẩy hết những ô nhỏ nằm giữa trong và ngoài vào cột cuối cùng.
-:::
+Danh sách đã xong, trên bàn có ba tờ hợp đồng. Vừa lúc ấy ông thợ làm bánh đi tới. Ông không muốn mua cả cánh đồng, ông chỉ muốn ba mươi mét đầu. Còn ông chủ cối xay thì muốn khu vườn, nhưng ông lại có một món nợ cũ với Sở Đường Bộ. Nếu cánh đồng bị cắt ra bán từng mảnh thì diện tích các mảnh cộng lại có bằng diện tích cả cánh đồng không? Và mảnh đất còn nợ thì diện tích là bao nhiêu?
 
 ## Bí mật toán học
 
-Một hàm chỉ đi lên, hoặc chỉ đi xuống, gọi là hàm **đơn điệu**. Dọc đường nó được phép đứng yên, và được phép nhảy. Ta cắt đoạn từ $a$ đến $b$ thành $n$ dải đều nhau, ở các chỗ $x_0=a, x_1,\dots,x_n=b$. Với một hàm đi lên, trong mỗi dải giá trị nhỏ nhất nằm ở đầu trái và giá trị lớn nhất nằm ở đầu phải. Vậy khoảng ngờ là
-
-$$
-\begin{aligned}
-U-L&=\frac{b-a}n\bigl(f(x_1)-f(x_0)+f(x_2)-f(x_1)+\dots+f(x_n)-f(x_{n-1})\bigr)\\
-&=\frac{b-a}n\bigl(f(b)-f(a)\bigr).
-\end{aligned}
-$$
-
-Mỗi giá trị ở giữa xuất hiện hai lần, một lần cộng và một lần trừ. Đó là những mép mà hai ngăn kéo chạm nhau. Chỉ còn lại giá trị đầu và giá trị cuối. Khi $n$ lớn thì khoảng ngờ nhỏ bao nhiêu cũng được, và theo trò chơi của bà thẩm phán thì hàm ấy có tích phân.
-
-> **Một đường chỉ đi lên hoặc chỉ đi xuống thì có tích phân.** Nó được phép có bao nhiêu bước nhảy cũng được, kể cả vô hạn.
+> **Hàm số đơn điệu.** Nếu $f$ không lúc nào giảm trên $[a;b]$, hoặc không lúc nào tăng trên đó, thì $f$ khả tích trên $[a;b]$. Với $n$ đoạn bằng nhau,
 >
-> **Một đường không có bước nhảy thì có tích phân.** Nói chính xác hơn: mọi hàm liên tục trên $[a,b]$, kể cả hai đầu, đều khả tích.
+> $$U(f,P_n)-L(f,P_n)=\frac{(b-a)\,|f(b)-f(a)|}n.$$
+>
+> **Hàm số liên tục.** Nếu $f$ liên tục trên đoạn $[a;b]$ thì $f$ khả tích trên $[a;b]$.
+>
+> **Lý do của điều thứ hai.** Cho $\varepsilon>0$. Có một số $\delta>0$ sao cho với mọi $x,y$ thuộc $[a;b]$
+>
+> $$|x-y|<\delta\quad\text{thì}\quad|f(x)-f(y)|<\frac\varepsilon{b-a}.$$
+>
+> Khi các đoạn bằng nhau và hẹp hơn $\delta$ thì mọi hiệu $M_k-m_k$ đều nhỏ hơn $\frac\varepsilon{b-a}$, vậy $U(f,P)-L(f,P)<\varepsilon$.
 
-Câu thứ hai là đường viền của Alice. Một hàm liên tục trên $[a,b]$ có một độ dài dây chung cho mọi chỗ. Vậy với mỗi $\varepsilon>0$ có một bề rộng dải sao cho *không* dải nào có giá trị lớn nhất và nhỏ nhất lệch nhau quá $\frac{\varepsilon}{b-a}$. Khi ấy khoảng ngờ không quá $\varepsilon$.
+Cách đọc các ký hiệu: $P_n$ là phân hoạch thành $n$ đoạn bằng nhau, $L$ và $U$ là tổng dưới và tổng trên của phân hoạch ấy. $m_k$ và $M_k$ là cận dưới đúng và cận trên đúng của $f$ trên đoạn thứ $k$. $\varepsilon$ là độ chênh được nói ra, $\delta$ là bề rộng để trả lời.
 
-Hai đầu là chuyện quan trọng. Hàm $\frac1x$ không có bước nhảy nào giữa 0 và 1, nhưng gần 0 thì nó lớn vượt mọi giới hạn. Không tấm vải nào đủ dài cho dải đầu tiên. Vì thế không có tổng trên, và không có tích phân kiểu này.
+Phần thứ hai dựa vào hai định lý của các chương trước, và ở đây ta tin chúng: hàm số liên tục trên một đoạn thì đạt giá trị nhỏ nhất và giá trị lớn nhất trên mỗi đoạn con, và hàm số ấy liên tục đều (định lý Heine và Cantor). Trường hợp đơn điệu không cần đến định lý nào trong hai định lý ấy.
 
-## Câu đố
+Còn nhiều hàm số khả tích khác nữa. Nếu $f$ bị chặn, chỉ có bước nhảy ở hữu hạn chỗ và liên tục ở những chỗ còn lại, ta cắm một cọc ở mỗi bên của từng bước nhảy, sát nhau đến mức mấy dải ấy hầu như không có diện tích. Ở phần còn lại thì $f$ liên tục. Vậy $f$ khả tích.
 
-1. Một con sông khác cách đường 30 mét ở cổng và 90 mét ở cuối, còn ở giữa nó không bao giờ quay lại. Đường dài 100 mét. Cần bao nhiêu dải đều nhau để chắc chắn khoảng ngờ dưới 10 mét vuông?
-2. Một cầu thang có vô hạn bậc. Từ $\frac12$ đến 1 nó cao 1, từ $\frac13$ đến $\frac12$ nó cao $\frac12$, từ $\frac14$ đến $\frac13$ nó cao $\frac13$, cứ thế mãi, còn ở 0 thì nó cao 0. Với mười dải đều nhau từ 0 đến 1, khoảng ngờ là bao nhiêu? Nó có tích phân không?
-3. Bác thư ký cắt con sông trên bản đồ cũ thành 20 dải. Khoảng ngờ là bao nhiêu? Và vì sao với 7 dải thì không dễ như thế?
+## Sổ tay của Alice
 
-::: answers
-**1.** Tủ cao 60 mét và rộng $\frac{100}n$. Vậy $\frac{6000}n$ phải nhỏ hơn 10, và 601 dải là đủ. **2.** Từ trái sang phải nó chỉ đi lên, từ 0 đến 1. Vậy tủ cao 1, rộng $\frac1{10}$, và khoảng ngờ là $\frac1{10}$. Với $n$ dải thì là $\frac1n$, cho nên có tích phân, bất kể từng ấy bậc. **3.** Mỗi dải rộng 5 mét, ngăn kéo gộp lại vẫn là 170 mét, nên khoảng ngờ là 850. Với 7 dải thì chóp mũi nằm *bên trong* một dải. Ở dải ấy con sông đi ra rồi lại quay về, nên không đầu nào cho giá trị lớn nhất, và phải đo thêm ở chóp mũi.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm số đơn điệu thì khả tích | Mọi mẩu thừa trong một thùng | Thắng cược mà không cần công thức |
+| Bước nhảy có thể vô hại | Cầu thang không có bậc đầu tiên | Gặp bước nhảy không phải sợ |
+| Đổi chiều hữu hạn lần | Mỗi lần lên hay xuống một thùng | Phần lớn các đường cong ta gặp |
+| Hàm số liên tục thì khả tích | Mẩu nào cũng thấp hơn một thanh | Đường cong có bao nhiêu gợn sóng cũng được |
+| Đoạn có cả hai đầu | Con mương không đáy ở cổng | Biết định lý dừng ở đâu |
+
+## Thử nghĩ xem
+
+1. Chiều sâu là $\sqrt x$ với $x$ từ $0$ đến $4$. Bao nhiêu dải bằng nhau thì phần còn ngờ bé hơn một phần nghìn?
+2. Một mép đất tăng, giảm rồi lại tăng, mỗi lần $5$ mét. Các thùng chồng lên nhau cao bao nhiêu, và với các dải rộng $w$ thì phần còn ngờ nhiều nhất là bao nhiêu?
+3. Con mương $\frac1x$ được cắt bỏ đoạn đầu và chỉ bán từ $0{,}01$ đến $1$. Bây giờ có thắng cược không?
+
+::: {.answers}
+**Lời giải.** 1. Chiều sâu tăng từ $0$ đến $2$, nên thùng có diện tích $2\cdot\frac4n=\frac8n$. Số này bé hơn $\frac1{1000}$ khi có hơn $8000$ dải. 2. Ba thùng cao $5$ mét thì được $15$ mét, và phần còn ngờ nhiều nhất là $15\,w$. Nếu một dải chứa chỗ đổi chiều thì mẩu thừa ở đó không cao hơn phần của dải ấy trong cả hai thùng cộng lại. 3. Có, và có đến hai lý do. Từ $0{,}01$ đến $1$ chiều sâu chỉ giảm, từ $100$ mét xuống $1$ mét. Và ở đó chiều sâu liên tục, kể cả tại hai đầu.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai kéo được một tấm vải ướt dài mười chín mét trên cỏ mà nó vẫn thẳng. Và bà Ulsemm không thể thề cho từng chỗ một. Bà bước một bước, rồi bước nữa, còn bờ sông làm gì dưới bàn chân thì bà không thấy. Rằng con sông *không bao giờ* quay lại là điều ta giả định, cũng như trước đây ta giả định cái quy tắc. Chỉ có điều lần này giả định ít hơn nhiều. Giả định càng ít thì càng ít chỗ để sai.
+**Cái thùng của Newton.** Trong quyển thứ nhất của bộ *Principia*, Isaac Newton vẽ một đường cong với những hình bình hành ở trong và ở ngoài, đáy bằng nhau. Trong Bổ đề II, ông cộng mọi phần chênh lệch giữa hình trong và hình ngoài, và được đúng một hình chữ nhật. Hình ấy rộng bằng một đáy và cao bằng tổng mọi chiều cao. Ông viết rằng khi bề rộng thu nhỏ mãi, hình chữ nhật này bé hơn mọi khoảng cho trước. Vì vậy cuối cùng hình ở trong, hình ở ngoài và hình cong nằm giữa trở thành bằng nhau. Trong Bổ đề III ông cho các đáy rộng hẹp khác nhau, và lấy đáy rộng nhất làm bề rộng của hình chữ nhật.
 
-## Trên bến tàu
-
-Tờ giao kèo được nối thêm mép dưới, và hai chữ *chấp nhận* được viết lại, lần này viết tít trên cao. Bà Ulsemm ngồi trên ghế. Bà giữ lại mẩu hẹp nhất trong mười mẩu, mẩu dài một mét, và cắt nó thành một dải ruy băng dài. Vừa cắt bà vừa hát.
-
-::: verse
-| Ngăn dày rồi lại ngăn thưa,
-| ngăn thì nhảy vọt, ngăn vừa nhích lên.
-| Ngăn dưới dừng, tiếp ngăn trên,
-| không chồng, không hở, đứng yên một hàng.
-|
-| Dốc cao, khúc khuỷu, chẳng màng,
-| hỏi chi quy tắc cho mang nhọc lòng.
-| Đầu sông rồi đến cuối sông,
-| cách nhau bao thước, tủ chồng bấy nhiêu.
-:::
-
-"Giờ đến tiền," bác thư ký nói. Bác mở két của thị trấn, nhìn vào, rồi đóng lại ngay cho khỏi gió lùa. "Có mười hai xu," bác nói. "Và một cái cúc."
-
-Tất cả im lặng. Đã gần trưa thứ Năm. Rồi sau hàng rào có ai đó hắng giọng. Ba người đứng đấy, mỗi người một túi tiền và một cái xẻng. Họ đã đứng đấy một lúc rồi, và không ai nhìn ai.
-
-"Chúng tôi góp lại thì đủ," người thứ nhất nói. "Nếu được chia nhau cánh đồng."
-
-"Tôi lấy khúc giữa," người thứ hai nói nhanh. "Khúc ấy rộng bao nhiêu?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Gọn trong một hình chữ nhật**
-
-Isaac Newton cũng có cái tủ ấy. Gần đầu cuốn *Principia* có một đường cong, với những ô nằm dưới nó và những ô vượt lên trên nó. Phần ở giữa là một dãy ô nhỏ rộng bằng nhau. Newton tưởng tượng đẩy chúng dồn lại. Ông viết rằng phần chênh lệch là "hình chữ nhật có đáy là một trong các đáy Kb và chiều cao là tổng các chiều cao Aa". Vì bề rộng của nó cứ nhỏ mãi, nó "trở nên nhỏ hơn bất kỳ diện tích nào cho trước". Ở bổ đề kế tiếp, các dải không rộng bằng nhau. Ông lấy một hình chữ nhật rộng bằng dải rộng nhất, và mọi thứ đều chui lọt.
-
-*Nguồn: I. Newton, Principia, quyển I, bổ đề II và III, bản dịch tiếng Anh của A. Motte, ấn bản 1846, Wikisource.*
-:::
-
-::: card
-**Thời nay cũng thế · Hôm nay bạn leo được bao nhiêu?**
-
-Sau một ngày trên núi, hai người bạn so điện thoại. Họ đi cạnh nhau, thế mà một người leo nhiều hơn tám mươi mét. Sao lại thế? Máy nào cũng ghi một đường của riêng nó, và đường nào cũng run run một chút. Tổng độ cao đã leo là một cái tủ, mỗi đoạn dốc lên là một ngăn. Vì thế chương trình phải quyết định đâu là dốc, đâu chỉ là run. Chẳng hạn dịch vụ thể thao Strava chỉ tính một đoạn leo khi nó kéo dài hơn 10 mét, hoặc hơn 2 mét nếu máy đo được áp suất không khí. Thế nên cùng một ngọn núi có thể cho hai con số.
-
-*Nguồn: Strava Help Center, "Elevation on Strava FAQs", 2026. Hai người bạn là do chúng tôi nghĩ ra.*
-:::
-
-::: links
-**Truyện sau:** 10.5, *Cánh đồng cắt ra đem bán*. Ba gia đình muốn ba khúc, và Oliver tìm ra diện tích khúc giữa mà không cần đo nó.
-
-**Quay lại:** 6.4, *Một sợi dây cho cả sườn núi*, vì đường viền của Alice. 4.3, *Hóa đơn của nhà hàng xóm*, vì những tổng tự thu gọn lại.
-
-**Bưu thiếp từ ga S24** (Precalculus): *"Oliver thân mến, chúng tôi bán cầu thang. Khách trả tiền theo chiều cao từ hầm lên mái, còn số bậc thì chúng tôi tặng. Chưa ai nhận ra rằng như thế giá lúc nào cũng bằng nhau. Edmund & Sons, chi nhánh Cầu Thang."*
-
-**Trong Math3 Handbook:** N1, mục 10.4, định lý `thm:monotone-integrable` và `thm:continuous-integrable`, ví dụ `ex:ri-infinitely-many-jumps` và `ex:ri-how-many-pieces`, chỗ dễ nhầm `pit:ri-continuity-needs-closed`.
-:::
+*Nguồn: I. Newton, "The Mathematical Principles of Natural Philosophy", bản dịch tiếng Anh của A. Motte, New York 1846, quyển I, phần I, trên Wikisource.*

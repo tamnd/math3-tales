@@ -1,55 +1,49 @@
-"""The numbers of N1 10.4: the waste of the cloth, pushed into one cupboard."""
-import runpy
+"""The numbers of tale 10.4: the Stair Meadow and its crate, a staircase without a first step, the garden with two crates and with low boxes."""
+import os
+import sys
 from fractions import Fraction as F
-from itertools import pairwise
-from math import pi, sin
-from pathlib import Path
 
-_m = runpy.run_path(str(Path(__file__).parent.parent/'01-ri-area'/'sums.py'), run_name='meadow')
-inside, outside, river, posts, TRUE, PRICE = (_m[k] for k in ('inside', 'outside', 'river', 'posts', 'TRUE', 'PRICE'))
-
-STEPS = ((13, 20), (37, 30), (62, 85), (88, 100), (101, 120))        # a bank with stairs: up to this place, this depth
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from meadow import equal, garden, inside, outside
 
 
 def stairs(x):
-    return next(d for end, d in STEPS if x < end)
+    """The Stair Meadow: 10 metres deep before 20, 25 metres before 45, then 40 metres."""
+    return 10 if x < 20 else 25 if x < 45 else 40
 
 
-def nose(x):
-    """The river before the flood: up to 120 at 60, then back to 50."""
-    return 20+100*sin(pi*x/120)**2 if x <= 60 else 120-70*((x-60)/40)**2
+def tiny(x):
+    """The staircase without a first step: 1/n between 1/(n + 1) and 1/n, and 0 at 0."""
+    return F(1, int(1 / F(x))) if x else F(0)
 
 
-def pieces(f, n, top=None):
-    """Lowest and highest place of the bank in each strip. The top of a hill may lie inside a strip."""
-    out = []
-    for k in range(n):
-        a, b = 100*k/n, 100*(k+1)/n
-        v = [f(a), f(b)]+([f(top)] if top is not None and a < top < b else [])
-        out.append((min(v), max(v)))
-    return out
+STAIRS = {n: (inside(equal(n, 0, 60), stairs), outside(equal(n, 0, 60), stairs)) for n in (6, 12, 60, 600)}
 
 
-def handbook_steps(x):
-    """1 on (1/2, 1], 1/2 on (1/3, 1/2], and so on, and 0 at 0."""
-    return F(0) if x == 0 else F(1, int(1/F(x)))
+def boxes(n):
+    """The heights between board and sheet in the garden for n equal strips."""
+    p = equal(n, 0, 60)
+    return [(9 if a <= 30 <= b else max(garden(a), garden(b))) - min(garden(a), garden(b)) for a, b in zip(p, p[1:], strict=False)]
 
 
 if __name__ == '__main__':
-    assert [river(b)-river(a) for a, b in pairwise(range(0, 101, 10))] == list(range(1, 20, 2)) and sum(range(1, 20, 2)) == 100
-    assert (river(80), river(90), river(100)) == (84, 101, 120) and [float(river(x)) for x in (85, 87)] == [92.25, 95.69]
-    for n in (5, 10, 20, 50, 100, 1000):
-        assert outside(posts(n))-inside(posts(n)) == F(100, n)*(120-20) == F(10000, n)
-        assert abs(sum(b-a for a, b in pieces(stairs, n))-100) < 1e-9
-    up = [int(nose(x)+.5) for x in range(0, 101, 10)]
-    assert up == [20, 27, 45, 70, 95, 113, 120, 116, 103, 81, 50]
-    d = [b-a for a, b in pairwise(up)]
-    assert d == [7, 18, 25, 25, 18, 7, -4, -13, -22, -31] and (sum(d[:6]), -sum(d[6:])) == (100, 70)
-    for n, doubt in ((5, 3400), (10, 1700), (20, 850), (100, 170)):
-        assert abs(sum(b-a for a, b in pieces(nose, n, 60))*100/n-doubt) < 1e-6
-    assert sum(b-a for a, b in pieces(nose, 7)) < 170-1 and all(60 % (100/n) == 0 for n in (5, 10, 20))
-    assert F(6000, 600) == 10 and F(6000, 601) < 10                                           # puzzle 1
-    assert [handbook_steps(F(p, 60)) for p in (60, 31, 30, 21, 20, 0)] == [1, 1, F(1, 2), F(1, 2), F(1, 3), 0]
-    for n in (10, 24, 100):                                                                   # puzzle 2
-        assert sum((handbook_steps(F(k+1, n))-handbook_steps(F(k, n)))/n for k in range(n)) == F(1, n)
+    assert [stairs(x) for x in range(0, 61, 10)] == [10, 10, 25, 25, 25, 40, 40]
+    assert STAIRS == {6: (1350, 1650), 12: (1425, 1575), 60: (1425, 1455), 600: (1425, 1428)}
+    assert 20 * 10 + 25 * 25 + 15 * 40 == 1425
+    for n in range(1, 130):
+        p = equal(n, 0, 60)
+        assert outside(p, stairs) - inside(p, stairs) == F(60 * 30, n)
+        q = equal(n, 0, 1)
+        assert outside(q, tiny) - inside(q, tiny) == F(1, n)
+        w = F(60, n)
+        assert sum(boxes(n)) * w <= 18 * w and max(boxes(n)) <= F(6, 10) * w
+    assert [tiny(F(1, k)) for k in (1, 2, 3, 10)] == [1, F(1, 2), F(1, 3), F(1, 10)] and tiny(F(2, 5)) == F(1, 2)
+    assert F(1800, 1801) < 1
+    # the garden, for a difference of one square metre
+    assert 18 * F(60, 1080) == 1 and F(6, 10) * F(1, 36) == F(1, 60) and 60 / F(1, 36) == 2160 and 60 * F(1, 60) == 1
+    assert sum(boxes(6)) * 10 == 180 and max(boxes(6)) == 5 and boxes(6) == [5, 3, 1, 1, 3, 5]
+    pts = [F(k, 3) for k in range(181)]
+    assert all(abs(garden(x) - garden(y)) <= F(6, 10) * abs(x - y) for x in pts[::4] for y in pts)
+    # the questions
+    assert F(4 * 2, 8000) == F(1, 1000) and 5 * 3 == 15
     print('ok')
