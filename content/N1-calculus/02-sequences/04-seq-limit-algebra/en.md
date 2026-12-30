@@ -7,11 +7,13 @@ by: "The landlady, with a clothes peg in her mouth"
 
 The landlady had tied the rope between the masts in the morning, and by noon there were twenty-three socks on it. They belonged to the two brass bands. Why the number was odd is a question that no harbour master could answer.
 
-The rope went from the mail boat to a second boat, which had taken half of the letters. Both boats still moved a little along the quay, each evening less than before. And here was the trouble. If the masts came too near to each other, the rope hung down and the socks went into the river. If they moved apart, there was a noise, and then all the socks went into the river.
+The rope went from the mail boat to a second boat, which had taken half of the letters. Both boats still moved a little along the quay, each evening less than before. And here was the trouble. If the masts came too near to each other, the rope hung too low and the socks went into the river. If they moved too far apart, the rope would break, and then all the socks would go into the river.
 
 "I don't care where the boats are," said the landlady. "I want to know what the rope does."
 
-![Figure 1. The washing line hangs between two boats. Its length is the distance from one mast to the other.](figs/01-en.svg)
+A rope always hangs a little, so it is slightly longer than the way from mast to mast. For the socks only this way counts. When this tale says "the rope", it means the **distance between the two masts**.
+
+![Figure 1. The washing line hangs between two boats. We measure the distance from one mast to the other.](figs/01-en.svg)
 
 The evenings are counted from the day of the rope. Palsev had written down both boats, in metres along the quay:
 
@@ -23,7 +25,7 @@ $$a_n=14+\frac2n,\qquad b_n=26-\frac3n.$$
 | Second boat | 23 | 24.5 | 25.4 | 25.7 | 25.97 |
 | Rope | 7 | 9.5 | 11 | 11.5 | 11.95 |
 
-The mail boat goes to 14, and the second boat goes to 26. The rope seems to go to $26-14=12$. But "seems" is a word from a table, and the landlady had wet socks before her eyes. Is it always so?
+The mail boat goes to 14, and the second boat goes to 26. The rope seems to go to $26-14=12$. The table shows five evenings. The landlady asked about all of them.
 
 ## Half for each boat
 
@@ -31,7 +33,7 @@ She was ready to play the bet of the inn. A rope of 12 metres may miss its lengt
 
 Alice did not calculate the rope. She went to each boat and asked for half: "Can you stay within 5 centimetres of your place?" Both boats have a limit, so both must answer. The mail boat misses its place by $\frac2n$, and this is less than 0.05 metres from evening 41 on. The second boat misses its place by $\frac3n$, and this is less than 0.05 from evening 61 on. In the last tale we learned to use the later of two days. From evening 61 on both promises hold.
 
-And then the rope is right too. In the worst case one mast is almost 5 centimetres off to one side, and the other is almost 5 centimetres off to the other side. Together this is still less than 10. It cannot get worse than that.
+And then the rope is right too. In the worst case one mast is almost 5 centimetres off to one side, and the other is almost 5 centimetres off to the other side. Together this is still less than 10.
 
 ![Figure 2. The two boats and the rope between them. When both masts are in their narrow bands, the length of the rope is almost fixed.](figs/02-en.svg)
 
@@ -39,7 +41,7 @@ If the landlady wants 1 centimetre, each boat gets half a centimetre. If she nam
 
 ![Figure 3. The allowed error is shared: half for each boat. From the later of the two days on, the rope holds what it promised.](figs/03-en.svg)
 
-If one calculates the rope itself, its error is $\frac5n$, and evening 51 is early enough. So Alice's way is not the sharpest. But it has a great advantage. It never used the formulas of the boats. It used only that each of them has a limit. So it is true for all pairs of boats, and we never have to do it again:
+If one calculates the rope itself, its error is $\frac5n$, and evening 51 is early enough. So Alice's way does not find the earliest evening. But it used only one thing, that each boat has a limit, and the special formulas do not matter. So it is true for all pairs of boats, and we never have to do it again:
 
 $$\lim(b_n-a_n)=\lim b_n-\lim a_n,\qquad\lim(a_n+b_n)=\lim a_n+\lim b_n.$$
 
@@ -51,7 +53,7 @@ With three boats, each gets a third. Only the number of boats must be fixed. If 
 | "Ten centimetres," said the socks,
 | "Is how much slack a line may get."
 | One boat lay east, one by the docks,
-| And neither wished the socks were wet.
+| And not a single sock was wet.
 |
 | "Then five for you, and five for me."
 | They kept their shares, and since that night
@@ -61,25 +63,27 @@ With three boats, each gets a third. Only the number of boats must be fixed. If 
 
 ## The tarpaulin
 
-Letters like water as little as socks do, so a tarpaulin was stretched over the mail on the second boat. It was a rectangle, and it was held by poles that were still being moved. In the end it would be 2 metres wide and 1.5 metres long, which makes 3 square metres. Today it was 2.3 metres wide and 1.7 metres long.
+Letters like water as little as socks do, so a tarpaulin was stretched over the mail on the second boat. It was a rectangle, and it was held by poles that were still being moved. In the end it would be 2 metres wide and 1.5 metres long, which makes 3 square metres. Today it was still too large, 2.3 metres wide and 1.7 metres long. In the pictures the width goes from left to right and the length from bottom to top.
 
 Oliver worked out the error in his head. The width was wrong by 0.3 and the length by 0.2, so the area was wrong by $0.3\cdot0.2=0.06$ square metres. This was almost nothing. Then he multiplied $2.3\cdot1.7=3.91$. The area was wrong by 0.91.
 
-Where does so much area come from? One has to draw it. When the tarpaulin gets longer and wider, two **strips** are added, and each of them is long.
+Where does so much area come from? One has to draw it. The tarpaulin of today sticks out over the one of the end by two **strips**, one at the top and one at the side.
 
-![Figure 4. The tarpaulin of today and the one of the end. The error is two long strips, and not the little corner of 0.06.](figs/04-en.svg)
+![Figure 4. The tarpaulin of today and the one of the end. The error is two long strips. The corner alone is only 0.06.](figs/04-en.svg)
 
-The strip at the upper edge is as wide as the tarpaulin of today and 0.2 high: $2.3\cdot0.2=0.46$. The strip at the side is as long as in the end and 0.3 wide: $1.5\cdot0.3=0.45$. Together they are 0.91. With letters this reads
+Strip 1, at the top, has the width 2.3 and the length 0.2. Strip 2, at the side, has the width 0.3 and the length 1.5. Now give the numbers letters. The width of today is $a_n=2.3$, and in the end it is $a=2$. The length of today is $b_n=1.7$, and in the end it is $b=1.5$. Then
 
-$$a_nb_n-ab=a_n(b_n-b)+b(a_n-a).$$
+$$a_nb_n-ab=a_n(b_n-b)+b(a_n-a),$$
 
-Now let $a_n$ go to $a$ and $b_n$ to $b$. Do both strips disappear? The second one has a fixed side $b$ and another side that shrinks to 0, so it does. The first one is more delicate. Its short side shrinks, but its long side $a_n$ changes from day to day. Could it grow so fast that the strip never gets smaller?
+$$3.91-3=2.3\cdot0.2+1.5\cdot0.3=0.46+0.45=0.91.$$
 
-Here the carpet from the last tale helps. A sequence with a limit is bounded, so $a_n$ stays below some fixed number, for ever. A strip that is never longer than 5 metres, and whose other side goes to 0, goes to 0 itself. So the area goes to the area:
+Now the poles are moved, so that $a_n$ goes to $a$ and $b_n$ goes to $b$. Do both strips disappear? Strip 2 has the fixed length $b$, and its width shrinks to 0, so it does. Strip 1 is more delicate. Its length shrinks to 0, but its width $a_n$ changes from day to day. Could the width grow so fast that the strip never gets smaller?
+
+Here the carpet from the last tale helps. A sequence with a limit is bounded, so $a_n$ stays below some fixed number for ever, for example below 5 metres. Then the area of strip 1 is at most 5 times its length. Whoever wants an area below 0.01 waits until the length is below $\frac{0.01}{5}=0.002$, and that day comes, because the length goes to 0. So the area of today goes to the area of the end:
 
 $$\lim(a_nb_n)=\lim a_n\cdot\lim b_n.$$
 
-Without the carpet it goes wrong. Take a strip that is $n$ metres long and $\frac1n$ metres wide. It gets as thin as you like, and its area is 1, each day.
+Without the carpet it goes wrong. Take a strip that is $n$ metres long and $\frac1n$ metres wide. It gets as thin as you like, and yet its area is 1 on each day.
 
 ![Figure 5. Strips that get thinner and longer. The width goes to 0, the length has no bound, and the area stays 1.](figs/05-en.svg)
 
@@ -91,17 +95,23 @@ But if the ladle shrinks towards nothing, the number of portions runs away. With
 
 ![Figure 6. How many portions 12 litres make. Near 0.5 litres the curve is calm. Near 0 it runs out of the picture.](figs/06-en.svg)
 
-So for a quotient there is a condition: the limit of the denominator must **not be 0**. Then it helps us by itself. If $b_n$ goes to 0.5, then from some day on it is nearer to 0.5 than 0.25, and so it is above 0.25. It keeps away from the dangerous place. From that day on the division is harmless, and
+The result of a division is called a **quotient**, and the number below the line is the **denominator**. For a quotient there is a condition: the limit of the denominator must **not be 0**. If $b_n$ goes to 0.5, then from some day on it is nearer to 0.5 than 0.25, and so it is above 0.25. From that day on the ladle keeps away from 0.
+
+Then a small error of the ladle makes only a small error in $\frac1{b_n}$, because
+
+$$\frac1{b_n}-\frac1{0.5}=\frac{0.5-b_n}{0.5\,b_n},$$
+
+and the denominator on the right stays above $0.5\cdot0.25=0.125$. So the error of $\frac1{b_n}$ is at most 8 times the error of the ladle, and it goes to 0 too. To divide by $b_n$ is to multiply by $\frac1{b_n}$, and products we can do already. This gives
 
 $$\lim\frac{a_n}{b_n}=\frac{\lim a_n}{\lim b_n},\qquad\text{if }\lim b_n\ne0.$$
 
 ## What one gets for it
 
-With these rules one can put the bet back on the wall for most of the day. Palsev had a row in her papers that looked bad:
+With these rules one seldom needs the bet itself. Palsev had a row in her papers that looked bad:
 
 $$c_n=\frac{3n^2+n}{n^2+5}.$$
 
-Top and bottom both grow without a carpet, so the rule for quotients cannot be used like this. Palsev divides both by $n^2$, which does not change the fraction:
+Top and bottom both grow above every bound, so the rule for quotients cannot be used like this. Palsev divides both by $n^2$, which does not change the fraction:
 
 $$c_n=\frac{3+\frac1n}{1+\frac5{n^2}}.$$
 
@@ -111,15 +121,15 @@ Now everything has a limit. The fraction $\frac1n$ goes to 0. So does $\frac5{n^
 |---|---|---|---|---|
 | $c_n$, rounded | 0.67 | 2.952 | 3.0085 | 3.001 |
 
-There was no $\varepsilon$ in this and no $N$. They are still there, but they are inside the rules, like the poles under a tarpaulin.
+There was no $\varepsilon$ in this and no $N$. We used them once, to prove the rules, and that is enough.
 
 ## The rules read in one direction
 
-Next morning both boats swung in the wake of a steamer. The mail boat jumped between 12 and 16, and the second boat between 24 and 28, in the same rhythm. Oliver looked at the socks. They hung quite still.
+In the next week a steamer came by each evening, and both boats swung in its wake. The mail boat jumped between 12 and 16, and the second boat between 24 and 28, in the same rhythm. Oliver looked at the rope. It was 12 metres each time.
 
 ![Figure 7. Both boats jump, and the rope is 12 metres long each time. The rope has a limit, and the boats have none.](figs/07-en.svg)
 
-So a rope at rest does not prove that the boats are at rest. The rule says: **if** both parts have a limit, the whole has one. It does not say anything about the other direction. Before one writes $\lim a_n+\lim b_n$, one must know that both limits exist, or one adds two things that are not there.
+So a rope at rest does not prove that the boats are at rest. The rule says: **if** both parts have a limit, the whole has one. It does not say anything about the other direction. Before one writes $\lim a_n+\lim b_n$, one must know that both limits exist. If they do not, this sum has no meaning.
 
 ## The road so far
 
@@ -139,6 +149,8 @@ In the evening the fog came down. It was so thick that Oliver could not see his 
 >
 > $$\frac{a_n}{b_n}\to\frac ab,\qquad\text{if }b\ne0\text{ and }b_n\ne0\text{ for all }n.$$
 
+The rule for $c\,a_n$ is the rule for products with one side that never changes. The words "$b_n\ne0$ for all $n$" are there because each quotient must make sense. If $b\ne0$, only finitely many $b_n$ can be 0, as with the ladle. One leaves these out, and the limit does not change.
+
 How to read the signs: $a_n\to a$ is the same as $\lim a_n=a$. The letter $a$ without a number below it is the limit, a fixed number. The sign $\ne$ is read "is not equal to".
 
 **Proof for the sum.** Let $\varepsilon>0$. From some $N_1$ on, $|a_n-a|<\frac\varepsilon2$. From some $N_2$ on, $|b_n-b|<\frac\varepsilon2$. From the larger of the two on,
@@ -149,7 +161,7 @@ $$|(a_n+b_n)-(a+b)|\le|a_n-a|+|b_n-b|<\frac\varepsilon2+\frac\varepsilon2=\varep
 
 $$|a_nb_n-ab|\le B\,|b_n-b|+|b|\,|a_n-a|.$$
 
-Ask the second sequence for the nearness $\frac{\varepsilon}{2B}$ and the first one for $\frac{\varepsilon}{2|b|+1}$. Then each strip is less than $\frac\varepsilon2$ from some day on.
+From some day on $|b_n-b|<\frac{\varepsilon}{2B}$ and $|a_n-a|<\frac{\varepsilon}{2|b|+1}$. Then each strip is less than $\frac\varepsilon2$. The $1$ below the line is only there because $b$ may be 0, and nobody can divide by 0.
 
 **The quotient.** It is enough to look at $\frac1{b_n}$, because $\frac{a_n}{b_n}=a_n\cdot\frac1{b_n}$. From some day on $|b_n|>\frac{|b|}2$, and then
 
@@ -165,7 +177,7 @@ The factor in front is a fixed number, so the whole goes to 0.
 | Limit of a product | Two strips at the edge of the tarpaulin | See where the error of a product is |
 | The carpet in the product | A strip of length $n$ and width $\frac1n$ | Know why both limits must exist |
 | Limit of a quotient | A ladle that must not shrink to nothing | Check the denominator first |
-| Divide by the highest power | $\frac{3+1/n}{1+5/n^2}$ | Turn a fraction that runs away into calm parts |
+| Divide by the highest power | $\frac{3+1/n}{1+5/n^2}$ | Get parts that have limits |
 | One direction only | Two boats that jump, and a quiet rope | Not to split a limit that has no parts |
 
 ## Think about it
@@ -180,6 +192,6 @@ The factor in front is a fixed number, so the whole goes to 0.
 
 ## History notes
 
-**A rich relative and a prize.** Simon Lhuilier was born in Geneva in 1750. A relative offered to leave him a large fortune if he would follow a career in the church. He refused, because he wanted to do mathematics. Later he was a tutor in Poland. In 1784 the Academy in Berlin asked for a clear theory of the infinite in mathematics, and Lhuilier won the prize. In his essay, printed in 1786, the rules for limits stand almost as in a textbook of today. There one also finds, on page 31, the sign "lim." with a full stop behind it.
+**A rich relative and a prize.** Simon Lhuilier was born in Geneva in 1750. A relative offered to leave him a large fortune if he would follow a career in the church. He refused, because he wanted to do mathematics. Later he was a tutor in Poland. In 1784 the Academy in Berlin asked for a clear theory of the infinite in mathematics, and Lhuilier won the prize. His essay was printed in 1786. In it one finds, on page 31, the sign "lim." with a full stop behind it.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Simon Antoine Jean Lhuilier", and J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics Archive, University of St Andrews.*

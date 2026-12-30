@@ -15,14 +15,14 @@ TEXT = {
                road=[('half an error', 'for each boat'), ('the later day', 'the rope is right'), ('two strips', 'the error of a product'),
                      ('a carpet', 'strips cannot grow'), ('no division by 0', 'keep the ladle big'), ('a boat in the fog', 'the next tale')]),
     'vi': dict(t1='Hai con thuyền với dây phơi giữa hai cột buồm', a='thuyền thư', b='thuyền thứ hai', line='sợi dây: rốt cuộc dài 12 mét', metres='mét dọc bờ kè',
-               t2='Hai thuyền nằm yên dần, và sợi dây ở giữa cũng vậy', evening='tối thứ', rope='sợi dây', m='mét', to='đi về',
-               t3='Hai thuyền chia nhau độ sai cho phép', whole='sợi dây: 10 cm', half='5 cm', ea='thuyền thư', eb='thuyền thứ hai', from41='từ tối 41', from61='từ tối 61', all61='sợi dây: từ tối 61',
-               t4='Tấm bạt với hai dải mép', end='lúc cuối cùng', top='dải 1', side='dải 2', area='diện tích', corner='riêng cái góc',
+               t2='Hai thuyền lắng dần, và sợi dây ở giữa cũng vậy', evening='tối thứ', rope='sợi dây', m='mét', to='đi về',
+               t3='Hai thuyền chia nhau sai số cho phép', whole='sợi dây: 10 cm', half='5 cm', ea='thuyền thư', eb='thuyền thứ hai', from41='từ tối 41', from61='từ tối 61', all61='sợi dây: từ tối 61',
+               t4='Tấm bạt với hai dải mép', end='khi đã căng xong', top='dải 1', side='dải 2', area='diện tích', corner='riêng cái góc',
                t5='Bốn dải có cùng diện tích', area1='diện tích 1', width='rộng', length='dài',
                t6='Số suất súp theo cỡ muôi', portions='số suất', litres='số lít trong một muôi',
                t7='Hai thuyền nhảy cùng một nhịp', always='12 mét',
                t8='Con đường của truyện 2.4',
-               road=[('nửa độ sai', 'cho mỗi thuyền'), ('ngày muộn hơn', 'sợi dây đã ổn'), ('hai dải mép', 'độ sai của tích'),
+               road=[('nửa sai số', 'cho mỗi thuyền'), ('ngày muộn hơn', 'sợi dây đã ổn'), ('hai dải mép', 'sai số của tích'),
                      ('tấm thảm', 'dải không dài mãi'), ('không chia cho 0', 'giữ muôi đủ lớn'), ('thuyền trong sương', 'truyện tiếp theo')]),
 }
 
@@ -61,10 +61,12 @@ def draw(lang, t, num):
 
     # 2: the chart
     s = Sheet(700, 370)
-    p = s.plane(56, 322, 38, (0, 14), (0, 28), step=40, unit_y=10, grid=False, names=('', t['m']), numbers=False)
+    p = s.plane(56, 502, 37, (0, 14), (12, 28), step=40, unit_y=15, grid=False, names=('', t['m']), numbers=False)
+    s.rect(0, 324, 700, 46, '#fff')
+    s.line(56, 322, 584, 322, GREY, 1.5)
     for v, colour, name, low, high in ((14, BLUE, t['a'], 13.5, 14.5), (26, ORANGE, t['b'], 25.5, 26.5)):
         x, y = p(0, high)
-        s.rect(x, y, 14 * 38, (high - low) * 10, colour, opacity=.2)
+        s.rect(x, y, 14 * 37, (high - low) * 15, colour, opacity=.4)
         s.line(*p(0, v), *p(14, v), colour, 1.5)
         s.text(46, p(0, v)[1] + 5, str(v), at='end', size=14, bold=True)
         s.text(p(14, 0)[0] + 10, p(0, v)[1] + 5, name, at='start', size=15)
@@ -157,7 +159,7 @@ def draw(lang, t, num):
         s.text(p(v, 0)[0], 317, num(v), size=14)
     s.text(p(.4, 0)[0], 340, t['litres'], size=15)
     s.curve([p(x / 400, SOUP * 400 / x) for x in range(38, 300)], BLUE, 3)
-    s.arrow(p(.095, 0)[0], p(0, 122)[1], p(.09, 0)[0], p(0, 138)[1], BLUE, 3)
+    s.arrow(p(.0935, 0)[0], p(0, 128.3)[1], p(.087, 0)[0], p(0, 137.9)[1], BLUE, 3)
     for v in (.4, .5):
         s.line(*p(v, 0), *p(v, SOUP / v), ORANGE, 2, '5 5')
         s.dot(*p(v, SOUP / v), ORANGE, 7)
