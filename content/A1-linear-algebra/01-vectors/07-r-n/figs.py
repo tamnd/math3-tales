@@ -16,11 +16,11 @@ TEXT = {
                 'The lists (4, 1, 2, 3), (6, 0, 1, 2) and (3, 2, 2, 5) are added to (13, 3, 5, 10)', 'Two arrows for Monday and Wednesday with an angle of 22 degrees', 'The angle between the diagonal and one edge is 45, 55, 60 and 84 degrees in 2, 3, 4 and 100 dimensions',
                 'Distances from the apple: with grams 70 to another apple and 61 to a lemon, with kilograms 5 and 61', 'Five steps: a list, the old rules, length and angle, units, a hyperplane']),
     'vi': dict(
-        c=';', d=',', sheet=['1. 138', '2. 34', '3. 4', '4. 1', '5. 26'], more='đến số 100', rows=['hàng 1', 'hàng 2'], key='0 là đen, 9 là trắng', days=['Thứ hai', 'Thứ ba', 'Thứ tư', 'cộng lại'],
+        c=';', d=',', sheet=['1. 138', '2. 34', '3. 4', '4. 1', '5. 26'], more='đến số 100', rows=['hàng 1', 'hàng 2'], key='0 là đen, 9 là trắng', days=['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'cộng lại'],
         goods=['táo', 'bánh mì', 'pho mát', 'sữa'], edge='cạnh', diagonal='đường chéo', dims='chiều', unit=['khối lượng tính bằng gam', 'khối lượng tính bằng kilôgam'], far='khoảng cách đến quả táo', fruit=['quả táo khác', 'quả chanh'],
         road=[('Danh sách', 'n số theo thứ tự'), ('Quy tắc cũ', 'tính theo từng chỗ'), ('Độ dài, góc', 'không cần hình vẽ'), ('Đơn vị đo', 'thế nào là gần?'), ('Siêu phẳng', 'một phương trình')],
         titles=['Oliver tìm sau ghế sô pha, nơi có con mèo, còn Alice và giáo sư đứng bên lò sưởi với tờ giấy dài đầy số', 'Mặt con mèo gồm 8 hàng, mỗi hàng 8 chấm, mỗi chấm một số từ 0 đến 9, và hai hàng đầu viết thành danh sách',
-                'Cộng ba bộ số (4; 1; 2; 3), (6; 0; 1; 2) và (3; 2; 2; 5) được (13; 3; 5; 10)', 'Hai mũi tên cho thứ hai và thứ tư, góc giữa chúng là 22 độ', 'Góc giữa đường chéo và một cạnh là 45, 55, 60 và 84 độ khi có 2, 3, 4 và 100 chiều',
+                'Cộng ba bộ số (4; 1; 2; 3), (6; 0; 1; 2) và (3; 2; 2; 5) được (13; 3; 5; 10)', 'Hai mũi tên cho thứ Hai và thứ Tư, góc giữa chúng là 22 độ', 'Góc giữa đường chéo và một cạnh là 45, 55, 60 và 84 độ khi có 2, 3, 4 và 100 chiều',
                 'Khoảng cách đến quả táo: theo gam là 70 với quả táo khác và 61 với quả chanh, theo kilôgam là 5 và 61', 'Năm bước: danh sách, quy tắc cũ, độ dài và góc, đơn vị đo, siêu phẳng']),
 }
 

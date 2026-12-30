@@ -83,7 +83,7 @@ Bạn cần một cây đèn pin, một cây bút chì và một bức tường 
 
 ![Hình 3. Cây bút nhìn từ trên xuống, ánh sáng chiếu từ phía dưới hình lên. Ở góc 60°, bóng còn một nửa.](figs/03-vi.svg)
 
-Phải đến 60° bóng mới còn một nửa. Trong 30° đầu tiên bóng ngắn đi chưa đến 2 xentimét, còn trong 30° cuối cùng nó ngắn đi 7 xentimét. Trên tường chỉ còn lại phần cây bút nằm dọc theo tường, và phần ấy bằng độ dài cây bút nhân với côsin. Đó là tích vô hướng của cây bút với một mũi tên dài 1 nằm dọc theo tường.
+Phải đến 60° bóng mới còn một nửa. Trong 30° đầu tiên bóng ngắn đi chưa đến 2 xentimét, còn trong 30° cuối cùng thì ngắn đi 7 xentimét. Trên tường chỉ còn lại phần cây bút nằm dọc theo tường, và phần ấy bằng độ dài cây bút nhân với côsin. Đó là tích vô hướng của cây bút với một mũi tên dài 1 nằm dọc theo tường.
 
 Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi nào của bất đẳng thức Cauchy-Schwarz đâu. Chỉ là bút ở gần đèn quá. Ánh sáng đèn pin tỏa rộng dần, không phải chỗ nào cũng vuông góc với tường, nên bóng to ra. Vì vậy đèn phải đặt xa, còn bút phải cầm sát tường.
 
@@ -98,10 +98,10 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 7. Oliver bảo: nếu $\mathbf u\cdot\mathbf v=\mathbf u\cdot\mathbf w$ và $\mathbf u$ khác $\mathbf 0$ thì rút gọn $\mathbf u$ đi, ta được $\mathbf v=\mathbf w$. Hãy thử với con đường $\mathbf u=(4;2)$, sợi dây $\mathbf v=(1;3)$ và cái bóng của sợi dây.
 8. Gốc tọa độ cách mặt phẳng $x+2y+2z=9$ bao xa? Điểm nào của mặt phẳng gần gốc tọa độ nhất?
 9. Ba mũi tên $(1;2;0)$, $(0;1;1)$ và $(1;3;1)$ có cùng nằm trong một mặt phẳng không? Tìm hai cách để biết.
-10. Một bức ảnh màu có 100 hàng, mỗi hàng 100 chấm. Mỗi chấm có ba con số đỏ, xanh lá, xanh lam, từ 0 đến 10. Bức ảnh nằm trong $\mathbb R^n$ nào? Có hai bức ảnh như thế giống hệt nhau, chỉ trừ một chấm: ở bức này nó màu trắng, ở bức kia nó tối đen. Khoảng cách giữa hai bức là bao nhiêu?
+10. Một bức ảnh màu có 100 hàng, mỗi hàng 100 chấm. Mỗi chấm có ba con số đỏ, xanh lá, xanh lam, từ 0 đến 10. Bức ảnh nằm trong $\mathbb R^n$ nào? Có hai bức ảnh như thế giống hệt nhau, chỉ trừ một chấm: ở bức này chấm ấy màu trắng, ở bức kia thì tối đen. Khoảng cách giữa hai bức là bao nhiêu?
 
 ::: {.answers}
-**Năm tấm thẻ.** Màu cam $(6;2;0)$ có nhiều cách pha, chẳng hạn 6 vạch đỏ và 2 vạch xanh lá, hoặc 4 vạch đỏ và 2 vạch vàng. Màu táo non $(3;6;0)$ không cần đến đèn đỏ: 3 vạch vàng và 3 vạch xanh lá là đủ. Màu tím $(5;0;9)$ không pha được chừng nào con mèo còn nằm trên đèn xanh lam, vì nó không thuộc bao tuyến tính của ba đèn còn lại. Màu xanh lá $(0;5;0)$ khi không có đèn xanh lá là chuyện khác. Nó thuộc bao tuyến tính, vì nó bằng $5\mathbf y-5\mathbf r$. Nhưng không núm vặn nào có vạch $-5$. Màu trắng $(9;9;9)$ cần mỗi đèn 9 vạch.
+**Năm tấm thẻ.** Màu cam $(6;2;0)$ có nhiều cách pha, chẳng hạn 6 vạch đỏ và 2 vạch xanh lá, hoặc 4 vạch đỏ và 2 vạch vàng. Màu táo non $(3;6;0)$ không cần đến đèn đỏ: 3 vạch vàng và 3 vạch xanh lá là đủ. Màu tím $(5;0;9)$ không pha được chừng nào con mèo còn nằm trên đèn xanh lam, vì màu ấy không thuộc không gian sinh của ba đèn còn lại. Màu xanh lá $(0;5;0)$ khi không có đèn xanh lá là chuyện khác. Màu ấy thuộc không gian sinh, vì bằng $5\mathbf y-5\mathbf r$. Nhưng không núm vặn nào có vạch $-5$. Màu trắng $(9;9;9)$ cần mỗi đèn 9 vạch.
 
 **Câu đố.** 1. Chuyến đi là $(3;4)$. Người ấy cách chỗ xuất phát $\sqrt{3^2+4^2}=5$ kilômét, và đã đi 7 kilômét.
 
@@ -109,7 +109,7 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 
 3. Vector là $(10;0;10)$, một màu tím hồng rất tươi, thường gọi là màu cánh sen. Phải cộng thêm $(0;10;0)$, tức là ánh sáng xanh lá.
 
-4. Có, vì $3\cdot4+4\cdot(-3)=0$. Vector $(4;-3)$ có độ dài 5, nên $(\tfrac45;-\tfrac35)$ có độ dài 1. Ngoài nó ra chỉ còn vector đối $(-\tfrac45;\tfrac35)$, vì trong mặt phẳng chỉ có một đường thẳng qua gốc tọa độ vuông góc với $(3;4)$.
+4. Có, vì $3\cdot4+4\cdot(-3)=0$. Vector $(4;-3)$ có độ dài 5, nên $(\tfrac45;-\tfrac35)$ có độ dài 1. Ngoài ra chỉ còn vector đối $(-\tfrac45;\tfrac35)$, vì trong mặt phẳng chỉ có một đường thẳng qua gốc tọa độ vuông góc với $(3;4)$.
 
 5. Nó đến $(2;3)+3\,(1;2)=(5;9)$. Nó không bao giờ đến $(20;38)$. Muốn thành phần thứ nhất bằng 20 thì phải đi 18 lần, mà khi ấy thành phần thứ hai là $3+36=39$.
 
@@ -119,9 +119,9 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 
 8. Vector pháp tuyến là $(1;2;2)$, dài $\sqrt{1+4+4}=3$. Khoảng cách là $9/3=3$. Từ gốc tọa độ đi theo vector pháp tuyến, ta đến điểm $(1;2;2)$, và $1+4+4=9$ cho biết điểm này nằm trong mặt phẳng.
 
-9. Có. Mũi tên thứ ba là tổng của hai mũi tên kia, nên nó thuộc bao tuyến tính của chúng. Cách thứ hai là tính tích hỗn tạp: $(1;2;0)\times(0;1;1)=(2;-1;1)$, rồi $(2;-1;1)\cdot(1;3;1)=2-3+1=0$. Cái hộp của ba mũi tên này dẹt.
+9. Có. Mũi tên thứ ba là tổng của hai mũi tên kia, nên thuộc không gian sinh của hai mũi tên ấy. Cách thứ hai là tính tích hỗn tạp: $(1;2;0)\times(0;1;1)=(2;-1;1)$, rồi $(2;-1;1)\cdot(1;3;1)=2-3+1=0$. Cái hộp của ba mũi tên này dẹt.
 
-10. Có $100\cdot100\cdot3=30.000$ con số, nên bức ảnh nằm trong $\mathbb R^{30000}$. Hiệu của hai bức ảnh bằng 0 ở mọi chỗ, trừ ba chỗ bằng 10. Vậy khoảng cách là $\sqrt{10^2+10^2+10^2}\approx17{,}3$.
+10. Có $100\cdot100\cdot3=30\,000$ con số, nên bức ảnh nằm trong $\mathbb R^{30000}$. Hiệu của hai bức ảnh bằng 0 ở mọi chỗ, trừ ba chỗ bằng 10. Vậy khoảng cách là $\sqrt{10^2+10^2+10^2}\approx17{,}3$.
 :::
 
 ## Sổ tay của cả chương
@@ -130,7 +130,7 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 |---|---|---|
 | Vector | Con thuyền cập vào bụi lau | Làm sao nói cùng lúc cả độ lớn lẫn hướng? |
 | Tổng và tích với một số | Hai người khổng lồ và một bức tượng | Hai mũi tên cùng tác động thì được gì? |
-| Tổ hợp tuyến tính và bao tuyến tính | Ba núm vặn và một tấm vải | Với những mũi tên đang có, ta đến được những đâu? |
+| Tổ hợp tuyến tính và không gian sinh | Ba núm vặn và một tấm vải | Với những mũi tên đang có, ta đến được những đâu? |
 | Các vector phụ thuộc tuyến tính | Chiếc đèn vàng | Có thể bỏ bớt mũi tên nào? |
 | Tích vô hướng | Cái bóng của sợi dây trên đường | Hai mũi tên hợp ý nhau đến mức nào? |
 | Đường thẳng và mặt phẳng | Mũi tên có đồng hồ, tờ giấy có cây bút dựng đứng | Vật dài vô tận thì ghi lại bằng cách nào? |
@@ -158,7 +158,7 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 
 ## Cánh cửa tiếp theo
 
-Buổi tối, Alice lấy ba lần mũi tên $\mathbf u=(2;1)$ cộng với hai lần mũi tên $\mathbf v=(1;3)$, và đến điểm $(8;9)$. Rồi cô xóa hết, chỉ chừa lại hai mũi tên ở gốc tọa độ và điểm cuối, và đưa tờ giấy cho Oliver. Khi biết kết quả pha trộn nằm ở đâu, có tìm lại được đã lấy bao nhiêu mỗi mũi tên không?
+Buổi tối, Alice lấy ba lần mũi tên $\mathbf u=(2;1)$ cộng với hai lần mũi tên $\mathbf v=(1;3)$, và đến điểm $(8;9)$. Rồi cô bé xóa hết, chỉ chừa lại hai mũi tên ở gốc tọa độ và điểm cuối, và đưa tờ giấy cho Oliver. Khi biết kết quả pha trộn nằm ở đâu, có tìm lại được đã lấy bao nhiêu mỗi mũi tên không?
 
 Oliver thử một và một, hai và hai, rồi ba và ba. Giáo sư Abel ngẩng lên khỏi cuốn sách. "Có khi được," ông nói. "Có khi được bằng nhiều cách. Cũng có khi chẳng có cách nào."
 

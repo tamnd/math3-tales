@@ -15,12 +15,12 @@ TEXT = {
                 'The arrow a, twice a, half of a and minus a on one straight line', 'The arrow w - a = (1, 2) goes from the tip of a to the tip of w',
                 'Five steps: a pull is an arrow, add entries, stretch, subtract, old rules']),
     'vi': dict(
-        c=';', sep='.', west='tây', east='đông', north='bắc', card='hơn 1.700', force='1.000', first='a trước, b sau', second='b trước, a sau', yes='trượt', no='đứng yên',
-        goal='1.700', scale='độ dài của tổng', wanted='tổng cần có: w', given='Boris: a', missing='Magnus: w − a', half='½a', twice='2a', turned='−a', nothing='0',
+        c=';', sep='', west='tây', east='đông', north='bắc', card='hơn 1700', force='1000', first='a trước, b sau', second='b trước, a sau', yes='trượt', no='đứng yên',
+        goal='1700', scale='độ dài của tổng', wanted='tổng cần có: w', given='Boris: a', missing='Magnus: w − a', half='½a', twice='2a', turned='−a', nothing='0',
         road=[('Lực kéo', 'là một mũi tên'), ('Cộng', 'theo từng thành phần'), ('Nhân với số', 'dài ra hay ngắn lại'), ('Trừ', 'tìm phần còn thiếu'), ('Quy tắc cũ', 'vì là những con số')],
         titles=['Magnus kéo tượng sang phía tây, Boris kéo sang phía đông, một con bồ câu ngủ trên mũ tượng',
                 'Mũi tên a = (3; 1) và b = (1; 2) nối theo hai thứ tự làm thành hình bình hành, đường chéo là a + b = (4; 3)',
-                'Hai lực 1.000 đặt ở các góc 0, 60, 90, 120 và 180 độ, mỗi tổng có một thanh chỉ độ dài và một vạch ở 1.700',
+                'Hai lực 1000 đặt ở các góc 0, 60, 90, 120 và 180 độ, mỗi tổng có một thanh chỉ độ dài và một vạch ở 1700',
                 'Mũi tên a, hai lần a, nửa a và trừ a trên cùng một đường thẳng', 'Mũi tên w - a = (1; 2) đi từ ngọn của a đến ngọn của w',
                 'Năm bước: lực kéo là mũi tên, cộng, nhân với số, trừ, quy tắc cũ']),
 }

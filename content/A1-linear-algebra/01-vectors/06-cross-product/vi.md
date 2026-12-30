@@ -47,7 +47,7 @@ Không có đinh vít, ta vẫn mang theo được quy tắc này. Hãy nắm b�
 
 Bây giờ thay vòng xoay bằng hai mũi tên trên mặt bàn. Từ cùng một điểm vẽ $\mathbf u=(2;0;0)$ và $\mathbf v=(1;3;0)$. Thành phần thứ ba là độ cao so với mặt bàn, ở đây bằng 0. Đi theo góc nhỏ từ $\mathbf u$ sang $\mathbf v$ là một vòng xoay ngược chiều kim đồng hồ. Vậy cặp mũi tên này có một hướng thứ ba, và hướng ấy đi lên.
 
-Ta tìm một mũi tên $\mathbf w=(w_1;w_2;w_3)$ vuông góc với cả hai. Hai mũi tên vuông góc khi tích vô hướng của chúng bằng 0. Với $\mathbf u$, ta được $2w_1=0$, nên $w_1=0$. Với $\mathbf v$, ta được $w_1+3w_2=0$, nên $w_2=0$. Chỉ còn lại $(0;0;w_3)$. Mũi tên ấy đứng thẳng trên mặt bàn. Nhưng nó vẫn có thể dài hay ngắn, chỉ lên hay chỉ xuống.
+Ta tìm một mũi tên $\mathbf w=(w_1;w_2;w_3)$ vuông góc với cả hai. Hai mũi tên vuông góc khi tích vô hướng của chúng bằng 0. Với $\mathbf u$, ta được $2w_1=0$, nên $w_1=0$. Với $\mathbf v$, ta được $w_1+3w_2=0$, nên $w_2=0$. Chỉ còn lại $(0;0;w_3)$. Mũi tên ấy đứng thẳng trên mặt bàn. Nhưng mũi tên vẫn có thể dài hay ngắn, chỉ lên hay chỉ xuống.
 
 ## Hai điều phải chọn
 
@@ -63,11 +63,11 @@ Nếu đi từ $\mathbf v$ sang $\mathbf u$, các ngón tay cuộn theo chiều 
 
 ## Cách tính
 
-Với những mũi tên không nằm phẳng trên bàn, ta có một công thức. Nó được lập ra để có đủ cả hai góc vuông:
+Với những mũi tên không nằm phẳng trên bàn, ta có một công thức. Người ta lập công thức này để có đủ cả hai góc vuông:
 
 $$\mathbf u\times\mathbf v=(u_2v_3-u_3v_2;\ \ u_3v_1-u_1v_3;\ \ u_1v_2-u_2v_1)$$
 
-Muốn tính thành phần nào của kết quả, hãy che thành phần ấy ở cả hai mũi tên rồi nhân chéo hai cặp còn lại. Riêng ở thành phần giữa, hai dấu đổi cho nhau. Alice thử với $(1;1;2)\times(2;0;0)$:
+Muốn tính thành phần nào của kết quả, hãy che thành phần ấy ở cả hai mũi tên rồi nhân chéo hai cặp còn lại. Riêng ở thành phần giữa, hai dấu đổi cho nhau. Cô bé Alice thử với $(1;1;2)\times(2;0;0)$:
 
 | Thành phần | Che đi | Phép tính | Kết quả |
 |---|---|---|---:|
@@ -81,7 +81,7 @@ Công thức cũng cho đúng độ dài. Bình phương ba thành phần rồi 
 
 $$\|\mathbf u\times\mathbf v\|^2=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2$$
 
-Ta bỏ qua phần sắp xếp. Nó dài nhưng không có mẹo gì. Nếu $\theta$ là góc giữa hai mũi tên thì $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. Vì vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2(1-\cos^2\theta)$. Đến đây ta cần **sin**. Trong tam giác vuông, côsin của một góc bằng cạnh kề chia cho cạnh huyền, còn sin bằng cạnh đối chia cho cạnh huyền. Theo định lý Pythagoras thì $\sin^2\theta+\cos^2\theta=1$. Góc lớn hơn 90° thì có sin bằng sin của góc bù với nó, và quy tắc trên vẫn đúng. Vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$, và độ dài của tích là $\|\mathbf u\|\,\|\mathbf v\|\sin\theta$. Tấm thảm có đáy $\|\mathbf u\|$ và chiều cao $\|\mathbf v\|\sin\theta$, mà tích của hai số này chính là diện tích của nó.
+Ta bỏ qua phần sắp xếp. Phần ấy dài nhưng không có mẹo gì. Nếu $\theta$ là góc giữa hai mũi tên thì $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. Vì vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2(1-\cos^2\theta)$. Đến đây ta cần **sin**. Trong tam giác vuông, côsin của một góc bằng cạnh kề chia cho cạnh huyền, còn sin bằng cạnh đối chia cho cạnh huyền. Theo định lý Pythagoras thì $\sin^2\theta+\cos^2\theta=1$. Góc lớn hơn 90° thì có sin bằng sin của góc bù, và quy tắc trên vẫn đúng. Vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$, và độ dài của tích là $\|\mathbf u\|\,\|\mathbf v\|\sin\theta$. Tấm thảm có đáy $\|\mathbf u\|$ và chiều cao $\|\mathbf v\|\sin\theta$, mà tích của hai số này chính là diện tích tấm thảm.
 
 Nếu hai mũi tên cùng phương, tấm thảm không còn bề ngang và tích là $\mathbf 0$. Phải như vậy thôi, vì hai mũi tên cùng phương không cho biết xoay về phía nào, và có rất nhiều hướng vuông góc với cả hai.
 
@@ -105,7 +105,7 @@ $$(\mathbf u\times\mathbf v)\cdot\mathbf w=(0;0;6)\cdot(1;1;2)=12$$
 
 Oliver định đi lấy giẻ lau thảm. Cậu chạy ra cửa và đẩy hết sức vào chỗ sát bản lề. Cánh cửa mở ra chậm rì như cửa trong một giấc mơ.
 
-Một lực làm cửa quay dễ hơn khi nó tác dụng ở xa bản lề. Đại lượng đo tác dụng làm quay ấy gọi là **mômen lực**, và nó cũng là một tích có hướng: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Ký hiệu $\boldsymbol\tau$ là chữ Hy Lạp, đọc là tô. Ở đây $\mathbf r$ đi từ bản lề đến bàn tay, còn $\mathbf F$ là lực của bàn tay. Lực đo bằng niutơn, viết tắt là N, và 10 niutơn xấp xỉ trọng lượng của một lít nước.
+Một lực làm cửa quay dễ hơn khi tác dụng ở xa bản lề. Đại lượng đo tác dụng làm quay ấy gọi là **mômen lực**, và đây cũng là một tích có hướng: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Ký hiệu $\boldsymbol\tau$ là chữ Hy Lạp, đọc là tô. Ở đây $\mathbf r$ đi từ bản lề đến bàn tay, còn $\mathbf F$ là lực của bàn tay. Lực đo bằng niutơn, viết tắt là N, và 10 niutơn xấp xỉ trọng lượng của một lít nước.
 
 | Tay đẩy ở đâu, theo hướng nào | Khoảng cách | Lực | Mômen lực (N·m) |
 |---|---:|---:|---:|
@@ -116,7 +116,7 @@ Một lực làm cửa quay dễ hơn khi nó tác dụng ở xa bản lề. Đ�
 
 ![Hình 6. Cánh cửa nhìn từ trên xuống. Tấm thảm giữa r và F cho biết mômen lực.](figs/06-vi.svg)
 
-Mômen lực là diện tích tấm thảm giữa $\mathbf r$ và $\mathbf F$. Sát bản lề thì tấm thảm hẹp, nên Oliver phải dùng lực gấp tám lần. Còn đẩy về phía bản lề thì hai mũi tên cùng phương, chẳng có gì quay cả. Thế bản thân mũi tên $\boldsymbol\tau$ thì sao? Nó nằm dọc theo bản lề, chỉ lên hoặc chỉ xuống, và cho biết cửa quay về bên nào. Lại đúng là chuyện chiếc đinh vít. Chuyển động quay diễn ra trong một mặt phẳng, và chỉ một mũi tên vuông góc với mặt phẳng ấy cũng đủ cho biết đó là mặt phẳng nào, quay theo chiều nào và mạnh đến đâu. Người ta tả chuyển động quay của bánh xe, con quay và các hành tinh theo cách này.
+Mômen lực là diện tích tấm thảm giữa $\mathbf r$ và $\mathbf F$. Sát bản lề thì tấm thảm hẹp, nên Oliver phải dùng lực gấp tám lần. Còn đẩy về phía bản lề thì hai mũi tên cùng phương, chẳng có gì quay cả. Thế bản thân mũi tên $\boldsymbol\tau$ thì sao? Mũi tên ấy nằm dọc theo bản lề, chỉ lên hoặc chỉ xuống, và cho biết cửa quay về bên nào. Lại đúng là chuyện chiếc đinh vít. Chuyển động quay diễn ra trong một mặt phẳng, và chỉ một mũi tên vuông góc với mặt phẳng ấy cũng đủ cho biết đó là mặt phẳng nào, quay theo chiều nào và mạnh đến đâu. Người ta tả chuyển động quay của bánh xe, con quay và các hành tinh theo cách này.
 
 ## Con đường đã đi
 
@@ -132,10 +132,10 @@ Sáu giờ, cái bàn lại đứng trên bốn chân. Người xoay vít lần 
 | Bàn tay phải cuộn lại,
 | Ngón cái chỉ đúng bên.
 |
-| Muốn biết nó dài mấy,
+| Muốn biết dài chừng mấy,
 | Đo diện tích thảm hoa.
 | Hai mũi mà cùng hướng
-| Thì số không hiện ra.
+| Còn đâu thảm, mèo ta?
 |
 | Đổi chỗ thì đổi dấu,
 | Dời ngoặc cũng sai luôn.
@@ -149,11 +149,11 @@ Phép nhân này sống trong không gian ba chiều. Trên một mặt giấy p
 
 > **Tích có hướng** của $\mathbf u$ và $\mathbf v$ trong $\mathbb R^3$: $\mathbf u\times\mathbf v=(u_2v_3-u_3v_2;\ u_3v_1-u_1v_3;\ u_1v_2-u_2v_1)$.
 >
-> **Hướng:** $\mathbf u\times\mathbf v$ vuông góc với cả $\mathbf u$ và $\mathbf v$. Nếu tích khác $\mathbf 0$, bàn tay phải cho biết nó chỉ về phía nào.
+> **Hướng:** $\mathbf u\times\mathbf v$ vuông góc với cả $\mathbf u$ và $\mathbf v$. Nếu tích khác $\mathbf 0$, bàn tay phải cho biết mũi tên chỉ về phía nào.
 >
 > **Độ dài:** $\|\mathbf u\times\mathbf v\|=\|\mathbf u\|\,\|\mathbf v\|\sin\theta$ là diện tích hình bình hành, trong đó $\theta$ là góc giữa $\mathbf u\neq\mathbf 0$ và $\mathbf v\neq\mathbf 0$.
 >
-> **Quy tắc:** $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. Tích bằng $\mathbf 0$ đúng khi một trong hai vector là bội của vector kia. Nói chung, $\mathbf u\times(\mathbf v\times\mathbf w)\neq(\mathbf u\times\mathbf v)\times\mathbf w$.
+> **Quy tắc:** $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. Tích bằng $\mathbf 0$ khi và chỉ khi một trong hai vector là bội của vector kia. Nói chung, $\mathbf u\times(\mathbf v\times\mathbf w)\neq(\mathbf u\times\mathbf v)\times\mathbf w$.
 >
 > **Tích hỗn tạp:** $(\mathbf u\times\mathbf v)\cdot\mathbf w$ là thể tích chiếc hộp của ba mũi tên, có kèm dấu.
 
@@ -181,7 +181,7 @@ Dấu nhân chéo × biến hai mũi tên thành một mũi tên, còn dấu ch�
 
 ## Ghi chú lịch sử
 
-**Câu hỏi mỗi buổi sáng.** Khoảng năm 1843, sáng nào các con của William Rowan Hamilton cũng hỏi ông một câu: "Bố ơi, bố nhân được các bộ ba chưa?" Ông đành trả lời rằng ông mới chỉ biết cộng và trừ chúng. Ngày 16 tháng 10 năm 1843, khi đi dạo dọc kênh Hoàng Gia ở Dublin, ông lại tìm ra phép nhân cho các bộ bốn số, và ông khắc nó lên đá của một cây cầu. Năm 1881, J. Willard Gibbs làm việc với hai phép nhân vector trong không gian. Phép thứ nhất cho một con số, ông gọi là tích thẳng. Phép thứ hai cho một mũi tên, ông gọi là tích lệch và viết bằng dấu nhân chéo. Đó là phép nhân trong truyện này, và nó đúng là nhân các bộ ba.
+**Câu hỏi mỗi buổi sáng.** Khoảng năm 1843, sáng nào các con của William Rowan Hamilton cũng hỏi ông một câu: "Bố ơi, bố nhân được các bộ ba chưa?" Ông đành trả lời rằng ông mới chỉ biết cộng và trừ chúng. Ngày 16 tháng 10 năm 1843, khi đi dạo dọc kênh Hoàng Gia ở Dublin, ông lại tìm ra phép nhân cho các bộ bốn số, và khắc công thức lên đá của một cây cầu. Năm 1881, J. Willard Gibbs làm việc với hai phép nhân vector trong không gian. Phép thứ nhất cho một con số, ông gọi là tích thẳng. Phép thứ hai cho một mũi tên, ông gọi là tích lệch và viết bằng dấu nhân chéo. Đó là phép nhân trong truyện này, và quả đúng là phép nhân các bộ ba.
 
 *Nguồn: MacTutor History of Mathematics, Đại học St Andrews, "Hamilton"; J. Miller, Earliest Uses of Symbols of Matrices and Vectors.*
 

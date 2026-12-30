@@ -18,7 +18,7 @@ TEXT = {
     'vi': dict(
         c=';', sheet='tấm vải trắng', lamps=['đỏ', 'xanh lá', 'xanh lam'], yellow='vàng', recipe=['7 phần đỏ', '3 phần xanh lá', '9 phần xanh lam'], sky='trời chiều hôm qua', made=['cam', 'vàng chanh', 'xanh táo non'],
         never='tím: không pha được', plane='mọi màu pha từ đỏ và xanh lá', right='phải', up='lên', start='gốc tọa độ', lost='không đến được', netu='3 bước u', netv='2 bước v',
-        road=[('Những chiếc đèn', 'ba vector'), ('Núm vặn', 'các hệ số'), ('Màu pha ra', 'tổ hợp tuyến tính'), ('Có đèn thừa?', 'vàng = đỏ + xanh lá'), ('Mọi màu', 'bao tuyến tính')],
+        road=[('Những chiếc đèn', 'ba vector'), ('Núm vặn', 'các hệ số'), ('Màu pha ra', 'tổ hợp tuyến tính'), ('Có đèn thừa?', 'vàng = đỏ + xanh lá'), ('Mọi màu', 'không gian sinh')],
         titles=['Ba chiếc đèn có núm vặn chiếu lên một tấm vải trắng, chỗ các vùng sáng chồng lên nhau thì ánh sáng cộng lại', 'Bảy phần đỏ, ba phần xanh lá và chín phần xanh lam cho màu trời chiều (7; 3; 9)',
                 'Con mèo đen nằm trên đèn xanh lam, bên cạnh có một đèn vàng, và không pha được màu tím',
                 'Các mũi tên đỏ, xanh lá và vàng nằm trong một mặt phẳng, mũi tên xanh lam dựng đứng trên mặt phẳng ấy', 'Tấm lưới xiên của hai mũi tên (2; 1) và (1; 3), với đường đi đến (8; 9)',

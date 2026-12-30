@@ -5,7 +5,7 @@ form: 2
 
 Về đến Làng Mái Đỏ thì Sông Dài đã đi xa lắm rồi, nên sông thấy chẳng việc gì phải vội ở quãng cuối cùng. Nước lững lờ qua ngọn hải đăng trắng, qua bến thuyền cũ bằng gỗ, rồi hòa vào biển.
 
-Trên bến, giáo sư Abel ngồi câu. Sáng nào ông cũng ra đấy câu cá, và chưa từng làm phiền một con cá nào. Mùa hè năm ấy nhà ông có hai người khách nhỏ. Oliver nhanh nhẹn, tốt bụng, lúc nào cũng tự tin, và thường trả lời trước khi người ta hỏi xong. Alice bé hơn, chậm rãi hơn, chuyện gì chưa hiểu thì cô vẽ ra cho đến khi hiểu. Tấm bản đồ treo trong phòng làm việc của giáo sư ghi rằng vùng quê quanh làng tên là Xứ sở của những mũi tên. Ngay hôm đầu tiên hai anh em đã đi lùng khắp nơi, và tìm được mười một con gà, không có mũi tên nào.
+Trên bến, giáo sư Abel ngồi câu. Sáng nào ông cũng ra đấy câu cá, và chưa từng làm phiền một con cá nào. Mùa hè năm ấy nhà ông có hai người khách nhỏ. Oliver nhanh nhẹn, tốt bụng, lúc nào cũng tự tin, và thường trả lời trước khi người ta hỏi xong. Alice bé hơn, chậm rãi hơn, chuyện gì chưa hiểu thì cô bé vẽ ra cho đến khi hiểu. Tấm bản đồ treo trong phòng làm việc của giáo sư ghi rằng vùng quê quanh làng tên là Xứ sở của những mũi tên. Ngay hôm đầu tiên hai bạn đã đi lùng khắp nơi, và tìm được mười một con gà, không có mũi tên nào.
 
 "Cả buổi sáng hai cháu đi giữa chúng đấy thôi," giáo sư bảo. "Gió là một mũi tên, dòng sông là một mũi tên nữa."
 
@@ -63,7 +63,7 @@ Alice chỉ cần xem một giây của chuyến đi, vì mọi giây khác đ�
 
 $$\mathbf v=(1;\ 2)$$
 
-Đây là một **vector**. Hai số $1$ và $2$ là các **thành phần** của vector. Chữ $\mathbf v$ in đậm để không ai nhầm nó với một con số. Khi viết tay, và trong sách giáo khoa phổ thông, người ta đặt một mũi tên nhỏ trên đầu: $\vec v$.
+Đây là một **vector**. Hai số $1$ và $2$ là các **thành phần** của vector. Chữ $\mathbf v$ in đậm để không ai nhầm vector với một con số. Khi viết tay, và trong sách giáo khoa phổ thông, người ta đặt một mũi tên nhỏ trên đầu: $\vec v$.
 
 ![Hình 3. Một giây của con thuyền, vẽ thành mũi tên và viết thành danh sách.](figs/03-vi.svg)
 
@@ -83,7 +83,7 @@ Con thuyền thứ hai qua sông thì chậm mà trôi dọc sông thì nhanh, s
 
 ## Mũi tên không có địa chỉ
 
-Ra đến giữa sông, con thuyền vẫn làm đúng như lúc mới rời bến: mỗi giây sang đông 1 mét, lên bắc 2 mét. Mũi tên vẫn là mũi tên ấy, dù bắt đầu từ một chỗ khác. Vector cho biết đi bao xa và theo hướng nào, chứ không cho biết đi từ đâu. Vì thế ta có thể trượt mũi tên đến bất cứ chỗ nào trên giấy. Miễn là không xoay, không kéo dài, không làm ngắn, thì đó vẫn là cùng một vector.
+Ra đến giữa sông, con thuyền vẫn làm đúng như lúc mới rời bến: mỗi giây sang đông 1 mét, lên bắc 2 mét. Mũi tên vẫn là mũi tên ấy, dù bắt đầu từ một chỗ khác. Vector cho biết đi bao xa và theo hướng nào, chứ không cho biết đi từ đâu. Vì thế ta có thể trượt mũi tên đến bất cứ chỗ nào trên giấy. Miễn là không xoay, không kéo giãn, không làm ngắn, thì đó vẫn là cùng một vector.
 
 ![Hình 5. Một vector vẽ ở ba chỗ. Cả ba mũi tên đều là danh sách (1; 2).](figs/05-vi.svg)
 
@@ -99,13 +99,13 @@ Làm như thế với cây sồi ở $(0;100)$ và bụi lau ở $(50;100)$, ta 
 
 ## Con thuyền đi nhanh bao nhiêu?
 
-Hai mét nhờ mái chèo, một mét nhờ dòng sông, vậy mỗi giây đi được ba mét, Oliver nghĩ. Cậu thích con số này vì nó lớn hơn con số cũ. Nhưng hai mét kia và một mét này không cùng hướng. Chúng là hai cạnh góc vuông của một tam giác vuông, còn mũi tên là cạnh huyền. Theo định lý Pythagoras, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Vậy
+Hai mét nhờ mái chèo, một mét nhờ dòng sông, vậy mỗi giây đi được ba mét, Oliver nghĩ. Cậu thích con số này vì lớn hơn con số cũ. Nhưng hai mét kia và một mét này không cùng hướng. Chúng là hai cạnh góc vuông của một tam giác vuông, còn mũi tên là cạnh huyền. Theo định lý Pythagoras, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Vậy
 
 $$\|\mathbf v\|=\sqrt{1^2+2^2}=\sqrt5\approx2{,}24$$
 
 ![Hình 7. Độ dài của mũi tên là cạnh huyền của một tam giác vuông.](figs/07-vi.svg)
 
-Hai vạch đôi ở hai bên chỉ **độ dài** của vector. Sách giáo khoa phổ thông viết là $|\vec v|$. Con thuyền đi được khoảng $2{,}24$ mét mỗi giây. Trong $50$ giây, nó đi được $111{,}8$ mét, đúng bằng chiều dài đường thẳng trong Hình 1.
+Hai vạch đôi ở hai bên chỉ **độ dài** của vector. Sách giáo khoa phổ thông viết là $|\vec v|$. Con thuyền đi được khoảng $2{,}24$ mét mỗi giây. Trong $50$ giây, thuyền đi được $111{,}8$ mét, đúng bằng chiều dài đường thẳng trong Hình 1.
 
 Một con số đứng riêng như $2{,}24$ gọi là một **vô hướng**. Độ ấm của nước sông là một vô hướng, vì cái ấm không chỉ về phía nào cả. Chuyển động của con thuyền thì cần một vector.
 
@@ -127,7 +127,7 @@ Người đi tìm một vật trôi trên biển cần hai mũi tên, một cho 
 | Một chuyến đi bộ trong phố | Số dãy nhà sang phía đông | Số dãy nhà lên phía bắc |
 | Cú đẩy một chiếc tủ | Lực sang bên phải | Lực vào phía trong |
 
-Vậy con thuyền đi về đâu? Mỗi giây nó đi thêm $(1;2)$, nên sau $t$ giây nó ở điểm $(t;2t)$. Bến và cây sồi có cùng số thứ nhất là $0$. Muốn đến đúng cây sồi, thành phần thứ nhất của con thuyền phải bằng $0$. Oliver phải chếch mũi thuyền sang phía tây một chút, để mỗi giây mái chèo trả lại đúng một mét mà dòng sông lấy đi. Cậu sẽ cần nhiều hơn 50 giây, vì lúc ấy mái chèo phải làm hai việc.
+Vậy con thuyền đi về đâu? Mỗi giây thuyền đi thêm $(1;2)$, nên sau $t$ giây thuyền ở điểm $(t;2t)$. Bến và cây sồi có cùng số thứ nhất là $0$. Muốn đến đúng cây sồi, thành phần thứ nhất của con thuyền phải bằng $0$. Oliver phải chếch mũi thuyền sang phía tây một chút, để mỗi giây mái chèo trả lại đúng một mét mà dòng sông lấy đi. Cậu sẽ cần nhiều hơn 50 giây, vì lúc ấy mái chèo phải làm hai việc.
 
 "Giá mà cháu biết về vector từ trước," Oliver nói, "thì cháu vẫn còn đủ hai chiếc giày."
 
@@ -154,7 +154,7 @@ Buổi tối, chiếc giày còn lại nằm hong bên bếp lửa. Alice mở m
 | Khai căn tổng ấy, tỏ tường gần xa.
 :::
 
-Cô chưa viết xong câu cuối thì ngoài quảng trường có tiếng quát. Hai người khổng lồ đang cùng kéo một bức tượng. Mỗi người kéo với một lực 1.000, và họ cãi nhau xem 1.000 với 1.000 là bao nhiêu. Đáng lẽ phải là 2.000. Nhưng cộng hai mũi tên thì được gì?
+Cô chưa viết xong câu cuối thì ngoài quảng trường có tiếng quát. Hai người khổng lồ đang cùng kéo một bức tượng. Mỗi người kéo với một lực 1000, và họ cãi nhau xem 1000 với 1000 là bao nhiêu. Đáng lẽ phải là 2000. Nhưng cộng hai mũi tên thì được gì?
 
 ## Bí mật toán học
 
@@ -191,10 +191,10 @@ Ký hiệu $\mathbb R$ chỉ tập hợp số thực, tức là mọi số trên
 
 ## Ghi chú lịch sử
 
-**Kẻ mang đi.** Chữ "vector" bắt nguồn từ một động từ Latin nghĩa là "mang, chở". Chữ "vehicle", nghĩa là xe cộ trong tiếng Anh, cũng từ đó mà ra. Năm 1704, từ điển *Lexicon Technicum* của John Harris dùng chữ này trong thiên văn: đó là đường nối mà nhờ nó, hành tinh trông như được mang đi vòng quanh tâm. William Rowan Hamilton cho chữ ấy một đời sống mới trong toán học. Hai chữ "vector" và "scalar" (vô hướng) có trong bài viết về quaternion mà ông trình bày ở Viện Hàn lâm Hoàng gia Ireland tháng 11 năm 1844. Cái tên ấy rất hợp với dòng sông của chúng ta: mỗi giây, mũi tên $(1;2)$ lại mang Oliver từ điểm này sang điểm kế tiếp.
+**Kẻ mang đi.** Chữ "vector" bắt nguồn từ một động từ Latin nghĩa là "mang, chở". Chữ "vehicle", nghĩa là xe cộ trong tiếng Anh, cũng từ đó mà ra. Năm 1704, từ điển *Lexicon Technicum* của John Harris dùng chữ này trong thiên văn: đó là đường nối dường như mang hành tinh đi vòng quanh tâm. William Rowan Hamilton cho chữ ấy một đời sống mới trong toán học. Hai chữ "vector" và "scalar" (vô hướng) có trong bài viết về quaternion mà ông trình bày ở Viện Hàn lâm Hoàng gia Ireland tháng 11 năm 1844. Cái tên ấy rất hợp với dòng sông của chúng ta: mỗi giây, mũi tên $(1;2)$ lại mang Oliver từ điểm này sang điểm kế tiếp.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (V)", MacTutor, Đại học St Andrews.*
 
-**Những con vịt không biết chèo.** Ngày 10 tháng 1 năm 1992, một thùng hàng chứa 28.800 con rùa, vịt, hải ly và ếch bằng nhựa rơi xuống giữa Thái Bình Dương. Tháng 8 và tháng 9 năm ấy, hàng trăm con dạt vào bờ gần Sitka, bang Alaska, sau khi trôi 2.200 dặm, tức khoảng 3.500 kilômét. Curtis Ebbesmeyer thu thập tin báo của những người nhặt được chúng trên bãi biển. Một mô hình máy tính về các dòng hải lưu cho kết quả khớp với những nơi ấy. Đồ chơi không có mái chèo, nên chúng chỉ cho thấy chuyển động thứ hai trong truyện này, chuyển động của dòng nước.
+**Những con vịt không biết chèo.** Ngày 10 tháng 1 năm 1992, một thùng hàng chứa $28\,800$ con rùa, vịt, hải ly và ếch bằng nhựa rơi xuống giữa Thái Bình Dương. Tháng 8 và tháng 9 năm ấy, hàng trăm con dạt vào bờ gần Sitka, bang Alaska, sau khi trôi 2200 dặm, tức khoảng 3500 kilômét. Curtis Ebbesmeyer thu thập tin báo của những người nhặt được chúng trên bãi biển. Một mô hình máy tính về các dòng hải lưu cho kết quả khớp với những nơi ấy. Đồ chơi không có mái chèo, nên chúng chỉ cho thấy chuyển động thứ hai trong truyện này, chuyển động của dòng nước.
 
 *Nguồn: C. C. Ebbesmeyer, "Beachcombing Science from Bath Toys", Beachcombers' Alert.*

@@ -3,7 +3,7 @@ title: Những con đường gặp nhau trên trời
 form: 2
 ---
 
-Oliver đội một cái nồi trên đầu, vì hai chiếc máy bay sắp rơi xuống làng. Cậu đã thấy hai vệt trắng lao về phía nhau ngay trên ống khói. Thế là cậu chạy lên đài quan sát trên đồi phía bắc, đầu đội nồi, tay cầm ô. Alice ôm sổ chạy theo sau, còn giáo sư Abel thì đi bộ, vì ông cũng đã nhìn hai vệt trắng ấy.
+Oliver đội một cái nồi trên đầu, vì hai chiếc máy bay sắp rơi xuống làng. Cậu đã thấy hai vệt trắng lao về phía nhau ngay trên ống khói. Thế là cậu chạy lên đài quan sát trên đồi phía bắc, đầu đội nồi, tay cầm ô. Cô bé Alice ôm sổ chạy theo sau, còn giáo sư Abel thì đi bộ, vì ông cũng đã nhìn hai vệt trắng ấy.
 
 Lên đến đỉnh đồi, Oliver trèo lên một gốc cây cụt, vung ô lên trời. "Họ sắp đâm vào nhau rồi!" cậu hét. Hai vệt trắng cắt qua nhau. Chẳng có gì rơi xuống, trừ một giọt nước mưa nằm trong nếp ô từ hồi tháng Tư.
 
@@ -36,11 +36,11 @@ Hai con đường cắt nhau trên mặt đất thì có ngã tư. Hai đường
 
 $$A:\ (0;0;9)+t\,(12;5;0)\qquad\qquad B:\ (9;-26;10)+t\,(5;12;0)$$
 
-Trong mỗi dòng, bộ số thứ nhất là một **điểm**. Nó cho biết máy bay ở đâu vào lúc 0 phút. Bộ số thứ hai là một vector, gọi là **vector chỉ phương**. Nó cho biết mỗi phút phải cộng thêm bao nhiêu. Sau $t$ phút, máy bay đã đi bước dời ấy $t$ lần. Cho $t$ chạy qua mọi số thực, cả tới lẫn lui, ta được mọi điểm của đường thẳng. Vậy một đường thẳng không có điểm cuối chỉ cần một điểm và một mũi tên:
+Trong mỗi dòng, bộ số thứ nhất là một **điểm**. Điểm ấy cho biết máy bay ở đâu vào lúc 0 phút. Bộ số thứ hai là một vector, gọi là **vector chỉ phương**. Vector ấy cho biết mỗi phút phải cộng thêm bao nhiêu. Sau $t$ phút, máy bay đã đi bước dời ấy $t$ lần. Cho $t$ chạy qua mọi số thực, cả tới lẫn lui, ta được mọi điểm của đường thẳng. Vậy một đường thẳng không có điểm cuối chỉ cần một điểm và một mũi tên:
 
 $$\mathbf x=\mathbf p+t\,\mathbf v,\qquad \mathbf v\neq\mathbf 0$$
 
-Mũi tên ấy không được là $\mathbf 0$, vì khi đó máy bay sẽ đứng yên một chỗ mãi mãi, và ta chỉ có một điểm chứ không có đường thẳng. Số $t$ gọi là **tham số**. Ở đây nó là chiếc đồng hồ.
+Mũi tên ấy không được là $\mathbf 0$, vì khi đó máy bay sẽ đứng yên một chỗ mãi mãi, và ta chỉ có một điểm chứ không có đường thẳng. Số $t$ gọi là **tham số**. Ở đây tham số là chiếc đồng hồ.
 
 | Thời gian | Máy bay A | Máy bay B |
 |---:|---|---|
@@ -60,7 +60,7 @@ Có hai câu hỏi khác nhau, không được lẫn lộn. Hai *đường thẳ
 
 ## Hai đường thẳng có thể nằm thế nào
 
-Trong không gian, hai đường thẳng khác phương mà không có điểm chung gọi là hai đường thẳng **chéo nhau**. Con đường và cây cầu vượt bắc qua nó là hai đường chéo nhau. Trên một mặt giấy thì không thể có chuyện này, vì ở đó hai đường khác phương luôn cắt nhau. Tất cả có bốn trường hợp:
+Trong không gian, hai đường thẳng khác phương mà không có điểm chung gọi là hai đường thẳng **chéo nhau**. Con đường và cây cầu vượt phía trên là hai đường chéo nhau. Trên một mặt giấy thì không thể có chuyện này, vì ở đó hai đường khác phương luôn cắt nhau. Tất cả có bốn trường hợp:
 
 | Hai đường thẳng | Phương | Điểm chung | Ví dụ |
 |---|---|---|---|
@@ -79,21 +79,21 @@ Trên bản đồ còn có con đường mòn thẳng dẫn lên đài, $(1;3)+t
 
 $$x+2y=(1+2t)+2\,(3-t)=7$$
 
-Vậy điểm nào của đường mòn cũng có $x+2y=7$. Ngược lại, lấy một điểm bất kỳ có $x+2y=7$ và đặt $t=3-y$. Khi ấy $y=3-t$ và $x=7-2y=1+2t$, nên điểm ấy nằm trên đường mòn. Đường mòn và phương trình có đúng những điểm như nhau. Vế trái là tích vô hướng của $\mathbf n=(1;2)$ với $(x;y)$. Tích vô hướng của hai mũi tên bằng 0 khi chúng vuông góc với nhau, và ở đây $\mathbf n\cdot(2;-1)=2-2=0$. Vì thế bước đi dọc đường mòn không làm $x+2y$ thay đổi, và biểu thức ấy mãi mãi bằng 7. Mũi tên $\mathbf n$ vuông góc với đường mòn, gọi là **vector pháp tuyến** của nó.
+Vậy điểm nào của đường mòn cũng có $x+2y=7$. Ngược lại, lấy một điểm bất kỳ có $x+2y=7$ và đặt $t=3-y$. Khi ấy $y=3-t$ và $x=7-2y=1+2t$, nên điểm ấy nằm trên đường mòn. Đường mòn và phương trình có đúng những điểm như nhau. Vế trái là tích vô hướng của $\mathbf n=(1;2)$ với $(x;y)$. Tích vô hướng của hai mũi tên bằng 0 khi chúng vuông góc với nhau, và ở đây $\mathbf n\cdot(2;-1)=2-2=0$. Vì thế bước đi dọc đường mòn không làm $x+2y$ thay đổi, và biểu thức ấy mãi mãi bằng 7. Mũi tên $\mathbf n$ vuông góc với đường mòn, gọi là **vector pháp tuyến** của đường mòn.
 
 ![Hình 5. Đường mòn x + 2y = 7 và vector pháp tuyến (1; 2).](figs/05-vi.svg)
 
 ## Tờ giấy có cây bút chì đứng trên
 
-Lúc ấy mưa thật bắt đầu rơi, và ba người vào trong nhà. Phía trên cầu thang của đài quan sát có một mái kính nghiêng, phẳng như tờ giấy. Mái dừng lại ở bức tường, nhưng ta có thể tưởng tượng nó rộng ra mãi. Một mặt phẳng phiu không có mép như thế gọi là **mặt phẳng**.
+Lúc ấy mưa thật bắt đầu rơi, và ba người vào trong nhà. Phía trên cầu thang của đài quan sát có một mái kính nghiêng, phẳng như tờ giấy. Mái dừng lại ở bức tường, nhưng ta có thể tưởng tượng mái rộng ra mãi. Một mặt phẳng phiu không có mép như thế gọi là **mặt phẳng**.
 
 Có thể tả một mặt phẳng bằng hai cây bút. Đặt chúng lên tờ giấy từ cùng một điểm $\mathbf p$, theo hai phương khác nhau $\mathbf u$ và $\mathbf v$. Với $\mathbf p+s\,\mathbf u+t\,\mathbf v$, ta đến được mọi điểm của tờ giấy. Nếu hai cây bút nằm trên cùng một đường thẳng, ta chỉ đến được các điểm của đường thẳng ấy.
 
-Nhưng chỉ một cây bút chì cũng đủ, nếu nó đứng vuông góc trên tờ giấy. Mọi mũi tên nằm trong tờ giấy đều vuông góc với nó. Đó là vector pháp tuyến $\mathbf n$ của mặt phẳng. Điểm $\mathbf x$ nằm trong mặt phẳng đúng khi mũi tên từ $\mathbf p$ đến $\mathbf x$ vuông góc với $\mathbf n$:
+Nhưng chỉ một cây bút chì cũng đủ, nếu bút đứng vuông góc trên tờ giấy. Mọi mũi tên nằm trong tờ giấy đều vuông góc với cây bút chì ấy. Đó là vector pháp tuyến $\mathbf n$ của mặt phẳng. Điểm $\mathbf x$ nằm trong mặt phẳng khi và chỉ khi mũi tên từ $\mathbf p$ đến $\mathbf x$ vuông góc với $\mathbf n$:
 
 $$\mathbf n\cdot(\mathbf x-\mathbf p)=0$$
 
-![Hình 6. Hai cách giữ một mặt phẳng: hai cây bút nằm trong nó, hoặc một cây bút chì đứng vuông góc trên nó.](figs/06-vi.svg)
+![Hình 6. Hai cách giữ một mặt phẳng: hai cây bút nằm trong mặt phẳng, hoặc một cây bút chì đứng vuông góc.](figs/06-vi.svg)
 
 Mái kính tựa trên ba điểm $(3;0;0)$, $(0;2;0)$ và $(0;0;1)$, tính bằng mét. Đó là mặt phẳng
 
@@ -107,9 +107,9 @@ Trong không gian, nếu ba con số đứng trước không cùng bằng 0 thì
 
 Phía trên mái có treo một ngọn đèn ở điểm $(1;1;1)$. Oliver muốn biết đèn cách mặt kính bao xa, vì tay cậu vẫn còn cầm ô. Cậu thay tọa độ của điểm vào phương trình. Vế trái được $2+3+6=11$, còn mái kính có 6. Cậu bèn nói đèn cách mái 5 mét.
 
-Ai nhìn cũng thấy chưa đến một mét. Phương trình của mái kính còn có thể viết là $4x+6y+12z=12$, và cũng phép tính ấy lại cho 10. Vậy 5 không thể là khoảng cách. Nó phụ thuộc vào độ dài của vector pháp tuyến.
+Ai nhìn cũng thấy chưa đến một mét. Phương trình của mái kính còn có thể viết là $4x+6y+12z=12$, và cũng phép tính ấy lại cho 10. Vậy 5 không thể là khoảng cách. Con số ấy phụ thuộc vào độ dài của vector pháp tuyến.
 
-Đường ngắn nhất từ đèn đến mặt kính đi theo hướng pháp tuyến, vì mọi đường đi thẳng khác tới mặt kính đều là cạnh huyền của một tam giác vuông. Vậy ta lấy mũi tên từ một điểm của mái đến ngọn đèn, rồi tìm bóng của nó, tức hình chiếu, trên phương pháp tuyến. Từ $(3;0;0)$, mũi tên ấy là $(-2;1;1)$. Độ dài hình chiếu bằng tích vô hướng của nó với $(2;3;6)$, chia cho độ dài của $(2;3;6)$:
+Đường ngắn nhất từ đèn đến mặt kính đi theo hướng pháp tuyến, vì mọi đường đi thẳng khác tới mặt kính đều là cạnh huyền của một tam giác vuông. Vậy ta lấy mũi tên từ một điểm của mái đến ngọn đèn, rồi tìm bóng của mũi tên ấy, tức hình chiếu, trên phương pháp tuyến. Từ $(3;0;0)$, mũi tên ấy là $(-2;1;1)$. Độ dài hình chiếu bằng tích vô hướng của mũi tên với $(2;3;6)$, chia cho độ dài của $(2;3;6)$:
 
 $$\frac{2\cdot(-2)+3\cdot1+6\cdot1}{\sqrt{2^2+3^2+6^2}}=\frac{5}{7}\approx0{,}71$$
 
@@ -142,7 +142,7 @@ Mưa gõ trống trên mặt kính, còn Oliver đem cái nồi ra hứng một 
 |     Đường nào ngắn nhất? Cứ leo bút chì.
 :::
 
-Trên đường xuống đồi, Alice vẫn nghĩ về cây bút chì. Nếu ai đó cho ta hai cây bút nằm trên tờ giấy, hẳn phải có một cây bút chì đứng vuông góc với cả hai. Nhìn thì thấy rồi. Nhưng tính nó ra bằng cách nào? Giáo sư bảo chuyện ấy cần một cái tuốc nơ vít, và cái bàn trong phòng làm việc của ông đã chờ tuốc nơ vít từ lễ Phục sinh.
+Trên đường xuống đồi, Alice vẫn nghĩ về cây bút chì. Nếu ai đó cho ta hai cây bút nằm trên tờ giấy, hẳn phải có một cây bút chì đứng vuông góc với cả hai. Nhìn thì thấy rồi. Nhưng tính ra cây bút ấy bằng cách nào? Giáo sư bảo chuyện ấy cần một cái tuốc nơ vít, và cái bàn trong phòng làm việc của ông đã chờ tuốc nơ vít từ lễ Phục sinh.
 
 ## Bí mật toán học
 
@@ -180,6 +180,6 @@ Chữ $\mathbf x$ chỉ một điểm bất kỳ của đường thẳng hay m�
 
 ## Ghi chú lịch sử
 
-**Ba trăm mét không khí.** Những người canh giữ bầu trời không chờ đến khi hai máy bay ở cùng một điểm. Sổ tay dành cho kiểm soát viên không lưu ở Hoa Kỳ quy định hai máy bay bay bằng thiết bị mà đường bay có thể cắt nhau thì phải cách nhau bao nhiêu theo chiều cao. Đến độ cao 41.000 feet, khoảng cách ấy thường là 1.000 feet, tức khoảng 300 mét. Cao hơn nữa thì là 2.000 feet. Vệt này đi phía trên vệt kia, còn trên bản đồ ta thấy một dấu cộng. Khi ấy hai đường bay chéo nhau: chúng khác phương và không có điểm chung.
+**Ba trăm mét không khí.** Những người canh giữ bầu trời không chờ đến khi hai máy bay ở cùng một điểm. Sổ tay dành cho kiểm soát viên không lưu ở Hoa Kỳ quy định hai máy bay bay bằng thiết bị mà đường bay có thể cắt nhau thì phải cách nhau bao nhiêu theo chiều cao. Đến độ cao $41\,000$ feet, khoảng cách ấy thường là 1000 feet, tức khoảng 300 mét. Cao hơn nữa thì là 2000 feet. Vệt này đi phía trên vệt kia, còn trên bản đồ ta thấy một dấu cộng. Khi ấy hai đường bay chéo nhau: chúng khác phương và không có điểm chung.
 
 *Nguồn: Federal Aviation Administration, Order JO 7110.65, Air Traffic Control, chương 4, mục 5.*

@@ -3,7 +3,7 @@ title: Con mèo nằm trên đèn xanh lam
 form: 2
 ---
 
-Alice có bốn mươi mốt lọ màu, mà không lọ nào có màu của bầu trời chiều hôm qua. Cô đã thử pha. Pha xong trông giống bát canh. Vì thế tối hôm sau, khi giáo sư Abel bảo rằng ông làm được màu ấy bằng ba chiếc đèn mà không cần chút màu vẽ nào, cô là người đầu tiên chạy lên gác xép.
+Alice có bốn mươi mốt lọ màu, mà không lọ nào có màu của bầu trời chiều hôm qua. Cô bé đã thử pha. Pha xong trông giống bát canh. Vì thế tối hôm sau, khi giáo sư Abel bảo rằng ông làm được màu ấy bằng ba chiếc đèn mà không cần chút màu vẽ nào, cô là người đầu tiên chạy lên gác xép.
 
 Gác xép là căn phòng tối nhất trong nhà. Trên bàn có một đèn đỏ, một đèn xanh lá và một đèn xanh lam, cả ba cùng chiếu lên một tấm vải trắng. Mỗi đèn có một núm vặn với các vạch từ 0 đến 10. Vặn về 0 thì đèn tắt. Vặn đến 10 thì đèn sáng hết cỡ, đến 5 thì sáng bằng một nửa như thế. "Trong ba chiếc đèn có bao nhiêu màu?" giáo sư hỏi.
 
@@ -81,7 +81,7 @@ Hình 4 cho thấy cùng điều đó bằng mũi tên. Mọi màu pha từ đ�
 
 ## Hai mũi tên trên giấy
 
-Gác xép lúc này sặc mùi mèo ấm, nên cả nhà xuống bàn bếp làm tiếp. Trên giấy kẻ ô, Alice vẽ hai mũi tên $\mathbf u=(2;1)$ và $\mathbf v=(1;3)$. Chỉ đi theo hai hướng này thì có đến được mọi chỗ trên tờ giấy không? Oliver chọn điểm $(8;9)$, vì trông nó có vẻ khó.
+Gác xép lúc này sặc mùi mèo ấm, nên cả nhà xuống bàn bếp làm tiếp. Trên giấy kẻ ô, Alice vẽ hai mũi tên $\mathbf u=(2;1)$ và $\mathbf v=(1;3)$. Chỉ đi theo hai hướng này thì có đến được mọi chỗ trên tờ giấy không? Oliver chọn điểm $(8;9)$, vì trông có vẻ khó.
 
 Alice kẻ tấm lưới trong Hình 5 rồi đếm. Từ gốc tọa độ, đi 3 bước theo mũi tên thứ nhất rồi 2 bước theo mũi tên thứ hai là đến:
 
@@ -89,7 +89,7 @@ $$3\mathbf u+2\mathbf v=(6;3)+(2;6)=(8;9)$$
 
 ![Hình 5. Hai mũi tên giăng một tấm lưới xiên trên giấy. Ba bước u và hai bước v dẫn đến (8; 9).](figs/05-vi.svg)
 
-Đến được đó không phải do may mắn. Đứng ở bất cứ chỗ nào trên giấy, hãy đi theo hướng của $\mathbf v$, tiến hoặc lùi. Đường thẳng chứa $\mathbf u$ có hướng khác, nên thế nào ta cũng gặp nó ở một chỗ nào đó. Đoạn từ gốc tọa độ đến chỗ gặp là một bội của $\mathbf u$. Đoạn còn lại là một bội của $\mathbf v$. Bắt đầu ở đâu cũng làm được như thế, nên hai mũi tên là đủ cho cả tờ giấy. Còn tính hai hệ số ấy bằng cách nào thì phải đợi đến chương sau.
+Đến được đó không phải do may mắn. Đứng ở bất cứ chỗ nào trên giấy, hãy đi theo hướng của $\mathbf v$, tiến hoặc lùi. Đường thẳng chứa $\mathbf u$ có hướng khác, nên thế nào ta cũng gặp đường thẳng ấy ở một chỗ nào đó. Đoạn từ gốc tọa độ đến chỗ gặp là một bội của $\mathbf u$. Đoạn còn lại là một bội của $\mathbf v$. Bắt đầu ở đâu cũng làm được như thế, nên hai mũi tên là đủ cho cả tờ giấy. Còn tính hai hệ số ấy bằng cách nào thì phải đợi đến chương sau.
 
 Với mũi tên, ta được phép làm nhiều hơn với đèn. Hệ số có thể là số âm, và khi ấy ta đi lùi. Còn chiếc đèn phát ra $-2$ vạch ánh sáng đỏ thì chưa ai làm được.
 
@@ -97,13 +97,13 @@ Nhưng lập luận trên có một điều kiện: hai hướng phải khác nh
 
 ![Hình 6. Hai mũi tên cùng nằm trên một đường thẳng thì chỉ đi được trên đường thẳng ấy. Không đến được điểm (4; 3).](figs/06-vi.svg)
 
-## Bao tuyến tính
+## Không gian sinh
 
-Lấy mọi tổ hợp tuyến tính của một nhóm vector, với mọi hệ số có thể có, ta được **bao tuyến tính** của nhóm ấy. Bao tuyến tính trả lời câu hỏi ta đến được những đâu:
+Lấy mọi tổ hợp tuyến tính của một nhóm vector, với mọi hệ số có thể có, ta được **không gian sinh** của nhóm ấy. Nhiều sách gọi đó là bao tuyến tính. Không gian sinh trả lời câu hỏi ta đến được những đâu:
 
-| Ta có | Bao tuyến tính là |
+| Ta có | Không gian sinh là |
 |---|---|
-| Chỉ có vector không | Một điểm, $\mathbf 0$ |
+| Chỉ có vector $\mathbf 0$ | Một điểm, $\mathbf 0$ |
 | Một mũi tên khác $\mathbf 0$ | Đường thẳng qua $\mathbf 0$ theo mũi tên ấy |
 | Hai mũi tên trên cùng một đường thẳng qua $\mathbf 0$ | Vẫn đường thẳng ấy, không thêm gì |
 | Hai mũi tên khác phương | Cả mặt phẳng chứa $\mathbf 0$ và hai mũi tên |
@@ -112,9 +112,9 @@ Lấy mọi tổ hợp tuyến tính của một nhóm vector, với mọi hệ 
 
 Sách giáo khoa nói hai vector **cùng phương** khi chúng nằm trên một đường thẳng hoặc trên hai đường thẳng song song, dù chỉ cùng hướng hay ngược hướng. Nếu không thì hai vector khác phương.
 
-Bao tuyến tính nào cũng chứa vector không, vì ta được phép cho mọi hệ số bằng 0. Vậy một đường thẳng không đi qua gốc tọa độ không phải là bao tuyến tính của nhóm vector nào cả. Dòng cuối của bảng đúng vì cùng một lý do như lúc nãy. Từ bất cứ chỗ nào trong không gian, ta đi theo mũi tên thứ ba cho đến khi gặp mặt phẳng, mà trong mặt phẳng thì hai mũi tên là đủ.
+Không gian sinh nào cũng chứa vector $\mathbf 0$, vì ta được phép cho mọi hệ số bằng 0. Vậy một đường thẳng không đi qua gốc tọa độ không phải là không gian sinh của nhóm vector nào cả. Hàng cuối của bảng đúng vì cùng một lý do như lúc nãy. Từ bất cứ chỗ nào trong không gian, ta đi theo mũi tên thứ ba cho đến khi gặp mặt phẳng, mà trong mặt phẳng thì hai mũi tên là đủ.
 
-Vậy chỉ đếm số vector thì chưa biết ta đi được đến đâu. Mỗi khi thêm một vector mới, phải hỏi xem các vector cũ có pha ra được nó không.
+Vậy chỉ đếm số vector thì chưa biết ta đi được đến đâu. Mỗi khi thêm một vector mới, phải hỏi xem các vector cũ có pha ra được vector mới ấy không.
 
 Ở đâu cộng được mọi thứ với nhau, ở đó người ta pha trộn theo cách này:
 
@@ -124,18 +124,18 @@ Vậy chỉ đếm số vector thì chưa biết ta đi được đến đâu. M
 | Người nuôi ngựa | Các chất có trong một kilôgam yến mạch, cỏ khô hay ngô | Lấy mỗi thứ bao nhiêu kilôgam |
 | Đàn ống | Âm của từng ống | Mỗi ống kêu to đến mức nào |
 
-Vậy trong ba chiếc đèn có bao nhiêu màu? Có bao nhiêu danh sách ba số từ 0 đến 10 thì có bấy nhiêu, tức là nhiều vô hạn. Chỉ tính số nguyên thì có 1.331. Nhưng nếu có một con mèo nằm trên đèn xanh lam thì chỉ còn những danh sách kết thúc bằng số 0.
+Vậy trong ba chiếc đèn có bao nhiêu màu? Có bao nhiêu danh sách ba số từ 0 đến 10 thì có bấy nhiêu, tức là nhiều vô hạn. Chỉ tính số nguyên thì có 1331. Nhưng nếu có một con mèo nằm trên đèn xanh lam thì chỉ còn những danh sách kết thúc bằng số 0.
 
 ## Con đường đã đi
 
-![Hình 7. Từ ba núm vặn đến bao tuyến tính.](figs/07-vi.svg)
+![Hình 7. Từ ba núm vặn đến không gian sinh.](figs/07-vi.svg)
 
 Đến giờ đi ngủ, Euclid vẫn nằm trên đèn xanh lam. Alice ngồi cạnh nó, viết bài thơ dưới ánh đèn vàng:
 
 ::: {.verse}
 **Vài mũi tên đi được đến đâu**
 
-| Một mũi tên kéo dài ra,
+| Một mũi tên kéo giãn ra,
 |     Thu vào, quay ngược, vẫn là một đường.
 | Có thêm một mũi khác phương,
 |     Chỗ nào trên giấy cũng đường tới nơi.
@@ -154,13 +154,13 @@ Từ cửa sổ gác xép nhìn xuống thấy con đường làng. Một chiế
 >
 > **Tổ hợp tuyến tính:** vector $c_1\mathbf v_1+c_2\mathbf v_2+\cdots+c_k\mathbf v_k$. Các số thực $c_1,\ldots,c_k$ là các **hệ số**.
 >
-> **Bao tuyến tính:** tập hợp mọi tổ hợp tuyến tính của $\mathbf v_1,\ldots,\mathbf v_k$. Nó luôn chứa $\mathbf 0$.
+> **Không gian sinh:** tập hợp mọi tổ hợp tuyến tính của $\mathbf v_1,\ldots,\mathbf v_k$. Không gian sinh luôn chứa $\mathbf 0$.
 >
 > **Phụ thuộc tuyến tính:** có một vector là tổ hợp tuyến tính của các vector còn lại, hoặc cả nhóm chỉ có một vector là $\mathbf 0$. Nếu không như vậy, các vector **độc lập tuyến tính**.
 >
-> Trong $\mathbb R^2$, bao tuyến tính của hai vector là cả mặt phẳng đúng khi không vector nào là bội của vector kia.
+> Trong $\mathbb R^2$, không gian sinh của hai vector là cả mặt phẳng khi và chỉ khi không vector nào là bội của vector kia.
 
-Các số nhỏ viết dưới chân chữ chỉ dùng để đếm: $\mathbf v_1$ là vector thứ nhất, $c_1$ là hệ số đi với nó. Chữ $k$ cho biết có bao nhiêu vector, còn các dấu chấm thay cho những vector ở giữa. Với ba chiếc đèn thì $k$ bằng 3.
+Các số nhỏ viết dưới chân chữ chỉ dùng để đếm: $\mathbf v_1$ là vector thứ nhất, $c_1$ là hệ số đi kèm. Chữ $k$ cho biết có bao nhiêu vector, còn các dấu chấm thay cho những vector ở giữa. Với ba chiếc đèn thì $k$ bằng 3.
 
 ## Sổ tay của Alice
 
@@ -168,26 +168,26 @@ Các số nhỏ viết dưới chân chữ chỉ dùng để đếm: $\mathbf v_
 |---|---|---|
 | Tổ hợp tuyến tính | Ba núm vặn và một tấm vải | Pha một vector từ những vector khác |
 | Hệ số | Con số ở núm vặn | Cho biết lấy mỗi thứ bao nhiêu |
-| Bao tuyến tính | Tấm lưới xiên trên giấy | Biết mọi chỗ ta đến được |
-| Phụ thuộc | Vàng là đỏ và xanh lá | Tìm ra vector không cần thiết |
+| Không gian sinh | Tấm lưới xiên trên giấy | Biết mọi chỗ ta đến được |
+| Phụ thuộc | Vàng là đỏ và xanh lá | Tìm ra vector thừa |
 | Độc lập | Đèn nào cũng có ánh sáng của riêng mình | Biết rằng không vector nào thừa |
 
 ## Thử nghĩ xem
 
 1. Có một đèn đỏ, một đèn xanh lam và một đèn cho ánh sáng $(1;0;1)$. Thành phần nào luôn bằng 0? Hãy kể một màu trong bảng đầu tiên không thể pha được.
 2. Tìm điểm ta đến được với $2\mathbf u-1\mathbf v$, khi $\mathbf u=(2;1)$ và $\mathbf v=(1;3)$. Vì sao đèn không làm được như thế?
-3. Một đường thẳng đi qua hai điểm $(0;1)$ và $(1;2)$. Vì sao nó không phải là bao tuyến tính của nhóm vector nào?
+3. Một đường thẳng đi qua hai điểm $(0;1)$ và $(1;2)$. Vì sao đường ấy không phải là không gian sinh của nhóm vector nào?
 
 ::: {.answers}
-**Lời giải.** 1. Thành phần thứ hai, xanh lá, luôn bằng 0. Vì thế không pha được màu cam, vàng, trắng và màu trời chiều, còn màu tím và tối đen thì được. 2. $(4;2)-(1;3)=(3;-1)$. Có một hệ số âm, mà không đèn nào lấy bớt được ánh sáng trên tấm vải. 3. Bao tuyến tính nào cũng chứa $\mathbf 0=(0;0)$, vì mọi hệ số đều có thể bằng 0. Đường thẳng này cắt trục đứng ở 1, không đi qua gốc tọa độ.
+**Lời giải.** 1. Thành phần thứ hai, xanh lá, luôn bằng 0. Vì thế không pha được màu cam, vàng, trắng và màu trời chiều, còn màu tím và tối đen thì được. 2. $(4;2)-(1;3)=(3;-1)$. Có một hệ số âm, mà không đèn nào lấy bớt được ánh sáng trên tấm vải. 3. Không gian sinh nào cũng chứa $\mathbf 0=(0;0)$, vì mọi hệ số đều có thể bằng 0. Đường thẳng này cắt trục đứng ở 1, không đi qua gốc tọa độ.
 :::
 
 ## Ghi chú lịch sử
 
-**Ba chiếc đèn chiếu và một dải ruy băng.** Ngày 17 tháng 5 năm 1861, James Clerk Maxwell giảng về màu sắc tại Viện Hoàng gia ở London. Người ta đã chụp một dải ruy băng nhiều màu ba lần, qua một chất lỏng màu đỏ, một màu xanh lá và một màu xanh lam. Sau đó ba đèn chiếu ba tấm ảnh chồng lên một màn, mỗi tấm qua đúng chất lỏng của nó, và dải ruy băng hiện ra có màu. Chính Maxwell nói rằng hình chưa hoàn hảo, vì hai tấm ảnh đỏ và xanh lá nhạt hơn tấm xanh lam. Màn hình ngày nay vẫn dùng cách pha ấy. Mỗi điểm sáng có ba đèn nhỏ, và mỗi màu là một danh sách ba hệ số.
+**Ba chiếc đèn chiếu và một dải ruy băng.** Ngày 17 tháng 5 năm 1861, James Clerk Maxwell giảng về màu sắc tại Viện Hoàng gia ở London. Người ta đã chụp một dải ruy băng nhiều màu ba lần, qua một chất lỏng màu đỏ, một màu xanh lá và một màu xanh lam. Sau đó ba đèn chiếu ba tấm ảnh chồng lên một màn, mỗi tấm qua đúng chất lỏng đã dùng khi chụp, và dải ruy băng hiện ra có màu. Chính Maxwell nói rằng hình chưa hoàn hảo, vì hai tấm ảnh đỏ và xanh lá nhạt hơn tấm xanh lam. Màn hình ngày nay vẫn dùng cách pha ấy. Mỗi điểm sáng có ba đèn nhỏ, và mỗi màu là một danh sách ba hệ số.
 
 *Nguồn: J. C. Maxwell, "On the Theory of Three Primary Colours", 1861, trong The Scientific Papers of James Clerk Maxwell, tập 1, 1890.*
 
-**Một thầy giáo ở Stettin.** Ý tưởng về bao tuyến tính có từ lâu trước khi nhiều người biết đến. Hermann Grassmann dạy học ở Stettin. Năm 1844 ông in một cuốn sách lớn về những đại lượng làm nên từ các hướng độc lập, bằng cách cộng và kéo dài. Hầu như không ai đọc. Chín năm sau, ông viết về một chuyện mà nhiều người từng thấy tận mắt hơn, là cách pha màu, và ở đó ông cũng suy nghĩ theo lối ấy. Cộng hai ánh sáng thì được một ánh sáng mới, cũng như cộng hai mũi tên thì được một mũi tên mới.
+**Một thầy giáo ở Stettin.** Ý tưởng về không gian sinh có từ lâu trước khi nhiều người biết đến. Hermann Grassmann dạy học ở Stettin. Năm 1844 ông in một cuốn sách lớn về những đại lượng làm nên từ các hướng độc lập, bằng cách cộng và kéo giãn. Hầu như không ai đọc. Chín năm sau, ông viết về một chuyện mà nhiều người từng thấy tận mắt hơn, là cách pha màu, và ở đó ông cũng suy nghĩ theo lối ấy. Cộng hai ánh sáng thì được một ánh sáng mới, cũng như cộng hai mũi tên thì được một mũi tên mới.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Günter Grassmann", MacTutor, Đại học St Andrews.*
