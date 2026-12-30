@@ -23,10 +23,10 @@ TEXT = {
                 'Six steps: speed, eigenvectors, divide, run, add, phase portrait']),
     'vi': dict(
         first='bình thứ nhất', second='bình thứ hai', rod='thanh đồng', felt='nỉ', minute=['lúc đầu', 'sau 5 phút'],
-        temp='độ', time='phút', guess='Oliver dự đoán', mid='điểm giữa', gap='độ lệch', start='xuất phát (80; 20)', at5='sau 5 phút', rest='chỗ dừng (50; 50)',
+        temp='độ', time='phút', guess='Oliver dự đoán', mid='mức giữa', gap='độ lệch', start='xuất phát (80; 20)', at5='sau 5 phút', rest='chỗ dừng (50; 50)',
         t1='bình thứ nhất, độ', t2='bình thứ hai, độ', equal='hai nhiệt độ bằng nhau',
-        kinds=['Điểm yên ngựa', 'Nút', 'Tiêu điểm', 'Tâm'], place='vị trí, cm', secs='giây', speed='vận tốc, cm mỗi giây', room='căn phòng, 10 độ',
-        road=[('Tốc độ', 'x′ = Ax ở mọi lúc'), ('Vector riêng', 'phần giữ đường thẳng'), ('Tách điểm xuất phát', 'điểm giữa và độ lệch'),
+        kinds=['Điểm yên ngựa', 'Nút', 'Tiêu điểm (xoắn ốc)', 'Tâm'], place='vị trí, cm', secs='giây', speed='vận tốc, cm mỗi giây', room='căn phòng, 10 độ',
+        road=[('Tốc độ', 'x′ = Ax ở mọi lúc'), ('Vector riêng', 'không rời đường thẳng'), ('Tách điểm xuất phát', 'mức giữa và độ lệch'),
               ('Cho mỗi phần chạy', 'nhân với e mũ λt'), ('Cộng lại', 'trạng thái ở mọi lúc'), ('Chân dung pha', 'mọi điểm xuất phát')],
         titles=['Hai chiếc bình có thanh đồng ở giữa. Lúc đầu 80 và 20 độ với mũi tên to, sau năm phút 56,7 và 43,3 độ với mũi tên nhỏ',
                 'Hai đường cong tiến về 50 độ. Hai đường thẳng đứt nét gặp nhau sau ba phút hai mươi giây, lúc giá trị thật là 61 và 39',
@@ -61,7 +61,7 @@ def vessels(t, num):
         s.text(x0 + 148, 172, t['rod'], size=14)
         s.text(x0 + 148, 34, t['minute'][p], size=16, bold=True)
     s.line(136, 196, 162, 206, GREY, 1.5)
-    s.text(166, 212, t['felt'], at='start', size=14)
+    s.text(166, 213, t['felt'], at='start', size=16, bold=True)
     return s
 
 

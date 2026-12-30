@@ -8,8 +8,8 @@ GREEN, WATER = '#398d76', '#bcd7ee'
 TEXT = {
     'en': dict(
         fates=['rings on the water', 'flower pot', 'rumour'], units=['seconds', 'hours', 'hours'], people='people', height='height', shift='shift',
-        re='real part of λ', im='part with i', dies='dies', grows='grows', lamp='lamp', pot='pot', rumour='rumour',
-        oil='oil', closed='closed', place='place of the door', secs='seconds', forever='never', after='s',
+        re='real part of λ', im='imaginary part of λ', dies='dies', grows='grows', lamp='lamp', pot='pot', rumour='rumour',
+        oil='c =', closed='closed', place='place of the door', secs='seconds', forever='never', after='s',
         speed='rule for speeds', step='rule for steps', radius='size 1',
         life='the vessel', paper10='steps of 10 minutes', paper2='steps of 2 minutes', degrees='degrees', minutes='minutes',
         awning='awning', bell='bell', time='time',
@@ -24,11 +24,11 @@ TEXT = {
                 'Six steps: rest, matrix, eigenvalues, rule, all parts die, how long']),
     'vi': dict(
         fates=['gợn sóng', 'chậu hoa', 'lời đồn'], units=['giây', 'giờ', 'giờ'], people='người', height='độ cao', shift='độ lệch',
-        re='phần thực của λ', im='phần có i', dies='tắt dần', grows='lớn lên', lamp='đèn', pot='chậu hoa', rumour='lời đồn',
-        oil='dầu', closed='khép', place='vị trí cánh cửa', secs='giây', forever='không bao giờ', after='giây',
+        re='phần thực của λ', im='phần ảo của λ', dies='tắt dần', grows='lớn lên', lamp='đèn', pot='chậu hoa', rumour='lời đồn',
+        oil='c =', closed='khép', place='vị trí cánh cửa', secs='giây', forever='không bao giờ', after='giây',
         speed='quy tắc cho tốc độ', step='quy tắc cho từng bước', radius='độ lớn 1',
         life='bình trà thật', paper10='bước 10 phút', paper2='bước 2 phút', degrees='độ', minutes='phút',
-        awning='mái hiên', bell='chuông', time='thời gian',
+        awning='tấm bạt', bell='chuông', time='thời gian',
         road=[('Trạng thái nghỉ', 'và một cú đẩy nhỏ'), ('Ma trận', 'cho tốc độ hay từng bước'), ('Các trị riêng', 'mỗi phần một số'),
               ('Chọn đúng quy tắc', 'Re λ < 0 hay |λ| < 1'), ('Mọi phần đều tắt?', 'thế là ổn định'), ('Bao lâu?', 'hỏi phần chậm nhất')],
         titles=['Ba hình, dưới mỗi hình là một đường cong: gợn sóng với đường đi xuống, chậu hoa với đường nằm ngang, người kể với đường đi lên',
@@ -36,7 +36,7 @@ TEXT = {
                 'Bốn đường cong của cánh cửa. Dầu 0 thì bật mãi, 0,4 thì lắc nhỏ dần, 2 thì khép sớm, 5 thì bò chậm',
                 'Hai mặt phẳng. Bên trái là phần bên trái trục đứng tô xanh, bên phải là phần trong đường tròn. Điểm −2 được đánh dấu ở cả hai',
                 'Đường thật của bình trà đi về 50 độ, bước ngắn cũng vậy. Đường với bước mười phút nhảy từ 80 xuống −10, lên 170, xuống −190',
-                'Đường của mái hiên lên tới 7,4 rồi xuống, đường của chuông đi xuống từ 1',
+                'Đường của tấm bạt lên tới 7,4 rồi xuống, đường của chuông đi xuống từ 1',
                 'Sáu bước: trạng thái nghỉ, ma trận, trị riêng, quy tắc, mọi phần tắt, bao lâu']),
 }
 

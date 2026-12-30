@@ -11,7 +11,7 @@ TEXT = {
         rounds=['at the start', 'after 1 round', 'after 3 rounds', 'after 8 rounds'], saucer='saucer', beans='beans', round='round', expects='what P expects',
         real='one evening', squares=['Clock', 'Fountain', 'Book'], coins=['stays: ½', 'stays: ½', 'stays: ½'], half='one half', house='house',
         heat=['at the start', 'after 4 rounds', 'after 20 rounds'],
-        place='place', seconds='seconds', cosine='place', partner='the partner number', a='a = −0.15', b='b = 1.5', band='1/20',
+        place='place', seconds='seconds', cosine='place', partner='partner: eᵃᵗ sin bt', a='a = −0.15', b='b = 1.5', band='1/20',
         tower='tower', stick='stick', shadow='shadow',
         titles=['Four rows with three saucers. At first sixty beans lie in the first saucer, after eight rounds there are twenty in each. One bean is red',
                 'Twelve rounds of the first saucer. A line falls from 60 to 15 and settles at 20, and dots jump about near it',
@@ -23,7 +23,7 @@ TEXT = {
         rounds=['lúc đầu', 'sau 1 lượt', 'sau 3 lượt', 'sau 8 lượt'], saucer='đĩa', beans='số hạt', round='lượt', expects='P dự đoán',
         real='một buổi tối', squares=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], coins=['ở lại: ½', 'ở lại: ½', 'ở lại: ½'], half='một nửa', house='nhà',
         heat=['lúc đầu', 'sau 4 lượt', 'sau 20 lượt'],
-        place='vị trí', seconds='giây', cosine='vị trí', partner='số đi kèm', a='a = −0,15', b='b = 1,5', band='1/20',
+        place='vị trí', seconds='giây', cosine='vị trí', partner='số đi kèm: eᵃᵗ sin bt', a='a = −0,15', b='b = 1,5', band='1/20',
         tower='tháp', stick='gậy', shadow='bóng',
         titles=['Bốn hàng, mỗi hàng ba chiếc đĩa. Lúc đầu sáu mươi hạt nằm cả ở đĩa thứ nhất, sau tám lượt mỗi đĩa hai mươi hạt. Một hạt màu đỏ',
                 'Mười hai lượt của đĩa thứ nhất. Đường liền xuống từ 60 đến 15 rồi yên ở 20, các chấm nhảy quanh nó',
@@ -54,7 +54,7 @@ def saucers(t, num):
                 mine = red == j and i == n // 3
                 s.add(f'<ellipse cx="{px:.1f}" cy="{py:.1f}" rx="4.4" ry="3.3" fill="{RED if mine else BEAN}" stroke="{INK}" stroke-width="1"/>')
             assert len(spots) > BEANS
-            s.text(x + 80, y + 38, n, size=17, bold=True, at='middle')
+            s.text(x + 66, y + 44, n, size=17, bold=True, at='middle')
     return s
 
 

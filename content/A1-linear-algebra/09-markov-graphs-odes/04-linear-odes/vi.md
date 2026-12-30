@@ -7,11 +7,11 @@ Bà Clara làm đèn, và bà có hai chiếc bình đồng không giấu nhau �
 
 Bà rót nước $80$ độ vào bình thứ nhất, nước $20$ độ vào bình thứ hai, rồi bọc nỉ quanh cả hai để hơi nóng không thoát ra phòng. Xong xuôi bà dọn trà. Trên bàn có một cái tách thủy tinh xanh, là tách của bà, và một chiếc bánh mơ.
 
-Chiều hôm ấy Oliver đang vui, nên cậu hứa một câu. Cậu sẽ không đụng đến bánh cho tới khi hai bình ấm đúng bằng nhau. Cậu hứa trước mặt mọi người, và cậu đã tính cả rồi. Lúc đầu, mỗi phút bình nóng mất $9$ độ. Mất $30$ độ thì bình ấy xuống tới $50$ và gặp bình kia ở đó. Vậy là ba phút hai mươi giây.
+Chiều hôm ấy Oliver đang vui, nên cậu hứa một câu. Cậu sẽ không đụng đến bánh cho tới khi hai bình ấm đúng bằng nhau. Cậu hứa trước mặt mọi người, và cậu đã tính cả rồi. Lúc đầu, mỗi phút bình nóng mất $9$ độ. Mất đủ $30$ độ thì xuống tới $50$, vừa lúc bình kia lên tới đó. Vậy là ba phút hai mươi giây.
 
 Sau ba phút hai mươi giây, bình thứ nhất còn $61$ độ, bình thứ hai mới $39$ độ. Cô bé Alice cắt một miếng bánh. Bao giờ mới đến lượt Oliver?
 
-## Nhanh bao nhiêu, chứ không phải bao nhiêu
+## Nhanh chừng nào, chứ không phải nhiều chừng nào
 
 Oliver chỉ xem tốc độ một lần rồi dùng luôn cho cả quãng đường. Nhưng hai bình chênh nhau nhiều thì thanh đồng chuyển nhiệt nhanh, chênh ít thì chuyển chậm. Bà Clara đã đo thanh đồng của mình. Lúc nào nhiệt cũng chuyển sang với tốc độ bằng $0{,}15$ lần độ chênh mỗi phút. Nhiệt vừa sang được một ít thì độ chênh đã nhỏ hơn, và tốc độ cũng nhỏ hơn.
 
@@ -42,9 +42,9 @@ $$\begin{pmatrix}T_1'\\T_2'\end{pmatrix}=\begin{pmatrix}-0{,}15&0{,}15\\0{,}15&-
 
 Lúc nào tốc độ cũng khác, thế thì Alice lấy đâu ra những con số này?
 
-## Điểm giữa và độ lệch
+## Mức giữa và độ lệch
 
-Cô không nhìn hai chiếc bình nữa. Cô nhìn điểm giữa của hai nhiệt độ, và xem mỗi bình lệch khỏi điểm giữa bao nhiêu:
+Cô không nhìn hai chiếc bình nữa. Cô nhìn mức giữa của hai nhiệt độ, và xem mỗi bình lệch khỏi mức giữa bao nhiêu:
 
 $$\begin{pmatrix}80\\20\end{pmatrix}=50\begin{pmatrix}1\\1\end{pmatrix}+30\begin{pmatrix}1\\-1\end{pmatrix}.$$
 
@@ -58,7 +58,7 @@ Bây giờ hãy chia một phút thành một nghìn khoảnh khắc. Trong mỗ
 
 $$y(t)=y(0)\,e^{\lambda t}.$$
 
-Thử với một phút: $30\cdot0{,}741\approx22{,}2$, nên bình thứ nhất ở $50+22{,}2=72{,}2$ độ, đúng như trong bảng. Cả bàn trà là
+Thử với một phút: $30\cdot0{,}741\approx22{,}2$, nên bình thứ nhất ở $50+22{,}2=72{,}2$ độ, đúng như trong bảng. Vậy trạng thái của cả bàn trà là
 
 $$\mathbf x(t)=50\begin{pmatrix}1\\1\end{pmatrix}+30\,e^{-0{,}3t}\begin{pmatrix}1\\-1\end{pmatrix}.$$
 
@@ -66,22 +66,22 @@ $$\mathbf x(t)=50\begin{pmatrix}1\\1\end{pmatrix}+30\,e^{-0{,}3t}\begin{pmatrix}
 
 Hai mũi tên ấy là hai vector riêng của $A$, ứng với các trị riêng $0$ và $-0{,}3$. Đây không phải chuyện may mắn. Nếu $A\mathbf v=\lambda\mathbf v$ thì một trạng thái nằm dọc theo $\mathbf v$ có tốc độ cũng dọc theo $\mathbf v$, nên không bao giờ rời đường thẳng của mình, và trên đường thẳng ấy cả hệ chỉ còn là một con số. Bắt đầu từ đâu cũng làm đúng ba việc: tách điểm xuất phát theo các vector riêng, cho mỗi phần tự chạy với $e^{\lambda t}$, rồi cộng các phần lại. Được phép cộng vì quy tắc là tuyến tính: tốc độ của một tổng bằng tổng các tốc độ.
 
-Còn chiếc bánh? Độ chênh là $60e^{-0{,}3t}$. Cứ sau $2{,}31$ phút lại còn một nửa so với trước, mà một nửa thì bao giờ cũng vẫn còn chút gì đó.
+Còn chiếc bánh? Độ chênh là $60e^{-0{,}3t}$. Cứ $2{,}31$ phút độ chênh lại vơi một nửa, mà nửa của một cái gì thì vẫn là một cái gì.
 
 ::: {.verse}
 **Lời hứa**
 
 | Thề rằng chưa đụng bánh đâu,
-| Bao giờ hai số bằng nhau mới mời.
-| Chênh sáu mươi, nửa đi rồi,
+| Bao giờ hai số bằng nhau mới xơi.
+| Sáu mươi, một nửa đi rồi,
 | Còn ba mươi nữa, lại rơi nửa phần.
 | Cứ đi từng nửa dần dần,
-| Đường còn một chút, chẳng lần nào xong.
-| Bánh mơ nằm đợi thong dong:
-| Chênh bao nhiêu nữa thì lòng mới ưng?
+| Đường còn một chút, chẳng lần nào qua.
+| Bà Clara hỏi cả nhà:
+| Chênh bao nhiêu nữa mới là hết chênh?
 :::
 
-Nhiệt kế của bà Clara chia đến một phần mười độ. Sau $21{,}4$ phút, độ chênh nhỏ hơn một vạch, và chẳng ai còn đo thấy được. Theo công thức thì hai bình không bao giờ bằng nhau. Trong bếp thì hai bình bằng nhau kể từ lúc không ai phân biệt nổi nữa. Oliver khen đó là một đoạn toán rất có lý, rồi lấy hai miếng bánh.
+Nhiệt kế của bà Clara chia đến một phần mười độ. Sau $21{,}4$ phút, độ chênh nhỏ hơn một vạch, và chẳng ai còn đo thấy được. Theo công thức thì hai bình không bao giờ bằng nhau. Trong bếp thì hai bình bằng nhau kể từ lúc không ai phân biệt nổi nữa. Oliver bảo chưa thấy bài toán nào hợp lẽ đến thế, rồi lấy hai miếng bánh.
 
 ## Lá trà biết đường
 
@@ -101,10 +101,10 @@ Bà Clara bảo không phải thứ gì trong xưởng của bà cũng chịu y�
 |---|---|---|---|
 | Điểm yên ngựa | $\begin{pmatrix}1&1\\4&1\end{pmatrix}$ | $3$ và $-1$ | Lại gần theo một đường, rồi bị cuốn đi theo đường kia |
 | Nút | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | $-1$ và $-3$ | Vào giữa, đoạn cuối thường đi theo đường chậm hơn |
-| Tiêu điểm | $\begin{pmatrix}-1&-4\\1&-1\end{pmatrix}$ | $-1\pm2i$ | Vừa quay quanh điểm giữa vừa đi vào |
+| Tiêu điểm (xoắn ốc) | $\begin{pmatrix}-1&-4\\1&-1\end{pmatrix}$ | $-1\pm2i$ | Vừa quay quanh điểm giữa vừa đi vào |
 | Tâm | $\begin{pmatrix}0&1\\-4&0\end{pmatrix}$ | $\pm2i$ | Quay mãi và lần nào cũng về đúng chỗ cũ |
 
-Lý do nằm trong $e^{\lambda t}$. Nếu $\lambda$ âm thì số này tắt dần, nếu $\lambda$ dương thì số này lớn mãi. Nếu trong $\lambda$ có phần chứa $i$, tức số có $i^2=-1$ ở Chương 8, thì trong các vector riêng cũng có $i$. Trên mặt giấy không còn đường thẳng nào giữ được phương của mình, nên lá trà phải quay. Phần thực của $\lambda$ quyết định đi vào hay đi ra, còn số đứng trước $i$ quyết định quay nhanh hay chậm. Nếu cả hai trị riêng của một nút đều dương thì mọi mũi tên quay ngược lại, và lá trà chạy ra ngoài.
+Lý do nằm trong $e^{\lambda t}$. Nếu $\lambda$ âm thì số này tắt dần, nếu $\lambda$ dương thì số này lớn mãi. Nếu trong $\lambda$ có phần chứa $i$, tức số có $i^2=-1$ ở Chương 8, thì trong các vector riêng cũng có $i$. Trên mặt giấy không còn mũi tên nào giữ được phương của mình, nên lá trà phải quay. Phần thực của $\lambda$ quyết định đi vào hay đi ra, còn số đứng trước $i$ quyết định quay nhanh hay chậm. Nếu cả hai trị riêng của một nút đều dương thì mọi mũi tên quay ngược lại, và lá trà chạy ra ngoài.
 
 ## Một ngọn đèn cần hai con số
 
@@ -114,13 +114,13 @@ Thế là mọi thứ khớp vào nhau. Vị trí thay đổi theo vận tốc. 
 
 $$\begin{aligned}x'&=v\\v'&=-4x\end{aligned}\qquad\text{nên}\qquad\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&1\\-4&0\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.$$
 
-Đó chính là ma trận của chiếc đĩa thứ tư. Nếu thả đèn từ chỗ lệch $10$ xentimét thì $x=10\cos2t$, với $t$ tính bằng giây, và sau $3{,}14$ giây đèn trở về chỗ cũ. Cosin là tọa độ thứ nhất của một điểm đi vòng quanh đường tròn bán kính $1$, nên cứ đi qua đi lại giữa $1$ và $-1$. Một vòng dài $2\pi\approx6{,}28$, và $2t$ đi hết một vòng khi $t$ là $3{,}14$. Cứ đặt cho vận tốc một chữ riêng thì dao động nào như thế cũng thành một hệ kiểu này.
+Đó chính là ma trận của chiếc đĩa thứ tư. Nếu thả đèn từ chỗ lệch $10$ xentimét thì $x=10\cos2t$, với $t$ tính bằng giây, và sau $3{,}14$ giây đèn trở về chỗ cũ. Cosin là tọa độ thứ nhất của một điểm đi vòng quanh đường tròn bán kính $1$, nên cứ đi qua đi lại giữa $1$ và $-1$. Một vòng dài $2\pi\approx6{,}28$, và $2t$ đi hết một vòng khi $t$ là $3{,}14$. Hễ lực kéo về bằng một số cố định nhân với độ lệch thì đều tính được như thế: chỉ cần đặt cho vận tốc một chữ riêng.
 
 ![Hình 6. Ngọn đèn, vị trí theo thời gian, và đường đi trong mặt phẳng vị trí và vận tốc. Bốn con số đánh dấu cùng bốn thời điểm. Đèn được vẽ lắc rộng hơn thật. Trục vận tốc chia nhỏ hơn, nên vòng dài của chiếc đĩa thứ tư ở đây trông tròn.](figs/06-vi.svg)
 
 ## Khi nào cách này không dùng được
 
-Nếu tháo lớp nỉ ra, căn phòng $10$ độ cũng tham gia và kéo cả hai bình về phía mình. Trong phương trình xuất hiện một hằng số, mà $\mathbf x'=A\mathbf x$ thì không có hằng số nào. Nhưng chỉ cần tính từ chỗ dừng mới. Nếu đo xem mỗi bình ấm hơn căn phòng bao nhiêu độ thì các số đo ấy lại tuân theo một hệ kiểu cũ, và trà nguội dần về $10$ độ.
+Nếu tháo lớp nỉ ra, căn phòng $10$ độ cũng tham gia và kéo cả hai bình về $10$ độ. Trong phương trình xuất hiện một hằng số, mà $\mathbf x'=A\mathbf x$ thì không có hằng số nào. Nhưng chỉ cần tính từ chỗ dừng mới. Nếu đo xem mỗi bình ấm hơn căn phòng bao nhiêu độ thì các số đo ấy lại tuân theo một hệ kiểu cũ, và trà nguội dần về $10$ độ.
 
 ![Hình 7. Vẫn hai bình ấy khi không bọc nỉ. Hai bình vẫn tiến lại gần nhau, rồi cùng nguội theo căn phòng.](figs/07-vi.svg)
 
@@ -142,7 +142,7 @@ Lần này Oliver làm thơ, trên giấy còn dính vụn bánh:
 |
 | Phần âm thì tắt lịm,
 | Phần dương cứ lớn thêm,
-| Chẳng âm chẳng dương: đứng,
+| Số 0 thì nằm lì,
 | Phần ảo quay ngày đêm.
 |
 | Mỗi phần cho tự chạy
@@ -151,7 +151,7 @@ Lần này Oliver làm thơ, trên giấy còn dính vụn bánh:
 | Không sót một bước chân.
 :::
 
-Cách ấy hay, nhưng mỗi vị khách mang đến một cặp nhiệt độ khác là Alice phải làm lại từ đầu: tách, cho chạy, cộng. Giáo sư Abel lắng nghe tiếng đồng hồ trên tháp. Đồng hồ không hỏi ai bắt đầu từ đâu. Vặn kim đi năm phút thì ai cũng muộn thêm năm phút. Có chiếc máy nào như thế cho trà không, chỉ một ma trận mà đưa mọi điểm xuất phát đến phút thứ năm?
+Cách ấy hay, nhưng mỗi vị khách mang đến một cặp nhiệt độ khác là Alice phải làm lại từ đầu: tách, cho chạy, cộng. Giáo sư Abel lắng nghe tiếng đồng hồ trên tháp. Đồng hồ không hỏi ai bắt đầu từ đâu. Vặn kim đi năm phút thì ai cũng muộn thêm năm phút. Có chiếc máy nào như thế cho trà không, chỉ một ma trận mà cho biết trà lúc 5 phút, dù bắt đầu ở đâu?
 
 ## Bí mật toán học
 
@@ -171,7 +171,7 @@ Các số $c_1,\dots,c_n$ cho biết trong điểm xuất phát có bao nhiêu p
 |---|---|---|
 | $\mathbf x'=A\mathbf x$ | Thanh đồng chuyển nhiệt mỗi lúc một chậm | Mô tả một sự thay đổi không lúc nào ngừng |
 | Nghiệm dọc theo vector riêng | Độ lệch nhỏ dần mà không đổi dạng | Biến cả hệ thành từng con số riêng |
-| Tách, cho chạy, cộng | Điểm giữa và độ lệch | Biết trạng thái ở mọi thời điểm |
+| Tách, cho chạy, cộng | Mức giữa và độ lệch | Biết trạng thái ở mọi thời điểm |
 | Chân dung pha | Lá trà trong đĩa | Nhìn mọi điểm xuất phát cùng một lúc |
 | Vị trí và vận tốc | Ngọn đèn đang đi xuống | Biến dao động thành một hệ |
 
@@ -182,7 +182,7 @@ Các số $c_1,\dots,c_n$ cho biết trong điểm xuất phát có bao nhiêu p
 3. Ở điểm yên ngựa, phần lớn lá trà cuối cùng đều bị cuốn đi. Có điểm xuất phát nào mà từ đó lá trà vào được giữa không?
 
 ::: {.answers}
-**Lời giải.** 1. Điểm giữa vẫn là $50$, thời gian để còn một nửa vẫn như cũ. Chỉ có phần thứ hai nhỏ hơn: $10$ thay cho $30$. Sau năm phút, bình thứ nhất ở $52{,}2$ độ. 2. Không. Độ chênh nào cũng cần $2{,}31$ phút để còn một nửa, dù lớn hay nhỏ. 3. Có, đó là các điểm nằm đúng trên đường của trị riêng $-1$. Chỉ cần lệch sang bên một chút là lạc đường, vì khi ấy điểm xuất phát có lẫn một phần nhỏ của vector riêng kia, và phần ấy lớn dần.
+**Lời giải.** 1. Mức giữa vẫn là $50$, thời gian để còn một nửa vẫn như cũ. Chỉ có phần thứ hai nhỏ hơn: $10$ thay cho $30$. Sau năm phút, bình thứ nhất ở $52{,}2$ độ. 2. Không. Độ chênh nào cũng cần $2{,}31$ phút để còn một nửa, dù lớn hay nhỏ. 3. Có, đó là các điểm nằm đúng trên đường của trị riêng $-1$. Chỉ cần lệch sang bên một chút là lạc đường, vì khi ấy điểm xuất phát có lẫn một phần nhỏ của vector riêng kia, và phần ấy lớn dần.
 :::
 
 ## Ghi chú lịch sử

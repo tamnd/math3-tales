@@ -23,7 +23,7 @@ A negative $\lambda$ makes $e^{\lambda t}$ die away, a positive one lets it grow
 
 ![Figure 1. Three fates of a small push: it dies away, it stays, or it grows.](figs/01-en.svg)
 
-A state of rest is called **stable** if everything comes back to it by itself after a small push. (Many books say *asymptotically stable* for this.) The still water is stable. The pot is not, and the silence before the rumour is not. The loudest thing in the street may be stable, and the quietest may not.
+A state of rest is called **stable** if everything comes back to it by itself after a small push. (Many books say *asymptotically stable* for this.) The still water is stable. The pot is not, and the silence before the rumour is not.
 
 ## The part that turns
 
@@ -78,11 +78,11 @@ The bookseller turned the screw, and Mr Hobb held his watch.
 |     And is hoping to be here for tea.
 :::
 
-For a matrix with two rows one need not even calculate the eigenvalues. Their sum is the **trace**, the sum of the numbers on the diagonal, and their product is the determinant (both in Chapter 8). Two negative numbers have a negative sum and a positive product, and no other two real numbers have both. A pair $a\pm bi$ has the sum $2a$ and the product $a^2+b^2$, which is positive. So such a system is stable exactly when the trace is negative and the determinant is positive. The door has the trace $-c$ and the determinant $1$. The smallest drop of oil makes it stable.
+For a matrix with two rows one need not even calculate the eigenvalues. Their sum is the **trace**, the sum of the numbers on the main diagonal, and their product is the determinant (both in Chapter 8). Of all pairs of real numbers, only two negative ones have a negative sum and a positive product. A pair $a\pm bi$ has the sum $2a$ and the product $a^2+b^2$, which is positive. So such a system is stable exactly when the trace is negative and the determinant is positive. The door has the trace $-c$ and the determinant $1$. The smallest drop of oil makes it stable.
 
 ## The watchman comes only once an hour
 
-Mr Hobb does not look at a thing all the time. He makes his round, and then he sees how it stands. For somebody who goes by steps, one step is a multiplication, $\mathbf x_{k+1}=M\mathbf x_k$. After $k$ steps a part has the factor $\lambda^k$, and this dies exactly when the size of $\lambda$ is less than $1$, $\lvert\lambda\rvert<1$. (The size of $a+bi$ is $\sqrt{a^2+b^2}$, the modulus of Chapter 8.)
+Mr Hobb does not look at a thing all the time. He makes his round, and then he sees how it stands. For somebody who goes by steps, one step is a multiplication by some matrix $M$, $\mathbf x_{k+1}=M\mathbf x_k$. After $k$ steps a part has the factor $\lambda^k$, and this dies exactly when the size of $\lambda$ is less than $1$, $\lvert\lambda\rvert<1$. (The size of $a+bi$ is $\sqrt{a^2+b^2}$, the modulus of Chapter 8.)
 
 So there are two rules, and one must know which question they answer. The number $-2$ is excellent in the rule for speeds. In the rule for steps it is a disaster, for each step makes the thing twice as large and throws it to the other side.
 

@@ -91,7 +91,7 @@ So a swing has two numbers that do not have much to do with each other. In $\lam
 ::: {.play #pushed-lamp}
 ![Figure 5. A lamp with a = −0.15 and b = 1.5. On the left its place in time, on the right the path of the point in the plane. After ten seconds the curve should stay inside the grey band, which is one twentieth wide on each side.](figs/05-en.svg)
 
-On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at least $1.89$. One twentieth needs $e^{10a}\le\frac1{20}$, so $a$ must be at most $-0.30$. (The lamp in the picture makes $2.4$ swings and keeps $22$ per cent, so it misses both.) The number $b$ does not appear in the second line. And with an $a$ greater than $0$, however small, no $b$ in the world will save you.
+On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at least $1.89$. One twentieth needs $e^{10a}\le\frac1{20}$, so $a$ must be at most $-0.30$. (The lamp in the picture makes $2.4$ swings and keeps $22$ per cent, so it misses both.) The second condition has no $b$ in it. And with an $a$ greater than $0$, however small, no $b$ in the world will save you.
 :::
 
 ## Puzzles
@@ -100,7 +100,7 @@ On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at
 2. Clara pours water of $90$ and $30$ degrees into her two vessels. Where do they end? Does it take them longer than with $80$ and $20$?
 3. A beetle walks on the four corners of a table. Each minute it goes along an edge to one of the two next corners, and a coin decides which. Is there a steady state? Does each start go to it? What changes if the beetle sometimes rests for a minute?
 4. Ada names Ben. Ben names Cleo. Cleo names Ada and Ben. Nobody jumps. Who is the most famous, and what are the weights?
-5. A map of islands and bridges was lost in a fire. On the back of an envelope there are still the eigenvalues of its matrix $L$: $0,0,0,2,2$. Draw the map. (The sum of the eigenvalues is the sum of the diagonal.)
+5. A map of islands and bridges was lost in a fire. On the back of an envelope there are still the eigenvalues of its matrix $L$: $0,0,0,2,2$. Draw the map. (The sum of the eigenvalues is the sum of the main diagonal.)
 6. Mr Hobb has the numbers $-2$, $-0.5$, $0.5$ and $1.2$. Which of them make a push die if they belong to a speed? Which if they belong to a step?
 7. A system $\mathbf x'=A\mathbf x$ has the eigenvector $(1,0)$ with $-2$ and the eigenvector $(0,1)$ with $-5$. A tea leaf starts at $(1,1)$. Where is it after one second, and along which line does it come home?
 8. The plate on a clock is blank, so $A$ is the matrix with nothing but zeros. Oliver says that $e^{tA}$ is then zero too. What does the clock do, in truth?
