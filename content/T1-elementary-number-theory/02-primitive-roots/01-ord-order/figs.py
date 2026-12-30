@@ -11,7 +11,7 @@ HERE = runpy.run_path(str(Path(__file__).parent.parent / 'dial.py'))
 Dial, LENNADOM = HERE['Dial'], HERE['LENNADOM']
 
 TEXT = {
-    'en': dict(beat='beat', home='home, soup!', begin='start', steps='steps', dancer='dancer', never='nobody', road='the road', ring='the ring', neck='the neck',
+    'en': dict(beat='beat', home='home, soup!', begin='start', steps='steps', dancer='dancer', never='nobody', ring='the ring', tail='the tail',
                near='from near', back='one step back:', which='which of the two?', lost='and round again', unit='can be undone', other='cannot be undone',
                stones='the stones', stones2='full rounds of 13 go', clock='the step clock', clock2='full rounds of 4 go', hour='beat',
                thousand='beat 1000 = 250 · 4 + 0: home', a='ring of 1', b='ring of 2', c='ring of 4', eq='12 = 3 · 4',
@@ -23,7 +23,7 @@ TEXT = {
                t6='The twelve stones in three rings of four: 1, 5, 12, 8; then 2, 10, 11, 3; then 4, 7, 9, 6', t7='The road of the tale in six boxes',
                road_=[('A way of steps', 'times 5, less thirteens'), ('The order', 'first time back on 1'), ('No tail', 'a step can be undone'),
                       ('The step clock', 'beats counted by d'), ('Equal rings', '12 = 3 · 4'), ('A rule', 'the order divides φ(n)')]),
-    'vi': dict(beat='nhịp', home='về nhà, có súp!', begin='xuất phát', steps='bước', dancer='vũ công số', never='không ai', road='con đường', ring='cái vòng', neck='chỗ cổ',
+    'vi': dict(beat='nhịp', home='về nhà, có súp!', begin='xuất phát', steps='bước', dancer='vũ công số', never='không ai', ring='cái vòng', tail='cái đuôi',
                near='nhìn gần', back='lùi một bước:', which='về phiến nào đây?', lost='lại quay vòng', unit='gỡ lại được', other='không gỡ lại được',
                stones='sân đá', stones2='bỏ các vòng 13', clock='đồng hồ đếm bước', clock2='bỏ các vòng 4', hour='nhịp',
                thousand='nhịp 1000 = 250 · 4 + 0: ở nhà', a='vòng của phiến 1', b='vòng của phiến 2', c='vòng của phiến 4', eq='12 = 3 · 4',
@@ -33,7 +33,7 @@ TEXT = {
                t4='Mặt số mười hai phiến đá. Vũ công số 2 đi 1, 2, 4, 8 rồi quẩn quanh giữa 4 và 8',
                t5='Mặt số mười ba phiến đá với vòng của vũ công số 5, bên cạnh là đồng hồ đếm bước có bốn giờ',
                t6='Mười hai phiến đá chia thành ba vòng bốn phiến: 1, 5, 12, 8; rồi 2, 10, 11, 3; rồi 4, 7, 9, 6', t7='Con đường của câu chuyện trong sáu ô',
-               road_=[('Đường đi', 'nhân 5, bỏ các vòng 13'), ('Cấp', 'lần đầu về lại phiến 1'), ('Không có cổ', 'bước nào cũng gỡ lại được'),
+               road_=[('Đường đi', 'nhân 5, bỏ các vòng 13'), ('Cấp', 'lần đầu về lại phiến 1'), ('Không có đuôi', 'bước nào cũng gỡ lại được'),
                       ('Đồng hồ đếm bước', 'nhịp đếm theo vòng d'), ('Các vòng bằng nhau', '12 = 3 · 4'), ('Quy tắc', 'cấp là ước của φ(n)')]),
 }
 
@@ -87,9 +87,8 @@ def third(t, num):
         s.arrow(x1 + 18 * u, y1 + 18 * v, x2 - 18 * u, y2 - 18 * v, ORANGE if i in (2, 8) else INK, 3 if i in (2, 8) else 2)
     for i, (x, y) in enumerate(road + ring):
         stone(x, y, '1' if i == 0 else '', ORANGE if i == 3 else '#fff')
-    s.text(80, 262, t['road'], size=16)
+    s.text(80, 262, t['tail'], bold=True)
     s.text(cx, cy + 6, t['ring'], size=16)
-    s.text(200, 105, t['neck'], at='end', bold=True)
     s.line(395, 20, 395, 280, PALE, 2)
     s.text(550, 40, t['near'], bold=True)
     stone(560, 150, '', ORANGE, 24)

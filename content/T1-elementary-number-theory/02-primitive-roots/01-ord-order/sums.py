@@ -1,5 +1,5 @@
 """The numbers of T1 2.1: the way of each dancer on a dial, and the first beat at which the dancer is home."""
-from math import gcd, lcm
+from math import gcd
 
 
 def way(a, n, start=1):
@@ -39,8 +39,7 @@ if __name__ == '__main__':
     assert pow(5, 13, 13) == 5 and 5 ** 0 == 1 and pow(5, 2, 13) == pow(5, 6, 13) == pow(5, 1002, 13) == 12
     # jumps on the way of dancer 2
     assert [pow(2, k, 13) for k in (1, 2, 3, 5)] == [2, 4, 8, 6] and [12 // gcd(k, 12) for k in (1, 2, 3, 5)] == [12, 6, 4, 12]
-    # two dials
-    assert order(2, 7) == 3 and order(2, 11) == 10 and order(2, 77) == 30 == lcm(3, 10)
+    assert [5 * k % 12 for k in range(1, 13)] == [5, 10, 3, 8, 1, 6, 11, 4, 9, 2, 7, 0] and 4 * 3 == 12
     # think about it
     assert way(2, 7) == [1, 2, 4] and pow(2, 100, 7) == 2 and 100 == 33 * 3 + 1
     assert [order(a, 11) for a in units(11)] == [1, 10, 5, 5, 5, 10, 10, 10, 5, 2]
