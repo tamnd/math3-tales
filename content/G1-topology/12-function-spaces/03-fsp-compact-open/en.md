@@ -11,7 +11,7 @@ They wanted a machine that gives the temperature at each mile. Ascoli built one,
 
 If there is always a place on the road where the map is bad, must we throw all these maps away?
 
-![Figure 1. Oliver on the endless road. The red flag marks the place where the newest map is wrong by one degree.](figs/01-en.svg)
+![Figure 1. Oliver on the evening of the second day, just before mile 40. By now map 60 has come, so the red flag belongs at mile 60.](figs/01-en.svg)
 
 ::: {.verse}
 **Oliver Rides After the Error**
@@ -50,9 +50,9 @@ In the third column the errors go to $0$, and in the fourth as well. The pedlar 
 
 ## Three inspectors
 
-So there are three ways to inspect a row of machines. The first inspector chooses single inputs, as the cards of Tale 12.1 do. The third one demands one number for the whole library of inputs. Between them stands a new one. He chooses a stretch and demands one number for the whole stretch.
+So there are three ways to inspect a row of machines. The first inspector chooses single inputs, as the slips of Tale 12.1 do. The third one demands one number for the whole library of inputs. Between them stands a new one. He chooses a stretch and demands one number for the whole stretch.
 
-What is a stretch if the inputs are not on a road? Chapter 5 had the word for it. A set is compact if, from any collection of open rugs that covers it, finitely many rugs already cover it. On a road each piece with both its ends is compact, and the whole road is not. So the second inspector chooses any compact set $K$ of inputs. A row of functions **converges compactly** to $f$ if on each compact $K$ the largest gap between $f_n$ and $f$ goes to $0$.
+What is a stretch if the inputs are not on a road? Chapter 5 had the word for it. A set is compact if, from any collection of open rugs that covers it, finitely many rugs already cover it. On a road each piece with both its ends is compact. The endless road is not. Lay one rug from the start to mile $1$, one to mile $2$, one to mile $3$ and so on. Together they cover the road, but any finitely many of them come to an end somewhere. So the second inspector chooses any compact set $K$ of inputs. A row of functions **converges compactly** to $f$ if on each compact $K$ the largest gap between $f_n$ and $f$ goes to $0$.
 
 ![Figure 3. What each inspector looks at: single inputs, one stretch as a whole, or everything.](figs/03-en.svg)
 
@@ -62,7 +62,7 @@ What is a stretch if the inputs are not on a road? Chapter 5 had the word for it
 | $\frac xn$ on the endless road | 0 | yes | yes | no |
 | $\frac{\sin x}n$ on the endless road | 0 | yes | yes | yes |
 
-The mountain fails with the second inspector because he can choose the whole day from midnight to midnight, and there it keeps its height of $1$. A row that passes the third inspector also passes the second, and one that passes the second also passes the first, since a single input is a compact set. If the whole library of inputs is compact, the second inspector can choose all of it, and then he and the third are equally strict.
+In the last row $\sin x$ swings between $-1$ and $1$ all along the road, so machine $n$ is nowhere wrong by more than $\frac1n$. The mountain fails with the second inspector because he can choose the whole day from midnight to midnight, and there it keeps its height of $1$. A row that passes the third inspector also passes the second, and one that passes the second also passes the first, since a single input is a compact set. If the whole library of inputs is compact, the second inspector can choose all of it, and then he and the third are equally strict.
 
 Continuity is safe with the second inspector. On each stretch the convergence is uniform, so by the three planks the limit has no jump there. Each mile of the road lies inside some stretch that reaches a little further, so the limit has no jump anywhere.
 
@@ -70,19 +70,21 @@ Continuity is safe with the second inspector. On each stretch the convergence is
 
 Up to now each inspector has carried a ruler, because "wrong by one degree" is a distance between two answers. But this is Topolia. There are machines whose answers lie in a place where nobody has a ruler, and such a place has nothing but its list of open sets. Can one still say that two of these machines are near each other?
 
-Ascoli took a new kind of card out of his hat. The old card had a test at one input: the answer at $x$ must lie in the open set $U$. The new one has a test for a whole compact set $K$: all answers on $K$ must lie in $U$. In a picture this is a gate. It stands over the stretch $K$, its opening is $U$, and the graph has to go through without touching the posts above and below.
+Ascoli took a new kind of slip out of his pocket. The old slip had tests at single inputs: the answer at $x$ must lie in the open set $U$. The new one has a test for a whole compact set $K$: all answers on $K$ must lie in $U$. In a picture this is a gate. It stands over the stretch $K$, its opening is $U$, and the graph has to go through without touching the beam above or the sill below.
 
 ![Figure 4. A gate over the stretch K with the opening U. The blue graph passes. The orange one is inside at both ends of K, but it leaves the opening in between.](figs/04-en.svg)
 
-The set of all continuous machines that pass is written $V(K,U)$. A card may have several gates, but again only finitely many. The topology that we get is called the **compact-open topology**, because each gate has a compact set below and an open set at the side. No distance occurs in it.
+The set of all continuous machines that pass is written $V(K,U)$. A slip may have several gates, but again only finitely many. The topology that we get is called the **compact-open topology**, because each gate has a compact set below and an open set at the side. No distance occurs in it.
 
 ## Why the stretch must be compact
 
 Take the row $\frac1x-\frac1n$ for the miles $x$ from $1$ on. It converges to $\frac1x$ in the strictest way, since the gap is $\frac1n$ at each mile. Now put up an unlawful gate: "on the whole road from mile $1$ on, the answers must be above $0$." The machine $\frac1x$ passes. Machine $100$ of the row fails, because at mile $200$ it says $\frac1{200}-\frac1{100}=-\frac1{200}$. Machine $n$ fails at mile $2n$ in the same way. This gate would send away a row that satisfies even the King.
 
-![Figure 5. The curve 1/x stays above 0, but the room under it shrinks to nothing. Machine 5 of the row is the same curve, moved down by one fifth, and it goes below 0 after mile 5.](figs/05-en.svg)
+![Figure 5. The curve 1/x stays above 0, but the room under it shrinks to nothing. Up to mile 10 the grey strip of height 1/10 fits under it. Machine 5 of the row is the same curve, moved down by one fifth, and it goes below 0 after mile 5.](figs/05-en.svg)
 
-On the stretch from $1$ to $10$ this cannot happen. There $\frac1x$ has a smallest value, $\frac1{10}$. So there is some room below the graph, and from machine $11$ on the whole row passes. This is what compactness does for us: over a compact $K$ a graph that goes through an open gate always keeps a little room, everywhere at the same time.
+On the stretch from $1$ to $10$ this cannot happen. There $\frac1x$ has a smallest value, $\frac1{10}$. So there is some room below the graph, and from machine $11$ on the whole row passes.
+
+This is what compactness does for us, and not only for $\frac1x$. Let any continuous graph go through a gate over a compact $K$. At each input it has some room to the beam and the sill. The graph does not jump, so on a small rug round this input at least half of that room is left. Finitely many of these rugs cover $K$, and the smallest of their finitely many rooms is there over the whole of $K$ at the same time.
 
 ## Two descriptions, one topology
 
@@ -94,11 +96,13 @@ For the other half Alice had to build gates that force a small gap. She took ten
 
 If a machine passes all the gates, then at each mile its answer and the true temperature lie in the same window. So they differ by less than one degree. Six gates were enough here, and for any continuous temperature on any compact set finitely many are enough. That is the rule of the rugs again: round each mile there is a rug on which the temperature stays in one window, and finitely many rugs cover $K$.
 
-There is a present inside this theorem. The gates do not know which ruler we use. If two rulers give the same open sets, as in the shop of Chapter 10, then they also give the same limits on compact stretches.
+There is a present inside this theorem. The gates do not know which ruler we use. In Chapter 10 a long ruler was cut off at $1$, and the short one had the same open sets as the long one. Then both have the same gates too. So a row of machines that arrives on each compact stretch by one of these rulers arrives by the other as well.
 
 ## A library with three machines
 
-Function spaces are usually so large that nobody can write them down. Here is one that fits on a postcard. Take a place with only two points $a$ and $b$, whose open sets are $\varnothing$, $\{a\}$ and $\{a,b\}$. No ruler fits this place, because the point $b$ has no neighbourhood without $a$. A machine takes $a$ or $b$ and answers $a$ or $b$.
+The gates were made for places without a ruler, and so far we have not used them in any. The smallest such place has a library that fits on a postcard. It has only two points $a$ and $b$, and its open sets are $\varnothing$, $\{a\}$ and $\{a,b\}$. A ruler would give $a$ and $b$ a distance, and then each of them would have a small neighbourhood without the other. But here every neighbourhood of $b$ contains $a$.
+
+A machine takes $a$ or $b$ and answers $a$ or $b$. Machine A always answers $a$, machine B always answers $b$, and machine I gives back what it was given. When is such a machine continuous? Without a ruler we use the test of Tale 2.1: for each open set of answers, the inputs that get an answer in it must form an open set. For $\varnothing$ and $\{a,b\}$ this is always so. There remains the open set $\{a\}$.
 
 | Machine | Answer to $a$ | Answer to $b$ | Inputs with the answer $a$ | Continuous? |
 |---|:---:|:---:|:---:|---|
@@ -107,9 +111,9 @@ Function spaces are usually so large that nobody can write them down. Here is on
 | B | $b$ | $b$ | $\varnothing$, open | yes |
 | the swap | $b$ | $a$ | $\{b\}$, not open | no |
 
-So the library holds three machines. The gate "$a$ must answer $a$" lets A and I pass. The gate "$b$ must answer $a$" lets only A pass. The other gates give nothing new, and the open sets of the library are $\varnothing$, $\{A\}$, $\{A,I\}$ and $\{A,I,B\}$.
+So the library holds three machines. The gate "$a$ must get the answer $a$" lets A and I pass. The gate "$b$ must get the answer $a$" lets only A pass, and so does the gate that asks this of both. A gate with the opening $\{a,b\}$ lets everybody pass, and one with the opening $\varnothing$ nobody. There are no others, and the open sets of the library are $\varnothing$, $\{A\}$, $\{A,I\}$ and $\{A,I,B\}$.
 
-![Figure 7. The whole library of the place with two points. Each frame is an open set. Every open set that contains B contains the other machines too.](figs/07-en.svg)
+![Figure 7. The whole library of the place with two points. Each frame is an open set. The empty set is open too, but there is nothing in it to draw. The only open set with B in it contains all three machines.](figs/07-en.svg)
 
 We have a sense of near and far among machines, and no number was used.
 
@@ -119,15 +123,15 @@ Engineers live with the second inspector. The function $e^x$, which describes gr
 
 ![Figure 8. From the bad mile that runs away to a topology without a ruler.](figs/08-en.svg)
 
-Ascoli bought a rubber stamp. Since that day each map for the endless road carries the words "Which stretch, please?", and the country pays by return of post, although the bill arrives in pieces.
+Ascoli bought a rubber stamp. Since that day each map for the endless road carries the words "Which stretch, please?", and the country pays by return of post, although each banknote arrives in pieces.
 
 ::: {.verse}
 **The Three Inspectors**
 
-| One man looks at a post or two
+| One man looks at a stone or two
 |     And stamps the paper: good.
-| One wants to see the whole road through
-|     And would be there, if he could.
+| One wants it right the whole road through,
+|     As no map ever could.
 |
 | The new one says: "Give me a stretch
 |     With both its ends in view.
@@ -136,8 +140,8 @@ Ascoli bought a rubber stamp. Since that day each map for the endless road carri
 |
 | He has no ruler in his coat,
 |     No number in his book.
-| He watches how the graph will float
-|     And gives the gate a look.
+| If all goes through, he makes a note,
+|     And that is all it took.
 :::
 
 We can now say of a whole machine that it lies in an open set, just as we say it of a point on a road. Oliver looked at the machine in his hands, and then at the slot of the next one. If a machine is a point, can one put it into the slot of another machine?
@@ -154,7 +158,7 @@ We can now say of a whole machine that it lies in an open set, just as we say it
 >
 > **Proposition.** If $Y$ is Hausdorff, so is $C(X,Y)$. If $X$ is locally compact and continuous $f_n$ converge compactly to $f$, then $f$ is continuous.
 
-How to read the signs: $f(K)\subseteq U$ says that all answers on $K$ lie in $U$. The gate over a single input, $V(\{x\},U)$, is the old card with one test. Hausdorff means that two different points have neighbourhoods without a common point (Chapter 6). Locally compact means that each point has a compact set round it with room on all sides (Chapter 5).
+How to read the signs: $f(K)\subseteq U$ says that all answers on $K$ lie in $U$. The gate over a single input, $V(\{x\},U)$, is the old slip with one test. A subbasis is the stock of single gates from which the slips are made. A neighbourhood basis of $f$ is a collection of neighbourhoods of $f$ such that each neighbourhood of $f$ contains one of them. A space is discrete if each single point is an open set. Hausdorff means that two different points have neighbourhoods without a common point (Chapter 6). Locally compact means that each point has a compact set round it with room on all sides (Chapter 5).
 
 The proof of the theorem is the one in the story, with one more step: from each piece one takes its closed part inside $K$, so that the piece is compact and may carry a gate.
 
@@ -171,11 +175,11 @@ The proof of the theorem is the one in the story, with one more step: from each 
 ## Think about it
 
 1. The country builds a wall at mile $500$, and the road ends there. Which inspectors are satisfied with the row $\frac xn$ now?
-2. In the compact-open topology, why may a card have only finitely many gates? Try the row $\frac xn$ with one gate for each mile $1$, $2$, $3$ and so on.
+2. In the compact-open topology, why may a slip have only finitely many gates? Try the row $\frac xn$ with one gate for each mile $1$, $2$, $3$ and so on.
 3. In the library with three machines, the row I, I, I and so on converges to I. Does it converge to another machine as well?
 
 ::: {.answers}
-**Answers.** 1. All three. The largest error on the whole road is now $\frac{500}n$ degrees, and it goes to $0$. With both ends in place the whole road is compact, so the second and the third inspector ask for the same thing. 2. With infinitely many gates one could write a card that no machine of the row passes. For example, let the gate over mile $k$ demand an answer between $-\frac1k$ and $\frac1k$. The machine $0$ passes. Machine $n$ says $\frac nn=1$ at mile $n$, which is not below $\frac1n$. So each machine fails somewhere, although the maps get better on every stretch. 3. Yes, it converges to B. The only open set that contains B is the whole library, and I lies in it. A row can have two limits here because the place $\{a,b\}$ is not Hausdorff.
+**Answers.** 1. All three. The largest error on the whole road is now $\frac{500}n$ degrees, and it goes to $0$. With both ends in place the whole road is compact, so the second and the third inspector ask for the same thing. 2. With infinitely many gates one could write a slip that no machine of the row passes. For example, let the gate over mile $k$ demand an answer between $-\frac1k$ and $\frac1k$. The machine $0$ passes. Machine $n$ says $\frac nn=1$ at mile $n$, which is not below $\frac1n$. So each machine fails somewhere, although the maps get better on every stretch. 3. Yes, it converges to B. The only open set that contains B is the whole library, and I lies in it. A row can have two limits here because the place $\{a,b\}$ is not Hausdorff.
 :::
 
 ## History notes

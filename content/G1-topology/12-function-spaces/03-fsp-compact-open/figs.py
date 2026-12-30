@@ -5,25 +5,25 @@ from sums import MAPS, pieces, warm
 
 TEXT = {
     'en': dict(
-        mile='mile', bad='wrong by 1 degree', deg='error in degrees', one='1 degree', stretch='stretch K', map='map', k='K', u='U',
+        mile='mile', bad='map 60: wrong by 1 degree', deg='error in degrees', one='1 degree', stretch='stretch K', map='map', k='K', u='U',
         who=['first inspector', 'second inspector', 'third inspector'], sees=['single inputs', 'one compact stretch', 'the whole road'],
         ok='passes', no='does not pass', base='1/x', moved='1/x − 1/5', room='room 1/10', temp='degrees', win='one degree', open='open set',
         machines=['A: a, a', 'I: a, b', 'B: b, b'], sets=['{A}', '{A, I}', '{A, I, B}'],
         road=[('The bad mile', 'it runs away'), ('A stretch', 'good maps for each'), ('Three inspectors', 'point, stretch, all'),
               ('Gate', 'K below, U at the side'), ('Compact', 'some room is left'), ('Two views', 'the same open sets')],
-        titles=['Oliver on a bicycle on a long straight road with milestones; far ahead a red flag', 'Four straight lines from 0 that reach one degree at mile 10, 20, 50 and 100, and a grey stretch from 0 to 10',
+        titles=['Oliver on a bicycle on a long straight road with milestones 30, 40, 50 and 60; at mile 60 a red flag', 'Four straight lines from 0 that reach one degree at mile 10, 20, 50 and 100, and a grey stretch from 0 to 10',
                 'Three roads: with marked points, with a marked stretch, and marked as a whole', 'A rectangular opening over a stretch K; a blue curve goes through it, an orange curve bulges out above',
                 'The curve 1/x above the axis and the same curve lowered by one fifth, which crosses the axis at 5', 'A temperature curve over ten miles that runs through six windows, each one degree high',
                 'Three frames inside each other with the machines A, I and B', 'Six steps: the bad mile, a stretch, three inspectors, gate, compact, two views']),
     'vi': dict(
-        mile='dặm', bad='sai 1 độ', deg='sai số tính bằng độ', one='1 độ', stretch='đoạn K', map='bản đồ', k='K', u='U',
+        mile='dặm', bad='bản đồ 60: sai 1 độ', deg='sai số tính bằng độ', one='1 độ', stretch='đoạn K', map='bản đồ', k='K', u='U',
         who=['viên thanh tra thứ nhất', 'viên thanh tra thứ hai', 'viên thanh tra thứ ba'], sees=['từng số riêng lẻ', 'một đoạn compact', 'cả con đường'],
         ok='chui lọt', no='không lọt', base='1/x', moved='1/x − 1/5', room='khoảng hở 1/10', temp='nhiệt độ', win='một độ', open='tập mở',
         machines=['A: a, a', 'I: a, b', 'B: b, b'], sets=['{A}', '{A, I}', '{A, I, B}'],
-        road=[('Chỗ sai', 'nó cứ chạy xa'), ('Một đoạn', 'đoạn nào cũng ổn'), ('Ba thanh tra', 'số lẻ, đoạn, tất cả'),
+        road=[('Chỗ sai', 'nó cứ chạy xa'), ('Một đoạn', 'đoạn nào cũng ổn'), ('Ba viên thanh tra', 'từng số, từng đoạn, tất cả'),
               ('Cánh cổng', 'K ở dưới, U ở bên'), ('Compact', 'luôn còn khoảng hở'), ('Hai cách nhìn', 'cùng những tập mở')],
-        titles=['Oliver đạp xe trên con đường thẳng dài có các cột mốc; tít phía trước là lá cờ đỏ', 'Bốn đường thẳng đi từ 0 và chạm mức một độ ở các dặm 10, 20, 50 và 100, cùng một đoạn màu xám từ 0 đến 10',
-                'Ba con đường: đánh dấu vài điểm, đánh dấu một đoạn, và đánh dấu toàn bộ', 'Một khoảng trống hình chữ nhật trên đoạn K; đường cong xanh chui qua, đường cong cam phình ra phía trên',
+        titles=['Oliver đạp xe trên con đường thẳng dài có các cột mốc 30, 40, 50 và 60; ở dặm 60 là lá cờ đỏ', 'Bốn đường thẳng đi từ 0 và chạm mức một độ ở các dặm 10, 20, 50 và 100, cùng một đoạn màu xám từ 0 đến 10',
+                'Ba con đường: đánh dấu vài điểm, đánh dấu một đoạn, và đánh dấu toàn bộ', 'Một lòng cổng hình chữ nhật trên đoạn K; đường cong xanh chui qua, đường cong cam phình ra phía trên',
                 'Đường cong 1/x ở trên trục và chính nó hạ xuống một phần năm, cắt trục ở 5', 'Đường nhiệt độ dọc mười dặm chạy qua sáu ô cửa, mỗi ô cao một độ',
                 'Ba khung lồng nhau với các máy A, I và B', 'Sáu bước: chỗ sai, một đoạn, ba thanh tra, cánh cổng, compact, hai cách nhìn']),
 }
@@ -33,19 +33,18 @@ def one(t, num):
     s = Sheet(700, 280)
     s.path('M0 214C160 204 300 212 420 206S640 200 700 204V280H0z', '#cfe0b6')
     s.poly([(0, 236), (700, 214), (700, 222), (0, 258)], '#d9c39a', '#a58a5a', 1.5)
-    for x, n in ((40, 0), (250, 10), (400, 20), (505, 30), (585, 40), (640, 50)):
+    for x, n in ((40, 30), (256, 40), (425, 50), (566, 60)):
         y, k = 236 - x * .031, 1 - x / 1100
         s.rect(x - 9 * k, y - 34 * k, 18 * k, 34 * k, '#fff', INK, 1.5, r=4)
-        if n < 40:
-            s.text(x, y - 42 * k, n, size=15, bold=True)
+        s.text(x, y - 42 * k, n, size=15, bold=True)
     s.add(kit.person(('oliver', dict(h=112)), 148, 214, 1, 1, 0))
     for x in (108, 190):
         s.ring(x, 224, 25, colour=INK, width=3.5, dash='')
         s.ring(x, 224, 3, colour=INK, width=3, dash='')
     s.path('M108 224L132 184H176L148 224zM176 184L190 224M176 184L172 168L188 164M132 184L128 176', 'none', '#b5472f', 4)
     s.line(116, 175, 140, 175, INK, 6)
-    s.line(668, 214, 668, 128, INK, 3)
-    s.poly([(666, 128), (630, 140), (666, 152)], '#c0392b')
+    s.line(596, 217, 596, 128, INK, 3)
+    s.poly([(598, 128), (634, 140), (598, 152)], '#c0392b')
     s.text(690, 112, t['bad'], at='end')
     s.text(40, 172, t['mile'], size=15)
     return s
@@ -137,6 +136,7 @@ def five(t, num):
     s.text(50, 246, '0', at='end', size=15)
     s.text(x(2) + 14, y(.5) - 8, t['base'], at='start', colour=BLUE, bold=True)
     s.text(x(7.4), 298, t['moved'], at='start', colour=ORANGE, bold=True)
+    s.rect(x(1), y(.1), x(10) - x(1), 240 - y(.1), GREY, opacity=.3)  # the room that is there up to mile 10
     s.line(x(10), y(.1), x(10), 240, INK, 3)
     s.text(x(10), y(.1) - 14, t['room'])
     s.text(672, 230, t['mile'], at='end', size=15)
