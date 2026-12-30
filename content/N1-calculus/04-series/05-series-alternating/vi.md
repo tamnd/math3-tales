@@ -1,240 +1,160 @@
 ---
 title: Một bước tới, một bước lui ngắn hơn
+form: 2
+quote: "Sáng nay tôi đã mở và đóng mười một lần. Các vị quyết giùm cho."
+by: "Cánh cổng ở cuối cây cầu đá phẳng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Từ thứ Tư, một chồng đá phẳng cứ nhoài dần ra trên mặt sông, và trưa thứ Bảy thì cỏ phải qua được sông. Trong chín mươi viên đã có sáu mươi viên nằm vào chỗ. Oliver đi ủng thuê để đẩy đá, và trả tiền thuê bằng xô mỡ với cái bàn chải. Nhưng ở bờ bên kia chỉ có một chỗ phẳng để đặt viên cuối cùng xuống, và trên chỗ ấy có một con cừu đực đang đứng.
+Cánh cổng ở cuối cầu không quyết được là mình đang mở hay đang đóng. Oliver vừa đẩy một cái. Cổng đưa ra trên ngưỡng đá $1$ mét, lui về $\frac12$ mét, lại ra $\frac13$, về $\frac14$, và cứ thế, mỗi lần kẽo kẹt một tiếng.
+
+Bác thợ nề Dolsemm quỳ bên cạnh, tay cầm búa và đục. Bác phải đục một cái khấc trên ngưỡng đá để cài chốt, đúng chỗ cánh cổng sẽ đứng yên. "Thế bao giờ mới yên?" bác hỏi. Alice nhìn cánh cổng, lúc ấy đang đi ra $\frac15$ mét. Một vật đi qua đi lại mà lần thứ $n$ đi $\frac1n$ mét thì làm gì có lần cuối.
+
+![Hình 1. Đầu cánh cổng trên ngưỡng đá. Bắt đầu từ 0, ra tới 1 mét, lui về 1/2, ra tới 5/6 rồi lui về 7/12.](figs/01-vi.svg)
+
+Liệu có thể biết cổng sẽ đứng yên ở đâu trong khi cổng còn đang đưa?
+
+## Hai bức tường xích lại gần
+
+"Phải chờ thôi," Oliver nói rồi ngồi xuống. Alice ghi lại những chỗ cánh cổng quay đầu.
+
+| Lần đưa | Ra hay vào (m) | Quay đầu ở (m), khoảng |
+|---:|---:|---:|
+| 1 | +1 | 1,000 |
+| 2 | −1/2 | 0,500 |
+| 3 | +1/3 | 0,833 |
+| 4 | −1/4 | 0,583 |
+| 5 | +1/5 | 0,783 |
+| 6 | −1/6 | 0,617 |
+
+Các số ở cột cuối là các tổng riêng, tức là tổng ghi lại sau từng lần. Số đầu là $1$, số thứ hai là $1-\frac12$, số thứ ba là $1-\frac12+\frac13$. Một tổng mà dấu cộng và dấu trừ thay phiên nhau gọi là **chuỗi đan dấu**:
+
+$$1-\frac12+\frac13-\frac14+\frac15-\frac16+\cdots$$
+
+Hãy chỉ đọc những chỗ quay đầu phía ngoài: $1{,}000$, $0{,}833$, $0{,}783$. Chúng lùi dần vào. Phải thế thôi, vì cổng đã lui về $\frac12$ mà chỉ ra lại có $\frac13$, làm sao tới được chỗ cũ. Bây giờ đọc những chỗ phía trong: $0{,}500$, $0{,}583$, $0{,}617$. Chúng nhích dần ra, cũng vì lý do ấy.
+
+Vậy mỗi lần đưa dựng lên một bức tường mà cổng không bao giờ vượt qua nữa. Sau hai lần đầu, cổng bị giữ giữa $0{,}5$ và $1$. Sau hai lần nữa, bị giữ giữa $0{,}583$ và $0{,}833$. Khoảng hở giữa hai chỗ quay đầu cuối cùng dài bằng đúng lần đưa cuối, và co lại về $0$.
+
+![Hình 2. Các chỗ quay đầu của hai mươi lần đưa. Phía ngoài hạ xuống, phía trong nhích lên, khoảng ở giữa khép lại.](figs/02-vi.svg)
+
+Vì thế chỉ có một chỗ cho cổng đứng yên. Các chỗ phía trong tăng dần và có một cái trần, chẳng hạn điểm $1$, nên chúng tiến về một số. Các chỗ phía ngoài giảm dần và có một cái sàn, nên chúng cũng tiến về một số. Hai số ấy cách nhau ít hơn bất kỳ lần đưa nào, mà các lần đưa thì tiến về $0$. Vậy hai số là một. Ta gọi số đó là $L$.
+
+Đây là **tiêu chuẩn chuỗi đan dấu**: nếu các lần đưa đổi dấu luân phiên, lần sau ngắn hơn lần trước, và tiến về $0$, thì chuỗi có tổng.
+
+## Đục ngay bây giờ
+
+Bác Dolsemm đâu cần biết là có một chỗ như thế. Bác cần biết chỗ ấy nằm ở đâu, để còn về ăn tối. Nhưng bác đã thấy một điều mà hai bạn kia chưa thấy. Cổng luôn đứng yên ở giữa hai chỗ quay đầu cuối cùng. Nếu cổng vừa quay đầu, và lần đưa tới dài $\frac1{10}$ mét, thì chỗ $L$ nằm trên chính quãng đường của lần đưa tới ấy. Vậy chỗ ấy cách đây không quá $\frac1{10}$ mét.
+
+Thế là sai số không bao giờ lớn hơn lần đưa đầu tiên mà bạn bỏ qua. Bạn còn biết cả phía: sau một lần đưa ra thì cổng ở quá phía ngoài, sau một lần lui về thì ở quá phía trong.
+
+| Số lần đã xem | Cổng ở (m) | Sai số không quá (m) | Thật ra khoảng (m) |
+|---:|---:|---:|---:|
+| 9 | 0,745635 | 1/10 | 0,0525 |
+| 99 | 0,698172 | 1/100 | 0,0050 |
+| 999 | 0,693647 | 1/1000 | 0,0005 |
+| 9999 | 0,693197 | 1/10000 | 0,00005 |
+
+Mức chặn này đáng tin, có điều cánh cổng chậm quá. Muốn thêm một chữ số thì phải xem số lần gấp mười. Và hãy nhìn cột cuối: sai số thật lần nào cũng xấp xỉ một nửa mức chặn.
+
+Bác Dolsemm cũng nhận ra điều ấy, cái đục vẫn cầm trong tay. Hai lần đưa liền nhau dài gần bằng nhau. Vậy $L$ nằm gần ngay chính giữa hai chỗ quay đầu cuối cùng, và bác vạch vào chính giữa. Sau mười lần đưa, điểm giữa nằm ở $0{,}6956$ mét, chỉ sai có $2{,}5$ mi-li-mét. Sau một trăm lần thì chỉ sai một phần bốn mươi mi-li-mét, không cái đục nào khéo được đến thế.
+
+![Hình 3. Các khoảng giữa hai chỗ quay đầu liền nhau. Khoảng sau nằm lọt trong khoảng trước, và chấm ở chính giữa đã gần đích từ sớm.](figs/03-vi.svg)
+
+Chính số ấy là $L=0{,}693147\ldots$, logarit tự nhiên của $2$. Vì sao lại đúng là số này thì một chương sau trong sách sẽ cho thấy. Còn để đục cái khấc, biết đến mi-li-mét là vừa.
+
+::: {.verse}
+**Cánh cổng**
+
+| Cổng ra rồi cổng lại vào,
+| Vào thì ngắn lại, ra nào dài đâu.
+| Khoảng này ôm trọn khoảng sau,
+| Khoảng sau lại hẹp, dẫn nhau về gần.
+| Đừng chờ cổng đứng yên dần,
+| Hai đầu mút cuối, cứ cầm thước ra.
+| Cổng dù kẽo kẹt rên la,
+| Chốt kia nằm giữa, chẳng xa chỗ nào.
 :::
 
-Sáng thứ Sáu, con cừu đực vẫn còn đấy. Nó đứng ngủ, hai móng trước quay ra sông.
+## Hai cánh cổng không chịu yên
 
-"Bác quát nó đi ạ," Oliver nói.
+Oliver bắt đầu thử những cánh cổng khác trong đầu. Quy tắc đòi ba điều, và thiếu điều nào cũng không xong.
 
-"QUÁT RỒI," cái tù và ở bờ bên kia nói. "NÓ KHÔNG NGHE TIẾNG SỪNG. NÓ CÓ SẴN HAI CÁI RỒI."
+Ở cánh cổng thứ nhất, lần sau có ngắn hơn lần trước nhưng không tiến về $0$. Lần thứ $n$ dài $1+\frac1n$ mét. Các chỗ quay đầu là $2$, $0{,}5$, $1{,}833$, $0{,}583$. Phía ngoài lùi vào, phía trong nhích ra, nhưng giữa hai bên lúc nào cũng còn hơn một mét. Cánh cổng này sẽ đưa qua đưa lại mãi giữa hai nơi.
 
-"Bác đẩy nó được không ạ?" Alice hỏi.
+Ở cánh cổng thứ hai, các lần đưa tiến về $0$, nhưng không phải lần sau nào cũng ngắn hơn lần trước. Cổng đi ra $1,\frac12,\frac13,\ldots$ và đi vào $1,\frac14,\frac19,\ldots$. Lần thứ ba và thứ tư là ra $\frac12$, vào $\frac14$, rồi tiếp theo ra $\frac13$, vào $\frac19$. Các lần đi vào cộng lại chưa tới $2$. Còn các lần đi ra chính là những bậc nhô của chồng đá phẳng làm nên cây cầu, phiến trên nhô hơn phiến dưới, cộng lại thì vượt qua mọi con số. Vậy cánh cổng cứ lững thững bỏ đi dọc bờ sông.
 
-"ĐẨY RỒI," cái tù và nói. "TÔI CÒN ĐANG ƯỚT ĐÂY."
+![Hình 4. Phía trên, cánh cổng có các lần đưa không tiến về 0. Phía dưới, cánh cổng ra nhiều hơn vào. Cả hai đều không đứng yên.](figs/04-vi.svg)
 
-Bác Dolsemm nhìn con cừu như nhìn một bức tường. "Viên cuối nằm xuống bờ ấy," bác nói. "Nó cần một khoảng đất rộng hai bàn tay, tính từ mép vào. Tôi không đặt đá lên chân ai cả."
+| Cánh cổng | Lần sau luôn ngắn hơn? | Tiến về 0? | Có đứng yên? |
+|---|---|---|---|
+| $1,-\frac12,\frac13,-\frac14,\ldots$ | Có | Có | Có |
+| $2,-\frac32,\frac43,-\frac54,\ldots$ | Có | Không | Không |
+| $1,-1,\frac12,-\frac14,\frac13,-\frac19,\ldots$ | Không | Có | Không |
 
-"Nó đứng đấy làm gì thế?" giáo sư hỏi.
+Điều kiện "lần sau ngắn hơn lần trước" dựng lên những bức tường. Điều kiện "tiến về $0$" khép khoảng hở giữa chúng. Quy tắc chỉ nói rằng cánh cổng có đủ các điều ấy thì sẽ đứng yên. Quy tắc không nói cánh cổng nào khác cũng bỏ đi: có những cánh cổng vẫn đứng yên dù vài lần đưa hơi dài.
 
-"NÓ CHỜ CỎ," cái tù và nói. "NÓ BIẾT CỎ SANG TỪ PHÍA CÁC BÁC. THẾ LÀ NÓ BƯỚC TỚI. RỒI NÓ THẤY NƯỚC SÂU, NÓ LÙI. RỒI NÓ NGHĨ LÙI THẾ THÌ XA QUÁ."
+## Máy tính biết sin bằng cách nào?
 
-Bác chăn cừu có cây gậy khắc vạch, và bác đã đo mấy dấu móng, vì ở trên bờ sông thì cũng chẳng có mấy việc để làm. Tới một mét, thế là ra đến tận mép. Rồi lui nửa mét. Rồi tới một phần ba mét, lui một phần tư. Đến đấy thì con cừu ngủ mất.
+Bạn bấm phím sin của $1$. (Số $1$ ở đây là góc một radian, khoảng $57$ độ.) Nhiều chương trình tính số này bằng một tổng đan dấu:
 
-"MỖI LẦN NÓ KÉM GAN ĐI MỘT TÍ," cái tù và nói. "NHƯNG CŨNG BỚT SỢ ĐI MỘT TÍ."
+$$\sin 1=1-\frac1{3!}+\frac1{5!}-\frac1{7!}+\frac1{9!}-\cdots$$
 
-Oliver ngừng tay bàn chải. "Một, một nửa, một phần ba, một phần tư," cậu nói. "Cháu biết hàng số này. Cháu đang đi nó dưới *chân* đây. Nó làm gì có điểm cuối! Con cừu đi thẳng xuống sông mất!"
+Ở đây $3!$ nghĩa là $1\cdot2\cdot3=6$, còn $5!=120$ và $7!=5040$. Vì sao sin lại là một tổng như thế thì để dành cho một chương sau, hôm nay bạn hãy tạm tin. Nhưng phải cộng đến đâu? Lần sau luôn ngắn hơn lần trước, và tiến về $0$. Dừng sau bốn lần, bạn được $0{,}841468$. Lần tiếp theo sẽ là $\frac1{9!}$, tức là $\frac1{362880}$. Vậy sai số nhỏ hơn $0{,}000003$, và vì lần cuối là lần lui về nên giá trị này hơi thiếu một chút. Bạn không cần bảng tra nào để kiểm lại. Lần đưa đầu tiên bị bỏ qua đã nói hết.
 
-"Nhưng nó còn đi lui nữa mà," Alice nói.
+![Hình 5. Bốn lần đưa là đủ cho sin của 1. Từ lần thứ ba trở đi, các lần đưa quá ngắn, ở tỉ lệ này không còn thấy được.](figs/05-vi.svg)
 
-Câu ấy thì chẳng ai biết đáp thế nào. Thế là họ đặt viên thứ sáu mươi mốt. Viên đá rơi vào chỗ đánh rầm một cái, và ở bờ bên kia con cừu mở mắt, nhìn sông, rồi bước tới một bước. Bác chăn cừu cúi xuống với cây gậy.
+Còn một điều nữa Alice ghi ở lề giấy. Các lần đưa $1,\frac12,\frac13,\frac14,\ldots$ chính là các bậc nhô của chồng đá phẳng. Nếu lần nào cũng đi ra thì chúng vượt qua mọi chỗ trên sông. Chỉ vì một nửa số lần quay trở vào mà cánh cổng mới đứng yên.
 
-"MỘT PHẦN NĂM," cái tù và nói. "TẠI TIẾNG RẦM ĐẤY. NÓ BỊ THỨC."
+## Con đường đã đi
 
-"Vậy cứ một viên là nó bước một bước," bác Dolsemm nói. "Mà trước viên cuối còn hai mươi tám viên nữa. Rốt cuộc nó đứng ở đâu?"
+![Hình 6. Hỏi gì một tổng có dấu cộng trừ thay phiên.](figs/06-vi.svg)
 
-"TÔI ĐANG HỎI CÁC BÁC ĐẤY," cái tù và nói. "TRỜI RÉT THÌ TÔI KÊ DƯỚI CHÂN TRƯỚC CỦA NÓ MỘT VIÊN GẠCH NUNG ẤM. ĐÃ ĐỨNG TRÊN GẠCH THÌ NÓ NGOAN. NHƯNG KÊ CHỖ NÀO? TÔI CHỈ ĐƯỢC KÊ MỘT LẦN. AI XÊ GẠCH CỦA NÓ LÀ NÓ GIẬN."
+Cô khắc bài thơ thứ hai vào gỗ, ở chỗ chỉ khi cổng mở người ta mới thấy:
 
-"Viên gạch dài bao nhiêu ạ?" Oliver hét.
+::: {.verse}
+**Luật cái chốt**
 
-"MƯỜI XĂNG-TI-MÉT."
-
-![Hình 1. Sáng thứ Sáu. Bác chăn cừu lấy gậy đo dấu móng. Con cừu đực đứng đúng chỗ viên đá cuối cùng sẽ đặt xuống, và tiếng rầm nào cũng làm nó thức.](figs/1-ram.svg)
-
-## Cột số của Alice
-
-Đây là việc cộng, mà việc cộng thì về tay Alice. Cô ngồi xuống cạnh lò. Cô chẳng cần đợi con cừu. Nó có lệ của nó, còn cô có bút chì. Cô tính bằng xăng-ti-mét, kể từ chỗ hai móng trước đứng lúc đầu.
-
-| Sau bước thứ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|---|
-| Nó ở | 100 | 50 | 83 | 58 | 78 | 62 | 76 | 63 |
-
-Cô cứ tưởng các con số rồi sẽ lắng xuống. Mấy cái cọc lắng xuống, đôi ủng dây xanh cũng thế. Chỉ cần nhìn là thấy nó đang đi về đâu. Mấy số này thì nhảy.
-
-"Nó chẳng đi về *đâu* cả," cô nói. "Nó lên rồi lại xuống. Mỗi lần một ít hơn, nhưng vẫn lên rồi lại xuống."
-
-"Cháu muốn biết điều gì?" giáo sư hỏi.
-
-"Rốt cuộc nó đứng đâu ạ. Rồi cháu xem bây giờ nó ở đâu, thế là biết nó còn cách bao xa. Thế là biết mười xăng-ti-mét có đủ không."
-
-"Theo đúng thứ tự ấy à?"
-
-"Chứ còn thứ tự nào nữa ạ?" Alice nói. "Không biết *chỗ* thì làm sao cháu nói được là gần chỗ ấy đến đâu."
-
-Câu nghe có lý đến nỗi giáo sư ghi vào sổ.
-
-Cô cộng tiếp. Bước thứ mười chín ra 72, bước thứ hai mươi ra 67. Tay cô mỏi nhừ mà vẫn chẳng thấy chỗ nào. Euclid nằm cạnh cô, cách lò vừa đúng tầm. Lúc nãy nó nằm gần quá, rồi xa quá, rồi lại gần quá, và giờ thì nó ngủ. Chẳng ai hỏi nó làm thế nào.
-
-## Phấn trên tường
-
-Oliver không viết cột số được, vì cậu còn phải đi trong bánh xe. Nhưng cậu muốn biết con cừu có rơi xuống sông không. Thế là cậu lấy cả hai viên phấn sau tai bác Dolsemm, viên trắng và viên đỏ. Hễ tù và gọi một bước, cậu lại nhảy ra, vạch một vạch lên tường cầu, xa đúng bằng con cừu đã đi. Tới thì vạch trắng, lui thì vạch đỏ.
-
-"Phấn ấy là để vạch *đá*," bác Dolsemm nói. Nhưng bác cũng nhìn.
-
-Sau viên thứ sáu mươi hai thì có ba vạch trắng và ba vạch đỏ. Oliver đứng trước chúng, tóc dính đầy băng, và quên mất là phải quay vào bánh xe.
-
-Giờ thì bạn biết nhiều bằng Oliver rồi. Mấy vạch trắng ở 100, 83 và 78. Mấy vạch đỏ ở 50, 58 và 62. Chưa ai cho bạn biết rốt cuộc con cừu đứng ở đâu. Thế nhưng bạn nói được những chỗ mà nó không bao giờ đứng lại nữa. Đó là những chỗ nào? Và khi nào thì bác chăn cừu được kê gạch? Hãy nghĩ một lát, rồi đọc tiếp.
-
-"Chúng nó đi lại gần nhau," Oliver nói.
-
-Alice cầm sổ lại xem. "Em cũng có đấy thôi," cô nói. "Anh xem, vẫn mấy số ấy." Rồi cô nhìn lại bức tường. "Có điều em viết cái nọ dưới cái kia, còn anh để cái nọ cạnh cái kia."
-
-"Vạch trắng thì lùi về, vạch đỏ thì tiến lên. Bây giờ nó ở vạch đỏ này, sáu mươi hai. Nó từ *đây* sang." Oliver gõ vào vạch trắng cuối cùng. "Muốn về lại đấy thì nó phải bước đúng bước ấy một lần nữa. *Nguyên* cả bước. Mà bước sau lúc nào cũng ngắn hơn! Thế là nó không về được. Nó vừa ở đâu ra là không bao giờ về lại được đấy nữa!"
-
-"Không bao giờ à?" bác Dolsemm hỏi.
-
-"Đằng trước không, đằng sau cũng không. Cứ quay đầu là nó đóng sập một cánh cửa sau lưng. Nó bị nhốt giữa hai vạch cuối, mà cứ mỗi bước thì chính nó lại làm cái chuồng hẹp thêm!" Oliver cười to đến nỗi con cừu ngoảnh sang. "Nó không rơi được đâu. Đến *bảy mươi tám* nó còn chẳng qua được nữa là."
-
-Bác Dolsemm áp một bàn tay lên tường, rồi áp tiếp bàn tay kia bên cạnh. Từ vạch bảy mươi tám ra đến mép là hai mươi hai xăng-ti-mét. "Hai bàn tay với một ngón," bác nói. "Đủ cho viên đá của bác."
-
-![Hình 2. Bức tường cầu sau sáu bước. Vạch trắng là tới, vạch đỏ là lui. Con cừu chỉ còn ở được giữa hai vạch cuối cùng.](figs/2-chalk.svg)
-
-"Nhưng anh vẫn chưa biết rốt cuộc nó đứng *đâu*," Alice nói.
-
-"Chưa," Oliver nói, và trông cậu rất hài lòng.
-
-"Thế thì anh không nói được là nó còn cách bao xa."
-
-"Nói được chứ! Chỗ ấy là chỗ nào thì cũng nằm giữa hai vạch cuối. Vậy bước sau thế nào cũng đi quá nó. *Lần nào* cũng quá. Vì thế nó mới phải quay đầu! Vậy đoạn còn thiếu ngắn hơn bước sau. Anh chẳng cần biết chỗ. Anh chỉ cần biết bước."
-
-Rồi cậu trèo lên tường. "BÁC ĐỢI ĐẾN KHI BƯỚC SAU CHỈ CÒN MỘT PHẦN MƯỜI!" cậu hét. "RỒI BÁC KÊ GẠCH VÀO! ĐẦU GẠCH NGAY MŨI MÓNG!"
-
-Cái tù và ngẫm nghĩ. "THẾ NẾU GẠCH CỦA TÔI CHỈ DÀI MỘT XĂNG-TI-MÉT?"
-
-"THÌ BÁC ĐỢI ĐẾN MỘT PHẦN TRĂM!"
-
-"TÔI HỎI THẾ THÔI," cái tù và nói. "GẠCH DÀI MƯỜI."
-
-## Cái nào có trước
-
-Alice không thích mình sai, nhưng cô càng không thích khi còn sót lại một cái gì.
-
-"Nhỡ chẳng có chỗ nào cả thì sao?" cô nói. "Anh mới chỉ nói là nó bị nhốt. Biết đâu nó cứ đi đi lại lại trong ấy mãi mà chẳng tới đâu."
-
-"Trong ấy là trong đâu?" Oliver hỏi. "Nó hẹp dần đi mà."
-
-"Trong..." Alice nói, rồi cô ngừng lại. "Trong một cái *hộp*. Có một đầu trắng, một đầu đỏ, và cái sau nằm trong cái trước. Như mấy cái hộp của ông chồng bà bện dây ấy! Cái nào cũng nằm trong cái trước, và muốn ngắn bao nhiêu cũng có. Thế thì có đúng một chỗ nằm trong tất cả các hộp." Cô lật trang giấy có cột số dài. "Vậy là có chỗ ấy, mà em tìm trong này không thấy, vì nó có nằm trong này đâu. Con cừu không bao giờ đứng *đúng* chỗ ấy. Nó chỉ đi ngang qua thôi."
-
-"Thế nó còn cách bao xa?" giáo sư hỏi.
-
-"Cháu làm ngược mất rồi," Alice nói. "Cháu đòi biết chỗ trước, rồi mới đến gần bao nhiêu. Nhưng gần bao nhiêu thì được cho không. Rồi từ đấy mới ra chỗ." Cô nhìn anh trai. "Anh nói bé hơn một tí cũng được mà."
-
-"Hàng số cứ một tới một lui như thế, người ta gọi là *đan dấu*," giáo sư nói. "Con cừu không biết chữ ấy. Nó vẫn làm được."
-
-Sau viên thứ sáu mươi lăm, con cừu đã đi chín bước, và nó đứng ở bảy mươi lăm. Bước tiếp theo sẽ là một phần mười mét, và là bước lui. Bác chăn cừu lấy hai cái que gắp viên gạch ra khỏi bếp lửa, bọc nó vào một chiếc tất, rồi đẩy xuống dưới hai móng trước, sao cho đầu gạch vừa đúng mũi móng.
-
-Viên thứ sáu mươi sáu rơi xuống. Con cừu thức dậy và lui một phần mười mét. Ai cũng nhìn.
-
-"NÓ VẪN Ở TRÊN GẠCH," cái tù và nói. "VỪA ĐÚNG Ở ĐẦU SAU." Nghe là biết bác chăn cừu đang cúi. "GIỜ NÓ LẠI TỚI. VẪN TRÊN GẠCH."
-
-Sau viên sáu mươi bảy, nó vẫn trên gạch, sau viên bảy mươi cũng thế, viên tám mươi cũng thế. Nó tới gần một bàn tay, rồi lui kém hơn một chút. Rồi chỉ còn ba ngón tay, rồi chưa đến hai ngón. Đến chiều thì trông như có một con cừu đứng đấy, chân đang lạnh, hoặc đang ấm, mà chính nó cũng không biết là đằng nào.
-
-![Hình 3. Từ bước thứ năm đến bước thứ hai mươi, bước nọ dưới bước kia. Mỗi chấm là đầu móng của con cừu. Từ bước thứ chín, chấm nào cũng nằm trên gạch. Đường đứt là chỗ mà lần nào nó cũng đi ngang qua.](figs/3-brick.svg)
-
-::: {.play #hoof-prints}
-![](figs/play-still.svg)
-
-**Kê gạch.** Bạn là người chăn cừu. Hãy cho con cừu đực bước, chọn một viên gạch, và khi nào chắc là nó sẽ đứng mãi trên gạch thì kê vào. Rồi cho nó bước tiếp. Sau con cừu đực còn hai con nữa, cũng một tới một lui. Cừu mẹ mất ngủ thì bước mỗi lúc một ngắn, nhưng không bước nào ngắn hơn nửa mét. Cừu non thì bước lui chẳng mấy chốc chỉ còn tí xíu. Hai con ấy có đứng lại không? Chơi trên giấy thì cần một cây thước và một đường thẳng. Bạn tới 12 xăng-ti-mét, lui 6, tới 4, lui 3, rồi 2,4 và 2. Người kia gọi một viên gạch, còn bạn nói khi nào thì kê.
+| Khi thêm khi bớt thay phiên,
+| Bước sau kém bước nằm liền trước đây,
+| Rồi về tới số không này:
+| Hai đầu mút cuối kẹp ngay tổng vào.
+| Dừng tay thì lệch chừng nào?
+| Không hơn bước kế, hỏi sao cũng vừa.
 :::
+
+Cái chốt rơi vào khấc và nằm yên. Oliver đã ghi mỗi lần đưa vào một mẩu giấy, cộng và trừ xếp xen kẽ. Đúng lúc ấy, con mèo Euclid nhảy lên chồng giấy, và giấy văng khắp ngưỡng cổng. Vẫn những mẩu giấy ấy, không thiếu mẩu nào. Nếu cánh cổng cũng đưa đúng những lần ấy nhưng theo thứ tự khác, thì có đứng yên đúng vào cái khấc cũ không?
 
 ## Bí mật toán học
 
-Khi cứ sang mỗi số hạng thì dấu lại đổi, người ta gọi đó là **chuỗi đan dấu**. Với chuỗi như thế có một tiêu chuẩn ngắn như một dấu móng.
+> **Tiêu chuẩn chuỗi đan dấu (Leibniz).** Cho $a_1\ge a_2\ge a_3\ge\cdots\ge0$ và $a_n\to0$. Khi đó
+>
+> $$\sum_{k=1}^\infty(-1)^{k+1}a_k=a_1-a_2+a_3-a_4+\cdots$$
+>
+> hội tụ. Tổng $L$ nằm giữa hai tổng riêng liền nhau $s_n$ và $s_{n+1}$ bất kỳ, nên $\lvert L-s_n\rvert\le a_{n+1}$.
 
-> **Tiêu chuẩn chuỗi đan dấu.** Cho các bước $a_1,a_2,a_3,\dots$ nhỏ dần, hoặc ít ra không bao giờ lớn lên, và cho chúng tiến tới 0. Khi đó $a_1-a_2+a_3-a_4+\dots$ có tổng. Tổng nằm giữa hai tổng riêng cạnh nhau bất kỳ, và sau $n$ bước thì ta không bao giờ cách nó xa hơn bước tiếp theo $a_{n+1}$.
+Thừa số $(-1)^{k+1}$ bằng $+1$ khi $k$ lẻ, bằng $-1$ khi $k$ chẵn, nhờ thế mà dấu thay phiên nhau. Các số $a_k$ là độ dài của từng lần đưa, không kể dấu. Tổng riêng $s_n$ là chỗ của cánh cổng sau $n$ lần. Chứng minh chính là bức tranh hai bức tường: $s_1\ge s_3\ge s_5\ge\cdots$ và $s_2\le s_4\le s_6\le\cdots$, còn khoảng cách $s_{2m-1}-s_{2m}=a_{2m}$ tiến về $0$.
 
-Vì sao thế? Các tổng riêng sau một số lẻ bước thì chỉ đi xuống, sau một số chẵn bước thì chỉ đi lên. Không vạch đỏ nào vượt qua được một vạch trắng. Vậy hàng nào cũng có nắp, mà từ âu thứ nhất ta đã biết là hàng như thế thì đứng lại. Khoảng cách giữa hai hàng là một bước, và các bước tiến tới 0. Vậy chúng đứng lại ở cùng một chỗ.
+## Sổ tay của Alice
 
-Với con cừu đực thì chỗ ấy là
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chuỗi đan dấu | Cánh cổng đưa ra đưa vào | Các tổng có dấu cộng trừ thay phiên |
+| Hai bức tường | Phía ngoài lùi vào, phía trong nhích ra | Thấy rằng chỉ có một chỗ để đứng yên |
+| Sai số | Lần đưa đầu tiên bị bỏ qua | Biết lúc nào được dừng |
+| Điểm giữa | Vạch của bác Dolsemm giữa hai chỗ quay đầu cuối | Đoán tốt hơn hẳn khi cổng chậm |
+| Cả hai điều kiện | Cánh cổng bỏ đi dọc bờ sông | Kiểm tra trước khi dùng quy tắc |
 
-$$1-\frac12+\frac13-\frac14+\frac15-\dots=0{,}6931\dots$$
+## Thử nghĩ xem
 
-Số ấy có tên, là $\ln 2$. Vì sao lại đúng là nó thì đến Chương 16 mới rõ. Nhưng *chưa* cần tên, Oliver đã nói được là còn cách bao xa. Tiêu chuẩn này được việc ở chỗ ấy. Có điều nó không nhanh. Muốn đúng thêm một chữ số, con cừu phải đi số bước nhiều gấp khoảng mười lần.
+1. Một cánh cổng đưa $+1,-\frac14,+\frac19,-\frac1{16},\ldots$. Có đứng yên không? Sau chín lần, sai số lớn nhất là bao nhiêu, và cổng đang ở quá phía ngoài hay quá phía trong?
+2. Oliver muốn biết chỗ $L$ của cánh cổng đầu tiên với sai số không quá $\frac1{1000000}$. Theo mức chặn thì cậu cần xem bao nhiêu lần đưa? Bạn khuyên cậu điều gì?
+3. Có người nói: "Chuỗi có dấu cộng trừ thay phiên, số hạng tiến về $0$, thì có tổng." Bạn cho người ấy xem cánh cổng nào?
 
-Cả hai điều kiện đều cần. Nếu các bước không tiến tới 0 thì hai hàng cứ cách nhau, và ta đi đi lại lại giữa hai chỗ mãi mãi. Còn nếu các bước không nhỏ dần thì cửa không đóng. Hãy lấy một con cừu non tới 1, lui 1, tới $\frac12$, lui $\frac14$, tới $\frac13$, lui $\frac19$. Các bước của nó tiến tới 0, và bước nào nó cũng quay đầu. Nhưng các bước tới cộng lại thì không có điểm cuối, còn các bước lui cộng lại thì không bao giờ đến hai mét. Vậy cừu non đi qua mọi cái vạch, và giữa đường thì nó ướt.
-
-## Câu đố
-
-1. Một bà cừu già tới một mét, lui một phần tư, tới một phần chín, lui một phần mười sáu, và cứ thế với $\frac1{n^2}$. Bác chăn cừu có viên gạch một xăng-ti-mét cho bà. Sau bao nhiêu bước thì được kê gạch?
-2. Cừu mẹ mất ngủ có các bước $1,\frac34,\frac23,\frac58,\frac35$, nói chung là $\frac{n+1}{2n}$ mét. Bước nào cũng ngắn hơn bước trước. Vì sao nó không đứng lại?
-3. Con cừu đực đã đi 999 bước. Nó đang ở trước hay ở sau chỗ của nó, và cách nhiều nhất bao xa?
-
-::: answers
-**1.** Sau chín bước. Bước thứ mười là $\frac1{100}$ mét, tức là một xăng-ti-mét. Sau tám bước thì bước tiếp theo còn là $\frac1{81}$, hơi dài quá. **2.** Các bước của nó tiến tới $\frac12$ chứ không tới 0. Dấu phía trước lùi về, dấu phía sau tiến lên, nhưng giữa chúng lúc nào cũng còn nửa mét. Rốt cuộc nó đi đi lại lại giữa hai chỗ, gần 85 và gần 35 xăng-ti-mét. **3.** Ở phía trước, vì bước thứ 999 là bước tới. Bước tiếp theo là một phần nghìn mét, vậy nó đi quá nhiều nhất một mi-li-mét. Thật ra thì chỉ khoảng một nửa chừng ấy.
+::: {.answers}
+**Lời giải.** 1. Có, vì các lần đưa $\frac1{n^2}$ ngắn dần và tiến về $0$. Sau chín lần, sai số không quá lần thứ mười, tức $\frac1{100}$ mét. Lần thứ chín là lần đưa ra, nên cổng đang ở quá phía ngoài. 2. Theo mức chặn thì $999999$ lần là đủ, vì khi ấy lần thứ $1000000$ là lần đầu tiên bị bỏ qua. Tốt hơn là lấy điểm giữa hai chỗ quay đầu liền nhau rồi đi ăn tối. 3. Cánh cổng bỏ đi dọc bờ sông, $1,-1,\frac12,-\frac14,\frac13,-\frac19,\ldots$. Các lần đưa tiến về $0$, nhưng không phải lần sau nào cũng ngắn hơn lần trước.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chẳng con cừu nào bước theo phân số. Móng của nó dài hơn bước thứ ba mươi, và nhìn trên tuyết thì bác chăn cừu chẳng còn thấy gì nữa. Cừu thật thì thỉnh thoảng lại bước một bước dài hơn, chỉ vì có con ruồi bay qua, và thế là cánh cửa của Oliver lại mở toang. Cả lập luận treo trên mỗi chữ "ngắn hơn".
+**Điểm giữa ở Kerala.** Madhava sống ở Kerala, miền tây nam Ấn Độ, khoảng từ năm 1350 đến năm 1425. Các tác phẩm toán của ông đã mất, nhưng những học giả Kerala đời sau, như Nilakantha, có thuật lại. Họ biết tổng đan dấu $1-\frac13+\frac15-\frac17+\cdots$, có giá trị $\frac\pi4$. Cánh cổng này cũng chậm. Nhưng Madhava không chỉ dừng lại rồi thôi. Sau $n$ lần đưa, ông thêm một số sửa sai với dấu thích hợp, và số đơn giản nhất là $\frac1{4n}$. Lần đưa kế tiếp dài $\frac1{2n+1}$, vậy số sửa sai bằng khoảng một nửa lần ấy. Đó chính là vạch ở điểm giữa của bác Dolsemm, vạch ở Kerala vào khoảng năm 1400.
 
-Và con cừu không bao giờ tới nơi. Sau bao nhiêu bước thì nó cũng còn ở trước chỗ ấy một chút, hoặc ở sau một chút. Với viên gạch thì không sao, với viên đá cũng không sao. Viên gạch có mặt trong truyện chính là vì thế.
-
-## Trên bến tàu
-
-Trời tối thì trên cầu đã có tám mươi chín viên đá, và chồng đá nhoài ra trên mặt sông được bốn mét tám xăng-ti-mét. Chỉ còn một viên. Nó nằm trên bao tải, và chẳng ai nhắc đến nó. Ở bờ bên kia, có một con cừu đực đứng trên viên gạch và không chịu nhắm mắt. Thế là bác chăn cừu hát ru nó, đêm nào bác cũng hát, và vì con cừu không có giọng nên bác hát luôn cả phần của nó.
-
-::: verse
-| Bước lên một bước vì thèm,
-| bước lui một bước vì xem thấy sâu.
-| Bước sau ngắn mãi, hồi lâu
-| thì quanh quẩn giữa hai đầu dấu chân.
-| Lùi không qua được dấu gần,
-| tới không vượt nổi một phân dấu xa.
-| Cứ đem gạch ấm lại mà
-| đặt vào khoảng giữa, khỏi tra bụng cừu.
-:::
-
-"NÓ NGỦ RỒI," cái tù và nói, khẽ hết mức mà một cái tù và khẽ được.
-
-"Vậy thì đến lúc rồi," bác Dolsemm nói. Tay bác đã cầm sẵn dây.
-
-"KHOAN," cái tù và nói. "MAI KIA NỨT THÌ AI TRẢ? CẦU LÀ PHẢI SỬA. TÔI CÓ VIẾT MỘT TỜ CHO NHỮNG NĂM SAU."
-
-Cái giỏ trôi sang. Tờ giấy viết rằng năm thứ nhất thung lũng trả bác thợ đá 100 đồng tiền sửa cầu. Năm thứ hai bác thợ đá trả thung lũng 50 đồng, tiền cỏ mà đàn dê của bác sang ăn bên ấy. Năm thứ ba thung lũng trả 33,33 đồng, năm thứ tư bác thợ đá trả 25.
-
-"*Con cừu* đây mà!" Oliver nói. "Tính bằng đồng!"
-
-"CỘNG LẠI BÁC ẤY ĐƯỢC BA MƯƠI LĂM," cái tù và nói. "TÔI CỘNG RỒI."
-
-Bác Dolsemm đưa tờ giấy lại gần đèn. Môi bác mấp máy một lúc lâu.
-
-"Sáu mươi chín," bác nói.
-
-Hai bên bờ im phăng phắc. Con cừu hé một mắt.
-
-"Có người không biết cộng," Oliver thì thầm.
-
-![Hình 4. Tối thứ Sáu. Tám mươi chín viên đá đã vào chỗ, một viên nằm trên bao tải. Con cừu đực ngủ trên viên gạch của nó, và một tờ giấy đang qua sông.](figs/4-evening.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Một nửa của số không**
-
-Năm 1703, tu sĩ Guido Grandi in một cuốn sách ở Ý, trong đó có hàng $1-1+1-1+\dots$ kéo dài mãi. Ông thay số 1 vào một công thức, và được một phần hai. Nhưng ông cũng có thể ghép các số hạng thành từng cặp, và khi ấy cặp nào cũng bằng không. Vậy là không cộng không cộng không mà ra một phần hai. Trong bản thảo, ông coi đó là bằng chứng rằng Chúa có thể tạo ra thế giới từ hư không. Người kiểm duyệt để yên phần toán, còn câu ấy thì phải bỏ. Các nhà toán học khắp châu Âu bàn tán về nó. Các bước của hàng này không bao giờ ngắn lại, và nó không đứng lại ở đâu cả.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Luigi Guido Grandi", MacTutor, Đại học St Andrews.*
-:::
-
-::: card
-**Ngày nay người ta dùng · Quá tay, rồi quay lại một chút**
-
-Chiếc máy tính bỏ túi tìm sin bằng cách nào? Năm 1956, kỹ sư Jack Volder phải tìm một cách thật nhanh, vì có một chiếc máy bay cần một cái máy tính biết mình đang ở đâu. Mẹo của ông là một cây kim quay theo những góc định sẵn, đầu tiên là 45 độ, rồi khoảng 26,6, rồi 14, 7,1, 3,6, cứ thế, góc sau chừng bằng nửa góc trước. Kim quay quá thì quay ngược lại, chưa tới thì quay tiếp. Mỗi lần quay, đáp số lại đúng thêm, mà máy chỉ phải cộng và dịch chữ số. Ông gọi cách này là CORDIC. Về sau nó vào cả các máy tính bỏ túi khoa học.
-
-*Nguồn: Ken Shirriff, "Reverse-engineering the vintage Intel 8087's tangent algorithm: more than CORDIC", righto.com, 2026.*
-:::
-
-::: links
-**Truyện sau:** 4.6, *Tờ hóa đơn đổi ý*. Hai người cộng cùng một tờ giấy, và cả hai đều biết cộng.
-
-**Quay lại:** 1.6, *Những chiếc hộp khép dần*. Hộp nọ nằm trong hộp kia, và chỉ có một chỗ nằm trong tất cả.
-
-**Bưu thiếp từ ga N24** (Phương trình tích phân): *"Alice thân mến, ở đây cái cần tìm lại nằm cả trong dấu cộng dồn. Nên chúng tôi đoán, thay vào, và nhiều khi ra một lời đoán khá hơn. Chẳng ai phải biết trước đáp số. Edmund & Sons, chi nhánh Đoán Lại."*
-
-**Trong Math3 Handbook:** N1, mục 4.5, định lý `thm:alternating-series-test`, ví dụ `ex:ser-alternating` và `ex:ser-alternating-not-decreasing`, chỗ dễ sai `pit:ser-alternating-check-decrease`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Madhava of Sangamagrama", MacTutor, University of St Andrews.*
