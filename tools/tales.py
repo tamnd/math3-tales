@@ -547,6 +547,44 @@ def place(tale, lang):
     return f"{tale.chapter.number}.{tale.number} {tale.title(lang)}"
 
 
+# The names of the parts in the style files, in the order of PARTS.
+PART_CLASSES = {"tale": ("road", "secret", "notebook", "think", "history"), "workshop": ("laboratory", "puzzles", "notebook", "door")}
+SOURCE = re.compile(r"^\*((?:Sources?|Nguồn)\b[^\n]*)\*$", re.M)
+ANSWERS = re.compile(r"^(::: \{\.answers\}\n)(\*\*[^*\n]+?)\.?\*\*\s+(1\. [^\n]+)(?=\n)", re.M)
+
+
+def answer_list(m):
+    """Answers in one paragraph, "1. Yes. 2. No.", become a list. If the numbers are not clear, the paragraph stays as it is."""
+    items, rest, n = [], m[3], 1
+    while len(cut := re.split(rf"(?:(?<=[.?!:)”\"$*]) |^){n}\. (?=\S)", rest)) == 2:
+        items.append(cut[0])
+        rest, n = cut[1], n + 1
+    if n < 3 or len(cut) > 2:
+        return m[0]
+    items.append(rest)
+    return f"{m[1]}{m[2]}**\n\n" + "\n".join(f"{i}. {item.strip()}" for i, item in enumerate(items[1:], 1))
+
+
+def dress(tale, lang):
+    """The text of a tale, with a block around each fixed part, each source and each answer, so that the style files can show them."""
+    body = tale.text(lang)[1]
+    if tale.form == 1:
+        return body
+    kind = "workshop" if tale.workshop else "tale"
+    names = dict(zip(PARTS[kind][lang], PART_CLASSES[kind], strict=True))
+    out, opened = [], False
+    for piece in re.split(r"^(?=## )", body, flags=re.M):
+        name = names.get(piece.split("\n", 1)[0][3:].strip())
+        if opened:
+            out.append("::::::\n\n")
+        out.append(f"\n\n:::::: {{.part .{name}}}\n{piece.rstrip()}\n\n" if name else piece)
+        opened = bool(name)
+    body = "".join(out) + ("::::::\n" if opened else "")
+    body = ANSWERS.sub(answer_list, body)
+    body = re.sub(r"^(::: \{\.answers\}\n\*\*[^*\n]+?)\.\*\*(?=\n\n)", r"\1**", body, flags=re.M)
+    return SOURCE.sub(r"::: {.source}\n\1\n:::", body)
+
+
 def whole_numbers(text):
     """Keep a number with a decimal comma in one piece: MathML puts a space after a comma that stands alone."""
     return re.sub(r"(\d+)\{,\}(\d+)", r"\\text{\1,\2}", text)
@@ -571,11 +609,11 @@ def build_web(vols, version):
     def page(job):
         tale, lang, (before, after) = job
         w, folder = WORDS[lang], tale.page[:-5]
-        body = tale.text(lang)[1].replace("](figs/", f"](../../{tale.chapter.volume.code}/{folder}/figs/")
+        body = dress(tale, lang).replace("](figs/", f"](../../{tale.chapter.volume.code}/{folder}/figs/")
         target = out / lang / tale.chapter.volume.code / tale.page
         target.parent.mkdir(parents=True, exist_ok=True)
         var = {"kicker": kicker(tale, lang), "level": tale.chapter.volume.level, "contents": w["contents"], "code": tale.chapter.volume.code,
-               "folder": folder, "page": tale.page, "other": "vi" if lang == "en" else "en",
+               "folder": folder, "page": tale.page, "accent": tale.chapter.volume.meta["colour"], "other": "vi" if lang == "en" else "en",
                "other-name": "Tiếng Việt" if lang == "en" else "English"}
         if (tale.path / "play.js").exists():
             var["play"] = "1"
@@ -587,6 +625,10 @@ def build_web(vols, version):
         tool("pandoc", "--from", "markdown", "--to", "html5", "--math-method=mathml", "--template", ROOT / "web/page.html",
              "--metadata", f"pagetitle={tale.title(lang)}", "--metadata", f"title={tale.title(lang)}", "--metadata", f"lang={lang}",
              *extra, "--output", target, stdin=whole_numbers(body))
+        # a browser can put a full stop after a formula on the next line, so the formula and the sign stay together
+        text = target.read_text(encoding="utf-8")
+        text = re.sub(r"(<math [^>]*display=\"inline\"(?:(?!</math>).)*</math>)([.,;:!?)”’]+)", r'<span class="keep">\1\2</span>', text, flags=re.S)
+        target.write_text(text, encoding="utf-8")
 
     with ThreadPoolExecutor(WORKERS) as pool:
         list(pool.map(page, jobs))
@@ -633,12 +675,12 @@ def tales_list(vols, version):
 def assemble(volume, lang, pictures):
     """The whole volume as one Markdown text: a chapter is a heading 1, a tale is a heading 2."""
     w = WORDS[lang]
-    front = "front/read-aloud" if volume.level == "elementary" else "front"
-    parts = [front_matter((CONTENT / f"{front}/{lang}.md").read_text(encoding="utf-8"))[1]]
+    front = volume.meta.get("front", "read-aloud" if volume.level == "elementary" else "")
+    parts = [front_matter((CONTENT / "front" / front / f"{lang}.md").read_text(encoding="utf-8"))[1]]
     for chapter in volume.chapters:
         parts.append(f"# {w['chapter']} {chapter.number}. {chapter.meta['title'][lang]}\n")
         for tale in chapter.tales:
-            body = tale.text(lang)[1]
+            body = dress(tale, lang)
             body = re.sub(r"^(#+ )", r"#\1", body, flags=re.M)
             body = re.sub(r"\]\(figs/([^)]+)\)", lambda m, t=tale: f"]({pictures(t, m[1])})", body)
             parts.append(f"## {place(tale, lang)} {{#{tale.id.replace('/', '-')}}}\n\n{body}")
@@ -659,13 +701,17 @@ def metadata(volume, lang, version):
     return ["--metadata", f"title={volume.meta['title'][lang]}", "--metadata", f"lang={lang}", "--metadata", f"author={s['author']}",
             "--metadata", f"rights={s['license']}", "--metadata", f"subtitle={volume.code} · {s['title'][lang]}",
             "--variable", f"version={version}", "--variable", f"contents={WORDS[lang]['contents']}",
-            "--variable", f"version-word={WORDS[lang]['version']}"] + (["--variable", "large=1"] if volume.level == "elementary" else [])
+            "--variable", f"version-word={WORDS[lang]['version']}", "--variable", f"accent={volume.meta['colour'][1:].upper()}",
+            *(["--variable", "large=1"] if volume.level == "elementary" else [])]
 
 
 def build_epub(volume, lang, version):
     target = BUILD / volume.file(lang, "epub")
     text = assemble(volume, lang, lambda t, name: (t.path / "figs" / name).relative_to(ROOT))
-    tool("pandoc", "--from", "markdown", "--to", "epub3", "--math-method=mathml", "--css", "web/epub.css", "--toc", "--toc-depth=2",
+    style = BUILD / "epub" / f"{volume.code}.css"
+    style.parent.mkdir(parents=True, exist_ok=True)
+    style.write_text((ROOT / "web/epub.css").read_text(encoding="utf-8").replace("#1d4ed8", volume.meta["colour"]), encoding="utf-8")
+    tool("pandoc", "--from", "markdown", "--to", "epub3", "--math-method=mathml", "--css", style, "--toc", "--toc-depth=2",
          "--split-level=2", "--epub-cover-image", cover(volume, lang, "png"), *metadata(volume, lang, version),
          "--metadata", f"identifier=https://github.com/tamnd/math3-tales/{volume.code}/{lang}", "--output", target, stdin=whole_numbers(text))
     return target
@@ -717,7 +763,8 @@ def shared_key(kind):
     """What all books of a kind depend on: the versions of the tools, the templates and the code that makes the book."""
     pins = [line for line in (ROOT / "EDITION").read_text(encoding="utf-8").splitlines() if not line.startswith("handbook_tag")]
     files = [ROOT / "web/epub.css"] if kind == "epub" else [p for p in sorted((ROOT / "tex").iterdir()) if p.is_file()]
-    code = [inspect.getsource(f) for f in (tool, whole_numbers, assemble, place, cover, metadata, {"epub": build_epub, "pdf": build_pdf}[kind])]
+    build = {"epub": build_epub, "pdf": build_pdf}[kind]
+    code = [inspect.getsource(f) for f in (tool, whole_numbers, answer_list, dress, assemble, place, cover, metadata, build)]
     return digest("\n".join(pins), *files, *code)
 
 
