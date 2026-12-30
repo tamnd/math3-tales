@@ -20,7 +20,7 @@ TEXT = {
                 'Seven cups upside down with dashed frames round their smallest districts and a coin on cup 1. Below are fourteen places for sheets',
                 'Alice at a table with a clay cup with a handle and a clay ring']),
     'vi': dict(
-        list='Danh sách: các tập màu xanh', lost='có A và B mà thiếu AB', sizes='Những số khu phố đã lập được', none='không có',
+        list='Danh sách: các tập màu xanh', lost='có A và B mà thiếu AB', sizes='Những cỡ thị trấn đã lập được', none='không có',
         flat='nằm bẹp', full='thổi căng', cm='{} cm', garden='Vườn', harbour='Cảng',
         fold='gập lại', way='đường từ A đến D', before='trước khi rách', tear='ở chỗ rách', stamps=['ĐÓNG', 'ĐỔI'],
         again='đã gặp', small='Các khu phố nhỏ nhất, và một đồng xu trên tách 1', sheets='Cần mười bốn tờ khác nhau',
@@ -88,7 +88,7 @@ def boxes(t, num):
 
 def balloon(t, num):
     s, k = Sheet(700, 330), 19.5
-    for j, x0, y0, rx, ry, size, word in ((0, 40, 166, 100, 50, .58, 'flat'), (1, 284, 158, 205, 126, .95, 'full')):
+    for j, x0, y0, rx, ry, size, word in ((0, 40, 166, 100, 60, .8, 'flat'), (1, 284, 158, 205, 126, .95, 'full')):
         cx = x0 + rx - 34
         neck = cx + rx
         s.add(f'<path d="M {neck - 14} {y0 - 13} L {neck + 16} {y0 - 7} L {neck + 24} {y0 - 14} L {neck + 24} {y0 + 14} L {neck + 16} {y0 + 7} L {neck - 14} {y0 + 13} Z" fill="{RUBBER}" stroke="{INK}" stroke-width="1.6"/>')
@@ -97,7 +97,7 @@ def balloon(t, num):
         for pair in ('AB', 'BC', 'CD'):
             xs.append(xs[-1] + k * BALLOON[pair][j])
         m, top = 17 * size + 3, 41 * size + 8
-        for a, b, colour in ((0, 1, BLUE), (2, 3, GREEN)):
+        for a, b, colour in ((0, 1, GREEN), (2, 3, BLUE)):
             zone(s, xs[a] - m, y - top, xs[b] - xs[a] + 2 * m, top + 9, colour, .2, 12)
         for x, name in zip(xs, 'ABCD', strict=True):
             house(s, x, y, name, size)
@@ -107,7 +107,7 @@ def balloon(t, num):
             s.line(xs[a], below, xs[a + 1], below, INK, 1.6)
             s.text((xs[a] + xs[a + 1]) / 2, below + 21, t['cm'].format(num(BALLOON[pair][j])), size=14 + j)
         s.line(xs[3], below - 6, xs[3], below + 6, INK, 1.6)
-        s.text(cx, 24 if j else 100, t[word], bold=True)
+        s.text(cx, 24 if j else 94, t[word], bold=True)
     return s
 
 
@@ -134,6 +134,7 @@ def tear(t, num):
     s.poly([(x + 48, y) for x, y in jag] + [(680, 226), (680, 56)], RUBBER, INK, 1.8)
     s.add(f'<path d="M 594 95 A 46 46 0 0 0 592 187" fill="none" stroke="{ORANGE}" stroke-width="2.6" stroke-dasharray="7 5"/>')
     s.add(f'<path d="M 594 95 A 46 46 0 0 0 594 187 L 586 160 L 592 141 L 588 124 L 596 104 Z" fill="{ORANGE}" fill-opacity=".45"/>')
+    s.path('M 594 95 L 596 104 L 588 124 L 592 141 L 586 160 L 594 187', fill='none', stroke=ORANGE, width=4)
     s.dot(592, 141, INK, 6)
     return s
 

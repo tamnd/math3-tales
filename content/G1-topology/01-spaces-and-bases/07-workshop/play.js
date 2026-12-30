@@ -35,7 +35,7 @@ Tales.start('town-builder', (box, lang) => {
       kids.push(el('g', act, el('rect', { x, y: 40, width: 72, height: 92, rx: 8, fill: yes ? '#cfe6dd' : '#fff', stroke: lost ? ORANGE : yes ? GREEN : GREY, 'stroke-width': lost ? 5 : yes ? 3 : 1.5 }),
         ...dots, text(x + 36, 114, m ? letters(m).join('') : '∅', 20)));
     });
-    kids.push(text(320, 176, vi ? 'Những số khu phố đã lập được' : 'Sizes of the towns that you have built', 19));
+    kids.push(text(320, 176, vi ? 'Những cỡ thị trấn đã lập được' : 'Sizes of the towns that you have built', 19));
     for (let k = 2; k <= 8; k++) {
       const x = 28 + 86 * (k - 2), done = full.has(k);
       kids.push(el('rect', { x, y: 192, width: 68, height: 84, rx: 8, fill: done ? '#cfe6dd' : '#fff', stroke: done ? GREEN : GREY, 'stroke-width': done ? 3 : 1.5 }), text(x + 34, 226, num(k, 0), 26, { 'font-weight': 'bold' }));
@@ -49,7 +49,7 @@ Tales.start('town-builder', (box, lang) => {
     let state;
     if (!bad) state = vi ? 'Cả ba điều luật đều đúng, đây là một thị trấn.' : 'All three laws hold, so this is a town.';
     else if (bad[0] === 1) state = vi ? `Thiếu ${bad[3] ? 'cả thị trấn' : 'tập rỗng'}, trái luật 1.` : `${bad[3] ? 'The whole town' : 'The empty set'} is missing, against law 1.`;
-    else state = vi ? `Có ${name(bad[1])} và ${name(bad[2])} mà thiếu ${bad[0] === 2 ? 'hợp' : 'phần chung'} của chúng là ${name(bad[3])}, trái luật ${bad[0]}.`
+    else state = vi ? `Có ${name(bad[1])} và ${name(bad[2])} mà thiếu ${bad[0] === 2 ? 'hợp' : 'phần chung'} là ${name(bad[3])}, trái luật ${bad[0]}.`
       : `${name(bad[1])} and ${name(bad[2])} are there, but their ${bad[0] === 2 ? 'union' : 'overlap'} ${name(bad[3])} is missing, against law ${bad[0]}.`;
     const last = !end ? '' : (bet ? (vi ? ' Bạn đã đoán là đầy hết.' : ' You had bet on all of them.') : (vi ? ' Bạn đã đoán đúng.' : ' You won your bet.'))
       + (vi ? ' Với bảy tập thì chỉ thiếu một tập, và lần nào luật cũng đòi đúng tập ấy.' : ' With seven sets just one is missing, and each time a law asks for this very set.');
