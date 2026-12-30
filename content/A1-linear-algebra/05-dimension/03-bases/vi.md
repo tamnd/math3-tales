@@ -61,7 +61,7 @@ Bây giờ hai điều kiện của phu nhân đã có tên. "Chỗ nào cũng c
 | $\mathbf u,2\mathbf u$ | Không có | Không | Không | Vừa thiếu vừa thừa |
 | $\mathbf u,\mathbf v$ | Một: $3\mathbf u+2\mathbf v$ | Có | Có | Xin cảm ơn |
 
-Hãy nhìn dòng thứ ba. Hộp ấy có hai chìa, bằng số chìa ở dòng cuối, nhưng cả hai cùng đẩy trên một đường. Với một mặt nắp phẳng thì hai là con số đúng, song đúng số lượng thôi chưa đủ. Hai phép thử hỏi hai chuyện khác nhau, và một chiếc hộp có thể trượt phép này, trượt phép kia, hoặc trượt cả hai.
+Hãy nhìn dòng thứ ba. Hộp ấy có hai chìa, bằng số chìa ở dòng cuối, nhưng cả hai cùng đẩy trên một đường. Với một mặt nắp phẳng thì hai là con số đúng, nhưng hai chiếc còn phải đẩy theo hai đường khác nhau. Hai phép thử hỏi hai chuyện khác nhau, và một chiếc hộp có thể trượt phép này, trượt phép kia, hoặc trượt cả hai.
 
 Phu nhân cần chuyện đó để làm gì? Có cơ sở, bà chỉ việc gửi đi hai con số thay cho một chỗ trên nắp. Bà biết chắc chỗ nào cũng có hai số của nó, và không ai đọc hai số ấy ra chỗ khác. Nhờ cơ sở, ta đổi được một chỗ thành một dãy số, rồi đổi dãy số trở lại thành chỗ.
 
@@ -87,11 +87,13 @@ Vì sao cách ấy đúng? Chiếc nào bị bỏ qua cũng ghép được từ 
 
 Nếu đi từ phải sang trái, em sẽ giữ $\mathbf d$ và $\mathbf c$. Đó là một cơ sở khác, tốt không kém.
 
-Hàng chìa dài thì không ai nhìn ra được công thức bằng mắt, phép khử Gauss sẽ hỏi thay ta. Ta viết các chìa thành các cột của ma trận $A$ rồi khử cho đến dạng rút gọn $R$. Cột nào có **phần tử trụ**, tức là số khác không đầu tiên của một dòng, thì cột ấy ứng với một chiếc chìa được giữ.
+Hàng chìa dài thì không ai nhìn ra được công thức bằng mắt, phép khử Gauss sẽ hỏi thay ta. Ta dựng các chìa đứng lên thành các cột của ma trận $A$, tức là một bảng số, rồi khử cho đến dạng rút gọn $R$ ở Chương 2. Ở dạng ấy, bậc thang nào cũng mở đầu bằng số $1$, đó là **phần tử trụ**, và mọi số khác trong cột của nó đều bằng $0$. Cột nào có phần tử trụ thì ứng với một chiếc chìa được giữ.
 
-![Hình 4. Các chìa viết thành cột, trước và sau khi khử. Cột thứ nhất và cột thứ ba có phần tử trụ. Chìa được giữ là hai cột ấy của A, ở bên trái.](figs/04-vi.svg)
+![Hình 4. Bốn chiếc chìa bây giờ đứng thành cột, trước và sau khi khử. Cột thứ nhất và cột thứ ba có phần tử trụ. Chìa được giữ là hai cột ấy của A, ở bên trái.](figs/04-vi.svg)
 
-Có một lỗi nhiều người mắc, và Oliver mắc ngay. Cậu tìm phần tử trụ trong ma trận $R$, rồi đem chính các cột của $R$ đi đúc thành chìa: $(1,0,0)$ và $(0,1,0)$. Hai chiếc này chẳng bao giờ nâng chốt lên được, trong khi các chìa trên bàn thì nâng được. Phép khử làm thay đổi các dòng, nên cũng thay đổi những chỗ mà các cột đến được. Cái không đổi là cột nào ghép được từ những cột nào, vì mỗi chuyến đi vòng của các cột là một nghiệm của $A\mathbf x=\mathbf 0$, mà phép khử giữ nguyên tập nghiệm. Vậy $R$ cho ta biết số thứ tự của cột, còn bản thân cột thì phải lấy từ $A$.
+Hãy nhìn cột thứ hai. Trong $A$ nó gấp đôi cột thứ nhất, vì $\mathbf b=2\mathbf a$. Trong $R$ nó cũng gấp đôi cột thứ nhất. Vì sao vậy? Chuyến đi vòng $2\mathbf a-\mathbf b=\mathbf 0$ là một nghiệm của $A\mathbf x=\mathbf 0$, trong đó dãy $\mathbf x=(2,-1,0,0)$ ghi số vòng của từng chìa (Chương 3). Phép khử giữ nguyên mọi nghiệm, nên hai bảng có cùng những chuyến đi vòng và cùng những công thức.
+
+Còn bản thân các cột thì có thay đổi, và ở chỗ này Oliver mắc một lỗi nhiều người mắc. Cậu đem hai cột có phần tử trụ của $R$ đi đúc thành chìa: $(1,0,0)$ và $(0,1,0)$. Hai chiếc này chẳng bao giờ nâng chốt lên được, trong khi các chìa trên bàn thì nâng được. Vậy $R$ cho ta biết phải giữ những cột nào, còn cột thì phải lấy từ $A$.
 
 Hộp cũng có khi còn thiếu. Hai chìa $\mathbf a$ và $\mathbf c$ độc lập, nhưng chúng chỉ đến được một mặt phẳng nghiêng trong khoảng không trên nắp. Khi đó ta tìm một chỗ chúng không đến được, chẳng hạn $(0,0,1)$, rồi thêm một chiếc chìa đi thẳng đến đó. Bộ chìa vẫn độc lập, vì chiếc mới không ghép được từ những chiếc cũ. Cứ thế cho đến khi không còn thiếu chỗ nào. Việc này nhất định có lúc xong, vì trong một không gian do ba chìa sinh ra, không thể có quá ba chìa độc lập.
 
@@ -101,7 +103,7 @@ Chiếc hộp đã sẵn sàng lên đường. Nhưng cơ sở không chỉ dùn
 
 ![Hình 5. Chữ T là tổng của năm ngọn đèn riêng lẻ. Bốn ngọn còn lại có hệ số 0.](figs/05-vi.svg)
 
-Mỗi hình trên tấm biển là một ma trận chín số, mỗi số cho biết một ngọn đèn sáng đến đâu. Chín hình chỉ có một ngọn đèn sáng làm thành một cơ sở. Chúng sinh ra tất cả, vì hình nào cũng là tổng của các ngọn đèn. Chúng độc lập, vì không ngọn nào thắp lên được bằng những ngọn kia. Một ngọn đèn cháy cũng như thiếu một chiếc chìa: từ nay không viết được chữ T nữa. Hai công tắc nối vào cùng một ngọn đèn thì như thừa một chiếc chìa: hai người có thể ghi cùng một chữ theo hai cách khác nhau.
+Mỗi hình trên tấm biển là một ma trận chín số, mỗi số cho biết một ngọn đèn sáng đến đâu. Chín hình chỉ có một ngọn đèn sáng làm thành một cơ sở. Chúng sinh ra tất cả, vì hình nào cũng là tổng của các ngọn đèn. Chúng độc lập, vì không ngọn nào thắp lên được bằng những ngọn kia. Một ngọn đèn cháy cũng như thiếu một chiếc chìa: nếu ngọn ở chính giữa cháy thì không viết được chữ T nữa. Hai công tắc nối vào cùng một ngọn đèn thì như thừa một chiếc chìa: hai người có thể ghi cùng một chữ theo hai cách khác nhau.
 
 | Không gian | Một cơ sở | Đọc các hệ số ở đâu |
 |---|---|---|

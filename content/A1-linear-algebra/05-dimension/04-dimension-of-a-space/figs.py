@@ -14,7 +14,7 @@ TEXT = {
         titles=['Two rows of keys, with an arrow in each direction. It follows that m is equal to n',
                 'A line with one arrow, a table top with two arrows and a cupboard with three arrows',
                 'A tilted roof above a floor, with the arrows p and q. Each point of the floor has one height of the roof',
-                'Three small graphs. In each one a different handle has been turned and the curve has changed',
+                'Three small graphs. The first shows a curve that moves up, the second a curve that crosses the y axis less steeply, the third a curve that bends more',
                 'Four pictures: a dot, a line through it, a plane through it, and a box filled completely',
                 'The dimension in the middle, with four uses round it']),
     'vi': dict(
@@ -26,7 +26,7 @@ TEXT = {
         titles=['Hai hàng chìa, có mũi tên theo cả hai chiều. Từ đó suy ra m bằng n',
                 'Một đường thẳng với một mũi tên, một mặt bàn với hai mũi tên, một cái tủ với ba mũi tên',
                 'Mái nghiêng phía trên nền nhà, có hai mũi tên p và q. Mỗi điểm của nền chỉ có một độ cao của mái',
-                'Ba đồ thị nhỏ. Mỗi đồ thị cho thấy đường cong thay đổi khi quay một tay quay',
+                'Ba đồ thị nhỏ: đường cong đi lên, đường cong cắt trục y bớt dốc, và đường cong cong thêm',
                 'Bốn hình: một chấm, một đường qua chấm ấy, một mặt phẳng qua chấm ấy, và một khối hộp kín',
                 'Số chiều ở giữa, bốn cách dùng ở xung quanh']),
 }
@@ -131,6 +131,8 @@ def handles(t, num):
             v[k] += step * (.8, .45, .5)[k]
             pts = [(x / 20, curve(x / 20, *v)) for x in range(-30, 66)]
             s.curve([(x0 + x * u, y0 - y * u) for x, y in pts if -.7 < y < 3.7], colour, 3)
+            if k == 1:                             # the slope at x = 0 is b
+                s.line(x0 - .5 * u, y0 - (v[0] - .5 * v[1]) * u, x0 + .5 * u, y0 - (v[0] + .5 * v[1]) * u, INK, 2)
     return s
 
 

@@ -61,7 +61,7 @@ Now the lady's two conditions have names. "Every place has a recipe" says that t
 | $\mathbf u,2\mathbf u$ | None | No | No | Both |
 | $\mathbf u,\mathbf v$ | One: $3\mathbf u+2\mathbf v$ | Yes | Yes | Thank you |
 
-Look at the third row. This box has two keys, as the last one has, but both push along the same line. Two is the right number for a flat lid and still not enough by itself. The two tests ask for different things, and a box can fail one, or the other, or both.
+Look at the third row. This box has two keys, as the last one has, but both push along the same line. Two is the right number for a flat lid, but the two must also push along different lines. The two tests ask for different things, and a box can fail one, or the other, or both.
 
 Why does the lady want all this? With a basis she can send a place as two numbers, and she can be sure that every place has its numbers and that nobody will read them in another way. A basis turns places into lists of numbers and back.
 
@@ -87,11 +87,13 @@ This is a good way, and here are the reasons. Each key that she passed by was a 
 
 The same walk from the right to the left would have kept $\mathbf d$ and $\mathbf c$ instead. That is another basis, and just as good.
 
-With long rows nobody can see such recipes, and elimination asks the questions for us. We write the keys as the columns of a matrix $A$ and work down to the reduced form $R$. A column with a **pivot**, the first number that is not zero in its row, belongs to a key that Alice keeps.
+With long rows nobody can see such recipes, and elimination asks the questions for us. We stand the keys up as the columns of a matrix $A$, which is a table of numbers, and work down to the reduced form $R$ of Chapter 2. There each stair begins with a $1$, the **pivot**, and all other numbers in the column of a pivot are $0$. A column with a pivot belongs to a key that Alice keeps.
 
-![Figure 4. The keys as columns, before and after elimination. The first and the third column have a pivot. The keys to keep are the columns of A, on the left.](figs/04-en.svg)
+![Figure 4. The four keys now stand upright, as columns, before and after elimination. The first and the third column have a pivot. The keys to keep are the columns of A, on the left.](figs/04-en.svg)
 
-One mistake is common here, and Oliver made it. He read the pivots in the matrix $R$ and then had the columns of $R$ cut in brass, $(1,0,0)$ and $(0,1,0)$. These two keys never lift the pin. The keys on the bench did. Elimination changes the rows, and with them the places that the columns reach. What stays the same is which column is a recipe of which, because the round trips of the columns are the solutions of $A\mathbf x=\mathbf 0$, and elimination keeps those. So $R$ tells us the numbers of the columns, and we take the columns themselves from $A$.
+Look at the second column. In $A$ it is twice the first, since $\mathbf b=2\mathbf a$, and in $R$ it is twice the first too. There is a reason. The round trip $2\mathbf a-\mathbf b=\mathbf 0$ is a solution of $A\mathbf x=\mathbf 0$, where the list $\mathbf x=(2,-1,0,0)$ holds the turns (Chapter 3). Elimination keeps all solutions, so both tables have the same round trips and the same recipes.
+
+The columns themselves do change, and here Oliver made a common mistake. He had the pivot columns of $R$ cut in brass, $(1,0,0)$ and $(0,1,0)$. These two keys never lift the pin, and the keys on the bench did. So $R$ tells us which columns to keep, and we take them from $A$.
 
 A box can also be too light. The keys $\mathbf a$ and $\mathbf c$ are independent, but they reach only a tilted plane in the space above the lid. Then we look for a place that they do not reach, for example $(0,0,1)$, and add a key that goes there. The set is still independent, because the new key is not a recipe of the old ones. We go on until nothing is missing. This must come to an end, because in a space that three keys span, no more than three can be independent.
 
@@ -101,7 +103,7 @@ The chest was ready to go. But a basis is good for more than chests. On Edmund's
 
 ![Figure 5. The letter T is the sum of five single lamps. The other four lamps have the weight 0.](figs/05-en.svg)
 
-A picture on this sign is a matrix with nine numbers, and each number says how bright a lamp is. The nine pictures with one lamp lit are a basis. They span, since every picture is a sum of lamps, and they are independent, since no lamp can be lit by the others. A broken lamp would be a missing key: there would be no T any more. Two switches for one lamp would be a key too many, and two people could write down the same letter in different ways.
+A picture on this sign is a matrix with nine numbers, and each number says how bright a lamp is. The nine pictures with one lamp lit are a basis. They span, since every picture is a sum of lamps, and they are independent, since no lamp can be lit by the others. A broken lamp would be a missing key. If the lamp in the middle broke, there would be no T any more. Two switches for one lamp would be a key too many, and two people could write down the same letter in different ways.
 
 | Space | A basis | How one reads the weights |
 |---|---|---|
@@ -122,10 +124,10 @@ Oliver laid the keys $\mathbf u$ and $\mathbf v$ in the red velvet. They looked 
 
 | Too few, and there's a place that's lost,
 | However hard the pin is tossed.
-| Too many, and each place has got
-| Of recipes a tangled lot.
+| Too many, and two people may
+| Each reach a place a different way.
 | So walk along and ask each key:
-| "Can those before you work for thee?"
+| "Could those I've kept do this for me?"
 | If yes, it need not come along.
 | If no, to leave it would be wrong.
 | And when the row has reached its end,

@@ -17,7 +17,7 @@ Hộp bán ở phiên chợ này có nắp nâng lên được. Trên nắp có 
 
 Chìa $\mathbf e_1=(1,0,0)$ đẩy sang đông, chìa $\mathbf e_2=(0,1,0)$ đẩy lên bắc, chìa $\mathbf e_3=(0,0,1)$ đẩy lên cao. Có ba chiếc này thì chốt đi đâu cũng được. Muốn đến $(3,5,1)$, ta vặn $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$. Tổng như thế là một **tổ hợp tuyến tính** của các chìa; ở cửa hàng, ta gọi nó là một công thức. Số vòng của mỗi chìa là **hệ số** của chìa ấy.
 
-Khi mọi chỗ đều có công thức ghép từ các chìa trên bảng, ta nói các chìa ấy **sinh ra** cả không gian, hay chúng là một **bộ sinh**. Bác Edmund không hứa với khách rằng chìa của bác đẹp. Bác chỉ hứa rằng chỗ nào chúng cũng đến được.
+Khi mọi chỗ đều có công thức ghép từ các chìa trên bảng, ta nói các chìa ấy **sinh ra** cả không gian, hay chúng là một **bộ sinh**. Bác Edmund chỉ hứa với khách một điều ấy: chỗ nào cũng đến được.
 
 ## Chìa mới ghép từ chìa cũ
 
@@ -70,11 +70,13 @@ Bác Edmund tìm thấy kính, chạy theo bà khách, xin lại chìa lên cao 
 
 ## Ba lần đổi
 
-Trong tuần có thêm hai người mang chìa mới đến. Bác Edmund thích chìa mới, nên bác định chỉ cho đi chìa cũ thôi. Lần nào Alice cũng viết công thức của chiếc vừa đến trước đã, ghép từ những chiếc đang treo trên bảng vào đúng lúc ấy.
+Trong tuần có thêm ba người mang chìa mới đến. Bác Edmund thích chìa mới, nên bác định chỉ cho đi chìa cũ thôi. Lần nào Alice cũng viết công thức của chiếc vừa đến trước đã, ghép từ những chiếc đang treo trên bảng vào đúng lúc ấy.
 
 ![Hình 4. Tấm bảng qua ba lần đổi. Lần nào chiếc chìa cũ ra đi cũng có hệ số khác 0 trong công thức của chiếc mới. Chìa mới có màu cam.](figs/04-vi.svg)
 
-Gọi chìa mới đầu tiên, $(2,1,0)$, là $\mathbf w_1$. Chiếc thứ hai là $\mathbf w_2=(1,1,1)$, công thức là $-\mathbf e_1+\mathbf w_1+\mathbf e_3$. Cả hai chiếc cũ đều có hệ số khác $0$, nên cho chiếc nào đi cũng được. Lần này đến lượt chìa lên cao, vì chính chiếc mới đã biết đẩy lên cao. Hôm trước $\mathbf e_3$ phải ở lại, đâu phải vì nó quý hơn những chiếc khác. Điều đó tùy ở chiếc chìa mới.
+Gọi chìa mới đầu tiên, $(2,1,0)$, là $\mathbf w_1$. Chiếc thứ hai là $\mathbf w_2=(1,1,1)$. Giả sử công thức của nó gồm $a$ vòng $\mathbf e_1$, $b$ vòng $\mathbf w_1$ và $c$ vòng $\mathbf e_3$. Trong ba chiếc này chỉ $\mathbf w_1$ đẩy lên bắc, nên $b=1$. Chỉ $\mathbf e_3$ đẩy lên cao, nên $c=1$. Về phía đông, chúng đẩy được $a+2b$ ô, mà cần đúng $1$ ô, nên $a=-1$. Vậy công thức là $-\mathbf e_1+\mathbf w_1+\mathbf e_3$. Các công thức sau cũng tìm theo cách ấy.
+
+Cả hai chiếc cũ đều có hệ số khác $0$, nên cho chiếc nào đi cũng được. Lần này đến lượt chìa lên cao, vì chính chiếc mới đã biết đẩy lên cao.
 
 Rồi có người đưa đến một chiếc $(0,1,2)$, và chuyện bắt đầu rắc rối. Công thức của nó là $-\mathbf w_1+2\mathbf w_2$, còn chiếc cũ duy nhất, $\mathbf e_1$, có hệ số $0$. Không chiếc cũ nào đổi được cho nó.
 
@@ -84,17 +86,17 @@ Lỗi là ở chiếc chìa ấy. Nó được ghép từ hai chiếc mới đã
 
 Vậy khi các chìa mới độc lập với nhau, lần nào cũng có một chiếc cũ để đổi. Vì giả sử mọi chiếc cũ đều có hệ số $0$, thì chiếc vừa đến chỉ ghép từ những chiếc mới khác, mà trong một bộ độc lập không có chiếc nào như vậy.
 
-## Người khách thứ tư
+## Chiếc chìa thứ tư
 
 Oliver tin rằng mình đã nắm được nghề. Cứ gom chìa độc lập với nhau, gom mãi cũng được. Cậu thức khuya nghĩ ra một chiếc với những con số xấu nhất có thể, để chắc chắn nó không họ hàng với ai: $(7,-4,9)$.
 
-Nhưng lấy chiếc nào mà đổi cho nó? Bảng có ba móc, mỗi lần đổi một chiếc cũ ra đi, đổi ba lần thì hết sạch chìa cũ. Ba chiếc mới trên bảng sinh ra cả không gian, nên chiếc thứ tư cũng phải ghép được từ chúng:
+Nhưng lấy chiếc nào mà đổi cho nó? Bảng có ba móc, mỗi lần đổi một chiếc cũ ra đi, đổi ba lần thì hết sạch chìa cũ. Ba chiếc mới trên bảng là $(2,1,0)$, $(1,1,1)$ và $(0,1,1)$. Chúng sinh ra cả không gian, nên chiếc thứ tư cũng phải ghép được từ chúng:
 
 $$(7,-4,9)=-13\,\mathbf w_1+33\,\mathbf w_2-24\,\mathbf w_3$$
 
-Thay bằng chiếc khác, với những con số khác, thì cũng thế. Ở đây không thể có bốn chiếc chìa độc lập, vì đến lần đổi thứ ba chiếc cũ cuối cùng đã đi rồi.
+Chẳng hạn ở phía lên cao, $33-24=9$. Thay bằng chiếc khác, với những con số khác, thì cũng thế. Ở đây không thể có bốn chiếc chìa độc lập, vì đến lần đổi thứ ba chiếc cũ cuối cùng đã đi rồi.
 
-![Hình 6. Mỗi chiếc chìa độc lập đuổi đi một chiếc trong bộ sinh. Hàng dưới hết thì hàng trên cũng phải dừng.](figs/06-vi.svg)
+![Hình 6. Mỗi chìa mới đuổi đi một chìa cũ. Sau ba lần đổi, chìa cũ hết, và chiếc thứ tư ghép được từ ba chiếc mới.](figs/06-vi.svg)
 
 Lập luận này không cần gì đến con số ba. Lấy một bộ độc lập, và một bộ khác sinh ra chính không gian ấy, thì bộ thứ nhất không bao giờ dài hơn bộ thứ hai. Đó là **định lý thay thế**, còn mỗi lần đổi trong chứng minh gọi là **bổ đề thay thế** Steinitz. Giả sử một không gian có $n$ vector vừa độc lập vừa sinh ra cả không gian, như tấm bảng có ba chiếc. Khi đó ta biết ngay hai điều.
 
@@ -118,7 +120,7 @@ Cạnh nhà bác Edmund có hàng sơn, trong hàng chỉ có ba lọ: đỏ, v�
 
 Bốn màu là bốn vector, mỗi vector ba số. Chưa cần tính, ta đã biết chúng phụ thuộc: có một màu viết được theo các màu kia. Ở đây nâu bằng nửa phần cam, nửa phần lục và nửa phần tím. Ở ví dụ khác, hệ số có thể âm; phép tính trên giấy vẫn đúng, chỉ có điều không ai rót được một lượng sơn âm.
 
-Bốn đa thức dạng $a+bx+cx^2$ cũng vậy, vì chúng đều ghép từ $1$, $x$ và $x^2$. Phương trình cũng thế. Ba phương trình bốn ẩn, vế phải toàn số $0$, thì luôn có một nghiệm không phải toàn số $0$, vì bốn cột hệ số đứng trước các ẩn là bốn vector, mỗi vector ba số.
+Bốn đa thức dạng $a+bx+cx^2$ cũng vậy, vì chúng đều ghép từ $1$, $x$ và $x^2$. Phương trình cũng thế. Lấy ba phương trình bốn ẩn, vế phải toàn số $0$. Trước mỗi ẩn có ba con số, mỗi phương trình một số, và ba số ấy là một vector. Bốn vector như vậy thì phụ thuộc, và các hệ số trong chuyến đi vòng của chúng là một nghiệm không phải toàn số $0$.
 
 ## Con đường đã đi
 
@@ -141,7 +143,7 @@ Vậy lẽ ra Oliver có thể đưa cho bà khách chìa đông hoặc chìa b�
 | Chìa sau chỉ ghép từ ngần ấy thôi.
 :::
 
-Tối ấy bác Edmund lau tấm bảng, trên đó không móc nào trống, cũng không chiếc chìa nào thừa. Có một vị khách ở xa vừa gửi thư đặt đúng một bộ như thế, đóng vào hộp, và muốn được chắc chắn là bộ chìa đầy đủ. Làm sao biết trong hộp không thiếu chiếc nào mà cũng không thừa chiếc nào?
+Tối ấy bác Edmund lau tấm bảng, trên đó móc nào cũng có chìa. Có một vị khách ở xa vừa gửi thư đặt đúng một bộ như thế, đóng vào hộp, và muốn được chắc chắn là bộ chìa đầy đủ. Làm sao biết trong hộp không thiếu chiếc nào mà cũng không thừa chiếc nào?
 
 ## Bí mật toán học
 
@@ -161,7 +163,7 @@ $V$ là không gian đang xét, còn $\mathbb R^n$ là không gian gồm mọi b
 | Thay thế | Một chiếc vào, một chiếc có góp phần đi ra | Có bộ mới mà không mất chỗ nào |
 | Hệ số 0 | Chìa lên cao không góp gì vào một chiếc chìa nằm bẹp | Biết chiếc nào không được cho đi |
 | Các chìa mới độc lập | Chiếc nào cũng tìm được một chiếc cũ để thế chỗ | Biết việc đổi không bị tắc giữa chừng |
-| $m\le n$ | Hàng dưới hết thì hàng trên dừng | Chưa tính đã biết là quá nhiều vector |
+| $m\le n$ | Hết chìa cũ thì hết đổi | Chưa tính đã biết là quá nhiều vector |
 
 ## Thử nghĩ xem
 
@@ -175,6 +177,6 @@ $V$ là không gian đang xét, còn $\mathbb R^n$ là không gian gồm mọi b
 
 ## Ghi chú lịch sử
 
-**Phép đổi có trước tên gọi.** Định lý thay thế mang tên Ernst Steinitz (1871 đến 1928), người công bố nó năm 1913. Nhà sử học Desmond Fearnley-Sander viết rằng Hermann Grassmann đã chứng minh định lý này từ trước đó rất lâu, trong lý thuyết ông công bố năm 1844 rồi viết lại thành một cuốn sách năm 1862. Grassmann dạy học ở Stettin, và năm 1842 ông đã in hai cuốn sách giáo khoa, một cuốn về tiếng Đức nói, một cuốn về tiếng Latinh. Các nhà toán học cùng thời ít ai đọc lý thuyết của ông. Còn Steinitz thì mê nhạc suốt đời, người ta kể rằng ông chơi được các bản sonata cho piano của Beethoven mà không cần nhìn bản nhạc. Hai người cùng tìm ra một phép đổi, và tên gọi thuộc về người đến sau.
+**Phép đổi có trước tên gọi.** Định lý thay thế mang tên Ernst Steinitz (1871 đến 1928), người công bố nó năm 1913. Nhà sử học Desmond Fearnley-Sander viết rằng Hermann Grassmann đã chứng minh định lý này từ trước đó rất lâu, trong lý thuyết ông công bố năm 1844 rồi viết lại thành một cuốn sách năm 1862. Grassmann dạy học ở Stettin, và năm 1842 ông đã in hai cuốn sách giáo khoa, một cuốn về tiếng Đức nói, một cuốn về tiếng Latinh. Các nhà toán học cùng thời ít ai đọc lý thuyết của ông. Hai người cùng tìm ra một phép đổi, và tên gọi thuộc về người đến sau.
 
 *Nguồn: "Hermann Grassmann" và "Ernst Steinitz", MacTutor.*

@@ -35,13 +35,13 @@ Tay nghề ông không tồi, và hôm sau ông quay lại với chiếc chìa t
 
 ## Vì sao mất mũ
 
-Nửa sau bài thơ là một chứng minh, tuy nhìn qua thì không giống. Giả sử ông thợ kia có một cơ sở nào đó của mặt bàn gồm $m$ chìa, còn bác Edmund có một cơ sở gồm $n$ chìa. Ta đã biết điều lệ của tấm bảng có móc: các chìa độc lập lần lượt thế chỗ các chìa của một bộ sinh, một đổi một, nên số chìa độc lập không bao giờ nhiều hơn số chìa của bộ sinh.
+Nửa sau bài thơ là một chứng minh rút gọn, bây giờ ta đi lại cho chậm. Giả sử ông thợ kia có một cơ sở nào đó của mặt bàn gồm $m$ chìa, còn bác Edmund có một cơ sở gồm $n$ chìa. Ta đã biết điều lệ của tấm bảng có móc: các chìa độc lập lần lượt thế chỗ các chìa của một bộ sinh, một đổi một, nên số chìa độc lập không bao giờ nhiều hơn số chìa của bộ sinh.
 
 Bây giờ dùng điều lệ ấy hai lần. Chìa của ông thợ độc lập, chìa của bác Edmund sinh ra cả mặt bàn, vậy $m\le n$. Nhưng chìa của bác Edmund cũng độc lập, và chìa của ông thợ cũng sinh ra cả mặt bàn, vậy $n\le m$. Hai số mà không số nào lớn hơn số nào thì bằng nhau.
 
-![Hình 1. Cùng một điều lệ, dùng theo cả hai chiều. Bộ nào cũng vừa độc lập vừa sinh ra không gian.](figs/01-vi.svg)
+![Hình 1. Cùng một điều lệ, dùng theo cả hai chiều. Chìa của ông thợ thế chỗ chìa của bác Edmund nên m ≤ n. Rồi chìa của bác Edmund thế chỗ chìa của ông thợ nên n ≤ m.](figs/01-vi.svg)
 
-Vậy mọi cơ sở của cùng một không gian đều có số vector như nhau, dù ai làm ra chúng, dù chúng dài ngắn, thẳng xiên hay đắt rẻ. Con số ấy là của chính vũ trụ. Nó gọi là **số chiều** của không gian, viết là $\dim$. Mặt bàn có $\dim=2$.
+Vậy mọi cơ sở của cùng một không gian đều có số vector như nhau, dù ai làm ra chúng, dù chúng dài ngắn, thẳng xiên hay đắt rẻ. Con số ấy gọi là **số chiều** của không gian, viết là $\dim$. Mặt bàn có $\dim=2$.
 
 ## Không phải to hay nhỏ
 
@@ -61,21 +61,21 @@ Hai mũi tên $\mathbf p=(2,0,1)$ và $\mathbf q=(0,2,1)$ đến được mọi 
 
 Trong tủ kính có một cái máy vẽ đường cong lên giấy. Máy có ba tay quay, ứng với ba số $a$, $b$, $c$, và nó vẽ đường $y=a+bx+cx^2$. Tờ giấy thì phẳng, nên Oliver dán ngay lên máy cái nhãn "số chiều 2".
 
-![Hình 4. Một cái máy có ba tay quay. Tay thứ nhất đưa đường cong lên xuống, tay thứ hai làm nó nghiêng, tay thứ ba làm nó cong thêm. Đường màu xanh ở cả ba hình là một.](figs/04-vi.svg)
+![Hình 4. Một cái máy có ba tay quay. Tay thứ nhất đưa đường cong lên xuống. Tay thứ hai đổi độ dốc ở chỗ đường cong cắt trục y, như các vạch đen ngắn cho thấy. Tay thứ ba làm nó cong thêm. Đường màu xanh ở cả ba hình là một.](figs/04-vi.svg)
 
 Cậu đã đếm nhầm thứ. Ta không hỏi đường cong nằm ở đâu, ta hỏi khi chọn một đường cong thì được chọn mấy lần. Mỗi tay quay là một lần chọn. Đa thức nào thuộc loại ấy cũng là một tổ hợp của $1$, $x$ và $x^2$, và không gian gồm tất cả các đa thức ấy, ký hiệu $\mathcal P_2$, có số chiều $3$.
 
-Thêm một điều kiện thì có thể mất một lần chọn. Nếu mọi đường cong đều phải đi qua điểm $(1,0)$ thì $a+b+c=0$. Ta chọn $b$ và $c$, còn $a$ theo đó mà ra. Số chiều là $2$, một cơ sở là $x-1$, $x^2-1$.
+Thêm một điều kiện thì có thể mất một lần chọn. Nếu mọi đường cong đều phải đi qua điểm $(1,0)$ thì $a+b+c=0$. Ta chọn $b$ và $c$, còn $a=-b-c$ theo đó mà ra. Mỗi số được tự do chọn cho ta một chiếc chìa: đặt số ấy bằng $1$, các số tự do kia bằng $0$. Với $b=1$, $c=0$ ta được $x-1$, với $b=0$, $c=1$ ta được $x^2-1$. Đường cong nào thuộc loại này cũng là $b(x-1)+c(x^2-1)$, nên các số ta chọn chính là hệ số của hai chiếc chìa, và số chiều là $2$.
 
 | Không gian | Được chọn những gì | $\dim$ |
 |---|---|---:|
 | $\mathcal P_{10}$, các đa thức đến $x^{10}$ | Các số đứng trước $1,x,\dots,x^{10}$ | $11$ |
 | Ma trận $10$ hàng, $10$ cột | Từng ô một | $100$ |
 | Ma trận đối xứng $3$ hàng, $3$ cột | Đường chéo và ba ô phía trên nó | $6$ |
-| Ảnh màu có $1920\times1080$ điểm | Đỏ, lục, lam của từng điểm | $6{.}220{.}800$ |
+| Ảnh màu có $1920\times1080$ điểm | Đỏ, lục, lam của từng điểm, số nào cũng được | $6{.}220{.}800$ |
 | Chỉ có vector không | Không được chọn gì | $0$ |
 
-Ma trận đối xứng thì hai nửa ở hai bên đường chéo soi gương vào nhau, nên phía trên đã định thì phía dưới cũng định. Ở dòng cuối, cơ sở là bộ rỗng, một chiếc hộp không có chìa nào. Cái chốt chỉ việc ở nhà, mà ở nhà thì chẳng cần chìa. Bỏ chìa $\mathbf 0$ vào cũng không được, vì bộ nào có $\mathbf 0$ thì không bao giờ độc lập.
+Ma trận đối xứng thì hai nửa ở hai bên đường chéo, kẻ từ góc trên bên trái xuống góc dưới bên phải, soi gương vào nhau, nên phía trên đã định thì phía dưới cũng định. Với ảnh màu, ta phải cho phép mọi con số, kể cả số âm, nếu không thì cộng ảnh với ảnh có khi ra ngoài không gian. Ở dòng cuối, cơ sở là bộ rỗng, một chiếc hộp không có chìa nào. Cái chốt chỉ việc ở nhà, mà ở nhà thì chẳng cần chìa. Bỏ chìa $\mathbf 0$ vào cũng không được, vì bộ nào có $\mathbf 0$ thì không bao giờ độc lập.
 
 ## Vũ trụ nằm trong vũ trụ
 
@@ -94,7 +94,7 @@ Cũng nhờ ý ấy, khi thử xem một bộ có phải cơ sở không, ta b�
 | chúng độc lập | sẽ thêm được một chiếc nữa, thành $n+1$ vector độc lập |
 | chúng sinh ra không gian | sẽ bỏ được một chiếc, mà $n-1$ vector vẫn sinh ra không gian |
 
-Ví dụ, $1$, $x-1$ và $(x-1)^2$ độc lập, vì đa thức nào cũng có một lũy thừa của $x$ mà các đa thức đứng trước không có. Trong $\mathcal P_2$ ta có đúng ba đa thức như thế. Vậy chúng là một cơ sở, khỏi phải chứng minh rằng chúng ghép được mọi đa thức.
+Ví dụ, $1$, $x-1$ và $(x-1)^2$ độc lập, vì đa thức nào cũng có một lũy thừa của $x$ mà các đa thức đứng trước không có, nên không ghép được từ chúng. Trong $\mathcal P_2$ ta có đúng ba đa thức như thế. Vậy chúng là một cơ sở, khỏi phải chứng minh rằng chúng ghép được mọi đa thức.
 
 Muốn dùng cách này thì số vector phải đúng đã. Một chiếc chìa đứng riêng cũng độc lập, nhưng nó không phải là cơ sở của mặt bàn.
 
@@ -161,10 +161,10 @@ Không gian con là một không gian nằm trong không gian khác: nó chứa 
 
 ## Ghi chú lịch sử
 
-**Thấy rồi mà vẫn chưa tin.** Ta dễ nghĩ rằng mặt phẳng có số chiều lớn hơn đường thẳng vì nó nhiều điểm hơn. Năm 1877, Georg Cantor viết thư cho bạn là Richard Dedekind, chứng minh rằng không phải thế. Có thể ghép từng điểm của một đoạn thẳng ngắn với từng điểm của một hình vuông, một hình lập phương, hay một hình nhiều chiều hơn nữa, mà không điểm nào bị thừa ra. "Tôi thấy rồi, nhưng tôi không tin!" ông viết. Vậy số chiều không đếm điểm. Nó đếm chìa, mà muốn có chìa thì phải có phép cộng và phép nhân với một số, những thứ mà một đống điểm không có.
+**Thấy rồi mà vẫn chưa tin.** Ta dễ nghĩ rằng mặt phẳng có số chiều lớn hơn đường thẳng vì nó nhiều điểm hơn. Năm 1877, Georg Cantor viết thư cho bạn là Richard Dedekind, chứng minh rằng không phải thế. Có thể ghép từng điểm của một đoạn thẳng ngắn với từng điểm của một hình vuông, một hình lập phương, hay một hình nhiều chiều hơn nữa, mà không điểm nào bị thừa ra. "Tôi thấy rồi, nhưng tôi không tin!" ông viết. Số chiều thì đếm chìa, mà muốn có chìa thì phải có phép cộng và phép nhân với một số, những thứ mà một đống điểm không có.
 
 *Nguồn: "Georg Ferdinand Ludwig Philipp Cantor", MacTutor.*
 
-**Nhiều nhất là bao nhiêu vector độc lập.** Năm 1888, trong một cuốn sách viết về lý thuyết của Grassmann, Giuseppe Peano ghi ra các quy tắc của một không gian tuyến tính. Ông định nghĩa số chiều là số lớn nhất các phần tử độc lập của không gian ấy. Ông cũng viết rằng các đa thức bậc $n$ làm thành một không gian $n+1$ chiều, còn nếu không giới hạn bậc thì số chiều là vô hạn.
+**Nhiều nhất là bao nhiêu vector độc lập.** Năm 1888, trong một cuốn sách viết về lý thuyết của Grassmann, Giuseppe Peano ghi ra các quy tắc của một không gian tuyến tính. Ông định nghĩa số chiều là số lớn nhất các phần tử độc lập của không gian ấy. Ông cũng viết rằng các đa thức đến $x^n$ làm thành một không gian $n+1$ chiều, còn nếu không giới hạn lũy thừa thì số chiều là vô hạn.
 
 *Nguồn: "Abstract linear spaces", MacTutor.*

@@ -17,7 +17,7 @@ The boxes on this market have a lid that can rise. In the lid stands a brass pin
 
 The key $\mathbf e_1=(1,0,0)$ pushes east, $\mathbf e_2=(0,1,0)$ pushes north, and $\mathbf e_3=(0,0,1)$ pushes up. With them the pin can go everywhere. If it must go to $(3,5,1)$, the turns are $3\mathbf e_1+5\mathbf e_2+\mathbf e_3$. Such a sum is a **linear combination** of the keys, and we shall call it a recipe. The numbers of turns are its **weights**.
 
-When every place has a recipe from the keys on the board, we say that these keys **span** the space. Edmund does not promise his customers handsome keys. He promises that the board spans.
+When every place has a recipe from the keys on the board, we say that these keys **span** the space. That is the one thing that Edmund promises his customers.
 
 ## A new key is made of old ones
 
@@ -70,33 +70,35 @@ Edmund found his spectacles, ran after the customer, and gave her the north key 
 
 ## Three swaps
 
-During the week two more customers came with new keys. Edmund liked the new keys, and he decided to give away only old ones. Each time Alice first wrote the recipe of the new key from the keys that hung on the board at that hour.
+During the week three more customers came with new keys. Edmund liked the new keys, and he decided to give away only old ones. Each time Alice first wrote the recipe of the new key from the keys that hung on the board at that hour.
 
 ![Figure 4. The board on four days. In each swap the old key that leaves has a weight that is not 0 in the recipe of the new key. The new keys are orange.](figs/04-en.svg)
 
-The second key, $(1,1,1)$, has the recipe $-\mathbf e_1+\mathbf w_1+\mathbf e_3$, where $\mathbf w_1$ is the first new key, $(2,1,0)$. Both old keys have a weight, so either of them could go. This time the up key was allowed to leave, because the new key itself pushes up. That $\mathbf e_3$ had to stay on the first day was not a matter of its character. It depended on the key that came in.
+Let $\mathbf w_1=(2,1,0)$ be the first new key. The second is $\mathbf w_2=(1,1,1)$, and its recipe has $a$ turns of $\mathbf e_1$, $b$ turns of $\mathbf w_1$ and $c$ turns of $\mathbf e_3$. Of these three only $\mathbf w_1$ pushes north, so $b=1$. Only $\mathbf e_3$ pushes up, so $c=1$. To the east they push $a+2b$ squares, and this must be $1$, so $a=-1$. The recipe is $-\mathbf e_1+\mathbf w_1+\mathbf e_3$, and all the others are found in the same way.
+
+Neither old key has the weight $0$, so either of them could go. This time the up key was allowed to leave, because the new key itself pushes up.
 
 Then came a key with the numbers $(0,1,2)$, and there was trouble. Its recipe is $-\mathbf w_1+2\mathbf w_2$, and the only old key, $\mathbf e_1$, has the weight $0$. No old key could pay for it.
 
 ![Figure 5. Two keys that wanted the last old hook. The first is made of new keys only, so its weight on the east key is 0. The second needs the east key and can take its place.](figs/05-en.svg)
 
-The key itself was at fault. It was made of the two new keys that were there already, so with them it formed a **linearly dependent** list: one of the list is a recipe of the others. A list in which no key is a recipe of the others is **linearly independent**. The customer went away, and another came with $(0,1,1)$. Its recipe is $-\mathbf e_1+\mathbf w_2$, the east key left, and now three new keys hung on the board.
+The key itself was at fault. It was made of the two new keys that were there already, so with them it formed a **linearly dependent** list: one of the list is a recipe of the others. A list in which no key is a recipe of the others is **linearly independent**. The customer went away, and another came with $\mathbf w_3=(0,1,1)$. Its recipe is $-\mathbf e_1+\mathbf w_2$, the east key left, and now three new keys hung on the board.
 
 So as long as the new keys are independent, there is always an old key that can pay. If every old key had the weight $0$, the new key would be a recipe of the other new keys only, and an independent list has no such key.
 
-## The fourth customer
+## A fourth key
 
 Oliver now believed that he understood the business. One needed only independent keys, and one could collect them without end. He stayed up late and invented a key with the ugliest numbers that he could think of, so that it should not be related to anybody: $(7,-4,9)$.
 
-But who will pay for it? There are three hooks, each swap took away one old key, and after three swaps no old key was left. The three new keys on the board span the space, and so the fourth is a recipe of them:
+But who will pay for it? There are three hooks, each swap took away one old key, and after three swaps no old key was left. The three new keys on the board, $(2,1,0)$, $(1,1,1)$ and $(0,1,1)$, span the space, and so the fourth is a recipe of them:
 
 $$(7,-4,9)=-13\,\mathbf w_1+33\,\mathbf w_2-24\,\mathbf w_3$$
 
-It could have been any other key, with any other numbers. Four independent keys cannot exist here, because the third swap uses up the last old key.
+In the up direction, for example, $33-24=9$. It could have been any other key, with any other numbers. Four independent keys cannot exist here, because the third swap uses up the last old key.
 
-![Figure 6. Each independent key drives out one key of the set that spans. When the lower row is empty, the upper row must stop.](figs/06-en.svg)
+![Figure 6. Each new key drives out one old key. After three swaps no old key is left, and a fourth key is made of the three new ones.](figs/06-en.svg)
 
-Nothing in this depends on the number three. Take one list that is independent and another that spans the same space. Then the first list is never longer than the second. This is the **exchange theorem**, and the swap that proves it is called the **exchange lemma** of Steinitz. It gives two facts at once about a space with $n$ hooks, that is, a space where some $n$ vectors are independent and span.
+Nothing in this depends on the number three. Take one list that is independent and another that spans the same space. Then the first list is never longer than the second. This is the **exchange theorem**, and the swap that proves it is called the **exchange lemma** of Steinitz. Suppose now that some $n$ vectors in a space are independent and also span it, like the three keys on the first board. Then two facts are certain.
 
 | Number of vectors | What is certain | Reason |
 |---|---|---|
@@ -118,7 +120,7 @@ Next door to Edmund there is a paint shop with three pots: red, yellow and blue.
 
 Four mixtures are four vectors with three numbers, so without any calculation we know that they are dependent: one of them can be written with the others. Here brown is half of orange, half of green and half of violet. In other examples a weight may be negative, and then the sum is right on paper, but nobody can pour it.
 
-The same is true for four polynomials $a+bx+cx^2$, which are built from $1$, $x$ and $x^2$. It is also true for equations. Three equations with $0$ on the right and four unknowns always have a solution that is not all zeros, since the four columns of numbers in front of the unknowns are four vectors with three numbers.
+The same is true for four polynomials $a+bx+cx^2$, which are built from $1$, $x$ and $x^2$. It is also true for equations. Take three equations with $0$ on the right and four unknowns. In front of each unknown stand three numbers, one in each equation, and they form a vector. Four such vectors are dependent, and the weights of their round trip are a solution that is not all zeros.
 
 ## The road so far
 
@@ -137,13 +139,13 @@ So Oliver's customer could have had the east key or the north key, but not the s
 | There's nobody to take its weight.
 | And if no new key is a blend
 | Of other new ones, to the end
-| Each finds an old key it can chase,
-| Till not an old one holds its place.
+| Each new one puts an old one out,
+| Until no old one is about.
 | And then the next, of any make,
-| Is made of those, and no mistake.
+| Is made of new ones, no mistake.
 :::
 
-That evening Edmund dusted the board, on which there was not one hook too few and not one key too many. A customer from far away had ordered just such a set, in a box, and wanted to be sure that it was complete. How does one see that nothing is missing, and that nothing is there twice?
+That evening Edmund dusted the board, on which each hook had its key. A customer from far away had ordered just such a set, in a box, and wanted to be sure that it was complete. How does one see that nothing is missing, and that nothing is there twice?
 
 ## The mathematical secret
 
@@ -163,7 +165,7 @@ $V$ is the space, and $\mathbb R^n$ is the space of all lists of $n$ numbers. Th
 | Exchange | One key comes in, one that is part of it goes out | Get a new set without losing a place |
 | Weight 0 | The up key, which has no part in a flat key | Know who must not leave |
 | Independent new keys | Each finds an old key to drive out | See that the swaps do not get stuck |
-| $m\le n$ | The lower row is empty, the upper row stops | Know, without a calculation, that there are too many vectors |
+| $m\le n$ | No old key is left, so the swaps stop | Know, without a calculation, that there are too many vectors |
 
 ## Think about it
 
@@ -177,6 +179,6 @@ $V$ is the space, and $\mathbb R^n$ is the space of all lists of $n$ numbers. Th
 
 ## History notes
 
-**An exchange that is older than its name.** The exchange theorem has the name of Ernst Steinitz (1871 to 1928), who published it in 1913. The historian Desmond Fearnley-Sander writes that Hermann Grassmann had proved it long before, in the theory that he published in 1844 and wrote again for a book of 1862. Grassmann was a schoolteacher in Stettin, and in 1842 he had published two schoolbooks, one on spoken German and one on Latin. Few mathematicians of his time read his theory. Steinitz loved music all his life, and it is reported that he could play piano sonatas by Beethoven from memory. So two people found the same swap, and the name went to the one who came later.
+**An exchange that is older than its name.** The exchange theorem has the name of Ernst Steinitz (1871 to 1928), who published it in 1913. The historian Desmond Fearnley-Sander writes that Hermann Grassmann had proved it long before, in the theory that he published in 1844 and wrote again for a book of 1862. Grassmann was a schoolteacher in Stettin, and in 1842 he had published two schoolbooks, one on spoken German and one on Latin. Few mathematicians of his time read his theory. So two people found the same swap, and the name went to the one who came later.
 
 *Source: "Hermann Grassmann" and "Ernst Steinitz", MacTutor.*

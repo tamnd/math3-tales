@@ -19,7 +19,7 @@ Thị trấn này được xây hai lần. Lần đầu là một ông công tư
 
 $$\mathbf c_1=(1,1),\qquad \mathbf c_2=(2,-1)$$
 
-Bây giờ ta xuất phát từ tòa thị chính và đi theo địa chỉ của Alice: hai dãy nhà phố Cá Trích, rồi một dãy nhà phố Dây Chão. Ta được $2(1,1)+1(2,-1)=(4,1)$. Trước mặt là cánh cửa xanh. Alice chép địa chỉ từ tấm biển tráng men, Oliver chép từ bản đồ bưu điện, và hai người dẫn đến cùng một cái chuông.
+Bây giờ ta xuất phát từ tòa thị chính và đi theo địa chỉ của Alice: hai dãy nhà phố Cá Trích, rồi một dãy nhà phố Dây Chão. Ta được $2(1,1)+1(2,-1)=(4,1)$. Trước mặt là cánh cửa xanh. Alice có lần đi ngang và chép địa chỉ từ tấm biển tráng men, Oliver chép từ bản đồ bưu điện, và hai người dẫn đến cùng một cái chuông.
 
 | Bản đồ | Phố thứ nhất | Phố thứ hai | Địa chỉ của cánh cửa xanh |
 |---|---|---|---|
@@ -28,13 +28,13 @@ Bây giờ ta xuất phát từ tòa thị chính và đi theo địa chỉ củ
 
 ## Con số không phải là ngôi nhà
 
-Địa chỉ không phải là cái dấu đóng trên ngôi nhà. Nó là lời chỉ đường: đi mấy dãy nhà theo phố này, mấy dãy nhà theo phố kia. Đổi phố thì lời chỉ đường đổi theo, còn ngôi nhà vẫn đứng yên.
+Địa chỉ là một lời chỉ đường: đi mấy dãy nhà theo phố này, mấy dãy nhà theo phố kia. Đổi phố thì lời chỉ đường đổi theo, còn ngôi nhà vẫn đứng yên.
 
 Hai con phố của một tấm bản đồ là một **cơ sở** của thị trấn. Đi theo chúng thì đến được mọi chỗ, và đến mỗi chỗ chỉ có một công thức. Các hệ số trong công thức ấy là **tọa độ** của chỗ đó trong cơ sở đang dùng. Gọi $\mathbf x$ là vector của cánh cửa xanh và $\mathcal C=(\mathbf c_1,\mathbf c_2)$ là cơ sở của dân chài, ta viết
 
 $$[\mathbf x]_{\mathcal C}=\begin{pmatrix}2\\1\end{pmatrix}$$
 
-Dấu ngoặc vuông nói "địa chỉ của", chữ nhỏ bên dưới nói theo tấm bản đồ nào. Ai chỉ viết $(2,1)$ là đã bỏ mất đúng cái nửa mà bác Thomas cần.
+Dấu ngoặc vuông nói "địa chỉ của", chữ $\mathcal C$ ở dưới nói theo tấm bản đồ nào. Dãy số viết dọc hay viết ngang thì cũng là một dãy. Trên bản đồ của công tước, địa chỉ của một vector chính là các con số của vector ấy, vì thế ta viết được $\mathbf x=(4,1)$ mà không cần nhắc đến phố nào. Còn ai chỉ viết $(2,1)$ mà nghĩ đến bản đồ của dân chài là đã bỏ mất đúng cái nửa mà bác Thomas cần.
 
 ::: {.verse}
 **Cánh cửa xanh**
@@ -87,7 +87,7 @@ Dân chài cũng cộng, và cũng đến đúng trường học. Tất phải t
 
 Tương tự, đi một quãng dài gấp đôi thì các con số cũng gấp đôi.
 
-Từ đây suy ra một điều lớn. Chọn xong một cơ sở có $n$ vector thì mỗi vector thành một dãy $n$ số, không có hai vector nào cùng một dãy (dãy số đã nói trọn quãng đường, cùng một dãy thì đến cùng một chỗ), tổng của vector thành tổng của dãy số, và nhân vector với một số cũng là nhân dãy với số ấy. Muốn biết gì về các tổ hợp, ta cứ hỏi các dãy số. Một không gian $n$ chiều có thể gồm những quãng đường, những bức ảnh hay những đa thức, mà vẫn tính toán được như trong $\mathbb R^n$.
+Từ đây suy ra một điều lớn. Chọn xong một cơ sở có $n$ vector thì mỗi vector thành một dãy $n$ số, không có hai vector nào cùng một dãy (dãy số đã nói trọn quãng đường, cùng một dãy thì đến cùng một chỗ), tổng của vector thành tổng của dãy số, và nhân vector với một số cũng là nhân dãy với số ấy. Muốn biết các vector có độc lập không, chúng sinh ra những gì, ta cứ hỏi các dãy số. Chỉ có độ dài và góc vuông là không chuyển sang được, như bác Thomas đã thấy với cái thước kẻ. Một không gian $n$ chiều có thể gồm những quãng đường, những bức ảnh hay những đa thức, mà vẫn tính toán được như trong $\mathbb R^n$.
 
 ## Một đa thức, ba địa chỉ
 
@@ -101,11 +101,11 @@ Tấm bản đồ thứ ba có những con phố khá lạ. Ba đa thức của 
 
 ![Hình 5. Ba đa thức của cơ sở thứ ba. Tại mỗi chỗ 0, 1 và 2, một đa thức có giá trị 1, hai đa thức kia có giá trị 0.](figs/05-vi.svg)
 
-Tọa độ của $p$ ở đây là gì? Tại $x=0$ chỉ mình $\ell_0$ lên tiếng, nên hệ số của nó phải là $p(0)=3$. Cũng vậy, hai hệ số kia là $p(1)=6$ và $p(2)=11$. Địa chỉ của $p$ là $(3,6,11)$, chính là dãy các giá trị của nó.
+Đó là $\ell_0=\tfrac12(x-1)(x-2)$, $\ell_1=x(2-x)$ và $\ell_2=\tfrac12x(x-1)$. Tại $x=0$ chỉ mình $\ell_0$ lên tiếng, nên ở đó giá trị của một tổ hợp bằng đúng hệ số của $\ell_0$. Tại $1$ và tại $2$ cũng vậy. Muốn được đa thức không thì cả ba hệ số phải bằng $0$. Vậy ba đa thức này độc lập, mà trong không gian có số chiều $3$ thì như thế đã đủ là cơ sở. Địa chỉ của $p$ là dãy các giá trị của nó, $(3,6,11)$.
 
 | Cơ sở của $\mathcal P_2$ | Địa chỉ của $3+2x+x^2$ | Nhìn vào thấy ngay |
 |---|---|---|
-| $1,\ x,\ x^2$ | $(3,2,1)$ | Giá trị và độ dốc tại $0$ |
+| $1,\ x,\ x^2$ | $(3,2,1)$ | Giá trị tại $0$, và đường cong ở đó dốc đến đâu |
 | $1,\ x+1,\ (x+1)^2$ | $(2,0,1)$ | Giá trị nhỏ nhất, và nó ở đâu |
 | $\ell_0,\ \ell_1,\ \ell_2$ | $(3,6,11)$ | Giá trị tại $0$, $1$ và $2$ |
 
@@ -113,7 +113,7 @@ Cơ sở thứ ba rất tiện cho những người đo đạc. Có người đ�
 
 ## Thừa phố, thiếu phố
 
-Tại sao các phố phải là một cơ sở? Hội đồng thị trấn muốn công bằng với mọi người, bèn đề nghị in một tấm bản đồ ba phố: hai phố của công tước và phố Cá Trích. Khi đó cánh cửa xanh là $4\mathbf e_1+\mathbf e_2$, mà cũng là $3\mathbf e_1+\mathbf c_1$. Bác Thomas lại cầm một gói hàng hai địa chỉ, lần này ngay trên cùng một tấm bản đồ. Còn nếu bản đồ chỉ có phố Cá Trích thì cánh cửa xanh không có địa chỉ nào cả. Tính độc lập giúp ta tránh rắc rối thứ nhất. Tính chất sinh ra cả không gian giúp ta tránh rắc rối thứ hai.
+Tại sao các phố phải là một cơ sở? Hội đồng thị trấn muốn công bằng với mọi người, bèn đề nghị in một tấm bản đồ ba phố: hai phố của công tước và phố Cá Trích. Khi đó cánh cửa xanh là $4\mathbf e_1+\mathbf e_2$, mà cũng là $3\mathbf e_1+\mathbf c_1$. Bác Thomas lại cầm một gói hàng hai địa chỉ, lần này ngay trên cùng một tấm bản đồ. Còn nếu bản đồ chỉ có phố Cá Trích thì cánh cửa xanh không có địa chỉ nào cả. Các phố độc lập thì không chỗ nào có hai địa chỉ. Các phố sinh ra cả thị trấn thì không chỗ nào thiếu địa chỉ.
 
 ## Con đường đã đi
 
@@ -173,6 +173,6 @@ Ký hiệu $[\mathbf v]_{\mathcal B}$ đọc là "tọa độ của $\mathbf v$ 
 
 ## Ghi chú lịch sử
 
-**Cái tên đến sau.** Nhắc đến tọa độ là người ta nghĩ đến René Descartes, nhưng ông không dùng từ này. Người đưa từ "coordinate" vào toán học là Gottfried Wilhelm Leibniz. Từ ấy có trong một bài ông in năm 1692, và về sau người ta còn tìm thấy nó trong một bản thảo của ông từ năm 1673. Gần hai thế kỷ sau bản thảo ấy, Hermann Grassmann đi tiếp đến đúng câu hỏi làm bác Thomas vất vả. Ông tìm ra công thức cho biết tọa độ thay đổi thế nào khi đổi từ cơ sở này sang cơ sở khác. Đó là công thức dành cho một ngôi nhà có hai địa chỉ.
+**Cái tên đến sau.** Nhắc đến tọa độ, người ta thường nhắc đến René Descartes, nhưng ông không dùng từ này. Người đưa từ "coordinate" vào toán học là Gottfried Wilhelm Leibniz. Từ ấy có trong một bài ông in năm 1692, và về sau người ta còn tìm thấy nó trong một bản thảo của ông từ năm 1673. Gần hai thế kỷ sau bản thảo ấy, Hermann Grassmann đi tiếp đến đúng câu hỏi làm bác Thomas vất vả. Ông tìm ra công thức cho biết tọa độ thay đổi thế nào khi đổi từ cơ sở này sang cơ sở khác. Đó là công thức dành cho một ngôi nhà có hai địa chỉ.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục C, và "Hermann Grassmann", MacTutor.*

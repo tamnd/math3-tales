@@ -37,13 +37,13 @@ He was not a bad locksmith, and the next day he came back with a second key. The
 
 ## Why the hat was lost
 
-The second half of the poem is a proof, though it does not look like one. Suppose that the rival has any basis of the table top, with $m$ keys, and that Edmund has one with $n$ keys. We know the rule of the board with hooks: independent keys can drive out the keys of a set that spans, one for one, so there are never more independent keys than keys that span.
+The second half of the poem is a proof in a few words, and here it is again more slowly. Suppose that the rival has any basis of the table top, with $m$ keys, and that Edmund has one with $n$ keys. We know the rule of the board with hooks: independent keys can drive out the keys of a set that spans, one for one, so there are never more independent keys than keys that span.
 
 Now use it twice. The rival's keys are independent, and Edmund's span the table, so $m\le n$. But Edmund's keys are independent too, and the rival's span the table, so $n\le m$. Two numbers of which neither is larger than the other are equal.
 
-![Figure 1. The same rule, used in both directions. Each of the two sets is independent, and each of them spans.](figs/01-en.svg)
+![Figure 1. The same rule, used in both directions. First the rival's keys replace Edmund's, so m ≤ n. Then Edmund's keys replace the rival's, so n ≤ m.](figs/01-en.svg)
 
-So all bases of one space have the same number of vectors, whoever makes them, and however long, crooked or expensive they are. The number belongs to the world. It is called the **dimension** of the space and written $\dim$. The table top has $\dim=2$.
+So all bases of one space have the same number of vectors, whoever makes them, and however long, crooked or expensive they are. The number is called the **dimension** of the space and written $\dim$. The table top has $\dim=2$.
 
 ## Not the size
 
@@ -63,21 +63,21 @@ The two arrows $\mathbf p=(2,0,1)$ and $\mathbf q=(0,2,1)$ reach the whole roof,
 
 A machine in the window of the shop draws curves on a sheet of paper. It has three handles, for the numbers $a$, $b$ and $c$, and it draws the curve $y=a+bx+cx^2$. The sheet is flat, and so Oliver wrote "dimension 2" on it.
 
-![Figure 4. One machine and three handles. The first moves the curve up and down, the second tilts it, and the third bends it. The blue curve is the same in all three pictures.](figs/04-en.svg)
+![Figure 4. One machine and three handles. The first moves the curve up and down. The second changes how steeply it crosses the y axis, as the short black lines show. The third bends it more. The blue curve is the same in all three pictures.](figs/04-en.svg)
 
 He had counted the wrong thing. The question is not where the curve lies, but how many choices there are when we pick a curve. There is one for each handle. Every such polynomial is one combination of $1$, $x$ and $x^2$, and the space of them, which is called $\mathcal P_2$, has dimension $3$.
 
-A condition can take a choice away. If all curves must go through the point $(1,0)$, then $a+b+c=0$. We choose $b$ and $c$, and $a$ is fixed. The dimension is $2$, with the basis $x-1$, $x^2-1$.
+A condition can take a choice away. If all curves must go through the point $(1,0)$, then $a+b+c=0$. We choose $b$ and $c$, and $a=-b-c$ is fixed. Each free choice gives one key: set this choice to $1$ and the others to $0$. With $b=1$ and $c=0$ we get $x-1$, with $b=0$ and $c=1$ we get $x^2-1$. All the other curves are $b(x-1)+c(x^2-1)$, so the choices are just the weights of the two keys, and the dimension is $2$.
 
 | Space | What we may choose | $\dim$ |
 |---|---|---:|
 | $\mathcal P_{10}$, polynomials up to $x^{10}$ | The numbers in front of $1,x,\dots,x^{10}$ | $11$ |
-| Matrices with $10$ rows and $10$ columns | Each entry | $100$ |
-| Symmetric matrices with $3$ rows and $3$ columns | The diagonal and the three entries above it | $6$ |
-| Photographs with $1920\times1080$ dots in colour | Red, green and blue of each dot | $6{,}220{,}800$ |
+| Matrices with $10$ rows and $10$ columns | Each number | $100$ |
+| Symmetric matrices with $3$ rows and $3$ columns | The diagonal and the three numbers above it | $6$ |
+| Photographs with $1920\times1080$ dots in colour | Red, green and blue of each dot, any numbers | $6{,}220{,}800$ |
 | Only the zero vector | Nothing | $0$ |
 
-A symmetric matrix is its own mirror image in the diagonal, so what is below is fixed by what is above. In the last row the basis is the empty list, a box without any key. The pin has to stay at home, and for that no key is needed. The key $\mathbf 0$ is no use either, since a list with $\mathbf 0$ in it is never independent.
+A symmetric matrix is its own mirror image in the diagonal, the line from the upper left corner to the lower right, so what is below is fixed by what is above. For the photographs we must allow all numbers, also negative ones, or sums and multiples would lead out of the space. In the last row the basis is the empty list, a box without any key. The pin has to stay at home, and for that no key is needed. The key $\mathbf 0$ is no use either, since a list with $\mathbf 0$ in it is never independent.
 
 ## A world inside a world
 
@@ -96,7 +96,7 @@ The same thought saves half of the work when we test a basis. If we know that th
 | they are independent | one more could be added, and $n+1$ would be independent |
 | they span | one could be taken out, and $n-1$ would span |
 
-For example, $1$, $x-1$ and $(x-1)^2$ are independent, since each contains a power of $x$ that the ones before it do not have. There are three of them in $\mathcal P_2$. So they are a basis, and nobody has to show that they reach each polynomial.
+For example, $1$, $x-1$ and $(x-1)^2$ are independent, since each contains a power of $x$ that the ones before it do not have, and so is no recipe of them. There are three of them in $\mathcal P_2$. So they are a basis, and nobody has to show that they reach each polynomial.
 
 The number of vectors must be right for this. One key alone is independent, and it is still no basis of the table top.
 
@@ -120,8 +120,8 @@ The rival's hat hangs next to the board with the hooks. The number of keys belon
 | The cupboard where the brooms are kept
 | Costs three, although it's never swept.
 | And if your world is but a dot,
-| Put back the purse that you have got,
-| And put the key back on the shelf:
+| Keep all the money that you've got,
+| And leave the keys upon the shelf:
 | A dot is open by itself.
 :::
 
@@ -159,10 +159,10 @@ A subspace is a space inside another one: it contains $\mathbf 0$, and sums and 
 
 ## History notes
 
-**He saw it, but he did not believe it.** One could think that a plane has a larger dimension than a line because it has more points. In 1877 Georg Cantor wrote to his friend Richard Dedekind that this is not so. The points of a short line can be paired off with the points of a square, or of a cube, or of a space with more dimensions, so that no point is left over. "I see it, but I don't believe it!" he wrote. So the dimension does not count points. It counts keys, and for that one needs the sums and multiples that a mere heap of points does not have.
+**He saw it, but he did not believe it.** One could think that a plane has a larger dimension than a line because it has more points. In 1877 Georg Cantor wrote to his friend Richard Dedekind that this is not so. The points of a short line can be paired off with the points of a square, or of a cube, or of a space with more dimensions, so that no point is left over. "I see it, but I don't believe it!" he wrote. The dimension counts keys, and for that one needs the sums and multiples that a mere heap of points does not have.
 
 *Source: "Georg Ferdinand Ludwig Philipp Cantor", MacTutor.*
 
-**As many as can be independent.** In 1888 Giuseppe Peano wrote down the rules of a linear space in a book on Grassmann's theory. He defined the dimension as the largest number of independent objects in it. He also noted that the polynomials of degree $n$ have $n+1$ dimensions, and that without a limit for the degree there are infinitely many.
+**As many as can be independent.** In 1888 Giuseppe Peano wrote down the rules of a linear space in a book on Grassmann's theory. He defined the dimension as the largest number of independent objects in it. He also noted that the polynomials up to $x^n$ have $n+1$ dimensions, and that without a limit for the powers there are infinitely many.
 
 *Source: "Abstract linear spaces", MacTutor.*

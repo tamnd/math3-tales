@@ -45,7 +45,7 @@ Vậy $\mathbf w$ là chiếc vô dụng? Oliver lúc này đã đổi phe, ch�
 | $\mathbf u$ | $\mathbf u=\mathbf w-\mathbf v$ |
 | $\mathbf v$ | $\mathbf v=\mathbf w-\mathbf u$ |
 
-Bỏ chiếc nào trong ba chiếc cũng được. Đổ lỗi cho riêng một chiếc thì oan cho nó. Chuyện thừa là chuyện của cả ba, nên phải có một câu hỏi đặt cho cả ba cùng lúc.
+Bỏ chiếc nào trong ba chiếc cũng được. Chuyện thừa là chuyện của cả ba, nên phải có một câu hỏi đặt cho cả ba cùng lúc.
 
 ## Trò chơi về nhà
 
@@ -87,7 +87,7 @@ Oliver kết luận rằng có một chiếc thừa, thế là đúng, rồi qu�
 
 ![Hình 4. Chìa a và chìa b đẩy trên cùng một đường. Chỉ có chìa c đẩy lên bắc, và trong chuyến đi vòng hệ số của nó bằng 0.](figs/04-vi.svg)
 
-Vậy một bộ phụ thuộc có ít nhất một chiếc thừa, nhưng không phải chiếc nào trong bộ cũng thừa. Phải nhìn vào hệ số trong chuyến đi vòng. Chiếc nào có hệ số khác $0$ thì có thể để ở nhà. Chiếc nào có hệ số bằng $0$ trong mọi chuyến đi vòng thì nhất định phải mang theo.
+Vậy một bộ phụ thuộc có ít nhất một chiếc thừa, nhưng không phải lúc nào ta cũng được bỏ tùy ý. Phải nhìn vào hệ số trong chuyến đi vòng. Trong những chiếc có hệ số khác $0$, ta được để một chiếc ở nhà. Chiếc nào có hệ số bằng $0$ trong mọi chuyến đi vòng thì nhất định phải mang theo.
 
 Cạnh cửa còn treo một chiếc chìa trơn, không có răng. Vặn nó một vòng thì cái chốt dời đi $\mathbf 0$, nên chỉ mình nó cũng đủ thắng trò chơi mà chẳng phải làm gì. Bộ nào có chứa vector không thì bộ ấy phụ thuộc. Còn bộ chỉ có một vector thì độc lập, miễn là vector ấy khác $\mathbf 0$.
 
@@ -95,7 +95,7 @@ Cạnh cửa còn treo một chiếc chìa trơn, không có răng. Vặn nó m�
 
 Các chìa độc lập có cần đẩy vuông góc với nhau như đông với bắc không? Thử hai chiếc $\mathbf p=(2,1)$ và $\mathbf q=(1,2)$. Hai chiếc này nghiêng về phía nhau. Nếu vặn $c_1$ vòng và $c_2$ vòng mà chốt về nhà thì $2c_1+c_2=0$ và $c_1+2c_2=0$. Phương trình thứ nhất cho $c_2=-2c_1$. Thay vào phương trình thứ hai, ta được $-3c_1=0$. Cả hai hệ số đều bằng $0$, trò chơi không thắng được. Vậy $\mathbf p$ và $\mathbf q$ độc lập mà không cần góc vuông nào.
 
-Với hai chiếc chìa, chỉ cần không chiếc nào là bội của chiếc kia. Từ đó ta dễ đoán rằng ba chiếc đẩy theo ba hướng khác nhau thì độc lập. Nhưng $\mathbf u$, $\mathbf v$, $\mathbf w$ có ba hướng khác nhau mà vẫn thừa. Trên một mặt hộp phẳng, ba chiếc chìa bao giờ cũng thừa, và Hình 5 cho biết vì sao.
+Với hai chiếc chìa, chỉ cần không chiếc nào là bội của chiếc kia. Vì nếu có chuyến đi vòng thì một trong hai hệ số khác $0$, chia cho hệ số ấy là một chiếc thành bội của chiếc kia ngay. Từ đó ta dễ đoán rằng ba chiếc đẩy theo ba hướng khác nhau thì độc lập. Nhưng $\mathbf u$, $\mathbf v$, $\mathbf w$ có ba hướng khác nhau mà vẫn thừa. Trên một mặt hộp phẳng, ba chiếc chìa bao giờ cũng thừa, và Hình 5 cho biết vì sao.
 
 ![Hình 5. Hai chìa p và q phủ lên mặt hộp một tấm lưới nghiêng. Chìa thứ ba r đẩy đến đâu cũng rơi vào lưới, nên p và q làm thay được.](figs/05-vi.svg)
 
@@ -107,11 +107,11 @@ Bác Edmund có cả loại hộp nắp nâng lên được. Ở đó cái chố
 
 $$\begin{aligned}x+2y+4z&=0\\2x+y+5z&=0\\x+3y+5z&=0\end{aligned}$$
 
-Phép khử Gauss ở Chương 2 lấy một phương trình trừ đi bội của phương trình khác, cho đến khi hệ có hình bậc thang. Hình 6 chỉ ghi lại các hệ số.
+Phép khử Gauss ở Chương 2 lấy một phương trình trừ đi bội của phương trình khác, cho đến khi hệ có hình bậc thang, mà nghiệm vẫn y nguyên. Hình 6 chỉ ghi lại các hệ số.
 
 ![Hình 6. Hàng trên: chìa thứ ba là (4, 5, 5), dòng cuối biến mất. Hàng dưới: chìa thứ ba khác đi một con số, và cột nào cũng có phần tử trụ.](figs/06-vi.svg)
 
-Ở hàng trên, dòng cuối biến mất. Không còn phương trình nào giữ $z$ lại, nên ta được chọn $z=-1$. Khi ấy dòng thứ hai cho $y=1$, dòng thứ nhất cho $x=2$. Trò chơi thắng, và $(4,5,5)$ bằng hai lần chìa thứ nhất cộng với chìa thứ hai.
+Ở hàng trên, dòng cuối biến mất. Không còn phương trình nào giữ $z$ lại, nên ta được tùy ý chọn $z$, và số nào khác $0$ cũng thắng. Ta chọn $z=-1$. Khi ấy dòng thứ hai cho $y=1$, dòng thứ nhất cho $x=2$. Trò chơi thắng, và $(4,5,5)$ bằng hai lần chìa thứ nhất cộng với chìa thứ hai.
 
 Ở hàng dưới, người ta đã giũa chiếc chìa thứ ba một chút, con số cuối của nó là $6$ chứ không phải $5$. Bây giờ cột nào cũng có một phần tử trụ, tức là con số đứng đầu một bậc thang, tô màu cam. Dòng cuối nói $z=0$, dòng trên nó suy ra $y=0$, dòng đầu suy ra $x=0$. Chỉ khi để yên cả chùm chìa thì chốt mới ở nhà, nên ba chiếc này độc lập. Nói chung, các vector độc lập khi phép khử tìm được phần tử trụ ở mọi cột.
 
@@ -125,9 +125,9 @@ Câu hỏi này còn dùng được cho những thứ chưa thấy ổ khóa bao
 | Chìa tủ | 7 | 3 | 10 |
 | Chìa cửa cho mèo | 15 | 2 | 17 |
 
-Mỗi cột là một vector, và tiền hàng cộng tiền gửi trừ tổng cộng thì được $\mathbf 0$. Ba cột ấy phụ thuộc. Lỡ có đổ mực lên một cột, hai cột kia cho ta tính lại đủ, nên ba cột không cho biết nhiều hơn hai cột. Người làm việc với những bảng số lớn thường tìm các cột như thế trước tiên, vì chúng làm bảng dài thêm mà không cho biết thêm điều gì.
+Mỗi cột là một vector, và tiền hàng cộng tiền gửi trừ tổng cộng thì được $\mathbf 0$. Ba cột ấy phụ thuộc. Lỡ có đổ mực lên một cột, hai cột kia cho ta tính lại đủ, nên ba cột không cho biết nhiều hơn hai cột. Người làm việc với những bảng số lớn thường tìm các cột như thế trước tiên, vì chúng chỉ chiếm chỗ mà không cho biết thêm điều gì.
 
-Đa thức cũng thử được như vậy. Bộ $1+x$, $x+x^2$, $1+2x+x^2$ phụ thuộc, vì đa thức thứ ba là tổng của hai đa thức đầu.
+Đa thức, mà Chương 4 đã coi là vector, cũng thử được như vậy. Bộ $1+x$, $x+x^2$, $1+2x+x^2$ phụ thuộc, vì đa thức thứ ba là tổng của hai đa thức đầu.
 
 ## Con đường đã đi
 
@@ -142,7 +142,7 @@ Bây giờ thì trả lời được mẩu giấy. Có thể để một chiếc
 | Chìa nào có góp, hãy đề tên ra.
 | Cho một chiếc nghỉ ở nhà,
 | Những chìa còn lại vẫn là đủ công.
-| Chìa không góp sức, đừng mong
+| Chìa không góp sức thì không
 | Chắc ai thay được, giữ trong túi mình.
 | Chỉ khi cả bọn lặng thinh
 | Mới mong chốt đứng yên bình chỗ xưa,
@@ -160,7 +160,7 @@ Alice viết câu trả lời vào mặt sau mẩu giấy. Trong lúc chờ mự
 >
 > **Định lý 2.** Các cột của ma trận $A$ độc lập khi và chỉ khi $A\mathbf x=\mathbf 0$ chỉ có nghiệm $\mathbf x=\mathbf 0$. Điều này xảy ra đúng khi phép khử cho một phần tử trụ ở mỗi cột.
 
-Các chữ $c_1,\dots,c_k$ là số vòng vặn của chìa thứ $1$ đến chìa thứ $k$. Trong Định lý 2, các chìa là các cột của $A$, còn $\mathbf x$ là danh sách số vòng.
+Các chữ $c_1,\dots,c_k$ là số vòng vặn của chìa thứ $1$ đến chìa thứ $k$. Trong Định lý 2, các chìa là các cột của bảng số $A$, còn $\mathbf x$ là danh sách số vòng. Như ở Chương 3, $A\mathbf x$ khi ấy là chỗ cái chốt dừng lại.
 
 ## Sổ tay của Alice
 
@@ -184,7 +184,7 @@ Các chữ $c_1,\dots,c_k$ là số vòng vặn của chìa thứ $1$ đến ch�
 
 ## Ghi chú lịch sử
 
-**Chiếc rương ba chìa.** Năm 1559, chính quyền của nữ hoàng Elizabeth I ra lệnh cho mỗi giáo xứ ở nước Anh phải có một chiếc rương chắc chắn để đựng tiền giúp người nghèo. Nắp rương có một cái lỗ, và rương có ba chìa. Một chìa do linh mục giữ, hai chìa kia giao cho hai người trông coi nhà thờ hoặc hai người ngay thẳng khác trong giáo xứ. Chiếc rương như vậy chỉ giữ được tiền khi không chìa nào làm thay được chìa khác. Người khách của bác Edmund cũng có ba chìa, nhưng ở đó hai chiếc bất kỳ làm thay được chiếc còn lại. Số chìa bằng nhau, mà chỉ một trong hai bộ là độc lập.
+**Chiếc rương ba chìa.** Năm 1559, chính quyền của nữ hoàng Elizabeth I ra lệnh cho mỗi giáo xứ ở nước Anh phải có một chiếc rương chắc chắn để đựng tiền giúp người nghèo. Nắp rương có một cái lỗ, và rương có ba chìa. Một chìa do linh mục giữ, hai chìa kia giao cho hai người trông coi nhà thờ hoặc hai người ngay thẳng khác trong giáo xứ. Chiếc rương như vậy chỉ giữ được tiền khi không chìa nào làm thay được chìa khác. Người khách của bác Edmund cũng có ba chìa, nhưng ở đó hai chiếc bất kỳ làm thay được chiếc còn lại.
 
 *Nguồn: The Injunctions of 1559, điều 25, Hanover Historical Texts Project.*
 

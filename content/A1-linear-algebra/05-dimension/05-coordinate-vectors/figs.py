@@ -1,5 +1,7 @@
 """The pictures of A1 5.5, drawn from the numbers in sums.py."""
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from math import hypot
+
+from sheet import BLUE, INK, ORANGE, PALE, SAND, Plane, Sheet, both
 from sums import BASIS, C1, C2, HOUSE, POLY, value
 
 GREEN = '#398d76'
@@ -26,13 +28,13 @@ TITLES = {
            'The way from the town hall to the green door and on to the school, on both maps, and a dashed way with the same blocks in another order',
            'The curve of the polynomial, with its lowest point at height 2 and its values 3, 6 and 11 marked',
            'Three curves. Each one has the value 1 at one of the places 0, 1 and 2, and the value 0 at the other two',
-           'A vector and a list of numbers, with an arrow in each direction, and a basis below them'],
+           'A vector and a list of numbers, with an arrow in each direction. An arrow goes from a basis below to the list'],
     'vi': ['Thị trấn vẽ hai lần, một lần với phố thẳng, một lần với phố chéo, và cùng một cánh cửa xanh trên cả hai bản đồ',
            'Bản đồ phố chéo với hai đường kẻ từ cánh cửa về phố thứ nhất. Đường song song với phố thứ hai gặp số 2',
            'Đường từ tòa thị chính đến cửa xanh rồi đến trường học trên cả hai bản đồ, và một đường gạch đứt đi từng ấy dãy nhà theo thứ tự khác',
            'Đồ thị của đa thức, có đánh dấu điểm thấp nhất ở độ cao 2 và các giá trị 3, 6, 11',
            'Ba đường cong. Mỗi đường có giá trị 1 tại một trong ba chỗ 0, 1, 2 và giá trị 0 tại hai chỗ kia',
-           'Một vector và một dãy số, có mũi tên theo hai chiều, bên dưới là một cơ sở'],
+           'Một vector và một dãy số, có mũi tên theo hai chiều. Từ cơ sở ở bên dưới có mũi tên đến dãy số'],
 }
 
 
@@ -59,8 +61,11 @@ def town(s, x, y, unit, xs, ys, slanted):
     return p
 
 
-def go(s, p, a, b, colour):
-    s.arrow(*p(*a), *p(*b), colour, 4.5, head=14)
+def go(s, p, a, b, colour, stop=0):
+    """An arrow from a to b. It can stop some points earlier, so that a house does not cover its tip."""
+    (x0, y0), (x1, y1) = p(*a), p(*b)
+    k = 1 - stop / hypot(x1 - x0, y1 - y0)
+    s.arrow(x0, y0, x0 + k * (x1 - x0), y0 + k * (y1 - y0), colour, 4.5, head=14)
 
 
 def house(s, p, x, y):
@@ -87,7 +92,7 @@ def two_maps(t, num):
     s.text(168, 26, t['duke'], bold=True)
     for i in range(4):
         go(s, p, (i, 0), (i + 1, 0), BLUE)
-    go(s, p, (4, 0), HOUSE, ORANGE)
+    go(s, p, (4, 0), HOUSE, ORANGE, 13)
     hall(s, p)
     house(s, p, *HOUSE)
     s.ring(*p(2, 1), 15, 9, colour=BLUE, width=2, dash='')
@@ -98,7 +103,7 @@ def two_maps(t, num):
     s.text(532, 26, t['fish'], bold=True)
     go(s, p, (0, 0), C1, BLUE)
     go(s, p, C1, (2, 2), BLUE)
-    go(s, p, (2, 2), HOUSE, ORANGE)
+    go(s, p, (2, 2), HOUSE, ORANGE, 21)
     hall(s, p)
     house(s, p, *HOUSE)
     tag(s, p(0, 0)[0] + 6, p(0, 0)[1] + 28, t['hall'], 14)
@@ -147,7 +152,7 @@ def walks(t, num):
         at = (0, 0)
         for d in steps:
             to = (at[0] + d[0], at[1] + d[1])
-            go(s, p, at, to, BLUE if d in (C1, (1, 0)) else ORANGE)
+            go(s, p, at, to, BLUE if d in (C1, (1, 0)) else ORANGE, {HOUSE: 13 if d == (0, 1) else 20, (7, 1): 20}.get(to, 0))
             at = to
         hall(s, p)
         house(s, p, *HOUSE)
@@ -203,8 +208,8 @@ def road(t, num):
     s.text(349, 32, t['forth'], size=14)
     s.arrow(422, 74, 280, 74, INK, 2)
     s.text(351, 94, t['back'], size=14)
-    s.line(350, 178, 350, 104, GREY, 2, dash='5 5')
-    s.text(362, 142, t['change'], at='start', size=14)
+    s.arrow(430, 178, 520, 98, INK, 2)
+    s.text(446, 142, t['change'], at='end', size=14)
     return s
 
 

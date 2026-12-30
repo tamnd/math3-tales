@@ -1,6 +1,6 @@
 """The seven pictures of A1 5.2, drawn from the keys in sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import BAD, E1, E2, E3, W1, W2, W3, recipe
+from sums import BAD, E1, E2, E3, FOURTH, W1, W2, W3, recipe
 
 GREEN = '#398d76'
 BRASS = '#a8811f'
@@ -9,29 +9,29 @@ TEXT = {
         rule='One comes in, one goes out', e=('east', 'north', 'up'), pin='brass pin', new='new key w', east2='2 turns east', north1='1 turn north',
         out='not reached', flat='reached: the lid only', days=['at the start', 'first swap', 'second swap', 'third swap'], leaves='{} leaves', enters='{} comes in',
         old='weight on an old key', young='weights on new keys', no='no old key can pay', yes='the east key pays', wait='has no part',
-        ind='independent keys', span='keys that span', nobody='nobody left', time='swap',
+        ind='new keys', span='old keys', out_goes='leaves', fourth='a fourth key', made='made of w₁, w₂, w₃',
         road=[('A new key comes', 'to a board that spans'), ('Write its recipe', 'from the keys on the board'), ('An old key has weight not 0', 'it may leave'),
-              ('All old weights are 0', 'made of new keys only'), ('The board still spans', 'after n swaps no old key is left')],
+              ('All old weights are 0', 'made of new keys: send it away'), ('The board still spans', 'after n swaps no old key is left')],
         titles=['A board with three hooks. The keys have the numbers (1, 0, 0), (0, 1, 0) and (0, 0, 1)',
                 'A lid with a path of two steps east and one step north. One arrow, the new key, goes to the same place',
                 'A box with three arrows that lie flat on the lid. A point above the lid is not reached',
                 'Four boards with three hooks. From board to board one old key leaves and one orange new key comes in',
                 'Bars of weights. The key (0, 1, 2) has weight 0 on the east key. The key (0, 1, 1) has weight minus 1 on it',
-                'Two rows. Three independent keys stand above three keys that span, and the fourth key has no partner',
+                'Three new keys stand above the three old keys that they drive out. A fourth key stands apart, because no old key is left',
                 'A map: a new key comes, its recipe is written, and an old key with a weight that is not 0 may leave']),
     'vi': dict(
         rule='Một chiếc vào, một chiếc ra', e=('sang đông', 'lên bắc', 'lên cao'), pin='chốt đồng', new='chìa mới w', east2='2 vòng sang đông', north1='1 vòng lên bắc',
         out='không đến được', flat='đến được: chỉ mặt nắp', days=['lúc đầu', 'đổi lần một', 'đổi lần hai', 'đổi lần ba'], leaves='{} đi ra', enters='{} đi vào',
         old='hệ số ở chìa cũ', young='hệ số ở chìa mới', no='không chìa cũ nào đổi được', yes='đổi lấy chìa đông được', wait='không góp gì',
-        ind='các chìa độc lập', span='các chìa của bộ sinh', nobody='không còn ai', time='lần',
+        ind='chìa mới', span='chìa cũ', out_goes='đi ra', fourth='chiếc thứ tư', made='ghép từ w₁, w₂, w₃',
         road=[('Chìa mới đến', 'trước một bảng là bộ sinh'), ('Viết công thức của nó', 'ghép từ chìa trên bảng'), ('Chìa cũ có hệ số khác 0', 'cho đi được'),
-              ('Hệ số cũ đều bằng 0', 'chỉ ghép từ chìa mới'), ('Bảng vẫn là bộ sinh', 'sau n lần thì hết chìa cũ')],
+              ('Hệ số cũ đều bằng 0', 'ghép từ chìa mới: không nhận'), ('Bảng vẫn là bộ sinh', 'sau n lần thì hết chìa cũ')],
         titles=['Tấm bảng có ba cái móc. Ba chiếc chìa mang các số (1, 0, 0), (0, 1, 0) và (0, 0, 1)',
                 'Mặt nắp hộp với đường đi hai bước sang đông và một bước lên bắc. Một mũi tên, chìa mới, đi đến cùng chỗ',
                 'Chiếc hộp có ba mũi tên nằm bẹp trên mặt nắp. Một điểm phía trên nắp không đến được',
                 'Bốn tấm bảng ba móc. Từ bảng này sang bảng kia, một chìa cũ đi ra và một chìa mới màu cam đi vào',
                 'Các thanh hệ số. Chìa (0, 1, 2) có hệ số 0 ở chìa đông. Chìa (0, 1, 1) có hệ số trừ 1 ở đó',
-                'Hai hàng. Ba chìa độc lập đứng trên ba chìa của bộ sinh, chiếc thứ tư không có ai để đổi',
+                'Ba chìa mới đứng trên ba chìa cũ mà chúng thay chỗ. Chiếc thứ tư đứng riêng, vì không còn chìa cũ nào',
                 'Sơ đồ: chìa mới đến, viết công thức, chìa cũ nào có hệ số khác 0 thì cho đi được']),
 }
 
@@ -158,21 +158,21 @@ def bars(t, num):
 
 def chase(t, num):
     s = Sheet(700, 262)
-    s.text(20, 76, t['ind'], at='start', bold=True, size=15)
-    s.text(20, 206, t['span'], at='start', bold=True, size=15)
-    for i in range(4):
-        x = 270 + 110 * i
+    s.text(20, 76, t['ind'], at='start', bold=True)
+    s.text(20, 206, t['span'], at='start', bold=True)
+    for i, (new, old) in enumerate((('w₁', 'e₂'), ('w₂', 'e₃'), ('w₃', 'e₁'))):
+        x = 150 + 116 * i
         key(s, x, 38, ORANGE, .9)
-        s.text(x + 22, 62, f'w{"₁₂₃₄"[i]}', at='start', bold=True)
-        if i < 3:
-            key(s, x, 172, '#9db9dc', .9)
-            s.text(x + 22, 196, f'v{"₁₂₃"[i]}', at='start', bold=True)
-            s.arrow(x, 106, x, 150, INK, 2)
-            s.text(x + 14, 134, f"{t['time']} {i + 1}", at='start', size=14)
-        else:
-            s.rect(x - 40, 150, 90, 92, 'none', GREY, 1.5, r=8)
-            s.text(x + 5, 192, '?', size=26, bold=True)
-            s.text(x + 5, 222, t['nobody'], size=14)
+        s.text(x + 22, 62, new, at='start', bold=True)
+        s.arrow(x, 106, x, 150, INK, 2)
+        key(s, x, 172, '#9db9dc', .9)
+        s.text(x + 22, 196, old, at='start', bold=True)
+        s.text(x + 22, 218, t['out_goes'], at='start', size=14)
+    s.rect(490, 14, 196, 234, 'none', GREY, 1.5, r=8)
+    s.text(588, 42, t['fourth'], bold=True)
+    key(s, 588, 76, GREY, .9)
+    s.text(588, 176, triple(FOURTH, num), size=17)
+    s.text(588, 212, t['made'], size=15)
     return s
 
 

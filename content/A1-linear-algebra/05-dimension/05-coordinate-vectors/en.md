@@ -19,7 +19,7 @@ One block on the first slanted street, Herring Street, takes you one block east 
 
 $$\mathbf c_1=(1,1),\qquad \mathbf c_2=(2,-1)$$
 
-Now let us walk from the town hall as Alice wrote it: two blocks along Herring Street, and then one block along Rope Street. This is $2(1,1)+1(2,-1)=(4,1)$. The door is green. Alice had copied her address from the enamel plate, and Oliver had copied his from the map in the post office, and both were at the same bell.
+Now let us walk from the town hall as Alice wrote it: two blocks along Herring Street, and then one block along Rope Street. This is $2(1,1)+1(2,-1)=(4,1)$. The door is green. Alice had once passed the bell and copied her address from the enamel plate, and Oliver had copied his from the map in the post office, and both led to the same door.
 
 | Map | First street | Second street | The address of the green door |
 |---|---|---|---|
@@ -28,13 +28,13 @@ Now let us walk from the town hall as Alice wrote it: two blocks along Herring S
 
 ## The numbers are not the place
 
-An address is not a mark on the house. It is a set of directions: so many blocks along this street, so many along that one. If the streets are changed, the directions change, and the house stays where it is.
+An address is a set of directions: so many blocks along this street, so many along that one. If the streets are changed, the directions change, and the house stays where it is.
 
 The two streets of a map are a **basis** of the town. They reach every place, and each place has only one recipe. The weights in this recipe are the **coordinates** of the place in that basis. For the vector $\mathbf x$ of the green door and the fishermen's basis $\mathcal C=(\mathbf c_1,\mathbf c_2)$ one writes
 
 $$[\mathbf x]_{\mathcal C}=\begin{pmatrix}2\\1\end{pmatrix}$$
 
-The brackets say "the address of", and the small letter says on which map. If somebody writes only $(2,1)$, he has left out the half that Thomas needed.
+The brackets say "the address of", and the letter $\mathcal C$ below them says on which map. Whether the list stands upright or lies flat makes no difference. On the duke's map the address of a vector is its own list of numbers, and that is why we could write $\mathbf x=(4,1)$ without a word about streets. If somebody writes only $(2,1)$ and means the fishermen's map, he has left out the half that Thomas needed.
 
 ::: {.verse}
 **The Green Door**
@@ -87,7 +87,7 @@ The fishermen add as well, and they come to the school. It must be so. The first
 
 In the same way, a walk twice as long has twice the numbers.
 
-This has a large consequence. When we have chosen a basis with $n$ vectors, each vector becomes a list of $n$ numbers, no two vectors have the same list (a list says the whole walk, so the same list leads to the same place), and sums and multiples of vectors become sums and multiples of lists. Whatever we want to know about combinations we can find with the lists. A space of dimension $n$ may be made of walks, of pictures or of polynomials, and one can still calculate in it as in $\mathbb R^n$.
+This has a large consequence. When we have chosen a basis with $n$ vectors, each vector becomes a list of $n$ numbers, no two vectors have the same list (a list says the whole walk, so the same list leads to the same place), and sums and multiples of vectors become sums and multiples of lists. So we can ask the lists whether some vectors are independent, and what they span. Only lengths and right angles do not carry over, as Thomas saw with his ruler. A space of dimension $n$ may be made of walks, of pictures or of polynomials, and one can still calculate in it as in $\mathbb R^n$.
 
 ## A polynomial with three addresses
 
@@ -101,11 +101,11 @@ The third map has odd streets. Each of the three basis polynomials $\ell_0,\ell_
 
 ![Figure 5. The three polynomials of the third basis. At each of the places 0, 1 and 2 one of them has the value 1, and the other two have the value 0.](figs/05-en.svg)
 
-What are the coordinates of $p$ here? At $x=0$ only $\ell_0$ says anything, so its weight must be $p(0)=3$. In the same way the other weights are $p(1)=6$ and $p(2)=11$. The address of $p$ is $(3,6,11)$, the list of its values.
+They are $\ell_0=\tfrac12(x-1)(x-2)$, $\ell_1=x(2-x)$ and $\ell_2=\tfrac12x(x-1)$. At $x=0$ only $\ell_0$ says anything, so there a combination has the weight of $\ell_0$ as its value, and in the same way at $1$ and at $2$. The zero polynomial therefore needs three weights $0$. So the three are independent, and in a space of dimension $3$ that makes them a basis. The address of $p$ is the list of its values, $(3,6,11)$.
 
 | Basis of $\mathcal P_2$ | Address of $3+2x+x^2$ | What one sees at once |
 |---|---|---|
-| $1,\ x,\ x^2$ | $(3,2,1)$ | The value and the slope at $0$ |
+| $1,\ x,\ x^2$ | $(3,2,1)$ | The value at $0$, and how steep the curve is there |
 | $1,\ x+1,\ (x+1)^2$ | $(2,0,1)$ | The least value, and where it is |
 | $\ell_0,\ \ell_1,\ \ell_2$ | $(3,6,11)$ | The values at $0$, $1$ and $2$ |
 
@@ -113,7 +113,7 @@ The third basis is of use to anybody who measures. Somebody reads a thermometer 
 
 ## Too many streets, or too few
 
-Why must the streets be a basis? The town council wanted to be fair, and proposed one map with three streets: the duke's two and Herring Street. Then the green door is $4\mathbf e_1+\mathbf e_2$, and also $3\mathbf e_1+\mathbf c_1$, and Thomas would have a parcel with two addresses again, this time on a single map. On a map with only Herring Street the green door has no address at all. Independence prevents the first trouble, and spanning prevents the second.
+Why must the streets be a basis? The town council wanted to be fair, and proposed one map with three streets: the duke's two and Herring Street. Then the green door is $4\mathbf e_1+\mathbf e_2$, and also $3\mathbf e_1+\mathbf c_1$, and Thomas would have a parcel with two addresses again, this time on a single map. On a map with only Herring Street the green door has no address at all. Streets that are independent give no place two addresses, and streets that span leave no place without one.
 
 ## The road so far
 
@@ -130,10 +130,10 @@ Thomas now writes the name of the map on each parcel. The enamel plate and the m
 | Or else the postman will be vexed.
 | Then count your steps on each. Those two
 | Will bring the postman straight to you.
-| Another map has other numbers,
-| And still the house in quiet slumbers.
-| And if you add two walks, they add
-| On any map you ever had.
+| Another map, another pair
+| Of numbers, but the house stands there.
+| And if you make two walks in one,
+| Add street by street, and it is done.
 :::
 
 The last thing on the cart that evening was a heavy crate for the college. In it was a machine with three levers and two dials, and on the lid was a table of numbers with two rows and three columns. Three numbers go in at the levers and two come out at the dials. What does a table of numbers do with a list of numbers that goes in?
@@ -175,6 +175,6 @@ The sign $[\mathbf v]_{\mathcal B}$ is read "the coordinates of $\mathbf v$ in t
 
 ## History notes
 
-**A word that came later than the thing.** Everybody connects coordinates with René Descartes, but he did not use the word. It was brought in by Gottfried Wilhelm Leibniz. It stands in a paper that he printed in 1692, and it was later found in one of his manuscripts from 1673. Hermann Grassmann, nearly two centuries after that manuscript, went on to the question that kept Thomas busy. He found the rule by which the coordinates change when one basis is exchanged for another. It is the rule for a house that has two addresses.
+**A word that came later than the thing.** Coordinates are often connected with the name of René Descartes, but he did not use the word. It was brought in by Gottfried Wilhelm Leibniz. It stands in a paper that he printed in 1692, and it was later found in one of his manuscripts from 1673. Hermann Grassmann, nearly two centuries after that manuscript, went on to the question that kept Thomas busy. He found the rule by which the coordinates change when one basis is exchanged for another. It is the rule for a house that has two addresses.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter C, and "Hermann Grassmann", MacTutor.*
