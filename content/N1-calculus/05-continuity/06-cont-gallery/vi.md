@@ -1,244 +1,181 @@
 ---
 title: Cây bút phát điên
+form: 2
+quote: "Nếu cây bút bắt đầu rên ư ử, xin rời khỏi phòng. Nếu nó cất tiếng hát, xin rời khỏi nhà."
+by: "Sách hướng dẫn đi kèm cây bút mới, trang 31"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ Tư, có cái gì đó nặng bốn ki-lô-gam ở trên nắp cái trống bên lò, từ giữa trưa đến mười hai giờ bốn mươi. Nó ở yên, nó không để lại dấu vết gì, và trong phòng chẳng có ai. Alice và Oliver đã cân hết những thứ trong nhà biết ở yên, và chẳng thứ nào khớp. Hôm nay, mười một giờ, bà thanh tra đến. Ông Gelsoth đã chải áo khoác.
+Cây bút mới được gửi tới cùng một cuốn sách hướng dẫn bốn mươi trang, trong đó ba mươi chín trang là lời cảnh báo. Đó là một cây bút hoàn hảo. Nó không cần phao, không cần sông, cũng không cần ai cầm. Người ta viết một quy tắc lên tấm thẻ, đút thẻ vào khe, thế là bút vẽ đúng những gì quy tắc nói, không sót điểm nào, cho mọi thời điểm từ $0$ đến $1$.
+
+"Hàm số tức là đường cong," Oliver nói, hai tay cậu đã xoa vào nhau. "Vậy thì cho xin vài đường cong nào." Cậu thử $t^2$ và được một đường rất đẹp. Cậu thử giá thuê thuyền và được một cái cầu thang. Suốt một giờ, cây bút làm đủ mọi việc mà một cây bút ngoan nên làm.
+
+Nhưng trong căn phòng thứ ba của bảo tàng vẫn còn trống một chiếc đinh, và ông Gelsoth chưa quên câu hỏi của mình. Có đường cong nào đứt ở mọi chỗ của nó không? Alice, cô bé mặc váy vàng, thì nghĩ về tấm thẻ. Thẻ đâu có đòi đường cong. Thẻ chỉ cần một quy tắc cho biết mỗi thời điểm ứng với một độ cao. Một quy tắc như thế có nhất thiết phải vẽ ra được không? Cô viết: *Độ cao $1$ nếu thời điểm là phân số của hai số nguyên. Độ cao $0$ nếu không phải.* Rồi cô đút thẻ vào khe, và cây bút bắt đầu rên ư ử.
+
+## Hai chai mực
+
+Bút lao lên lao xuống nhanh đến nỗi chỉ còn thấy một làn sương xanh. Nó uống cạn một chai mực, rồi cạn luôn chai thứ hai. Khi sương tan, trên giấy là hai đường thẳng, một ở dưới, một ở trên, cứ như kẻ bằng thước.
+
+![Hình 1. Cây bút mới, hai chai mực đã cạn và tờ giấy. Trông như hai đường thẳng, mà chỉ là một hàm số.](figs/01-vi.svg)
+
+Oliver thất vọng. Tốn ngần ấy mực mà được có hai đường! Vả lại cậu nhớ chắc rằng hàm số không được có hai độ cao cùng một lúc. Đúng thế, và ở đây cũng không có. Mỗi thời điểm chỉ có một điểm, hoặc ở trên, hoặc ở dưới. Soi kính lúp thì thấy cả hai đường đều đầy lỗ hổng, và chỗ nào đường này hổng thì đường kia có điểm.
+
+| Thời điểm $t$ | Có phải phân số không? | Độ cao $D(t)$ |
+|---|---|---:|
+| $\frac12$ | có | 1 |
+| $0{,}7071$ | có, $\frac{7071}{10000}$ | 1 |
+| $\frac{\sqrt2}2\approx0{,}70711$ | không | 0 |
+| $\frac{\sqrt2}{1000}$ | không | 0 |
+| $\frac{17}{1000}$ | có | 1 |
+
+Hai loại ấy trộn vào nhau kỹ đến mức nào? Bạn hãy lấy một khoảng bất kỳ, chẳng hạn từ $0{,}3$ đến $0{,}301$. Từ $0$, ta đi từng bước dài $\frac1{1001}$. Bước này ngắn hơn khoảng, nên thế nào cũng có một bước rơi vào trong, và chỗ rơi là một phân số. Giờ ta đi từng bước dài $\frac{\sqrt2}{2000}$. Bước này cũng ngắn hơn khoảng, mà không bước nào rơi trúng phân số, vì nếu trúng thì chính $\sqrt2$ đã là phân số. Khoảng nhỏ hơn thì ta bước ngắn hơn. Vậy **khoảng nào cũng chứa thời điểm của cả hai loại**, dù khoảng có nhỏ đến đâu.
+
+Đến đây thì ván cược nào cũng thua. Giả sử có người bảo giới hạn tại một chỗ nào đó là $L$. Ta nêu sai số $\frac12$. Trong mọi khoảng đều có điểm ở độ cao $1$ và điểm ở độ cao $0$. Nếu $L$ cách cả hai chưa tới $\frac12$, thì $0$ và $1$ phải cách nhau chưa tới $1$. Thế nên không chỗ nào có giới hạn, kể cả giới hạn một phía. Đường này đứt khắp nơi, và chỗ đứt nào cũng thuộc loại thứ ba.
+
+Ông Gelsoth treo nó lên chiếc đinh còn trống. Ông lùi lại mấy bước. Từ chỗ ấy nhìn lên thì chỉ là hai đường thẳng, và khách tham quan hỏi vì sao thứ này lại nằm trong bảo tàng.
+
+::: {.verse}
+**Lời cây bút**
+
+| "Lên đi!" rồi lại "Xuống ngay!"
+|     Giữa hai lần xuống lại đầy lần lên.
+| Vẽ đồi, vẽ mái nhà bên,
+|     Vẽ bao nhiêu sóng còn nguyên một dòng.
+|
+| Hôm nay, thưa bác, thưa ông,
+|     Hai chai mực cạn mà trông ra gì?
+| Người xem chỉ bảo: "Lạ chi,
+|     Hai đường kẻ thước, thế thì treo chơi!"
 :::
 
-Đúng mười một giờ có tiếng gõ cửa, đúng đến nỗi tiếng đồng hồ và tiếng gõ cửa vấp phải nhau.
+## Một chỗ yên tĩnh
 
-Bà thanh tra người nhỏ, xách một cái cặp da. Bà giũ tuyết trên ủng ở ngoài thềm, giũ cho hết, rồi mới bước vào. "Ông đang mặc áo khoác," bà nói với ông Gelsoth.
+Có dỗ được một kẻ như thế không? Alice viết tấm thẻ thứ hai: *Độ cao $t$ nếu thời điểm là phân số. Độ cao $0$ nếu không phải.* Đó là quy tắc thứ nhất đem nhân với $t$. Bây giờ đường trên nằm nghiêng, và tại $0$ thì nó hạ xuống gặp đường dưới.
 
-"Vâng," ông Gelsoth nói.
+![Hình 2. Quy tắc thứ nhất nhân với thời điểm. Hai đường chỉ gặp nhau tại 0.](figs/02-vi.svg)
 
-"Trong phòng có lò sưởi," bà thanh tra nói, và ghi lại.
+Tại $0$ giá trị là $0$. Các giá trị khác ở gần đó đều nằm giữa $0$ và $t$, mà hai bờ này gặp nhau tại $0$. Theo quy tắc kẹp, giới hạn ở đó bằng $0$, nên hàm số liên tục tại $0$. Ở mọi chỗ khác, khoảng nào cũng vẫn có hai độ cao, và không có giới hạn. Vậy một hàm số có thể liên tục tại đúng một chỗ, ngoài ra không còn chỗ nào nữa. Nghe thật khó tin, nếu ta cứ coi liên tục là chuyện của cả đường cong. Nhưng ván cược xưa nay vẫn chơi tại từng chỗ một.
 
-Rồi bà gọi năm ngày. Bà chọn khéo lắm. Có một ngày thứ Hai với cục mực trên sợi dây, có cái ngày bị cháy, và có ngày cãi nhau. Alice trải từng tờ giấy lên bàn, còn Oliver đọc số. *Bên trái, bên phải, xin bà ra giá gần bao nhiêu.* Bà ra giá. Bà ra giá bốn lần, lần sau nhỏ hơn lần trước, lần nào cũng tự đo bằng một cái thước thép bé tí, và lần nào cũng gật đầu. Đến ngày cãi nhau thì Oliver nói "lỗ", Alice cho người đưa thư đi, rồi cho người lính đi. Bà thanh tra ngắm hai hình người bằng thiếc ấy khá lâu.
+## Mưa điểm
 
-"Lỗ," bà nói. "Đúng." Và bà viết chữ ấy bằng mực.
+Bây giờ Oliver muốn tự tay viết một tấm thẻ. Cậu đã chán hai độ cao và nghĩ ra một quy tắc công bằng hơn. Phân số nào cũng viết được ở dạng tối giản $\frac pq$, tức là tử và mẫu không còn ước chung nào ngoài $1$. Cứ cho phân số ấy đứng ở độ cao $\frac1q$. Mọi thời điểm khác ở lại độ cao $0$.
 
-Ông Gelsoth bắt đầu cởi cái cúc trên cùng.
+Vậy $\frac12$ đứng ở $\frac12$, cả $\frac13$ lẫn $\frac23$ đứng ở $\frac13$, còn $\frac7{10}$ đứng ở $\frac1{10}$. Hai số $0=\frac01$ và $1=\frac11$ đứng ở $1$. Cây bút rên ư ử, nhưng không hát. Trên giấy hiện ra một cơn mưa điểm. Trên cao có mấy giọt to, càng xuống dưới giọt càng nhiều và càng nhỏ.
 
-"Thế còn đây?" bà thanh tra nói. Bà đã lật thêm một trang, đến thứ Tư vừa rồi. "Ở đây con sông nhảy."
+![Hình 3. Mưa điểm. Mỗi phân số treo ở độ cao một chia cho mẫu số của mình. Hình vẽ các điểm có mẫu số đến 60.](figs/03-vi.svg)
 
-"Thưa bà, là một thứ nặng bốn ki-lô-gam," ông Gelsoth nói. "Nó ở yên. Và nó không có ở đấy."
+"Đứt khắp nơi," Oliver nói, vẻ rất hài lòng. Phân số có ở khắp nơi, và tại mỗi phân số lại treo một giọt cao hơn mặt đất. Ở giữa chúng thì lấy đâu ra chỗ yên tĩnh?
 
-Ông cài cái cúc lại.
+Alice đếm các giọt, bắt đầu từ trên cao.
 
-## Cây bút chính xác
+| Độ cao | Các phân số từ 0 đến 1 | Có mấy giọt |
+|---:|---|---:|
+| 1 | $0;\ 1$ | 2 |
+| 1/2 | $\frac12$ | 1 |
+| 1/3 | $\frac13;\ \frac23$ | 2 |
+| 1/4 | $\frac14;\ \frac34$ | 2 |
+| 1/5 | $\frac15;\ \frac25;\ \frac35;\ \frac45$ | 4 |
 
-Bà thanh tra đặt cái cặp lên bàn rồi mở ra. Bên trong, trên nền nhung xanh, có một cây bút. Nó mảnh như cái kim, bên hông có một cái bánh xe nhỏ với hai nấc, *một* và *hai*.
+Có mười một giọt cao từ $\frac15$ trở lên. Phân số thì vô hạn, nhưng từ mỗi độ cao trở lên chỉ có hữu hạn giọt, vì chỉ có hữu hạn mẫu số, và mỗi mẫu số chỉ đi với vài tử số.
 
-"Đây là cây bút chính xác," bà nói. "Trên sở mua đấy. Nó không chậm, không nhòe, không biết nặng nhẹ, và ở mỗi khoảnh khắc nó viết ra đúng cái đang có ở khoảnh khắc ấy. Khỏi phải hỏi hàng xóm nào cả. Có nó thì không cần dây đồng, cũng không cần lò." Bà nghĩ một chút. "Cũng không cần người coi," bà nói. Bà không có ý ác. Bà nói như người ta nói hôm nay là thứ Bảy.
+Giờ ta chơi ván cược tại một thời điểm không phải phân số, chẳng hạn $a=\frac{\sqrt2}2$, vào khoảng $0{,}7071$. Giá trị ở đó là $0$. Ông Gelsoth nêu sai số $\frac15$. Chỉ mười một giọt lớn kia mới phá được ván này, mà mười một giọt thì không thể có mặt khắp nơi. Giọt gần nhất treo trên $\frac23$, cách chừng $0{,}0404$. Alice bèn nêu $0{,}04$, và trong khoảng của cô mọi điểm đều thấp hơn $\frac15$.
 
-Bà đặt hai tờ giấy bên cạnh. Đây là của xưởng làm bút gửi kèm, bà bảo, để thử. Trên mỗi tờ, cây bút đã viết một giờ, từ mười một giờ đến giữa trưa. Cả tờ giấy dài đúng chừng ấy, từ không đến một.
+![Hình 4. Ván cược tại một nửa căn bậc hai của 2. Mười một giọt quá cao đều nằm ngoài khoảng.](figs/04-vi.svg)
 
-Tờ thứ nhất có hai đường thẳng, một ở dưới cùng, một ở trên cùng.
+| Sai số | Số giọt quá cao | Giọt gần nhất | Alice nêu |
+|---:|---:|---:|---:|
+| 1/5 | 11 | 2/3, cách 0,0404 | 0,04 |
+| 1/10 | 33 | 7/10, cách 0,0071 | 0,007 |
+| 1/100 | 3045 | 70/99, cách 0,000036 | 0,00003 |
 
-"Hai cây bút ạ?" Oliver hỏi.
+Lần nào cũng làm được như vậy. Với sai số $\varepsilon$, ta lấy mọi phân số có $\frac1q\ge\varepsilon$. Từ $0$ đến $1$ chỉ có hữu hạn phân số như thế. Trong số đó, không kể chính $a$, có một phân số gần $a$ nhất, và ta cho khoảng dừng lại trước nó. **Vậy giới hạn của cơn mưa là $0$ tại mọi chỗ.** Tại một thời điểm không phải phân số, giá trị cũng là $0$. Ở đó hàm số liên tục. Tại một phân số, giá trị là $\frac1q$, khác $0$. Ở đó hàm số bị đứt, và là chỗ đứt bỏ được.
 
-"Một cây. Nấc một. Nếu khoảnh khắc ấy là một phân số của giờ thì nó viết *một*. Một phần hai, một phần ba, mười một phần mười bảy. Nếu khoảnh khắc ấy không phải phân số thì nó viết *không*. Mà chỗ nào cũng có phân số, chỗ nào cũng có những cái không phải phân số, nên nó lúc nào cũng ở trên, và lúc nào cũng ở dưới." Bà hơi tự hào. "Nó không sót một cái nào."
+Thế là Oliver đúng ở các phân số và sai ở mọi chỗ còn lại. Hàm số liên tục tại $\frac{\sqrt2}2$, vậy mà gần chỗ ấy bao nhiêu tùy thích vẫn có chỗ đứt. Cậu lại đi lấy cây cọ, vì chỗ đứt bỏ được thì chấm một giọt mực là lành. Mỗi phân số cần một giọt. Xong trang đầu của bản danh sách, cậu cất cọ đi và tuyên bố rằng về nguyên tắc thì thế là xong.
 
-Alice đặt một ngón tay lên tờ giấy, chỗ nào cũng được. "Ở đây thì nó đi về đâu ạ?"
+Có thể làm ngược lại không, tìm một hàm số liên tục tại mọi phân số và đứt tại mọi thời điểm khác? Không, không có hàm số nào như vậy. Phép chứng minh cần nhiều hơn những gì ta có ở đây. Cuốn sách học xếp nó vào các bài tập khó.
 
-"Về đâu là thế nào?"
+## Cây bút nói được gì và không nói được gì
 
-"Nếu cháu cho một người đi bộ chỉ dừng ở các phân số, ông ấy đọc một, một, một. Nếu cháu cho người khác, người này không bao giờ dừng ở phân số, thì ông ấy đọc không, không, không. Mà *ở đây* như thế," Alice nói và dịch ngón tay đi, "ở đây cũng thế, ở đây cũng thế. Hôm nọ người ta cãi nhau ở một chỗ. Cái này là cãi nhau ở mọi chỗ."
+Khi mới nói về tính liên tục, ta có một hình ảnh giúp được gần như mọi người: đường cong liên tục là đường vẽ được mà không nhấc bút. Cơn mưa điểm thì liên tục tại rất nhiều chỗ, mà không cây bút nào vẽ nổi một mẩu ngắn của nó. Đó là lời cảnh báo đầu tiên. Hai tờ giấy cũ cho thấy phần còn lại.
 
-"Nó phát điên rồi," Oliver nói, giọng kính nể.
+![Hình 5. Bên trái là một hàm số liên tục mà không bàn tay nào vẽ được đến cuối. Bên phải là một hàm số liên tục cần hai nét bút.](figs/05-vi.svg)
 
-"Nó chính xác," bà thanh tra nói.
+Tờ thứ nhất là tờ giấy có những con sóng mệt. Càng gần giữa trưa, nước lên xuống càng nhanh, nhưng sóng thấp dần giữa hai bờ, và ta cho giá trị đúng trưa là $240$. Theo quy tắc kẹp, hàm số liên tục tại lúc đúng trưa. Bạn thử vẽ mà xem! Trước giữa trưa có vô hạn con sóng. Các đỉnh sóng và đáy sóng cách mực giữa $\frac{20}3$, $\frac{20}5$, $\frac{20}7$ xen-ti-mét, và cứ thế tiếp tục. Ta cộng các quãng ấy lại. $\frac{20}5+\frac{20}7$ lớn hơn hai lần $\frac{20}8$, tức là lớn hơn $5$. Bốn quãng kế tiếp, từ $\frac{20}9$ đến $\frac{20}{15}$, lớn hơn bốn lần $\frac{20}{16}$, lại hơn $5$. Tám quãng sau đó cũng cho hơn $5$, và cứ như vậy mãi. Trong giờ cuối cùng, cây bút phải đi một quãng dài hơn bất kỳ số xen-ti-mét nào bạn kể ra. Đường cong thì liên tục, mà chẳng ai vẽ được đến cuối.
 
-![Hình 1. Tờ thứ nhất của cây bút chính xác. Đây là một cây bút, không phải hai. Ở mỗi phân số nó ở trên, còn ở mọi khoảnh khắc khác nó ở dưới. Không có mảnh nào ngắn đến mức thiếu một trong hai.](figs/1-one.svg)
+Tờ thứ hai là $\frac1t$, với mọi $t$ khác $0$. Nó cần hai nét, tức là phải nhấc bút. Nhưng ta chỉ hỏi về tính liên tục ở nơi hàm số có giá trị. Tại mỗi nơi như thế, $\frac1t$ đều liên tục theo quy tắc của thương. Tại $0$ thì chẳng có gì để mà đứt. Ta nhấc bút vì tập xác định có một chỗ trống.
 
-## Nấc hai
+| Quy tắc | Liên tục tại | Có vẽ được không? |
+|---|---|---|
+| Phân số thì 1, còn lại 0 | không chỗ nào | không, trông như hai đường thẳng |
+| Phân số thì $t$, còn lại 0 | chỉ tại 0 | không |
+| Mưa điểm | mọi thời điểm không phải phân số | không |
+| Sóng mệt, đúng trưa là 240 | mọi chỗ | không vẽ được đến cuối |
+| $1/t$ | mọi chỗ của tập xác định | được, với hai nét |
 
-Tờ thứ hai trông như thể tuyết rơi ngược từ dưới lên. Trên cao, ở hai mép giấy, mỗi bên có một chấm, và ở chính giữa có một chấm cao bằng nửa. Sau đó chấm mỗi lúc một nhiều, mỗi lúc một thấp, và xuống đến đáy thì thành một lớp sương.
+Vậy cây bút không bao giờ nhấc lên là một người bạn tốt nhưng là một quan tòa kém. Khi còn ngờ, hãy để ván cược phân xử, với $\varepsilon$ và $\delta$, tại từng chỗ một.
 
-"Nấc hai," bà thanh tra nói. "Ở một phần hai nó viết một phần hai. Ở một phần ba và hai phần ba nó viết một phần ba. Ở ba phần bảy thì một phần bảy. Chỉ có số ở dưới là đáng kể. Còn chỗ nào không có phân số thì không."
+Người ta nuôi những con vật kỳ quặc này để làm gì? Ai xây cầu cũng cho chạy thử qua cầu một xe hàng nặng hơn mọi cỗ xe sau này. Một câu khẳng định về hàm số cũng nên được thử với cơn mưa điểm trước khi ta tin nó. Nếu câu ấy chỉ đúng với những đường vẽ được, thì tới đây nó sập, và sập trong bảo tàng vẫn hơn. Còn một lời cảnh báo nữa: cỗ máy nào tính với một số cố định các chữ số thập phân thì chỉ biết phân số. Bạn cứ hỏi cỗ máy tính bằng đồng của ông Gelsoth về tấm thẻ đầu tiên, lần nào nó cũng trả lời là $1$. Nó sẽ tưởng đường cong điên kia là một đường thẳng nằm trên cao, và chẳng mảy may nghi ngờ.
 
-"Thế thì vẫn như cũ," Alice nói. "Phân số nào cũng có một cái chấm ở trên, mà chỗ nào chẳng có phân số. Vậy chỗ nào nó cũng nhảy. Chẳng chỗ nào êm cả."
+## Con đường đã đi
 
-Oliver không đáp. Cậu đã kéo tờ giấy về phía mình, và tìm một khoảnh khắc không phải phân số. Cậu quen một cái như thế từ khu vườn vuông, căn của một phần hai. Nó là bốn mươi hai phút hai mươi lăm giây, và một tí nữa không bao giờ hết. Cậu đánh một dấu chéo nhỏ ở đó, sát xuống đường đáy. "Em ra giá đi," cậu nói.
+![Hình 6. Cách thử một quy tắc mà không ai vẽ được.](figs/06-vi.svg)
 
-"Một phần năm," Alice nói. "Không được cao hơn một phần năm."
+Tấm thẻ là của Oliver, nên cậu được viết bài thơ để lồng vào khung.
 
-Bạn có dám nhận ván cá này không? Oliver phải nói người ta được đứng cách dấu chéo bao xa, để không chấm nào cao hơn một phần năm. Mà quanh dấu chéo thì muốn bao nhiêu phân số cũng có, gần bao nhiêu cũng có. Trước khi đọc tiếp, bạn hãy đếm hết những chấm cao hơn một phần năm trên tờ giấy này.
+::: {.verse}
+**Mưa điểm**
 
-Oliver đặt cái thước nằm ngang tờ giấy, ở độ cao một phần năm, rồi đếm những gì ló lên trên.
-
-"Hai chấm ở mép," cậu nói. "Một phần hai. Mấy cái phần ba, có hai cái, một phần ba với hai phần ba. Một phần tư, ba phần tư." Cậu nhìn xuống dưới thước, nhìn sang bên cạnh, nhìn cả mặt sau. "Bảy, Alice ơi! Cả một giờ mà có bảy!"
-
-"Nhưng phân số thì nhiều vô kể cơ mà."
-
-"Ừ, nhưng chúng nó ở hết dưới này! Chỉ đứa nào có số nhỏ ở dưới mới lên cao được, mà những đứa như thế thì có mấy đâu. Bảy! Và không đứa nào trong bảy đứa đứng trên dấu chéo của anh, vì dấu chéo của anh có phải phân số đâu. Vậy trong bảy đứa phải có một đứa gần nhất." Cậu đo. Đó là hai phần ba. "Cách hơn hai phút. Vậy anh nói hai phút."
-
-Alice nhìn mảnh giấy từ hai phút bên trái đến hai phút bên phải. Nó đầy những chấm, và không chấm nào với tới cái thước.
-
-"Một phần năm mươi," cô nói.
-
-Lần này cậu không đếm cho hết. Cậu không cần. "Nó là một danh sách," cậu nói. "Danh sách dài, mấy trăm đứa, nhưng là *danh sách*, và nó có chỗ hết. Mà không đứa nào đứng trên dấu chéo của anh. Vậy lại có một đứa gần nhất. Em có nói một phần triệu thì danh sách dài thêm, và nó vẫn có chỗ hết." Cậu đặt thước xuống. "Nó êm đấy, Alice. Ở ngay giữa cái đám này. Ở dấu chéo của anh nó êm như con sông."
-
-"Thế còn ở một phần hai?" giáo sư hỏi từ chỗ ghế bành. Euclid nằm trên lòng ông và đang ngủ.
-
-"Ở một phần hai thì có một phần hai," Alice nói chậm rãi, vì giờ cô cũng thấy ra. "Mà quanh đó thì chúng nó thấp dần. Hàng xóm đều nói không, còn một phần hai lại nói một phần hai. Vậy chỗ ấy không êm. Một giọt mực là chữa được." Cô đặt ngón tay lên một phần ba, một phần tư, ba phần bảy. "Nó êm đúng ở những chỗ *không* có phân số. Và cứ gặp phân số là nó nhảy."
-
-![Hình 2. Tờ thứ hai. Có bảy chấm cao hơn một phần năm, và không chấm nào đứng ở dấu chéo của Oliver. Vậy cậu chỉ cần ở gần hơn cái chấm gần nhất trong bảy chấm ấy.](figs/2-two.svg)
-
-"Tôi đã bảo mà," bà thanh tra nói. "Chính xác."
-
-"Vâng," Oliver nói. "Thế lúc mười một giờ rưỡi nó cao bao nhiêu ạ?"
-
-"Một phần hai."
-
-"Thế nếu bà nhìn chậm một giây?"
-
-Bà thanh tra là người tính xong mới trả lời. Chậm một giây là một nghìn tám trăm linh một phần ba nghìn sáu trăm. Bà viết số ấy ra mép giấy rồi nhìn nó. "Một phần ba nghìn sáu trăm," bà nói.
-
-"Vậy là phải có mặt *đúng* lúc ấy," Oliver nói. "Chậm nửa cái chớp mắt là ra một số khác hẳn. Chẳng ai làm được thế. Bà cũng không làm được, mà bà thì đến đúng mười một giờ. Còn với cây này," cậu chỉ cây bút cũ bên lò, "thì được phép chậm. Chậm một phút thì sai một sợi tóc. Chỉ nhờ thế chúng cháu mới trả lời được bà! Với cây chính xác thì hàng xóm chẳng biết gì cả."
-
-Trong phòng im lặng một lúc. Ông Gelsoth đã ra chỗ cái lò và đang cho thêm than, để dành cho buổi trưa. Lúc ấy là mười một giờ rưỡi, và mười một giờ rưỡi nào ông cũng làm việc ấy.
-
-"Vậy làm sao tôi biết," bà thanh tra nói, "là cây *kia* thì êm?" Và bà đặt ngón tay lên ngày thứ Tư.
-
-## Giữa trưa
-
-Mười hai giờ kém ba phút, bà đứng dậy.
-
-"Trưa nay tôi muốn xem tận mắt," bà nói. "Mời mọi người đứng lên. Không ai ngồi, không ai tựa vào đâu, không ai chạm vào cái gì."
-
-Thế là mọi người đứng dọc theo tường như ở trường, ông Gelsoth, Alice, Oliver, và giáo sư, ông phải đặt Euclid xuống sàn thì mới đứng lên được. Bà thanh tra đứng giữa phòng, tay cầm đồng hồ. Không ai nói một lời. Chỉ nghe tiếng cây bút.
-
-Euclid đứng ở chỗ người ta đặt nó xuống. Nó ngước nhìn hai đầu gối giáo sư, nhưng chúng không còn là cái lòng nữa. Nó nhìn cái ghế bành, nhưng ghế ở cạnh cửa sổ, và chỗ ấy có gió lùa. Nó đi một lượt dọc theo hàng chân. Rồi nó đi vòng qua cái lò, nơi than mới cho vào đang bắt đầu nổ lép bép, và dừng lại trước cái trống.
-
-Cây bút đã đến sợi dây đồng. Nó trèo lên.
-
-Con mèo chẳng cần lấy đà. Vừa mới ở dưới sàn, nó đã ở trên nắp. Nó xoay một vòng, rồi xoay thêm một vòng nữa, rồi ngồi xuống, quấn đuôi quanh chân và nhắm mắt lại. Gỗ ở đấy giữa trưa thì ấm, cả ngày không lúc nào ấm bằng.
-
-*Sột*, cây bút kêu. Nó xuống khỏi sợi dây ở phía bên kia, và cao hơn tám xăng-ti-mét.
-
-Không ai nhúc nhích. Phải một lúc sau mới có người nhúc nhích được.
-
-"Kia kìa," cuối cùng Oliver nói, "là Chẳng Có Ai."
-
-Alice đã chạy sang phòng lạnh. "Hai cây bên này êm!" cô gọi với sang. "Cả hai! Con sông chẳng biết gì cả!"
-
-Bà thanh tra bước đến cái trống. Bà đi một vòng quanh nó. Rồi bà nhấc Euclid khỏi nắp bằng hai tay, như người ta bưng cái nồi khỏi bếp, và cây bút tụt xuống tám. Bà đặt con mèo lên cái cân nhà bếp. Nó nhìn ra cửa sổ như thể trong phòng chỉ có mình nó. Bốn ki-lô-gam. Bà đặt nó lại lên nắp, và cây bút lên tám. Bà làm ba lần. Nó để cho bà làm, vì trên ấy ấm.
-
-"Thế còn lúc mười hai giờ bốn mươi?" ông Gelsoth nói. "Hôm thứ Tư, mười hai giờ bốn mươi là hết."
-
-"Lúc ấy chúng cháu mở cửa vào," Alice nói, "và nó ra đón. Đuôi dựng lên hẳn hoi!" Cô quay lại. "Mà hôm qua cháu hỏi ai ở trong phòng. Ai cũng bảo là chẳng có ai!"
-
-"Ông cũng bảo thế," giáo sư nói. "Mà suốt lúc ấy ông đang gãi tai nó."
-
-Bà thanh tra ngồi xuống, cầm cây bút mực đỏ. Bên cạnh ngày thứ Tư ấy, ở cột *Mực nước giữa trưa*, bà viết 236. Sau cột ấy còn một cột hẹp tên là *Ghi chú*. Bốn mươi năm nay chưa ai viết gì vào đó. Bà nghĩ một lúc, rồi viết một chữ.
-
-*Mèo.*
-
-![Hình 3. Thứ Bảy, giữa trưa. Mọi người đều đứng, và nắp cái trống thì ấm. Cây bút xuống khỏi sợi dây đồng và đứng cao hơn tám.](figs/3-noon.svg)
-
-::: {.play #late-by-how-much}
-![](figs/play-still.svg)
-
-**Được phép chậm bao nhiêu?** Bạn nhận một tờ giấy của cây bút chính xác, một khoảnh khắc và một độ cao. Bạn hãy nói mình được đến sớm hay muộn bao nhiêu phút, để cây bút không bao giờ lệch quá độ cao ấy. Nếu có chấm nào ló ra, bạn sẽ thấy đó là chấm nào. Có những chỗ trả lời sao cũng thua, và khi ấy bạn phải nói ra. Chơi trên giấy thì bạn vẽ một đường dài mười hai xăng-ti-mét. Trên mỗi phân số có số dưới là hai, ba, bốn, cứ thế đến mười hai, bạn chấm một chấm, cao một phần hai, một phần ba, cứ thế. Một người đặt cái thước nằm ngang. Người kia đặt ngón tay lên đường vẽ và nói từ đó đến cái chấm gần nhất ở trên thước là bao xa.
+| Phần hai treo trên đỉnh,
+| Phần ba thấp hơn rồi.
+| Phần mười rồi phần trăm
+| Li ti như bụi rơi.
+|
+| Đứng chỗ nào cũng được,
+| Vạch thấp cũng chẳng sao.
+| Cứ nhìn gần chút nữa,
+| Quanh bạn hết giọt cao.
 :::
+
+Khuya hôm ấy có người giở tới trang cuối của cuốn sách hướng dẫn. Đó là trang duy nhất không có lời cảnh báo nào. *Bây giờ hãy cho bút vẽ một thứ gì êm ả*, trang ấy viết. Alice bèn xin con đường đi từ ngôi làng ở độ cao $800$ mét lên đèo $1300$ mét, không có một bước nhảy nào. Chẳng ai đứng xem, vì đến giờ ai cũng đã học được cách không tin vào mắt mình. Nhưng ra tới cửa thì cô dừng lại. Nếu đúng là không thể dựa vào hình vẽ, thì làm sao biết chắc con đường như thế có lúc đi qua độ cao $1000$ mét?
 
 ## Bí mật toán học
 
-Nấc một là hàm số của Dirichlet. $D(x)=1$ nếu $x$ là phân số, và $D(x)=0$ nếu không phải. Khoảng nào cũng có cả hai loại số, dù nó ngắn đến mấy. Vậy người đi bộ loại thứ nhất mang về 1, người đi bộ loại thứ hai mang về 0, và $D$ không liên tục ở chỗ nào cả.
+> Hàm số của các tấm thẻ, với $x$ là số thực:
+>
+> $$\begin{gathered}D(x)=\begin{cases}1&x\text{ hữu tỉ}\\0&x\text{ vô tỉ}\end{cases}\\T(x)=\begin{cases}\frac1q&x=\frac pq\text{ tối giản, }q\ge1\\0&x\text{ vô tỉ}\end{cases}\end{gathered}$$
+>
+> - $D$, tức **hàm Dirichlet**, không có giới hạn tại bất kỳ điểm nào và không liên tục tại điểm nào.
+> - $x\,D(x)$ liên tục tại $0$ và gián đoạn tại mọi điểm khác.
+> - $T$, tức **hàm Thomae**, có giới hạn $0$ tại mọi điểm. Hàm này liên tục tại mỗi số vô tỉ và có gián đoạn bỏ được tại mỗi số hữu tỉ.
+>
+> **Vì sao giới hạn của $T$ bằng $0$:** cho $\varepsilon>0$. Trong khoảng từ $a-1$ đến $a+1$ chỉ có hữu hạn phân số $\frac pq$ với $\frac1q\ge\varepsilon$. Gọi $\delta\le1$ là khoảng cách từ $a$ đến phân số gần nhất trong số đó mà khác $a$. Khi đó
+>
+> $$0<|x-a|<\delta\quad\Rightarrow\quad0\le T(x)<\varepsilon$$
 
-Nấc hai là hàm số của Thomae. $T\!\left(\frac pq\right)=\frac1q$ nếu phân số đã rút gọn, và $T(x)=0$ nếu $x$ không phải phân số.
+Cách đọc các ký hiệu: số hữu tỉ là phân số của hai số nguyên, số vô tỉ là mọi số thực còn lại. Dấu ngoặc nhọn liệt kê hai trường hợp của một quy tắc, bên cạnh mỗi giá trị là điều kiện của nó. Mũi tên $\Rightarrow$ đọc là "thì". Nếu trong khoảng không có phân số nào như vậy, ta lấy $\delta=1$. Những con sóng mệt, nếu bỏ qua tỉ lệ, chính là hàm số $x\sin\frac1x$ với giá trị $0$ tại $0$. Hàm này nằm giữa $-|x|$ và $|x|$, nên liên tục tại $0$.
 
-> **Chỉ êm ở giữa các phân số.** Với mọi $a$ ta có $\lim_{x\to a}T(x)=0$. Vậy $T$ liên tục ở mọi số vô tỉ và không liên tục ở phân số nào.
+## Sổ tay của Alice
 
-Chứng minh của Oliver là đầy đủ. Cho $\varepsilon>0$. Trong $[0,1]$ chỉ có hữu hạn phân số với $\frac1q\ge\varepsilon$, vì $q$ nhiều nhất là $\frac1\varepsilon$, và với mỗi $q$ có nhiều nhất $q+1$ phân số. Bỏ chính $a$ ra. Khi ấy trong những phân số còn lại có một cái gần nhất, ở khoảng cách $\delta>0$, và gần hơn thế thì $T(x)<\varepsilon$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm số là một quy tắc | Tấm thẻ trong khe | Không đòi phải có hình vẽ |
+| Đứt khắp nơi | Hai đường đầy lỗ hổng | Biết mọi chuyện có thể tệ đến đâu |
+| Liên tục tại một chỗ | Hai đường gặp nhau tại 0 | Thấy liên tục là chuyện của từng chỗ |
+| Mưa điểm | Ít giọt ở trên mỗi độ cao | Tìm khoảng bằng cách đếm giọt cao |
+| Giới hạn của cây bút | Sóng không dứt, hai nét bút | Tin ván cược hơn tin hình vẽ |
+| Số trong máy | Một đường thẳng trên cao | Nhớ rằng máy chỉ thấy phân số |
 
-Ta cũng làm được một hàm số chỉ êm ở đúng một chỗ. Lấy $x\cdot D(x)$. Nó nằm giữa $-|x|$ và $|x|$, và ở 0 hai bên ép nó về không. Cách ấy giúp được cả vụ cãi nhau. $\sin\frac1x$ chẳng đi về đâu ở 0, nhưng $x\sin\frac1x$ thì đi về 0. Đó là một vụ cãi nhau mà cả hai bên cùng mệt dần.
+## Thử nghĩ xem
 
-Còn đây là cái bẫy, và nó treo trên đầu cả chương này. "Vẽ một nét không nhấc bút" là một hình ảnh tốt, nhưng nó không phải là định nghĩa. $T$ liên tục ở dấu chéo của Oliver, vậy mà không cây bút nào vẽ nổi một mẩu nhỏ nhất của nó. Còn $\frac1x$ thì liên tục ở mọi chỗ nó có nghĩa, vậy mà ta vẫn phải nhấc bút một lần. Liên tục là chuyện của một hàm số *ở một chỗ*.
+1. Trong cơn mưa điểm, $0{,}75$, $\frac69$ và $\sqrt2-1$ ở độ cao nào?
+2. Alice đứng tại $\frac12$, ông Gelsoth nêu $\frac15$. Những giọt nào quá cao, và cô có thể nêu khoảng nào cho giới hạn $0$?
+3. Một tấm thẻ ghi: *Độ cao $t^2$ nếu thời điểm là phân số, còn lại độ cao $0$*. Hàm số này liên tục ở đâu?
 
-## Câu đố
-
-1. Nấc hai cao bao nhiêu ở $\frac37$, ở $0{,}35$ và ở $\frac{\sqrt2}2$? Trong ba chỗ ấy, nó êm ở chỗ nào?
-2. Trên tờ thứ hai có bao nhiêu chấm cao hơn một phần sáu?
-3. Một cây bút viết $x$ nếu $x$ là phân số, và viết $1-x$ nếu không phải. Có chỗ nào nó êm không?
-
-::: answers
-**1.** $\frac17$, $\frac1{20}$ và $0$. Nó chỉ êm ở chỗ cuối cùng. **2.** Mười một, vì có thêm bốn cái phần năm vào với bảy chấm cũ. **3.** Có, ở một chỗ, là $\frac12$. Ở đó hai quy tắc nói giống nhau, và gần đó chúng nói gần giống nhau.
+::: {.answers}
+**Lời giải.** 1. $0{,}75=\frac34$ treo ở $\frac14$, còn $\frac69=\frac23$ treo ở $\frac13$. Số $\sqrt2-1$ không phải phân số nên có độ cao $0$. 2. Mười một giọt có mẫu số không quá $5$. Khi hỏi về giới hạn, ta không xét chính chỗ $\frac12$. Trong các giọt còn lại, gần nhất là $\frac25$ và $\frac35$, cách $0{,}1$. Vậy cô nêu $0{,}1$. 3. Chỉ tại $0$. Ở đó hàm số nằm giữa $0$ và $t^2$. Tại mọi chỗ $a$ khác, khoảng nào cũng có độ cao gần $a^2$ và có độ cao $0$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không có cây bút chính xác nào cả. Không ai làm được một thứ biết khoảnh khắc này có phải là phân số của giờ hay không, vì chẳng đồng hồ nào tốt đến mức phân biệt được một số với mọi hàng xóm của nó. Hai tờ giấy kia cũng không phải do bút viết. Chúng được vẽ ra, và chỉ có chừng ấy chấm vì giấy chỉ đủ chỗ cho chừng ấy.
+**Hàm số đầu tiên không có hình.** Nửa đầu thế kỷ 19, nhiều nhà toán học vẫn coi hàm số là một công thức, hoặc một đường cong mà tay người vẽ được. Peter Gustav Lejeune Dirichlet hiểu từ này rộng hơn: mỗi $x$ ứng với một giá trị, và không cần có công thức chung nào. Ông đưa ra ví dụ về một quy tắc nhận một giá trị tại mọi số hữu tỉ và một giá trị khác tại mọi số vô tỉ. Hàm này gián đoạn tại mọi điểm. Nó không dùng để tính toán gì cả. Nó cho thấy hai chữ "hàm số" rộng đến chừng nào, và từ đó ai nói "mọi hàm số" cũng không thể chỉ nghĩ tới những đường cong nữa.
 
-Còn mèo thật thì ít khi nặng đúng bốn ki-lô-gam, và chẳng bao giờ ở yên được bốn mươi phút. Ít nhất cái đuôi cũng động đậy.
-
-## Trên bến tàu
-
-Bà thanh tra đóng cặp lại. "Ở đây không có việc cho cây này," bà nói. "Nó là cây bút tốt cho người nào muốn biết đôi điều về phân số." Rồi bà hỏi có ai muốn hỏi gì không.
-
-"Ông ấy nghỉ một ngày được không ạ?" Alice hỏi. "Bốn mươi năm nay ông ấy chưa nghỉ ngày nào."
-
-"Có ngày nào cây bút nhấc lên không?" bà thanh tra hỏi.
-
-"Không," ông Gelsoth nói.
-
-"Vậy thì không có ngày ấy." Nhưng bà là người công bằng, nên bà nghĩ thêm một lúc nữa. Rồi bà viết một tờ đơn gửi lên sở. *Một cái nệm. Dùng cho mèo. Không đặt trên dụng cụ đo.*
-
-"Phải bốn năm nữa mới có," ông Gelsoth nói. Ông đã treo áo khoác lên, và trông ông vui. Ông chỉ muốn có người hỏi đến. Rồi trong lúc chờ nồi cháo nóng, ông hát, và lần này ai cũng nghe rõ lời.
-
-::: verse
-| Trưa nay ai ở trong phòng?
-| Thưa bà, đúng ngọ thì không có người.
-| Ai làm sông dựng lên trời,
-| lên tám mà chẳng ướt đuôi, ướt mình?
-| Ai ngồi ấm chỗ lặng thinh,
-| lim dim đôi mắt, một mình một nơi?
-| Thưa bà, đã bảo không người,
-| không người thì cũng có đuôi, có râu.
-:::
-
-Bốn giờ, xe trượt đến đón bà thanh tra. Trời tối dần, và ông Gelsoth nhìn lên sườn núi rồi mới nhớ ra vì sao mình không muốn nhìn.
-
-"Hai tối rồi," ông nói. "Trước giờ chưa có bao giờ, một tối cũng chưa." Ông ra sau mấy cái áo khoác và trở lại với một cái gói. Nó bọc giấy nâu, buộc dây, và nặng hơn người ta tưởng. Trên gói có viết, chữ vuông vức: *Gửi căn lều. Trên đường mòn. Ở đúng một nghìn mét.*
-
-"Đáng lẽ phải có người xuống lấy từ lâu rồi," ông nói. "Ông thì không đi được. Các cháu biết vì sao mà." Sau lưng ông, cây bút vẫn viết sột soạt.
-
-Oliver ôm cái gói. Alice cầm đèn, vì cô muốn xem đường mòn bắt đầu ở đâu. Càng xe trượt đã gạt tuyết sang một bên ở góc nhà, và trong chỗ tuyết ấy ló ra một miếng gỗ mà buổi sáng chưa thấy. Cô lấy tay áo lau nó.
-
-*4.096.*
-
-Cô viết số ấy xuống dưới bốn số kia. Rồi cô giơ đèn lên, nhưng ánh đèn không tới được sườn núi.
-
-![Hình 4. Tối thứ Bảy. Một cái gói, một cái cọc trong tuyết, và cao tít trên sườn núi là một chỗ đáng lẽ phải có ánh đèn.](figs/4-stake.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Hàm số để phá một quy tắc**
-
-Tháng 1 năm 1829, ở Berlin, Peter Lejeune Dirichlet viết xong một bài về tổng của những con sóng. Ông 23 tuổi. Ông đã chứng tỏ rằng với cả một họ hàm số lớn, những tổng ấy dùng được. Gần cuối bài, ông muốn chỉ ra họ ấy dừng ở đâu. Ông bèn lấy một hàm số có giá trị cố định $c$ khi $x$ hữu tỉ, và một giá trị cố định khác, $d$, khi $x$ vô tỉ. Ông viết rằng ở mỗi $x$ nó đều có giá trị xác định, vậy mà không thể đưa nó vào chuỗi, vì các tích phân mất hết ý nghĩa. Ông không cho công thức nào, chỉ cho quy tắc. Một câu là đủ.
-
-*Nguồn: P. G. Lejeune-Dirichlet, "Sur la convergence des séries trigonométriques", 1829, arXiv:0806.1294.*
-:::
-
-::: card
-**Định lý này của ai? · Làm ngược lại**
-
-Nấc hai êm đúng ở những chỗ không có phân số. Có cây bút nào làm ngược lại không, êm ở mọi phân số và không êm ở đâu khác? Không có, và người tìm ra lý do là một sinh viên. Vito Volterra, sinh ở Ancona năm 1860, công bố điều ấy năm 1881, một năm trước khi tốt nghiệp. Nếu hai hàm số đều có chỗ êm trong mọi khoảng, dù khoảng ngắn đến mấy, thì chúng có một chỗ êm chung. Cây bút chỉ êm ở các phân số thì chẳng có chỗ êm nào chung với nấc hai. Ngày nay người ta hay chứng minh điều này bằng một định lý của René Baire năm 1899. Volterra thì dùng những khoảng nằm trong những khoảng.
-
-*Nguồn: C. E. Silva và Y. Wu, "No functions continuous only at points in a countable dense set", arXiv:1809.06453; MacTutor, "Vito Volterra".*
-:::
-
-::: links
-**Truyện sau:** 6.1, *Con đường không bỏ sót độ cao nào*. Đường mòn bắt đầu ở tám trăm mét và kết thúc ở một nghìn ba trăm. Không có tấm biển nào bảo một nghìn là ở đâu.
-
-**Quay lại:** 1.7, *Người khách không có trong danh sách nào*. Ở đó, những khoảnh khắc không phải phân số hóa ra lại đông hơn cả. Vậy nấc hai êm ở gần như mọi chỗ.
-
-**Bưu thiếp từ ga N6** (Độ đo): *"Oliver thân mến, chúng tôi đã đặt tất cả phân số trong một giờ của cậu lên cân, và cộng lại chúng chẳng nặng gì cả. Chúng tôi cân lại lần nữa rồi. Xin giữ con mèo ở xa chúng. Edmund & Sons, chi nhánh Cân Không."*
-
-**Trong Math3 Handbook:** N1, mục 5.6, mệnh đề `prop:cont-dirichlet` và `prop:cont-thomae`, ví dụ `ex:cont-x-sin`, chỗ dễ nhầm `pit:cont-pen-picture`, và các bài tập `exr:cont-one-point` và `exr:cont-thomae-volterra`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "The function concept", MacTutor, University of St Andrews.*

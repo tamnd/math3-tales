@@ -1,118 +1,152 @@
-"""The pictures of N1 5.6: the two sheets of the exact pen, the noon of Saturday, and the parcel in the snow."""
-from math import cos, gcd, pi, sin, sqrt
+"""The six pictures of N1 5.6: what the perfect pen draws, and what it cannot draw."""
+from fractions import Fraction as F
+from math import pi, sin, sqrt
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import HALF_ROOT, fractions
 
-SNOW, STONE, WALL, BRASS, NIGHT = '#f6f8fa', '#b9b6ad', '#efe6d3', '#c79a2b', '#34435e'
-KEEPER = ('bernard', dict(coat='#4b6472', hair='#cfc8b8', h=138))
-INSPECTOR = ('clara', dict(coat='#3a3f4f', hair='#6d5a4a', h=114))
-
-
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
-
-
-def dot(x, y, r, c=BLUE, edge='none'):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" stroke="{edge}" stroke-width="1.6"/>'
-
-
-def sheet(x, y, w, h):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>'
-
-
-def stove(x, y):
-    """The iron stove with fire; (x, y) is the middle of its foot."""
-    return [f'<rect x="{x-33}" y="{y-100}" width="66" height="100" rx="5" fill="#55585c" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="{x-21}" y="{y-66}" width="42" height="28" fill="#e8a03a" stroke="{INK}"/>', f'<path d="M{x-14} {y-38} q4 -16 9 -8 q5 -14 9 -2 q6 -8 9 10 Z" fill="{RED}"/>']
-
-
-FR = [(p, q) for q in range(1, 41) for p in range(q+1) if gcd(p, q) == 1]
-
-# 1: setting one, two lines at once, and a short piece under the glass
-W, H = 640, 270
-L, R, T, B = 60, 410, 30, 222
-b = [sheet(L-16, T-14, R-L+32, B-T+28)]
-b += [dot(L+(R-L)*p/q, T+10, 1.7) for p, q in FR]
-b += [dot(L+(R-L)*(k+.5+.2*sin(9*k))/110, B-10, 1.7) for k in range(110)]
-b += [text(L-24, T+16, '1', 18, INK, 'end'), text(L-24, B-4, '0', 18, INK, 'end'), text(L, 260, '11', 17), text(R, 260, '12', 17)]
-gx, gy, gr, sx = 536, 126, 88, 262
-b += [f'<rect x="{sx-7}" y="{T-4}" width="14" height="{B-T+8}" fill="{GOLD}" opacity=".35" stroke="{INK}" stroke-width="1"/>', line(sx+7, T-4, gx-gr*.6, gy-gr*.8, INK, 1.2, 'stroke-dasharray="4 4"'), line(sx+7, B+4, gx-gr*.6, gy+gr*.8, INK, 1.2, 'stroke-dasharray="4 4"')]
-b += [line(gx+56, gy+66, gx+84, gy+100, WOOD, 11), f'<circle cx="{gx}" cy="{gy}" r="{gr}" fill="#fffaf0" stroke="{INK}" stroke-width="4"/>']
-b += [dot(gx+x, gy-46, 3) for x in (-66, -52, -44, -31, -17, -8, 3, 19, 28, 41, 55, 67)]+[dot(gx+x, gy+46, 3) for x in (-59, -48, -37, -24, -12, -3, 11, 23, 35, 48, 61)]
-save('1-one.svg', W, H, b, 'A sheet from eleven to twelve with a dotted line at the height one and a dotted line at the height nought. A glass over a short piece shows that both lines are in it')
-
-# 2: setting two, with the ruler at a fifth and the cross at the root of a half
-W, H = 640, 380
-L, R, T, B = 66, 606, 26, 336
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        card='rule', ink='ink', time='time t', height='height', glass='through the glass', window='window', far='1/5', calm='tired waves', two='1/t', noon='hours before noon', level='height (cm)',
+        road=[('Read the rule', 'one height, one time'), ('Two walkers', 'both kinds of times'), ('Count', 'which are too high?'), ('Window', 'before the nearest one'), ('Verdict', 'place by place')],
+        titles=['A machine with a pen and a card in its slot, two empty ink bottles, and a sheet with a dotted line at the top and one at the bottom. Alice and Oliver look at it',
+                'Points on a line that rises from 0 and points on the line at height 0. They meet at 0',
+                'Points above the fractions between 0 and 1. One half is at one half, the thirds are at one third, below them are more and more points',
+                'The same points around 0.7071 with a window of 0.04 and a line at one fifth. No point in the window reaches the line',
+                'Left: waves that become lower and faster towards noon. Right: the two branches of one over t',
+                'Five steps: read the rule, two walkers, count, window, verdict']),
+    'vi': dict(
+        card='quy tắc', ink='mực', time='thời điểm t', height='độ cao', glass='nhìn qua kính', window='khoảng', far='1/5', calm='sóng mệt', two='1/t', noon='số giờ trước trưa', level='mực nước (cm)',
+        road=[('Đọc quy tắc', 'mỗi lúc một độ cao'), ('Hai người đi bộ', 'hai loại thời điểm'), ('Đếm', 'giọt nào quá cao?'), ('Khoảng', 'dừng trước giọt gần nhất'), ('Kết luận', 'xét từng chỗ một')],
+        titles=['Cỗ máy có cây bút và một tấm thẻ trong khe, hai chai mực cạn, và tờ giấy có một hàng chấm ở trên, một hàng chấm ở dưới. Alice và Oliver đang nhìn',
+                'Các điểm trên một đường đi lên từ 0 và các điểm trên đường ở độ cao 0. Chúng gặp nhau tại 0',
+                'Các điểm phía trên những phân số từ 0 đến 1. Một phần hai ở độ cao một phần hai, các phần ba ở một phần ba, phía dưới càng lúc càng nhiều điểm',
+                'Cũng các điểm ấy quanh 0,7071, có khoảng 0,04 và một vạch ở một phần năm. Trong khoảng không điểm nào chạm tới vạch',
+                'Bên trái: những con sóng thấp dần và nhanh dần về phía giữa trưa. Bên phải: hai nhánh của một phần t',
+                'Năm bước: đọc quy tắc, hai người đi bộ, đếm, khoảng, kết luận']),
+}
 
 
-def X(t): return L+(R-L)*t
+def graph(s, x0, y0, w, h, xs, ys, xticks, yticks, num, names=('', '')):
+    """A frame with its lower left corner at (x0, y0). It returns the map from a point (x, y) to its place on the sheet. A tick is a number or a pair (number, words)."""
+    def p(x, y):
+        return x0 + w * float(x - xs[0]) / (xs[1] - xs[0]), y0 - h * float(y - ys[0]) / (ys[1] - ys[0])
+    for x in xticks:
+        x, word = x if isinstance(x, tuple) else (x, num(x))
+        s.line(p(x, ys[0])[0], y0, p(x, ys[0])[0], y0 - h, PALE, 1)
+        s.text(p(x, ys[0])[0], y0 + 20, word, size=14)
+    for y in yticks:
+        y, word = y if isinstance(y, tuple) else (y, num(y))
+        s.line(x0, p(xs[0], y)[1], x0 + w, p(xs[0], y)[1], PALE, 1)
+        s.text(x0 - 8, p(xs[0], y)[1] + 5, word, at='end', size=14)
+    s.line(x0, y0, x0 + w, y0, INK, 1.6)
+    s.line(x0, y0, x0, y0 - h, INK, 1.6)
+    s.text(x0 + w / 2, y0 + 42, names[0], size=15)
+    s.text(x0 - 8, y0 - h - 12, names[1], at='start', size=15)
+    return p
 
 
-def Y(v): return B-(B-T-14)*v
+def others(n):
+    """n times between 0 and 1 that are no fractions: multiples of the root of 2 without their whole part."""
+    return sorted(k * sqrt(2) % 1 for k in range(1, n + 1))
 
 
-r = X(sqrt(.5)); two = (R-L)*2/60
-b = [sheet(L-14, T-12, R-L+28, B-T+18), f'<rect x="{r-two:.1f}" y="{T-12}" width="{2*two:.1f}" height="{B-T+18}" fill="{GOLD}" opacity=".32"/>']
-b += [f'<rect x="{L-24}" y="{Y(.2)-5:.1f}" width="{R-L+48}" height="14" fill="{WOOD}" opacity=".75" stroke="{INK}" stroke-width="1.2"/>']
-b += [dot(X(p/q), Y(1/q), 2.6 if q < 12 else 1.8) for p, q in FR if q > 4]
-b += [line(X(0), B, X(1), B, BLUE, 1.6, 'stroke-dasharray="1.500 3"')]
-b += [dot(X(p/q), Y(1/q), 5.2, GREEN, INK) for p, q in FR if q < 5]
-b += [line(r-7, B-7, r+7, B+7, RED, 3.4), line(r-7, B+7, r+7, B-7, RED, 3.4)]
-b += [text(L-30, Y(v)+6, s, 17, INK, 'end') for v, s in ((1, '1'), (.5, '½'), (0, '0'))]+[text(L-30, Y(.2)+12, '⅕', 19, INK, 'end')]
-b += [text(X(t), 366, s, 17) for t, s in ((0, '11'), (.5, '11:30'), (1, '12'))]+[text(r, 366, '√½', 18, RED)]
-save('2-two.svg', W, H, b, 'Dots over the fractions of an hour, high over the half and lower and lower over the others. A ruler lies at one fifth and seven dots stand above it. In a narrow strip around a red cross no dot reaches the ruler')
-
-# 3: Saturday, noon
-W, H = 640, 340
-F = 300
-b = [f'<rect width="{W}" height="{F}" fill="{WALL}"/>', f'<rect y="{F}" width="{W}" height="{H-F}" fill="{STONE}"/>', line(0, F, W, F, INK, 1.8)]
-b += [f'<rect x="34" y="46" width="70" height="84" fill="#dce6ee" stroke="{INK}" stroke-width="2"/>', line(69, 46, 69, 130, INK, 1.6), line(34, 88, 104, 88, INK, 1.6)]
-b += [f'<circle cx="286" cy="78" r="32" fill="#fff" stroke="{INK}" stroke-width="2.4"/>', line(286, 78, 286, 55, INK, 3.2), line(286, 78, 286, 50, INK, 1.6)]+[line(286+27*sin(k*pi/6), 78-27*cos(k*pi/6), 286+30*sin(k*pi/6), 78-30*cos(k*pi/6), INK, 1.6) for k in range(12)]
-b += [person(KEEPER, 50, F, 1, 1), person('alice', 104, F, 1, 1), person('oliver', 154, F, 1, 1), person('abel', 210, F, 1, 1)]
-b += [person(INSPECTOR, 316, F, 1, 1, 18), f'<circle cx="368" cy="209" r="8.500" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/>', line(368, 209, 368, 203, INK, 1.4)]
-x, y, rr, h = 462, 276, 56, 138
-e = rr*.22
-
-
-def on(t, v): return x+rr*t, y-v+e*(1-t*t)**.5
-
-
-b += [f'<rect x="{x-48}" y="{y+6}" width="96" height="18" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/>', f'<path d="M{x-rr} {y-h} V{y} A{rr} {e:.1f} 0 0 0 {x+rr} {y} V{y-h} Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>']
-b += [curve([on(-1+k*.8/20, 44+3*sin(k/4)) for k in range(21)], BLUE, 3), curve([on(.2+k*.8/20, 78+3*sin(k/5)) for k in range(21)], BLUE, 3)]
-b += [line(on(0, h)[0], on(0, h)[1], x, on(0, 0)[1], BRASS, 3)]
-b += [f'<ellipse cx="{x}" cy="{y-h}" rx="{rr}" ry="{e:.1f}" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>', cat(x+2, y-h+3, 1.02, INK, -1)]
-b += [arrow(on(.42, 48)[0], on(.42, 48)[1], on(.42, 73)[0], on(.42, 73)[1], RED, 2.4, 8), text(on(.68, 54)[0], on(.68, 54)[1]+2, '8', 20, RED)]
-px, py = x+rr, on(1, 78+3*sin(4))[1]
-b += [f'<path d="M{px} {py:.1f} l16 -5 v10 Z" fill="{INK}"/><rect x="{px+16}" y="{py-6:.1f}" width="14" height="12" fill="{INK}"/>']
-b += [f'<rect x="578" y="0" width="16" height="{F-100}" fill="#55585c"/>']+stove(586, F)
-save('3-noon.svg', W, H, b, 'Four people stand along the wall and a small woman looks at her watch. A black cat sits on the lid of the drum beside the stove, and the line on the drum has gone up by a step')
-
-# 4: Saturday evening
-W, H = 640, 340
-b = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>']+[dot(x, y, 1.5, '#fff') for x, y in ((40, 40), (96, 84), (150, 30), (214, 66), (262, 24), (330, 48), (600, 30), (26, 120))]
-b += [f'<path d="M150 292 L330 150 L420 96 L500 40 L560 66 L640 24 V340 H150 Z" fill="#8a97ad" stroke="{INK}" stroke-width="1.6"/>', curve([(300, 262), (352, 236), (330, 212), (392, 188), (372, 164), (430, 142), (424, 122), (462, 108), (470, 88), (500, 76)], '#dfe5ee', 3, 'stroke-dasharray="7 6"')]
-b += [f'<path d="M440 132 v-16 l12 -11 l12 11 v16 Z" fill="{INK}"/>', f'<rect x="448" y="118" width="8" height="8" fill="{NIGHT}" stroke="#8a97ad" stroke-width="1"/>']
-b += [f'<path d="M0 262 Q160 246 320 266 T640 258 V340 H0 Z" fill="{SNOW}" stroke="{INK}" stroke-width="1.4"/>']
-b += [f'<rect x="0" y="92" width="96" height="190" fill="#b99b78" stroke="{INK}" stroke-width="1.8"/>', f'<path d="M0 60 L116 92 V104 H0 Z" fill="#8a5a4a" stroke="{INK}" stroke-width="1.8"/>', f'<rect x="22" y="142" width="46" height="50" fill="#f2c65a" stroke="{INK}" stroke-width="2"/>', line(45, 142, 45, 192, INK, 1.6), line(22, 167, 68, 167, INK, 1.6)]
-b += [f'<circle cx="299" cy="206" r="58" fill="{GOLD}" opacity=".28"/>']
-b += [f'<path d="M168 306 V222 L212 218 V306 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/>', f'<path d="M128 314 Q156 292 190 302 Q226 290 252 314 Z" fill="#fff" stroke="{INK}" stroke-width="1.4"/>', f'<rect x="150" y="232" width="80" height="34" rx="2" fill="#e9d6b0" stroke="{INK}" stroke-width="1.6" transform="rotate(-3 190 249)"/>', text(190, 257, '4096', 25, INK, 'middle', 'transform="rotate(-3 190 249)"')]
-b += [person('alice', 344, 318, 1.05, -1, 20), line(303, 233, 303, 210, INK, 2), f'<rect x="293" y="208" width="20" height="27" rx="3" fill="#ffe08a" stroke="{INK}" stroke-width="1.8"/>', f'<path d="M291 208 L303 197 L315 208 Z" fill="{INK}"/>']
-b += [person('oliver', 420, 318, 1.05, 1, -8), f'<rect x="440" y="238" width="62" height="42" fill="#b88a58" stroke="{INK}" stroke-width="1.8"/>', line(471, 238, 471, 280, PAPER, 2.4), line(440, 259, 502, 259, PAPER, 2.4), f'<path d="M471 238 q-14 -14 -16 -3 q2 6 16 3 q14 -14 16 -3 q-2 6 -16 3" fill="none" stroke="{PAPER}" stroke-width="2.4"/>']
-b += [cat(556, 318, .8, INK, -1)]
-save('4-stake.svg', W, H, b, 'Night and snow in front of the house. Alice holds a lantern beside a wooden stake with the number 4096, and Oliver carries a parcel with a cord. High up on the slope stands a dark hut')
-
-# the play on paper: a line of twelve centimetres, a ruler and a finger
-W, H = 620, 240
-L, R, B = 40, 460, 196
+def machine(t, num):
+    s = Sheet(700, 340)
+    s.line(0, 312, 700, 312, INK, 2.5)
+    s.rect(170, 60, 300, 170, SAND, INK, 2, r=4)
+    s.rect(150, 230, 340, 60, '#8b9bb0', INK, 2, r=8)
+    s.line(172, 290, 172, 312, INK, 6)
+    s.line(468, 290, 468, 312, INK, 6)
+    s.rect(282, 246, 76, 7, INK)
+    s.rect(290, 246, 60, 34, '#fff', INK, 1.4)
+    s.text(320, 269, t['card'], size=14)
+    for x in fractions(20):
+        s.dot(186 + 268 * float(x), 90, BLUE, 2.4)
+    for x in others(120):
+        s.dot(186 + 268 * x, 200, BLUE, 2.4)
+    s.text(160, 95, '1', at='end', size=16)
+    s.text(160, 205, '0', at='end', size=16)
+    s.line(150, 40, 490, 40, GREY, 6)
+    s.line(436, 40, 436, 66, GREY, 6)
+    s.poly([(428, 66), (444, 66), (436, 90)], INK, None)
+    s.add(kit.person('alice', 74, 310, 1.0), kit.person('oliver', 624, 310, 1.05, -1))
+    for x, lean in ((536, 0), (566, 1)):
+        if lean:
+            s.rect(x - 10, 290, 38, 21, '#fff', INK, 1.8, r=5)
+            s.rect(x + 28, 295, 9, 11, '#fff', INK, 1.8)
+        else:
+            s.rect(x - 24, 273, 24, 38, '#fff', INK, 1.8, r=5)
+            s.rect(x - 17, 263, 10, 11, '#fff', INK, 1.8)
+            s.text(x - 12, 298, t['ink'], size=11)
+    return s
 
 
-def Y(v): return B-300*v
+def leaning(t, num):
+    s = Sheet(700, 310)
+    p = graph(s, 90, 250, 560, 200, (-.02, 1.02), (-.06, 1.06), (0, .5, 1), (0, .5, 1), num, (t['time'], t['height']))
+    for x in fractions(24):
+        s.dot(*p(x, x), BLUE, 2.8)
+    for x in others(170):
+        s.dot(*p(x, 0), BLUE, 2.8)
+    s.dot(*p(0, 0), ORANGE, 7)
+    return s
 
 
-b = [sheet(18, 14, 464, 204), line(L, B, R, B, INK, 2)]+[line(L+(R-L)*k/12, B, L+(R-L)*k/12, B+7, INK, 1.4) for k in range(13)]
-b += [f'<rect x="8" y="{Y(.2)-7:.1f}" width="484" height="17" fill="{WOOD}" opacity=".8" stroke="{INK}" stroke-width="1.3"/>']
-b += [dot(L+(R-L)*p/q, Y(1/q), 5.5 if q < 5 else 4, GREEN if q < 5 else BLUE, INK) for p, q in FR if 1 < q < 13]
-fx = L+(R-L)*.585
-b += [f'<path d="M{fx-9} 238 V{B+13} Q{fx-9} {B+3} {fx} {B+3} Q{fx+9} {B+3} {fx+9} {B+13} V238 Z" fill="#f0cba8" stroke="{INK}" stroke-width="1.6"/>', arrow(fx, 100, L+(R-L)/2+9, 100, RED, 2.4, 8), line(fx, 92, fx, B-2, RED, 1.6, 'stroke-dasharray="4 4"')]
-b += [person('oliver', 536, 226, 1, -1, 12), person('alice', 586, 226, 1, -1, 34)]
-save('play-still.svg', W, H, b, 'A line of twelve centimetres with dots over the halves, thirds and so on. A ruler lies across it, and a finger stands on the line. An arrow goes from the finger to the nearest dot above the ruler')
+def shower(t, num):
+    s = Sheet(700, 380)
+    names = [(F(1, q), f'1/{q}') for q in (2, 3, 4, 5)]
+    p = graph(s, 80, 320, 580, 270, (-.02, 1.02), (-.02, 1.04), [0, (F(1, 3), '1/3'), (F(1, 2), '1/2'), (F(2, 3), '2/3'), 1], [0, *names, 1], num, (t['time'], t['height']))
+    for x in fractions(60):
+        q = x.denominator
+        s.dot(*p(x, F(1, q)), BLUE, 5.5 if q < 6 else 3.4 if q < 12 else 2.2)
+    return s
+
+
+def bet(t, num):
+    s = Sheet(700, 360)
+    p = graph(s, 80, 300, 580, 240, (.55, .86), (-.01, .36), [(F(3, 5), '3/5'), (F(2, 3), '2/3'), (HALF_ROOT, num(.7071, 4)), (F(3, 4), '3/4'), (F(4, 5), '4/5')], [0, (F(1, 5), '1/5'), (F(1, 4), '1/4'), (F(1, 3), '1/3')], num, (t['time'], t['height']))
+    a, b = p(HALF_ROOT - .04, 0)[0], p(HALF_ROOT + .04, 0)[0]
+    s.rect(a, 60, b - a, 240, BLUE, opacity=.16)
+    s.rect(80, p(0, F(1, 5))[1], 580, 300 - p(0, F(1, 5))[1], ORANGE, opacity=.16)
+    s.text((a + b) / 2, 50, t['window'], size=15)
+    for x in fractions(60):
+        q = x.denominator
+        if .55 < x < .86 and q > 2:
+            s.dot(*p(x, F(1, q)), INK if q <= 5 else BLUE, 6 if q < 6 else 3.6 if q < 12 else 2.4)
+    s.dot(*p(HALF_ROOT, 0), ORANGE, 6.5)
+    return s
+
+
+def two(t, num):
+    s = Sheet(700, 320)
+    p = graph(s, 66, 250, 290, 190, (-1, .06), (229, 251), [(-1, '1'), (-.5, num(.5)), (0, '0')], (230, 240, 250), num, (t['noon'], t['level']))
+    s.line(*p(-1, 250), *p(0, 240), ORANGE, 1.6)
+    s.line(*p(-1, 230), *p(0, 240), ORANGE, 1.6)
+    s.curve([p(-1 / u, 240 + 10 / u * sin(pi * u)) for u in (1 + k / 20 for k in range(20 * 40))], BLUE, 2)
+    s.dot(*p(0, 240), INK, 6)
+    s.text(211, 32, t['calm'], bold=True)
+    q = graph(s, 420, 250, 250, 190, (-3, 3), (-4, 4), (-2, 0, 2), (-3, 0, 3), num, ('t', ''))
+    s.line(*q(0, -4), *q(0, 4), GREY, 1.4, '5 4')
+    s.line(*q(-3, 0), *q(3, 0), GREY, 1.2)
+    for sign in (-1, 1):
+        s.curve([q(sign * (.25 * 12 ** (k / 50)), sign / (.25 * 12 ** (k / 50))) for k in range(51)], BLUE, 3)
+    s.text(545, 32, t['two'], bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'], w=208)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (machine, leaning, shower, bet, two, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
