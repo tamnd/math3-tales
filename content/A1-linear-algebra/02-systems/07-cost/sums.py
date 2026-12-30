@@ -75,6 +75,7 @@ if __name__ == '__main__':
     assert 20 * 19 / MINUTE == 38 and 80.5 + 38 < 161
     # a second pile, and a street
     assert again(20) == 780 and again(20) / MINUTE == 78
+    assert first(20) - 380 == 5130 and 5130 + 380 + 400 == 5910 and 190 * 2 == 380
     assert street(100000) == 799993
     days = total(100000) / 1e9 / 86400
     assert 7.7 < days < 7.8

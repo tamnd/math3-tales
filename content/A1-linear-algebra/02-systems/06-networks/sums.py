@@ -4,8 +4,6 @@ from fractions import Fraction as F
 CITY = [[1, 1, 0], [1, 0, -1], [0, 1, 1]]  # A, B, C; x goes from A to B, y from A to C, z from B to C
 GATES = (100, 40, 60)
 RING = (1, -1, 1)
-LAMPS = [[1, -1, -1], [2, 2, 0], [0, 2, -4]]
-VOLTS = (0, 10, 0)
 
 
 def times(m, x):
@@ -53,8 +51,6 @@ if __name__ == '__main__':
     assert [t for t in range(-100, 200) if min(flow(t)) >= 0] == list(range(61))
     # pipes minus junctions plus one ring
     assert 3 - 3 + 1 == 1 == 3 - len(places)
-    # the lamps
-    assert times(LAMPS, (3, 2, 1)) == VOLTS and len(stairs(LAMPS)[1]) == 3
     # think about it: the pipe with 80 and 35, then the square with two diagonals' worth of rings
     assert 80 - 35 == 45
     assert flow(-10) == (30, 70, -10)

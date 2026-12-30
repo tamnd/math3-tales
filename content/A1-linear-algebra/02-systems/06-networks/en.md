@@ -9,13 +9,13 @@ So he had sent for the water engineer. She was a woman with rubber boots and a m
 
 ![Figure 1. The engineer's map. The numbers are pails of water per minute. The pipe z runs below the mayor's bed.](figs/01-en.svg)
 
-All the water came in at the square $A$, $100$ pails per minute. At the square $B$ the houses took $40$ pails, and at the square $C$ they took $60$. Between the squares there were three pipes, deep under the street. How much ran through each of them, nobody had written down. The builder had been in a hurry, and he had put the street on top.
+All the water came in at the square $A$, $100$ pails per minute. At the square $B$ the houses took $40$ pails, and at the square $C$ they took $60$. The places where water comes in or goes out are the **gates** of the city. Between the squares there were three pipes, deep under the street. How much ran through each of them, nobody had written down. The builder had been in a hurry, and he had put the street on top.
 
 ## A hundred ducks
 
 "We shall look," said Oliver.
 
-From the toy shop he fetched a hundred wooden ducks, and at $A$ he let them all into the pipe, in good order, one minute long. A little later forty ducks came out at $B$ and sixty at $C$. They were wet and cheerful. Oliver counted them two times and wrote down everything he had learned, and it was exactly what the engineer had told him before.
+From the toy shop he fetched a hundred wooden ducks, and at $A$ he let them all into the pipe, in good order, one minute long. A little later forty ducks came out at $B$ and sixty at $C$. Oliver counted them two times and wrote down everything he had learned, and it was exactly what the engineer had told him before.
 
 ::: {.verse}
 **The Hundred Ducks**
@@ -23,12 +23,12 @@ From the toy shop he fetched a hundred wooden ducks, and at $A$ he let them all 
 | A hundred ducks went underground.
 |     Not one was heard to quack.
 | At $B$, two score of them were found.
-|     At $C$ the rest came back.
+|     At $C$, the rest of the pack.
 |
 | "And by which pipe," asked Oliver,
 |     "Did each of you come through?"
 | The ducks were wet. They did not stir.
-|     They said not even "Moo!"
+|     They dripped, as wet ducks do.
 |
 | Who enters here and who goes out
 |     Is all the gates can say.
@@ -38,7 +38,7 @@ From the toy shop he fetched a hundred wooden ducks, and at $A$ he let them all 
 
 But the ducks had shown one thing. None was lost on the way, and none was added. What runs into a square must also run out of it, for a square is only a place where pipes meet and it cannot keep any water. This is called **conservation**, and a place where pipes meet is called a **node**.
 
-So each square gives an equation. Let $x$ be the flow from $A$ to $B$, $y$ the flow from $A$ to $C$, and $z$ the flow from $B$ to $C$, that is, under the bed.
+So each square gives an equation. Nobody knows in which direction the water runs in the three pipes. We simply choose the arrows, and a minus sign will tell us if one of them points the wrong way. Let $x$ be the flow from $A$ to $B$, $y$ the flow from $A$ to $C$, and $z$ the flow from $B$ to $C$, that is, under the bed.
 
 | Square | Runs in | Runs out | Equation |
 |---|---:|---:|---|
@@ -62,7 +62,7 @@ $$x=40+t,\qquad y=60-t,\qquad z=t.$$
 
 This is a pity for the mayor. His pipe is the very one that may be chosen.
 
-If the numbers do not fit, elimination notices that too. Suppose that only $55$ pails were counted at $C$. Then $B$ and $C$ together give $x+y=95$, and $A$ gives $x+y=100$. The last row is $0=-5$, and there is no solution. No arrangement of the water can explain these numbers. Somewhere five pails per minute are running away, and the engineer puts on her boots.
+If the numbers do not fit, elimination notices that too. Suppose that only $55$ pails were counted at $C$. Then $B$ and $C$ together give $x+y=95$, and $A$ gives $x+y=100$. The last row is $0=-5$, and there is no solution. No arrangement of the water can explain these numbers. Either five pails per minute are running away somewhere, or somebody has counted wrongly.
 
 ## Water that goes round
 
@@ -80,21 +80,21 @@ What is the difference between the first map and the second one? She subtracted,
 
 $$\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}40\\60\\0\end{pmatrix}+t\begin{pmatrix}1\\-1\\1\end{pmatrix}$$
 
-The first column is one possible map. The second column is a solution of the homogeneous system, in which nothing comes in and nothing goes out. Here the walk that ends where it began has become a pipe. Water in a ring enters each square and leaves it again, so no square complains, and at the gates nothing is seen of it.
+The first column is one possible map. The second column is a solution of the homogeneous system, in which nothing comes in and nothing goes out. Here the walk that ends where it began has become a pipe. Water in a ring enters each square and leaves it again, so at the gates nothing is seen of it.
 
-This is true for each network. In each closed ring of pipes one flow may be chosen, as long as nobody looks inside. If the network hangs together, there are as many independent rings as there are pipes, minus the nodes, plus one. Here this is $3-3+1=1$. In a network without rings, such as a tree, nothing is free, and the numbers at the gates tell you everything.
+How many flows are free in a larger network? Suppose that it hangs together, and build it pipe by pipe. First take pipes that join all the nodes without any ring, like the branches of a tree. The first pipe joins two nodes, and each further pipe brings one new node, so with $k$ nodes this takes $k-1$ pipes. In a tree nothing is free: the node at the end of a branch has only one pipe, so its flow is known, and then the next pipe is known, and so on. Now add the other pipes. Each of them joins two nodes that are connected already. So it closes a new ring, and it brings one free flow. The number of free flows is therefore the number of pipes, minus the nodes, plus one. Here this is $3-3+1=1$.
 
 ![Figure 4. The second map minus the first map. Only a ring of 25 pails remains.](figs/04-en.svg)
 
 ## The hum in the night
 
-If all the pipes had flaps, so that water could run only in the direction of the arrows, then no flow could be negative. From $y=60-t$ it would follow that $t$ is at most $60$, and the mayor would at least have a limit: between $0$ and $60$ pails. But the city had no flaps. It had been a question of flaps or a brass band.
+If all the pipes had flaps, so that water could run only in the direction of the arrows, then no flow could be negative. From $y=60-t$ it would follow that $t$ is at most $60$, and the mayor would at least have a limit: between $0$ and $60$ pails. But the city had no flaps. There had been money for flaps or for a brass band, and the city had a brass band.
 
 So they needed one more measurement. The mayor offered his best water meter and wanted to screw it to the gate at $C$, where it was easy to reach. The engineer shook her head. A meter at a gate would only say $60$ once more. It must sit on a pipe of the ring. Then it does not matter which one, for $t$ occurs in all three of them, and from one flow the two others follow.
 
 ![Figure 5. A meter at a gate repeats a known number. A meter on any pipe of the ring gives all the flows.](figs/05-en.svg)
 
-They opened the street at the pipe $x$, which had the fewest flower beds above it, and waited for the night. At eleven o'clock the hum began. The meter showed $115$.
+They opened the street at the pipe $x$, which had the fewest flower beds above it, and waited for the night. At eleven o'clock the hum began. At the gates nothing had changed, for the houses still took $40$ and $60$ pails. But the meter showed $115$.
 
 "It is broken," said Oliver. "Only a hundred come into the whole city."
 
@@ -106,13 +106,7 @@ Then the engineer remembered an old pump in the pipe $z$, exactly under the bed.
 
 ## The same law in a wire
 
-Electric current obeys the law of the ducks as well. What runs into a node of wires runs out again. Take a battery of $10$ volts and three lamps. The current $i_1$ goes through the first lamp and then divides into $i_2$ and $i_3$. The node says $i_1=i_2+i_3$, and again something is free.
-
-But a wire has a second law. The push that drives the current is called **voltage**. In a lamp some of it is used up, and the amount is resistance times current. Now follow a closed ring: what the battery gives must be used up on the way, no more and no less. With resistances of $2$, $2$ and $4$ ohms, the ring through the battery gives $2i_1+2i_2=10$. The ring of the second and third lamp has no battery. Both lamps lie between the same two points, so they use up the same: $2i_2=4i_3$.
-
-Three equations, three pivots, one answer: $i_1=3$, $i_2=2$, $i_3=1$ ampere. The law of the ring replaces the meter.
-
-![Figure 7. The currents 3, 2 and 1. Each ring gives one more equation.](figs/07-en.svg)
+Electric current obeys the law of the ducks as well. What runs into a node of wires runs out again, and so each closed ring of wires has a free flow. But a wire has a second law. The push that drives the current is called **voltage**. Follow a closed ring: what a battery gives there is used up in the lamps on the way, no more and no less. This is one more equation for each ring. If we know the battery and the lamps, nothing remains free, and we can calculate the currents without a meter.
 
 | Network | What runs | What the node says |
 |---|---|---|
@@ -123,7 +117,7 @@ Three equations, three pivots, one answer: $i_1=3$, $i_2=2$, $i_3=1$ ampere. The
 
 ## The road so far
 
-![Figure 8. From the ducks to a single measurement.](figs/08-en.svg)
+![Figure 7. From the map to a single measurement.](figs/07-en.svg)
 
 ::: {.verse}
 **The Ring**
@@ -131,12 +125,12 @@ Three equations, three pivots, one answer: $i_1=3$, $i_2=2$, $i_3=1$ ampere. The
 | Whatever enters leaves again.
 |     This law is good for towns,
 | For water, motor cars and men,
-|     For kings without their crowns.
+|     For acrobats and clowns.
 |
 | But add a little round the ring,
 |     And nobody will know.
 | The gates report the selfsame thing,
-|     However fast you go.
+|     However great the flow.
 |
 | One meter in the ring, no more,
 |     And every pipe is known.
@@ -144,17 +138,17 @@ Three equations, three pivots, one answer: $i_1=3$, $i_2=2$, $i_3=1$ ampere. The
 |     Repeats what you were shown.
 :::
 
-So the mayor had his answer. By day the water runs as it likes, and one look at the meter tells how. At night it was $75$ pails per minute, and the permission was his own, for he had ordered the parade. The pump was switched off. The next morning he complained that he had not slept at all, because it was so quiet.
+So the mayor had his answer. By day the water runs as it likes, and one look at the meter tells how. At night it was $75$ pails per minute, and the permission was his own, for he had ordered the parade. The pump was switched off, and the next morning he complained that it had been too quiet to sleep.
 
-The engineer rolled up her map. It was only a small one, she said, for visitors. The map of the whole country hung in her office. It had a hundred thousand pipes and very nearly as many equations. Alice had needed two steps for three pipes. How long does one need for a hundred thousand?
+The engineer rolled up her map. It was only a small one, she said, for visitors. The map of the whole country hung in her office. It had a hundred thousand pipes and very nearly as many equations. Alice had taken away a row two times for three pipes. How long does one need for a hundred thousand?
 
 ## The mathematical secret
 
 > **Conservation.** At each node of a network, the sum of the flows in equals the sum of the flows out. This gives one linear equation for each node.
 >
-> **Dependence.** In a connected network the equations of all the nodes together say one thing twice. With $k$ nodes the rank is $k-1$. If the total inflow and the total outflow differ, there is no solution.
+> **Dependence.** In a connected network the equations of all the nodes together say one thing twice. With $k$ nodes the rank is $k-1$, for of the $p$ unknowns only $p-k+1$ are free. If the total inflow and the total outflow differ, there is no solution.
 >
-> **Free flows.** With $p$ pipes and $k$ nodes there are $p-k+1$ free unknowns, one for each independent ring. The general solution is
+> **Free flows.** With $p$ pipes and $k$ nodes there are $p-k+1$ free unknowns, one for each pipe that closes a new ring. The general solution is
 >
 > $$\text{one possible flow}+\text{flows in rings}.$$
 >
@@ -168,7 +162,7 @@ The pipes are the unknowns, and the nodes are the equations. "Connected" means t
 |---|---|---|
 | Conservation at a node | As many ducks out as in | Make an equation from a map |
 | One equation too many | Two squares watched, and the third one is known | Not take a repetition for news |
-| $0=-5$ | 100 pails in and only 95 out | Find a leak without digging |
+| $0=-5$ | 100 pails in and only 95 out | Notice a leak, or a wrong count, without digging |
 | Free flow | Water that runs in a ring | Know what cannot be seen from outside |
 | Negative flow | An arrow the wrong way round | Read a direction from a sign |
 | A useful measurement | The meter on a pipe of the ring | Open the street in the right place |

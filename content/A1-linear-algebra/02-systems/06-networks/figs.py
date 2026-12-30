@@ -1,13 +1,13 @@
-"""The eight pictures of A1 2.6, drawn from the flows in the city."""
+"""The seven pictures of A1 2.6, drawn from the flows in the city."""
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import GATES, RING, flow
 
 GREEN = '#4c8a5a'
 TEXT = {
     'en': dict(
-        bed="the mayor's bed", unknown='?', houses='houses', on='on to C', come='from A', square='square B', meter='meter', new='tells us t', old='repeats 60',
-        minus='minus', night='15 pails go round', battery='10 volts', lamp=['2 ohms', '2 ohms', '4 ohms'], amp='ampere', node='node',
-        road=[('A map', 'nodes and pipes'), ('In = out', 'one equation per node'), ('0 = 0', 'one is a repetition'),
+        bed="the mayor's bed", unknown='?', houses='houses', on='on to C', come='from A', square='square B', meter='meter', new='tells us t', old='only repeats 60',
+        minus='minus', night='15 pails go round',
+        road=[('A map', 'nodes and pipes'), ('In = out', 'one equation per node'), ('0 = 0', 'one equation too many'),
               ('A ring', 'one free flow'), ('A minus sign', 'against the arrow'), ('One meter', 'on the ring')],
         titles=['Three squares A, B, C joined by three pipes; 100 pails come in at A, 40 leave at B and 60 at C; a bed stands above the pipe z',
                 'The square B: x comes in from A, 40 go to the houses, z goes on to C',
@@ -15,12 +15,11 @@ TEXT = {
                 'The second map minus the first map leaves a ring of 25 pails from A to B to C and back to A',
                 'A meter at the gate of C and a meter on the pipe x',
                 'The night map: 115 in x, 75 in z, and 15 in y against its arrow',
-                'A battery and three lamps: 3 amperes divide into 2 and 1',
                 'Six boxes from a map to one meter on the ring']),
     'vi': dict(
-        bed='giường thị trưởng', unknown='?', houses='các nhà', on='sang C', come='từ A', square='quảng trường B', meter='đồng hồ', new='cho biết t', old='nhắc lại 60',
-        minus='trừ', night='15 thùng chạy vòng quanh', battery='10 vôn', lamp=['2 ôm', '2 ôm', '4 ôm'], amp='ampe', node='nút',
-        road=[('Bản đồ', 'gồm nút và ống'), ('Vào = ra', 'mỗi nút một phương trình'), ('0 = 0', 'một điều nhắc lại'),
+        bed='giường thị trưởng', unknown='?', houses='các nhà', on='sang C', come='từ A', square='quảng trường B', meter='đồng hồ', new='cho biết t', old='chỉ báo lại số 60',
+        minus='trừ', night='15 thùng chạy vòng quanh',
+        road=[('Bản đồ', 'gồm nút và ống'), ('Vào = ra', 'mỗi nút một phương trình'), ('0 = 0', 'một phương trình thừa'),
               ('Vòng kín', 'một lưu lượng tự do'), ('Dấu trừ', 'chảy ngược mũi tên'), ('Một đồng hồ', 'trên vòng kín')],
         titles=['Ba quảng trường A, B, C nối nhau bằng ba ống; 100 thùng vào ở A, 40 thùng ra ở B, 60 thùng ra ở C; chiếc giường nằm trên ống z',
                 'Quảng trường B: x thùng từ A đến, 40 thùng cho các nhà, z thùng chảy tiếp sang C',
@@ -28,7 +27,6 @@ TEXT = {
                 'Bản đồ thứ hai trừ bản đồ thứ nhất còn lại một vòng 25 thùng từ A đến B, đến C rồi về A',
                 'Một đồng hồ ở cổng C và một đồng hồ trên ống x',
                 'Bản đồ ban đêm: ống x 115, ống z 75, ống y 15 thùng chảy ngược mũi tên',
-                'Một bộ pin và ba bóng đèn: 3 ampe chia thành 2 và 1',
                 'Sáu ô từ tấm bản đồ đến một đồng hồ trên vòng kín']),
 }
 
@@ -42,7 +40,7 @@ def pipe(s, a, b, colour=BLUE, width=4, dash='', back=False, room=24):
     s.arrow(a[0] + room * u, a[1] + room * v, b[0] - room * u, b[1] - room * v, colour, width, dash, head=5 + 2 * width)
 
 
-def city(s, cx, cy, k=1., words=('x', 'y', 'z'), gates=True, back=(), dry=(), colour=BLUE, size=17):
+def city(s, cx, cy, k=1., words=('x', 'y', 'z'), gates=True, back=(), dry=(), colour=BLUE, size=17, low=26):
     """The map: A on the left, B at the top right, C at the bottom right. It returns the places of the nodes."""
     a, b, c = (cx - 130 * k, cy), (cx + 70 * k, cy - 95 * k), (cx + 70 * k, cy + 95 * k)
     r = 13 + 5 * k
@@ -60,7 +58,7 @@ def city(s, cx, cy, k=1., words=('x', 'y', 'z'), gates=True, back=(), dry=(), co
         s.arrow(c[0] + r + 4, c[1], c[0] + r + 48 * k, c[1], GREEN, 3)
         s.text(a[0] - r - 26 * k, a[1] - 12, GATES[0], colour=GREEN, bold=True, size=size - 1)
         s.text(b[0] + r + 24 * k, b[1] - 12, GATES[1], colour=GREEN, bold=True, size=size - 1)
-        s.text(c[0] + r + 24 * k, c[1] + 26, GATES[2], colour=GREEN, bold=True, size=size - 1)
+        s.text(c[0] + r + 24 * k, c[1] + low, GATES[2], colour=GREEN, bold=True, size=size - 1)
     for name, (x, y) in zip('ABC', (a, b, c), strict=True):
         s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')
         s.text(x, y + 6, name, bold=True)
@@ -129,12 +127,12 @@ def ring(t, num):
 
 def meters(t, num):
     s = Sheet(700, 310)
-    a, b, c = city(s, 340, 145, 1.1)
+    a, b, c = city(s, 340, 140, 1.1, low=40)
     x, y = a[0] + .68 * (b[0] - a[0]), a[1] + .68 * (b[1] - a[1])
     meter(s, x, y, GREEN)
     s.text(x - 24, y - 24, t['new'], bold=True, at='end')
-    meter(s, c[0] + 108, c[1], ORANGE)
-    s.text(c[0] + 134, c[1] + 6, t['old'], bold=True, at='start')
+    meter(s, c[0] + 43, c[1], ORANGE)
+    s.text(c[0] + 84, c[1] + 6, t['old'], bold=True, at='start')
     return s
 
 
@@ -148,40 +146,13 @@ def night(t, num):
     return s
 
 
-def lamp(s, x, y, word, side):
-    s.add(f'<circle cx="{x}" cy="{y}" r="17" fill="#ffe9a8" stroke="{INK}" stroke-width="2"/>')
-    s.path(f'M{x - 12} {y - 12}l24 24M{x + 12} {y - 12}l-24 24', stroke=INK, width=1.5)
-    s.text(x + (26 if side == 'start' else 0), y + (5 if side == 'start' else -28), word, at=side, size=15)
-
-
-def circuit(t, num):
-    s = Sheet(700, 310)
-    s.path('M150 170V60H540V250H150V198M370 60V250', stroke=INK, width=2.5)
-    s.line(126, 170, 174, 170, INK, 3)
-    s.line(136, 182, 164, 182, INK, 6)
-    s.line(150, 182, 150, 200, INK, 2.5)
-    s.text(116, 184, t['battery'], at='end', size=15)
-    lamp(s, 260, 60, t['lamp'][0], 'middle')
-    lamp(s, 370, 155, t['lamp'][1], 'start')
-    lamp(s, 540, 155, t['lamp'][2], 'start')
-    s.dot(370, 60, INK, 6)
-    s.text(370, 42, t['node'], size=15)
-    for x1, y1, x2, y2, word, tx, ty in ((300, 60, 340, 60, '3', 322, 48), (370, 84, 370, 122, '2', 390, 108), (430, 60, 480, 60, '1', 455, 48)):
-        s.arrow(x1, y1, x2, y2, BLUE, 5, head=13)
-        s.text(tx, ty, word, colour=BLUE, bold=True, size=18)
-    for cx, cy, word in ((255, 160, '2·3 + 2·2 = 10'), (455, 200, '2·2 = 4·1')):
-        s.text(cx, cy + 5, word, bold=True, size=15)
-    s.text(345, 290, f"1, 2, 3: {t['amp']}", colour=BLUE, size=15)
-    return s
-
-
 def way(t, num):
     s = Sheet(700, 215)
     s.road(t['road'])
     return s
 
 
-PICTURES = [plan, one_node, three_maps, ring, meters, night, circuit, way]
+PICTURES = [plan, one_node, three_maps, ring, meters, night, way]
 
 
 def draw(lang, t, num):
