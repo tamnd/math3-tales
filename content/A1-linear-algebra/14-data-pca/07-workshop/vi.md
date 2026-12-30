@@ -3,15 +3,15 @@ title: Mùa hè của những mũi tên
 form: 2
 ---
 
-Cuốn sổ của cô bé Alice chỉ còn đúng một trang trắng, mà cả mùa hè thì muốn chen vào đấy. Oliver bảo để cậu viết cho, cậu viết chữ nhỏ lắm. Giáo sư Abel thì nói rằng muốn vẽ bản đồ một nơi nào, trước hết phải đi lại nơi ấy một lượt đã. Rồi ông bảo hai bạn xuống bếp.
+Cuốn sổ của Alice chỉ còn đúng một trang trắng, mà cả mùa hè thì muốn chen vào đấy. Oliver bảo để cậu viết cho, cậu viết chữ nhỏ lắm. Giáo sư Abel thì nói rằng muốn vẽ bản đồ một nơi nào, trước hết phải đi lại nơi ấy một lượt đã. Rồi ông bảo hai bạn xuống bếp.
 
-Vậy nên hôm nay có một buổi sáng với ba thí nghiệm, một buổi chiều với tám câu đố, và một buổi tối ở bến thuyền cũ, nơi mùa hè đã bắt đầu.
+Vậy là hôm nay sáng làm ba thí nghiệm, chiều giải tám câu đố, tối ra bến thuyền cũ, nơi mùa hè đã bắt đầu.
 
 ## Phòng thí nghiệm
 
 ### Đường thẳng nhìn được nhiều nhất
 
-Trên đường thẳng nào thì bóng của năm chiếc lá bí nằm cách xa nhau nhất? Ở truyện 14.3, Alice đã tìm ra bằng một chiếc thước. Bây giờ đến lượt bạn. Chỉ có một điều phải giữ: hãy đoán góc trước đã. Đoán xong thì xoay đường thẳng, và khi nào vừa ý thì bấm nút "Tôi chọn đường này".
+Trên đường thẳng nào thì bóng của năm chiếc lá bí nằm cách xa nhau nhất? Ở truyện 14.3, Alice đã tìm ra bằng một chiếc thước. Bây giờ đến lượt bạn. Luật chơi chỉ có một: phải đoán góc trước đã. Đoán xong thì xoay đường thẳng, và khi nào vừa ý thì bấm nút "Tôi chọn đường này".
 
 ::: {.play #widest-shadow}
 ![Hình 1. Đường thẳng đang ở góc 20°. Mỗi đoạn nét đứt đi từ một chiếc lá tới bóng của lá. Các chấm bên dưới là những góc đã có người thử.](figs/01-vi.svg)
@@ -21,18 +21,18 @@ Trên đường thẳng nào thì bóng của năm chiếc lá bí nằm cách x
 
 Hãy nhìn các chấm ở gần đỉnh dốc. Từ 40° đến 50°, phương sai lúc nào cũng trên $8{,}9$, mà lớn nhất cũng chỉ là $9$. Lệch khỏi đường tốt nhất vài độ thì hầu như chẳng mất gì.
 
-Bây giờ hãy bấm nút "Cho bút lỡ tay". Chiều rộng của lá 3 thành $14$ chứ không còn là $4$, mọi số khác giữ nguyên. Ở góc 45°, phương sai là $19$, nhưng đường tốt nhất đã dời xuống góc 11°, nơi phương sai là $25{,}8$. Đường thẳng ấy giờ chỉ gần thẳng vào chiếc lá bị ghi sai và chẳng nói được mấy về bốn lá kia. Phương sai làm bằng các bình phương, nên một điểm nằm tít ngoài xa có thể nặng hơn cả bốn điểm ở gần. Bởi vậy hãy xem các điểm trước rồi hẵng tin mũi tên.
+Bây giờ hãy bấm nút "Thử lỡ bút". Chiều rộng của lá 3 thành $14$ chứ không còn là $4$, mọi số khác giữ nguyên. Ở góc 45°, phương sai là $19$, nhưng đường tốt nhất đã dời xuống góc 11°, nơi phương sai là $25{,}8$. Đường thẳng ấy giờ gần như trỏ thẳng vào chiếc lá bị ghi sai và chẳng nói được mấy về bốn lá kia. Phương sai làm bằng các bình phương, nên một điểm nằm tít ngoài xa có thể nặng hơn cả bốn điểm ở gần. Bởi vậy hãy xem các điểm trước rồi hẵng tin mũi tên.
 
-Nếu làm trên giấy, bạn có thể so kết quả của mình với các phương sai sau:
+Làm trên giấy cũng được. Hãy dời lá 3 từ $(4;5)$ sang $(14;5)$. Chiều rộng trung bình bây giờ là $6$, nên phải đặt thước đi qua $(6;5)$. Đây là phương sai của cả hai bảng số, để bạn so với kết quả của mình:
 
 | Góc của đường thẳng | 0° | 11° | 20° | 45° | 70° | 90° | 135° |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Năm chiếc lá | 5 | 6,50 | 7,57 | 9 | 7,57 | 5 | 1 |
-| Khi bút lỡ tay | 25 | 25,77 | 25,23 | 19 | 9,91 | 5 | 11 |
+| Khi lỡ bút | 25 | 25,77 | 25,23 | 19 | 9,91 | 5 | 11 |
 
 ### Ngăn kéo tự xếp
 
-Thí nghiệm này cần một ngăn kéo nhà bếp, một chiếc thước và giấy kẻ ô. Hãy lấy ra ba chiếc thìa cà phê, ba chiếc thìa canh và ba con dao ăn. Đo chiều dài từng chiếc, rồi đo chiều rộng ở chỗ rộng nhất. Bảng của chúng tôi toàn số chẵn chặn, trung bình là $19$ và $3$. Bảng của bạn chắc sẽ không ngoan như thế.
+Thí nghiệm này cần một ngăn kéo nhà bếp, một chiếc thước và giấy kẻ ô. Hãy lấy ra ba chiếc thìa cà phê, ba chiếc thìa canh và ba con dao ăn. Đo chiều dài từng chiếc, rồi đo chiều rộng ở chỗ rộng nhất. Bảng của chúng tôi toàn số tròn trịa, trung bình là $19$ và $3$. Bảng của bạn chắc sẽ không ngoan như thế.
 
 | | Thìa cà phê | Thìa canh | Dao ăn |
 |---|:---:|:---:|:---:|
@@ -45,11 +45,11 @@ Trừ đi trung bình, vẽ chín điểm, rồi tìm hai phương chính. Nhưn
 
 Phương thứ nhất nằm gần như dọc theo chiều dài và giữ 96 phần trăm tổng phương sai. Theo phương này, thìa cà phê đứng hẳn ra một bên. Nhưng từ chiếc thìa canh cuối cùng đến con dao đầu tiên thì chẳng xa hơn là mấy so với khoảng cách giữa hai chiếc thìa canh. Phương thứ hai nằm gần như dọc theo chiều rộng và chỉ giữ 4 phần trăm. Theo phương này, thìa canh đứng hẳn ra một bên, còn thìa cà phê lại ở sát dao. Muốn thấy đủ ba đống thì phải có cả hai con số.
 
-Nếu là bạn, bạn sẽ xếp ngay theo chiều rộng, vì bạn biết con dao là gì. Phương pháp này thì không biết. Nó đi tìm những chênh lệch lớn, chứ không nói được chênh lệch nào khiến con dao là con dao.
+Nếu là bạn, bạn sẽ xếp ngay theo chiều rộng, vì bạn biết con dao là gì. Phương pháp này thì không biết. Phương pháp ấy đi tìm những chênh lệch lớn, chứ không nói được chênh lệch nào mới làm nên con dao.
 
 Dưới đáy ngăn kéo còn một chiếc nĩa dài $20$ xen-ti-mét, rộng $2{,}5$ xen-ti-mét. Hãy giữ nguyên các trung bình cũ và hai mũi tên cũ. Chiếc nĩa có hai tọa độ là $1{,}0$ và $-0{,}4$. Theo số thứ nhất, chiếc nĩa đứng giữa đám thìa canh. Theo số thứ hai, chiếc nĩa lại đứng giữa đám thìa cà phê. Trên bản đồ có đủ hai phương thì chiếc nĩa đứng riêng một mình.
 
-Nếu ai đó ghi chiều rộng bằng mi-li-mét, mọi chênh lệch về chiều rộng sẽ lớn gấp mười. Khi ấy phương thứ nhất nằm gần như dọc theo chiều rộng, và các đống đồ đổi chỗ. Hãy thử xem, rồi hẵng cất thìa vào ngăn kéo.
+Nếu ai đó ghi chiều rộng bằng mi-li-mét, mọi chênh lệch về chiều rộng sẽ lớn gấp mười. Khi ấy phương thứ nhất nằm gần như dọc theo chiều rộng. Tọa độ thứ nhất bây giờ vào khoảng $1$ với thìa cà phê, $10$ với thìa canh và $-10$ với dao ăn, nên chỉ một con số ấy đã chia được ba đống. Ngăn kéo thì vẫn thế. Người chọn đơn vị đã quyết định chênh lệch nào là đáng kể. Hãy thử xem, rồi hẵng cất thìa vào ngăn kéo.
 
 ### Chiếc bánh cho một nghìn khách
 
@@ -63,9 +63,9 @@ Người khách thứ nhất lấy một phần hai mươi chiếc bánh. Ngư�
 
 ![Hình 3. Phần bánh đã hết. Nếu các miếng nhỏ dần thì 59 người lấy hết 95 phần trăm. Nếu các miếng bằng nhau thì phải tới 950 người.](figs/03-vi.svg)
 
-Chiếc bánh là tổng phương sai, mỗi người khách là một phương chính, miếng bánh là tỉ lệ của phương ấy. Vậy trong một nghìn phương, chỉ 59 phương đã giữ được 95 phần trăm. Dù có một triệu người xếp hàng thì vẫn là 59, vì những miếng cuối nhỏ quá, chẳng đáng kể. Một đám mây có thể ở trong một không gian rất nhiều chiều mà vẫn nằm sát một phẳng chỉ có ít hướng.
+Chiếc bánh là tổng phương sai, mỗi người khách là một phương chính, miếng bánh là tỉ lệ của phương ấy. Vậy trong một nghìn phương, chỉ 59 phương đã giữ được 95 phần trăm. Dù có một triệu người xếp hàng thì vẫn là 59, vì những miếng cuối nhỏ quá, chẳng đáng kể. Một đám mây có thể ở trong một không gian rất nhiều chiều mà vẫn nằm sát một $k$-phẳng với $k$ nhỏ.
 
-Nhưng nếu cắt bánh thành một nghìn miếng bằng nhau thì 95 phần trăm là 950 miếng. Đó lại là vòng tròn ở truyện 14.3, chỉ khác là có một nghìn hướng chứ không phải hai. Chẳng hướng nào hơn hướng nào, và không tấm bản đồ nhỏ nào tốt cả. Vì vậy hãy viết hết các tỉ lệ ra trước khi quyết định giữ lại bao nhiêu phương. Ở những bảng số có thật, các tỉ lệ có thể giảm nhanh hơn hoặc chậm hơn chiếc bánh này. Con số 59 chỉ đúng với chiếc bánh này thôi.
+Nhưng nếu cắt bánh thành một nghìn miếng bằng nhau thì 95 phần trăm là 950 miếng. Đó lại là vòng tròn ở truyện 14.3, chỉ khác là có một nghìn phương chứ không phải hai. Chẳng phương nào hơn phương nào, và không tấm bản đồ nhỏ nào tốt cả. Vì vậy hãy viết hết các tỉ lệ ra trước khi quyết định giữ lại bao nhiêu phương. Ở những bảng số có thật, các tỉ lệ có thể giảm nhanh hơn hoặc chậm hơn chiếc bánh này. Con số 59 chỉ đúng với chiếc bánh này thôi.
 
 ## Câu đố
 
@@ -91,7 +91,7 @@ Nhưng nếu cắt bánh thành một nghìn miếng bằng nhau thì 95 phần 
 
 5. Phương thứ nhất giữ 80 phần trăm, hai phương giữ 90 phần trăm. Có rất nhiều tấm bản đồ như thế. Phương thứ hai có thể là bất cứ phương nào vuông góc với phương thứ nhất, vì phương nào trong số ấy cũng có phương sai $1$. Các tấm bản đồ này đều mất đi bằng nhau.
 
-6. Ở đây có hai kiểu chênh lệch trộn vào nhau. Trong cùng một loài, bông to thì đài vừa dài hơn vừa rộng hơn. Giữa các loài thì ngược lại: đài của setosa ngắn hơn đài của hai loài kia, nhưng lại rộng hơn. Hiệp phương sai của cả khu vườn cộng cả hai kiểu ấy, và kiểu thứ hai thắng sát nút. Trước khi nói đến xu hướng, phải nói rõ là xu hướng của những bông hoa nào.
+6. Ở đây có hai kiểu chênh lệch trộn vào nhau. Trong cùng một loài, bông to thì lá đài vừa dài hơn vừa rộng hơn. Giữa các loài thì ngược lại: lá đài của setosa ngắn hơn lá đài của hai loài kia, nhưng lại rộng hơn. Hiệp phương sai của cả khu vườn cộng cả hai kiểu ấy, và kiểu thứ hai thắng sát nút. Trước khi nói đến xu hướng, phải nói rõ là xu hướng của những bông hoa nào.
 
 7. Ma trận biến $(1;1)$ thành $(1{,}8;\ 1{,}8)$ và biến $(-1;1)$ thành $(-0{,}2;\ 0{,}2)$. Vậy hai trị riêng là $1{,}8$ và $0{,}2$. Với $r$ bất kỳ, chúng là $1+r$ và $1-r$. Khi có hai đặc điểm đã chuẩn hóa thì hai đường thẳng luôn nằm ở góc 45° và 135°, chỉ các tỉ lệ mới nói lên điều gì đó về dữ liệu. Nếu $r$ âm, đường 135° đứng trước. Nếu $r=0$ thì không đường nào đứng trước.
 
@@ -104,9 +104,9 @@ Nhưng nếu cắt bánh thành một nghìn miếng bằng nhau thì 95 phần 
 |---|---|---|---|
 | 14.1 | Những bông hoa nào giống nhau? | Mỗi bông là một điểm, bông nào giống nhau thì nằm gần nhau | Đổi đơn vị thì người ở gần có thể thành người khác |
 | 14.2 | Hai đặc điểm có đi cùng nhau không? | Dấu của hiệp phương sai trả lời, còn hệ số tương quan cho biết các điểm nằm sát một đường thẳng đến đâu | Chỉ thấy xu hướng thẳng, và không cho biết nguyên nhân |
-| 14.3 | Trên đường thẳng nào thì các cái bóng nằm xa nhau nhất? | Trên đường thẳng của vector riêng của $S$ có trị riêng lớn nhất | Một số ghi sai cũng làm lệch hướng, và có khi chênh lệch nhỏ mới quan trọng |
-| 14.4 | Liệu có lấy được các hướng ngay từ bảng số? | Có, ba cỗ máy cho đủ hướng, độ mạnh và chỗ đứng | Phải định tâm bảng số trước |
-| 14.5 | Tấm bản đồ phẳng nào mất ít nhất? | Tấm đi qua trung bình, dọc theo đúng các hướng ấy | Đám mây cong thì không nằm vừa trên một phẳng |
+| 14.3 | Trên đường thẳng nào thì các cái bóng nằm xa nhau nhất? | Trên đường thẳng của vector riêng của $S$ có trị riêng lớn nhất | Một số ghi sai cũng làm lệch phương, và có khi chênh lệch nhỏ mới quan trọng |
+| 14.4 | Liệu có lấy được các phương ngay từ bảng số? | Có, ba cỗ máy cho đủ phương, độ mạnh và chỗ đứng | Phải định tâm bảng số trước |
+| 14.5 | Tấm bản đồ phẳng nào mất ít nhất? | Tấm đi qua trung bình, dọc theo đúng các phương ấy | Đám mây cong thì không nằm vừa trên một $k$-phẳng |
 | 14.6 | Tấm bản đồ kể được gì? | Có những nhóm nào, còn các hệ số cho biết ý nghĩa của các trục | Bản đồ không biết tên, và gần nhau trên bản đồ có khi vẫn xa nhau trong vườn |
 
 Dưới bảng này, Alice viết một bài thơ cho cả cuốn sách:
@@ -115,19 +115,19 @@ Dưới bảng này, Alice viết một bài thơ cho cả cuốn sách:
 **Một trang cho mùa hè**
 
 | Mùa hè gói lại một trang,
-| Mũi tên thì viết thành hàng số thôi.
-| Qua ma trận, đổi hướng rồi,
-| Có khi đi ngược, về nơi ban đầu.
-| Chìa thừa thì cất đi mau,
-| Những chìa còn lại mở đâu cũng vừa.
-| Phương trình vô nghiệm? Xin thưa:
-| Lấy ngay hình chiếu, gần chưa ai bằng.
-| Riêng vài mũi vẫn thẳng băng,
-| Dài ra, ngắn lại, chẳng văng sang ngang.
-| Xoay rồi kéo, lại xoay sang:
-| Máy nào cũng chỉ ba chàng ấy thôi.
-| Mùa hè nào phẳng, than ôi,
-| Phần nhô khỏi giấy mất rồi, đành quên.
+| Mũi tên là bộ số mang tên mình.
+| Qua ma trận, đổi dáng hình,
+| Có khi đảo lại hành trình, về đây.
+| Bộ chìa vừa đủ trong tay,
+| Bớt đi một chiếc, hết ngay đường vào.
+| Phương trình vô nghiệm thì sao?
+| Lấy ngay cái bóng, chỗ nào gần hơn!
+| Máy xoay, vài mũi chẳng sờn,
+| Dài ra, ngắn lại, vẫn trơn một phương.
+| Máy to, máy nhỏ, máy thường,
+| Cũng xoay, kéo giãn, hết đường lại xoay.
+| Mùa hè đâu phẳng thế này,
+| Phần nhô khỏi giấy, nhờ mây giữ giùm.
 :::
 
 ## Cánh cửa tiếp theo
@@ -141,10 +141,10 @@ Buổi tối, họ ra ngồi ở bến thuyền cũ. Alice làm với mùa hè �
 | 3 | Nhà kho gạch đỏ | Ma trận là một cỗ máy, tích là hai cỗ máy nối nhau |
 | 4 | Vương quốc có mười điều luật | Thứ gì tuân theo các luật cộng và kéo giãn thì là vector |
 | 5 | Chiếc hộp đựng chìa khóa | Cơ sở là bộ chìa không thừa chiếc nào, không thiếu chiếc nào |
-| 6 | Những cánh cổng kỳ lạ | Số chiều mà ánh xạ tuyến tính làm mất cộng với số chiều giữ được thì bằng số chiều lúc vào |
+| 6 | Những cánh cổng kỳ lạ | Qua một ánh xạ tuyến tính, số chiều mất đi cộng số chiều giữ lại bằng số chiều ban đầu |
 | 7 | Những mảnh đất co giãn | Một con số cho biết diện tích lớn lên bao nhiêu lần, và số $0$ báo rằng không có đường về |
-| 8 | Tấm bản đồ cao su | Với mũi tên nào giữ nguyên đường thẳng của mình, cỗ máy chỉ còn là một con số |
-| 9 | Thành phố không bao giờ ngủ | Vẫn cỗ máy ấy, chạy mãi, có thể đi đến đứng yên, lớn mãi, hoặc quay không dứt |
+| 8 | Tấm bản đồ cao su | Với mũi tên nào giữ nguyên đường thẳng của mình, cỗ máy chỉ còn là phép nhân với một con số |
+| 9 | Thành phố không bao giờ ngủ | Vẫn cỗ máy ấy, chạy mãi, có thể dừng hẳn, lớn mãi hoặc quay không dứt |
 | 10 | Tháp đồng hồ và cái bóng | Điểm gần nhất trên một đường thẳng hay một mặt phẳng là chân đường vuông góc |
 | 11 | Những nhân chứng cãi nhau | Khi không có đáp án nào đúng hẳn, đáp án tốt nhất để lại một sai số vuông góc |
 | 12 | Những chiếc bát của ông thợ gốm | Ma trận đối xứng có các trục vuông góc với nhau |
@@ -155,13 +155,13 @@ Oliver tính ra rằng chương trung bình là chương $7{,}5$, và cậu nh�
 
 Khi trang giấy đã kín, Alice nhận ra có những hàng phải dựa vào hàng khác. Cô nối chúng lại và vẽ ra chuỗi dài nhất tìm được.
 
-![Hình 5. Một con đường đi suốt mùa hè. Bước nào cũng dùng đến những bước trước.](figs/05-vi.svg)
+![Hình 5. Một con đường đi suốt mùa hè. Số của mỗi bước là số của chương, và bước nào cũng dùng đến một hay vài bước trước.](figs/05-vi.svg)
 
-Mũi tên của Chương 1 đi vào cỗ máy của Chương 3. Có bộ chìa khóa của Chương 5 thì viết được cả hai bằng những con số khác. Chương 8 hỏi mũi tên nào không bị cỗ máy đẩy ra khỏi đường thẳng của mình. Sang Chương 12, hễ cỗ máy đối xứng là những mũi tên ấy đứng vuông góc với nhau. Chương 13 tìm thấy trong mỗi ma trận $A$ hai cỗ máy đối xứng, là $A^{\mathsf T}A$ và $AA^{\mathsf T}$, và từ đó dựng nên ba cỗ máy. Đến Chương 14, vẫn ba cỗ máy ấy vẽ bản đồ cho một khu vườn. Cái bóng của tháp đồng hồ cũng đi trên con đường này. Bóng là đáp án tốt nhất khi các nhân chứng cãi nhau, và bóng cũng là chỗ của một bông hoa trên bãi cỏ.
+Mũi tên của Chương 1 đi vào cỗ máy của Chương 3. Có bộ chìa khóa của Chương 5 thì viết được cả hai bằng những con số khác. Chương 8 hỏi mũi tên nào không bị cỗ máy đẩy ra khỏi đường thẳng của mình. Chương 10 dùng góc vuông để tìm điểm gần nhất, và ở Chương 11, điểm ấy là đáp án tốt nhất khi các nhân chứng cãi nhau. Sang Chương 12, hễ cỗ máy đối xứng là những mũi tên của Chương 8 đứng vuông góc với nhau. Chương 13 tìm thấy trong mỗi ma trận $A$ hai cỗ máy đối xứng, là $A^{\mathsf T}A$ và $AA^{\mathsf T}$, và nhờ chúng mà biết rằng $A$ gồm ba cỗ máy. (Còn khi tính ba cỗ máy ấy thì không cần viết hai tích này ra, như truyện 14.4 đã kể.) Đến Chương 14, ba cỗ máy vẽ bản đồ cho một khu vườn, và chỗ của mỗi bông hoa trên bãi cỏ là một cái bóng.
 
-Năm chương còn lại đứng bên đường, mỗi chương trả lời một câu mà ai đi đường này cũng phải hỏi. Có nghiệm không? Những thứ nào dùng được mọi điều ở đây? Cái gì bị mất? Có quay về được không? Đi một trăm bước thì đến đâu? Đó là các chương 2, 4, 6, 7 và 9.
+Năm chương còn lại đứng bên đường, mỗi chương trả lời một câu mà ai đi đường này cũng phải hỏi. Có nghiệm không? Những điều này dùng được cho những thứ nào? Cái gì bị mất? Có quay về được không? Đi một trăm bước thì đến đâu? Đó là các chương 2, 4, 6, 7 và 9.
 
-Trang giấy ấy có phải là một tấm bản đồ tốt không? Trang giấy thì phẳng. Mười một con gà không có trên đó, mùi thơm trong bếp cũng không, cả cái giọng bà Margaret mỗi khi nói "bí ngô" cũng không. Theo truyện 14.5, mọi thứ bị mất đều nằm theo hướng vuông góc với trang giấy.
+Trang giấy ấy có phải là một tấm bản đồ tốt không? Trang giấy thì phẳng. Mười một con gà của Chương 1 không có trên đó, mùi thơm trong bếp cũng không, cả cái giọng bà Margaret mỗi khi nói "bí" cũng không. Theo truyện 14.5, mọi thứ bị mất đều nằm vuông góc với trang giấy.
 
 ### Cây sồi bên kia sông
 
@@ -179,11 +179,13 @@ Mỗi giây, dòng sông đẩy thuyền đi $(1;0)$, tức là một mét về 
 
 ![Hình 6. Ngày đầu tiên và buổi tối cuối cùng. Mái chèo rồi đến dòng sông, nối nhau thành đường đi của con thuyền.](figs/06-vi.svg)
 
+Mũi thuyền phải chếch đi bao nhiêu? Trong 2 mét của mũi tên mái chèo, 1 mét phải đi về phía tây, tức là một nửa độ dài. Trong tam giác có ba cạnh cùng dài 2 mét, đường thẳng kẻ từ một đỉnh tới trung điểm của cạnh đối diện chia đôi cạnh ấy và chia đôi cả góc 60°. Vậy góc cần tìm là 30°.
+
 Oliver chếch mũi thuyền 30 độ sang phía tây, ngược dòng nước, còn Alice cầm đồng hồ. Sau 58 giây, thuyền chạm bờ. Cậu bước lên và đứng dưới gốc sồi. Cậu mong được đứng đây từ ngày đầu tiên, nên hơi ngạc nhiên khi thấy đó chỉ là một cái cây.
 
 Từ gốc cây nhìn thấy cả bụi lau. Con diệc vẫn ở chỗ cũ, co một chân. Chân kia đi chiếc giày của Oliver. Với một con diệc thì một chiếc giày là vừa đủ.
 
-Alice thì nhìn mặt nước. Gần bờ, những cành cây nhỏ trôi thong thả, còn ra giữa dòng thì chúng vội vã. Vậy dòng sông không phải là một mũi tên. Mỗi chỗ trên sông có một mũi tên riêng, và không phải chỗ nào cũng như chỗ nào. Tối nay chỗ chậm và chỗ nhanh vừa khéo bù cho nhau, nhưng không phải lần nào cũng thế. Trong một khúc sông thật nhỏ, các mũi tên gần như bằng nhau, và ở đó trang giấy này là một người dẫn đường tốt. Nhưng làm sao đi từ những khúc nhỏ ra cả dòng sông? Làm sao vẽ bản đồ nếu thế giới tròn như quả bóng xanh của giáo sư? Và nói được gì về một đồng xu chẳng nghe lời ai? Đó là chuyện của những cuốn sách khác.
+Alice thì nhìn mặt nước. Gần bờ, những cành cây nhỏ trôi thong thả, còn ra giữa dòng thì chúng vội vã. Vậy dòng sông không phải là một mũi tên. Mỗi chỗ trên sông có một mũi tên riêng, và không phải chỗ nào cũng như chỗ nào. Tối nay chỗ chậm và chỗ nhanh vừa khéo bù cho nhau, nhưng không phải lần nào cũng thế. Trong một khúc sông thật nhỏ, các mũi tên gần như bằng nhau, và ở đó cứ theo trang giấy này là đi đúng. Nhưng làm sao đi từ những khúc nhỏ ra cả dòng sông? Làm sao vẽ bản đồ nếu thế giới tròn như quả bóng xanh của giáo sư? Và nói được gì về một đồng xu chẳng nghe lời ai? Đó là chuyện của những cuốn sách khác.
 
 "Thế là hết trang cuối rồi," Oliver nói.
 

@@ -57,6 +57,9 @@ if __name__ == '__main__':
     assert r(fork, 1) == [1, -.4]
     in_mm = cov([(x, 10 * y) for x, y in DRAWER])
     assert in_mm == [[16.5, -11.25], [-11.25, 75]] and abs(directions(in_mm)[0][1][1]) > .98
+    # in millimetres the first score alone makes three heaps
+    alone = r(scores([(x, 10 * y) for x, y in DRAWER], directions(in_mm)[0][1]), 1)
+    assert alone == [1.1, .9, .7, 9.8, 9.6, 9.5, -10.4, -10.6, -10.7] and tuple(mean(SLIP)) == (6, 5)
     # the cake
     assert ENOUGH == 59 and r([100 * eaten(k) for k in (1, 14, 28, 59)], 1) == [5, 51.2, 76.2, 95.2] and eaten(58) < .95 and .95 ** 1000 < 1e-22
     # puzzles 1 to 3: a table with 200 flowers, every row copied twice, a matrix that is no covariance matrix

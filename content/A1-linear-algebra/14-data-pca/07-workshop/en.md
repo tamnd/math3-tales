@@ -23,7 +23,7 @@ Look at the dots near the top of the hill. Between 40° and 50° the variance is
 
 Now press "Let the pen slip". The width of leaf 3 becomes $14$ in place of $4$, and nothing else is changed. At 45° the variance is $19$, and the best line has moved to 11°, where it is $25.8$. The line now points almost at the leaf with the mistake and tells little about the other four. A variance is made of squares, so one point that lies far away can count for more than four that lie near. This is why you should look at the points before you trust the arrow.
 
-If you have worked on paper, you can compare your results with these variances:
+On paper you can do the same. Move leaf 3 from $(4,5)$ to $(14,5)$. The average width is now $6$, so the ruler must go through $(6,5)$. Here are the variances for both tables, so that you can compare your results:
 
 | Angle of the line | 0° | 11° | 20° | 45° | 70° | 90° | 135° |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -49,7 +49,7 @@ You would have sorted the drawer by the width at once, because you know what a k
 
 At the bottom of the drawer lies a fork, $20$ centimetres long and $2.5$ centimetres wide. Keep the old averages and the old arrows. The fork gets the scores $1.0$ and $-0.4$. The first number puts it among the soup spoons, and the second among the teaspoons. On the map with both directions it stands by itself.
 
-If somebody writes the widths in millimetres, each difference in the width becomes ten times as large. Then the first direction lies nearly along the width, and the heaps change places. Try it before you put the spoons back.
+If somebody writes the widths in millimetres, each difference in the width becomes ten times as large. Then the first direction lies nearly along the width. The first scores are now about $1$ for the teaspoons, $10$ for the soup spoons and $-10$ for the knives, so this one number makes the three heaps all alone. The drawer is the same as before. By choosing the unit, somebody has decided which difference counts. Try it before you put the spoons back.
 
 ### A cake for a thousand guests
 
@@ -63,7 +63,7 @@ The first guest takes a twentieth of the cake. The next guest takes a twentieth 
 
 ![Figure 3. The part that has gone. With pieces that become smaller, 59 guests take 95 per cent. With equal pieces it needs 950 guests.](figs/03-en.svg)
 
-The cake is the total variance, each guest is a principal direction, and the piece is the share of that direction. So 59 directions out of a thousand keep 95 per cent. If a million guests stood in the queue, it would still be 59, because the pieces at the end are too small to matter. A cloud can live in a space with very many dimensions and still lie close to a flat that has few.
+The cake is the total variance, each guest is a principal direction, and the piece is the share of that direction. So 59 directions out of a thousand keep 95 per cent. If a million guests stood in the queue, it would still be 59, because the pieces at the end are too small to matter. A cloud can live in a space with very many dimensions and still lie close to a flat with only a few directions.
 
 But if the cake is cut into a thousand equal pieces, 95 per cent of it is 950 pieces. That is the ring of tale 14.3 again, with a thousand directions in place of two. No direction is better than another, and no small map is good. So write down the shares before you decide how many directions to keep. The shares of real tables can fall faster than in our cake, or more slowly. The number 59 belongs to this cake only.
 
@@ -121,7 +121,7 @@ Under this table Alice wrote a poem that was meant for the whole book:
 |
 | Some keys will open every door,
 |     And none repeats the rest.
-| When no exact reply's in store,
+| When witnesses agree no more,
 |     The shadow is the best.
 |
 | Some arrows will not leave their line,
@@ -132,7 +132,7 @@ Under this table Alice wrote a poem that was meant for the whole book:
 | A page is flat, a summer's not,
 |     And part of it won't stay.
 | I've kept the widest view I've got.
-|     The rest points straight away.
+|     The rest points up and away.
 :::
 
 ## The next door
@@ -160,13 +160,13 @@ Oliver worked out that the average chapter was number $7.5$, and he remarked tha
 
 When the page was full, Alice saw that some rows leaned on others, and she drew the longest chain that she could find.
 
-![Figure 5. One road through the summer. Each step uses what came before it.](figs/05-en.svg)
+![Figure 5. One road through the summer. The number of each step is the number of its chapter, and each step uses one or more of the steps before it.](figs/05-en.svg)
 
-The arrow of Chapter 1 goes into the machine of Chapter 3. The keys of Chapter 5 let one write both of them down in other numbers. Chapter 8 asks which arrows the machine leaves on their line. In Chapter 12 those arrows stand at right angles, as soon as the machine is symmetric. Chapter 13 finds two symmetric machines in every matrix $A$, namely $A^{\mathsf T}A$ and $AA^{\mathsf T}$, and gets the three machines from them. In Chapter 14 the same three machines draw the map of a garden. The shadow of the clock tower goes along the same road. It is the best answer to the witnesses, and it is the place of a flower on the lawn.
+The arrow of Chapter 1 goes into the machine of Chapter 3. The keys of Chapter 5 let one write both of them down in other numbers. Chapter 8 asks which arrows the machine leaves on their line. Chapter 10 finds the nearest point with a right angle, and in Chapter 11 this point is the best answer to the witnesses. In Chapter 12 the arrows of Chapter 8 stand at right angles, as soon as the machine is symmetric. Chapter 13 finds two symmetric machines in every matrix $A$, namely $A^{\mathsf T}A$ and $AA^{\mathsf T}$, and with them it shows that $A$ is made of three machines. (To calculate the three, one need not write these products down, as tale 14.4 has told.) In Chapter 14 the three machines draw the map of a garden, and the place of each flower on the lawn is a shadow.
 
 The other five chapters stand beside the road, and each has the answer to something that one has to ask on the way. Is there a solution? For which things does all this hold? What gets lost? Can one go back? What happens after a hundred steps? These are Chapters 2, 4, 6, 7 and 9.
 
-Was the page a good map? It was flat, and the eleven chickens were not on it, nor was the smell of the kitchen, nor the way in which Margaret says "pumpkin". By tale 14.5 all that is lost lies at a right angle to the page.
+Was the page a good map? It was flat, and the eleven chickens of Chapter 1 were not on it, nor was the smell of the kitchen, nor the way in which Margaret says "pumpkin". By tale 14.5 all that is lost lies at a right angle to the page.
 
 ### The oak on the far bank
 
@@ -183,6 +183,8 @@ In each second the river moves the boat by $(1,0)$, one metre to the east. If th
 | It lands | in the reeds, 50 metres from the oak | under the oak |
 
 ![Figure 6. The first day and the last evening. The oars and the river, one after the other, make the way of the boat.](figs/06-en.svg)
+
+How far must the bow turn? Of the 2 metres of the oar arrow, 1 must go to the west, which is half of its length. In a triangle with three equal sides of 2 metres, the line from a corner to the middle of the opposite side cuts that side in half and the angle of 60° too. So the angle is 30°.
 
 Oliver turned the bow 30 degrees to the west, against the current, and Alice held the watch. After 58 seconds the boat touched the bank. He got out and stood under the oak. He had wanted to do this since the first day, and he was a little surprised to find that it was a tree.
 

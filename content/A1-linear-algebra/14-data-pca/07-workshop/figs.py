@@ -10,19 +10,19 @@ TEXT = {
     'en': dict(
         variance='variance', angle='angle of the line', long='length', wide='width', first='first scores', second='second scores', fork='fork', kinds=['teaspoons', 'soup spoons', 'knives'], cm='1 cm',
         gone='part that has gone', guests='guests who have been served', small='smaller and smaller', equal='equal pieces', thousand='1,000', slong='sepal length (cm)', swide='sepal width (cm)', all='all 150 flowers',
-        road=[('Arrows', 'ch. 1: add and stretch'), ('Machines', 'ch. 3: they move arrows'), ('Keys', 'ch. 5: other numbers'), ('Lines that stay', 'ch. 8: eigenvectors'), ('Right angles', 'ch. 10: the shadow'), ('Nearest answer', 'ch. 11: least error'), ('Symmetry', 'ch. 12: right-angled axes'), ('Three machines', 'ch. 13: every matrix'), ('The map', 'ch. 14: a garden, flat')],
+        road=[('1. Arrows', 'add and stretch'), ('3. Machines', 'they move arrows'), ('5. Keys', 'other numbers'), ('8. Lines that stay', 'eigenvectors'), ('10. Right angles', 'the shadow'), ('11. Nearest answer', 'least error'), ('12. Symmetry', 'right-angled axes'), ('13. Three machines', 'every matrix'), ('14. The map', 'a garden, flat')],
         days=['the first day', 'the last evening'], oak='oak', reeds='reeds', landing='landing', north='north', oars='oars', river='river', way='boat',
         titles=['Five green points with a line at 20 degrees, five orange shadows on it, and below a scale of angles with nine dots', 'Nine things from a drawer in three groups, two arrows at right angles, and two number lines with the scores',
                 'A curve that rises fast and reaches 95 per cent at 59, and a straight line that needs 950', 'The sepals of 150 irises in three kinds of marks, with a rising line through each kind and a nearly level line through all',
                 'Nine steps: arrows, machines, keys, lines that stay, right angles, nearest answer, symmetry, three machines, the map', 'Two maps of the river. With the bow due north the boat lands in the reeds, and with the bow to the north-west side it lands at the oak']),
     'vi': dict(
         variance='phương sai', angle='góc của đường thẳng', long='chiều dài', wide='chiều rộng', first='tọa độ thứ nhất', second='tọa độ thứ hai', fork='nĩa', kinds=['thìa cà phê', 'thìa canh', 'dao ăn'], cm='1 cm',
-        gone='phần bánh đã hết', guests='số khách đã lấy bánh', small='miếng sau nhỏ hơn miếng trước', equal='các miếng bằng nhau', thousand='1000', slong='Đài: dài (cm)', swide='Đài: rộng (cm)', all='cả 150 bông',
-        road=[('Mũi tên', 'ch. 1: cộng và kéo giãn'), ('Cỗ máy', 'ch. 3: biến đổi mũi tên'), ('Chìa khóa', 'ch. 5: đổi cách ghi số'), ('Đường đứng yên', 'ch. 8: vector riêng'), ('Góc vuông', 'ch. 10: cái bóng'), ('Đáp án gần nhất', 'ch. 11: sai số nhỏ nhất'), ('Đối xứng', 'ch. 12: trục vuông góc'), ('Ba cỗ máy', 'ch. 13: mọi ma trận'), ('Tấm bản đồ', 'ch. 14: khu vườn trên giấy')],
+        gone='phần bánh đã hết', guests='số khách đã lấy bánh', small='miếng sau nhỏ hơn miếng trước', equal='các miếng bằng nhau', thousand='1000', slong='chiều dài lá đài (cm)', swide='chiều rộng lá đài (cm)', all='cả 150 bông',
+        road=[('1. Mũi tên', 'cộng và kéo giãn'), ('3. Cỗ máy', 'biến đổi mũi tên'), ('5. Chìa khóa', 'đổi cách ghi số'), ('8. Phương không đổi', 'vector riêng'), ('10. Góc vuông', 'cái bóng'), ('11. Đáp án gần nhất', 'sai số nhỏ nhất'), ('12. Đối xứng', 'trục vuông góc'), ('13. Ba cỗ máy', 'mọi ma trận'), ('14. Tấm bản đồ', 'khu vườn trên giấy')],
         days=['ngày đầu tiên', 'buổi tối cuối cùng'], oak='cây sồi', reeds='bụi lau', landing='bến thuyền', north='bắc', oars='mái chèo', river='dòng sông', way='thuyền',
         titles=['Năm điểm xanh với một đường thẳng ở góc 20 độ, năm cái bóng màu cam trên đường ấy, và bên dưới là thang góc có chín chấm', 'Chín món đồ trong ngăn kéo chia thành ba nhóm, hai mũi tên vuông góc, và hai trục số ghi các tọa độ',
                 'Một đường cong lên nhanh, đạt 95 phần trăm ở số 59, và một đường thẳng phải tới 950', 'Lá đài của 150 bông diên vĩ với ba loại dấu, mỗi loài có một đường đi lên, còn đường của cả ba loài thì gần như nằm ngang',
-                'Chín bước: mũi tên, cỗ máy, chìa khóa, đường đứng yên, góc vuông, đáp án gần nhất, đối xứng, ba cỗ máy, tấm bản đồ', 'Hai bản đồ dòng sông. Mũi thuyền hướng thẳng về bắc thì thuyền vào bụi lau, mũi thuyền chếch về phía tây thì thuyền tới cây sồi']),
+                'Chín bước: mũi tên, cỗ máy, chìa khóa, phương không đổi, góc vuông, đáp án gần nhất, đối xứng, ba cỗ máy, tấm bản đồ', 'Hai bản đồ dòng sông. Mũi thuyền hướng thẳng về bắc thì thuyền vào bụi lau, mũi thuyền chếch về phía tây thì thuyền tới cây sồi']),
 }
 
 

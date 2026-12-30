@@ -37,7 +37,7 @@ Tales.start('widest-shadow', (box, lang) => {
     dot([X(deg), Y(V)], 7, ORANGE);
     svg.replaceChildren(...kids);
     slide.value = deg; slide.setAttribute('aria-valuetext', T(`${deg} degrees`, `${deg} độ`));
-    pen.setAttribute('aria-pressed', slip); pen.textContent = slip ? T('Write 4 again', 'Ghi lại số 4') : T('Let the pen slip', 'Cho bút lỡ tay');
+    pen.setAttribute('aria-pressed', slip); pen.textContent = slip ? T('Write 4 again', 'Ghi lại số 4') : T('Let the pen slip', 'Thử lỡ bút');
     const list = score.map(a => num(a, 1)).join(vi ? '; ' : ', '), b = winner(), off = Math.min(Math.abs(deg - b), 180 - Math.abs(deg - b)), top1 = num(measure(b).V, 2);
     const state = T(`Line at ${deg}°. Scores of the leaves: ${list}. Variance: ${num(V, 2)}. `, `Đường thẳng ở góc ${deg}°. Tọa độ của các lá: ${list}. Phương sai: ${num(V, 2)}. `);
     const best = num(Math.max(...Object.values(seen)), 2);
