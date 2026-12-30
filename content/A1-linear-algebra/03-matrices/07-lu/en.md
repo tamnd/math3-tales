@@ -15,7 +15,7 @@ The first slip said 7 tea, 17 sugar, 20 candles. So there were three equations w
 
 ## Two, one, three
 
-Oliver worked by elimination, as he had learned it. He took multiples of one row away from the rows below, until there were zeros in the corner at the lower left:
+Oliver worked by elimination, as he had learned it in Chapter 2. He took multiples of one row away from the rows below, until there were zeros in the corner at the lower left:
 
 $$\begin{pmatrix}1&2&1\\2&5&3\\1&5&6\end{pmatrix}\to\begin{pmatrix}1&2&1\\0&1&1\\0&3&5\end{pmatrix}\to\begin{pmatrix}1&2&1\\0&1&1\\0&0&2\end{pmatrix}$$
 
@@ -43,11 +43,11 @@ When he was awake, he said it himself: a hand can do this without a head only be
 
 ## The card and the rest
 
-Alice had written the three numbers on a card, each in the place where it had made a zero. The 2 had made the zero in row 2 and column 1, so she put it there, and so on. On the diagonal she wrote ones. The card is called $L$. What is left of the table at the end is called $U$:
+Alice had written the three numbers on a card, each in the place where it had made a zero. The 2 had made the zero in row 2 and column 1, so she put it there, and so on. On the main diagonal she wrote ones. The card is called $L$. What is left of the table at the end is called $U$:
 
 $$L=\begin{pmatrix}1&0&0\\2&1&0\\1&3&1\end{pmatrix}\qquad U=\begin{pmatrix}1&2&1\\0&1&1\\0&0&2\end{pmatrix}$$
 
-$L$ has only zeros above its diagonal, and $U$ has only zeros below. Such matrices are called **triangular**, lower triangular and upper triangular. L is for lower and U is for upper.
+$L$ has only zeros above its main diagonal, and $U$ has only zeros below. Such matrices are called **triangular**, lower triangular and upper triangular. L is for lower and U is for upper.
 
 Oliver looked at the card and wanted to put a minus before each number, because all of them had been *taken away*. But the card is for giving back. Row 3 of the table had lost 1 time the first row and 3 times the second row of $U$, and its rest is the third row of $U$. So the old row is
 
@@ -71,7 +71,7 @@ $$c_1=7,\qquad c_2=17-2\cdot7=3,\qquad c_3=20-1\cdot7-3\cdot3=4$$
 
 In $U\mathbf x=\mathbf c$ the *last* row has only one unknown number, so now we go up:
 
-$$x_3=4:2=2,\qquad x_2=3-1\cdot2=1,\qquad x_1=7-2\cdot1-1\cdot2=3$$
+$$x_3=\tfrac42=2,\qquad x_2=3-1\cdot2=1,\qquad x_1=7-2\cdot1-1\cdot2=3$$
 
 Three boxes for one, one picnic box, two boxes for long evenings. The first walk is just what Oliver's sleeping hand had done with the order at the side of the table. The second one is the end of each elimination. Nothing is new. It is only clear now which part belongs to the table and which part to the slip.
 
@@ -89,7 +89,7 @@ The lady could not be helped. Nobody can send half a box, or take away two and a
 
 With three boxes one does not save much. But engineers have tables with a thousand rows, and the same bridge must bear a hundred different loads. Let us count the steps, where a step is one addition, subtraction, multiplication or division.
 
-In the elimination each of $n$ columns must be cleared. For this almost $n$ rows are changed, and in each row almost $n$ numbers. That is why the cost grows like $n\cdot n\cdot n$. Because the part that is left gets smaller and smaller, it is not $2n^3$ but about $\frac23n^3$. A triangle has only about $\frac12n^2$ numbers, and each is used once, for a multiplication and a subtraction. Two triangles cost about $2n^2$.
+In the elimination each of $n$ columns must be cleared. For this almost $n$ rows are changed, and in each row almost $n$ numbers, each with a multiplication and a subtraction. That would make $2\cdot n\cdot n\cdot n$ steps. But the square of numbers that is left gets smaller with each column. Put these squares one on the other, and they do not make a cube but a pyramid, which has a third of its volume. So the cost is not $2n^3$ but about $\frac23n^3$. A triangle has only about $\frac12n^2$ numbers, and each is used once, for a multiplication and a subtraction. Two triangles cost about $2n^2$.
 
 | For $n=1000$ and 100 orders | Table | Slips | Together, in millions of steps |
 |---|---|---|---:|
@@ -98,7 +98,7 @@ In the elimination each of $n$ columns must be cleared. For this almost $n$ rows
 
 ![Figure 4. The cost for 100 orders. The long bar is 77 times as long as the short one.](figs/04-en.svg)
 
-Why do we not find the inverse $A^{-1}$, the machine that runs the table backwards, and multiply each order by it? That works too. But to find the inverse of a large matrix costs about $2n^3$ steps, three times as much as $L$ and $U$. Then each order costs $2n^2$, just as with the two triangles. So one pays more and gets nothing for it.
+Why do we not find the inverse $A^{-1}$, the machine that runs the table backwards, and multiply each order by it? That works too. But the inverse of a large matrix has $n$ columns, and each of them is the answer to a set of equations of its own. Together with $L$ and $U$ this costs about $2n^3$ steps, even if one leaves out all sums with zeros. That is three times as much as $L$ and $U$ alone. Then each order costs $2n^2$, just as with the two triangles. So one pays more and gets nothing for it.
 
 ## When the corner is zero
 
@@ -108,7 +108,7 @@ $$\begin{pmatrix}0&1\\1&1\end{pmatrix}$$
 
 there is a 0 in the corner. No multiple of 0 takes away the 1 below it. The number in the corner with which we clear a column is called the **pivot**, and a pivot must not be 0. There is no $LU$ for this table at all. The corner of $U$ would have to be 0, and the 1 below would have to be a multiple of 0.
 
-The repair is easy: write the rows in another order. If sugar stands before tea, the shop is still the same. A matrix $P$ keeps a record of the new order, and we get $PA=LU$. But the numbers on each slip must change places too. Oliver forgot this once, and a gentleman who wanted 3 tea and 10 sugar got tea for ten.
+The repair is easy: write the rows in another order. If sugar stands before tea, the shop is still the same. A matrix $P$ keeps a record of the new order, and we get $PA=LU$. But the numbers on each slip must change places too. Oliver forgot this once with a gentleman who wanted 3 tea and 10 sugar, and he solved the equations for 10 tea and 3 sugar. The answer was 10 boxes of one kind and minus 7 of the other, and Edmund had to write a second polite letter.
 
 ![Figure 5. The rows change places, in the table and on the slip.](figs/05-en.svg)
 
@@ -123,7 +123,7 @@ $$0.0001x+y=1,\qquad x+y=2$$
 | The calculator keeps | $-10{,}000y=-10{,}000$ | $1y=1$ |
 | It finds | $y=1$, $x=0$ | $y=1$, $x=1$ |
 
-In the middle column the number 10,000 was so large that the 1 and the 2 of the second row fell off the edge of the calculator, and with them all that this row had to say about $x$. So computers always look down the column first and take the largest number, without its sign, as the pivot. Then no multiple is larger than 1.
+In the middle column the number 10,000 was so large that the 1 and the 2 of the second row fell off the edge of the calculator, and with them all that this row had to say about $x$. So computer programs usually look down the column first and take the largest number, without its sign, as the pivot. Then no multiple is larger than 1. If the table has an inverse, there is always a number there that is not 0, for otherwise the elimination would end with a row of zeros.
 
 ![Figure 6. The same question and the same calculator. The true answer is near (1, 1). With the tiny pivot the calculator is wrong by a whole unit.](figs/06-en.svg)
 
@@ -150,11 +150,11 @@ At six o'clock all slips were done, and Oliver had used two of the ten pencils. 
 
 ## The mathematical secret
 
-> A matrix is **lower triangular** if there are only zeros above its diagonal, and **upper triangular** if there are only zeros below it.
+> A matrix is **lower triangular** if there are only zeros above its main diagonal, and **upper triangular** if there are only zeros below it.
 >
-> **LU factorization:** if the elimination of a square matrix $A$ never meets a zero pivot, then $A=LU$. $U$ is what the elimination leaves. $L$ has ones on the diagonal, and in row $i$ and column $j$ below it the multiple of row $j$ that was taken from row $i$.
+> **LU factorization:** if the elimination of a square matrix $A$ never meets a zero pivot, then $A=LU$. $U$ is what the elimination leaves. $L$ has ones on the main diagonal, and in row $i$ and column $j$ below it the multiple of row $j$ that was taken from row $i$.
 >
-> **Solving:** $A\mathbf x=\mathbf b$ becomes $L\mathbf c=\mathbf b$, solved from the top down, and then $U\mathbf x=\mathbf c$, solved from the bottom up. This needs that no number on the diagonal of $U$ is 0.
+> **Solving:** $A\mathbf x=\mathbf b$ becomes $L\mathbf c=\mathbf b$, solved from the top down, and then $U\mathbf x=\mathbf c$, solved from the bottom up. This needs that no number on the main diagonal of $U$ is 0.
 >
 > **Cost:** about $\frac23n^3$ steps once for $L$ and $U$, and then about $2n^2$ for each new $\mathbf b$.
 >
@@ -180,7 +180,7 @@ $\mathbf b$ is the order, $\mathbf x$ the answer, and $\mathbf c$ the result hal
 3. Edmund changes one number in the table of the boxes. Which of the hundred slips must be done again, and what about the card?
 
 ::: {.answers}
-**Answers.** 1. Row 2 loses 2 times row 1. So $L=\begin{pmatrix}1&0\\2&1\end{pmatrix}$ and $U=\begin{pmatrix}2&3\\0&1\end{pmatrix}$. Down: $c_1=3$, $c_2=7-6=1$. Up: $x_2=1$, $x_1=(3-3):2=0$. 2. The third row of $U$ would be all zeros, so $A$ would have no inverse. The first step up would ask for $0\cdot x_3=c_3$. For most orders there is no answer, and if $c_3=0$ there are infinitely many. 3. All of them, and the card too, because the steps came from the table. $L$ and $U$ can be used again only while the table stays the same.
+**Answers.** 1. Row 2 loses 2 times row 1. So $L=\begin{pmatrix}1&0\\2&1\end{pmatrix}$ and $U=\begin{pmatrix}2&3\\0&1\end{pmatrix}$. Down: $c_1=3$, $c_2=7-6=1$. Up: $x_2=1$, $x_1=(3-3)/2=0$. 2. The third row of $U$ would be all zeros, so $A$ would have no inverse. The first step up would ask for $0\cdot x_3=c_3$. For most orders there is no answer, and if $c_3=0$ there are infinitely many. 3. All of them, and the card too, because the steps came from the table. $L$ and $U$ can be used again only while the table stays the same.
 :::
 
 ## History notes

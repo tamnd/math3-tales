@@ -67,6 +67,10 @@ if __name__ == '__main__':
     assert 77 < (WORK + EACH) * SLIPS / (WORK + EACH * SLIPS) < 77.3
     # the zero in the corner
     assert product(((0, 1), (1, 0)), ((0, 1), (1, 1))) == ((1, 1), (0, 1))
+    # the slip was not changed: minus seven boxes of the first kind
+    assert (1 * -7 + 1 * 10, 1 * 10) == (3, 10) and (0 * 7 + 1 * 3, 1 * 7 + 1 * 3) == (3, 10)
+    # a pyramid of squares is about a third of the cube
+    assert abs(2 * sum(k * k for k in range(1000)) / (2 / 3 * 1000 ** 3) - 1) < .002
     # the calculator: the true answer is about (1, 1)
     assert calculator(TINY, (1, 2)) == (0, 1)
     assert calculator(TINY[::-1], (2, 1)) == (1, 1)

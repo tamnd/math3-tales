@@ -18,20 +18,20 @@ TEXT = {
                 'The rows of the table and the numbers of the slip change places together',
                 'Two lines cross near the point (1, 1). The wrong answer of the calculator is the point (0, 1)',
                 'Six steps: two one three, card, rest, down and up, pay once, swap rows']),
-    'vi': dict(thousand='.',
+    'vi': dict(thousand='\u2009',
         goods=['trà', 'đường', 'nến'], table='bảng', slip='phiếu', times='bớt đi', row='hàng', of='hàng', card='hàng 3 của L', rest='các hàng của U', old='hàng 3 của bảng',
         order='đơn hàng b', middle='c', boxes='số hộp x', down='xuống thang L', up='lên thang U', start='bắt đầu', known='lúc này đã biết',
         again=['làm lại', 'từ đầu'], keep=['giữ lại', 'L và U'], unit='triệu phép tính', small='trà', large='đường', before='trước', after='sau', zero='phần tử trụ 0', one='phần tử trụ 1',
         true='nghiệm đúng', wrong=['với phần tử', 'trụ quá nhỏ'],
         road=[('Hai, một, ba', 'các bước của bảng'), ('Tấm thẻ L', 'những gì đã bớt'), ('Phần còn lại U', 'một tam giác'), ('Xuống rồi lên', 'mỗi bậc một ẩn'),
-              ('Trả một lần', 'rồi phiếu nào cũng rẻ'), ('Đổi hàng', 'khi phần tử trụ nhỏ')],
+              ('Làm một lần', 'rồi phiếu nào cũng nhanh'), ('Đổi hàng', 'khi phần tử trụ nhỏ')],
         titles=['Bảng qua ba bước với các số 2, 1 và 3 thì thành tam giác',
-                'Một lần (1; 2; 1), ba lần (0; 1; 1) và một lần (0; 0; 2) cộng lại thành (1; 5; 6)',
+                'Một lần (1, 2, 1), ba lần (0, 1, 1) và một lần (0, 0, 2) cộng lại thành (1, 5, 6)',
                 'Đơn hàng 7, 17, 20 thành 7, 3, 4 khi đi xuống và thành 3, 1, 2 khi đi lên',
-                'Thanh 66.900 triệu phép tính nằm trên thanh 870 triệu phép tính',
+                'Thanh 66\u2009900 triệu phép tính nằm trên thanh 870 triệu phép tính',
                 'Các hàng của bảng và các số trên phiếu cùng đổi chỗ',
-                'Hai đường thẳng cắt nhau gần điểm (1; 1). Kết quả sai của máy tính là điểm (0; 1)',
-                'Sáu bước: hai một ba, tấm thẻ, phần còn lại, xuống rồi lên, trả một lần, đổi hàng']),
+                'Hai đường thẳng cắt nhau gần điểm (1, 1). Kết quả sai của máy tính là điểm (0, 1)',
+                'Sáu bước: hai một ba, tấm thẻ, phần còn lại, xuống rồi lên, làm một lần, đổi hàng']),
 }
 
 
@@ -53,7 +53,7 @@ def steps(t, num):
         s.matrix(x0, 44, words(m, num), w=32, h=42, fill=lambda i, j, m=m, n=n: (GREEN, .3) if n and i > j and m[i][j] == 0 else (SAND, 1))
         s.text(x0 + 50, 28, t['table'] if n == 0 else num(n) + '.', INK if n == 0 else '#666', size=15, bold=True)
         s.text(x0 + 50, 222, t['slip'], '#666', size=14)
-        s.text(x0 + 50, 244, '; '.join(num(v) for v in b), BLUE, size=16)
+        s.text(x0 + 50, 244, ', '.join(num(v) for v in b), BLUE, size=16)
         if n < 3:
             i, k, f = used[n]
             s.arrow(x0 + 112, 108, x0 + 176, 108, ORANGE, 3)
