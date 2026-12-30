@@ -26,7 +26,7 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | 1.3 Neighbourhoods | A neighbourhood of a point contains a district round the point. The whole town is one | Neighbourhood means small and near | An invitation that is true and says nothing |
 | 1.3 | A set is open exactly when it is a neighbourhood of each of its points | A neighbourhood must be open | Two ants on a board |
 | 1.3 | A walk converges to a point if it is in each district round the point from some step on | Near needs a number | A walk through the town |
-| 1.3 | One walk can have many limits | A walk arrives at one place | Oliver arrives at each house at the same time |
+| 1.3 | One walk can have many limits | A walk arrives at one place | Oliver passes each house once and gets a card from all |
 | 1.3 | Closed sets keep limits. The converse needs more than walks | A set that keeps all limits is closed | A town whose list is too fine for walks |
 | 1.4 Bases | A basis: two demands, and the open sets are the unions | One must write each open set | A cart with round tiles |
 | 1.4 | The second demand carries it, and it does not ask for a tile that is exactly the overlap | The overlap must be a tile | Closed tiles that touch in one point |
@@ -49,7 +49,7 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | --- | --- | --- | --- |
 | 1.1 | A shop with forty kinds of string | The map is made of rubber | A gate says that it is open and closed |
 | 1.2 | Three painters of one sign | Two rubber stamps that stop after 14 sheets | Can one come nearer to a house if near has no number? |
-| 1.3 | A birthday, and Oliver is early everywhere | A walk that arrives at each house of the town | Who can hand over a list that has no end? |
+| 1.3 | A birthday with an invitation that helps nobody | A walk that arrives at each house of a street | Who can hand over a list that nobody can finish? |
 | 1.4 | A cart that sells holes with a rim | A square floor made of round tiles | What can one build from any heap of scraps? |
 | 1.5 | The builder comes on foot | A wish list that grows by night | What has been in Oliver's pocket all week? |
 | 1.6 | The ruler looks out of the pocket | Euclid eats a square dinner in a round lawn | Can one try this at the kitchen table? |
