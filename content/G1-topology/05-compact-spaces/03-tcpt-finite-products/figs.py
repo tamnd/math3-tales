@@ -68,25 +68,25 @@ def aisle(t, num):
         ys = [.7 + (top - .7) * k / 160 for k in range(161)]
         for side in (-1, 1):
             edge = [(cx + side * across * min(1 / y, 1.25), base - up * y) for y in ys]
-            s.poly([(cx + side * 165, base), (cx + side * 150, base), *edge, (cx + side * 165, base - up * top)], '#d9c7a3', INK, 1.5)
+            s.poly([(cx + side * 153, base), (cx + side * 149, base), *edge, (cx + side * 153, base - up * top)], '#d9c7a3', INK, 1.5)
         s.line(cx, base, cx, base - up * top, '#fff', 1.5)
     walls(190, 25)
-    walls(540, 8)
-    s.rect(375, base - up * 8 - 14, 330, 14, '#b9a27e', INK)
-    for cx, y in ((190, 20), (540, 8)):
+    walls(545, 8)
+    s.rect(392, base - up * 8 - 14, 306, 14, '#b9a27e', INK)
+    for cx, y in ((190, 20), (545, 8)):
         half = float(across * LADDER)
         for side in (-half, half):
             s.line(cx + side, base, cx + side, base - up * y, ORANGE, 2.5)
         for k in range(1, 2 * y):
             s.line(cx - half, base - up * k / 2, cx + half, base - up * k / 2, ORANGE, 1.3)
-    s.add(kit.person('oliver', 190, base - up * 20 + 34, .52, 1, 70), kit.person('oliver', 520, base, .62, 1, 20))
+    s.add(kit.person('oliver', 190, base - up * 17, .32, 1, 70), kit.person('oliver', 545, base - up * 4, .32, 1, 20))
     s.line(20, base, 690, base, INK, 2.5)
     for y in (1, 2, 10, 20):
-        s.line(355, base - up * y, 362, base - up * y, INK, 1.5)
-        s.text(366, base - up * y + 5, f"{y} {t['m']}", at='start', size=14) if y != 1 else None
-    s.line(358, base, 358, 30, INK, 1.5)
+        s.line(351, base - up * y, 358, base - up * y, INK, 1.5)
+        s.text(361, base - up * y + 5, f"{y} {t['m']}", at='start', size=14) if y != 1 else None
+    s.line(354, base, 354, 30, INK, 1.5)
     s.text(190, 404, t['aisle'], bold=True)
-    s.text(540, 404, t['roof'], bold=True)
+    s.text(545, 404, t['roof'], bold=True)
     s.text(460, base - up * 20 + 5, t['ladder'], at='start', size=15)
     s.arrow(452, base - up * 20, 420, base - up * 20, GREY, 2)
     s.text(350, 432, t['wide'], size=14)
@@ -119,8 +119,19 @@ def windows(t, num):
     return s
 
 
+def rug(s, a, b, top, low, colour):
+    """An open rug with round corners, cut off where the wall ends."""
+    def r(x, y):
+        return 11 if 70 < x < 630 and 60 < y < 280 else 0
+    d = f'M{a + r(a, top)} {top}'
+    for (x, y), (u, v), (p, q) in (((b, top), (-1, 0), (0, 1)), ((b, low), (0, -1), (-1, 0)), ((a, low), (1, 0), (0, -1)), ((a, top), (0, 1), (1, 0))):
+        k = r(x, y)
+        d += f'L{x + u * k} {y + v * k}Q{x} {y} {x + p * k} {y + q * k}'
+    s.path(d + 'Z', colour, colour, 1.8, .16, 'stroke-dasharray="4 3"')
+
+
 def strips(t, num):
-    s = Sheet(700, 370)
+    s = Sheet(700, 386)
     def at(x):
         return 70 + 560 * float(x)
     s.text(350, 28, t['every'], bold=True)
@@ -128,17 +139,16 @@ def strips(t, num):
     for i, (a, b, n) in enumerate(STRIPS):
         p, q = at(max(a, 0)), at(min(b, 1))
         colour = (ORANGE, BLUE)[i % 2]
-        s.rect(p, 60, q - p, 220, colour, opacity=.22)
+        for k in range(n):
+            rug(s, max(p - 12, 70), min(q + 12, 630), max(60, 60 + 220 * k / n - 10), min(280, 60 + 220 * (k + 1) / n + 10), colour)
         for x, inside in ((p, a > 0), (q, b < 1)):
             if inside:
                 s.line(x, 60, x, 280, INK, 2, '6 5')
-        for k in range(n):
-            s.ring((p + q) / 2, 60 + 220 * (k + .5) / n, (q - p) / 2 - 24, 100 / n + 8 if n > 2 else 58, colour, 1.8)
         s.rect(p, 294 + 14 * (i % 2), q - p, 8, colour)
         s.text((p + q) / 2, 344, f"{n} {t['nrugs']}", bold=True)
     s.text(at(0) - 8, 300, '0', at='end', size=15)
     s.text(at(1) + 8, 300, '1', at='start', size=15)
-    s.text(350, 366, '3 + 5 + 2 + 4 = 14', size=15)
+    s.text(350, 372, '3 + 5 + 2 + 4 = 14', size=15)
     return s
 
 

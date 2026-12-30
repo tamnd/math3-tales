@@ -5,13 +5,13 @@ form: 2
 
 Một bức tường rộng bằng một sợi dây và cao bằng một sợi dây. Đấy không phải câu đố, mà là cách ông Bernard ghi vào phiếu: $[0,1]\times[0,1]$. Mỗi điểm của bức tường có hai con số, số thứ nhất nói điểm ấy ở cách bao xa dọc theo sàn, số thứ hai nói điểm ấy ở cao bao nhiêu. Một thế giới ghép từ hai thế giới khác theo cách này gọi là **tích** của chúng, còn hai thế giới kia là hai **thừa số**.
 
-Thảm của bức tường là những tập mở của mặt phẳng, phần nằm trên tường. Thảm có thể mang hình gì cũng được, thủng lỗ hay tua tủa cũng được, miễn là quanh mỗi điểm của tấm thảm có một hình chữ nhật nhỏ nằm trong chính tấm ấy. Việc của ông Bernard là xem có phải khách mang thảm gì đến thì vài tấm cũng đủ hay không.
+Thảm của bức tường là những tập mở của mặt phẳng, phần nằm trên tường. Thảm có thể mang hình gì cũng được, thủng lỗ hay có tua cũng được, miễn là quanh mỗi điểm của tấm thảm có một hình chữ nhật nhỏ nằm trong chính tấm ấy. Việc của ông Bernard là xem có phải khách mang thảm gì đến thì vài tấm cũng đủ hay không.
 
 Khởi đầu khá suôn sẻ. Trên mỗi điểm của sàn có một **cột** của bức tường, mảnh như sợi tóc và cao bằng một sợi dây. Cột chẳng qua là sợi dây dựng đứng, nên compact: vài tấm thảm là phủ kín. Ông làm sang cột bên cạnh, rồi cột kế tiếp. Đến giờ cơm trưa thì ông hiểu là mình gay rồi. Mỗi cột vài tấm thì rất tốt, nhưng có tới vô số cột.
 
 ![Hình 1. Bức tường với một cột. Ba tấm thảm phủ kín cột này. Cột bên cạnh có thể cần những tấm khác.](figs/01-vi.svg)
 
-Giá như những tấm phủ kín một cột cũng phủ luôn một chút bên trái và một chút bên phải thì có thể làm theo từng dải, và dải thì đỡ hơn sợi tóc nhiều. Vậy câu hỏi là: **bên cạnh một cột có khoảng trống nào dùng chung được cho mọi độ cao không?** Người tìm ra chỗ hiểm của câu hỏi này là Oliver, và cậu tìm ra bằng cách mắc kẹt.
+Giá như những tấm phủ kín một cột cũng phủ luôn một chút bên trái và một chút bên phải thì có thể làm theo từng dải, mỗi dải lo xong vô số cột một lượt. Vậy câu hỏi là: **bên cạnh một cột có khoảng trống nào dùng chung được cho mọi độ cao không?** Người tìm ra chỗ hiểm của câu hỏi này là Oliver, và cậu tìm ra bằng cách mắc kẹt.
 
 ## Lối đi không có trần
 
@@ -33,24 +33,24 @@ Tới 20 mét thì cậu dừng, vì hết đường lên. Cậu ở giữa tậ
 
 Cậu nói đúng hoàn toàn. Ở độ cao nào cũng còn một chút chỗ trống bên vạch trắng. Thang rộng 1 cm thì lên được tới 200 mét, thang rộng 1 mm lên được tới 2000 mét, rồi cũng kẹt. Không cái thang nào đi được suốt cả lối, vì lối đi này không có chỗ hẹp nhất.
 
-Người ta phải dùng dây thừng đưa cậu xuống. Ở phòng bên có một lối đi xây theo đúng bản vẽ ấy, nhưng có trần ở độ cao 8 mét. Chỗ hẹp nhất nằm ở trên cùng, mỗi bên còn 12,5 cm, và Oliver đẩy thang qua, một tay còn đút túi quần.
+Người ta phải dùng dây thừng đưa cậu xuống. Ở phòng bên có một lối đi xây theo đúng bản vẽ ấy, nhưng có trần ở độ cao 8 mét. Chỗ hẹp nhất nằm ở trên cùng, mỗi bên còn 12,5 cm. Vẫn cái thang ấy đứng thẳng được từ sàn tới trần, và Oliver leo hết thang, một tay còn đút túi quần.
 
 ::: {.verse}
 **Giữa hà mã và hải cẩu**
 
 | Dưới chân thì rộng mênh mang,
-| Trên kia chỉ đủ một hàng kiến qua.
+| Lên cao chỉ đủ một hàng kiến qua.
 | Chỗ nào cũng trống đấy mà,
-| Chỉ không có chỗ cho ta với thầy.
-| Ai ơi đóng hộ trần này,
-| Tám gang cũng được, tám cây cũng đành.
-| Có trần thì kệ xếp quanh
-| Hẹp đâu cũng chỉ hẹp thành ấy thôi.
+| Chỉ không đủ chỗ cho ta với thang.
+| Ai ơi đóng hộ trần ngang,
+| Cao mười hay chín mươi gang cũng đành.
+| Có trần, thang cứ vót thanh,
+| Vót thêm chút nữa là thành: tới nơi.
 :::
 
 ## Ô cửa hẹp nhất trong vài ô cửa
 
-Cái trần giúp được việc gì thì một cột compact cũng giúp được việc ấy. Giả sử cả cột đứng trên điểm $x$ của sàn nằm gọn trong một tập mở $W$ của bức tường. Khi đó quanh mỗi điểm của cột có một hình chữ nhật nhỏ nằm trong $W$, giống như một ô cửa có chiều cao và bề rộng nhất định. Có vô số ô cửa, và có khi chẳng ô nào hẹp nhất. Nhưng chiều cao của các ô cửa hợp lại phủ kín cột, mà cột thì compact. Vậy chỉ cần vài ô là đủ đi từ sàn lên tới đỉnh, và **trong vài ô cửa thì phải có một ô hẹp nhất.**
+Không có trần thì đã có cột compact làm thay. Lấy vài tấm thảm phủ kín cột đứng trên điểm $x$ của sàn rồi khâu liền lại. Ta được một tập mở $W$ của bức tường, và cả cột nằm gọn trong đó. Khi đó quanh mỗi điểm của cột có một hình chữ nhật nhỏ nằm trong $W$, giống như một ô cửa có chiều cao và bề rộng nhất định. Có vô số ô cửa, và có khi chẳng ô nào hẹp nhất. Nhưng chiều cao của các ô cửa hợp lại phủ kín cột, mà cột thì compact. Vậy chỉ cần vài ô là đủ đi từ sàn lên tới đỉnh, và **trong vài ô cửa thì phải có một ô hẹp nhất.**
 
 Chẳng hạn cột đứng ở $x=0{,}5$ và ba ô cửa là đủ.
 
@@ -68,7 +68,7 @@ Ta lại gặp ngọn đèn nhỏ nhất trong phòng đọc. Trong vài thứ t
 
 ## Mười bốn tấm thảm
 
-Bây giờ ông Bernard làm lại từ đầu. Trên mỗi điểm của sàn có một cột. Vài tấm thảm phủ kín cột. Vài tấm ấy hợp lại thành một tập mở chứa trọn cột, vậy cũng chứa trọn một dải quanh cột. Thế là cùng mấy tấm ấy làm xong việc cho cả một dải.
+Bây giờ ông Bernard làm lại từ đầu. Trên mỗi điểm của sàn có một cột, và vài tấm thảm phủ kín cột. Vài tấm ấy khâu liền lại thì chứa trọn cả một dải quanh cột. Thế là cùng mấy tấm ấy làm xong việc cho cả một dải.
 
 Mỗi dải có một chân nằm trên sàn, và chân ấy là một khoảng mở của sàn. Tất cả các chân hợp lại phủ kín sàn. Mà sàn là sợi dây đủ hai đầu, nên chỉ cần vài chân. Tối hôm ấy, trong sổ của ông Bernard còn lại bốn dải.
 
@@ -86,21 +86,23 @@ Bốn dải, mỗi dải nhiều nhất năm tấm. Ông giữ lại $3+5+2+4=14
 ::: {.verse}
 **Cách xếp một bức tường**
 
-| Lấy một cột mảnh như tơ,
-| Phủ dăm ba tấm, đứng chờ kế bên.
-| Thảm lan hai phía êm êm,
-| Thành ra một dải từ thềm tới mây.
+| Cột đầu mảnh tựa sợi tơ,
+| Phủ dăm ba tấm, ai ngờ lan ra.
+| Từ sàn lên tới trần nhà
+| Kín luôn một dải, khéo là khéo tay.
 | Dải này rồi lại dải này,
 | Vài chân là kín sàn ngay, khỏi nhiều.
 | Tường cao rộng biết bao nhiêu,
-| Mà tay ta trải chỉ chiều nay xong.
+| Thế mà ta trải chỉ chiều nay xong.
 :::
 
 ## Những gì nằm vừa trong một cái hộp
 
 Đã xếp được bức tường thì bao nhiêu thứ khác cũng được theo mà không tốn thêm công. Một phần của mặt phẳng gọi là **bị chặn** nếu nằm trọn trong một hình vuông nào đó, to mấy cũng được. Một hình vuông to có đủ mép là tích của hai sợi dây đủ hai đầu, nên compact. Từ buổi tối trong phòng đọc, ta biết phần đóng của một thế giới compact thì compact. Vậy phần nào của mặt phẳng vừa đóng vừa bị chặn thì compact.
 
-Chiều ngược lại cũng đúng. Một phần compact của mặt phẳng thì đóng, theo lý lẽ về ngọn đèn nhỏ nhất. Phần ấy cũng bị chặn: cứ phủ bằng các hình vuông đủ mọi cỡ quanh điểm giữa, vài hình phải là đủ, và hình to nhất trong số ấy chứa tất cả. Đó là định lý Heine và Borel cho mặt phẳng. Định lý cũng đúng y như vậy cho đường thẳng, cho không gian quanh ta và cho thế giới của $n$ con số. **Ở đó, compact nghĩa là đóng và bị chặn.**
+Chiều ngược lại cũng đúng. Một phần compact của mặt phẳng thì đóng, theo lý lẽ về ngọn đèn nhỏ nhất. Phần ấy cũng bị chặn: cứ phủ bằng các hình vuông đủ mọi cỡ quanh điểm giữa, vài hình phải là đủ, và hình to nhất trong số ấy chứa tất cả. Đó là định lý Heine và Borel cho mặt phẳng. Định lý cũng đúng y như vậy cho đường thẳng, cho không gian quanh ta và cho thế giới của $n$ con số, nơi mỗi điểm là một bộ $n$ con số. **Ở đó, compact nghĩa là đóng và bị chặn.**
+
+Bảng dưới đây thử năm phần của mặt phẳng. Đường cong $xy=1$ trong bảng gồm mọi điểm có hai con số nhân với nhau bằng $1$, như $(1;1)$, $(2;\frac12)$ và $(\frac1{10};10)$.
 
 | Phần của mặt phẳng | Đóng? | Bị chặn? | Compact? |
 |---|---|---|---|
@@ -110,13 +112,13 @@ Chiều ngược lại cũng đúng. Một phần compact của mặt phẳng th
 | Đường cong $xy=1$ | có | không | không |
 | Ba kệ rời nhau, mỗi kệ là một sợi dây đủ hai đầu | có | có | có |
 
-![Hình 5. Hình tròn có viền, hình tròn không viền, ba chiếc kệ và đường cong xy = 1. Mép kẻ nét đứt không thuộc về tập hợp.](figs/05-vi.svg)
+![Hình 5. Hình tròn có viền và ba chiếc kệ là compact. Hình tròn không viền và đường cong xy = 1 thì không. Mép kẻ nét đứt không thuộc về tập hợp.](figs/05-vi.svg)
 
-Nhiều người thích phép thử này đến mức tưởng rằng đó là nghĩa của từ compact. Ra khỏi thế giới của $n$ con số thì cách hiểu ấy sai. Hãy nhìn lại sợi dây đã mất hai đầu, nhưng lần này coi sợi dây là cả một thế giới, không còn là một phần của đường thẳng. Trong thế giới ấy chẳng thiếu thứ gì, nên toàn bộ sợi dây là đóng. Sợi dây cũng không dài quá một mét. Vậy mà vẫn không compact, chuyện này thì Oliver biết rõ hơn ai hết.
+Nhiều người thích phép thử này đến mức tưởng rằng đó là nghĩa của từ compact. Ra khỏi thế giới của $n$ con số thì cách hiểu ấy sai. Hãy nhìn lại sợi dây đã mất hai đầu, nhưng lần này coi sợi dây là cả một thế giới, không còn là một phần của đường thẳng. Đường thẳng thì thấy thiếu hai đầu, còn thế giới này không biết đến đầu nào, và chẳng có gì nằm ngoài nó cả. Vậy xét trong chính nó, toàn bộ sợi dây là tập đóng. Sợi dây cũng không dài quá một mét. Vậy mà vẫn không compact, chuyện này thì Oliver biết rõ hơn ai hết.
 
 ## Những cái bóng
 
-Alice giơ chiếc đèn lồng bên một khối thủy tinh, và khối ấy đổ bóng xuống sàn. Cái bóng quên độ cao, chỉ giữ lại chỗ trên sàn. Đó là một cỗ máy liên tục. Vậy bóng của một thế giới compact thì compact, và nhờ thế đọc ngược được định lý: **nếu tích của hai thế giới khác rỗng là compact thì mỗi thừa số đều compact**, vì mỗi thừa số là một cái bóng của tích. Tấm thảm trải rộng một mét mà dài vô tận thì đừng hòng vào vali.
+Alice treo chiếc đèn lồng thật cao phía trên một khối gỗ hình lập phương để ánh sáng rọi thẳng xuống, và khối gỗ đổ bóng trên sàn. Cái bóng quên độ cao, chỉ giữ lại chỗ trên sàn. Đó là một cỗ máy liên tục. Vậy bóng của một thế giới compact thì compact, và nhờ thế có luôn chiều ngược lại của định lý: **nếu tích của hai thế giới khác rỗng là compact thì mỗi thừa số đều compact**, vì mỗi thừa số là một cái bóng của tích. Dải lụa rộng một mét mà dài vô tận thì đừng hòng vào vali.
 
 Thế bóng của một tập đóng có đóng không? Hãy lấy đường cong $xy=1$, một tập đóng của mặt phẳng. Bóng của đường cong trên trục ngang là cả trục trừ điểm $0$, vì mỗi $x$ khác $0$ có độ cao $\frac1x$. Đây không phải tập đóng. Ở gần $0$, đường cong chạy vút lên cao, và cái bóng để rơi mất một điểm.
 
@@ -128,7 +130,7 @@ Trong lối đi có trần thì không thể xảy ra chuyện đó. Nếu các 
 
 ![Hình 7. Từ sợi tóc đến một dải, từ các dải đến bức tường.](figs/07-vi.svg)
 
-Muốn xếp một tích, ta xếp một cột, tìm ô hẹp nhất trong vài ô cửa rồi được luôn cả một dải. Sau đó vài dải là đủ. Vô số cột đã được phủ, mà không ai phải trải quá mười bốn tấm thảm.
+Muốn xếp một tích, ta xếp một cột, tìm ô hẹp nhất trong vài ô cửa rồi được luôn cả một dải. Sau đó vài dải là đủ. Vô số cột đã được phủ kín, mà ông Bernard chỉ phải giữ lại mười bốn tấm thảm.
 
 Nhưng trời đã khuya. Ông Bernard cất tấm thảm cuối cùng lên kệ rồi đấm lưng. Gặp thế giới mới nào ông cũng phải sẵn sàng đón đủ mọi thứ thảm mà khách có thể mang đến, và ông đã làm như vậy suốt bốn mươi năm. Có phép thử nào nhanh hơn thảm không?
 
@@ -159,14 +161,14 @@ $X\times Y$ là thế giới của mọi cặp $(x;y)$ với $x$ lấy từ $X$ 
 
 1. Oliver mang một cái thang rộng 4 cm vào lối đi không trần. Tới độ cao nào thì thang chạm vào hai kệ?
 2. Lấy bức tường rồi bỏ đi đúng một điểm ở góc. Bóng trên sàn vẫn là sợi dây đủ hai đầu, bóng trên cạnh bên cũng thế. Phần còn lại của bức tường có compact không?
-3. Tập các điểm $(x;y)$ của mặt phẳng có $x^2+4y^2\le 4$ có compact không? Còn $x^2-4y^2\le 4$ thì sao?
+3. Tập các điểm $(x;y)$ của mặt phẳng có $x^2+4y^2\le 4$ có compact không? Còn $x^2-4y^2\le 4$ thì sao? Hãy xem trước những điểm nằm trên hai trục.
 
 ::: {.answers}
-**Lời giải.** 1. Mỗi bên cần 2 cm, và $\frac1y=0{,}02$ cho $y=50$ mét. 2. Không. Phần còn lại không đóng, vì thiếu điểm ở góc trong khi có những điểm của bức tường gần góc ấy bao nhiêu cũng được. Hai cái bóng compact chưa chứng tỏ được chính vật ấy compact. 3. Tập thứ nhất là một hình bầu dục có đủ viền. Tập này đóng và nằm trong hình vuông từ $-2$ đến $2$, nên compact. Tập thứ hai chứa cả trục đứng, nên không bị chặn và không compact.
+**Lời giải.** 1. Mỗi bên cần 2 cm, và $\frac1y=0{,}02$ cho $y=50$ mét. 2. Không. Phần còn lại không đóng, vì thiếu điểm ở góc trong khi có những điểm của bức tường gần góc ấy bao nhiêu cũng được. Hai cái bóng compact chưa chứng tỏ được chính vật ấy compact. 3. Tập thứ nhất là một hình bầu dục có đủ viền, đi từ $-2$ đến $2$ trên trục ngang và từ $-1$ đến $1$ trên trục đứng. Tập này đóng và nằm trong hình vuông từ $-2$ đến $2$, nên compact. Tập thứ hai chứa cả trục đứng, vì $-4y^2\le 4$ đúng với mọi $y$, nên không bị chặn và không compact.
 :::
 
 ## Ghi chú lịch sử
 
-**Bổ đề hầu như không ai để ý.** Năm 1895, Pierre Cousin viết một bài báo dài về hàm nhiều biến. Trong đó có một bổ đề nói về một mảnh của mặt phẳng nằm trong một đường viền kín. Giả sử mỗi điểm của mảnh ấy, kể cả điểm trên viền, là tâm của một đường tròn, nhỏ mấy cũng được. Khi đó có thể chia mảnh ấy thành hữu hạn miền, miền nào cũng nằm trong một đường tròn như thế. Đó chính là bức tường với những tấm thảm, mười một năm trước khi có từ compact. Bổ đề này phần lớn bị bỏ qua. Người ta thường gán cho Lebesgue, người công bố chứng minh của mình năm 1904.
+**Bổ đề hầu như không ai để ý.** Năm 1895, Pierre Cousin viết một bài báo dài về hàm nhiều biến. Trong đó có một bổ đề nói về một mảnh của mặt phẳng nằm trong một đường viền kín. Giả sử mỗi điểm của mảnh ấy, kể cả điểm trên viền, là tâm của một đường tròn, nhỏ mấy cũng được. Khi đó có thể chia mảnh ấy thành hữu hạn miền, miền nào cũng nằm trong một đường tròn như thế. Đó chính là bức tường với những tấm thảm, mười một năm trước khi có từ compact. Bổ đề này phần lớn bị bỏ qua. Bổ đề thường được gán cho Lebesgue, người công bố chứng minh của mình năm 1904.
 
 *Nguồn: Manya Raman-Sundström, "A pedagogical history of compactness", arXiv 1006.4131, 2014.*

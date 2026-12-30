@@ -11,7 +11,7 @@ He began quite well. Above each point of the floor stands a **column** of the wa
 
 ![Figure 1. The wall with one column. Three rugs cover the column. The next column may need others.](figs/01-en.svg)
 
-If rugs that cover a column also covered a little to the left and to the right of it, one could go on in strips, and strips are fewer than hairs. So the question is this. **Is there room beside a column, the same room at each height?** It was Oliver who found out what is wrong with this question, and he found it out by getting stuck.
+If rugs that cover a column also covered a little to the left and to the right of it, one could go on in strips, and each strip would settle infinitely many columns at one stroke. So the question is this. **Is there room beside a column, the same room at each height?** It was Oliver who found out what is wrong with this question, and he found it out by getting stuck.
 
 ## The aisle without a ceiling
 
@@ -33,13 +33,13 @@ At 20 metres he stopped, because he had to. He was between HARP and HEDGEHOG, wi
 
 He was perfectly right. At each height there is some room beside the white line. A ladder of 1 cm would have come up to 200 metres, a ladder of 1 mm up to 2000 metres, and then these too are stuck. No ladder fits all the way, for the aisle has no narrowest place.
 
-They fetched him down with a rope. In the next room there was an aisle built after the same plan, but it had a ceiling at 8 metres. There the narrowest place is at the top, with 12.5 cm on each side, and Oliver rolled his ladder through it with his hands in his pockets.
+They fetched him down with a rope. In the next room there was an aisle built after the same plan, but it had a ceiling at 8 metres. There the narrowest place is at the top, with 12.5 cm on each side. The same ladder stood upright from the floor to the ceiling, and Oliver climbed all of it with one hand in his pocket.
 
 ::: {.verse}
 **Between Harp and Hedgehog**
 
 | There is room at the bottom to dance and to lie,
-| There is room at the top for a flea,
+| Higher up there is room for a flea,
 | There is room at each height, be it ever so high,
 | But not for a ladder and me.
 |
@@ -51,7 +51,7 @@ They fetched him down with a rope. In the next room there was an aisle built aft
 
 ## The narrowest of a few windows
 
-What the ceiling does, a compact column does in general. Suppose that the column over the floor point $x$ lies inside an open set $W$ of the wall. Each point of the column then has a small rectangle in $W$ round it, a window with a certain height and a certain width. There are infinitely many windows, and perhaps none of them is the narrowest. But the heights of the windows cover the column, and the column is compact. So a few windows are enough from the floor to the top, and **among a few windows one is the narrowest.**
+What the ceiling does, a compact column does in general. Let the few rugs that cover the column over the floor point $x$ be sewn together. They make one open set $W$ of the wall, and the whole column lies inside it. Each point of the column then has a small rectangle in $W$ round it, a window with a certain height and a certain width. There are infinitely many windows, and perhaps none of them is the narrowest. But the heights of the windows cover the column, and the column is compact. So a few windows are enough from the floor to the top, and **among a few windows one is the narrowest.**
 
 For example, let the column stand at $x=0.5$ and let three windows be enough.
 
@@ -69,7 +69,7 @@ It is the smallest lamp of the reading room once more. A few things have a small
 
 ## Fourteen rugs
 
-Now Bernard could start again. Over each floor point stands a column. A few rugs cover the column. Together these few rugs are an open set that contains the column, so they contain a strip round it. Thus the same few rugs do the work for a whole strip.
+Now Bernard could start again. Over each floor point stands a column, and a few rugs cover the column. Sewn together these few rugs contain a strip round it. Thus the same few rugs do the work for a whole strip.
 
 Each strip has a foot on the floor, and the foot is an open piece of the floor. All feet together cover the floor. But the floor is a string with both its ends, so a few feet are enough. That evening four strips were left on Bernard's list.
 
@@ -102,7 +102,9 @@ Four strips with at most five rugs each. He kept $3+5+2+4=14$ rugs, or even fewe
 
 With the wall in the suitcase, a great many other things follow at no cost. A part of the plane is called **bounded** if it lies in some square, perhaps a very large one. A large square with its edge is a product of two strings with their ends, so it is compact. We know from the reading room that a closed part of a compact world is compact. So each part of the plane that is closed and bounded is compact.
 
-It is also true the other way round. A compact part of the plane is closed, by the argument with the smallest lamp. And it is bounded: cover it with the squares of all sizes about the middle, and a few of them must be enough, so the largest of these few holds everything. This is the theorem of Heine and Borel for the plane, and it holds in the same way for the line, for our space and for the world of $n$ numbers. **There compact means closed and bounded.**
+It is also true the other way round. A compact part of the plane is closed, by the argument with the smallest lamp. And it is bounded: cover it with the squares of all sizes about the middle, and a few of them must be enough, so the largest of these few holds everything. This is the theorem of Heine and Borel for the plane, and it holds in the same way for the line, for our space and for the world of $n$ numbers, in which each point is a list of $n$ numbers. **There compact means closed and bounded.**
+
+The table tests five parts of the plane. The curve $xy=1$ in it is made of all points whose two numbers have the product $1$, such as $(1,1)$, $(2,\frac12)$ and $(\frac1{10},10)$.
 
 | Part of the plane | Closed? | Bounded? | Compact? |
 |---|---|---|---|
@@ -112,13 +114,13 @@ It is also true the other way round. A compact part of the plane is closed, by t
 | The curve $xy=1$ | yes | no | no |
 | Three separate shelves, each a string with both ends | yes | yes | yes |
 
-![Figure 5. A disc with its edge, a disc without it, three shelves and the curve xy = 1. A dashed edge does not belong to the set.](figs/05-en.svg)
+![Figure 5. A disc with its edge and three shelves are compact. A disc without its edge and the curve xy = 1 are not. A dashed edge does not belong to the set.](figs/05-en.svg)
 
-Many people like this test so much that they take it for the meaning of the word. That goes wrong outside the world of $n$ numbers. Look at the string without its ends once more, but now as a world of its own and not as a part of the line. In this world nothing is missing, so the whole of it is closed. It is no longer than one metre. And yet it is not compact, as Oliver knows best of all.
+Many people like this test so much that they take it for the meaning of the word. That goes wrong outside the world of $n$ numbers. Look at the string without its ends once more, but now as a world of its own and not as a part of the line. The ends are missing from the line, but in this world there are no ends, and nothing at all lies outside it. So the whole of it is closed in itself. It is no longer than one metre. And yet it is not compact, as Oliver knows best of all.
 
 ## Shadows
 
-Alice held the lantern beside a glass cube, and the cube threw its shadow on the floor. The shadow forgets the height and keeps the place on the floor. It is a continuous machine. So what it makes of a compact world is compact, and from this one can read the theorem backwards: **if a product of two worlds that are not empty is compact, then each factor is compact**, for it is a shadow of the product. A carpet that is one metre wide and endlessly long will never go in.
+Alice hung the lantern high above a wooden cube, so that the light fell straight down, and the cube threw its shadow on the floor. The shadow forgets the height and keeps the place on the floor. It is a continuous machine. So what it makes of a compact world is compact, and from this one can read the theorem backwards: **if a product of two worlds that are not empty is compact, then each factor is compact**, for it is a shadow of the product. A ribbon that is one metre wide and endlessly long will never go in.
 
 Is the shadow of a closed set closed as well? Take the curve $xy=1$, which is closed in the plane. Its shadow on the horizontal axis is the whole axis except the point $0$, because each $x$ except $0$ has the height $\frac1x$. This is not a closed set. Near $0$ the curve runs away into the height, and the shadow loses a point.
 
@@ -130,7 +132,7 @@ In an aisle with a ceiling that cannot happen. If the heights form a compact wor
 
 ![Figure 7. From a hair to a strip, and from strips to a wall.](figs/07-en.svg)
 
-To pack a product, one packs a column, looks for the narrowest of a few windows and gets a strip for nothing. Then a few strips are enough. Infinitely many columns have been done, and nobody has laid more than fourteen rugs.
+To pack a product, one packs a column, looks for the narrowest of a few windows and gets a strip for nothing. Then a few strips are enough. Infinitely many columns are covered, and Bernard has kept no more than fourteen rugs.
 
 But it had grown late. Bernard put the last rug on the shelf and rubbed his back. For each new world he has to be ready for all rugs that a customer could ever bring, and he has done this for forty years. Is there a quicker test than rugs?
 
@@ -161,10 +163,10 @@ $X\times Y$ is the world of all pairs $(x,y)$ with $x$ from $X$ and $y$ from $Y$
 
 1. Oliver takes a ladder that is 4 cm wide into the aisle without a ceiling. At which height does it touch the shelves?
 2. Take the wall and remove one corner point. The shadow on the floor is still a string with both ends, and so is the shadow on the side. Is the rest of the wall compact?
-3. Is the set of all points $(x,y)$ of the plane with $x^2+4y^2\le 4$ compact? What about $x^2-4y^2\le 4$?
+3. Is the set of all points $(x,y)$ of the plane with $x^2+4y^2\le 4$ compact? What about $x^2-4y^2\le 4$? Look first at the points on the two axes.
 
 ::: {.answers}
-**Answers.** 1. It needs 2 cm on each side, and $\frac1y=0.02$ gives $y=50$ metres. 2. No. The rest is not closed, because the corner is missing and points of the wall come as near to it as you like. Two compact shadows do not prove that the thing itself is compact. 3. The first set is an oval with its edge. It is closed, and it lies in the square from $-2$ to $2$, so it is compact. The second contains the whole vertical axis, so it is not bounded and not compact.
+**Answers.** 1. It needs 2 cm on each side, and $\frac1y=0.02$ gives $y=50$ metres. 2. No. The rest is not closed, because the corner is missing and points of the wall come as near to it as you like. Two compact shadows do not prove that the thing itself is compact. 3. The first set is an oval with its edge. It reaches from $-2$ to $2$ on the horizontal axis and from $-1$ to $1$ on the vertical one. It is closed, and it lies in the square from $-2$ to $2$, so it is compact. The second contains the whole vertical axis, because $-4y^2\le 4$ is true for each $y$. So it is not bounded and not compact.
 :::
 
 ## History notes
