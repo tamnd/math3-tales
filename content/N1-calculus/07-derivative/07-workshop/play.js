@@ -2,10 +2,10 @@ Tales.start('two-sides', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', BLUE = '#1d4ed8', ORANGE = '#c2410c', GREEN = '#166534', GREY = '#8a857a', LAST = 24;
   // each curve is counted from the place that is asked about, so all of them go through (0, 0)
   const curves = [
-    { name: vi ? 'nút bấc' : 'cork', f: x => ((10 + x) ** 2 - 100) / 10, end: vi ? 'Cả hai khép về 2.' : 'Both close in on 2.' },
-    { name: vi ? 'bánh xe mới' : 'new wheel', f: x => Math.max(0, 2 * x), end: vi ? 'Một bên cứ là 0, một bên cứ là 2: chỗ gãy.' : 'One stays 0 and the other stays 2: a corner.' },
+    { name: vi ? 'nút bấc' : 'cork', f: x => ((10 + x) ** 2 - 100) / 10, end: vi ? 'Cả hai tiến về 2.' : 'Both close in on 2.' },
+    { name: vi ? 'bánh xe mới' : 'new wheel', f: x => Math.max(0, 2 * x), end: vi ? 'Một bên cứ là 0, một bên cứ là 2: điểm gãy.' : 'One stays 0 and the other stays 2: a corner.' },
     { name: vi ? 'vết nứt' : 'crack', f: x => Math.cbrt(x), end: vi ? 'Hai số bằng nhau, nhưng cứ lớn mãi: dựng đứng.' : 'They are equal, but they grow without end: upright.' },
-    { name: vi ? 'tốc độ ở thùng thư bốn' : 'speed at box four', f: x => (x < 0 ? 2 * x : 3 * x * x), end: vi ? 'Một bên cứ là 2, một bên tiến về 0: chỗ gãy.' : 'One stays 2 and the other goes to 0: a corner.' }];
+    { name: vi ? 'vận tốc ở thùng thư bốn' : 'speed at box four', f: x => (x < 0 ? 2 * x : 3 * x * x), end: vi ? 'Một bên cứ là 2, một bên tiến về 0: điểm gãy.' : 'One stays 2 and the other goes to 0: a corner.' }];
   const show = v => num(v, 4).replace(/[.,]?0+$/, '');
   let pick = 0, step = 0;
   const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Một đoạn của đường cong quanh điểm đã chọn, với một đường kẻ sang trái và một đường kẻ sang phải.' : 'A piece of the curve around the point, with one line to the left and one line to the right.' });

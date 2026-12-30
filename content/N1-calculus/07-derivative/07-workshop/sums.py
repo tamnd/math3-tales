@@ -34,8 +34,10 @@ if __name__ == '__main__':
     assert [round(a, 1) for a, b in got[2]] == [1.0, 4.6, 21.5, 100.0] and all(a == b for a, b in got[2])
     assert got[3] == [(2, 3), (2, .3), (2, .03), (2, .003)]
     # the mirror always meets the axis 5 above the point
-    assert [mirror(x) - F(x * x, 10) for x in (2, 4, 5, 8)] == [5] * 4 and [mirror(x) for x in (2, 4, 5, 8)] == [F(27, 5), F(33, 5), F(15, 2), F(57, 5)]
+    assert [mirror(x) - F(x * x, 10) for x in (2, 4, 5, 6, 8)] == [5] * 5
+    assert [mirror(x) for x in (2, 4, 5, 6, 8)] == [F(27, 5), F(33, 5), F(15, 2), F(43, 5), F(57, 5)]
     # the sugar
+    assert 3 ** 3 - 2 ** 3 == 19 and 6 ** 3 == 216 < 331 < 7 ** 3
     assert shell(4) == (48, 12, 1) and sum(shell(4)) == 5 ** 3 - 4 ** 3 == 61 and sum(shell(10)) == 331 and shell(10) == (300, 30, 1)
     assert [round(100 * shell(n)[0] / sum(shell(n))) for n in (1, 4, 10, 100)] == [43, 79, 91, 99]
     # puzzles
