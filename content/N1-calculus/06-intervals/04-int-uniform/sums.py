@@ -51,11 +51,12 @@ if __name__ == '__main__':
     assert all((sqrt(x) - sqrt(y))**2 <= abs(x - y) + 1e-12 for x in grid[::4] for y in grid)
     assert sqrt(.01) == .1 and round(sqrt(.26) - .5, 4) == .0099 and isqrt(10**4) == 100
     # the endless square
-    assert all((n + F(1, n))**2 - n**2 == 2 + F(1, n * n) for n in range(1, 50)) and (10 + F(1, 10))**2 - 100 == F('2.01')
-    assert (1000 + F(1, 1000))**2 - 1000**2 > 2
-    # x squared on [0, 1]: the table with the step 0.005
-    assert all(abs(x * x - y * y) <= 2 * abs(x - y) + 1e-12 for x in grid[::4] for y in grid) and 1 / .005 + 1 == 201
+    assert all((n + F(1, n))**2 - n**2 == 2 + F(1, n * n) for n in range(1, 50)) and F('100.01')**2 - 100**2 == F('2.0001')
+    assert F('1000.001')**2 - 1000**2 > 2 and F(100, 10) == 10                    # the even slope: 100 metres of path, 10 metres up
+    # x squared on [0, 1]: the table with the step 0.01, so that the nearest entry is at most 0.005 away
+    assert all(abs(x * x - y * y) <= 2 * abs(x - y) + 1e-12 for x in grid[::4] for y in grid) and F(1) / F(1, 100) + 1 == 101
+    assert all(abs(F(k, 5000)**2 - F(round(F(k, 50)), 100)**2) < F(1, 100) for k in range(5001))
     # the questions: x cubed on [-1, 1], the wall from 0.01 km on
     assert all(abs(x**3 - y**3) <= 3 * abs(x - y) + 1e-12 for x in [k / 50 for k in range(-50, 51)] for y in [k / 50 for k in range(-50, 51)])
-    assert near(F(1, 100)) * 1000 == F(10, 1001) and F(10, 1001) > F(9, 1000)
+    assert near(F(1, 100)) * 1000 == F(10, 1001) and F(10, 1001) > F(9, 1000) and F(990) / F(9, 1000) > 100_000
     print('ok')

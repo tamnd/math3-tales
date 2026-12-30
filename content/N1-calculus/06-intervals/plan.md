@@ -28,7 +28,7 @@ The path of 6.1 and 6.4 is 3,200 m long on the map, with a post each 50 m. It is
 | 6.4 | On $1/x$ next to the missing end the ropes shrink to 0 | A short enough rope is good enough | The wall on the professor's napkin |
 | 6.4 | Two walkers who come together, while their heights stay apart, prove that no rope will do | One must try each rope | The places $1/n$ and $1/(n+1)$ |
 | 6.4 | On a closed interval continuous means uniformly continuous. The bad pairs crowd at a place that has a good rope of its own | One takes the smallest of all ropes, and infinitely many ropes have one | Crowding pairs of boots |
-| 6.4 | Steep is not the same as bad: $\sqrt x$ is steep at 0 and one rope does it. An endless $x^2$ has no wall, and none does it | It is all about steepness | A table of four slopes |
+| 6.4 | Steep is not the same as bad: $\sqrt x$ is steep at 0 and one rope does it. An endless $x^2$ has no wall, and none does it | It is all about steepness | Four slopes, and an even slope for ever that is harmless |
 | 6.5 | An inverse reads the table from right to left. It exists when no value comes twice | Each table can be read backwards | The professor in the fog, and soup for three places |
 | 6.5 | Strictly increasing is enough. For a continuous function on an interval it is also necessary | One could go up and down and still never repeat a height | The hump, once more |
 | 6.5 | The graph of the inverse is the mirror image in the line $y=x$, so steep becomes flat | $f^{-1}$ is $1/f$ | Butter paper, folded at the diagonal |

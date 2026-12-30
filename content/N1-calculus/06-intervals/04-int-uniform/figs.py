@@ -9,13 +9,13 @@ TEXT = {
         m='metres from the bridge', y='height (m)', rope='rope {} m', km='kilometres from the end', r='longest good rope (m)', path='the path of the hut', nap='the wall on the napkin', least='31.25', steep='steepest piece',
         gone='missing', apart='{} m apart', up='100 m', root='√x: one box fits everywhere', square='x²: far out it does not fit', x='x', gap='less than 1/n m', stretch='stretch around c', plus='5 m up', minus='5 m down', level='height at c', first='1st', second='2nd',
         board='{} m', comma=',',
-        road=[('The order form', 'one rope for all'), ('Each place', 'has its own rope'), ('Rope first', 'then the place'), ('The wall', 'two walkers win'),
+        road=[('The order form', 'one rope for all'), ('Each place', 'has its own rope'), ('The wall', 'two walkers win'),
               ('Both ends', 'the pairs crowd'), ('c has a rope', 'so there is one'), ('Still open', 'how long is it?')]),
     'vi': dict(
         m='khoảng cách từ cây cầu (m)', y='độ cao (m)', rope='dây {} m', km='khoảng cách đến đầu tường (km)', r='dây dài nhất dùng được (m)', path='đường lên lều', nap='bức tường trên khăn giấy', least='31,25', steep='khúc dốc nhất',
-        gone='bị thiếu', apart='cách nhau {} m', up='100 m', root='√x: khung nào cũng vừa', square='x²: đi xa thì không vừa', x='x', gap='chưa đến 1/n m', stretch='quãng quanh c', plus='lên 5 m', minus='xuống 5 m', level='độ cao tại c', first='1', second='2',
+        gone='bị thiếu', apart='cách nhau {} m', up='100 m', root='√x: một khung vừa mọi chỗ', square='x²: đi xa thì không vừa', x='x', gap='chưa đến 1/n m', stretch='quãng quanh c', plus='lên 5 m', minus='xuống 5 m', level='độ cao tại c', first='1', second='2',
         board='{} m', comma='',
-        road=[('Tờ đơn', 'một dây cho tất cả'), ('Mỗi chỗ', 'có dây của mình'), ('Cắt dây trước', 'chỉ chỗ sau'), ('Bức tường', 'hai người đi bộ thắng'),
+        road=[('Tờ đơn', 'một dây cho tất cả'), ('Mỗi chỗ', 'có dây của mình'), ('Bức tường', 'hai người đi bộ thắng'),
               ('Đủ hai đầu', 'các cặp dồn đông'), ('c có dây', 'nên có dây chung'), ('Còn để ngỏ', 'dây dài bao nhiêu?')]),
 }
 TEXT['en']['titles'] = ['Three small graphs of the path with boxes. At 1,300 metres the box is wide, at 2,200 narrower, at 2,800 only 31 metres to each side',
@@ -24,14 +24,14 @@ TEXT['en']['titles'] = ['Three small graphs of the path with boxes. At 1,300 met
                         'The wall with three pairs of points. Each pair has the same step of 100 metres upwards, and the steps to the side become shorter',
                         'Left: the square root with four boxes of the same size, and the curve stays in each. Right: x squared, and it leaves the last boxes through the top and the bottom',
                         'A band of 5 metres above and below the height at c. Two walkers stand close together inside it',
-                        'Seven boxes from the order form to the open question']
+                        'Six boxes from the order form to the open question']
 TEXT['vi']['titles'] = ['Ba đồ thị nhỏ của con đường có khung. Tại 1300 mét khung rộng, tại 2200 hẹp hơn, tại 2800 chỉ 31 mét về mỗi phía',
                         'Một dãy biển chạm nhau, tấm nào cũng ghi 800 m, trên một con đường gần như bằng phẳng',
                         'Bên trái: dây dài nhất dùng được dọc đường lên lều, không bao giờ dưới 31,25 mét. Bên phải: dây dài nhất dùng được trên bức tường, tụt về 0 ở đầu tường bị thiếu',
                         'Bức tường có ba cặp điểm. Cặp nào cũng có bậc lên 100 mét, còn bước sang ngang thì ngắn dần',
                         'Bên trái: căn bậc hai với bốn khung bằng nhau, đường cong nằm trọn trong từng khung. Bên phải: x bình phương, đường cong vượt ra khỏi cạnh trên và cạnh dưới của các khung cuối',
                         'Một dải 5 mét ở trên và dưới độ cao tại c. Hai người đi bộ đứng sát nhau trong dải',
-                        'Bảy ô từ tờ đơn đặt hàng đến câu hỏi còn để ngỏ']
+                        'Sáu ô từ tờ đơn đặt hàng đến câu hỏi còn để ngỏ']
 
 
 def big(t, n):
@@ -139,9 +139,9 @@ def slopes(t, num):
     s = Sheet(700, 340)
     s.text(195, 24, t['root'], bold=True)
     at = frame(s, t, (70, 60, 240, 210), (0, .5, 1), (0, .5, 1), t['x'])
-    for a in (0, .25, .55, .9):
+    for a in (0, .2, .45, .75):
         x, y = max(a, 0), sqrt(a)
-        left, right = max(x - .04, 0), x + .04
+        left, right = max(x - .03, 0), x + .03
         (p, q), (u, v) = at(left, y + .2), at(right, max(y - .2, 0))
         s.rect(p, q, u - p, v - q, ORANGE, opacity=.18)
         s.poly([(p, q), (u, q), (u, v), (p, v)], stroke=ORANGE, width=1.8)
@@ -181,7 +181,7 @@ def crowd(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 320)
+    s = Sheet(700, 214)
     s.road(t['road'])
     return s
 
