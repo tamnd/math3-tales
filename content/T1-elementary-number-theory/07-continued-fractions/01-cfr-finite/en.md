@@ -5,23 +5,23 @@ quote: "Sooner or later it all comes to me, and nobody has ever asked me what I 
 by: "The bucket for leftovers"
 ---
 
-Urradom cuts gears in the highest village of the Bell Hills, and she counts teeth with her thumb while she talks, so one never knows whether "twenty-nine" is an answer or a tooth. She is about fifty. She wears her red hair in a knot and a magnifying glass on her forehead, and she has wheels on all four walls of her workshop and on the ceiling too. That morning two brass wheels lay on her bench. They had run in the chimes of the village for two hundred years, and they had run so faithfully that they had no teeth left. They were two smooth discs, a large one and a small one.
+Urradom cuts gears in the highest village of the Bell Hills, and she counts teeth with her thumb while she talks, so one never knows whether "twenty-nine" is an answer or a tooth. She wears her red hair in a knot and a magnifying glass on her forehead, and wheels hang on all four walls of her workshop. That morning two brass wheels lay on her bench. They had run in the chimes of the village for two hundred years, so faithfully that no teeth were left, only two smooth discs, a large one and a small one.
 
-Urradom was to cut two new wheels with the old numbers of teeth. She had already laid a strip of paper once round the edge of each disc and cut it off where it met its own beginning. Wheels that run together have teeth of the same width, so a wheel with more teeth has a longer edge. The long strip was as long as the large wheel had tooth widths, and the short strip as long as the small one had. But nobody could say how wide a tooth had been, and there was no ruler in the workshop. There had been one, but it had opinions.
+Urradom was to cut two new wheels with the old numbers of teeth. She had laid a strip of paper once round each disc and cut it off where it met its own beginning. On wheels that run together, a tooth and the gap beside it take up the same length of the edge. Let us call this length a step. The long strip was as many steps long as the large wheel had had teeth, and the short strip as many as the small one. (Worn wheels are really a little too small. Here we let the strips be exact.) But nobody could say how long a step had been, and the only ruler in the workshop held the window open.
 
 How can one find two numbers of teeth from two strips of paper with nothing on them?
 
 ## The short strip measures the long one
 
-The only measure in the house was the other strip. So Oliver laid the short strip along the long one. It fitted twice, and a bit of the long strip was left over. "Two and a bit," he said, tore off the bit and dropped it into the bucket under the bench. The bucket had a label, LEFTOVERS, MONDAY, and it was full of bits.
+The only measure in the house was the other strip. So Oliver laid the short strip along the long one. It fitted twice, and a bit of the long strip was left over. "Two and a bit," he said, tore off the bit and dropped it into the bucket. The bucket had a label, LEFTOVERS, SUNDAY, and it was full of bits.
 
-Urradom took her thumb off the wheel, which she did only in emergencies, and fetched the bit out again. Hundreds of pairs of wheels, she said, can say "two and a bit". What makes this pair different from all the others is in the bit.
+Urradom took her thumb off the wheel, which she did only in emergencies, and fetched the bit out again. Hundreds of pairs of wheels, she said, can say "two and a bit". What is special about this pair is in the bit.
 
-But how long is the bit? You cannot say how many times the short strip goes into it, because it is shorter than the short strip. So turn the question round, and ask how many times the bit goes into the short strip. That is more than once, and one can count it. The bit fitted three times, and a second bit was left over, smaller than the first.
+But how long is the bit? The short strip cannot tell, because it is longer. So turn the question round, and ask how many times the bit goes into the short strip. The bit fitted three times, and a second bit was left over, smaller than the first.
 
 ![Figure 1. The short strip measures the long one, and then the bit measures the short strip.](figs/01-en.svg)
 
-Now you know what to do with the second bit. It measures the first one, four times, and there is a third bit. The third bit measures the second, twice, and this time nothing is left over. The bucket got nothing at all that day.
+The second bit has to work too. It measures the first one, four times, and a third bit is left. That one measures the second, twice, and nothing is left over. The bucket got nothing at all that day.
 
 | What is measured | With what | How often | What is left over |
 |---|---|---:|---|
@@ -36,25 +36,29 @@ The table has no lengths in it, and yet all lengths follow from it. Alice began 
 
 ![Figure 2. The staircase of the lengths. One goes down by measuring and comes up again by multiplying and adding.](figs/02-en.svg)
 
-Urradom went through a drawer in which she kept things for luck, and there she found one tooth of the old chimes, the last of its kind. The third bit was exactly as wide as this tooth. So the wheels had had $67$ and $29$ teeth.
+In a drawer in which she kept things for luck, Urradom found a splinter of the old rim with one tooth and one gap. The third bit was exactly as long as this step. So the wheels had had $67$ and $29$ teeth.
 
-Without the tooth she would have known less. If the third bit had been two teeth wide, the wheels would have had $134$ and $58$ teeth, and the table would have been the same. The strips know only the *ratio* $\frac{67}{29}$. For the chimes the ratio is the main thing, because it says how many times the small wheel turns while the large one turns once.
+Without the splinter she would have known less. If the third bit had been two steps long, the wheels would have had $134$ and $58$ teeth, and the table would have been the same. The strips know only the *ratio* $\frac{67}{29}$. For the chimes this is the main thing. It says how many times the small wheel turns while the large one turns once.
 
-The third bit is special in one more way. It is the longest measure that goes exactly into both strips. For if a measure goes exactly into the long and into the short strip, it goes exactly into what is left when the short one is taken away twice, and that is the first bit. By the same step it goes into the second bit and into the third, so it cannot be longer than the third. With whole numbers this is the method of Euclid: the last leftover that is not zero is the greatest common divisor. For $67$ and $29$ it is $1$.
+The third bit is also the longest measure that goes exactly into both strips. For such a measure also goes exactly into what is left when the short strip is taken away twice, and that is the first bit. By the same step it goes into the second bit and into the third, so it cannot be longer than the third. With whole numbers this is the method of Euclid: the last leftover that is not zero is the greatest common divisor, the largest number that divides both. For $67$ and $29$ it is $1$.
 
 ## A tower that is built from the roof down
 
-To keep the ratio, one needs only the four numbers $2,3,4,2$. Here is how they hang together. The long strip is two short strips and a bit, so
+To keep the ratio, one needs only the four numbers $2,3,4,2$. The long strip is two short strips and a bit, so
 
 $$\frac{67}{29}=2+\frac{9}{29}.$$
 
-We turned the question round, and in numbers this means that $\frac{9}{29}$ is $1$ divided by $\frac{29}{9}$. And $\frac{29}{9}$ is again a whole number and a bit, $3+\frac29$. So under the $1$ one can go on in the same way:
+To turn the question round means, in numbers, that $\frac{9}{29}$ is $1$ divided by $\frac{29}{9}$. And $\frac{29}{9}$ is again a whole number and a bit, $3+\frac29$. With this bit we do the same once more:
+
+$$\frac29=\frac{1}{\displaystyle\frac92}=\frac{1}{\displaystyle 4+\frac12}.$$
+
+Put one into the other, and all four numbers hang under each other:
 
 $$\frac{67}{29}=2+\frac{1}{\displaystyle 3+\frac{2}{9}}=2+\frac{1}{\displaystyle 3+\frac{1}{\displaystyle 4+\frac{1}{2}}}$$
 
-Such a tower of fractions is called a **continued fraction**. It is the only kind of tower that is built from the roof down, and each new floor is hung under the last one. As it takes up a good deal of wall, one writes it in short as $[2;3,4,2]$. The semicolon stands after the top floor. The numbers on the floors are called the **partial quotients**.
+Such a tower of fractions is called a **continued fraction**. It is built from the roof down, and each new floor is hung under the last one. In short one writes $[2;3,4,2]$, with a semicolon after the roof. We count the floors from the roof, which is floor $0$. So floor $2$ of this tower has the number $4$. The numbers on the floors are called the **partial quotients**, because each is the quotient, the "how often", of one of the divisions.
 
-![Figure 3. The tower of 67/29. The orange numbers are its four floors, and above each fraction line there is a 1.](figs/03-en.svg)
+![Figure 3. The tower of 67/29. The orange numbers stand on the floors 0 to 3.](figs/03-en.svg)
 
 ::: {.verse}
 **The Bit in the Bucket**
@@ -67,10 +71,10 @@ Such a tower of fractions is called a **continued fraction**. It is the only kin
 | And if there's a bit of a bit after that,
 |     Then ask it the same thing anew.
 | The day that the bucket gets nothing at all
-|     Is the day that the measuring's through.
+|     You may put down your strips. You are through.
 :::
 
-There is a way to see the whole tower at one glance. Draw a rectangle that is $67$ long and $29$ wide, and cut off the largest square, again and again. The first squares are $29$ wide, and there is room for two. A piece of $9$ by $29$ remains. It has room for three squares of $9$, then come four squares of $2$, and in the end two squares of $1$. To ask how many squares fit is to ask how many times the short side goes into the long one, and so the numbers of the squares are the numbers of the floors.
+One can see the whole tower at a glance. Draw a rectangle that is $67$ long and $29$ wide, and cut off the largest square, again and again. The first squares are $29$ wide, and there is room for two. A piece of $9$ by $29$ remains. Then come three squares of $9$, four of $2$, and two of $1$. To ask how many squares fit is to ask how often the short side goes into the long one, so the numbers of squares are the numbers on the floors.
 
 ![Figure 4. The rectangle 67 by 29 falls into 2, 3, 4 and 2 squares.](figs/04-en.svg)
 
@@ -85,34 +89,32 @@ You do not need strips. Take any number, write down its whole part and keep the 
 | $\frac{9}{2}$ | $4$ | $\frac{1}{2}$ | $2$ |
 | $2$ | $2$ | $0$ | stop |
 
-The second column is the tower again. A rest is always smaller than $1$, so $1$ divided by it is more than $1$. That is why each floor under the roof has at least the number $1$. Only the roof can be smaller. For $\frac{29}{67}$ it is $0$, because the long strip does not go into the short one at all, and then the old tower follows one floor lower: $\frac{29}{67}=[0;2,3,4,2]$.
+The second column is the tower again. A rest is always smaller than $1$, so $1$ divided by it is more than $1$. That is why only the roof can have a number below $1$. For $\frac{29}{67}$ it is $0$, because the long strip does not go into the short one at all, and the old tower hangs one floor lower: $\frac{29}{67}=[0;2,3,4,2]$.
 
-Take care with the words "whole part" when the number is negative. Oliver tried the recipe on $-\frac73$, wrote $-2$, and was left with a rest of $-\frac13$. But a bit of paper cannot be shorter than nothing. The whole part, in this recipe, is the nearest whole number *at or below* the given one. Here that is $-3$. The rest is $\frac23$, and everything goes on as usual: $-\frac73=[-3;1,2]$.
+Take care when the number is negative. Oliver tried the recipe on $-\frac73$, wrote $-2$, and was left with a rest of $-\frac13$. But no bit of paper is shorter than nothing. The whole part here is the nearest whole number *at or below* the given one. That is $-3$. The rest is $\frac23$: $-\frac73=[-3;1,2]$.
 
 ![Figure 5. The whole part of −7/3 is −3, the whole number on its left. The rest goes to the right and is 2/3.](figs/05-en.svg)
 
 ## Does it always end?
 
-The bucket had been empty at the end, and Oliver took this for good luck. It was no luck. The strips were $67$ and $29$ tooth widths long, so all the bits were whole numbers of tooth widths too: $9$, $2$, $1$. Each bit is shorter than the strip or the bit that measured it. A staircase of whole numbers that only goes down must come to $0$, and it cannot take longer than the number of steps that it started with. In this way the tower of each fraction $\frac ab$ ends.
+Oliver took it for good luck that nothing was left. But the strips were $67$ and $29$ steps long, so all the bits were whole numbers of steps too: $9$, $2$, $1$. Each bit is shorter than the strip or the bit that measured it. A staircase of whole numbers that only goes down must come to $0$. So the tower of each fraction $\frac ab$ ends.
 
-The opposite is true as well. If a tower ends, begin on its lowest floor and work your way up. You only turn fractions over and add whole numbers, so at the top there is a fraction. Therefore a tower ends exactly when its number is a fraction of whole numbers, which one calls a **rational** number. For a number that is not rational, the measuring would go on for ever, and there would be work for the bucket every day.
+The opposite is true as well. If a tower ends, begin on its lowest floor and work your way up. You only turn fractions over and add whole numbers, so a fraction comes out at the top. Therefore a tower ends exactly when its number is a fraction of whole numbers, which one calls a **rational** number. For any other number the measuring would go on for ever.
 
-There is one more thing that Oliver found out, by being difficult. The last floor of our tower is $2$. "But $2$ is $1+\frac11$," he said, and hung a fifth floor under it: $[2;3,4,1,1]$. He was right. Each fraction has exactly two towers: one that ends with a number greater than $1$, and one in which this last number is split in this way. If we agree that the last floor under the roof must not be a $1$, only one is left. For what hangs under the roof is then a number between $0$ and $1$, so the roof has to be the whole part. There is no choice, on this floor or on any floor below it.
-
-On a real bench no cut is quite exact. After the last bit, when there should be nothing, there may remain a hair of paper, and the hair will go into the last bit some hundreds of times. A floor with a number like that is a sign that the tower ended one floor above it.
+The last floor of our tower has the number $2$. "But $2$ is $1+\frac11$," said Oliver, who likes to be difficult, and hung a floor $4$ under it: $[2;3,4,1,1]$. This tower has the same value. So each fraction has two towers: one whose last floor under the roof is greater than $1$, and one in which this last number is split. There is no third one, and the mathematical secret says why. (A whole number is all roof. The towers of $3$ are $[3]$ and $[2;1]$, and here the roof alone may be $1$, or $0$, or less.)
 
 ## The road so far
 
 ![Figure 6. From two strips to a tower.](figs/06-en.svg)
 
-The bit looked like dirt, and it was the exact half of the answer. As long as something is left over, it measures what was there before. The number of times is written down, and the written numbers hold the ratio with nothing lost.
+What is left over measures what was there before. The counts, written one under the other, hold the ratio with nothing lost.
 
 ::: {.verse}
 **How to Build Downwards**
 
-| Take the whole part. Write it down.
-| Nothing over? Go to town.
-| Something over? Turn it round,
+| Take the whole part. Let it stay.
+| Nothing left? Then go and play.
+| Something left? Then turn it round,
 | One floor closer to the ground.
 |
 | Every fraction has a floor
@@ -140,6 +142,8 @@ In the evening Urradom wrote the tower on a long strip of paper and hung it on t
 
 The sign $\lfloor x\rfloor$ is the whole part: the greatest whole number that is not greater than $x$. The small number at the foot of a letter says which floor is meant, and the roof has the number $0$. The number $x_k$ is what stands at floor $k$ before its whole part is taken off. And $\gcd(a,b)$ is the greatest common divisor of $a$ and $b$.
 
+Why is there no third tower? Suppose that somebody gives $\frac{67}{29}$ the roof $1$. Then $\frac{38}{29}$ must hang under it, which is more than $1$. But what hangs under a roof is $1$ divided by a number that is at least $1$, and this is never more than $1$. So the roof has to be $2$, and the same holds on each floor below. It is exactly $1$ only if a lone $1$ hangs there, and that is Oliver's second tower.
+
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
@@ -155,7 +159,7 @@ The sign $\lfloor x\rfloor$ is the whole part: the greatest whole number that is
 
 1. Oliver has a rectangle of $43$ by $19$ and cuts off the largest square as long as he can. How many squares of each size does he get? What is the tower of $\frac{43}{19}$?
 2. Work out $[1;2,3,4]$ from the bottom up.
-3. Two strips give the numbers $2,3,4,2$, and the last bit is as wide as five teeth. How many teeth did the wheels have? What stayed the same, and what did not?
+3. Two strips give the numbers $2,3,4,2$, and the last bit is five steps long. How many teeth did the wheels have? What stayed the same, and what did not?
 
 ::: {.answers}
 **Answers.** 1. Two squares of $19$, three of $5$, one of $4$ and four of $1$. So $\frac{43}{19}=[2;3,1,4]$. 2. $3+\frac14=\frac{13}4$, then $2+\frac4{13}=\frac{30}{13}$, then $1+\frac{13}{30}=\frac{43}{30}$. 3. They had $5\cdot67=335$ and $5\cdot29=145$ teeth. The tower and the ratio stay the same. The greatest common divisor is $5$ and not $1$.
@@ -167,6 +171,6 @@ The sign $\lfloor x\rfloor$ is the whole part: the greatest whole number that is
 
 *Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor History of Mathematics Archive.*
 
-**Gears of a very old clockwork.** The Antikythera Mechanism, an ancient Greek machine that calculated the sky with gears, was discovered in 1901 and is broken into $82$ pieces. Its inscription gives the number $462$ for the planet Venus. Researchers read it as a pair of periods, $289$ and $462$. The Babylonian pair was $720$ and $1151$, and $1151$ is prime, so it would need a wheel with $1151$ teeth. But $289=17\cdot17$ and $462=2\cdot3\cdot7\cdot11$ can be made with small wheels. As ways that lead from the large pair to the small one, the researchers name continued fractions and Euclid's algorithm. They prefer another way for the maker of the machine, since continued fractions do not give the pair for Saturn. But the bits of Venus still fit.
+**Gears of a very old clockwork.** The Antikythera Mechanism, an ancient Greek machine that calculated the sky with gears, was discovered in 1901 and is broken into $82$ pieces. Its inscription gives the number $462$ for the planet Venus. Researchers read it as a pair of periods, $289$ and $462$. The Babylonian pair was $720$ and $1151$, and $1151$ is prime, so it would need a wheel with $1151$ teeth. But $289=17\cdot17$ and $462=2\cdot3\cdot7\cdot11$ can be made with small wheels. As ways that lead from the large pair to the small one, the researchers name continued fractions and Euclid's algorithm. They prefer another way for the maker of the machine, since continued fractions do not give the pair for Saturn.
 
 *Source: T. Freeth and others, "A Model of the Cosmos in the ancient Greek Antikythera Mechanism", Scientific Reports 11 (2021), article 5821.*

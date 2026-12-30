@@ -8,7 +8,7 @@ GREEN, BRASS, PLUM = '#398d76', '#b58b45', '#9670b5'
 TEXT = {
     'en': dict(
         long='long strip', short='short strip', bits=['first bit', 'second bit', 'third bit'], times='times', over='left over', large='large wheel', small='small wheel',
-        lengths='length', down='down: measure', up='up: multiply and add', unit='width of one tooth = 1', roof='roof', floor='floor', last='last floor', more=['the short strip', 'the first bit', 'the second bit', 'the third bit'],
+        lengths='length', down='down: measure', up='up: multiply and add', roof='roof', floor='floor', last='floor 3', more=['the short strip', 'the first bit', 'the second bit', 'the third bit'],
         squares='squares of', whole='whole part', rest='rest', low='at or below', title='−7/3',
         road=[('Two strips', 'no ruler'), ('A bit is left', 'keep it'), ('Turn it round', 'the bit measures'), ('Nothing left', 'the longest measure'), ('The tower', '[2; 3, 4, 2]'), ('It ends', 'only for fractions')],
         titles=['Two smooth wheels and their paper strips. The short strip fits twice in the long one, and the first bit three times in the short one',
@@ -19,8 +19,8 @@ TEXT = {
                 'Six steps: two strips, a bit is left, turn the question round, nothing left, the tower, it ends']),
     'vi': dict(
         long='băng dài', short='băng ngắn', bits=['mẩu thứ nhất', 'mẩu thứ hai', 'mẩu thứ ba'], times='lần', over='còn thừa', large='bánh lớn', small='bánh nhỏ',
-        lengths='độ dài', down='đi xuống: đo', up='đi lên: nhân rồi cộng', unit='bề rộng một răng = 1', roof='nóc', floor='tầng', last='tầng cuối', more=['băng ngắn', 'mẩu thứ nhất', 'mẩu thứ hai', 'mẩu thứ ba'],
-        squares='hình vuông cạnh', whole='phần nguyên', rest='phần dư', low='', title='−7/3',
+        lengths='độ dài', down='đi xuống: đo', up='đi lên: nhân rồi cộng', roof='nóc', floor='tầng', last='tầng 3', more=['băng ngắn', 'mẩu thứ nhất', 'mẩu thứ hai', 'mẩu thứ ba'],
+        squares='hình cạnh', whole='phần nguyên', rest='phần dư', low='', title='−7/3',
         road=[('Hai băng giấy', 'không có thước'), ('Thừa một mẩu', 'giữ lại'), ('Hỏi ngược lại', 'mẩu thừa đem đo'), ('Không còn thừa', 'cây thước dài nhất'), ('Ngọn tháp', '[2; 3, 4, 2]'), ('Tháp dừng', 'chỉ với phân số')],
         titles=['Hai bánh răng nhẵn thín và hai băng giấy. Băng ngắn đặt được hai lần trong băng dài, mẩu thứ nhất đặt được ba lần trong băng ngắn',
                 'Năm thanh có độ dài 67, 29, 9, 2 và 1, thấp dần như bậc thang',

@@ -71,4 +71,6 @@ if __name__ == '__main__':
         for x in lists:
             seen.setdefault(value(x), []).append(x)
     assert max(map(len, seen.values())) == 2
+    # why the roof of 67/29 cannot be 1, and the two towers of a whole number
+    assert F(67, 29) - 1 == F(38, 29) > 1 and 2 + F(1, 1) == 3
     print('ok')
