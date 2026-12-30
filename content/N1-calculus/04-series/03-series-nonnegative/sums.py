@@ -1,58 +1,62 @@
-"""Every number of N1 4.3 that a reader can check. The bill of the neighbour, the prices of the mason, and what lies under what."""
+"""The numbers of N1 4.3: the bill of the slabs, the bill of the neighbour, and the bundles for each power."""
 from fractions import Fraction as F
-from itertools import accumulate
-from math import isqrt
-
-price = [F(100, n*(n+1)) for n in range(1, 1001)]                             # the neighbour
-total = [F(0), *accumulate(price)]
-assert [round(float(p), 2) for p in price[:6]] == [50, 16.67, 8.33, 5, 3.33, 2.38]
-assert all(total[n] == 100-F(100, n+1) < 100 for n in range(1001))
-assert [round(float(100-total[n]), 2) for n in range(1, 6)] == [50, 33.33, 25, 20, 16.67]
-assert round(float(total[90]), 2) == 98.90 and round(float(price[89]), 3) == .012
-
-mason = [F(62), F(14), F(8), F(2), F(33, 10)]
-assert mason[0] > price[0] and all(a < b for a, b in zip(mason[1:], price[1:], strict=False))
-assert all(a < F(100, n) for n, a in enumerate(mason, 1)) and mason[4] > mason[3]
-assert [round(100/n, 2) for n in range(2, 6)] == [50, 33.33, 25, 20]
-assert 62+(100-price[0]) == 112 and 115-112 == 3                              # the ceiling, and what is left in the chest
-
-H = [F(0), *accumulate(F(1, n) for n in range(1, 91))]
-assert round(1000/90) == 11 and round(float(H[90]-H[60]), 2) == .40 and 30*5 == 150   # thirty stones, from the bottom
-
-# the secret
-sq = list(accumulate(F(1, n*n) for n in range(1, 400)))
-assert all(s < 2-F(1, n) or n == 1 for n, s in enumerate(sq, 1))
-for p, q in ((1, F(1, 2)), (2, F(1, 4))):                                     # how a bundle changes: twice as many terms, each 1/2^p as large
-    assert 2*q == F(2, 2**p)
-assert abs((2*10**6+1)/(10**18+10**6)*10**12-2) < 1e-5                        # (2n+1)/(n^3+n) is like 2/n^2
-
-# the puzzles
-assert all(F(1, 2**n+n) < F(1, 2**n) and F(n, n*n+1) >= F(1, 2*n) and n >= isqrt(n) for n in range(1, 200))
-assert all(F(1, n*n) < F(1, (n-1)*n) for n in range(2, 200))
-assert 100+5*3 == 115
-
-# the cards and the postcard
-def nines(d):
-    return 8*9**(d-1)                                                         # the numbers with d digits and no nine
+from math import fsum, pi
 
 
-assert all(nines(d) == sum('9' not in str(k) for k in range(10**(d-1), 10**d)) for d in range(1, 5))
-assert sum(F(nines(d), 10**(d-1)) for d in range(1, 60)) < 80 < 90            # each fraction with d digits is at most 1/10^(d-1)
-assert sum(1/k for k in range(1, 10**5) if '9' not in str(k)) < 22.92
-assert all('9' in str(k) for k in range(90, 100)) and '9' in str(19)
+def slab(n):
+    return F(1, n * n)
 
-N = 5_200_000
-sieve = bytearray([1])*(N+1); sieve[:2] = b'\0\0'
-for k in range(2, isqrt(N)+1):
-    if sieve[k]: sieve[k*k::k] = bytes(len(range(k*k, N+1, k)))
-s = count = 0
-for k in range(N+1):
-    if sieve[k]:
-        s += 1/k; count += 1
-        if s > 3: break
-assert (k, count) == (5195977, 361139)
 
-# the play: under yesterday's row one passes 100 crowns in line 2, 500 in line 83, and a crumb of a hundredth stays below 100 for a long time
-row = [F(0), *accumulate(F(100, n) for n in range(1, 101))]
-assert row[1] == 100 and row[2] > 100 and row[82] < 500 < row[83]
-print('4.3: all sums are right')
+def neighbour(n):
+    return F(1) if n == 1 else F(1, (n - 1) * n)
+
+
+def total(item, n):
+    return sum((item(k) for k in range(1, n + 1)), F(0))
+
+
+def odd_bill(n):
+    return F(2 * n + 1, n ** 3 + n)
+
+
+def ratio(n):
+    return odd_bill(n) / slab(n)
+
+
+SLABS = [float(total(slab, n)) for n in range(1, 21)]
+RATIOS = [float(ratio(n)) for n in range(1, 21)]
+CEILING = 2
+
+if __name__ == '__main__':
+    assert [str(slab(n)) for n in (1, 2, 3, 4)] == ['1', '1/4', '1/9', '1/16']
+    assert [str(neighbour(n)) for n in (1, 2, 3, 4)] == ['1', '1/2', '1/6', '1/12']
+    assert [f'{float(total(slab, n)):.3f}' for n in (1, 2, 3, 4, 10, 100)] == ['1.000', '1.250', '1.361', '1.424', '1.550', '1.635']
+    assert f'{fsum(1 / k ** 2 for k in range(1, 1001)):.3f}' == '1.644'
+    assert [f'{float(total(neighbour, n)):.3f}' for n in (1, 2, 3, 4, 10, 100)] == ['1.000', '1.500', '1.667', '1.750', '1.900', '1.990']
+    for n in range(1, 60):
+        assert slab(n) <= neighbour(n) and total(neighbour, n) == 2 - F(1, n) and total(slab, n) < 2
+    assert abs(pi ** 2 / 6 - 1.6449) < 1e-4 and abs(2 - pi ** 2 / 6 - 0.355) < 1e-3
+    # columns of slabs in a room 2 long and 1 wide
+    for k in range(0, 9):
+        sides = [F(1, j) for j in range(2 ** k, 2 ** (k + 1))]
+        assert sum(sides) <= 1 and max(sides) == F(1, 2 ** k) and sum(s * s for s in sides) <= F(1, 2 ** k)
+    # powers: the bundle factor
+    assert [f'{2 ** (1 - p):.3f}' for p in (0.5, 1, 1.1, 2, 3)] == ['1.414', '1.000', '0.933', '0.500', '0.250']
+    assert [sum(F(1, n ** 3) for n in r) <= b for r, b in ((range(4, 8), F(4, 64)), (range(8, 16), F(8, 512)))] == [True, True]
+    assert 1 / (1 - F(1, 4)) == F(4, 3) and abs(1024 ** 1.1 - 2048) < 1e-9 and 2 ** 10 == 1024
+    assert 14.9 < 1 / (1 - 2 ** (1 - 1.1)) < 15
+    for p in (1.1, 1.5, 2, 3):
+        for k in range(0, 10):
+            assert fsum(j ** -p for j in range(2 ** k, 2 ** (k + 1))) <= (2 ** (1 - p)) ** k + 1e-12
+    assert [str(odd_bill(n)) for n in (1, 2, 3)] == ['3/2', '1/2', '7/30']
+    assert [f'{float(ratio(n)):.3f}' for n in (1, 2, 3, 10, 100)] == ['1.500', '2.000', '2.100', '2.079', '2.010']
+    assert all(slab(n) < ratio(n) * slab(n) < 3 * slab(n) for n in range(1, 400))
+    assert total(lambda k: F(9, 10 ** k), 6) == 1 - F(1, 10 ** 6)
+    # answers: 1/(n*n+5) below 1/n^2; 1/sqrt(n) above 1/n; without the third line
+    assert all(F(1, n * n + 5) < slab(n) for n in range(1, 50))
+    # history: the harmonic items without a digit 9, in bundles of one, two, three and four digits
+    for d in range(1, 5):
+        free = [j for j in range(10 ** (d - 1), 10 ** d) if '9' not in str(j)]
+        assert len(free) == 8 * 9 ** (d - 1) and sum(1 / j for j in free) <= 8 * 0.9 ** (d - 1)
+    assert F(8) / (1 - F(9, 10)) == 80
+    print('ok')

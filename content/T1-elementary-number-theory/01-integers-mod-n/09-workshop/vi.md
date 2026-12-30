@@ -73,7 +73,7 @@ Với bốn đĩa thì còn có vòng chỉ gồm $2$ hình, như trong hàng d�
 Ba câu đầu thì đứng cũng làm được. Đến ba câu cuối thì nên ngồi xuống.
 
 1. Chữ số cuối cùng của $7^{2026}$ là chữ số nào?
-2. Trên một mẩu giấy có ghi $11!=39\,916\,\blacksquare00$. Ở chỗ ô đen, súp đã rơi trúng một chữ số. Đó là chữ số nào? Bạn không cần nhân. Hãy hỏi số này chia cho chín thì dư bao nhiêu, và nhớ rằng $10\equiv1\pmod9$.
+2. Trên một mẩu giấy có ghi $11!=39\,916\,?00$. Ở chỗ dấu hỏi, súp đã rơi trúng một chữ số. Đó là chữ số nào? Bạn không cần nhân. Hãy hỏi số này chia cho chín thì dư bao nhiêu, và nhớ rằng $10\equiv1\pmod9$.
 3. Bà Domgrun xếp trứng thành từng hàng ba quả thì thừa một quả. Xếp hàng bốn, hàng năm cũng thừa một quả. Xếp hàng bảy thì vừa hết. Bà có ít nhất bao nhiêu quả trứng?
 4. Ở bàn mười một ghế, mỗi người khách lấy số ghế của mình nâng lên lũy thừa bậc ba. Oliver đến ghế $2$. Lúc đầu cậu ngồi ghế nào? Hãy tìm một lũy thừa gỡ lại được lũy thừa bậc ba.
 5. Ở bàn chín ghế, hãy nhân tất cả các số khả nghịch với nhau. Làm như vậy ở bàn mười hai ghế. Một bàn cho $-1$, bàn kia cho $1$. Vì sao?

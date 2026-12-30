@@ -1,265 +1,176 @@
 ---
 title: Điểm danh theo số bước
+form: 2
+quote: "Cháu chỉ ăn có một miếng thôi, nhưng là loại miếng người ta gọi là một phần tư."
+by: "Oliver khai với bà bếp, dù bà có hỏi tên nó đâu"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trong sân trường múa trên quả đồi thứ hai có một mặt số mười hai phiến đá. Mỗi vũ công mang một số, bắt đầu ở đá 1, cứ mỗi nhịp lại nhân với số của mình, rồi vứt các bộ mười ba đi. Cho ngày hội thứ Bảy, bà Lennadom cần một vũ công đứng lên mỗi phiến đá đúng một lần, vì mỗi phiến đá là của một trang trại, mà bốn trang trại đang giận. Khi bài nhạc sáu nhịp kết thúc, tám vũ công đã về đến nhà. Bốn người còn lại bị bà cho về. Hôm nay là thứ Ba, ngày 9, và không có quả chuông nào kêu.
+Bà bếp nướng một chiếc bánh cho mười hai vũ công, cắt thành mười hai miếng bằng nhau, thế mà vừa quay đi đã mất ba miếng. Oliver không chối. Cậu bảo mình chỉ ăn một thôi, trên lá cờ ghi rành rành như vậy.
+
+Nói thế cũng có phần đúng. Trên mỗi miếng bánh, bà bếp cắm một lá cờ giấy cho biết ăn đến đó là được bao nhiêu phần của chiếc bánh: $\frac1{12}$, $\frac2{12}$, $\frac3{12}$, cứ thế cho đến $\frac{12}{12}$ là hết cả bánh. Sau đó giáo sư Abel đi ngang, trong tay có cây bút chì. Giáo sư hiền lắm, chỉ có tật hễ thấy phân số nào rút gọn được là phải rút gọn đến hết mức, thành phân số tối giản. Khi giáo sư đi khỏi, lá cờ thứ ba không còn ghi $\frac3{12}$ nữa mà ghi $\frac14$. Oliver ăn tới đấy thì dừng, vì cậu chỉ tính ăn một thôi.
+
+![Hình 1. Chiếc bánh sau khi giáo sư Abel và Oliver ghé qua. Lá cờ nào cũng đã rút gọn, và ba miếng đầu tiên không còn.](figs/01-vi.svg)
+
+Bà bếp rút cờ ra lau kem. Để khỏi lẫn, bà xếp chúng theo số ở dưới, tức là mẫu số. Một lá có số 1 ở dưới. Một lá có số 2. Hai lá có số 3, hai lá có số 4, hai lá có số 6, và bốn lá có số 12.
+
+Xếp xong, bà tái mặt. Dãy số ấy đã nằm sẵn trên tấm bảng nhà bếp của bà từ trước.
+
+## Một dãy số, hai lần gặp
+
+Dãy trên tấm bảng thì ta đã biết. Trên mặt số mười ba phiến đá, cứ mỗi nhịp trống vũ công lại nhân số dưới chân với số trên lưng mình, và số bước cho đến khi về phiến số 1 là **cấp** của số ấy. Bà bếp đếm bát súp rồi ghi: một người cần một bước, một người cần hai, hai người cần ba, hai người cần bốn, hai người cần sáu, bốn người cần mười hai.
+
+| Số $d$ | Những lá cờ có $d$ ở dưới | Bao nhiêu lá | Vũ công cần $d$ bước |
+|---:|---|---:|---|
+| 1 | $\frac11$ | 1 | 1 |
+| 2 | $\frac12$ | 1 | 12 |
+| 3 | $\frac13,\ \frac23$ | 2 | 3 và 9 |
+| 4 | $\frac14,\ \frac34$ | 2 | 5 và 8 |
+| 6 | $\frac16,\ \frac56$ | 2 | 4 và 10 |
+| 12 | $\frac1{12},\ \frac5{12},\ \frac7{12},\ \frac{11}{12}$ | 4 | 2, 6, 7 và 11 |
+
+Bánh với nhảy múa thì liên quan gì đến nhau? Oliver đoán rằng ai đó đã kể cho các vũ công nghe về chiếc bánh. Nhưng dãy số bát súp đã nằm trên bảng từ tuần trước, khi bà bếp còn chưa nướng bánh.
+
+Ta hãy hiểu riêng chiếc bánh đã. Vì sao các lá cờ lại chia nhóm ngay ngắn như vậy? Một phân số tối giản có số trên $j$ và số dưới $d$ không còn ước chung nào ngoài 1. Từ 1 đến $d$ có bao nhiêu số $j$ như thế? Con số này ta đã gặp: đó là $\varphi(d)$, đọc là "phi của $d$". Với $d=1$ thì chỉ có lá cờ $\frac11$, tức là cả chiếc bánh, nên $\varphi(1)=1$. Với $d=4$ thì có 1 và 3, nên $\varphi(4)=2$. Với $d=12$ thì có 1, 5, 7 và 11, nên $\varphi(12)=4$.
+
+Số dưới của mỗi lá cờ là một ước của 12. Và không thiếu phân số nào thuộc loại ấy: $\frac34$ có mặt trên bánh vì $\frac34=\frac9{12}$, mà một phần tư, một phần sáu hay một phần ba thì cũng đổi ra phần mười hai được cả. Vậy các nhóm cờ có $\varphi(1)$, $\varphi(2)$, $\varphi(3)$, $\varphi(4)$, $\varphi(6)$ và $\varphi(12)$ lá, gộp lại đủ mười hai lá. Chiếc bánh cắt thành $n$ miếng cũng cho như vậy, với cùng lý do:
+
+$$\sum_{d\mid n}\varphi(d)=n.$$
+
+Ký hiệu to ở đầu bảo ta cộng $\varphi(d)$ với $d$ là từng ước của $n$. Với bánh mười miếng, các ước là 1, 2, 5 và 10, và tổng là $1+1+4+4=10$.
+
+![Hình 2. Mười hai lá cờ xếp theo số ở dưới. Sáu chồng cờ cao 1, 1, 2, 2, 2 và 4.](figs/02-vi.svg)
+
+::: {.verse}
+**Có mỗi một phần tư**
+
+| Oliver đứng khoanh tay
+| Khai rằng: "Một miếng mỏng dày gì đâu.
+| Cờ ghi số Một trên đầu,
+| Cháu ăn có một, bà cau mày gì?"
+|
+| Bà nhìn đĩa bánh, cười khì:
+| "Trống ba ngăn bánh, còn chi để bàn.
+| Cờ thì ghi một rõ ràng,
+| Bụng thì ba miếng, kêu oan nỗi gì?"
 :::
 
-Ngày thứ Ba bắt đầu bằng những đôi giày múa.
+## Chỉ có một vòng
 
-Chúng treo trong phòng để đồ của trường, mỗi đôi một cái móc, và mỏng đến mức có thể bỏ vào phong bì mà gửi đi. Móc xếp thành hàng. Đầu mỗi hàng có một tấm biển tráng men nhỏ, nhưng trên đó viết gì thì không ai biết. Năm mươi năm nay người ta vẫn chùi tay vào đấy.
+Giờ đến lượt các vũ công. Có hai người cần bốn bước là số 5 và số 8. Vì sao lại là hai, mà không phải năm người, hay chẳng có ai?
 
-"Bà tôi bắt làm như thế," bà Lennadom nói. "Hàng đầu một cái móc. Hàng thứ hai một cái. Rồi hai, rồi hai, rồi hai, và dưới cùng là bốn. Cả đời tôi cứ tự hỏi sao bà không mua quách một tấm ván thẳng."
+Vũ công số 5 đi 1, 5, 12, 8 rồi về 1. Đó là các lũy thừa $5^0$, $5^1$, $5^2$ và $5^3$. Bây giờ lấy số trên một trong bốn phiến đá này khâu lên lưng một người, chẳng hạn số 8. Vì $8=5^3$, một bước của vũ công số 8 bằng ba bước của vũ công số 5. Sau bốn nhịp, anh đã đi $4\cdot3=12$ bước của số 5, tức là ba vòng trọn vẹn. Vậy anh ở nhà. Với số 12, tức là $5^2$, thì được $4\cdot2=8$ bước, hai vòng trọn vẹn. Cứ thế, cả bốn số đều là nghiệm của phương trình
 
-Ở hàng dưới cùng còn lại bốn đôi giày. Chủ của chúng đã đi ủng về nhà. Có một đôi nhỏ xíu, Oliver tưởng là cái ví.
+$$x^4\equiv1\pmod{13}.$$
 
-"Đừng nhìn chỗ ấy," bà Lennadom nói. "Nhìn ra sân đi. Tôi có tám vũ công tin cậy được, thế nào cũng có một người làm nổi."
+Đến đây ta nhờ một điều đã biết ở chương 1. Bậc của phương trình là số mũ lớn nhất trong đó, ở đây là 4. Khi số phiến đá là số nguyên tố, phương trình bậc $d$ có nhiều nhất $d$ nghiệm. Vì mỗi nghiệm $s$ tách được một thừa số $x-s$ ra khỏi phương trình, bậc $d$ chỉ đủ chỗ cho $d$ thừa số như thế, và trên mặt số nguyên tố, một tích chỉ bằng 0 khi có một thừa số bằng 0.
 
-![Hình 1. Phòng để đồ sáng thứ Ba. Còn lại bốn đôi giày. Các tấm biển thì không ai đọc được.](figs/1-hooks.svg)
+Ta đã có bốn nghiệm trong tay. Hết chỗ rồi. Ai ở nhà sau bốn nhịp thì phải nằm trên vòng của vũ công số 5, chứ không có vòng thứ hai nào giấu ở góc sân.
 
-## Tám người cẩn thận
+Vì thế, muốn tìm hết những người có cấp 4, ta chỉ cần xem một vòng.
 
-Họ nhảy lần lượt từng người, ai lớn tuổi hơn nhảy trước. Số 1 cúi chào khi nhạc còn chưa nổi, không chê vào đâu được, chỉ có điều mười một trang trại sẽ lại phải ra về. Số 12 sang nhà bên cạnh rồi quay lại. Số 3 và số 9 mỗi người ghé ba phiến đá. Số 5 ghé 1, 5, 12 và 8, rồi đến lượt số 8, ghé 1, 8, 12 và 5.
+| Vũ công | là vũ công số 5 đi | Đường đi | Cấp |
+|---|---|---|---:|
+| $5^1=5$ | mỗi nhịp 1 bước | 1, 5, 12, 8 | 4 |
+| $5^2=12$ | mỗi nhịp 2 bước | 1, 12 | 2 |
+| $5^3=8$ | mỗi nhịp 3 bước | 1, 8, 12, 5 | 4 |
+| $5^4=1$ | mỗi nhịp 4 bước | 1 | 1 |
 
-"Giống hệt nhau còn gì," Oliver nói.
+Mỗi nhịp hai bước thì cứ hai phiến lại bỏ sót một, và về nhà quá sớm, vì 2 và 4 có ước chung là 2. Theo quy tắc bước nhảy ở truyện trước, muốn ghé đủ bốn phiến thì mỗi nhịp phải đi 1 bước hoặc 3 bước. Mà 1 và 3 lại chính là số trên của hai lá cờ $\frac14$ và $\frac34$. Chiếc bánh lọt vào điệu nhảy bằng lối ấy: cả hai bên cùng hỏi, từ 1 đến 4 có những số nào không có ước chung với 4 ngoài 1.
 
-"Bạn ấy nhảy theo chiều ngược lại," bà Lennadom nói. "Thế mới là nghệ thuật."
+![Hình 3. Vòng của vũ công số 5 khi mỗi nhịp đi một, hai hoặc ba bước. Đi hai bước một thì bỏ sót nửa vòng.](figs/03-vi.svg)
 
-"Nhưng vẫn là những *phiến đá* ấy." Tờ danh sách hôm thứ Hai nằm trên đầu gối cậu. "Số 4 ghé được sáu phiến, số 10 cũng đúng sáu phiến đó, đi từ dưới lên. Không ai hơn sáu cả. Ở đây chẳng có ai ghé được bảy."
+Số 4 ở đây chẳng có gì riêng. Hễ có một vũ công cấp $d$ thì vòng của người ấy có $d$ phiến đá, đó là toàn bộ nghiệm của $x^d\equiv1$, và những người có cấp $d$ ứng với các kiểu nhảy có số bước không có ước chung với $d$ ngoài 1. Như vậy là $\varphi(d)$ người. Có một người cấp $d$ thì có đúng $\varphi(d)$ người.
 
-"Thế thì phải nhảy cẩn thận hơn nữa."
+Nhưng phải có một người đã. Điều này ta chưa hề chứng minh. Biết đâu trên một mặt số nguyên tố nào đó, không ai cần bốn bước, hoặc không ai cần mười hai bước?
 
-"Họ cẩn thận *rồi* ạ," Oliver nói. "Khổ là ở chỗ ấy. Có ai nhảy sai thì may ra còn đến được đá 7. Không sai thì đành chịu."
+## Phòng treo áo
 
-Bà bắt họ nhảy cẩn thận hơn nữa cho đến trưa. Mỗi lượt đá 12 lại đón năm người khách, và lấy làm thích lắm. Trên đá 7 có con gà mái đã ngủ mất rồi.
+Bà Lennadom giải quyết chuyện này bằng áo khoác. Trong phòng treo áo, mỗi số bước có một giá treo riêng: giá "1 bước" có một móc, giá "2 bước" có một móc, giá "3 bước" có hai móc, và nói chung giá $d$ có $\varphi(d)$ móc. Vũ công nào treo áo lên giá ghi cấp của người ấy.
 
-Trưa, bà Lennadom ngồi xuống bờ tường, ngay cạnh Alice. Ông quay đàn thấy thế thì bỏ mũ ra. Bao nhiêu năm nay chưa ai thấy bà ngồi.
+Tất cả có bao nhiêu móc? Chiếc bánh đã trả lời: mười hai. Có bao nhiêu áo? Cũng mười hai, mỗi phiến đá từ 1 đến 12 một chiếc. Áo nào cũng có giá của mình chứ? Có, vì cấp là ước của 12, mà mỗi ước của 12 đều có một giá. Có giá nào nhiều áo hơn móc không? Không, ta vừa thấy giá $d$ hoặc nhận $\varphi(d)$ chiếc áo, hoặc không nhận chiếc nào.
 
-"Vậy là không có ai cả," bà nói. "Thứ Năm chuông kêu. Tôi sẽ lên tháp, và tôi sẽ xướng đúng như *thế*."
+Bây giờ thử cho một giá bỏ trống, chẳng hạn giá "4 bước" với hai móc. Thế thì chỉ còn mười móc cho mười hai chiếc áo. Không móc nào chịu treo hai chiếc, nên hai vũ công phải đứng đó, áo vắt trên tay. Nhưng ai cũng có giá của mình kia mà. Vậy chuyện này không thể xảy ra, và không giá nào bỏ trống.
 
-## Đến nhịp thứ tư, ai có thể ở nhà?
+![Hình 4. Phía trên là phòng treo áo đã đầy. Phía dưới là điều sẽ xảy ra nếu giá "4 bước" bỏ trống: hai chiếc áo không có móc.](figs/04-vi.svg)
 
-Alice không nghe thấy gì. Cô đang nhìn đường đi của số 5, bốn phiến đá và một nét phấn nối chúng, và cô nghĩ đến một cái hũ đầy thìa.
+Để ý mà xem, bà Lennadom có xem điệu nhảy nào đâu. Bà đếm cùng con số mười hai theo hai cách, và nhờ thế biết rằng với mỗi độ dài đều có người cần đến, dù chưa nói được đó là ai.
 
-"Hôm ở nhà bà Domgrun có một tờ giấy dán trên cửa," cô nói. "Số của bạn nhân với chính nó mà ra một thì xin mời vào. Vì phải lấy số ấy hai lần nên nhiều nhất chỉ có hai cái ghế. Bàn nguyên tố nào cũng thế."
+Mặt số chưa ai xây thì cũng tính trước được như vậy. Lấy 31 phiến đá. Đó là số nguyên tố, và $30$ có tám ước.
 
-"Chỗ đĩa ấy anh rửa mà," Oliver nói.
+| Số bước | 1 | 2 | 3 | 5 | 6 | 10 | 15 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Số vũ công | 1 | 1 | 2 | 4 | 2 | 4 | 8 | 8 |
 
-"Vậy đến nhịp thứ tư thì ai ở nhà? Người nào lấy số của mình *bốn* lần rồi nhân lại mà ra một. Cũng là một tờ giấy đấy! Vậy nhiều nhất chỉ có bốn cái ghế. Mười ba là số nguyên tố mà." Cô nhảy xuống khỏi bờ tường, chạy ra đá 5. "Bây giờ xem ai ngồi vào nhé. Số 5 cần bốn nhịp. Cứ cho là có người mỗi nhịp đi hai bước của bạn ấy. Người đó đi 1, 12, 1. Là bạn số 12 nhà mình đấy! Có người mỗi nhịp đi ba bước, đó là số 8. Có người đi bốn bước một, thế là chẳng ra khỏi nhà, đó là số 1. Sau bốn nhịp thì ai cũng đã đi toàn những bộ bốn bước nhỏ. *Tất cả* đều ở nhà."
+Ba mươi người chưa ai đến, bà bếp đã dọn bàn được rồi. Trong số đó sẽ có tám người mãi nhịp 30 mới về nhà, sau khi đã ghé đủ các phiến từ 1 đến 30.
 
-"1, 5, 12, 8," Oliver nói. "Bốn người. Bốn cái ghế."
+## Ba chiếc áo một cái móc
 
-"Kín chỗ," Alice nói. "Không có người thứ năm! Ở sân này không có, mà sang làng bên cũng không có nốt."
+Ở sân nhỏ có một mặt số tám phiến đá. Các phần tử khả nghịch ở đó, tức là những số gỡ lại được, là 1, 3, 5 và 7. Có bốn vũ công, nên bà Lennadom đóng các giá cho những ước của 4: một móc cho một bước, một móc cho hai bước, hai móc cho bốn bước.
 
-![Hình 2. Đến nhịp thứ tư, ai có thể ở nhà? Có bốn cái ghế, và đường đi của số 5 ngồi kín cả bốn. Đến nhịp thứ sáu có sáu cái ghế, và đường đi của số 4 ngồi kín cả sáu.](figs/2-chairs.svg)
+Rồi áo được mang tới. Vũ công số 1 cần một bước. Còn $3\cdot3=9$, $5\cdot5=25$ và $7\cdot7=49$ thì trên mặt số này đều là 1. Ba chiếc áo dồn lên một cái móc, hai móc kia chẳng có gì, và cái giá rơi khỏi tường.
 
-Họ mời những người về sớm đứng ra. Số 1 về ngay lập tức, số 12 về ở nhịp hai, vậy đúng nhịp bốn mới về thì chỉ có số 5 và số 8. Oliver làm y như thế với nhịp sáu. Đường đi của số 4 có sáu phiến đá, 1, 4, 3, 12, 9 và 10, và chúng ngồi kín sáu cái ghế. Số 1, số 12, số 3 và số 9 thì đã về từ trước. Còn lại số 4 và số 10.
+![Hình 5. Các giá treo của mặt số tám phiến đá. Móc có bốn, áo cũng có bốn, vậy mà vẫn hỏng.](figs/05-vi.svg)
 
-Cậu viết lên cát, và bản danh sách rất ngắn. Nhịp một, một người. Nhịp hai, một người. Nhịp ba, hai người. Nhịp bốn, hai người. Nhịp sáu, hai người.
+Hỏng ở đâu? Phía chiếc bánh vẫn đúng: $1+1+2=4$. Lỗi nằm ở nửa còn lại. Phương trình $x^2\equiv1$ có bậc 2, nhưng ở đây có tới bốn nghiệm là 1, 3, 5 và 7. Số 8 không phải số nguyên tố. Với $x=3$, tích $(x-1)(x+1)$ là $2\cdot4=8$, tức là 0 trên mặt số này, dù 2 và 4 đều khác 0. Nếu số phiến đá là số nguyên tố, một tích chỉ bằng 0 khi có một thừa số bằng 0, và chính vì thế phương trình mới có ít nghiệm.
 
-"Tám," cậu nói. "Là tám người của mình chứ ai. Không cần ghế anh cũng nói được."
+Cho nên chỉ với mặt số nguyên tố, ta mới tin chắc vào các giá treo. Ở mặt số khác thì phải xem tận nơi. Với chín phiến đá, phép đếm tình cờ vẫn đúng: sáu phần tử khả nghịch ở đó cần 1, 2, 3, 3, 6 và 6 bước.
 
-"Nhưng anh có nói được là *không thể có thêm ai nữa* đâu!" Alice đi đi lại lại, nhón chân lúc nào không biết. "Móc nào cũng có người treo rồi. Bây giờ ai đến mà mang số khác thì không thể về nhà ở nhịp một, nhịp hai, nhịp ba, nhịp bốn hay nhịp sáu được. Mà số khác thì *có*. Trên mặt số này ai cũng quay lại được, cả mười hai người. Mười hai người, mới có tám trong danh sách. Vậy thiếu bốn."
+## Con đường đã đi
 
-"Thiếu bốn thì tôi biết," bà Lennadom nói. "Chính tôi cho họ về."
+![Hình 6. Hai cách đếm cùng một con số mười hai, và điều ta nhận được từ đó.](figs/06-vi.svg)
 
-"Nhưng cháu *có cần* biết đâu ạ! Giả sử hôm thứ Hai cháu ngủ quên thì cũng vậy thôi. Thế nào ở đâu đó cũng phải có bốn người không nằm trong danh sách, cháu chẳng biết mặt mũi họ ra sao. Mà đến nhịp mười hai thì ai cũng ở nhà. Bao giờ cũng thế."
+::: {.verse}
+**Mười hai cái móc**
 
-Trước khi đọc tiếp, bạn giúp cô nốt bước cuối nhé. Đường về chỉ có thể dài 1, 2, 3, 4, 6 hoặc 12 bước. Vậy còn lại độ dài nào cho bốn người ấy? Và đi một đường như thế thì ghé được bao nhiêu phiến đá?
-
-"Mười hai," Oliver nói. "Họ cần mười hai bước." Cậu đã đứng dậy. "Mà chưa về đến nhà thì không ai giẫm lại đá cũ. Vậy là mười hai phiến đá *khác nhau*."
-
-"Là tất cả," Alice nói.
-
-Cả sân im phắc. Ông quay đàn đang ăn hành, đặt củ hành xuống.
-
-"Cháu muốn bảo tôi," bà Lennadom nói chậm rãi, "rằng tôi có bốn người làm được. Và tôi đã cho về đúng bốn người ấy."
-
-"Vì họ chưa xong ạ," Alice nói.
-
-"Nói nhanh hơn cũng được," Oliver nói. "Trong sáu nhịp, bốn người ấy chẳng về nhà ở nhịp nào. Mà độ dài đường về phải chia hết mười hai. Giữa sáu và mười hai thì chẳng có số nào chia hết mười hai cả."
-
-"Muốn nói thế thì anh phải thấy họ đã," Alice nói. "Em đếm mà không cần nhìn."
-
-## Những cái móc bà để lại
-
-Chẳng ai chạy theo bốn vũ công mà không mang giày cho họ. Alice vào phòng để đồ lấy. Cô với tay lên hàng dưới cùng, rồi đứng sững, cánh tay còn giơ giữa chừng.
-
-Một móc. Một móc. Hai. Hai. Hai. Và bốn.
-
-Cô nhổ nước bọt vào khăn tay, chùi tấm biển dưới cùng. Phải chùi một lúc. Rồi một số 1 hiện ra, bên cạnh nó là số 2. "Mười hai!" cô reo lên.
-
-"Đó là số móc," bà Lennadom nói sau lưng cô. "Cả thảy. Tôi vẫn nghĩ thế."
-
-Oliver chùi những tấm còn lại. Trên đó là 1, 2, 3, 4 và 6.
-
-"Là nhịp ạ," Alice nói. "Mỗi hàng dành cho những người về nhà ở cùng một nhịp. Bà cụ *biết* rồi."
-
-"Hồi ấy vũ công là những người khác hẳn," bà Lennadom nói. "Cô ruột tôi nhảy số 9."
-
-Giáo sư tìm được một cái ghế mây giữa đám áo khoác, và một cái đồng hồ quả quýt mà ông đang cầm ngược. "Mấy giờ rồi nhỉ?" ông hỏi.
-
-"Hai giờ rưỡi ạ," Oliver nói.
-
-"Rưỡi à? Bác thấy sáu vạch nhỏ. Sao cháu không nói là hai giờ sáu phần mười hai?"
-
-"Vì chẳng ai nói thế. Sáu phần mười hai là một nửa."
-
-"Hừm," giáo sư nói. "Thế những vạch khác? Chúng có tên nào ngắn hơn không?"
-
-Họ nhìn vào đồng hồ. Mỗi giờ có mười hai vạch. Ba vạch là một phần tư, chín vạch là ba phần tư. Bốn vạch là một phần ba, tám vạch là hai phần ba. Hai vạch là một phần sáu, mười vạch là năm phần sáu. Còn đủ mười hai vạch là một giờ, tròn một giờ.
-
-"Thế năm phút?" Oliver hỏi. "Một phần mười hai. Không rút ngắn được nữa."
-
-"Năm phần mười hai cũng không," Alice nói. "Bảy cũng không. Mười một cũng không." Cô nhìn đồng hồ, rồi nhìn những cái móc. "Một cái là tròn. Một cái là nửa. Hai cái phần ba, hai cái phần tư, hai cái phần sáu. Còn *bốn* cái thì làm gì cũng vẫn là phần mười hai." Cô bật cười. "Chuyện này có dính gì đến vũ công đâu! Mười hai vạch, vạch nào cũng có đúng một cái tên ngắn nhất. Nên cộng lại lúc nào cũng ra mười hai."
-
-![Hình 3. Mười hai vạch của một giờ, xếp theo tên ngắn nhất. Một, một, hai, hai, hai và bốn: đúng là những hàng móc.](figs/3-watch.svg)
-
-Bà Lennadom đặt tay lên thanh gỗ chỉ có mỗi một cái móc. "Suýt nữa thì tôi đã mua tấm ván thẳng," bà nói.
-
-::: {.play #hook-rows}
-![](figs/play-still.svg)
-
-**Phòng để đồ của một trường khác.** Chọn một mặt số. Trước khi các vũ công đến, hãy gắn đúng số móc vào từng hàng, mỗi hàng dành cho một độ dài mà đường về có thể có. Rồi mở cửa. Với ba mặt số, bạn có thể biết trước. Mặt số thứ tư đếm theo tám, và ở đó có một điều bất ngờ. Nếu chơi trên giấy, bạn lấy mặt số mười phiến đá, đếm theo mười một, với các hàng 1, 2, 5 và 10.
+| Trên tường mười hai móc,
+| Ngoài cửa mười hai người.
+| Mỗi móc treo một áo,
+| Chật rồi thì xin thôi.
+|
+| Nếu một móc bỏ trống
+| Thì một áo phải rơi.
+| Áo nào cũng có chỗ,
+| Vậy móc kín cả rồi.
 :::
 
-## Tiếp theo là gì?
-
-Họ nhón chân đi đến ngôi nhà cuối cùng. Rồi họ chạy thật sự. Bà Lennadom cũng chạy, rất thẳng, như một cái ô sợ lỡ tàu. Giáo sư ngồi xe chở sữa theo sau, và sau xe chở sữa là cây đàn thùng lăn theo, buộc bằng dây thừng, ông chủ đàn ngồi chễm chệ bên trên.
-
-Bốn người kia chưa đi được xa. Dưới trang trại có đá 7 là một ruộng củ cải, và bên bờ ruộng có ba người đi ủng đang ngồi ăn bánh mì. Đó là số 6, số 7 và số 11.
-
-"Em nhỏ đâu rồi ạ?" Alice gọi.
-
-Số 11 lấy miếng bánh mì chỉ ra ruộng.
-
-Giữa ruộng, ai đó đã xếp một mặt số. Mười hai củ cải. Và từ củ này sang củ kia, chân trần, trong nắng chiều, lưng mang số 2 dài xuống tận thắt lưng, vũ công nhỏ nhất trường đang nhảy.
-
-"Em ấy nhảy thế từ hôm qua," số 11 nói. "Đến củ mười hai là dừng. Rồi lại nhảy từ đầu."
-
-Một, hai, bốn, tám, ba, sáu, mười hai. Cô bé dừng ở đó. Cô bé nhìn thấy những người đứng bên hàng rào, và đỏ bừng đến tận mang tai.
-
-"Em biết rồi ạ," số Hai nói. "Đến đây là hết bài."
-
-Bà Lennadom mở miệng. Trông là biết sắp có một câu mà các trường múa vẫn nói cả trăm năm nay. Bà ngậm miệng lại. Rồi bà hỏi câu chưa ai từng hỏi.
-
-"Tiếp theo là gì?"
-
-"Mười một ạ," số Hai nói ngay. "Hai lần mười hai là hai mươi tư. Bỏ mười ba."
-
-"Thế thì đi đi," bà Lennadom nói.
-
-Và sau lưng họ, ông quay đàn, còn chưa kịp trèo xuống khỏi cây đàn, đã nắm lấy tay quay mà chơi lại bài nhạc từ đầu, dù chẳng có ai đứng ở số một. Chuyện ấy trước nay chưa hề có.
-
-Số Hai nhảy sang mười một. "Hai mươi hai, là chín!" Oliver kêu lên, cậu không nhịn được. Cô bé đã đứng ở chín rồi. Mười tám thì là năm. Mười thì cứ là mười. Thấy ồn ào, một bà cụ từ trong trang trại đi ra, đứng khoanh tay bên hàng rào. Ruộng ấy là của bà, củ cải cũng là của bà.
-
-"Hai mươi," số Hai nói, rồi nhảy, rồi đứng lên củ số bảy, trên mười đầu ngón chân trần, đúng một nhịp.
-
-"Đá của tôi đấy," bà cụ nói.
-
-"Đá của bà đấy," bà Lennadom nói.
-
-Hai lần bảy là mười bốn, và số Hai đứng ở một. Cô bé đã đi khắp nơi. Cô bé cúi chào, trước là chào phía trước, sau là chào mấy củ cải, rồi đứng yên theo đúng phép, nhưng không được lâu.
-
-![Hình 4. Ruộng củ cải chiều thứ Ba. Số Hai đứng trên củ cải của trang trại thứ bảy. Nhảy một bước nữa là về đến nhà.](figs/4-turnips.svg)
-
-Bà cụ đã đi vào nhà. Lúc trở ra, bà cầm một quả trứng. Bà đưa nó cho bà Lennadom và nói: "Một quả. Còn lại thứ Bảy."
-
-![Hình 5. Đường đi của số Hai. Trong lượt nhạc đầu cô bé ghé sáu phiến đá mới, trong lượt thứ hai là sáu phiến còn lại, và phiến cuối cùng là nhà.](figs/5-way.svg)
-
-Họ nhảy đến tận tối mịt, cả bốn người. Số 7 nhảy đúng con đường của số Hai, theo chiều ngược lại. Số 6 và số 11 có một con đường riêng, người đi người về. Và ai cũng đứng lên mỗi củ cải đúng một lần.
+Tối ấy, bà Lennadom đứng rất lâu trước chiếc giá cuối cùng. Giá ấy dành cho đường đi dài nhất, và trên mặt số nguyên tố nào cũng có ít nhất một chiếc áo treo ở đó. Chủ của nó là người ghé đủ các phiến đá, chỉ trừ phiến 0, rồi mới về nhà. Bà đã biết chắc là có người như vậy. Nhưng giá treo áo không ghi tên ai. Làm sao tìm ra người ấy mà không phải chạy theo từng vũ công khắp sân?
 
 ## Bí mật toán học
 
-Lấy một số nguyên tố $p$. Mặt số có $p-1$ phiến đá, và độ dài $d$ của một đường về bao giờ cũng là ước của $p-1$. Có bao nhiêu vũ công có đường về dài đúng $d$ bước?
+> **Tổng của chiếc bánh.** Với mọi $n\ge1$,
+>
+> $$\sum_{d\mid n}\varphi(d)=n,$$
+>
+> vì các phân số $\frac1n,\frac2n,\dots,\frac nn$ khi viết ở dạng tối giản có mẫu số là các ước $d$ của $n$, và mỗi ước $d$ xuất hiện $\varphi(d)$ lần.
+>
+> **Đếm theo cấp.** Cho $p$ là số nguyên tố và $d$ là một ước của $p-1$. Khi đó có đúng $\varphi(d)$ phần tử khả nghịch modulo $p$ có cấp $d$. Nói riêng, có phần tử có cấp $p-1$.
+>
+> **Vì sao.** Nếu có một phần tử cấp $d$ thì $d$ lũy thừa của nó là tất cả các nghiệm của $x^d\equiv1\pmod p$, và trong đó có $\varphi(d)$ phần tử cấp $d$. Lấy tổng theo $d$ thì cả hai bên cùng bằng $p-1$, nên không thiếu $d$ nào.
 
-**Những cái ghế.** Giả sử có ít nhất một người như thế, gọi là $a$. Khi đó $1,a,a^2,\dots,a^{d-1}$ là $d$ số khác nhau, và số nào cũng là nghiệm của $x^d\equiv 1$. Ở truyện 1.5 ta đã thấy phương trình ấy có nhiều nhất $d$ nghiệm modulo một số nguyên tố. Vậy đó là tất cả. Ai có đường về dài $d$ bước thì là một lũy thừa $a^k$. Mà $a^k$ cần đủ cả $d$ bước đúng khi $k$ và $d$ không có ước chung nào khác 1, nếu không thì người ấy về nhà sớm hơn. Vậy có $\varphi(d)$ vũ công. Tóm lại với mỗi $d$, hoặc có đúng $\varphi(d)$ người, hoặc không có ai.
+Ở đây $\varphi(d)$ là số các số nguyên $j$ từ 1 đến $d$ nguyên tố cùng nhau với $d$, tức là không có ước chung nào với $d$ ngoài 1. Dòng $d\mid n$ dưới dấu tổng nghĩa là $d$ chạy qua mọi ước của $n$. Phần tử khả nghịch là số có nghịch đảo trên mặt số. Khi $p$ không phải số nguyên tố, khẳng định thứ hai có thể sai.
 
-**Cái đồng hồ.** Viết $n$ phân số $\frac1n,\frac2n,\dots,\frac nn$ ở dạng ngắn nhất. Mỗi phân số có một mẫu số $d$ là ước của $n$, và với mỗi $d$ có đúng $\varphi(d)$ phân số. Vậy
+## Sổ tay của Alice
 
-$$\sum_{d\mid n}\varphi(d)=n,\qquad 1+1+2+2+2+4=12.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổng các $\varphi(d)$ | Những lá cờ đã rút gọn trên bánh | Cho một tổng biết trước |
+| Mỗi $d$ chỉ có một vòng | Danh sách nghiệm đã kín chỗ | Từ một người tìm ra mọi người cùng cấp |
+| Số bước không có ước chung với $d$ | Mỗi nhịp ba bước trên vòng bốn phiến | Đếm họ: có $\varphi(d)$ người |
+| Đếm một tổng theo hai cách | Mười hai móc, mười hai áo | Biết là có, trước khi tìm ra |
+| Mặt số tám phiến đá | Ba chiếc áo một cái móc | Nhắc rằng phép đếm cần số nguyên tố |
 
-**Ghép lại.** Có $p-1$ vũ công. Các hàng móc treo được $\sum_{d\mid p-1}\varphi(d)=p-1$ người. Nếu có một hàng bỏ trống thì sẽ có người không có móc. Vậy không hàng nào trống, và **modulo một số nguyên tố, có đúng $\varphi(d)$ đơn vị có cấp $d$**, với mỗi ước $d$ của $p-1$.
+## Thử nghĩ xem
 
-| Số bước $d$ | 1 | 2 | 3 | 4 | 6 | 12 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Số móc $\varphi(d)$ | 1 | 1 | 2 | 2 | 2 | 4 |
-| Vũ công, đếm theo 13 | 1 | 12 | 3, 9 | 5, 8 | 4, 10 | 2, 6, 7, 11 |
+1. Xếp các lá cờ của chiếc bánh cắt 20 miếng theo số ở dưới. Mỗi nhóm có mấy lá?
+2. Mặt số 7 phiến đá có sáu vũ công. Bao nhiêu người cần 1, 2, 3 và 6 bước? Thử lại với vũ công số 3.
+3. Trên mặt số 15 phiến đá, các vũ công số 4, 11 và 14 đều cần hai bước. Phần nào của lập luận không còn đúng?
 
-Đáng kể nhất là hàng $p-1$ bước không bao giờ trống. Trên mặt số nguyên tố nào cũng có người ghé được tất cả. Nhưng phép đếm không nói đó là ai.
-
-Và phải là số nguyên tố mới được. Nếu đếm theo tám thì 3, 5 và 7 đều về nhà sau hai bước. Thế là ba người chen vào hàng có một cái móc, còn hàng bốn bước thì trống. Đó cũng chính là cái bàn làm bà Domgrun thiếu đĩa.
-
-## Thử tại nhà: thanh sô-cô-la hai mươi miếng
-
-Lấy một thanh sô-cô-la hai mươi miếng, hoặc vẽ ra một thanh. Với mỗi số miếng, từ một đến hai mươi, hãy nói xem đó là bao nhiêu phần của thanh, bằng cái tên ngắn nhất tìm được. Mười miếng là một nửa, mười lăm miếng là ba phần tư. Lập một danh sách, mỗi mẫu số một hàng. Bạn sẽ cần sáu hàng, và chưa bắt đầu đã biết cả thảy có bao nhiêu mục. Xong rồi thì ăn hết tang vật.
-
-## Câu đố
-
-1. Một trường có mười phiến đá, đếm theo mười một. Có bao nhiêu vũ công có đường về dài 1, 2, 5 và 10 bước? Những ai ghé được tất cả?
-2. Đếm theo ba mươi mốt thì có bao nhiêu vũ công cần đúng năm bước, bao nhiêu người cần sáu, bao nhiêu người cần bảy?
-3. Hãy nhìn đường đi của số Hai. Nhịp 1 cô bé đứng ở 2, nhịp 7 đứng ở 11. Nhịp 2 đứng ở 4, nhịp 8 đứng ở 9. Hai phiến đá cộng lại lúc nào cũng ra mười ba. Vì sao?
-
-::: answers
-**1.** 1, 1, 4 và 4 người. Đường về dài mười bước là của số 2, số 6, số 7 và số 8. **2.** Năm là ước của 30, nên có $\varphi(5)=4$ người. Sáu là ước của 30, nên có $\varphi(6)=2$ người. Bảy không phải ước của 30, nên không có ai. **3.** Đến nhịp 6 cô bé đứng ở 12, mà 12 là không bớt đi một. Vậy cứ sáu nhịp sau thì mọi thứ được nhân với trừ một, và $x$ với $-x$ cộng lại ra mười ba.
+::: {.answers}
+**Lời giải.** 1. Các ước 1, 2, 4, 5, 10 và 20 có 1, 1, 2, 4, 4 và 8 lá cờ, cộng lại là 20. 2. $\varphi(1)$, $\varphi(2)$, $\varphi(3)$ và $\varphi(6)$ là 1, 1, 2 và 2. Vũ công số 3 đi 1, 3, 2, 6, 4, 5 nên cần sáu bước. Nếu mỗi nhịp đi năm bước thì thành vũ công số 5, người còn lại cũng cần sáu bước. 3. Phương trình $x^2\equiv1$ có bốn nghiệm 1, 4, 11 và 14, chứ không phải nhiều nhất hai. Mười lăm không phải số nguyên tố: với $x=4$ thì tích $(x-1)(x+1)=3\cdot5$ bằng 0 ở đó, dù cả hai thừa số đều khác 0.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Củ cải mọc thành luống, và nhà nông nào thấy mười hai củ xếp thành vòng tròn giữa ruộng mình thì chẳng vào nhà lấy trứng đâu. Một trường múa thật mà đổi sang mặt số khác thì cũng phải mua móc mới. Những hàng móc của bà cụ hợp với số mười ba và không hợp với số nào khác.
+**Đặt tên cho một phép đếm.** Mãi về sau, số $\varphi(n)$ mới có tên riêng trong tiếng Anh. Năm 1879, J. J. Sylvester đề nghị một cái tên trên tập 2 của tạp chí American Journal of Mathematics. Ông viết rằng từ nay ông sẽ ký hiệu hàm ấy của một số bằng chữ $\tau$ và gọi nó là *Totient*. Chữ $\tau$ thì không mấy ai theo, còn cái tên ở lại: đến nay tiếng Anh vẫn gọi $\varphi(n)$ là "totient". Trong tiếng Việt, ta gọi đó là hàm phi Euler.
 
-## Trên bến tàu
-
-Họ ngồi bên bờ ruộng, vì xe chở sữa không đủ chỗ cho tất cả. Số Hai lại đi giày múa vào, và đã ngủ. Giáo sư giơ quả trứng lên soi dưới ánh trăng, xem bên trong có ai không.
-
-::: verse
-| Một, hai: mỗi nhịp một người,
-| ba, bốn, sáu: cứ mỗi nơi một đôi.
-| Tám người về hết cả rồi,
-| bốn người còn lại ghé chơi khắp vòng.
-:::
-
-"Vậy là có người rồi," Alice nói. "Thứ Năm bà xướng số hai là xong."
-
-"Đó mới là vòng nhỏ," bà Lennadom nói. Bà nhìn lên đồi, nơi đồng cỏ nằm trong bóng tối. "Vòng ấy dành cho các trang trại cũ. Trăm năm nay, các trang trại mới cũng khiêng đá lên. Thứ Bảy còn có vòng lớn nữa. Bốn mươi phiến."
-
-"Ở đấy đếm theo bao nhiêu ạ?"
-
-"Theo bốn mươi mốt."
-
-"Thế thì lại là số Hai thôi," Alice nói, và ngáp. "Bạn ấy ghé hết mọi chỗ mà."
-
-Oliver không nói gì. Cậu đang nhẩm xem trên một vòng bốn mươi phiến đá thì phải chờ bao lâu mới biết được điều ấy.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Mất công thì nhiều**
-
-Năm 1747, The Ladies' Diary, một cuốn niên lịch ở nước Anh, đăng câu hỏi của J. May ở Amsterdam. Có bao nhiêu phân số khác nhau, đều nhỏ hơn một, có mẫu số nhỏ hơn 100? Ông Heath gửi đến một bảng nhỏ, bảo rằng việc này "mất công thì nhiều, tài khéo thì ít", rồi nhường phần còn lại cho "những người rảnh rỗi". Ông Ash trả lời 3055 mà vẫn ngờ. Ông Bamfield trả lời 4851. Đó là số tìm được nếu đếm một phần hai rồi lại đếm cả hai phần tư. Năm 1751, R. Flitcon gửi một cách làm đi từ mẫu số này sang mẫu số kế tiếp, cùng với con số đúng là 3003.
-
-*Nguồn: S. B. Guthery, "A Motif of Mathematics", Docent Press, 2011, mục 2.1.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Bao nhiêu số**
-
-Từ 1 đến 12 có bao nhiêu số không có ước chung nào với 12, ngoài số 1? Có bốn số: 1, 5, 7 và 11. Để ghi phép đếm này người ta dùng chữ phi của tiếng Hy Lạp. Năm 1879, đang viết dở một bài về các phương trình bậc ba, James Joseph Sylvester đặt cho nó một chữ cái và một cái tên của riêng ông, ngay giữa hai dấu ngoặc. Cái gọi là hàm $\varphi$ của một số bất kỳ, ông viết, "ở đây và từ nay về sau tôi sẽ ghi là hàm $\tau$ của nó và gọi là Totient". Phần đông đã quay về với chữ phi. Nhưng cái tên thì ở lại, và trong sách tiếng Anh phép đếm ấy đến nay vẫn gọi là totient.
-
-*Nguồn: J. J. Sylvester, "On certain ternary cubic-form equations", Collected Mathematical Papers, tập 3, trang 321.*
-:::
-
-::: links
-**Truyện sau:** 2.3, *Vũ công ghé thăm tất cả*, nơi Alice chờ bốn mươi phiến đá mà chỉ được hai mươi.
-
-**Quay lại:** T1 1.5, *Khách không nhiều hơn ghế*, nơi một con gà phải chia đủ cho bốn người.
-
-**Bưu thiếp từ ga F3** (Lý thuyết tập hợp): *"Alice thân mến, ở khách sạn chúng tôi móc nào cũng có người treo rồi. Bốn người nữa đến thì ai nấy dịch lên bốn chỗ, thế là đủ. Được vậy vì hành lang không có điểm cuối. Edmund & Sons, chi nhánh Khách Sạn."*
-
-**Bưu thiếp từ ga S5** (Tiệm bánh ngọt): *"Oliver thân mến, hai phần mười hai cái bánh là một phần sáu cái bánh. Khách nào cũng đòi xem tận mắt, và lần nào xem xong cũng mất một miếng. Edmund & Sons, chi nhánh Bánh Ngọt."*
-
-**Trong Math3 Handbook:** T1, mục 2.2, định lý `thm:ord-sum-phi`, mệnh đề `prop:ord-count-of-order-d`, và lời cảnh báo `pit:ord-composite-count`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (T)", MacTutor History of Mathematics Archive, mục "Totient".*

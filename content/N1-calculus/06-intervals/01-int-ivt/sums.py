@@ -1,60 +1,75 @@
 """Every number of N1 6.1 that a reader can check, and the heights of the path for the whole chapter."""
 from fractions import Fraction as F
-from math import sqrt
 
-# height in metres at each pole; a pole stands every 32 metres, and between two poles the path is straight
+# height in metres at each post; a post stands every 50 metres of the map, and between two posts the path is straight
 H = [800, 805, 810, 815, 820, 827, 835, 843, 851, 862, 874, 887, 901, 915, 929, 941, 952, 962, 972, 981, 990, 999, 1007, 1014, 1020, 1024, 1026,
-     1024, 1020, 1014, 1007, 1000, 993, 986, 980, 976, 974, 975, 978, 982, 987, 992, 997, 1005, 1014, 1025, 1037, 1049, 1062, 1075, 1088, 1102, 1117,
+     1024, 1020, 1014, 1007, 1000, 993, 986, 980, 976, 974, 975, 978, 982, 987, 991, 996, 1006, 1014, 1025, 1037, 1049, 1062, 1075, 1088, 1102, 1117,
      1133, 1149, 1165, 1181, 1197, 1213, 1229, 1244, 1258, 1272, 1286, 1300]
-GAP, LONG = 32, 2048
+GAP, LONG, GOAL = 50, 3200, 1000
 
 
 def height(x):
-    i = min(int(x//GAP), 63)
-    return H[i]+F(x-i*GAP)/GAP*(H[i+1]-H[i])
+    i = min(int(x // GAP), 63)
+    return H[i] + F(x - i * GAP) / GAP * (H[i + 1] - H[i])
 
 
 def places(h):
-    """All places of the path at the height h."""
-    out = []
+    """All places of the path at the height h, when no stretch of the path is level at h."""
+    out = set()
     for i, (a, b) in enumerate(zip(H, H[1:], strict=False)):
         if a != b and min(a, b) <= h <= max(a, b):
-            out.append(i*GAP+F(h-a, b-a)*GAP)
-    return sorted(set(out))
+            out.add(i * GAP + F(h - a, b - a) * GAP)
+    return sorted(out)
 
 
-def halving(a, b, h):
-    """The places that Oliver reads, with their heights, until the height is exactly h."""
-    out = []
-    while True:
-        m = F(a+b, 2)
-        out.append((m, height(m)))
-        if height(m) == h:
-            return out
-        a, b = (m, b) if height(m) < h else (a, m)
+def halve(f, a, b, goal, steps):
+    """Rows (a, b, middle, value at the middle). The left end stays below the goal, and the right end never is below it."""
+    rows = []
+    for _ in range(steps):
+        m = F(a + b) / 2
+        rows.append((F(a), F(b), m, f(m)))
+        a, b = (m, b) if f(m) < goal else (a, m)
+    return rows, F(a), F(b)
 
 
-assert len(H) == 65 and 64*GAP == LONG and H[0] == 800 and H[-1] == 1300
-assert places(1000) == [676, 992, 1356] and (H[16], H[21], H[26], H[32], H[36]) == (952, 999, 1026, 993, 974)
+def p(x):
+    return x**3 - x - 1
+
+
+READINGS, LEFT, RIGHT = halve(height, 0, LONG, GOAL, 9)
+SIX, LOW, HIGH = halve(p, 1, 2, 0, 6)
+
 if __name__ == '__main__':
-    assert 63*15 == 15*60+45                                                  # a reading at each pole between the first and the last
-    row = halving(0, LONG, 1000)
-    assert [int(x) for x, _ in row] == [1024, 1536, 1280, 1408, 1344, 1376, 1360, 1352, 1356]
-    assert [int(h) for _, h in row] == [993, 1062, 987, 1014, 997, 1005, 1001, 999, 1000]       # whole metres, all of them exact
-    assert all(h.denominator == 1 for _, h in row) and len(row)*15 == 2*60+15
-    walk = [0]+[int(x) for x, _ in row]
-    assert sum(abs(b-a) for a, b in zip(walk, walk[1:], strict=False)) == 2044 == LONG-4
-    assert [LONG//2**k for k in range(1, 10)] == [1024, 512, 256, 128, 64, 32, 16, 8, 4]
-    # poles are rungs: the number is left out between the poles 21 and 22 and between 42 and 43
-    assert (H[21], H[22]) == (999, 1007) and (H[42], H[43]) == (997, 1005) and H[31] == 1000
-    # one downhill stretch before the middle: from pole 26 to pole 32
-    assert H[26]-H[32] == 33
-    # the secret and the puzzles
-    assert LONG/2**11 == 1 and LONG/2**17 > .01 > LONG/2**18
-    f = lambda x: x**3+x                                                      # noqa: E731
-    assert f(1) == 2 < 5 < 10 == f(2) and f(1.5) == 4.875 and f(1.75) > 7 and f(1.625) > 5.9
-    x = 1.515980227
-    assert abs(f(x)-5) < 1e-6 and 1.5 < x < 1.75
-    assert F(14, 10)**2 < 2 < F(15, 10)**2 and 1.4 < sqrt(2) < 1.5
-    # the card: 26 inches 3 1/2 lines less 3 inches 1 1/2 lines is 23 inches 2 lines, twelve lines to the inch
-    assert 26*12+3.5-(23*12+2) == 3*12+1.5
+    assert len(H) == 65 and H[0] == 800 and H[-1] == 1300 and 64 * GAP == LONG
+    assert max(abs(b - a) for a, b in zip(H, H[1:], strict=False)) == 16                # 16 m on 50 m, as steep as a mountain path may be
+    assert [float(r[2]) for r in READINGS] == [1600, 2400, 2000, 2200, 2100, 2150, 2125, 2112.5, 2118.75]
+    assert [float(r[3]) for r in READINGS] == [993, 1062, 987, 1014, 996, 1006, 1001, 998.5, 999.75]
+    assert [float(r[1] - r[0]) for r in READINGS] == [3200, 1600, 800, 400, 200, 100, 50, 25, 12.5]
+    assert (LEFT, RIGHT) == (F('2118.75'), 2125) and RIGHT - LEFT == F('6.25') < 7
+    assert places(1000) == [F('1056.25'), 1550, 2120] and LEFT < 2120 < RIGHT
+    d = F(2120, 3200)                                                                   # 53/80, so no number of halvings hits it
+    assert d == F(53, 80) and d.denominator % 5 == 0
+    assert 3200 * 1000 > 2**21 and 3200 * 1000 < 2**22                                  # a millimetre needs 22 halvings
+    assert height(1800) == 974 < 1000 and max(H[:37]) == 1026 == height(1300)           # both ends too low, and a hump between them
+    assert [q for q in places(1000) if q < 1800] == [F('1056.25'), 1550]
+    # the step of the picture: 996 and 1010, 14 metres apart
+    assert 1010 - 996 == 14
+    # the place that is six metres too low, and an error of less than 5
+    assert (994 - 5, 994 + 5) == (989, 999) and 999 < 1000 and LONG / 2**8 == 12.5 < 20
+    # the equation
+    assert (p(1), p(2)) == (-1, 5)
+    assert [float(r[2]) for r in SIX] == [1.5, 1.25, 1.375, 1.3125, 1.34375, 1.328125]
+    assert [round(float(r[3]), 3) for r in SIX] == [.875, -.297, .225, -.052, .083, .015]
+    assert (float(LOW), float(HIGH)) == (1.3125, 1.328125) and HIGH - LOW == F(1, 64)
+    root = 1.324717957
+    assert abs(p(root)) < 1e-8 and LOW < root < HIGH
+    assert 2**19 < 10**6 < 2**20                                                        # twenty halvings for a millionth
+    # fractions only: x * x never is 2, and it goes from 1 to 4
+    assert all((k * k != 2 * n * n) for n in range(1, 400) for k in (round(n * 2**.5), round(n * 2**.5) + 1)) and F(14, 10)**2 < 2 < F(15, 10)**2
+    # the questions
+    def q(x):
+        return x**5 - 3 * x + 1
+    assert [q(x) for x in (-2, -1, 0, 1, 2)] == [-25, 3, 1, -1, 27]
+    # history: 26 inches 3.5 lines less 23 inches 2 lines is 3 inches 1.5 lines, twelve lines to the inch
+    assert 26 * 12 + 3.5 - (23 * 12 + 2) == 3 * 12 + 1.5 and 23 * 12 + 2 < 25 * 12 < 26 * 12 + 3.5
+    print('ok')

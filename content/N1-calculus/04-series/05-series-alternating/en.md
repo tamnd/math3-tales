@@ -1,240 +1,165 @@
 ---
-title: One Forward, a Bit Less Back
+title: One Step Forward, a Shorter One Back
+form: 2
+quote: "I have been open and shut eleven times this morning. Please make up your minds."
+by: "The gate at the end of the Bridge of Flat Stones"
 ---
 
-::: sofar
-**The story so far.** Since Wednesday a pile of flat stones has been growing out over the river, and on Saturday at noon the hay must go across it. Sixty of the ninety stones lie in their places. Oliver pushes them with rented boots on his feet, and he pays for the boots with grease and a brush. But on the other bank there is only one flat place where the last stone can come down, and a ram is standing on it.
+The gate at the end of the bridge could not decide if it was open. Oliver had pushed it. It swung out over the sill by $1$ metre, came back by $\frac12$ metre, went out again by $\frac13$, back by $\frac14$, and so on, and it creaked a little each time.
+
+The mason Dolsemm knelt beside it with a hammer and a chisel. She had to cut a notch in the stone of the sill, for the latch, exactly where the gate comes to rest. "And when will that be?" she asked. Alice looked at the gate, which was just going out by $\frac15$ metre. A thing that goes to and fro with $\frac1n$ metre in swing number $n$ has no last swing.
+
+![Figure 1. The end of the gate over the sill. It starts at 0, goes out to 1 metre, back to 1/2, out to 5/6 and back to 7/12.](figs/01-en.svg)
+
+Can one know where the gate will rest while it is still swinging?
+
+## Two walls that come nearer
+
+"We must wait," said Oliver, and sat down. Alice wrote down where the gate had turned.
+
+| Swing | Out or back, m | It turns at, m, about |
+|---:|---:|---:|
+| 1 | +1 | 1.000 |
+| 2 | −1/2 | 0.500 |
+| 3 | +1/3 | 0.833 |
+| 4 | −1/4 | 0.583 |
+| 5 | +1/5 | 0.783 |
+| 6 | −1/6 | 0.617 |
+
+The places in the last column are running totals. The first is $1$, the second $1-\frac12$, the third $1-\frac12+\frac13$. A sum in which plus and minus take turns is called an **alternating series**:
+
+$$1-\frac12+\frac13-\frac14+\frac15-\frac16+\cdots$$
+
+Read only the outer turning points: $1.000$, $0.833$, $0.783$. They come in. That must be so, for the gate has gone back by $\frac12$ and then out by only $\frac13$. It cannot reach the old place. Now read the inner ones: $0.500$, $0.583$, $0.617$. They go out, for the same reason.
+
+So each swing builds a wall that the gate never passes again. After the first two swings it is caught between $0.5$ and $1$. After two more it is caught between $0.583$ and $0.833$. The room between the last two turning points is as long as the last swing, and it shrinks to $0$.
+
+![Figure 2. The turning points of twenty swings. The outer ones fall, the inner ones rise, and the room between them closes.](figs/02-en.svg)
+
+So there is only one place where it can come to rest. The inner points rise and have a ceiling, for example the point $1$. As with the neighbour's bill, what rises below a ceiling goes to a number. The outer points fall and have a floor, and so they go to a number too. The distance between the two is less than any swing, and the swings go to $0$. So the two numbers are the same. We call it $L$.
+
+This is the **alternating series test**. It asks for three things: the signs take turns, each swing is shorter than the one before, and the swings go to $0$. Then the series has a sum.
+
+## Cut now
+
+Dolsemm did not want to know that there is a place. She wanted to know where it is, and to be home for supper. But she had seen something that the two others had not. The gate always rests between the last two turning points. If it has just turned, and the next swing is $\frac1{10}$ metre long, then the place $L$ is on the way of this next swing. So it is at most $\frac1{10}$ metre away.
+
+So the error is never larger than the first swing that you leave out. You even know the side: after a swing out you are too far out, and after a swing back you are too far in.
+
+| Swings seen | The gate is at, m | The error is at most, m | The true error, about, m |
+|---:|---:|---:|---:|
+| 9 | 0.745635 | 1/10 | 0.0525 |
+| 99 | 0.698172 | 1/100 | 0.0050 |
+| 999 | 0.693647 | 1/1000 | 0.0005 |
+| 9999 | 0.693197 | 1/10000 | 0.00005 |
+
+The last column uses the number $L$, which stands a little further down. The bound is right, but the gate is slow: each new digit costs ten times as many swings. And for this gate the true error is about one half of the bound.
+
+Dolsemm had noticed that too, with her chisel in her hand. Two neighbouring swings are almost equally long. So $L$ lies nearly in the middle between the last two turning points, and she marked the middle. After ten swings the middle is at $0.6956$ metres, and the error is only $2.5$ millimetres. After a hundred swings the error is a fortieth of a millimetre, and no chisel cuts so well.
+
+![Figure 3. The rooms between two neighbouring turning points. Each room lies inside the one before, and the dot in the middle is already near the end.](figs/03-en.svg)
+
+The number itself is $L=0.693147\ldots$. It has a name, the natural logarithm of $2$. What that is, and why the gate rests just there, a later chapter of this book will show. For the notch it was enough to know it to a millimetre.
+
+::: {.verse}
+**The Gate**
+
+| Out goes the gate, then back, but less,
+|     Then out, but less than back.
+| Each turn leaves smaller room to guess,
+|     Each swing a shorter track.
+|
+| You need not wait until it's still:
+|     Mark its last turns, and then
+| The place lies in between, and will
+|     Not leave that room again.
 :::
 
-On Friday morning the ram was still there. He stood with his front hooves towards the river, and he was asleep on his feet.
+## Two gates that will not rest
 
-"Shout at him," said Oliver.
+Oliver now tested other gates in his mind. If one of the three things is missing, the test promises nothing.
 
-"I HAVE," said the horn on the other bank. "HE DOES NOT LISTEN TO HORNS. HE HAS TWO OF HIS OWN."
+In the first gate the swings get shorter but do not go to $0$. Swing number $n$ is $1+\frac1n$ metres long. Its turning points are $2$, $0.5$, $1.833$, $0.583$. The outer ones come in and the inner ones go out, but a metre always stays between them. This gate will swing for all time between two places.
 
-"Can't you push him?" asked Alice.
+In the second gate the swings go to $0$, but they do not get shorter each time. It goes out by $1,\frac12,\frac13,\ldots$ and back by $1,\frac14,\frac19,\ldots$. For the third and fourth swings that is $\frac12$ out and $\frac14$ back, and then $\frac13$ out and $\frac19$ back. The swings back have a total of less than $2$. But the swings out are the steps by which the flat stones of the bridge jut out, each over the next, and their total passes each number. So the gate wanders slowly off along the river.
 
-"I HAVE," said the horn. "I AM STILL WET."
+And if the signs do not take turns? If the swings $1,\frac12,\frac13,\frac14,\ldots$ all go out, they are the steps of the flat stones again, and they pass each point on the river.
 
-Dolsemm looked at the ram as she looked at a wall. "The last stone lies down on that bank," she said. "It needs two hands of ground, measured from the edge. I don't lay it on a foot."
+![Figure 4. Above, a gate whose swings do not go to 0. Below, a gate that goes out farther than it comes back. Neither comes to rest.](figs/04-en.svg)
 
-"What does he want there?" asked the professor.
+| The gate | In turn? | Shorter each time? | To 0? | It rests? |
+|---|---|---|---|---|
+| $1,-\frac12,\frac13,-\frac14,\ldots$ | Yes | Yes | Yes | Yes |
+| $2,-\frac32,\frac43,-\frac54,\ldots$ | Yes | Yes | No | No |
+| $1,-1,\frac12,-\frac14,\frac13,-\frac19,\ldots$ | Yes | No | Yes | No |
+| $1,\frac12,\frac13,\frac14,\ldots$ | No | Yes | Yes | No |
 
-"THE HAY," said the horn. "HE KNOWS THAT IT COMES FROM YOUR SIDE. SO HE GOES FORWARD. THEN HE SEES HOW DEEP IT IS, AND HE GOES BACK. THEN HE THINKS THAT HE HAS GONE BACK TOO FAR."
+The first two conditions build the walls, and the third closes the room between them. The test says only that a gate with all three will rest. It does not say that each other gate wanders off. Some gates rest although a few swings are too long.
 
-The shepherd had a crook with notches in it, and he had measured the hoof prints, because there is not much else to do on a bank. One metre forward, that was the whole way to the edge. Then half a metre back. Then a third of a metre forward, and a quarter back. After that the ram had fallen asleep.
+## Four swings for a sine
 
-"EACH TIME HE IS A BIT LESS BRAVE," said the horn. "BUT HE IS ALSO A BIT LESS AFRAID."
+In a triangle with a right angle, the sine of an angle is the side opposite to it, divided by the longest side. Your calculator has a key for it. For an angle of one radian, about $57$ degrees, one can also get it from an alternating sum:
 
-Oliver had stopped greasing. "One, a half, a third, a quarter," he said. "I know that row. I've got it on my *feet*. It hasn't got an end! He'll walk straight into the river!"
+$$\sin 1=1-\frac1{3!}+\frac1{5!}-\frac1{7!}+\frac1{9!}-\cdots$$
 
-"But he walks back too," said Alice.
+Here $3!$ means $1\cdot2\cdot3=6$, and $5!=120$, and $7!=5040$. Why the sine is such a sum is for a later chapter, so take it on trust today. But how far does one have to add? The swings get shorter each time and go to $0$. If you stop after four of them, you have $0.841468$. The next swing would be $\frac1{9!}$, that is $\frac1{362\,880}$. So the error is less than $0.000003$, and because the last swing went back, the value is a little too small.
 
-Nobody knew what to say to that. So they laid stone sixty-one. It came down with a bang, and on the other side the ram opened his eyes, looked at the river, and took a step forward. The shepherd bent down with his crook.
+![Figure 5. Four swings are enough for the sine of 1. The third is very short, and the fourth is too short to be seen. The scale at the side does not begin at 0.](figs/05-en.svg)
 
-"A FIFTH," said the horn. "IT IS THE BANG. IT WAKES HIM."
+## The road so far
 
-"Then he takes a step for each stone," said Dolsemm. "And there are twenty-eight to come before the last one. Where does he end?"
+![Figure 6. What to ask a sum with plus and minus in turn.](figs/06-en.svg)
 
-"THAT IS WHAT I ASK YOU," said the horn. "IN THE COLD HE GETS A WARM BRICK UNDER HIS FRONT FEET. ON HIS BRICK HE IS NO TROUBLE. BUT WHERE DO I PUT IT? I CAN ONLY PUT IT DOWN ONCE. IF SOMEBODY MOVES HIS BRICK, HE TAKES OFFENCE."
+Alice cut a poem into the wood of the gate, where one sees it only when it is open:
 
-"How long is the brick?" shouted Oliver.
+::: {.verse}
+**The Rule of the Latch**
 
-"TEN CENTIMETRES."
-
-![Figure 1. Friday morning. The shepherd measures the hoof prints with his crook. The ram stands where the last stone will come down, and each bang wakes him.](figs/1-ram.svg)
-
-## Alice's column
-
-This was a matter for adding, and so it was a matter for Alice. She sat down beside the stove. She did not have to wait for the ram. He had his rule, and she had a pencil. She counted in centimetres, from the place where his front hooves had been at the start.
-
-| After step | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|---|
-| He is at | 100 | 50 | 83 | 58 | 78 | 62 | 76 | 63 |
-
-She had thought that the numbers would settle down. The stakes had settled down, and so had the green boots. One only had to look, and one saw where it was going. These numbers jumped.
-
-"They don't go *to* anything," she said. "They go up and down. Less each time, but up and down."
-
-"What would you like to know?" asked the professor.
-
-"Where he ends. Then I look where he is now, and then I know how near he is. And then I know if ten centimetres are enough."
-
-"In that order?"
-
-"How else?" said Alice. "I can't say how near he is to a place if I don't know the *place*."
-
-It sounded so sensible that the professor wrote it down.
-
-She went on. Step nineteen gave 72, and step twenty gave 67. Her hand hurt, and she still had no place. Beside her lay Euclid, at exactly the right distance from the stove. He had gone too near and then too far away and then too near again, and now he slept. Nobody asked him how he had done it.
-
-## Chalk on the wall
-
-Oliver could not write a column, because he had a wheel to walk in. But he wanted to know if the ram would fall into the river. So he took both pieces of chalk from behind Dolsemm's ears, the white one and the red one. Each time the horn called a step, he jumped out and made a stroke on the wall of the bridge, just as far along as the ram had gone. White was for forward and red was for back.
-
-"Those are for *stones*," said Dolsemm. But she looked.
-
-After stone sixty-two there were three white strokes and three red ones. Oliver stood in front of them with ice in his hair, and he had forgotten to go back into his wheel.
-
-Now you know as much as Oliver. The white strokes are at 100, 83 and 78. The red ones are at 50, 58 and 62. Nobody has told you where the ram will end. All the same you can say where he will never stand again. Where is that? And when may the shepherd put down his brick? Think about it for a moment, and then read on.
-
-"They're coming towards each other," said Oliver.
-
-Alice came with her notebook. "I've got that too," she said. "Look, it's the same numbers." Then she looked at the wall again. "Only I've got them one below the other, and you've got them side by side."
-
-"The white ones come back, and the red ones come up. He's at the red one now, at sixty-two. He came from *there*." Oliver tapped on the last white stroke. "If he wants to go back there, he has to take the same step once more. The *whole* step. But the next one's always shorter! So he can't get there. He never gets back to where he's just come from!"
-
-"Never?" asked Dolsemm.
-
-"Not to the front and not to the back. When he turns round, he's shut a door behind him. He's locked in between the last two strokes, and each time he takes a step he makes it smaller himself!" Oliver laughed so loudly that the ram looked over. "He'll never fall in. He'll never even get past *seventy-eight* again."
-
-Dolsemm laid her hand on the wall, and then her other hand beside it. From the seventy-eight to the edge there were twenty-two centimetres. "Two hands and a finger," she said. "That's enough for my stone."
-
-![Figure 2. The wall of the bridge after six steps. White strokes are for forward and red ones for back. The ram can only be between the last two.](figs/2-chalk.svg)
-
-"But you still don't know where he *ends*," said Alice.
-
-"No," said Oliver, and he was quite happy about it.
-
-"Then you can't say how near he is."
-
-"Yes, I can! It's somewhere between the last two strokes, wherever it is. So the next step goes past it. It *always* goes past it. That's why he has to turn round! So he's got less to go than the next step. I don't need the place for that. I only need the step."
-
-And he climbed on the wall. "WAIT UNTIL THE NEXT STEP'S ONLY A TENTH!" he shouted. "THEN PUSH THE BRICK UNDER HIM! THE FRONT END AT HIS TOES!"
-
-The horn thought it over. "AND IF MY BRICK HAD ONLY ONE CENTIMETRE?"
-
-"THEN WAIT UNTIL IT'S A HUNDREDTH!"
-
-"I ONLY ASK," said the horn. "THE BRICK HAS TEN."
-
-## Which comes first
-
-Alice did not like to be wrong, but she liked it even less when something was left over.
-
-"What if there isn't any place at all?" she said. "You only say that he's locked in. Perhaps he goes to and fro in there and never comes to anything."
-
-"In where?" asked Oliver. "It gets smaller and smaller."
-
-"In..." said Alice, and then she stopped. "It's a *box*. It's got a white end and a red end, and the next one sits inside it. Like the boxes of the rope maker's husband! Each one's inside the one before, and they get as short as you like. Then there's exactly one place that's in all of them." She turned over her page with the long column. "So there is a place, and I can't find it in here because it isn't in here. He never stands *on* it. He only goes past it."
-
-"And how near is he?" asked the professor.
-
-"I had it the wrong way round," said Alice. "I wanted the place first, and then how near. But one gets how near for nothing. And the place comes out of that." She looked at her brother. "You might have said it a bit less loudly."
-
-"A row like that, which goes forward and back in turn, is called *alternating*," said the professor. "The ram doesn't know the word. He manages all the same."
-
-After stone sixty-five the ram had taken nine steps, and he stood at seventy-five. The next step would be a tenth of a metre, and it would go back. The shepherd took the brick out of the fire with two sticks and wrapped it in a sock. He pushed it under the front hooves, so that its front end was exactly at the toes.
-
-Stone sixty-six came down. The ram woke up and went back by a tenth of a metre. Everybody looked.
-
-"HE IS STILL ON IT," said the horn. "HE IS JUST ON THE BACK END." One could hear that the shepherd was bending down. "NOW HE GOES FORWARD AGAIN. HE IS ON IT."
-
-He was on it after stone sixty-seven, and after stone seventy, and after stone eighty. He went forward by a hand and back by a bit less than a hand. Then it was three fingers, and then not even two. In the afternoon it looked as if a ram stood there who had cold feet, or warm ones, and could not say which.
-
-![Figure 3. The steps from the fifth to the twentieth, one below the other. Each dot is the tip of his toes. From the ninth step on, all of them lie on the brick. The dashed line is the place that he goes past each time.](figs/3-brick.svg)
-
-::: {.play #hoof-prints}
-![](figs/play-still.svg)
-
-**Put down the brick.** You are the shepherd. Let the ram walk, choose a brick, and push it under him when you are sure that he will stay on it. Then let him walk on. After the ram come two others who also go forward and back in turn. The sleepless ewe takes shorter and shorter steps, but none of them is shorter than half a metre. The lamb takes steps back that soon become tiny. Do they come to rest too? On paper you need a ruler and a line. Go 12 centimetres forward, 6 back, 4 forward, 3 back, then 2.4 and 2. Somebody else names a brick, and you say when.
+| Plus and minus, turn by turn,
+|     Shorter each, and down to nought:
+| Then the total, you will learn,
+|     In between two ends is caught.
+|
+| If you stop, you need not doubt
+|     How much error there can be:
+| At the most the swing left out,
+|     First of those you did not see.
 :::
+
+The latch fell into the notch and held. Oliver had written each swing on a slip of paper and piled the slips in the right order. Then Euclid the cat jumped on the pile, and the slips lay all over the sill. It was the same slips, and none was missing. If the gate made the same swings in another order, would it come to rest in the same notch?
 
 ## The mathematical secret
 
-When the signs change with each term, one speaks of an **alternating series**. For such a series there is a test that is as short as a hoof print.
+> **Alternating series test (Leibniz).** Let $a_1\ge a_2\ge a_3\ge\cdots\ge0$ and $a_n\to0$. Then
+>
+> $$\sum_{k=1}^\infty(-1)^{k+1}a_k=a_1-a_2+a_3-a_4+\cdots$$
+>
+> converges. Its sum $L$ lies between any two neighbouring partial sums $s_n$ and $s_{n+1}$, and so $\lvert L-s_n\rvert\le a_{n+1}$.
 
-> **The alternating series test.** Let the steps $a_1,a_2,a_3,\dots$ get smaller, or at least never larger, and let them go to 0. Then $a_1-a_2+a_3-a_4+\dots$ has a sum. It lies between any two neighbouring totals, and after $n$ steps you are never further from it than the next step $a_{n+1}$.
+The factor $(-1)^{k+1}$ is $+1$ for odd $k$ and $-1$ for even $k$, and so it makes the signs take turns. The numbers $a_k$ are the lengths of the swings, without a sign. The partial sum $s_n$ is the place of the gate after $n$ swings. The proof is the picture with the two walls: $s_1\ge s_3\ge s_5\ge\cdots$ and $s_2\le s_4\le s_6\le\cdots$, and the distance $s_{2m-1}-s_{2m}=a_{2m}$ goes to $0$.
 
-Why is that so? The totals after an odd number of steps only come down, and those after an even number only go up. No red stroke ever gets past a white one. So both rows have a lid, and since lock one we know that such a row comes to rest. The distance between them is one step, and the steps go to 0. So they come to rest at the same place.
+## Alice's notebook
 
-For the ram the place is at
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Alternating series | A gate that swings to and fro | Sums with plus and minus in turn |
+| Two walls | The outer turns come in, the inner ones go out | See that there is only one place of rest |
+| The error | The first swing that is left out | Know when one may stop |
+| The middle | Dolsemm's mark between the last two turns | A much better guess for slow gates |
+| Three conditions | The gate that wanders off along the river | Check before one uses the test |
 
-$$1-\frac12+\frac13-\frac14+\frac15-\dots=0.6931\dots$$
+## Think about it
 
-The number has a name, $\ln 2$. Why it stands here of all places comes out only in Chapter 16. But Oliver could say *without* a name how near one is. That is the use of this test. It is not fast, though. For one more correct digit the ram needs about ten times as many steps.
+1. A gate makes the swings $+1,-\frac14,+\frac19,-\frac1{16},\ldots$. Does it come to rest? After nine swings, how large is the error at most, and is the gate too far out or too far in?
+2. Oliver wants the place $L$ of the first gate with an error of at most $\frac1{1\,000\,000}$. How many swings does he need by the bound? What would you advise him?
+3. Somebody says: "A series with plus and minus in turn, whose terms go to $0$, has a sum." Which gate do you show?
 
-Both conditions are needed. If the steps do not go to 0, the two rows stay apart, and one walks to and fro between two places for ever. And if the steps do not get smaller each time, the door does not shut. Take a lamb that goes forward by 1, back by 1, forward by $\frac12$, back by $\frac14$, forward by $\frac13$, back by $\frac19$. Its steps go to 0, and it turns round each time. But the forward steps together have no end, and the back steps together never come to two metres. So the lamb goes past every mark, and on the way it gets wet.
-
-## Puzzles
-
-1. An old ewe goes one metre forward, a quarter back, a ninth forward, a sixteenth back, and so on with $\frac1{n^2}$. The shepherd has a brick of one centimetre for her. After how many steps may he push it under her?
-2. The sleepless ewe takes steps of $1,\frac34,\frac23,\frac58,\frac35$, and in general of $\frac{n+1}{2n}$ metres. Each step is shorter than the one before. Why does she not come to rest?
-3. The ram has taken 999 steps. Is he then in front of his place or behind it, and by how much at most?
-
-::: answers
-**1.** After nine steps. The tenth step is $\frac1{100}$ of a metre, and that is one centimetre. After eight steps the next one is still $\frac1{81}$, and that is a little too long. **2.** Her steps go to $\frac12$ and not to 0. The front prints come down and the back prints come up, but half a metre is always left between them. In the end she goes to and fro between two places, near 85 and near 35 centimetres. **3.** In front of it, because step 999 was a step forward. The next step is a thousandth of a metre, so he is at most one millimetre too far. In truth it is about half of that.
+::: {.answers}
+**Answers.** 1. Yes, for the swings $\frac1{n^2}$ get shorter and go to $0$. After nine swings the error is at most the tenth swing, $\frac1{100}$ metre. The ninth swing went out, so the gate is too far out. 2. By the bound $999\,999$ swings are enough, for swing number $1\,000\,000$ is then the first one that is left out. It is better to take the middle between two neighbouring turning points and to have supper. 3. The gate that wanders off, $1,-1,\frac12,-\frac14,\frac13,-\frac19,\ldots$. The swings go to $0$, but they do not get shorter each time.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No ram walks by fractions. His hoof is longer than his thirtieth step, and the shepherd would no longer see anything in the snow. A true ram also takes a longer step now and then, just because a fly comes, and then Oliver's door is open again. The whole reasoning hangs on the word "shorter".
+**The middle in Kerala.** Madhava lived in Kerala in the south-west of India, from about 1350 to 1425. His mathematical writings are lost, but later scholars from Kerala, such as Nilakantha, reported on his work. They knew the alternating sum $1-\frac13+\frac15-\frac17+\cdots$, whose value is $\frac\pi4$. This gate is slow too. By their account Madhava did more than stop. After $n$ swings he added a correction with the right sign, and the simplest one was $\frac1{4n}$. The next swing has the length $\frac1{2n+1}$, so his correction is about one half of it. This is Dolsemm's mark in the middle, made in Kerala about the year 1400.
 
-And the ram never arrives. After each number of steps he is a little in front of the place or a little behind it. For the brick that does not matter, and for the stone it does not matter either. That is what the brick is there to show.
-
-## On the landing
-
-When it got dark, eighty-nine stones lay on the bridge, and the pile hung out over the river by four metres and eight centimetres. Only one stone was left. It lay on its sack, and nobody spoke about it. On the other bank a ram stood on a brick and did not want to shut his eyes. So the shepherd sang to him, as he did each night, and because the ram had no voice for it, he sang the ram's part too.
-
-::: verse
-| One step ahead, because of hay,
-| and one back, out of fright,
-| and each one shorter, so I'll stay
-| between two prints tonight.
-| I can't get past the one in front,
-| nor past the one behind.
-| So put the brick down in between,
-| and never mind my mind.
-:::
-
-"HE SLEEPS," said the horn, as softly as a horn can.
-
-"Then it's time," said Dolsemm. She already had the rope in her hand.
-
-"NOT YET," said the horn. "WHO PAYS WHEN IT CRACKS? A BRIDGE HAS TO BE MENDED. I HAVE WRITTEN A SHEET FOR THE YEARS AFTER."
-
-The basket came over. In the first year, the sheet said, the valley paid the mason 100 crowns for mending. In the second year the mason paid the valley 50 crowns, for the grass that her goats ate on that side. In the third year the valley paid 33.33, and in the fourth the mason paid 25.
-
-"That's the *ram*!" said Oliver. "In crowns!"
-
-"IN ALL IT MAKES THIRTY-FIVE FOR HER," said the horn. "I HAVE ADDED IT."
-
-Dolsemm held the sheet to the lamp. She moved her lips for a long time.
-
-"Sixty-nine," she said.
-
-It was quiet on both banks. The ram opened one eye.
-
-"One of them can't add," whispered Oliver.
-
-![Figure 4. Friday evening. Eighty-nine stones lie in their places, and one lies on its sack. The ram sleeps on his brick, and a sheet of paper comes over the river.](figs/4-evening.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · Half of nothing**
-
-In 1703 the monk Guido Grandi published a book in Italy, and in it stood the row $1-1+1-1+\dots$ without an end. He had put 1 into a formula, and one half came out. But he could also put the terms into pairs, and then each pair was nothing. So nothing and nothing and nothing made one half. In his draft he took this as a proof that God could make the world out of nothing. The censor let the mathematics stand, but that sentence had to go. Mathematicians in all Europe talked about it. The steps of this row never get shorter, and it does not come to rest.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Luigi Guido Grandi", MacTutor, University of St Andrews.*
-:::
-
-::: card
-**At work today · Too far, and back a bit**
-
-How does a small calculator find a sine? In 1956 the engineer Jack Volder looked for a fast way, because an aeroplane needed a computer that knew where it was. His trick is a pointer that turns by fixed angles, first by 45 degrees, then by about 26.6, 14, 7.1, 3.6 and so on, each about half of the last one. If the pointer has gone too far, it turns back, and if not, it goes on. Each turn makes the answer more exact, and the machine only has to add and to shift digits. He called this CORDIC. Later it also came into scientific calculators.
-
-*Source: Ken Shirriff, "Reverse-engineering the vintage Intel 8087's tangent algorithm: more than CORDIC", righto.com, 2026.*
-:::
-
-::: links
-**Next tale:** 4.6, *The Bill That Changes Its Mind*. Two people add the same sheet, and both of them can add.
-
-**Look back:** 1.6, *The Boxes That Close In*. One box sits inside the other, and one single place is in all of them.
-
-**A postcard from the station N24** (Integral Equations): *"Dear Alice, here the thing you look for also stands inside the sum. So we guess, put the guess in, and often a better guess comes out. Nobody has to know it first. Edmund & Sons, Second Guess Branch."*
-
-**In the Math3 Handbook:** N1, section 4.5, theorem `thm:alternating-series-test`, examples `ex:ser-alternating` and `ex:ser-alternating-not-decreasing`, pitfall `pit:ser-alternating-check-decrease`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Madhava of Sangamagrama", MacTutor, University of St Andrews.*

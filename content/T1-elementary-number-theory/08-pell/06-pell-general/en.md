@@ -1,262 +1,184 @@
 ---
 title: One Too Few Is Another Question
+form: 2
+quote: "I am a busy man. I read the first half of everything and guess the rest."
+by: "The eldest cousin, in a letter that he had not finished reading either"
 ---
 
-::: sofar
-**The story so far.** The farm on the eighth hill goes to the one who finds a square field that is one square metre larger than sixty-one equal square fields together. Oliver and Alice know the two numbers for it, and the wheel in the old barn has found them as well. But no valley has room for it. Now the eldest cousin has come with a sheet of paper, and he says that his field has room. It is still Friday, day 54.
+The eldest cousin came up the hill with a wheelbarrow, and in the wheelbarrow was paper. He had never put much trust in towers and wheels, and for eleven days he had been calculating in his room whenever nobody needed him. He had tried the side $1$ for the small fields on one sheet, the side $2$ on the next, and so on, and on sheet $3{,}805$ he had found it. The large field must be $29{,}718$ metres long. He asked for his inheritance and for something to eat.
+
+The notary calculated: $29{,}718^2=883{,}159{,}524$ on one side and $61\cdot3{,}805^2=883{,}159{,}525$ on the other. Then she read out the will, twice. The large field shall be larger by one square metre. The cousin's field was smaller by one. He had read the will only once, and quickly.
+
+![Figure 1. The same difference with two small fields. On the left there is one square metre too many, on the right there is one too few.](figs/01-en.svg)
+
+He did not think that it mattered. One more or one less, he said, was all the same. Oliver agreed with him. If there is always an answer for one too many, then there will always be one for one too few. Is that so? And is a wheelbarrow of correct sums that answer the wrong question good only for the stove?
+
+## Three fields say no
+
+In our words the cousin has found a pair with the miss $-1$. His equation is $x^2-dy^2=-1$, and it is called the **negative Pell equation**.
+
+Alice wanted to try it with fewer fields. For two it works at once: $1-2=-1$ and $49-50=-1$. For three she tried the small sides from $1$ to $20$, and nothing came. Then she asked what would be left over if one laid the large square out in threes.
+
+The miss $-1$ means $x^2+1=3y^2$. So $x^2+1$ has to be a multiple of $3$. Now each whole number is a multiple of $3$, or one more, or two more. That makes three cases and no fourth:
+
+| $x$ leaves on division by 3 | $x^2$ leaves | $x^2+1$ leaves |
+|---:|---:|---:|
+| 0 | 0 | 1 |
+| 1 | 1 | 2 |
+| 2 | 1 | 2 |
+
+A $0$ would have to stand in the last column, and there is none. So no large field fits, not with $20$ metres and not with a hundred million. All $x$ are in these three lines.
+
+And the same three lines forbid $6$, $15$ and each multiple of $3$, since then $x^2+1$ would again have to be a multiple of $3$. With $4$ it goes the same way. A square leaves $0$ or $1$ on division by $4$, and $3$ would be needed. With $5$ however it does not go this way: $2^2+1=5$.
+
+![Figure 2. Blue are the remainders that a square can leave. The orange frame is the remainder that we need. For 3, 4 and 7 it is empty.](figs/02-en.svg)
+
+Which primes forbid it? The question is for which primes $p$ there is a square $x^2$ such that $p$ divides $x^2+1$. Then $x^2$ is one less than a multiple of $p$, and one says that it leaves the remainder $-1$. For $5$ this is $4$, for $13$ it is $12=25-13$. An earlier tale about the remainders of squares has told us: there is such a square for each prime that leaves $1$ on division by $4$, and for no prime that leaves $3$. So a number of fields is **forbidden** if $4$ divides it, or a prime such as $3$, $7$, $11$ or $19$ that leaves $3$. For those numbers the question is settled for ever.
+
+For one too many there is no such objection. The pair $(1,\ 0)$ satisfies that equation always, so no remainder can speak against it.
+
+## No objection is not yet a yes
+
+Alice drew a board with the numbers up to $100$. She crossed out the squares and the forbidden ones, and twenty-one numbers were left over. Nothing speaks against them, said Oliver, so they are allowed. He began to look for the pairs, and he found one for $2$, for $5$, for $10$, for $13$. For $34$ he found none, and it grew dark.
+
+![Figure 3. The numbers up to 100. Orange: there is an answer with one too few. White with a line: forbidden by a remainder. Grey: squares. 34 stands alone, blue in a thick frame.](figs/03-en.svg)
+
+One can ask the tower. At the end of each round it has the miss $1$ or $-1$, and nowhere else. And the misses in the tower change their sign from floor to floor, beginning below zero. So everything hangs on the number of floors in one round:
+
+![Figure 4. The misses of 29 and of 34, floor by floor, for two rounds. A round of 29 has five floors, a round of 34 has four.](figs/04-en.svg)
+
+For $29$ a round has five floors. Below, above, below, above, below: the fifth floor is below zero, and there stands $-1$ with the pair $(70,\ 13)$. For $34$ a round has four floors. The fourth is above zero, and so is the eighth and the twelfth. Each round ends above. And since the tower shows all answers for $1$ and for $-1$, there is none for $34$.
+
+**There is an answer with the miss $-1$ if the length of the round is odd, and in no other case.** The length of the round is the period that we know from the tower. The remainder test cannot see this. It can say no, but it can never say yes.
+
+| What we find out about $d$ | What follows for the miss $-1$ | Example |
+|---|---|---|
+| $4$ or a prime with remainder $3$ divides it | There is no answer | 3, 7, 12, 60 |
+| No such divisor, but an even period | There is no answer either | 34 |
+| An odd period | There are endlessly many answers | 2, 13, 29, 61 |
+
+For the primes that leave $1$ on division by $4$ the period is always odd. $61$ is such a prime. The handbook has the proof, and we take it on trust.
+
+::: {.verse}
+**One Too Few**
+
+| "One more, one less, it's all the same,"
+|     He said, and wheeled his load.
+| "It's not," the lady said, and came
+|     To meet him on the road.
+|
+| "Three fields? Then no." "But if I try?"
+|     "Try all you like. It's no."
+| "And thirty-four?" She gave a sigh.
+|     "The tower tells me so."
+|
+| "And sixty-one?" "Your sum is right,
+|     But not the thing we need."
+| "Eleven days!" "It takes one night
+|     To learn, my dear, to read."
 :::
 
-The eldest cousin laid his sheet on the wheel, because it was the only clean place in the barn.
+## What the wrong paper is worth
 
-"Not quite thirty kilometres on each side," he said. "From the first hill to here. Seven hills lie in it, so I need seven hills to agree. I've been on the road since last night, with two carts. And they've agreed." He tapped on the bottom of the sheet. "All seven!"
+It was the middle cousin who took a sheet from the wheelbarrow before the stove got it. He squared the pair. Misses multiply, and $(-1)\cdot(-1)=1$:
 
-There stood seven signatures, one under the other. The first had a knot at the end. The sixth had brick dust on it, and the seventh looked as if somebody had drawn it with a pair of compasses. Each of them had added something. *Yes, if the sheep may stay,* it said. *Yes, if nobody mows before June.*
+$$(29{,}718+3{,}805\sqrt{61})^2=1{,}766{,}319{,}049+226{,}153{,}980\sqrt{61}$$
 
-"And the sum?" asked Oliver.
+There was the giant, out of one multiplication. A pair for one too few always gives a pair for one too many, and the way back is closed for $34$ and for most other numbers.
 
-"I did it three times." The eldest cousin ran his finger along the lines. "A small field has a side of 3,805 metres. I take sixty-one of them. The large field has a side of 29,718."
+It is even the smallest giant that one gets. Let $\eta$ be the number behind the smallest pair with the miss $-1$, and $\varepsilon$ the seed for the miss $1$. These two letters are read eta and epsilon. First, $\eta$ is smaller than $\varepsilon$. Otherwise divide $\eta$ by $\varepsilon$. The result $\gamma$, gamma, is above $1$ and has the miss $-1$, so its mirror picture is $-1/\gamma$, between $-1$ and $0$. The sum of the two and their difference are both above $0$. So $\gamma$ belongs to a pair with $x$ and $y$ above $0$, and this pair would be smaller than the smallest. So $\eta^2$ is smaller than $\varepsilon^2$. But $\eta^2$ has the miss $1$, so it is a power of $\varepsilon$, and below $\varepsilon^2$ there is only $\varepsilon$ itself.
 
-$$\begin{aligned}61\cdot3805^2&=883{,}159{,}525\\29718^2&=883{,}159{,}524\end{aligned}$$
+![Figure 5. The ruler for 61. The answers with one too few stand exactly half way between the answers with one too many.](figs/05-en.svg)
 
-"And between the two," he said, and he took a deep breath, "there lies *one.*"
+So the giant $1{,}766{,}319{,}049$ comes from a square, and the cousin's number with its five digits is half as long.
 
-It ought to have been a great moment. But nobody shouted. The youngest cousin looked at his boots.
+## Seven square metres and two families
 
-"Which of these is the large field?" asked the notary.
+The youngest cousin did not want one square metre too many. He wanted seven, for a dog kennel, and he had only two small fields. So he needed $x^2-2y^2=7$.
 
-He pointed to it.
+He found $(3,\ 1)$ quickly, for $9-2=7$. The seed for two fields is $(3,\ 2)$, with the number $3+2\sqrt2$ and the miss $1$. If one marries an answer to the seed, its miss does not change, for $7\cdot1=7$. So a whole family grows out of $(3,\ 1)$: first $(13,\ 9)$, then $(75,\ 53)$. The youngest thought that this was all. But the notary, who likes to look twice, pointed to $(5,\ 3)$. $25-18=7$. It is an answer, and it is not in the family. It has a family of its own, with $(27,\ 19)$ and $(157,\ 111)$. How many more are there?
 
-"It is the smaller number, comma," said the notary, "by one."
+We do what we did with the stranger. We divide by the seed, $5.83$ times smaller each time, until the number lies in a window that is just one step wide. This time let the window begin at $\sqrt7$, which is about $2.65$, and end at $15.42$. Its end is $5.83$ times its beginning. A family that comes from the right in such steps cannot jump over the window, and it cannot step into it twice. So each family has exactly one member there. Now we look into the window. Its numbers $x+y\sqrt2$ are at least $\sqrt7$, so the mirror picture $x-y\sqrt2$, which is $7$ divided by them, lies between $0$ and $\sqrt7$. The difference of the two is $2y\sqrt2$, about $2.83\,y$. It is not below $0$ and it is less than $15.42$. Now $15.42/2.83$ is about $5.45$, so $y$ is at most $5$. We can try them all:
 
-"One is one," said the eldest cousin.
+| $y$ | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| $7+2y^2$ | 7 | **9** | 15 | **25** | 39 | 57 |
 
-Oliver went red up to his ears. On Wednesday he had said just the same thing, word for word.
+There are two squares, and so there are two families, and no third one.
 
-"It says *larger*," said Alice softly.
+![Figure 6. All answers of the equation with 7 on the ruler. Each family has one member in the window.](figs/06-en.svg)
 
-![Figure 1. The eldest cousin has come back with his paper. Under the sum stand the signatures of seven hills.](figs/1-paper.svg)
+It is the same for each number that one may put on the right side. The window is finite, so there are finitely many families. There may be one or two or many more, and there may be none. If the youngest had asked for three square metres, only $y=0,1,2,3$ would have to be tried. $3+2y^2$ is then $3$, $5$, $11$, $21$, and there is no square among them. An empty window means that there is no answer anywhere.
 
-## Stupid or unlucky
+## The road so far
 
-The notary read it out once more, although nobody had asked her to. At the word *larger* he took off his hat.
+![Figure 7. From a wrong reading to all right sides.](figs/07-en.svg)
 
-"Then we add something," said the youngest cousin. "Two square metres. I'd give you two."
+The eldest cousin was given soup. His last sheet was filed with the will, and the other $3{,}804$ went into the stove. The notary put a note on the wheelbarrow:
 
-"Where do you want to put them?" asked the middle cousin. "In a corner? Then it isn't a square any more."
+::: {.verse}
+**For the Wheelbarrow**
 
-The eldest cousin sat down on the floor, in his good waistcoat, with his back against the wheel. For a while he said nothing.
-
-"I should like to know just one thing," he said then. "Have I been stupid, or only unlucky? If he had had sixty fields. Or sixty-two. Would I have found one there too, with one too few? Do you always get one?"
-
-He looked at Oliver as he said this, and not at the professor. Perhaps that was why Oliver did not say the first thing that he thought of.
-
-"We don't know," said Oliver. "We've always looked for one too many. One too few is another question."
-
-"Try it with three," said Alice.
-
-The eldest cousin put his hand into his waistcoat pocket. It was still half full of hazelnuts from Thursday. He laid a square of four nuts on the floor. "The large field," he said gloomily. "One too few. So I put one more with it, and then it must be exactly three small fields." He put the fifth nut beside the others.
-
-"Then we can share it out," said the youngest cousin. "There are three of us."
-
-They shared. Each of them got one nut, and two were left.
-
-A square of nine and one more is ten. Each got three, and one was left. Sixteen and one is seventeen, and two were left. Twenty-five and one is twenty-six, and two were left. The youngest cousin ate one of them, and they had to count again.
-
-"It never comes out," said Alice. "If you share a square among three, there's nothing left or one. And then you put another one with it. So it's one or two. It can't be nothing!"
-
-![Figure 2. A square of nuts and one more, shared among three. One or two are always left over.](figs/2-nuts.svg)
-
-"With seven it doesn't come out either," said Oliver. He had filled a whole board with chalk. "Two are left, then five, three, three, five, two and one, and then it starts again. With five it does come out. Two times two and one is five. With thirteen it does too, and with seventeen."
-
-*Five, thirteen, seventeen yes. Three, seven, eleven no.* You have read all of T1 up to here. Where have you seen these two lists before?
-
-Oliver knew them by heart. He had once whispered his way through a whole cave with them.
-
-"It's the *back door!*" he said. "At Gunnakarr's. The last gate in the hall. If the hall is one more than some fours, the back door opens. If it's three more, it stays shut." He rubbed out the board with his sleeve. "It's the same question!"
-
-And so they had a test. One takes the number of the fields apart, into its primes. If there is one among them with a shut back door, there can be no field with one too few. And if four goes into it, there is none either.
-
-"Sixty has the three in it," said Alice. "Sixty-two is two times thirty-one. And thirty-one is three more than some fours. Both of them are shut." She turned to the eldest cousin. "With sixty or sixty-two you wouldn't have found anything. You couldn't have. But sixty-one's one more than sixty. It's open."
-
-The eldest cousin looked up. "So it was luck?"
-
-"You've had *very* good luck," said Alice.
-
-"It doesn't feel like it," said the eldest cousin.
-
-## The eighth signature
-
-The middle cousin had listened to all this with one hand on the crank. Now she wanted to see it. She set the wheel to 2, to 5, to 10, to 13, to 17 and to 29. And each time, sooner or later, a −1 went by in the little window.
-
-"There, you see," said Oliver. "If all the back doors are open, it works. I can tell you that about any number now, and nobody needs to turn anything."
-
-"Thirty-four," said the youngest cousin. That was his age.
-
-"Two times seventeen. The two never makes trouble, and seventeen's open. So thirty-four has one."
-
-"Are you sure?" asked Alice.
-
-"I'd sign for it!"
-
-"There is still room, comma," said the notary, and she held out her pen to him, "under the seven."
-
-So Oliver signed. *34 has one too few. Oliver.* He put a curl under it, because the others had something too.
-
-The middle cousin set the wheel to 34. In the windows stood 6, 1 and two too many. She set the hand to 6 and turned.
-
-*35. 6. 1.*
-
-"One too many already!" said Oliver. "That was quick. Now the other one."
-
-She turned. Two too many. She turned. One too many. Two, one, two, one. It went like a soldier up and down in front of a gate. She turned until the lamp began to smoke, and there was never a minus in front.
-
-"It's got to come," said Oliver. "Thirteen times thirteen is a hundred and sixty-nine. And one is a hundred and seventy, and that's five times thirty-four. It *does* come out!"
-
-"Five what?" asked Alice.
-
-"Five nuts for each..." He stopped.
-
-"Each field gets five nuts," said Alice. "But they have to lie in a square."
-
-Oliver was silent. Then he said it himself, so that nobody else needed to. "My test only says when it *can't* be. It has never said that it must be." He looked at his curl under the seven signatures. "But then I still don't know if there's one. Perhaps it only comes very late. For sixty-one it's large too."
-
-![Figure 3. The numbers up to 42. In the round cells there is a field with one too few. A small number in a corner shuts the back door. The 34 has no such number, and still there is no field.](figs/3-table.svg)
-
-::: {.play #eighth-signature}
-![](figs/play-still.svg)
-
-**The eighth signature.** Ten numbers come to the barn, one after the other. For each of them you say whether there is a field with one square metre too few, and you sign for it. If you like, you may share out nuts first. Can you get through with ten good signatures? On paper: take the number apart into primes, and look for one that is three more than some fours. And do not trust the 34.
+| First ask by threes and then by fours:
+| One no, and you may shut the doors.
+| But if no number says you nay,
+| You have no yes yet, anyway.
+|
+| So count the floors till they repeat.
+| If odd, a minus one you meet,
+| And if you square it, there will be
+| The smallest plus for all to see.
+|
+| For seven, search the window through.
+| It's one step wide, and that will do.
+| Then step by step from those in there
+| You reach the answers everywhere.
 :::
 
-## The half of it
-
-"Give me my paper," said the eldest cousin. "I'll put it in the stove."
-
-"In a moment," said Alice.
-
-She had been holding it the whole time. She was thinking of Tuesday. If one crosses two pairs, their misses multiply. *Two times two is four.* But here the miss was one too few. And one too few times one too few...
-
-"What happens if you cross your field with itself?" she asked.
-
-"Then it gets still larger," said the eldest cousin.
-
-"Yes. But minus one times minus one is *plus* one. It isn't one too few any more. It's one too many!" She was already looking for a pencil. "For the large side I need the large one times the large one. And then sixty-one times the small one times the small one. And I add the two."
-
-She did not find a pencil, and she did not need one. Look at the sheet of the eldest cousin. The two numbers have been standing on it since the beginning. Add them.
-
-$$883{,}159{,}524+883{,}159{,}525=1{,}766{,}319{,}049$$
-
-It became so quiet in the barn that one could hear the spider.
-
-"That's the number on the door," said the middle cousin.
-
-"That was twenty-two floors," said Oliver. "And thirteen turns. And he's been driving about with it in his *pocket*. He'd only have had to add!"
-
-The eldest cousin took the sheet out of Alice's hand. He laid one finger on the first number and one on the second. His lips moved.
-
-"So I wasn't wrong," he said slowly.
-
-"You were wrong," said the notary.
-
-"You were halfway," said Alice. "*Exactly* halfway."
-
-![Figure 4. If one crosses the field of the eldest cousin with itself, one too few becomes one too many. The large side is the sum of the two numbers on his paper.](figs/4-half.svg)
-
-Oliver was still looking at the sum. Two numbers, side by side, the one just one larger than the other. "That's how one can tell," he said. "Wait. That's *it!* If thirty-four had one with one too few, one could cross it with itself, and then it'd be one too many. And the smallest one with one too many is thirty-five and six. So the thirty-five would have to be cut in two like that. Two neighbours that make thirty-five."
-
-"Seventeen and eighteen," said Alice.
-
-"And the seventeen has to be a square. Like his. But seventeen isn't one. So it never comes. We could turn until Christmas. Thirty-four has *none.*"
-
-He was wrong, and he had proved it himself, and he looked almost pleased. He asked the notary for her pen.
-
-"Signed, comma," she wrote beside his curl, "and withdrawn, full stop."
-
-"And one can't see it beforehand?" asked the youngest cousin. "By looking at the number?"
-
-"One can see it if a door is shut," said the professor. It was the first thing that he had said for an hour. "Your back doors do that, and they do it well. But for the open ones nobody has a rule that is as short. One has to go up the tower and look."
+While she was filing the sheet she turned the will over. Nobody had done this before, not even she. On the back there was more writing, in the old farmer's hand, and it did not speak of fields. It spoke of cows. "Is there a question," it began, "that sounds quite small and needs a giant?"
 
 ## The mathematical secret
 
-If $x^2-dy^2=-1$, then each prime $p$ in $d$ goes into $x^2+1$. So $-1$ is a square in the hall of $p$, and this happens only for $p=2$ and for primes that are one more than a multiple of 4. And $x^2+1$ is never a multiple of 4.
+> **Theorem.** Let $d>0$ be a whole number that is not a square, and let $\varepsilon$ be the fundamental solution of $x^2-d\,y^2=1$.
+>
+> **1.** The equation $x^2-d\,y^2=-1$ has a solution in whole numbers if and only if the period of $\sqrt d$ has odd length. If $\eta$ is its smallest solution with $x,y>0$, then $\eta^2=\varepsilon$.
+>
+> **2.** If $4$ divides $d$, or a prime that leaves $3$ on division by $4$, then $x^2-d\,y^2=-1$ has no solution. The converse is false, as $d=34$ shows.
+>
+> **3.** Let $N\neq0$. Each solution $x+y\sqrt d>0$ of $x^2-d\,y^2=N$ is $\beta\,\varepsilon^n$ with one whole number $n$ and one solution $\beta$ in the window
+>
+> $$\sqrt{|N|}\le\beta<\varepsilon\sqrt{|N|}$$
+>
+> The window contains only finitely many solutions, one for each family.
 
-This test only shuts. For $d=34$ everything is open, and there is still no solution. **The tower of $\sqrt d$ decides it.** All solutions of $x^2-dy^2=\pm1$ stand just before a double number, and there the sign is $-1$ after an odd number of floors and $+1$ after an even one. **So there is a field with one too few exactly when one round of the tower has an odd number of floors.** For 61 the round has eleven floors, and for 34 it has four: 1, 4, 1 and 10.
+How to read the signs: $\eta$, eta, and $\beta$, beta, are again numbers of the form $x+y\sqrt d$. "If and only if" says two things: with an odd period there is a solution, and without one there is none. $|N|$ is $N$ without its sign. The solutions with $x+y\sqrt d<0$ are the same ones with both signs changed.
 
-And the two questions belong together. Let $(a,b)$ be the smallest pair with $a^2-db^2=-1$. If we cross it with itself, we get
+## Alice's notebook
 
-$$\begin{aligned}x&=a^2+db^2=2a^2+1\\y&=2ab\end{aligned}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Ask for remainders first | An empty orange frame | Prove "no answer" for all numbers in a few lines |
+| The parity of the round | Below, above, below | Decide each case for one too few |
+| No objection is not a yes | The lonely 34 | Do not trust a test that can only say no |
+| Square the answer for $-1$ | The marks half way | Get the smallest answer for $+1$ with half the digits |
+| A window one step wide | One member of each family | Find all answers for any right side |
 
-with $x^2-dy^2=(-1)\cdot(-1)=1$. **This is the smallest solution with $+1$, the seed.** For $(a,b)$ crossed with itself gives some number of steps of the seed. If it were even, one could halve it, and $(a,b)$ would have the miss $+1$. If it were three or more, one could take a step away from $(a,b)$, and there would be a smaller pair with $-1$. So it is one step.
+## Think about it
 
-One can also ask for other misses, for example $x^2-2y^2=7$. Then there is not one seed but there are two, $(3,1)$ and $(5,3)$. Each of them has a family of its own, and one goes up in it by crossing with $(3,2)$. For each miss there are only finitely many families, and sometimes there is none.
+1. Why has $x^2-12y^2=-1$ no answer? Give two different reasons.
+2. For $17$ the round has one single floor. What does this say about the miss $-1$? Find the smallest pair, and make from it the smallest pair with the miss $1$.
+3. Somebody finds one answer of $x^2-2y^2=N$ for some number $N$. How many has he then found? And can he be sure that he knows them all?
 
-## Try it at home: share a square
-
-Take beans or nuts and three plates. Lay a square, put one more with it, and share it out among the plates. Write down what is left for the sides from one to six. Then do it with five plates. When does it come out? And with six? Think first. In the six there is a three.
-
-## Puzzles
-
-1. For which of the numbers 21, 26, 30, 37 and 44 can one see at once that there is no field with one too few? What are the fields for the other two?
-2. For 10 fields the smallest pair with one too many is 19 and 6. Cut the 19 into two neighbours. Which pair with one too few do you find?
-3. The middle cousin finds one for 34 after all. The large side is five thirds of a metre, and the small one is one third. Check it. Why does the notary not accept it?
-
-::: answers
-**1.** 21 and 30 have a three in them, and four goes into 44. For 26 it is 5 and 1, because $25+1=26$. For 37 it is 6 and 1. **2.** Nineteen is 9 and 10, and nine is three times three. So the large side is 3, and the small one is 1. Indeed $9+1=10$. **3.** Five thirds squared is $25/9$, and thirty-four times $1/9$ is $34/9$. That is one too few. But the will says that all sides are whole metres.
+::: {.answers}
+**Answers.** 1. $x^2+1$ would have to be a multiple of $12$, so of $3$ and of $4$. Neither is possible: a square and $1$ leaves $1$ or $2$ on division by $3$, and $1$ or $2$ on division by $4$. 2. One is odd, so there is an answer: $4^2-17\cdot1^2=-1$. The square of $4+\sqrt{17}$ is $33+8\sqrt{17}$, and $33^2-17\cdot64=1$. 3. Endlessly many, since he can multiply by the powers of $3+2\sqrt2$. But he knows only one family. For the others he has to look through the window.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A square with a side of thirty kilometres lies on hills, and hills are not flat. Nobody would find a missing square metre in it. And that the −1 never comes is not proved by a wheel that goes round. The seventeen proves it.
+**How often is the answer yes?** Take the numbers $d$ against which no remainder speaks. For what part of them does the equation with $-1$ have an answer? In 1993 Peter Stevenhagen, a Dutch mathematician, gave a formula for this and predicted about $58$ of each hundred. He did not expect to see a proof soon. It came in 2022, by Peter Koymans and Carlo Pagano. On our small board it was twenty out of twenty-one, so the board does not tell what happens among large numbers.
 
-## On the landing
+*Source: J. Cepelewicz, "Mathematicians Crack a Simple but Stubborn Class of Equations", Quanta Magazine, 10 August 2022.*
 
-They sat on the three steps in front of the barn and ate the nuts. The eldest cousin had pushed up his left sleeve. That cuff was full. He took the right one and wrote something on it, so that he would know it if he ever had a paper like that again.
+**Frenicle's three hundred and thirteen.** When Frenicle asked for an answer with $313$ fields, Brouncker sent him two numbers with $16$ and $17$ digits. We can now see from where such a pair comes. $313$ is a prime that leaves $1$ on division by $4$, so one too few is possible as well. The smallest pair for that is $(126{,}862{,}368,\ 7{,}170{,}685)$, and if one squares it, one gets the two numbers of Brouncker's letter. We have calculated this ourselves. The source tells only what he sent.
 
-::: verse
-| One square metre too few will not do for the will,
-| but don't burn your paper, and hold the wheel still.
-| Just cross it once more with itself, and you'll see
-| one too many, as neat as you like it to be.
-:::
-
-"They all asked me the same thing," he said. "On all seven hills. Not about the field. They asked if the bell stays." He turned a nut in his fingers. "I said yes. What else is one to say if one wants a signature?"
-
-Nobody answered. In the pear tree the blackbird was asleep on the eighth bell.
-
-"So now I've promised it seven times," said the eldest cousin. "And the man for the gravel is coming tomorrow. At one o'clock. With a cart."
-
-"The will is valid until noon, comma," said the notary. She held out her hand, and he gave her the sheet, with the brick dust and the knot and Oliver's curl. She did not put it into the stove. She folded it twice and laid it under the wax, with page two.
-
-"But it isn't worth anything," he said.
-
-"As a field it is not," said the notary.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Fifty-eight in a hundred**
-
-Take all the numbers that pass Oliver's test. How many of them have a field with one too few? In 1993 Peter Stevenhagen, who worked in the Netherlands, wrote down a formula for this. It says about 58 percent. He had good reasons, but no proof, and he "didn't expect it to be proved anytime soon". Almost thirty years later, in 2022, Peter Koymans and Carlo Pagano published a proof. They had been students together in Leiden, the town where Stevenhagen teaches. He had guessed right.
-
-*Source: Quanta Magazine, 10 August 2022, on the negative Pell equation; P. Koymans and C. Pagano, "On Stevenhagen's conjecture", arXiv 2201.13424.*
-:::
-
-::: card
-**Who was it? · Mr Pell**
-
-The equation of this chapter is called Pell's equation. Euler gave it the name of the Englishman John Pell, and it is often said that this was a mistake. But Pell had a pupil in Zurich, Johann Rahn. An example of the equation stands in Rahn's algebra book of 1659, and Pell had helped with the book. In the same book the sign ÷ is printed for the first time as a sign for division. Some think that this sign comes from Pell too. The historian Florian Cajori found no evidence for it. As an old man Pell was put in prison because of his debts.
-
-*Source: MacTutor History of Mathematics, "John Pell" and "Johann Rahn"; J. Miller, "Earliest Uses of Symbols of Operation".*
-:::
-
-::: links
-**Next tale:** 8.7, *The Herd That Fills the Sky*, where the notary breaks the wax of page two, and a cart comes at one o'clock.
-
-**Look back:** T1 3.3, *Two Special Gates*, for the back door, and T1 8.2, *Two Fields Make a Third*, for the misses that multiply.
-
-**A postcard from the station T4** (Elliptic Curves): *"Dear Oliver, with us there are curves as well that pass each test with remainders, and still no point lies on them. We know that feeling with the signature. Edmund & Sons, Curve Branch."*
-
-**In the Math3 Handbook:** T1, section 8.6, theorem `thm:pell-negative`, proposition `prop:pell-general-classes` and example `ex:pell-general-7`.
-:::
+*Source: MacTutor, "Pell's equation", for the letter.*

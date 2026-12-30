@@ -1,63 +1,73 @@
-"""The numbers of T1 2.4: which dials have somebody who visits everyone."""
-from math import gcd, lcm
+"""The numbers of T1 2.4: the dials from 2 to 20, one foot on each dial, the two towers, and dancer 7 on twenty-five."""
+import runpy
+from math import comb, gcd, lcm
+from pathlib import Path
+
+HERE = Path(__file__).parent
+ONE = runpy.run_path(str(HERE.with_name('01-ord-order') / 'sums.py'))
+TWO = runpy.run_path(str(HERE.with_name('02-ord-counting') / 'sums.py'))
+order, units, way, phi, prime = ONE['order'], ONE['units'], ONE['way'], TWO['phi'], TWO['prime']
 
 
-def way(a, n):
-    w = [1 % n]
-    while (x := w[-1]*a % n) != 1 % n: w.append(x)
-    return w
+def longest(n):
+    return max(order(a, n) for a in units(n))
 
 
-def units(n): return [a for a in range(1, n+1) if gcd(a, n) == 1]
-def order(a, n): return len(way(a, n))
-def good(n): return [a for a in units(n) if order(a, n) == len(units(n))]
+LONGEST = {n: longest(n) for n in range(2, 21)}
+TURNS = [n for n in LONGEST if LONGEST[n] == phi(n)]
 
 
-def split(n):
-    """The prime powers of n."""
-    out, q = [], 2
-    while n > 1:
-        k = 1
-        while n % q == 0: n, k = n//q, k*q
-        if k > 1: out.append(k)
-        q += 1
-    return out
+def named(n):
+    """Is n one of 2, 4, p^k and 2p^k with an odd prime p?"""
+    if n in (2, 4):
+        return True
+    m = n // 2 if n % 2 == 0 else n
+    p = next((q for q in range(2, m + 1) if m % q == 0), 2)
+    while m % p == 0:
+        m //= p
+    return m == 1 and p > 2
 
 
-# the gate: the pegs 3, 5 and 7 are home after two steps, the left plate after four
-assert [order(a, 8) for a in (1, 3, 5, 7)] == [1, 2, 2, 2] and 9 % 8 == 1 and 11 % 8 == 3 and 25-3*8 == 49-6*8 == 1
-assert 13*13 == 169 == 21*8+1 and 101*101 == 10201 and 13*13-1 == 12*14 and all((a*a-1) % 8 == 0 for a in range(1, 2001, 2))
-# the mugs: 3 turns the first one, 5 the second one, 7 both
-mug = {1: (0, 0), 3: (1, 0), 5: (0, 1), 7: (1, 1)}
-assert all(mug[a*b % 8] == ((mug[a][0]+mug[b][0]) % 2, (mug[a][1]+mug[b][1]) % 2) for a in mug for b in mug)
-# the list on the menu
-assert way(2, 9) == [1, 2, 4, 8, 7, 5] and 3 in good(10) and 3 in good(14) and [max(order(a, n) for a in units(n)) for n in (12, 15)] == [2, 4]
-odd = [p for p in range(3, 400) if all(p % q for q in range(2, p))]
-rule = {2, 4} | {m*p**k for p in odd for k in range(1, 6) for m in (1, 2)}
-assert all(bool(good(n)) == (n in rule) for n in range(2, 400))
-assert [n for n in range(2, 29) if not good(n)] == [8, 12, 15, 16, 20, 21, 24, 28]
-assert all(len(units(n)) % 2 == 0 for n in range(3, 400)) and len(units(2)) == 1
-# the table
-assert [len(units(n)) for n in (8, 9, 10, 12, 14, 15, 16, 18, 20)] == [4, 6, 4, 4, 6, 8, 8, 6, 8]
-assert [max(order(a, n) for a in units(n)) for n in (8, 9, 10, 12, 14, 15, 16, 18, 20)] == [2, 6, 4, 2, 6, 4, 4, 6, 4]
-# the secret
-assert all(max(order(a, 2**k) for a in units(2**k)) == 2**(k-2) for k in range(3, 11))
-for n in (12, 15, 20, 21, 24, 28, 35, 63):
-    m = split(n)
-    m1, m2 = m[0], n//m[0]
-    top = lcm(len(units(m1)), len(units(m2)))
-    assert m1 > 2 and m2 > 2 and top <= len(units(n))//2 and all(pow(a, top, n) == 1 for a in units(n))
-assert 11 in good(18) and all(pow(10, 486//q, 487) != 1 for q in (2, 3)) and pow(10, 486, 487**2) == 1
-# the coins: turning over never shows more than two pictures, turning and changing places shows four
-seen, c = [], (0, 0)
-while c not in seen: seen.append(c); c = (c[1], 1-c[0])
-assert len(seen) == 4 and c == (0, 0)
-# puzzles
-assert [bool(good(n)) for n in (18, 25, 28, 50, 100)] == [True, True, False, True, False]
-assert [order(2, n) for n in (3, 9, 27)] == [2, 6, 18] and way(3, 16) == [1, 3, 9, 11] and [a for a in units(16) if order(a, 16) == 4] == [3, 5, 11, 13]
-# the play: three of the six gates have a peg
-assert [bool(good(n)) for n in (8, 9, 10, 12, 14, 15)] == [False, True, True, False, True, False]
-# the cards
-assert 8*6+1 == 49 and all(8*(k*(k+1)//2)+1 == (2*k+1)**2 for k in range(1, 100))
-assert 2**31 == 2147483648 and pow(65539, 2**29, 2**31) == 1 and pow(65539, 2**28, 2**31) != 1 and 2**29*4 == 2**31
-print('T1 2.4 ok')
+if __name__ == '__main__':
+    assert TURNS == [2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 17, 18, 19]
+    assert [n for n in LONGEST if n not in TURNS] == [8, 12, 15, 16, 20]
+    assert all((longest(n) == phi(n)) == named(n) for n in range(2, 200))
+    assert units(8) == [1, 3, 5, 7] and way(3, 8) == [1, 3] and LONGEST[8] == 2
+    assert way(2, 3) == [1, 2] and way(2, 5) == [1, 2, 4, 3] and way(2, 15) == [1, 2, 4, 8]
+    for n, a, b, late, need in ((12, 3, 4, 2, 4), (15, 3, 5, 4, 8), (20, 4, 5, 4, 8), (18, 2, 9, 6, 6)):
+        assert a * b == n and lcm(phi(a), phi(b)) == late == LONGEST[n] and phi(n) == need
+    assert all(phi(m) % 2 == 0 for m in range(3, 300)) and phi(2) == 1
+    for a in range(3, 40):
+        for b in range(3, 40):
+            if gcd(a, b) == 1:
+                assert longest(a * b) <= lcm(phi(a), phi(b)) <= phi(a * b) // 2
+    assert 2 ** 2 == 1 + 3 and 2 ** 6 == 1 + 9 * 7 and 2 ** 18 == 262144 == 1 + 27 * 9709 and 9709 % 3
+    assert [order(2, 3 ** k) for k in (1, 2, 3, 4)] == [2, 6, 18, 54] == [phi(3 ** k) for k in (1, 2, 3, 4)]
+    assert all((1 + 3 * u) ** 3 == 1 + 9 * u + 27 * u * u + 27 * u ** 3 for u in range(20))
+    assert 4 ** 3 == 64 and 7 ** 3 == 343 == 1 + 9 * 38 and 38 % 3 and phi(9) == 6 and phi(27) == 18
+    assert all(1 + 25 * u + 250 * u ** 2 + 1250 * u ** 3 + 3125 * u ** 4 + 3125 * u ** 5 == (1 + 5 * u) ** 5 for u in range(20))
+    assert 250 % 125 == 1250 % 125 == 3125 % 125 == 0
+    assert [sum(n % d == 0 for d in range(1, n + 1)) for n in (18, 12, 8)] == [6, 6, 4]
+    assert all((n - a) * (n - b) % n == 1 and a != n - a for n in range(3, 60) for a in units(n) for b in units(n) if a * b % n == 1)
+    assert all((pow(g + p, p - 1, p * p) - pow(g, p - 1, p * p) - (p - 1) * g ** (p - 2) * p) % (p * p) == 0 for p in (3, 5, 7, 11) for g in range(1, p))
+    assert all((1 + 2 * u) ** 2 == 1 + 4 * u * (u + 1) and u * (u + 1) % 2 == 0 for u in range(50))
+    assert all(comb(p, i) % p == 0 for p in (3, 5, 7, 11, 13) for i in range(1, p)) and [comb(5, i) for i in range(1, 5)] == [5, 10, 10, 5]
+    assert [longest(2 ** k) for k in range(1, 8)] == [1, 2, 2, 4, 8, 16, 32] and [phi(2 ** k) for k in range(1, 8)] == [1, 2, 4, 8, 16, 32, 64]
+    assert way(5, 16) == [1, 5, 9, 13] and [16 - x for x in way(5, 16)] == [15, 11, 7, 3]
+    for k in range(3, 11):
+        five = way(5, 2 ** k)
+        assert len(five) == 2 ** (k - 2) and sorted(five + [2 ** k - x for x in five]) == units(2 ** k)
+    assert way(7, 5) == [1, 2, 4, 3] and 7 ** 4 == 2401 == 96 * 25 + 1 and way(7, 25) == [1, 7, 24, 18] and phi(25) == 20
+    assert 12 ** 4 == 20736 == 829 * 25 + 11 and all(order(12, 5 ** k) == phi(5 ** k) for k in (1, 2, 3, 4, 5))
+    for p in filter(prime, range(3, 40)):
+        for g in range(2, p):
+            if order(g, p) == p - 1:
+                h = g if pow(g, p - 1, p * p) != 1 else g + p
+                assert pow(h, p - 1, p * p) != 1 and order(h, p * p) == phi(p * p)
+    assert order(2, 9) == 6 and order(11, 18) == 6 == phi(18) and gcd(2, 18) == 2
+    assert pow(10, 486, 487 ** 2) == 1 and order(10, 487) == 486
+    assert [n for n in (25, 28, 50, 54, 100) if named(n)] == [25, 50, 54]
+    assert pow(65539, 1 << 29, 1 << 31) == 1 != pow(65539, 1 << 28, 1 << 31)
+    assert all(8 * (u * (u + 1) // 2) + 1 == (2 * u + 1) ** 2 for u in range(50)) and lcm(phi(5), phi(7)) == 12 and phi(35) == 24
+    assert [5 * x % 16 for x in (1, 5, 9, 13)] == [5, 9, 13, 1] and -7 % 16 == 9
+    print('ok')

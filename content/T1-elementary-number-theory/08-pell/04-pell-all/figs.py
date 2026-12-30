@@ -1,96 +1,143 @@
-"""The pictures of T1 8.4: the barn with its two boxes, 36 nuts, the ring of eight triangles, and the stairs."""
-from kit import BLUE, GOLD, INK, RED, WOOD, person, save, text
+"""The six pictures of T1 8.4. The numbers come from sums.py. Orange is the seed or the single tile, blue is a floor or an answer."""
+from math import log
 
-SKY, GRASS, GRASS2, BARN, LEAF = '#dcebf0', '#9dbb7d', '#86a868', '#a9764a', '#5f8f55'
-BOLD = 'font-weight="700"'
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import ALL, EVERY_SECOND, RULER
 
-
-def eldest(x, y, s=1.0, look=1, arm=-62):
-    """The eldest cousin: a hat, a waistcoat and a moustache with wax."""
-    return person(('dealer', dict(coat='#55604a', hair='#3d332b')), x, y, s, look, arm)
-
-
-def youngest(x, y, s=1.0, look=1, arm=-62):
-    """The youngest cousin: tall and thin, a light green jacket and boots that are too large."""
-    g = person(('oliver', dict(h=140, coat='#7f9a4e', hair='#c08a45', legs='#5a5148')), 0, 0, 1, 1, arm).replace('stroke="#fff" stroke-width="3" opacity=".75"', 'stroke="none"')
-    g += ''.join(f'<path d="M{d} -26 h13 l1 14 q12 1 13 12 h-27 Z" fill="#4a3a2c" stroke="{INK}" stroke-width="1.2" stroke-linejoin="round"/>' for d in (-14, 1))
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def hills(w, h, top):
-    return [f'<rect width="{w}" height="{h}" fill="{SKY}"/><path d="M0 {top} C{w*.16} {top-62} {w*.3} {top-70} {w*.46} {top-14} C{w*.6} {top-86} {w*.82} {top-104} {w} {top-34} V{h} H0 Z" fill="{GRASS2}"/><rect y="{top}" width="{w}" height="{h-top}" fill="{GRASS}"/>']
-
-
-def barn(x, y, s=1.0, door=''):
-    """The barn: boards, a red roof, no window; (x, y) is the middle of its base. door is drawn on the door, 100 wide and 124 high."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><rect x="-120" y="-160" width="240" height="160" fill="{BARN}" stroke="{INK}" stroke-width="2"/>'
-    g += ''.join(f'<path d="M{u} -160 V0" stroke="#8a5d38" stroke-width="1.6"/>' for u in range(-96, 120, 24))+f'<path d="M-140 -156 L-92 -232 H92 L140 -156 Z" fill="#b5533c" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>'
-    return g+f'<rect x="-50" y="-124" width="100" height="124" fill="#8f6137" stroke="{INK}" stroke-width="2"/><g transform="translate(-50 -124)">{door}</g></g>'
-
-
-def bell(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 -8 V4" stroke="{INK}" stroke-width="3"/><path d="M-9 4 Q0 -4 9 4 L14 30 Q18 36 20 40 H-20 Q-18 36 -14 30 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><circle cy="43" r="4.5" fill="{INK}"/></g>'
+TEXT = {
+    'en': dict(sep=', ', square='square: 6 rows of 6', triangle='triangle: 1 + 2 + … + 8', eight='8 · 6 + 1 = 49', stranger='a stranger?', nobody='nobody', divide='divide by 3 + √8',
+               seed='seed', skipped='skipped', side='side', next='the next side is 204',
+               titles=['Thirty-six tiles as a square with six rows, and the same tiles as a triangle with eight rows.',
+                       'A square with the side 7, made of eight stair-shaped triangles with 6 tiles each around one orange tile in the middle.',
+                       'A ruler with marks at 1, 5.83, 33.97, 197.99 and 1154, all at the same distance. A question mark between two marks moves to the left by two steps.',
+                       'Two rows. In the first are (3, 1), (17, 6), (99, 35) and (577, 204). In the second (3, 1) and (99, 35) are missing.',
+                       'Three squares with the sides 1, 6 and 35 at the same scale.',
+                       'Six boxes: a dance floor, x² − 8y² = 1, the ruler, divide down, the smallest seed, six times.'],
+               road=[('A dance floor', 'square and triangle'), ('x² − 8y² = 1', 'eight triangles, one tile'), ('A ruler', 'each step multiplies'),
+                     ('Divide down', 'nobody below the seed'), ('The smallest seed', 'another one skips some'), ('A rule without roots', '6 · last − one before')]),
+    'vi': dict(sep='; ', square='hình vuông: 6 hàng, mỗi hàng 6', triangle='tam giác: 1 + 2 + … + 8', eight='8 · 6 + 1 = 49', stranger='người lạ?', nobody='không có ai', divide='chia cho 3 + √8',
+               seed='hạt giống', skipped='bị bỏ qua', side='cạnh', next='cạnh tiếp theo là 204',
+               titles=['Ba mươi sáu viên gạch xếp thành hình vuông sáu hàng, và cũng những viên ấy xếp thành tam giác tám hàng.',
+                       'Hình vuông cạnh 7 ghép từ tám tam giác hình bậc thang, mỗi tam giác 6 viên, quanh một viên màu cam ở giữa.',
+                       'Cây thước có các vạch 1, 5,83, 33,97, 197,99 và 1154 cách đều nhau. Dấu hỏi giữa hai vạch lùi sang trái hai bước.',
+                       'Hai hàng. Hàng trên có (3; 1), (17; 6), (99; 35) và (577; 204). Hàng dưới thiếu (3; 1) và (99; 35).',
+                       'Ba hình vuông cạnh 1, 6 và 35 vẽ cùng tỉ lệ.',
+                       'Sáu ô: sàn nhảy, x² − 8y² = 1, cây thước, chia xuống, hạt giống nhỏ nhất, sáu lần.'],
+               road=[('Sàn nhảy', 'vuông và tam giác'), ('x² − 8y² = 1', 'tám tam giác, một viên'), ('Cây thước', 'mỗi bước là phép nhân'),
+                     ('Chia xuống', 'dưới hạt không có ai'), ('Hạt nhỏ nhất', 'hạt khác thì bỏ sót'), ('Quy tắc không căn', '6 · số cuối − số trước')]),
+}
 
 
-def pear(x, y, s=1.0):
-    """The pear tree with the eighth bell; (x, y) is the foot of the trunk."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-9 0 C-6 -50 -8 -80 -30 -110 M9 0 C6 -50 10 -84 36 -116 M0 -70 V-130" fill="none" stroke="{WOOD}" stroke-width="13" stroke-linecap="round"/>'
-    g += ''.join(f'<circle cx="{a}" cy="{b}" r="{r}" fill="{LEAF}"/>' for a, b, r in ((-52, -140, 38), (0, -186, 48), (52, -146, 40), (-24, -160, 38), (28, -168, 36)))
-    return g+f'<path d="M0 -150 V-112" stroke="{INK}" stroke-width="2"/>'+bell(0, -108, 1.0)+'</g>'
+def floor(t, num):
+    s = Sheet(700, 320)
+    u = 34
+    for i in range(6):
+        for j in range(6):
+            s.rect(50 + i * u, 50 + j * u, u, u, BLUE, '#fff', 2, opacity=.45)
+    for i in range(8):
+        for j in range(i + 1):
+            s.rect(400 + j * u, 16 + (i * u) * .94, u, u * .94, BLUE, '#fff', 2, opacity=.45)
+    s.text(152, 306, t['square'])
+    s.text(536, 306, t['triangle'])
+    s.text(330, 160, '=', size=30)
+    return s
 
 
-def nut(x, y, r=9, c='#c98f4e'):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="1.4"/>'
-
-
-if __name__ == '__main__':
-    # ---- 1: the barn, the bar and the boxes
-    b = [*hills(760, 420, 178), pear(690, 262, .9), f'<rect x="150" y="0" width="420" height="336" fill="{BARN}" stroke="{INK}" stroke-width="2"/>']
-    b += [f'<path d="M{u} 0 V336" stroke="#8a5d38" stroke-width="1.8"/>' for u in range(186, 570, 36)]
-    b += [f'<rect x="262" y="34" width="196" height="302" fill="#8f6137" stroke="{INK}" stroke-width="3"/>']
-    b += [text(360, h, s, 28, '#fff', 'middle', BOLD) for h, s in ((78, '3 | 2'), (116, '17 | 12'))]
-    b += [f'<rect x="182" y="140" width="356" height="24" rx="6" fill="#d9b071" stroke="{INK}" stroke-width="2.4"/>']
-    b += [f'<path d="M{x} 164 V{y}" stroke="{INK}" stroke-width="2.4" stroke-dasharray="5 3"/>' for x, y in ((196, 198), (244, 198), (476, 198), (524, 198))]
-    b += [f'<rect x="184" y="198" width="72" height="72" fill="#f1e3c8" stroke="{INK}" stroke-width="3"/><path d="M464 198 H536 V270 Z" fill="#f1e3c8" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>']
-    b += [nut(194+10.4*i, 208+10.4*j, 4.6) for i in range(6) for j in range(6)]+[nut(530-7.6*i, 203.6+7.6*j, 3.4) for j in range(8) for i in range(8-j)]
-    b += [eldest(350, 424, 1.08, 1, -50), youngest(652, 398, 1.02, -1, 40), person('alice', 104, 398, 1.1, 1, 30), person('oliver', 40, 400, 1.08, 1, 12)]
-    b += [f'<path d="M560 398 q-12 -46 4 -58 h34 q18 14 6 58 Z" fill="#cdb488" stroke="{INK}" stroke-width="2"/><path d="M562 344 h38" stroke="{INK}" stroke-width="2.4"/>']
-    b += [nut(x, y, 6.5) for x, y in [(300+13*i+(j % 2)*6.5, 386+10*j) for j in range(4) for i in range(-j, 9+j)]+[(232, 412), (214, 402), (490, 410), (506, 402), (524, 413)]]
-    save('1-barn.svg', 760, 420, b, 'A barn door with chalk rows; across it a bar, and from it hang a square box and a triangular box, both full of nuts; the eldest cousin kneels behind a heap of nuts, the youngest holds a sack, Alice and Oliver look on')
-
-    # ---- 2: thirty-six nuts, twice
-    b = [nut(150-14*j+28*i, 30+25*j, 11.5) for j in range(8) for i in range(j+1)]
-    b += [text(154, 252, '1 + 2 + 3 + 4 + 5 + 6 + 7 + 8', 20, INK, 'middle', BOLD), text(380, 130, '= 36 =', 40, INK, 'middle', BOLD)]
-    b += [nut(536+30*i, 44+30*j, 11.5) for i in range(6) for j in range(6)]+[text(611, 252, '6 · 6', 28, INK, 'middle', BOLD)]
-    save('2-nuts.svg', 760, 270, b, 'Left thirty-six nuts as a triangle with eight rows, right the same number as a square of six by six')
-
-    # ---- 3: eight triangles and one
-    u, x0, y0 = 40, 60, 24
-    COL = ['#d98a5b', '#f3ecd9']
-    b = []
+def eight(t, num):
+    s = Sheet(700, 330)
+    u, x, y = 40, 60, 24
+    def owner(i, j):
+        if j <= 2 and i <= 3:
+            return 0 if i <= j else 1
+        if i >= 4 and j <= 3:
+            return 2 if j <= i - 4 else 3
+        if j >= 4 and i >= 3:
+            return 4 if 6 - i <= 6 - j else 5
+        if i <= 2 and j >= 3:
+            return 6 if 6 - j <= 2 - i else 7
+        return None
     for i in range(7):
         for j in range(7):
-            x, y = i-3, j-3
-            for _ in range(4):                        # turn until the tile lies in the rectangle at the top left
-                if x <= 0 and y < 0: break
-                x, y = -y, x
-            if (i, j) == (3, 3): c = GOLD
-            else: c = COL[0] if (x+3)+(y+3) <= 2 else COL[1]
-            b.append(f'<rect x="{x0+u*i}" y="{y0+u*j}" width="{u}" height="{u}" fill="#fff" stroke="#d8d2c2"/>'+nut(x0+u*i+u/2, y0+u*j+u/2, 14 if (i, j) != (3, 3) else 16, c))
-    R = [(0, 0, 4, 3), (4, 0, 3, 4), (3, 4, 4, 3), (0, 3, 3, 4)]
-    b += [f'<rect x="{x0+u*a}" y="{y0+u*c}" width="{u*w}" height="{u*h}" fill="none" stroke="{INK}" stroke-width="4"/>' for a, c, w, h in R]
-    b += [text(560, 120, '8 · 6 + 1', 40, INK, 'middle', BOLD), text(560, 178, '= 49', 40, INK, 'middle', BOLD), text(560, 236, '= 7 · 7', 40, INK, 'middle', BOLD)]
-    save('3-eight.svg', 760, 330, b, 'A square of seven by seven nuts, cut into four rectangles of three by four that go round one gold nut in the middle; each rectangle is made of one dark and one light triangle of six nuts')
+            k = owner(i, j)
+            s.rect(x + i * u, y + j * u, u, u, ORANGE if k is None else BLUE, '#fff', 1.5, opacity=1 if k is None else (.7 if k % 2 else .3))
+    for i in range(7):
+        for j in range(7):
+            for di, dj in ((1, 0), (0, 1)):
+                a, b = i + di, j + dj
+                if a < 7 and b < 7 and owner(i, j) != owner(a, b):
+                    s.line(x + a * u, y + b * u, x + (a + dj) * u, y + (b + di) * u, INK, 2.5)
+    s.rect(x, y, 7 * u, 7 * u, 'none', INK, 2.5)
+    s.text(400, 150, t['eight'], at='start', size=22, bold=True)
+    s.size(x + 7 * u + 16, y, x + 7 * u + 16, y + 7 * u, '7')
+    return s
 
-    # ---- 4: the stairs
-    S = [(40, 330, '1 | 0'), (220, 262, '3 | 2'), (400, 194, '17 | 12'), (580, 126, '99 | 70')]
-    b = [f'<path d="M0 330 H220 V262 H400 V194 H580 V126 H760 V400 H0 Z" fill="#d9b071" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>']
-    b += [text(x+90 if x > 40 else 100, y+44, s, 34, INK, 'middle', BOLD) for x, y, s in S]
-    b += [nut(x, y-13, 12, RED if x < 200 else '#c98f4e')+text(x, y-34, '?', 28, INK, 'middle', BOLD) for x, y in ((700, 126), (520, 194), (340, 262), (160, 330))]
-    b += [f'<path d="M{x-20} {y-24} Q{x-90} {y-60} {x-146} {y+26}" fill="none" stroke="{BLUE}" stroke-width="3.4" stroke-dasharray="9 6"/><path d="M{x-151} {y+36} l-1 -17 l14 9 Z" fill="{BLUE}"/>' for x, y in ((700, 126), (520, 194), (340, 262))]
-    save('4-stairs.svg', 760, 400, b, 'Stairs with the pairs 1 and 0, 3 and 2, 17 and 12, 99 and 70; a nut with a question mark goes down from step to step until it lies on the ground before the first step')
 
-    # ---- the still picture of the play
-    b = [nut(80-9*j+18*i, 28+16*j, 7.4) for j in range(8) for i in range(j+1)]+[nut(230+20*i, 36+20*j, 7.4) for i in range(6) for j in range(6)]
-    b += [text(180, 184, '36', 34, INK, 'middle', BOLD), text(180, 100, '=', 34, INK, 'middle', BOLD)]
-    save('play-still.svg', 360, 196, b, 'Thirty-six nuts as a triangle and as a square')
+def ruler(t, num):
+    s = Sheet(700, 260)
+    x0, u, y = 60, 140, 150
+    s.line(x0 - 20, y, x0 + 4 * u + 40, y, INK, 2.5)
+    for i, ((a, b), v) in enumerate(zip(ALL[:5], RULER[:5], strict=True)):
+        x = x0 + i * u
+        c = ORANGE if i == 1 else BLUE
+        s.line(x, y - 14, x, y + 14, c, 4)
+        s.text(x, y + 36, num(v, 2) if i in (1, 2, 3) else num(round(v), 0), size=15)
+        s.text(x, y + 62, f'({a}{t["sep"]}{b})', bold=True)
+    s.text(x0 + u, y + 86, t['seed'], size=15)
+    f = log(80) / log(RULER[1])
+    for k in range(3):
+        x = x0 + (f - k) * u
+        s.dot(x, y, GREY, 11, '?')
+        if k:
+            s.path(f'M{x + u:.1f} {y - 18}Q{x + u / 2:.1f} {y - 62} {x + 8:.1f} {y - 24}', stroke=INK, width=2)
+            s.arrow(x + 14, y - 30, x + 5, y - 17, INK)
+    s.text(x0 + f * u + 10, y - 34, t['stranger'], at='start', bold=True)
+    s.text(x0 + (f - 1) * u, 60, t['divide'])
+    s.text(x0 + (f - 2) * u - 34, y - 34, t['nobody'], bold=True)
+    return s
+
+
+def seeds(t, num):
+    s = Sheet(700, 230)
+    for row, seed in enumerate((ALL[1], EVERY_SECOND[1])):
+        y = 40 + row * 105
+        for i, p in enumerate(ALL[1:5]):
+            x = 30 + i * 168
+            here = row == 0 or p in EVERY_SECOND
+            pair = f'({p[0]}{t["sep"]}{p[1]})'
+            if here:
+                s.rect(x, y, 130, 46, ORANGE if p == seed else BLUE, INK, 1.5, r=6, opacity=.4 if p == seed else .2)
+                s.text(x + 65, y + 30, pair, size=18, bold=True)
+                if p == seed:
+                    s.text(x + 65, y + 68, t['seed'], size=15)
+            else:
+                s.rect(x, y, 130, 46, 'none', GREY, 1.5, r=6)
+                s.text(x + 65, y + 29, t['skipped'], size=15, italic=True)
+    return s
+
+
+def scale(t, num):
+    s = Sheet(700, 330)
+    u = 8
+    for x, n in ((60, 1), (130, 6), (260, 35)):
+        s.rect(x, 300 - n * u, n * u, n * u, BLUE, INK, 1, opacity=.35)
+        for k in range(1, n):
+            s.line(x + k * u, 300 - n * u, x + k * u, 300, '#fff', 1)
+            s.line(x, 300 - k * u, x + n * u, 300 - k * u, '#fff', 1)
+        s.text(x + n * u / 2, 322, f'{t["side"]} {n}')
+    s.arrow(556, 160, 600, 160, INK)
+    s.text(556, 140, t['next'], at='start', size=14)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 208)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (make, title) in enumerate(zip((floor, eight, ruler, seeds, scale, road), t['titles'], strict=True), 1):
+        make(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

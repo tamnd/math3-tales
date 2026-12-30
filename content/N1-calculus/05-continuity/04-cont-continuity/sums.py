@@ -1,36 +1,56 @@
-"""The sums of N1 5.4: the wheel at the pond, the bet at three places, Wednesday's eight centimetres and the bill for the boots."""
-from math import ceil, isclose, sqrt
+"""The numbers of N1 5.4: a wheel, a pond and a mill, and the hand that must be careful enough."""
+from fractions import Fraction as F
+from math import sqrt
 
 
 def pond(x):
-    return 10*sqrt(x)
+    """The height of the pond in centimetres when the wheel stands at x notches."""
+    return 10 * sqrt(x)
 
 
-def stays(a, d, e, f=pond):                    # each opening nearer than d to a gives water nearer than e
-    xs = [a+d*j/4000*s for j in range(4000) for s in (-1, 1) if a+d*j/4000*s >= 0]
-    return all(abs(f(x)-f(a)) < e for x in xs)
+def notch(y):
+    """The notch that gives the height y."""
+    return F(y) ** 2 / 100
 
 
-# the table on the post
-assert [round(pond(x)) for x in (0, 25, 100, 225, 400)] == [0, 50, 100, 150, 200] and 140+pond(100) == 240
-# at 100 notches: eight are too many, three will do for a finger, one for half a finger, a half for a quarter
-assert isclose(pond(108), 103.92, abs_tol=.005) and not stays(100, 8, 2) and stays(100, 3, 2) and stays(100, 1, 1) and stays(100, .5, .5)
-assert isclose(pond(103), 101.49, abs_tol=.005) and isclose(pond(97), 98.49, abs_tol=.005)
-assert all(abs(pond(100+h)-100) < abs(h) for h in [k/10 for k in range(-999, 5001) if k])   # as many notches as centimetres
-# the largest numbers of notches for a finger, .4 sqrt(a) - .04, and .04 at nought
-for a, d in ((1, .36), (100, 3.96), (576, 9.56)):
-    assert isclose(.4*sqrt(a)-.04, d, abs_tol=1e-9) and stays(a, d, 2) and not stays(a, d*1.01, 2)
-assert isclose(23.8**2, 566.44) and isclose(24.2**2, 585.64) and pond(576) == 240 and stays(576, 9, 2) and not stays(576, 10, 2) and 40+240 < 300
-# the gate is shut: three notches make 17 cm, one makes 10, and a notch is 25 cm of the rim
-assert isclose(pond(3), 17.32, abs_tol=.005) and pond(1) == 10 > 8 and stays(0, .04, 2) and not stays(0, .041, 2)
-assert isclose(.04*25, 1) and stays(0, .01, 1) and .01*25 == .25 and stays(0, .0025, .5) and isclose(.0025*250, .625)
-assert all(abs(pond(a+h)-pond(a)) < 2 for a in [k/50 for k in range(30001)] for h in (.0399, .02))   # 0.04 is good at each place
-# times: a notch takes a quarter of a minute, eight notches are a turn, and the gate is shut in 25 minutes
-assert 100/4 == 25 and 8*25 == 200 and 3*15 == 45
-need = 10.8**2-100
-assert isclose(need, 16.64) and isclose(need*15/60, 4.16) and need/8 > 2 and 1.2 < 2 and 2*2 == 4     # 2 cm of water are 4 mm of paper
-# the boots, from 10:45: at 12:15 six crowns, at 12:16 eight
-assert [2*ceil(t/30) for t in (1, 30, 31, 90, 91)] == [2, 2, 4, 6, 8] and 12*60+16-(10*60+45) == 91
-# puzzles
-assert isclose(.6/3, .2) and stays(100, .9975, .5) and not stays(100, 1.0, .5) and isclose(9.95**2, 99.0025)
-print('ok')
+def mill(y):
+    """The turns of the mill in a minute when the pond stands at y centimetres."""
+    return y * y / 80
+
+
+def hand(a, e):
+    """The window that the rule of the tale names at the notch a for the closeness e."""
+    return e * sqrt(a) / 10 if a else (e / 10) ** 2
+
+
+def near(a, d, n=2000):
+    return [a + s * d * k / n for k in range(n) for s in (-1, 1) if a + s * d * k / n >= 0]
+
+
+if __name__ == '__main__':
+    assert [pond(x) for x in (0, 1, 4, 16, 25, 100)] == [0, 10, 20, 40, 50, 100]
+    assert round(pond(16.1), 2) == 40.12
+    # Around 16 for one centimetre and for a millimetre.
+    assert [notch(39), notch(41)] == [F('15.21'), F('16.81')] and [notch(F('39.9')), notch(F('40.1'))] == [F('15.9201'), F('16.0801')]
+    # The rule of the hand works at each place.
+    assert [round(hand(a, 1), 4) for a in (0, 1, 16, 100)] == [.01, .1, .4, 1]
+    for a in (0, .01, .5, 1, 4, 16, 77, 100):
+        for e in (.01, .1, 1, 3):
+            assert all(abs(pond(x) - pond(a)) < e for x in near(a, min(hand(a, e), 1e9)))
+    # The same hand of 0.4 is too rough near the bottom.
+    assert round(pond(1.4) - pond(1), 1) == 1.8 and round(pond(.4), 1) == 6.3
+    assert [notch(9), notch(11), notch(99), notch(101), notch(1)] == [F('0.81'), F('1.21'), F('98.01'), F('102.01'), F('0.01')]
+    assert pond(.25) == 5
+    # The chain from the wheel to the mill.
+    assert mill(40) == 20 and round(sqrt(19 * 80), 2) == 38.99 and round(sqrt(21 * 80), 2) == 40.99
+    assert mill(39.1) > 19 and mill(40.9) < 21 and [notch(F('39.1')), notch(F('40.9'))] == [F('15.2881'), F('16.7281')]
+    assert [round(mill(y), 1) for y in (39.1, 40.9)] == [19.1, 20.9] and [round(pond(x), 1) for x in (15.3, 16.7)] == [39.1, 40.9]
+    assert all(abs(pond(x) - 40) < .9 and abs(mill(pond(x)) - 20) < 1 for x in near(16, .7))
+    assert all(abs(mill(pond(x)) - 1.25 * x) < 1e-9 for x in near(16, 16)) and 1.25 * .8 == 1
+    # The margin of the duck.
+    assert all(pond(x) < 41 for x in near(16, .4)) and notch(F('40.5')) == F('16.4025')
+    # A wheel that clicks: within half a notch of 16 there is only 16.
+    assert [k for k in range(100) if abs(k - 16) < .5] == [16]
+    # The root of 2 with two digits.
+    assert round(10 * 1.41, 1) == 14.1 and round(pond(2), 2) == 14.14
+    print('N1 5.4: all numbers are right')

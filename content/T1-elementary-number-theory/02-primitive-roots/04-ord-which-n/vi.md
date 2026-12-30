@@ -1,223 +1,174 @@
 ---
-title: Những mặt số không có vũ công ấy
+title: Những mặt số không ai quét hết được
+form: 2
+quote: "Chìa không kẹt đâu. Nó đã nghĩ kỹ rồi, và nó nói không."
+by: "Giáo sư Abel, về chiếc chìa khóa bạc"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cho vòng lớn trên đồng cỏ bây giờ đã có số 6, cho vòng nhỏ đã có số 2. Tối nay chuông trên quả đồi thứ hai sẽ kêu, và bà Lennadom sẽ lên tháp xướng cả hai số. Nhưng từ hôm qua trời mưa mãi, và đồng cỏ đang biến thành ao. Sau lưng trường có một cái sân có mái che. Quanh sân là tường, và cổng thì từ thời bà của bà Lennadom đến giờ chưa ai mở. Trong túi Oliver có chiếc chìa khóa bạc mang từ cửa hàng đến. Hôm nay là thứ Năm, ngày 11.
+Oliver đã phết bơ lên chìa khóa mà nó vẫn không chịu xoay.
+
+Ổ khóa treo trong sảnh trường dạy nhảy có hai chiếc đĩa tròn. Đĩa bên trái để đặt một mặt số của trường, nhưng chỉ giữ những phiến đá gỡ lại được, tức là các phần tử khả nghịch. Đĩa bên phải để đặt một chiếc đồng hồ có số giờ bằng số phiến đá ấy. Vũ công đứng ở phiến số 1 lúc 0 giờ, rồi mỗi giờ đi một bước. Nếu đồng hồ quay hết một vòng mà anh ghé đủ mọi phần tử khả nghịch thì chiếc chìa khóa bạc xoay được. Với cái sân 13 phiến đá, vũ công số 2 làm được: mười hai giờ, mười hai phiến.
+
+Một vũ công như vậy gọi là **căn nguyên thủy** modulo $n$: cấp của người ấy, tức là số bước cho đến khi về phiến số 1, bằng $\varphi(n)$, số lượng tất cả các phần tử khả nghịch.
+
+Lần này Oliver đặt lên đĩa mặt số tám phiến đá. Các phần tử khả nghịch là 1, 3, 5 và 7, nên đồng hồ có bốn giờ. Vũ công số 3 đi từ 1 sang 3, rồi $3\cdot3=9$ lại là 1. Mới hai giờ anh đã về đến nhà, trong khi đồng hồ mới quay được nửa vòng. Vũ công số 5 và số 7 cũng thế. Đến đoạn này thì Oliver đi lấy bơ.
+
+![Hình 1. Ổ khóa với mặt số tám phiến đá. Bên trái, vũ công số 3 về nhà sau hai bước. Bên phải, hai trong bốn giờ bỏ trống.](figs/01-vi.svg)
+
+## Mười chín mặt số, một chiếc chìa
+
+Bà Lennadom không ưa cảnh bơ dính vào bạc. Bà bảo hai bạn thử lần lượt mọi mặt số từ 2 đến 20 để xem rốt cuộc chiếc chìa muốn gì.
+
+![Hình 2. Các mặt số từ 2 đến 20. Dưới mỗi số là đường đi dài nhất của một vũ công và số phần tử khả nghịch. Hai số ấy bằng nhau thì chìa xoay.](figs/02-vi.svg)
+
+Chìa từ chối năm lần: ở 8, 12, 15, 16 và 20.
+
+Oliver đoán rằng chìa chỉ xoay với số nguyên tố. Đúng là số nguyên tố nào cũng xoay, nhưng 4, 6, 9, 10, 14 và 18 cũng xoay nốt. Cậu lại đoán rằng chìa ghét những số có nhiều ước. Nhưng 18 có sáu ước, ngang với số 12, còn số 8 thì chỉ có bốn. Điều quyết định là mặt số tách được thành những phần nào, và chìa có hai lý do khác nhau để từ chối.
+
+::: {.verse}
+**Chiếc chìa ở số Tám**
+
+| Xoay xuôi rồi lại xoay ngang,
+| Thổi phù một cái, chìa càng đứng im.
+| Lấy thêm nửa lạng bơ mềm,
+| Phết từ chuôi xuống, chìa thêm bóng ngời.
+| "Bảy, rồi Chín, đã xoay rồi,
+| Tới phiên số Tám sao ngồi lì ra?"
+| Bơ tan từng giọt nhẩn nha,
+| Nhỏ từ đĩa trái nhỏ qua đĩa bên.
 :::
 
-Alice đi một chiếc giày thường và một chiếc giày múa. Chiếc giày kia vẫn còn ngoài đồng cỏ, lần cuối có người trông thấy nó là ở gần đá 12.
+## Mỗi mặt số một bàn chân
 
-"Đi men theo tường," bà Lennadom nói, rồi che ô đi trước. Bà nhón chân qua đám tầm ma.
+Lý do thứ nhất hiện rõ ở số 15, tức là 3 nhân 5. Ở chương 1, ta đã biết rằng hai mặt số nhỏ không có ước chung nào ngoài 1 thì thay được cho một mặt số lớn: biết chỗ đứng trên mặt số 3 và chỗ đứng trên mặt số 5 là biết chỗ đứng trên mặt số 15. Vì thế, thay cho mười lăm phiến đá, vũ công có thể nhảy trên cả hai mặt số nhỏ cùng lúc, chân trái ở mặt số ba phiến, chân phải ở mặt số năm phiến. Anh về đến nhà khi cả hai chân đều ở nhà.
 
-"Không có cổng nào đàng hoàng hơn ạ?" Oliver hỏi.
+Dưới chân trái chỉ có hai phần tử khả nghịch là 1 và 2, nên chậm nhất cứ hai nhịp là chân ấy về nhà. Dưới chân phải có bốn phần tử khả nghịch, và chậm nhất cứ bốn nhịp là chân ấy về nhà. Vậy ở nhịp 4, cả hai chân đều ở nhà, dù trên lưng khâu số nào. Thế mà mười lăm phiến đá có $\varphi(15)=2\cdot4=8$ phần tử khả nghịch, nên căn nguyên thủy phải đi đủ tám bước.
 
-"Phía trước có cổng lớn. Nó nằm dưới dây thường xuân. Tám người làm vườn thì một ngày tìm ra." Bà dừng lại. "Đây là cổng bên. Bà tôi mang sữa ra vào lối này."
+![Hình 3. Vũ công số 2, một chân trên mặt số ba phiến, một chân trên mặt số năm phiến. Ở nhịp 4, cả hai chân cùng đứng trên phiến 1.](figs/03-vi.svg)
 
-Đó là một cánh cửa thấp bằng gỗ đen. Giữa cửa có hai cái đĩa đồng tròn nằm cạnh nhau, mỗi đĩa bốn ô. Trên đĩa trái ghi 0, 1, 2, 3. Trên đĩa phải ghi 1, 3, 5, 7. Giữa hai đĩa có một tay quay, dưới tay quay là lỗ khóa, còn cạnh đĩa phải có chỗ để cắm một cái chốt. Có bốn cái chốt treo trên một sợi xích. Chúng cũng mang số: 1, 3, 5 và 7.
+| Mặt số | Hai phần của nó | Cả hai chân ở nhà sau | Cần có |
+|---:|---|---:|---:|
+| 12 | 3 và 4: chân trái 2 nhịp, chân phải 2 nhịp | 2 | 4 |
+| 15 | 3 và 5: chân trái 2 nhịp, chân phải 4 nhịp | 4 | 8 |
+| 20 | 4 và 5: chân trái 2 nhịp, chân phải 4 nhịp | 4 | 8 |
+| 18 | 2 và 9: chân trái nhịp nào cũng ở nhà, chân phải 6 nhịp | 6 | 6 |
 
-![Hình 1. Cổng bên trong mưa. Đĩa trái mỗi lần đi thêm một giờ, đĩa phải thì nhân với số trên chốt.](figs/1-gate.svg)
+Hai chân về sớm quá, bởi số phần tử khả nghịch của cả hai bên đều là số chẵn. Giả sử dưới chân này có $2r$ phần tử khả nghịch, dưới chân kia có $2s$. Đến nhịp $2rs$, chân này đã đi trọn $s$ vòng, chân kia đã đi trọn $r$ vòng, nên cả hai cùng ở nhà. Vậy mà có tới $2r\cdot2s=4rs$ phần tử khả nghịch, gấp đôi số nhịp ấy.
 
-Alice lau nước mưa trên một dòng chữ nhỏ và đọc to. "*Cả hai cùng đi, cả hai cùng về, không ai về trước ai.*"
+Mà mặt số nào có hơn hai phiến đá thì số phần tử khả nghịch cũng là số chẵn, vì chúng đi thành cặp, $a$ với $n-a$. Trên mặt số năm phiến, 1 đi với 4 và 2 đi với 3. Nếu $b$ gỡ được $a$ thì $n-b$ gỡ được $n-a$, vì hai dấu trừ nhân với nhau thì mất. Và không có $a$ nào tự ghép với chính nó: muốn thế thì $n$ phải bằng $2a$, mà phiến đá là ước của $n$ thì chỉ gỡ được khi nó là 1. Vậy mặt số nào tách được thành hai phần không có ước chung ngoài 1, phần nào cũng lớn hơn 2, thì hết hy vọng.
 
-Oliver đã thò tay vào túi. Mặt cậu hơi tái. Suốt mười một ngày cậu mang chiếc chìa khóa bạc đi qua mọi cánh cửa trên hai quả đồi, mà chẳng cửa nào vừa. Cậu tra nó vào ổ.
+Riêng phần có hai phiến đá là ngoại lệ. Ở đó chỉ có một phần tử khả nghịch để đặt chân, nên chân ấy lúc nào cũng ở nhà. Vì thế chìa mới xoay ở 6, 10, 14 và 18.
 
-Nó vào ngọt như chân xỏ vào chiếc giày cũ.
+Còn lại những gì? Còn những mặt số không tách được thành hai phần như thế. Đó là lũy thừa của một số nguyên tố, và hai lần lũy thừa của một số nguyên tố lẻ.
 
-## Chìa khóa thì phải kiên nhẫn
+## Hai ngọn tháp
 
-"Anh biết *ngay* mà," Oliver nói.
+Ta hãy xây tháp. Ngọn thứ nhất có các tầng là mặt số 3, 9, 27, ..., ngọn thứ hai là 2, 4, 8, 16, ... Ở ngọn thứ nhất, tầng nào chìa cũng xoay. Ở ngọn thứ hai, chìa chỉ xoay ở hai tầng thấp nhất. Số 2 thua số 3 ở chỗ nào?
 
-Cậu cắm chốt số 3 và nắm lấy tay quay. Cách. Đĩa trái đi từ 0 sang 1, đĩa phải đi từ 1 sang 3. Cách. Đĩa trái sang 2. Ba lần ba là chín, mà đĩa phải thì đếm theo tám, nên nó sang 1.
+Hãy theo vũ công số 2 leo ngọn tháp thứ nhất. Trên mặt số ba phiến, anh về nhà ở nhịp 2, vì $2^2=4=1+3$. Trên mặt số chín phiến thì bao giờ anh mới về? Chín phiến đá là ba vòng của ba phiến, nên ai ở nhà trên 9 thì cũng ở nhà trên 3. Vậy cấp của anh trên mặt số 9 phải là bội của 2. Cấp ấy lại là ước của 6, số phần tử khả nghịch. Thế thì nó là 2 hoặc 6. Ở nhịp 2 anh đang đứng trên phiến 4, chưa phải nhà. Vậy nó là 6.
 
-"Về nhà," Alice nói.
+Từ nhịp 2 đến nhịp 6, số nhịp tăng gấp ba, tức là lấy $2^2$ nhân với chính nó ba lần: ta lập phương số ấy lên. Thử vài số xem: $4=1+3$ thành $64=1+9\cdot7$, còn $7=1+3\cdot2$ thành $343=1+9\cdot38$. Số đang ở nhà trên 3 đã thành số ở nhà trên 9. Liệu lập phương một lần có đưa được anh lên thẳng 27 không? Muốn trả lời cho mọi số có dạng $1+3u$ thì phải dùng chữ.
 
-"Cái kia thì chưa." Đĩa trái đang đứng ở 2, mới nửa đường. Oliver thử xoay chìa. Nó không nhúc nhích.
+$$(1+3u)^3=1+9u+27u^2+27u^3$$
 
-Cậu lấy chốt 5. Năm, rồi hai mươi lăm, bỏ ba lần tám. Một. Đĩa trái đứng ở 2. Cậu lấy chốt 7. Bảy, rồi bốn mươi chín, bỏ sáu lần tám. Một. Cậu lấy cả chốt 1, cho công bằng với nó, và đĩa phải chẳng buồn cử động.
+Hai số hạng cuối đều là bội của 27. Vậy mọi chuyện tùy ở $9u$, mà số này chỉ là bội của 27 khi $u$ chia hết cho 3. Với 4 và 7 thì $u$ là 1 và 2, đều không chia hết. Vậy mỗi lần lập phương, vũ công lên đúng một tầng, không bao giờ lên được hai. Lần lập phương sau bắt đầu từ $1+9u$, và mọi việc lặp lại ở cao hơn một tầng.
 
-"Han gỉ rồi," Oliver nói.
+| Nhịp | Vũ công số 2 đến được | Ở nhà trên 3 | Ở nhà trên 9 | Ở nhà trên 27 |
+|---:|---|---|---|---|
+| 2 | $4=1+3\cdot1$ | có | chưa | chưa |
+| 6 | $64=1+9\cdot7$ | có | có | chưa |
+| 18 | $262144=1+27\cdot9709$ | có | có | có |
 
-Cậu nhờ người mang mỡ ngỗng đến. Cậu quay thật chậm, rồi quay nhanh đến mức tay quay kêu vo vo. Cậu quay ngược. Lần nào cậu cũng bắt đầu bằng chốt 3, kết thúc bằng chốt 1, rồi lại cắm chốt 3, cứ như thể trong lúc chờ nó đã nghĩ lại. Nước mưa chảy xuống cổ cậu. Giáo sư giơ ô che cho cánh cổng, để ít ra thì *nó* cũng được khô.
+Lên thêm một tầng thì số nhịp gấp ba. Mà lên thêm một tầng, số phần tử khả nghịch cũng gấp ba: 2, 6, 18. Vậy ở tầng nào vũ công số 2 cũng là căn nguyên thủy.
 
-"Loại chìa này phải kiên nhẫn," Oliver nói, khi đã đi hết các chốt đến lượt thứ bảy.
+Với lũy thừa của 5, của 7 hay của số nguyên tố lẻ $p$ nào khác, mọi việc cũng diễn ra như thế, chỉ thay lập phương bằng lũy thừa bậc $p$. Với số 5 thì $(1+5u)^5=1+25u+250u^2$ rồi cứ thế tiếp. Số hạng $25u$ đưa anh lên một tầng, còn từ 250 trở đi, tất cả đều là bội của 125 nên không gây rắc rối gì.
 
-Alice ngồi xuống một thùng sữa úp ngược. Cô không có tính kiên nhẫn, nên cô nghĩ.
+Ở ngọn tháp thứ hai, ta bình phương. Lần này số hạng cuối lại gây rắc rối.
 
-"Thiếu mất một cái chốt," bà Lennadom nói. "Bà tôi có cả một hộp. Để tôi bảo người đi tìm. Thế nào cũng có số chín, với số mười một."
+$$(1+2u)^2=1+4u+4u^2=1+4u(u+1)$$
 
-"Chín là một ạ," Alice nói. "Chín bỏ tám. Nó quay y hệt chốt 1. Còn mười một là ba. Chỉ có bốn chốt này thôi." Cô tháo chiếc giày múa ướt ra khỏi chân, đổ nước đi. "Mà chốt số chẵn thì đi đến số không hay đâu đó, và chẳng bao giờ về. Không, đủ cả rồi. Cả bốn chốt đều vừa đi là quay lại ngay."
+Số hạng $4u^2$ quan trọng không kém số hạng $4u$ đứng trước, và cả hai gộp lại thành $4u(u+1)$. Trong hai số liền nhau $u$ và $u+1$ có một số chẵn. Cho nên bình phương của số lẻ nào cũng bằng 1 cộng một bội của **8**: $9=1+8$, $25=1+24$, $49=1+48$. Mới bình phương một lần, tất cả đã từ tầng 2 vượt qua tầng 4 mà lên thẳng tầng 8. Mặt số tám phiến có bốn phần tử khả nghịch, nhưng đến nhịp 2 thì vũ công nào cũng đã ở nhà.
 
-"Tình cờ thôi," Oliver nói.
+Từ đó trở đi, lên thêm một tầng thì nhiều nhất phải bình phương thêm một lần, số nhịp gấp đôi mà số phần tử khả nghịch cũng gấp đôi. Đã vượt trước một tầng thì cứ vượt trước mãi. Trên mặt số 16, tất cả ở nhà ở nhịp 4, trong khi cần 8. Trên mặt số 32 là nhịp 8, trong khi cần 16.
 
-"Bốn lần liền ạ?"
+![Hình 4. Ở tháp của số 3, tầng nào cũng có đường đi dài nhất bằng số phần tử khả nghịch. Ở tháp của số 2, từ tầng 8 trở lên chỉ được một nửa.](figs/04-vi.svg)
 
-Trước khi đọc tiếp, bạn lấy một số lẻ bất kỳ, số to cũng được. Nhân nó với chính nó, rồi vứt các bộ tám đi. Còn lại bao nhiêu? Thử với ba số. Rồi tự hỏi xem có phải tình cờ không.
+## Ở mặt số mười sáu còn lại gì
 
-## Hai cái công tắc
+Ở chỗ chìa không xoay vẫn có trật tự. Trên mặt số mười sáu có tám phần tử khả nghịch: 1, 3, 5, 7, 9, 11, 13 và 15. Vũ công số 5 đi 1, 5, 9, 13 rồi về nhà. Bốn phiến còn lại chính là bốn phiến ấy nhìn từ bên kia phiến 0: $16-1=15$, $16-5=11$, $16-9=7$ và $16-13=3$.
 
-Alice thử số mười ba. Một trăm sáu mươi chín, bỏ hai mươi mốt lần tám: một. Cô thử số một trăm linh một, vì số ấy dễ nhân. Mười nghìn hai trăm linh một. Mười nghìn chia hết cho tám, hai trăm cũng thế. Một.
+![Hình 5. Các phần tử khả nghịch của mặt số mười sáu. Màu xanh là đường đi của vũ công số 5. Đường đứt nét qua phiến 0 là tấm gương, và màu cam là hình trong gương.](figs/05-vi.svg)
 
-"Số lẻ nhân với chính nó thì lúc nào cũng là một đống bộ tám, thêm một," cô nói. "Em không biết vì sao, nhưng chẳng bao giờ ra cái gì khác."
+Vậy mỗi phần tử khả nghịch là một lũy thừa của 5, hoặc là số đối của một lũy thừa như thế. Từ tầng 8 trở lên, tầng nào cũng vậy. Ở đó một vũ công thì không đủ, phải thêm một tấm gương.
 
-Giáo sư đặt hai ngón tay lên cánh cổng, sát cạnh nhau. "Mười ba lần mười ba, bớt đi số một ấy thì còn gì nhỉ?" ông hỏi. "Bác hỏi vì cái ô thôi. Tay bác mỏi rồi."
+## Giỏi trên năm phiến, dở trên hai mươi lăm
 
-"Mười hai lần mười bốn," Oliver nói mà không quay lại. Cái này thì cậu biết, từ hồi học bảng nhân. "Số đứng dưới nhân số đứng trên."
+Oliver lại đặt mặt số hai mươi lăm phiến lên đĩa bên trái rồi cho gọi vũ công số 7. Trên mặt số năm phiến, người ấy là căn nguyên thủy, vì ở đó 7 chính là 2, và anh đi 1, 2, 4, 3. Nhưng trên hai mươi lăm phiến, mới đến nhịp 4 anh đã về nhà, vì $7^4=2401=96\cdot25+1$, trong khi cần đến hai mươi.
 
-"Đó là hai số chẵn," Alice nói. "Đứng sát nhau! Hai số chẵn liền nhau thì lúc nào cũng có một số chia hết cho *bốn*. Số kia thì chia hết cho hai. Vậy trong ấy lúc nào cũng có một bộ tám!" Cô nhảy bật lên bằng một chân. "Không phải han gỉ đâu, anh Oliver. Cũng không phải tình cờ. Trên mặt số tám, ai chưa ở nhà thì hai bước là về đến nhà. Mà đĩa trái cần *bốn* bước. Chúng không thể cùng về được. Anh có quay đến Giáng sinh cũng thế!"
+Vũ công số 2 về nhà trên 3 ở nhịp 2, và lúc ấy anh chưa ở nhà trên 9. Còn vũ công số 7 về nhà trên 5 và trên 25 trong cùng một nhịp, nên ở mọi tầng cao hơn anh cứ về sớm hơn một tầng như thế.
 
-Oliver không buông tay quay. "Bốn ô là bốn ô chứ," cậu nói. "Cái bên trái có bốn, cái bên phải cũng có bốn."
+Sửa cũng dễ thôi. Ta lấy $7+5=12$. Trên mặt số năm phiến, 12 vẫn là vũ công ấy, nhưng $12^4=20736$ là phiến 11 trên mặt số hai mươi lăm, không phải phiến 1. Vậy ở đó anh cần đủ hai mươi nhịp, rồi anh là căn nguyên thủy trên 125, trên 625 và trên mọi tầng cao hơn. Vũ công $g$ mà hỏng ở tầng thứ hai thì $g+p$ không hỏng.
 
-"Nhưng chúng nối với nhau không giống nhau." Cô nhìn quanh tìm cái gì đó, rồi lấy hai cái ca tráng men treo ở thùng sữa. Cô đặt chúng lên bờ tường, miệng ngửa lên trời. "Đây là số 1. Số 3 thì úp cái này. Số 5 úp cái kia. Số 7 úp cả hai. Anh xem, ba lần năm là mười lăm, tức là bảy, đúng rồi." Cô lần lượt lật mấy cái ca. "Có bốn hình. Nhưng anh lật kiểu gì thì lật, làm *lại* lần nữa là đâu lại vào đấy. Đĩa trái là một cái vòng. Còn cái này có phải vòng đâu. Nó chỉ là hai cái công tắc."
+Còn với hai lần một mặt số như thế, ta chọn số lẻ. Vũ công số 2 ghé đủ mặt số 9, nhưng trên mặt số 18 thì bước của anh không gỡ lại được. Ở đó ta lấy $2+9=11$.
 
-Bốn bề yên lặng, chỉ có tiếng mưa. Oliver nhìn hai cái ca rất lâu. Rồi cậu cầm một cái, lật nó lại, rồi lật lại lần nữa.
+## Con đường đã đi
 
-![Hình 2. Đĩa trái là một vòng bốn ô. Đĩa phải là hai cái ca, mỗi chốt lật một vài cái. Làm hai lần giống nhau là đâu lại vào đấy.](figs/2-mugs.svg)
+![Hình 6. Những mặt số nào bị từ chối, và những mặt số nào còn lại.](figs/06-vi.svg)
 
-## Danh sách những cánh cổng
+::: {.verse}
+**Hai ngọn tháp**
 
-"Thế thì cổng này là cổng dở hơi," cuối cùng Oliver nói. Giọng cậu hơi nghẹn. "Ai lại làm một cái cổng không mở được?"
-
-"Bà tôi có năm cô em chồng," bà Lennadom nói, vẻ ngẫm nghĩ.
-
-Họ ngồi trong phòng để đồ, nước nhỏ tong tong. Vì chẳng ai muốn nhìn ai, Alice vẽ những mặt số lên mặt sau tờ thực đơn ngày hội, mỗi số một cái, và với mỗi cái cô hỏi xem ở đó có người ghé được tất cả không. Tất cả những ai quay lại được, luật là thế, như với chồng đĩa của bà Domgrun. Ở số chín thì có, là số 2: hai, bốn, tám, bảy, năm, một. Ở số mười có số 3. Ở số mười hai thì ai cũng quay về sau hai bước, y như ở số tám. Ở số mười bốn lại có số 3. Ở số mười lăm họ thử cả tám người, và không ai cần quá bốn bước.
-
-"Được, được, không, được, không," Alice nói. "Sao mười lăm lại không nhỉ?"
-
-"Vì đó là hai cái đồng hồ," Oliver nói. Đó là câu đầu tiên của cậu sau nửa tiếng. "Như cái đồng hồ sau đống chổi ấy. Một kim cho bộ ba, một kim cho bộ năm. Kim bộ ba về nhà sau hai nhịp. Kim bộ năm nhiều nhất là bốn. Vậy đến nhịp bốn thì cả hai đều ở nhà. Mà phải ghé những hai lần bốn chỗ. Tám chỗ."
-
-"Thế nếu cả hai kim đều cần một số lẻ nhịp thì sao?" giáo sư hỏi. "Hay chỉ một kim thôi?"
-
-Họ tìm một mặt số như thế mà không thấy. Kim bộ bảy có thể đi sáu nhịp, kim bộ mười một đi mười nhịp. Lúc nào cũng chẵn.
-
-"Vậy là lúc nào chúng cũng chung nhau số hai," Alice nói chậm rãi. "Hai cái vòng, cả hai đều chẵn. Đến *nửa chừng* thì cả hai đều ở nhà. Ai đi trên hai đồng hồ như thế cùng một lúc thì chậm nhất là nửa chừng đã về, và nhiều nhất chỉ ghé được một nửa." Cô gạch chéo số mười lăm. "Mà mười hai là bộ ba với bộ bốn. Đều chẵn. Gạch. Hai mươi là bộ bốn với bộ năm. Gạch."
-
-"Mười bốn cũng là hai cái đấy," Oliver nói. "Bộ hai với bộ bảy."
-
-"Nhưng kim bộ hai có đi đâu đâu! Nó chỉ có mỗi một chỗ lẻ, là số một. Nó chẳng vướng chân ai cả."
-
-Thế là họ tìm ra. Một số nguyên tố đứng một mình thì được, chuyện ấy đã biết từ hôm thứ Ba. Các lũy thừa của một số nguyên tố lẻ cũng được, chín, hai mươi lăm, hai mươi bảy, họ thử đến đâu đúng đến đấy. Đặt thêm một số hai bên cạnh thì cũng chẳng hại gì. Rồi còn số hai và số bốn, bé đến nỗi chẳng làm sai được chuyện gì. Và hết. Ở mọi chỗ khác thì không có vũ công ấy.
-
-![Hình 3. Danh sách trên mặt sau tờ thực đơn. Màu vàng là những mặt số có người ghé được tất cả. Những số bị gạch chéo thì có hai vòng chẵn, hoặc có một bộ tám.](figs/3-list.svg)
-
-::: {.play #which-gate}
-![](figs/play-still.svg)
-
-**Sáu cánh cổng bên.** Bên trái là một vòng có số ô bằng số vũ công quay lại được. Bên phải là mặt số quay theo cái chốt của bạn. Chìa xoay được nếu cả hai về nhà ở cùng một nhịp. Hãy tìm một cái chốt, hoặc nói "Ở đây không chốt nào vừa". Với ba trong sáu cánh cổng, đó là câu trả lời đúng. Nếu chơi trên giấy, bạn lấy cánh cổng đếm theo mười. Các ô bên phải của nó là 1, 3, 7 và 9.
+| Tháp Ba bậc thẳng lên cao,
+| Lập phương một lượt, bước vào tầng trên.
+| Tầng nào cũng phải đi lên,
+| Chẳng ai bỏ sót, chẳng quên bậc nào.
+|
+| Tháp Hai nom chẳng khác đâu,
+| Mà bình phương thử lượt đầu xem đi:
+| Vù qua tầng Bốn tức thì,
+| Lên luôn tầng Tám, vừa khi súp về.
 :::
 
-## Số sáu
-
-Sáu giờ tối, chuông kêu.
-
-Alice đứng ngay bên dưới. Đây là quả chuông thứ hai trong mười một quả mà cô được nghe trên chính quả đồi của nó. Cô áp bàn tay vào tường, và thấy tiếng chuông trong các ngón tay. Nó cao hơn chuông của ông Karrdom. Nghe như thể nó đang nhón chân. Xa xa, phía quả đồi thứ nhất, một quả chuông khác trả lời, vì vào ngày 11 cả hai cùng kêu.
-
-Bà Lennadom bước đến bên cửa sổ tháp. Trang trại nào cũng có người đứng ngoài trời, trùm bao tải hay chui dưới thùng, và bà cụ của đá 7 đứng ngay hàng đầu, tay kẹp một con gà mái.
-
-"Cho vòng nhỏ!" bà Lennadom xướng. "*Hai!*" Bà hít một hơi. "Cho vòng lớn! *Sáu!*"
-
-Xuống đến tận bờ sông còn nghe thấy. Bây giờ thì không ai đổi được nữa. Trên bậc thềm trường, vũ công nhỏ nhất đang đứng, mặc hai cái áo, cái nọ chồng lên cái kia, đỏ bừng đến tận mang tai, vì cả hai số ấy đều là của cô bé.
-
-"Thế múa *ở đâu?*" bà cụ của đá 7 hỏi với lên.
-
-Trên tháp không có tiếng trả lời. Mọi người nhìn ra đồng cỏ. Vòng lớn đã thành một cái hồ tròn, và giữa hồ có một chiếc giày đang bơi.
-
-Oliver không lên tháp. Cậu đứng bên cổng bên, nơi trời đã gần tối. Cậu tra chìa vào lần nữa. Cậu cắm chốt 3. Cách, cách. Cậu không cả thử xoay chìa. Cậu chỉ muốn xem đĩa phải về nhà trong khi đĩa trái còn ở ngoài đường.
-
-Rồi cậu rút chìa ra, lau khô vào mặt trong cái mũ, và cho nó vào túi bên kia.
-
-![Hình 4. Tối thứ Năm. Số đã xướng rồi, và cổng vẫn đóng.](figs/4-evening.svg)
+Alice lau sạch bơ trên chìa rồi xoay thêm một lần nữa ở số 13, vì cô thích tiếng kêu của nó. Rồi cô nhìn sang chiếc đĩa bên phải. Dưới mỗi giờ bây giờ có một phiến đá: dưới giờ 1 là phiến 2, dưới giờ 5 là phiến 6, dưới giờ 9 là phiến 5. Đó là cả một danh sách. Hai giờ thì cộng với nhau được. Khi ta cộng giờ, những phiến đá bên dưới sẽ ra sao?
 
 ## Bí mật toán học
 
-Có căn nguyên thủy modulo $n$ đúng với những $n\ge 2$ sau đây:
+> **Môđun nào có căn nguyên thủy.** Cho $n\ge2$. Tồn tại căn nguyên thủy modulo $n$ khi và chỉ khi $n$ là một trong các số
+>
+> $$2,\quad4,\quad p^k,\quad2p^k\qquad(p\text{ nguyên tố lẻ},\ k\ge1).$$
+>
+> **Hai phần.** Nếu $n=m_1m_2$, trong đó $m_1,m_2>2$ nguyên tố cùng nhau, thì mọi phần tử khả nghịch thỏa mãn $a^L\equiv1\pmod n$ với $L=\operatorname{lcm}(\varphi(m_1),\varphi(m_2))\le\varphi(n)/2$.
+>
+> **Hai ngọn tháp.** Cho $g$ là căn nguyên thủy modulo một số nguyên tố lẻ $p$. (Ở đây $p^2$ là tầng thứ hai.) Nếu $g^{p-1}\not\equiv1\pmod{p^2}$ thì $g$ là căn nguyên thủy modulo mọi $p^k$. Nếu không thì $g+p$ có tính chất ấy. Modulo $2^k$ với $k\ge3$, mọi phần tử khả nghịch thỏa mãn $a^{2^{k-2}}\equiv1$, và các phần tử khả nghịch là các số $\pm5^j$ với $0\le j<2^{k-2}$.
 
-$$n=2,\quad 4,\quad p^k,\quad 2p^k\qquad(p\text{ là số nguyên tố lẻ},\ k\ge 1).$$
+Hai số nguyên tố cùng nhau không có ước chung nào ngoài 1, còn lcm là bội chung nhỏ nhất. Vì sao $g$ hỏng mà $g+p$ lại được? Modulo $p^2$ thì $(g+p)^{p-1}\equiv g^{p-1}+(p-1)g^{p-2}p$, và số hạng thêm vào không phải là bội của $p^2$. Dấu $\pm$ nghĩa là lấy cả $5^j$ lẫn $-5^j$, và $-5^j$ là phiến $2^k-5^j$ sau khi bỏ các vòng trọn vẹn. Với lũy thừa của 2 từ 8 trở lên, cấp lớn nhất là $2^{k-2}$, trong khi $\varphi(2^k)=2^{k-1}$.
 
-**Vì sao modulo 8 thì không.** Với $a$ lẻ ta có $a^2-1=(a-1)(a+1)$. Đó là hai số chẵn liền nhau, và một trong hai số chia hết cho 4. Vậy $a^2\equiv 1\pmod 8$ với *mọi* đơn vị, và không ai cần đến bốn bước. Từ đó cứ bình phương mãi lên, ta được: modulo $2^k$ với $k\ge 3$, mọi cấp đều là ước của $2^{k-2}$. Đó chỉ là một nửa của $2^{k-1}$ đơn vị.
+## Sổ tay của Alice
 
-**Vì sao modulo 15 thì không.** Giả sử $n=m_1m_2$, trong đó $m_1$ và $m_2$ không có ước chung nào khác 1 và đều lớn hơn 2. Khi đó $\varphi(m_1)$ và $\varphi(m_2)$ đều chẵn. Sau
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Bốn loại mặt số | Ổ khóa có hai chiếc đĩa | Biết ngay có căn nguyên thủy hay không |
+| Hai phần cùng lớn hơn 2 | Mỗi mặt số một bàn chân | Vì sao 12, 15 và 20 bị từ chối |
+| Lập phương $1+3u$ | Bậc thang đều nhau, mỗi lần một tầng | Vì sao 9, 27, 81 có căn nguyên thủy |
+| Bình phương $1+2u$ | Bước đầu tiên vượt qua một tầng | Vì sao 8, 16, 32 không có |
+| Ngó $p^2$ một lần | Vũ công số 7 trên hai mươi lăm phiến | Một số $g$ dùng cho cả ngọn tháp |
 
-$$L=\operatorname{lcm}\bigl(\varphi(m_1),\varphi(m_2)\bigr)\le\tfrac12\,\varphi(m_1)\varphi(m_2)=\tfrac12\,\varphi(n)$$
+## Thử nghĩ xem
 
-bước thì ai cũng ở nhà modulo $m_1$ và modulo $m_2$, vậy là modulo $n$. Với 15 thì $L=\operatorname{lcm}(2,4)=4$, mà có đến tám đơn vị.
+1. Với những mặt số nào trong các số 25, 28, 50, 54 và 100 thì chìa xoay?
+2. Trên mặt số 35, vũ công đặt một chân ở 5 và một chân ở 7. Chậm nhất sau bao nhiêu nhịp thì cả hai chân ở nhà, và cần có bao nhiêu nhịp?
+3. Viết phiến 7 trên mặt số mười sáu thành một lũy thừa của 5 hoặc số đối của một lũy thừa của 5.
 
-**Vì sao số chín thì được.** Gọi $g$ là một căn nguyên thủy modulo số nguyên tố lẻ $p$. Nếu $g^{p-1}\not\equiv 1\pmod{p^2}$ thì $g$ là căn nguyên thủy modulo *mọi* lũy thừa $p,p^2,p^3,\dots$ cùng một lúc. Nếu không được thì lấy $g+p$, và số ấy được. Còn thừa số 2 thì chẳng thay đổi gì, vì $\varphi(2p^k)=\varphi(p^k)$. Chỉ cần chọn một số lẻ: từ số 2 ở mặt số chín ta có $2+9=11$ ở mặt số mười tám.
-
-Không nên bỏ qua bước thử. Số 10 là căn nguyên thủy modulo số nguyên tố 487, nhưng modulo $487^2$ thì nó về nhà sớm hơn nhiều.
-
-| Mặt số $n$ | 8 | 9 | 10 | 12 | 14 | 15 | 16 | 18 | 20 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Đơn vị $\varphi(n)$ | 4 | 6 | 4 | 4 | 6 | 8 | 8 | 6 | 8 |
-| Đường về dài nhất | 2 | 6 | 4 | 2 | 6 | 4 | 4 | 6 | 4 |
-
-## Thử tại nhà: hai đồng xu
-
-Đặt hai đồng xu cạnh nhau, mặt ngửa lên. Chọn một quy tắc nói đồng nào bị lật: đồng trái, đồng phải, hay cả hai. Rồi làm đi làm lại đúng quy tắc ấy. Bạn sẽ không bao giờ thấy quá hai trong bốn hình. Bây giờ thử quy tắc này: lật đồng trái, rồi đổi chỗ hai đồng cho nhau. Trước khi về nhà bạn thấy được bao nhiêu hình? Quy tắc ấy không nằm trong bốn cái chốt. Đổi chỗ là việc mà cánh cổng không biết làm.
-
-## Câu đố
-
-1. Trong các mặt số 18, 25, 28, 50 và 100, mặt số nào có người ghé được tất cả?
-2. Số 2 ghé được tất cả trên mặt số đếm theo ba. Trên mặt số chín và hai mươi bảy thì nó có ghé được tất cả không?
-3. Ở số mười sáu có tám đơn vị. Alice nói rằng ở đó không ai cần quá bốn bước. Hãy tìm một người cần đủ bốn.
-
-::: answers
-**1.** 18 là 2 lần 9, 25 là 5 lần 5, 50 là 2 lần 25, và ba mặt số này có người. 28 là 4 lần 7, 100 là 4 lần 25, lần nào cũng là hai vòng chẵn, nên không có ai. **2.** Có. Đếm theo chín thì $2^2=4$ khác 1, nên số 2 giỏi với mọi lũy thừa của ba. Ở số chín nó cần 6 bước, ở số hai mươi bảy cần 18 bước. **3.** Chẳng hạn số 3: 1, 3, 9, 11, rồi 33, tức là 1. Số 5, số 11 và số 13 cũng cần bốn bước.
+::: {.answers}
+**Lời giải.** 1. Chìa xoay với $25=5^2$, $50=2\cdot5^2$ và $54=2\cdot3^3$. Chìa không xoay với $28=4\cdot7$ và $100=4\cdot25$, vì cả hai phần đều lớn hơn 2. 2. Chậm nhất là cứ 4 nhịp và cứ 6 nhịp, nên sau 12 nhịp cả hai chân ở nhà. Có $4\cdot6=24$ phần tử khả nghịch, nên cần 24 nhịp. 3. $16-7=9$, và $9=25-16$ chính là $5^2$. Vậy 7 là $-5^2$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Đĩa đồng biết nhân thì chế tạo được, nhưng bên trong cánh cửa sẽ đầy bánh răng, và chẳng chiếc chìa khóa nào muốn chui vào đó. Còn ai muốn tránh năm cô em chồng thì cứ mua một cái then.
+**Tám tam giác thêm một.** Bình phương của một số lẻ bằng 1 cộng một bội của 8, điều này người Hy Lạp cổ đã biết. Trong "Những câu hỏi về Platon", Plutarch nói bằng tam giác: lấy một số tam giác tám lần rồi thêm một thì được một số chính phương. Số tam giác là 1, 3, 6, 10, tức là số viên đá xếp thành hình tam giác với các hàng đầy đủ, và nó bằng một nửa của $u(u+1)$. Tám số như thế là $4u(u+1)$, thêm một viên nữa thì được $(2u+1)^2$.
 
-## Trên bến tàu
+*Nguồn: Plutarch, "Platonic Questions", câu hỏi V, trong "Essays and Miscellanies", Project Gutenberg, số 3052.*
 
-Họ ăn súp trong bếp của trường. Súp hành, do ông quay đàn nấu. Không ai nói gì về cánh cổng.
+**Những con số ngẫu nhiên về nhà quá sớm.** Máy tính cần những con số trông như do may rủi mà có. Một chương trình cũ tên là RANDU lấy mặt số $2^{31}$ phiến đá và cho vũ công số 65 539 chạy trên đó. Vũ công giẫm lên phiến nào thì phiến ấy được dùng thay cho xúc xắc. Mặt số này có $2^{30}$ phần tử khả nghịch, nhưng ở tháp của số 2 thì không ai đi được quá $2^{29}$ bước, và sách hướng dẫn của Thư viện Khoa học GNU ghi đúng như thế: chu kỳ của RANDU chỉ là $2^{29}$. Sách còn cho biết RANDU đã thành ví dụ điển hình về một chương trình kém, vì cả những lý do khác nữa. Trên mặt số này, đổi vũ công khác cũng không đi được lâu hơn.
 
-"Anh đã kiên nhẫn đến thế," một lúc sau Oliver nói.
-
-"Vâng," Alice nói. Cô đẩy miếng bánh mì của mình sang cho cậu. Cô không nghĩ ra được gì hay hơn.
-
-::: verse
-| Hai vòng cùng chẵn, cùng đi,
-| nửa đường đã gặp nhau về cửa quen.
-| Số lẻ bình phương một phen,
-| vứt đi bộ tám, một viên vẫn còn.
-:::
-
-Bên ngoài cửa sổ đã lặng hơn. Giáo sư mở cửa, chìa bàn tay ra, và bàn tay vẫn khô.
-
-"Tạnh rồi," Alice nói. "Mình sẽ quét nước đi. Mai quét cả ngày, rồi thứ Bảy họ múa."
-
-Cửa bật tung. Ông quay đàn đứng đó, chân chỉ đi tất. "Sáu nhịp!" ông kêu lên. "Cuộn nhạc của tôi có sáu nhịp! Bây giờ họ múa những *mười hai* phiến đá, mà tôi có biết ai đến ở nhịp nào đâu. Đá nào thì ống nào kêu? Có ai bảo được tôi lúc nào thì con bé ấy đứng trên đá 7 không?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chính lời họ nói · Tám hình tam giác và một**
-
-Xếp sỏi thành tam giác: hàng đầu một viên, hàng hai hai viên, hàng ba ba viên. Ta được 1, 3, 6, 10 và cứ thế. Plutarch là một nhà văn Hy Lạp sống cách đây chừng một nghìn chín trăm năm. Trong *Những câu hỏi về Platon* ông bàn vì sao đường thẳng có thể đi trước hình tròn, và tiện thể nói: "mọi số tam giác lấy tám lần, thêm một, thì thành số vuông". Vậy tám tam giác bằng nhau và một viên sỏi nữa xếp thành một hình vuông. Tám lần 6 thêm một là 49. Bằng cách ấy ta được bình phương của mọi số lẻ. Quy tắc bộ tám của Alice nằm trong câu này, bằng sỏi.
-
-*Nguồn: Plutarch, "Platonic Questions", câu hỏi V, trong "Plutarch's Morals", W. W. Goodwin biên tập, Perseus Digital Library.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Một phần tư các số**
-
-Máy tính thường cần những con số trông như gieo xúc xắc mà có. Bộ sinh số RANDU của hãng IBM làm ra chúng theo kiểu một vũ công. Nó lấy số vừa rồi, nhân với 65539, và đếm theo $2^{31}$, tức là theo 2.147.483.648. Trên mặt số như thế không ai ghé được tất cả. Nhiều nhất chỉ được $2^{29}$ bước, và RANDU đi được đúng ngần ấy: một phần tư các số trên mặt số. Nhưng đường dài chưa đủ để có xúc xắc tốt. Sách hướng dẫn của một thư viện chương trình lớn viết về nó: "Nó đã trở thành một ví dụ kinh điển về bộ sinh số tồi."
-
-*Nguồn: "GNU Scientific Library", sách hướng dẫn, chương "Random Number Generation", mục RANDU.*
-:::
-
-::: links
-**Truyện sau:** 2.5, *Nhân bằng bảng giờ*, nơi bà cụ của đá 7 muốn được đứng đầu, và một dải giấy dịch đi mười một ô.
-
-**Quay lại:** T1 1.4, *Hai mặt số nhỏ, một mặt số lớn*, nơi cánh cửa sau đống chổi để ngỏ, và chẳng ai cần chìa.
-
-**Bưu thiếp từ ga S15** (Đa thức và phương trình bậc hai): *"Alice thân mến, một số nhân với chính nó rồi bớt một thì bằng số đứng dưới nhân số đứng trên. Ở đây nó chảy từ vòi ra, và người ta mang bình đến hứng. Edmund & Sons, chi nhánh Đài Phun Nước."*
-
-**Bưu thiếp từ ga D3** (Lý thuyết đồ thị): *"Oliver thân mến, một cánh cổng không mở được cũng là một tin. Ngày xưa có bảy cây cầu cũng thế, và từ đó có cả một phố chúng tôi. Edmund & Sons, chi nhánh Cây Cầu."*
-
-**Trong Math3 Handbook:** T1, mục 2.4, định lý `thm:ord-which-n`, các mệnh đề `prop:ord-lift-prime-power` và `prop:ord-two-power`, và lời cảnh báo `pit:ord-lift-fails`.
-:::
+*Nguồn: GNU Scientific Library Reference Manual, chương "Random Number Generation", mục "Other random number generators".*

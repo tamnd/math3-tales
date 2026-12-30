@@ -1,86 +1,56 @@
 # Plan: The Bridge of Flat Stones
 
-N1, Chapter 4, sections 4.1 to 4.7. This page is for writers. It tells the end.
+N1, Chapter 4, sections 4.1 to 4.7 and the workshop. This page is for writers. The place is a bridge of flat stones over the Long River. The mason Dolsemm builds it, and she writes bills that have no last line. In 4.1 the guest is the walker Lummane. Each tale stands alone, and no plot goes through the chapter.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The old bridge ends in the middle of the river. From its end to the other bank are five metres of air, and no pillar can stand in the water. The mason has only flat stones, and each one hangs over the one below it |
-| Clock | The hay wagon of the valley comes on Saturday at noon. The sheep on the other bank have eaten the last hay. The chapter starts on Monday |
-| Mystery | The master of the mason stopped after nine stones, thirty years ago, and wrote on the ninth: "One more will do." Why is one more never enough? |
-| Low point | 4.6. In the night before Saturday the stones are up to the last one, and the mason and the shepherd have two totals for the same bill. Nobody will lay the last stone |
-| Rescue | Nobody has made a mistake. The bill has pluses and minuses, and each side of it has no limit, so the order is a part of the bill |
-| Tool | The running total. You do not add an endless list. You write the total after each line and look where the totals go |
-| Door riddle | It is printed over 4.1. The answer is the sum of a series |
-| Way out | On Saturday the ninetieth stone lies on the bank. The sheep come home in groups, and Oliver counts the hay on slanted lines. On the other bank stands a small house, and a pen in it writes day and night. This opens Chapter 5 |
+The question of the chapter: what do endlessly many small steps add up to? The answer: do not add them all. Write the running total after each line and look where the totals go. They can go to a number, or grow without a limit, or never settle. If plus and minus items have a total only together, the order belongs to the sum.
 
-## The bridge
+## The knowledge list
 
-Each stone is two metres long and five centimetres thick. The steps are counted from the top. The top stone may hang over the second one by half of its length, which is one metre. The two of them together may hang over the third one by half a metre, the three of them by a third of a metre, and so on. So after $n$ stones the pile is $1+\frac12+\frac13+\dots+\frac1n$ metres out.
-
-| Out by | Stones |
-| --- | --- |
-| 1 m | 1 |
-| 2 m | 4 |
-| 3 m | 11 |
-| 4 m | 31 |
-| 5 m | 83, by two millimetres |
-| 5.08 m | 90, all that there are |
-
-Quarry and yard have 81 stones, and they give 4.978 m. That is two centimetres short. The other nine lie in the pile of the master. So this pile must go.
-
-The steps are counted from the top, but the work starts at the bottom, with the smallest step. So the mason must know the number of the stones before she lays the first one. After 30 stones the pile is 40 cm out, after 60 it is 1.09 m, after 80 it is 2.15 m, after 89 it is 4.08 m. The last stone alone brings one metre.
-
-Ninety stones are four and a half metres high, and the other bank is as much higher than the bridge.
-
-What people will ask, and the answers of the tale:
-
-- No beam and no ladder: the sheep have eaten every tree when it was small. There is no wood in the valley that is longer than the leg of a table.
-- The arm of the crane is four metres and a hand long. That is enough for the middle of the last stone, and it is not enough for a bale of hay.
-- Not from both banks: there is no mason and no stone on the other one. A thin line with a basket goes across, and it carries paper and a loaf of bread.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 4.1 The Half, and the Half of the Half | The pile of the master has nine steps, each half of the one before. Oliver bets that one more stone will do. What is missing to two metres is always as much as the last step. He loses, and he walks in the wheel of the crane. But in the evening he reads the three stakes with the same rule and is right | so smaller steps are not enough. They need other steps, and the mason has a row that she does not trust |
-| Tuesday | 4.2 Small Steps Go a Long Way | The largest steps that hold are 1, 1/2, 1/3, 1/4. The stones for each new metre are 1, 3, 7, 20, and the mason is afraid of a metre that never comes. Alice ties the steps in bundles, and each bundle is half a metre or more | so 90 stones are enough, but the shepherd does not let anybody lay one before he has seen the bill |
-| Wednesday | 4.3 The Bill of the Neighbour | The mason wants a payment for each stone, and the shepherd wants to know the most that he can ever pay. The mason's prices have no rule. Oliver finds the bill of her neighbour, and each line of it is larger | so the contract is written, and thirty stones are laid. In the night the pile is covered with ice |
-| Thursday | 4.4 Each a Part of the Last | Boots with nails can be had from Edmund, by the half hour. Each line of the tariff is a part of the line before. Alice compares each line with the last one. Oliver takes the tariff whose parts creep up to one. It is a loss | so he pays with the grease brush, and from the pile he sees the ram |
-| Friday | 4.5 One Forward, a Bit Less Back | The ram stands where the last stone will land. He goes one metre forward, half a metre back, a third forward. Where will he end, and how near does he come to the edge? | so they know where the stone may land. In the evening the shepherd brings the bill for the years after |
-| Friday night | 4.6 The Bill That Changes Its Mind | The bill for the upkeep has pluses and minuses. The mason adds it to 69.31, the shepherd to 34.66. Both add correctly | so three words are written on the contract, "in this order", and the last stone goes up |
-| Saturday | 4.7 The Table without an Edge | The hay wagon is there. The sheep come in groups, and each group eats for ever, less each time. Oliver multiplies bell by bell, and there is not enough hay. Alice counts along slanted lines | so the sheep eat. A stake stands in the grass with 8,192, and Alice opens the slip of paper that Oliver wrote on Monday |
+| 4.1 Series and partial sums | The sum of a series is the limit of its partial sums. Nobody finishes the adding | One must add all the terms, or endlessly many positive terms make an endless sum | Lummane walks half of the rest each day. The road has 1,024 metres |
+| 4.1 | The geometric series has the sum $\frac1{1-r}$ exactly when $\lvert r\rvert<1$. Shift the sum by one place and subtract | The formula is good for each $r$ | Two rows of boxes. With $r=2$ it says that $1+2+4+\dots=-1$ |
+| 4.1 | $0.999\ldots=1$ | It is a little less than 1 | The same walk with tenths |
+| 4.1 | A telescoping sum closes up | | The winter rule of Lummane |
+| 4.1 | $1-1+1-\dots$ has no sum, and brackets can invent one | It is 0, or 1, or one half | The cat goes in and out |
+| 4.1 | The first terms do not change if there is a sum. The rest goes to 0. Sums can be added and multiplied by a number | | A small table |
+| 4.2 Terms that go to 0 | If a series has a sum, its terms go to 0. This is necessary and not sufficient | Small steps make a short way | Stones that hang out by 1, 1/2, 1/3 metre and so on |
+| 4.2 | The harmonic series grows without a limit, because each bundle of twice as many terms brings one half or more | The pile stops before three metres | Oresme's bundles |
+| 4.2 | It grows slowly: each bundle brings at most 1 | No limit means fast | 12,367 stones for ten metres |
+| 4.2 | Cauchy's test: a sum exists exactly when all late blocks are small | It is enough that late terms are small | The block from $n+1$ to $2n$ |
+| 4.3 Terms that are not negative | The totals only rise, so there is a sum exactly when they have a bound | One must know the sum to know that it exists | A bill with 1, 1/4, 1/9, and two coins in a pocket |
+| 4.3 | Comparison in both directions. The wrong direction says nothing | Smaller than something endless means endless | The bill of the neighbour |
+| 4.3 | Limit comparison, and $\sum 1/n^p$ has a sum exactly when $p>1$ | An item must be smaller from the first line on | Bundles again |
+| 4.3 | It fails for negative terms | | A bill with $-1$ on each line |
+| 4.4 Ratio and root | If the ratio of neighbours goes to $q<1$, there is a sum. If $q>1$, there is none. If $q=1$, the test is silent | More masons each day make an endless bill | On day $n$ there are $n$ masons and each gets $1/2^n$ |
+| 4.4 | Each ratio below 1 is not enough. One fixed number below 1 must stand above all late ratios | | The stones 1/n again |
+| 4.4 | The root test asks for the mean factor, so it also reads a bill that limps | | $2^{-n+(-1)^n}$ |
+| 4.4 | The same comparison bounds the rest, so one can stop in time | A calculator knows $e$ | 1 + 1 + 1/2 + 1/6 + ... |
+| 4.5 Alternating series | If the swings get shorter and go to 0, the gate comes to rest between any two neighbouring turning points | One must wait until it rests | Dolsemm wants to cut the notch now |
+| 4.5 | The error is at most the next term | | 9, 99, 999 swings |
+| 4.5 | Both conditions are necessary for this reason | Terms that go to 0 are enough | A gate that drifts away |
+| 4.6 Absolute convergence | If the sum of the sizes exists, the series has a sum, and each order gives the same | A sum has no order | The bill with charges and refunds, and two honest totals |
+| 4.6 | If only the series itself has a sum, each number can be reached by a new order | | Oliver wants the total 2 |
+| 4.6 | Brackets keep the order and are allowed when there is a sum | | |
+| 4.7 Cauchy product | Two sums are multiplied on a table that is endless in two directions. Add along slanted lines, because each has an end | Multiply line by line, or finish the first row | A floor of slabs |
+| 4.7 | It is right if both series converge absolutely, and one of them is enough (Mertens) | It is always right | $1-\frac1{\sqrt2}+\frac1{\sqrt3}-\dots$ times itself |
+| 4.7 | $E(x)E(y)=E(x+y)$, digits, two dice | | |
 
-The batons are a slip of paper (4.1, opened in 4.7), a pile that must go (4.2), a contract (4.3), a grease brush (4.4), a hoof print (4.5), three words on a contract (4.6) and a pen that never stops (4.7).
+## The scenes and the endings
 
-## Who finds what
+| Tale | Way in | Odd event | Last question |
+| --- | --- | --- | --- |
+| 4.1 | A walker who has never arrived | A cat that is counted | The stones of the bridge also hang out by less and less. Do they stop too? |
+| 4.2 | A mason who sells by the flat stone | A pile as high as a mountain | How can one know that a bill has a total, if nobody can name it? |
+| 4.3 | Two coins in a pocket | The neighbour gets a visit because of his bill | What if there is no neighbour? |
+| 4.4 | A bridge that needs more masons each day | A bill that starts like a volcano | What if the items go plus and minus? |
+| 4.5 | A gate that says yes and no | A notch in the sill before the gate rests | What happens if somebody shuffles the swings? |
+| 4.6 | Two people who add the same bill all night | Oliver orders his favourite total | Can two endless bills be multiplied? |
+| 4.7 | A floor that is paid by the slab | Oliver pays the first row and is not back for tea | The workshop |
+| Workshop | The kitchen of the mason | Books that hang over the table | A pen that has no ink for one instant |
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 4.1 | Oliver | Oliver first, who thinks that one more stone will do |
-| 4.2 | Alice | The mason, who thinks that a metre can cost too many stones |
-| 4.3 | Oliver | The shepherd, who thinks that a bill without an end has a total without an end |
-| 4.4 | Alice | Oliver, who sees that each line is smaller and signs. The tale ends with a loss |
-| 4.5 | Oliver | Alice, who wants to know the place before she says how near it is |
-| 4.6 | Alice | Everybody, who thinks that somebody has made a mistake |
-| 4.7 | Alice | Oliver, who multiplies line by line |
+## Decisions
 
-## New people
-
-- **Dolsemm**, the mason, a woman of about fifty with stone dust in her eyebrows. She does not say what she thinks of a wall. She pushes it. She says: "You say how wide, and I say how many." The name begins with D as the names of this land may, and it is a made-up word. A search of the web on 2026-12-29 found no book, film or game with this name.
-- **The shepherd** on the other bank. He has only his trade and no name. He speaks through a horn, because the river is loud, and he looks after the money chest of the valley as well as the sheep.
-- **The neighbour** of Dolsemm, a lime burner. Nobody sees him. One sees only his bill.
-- Out of the picture: the **master** of Dolsemm. He keeps bees now, and he writes each New Year and asks if the bridge is across.
-- **Edmund** of this land rents out boots by the half hour.
-
-## Things that must agree
-
-- Oliver loses on Monday and walks in the wheel of the crane for the whole week. He owes Edmund on Thursday and pays with work. When the chapter ends, he has no debt.
-- On Tuesday the pile of the master is taken down. The stone with "One more will do." lies on a sack beside the bridge, and Dolsemm says: "That one goes up last." It goes up in 4.6.
-- Nobody says the number 8,192 before the last scene of 4.7. On Monday Oliver writes it on a slip of paper, and the tale does not tell the number.
-- The number on a stake is the way to the source in metres. This is said for the first time in 4.1. The whole way from the station is 131,072 metres. Nobody asks in this chapter when they will arrive. That question belongs to Chapter 9.
-- The contract of 4.3 has only pluses, and it cannot change its mind. The bill of 4.6 is another sheet, for the years after.
-- The bill of 4.6: in each odd year $n$ the valley pays $100/n$ crowns for the mending, and in each even year $n$ the mason pays $100/n$ crowns for the grass that her goats eat. In the order of the years the total goes to 69.31. With two payments of the mason after each payment of the valley it goes to 34.66.
-- The table of 4.7: group $i$ comes at bell $i$ and has the size $1/2^i$, and it eats $1/2^j$ of its size at the bell $j$ after it. Both counts start at zero. The table comes back in 15.7.
-- The number 2.718 of lock two comes back in 4.4, and nobody explains it.
-- It is January. There is snow, and the river is the only one that is not frozen.
-- The silver key does nothing in this chapter.
+- The stones are two metres long, so the steps are $1,\frac12,\frac13,\dots$ metres. The pile hangs out by half of the harmonic sum if one measures in stones, as the plan of the volume says.
+- 4.6 shows that absolute convergence gives convergence with two separate purses for plus and minus. The handbook uses the Cauchy test. Both are correct.
+- 4.5 gives the number $\ln2$ and says that its reason comes later. 4.7 gives Mertens' theorem without a proof and says so.
