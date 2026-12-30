@@ -68,10 +68,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 1.2 | Who Can Be Undone | Ai quay lại được | On the table with twelve chairs some steps lead to each chair, and others see only a few of them |
 | 1.3 | The Question with No Answer or with Seven | Câu hỏi không có lời đáp, hoặc có bảy | Oliver looks for the one right day and finds either none or a whole row of them |
 | 1.4 | Two Small Dials, One Large One | Hai mặt số nhỏ, một mặt số lớn | Who knows the place on 3 and the place on 4 knows the place on 12. Four bells of 3, 4, 5 and 7 days give one day out of 420 |
-| 1.5 | No More Guests Than Chairs | Khách không nhiều hơn ghế | On a prime table a question of degree three has at most three answers. On eight chairs four guests come for two |
+| 1.5 | Two Plates for Four Guests | Hai chiếc đĩa cho bốn người khách | On a prime table a question of degree three has at most three answers. On eight chairs four guests come for two |
 | 1.6 | From Seven to Forty-Nine | Từ bảy lên bốn mươi chín | An answer that is right to the sevens is made right to the forty-nines, and then nothing can stop it |
 | 1.7 | Doubling Instead of Walking | Nhân đôi thay vì đi bộ | Oliver wants to multiply a thousand times. Alice squares nine times, multiplies by three five times, and is at tea before him |
-| 1.8 | The Chairs That Form a Club | Những chiếc ghế lập hội | The steps that can be undone stay among themselves., and a smaller club inside it always fits in without a gap |
+| 1.8 | The Chairs That Form a Club | Những chiếc ghế lập hội | The steps that can be undone stay among themselves, and a smaller club inside it always fits in without a gap |
 
 ### Chapter 2: The Dance around the Dial | Điệu nhảy quanh mặt số
 
