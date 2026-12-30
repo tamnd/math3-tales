@@ -1,232 +1,191 @@
 ---
 title: Đọc ngọn tháp từ trên xuống
+form: 2
+quote: "Mấy tầng trên tôi nhường cho những ai thích leo cầu thang."
+by: "Con chuột sau chân tường"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hai bánh răng mòn của bộ chuông nhạc ngày xưa có 67 và 29 răng. Oliver và Alice tìm ra điều đó nhờ hai dải đồng và những mẩu dư, và ngọn tháp của hai số ấy là 2, 3, 4, 2. Nhưng cái đĩa 67 lỗ đã cho ngọn đồi thứ tư mượn đến thứ Sáu. Hôm nay là thứ Ba, ngày 44, và sáu giờ chiều bộ chuông phải chơi một bài hát cho một em bé.
+Trong xưởng của bác Urradom có một con chuột thích ăn giấy, nhất là giấy có chép số. Con chuột này lại lười. Ngọn tháp của hai chiếc bánh răng cũ treo trên tường, từ trần xuống tận mặt đất, mà chuột thì không muốn trèo. Đêm đầu, chuột gặm con số dưới cùng. Đêm thứ hai, chuột gặm con số ngay trên đó, vì bây giờ số ấy ở dưới cùng, và đêm thứ ba lại thêm một số nữa.
+
+Đó là ngọn tháp $[2;3,4,2]$. Bánh lớn có $67$ răng, bánh nhỏ có $29$ răng. Nóc giữ phần nguyên của $\frac{67}{29}$, phần dư thì lật ngược để làm tầng dưới, cứ thế cho tới khi không còn dư. Sáng ngày thứ ba, trên tường chỉ còn mỗi cái nóc.
+
+Oliver thương tiếc mấy tầng dưới. Alice thì xem lại những gì còn sót sau mỗi đêm và thấy lần nào cũng vẫn là một ngọn tháp, có điều thấp hơn. Tháp thấp hơn thì cũng là một phân số. Bác Urradom xin xem hết các phân số ấy, vì hôm đó bác phải cắt bánh răng, mà bánh nhỏ thì rẻ.
+
+Tháp mất mấy tầng dưới thì còn đáng giá bao nhiêu?
+
+## Phần chuột chừa lại
+
+Sáng ngày thứ hai, trên giấy còn $[2;3]$, tức là $2+\frac13=\frac73$. Hai bánh $7$ răng và $3$ răng cho tỉ số gần đúng như cặp bánh cũ, dù bánh $3$ răng thì khó gọi là bánh răng. Dưới đây là các buổi sáng, buổi muộn nhất xếp trước. Hàng cuối là ngọn tháp lúc chưa ai gặm.
+
+| Còn lại | Phân số | Viết thập phân | Cách $\frac{67}{29}$ |
+|---|---:|---:|---:|
+| $[2]$ | $\frac21$ | $2$ | $0{,}31034$ |
+| $[2;3]$ | $\frac73$ | $2{,}33333$ | $0{,}02299$ |
+| $[2;3,4]$ | $\frac{30}{13}$ | $2{,}30769$ | $0{,}00265$ |
+| $[2;3,4,2]$ | $\frac{67}{29}$ | $2{,}31034$ | $0$ |
+
+Gần như toàn bộ giá trị nằm ở các tầng trên. Mất tầng cuối, phân số chỉ xê dịch chưa đến ba phần nghìn, mà với hai bánh $30$ và $13$ răng, số răng phải cắt giảm đi hơn một nửa. Các phân số lấy từ những tầng trên của một ngọn tháp gọi là **giản phân** của số ấy. Chữ "giản" ở đây nghĩa là gọn: đó là những phân số gọn hơn, đứng thay cho cả ngọn tháp, và tháp càng dài thêm thì chúng càng về gần số ấy. Giản phân dừng ở tầng $n$ viết là $\frac{p_n}{q_n}$, và nóc là tầng $0$. Ở đây $\frac{p_0}{q_0}=\frac21$, $\frac{p_1}{q_1}=\frac73$ và $\frac{p_2}{q_2}=\frac{30}{13}$.
+
+![Hình 1. Bốn ngọn tháp. Chuột gặm từ dưới lên, và ngọn tháp thấp hơn cũng là một phân số.](figs/01-vi.svg)
+
+![Hình 2. Khoảng cách tới tỉ số đúng 67/29. Thanh của 30/13 ngắn đến nỗi trông như một nét kẻ, còn 67/29 thì không có thanh nào.](figs/02-vi.svg)
+
+Hãy nhìn cột thứ ba. Giản phân thứ nhất nhỏ quá, giản phân thứ hai lớn quá, giản phân thứ ba lại nhỏ quá. Lát nữa ta sẽ thấy vì sao phải như thế.
+
+## Một quy tắc không cần xuống tầng hầm
+
+Muốn tính một ngọn tháp, ta bắt đầu từ tầng dưới cùng rồi leo lên. Nếu sau đó có người treo thêm một tầng ở dưới, ta phải tính lại hết từ tầng hầm mới. Oliver đã làm vậy bốn lần, và cậu hết giận con chuột.
+
+Có một cách nhanh hơn, đi từ trên xuống dưới như chính ngọn tháp. Viết các tầng thành một hàng. Muốn có tử số tiếp theo, tức là số trên gạch ngang, lấy số ở tầng mới nhân với tử số vừa có, rồi cộng với tử số trước đó. Mẫu số, tức là số dưới gạch ngang, cũng làm y như vậy.
+
+| Tầng | | | $2$ | $3$ | $4$ | $2$ |
+|---|---:|---:|---:|---:|---:|---:|
+| $p$ | $0$ | $1$ | $2$ | $7$ | $30$ | $67$ |
+| $q$ | $1$ | $0$ | $1$ | $3$ | $13$ | $29$ |
+
+Tới tầng mang số $4$, quy tắc cho $4\cdot7+2=30$ ở trên và $4\cdot3+1=13$ ở dưới. Tới tầng cuối mang số $2$, quy tắc cho $2\cdot30+7=67$ và $2\cdot13+3=29$. Hai cột bên trái, $0,1$ và $1,0$, được đặt sẵn để lúc đầu quy tắc có chỗ mà bám. Nhờ hai cột ấy, tầng nóc tính ra đúng: $2\cdot1+0=2$ và $2\cdot0+1=1$.
+
+![Hình 3. Cách dùng quy tắc: số ở tầng mới nhân với số vừa có, cộng với số trước đó.](figs/03-vi.svg)
+
+## Vì sao quy tắc đúng
+
+Khoét một lỗ trong ngọn tháp. Hai tầng trên để nguyên, còn bên dưới chỉ treo một số duy nhất, gọi là $t$, thay cho tất cả những gì ở phía dưới:
+
+$$2+\frac{1}{\displaystyle 3+\frac{1}{t}}$$
+
+Tính làm hai bước. Trước hết $3+\frac1t=\frac{3t+1}{t}$. Lật ngược lại, được $\frac{t}{3t+1}$. Sau đó
+
+$$2+\frac{t}{3t+1}=\frac{2(3t+1)+t}{3t+1}=\frac{7t+2}{3t+1}.$$
+
+Hãy nhìn những con số vừa hiện ra. $7$ và $3$ là giản phân vừa có, còn $2$ và $1$ là giản phân trước đó. Các tầng trên chẳng biết gì về $t$, vậy mà đã dặn sẵn phải làm gì với $t$: nhân với số vừa có, cộng với số trước đó.
+
+Bây giờ lấp cái lỗ lại. Nếu $t$ là $4$, ta được $\frac{7\cdot4+2}{3\cdot4+1}=\frac{30}{13}$, đúng như quy tắc. Nếu dưới số $4$ còn treo số $2$ thì $t$ là $4+\frac12=\frac92$, và cũng công thức ấy cho $\frac{67}{29}$, tức là cả ngọn tháp.
+
+Bước tiếp theo cũng thế. Dời cái lỗ xuống một tầng, nghĩa là chỗ trước đây ghi $4$ thì nay ghi $4+\frac1t$. Nhân ra, rồi nhân cả tử lẫn mẫu với $t$:
+
+$$\frac{7\left(4+\frac1t\right)+2}{3\left(4+\frac1t\right)+1}=\frac{30+\frac7t}{13+\frac3t}=\frac{30t+7}{13t+3}.$$
+
+Lại là tử và mẫu của giản phân vừa có, $30$ và $13$, nhân với $t$, rồi cộng với tử và mẫu của giản phân trước đó, $7$ và $3$. Bước này không hề dựa vào chuyện các tầng mang số $2$, $3$ và $4$. Đổi sang các tầng khác thì con số đổi, còn bước tính giữ nguyên, nên quy tắc đúng ở mọi tầng của mọi ngọn tháp.
+
+![Hình 4. Ngọn tháp có một cái lỗ. Tất cả những gì treo dưới số 3 gộp thành một số t.](figs/04-vi.svg)
+
+::: {.verse}
+**Con chuột và ngọn tháp**
+
+| Đêm đầu chuột gặm tầng hầm,
+| Đêm sau nằm đó gặm thầm tầng trên.
+| Oliver khóc liên miên,
+| Tháp cười: "Tôi vẫn còn nguyên mái nhà.
+| Mất tầng cuối chẳng xót xa,
+| Nghìn phần lệch độ chưa qua ba phần."
 :::
 
-"Sáu mươi sáu," bà Urradom nói. "Đĩa sáu mươi sáu thì bà có. Mà cái bánh nhỏ hai mươi chín răng thì xong rồi. Sáu mươi sáu với sáu mươi bảy có khác gì nhau mấy đâu."
+## Hai giản phân cạnh nhau chỉ lệch một răng
 
-Đêm qua bà ngủ không ngon. Nhìn cái kính lúp là biết, vì nó nằm tít sau gáy.
+Lấy hai giản phân cạnh nhau, chẳng hạn $\frac{7}{3}$ và $\frac{30}{13}$, rồi nhân chéo: $30\cdot3=90$ và $7\cdot13=91$. Hai tích hơn kém nhau $1$. Với cặp kế tiếp cũng thế, $67\cdot13=871$ và $30\cdot29=870$. Cặp đầu tiên cũng vậy, $7\cdot1=7$ và $2\cdot3=6$.
 
-"Như thế thì đúng được bao lâu ạ?" Alice hỏi.
+| Hai giản phân cạnh nhau | Nhân chéo | Hiệu |
+|---|---|---:|
+| $\frac21$ và $\frac73$ | $7\cdot1-2\cdot3$ | $+1$ |
+| $\frac73$ và $\frac{30}{13}$ | $30\cdot3-7\cdot13$ | $-1$ |
+| $\frac{30}{13}$ và $\frac{67}{29}$ | $67\cdot13-30\cdot29$ | $+1$ |
 
-Bánh to của bộ chuông mỗi giờ quay một vòng. Alice cầm bút chì, thay sáu mươi bảy răng bằng sáu mươi sáu. Mỗi giờ thiếu một răng, sau hai mươi chín giờ thiếu hai mươi chín răng, tức là trọn một vòng bánh nhỏ. Đến sáu giờ chiều thứ Sáu, bộ chuông sẽ chậm hơn một tiếng.
+Điều này do quy tắc mà ra. Viết $30$ thành $4\cdot7+2$ và $13$ thành $4\cdot3+1$. Khi đó
 
-"Bảy giờ ở đây nhà nào cũng dọn cơm rồi," cậu học việc nói. "Còn ai nghe hát nữa."
+$$30\cdot3-7\cdot13=(4\cdot7+2)\cdot3-7\cdot(4\cdot3+1).$$
 
-"Vậy thì một khắc," bà Urradom nói. "Không hơn. Từ giờ đến thứ Sáu, một khắc thì bà chịu được. Và bà muốn bánh nhỏ, răng dày. Một trăm cái răng thì trước sáu giờ bà cắt không kịp, mà bà còn phải uống cà phê nữa."
+Phần $4\cdot7\cdot3$ có ở cả hai bên nên mất đi. Còn lại $2\cdot3-7\cdot1$, chính là hiệu của cặp trước, nhưng đổi dấu. Số $4$ biến mất hẳn. Các tầng mang số gì cũng được, hiệu của mỗi cặp chỉ là hiệu của cặp trước đổi dấu. Lúc đầu là $1$ thì về sau chỉ có thể là $1$ hoặc $-1$.
 
-Thế là cả nhà đi tìm hai số nhỏ gần giống như 67 và 29. Tờ giấy vẽ ngọn tháp vẫn nằm trên bàn thợ.
+Chuyện nhỏ ấy kéo theo ba điều.
 
-## Không xuống tận hầm
+*Hai giản phân cạnh nhau ở rất gần nhau.* Muốn trừ hai phân số, ta đưa về cùng mẫu số, và hai tích nhân chéo hiện ra trên gạch ngang:
 
-$$\frac{67}{29}=2+\dfrac{1}{3+\dfrac{1}{4+\dfrac{1}{2}}}$$
+$$\frac73-\frac{30}{13}=\frac{7\cdot13-30\cdot3}{3\cdot13}=\frac{1}{39}.$$
 
-"Cái ở dưới cùng to cỡ nào ạ?" cậu học việc hỏi. Cằm cậu tì lên mặt bàn, nên mắt cậu ngang đúng tầng cuối.
+Cặp kế tiếp cách nhau $\frac1{13\cdot29}=\frac1{377}$. Hai phân số khác nhau với các mẫu số ấy không thể gần nhau hơn được nữa, vì trên gạch ngang là một số nguyên khác $0$. Mẫu số lớn dần nên bước đi ngắn dần. Và vì dấu đổi sau mỗi bước, dãy giản phân đi lên, đi xuống, rồi lại đi lên.
 
-"Bé tí," Oliver nói. "Nó là một ít của một ít của một ít."
+*Giản phân không rút gọn được.* Nếu một số nguyên là ước của cả $30$ và $13$ thì cũng là ước của $30\cdot3-7\cdot13$, tức là của $-1$. Chỉ có $1$ làm được việc ấy. Vậy tử số và mẫu số lúc nào cũng **nguyên tố cùng nhau**, nghĩa là ước chung duy nhất của chúng là $1$.
 
-"Thế thì em chẳng xuống đấy làm gì," cậu học việc nói. "Chỉ lấy một thứ bé tí thì em không bao giờ xuống hầm."
+*Có một phương trình chưa giải đã có nghiệm.* Bác Urradom lắp hai bánh vào nhau rồi quay bánh lớn, mỗi lần quay đúng trọn vòng. Sau mấy vòng thì bánh nhỏ đứng nhích lên đúng một răng so với lúc đầu? Sau $x$ vòng của bánh lớn, đã có $67x$ răng đi qua. Bánh nhỏ quay được $y$ vòng và thêm một răng, nếu $67x=29y+1$. Câu trả lời nằm sẵn ở hai cột cuối của bảng: $x=13$ và $y=30$.
 
-Giáo sư đặt tách trà xuống. "Cháu nói lại xem nào," ông bảo. Nhưng cậu học việc đã đỏ mặt, và suốt buổi sáng ấy cậu không nói thêm câu nào.
+![Hình 5. Bánh lớn quay 13 vòng thì 871 răng đi qua. Đó là 30 vòng của bánh nhỏ và thêm một răng.](figs/05-vi.svg)
 
-Họ cắt ngọn tháp. Nếu ở luôn dưới mái thì chỉ còn số 2. Đó là cặp hai chọi một của cậu học việc, và ai cũng biết chuyện ấy đã kết thúc ra sao. Thêm một tầng nữa thì được
+Còn nhiều nghiệm khác, chỉ cần cộng thêm những lượt quay trọn. Bánh lớn quay thêm $29$ vòng, bánh nhỏ quay thêm $67$ vòng thì mọi thứ về đúng chỗ cũ. Do đó $(42,97)$ cũng là nghiệm, $(71,164)$ cũng thế.
 
-$$2+\frac13=\frac73$$
+Có một điều kiện không bỏ được: hai số răng phải nguyên tố cùng nhau. Với $134$ và $58$ răng, hai số đều chẵn, số răng đi qua lúc nào cũng chẵn, nên quay bao nhiêu vòng cũng không thừa ra đúng một răng.
 
-"Bảy răng và ba răng," bà Urradom nói. "Bà vừa uống cà phê vừa cắt cũng xong." Bà uống một ngụm. "Sai bao nhiêu?"
+## Con đường đã đi
 
-Oliver tính. Đến thứ Sáu, bộ chuông sẽ sớm bốn mươi ba phút.
+![Hình 6. Từ con chuột đến một phương trình không cần mò.](figs/06-vi.svg)
 
-"Thêm một tầng nữa," bà Urradom nói.
+Các tầng trên quyết định gần hết, tầng dưới chỉ sửa lại, và càng xuống thấp chỗ phải sửa càng nhỏ. Có hai giản phân liền nhau rồi thì làm được giản phân kế tiếp.
 
-![Hình 1. Vẫn một ngọn tháp, vẽ bốn lần, mỗi lần xuống thêm một tầng. Dưới chân là phân số tính ra được.](figs/1-floors.svg)
+::: {.verse}
+**Quy tắc**
 
-## Oliver leo cầu thang
-
-Khổ nỗi, tính một ngọn tháp thì phải bắt đầu từ dưới. Oliver bắt đầu từ số 4, lấy một phần tư, cộng vào số 3, lật ngược lại rồi cộng vào số 2.
-
-$$\begin{aligned}3+\frac14&=\frac{13}4\\2+\frac4{13}&=\frac{30}{13}\end{aligned}$$
-
-"Ba mươi và mười ba," cậu nói, và lau trán.
-
-"Còn thêm một tầng nữa?" bà Urradom hỏi. "Hỏi cho biết thôi."
-
-"Thế thì cháu phải làm lại từ đầu," Oliver nói. "Bây giờ đáy tháp ở chỗ khác rồi."
-
-Cậu tẩy hết. Cục tẩy chạy qua chạy lại, con mèo hắt hơi. Cậu bắt đầu từ số 2, lấy một nửa, cộng vào số 4, lật ngược lại. Đây là lần thứ ba, và lần nào cậu cũng phải khuân tất cả từ dưới đáy lên.
-
-"Nếu tháp có hai mươi tầng thì sao ạ?" cậu học việc hỏi. Cậu đã hết ngượng.
-
-Oliver không trả lời. Cậu gọt bút chì, dù bút đang nhọn.
-
-Alice thì chẳng nhìn bút chì. Cô nhìn tờ giấy bên cạnh, nơi các phân số đã tính xong đứng thành hàng, theo đúng thứ tự Oliver hô lên. Trên đầu mỗi phân số cô ghi tầng vừa thêm vào.
-
-| Tầng mới | 2 | 3 | 4 |
-|---|---|---|---|
-| Bánh to | 2 | 7 | 30 |
-| Bánh nhỏ | 1 | 3 | 13 |
-
-"Anh Oliver," cô nói chậm rãi, "em nghĩ anh chẳng cần xuống dưới ấy đâu."
-
-Bạn hãy tự nhìn cái bảng trước khi đọc tiếp. Cột cuối có 30 và 13. Từ số 4 và những số đứng bên trái, bạn có làm ra được chúng mà không cần một phân số nào không? Nếu được, thì cột sau, dưới tầng 2, sẽ là số gì?
-
-## Bốn lần cái cuối
-
-"Bốn lần bảy là hai mươi tám," Alice nói. "Thêm hai là ba mươi. Mà số hai có sẵn kìa! Ngay trước số bảy."
-
-"Tình cờ thôi," Oliver nói.
-
-"Thế thì hàng dưới. Bốn lần ba là mười hai. Thêm một là mười ba. Số một cũng có sẵn." Cô nói mỗi lúc một nhanh. "Bốn lần cái cuối, cộng cái trước nó. Trên thế, dưới cũng thế. Tiếp theo là tầng hai. Vậy hai lần ba mươi là sáu mươi, thêm bảy là sáu mươi bảy. Còn hai lần mười ba thêm ba là..."
-
-"Hai mươi chín," cậu học việc nói, mắt nhìn cái bánh nhỏ sáng loáng trên bàn.
-
-Chẳng ai xuống hầm cả. Vậy mà đúng, đúng đến chiếc răng cuối cùng.
-
-![Hình 2. Lấy tầng nhân với số cuối, rồi cộng số trước nó. 4 lần 7 thêm 2 là 30, và 4 lần 3 thêm 1 là 13.](figs/2-machine.svg)
-
-"Được việc rồi," bà Urradom nói. "Tốt. Bà lấy cách này."
-
-"Cháu thì chưa," Oliver nói. Cậu gài bút chì sau tai, và hai tai cậu đỏ ửng. "Cháu đã leo cái cầu thang ấy ba lần. Cháu muốn biết *vì sao* cháu không cần leo."
-
-Đòi thế là phải. Một lúc lâu chỉ nghe tiếng bốn trăm bánh răng.
-
-"Khi có thêm tầng 4 thì anh đã làm gì?" Alice hỏi. "Trước đó dưới cùng là số 3. Rồi sao?"
-
-"Rồi nó không còn là 3 nữa. Nó là 3 và một phần tư."
-
-"Còn những chỗ khác?"
-
-"Những chỗ khác vẫn y nguyên." Oliver rút bút chì từ sau tai ra. "Vẫn là ngọn tháp ấy. Chỉ có dưới cùng là ba và một phần tư chứ không phải ba. Vậy anh lấy số bảy, chỗ nào trong nó có số 3 thì anh thay bằng ba và một phần tư. Bảy là ba lần hai thêm một. Thế thì bây giờ là ba và một phần tư lần hai, thêm một."
-
-"Bảy rưỡi," Alice nói.
-
-"Còn hàng dưới chỉ có số 3 thôi. Vậy là ba và một phần tư. Bảy răng rưỡi với ba răng và một phần tư."
-
-"Bà không cắt phần tư răng," bà Urradom nói.
-
-"Thì cả hai cùng gấp lên bốn!" Oliver reo. "Thành ba mươi và mười ba! Bốn lần bảy là cái có từ trước, còn hai răng thêm là từ cái một phần tư mà ra. Bốn lần một phần tư của hai là hai."
-
-Cậu ngồi phịch xuống cái xô. Trông cậu như người vừa vác than leo bốn tầng lầu rồi mới thấy cái thang máy.
-
-## Một chiếc răng
-
-"Thế bây giờ chậm bao nhiêu?" bà Urradom hỏi. Tay bà đã cầm sẵn cái đĩa ba mươi lỗ.
-
-Muốn so hai cặp bánh răng thì cho chúng chạy cùng một thời gian. Oliver cho bánh to quay hai mươi chín vòng. Nếu nó có ba mươi răng thì 870 răng đi qua. Nhưng cũng trong thời gian ấy, bánh nhỏ đáng lẽ phải quay sáu mươi bảy vòng, mà nó mười ba răng thì phải là 871.
-
-$$\begin{aligned}29\cdot30&=870\\67\cdot13&=871\end{aligned}$$
-
-"Một," Alice nói. "Đúng một cái răng!"
-
-"Trong hai mươi chín giờ," Oliver nói. "Đến thứ Sáu là hai răng rưỡi. Tức là năm phút."
-
-"Năm phút," bà Urradom nói, như người khác nói "dâu tây".
-
-Oliver làm y như thế với cặp đứng trước: ba mươi và mười ba, so với bảy và ba. Ba mươi lần ba là chín mươi, bảy lần mười ba là chín mươi mốt. Một. Cậu so bảy và ba với hai và một. Sáu và bảy. Lại một.
-
-"Lúc nào chúng cũng lệch nhau một răng ạ?" Alice hỏi.
-
-"Hàng xóm với nhau thì thế," Oliver nói. Và lần này chính cậu là người nói chậm rãi.
-
-![Hình 3. Đến chiều thứ Sáu: 66 và 29 răng thì chậm hơn một tiếng, 7 và 3 răng thì sớm bốn mươi ba phút, 30 và 13 răng chỉ chậm năm phút.](figs/3-late.svg)
-
-::: {.play #cellar-stairs}
-![](figs/play-still.svg)
-
-**Khỏi cần xuống hầm.** Chọn các tầng của một ngọn tháp rồi xem hai hàng số lớn dần. Sau đó thử tìm hai cột hàng xóm lệch nhau hơn một răng. Trên giấy: viết các tầng thành một hàng, đặt trước chúng số 1 và số 0 để lấy đà, rồi cứ lấy tầng nhân với số cuối, cộng số trước nó.
+| Lấy số tầng mới tới
+| Nhân với số vừa rồi,
+| Cộng số trước đó nữa,
+| Trên, dưới như nhau thôi.
+|
+| Đem nhân chéo hai bạn
+| Đứng kề bên trước sau,
+| Hơn kém nhau đúng một,
+| Cặp cuối như cặp đầu.
+|
+| Riêng dấu thì cứ đổi,
+| Trừ xong lại cộng liền:
+| Vừa mới hụt một chút
+| Đã nhích quá lên trên.
 :::
+
+Đêm thứ tư, chuột gặm nốt cái nóc rồi ngủ liền hai ngày. Bác Urradom treo một dải giấy mới cho một con số mà khách vừa mang tới. Bác viết mãi, viết mãi. Giấy đã chạm đất từ lâu, bò ngang qua xưởng, chui ra ngoài cửa, mà bác vẫn còn viết. Nếu tháp không có tầng cuối thì chuột biết bắt đầu từ đâu?
 
 ## Bí mật toán học
 
-Cắt ngọn tháp $[a_0;a_1,a_2,\dots]$ ngay sau tầng số $n$ thì được một phân số $\frac{p_n}{q_n}$. Nó gọi là **giản phân** thứ $n$. Luật của Alice làm ra chúng lần lượt, không phải xuống một bậc thang nào:
+> **Giản phân.** Với liên phân số $[a_0;a_1,a_2,\dots]$, đặt
+>
+> $$\begin{gathered}p_{-2}=0,\quad p_{-1}=1,\quad q_{-2}=1,\quad q_{-1}=0,\\p_n=a_np_{n-1}+p_{n-2},\qquad q_n=a_nq_{n-1}+q_{n-2}.\end{gathered}$$
+>
+> **Định lý 1.** Khi đó $[a_0;a_1,\dots,a_n]=\dfrac{p_n}{q_n}$. Tổng quát hơn, với mọi $t>0$,
+>
+> $$[a_0;a_1,\dots,a_{n-1},t]=\frac{t\,p_{n-1}+p_{n-2}}{t\,q_{n-1}+q_{n-2}}.$$
+>
+> **Định lý 2.** Với $n\ge0$ ta có $p_nq_{n-1}-p_{n-1}q_n=(-1)^{n-1}$. Do đó $\gcd(p_n,q_n)=1$, và với $n\ge1$
+>
+> $$\frac{p_n}{q_n}-\frac{p_{n-1}}{q_{n-1}}=\frac{(-1)^{n-1}}{q_nq_{n-1}}.$$
+>
+> **Ứng dụng.** Nếu $a$ và $b$ là hai số dương nguyên tố cùng nhau, và $\frac ab$ là giản phân cuối cùng $\frac{p_n}{q_n}$, thì $x=(-1)^{n-1}q_{n-1}$, $y=(-1)^{n-1}p_{n-1}$ là một nghiệm của $ax-by=1$. Mọi nghiệm có dạng $x+bm$, $y+am$ với $m$ là số nguyên.
 
-$$\begin{aligned}p_n&=a_n\,p_{n-1}+p_{n-2}\\q_n&=a_n\,q_{n-1}+q_{n-2}\end{aligned}$$
+Số nhỏ ở chân chữ cái cho biết đang ở tầng nào. Hai chỗ $-1$ và $-2$ là hai cột bên trái của bảng. Ký hiệu $(-1)^{n-1}$ bằng $1$ khi $n$ lẻ và bằng $-1$ khi $n$ chẵn. Trong Định lý 1, $t$ là số nằm trong lỗ, không nhất thiết là số nguyên. Nếu nghiệm có $x$ âm, cộng thêm vài lượt quay trọn là được nghiệm dương.
 
-Để luật dùng được cả cho những tầng đầu, người ta đặt trước bảng hai cột, một cột 1 trên 0 và một cột 0 trên 1. Chúng không phải bánh răng. Chúng chỉ là cái thềm để cầu thang bắt đầu.
+## Sổ tay của Alice
 
-| Tầng | | | 2 | 3 | 4 | 2 |
-|---|---|---|---|---|---|---|
-| $p$ | 0 | 1 | 2 | 7 | 30 | 67 |
-| $q$ | 1 | 0 | 1 | 3 | 13 | 29 |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Giản phân | Phần tháp phía trên vết gặm của chuột | Có một phân số nhỏ hơn mà gần đúng |
+| Quy tắc | Số ở tầng mới nhân số vừa có, cộng số trước đó | Tính tiếp mà không phải làm lại từ đầu |
+| Số trong lỗ | Cả phần dưới gộp thành một số $t$ | Thấy vì sao quy tắc đúng |
+| Hiệu nhân chéo | Hai bánh răng chỉ lệch nhau một răng | Biết hai giản phân cạnh nhau gần nhau thế nào |
+| Nguyên tố cùng nhau | Ước của cả hai thì phải là ước của $1$ | Giản phân không rút gọn được |
+| $ax-by=1$ | Quay $13$ vòng, thừa một răng | Tìm nghiệm mà không phải mò |
 
-Vì sao lúc nào cũng đúng? Khi thêm tầng $a_{n+1}$, tầng cuối $a_n$ biến thành $a_n+\frac1{a_{n+1}}$, còn mọi thứ khác trong tháp đứng yên. Ta đặt số ấy vào luật rồi nhân cả trên lẫn dưới với $a_{n+1}$. Thế là hiện ra đúng luật cho tầng tiếp theo. Đó là việc Oliver đã làm với ba và một phần tư.
+## Thử nghĩ xem
 
-Chiếc răng bị lệch cũng có luật. Lấy hai giản phân hàng xóm nhân chéo thì lúc nào cũng được
+1. Lập bảng cho ngọn tháp $[2;3,1,4]$. Hai số nguyên nào thỏa mãn $43x-19y=1$?
+2. Trên giấy còn $[2;3,4,\,?]$. Chuột đã gặm số cuối, nhưng ta biết số ấy ít nhất là $1$. Số ban đầu nằm giữa hai phân số nào?
+3. Trong các ngọn tháp sáu tầng, ngọn nào có mẫu số nhỏ nhất? Các mẫu số của ngọn ấy lớn lên thế nào?
 
-$$p_n\,q_{n-1}-p_{n-1}\,q_n=\pm1$$
-
-và cứ xuống một tầng thì dấu lại đổi. Bởi vì khi ta thay $p_n$ và $q_n$ bằng luật ở trên, những phần có $a_n$ triệt tiêu nhau. Còn lại đúng hiệu ấy ở tầng trên, nhưng ngược dấu. Trên đỉnh nó là 1, vậy ở đâu nó cũng là 1 hoặc $-1$. Từ đó suy ra hai điều. Hai hàng xóm chỉ cách nhau $\frac1{q_nq_{n-1}}$. Và không giản phân nào rút gọn được nữa, vì ước chung của $p_n$ và $q_n$ cũng phải là ước của 1.
-
-## Thử tại nhà: ngọn tháp toàn số một
-
-Hãy viết một ngọn tháp chỉ gồm số một, bao nhiêu tầng tùy bạn, rồi tính từ trên xuống. Luật khi ấy là: một lần số cuối, cộng số trước nó. Bạn được 1, 2, 3, 5, 8, 13, 21, và có thể bạn đã quen chúng. Bây giờ lấy giấy kẻ ô, vẽ một hình chữ nhật 13 nhân 8 ô. Cắt đi hình vuông lớn nhất, rồi lại hình vuông lớn nhất của phần dư, cứ thế. Mỗi cỡ hình vuông vừa mấy lần? So với các tầng, và nhớ nhìn chỗ cuối cùng. Hình vuông cuối vừa hai lần. Truyện 7.1 có nói vì sao một tầng 2 cũng bằng hai tầng 1 và 1.
-
-## Câu đố
-
-1. Kim mặt trăng trên đồng hồ có ngọn tháp $[12;2,1,2,2]$. Hãy tìm các phân số của nó từ trên xuống. Phân số cuối cho biết bao nhiêu năm thì có bao nhiêu lần trăng tròn.
-2. Có người bảo $\frac{45}{16}$ và $\frac{20}7$ là hàng xóm trong cùng một ngọn tháp. Làm sao thấy ngay là sai?
-3. Hai phân số cuối của một ngọn tháp là $\frac{14}5$ và $\frac{45}{16}$. Tầng cuối là số mấy, và trước $\frac{14}5$ là phân số nào?
-
-::: answers
-**1.** $\frac{12}1,\frac{25}2,\frac{37}3,\frac{99}8,\frac{235}{19}$. Trong 19 năm có 235 lần trăng tròn, gần như chính xác. **2.** Nhân chéo: $45\cdot7=315$ và $20\cdot16=320$. Chúng lệch nhau 5, mà hàng xóm thì chỉ lệch nhau 1. **3.** 45 là ba lần 14 thêm 3, và 16 là ba lần 5 thêm 1. Vậy tầng ấy là 3, và đứng trước là $\frac31$. Cả ngọn tháp là $[2;1,4,3]$.
+::: {.answers}
+**Lời giải.** 1. Các tử số là $2,7,9,43$, các mẫu số là $1,3,4,19$. Hai cột cuối cho $43\cdot4-9\cdot19=172-171=1$, nên $x=4$ và $y=9$. 2. Số $t$ trong lỗ ít nhất là $1$, và số ban đầu là $\frac{30t+7}{13t+3}$. Với $t=1$ ta được $\frac{37}{16}$, còn khi $t$ rất lớn thì số ấy gần $\frac{30}{13}$ bao nhiêu cũng được. Vậy số ban đầu lớn hơn $\frac{30}{13}$ và không vượt quá $\frac{37}{16}$. 3. Ngọn tháp có mọi tầng dưới nóc đều là $1$. Khi đó mỗi mẫu số bằng tổng của hai mẫu số trước: $1,1,2,3,5,8$. Đó là các số Fibonacci.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trục của bộ chuông gắn chặt vào tường. Vì thế hai bánh 30 và 13 răng chỉ lắp vừa nếu răng của chúng rộng hơn gấp đôi răng cũ. May là bà Urradom vốn muốn răng dày. Ngoài ra còn một cặp tốt hơn mà bà vẫn cắt được, là 97 và 42. Cặp ấy không có được bằng cách cắt ngọn tháp, và nó có tới 139 răng. Khi bánh răng không được quá to thì thế nào là "tốt hơn"? Đó là một câu hỏi riêng, và thứ Năm nó sẽ tới.
+**Cái cây của người thợ đồng hồ.** Ai làm đồng hồ cũng muốn bánh ít răng mà tỉ số tốt. Năm 1858, nhà toán học Đức Moriz Stern tìm ra một cái cây trên đó mọc đủ mọi phân số dương, mỗi phân số đúng một lần. Hai năm sau, người thợ đồng hồ Pháp Achille Brocot cũng tìm ra cái cây ấy, độc lập với Stern. Trên cây, một phân số mới được làm từ hai phân số cũ: tử cộng tử, mẫu cộng mẫu. Nếu làm thế với $\frac21$ và $\frac73$ trong truyện, rồi cứ cộng thêm $\frac73$, bạn được $\frac94$, $\frac{16}7$, $\frac{23}{10}$ và $\frac{30}{13}$. Sau bốn bước bạn đứng ở giản phân kế tiếp, và $4$ là con số của tầng ấy.
 
-## Trên bến tàu
+*Nguồn: Alexander Bogomolny, "Stern-Brocot Tree", Cut the Knot.*
 
-Sáu giờ, quả chuông thứ nhất kêu, rồi đến quả thứ sáu. Sau đó im lặng, và mọi người trên ngọn đồi thứ bảy ngẩng đầu lên. Trong tháp có cái gì hắng giọng. Rồi bộ chuông chơi nhạc, chơi trọn cả bài từ đầu đến cuối, và không một lần nào ngã xuống cầu thang.
+**Một phân số cho căn bậc bốn của 2.** Năm 1711, Isaac Newton và Roger Cotes, người chuẩn bị bản in lần thứ hai cho cuốn sách lớn của Newton, tranh luận về nước chảy ra từ một cái lỗ. Hai ông cần đến số mà lũy thừa bậc bốn bằng $2$. Newton đưa ra $\frac65$, $\frac{13}{11}$ và $\frac{25}{21}$, còn Cotes đưa ra $\frac{44}{37}$. Ngọn tháp của số này bắt đầu bằng $[1;5,3,1,1]$, và các giản phân là $1$, $\frac65$, $\frac{19}{16}$, $\frac{25}{21}$, $\frac{44}{37}$. Như vậy $\frac{13}{11}$ của Newton không nằm trong số đó: phân số ấy là $[1;5,2]$, tức là mang số $2$ ở chỗ ngọn tháp mang số $3$. Cotes có một phương pháp tìm giản phân, và có tác giả cho rằng $\frac{44}{37}$ ra đời từ cách ấy.
 
-Em bé ngủ suốt. Bà của em thì không. Bà đứng trước đồng hồ, tay ôm bọc tã, ngắm hai người bằng đồng đi quanh mặt số. Một người tên là Ngày, đi trên vòng nhỏ. Người kia tên là Đêm, đi trên vòng to.
-
-![Hình 4. Trước đồng hồ, chiều tối thứ Ba. Ngày đi trên vòng nhỏ, Đêm đi trên vòng to.](figs/4-evening.svg)
-
-"Mẹ tôi đã thấy họ đứng cạnh nhau," bà cụ nói. "Cả hai cùng ở trên cao, đúng vạch giữa trưa, hôm đồng hồ bắt đầu chạy. Mẹ kể mãi. Bao giờ thì họ lại gặp nhau nhỉ?"
-
-"Dễ thôi ạ," Oliver nói. "Chỉ cần đúng hai con số."
-
-Bà Urradom ngẩng nhìn hai người đồng. Bà kéo kính lúp từ sau gáy lên trán, và không nói gì.
-
-::: verse
-| Từ hầm, tôi xách đèn lên,
-| ba lần leo dốc, mồ hôi ướt đầm.
-| Có người đứng ngắm lặng thầm,
-| bảo: hai bậc cuối đủ cầm lên thôi.
-| Bậc sau nhân số tầng rồi,
-| cộng thêm bậc trước, thế rồi bước lên.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Giá như ông còn sống**
-
-"Giá như ông ấy còn sống, có lẽ chúng ta đã biết được điều gì đó." Isaac Newton nói câu ấy về Roger Cotes, người đã giúp ông làm bản in thứ hai của bộ *Principia*. Cotes mất năm 1716, lúc 33 tuổi. Khi còn sống ông chỉ in một bài, bài *Logometria* năm 1714. Trong đó ông chỉ cách tìm phân số tốt cho một số, bằng các giản phân của phân số liên tục. Năm 1711, ông và Newton viết thư cho nhau về căn bậc bốn của 2. Newton dùng $\frac65$, $\frac{13}{11}$ và $\frac{25}{21}$. Cotes có $\frac{44}{37}$, và nó sai chưa đến 0,00002.
-
-*Nguồn: MacTutor History of Mathematics, "Roger Cotes".*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Cái cây của người thợ đồng hồ**
-
-Từ $\frac ab$ và $\frac cd$ có thể làm ra một phân số mới, $\frac{a+c}{b+d}$. Nó luôn nằm giữa hai phân số kia. Bắt đầu với $\frac01$ và $\frac10$ rồi cứ làm thế mãi thì mọc lên một cái cây, trên đó mỗi phân số dương treo đúng một lần, ở dạng tối giản. Hai người tìm ra cái cây mà không biết đến nhau: nhà toán học Đức Moriz Stern năm 1858 và người thợ đồng hồ Pháp Achille Brocot năm 1860. Luật của Alice đi dạo trong cái cây ấy, và các tầng cho biết phải bước mấy bước cùng một phía trước khi rẽ.
-
-*Nguồn: A. Bogomolny, "Cây Stern-Brocot. Mở đầu", trên Cut the Knot.*
-:::
-
-::: links
-**Truyện sau:** 7.3, *Ngọn tháp không có tầng cuối*, nơi hai người bằng đồng có một cuộc hẹn.
-
-**Quay lại:** T1 7.1, *Phần dư lại đem chia tiếp*, để xem cái xô và hai dải đồng đã sinh ra ngọn tháp này.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Alice thân mến, ở đây chẳng ai còn xuống hầm nữa. Chúng tôi lấy hai kết quả cuối để làm ra kết quả tiếp theo, một triệu lần trước bữa trưa. Nhớ trả lại thang máy nhé. Edmund & Sons, chi nhánh Gần Đúng."*
-
-**Trong Math3 Handbook:** T1, mục 7.2, định nghĩa `def:cfr-convergent`, định lí `thm:cfr-recurrence` và mệnh đề `prop:cfr-determinant`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Roger Cotes", MacTutor History of Mathematics Archive.*

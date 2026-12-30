@@ -1,87 +1,218 @@
-"""The pictures of T1 6.4: the town with its house numbers, the slanting horse that comes to five, and the well with the five villages."""
-from math import cos, radians, sin
+"""The seven pictures of T1 6.4: a village with streets and lanes, tilted grids, the Gaussian primes and the pieces of 65."""
+from math import atan2, cos, degrees, radians, sin, sqrt
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, WOOD, arrow, cat, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import TURNS, gauss_prime, mul
 
-SKY, GRASS, GRASS2, TILE, TILE2, SAIL = '#dcebf0', '#9dbb7d', '#86a868', '#d98a5b', '#7fa8c4', '#e9e0c8'
-BOLD = 'font-weight="700"'
-HOUSES = ['#efe2c4', '#e6cdb0', '#dfe3d6', '#f0d7c0']
-
-
-def renna(x, y, s=1.0, look=1, arm=-40, up=False):
-    """Rennagrun: about sixty, round shoulders, a blue apron, a flat cap, a grey moustache, patches on his knees. up: he stands."""
-    a = radians(arm)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if up: g += '<path d="M-7 -44 V-3 H1 M9 -44 V-3 H17" fill="none" stroke="#5a5148" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>'+''.join(f'<rect x="{u}" y="-32" width="12" height="13" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>' for u in (-12, 4))
-    else: g += f'<g transform="translate(0 34)"><path d="M-2 -66 L12 -40 M-9 -66 L2 -40" stroke="#5a5148" stroke-width="13" stroke-linecap="round"/><path d="M12 -39 H-26 L-31 -46" fill="none" stroke="#5a5148" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-27 -39 L-34 -48" stroke="{INK}" stroke-width="7" stroke-linecap="round"/><rect x="5" y="-49" width="14" height="13" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>'
-    g += f'<path d="M-14 -108 C-18 -96 -18 -70 -15 -48 H15 C18 -72 17 -96 11 -108 Z" fill="#c9b27c" stroke="{INK}" stroke-width="1.2" stroke-linejoin="round"/><path d="M0 -96 H13 C17 -76 16 -58 17 -42 H-3 Z" fill="#456a8a" stroke="{INK}" stroke-width="1"/>'
-    ax, ay = 7+42*cos(a), -98-42*sin(a)
-    g += f'<line x1="7" y1="-98" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="12.5" stroke-linecap="round"/><line x1="7" y1="-98" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#c9b27c" stroke-width="9.5" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.4" fill="{SKIN}"/>'
-    g += f'<circle cx="2" cy="-125" r="16" fill="{SKIN}"/><path d="M-14 -122 C-19 -132 -14 -138 -6 -138 L-8 -126 Z" fill="#b9b4a8"/><path d="M-15 -132 C-16 -148 16 -150 17 -134 L27 -131 L25 -128 L-15 -130 Z" fill="#7d6f8a" stroke="{INK}" stroke-width="1.1" stroke-linejoin="round"/>'
-    g += f'<circle cx="7" cy="-126" r="1.7" fill="{INK}"/><circle cx="13" cy="-126" r="1.7" fill="{INK}"/><path d="M2 -115 C6 -121 14 -121 19 -114 C13 -112 8 -112 2 -115 Z" fill="#b9b4a8" stroke="{INK}" stroke-width=".7"/></g>'
-    return g+('' if up else '</g>')
-
-
-def horse(x, y, s=1.0, look=1, man=False, c='#7a5a43'):
-    """A short, wide horse; (x, y) is the ground under its middle. man: the postman sits on it."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><g fill="{c}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"><path d="M-30 -26 V0 H-22 L-19 -24 M20 -26 L22 0 H30 L29 -28"/><path d="M-36 -52 C-24 -62 10 -60 24 -54 L38 -78 L45 -88 L48 -78 L64 -64 L60 -55 L48 -61 L34 -30 C16 -20 -18 -20 -32 -28 C-40 -34 -42 -46 -36 -52 Z"/></g>'
-    g += f'<path d="M-37 -50 q-11 12 -6 30 M37 -78 L24 -54" stroke="{INK}" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="50" cy="-71" r="1.8" fill="{INK}"/>'
-    if man: g += f'<path d="M-2 -60 L6 -28 L14 -24" stroke="#3d4a63" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-12 -118 L-14 -56 H10 L8 -118 Z" fill="#3d5f8a" stroke="{INK}" stroke-width="1.3"/><path d="M4 -106 L30 -76" stroke="#3d5f8a" stroke-width="8" stroke-linecap="round"/><circle cx="31" cy="-75" r="4.6" fill="{SKIN}"/><path d="M-10 -112 L-22 -72" stroke="{WOOD}" stroke-width="3"/><rect x="-36" y="-76" width="26" height="20" rx="3" fill="{WOOD}" stroke="{INK}"/><circle cx="0" cy="-133" r="14" fill="{SKIN}"/><path d="M-15 -138 C-14 -152 14 -152 15 -140 L24 -137 V-134 H-15 Z" fill="#3d5f8a" stroke="{INK}"/><circle cx="5" cy="-133" r="1.6" fill="{INK}"/><circle cx="11" cy="-133" r="1.6" fill="{INK}"/><path d="M4 -125 h8" stroke="{INK}" stroke-width="1.6"/>'
-    return g+'</g>'
-
-
-def shoe(x, y, r=11, turn=0):
-    """A horseshoe, the mark where the horse stops."""
-    return f'<path transform="translate({x} {y}) rotate({turn})" d="M{-r*.7:.1f} {r*.8:.1f} C{-r*1.3:.1f} {-r*.4:.1f} {-r*.7:.1f} {-r} 0 {-r} C{r*.7:.1f} {-r} {r*1.3:.1f} {-r*.4:.1f} {r*.7:.1f} {r*.8:.1f}" fill="none" stroke="{RED}" stroke-width="{r*.42:.1f}" stroke-linecap="round"/>'
-
-
-def stack(x, y, n, s=1.0, c=TILE):
-    """A clean stack of n tiles in columns of seven with a board; (x, y) is the middle of its base."""
-    k = -(-n//7)
-    g = f'<g transform="translate({x} {y}) scale({s})">'+''.join(f'<rect x="{(i//7-k/2)*24:.1f}" y="{-8*(i % 7+1)}" width="23" height="8" fill="{c}" stroke="{INK}" stroke-width="1"/>' for i in range(n))
-    return g+f'<rect x="-18" y="-86" width="36" height="25" rx="3" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>{text(0, -66, n, 21, INK, "middle", BOLD)}</g>'
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        street='the street', lane='the lane', turn='times i: a quarter turn', sister='the sister', well='well',
+        area='each tile: area 5', on='5 is on a corner', off='3 is on no corner', house='5 + 3i', corner='6 + 3i = 3 (2 + i)', rest='remainder −1', worst='worst place',
+        square='square blocks', long='long blocks', gap='a gap round it', key=['norm 2', 'a prime that leaves 1', 'a prime that leaves 3'], streetline='street', laneline='lane',
+        times='4 addresses × 4 turns = 16', five='one piece of 5', thirteen='one piece of 13',
+        road=[('Street and lane', 'times i: a turn'), ('Norm', 'norms multiply'), ('Nearest corner', 'the remainder is small'),
+              ('Euclid’s algorithm', 'one factorization'), ('p at (a + i)(a − i)', 'so p breaks'), ('A piece of p', 'gives two squares')],
+        titles=['A village of square blocks with a well in the middle. Four houses at 2 + i, −1 + 2i, −2 − i and 1 − 2i are joined by quarter turns',
+                'A tilted grid on squared paper. The house 5 is a corner of the grid, the house 3 is not',
+                'The house 5 + 3i in one tilted tile, with its nearest corner 6 + 3i and the middle of a tile marked as the worst place',
+                'Circles round the four corners of a square block cover it. Round the corners of a long block they leave a gap in the middle',
+                'The 316 Gaussian primes with norm below 400 as points in the plane. The figure looks the same after each quarter turn',
+                'A table of two by two choices for 65: 4 + 7i, 8 − i, 8 + i and 4 − 7i',
+                'Six steps: street and lane, norm, nearest corner, Euclid, p at a product, a piece of p']),
+    'vi': dict(
+        street='đường', lane='ngõ', turn='nhân với i: quay một góc vuông', sister='nhà bà chị', well='giếng',
+        area='mỗi viên: diện tích 5', on='5 nằm ở một góc lưới', off='3 không ở góc nào', house='5 + 3i', corner='6 + 3i = 3 (2 + i)', rest='số dư −1', worst='chỗ bất lợi nhất',
+        square='ô vuông', long='ô dài', gap='chỗ hở ở quanh', key=['chuẩn 2', 'từ số nguyên tố dư 1', 'số nguyên tố dư 3'], streetline='đường', laneline='ngõ',
+        times='4 địa chỉ × 4 lần quay = 16', five='một mảnh của 5', thirteen='một mảnh của 13',
+        road=[('Đường và ngõ', 'nhân i: quay'), ('Chuẩn', 'nhân được với nhau'), ('Góc gần nhất', 'nên số dư nhỏ'),
+              ('Thuật toán Euclid', 'phân tích duy nhất'), ('p gặp (a + i)(a − i)', 'nên p vỡ ra'), ('Một mảnh của p', 'cho hai bình phương')],
+        titles=['Ngôi làng gồm các ô vuông với cái giếng ở giữa. Bốn nhà 2 + i, −1 + 2i, −2 − i và 1 − 2i nối với nhau bằng những góc vuông',
+                'Lưới nghiêng trên giấy kẻ ô. Nhà 5 là một góc của lưới, nhà 3 thì không',
+                'Nhà 5 + 3i trong một viên gạch nghiêng, góc gần nhất là 6 + 3i; điểm giữa của viên gạch là chỗ bất lợi nhất',
+                'Các hình tròn quanh bốn góc của ô vuông phủ kín ô. Quanh các góc của ô dài, chúng để hở ở giữa',
+                '316 số nguyên tố Gauss có chuẩn nhỏ hơn 400 là các điểm trên mặt phẳng. Hình không đổi sau mỗi lần quay một góc vuông',
+                'Bảng hai nhân hai cách chọn cho 65: 4 + 7i, 8 − i, 8 + i và 4 − 7i',
+                'Sáu bước: đường và ngõ, chuẩn, góc gần nhất, Euclid, p gặp một tích, một mảnh của p']),
+}
 
 
-if __name__ == '__main__':
-    # ---- 1: the town from above
-    u, X, Y = 74, 380, 266
-    b = ['<rect width="760" height="532" fill="#cfc3aa"/>']
-    for a in range(-5, 6):
-        for c in range(-3, 4):
-            n = a*a+c*c
-            if n: b += [f'<rect x="{X+a*u-29}" y="{Y-c*u-29}" width="58" height="58" rx="4" fill="{GOLD if n == 5 else HOUSES[(a+2*c) % 4]}" stroke="{INK}" stroke-width="{2.6 if n == 5 else 1.2}"/>', text(X+a*u, Y-c*u+10, n, 28, INK, 'middle', BOLD)]
-    b += [f'<circle cx="{X}" cy="{Y}" r="28" fill="{BLUE}" stroke="{INK}" stroke-width="2"/><circle cx="{X}" cy="{Y}" r="20" fill="#cfe3ec" stroke="{INK}"/>', text(X, Y+10, 0, 28, INK, 'middle', BOLD)]
-    save('1-town.svg', 760, 532, b, 'A town of straight streets and lanes from above, with a well in the middle that has the number 0; each house has the number street times street plus lane times lane; the eight houses with the number 5 are yellow')
+def name(z):
+    """An address in letters: 2 + i, −1 + 2i."""
+    a, b = z
+    lane = ('' if abs(b) == 1 else str(abs(b))) + 'i'
+    if a == 0:
+        return ('−' if b < 0 else '') + lane
+    return f'{a}'.replace('-', '−') + ('' if b == 0 else f" {'+' if b > 0 else '−'} {lane}")
 
-    # ---- 2: the horse comes to five
-    u, X, Y = 104, 92, 262
-    b = ['<rect width="760" height="506" fill="#efe7d3"/>']
-    b += [f'<path d="M{X+a*u} 20 V486" stroke="#cbbd9f" stroke-width="8"/>' for a in range(6)]+[f'<path d="M20 {Y-c*u} H740" stroke="{GOLD if c == 0 else "#cbbd9f"}" stroke-width="{16 if c == 0 else 8}"/>' for c in (-2, -1, 0, 1, 2)]
-    P = [(0, 0), (2, 1), (4, 2), (5, 0)]
-    b += [arrow(X+p[0]*u+(q[0]-p[0])*18, Y-p[1]*u-(q[1]-p[1])*18, X+q[0]*u-(q[0]-p[0])*18, Y-q[1]*u+(q[1]-p[1])*18, c, 7, 20) for p, q, c in ((P[0], P[1], RED), (P[1], P[2], RED), (P[2], P[3], BLUE))]
-    b += [f'<circle cx="{X}" cy="{Y}" r="21" fill="{BLUE}" stroke="{INK}" stroke-width="2"/>', text(X, Y+9, 0, 25, '#fff', 'middle', BOLD)]
-    b += [f'<rect x="{X+x*u-23}" y="{Y-y*u-23}" width="46" height="46" rx="5" fill="{GOLD if y == 0 else "#fff"}" stroke="{INK}" stroke-width="2"/>'+text(X+x*u, Y-y*u+9, n, 25, INK, 'middle', BOLD) for (x, y), n in ((P[1], 5), (P[2], 20), (P[3], 25))]
-    b += [text(X+a*u, Y+42, a, 25, INK, 'middle', BOLD) for a in range(1, 6)]
-    b += [horse(236, 484, 1.16, 1, True), f'<g transform="translate({X+5*u+66} {Y-6})"><path d="M-14 0 L-10 24 H14 L18 0 Z" fill="{TILE}" stroke="{INK}" stroke-width="1.4"/><path d="M-6 0 V-16 M2 0 V-26 M10 0 V-14" stroke="#5d7a49" stroke-width="3"/><circle cx="-6" cy="-20" r="7" fill="{RED}"/><circle cx="2" cy="-31" r="8" fill="#c9566b"/><circle cx="11" cy="-18" r="7" fill="{RED}"/></g>']
-    b += [person('alice', 392, 474, 1.1, -1, 20), person('oliver', 456, 476, 1.1, -1, -50)]
-    save('2-five.svg', 760, 506, b, 'The main street with the blocks 1 to 5; two red slanting steps lead from the well to house 5 and to house 20, and a blue step after a quarter turn to the right leads down to block 5 of the main street; the postman on his short, wide horse, Alice and Oliver stand below')
 
-    # ---- 3: the well in the evening
-    b = ['<rect width="760" height="420" fill="#5d6a90"/><rect y="110" width="760" height="110" fill="#b98a86" opacity=".6"/>']
-    for x, w, h, c in ((0, 104, 150, '#8c7f86'), (104, 88, 186, '#9d8b84'), (192, 110, 138, '#847b8a'), (302, 92, 172, '#94868a'), (394, 104, 146, '#8a7d80')):
-        b += [f'<rect x="{x}" y="{252-h}" width="{w}" height="{h}" fill="{c}" stroke="{INK}" stroke-width="1.4"/><path d="M{x-4} {252-h} L{x+w/2} {252-h-34} L{x+w+4} {252-h} Z" fill="#7a4f45" stroke="{INK}" stroke-width="1.4"/>']
-        b += [f'<rect x="{x+w*k-11:.0f}" y="{252-h+28}" width="22" height="26" fill="#5f6e63" stroke="{INK}"/><path d="M{x+w*k:.0f} {252-h+28} v26" stroke="{INK}"/>' for k in (.28, .72)]
-    b += ['<rect y="252" width="760" height="168" fill="#9c917f"/>', f'<path d="M520 252 V84 H750 V252 Z" fill="#a56a50" stroke="{INK}" stroke-width="2"/><path d="M572 252 V150 C572 112 698 112 698 150 V252 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><path d="M635 122 V252" stroke="{INK}" stroke-width="2"/><path d="M700 84 V26 H734 V84" fill="#8d5843" stroke="{INK}" stroke-width="2"/>']
-    b += [f'<rect x="602" y="160" width="66" height="36" rx="3" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>', text(635, 187, 8, 27, INK, 'middle', BOLD)]
-    b += [stack(x, 300, n, .74, c) for n, x, c in ((7, 487, TILE), (11, 527, TILE2), (15, 583, TILE), (21, 648, TILE2), (28, 717, TILE))]
-    b += [f'<g transform="translate(330 352)"><path d="M-52 -50 V-126 M52 -50 V-126" stroke="{WOOD}" stroke-width="7"/><path d="M-70 -122 L0 -166 L70 -122 Z" fill="#7a4f45" stroke="{INK}" stroke-width="1.8"/><path d="M-58 -50 C-58 -34 58 -34 58 -50 L54 0 C40 14 -40 14 -54 0 Z" fill="#c9c1b2" stroke="{INK}" stroke-width="1.8"/><ellipse cx="0" cy="-50" rx="58" ry="14" fill="{BLUE}" stroke="{INK}" stroke-width="1.8"/><rect x="-22" y="-28" width="44" height="32" rx="3" fill="{PAPER}" stroke="{INK}" stroke-width="1.5"/>{text(0, -3, 0, 28, INK, "middle", BOLD)}</g>']
-    b += [person('alice', 176, 396, 1.12, 1, -30), person('oliver', 112, 398, 1.12, 1, -70), renna(52, 398, 1.02, 1, -70, up=True)]
-    b += [person(('alice', dict(coat='#c9566b', hair='#4b3425')), 452, 396, 1.06, -1, 40), f'<circle cx="418" cy="318" r="7" fill="{RED}" stroke="{INK}"/>', cat(256, 402, .9)]
-    save('3-well.svg', 760, 420, b, 'Evening on the market place; a well with the board 0, behind it closed shutters and the gate of a kiln with the number 8; five stacks of tiles with the boards 7, 11, 15, 21 and 28; a girl in a red dress holds an apple and talks to Alice, Oliver and the floor layer')
+def village(t, num):
+    s, k = Sheet(700, 390), 54
+    x0, y0 = 280, 194
+    def at(x, y): return x0 + x * k, y0 - y * k
+    for i in range(-3, 3):
+        for j in range(-3, 3):
+            x, y = at(i, j + 1)
+            s.rect(x + 5, y + 5, k - 10, k - 10, SAND, r=4)
+    s.arrow(*at(-3.2, 0), *at(3.4, 0), GREY, 1.5, head=8)
+    s.arrow(*at(0, -3.2), *at(0, 3.4), GREY, 1.5, head=8)
+    s.text(at(3.5, 0)[0], y0 + 5, t['street'], at='start')
+    s.text(x0 + 12, at(0, 3.25)[1] + 4, t['lane'], at='start')
+    r = sqrt(5) * k
+    for u in TURNS:
+        a = degrees(atan2(*reversed(mul((2, 1), u))))
+        s.arc(x0, y0, r, a + 9, a + 78, ORANGE, 2.5)
+        e, d = radians(a + 78), radians(a + 82)
+        s.arrow(x0 + r * cos(e), y0 - r * sin(e), x0 + r * cos(d), y0 - r * sin(d), ORANGE, 2.5)
+    for n, u in enumerate(TURNS):
+        z = mul((2, 1), u)
+        x, y = at(*z)
+        s.path(f'M{x - 13} {y + 11}v-15l13 -11l13 11v15z', BLUE if n else ORANGE, INK, 1.5)
+        words = name(z)
+        w = 10 * len(words) + 6
+        side = 1 if z[0] > 0 else -1
+        xt = x + side * (22 + w / 2)
+        s.rect(xt - w / 2, y - 27, w, 23, '#fff', r=5, opacity=.92)
+        s.text(xt, y - 10, words, bold=True)
+    s.add(f'<circle cx="{x0}" cy="{y0}" r="10" fill="#fff" stroke="{INK}" stroke-width="2.5"/>')
+    s.rect(x0 + 13, y0 + 9, 52, 22, '#fff', r=5, opacity=.92)
+    s.text(x0 + 39, y0 + 26, t['well'], size=15)
+    s.text(at(2, 1)[0] + 26, at(2, 1)[1] + 11, t['sister'], at='start', size=15)
+    s.text(x0, 384, t['turn'], ORANGE)
+    return s
 
-    # ---- the still picture of the play
-    u, X, Y = 44, 40, 142
-    b = [f'<path d="M{X+a*u} 14 V186" stroke="#cbbd9f" stroke-width="4"/>' for a in range(7)]+[f'<path d="M14 {Y-c*u} H346" stroke="{GOLD if c == 0 else "#cbbd9f"}" stroke-width="{8 if c == 0 else 4}"/>' for c in (-1, 0, 1, 2)]
-    b += [arrow(X, Y, X+2*u-8, Y-u+4, RED, 5, 14), arrow(X+2*u, Y-u, X+4*u-8, Y-2*u+4, RED, 5, 14), arrow(X+4*u, Y-2*u, X+5*u-4, Y-10, BLUE, 5, 14)]
-    b += [shoe(X, Y, 11), shoe(X+2*u, Y-u, 11), shoe(X+4*u, Y-2*u, 11), shoe(X+5*u, Y+2, 11), text(X+5*u+26, Y+34, 5, 28, INK, 'middle', BOLD)]
-    save('play-still.svg', 360, 200, b, 'Two slanting steps of two and one, and a third step turned to the right, lead back to the main street at block 5')
+
+def grid(s, at, xs, ys, z, steps, colour=BLUE):
+    """Squared paper, and on it the multiples of z as a tilted grid."""
+    (a, b), (c, d) = xs, ys
+    for x in range(a, b + 1):
+        s.line(*at(x, c), *at(x, d), PALE, 1)
+    for y in range(c, d + 1):
+        s.line(*at(a, y), *at(b, y), PALE, 1)
+    corners = {mul((i, j), z) for i in range(-steps, steps + 1) for j in range(-steps, steps + 1)}
+    inside = {p for p in corners if a <= p[0] <= b and c <= p[1] <= d}
+    for p in inside:
+        for u in TURNS[:2]:
+            q = p[0] + mul(u, z)[0], p[1] + mul(u, z)[1]
+            if q in inside:
+                s.line(*at(*p), *at(*q), colour, 2)
+    for p in inside:
+        s.dot(*at(*p), colour, 4.5)
+
+
+def tilted(t, num):
+    s, k = Sheet(700, 340), 36
+    x0, y0 = 90, 250
+    def at(x, y): return x0 + x * k, y0 - y * k
+    s.poly([at(0, 0), at(2, 1), at(1, 3), at(-1, 2)], BLUE, opacity=.2)
+    grid(s, at, (-1, 10), (-2, 6), (2, 1), 9)
+    s.line(*at(-1, 0), *at(10, 0), GREY, 1.5)
+    s.dot(*at(0, 0), INK, 7)
+    s.text(at(0, 0)[0] - 14, y0 + 20, '0', bold=True)
+    s.dot(*at(5, 0), ORANGE, 9)
+    s.text(at(5, 0)[0] + 25, y0 + 19, '5', bold=True)
+    s.dot(*at(3, 0), GREEN, 9)
+    s.text(at(3, 0)[0] + 17, y0 + 18, '3', bold=True)
+    x, y = at(2, 1)
+    s.rect(x + 9, y - 9, 46, 22, '#fff', r=5, opacity=.92)
+    s.text(x + 32, y + 7, '2 + i', bold=True)
+    s.text(476, 130, t['area'], at='start', bold=True)
+    for yy, colour, words in ((166, ORANGE, t['on']), (198, GREEN, t['off'])):
+        s.dot(485, yy - 5, colour, 8)
+        s.text(502, yy, words, at='start')
+    return s
+
+
+def nearest(t, num):
+    s, k = Sheet(700, 290), 52
+    x0, y0 = -50, 326
+    def at(x, y): return x0 + x * k, y0 - y * k
+    grid(s, at, (2, 9), (1, 6), (2, 1), 9)
+    s.poly([at(6, 3), at(4, 2), at(3, 4), at(5, 5)], BLUE, opacity=.18)
+    m = at(4.5, 3.5)
+    for c in ((6, 3), (4, 2), (3, 4), (5, 5)):
+        s.line(*m, *at(*c), GREY, 1.5, '5 5')
+    s.dot(*m, GREY, 6)
+    s.arrow(*at(6, 3), *at(5.13, 3), ORANGE, 3.5)
+    s.dot(*at(5, 3), ORANGE, 8)
+    s.dot(*at(6, 3), INK, 7)
+    for yy, colour, words in ((110, ORANGE, t['house']), (146, INK, t['corner']), (218, GREY, t['worst'])):
+        s.dot(465, yy - 5, colour, 7)
+        s.text(482, yy, words, at='start')
+    s.arrow(474, 177, 456, 177, ORANGE, 3.5)
+    s.text(482, 182, t['rest'], at='start')
+    return s
+
+
+def blocks(t, num):
+    s, k = Sheet(700, 370), 96
+    for x0, high, words in ((150, 1, t['square']), (440, sqrt(5), t['long'])):
+        y0 = 300
+        top = y0 - high * k
+        s.add(f'<clipPath id="b{int(x0)}"><rect x="{x0}" y="{top:.1f}" width="{k}" height="{high * k:.1f}"/></clipPath>')
+        inner = ''.join(f'<circle cx="{x}" cy="{y:.1f}" r="{k}" fill="{BLUE}" fill-opacity=".22" stroke="{BLUE}" stroke-width="2"/>'
+                        for x in (x0, x0 + k) for y in (y0, top))
+        s.rect(x0, top, k, high * k, ORANGE, opacity=.75)
+        s.add(f'<g clip-path="url(#b{int(x0)})">'
+              + ''.join(f'<circle cx="{x}" cy="{y:.1f}" r="{k}" fill="#fff"/>' for x in (x0, x0 + k) for y in (y0, top)) + inner + '</g>')
+        s.rect(x0, top, k, high * k, 'none', INK, 2.5)
+        for x in (x0, x0 + k):
+            for y in (y0, top):
+                s.dot(x, y, INK, 6)
+        s.dot(x0 + k / 2, (y0 + top) / 2, INK, 5)
+        s.text(x0 + k / 2, 338, words, bold=True)
+        s.text(x0 + k / 2, top - 14, '2')
+        s.text(x0 - 14, (y0 + top) / 2 + 5, '2' if high == 1 else '2√5', at='end')
+        m = (y0 + top) / 2
+        s.line(x0 + k / 2 + 8, m, x0 + k + 24, m, INK, 1.5)
+        s.text(x0 + k + 31, m + 5, '1 + i' if high == 1 else '1 + w', at='start', bold=True)
+    s.text(567, 300 - sqrt(5) * k / 2 + 27, t['gap'], at='start', size=15)
+    return s
+
+
+def primes(t, num):
+    s, k = Sheet(700, 390), 8.8
+    x0, y0 = 210, 196
+    s.line(x0 - 20.6 * k, y0, x0 + 20.6 * k, y0, GREY, 1)
+    s.line(x0, y0 - 20.6 * k, x0, y0 + 20.6 * k, GREY, 1)
+    for a in range(-20, 21):
+        for b in range(-20, 21):
+            if a * a + b * b < 400 and gauss_prime((a, b)):
+                colour = ORANGE if 0 in (a, b) else GREEN if a * a + b * b == 2 else BLUE
+                s.dot(x0 + a * k, y0 - b * k, colour, 6 if colour == GREEN else 3.8)
+    s.text(x0 + 21.2 * k, y0 + 5, t['streetline'], at='start', size=15)
+    s.text(x0 + 10, 17, t['laneline'], at='start', size=15)
+    for y, colour, words in ((110, GREEN, t['key'][0]), (142, BLUE, t['key'][1]), (300, ORANGE, t['key'][2])):
+        s.dot(465, y - 5, colour, 6)
+        s.text(480, y, words, at='start')
+    return s
+
+
+def pieces(t, num):
+    s = Sheet(700, 270)
+    left, top = ((2, 1), (2, -1)), ((3, 2), (3, -2))
+    s.text(395, 24, t['thirteen'], bold=True)
+    s.text(110, 80, t['five'], bold=True)
+    for j, w in enumerate(top):
+        s.cell(230 + j * 170, 40, 160, 44, name(w), ORANGE, .28, bold=True)
+    for i, z in enumerate(left):
+        s.cell(50, 92 + i * 62, 170, 54, name(z), BLUE, .22, bold=True)
+        for j, w in enumerate(top):
+            s.cell(230 + j * 170, 92 + i * 62, 160, 54, name(mul(z, w)), GREEN, .18, bold=True)
+    s.text(395, 246, t['times'], bold=True)
+    return s
+
+
+def map_of_steps(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (village, tilted, nearest, blocks, primes, pieces, map_of_steps)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

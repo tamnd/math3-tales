@@ -1,65 +1,72 @@
 # Plan: The Bells That Count in Circles
 
-T1, Chapter 1, sections 1.1 to 1.8. This page is for writers. It tells the end. The joints are in [the plan of the volume](../plan.md).
+T1, Chapter 1, sections 1.1 to 1.8 and the workshop. This page is for writers. The place is one tower of the Bell Hills, with a dining room, a rope loft, a drum for the great bell, four bells that ring at intervals of 3, 4, 5 and 7 days, a pantry with a lock of seven signs, and a hall with a table of 97 chairs. The guests are Domgrun, the cook, who cannot see a thing without dividing it, and Karrdom, who looks after the ropes, broad and slow. A tale has one of them.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Karrdom must tell the eleven hills on which day all the bells ring together, and he says that he has forgotten how one finds it |
-| Clock | On Saturday the runners of the hills go home, and each must take the day with him. The chapter starts on Monday, day 1 |
-| Mystery | The train ticket is valid up to and including day 83, and it does not say day 83 of what. On the map is a number that is much too long. And in the last night a bell strikes that belongs to no hill |
-| Low point | 1.3. There is a question that has no answer, however long you wait. So perhaps the bells never meet |
-| Rescue | The line in the drum of the bell rope: "Do not wait for the day. Ask each bell what is left of it." They read it in 1.3 and use it in 1.4 |
-| Tool | Throw away the full rounds and keep what is left. You may do it before you count, and the answer is the same |
-| Door riddle | It is printed over 1.1. The answer is the day 83, found from what it leaves on each bell |
-| Way out | On Monday a school on the second hill dances around a dial with twelve places. Alice wants to hear each bell, and the second one is there |
+The question of the chapter: how much can one calculate if one knows only the remainder? The answer: nearly everything that uses adding and multiplying. Division is different, and one number, the greatest common divisor, says when it works.
 
-## The quest of the volume
+## The knowledge list
 
-| Line | Answer |
-| --- | --- |
-| The wish on page one | To hear all the bells at once |
-| The locked door | The twelfth hill. Its bell has no rope, and nobody has heard it. The door itself is seen for the first time at the end of Chapter 10 |
-| What they carry | The map with the eleven small numbers and the long one, the ticket, and from 1.8 on the strokes in the notebook of Alice |
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday, day 1 | 1.1 The Tower with a Round Table | Oliver wants to know on which day of the week the ticket ends. He walks around seven chairs and lands one too far. Alice throws away the sevens and has Saturday. Edmund promises to pay on the twenty-sixth visit, 83 days apart, and Alice finds without a multiplication that the tower is shut on that day | so they need more chairs for tomorrow's guests, and with twelve chairs 3 times 4 sits on 0 |
-| Tuesday, day 2 | 1.2 Who Can Be Undone | Eleven runners and Karrdom hang up twelve coats. Neighbours must not hang side by side, so there is a rule: the number of the chair times something. Times 4 makes three heaps. Times 5 gives each coat its own hook, and times 5 again brings each guest back to the chair | so everyone has a dry coat, and Wednesday two bells ring at once |
-| Wednesday, day 3 | 1.3 The Question with No Answer or with Seven | Oliver bets that all will ring together by Sunday. The drum of the rope has 35 notches and one pull turns it by 14. A worn place comes to the window for seven different numbers of pulls. The writing in notch 20 never comes. They read it through a window one floor higher | but if a notch can stay away for ever, so can the day of the bells |
-| Thursday, day 4 | 1.4 Two Small Dials, One Large One | No bell rings. The dials of 3 and 4 show each of the twelve pairs once. Oliver goes in steps of 12, then of 60, and finds day 83, the only one of 420 that is right for four bells. It is on the ticket | so there is an evening left, and Domgrun gives a small dinner |
-| Thursday evening | 1.5 No More Guests Than Chairs | The guests are chosen by a question, and there are two plates because the question has degree two. On eight chairs four guests come. Alice finds the hole: there 2 times 4 is 0 | so on a prime table such a question is safe, and on Friday there is one that opens a chest |
-| Friday, day 5 | 1.6 From Seven to Forty-Nine | The chest with the seal has four wheels and says: "My number times itself is two. I count by sevens." Oliver turns one wheel after the other, and each time exactly one place fits | so they have the seal, and each letter needs the number of the year |
-| Friday night | 1.7 Doubling Instead of Walking | The number of the year is 3 to the power 1000, counted by 97. Oliver walks up the stairs with chalk. Alice halves the way, squares nine times, multiplies five times by 3 and is at tea before him. In the morning Oliver shows that the numbers come back after 48 years | so eleven letters lie ready in the morning |
-| Saturday, day 6 | 1.8 The Chairs That Form a Club | The coats have been moved by times 5, times 7 and times 11, and all of them are home. The rules that can be undone stay among themselves. The runners go. In the night a deep bell strikes once | so on Monday they go to the second hill |
+| 1.1 Residue classes | $a\equiv b\pmod n$ says that $n$ divides $a-b$. All numbers with one remainder are one residue class | Two different numbers have two different places | Alice has number 6 and Oliver has number 83, and both have a right to chair 6 of 7 |
+| 1.1 | Sums and products of classes do not depend on the numbers that one sends | One must know the whole number | The cook finds the chair of 83 times 47 from two chairs. A rectangle is cut into rounds and a corner |
+| 1.1 | One may choose the easiest member of a class, also a negative one | A remainder is always the best member | 6 times 5 as (−1)(−2) |
+| 1.1 | An exponent is not a member of the class | All numbers in a formula may be reduced | 2 to the 8 against 2 to the 1 |
+| 1.1 | A complete residue system has exactly one member of each class. Times 3 keeps it complete at 7, times 2 does not at 6 | Any multiplication keeps the table full | A full table and a table with three empty chairs |
+| 1.1 | Zero divisors: 3 · 4 is 0 at 12. At a prime there are none | A product is 0 only if a factor is 0 | Two dishes that together leave nothing |
+| 1.1 | One may not cancel a factor without care: 3 · 4 and 3 · 8 | Equal products give equal factors | The same table of 12 |
+| 1.2 Units | A step that can be undone has an inverse: $ab\equiv1$ | One goes back with a division | Twelve coats that hang by the rule times 5 |
+| 1.2 | $a$ is a unit exactly when $\gcd(a,n)=1$, with the reason in both directions | Small steps are safe | Times 4 makes three heaps. Stars and polygons on a dial |
+| 1.2 | Each class except 0 is a unit or a zero divisor, never both | There is a third kind | Rows of the multiplication table with a 1 or with a 0 |
+| 1.2 | $\varphi(n)$ counts the units | At a large $n$ nearly all steps are units | A row of counts |
+| 1.2 | Multiplication by a unit moves the units among themselves, so $a^{\varphi(n)}\equiv1$ | It is a chance | Four coats change four hooks |
+| 1.2 | Euler gives an exponent that works, not the smallest one. It fails without gcd 1 | $\varphi(n)$ is the first return | 7 at 12, and 2 at 12 |
+| 1.3 Linear congruences | $ax\equiv b$ has an answer exactly when $d=\gcd(a,n)$ divides $b$ | Each equation has one answer | A drum with 35 notches that turns by 14. Notch 20 never comes up |
+| 1.3 | If it has one, it has exactly $d$, with the distance $n/d$ | One answer is all | Notch 21 comes up seven times in a round |
+| 1.3 | Divide $a$, $b$ and also the modulus by $d$. Then the step is a unit | One divides only the two sides | Oliver keeps 35 and loses six answers |
+| 1.3 | Systems: multiply only by units | One can multiply an equation by anything | Two drums with 11 notches, and a false answer |
+| 1.4 Chinese remainder theorem | The place at 3 and the place at 4 give the place at 12 | Two small dials know less than one large dial | Oliver sleeps too long and asks the bells |
+| 1.4 | The reason: two days with the same places differ by a multiple of 12, and there are 12 days for 12 cells | One must try all | The walk on a grid of 3 times 4 |
+| 1.4 | Two helpers, (1, 0) and (0, 1), build each answer | A new pair needs a new search | Days 4 and 9 |
+| 1.4 | It fails if the moduli share a factor. Then the two answers must agree there | Any two dials will do | Dials of 4 and 6 |
+| 1.4 | Sums, products, units and equations go dial by dial. So $\varphi(mn)=\varphi(m)\varphi(n)$ | The dials are only a code | Four answers of $x^2\equiv1$ at 15 |
+| 1.4 | Four bells give one day of 420. More than 420 days are not told apart | The bells know the year | 280, 105, 336, 120 |
+| 1.5 Lagrange and Wilson | At a prime, a polynomial of degree $d$ has at most $d$ roots | Degree 2 means two answers everywhere | Two plates, and four guests at eight chairs |
+| 1.5 | The reason: a root takes a factor out, and at a prime a product is 0 only if a factor is 0 | It is a rule about counting | Taking out factors until no letter is left |
+| 1.5 | At most, not exactly. The degree is read at the modulus | There are always $d$ | Squares that miss 3, 5 and 6 |
+| 1.5 | Two rules of low degree cannot agree often, so a few values fix the rule | More values are always needed | Codes that repair an error |
+| 1.5 | Wilson: $(n-1)!\equiv-1$ exactly for a prime $n$ | Such a product has no pattern | Pairs that undo each other. 1 and $p-1$ stay alone |
+| 1.5 | As a test for primes it is right and slow | A perfect test is a useful test | A test that needs as many products as the number is large |
+| 1.6 Hensel | An answer modulo $p$ can be corrected to an answer modulo $p^2$, $p^3$ and so on | One must begin again at each step | A lock with four wheels and the rule $x^2\equiv2$ |
+| 1.6 | The reason: in $(a+h)^2$ the last square is too large to matter, so the correction is a linear equation | The next step is a new quadratic equation | A square with two strips and a corner |
+| 1.6 | The number of the strips, $f'(a)$, must be a unit. Then there is exactly one next wheel | Each answer can go on | $x^2\equiv7$ dies, $x^2\equiv0$ has seven children |
+| 1.6 | The chain has no end and makes a new kind of number | A number must end on the left | The lock with wheels without end |
+| 1.6 | With 1.4: each modulus is made of prime powers, and each prime power starts at its prime | Large moduli are hopeless | An answer at 1000 from 8 and 125 |
+| 1.7 Computing | A power by squaring: read the exponent in twos | One must take each step | The salt on the table of 97, evening 1000 |
+| 1.7 | The cost is at most two products for each binary digit | A large exponent takes a long time | 14 products in place of 999 |
+| 1.7 | The inverse comes from the steps of Euclid | One must try all | Stairs from 20 and 7 down to 1 |
+| 1.7 | The Chinese remainder theorem, one dial at a time | One must search 105 numbers | 2, then 8, then 23 |
+| 1.8 Groups | The units are a group: closed, with 1, with inverses | A club needs a list of members only | The club of eight at the table of 20 |
+| 1.8 | A smaller group fits into the large one without a gap, so its size is a divisor | A group of 5 can sit in a group of 8 | Copies of the small club |
+| 1.8 | The order of an element divides $\varphi(n)$. This is Euler again | It is a new law | The salt with 48 chairs out of 96 |
+| 1.8 | The product of all members is the product of those that undo themselves. This is Wilson again | Each product must be calculated | Hand in hand at the door |
+| 1.8 | Two groups with four members can be built differently | Equal size means equal build | 1, 9, 11, 19 against 1, 3, 7, 9, both at 20 |
 
-The batons are a thing (the ticket, the chairs, the line in the drum, the letters), a fear (1.3), a wish to sit down (1.5) and a sound (1.8).
+## The scenes and the endings
 
-## Who finds what
+| Tale | Way in | Odd event | Last question |
+| --- | --- | --- | --- |
+| 1.1 The Tower with a Round Table | At supper a number finds the chair | Two guests with one chair | If a step took you away, is there a step that brings you back? |
+| 1.2 Who Can Be Undone | A man who is as broad as two coats | Three heaps of coats and nine empty hooks | Which question does a step that cannot be undone still answer? |
+| 1.3 The Question with No Answer or with Seven | A drum that squeaks | Oliver pulls all night for a notch that never comes | What do two dials know that one does not? |
+| 1.4 Two Small Dials, One Large One | A tower without a calendar | Oliver sleeps and wakes on an unknown day | How many answers can a question have? |
+| 1.5 Two Plates for Four Guests | A cook who fears a plate too many | Four guests come for two plates | Can a nearly right answer be made right? |
+| 1.6 From Seven to Forty-Nine | A pantry whose key is in the pantry | Professor Abel makes a wheel without end | Must one take each step of a long way? |
+| 1.7 Doubling Instead of Walking | A table with 97 chairs and one salt cellar | Oliver has reached step 412 when the tea is ready | Why did the salt visit only half of the chairs? |
+| 1.8 The Chairs That Form a Club | A club needs one member who does nothing | Oliver's club of five breaks up | One goes to the kitchen and tries it |
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 1.1 | Alice | Oliver, who counts the chair on which he starts. In the end he finds the fastest way for Edmund |
-| 1.2 | Oliver | Alice, who takes times 4 because it takes the neighbours far apart |
-| 1.3 | Alice | Oliver, who wants one right number of pulls. The tale ends with a loss |
-| 1.4 | Oliver | Oliver has lost the bet about Sunday, and he washes up |
-| 1.5 | Alice | Domgrun, who has always laid two plates and has always been right |
-| 1.6 | Oliver | Alice, who sees a 0 on her last wheel and thinks that she has made a mistake |
-| 1.7 | Alice | Oliver, who thinks that a thousand times means a thousand steps |
-| 1.8 | Both | Oliver, who thinks that three moves must make a mess |
+The bridge to Chapter 2 stands at the end of the workshop: if you multiply by the same number again and again, do you visit each place before you come home?
 
-## Things that must agree
+## History notes
 
-- Day 1 is a Monday. Chair 0 is Sunday, chair 1 is Monday and chair 6 is Saturday. The bells ring on the days in the plan of the volume. In this week bell 1 rings on Tuesday and Friday, bells 2 and 3 on Wednesday, bell 6 on Friday, bells 4 and 5 on Saturday, bell 8 on Sunday. On Monday and on Thursday no bell rings.
-- The tower stands on the first hill. Its bell rings every three days. From the tower one hears the bells of all the hills when the air is still.
-- The new person of this chapter is Mistress Domgrun, who keeps the tower and the round table. She divides everything, and she hates a plate too many. Her wish is one evening with exactly as many guests as plates. She shuts the tower on Tuesdays, because that is washing day. In this week she makes an exception.
-- The eleven runners have a trade and no name. There is one from each hill. The runners of the third and of the fourth hill may not sit side by side or hang their coats side by side, because their masters have not spoken for eleven years.
-- The Edmund of the Bell Hills sells a calendar that is almost for ever. It ends with day 2,000.
-- The ticket says "Valid up to and including day 83". The line has printed this day for thirty years. Nobody explains it in this chapter. The reason is in 12.6: Karrdom chose the day.
-- Nobody asks about the long number on the map. Oliver takes it for the number of the map. It is 2,021,027, and no tale of this chapter takes it apart.
-- The drum has 35 notches, 0 to 34. The line is cut in notch 20. The window upstairs shows the notch that is 6 further than the one downstairs.
-- The seal lies in a chest with four wheels. The two drawers open with 6213 and 0454, read from left to right in the way that one writes numbers with sevens. The wheels are turned from right to left.
-- This is year 1000 of the bells. The year in which they were hung is year 0, and it has the number 1. Each year the number is taken times 3, and 97 is taken away as often as possible. So the letters of this year carry the number 36. The numbers come back after 48 years. Nobody can say why, and Chapter 2 takes this up.
-- The silver key is not used. In 1.4 the door of the clock case stands open.
-- The deep bell strikes once, on Saturday evening after ten. Alice writes a 1.
+Each source was opened on 30 or 31 December 2026: Lewis Carroll in Nature (1887), J. Miller (letters M and T), Music Theory Online, MacTutor on Aryabhata, Sun Zi, Qin Jiushao, Wilson, Ibn al-Haytham, Hensel, Hasse and the development of group theory, arXiv 1209.3436, the page of A. Flammenkamp on addition chains, D. Boneh on RSA, and Plus Magazine on change ringing.

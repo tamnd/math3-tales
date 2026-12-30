@@ -1,92 +1,265 @@
-"""The pictures of N1 6.2: the glass on two days, the stairs, the two days in one picture, and the strip on the snow."""
-import runpy
-from math import cos, radians, sin
-from pathlib import Path
+"""The eight pictures of N1 6.2, drawn from the notebook, the rope, the polynomial and the round walk in sums.py."""
+from fractions import Fraction as F
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import DOWN, SAME, UP, apart, between, climb, rope
 
-nums = runpy.run_path(str(Path(__file__).parent/'sums.py'))
-SKY, SNOW, STONE = '#dce6ee', '#f6f8fa', '#b9b6ad'
-GUIDE = ('bernard', dict(coat='#5d6b4a', hair='#cfcac0', h=138))
+TEXT = {
+    'en': dict(
+        hour='hour of the day', place='metres from the bridge', monday='Monday, up', tuesday='Tuesday, down', meet='half past ten, 1,450 m', ahead='Monday minus Tuesday (m)',
+        zero='equal: difference 0', behind='Monday is behind', front='Monday is ahead', before='before', after='after', left='left post', right='right post', fold='fold', here='2 stays at 2',
+        old='old place (m)', new='new place (m)', diagonal='old = new', fixed='fixed point 2', cheats=['cut', 'pushed', 'missing end', 'endless'], cx='old place', cy='new place',
+        cube='x³', others='15x²', x='x', loud='size', equal='equal at 15', km='kilometres from the hut', height='height (m)', alice='Alice', oliver='Oliver', half='half a round: 2 km', thousand=',',
+        road=[('Two things', 'are they equal somewhere?'), ('One difference', 'is it 0 somewhere?'), ('It changes sign', 'so it is 0 on the way'),
+              ('Two days', 'same place, same hour'), ('Rope and cosine', 'a fixed point'), ('Odd degree', 'a root'), ('Half a round', 'the same height')],
+        titles=['Two lines over the hours from 8 to 16. One rises from 0 to 3,200 metres, the other falls to 0. They cross at half past ten at 1,450 metres',
+                'One line over the hours, from minus 3,200 to 3,200. It passes 0 at half past ten',
+                'A straight rope between two posts, and below it the same rope after the throw, folded. An arrow shows that the bit at 2 metres comes down at 2 metres',
+                'A square with its diagonal. The curve of the rope starts at height 4, falls to 1, rises to 8, and crosses the diagonal at 2',
+                'Four small squares with a diagonal and a curve that does not meet it',
+                'The curves of x cubed and of 15 times x squared from 0 to 20. They meet at 15, and then x cubed is above',
+                'The heights of the round walk. A level line of 2 kilometres joins two points of the same height, 1,037 metres',
+                'A row of boxes: two things, one difference, it changes its sign. Below them four uses']),
+    'vi': dict(
+        hour='giờ trong ngày', place='khoảng cách từ cây cầu (m)', monday='Thứ Hai, đi lên', tuesday='Thứ Ba, đi xuống', meet='mười giờ rưỡi, 1450 m', ahead='Thứ Hai trừ Thứ Ba (m)',
+        zero='bằng nhau: hiệu là 0', behind='Thứ Hai ở phía sau', front='Thứ Hai ở phía trước', before='trước', after='sau', left='cọc trái', right='cọc phải', fold='chỗ gập', here='2 vẫn ở 2',
+        old='chỗ cũ (m)', new='chỗ mới (m)', diagonal='cũ = mới', fixed='điểm bất động 2', cheats=['bị cắt', 'bị đẩy', 'mất đầu mút', 'dài vô tận'], cx='chỗ cũ', cy='chỗ mới',
+        cube='x³', others='15x²', x='x', loud='độ lớn', equal='bằng nhau tại 15', km='khoảng cách từ căn lều (km)', height='độ cao (m)', alice='Alice', oliver='Oliver', half='nửa vòng: 2 km', thousand='',
+        road=[('Hai thứ', 'có lúc nào bằng nhau?'), ('Một hiệu', 'có lúc nào bằng 0?'), ('Hiệu đổi dấu', 'nên dọc đường bằng 0'),
+              ('Hai ngày', 'cùng chỗ, cùng giờ'), ('Sợi dây, cosin', 'một điểm bất động'), ('Bậc lẻ', 'một nghiệm'), ('Nửa vòng', 'cùng một độ cao')],
+        titles=['Hai đường theo giờ từ 8 đến 16. Một đường đi lên từ 0 đến 3200 mét, đường kia đi xuống 0. Hai đường cắt nhau lúc mười giờ rưỡi ở 1450 mét',
+                'Một đường theo giờ, từ âm 3200 đến 3200, đi qua 0 lúc mười giờ rưỡi',
+                'Một sợi dây thẳng giữa hai cây cọc, bên dưới là sợi dây ấy sau khi ném, bị gập lại. Mũi tên cho thấy mẩu ở mét thứ 2 rơi lại mét thứ 2',
+                'Một hình vuông có đường chéo. Đường cong của sợi dây bắt đầu ở độ cao 4, xuống 1, lên 8, và cắt đường chéo ở 2',
+                'Bốn hình vuông nhỏ có đường chéo và một đường không gặp đường chéo',
+                'Hai đường cong x mũ ba và 15 lần x bình phương từ 0 đến 20, gặp nhau ở 15, sau đó x mũ ba ở trên',
+                'Các độ cao của vòng dạo. Một đoạn nằm ngang dài 2 kilômét nối hai điểm cùng cao 1037 mét',
+                'Một hàng ô: hai thứ, một hiệu, hiệu đổi dấu. Bên dưới là bốn cách dùng']),
+}
 
 
-def dial(x, y, r, h):
-    """The height glass with a scale from 800 to 1,500 metres and the needle at h."""
-    a = lambda v: radians(210-(v-800)/700*240)                                # noqa: E731
-    g = [line(x, y-r-26, x-20, y-r+4, INK, 2), line(x, y-r-26, x+20, y-r+4, INK, 2), f'<circle cx="{x}" cy="{y-r-28}" r="5" fill="{INK}"/>']
-    g += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', f'<circle cx="{x}" cy="{y}" r="{r-9}" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>']
-    for v in range(800, 1501, 50):
-        big = v % 100 == 0
-        c, s = cos(a(v)), -sin(a(v))
-        g.append(line(x+c*(r-14), y+s*(r-14), x+c*(r-(26 if big else 21)), y+s*(r-(26 if big else 21)), INK, 2.2 if big else 1.2))
-        if big and v % 200 == 0 or v == 1300 != h:
-            g.append(text(x+c*(r-43), y+s*(r-43)+6, str(v), 16))
-    g += [arrow(x, y, x+cos(a(h))*(r-30), y-sin(a(h))*(r-30), RED, 4, 13), f'<circle cx="{x}" cy="{y}" r="7" fill="{INK}"/>']
-    return g
+def thousand(t, n):
+    return f'{n:,}'.replace(',', t['thousand']).replace('-', '−')
 
 
-# 1: the glass on two days
-W, H = 640, 340
-body = [f'<rect width="{W}" height="{H}" fill="#e8dcc4"/>']+[line(x, 0, x, H, '#d8c9aa', 2) for x in range(40, W, 80)]
-body += [f'<g>{"".join(dial(168, 176, 106, 1300))}</g>', f'<g>{"".join(dial(472, 176, 106, 1352))}</g>']
-body += [text(168, 324, '1300', 26), text(472, 324, '1352', 26, RED)]
-# the evening and the storm in two small windows
-body += [f'<rect x="290" y="30" width="60" height="52" fill="#33475a" stroke="{INK}" stroke-width="3"/>', f'<circle cx="332" cy="48" r="8" fill="{GOLD}"/>']
-body += [f'<rect x="290" y="96" width="60" height="52" fill="{SKY}" stroke="{INK}" stroke-width="3"/>']+[line(296+dx, 104+dy, 308+dx, 108+dy, PAPER, 4) for dx, dy in ((0, 0), (20, 4), (38, -2), (6, 16), (28, 18), (2, 32), (18, 30), (36, 32))]
-body += [arrow(286, 56, 268, 56+30, INK, 1.8), arrow(354, 122, 372, 128, INK, 1.8)]
-save('1-glass.svg', W, H, body, 'The same round glass twice. In the evening the needle stands at 1300, in the morning, with a storm behind the window, at 1352')
+def days(s, t, low, high, step, y0, tall, name):
+    """Hours to the right, metres upwards."""
+    def at(x, y):
+        return 90 + (float(x) - 8) * 70, y0 - (float(y) - low) / (high - low) * tall
+    for v in range(low, high + 1, step):
+        s.line(*at(8, v), *at(16, v), PALE, 1)
+        s.text(80, at(8, v)[1] + 5, thousand(t, v), '#666', at='end', size=14)
+    for h in range(8, 17):
+        s.line(at(h, 0)[0], y0, at(h, 0)[0], y0 + 5, GREY, 1.2)
+        s.text(at(h, 0)[0], y0 + 21, h, '#666', size=14)
+    s.line(90, y0, 650, y0, GREY, 1.5)
+    s.line(90, y0, 90, y0 - tall - 14, GREY, 1.5)
+    s.text(370, y0 + 44, t['hour'], size=15)
+    s.text(20, y0 - tall - 24, name, at='start', size=15)
+    return at
 
-# 2: the stairs
-W, H, n, sx, sy = 640, 420, 12, 40, 25
-x0, y0 = 90, 384
-body = [f'<rect width="{W}" height="{H}" fill="#e8dcc4"/>', f'<rect y="{y0}" width="{W}" height="{H-y0}" fill="{WOOD}"/>']
-top = [(x0+i*sx, y0-i*sy) for i in range(n+1)]
-d = f'M{x0} {y0} '+' '.join(f'V{y0-(i+1)*sy} H{x0+(i+1)*sx}' for i in range(n))+f' H{W} V{y0} Z'
-body += [f'<path d="{d}" fill="{STONE}" stroke="{INK}" stroke-width="2"/>']
-at = lambda i: (x0+(i-.5)*sx, y0-i*sy)                                         # noqa: E731   the middle of step i
-gx, gy = at(5)
-ox, oy = at(7)
-body += [person(GUIDE, gx-2, gy, .86, 1, 12), person('oliver', ox, oy, .82, -1, 10)]
-bx, by = gx+40, gy-83
-body += [f'<path d="M{bx-20} {by-8} h40 l-6 22 h-28 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>', f'<ellipse cx="{bx-7}" cy="{by-11}" rx="11" ry="7" fill="#d9a65a" stroke="{INK}" stroke-width="1.2"/><ellipse cx="{bx+8}" cy="{by-12}" rx="10" ry="7" fill="#d9a65a" stroke="{INK}" stroke-width="1.2"/>']
-body += [f'<path d="M{ox+10} {oy-62} l22 4 l2 34 l-26 2 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>', f'<path d="M{ox+12} {oy-61} l9 13 l11 -9" fill="none" stroke="{INK}" stroke-width="1.3"/>']
-body += [arrow(110, 296, 178, 253, BLUE, 5, 16), arrow(470, 40, 402, 82, RED, 5, 16)]
-cx, cy = at(1)
-body += [cat(cx-62, y0, .8)]
-save('2-stairs.svg', W, H, body, 'On a narrow stair an old man with a bread basket goes up and a boy with a bag of letters comes down. They stand in front of each other in the middle')
 
-# 3: two days in one picture
-W, H = 640, 440
-X, Y = lambda t: 74+(t-480)*536/480, lambda p: 384-p*5.4
-body = [f'<rect x="{X(620):.1f}" y="{Y(32):.1f}" width="{X(685)-X(620):.1f}" height="{Y(16)-Y(32):.1f}" fill="{GOLD}" opacity=".5" stroke="{INK}" stroke-width="1.6"/>']
-body += [line(74, Y(p), 610, Y(p), SOFT, 1.4) for p in nums['POLES']]+[text(56, Y(p)+6, str(p), 19, INK, 'end') for p in nums['POLES']]
-body += [line(X(t), Y(0), X(t), Y(0)+7, INK, 1.6) for t in range(480, 961, 60)]+[text(X(t), Y(0)+28, str(t//60), 19) for t in range(480, 961, 120)]
-for times, c in ((nums['UP'], BLUE), (nums['DOWN'], RED)):
-    pts = [(X(t), Y(p)) for t, p in zip(times, nums['POLES'], strict=True)]
-    body += ['<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f'" fill="none" stroke="{c}" stroke-width="4" stroke-linejoin="round"/>']+[f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="{c}"/>' for x, y in pts]
-body += [arrow(X(486), Y(9), X(520), Y(15), BLUE, 3), arrow(X(500), Y(66)+4, X(530), Y(58)-8, RED, 3), line(74, Y(0), 74, Y(66), INK, 2), line(74, Y(0), 616, Y(0), INK, 2)]
-save('3-days.svg', W, H, body, 'A picture with the hours from 8 to 16 and the poles from 0 to 64. A blue line goes up, a red line goes down, and they cross in a yellow box between pole 16 and pole 32')
+def two_days(t, num):
+    s = Sheet(700, 372)
+    at = days(s, t, 0, 3200, 400, 318, 272, t['place'])
+    s.curve([at(h, v) for h, v in DOWN.items()], ORANGE, 3)
+    s.curve([at(h, v) for h, v in UP.items()], BLUE, 3)
+    x, y = at(F(21, 2), 1450)
+    s.line(x, y, x, 318, INK, 1.2, '4 4')
+    s.line(90, y, x, y, INK, 1.2, '4 4')
+    s.dot(x, y, INK, 7)
+    s.line(x + 4, y - 12, x + 20, y - 74, INK, 1.2)
+    s.text(x + 2, y - 82, t['meet'], at='start', bold=True)
+    s.text(at(14, 0)[0] + 20, at(0, 2500)[1] + 26, t['monday'], BLUE, at='start')
+    s.text(at(9, 0)[0] + 16, at(0, 2600)[1] - 12, t['tuesday'], ORANGE, at='start')
+    return s
 
-# 4: the strip beside the path
-W, H, L, U = 640, 250, 40, 560/64
-a, b = 14, 40                                                                 # the strip lies from pole 14 to pole 40, so mark p lies at a+p*(b-a)/64
-fix = a/(1-(b-a)/64)
-assert abs(a+fix*(b-a)/64-fix) < 1e-9
-body = [f'<rect width="{W}" height="{H}" fill="{SNOW}"/>', line(L, 186, L+64*U, 186, INK, 3)]
-body += [line(L+p*U, 186, L+p*U, 168 if p % 16 == 0 else 176, WOOD, 4) for p in range(0, 65, 4)]+[text(L+p*U, 216, str(p), 19) for p in (0, 16, 32, 48, 64)]
-xa, xb = L+a*U, L+b*U
-body += [f'<rect x="{xa}" y="84" width="{xb-xa}" height="46" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>']
-for p in range(0, 65, 16):
-    x = xa+p*(xb-xa)/64
-    body += [line(x, 130, x, 118, INK, 2), text(x+(9 if p == 0 else -9 if p == 64 else 0), 110, str(p), 16)]
-    body += [line(x, 134, L+p*U, 164, SOFT, 2)]
-xf = L+fix*U
-body += [line(xf, 60, xf, 186, RED, 3), f'<circle cx="{xf:.1f}" cy="186" r="7" fill="{RED}"/>', f'<circle cx="{xf:.1f}" cy="124" r="5" fill="{RED}"/>', arrow(xf, 30, xf, 56, RED, 3, 12)]
-save('4-strip.svg', W, H, body, 'A small strip with marks from 0 to 64 lies beside a long path with the same marks. At one place, drawn in red, both have the same mark')
 
-# the play on paper: a square with two lines
-W, H = 620, 260
-body = [f'<rect x="190" y="24" width="240" height="212" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>']
-body += [f'<path d="M190 236 C250 220 240 120 300 130 S350 170 430 60" fill="none" stroke="{BLUE}" stroke-width="4"/>', f'<path d="M190 24 C230 40 236 90 290 100 S330 200 400 236" fill="none" stroke="{RED}" stroke-width="4"/>']
-body += [text(160, 238, '1', 24, BLUE), text(160, 42, '2', 24, RED), text(464, 140, '?', 40, GOLD), f'<circle cx="190" cy="236" r="6" fill="{BLUE}"/>', f'<circle cx="190" cy="24" r="6" fill="{RED}"/>']
-save('play-still.svg', W, H, body, 'A square. One line starts at the bottom left and one at the top left, and they cross')
+def difference(t, num):
+    s = Sheet(700, 372)
+    at = days(s, t, -3200, 3200, 1600, 318, 272, t['ahead'])
+    s.rect(90, at(8, 0)[1], 560, 136, SAND)
+    s.line(*at(8, 0), *at(16, 0), INK, 1.8)
+    stops = sorted(set(UP) | set(DOWN))
+    s.curve([at(h, apart(h)) for h in stops], BLUE, 3.5)
+    s.dot(*at(F(21, 2), 0), INK, 7)
+    s.text(at(10.5, 0)[0] + 18, at(8, 0)[1] + 24, t['zero'], at='start', bold=True)
+    s.text(at(12.7, 0)[0], at(8, -2000)[1], t['behind'], '#555')
+    s.text(at(9.6, 0)[0], at(8, 2000)[1], t['front'], '#555')
+    return s
+
+
+def thrown(t, num):
+    s = Sheet(700, 330)
+
+    def at(x):
+        return 80 + 54 * x
+    for x, words, side in ((0, t['left'], 'start'), (10, t['right'], 'end')):
+        s.line(at(x) + (-6 if x == 0 else 6), 44, at(x) + (-6 if x == 0 else 6), 262, '#8a6a45', 8)
+        s.text(at(x) + (-12 if x == 0 else 12), 28, words, at=side, size=15)
+    s.text(12, 85, t['before'], at='start', size=15)
+    s.text(12, 215, t['after'], at='start', size=15)
+    s.line(at(0), 80, at(10), 80, BLUE, 6)
+    # after the throw: from 4 back to 1, and from 1 on to 8
+    s.path(f'M{at(4)} 196H{at(1)}a9 9 0 0 0 0 18H{at(8)}', stroke=BLUE, width=6)
+    for a, b, y in ((0, 4, 196), (10, 8, 214)):
+        s.arrow(at(a), 92, at(b), y - 7, GREY, 1.6, '5 5')
+    s.arrow(at(2), 92, at(2), 187, ORANGE, 2.5)
+    for a in (0, 2, 3, 10):
+        s.dot(at(a), 80, ORANGE if a == 2 else INK, 6)
+        s.text(at(a) + (0 if a not in (0, 10) else 14 if a == 0 else -14), 66, a, size=15, bold=a == 2)
+    s.dot(at(4), 196, INK, 6)
+    s.dot(at(2), 196, ORANGE, 6)
+    s.dot(at(8), 214, INK, 6)
+    s.text(at(1), 246, t['fold'], size=15)
+    s.text(at(2) - 12, 168, t['here'], at='end', size=15, bold=True)
+    for v in range(0, 11):
+        s.line(at(v), 276, at(v), 283, GREY, 1.3)
+        s.text(at(v), 303, v, '#666', size=14)
+    s.line(at(0), 276, at(10), 276, GREY, 1.5)
+    s.text(at(10) + 14, 303, 'm', '#666', size=14, at='start')
+    return s
+
+
+def square(t, num):
+    s = Sheet(700, 410)
+    x0, y0, u = 190, 350, 30
+
+    def at(x, y):
+        return x0 + u * float(x), y0 - u * float(y)
+    s.rect(x0, y0 - 300, 300, 300, SAND)
+    for v in range(0, 11, 2):
+        s.line(*at(v, 0), *at(v, 10), PALE, 1)
+        s.line(*at(0, v), *at(10, v), PALE, 1)
+        s.text(at(v, 0)[0], y0 + 21, v, '#666', size=14)
+        s.text(x0 - 10, at(0, v)[1] + 5, v, '#666', at='end', size=14)
+    s.line(*at(0, 0), *at(10, 10), GREY, 2, '8 6')
+    s.curve([at(x, rope(x)) for x in (0, 3, 10)], BLUE, 3.5)
+    s.dot(*at(0, 4), BLUE, 6)
+    s.dot(*at(10, 8), BLUE, 6)
+    s.dot(*at(2, 2), ORANGE, 7)
+    s.line(*at(2.3, 5.4), *at(2.05, 2.4), INK, 1.2)
+    s.text(at(2.5, 0)[0], at(0, 5.7)[1], t['fixed'], bold=True)
+    s.text(at(8, 0)[0] - 4, at(0, 8.6)[1], t['diagonal'], '#555', at='end', size=15)
+    s.text(x0 + 150, y0 + 46, t['old'], size=15)
+    s.text(x0 - 40, 32, t['new'], size=15)
+    return s
+
+
+def cheats(t, num):
+    s = Sheet(700, 250)
+    for k, name in enumerate(t['cheats']):
+        x0, y0, u = 34 + k * 172, 206, 12
+
+        def at(x, y, x0=x0, y0=y0, u=u):
+            return x0 + u * x, y0 - u * y
+        s.text(x0 + 60, 24, name, bold=True)
+        if k < 3:
+            s.rect(x0, y0 - 120, 120, 120, SAND, PALE)
+            s.line(*at(0, 0), *at(10, 10), GREY, 1.8, '6 5')
+        else:
+            s.line(*at(-1, -1), *at(11, 11), GREY, 1.8, '6 5')
+        if k == 0:
+            s.line(*at(0, 5), *at(5, 10), BLUE, 3)
+            s.line(*at(5, 0), *at(10, 5), BLUE, 3)
+            s.ring(*at(5, 10), 5, colour=BLUE, width=2, dash='')
+            s.dot(*at(5, 0), BLUE, 5)
+        elif k == 1:
+            s.line(*at(0, 2), *at(10, 12), BLUE, 3)
+            s.dot(*at(10, 12), BLUE, 5)
+        elif k == 2:
+            s.line(*at(0, 0), *at(10, 5), BLUE, 3)
+            s.dot(*at(0, 0), '#fff', 5)
+            s.ring(*at(0, 0), 5, colour=BLUE, width=2, dash='')
+        else:
+            s.arrow(*at(4, 6), *at(10, 12), BLUE, 3)
+            s.arrow(*at(6, 8), *at(-2, 0), BLUE, 3)
+    s.arrow(34, 236, 74, 236, GREY, 1.6)
+    s.text(82, 241, t['cx'], '#555', at='start', size=14)
+    s.arrow(14, 206, 14, 72, GREY, 1.6)
+    s.text(8, 60, t['cy'], '#555', at='start', size=14)
+    return s
+
+
+def loud(t, num):
+    s = Sheet(700, 340)
+
+    def at(x, y):
+        return 100 + 26 * x, 286 - y * .03
+    for v in range(0, 8001, 2000):
+        s.line(*at(0, v), *at(20, v), PALE, 1)
+        s.text(90, at(0, v)[1] + 5, thousand(t, v), '#666', at='end', size=14)
+    for x in range(0, 21, 5):
+        s.line(at(x, 0)[0], 286, at(x, 0)[0], 291, GREY, 1.2)
+        s.text(at(x, 0)[0], 307, x, '#666', size=14)
+    s.line(100, 286, 620, 286, GREY, 1.5)
+    s.line(100, 286, 100, 32, GREY, 1.5)
+    xs = [i / 4 for i in range(81)]
+    s.curve([at(x, 15 * x * x) for x in xs], ORANGE, 3)
+    s.curve([at(x, x**3) for x in xs], BLUE, 3.5)
+    s.line(at(15, 0)[0], 286, *at(15, 3375), INK, 1.2, '4 4')
+    s.dot(*at(15, 3375), INK, 6)
+    s.text(at(15, 0)[0] - 16, at(0, 3375)[1] - 8, t['equal'], at='end', bold=True)
+    s.text(at(20, 0)[0] + 8, at(0, 8000)[1] + 5, t['cube'], BLUE, at='start', bold=True)
+    s.text(at(20, 0)[0] + 8, at(0, 6000)[1] + 5, t['others'], ORANGE, at='start', bold=True)
+    s.text(632, 291, t['x'], at='start', size=15)
+    s.text(76, 20, t['loud'], size=15)
+    return s
+
+
+def round_walk(t, num):
+    s = Sheet(700, 340)
+
+    def at(x, y):
+        return 90 + 135 * float(x), 286 - (float(y) - 920) * 1.15
+    for v in range(920, 1121, 40):
+        s.line(*at(0, v), *at(4, v), PALE, 1)
+        s.text(80, at(0, v)[1] + 5, thousand(t, v), '#666', at='end', size=14)
+    for x in range(5):
+        s.line(at(x, 0)[0], 286, at(x, 0)[0], 291, GREY, 1.2)
+        s.text(at(x, 0)[0], 307, x, '#666', size=14)
+    s.line(90, 286, 630, 286, GREY, 1.5)
+    s.line(90, 286, 90, 40, GREY, 1.5)
+    s.curve([at(x, climb(x)) for x in range(5)], BLUE, 3.5)
+    a, b = at(SAME, climb(SAME)), at(SAME + 2, climb(SAME + 2))
+    s.line(*a, *b, ORANGE, 2.5, '8 6')
+    for (x, y), name, side in ((a, t['alice'], 14), (b, t['oliver'], 14)):
+        s.dot(x, y, INK, 7)
+        s.text(x + side, y + (22 if name == t['alice'] else -8), name, at='start', bold=True)
+    s.text((a[0] + b[0]) / 2 + 20, a[1] - 8, t['half'], size=15)
+    s.text(360, 330, t['km'], size=15)
+    s.text(20, 26, t['height'], at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 216)
+    for i, (title, line) in enumerate(t['road'][:3]):
+        x = 12 + i * 240
+        s.rect(x, 14, 196, 68, SAND, INK, r=9)
+        s.text(x + 98, 43, title, bold=True)
+        s.text(x + 98, 65, line, size=14)
+        if i < 2:
+            s.arrow(x + 200, 48, x + 236, 48, INK, 2)
+    s.line(590, 86, 590, 108, INK, 2)
+    s.line(88, 108, 612, 108, INK, 2)
+    for i, (title, line) in enumerate(t['road'][3:]):
+        x = 10 + i * 173
+        s.arrow(x + 80, 108, x + 80, 130, INK, 2)
+        s.rect(x, 134, 161, 68, '#fff', INK, r=9)
+        s.text(x + 80, 163, title, bold=True)
+        s.text(x + 80, 185, line, size=14)
+    return s
+
+
+PICTURES = [two_days, difference, thrown, square, cheats, loud, round_walk, road]
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{i:02d}', lang, t['titles'][i - 1])
+
+
+if __name__ == '__main__':
+    assert between(UP, 9) == 700
+    both(draw, TEXT)

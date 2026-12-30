@@ -87,7 +87,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 2.1 | The Lamps along the Channel | Những ngọn đèn dọc luồng nước | Lamp 1, lamp 2, lamp 3. The pilot asks not where a lamp is, but where they all go |
+| 2.1 | The Lamps along the Channel | Những ngọn đèn dọc luồng thuyền | Lamp 1, lamp 2, lamp 3. The pilot asks not where a lamp is, but where they all go |
 | 2.2 | Name How Near | Cứ nói gần bao nhiêu | Oliver says "a hair's breadth", and the bet names the day. He says less, and it names a later one |
 | 2.3 | You Cannot Land in Two Harbours | Không thể cập hai bến | Two sailors expect the boat in two places. From some day on it would have to be near to both |
 | 2.4 | Two Boats on One Rope | Hai con thuyền chung một dây | If each boat comes to rest, the rope between them does too |

@@ -1,231 +1,183 @@
 ---
 title: Bốn hình vuông lúc nào cũng đủ
+form: 2
+quote: "Tôi chơi đàn là vì cái bánh. Cứ cho cái bánh một sàn riêng, tôi sẽ chơi đúng nốt."
+by: "Người kéo vĩ cầm bè hai trong ban nhạc"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ông Rennagrun lát mỗi xe gạch thành hai mặt sàn vuông, mà với năm làng thì không bao giờ được. Họ bỏ đi, rồi Oliver và Alice tìm thấy họ bên cái giếng của thị trấn, ở nhà số không. Gạch của họ xếp trước một lò nung, chờ người ta nghiền ra rải đường. Đêm qua một cô bé làng Bảy hỏi vì sao lại phải là *hai* mặt sàn, và không ai trả lời được. Hôm nay là thứ Sáu, ngày 40, và tám giờ thì lò mở cửa.
+Bác Rennagrun cắn một miếng bánh và cắn trúng một lá thư.
+
+Thư của làng bảy người, bánh cũng của làng ấy. Họ viết trên giấy đẹp rồi nướng vào giữa ruột bánh cho khỏi thất lạc. *Kính gửi bác thợ lát sàn,* thư viết, *theo lệ, người nhảy có một sàn và ban nhạc có một sàn, vì cả hai đều cần. Chúng tôi đã bàn kỹ. Ở làng chúng tôi, cái bánh cũng cần một sàn để đặt bàn. Bà cũng cần một sàn, vì Bà muốn ngồi ghế xem mọi người nhảy. Làng chúng tôi vẫn bảy người.*
+
+Bác Rennagrun đọc to lên, rồi xin lỗi tờ giấy, vì bác đã lỡ cắn mất một góc. Bác lấy bảy viên gạch trên xe xuống. Bốn viên làm sàn cho người nhảy. Một viên cho ban nhạc, một viên cho cái bánh, một viên cho Bà. Bác đứng dậy đếm xem trên xe còn mấy viên. Không còn viên nào.
+
+"Thế những làng đến sau thì sao ạ?" cô bé Alice hỏi, mắt vẫn để ý phần bánh còn lại. "Bốn sàn có đủ cho *tất cả mọi người* không?"
+
+## Sàn lớn nhất trước đã
+
+![Hình 1. Xe bảy viên lát thành bốn sàn: 4 + 1 + 1 + 1.](figs/01-vi.svg)
+
+Luật mới là thế này. Xe $n$ viên được lát thành bốn sàn vuông, $n=a^2+b^2+c^2+d^2$. Sàn có thể để trống, nên xe nào lát được hai sàn thì cũng lát được bốn. Làng mười một người có thể quay lại, vì $11=9+1+1+0$, và bây giờ bác làm bánh đã có chỗ.
+
+Cậu bé Oliver bắt tay vào ngay, và cậu có cách riêng. Lát sàn lớn nhất có thể, rồi lát sàn lớn nhất từ chỗ còn lại, cứ thế mà làm. Lúc đầu mọi việc đều ổn. Rồi đến xe hai mươi ba viên.
+
+![Hình 2. Xe hai mươi ba viên. Ai bắt đầu bằng sàn lớn nhất thì cần năm sàn. Bắt đầu bằng chín viên thì bốn sàn là đủ.](figs/02-vi.svg)
+
+Cậu lát mười sáu viên, rồi bốn viên, thế là còn ba viên lẻ mà chỉ còn hai sàn. Nhưng $23=9+9+4+1$. Vậy cách làm tham lam có thể hỏng ở chỗ cách khác vẫn được, và khi hỏng thì chẳng ai biết là tại xe gạch hay tại cách làm.
+
+| Xe gạch | Bốn sàn |
+|---:|---|
+| $7$ | $4+1+1+1$ |
+| $15$ | $9+4+1+1$ |
+| $23$ | $9+9+4+1$ |
+| $28$ | $25+1+1+1$ |
+| $1001$ | $961+36+4+0$ |
+
+Alice thử thêm hai mươi xe nữa, xe nào cũng được. Cô nghĩ biết đâu chỉ là các xe nhỏ gặp may, còn ở tận đâu đó, chừng một trăm nghìn viên, sẽ có một xe cần đến sàn thứ năm. Có thử mãi thì cũng không biết được. Thử hết các xe đến một triệu viên rồi, ta vẫn chưa biết gì về xe tiếp theo.
+
+## Bốn cạnh nhân bốn cạnh
+
+Hồi còn hai sàn, biết xe gạch gồm những thừa số nào là đỡ được khối việc. Quy tắc nhân ở truyện 6.3 gộp hai xe tốt thành một xe tốt. Có quy tắc như thế cho bốn sàn không? Có, và Leonhard Euler đã viết ra năm 1748. Ông tìm ra bằng cách nào thì truyện này không kể. Người ta gọi đó là **hằng đẳng thức Euler**:
+
+$$\begin{gathered}(a^2+b^2+c^2+d^2)(w^2+x^2+y^2+z^2)=\\(aw+bx+cy+dz)^2+(ax-bw+cz-dy)^2\\{}+(ay-bz-cw+dx)^2+(az+by-cx-dw)^2\end{gathered}$$
+
+Trông như nhà in đánh đổ khay chữ. Nhưng ta có thể kiểm tra bằng tay, và chỉ phải xem hai loại số hạng.
+
+![Hình 3. Bốn cạnh mới. Mỗi hàng có bốn tích, và mỗi tích trong mười sáu tích xuất hiện đúng một lần.](figs/03-vi.svg)
+
+Khi bình phương bốn hàng rồi cộng lại, trước hết ta được bình phương của từng tích trong mười sáu tích, như $a^2w^2$. Gộp lại, chúng đúng là vế trái. Sau đó đến các số hạng pha trộn. Chẳng hạn hàng thứ nhất có $2\cdot aw\cdot bx$. Hàng thứ hai có $2\cdot ax\cdot(-bw)$. Vẫn bốn chữ ấy nhưng trái dấu, nên chúng triệt tiêu nhau. Các số hạng khác cũng vậy.
+
+Thế là tích của hai xe lát được bốn sàn cũng là một xe lát được bốn sàn. Các xe $0$ và $1$ vốn là số chính phương, mọi số khác đều là tích của các số nguyên tố, và $2=1+1+0+0$. *Lát được các số nguyên tố lẻ thì lát được tất cả.*
+
+Ba sàn có đủ không? Với ba sàn thì ngay cả một quy tắc như thế cũng không có. $3=1+1+1$ và $21=16+4+1$, nhưng với $3\cdot21=63$ thì ba bình phương không đủ, bạn thử hết các trường hợp là thấy. Hai sàn thì có quy tắc nhân, ba sàn thì không, đến bốn sàn lại có.
+
+## Tám vị khách và bảy chiếc ghế
+
+Vậy cho $p$ là một số nguyên tố lẻ. Tìm ngay bốn bình phương cho $p$ thì khó. Tìm cho *một bội nào đó* của $p$ thì đỡ khó hơn nhiều. Ta làm bằng những chiếc ghế, như ở truyện 6.1.
+
+Lấy $p=7$. Bốn vị khách đầu mang các số $x=0,1,2,3$, và mỗi người ngồi vào chiếc ghế mang số dư của $x^2$. Bốn vị khách nữa mang các số $y=0,1,2,3$. Họ ngồi ở đâu? Ta muốn $x^2+y^2+1$ là bội của $7$. Muốn thế thì $x^2$ và $-1-y^2$ phải có cùng số dư. Vậy khách $y$ ngồi vào ghế mang số dư của $-1-y^2$. Gặp số âm thì cứ cộng thêm $7$ cho đến khi hết âm. Với $y=3$, ta được $-10+14=4$.
+
+![Hình 4. Bảy chiếc ghế cho số nguyên tố 7. Khách màu xanh ngồi theo số dư của bình phương, khách màu cam theo số dư của −1 − y². Trên ghế 2 và trên ghế 4 đều có hai người gặp nhau.](figs/04-vi.svg)
+
+Hai người cùng nhóm không bao giờ chung ghế. Nếu $7$ là ước của $x^2-x'^2=(x-x')(x+x')$ thì $7$ phải là ước của một trong hai ngoặc, mà cả hai đều nhỏ hơn $7$ và khác $0$, vì $x$ và $x'$ khác nhau và nằm từ $0$ đến $3$. Vậy có tám khách, mỗi nhóm bốn người, và có bảy chiếc ghế. Phải có một người nhóm đầu ngồi chung với một người nhóm sau. Ở đây chuyện ấy còn xảy ra hai lần. Hãy lấy ghế $4$, với $x=2$ và $y=3$:
+
+$$2^2+3^2+1^2+0^2=14=2\cdot7$$
+
+Với số nguyên tố lẻ $p$ nào cũng thế. Các số chạy từ $0$ đến $\tfrac{p-1}2$, tức là mỗi nhóm có $\tfrac{p+1}2$ khách và tất cả có $p+1$ khách. Hai người chung ghế cho $x^2+y^2+1^2+0^2=m\cdot p$. Và $m$ nhỏ hơn $p$, vì $x$ và $y$ đều nhỏ hơn $\tfrac p2$, nên tổng nhỏ hơn $\tfrac{p^2}2+1$, mà số này nhỏ hơn $p^2$.
+
+## Bội chẵn thì chia đôi
+
+Bây giờ ta có một bội, nhưng ta muốn chính $p$ cơ. Bác Rennagrun nhìn bốn sàn của xe mười bốn viên, $9+4+1+0$, và không biết làm sao để có bảy. Nửa của chín viên thì đâu thành sàn. Nhưng hai sàn gộp lại thì chia đôi được. Lấy hai cạnh $a$ và $b$ cùng lẻ hoặc cùng chẵn. Khi đó nửa tổng và nửa hiệu của chúng là số nguyên, và
+
+$$\left(\tfrac{a+b}2\right)^2+\left(\tfrac{a-b}2\right)^2=\tfrac{a^2+b^2}2$$
+
+Hai cạnh $3$ và $1$ thành $2$ và $1$. Hai cạnh $2$ và $0$ thành $1$ và $1$. Và $4+1+1+1=7$, đúng những sàn mà ngôi làng đã xin.
+
+![Hình 5. Chia đôi hai cặp sàn. Chín và một thành bốn và một, bốn và không thành một và một.](figs/05-vi.svg)
+
+Lúc nào cũng tìm được những cặp như thế sao? Nếu tổng là số chẵn thì số các cạnh lẻ là số chẵn: không, hai hoặc bốn. Vậy bao giờ cũng ghép được lẻ với lẻ và chẵn với chẵn.
+
+## Bội lẻ cũng nhỏ đi
+
+Nếu $m$ lẻ và khác $1$ thì không chia đôi được. Lấy $21=3\cdot7$ với các sàn $16+4+1+0$, vậy $m=3$ và các cạnh là $4,2,1,0$. Lần này hãy thay mỗi cạnh bằng số dư khi chia cho $3$, nhưng lấy số dư *gần số 0 nhất*, và cho phép dấu trừ: $1,-1,1,0$. Đó là những số nhỏ. Tổng bình phương của chúng là $3=3\cdot1$. Tổng này lại là một bội của $m$, vì mỗi số nhỏ có cùng số dư với cạnh của nó.
+
+Bây giờ dùng hằng đẳng thức Euler. Đặt $a,b,c,d=4,2,1,0$ và $w,x,y,z=1,-1,1,0$ vào đó. Bốn cạnh mới là $3$, $-6$, $3$ và $3$, và tổng bình phương của chúng là $21\cdot3=63$. Cạnh nào cũng chia hết cho $3$. Còn lại các cạnh $1,-2,1,1$, và
+
+$$1^2+2^2+1^2+1^2=7$$
+
+Lúc nào cũng được như vậy sao? Viết bội ấy là $m\cdot p$, và tổng bình phương của các số nhỏ là $m\cdot r$. Ở đây $m=3$, $p=7$ và $r=1$.
+
+- Cả bốn cạnh mới đều là bội của $m$. Cạnh thứ nhất là $4\cdot1+2\cdot(-1)+1\cdot1+0\cdot0=3$. Ở đây $1$ có cùng số dư với $4$, còn $-1$ có cùng số dư với $2$. Vậy cạnh ấy có cùng số dư với $4\cdot4+2\cdot2+1\cdot1+0\cdot0=21$, tức là $0$. Viết bằng chữ, $aw+bx+cy+dz$ có cùng số dư với $a^2+b^2+c^2+d^2=mp$. Cũng thế, cạnh thứ hai có cùng số dư với $ab-ba+cd-dc=0$, cạnh thứ ba với $ac-bd-ca+db=0$, cạnh thứ tư với $ad+bc-cb-da=0$.
+- Vậy có thể chia mỗi cạnh cho $m$. Khi đó tổng các bình phương được chia cho $m\cdot m$. Trong ví dụ, $21\cdot3$ chia cho $9$ còn $7$. Viết bằng chữ, $mp\cdot mr$ chia cho $m\cdot m$ còn $r\cdot p$.
+- Và $r$ nhỏ hơn $m$, vì mỗi số nhỏ nằm giữa $-\tfrac m2$ và $\tfrac m2$. Bình phương của nó nhỏ hơn $\tfrac{m^2}4$, nên bốn bình phương cộng lại nhỏ hơn $m^2$.
+
+Có thể xảy ra $r=0$ không? Khi đó mọi số dư đều bằng $0$, nên $m$ là ước của cả bốn cạnh, $m^2$ là ước của $mp$, và $m$ là ước của số nguyên tố $p$. Nhưng $m$ nằm giữa $1$ và $p$. Vậy chuyện đó không xảy ra.
+
+Thế là mỗi bội dẫn đến một bội nhỏ hơn, cho đến khi $m=1$. Cách đi như vậy, mỗi bước một số nguyên dương nhỏ hơn nên phải có lúc dừng, gọi là **phép xuống thang**. Đây là các bậc thang cho số $67$. Những chiếc ghế đã cho $26^2+23^2+1^2+0^2=1206$:
+
+| Bội | $m$ | Bốn cạnh |
+|---:|---:|---|
+| $1206$ | $18$ | $26$, $23$, $1$, $0$ |
+| $603$ | $9$ | $13$, $13$, $12$, $11$ |
+| $335$ | $5$ | $18$, $3$, $1$, $1$ |
+| $134$ | $2$ | $8$, $6$, $5$, $3$ |
+| $67$ | $1$ | $7$, $4$, $1$, $1$ |
+
+![Hình 6. Phép xuống thang cho 67. Số m chẵn thì chia đôi, số m lẻ thì thay bằng r nhỏ hơn, và khi đến 1 thì lát được số nguyên tố.](figs/06-vi.svg)
+
+Vậy là chắc chắn. *Mỗi số nguyên không âm là tổng của bốn bình phương*, và không xe gạch nào cần đến sàn thứ năm. Joseph-Louis Lagrange là người đầu tiên công bố một chứng minh, vào năm 1770.
+
+## Chiếc hộp khóa
+
+Ngoài bác Rennagrun thì ai cần đến chuyện này? Hãy tưởng tượng bạn khóa một con số trong hộp. Đó có thể là giá bạn trả trong một cuộc đấu giá. Người khác có quyền được biết số ấy không âm, nhưng bạn không muốn cho họ xem. Vậy bạn tìm bốn cạnh với $n=a^2+b^2+c^2+d^2$ và khóa luôn cả bốn.
+
+![Hình 7. Bốn cạnh đã khóa cho thấy con số trong hộp không âm. Con số và các cạnh vẫn được giữ kín.](figs/07-vi.svg)
+
+Có những ổ khóa làm bằng các số lớn, nhờ đó đứng bên ngoài cũng kiểm tra được các hộp có khớp với nhau không mà chẳng cần mở hộp nào. Tổng các bình phương không bao giờ âm, thế là mọi người yên tâm. Còn định lý cho biết: số nào không âm thì cũng tìm được bốn cạnh như thế.
+
+## Con đường đã đi
+
+![Hình 8. Những chiếc ghế cho ta một bội, và phép xuống thang biến bội ấy thành số nguyên tố.](figs/08-vi.svg)
+
+Làng bảy người nhảy đến nửa đêm. Bà ngồi trên viên gạch của mình, gõ thìa giữ nhịp, và cuối buổi thì Bà hát theo bất cứ điệu nào mà vĩ cầm bè hai đang kéo:
+
+::: {.verse}
+**Viên gạch của Bà**
+
+| Một sàn để khách xoay vòng,
+| Một sàn cho nhạc thong dong kéo đàn.
+| Bánh thơm cũng có một sàn,
+| Ghế Bà kê cạnh, hân hoan ngắm nhìn.
+|
+| Ngàn viên hay vạn, cứ tin:
+| Bốn sàn là đủ để in gót giày.
+| Khách còn nhảy nhót vui say,
+| Riêng Bà nhắm mắt, ngủ ngay giữa chừng.
 :::
 
-Khi Oliver tỉnh dậy thì trên thành giếng có bảy viên gạch.
-
-Thành giếng rộng và phẳng, lại có ai lau sạch trước rồi. Ở một đầu là bốn viên, xếp hai hàng hai. Rồi một quãng trống bằng bàn tay, rồi một viên đứng riêng. Lại một quãng trống và một viên, một quãng trống và một viên. Cô bé làng Bảy ngồi khoanh chân phía sau. Mắt cô thâm quầng, còn vẻ mặt thì như người vừa thắng cuộc.
-
-"Cái kia để nhảy," cô nói và chỉ vào bốn viên. "Cái kia cho ban nhạc. Cái kia để bánh ngọt. Còn cái kia cho những người không muốn nhảy nhưng vẫn cứ đi cùng. Dì em đấy."
-
-Oliver đếm. "Thế là bốn mặt sàn."
-
-"Em biết. Em xếp mà."
-
-"Nhưng làm gì có chuyện bốn mặt sàn."
-
-"Sao lại không?"
-
-Oliver há miệng ra. Cậu nghe trước được câu mình sắp nói nó sẽ ra làm sao, nên lại ngậm miệng vào. Cậu quay tìm ông Rennagrun, thì ông đã đứng ngay sau lưng cậu, chân còn đi tất.
-
-"Một viên cũng là một mặt sàn," ông Rennagrun nói chậm rãi. "Một nhân một. Tôi lát cho ban nhạc bao nhiêu cái như thế rồi." Ông đi dọc thành giếng, nhìn chỗ để bánh, rồi nhìn chỗ của bà dì. "Ai bảo là phải hai cái?" ông hỏi, không rõ là hỏi ai. "Cha tôi bảo. *Một cái cho người nhảy, một cái cho ban nhạc.* Nhưng ông cụ nói thế chỉ vì ông cụ quên mất cái bánh. Lần nào ông cụ cũng quên cái bánh."
-
-![Hình 1. Bảy viên gạch, bốn mặt sàn. Để nhảy, cho ban nhạc, để bánh ngọt và cho bà dì.](figs/1-seven.svg)
-
-## Một tiếng nữa là tám giờ
-
-Đồng hồ ở quảng trường chợ chỉ bảy giờ năm phút. Một tiếng nữa sẽ có người mở cái cổng kia, và sau cổng là một cái cối nghiền gạch.
-
-"Làng Mười Một!" Oliver gọi. "Bốn mặt sàn thì họ thành gì ạ?"
-
-"Chín, một và một," ông Rennagrun nói khi Alice còn chưa kịp rút bút chì. Ông đã quỳ xuống rồi. "Còn cái thứ tư là không có gì. Không có gì thì có được tính không?"
-
-"Không nhân không," Alice nói. "Đấy là một mặt sàn rất nhỏ ạ."
-
-"Thế thì khỏi ai phải quét."
-
-Cứ như vậy suốt một tiếng, và ai đã gặp ông Rennagrun hôm thứ Hai thì bây giờ chắc không nhận ra ông. Ông chạy bằng đầu gối. Oliver chạy theo sau, hai tay ôm hai chồng gạch, còn dân các làng thì chui từ gầm xe ra, đứng quấn chăn mà xem. Làng Mười Lăm được chín, bốn, một và một. Làng Hai Mươi Mốt được mười sáu, bốn và một. Đến làng Hai Mươi Tám thì ông còn được chọn, và ông lát cả ba cách, vì ông không tin nổi. Hai mươi lăm với ba viên lẻ. Ba lần chín với một. Mười sáu với ba lần bốn.
-
-"Chúng tôi lấy cách cuối," làng Hai Mươi Tám nói. "Trông ấm cúng hơn."
-
-Tám giờ, cái cổng mở ra, và bà thợ gạch đẩy xe cút kít đi ra. Bà to ngang, mặt đỏ vì lửa, và người ta đã dặn bà là có tám mươi hai viên gạch cần nghiền. Bà nhìn quảng trường chợ. Mười tám mặt sàn nằm đó dưới nắng sớm, và trên một mặt sàn có hai cụ già lắm rồi đang thử một điệu van.
-
-"À, ra thế," bà nói. "Vậy để tôi đi ăn sáng đã."
-
-![Hình 2. Năm xe gạch không có nhà nào nhận. Bây giờ xe nào cũng nằm yên.](figs/2-loads.svg)
-
-## Ba khay
-
-Bây giờ ai cũng vui, trừ ông Rennagrun. Ông ngồi trên gót chân, đẩy đi đẩy lại một viên gạch.
-
-"Sang năm lại có người khác," ông nói. "Làng Hai Mươi Ba. Hay làng một trăm mấy mươi. Hôm thứ Ba tôi biết *vì sao* tôi được phép hứa. Hôm nay thì tôi mới gặp may năm lần thôi."
-
-Ông không có thì giờ nghĩ tiếp, vì dàn đồng ca đã đến. Đấy là dàn đồng ca của thị trấn, có bốn mươi ba người. Số của họ cũng không có nhà, nên cả đời họ chưa từng đi dự hội hạ chí. Họ cứ nghĩ hội ấy không dành cho mình. Nhưng lúc bảy giờ sáng họ ngó qua cửa sổ, như tất cả mọi người. Bây giờ xin vào có còn kịp không? Khổ nỗi họ không có gạch. Có nung cho họ một ít được không?
-
-"Bốn mươi ba," bà thợ gạch nói và lắc đầu. "Một khay. Lò của tôi đốt ba khay, không thì không đốt. Có mỗi một khay thì lửa nó chán."
-
-"Thế thì bác làm ba khay đi ạ," Oliver nói.
-
-Vậy là đến trưa, trên quảng trường có một trăm hai mươi chín viên gạch, còn ấm, nên con mèo dọn lên đó ở. Bốn mươi ba viên có tên người ở mặt dưới. Những viên kia thì không. Và vì đồ ấm thì ai cũng thích cầm, ông Rennagrun đem lát hết, và được ngay: mười nhân mười, năm nhân năm, hai nhân hai, và một cái không có gì.
-
-"Ba khay thì nằm yên," ông nói. "Nhưng tôi cần *một* khay kia. Xin lỗi."
-
-"Thì bác bỏ đi hai phần ba," Alice nói. Cô nghĩ việc này dễ. Ở mỗi mặt sàn cứ ba viên thì giữ lại một viên. Thế là cô đứng trước mặt sàn mười nhân mười mà đếm, một, hai, *mày*, một, hai, *mày*, và đến cuối còn một viên không thuộc về ai. Mặt sàn năm nhân năm cũng thừa một viên. Còn chỗ gạch cô nhặt ra thì thành ba mươi ba, tám và một, và ba mươi ba với tám đều không phải là hình vuông.
-
-"Ôi," Alice nói. "Lấy một phần ba số *gạch* thì được. Nhưng lấy một phần ba *mặt sàn* thì không được."
-
-## Bốn điệu nhảy
-
-Oliver không nghe. Cậu đang nhìn cái số còn thừa ở mỗi mặt sàn, và cậu nghĩ đến cạnh chứ không nghĩ đến gạch.
-
-"Mình đếm ba một dọc theo *cạnh*," cậu nói. "Mười. Thừa một. Năm..." Năm thừa hai, hay nói cách khác là thiếu một. "Năm thiếu một. Hai cũng thiếu một. Còn không thì vừa đủ." Cậu lấy phấn viết dưới bốn mặt sàn: 1, trừ 1, trừ 1, và 0.
-
-"Đây cũng là mặt sàn mà," Alice bỗng nói. "Một nhân một, thêm một, thêm một, và không có gì. Là ba. Lại là *ba*!"
-
-"Ba cái khay," ông Rennagrun nói.
-
-"Thế là mình có một xe to với một xe nhỏ," Oliver nói. Cậu nói mỗi lúc một nhanh. "Hôm thứ Tư mình cũng có hai xe, mình lấy tốt nhân tốt, và cái gì cũng đi vào cái gì. Hai với hai thì cuối cùng ra hai mặt sàn. Bây giờ là bốn với bốn. Giá mà biết với bốn thì làm thế nào..."
-
-Cậu nhìn quanh tìm giáo sư. Giáo sư đang ngồi trên thành giếng cạnh bà dì, và cả hai đang ăn bánh.
-
-"Nếu đấy là người thì cháu làm thế nào?" giáo sư hỏi.
-
-"Thì cháu cho họ nhảy," Oliver nói. "Mỗi người trong bốn người này nhảy với mỗi người trong bốn người kia, để không ai giận. Thế là..." Cậu dừng lại. "Thế là bốn điệu nhảy ạ."
-
-Họ làm bằng người thật. Bốn ca viên cầm biển 10, 5, 2 và 0. Bốn người làng Bảy cầm biển 1, trừ 1, trừ 1 và 0. Ở điệu thứ nhất, ai nhảy với người đối diện mình. Mỗi đôi nhân hai số của mình với nhau, rồi Alice cộng bốn kết quả lại: mười, trừ năm, trừ hai và không. "Ba," cô nói.
-
-Ở điệu thứ hai, hai người đầu đổi bạn nhảy cho nhau, hai người cuối cũng vậy. Và bây giờ thì sinh chuyện, vì Alice nhất định đòi rằng trừ điệu thứ nhất ra, điệu nào cũng phải có hai đôi bị trừ đi. Cô đã thử với những xe nhỏ, và nếu không làm thế thì kết quả sai. "Giống như mấy chỗ trống ấy," cô nói. "Hôm thứ Tư mình có một chỗ thừa và một chỗ thiếu, mà hai chỗ to bằng nhau. Ở đây cũng thế, mỗi mẩu thừa phải gặp đúng mẩu ấy ở dạng thiếu. Nếu cái gì cũng cộng thì chúng chẳng bao giờ gặp nhau."
-
-Đến tận ba giờ chiều họ mới tìm ra ai phải là trừ. Đôi cuối cùng là do bà dì tìm ra.
-
-![Hình 3. Bốn điệu nhảy. Mỗi người hàng trên nhảy một lần với mỗi người hàng dưới, và những đôi màu đỏ thì bị trừ đi.](figs/3-dance.svg)
-
-"Ba," Alice đọc to. "Trừ mười lăm. Trừ mười hai. Trừ ba."
-
-Bạn dừng lại đây một chút rồi hãy đọc tiếp, và nhìn bốn số ấy. Dàn đồng ca thì muốn một phần ba của tất cả. Bạn sẽ làm gì?
-
-"Số nào cũng chia hết cho ba!" cô bé làng Bảy kêu lên. Cô vừa làm số trừ một của đôi đầu tiên và đang thở hổn hển.
-
-Một, năm, bốn, một. Không ai phải nói gì thêm. Ông Rennagrun lát, và im đến mức nghe được cả tiếng mèo đi: một viên, rồi năm nhân năm, rồi bốn nhân bốn, rồi một viên. Ông đếm lại, dù ông biết rồi. Bốn mươi ba.
-
-Dàn đồng ca bước vào thật chậm, như thể mấy mặt sàn vẫn còn có thể đổi ý. Rồi có người ngân lên một nốt.
-
-## Lời hứa
-
-"Thế nếu bà ấy phải nung năm khay thì sao?" ông Rennagrun hỏi. "Hay mười bảy khay?"
-
-"Thì bác đếm mười bảy một dọc theo các cạnh," Oliver nói. "Và lúc nào bác cũng lấy chỗ gần nhất. Thừa chín cũng là thiếu tám, nên không bao giờ cần quá tám. Thế thì xe nhỏ là một số khay nhỏ, ít hơn mười bảy. Bác cho nhảy, bác chia cho mười bảy, và bác chỉ còn lại từng ấy khay."
-
-"Rồi sao nữa?"
-
-"Rồi cháu làm lại lần nữa."
-
-"Rồi lại lần nữa," Alice nói, "và mỗi lần số khay lại ít đi. Mà đâu có ít đi mãi được. Cuối cùng thì còn một."
-
-Ông Rennagrun im lặng rất lâu. Nhìn thì biết ông đang đi xuống một cầu thang, từng khay từng khay một, và thử chân từng bậc. Đến bậc cuối ông đứng yên một lúc. Rồi ông đứng dậy, đi ra giữa quảng trường chợ, chỗ cái giếng, và hắng giọng. Ông không phải người quen nói trước đám đông.
-
-"Ai cũng đến được," ông nói. "Tôi không cần xem gạch trước. Tôi cần bốn mặt sàn, và có thể có mặt sàn không có gì. Nhưng *bao nhiêu người* cũng đến được. Tôi hứa."
-
-Rồi ông lùi lại một bước và giẫm phải đuôi con mèo.
-
-"Nằm thì phải nhìn chỗ chứ," ông bảo con mèo.
-
-::: {.play #four-floors}
-![](figs/play-still.svg)
-
-**Bốn mặt sàn.** Bạn chọn một xe gạch và lát những mặt sàn vuông cho đến khi hết gạch. Bạn có bốn mặt sàn, không hơn. Bạn bắt đầu với 23, và lúc nào cũng lấy mặt sàn to nhất còn vừa. Chuyện gì xảy ra? Với những xe nào thì tham như thế là hỏng, và có phải lúc nào cũng còn một cách khác không? Nếu chơi trên bàn, bạn lấy 23 que diêm hay hạt đậu rồi xếp thành các hình vuông.
-:::
+Nhưng khuya hôm ấy, lúc xoa hai đầu gối, bác Rennagrun bắt đầu tính. Bốn sàn là bốn lần quỳ xuống. Nhiều khi có một sàn để trống, còn với làng mười ba người thì trống đến hai. Nếu biết trước xe nào thật sự cần sàn thứ tư thì bác đỡ được bao nhiêu công. Đó là những xe nào?
 
 ## Bí mật toán học
 
-**Mỗi số tự nhiên, kể cả số không, là tổng của bốn bình phương, nếu cho phép cả $0^2$.** Đây là định lý Lagrange, và ta lát được nó qua ba bước.
+> **Hằng đẳng thức Euler.** Với mọi số $a,b,c,d,w,x,y,z$, tích $(a^2+b^2+c^2+d^2)(w^2+x^2+y^2+z^2)$ bằng
+> $$\begin{gathered}(aw+bx+cy+dz)^2+(ax-bw+cz-dy)^2\\{}+(ay-bz-cw+dx)^2+(az+by-cx-dw)^2.\end{gathered}$$
+>
+> **Định lý (Lagrange, 1770).** Với mỗi số nguyên $n\ge0$ tồn tại các số nguyên $a,b,c,d$ sao cho $n=a^2+b^2+c^2+d^2$.
+>
+> **Số cách biểu diễn (Jacobi).** Gọi $r_4(n)$ là số các bộ $(a,b,c,d)$ có tổng như vậy, có kể thứ tự và dấu. Với $n\ge1$ thì
+> $$r_4(n)=8\sum_{d\mid n,\ 4\nmid d}d.$$
 
-Bước thứ nhất là điệu nhảy. Với mọi số ta có đẳng thức
+Cách đọc các ký hiệu: $\sum$ nghĩa là cộng lại. Dòng ở dưới cho biết cộng những gì: mọi $d$ là ước của $n$ mà không chia hết cho $4$. Với $n=7$, ta được $8\,(1+7)=64$. Bạn có thể kiểm tra: cạnh $2$ có bốn chỗ để đứng, mỗi cạnh trong bốn cạnh có hai dấu, và $4\cdot16=64$. Công thức này không được chứng minh ở đây. Có nó thì sẽ có thêm một chứng minh nữa cho định lý, vì tổng ấy ít nhất bằng $1$.
 
-$$(a^2+b^2+c^2+d^2)(w^2+x^2+y^2+z^2)=A^2+B^2+C^2+D^2$$
+Giả thiết $p$ là số nguyên tố được dùng ở đâu? Ở hai chỗ. Những chiếc ghế cần giả thiết ấy để không ai cùng nhóm ngồi chung ghế, và phép xuống thang cần nó để $r$ khác $0$. Với hợp số thì hằng đẳng thức Euler ghép các thừa số lại.
 
-với bốn điệu nhảy
+## Sổ tay của Alice
 
-| Điệu | Kết quả | Trong truyện |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| thứ nhất | $A=aw+bx+cy+dz$ | $10-5-2+0=3$ |
-| thứ hai | $B=ax-bw+cz-dy$ | $-10-5+0-0=-15$ |
-| thứ ba | $C=ay-bz-cw+dx$ | $-10-0-2+0=-12$ |
-| thứ tư | $D=az+by-cx-dw$ | $0-5+2-0=-3$ |
+| Bốn sàn | Người nhảy, ban nhạc, cái bánh, Bà | Lát mọi xe gạch, bao nhiêu viên cũng được |
+| Hằng đẳng thức Euler | Bảng có mười sáu tích | Chỉ còn phải lát các số nguyên tố lẻ |
+| Hai nhóm khách | Tám khách, bảy ghế | Tìm một bội của $p$ |
+| Bội chẵn | Nửa tổng, nửa hiệu | Chia đôi $m$ |
+| Bội lẻ | Các số dư gần số 0 nhất | Đổi $m$ lấy một $r$ nhỏ hơn |
+| Phép xuống thang | Cầu thang dừng ở $1$ | Biết chắc là sẽ tới nơi |
 
-Khi khai triển các bình phương, những mẩu không ai gọi, như $2aw\cdot bx$ và $-2ax\cdot bw$, gặp nhau từng đôi và triệt tiêu. Vậy tốt nhân tốt thì ra tốt, và chỉ cần biết định lý cho số 2, tức là $1+1$, và cho các số nguyên tố lẻ $p$.
+## Thử nghĩ xem
 
-Bước thứ hai là: thế nào cũng có một số khay nằm yên. Các bình phương $x^2$ với $0\le x\le\frac{p-1}{2}$ có số dư khác nhau khi chia cho $p$, và các số $-1-y^2$ cũng vậy. Tất cả là $p+1$ số trên $p$ cái ghế. Hai số phải ngồi chung một ghế, và khi ấy $x^2+y^2+1^2+0^2=mp$. Vì $x$ và $y$ nhỏ hơn một nửa của $p$ nên $m<p$.
+1. Bạn hãy tự chia đôi $26^2+23^2+1^2+0^2$. Những cạnh nào đi với nhau?
+2. Hãy lát $77$ thành bốn sàn, từ $7=4+1+1+1$ và $11=9+1+1+0$ với hằng đẳng thức Euler.
+3. Vì sao với hai bình phương thì không xuống thang được cho số nguyên tố $7$?
 
-Bước thứ ba là buổi chiều ở quảng trường chợ. Giả sử $m>1$ khay đã nằm yên, $mp=a^2+b^2+c^2+d^2$. Nếu $m$ lẻ, với mỗi cạnh ta lấy số dư gần nhất khi chia cho $m$. Bốn số dư nhỏ hơn $\frac m2$, nên tổng bình phương của chúng là $mr$ với $r<m$. Sau khi nhảy, cả bốn kết quả đều chia hết cho $m$, và phần còn lại là một cách lát cho $rp$. Còn $r=0$ thì không xảy ra, vì khi ấy $m$ chia hết cả bốn cạnh, $m^2$ chia hết $mp$, và $m$ chia hết số nguyên tố $p$. Nếu $m$ chẵn thì còn ngắn hơn. Ta ghép hai cạnh cùng chẵn hoặc cùng lẻ, lấy nửa tổng và nửa hiệu, và số khay còn một nửa. **Vậy mỗi lần số khay lại ít đi, cho đến khi còn một.**
-
-Ta còn đếm được có bao nhiêu cách. Bạn cộng tất cả các ước của $n$ không chia hết cho 4, rồi nhân với 8. Đó là số cách, nếu tính cả thứ tự và dấu. Với 7 thì được $8\cdot(1+7)=64$. Jacobi tìm ra điều này năm 1829. Và vì tổng ấy không bao giờ bằng không, nên đó là một chứng minh thứ hai.
-
-## Thử tại nhà: có phải lúc nào cũng được?
-
-Bạn bốc một nắm đậu khô, đếm rồi xếp thành nhiều nhất bốn hình vuông. Rồi bạn để người khác bốc một nắm. Bạn có thể hứa trước là sẽ được, và lần nào bạn cũng đúng. Trông như trò ảo thuật, nhưng đó là một định lý. Nếu bạn bị mắc, chắc là hình vuông to nhất hơi to quá.
-
-## Câu đố
-
-1. Bạn lát 3 thành $1+1+1+0$ và 5 thành $4+1+0+0$, rồi cho các cạnh nhảy: $(1,1,1,0)$ với $(2,1,0,0)$. Làng Mười Lăm được những mặt sàn nào?
-2. Lò đã nung hai khay cho làng Mười Một, và chúng nằm thành $22=4^2+2^2+1^2+1^2$. Làm sao để còn một khay?
-3. Có xe gạch nào mà bốn mặt sàn cũng không đủ, nếu không mặt sàn nào được để trống?
-
-::: answers
-**1.** $3,-1,-2,-1$, tức là chín, một, bốn và một. Đúng cách ông Rennagrun đã lát. **2.** 4 và 2 cho nửa tổng 3 và nửa hiệu 1. 1 và 1 cho 1 và 0. Vậy $11=9+1+1+0$. **3.** Có, chẳng hạn 1, 2, 3, và cả 5, 6, 8, 9, 11. Không có mặt sàn trống thì lời hứa sẽ sai.
+::: {.answers}
+**Lời giải.** 1. Hai cạnh lẻ $23$ và $1$ đi với nhau, hai cạnh chẵn $26$ và $0$ đi với nhau. Ta được $12,11$ và $13,13$, và $144+121+169+169=603$. 2. Với $a,b,c,d=2,1,1,1$ và $w,x,y,z=3,1,1,0$, bốn hàng cho $6+1+1+0=8$, $2-3+0-1=-2$, $2-0-3+1=0$ và $0+1-1-3=-3$. Vậy $64+4+0+9=77$. 3. Vì không bắt đầu được. Với hai bình phương, ta cần một bội $m\cdot7=x^2+y^2$ với $m<7$. Theo truyện 6.3, $7$ sẽ là ước của $x$ và của $y$, khi đó tổng là bội của $49$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không lò nào biết chán, nhưng đúng là người ta thích xếp đầy lò rồi mới nhóm lửa. Bốn điệu nhảy ấy phải nhảy thật chậm, không thì người nhảy phải nhân rất giỏi. Và đáng lẽ ông Rennagrun nên dè dặt hơn một chút: xe nào ông cũng lát được, nhưng với một xe có số viên dài một trăm chữ số thì cầu thang của những cái khay cần một bậc đầu tiên cho tốt, và muốn tìm nó phải có máy tính và một chút may mắn.
+**Lại một chứng minh bị thất lạc.** Năm 1621, Claude Gaspard Bachet cho in cuốn *Arithmetica* của Diophantus. Ông nhận thấy khi chia một số thành bốn bình phương, Diophantus không nêu điều kiện nào. Từ đó ông đoán rằng không cần điều kiện gì. Fermat có một chứng minh bằng phép xuống thang, ấy là theo lời ông, và ông giữ kín. Euler không làm xong được. Một bài ông viết năm 1751 dừng lại ngay trước đích, với bình phương của các phân số. Năm 1770, Lagrange ở Berlin hoàn tất, nhờ dùng hằng đẳng thức của Euler. Ông Bachet này còn viết một cuốn sách câu đố, có trò chơi bài và chuyện qua sông. Trong sách không có cái bánh nào.
 
-## Trên bến tàu
+*Nguồn: MathWorld, "Lagrange's Four-Square Theorem"; Euler Archive, E242; MacTutor, "Bachet" và "Lagrange".*
 
-Cuối buổi chiều họ đánh xe về bãi cỏ, năm cỗ xe và một dàn đồng ca. Hôm ấy là thứ Sáu, và thứ Sáu này không có quả chuông nào kêu. Chẳng ai thấy thiếu, vì dàn đồng ca đang hát.
+**Không âm, nhưng là bao nhiêu?** Năm 2003, Helger Lipmaa mô tả cách dùng định lý Lagrange để chứng minh rằng một con số đã khóa không phải là số âm. Ông nghĩ đến việc bỏ phiếu bằng máy tính và các cuộc đấu giá, nơi người ta phải chứng tỏ con số của mình là hợp lệ mà vẫn muốn giữ kín. Muốn vậy phải tìm được bốn bình phương thật nhanh, và bài báo đưa ra một cách làm.
 
-::: verse
-| Sàn này để nhảy, sàn đàn,
-| sàn thì để bánh, một sàn ngồi chơi.
-| Bốn sàn là đủ cho người,
-| mấy viên cũng được, xin mời cứ sang.
-:::
-
-"Bài này của bọn mình rồi," cô bé làng Bảy nói. "Thứ Bảy mình hát đến nửa đêm."
-
-"Đến nửa đêm á?" Alice nói. "Mười giờ là tối rồi mà."
-
-Tất cả nghĩ ngợi. Một mặt sàn mà không ai nhìn thấy chân mình thì cũng chẳng được việc gì mấy.
-
-"Mỗi mặt sàn phải có một cái đèn," Oliver nói. "Để anh lo. Anh biết chỗ." Cậu nhảy xuống xe, và một tiếng sau cậu quay lại, rất hài lòng, tay cầm một tờ hóa đơn. Edmund & Sons có sẵn hàng. "Mỗi làng ba cái," cậu nói. "Mười hai làng với dàn đồng ca, là ba mươi chín cái. Anh còn được bớt."
-
-"Sao lại ba?" cô bé hỏi. "Có bốn mặt sàn cơ mà."
-
-"Lúc nào chẳng có một cái trống, đúng không?" Oliver nói. "Làng Mười Một có một cái không có gì, làng Hai Mươi Mốt cũng thế, rồi dàn đồng ca..." Rồi cậu dừng lại, vì dàn đồng ca có một viên, hai mươi lăm viên, mười sáu viên và một viên.
-
-"Ừ thì," cậu nói. "*Gần như* lúc nào cũng thế."
-
-Alice rút quyển sổ ra.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Trong sách thiếu một điều**
-
-Năm 1621, Claude Gaspar Bachet cho in bản dịch tiếng Latinh của một cuốn sách Hy Lạp cổ, cuốn *Số học* của Diophantus. Ông còn làm thơ, và viết một cuốn sách đố về các con số, có trò bài và chuyện qua sông. Với một số bài toán, Diophantus nói số nào thì không được. Với bốn hình vuông thì không thấy ông nói gì. Bachet suy ra rằng số nào cũng được. Fermat có một chứng minh, nhưng nó không được đưa ra. Euler thử mà không xong, nhưng ông tìm được đẳng thức có bốn điệu nhảy. Nhờ nó, năm 1770 Lagrange đưa ra chứng minh đầu tiên được in.
-
-*Nguồn: MacTutor History of Mathematics, "Claude Gaspar Bachet"; E. W. Weisstein, "Định lý bốn bình phương của Lagrange", MathWorld.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Không nhỏ hơn số không**
-
-Có người muốn chứng minh với bạn rằng một con số bí mật, chẳng hạn số tiền trong tài khoản, không nhỏ hơn số không, mà lại không nói cho bạn con số ấy. Có một cách dùng bốn hình vuông. Bình phương thì không bao giờ âm. Vậy người ta chứng minh rằng con số bí mật là tổng của bốn bình phương, và giữ kín luôn cả bốn bình phương. Năm 2003, Helger Lipmaa công bố một chứng minh như thế cho máy tính, cùng một phương pháp mới để tìm bốn bình phương, và những ứng dụng cho bỏ phiếu điện tử và đấu giá. Những chứng minh mới hơn cũng dựa trên bình phương thì được làm cho các khoản thanh toán ẩn danh.
-
-*Nguồn: H. Lipmaa, "Về độ phức tạp Diophantus và các lập luận không tiết lộ tri thức", Cryptology ePrint Archive 2003/105; G. Couteau, M. Klooß, H. Lin và M. Reichle, ePrint 2021/540.*
-:::
-
-::: links
-**Truyện sau:** 6.6, *Những xe gạch cần hình vuông thứ tư*, nơi một tờ hóa đơn mua đèn tính chưa đúng.
-
-**Quay lại:** T1 6.3, *Hai xe gạch tốt gộp thành một xe tốt*, để xem lại các góc và các chỗ trống, và T1 6.2, *Những cối xay gió trên sàn*, để xem lại lời hứa đầu tiên.
-
-**Bưu thiếp từ ga D1** (Đếm): *"Alice thân mến, bồ câu nhiều hơn chuồng thì phải có hai con ở chung. Nghe nói bên ấy bây giờ người ta dùng điều này để nung gạch. Bồ câu của chúng tôi muốn xem một viên. Edmund & Sons, chi nhánh Bồ Câu."*
-
-**Trong Math3 Handbook:** T1, mục 6.5, mệnh đề `prop:sqs-euler-identity` và định lý `thm:sqs-four-squares`.
-:::
+*Nguồn: H. Lipmaa, "On Diophantine complexity and statistical zero-knowledge arguments", ePrint 2003/105 (Asiacrypt 2003).*

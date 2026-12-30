@@ -1,256 +1,186 @@
 ---
 title: The Path Leaves Out No Height
+form: 2
+quote: "I already have the door that says a thousand metres. All that is missing now is the thousand metres."
+by: "Imsoll the guide, with a door on his back"
 ---
 
-::: riddle
-| You ask me where I am. I do not say.
-| You cannot go round me, whichever way.
-| Start lower and end higher, by track or by stair,
-| and once, or three times, you will have been there.
+The hut came up from the valley in forty-three pieces, and the only piece that was quite finished was the brass plate on its door. The plate said **1,000 m**. Nobody had asked the mountain first. The mountain club had paid for the brass, letter by letter, and so the rest was a matter for Imsoll the guide: the hut had to stand beside the path, at a height of exactly one thousand metres.
 
-*Chapter 6. The Hut at a Thousand Metres*
+Imsoll was an old man with a grey scarf who did one thing after the other. He put down the door. Then he sat on it. Then he told Alice and Oliver what was known about the path. It began at a bridge, at 800 metres. It ended at a chapel, at 1,300 metres. It was 3,200 metres long on the map, and nobody had ever written down the heights between.
+
+"Eight hundred is too low, and thirteen hundred is too high," said Oliver. "So a thousand must be somewhere on the way."
+
+"Have you seen it there?" asked Imsoll.
+
+Oliver had not. He was only sure of it, as you are sure in the dark that there is one more stair, just before you put your foot down on nothing. Must a path that goes from 800 to 1,300 pass 1,000? Could it not leave out the one height that somebody needs? And if the place is there, how do you find it without measuring the whole path?
+
+## Half the path, and half of that
+
+Let $x$ be the distance from the bridge in metres, measured on the map, and let $h(x)$ be the height of the path at that place. So $h$ is a **function**: it gives one height to each place. We know two of its values, $h(0)=800$ and $h(3200)=1300$.
+
+![Figure 1. All that is known in the morning: two heights. The dashed line is the height on the plate. Does the path have to meet it?](figs/01-en.svg)
+
+Oliver was given the height glass. This is a barometer that has been taught to say metres: the higher you stand, the less air presses on it. He would have liked to look at it at every step. But Imsoll sent him to the middle of the path, to $x=1600$, and there the glass said 993. That is too low.
+
+One reading, and only half of the path was left to look at. The first half runs from too low to too low, so nobody can say what it does. The second half runs from too low to too high, so it is as promising as the whole path was. Oliver kept the second half, walked to *its* middle, and looked at the glass again.
+
+| Piece that is kept | Its middle | Height there | So we keep |
+|---|---:|---:|---|
+| 0 to 3200 | 1600 | 993, too low | the right half |
+| 1600 to 3200 | 2400 | 1,062, too high | the left half |
+| 1600 to 2400 | 2000 | 987, too low | the right half |
+| 2000 to 2400 | 2200 | 1,014, too high | the left half |
+| 2000 to 2200 | 2100 | 996, too low | the right half |
+| 2100 to 2200 | 2150 | 1,006, too high | the left half |
+
+This is called **halving**, or bisection, and it has one rule: keep the half whose left end is too low and whose right end is not. There always is one, whatever the middle says. If the middle is too low, it becomes the new left end. If it is not too low, it becomes the new right end.
+
+![Figure 2. The pieces that Oliver keeps. Each is half as long as the one above it, its left end is too low, and its right end is not.](figs/02-en.svg)
+
+Three more readings, at 2125, 2112.5 and 2118.75, gave 1,001, 998.5 and 999.75. The piece now went from 2118.75 to 2125, so it was 6.25 metres long. The hut was 7 metres long. If you put a hut of 7 metres over a piece of 6.25 metres, it covers the right place, wherever in the piece that place may be.
+
+"Then we are finished," said Imsoll, and he stood up from the door.
+
+## Why the place cannot hide
+
+Alice was not finished. The hut covers the right place only if there *is* a right place. A thousand halvings would give a thousand short pieces, and none of them says that somewhere in it the height is exactly 1,000.
+
+So let us go on halving, not with our feet but in our thoughts, and never stop. Each piece lies inside the one before it, and their lengths go down to 0. Is there a place that lies in all of them? The left ends only move to the right, the right ends only move to the left, and no left end ever passes a right end. The line has no hole, so between all the left ends and all the right ends there is a point. And there are not two such points, because in the end the pieces are shorter than the distance between the two. This is tale 1.6 once more. Call the point $c$. How high is the path at $c$?
+
+Suppose somebody says: "994 metres." That is 6 metres too low. Now we use that the path has no jump, and we remember what this means from Chapter 5. It is a bet. You name an error, as small as you like, and I must answer with a stretch of path around $c$ on which the height differs from $h(c)$ by less than your error. If I can always answer, the function is **continuous** at $c$.
+
+Alice named an error of 5 metres. Since the path is continuous, there is such a stretch, say 20 metres to each side of $c$. On all of it the height is between 989 and 999. So on all of it the path is too low.
+
+![Figure 3. If the height at $c$ were 994, a whole stretch around $c$ would be too low. Then the right end of a short piece is too low as well, and the rule forbids that.](figs/03-en.svg)
+
+But our pieces close in on $c$. After eight halvings the piece is 12.5 metres long, and $c$ lies in it, so the whole piece lies inside the stretch. Then its right end is too low. And that is impossible, because by our rule no right end is ever too low.
+
+If the stretch is shorter than 20 metres, we halve a few more times. If somebody says 999.9 instead of 994, Alice names an error of 0.05 instead of 5. And if somebody says that $c$ is too high, the same thing happens on the other side: then the left end would be too high as well, and no left end ever is. The height at $c$ cannot be below 1,000, and it cannot be above 1,000. Only one number is left.
+
+Nothing in this reason has to do with a mountain. It works for each function without a jump on a piece with two ends, and for each value between the two end values. This is the **intermediate value theorem**. "Intermediate" means between, and the promise is that no value between is left out.
+
+## Three paths that do leave it out
+
+The reason used three things. Without any one of them it fails.
+
+| We used | Without it | What goes wrong |
+|---|---|---|
+| The height has no jump | At one place the path steps from 996 to 1,010 | Around $c$ there is no stretch where all heights are close to $h(c)$ |
+| The path is in one piece | A piece of it is fenced off | $c$ can lie behind the fence |
+| Each point of the line is there | Somebody allows only fractions as distances | The pieces close in on a point that is not there |
+
+![Figure 4. Three ways to miss a height: a jump, a missing piece, and a line that has only fractions.](figs/04-en.svg)
+
+The third one looks far-fetched, but it is the oldest of them. Take the function $x^2$ from $x=1$ to $x=2$. It goes from 1 to 4, so 2 lies between. If only fractions were allowed, the curve would pass from below 2 to above 2 and would never be equal to 2, because no fraction has the square 2. This is why Chapter 1 took so much trouble to fill the holes in the line.
+
+## Two better places
+
+On the first evening the hut stood, all forty-three pieces of it, with its plate on its door. The wind had found it at once. There was no spring near it either, and Oliver was sent down the path to fetch water. He took the height glass with him, because he had got used to it.
+
+::: {.verse}
+**The Plate on the Door**
+
+| They bought a plate, they paid for brass,
+|     They screwed it on the door.
+| It said the hut was standing at
+|     One thousand, and no more.
+|
+| Then down went Oliver to look
+|     For water, found a spring,
+| And read "One thousand" on the glass,
+|     And did not say a thing.
+|
+| And lower down he found a third,
+|     With berries in the sun.
+| The rule had promised one at least.
+|     It had not said "just one".
 :::
 
-::: sofar
-**The story so far.** Oliver and Alice are walking up a river that never stops, because somebody at its source has asked them how fast it flows at one instant. Last week they stayed at the house of the gauge, where a pen draws the river all day and never lifts. From its window one could see a light up on the slope each night, until Wednesday. Since Thursday it has been dark there. Now they have a parcel for the people who own the light.
+The path climbs over a hump of 1,026 metres, goes down into a hollow of 974 metres, and climbs again. So it is at 1,000 metres three times: at about 1056, at 1550 and at 2120 metres from the bridge.
+
+![Figure 5. The whole path. It meets the height of the plate three times, and the halving found only one of the places. Of the part left of the grey line, both ends are too low.](figs/05-en.svg)
+
+The theorem says that there is *at least one* place. It does not say how many there are, and it does not say which one you will find. And look at the first 1,800 metres, up to the grey line. They begin at 800 and end at 974. Both ends are too low, so the theorem says nothing about them. That does not mean "no": in those 1,800 metres the path is at 1,000 twice.
+
+## An equation climbs the same path
+
+Here is an equation that no trick from school will open:
+
+$$x^3-x-1=0$$
+
+Call the left side $p(x)$. Then $p(1)=-1$ is too low, $p(2)=5$ is too high, and a polynomial, which is only made of multiplying and adding, has no jumps. So somewhere between 1 and 2 it is exactly 0. We know this before we have found anything.
+
+And halving finds it as closely as we want. At 1.5 the value is 0.875, so we keep the piece from 1 to 1.5. At 1.25 it is about −0.297, so we keep the piece from 1.25 to 1.5. After six steps the answer is between 1.3125 and 1.328125. It is about 1.3247. A number at which a function is 0 is called a **root**, or a zero, of the function.
+
+![Figure 6. The curve of $x^3-x-1$ goes from below 0 to above 0. It has no jump, so it meets the axis between 1 and 2.](figs/06-en.svg)
+
+Twenty halvings make a piece of length 1 shorter than a millionth, because $2^{20}$ is more than a million. Many computer programs work in this way. They have one weakness, and Oliver knew it from the height glass. Near the goal the height is almost 1,000. When it differs from 1,000 by less than the glass can be wrong, the glass can no longer say which half to keep.
+
+## The road so far
+
+![Figure 7. From two readings to a certain place. The last box is what the theorem leaves open.](figs/07-en.svg)
+
+In the evening Alice wrote on the back of the instructions:
+
+::: {.verse}
+**Half and Half**
+
+| One end too low, one not too low:
+| Look in the middle, and you know
+| Which half has two such ends again.
+| Keep that one, and go on. And then
+| The halves close in upon one spot.
+| Too low? It's not. Too high? It's not.
+| But if the path has made a jump,
+| Or two low ends enclose a hump,
+| The rule has nothing more to say.
+| So take your boots, and walk the way.
 :::
 
-The hut stood beside the path at exactly a thousand metres. The keeper of the gauge was sure about that, and so was the label on the parcel. It was all that anybody knew.
-
-"It's a low hut," said the keeper. "On Wednesday night the snow came down from the crags, three metres deep, over the whole path. The hut is under it. She has one lamp, and the lamp is the stove as well. There's oil in it until Saturday."
-
-"And today is Sunday," said Alice.
-
-"So we dig," said Oliver. He had a shovel already.
-
-"Where?" asked the keeper.
-
-They were standing at his door. In front of them the snow went up into a cloud, white into white. Every few steps the end of a pole looked out of it. Those were the only things that one could see of the path. The poles had no numbers on them, the hut had no chimney worth the name, and there was no sign.
-
-"The path starts here," said the keeper. "That's eight hundred metres above the sea. It ends on the ridge, at the door of the guide, and that's thirteen hundred. To dig one hole takes an hour. The path is two thousand and forty-eight metres long."
-
-Oliver looked at his shovel.
-
-"But I can lend you this," said the keeper. He came back with a leather case. In it lay a round glass with one needle and a scale in metres. "The height glass. The higher you are, the less air there is on top of you, and it feels that. Hang it on a pole and it tells you how high the path is below the snow. I've already taken off the three metres."
-
-It hung on the pole by the door, and the needle did nothing.
-
-"It's thinking," said the keeper. "It needs a quarter of an hour in the cold, each time, before the needle is quiet. If you tap it, it starts again."
-
-They waited for a quarter of an hour. Then the needle stood at 800, and Euclid had snow on his head.
-
-![Figure 1. The path between the house of the gauge and the ridge. Only the ends of the poles look out of the snow. What the path does inside the cloud, nobody can see.](figs/1-slope.svg)
-
-## A ladder of poles
-
-"There's a pole every thirty-two metres," said Oliver, who had asked. "Sixty-four pieces, so sixty-five poles. The first one and the last one we know. That leaves sixty-three. We hang the glass on each of them, and where it says a thousand, we dig."
-
-"Sixty-three quarters of an hour," said Alice. "That's fifteen hours and forty-five minutes. It gets dark at half past four."
-
-"Then we do it with two lamps."
-
-"And if it doesn't say a thousand?"
-
-"Somewhere it has to."
-
-"Does it?" said Alice. She pointed back into the house. Beside the drum the ladder went up to the loft. "One rung is at ninety centimetres and the next one is at a hundred and twenty. If your hut is at exactly one metre, there's no rung for it. The ladder leaves it out. Your poles are a ladder too. Nine hundred and ninety-something here, a thousand and something there, and a thousand is nowhere."
-
-Oliver looked at the ladder for a long time. He put his hand on one rung, and then on the next one. In between he held his hand in the air, and it was not on anything.
-
-"The *poles* can leave it out," he said. "The path can't."
-
-"Why not?"
-
-"Because I walk on it. I don't get from pole to pole by jumping. I start down here, and that's too low. At the end I'm up there, and that's too high. In between I can go as I like, up and down, for all I care. But my feet are always on the path, and the path has no step in it. It's like the pen." He pointed at the drum, where the blue line crept on. "The pen can't get from low water to high water and leave out the middle. It would have to lift."
-
-The keeper nodded, as if somebody had praised his child.
-
-"So there is a place," said the professor. He was doing up his coat. "Good. That is worth knowing before one goes out into the snow. We don't know *where* it is, but we know that nobody has forgotten to build it."
-
-![Figure 2. The ladder has a rung below the red line and a rung above it, and none on it. The path is below the line at first and above it at the end, so it has to cross the line.](figs/2-ladder.svg)
-
-## Over and under
-
-How often must one hang up the glass to find the place? There are sixty-three poles, and the place can lie between two of them. Hold a finger on Figure 1, on the spot where you would read first, before you go on.
-
-Oliver did not read at the first pole. He did not say why. He walked past it, counting, and past the second one, and the others had to run after him.
-
-"Why don't you stop?" called Alice.
-
-"Because the first one's *going* to be too low! I'd pay a quarter of an hour to hear something that I know. I want to hear something that I don't know." He pushed the snow aside with his knees. "I go to the middle. If it's too low there, I don't need the bottom half any more. If it's too high, I don't need the top half. Whatever it says, half of the path is gone. For a quarter of an hour!"
-
-It was a long way in the cloud. One could see from each pole to the next one and no further.
-
-"Twenty-nine," said Oliver. "Thirty."
-
-"My knees say that we're going downhill," said Alice. "For quite some time now."
-
-"Don't talk to me, I'm counting. Thirty-one. Thirty-two. Here!"
-
-He hung up the glass, and they stamped their feet for fifteen minutes. The needle crept and stopped. It stood at 993.
-
-"Under," said Oliver. "By seven metres! And the ridge is over. Under here, over there, and no step in between. So there's a place between here and the ridge. Come on."
-
-Alice had cut a long strip of paper from the back of her notebook. She drew the path on it, and at the left end she made a minus, for under, and at the right end a plus, for over. Now she made a minus in the middle as well.
-
-They read again in the middle of the piece that was left, at pole forty-eight: 1,062. Over. So they had to go back. Pole forty: 987, under. Pole forty-four: 1,014, over. They went up and they went down, and each time the way was only half as long.
-
-"It's always the same thing," said Alice between two readings. She blew on her fingers. "On the left there's a minus, and on the right there's a plus. You make the piece shorter, but you never let go of that."
-
-"That's the whole trick," said Oliver. "As long as one end is under and the other one's over, it can't get out. It's like a sheep between two dogs."
-
-| Reading | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| Metres from the start | 1,024 | 1,536 | 1,280 | 1,408 | 1,344 | 1,376 | 1,360 | 1,352 | 1,356 |
-| Height | 993 | 1,062 | 987 | 1,014 | 997 | 1,005 | 1,001 | 999 | 1,000 |
-| Under or over | − | + | − | + | − | + | + | − | |
-
-For the last three the glass did not hang on a pole any more. Oliver paced out the metres and held it up in his mitten. At the seventh reading it said 1,001, and he nearly started to dig. At the eighth it said 999. That was eight metres lower down on the path.
-
-"Between these two footprints," he said, "there's a thousand." He stood in the middle. It took a quarter of an hour, and nobody tapped the glass.
-
-It was at 1,000. It was not a hair over it and not a hair under it.
-
-"Nine," said Alice. "Not sixty-three. And do you know how far you've walked? Two thousand and forty-four metres. It's the whole path, but for four metres, and you know only nine places of it."
-
-"I only need the one," said Oliver, and he pushed the shovel in.
-
-![Figure 3. The strip of Alice. In each row the yellow piece has a minus at its left end and a plus at its right end. A reading in the middle throws half of it away.](figs/3-strip.svg)
-
-## The bench
-
-They dug in turns. At one metre there was snow. At two metres there was snow. At three metres the shovel hit wood, and Oliver shouted so loudly that a little more came down from the crags.
-
-"The roof!" he shouted. "Hello! Hello, down there!"
-
-They swept it clean with their mittens. It was planed wood, long and narrow and painted green. At one end it had an arm of iron, and at the other end it had one too.
-
-"It's a very small roof," said the professor carefully.
-
-It was a bench. On its back was a plate of brass, and Alice rubbed it with her sleeve.
-
-> *Edmund & Sons, Bench Branch. Fine view from exactly 1,000 metres. Two crowns for each half hour that has begun. Also under snow.*
-
-For a while nobody said anything. The view was a white wall, and it was at a distance of twenty centimetres. Euclid jumped down into the hole, turned round twice and sat on the bench. That made two crowns.
-
-"But the place is *right*," said Oliver. "It says so itself! A thousand, exactly. And the keeper said the hut's at a thousand, exactly." He dug a little to the left, and he dug a little to the right, and there was path. "They've moved it."
-
-"Nobody moves a hut," said Alice. She was looking at her strip. Slowly she put a finger on it, a bit before the minus in the middle. "Oliver. What did you do with the lower half?"
-
-"I threw it away."
-
-"Why?"
-
-"Because it's..." He stopped. "At the start it's under, and in the middle it's under. So there isn't any..."
-
-"My knees went downhill," said Alice. "Before pole thirty-two. I told you, and you were counting. If one goes downhill for so long, one must have been up first." She drew a line with her pencil, from the left end up over the red line, and down again to the middle, and up once more to the ridge. "You were right about each single thing. Between here and the ridge there's a place at a thousand. There *is* one. We're sitting on it. You never said that it's the only one."
-
-Oliver sat down next to the cat.
-
-"I did, though," he said after a while. "I didn't say it aloud."
-
-"That is the most expensive kind," said the professor. "What one says aloud, somebody can at least contradict." He sat down too, and it was warmer with four. "You asked whether there is a place, and you got a true answer, and it is *yes*. It isn't *here*, and it isn't *this one only*. I have known grown people who dug for years at the right height."
-
-![Figure 4. A path from too low to too high crosses the line at least once. It may cross it three times. The halving finds one of the crossings, and it does not say that there are others.](figs/4-three.svg)
-
-::: {.play #over-under}
-![](figs/play-still.svg)
-
-**Over or under?** The cloud hides the path. Hang up the glass as rarely as you can until it says exactly 1,000. There are three paths. On one of them the halving never comes to an end: can you say what is wrong with that path? On paper one player draws a line from the bottom left corner to the top right corner without lifting the pencil, and covers it. The other one names a place, and hears only "over" or "under".
-:::
+"On Monday I walk up to the chapel," said Imsoll. "I leave the bridge at eight and am there at four. On Tuesday I come down again, and I leave at eight, too." He walks down faster than he walks up. Would there be a place where he comes past at the same hour on both days? Oliver said no, and he put his breakfast egg on it. That is the next story.
 
 ## The mathematical secret
 
-The path is a function $f$. For each distance $x$ from the start it gives a height $f(x)$. A path without a step is a **continuous** function. Then this is true:
+> **Intermediate value theorem.** Let $f$ be continuous on $[a,b]$, and let $y$ be a number between $f(a)$ and $f(b)$. Then there is a $c\in[a,b]$ with $f(c)=y$.
+>
+> **Special case.** If $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, or $f(a)>0>f(b)$, then $f$ has a root in $[a,b]$.
+>
+> **Bisection.** After $n$ halvings the piece has the length $\dfrac{b-a}{2^n}$. It is at most $\tau$ as soon as $2^n\ge\dfrac{b-a}{\tau}$.
+>
+> **Intervals go to intervals.** If $f$ is continuous on an interval $I$, then all its values together are again an interval, or a single point.
 
-> **Intermediate value theorem.** Let $f$ be continuous on the whole piece $[a,b]$, and let $h$ be a number between $f(a)$ and $f(b)$. Then there is at least one $c$ in $[a,b]$ with $f(c)=h$.
+How to read the signs: $[a,b]$ is the closed interval, which means all numbers from $a$ to $b$ with both ends. The sign $\in$ says "is in". The Greek letter $\tau$, read "tau", is the error that you allow. An **interval** is a piece of the line without a hole. It can have both its ends, or miss them, or go on without end.
 
-The halving of Oliver is also the proof. He starts with $[a,b]$, where one end is under $h$ and the other one is over it. He reads in the middle and keeps the half that still has one end under and one end over. After $n$ readings the piece has the length
+The last statement is the theorem said once more. If two values are taken, each value between them is taken too, so the set of all values has no hole. If $f(a)$ is larger than $f(b)$, the proof is the same with "too low" and "too high" exchanged. And the proof ends as in the tale. Let $c$ be the point that lies in all pieces. If $f(c)<y$, then $f$ is below $y$ on a whole stretch around $c$, and a short enough piece with its right end lies in that stretch. If $f(c)>y$, the left end does the same. Both are impossible, so $f(c)=y$.
 
-$$\frac{b-a}{2^n}.$$
+## Alice's notebook
 
-These pieces lie one inside the other, and their lengths go to 0. So there is exactly one place $c$ that is in all of them. The left ends run to $c$, and there the height is never above $h$. The right ends run to $c$ too, and there it is never below $h$. The path has no step at $c$. So $f(c)$ is neither above nor below, and there is only $h$ left.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Intermediate value | From 800 to 1,300 the path has to meet the height on the plate | Know that a place or a root exists before you look for it |
+| Halving | Each kept piece has one end too low and one end not | Find it as closely as you want |
+| Why there is a place | A too low place would bring its whole stretch with it | Trust the promise, not only the table |
+| The three conditions | A step, a fence, a line of fractions | Know when there is no promise |
+| At least one | The spring and the berries lie at 1,000 too | Do not stop thinking after the first one |
+| Two low ends | A hump between 800 and 974 | "Silent" does not mean "no" |
 
-Each word in the theorem is needed.
+## Think about it
 
-*Without a step.* The ladder starts under one metre and ends over it, and it leaves one metre out.
+1. In the spring you were smaller than your friend, and in the autumn you are taller. Was there a day on which you were exactly equally tall? What did you use?
+2. The function $x^5-3x+1$ has the values $-25$, $3$, $1$, $-1$, $27$ at $x=-2,-1,0,1,2$. How many roots can you be sure of?
+3. The height glass can be wrong by half a metre. Oliver reads 999.75 and says "too low". What can go wrong, and why does it not matter for the hut?
 
-*On the whole piece.* If the path has a hole, the height can be missing exactly there. Somebody who knows only fractions looks at $f(x)=x^2$ between 1 and 2. It begins with 1, it ends with 4, and it is nowhere 2, because no fraction has the square 2. The number line needs all its points.
-
-*At least one.* The theorem says that there is a place. It does not say where, and it does not say how many.
-
-## Puzzles
-
-1. Which of these had to be exactly 10 at some moment? The water in a bath was 4 centimetres deep and is now 30. On a meadow there were 6 sheep and now there are 14. At noon it was 12 degrees and at midnight 3.
-2. How many readings does Oliver need until the piece of the path is only one metre long? And until it is shorter than a centimetre?
-3. Is there a number $x$ with $x^3+x=5$? Find two whole numbers that have it between them. Then halve twice.
-
-::: answers
-**1.** The water and the degrees. They have no steps. The sheep can come through the gate in a group of three, from 9 to 12, and then there were never 10. **2.** $2{,}048$ is $2^{11}$, so after eleven readings the piece is one metre long. After seventeen it is still a bit more than a centimetre and a half, and after eighteen it is less than eight millimetres. Seven more readings make the piece more than a hundred times shorter. **3.** For $x=1$ it gives 2, which is under, and for $x=2$ it gives 10, which is over. For $1.5$ it gives $4.875$, under. For $1.75$ it gives more than 7, over. So there is a solution between $1.5$ and $1.75$. It is about $1.516$.
+::: {.answers}
+**Answers.** 1. Yes, if we say that people grow without a jump. Take your height minus the height of your friend. It is below 0 in the spring and above 0 in the autumn, and it is continuous, so on the way it is 0. 2. Three. The sign changes between $-2$ and $-1$, between $0$ and $1$, and between $1$ and $2$, and each change needs a root. The theorem says nothing about the pieces without a change, so from this table alone you can only say "at least three". 3. The true height may already be a little more than 1,000. Then he keeps the wrong half, and the place that he looks for is just outside it. But he goes wrong only where the height is within half a metre of 1,000. So the hut stands at most a little beside the exact place, and its height is wrong by about half a metre. No visitor will see it.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A height glass exists. It is a barometer. But a difference of one metre is so small for it that a wind or a slammed door is larger, and Oliver could not have seen the metre at 999. And he was lucky. In most cases the halving never hits the height exactly. It only makes the piece shorter, and one stops when the piece is shorter than a shovel. The snow of a real slide is not equally thick everywhere, either. Here it lies on the path like a blanket.
+**The priest who proved what everybody knew.** Bernard Bolzano, a priest in Prague, wanted to be better known among scholars. So he decided to publish some papers "which, by their titles, would be more suited to arouse attention". One of them came out in 1817, and its title starts with the words "Pure analytic proof". In it he proves the intermediate value theorem with numbers alone, and does not lean on a picture of a line that crosses another line. The plan with the title did not work. His ideas became well known only after his death in 1848.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Bernard Bolzano", MacTutor History of Mathematics, University of St Andrews.*
 
-They reached the ridge in the last light. The house of the guide had a landing of planks in front of it, for sledges, and a lamp in the window. Oliver had spoken only once on the whole way up. He had said, "Four crowns." So Alice had made a song to walk to, and she sang it into her scarf until they stood on the planks.
+**A height glass of 1648.** On 19 September 1648, Florin Périer carried a glass tube with mercury up the Puy de Dôme, a mountain in France. His brother-in-law, Blaise Pascal, had asked him to. In the valley the mercury stood 26 inches and three and a half lines high, and an inch has twelve lines. At the top it stood at 23 inches and 2 lines. Périer wrote that this "ravished us with admiration and astonishment". A second tube stayed in the valley, and a priest watched it during the day. If the mercury falls without a jump on the way up, there was a place on the mountain where it stood at exactly 25 inches. Nobody has to have looked at it there.
 
-::: verse
-| My start was low, my end was high,
-| I walked and took no leap,
-| and so I must have passed your door
-| below the snow so deep.
-|
-| And if you dig and nobody's home,
-| then do not blame the hill:
-| who goes across a line one time
-| may go across it still.
-:::
-
-The guide was an old man with a grey scarf. His name was Imsoll. He put soup on the table, and he did everything one thing after the other, first the plates, then the spoons, then the bread.
-
-"I go there each week," he said. "I don't look where it is. My feet know the path. But now they are three metres too high."
-
-Alice pushed her strip across the table. She had drawn the path on it as her knees remembered it, with a hump and a hollow. "It's at a thousand metres," she said.
-
-Imsoll looked at the strip as long as it takes to eat a slice of bread.
-
-"Which thousand?" he asked.
-
-Oliver put his head on the table.
-
-"Well, I don't count them," said Imsoll. "I'm there each Monday and each Tuesday. Up with the bread, down with the letters. I only write down the hours." From the shelf behind him he took a thin grey book, and he put it down between the plates. "If that is of any use."
-
-The professor hung the glass on a nail beside the door. After a quarter of an hour it stood at 1,300. That was right to the metre, and it was the last time.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The tube that went up the mountain**
-
-In 1648 Blaise Pascal wanted to know if there is less air above a high place. He tried it on a high church tower in Paris, and the result was uncertain. So he asked his brother-in-law, Florin Périer, to try it on a mountain. On 19 September Périer filled two equal glass tubes with mercury. In both it stood at 26 inches and three and a half lines. One tube stayed below in Clermont, and a Father Chastin watched it during the day. The other one went up the Puy de Dôme. At the top the mercury stood at 23 inches and 2 lines, more than three inches lower. Périer tried it at five different places of the summit, inside a small chapel and in the wind.
-
-*Source: F. Cajori, "History of Determinations of the Heights of Mountains", Isis 12, 1929, penelope.uchicago.edu.*
-:::
-
-::: card
-**Somebody was wrong · No step, or nothing left out?**
-
-A path without a step leaves out no height. Is it true the other way round too? If a function never leaves out a value between two others, has it no step? Many mathematicians of the nineteenth century believed that the two things are the same. In 1875 Jean Gaston Darboux showed that they are not. There is a large family of functions that never leave out a value, and some of its members are not continuous. The family has a name that you will meet in the next chapter: they are the derivatives. That each derivative has this property is today called Darboux's theorem.
-
-*Source: L. Olsen, "A New Proof of Darboux's Theorem", The American Mathematical Monthly 111, 2004.*
-:::
-
-::: links
-**Next tale:** 6.2, *The Same Place at the Same Hour*. The glass goes mad in the night. All that is left is a grey book full of hours.
-
-**Look back:** 4.1, *The Half, and the Half of the Half*. The steps there and the pieces here get shorter in the same way.
-
-**A postcard from the station G1** (Topology): *"Dear Oliver, here you may pull and bend the whole country as you like. Only tearing is not allowed. So your path would have to go through a thousand here too, even if somebody had pulled it out as long as a noodle. Edmund & Sons, Noodle Branch."*
-
-**In the Math3 Handbook:** N1, section 6.1, theorem `thm:intermediate-value`, algorithm `alg:bisection`, corollary `cor:int-image-interval`, example `ex:int-roots`, pitfall `pit:int-same-sign`.
-:::
+*Source: F. Cajori, "History of Determinations of the Heights of Mountains", Isis 12, 1929.*
