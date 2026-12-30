@@ -59,6 +59,10 @@ if __name__ == '__main__':
     assert (round(V1[0], 3), round(S1, 3), round(S1 * V1[0], 3), round(.707 * 6.708, 3)) == (.707, 6.708, 4.743, 4.743)
     assert (round(V2[0], 3), round(S2, 3), round(S2 * V2[0], 3), round(.707 * 2.236, 3)) == (-.707, 2.236, -1.581, 1.581)
     assert all(isclose(a, b) for a, b in zip(OUT1 + OUT2, (1.5, 4.5, 1.5, -.5), strict=True))
+    # one plate, number by number
+    assert (round(U1[0], 3), round(U1[1], 3), round(U2[0], 3), round(U2[1], 3)) == (.316, .949, -.949, .316)
+    assert (round(4.743 * .316, 1), round(4.743 * .949, 1), round(-1.581 * -.949, 1), round(-1.581 * .316, 1)) == (1.5, 4.5, 1.5, -.5)
+    assert go(((1, 1), (1, 1)), (1, 1)) == (2, 2) and go(((1, 1), (1, 1)), (1, -1)) == (0, 0)
     # area
     assert isclose(S1 * S2, 15) and 3 * 5 - 0 * 4 == 15
     assert values(((1000, 1000), (1000, 1000))) == (2000, 0)

@@ -2,7 +2,7 @@
 from math import atan2, cos, degrees, hypot, pi, radians, sin
 
 from kit import person
-from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import OUT1, OUT2, P1, P2, S1, S2, V1, V2, A, M, go
 
 GRASS = '#7da57a'
@@ -16,13 +16,13 @@ TEXT = {
         right='to the right', left='to the left', road=[('Rank', 'count the σ that are not 0'), ('Four rooms', 'the arms of both crosses'), ('Players', 'pieces σuvᵀ that add up'),
                                                        ('Area', 'multiply all σ'), ('The way back', '1/σ, if no σ is 0')],
         titles=['A flat broom goes into the machine 3 0 / 4 0 and comes out 5 long along (3, 4). The upright umbrella becomes 0',
-                'Four lines: (1, 0) and (0, 1) before the slot, (3, 4) and (−4, 3) behind it. Oliver sits on the last one with a basket',
+                'Four lines: (1, 0) and (0, 1) before the slot, (3, 4) and (−4, 3) behind it. Oliver stands on the last one with a basket',
                 'Three arrows (1, 0), (1, 1) and (1, 3) go in, and the same arrow (3, 4) comes out',
-                'The matrix 3 0 / 4 5 is the sum of 1.5 1.5 / 4.5 4.5 and 1.5 −1.5 / −0.5 0.5',
                 'The arrow (1, 0) with its shadows on the two arms, and the two answers (1.5, 4.5) and (1.5, −0.5) that add up to (3, 4)',
+                'The matrix 3 0 / 4 5 is the sum of 1.5 1.5 / 4.5 4.5 and 1.5 −1.5 / −0.5 0.5',
                 'A small square, a slanted figure of area 15, and a line of area 0',
                 'An ellipse goes through three machines in the opposite order and becomes a circle',
-                'Five steps: rank, four rooms, players, area, the way back']),
+                'Five boxes: rank, four rooms, players, area, the way back']),
     'vi': dict(
         comma='; ', broom='cây chổi', pole='cây sào dài 5', umbrella='chiếc ô', nothing='không có gì', front='Phía trước khe', behind='Phía sau khe',
         rooms=['1. được kéo', '2. bị mất', '3. đến được', '4. không đến được'], inn='đi vào', out='đi ra', first='Người thứ nhất', second='Người thứ hai', whole='Máy 3 0 / 4 5',
@@ -31,13 +31,13 @@ TEXT = {
         right='sang phải', left='sang trái', road=[('Hạng', 'đếm các σ khác 0'), ('Bốn gian', 'các cánh của hai chữ thập'), ('Nhạc công', 'cộng các phần σuvᵀ'),
                                                    ('Diện tích', 'nhân tất cả các σ'), ('Đường quay về', '1/σ, khi không σ nào bằng 0')],
         titles=['Cây chổi nằm ngang vào máy 3 0 / 4 0 thì ra dài 5 theo hướng (3; 4). Chiếc ô đứng thì thành 0',
-                'Bốn đường thẳng: (1; 0) và (0; 1) ở phía trước khe, (3; 4) và (−4; 3) ở phía sau. Oliver ôm rổ ngồi trên đường cuối cùng',
+                'Bốn đường thẳng: (1; 0) và (0; 1) ở phía trước khe, (3; 4) và (−4; 3) ở phía sau. Oliver ôm rổ đứng trên đường cuối cùng',
                 'Ba mũi tên (1; 0), (1; 1) và (1; 3) đi vào, cùng một mũi tên (3; 4) đi ra',
-                'Ma trận 3 0 / 4 5 là tổng của 1,5 1,5 / 4,5 4,5 và 1,5 −1,5 / −0,5 0,5',
                 'Mũi tên (1; 0) với hai hình chiếu trên hai cánh, và hai câu trả lời (1,5; 4,5) và (1,5; −0,5) cộng lại thành (3; 4)',
+                'Ma trận 3 0 / 4 5 là tổng của 1,5 1,5 / 4,5 4,5 và 1,5 −1,5 / −0,5 0,5',
                 'Một hình vuông nhỏ, một hình bình hành diện tích 15, và một đoạn thẳng diện tích 0',
                 'Hình elip đi qua ba cỗ máy theo thứ tự ngược lại và thành hình tròn',
-                'Năm bước: hạng, bốn gian, nhạc công, diện tích, đường quay về']),
+                'Năm ô: hạng, bốn gian, nhạc công, diện tích, đường quay về']),
 }
 
 
@@ -110,7 +110,7 @@ def lost(t, num):
 
 def rooms(t, num):
     s = Sheet(700, 370)
-    x, y = 150, 200
+    x, y = 130, 200
     s.text(x, 28, t['front'], bold=True)
     s.line(x - 110, y, x + 130, y, ORANGE, 5)
     s.line(x, y - 130, x, y + 130, BLUE, 5, '9 8')
@@ -119,18 +119,18 @@ def rooms(t, num):
     s.text(x + 24, y + 45, point(t, num, (1, 0)), at='start')
     s.text(x + 12, y - 110, t['rooms'][1], at='start', bold=True)
     s.text(x + 12, y - 89, point(t, num, (0, 1)), at='start')
-    machine(s, 350, y, M, 90)
-    s.arrow(288, y - 26, 302, y - 26, INK, 2.5)
-    s.arrow(398, y - 26, 414, y - 26, INK, 2.5)
-    x, y = 550, 220
+    machine(s, 326, y, M, 90)
+    s.arrow(264, y - 26, 278, y - 26, INK, 2.5)
+    s.arrow(374, y - 26, 390, y - 26, INK, 2.5)
+    x, y = 562, 220
     s.text(x, 28, t['behind'], bold=True)
     s.line(x - 84, y + 112, x + 108, y - 144, ORANGE, 5)
     s.line(x + 100, y + 75, x - 120, y - 90, BLUE, 5, '9 8')
     square(s, (3, 4), (-4, 3), x, y, 14)
-    s.text(x + 46, y - 32, t['rooms'][2], at='start', bold=True)
+    s.text(x + 42, y - 32, t['rooms'][2], at='start', bold=True)
     s.text(x + 46, y - 11, point(t, num, (3, 4)), at='start')
-    s.text(x + 60, y + 104, t['rooms'][3], bold=True)
-    s.text(x + 60, y + 125, point(t, num, (-4, 3)))
+    s.text(x - 94, y + 18, t['rooms'][3], at='middle', bold=True)
+    s.text(x - 94, y + 39, point(t, num, (-4, 3)), at='middle')
     s.add(person('oliver', x - 108, y - 84, .72, 1, -5))
     s.path(f'M{x - 92} {y - 116}h40l-6 24h-28z', '#d9b25a', '#8a5a24', 1.5)
     return s
@@ -255,13 +255,17 @@ def back(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'], w=204)
+    s = Sheet(700, 180)
+    for i, (title, line) in enumerate(t['road']):
+        x, y = (12 + 236 * i, 14) if i < 3 else (130 + 236 * (i - 3), 98)
+        s.rect(x, y, 204, 68, SAND, INK, r=9)
+        s.text(x + 102, y + 29, title, bold=True)
+        s.text(x + 102, y + 51, line, size=14)
     return s
 
 
 def draw(lang, t, num):
-    pictures = (lost, rooms, three, plates, players, areas, back, road)
+    pictures = (lost, rooms, three, players, plates, areas, back, road)
     for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
