@@ -1,44 +1,67 @@
-"""Every number of N1 5.1 that a reader can check. The sheet of Monday, the slit at noon and the bet about it."""
+"""The numbers of N1 5.1: the sheet of Monday, the bet, the gate of Friday, the flood and the stone."""
 from fractions import Fraction as F
-from math import isclose, sqrt
+from math import sqrt
+
+BLOT, STEP = 318, 300
+BETS = [(F(5), F(1)), (F(1), F(1, 5)), (F(1, 10), F(1, 50))]  # the closeness and the answer
 
 
-def water(t):
-    """The height in centimetres, t hours after noon."""
-    return 240+4*t+t*t
+def monday(t):
+    """Height in centimetres, t hours after noon, for each t that is not 0."""
+    return 240 + 4 * t + t * t
 
 
-# the drum
-assert 400*2 == 800 and 24*5 == 120 and round(120/3.14159265) == 38           # 80 cm of paper, 120 cm round, 38 cm across
-assert F(1, 50)*60 == F(6, 5)                                                 # a wire of 1 mm hides 0.02 h = 1.2 minutes
-assert 40*365+10 == 14610                                                     # sheets in forty years
-assert 318 > 300                                                              # over the doorstep
-# the table, minutes from noon
-table = {-60: 237, -30: 238.3, -15: 239.1, -6: 239.6, 6: 240.4, 15: 241.1, 30: 242.3, 60: 245}
-assert all(abs(float(water(F(m, 60)))-h) <= .0501 for m, h in table.items())
-assert water(0) == 240
+def window(eps):
+    return min(F(1), F(eps) / 5)
 
 
-def holds(minutes, near):
-    """All moments nearer to noon than this, and not noon, have water nearer to 240 than `near`. The two ends are the worst."""
-    return all(abs(water(s*F(minutes, 60)*F(k, 200))-240) < near for s in (1, -1) for k in range(1, 201))
+def friday(t):
+    return 230 if t < 0 else 238
 
 
-assert holds(25, 2) and not holds(30, 2)                                      # a finger is two centimetres
-assert holds(7, F(1, 2)) and not holds(8, F(1, 2))
-assert holds(1, F(1, 10)) and not holds(2, F(1, 10))
-assert abs(water(F(1, 60))-240) < F(1, 10)
-assert isclose((sqrt(6)-2)*60, 26.97, abs_tol=.01)
-assert all(abs(water(F(m, 60))-318) > 70 for m in range(-60, 61))             # nobody near noon comes near 318
-assert all(abs(water(F(k, 6000))-F(481, 2)) > F(3, 10) for k in range(-100, 101) if k and abs(k) < 5)    # 240.5 fails too
-assert abs(water(F(1, 60))-240.5) > .4 and 240.5-240 == .5
-# the secret
-for x, y in ((.9, 1.9), (.99, 1.99), (.999, 1.999), (1.001, 2.001), (1.01, 2.01), (1.1, 2.1)):
-    assert isclose((x*x-1)/(x-1), y)
-assert all(isclose((2*x+1)/(x+1), 2-1/(x+1)) for x in (1, 5, 100)) and round((2*100+1)/101, 2) == 1.99
-# the puzzles
-assert isclose(((3.001)**2-9)/(3.001-3), 6.001, abs_tol=1e-9)
-assert [abs(x)/x for x in (-.1, .1)] == [-1, 1]
-assert all(abs((2*x+1)-7) < F(1, 10) for x in (3-F(49, 1000), 3+F(49, 1000))) and 2*F(1, 20) == F(1, 10)
-# the first card
-assert 1831 > 1830 and 1831-14 == 1817
+def flood(t):
+    """Height in centimetres, t days after the high water."""
+    return 200 + F(90) / (t + 1)
+
+
+def stone(t):
+    """Mean speed in metres per second between second 1 and second t, for a stone that has fallen 5t^2 metres."""
+    return (5 * t * t - 5) / (t - 1)
+
+
+def inside(delta, n=400):
+    """Many times in the window of noon, on both sides, and never noon itself."""
+    return [s * delta * F(k, n) for k in range(1, n) for s in (-1, 1)]
+
+
+if __name__ == '__main__':
+    assert [float(monday(F(t))) for t in ('-1', '-0.5', '-0.1', '-0.01')] == [237, 238.25, 239.61, 239.9601]
+    assert [float(monday(F(t))) for t in ('1', '0.5', '0.1', '0.01')] == [245, 242.25, 240.41, 240.0401]
+    assert 40 * 365 + 10 == 14610 and BLOT - STEP == 18
+    # The rule eps/5 wins, and the ends of the windows are the numbers of the table.
+    for eps, d in BETS:
+        assert window(eps) == d
+    for eps in (F(20), F(5), F(2), F(1), F(1, 3), F(1, 10), F(1, 1000)):
+        assert all(abs(monday(t) - 240) < eps for t in inside(window(eps)))
+        assert all(abs(monday(t) - 240) <= 5 * abs(t) and 3 < 4 + t < 5 for t in inside(window(eps)))
+    assert [(float(monday(-d)), float(monday(d))) for _, d in BETS] == [(237, 245), (239.24, 240.84), (239.9204, 240.0804)]
+    assert F(1, 5) * 60 == 12 and F(1, 50) * 3600 == 72
+    # The wrong order: the window of 12 minutes loses against 0.1.
+    assert monday(F(1, 10)) - 240 > F(1, 10)
+    # Friday: no number is nearer than 4 to both heights.
+    assert not any(abs(F(n, 100) - 230) < 4 and abs(F(n, 100) - 238) < 4 for n in range(22000, 25000))
+    assert all(abs(friday(t) - 234) < 10 for t in inside(F(1)))
+    # The flood.
+    assert [flood(t) for t in (0, 2, 8, 89)] == [290, 230, 210, 201]
+    for eps in (F(10), F(1), F(1, 7)):
+        m = 90 / eps - 1
+        assert all(0 < flood(m + F(k, 9)) - 200 < eps for k in range(1, 500))
+    assert flood(8) - 200 == 10 and 90 / F(10) - 1 == 8
+    # The candle: twice as near is four times as bright.
+    assert 1 / F(1, 2) ** 2 == 4 and 1 / F(1, 10) ** 2 == 100
+    assert all(1 / (0.999 / sqrt(k)) ** 2 > k for k in (1, 100, 10000, 12345))
+    # The stone.
+    assert [float(stone(F(t))) for t in ('0.9', '0.99', '1.01', '1.1')] == [9.5, 9.95, 10.05, 10.5]
+    assert all(stone(1 + t) == 5 * (2 + t) and abs(stone(1 + t) - 10) == 5 * abs(t) for t in inside(F(1)))
+    # Think about it: the closeness 2, and a value at noon that is written by hand.
+    assert window(F(2)) == F(2, 5) and F(2, 5) * 60 == 24
