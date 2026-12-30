@@ -12,12 +12,12 @@ Edmund had put twelve towns on twelve pedestals in the sorting hall, with a red 
 
 | "I paid a penny at the door
 |     To see what you have got.
-| Here is a rope, a stand, a floor,
-|     And on the stand is what?"
+| The rope is here, the stand, the floor.
+|     The town itself is not."
 |
 | "That one, dear madam, is our pride.
 |     We dust it twice a day.
-| A town that cannot be can't hide,
+| What never was can never hide,
 |     Nor fall, nor run away."
 :::
 
@@ -25,7 +25,7 @@ The visitor sat down in front of it with folded arms, and said that she would wa
 
 ## Twelve towns behind a rope
 
-Each town had a card. The first line of the card gives the highest step that the town reaches on the ladder: $T_0$, $T_1$, Hausdorff, regular, normal. One step is enough to write down, because each step contains the ones below it. Then come five questions. Has each house its own countable list of districts (first countable)? Is there one book, a countable basis, for the whole town (second countable)? Is there a list of representatives, with one of them in every open district that is not empty (separable)? Can one always keep a countable list of the lamps and still have light everywhere (Lindelöf)? And can one always keep only finitely many lamps (compact)?
+Each town had a card. The first line of the card gives the highest step that the town reaches on the ladder: $T_0$, $T_1$, Hausdorff, regular, normal. One step is enough to write down, because each step contains the ones below it. Then come five questions. Has each house its own countable list of districts (first countable)? Is there one book, a countable basis, for the whole town (second countable)? Is there a list of representatives, with one of them in every open district that is not empty (separable)? Can one always keep a countable list of the lamps and still have light everywhere (Lindelöf)? And can one always keep only finitely many lamps (compact)? You need not read the table through now. The first claim below needs only row 6.
 
 | No. | Town | Highest step | First | Second | Separable | Lindelöf | Compact |
 |---:|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Each town had a card. The first line of the card gives the highest step that the
 | 11 | The endless queue | normal | yes | no | no | no | no |
 | 12 | The queue with a last man | normal | no | no | no | yes | yes |
 
-You have met them all. The queue is the one in which each person has at most a list of people in front of him, while the queue as a whole fits on no list. Number 3 is compact, because any one lamp there leaves only finitely many houses dark. In number 4 a lamp leaves a whole list of people dark, so a list of lamps is enough, but a finite number need not be.
+You have met eleven of them in this chapter. Only number 9 is new: it is a piece of Long Street. Why it is compact, you will see at the end of this tale, when we walk through another town from lamp to lamp. The queue is the one in which each person has at most a list of people in front of him, while the queue as a whole fits on no list. Number 3 is compact, because any one lamp there leaves only finitely many houses dark. In number 4 a lamp leaves a whole list of people dark, so a list of lamps is enough, but a finite number need not be.
 
 Nobody should learn this table by heart. It is a tool, and it can do three things.
 
@@ -72,7 +72,7 @@ Oliver saw that some rooms on the floor were empty, and made a note of it.
 
 In the Lost Letters office there were three letters from towns that had forgotten to sign. This is the second use of the table.
 
-The first letter said: *We are compact, but one of us has no list.* Compact are 1, 2, 3, 9 and 12, and only 12 has a no in the column "First". It is the last man himself who writes. Suppose that he had a list of districts. Each reaches forward to some person in the queue. A list of people never comes to the end of this queue, so somebody stands behind all of them, and still in front of the last man. The district that begins just behind that person contains no district of the list.
+The first letter said: *We are compact, but one of us has no list.* Compact are 1, 2, 3, 9 and 12, and only 12 has a no in the column "First". It is the last man himself who writes. Suppose that he had a list of districts. Each reaches forward to some person in the queue. A list of people never comes to the end of this queue, so somebody stands behind all of them, and still in front of the last man. Now take the district of everybody behind that person. Each district of the list reaches further to the front, so none of them fits inside. But one of them would have to, and so there is no such list.
 
 The second letter said: *Any two of us can be parted, but one of us cannot be parted from a certain closed crowd.* That is a town on the step Hausdorff and no higher, so it is number 5. Edmund could hear the trombone while he was reading.
 
@@ -98,13 +98,13 @@ Oliver had found a claim that nobody in the hall could kill. The compact towns w
 
 Twelve towns were asked, and none objected. The notice hung there for nine days. On the tenth the postman brought a parcel with string around it.
 
-In the parcel was a dictionary, and in the dictionary was a town. Each house has an address of two letters, $(s,t)$, but the letters are all the real numbers from $0$ to $1$. The houses are in the order of a dictionary: first one compares $s$, and only if these are equal does one compare $t$. So for each number $s$ there is a street from $(s,0)$ up to $(s,1)$, and after its end come the streets of all larger numbers. An open district is one in which each house has a stretch of the dictionary around it.
+In the parcel was a dictionary, and in the dictionary was a town. Each house has an address of two letters, $(s,t)$, but the letters are all the real numbers from $0$ to $1$. The houses are in the order of a dictionary: first one compares $s$, and only if these are equal does one compare $t$. For each number $s$ there is a street from $(s,0)$ up to $(s,1)$, and after its end come the streets of all larger numbers. An open district is one in which each house has a stretch of the dictionary around it.
 
-![Figure 5. The dictionary town. On the left the order: up a whole street, then on to the streets further right. On the right a district around the upper end of a street. It takes the last piece of this street, then whole streets for a while, and stops just before the lower end of one.](figs/05-en.svg)
+![Figure 5. The dictionary town. On the left the order: up a whole street, then on to the streets further right. On the right a district around the upper end of a street. It takes the last piece of this street, then all the streets for a while (three of them are drawn), and stops just before the lower end of one.](figs/05-en.svg)
 
-It is compact. Walk from the first house and ask how far finitely many lamps can bring you. If there were a place where it stopped, a lamp would shine on this place too, and with this one more lamp you would get past it. Each house has a list, with pieces of length $\frac1n$ up and down its street, or beyond the end of it. But every street without its two ends is an open district, no two of these meet, and there is one for each real number from $0$ to $1$. Each needs its own representative. No list has so many, so the town is not separable, and there can be no book.
+It is compact. Walk from the first house and ask how far finitely many lamps can bring you. Numbers have no holes, and so the addresses have none either: if you do not reach the last house, there is a first place that you cannot get past. But a lamp shines on this place too, and on a stretch before it, and with this one more lamp you do get past it. Each house has a list. In the middle of a street, take the pieces that reach $\frac1n$ up and $\frac1n$ down. At the upper end $(s,1)$, take the last $\frac1n$ of the street and go on to just before the street of $s+\frac1n$. At a lower end it is the same backwards. But every street without its two ends is an open district, no two of these meet, and there is one for each real number from $0$ to $1$. Each needs its own representative. No list has so many, so the town is not separable, and there can be no book.
 
-Any two houses can be parted, and with a compact town this is enough for the top step. So number 13 has the card normal, yes, no, no, yes, yes. The men carried it into one of the rooms that had been empty, inside the circles for first countable and Lindelöf and outside the third. The parcel had no sender, so the postman got the marmalade.
+Between any two houses there is a third, and one can cut the dictionary there. So any two houses can be parted, and with a compact town this is enough for the top step. So number 13 has the card normal, yes, no, no, yes, yes. The men carried it into a room that had been empty, inside the circles for first countable and Lindelöf and outside the third (in Figure 2, below on the left). The parcel had no sender, so the postman got the marmalade.
 
 ## The road so far
 
@@ -114,7 +114,7 @@ Any two houses can be parted, and with a compact town this is enough for the top
 |---|---|---|
 | Does $A$ give $B$? | Look for a row with $A$ and without $B$ | At the first such row: the answer is no |
 | No such row is there. Is the answer yes? | Look for a proof | At the proof, not at the end of the table |
-| Which town is this? | Cross out rows, answer by answer | If one is left, among the towns of the table |
+| Which town of the table is this? | Cross out rows, answer by answer | When only one row is left |
 | Is there a town with this card? | Compare the card with the empty pedestals | If a theorem forbids it |
 
 ::: {.verse}
@@ -131,7 +131,7 @@ Any two houses can be parted, and with a compact town this is enough for the top
 |     To break it, find me one.
 :::
 
-In the evening Edmund counted the pennies, and Alice stood in front of number 2, which has only two houses and three open districts. It was the smallest town in the hall, and it had beaten a claim as well as any of the large ones. One would not even need a cellar for such a town. How far up the ladder can one build with three houses and a pencil?
+In the evening Edmund counted the pennies, and Alice stood in front of number 2, which has only two houses and three open districts. Only Fog Street without the plate was as small, and yet number 2 had beaten a claim as well as any of the large ones. One would not even need a cellar for such a town. How far up the ladder can one build with three houses and a pencil?
 
 ## The mathematical secret
 
@@ -151,7 +151,7 @@ In the evening Edmund counted the pennies, and Alice stood in front of number 2,
 
 How to read the signs: "turned round" means that one goes from the end to the beginning. For 1 this fails with the slots, for 2 with Long Street, for 3 with Long Street and for 4 with the Hermits.
 
-In the language of the handbook, number 1 is the indiscrete space with two points, 2 the Sierpiński space, 3 the cofinite topology on $1,2,3,\ldots$, 4 the cocountable topology on $\mathbb R$, 5 the $K$-line, 6 the Sorgenfrey plane, 7 the Sorgenfrey line, 8 the line $\mathbb R$, 9 the interval $[0,1]$, 10 an uncountable discrete space, 11 the space $[0,\omega_1)$, 12 the space $[0,\omega_1]$, and 13 the ordered square. The table of the handbook has the cofinite topology on $\mathbb R$ in place of number 3, and that is another card.
+In the language of the handbook, number 1 is the indiscrete space with two points, 2 the Sierpiński space, 3 the cofinite topology on $1,2,3,\ldots$, 4 the cocountable topology on $\mathbb R$, 5 the $K$-line, 6 the Sorgenfrey plane, 7 the Sorgenfrey line, 8 the line $\mathbb R$, 9 the interval $[0,1]$, 10 an uncountable discrete space, 11 the space $[0,\omega_1)$, the well-ordered queue of all countable places, 12 the space $[0,\omega_1]$, which has the place $\omega_1$ behind them all, and 13 the ordered square. The table of the handbook has the cofinite topology on $\mathbb R$ in place of number 3, and that is another card.
 
 ## Alice's notebook
 
@@ -180,6 +180,6 @@ In the language of the handbook, number 1 is the indiscrete space with two point
 
 *Source: Math 3.0 Handbook, G1, Section 6.5 and notes to Chapter 6.*
 
-**A pedestal without a sign.** In 1933 Burton Jones, whose lemma you know from the two clocks, asked whether each normal Moore space is metrizable. Moore spaces are named after his teacher, Robert Lee Moore. For a long time nobody found a town that said no, and nobody found a proof. The question led to hundreds of papers, in topology and in set theory. In the end it turned out to be beyond the usual axioms of set theory. So there are claims for which one can wait at both doors of Figure 1, and under these axioms neither opens.
+**A pedestal without a sign.** In 1933 Burton Jones, whose lemma you know from the two clocks, asked whether each normal Moore space is metrizable, which means that a ruler could have made its open districts. A Moore space is regular and has a certain list of lamp plans, and it is named after his teacher, Robert Lee Moore. For a long time nobody found a town that said no, and nobody found a proof. The question led to hundreds of papers, in topology and in set theory. In the end it turned out to be beyond the usual axioms of set theory. So there are claims for which one can wait at both doors of Figure 1, and under these axioms neither opens.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Floyd Burton Jones", MacTutor History of Mathematics; Math 3.0 Handbook, G1, notes to Chapter 6.*

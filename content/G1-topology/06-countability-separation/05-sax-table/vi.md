@@ -11,21 +11,21 @@ Vé vào cửa giá một xu, và người khách đầu tiên vừa vào đã �
 **Cái bệ trống**
 
 | Một xu mua vé vào xem,
-| Bệ này trống hoác, lại thêm hàng rào?
+| Bệ này trống hoác, lại thêm dây rào?
 | Thưa bà, xin hãy nhìn vào:
 | Thứ không có được, chỗ nào cũng không.
 |
 | Chuột không gặm, trộm không mong,
 | Mỗi hôm lau bụi, sạch bong cả ngày.
 | Thành nào rồi cũng đổi thay,
-| Riêng bà cứ ghé, bệ này vẫn nguyên.
+| Bà sang năm ghé, bệ này vẫn nguyên.
 :::
 
 Bà khách ngồi xuống trước cái bệ trống, khoanh tay, bảo rằng bà sẽ ngồi đó đến khi có người giải thích. Ông Edmund đành bắt đầu từ mười hai bệ kia.
 
 ## Mười hai thành phố sau sợi dây
 
-Mỗi thành phố có một tấm thẻ. Dòng đầu ghi bậc cao nhất mà nơi ấy leo tới trên chiếc thang: $T_0$, $T_1$, Hausdorff, chính quy, chuẩn tắc. Ghi một bậc là đủ, vì bậc trên bao gồm mọi bậc dưới. Sau đó là năm câu hỏi. Nhà nào cũng có một danh sách đếm được các khu mở của riêng mình không (đếm được thứ nhất)? Cả thành phố có chung một cuốn danh bạ, tức là một cơ sở đếm được, không (đếm được thứ hai)? Có một danh sách người đại diện sao cho khu mở nào không rỗng cũng có một người không (khả ly)? Có phải lúc nào cũng chỉ cần giữ lại một danh sách đèn mà mọi chỗ vẫn sáng không (Lindelöf)? Và có phải lúc nào cũng chỉ cần giữ hữu hạn ngọn đèn không (compact)?
+Mỗi thành phố có một tấm thẻ. Dòng đầu ghi bậc cao nhất mà nơi ấy leo tới trên chiếc thang: $T_0$, $T_1$, Hausdorff, chính quy, chuẩn tắc. Ghi một bậc là đủ, vì bậc trên bao gồm mọi bậc dưới. Sau đó là năm câu hỏi. Nhà nào cũng có một danh sách đếm được các khu mở của riêng mình không (đếm được thứ nhất)? Cả thành phố có chung một cuốn danh bạ, tức là một cơ sở đếm được, không (đếm được thứ hai)? Có một danh sách người đại diện sao cho khu mở nào không rỗng cũng có một người không (khả ly)? Đèn mắc kiểu gì đi nữa, giữ lại một danh sách đếm được có đủ sáng không (Lindelöf)? Và giữ lại hữu hạn ngọn có đủ sáng không (compact)? Bạn chưa cần đọc hết cái bảng. Khẳng định đầu tiên ở dưới chỉ cần đến hàng số 6.
 
 | Số | Thành phố | Bậc cao nhất | Thứ nhất | Thứ hai | Khả ly | Lindelöf | Compact |
 |---:|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Mỗi thành phố có một tấm thẻ. Dòng đầu ghi bậc cao nhất mà 
 | 2 | Phố Sương Mù với một tấm biển | $T_0$ | có | có | có | có | có |
 | 3 | Vùng ngoại ô | $T_1$ | có | có | có | có | có |
 | 4 | Topolia Thượng | $T_1$ | không | không | không | có | không |
-| 5 | Con phố có cây kèn | Hausdorff | có | có | có | có | không |
+| 5 | Con phố có ông thổi kèn | Hausdorff | có | có | có | có | không |
 | 6 | Hai chiếc đồng hồ | chính quy | có | không | có | không | không |
 | 7 | Khung giờ của một chiếc đồng hồ | chuẩn tắc | có | không | có | có | không |
 | 8 | Phố Dài | chuẩn tắc | có | có | có | có | không |
@@ -42,13 +42,13 @@ Mỗi thành phố có một tấm thẻ. Dòng đầu ghi bậc cao nhất mà 
 | 11 | Hàng người vô tận | chuẩn tắc | có | không | không | không | không |
 | 12 | Hàng người có ông cuối | chuẩn tắc | không | không | không | có | có |
 
-Bạn đã gặp đủ cả rồi. Hàng người ở đây là hàng mà trước mặt mỗi người chỉ có nhiều nhất một danh sách người, còn cả hàng thì không danh sách nào ghi hết. Số 3 là compact, vì một ngọn đèn bất kỳ ở đó chỉ để lại hữu hạn nhà trong bóng tối. Ở số 4, một ngọn đèn để lại cả một danh sách người trong bóng tối, nên một danh sách đèn thì đủ, còn hữu hạn ngọn thì có khi thiếu.
+Mười một nơi bạn đã gặp trong chương này. Chỉ số 9 là mới: đó là một khúc của phố Dài. Vì sao nó compact, cuối truyện bạn sẽ thấy, khi ta đi từ ngọn đèn này sang ngọn đèn khác trong một thành phố khác. Hàng người ở đây là hàng mà trước mặt mỗi người chỉ có nhiều nhất một danh sách người, còn cả hàng thì không danh sách nào ghi hết. Số 3 là compact, vì một ngọn đèn bất kỳ ở đó chỉ để lại hữu hạn nhà trong bóng tối. Ở số 4, một ngọn đèn để lại cả một danh sách người trong bóng tối, nên một danh sách đèn thì đủ, còn hữu hạn ngọn thì có khi thiếu.
 
 Đừng ai học thuộc cái bảng này. Nó là một dụng cụ, và làm được ba việc.
 
-## Một khẳng định đổ như thế nào
+## Đánh đổ một khẳng định
 
-Oliver đi dọc hàng dây và phát biểu. Theo cậu, nơi nào có danh sách người đại diện thì cũng chỉ cần một danh sách đèn. Alice dò theo cột "Khả ly", tìm một chữ "có" đi với chữ "không" ở cột "Lindelöf". Số 6 đúng như thế, vậy là khẳng định đổ. Một hàng là đủ, dù ở mười một hàng kia nó có ngoan ngoãn đến đâu.
+Oliver đi dọc hàng dây và phát biểu. Theo cậu, nơi nào có danh sách người đại diện thì cũng chỉ cần một danh sách đèn. Alice dò theo cột "Khả ly", tìm một chữ "có" đi với chữ "không" ở cột "Lindelöf". Số 6 đúng như thế, vậy là khẳng định đổ. Một hàng là đủ, dù mười một hàng kia có thuận đến đâu.
 
 | Khẳng định | Tìm một hàng có | Đổ vì |
 |---|---|---|
@@ -58,7 +58,7 @@ Oliver đi dọc hàng dây và phát biểu. Theo cậu, nơi nào có danh sá
 | Compact thì Hausdorff | compact có, bậc $T_1$ trở xuống | số 1, 2 hoặc 3 |
 | Compact và Hausdorff thì chuẩn tắc | compact có, bậc Hausdorff hoặc chính quy | không nơi nào |
 
-Dòng cuối là chuyện khác. Trong phòng không thành phố nào phản đối khẳng định ấy. Nhưng mười hai thành phố đâu phải là mọi thành phố, nên chúng im lặng thì cũng chưa chứng minh được gì. Khẳng định này đúng là nhờ Bernard đã lấy một thành phố compact Hausdorff bất kỳ, gấp hai lần, và hàng rào hiện ra. Một ví dụ đủ làm đổ một khẳng định, còn muốn nó đứng được thì phải có lý do.
+Dòng cuối là chuyện khác. Trong phòng không thành phố nào phản đối khẳng định ấy. Nhưng mười hai thành phố đâu phải là mọi thành phố, nên chúng im lặng thì cũng chưa chứng minh được gì. Khẳng định này đúng là nhờ Bernard đã lấy một thành phố compact Hausdorff bất kỳ, gập hai lượt, và hàng rào hiện ra. Một ví dụ đủ làm đổ một khẳng định, còn muốn nó đứng được thì phải có lý do.
 
 ![Hình 1. Phải làm gì với một khẳng định kiểu "ai có A thì có B". Bên trái, một thành phố là xong. Bên phải, một chứng minh là xong. Chưa có cả hai thì câu hỏi còn để ngỏ.](figs/01-vi.svg)
 
@@ -72,7 +72,7 @@ Oliver để ý thấy trên sàn có mấy ô trống, và ghi lại.
 
 Trong phòng Thư Thất Lạc có ba lá thư của ba nơi quên đề tên người gửi. Đây là việc thứ hai mà cái bảng làm được.
 
-Thư thứ nhất viết: *Chúng tôi compact, nhưng trong chúng tôi có một người không có danh sách.* Compact là các số 1, 2, 3, 9, 12, và chỉ số 12 ghi "không" ở cột "Thứ nhất". Người viết chính là ông cuối hàng. Cứ giả sử ông có một danh sách các khu mở quanh mình. Mỗi khu kéo về phía trước tới một người nào đó. Không danh sách người nào đi được tới cuối cái hàng này, nên có một người đứng sau tất cả những người ấy mà vẫn đứng trước ông cuối. Khu bắt đầu ngay sau lưng người này không chứa trọn khu nào trong danh sách.
+Thư thứ nhất viết: *Chúng tôi compact, nhưng trong chúng tôi có một người không có danh sách.* Những nơi compact là số 1, 2, 3, 9 và 12, và riêng số 12 ghi "không" ở cột "Thứ nhất". Người viết chính là ông cuối hàng. Cứ giả sử ông có một danh sách các khu mở quanh mình. Mỗi khu kéo về phía trước tới một người nào đó. Không danh sách người nào đi được tới cuối cái hàng này, nên có một người đứng sau tất cả những người ấy mà vẫn đứng trước ông cuối. Bây giờ hãy lấy khu gồm mọi người đứng sau người này. Khu nào trong danh sách cũng kéo lên phía trước xa hơn thế, nên không khu nào nằm trọn trong đó. Lẽ ra phải có một khu như vậy, thành thử danh sách ấy không dùng được.
 
 Thư thứ hai viết: *Hai người bất kỳ trong chúng tôi đều tách được khỏi nhau, nhưng có một người không tách được khỏi một đám đông, mà đám ấy là tập đóng.* Vậy là nơi đứng ở bậc Hausdorff và không cao hơn: số 5. Vừa đọc, ông Edmund vừa như nghe thấy tiếng kèn trombone.
 
@@ -94,17 +94,17 @@ Bà khách đọc bốn tấm biển, đọc lại lần nữa, rồi mua thêm 
 
 ## Giải thưởng của Oliver
 
-Oliver đã tìm ra một khẳng định mà cả phòng không ai làm đổ được. Những nơi compact mà nhà nào cũng có danh sách riêng là 1, 2, 3 và 9, và cả bốn đều có một cuốn danh bạ chung. Cậu bèn dán một tờ thông báo: *Compact và đếm được thứ nhất thì đếm được thứ hai. Ai chỉ ra được điều ngược lại, xin tặng một lọ mứt cam.*
+Oliver đã tìm ra một khẳng định mà trong phòng chưa nơi nào làm đổ. Những nơi compact mà nhà nào cũng có danh sách riêng là 1, 2, 3 và 9, và cả bốn đều có một cuốn danh bạ chung. Cậu bèn dán một tờ thông báo: *Compact và đếm được thứ nhất thì đếm được thứ hai. Ai chỉ ra được điều ngược lại, xin tặng một lọ mứt cam.*
 
 Hỏi cả mười hai thành phố, không nơi nào phản đối. Tờ thông báo treo ở đó chín ngày. Sang ngày thứ mười, bác đưa thư mang đến một bưu kiện buộc dây.
 
-Trong bưu kiện là một cuốn từ điển, và trong từ điển là một thành phố. Địa chỉ mỗi nhà gồm hai chữ cái $(s,t)$, có điều chữ cái ở đây là mọi số thực từ $0$ đến $1$. Các nhà xếp theo thứ tự từ điển: so $s$ trước, chỉ khi hai số ấy bằng nhau mới so đến $t$. Như thế, với mỗi số $s$ có một con phố đi từ $(s;\ 0)$ lên đến $(s;\ 1)$, và sau đầu phố ấy là phố của mọi số lớn hơn. Khu mở là khu mà quanh mỗi nhà của nó có trọn một đoạn từ điển.
+Trong bưu kiện là một cuốn từ điển, và trong từ điển là một thành phố. Địa chỉ mỗi nhà gồm hai chữ cái $(s,t)$, có điều chữ cái ở đây là mọi số thực từ $0$ đến $1$. Các nhà xếp theo thứ tự từ điển: so $s$ trước, chỉ khi hai số ấy bằng nhau mới so đến $t$. Như thế, với mỗi số $s$ có một con phố đi từ $(s;\ 0)$ lên đến $(s;\ 1)$, và sau đầu phố ấy là phố của mọi số lớn hơn. Khu là mở khi nhà nào trong khu cũng nằm giữa một đoạn từ điển thuộc trọn khu ấy.
 
-![Hình 5. Thành phố từ điển. Bên trái là thứ tự: đi hết một phố rồi sang các phố ở phía phải. Bên phải là một khu mở quanh đầu trên của một phố: đoạn cuối của phố này, rồi nhiều phố trọn vẹn, và dừng ngay trước đầu dưới của một phố khác.](figs/05-vi.svg)
+![Hình 5. Thành phố từ điển. Bên trái là thứ tự: đi hết một phố rồi sang các phố ở phía phải. Bên phải là một khu mở quanh đầu trên của một phố: đoạn cuối của phố này, rồi mọi phố tiếp theo (hình chỉ vẽ ba phố), và dừng ngay trước đầu dưới của một phố khác.](figs/05-vi.svg)
 
-Nơi này là compact. Hãy đi từ ngôi nhà đầu tiên và hỏi xem hữu hạn ngọn đèn soi cho ta đi được đến đâu. Nếu có một chỗ phải dừng, thì chỗ ấy cũng có một ngọn đèn chiếu tới, và thêm ngọn này nữa là ta đi qua được. Nhà nào cũng có danh sách riêng, gồm những đoạn dài $\frac1n$ về hai phía dọc theo phố, hoặc vượt qua đầu phố. Nhưng mỗi con phố bỏ đi hai đầu là một khu mở, hai khu như thế không gặp nhau, và mỗi số thực từ $0$ đến $1$ có một khu. Khu nào cũng cần người đại diện của mình. Không danh sách nào ghi hết ngần ấy người, nên nơi này không khả ly, và cũng không thể có cuốn danh bạ chung.
+Nơi này là compact. Hãy đi từ ngôi nhà đầu tiên và hỏi xem hữu hạn ngọn đèn soi cho ta đi được đến đâu. Các số không có lỗ hổng, nên các địa chỉ cũng không: nếu ta không tới được nhà cuối cùng thì có một chỗ đầu tiên mà ta không vượt qua được. Nhưng chỗ ấy cũng có một ngọn đèn chiếu tới, soi cả một đoạn ở trước nó, và thêm ngọn này nữa là ta vượt qua được. Nhà nào cũng có danh sách riêng. Ở giữa phố, hãy lấy những đoạn đi lên $\frac1n$ và đi xuống $\frac1n$. Ở đầu trên $(s;\ 1)$, hãy lấy đoạn cuối dài $\frac1n$ của phố rồi đi tiếp đến ngay trước phố của số $s+\frac1n$. Ở đầu dưới thì làm ngược lại. Nhưng mỗi con phố bỏ đi hai đầu là một khu mở, hai khu như thế không gặp nhau, và mỗi số thực từ $0$ đến $1$ có một khu. Khu nào cũng cần người đại diện của mình. Không danh sách nào ghi hết ngần ấy người, nên nơi này không khả ly, và cũng không thể có cuốn danh bạ chung.
 
-Hai nhà bất kỳ ở đây đều tách được khỏi nhau, mà với một nơi compact thì thế là đủ lên bậc cao nhất. Vậy thẻ số 13 ghi: chuẩn tắc, có, không, không, có, có. Người ta khiêng nó vào một trong những ô còn trống, ô nằm trong vòng đếm được thứ nhất và vòng Lindelöf mà ở ngoài vòng thứ ba. Bưu kiện không đề tên người gửi, nên lọ mứt về tay bác đưa thư.
+Giữa hai nhà bất kỳ luôn có nhà thứ ba, và ta cắt cuốn từ điển ở đó. Vậy hai nhà bất kỳ đều tách được khỏi nhau, mà với một nơi compact thì thế là đủ lên bậc cao nhất. Vậy thẻ số 13 ghi: chuẩn tắc, có, không, không, có, có. Người ta khiêng nó vào một ô còn trống, ô nằm trong vòng đếm được thứ nhất và vòng Lindelöf mà ở ngoài vòng thứ ba (trong Hình 2, phía dưới bên trái). Bưu kiện không đề tên người gửi, nên lọ mứt về tay bác đưa thư.
 
 ## Con đường đã đi
 
@@ -114,24 +114,24 @@ Hai nhà bất kỳ ở đây đều tách được khỏi nhau, mà với một
 |---|---|---|
 | Có $A$ thì có $B$ không? | Tìm một hàng có $A$ mà không có $B$ | Gặp hàng đầu tiên như thế: câu trả lời là không |
 | Không có hàng nào như thế. Vậy là có chăng? | Tìm một chứng minh | Khi có chứng minh, chứ không phải khi hết bảng |
-| Đây là nơi nào? | Mỗi câu trả lời gạch đi vài hàng | Khi còn một hàng, nếu nơi ấy có trong bảng |
+| Đây là nơi nào trong bảng? | Mỗi câu trả lời gạch đi vài hàng | Khi chỉ còn một hàng |
 | Có nơi nào mang tấm thẻ này không? | So tấm thẻ với các bệ trống | Khi có một định lý cấm nó |
 
 ::: {.verse}
 **Giải thưởng của Oliver**
 
-| Mười hai phố gật đầu,
+| Mười hai nơi gật đầu,
 | Cậu reo: thế là xong.
-| Phố thứ mười ba đến
+| Nơi thứ mười ba đến
 | Lắc đầu: tôi thì không.
 |
-| Trăm phố gật, gật nữa,
+| Trăm nơi gật, gật nữa,
 | Định lý vẫn chưa thành.
-| Muốn phá, tìm một phố.
+| Muốn phá, tìm một nơi.
 | Muốn chắc, hỏi ngọn ngành.
 :::
 
-Buổi tối, trong lúc ông Edmund đếm những đồng xu, Alice đứng trước bệ số 2. Nơi này có vỏn vẹn hai nhà và ba khu mở. Nó bé nhất phòng, thế mà cũng làm đổ được một khẳng định, chẳng kém gì những thành phố lớn. Một nơi như thế thì chẳng cần đến căn hầm nào để dựng. Với ba ngôi nhà và một cây bút chì, ta leo được đến bậc nào của chiếc thang?
+Buổi tối, trong lúc ông Edmund đếm những đồng xu, Alice đứng trước bệ số 2. Nơi này có vỏn vẹn hai nhà và ba khu mở. Bé như nó chỉ có thêm phố Sương Mù chưa treo biển, thế mà số 2 cũng làm đổ được một khẳng định, chẳng kém gì những thành phố lớn. Một nơi như thế thì chẳng cần đến căn hầm nào để dựng. Với ba ngôi nhà và một cây bút chì, ta leo được đến bậc nào của chiếc thang?
 
 ## Bí mật toán học
 
@@ -151,7 +151,7 @@ Buổi tối, trong lúc ông Edmund đếm những đồng xu, Alice đứng tr
 
 Cách đọc các ký hiệu: "đảo lại" nghĩa là đi từ kết luận về giả thiết. Với mệnh đề 1, các khung giờ cho thấy không đảo lại được. Với 2 và 3 thì đó là phố Dài, với 4 là xóm Ẩn Sĩ.
 
-Theo cách gọi của cuốn Handbook, số 1 là không gian hai điểm với tô pô thô, 2 là không gian Sierpiński, 3 là tô pô mà phần bù của tập mở khác rỗng là hữu hạn, trên $1,2,3,\ldots$, 4 là tô pô mà phần bù của tập mở khác rỗng là đếm được, trên $\mathbb R$, 5 là đường thẳng $K$, 6 là mặt phẳng Sorgenfrey, 7 là đường thẳng Sorgenfrey, 8 là đường thẳng $\mathbb R$, 9 là đoạn $[0,1]$, 10 là một không gian rời rạc không đếm được, 11 là $[0,\omega_1)$, 12 là $[0,\omega_1]$, và 13 là hình vuông sắp thứ tự. Bảng của cuốn Handbook không có số 3 mà có không gian cùng kiểu trên $\mathbb R$, và đó là một tấm thẻ khác.
+Theo cách gọi của cuốn Handbook, số 1 là không gian hai điểm với tô pô thô, 2 là không gian Sierpiński, 3 là tô pô phần bù hữu hạn trên $1,2,3,\ldots$, 4 là tô pô phần bù đếm được trên $\mathbb R$, 5 là đường thẳng $K$, 6 là mặt phẳng Sorgenfrey, 7 là đường thẳng Sorgenfrey, 8 là đường thẳng $\mathbb R$, 9 là đoạn $[0,1]$, 10 là một không gian rời rạc không đếm được, 11 là $[0,\omega_1)$, tức hàng sắp thứ tự tốt gồm mọi chỗ đếm được, 12 là $[0,\omega_1]$, có thêm chỗ $\omega_1$ đứng sau tất cả, và 13 là hình vuông sắp thứ tự. Bảng của cuốn Handbook không có số 3 mà có không gian cùng kiểu trên $\mathbb R$, và đó là một tấm thẻ khác.
 
 ## Sổ tay của Alice
 
@@ -180,6 +180,6 @@ Theo cách gọi của cuốn Handbook, số 1 là không gian hai điểm với
 
 *Nguồn: Math 3.0 Handbook, G1, mục 6.5 và ghi chú của chương 6.*
 
-**Cái bệ chưa có biển.** Năm 1933, Burton Jones, tác giả của bổ đề mà bạn đã gặp ở hai chiếc đồng hồ, hỏi: có phải mọi không gian Moore chuẩn tắc đều khả metric không? Không gian Moore mang tên thầy của ông, Robert Lee Moore. Suốt một thời gian dài, không ai tìm được một thành phố nói không, cũng không ai tìm được chứng minh. Câu hỏi ấy dẫn đến hàng trăm bài báo, cả về tô pô lẫn lý thuyết tập hợp. Cuối cùng người ta thấy nó nằm ngoài tầm của các tiên đề thông thường của lý thuyết tập hợp. Vậy có những khẳng định mà ta đứng đợi ở cả hai cánh cửa của Hình 1, và với các tiên đề ấy, không cửa nào mở.
+**Cái bệ chưa có biển.** Năm 1933, Burton Jones, tác giả của bổ đề mà bạn đã gặp ở hai chiếc đồng hồ, hỏi: có phải mọi không gian Moore chuẩn tắc đều metric hóa được không, tức là các khu mở của nó có thể do một cây thước tạo ra không? Không gian Moore là không gian chính quy có một danh sách cách mắc đèn thuộc loại đặc biệt, mang tên thầy của ông, Robert Lee Moore. Suốt một thời gian dài, không ai tìm được một thành phố nói không, cũng không ai tìm được chứng minh. Câu hỏi ấy dẫn đến hàng trăm bài báo, cả về tô pô lẫn lý thuyết tập hợp. Cuối cùng người ta thấy nó nằm ngoài tầm của các tiên đề thông thường của lý thuyết tập hợp. Vậy có những khẳng định mà ta đứng đợi ở cả hai cánh cửa của Hình 1, và với các tiên đề ấy, không cửa nào mở.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Floyd Burton Jones", MacTutor History of Mathematics; Math 3.0 Handbook, G1, ghi chú của chương 6.*
