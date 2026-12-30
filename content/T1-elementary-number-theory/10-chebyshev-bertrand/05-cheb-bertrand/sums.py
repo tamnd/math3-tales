@@ -1,6 +1,6 @@
 """The numbers of T1 10.5: a chain of houses, and the bricks that would be missing without a house between n and 2n."""
 from bisect import bisect_right
-from math import comb, isqrt, log, log10, sqrt
+from math import ceil, comb, floor, isqrt, log, log10, sqrt
 
 TOP = 1_000_200
 _sieve = bytearray([1]) * (TOP + 1)
@@ -46,7 +46,8 @@ if __name__ == '__main__':
     assert [q for q in PRIMES[:40] if 10 < q <= 20] == [11, 13, 17, 19] and after(100) == 101 and after(1000) == 1009
     # the wall and the bricks
     table = {n: (wall(n), sum(bricks(n))) for n in (400, 512, 1000, 5000)}
-    assert {n: (round(a), round(b)) for n, (a, b) in table.items()} == {400: (238, 243), 512: (305, 302), 1000: (599, 549), 5000: (3006, 2407)}
+    assert {n: (floor(a), ceil(b)) for n, (a, b) in table.items()} == {400: (237, 243), 512: (305, 302), 1000: (598, 549), 5000: (3006, 2407)}
+    assert bricks(5000)[1] < 2007 and round(wall(1000) - sum(bricks(1000)), 1) == 49.8
     assert isqrt(10_000) == 100 and round(bricks(5000)[0]) == 400 and round(bricks(5000)[1]) == 2007
     assert all(comb(2 * n, n) >= 4 ** n // (2 * n) for n in range(1, 200))
     assert [n for n in range(2, 6000) if wall(n) < sum(bricks(n))][-1] == 467

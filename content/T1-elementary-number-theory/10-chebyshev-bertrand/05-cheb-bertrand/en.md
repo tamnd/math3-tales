@@ -38,7 +38,7 @@ One can do quite a lot with very little work. Start at house 2 and always go to 
 
 ![Figure 1. The chain of the farthest houses. On this road each stone is drawn smaller than the one before, so that a doubling always has the same length.](figs/01-en.svg)
 
-From 2 one gets to 3, then to 5, 7, 13, 23, 43, 83, 163, 317 and 631. Each number is less than twice the one before. Eleven houses, and the lantern never went out. This helps not only somebody who stands at one of these houses. If you stand at stone 50, take the next house of the chain, which is 83. It is less than twice 43, and you are already beyond 43, so your oil lasts farther than 83. In the same way, the chain helps at each stone below 631.
+From 2 one gets to 3, then to 5, 7, 13, 23, 43, 83, 163, 317 and 631. Each number is less than twice the one before. Eleven houses, and the lantern never went out. This helps not only somebody who stands at one of these houses. If you stand at stone 50, take the next house of the chain, which is 83. From 43 the lantern could reach it. You are farther along than 43, so you get more oil and have a shorter way, and you reach it too. In the same way, the chain helps at each stone below 631.
 
 | You stand at | Oil up to | The next house | The next house of the chain |
 |---:|---:|---:|---:|
@@ -53,7 +53,7 @@ Oliver wanted to make the chain longer, and one can. The next house would be 1,2
 
 How does one prove that something is there, if one does not know where it is? One supposes that it is not there, and then one looks for the damage.
 
-Suppose that you stand at a large stone $n$, and that there is no house from $n+1$ to $2n$. What would be different? You would be in the dark, but this alone is no contradiction. Something else goes wrong, and it goes wrong far away from the road. The number in the middle, $\binom{2n}n$, is still there. It is a number, it is at least $4^n/(2n)$, and it is a product of primes. Think of it as a wall that is built from bricks. The wall has its height. Now let us see who can have delivered the bricks.
+Suppose that you stand at a large stone $n$, and that there is no house from $n+1$ to $2n$. What would be different? You would be in the dark, but this alone is no contradiction. Something else goes wrong, far away from the road. The number in the middle, $\binom{2n}n$, is still there. It is at least $4^n/(2n)$, and it is a product of primes. Think of it as a wall, with the primes as bricks. The height of the wall is its number of digits, or nearly the same, its power of ten. When numbers are multiplied, their powers of ten are added, so each new factor is a brick on top of the others. How high the wall must be, we know. Now let us see who can have delivered the bricks.
 
 ![Figure 2. The road up to 2n on the night without a house, and what each part of it gives to the wall.](figs/02-en.svg)
 
@@ -62,38 +62,38 @@ Suppose that you stand at a large stone $n$, and that there is no house from $n+
 - The houses from $\sqrt{2n}$ to $\frac23n$ come at most once each. So all of them together bring at most the product of all primes up to $\frac23n$, and over this product there is a lid: it is less than $4^{2n/3}$.
 - The houses up to $\sqrt{2n}$ may come with a power, but each of them carries at most $2n$. And there are fewer than $\sqrt{2n}$ of them, since stone 1 is empty. Together they bring less than $(2n)^{\sqrt{2n}}$.
 
-Those are all. Each line of this list was a small curiosity when we found it, in the last two tales. Now they add up to a bill.
+Those are all. We found each line of this list in the last two tales. Together they are a bill for the bricks.
 
 ## The builder counts the bricks
 
-Take $n=5000$. The wall is at least $4^{5000}/10{,}000$, and that is about $10^{3006}$. The middle houses bring at most $4^{3333.3}$, about $10^{2007}$. The small houses, fewer than a hundred of them with at most $10{,}000=10^4$ each, bring less than $10^{400}$. Together this is less than $10^{2407}$. The wall needs six hundred digits more than all the bricks can give.
+Take $n=5000$. The wall is at least $4^{5000}/10{,}000$, and that is about $10^{3006}$. The middle houses bring at most $4^{3333.3}$, about $10^{2007}$. The small houses, fewer than a hundred of them with at most $10{,}000=10^4$ each, bring less than $10^{400}$. One on top of the other, they reach less than $10^{2407}$, because $2007+400=2407$. The wall is six hundred digits higher than all the bricks.
 
 The wall is there all the same. So there were other bricks, and they can only have come from the houses between 5,000 and 10,000. There must be such houses. Nobody has seen one of them, and we did not find out where they are. But without them, a number that everybody can work out would be too small.
 
 | $n$ | The wall is at least | Without houses from $n$ to $2n$ it is less than | Result |
 |---:|---:|---:|---|
-| 400 | $10^{238}$ | $10^{243}$ | no contradiction |
+| 400 | $10^{237}$ | $10^{243}$ | no contradiction |
 | 512 | $10^{305}$ | $10^{302}$ | bricks are missing |
-| 1,000 | $10^{599}$ | $10^{549}$ | bricks are missing |
+| 1,000 | $10^{598}$ | $10^{549}$ | bricks are missing |
 | 5,000 | $10^{3006}$ | $10^{2407}$ | bricks are missing |
 
-The first row is honest too. At $n=400$ the bricks would be enough, and the bill proves nothing. (There are houses after stone 400. This proof just cannot see them.) So for the small stones we need the chain, and the chain goes up to 631. From 512 on the bill does the work. The two parts even overlap a little, as the boards of a good roof do.
+In the first row the bricks would be enough, and the bill proves nothing. (There are houses after stone 400. This proof just cannot see them.) So for the small stones we need the chain, and the chain goes up to 631. From 512 on the bill does the work, so the two parts even overlap a little.
 
-And does the bill stay on our side for each larger $n$? The third part of the wall that is missing has the size $4^{n/3}$. Against it stands only what the small houses bring, together with the $2n$ from the size of the wall:
+And are bricks missing for each larger $n$? Cut the $4^n$ of the wall into $4^{2n/3}\cdot4^{n/3}$. The middle houses give less than the first factor. So the second one, $4^{n/3}$, is missing, and that is one third of the digits. To fill this hole there are only the small houses, together with the $2n$ by which the wall may be smaller than $4^n$:
 
 $$4^{n/3}<(2n)^{1+\sqrt{2n}}.$$
 
-This would have to be true on a night without a house. But look at the exponents. On the left there is $n/3$, and on the right about $\sqrt{2n}$. If $n$ becomes four times as large, the left exponent becomes four times as large, and the right one only about twice. The base on the right grows too, but this adds only a few digits to each of the bricks. So once the left side has overtaken, it stays ahead.
+This would have to be true on a night without a house. But look at the exponents. On the left there is $n/3$, and on the right about $\sqrt{2n}$. If $n$ becomes four times as large, the left exponent becomes four times as large, and the right one only about twice. The $2n$ under the exponent grows too, but four times as large a number has at most one digit more. So once the left side has overtaken, it stays ahead.
 
-![Figure 3. The digits that are missing without the houses from n to 2n, and the digits that the small houses can give. After stone 467 the small houses cannot fill the hole.](figs/03-en.svg)
+![Figure 3. The digits that are missing without the houses from n to 2n, and the digits that the small houses can give. After stone 467 the small houses cannot fill the hole. Here $\log_{10}$ is the logarithm with base 10, because the picture counts digits.](figs/03-en.svg)
 
 So there is a house between $n$ and $2n$ for each $n$, and the lantern never goes out.
 
-![Figure 4. The wall for n = 1000, and the bricks without the houses between 1000 and 2000.](figs/04-en.svg)
+![Figure 4. The wall for n = 1000, and the bricks without the houses between 1000 and 2000. The height is the number of digits.](figs/04-en.svg)
 
 ## What the lantern knows now
 
-The theorem has some small children. The next prime is always less than twice the last one. There is a prime with one digit, with two digits, with three, and with each number of digits, because from 1,000 one gets to a house before 2,000, and from 10,000 to a house before 20,000. The $k$-th house is not farther out than stone $2^k$.
+Some small results follow at once. The next prime is always less than twice the last one. There is a prime with one digit, with two digits, with three, and with each number of digits, because from 1,000 one gets to a house before 2,000, and from 10,000 to a house before 20,000. The $k$-th house is not farther out than stone $2^k$.
 
 All this is true, and far too careful. The longest empty way below a million starts at house 492,113, and the next house comes after 114 steps. The lantern had oil for 492,113. Oliver asked whether one could not give it a little less. For example, let it be filled at a square number $m^2$, with oil to the next square and no farther. From 100 to 121 there are five houses, from 121 to 144 there are again some, and nobody has ever found two neighbouring squares without a house between them. Nobody has been able to prove that there always is one, either. This is the **conjecture of Legendre**, and at the end of 2026 it is open. The bill with the bricks is too coarse for it.
 
@@ -113,9 +113,9 @@ The builder of the wall, if there had been one, would have said it like this:
 | "The small ones brought a little bit.
 |     The sevens bowed, and missed.
 |
-| The middle ones came one by one
-|     And built, and had to stop.
-| When every single one had gone,
+| The middle ones each brought me one,
+|     And then they had to stop.
+| And when the work with these was done,
 |     There was a hole on top.
 |
 | And yet the wall is there. You see
@@ -170,10 +170,10 @@ The left side is $0.231$. At $y=32$ the right side is $0.223$, so the inequality
 
 ## History notes
 
-**Three million, and then a proof.** In 1845 Joseph Bertrand stated that there is a prime between $n$ and $2n-2$ for each $n$ larger than 3. He had checked it for all numbers below three million, but he had no proof. In 1850 Pafnuty Chebyshev gave the first complete proof. Bertrand had looked at three million cases, and Chebyshev at none of them. This is the difference between the chain and the wall in our tale. A chain ends at its last house, whatever its length.
+**Three million, and then a proof.** In 1845 Joseph Bertrand stated that there is a prime between $n$ and $2n-2$ for each $n$ larger than 3. He had checked it for all numbers below three million, but he had no proof. In 1850 Pafnuty Chebyshev gave the first complete proof. Bertrand's check ends at three million, and a proof covers all numbers. The chain and the wall in our tale differ in the same way.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Joseph Bertrand", MacTutor, and C. Caldwell, "Bertrand's postulate", The PrimePages.*
 
-**A student in Budapest.** The proof with the wall is the work of Paul Erdős. He found it when he was eighteen and a student in Budapest, and it was printed in 1932. It begins with the number $\binom{2a}a$, just as ours does. In the paper he names a short proof that Ramanujan had published in 1919. What Erdős needed was the largest number of a row, a list of who is in it, and an honest bill.
+**A student in Budapest.** The proof with the wall is the work of Paul Erdős. He found it when he was eighteen and a student in Budapest, and it was printed in 1932. It begins with the number $\binom{2a}a$, just as ours does. In the paper he names a short proof that Ramanujan had published in 1919. What Erdős needed was the largest number of a row, a list of who is in it, and a bill for the bricks.
 
 *Source: P. Erdős, "Beweis eines Satzes von Tschebyschef", Acta Scientiarum Mathematicarum (Szeged) 5, 1932, and J. J. O'Connor and E. F. Robertson, "Paul Erdős", MacTutor.*

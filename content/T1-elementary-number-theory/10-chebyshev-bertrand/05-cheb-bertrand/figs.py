@@ -10,27 +10,27 @@ TEXT = {
     'en': dict(
         parts=['small houses', 'middle houses', 'the four sevens', 'the houses that are not there'],
         gives=['each at most 2n', 'together less than 4²ⁿᐟ³', 'nothing', 'nothing tonight'], marks=['1', '√2n', '2n/3', 'n', '2n'],
-        hole='missing: n/3 · log 4', fill='small houses: (1 + √2n) · log 2n', stone='stone n', digits='digits',
+        hole='missing: n/3 · log₁₀ 4', fill='small houses: (1 + √2n) · log₁₀ 2n', stone='stone n', digits='digits',
         wall='the wall', at_least='at least', build='the bricks', small='small houses', middle='middle houses', missing='missing',
         less='less than', chain='the chain', bill='the bill with the bricks', on='and on', squares='squares',
         titles=['A road from 2 to 631 with eleven houses. An arc goes from each house to the next',
                 'A road with four parts and what each of them gives to the number in the middle',
                 'Two curves over n from 0 to 1000 that cross at 467',
-                'Two columns. The wall is 599 digits high, the bricks reach 549, and 50 are missing',
+                'Two columns. The wall is at least ten to the power of 598, the bricks stay below ten to the power of 549, and about 50 digits are missing',
                 'The road from 1 to 144 with long marks at the squares and points at the primes',
                 'Two bars. The chain reaches from 1 to 630, the bill from 512 on, and they overlap']),
     'vi': dict(
         parts=['nhà nhỏ', 'nhà ở giữa', 'bốn chú 7', 'những nhà không có ở đó'],
         gives=['mỗi nhà không quá 2n', 'cả nhóm dưới 4²ⁿᐟ³', 'không góp gì', 'đêm nay không góp gì'], marks=['1', '√2n', '2n/3', 'n', '2n'],
-        hole='chỗ thiếu: n/3 · log 4', fill='nhà nhỏ: (1 + √2n) · log 2n', stone='mốc n', digits='chữ số',
+        hole='chỗ thiếu: n/3 · log₁₀ 4', fill='nhà nhỏ: (1 + √2n) · log₁₀ 2n', stone='mốc n', digits='chữ số',
         wall='bức tường', at_least='ít nhất', build='số gạch', small='nhà nhỏ', middle='nhà ở giữa', missing='còn thiếu',
-        less='dưới', chain='cái chuỗi', bill='tờ hóa đơn đếm gạch', on='và đi tiếp', squares='số chính phương',
+        less='dưới', chain='dây nhà', bill='bảng kê gạch', on='và đi tiếp', squares='số chính phương',
         titles=['Con đường từ 2 đến 631 có mười một nhà. Mỗi nhà có một cung nối đến nhà sau',
                 'Con đường chia bốn khúc và phần mỗi khúc góp cho số ở giữa',
                 'Hai đường cong theo n từ 0 đến 1000, cắt nhau ở 467',
-                'Hai cột. Bức tường cao 599 chữ số, gạch chỉ tới 549, còn thiếu 50',
+                'Hai cột. Bức tường ít nhất là 10 mũ 598, gạch chưa tới 10 mũ 549, còn thiếu chừng 50 chữ số',
                 'Con đường từ 1 đến 144, vạch dài ở các số chính phương, chấm ở các số nguyên tố',
-                'Hai thanh. Cái chuỗi phủ từ 1 đến 630, tờ hóa đơn từ 512 trở đi, hai phần gối lên nhau']),
+                'Hai thanh. Dây nhà phủ từ 1 đến 630, bảng kê gạch từ 512 trở đi, hai phần gối lên nhau']),
 }
 
 
@@ -115,7 +115,7 @@ def columns(t, num):
     s.line(280, base - h, 400, base - h, INK, 1.5, '6 5')
     s.line(90, base, 610, base, INK, 2)
     s.text(205, 310, t['wall'], size=16, bold=True)
-    s.text(205, 332, f"{t['at_least']} 10⁵⁹⁹", size=16)
+    s.text(205, 332, f"{t['at_least']} 10⁵⁹⁸", size=16)
     s.text(475, 310, t['build'], size=16, bold=True)
     s.text(475, 332, f"{t['less']} 10⁵⁴⁹", size=16)
     s.text(562, base - a / 2 + 5, t['middle'], at='start', size=15)
