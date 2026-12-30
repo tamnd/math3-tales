@@ -1,269 +1,158 @@
 ---
-title: The Table without an Edge
+title: A Table without Edges
+form: 2
+quote: "Oliver has paid for the first row. The first row has no end. Please keep his tea warm."
+by: "A note on the kitchen door of Dolsemm"
 ---
 
-::: sofar
-**The story so far.** Ninety flat stones lie over the river, and since midnight the last one touches the other bank. The mason and the shepherd have shaken hands on it. Now it is Saturday, and at noon the hay comes. Only one thing is still open. The sheep never all come at once, the shepherd has said, and they never eat up all of it at once. How much hay is that? "That's only multiplying," Oliver has said.
+The mayor had ordered a floor of $2$ metres by $2$ metres for the toll house, and he had made it difficult. He wanted the strips of the floor to get narrower: the first $1$ metre wide, the next $\frac12$, then $\frac14$, and so on, in both directions. So the floor consists of slabs, and there is no last one.
+
+Dolsemm asks for $1$ coin for a square metre, and she wants to be paid slab by slab. With a piece of chalk she wrote the prices on the kitchen table, but after four columns the table had an edge and the prices had none. "Begin at the top left," she told Oliver, and she went to put the kettle on.
+
+![Figure 1. The floor. The strips are 1, 1/2, 1/4, ... metre wide in both directions. Each slab costs as many coins as it has square metres.](figs/01-en.svg)
+
+The whole floor has $4$ square metres. But in which order must one pay, so that each slab has its turn and the money comes to $4$ coins?
+
+## Not back for tea
+
+Number the strips from $0$. Strip number $i$ is $\frac1{2^i}$ metre wide. The slab in row $i$ and column $k$ then has the price $\frac1{2^i}\cdot\frac1{2^k}$.
+
+| | Column 0 | Column 1 | Column 2 | Column 3 |
+|---|---:|---:|---:|---:|
+| Row 0 | 1 | 1/2 | 1/4 | 1/8 |
+| Row 1 | 1/2 | 1/4 | 1/8 | 1/16 |
+| Row 2 | 1/4 | 1/8 | 1/16 | 1/32 |
+| Row 3 | 1/8 | 1/16 | 1/32 | 1/64 |
+
+Oliver began with row $0$, as one reads a page. He paid $1$, $\frac12$, $\frac14$, $\frac18$. The money for this row comes nearer and nearer to $2$ coins, but the row has no last slab. He never comes to row $1$. The tea got cold, and most of the floor was still not paid.
+
+His second plan was shorter. He multiplied the first by the first, the second by the second, the third by the third: $1+\frac14+\frac1{16}+\cdots$. That makes $\frac43$, and not $4$. Alice showed him on the table what he had paid: only the slabs on the stair that goes down from the corner. To multiply two sums, each number of the one must meet each number of the other. This is true for $(1+2)(3+4)$, and it is true here.
+
+## Along the slant
+
+Alice laid her ruler on the table, not straight but slanted. It went through row $0$ column $2$, row $1$ column $1$, and row $2$ column $0$. "This way each line has an end," she said.
+
+On such a line the number of the row and the number of the column always have the same sum, here $0+2=1+1=2+0=2$. So call it line number $2$. It has three slabs, line number $3$ has four, and line number $n$ has $n+1$. No line is endless. And no slab is forgotten: the slab in row $20$ and column $30$ has its turn on line $50$, once and never again.
+
+![Figure 2. The slanted lines. On line n the number of the row and the number of the column add up to n. Each line has an end.](figs/02-en.svg)
+
+| Line | Slabs | Price of the line | Paid in all |
+|---:|---|---:|---:|
+| 0 | 1 | 1 | 1 |
+| 1 | 1/2 + 1/2 | 1 | 2 |
+| 2 | 1/4 + 1/4 + 1/4 | 3/4 | 2.75 |
+| 3 | 4 times 1/8 | 1/2 | 3.25 |
+| 4 | 5 times 1/16 | 5/16 | 3.5625 |
+| 5 | 6 times 1/32 | 3/16 | 3.75 |
+
+Now the same with letters. Let the one sum be $a_0+a_1+a_2+\cdots$ and the other $b_0+b_1+b_2+\cdots$. The price of line $n$ is
+
+$$c_n=a_0b_n+a_1b_{n-1}+a_2b_{n-2}+\cdots+a_nb_0.$$
+
+The new series $c_0+c_1+c_2+\cdots$ is called the **Cauchy product** of the two.
+
+::: {.verse}
+**The Slanted Way**
+
+| Go along the first straight row:
+|     You will not be back for tea.
+| Take the slanted lines, and so
+|     Every slab is paid, you see.
+|
+| One, and two, and three, and four:
+|     Every line will have an end.
+| Each has one slab more, no more,
+|     And the last one is your friend.
 :::
 
-"I have six," said Edmund. "But you can't have six."
+## Two squares and a triangle
 
-The hay wagon stood beside the crane. On Thursday Edmund had come with a sledge full of boots, and today he sat on six bales of hay, each as big as a stove. He had weighed them twice at home.
+The last column of the list goes up, but does it go to $4$? Who has paid all lines up to number $8$ has paid a triangle of slabs. In this triangle lies the square of the rows $0$ to $4$ and the columns $0$ to $4$, because $4+4=8$. This square has the side $1+\frac12+\frac14+\frac18+\frac1{16}=\frac{31}{16}$ metres, and so it costs about $3.754$ coins. On the other side the triangle lies in the whole floor, which costs $4$. So the money for the triangle is caught between $3.754$ and $4$. (It is $3.957$.)
 
-"There are more sheep on this river than yours," he said. "I go round once, and then the snow closes the road until spring. So give me a number. That many I take down, and with the rest I drive on. What's down stays down. What's gone is gone."
+![Figure 3. The triangle of the lines 0 to 8 holds the square of 5 rows and 5 columns, and it lies in the whole floor. The slabs are drawn with equal size.](figs/03-en.svg)
 
-"AND IF IT IS TOO FEW?" asked the shepherd. He had come over the bridge this morning, for the first time in his life. He stood one step away from Edmund.
+Take more lines, and the square in the triangle grows too. Its side goes to $2$, its price goes to $2\cdot2=4$, and the triangle between them has no choice. This is the whole reason, and it needs no special numbers. If all $a_i$ and $b_k$ are positive and the sums are $A$ and $B$, the Cauchy product has the sum $A\cdot B$.
 
-Edmund wiped his ear. "Then it was too few," he said, and he opened his book.
+And if there are minus signs? Then look at what is still missing outside the triangle. Each missing slab has a row or a column with a high number. If both sums converge absolutely, which means that they converge also without their signs, then all these missing slabs together come to as little as you like, even if none of them helps to cancel another. So the answer is again $A\cdot B$.
 
-"How many sheep are there?" asked Oliver. "Forty, aren't there?"
+## You have done this before
 
-"FORTY. BUT NOT TONIGHT. THIS HAY HAS COME OVER A BRIDGE, AND THEY DO NOT KNOW THAT. TONIGHT THE BOLD ONES COME, AND THAT IS HALF OF THEM. TOMORROW COME THOSE WHO HAVE SEEN THAT NOTHING HAPPENED TO THE BOLD ONES. AND THE DAY AFTER COME THOSE WHO HAVE ASKED THE SECOND LOT. EACH LOT IS HALF AS BIG AS THE ONE BEFORE."
+You have used slanted lines since you learned to multiply. In $23\cdot14$ the digits make a small table with $2$ rows and $2$ columns. Its slanted lines are the hundreds, the tens and the ones: $2\cdot1=2$, then $2\cdot4+3\cdot1=11$, then $3\cdot4=12$. That makes $200+110+12=322$. The tens are a line because tens times ones and ones times tens are the same kind of thing.
 
-"Twenty, ten, five," said Oliver. "And then two and a half?"
+Two dice do it too. Write the points of the one at the side and of the other at the top. All throws with the total $7$ lie on one slanted line, and it is the longest: $6$ of the $36$ fields. So $7$ is the most frequent total.
 
-"THERE ARE LAMBS," said the shepherd.
+![Figure 4. Left, 23 times 14 with its three slanted lines. Right, the 36 throws of two dice. The total 7 has the longest line.](figs/04-en.svg)
 
-"And how much does such a lot eat?" asked Alice.
+And there is a series that is made for it. Let
 
-"THE BOLD ONES EAT ONE BALE ON THEIR FIRST EVENING. WHO HAS HAD HAY GETS HIS LEGS BACK. HE DIGS IN THE SNOW, AND UNDER THE SNOW THERE IS GRASS. SO ON THE NEXT EVENING HE WANTS HALF AS MUCH, AND ON THE ONE AFTER HALF OF THAT. BUT HE COMES. AS LONG AS I RING THE BELL, HE COMES."
+$$E(x)=1+x+\frac{x^2}{1\cdot2}+\frac{x^3}{1\cdot2\cdot3}+\cdots$$
 
-"All of them? Each evening?"
+Multiply $E(x)$ by $E(y)$. Line $1$ is $x+y$. Line $2$ is $\frac{x^2}2+xy+\frac{y^2}2$, and that is $\frac{(x+y)^2}2$. It goes on like this, and each line is just the next term of the series for $x+y$. So $E(x)\cdot E(y)=E(x+y)$. For example $E(1)=2.718\ldots$, and its square $7.389\ldots$ is $E(2)$. A later chapter will show what this $E$ is good for: it is the law of money at interest, if the interest is added at every moment. To grow for $x$ years and then for $y$ years is to grow for $x+y$ years.
 
-"IT IS THE SAME WITH EACH LOT. THEY NEVER STOP COMING. THEY ARE SHEEP."
+## The floor that does not work
 
-![Figure 1. Saturday noon. Edmund has six bales and wants a number. The shepherd stands beside him and still speaks as if there were a river between them.](figs/1-wagon.svg)
+Oliver now wanted to know when it goes wrong. He took strips of $1,\frac1{\sqrt2},\frac1{\sqrt3},\frac1{2},\ldots$ with plus and minus in turn:
 
-## One and a third
+$$1-\frac1{\sqrt2}+\frac1{\sqrt3}-\frac1{\sqrt4}+\cdots$$
 
-"That's quick," said Oliver. He already had the chalk in his hand, and he wrote two rows on the side of the wagon.
+This sum exists. It is a gate that swings to and fro, a little less each time, and it comes to rest at about $0.605$. But without the signs it grows beyond each number, so it does not converge absolutely. Now multiply it by itself along the slants. On line $n$ all slabs have the same sign. There are $n+1$ of them, and no side is shorter than $\frac1{\sqrt{n+1}}$, so each slab is at least $\frac1{n+1}$. So the whole line is at least $1$.
 
-*How many come:* 1, 1/2, 1/4, 1/8, and so on.
+![Figure 5. The sizes of the lines 0 to 12. On the floor of the mayor they go to 0. On the floor of Oliver they never fall below 1.](figs/05-en.svg)
 
-*How hungry they are:* 1, 1/2, 1/4, 1/8, and so on.
+The lines are about $1$, $1.414$, $1.655$, $1.816$ in size, with plus and minus in turn. Items that do not go to $0$ have no sum. So here the two sums can be multiplied as numbers, but not along the slants. How much is needed? It is enough if one of the two sums converges absolutely and the other one just converges. Mertens proved this, and here we take it on trust.
 
-"And now evening by evening," he said. "Tonight one times one. Tomorrow a half times a half, that's a quarter. Then a quarter times a quarter. One, a quarter, a sixteenth, a sixty-fourth. Each one's a quarter of the one before, and we've known that kind since Monday. It never gets past one and a third." He drew two lines under it. "One and a third bales. For ever!"
+## The road so far
 
-"I only have whole ones," said Edmund.
+![Figure 6. How to multiply two sums without an end.](figs/06-en.svg)
 
-"Then two. The goats get the rest."
+::: {.verse}
+**One of the Two**
 
-Edmund put on his gloves and took hold of the first bale. The professor looked at the two rows, and then he looked at Alice, and he said nothing at all. He could do that very loudly.
-
-Alice was not looking at the rows. She had shut her eyes, and she was looking at Sunday evening. The bell rang, it was nearly dark, and they came down the hill. She tried to count them.
-
-"Oliver," she said. "Who comes tomorrow?"
-
-"The second lot. It's half as big, and it's half as hungry."
-
-"Why is it half as hungry? It's *their* first evening. They haven't had anything yet."
-
-Oliver opened his mouth, and it stayed open for a while.
-
-"And the bold ones?" asked Alice. "Don't they come tomorrow?"
-
-"THEY ALWAYS COME BACK," said the shepherd.
-
-"Then where *are* they on your wagon?"
-
-Oliver looked for them. They were not there. On his wagon each lot came once, ate something, and was never seen again. "Tomorrow the bold ones want half a bale," he said slowly. "And the second lot wants half a bale as well, because there's half of them, and they're properly hungry. That's a *whole* bale. Tomorrow it's a whole bale again!"
-
-"Then two bales are gone tomorrow night," said Alice. "And on Monday they stand round a piece of string."
-
-Edmund put the first bale back on the wagon and took off his gloves again. He did not say anything, but he looked at the sun.
-
-Now you know as much as Alice. Tonight it is one bale, and tomorrow it is one bale. How much do they eat on Monday evening? Write down who comes, and which evening it is for each lot. Then do Tuesday. Do you think that six bales are enough? Try it before you read on.
-
-## The table
-
-There was no paper that was big enough. So they went into the hut, and Alice took the bread and the pots off the table and drew on the wood with chalk.
-
-"Each row is a lot," she said. "On top the bold ones, below them the second, then the third. And to the right it's their first evening, their second, their third. So each box is one lot on one evening. And in it stands how much they eat."
-
-| | their 1st | their 2nd | their 3rd | their 4th |
-|---|---|---|---|---|
-| **1st lot** | 1 | 1/2 | 1/4 | 1/8 |
-| **2nd lot** | 1/2 | 1/4 | 1/8 | 1/16 |
-| **3rd lot** | 1/4 | 1/8 | 1/16 | 1/32 |
-| **4th lot** | 1/8 | 1/16 | 1/32 | 1/64 |
-
-"And what comes there?" asked Dolsemm, and she put her finger beside the last box.
-
-"There it goes on."
-
-"There my table stops."
-
-"Yours does," said Alice.
-
-Oliver looked for his own numbers. They stood on a stair that went down from the corner, a one, a quarter, a sixteenth. "I've only got these," he said. "One in each row. I've left out *all the others*." He rubbed his nose, and then it was white. "Well, then we add them all. I'll start at the top. One, and a half, and a quarter. That goes to two."
-
-"And when do you get to the second row?"
-
-"When I've finished the..." He looked to the right, where the table stopped and the row did not. "Oh."
-
-"You never get there," said Alice. "The second lot starves, because you're still busy with the first one."
-
-It was quiet. Euclid had sat down on the fourth lot, and he was washing himself.
-
-"Sheep don't do it like that either," said Alice after a while. "They don't come row by row. They come by *evenings*. Tonight there's only this one." She put her finger on the corner. "Tomorrow it's the bold ones for the second time, and the second lot for the first time." Those were two boxes, and they touched each other only at a corner. "On Monday it's the third evening for the bold ones, the second evening for the second lot, and the first for the third." She drew a line through the three boxes. It ran slantwise, from the top edge of the table to the left one.
-
-She drew the next line, and the next. Then she put down the chalk.
-
-"They *end*," she said. "Look! The table has no edge over there, and none down here. But each evening has two ends. I can add up an evening!"
-
-![Figure 2. The table on the table. The rows never end, and the columns never end. But each evening is a slanted line with two ends. The rings show the boxes that Oliver had.](figs/2-table.svg)
-
-## Four
-
-After that it was quick, because on a slanted line all the boxes were the same. On Monday there were three times a quarter, and on Tuesday four times an eighth. Each evening there was one box more, and each box was half as big. Alice called out the evenings, and Oliver added.
-
-| Evening | Lots | They eat | Together |
-|---|---|---|---|
-| Saturday | 1 | 1 | 1 |
-| Sunday | 2 | 1 | 2 |
-| Monday | 3 | 3/4 | 2.75 |
-| Tuesday | 4 | 1/2 | 3.25 |
-| Wednesday | 5 | 5/16 | 3.56 |
-| Thursday | 6 | 3/16 | 3.75 |
-| Friday | 7 | 7/64 | 3.86 |
-
-"It's getting slower," said Alice. "But where does it go? It isn't like the boots. Three quarters, then two thirds of that, then five eighths of that... The part's a different one each time."
-
-Oliver had been looking at the table for some time, with his head on one side.
-
-"I'd still like to have my rows," he said. "I can't finish one. But I know where it *goes*. The first row goes to two. In the second row everything's half of that, so it goes to one. The next one goes to a half, and then a quarter." He stopped. "Two, one, a half, a quarter. *That's* the pile from Monday. Only twice as big. It goes to four!"
-
-"THREE POINT EIGHT SIX," said the shepherd, who had read the last line through his glasses. "THAT CAN BE."
-
-"All the lots together, that's two," said Oliver. "And all the evenings of one lot, that's two as well. Two times two!" He hit the table with his hand, and Euclid left the fourth lot. "So it *was* multiplying! I said so! It was only multiplying! You just mustn't do it line by line. You take the one *whole* row times the other *whole* row!"
-
-"And everything with everything," said Alice. "That's why the table's so big."
-
-Dolsemm had said nothing for a long time. She was leaning against the wall and pushing it a little. "Yesterday," she said, "we had one bill and two totals. It depended on how one went through it. Now she goes slantwise and he goes along the rows. Who tells me that *this* one doesn't change its mind?"
-
-Everybody looked at the table.
-
-"There's no minus in it," said Alice. "It can only change its mind when something goes back. And a sheep never gives anything back."
-
-"NEVER," said the shepherd. One could hear that he knew what he was talking about.
-
-"Then it's four," said Alice, "however you go."
-
-"And it won't be five some day?" asked Edmund. He was standing in the door with his book. "People say four, and then it's five."
-
-"It won't even be four," said Oliver.
-
-![Figure 3. What the sheep eat, evening by evening. Each colour is a lot, and each evening there is one lot more. The line shows how much of the hay is gone. It never gets past four.](figs/3-evenings.svg)
-
-Edmund took four bales down from the wagon and weighed them, and he weighed them again. Then he loaded his boots, fifty pairs. He stopped at the last one.
-
-"A nail is missing," he said.
-
-Oliver took it out of his pocket. It was the nail that he had got back on Thursday. Edmund knocked it in, wrote something down and crossed something out. "Then we're quits," he said, and he drove on with two bales to the next sheep.
-
-::: {.play #three-ways}
-![](figs/play-still.svg)
-
-**Three ways through the table.** Fill the boxes in the way of Oliver, down the stair, or row by row, or evening by evening. Watch the total. Which way gets to the number that belongs to the whole table, and which way forgets something? Then choose other rows. In one of them every second lot *brings* hay, and there Oliver has a surprise. On paper, draw six times six boxes and write 64 into the corner. Each step to the right halves the number, and each step down halves it too. Now one player adds along the slanted lines, and the other one says before each line whether the total will get past 256.
+| Count the column, count the row,
+|     Add the two: that is the line.
+| Each slab has one place to go,
+|     Nought and two, and five and nine.
+|
+| Let one bill at least be tame,
+|     With its signs all put away:
+| Then the product is the same
+|     As the sum the slants will pay.
 :::
+
+Oliver paid line after line, and after line $5$ only $\frac14$ of a coin was missing. Dolsemm let him off the rest of the endless work and took the four coins at once. His tea was cold, but there was a cake. She pushed her books aside to make room, and one of them slid out over the edge of the table and did not fall. They all looked at it. How far can a pile of books hang out over an edge, if each one lies loose on the next?
 
 ## The mathematical secret
 
-When you multiply two sums, each part of the one meets each part of the other. With endless sums that makes a table without an edge, and you need a way through it that forgets nothing. The slanted lines are such a way, because each of them has two ends.
+> Let $\sum a_n=A$ and $\sum b_n=B$ converge absolutely, and let
+>
+> $$c_n=\sum_{k=0}^n a_kb_{n-k}.$$
+>
+> Then $\sum c_n$ converges absolutely, and its sum is $A\cdot B$.
 
-> **The product of two series.** Count both series from zero, $a_0+a_1+a_2+\dots=A$ and $b_0+b_1+b_2+\dots=B$. The slanted line with the number $n$ has the sum $c_n=a_0b_n+a_1b_{n-1}+\dots+a_nb_0$. If both series converge absolutely, then $c_0+c_1+c_2+\dots$ converges absolutely too, and its sum is $AB$.
+All sums start at number $0$. In $c_n$ the letter $k$ runs from $0$ to $n$. It is the number of the row, and $n-k$ is the number of the column. The theorem of Mertens asks for less: one series must converge absolutely, and the other must converge. Then $\sum c_n$ still has the sum $A\cdot B$, but it need not converge absolutely.
 
-This new series is called the *Cauchy product*. For the sheep it says
+## Alice's notebook
 
-$$\Bigl(1+\frac12+\frac14+\dots\Bigr)\cdot\Bigl(1+\frac12+\frac14+\dots\Bigr)=1+\frac22+\frac34+\frac48+\frac5{16}+\dots=4.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Each with each | A floor with slabs in both directions | Multiply two sums |
+| Cauchy product | Slanted lines, each with an end | Pay for an endless floor in a real order |
+| The squeeze | A square in a triangle in the floor | See why the total is $A\cdot B$ |
+| $E(x)E(y)=E(x+y)$ | Grow for $x$ years, then for $y$ years | Growth, and later the number $e$ |
+| When it fails | Lines that never fall below $1$ | Check that one sum converges absolutely |
 
-Why is it right? Take a big square out of the corner of the table. Its sum is a finite sum times a finite sum, so it is close to $AB$. The first slanted lines cover a triangle in this square. What the triangle leaves out lies far to the right or far down, and there the sizes together are less than a crumb. So the triangle comes to the same number as the square.
+## Think about it
 
-The word *absolutely* is the word from last night. If both series only just converge, with the help of their signs, it can happen that the slanted lines do not get small, and then the product has no sum at all.
+1. What does line number $6$ of the mayor's floor cost, and how much has been paid after it?
+2. Another floor has the lengths $1,\frac12,\frac14,\ldots$ and the widths $1,\frac13,\frac19,\ldots$. How large is it? What do the lines $0$, $1$ and $2$ cost?
+3. For a number $x$ between $0$ and $1$ one knows $1+x+x^2+\cdots=\frac1{1-x}$. Multiply this series by itself along the slants. What do you get for $1+2x+3x^2+4x^3+\cdots$, and how much is it for $x=\frac13$?
 
-## Puzzles
-
-1. How much do the sheep eat on the second Saturday, and what is the total after that? Look for the pattern in the table first.
-2. On another hill the lots are the same, but there is more grass under the snow. Each evening a lot wants only a third of what it wanted on the evening before. How much do they eat on the first three evenings, and how many bales are enough for ever?
-3. Oliver would like to find a table for which his one and a third is right. In this one every second lot *brings* hay, so the lots are $1,-\frac12,\frac14,-\frac18,\dots$, and the evenings are the same as before. Add along the slanted lines. What comes out?
-
-::: answers
-**1.** The second Saturday is evening number eight. There are eight boxes, and each of them is $\frac1{128}$, so it is $\frac8{128}=\frac1{16}$. The total is then $3.859+0.0625$, so about 3.92. **2.** On the first evening 1, on the second $\frac13+\frac12=\frac56$, and on the third $\frac19+\frac16+\frac14=\frac{19}{36}$. All the lots together are 2, and all the evenings of one lot are $\frac32$, so three bales are enough. **3.** On the slanted lines the boxes cancel, two at a time. What is left is $1,0,\frac14,0,\frac1{16},0,\dots$, and that is Oliver's row with gaps. It goes to $\frac43$. The other way agrees, because the lots together are now $\frac23$, and $\frac23\cdot2=\frac43$.
+::: {.answers}
+**Answers.** 1. Seven slabs of $\frac1{64}$, so $\frac7{64}$ of a coin. After line $5$ it was $3.75$, and now it is $3.75+\frac7{64}$, about $3.859$. 2. The length is $2$ and the width is $\frac32$, so the floor has $3$ square metres. The lines cost $1$, then $\frac13+\frac12=\frac56$, then $\frac19+\frac16+\frac14=\frac{19}{36}$. 3. On line $n$ stand $n+1$ slabs, and each is $x^n$. So the sum is $\frac1{(1-x)^2}$. For $x=\frac13$ this is $\frac94$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Forty sheep make five lots and a bit, and then there are no more sheep. Nobody can halve a lamb. A real sheep also does not want exactly half as much each evening, and at some time a shepherd stops ringing. So the four bales would really be a little less. That does not hurt the sum. It only means that some hay is left in the spring.
+**Sums on sticks.** In 1617 the Scot John Napier published the book Rabdologia. In it he explained a set of rods with which one can multiply by adding only. On each rod stand the multiples of one digit. Each square is cut by a diagonal, with the tens above it and the ones below it. If you lay the rods side by side, you add along the slanted lines. William Leybourne translated the title in 1667 as "speaking rods". This was a mistake: he took a Greek word for "collection" to be the word for "word". But the rods do say something. They say that a product is added along the slant.
 
-And the slanted lines are not the only good way. If the sizes have a sum, each way is good that gets to every box at some time. In squares from the corner it works too. The rows need a second thought, because you never finish the first one. You need Oliver's trick: first ask where each row goes, and then add up those places.
-
-## On the landing
-
-Dolsemm went into the wheel herself this time. The crane laid each bale on the top of the bridge, and there the others pushed it across, over the stone with the writing and down into the snow. The professor pushed as well. He said that he was mostly pushing the bale that Euclid sat on.
-
-When it got dark, the shepherd rang a small bell. It was so soft that one wanted to thank it.
-
-They came down the hill. In front walked the ram, and behind him came nineteen sheep who were bold. The others stood further up in a row and looked on. Alice counted, because she wanted to know, and that was a mistake. If you count sheep, you fall asleep. So they sang while they counted.
-
-::: verse
-| The bold ones come on Saturday,
-| the others wait and see.
-| On Sunday there are two lots there,
-| on Monday there are three.
-| And each one eats but half as much
-| as on the night before,
-| and if they come till kingdom come,
-| they'll never finish four.
-:::
-
-Dolsemm did not sing. She was sitting on the end of the bridge, on the right end, with a sheet of paper on her knee. Each New Year her old master had written to her and asked whether the bridge was across. She had never answered. Now she wrote three words, and then she read them once more.
-
-*One more did.*
-
-A little above the water, where the path went on, a stake stood in the grass that the sheep had dug free. Alice saw it first. She did not say what was on it. She took Palsev's little book out of her bag, and out of the book the paper that Oliver had folded four times on Monday.
-
-"Now you may," said Oliver.
-
-She unfolded it. It took a while. Then she held it beside the stake.
-
-*8,192*, said the stake.
-
-*8,192*, said the paper. And below it, in smaller writing: *Ha!*
-
-They slept at the shepherd's, who whispered good night to them so that the plates shook. But before that they walked a little further up the path, because there was a light. It was a small house, close to the water, and nobody could be seen in the window. They stopped at the door and listened.
-
-Inside, a pen was writing. It scratched, quietly and evenly, as if it had no time for a full stop. They waited for the end of the line. They waited until their feet were cold.
-
-"It doesn't lift," whispered Alice.
-
-![Figure 4. Saturday evening. The stake has the same number as Oliver's paper. In the small house there is still light, and a pen is writing.](figs/4-stake.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The speaking rods**
-
-In 1617 the Scottish mathematician John Napier published a book about ten little rods. On their sides stood the times tables, and each box was cut by a slanted line, with the tens above it and the ones below. If you wanted to multiply, you laid rods side by side and added along the slanted boxes. His friends liked them so much that the rods had reached other countries before the book was out. Fifty years later William Leybourn called them "speaking rods". Napier's title was made from the Greek words for a rod and a collection, and Leybourn had read the second one as "word". The rods had never said anything.
-
-*Source: MacTutor, "Napier's rods", University of St Andrews.*
-:::
-
-::: card
-**Somebody was wrong · Within a week**
-
-When you multiply two long numbers at school, each digit meets each digit. The famous Andrey Kolmogorov thought that nobody can do it with much less work. People had multiplied for thousands of years, and somebody would have noticed. In the autumn of 1960 he said so in a seminar in Moscow. One of the listeners, Anatoly Karatsuba, wanted to prove it, and within a week he had found a faster way. Kolmogorov was very agitated. At the next meeting he explained the new way himself, and with that the seminar ended. Later he wrote an article about it and put Karatsuba's name on it. Karatsuba learned of it only when he was given the reprints.
-
-*Source: A. A. Karatsuba, "The Complexity of Computations", Proceedings of the Steklov Institute of Mathematics 211, 1995.*
-:::
-
-::: links
-**Next tale:** 5.1, *The Hole in the Sheet*. They knock on Monday. The pen has been writing for forty years, and in each of its sheets there is a hole.
-
-**Look back:** 4.6, *The Bill That Changes Its Mind*. There one bill had two totals. Compare it with the table, and look for the minus.
-
-**A postcard from the station N21** (Optimal Transport): *"Dear Alice, here is a hill of sand, and there is a hole of the same size. Each grain has to go across. We look for the plan that is cheapest for the whole hill. Edmund & Sons, Sandbox Branch."*
-
-**In the Math3 Handbook:** N1, section 4.7, definition `def:cauchy-product`, theorem `thm:cauchy-product`, example `ex:ser-cauchy-fails`, remark `rem:ser-mertens`, pitfall `pit:ser-product-termwise`.
-:::
+*Source: "Napier's rods", MacTutor, University of St Andrews.*
