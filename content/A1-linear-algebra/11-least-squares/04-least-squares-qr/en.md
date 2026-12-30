@@ -5,7 +5,7 @@ form: 2
 
 The machine had put out its tongue at Henry before, but never because of a tree. It is made of brass and has a crank, a dial and four small windows. In the windows stand the first four figures of a number, and the dial says how many places the number has. Whatever comes after the fourth figure is rounded away. And when a sum cannot be done at all, the machine pushes out a strip of blank paper and waits.
 
-This time Henry had only asked for the slope of a line. The tree was the same as before, with the heights $2,3,5,5,8$. But he had copied the five Sundays from the big book of the observatory, where the weeks are counted from the first night, and there they are the weeks $1560$ to $1564$. The slope is $1.4$, as we know. Oliver turned the crank a second time, slowly and with a clear voice, as one speaks to a deaf uncle. The tongue came out again, a little further.
+This time Henry had only asked for the slope of a line. The tree was the same as before, with the heights $2,3,5,5,8$. But he had copied the five Sundays from the big book of the observatory, where the weeks are counted from the first night, and there they are the weeks $1560$ to $1564$. The slope is $1.4$, as we know. Oliver turned the crank a second time, slowly, and he read each number aloud, in case the machine had misheard. The tongue came out again, a little further.
 
 ![Figure 1. The machine is asked to divide 100 by 0, and answers with its tongue.](figs/01-en.svg)
 
@@ -17,7 +17,7 @@ With the weeks of the big book the normal equations look like this:
 
 $$\begin{aligned}5a+7{,}810\,b&=23\\7{,}810\,a+12{,}199{,}230\,b&=35{,}940\end{aligned}$$
 
-To get rid of $a$, take five times the second equation and subtract $7{,}810$ times the first. This is what the machine did. Here is its work, beside the same work on patient paper.
+To get rid of $a$, take five times the second equation and subtract $7{,}810$ times the first. This is what the machine did. Here is its work, beside the same work on paper, where a number may be as long as it likes.
 
 | | On paper | In four windows |
 |---|---:|---:|
@@ -28,11 +28,11 @@ To get rid of $a$, take five times the second equation and subtract $7{,}810$ ti
 | $7{,}810\cdot7{,}810$ | 60,996,100 | 61,000,000 |
 | Difference: the number beside $b$ | **50** | **0** |
 
-On paper $50b=70$, so $b=1.4$. The machine read $0\cdot b=100$, and there is no such $b$. Nothing in it was broken.
+On paper $50b=70$, so $b=1.4$. The machine read $0\cdot b=100$, and there is no such $b$. It was not broken. Each of its roundings was correct.
 
 Professor Abel compared it with a baker who wishes to know the weight of one crumb. He weighs the loaf with the crumb, he weighs the loaf without it, and he subtracts. On a scale for loaves the two weights are the same. The crumb here is $50$, the loaves are $61$ million each, and the crumb lies behind the last window.
 
-![Figure 2. The two products differ for the first time in the seventh figure. The machine sees four.](figs/02-en.svg)
+![Figure 2. The two products differ for the first time in the seventh figure. After rounding, both windows show 6100.](figs/02-en.svg)
 
 Oliver wanted a machine with eight windows. For this tree it would do. But in an observatory a hundred times as old, the two products would have twelve figures each, and they would still differ by $50$. It is better to ask where the loaves come from.
 
@@ -42,7 +42,7 @@ They come from the columns. One column is $(1,1,1,1,1)$, the other is $(1560,\do
 
 ## Counting from the middle
 
-Alice crossed out the big weeks and counted from the middle Sunday instead. Two weeks before it became $-2$, and two weeks after it $2$. The tree does not mind from where we count. The equations do.
+Alice crossed out the big weeks and counted from the middle Sunday instead. Two weeks before it became $-2$, and two weeks after it $2$. The tree grows in the same way, whatever we call the weeks, but the equations became much smaller.
 
 | Weeks counted from | They are called | Normal equations |
 |---|---|---|
@@ -52,11 +52,13 @@ Alice crossed out the big weeks and counted from the middle Sunday instead. Two 
 
 In the last row the two unknowns have let go of each other. $a=4.6$ is the height in the middle week, $b=1.4$ is the slope, and no large number was subtracted from another. The reason is a dot product. In $A^{\mathsf T}A$ the numbers off the diagonal are the dot products of one column with another, and columns at a right angle have the dot product $0$. **If the columns stand at right angles, each unknown is found alone.**
 
-But not every table has a middle that helps. With a third column, for a bent curve, no way of counting makes all the right angles at once. We need a method that makes them out of any independent columns.
+But not every table has a middle that helps. A bent curve needs a third column with the squares $t^2$ of the weeks. Its dot product with the ones is the sum of these squares, and that is never $0$, from wherever we count. We need a method that makes them out of any independent columns.
 
 ## Take away the shadow
 
-Gram and Schmidt have such a method, and it is short. Take the columns one after the other. From each one take away its shadow on those that are already done. What is left stands at a right angle to them. Then divide it by its length, so that it has the length $1$. The shadow is found as in the tale of the cat, with one unknown: it is $s$ times the ones, and the test $\text{ones}\cdot(\text{weeks}-s\,\text{ones})=0$ says $7{,}810-5s=0$.
+Gram and Schmidt, whom we met in Chapter 10, have such a method, and it is short. Take the columns one after the other. From each one take away its shadow on those that are already done. What is left stands at a right angle to them. Then divide it by its length, so that it has the length $1$.
+
+The shadow is found as in the tale of the cat, with one unknown. The shadow of the weeks on the ones is $s$ times the ones, and what is left must be at a right angle to the ones: $\text{ones}\cdot(\text{weeks}-s\,\text{ones})=0$. Now $\text{ones}\cdot\text{weeks}$ is the sum $7{,}810$ of the weeks, and $\text{ones}\cdot\text{ones}$ is $5$. So $7{,}810-5s=0$ and $s=1562$. In general, divide the dot product of the two columns by the dot product of the earlier one with itself.
 
 | Column | Its shadow on the earlier ones | What is left | Length | Arrow of length 1 |
 |---|---|---|---:|---|
@@ -71,9 +73,9 @@ Alice was uneasy. Henry had measured a tree in the weeks $1560$ to $1564$, and n
 
 $$\begin{bmatrix}1&1560\\1&1561\\1&1562\\1&1563\\1&1564\end{bmatrix}=\begin{bmatrix}\mathbf q_1&\mathbf q_2\end{bmatrix}\begin{bmatrix}\sqrt5&1562\sqrt5\\0&\sqrt{10}\end{bmatrix}$$
 
-This is the **QR factorization** $A=QR$. $Q$ holds the arrows, at right angles and of length $1$. $R$ is the bookkeeper. It has a $0$ in the lower corner, because the first column was finished before $\mathbf q_2$ was there.
+This is the **QR factorization** $A=QR$. $Q$ holds the arrows, at right angles and of length $1$. $R$ keeps the books: the lengths stand on its diagonal and the shadows above it. It has a $0$ in the lower corner, because the first column was finished before $\mathbf q_2$ was there.
 
-![Figure 5. A = QR for the five Sundays, with four figures. Q holds the right angles, R what was taken away.](figs/05-en.svg)
+![Figure 5. A = QR for the five Sundays, with four figures. Q holds the right angles, R the lengths and the shadows.](figs/05-en.svg)
 
 ## From the bottom step
 
@@ -96,11 +98,11 @@ This is the **QR factorization** $A=QR$. $Q$ holds the arrows, at right angles a
 | Before I have begun.
 :::
 
-Now the best line can be found without $A^{\mathsf T}A$. The fit is a mixture of $\mathbf q_1$ and $\mathbf q_2$. How much of each does it need? The residual stands at a right angle to both, so the heights $\mathbf y$ and the fit have the same dot product with $\mathbf q_1$, and the same with $\mathbf q_2$. And since the arrows have length $1$ and do not disturb each other, these two dot products are the amounts:
+Now the best line can be found without $A^{\mathsf T}A$. The fit is a mixture of $\mathbf q_1$ and $\mathbf q_2$. How much of each does it need? The heights $\mathbf y$ consist of three parts, some $\mathbf q_1$, some $\mathbf q_2$ and the residual. Take the dot product of all this with $\mathbf q_1$. The part with $\mathbf q_2$ gives $0$ and the residual gives $0$, for both stand at a right angle to $\mathbf q_1$. Only the amount of $\mathbf q_1$ is left, because $\mathbf q_1\cdot\mathbf q_1=1$. So the two amounts are
 
 $$\mathbf q_1\cdot\mathbf y=\frac{23}{\sqrt5}=10.29,\qquad \mathbf q_2\cdot\mathbf y=\frac{14}{\sqrt{10}}=4.427$$
 
-On the other side, $R$ knows how much of each arrow there is in an answer $(a,b)$. The two must agree, $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf y$, and with numbers this is
+An answer $(a,b)$ mixes the old columns, and $R$ tells how much of each arrow that makes. The two amounts must agree, $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf y$, and with numbers this is
 
 $$\begin{aligned}2.236\,a+3493\,b&=10.29\\3.162\,b&=4.427\end{aligned}$$
 
@@ -125,11 +127,11 @@ Sometimes the method fails too. Oliver's five measurements in one afternoon had 
 | | Through $A^{\mathsf T}A$ | Through $A=QR$ |
 |---|---|---|
 | Work for a long table | less, about half | more, about double |
-| Figures that are needed | up to twice as many | as many as the columns need |
+| Figures that are needed | up to twice as many as in the columns | about as many as in the columns |
 | In exact numbers | the same line | the same line |
-| Good when | the columns are far from parallel | the columns are independent, also if they are nearly parallel |
+| Good when | the columns are far from parallel | also when they are nearly parallel, as long as the machine can tell them apart |
 
-When a statistics program lays a line through ten thousand patients, it usually goes the way of $QR$. It does not use shadows, however. If one takes shadows away again and again on a machine that rounds, the right angles themselves become a little crooked. So the programs turn the columns with mirrors, and a mirror does not bend a right angle. The letters $Q$ and $R$ mean the same as here. Against bad measurements neither method helps, and the last tale of this chapter is about them.
+When a statistics program lays a line through ten thousand patients, it usually goes the way of $QR$. It does not use shadows, however. If one takes shadows away again and again on a machine that rounds, the right angles themselves become a little crooked. So the programs use mirrors. A mirror throws each column into the place where $R$ wants it, and since a mirror changes no length, it does not make the small errors larger. The letters $Q$ and $R$ mean the same as here. Against bad measurements neither method helps, and the last tale of this chapter is about them.
 
 ## The road so far
 
@@ -142,7 +144,7 @@ When a statistics program lays a line through ten thousand patients, it usually 
 | The shade on those already done.
 | What still is left stands square and new,
 | And R notes down what you withdrew.
-| Then climb the stairs from down below:
+| Then climb the stairs, but start below:
 | The last unknown is first to go.
 | And what no column can explain
 | Will, by whichever road, remain.
@@ -179,7 +181,7 @@ The first formula follows from the normal equations. Put in $A=QR$, and $R^{\mat
 ## Think about it
 
 1. $A$ has the columns $(1,2,2)$ and $(3,3,0)$. Find $Q$ and $R$ by taking away the shadow.
-2. Use them to find the best answer for $\mathbf b=(6,3,3)$. How long is the squared residual? Find it from the ribbon first and from the residual afterwards.
+2. Use them to find the best answer for $\mathbf b=(6,3,3)$. What is the squared length of the residual? Find it from the ribbon first and from the residual afterwards.
 3. Henry's cousin counts the weeks from the founding of Rome. Which numbers in $R$ change, and which stay?
 
 ::: {.answers}

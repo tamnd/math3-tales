@@ -1,19 +1,19 @@
 """The eight pictures of A1 11.4: the tongue, the hidden figure, two nearly parallel columns, the shadow, A = QR, the stairs and the ribbon."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import PARTS, Q1, Q2, SW, SWW, WEEKS
+from sums import PARTS, Q1, Q2, SW, SWW, WEEKS, four
 
 BRASS, DARK = '#d8b24c', '#8a6a1f'
 TEXT = {
     'en': dict(
-        ask='100 : 0 = ?', products=('5 · 12,199,230', '7,810 · 7,810'), windows='four windows', dial='how many places', tongue='the tongue', sees='The machine sees this.', rounded='This is rounded away.', seventh='the first difference: figure 7',
+        ask='100 : 0 = ?', products=('5 · 12,199,230', '7,810 · 7,810'), windows='four windows', dial='how many places', tongue='the tongue', paper='On paper', rounded='rounded', same='twice the same number', seventh='the first difference: figure 7',
         ones='ones', weeks='weeks 1560 to 1564', middle='weeks −2 to 2', angle='in truth 0.05°', right='right angle', before='First night', after='Middle Sunday',
-        shadow='the shadow: 1562 times the ones', rest='what is left:', of='columns', q='right angles, length 1', r='what was taken away',
+        shadow='the shadow: 1562 times the ones', rest='what is left:', of='columns', q='right angles, length 1', r='lengths and shadows',
         first='1. Begin here: one unknown', second='2. One step up: b is known', length='squared length of the heights: 127', parts=['mean height', 'growth', 'residual'], never='no answer reaches this',
         road=[('Columns', 'nearly parallel'), ('Take the shadow away', 'a right angle is left'), ('Length 1', 'these arrows are Q'),
               ('R', 'remembers what was taken'), ('Rx = Qᵀb', 'two dot products'), ('From the bottom up', 'one unknown at a time')],
         titles=['Oliver at a brass machine with four windows. A card asks for 100 divided by 0, and a strip of paper hangs out of the slot',
-                'The numbers 60,996,150 and 60,996,100 figure by figure. The first four figures are in the windows, the first difference is in the seventh',
+                'The numbers 60,996,150 and 60,996,100 figure by figure, with the first difference in the seventh. After rounding, the four windows show 6100 both times',
                 'Two arrows in nearly the same direction, ones and weeks, beside two arrows at a right angle, ones and weeks counted from the middle',
                 'The column of weeks as a slanted arrow, its shadow on the column of ones, and the upright rest from -2 to 2',
                 'The matrix with ones and weeks equals Q with entries 0.4472 and -0.6325 to 0.6325, times R with 2.236, 3493, 0 and 3.162',
@@ -21,20 +21,20 @@ TEXT = {
                 'A bar of the length 127 in three pieces: 105.8 for the mean height, 19.6 for the growth and 1.6 for the residual',
                 'Six steps from nearly parallel columns to an answer']),
     'vi': dict(
-        ask='100 : 0 = ?', products=('5 · 12.199.230', '7.810 · 7.810'), windows='bốn ô cửa', dial='số hàng', tongue='cái lưỡi', sees='Máy nhìn thấy phần này.', rounded='Phần này bị làm tròn.', seventh='khác nhau từ chữ số thứ 7',
-        ones='số một', weeks='tuần 1560 đến 1564', middle='tuần −2 đến 2', angle='thật ra là 0,05°', right='góc vuông', before='Đếm từ đêm đầu tiên', after='Đếm từ chủ nhật ở giữa',
-        shadow='cái bóng: 1562 lần cột số một', rest='phần còn lại:', of='các cột', q='góc vuông, độ dài 1', r='những gì đã bớt',
-        first='1. Bắt đầu ở đây: một ẩn', second='2. Lên một bậc: đã biết b', length='bình phương độ dài của các chiều cao: 127', parts=['chiều cao trung bình', 'lớn lên', 'phần dư'], never='không lời giải nào với tới',
+        ask='100 : 0 = ?', products=('5 · 12 199 230', '7810 · 7810'), windows='bốn ô cửa', dial='số chữ số', tongue='cái lưỡi', paper='Trên giấy', rounded='làm tròn', same='hai lần như nhau', seventh='khác nhau từ chữ số thứ 7',
+        ones='toàn số 1', weeks='tuần 1560 đến 1564', middle='tuần −2 đến 2', angle='thật ra là 0,05°', right='góc vuông', before='Đếm từ đêm đầu tiên', after='Đếm từ chủ nhật ở giữa',
+        shadow='cái bóng: 1562 lần cột toàn số 1', rest='phần còn lại:', of='các cột', q='góc vuông, độ dài 1', r='độ dài và cái bóng',
+        first='1. Bắt đầu ở đây: một ẩn', second='2. Lên một bậc: đã biết b', length='bình phương độ dài của các chiều cao: 127', parts=['chiều cao trung bình', 'lớn lên', 'phần dư'], never='chọn a, b nào cũng không với tới',
         road=[('Các cột', 'gần như song song'), ('Bớt cái bóng', 'còn lại góc vuông'), ('Độ dài 1', 'các mũi tên ấy là Q'),
               ('R', 'ghi những gì đã bớt'), ('Rx = Qᵀb', 'hai tích vô hướng'), ('Từ dưới lên', 'mỗi lần một ẩn')],
         titles=['Oliver bên chiếc máy đồng có bốn ô cửa. Tấm thẻ hỏi 100 chia cho 0, một dải giấy thò ra từ khe máy',
-                'Hai số 60.996.150 và 60.996.100, từng chữ số một. Bốn chữ số đầu nằm trong ô cửa, chỗ khác nhau đầu tiên là chữ số thứ bảy',
-                'Hai mũi tên gần cùng hướng, cột số một và cột tuần, bên cạnh hai mũi tên vuông góc khi đếm tuần từ giữa',
-                'Cột tuần là mũi tên xiên, cái bóng của nó trên cột số một, và phần còn lại đứng thẳng, từ -2 đến 2',
-                'Ma trận có cột số một và cột tuần bằng Q với các số 0,4472 và từ -0,6325 đến 0,6325, nhân với R có 2,236; 3493; 0 và 3,162',
+                'Hai số 60 996 150 và 60 996 100, từng chữ số một, khác nhau từ chữ số thứ bảy. Làm tròn xong, cả hai lần bốn ô cửa đều hiện 6100',
+                'Hai mũi tên gần cùng hướng, cột toàn số 1 và cột tuần, bên cạnh hai mũi tên vuông góc khi đếm tuần từ giữa',
+                'Cột tuần là mũi tên xiên, cái bóng của nó trên cột toàn số 1, và phần còn lại đứng thẳng, từ -2 đến 2',
+                'Ma trận có cột toàn số 1 và cột tuần bằng Q với các số 0,4472 và từ -0,6325 đến 0,6325, nhân với R có 2,236; 3493; 0 và 3,162',
                 'Hai bậc thang. Bậc dưới cho b = 1,4, bậc trên cho a = -2182',
                 'Một thanh dài 127 cắt làm ba khúc: 105,8 cho chiều cao trung bình, 19,6 cho sự lớn lên và 1,6 cho phần dư',
-                'Sáu bước từ hai cột gần song song tới một lời giải']),
+                'Sáu bước từ hai cột gần song song tới một đáp số']),
 }
 
 
@@ -47,7 +47,7 @@ def machine(t, num):
     s.rect(312, 22, 146, 92, '#fffdf4', INK, 1.5, r=3)
     s.text(385, 62, t['ask'], bold=True, size=20)
     s.rect(302, 96, 166, 10, DARK, r=4)
-    for i, c in enumerate('0100'):
+    for i, c in enumerate('1000'):
         s.rect(276 + i * 42, 140, 36, 46, '#fffdf4', INK, 2, r=4)
         s.text(294 + i * 42, 171, c, size=24, bold=True)
     s.ring(482, 163, 23, 23, INK, 2, '')
@@ -71,22 +71,26 @@ def machine(t, num):
 
 
 def windows(t, num):
-    s = Sheet(700, 285)
+    s = Sheet(700, 270)
     a, b = str(5 * SWW), str(SW * SW)
-    x = [205 + i * 54 + (i > 3) * 26 for i in range(8)]
-    s.rect(x[0] - 12, 36, 4 * 54 + 16, 150, BRASS, DARK, 2, r=12, opacity=.55)
+    s.text(280, 34, t['paper'], bold=True)
+    s.text(590, 34, t['windows'], bold=True)
+    s.rect(484, 50, 212, 148, BRASS, DARK, 2, r=12, opacity=.55)
     for row, n in enumerate((a, b)):
+        y = 62 + row * 68
+        s.text(150, y + 35, t['products'][row], at='end', size=16)
         for i, c in enumerate(n):
-            seen, hit = i < 4, i == 6
-            s.rect(x[i], 52 + row * 64, 46, 52, '#fffdf4' if seen else (ORANGE if hit else '#e9e9e9'), INK if seen or hit else None, 1.8, r=4, opacity=.35 if hit else 1)
-            s.text(x[i] + 23, 87 + row * 64, c, size=26, bold=seen or hit, colour=INK if seen or hit else '#666')
-    s.text(182, 84, t['products'][0], at='end', size=17)
-    s.text(182, 148, t['products'][1], at='end', size=17)
-    s.text(x[0] + 104, 212, t['sees'], size=15, bold=True)
-    s.text(x[4], 212, t['rounded'], at='start', size=15, colour='#555')
-    s.line(x[6] + 23, 170, x[6] + 23, 184, ORANGE, 2)
-    s.line(x[6] + 23, 220, x[6] + 23, 238, ORANGE, 2)
-    s.text(x[6] + 23, 260, t['seventh'], size=15, bold=True)
+            x, hit = 164 + i * 29 + (i > 1) * 8 + (i > 4) * 8, i == 6
+            s.rect(x, y + 5, 26, 46, ORANGE if hit else '#e9e9e9', INK if hit else None, 1.8, r=4, opacity=.35 if hit else 1)
+            s.text(x + 13, y + 36, c, size=22, bold=hit)
+        s.arrow(420, y + 28, 476, y + 28, INK, 2)
+        for i, c in enumerate(str(int(four(float(n))))[:4]):
+            s.rect(494 + i * 49, y, 44, 56, '#fffdf4', INK, 1.8, r=4)
+            s.text(516 + i * 49, y + 38, c, size=26, bold=True)
+    s.text(446, 74, t['rounded'], size=15)
+    s.line(367, 188, 367, 212, ORANGE, 2)
+    s.text(367, 236, t['seventh'], size=15, bold=True)
+    s.text(590, 226, t['same'], size=15, bold=True)
     return s
 
 
