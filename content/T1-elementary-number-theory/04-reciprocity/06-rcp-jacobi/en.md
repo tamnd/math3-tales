@@ -125,7 +125,7 @@ Then the professor took out a sheet with four fields. If $n$ is the product of t
 
 Oliver gave Alice the stalk and the pips, which was all he had left, and she planted them. It would take about seven years, said Pirrakarr, and then the question of the pear could be put again.
 
-He had thought about something else. All these days one dial had been asked about many numbers. On the other hill, at the back, there was said to be a gate at which it was the other way round. There a single formula stood, $n^2+1$, and all sorts of primes came to it. Others had never been seen there. Which primes come, and who sends the others away?
+He had thought about something else. All these days one dial had been asked about many numbers. On the other hill, at the back, there was said to be a door at which it was the other way round. Over it stood a single formula, $n^2+1$, and all sorts of primes came to it. Others had never been seen there. Which primes come, and who sends the others away?
 
 ## The mathematical secret
 

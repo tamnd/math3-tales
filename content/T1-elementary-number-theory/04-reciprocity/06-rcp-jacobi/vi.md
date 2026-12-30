@@ -124,7 +124,7 @@ Rồi giáo sư Abel lấy ra một tờ giấy chia làm bốn ô. Nếu $n$ l�
 
 Oliver đưa cho Alice cái cuống với mấy hạt lê, cậu chỉ còn lại có thế, và cô đem gieo. Khoảng bảy năm nữa, ông Pirrakarr nói, khi ấy có thể bàn lại chuyện quả lê.
 
-Rồi ông nhắc đến một chuyện khác. Mấy hôm nay ta toàn lấy một mặt đồng hồ mà hỏi về nhiều số. Nghe nói bên đồi kia, ở phía sau, có một cái cổng làm ngược lại. Trên cổng chỉ ghi độc một công thức, $n^2+1$, và đủ loại số nguyên tố tìm đến. Nhưng có những số nguyên tố chưa ai thấy đến bao giờ. Những số nào thì đến, và ai đuổi các số kia đi?
+Rồi ông nhắc đến một chuyện khác. Mấy hôm nay ta toàn lấy một mặt đồng hồ mà hỏi về nhiều số. Nghe nói bên đồi kia, ở phía sau, có một cái cửa làm ngược lại. Trên cửa chỉ ghi độc một công thức, $n^2+1$, và đủ loại số nguyên tố tìm đến. Nhưng có những số nguyên tố chưa ai thấy đến bao giờ. Những số nào thì đến, và ai đuổi các số kia đi?
 
 ## Bí mật toán học
 

@@ -1,70 +1,89 @@
-"""All numbers of the tale T1 4.7."""
+"""T1 4.7: the primes that divide n^2 + 1, n^2 + n + 1 and n^3 - 2, and what the Fermat numbers say to a 3."""
+
+
+def primes(bound):
+    sieve = bytearray([1]) * bound
+    sieve[:2] = b'\0\0'
+    for p in range(2, int(bound ** .5) + 1):
+        if sieve[p]:
+            sieve[p * p::p] = bytes(len(range(p * p, bound, p)))
+    return [p for p in range(bound) if sieve[p]]
 
 
 def factors(n):
-    out, p = [], 2
-    while p*p <= n:
-        while n % p == 0:
-            out.append(p)
-            n //= p
-        p += 1
-    return out+[n] if n > 1 else out
+    out, d = [], 2
+    while d * d <= n:
+        while n % d == 0:
+            out.append(d)
+            n //= d
+        d += 1
+    return out + [n] if n > 1 else out
 
 
-def loft(y): return y*y+1
+def sign(a, p):
+    return 0 if a % p == 0 else 1 if pow(a, (p - 1) // 2, p) == 1 else -1
 
 
-def cellar(y): return y*y-2
+def comes(p, f):
+    """Does p divide f(n) for some n? The n from 0 to p - 1 are enough."""
+    return any(f(n) % p == 0 for n in range(p))
 
 
-def cupboard(y): return y*y+y+1
+def first(n):
+    return n * n + 1
 
 
-primes = [p for p in range(2, 2001) if factors(p) == [p]]
-odd = primes[1:]
-small = [p for p in primes if p <= 1000]
-# last night's call
-assert [x for x in range(1537) if x*x % 1537 == 219] == [402, 605, 932, 1135]
-# the lock of the loft
-assert loft(1000) == 1000001 and factors(1000001) == [101, 9901] and 101*9901 == 1000001
-assert all(factors(loft(y))[0] == 2 for y in range(1, 1100, 2)) and 961 % 2 == 1
-assert factors(loft(986)) == [loft(986)] and factors(loft(987))[0] == 2 and 987-986 == 1
-# the list: 168 primes, a minute for each from 5:35 on
-assert len(small) == 168 and 5*60+35+168 == 8*60+23 and small.index(101)+1 == 26 and 5*60+35+26 == 6*60+1
-assert 7*11*13 == 1001 and 1000001 % 7 == 1000001 % 11 == 2
-# the early years
-assert [factors(loft(y)) for y in (2, 4, 6, 8, 10)] == [[5], [17], [37], [5, 13], [101]]
-# the back door: 7 leaves 6
-assert all((loft(y) % 7 != 0) for y in range(7))
-assert [p for p in odd if any(y*y % p == p-1 for y in range(p))] == [p for p in odd if p % 4 == 1]
-kept = [p for p in small if p % 4 == 1]
-assert len(kept) == 80 and [p for p in small if p % 4 == 3][:6] == [3, 7, 11, 19, 23, 31]
-assert [(p, 1000001 % p) for p in kept[:12]] == [
-    (5, 1), (13, 2), (17, 10), (29, 23), (37, 2), (41, 11), (53, 50), (61, 28), (73, 47), (89, 86), (97, 28), (101, 0)]
-assert 1000 % 101 == 101-10 and 10*10 % 101 == 100
-# the three doors
-for door, comes in ((loft, lambda p: p % 4 == 1), (cellar, lambda p: p % 8 in (1, 7)), (cupboard, lambda p: p == 3 or p % 3 == 1)):
-    assert all(any(door(y) % p == 0 for y in range(1, p+1)) == comes(p) for p in odd if p < 500)
-assert all(4*cupboard(y) == (2*y+1)**2+3 for y in range(50))
-# cubes: 31 opens, 7, 13 and 19 do not, and all are one over three
-assert [p for p in odd if p % 3 == 1 and any((y**3-2) % p == 0 for y in range(p))][:3] == [31, 43, 109]
-# at home
-assert factors(loft(38)) == [5, 17, 17] and loft(38) == 1445 and factors(loft(16)) == [257]
-assert not {3, 7, 11, 19, 23} & {factors(loft(a))[0] for a in range(1, 130)}
-# the puzzles
-assert loft(1002) == 1004005 and factors(loft(1002))[0] == 5 and factors(loft(1003))[0] == 2
-assert [factors(cellar(y)) for y in (3, 5, 7, 9, 6)] == [[7], [23], [47], [79], [2, 17]] and all(p % 8 == 7 for p in (7, 23, 47, 79)) and 17 % 8 == 1
-assert factors(cupboard(1000))[0] == 3
-# the quarrel: a draw at a thousand, and one more for her at eleven hundred
+def second(n):
+    return n * n + n + 1
 
 
-def race(n): return sum(p % 4 == 1 for p in odd if p <= n), sum(p % 8 in (1, 7) for p in odd if p <= n)
+def cube(n):
+    return n ** 3 - 2
 
 
-assert race(1000) == (80, 80) and race(1100) == (89, 88)
-# the bells of day 27, and the cards
-assert (27-3) % 4 == 0 and (27-6) % 7 == 0
-assert [d for d, f in ((5, 3), (11, 6), (13, 5), (17, 15), (19, 7), (23, 14)) if (27-f) % d == 0] == [] and (27-2) % 3 == 1
-assert [2**2**m+1 for m in (1, 2, 3, 4)] == [5, 17, 257, 65537] and 2**33*30103//100000 > 2_500_000_000
-assert all(pow(3, (f-1)//2, f) == f-1 for f in (5, 17, 257, 65537)) and pow(3, 2**31, 2**32+1) != 2**32
-print('T1 4.7 ok')
+BOOK = [(n, first(n), factors(first(n))) for n in range(1, 14)]
+P = primes(400)
+
+if __name__ == '__main__':
+    assert [v for _, v, _ in BOOK] == [2, 5, 10, 17, 26, 37, 50, 65, 82, 101, 122, 145, 170]
+    assert sorted({p for _, _, f in BOOK for p in f}) == [2, 5, 13, 17, 29, 37, 41, 61, 101] and first(23) == 530 == 10 * 53
+    assert [first(n) % 11 for n in range(11)] == [1, 2, 5, 10, 6, 4, 4, 6, 10, 5, 2] and first(5) == 26 == 2 * 13
+    assert [first(n) % 7 for n in range(7)] == [1, 2, 5, 3, 3, 5, 2]
+    for p in P[1:]:
+        assert comes(p, first) == (p % 4 == 1) == (sign(-1, p) == 1)
+        assert comes(p, second) == (p == 3 or p % 3 == 1) == (sign(-3, p) >= 0)
+        assert comes(p, lambda n: n * n - 2) == (p % 8 in (1, 7))
+        if p > 3:
+            assert sign(-3, p) == sign(p, 3) and sign(-3, p) == sign(-1, p) * sign(3, p)
+    # n^2 - a: whether p comes depends only on what p leaves on division by 4a
+    for a in range(2, 13):
+        seen = {}
+        for p in P[1:]:
+            if a % p:
+                assert seen.setdefault(p % (4 * a), comes(p, lambda n, a=a: n * n - a)) == comes(p, lambda n, a=a: n * n - a)
+    assert [second(n) for n in range(1, 12)] == [3, 7, 13, 21, 31, 43, 57, 73, 91, 111, 133]
+    assert sorted({p for n in range(1, 12) for p in factors(second(n))}) == [3, 7, 13, 19, 31, 37, 43, 73]
+    assert all(4 * second(n) == (2 * n + 1) ** 2 + 3 and second(n) % 2 for n in range(200)) and not comes(2, second) and comes(2, first)
+    assert [(p, sign(-1, p), sign(3, p), sign(-3, p), p % 3) for p in (5, 7, 11, 13, 17, 19)] == [
+        (5, 1, -1, -1, 2), (7, -1, -1, 1, 1), (11, -1, 1, -1, 2), (13, 1, 1, 1, 1), (17, 1, -1, -1, 2), (19, -1, -1, 1, 1)]
+    assert second(21) == 463 and factors(463) == [463] and 7 * 13 == 91 and second(273) == 74803 and factors(74803) == [19, 31, 127]
+    # the door with the cube
+    ones = [p for p in P if p % 3 == 1]
+    assert all(comes(p, cube) for p in P if p % 3 != 1) and [p for p in ones if p < 160 and comes(p, cube)] == [31, 43, 109, 127, 157]
+    for p in ones:
+        assert comes(p, cube) == any(p == a * a + 27 * b * b for a in range(1, 21) for b in range(1, 5))
+    assert [n ** 3 % 7 for n in range(7)] == [0, 1, 1, 6, 1, 6, 6] and 4 ** 3 - 2 == 62 == 2 * 31 and (31, 43) == (4 + 27, 16 + 27)
+    # the numbers 2^(2^m) + 1 are values at the first door
+    F = [2 ** 2 ** m + 1 for m in range(6)]
+    assert F == [3, 5, 17, 257, 65537, 4294967297] and first(65536) == F[5] and all(factors(v) == [v] for v in F[:5])
+    assert all(v % 4 == 1 and v % 3 == 2 for v in F[1:])
+    assert [pow(3, 2 ** k, 17) for k in range(4)] == [3, 9, 13, 16] and pow(3, 2 ** 31, F[5]) == 10324303
+    assert F[5] == 641 * 6700417 and 641 % 4 == 6700417 % 4 == 1 and first(16) == 257 and first(1) == 2
+    # the questions at the end
+    assert first(27) == 730 == 10 * 73 and 73 % 4 == 1 and 73 % 3 == 1 and second(8) == 73
+    assert [n for n in range(23) if (n * n - 2) % 23 == 0] == [5, 18] and [n * n % 5 for n in range(5)] == [0, 1, 4, 4, 1]
+    assert 4 * (6 * 6 + 6 - 1) == 13 * 13 - 5
+    for p in P[1:]:
+        assert comes(p, lambda n: n * n + n - 1) == (p == 5 or p % 5 in (1, 4))
+    assert [n * n + n - 1 for n in range(1, 9)] == [1, 5, 11, 19, 29, 41, 55, 71]
+    print('ok')
