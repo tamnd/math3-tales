@@ -3,7 +3,7 @@ from math import log10
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import RUNGS, SPEED, USED, power_steps, trials
+from sums import LAST, RUNGS, SPEED, USED, power_steps, trials
 
 GUARD = ('officer', dict(coat='#7a3b2e', hair='#8d8a86'))
 TEXT = {
@@ -15,9 +15,9 @@ TEXT = {
         middle='only the sum', free='(2 + 3) · (1 + 4) − 2 − 12 = 11', total='23 · 14 = 200 + 110 + 12 = 322',
         road=[('Small step', 'two single digits'), ('One product', 'a square floor'), ('One power', 'stairs that double'),
               ('Trial division', 'up to the square root'), ('Longer numbers', 'who grows how?'), ('The choice', 'first one power')],
-        titles=['A door in a hill with the number 2,021,027 and a plate, the guard on a chair beside it, Alice and Oliver before it',
+        titles=['A door in a hill with the number 2,021,027 and a plate, the guard and his chair beside it, Alice and Oliver before it',
                 'A square of 7 by 7 tiles beside a square of 14 by 14 tiles that holds four of the small ones',
-                'Above: stairs for the exponents 1, 2, 4, 8 with the remainders 3, 9, 81, 97. Below: thirteen steps of the same size',
+                'Above: stairs for the exponents 1, 2, 4, 8 with the remainders 3, 9, 81, 97, each as high as its exponent, and the orange stairs 8, 4 and 1 piled up to 13 with the remainder 38. Below: thirteen steps of the same size',
                 'The divisors 1, 2, 3, 4, 6, 9, 12, 18, 36 of 36. Arcs join 1 and 36, 2 and 18, 3 and 12, 4 and 9 across 6',
                 'Two lines for 10 to 60 digits. The time for a power stays below a hundredth of a second, the time for trial division rises far above the age of the universe',
                 'Four tiles for 23 times 14 with the products 2, 8, 3 and 12. The tiles 8 and 3 are orange',
@@ -30,9 +30,9 @@ TEXT = {
         middle='chỉ cần tổng', free='(2 + 3) · (1 + 4) − 2 − 12 = 11', total='23 · 14 = 200 + 110 + 12 = 322',
         road=[('Bước nhỏ', 'hai chữ số gặp nhau'), ('Một phép nhân', 'một cái sân vuông'), ('Một lũy thừa', 'thang gấp đôi'),
               ('Phép chia thử', 'tới căn bậc hai'), ('Số dài thêm', 'giá nào tăng ra sao?'), ('Chọn cách làm', 'lũy thừa trước đã')],
-        titles=['Cánh cửa trên sườn đồi mang số 2 021 027 và một tấm biển, bác gác cửa ngồi ghế bên cạnh, Alice và Oliver đứng trước cửa',
+        titles=['Cánh cửa trên sườn đồi mang số 2 021 027 và một tấm biển, bác gác cửa và chiếc ghế bên cạnh, Alice và Oliver đứng trước cửa',
                 'Hình vuông 7 nhân 7 viên gạch cạnh hình vuông 14 nhân 14 viên, hình lớn chứa bốn hình nhỏ',
-                'Trên: bậc thang cho các số mũ 1, 2, 4, 8 với số dư 3, 9, 81, 97. Dưới: mười ba bước đều nhau',
+                'Trên: bậc thang cho các số mũ 1, 2, 4, 8 với số dư 3, 9, 81, 97, bậc cao theo số mũ, và ba bậc màu cam 8, 4, 1 chồng lên thành 13 với số dư 38. Dưới: mười ba bước đều nhau',
                 'Các ước 1, 2, 3, 4, 6, 9, 12, 18, 36 của 36. Các cung nối 1 với 36, 2 với 18, 3 với 12, 4 với 9 qua số 6',
                 'Hai đường cho số từ 10 đến 60 chữ số. Thời gian của lũy thừa luôn dưới một phần trăm giây, thời gian chia thử vượt xa tuổi vũ trụ',
                 'Bốn viên gạch cho 23 nhân 14 với các tích 2, 8, 3 và 12. Viên 8 và viên 3 màu cam',
@@ -73,16 +73,23 @@ def stairs(t, num):
     x = lambda e: 40 + 46 * e
     s.text(14, 26, t['above'], at='start', bold=True)
     for i, (e, r) in enumerate(RUNGS):
-        y = 166 - 34 * i
-        s.rect(x(e) - 23, y, 46, 176 - y, ORANGE if e in USED else BLUE, opacity=.75 if e in USED else .25)
+        y = 176 - 11 * e
+        s.rect(x(e) - 19, y, 38, 176 - y, ORANGE if e in USED else BLUE, opacity=.75 if e in USED else .25)
         s.text(x(e), y - 8, r, bold=True)
         s.text(x(e), 196, e, size=15)
         if i:
-            p, q = RUNGS[i - 1][0], 166 - 34 * (i - 1)
-            s.arrow(x(p) + 6, q - 26, x(e) - 26, y + 6, INK, 2)
-    s.line(20, 176, 660, 176, INK, 1.5)
-    s.text(676, 196, t['exponent'], at='end', size=14)
-    s.text(x(8) + 34, 70, t['rem'], at='start', size=14)
+            p = RUNGS[i - 1][0]
+            s.arrow(x(p) + 12, 176 - 11 * p - 20, x(e) - 23, y + 4, INK, 2)
+    top = 176
+    for e in reversed(USED):
+        s.rect(x(13) - 19, top - 11 * e, 38, 11 * e, ORANGE, INK, 1, opacity=.75)
+        s.text(x(13) + 30, top - 5.5 * e + 5, e, size=15)
+        top -= 11 * e
+    s.text(x(13), top - 8, LAST, bold=True)
+    s.text(x(13), 196, '13 = 8 + 4 + 1', size=15, bold=True)
+    s.line(20, 176, 686, 176, INK, 1.5)
+    s.text(x(10.3), 196, t['exponent'], size=14)
+    s.text(x(8) + 26, 80, t['rem'], at='start', size=14)
     s.text(14, 240, t['below'], at='start', bold=True)
     s.line(20, 290, 660, 290, INK, 1.5)
     for e in range(1, 14):

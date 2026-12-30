@@ -4,7 +4,6 @@ from math import ceil, isqrt, log2
 DOOR = 2021027
 ROOT = isqrt(DOOR)
 ODD = len(range(3, ROOT + 1, 2))          # the odd numbers that Oliver must try for the door
-PRIMES = [p for p in range(2, ROOT + 1) if all(p % d for d in range(2, isqrt(p) + 1))]
 EVENING = 3600                            # steps in one evening: three hours, three seconds for each step
 
 
@@ -50,7 +49,7 @@ def trials(d):
 
 
 if __name__ == '__main__':
-    assert ROOT == 1421 and ROOT**2 < DOOR < (ROOT + 1)**2 and ODD == 710 and len(PRIMES) == 223
+    assert ROOT == 1421 and ROOT**2 < DOOR < (ROOT + 1)**2 and ODD == 710
     assert product(7) == 98 and 7 * 7 == 49 and 14 * 14 == 196
     assert RUNGS == [(1, 3), (2, 9), (4, 81), (8, 97)] and USED == [1, 4, 8] and LAST == 38 and PRODUCTS == 5
     assert 3**13 == 1594323 and 3**13 % 101 == 38 and 97 * 81 == 7857 and 7857 % 101 == 80 and 80 * 3 == 240 and 240 % 101 == 38
@@ -59,6 +58,8 @@ if __name__ == '__main__':
     assert TRIAL_STEPS == 11360 and 3 < TRIAL_STEPS / EVENING < 3.2
     # a division of the door by a divisor with k digits costs at most (digits of the quotient) * k tiles
     assert max(len(str(DOOR // d)) * len(str(d)) for d in range(3, ROOT + 1, 2)) == 16
+    assert {len(str(DOOR // d)) for d in range(1001, ROOT + 1, 2)} == {4} and max(len(str(DOOR // d)) * len(str(d)) for d in range(3, 1000)) <= 16
+    assert 48 * 98 == 4704 and 2**23 < 10**7 - 2 < 2**24
     assert (binary(7), binary(14)) == (24, 47) and power_steps(7) == 4704 and power_steps(14) == 36848
     assert round(power_steps(14) / power_steps(7), 1) == 7.8
     assert len(range(3, isqrt(10**7 - 1) + 1, 2)) == 1580 and trials(14) == 5000000 and round(trials(14) / 1580) == 3165
