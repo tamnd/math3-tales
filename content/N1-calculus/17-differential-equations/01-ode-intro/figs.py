@@ -93,7 +93,7 @@ def field(t, num):
 def corks(t, num):
     s = Sheet(700, 560)
     at = basin(s, 210, 506, t, num)
-    for start, colour, name in ((1.1, ORANGE, t['oliver']), (.9, BLUE, t['alice'])):
+    for start, colour in ((1.1, ORANGE), (.9, BLUE)):
         s.line(*at(0, start), *at(LONG, start + LONG * start), colour, 2.2, '7 6')
         s.curve(way(at, lambda x, start=start: path(start, x)), colour, 4)
         s.dot(*at(0, start), colour, 6)
