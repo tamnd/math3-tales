@@ -1,98 +1,181 @@
-"""The pictures of N1 2.2: the shelf with nine things, and two bets on the same lamps."""
-from kit import BLUE, GREEN, INK, PAPER, RED, WOOD, cat, line, person, save, text
+"""The pictures of tale 2.2. Places and distances are in metres."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import crooked, day, jump, lamp
 
-LAMP, WALL = '#f2b632', '#f3e6cf'
+PALSEV = ('officer', dict(coat='#e2b714', hair='#5a4632'))
+TEXT = {
+    'en': dict(t1='Oliver and Palsev play the bet at a table', card=['Name how near,', 'and I name', 'the day.'], near='0.3 metres', said='day 67', plates='plates to wash',
+               t2='A band of five metres around the mark 20', metres='metres', lamp='lamp', band='band', out='outside', from_='from day 5 on inside', mark='mark 20',
+               t3='Three bands and three days', how='nearer than', day='day',
+               t4='The days that are right answers', no='wrong', yes='right', first='first right day', lazy='lazy sum', lady='landlady', far='distance to 30',
+               t5='The jumping row with two bands', band28='round 28, 1 metre to each side', band20='round 20, 8 metres to each side', edge='on the edge, not inside',
+               t6='Oliver names half of the distance', hang='lamp', cm2='2 cm', cm1='Oliver: 1 cm', mm2='0.02 mm', mm1='Oliver: 0.01 mm',
+               t7='The road of tale 2.2',
+               road=[('name how near', 'the distance ε'), ('name the day', 'the index N'), ('always', 'all lamps from N on'),
+                     ('a rule for N', 'that is a proof'), ('the limit', 'no last step'), ('two harbours?', 'the next tale')]),
+    'vi': dict(t1='Oliver và bà Palsev chơi trò cược bên bàn', card=['Cứ nói gần', 'bao nhiêu, tôi', 'sẽ nói ngày.'], near='0,3 mét', said='ngày 67', plates='bát đĩa chờ rửa',
+               t2='Dải năm mét quanh mốc 20', metres='mét', lamp='đèn số', band='dải', out='ngoài dải', from_='từ ngày 5 trở đi ở trong dải', mark='mốc 20',
+               t3='Ba dải và ba ngày', how='gần hơn', day='ngày',
+               t4='Những ngày là câu trả lời đúng', no='sai', yes='đúng', first='ngày đúng sớm nhất', lazy='tính kiểu lười', lady='bà chủ quán', far='cách mốc 30',
+               t5='Dãy đèn nhảy cùng hai dải', band28='quanh 28, mỗi phía 1 mét', band20='quanh 20, mỗi phía 8 mét', edge='nằm ở mép, không ở trong',
+               t6='Oliver nêu một nửa khoảng cách', hang='đèn', cm2='2 cm', cm1='Oliver: 1 cm', mm2='0,02 mm', mm1='Oliver: 0,01 mm',
+               t7='Con đường của truyện 2.2',
+               road=[('nói gần bao nhiêu', 'khoảng cách ε'), ('nói ngày', 'chỉ số N'), ('luôn', 'mọi đèn từ N trở đi'),
+                     ('quy tắc tìm N', 'đó là chứng minh'), ('giới hạn', 'không có bước cuối'), ('về hai bến?', 'truyện tiếp theo')]),
+}
 
 
-def river(n):
-    return 20 - 20/n*(-1)**n
+def pipe(s, x, y, look=1):
+    """The pipe of the pilot at the mouth of a person whose mouth is at (x, y)."""
+    s.line(x, y, x + 13 * look, y + 5, '#4a2f1e', 3)
+    s.rect(x + 13 * look - 4, y - 3, 9, 12, '#4a2f1e', r=2)
 
 
-def landlady(x, y, s=1.0, look=1, arm=None):
-    """The landlady of the inn: a red dress, a white apron, grey hair in a knot."""
-    return (f'<circle cx="{x-13*look*s:.1f}" cy="{y-124*s:.1f}" r="{7*s:.1f}" fill="#8d8780" stroke="{INK}"/>'+person(('clara', dict(coat='#a2473b', hair='#8d8780')), x, y, s, look, arm)
-            + f'<path d="M{x-9*s:.1f} {y-78*s:.1f} L{x+9*s:.1f} {y-78*s:.1f} L{x+17*s:.1f} {y-22*s:.1f} L{x-17*s:.1f} {y-22*s:.1f} Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>')
+def band(s, p, low, high, a, b, colour=ORANGE):
+    x, y = p(a, high)
+    s.rect(x, y, p(b, 0)[0] - x, p(0, low)[1] - y, colour, opacity=.18)
+    for v in (low, high):
+        s.line(*p(a, v), *p(b, v), colour, 1.5, '6 5')
 
 
-# 1: the shelf; two millimetres are one pixel, so each thing is half of the one before
-W, H = 620, 330
-body = [f'<rect width="{W}" height="{H}" fill="{WALL}"/>', f'<rect y="{H-22}" width="{W}" height="22" fill="#c9a877"/>']
-for k, y in enumerate((26, 38)):   # the bet on the wall: only pencil, no words
-    body.append(f'<path d="M{150+20*k} {y} q6 -7 12 0 t12 0 t12 0 M{196+20*k} {y} q5 -6 10 0 t10 0 t10 0 t10 0 M{244+20*k} {y} q6 -7 12 0 t12 0 t12 0 t12 0 t12 0" fill="none" stroke="{INK}" stroke-width="1.4"/>')
-y = 140
-body += [f'<rect x="36" y="{y}" width="552" height="10" fill="{WOOD}"/>'] + [f'<path d="M{x} {y+10} v18 l14 -18 Z" fill="{WOOD}"/>' for x in (60, 546)]
-x, at = 52, []
-for k in range(9):
-    w = 128/2**k
-    c = x+w/2
-    at.append(c)
-    if k == 0:
-        body.append(f'<path d="M{x} {y} V{y-30} C{x-4} {y-62} {x+w+4} {y-62} {x+w} {y-30} V{y} Z" fill="#c88b4a" stroke="{INK}" stroke-width="1.6"/>'+''.join(f'<path d="M{x+28+i*30} {y-46} l-8 16" stroke="#8a5a2b" stroke-width="3" stroke-linecap="round"/>' for i in range(3)))
-    elif k == 1:
-        body.append(f'<ellipse cx="{c}" cy="{y-16}" rx="{w/2}" ry="16" fill="#d9a05e" stroke="{INK}" stroke-width="1.5"/><path d="M{c-16} {y-20} q16 -8 32 0" fill="none" stroke="#8a5a2b" stroke-width="2"/>')
-    elif k == 2:
-        body.append(f'<ellipse cx="{c}" cy="{y-12}" rx="{w/2}" ry="12" fill="{PAPER}" stroke="{INK}" stroke-width="1.5"/>')
+def spot(s, x, y, inside):
+    if inside:
+        s.dot(x, y, INK, 6)
     else:
-        fill = {3: '#a9784a', 4: '#8a5a2b', 5: '#7ea65a', 6: '#a06a3a', 7: '#d8b13a', 8: INK}[k]
-        lift = 5 if k == 8 else 0
-        body.append(f'<circle cx="{c:.1f}" cy="{y-w/2-lift:.1f}" r="{max(w/2, .8):.1f}" fill="{fill}"'+(f' stroke="{INK}"/>' if k < 5 else '/>'))
-    x += w+(26 if k < 3 else 33)
-c = at[-1]
-body.append(f'<path d="M{c-20} {y-7} C{c-14} {y} {c+14} {y} {c+20} {y-7} Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/><circle cx="{c}" cy="{y-9}" r="1.2" fill="{INK}"/>')
-body += [f'<circle cx="{c}" cy="{y-52}" r="24" fill="{PAPER}" stroke="{INK}" stroke-width="3"/>', f'<circle cx="{c}" cy="{y-52}" r="7" fill="{INK}"/>', line(c-3, y-27, c-1, y-14, INK, 1.2, 'stroke-dasharray="3 3"')]
-body += [f'<path d="M{c-11:.1f} {y+24} q3.5 -5 7 0 t7 0 t7 0" fill="none" stroke="{INK}" stroke-width="1.3"/>' for c in at if c < 500 or c > 540]
-body += [person('oliver', 110, H-10, 1.02, 1, 40), person('alice', 205, H-10, 1.02, 1, 62), cat(275, H-10, .75, INK, 1), person('abel', 420, H-10, 1.02, -1), landlady(520, H-10, 1.02, -1, 55)]
-save('1-shelf.svg', W, H, body, 'Nine things on a shelf, from a loaf to a poppy seed, each half as long as the one before')
+        s.dot(x, y, '#fff', 6)
+        s.ring(x, y, 6, colour=INK, width=2, dash='')
 
 
-def band(x0, place, near, lo, hi, n0, n1, dx, k, top):
-    """A strip round the place, and the lamps of the ropes n0 to n1; the green ones are inside."""
-    def yy(m):
-        return top+(hi-m)*k
-    b = [f'<rect x="{x0}" y="{yy(place+near):.1f}" width="{dx*(n1-n0+1.4):.1f}" height="{2*near*k:.1f}" fill="{GREEN}" opacity=".2"/>', line(x0, yy(place), x0+dx*(n1-n0+1.4), yy(place), GREEN, 2, 'stroke-dasharray="7 5"')]
-    for m in range(lo, hi+1):
-        b += [line(x0-5, yy(m), x0, yy(m), INK, 1.3), text(x0-9, yy(m)+5, str(m), 14, INK, 'end')]
-    b.append(line(x0, yy(hi)-8, x0, yy(lo)+8, INK, 1.3))
-    for n in range(n0, n1+1):
-        x, a = x0+dx*(n-n0+.7), river(n)
-        inside = abs(a-place) < near
-        b += [line(x, yy(hi)-6, x, yy(lo)+6, WOOD, 1, 'opacity=".45"'), f'<circle cx="{x:.1f}" cy="{yy(a):.1f}" r="5" fill="{LAMP if inside else PAPER}" stroke="{INK if inside else RED}" stroke-width="{1.2 if inside else 2}"/>']
-        if n % 4 == 1:
-            b.append(text(x, yy(lo)+24, str(n), 13))
-    x = x0+dx*(41-n0+.2)
-    return b+[line(x, yy(hi)-10, x, yy(lo)+8, BLUE, 2.4)]
+def draw(lang, t, num):
+    # 1: the table
+    s = Sheet(700, 320)
+    s.rect(0, 0, 700, 270, '#fbf3e2')
+    s.rect(0, 270, 700, 50, '#c9a27a')
+    s.rect(268, 14, 164, 104, '#fff', '#8a5a2b', 7)
+    for k, words in enumerate(t['card']):
+        s.text(350, 48 + 24 * k, words, size=17, italic=True)
+    s.line(212, 206, 488, 206, '#7a4a2b', 10)
+    for x in (236, 464):
+        s.line(x, 210, x, 284, '#7a4a2b', 8)
+    s.path('M322 142 h26 v34 q22 4 30 14 q4 10 -4 11 h-52 z', '#5a4632', INK, 2)
+    s.path('M318 201 h58', stroke=INK, width=4)
+    s.size(322, 226, 376, 226, t['near'], 6)
+    s.add(kit.person('oliver', 170, 296, 1.25, 1, 10), kit.person(PALSEV, 540, 296, 1.3, -1, 25))
+    pipe(s, 527, 296 - 1.3 * 103, -1)
+    s.rect(554, 48, 116, 36, '#fff', INK, 1.5, 10)
+    s.text(612, 72, t['said'], bold=True)
+    s.line(576, 86, 560, 112, INK, 1.5)
+    for k in range(9):
+        s.path(f'M{34 + k % 2 * 3} {262 - 9 * k} h70 l-10 8 h-50 z', '#fff', INK, 1.5)
+    s.line(24, 272, 116, 272, '#7a4a2b', 7)
+    s.text(70, 306, t['plates'], size=15)
+    s.save('01', lang, t['t1'])
+
+    # 2: the band
+    s = Sheet(700, 360)
+    p = s.plane(56, 316, 38, (0, 14), (0, 40), step=10, unit_y=6.6, names=('', t['metres']), numbers=False)
+    band(s, p, 15, 25, 0, 14)
+    for v in (0, 10, 20, 30, 40):
+        s.text(46, p(0, v)[1] + 5, str(v), GREY, at='end', size=14)
+    for v in (15, 25):
+        s.text(p(14, v)[0] + 8, p(0, v)[1] + 5, str(v), at='start', size=15)
+    s.line(*p(0, 20), *p(14, 20), ORANGE, 2.5)
+    s.text(p(14, 20)[0] + 8, p(0, 20)[1] + 5, t['mark'], at='start', size=15)
+    for n in range(1, 15):
+        spot(s, *p(n, float(lamp(n))), n >= day(5))
+        s.text(p(n, 0)[0], 338, str(n), size=14)
+    s.text(p(14, 0)[0] + 20, 338, t['lamp'], at='start', size=14)
+    s.line(*p(4.5, 0), *p(4.5, 34), INK, 1.5, '4 4')
+    s.arrow(*p(4.5, 34), *p(11.5, 34), INK, 2)
+    s.text(*p(4.8, 36), t['from_'], at='start', size=15, bold=True)
+    s.save('02', lang, t['t2'])
+
+    # 3: three bands
+    s = Sheet(700, 330)
+    for k, near in enumerate((5, 2, 1)):
+        x0 = 44 + 226 * k
+        s.text(x0 + 92, 24, f"{t['how']} {near} {t['metres'] if near > 1 or lang == 'vi' else 'metre'}", size=16)
+        s.text(x0 + 6, 58, t['metres'], GREY, at='start', size=14)
+        p = s.plane(x0, 508, 6.2, (0, 30), (12, 28), unit_y=16, grid=False, numbers=False)
+        s.line(x0, 296, x0 + 190, 296, GREY, 1.5)
+        s.rect(x0 - 40, 297, 226, 34, '#fff')
+        band(s, p, 20 - near, 20 + near, 0, 30)
+        s.line(*p(0, 20), *p(30, 20), ORANGE, 2.5)
+        s.text(x0 - 6, p(0, 20)[1] + 5, '20', GREY, at='end', size=14)
+        first = day(near)
+        for n in range(1, 31):
+            if lamp(n) <= 28:
+                x, y = p(n, float(lamp(n)))
+                s.dot(x, y, INK if n >= first else '#b5b5b5', 6 if n == first else 3.6)
+        s.line(*p(first, 14), *p(first, 20 + near + 1.2), INK, 1.5, '4 4')
+        s.text(p(first, 0)[0], 318, f"{t['day']} {first}", bold=True)
+    s.save('03', lang, t['t3'])
+
+    # 4: right and wrong days
+    s = Sheet(700, 236)
+    days = (47, 48, 49, 50, 51, 52, None, 1000000)
+    x = 12
+    for n in days:
+        w = 112 if n and n > 99 else 40 if n is None else 74
+        if n is None:
+            s.text(x + 18, 122, '...', bold=True, size=20)
+        else:
+            right = n >= 49
+            s.cell(x, 92, w - 6, 46, num(n) if n < 100 else ('1,000,000' if lang == 'en' else '1\u2009000\u2009000'), BLUE if right else GREY, .22 if right else .15, bold=right)
+            s.text(x + w / 2 - 3, 160, t['yes'] if right else t['no'], size=15)
+            if n < 100:
+                s.text(x + w / 2 - 3, 184, num(float(50 / (n + 2)), 2), size=14)
+        if n in (49, 51, 1000000):
+            words = t['first'] if n == 49 else t['lazy'] if n == 51 else t['lady']
+            top = 24 if n == 49 else 52
+            s.text(x + w / 2 - 3, top, words, bold=True, size=15)
+            s.arrow(x + w / 2 - 3, top + 8, x + w / 2 - 3, 88, INK, 2)
+        x += w
+    s.text(12, 214, t['far'] + (' (metres), it must be less than 1' if lang == 'en' else ' bao nhiêu mét, phải nhỏ hơn 1'), at='start', size=14)
+    assert float(30 - crooked(49)) < 1 <= float(30 - crooked(48))
+    s.save('04', lang, t['t4'])
+
+    # 5: the jumping row
+    s = Sheet(700, 320)
+    for k, (place, near, words) in enumerate(((28, 1, t['band28']), (20, 8, t['band20']))):
+        x0 = 44 + 350 * k
+        s.text(x0 + 140, 24, words, bold=True)
+        p = s.plane(x0, 280, 32, (0, 8), (0, 30), step=10, unit_y=7, names=('', ''), numbers=False)
+        band(s, p, place - near, place + near, 0, 8)
+        s.line(*p(0, place), *p(8, place), ORANGE, 2.5)
+        for v in (12, 20, 28):
+            s.text(x0 - 8, p(0, v)[1] + 5, str(v), GREY, at='end', size=14)
+        for n in range(1, 9):
+            spot(s, *p(n, jump(n)), abs(jump(n) - place) < near)
+            s.text(p(n, 0)[0], 301, str(n), size=14)
+        s.text(x0 + 140, 318, t['lamp'], size=14)
+    s.text(394 + 140, 280 - 7 * 14.2, t['edge'], size=14)
+    s.save('05', lang, t['t5'])
+
+    # 6: the back of the card
+    s = Sheet(700, 290)
+    for k, (n, far, half) in enumerate((('1,000', t['cm2'], t['cm1']), ('1,000,000', t['mm2'], t['mm1']))):
+        y = 84 + 140 * k
+        n = n if lang == 'en' else n.replace('1,000,000', '1\u2009000\u2009000').replace('1,000', '1000')
+        s.text(20, y + 5, f"{t['day']} {n}", at='start', bold=True)
+        s.rect(200, y - 24, 210, 48, ORANGE, opacity=.18)
+        s.line(200, y, 670, y, INK, 2)
+        s.line(200, y - 30, 200, y + 30, ORANGE, 4)
+        s.text(200, y - 40, t['mark'], size=15)
+        s.dot(620, y, '#f6c945', 14)
+        s.dot(620, y, ORANGE, 8)
+        s.text(620, y - 24, t['hang'], size=15)
+        s.size(202, y + 40, 409, y + 40, half, 4)
+        s.text(515, y - 24, far, bold=True)
+        s.arrow(490, y - 10, 206, y - 10, GREY, 1.5, head=8)
+        s.arrow(490, y - 10, 604, y - 10, GREY, 1.5, head=8)
+    s.save('06', lang, t['t6'])
+
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('07', lang, t['t7'])
 
 
-# 2: half a metre round twenty, and half a metre round nineteen
-W, H = 620, 270
-body = band(44, 20, .5, 18, 21, 33, 53, 12, 66, 26)+band(354, 19, .5, 18, 21, 33, 53, 12, 66, 26)
-save('2-bets.svg', W, H, body, 'The lamps from rope 41 on lie inside the strip round twenty and outside the strip round nineteen')
-
-# 3: each nearness has its rope
-W, H = 620, 250
-body = []
-for i, (near, n) in enumerate(((1, 21), (.5, 41), (.1, 201))):
-    x0, mid = 30+200*i, 112
-    body += [f'<rect x="{x0}" y="{mid-34}" width="160" height="68" fill="{GREEN}" opacity=".2"/>', line(x0, mid, x0+160, mid, GREEN, 2, 'stroke-dasharray="7 5"')]
-    for j in range(-6, 14):
-        a = river(n+j*max(1, n//20 | 1))-20
-        yy = mid-a/near*34
-        good = abs(a) < near
-        x = x0+8*(j+6)+4
-        body.append(f'<circle cx="{x}" cy="{yy:.1f}" r="4.4" fill="{LAMP if good else PAPER}" stroke="{INK if good else RED}" stroke-width="1.3"/>')
-    x = x0+8*6
-    body += [line(x, 40, x, 176, BLUE, 2.4), text(x, 198, str(n), 17, BLUE)]
-    body += [f'<path d="M{x0+170} {mid-33} v66 M{x0+166} {mid-28} l4 -6 l4 6 M{x0+166} {mid+28} l4 6 l4 -6" fill="none" stroke="{INK}" stroke-width="1.4"/>', text(x0+118, 30, '±'+{1: '1', .5: '1/2', .1: '1/10'}[near]+' m', 16, GREEN)]
-save('3-ropes.svg', W, H-34, body, 'Three strips of different width, each with its own first rope: 21, 41 and 201')
-
-# the play on paper
-W, H = 620, 220
-body = [f'<rect x="150" y="70" width="320" height="70" fill="{GREEN}" opacity=".2"/>', line(150, 105, 470, 105, GREEN, 2, 'stroke-dasharray="7 5"')]
-for i in range(1, 16):
-    a = (1 if i % 2 else -1)*230/(i+2)
-    x, y = 150+20.5*i, 105-a
-    good = abs(a) < 35
-    body += [line(x, 20, x, 190, WOOD, 1, 'opacity=".45"'), f'<circle cx="{x}" cy="{y:.1f}" r="5.5" fill="{LAMP if good else PAPER}" stroke="{INK if good else RED}" stroke-width="1.4"/>']
-body += [line(150+20.5*4.5, 14, 150+20.5*4.5, 196, BLUE, 2.6), text(154, 99, '20', 15, GREEN, 'start')]
-body += [person('oliver', 84, 205, 1.2, 1, 30), person('alice', 548, 205, 1.2, -1, 30), text(84, 40, 'ε ?', 24, RED), text(548, 40, 'N !', 24, BLUE)]
-save('play-still.svg', W, H, body, 'Oliver asks how near, and Alice answers with the number of a rope')
+assert PALE and SAND
+both(draw, TEXT)

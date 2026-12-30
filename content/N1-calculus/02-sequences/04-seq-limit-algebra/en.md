@@ -1,228 +1,197 @@
 ---
 title: Two Boats on One Rope
+form: 2
+quote: "A sock knows only two states. I have spent my life between them."
+by: "The landlady, with a clothes peg in her mouth"
 ---
 
-::: sofar
-**The story so far.** The mail boat has to be at the locks on Saturday at dusk, and there is still fog. In the night Oliver has shown two sailors that one boat cannot come to rest in two places. In the morning Palsev has found that the boat is too heavy. Behind the next bend there is a shallow reach of four kilometres. So an old stone barge without a mast and without a wheel has to take half of the mail.
+The landlady had tied the rope between the masts in the morning, and by noon there were twenty-three socks on it. They belonged to the two brass bands. Why the number was odd is a question that no harbour master could answer.
+
+The rope went from the mail boat to a second boat, which had taken half of the letters. Both boats still moved a little along the quay, each evening less than before. And here was the trouble. If the masts came too near to each other, the rope hung too low and the socks went into the river. If they moved too far apart, the rope would break, and then all the socks would go into the river.
+
+"I don't care where the boats are," said the landlady. "I want to know what the rope does."
+
+A rope always hangs a little, so it is slightly longer than the way from mast to mast. For the socks only this way counts. When this tale says "the rope", it means the **distance between the two masts**.
+
+![Figure 1. The washing line hangs between two boats. We measure the distance from one mast to the other.](figs/01-en.svg)
+
+The evenings are counted from the day of the rope. Palsev had written down both boats, in metres along the quay:
+
+$$a_n=14+\frac2n,\qquad b_n=26-\frac3n.$$
+
+| Evening | 1 | 2 | 5 | 10 | 100 |
+|---|---|---|---|---|---|
+| Mail boat | 16 | 15 | 14.4 | 14.2 | 14.02 |
+| Second boat | 23 | 24.5 | 25.4 | 25.7 | 25.97 |
+| Rope | 7 | 9.5 | 11 | 11.5 | 11.95 |
+
+The mail boat goes to 14, and the second boat goes to 26. The rope seems to go to $26-14=12$. The table shows five evenings. The landlady asked about all of them.
+
+## Half for each boat
+
+She was ready to play the bet of the inn. A rope of 12 metres may miss its length by 10 centimetres, no more. From which evening on is that certain?
+
+Alice did not calculate the rope. She went to each boat and asked for half: "Can you stay within 5 centimetres of your place?" Both boats have a limit, so both must answer. The mail boat misses its place by $\frac2n$, and this is less than 0.05 metres from evening 41 on. The second boat misses its place by $\frac3n$, and this is less than 0.05 from evening 61 on. In the last tale we learned to use the later of two days. From evening 61 on both promises hold.
+
+And then the rope is right too. In the worst case one mast is almost 5 centimetres off to one side, and the other is almost 5 centimetres off to the other side. Together this is still less than 10.
+
+![Figure 2. The two boats and the rope between them. When both masts are in their narrow bands, the length of the rope is almost fixed.](figs/02-en.svg)
+
+If the landlady wants 1 centimetre, each boat gets half a centimetre. If she names $\varepsilon$, each gets $\frac\varepsilon2$. Each boat has an answer to every number, so it has one to this number as well.
+
+![Figure 3. The allowed error is shared: half for each boat. From the later of the two days on, the rope holds what it promised.](figs/03-en.svg)
+
+If one calculates the rope itself, its error is $\frac5n$, and evening 51 is early enough. So Alice's way does not find the earliest evening. But it used only one thing, that each boat has a limit, and the special formulas do not matter. So it is true for all pairs of boats, and we never have to do it again:
+
+$$\lim(b_n-a_n)=\lim b_n-\lim a_n,\qquad\lim(a_n+b_n)=\lim a_n+\lim b_n.$$
+
+With three boats, each gets a third. Only the number of boats must be fixed. If there is one boat on day 1, two on day 2, and $n$ boats on day $n$, each with an error of $\frac1n$ metres, then each error goes to 0, and all together are $n\cdot\frac1n=1$ metre, every day.
+
+::: {.verse}
+**The Washing Line**
+
+| "Ten centimetres," said the socks,
+| "Is how much slack a line may get."
+| One boat lay east, one by the docks,
+| And not a single sock was wet.
+|
+| "Then five for you, and five for me."
+| They kept their shares, and since that night
+| The socks hang dry, all twenty-three,
+| And some of them are nearly white.
 :::
 
-"Forty-one is an odd number," said the long sailor.
+## The tarpaulin
 
-"That's not my fault," said the short sailor.
+Letters like water as little as socks do, so a tarpaulin was stretched over the mail on the second boat. It was a rectangle, and it was held by poles that were still being moved. In the end it would be 2 metres wide and 1.5 metres long, which makes 3 square metres. Today it was still too large, 2.3 metres wide and 1.7 metres long. In the pictures the width goes from left to right and the length from bottom to top.
 
-They had been standing before the sacks since six o'clock. Twenty sacks lay on the left and twenty lay on the right, and one lay in the middle, and neither of them wanted to have it on his side. In the end Palsev took the sack under her arm, carried it into the mail boat and sat down on it. So the mail boat had twenty-one, the barge had twenty, and it was Thursday.
+Oliver worked out the error in his head. The width was wrong by 0.3 and the length by 0.2, so the area was wrong by $0.3\cdot0.2=0.06$ square metres. This was almost nothing. Then he multiplied $2.3\cdot1.7=3.91$. The area was wrong by 0.91.
 
-The two sailors went into the barge with their poles. That left nobody who could push the mail boat, so Palsev lit the small steam engine in her. She did not like to do it. It ate coal and it never laughed at anything. Oliver went with the sailors, because somebody had to call out the ropes. Alice and the professor stayed with Palsev. Euclid looked at the plank between the two boats for a long time, and then he chose the boat with the stove.
+Where does so much area come from? One has to draw it. The tarpaulin of today sticks out over the one of the end by two **strips**, one at the top and one at the side.
 
-On the shallow reach the ropes were counted from one again, for the lamps on it were different. On each rope there hung *two*. The river had dug two furrows into the sand, and between the furrows lay a long bank, just under the water. The left furrow was for the mail boat, and the right one was for the barge.
+![Figure 4. The tarpaulin of today and the one of the end. The error is two long strips. The corner alone is only 0.06.](figs/04-en.svg)
 
-"I want a rope between us," said Palsev. "Seven metres, from my rail to yours, and five lanterns on it. Then I see the bank, and I see you. But the lanterns are glass. If we get farther apart than seven metres, the rope breaks. If we get nearer than five, it hangs down and they go swimming."
+Strip 1, at the top, has the width 2.3 and the length 0.2. Strip 2, at the side, has the width 0.3 and the length 1.5. Now give the numbers letters. The width of today is $a_n=2.3$, and in the end it is $a=2$. The length of today is $b_n=1.7$, and in the end it is $b=1.5$. Then
 
-"So six," said Oliver.
+$$a_nb_n-ab=a_n(b_n-b)+b(a_n-a),$$
 
-"Six is what I'd like. One metre more or less, I can live with that. *From which rope on can I hang them up?*"
+$$3.91-3=2.3\cdot0.2+1.5\cdot0.3=0.46+0.45=0.91.$$
 
-## Half for you and half for you
+Now the poles are moved, so that $a_n$ goes to $a$ and $b_n$ goes to $b$. Do both strips disappear? Strip 2 has the fixed length $b$, and its width shrinks to 0, so it does. Strip 1 is more delicate. Its length shrinks to 0, but its width $a_n$ changes from day to day. Could the width grow so fast that the strip never gets smaller?
 
-Oliver called out the marks, and Alice wrote them down. The mail boat stood at mark 4 at the first rope, and then at 10, at 6.67 and at 9. The barge stood at 20, at 11, at 16 and at 12.5.
+Here the carpet from the last tale helps. A sequence with a limit is bounded, so $a_n$ stays below some fixed number for ever, for example below 5 metres. Then the area of strip 1 is at most 5 times its length. Whoever wants an area below 0.01 waits until the length is below $\frac{0.01}{5}=0.002$, and that day comes, because the length goes to 0. So the area of today goes to the area of the end:
 
-| Rope | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|
-| Mail boat | 4 | 10 | 6.67 | 9 | 7.2 | 8.67 |
-| Barge | 20 | 11 | 16 | 12.5 | 15.2 | 13 |
-| Between them | 16 | 1 | 9.33 | 3.5 | 8 | 4.33 |
+$$\lim(a_nb_n)=\lim a_n\cdot\lim b_n.$$
 
-At the second rope there was one metre between them, and the two sailors held the mail boat off with their feet. At the third rope they had to shout.
+Without the carpet it goes wrong. Take a strip that is $n$ metres long and $\frac1n$ metres wide. It gets as thin as you like, and yet its area is 1 on each day.
 
-"This will never work!" shouted Oliver. "Yours swings, and ours swings, and always the other way! *One* boat that can't stand still would be bad enough. The rope has got both of them. It has all your mistakes and all of ours!"
+![Figure 5. Strips that get thinner and longer. The width goes to 0, the length has no bound, and the area stays 1.](figs/05-en.svg)
 
-He was right about that. The mail boat goes to 8, and at rope $n$ she is still wrong by 4 divided by $n$. The barge goes to 14, and she is wrong by 6 divided by $n$. When the one goes to the left, the other goes to the right. Each boat comes to rest. Does the piece between them come to rest too, or do two small mistakes add up to a big one again and again? What do you think?
+## Dividing the soup
 
-Alice was looking at the rope. It lay in a coil on the deck, and the five lanterns stood round it.
+At lunch there were 12 litres of soup. The ladle holds $b_n$ litres, because the cook was still hammering at it. With a ladle of half a litre there are $\frac{12}{0.5}=24$ portions. If the ladle holds a bit less than that, 0.4, there are 30 portions.
 
-"How near does it have to be?" she asked. "One metre, Palsev said. For the rope." She was speaking more to herself. "The rope can't do anything about it. It only hangs there. So I must ask *you*. And if I ask each of you for one metre, that may make two." She put her hands to her mouth. "OLIVER! HALF A METRE! FROM WHICH ROPE ON ARE YOU ALWAYS NEARER THAN HALF A METRE TO FOURTEEN?"
+But if the ladle shrinks towards nothing, the number of portions runs away. With 0.01 litres there are 1,200 of them, and each guest gets a wet spoon.
 
-It took a while. One could hear three people do a division in the fog.
+![Figure 6. How many portions 12 litres make. Near 0.5 litres the curve is calm. Near 0 it runs out of the picture.](figs/06-en.svg)
 
-"FROM THIRTEEN ON!"
+The result of a division is called a **quotient**, and the number below the line is the **denominator**. For a quotient there is a condition: the limit of the denominator must **not be 0**. If $b_n$ goes to 0.5, then from some day on it is nearer to 0.5 than 0.25, and so it is above 0.25. From that day on the ladle keeps away from 0.
 
-"We're nearer than half a metre to eight from rope 9 on," said Alice. "Then we wait for the later one. From rope 13 on each of you is wrong by less than half a metre. You may both go in the worst direction as far as you like. Half and half is one. It can't be more."
+Then a small error of the ladle makes only a small error in $\frac1{b_n}$, because
 
-Palsev looked at her from the side. Then she took the matches out of her oilskin.
+$$\frac1{b_n}-\frac1{0.5}=\frac{0.5-b_n}{0.5\,b_n},$$
 
-At rope 13 they hung up the lanterns. The rope swayed a little, and then a little less. Five yellow spots stood in a row over the sandbank.
+and the denominator on the right stays above $0.5\cdot0.25=0.125$. So the error of $\frac1{b_n}$ is at most 8 times the error of the ladle, and it goes to 0 too. To divide by $b_n$ is to multiply by $\frac1{b_n}$, and products we can do already. This gives
 
-![Figure 1. The shallow reach. The rope with the five lanterns hangs between the two boats, and under it lies the sand.](figs/1-rope.svg)
+$$\lim\frac{a_n}{b_n}=\frac{\lim a_n}{\lim b_n},\qquad\text{if }\lim b_n\ne0.$$
 
-"Eleven would have been enough," came a voice out of the fog. Oliver had gone on with his sum. "We weren't both at our worst yet. At eleven it was already less than a metre."
+## What one gets for it
 
-"Did you ask me for the first one?" called Alice.
+With these rules one seldom needs the bet itself. Palsev had a row in her papers that looked bad:
 
-For a moment it was quiet on the barge.
+$$c_n=\frac{3n^2+n}{n^2+5}.$$
 
-"Half a metre," called Oliver. "For the rope."
+Top and bottom both grow above every bound, so the rule for quotients cannot be used like this. Palsev divides both by $n^2$, which does not change the fraction:
 
-"Then a quarter for you and a quarter for us. Seventeen and twenty-five. So from twenty-five on."
+$$c_n=\frac{3+\frac1n}{1+\frac5{n^2}}.$$
 
-"A poppy seed!"
+Now everything has a limit. The fraction $\frac1n$ goes to 0. So does $\frac5{n^2}=5\cdot\frac1n\cdot\frac1n$, by the rule for products. So the top goes to 3, the bottom goes to 1, and 1 is not 0. The row goes to $\frac31=3$.
 
-"Half a poppy seed for you," called Alice, "and half a poppy seed for us."
+| $n$ | 1 | 10 | 100 | 1,000 |
+|---|---|---|---|---|
+| $c_n$, rounded | 0.67 | 2.952 | 3.0085 | 3.001 |
 
-He put his hand into his pocket and felt for the small envelope. Half a poppy seed. He had not thought that one could divide *that* too. But of course one could divide it, for it was only a number.
+There was no $\varepsilon$ in this and no $N$. We used them once, to prove the rules, and that is enough.
 
-![Figure 2. Above, the mail boat and the barge at the ropes 1 to 24. Below, the piece between them. Each boat gets a strip of half a metre on both sides, and the rope gets a strip of one metre. From rope 13 on everything is inside.](figs/2-halves.svg)
+## The rules read in one direction
 
-## A corner the size of a notebook
+In the next week a steamer came by each evening, and both boats swung in its wake. The mail boat jumped between 12 and 16, and the second boat between 24 and 28, in the same rhythm. Oliver looked at the rope. It was 12 metres each time.
 
-At rope 30 it began to snow, and the snow hissed on the lanterns.
+![Figure 7. Both boats jump, and the rope is 12 metres long each time. The rope has a limit, and the boats have none.](figs/07-en.svg)
 
-"The tarpaulin," said Palsev.
+So a rope at rest does not prove that the boats are at rest. The rule says: **if** both parts have a limit, the whole has one. It does not say anything about the other direction. Before one writes $\lim a_n+\lim b_n$, one must know that both limits exist. If they do not, this sum has no meaning.
 
-It was laced between the two boats like a roof. One side of it was the piece between the boats, which was going to six metres. The other side ran along the rails, and there the short sailor pulled at the cord, a little less each time. That side was going to four metres. So in the end twenty-four square metres of cloth would be needed. The rest had to be folded away, or the snow would lie in it.
+## The road so far
 
-At rope 33 one side was 6.3 metres and the other side was 4.2.
+![Figure 8. From half an error to the rules for calculating with limits.](figs/08-en.svg)
 
-"How much too much is that?" asked Palsev.
+If each boat comes to rest, the rope does too, because the allowed error can be shared. Products work as well, because a sequence with a limit cannot run away. Quotients work when the denominator does not go to 0.
 
-"Almost nothing," said Oliver, who had come across the plank for some soup. "One side is wrong by 0.3 and the other one by 0.2. We have to multiply. That's 0.06." He showed it with his hands. It was a corner about as large as his school notebook.
-
-The short sailor folded a corner about as large as a school notebook. It did not help. A heap of snow slid out of the middle and into the soup.
-
-Alice pulled the cloth tight at four metres. On that side a strip was left over, a hand wide, but it was as long as *the whole roof*. Then she pulled the other side to six metres. There was a strip left over there too.
-
-"It isn't one corner," she said. "It's two strips. The corner is only the place where they lie on top of each other."
-
-They measured. The one strip was 6.3 by 0.2, and the other one was 4 by 0.3. Together that made 2.46 square metres, and that is a good deal of snow.
-
-"And now?" asked Oliver. "Does it ever fit?"
-
-"The strips don't get longer," said Alice slowly. "That's the good thing. One is as long as the rope at most, and the rope is seven. They only get thinner." She looked at her brother. "It's your straw from yesterday. A long strip with *no* width is nothing."
-
-Oliver found that this was his straw only in part, since she had measured it. But he folded the strips himself, first the one and then the other, and this time the soup stayed soup.
-
-![Figure 3. The tarpaulin from above. The piece that is needed is 6 by 4. What is left over is not a small corner but two strips, and the corner belongs to one of them. The strips are drawn wider than they are.](figs/3-cloth.svg)
-
-## A very quiet rope
-
-After rope 300 Oliver had nothing to do any more. The marks no longer mattered to anybody, since one could look at the lanterns. They hung there as if they were in a sitting room. Not one of them moved. He wrote *all quiet* into the notebook, and then he wrote it again.
-
-"Is it usual," asked the professor behind him, "that the tea walks?"
-
-He had put his cup down on the lid of the stove. It slid to the left. It waited there politely. Then it slid to the right.
-
-Oliver looked at the lanterns. Quiet. He looked at the cup. He looked over the rail, where he had not looked for an hour, and there was the mark on the next rope: 10. At the one before they had been at 6. Six, ten, six, ten. "BARGE!" he shouted. "WHERE ARE YOU?"
-
-"SIXTEEN!" the long sailor shouted back. "BEFORE THAT TWELVE! WE THOUGHT YOU KNEW!"
-
-Twelve less six is six. Sixteen less ten is six. The furrows were no longer quiet at all. They were swinging from one side to the other, and never less, but they were doing it *together*. The rope noticed nothing of it.
-
-Then the keel noticed it. There was a long, soft, ugly noise, and everything that was not tied down went to the front. The mail boat sat on the sand.
-
-It took an hour to get her off. The long sailor pushed, and the short sailor said where. Nobody had been hurt. Only the big lamp at the mast had a crack in its glass from top to bottom. Palsev looked at it for quite a long time and said nothing about it.
-
-"I wrote *all quiet*," said Oliver.
-
-"So it was," said Palsev. "You asked the rope how the *rope* was." She pulled the hat down on her forehead. "Next time ask the boats."
-
-::: {.play #half-each}
-![](figs/play-still.svg)
-
-**Share out the nearness.** The rope needs a nearness, and you share it out between the two boats. The play shows from which rope on each of them can promise her share, and the later one counts. Is half and half the best? There are three pairs of boats. In one of them the rope is at rest although no boat is. On paper two people each move a coin along a ruler, and a third person looks only at the piece between the coins.
-:::
+In the evening the fog came down. It was so thick that Oliver could not see his own spoon, which he had just washed. Somewhere out there the mail boat went up the channel without a light, between two others. The rules of this tale need the limit of each part, and nobody could say anything about a boat that nobody saw. Or could one?
 
 ## The mathematical secret
 
-If $a_n\to a$ and $b_n\to b$, then one can calculate with the limits as with the terms:
+> Let $a_n\to a$ and $b_n\to b$, and let $c$ be a fixed number. Then
+>
+> $$a_n+b_n\to a+b,\qquad a_n-b_n\to a-b,$$
+>
+> $$c\,a_n\to c\,a,\qquad a_nb_n\to ab,$$
+>
+> $$\frac{a_n}{b_n}\to\frac ab,\qquad\text{if }b\ne0\text{ and }b_n\ne0\text{ for all }n.$$
 
-$$a_n+b_n\to a+b,\qquad a_n-b_n\to a-b,\qquad a_nb_n\to ab,\qquad \frac{a_n}{b_n}\to\frac ab .$$
+The rule for $c\,a_n$ is the rule for products with one side that never changes. The words "$b_n\ne0$ for all $n$" are there because each quotient must make sense. If $b\ne0$, only finitely many $b_n$ can be 0, as with the ladle. One leaves these out, and the limit does not change.
 
-The last one holds only if $b\ne0$ and no $b_n$ is 0.
+How to read the signs: $a_n\to a$ is the same as $\lim a_n=a$. The letter $a$ without a number below it is the limit, a fixed number. The sign $\ne$ is read "is not equal to".
 
-The proof for the sum is what Alice shouted across the water. Somebody names $\varepsilon$ for the sum. We ask each row for $\frac{\varepsilon}{2}$ and get two indices $N_1$ and $N_2$. From the later one on,
+**Proof for the sum.** Let $\varepsilon>0$. From some $N_1$ on, $|a_n-a|<\frac\varepsilon2$. From some $N_2$ on, $|b_n-b|<\frac\varepsilon2$. From the larger of the two on,
 
 $$|(a_n+b_n)-(a+b)|\le|a_n-a|+|b_n-b|<\frac\varepsilon2+\frac\varepsilon2=\varepsilon.$$
 
-The proof for the product is the tarpaulin:
+**Proof for the product.** The sequence $(a_n)$ is bounded, so $|a_n|\le B$ for some $B>0$. The two strips give
 
-$$a_nb_n-ab=a_n(b_n-b)+b(a_n-a).$$
+$$|a_nb_n-ab|\le B\,|b_n-b|+|b|\,|a_n-a|.$$
 
-There are two strips. The width of each goes to 0. The length of the second one is fixed. The length of the first one changes, but it has a bound, because each convergent sequence is bounded. This is what the straw of the last tale is good for.
+From some day on $|b_n-b|<\frac{\varepsilon}{2B}$ and $|a_n-a|<\frac{\varepsilon}{2|b|+1}$. Then each strip is less than $\frac\varepsilon2$. The $1$ below the line is only there because $b$ may be 0, and nobody can divide by 0.
 
-For the quotient one needs that $b_n$ does not come near to 0. If $b\neq0$, then from some index on $b_n$ stays farther from 0 than half of $|b|$, and so $\frac1{b_n}$ cannot grow beyond a bound. If $b=0$, then nothing is promised.
+**The quotient.** It is enough to look at $\frac1{b_n}$, because $\frac{a_n}{b_n}=a_n\cdot\frac1{b_n}$. From some day on $|b_n|>\frac{|b|}2$, and then
 
-> All these rules begin with "if both have a limit".
+$$\left|\frac1{b_n}-\frac1b\right|=\frac{|b_n-b|}{|b_n|\,|b|}\le\frac{2}{|b|^2}\,|b_n-b|.$$
 
-One cannot read them backwards. The rope was at rest, and the two boats were not.
+The factor in front is a fixed number, so the whole goes to 0.
 
-## Puzzles
+## Alice's notebook
 
-1. Two boats stand at $a_n=5+\dfrac3n$ and $b_n=9-\dfrac2n$. Where does the piece between them go? Somebody names a tenth of a metre for it. What do you ask of each boat, and which rope do you say?
-2. Where does $\dfrac{2n^2+n}{n^2+3}$ go? The upper part does not come to rest, and the lower part does not either. What can one do before one uses the rules?
-3. Find two rows that do not come to rest, while their *product* does.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Limit of a sum or difference | Half of the error for each boat | Calculate with parts, one at a time |
+| Limit of a product | Two strips at the edge of the tarpaulin | See where the error of a product is |
+| The carpet in the product | A strip of length $n$ and width $\frac1n$ | Know why both limits must exist |
+| Limit of a quotient | A ladle that must not shrink to nothing | Check the denominator first |
+| Divide by the highest power | $\frac{3+1/n}{1+5/n^2}$ | Get parts that have limits |
+| One direction only | Two boats that jump, and a quiet rope | Not to split a limit that has no parts |
 
-::: answers
-**1.** It goes to $9-5=4$. Ask each boat for a twentieth. The first one promises it from rope 61 on and the second one from rope 41 on, so say 61. In truth 51 would be enough. **2.** Divide above and below by $n^2$. Then it says $\dfrac{2+\frac1n}{1+\frac3{n^2}}$, and now both parts have a limit, 2 above and 1 below. So it goes to 2. For $n=10$ it is about 2.039, and for $n=100$ about 2.009. **3.** For example 2, $\frac12$, 2, $\frac12$ and so on, and $\frac12$, 2, $\frac12$, 2 and so on. The product is always 1. The two swing together, as the furrows did.
+## Think about it
+
+1. The rope goes to 12 and the mail boat goes to 14. Must the second boat have a limit?
+2. Where does $\frac{5n+1}{n^2}$ go? And what can one say about $\frac{n^2}{5n+1}$ with the test of the last tale?
+3. Oliver splits $n\cdot\frac1n$ into "the limit of $n$ times 0, so 0". What is wrong?
+
+::: {.answers}
+**Answers.** 1. Yes. The second boat is the mail boat plus the rope, $b_n=a_n+(b_n-a_n)$. Both parts have a limit, so the sum has one: $14+12=26$. 2. Divide by $n^2$: $\frac{5/n+1/n^2}{1}\to\frac01=0$. The other fraction is not bounded: since $5n+1\le6n$, it is at least $\frac n6$. So it has no limit. 3. The sequence $n$ has no limit, so the rule for products cannot be used. The true answer is 1, because each term is 1.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No river digs two furrows which swing exactly together, and no furrow follows the rule "4 divided by $n$". A rope of seven metres between two boats also pulls at them, so that they would not swing freely. We have let it hang there as if it weighed nothing. And a roof that is laced to two swinging boats is not a rectangle. In the calculation it is one, and there the two strips are exact.
+**A rich relative and a prize.** Simon Lhuilier was born in Geneva in 1750. A relative offered to leave him a large fortune if he would follow a career in the church. He refused, because he wanted to do mathematics. Later he was a tutor in Poland. In 1784 the Academy in Berlin asked for a clear theory of the infinite in mathematics, and Lhuilier won the prize. His essay was printed in 1786. In it one finds, on page 31, the sign "lim." with a full stop behind it.
 
-## On the landing
-
-The reach ended at rope 400, and behind it the water was deep and black again. They tied up at a pair of posts. The snow had stopped, and the two sailors taught Alice a song about people who work together.
-
-::: verse
-| When two boats carry one long rope
-| and each is free to sway,
-| ask each for half of what you hope,
-| and wait the longer day.
-| But if the rope hangs still tonight,
-| don't call the boats at rest.
-| They both may step from left to right
-| like dancers, breast to breast.
-:::
-
-After that they quarrelled about who should steer the barge the next day, now that there would be something to steer. They quarrelled until the soup was cold. Then Palsev untied the small rowing boat that had been hanging behind the mail boat all the time, and she put the short sailor into it, with six sacks and a lantern.
-
-"One on my left, one on my right," she said. "Side by side, all three of us. Then nobody can get lost."
-
-"And who's in the middle?" asked Alice.
-
-"The one with the heaviest sacks and the best lamp." Palsev looked up at the mast, where the crack ran through the light like a hair. She did not go on.
-
-It was quiet. When one held one's breath, one could hear something far in front of them that was not quiet. It sounded like a street, or like very many people who all say *sh*.
-
-"What's that?" whispered Oliver.
-
-"The weir," said Palsev. "Before that there's a beam across the river, so that nobody drifts into it. It has a gap, and the gap is four metres wide." She sat down on the forty-first sack. "We have to hit it."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The tutor who wrote "lim"**
-
-Simon Lhuilier came from Geneva, and for eleven years he was a tutor in the palace of a Polish prince at Pulawy. In 1784 the academy of Berlin offered a prize. It wanted a sound basis for the new calculus, a good theory of the infinite in mathematics. Lhuilier sent in an essay that was built on limits. He won, and in 1786 it was printed in Berlin. In it stand the first theorems on limits that look like the ones of today. In it one also finds the sign that we still write: "lim". He had practised before. There was already a section on limits in his Polish schoolbook of 1780.
-
-*Source: "Simon Antoine Jean Lhuilier", MacTutor History of Mathematics, University of St Andrews.*
-:::
-
-::: card
-**At work today · Two boats, one net**
-
-Some fishing nets are pulled by two vessels, one on each side. It is called pair trawling. How wide the net is open depends on the distance between the two. So the skippers must watch this distance, and not only their own course. They read it from the radar, or they have a line between the two boats. Modern vessels have electronic systems for it. The nets can be very large, up to 240 metres wide. For the net it does not matter where the two vessels are. It matters how far they are apart.
-
-*Source: Seafish, Fishing Gear Database, "Pelagic Pair Trawl", seafish.org.*
-:::
-
-::: links
-**Next tale:** 2.5, *The Boat between Two Boats*. The lamp goes out, and Oliver has to open a gap for a boat that he cannot see.
-
-**Look back:** 2.3, *You Cannot Land in Two Harbours*. The straw from there holds the tarpaulin together here.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, in our ballroom two dancers have kept a distance of one step all evening. Nobody here would say that they stand still. Edmund & Sons, Ballroom Branch."*
-
-**In the Math3 Handbook:** N1, section 2.4, theorem `thm:limit-algebra`, example `ex:seq-rational-limit`, pitfall `pit:seq-algebra-needs-limits`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Simon Antoine Jean Lhuilier", and J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics Archive, University of St Andrews.*

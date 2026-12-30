@@ -1,54 +1,41 @@
-"""Every number of N1 2.2 that a reader can check. The lamp at rope n hangs at 20 plus or minus 20/n metres."""
+"""The numbers of tale 2.2. Places and distances are in metres."""
 from fractions import Fraction as F
+from math import floor
+
+PLACE = 20
+THINGS = (('metres', F(5)), ('boot', F(3, 10)), ('spoon', F(4, 100)), ('hair', F(1, 10000)))
 
 
-def river(n):
-    """The main river."""
-    return 20 - F(20, n) * (-1) ** n
+def lamp(n):
+    return 20 + F(20, n)
 
 
-def first(rule, place, near, last=5000):
-    """The first rope from which on all lamps up to the last rope are nearer to the place than near, or None."""
-    n = last
-    while n and abs(rule(n) - place) < near:
-        n -= 1
-    return n + 1 if n < last else None
+def day(near):
+    """The first day from which 20/n is less than near: the first whole number above 20/near."""
+    return floor(20 / near) + 1
 
 
-assert abs(river(8) - 20) == F(5, 2) and abs(river(20) - 20) == 1             # rope 8 is on the sand, rope 20 scratches the paint
-assert first(river, 20, 1) == 21 and first(river, 20, F(1, 2)) == 41
-assert first(river, 20, F(1, 10)) == 201 and first(river, 20, F(1, 100)) == 2001
-hair = F(1, 10000)
-assert first(river, 20, hair, 300_000) == 200_001
-assert 20 * 1024 + 1 == 20_481 and abs(river(20_481) - 20) < F(1, 1024) <= abs(river(20_480) - 20)   # the poppy seed
-assert 32_760 // 10 == 3276 and abs(river(3276) - 20) > F(1, 1024)            # the river ends before the poppy seed
-
-assert first(river, 19, 2) == 20 and abs(river(19) - 19) > 2                  # nineteen is good enough for two metres
-assert first(river, 19, F(1, 2)) is None                                     # and not for half a metre
-assert all(abs(river(n) - 19) > F(1, 2) for n in range(41, 5000))
-assert all(river(n) != 20 for n in range(1, 5000))                           # so no rope is good for every nearness
-assert all(abs(river(n) - 20) >= abs(river(n) - 20) / 2 > 0 for n in range(1, 500))
-
-shelf = [F(1, 2 ** k) for k in range(2, 11)]                                 # nine things, each half of the one before
-assert len(shelf) == 9 and shelf[0] == F(1, 4) and shelf[-1] == F(1, 1024)
+def crooked(n):
+    return F(30 * n + 10, n + 2)
 
 
-def puzzle(n):
-    """Puzzle 1."""
-    return F(3 * n + 1, n + 2)
+def jump(n):
+    return 20 + 8 * (-1) ** n
 
 
-assert all(3 - puzzle(n) == F(5, n + 2) for n in range(1, 200))
-assert first(puzzle, 3, F(1, 100)) == 499
-assert puzzle(1) == F(4, 3) and puzzle(8) == F(5, 2)
-
-
-def west(n):
-    """Puzzle 2: the west arm, and the claim that it goes to twenty."""
-    return 20 + 10 * (-1) ** n
-
-
-assert {abs(west(n) - 20) for n in range(1, 100)} == {10}
-assert all(max(abs(10 - F(p, 4)), abs(30 - F(p, 4))) >= 10 for p in range(-200, 400))      # no place at all is nearer than ten to both
-row = [21 + F(1, n) for n in range(1, 100)]                                  # puzzle 3: nearer to 20 with each lamp, and never nearer than one
-assert all(abs(b - 20) < abs(a - 20) for a, b in zip(row, row[1:], strict=False)) and min(abs(a - 20) for a in row) > 1
+if __name__ == '__main__':
+    assert [day(near) for _, near in THINGS] == [5, 67, 501, 200001]
+    assert day(F(2)) == 11 and day(F(1)) == 21
+    for near in (F(5), F(2), F(1), F(3, 10), F(4, 100)):
+        first = day(near)
+        assert lamp(first - 1) - PLACE >= near and all(lamp(n) - PLACE < near for n in range(first, first + 500))
+    assert 547 < 200001 / 365.25 < 548
+    # the crooked row: the distance to 30 is 50/(n + 2), which is less than 50/n
+    assert [round(float(crooked(n)), 1) for n in (1, 2, 3, 8, 48)] == [13.3, 17.5, 20, 25, 29]
+    assert all(30 - crooked(n) == F(50, n + 2) < F(50, n) for n in range(1, 999))
+    assert crooked(48) == 29 and 30 - crooked(49) == F(50, 51) < 1
+    # the jumping row: no place is nearer than 8 metres to both lamps
+    assert min(max(abs(12 - F(k, 10)), abs(28 - F(k, 10))) for k in range(0, 500)) == 8
+    # the wrong side of the card
+    assert lamp(1000) - PLACE == F(2, 100) and lamp(1000000) - PLACE == F(2, 100000)
+    print('ok')
