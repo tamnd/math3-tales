@@ -7,7 +7,7 @@ Oliver had bought the doors at a sale, and nobody asked how many there were unti
 
 They were for Baire. The traveller had lost his house, and what he needed, Oliver said, was a castle where one could decide who may come in. It was to stand on the road of all real numbers from $0$ to $1$, with both ends. This road is complete with its ordinary ruler, so nobody gets lost there. The castle has no walls. It has only its doors, one behind the other, and each door lets some guests through and sends the others away. Whoever comes through all the doors is a resident.
 
-The carpenters kept one rule. Each door is an **open** set. If it lets a guest through, it also lets through everybody who stands near enough to him, on every side. How near is near enough may be different for each guest.
+The carpenters kept one rule. Each door is an **open** set. If it lets a guest through, it also lets through everybody on the road who stands near enough to him, on both sides. How near is near enough may be different for each guest.
 
 ## Many open doors and one resident
 
@@ -17,7 +17,7 @@ For the first castle, Oliver chose doors around the middle of the road. Door $n$
 
 This is odd. One guest alone is no open set, because he has no neighbours left. Each door was open, and the castle behind them is not. With five doors it could not happen. A resident has some room at each of the five, and the smallest of five rooms is a room that fits them all. A list without end need not have a smallest room. The rooms $1,\frac12,\frac13,\frac14,\ldots$ shrink to nothing.
 
-What is left behind a list of open doors is called a **$G_\delta$ set**, and one says "G delta". The word "list" matters. If Oliver could have a door for every guest he does not like, he could build each castle that he can think of: the door against the guest $x$ lets everybody through except $x$. But the firm numbers its doors, and there are more real numbers than places on a numbered list. So it is a real question which castles one can have.
+What is left behind a list of open doors is called a **$G_\delta$ set**, and one says "G delta". The word "list" matters. If Oliver could have a door for every guest he does not like, he could build each castle that he can think of: the door against the guest $x$ lets everybody through except $x$. But the firm numbers its doors, and by a theorem of Cantor there are more real numbers than places on a numbered list. So it is a real question which castles one can have.
 
 | Door $n$ lets through | Who lives in the castle |
 |---|---|
@@ -53,7 +53,7 @@ The fourth line was the one that made Baire look up. The fractions from $0$ to $
 
 ## The bill of the porters
 
-Is the castle of the irrational numbers complete? Along the ground it is not. The places $0.854$, $0.677$, $0.588$ and so on in the table below are irrational and come nearer and nearer to $\frac12$, and $\frac12$ is not at home. There is such a hole at each fraction. This was the question at the end of the last tale: can one ruler have enough lamp poles for all of them?
+Is the castle of the irrational numbers complete? Along the ground it is not. The places $0.854$, $0.677$, $0.588$ and so on in the table below are irrational and come nearer and nearer to $\frac12$, and $\frac12$ is not at home. There is such a hole at each fraction. So the last tale ended with a question: can one ruler have enough lamp poles for all these holes?
 
 For one hole, or for the edge of any open part of a complete land, the trick is the old one. Let the pole at a place be as high as $1$ divided by the distance to the nearest place outside. We call this number the toll. The new ruler takes the way along the ground, and adds the difference of the two tolls. In a Cauchy walk of this ruler the tolls stay below some number $M$, so the walk keeps a distance of at least $\frac1M$ from the outside, and it arrives inside.
 
@@ -65,7 +65,7 @@ Alice took the pencil and made two changes. No porter may write more than $1$ on
 
 $$\rho(x,y)=|x-y|+\sum_{n\ge1}\frac1{2^n}\min\left(\left|\frac1{|x-q_n|}-\frac1{|y-q_n|}\right|,\,1\right).$$
 
-The sign $\min$ takes the smaller of two numbers. Here are two walks and what they cost.
+The sign $\sum$ says that one adds up for all numbers $n$, and $\min$ takes the smaller of two numbers. Try it with the step from $0.854$ to $0.677$. The porter of $0$ finds the tolls $1.17$ and $1.48$, writes $0.31$ and gets half of it, about $0.15$. The porter of $1$ would write $3.7$, but he may only write $1$, and he gets $\frac14$. The porter of $\frac12$ would write $2.8$. He writes $1$ too and gets $\frac18$. Together with the way of $0.18$ this is about $0.71$, and all the porters behind them bring it to $0.82$. Here are two walks and what they cost.
 
 | Walk to $\frac12$: stop | way of this step | whole bill | Walk to $\sqrt{\frac12}$: stop | way of this step | whole bill |
 |---:|---:|---:|---:|---:|---:|
@@ -76,17 +76,21 @@ The sign $\min$ takes the smaller of two numbers. Here are two walks and what th
 | 0.522 | 0.022 | 0.289 | 0.718 | 0.011 | 0.131 |
 | 0.511 | 0.011 | 0.212 | 0.713 | 0.006 | 0.086 |
 
-On the left, the toll at the door against $\frac12$ is about doubled by each step, and the difference is always greater than $1$. So this porter takes his full part, $\frac18=0.125$, every time. The bill of a step never falls below $0.125$, and nobody has promised this walk an end. On the right the bill goes to $0$.
+On the left, the toll at the door against $\frac12$ is doubled by each step, and the difference is always greater than $1$. So this porter takes his full part, $\frac18=0.125$, every time. The bill of a step never falls below $0.125$, and nobody has promised this walk an end. On the right the bill goes to $0$.
 
 ![Figure 4. The bills of the two walks, step by step. On the left the door against 1/2 takes 0.125 each time. On the right it takes less and less.](figs/04-en.svg)
 
-This is the whole proof, if one says it for each walk. First, no arrival is spoiled. If a walk comes near to an irrational place along the ground, the tolls at the first ten doors, or the first thousand, settle down, and all later doors together cost next to nothing. So the bill shrinks to $0$, and the new ruler has the same open sets. Second, no false promise is left. A Cauchy walk of the new ruler arrives on the ground at some real number $x$. Look at one door only. Its part of the bill becomes as small as we like, so its tolls settle down and do not grow without a limit, and so $x$ is not the fraction at this door. One can say this of each door. So $x$ is irrational, and the walk has arrived in the castle.
+This is the whole proof, if one says it for each walk. First, no arrival is spoiled. Let a walk come near to an irrational place along the ground. All porters after door $10$ together get at most $\frac1{2^{10}}$, less than a thousandth, whatever happens. The first ten fractions are not at this place, so the ten tolls settle down, and their part of the bill shrinks to $0$. With more doors than ten one gets below any other number. So the bill shrinks to $0$, and the new ruler has the same open sets. Second, the new ruler makes no false promise. A Cauchy walk of the new ruler arrives on the ground at some real number $x$. Look at one door only. Its part of the bill becomes as small as we like, so its tolls settle down and do not grow without a limit, and so $x$ is not the fraction at this door. One can say this of each door. So $x$ is irrational, and the walk has arrived in the castle.
 
 One ruler is enough for all the holes. We never used that the holes were fractions. The same bill works behind every list of open doors in a complete land.
 
 ## A ruler that builds doors
 
-The other direction is a surprise. Suppose that a part of a land with a ruler also has a complete ruler of its own, with the same open sets. Nobody mentioned doors. We build them. Door $n$ lets a guest through if he has an open region around him, less than $\frac1n$ wide, in which any two residents are nearer to each other than $\frac1n$ with their own ruler. Every resident comes through. We also set up the belts around the part and its edge, so that only guests with residents as near as one likes are left.
+Now we start with a ruler and look for doors. Suppose that a part of a land with a ruler also has a complete ruler of its own, with the same open sets. Door $n$ lets a guest through if he has an open region around him, less than $\frac1n$ wide, in which any two residents are nearer to each other than $\frac1n$ with their own ruler. Every resident comes through.
+
+Take the road between the two hedges and its climbing ruler as an example. The guest $\frac12$ comes through door $5$, because in the region from $0.45$ to $0.55$ any two residents are nearer than $0.15$. The guest $0$ is sent away at door $1$. In each region around him, however small, there are residents whose lamps are more than a kilometre apart.
+
+A guest far away from all residents would slip through, since his region has no residents to compare. So we also set up the belts around the part and its edge. They leave only guests who have residents as near as one likes.
 
 Now let a stranger come through all the doors. Choose a resident in his region at door $1$, then one who is in his regions at doors $1$ and $2$, and so on. These residents make a Cauchy walk with their own ruler, and that ruler is complete, so the walk arrives at a resident. But it also arrives at the stranger, because the regions shrink around him. A walk has only one end. So the stranger was a resident all the time.
 
@@ -129,9 +133,9 @@ The bill was nailed to the wall that the castle does not have, and Alice wrote u
 |     And so the list goes through.
 |
 | The bill is never more than one,
-|     However long the list,
-| And no one gets into a hole
-|     By hoping it is missed.
+|     However long it gets,
+| And if you walk towards a hole,
+|     You only pile up debts.
 :::
 
 Oliver lay awake and listened for steps. Did somebody walk about in there who was not a fraction? One would have to look for him, and he would have no fraction for an address. There were so many irrational guests that no list was long enough for them. How does one find one person among so many, if nobody can write a list of all of them? For this one needs a library.
@@ -150,7 +154,7 @@ Oliver lay awake and listened for steps. Did somebody walk about in there who wa
 >
 > **Example:** the set of the irrational numbers is completely metrizable.
 
-How to read the signs: $\bigcap_n$ means all points that are in every set of the list. $d(x,F)$ is the distance from $x$ to $F$, the greatest number that is not larger than the distance to any point of $F$. $X\setminus U_n$ is what lies outside door $n$. If a door lets everybody through, it takes no toll, and one leaves out its part of the sum.
+How to read the signs: $U_1\cap U_2$ means all points that are in both sets, $\bigcap_n$ all points that are in every set of the list, and $\varnothing$ is the empty set. $d(x,F)$ is the distance from $x$ to $F$, the greatest number that is not larger than the distance to any point of $F$. $X\setminus U_n$ is what lies outside door $n$. If a door lets everybody through, it takes no toll, and one leaves out its part of the sum.
 
 If one looks at the guests who were sent away, one sees the opposite kind of set: a union of a list of closed sets, called an $F_\sigma$ set. The fractions are one, because each single point is closed. Whether they are also a $G_\delta$ set is the question over which Oliver lost his sleep, and tale 11.4 answers it.
 
@@ -181,6 +185,6 @@ If one looks at the guests who were sent away, one sees the opposite kind of set
 
 *Source: F. Hausdorff, Grundzüge der Mengenlehre, Leipzig, 1914, pages 304 to 306.*
 
-**A mathematician at the theatre.** The bill of the porters belongs to a theorem that is often called after Pavel Aleksandrov, who also spelled his name Alexandroff. He had his first important result in 1915, about sets that one gets from open sets by unions and intersections of lists, again and again. Then his teacher gave him the most famous open question about sets, and he did not solve it. He thought that he was not good enough for mathematics, left Moscow and produced plays in a theatre. Today we know that this question can be neither proved nor disproved. In 1920 he came back. So he had been sent away at a door through which nobody could go.
+**A mathematician at the theatre.** The bill of the porters belongs to a theorem that is often called after Pavel Aleksandrov, who also spelled his name Alexandroff. He had his first important result in 1915, about sets that one gets from open sets by unions and intersections of lists, again and again. Then his teacher gave him the most famous open question about sets, and he did not solve it. He thought that he was not good enough for mathematics, left Moscow and produced plays in a theatre. Today we know that this question can be neither proved nor disproved from the usual axioms of set theory. In 1920 he came back. The door that had sent him away was closed to everybody.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Pavel Sergeevich Aleksandrov", MacTutor History of Mathematics.*

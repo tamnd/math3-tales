@@ -9,24 +9,24 @@ from sums import HALF, LIST, PIECE, TO_HALF, TO_ROOT, bill, radius, share
 BAIRE = ('dealer', dict(coat='#4b6b62', hair='#4a3a2c'))
 TEXT = {
     'en': dict(
-        door='door', out='sent away at door 10', open='dashed edge: open', solid='solid edge: closed', shore='closed set F', belt=['door 1', 'door 2', 'door 4'],
+        door='door', out='sent away at door 9', open='dashed edge: open', solid='solid edge: closed', shore='closed set F', belt=['door 1', 'door 2', 'door 4'],
         ditch='ditch', toll='toll', left='walk to 1/2', right='walk to √(1/2)', part='part of the door against 1/2', rest='way and all other doors', step='step',
         guest='π − 3', away='sent away at door 8',
         boxes=[('List of doors', 'each one is open'), ('Castle', 'who comes through all'), ('Bill', 'a toll at each door'),
                ('Complete ruler', 'no false promise'), ('Small regions', 'doors from the ruler'), ('Fractions only?', 'no answer yet')],
-        titles=['Four open intervals round 1/2, each narrower than the one above. The guest 1/2 goes through all, another guest is stopped at door 10',
+        titles=['Four open intervals round 1/2, each narrower than the one above. The guest 1/2 goes through all, another guest is stopped at door 9',
                 'A pond with a solid edge and three wider belts round it with dashed edges',
                 'A meadow with a dashed edge and a ditch round it. Four stops go to the ditch, and their tolls are 1, 2, 4 and 8',
                 'Bars for the bills of five steps of two walks. On the left the part of the door against 1/2 is 0.125 each time, on the right it shrinks',
                 'Doors 2, 8 and 32 of a castle for fractions, as strips with fewer and thinner intervals. The guest pi minus 3 is stopped at door 8',
                 'Six steps: list of doors, castle, bill, complete ruler, small regions, fractions only']),
     'vi': dict(
-        door='cửa số', out='bị mời về ở cửa số 10', open='nét đứt: mép mở', solid='nét liền: mép đóng', shore='tập đóng F', belt=['cửa số 1', 'cửa số 2', 'cửa số 4'],
-        ditch='mương', toll='tiền', left='đi tới 1/2', right='đi tới √(1/2)', part='phần của cửa chặn 1/2', rest='quãng đường và các cửa khác', step='bước',
+        door='cửa số', out='bị mời về ở cửa số 9', open='nét đứt: tập mở', solid='nét liền: tập đóng', shore='tập đóng F', belt=['cửa số 1', 'cửa số 2', 'cửa số 4'],
+        ditch='mương', toll='tiền qua cửa', left='đi tới 1/2', right='đi tới √(1/2)', part='phần của cửa chặn 1/2', rest='quãng đường và các cửa khác', step='bước',
         guest='π − 3', away='bị mời về ở cửa số 8',
         boxes=[('Danh sách cửa', 'cửa nào cũng mở'), ('Lâu đài', 'ai qua được tất cả'), ('Hóa đơn', 'mỗi cửa thu một ít'),
                ('Thước đầy đủ', 'không hẹn hão'), ('Các vùng nhỏ', 'từ thước dựng ra cửa'), ('Chỉ phân số?', 'chưa có câu trả lời')],
-        titles=['Bốn khoảng mở quanh 1/2, khoảng dưới hẹp hơn khoảng trên. Vị khách 1/2 qua được tất cả, một vị khác bị chặn ở cửa số 10',
+        titles=['Bốn khoảng mở quanh 1/2, khoảng dưới hẹp hơn khoảng trên. Vị khách 1/2 qua được tất cả, một vị khác bị chặn ở cửa số 9',
                 'Cái ao có mép nét liền và ba vành đai rộng hơn bao quanh, mép nét đứt',
                 'Bãi cỏ có mép nét đứt và con mương bao quanh. Bốn chặng đi về phía mương, tiền qua cửa là 1, 2, 4 và 8',
                 'Các cột cho hóa đơn của năm bước trong hai chuyến đi. Bên trái, phần của cửa chặn 1/2 luôn là 0,125, bên phải thì nhỏ dần',
@@ -38,7 +38,7 @@ TEXT = {
 def doors(t, num):
     s, x0, wide = Sheet(700, 350), 110, 540
     X = lambda x: x0 + x * wide
-    rows = (3, 5, 10, 30)
+    rows = (3, 5, 9, 30)  # the guest at .62 is .12 away, so 1/8 lets him in and 1/9 does not
     guest = .62
     for i, n in enumerate(rows):
         y = 30 + i * 62
@@ -122,9 +122,9 @@ def meadow(t, num):
     s.line(*stops[0][:2], *stops[-1][:2], ORANGE, 2)
     for x, y, toll in stops:
         s.dot(x, y, ORANGE, 6 if toll < 8 else 5)
-        s.text(x, y + (24 if toll == 8 else -14), str(toll), bold=True, size=15)
-    s.text((stops[0][0] + stops[2][0]) / 2, stops[0][1] + 34, t['toll'] + ': 1, 2, 4, 8', size=15)
-    s.add(kit.person(BAIRE, 215, 262, .8, 1))
+        s.text(x + {8: -4, 4: -7}.get(toll, 0), y - 13, str(toll), bold=True, size=15)
+    s.text(stops[1][0] - 60, stops[0][1] + 34, t['toll'] + ': 1, 2, 4, 8', size=15)
+    s.add(kit.person(BAIRE, stops[0][0] - 24, stops[0][1] + 4, .62, 1))
     s.text(640, 300, t['ditch'], size=15)
     s.line(604, 292, 486, 262, GREY, 1.5)
     s.line(20, 352, 64, 352, BLUE, 2.5, '7 6')
@@ -164,7 +164,7 @@ def castle(t, num):
             r = float(radius(n, k + 1))
             a, b = max(0, float(q) - r), min(1, float(q) + r)
             if (b - a) * wide > .4:
-                s.rect(X(a), y, (b - a) * wide, 34, '#eab98a')
+                s.rect(X(a), y, max(1.6, (b - a) * wide), 34, '#e09a5a')
         s.text(x0 - 12, y + 23, f"{t['door']} {n}", at='end', size=15)
     s.line(X(PIECE), 34, X(PIECE), 116, INK, 2.5)
     s.line(X(PIECE) - 8, 116, X(PIECE) + 8, 116, INK, 3.5)

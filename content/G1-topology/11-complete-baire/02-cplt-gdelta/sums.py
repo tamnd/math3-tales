@@ -63,12 +63,26 @@ if __name__ == '__main__':
     assert [round(bill(a, b), 3) for a, b in pairwise(TO_HALF)] == [.822, .607, .399, .289, .212]
     for k in range(2, 40):  # the toll at the door against 1/2 doubles with each step, so the porter takes his full part 1/8
         a, b = .5 + sqrt(2) / 2**k, .5 + sqrt(2) / 2**(k + 1)
-        assert 1.9 < toll(b, .5) / toll(a, .5) < 2.1
+        assert abs(toll(b, .5) / toll(a, .5) - 2) < 1e-3
         assert share(HALF, a, b) == 1 / 8
     assert [round(x, 3) for x in TO_ROOT] == [.884, .795, .751, .729, .718, .713]
     assert [round(abs(a - b), 3) for a, b in pairwise(TO_ROOT)] == [.088, .044, .022, .011, .006]
     assert [round(bill(a, b), 3) for a, b in pairwise(TO_ROOT)] == [.567, .431, .223, .131, .086]
     assert bill(ROOT * (1 + 2.0**-20), ROOT) < .0002  # this bill goes to 0
+
+    # the first step by hand: the porters of 0, 1 and 1/2
+    a, b = TO_HALF[:2]
+    assert [round(toll(x, 0), 2) for x in (a, b)] == [1.17, 1.48] and [round(share(n, a, b), 2) for n in (1, 2, 3)] == [.15, .25, .12]
+    assert [round(abs(toll(a, q) - toll(b, q)), 1) for q in (0, 1, .5)] == [.3, 3.7, 2.8]
+    assert .70 < a - b + sum(share(n, a, b) for n in (1, 2, 3)) < .71
+
+    # the climbing ruler of tale 11.1 as a ruler that builds doors
+    f = lambda x: 1 / (x * (1 - x))
+    places = [.45 + k / 1000 for k in range(1, 100)]
+    assert all(abs(x - y) + abs(f(x) - f(y)) < .15 for x in places for y in places)
+
+    # Figure 1: the guest at 0.62 comes through door 8 and not through door 9
+    assert F(1, 9) < F(62, 100) - F(1, 2) < F(1, 8)
 
     # the open part to the right of 0, question 1
     one_door = lambda x, y: abs(x - y) + abs(1 / x - 1 / y)

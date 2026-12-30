@@ -3,7 +3,7 @@ from math import cos, radians, sin, tan
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import HALVES, OLIVER, WALK, harmonic, pole, turn
+from sums import HALVES, WALK, harmonic, pole, turn
 
 BAIRE = ('dealer', dict(coat='#4b6b62', hair='#4a3a2c'))
 TEXT = {
@@ -14,7 +14,7 @@ TEXT = {
         boxes=[('Walk', 'stops come together'), ('Complete', 'each such walk arrives'), ('Completion', 'a house for each walk'),
                ('New ruler', 'same open sets'), ('Other answer', 'complete or not'), ('Shape', 'is there a good ruler?')],
         titles=['Four strips of the high road, each ten times as large as the one above. The stops come nearer to a dashed line where there is no house',
-                'The stops of a walk with the steps 1, 1/2, 1/3 and so on, which goes past post 3 at step 11',
+                'The stops of a walk with the steps 1, 1/2, 1/3 and so on, which goes past post 3 at step 11 and past post 4 at step 31',
                 'Lamp poles between two hedges, low in the middle and high near the hedges, with the lamps of the places 1/2, 1/4, 1/8 and 1/16',
                 'The curve of the poles is lower than M = 10 only in a middle part of the road, away from both hedges',
                 'A telescope beside an endless road. The lines to the posts 1 to 5 come closer together below the direction of 90 degrees',
@@ -23,11 +23,11 @@ TEXT = {
     'vi': dict(
         gap='chỗ này không có nhà', part='phóng to mười lần', ground='trên mặt đất: ông Baire đi về bên trái', lamp='các ngọn đèn',
         hedge='hàng rào', end='đầu mở: không thuộc con đường', high='M = 10', keep='chuyến đi ở trong đoạn này', road='con đường vô tận', dial='mặt số', km='1 km',
-        angle='dọc theo con đường: 90°', short='con đường ngắn (0; 1)', long='con đường vô tận', step='bước', start='cổng',
+        angle='song song với đường: 90°', short='con đường ngắn (0; 1)', long='con đường vô tận', step='bước', start='cổng',
         boxes=[('Chuyến đi', 'các chặng xích lại nhau'), ('Đầy đủ', 'chuyến nào cũng tới nơi'), ('Đầy đủ hóa', 'mỗi chuyến một ngôi nhà'),
-               ('Thước mới', 'vẫn các tập mở cũ'), ('Câu trả lời khác', 'đầy đủ hay không'), ('Hình dạng', 'có cây thước tốt nào?')],
+               ('Thước mới', 'vẫn các tập mở cũ'), ('Câu trả lời khác', 'đầy đủ hay không'), ('Hình dạng', 'có thước nào tốt không?')],
         titles=['Bốn dải của con đường cái, dải sau phóng to mười lần dải trước. Các chặng dừng tiến gần một vạch đứt, nơi không có nhà',
-                'Các chặng của chuyến đi có các bước 1, 1/2, 1/3 và cứ thế, vượt cột số 3 ở bước 11',
+                'Các chặng của chuyến đi có các bước 1, 1/2, 1/3 và cứ thế, vượt cột số 3 ở bước 11 và cột số 4 ở bước 31',
                 'Các cột đèn giữa hai hàng rào, thấp ở giữa và cao ở gần hàng rào, với đèn ở các chỗ 1/2, 1/4, 1/8 và 1/16',
                 'Đường cong của các cột đèn chỉ thấp hơn M = 10 ở đoạn giữa con đường, cách xa cả hai hàng rào',
                 'Chiếc kính ngắm bên con đường vô tận. Các tia ngắm tới cột 1 đến cột 5 sít lại dần dưới hướng 90 độ',
@@ -67,23 +67,25 @@ def zoom(t, num):
 
 
 def harmonic_walk(t, num):
-    s, unit, x0, y = Sheet(700, 190), 170, 40, 120
+    s, unit, x0, y = Sheet(700, 190), 156, 40, 120
     s.line(x0, y, 690, y, INK, 2)
-    for k in range(4):
+    for k in range(5):
         s.line(x0 + k * unit, y - 8, x0 + k * unit, y + 44, INK, 2)
         s.text(x0 + k * unit, y + 62, num(k) if k else t['start'], bold=True, size=15)
     before = 0.0
-    for n in range(1, 21):
+    for n in range(1, 32):
         at = float(harmonic(n))
         a, b = x0 + before * unit, x0 + at * unit
         h = 8 + 52 * (at - before)
         s.path(f'M{a:.1f} {y}Q{(a + b) / 2:.1f} {y - 2 * h:.1f} {b:.1f} {y}', stroke=ORANGE, width=2)
-        if n <= 6:
+        if n <= 5:
             s.text((a + b) / 2, y - h - 8, num(1) if n == 1 else f'1/{n}', size=15 if n < 5 else 14)
         s.dot(b, y, ORANGE, 4 if n > 6 else 5)
         before = at
-    s.text(x0 + float(OLIVER[4]) * unit + 6, y + 24, f"{t['step']} 16", size=14)
-    s.line(x0 + float(OLIVER[4]) * unit, y + 6, x0 + float(OLIVER[4]) * unit, y + 12, GREY, 1.5)
+    for n in (4, 16):
+        x = x0 + float(harmonic(n)) * unit
+        s.text(x - 5, y + 28, f"{t['step']} {n}", at='start', size=14)
+        s.line(x, y + 6, x, y + 12, GREY, 1.5)
     return s
 
 
@@ -111,7 +113,7 @@ def poles(t, num):
     s.text(X(.5), y0 + 54, t['ground'], size=15)
     s.text(X(.5), 90, t['lamp'], size=15)
     s.dot(X(.5) - (62 if len(t['lamp']) > 9 else 52), 85, BLUE, 7)
-    s.add(kit.person(BAIRE, X(.72), y0, .8, -1))
+    s.add(kit.person(BAIRE, X(.5) + 24, y0, .55, -1))
     return s
 
 
