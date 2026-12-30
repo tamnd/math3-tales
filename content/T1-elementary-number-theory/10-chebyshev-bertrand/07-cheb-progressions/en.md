@@ -17,10 +17,10 @@ The left side has the stones that leave 1 when one divides them by 4: 5, 9, 13, 
 | "The Left Side Club will meet at four.
 |     Here is some cake. Good day."
 |
-| The five was glad to get her card,
-|     Thirteen and he shook hands.
+| House five was glad to get a card,
+|     House thirteen shook his hand.
 | At twenty-one he knocked so hard
-|     That now it hardly stands.
+|     The stone could hardly stand.
 |
 | Two neighbours came across the street,
 |     A seven and a three.
@@ -43,19 +43,19 @@ So the product stands on the left. It is the same table as for plus and minus:
 | **left** | left | right |
 | **right** | right | left |
 
-This little table decides the whole matter for one of the two sides. Let us begin there.
+For the right side this little table is all we need. Let us begin there.
 
 ## The right side never ends
 
-Suppose that somebody has a list of houses on the right, say 3, 7 and 11, and says that this is all. Multiply them, take four times the product, and subtract 1:
+Suppose that somebody says that 3, 7 and 11 are all the houses on the right. Multiply them, take four times the product, and subtract 1:
 
 $$4\cdot3\cdot7\cdot11-1=923=13\cdot71.$$
 
-The number 923 is one less than a multiple of 4, so it stands on the right. Can all its prime factors come from the left? No, since left times left stays left, however often one does it. At least one of them must be on the right. Here it is 71. And it cannot be on the list, because 923 leaves the remainder $-1$ when one divides it by 3, by 7 or by 11. So the list was not complete, and it is the same for each other finite list. This is the old proof of Euclid with a small change.
+The number 923 is one less than a multiple of 4, so it stands on the right. Can all its prime factors come from the left? No, since left times left stays left. At least one of them must be on the right. Here it is 71. And it cannot be on the list, because 3, 7 and 11 divide the next number, $924$, and so they do not divide 923. So the list was not complete, and it is the same for each other finite list. This is the old proof of Euclid with a small change.
 
 Oliver wanted the same for the left side at once. Four times the product, plus 1! His first list had only the 5 on it, and $4\cdot5+1$ is 21.
 
-There he stood again, at the stone with the wrong neighbours. A number on the right needs a prime from the right. A number on the left does not need a prime from the left, since two from the right will do as well. The trick breaks at exactly this place.
+There he stood again, at the stone with the wrong neighbours. A number on the left does not need a prime from the left, since two from the right will do as well.
 
 ## A number that lets nobody else in
 
@@ -71,31 +71,35 @@ So for the left side one needs numbers of a better kind, which no house on the r
 
 No 3, no 7, no 11. All of these primes live on the left. Is this luck?
 
-Let us ask a dancer from the school of Chapter 2. She wears the number $a$ and dances on a dial with $p$ marks. She starts at 1, and each step multiplies the mark on which she stands by $a$. Only the remainder modulo $p$ counts. The number of steps until she is back at 1 for the first time is the order of $a$ modulo $p$.
+Let us ask a dancer. (There was a whole school of them in Chapter 2.) She wears the number $a$ and dances on a round dial with $p$ marks. She starts at 1, and each step multiplies the mark on which she stands by $a$. Only the remainder modulo $p$ counts. The number of steps until she is back at 1 for the first time is the order of $a$ modulo $p$.
 
-Now let $p$ be an odd prime that divides $a^2+1$. Then $a^2$ is the same as $-1$ modulo $p$. After two steps the dancer is at $-1$, and so she is not at home, as $p$ is not 2. After four steps she is at $(-1)\cdot(-1)=1$. So her round has exactly four steps.
+Now let $p$ be an odd prime that divides $a^2+1$. Then $a^2$ is one less than a multiple of $p$. So after two steps the dancer is at the last mark, $p-1$, which one may also call $-1$. This is not the mark 1, as $p$ is not 2. After four steps she is at $(-1)\cdot(-1)=1$. Could she have been there before? If one step were a round, she would be at 1 after two steps too. If three steps were a round, the fourth step would take her from 1 to 1, and then one step would be a round. So her round has exactly four steps.
 
 ![Figure 2. The dancer on the dial with 13 marks, with a = 5, since 13 divides 5² + 1 = 26. She is at 12, that is at −1, after two steps, and at home after four.](figs/02-en.svg)
 
-On the other hand, Fermat's little theorem says that after $p-1$ steps each dancer is at home, whatever number she wears, as long as $p$ does not divide it. If she is at home after $p-1$ steps and each round has four, then $p-1$ is a multiple of 4. But this means that $p$ leaves 1 when one divides it by 4. A house can only divide $a^2+1$ if it is on the left side (or if it is the 2).
+On the dial with 13 marks she is at home after 4, 8 and 12 steps, and 12 is $13-1$. Fermat's little theorem says that this always happens: after $p-1$ steps each dancer is at home, whatever number she wears, as long as $p$ does not divide it. Since each round of ours has four steps, $p-1$ is a multiple of 4. So $p$ leaves 1 when one divides it by 4. A house can only divide $a^2+1$ if it is on the left side (or if it is the 2).
 
-The rest is Euclid once more. Take all the left houses of a list, multiply them, take twice the product and square it, and add 1. From 5 and 13 one gets $130^2+1=16{,}901$. All prime factors of such a number are on the left, and none of them is on the list. (Here there is only one, since 16,901 is a prime itself.) So the left side never ends either. Tullakarr must go on crossing the road.
+The rest is Euclid once more. Take the left houses of a list, multiply them, take twice the product and square it, and add 1. From 5 and 13 one gets $130^2+1=16{,}901$. All prime factors of such a number are on the left, and none of them is on the list. So the left side never ends either, and Tullakarr must go on crossing the road.
 
 ## The new part
 
-Four was only the beginning. Are there endlessly many houses that leave 1 when divided by 5? Or by 12, or by 100? One needs a formula whose value lets in only dancers with a round of 5 steps, or 12, or 100.
+Are there also endlessly many houses that leave 1 when divided by 5? Or by 12? For this one needs numbers that let in only dancers with a round of 5 steps, or 12.
 
-Where does $a^2+1$ come from? A dancer who is at home after four steps has $a^4=1$. So look at $x^4-1$:
+Where does $a^2+1$ come from? Give the dancer the number 10. On which dials is she back at 1 after four steps? On those where $p$ divides $10^4-1$. Take this number apart:
+
+$$10^4-1=9999=9\cdot11\cdot101.$$
+
+The 9 is $10-1$. On the dial with 3 marks she never leaves the 1, so one step is a whole round. The $9\cdot11$ is $99=10^2-1$. On the dial with 11 marks her round has two steps. Only the 101 is new. On the dial with 101 marks she goes from 1 to 10, to 100, to 91 and back to 1, and these are four steps. And 101 is $10^2+1$.
+
+It is the same with other numbers in place of 4. Take $10^n-1$, and take out all parts that have come before with a smaller divisor of $n$. What is left is the **new part**. For 6, the divisors 1, 2 and 3 have brought the parts 9, 11 and 111 before. Then $999{,}999=9\cdot11\cdot111\cdot91$, and 91 is the new part.
+
+![Figure 3. The numbers 10ⁿ − 1 as products. The orange part at the end of each row is new. All other parts stand in a row above.](figs/03-en.svg)
+
+With a letter $x$ in place of 10 one gets formulas. The one for four is
 
 $$x^4-1=(x-1)(x+1)(x^2+1).$$
 
-The first two parts make $x^2-1$ together. They belong to dancers who were at home after one step or two. What is new at four is $x^2+1$. In the same way each $x^n-1$ has a **new part**, which is left when one takes out all the parts that belong to a smaller divisor of $n$. It is written $\Phi_n(x)$, with the Greek letter Phi.
-
-One can see on a clock how large the new part is. Walk around the dial by steps of three hours. You see four hours, so the hour 3 belongs to the round of four. The hour 2 belongs to the round of six. For twelve there remain 1, 5, 7 and 11, because only with these steps does one see all the hours. Four hours are new, and so $\Phi_{12}(x)=x^4-x^2+1$ has the degree 4.
-
-![Figure 3. The twelve hours. Each has the number of steps in its round. The four hours with 12 belong to the new part.](figs/03-en.svg)
-
-Now put in $x=10$ and take the values apart:
+The new part for $n$ is written $\Phi_n(x)$, with the Greek letter Phi. Here are five of them, with their values at 10:
 
 | $n$ | New part $\Phi_n(x)$ | Value at 10 | Its primes |
 |---:|---|---:|---|
@@ -105,23 +109,23 @@ Now put in $x=10$ and take the values apart:
 | 6 | $x^2-x+1$ | 91 | 7 and 13 |
 | 12 | $x^4-x^2+1$ | 9,901 | 9,901 |
 
-The 37 leaves 1 when divided by 3. The 41 and the 271 leave 1 when divided by 5, the 7 and the 13 when divided by 6, the 9,901 when divided by 12. Only the 3 in the first line does not fit. But 3 is a divisor of $n=3$, and that is the only way for a prime to slip in. For each other prime factor of $\Phi_n(a)$ the dancer needs exactly $n$ steps, so $p-1$ is a multiple of $n$, as it was with four.
+The 37 leaves 1 when divided by 3. The 41 and the 271 leave 1 when divided by 5, the 7 and the 13 when divided by 6, the 9,901 when divided by 12. Only the 3 in the first line does not fit. But 3 is a divisor of $n=3$. Only the divisors of $n$ can slip in like this. For each other prime factor $p$ of $\Phi_n(a)$ the dancer needs exactly $n$ steps (why, stands after the box), and so $p-1$ is a multiple of $n$, as it was with four.
 
 With that, Euclid's proof works for each $n$: there are endlessly many primes that leave 1 when divided by $n$.
 
 ## Four doors
 
-And the ones that leave something else? Sort the houses by their last digit, and you have ten doors. Behind the door 5 there is only house 5, and behind the door 2 only house 2. Behind 0, 4, 6 and 8 there is nobody. All numbers that end in 5 have the divisor 5 in common with 10. A common divisor shuts a door, up to one house at most.
+And the houses that leave something else? Sort them by their last digit, and you have ten doors. Behind the door 5 there is only house 5, behind the door 2 only house 2, and behind 0, 4, 6 and 8 there is nobody. All numbers that end in 5 have the divisor 5 in common with 10. A common divisor lets in one house at most.
 
 ![Figure 4. The houses below 1,000, sorted by their last digit. The doors 2 and 5 have one house each.](figs/04-en.svg)
 
-The other four doors are open: 1, 3, 7 and 9. For the door 1 we have the new part $\Phi_{10}$. For some other doors people have found tricks of their own, but there is none that serves them all. Still, it is true for all: if $a$ and $n$ have no common divisor except 1, then endlessly many primes leave $a$ when divided by $n$. Gustav Lejeune Dirichlet proved it in 1837. He gave each door a bowl of its own, like the one on Tullakarr's cart, and showed that none of them has an upper end. How he keeps the bowls apart needs more tools than we have here. So this theorem we take on trust.
+The other four doors are open: 1, 3, 7 and 9. For the door 1 we have the new part $\Phi_{10}$. For some other doors people have found tricks, but none of them serves all doors. Still, it is true for all: if $a$ and $n$ have no common divisor except 1, then endlessly many primes leave $a$ when divided by $n$. Gustav Lejeune Dirichlet proved it in 1837. He gave each door a bowl of its own, like the one on Tullakarr's cart, and showed that none of them has an upper end. How he keeps the bowls apart needs more tools than we have here, so we take this theorem on trust.
 
 In 1896 it was proved, too, that in the long run the open doors get equal shares. For the last digits this means a quarter each. For the two sides of the road it means a half each.
 
 ## The race
 
-Equal shares are not equal numbers. Tullakarr has kept a book:
+Equal shares in the long run still leave room for a small lead. Tullakarr has kept a book:
 
 | Up to stone | Right side | Left side |
 |---:|---:|---:|
@@ -131,11 +135,11 @@ Equal shares are not equal numbers. Tullakarr has kept a book:
 | 100,000 | 4,808 | 4,783 |
 | 1,000,000 | 39,322 | 39,175 |
 
-The right side leads in each line. Oliver walked on until, at house 26,861, the left side was one ahead for the first time. He cheered. The next house was 26,863, on the right, and it was even again. After that he had to wait until house 616,841 for his next lead.
+The right side leads in each line. Oliver walked on until, at house 26,861, the left side was one ahead for the first time. He cheered. The next house, 26,863, was on the right, and it was even again. His next lead came at house 616,841.
 
 ![Figure 5. How many houses the right side is ahead, up to stone 30,000. After the first few hundred stones, the line comes back to zero only near 26,861.](figs/05-en.svg)
 
-This does not disturb the equal shares. Up to a million the lead is 147, out of more than 78,000 houses. As a share that is a fifth of one percent.
+This does not disturb the equal shares. Up to a million the lead is 147, out of more than 78,000 houses. That is about two in a thousand.
 
 ## The road so far
 
@@ -153,13 +157,13 @@ At the first meeting of the club, Alice read the minutes:
 |
 | Four times the lot and one less: there
 |     A right-hand house must be.
-| And for the left we took a square
-|     And one, and Oliver's tea.
+| And one more than an even square
+|     Gives left-hand houses, free.
 |
-| The dancer needs four steps, no more,
-|     To come back to her place.
-| Four fits in $p$ less one: the door
-|     Is left in every case.
+| The dancer's back where she began
+|     In four steps, and no more.
+| So take one from the prime: you can
+|     Divide the rest by four.
 |
 | And every door that is not barred
 |     By a divisor's hand
@@ -189,7 +193,7 @@ Why is the dancer not at home earlier? If she had come home after $d<n$ steps, $
 |---|---|---|
 | $4N-1$ | Left times left stays left | Find a new house on the right |
 | $a^2+1$ | A dancer with a round of four steps | Find a new house on the left |
-| New part $\Phi_n$ | The hours that belong only to the full dial | Find primes that leave 1 when divided by $n$ |
+| New part $\Phi_n$ | The last part in the row, which no row above has | Find primes that leave 1 when divided by $n$ |
 | Dirichlet's theorem | A door is open unless a common divisor shuts it | Know which progressions contain endlessly many primes |
 | Equal shares | The race with a small lead | Tell shares from numbers |
 
@@ -205,10 +209,10 @@ Why is the dancer not at home earlier? If she had come home after $d<n$ steps, $
 
 ## History notes
 
-**A simple theorem without a proof.** Adrien-Marie Legendre said in 1785 that each open door has endlessly many primes behind it, but he gave no proof. On 27 July 1837 Gustav Lejeune Dirichlet read one to the Academy in Berlin. "No proof existed for this simple theorem until now", he wrote in his paper. He works with infinite sums over the primes, with one sum for each door, and shows that none of them stays finite. In this way analysis, the study of the continuous, had something to say about remainders. The bowl on Tullakarr's cart is the simplest case of his method.
+**A simple theorem without a proof.** Adrien-Marie Legendre said in 1785 that each open door has endlessly many primes behind it, but he gave no proof. On 27 July 1837 Gustav Lejeune Dirichlet read one to the Academy in Berlin. "No proof existed for this simple theorem until now", he wrote in his paper. He works with infinite sums over the primes, one for each door, and shows that none of them stays finite. The bowl on Tullakarr's cart is the simplest case of his method.
 
 *Source: P. G. Lejeune Dirichlet, "There are infinitely many prime numbers in all arithmetic progressions with first term and difference coprime", translation by R. Stephan, arXiv 0808.1408, and MacTutor, "Adrien-Marie Legendre".*
 
-**The letter about the race.** On 23 March 1853 Pafnuty Chebyshev wrote to Paul Fuss that there is "a notable difference in the splitting of the prime numbers between the two forms $4n+3$, $4n+1$". The first form, he said, contains a lot more than the second. Andrew Granville and Greg Martin tell of the race that has been run ever since. The left team is ahead for the first time at 26,861, and with the very next prime the score is even. Whoever stops the count at some early stone could take the lead for a law. The equal shares show only in the long run.
+**The letter about the race.** On 23 March 1853 Pafnuty Chebyshev wrote to Paul Fuss that there is "a notable difference in the splitting of the prime numbers between the two forms $4n+3$, $4n+1$". The first form, he said, contains a lot more than the second. Andrew Granville and Greg Martin tell of the race that has been run ever since. The left team is ahead for the first time at 26,861, and with the very next prime the score is even. The equal shares show only in the long run.
 
 *Source: A. Granville and G. Martin, "Prime Number Races", arXiv math/0408319.*

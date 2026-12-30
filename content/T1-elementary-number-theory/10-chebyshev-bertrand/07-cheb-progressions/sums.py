@@ -1,5 +1,5 @@
 """The numbers of T1 10.7: the two sides of the road modulo 4, the new parts of x^n - 1, the four doors in base 10 and the race."""
-from math import gcd, isqrt, prod
+from math import isqrt, prod
 
 TOP = 1_000_000
 _sieve = bytearray([1]) * (TOP + 1)
@@ -91,10 +91,12 @@ if __name__ == '__main__':
     assert all(new_part(n) == c for n, c in shown.items())
     assert {n: (at(new_part(n), 10), factors(at(new_part(n), 10))) for n in (3, 4, 5, 6, 12)} == {
         3: (111, [3, 37]), 4: (101, [101]), 5: (11_111, [41, 271]), 6: (91, [7, 13]), 12: (9901, [9901])}
+    assert 9 * 11 * 101 == 9999 and 9 * 11 * 111 * 91 == 999_999 and [pow(10, k, 101) for k in range(5)] == [1, 10, 100, 91, 1]
+    assert order(10, 3) == 1 and order(10, 11) == 2 and order(10, 101) == 4
+    assert all(prod(at(new_part(d), 10) for d in range(1, n + 1) if n % d == 0) == 10 ** n - 1 for n in range(1, 25))
     assert at(new_part(6), 5) == 21 and at(new_part(12), 2) == 13
     assert all(abs(new_part(n)[0]) == 1 and new_part(n)[-1] == 1 for n in range(1, 60)) and -2 in new_part(105)
     assert all(max(map(abs, new_part(n))) == 1 for n in range(1, 105))
-    assert [k for k in range(1, 13) if gcd(k, 12) == 1] == [1, 5, 7, 11]
     for n in range(2, 25):
         for a in range(2, 12):
             v = at(new_part(n), a)

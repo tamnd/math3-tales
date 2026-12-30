@@ -15,10 +15,10 @@ Bên trái là các mốc chia cho 4 dư 1: 5, 9, 13, 17, 21, ... Bên phải l�
 | Thiệp mời viết sẵn một chồng:
 | "Hội nhà bên trái, mời ông mời bà."
 | Nhà năm nhận thiệp cười xòa,
-| Mười ba, mười bảy cả nhà đều vui.
+| Mười ba, mười bảy bước ra vẫy chào.
 |
-| Hai mươi mốt, gõ mỏi rồi,
-| Gõ xiêu cột mốc, chẳng người nào ra.
+| Hai mươi mốt, gõ thế nào,
+| Gõ xiêu cột mốc, lẽ nào vắng nhà?
 | Bên kia số bảy, số ba
 | Cùng sang nhận bánh: "Đây là mốc chung."
 :::
@@ -38,21 +38,21 @@ Vậy tích đứng bên trái. Bảng này giống hệt bảng nhân dấu c�
 | **trái** | trái | phải |
 | **phải** | phải | trái |
 
-Với một trong hai bên đường, cái bảng nhỏ này quyết định tất cả. Ta bắt đầu từ bên ấy.
+Riêng với bên phải, chỉ cái bảng nhỏ này là đủ. Ta bắt đầu từ đó.
 
 ## Bên phải không bao giờ hết
 
-Giả sử có người đưa ra một danh sách nhà bên phải, chẳng hạn 3, 7 và 11, rồi bảo chỉ có thế thôi. Ta nhân các số ấy với nhau, lấy bốn lần tích rồi bớt 1:
+Giả sử có người bảo bên phải chỉ có các nhà 3, 7 và 11. Ta nhân các số ấy với nhau, lấy bốn lần tích rồi bớt 1:
 
 $$4\cdot3\cdot7\cdot11-1=923=13\cdot71.$$
 
-Số 923 là bội của 4 bớt đi 1, nên đứng bên phải. Có thể nào mọi thừa số nguyên tố của 923 đều ở bên trái không? Không, vì trái nhân trái vẫn là trái, nhân bao nhiêu lần cũng thế. Phải có ít nhất một thừa số ở bên phải. Ở đây là 71. Số này không thể có trong danh sách, vì 923 cộng thêm 1 mới chia hết cho 3, cho 7 và cho 11. Vậy danh sách còn thiếu, và danh sách hữu hạn nào khác cũng thế. Đây là chứng minh ngày xưa của Euclid, sửa đi một chút.
+Số 923 là bội của 4 bớt đi 1, nên đứng bên phải. Có thể nào mọi thừa số nguyên tố của 923 đều ở bên trái không? Không, vì trái nhân trái vẫn là trái. Phải có ít nhất một thừa số ở bên phải. Ở đây là 71. Số này không thể nằm trong danh sách ấy, vì 3, 7 và 11 là ước của số kế tiếp, 924, nên không thể là ước của 923. Vậy danh sách còn thiếu, và danh sách hữu hạn nào khác cũng thế. Đây là chứng minh ngày xưa của Euclid, sửa đi một chút.
 
 Oliver muốn làm ngay như thế cho bên trái. Bốn lần tích, cộng 1! Danh sách đầu tiên của cậu mới có số 5, và $4\cdot5+1$ là 21.
 
-Thế là cậu lại đứng trước cái mốc có hai người chủ ở bên kia đường. Số bên phải thì cần một số nguyên tố bên phải. Số bên trái lại không cần số nguyên tố bên trái, vì hai số bên phải cũng làm được. Mẹo này hỏng đúng ở chỗ ấy.
+Thế là cậu lại đứng trước cái mốc có hai người chủ ở bên kia đường. Số bên trái không nhất thiết có thừa số nguyên tố bên trái, vì hai số bên phải cũng làm được.
 
-## Con số không cho ai khác vào
+## Những con số kén khách
 
 Vậy với bên trái, ta cần những con số khéo hơn, những số mà không nhà nào bên phải là ước. Alice thử lấy bình phương của số chẵn rồi cộng 1:
 
@@ -66,31 +66,35 @@ Vậy với bên trái, ta cần những con số khéo hơn, những số mà k
 
 Không có 3, không có 7, cũng không có 11. Tất cả các số nguyên tố này đều ở bên trái. Có phải may mắn không?
 
-Ta hỏi một vũ công của ngôi trường ở Chương 2. Cô đeo số $a$ và nhảy trên một mặt số có $p$ vạch. Cô xuất phát ở vạch 1, và mỗi bước là lấy số của vạch đang đứng nhân với $a$. Chỉ tính số dư khi chia cho $p$. Số bước cho đến khi cô về lại vạch 1 lần đầu tiên gọi là cấp của $a$ modulo $p$.
+Ta hỏi một vũ công. (Ở Chương 2 có cả một trường múa.) Cô đeo số $a$ và nhảy trên một mặt số tròn có $p$ vạch. Cô xuất phát ở vạch 1, và mỗi bước là lấy số của vạch đang đứng nhân với $a$. Chỉ tính số dư khi chia cho $p$. Số bước cho đến khi cô về lại vạch 1 lần đầu tiên gọi là cấp của $a$ modulo $p$.
 
-Giờ lấy một số nguyên tố lẻ $p$ là ước của $a^2+1$. Khi đó modulo $p$ thì $a^2$ cũng là $-1$. Sau hai bước, vũ công đứng ở $-1$, vậy cô chưa về nhà, vì $p$ khác 2. Sau bốn bước, cô đứng ở $(-1)\cdot(-1)=1$. Vòng của cô có đúng bốn bước.
+Giờ lấy một số nguyên tố lẻ $p$ là ước của $a^2+1$. Khi đó $a^2$ là bội của $p$ bớt đi 1, tức là $a^2\equiv-1\pmod p$. Vậy sau hai bước, vũ công đứng ở vạch cuối cùng, vạch $p-1$, cũng có thể gọi là $-1$. Đó không phải vạch 1, vì $p$ khác 2. Sau bốn bước, cô đứng ở $(-1)\cdot(-1)=1$. Cô có thể về vạch 1 sớm hơn không? Nếu một bước đã trọn vòng thì sau hai bước cô cũng phải ở vạch 1. Nếu ba bước trọn vòng thì bước thứ tư đi từ 1 đến 1, tức là một bước đã trọn vòng. Vậy vòng của cô có đúng bốn bước.
 
-![Hình 2. Vũ công trên mặt số có 13 vạch, với a = 5, vì 13 là ước của 5² + 1 = 26. Sau hai bước cô ở vạch 12, tức là −1, và sau bốn bước thì về nhà.](figs/02-vi.svg)
+![Hình 2. Vũ công trên mặt số có 13 vạch, với a = 5, vì 13 là ước của 5² + 1 = 26. Sau hai bước cô ở vạch 12, tức là −1, và sau bốn bước thì về vạch 1.](figs/02-vi.svg)
 
-Mặt khác, định lý nhỏ Fermat nói rằng sau $p-1$ bước thì vũ công nào cũng ở nhà, đeo số nào cũng vậy, miễn là số ấy không chia hết cho $p$. Đã ở nhà sau $p-1$ bước, mà mỗi vòng bốn bước, thì $p-1$ phải là bội của 4. Nghĩa là $p$ chia cho 4 dư 1. Một nhà chỉ có thể là ước của $a^2+1$ khi ở bên trái đường (hoặc là nhà 2).
+Trên mặt số có 13 vạch, cô ở vạch 1 sau 4, 8 và 12 bước, mà 12 là $13-1$. Định lý nhỏ Fermat nói rằng lúc nào cũng thế: sau $p-1$ bước thì vũ công nào cũng ở vạch 1, đeo số nào cũng vậy, miễn là số ấy không chia hết cho $p$. Mỗi vòng của cô có bốn bước, nên $p-1$ phải là bội của 4. Nghĩa là $p$ chia cho 4 dư 1. Một nhà chỉ có thể là ước của $a^2+1$ khi ở bên trái đường (hoặc là nhà 2).
 
-Phần còn lại vẫn là Euclid. Lấy mọi nhà bên trái trong một danh sách, nhân với nhau, gấp đôi tích lên, bình phương, rồi cộng 1. Từ 5 và 13 ta được $130^2+1=16\,901$. Mọi thừa số nguyên tố của một số như thế đều ở bên trái, và không thừa số nào có trong danh sách. (Ở đây chỉ có một, vì chính 16 901 là số nguyên tố.) Vậy bên trái cũng không bao giờ hết. Bà Tullakarr vẫn phải băng qua đường.
+Phần còn lại vẫn là Euclid. Lấy các nhà bên trái trong một danh sách, nhân với nhau, gấp đôi tích lên, bình phương, rồi cộng 1. Từ 5 và 13 ta được $130^2+1=16\,901$. Mọi thừa số nguyên tố của một số như thế đều ở bên trái, và không thừa số nào có trong danh sách. Vậy bên trái cũng không bao giờ hết, và bà Tullakarr vẫn phải băng qua đường.
 
 ## Phần mới
 
-Bốn mới chỉ là khởi đầu. Có vô số nhà chia cho 5 dư 1 không? Chia cho 12, cho 100 thì sao? Ta cần một công thức chỉ cho lọt những vũ công có vòng 5 bước, 12 bước hay 100 bước.
+Có vô số nhà chia cho 5 dư 1 không? Chia cho 12 thì sao? Muốn biết, ta cần những con số chỉ cho lọt các vũ công có vòng 5 bước, hay vòng 12 bước.
 
-$a^2+1$ từ đâu mà ra? Vũ công nào về nhà sau bốn bước thì có $a^4=1$. Vậy hãy nhìn $x^4-1$:
+$a^2+1$ từ đâu mà ra? Hãy cho vũ công đeo số 10. Trên mặt số nào thì sau bốn bước cô về lại vạch 1? Trên những mặt số mà $p$ là ước của $10^4-1$. Ta phân tích số này:
+
+$$10^4-1=9999=9\cdot11\cdot101.$$
+
+Số 9 là $10-1$. Trên mặt số có 3 vạch, cô không hề rời vạch 1, nên một bước đã là trọn vòng. Tích $9\cdot11$ là $99=10^2-1$. Trên mặt số có 11 vạch, vòng của cô có hai bước. Chỉ số 101 là mới. Trên mặt số có 101 vạch, cô đi từ 1 đến 10, đến 100, đến 91 rồi về 1, vừa đúng bốn bước. Mà 101 chính là $10^2+1$.
+
+Thay số 4 bằng số khác cũng thế. Ta lấy $10^n-1$ rồi bỏ đi mọi phần đã gặp ở những ước nhỏ hơn của $n$. Còn lại là **phần mới**. Với số 6, các ước 1, 2 và 3 đã cho các phần 9, 11 và 111. Vì $999\,999=9\cdot11\cdot111\cdot91$ nên 91 là phần mới.
+
+![Hình 3. Các số 10ⁿ − 1 viết thành tích. Phần màu cam ở cuối mỗi hàng là phần mới. Các phần khác đều đã có ở một hàng phía trên.](figs/03-vi.svg)
+
+Viết chữ $x$ thay cho số 10, ta được các công thức. Công thức cho số 4 là
 
 $$x^4-1=(x-1)(x+1)(x^2+1).$$
 
-Hai phần đầu nhân với nhau là $x^2-1$. Chúng dành cho những vũ công đã về nhà sau một hoặc hai bước. Cái mới ở số bốn là $x^2+1$. Cũng như thế, mỗi $x^n-1$ có một **phần mới**, là phần còn lại khi ta bỏ hết các phần thuộc về những ước nhỏ hơn của $n$. Phần ấy viết là $\Phi_n(x)$, với chữ Hy Lạp Phi.
-
-Phần mới to bằng nào, nhìn đồng hồ là biết. Hãy đi quanh mặt đồng hồ, mỗi bước ba giờ. Bạn chỉ gặp bốn giờ, nên số 3 thuộc về vòng bốn bước. Số 2 thuộc về vòng sáu bước. Riêng cho vòng mười hai bước còn lại 1, 5, 7 và 11, vì chỉ với những bước ấy ta mới gặp đủ các giờ. Có bốn giờ mới, vì thế $\Phi_{12}(x)=x^4-x^2+1$ có bậc 4.
-
-![Hình 3. Mười hai giờ. Cạnh mỗi giờ là số bước trong vòng của giờ ấy. Bốn giờ có số 12 thuộc về phần mới.](figs/03-vi.svg)
-
-Giờ thay $x=10$ rồi phân tích các giá trị:
+Phần mới ứng với $n$ viết là $\Phi_n(x)$, với chữ Hy Lạp Phi. Đây là năm phần mới, cùng giá trị tại 10:
 
 | $n$ | Phần mới $\Phi_n(x)$ | Giá trị tại 10 | Các thừa số nguyên tố |
 |---:|---|---:|---|
@@ -100,13 +104,13 @@ Giờ thay $x=10$ rồi phân tích các giá trị:
 | 6 | $x^2-x+1$ | 91 | 7 và 13 |
 | 12 | $x^4-x^2+1$ | 9901 | 9901 |
 
-37 chia cho 3 dư 1. 41 và 271 chia cho 5 dư 1, 7 và 13 chia cho 6 dư 1, 9901 chia cho 12 dư 1. Chỉ có số 3 ở dòng đầu là không khớp. Nhưng 3 là ước của $n=3$, và đó là lối duy nhất để một số nguyên tố lách vào. Với mọi thừa số nguyên tố $p$ khác của $\Phi_n(a)$, vũ công cần đúng $n$ bước, nên $p-1$ là bội của $n$, hệt như với số bốn.
+37 chia cho 3 dư 1. 41 và 271 chia cho 5 dư 1, 7 và 13 chia cho 6 dư 1, 9901 chia cho 12 dư 1. Chỉ có số 3 ở dòng đầu là không khớp. Nhưng 3 là ước của $n=3$. Chỉ có ước của $n$ mới lách vào được như thế. Với mọi thừa số nguyên tố $p$ khác của $\Phi_n(a)$, vũ công cần đúng $n$ bước (lý do nằm ở phần sau cái khung), nên $p-1$ là bội của $n$, hệt như với số 4.
 
 Có điều đó rồi thì chứng minh của Euclid chạy được với mọi $n$: có vô số số nguyên tố chia cho $n$ dư 1.
 
 ## Bốn cánh cửa
 
-Còn những số có số dư khác? Hãy xếp các nhà theo chữ số cuối, ta được mười cánh cửa. Sau cửa 5 chỉ có nhà 5, sau cửa 2 chỉ có nhà 2. Sau các cửa 0, 4, 6 và 8 chẳng có ai. Mọi số tận cùng là 5 đều có ước chung 5 với 10. Một ước chung như thế đóng cửa lại, cùng lắm chỉ để lọt một nhà.
+Còn những nhà có số dư khác? Hãy xếp các nhà theo chữ số cuối, ta được mười cánh cửa. Sau cửa 5 chỉ có nhà 5, sau cửa 2 chỉ có nhà 2, còn sau các cửa 0, 4, 6 và 8 chẳng có ai. Mọi số tận cùng là 5 đều có ước chung 5 với 10. Có ước chung như thế thì cửa cùng lắm chỉ để lọt một nhà.
 
 ![Hình 4. Các nhà dưới 1000, xếp theo chữ số cuối. Cửa 2 và cửa 5 mỗi cửa có một nhà.](figs/04-vi.svg)
 
@@ -116,7 +120,7 @@ Năm 1896 người ta còn chứng minh rằng về lâu về dài các cửa m�
 
 ## Cuộc đua
 
-Phần bằng nhau không có nghĩa là số nhà bằng nhau. Bà Tullakarr có ghi sổ:
+Về lâu về dài phần của hai bên bằng nhau, nhưng bên này vẫn có thể hơn bên kia vài nhà. Bà Tullakarr có ghi sổ:
 
 | Đến mốc | Bên phải | Bên trái |
 |---:|---:|---:|
@@ -126,11 +130,11 @@ Phần bằng nhau không có nghĩa là số nhà bằng nhau. Bà Tullakarr c�
 | 100 000 | 4808 | 4783 |
 | 1 000 000 | 39 322 | 39 175 |
 
-Dòng nào bên phải cũng dẫn trước. Oliver cứ đi tiếp, và đến nhà 26 861, lần đầu tiên bên trái hơn được một nhà. Cậu reo lên. Nhà ngay sau đó là 26 863, ở bên phải, thế là lại hòa. Muốn dẫn trước lần nữa, cậu phải đợi đến nhà 616 841.
+Dòng nào bên phải cũng dẫn trước. Oliver cứ đi tiếp, và đến nhà 26 861, lần đầu tiên bên trái hơn được một nhà. Cậu reo lên. Nhà ngay sau đó là 26 863, ở bên phải, thế là lại hòa. Lần dẫn trước tiếp theo là ở nhà 616 841.
 
 ![Hình 5. Bên phải hơn bên trái bao nhiêu nhà, tính đến mốc 30 000. Qua mấy trăm mốc đầu, đến tận gần 26 861 đường này mới trở về số 0.](figs/05-vi.svg)
 
-Chuyện này không trái với việc chia phần bằng nhau. Đến một triệu, bên phải hơn 147 nhà, trong số hơn 78 000 nhà. Tính ra chỉ chừng một phần năm của một phần trăm.
+Chuyện này không trái với việc chia phần bằng nhau. Đến một triệu, bên phải hơn 147 nhà, trong số hơn 78 000 nhà. Tính ra chỉ chừng hai phần nghìn.
 
 ## Con đường đã đi
 
@@ -142,14 +146,14 @@ Trong buổi họp đầu tiên của hội, Alice đọc biên bản:
 **Biên bản cuộc họp**
 
 | Phải nhân phải ra trái,
-| Trái nhân trái không sang.
+| Trái nhân trái vẫn nguyên.
 | Bốn lần tích, bớt một:
-| Có nhà phải rõ ràng.
+| Bên phải có nhà liền.
 |
 | Muốn tìm nhà bên trái,
 | Thêm một vào bình phương.
-| Vũ công đi bốn bước,
-| Đi mãi khít chặng đường.
+| Vũ công nhảy bốn bước
+| Là trọn một vòng đường.
 |
 | Cửa nào ước chung khóa
 | Thì một nhà là cùng.
@@ -162,7 +166,7 @@ Trong buổi họp đầu tiên của hội, Alice đọc biên bản:
 | Khuya rồi, mèo ngáy to.
 :::
 
-"Khoảng một nửa số nhà là của hội ta," Oliver nói, và cậu lấy làm mãn nguyện. Đến bữa tiệc lớn của hội, cậu gửi thiệp cho cả nửa bên kia, vì chuyện chiếc bánh. Trên thiệp ghi: "Mời đến vào khoảng bảy giờ." Bà Tullakarr lật tấm thiệp của mình hết mặt này sang mặt kia. Khi nói "khoảng" thì đúng ra người ta hứa điều gì?
+"Khoảng một nửa số nhà là của hội ta," Oliver nói, và cậu lấy làm mãn nguyện. Đến bữa tiệc lớn của hội, cậu gửi thiệp cho cả nửa bên kia, vì lần trước họ đã sang nhận bánh. Trên thiệp ghi: "Mời đến vào khoảng bảy giờ." Bà Tullakarr lật tấm thiệp của mình hết mặt này sang mặt kia. Khi nói "khoảng" thì đúng ra người ta hứa điều gì?
 
 ## Bí mật toán học
 
@@ -172,11 +176,11 @@ Trong buổi họp đầu tiên của hội, Alice đọc biên bản:
 >
 > **Suy ra:** với mỗi $n\ge1$ có vô số số nguyên tố $p\equiv1\pmod n$.
 >
-> **Định lý Dirichlet (ở đây không chứng minh):** nếu $\gcd(a,n)=1$ thì có vô số số nguyên tố $p\equiv a\pmod n$.
+> **Định lý Dirichlet (ở đây không chứng minh):** nếu ƯCLN$(a,n)=1$ thì có vô số số nguyên tố $p\equiv a\pmod n$.
 
 Cách đọc các ký hiệu: $p\equiv a\pmod n$ nghĩa là $p$ và $a$ đồng dư modulo $n$, tức là có cùng số dư khi chia cho $n$. Gọi là "chia đường tròn" vì trong các số phức, $n$ nghiệm của $x^n=1$ chia một đường tròn thành những phần bằng nhau, như các giờ trên mặt đồng hồ. Định nghĩa chính xác: $\Phi_n(x)$ là tích của mọi $x-\zeta$, trong đó $\zeta$ cần đúng $n$ bước mới về lại 1. Mọi hệ số của $\Phi_n$ đều là số nguyên. Đến $n=104$ chỉ có các hệ số $0$, $1$ và $-1$, còn ở $n=105$ thì xuất hiện $-2$.
 
-Vì sao vũ công không về nhà sớm hơn? Nếu cô về sau $d<n$ bước thì modulo $p$, số $a$ vừa là nghiệm của một phần cũ, vừa là nghiệm của phần mới. Khi đó $a$ là nghiệm kép của $x^n-1$. Tại nghiệm kép thì đạo hàm $nx^{n-1}$ cũng bằng 0. Nhưng $p$ không là ước của $n$, cũng không là ước của $a$. Để có danh sách vô tận, ta thay $x$ bằng một bội đủ lớn của $n\,p_1p_2\cdots p_r$. Giá trị của $\Phi_n$ khi ấy đồng dư với $1$ hoặc $-1$ modulo $n$ và modulo mỗi số nguyên tố trong danh sách, vì hệ số tự do của $\Phi_n$ là $1$ hoặc $-1$.
+Vì sao vũ công không về vạch 1 sớm hơn? Nếu cô về sau $d<n$ bước thì modulo $p$, số $a$ vừa là nghiệm của một phần cũ, vừa là nghiệm của phần mới. Khi đó $a$ là nghiệm kép của $x^n-1$. Tại nghiệm kép thì đạo hàm $nx^{n-1}$ cũng bằng 0. Nhưng $p$ không là ước của $n$, cũng không là ước của $a$. Để có danh sách vô tận, ta thay $x$ bằng một bội đủ lớn của $n\,p_1p_2\cdots p_r$. Giá trị của $\Phi_n$ khi ấy đồng dư với $1$ hoặc $-1$ modulo $n$ và modulo mỗi số nguyên tố trong danh sách, vì hệ số tự do của $\Phi_n$ là $1$ hoặc $-1$.
 
 ## Sổ tay của Alice
 
@@ -184,7 +188,7 @@ Vì sao vũ công không về nhà sớm hơn? Nếu cô về sau $d<n$ bước 
 |---|---|---|
 | $4N-1$ | Trái nhân trái vẫn là trái | Tìm một nhà mới bên phải |
 | $a^2+1$ | Vũ công có vòng bốn bước | Tìm một nhà mới bên trái |
-| Phần mới $\Phi_n$ | Những giờ chỉ thuộc về cả mặt đồng hồ | Tìm số nguyên tố chia cho $n$ dư 1 |
+| Phần mới $\Phi_n$ | Phần cuối hàng, chưa hàng nào ở trên có | Tìm số nguyên tố chia cho $n$ dư 1 |
 | Định lý Dirichlet | Cửa mở, trừ khi có ước chung khóa lại | Biết cấp số cộng nào chứa vô số số nguyên tố |
 | Chia phần bằng nhau | Cuộc đua hơn nhau vài nhà | Phân biệt tỉ lệ với số lượng |
 
@@ -200,10 +204,10 @@ Vì sao vũ công không về nhà sớm hơn? Nếu cô về sau $d<n$ bước 
 
 ## Ghi chú lịch sử
 
-**Một định lý đơn giản chưa có chứng minh.** Năm 1785 Adrien-Marie Legendre nói rằng sau mỗi cánh cửa mở có vô số số nguyên tố, nhưng ông không đưa ra chứng minh. Ngày 27 tháng 7 năm 1837, Gustav Lejeune Dirichlet đọc một chứng minh trước Viện Hàn lâm Berlin. "Cho đến nay chưa có chứng minh nào cho định lý đơn giản này," ông viết trong bài. Ông làm việc với những tổng vô hạn theo các số nguyên tố, mỗi cửa một tổng, và chỉ ra rằng không tổng nào dừng ở một mức hữu hạn. Nhờ vậy giải tích, môn học về những thứ liên tục, lên tiếng được về các số dư. Cái bát trên xe của bà Tullakarr là trường hợp đơn giản nhất của cách làm ấy.
+**Một định lý đơn giản chưa có chứng minh.** Năm 1785 Adrien-Marie Legendre nói rằng sau mỗi cánh cửa mở có vô số số nguyên tố, nhưng ông không đưa ra chứng minh. Ngày 27 tháng 7 năm 1837, Gustav Lejeune Dirichlet đọc một chứng minh trước Viện Hàn lâm Berlin. "Cho đến nay chưa có chứng minh nào cho định lý đơn giản này," ông viết trong bài. Ông làm việc với những tổng vô hạn theo các số nguyên tố, mỗi cửa một tổng, và chỉ ra rằng không tổng nào dừng ở một mức hữu hạn. Cái bát trên xe của bà Tullakarr là trường hợp đơn giản nhất của cách làm ấy.
 
 *Nguồn: P. G. Lejeune Dirichlet, bài báo năm 1837 về các số nguyên tố trong cấp số cộng, bản dịch tiếng Anh của R. Stephan, arXiv 0808.1408, và MacTutor, "Adrien-Marie Legendre".*
 
-**Bức thư về cuộc đua.** Ngày 23 tháng 3 năm 1853, Pafnuty Chebyshev viết cho Paul Fuss rằng có "một sự khác biệt đáng chú ý trong cách các số nguyên tố chia ra hai dạng $4n+3$, $4n+1$". Theo ông, dạng thứ nhất có nhiều số hơn hẳn dạng thứ hai. Andrew Granville và Greg Martin kể lại cuộc đua vẫn chạy từ đó đến nay. Đội bên trái dẫn trước lần đầu ở 26 861, và ngay số nguyên tố kế tiếp thì tỉ số lại hòa. Ai ngừng đếm ở một mốc còn sớm có thể tưởng việc dẫn trước là một định luật. Phải đi thật lâu mới thấy hai phần bằng nhau.
+**Bức thư về cuộc đua.** Ngày 23 tháng 3 năm 1853, Pafnuty Chebyshev viết cho Paul Fuss rằng có "một sự khác biệt đáng chú ý trong cách các số nguyên tố chia ra hai dạng $4n+3$, $4n+1$". Theo ông, dạng thứ nhất có nhiều số hơn hẳn dạng thứ hai. Andrew Granville và Greg Martin kể lại cuộc đua vẫn chạy từ đó đến nay. Đội bên trái dẫn trước lần đầu ở 26 861, và ngay số nguyên tố kế tiếp thì tỉ số lại hòa. Phải đi thật lâu mới thấy hai phần bằng nhau.
 
 *Nguồn: A. Granville và G. Martin, "Prime Number Races", arXiv math/0408319.*
