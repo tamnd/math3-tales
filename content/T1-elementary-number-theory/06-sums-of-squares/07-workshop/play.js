@@ -29,7 +29,7 @@ Tales.start('cross-walk', (box, lang) => {
   }
   function tell() {
     const [x, y, z] = m, n = LOADS[at], cross = x === y, ready = y === z;
-    let s = vi ? `Xe ${n} viên, cối xay ${name(m)}: sàn giữa ${x * x} viên, mỗi cánh ${y} × ${z}. Số điệu nhảy: ${dances}. ` : `Load ${n}, mill ${name(m)}: ${x * x} in the middle, each sail ${y} × ${z}. Dances: ${dances}. `;
+    let s = vi ? `Xe ${n} viên, cối xay ${name(m)}: sàn giữa ${x * x} viên, mỗi cánh ${y} × ${z}. Số lần nhảy: ${dances}. ` : `Load ${n}, mill ${name(m)}: ${x * x} in the middle, each sail ${y} × ${z}. Dances: ${dances}. `;
     if (ready) s += vi ? `Cánh đã vuông! ${n} = ${x * x} + ${4 * y * y}. ` : `The sails are square! ${n} = ${x * x} + ${4 * y * y}. `;
     else if (cross && dances) s += vi ? 'Lại là một chữ thập, và đường đi hết ở đây. ' : 'This is a cross again, and here the road ends. ';
     else if (cross) s += vi ? 'Đây là một chữ thập. ' : 'This is a cross. ';
@@ -46,10 +46,11 @@ Tales.start('cross-walk', (box, lang) => {
   }
   const dance = f => () => {
     const next = f(m);
-    if (same(next, m)) news = f === turn ? (vi ? 'Quay cánh thì vẫn thế: cối xay này lẻ loi trong điệu thứ nhất.' : 'Turning changes nothing: this mill is alone in the first dance.') : (vi ? 'Đường viền này chỉ có một sàn giữa: cối xay này lẻ loi trong điệu thứ hai.' : 'This outline has only one middle: this mill is alone in the second dance.');
+    if (same(next, m)) news = f === turn ? (vi ? 'Xoay cánh thì vẫn thế: cối xay này đứng một mình trong điệu thứ nhất.' : 'Turning changes nothing: this mill is alone in the first dance.') : (vi ? 'Đường viền này chỉ có một sàn giữa: cối xay này đứng một mình trong điệu thứ hai.' : 'This outline has only one middle: this mill is alone in the second dance.');
     else {
-      if (f === outline && !equal(cells(m, flip), cells(next, flip))) flip = !flip;
-      m = next; dances++; news = '';
+      const mirror = f === outline && !equal(cells(m, flip), cells(next, flip));
+      if (mirror) flip = !flip;
+      m = next; dances++; news = !mirror ? '' : vi ? 'Đường viền vẫn thế, nhưng bây giờ các cánh xoay theo chiều ngược lại.' : 'The outline is the same, but now the sails go round the other way.';
     }
     show();
   };
@@ -57,7 +58,7 @@ Tales.start('cross-walk', (box, lang) => {
   const second = button(vi ? 'Chữ thập kia' : 'The other cross', vi ? 'Bắt đầu lại từ chữ thập kia' : 'Begin again at the other cross', () => { other = !other; begin(); });
   box.append(svg, say,
     el('div', { class: 'row' },
-      button(vi ? '1. Quay cánh' : '1. Turn the sails', vi ? 'Điệu thứ nhất: quay các cánh' : 'First dance: turn the sails', dance(turn)),
+      button(vi ? '1. Xoay cánh' : '1. Turn the sails', vi ? 'Điệu thứ nhất: xoay các cánh' : 'First dance: turn the sails', dance(turn)),
       button(vi ? '2. Giữ đường viền' : '2. Keep the outline', vi ? 'Điệu thứ hai: giữ đường viền, đổi sàn giữa' : 'Second dance: keep the outline and change the middle', dance(outline))),
     el('div', { class: 'row' },
       button(vi ? 'Làm lại' : 'Start again', vi ? 'Trở về chữ thập' : 'Back to the cross', begin),
@@ -82,6 +83,9 @@ Tales.start('bent-cart', (box, lang) => {
     const kids = [], [x, y] = way[way.length - 1], [a, b] = STEP[facing];
     for (let v = -4; v <= 9; v++) kids.push(el('line', { x1: X(v), x2: X(v), y1: Y(-4), y2: Y(5), stroke: GREY, 'stroke-width': 1 }));
     for (let v = -4; v <= 5; v++) kids.push(el('line', { x1: X(-4), x2: X(9), y1: Y(v), y2: Y(v), stroke: GREY, 'stroke-width': 1 }));
+    const mark = (px, py, v) => kids.push(el('text', { x: px, y: py, 'text-anchor': 'middle', 'font-size': 14, fill: INK }, String(v).replace('-', '−')));
+    for (let v = -4; v <= 9; v++) mark(X(v), Y(-4) + 18, v);
+    for (let v = -4; v <= 5; v++) mark(X(-4) - 18, Y(v) + 5, v);
     kids.push(el('circle', { cx: X(0), cy: Y(0), r: 9, fill: '#fff', stroke: INK, 'stroke-width': 3 }));
     HOUSES.forEach(([p, q], i) => kids.push(
       el('path', { d: `M${X(p) - 13} ${Y(q) + 11}v-15l13 -12l13 12v15z`, fill: done.has(i) ? '#b5d6c6' : '#fff', stroke: GREEN, 'stroke-width': 2.5 })));

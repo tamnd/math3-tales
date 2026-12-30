@@ -1,6 +1,4 @@
-"""The seven pictures of the workshop of T1 6: three questions, a cross, two walks, the yard of the cart, a plate, and two floors that want to be one."""
-from math import isqrt
-
+"""The six pictures of the workshop of T1 6: three questions, a cross, two walks, the yard of the cart, and two floors that want to be one."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import HOUSES, crosses, walk
@@ -10,35 +8,34 @@ TEXT = {
     'en': dict(
         ask=[['Is it a', 'square?'], ['Do primes that leave 3', 'come an even number', 'of times?'], ['Divide by 4 as long as', 'you can. Does the rest', 'leave 7 by 8?']],
         yes='yes', no='no', floors=['1 floor', '2 floors', '4 floors', '3 floors'], cross='the cross (1, 1, 7)', sum='1 + 4 · 7 = 29', cross1='cross', square='square sails',
-        first='first dance', second='second dance', house=dict(bakery='bakery', school='school', mayor='mayor', goose='goose'), well='well', step='first turn',
-        plate='radius 5', two='25 + 25 = 50', one='49', left='and 1',
+        mirror='17 tiles, second dance', first='first dance', second='second dance', house=dict(bakery='bakery', school='school', mayor='mayor', goose='goose'), well='well', step='first turn',
+        two='25 + 25 = 50', one='49', left='1 left over',
         titles=['Three questions in a row. Yes to the first gives one floor, yes to the second two, yes to the third four, and no to all gives three',
-                'A windmill in the form of a cross: one tile in the middle and four sails with seven tiles each',
+                'Left: a windmill in the form of a cross, one tile in the middle and four sails with seven tiles each. Right: the mills (3, 2, 1) and (1, 2, 2) with the same outline, the second with sails that go round the other way',
                 'Two chains of mills with 65 tiles. Nine mills lead from the cross (1, 1, 16) to (1, 4, 4), seven from the cross (5, 5, 2) to (7, 2, 2)',
                 'Squared paper with the well and four houses: the bakery at 3 and 4, the school at 1 and 3, the mayor at 5 and 0, the goose at 3 and 1',
                 'The same yard. One crossing in five is blue, and three of the houses are on blue ones. The goose is not',
-                'A circle with radius 5 on squared paper. The crossings inside and on it are marked, and the columns have 1, 7, 9, 9, 9, 11, 9, 9, 9, 7 and 1',
                 'Two floors of five by five tiles, an arrow, and one floor of seven by seven with a single tile beside it']),
     'vi': dict(
-        ask=[['Có phải là số', 'chính phương?'], ['Số nguyên tố dư 3', 'nào cũng có mặt', 'một số chẵn lần?'], ['Chia cho 4 đến khi hết', 'chia được. Còn lại', 'chia 8 dư 7?']],
+        ask=[['Có phải là số', 'chính phương?'], ['Số nguyên tố dư 3', 'nào cũng có mặt', 'một số chẵn lần?'], ['Chia cho 4 chừng nào', 'còn chia hết. Số còn lại', 'chia 8 có dư 7?']],
         yes='có', no='không', floors=['1 sàn', '2 sàn', '4 sàn', '3 sàn'], cross='chữ thập (1, 1, 7)', sum='1 + 4 · 7 = 29', cross1='chữ thập', square='cánh vuông',
-        first='điệu thứ nhất', second='điệu thứ hai', house=dict(bakery='lò bánh', school='trường học', mayor='trưởng làng', goose='con ngỗng'), well='giếng', step='vòng đầu',
-        plate='bán kính 5', two='25 + 25 = 50', one='49', left='và 1',
+        mirror='17 viên, điệu thứ hai', first='điệu thứ nhất', second='điệu thứ hai', house=dict(bakery='lò bánh', school='trường học', mayor='trưởng làng', goose='con ngỗng'), well='giếng', step='vòng đầu',
+        two='25 + 25 = 50', one='49', left='thừa 1',
         titles=['Ba câu hỏi nối tiếp. Có ở câu đầu là một sàn, có ở câu hai là hai sàn, có ở câu ba là bốn sàn, không ở cả ba câu là ba sàn',
-                'Cối xay hình chữ thập: một viên ở giữa và bốn cánh, mỗi cánh bảy viên',
+                'Bên trái: cối xay hình chữ thập, một viên ở giữa và bốn cánh, mỗi cánh bảy viên. Bên phải: hai cối xay (3, 2, 1) và (1, 2, 2) có cùng đường viền, cánh của cối sau xoay theo chiều ngược lại',
                 'Hai dãy cối xay có 65 viên. Chín cối xay đi từ chữ thập (1, 1, 16) đến (1, 4, 4), bảy cối xay đi từ chữ thập (5, 5, 2) đến (7, 2, 2)',
                 'Giấy kẻ ô với cái giếng và bốn nơi: lò bánh ở 3 và 4, trường học ở 1 và 3, trưởng làng ở 5 và 0, con ngỗng ở 3 và 1',
                 'Vẫn khu làng ấy. Cứ năm ngã tư có một ngã tư màu xanh, và ba nơi nằm trên ngã tư màu xanh. Con ngỗng thì không',
-                'Đường tròn bán kính 5 trên giấy kẻ ô. Các ngã tư ở trong và ở trên đường tròn được đánh dấu, các cột có 1, 7, 9, 9, 9, 11, 9, 9, 9, 7 và 1',
                 'Hai sàn năm nhân năm viên, một mũi tên, và một sàn bảy nhân bảy với một viên lẻ bên cạnh']),
 }
 
 
-def mill(s, cx, cy, k, m, edge=1.5):
-    """The mill m with its centre at (cx, cy) and tiles of width k, in the colours of tale 6.2."""
+def mill(s, cx, cy, k, m, edge=1.5, mirror=False):
+    """The mill m with its centre at (cx, cy) and tiles of width k, in the colours of tale 6.2, or its mirror image."""
     x, y, z = m
     c = x / 2
     for a, b, w, h, colour, opacity in ((-c, -c, x, x, BLUE, .5), (-c, c, y, z, ORANGE, .3), (c, c - y, z, y, GREEN, .3), (c - y, -c - z, y, z, ORANGE, .3), (-c - z, -c, z, y, GREEN, .3)):
+        a = -a - w if mirror else a
         for i in range(w):
             for j in range(h):
                 s.rect(cx + (a + i) * k + .4, cy - (b + j + 1) * k + .4, k - .8, k - .8, colour, colour, .6, 1, opacity)
@@ -69,9 +66,14 @@ def questions(t, num):
 
 def cross29(t, num):
     s = Sheet(700, 330)
-    mill(s, 250, 165, 20, (1, 1, 7), 2)
-    s.text(440, 230, t['cross'], at='start', bold=True)
-    s.text(440, 258, t['sum'], at='start')
+    mill(s, 160, 165, 20, (1, 1, 7), 2)
+    s.text(182, 230, t['cross'], at='start', bold=True)
+    s.text(182, 256, t['sum'], at='start')
+    s.text(530, 50, t['mirror'])
+    for x, m in ((430, (3, 2, 1)), (630, (1, 2, 2))):
+        mill(s, x, 150, 22, m, 2, m[0] == 1)
+        s.text(x, 240, '({}, {}, {})'.format(*m), bold=True)
+    s.arrow(500, 150, 560, 150, INK, 2.5)
     return s
 
 
@@ -102,11 +104,15 @@ def two_walks(t, num):
 def yard(t, num, answer=False):
     s, u = Sheet(700, 430), 42
     def at(x, y): return 280 + x * u, 230 - y * u
-    for x in range(-4, 7):
+    for x in range(-4, 8):
         s.line(*at(x, -4), *at(x, 5), GREY, .7)
     for y in range(-4, 6):
-        s.line(*at(-4, y), *at(6, y), GREY, .7)
-    for x in range(-4, 7):
+        s.line(*at(-4, y), *at(7, y), GREY, .7)
+    for x in range(-4, 8):
+        s.text(at(x, 0)[0], 420, str(x).replace('-', '−'), size=14)
+    for y in range(-4, 6):
+        s.text(90, at(0, y)[1] + 5, str(y).replace('-', '−'), size=14)
+    for x in range(-4, 8):
         for y in range(-4, 6):
             if answer and (x - 2 * y) % 5 == 0:
                 s.dot(*at(x, y), BLUE, 7)
@@ -131,24 +137,6 @@ def blue_yard(t, num):
     return yard(t, num, True)
 
 
-def plate(t, num):
-    s, u = Sheet(700, 400), 30
-    def at(x, y): return 350 + x * u, 178 - y * u
-    for v in range(-5, 6):
-        s.line(*at(v, -5.5), *at(v, 5.5), GREY, .7)
-        s.line(*at(-5.5, v), *at(5.5, v), GREY, .7)
-    s.add(f'<circle cx="350" cy="178" r="{5 * u}" fill="{ORANGE}" fill-opacity=".12" stroke="{ORANGE}" stroke-width="2.5"/>')
-    for x in range(-5, 6):
-        h = isqrt(25 - x * x)
-        for y in range(-h, h + 1):
-            s.dot(*at(x, y), BLUE, 5)
-        s.text(at(x, 0)[0], 372, 2 * h + 1, bold=True)
-    s.arrow(350, 178, *at(4, 3), INK, 2.5)
-    s.text(526, 60, t['plate'], at='start')
-    s.text(530, 372, '= 81', at='start', bold=True)
-    return s
-
-
 def wedding(t, num):
     s, k = Sheet(700, 250), 24
     def floor(x, bottom, side, colour):
@@ -168,7 +156,7 @@ def wedding(t, num):
 
 
 def draw(lang, t, num):
-    pictures = (questions, cross29, two_walks, yard, blue_yard, plate, wedding)
+    pictures = (questions, cross29, two_walks, yard, blue_yard, wedding)
     for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 

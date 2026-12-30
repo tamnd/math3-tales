@@ -86,10 +86,6 @@ def pairs(n):
     return [(a, isqrt(n - a * a)) for a in range(isqrt(n), -1, -1) if 2 * a * a >= n and isqrt(n - a * a) ** 2 == n - a * a]
 
 
-def plate(r):
-    return sum(1 for x in range(-r, r + 1) for y in range(-r, r + 1) if x * x + y * y <= r * r)
-
-
 if __name__ == '__main__':
     need = least(3000)
     assert all(need[n] == three_questions(n) for n in range(1, 3001))
@@ -103,9 +99,6 @@ if __name__ == '__main__':
                      (21, 4, 3, (3, 3, 1)), (33, 10, 9, (3, 3, 2)), (65, 16, 8, (1, 4, 4))]
     assert crosses(65) == [(1, 1, 16), (5, 5, 2)] and walk((5, 5, 2))[-1] == (7, 2, 2) and len(walk((5, 5, 2))) == 7
     assert walk((1, 1, 7)) == [(1, 1, 7), (1, 7, 1), (3, 1, 5), (3, 5, 1), (5, 1, 1)]
-    prime = [p for p in range(5, 230, 4) if primes_of(p) == {p: 1}]
-    assert [p for p in prime if len(walk((1, 1, (p - 1) // 4))) != len(mills(p))] == [229]
-    assert len(mills(229)) == 29 and len(walk((1, 1, 57))) == 15 and walk((1, 1, 57))[-1] == (15, 1, 1)
     all_places = set().union(*(reach(k) for k in range(9)))
     assert all((x - 2 * y) % 5 == 0 for x, y in all_places)
     assert all(((x, y) in all_places) == ((x - 2 * y) % 5 == 0) for x in range(-6, 7) for y in range(-6, 7))
@@ -117,9 +110,7 @@ if __name__ == '__main__':
     assert pairs(65) == [(8, 1), (7, 4)] and 16 ** 2 + 63 ** 2 == 65 ** 2 == 33 ** 2 + 56 ** 2
     assert pairs(1105) == [(33, 4), (32, 9), (31, 12), (24, 23)] and 5 * 13 * 17 == 1105
     assert (1 - 1j) * (2 + 1j) ** 2 == 7 + 1j and (2 - 1j) * (1 + 1j) == 3 + 1j and (7 - 2) % 5 == 0
-    assert plate(5) == 81 and plate(20) == 1257 and [2 * isqrt(25 - x * x) + 1 for x in range(6)] == [11, 9, 9, 9, 7, 1]
     def full(n): return any(a * a + b * b + c * c + d * d == n for a in range(1, 12) for b in range(1, a + 1) for c in range(1, b + 1) for d in range(1, c + 1))
     assert not any(full(n) for n in (2, 8, 32, 128)) and full(4) and full(7)
-    assert least(24, 3)[22:] == [8, 9, 3]
     assert 2 * 5 ** 2 == 7 ** 2 + 1 and 2 * 12 ** 2 == 17 ** 2 - 1 and not any(isqrt(2 * n * n) ** 2 == 2 * n * n for n in range(1, 5000))
     print('ok')

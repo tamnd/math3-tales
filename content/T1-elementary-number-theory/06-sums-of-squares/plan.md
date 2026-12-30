@@ -10,7 +10,7 @@ The question of the chapter: which loads can he lay, and how can he know it befo
 
 | Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| 6.1 Primes as two squares | A load is a sum of two squares, $n=x^2+y^2$, and one of the two floors may be empty | One must try for long enough | Eleven tiles, and always two are left |
+| 6.1 Primes as two squares | A load is a sum of two squares, $n=x^2+y^2$, and one of the two floors may be empty | One must try for long enough | Eleven tiles, and always some are left |
 | 6.1 | A square leaves 0 or 1 when it is divided by 4. An odd square is one tile and four equal rectangles round it | The remainder of a square can be anything | Oliver carries the floors away with a tray for four tiles |
 | 6.1 | So a sum of two squares never leaves 3. This is a proof for all sizes at once | The large loads could behave in another way | The table of the loads |
 | 6.1 | Remainder 1 is no promise: 21 and 33 fail. Both are composite | No obstacle means that it works | Oliver loses the bet with 21 |
@@ -20,7 +20,7 @@ The question of the chapter: which loads can he lay, and how can he know it befo
 | 6.2 Zagier's proof | If each dancer has a partner except some, the number of those who are alone is even or odd together with the whole number | One must know who is alone to know that somebody is | Gloves in a box |
 | 6.2 | The windmills of $p$: $x^2+4yz=p$. A windmill with square arms is a floor of two squares | A new picture cannot help | A windmill lies on the barn floor |
 | 6.2 | First dance: turn the arms, $(x,y,z)\to(x,z,y)$. Alone is only a mill with square arms | | 13 has three mills |
-| 6.2 | Second dance: keep the outline and choose the other middle square. Alone is only the cross | An outline has only one middle | Euclid sits on another tile, and the mill has another middle |
+| 6.2 | Second dance: keep the outline and choose the other middle square. The new mill can be a mirror image, and that is the same mill. Alone is only the cross, $x=y$ | An outline has only one middle | Euclid sits on another tile, and the mill has another middle |
 | 6.2 | For a prime there is one cross only. So the number of mills is odd, and in the first dance somebody is alone | The proof must find the two squares | The whole proof in four lines |
 | 6.2 | It breaks for 21: two crosses. For 11 there is no mill at all | Prime is only a decoration | The four mills of 21 |
 | 6.2 | The two dances in turn lead from the cross to the squares | A proof of existence helps nobody to find | The walk for 17 |
@@ -32,10 +32,10 @@ The question of the chapter: which loads can he lay, and how can he know it befo
 | 6.3 | The number of floors: divisors that leave 1 minus divisors that leave 3, times 4 | Larger loads have more floors | 65 has 16, and 57 of the first 100 loads have none |
 | 6.3 | On the average a load has $\pi$ floors: points in a circle | The wild numbers have no average | A plate on squared paper |
 | 6.4 Gaussian integers | A number $a+bi$ is an address, and $i$ is a quarter turn, so $i^2=-1$ | $\sqrt{-1}$ is a mystery | A parcel comes back from the village |
-| 6.4 | The norm $a^2+b^2$ is the area of the tile, and norms multiply | | The tilted tile of area 5 |
+| 6.4 | The norm $a^2+b^2$ is the area of the tilted tile, and norms multiply | | The tilted tile of area 5 |
 | 6.4 | 5 falls apart as $(2+i)(2-i)$, and 3 does not. Units are the four turns | Prime is prime, wherever one is | Five is no prime in this village |
 | 6.4 | Division with a remainder: the nearest corner of the tilted grid is never far | Division needs an order of size on a line | $5+3i$ by $2+i$ |
-| 6.4 | So there is only one factorization, and this can fail in another grid | Unique factorization is true everywhere | 6 in the village with long blocks |
+| 6.4 | So a prime that divides a product divides a factor (shown with $2+i$), there is only one factorization, and this can fail in another grid | Unique factorization is true everywhere | 6 in the village with long blocks |
 | 6.4 | A second proof of Fermat: 13 divides $(5+i)(5-i)$ and neither factor | | 13 meets a product |
 | 6.4 | The reason for the count of 6.3, and a fast way to find the squares | | The four choices for 65 |
 | 6.5 Four squares | Each number is a sum of four squares, and some can be 0 | Four works for small loads only | The village of seven sends a cake again |
@@ -60,4 +60,5 @@ The question of the chapter: which loads can he lay, and how can he know it befo
 - Rennagrun is "bác Rennagrun" and "thợ lát sàn" in each Vietnamese tale.
 - Loads, floors, tiles: "xe gạch", "sàn", "viên gạch". The remainder by 4 is "số dư khi chia cho 4".
 - A floor with 0 tiles is allowed and is called empty.
+- One name for one thing in Vietnamese: the walk is "chuyến đi", the sails "xoay", a mill or a number that is alone is "đứng một mình" or "lẻ loi", street and lane are "đường" and "ngõ", a factor is "thừa số", Euler's identity is "hằng đẳng thức Euler". Euclid is the cat, so the algorithm is "thuật toán Euclid". A wooden block of 6.6 is "viên gỗ", a cube is "khối lập phương".
 - 6.1 takes from Chapter 3 that $-1$ is a square modulo a prime that leaves 1 by 4. 6.2 does not need it. 6.3 needs the other half: $-1$ is not a square if the prime leaves 3.
