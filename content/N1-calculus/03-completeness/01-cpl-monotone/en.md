@@ -1,239 +1,189 @@
 ---
 title: The Water That Never Runs Over
+form: 2
+quote: "The water in lock one will stop where it stops. The office wishes to know this place by Friday."
+by: "The Harbour Office, in red ink"
 ---
 
-::: riddle
-| It climbs to me by night and day
-| and passes stone by stone.
-| Whatever lies below, it takes,
-| but me it leaves alone.
+The form had nineteen boxes, and Kolumm had filled in eighteen of them. The nineteenth asked at what height the water in lock one comes to rest. He had written "somewhere", and the Harbour Office had sent the form back.
 
-*Chapter 3. The Locks That Only Rise*
+Kolumm keeps a stair of eleven locks beside the river. A lock is a stone box with a gate at each end. A boat goes in at the bottom, water is let in, and the boat rises until it can go on into the next box. He is a thin man with ink on both cuffs, and he told Alice, Oliver and Professor Abel why nobody would be going on today. In lock one the water follows the rule book. A bell rings each hour. At the first bell Kolumm lets in one metre of water, at the second a quarter of a metre, at the third a ninth, and at bell $n$ it is $\frac1{n^2}$ of a metre. The rule book has no last bell. After each bell he makes a chalk mark on the wall.
+
+| Bell | Water let in (m) | Height of the mark (m) |
+|---:|---:|---:|
+| 1 | 1 | 1.000 |
+| 2 | 1/4 | 1.250 |
+| 3 | 1/9 | 1.361 |
+| 4 | 1/16 | 1.424 |
+| 5 | 1/25 | 1.464 |
+| 10 | 1/100 | 1.550 |
+| 100 | 1/10000 | 1.635 |
+
+![Figure 1. Lock one with the marks of the first five bells. The edge of the wall is at 2 metres.](figs/01-en.svg)
+
+How can anybody know that this water comes to rest, if nobody can say where?
+
+## The marks keep one direction
+
+The marks are a **sequence**: one number for each bell, $a_1,a_2,a_3$ and so on without end. No water ever leaves lock one, so each mark is at least as high as the mark before it. Such a sequence is called **increasing**. If each number is at most as large as the one before it, the sequence is **decreasing**. A sequence that keeps to one of the two directions is called **monotone**. It may stand still for a while. It may not turn round.
+
+But increasing is not enough. If Kolumm let in half a metre at each bell, that water would keep one direction too, and it would be in his kitchen by evening.
+
+So does the water of the rule book run over? The wall is two metres high. Up to now every mark has been lower than that, but Alice did not want to stand there until the last bell. She made a promise instead: *after bell $n$ at least $\frac1n$ of a metre is still free below the edge.*
+
+After bell 1 it is true, for one metre is free. After bell 2 there should be a half, and there is three quarters. Now go from bell 2 to bell 3. The promise shrinks from a half to a third, so a sixth of a metre may be used up. Kolumm lets in only a ninth. The promise holds again.
+
+![Figure 2. What the promise lets Kolumm use, and what he lets in. The orange bar is always the shorter one.](figs/02-en.svg)
+
+It goes like this at every bell. From $\frac1{n-1}$ to $\frac1n$ the promise shrinks by
+
+$$\frac1{n-1}-\frac1n=\frac1{(n-1)\,n},\qquad\text{and}\qquad\frac1{n\cdot n}<\frac1{(n-1)\,n}.$$
+
+What he lets in is less than what may be used, whichever bell it is. There is always a little free wall, and the water never reaches the edge. The sequence is **bounded above**, and $2$ is an upper bound: a number that no mark ever passes.
+
+## Oliver's shoes
+
+Oliver took this to mean that the water would come to rest at the edge. To be near when it happened, he climbed down the ladder in the lock and sat on a rung with his shoes just over the water.
+
+Let us call a height *dry* if no mark ever gets above it, at no bell whatever. Two metres is dry; Alice has just shown it. Oliver wanted the lowest place with dry shoes. He sat at $1.5$ metres, and bell 7 drove him away. He sat at $1.6$, and at bell 22 he emptied his shoes again. After that he sat a little below $1.7$, and there he stayed dry through the whole evening. It proved nothing. One wet shoe shows that a height is not dry. A dry shoe shows only that it is early.
+
+::: {.verse}
+**The Sitter on the Ladder**
+
+| He sat on a rung and his stockings got wet,
+|     So he moved a bit up and sat down.
+| "The bell," he remarked, "hasn't got to me yet,"
+|     And it rang, and he moved, with a frown.
+|
+| Two metres is dry, but it's rather too high
+|     For a person who likes to sit low.
+| Which rung is the lowest that always stays dry?
+|     It is there. But the shoes do not know.
 :::
 
-::: sofar
-**The story so far.** On Saturday evening the mail boat reached the lowest of eleven locks, and the mail went over to the last ship of the winter. Beside the locks a row of lamps climbs a hill. Each step of it is smaller than the one before, and still no height is too high for them. Oliver has understood this, and he is proud of it. In the lock below, the water rises too, each hour a little less.
+Is there a lowest dry height at all? This is a question about numbers and not about shoes, and Chapter 1 has answered it. The number line has no gaps: if a collection of numbers has an upper bound, it has a lowest upper bound, its **supremum**. The marks have the upper bound $2$. So there is a lowest dry height, and we call it $s$. We do not know how high $s$ is. We know that it is there.
+
+![Figure 3. Wet heights and dry heights. The border between them is s, the lowest height that stays dry for ever.](figs/03-en.svg)
+
+## The water comes to rest at s
+
+What does it mean that the water comes to rest at $s$? It is the bet of the last chapter. You name how near, as small as you like. I name a bell from which on every mark is that near to $s$. If I can always answer, then $s$ is the **limit** of the marks, and one says that they converge to $s$.
+
+"A hundredth of a metre," said Kolumm.
+
+Alice looked at the height $s-0.01$. It is lower than $s$, and $s$ is the *lowest* dry height. So $s-0.01$ is not dry, which means that some mark gets above it. Let that be the mark of bell $N$. From then on the marks can't go down, so all later ones are above $s-0.01$ too. And none of them is above $s$, because $s$ is dry. From bell $N$ on every mark lies in the last hundredth below $s$, and the bet is won.
+
+The hundredth did no work in this. With any width $\varepsilon>0$ in its place the three steps are the same:
+
+$$s-\varepsilon<a_N\le a_n\le s\qquad\text{for all }n\ge N.$$
+
+![Figure 4. One mark gets into the band below s. After that no mark can leave it.](figs/04-en.svg)
+
+The order of the moves matters. If Alice had to name her bell first, Kolumm would look at the mark of that bell, which is still a little below $s$, and ask for less than that little. She would lose each time.
+
+This is the **monotone convergence theorem**: a sequence that increases and is bounded above converges, and its limit is its supremum. It asks for two things, and it needs both.
+
+| The water | Keeps one direction? | Stays below some height? | What becomes of it |
+|---|---|---|---|
+| Lock one, by the rule book | yes | yes, below 2 m | It comes to rest |
+| Half a metre at each bell | yes | no | It passes every height you can name |
+| Up to 2 m, down to 1 m, up again | no | yes | It never comes to rest |
+
+![Figure 5. The three waters of the table. Only the first one has both properties.](figs/05-en.svg)
+
+Look at the second row once more. If an increasing sequence has no upper bound, then for each height that you name there is a mark above it, and all later marks are above it as well. So it goes to infinity. A monotone sequence has only these two ways to end.
+
+Now Kolumm knew that lock one comes to rest. The theorem does not say at what height, nor how large $N$ is. He dipped his pen and wrote in the nineteenth box: "At $s$."
+
+## Water that only falls
+
+All this can be turned upside down. A decreasing sequence that stays above some number converges too, namely to its greatest lower bound, the **infimum**.
+
+Kolumm had a use for it. He needed a square cloth of exactly two square metres to cover the well, and nobody knew how long its side had to be. A cloth $2$ metres long and $1$ metre wide has the right area and the wrong shape. The side of the square lies somewhere between $2$ and $1$, so take the middle, $1.5$. For the right area the other side must then be $2:1.5$, about $1.333$. Take the middle again, and so on. From a side $x$ one goes to the side $\frac12\left(x+\frac2x\right)$.
+
+| Step | One side (m) | The other side (m) |
+|---:|---:|---:|
+| 1 | 2 | 1 |
+| 2 | 3/2 = 1.5 | 1.333333 |
+| 3 | 17/12 = 1.416667 | 1.411765 |
+| 4 | 577/408 = 1.414216 | 1.414211 |
+
+![Figure 6. Three cloths of two square metres. The long side falls, the short side rises, and the shape goes to a square.](figs/06-en.svg)
+
+Why does the long side only fall? The square on the middle of two different numbers is larger than the rectangle made of them:
+
+$$\Bigl(\frac{x+\frac2x}2\Bigr)^2-2=\Bigl(\frac{x-\frac2x}2\Bigr)^2>0.$$
+
+So each new side is again too long for the square, the other side is too short, and the next middle is lower. The sides fall and never go below $1$. By the theorem they have a limit $L$.
+
+And now that there is a limit, one can catch it. The new side is made from the old side, and both go to $L$. In the end the rule must therefore read $L=\frac12\left(L+\frac2L\right)$. That gives $L=\frac2L$, so $L^2=2$. The side is $\sqrt2$.
+
+Each side in the table is a fraction, and no fraction has the square $2$. On a wall that knew only fractions, these marks would fall and be bounded, and they would have nowhere to rest. The theorem holds because the number line has no gaps.
+
+## First whether, then where
+
+Oliver liked the trick with $L$. He tried it on a lock in which each mark is twice as high as the one before: $1,2,4,8$ and so on. In the end $L=2L$, so $L=0$. "It comes to rest at the bottom," he called from the ladder, with the water at his chin.
+
+His sum was right. If this water had a limit, the limit would be $0$. But the sum cannot find out whether there is one. That question comes first, and for it one needs the direction and the bound.
+
+## The road so far
+
+![Figure 7. From the chalk marks to the nineteenth box.](figs/07-en.svg)
+
+::: {.verse}
+**The Nineteenth Box**
+
+| It only climbs. It has a lid.
+|     So somewhere it must stay.
+| Name me how near, and then a bell
+|     Will bring it all that way.
+|
+| Without the lid it climbs for good.
+|     If it may turn, it may.
+| And where it rests is something else
+|     To ask another day.
 :::
 
-The first fork broke at midnight.
-
-It made a sound like a small bell that has been insulted. Doors opened. A thin man in a nightshirt came along the wall of the lock with a lantern, picked up two pieces of brass, looked at them, and wrote something in a book. Then he went back to bed.
-
-At breakfast the two pieces lay on the table between the bread and the cheese.
-
-"That's the first one in my time," said the thin man. He was the keeper of the locks, and he had ink on both cuffs. "Kolumm. With a K. The other kind I have to fill in."
-
-He meant it. Beside his plate lay a form. It had eleven lines, one for each lock, and the second column had the heading *Comes to rest at*. There was nothing in it.
-
-"The numbers come from the Office," said Kolumm. "Each year in the last week of the autumn, in a brown envelope. I put them into the column, I set the forks, and the last ship goes up to the winter harbour. This year there was a letter in the envelope." He took it out of his book. *The Office is closed for the winter. Please find the numbers yourselves.*
-
-"We wanted to go up today," said the captain of the last ship. He was a large, polite man, and his ship was called the *Early Bird*. "We can wait until Saturday at eight. After that the river freezes behind us. I don't want to press anybody."
-
-![Figure 1. The stair of eleven locks. The Early Bird lies before the lowest one, and the winter harbour is at the top. Kolumm lives over lock eleven, and he does not like to talk about it.](figs/1-stair.svg)
-
-## The fork
-
-They went to look at it. From the water in lock one a rod came up, with a brass knob on it as big as a plum. The rod stood on a float, so the knob went up with the water. Kolumm had tried to do it without the Office. At ten in the evening he had looked at the knob, and it had moved less than a finger in one hour. "As good as at rest," he had said, and he had screwed the brass fork round the knob. When a fork holds, the catch of the gate comes free. When the water goes on, the fork breaks.
-
-"I had twelve forks for eleven locks," said Kolumm. "Now I've got eleven for eleven. From now on I set a fork when I know the place, and not before. No fork, no gate."
-
-![Figure 2. The rod with the knob, and the fork that belongs round it. It leaves the knob one finger of room.](figs/2-fork.svg)
-
-On the wall of the lock stood a scale, and beside it Kolumm had chalked the mark of the water at each bell. The first bell had been on Saturday at noon.
-
-| Bell | 1 | 2 | 3 | 4 | 11 | 13 | 22, now |
-|---|---|---|---|---|---|---|---|
-| Mark in metres | 1 | 1.25 | 1.361 | 1.424 | 1.558 | 1.571 | 1.600 |
-
-The evening before, Oliver had not been sure about this water. Now he had slept, and he was. He looked at the chalk, and then he looked at the captain with real pity. "It'll run over," he said.
-
-"It never runs over," said Kolumm.
-
-"I'd have said that too, until last night! But I've done the lamps. They go up less and less, and it helps nothing. Whatever height you name, they get past it. The edge of your lock is at two metres. That's a height. So I name the hour."
-
-"It *never* runs over," said Kolumm.
-
-"How do you know that?" asked Alice.
-
-"Because it never has."
-
-But when Oliver wanted to name the hour, he could not. On the hill he had always found enough lamps for the next metre. Here he added and added, and the hours got nowhere.
-
-## The holes and the door
-
-Lock one was filled by a copper band. It had square holes, and at each bell a wheel pulled the next hole in front of the pipe and left it there for the same three minutes. The first hole was one metre wide. The second was half as wide, the third a third, the fourth a quarter. The end that was used hung out of the window of the wheel house, because there was no room for it inside, and it hung in the sun.
-
-"A half, a third, a quarter," said Oliver. "Four of those are more than two metres already! You see? It's the hill again."
-
-"You've added the *sides*," said Alice.
-
-She was not looking at the band. She was looking at the shed on the other side of the path. The sun came through the copper, and on the door of the shed lay a row of bright squares.
-
-"The water doesn't care how wide a hole is. It cares how much hole there is," she said. "Half as wide and half as high, that's a quarter. You can see it. *That's* what comes in." She compared the door with the first bright square. The door was exactly as wide, and it was twice as high. "Two metres. The door goes up as far as the lock does. Oliver, pull the band!"
-
-So Oliver pulled the band to and fro, and the bright squares walked over the door, and where Alice wanted one she drew round it with Kolumm's chalk. The first one filled the lower half of the door from side to side. The second and the third stood beside each other on top of it, and there was a bit of room left at the end.
-
-"Now the row is half as high as what was free," said Alice. "Next one. Four, five, six, seven."
-
-They fitted. Four squares, and none of them was more than a quarter wide. The row was a quarter high, and again it took half of what was left.
-
-"Eight to fifteen, that's eight pieces, an eighth at the most," said Oliver. He had stopped pulling. "And then sixteen pieces, a sixteenth at the most. They *always* fit in. And each row takes half of what's free, and half of it stays free." He looked up to the top of the door, where there was a strip of bare wood. "It never gets there. It can go on as long as it likes, and it never runs over."
-
-"That is what I said," said Kolumm.
-
-"Yes," said Alice, "but now it's *true*."
-
-![Figure 3. The squares on the door of the shed. The row with two squares takes half of the free part, the row with four takes half of what is then free, and so on. The bare wood at the ends of the rows stays bare.](figs/3-door.svg)
-
-## Where?
-
-Now you know two things about lock one. The water goes up at each bell and never goes down. And it never gets past two metres. Where will it come to rest? Say it before you read on, for Oliver has already taken the pen.
-
-"At the edge," he said. "What else? It has to go up for ever, and it can't go past two. So it creeps up to two and stays there. *Comes to rest at: 2.00.*"
-
-"At last a number," said Kolumm, and he reached for a fork.
-
-"Wait!" said Alice. "The knob would never get there! Look at the ends of the rows." She put her finger on the bare wood beside square three. A half and a third are five sixths, so one sixth of the row was free, and the row was half a metre high. "No square ever comes in here. They all go higher up. So this piece stays free for ever, and it's worth eight centimetres of water. It can't get past one point nine two either."
-
-"Then it's one point nine two."
-
-"And here's the next free piece. And there." She pointed up the door. "Each time you name a place that it can't get past, I look a bit closer and find a lower one."
-
-"So how low does it go?" asked Oliver.
-
-It was a good question. It was so good that both of them heard at the same time where they had heard it before. *It could have been shorter.*
-
-"The rope maker!" said Alice. "Threads! We go through all the marks on the wall. If the water gets past a mark some day, the mark gets a red thread. If it never does, no thread. She asks two questions. Is there a thread?"
-
-"One metre. It was past that on Saturday."
-
-"Is there a place behind all the threads?"
-
-"Two metres! It doesn't have to be a good one." Oliver was hopping on one leg, because it was cold and because he was right. "Yes and yes. Then she cuts. *Tschak.* Then there *is* a first mark that the water never gets past."
-
-"And there it comes to rest," said Alice.
-
-"Says who?" asked Kolumm. He did not say it in a bad way. He had a pen in his hand and wanted to know what to write.
-
-Oliver went and stood in front of the wall. He put his thumb on a stone, a little above the chalk mark of the morning. "Say that this is the place. Then you go down a hair below it, as thin as you like. That's no longer the first one that the water never gets past, so it *does* get past it. At some bell. And after that?"
-
-"It goes up again," said Alice.
-
-"But it can't go past my thumb. And it can't go back down, because nothing ever flows out here. So it sits between the hair and my thumb, and it can never leave again. Name how near you like, and I name the bell." He took a breath. "We didn't have to be at the end of it. We only had to know that it goes up, and that there's a lid."
-
-![Figure 4. The wall of lock one. A mark that the water passes at some bell gets a red thread. A mark that it never passes gets none. The place where it comes to rest is the first one without a thread.](figs/4-threads.svg)
-
-The professor had put both hands into the pockets of his coat, and he looked at the water as one looks at an old friend in a new hat. "Rising and bounded," he murmured. "I have written that on a blackboard forty times, and I never once got my feet wet."
-
-## Two centimetres of paper
-
-"So what do I write?" asked Kolumm.
-
-"The first mark that it never gets past," said Oliver.
-
-Kolumm looked at the column. It was two centimetres wide. "How many metres is that?"
-
-It was more than 1.60, because the water stood there now, and it was less than 1.92. Alice did sums till her pencil was short, and at bell 100 she had 1.635. But the number itself did not come out, neither among the fractions that she knew nor among the roots.
-
-"Then you've told me *that* it comes to rest," said Kolumm slowly. "You haven't told me where I have to put my fork."
-
-"No," said Alice. It sounded smaller than she wanted.
-
-He thought about it for a long time. Then he took a pencil, not the pen, and made a tick beside the line of lock one, so thin that one could rub it out again.
-
-"One goes on hoping," he said, and he rang the bell, because it was ten. He had a rhyme for the bell. All the keepers of these locks had learned it with the job, and it had never come into his head that it was about anything.
-
-::: verse
-| What goes up and won't go back,
-| with a lid to stop it,
-| comes to rest at stone or crack,
-| and will never top it.
-| Name a gap, the thinnest hair:
-| wait a while, it's nearer there.
-:::
-
-::: {.play #square-holes}
-![](figs/play-still.svg)
-
-**Find the first mark without a thread.** Push the pointer to a mark and ask the lock. It tells you at which bell the water passes this mark, or that it never does. Close in on the place from both sides, until less than one centimetre is left between them. Then try the other two bands. With one of them Oliver would have been right. The other one has slits, all of them one metre high, and with that one he would be asking still. On paper, take a strip of squared paper, start with a side of 12 squares, and put squares with the sides 6, 4, 3 and so on into a door that is 12 wide and 24 high.
-:::
+Oliver hung his socks over the gate of lock two. A contract was nailed to it, about water that is lent at one hundred percent interest. "Payable in as many parts as the keeper likes," it said at the bottom. If Kolumm asks for more and more parts, does the water in lock two rise over everything, or does this one stop too, and at which number?
 
 ## The mathematical secret
 
-A sequence is **increasing** if $a_n\le a_{n+1}$ for each $n$, and it is **bounded above** if one number $b$ is at least as large as all its terms. The **monotone convergence theorem** says:
+> **Monotone.** A sequence $(a_n)$ is increasing if $a_n\le a_{n+1}$ for all $n$, decreasing if $a_n\ge a_{n+1}$ for all $n$, and monotone if it is one of the two.
+>
+> **Monotone convergence theorem.** An increasing sequence that is bounded above converges, and $\lim a_n=\sup a_n$. A decreasing sequence that is bounded below converges, and $\lim a_n=\inf a_n$. So a monotone sequence converges exactly when it is bounded.
+>
+> **Without a bound** an increasing sequence tends to $\infty$.
+>
+> **Sequences with a rule** $a_{n+1}=f(a_n)$: first show a bound and a direction, and then find $L$ from $L=f(L)$, where $f$ must be continuous at $L$.
 
-> If a sequence of real numbers is increasing and bounded above, it converges, and its limit is the supremum of its terms.
+The sign $\sup$ is read "supremum" and stands for the lowest upper bound, and $\inf$ for the greatest lower bound. Continuous means that $f(a_n)$ goes to $f(L)$ when $a_n$ goes to $L$. For the rule of the cloth this is true because $L$ is not $0$.
 
-The proof is the thumb of Oliver. Let $s$ be the supremum, and let $\varepsilon>0$. Because $s-\varepsilon$ is no longer an upper bound, there is an $N$ with $a_N>s-\varepsilon$. For each $n\ge N$ we have $s-\varepsilon<a_N\le a_n\le s$. So $|a_n-s|<\varepsilon$ from $N$ on.
+## Alice's notebook
 
-Both conditions are necessary. Without the lid you have the lamps on the hill, and the sequence goes to infinity. Without "it only rises" you have the row that jumps to and fro. The theorem also needs the rope without gaps: with fractions only, there may be no first mark. A sequence that only falls and has a floor converges in the same way.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Monotone | Marks that never turn round | One look at the direction instead of a look at everything |
+| Bounded above | Free wall after each bell | It takes away the way to infinity |
+| Supremum | The lowest place with dry shoes | It names the place before anybody has seen it |
+| Convergence | A band that no mark leaves again | To be sure without knowing where |
+| $L=f(L)$ | The cloth that becomes a square | Find the place, when there is one |
 
-Now that we know *that* there is a limit, we may use it in a calculation. In a lock with $a_1=1$ and $a_{n+1}=\sqrt{2+a_n}$ the water rises and stays below 2. So it has a limit $L$, and then $L=\sqrt{2+L}$ must hold. This gives $L=2$. But first the theorem, and then the equation! For $a_1=1$ and $a_{n+1}=2a_n$ the equation $L=2L$ also has an answer, $L=0$, and the numbers $1,2,4,8$ laugh at it.
+## Think about it
 
-## Puzzles
+1. A sequence starts with $a_1=1$, and the next number is always $\sqrt{2+a_n}$. It begins $1,\ 1.732,\ 1.932,\ 1.983$. Show that it stays below $2$ and increases. Where does it go?
+2. In the proof the marks of lock one were not allowed to go down. At which step does the proof break if they may?
+3. A sequence increases, and all its numbers are below $5$. Must its limit be $5$? Can its limit be $5$?
 
-1. The band of another lock has holes that let in $\frac12$, $\frac14$, $\frac18$ and so on, in metres of water. Where does the water come to rest, and why can one say the number here?
-2. In lock one, show without the door that the water stays below 2. A hint: $\frac1{n^2}<\frac1{n-1}-\frac1n$ for $n\ge2$.
-3. Heron of Alexandria finds $\sqrt2$ with this rule: take a number $x$, and take the middle between $x$ and $\frac2x$. Then do it again. Start with 2. Does the sequence rise or fall, and what is the lid or the floor?
-
-::: answers
-**1.** At 1. At each bell half of what was free is filled, so after $n$ bells $\frac1{2^n}$ is free. There is a name for what is missing, and so there is a name for the place. **2.** The water at bell $n$ is less than $1+\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\dots+\left(\frac1{n-1}-\frac1n\right)$. All the terms in the middle cancel, and $2-\frac1n$ is left. **3.** It goes 2, then 1.5, then 1.41667, then 1.414216. From the first step on it falls, and $\sqrt2$ is a floor, because the middle between $x$ and $\frac2x$ is never less than $\sqrt2$. So there is a limit $L$, it is halfway between $L$ and $\frac2L$, and this gives $L^2=2$.
+::: {.answers}
+**Answers.** 1. If $a_n<2$, then $2+a_n<4$, and its root is below $2$ again. If $0<a<2$, then $a^2<2a<2+a$, so $a$ is less than the root of $2+a$, and the sequence increases. So there is a limit $L$, and $L=\sqrt{2+L}$ gives $L^2=2+L$, that is $L=2$ or $L=-1$. All its numbers are positive, so it is $2$. 2. At the step from bell $N$ to the later bells. One mark still gets above $s-\varepsilon$, but the next one could be lower again. 3. It need not be: lock one stays below $5$ too. It can be: $5-\frac1n$ increases, is always below $5$, and goes to $5$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No river gives the same water in three minutes at each bell, and no band of copper has a hole for every hour to come. After a day the holes are smaller than a stamp, and after a year no needle could make them. The lock stands for a rule that never ends.
+**A flight of eight.** On the Caledonian Canal in Scotland, Thomas Telford had to bring ships up by ninety feet in a short distance. He built eight large locks close together on the side of a hill and named them Neptune's Staircase. The works there took many years. At the other end of the canal the ground was mud. So the builders threw a great load of earth and stones on it, let it settle for twelve months, and only then dug the shaft for the lock. They too had to wait until something came to rest.
 
-And Alice has no number, but somebody else has one. It is $\frac{\pi^2}6$, which is about 1.6449. It took some of the best people in Europe a long time to find it. The first card tells of it. The theorem did not need them.
+*Source: Samuel Smiles, "The Life of Thomas Telford", Project Gutenberg, ebook 939.*
 
-## On the landing
+**The side of 720.** Heron of Alexandria describes the way of the cloth in his book *Metrica*, with the number $720$. The next square number is $729$, with the side $27$. Divide $720$ by $27$, which gives $26\frac23$, and take the middle of the two, $26\frac56$. Its square is $720\frac1{36}$. If somebody wants a smaller difference, Heron says, he should begin again with $26\frac56$ in place of $27$. According to MacTutor the Babylonians knew this way two thousand years before him.
 
-They went up the stair with Kolumm, and at each lock they asked the two questions. Lock three only rose, and so did most of the others, and each of them had a lid. Eight thin ticks stood on the form.
-
-"And lock eight?" asked Alice.
-
-"Lock eight gives and takes," said Kolumm. "We'll come to that on Thursday."
-
-"And lock eleven?"
-
-"The soup is getting cold," said Kolumm.
-
-He had also left out a line at the beginning. In lock two the water rose as well as anywhere. But the captain stood there with a pole and measured, and he did not look happy, in a polite way.
-
-"There is a stone sill in this one," he said. "The *Early Bird* is heavy. To get over it I need the water at two metres and seventy-five. It is at two sixty-six. I don't want to press anybody."
-
-"But it's rising!" said Oliver. "It goes up at each bell, and we've got till Saturday. What are nine centimetres?"
-
-Alice looked at him. He had just explained it to the whole stair, with his thumb.
-
-But Oliver was already shaking hands with the captain.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Less than two**
-
-Jacob Bernoulli, a professor in Basel, wrote five treatises on endless sums between 1682 and 1704. In them he comes to the sum of lock one: 1, a quarter, a ninth, a sixteenth and so on. He could show that it comes to rest, and that the place is less than 2. He could not say where. Neither could his brother Johann, nor Leibniz, nor Stirling. In 1735 Leonhard Euler found the place. It is a sixth of the square of $\pi$, and nobody had seen a circle anywhere in the sum.
-
-*Source: "Jacob Bernoulli" and "Leonhard Euler", MacTutor History of Mathematics.*
-:::
-
-::: card
-**Where the word comes from · One tone**
-
-A sequence that only rises, or only falls, is called *monotone*. The mathematicians took the word from the German *monoton*. Before that one said it of a voice that always stays on one tone. A dictionary of 1890 calls such a function *monotonous*, which is also the word for a boring speech. A few years later people wrote *monotonic*, and *monotone* as well.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter M, MacTutor.*
-:::
-
-::: links
-**Next tale:** 3.2, *The Number in Lock Two*. Oliver has made a bet about nine centimetres.
-
-**Look back:** 1.3, *The First Mark Not Too Small*. The threads and the knife come from there. And 2.7, *The Lamp That Goes Away*, where there was no lid.
-
-**A postcard from the station T1** (Elementary Number Theory): *"Dear Oliver, our numbers rise too, but they do it in steps of one, and with a lid on top they are done by lunchtime. We don't know what you find so difficult. Edmund & Sons, Clock Tower Branch."*
-
-**In the Math3 Handbook:** N1, section 3.1, definition `def:monotone-sequence`, theorem `thm:monotone-convergence`, example `ex:cpl-sqrt-recursion` and proposition `prop:cpl-heron`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Heron of Alexandria", MacTutor.*
