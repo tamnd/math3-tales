@@ -33,16 +33,16 @@ TEXT = {
                c6='chair 6', t2='The whole numbers in rows of seven', chair='chair',
                t3='83 rows of 47 dumplings, cut at whole rounds', whole='whole dishes', corner='the corner: 6 rows of 5', dish='4 dishes of 7', left='2 left over',
                rows='rows', t4='A full table and a table with gaps', times3='7 chairs, times 3', times2='6 chairs, times 2', full='one guest on each chair', gaps='chairs 1, 3 and 5 are empty',
-               guest='old tickets', t5='Products at 7 and at 12 chairs', s7='7 chairs', s12='12 chairs', zero='product on chair 0',
+               t5='Products at 7 and at 12 chairs', s7='7 chairs', s12='12 chairs', zero='product on chair 0',
                road=[('Ticket and chair', 'whole rounds fall away'), ('Class', 'one column, one chair'), ('Sum and product', 'any member will do'),
                      ('Full table', 'one guest on each chair'), ('Times a number', 'full if no common divisor'), ('Zero divisors', 'two that make 0')], t6='The road of this tale'),
     'vi': dict(rounds='11 vòng trọn', r2='77 bước, về lại ghế 0', six='thêm 6 bước', end='dừng ở ghế 6', t1='Đường đi của tấm vé 83',
                c6='ghế 6', t2='Các số nguyên xếp thành từng hàng bảy số', chair='ghế',
-               t3='83 hàng, mỗi hàng 47 cái bánh, cắt theo số vòng trọn', whole='đầy đĩa', corner='góc nhỏ: 6 hàng, mỗi hàng 5', dish='4 đĩa bảy cái', left='lẻ 2 cái',
+               t3='83 hàng, mỗi hàng 47 cái bánh, cắt theo số vòng trọn', whole='vừa đủ đĩa', corner='góc nhỏ: 6 hàng, mỗi hàng 5', dish='4 đĩa bảy cái', left='lẻ 2 cái',
                rows='hàng', t4='Bàn đủ khách và bàn có ghế trống', times3='7 ghế, nhân 3', times2='6 ghế, nhân 2', full='mỗi ghế một khách', gaps='ghế 1, 3 và 5 bỏ trống',
-               guest='vé cũ', t5='Các tích ở bàn 7 ghế và bàn 12 ghế', s7='7 ghế', s12='12 ghế', zero='tích ngồi ghế 0',
+               t5='Các tích ở bàn 7 ghế và bàn 12 ghế', s7='7 ghế', s12='12 ghế', zero='tích rơi vào ghế 0',
                road=[('Vé và ghế', 'bỏ hết các vòng trọn'), ('Lớp đồng dư', 'một cột, một ghế'), ('Tổng và tích', 'cử ai trong lớp cũng được'),
-                     ('Bàn đủ khách', 'mỗi ghế một người'), ('Nhân với một số', 'đủ nếu ước chung là 1'), ('Ước của 0', 'hai số nhân ra 0')], t6='Con đường của truyện này'),
+                     ('Bàn đủ khách', 'mỗi ghế một người'), ('Nhân với một số', 'đủ nếu ƯCLN là 1'), ('Ước của 0', 'hai số nhân ra 0')], t6='Con đường của truyện này'),
 }
 
 
@@ -113,8 +113,6 @@ def draw(lang, t, num):
             x, y = seat(cx, 170, 120, k, n)
             who = [j for j in range(n) if to[j] == k]
             s.text(x, y + 5, ', '.join(map(str, who)) if who else '×', INK if who else GREY, size=15)
-        s.text(cx, 176, t['guest'], size=14, colour=GREY)
-        s.arrow(cx, 156, cx, 134, GREY, 1.5, head=8)
         s.text(cx, 326, foot, size=15)
     s.save('04', lang, t['t4'])
 

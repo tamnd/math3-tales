@@ -48,6 +48,11 @@ if __name__ == '__main__':
             for b in range(n):
                 for c in range(n):
                     assert (a * b % n == a * c % n) == ((b - c) % (n // d) == 0)
+    for n in range(2, 60):  # the first return to chair 0 in strides of a: n = m * q, and q is the greatest common divisor
+        for a in range(1, n):
+            m = next(k for k in range(1, n + 1) if a * k % n == 0)
+            assert m * gcd(a, n) == n and all((a * k % n == 0) == (k % m == 0) for k in range(3 * n))
+    assert 83 == 8 * 10 + 3 and 10 % 9 == 1
     assert 3 * 4 % 12 == 3 * 8 % 12 == 0 and 8 * 3 == 24
     assert sum(row.count(0) for row in times_table(12)) == 17 and sum(row.count(0) for row in times_table(7)) == 0
     assert 1000 == 142 * 7 + 6

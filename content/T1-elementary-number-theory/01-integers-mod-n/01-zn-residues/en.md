@@ -45,7 +45,7 @@ To find out whether two guests share a chair, nobody has to walk. Their numbers 
 |     And this is what he found:
 |
 | You pass the salt, you pass the pot,
-|     You pass them all anew.
+|     The salt, the pot, the stew.
 | However many laps you've got,
 |     Your chair is number two.
 :::
@@ -54,7 +54,7 @@ To find out whether two guests share a chair, nobody has to walk. Their numbers 
 
 On the next day there was to be a feast for $83$ guests, with $47$ dumplings for each. Domgrun puts dumplings on dishes of seven. What does not fill a dish belongs by old custom to the cook, and so she wanted to know, a day early, how many would be left over.
 
-Oliver said that one has to know the whole number first. He multiplied and got $3901$, divided it by $7$, and after some time and two corrections he had $557$ dishes and $2$ dumplings. Alice had only looked at the chairs. Ticket $83$ sits on chair $6$, ticket $47$ on chair $5$, and $6\cdot5=30$. That is four dishes, and $2$ are left over.
+Oliver said that one has to know the whole number first. He multiplied and got $3901$, divided it by $7$, and after some time and two corrections he had $557$ dishes and $2$ dumplings. Alice had only looked at the chairs. As a ticket, $83$ would sit on chair $6$ and $47$ on chair $5$, and $6\cdot5=30$. That is four dishes, and $2$ are left over.
 
 She had thrown away nearly everything there is to know about the two numbers, and the answer was the same. Is this allowed, or did she have luck? Lay the dumplings out in $83$ rows of $47$ and cut.
 
@@ -72,21 +72,25 @@ This means that a chair may send anybody from its class to do the work. It does 
 
 The last line is the shortest. One chair back times two chairs back is $2$, and there is nothing left to divide.
 
-Domgrun uses this at a table with nine chairs when she tests a bill. There $10$ sits on chair $1$, and then $100=10\cdot10$ and $1000$ sit there too. So a number sits on the same chair as the sum of its digits. For $83$ and $47$ the sums are both $11$, which is chair $2$, and their product must be on chair $4$. The digits of $3901$ add up to $13$, and that is chair $4$. The bill has passed. But a wrong bill with $3910$ passes as well. The test can prove that a bill is wrong, and it can never prove that a bill is right.
+Domgrun uses this at a table with nine chairs when she tests a bill. There $10$ sits on chair $1$, and so $83=8\cdot10+3$ sits where $8\cdot1+3=11$ sits. Since $100=10\cdot10$ and $1000$ are on chair $1$ too, each number shares a chair with the sum of its digits. For $83$ and $47$ the sums are both $11$, which is chair $2$, and their product must be on chair $4$. The digits of $3901$ add up to $13$, and that is chair $4$. The bill has passed. But a wrong bill with $3910$ passes as well. If the chairs differ, the bill is wrong. If they agree, Domgrun still knows nothing for certain.
 
-There is one number that must not be exchanged. Oliver had to find the chair of $2^8$. He knew that $8$ sits on chair $1$, wrote $2^1$, and was ready in no time with chair $2$. But $2^8=256=36\cdot7+4$ sits on chair $4$. The $8$ is an exponent. It says how often the factor $2$ is there, and one $2$ is not as much as eight of them. The factors may be exchanged, and their number may not.
+There is one number that must not be exchanged. Oliver had to find the chair of $2^8$. He knew that $8$ sits on chair $1$, wrote $2^1$, and was ready in no time with chair $2$. But $2^8=256=36\cdot7+4$ sits on chair $4$. The $8$ is an exponent. It says how often the factor $2$ is there, and one $2$ is not as much as eight of them. One may put another factor in place of each $2$, but there must still be eight of them.
 
 ## A full table and a table with gaps
 
 Domgrun likes a full table, with one guest on each chair. Mathematicians call seven such numbers a **complete residue system** modulo $7$. The tickets $0$ to $6$ are one. The tickets $-3$ to $3$ are another, and a good one for people who like small numbers.
 
-At dessert everybody's ticket was multiplied by $3$, and everybody moved. The table was full again. In the small room next door, with six chairs, the tickets were multiplied by $2$. There three chairs had two guests each, and three chairs were empty.
+For dessert there is a second rule on the wall, so that nobody has to talk to the same neighbour all evening: *Multiply your ticket by 3 and find your chair again.* Domgrun puts one pudding before each chair, and she wants to know beforehand whether two guests will fight for one of them. At the large table nobody did. The guest on chair $0$ stayed, the others moved, and the table was full again. In the small room next door, with six chairs, the rule said *by 2*. There three chairs had two guests each, and three puddings had nobody.
 
 ![Figure 4. Left: seven chairs, and each ticket times 3. Right: six chairs, and each ticket times 2. The small numbers are the old tickets.](figs/04-en.svg)
 
-What is the difference? Suppose that two guests $a$ and $b$ of the large table met on one chair after the change. Then $3a$ and $3b$ would differ by whole rounds, and $7$ would divide $3\cdot(a-b)$. But $7$ is a prime number, and a prime number that divides a product must divide one of the factors. It does not divide $3$. So it divides $a-b$, and then the two had already been on one chair before. As they were not, nobody meets anybody, and seven guests on seven chairs without a meeting fill the table.
+What is the difference? Suppose that two guests $a$ and $b$ of the large table met on one chair after the change. Then $3a$ and $3b$ would differ by whole rounds, and $3\cdot(a-b)$ would be a multiple of $7$. When does that happen? Let somebody walk round the table from chair $0$ in strides of three chairs, and call $m$ the number of strides until he is on chair $0$ for the first time. From there everything repeats itself, so he is home after $m$, $2m$, $3m$ strides and so on, and never in between. After $7$ strides he is home for certain, since he has gone $3$ rounds. So $7=m\cdot q$ with a whole number $q$.
 
-In the small room this argument breaks. The guests $0$ and $3$ differ by $3$, and $2\cdot3=6$ is a whole round, although neither the $2$ nor the $3$ is one. Each gives one part of the round.
+The first $m$ strides were some whole number $c$ of rounds: $3m=7c=m\cdot q\cdot c$. Take away the $m$, and $3=q\cdot c$. So $q$ divides $7$ and it divides $3$. These two have no common divisor except $1$. Thus $q=1$ and $m=7$, and only a multiple of $7$ strides leads home. The number $a-b$ is a multiple of $7$, and the two had already been on one chair before. As they were not, nobody meets anybody, and seven guests on seven chairs without a meeting fill the table.
+
+This is worth a name, for it comes back all through the tower. We call it the **rule of the first return**: *if $a$ and $n$ have no common divisor except $1$ and $n$ divides $a\cdot k$, then $n$ divides $k$.* The reason is the walk that we have just seen, with $a$ in place of $3$ and $n$ in place of $7$.
+
+In the small room the walk in strides of two is home after three strides, not after six. Here $q=2$, and $2$ does divide both $2$ and $6$. So the guests $0$ and $3$ meet, and there is trouble about a pudding.
 
 ## Two numbers that make nothing
 
@@ -94,9 +98,9 @@ On the first floor there is a table with twelve chairs. Oliver took ticket $3$, 
 
 ![Figure 5. Products at seven chairs and at twelve chairs. Each marked cell is a product that sits on chair 0.](figs/05-en.svg)
 
-A number that is not $0$ itself but makes $0$ with another number that is not $0$ is called a **zero divisor**. In the right half of Figure 5 the rows of $2,3,4,6,8,9$ and $10$ have marked cells. These are the numbers that share a divisor greater than $1$ with $12$. The number $8$, for example, has $4$ in common with $12$. So $8$ needs only three steps to come to a whole number of rounds, since $8\cdot3=2\cdot12$. In the left half there is no marked cell. At a prime number of chairs, a product is on chair $0$ only if one of the factors is, for the same reason as at dessert.
+A number that is not $0$ itself but makes $0$ with another number that is not $0$ is called a **zero divisor**. In the right half of Figure 5 the rows of $2,3,4,6,8,9$ and $10$ have marked cells. These are the numbers that share a divisor greater than $1$ with $12$. The number $8$, for example, has $4$ in common with $12$. In strides of eight chairs one is home after only three strides, since $8\cdot3=24$ is two rounds. In the left half there is no marked cell. At a prime number of chairs, a product is on chair $0$ only if one of the factors is, by the rule of the first return.
 
-This has a consequence for people who like to cross things out. At twelve chairs $3\cdot4$ and $3\cdot8$ are both on chair $0$. Whoever crosses out the $3$ on both sides says that $4$ and $8$ are on one chair, and they are not. What is true is less. If $3b$ and $3c$ share a chair of twelve, then $12$ divides $3(b-c)$, so $4$ divides $b-c$. The two guests would share a chair at a table of *four*. At seven chairs one may cross out the $3$ without fear.
+This has a consequence for people who like to cross things out. At twelve chairs $3\cdot4$ and $3\cdot8$ are both on chair $0$. Whoever crosses out the $3$ on both sides says that $4$ and $8$ are on one chair, and they are not. Something is still true. If $3b$ and $3c$ share a chair of twelve, then $3(b-c)$ is a multiple of $12$, so $b-c$ is a multiple of $4$. The two guests would share a chair at a table of *four*. At seven chairs one may cross out the $3$ without fear.
 
 ## The road so far
 
@@ -109,12 +113,12 @@ On the evening of the feast there were $557$ full dishes, and two dumplings stoo
 
 | A chair forgets how far you came,
 |     How often you went round.
-| Six, thirteen, eighty-three: the same,
-|     One place, and safe and sound.
+| Six, thirteen, eighty-three: the same.
+|     One chair is all they found.
 |
 | So send the smallest of the lot
 |     To add and multiply.
-| The answer's chair will move no jot,
+| It does the work. The large do not,
 |     And Alice can say why.
 :::
 
@@ -130,9 +134,11 @@ Oliver had stayed at the table with twelve chairs and multiplied his ticket agai
 >
 > **Complete residue system.** This is a set of $n$ numbers with exactly one from each class. If $\gcd(a,n)=1$, then $a\cdot0,a\cdot1,\dots,a\cdot(n-1)$ is one too.
 >
+> **Rule of the first return.** If $\gcd(a,n)=1$ and $n$ divides $ak$, then $n$ divides $k$. This is often called Euclid's lemma.
+>
 > **Zero divisors.** A class $a\not\equiv0$ is a zero divisor if $ab\equiv0$ for some $b\not\equiv0$. This is so exactly when $\gcd(a,n)>1$. If $n$ is a prime, there are none.
 >
-> **Cancelling.** If $ab\equiv ac\pmod n$ and $d=\gcd(a,n)$, then $b\equiv c\pmod{n/d}$.
+> **Cancelling.** If $ab\equiv ac\pmod n$ and $d=\gcd(a,n)$, then $b\equiv c\pmod{n/d}$. For $n/d$ divides $\frac ad(b-c)$, and $n/d$ and $\frac ad$ have no common divisor left.
 
 How to read the signs: $\equiv$ is said "is congruent to", and $\pmod n$ names the number of chairs. The sign $\not\equiv$ says "not congruent". The number $\gcd(a,n)$ is the greatest common divisor of $a$ and $n$. The sign $\mathbb Z$ stands for all whole numbers, and $/n\mathbb Z$ says that multiples of $n$ do not count. A set in which one can add, subtract and multiply by the usual rules, like $\mathbb Z/n\mathbb Z$, is called a *ring*. The word has nothing to do with the round table.
 
@@ -159,7 +165,7 @@ How to read the signs: $\equiv$ is said "is congruent to", and $\pmod n$ names t
 
 ## History notes
 
-**Where the sign comes from.** In 1801 Carl Friedrich Gauss published his book *Disquisitiones arithmeticae*. It is in Latin. On page 9 he says that two numbers are congruent with respect to a third one if this third number divides their difference, and he calls the third number the modulus. Each of the two is then a residue of the other. On the next page he brings in the sign $\equiv$ and shortens "modulo" to "mod.". His first two examples are $-16\equiv9$ (mod. 5) and $-7\equiv15$ (mod. 11). In both of them a number below zero shares a chair with a number above it, as in Alice's column.
+**Where the sign comes from.** In 1801 Carl Friedrich Gauss published his book *Disquisitiones arithmeticae*. It is in Latin. Its first article says that two numbers are congruent with respect to a third one if this third number divides their difference, and it calls the third number the modulus. Each of the two is then a residue of the other. Soon after it he brings in the sign $\equiv$ and shortens "modulo" to "mod.". His first two examples are $-16\equiv9$ (mod. 5) and $-7\equiv15$ (mod. 11). In both of them a number below zero shares a chair with a number above it, as in Alice's column.
 
 *Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (M)", MacTutor History of Mathematics Archive.*
 
