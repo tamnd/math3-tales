@@ -6,25 +6,25 @@ from sums import EIGHTHS, room
 TEXT = {
     'en': dict(
         floor='floor', apart='here they part', two='two doors', many='endless corridors', compact='compact', open='complete, not compact', nothing='nothing is left',
-        rest='same shape again', air='no more stairs', door='door', large='door 2 in large', page='page 1', page2='the page for region 2', region='region',
+        rest='same shape again', air='no more stairs', soft='cushion', door='door', large='door 2 in large', page='page 1', page2='the page for region 2', region='region',
         boxes=[('Catalogue', 'a list near each place'), ('Ruler', 'each walk arrives'), ('Polish space', 'both together'),
                ('Tree', 'a door on each floor'), ('Strips', 'tickets for numbers'), ('Guidebook', 'the tree leads anywhere')],
         titles=['A tree of doors. Two tickets go through door 3 and door 1 together and then through doors 4 and 5',
-                'Two trees: one with two doors on each landing, one with corridors that do not end',
+                'Two trees: one with two doors on each floor, one with corridors that do not end',
                 'Two strips of paper cut into squares: 8 by 3 into 2, 1 and 2 squares, and 1 by 0.4142 into 2, 2, 2 and more squares',
-                'Three flights of stairs with the doors 2, 1 and 2, and then empty air. Oliver stands on the last step',
+                'Three flights of stairs with the doors 2, 1 and 2, and then empty air. Oliver is falling towards a cushion',
                 'The road from 0 to 1 divided at 1/2, 1/3, 1/4, 1/5, and the part from 1/3 to 1/2 in large, divided at 2/5, 3/7, 4/9',
                 'A land covered by four regions, and region 2 in large, covered by four smaller ones. Region 3 of these is shaded',
                 'Six steps: catalogue, ruler, Polish space, tree, strips, guidebook']),
     'vi': dict(
         floor='tầng', apart='rẽ hai ngả ở đây', two='hai cửa', many='hành lang vô tận', compact='compact', open='đầy đủ, không compact', nothing='không còn gì',
-        rest='lại hình dạng ấy', air='hết bậc thang', door='cửa', large='cửa 2 phóng to', page='trang 1', page2='trang dành cho vùng 2', region='vùng',
+        rest='vẫn hình dạng cũ', air='hết bậc thang', soft='đệm', door='cửa', large='cửa 2 phóng to', page='trang 1', page2='trang dành cho vùng 2', region='vùng',
         boxes=[('Mục lục', 'danh sách gần mọi chỗ'), ('Thước', 'chuyến nào cũng tới'), ('Không gian Ba Lan', 'có cả hai'),
                ('Cây vé', 'mỗi tầng một cửa'), ('Băng giấy', 'vé cho các số'), ('Sách chỉ đường', 'cây vé dẫn khắp nơi')],
         titles=['Một cây gồm các cửa. Hai tấm vé cùng vào cửa 3 và cửa 1, rồi một vé vào cửa 4, một vé vào cửa 5',
-                'Hai cây: một cây có hai cửa ở mỗi chiếu nghỉ, một cây có hành lang dài vô tận',
+                'Hai cây: một cây có hai cửa ở mỗi tầng, một cây có hành lang dài vô tận',
                 'Hai băng giấy cắt thành hình vuông: băng 8 nhân 3 thành 2, 1 và 2 hình, băng 1 nhân 0,4142 thành 2, 2, 2 hình và còn nữa',
-                'Ba đoạn cầu thang có cửa 2, 1 và 2, sau đó là khoảng không. Oliver đứng ở bậc cuối',
+                'Ba đoạn cầu thang có cửa 2, 1 và 2, sau đó là khoảng không. Oliver đang rơi xuống tấm đệm',
                 'Con đường từ 0 đến 1 chia tại 1/2, 1/3, 1/4, 1/5, và phần từ 1/3 đến 1/2 phóng to, chia tại 2/5, 3/7, 4/9',
                 'Một xứ được phủ bằng bốn vùng, và vùng 2 phóng to được phủ bằng bốn vùng nhỏ hơn. Vùng số 3 trong đó được tô đậm',
                 'Sáu bước: mục lục, thước, không gian Ba Lan, cây vé, băng giấy, sách chỉ đường']),
@@ -67,6 +67,10 @@ def trees(t, num):
 
     def grow(x, y, wide, depth, sides, top):
         if depth == 0:
+            return
+        if depth == 1 and sides > 2:  # the third floor only as a hint: three short lines for each door
+            for k in (-1, 0, 1):
+                s.line(x, y, x + 4 * k, y - 40, ORANGE, 1.1)
             return
         for k in range(sides):
             if sides == 2:
@@ -143,6 +147,7 @@ def stairs(t, num):
     s.add(kit.person('oliver', x + 40, y + 92, .85, 1))
     s.arrow(x + 40, y + 110, x + 40, y + 176, GREY, 2, '5 5')
     s.rect(x - 14, 332, 108, 26, BLUE, INK, 1.5, r=12, opacity=.35)
+    s.text(x + 40, 379, t['soft'], size=14)
     s.text(x + 16, y - 34, t['air'], at='start', size=15)
     return s
 

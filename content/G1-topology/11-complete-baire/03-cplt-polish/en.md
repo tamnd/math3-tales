@@ -5,32 +5,32 @@ form: 2
 
 The librarian had gone up the stairs in the morning to fetch a book, and since the stairs had no end, nobody expected her back before tea. Visitors had to help themselves.
 
-The library was the only part of the castle that somebody had finished. It had one shelf for each resident, and the residents were all the irrational numbers between $0$ and $1$. Baire, Alice and Oliver had come with a simple wish. They wanted to find one resident. But nobody can write a list of all of them, and a door plate with infinitely many digits is bad for the door.
+The library was the only part of the castle that somebody had finished. It had one shelf for each resident, and the residents were all the irrational numbers between $0$ and $1$. Baire, Alice and Oliver had come with a simple wish. They wanted to find one resident. But nobody can write a list of all of them, and no door is wide enough for a plate with infinitely many digits.
 
 ## Two things that a good library needs
 
 On the desk lay the rules of the house, and there were two of them.
 
-First, a library needs a **catalogue**: a list of places of the land, such that near each place, as near as you like, there is one from the list. The catalogue need not name every place. For the real line one can take the fractions, and they fit on a list. For the irrational numbers one takes irrational ones, for example $\sqrt{\frac12}$ multiplied by each fraction except $0$. A land with such a catalogue is called **separable**.
+First, a library needs a **catalogue**: a list of places of the land, such that near each place, as near as you like, there is one from the list. The catalogue need not name every place. For the real line one can take the fractions, and they fit on a list. For the irrational numbers one takes irrational ones, for example $\sqrt{\frac12}$ multiplied by each fraction except $0$, because such a product is never a fraction itself. A land with such a catalogue is called **separable**.
 
 Second, whoever follows the signs must arrive. There must be a complete ruler that agrees with the open sets of the land. The last tale gave the irrational numbers such a ruler, the bill of the porters.
 
-A land that keeps both rules is called a **Polish space**. No polish is needed, the name comes from Poland, and the reason for it stands at the end of this tale.
+A land that keeps both rules is called a **Polish space**. The name comes from Poland, and the reason for it stands at the end of this tale.
 
 | Land | Catalogue | Complete ruler | Polish? |
 |---|---|---|---|
 | all real numbers | the fractions | the ordinary one | yes |
 | the irrational numbers | $\sqrt{\frac12}$ times each fraction except $0$ | the bill | yes |
-| the fractions | they are a list themselves | nobody has found one | not known yet |
+| the fractions | they are a list themselves | nobody has found one | the next tale decides |
 | all real numbers, but a law says that any two are $1$ kilometre apart | none | this one | no |
 
 The last line shows why the first rule is there. In that land nobody has a near neighbour, so each house would have to be in the catalogue itself, and there are too many of them.
 
 ## The tree of tickets
 
-Behind the desk the stairs began. On each landing there were doors with the numbers $1,2,3$ and so on, without a last one. Behind each door there were stairs to the next landing, and there again doors $1,2,3$ and so on. A visitor pulled a ticket from a roll. On it stood a number for each floor, and the ticket did not stop either: $3,1,4,1,5,\ldots$ means door $3$, then door $1$, then door $4$, and so on for ever. Such a ticket is a point of this land. We call the land the tree of tickets, and in books it has the sign $\mathcal N$.
+Behind the desk the stairs began. On each floor there were doors with the numbers $1,2,3$ and so on, without a last one. Behind each door there were stairs to the next floor, and there again doors $1,2,3$ and so on. A visitor pulled a ticket from a roll. On it stood a number for each floor, and the ticket did not stop either: $3,1,4,1,5,\ldots$ means door $3$, then door $1$, then door $4$, and so on for ever. Such a ticket is a point of this land. We call the land the tree of tickets, and in books it has the sign $\mathcal N$.
 
-![Figure 1. Two tickets in the tree. They go through doors 3 and 1 together and part on the third landing, so their distance is 1/4.](figs/01-en.svg)
+![Figure 1. Two tickets in the tree. They go through doors 3 and 1 together and part on the third floor, so their distance is 1/4.](figs/01-en.svg)
 
 When are two tickets near to each other? When their owners can walk together for a long time. If they go through the same doors on the first $n$ floors, and part on the next one, their distance is $\frac1{2^n}$.
 
@@ -67,19 +67,19 @@ $$2,1,1,1,\ldots\qquad 2,2,1,1,\ldots\qquad 2,2,2,1,\ldots$$
 
 From some stop on, all tickets are nearer to each other than $1$, so they agree on the first floor. From a later stop on they agree on the second floor too. Write down the number on which they agree at each floor. This is a ticket, here $2,2,2,2,\ldots$, and the walk arrives at it.
 
-So the tree is a Polish space. But it does not fit into the suitcase of Chapter 5, it is not compact. The rooms behind the doors $1,2,3,\ldots$ of the first landing cover the tree, and if one leaves out a single one, some tickets are not covered. Each smaller room has the same trouble one floor higher, so the tree is not locally compact either. It is different in a house with only two doors on each landing. That one is compact, and we know it as the Cantor set. Complete and compact are two different words.
+So the tree is a Polish space. But it does not fit into the suitcase of Chapter 5, it is not compact. In a compact land, finitely many sets out of any open cover are enough. Here the rooms behind the doors $1,2,3,\ldots$ of the first floor cover the tree, and if one leaves out a single one, some tickets are not covered. Each smaller room has the same trouble one floor higher. So no ticket has a compact region around it, and the tree is not locally compact either. It is different in a house with only two doors on each floor. That one is compact, and we know it as the Cantor set, which is left when one takes the middle third out of an interval, then out of the two pieces, and so on. Complete and compact are two different properties.
 
-![Figure 2. On the left, landings with two doors: this tree is compact. On the right, landings with endless corridors: this one is complete and not compact.](figs/02-en.svg)
+![Figure 2. On the left, floors with two doors: this tree is compact. On the right, floors with endless corridors: this one is complete and not compact.](figs/02-en.svg)
 
 ## Which ticket does a number get?
 
 The tree would be only a pretty staircase if the residents did not live in it. A machine on the desk finds the ticket of a number $x$ between $0$ and $1$. It takes a strip of paper with the sides $1$ and $x$, and cuts off squares.
 
-![Figure 3. The machine cuts off the largest squares. On the left a strip for 3/8: 2 squares, 1 square, 2 squares, and nothing is left. On the right a strip for the square root of 2 without its 1: always 2 squares, and a strip of the same shape is left.](figs/03-en.svg)
+![Figure 3. The machine cuts off the largest squares. On the left a strip for 3/8: 2 squares, 1 square, 2 squares, and nothing is left. On the right a strip for √2 − 1: always 2 squares, and a strip of the same shape is left. The numbers in the squares count the squares of one size.](figs/03-en.svg)
 
 First it cuts the largest squares that fit, and writes down how many there are. A smaller strip is left. From this one it cuts the largest squares again, writes down their number, and so on. In numbers: turn $x$ over, take the whole part of $\frac1x$, and go on with the rest.
 
-The first who put his number into the machine was Baire. His house should be at $\sqrt2$, and without the whole kilometre this is $x=\sqrt2-1\approx0.4142$. Then $\frac1x=\sqrt2+1=2+x$. So there are $2$ squares, and the rest is $x$ again. The machine says $2$, and $2$, and $2$, and it will never say anything else. For eleven years he had carried the number $1.41421\ldots$ with him, and nobody has ever found an order in these digits. Now he had an address without an end that one can say in one breath.
+The first who put his number into the machine was Baire. The machine takes only numbers between $0$ and $1$, and his house should be at $\sqrt2$. So he left out the whole kilometre and put in $x=\sqrt2-1\approx0.4142$. Then $\frac1x=\sqrt2+1=2+x$. So there are $2$ squares, and the rest is $x$ again. The machine says $2$, and $2$, and $2$, and it will never say anything else. For eleven years he had carried the number $1.41421\ldots$ with him, and nobody has ever found an order in these digits. Now he had an address without an end that one can say in one breath.
 
 | Number | Place | Ticket |
 |---|---:|---|
@@ -93,7 +93,7 @@ Oliver took the ticket of $\frac38$, because it was the shortest, and ran up the
 
 ![Figure 4. The stairs for the fraction 3/8 have three floors and then stop.](figs/04-en.svg)
 
-The machine had no paper left. $\frac38$ needs a strip of $8$ by $3$, and then there are strips of $3$ by $2$, of $2$ by $1$, and nothing. The sides are whole numbers and become smaller each time, so for a fraction this has to stop. And if a ticket stops, one can calculate back and gets a fraction. So the irrational numbers are exactly the numbers whose tickets have no end. On a cushion under the third landing sat Oliver, who had found this out by experiment.
+The machine had no paper left. $\frac38$ needs a strip of $8$ by $3$, and then there are strips of $3$ by $2$, of $2$ by $1$, and nothing. The sides are whole numbers and become smaller each time, so for a fraction this has to stop. And if a ticket stops, one can calculate back from its last number. For $2,1,2$ this gives $\frac12$, then $1/(1+\frac12)=\frac23$, then $1/(2+\frac23)=\frac38$, and the result is always a fraction. So the irrational numbers are exactly the numbers whose tickets have no end. On a cushion under the third floor sat Oliver, who had found this out by experiment.
 
 ::: {.verse}
 **Three Eighths**
@@ -103,13 +103,17 @@ The machine had no paper left. $\frac38$ needs a strip of $8$ by $3$, and then t
 | The stairs were over after that,
 |     And Oliver fell through.
 |
-| A board hung there: "Take care! For once
-|     A fraction starts to climb,
-| The numbers underneath grow small
-|     And stop in little time."
+| A board hung there: "Take care! Each time
+|     A fraction climbs a floor,
+| The number underneath grows less,
+|     And soon there is no more."
 :::
 
-Do near numbers get near tickets? All numbers between $\frac12$ and $1$ begin with $1$, all between $\frac13$ and $\frac12$ begin with $2$, and so on. Each of these intervals is divided in the same way for the second floor, and then again. So a room of the tree is the same as the irrational numbers of an interval whose two ends are fractions. The intervals of the floor $k$ are at most $\frac1{2^{k-1}}$ long. If two tickets agree for a long time, the numbers are therefore near. And an irrational number never stands on an end of an interval, so whoever is near enough to it is in the same interval and has the same beginning of the ticket. It works in both directions, and each ticket belongs to exactly one number. The irrational numbers between $0$ and $1$ and the tree of tickets have the same shape.
+Do near numbers get near tickets? All numbers between $\frac12$ and $1$ begin with $1$, all between $\frac13$ and $\frac12$ begin with $2$, and so on. Each of these intervals is divided in the same way for the second floor, and then again. So all numbers whose tickets have the same beginning, such as $2,1$, are the irrational numbers of one interval, and its two ends are fractions. This interval belongs to a room of the tree.
+
+No door gets more than half of the interval that is divided on its floor, so the intervals of floor $k$ are at most $\frac1{2^k}$ long. If two tickets agree for a long time, the numbers are therefore near.
+
+For the other direction, an irrational number never stands on an end of an interval, so whoever is near enough to it is in the same interval and has the same beginning of the ticket. And each ticket without an end belongs to exactly one number. So the irrational numbers between $0$ and $1$ and the tree of tickets have the same shape: they are homeomorphic.
 
 ![Figure 5. The intervals of the first floor, and below them the interval of door 2 in large, with its own doors.](figs/05-en.svg)
 
@@ -117,9 +121,9 @@ Now we also see why the rooms have no edge. The edges are at the fractions, and 
 
 ## A guidebook for every land
 
-The librarian's guidebook, which was chained to the desk, claimed that the tickets are good for every Polish space, however strange it looks. Its first page covers the land with a list of closed regions, each at most $1$ wide. Choose one of them. The page for this region covers it with a list of regions that are at most $\frac12$ wide, the next page goes to $\frac14$, and so on. A ticket says which region to choose on each page.
+The librarian's guidebook, which was chained to the desk, claimed that the tickets are good for every Polish space, however strange it looks: whoever knows the tree can find each place in each of these lands. Its first page covers the land with a list of closed regions, each at most $1$ wide. Choose one of them. The page for this region covers it with a list of closed regions that are at most $\frac12$ wide, the next page goes to $\frac14$, and so on. A ticket says which region to choose on each page.
 
-![Figure 6. Two pages of a guidebook. Regions cover the land, and smaller regions cover region 2. The ticket 2, 3, ... leads into the shaded region.](figs/06-en.svg)
+![Figure 6. Two pages of a guidebook. Regions cover the land, and smaller regions cover region 2. Here four are enough, but a list may be endless. The ticket 2, 3, ... leads into the shaded region.](figs/06-en.svg)
 
 Here both rules of the library do their work. There is a list of regions on each page, because one can take regions around the places of the catalogue. And the regions of a ticket lie one in the other and shrink, so a walk through them is a Cauchy walk, and it arrives, since the ruler is complete. Two tickets that agree for a long time lead to places that are near to each other. And each place has a ticket: choose on each page a region in which it lies.
 
@@ -129,7 +133,7 @@ What the guidebook does not promise is that a place has only one ticket. Regions
 
 ![Figure 7. From the two rules to the tree, and from the tree to every Polish space.](figs/07-en.svg)
 
-Baire copied his ticket into the notebook, on the last page, because the first ones were for arrivals. The librarian came down at half past four. She had not found the book, but she had found a map of the whole castle, and it looked terrible. Somebody had drawn a thread on it through every fraction, one after the other, and was still drawing. If threads are thin, but there is a list of them without an end, can they cover the whole map in the end? Or is there always a place where one can hide?
+Baire copied his ticket into the notebook, on the last page, because the first ones were for arrivals. The librarian came down at half past four. She had not found the book, but she had found a map of the whole castle, and it looked terrible. Somebody had laid a thread on it through every fraction, one after the other, and was still at it. If threads are thin, but there is a list of them without an end, can they cover the whole map in the end? Or is there always a place where one can hide?
 
 ## The mathematical secret
 
@@ -169,6 +173,6 @@ The books often call $\mathcal N$ "the Baire space". In the next tale the words 
 
 ## History notes
 
-**Half a joke.** The name "Polish space" is from 1949. Roger Godement, a member of the group of French mathematicians who signed their books with the name Nicolas Bourbaki, had read the book on topology by Kazimierz Kuratowski from Warsaw, and had seen how much of the subject came from Poland. So he proposed the word as an abbreviation. Later he called it a joke, and in fact not quite a joke. The group took it seriously and printed it in 1958, and since then it is the usual name. It honours people who asked what one can do with a list and a good ruler.
+**Half a joke.** The name "Polish space" is from 1949. Roger Godement, a member of the group of French mathematicians who signed their books with the name Nicolas Bourbaki, had read the book on topology by Kazimierz Kuratowski from Warsaw, and had seen how much of the subject came from Poland. So he proposed the word as an abbreviation. Later he called it a joke, and in fact not quite a joke. The group took it seriously and printed it in 1958, and since then it is the usual name.
 
 *Source: L. Maligranda and M. Terepeta, "75 lat nazwy przestrzeń polska", Antiquitates Mathematicae 18, 2024.*

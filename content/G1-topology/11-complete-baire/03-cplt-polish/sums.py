@@ -75,10 +75,9 @@ if __name__ == '__main__':
     for k in range(1, 6):
         for s in product(range(1, 6), repeat=k):
             a, b = room(list(s))
-            assert b - a <= F(1, 2**(k - 1))
-            if k > 1:
-                c, d = room(list(s[:-1]))
-                assert c <= a < b <= d
+            assert b - a <= F(1, 2**k)
+            c, d = room(list(s[:-1])) if k > 1 else (0, 1)
+            assert c <= a < b <= d and 2 * (b - a) <= d - c  # a door gets at most half of the interval
     lengths = [room([2] * k)[1] - room([2] * k)[0] for k in range(1, 6)]
     assert lengths[:3] == [F(1, 6), F(1, 35), F(1, 204)]
     # two tickets for one house in the guide that uses decimals
