@@ -149,7 +149,7 @@ Oliver vẫn đứng ở cửa. Cậu muốn lấy lại chiếc mũ. Cậu đư
 
 Cách đọc các ký hiệu: $A\cup B$ là tất cả những gì nằm trong $A$, trong $B$ hoặc trong cả hai, còn $A\cap B$ là những gì nằm trong cả hai. Tập $\{f>a\}$ gồm các điểm $x$ của $X$ có $f(x)>a$. Đường thẳng gồm mọi số, với các tập mở thường dùng, là $\mathbb R$. Hàm lớn hơn và hàm nhỏ hơn trong hai hàm viết là $\max(f,g)$ và $\min(f,g)$, và nếu $f$ và $g$ liên tục thì hai tập sau đây mở:
 
-$$\{\min(f,g)>a\}=\{f>a\}\cap\{g>a\},\qquad \{\min(f,g)<b\}=\{f<b\}\cup\{g<b\}.$$
+$$\begin{gathered}\{\min(f,g)>a\}=\{f>a\}\cap\{g>a\},\\ \{\min(f,g)<b\}=\{f<b\}\cup\{g<b\}.\end{gathered}$$
 
 ## Sổ tay của Alice
 
