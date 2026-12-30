@@ -1,63 +1,81 @@
-"""All numbers of the tale T1 4.5."""
+"""T1 4.5: the chord to the power q. A stick has q notches, one for each bracket; sticks that are turns of each other make a bundle."""
+from cmath import exp, pi
 from itertools import product
+from math import gcd, prod
 
 
-def sign(a, p): return 0 if a % p == 0 else 1 if a % p in {x*x % p for x in range(1, p)} else -1
+def primes(bound):
+    return [p for p in range(2, bound) if all(p % d for d in range(2, int(p ** .5) + 1))]
 
-def star(p): return sign(-1, p)*p
 
-def times(a, b, p):
-    """The product of two walks around the ring of p; a walk is the list of its steps toward each place."""
-    c = [0]*p
-    for i, j in product(range(p), repeat=2): c[(i+j) % p] += a[i]*b[j]
-    return c
+def sign(a, p):
+    return 0 if a % p == 0 else 1 if a % p in {x * x % p for x in range(1, p)} else -1
 
-def same(a, b, m=0):
-    """Two walks with the same end (a full turn is nothing), or the same end when steps are thrown away by m."""
-    d = [x-y for x, y in zip(a, b, strict=True)]
-    d = [x-d[0] for x in d]
-    return all(x % m == 0 if m else x == 0 for x in d)
 
-def chord(p): return [sign(a, p) for a in range(p)]
+def star(p):
+    """p with the sign that belongs to it: 5, -7, -11, 13, ..."""
+    return sign(-1, p) * p
 
-g = chord(5)
-g3 = times(times(g, g, 5), g, 5)
-assert g == [0, 1, -1, -1, 1] and same(times(g, g, 5), [5, 0, 0, 0, 0]) and same(g3, [5*x for x in g])
-assert same(g3, [2*x for x in g], 3) and same(g3, [-x for x in g], 3)
-assert [5*x - -x for x in g] == [6*x for x in g]
-# the plaits: three strands, each with one of the four socks
-plaits = list(product(range(1, 5), repeat=3))
-pure = [t for t in plaits if len(set(t)) == 1]
-assert len(plaits) == 64 and len(pure) == 4 and (64-4) == 20*3
-assert len({(1, 1, 4), (1, 4, 1), (4, 1, 1)}) == 3 and (1+1+4) % 5 == 1 and sign(1, 5)*sign(1, 5)*sign(4, 5) == 1
-assert all(len({t[i:]+t[:i] for i in range(3)}) == 3 for t in plaits if t not in pure)
-assert [(3*a % 5, sign(a, 5)**3) for a in range(1, 5)] == [(3, 1), (1, -1), (4, -1), (2, 1)]
-for a, t in ((1, 3), (2, 6), (3, 9), (4, 12)): assert t % 5 == 3*a % 5
-# five times in a hall of three makes no difference; in the hall of eleven five stays right
-assert sign(3, 5) == sign(5, 3) == -1 and sign(11, 5) == sign(5, 11) == 1 and 5 % 3 == 2 and 4*4 % 11 == 5
-assert sign(13, 5) == sign(5, 13) == -1 and sign(73, 5) == sign(5, 73) == -1
-assert {(1, 2, 1, 2)[i:]+(1, 2, 1, 2)[:i] for i in range(4)} == {(1, 2, 1, 2), (2, 1, 2, 1)}
-# the law for all small pairs, both ways of the chord
-for p in (3, 5, 7, 11, 13, 17, 19, 23):
-    for q in (3, 5, 7, 11, 13, 17, 19, 23):
-        if p == q: continue
-        w = [1]+[0]*(p-1)
-        for _ in range(q): w = times(w, chord(p), p)
-        one, two = pow(star(p), (q-1)//2, q), [0]*p
-        for a in range(p): two[q*a % p] = sign(a, p)
-        assert same(w, two, q) and two == [sign(q, p)*x for x in chord(p)] and same(w, [one*x for x in chord(p)], q)
-        assert sign(q, p) == sign(star(p), q) and (sign(q, p) == sign(p, q)) == (p % 4 == 1 or q % 4 == 1)
-assert star(7) == -7 and pow(-7, 5, 11) == 1 and (11-1)//2 == 5 and pow(7, 5, 11) == 10 and sign(11, 7) == 1 and sign(7, 11) == -1
-# gate 219
-assert (383+1)//4 == 96 == 64+32 and 383 % 4 == 3
-d = [pow(219, 2**k, 383) for k in range(7)]
-assert d[5]*d[6] % 383 == pow(219, 96, 383) == 169 and 383-169 == 214 and 169*169 == 74*383+219 and 169 == 13**2
-# at home and the puzzles
-two = list(product((0, 1), repeat=3))
-assert len(two) == 8 and sum(len(set(t)) == 1 for t in two) == 2 and (8-2)//3 == 2
-five = list(product((0, 1), repeat=5))
-assert len(five) == 32 and (32-2) == 5*6 and len({min(t[i:]+t[:i] for i in range(5)) for t in five}) == 8
-assert sign(7, 5) == -1 and sign(5, 7) == -1 and 7 % 5 == 2 and {x*x % 7 for x in range(1, 4)} == {1, 2, 4}
-assert (-7) % 3 == 2 and sign(-7, 3) == -1 == sign(3, 7) and 7 % 3 == 1 and sign(7, 3) == 1
-assert 3604 % 2 == 0
-print('T1 4.5 ok')
+
+def turns(stick):
+    return {stick[k:] + stick[:k] for k in range(len(stick))}
+
+
+def bundles(p, q):
+    """All sticks with q notches 1 to p-1, tied in bundles of turns."""
+    return {min(turns(s)): turns(s) for s in product(range(1, p), repeat=q)}
+
+
+def power(p, q):
+    """The chord of p to the power q as the numbers in front of the arrows 1, z, ..., z^(p-1), only with whole numbers."""
+    out = [1] + [0] * (p - 1)
+    for _ in range(q):
+        new = [0] * p
+        for i, c in enumerate(out):
+            for a in range(1, p):
+                new[(i + a) % p] += c * sign(a, p)
+        out = new
+    return out
+
+
+CHECK = [(q, sign(7, q), sign(-7, q), sign(q, 7)) for q in (3, 5, 11, 13)]
+
+if __name__ == '__main__':
+    b = bundles(5, 3)
+    sizes = [len(v) for v in b.values()]
+    assert 4 ** 3 == 64 and sizes.count(3) == 20 and sizes.count(1) == 4 and len(sizes) == 24
+    singles = [0] * 5
+    for a in range(1, 5):
+        singles[3 * a % 5] += sign(a, 5) ** 3
+    assert singles == [0, -1, 1, 1, -1]
+    rest = [0] * 5
+    for key, v in b.items():
+        if len(v) == 3:
+            rest[sum(key) % 5] += prod(sign(a, 5) for a in key)
+    assert [s + 3 * r for s, r in zip(singles, rest, strict=True)] == power(5, 3)
+    z = [exp(2j * pi * k / 5) for k in range(5)]
+    g = 5 ** .5
+    assert abs(sum(c * w for c, w in zip(power(5, 3), z, strict=True)) - 5 * g) < 1e-9 and abs(sum(c * w for c, w in zip(rest, z, strict=True)) - 2 * g) < 1e-9
+    assert 5 * 5 == -5 + 3 * 10 and 5 * (5 + 1) == 30 and sign(5, 3) == sign(3, 5) == -1
+    # a stick with four notches can come back after two turns
+    assert len(turns((1, 2, 1, 2))) == 2 and sum(len(turns(s)) == 2 for s in product((1, 2), repeat=4)) == 2
+    assert all(len(turns(s)) in (1, 5) for s in product((1, 2, 3), repeat=5)) and (1 + 1) ** 4 == 1 + 4 + 6 + 4 + 1
+    assert CHECK == [(3, 1, -1, -1), (5, -1, -1, -1), (11, -1, 1, 1), (13, -1, -1, -1)] and -7 % 11 == 4 and 11 % 7 == 4
+    odd = primes(60)[1:]
+    for p in odd:
+        for q in odd:
+            if p != q:
+                assert gcd(2 * star(p), q) == 1 and sign(star(p), q) == sign(q, p)
+                assert (star(p) ** ((q - 1) // 2) - sign(star(p), q)) % q == 0
+                assert (sign(p, q) == sign(q, p)) == (not p % 4 == q % 4 == 3)
+    for p, q in ((3, 5), (5, 3), (5, 7), (7, 3), (7, 5), (7, 11), (11, 7), (13, 5)):
+        single = [0] * p
+        for a in range(1, p):
+            single[q * a % p] += sign(a, p)
+        assert single == [sign(q, p) * sign(a, p) for a in range(p)]
+        assert all((x - y) % q == 0 for x, y in zip(power(p, q), single, strict=True))
+    # the questions at the end
+    b = bundles(3, 5)
+    assert len(b) == 2 + 6 and star(3) == -3 and (-3) ** 2 == 9 and 9 % 5 == 4 and sign(-3, 5) == sign(5, 3) == -1 and 2 ** 5 == 32
+    assert star(13) == 13 and star(19) == -19 and star(29) == 29
+    print('ok')

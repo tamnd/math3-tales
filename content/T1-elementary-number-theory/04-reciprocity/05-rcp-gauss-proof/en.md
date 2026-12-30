@@ -1,284 +1,176 @@
 ---
 title: The Same Law on Another Day
+form: 2
+quote: "Wood does not care who is right. That is why I like to talk to it."
+by: "Quennadom, splitting logs"
 ---
 
-::: sofar
-**The story so far.** The rope for the fourth bell hangs on two hundred and nineteen pegs around Quennadom's house, and before Saturday it must go through gate 219 of her large hall. The trees say that the gate opens, but Quennadom believes only her ears. Yesterday her washhouse with the five doors has sung a chord, and this chord times itself is five. When the wind is right, a small hall on Pirrakarr's hill gives an answer to it, and sometimes the answer is upside down. In the evening an empty drum clicked in the valley. It is Thursday, day 25.
+Quennadom ties her firewood in bundles of three, and what cannot be tied goes into the stove first. Alice and Oliver had come to her with a chord. It was the chord of $5$, that is,
+
+$$g=\zeta-\zeta^2-\zeta^3+\zeta^4.$$
+
+Here $\zeta$ is an arrow of length $1$ turned by a fifth of a round, the squares $1$ and $4$ have a plus sign, and the others have a minus sign. The day before, in the cave, they had multiplied $g$ by itself and found $g^2=5$. Now they wanted $g^3$, in order to hear what the number three had to say about it.
+
+Alice needed one line: $g^3=g^2\cdot g=5g$. Oliver had begun without thinking. He had written down three brackets and started to multiply them, and as he takes one term from each bracket, he needed $4\cdot4\cdot4=64$ products. The table was too small for them. Quennadom had wood.
+
+So Oliver cut sticks, one for each product, with three notches on each. The first notch says which term comes from the first bracket, $1$, $2$, $3$ or $4$, and the next two say the same for the second and the third. When Alice arrived with her one line, sixty-four sticks were lying on the kitchen floor.
+
+Was that an afternoon thrown away, if the answer was known already?
+
+![Figure 1. Quennadom's kitchen. Twenty bundles of three are tied, and four sticks are left.](figs/01-en.svg)
+
+## Bundles of three
+
+Quennadom looked at the sticks, not at the chord. She took up a stick with the notches $1,1,2$, moved the last notch to the front, so to speak, and looked for $2,1,1$. Then she looked for $1,2,1$, and tied all three together. The three products are equal, since the order of the factors does not matter. With sixty sticks it went like this, and they made twenty bundles.
+
+Four sticks could not be tied. On them all three notches are the same, $1,1,1$ and $2,2,2$ and $3,3,3$ and $4,4,4$. Such a stick can be turned as often as one likes, and there is only one of it. So Quennadom opened the door of the stove.
+
+::: {.verse}
+**What Goes into the Stove**
+
+| She tied her sticks in threes, in threes,
+|   she tied them with a bow,
+| and sixty sticks lay down with ease
+|   in bundles, in a row.
+|
+| But four were left, and none would do
+|   to tie up with the rest.
+| "Then in the stove with all of you,"
+|   said she. "The odd burn best."
+|
+| "Oh no!" cried Alice. "Leave them there!
+|   They are what we came for.
+| The twenty bundles you may spare.
+|   The answer is the four."
 :::
 
-The drum had clicked all night, very slowly. When Alice woke up, it was a little nearer.
+What was so valuable about them? The four single sticks are the products of three equal terms, each with its sign, and so together they are
 
-"He's still down there," said Quennadom. She was cutting bread. "At four in the morning he stopped and sneezed. Not that it's anything to me."
+$$\zeta^3-\zeta^6-\zeta^9+\zeta^{12}.$$
 
-Wind came over the valley from the third hill and made waves in the fog. Quennadom stood in the washhouse, pushed back her scarf and sang her one tone, and the chord stood in the room. Then she held up a finger, so that nobody would swallow.
+This is a chord they knew. Each voice $a$ sings the part of $3a$, and we saw yesterday what happens then. The chord stays as it is if $3$ is a square on the dial with five marks, and turns over if it is not. The number $3$ is none, so the four sticks make $-g$. The verdict on $3$ was lying in Quennadom's hand, in front of the stove.
 
-What came back was very small. It was the chord of the five, and one would have known it anywhere. Only everything that had gone up in it went down.
+![Figure 2. Three turns of one stick are one bundle. A stick with equal notches stays alone.](figs/02-en.svg)
 
-At the singing Euclid had looked at door nought. Now he turned around and looked at the wall behind him.
+## Two accounts of one thing
 
-"That's his hall of three," said Quennadom. "It always turns the five upside down. The one with eleven doesn't, that one leaves it as it is. I've asked myself for thirty years why they do it."
+Now there are two accounts of $g^3$, and they must agree. The first is Alice's: $g^3=5g$. The second is from the kitchen floor. Each bundle is three times one arrow, with plus or minus. So all bundles together are $3X$, where $X$ is a sum of twenty arrows with signs, and
 
-"Didn't you ask *him*?" said Oliver.
+$$5g=-g+3X.$$
 
-She gave him the end piece of the bread.
+Which arrows are in $X$ we need not know. To get rid of $g$, multiply everything by $g$ once more. Because $g^2=5$, this gives $25=-5+3Y$, where $Y$ is again made of arrows. So $3Y=30$. Three divides $5\cdot(5+1)$, it does not divide $5$, and so it divides $5+1$. On the dial with three marks, $5$ stands at the same place as $-1$.
 
-## Five times
+But that is an answer to quite another question. On the dial with three marks the only square, apart from $0$, is $1$. Hence $5$ is no square for $3$. We put in that $3$ is no square for $5$, and out came that $5$ is no square for $3$.
 
-"What happens to a tone in a hall like that?" asked Alice. "Before it comes out?"
+One account knew about the dial of $5$, where the arrows are. The other knew about the dial of $3$, where the bundles are. They speak of the same number, and that is why the two dials know of each other. Oliver's afternoon was not thrown away. One account alone says nothing. Two of them make an equation.
 
-"It goes around," said Quennadom. "In a hall of three it goes around three times, in a hall of eleven eleven times. And each time it meets itself."
+![Figure 3. The cube of the chord, calculated in two ways.](figs/03-en.svg)
 
-"And meeting is *times*," said Alice. "Like the pegs. Then I can work it out!" She already had the chalk in her hand, and the lid of the wash tub was in front of her. "It's the chord of five, so it goes around five times. The first two make a five. The next two make a five. One is left over. Five times five chords, that's twenty-five chords. And now throw away fives, and there's..."
+## With any two primes
 
-She looked at the lid for a while.
+Let $p$ and $q$ be different odd primes, and let $g$ be the Gauss sum of $p$. We know that $g^2$ is $p$ if $p$ leaves $1$ on division by four, and $-p$ if it leaves $3$. For this number with its proper sign one writes $p^*$, read "p star". So $5^*=5$ and $7^*=-7$. The symbol $\left(\frac ap\right)$ is the sign of $a$ on the dial of $p$ and no fraction. Take $g$ to the power $q$.
 
-"Nothing," she said.
+- **The short account.** The number $q-1$ is even, so $g^q=g\cdot(g^2)^{\frac{q-1}2}=(p^*)^{\frac{q-1}2}g$. Euler's criterion from the last chapter says that a number to the power $\frac{q-1}2$ stops at $1$ on the dial of $q$ if it is a square there, and at $-1$ if it is none. So the power is the sign $\left(\frac{p^*}q\right)$, up to a multiple of $q$.
+- **The account in sticks.** Each stick has $q$ notches. Sticks that are turns of one another make bundles of $q$, and the ones with equal notches remain. These make the chord in which $a$ sings the part of $qa$, and that is $\left(\frac qp\right)g$. The rest is $q$ times a sum of arrows.
+- **The comparison.** So $\left(\frac{p^*}q\right)g$ and $\left(\frac qp\right)g$ differ by $q$ times a sum of arrows. Multiply by $g$. Then the number $\left(\left(\frac{p^*}q\right)-\left(\frac qp\right)\right)p^*$ is $q$ times a sum of arrows as well.
 
-"But I do hear it," said Quennadom.
+The bracket is a difference of two signs, so it is $0$, $2$ or $-2$. If it were $2$ or $-2$, the whole number $2p^*$ would be $q$ times something. But $q$ divides neither $2$ nor $p$. So the bracket is $0$, and the signs are equal:
 
-"Whose hall is it?" asked the professor. He was sitting on the mangle, because the bench was wet. "I'm sorry. I always mix up who's singing and who's answering."
+$$\left(\frac{p^*}q\right)=\left(\frac qp\right).$$
 
-Alice rubbed everything out with her sleeve. "*His*," she said. "I've taken our five for everything. We sing the five, but it's the three that answers. It goes around *three* times, and he throws away *threes*." She began again. "Two of them make a five. One is left over. That's five chords. Throw away three. Two chords."
+At one place the professor cleared his throat. The "something" is a sum of arrows and not a whole number at first sight. Could not a whole number be $q$ times such a sum without being $q$ times a whole number? It could not, he said, but this needs a proof, and we have not given it. We take it on trust from him. In the case of $3$ and $5$ we may look for ourselves: there $Y$ was $10$.
 
-"It isn't twice as loud, though," said Quennadom.
+## Where the quarrel went
 
-"If three is nothing," said Oliver slowly, "then two is one *back*."
+This law has no exception, and the old one had one. Where has it gone? Ask the dial with $11$ marks about $7$, and it says no. Ask it about $7^*=-7$. That is the place $4$, and $4$ is a square. It says yes, and so does the dial with $7$ marks about $11$.
 
-They both looked at Euclid, who was still sitting there the wrong way round.
+| $q$ | Is $7$ a square for $q$? | Is $-7$ a square for $q$? | Is $q$ a square for $7$? |
+|:---:|:---:|:---:|:---:|
+| 3 | yes | no | no |
+| 5 | no | no | no |
+| 11 | no | yes | yes |
+| 13 | no | no | no |
 
-"One chord back," said Alice. "Upside down! And in the hall of eleven it goes around eleven times. That's five pairs and one left over. Five times five times five times five times five."
+The last two columns agree in each row. The second column differs from them at $3$ and $11$, the primes that leave $3$ on division by four, for there $-1$ is no square and the minus sign changes the answer. So the two laws say the same. For eleven years the hills have quarrelled about a minus sign.
 
-"*Half a round!*" said Oliver. That had been the test before the rain. One takes the number half a round long. Home, and its gate opens. Next door, and it never does. "Then the hall only says if the five opens *in it*. In the three the five's a two, and that one's shut. Upside down. In the eleven it's open, because four times four is sixteen, and that's five. The right way up!"
+![Figure 4. The dial with eleven marks. The mirror takes 7 to its opposite number 4, and 4 is a square.](figs/04-en.svg)
 
-"So that's what it does," said Quennadom. "It tells me something about my five. All these years."
+## A bundle of two
 
-## The plait
+Quennadom wanted to know if one might also tie in fours. She cut a stick with the notches $1,2,1,2$ and turned it. After one turn it was $2,1,2,1$, and after two turns it was the old stick again. This is a bundle of two, and it cannot be tied with the others. In the bundles of $q$ we need that a stick comes back only after $q$ turns, unless all its notches are equal. Suppose it comes back after $d$ turns, with $d$ less than $q$. Then each notch is equal to the one $d$ places further on, and with steps of $d$ one reaches every place on a dial with $q$ marks if $q$ is prime. So all notches are equal. For four, steps of two reach only half of the places.
 
-Alice would have been content with this. Oliver was not.
+![Figure 5. Four notches can come back after two turns. With five notches, steps of two reach every place.](figs/05-en.svg)
 
-"The hall doesn't know that two chords make a five," he said. "*We* know that. It only gets four tones, one from each door, and lets them run around. I'd like to know what it does with *those*."
+## Why prove it twice?
 
-"Each with each with each," said Alice. "That's sixty-four."
+Pirrakarr's field had been enough. The law is not truer today than it was the day before yesterday.
 
-"You're not taking sixty-four pegs off my rope," said Quennadom. "The north side's still in the grass."
+| | The field | The chord |
+|:---|:---|:---|
+| What is counted | Trees on two sides of a rope | Sticks in bundles of $q$ |
+| Why two dials meet | They share a field | They give two accounts of $g^q$ |
+| The quarrel | An odd number of trees | The minus sign in $p^*$ |
+| What it needs | A pencil | Arrows, and one fact on trust |
 
-So Oliver went out and sat down in the grass beside the north side. Where the rope ended, Pirrakarr had left a hand's breadth unplaited, as one does. Three strands hung there, one for each time around. Oliver tied red wool to the first and the second, that was door one. To the third he tied blue wool, that was door four.
+The difference shows when one asks something new. Which numbers are cubes on a dial, and is there a law for them too? The field has no answer, because it knows only even and odd. The chord can be sung with three kinds of signs instead of two, and it does lead to such a law. That was one reason why Gauss kept looking for more proofs of a theorem he had already proved. A proof is also a road, and one wants to know where it goes on.
 
-"One and one and four is six," he said to himself. "That comes out at one. Open, open, open, so it's plain."
+## The road so far
 
-He held the end up to the light. It slipped, as plaited things do, and turned in his hand. Now another strand was on top. *One, four, one.* He turned it once more. *Four, one, one.*
+![Figure 6. The road so far.](figs/06-en.svg)
 
-Then one heard the left shoe, and it was running.
+::: {.verse}
+**Two Proofs**
 
-"It's the *same plait!*" he shouted from the door. "I've only begun with another strand! It comes out at the same door each time, and it's got the same sign each time. So there are always *three* of them. And three is nothing! He throws it away! He throws them *all* away!"
-
-"All sixty-four?" asked Alice.
-
-Oliver looked at the end of the rope. Then he took off the blue wool and tied a red one in its place. One, one, one. He turned it, and it did not change.
-
-"Not that one," he said. "That one's always the same, wherever I begin. There's only one of it. One, one, one. Two, two, two. Three, three, three. And the fours. The sixty others go, in threes. *Four* are left."
-
-![Figure 1. Three strands, and one may begin at each of them. The plait of one, one and four is there three times, and three is nothing. The plait of three ones is there only once.](figs/1-plait.svg)
-
-Before you read on, look where these four come out. Door one three times is door three. Where do two, two, two and the others come out? And when is the sign turned?
-
-"Three open ones are open," said Alice. "And three shut ones, that's inside out, right again, and inside out. Shut. So each of them keeps its sign. Only the place is new, it's three times as far. The one goes to three. The two's a six, so it goes to *one*. The three's a nine, that's four. And the four's a twelve, that's two."
-
-"Then there's a plain one at three now, and one at two," said Oliver. "And the turned ones are at one and at four. It's the wrong way round everywhere!" He took the broom and walked it. Toward three. Away from one. Away from four. Toward two. He ended two brooms and a bit away from the starting point, exactly where Euclid was looking.
-
-![Figure 2. On the left the chord of the five. On the right each sock has gone three times as far. The walk ends as far away as before, but behind.](figs/2-turned.svg)
-
-## One and the same
-
-Quennadom had listened to all this with her eyes shut. "And what does it tell me *now?*" she asked. "Your plait. Is it the same as before?"
-
-"It's upside down both times," said Oliver.
-
-"But it's another *question*," said Alice.
-
-She went back to the lid of the tub, where her chords still stood, and then to the ring in the sand, and then back to the lid.
-
-"In there it's about the *five*," she said. "Does the five open in his hall of three? If it doesn't, the chord's turned. Out here everything goes three times as far, and what's open and what's shut change places, because the *three* doesn't open in our ring of five. That's his question and our question! And it's *one* chord! It can't come out turned and not turned. So both have to say the same. They *have* to."
-
-"The law," said Oliver.
-
-"And it doesn't matter that it's a three. It can be any hall of his. With eleven it's a plait of eleven strands, and it's got eleven beginnings."
-
-"And one with four strands?" asked the professor. "I'm only asking because I once had a plaited belt."
-
-Oliver tried it with wool. One, two, one, two. He moved on by one strand, two, one, two, one, and by one more, and there it was the first one again. "That's only there *twice*," he said. "You can't throw it away by fours. It's got to be a number that doesn't come apart."
-
-"But we don't *always* say the same," said Quennadom. She had opened her eyes. "My seven and his eleven. I said yes."
-
-Alice wrote a seven on the lid. The seven was the sideways one.
-
-"Your seven times itself isn't seven," she said slowly. "It was seven *back*. Six blue pegs and one behind the house. So in his hall of eleven it's five times seven back, and *that's* what gets asked. Not the seven. Five times back is... back. The minus is still there." She put down the chalk. "He was asked for the seven, and the chord asks for the minus seven. And in the eleven those two are opposite, because the back door's shut."
-
-"And if his hall is one over four, then half a round is even, and the minus goes away," said Oliver. "And if yours is, there isn't one in the first place. It needs *both!* That's the threes over four!"
-
-"One minus," said Quennadom. She looked into the fog. "Eleven years for one minus."
-
-::: {.play #turned-chord}
-![](figs/play-still.svg)
-
-**Upside down or not?** Choose a ring that sings and a hall that answers. Say beforehand if the chord comes back as it was or turned around. Then the socks move, and you see it. On paper, take the ring of five and the hall of seven.
+| One proof went out at break of day
+|   and planted tree by tree.
+| One sat and sang the time away
+|   and tied its wood in three.
+|
+| They came by roads that do not meet,
+|   they knocked, and at the door
+| each saw that someone's muddy feet
+|   had stood there just before.
 :::
 
-## Two reasons
+In the evening the twenty bundles were burning, and the four sticks lay on the shelf beside the quinces. Quennadom sent her regards to nobody in particular, on the eastern side.
 
-"That's a reason that one can hear," said Quennadom. "So it's not because of any trees. It's the chord."
-
-"That's wrong," somebody said. "It's the trees."
-
-He stood in the yard gate. He was wet to the knees, there were leaves in his beard, and he was holding a large oak drum by the rim, like a man who has brought his own chair.
-
-"It's the *chord*," said Quennadom.
-
-"Trees. Fifteen of them. You can count them."
-
-"I don't need to count, I hear it. Your three turns my five around."
-
-"My three does no such thing. My three's a decent hall."
-
-![Figure 3. The first words after eleven years. Pirrakarr has followed his rope.](figs/3-gate.svg)
-
-Alice wanted to say something. The professor shook his head a very little, and so she did not say it.
-
-They went on for a quarter of an hour. He said that a chord goes away and a tree stays where it is. She said that a tree can only do fifteen, and her chord could do all halls. He said that one only had to plant them. She said that he had always been like this.
-
-"But it's the same *law!*" said Oliver at last.
-
-They both looked at him.
-
-"Of course it's the same law," said Pirrakarr. "I'm not deaf."
-
-"We're talking about *why*," said Quennadom.
-
-"What have you been doing down there all night?" asked Alice, before it could begin again. "With the empty drum?"
-
-Pirrakarr looked at the drum as if he saw it for the first time. "The rope had gone off into the fog," he said. "I rolled along behind it. Three thousand six hundred and four clicks, from my door to yours." He wiped his nose. "I've never known how far it is."
-
-"Is that odd or even?" asked Quennadom.
-
-"Even," said Pirrakarr.
-
-She pulled the scarf over her ear and went in to put on the soup.
-
-## Two hundred and nineteen
-
-The large hall lay under the hill. It had three hundred and eighty-two gates, and their lanterns saw nine of them.
-
-"A hundred and ninety-one gates open," said Pirrakarr. "You know that this one's among them. But you don't know what to call."
-
-"I do," said Oliver. "This hall's three over four. Then there's the short cut." He had done it at noon, on the bread paper. One more than the size of the hall, and of that a quarter, that is ninety-six. The gate times itself ninety-six times. He had doubled and doubled: 219, 86, 119, 373, 100, 42, 232. The last two are thirty-two times and sixty-four times, and that makes ninety-six. "Forty-two times two hundred and thirty-two. That leaves a hundred and sixty-nine."
-
-"A hundred and sixty-nine times itself," said Pirrakarr, and closed his eyes for six seconds. "Seventy-four full halls, and two hundred and nineteen left. It is."
-
-Alice's voice was still not good for halls. So it was Oliver who stepped onto the calling stone. His voice jumped up in the middle, as it had been doing since the spring.
-
-"*A hundred and sixty-nine!*"
-
-Far away in the dark something moved, and there was a draught. Pirrakarr pushed on this side and counted the ells. Quennadom pulled on the other side, quite evenly, and when she stopped, he stopped too.
-
-"Fifteen trees," he said into the gate, when the last ell was through.
-
-"*Chord*," said the gate.
+The bundle of two still lay on the floor. A dial with four marks, or with fifteen, is not a dial for this law, and nobody had promised it one. But people ask. If somebody wants to know quickly whether $2$ is a square for $15$, may one use the law and hope for the best?
 
 ## The mathematical secret
 
-Let $p$ and $q$ be two different odd primes, and let $g$ be the Gauss sum from 4.4, the chord of the ring of $p$. We know that $g^2=p^*$, where $p^*=\left(\frac{-1}{p}\right)p$. So $p^*$ is $p$ or $-p$. We work out $g^q$ in two ways and throw away multiples of $q$. Here this means that in a walk one may leave out $q$ equal steps.
+> **The number with its proper sign:** for an odd prime $p$ let $p^*=\left(\frac{-1}p\right)p$, that is, $p$ if $p$ leaves $1$ on division by $4$, and $-p$ if it leaves $3$. The Gauss sum $g$ of $p$ has $g^2=p^*$.
+>
+> **Two accounts of a power:** let $q$ be an odd prime different from $p$. Then, up to $q$ times a sum of arrows $\zeta^a$ with integers in front,
+> $$\begin{gathered}g^q=(p^*)^{\frac{q-1}2}g\equiv\left(\frac{p^*}q\right)g,\\ g^q\equiv\sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^{aq}=\left(\frac qp\right)g.\end{gathered}$$
+>
+> **The law of quadratic reciprocity, short form:**
+> $$\left(\frac{p^*}q\right)=\left(\frac qp\right).$$
 
-**The first way: pairs.** Since $q$ is odd, one chord is left over from $\frac{q-1}{2}$ pairs. Then Euler's criterion from 3.2 says
+The sign $\equiv$ means here that the two sides differ only by $q$ times such a sum. The symbol $\left(\frac ap\right)$ is $1$ if $a$ is a square on the dial of $p$, $-1$ if not, and it is never a fraction.
 
-$$g^q=g\cdot(p^*)^{\frac{q-1}{2}}\equiv\left(\frac{p^*}{q}\right)g .$$
+## Alice's notebook
 
-**The second way: plaits.** If one multiplies out $\left(\sum_a\left(\frac ap\right)\zeta^a\right)^q$, each term is a plait of $q$ strands. If they are not all equal, one can begin the plait at $q$ different places. Here one needs that $q$ is prime. All $q$ of them have the same value and go. What is left are the $q$-th powers:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A power as sticks | One notch for each bracket | Shows all products of $g^q$ |
+| Bundles of $q$ | Three turns of one stick | Takes away all products except $p-1$ |
+| Single sticks | The four in front of the stove | They are $\left(\frac qp\right)g$ |
+| Two accounts | $5g=-g+3X$ | Ties the dial of $p$ to the dial of $q$ |
+| $p^*$ | $-7$ instead of $7$ | Takes the quarrel out of the law |
+| $q$ is prime | The stick $1,2,1,2$ is a bundle of two | Without it the bundles are not complete |
 
-$$g^q\equiv\sum_a\left(\frac ap\right)^q\zeta^{aq}=\sum_a\left(\frac ap\right)\zeta^{aq}=\left(\frac qp\right)g .$$
+## Think about it
 
-The last step was yesterday's: if each sock goes $q$ times as far, the chord stays or is turned.
+1. The chord of $3$ is $g=\zeta-\zeta^2$. Oliver takes it to the power $5$. How many sticks are there, how many bundles of five, and how many single sticks?
+2. Go on with $p=3$ and $q=5$. What is $3^*$, and where does $(3^*)^2$ stand on the dial with five marks? What does this say about $5$ on the dial with three marks?
+3. Write down $13^*$, $19^*$ and $29^*$. For which of these primes is the star not needed?
 
-**The comparison.** Both ways are the same walk, so the two signs must agree. For if they were different, $2g$ would be nothing modulo $q$, and with one more $g$ so would be $2p^*$. But an odd prime $q\ne p$ does not divide $2p$. So
-
-$$\left(\frac qp\right)=\left(\frac{p^*}{q}\right).$$
-
-For $p\equiv1\pmod 4$ we have $p^*=p$, and both hear the same. For $p\equiv3\pmod 4$ the factor $\left(\frac{-1}{q}\right)$ is added, and it is $-1$ only if $q$ leaves 3 too. This is the law of 4.1, proved a second time.
-
-## Try it at home: plaits with wool
-
-You need three threads that you tie together at one end, and two colours. How many ways are there to choose the colours if the order counts? There are eight. Now lay them in heaps: what can be turned into each other goes on one heap. You get two heaps of three and two single ones. With five beads in a ring there are thirty-two rows. Two of them have only one colour, and the other thirty make six heaps of five. If somebody asks about the thirty-two bracelets, say that thirty of them are nothing.
-
-## Puzzles
-
-1. The hall of seven answers the chord of the five. Is the answer upside down? Ask both ways.
-2. Now the ring of seven sings, and the hall of three answers. Its chord times itself is seven back. What comes out? And does gate 7 open in the hall of three?
-3. Oliver makes plaits of six strands from two colours. Which of them can he begin at only two or three different places?
-
-::: answers
-**1.** Yes. In the hall of seven the gates 1, 2 and 4 open, and the five is shut. In the ring of five the seven is a 2, and that is shut too. **2.** One pair and one left over, so seven chords back. By threes that is two, and so one back: upside down. In the ring of seven the 3 is shut, and that fits. But gate 7 is a 1 in the hall of three, and it opens. Both are three over four. **3.** At two if two strands alternate, red, blue, red, blue, red, blue. At three if a pattern of three comes twice, like red, red, blue.
+::: {.answers}
+**Answers.** 1. There are $2^5=32$ sticks. Two are single, $1,1,1,1,1$ and $2,2,2,2,2$, and the other $30$ make six bundles. 2. $3^*=-3$, and $(-3)^2=9$ stands at $4$, that is, at $-1$. So the short account has the sign $-1$, and the account in sticks must have it too. The number $5$ is no square for $3$. A look at the dial confirms it, for $5$ stands at $2$. 3. $13^*=13$, $19^*=-19$, $29^*=29$. For $13$ and $29$ the star changes nothing. They leave $1$ on division by four, and that is why such primes never quarrel with anybody.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No hall sends a tone around exactly three times and then throws away what comes in threes. One cannot hear "three is nothing", not even against the wind. And two people do not make it up again by proving the same thing in two ways. They have to have wanted it before.
+**One more proof, in the margin.** Gotthold Eisenstein, to whom we owe the field with the rope, died in October 1852, at the age of twenty-nine. A month later his parents wrote to Gauss. They sent him their son's copy of Gauss's book on numbers, for which, they said, the boy had had no other name than "my Gauss". It was full of notes and had sheets put in between the pages. On one of them stands a proof of the law of reciprocity that had never been printed, dated 26 January 1845. It uses neither trees nor sticks, but the function called tangent. The proof with the rope was already in print when he wrote this one down. The law had been true all the time, and he had come to it by one more road.
 
-## On the landing
-
-At six the tenth bell rang, and all five of them heard it from the same kitchen.
-
-The rope lay now behind gate 219, at the foot of the stairs that go up to the bell. At the top of the first stairs there was a door, and on it somebody had painted 893, a long time ago.
-
-"One has to go through there tomorrow," said Quennadom. "It's a hall as well. Nobody has ever called in it. My grandfather said that it was too large to take apart."
-
-"Can one take it apart?" asked Oliver.
-
-"He *said* that it was too large."
-
-Alice wrote the number down. Behind her they were at it again. Oliver sang under his breath, to the tune of the rope.
-
-::: verse
-| A plait of three begins three ways,
-| and three is nothing, so it goes.
-| But if all three are one, it stays,
-| and that is all the echo knows.
-:::
-
-Later, when the plates had gone, Pirrakarr stood up and went to the shelf. There were eleven jars of quince jam on it, and one of them had a saucer in place of a lid. He put his hand into his waistcoat. He took out something round, looked at it on the red side and on the tin side, lifted the saucer and put it on the jar. He turned it. It fitted.
-
-*Damson*, said the lid.
-
-"There's quince in that one," said Quennadom after a while.
-
-"I know," said Pirrakarr.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · Forty-five primes**
-
-There are chords with cubes in place of squares, too. For each prime that is one over three, such a chord ends in one of three regions. Ernst Kummer worked them out for the forty-five primes of this kind below 500. The regions got 7, 14 and 24 of them. That looks like one to two to three, and he asked if it goes on like this. In 1953 John von Neumann and Herman Goldstine took all such primes below 10,000, and it was nearly two to three to four. In 1979 Roger Heath-Brown and Samuel Patterson proved that in the long run no place is preferred. The guess had lasted more than a hundred and thirty years.
-
-*Source: B. C. Berndt and R. J. Evans, "The determination of Gauss sums", Bulletin of the American Mathematical Society 5, 1981.*
-:::
-
-::: card
-**Who was it? · Emma Lehmer**
-
-She was born in Samara in 1906 and grew up in Harbin. She saved money with translations, lessons and baby-sitting, and in 1924 she came to Berkeley, a week late. She found new laws of the kind in this chapter, for higher powers, and she wrote about sixty papers. A post at the university she did not get, because a husband and a wife were not allowed to teach in the same department. She never took a doctor's degree either. She wrote an article about the advantages of this: people expect less, and if one discovers something new, they "are pleasantly surprised and generous in their praise". She lived to be a hundred.
-
-*Source: MacTutor History of Mathematics, "Emma Markovna Trotskaia Lehmer".*
-:::
-
-::: links
-**Next tale:** 4.6, *The Quick Answer That May Be Wrong*, where a hall says yes and does not open.
-
-**Look back:** T1 3.2, *A Test Before the Rain*, where they went half a round for the first time.
-
-**A postcard from the station D2** (Combinatorics): *"Dear Oliver, we sell necklaces here. Whoever turns one around and says that it is a new one has to pay again. Edmund & Sons, Bead Branch."*
-
-**A postcard from the station F2** (Logic): *"Dear Alice, two reasons for one thing are not one too many. But one must not lay them in one drawer. They argue at night. Edmund & Sons, Therefore Branch."*
-
-**In the Math3 Handbook:** T1, section 4.5, proposition `prop:rcp-frobenius-sum`, lemma `lem:rcp-constant`, and the second proof of the theorem `thm:rcp-reciprocity`.
-:::
+*Source: F. Lemmermeyer, "Ein Brief von Eisensteins Eltern an Gauss", arXiv 2101.04519, 2021.*
