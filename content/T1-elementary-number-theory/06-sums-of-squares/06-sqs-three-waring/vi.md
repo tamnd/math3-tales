@@ -165,6 +165,6 @@ Chứng minh về vật cản là một phép xuống thang nhỏ. Nếu $n$ là
 
 *Nguồn: MacTutor, "Waring"; MathWorld, "Waring's Problem".*
 
-**Ba mươi ba.** Nếu cho phép cả lập phương của số âm, ta có thể hỏi những số nào là tổng của ba lập phương. $29=3^3+1^3+1^3$ thì tìm ra ngay, còn $32$ thì không thể, vì chia cho $9$ dư $5$. Số $33$ dư $6$, nên không có gì ngăn cản. Vậy mà suốt 64 năm không ai tìm ra ba lập phương ấy. Năm 2019, Andrew Booker cho một máy tính lớn chạy ba tuần, và kết quả là: $8866128975287528^3-8778405442862239^3-2736111468807040^3=33$. Booker nhảy cẫng lên vì vui ngay trong phòng làm việc. Người em họ sau mỏ đá đã xin bản kê số gỗ cần dùng.
+**Ba mươi ba.** Nếu cho phép cả lập phương của số âm, ta có thể hỏi những số nào là tổng của ba lập phương. $29=3^3+1^3+1^3$ thì tìm ra ngay, còn $32$ thì không thể, vì chia cho $9$ dư $5$. Số $33$ dư $6$, nên không có gì ngăn cản. Vậy mà suốt 64 năm không ai tìm ra ba lập phương ấy. Năm 2019, Andrew Booker cho một máy tính lớn chạy ba tuần, và kết quả là ba số $8866128975287528$, $-8778405442862239$ và $-2736111468807040$: tổng các lập phương của chúng bằng $33$. Booker nhảy cẫng lên vì vui ngay trong phòng làm việc. Người em họ sau mỏ đá đã xin bản kê số gỗ cần dùng.
 
 *Nguồn: J. Pavlus, "Sum-of-Three-Cubes Problem Solved for 'Stubborn' Number 33", Quanta Magazine, 26 March 2019.*

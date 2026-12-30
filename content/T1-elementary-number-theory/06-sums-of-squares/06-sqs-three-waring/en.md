@@ -165,6 +165,6 @@ The proof of the obstacle is a small descent. If $n$ is a multiple of $4$ and a 
 
 *Source: MacTutor, "Waring"; MathWorld, "Waring's Problem".*
 
-**Thirty-three.** If cubes of negative numbers are allowed too, one can ask which numbers are a sum of three cubes. $29=3^3+1^3+1^3$ is quickly done, and $32$ is impossible, since it leaves $5$ by $9$. $33$ leaves $6$, so nothing forbids it. But for 64 years nobody found the cubes. In 2019 Andrew Booker let a large computer work for three weeks, and this came out: $8866128975287528^3-8778405442862239^3-2736111468807040^3=33$. Booker jumped for joy in his office. The cousin behind the quarry has asked for a list of the wood.
+**Thirty-three.** If cubes of negative numbers are allowed too, one can ask which numbers are a sum of three cubes. $29=3^3+1^3+1^3$ is quickly done, and $32$ is impossible, since it leaves $5$ by $9$. $33$ leaves $6$, so nothing forbids it. But for 64 years nobody found the cubes. In 2019 Andrew Booker let a large computer work for three weeks, and out came three numbers, $8866128975287528$, $-8778405442862239$ and $-2736111468807040$. Their cubes add up to $33$. Booker jumped for joy in his office. The cousin behind the quarry has asked for a list of the wood.
 
 *Source: J. Pavlus, "Sum-of-Three-Cubes Problem Solved for 'Stubborn' Number 33", Quanta Magazine, 26 March 2019.*
