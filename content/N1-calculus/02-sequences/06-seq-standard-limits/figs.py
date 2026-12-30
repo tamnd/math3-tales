@@ -10,26 +10,26 @@ GREEN = '#2f6b5e'
 TEXT = {
     'en': dict(t1='A cake that is halved each day', day='day', card='half of the rest', book='the little book',
                t2='What is left of the cake and of the cheese', part='part left', days='days', cake='cake', cheese='cheese',
-               t3='Growth and the staircase with equal steps', amount='amount', real='real growth', stairs='equal steps',
+               t3='Growth and the staircase with equal steps', amount='amount', real='real amount', stairs='equal steps',
                t4='The roots of 1,000 go to 1', value='value', one='limit 1',
                t5='The n-th root of n rises to n = 3 and then falls to 1', peak='largest, at n = 3',
                t6='Five brackets and their ten pairs', bracket='bracket', pairs='10 pairs', h2='each pair gives h · h',
                t7='The quotient of the square of n and the n-th power of 2', top='peak',
-               t8='A quotient that rises for a hundred terms and then falls to 0', ten='n = 10: almost 0', share='share of the peak', far='from here on almost 0',
+               t8='A quotient that rises for a hundred terms and then falls to 0', ten=('n = 10:', 'about 4 billion'), share='per cent of the peak', far=('n = 300: still about', '2 million million'),
                t9='The road of tale 2.6',
                road=[('the slow ones', '1/n and its family'), ('cake and cheese', 'powers of r'), ('roots', 'go to 1'),
-                     ('races', 'growth beats powers'), ('two tricks', 'first interest, pairs'), ('a lamp on a kite', 'the next tale')]),
+                     ('races', 'growth beats powers'), ('two tricks', 'simple interest, pairs'), ('a lamp on a kite', 'the next tale')]),
     'vi': dict(t1='Cái bánh mỗi ngày còn một nửa', day='ngày', card='một nửa chỗ còn lại', book='cuốn sổ nhỏ',
                t2='Phần còn lại của bánh và của pho mát', part='phần còn lại', days='số ngày', cake='bánh', cheese='pho mát',
-               t3='Mức tăng thật và cầu thang có các bậc bằng nhau', amount='số tiền', real='mức tăng thật', stairs='bậc bằng nhau',
+               t3='Số tiền thật và cầu thang bậc đều', amount='số tiền', real='số tiền thật', stairs='bậc đều',
                t4='Các căn của 1000 đi về 1', value='giá trị', one='giới hạn 1',
                t5='Căn bậc n của n đi lên đến n = 3 rồi đi xuống về 1', peak='lớn nhất, ở n = 3',
-               t6='Năm ngoặc và mười đôi', bracket='ngoặc', pairs='10 đôi', h2='mỗi đôi cho h · h',
+               t6='Năm thừa số và mười cặp', bracket='thừa số', pairs='10 cặp', h2='mỗi cặp cho h · h',
                t7='Thương của bình phương n và lũy thừa bậc n của 2', top='đỉnh',
-               t8='Một thương đi lên suốt một trăm số hạng rồi về 0', ten='n = 10: gần 0', share='so với đỉnh', far='từ đây gần như bằng 0',
+               t8='Một thương đi lên suốt một trăm số hạng rồi về 0', ten=('n = 10:', 'khoảng 4 tỉ'), share='phần trăm so với đỉnh', far=('n = 300: vẫn còn', 'khoảng 2 nghìn tỉ'),
                t9='Con đường của truyện 2.6',
                road=[('bạn chậm chạp', '1/n và họ hàng'), ('bánh và pho mát', 'lũy thừa của r'), ('các căn bậc', 'đi về 1'),
-                     ('những cuộc đua', 'cấp số nhân thắng'), ('hai cái mẹo', 'lãi đầu tiên, các đôi'), ('đèn trên diều', 'truyện tiếp theo')]),
+                     ('những cuộc đua', 'cấp số nhân thắng'), ('hai cái mẹo', 'lãi đơn, các cặp'), ('đèn trên diều', 'truyện tiếp theo')]),
 }
 
 
@@ -111,13 +111,13 @@ def draw(lang, t, num):
 
     # 4: roots of 1,000
     s = Sheet(700, 320)
-    p = s.plane(60, 276, 18.5, (0, 30), (0, 10), grid=False, unit_y=22, names=('', t['value']), numbers=False)
+    p = s.plane(60, 276, 17.5, (0, 30), (0, 10), grid=False, unit_y=22, names=('', t['value']), numbers=False)
     for v in (2, 4, 6, 8, 10):
         s.line(*p(0, v), *p(30, v), '#e0e0e0', 1)
     for v in (1, 2, 4, 6, 8, 10):
         s.text(50, p(0, v)[1] + 5, str(v), at='end', size=14, bold=v == 1)
     s.line(*p(0, 1), *p(30, 1), ORANGE, 2)
-    s.text(p(30, 1)[0] + 8, p(0, 1)[1] + 5, t['one'], ORANGE, 'start', 15, True)
+    s.text(p(30, 1)[0] + 16, p(0, 1)[1] + 5, t['one'], ORANGE, 'start', 15, True)
     for n in range(3, 31):
         s.dot(*p(n, root(1000, n)), BLUE, 5)
     for n, dx, dy in ((3, 14, 5), (10, 0, -14)):
@@ -128,13 +128,13 @@ def draw(lang, t, num):
 
     # 5: the tug of war
     s = Sheet(700, 320)
-    p = s.plane(60, 276, 18.5, (0, 30), (0, 5), grid=False, unit_y=42, names=('', t['value']), numbers=False)
+    p = s.plane(60, 276, 17.5, (0, 30), (0, 5), grid=False, unit_y=42, names=('', t['value']), numbers=False)
     for v in range(6):
         if v:
             s.line(*p(0, v), *p(30, v), '#e0e0e0', 1)
         s.text(50, p(0, v)[1] + 5, num(1 + v / 10), at='end', size=14, bold=v == 0)
     s.line(*p(0, 0), *p(30, 0), ORANGE, 2.5)
-    s.text(p(30, 0)[0] + 8, p(0, 0)[1] - 8, t['one'], ORANGE, 'start', 15, True)
+    s.text(p(30, 0)[0] + 16, p(0, 0)[1] - 8, t['one'], ORANGE, 'start', 15, True)
     for n in range(1, 31):
         s.dot(*p(n, 10 * root(n, n) - 10), ORANGE if n == 3 else BLUE, 6)
     s.text(p(3, 0)[0] + 14, p(0, 10 * root(3, 3) - 10)[1] - 6, t['peak'], at='start', size=15)
@@ -192,9 +192,12 @@ def draw(lang, t, num):
     s.dot(*p(105, 1), ORANGE, 7)
     s.text(p(105, 0)[0], p(0, 1)[1] - 13, f"{t['top']}: n = 105", bold=True)
     s.dot(*p(10, 0), ORANGE, 6)
-    s.text(p(3, 0)[0], p(0, .66)[1], t['ten'], at='start', size=15)
+    for k in (0, 1):
+        s.text(p(3, 0)[0], p(0, .76 - .1 * k)[1], t['ten'][k], at='start', size=15)
+        s.text(p(300, 0)[0] + 8, p(0, .37 - .1 * k)[1], t['far'][k], at='end', size=15)
+    s.dot(*p(300, 0), ORANGE, 6)
+    s.line(p(300, 0)[0], p(0, .23)[1], p(300, 0)[0], p(0, .05)[1], GREY, 1.5)
     s.line(p(10, 0)[0], p(0, .63)[1], p(10, 0)[0], p(0, .05)[1], GREY, 1.5)
-    s.text(p(228, 0)[0], p(0, .16)[1], t['far'], at='start', size=15)
     axis(s, p, (0, 50, 100, 150, 200, 250, 300), 'n')
     s.save('08', lang, t['t8'])
 

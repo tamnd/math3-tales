@@ -15,9 +15,9 @@ On the table stood a cake. A card was stuck in it with a fork, and it was the ru
 
 ## Page one: the slow ones
 
-The first page was easy to read, except for a spot of fish oil. There stood $\frac1n$, the lamp of the first evening, which goes to 0. Below it stood $\frac1{n^2}$, $\frac1{n^3}$ and so on. They are between 0 and $\frac1n$, so the squeeze takes them to 0 too. Alice recognized the geese.
+The first page was easy to read, except for a spot of fish oil. At the top stood $\frac1n$, which goes to 0. Below it stood $\frac1{n^2}$, $\frac1{n^3}$ and so on. They are between 0 and $\frac1n$, so the squeeze takes them to 0 too. Alice recognized the geese.
 
-At the bottom stood $\frac1{\sqrt n}$, and next to it: *lazy.* If one wants it to be less than 0.01, one has to wait until $n$ is above 10,000. But it comes. Each of these sequences is one divided by something that passes every number.
+At the bottom stood $\frac1{\sqrt n}$, and next to it: *lazy.* The root $\sqrt n$ is the positive number whose square is $n$. If one wants it to be less than 0.01, one has to wait until $n$ is above 10,000. But it comes. Each sequence of this page is 1 divided by a number that grows above every bound.
 
 ## Page two: the cake
 
@@ -38,15 +38,15 @@ Think of money in a bank. It starts with 1, and each day it gets a ninth **of wh
 
 $$(1+h)^n\ge1+nh.$$
 
-It is called **Bernoulli's inequality**. The right side is the interest without the interest on the interest. It is much too small, but it is a neighbour on the right side.
+It is called **Bernoulli's inequality**. On the right is the amount with **simple interest**: each day the same step $h$ is added. On the left is the amount with **compound interest**: the interest of the earlier days earns interest too. The right side is much too small, but it is a neighbour that can never be too large.
 
-![Figure 3. The growth with h = 0.25. The real amount is never below the staircase with equal steps.](figs/03-en.svg)
+![Figure 3. The growth with h = 0.25. The real amount is never below the staircase with equal steps. (With h = 1/9 the difference would be hard to see on so few days.)](figs/03-en.svg)
 
 And the staircase with equal steps passes every number, like the raft without a rope. So for the cheese
 
 $$0.9^n\le\frac1{1+\frac n9}=\frac9{9+n}.$$
 
-The right side goes to 0, and the cheese is squeezed. After 90 days it promises less than $\frac1{11}$. The truth is less than a ten-thousandth. The bound is rough, but it needs no table and it holds for all days.
+The right side goes to 0, and the cheese is squeezed. For day 90 it promises that at most $\frac1{11}$ is left. In truth it is less than a ten-thousandth. The bound is rough, but it holds for all days.
 
 The same trick works for each $r$ between 0 and 1, because $\frac1r$ is then $1+h$ with some positive $h$. If $r$ is negative, as $-0.9$, the sign jumps, but the size goes to 0 all the same. And outside?
 
@@ -60,13 +60,13 @@ The same trick works for each $r$ between 0 and 1, because $\frac1r$ is then $1+
 ::: {.verse}
 **Half a Cake**
 
-| "Take half of what is there," she said.
+| "Take half," the landlady had said.
 | I ate, and dreamed of cake in bed.
 | Next day again I took my half,
 | And thought I heard the baker laugh.
 |
 | On day eleven, with a lens,
-| I shared the crumb among nine hens.
+| I shared the crumb with all her hens.
 | They left one half, as good hens do,
 | And there is half of that for you.
 :::
@@ -75,25 +75,29 @@ The same trick works for each $r$ between 0 and 1, because $\frac1r$ is then $1+
 
 The third page had $\sqrt[n]{1000}$. This is the number that gives 1,000 when one multiplies it by itself $n$ times. For $n=3$ it is 10. For $n=10$ it is about 1.995, for $n=100$ about 1.072, and for $n=1000$ about 1.007. It goes to 1.
 
-Bernoulli knows why. Write the root as $1+h$. Then $1000=(1+h)^n\ge1+nh$, so $h$ is at most $\frac{999}n$. A thousand has to be reached in $n$ steps, and with many steps each one may be tiny. The same is true for each fixed number $c>0$, in place of 1,000.
+Bernoulli knows why. Write the root as $1+h$. Then $1000=(1+h)^n\ge1+nh$, so $h$ is at most $\frac{999}n$. A thousand has to be reached in $n$ steps, and with many steps each one may be tiny. The same works for each fixed number above 1. For a number below 1, such as $\frac1{1000}$, the root is 1 divided by $\sqrt[n]{1000}$, and it goes to $\frac11=1$ too.
 
-![Figure 4. The roots of 1,000. The more steps there are, the nearer each step is to 1.](figs/04-en.svg)
+![Figure 4. The roots of 1,000. The more steps there are, the nearer each step is to 1. The picture begins at n = 3, because 1,000 and 31.6 are too high for it.](figs/04-en.svg)
 
 ## Page three, lower half: a tug of war
 
-Then Oliver saw $\sqrt[n]{n}$. He laughed, because here the number under the root grows too. The root pulls down and the $n$ below it pulls up, and he bet a plate on the $n$. The first trials were on his side.
+Then Oliver saw $\sqrt[n]{n}$. He laughed, because here the number under the root grows too. The root pulls down and the $n$ below it pulls up, and he bet that the $n$ would win. The loser had to wash the plates. The first trials were on his side.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 10 | 100 | 1,000 |
 |---|---|---|---|---|---|---|---|---|
 | $\sqrt[n]n$, rounded | 1 | 1.414 | 1.442 | 1.414 | 1.380 | 1.259 | 1.047 | 1.007 |
 
-Up to 3 it rises. After that it falls and falls, and goes to 1. Oliver washed the plate.
+Up to 3 it rises. After that it falls and falls, and goes to 1. Oliver washed the plates.
 
 ![Figure 5. The root wins. The largest value is at n = 3, and then it goes down towards 1.](figs/05-en.svg)
 
-Can Bernoulli prove it? Write $\sqrt[n]n=1+h$ again. He gives $n\ge1+nh$, so $h\le\frac{n-1}n$. This is almost 1 and no help at all. He threw away the interest on the interest, and here we need it.
+Can Bernoulli prove it? Write $\sqrt[n]n=1+h$ again. He gives $n\ge1+nh$, so $h\le\frac{n-1}n$. This is almost 1 and no help at all. He left out the interest on the interest, and here we need it.
 
-So multiply out. In $(1+h)^n$ there are $n$ brackets, and from each one takes the 1 or the $h$. If one takes the $h$ from exactly two brackets, one gets $h^2$. This can be done in as many ways as there are **pairs** of brackets: $\frac{n(n-1)}2$. For five brackets there are ten pairs.
+So multiply out, first for $n=3$:
+
+$$(1+h)(1+h)(1+h)=1+3h+3h^2+h^3.$$
+
+Where do the three $h^2$ come from? In each of the three brackets one chooses either the 1 or the $h$, and multiplies the three choices. One gets $h^2$ if the $h$ is chosen in exactly two brackets: in the first and second, in the first and third, or in the second and third. These are three **pairs**, so there are three $h^2$. With $n$ brackets there are $\frac{n(n-1)}2$ pairs, because the first of the two can be chosen in $n$ ways and the other in $n-1$, and then each pair has been counted twice. For five brackets this gives ten pairs.
 
 ![Figure 6. Five brackets and their ten pairs. Each pair gives one h².](figs/06-en.svg)
 
@@ -101,9 +105,9 @@ All other terms are positive, so we may drop them:
 
 $$n=(1+h)^n>\frac{n(n-1)}2\,h^2,\qquad\text{so}\qquad h^2<\frac2{n-1}.$$
 
-Now $h$ is less than $\sqrt{\frac2{n-1}}$, and this goes to 0. For $n=201$ it says: less than 0.1. (The truth is about 0.027.) The tug of war is decided, because the number of pairs grows like $n^2$, and $n$ alone cannot stand against it.
+Now $h$ is less than $\sqrt{\frac2{n-1}}$, and this goes to 0. For $n=201$ it says: less than 0.1. (The truth is about 0.027.) So the root wins. The number of pairs grows like $n^2$, and that is faster than $n$.
 
-## Page four: the tortoise and the interest
+## Page four: a race
 
 The last page was about races. On one track runs a power like $n^2$, on the other a growth like $2^n$. Who is ahead? Look at the quotient $\frac{n^2}{2^n}$:
 
@@ -113,13 +117,13 @@ The last page was about races. On one track runs a power like $n^2$, on the othe
 
 ![Figure 7. The quotient first rises, and after n = 3 the growth takes over.](figs/07-en.svg)
 
-Again it begins in the wrong direction. The reason for the end is the trick with the pairs, one step further. In $2^n=(1+1)^n$ take three brackets at a time. There are $\frac{n(n-1)(n-2)}6$ **triples**, and this number grows like $n^3$. So $\frac{n^2}{2^n}$ is at most something like $\frac{6}{n}$, and it goes to 0. If the power is $n^{10}$, one takes eleven brackets at a time. There is always one more than the power has.
+Again it begins in the wrong direction. But then $2^n$ wins, and the reason is again a choice of brackets. In $2^n=(1+1)^n$ choose three brackets instead of two. There are $\frac{n(n-1)(n-2)}6$ such **triples**, for $n=10$ for example 120, and $2^{10}=1024$ is more than that. The number of triples grows like $n^3$, and that is faster than $n^2$. So $\frac{n^2}{2^n}$ goes to 0. For higher powers one chooses more brackets, and the calculation is in the mathematical secret below.
 
-How long can the wrong direction last? Palsev had one more line for this, underlined: $\frac{n^{10}}{1.1^n}$. At $n=10$ it is about 4 billion. At $n=105$ it is about 7 million billion, and whoever stops there would swear that it grows for ever. That is its peak. At $n=1000$ it is about 0.000000000004.
+How long can the wrong direction last? Palsev had one more line for this, underlined: $\frac{n^{10}}{1.1^n}$. At $n=10$ it is about 4 billion. It rises up to $n=105$, and there it is about 7 million billion. That is its peak. At $n=300$ it is still about 2 million million, which is 0.03 per cent of the peak. At $n=1000$ it is about 0.000000000004.
 
-![Figure 8. The quotient of the tenth power and 1.1ⁿ, compared with its peak at n = 105. The first hundred terms say the opposite of the truth.](figs/08-en.svg)
+![Figure 8. The quotient of the tenth power and 1.1ⁿ, in per cent of its peak at n = 105. Far from the peak the values are still huge numbers, but small against the peak.](figs/08-en.svg)
 
-So a table can lie for a hundred lines. This is why the book gives reasons.
+So a table of a hundred lines can point in the wrong direction. A proof speaks about all $n$.
 
 ## How to use the book
 
@@ -127,15 +131,15 @@ Take $\frac{3\cdot2^n+n^2}{2^n+5}$. The strongest runner is $2^n$, so divide by 
 
 $$\frac{3+\frac{n^2}{2^n}}{1+5\cdot\left(\frac12\right)^n}\to\frac{3+0}{1+0}=3.$$
 
-Page four took care of the top, page two of the bottom, and the rules of the washing line did the rest. This is how most limits are found: one looks for the strongest part, divides by it, and meets old friends.
+Page four took care of the top, page two of the bottom, and the rules of the washing line did the rest. Many limits of quotients are found like this: look for the strongest part and divide by it.
 
 ## The road so far
 
 ![Figure 9. Four pages, and two tricks that prove them.](figs/09-en.svg)
 
-Bernoulli counts the first interest only, and that is enough for powers and for roots of a fixed number. For $\sqrt[n]n$ and for the races one counts pairs, triples or more. And the first terms prove nothing.
+Bernoulli counts simple interest only, and that is enough for powers and for roots of a fixed number. For $\sqrt[n]n$ and for the races one counts pairs, triples or more. The first terms of a sequence prove nothing about its limit.
 
-Behind page four there was something after all. It was the cover, and on the cover, in pencil, one more lamp. Next to it stood no number, but an arrow that pointed up, and the words: *I hung it on a kite.* Where does a lamp go that comes near to nothing?
+Behind page four there was something after all. It was the cover, and on the cover, in pencil, one more lamp. Next to it stood no number, but an arrow that pointed up, and the words: *I hung it on a kite.* Where does a lamp go if it does not come near to any place?
 
 ## The mathematical secret
 
@@ -165,7 +169,7 @@ $$(1+h)^{n+1}\ge(1+nh)(1+h)=1+(n+1)h+nh^2\ge1+(n+1)h.$$
 
 $$r^n>\frac{n(n-1)\cdots(n-k)}{(k+1)!}\,h^{k+1}>\left(\frac n2\right)^{k+1}\frac{h^{k+1}}{(k+1)!},$$
 
-because each of the $k+1$ factors is more than $\frac n2$. So $\frac{n^k}{r^n}$ is less than a fixed number divided by $n$. Here $(k+1)!$ is $1\cdot2\cdots(k+1)$, the number of orders of $k+1$ things.
+because each of the $k+1$ factors is more than $\frac n2$. So $\frac{n^k}{r^n}$ is less than a fixed number divided by $n$. Here $(k+1)!$ is $1\cdot2\cdots(k+1)$, the number of orders of $k+1$ things. One divides by it, because the same $k+1$ brackets can be chosen one after another in so many orders.
 
 ## Alice's notebook
 
@@ -176,7 +180,7 @@ because each of the $k+1$ factors is more than $\frac n2$. So $\frac{n^k}{r^n}$ 
 | $\sqrt[n]c\to1$ | 1,000 in many small steps | Forget a fixed factor under a root |
 | $\sqrt[n]n\to1$ | The tug of war | Know that the root is stronger than $n$ |
 | Pairs of brackets | Five points and ten lines | Get more when Bernoulli is too weak |
-| $\frac{n^k}{r^n}\to0$ | A peak at 105, then almost nothing | Know who wins, whatever the start says |
+| $\frac{n^k}{r^n}\to0$ | A peak at 105, and then down to 0 | Know who wins, whatever the start says |
 
 ## Think about it
 
@@ -194,6 +198,6 @@ because each of the $k+1$ factors is more than $\frac n2$. So $\frac{n^k}{r^n}$ 
 
 *Source: J. J. O'Connor and E. F. Robertson, "Omar Khayyam", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-**A race that frightened a country.** In 1798 Thomas Malthus wrote: "Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio." He took Britain with 7 million people and let them double in each 25 years: 14, 28, 56, 112 million. For the food he allowed the same step each time, enough for 14, 21, 28, 35 million. The mathematics of this race is Bernoulli's staircase, and it is right. The assumptions were less sure. Since then harvests have grown much faster than he thought possible, and families in many countries have become smaller.
+**A race between people and food.** In 1798 Thomas Malthus wrote: "Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio." He took Britain with 7 million people and let them double in each 25 years: 14, 28, 56, 112 million. For the food he allowed the same step each time, enough for 14, 21, 28, 35 million. The mathematics of this race is Bernoulli's staircase, and it is right. The assumptions were less sure. Since then harvests have grown much faster than he thought possible, and families in many countries have become smaller.
 
 *Source: T. R. Malthus, "An Essay on the Principle of Population", 1798, Project Gutenberg.*

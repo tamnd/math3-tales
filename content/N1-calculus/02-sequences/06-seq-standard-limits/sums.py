@@ -49,6 +49,8 @@ if __name__ == '__main__':
     tenth = F(11, 10)
     assert max(range(1, 2000), key=lambda n: race(10, tenth, n)) == 105
     assert 3.8e9 < race(10, tenth, 10) < 3.9e9 and 7.2e15 < race(10, tenth, 105) < 7.4e15 and 4.0e-12 < race(10, tenth, 1000) < 4.1e-12
+    assert 2.2e12 < race(10, tenth, 300) < 2.4e12 and round(100 * float(race(10, tenth, 300) / race(10, tenth, 105)), 2) == 0.03
+    assert (1 + 7) ** 3 == 1 + 3 * 7 + 3 * 7 ** 2 + 7 ** 3 and comb(3, 2) == 3 and round(1000 ** .5, 1) == 31.6
     # question 1
     assert left(nine, 44) < F(1, 100) < left(nine, 43) and F(9, 9 + 891) == F(1, 100)
     # the example (3 * 2^n + n^2) / (2^n + 5)
