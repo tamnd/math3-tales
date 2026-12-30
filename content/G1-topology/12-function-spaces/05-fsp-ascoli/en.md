@@ -5,11 +5,11 @@ form: 2
 
 At ten past nine a machine went through the lamp.
 
-Once a year Ascoli took a part of his library to the fair in the next town, and for this he had borrowed the leather suitcase of Chapter 5. This morning he was packing the calmest machines he owned. Machine $1$ answers $1$ to every input, machine $2$ always answers $2$, and so on without end. But in this suitcase a machine lies at the height of its answers. Machine $1$ lay well, machine $4$ lifted the lid, and machine $9$ was the one that met the lamp.
+Once a year Ascoli took a part of his library to the fair in the next town, and for this he had borrowed the leather suitcase of Chapter 5. This morning he was packing the calmest machines he owned. Machine $1$ answers $1$ to every input, machine $2$ always answers $2$, and so on without end. But in this suitcase a machine lies at the height of its answers. Machine $1$ lay well, with machine $4$ the lid would not close any more, and machine $9$ was the one that met the lamp.
 
 So not every infinite crowd of machines can be packed. Which crowds can?
 
-![Figure 1. Ascoli packs the machines that always give the same answer. Each lies one step higher than the one before.](figs/01-en.svg)
+![Figure 1. Ascoli packs the machines that always give the same answer. The first three fit, and from the fourth on they stick out.](figs/01-en.svg)
 
 ::: {.verse}
 **The Case That Would Not Close**
@@ -20,24 +20,24 @@ So not every infinite crowd of machines can be packed. Which crowds can?
 |     By Twelve the ceiling too.
 |
 | They did not hum, they did not shake,
-|     They sat as still as cheese.
-| But there's no case a man can make
-|     As high as all of these.
+|     They did not make a sound.
+| But for that crowd no man can make
+|     A case, the whole world round.
 :::
 
 ## When does the lid close?
 
-In Chapter 5 a place was compact if finitely many rugs are enough whenever rugs cover it. In a place with a ruler one can say the same with crowds: **each infinite row in the case has a part that crowds towards one point, and this point lies in the case too.** Now the points are machines. Let the inputs run from $0$ to $1$, and let the ruler be the one of Tale 12.2: the distance of two machines is their largest gap.
+In Chapter 5 a place was compact if finitely many rugs are enough whenever rugs cover it. Tale 5.4 showed that in a place with a ruler this comes to the same as a rule about crowds: **each infinite row in the case has a part that crowds towards one point, and this point lies in the case too.** Now the points are machines. Let the inputs run from $0$ to $1$, and let the ruler be the one of Tale 12.2: the distance of two machines is their largest gap.
 
 The machines $1$, $2$, $3$ and so on fail at once. Any two of them are at least $1$ apart, so no part of the row can crowd.
 
-Oliver knew the remedy from Chapter 5. In the plane a set is compact exactly when it is closed, so that it contains its limits, and bounded, so that it fits into a frame. So one must cut off the crowd at the top and at the bottom. This is **Rule 1**, in the words of the library "do not run too far": at each input, the answers of all machines in the family stay between two bounds. Such a family is called **pointwise bounded**.
+Oliver knew the remedy from Chapter 5. In the plane a set is compact exactly when it is closed, so that it contains its limits, and bounded, so that it fits into a frame. So one must cut off the crowd at the top and at the bottom. This is **Rule 1**, "at each input, stay between two bounds": for each input there is a lowest and a highest answer that no machine of the family passes. Such a family is called **pointwise bounded**.
 
-The short form of the rule can mislead. Take the machines "$t$ times $x$" on the endless road, one for each $t$ from $0$ to $1$. The machine $x$ runs as far as you like. But at the input $7$ all answers of the family lie between $0$ and $7$, at the input $1000$ they lie between $0$ and $1000$, and Rule 1 asks for nothing else.
+Another input may have other bounds. Take the machines "$t$ times $x$" on the endless road, one for each $t$ from $0$ to $1$. The machine $x$ runs as far as you like. But at the input $7$ all answers of the family lie between $0$ and $7$, at the input $1000$ they lie between $0$ and $1000$, and Rule 1 asks for nothing else.
 
 ## The waves that saw through leather
 
-Oliver was sure that Rule 1 was enough, and Ascoli let him pack. He chose the doubling waves $s_n(x)=\sin(2^n\pi x)$. None of them ever answers more than $1$ or less than $-1$. He shut the lid and sat down on it. For a moment it was quiet. Then a thin line of leather dust ran down the side, and the waves came out through the slit, one after the other.
+Oliver was sure that Rule 1 was enough, and Ascoli let him pack. He chose the doubling waves $s_n(x)=\sin(2^n\pi x)$. None of them ever answers more than $1$ or less than $-1$. He shut the lid and sat down on it. For a moment it was quiet. But each wave goes up and down twice as often as the one before it, like a saw with finer and finer teeth. A thin line of leather dust ran down the side, and the waves came out through the slit, one after the other.
 
 | Machine | at $\frac14$ | at $\frac18$ | at $\frac1{16}$ | at $\frac1{32}$ |
 |---|---:|---:|---:|---:|
@@ -58,7 +58,7 @@ What is wrong with the waves? Each single one is continuous. At the input $0$ al
 
 Now compare the machines "$a$ times $x$" with $a$ from $-2$ to $2$. When the input moves by some distance, the answer moves by at most twice this distance. So for the same error of $\frac12$, everybody is safe as long as the input moves by less than $\frac14$. One stretch serves infinitely many machines.
 
-This is **Rule 2**, "do not change too wildly": for each input $x$ and each allowed error there is one neighbourhood of $x$ in which every machine of the family stays within the error. Such a family is called **equicontinuous**. The King's decrees differed in the same way: a waiting number for each input is less than one waiting number for all. Here it is one neighbourhood for all machines.
+This is **Rule 2**, "do not change too wildly": for each input $x$ and each allowed error there is one neighbourhood of $x$ in which every machine of the family stays within the error. Such a family is called **equicontinuous**. The King's two decrees differed in the same way: the first gave each hour a waiting number of its own, the second wanted one number for all hours. Here it is one neighbourhood for all machines.
 
 ![Figure 3. The allowed error is 1/2 on both sides. On the left each wave needs a shorter stretch than the last. On the right one stretch serves all machines from -2x to 2x.](figs/03-en.svg)
 
@@ -75,11 +75,13 @@ Rule 2 does not forbid steep machines. The square root starts straight up at $0$
 
 Why should two rules be enough? Look at one large family. A machine belongs to it if it says $0$ at the input $0$ and if its answer never changes by more than its input does. There are straight ones in it, wavy ones, and some with a thousand corners.
 
-Alice took squared paper with squares of side $\frac14$. The graphs cannot get above $1$ or below $-1$, so the sheet has a top and a bottom. That is Rule 1. She drew the graph of one machine. At each vertical line she went to the nearest corner of a square, and she joined these corners by straight pieces. From one line to the next the answer changes by at most the side of a square. That is Rule 2. So the next corner lies one square higher, or at the same height, or one square lower.
+Alice took squared paper with squares of side $\frac14$. The graphs cannot get above $1$ or below $-1$, so the sheet has a top and a bottom. That is Rule 1. She drew the graph of one machine. At each vertical line she went to the nearest corner of a square, and if the graph ran exactly in the middle between two corners, to the upper one. Then she joined these corners by straight pieces. From one line to the next the answer changes by at most the side of a square. That is Rule 2. If it climbs by a whole square, the nearest corner climbs by exactly one square too. If it climbs by less, the corner cannot climb by more. The same holds on the way down. So the next corner lies one square higher, or at the same height, or one square lower.
 
 ![Figure 4. A machine of the family in blue and its zigzag in orange. Each piece goes one square up, stays level, or goes one square down.](figs/04-en.svg)
 
-A zigzag has four pieces, and each piece has three choices. This makes $3\cdot3\cdot3\cdot3=81$ zigzags. No graph is ever more than $\frac14$ away from its own zigzag. The family is infinite, and still each member lives next door to one of only $81$.
+A zigzag has four pieces, and each piece has three choices. This makes $3\cdot3\cdot3\cdot3=81$ zigzags.
+
+How far can a graph be from its own zigzag? At the vertical lines the gap is at most half a square, for the corner is the nearest one. Where the zigzag climbs, it climbs at least as fast as the graph, so the gap only moves from its value at one line to its value at the next, and it stays within half a square. On the way down it is the same. Where the zigzag is level, the graph can leave it by another half a square, since the nearer line is at most half a square away. So the gap is never more than one square, that is $\frac14$. The family is infinite, and still each member lives next door to one of only $81$.
 
 | Side of a square | Number of zigzags | A machine and its zigzag differ by at most |
 |---:|---:|---:|
@@ -87,7 +89,7 @@ A zigzag has four pieces, and each piece has three choices. This makes $3\cdot3\
 | 1/4 | 81 | 1/4 |
 | 1/10 | 59,049 | 1/10 |
 
-Now take any infinite row of machines from the family. There are only $81$ zigzags, so infinitely many machines of the row share one. These are at most $\frac14+\frac14=\frac12$ apart from each other. Keep them and send the others home. Of those that stayed, infinitely many share a zigzag on the paper with the side $\frac1{10}$, and they are at most $\frac15$ apart. Go on with finer and finer paper. Then pick one machine from the first crowd, a later one from the second crowd, and so on. The machines that you picked crowd together.
+Now take any infinite row of machines from the family. There are only $81$ zigzags, so infinitely many machines of the row share one. These are at most $\frac14+\frac14=\frac12$ apart from each other. Keep them and send the others home. Of those that stayed, infinitely many share a zigzag on the paper with the side $\frac1{10}$, and they are at most $\frac15$ apart. Go on with finer and finer paper. Now pick one machine from the first crowd, then from the second crowd one that stands later in the row, then from the third a still later one, and so on. From the second pick on, all of them belong to the second crowd and are at most $\frac15$ apart, from the third on they are nearer still. So the machines that you picked crowd together.
 
 ![Figure 5. Finer paper again and again. At each step one zigzag has infinitely many machines of the row, and only these stay.](figs/05-en.svg)
 
@@ -95,13 +97,13 @@ In Tale 12.2 we saw that a crowding row of continuous machines never misses its 
 
 ## On an endless road
 
-**Ascoli's theorem** says that the two rules decide it on much larger places too. The inputs may form any locally compact Hausdorff space, as in Tale 12.4, and nearness is tested with gates. Then there is no squared paper, and the reason comes from the palace of Chapter 9. Give each input a room, and put into the room all answers that Rule 1 allows there. A machine picks one answer in each room. Tychonoff's theorem says that all possible choices together are compact, even with infinitely many rooms. But its nearness is the weak one of Tale 12.1, which tests only finitely many inputs at a time.
+**Ascoli's theorem** says that the two rules decide it on much larger places too. The inputs may form any locally compact Hausdorff space, as in Tale 12.4, and nearness is tested with gates. There is no squared paper there. Tychonoff's theorem from the palace of Chapter 9 takes its place: each input is a room, and a machine picks one answer in each room. If Rule 1 holds, all the choices that it allows are compact together. But this is said for the slips of Tale 12.1, which test single inputs, and we want gates.
 
-Rule 2 repairs that. In our large family, put posts at $0$, $\frac15$, $\frac25$, $\frac35$, $\frac45$ and $1$, and let two machines differ by at most $\frac1{10}$ at the six posts. Each input has a post within $\frac1{10}$. On the way to it the first machine changes by at most $\frac1{10}$, at the post the gap is at most $\frac1{10}$, and on the way back the second machine changes by at most $\frac1{10}$. So the gap is at most $\frac3{10}$ everywhere. **If a family keeps Rule 2, a few tests are as good as a gate over a whole compact stretch.**
+Here Rule 2 helps, and one can see it on our large family. Put posts at $0$, $\frac15$, $\frac25$, $\frac35$, $\frac45$ and $1$, and let two machines differ by at most $\frac1{10}$ at the six posts. Each input has a post within $\frac1{10}$. On the way to it the first machine changes by at most $\frac1{10}$, at the post the gap is at most $\frac1{10}$, and on the way back the second machine changes by at most $\frac1{10}$. So the gap is at most $\frac3{10}$ everywhere. **If a family keeps Rule 2, a few single tests watch a whole compact stretch.** The error grows from $\frac1{10}$ to $\frac3{10}$, but with more posts and a smaller gap one can make it as small as one likes.
 
-![Figure 6. Six posts watch the whole stretch. From an input to a post, across the gap, and back.](figs/06-en.svg)
+![Figure 6. Six posts watch the whole stretch. From an input to a post (1), across the gap (2), and back (3).](figs/06-en.svg)
 
-The rules are not too strict either. If the lid closes, both of them hold. At one input the answers of a compact family form a compact set of numbers, so they are bounded. And in a compact family finitely many machines are near to all the others. These few share a neighbourhood, and all the others must follow them nearly.
+The rules are not too strict either. If the lid closes, both of them hold. At one input the answers of a compact family form a compact set of numbers, so they are bounded. And in a compact family one can choose finitely many machines so that each of the others is near to one of them. For these few there is one neighbourhood on which they all stay within the allowed error, as for the ten friends. Every other machine is near to one of the few, and so on this neighbourhood it stays within only a little more.
 
 One small thing must still go into the case. The machines $\frac xn$ keep both rules, but the machine $0$ to which they go is not one of them. So one packs the **closure**, which is the family together with its limits.
 
@@ -139,10 +141,10 @@ At noon the case was full. It held infinitely many machines and weighed no more 
 | Keep both, and you may be a crowd
 |     With no last one in sight:
 | The lid comes down, the lock clicks loud,
-|     And you will sleep all right.
+|     And all of you fit tight.
 :::
 
-The library is packed, and in the street somebody calls that the last train of the summer leaves this evening. What does one take home from Topolia?
+The library is packed, and in the street somebody calls that the last train leaves this evening. What does one take home from Topolia?
 
 ## The mathematical secret
 
@@ -160,7 +162,7 @@ The proof has the steps of the story. By Tychonoff's theorem the closure of $\ma
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Rule 1, pointwise bounded | The machine that met the lamp | Keep the answers from running away |
+| Rule 1, pointwise bounded | The machine that met the lamp | Keep the answers at each input between two bounds |
 | Rule 2, equicontinuous | One stretch round 0 for all machines from $-2x$ to $2x$ | Keep the family from changing faster and faster |
 | Bounded is not enough | The slit in the leather | See why Rule 2 is needed |
 | Finitely many zigzags | The 81 paths on squared paper | Find a part of a row that crowds |

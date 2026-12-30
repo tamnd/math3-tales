@@ -3,7 +3,7 @@ from math import exp
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import STAY, member, milk, nearest, tame, wave
+from sums import STAY, member, milk, nearest, second, tame, wave
 
 BRASS, DARK, GREEN = '#d8b25c', '#8a6a24', '#2f8f6b'
 ASCOLI = ('dealer', dict(h=140, coat='#2f5a5a', hair='#3b3b44'))
@@ -11,7 +11,7 @@ TEXT = {
     'en': dict(
         always='always', far='always 1, 2, 3, ...', fast='the waves', inp='input', ans='answer', stretch='shorter and shorter', one='one stretch for all', error='allowed error 1/2',
         mach='machine', zig='its zigzag', paper=('1/2', '1/4', '1/10'), side='side', row='an infinite row', stay='infinitely many stay', count=('9 zigzags', '81 zigzags', '59,049 zigzags'),
-        post='posts', move='at most 1/10', first='first machine', second='second machine', time='time', temp='temperature', steps=('1 step', '2 steps', '5 steps', 'the true curve'), room='room',
+        post='posts', move='steps 1, 2 and 3: at most 1/10 each', first='first machine', second='second machine', time='time', temp='temperature', steps=('1 step', '2 steps', '5 steps', 'the true curve'), room='room',
         road=[('The lamp', 'answers run away'), ('Rule 1', 'two bounds at each input'), ('The slit', 'waves too fast'),
               ('Rule 2', 'one stretch for all'), ('81 zigzags', 'part of a row crowds'), ('Lid closed', 'a limit exists')],
         titles=['Ascoli beside an open suitcase, from which machines with the answers 1 to 9 rise like stairs, and the ninth has broken the lamp', 'On the left horizontal lines at the heights 1 to 5, on the right three waves of equal height, each twice as fast as the last',
@@ -21,9 +21,9 @@ TEXT = {
     'vi': dict(
         always='luôn đáp', far='luôn đáp 1, 2, 3, ...', fast='dãy sóng', inp='số đưa vào', ans='câu trả lời', stretch='đoạn ngày càng ngắn', one='một đoạn cho tất cả', error='sai số cho phép 1/2',
         mach='cỗ máy', zig='đường gấp khúc của nó', paper=('1/2', '1/4', '1/10'), side='cạnh ô', row='một dãy vô hạn', stay='vô hạn máy ở lại', count=('9 đường', '81 đường', '59 049 đường'),
-        post='các cây cọc', move='nhiều nhất 1/10', first='máy thứ nhất', second='máy thứ hai', time='thời gian', temp='nhiệt độ', steps=('1 bước', '2 bước', '5 bước', 'đường cong thật'), room='căn phòng',
-        road=[('Chiếc đèn', 'câu trả lời chạy mất'), ('Điều luật 1', 'hai mức chặn mỗi số'), ('Đường cưa', 'sóng quá nhanh'),
-              ('Điều luật 2', 'một đoạn cho tất cả'), ('81 đường', 'một phần dãy chen lại'), ('Nắp đóng', 'giới hạn tồn tại')],
+        post='các cây cọc', move='mỗi bước 1, 2, 3: nhiều nhất 1/10', first='máy thứ nhất', second='máy thứ hai', time='thời gian', temp='nhiệt độ', steps=('1 bước', '2 bước', '5 bước', 'đường cong thật'), room='căn phòng',
+        road=[('Chiếc đèn', 'câu trả lời chạy mất'), ('Điều luật 1', 'mỗi số có hai mức chặn'), ('Đường cưa', 'sóng quá nhanh'),
+              ('Điều luật 2', 'một đoạn cho tất cả'), ('81 đường gấp khúc', 'một phần dãy dồn lại'), ('Nắp đóng', 'giới hạn tồn tại')],
         titles=['Ông Ascoli đứng cạnh chiếc vali mở, từ đó các máy đáp 1 đến 9 xếp cao dần như bậc thang, máy thứ chín làm vỡ đèn trần', 'Bên trái là những đường nằm ngang ở độ cao 1 đến 5, bên phải là ba con sóng cao bằng nhau, sóng sau nhanh gấp đôi sóng trước',
                 'Bên trái là ba con sóng ở gần 0 với ba đoạn, đoạn sau dài bằng nửa đoạn trước, bên phải là chùm đường thẳng ở trong mức sai số trên cùng một đoạn', 'Giấy kẻ ô có một đồ thị trơn và một đường gấp khúc đi lên, đi lên, đi ngang rồi đi xuống',
                 'Ba tờ giấy có ô ngày càng nhỏ, có mũi tên từ tờ này sang tờ kia', 'Hai đồ thị trên một đoạn có sáu cây cọc, và lối đi từ số đưa vào đến cọc, qua chỗ lệch rồi quay về',
@@ -37,15 +37,14 @@ def one(t, num):
     s.line(612, 0, 612, 44, INK, 2.5)
     s.path('M572 92Q612 14 652 92z', '#f6e3a1', DARK, 2.5)
     s.path('M596 64L606 74L600 82L614 92', 'none', INK, 2)
-    s.rect(150, 340, 520, 60, '#8a5a3a', '#5a3820', 3, r=8)
-    s.rect(156, 330, 508, 12, '#c98f62', '#5a3820', 2, r=3)
-    for x in (230, 590):
-        s.rect(x - 9, 340, 18, 60, '#6b4226')
+    # the open case, cut away in front: the lid stands behind, the rim is at the height 290
+    s.path('M150 290L176 222H678L664 290z', '#c98f62', '#5a3820', 3)
+    s.path('M150 290V390Q150 400 160 400H654Q664 400 664 390V290', '#f0dfc6', '#5a3820', 9)
     for i in range(9):
-        x, y = 164 + 47 * i, 296 - 27 * i
-        s.line(x + 32, y + 34, x + 32, 330, '#e3dccd', 2)
+        x, y = 164 + 47 * i, 358 - 33 * i
+        s.line(x + 32, y + 34, x + 32, 394, '#cdb994', 2)
     for i in range(9):
-        x, y = 164 + 47 * i, 296 - 27 * i
+        x, y = 164 + 47 * i, 358 - 33 * i
         s.rect(x, y, 66, 34, BRASS, DARK, 2, r=6)
         s.rect(x + 34, y + 5, 26, 24, '#fff', DARK, 1.5, r=3)
         s.text(x + 47, y + 23, i + 1, bold=True, size=17)
@@ -79,7 +78,8 @@ def two(t, num):
         s.curve([(400 + 240 * i / 400, y0 - 34 * wave(k, i / 400)) for i in range(401)], c, 3)
         s.text(388, y0 - 29, '1', at='end', size=15)
         s.text(388, y0 + 39, num(-1), at='end', size=15)
-        s.text(652, y0 + 5, ('s₁', 's₂', 's₃')[k - 1], at='start', colour=c, bold=True)
+        s.text(650, y0 + 6, 's', at='start', colour=c, bold=True, size=20)
+        s.text(662, y0 + 12, k, at='start', colour=c, bold=True, size=15)
     s.text(400, 338, '0', size=15)
     s.text(640, 338, '1', size=15)
     return s
@@ -166,29 +166,30 @@ def five(t, num):
 
 
 def six(t, num):
-    s = Sheet(700, 380)
-    x = lambda v: 70 + 560 * v
-    f = lambda v: 130 - 260 * (tame(v) - .3)
-    g = lambda v: 200 - 260 * (tame(v) - .3) + 16 * (1 - 2 * abs(v - .5))
-    s.line(70, 300, 630, 300, GREY, 2)
+    # one unit is 500 long in both directions, so the picture is to scale
+    s = Sheet(700, 390)
+    x, y = lambda v: 50 + 500 * v, lambda v: 310 - 500 * v
+    f, g = lambda v: y(tame(v)), lambda v: y(second(v))
+    s.line(x(0), 310, x(1), 310, GREY, 2)
     for k in range(6):
-        s.rect(x(k / 5) - 5, 286, 10, 28, '#b07a45', '#6b4423', 1.5)
-        s.line(x(k / 5), 286, x(k / 5), f(k / 5), '#d9c7b3', 1.5, '4 5')
-        s.text(x(k / 5), 336, ('0', '1/5', '2/5', '3/5', '4/5', '1')[k], size=15)
+        s.line(x(k / 5), 310, x(k / 5), f(k / 5), '#cbb59c', 1.5, '4 5')
+        s.rect(x(k / 5) - 5, 304, 10, 26, '#b07a45', '#6b4423', 1.5)
+        s.text(x(k / 5), 350, ('0', '1/5', '2/5', '3/5', '4/5', '1')[k], size=15)
     s.curve([(x(i / 200), f(i / 200)) for i in range(201)], BLUE, 3.5)
     s.curve([(x(i / 200), g(i / 200)) for i in range(201)], ORANGE, 3.5)
-    a, p = .5 - .012, .4
-    s.dot(x(a), 300, INK, 6)
-    s.line(x(a), 300, x(a), f(a), GREY, 1, '3 5')
-    way = [(x(a), f(a) - 12), (x(p) - 14, f(p) - 12), (x(p) - 14, g(p) + 16), (x(a), g(a) + 16)]
-    for (x1, y1), (x2, y2) in zip(way, way[1:], strict=False):
-        s.arrow(x1, y1, x2, y2, GREEN, 3)
-    s.text(x(p) - 30, f(p) - 26, t['move'], size=15, colour=GREEN)
-    s.text(x(a) + 10, (f(p) + g(p)) / 2 + 12, t['move'], size=15, colour=GREEN, at='start')
-    s.text((x(a) + x(p)) / 2, g(p) + 40, t['move'], size=15, colour=GREEN)
-    s.text(632, f(.67) - 14, t['first'], at='end', colour=BLUE, bold=True, size=15)
-    s.text(632, g(1) + 26, t['second'], at='end', colour=ORANGE, bold=True, size=15)
-    s.text(350, 366, t['post'], size=15)
+    a, p = .49, .4
+    s.line(x(a), 310, x(a), f(a), GREY, 1, '3 5')
+    s.dot(x(a), 310, INK, 6)
+    s.arrow(x(a), f(a) - 11, x(p), f(p) - 11, GREEN, 3)
+    s.arrow(x(p), f(p), x(p), g(p), GREEN, 3)
+    s.arrow(x(p), g(p) + 13, x(a), g(a) + 13, GREEN, 3)
+    s.text(x(.44), f(.44) - 22, '1', bold=True, colour=GREEN)
+    s.text(x(p) - 10, (f(p) + g(p)) / 2 + 6, '2', at='end', bold=True, colour=GREEN)
+    s.text(x(.455), g(.44) + 40, '3', bold=True, colour=GREEN)
+    s.text(50, 40, t['move'], at='start', colour=GREEN, bold=True, size=15)
+    s.text(x(1) + 10, f(1) + 2, t['first'], at='start', colour=BLUE, bold=True, size=15)
+    s.text(x(1) + 10, g(1) + 12, t['second'], at='start', colour=ORANGE, bold=True, size=15)
+    s.text(x(.5), 378, t['post'], size=15)
     return s
 
 

@@ -42,6 +42,11 @@ def tame(x):
     return .42 * sin(2.35 * x)
 
 
+def second(x):
+    """The second machine in the picture of the six posts."""
+    return .34 * sin(2.3 * x)
+
+
 # Machines a sin(b x) of the family. The first 4 share a zigzag on all three papers, the first 6 on the first two, all 8 on the first.
 CROWD = [(.48, 1.83), (.5, 1.76), (.52, 1.68), (.55, 1.59), (.44, 2.05), (.62, 1.61), (.33, 2.28), (.78, 1.28)]
 STAY = {2: 8, 4: 6, 10: 4}
@@ -91,6 +96,9 @@ if __name__ == '__main__':
     for m, k in STAY.items():
         assert len({nearest(member(i), m) for i in range(k)}) == 1
     assert max(min(abs(x - k / 5) for k in range(6)) for x in grid) <= .1 + 1e-12  # Six posts: 1/10 + 1/10 + 1/10.
+    assert max(abs(tame(k / 5) - second(k / 5)) for k in range(6)) <= .1 and second(0) == 0 and .34 * 2.3 <= 1
+    # Where the zigzag climbs or falls the gap is at most half a square. Halves go up, so a step of at most one square stays one.
+    assert nearest(lambda x: x / 2, 4) == (0, 1, 1, 2, 2) and nearest(lambda x: -x / 2, 4) == (0, 0, -1, -1, -2)
     assert MILK == {1: 1, 2: .75, 5: .672, 10: .651, 100: .634} and round(LIMIT, 3) == .632
     for n in (1, 2, 5, 10, 100):
         t = milk(n)
