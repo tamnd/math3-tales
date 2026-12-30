@@ -10,12 +10,12 @@ from sums import grandmother, sacks
 MILLER = ('nell', dict(h=142, coat='#7d6247', hair='#cfc8b8'))
 TEXT = {
     'en': dict(titles=['The book of the miller, read in two directions', 'The tenth sack after 13 minutes and after 19 and a half', 'The sacks by the hours and the hours by the sacks', 'Three bad days', 'The sacks of the grandmother by the hours', 'The steps of the tale'],
-               minutes='minutes', said='Oliver', true='full', leave='the sledge leaves', hours='hours', sacks='sacks', f='f: how many?', g='g: when?', days=('two hours for 9', 'no hour for 11', 'flat becomes upright'), slope='slope', road=[
-                   ('The window', 'when, not how many'), ('Turned over', '3 an hour, 1/3 hour each'), ('The right place', 'first back to the hour'), ('Bad days', 'back, leap, standstill'),
+               minutes='minutes', said='Oliver', true='full', leave='the sledge leaves', hours='hours', sacks='sacks', f='f: how many?', g='g: how long?', days=('nine sacks twice', 'never eleven sacks', 'flat becomes upright'), slope='slope', road=[
+                   ('The window', 'from sacks to hours'), ('Turned over', '3 an hour, 1/3 hour each'), ('The right place', 'first back to the hours'), ('Bad days', 'fewer, leap, standstill'),
                    ('All roots', 'powers with a fraction'), ('No formula', 'one value, one slope')]),
-    'vi': dict(titles=['Cuốn sổ của bà thợ xay, đọc theo hai chiều', 'Bao thứ mười sau 13 phút và sau 19 phút rưỡi', 'Số bao theo giờ và số giờ theo bao', 'Ba ngày xấu', 'Số bao của cụ theo giờ', 'Các bước của câu chuyện'],
-               minutes='phút', said='Oliver', true='đầy bao', leave='xe trượt đi', hours='giờ', sacks='bao', f='f: bao nhiêu?', g='g: bao giờ?', days=('9 bao, hai giờ', '11 bao, không giờ nào', 'phẳng hóa dựng đứng'), slope='độ dốc', road=[
-                   ('Khung cửa sổ', 'hỏi bao giờ'), ('Lật ngược', '3 bao/giờ, 1/3 giờ/bao'), ('Đúng chỗ', 'quay về số giờ trước'), ('Ngày xấu', 'lùi, nhảy, đứng yên'),
+    'vi': dict(titles=['Cuốn sổ của bà thợ xay, đọc theo hai chiều', 'Bao thứ mười sau 13 phút và sau 19 phút rưỡi', 'Số bao theo số giờ và số giờ theo số bao', 'Ba ngày xấu', 'Số bao của cụ theo số giờ', 'Các bước của câu chuyện'],
+               minutes='phút', said='Oliver', true='đầy bao', leave='xe trượt đi', hours='số giờ', sacks='số bao', f='f: mấy bao?', g='g: mấy giờ?', days=('9 bao: hai thời điểm', '11 bao: không lúc nào', 'chỗ phẳng thành đứng'), slope='độ dốc', road=[
+                   ('Khung cửa sổ', 'từ số bao về số giờ'), ('Lật ngược', '3 bao/giờ, 1/3 giờ/bao'), ('Đúng chỗ', 'quay về số giờ trước'), ('Ngày xấu', 'bớt đi, nhảy, đứng yên'),
                    ('Mọi căn', 'số mũ là phân số'), ('Không công thức', 'một giá trị, một độ dốc')]),
 }
 
@@ -49,7 +49,10 @@ def wait(s, lang, t, num):
     for m, name in ((0, ''), (13, t['said']), (19.5, t['true'])):
         full = float(min(sacks(6 + m / 60) - 9, 1))
         x, low, w, h = X(m), 176, 74, 112
-        s.rect(x - w / 2, low - h * full, w, h * full, ORANGE, None, 0, 6, .4)
+        if full:
+            # the flour stops at the outline of the sack
+            half = [(w / 2 - 2 * (1 - v) ** 2 + 16 * v * (1 - v) - 6 * v * v, low - h * v) for v in (full * i / 24 for i in range(25))]
+            s.poly([(x + a, b) for a, b in half] + [(x - a, b) for a, b in reversed(half)], ORANGE, None, 0, .4)
         s.path(f'M{x - w / 2 + 6} {low - h}Q{x - w / 2 - 8} {low - h / 2} {x - w / 2 + 2} {low}H{x + w / 2 - 2}Q{x + w / 2 + 8} {low - h / 2} {x + w / 2 - 6} {low - h}Z', 'none', INK, 2.5)
         s.line(x, low + 4, x, 206, ORANGE, 2)
         s.dot(x, 206, ORANGE, 6)
@@ -73,6 +76,7 @@ def pair(s, lang, t, num):
         q = (lambda a, b, p=p: p(b, a)) if turn else p
         s.poly([q(6, 9), q(7, 9), q(7, 12)], ORANGE, None, 0, .35)
         s.curve([q(v, sacks(v)) for v in ts], BLUE, 3.5)
+        s.line(*p(0, 0), *p(8, 8), GREY, 2, '6 5')
         s.line(*q(4, 3), *q(7, 12), ORANGE, 2.5)
         s.dot(*q(6, 9), INK, 6)
     s.text((left(6, 0)[0] + left(7, 0)[0]) / 2, left(0, 9)[1] + 18, 1, bold=True)
