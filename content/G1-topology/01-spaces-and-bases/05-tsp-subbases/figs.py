@@ -8,26 +8,26 @@ TEXT = {
     'en': dict(
         blue='blue strip', yellow='yellow strip', green='overlap: a tile', trays=['three wishes', 'first tray: overlaps', 'second tray: unions'], all='everybody', none='nobody',
         frm='from step {} on', x='right and left', y='up and down', goal='the goal', lady='the lady', one='{5}: a district', lad='a district round the lady: all after 9', on='and so on',
-        page='page', between='between p and q', bottom='bottom: not reached', top='top: here the walk arrives', walk='the walk',
+        page='page', between='between p and q', bottom='bottom: not reached', top='top: the goal of the walk', walk='the walk',
         road=[('Two trays', 'overlaps, then unions'), ('Three wishes', 'nine districts'), ('The coarsest', 'only what is forced'),
               ('Strips', 'enough for a walk'), ('A queue', 'districts from order'), ('A dictionary', 'the same square, new')],
         titles=['An upright blue strip and a yellow strip from left to right with dashed sides. Where they cross there is a green rectangle',
                 'Three rows of little towns with the houses A, B, C, D. Top: three wishes. Middle: B, C, everybody and nobody. Bottom: A, B, C and B, C, D',
                 'A walk that jumps up and down and comes nearer to the middle, with a blue and a yellow strip round the middle',
                 'A row of numbers that comes to a lady with a folding chair. A dashed frame round 5, another one from 10 to the lady',
-                'Two squares. Left: a piece of the page of p, whole pages, and a piece of the page of q. Right: steps along the lower edge, and an arrow to the top of the middle page',
+                'Two squares. Left: a piece of the page of p, whole pages, and a piece of the page of q. Right: steps along the lower edge, and a district round the top of the middle page: the upper half of this page, all pages up to three quarters, and the lower half of that page',
                 'Six steps: two trays, three wishes, the coarsest, strips, a queue, a dictionary']),
     'vi': dict(
-        blue='dải xanh', yellow='dải vàng', green='phần chung: một viên gạch', trays=['ba nguyện vọng', 'khay thứ nhất: phần chung', 'khay thứ hai: hợp'], all='cả thị trấn', none='khu rỗng',
-        frm='kể từ bước {}', x='trái và phải', y='trên và dưới', goal='đích', lady='bà khách', one='{5}: một khu phố', lad='một khu phố chứa bà khách: mọi người sau số 9', on='cứ thế mãi',
-        page='trang', between='giữa p và q', bottom='dưới cùng: không đến', top='trên cùng: chuyến đi đến đây', walk='chuyến đi',
+        blue='dải lam', yellow='dải vàng', green='phần chung: một viên gạch', trays=['ba nguyện vọng', 'khay thứ nhất: phần chung', 'khay thứ hai: hợp'], all='cả thị trấn', none='khu rỗng',
+        frm='kể từ bước {}', x='trái và phải', y='trên và dưới', goal='đích', lady='bà khách', one='{5}: một khu phố', lad='một khu phố chứa bà khách: mọi người sau số 9', on='cứ thế',
+        page='trang', between='giữa p và q', bottom='dưới cùng: không phải đích', top='điểm trên cùng: đích của chuyến đi', walk='chuyến đi',
         road=[('Hai cái khay', 'phần chung, rồi hợp'), ('Ba nguyện vọng', 'chín khu phố'), ('Thô nhất', 'chỉ thêm điều bắt buộc'),
               ('Các dải giấy', 'đủ để xét chuyến đi'), ('Hàng người', 'khu phố từ thứ tự'), ('Từ điển', 'hình vuông cũ mà mới')],
-        titles=['Một dải xanh dựng đứng và một dải vàng nằm ngang, hai bên sườn nét đứt. Chỗ cắt nhau là một hình chữ nhật màu xanh lá',
+        titles=['Một dải lam dựng đứng và một dải vàng nằm ngang, hai bên sườn nét đứt. Chỗ cắt nhau là một hình chữ nhật màu xanh lá',
                 'Ba hàng thị trấn nhỏ với các nhà A, B, C, D. Trên: ba nguyện vọng. Giữa: B, C, cả thị trấn và khu rỗng. Dưới: A, B, C và B, C, D',
-                'Một chuyến đi nhảy lên nhảy xuống và tiến về điểm giữa, với một dải xanh và một dải vàng quanh điểm giữa',
+                'Một chuyến đi nhảy lên nhảy xuống và tiến về điểm giữa, với một dải lam và một dải vàng quanh điểm giữa',
                 'Một hàng số dẫn đến một bà khách có ghế gấp. Một khung nét đứt quanh số 5, một khung khác từ số 10 đến bà khách',
-                'Hai hình vuông. Bên trái: một phần trang của p, các trang trọn vẹn và một phần trang của q. Bên phải: các bước dọc cạnh dưới, và mũi tên chỉ điểm trên cùng của trang giữa',
+                'Hai hình vuông. Bên trái: một phần trang của p, các trang trọn vẹn và một phần trang của q. Bên phải: các bước dọc cạnh dưới, và một khu phố chứa điểm trên cùng của trang giữa: nửa trên của trang này, mọi trang cho đến ba phần tư, và nửa dưới của trang ba phần tư',
                 'Sáu bước: hai cái khay, ba nguyện vọng, thô nhất, các dải giấy, hàng người, từ điển']),
 }
 
@@ -103,6 +103,8 @@ def walk(t, num):
         s.dot(a, c, GREEN if n >= max(STEPS) else ORANGE, 5)
         if n < 6:
             s.text(a + (12 if n < 5 else -12), c + (-6 if n % 2 == 0 else 16), num(n), size=15, at='start' if n < 5 else 'end')
+    s.line(pts[5][0] + 2, pts[5][1] - 7, pts[5][0] + 4, pts[5][1] - 34, GREY, 1.2)
+    s.text(pts[5][0] + 4, pts[5][1] - 40, num(6), size=15)
     s.dot(x0, y0, INK, 6)
     s.line(x0 - 24, y0 + 62, x0 - 4, y0 + 9, GREY, 1.3)
     s.text(x0 - 28, y0 + 78, t['goal'], size=15)
@@ -157,20 +159,26 @@ def pages(t, num):
     s.text(qx + 12, qy + 6, 'q', italic=True, bold=True, at='start')
     s.text(50 + side / 2, 306, t['between'], bold=True)
     # right: the walk
-    mx, up = at(400, .5, 1)
-    s.line(mx, top, mx, top + side, GREY, 1.6)
+    (mx, up), (ex, ey) = at(400, .5, 1), at(400, .75, .5)
+    s.rect(mx, top, ex - mx, side, BLUE, None, opacity=.2)
+    for i in range(1, 6):
+        s.line(mx + (ex - mx) * i / 6, top, mx + (ex - mx) * i / 6, top + side, BLUE, 1.2)
+    s.line(mx, ey, mx, top + side, GREY, 1.6)
+    s.line(mx, top, mx, ey, BLUE, 4)
+    s.line(ex, ey, ex, top + side, BLUE, 4)
+    for cx in (mx, ex):
+        s.add(f'<circle cx="{cx}" cy="{ey}" r="6" fill="#ffffff" stroke="{BLUE}" stroke-width="2.6"/>')
     for n in range(2, 14):
-        s.dot(*at(400, .5 + 1 / n, 0), GREEN, 5)
+        s.dot(*at(400, .5 + 1 / n, 0), GREEN if n >= 4 else ORANGE, 5)
     s.dot(mx, up, ORANGE, 7)
     s.add(f'<circle cx="{mx}" cy="{top + side}" r="6" fill="#ffffff" stroke="{INK}" stroke-width="2"/>')
-    s.text(mx, 24, t['top'], size=15, bold=True, colour='#a5560c')
-    s.text(mx - 4, 300, num(1) + '/' + num(2), size=14)
-    s.arrow(mx + 104, 300, mx + 24, 300, GREEN, 2.2)
-    s.text(mx + 60, 322, t['walk'], size=15, colour=GREEN, bold=True)
+    s.text(518, 24, t['top'], size=15, bold=True, colour='#a5560c')
+    s.text(mx - 2, 300, num(1) + '/' + num(2), size=14)
+    s.text(ex, 300, num(3) + '/' + num(4), size=14)
+    s.arrow(632, 318, mx + 24, 318, GREEN, 2.2)
+    s.text(mx + 62, 338, t['walk'], size=15, colour=GREEN, bold=True)
     s.text(mx - 14, 246, t['bottom'].split(': ')[0], size=14, at='end')
     s.text(mx - 14, 263, t['bottom'].split(': ')[1], size=14, at='end')
-    s.path(f'M {mx + 34:.1f} 262 C {mx + 60:.1f} 190 {mx + 50:.1f} 100 {mx + 12:.1f} 54', stroke=ORANGE, width=2.2)
-    s.arrow(mx + 18, 62, mx + 10, 51, ORANGE, 2.2)
     return s
 
 

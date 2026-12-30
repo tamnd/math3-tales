@@ -69,8 +69,9 @@ if __name__ == '__main__':
     assert generated(queue, rays) == set(subsets(queue))
     # the square: the steps (1/2 + 1/n, 0) are after (1/2, 1), and before each (1/2 + d, t) from some step on; (1/2, 0) has a district without them
     half = Fraction(1, 2)
-    for n in range(3, 400):
+    for n in range(2, 400):
         step = (half + Fraction(1, n), 0)
+        assert step[0] <= 1 and before(step, (Fraction(3, 4), half)) == (n >= 4)
         assert before((half, 1), step) and not before(step, (half, half))
     for m in range(3, 100):
         assert before((half + Fraction(1, m + 1), 0), (half + Fraction(1, m), 0))
