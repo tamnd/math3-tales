@@ -1,116 +1,188 @@
-"""The pictures of A1 3.6. The table of the clockwork comes from sums.py."""
-from kit import BLUE, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
-from sums import NAMES, ROOMS, T, order
+"""The seven pictures of A1 3.6: the cuts, the sum in two parts, cuts that match, the influences, the way back, the tiles."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BY_ROWS, BY_TILES, LOWER, TILE, UPPER, A, B, D, M, X, Y, plus, product
 
-BRASS, FLOOR = '#d2ad55', '#9b958a'
-TINTS = '#f3d9a4', '#cfe0ee', '#f4c9b6', '#d3e3c4', '#e2d3ea', '#f0e3b8'
-NEW = ''.join(ROOMS)
-SORTED = order(T, NAMES, NEW)
-
-
-def go(m, p):
-    """Send the point p through the machine with the plate m."""
-    return m[0]*p[0]+m[1]*p[1], m[2]*p[0]+m[3]*p[1]
-
-
-def shape(pts, ox, oy, u, fill, stroke=INK, w=2, extra=''):
-    p = ' '.join(f'{ox+u*x:.1f},{oy-u*y:.1f}' for x, y in pts)
-    return f'<polygon points="{p}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
-
-
-def paper(ox, oy, u, x0, x1, y0, y1):
-    """Squared paper with its two axes."""
-    b = [f'<rect x="{ox+u*x0:.1f}" y="{oy-u*y1:.1f}" width="{u*(x1-x0):.1f}" height="{u*(y1-y0):.1f}" fill="#fff" stroke="{SOFT}"/>']
-    b += [line(ox+u*x, oy-u*y0, ox+u*x, oy-u*y1, '#ddd8cb', 1) for x in range(x0, x1+1)]
-    b += [line(ox+u*x0, oy-u*y, ox+u*x1, oy-u*y, '#ddd8cb', 1) for y in range(y0, y1+1)]
-    return [*b, line(ox+u*x0, oy, ox+u*x1, oy, '#9a958a', 1.6), line(ox, oy-u*y0, ox, oy-u*y1, '#9a958a', 1.6)]
-
-
-def table(x, y, rows, w=40, h=34, cs=None, fs=20, fill='#fff'):
-    """A table of numbers; (x, y) is the corner at the upper left. cs gives a colour for each row and column."""
-    b = [f'<rect x="{x}" y="{y}" width="{w*len(rows[0])}" height="{h*len(rows)}" rx="4" fill="{fill}" stroke="{INK}" stroke-width="1.8"/>']
-    for r, row in enumerate(rows):
-        for c, n in enumerate(row): b.append(text(x+w*(c+.5), y+h*(r+.5)+fs*.34, str(n).replace('-', '−'), fs, cs(r, c) if cs else INK))
-    return b
-
-
-def plate(x, y, m, s=1.0, cs=None):
-    """A brass plate; (x, y) is its middle."""
-    return ''.join(table(round(x-33*s, 1), round(y-27*s, 1), (m[:2], m[2:]), round(33*s, 1), round(27*s, 1), cs, round(20*s, 1), BRASS))
+GREEN = '#4d7c5a'
+TINT = {'A': (BLUE, .3), 'B': (ORANGE, .32), '0': (PALE, .7), 'D': (GREEN, .32)}
+TEXT = {
+    'en': dict(
+        goods=['honey', 'cheese', 'tea', 'sugar'], small='small', large='large', upper='upper village', lower='lower village',
+        no='does not fit', yes='fits', machine='machine', paper='paper', parcels='parcels', store=['honey, cheese', 'tea, sugar'], none='dashed: no influence',
+        back=['tea, sugar', 'honey, cheese'], take='take away', rest='the rest', rows='by rows', tiles='by tiles', trips='trips', first='first matrix', second='second matrix',
+        need='needed for one step',
+        road=[('Cut', 'blocks'), ('Add in parts', 'Ax + By'), ('Cuts that match', 'then like numbers'), ('Zero block', 'no influence'),
+              ('Way back', 'begin at the bottom'), ('Tiles', 'fewer trips')],
+        titles=['The table with four rows and four columns, cut into the blocks A, B, 0 and D',
+                'The row 2, 1, 1, 0 and the order 3, 1, 2, 4, cut in the middle: 7 plus 2 is 9',
+                'On the left the machine is cut 2 and 2 and the paper 1 and 3. On the right both are cut 2 and 2',
+                'Arrows A, B and D lead from the parcels to the goods. Only a dashed line with a 0 leads from the upper village to tea and sugar',
+                'From tea 6 and sugar 10 come 2 and 4. They used 2 and 8, so 7 and 4 are left, and from these come 3 and 1',
+                'By rows, one row needs the whole second matrix, 32 trips. By tiles, one tile needs one tile, 8 trips',
+                'Six steps: cut, add in parts, cuts that match, zero block, way back, tiles']),
+    'vi': dict(
+        goods=['mật ong', 'phô mai', 'trà', 'đường'], small='nhỏ', large='lớn', upper='Làng Trên', lower='Làng Dưới',
+        no='không khớp', yes='khớp', machine='cỗ máy', paper='tờ đơn', parcels='gói của', store=['mật ong, phô mai', 'trà, đường'], none='nét đứt: không ảnh hưởng',
+        back=['trà, đường', 'mật ong, phô mai'], take='bớt đi', rest='còn lại', rows='theo hàng', tiles='theo ô gạch', trips='chuyến', first='ma trận thứ nhất', second='ma trận thứ hai',
+        need='cần cho một bước',
+        road=[('Cắt', 'thành khối'), ('Cộng từng phần', 'Ax + By'), ('Nhát cắt khớp', 'nhân khối như nhân số'), ('Khối 0', 'không ảnh hưởng'),
+              ('Đường về', 'bắt đầu từ dưới'), ('Ô gạch', 'bớt số chuyến')],
+        titles=['Bảng bốn hàng bốn cột được cắt thành các khối A, B, 0 và D',
+                'Hàng 2, 1, 1, 0 và đơn hàng 3, 1, 2, 4 được cắt ở giữa: 7 cộng 2 bằng 9',
+                'Bên trái máy cắt 2 và 2 còn giấy cắt 1 và 3. Bên phải cả hai đều cắt 2 và 2',
+                'Các mũi tên A, B và D đi từ các gói đến món hàng. Từ Làng Trên đến trà và đường chỉ có nét đứt với số 0',
+                'Từ 6 trà và 10 đường suy ra 2 và 4. Chúng dùng hết 2 và 8, còn lại 7 và 4, từ đó suy ra 3 và 1',
+                'Theo hàng thì mỗi hàng cần cả ma trận thứ hai, 32 chuyến. Theo ô gạch thì mỗi ô cần một ô, 8 chuyến',
+                'Sáu bước: cắt, cộng từng phần, nhát cắt khớp, khối 0, đường về, ô gạch']),
+}
 
 
-def machine(x, y, nums, s=1.0, c='#5f7f86'):
-    """A machine of the shed; (x, y) is the middle of its foot."""
-    b = [f'<g transform="translate({x} {y}) scale({s})">', f'<path d="M-46 0 L-42 -22 H42 L46 0 Z" fill="#4b4f55"/><rect x="-54" y="-92" width="108" height="72" rx="6" fill="{c}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [f'<rect x="-60" y="-64" width="12" height="26" rx="2" fill="{INK}"/><rect x="48" y="-64" width="12" height="26" rx="2" fill="{INK}"/>']
-    b += [f'<circle cx="0" cy="-44" r="15" fill="#4b4f55"/><circle cx="0" cy="-44" r="5" fill="{BRASS}"/>', line(0, -44, 20, -26, BRASS, 5), f'<circle cx="21" cy="-25" r="5.5" fill="{RED}"/>']
-    return ''.join([*b, plate(0, -120, nums), '</g>'])
+def words(m, num):
+    return [[num(v) for v in row] for row in m]
 
 
-def big(ox, oy, m, names, w=30, h=27, rooms=(), blue=True):
-    """A table with names at the side and along the top; the numbers that are not zero are blue."""
-    n = len(m)
-    b = [f'<rect x="{ox}" y="{oy}" width="{w*n}" height="{h*n}" fill="#fff" stroke="{INK}" stroke-width="1.8"/>']
-    at = 0
-    for k, size in enumerate(rooms):
-        b.append(f'<rect x="{ox+w*at}" y="{oy+h*at}" width="{w*size}" height="{h*size}" fill="{TINTS[k]}" stroke="{INK}" stroke-width="1.8"/>')
-        at += size
-    for i in range(n):
-        b += [text(ox+w*(i+.5), oy-9, names[i], 17, INK), text(ox-14, round(oy+h*(i+.5)+6, 1), names[i], 17, INK)]
-        for j in range(n):
-            x, y, v = ox+w*(j+.5), round(oy+h*(i+.5)+6, 1), m[i][j]
-            if v and blue and not rooms: b.append(f'<rect x="{ox+w*j+2}" y="{oy+h*i+2}" width="{w-4}" height="{h-4}" rx="4" fill="#cfe0f7"/>')
-            b.append(text(x, y, str(v).replace('-', '−'), 18 if v else 14, BLUE if v else '#c3bdb0'))
-    return b
+def which(i, j):
+    return TINT['AB'[j > 1] if i < 2 else '0D'[j > 1]]
 
 
-# ---- 1: the paper on the floor
-b = ['<rect width="760" height="390" fill="#a9553f"/>']
-for r in range(12):
-    b.append(line(0, 18*r, 760, 18*r, '#8f4534', 1.4))
-    b += [line(38*k+(19 if r % 2 else 0), 18*r, 38*k+(19 if r % 2 else 0), 18*r+18, '#8f4534', 1.4) for k in range(21)]
-b += [f'<rect y="196" width="760" height="194" fill="{FLOOR}"/>', f'<rect x="604" y="30" width="116" height="168" fill="#e9dfc6" stroke="{WOOD}" stroke-width="8"/>', machine(52, 196, (0, -1, 1, 0), .8), machine(174, 196, (2, 0, 0, 1), .8), machine(420, 196, (0, 1, 1, 0), .8)]
-FAR, NEAR, TOP, LOW = 440, 700, 212, 382
+def cuts(t, num):
+    s = Sheet(700, 330)
+    x, y, gap = 240, 84, 18
+    for j, word in enumerate((t['small'], t['large']) * 2):
+        s.text(x + 34 + j * 72 + (gap if j > 1 else 0), y - 12, word, size=15)
+    s.text(x + 70, y - 42, t['upper'], BLUE, bold=True)
+    s.text(x + 232, y - 42, t['lower'], INK, bold=True)
+    for i, row in enumerate(M):
+        yy = y + i * 50 + (gap if i > 1 else 0)
+        s.text(x - 18, yy + 30, t['goods'][i], at='end')
+        for j, v in enumerate(row):
+            s.cell(x + j * 72 + (gap if j > 1 else 0), yy, 68, 46, num(v), *which(i, j))
+    s.line(x + 142 + gap / 2, y - 4, x + 142 + gap / 2, y + 222, INK, 2, dash='8 5')
+    s.line(x - 4, y + 98 + gap / 2, x + 310, y + 98 + gap / 2, INK, 2, dash='8 5')
+    for word, xx, yy, c in (('A', 0, 0, BLUE), ('B', 1, 0, ORANGE), ('0', 0, 1, '#666'), ('D', 1, 1, GREEN)):
+        xx, yy = x + 70 + xx * (144 + gap), y + 48 + yy * (100 + gap)
+        s.dot(xx, yy, c, 17)
+        s.dot(xx, yy, '#fff', 15)
+        s.text(xx, yy + 7, word, c, size=20, bold=True)
+    return s
 
 
-def spot(i, j, n=13):
-    """The corner of row i and column j on the floor, seen from the front."""
-    t = i/n
-    t = t/(t+(1-t)*NEAR/FAR)
-    wide = FAR+(NEAR-FAR)*t
-    return round(366-wide/2+wide*j/n, 1), round(TOP+(LOW-TOP)*t, 1), wide/FAR
+def parts(t, num):
+    s = Sheet(700, 230)
+    x, order = 60, [v[0] for v in X + Y]
+    for j in range(4):
+        xx = x + j * 74 + (40 if j > 1 else 0)
+        s.cell(xx, 30, 62, 44, num(M[0][j]), *which(0, j))
+        s.text(xx + 31, 96, '×', size=18)
+        s.cell(xx, 108, 62, 44, num(order[j]), SAND, 1)
+    s.line(x + 161, 16, x + 161, 166, INK, 2, dash='8 5')
+    for k, (word, c, v) in enumerate((('Ax', BLUE, product(A, X)[0][0]), ('By', ORANGE, product(B, Y)[0][0]))):
+        xx = x + 68 + k * 188
+        s.line(xx - 66, 166, xx + 66, 166, c, 3)
+        s.text(xx, 200, f'{word}: {num(v)}', c, size=20, bold=True)
+    s.text(x + 162, 200, '+', size=20, bold=True)
+    s.arrow(432, 104, 500, 104, INK, 2.5)
+    s.text(560, 100, t['goods'][0], bold=True)
+    s.text(560, 134, num(UPPER[0][0]), size=30, bold=True)
+    return s
 
 
-p = [spot(0, 0), spot(0, 13), spot(13, 13), spot(13, 0)]
-b.append(f'<path d="M{" L".join(f"{q[0]} {q[1]}" for q in p)} Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>')
-for i in range(1, 13):
-    b += [line(*spot(i, 0)[:2], *spot(i, 13)[:2], SOFT, 1.2), line(*spot(0, i)[:2], *spot(13, i)[:2], SOFT, 1.2)]
-for i in range(13):
-    for j in range(13):
-        if i+j == 0: continue
-        x, y, k = spot(i+.78, j+.5)
-        v = NAMES[j-1] if i == 0 else NAMES[i-1] if j == 0 else T[i-1][j-1]
-        b.append(f'<g transform="translate({x} {y}) scale(1 .62)">{text(0, 0, str(v).replace("-", "−"), round(12.5*k, 1), INK if i*j == 0 or v else "#a8a295")}</g>')
-b += [person('abel', 668, 212, 1.0, -1, 24), f'<path d="M610 82 q-1 14 7 14 h7 q8 0 7 -14 Z" fill="#fff" stroke="{INK}" stroke-width="1.5"/>', person('alice', 262, 286, 1.15, 1, -38), line(306, 250, 316, 268, '#c79a2b', 4), person('oliver', 62, 372, 1.25, 1, -30), line(110, 318, 121, 334, BLUE, 6)]
-b += [f'<g transform="translate(476 318)" fill="{INK}"><ellipse rx="42" ry="17"/><circle cx="36" cy="-13" r="13"/><path d="M26 -21 L27 -36 L36 -25 Z M37 -25 L47 -35 L48 -19 Z"/><path d="M-36 6 Q-60 20 -26 21 H4" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round"/><path d="M36 -13 q3 3 6 0 M44 -14 q2 2 4 0" fill="none" stroke="{PAPER}" stroke-width="1.6"/></g>']
-save('1-floor.svg', 760, 390, b, 'A sheet of paper with twelve rows and twelve columns of numbers covers the floor of the shed; Alice stands on it with a pencil, Oliver has a blue crayon, the professor stands in the door with a cup, and the cat lies on three rows')
+def match(t, num):
+    s = Sheet(700, 290)
+    for x, cut, word, colour in ((40, 1, t['no'], ORANGE), (390, 2, t['yes'], GREEN)):
+        for i in range(4):
+            for j in range(4):
+                s.cell(x + j * 40 + (12 if j > 1 else 0), 60 + i * 40, 36, 36, '', *which(i, j))
+        for i in range(4):
+            s.cell(x + 210, 60 + i * 40 + (12 if i >= cut else 0), 36, 36, num((X + Y)[i][0]), SAND, 1)
+        s.line(x + 84, 48, x + 84, 232, INK, 2, dash='8 5')
+        yy = 60 + cut * 40 + 4
+        s.line(x + 200, yy, x + 256, yy, INK, 2, dash='8 5')
+        s.text(x + 86, 34, t['machine'], bold=True)
+        s.text(x + 228, 34, t['paper'], bold=True)
+        s.text(x + 128, 268, f'{num(2)} + {num(2)},  {num(cut)} + {num(4 - cut)}: {word}', colour, size=17, bold=True)
+    s.line(350, 24, 350, 270, PALE, 2)
+    return s
 
-# ---- 2 and 3: the clockwork before and after
-save('2-blue.svg', 404, 366, big(34, 32, T, NAMES), 'A table with the letters A to L at the side and along the top; sixteen blue numbers are scattered among a hundred and twenty-eight noughts')
-save('3-rooms.svg', 404, 366, big(34, 32, SORTED, NEW, rooms=(2,)*6), 'The same table in the order A F B K C H D J E L G I; the numbers stand in six small squares along the diagonal')
 
-# ---- 4: every pair into its own room
-b, v = [], range(1, 13)
-for k, (pair, m) in enumerate(ROOMS.items()):
-    x = 66+124*k
-    a = [v[NAMES.index(c)] for c in pair]
-    out = [sum(n*w for n, w in zip(r, a, strict=True)) for r in m]
-    b += [f'<rect x="{x-56}" y="84" width="112" height="102" rx="6" fill="{TINTS[k]}" stroke="{INK}" stroke-width="1.8"/>', f'<path d="M{x-22} 84 h44 M{x-22} 186 h44" stroke="{PAPER}" stroke-width="4"/>']
-    b += [text(x-18, 24, pair[0], 17), text(x+18, 24, pair[1], 17), text(x-18, 50, a[0], 21, RED), text(x+18, 50, a[1], 21, RED), arrow(x, 60, x, 102, RED, 3.2, 10), plate(x, 134, (*m[0], *m[1]), 1.12), arrow(x, 170, x, 212, GREEN, 3.2, 10)]
-    b += [text(x-22, 238, str(out[0]).replace('-', '−'), 21, GREEN), text(x+22, 238, str(out[1]).replace('-', '−'), 21, GREEN)]
-save('4-pairs.svg', 752, 252, b, 'Six rooms in a row; into each go two of the twelve numbers, through a plate with four numbers, and two numbers come out')
+def influence(t, num):
+    s = Sheet(700, 266)
+    for y, left, right, c in ((30, t['upper'], t['store'][0], BLUE), (160, t['lower'], t['store'][1], GREEN)):
+        s.rect(24, y, 190, 62, c, c, 1.5, r=8, opacity=.18)
+        s.text(119, y + 26, t['parcels'], size=15)
+        s.text(119, y + 48, left, bold=True)
+        s.rect(486, y, 190, 62, SAND, INK, 1.5, r=8)
+        s.text(581, y + 38, right, bold=True)
+    s.arrow(222, 61, 476, 61, BLUE, 4)
+    s.arrow(222, 191, 476, 191, GREEN, 4)
+    s.arrow(222, 168, 476, 86, ORANGE, 4)
+    s.text(330, 50, 'A', BLUE, size=20, bold=True)
+    s.text(330, 216, 'D', GREEN, size=20, bold=True)
+    s.line(222, 86, 476, 168, '#888', 2, dash='7 6')
+    s.text(262, 142, 'B', ORANGE, size=20, bold=True)
+    s.text(456, 150, '0', '#666', size=20, bold=True)
+    s.text(349, 252, t['none'], '#666', size=15)
+    return s
 
-# ---- the play, standing still
-DEMO = [[1, 0, 2, 0], [0, 3, 0, 1], [1, 0, 1, 0], [0, 2, 0, 1]]
-b = [*big(34, 32, DEMO, 'ABCD', 36, 32), arrow(196, 96, 236, 96, INK, 3.4, 11), *big(276, 32, order(DEMO, 'ABCD', 'ACBD'), 'ACBD', 36, 32, rooms=(2, 2))]
-save('play-still.svg', 430, 170, b, 'A table for A, B, C and D; when B and C have changed places, two small rooms can be seen')
+
+def way_back(t, num):
+    s = Sheet(700, 270)
+
+    def slip(x, y, v, word, c):
+        s.rect(x, y, 158, 62, c, c, 1.5, r=6, opacity=.18)
+        s.text(x + 79, y + 25, word, size=15, bold=True)
+        s.text(x + 79, y + 50, ', '.join(num(a[0]) for a in v), size=19)
+
+    used = product(B, Y)
+    slip(20, 190, LOWER, t['back'][0], GREEN)
+    slip(271, 190, Y, t['lower'], GREEN)
+    slip(20, 30, UPPER, t['back'][1], BLUE)
+    slip(271, 30, plus(UPPER, used, -1), t['rest'], BLUE)
+    slip(522, 30, X, t['upper'], BLUE)
+    s.arrow(186, 221, 263, 221, GREEN, 3)
+    s.text(224, 209, 'D⁻¹', GREEN, bold=True)
+    s.arrow(350, 184, 350, 98, ORANGE, 3)
+    s.text(362, 136, f'{t["take"]} By = ({", ".join(num(a[0]) for a in used)})', ORANGE, at='start', bold=True)
+    s.arrow(186, 61, 263, 61, BLUE, 3)
+    s.arrow(437, 61, 514, 61, BLUE, 3)
+    s.text(475, 49, 'A⁻¹', BLUE, bold=True)
+    for n, (x, y) in enumerate(((225, 246), (330, 146), (475, 88)), 1):
+        s.text(x, y, f'{num(n)}.', '#666', size=15, bold=True)
+    return s
+
+
+def tiles(t, num):
+    s, c = Sheet(700, 270), 18
+    for x0, word, trips, by_tiles in ((24, t['rows'], BY_ROWS, False), (374, t['tiles'], BY_TILES, True)):
+        for k, name in enumerate((t['first'], t['second'])):
+            x = x0 + k * 160
+            for i in range(8):
+                for j in range(8):
+                    on = (i < TILE and j < TILE) if by_tiles else (i == 0 or k == 1)
+                    s.rect(x + j * c, 60 + i * c, c - 2, c - 2, (BLUE, ORANGE)[k] if on else PALE, r=2, opacity=.55 if on else .8)
+            if by_tiles or k:
+                s.line(x + 4 * c - 1, 56, x + 4 * c - 1, 60 + 8 * c + 2, INK, 1.5)
+                s.line(x - 4, 60 + 4 * c - 1, x + 8 * c + 2, 60 + 4 * c - 1, INK, 1.5)
+            s.text(x + 4 * c, 48, name, size=14)
+        s.text(x0 + 152, 22, word, bold=True, size=17)
+        s.text(x0 + 304, 234, f'{t["second"]}: {num(trips)} {t["trips"]}', ORANGE, at='end', bold=True, size=17)
+    s.line(350, 14, 350, 240, PALE, 2)
+    s.rect(24, 246, 16, 16, BLUE, r=2, opacity=.55)
+    s.rect(44, 246, 16, 16, ORANGE, r=2, opacity=.55)
+    s.text(68, 260, t['need'], at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    assert D and GREY
+    pictures = [cuts, parts, match, influence, way_back, tiles, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
