@@ -17,7 +17,7 @@ TEXT = {
                left='phần bên trái', right='phần bên phải', round='đi vòng qua lỗ', thread='sợi chỉ', cloth='khăn trải bàn', crumb='mẩu vụn', numbers='các con số', gap='chỗ hở', ring='cái vòng', theta='chữ theta',
                titles=['Bảy mẩu dây cong có đánh số', 'Một mẩu dây ba nhánh, bị gắp mất một điểm ở ba chỗ khác nhau', 'Mẩu dây cong và chữ T, mỗi bên thiếu một điểm, có mũi tên nối các mảnh tương ứng', 'Chữ P và chữ A sau khi bỏ mọi chỗ để lại hai mảnh',
                        'Đường thẳng thiếu một điểm và tấm khăn thiếu một điểm', 'Hình tròn thiếu một điểm và khoảng số thiếu một con số', 'Cái vòng và chữ theta, mỗi bên thiếu hai điểm', 'Các bước của câu chuyện'],
-               road=[('Dây cong', 'còn lại gì?'), ('Kẹp gắp đường', 'bớt một điểm'), ('Ghép đôi', 'mảnh sang mảnh'), ('Chữ P, chữ A', 'bớt cả một loại'), ('Chỉ và khăn', '2 mảnh và 1 mảnh'), ('Kẹp im lặng', 'bằng nhau chưa đủ')]),
+               road=[('Dây cong', 'còn lại gì?'), ('Cái kẹp', 'bớt một điểm'), ('Ghép đôi', 'mảnh sang mảnh'), ('Chữ P, chữ A', 'bớt cả một loại'), ('Chỉ và khăn', '2 mảnh và 1 mảnh'), ('Kẹp im lặng', 'bằng nhau chưa đủ')]),
 }
 
 
@@ -190,8 +190,6 @@ def crumb(t, num):
     s.line(400, 120, 660, 120, PALE, 2)
     s.line(410, 120, 540, 120, BLUE, 6)
     s.line(556, 120, 650, 120, ORANGE, 6)
-    for x in (410, 650):
-        s.add(f'<circle cx="{x}" cy="120" r="6" fill="#fff" stroke="{INK}" stroke-width="2"/>')
     hole(s, 548, 120)
     s.text(548, 92, t['gap'])
     s.arrow(200, 105, 380, 112, INK, 2, '5 4', 10)

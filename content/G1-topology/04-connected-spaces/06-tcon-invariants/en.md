@@ -17,18 +17,18 @@ Then the King lent them his sugar tongs. They were very fine tongs, for a very s
 
 ![Figure 2. The same wire three times. The number of pieces depends on the place where one point is missing.](figs/02-en.svg)
 
-Bending does not change these numbers. Before the piano sat on it, this wire had a place whose loss leaves three pieces, and afterwards it has one too. Something that stays the same under each homeomorphism is called an **invariant**. A homeomorphism, you remember, is a map that is continuous in both directions and gives each place exactly one partner. The number of pieces is an invariant, and so is the number that the tongs find.
+Bending does not change these numbers. Before the piano sat on it, this wire had a place whose loss leaves three pieces, and afterwards it has one too. The bending gives each place of the old letter one partner on the bent wire, and no place on either side is left over or has two partners. And it is continuous in both directions, since nothing is cut and nothing is joined. Such a map is called a **homeomorphism**. To cut a wire is none: at the cut, places that were neighbours are suddenly far apart. Something that stays the same under each homeomorphism is called an **invariant**. The number of pieces is an invariant, and so is the number that the tongs find.
 
 ::: {.verse}
 **What the Piano Left**
 
 | The piano sat for three whole days
-|     On letters, seven in all.
+|     Upon the letters all.
 | It bent them in a hundred ways,
-|     It bent them large and small.
+|     The large ones and the small.
 |
 | Their corners went, their feet, their height,
-|     Their looks went out of line.
+|     No stroke was left in line.
 | But take a point from each tonight
 |     And count the parts. They're fine.
 :::
@@ -49,11 +49,11 @@ With this Alice went through the alphabet of the gate.
 | P | on the loop, and at the end of the tail | on the rest of the tail, and where it meets the loop | nowhere |
 | A | on the loop, and at the $2$ feet | on the rest of the legs, and where they meet the loop | nowhere |
 
-So a wire with a place for the number three must be the T. The two wires which never fall apart are the two O's. A wire for which exactly two places leave one piece is L or I. That leaves P and A, and there the tongs are silent at first. Both know the numbers one and two, and both have infinitely many places of either sort.
+So a wire with a place for the number three must be the T. The two wires which never fall apart are the two O's. A wire for which exactly two places leave one piece is L or I. That leaves P and A, and there the tongs are silent at first. On either letter there are infinitely many places that leave one piece, and infinitely many that leave two.
 
-But one may ask more. Take out **all** places at once that leave two pieces. A homeomorphism carries these to the same places on the other side, so here too the remainders must fit. Of the P remain the loop without the joint and the point at the end of the tail, $2$ pieces. Of the A remain two parts of the loop and two feet, $4$ pieces. So they are different. Now the box can be read: the wires 1 to 7 in Figure 1 are O, T, A, a straight letter, P, the other straight letter and O.
+But one may ask more. Take out **all** places at once that leave two pieces. A homeomorphism carries these to the same places on the other side, so here too the remainders must fit. Of the P remain the loop without the joint and the point at the end of the tail, $2$ pieces. Of the A remain two parts of the loop and two feet, $4$ pieces. So they are different. Now the box can be read: the wires 1 to 7 in Figure 1 are O, T, A, then L or I, then P, then again L or I, and O.
 
-![Figure 4. P and A when all places are taken out that leave two pieces. Two pieces remain of the P, four of the A.](figs/04-en.svg)
+![Figure 4. P and A when all places are taken out that leave two pieces. The dotted lines are taken out, and so are the joints, which are drawn as white circles. Two pieces remain of the P, four of the A.](figs/04-en.svg)
 
 And L and I? With the tongs one can go on as long as one likes and will find no difference, because there is none. An L is an I with a bend, and Topolia does not see a bend. The same numbers do not prove that two things are the same. Here it is proved by the bending itself.
 
@@ -61,17 +61,17 @@ And L and I? With the tongs one can go on as long as one likes and will find no 
 
 When the letters lay in a row again, the King had a bigger question. He had to number his places. If the land were a line, each place could have a single number, and neighbours would have numbers close together. Could one not straighten the plane into a line?
 
-Counting the points does not forbid it. There are exactly as many points in a square as in a segment. A place in the square has two numbers, say $0.27$ and $0.83$. Mix their digits in turn, $2$, $8$, $7$, $3$, and one has the single number $0.2873$, from which both can be read back. With some care for numbers like $0.4999\ldots=0.5$ this can be made into an exact pairing. But it tears. The places $(0.4999,0)$ and $(0.5,0)$ are neighbours, and their numbers are $0.4090909$ and $0.5$.
+Counting the points does not forbid it. There are exactly as many points in a square as in a segment. A place in the square has two numbers, say $0.27$ and $0.83$. Mix their digits in turn, $2$, $8$, $7$, $3$, and one has the single number $0.2873$, from which both can be read back. With some care this can be made into an exact pairing. (The care is for numbers that can be written in two ways: $0.4999\ldots$ with nines for ever is the same number as $0.5$.) But it tears. The places $(0.4999,0)$ and $(0.5,0)$ are neighbours, and their numbers are $0.4090909$ and $0.5$.
 
 Is there a better pairing, one that is continuous in both directions? Alice took the thread from her sewing box and the cloth from the table. Take one point out of a thread that is endless on both sides. It falls in two, everything to the left and everything to the right. Now take a point out of an endless tablecloth. One walks round the hole, and it is still in one piece. If $h$ were a homeomorphism from the line to the plane, the line without $p$ and the plane without $h(p)$ would have equally many pieces. But they have $2$ and $1$. **The line and the plane are not homeomorphic.**
 
 ![Figure 5. The thread without one point falls in two pieces. In the cloth one walks round the hole.](figs/05-en.svg)
 
-Would it help the King to ask for less? Suppose he numbers only a crumb of the land, a tiny disc, and does not care about the way back. He wants only that the number changes without a jump and that no two places get the same one. The disc is in one piece, so its numbers fill an interval without gaps. Take out a place whose number is not at the end of the interval. The disc without this place is still in one piece, but its numbers now have a gap in the middle. A continuous map cannot do that to something in one piece. So each way to give single numbers to the places of a crumb jumps somewhere, or it gives a number twice.
+Would it help the King to ask for less? Suppose he numbers only a crumb of the land, a tiny disc. He asks for two things: the number changes without a jump, and no two places get the same one. The disc is in one piece, so its numbers fill an interval without gaps. Now take out one place whose number lies inside the interval and not at an end. There is such a place, since the disc has infinitely many places, and at most two of them can have an end number. The disc without this place is still in one piece, but its numbers now have a gap in the middle. A continuous map cannot do that to something in one piece. So each way to give single numbers to the places of a crumb jumps somewhere, or it gives a number twice.
 
 ![Figure 6. A crumb of the cloth and its numbers. The disc without one place is in one piece, the interval without the number of this place is not.](figs/06-en.svg)
 
-That is why a map needs two numbers for each place, and why house numbers along one line never keep all neighbours together. One slider cannot steer a pen to each place of a sheet, if each position of the slider is to have its own place and each place its own position, without jumps in either direction.
+That is why a map needs two numbers for each place if neighbours shall stay neighbours, and why house numbers along one line never keep all neighbours together. One slider cannot steer a pen to each place of a sheet, if each position of the slider is to have its own place and each place its own position, without jumps in either direction.
 
 ## Where the tongs are silent
 
@@ -90,7 +90,7 @@ The plane and the space round us are a harder case. Without one point both are i
 | L and I | what you like | no difference | nothing yet, but bending shows: the same |
 | plane and space | finitely many points | $1$ and $1$ | nothing: one needs loops |
 
-So the method works in one direction. If a number differs, the case is closed: no bending in the world leads from the one to the other. If all numbers agree, one still knows nothing.
+So the method works in one direction. If a number differs, the case is closed: no bending in the world leads from the one to the other. If all numbers agree, this test does not tell the two things apart, and more one does not know.
 
 ## The road so far
 
@@ -110,7 +110,7 @@ So the method works in one direction. If a number differs, the case is closed: n
 |     Whatever pianos weigh.
 :::
 
-In the evening the sign hung over the gate. The letters were still crooked, and the King was very pleased with it. Only Professor Abel stood in front of it for a long time with his head on one side. It was quite possible, he said, that the two straight wires had changed places and that the sign read TOPOILA. Nobody in the whole country could prove him wrong. Now the tongs lie on the kitchen table, next to a candle, a string and a pot of tea. Who wants to try them?
+In the evening the sign hung over the gate. The letters were still crooked, and the King was very pleased with it. Only Professor Abel stood in front of it for a long time with his head on one side. It was quite possible, he said, that the L and the I had changed places and that the sign read TOPOILA. Nobody in the whole country could prove him wrong. Now the tongs lie on the kitchen table, next to a candle, a string and a pot of tea. Who wants to try them?
 
 ## The mathematical secret
 
@@ -127,8 +127,8 @@ The sign $X\setminus\{p\}$ is read "X without p". $\mathbb R$ is the line and $\
 | Invariant | What the piano could not change | Show that two things are different |
 | Take one point out and count | The sugar tongs | Tell letters apart, without looking at their form |
 | Take a whole sort of places out | P leaves $2$ pieces, A leaves $4$ | If single points do not help |
-| Line and plane are different | Thread and tablecloth | Know that a place on a map needs two numbers |
-| Equal numbers prove nothing | L and I, plane and space | Know when to look for another tool |
+| Line and plane are different | Thread and tablecloth | Know why a map needs two numbers, if neighbours shall stay neighbours |
+| Equal numbers do not prove "the same" | L and I, plane and space | Know when to look for another tool |
 
 ## Think about it
 
