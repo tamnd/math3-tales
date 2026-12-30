@@ -11,7 +11,7 @@ Lọ muối đi từ $1$ đến $3$, $9$, $27$ rồi $81$. Ba lần $81$ là $24
 
 ![Hình 1. Chiếc bàn chín mươi bảy ghế và năm lần chuyển đầu tiên của lọ muối.](figs/01-vi.svg)
 
-Tối thứ $1000$ là tối đại tiệc. Bà Domgrun muốn cho bưng xúp đến đúng người có muối trước tiên, và trước giờ uống trà bà phải biết số ghế của người ấy. Oliver gọt bút chì rồi bắt đầu nhân ba. Có con đường nào đến tối thứ $1000$ mà không phải đi qua tất cả các tối trước đó không?
+Tối thứ $1000$ là tối đại tiệc. Bà Domgrun muốn cho bưng súp đến đúng người có muối trước tiên, và trước giờ uống trà bà phải biết số ghế của người ấy. Oliver gọt bút chì rồi bắt đầu nhân ba. Có con đường nào đến tối thứ $1000$ mà không phải đi qua tất cả các tối trước đó không?
 
 ## Tối ở chính giữa
 
@@ -78,7 +78,7 @@ Cách này còn cho một phép thử số nguyên tố nhanh hơn phép thử c
 
 | Số dư | 97 | 36 | 25 | 11 | 3 | 2 | 1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| mấy lần $36$ | 0 | 1 | $-2$ | 3 | $-8$ | 27 | $-35$ |
+| Mấy lần $36$ | 0 | 1 | $-2$ | 3 | $-8$ | 27 | $-35$ |
 
 Số $25$ là $97-2\cdot36$, tức là $-2$ lần $36$. Số $11$ là $36-25$, tức là $1-(-2)=3$ lần. Hàng trên làm gì thì hàng dưới làm y như thế. Cuối cùng $1$ là $-35$ lần $36$, và $-35$ là ghế $62$.
 
@@ -90,23 +90,23 @@ Cách này cũng nhanh, vì mỗi số dư chưa bằng một nửa số đứng
 
 ![Hình 5. Từ một lọ muối đến con đường mười bốn phép nhân.](figs/05-vi.svg)
 
-Lúc uống trà, Oliver đang ở tối thứ $412$, ghế $16$. Cậu cầm tách bằng một tay, tay kia vẫn viết. Mười hai giờ kém mười lăm đêm thì cậu đến tối thứ $1000$, ghế $36$. Thế là cả ba người có cùng một con số, còn cậu thì có thêm một bản danh sách dài bốn mươi tờ.
+Lúc uống trà, Oliver đang ở tối thứ $412$, ghế $16$. Cậu cầm tách bằng một tay, tay kia vẫn viết. Mười hai giờ đêm kém mười lăm, cậu đến tối thứ $1000$, ghế $36$. Thế là cả ba người có cùng một con số, còn cậu thì có thêm một bản danh sách dài bốn mươi tờ.
 
 ::: {.verse}
 **Lọ muối**
 
 | Muối đi từng đêm một,
 | Đến hai, chín, tám rồi.
-| Riêng ghế năm chẳng ghé,
+| Mà ghế năm chẳng ghé,
 | Ghế năm chờ, vẫn ngồi.
 |
 | Ghế bảy nhìn, ghế mười
 | Đêm nào cũng ngó theo.
-| Bát xúp còn nghi ngút
+| Bát súp còn nghi ngút
 | Mà lọ muối đi vèo.
 :::
 
-Bản danh sách biết một điều mà mười bốn phép nhân không biết. Tối thứ $48$, lọ muối đã về lại ghế $1$, và từ đó mọi thứ lặp lại. Lọ muối chỉ ghé $48$ ghế, một nửa trong số $96$ ghế khác ghế $0$. Khách ngồi ghế $5$, $7$ và $10$ thì ăn xúp nhạt từ thời ông nội đến giờ.
+Bản danh sách biết một điều mà mười bốn phép nhân không biết. Tối thứ $48$, lọ muối đã về lại ghế $1$, và từ đó mọi thứ lặp lại. Lọ muối chỉ ghé $48$ ghế, một nửa trong số $96$ ghế khác ghế $0$. Khách ngồi ghế $5$, $7$ và $10$ thì ăn súp nhạt từ thời ông nội đến giờ.
 
 ![Hình 6. Chín mươi bảy ghế, viết thành hàng. Ô tô đậm là ghế có muối. Có bốn mươi tám ghế như vậy, và bốn mươi tám ghế khác vẫn đang chờ. Ghế 0 không tính.](figs/06-vi.svg)
 
