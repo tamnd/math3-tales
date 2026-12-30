@@ -80,6 +80,8 @@ if __name__ == '__main__':
     assert [pow(3, 2 ** k, 17) for k in range(4)] == [3, 9, 13, 16] and pow(3, 2 ** 31, F[5]) == 10324303
     assert F[5] == 641 * 6700417 and 641 % 4 == 6700417 % 4 == 1 and first(16) == 257 and first(1) == 2
     # the questions at the end
+    assert 7 % 36 == 43 % 36 and comes(43, cube) and not comes(7, cube) and 11 % 7 == 4 == (2 * 5 + 1) % 7
+    assert 21 * 21 + 21 + 1 == 463
     assert first(27) == 730 == 10 * 73 and 73 % 4 == 1 and 73 % 3 == 1 and second(8) == 73
     assert [n for n in range(23) if (n * n - 2) % 23 == 0] == [5, 18] and [n * n % 5 for n in range(5)] == [0, 1, 4, 4, 1]
     assert 4 * (6 * 6 + 6 - 1) == 13 * 13 - 5

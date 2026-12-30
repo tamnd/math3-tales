@@ -10,27 +10,27 @@ STONE, GRASS, SKY, PEACH, WOOD = '#efece4', '#d5e2c4', '#cfe0f2', '#f6d3b0', '#c
 FOUR = ('#8fb4dc', '#e9a15f', '#a9bd76', '#d9c04f')
 TEXT = {
     'en': dict(
-        book='2, 5, 10, 17 ...', marks=['11 marks', '13 marks'], stops='values n² + 1 stop here', empty='0 stays empty', full='n = 5 gives 26', left='three left over',
+        book='n = 3:  2, 5', marks=['11 marks', '13 marks'], stops='values n² + 1 stop here', empty='0 stays empty', full='n = 5 gives 26', left='three left over',
         at=['only 3 itself', 'they come', 'they never come'], come='comes', stay='never comes', more='and so on',
-        road=[('Try one round', 'n = 0 up to p − 1'), ('−1 a square?', 'p leaves 1 by four'), ('Make a square', '4 times, and 3 is left'),
-              ('Turn −3 over', 'one dial, three marks'), ('Use the list', 'always one more prime'), ('A cube', 'no dial at all')],
+        road=[('Try one round', 'n = 0 up to p − 1'), ('−1 a square?', 'p = 4k + 1'), ('Make a square', '4 times, and 3 is left'),
+              ('Ask about −3', 'one dial, three marks'), ('Use the list', 'always one more prime'), ('A cube', 'no dial at all')],
         titles=['A wall with a door under the words n squared plus 1. Quennadom stands beside it with her book. Eleven chairs stand in a row, Oliver beside one of them, a cake on another, and the cat lies in front',
                 'Two dials with 11 and 13 marks. On the dial of 11 the marks 1, 2, 4, 5, 6 and 10 are blue and 0 is empty. On the dial of 13 the mark 0 is orange',
                 'Four pieces of seven little squares in four colours make a square of five by five. Three little squares are left over',
                 'A dial with three marks. At 1 stand 7, 13, 19, 31, 37 and 43, at 2 stand 2, 5, 11, 17, 23 and 29, at 0 stands only 3',
                 'Seventeen primes in two rows. 31, 43, 109, 127 and 157 are blue, the other twelve are orange',
-                'Six steps: one round, minus 1 as a square, make a square, turn minus 3 over, use the list, a cube']),
+                'Six steps: one round, minus 1 as a square, make a square, ask about minus 3, use the list, a cube']),
     'vi': dict(
-        book='2, 5, 10, 17 ...', marks=['11 vạch', '13 vạch'], stops='n² + 1 dừng ở đây', empty='vạch 0 bỏ trống', full='n = 5 cho 26', left='thừa ba ô',
-        at=['chỉ có số 3', 'có đến', 'không bao giờ đến'], come='có đến', stay='không bao giờ đến', more='và cứ thế',
-        road=[('Thử một vòng', 'n = 0 đến p − 1'), ('Hỏi về −1', 'p chia bốn dư 1'), ('Ghép hình vuông', 'bốn lần, thừa 3'),
-              ('Lật ngược −3', 'một mặt, ba vạch'), ('Dùng danh sách', 'luôn có thêm một số'), ('Số lập phương', 'chẳng có mặt nào')],
+        book='n = 3:  2, 5', marks=['11 vạch', '13 vạch'], stops='n² + 1 dừng ở đây', empty='vạch 0 bỏ trống', full='n = 5 cho 26', left='thừa ba ô',
+        at=['chỉ có số 3', 'có đến', 'không bao giờ đến'], come='có đến', stay='không bao giờ đến', more='v.v.',
+        road=[('Thử một vòng', 'n = 0 đến p − 1'), ('Hỏi về −1', 'p = 4k + 1'), ('Ghép hình vuông', 'bốn lần, thừa 3'),
+              ('Hỏi về −3', 'một mặt, ba vạch'), ('Dùng danh sách', 'luôn có thêm một số'), ('Số lập phương', 'không mặt nào biết')],
         titles=['Bức tường có cái cửa, phía trên ghi n bình phương cộng 1. Bà Quennadom cầm sổ đứng cạnh. Mười một cái ghế xếp thành hàng, Oliver đứng cạnh một cái, trên một cái khác có đĩa bánh, con mèo nằm phía trước',
                 'Hai mặt đồng hồ 11 và 13 vạch. Trên mặt 11 vạch, các vạch 1, 2, 4, 5, 6 và 10 màu xanh, vạch 0 trống. Trên mặt 13 vạch, vạch 0 màu cam',
                 'Bốn mảnh bảy ô vuông với bốn màu ghép thành hình vuông năm nhân năm. Còn thừa ba ô',
                 'Mặt đồng hồ ba vạch. Ở vạch 1 có 7, 13, 19, 31, 37 và 43, ở vạch 2 có 2, 5, 11, 17, 23 và 29, ở vạch 0 chỉ có 3',
                 'Mười bảy số nguyên tố xếp hai hàng. 31, 43, 109, 127 và 157 màu xanh, mười hai số kia màu cam',
-                'Sáu bước: thử một vòng, hỏi về trừ một, ghép hình vuông, lật ngược trừ ba, dùng danh sách, số lập phương']),
+                'Sáu bước: thử một vòng, hỏi về trừ một, ghép hình vuông, hỏi về trừ ba, dùng danh sách, số lập phương']),
 }
 
 
