@@ -17,7 +17,7 @@ In the hall of 77 there was trouble. The goats of two herds sleep there, and the
 | "Two bowls for each gate," said the man with the salt.
 | "If more of them come, it is somebody's fault."
 | Then four of them came, and they stood in a row,
-| And each of them rang, and the gate opened. So?
+| And none of the four had a reason to go.
 |
 | Thirteen and her mirror, and twenty with hers,
 | Eight horns and four beards and a number of furs.
@@ -40,7 +40,7 @@ For $15$ leaves $1$ by $7$, and $4$ by $11$. In the hall of 7 gate 1 has the cal
 | **leaves 1 by 7** | 57 | 64 |
 | **leaves 6 by 7** | 13 | 20 |
 
-The **Chinese remainder theorem** says that each choice of the two remainders belongs to exactly one number from $0$ to $76$. So there are these four goats and no fifth.
+Can two goats make the same choice? No. Their numbers would differ by a multiple of $77$, and from $0$ to $76$ there is no room for that. And each choice has a goat, for there are $7\cdot11=77$ choices and $77$ numbers. This is the **Chinese remainder theorem** for $77$. We borrow it for all other sizes. So there are these four goats and no fifth.
 
 ![Figure 2. The numbers from 0 to 76. The row is the remainder by 7, the column the remainder by 11. The two full rows and the two full columns cross in four places.](figs/02-en.svg)
 
@@ -54,7 +54,9 @@ Four callers, or two, or how many? Take gate 5. In the hall of 11 it opens, for 
 
 A gate of the hall of 77 opens only if both sides open. We look only at the $60$ gates whose numbers have no common divisor with $77$. On each side half of the gates open, and so a quarter open here, $15$ gates, with four callers each. This is what happened in the hall of 15 in the first tale, where gate 4 had four callers and gate 1 too.
 
-With three different odd primes there are eight callers or none, with four primes sixteen or none. The numbers of callers on the sides are multiplied.
+Now we can count the bowls. In front of the $15$ gates stand $15\cdot4=60$ goats. The other $16$ goats have numbers that $7$ or $11$ divides. Take goat 14. In the hall of 7 her number is $0$, and there only $0$ has the square $0$, so on this side she has no second choice. In the hall of 11 she is $3$, and there are two choices. So her gate, which is gate 42, has $1\cdot2=2$ callers, $14$ and $63$. The $16$ goats stand two by two in front of $8$ more gates. Together that makes $60+16=76$ bowls, one for each goat. Alice pointed out that he could have had this without a sum, for each goat opens one gate and has one mouth.
+
+For gates whose number has no common divisor with the size it goes on like this. With three different odd primes there are eight callers or none, with four primes sixteen or none. The numbers of callers on the sides are multiplied.
 
 ## The same prime twice
 
@@ -69,13 +71,17 @@ So look at one example. Who calls gate 24, which is the last gate, $-1$? In the 
 
 ![Figure 4. The caller 2 in the hall of 5 has five candidates above him in the hall of 25. Exactly one of them, 7, opens gate 24.](figs/04-en.svg)
 
-Exactly one is right, $7$, and its mirror image is $18$. It is no accident. The square is $(2+5t)^2=4+20t+25t^2$, and modulo $25$ the last piece vanishes. Each step of $t$ adds $20$, and in five steps this goes through all five remainders that leave $4$ by $5$. One of them is $24$. So each caller goes up to the hall of 25 in exactly one way, and in the same way to the hall of 125 and higher. This is **lifting** a root, and the name that belongs to it is Hensel. For a power of an odd prime there are two callers or none, as for the prime itself, if the prime does not divide the number of the gate.
+Exactly one is right, $7$, and its mirror image is $18$. It is no accident. The square is $(2+5t)^2=4+20t+25t^2$, and modulo $25$ the last piece vanishes. Each step of $t$ adds $20$, and in five steps we meet $4$, $24$, $19$, $14$ and $9$. These are all the numbers below $25$ that leave $4$ by $5$, and $24$ is one of them. So each caller goes up to the hall of 25 in exactly one way.
+
+The next floor is the hall of 125. Above $7$ stand the candidates $7+25t$, and the middle piece of the square is $350t$. Modulo $125$ each step adds $100$, and again five steps meet five different numbers. So exactly one candidate is right, $57$ for gate 124, and it goes on like this from floor to floor. This is called **lifting** a root, and the rule behind it is known as Hensel's lemma. For a power of an odd prime there are two callers or none, as for the prime itself, if the prime does not divide the number of the gate.
 
 ## Two is different
 
-With the prime $2$ the lifting breaks. The middle piece of the square, which was $20t$ just now, contains a factor $2$ already, and so it cannot reach all places. Look at the hall of 8. Every odd number is $2m+1$, and its square is $4m(m+1)+1$. One of the two neighbours $m$ and $m+1$ is even. So $8$ divides $4m(m+1)$, and every odd square leaves $1$. The callers $1$, $3$, $5$ and $7$ all stand at gate 1, and the gates 3, 5 and 7 have nobody.
+With the prime $2$ the lifting breaks. Take the caller $1$ of gate 1 in the hall of 4 and lift him to the hall of 8. There are two candidates, $1$ and $1+4=5$. If the lifting worked as before, one of them would open gate 1 and the other gate 5. But $5^2=25$ leaves $1$ by $8$, just as $1^2$ does. Both open gate 1, and nobody opens gate 5. The reason is the middle piece of $(1+4t)^2=1+8t+16t^2$. It has a factor $2$ of its own, and so it is $8t$ and vanishes modulo $8$. A step of $t$ changes nothing.
 
-![Figure 5. The callers of gate 1 in the halls of 2, 4, 8, 16 and 32. From 8 on there are four.](figs/05-en.svg)
+Now look at the whole hall of 8. Every odd number is $2m+1$, and its square is $4m(m+1)+1$. One of the two neighbours $m$ and $m+1$ is even. So $8$ divides $4m(m+1)$, and every odd square leaves $1$. The callers $1$, $3$, $5$ and $7$ all stand at gate 1, and the gates 3, 5 and 7 have nobody.
+
+![Figure 5. The callers of gate 1 in the halls of 2, 4, 8, 16 and 32. From 8 on there are four. The grey fields only make counting easier.](figs/05-en.svg)
 
 From the hall of 8 on it stays like this: an odd gate opens exactly if its number leaves $1$ by $8$, and then it has four callers. In the hall of 32 these are the gates 1, 9, 17 and 25. (A program checked this for the halls up to 128. For all the larger ones we take it on trust here.)
 
@@ -84,6 +90,7 @@ So here are the bowls, for gates whose number has no common divisor with the siz
 | Part of the size | Callers if it opens | When does it open? |
 |---|---|---|
 | a power of an odd prime $p$ | 2 | if the gate opens in the hall of $p$ |
+| 2 | 1 | always |
 | 4 | 2 | if the gate leaves 1 by 4 |
 | 8, 16, 32, ... | 4 | if the gate leaves 1 by 8 |
 
@@ -95,21 +102,25 @@ Goat 6 of the hall of 11 came with a slip of paper. On it stood $x^2+3x+1\equiv0
 
 $$4(x^2+3x+1)=(2x+3)^2-5.$$
 
-So $2x+3$ must be a caller of gate 5, and these are $4$ and $7$. From $2x+3\equiv4$ we get $x=6$, and from $2x+3\equiv7$ we get $x=2$. It was goat 6 and goat 2.
+So $2x+3$ must be a caller of gate 5, and these are $4$ and $7$. From $2x+3\equiv4$ we get $2x\equiv1$. One cannot cut $1$ in two, but in this hall $1$ is the same as $12$, and so $x=6$. From $2x+3\equiv7$ we get $2x\equiv4$ and $x=2$. It was goat 6 and goat 2.
 
 ![Figure 6. The square with the side 2x + 3 has four pieces. Without the 5 small squares it is 4 times the equation.](figs/06-en.svg)
 
-This is called **completing the square**. For $ax^2+bx+c\equiv0$ in the hall of an odd prime $p$ that does not divide $a$, the gate to ask is $D=b^2-4ac$. If it opens, there are two solutions, if it stays shut, there are none, and if $D\equiv0$, there is one. So every equation of degree two is a question about a gate.
+This is called **completing the square**. It works for each $ax^2+bx+c\equiv0$ in the hall of an odd prime $p$ that does not divide $a$. Multiply by $4a$, and the same picture gives
+
+$$4a(ax^2+bx+c)=(2ax+b)^2-(b^2-4ac).$$
+
+So the gate to ask is $D=b^2-4ac$. For the slip of goat 6 this is $9-4=5$. If the gate opens, there are two solutions, if it stays shut, there are none, and if $D\equiv0$, there is one. So in such a hall every equation of degree two is a question about a gate.
 
 ## What four goats can give away
 
-Back at gate 15, Alice looked at goats 13 and 57. Both squares leave $15$, so $77$ divides $57^2-13^2=(57-13)(57+13)=44\cdot70$. But $77$ divides neither $44$ nor $70$. So its prime factors are spread over the two: the greatest common divisor of $44$ and $77$ is $11$, and that of $70$ and $77$ is $7$. Two callers of one gate that are no mirror pair **break the number into factors**.
+Back at gate 15, Alice looked at goats 13 and 57. Both squares leave $15$, so $77$ divides $57^2-13^2=(57-13)(57+13)=44\cdot70$. But $77$ divides neither $44$ nor $70$. So its prime factors are spread over the two: the greatest common divisor of $44$ and $77$ is $11$, and that of $70$ and $77$ is $7$. This works for large numbers too, because Euclid's old method finds a greatest common divisor quickly. Two callers of one gate that are no mirror pair **break the number into factors**.
 
 ![Figure 7. The four callers of gate 15. The two mirror pairs have the sum 77. Any other two of them have a difference that gives a factor of 77.](figs/07-en.svg)
 
 For $77$ nobody needs this. But take the product of two secret primes with hundreds of digits each. As of December 2026, no fast method is known for finding the two factors with an ordinary computer. So there is also none known for finding all four callers of a gate, for such a method would give the factors. Whoever knows the two primes finds the callers easily: on each side with the method of the last tale, and then put together. One can keep a secret in such a hall, and people do.
 
-Gunnakarr bought two more bowls for each open gate. He did not ask about the hall of 120.
+Gunnakarr bought one bowl for each goat and painted the bell numbers on them. He did not ask how many goats fit in front of gate 1 in the hall of 120.
 
 ## The road so far
 
@@ -121,7 +132,7 @@ Gunnakarr bought two more bowls for each open gate. He did not ask about the hal
 | One call, and it rings in the hall number seven,
 | The same call is heard in the hall of eleven,
 | And only if both of them open a door
-| Can one gate be open, and then it's for four.
+| Will anyone enter, and then there are four.
 |
 | A prime that is odd, when you square it, stays tame:
 | Each caller moves up, and the count is the same.
@@ -173,6 +184,6 @@ The Legendre symbol $\left(\frac Dp\right)$ is $1$, $-1$ or $0$, and it is not a
 
 ## History notes
 
-**Heads or tails by telephone.** In 1981 Manuel Blum described how two people can toss a coin on the telephone although they do not trust each other. In his story Alice and Bob have just divorced, live in different cities and want to decide who gets the car. One of them makes a large number out of two secret primes, and square roots modulo this number take the place of the coin. A root that is no mirror image of the other gives away the factors, and so nobody can turn the coin over later. All this is safe as long as factoring is hard. It is the four goats, but with a car.
+**Heads or tails by telephone.** In 1981 Manuel Blum described how two people can toss a coin on the telephone although they do not trust each other. In his story a different Alice and a man called Bob have just divorced, live in different cities and want to decide who gets the car. One of them makes a large number out of two secret primes, and square roots modulo this number take the place of the coin. A root that is no mirror image of the other gives away the factors, and so nobody can turn the coin over later. All this is safe as long as factoring is hard. It is the four goats, but with a car.
 
 *Source: Manuel Blum, "Coin Flipping by Telephone: A Protocol for Solving Impossible Problems", 1981.*

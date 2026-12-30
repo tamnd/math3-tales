@@ -27,7 +27,7 @@ There, in the hall of 101, stood the goats in front of gate 5, and above the hil
 
 ## Half of a round
 
-Alice took a small hall to think with, the hall of 11. Its gates run from 1 to 10. An old fact helps here. If one multiplies by the same number $a$ again and again modulo a prime $p$, then after $p-1$ steps one is back at $1$. This is **Fermat's little theorem**: if the prime $p$ does not divide $a$, then $a^{p-1}\equiv1\pmod p$. In the hall of 11 that means ten steps.
+Alice took a small hall to think with, the hall of 11. Its gates run from 1 to 10. An old fact helps here. If one multiplies by the same number $a$ again and again modulo a prime $p$, then after $p-1$ steps one is back at $1$. This is **Fermat's little theorem**: if the prime $p$ does not divide $a$, then $a^{p-1}\equiv1\pmod p$. (The sign $\equiv$ together with the words $\pmod p$ says that both sides leave the same remainder when they are divided by $p$.) We borrow this theorem, and its proof is not told here. In the hall of 11 that means ten steps.
 
 Where is it after five steps, halfway? Take $3$. The power $3^5$ is $243=22\cdot11+1$, and so $3$ is at $1$ already. Take $2$. The power $2^5$ is $32=2\cdot11+10$, and so $2$ is at $10$. Alice worked out all ten.
 
@@ -40,19 +40,19 @@ Where is it after five steps, halfway? Take $3$. The power $3^5$ is $243=22\cdot
 
 Oliver looked at the second row and expected a trick. Why only $1$ and $10$? A power might stop anywhere. But let us call the halfway number $y$. Its square is $a^{10}$, and that is $1$. So $y$ is a caller of gate 1, and gate 1 has exactly two callers, $1$ and its mirror image $10$. On a dial with $11$ places $10$ stands where $-1$ stands. So halfway there are only two stops: $1$ and $-1$.
 
-And the two rows agree in each of the ten places. Where the gate opens stands $1$, and where it does not stands $-1$. This is the test that we need: **raise the number of the gate to half of the round and see where it stops**. It is called **Euler's criterion**.
+And the two rows agree in each of the ten places. Where the gate opens stands $1$, and where it does not stands $10$, that is $-1$. This is the test that we need: **raise the number of the gate to half of the round and see where it stops**. It is called **Euler's criterion**.
 
 ## Why the test cannot be wrong
 
-Ten places that agree are a good reason to look for a cause. They are not a cause, for the next hall could behave otherwise.
+Ten places that agree are a good reason to ask why. They are not yet a proof, for the next hall could behave otherwise.
 
-One half of the cause is short. Suppose that gate $a$ opens, and call its caller $b$. Then $a\equiv b^2$, and
+The first half of the reason is short. Suppose that gate $a$ opens, and call its caller $b$. Then $a\equiv b^2$, and
 
 $$a^5\equiv(b^2)^5=b^{10}\equiv1\pmod{11}.$$
 
-The caller of the gate has gone the whole round while the gate has gone half of it. So each open gate stops at $1$.
+One step of $a$ is as long as two steps of $b$, because $a$ is $b^2$. So the caller has gone the whole round when the gate has gone half of it, and each open gate stops at $1$.
 
-But this does not yet help the goats. A shut gate might stop at $1$ too, by accident, and we would wait in the rain for nobody. Here we need a second fact about primes: modulo a prime, an equation of degree $5$ has at most $5$ solutions. (For degree $2$ we saw it in the last tale: no gate has more than two callers. The proof for all degrees is not told here.) Think of the equation $x^5\equiv1\pmod{11}$ as a bench with five seats. The hall has five open gates, and each of them stops at $1$. So $1$, $3$, $4$, $5$ and $9$ sit down, and the bench is full. The shut gates $2$, $6$, $7$, $8$ and $10$ find no seat. They cannot stop at $1$, and the only other stop is $-1$.
+But this does not yet help the goats. A shut gate might stop at $1$ too, by accident, and we would wait in the rain for nobody. Here we need a second fact about primes: modulo a prime, an equation of degree $5$ has at most $5$ solutions. (The degree is the highest power of the unknown in the equation. For degree $2$ we saw it in the last tale: no gate has more than two callers. The fact for all degrees is borrowed, and its proof is not told here.) Think of the equation $x^5\equiv1\pmod{11}$ as a bench with five seats. The hall has five open gates, and each of them stops at $1$. So $1$, $3$, $4$, $5$ and $9$ sit down, and the bench is full. The shut gates $2$, $6$, $7$, $8$ and $10$ find no seat. They cannot stop at $1$, and the only other stop is $-1$.
 
 ![Figure 3. The bench of the equation x⁵ ≡ 1 modulo 11. The five open gates fill it.](figs/03-en.svg)
 
@@ -60,14 +60,14 @@ In the hall $p$ each number changes, and the steps stay. The round has $p-1$ ste
 
 ## The rain test
 
-Now the hall of 101. Half of the round is $50$, and we need $5^{50}$. That looks like fifty multiplications. But look what the cave does with a call: it squares it and gives back the remainder. This is worth more than all the gates. Gunnakarr called $5$, and the echo was $25$. He called $25$, and the echo was $19$. He called each echo back into the cave:
+Now the hall of 101. Half of the round is $50$, and we need $5^{50}$. That looks like fifty multiplications. But look what the cave does with a call: it squares it and gives back the remainder. So the cave does the squaring for us, and with squares one gets to $50$ in a few steps. Gunnakarr called $5$, and the echo was $25$. He called $25$, and the echo was $19$. He called each echo back into the cave:
 
 | Call | 5 | 25 | 19 | 58 | 31 |
 |---|---|---|---|---|---|
 | Echo | 25 | 19 | 58 | 31 | 52 |
 | This is | $5^2$ | $5^4$ | $5^8$ | $5^{16}$ | $5^{32}$ |
 
-After five calls he had $5^{32}$. And $50=32+16+2$, so Alice multiplied three of the echoes with a pencil and threw away the hundred-and-ones:
+After five calls he had $5^{32}$. Now $50$ must be put together from the exponents $1$, $2$, $4$, $8$, $16$ and $32$. This works for every number: take away the largest one that fits, and go on with the rest. From $50$ take $32$, from $18$ take $16$, and $2$ is left. So $50=32+16+2$, and Alice multiplied three of the echoes with a pencil and threw away the hundred-and-ones:
 
 $$5^{50}=5^{32}\cdot5^{16}\cdot5^2\equiv52\cdot31\cdot25\equiv97\cdot25\equiv1\pmod{101}.$$
 
@@ -101,7 +101,7 @@ With the sign, the test is one line: $\left(\frac{a}{p}\right)\equiv a^{(p-1)/2}
 
 $$\left(\frac{ab}{p}\right)=\left(\frac{a}{p}\right)\left(\frac{b}{p}\right).$$
 
-In the last tale we needed half a page to see that shut times shut is open. Here it is only $(-1)\cdot(-1)=1$. And large numbers become small. Does gate 12 open in the hall of 13? Because $12=2\cdot2\cdot3$, the sign of $2$ comes two times and cancels itself, whatever it is. What stays is the sign of $3$, and $4^2=16$ has the echo $3$. So gate 12 opens.
+In the last tale we needed half a page to see that shut times shut is open. Here it is only $(-1)\cdot(-1)=1$. And large numbers become small. Does gate 12 open in the hall of 13? Because $12=2\cdot2\cdot3$, the sign of $2$ comes two times. It is $-1$ here, but two times $-1$ gives $1$, and two times $1$ would give $1$ too. What stays is the sign of $3$, and $4^2=16$ has the echo $3$. So gate 12 opens.
 
 ![Figure 6. Gate 12 in the hall of 13. The two signs of 2 make 1 together, and only the sign of 3 counts.](figs/06-en.svg)
 
@@ -109,7 +109,7 @@ So one does not need to know all gates. The signs of the primes and of $-1$ are 
 
 ## What if the size is no prime?
 
-Try the test in the hall of 15. Half of the round would be $7$, and $2^7=128=8\cdot15+8$. The number $2$ stops at $8$. That is neither $1$ nor $-1$, and in the hall of a prime this cannot happen.
+Try the test in the hall of 15. Half of the round would be $7$, and $2^7=128=8\cdot15+8$. The number $2$ stops at $8$. That is neither $1$ nor $-1$, and in the hall of a prime no gate can stop there.
 
 One can be annoyed about it, or one can turn it around. The test has just told us that $15$ is not a prime, and it did not look for a factor. For a number with hundreds of digits this is a great thing, for there nobody can try the factors one by one. Only the other direction is a trap. In the hall of 341 the number $2$ stops politely at $1$, and yet $341=11\cdot31$.
 
@@ -128,14 +128,14 @@ One can be annoyed about it, or one can turn it around. The test has just told u
 | They sit, and the seating is done.
 |
 | So all of the others walk on to the end,
-| To minus one, down by the wall.
+| Where minus one waits for them all.
 | One sign on each gate is enough now, my friend,
 | And nobody calls through the hall.
 |
 | Square it, and square it, and halfway you know
 | If somebody ever will come.
-| But who it will be, and which number will go,
-| The test gives no more than a hum.
+| But who it will be, and which number will go?
+| On that the good test will stay mum.
 :::
 
 Each new hall still needs its own test. But there are two gates that Gunnakarr asks about in every hall. One is the last gate, because behind it there is grass. The other is gate 2, because the goats like the number. Is there an answer for all halls at once?
@@ -174,10 +174,10 @@ One reads $\left(\frac{a}{p}\right)$ as "the Legendre symbol of $a$ modulo $p$",
 
 ## History notes
 
-**The wrong face.** The symbol is named after Adrien-Marie Legendre, who lived from 1752 to 1833. For a long time his biographies showed one and the same portrait. But it is the portrait of Louis Legendre, a politician who had been a sailor for ten years and then a butcher in Paris. The mathematician was found at last in a sketchbook from 1820, in which Julien-Léopold Boilly had drawn 73 caricatures of members of the Institut. He is on a page with Fourier. For the face there was no quick test. For a gate there is one, and its answer is written with a symbol that carries his name.
+**The wrong face.** The symbol is named after Adrien-Marie Legendre, who lived from 1752 to 1833. For a long time his biographies showed one and the same portrait. But it is the portrait of Louis Legendre, a politician who had been a sailor for ten years and then a butcher in Paris. The mathematician was found at last in a sketchbook from 1820, in which Julien-Léopold Boilly had drawn 73 caricatures of members of the Institut de France. He is on a page with Fourier. For the face there was no quick test. For a gate there is one, and its answer is written with a symbol that carries his name.
 
 *Source: Gérard P. Michon, "The True Face of Adrien-Marie Legendre", numericana.com, 2007.*
 
-**A test for primes.** In 1977 Robert Solovay and Volker Strassen published a way to test whether a large number is a prime. They compare the halfway stop of a number that is chosen by chance with its symbol, which can be worked out in another way too. If the large number is not a prime, then at least half of the choices show it. So after many choices without a complaint one can be almost certain. The wrong stop in the hall of 15 shows the same thing in a small case.
+**A test for primes.** In 1977 Robert Solovay and Volker Strassen published a way to test whether a large number is a prime. They compare the halfway stop of a number that is chosen by chance with its symbol. The symbol can be worked out in another way too, and that way also takes a size that is not a prime. If the large number is not a prime, then at least half of the choices show it. So after many choices without a complaint one can be almost certain. The wrong stop in the hall of 15 shows the same thing in a small case.
 
 *Source: MacTutor History of Mathematics, "Volker Strassen".*

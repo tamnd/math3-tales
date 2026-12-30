@@ -16,7 +16,7 @@ TEXT = {
         'hall': 'the hall of 101', 'paper': '10 a day', 'ask': '?', 'pow': 'powers of', 'half': 'halfway', 'end': 'the end', 'step': 'step',
         'bench': 'five seats: x⁵ ≡ 1', 'none': 'no seat left: these stop at −1', 'call': 'call', 'take': 'taken: 2 + 16 + 32 = 50', 'left': 'left out', 'prod': '25 · 31 · 52 ≡ 1',
         'num': 'number', 'sign': 'sign', 'g12': 'gate 12', 'one': '2 and 2 make 1', 'three': '3 opens: 1', 'or': 'or', 'open': 'gate 12 opens', 'mod': 'hall of',
-        'ok': 'allowed: 1 or −1', 'bad': 'no: 15 is no prime', 'stop': 'stops at', 'start': 'start',
+        'ok': 'possible: 1 or −1', 'bad': 'strange: 15 is no prime', 'stop': 'stops at', 'start': 'start',
         'road': [('Fermat', 'after p − 1 steps: 1'), ('Half of the round', 'only 1 or −1'), ('The full bench', 'shut gates get −1'),
                  ('Squaring', 'few calls, large powers'), ('The symbol', '1, −1 or 0, and products'), ('A wrong stop', 'the size is no prime')],
     },
@@ -26,7 +26,7 @@ TEXT = {
         'hall': 'gian 101', 'paper': '10 lần/ngày', 'ask': '?', 'pow': 'lũy thừa của', 'half': 'giữa đường', 'end': 'cuối đường', 'step': 'bước',
         'bench': 'năm chỗ: x⁵ ≡ 1', 'none': 'hết chỗ: các số này dừng ở −1', 'call': 'gọi', 'take': 'lấy: 2 + 16 + 32 = 50', 'left': 'bỏ', 'prod': '25 · 31 · 52 ≡ 1',
         'num': 'số', 'sign': 'ký hiệu', 'g12': 'cổng 12', 'one': '2 và 2 cho 1', 'three': '3 mở được: 1', 'or': 'hoặc', 'open': 'cổng 12 mở', 'mod': 'gian',
-        'ok': 'cho phép: 1 hoặc −1', 'bad': 'sai: 15 không nguyên tố', 'stop': 'dừng ở', 'start': 'đầu đường',
+        'ok': 'chỉ được là 1 hoặc −1', 'bad': 'lạ, vì 15 là hợp số', 'stop': 'dừng ở', 'start': 'xuất phát',
         'road': [('Fermat', 'sau p − 1 bước: 1'), ('Nửa vòng', 'chỉ có 1 hoặc −1'), ('Ghế hết chỗ', 'cổng đóng thì được −1'),
                  ('Bình phương', 'ít lần gọi, lũy thừa lớn'), ('Ký hiệu', '1, −1 hoặc 0, và tích'), ('Chỗ dừng lạ', 'cỡ không nguyên tố')],
     },
@@ -62,7 +62,7 @@ def halfway(t):
                 s.arrow(x+44, y+8, x+59, y+8, INK, 1.6, 6)
             s.text(x+21, y+46, k, GREY, size=14)
         s.text(24+5*61+21, y+66, t['half'], size=15, bold=True)
-        s.text(24+10*61+12, y+66, t['end'], size=15, bold=True)
+        s.text(24+10*61+42, y+66, t['end'], at='end', size=15, bold=True)
         s.text(24, y+66, t['step'], GREY, at='start', size=14)
     return s
 

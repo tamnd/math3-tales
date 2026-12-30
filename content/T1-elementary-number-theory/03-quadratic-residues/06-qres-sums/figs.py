@@ -13,7 +13,7 @@ TEXT = {
     'en': {
         'titles': ['Gunnakarr carries his bed to the first silent gate', 'The row of the hall of 101 and a row of coin throws', 'The twelve pairs of callers that open gate 1 in the hall of 13',
                    'Jumps of 5 on the dial of 23', 'The first silent gate in the halls below 500', 'The steps of the tale'],
-        'silent': 'silent', 'hall': 'the hall of 101', 'coin': 'a coin', 'run': 'gates 19 to 25', 'x': 'first caller', 'y': 'second caller', 'open': 'open', 'shut': 'shut',
+        'silent': 'silent', 'hall': 'the hall of 101', 'coin': 'a coin', 'run': 'gates {} to {}', 'x': 'first caller', 'y': 'second caller', 'open': 'open', 'shut': 'shut',
         'start': 'start at 0', 'end': '5 jumps: 25 leaves 2', 'less': 'gate 2 lies before gate 5', 'size': 'size of the hall', 'first': 'first silent gate', 'bound': '√p + 1',
         'road': [('A row like a coin', 'half open, and no plan?'), ('Two callers', 'p − 1 or p + 1 pairs'), ('Sum of the signs', 'always −1'),
                  ('First silent gate', 'its number is a prime'), ('Jumps', 'it is not far'), ('No last distance', 'the true bound is open')],
@@ -21,10 +21,10 @@ TEXT = {
     'vi': {
         'titles': ['Bác Gunnakarr vác giường đến cổng im lặng đầu tiên', 'Hàng cổng của gian 101 và một hàng tung đồng xu', 'Mười hai cặp người gọi mở được cổng 1 trong gian 13',
                    'Những bước nhảy dài 5 trên mặt đồng hồ 23 vạch', 'Cổng im lặng đầu tiên trong các gian nhỏ hơn 500', 'Các bước của câu chuyện'],
-        'silent': 'im lặng', 'hall': 'gian 101', 'coin': 'đồng xu', 'run': 'cổng 19 đến 25', 'x': 'người gọi thứ nhất', 'y': 'người gọi thứ hai', 'open': 'mở', 'shut': 'đóng',
-        'start': 'xuất phát từ 0', 'end': '5 bước: 25 có số dư 2', 'less': 'cổng 2 nằm trước cổng 5', 'size': 'cỡ của gian', 'first': 'cổng im lặng đầu tiên', 'bound': '√p + 1',
-        'road': [('Giống đồng xu', 'một nửa mở, có quy luật?'), ('Hai người gọi', 'p − 1 hoặc p + 1 cặp'), ('Tổng các dấu', 'luôn bằng −1'),
-                 ('Cổng im đầu tiên', 'mang số nguyên tố'), ('Những bước nhảy', 'nó không ở xa'), ('Không có xa nhất', 'chặn đúng còn để ngỏ')],
+        'silent': 'im lặng', 'hall': 'gian 101', 'coin': 'đồng xu', 'run': 'cổng {} đến {}', 'x': 'người gọi thứ nhất', 'y': 'người gọi thứ hai', 'open': 'mở', 'shut': 'đóng',
+        'start': 'xuất phát từ 0', 'end': '5 bước: 25 chia 23 dư 2', 'less': 'cổng 2 nằm trước cổng 5', 'size': 'cỡ của gian', 'first': 'cổng im lặng đầu tiên', 'bound': '√p + 1',
+        'road': [('Giống đồng xu', 'một nửa mở, có quy luật?'), ('Hai người gọi', 'p − 1 hoặc p + 1 cặp'), ('Tổng các ký hiệu', 'luôn bằng −1'),
+                 ('Cổng im đầu tiên', 'mang số nguyên tố'), ('Những bước nhảy', 'cổng ấy không ở xa'), ('Xa mãi không cùng', 'chưa ai biết chặn thật')],
     },
 }
 
@@ -59,9 +59,10 @@ def rows(t):
         s.text(30, y-10, t[name], at='start', bold=True)
         for i, v in enumerate(row):
             s.rect(30+i*6.4, y, 6.4, 36, BLUE if v else '#fff', GREY, .6)
-    a, b = 30+18*6.4, 30+25*6.4
-    s.path(f'M{a:.1f} 90 V97 H{b:.1f} V90', stroke=ORANGE)
-    s.text((a+b)/2, 114, t['run'], size=15)
+    for first, last in ((19, 25), (76, 82)):
+        a, b = 30+(first-1)*6.4, 30+last*6.4
+        s.path(f'M{a:.1f} 90 V97 H{b:.1f} V90', stroke=ORANGE)
+        s.text((a+b)/2, 114, t['run'].format(first, last), size=15)
     s.text(33, 201, 1, GREY, size=14)
     s.text(666, 201, 100, GREY, size=14)
     return s

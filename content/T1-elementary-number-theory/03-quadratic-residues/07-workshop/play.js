@@ -23,9 +23,9 @@ Tales.start('own-hall', (box, lang) => {
     svg.replaceChildren(...kids);
     const open = [...Array(n).keys()].filter(k => k && callers(k).length).length, words = [];
     words.push(vi ? `Gian ${n}: ${open} trong ${n - 1} cổng mở được.` : `The hall of ${n}: ${open} of its ${n - 1} gates can open.`);
-    if (!gate) words.push(vi ? `Dê ${goat} gọi, ${goat} · ${goat} = ${goat * goat} có số dư 0. Số 0 không có cổng.` : `Goat ${goat} calls, ${goat} · ${goat} = ${goat * goat} leaves 0. The number 0 has no gate.`);
+    if (!gate) words.push(vi ? `Dê ${goat} gọi, ${goat} · ${goat} = ${goat * goat} chia hết cho ${n}. Số 0 không có cổng.` : `Goat ${goat} calls, ${goat} · ${goat} = ${goat * goat} leaves 0. The number 0 has no gate.`);
     else {
-      words.push(vi ? `Dê ${goat} gọi, ${goat} · ${goat} = ${goat * goat} có số dư ${gate}, và cổng ${gate} mở. Người gọi được cổng này: ${list(all)}.` : `Goat ${goat} calls, ${goat} · ${goat} = ${goat * goat} leaves ${gate}, and gate ${gate} opens. Its callers: ${list(all)}.`);
+      words.push(vi ? `Dê ${goat} gọi, ${goat} · ${goat} = ${goat * goat} chia cho ${n} dư ${gate}, và cổng ${gate} mở. Người gọi được cổng này: ${list(all)}.` : `Goat ${goat} calls, ${goat} · ${goat} = ${goat * goat} leaves ${gate} by ${n}, and gate ${gate} opens. Its callers: ${list(all)}.`);
       if (all.length >= 8 && !eight) { eight = four = true; words.push(vi ? 'Tám người gọi! Không gian nào đến cỡ 30 có cổng đông hơn thế.' : 'Eight callers! No hall up to size 30 has a gate with more.'); }
       else if (all.length >= 4 && !four) { four = true; words.push(vi ? `Bạn đã tìm được ${all.length} người gọi. Hãy xem ${n} là tích của những số nào. Giờ hãy tìm tám.` : `You have found ${all.length} callers. Look at the factors of ${n}. Now find eight.`); }
       else if (!eight) words.push(four ? (vi ? 'Mục tiêu: tám người gọi.' : 'Goal: eight callers.') : (vi ? 'Mục tiêu: bốn người gọi.' : 'Goal: four callers.'));

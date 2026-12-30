@@ -13,7 +13,7 @@ TEXT = {
         'titles': ['Goats in front of the last gate of the hall of 7', 'Halls by the remainder after division by 4', 'The numbers 1 to 6 and 12 to 7 in two rows',
                    'The doubles of 1 to 6 are folded', 'Even numbers in the halls 3, 11 and 19', 'A dial with 4 places and a dial with 8 places',
                    'The powers of 2 in the hall of 23', 'The steps of the tale'],
-        'hall': 'the hall of 7', 'grass': 'the meadow', 'left': 'remainder', 'lastopen': 'last gate open', 'lastshut': 'last gate shut', 'minus': 'minus',
+        'hall': 'the hall of 7', 'grass': 'the meadow', 'left': 'leaves', 'four': 'by 4', 'lastopen': 'last gate open', 'lastshut': 'last gate shut', 'minus': 'minus',
         'prod': '1 · 2 · 3 · 4 · 5 · 6 = 720 ≡ 5', 'square': '5 · 5 = 25 ≡ −1', 'fold': 'fold', 'land': 'the doubles', 'low': 'lower half', 'up': 'upper half',
         'h': 'hall', 'folds': 'folds', 'last': 'last gate', 'two': 'gate 2', 'by4': 'p modulo 4', 'by8': 'p modulo 8', 'open': 'open', 'shut': 'shut', 'step': 'step',
         'back': 'back at 1', 'fact': '2047 = 23 · 89', 'times': 'each arrow: times 2', 'one': 'fold', 'many': 'folds',
@@ -24,7 +24,7 @@ TEXT = {
         'titles': ['Đàn dê trước cổng cuối của gian 7', 'Các gian xếp theo số dư khi chia cho 4', 'Các số từ 1 đến 6 và từ 12 về 7 trong hai hàng',
                    'Gấp các số sau khi nhân đôi', 'Các số chẵn trong gian 3, 11 và 19', 'Mặt đồng hồ 4 vạch và mặt đồng hồ 8 vạch',
                    'Các lũy thừa của 2 trong gian 23', 'Các bước của câu chuyện'],
-        'hall': 'gian 7', 'grass': 'đồng cỏ', 'left': 'số dư', 'lastopen': 'cổng cuối mở', 'lastshut': 'cổng cuối đóng', 'minus': 'đổi dấu',
+        'hall': 'gian 7', 'grass': 'đồng cỏ', 'left': 'chia 4 dư', 'four': '', 'lastopen': 'cổng cuối mở', 'lastshut': 'cổng cuối đóng', 'minus': 'đổi dấu',
         'prod': '1 · 2 · 3 · 4 · 5 · 6 = 720 ≡ 5', 'square': '5 · 5 = 25 ≡ −1', 'fold': 'nếp gấp', 'land': 'các số nhân đôi', 'low': 'nửa dưới', 'up': 'nửa trên',
         'h': 'gian', 'folds': 'gấp', 'last': 'cổng cuối', 'two': 'cổng 2', 'by4': 'p modulo 4', 'by8': 'p modulo 8', 'open': 'mở', 'shut': 'đóng', 'step': 'bước',
         'back': 'trở về 1', 'fact': '2047 = 23 · 89', 'times': 'mỗi mũi tên: nhân 2', 'one': 'lần gấp', 'many': 'lần gấp',
@@ -53,11 +53,11 @@ def byfour(t):
     s = Sheet(700, 190)
     for j, r in enumerate((1, 3)):
         y = 52+j*82
-        s.text(20, y+6, f"{t['left']} {r}", at='start', bold=True)
+        s.text(20, y+6, f"{t['left']} {r} {t['four']}".strip(), at='start', bold=True)
         group = [p for p in (3, 5, 7, 11, 13, 17, 19, 23, 29, 31) if p % 4 == r]
         for i, p in enumerate(group):
-            chip(s, 150+i*62, y, p, opens(-1, p), 21, 18)
-        s.text(150+len(group)*62-14, y+6, t['lastopen' if r == 1 else 'lastshut'], at='start')
+            chip(s, 178+i*62, y, p, opens(-1, p), 21, 18)
+        s.text(178+len(group)*62-14, y+6, t['lastopen' if r == 1 else 'lastshut'], at='start')
     return s
 
 
@@ -68,9 +68,8 @@ def rows(t):
         s.cell(x, 26, 54, 42, k, BLUE, 1, '#fff', True)
         s.arrow(x+27, 72, x+27, 104, INK, 1.8)
         s.cell(x, 108, 54, 42, 13-k, SAND, 1, INK, True)
-        s.text(x+27, 172, f'−{k}', GREY, size=15)
+        s.text(x+27, 172, f'≡ −{k}', GREY, size=15)
     s.text(96, 94, t['minus'], at='end', size=15)
-    s.text(96, 172, '=', GREY, at='end', size=15)
     s.text(230, 212, t['prod'], bold=True)
     s.text(520, 212, t['square'], bold=True)
     return s

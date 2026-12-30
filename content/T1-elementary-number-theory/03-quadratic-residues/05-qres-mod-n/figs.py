@@ -14,7 +14,7 @@ TEXT = {
     'en': {
         'titles': ['Four goats in front of gate 15 and two bowls of salt', 'The numbers from 0 to 76 by their remainders by 7 and by 11', 'The two sides of gate 5 in the hall of 77',
                    'The five candidates above the caller 2', 'The callers of gate 1 in five halls', 'The square with the side 2x + 3', 'The four callers of gate 15 and their differences', 'The steps of the tale'],
-        'hall': 'the hall of 77', 'by': 'by', 'side': 'hall of', 'shut': 'shut', 'open': 'open', 'down': 'hall of 5', 'up': 'hall of 25', 'sq': 'square',
+        'hall': 'the hall of 77', 'by': 'by', 'and': 'and', 'side': 'hall of', 'shut': 'shut', 'open': 'open', 'down': 'hall of 5', 'up': 'hall of 25', 'sq': 'square',
         'gone': '9 small squares, take away 5', 'left': 'What is left is 4(x² + 3x + 1).', 'pair': 'a pair: the sum is 77', 'diff': 'difference', 'share': 'shares',
         'road': [('Two sides', 'right in both halls at once'), ('One shut side', 'nobody comes'), ('Lifting', 'one of five is right'),
                  ('The prime 2', 'four callers from 8 on'), ('A whole square', 'every equation of degree two'), ('Four callers', 'they give the factors')],
@@ -22,10 +22,10 @@ TEXT = {
     'vi': {
         'titles': ['Bốn con dê trước cổng 15 và hai bát muối', 'Các số từ 0 đến 76 xếp theo số dư khi chia cho 7 và cho 11', 'Hai bên của cổng 5 trong gian 77',
                    'Năm ứng viên phía trên người gọi 2', 'Những người gọi được cổng 1 trong năm gian', 'Hình vuông cạnh 2x + 3', 'Bốn người gọi được cổng 15 và các hiệu', 'Các bước của câu chuyện'],
-        'hall': 'gian 77', 'by': 'chia cho', 'side': 'gian', 'shut': 'đóng', 'open': 'mở', 'down': 'gian 5', 'up': 'gian 25', 'sq': 'bình phương',
+        'hall': 'gian 77', 'by': 'chia cho', 'and': 'và', 'side': 'gian', 'shut': 'đóng', 'open': 'mở', 'down': 'gian 5', 'up': 'gian 25', 'sq': 'bình phương',
         'gone': '9 ô vuông nhỏ, bớt đi 5', 'left': 'Phần còn lại là 4(x² + 3x + 1).', 'pair': 'một đôi: tổng là 77', 'diff': 'hiệu', 'share': 'ước chung',
         'road': [('Hai bên', 'đúng ở cả hai gian'), ('Một bên đóng', 'không ai đến'), ('Nâng nghiệm', 'năm ứng viên, một đúng'),
-                 ('Số nguyên tố 2', 'từ gian 8 có bốn người'), ('Bình phương đủ', 'mọi phương trình bậc hai'), ('Bốn người gọi', 'để lộ các thừa số')],
+                 ('Số nguyên tố 2', 'từ gian 8 có bốn người'), ('Đưa về bình phương', 'mọi phương trình bậc hai'), ('Bốn người gọi', 'để lộ các thừa số')],
     },
 }
 
@@ -48,9 +48,9 @@ def morning(t):
 
 def table(t):
     s = Sheet(700, 292)
-    w, h, x0, y0 = 50, 29, 122, 58
+    w, h, x0, y0 = 49, 29, 140, 58
     s.text(x0+w*5.5, 22, f"{t['by']} 11", bold=True)
-    s.text(44, y0+h*3.5+5, f"{t['by']} 7", bold=True)
+    s.text(12, y0+h*3.5+5, f"{t['by']} 7", at='start', bold=True)
     for c in range(11):
         s.text(x0+w*(c+.5), 48, c, BLUE if c in (2, 9) else GREY, bold=c in (2, 9))
     for r in range(7):
@@ -69,7 +69,7 @@ def sides(t):
         s.text(x+30, 24, f"{t['side']} {n}", bold=True)
         gate(s, x, 62, 5, ok, 60, 80)
         s.text(x+30, 176, t['open' if ok else 'shut'])
-    s.text(200, 110, '+', size=26, bold=True)
+    s.text(200, 108, t['and'], size=20)
     s.arrow(372, 102, 474, 102, INK, 2.5)
     return s
 

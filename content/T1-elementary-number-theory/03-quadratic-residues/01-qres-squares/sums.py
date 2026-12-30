@@ -35,6 +35,7 @@ if __name__ == '__main__':
                 assert (a*b % p in r) == ((a in r) == (b in r))
     assert UNITS15 == [1, 2, 4, 7, 8, 11, 13, 14] and OPEN15 == [1, 4]
     assert [x for x in range(1, 15) if x*x % 15 == 4] == [2, 7, 8, 13] and [x for x in range(1, 15) if x*x % 15 == 1] == [1, 4, 11, 14]
+    assert {x: x*x % 15 for x in range(1, 15) if x not in UNITS15} == {3: 9, 5: 10, 6: 6, 9: 6, 10: 10, 12: 9}
     assert (7-2)*(7+2) == 45 == 3*15 and 2*7 == 14 and 14 not in OPEN15
     assert 4*4 % 13 == 3 and 2*2 == 4 and 8*8 % 13 == 12 == 3*4 and 4*10 % 13 == 1
     assert [TWICE[a] for a in OPEN] == [2, 6, 8, 5, 7, 11] and sorted(TWICE[a] for a in OPEN) == SHUT

@@ -41,6 +41,9 @@ if __name__ == '__main__':
     print([n for n in range(5, 31) if most(n)[0] >= 4])
     assert [n for n in range(5, 31) if most(n)[0] >= 4] == [8, 12, 15, 16, 20, 21, 24, 27, 28, 30]
     assert callers(1, 24) == [1, 5, 7, 11, 13, 17, 19, 23] and most(24) == (8, -1) and callers(4, 15) == [2, 7, 8, 13]
+    assert callers(9, 18) == [3, 9, 15] and most(18) == (3, -9) and callers(0, 9) == [0, 3, 6] and callers(1, 2) == [1]
+    assert [n for n in range(5, 31) if most(n)[0] == 8] == [24]
+    assert [(10+k) % 13 for k in range(1, 6)] == [11, 12, 0, 1, 2] and [len(v) for v in RIDDLE.values()] == [28, 28, 30]
     assert all(most(p)[0] == 2 for p in range(5, 31) if is_prime(p))
     assert {a: beans(a) for a in (2, 3, 4, 5)} == {2: [2, 4, 6, 8, 10, 12], 3: [3, 6, 9, 12, 2, 5], 4: [4, 8, 12, 3, 7, 11], 5: [5, 10, 2, 7, 12, 4]}
     for a in range(1, 13):

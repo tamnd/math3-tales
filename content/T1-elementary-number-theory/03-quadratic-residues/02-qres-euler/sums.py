@@ -38,6 +38,7 @@ if __name__ == '__main__':
         assert [y for y in range(p) if y*y % p == 1] == [1, p-1]
     assert [(e, y) for e, y, _ in CHAIN] == [(1, 5), (2, 25), (4, 19), (8, 58), (16, 31), (32, 52)] and [e for e, _, u in CHAIN if u] == [2, 16, 32]
     assert 25*25 == 625 == 6*101+19 and 19*19 == 361 == 3*101+58 and 58*58 == 3364 == 33*101+31 and 31*31 == 961 == 9*101+52
+    assert 50-32 == 18 and 18-16 == 2 and pow(2, 6, 13) == 12
     assert 52*31 == 1612 == 15*101+97 and 97*25 == 2425 == 24*101+1 and pow(5, 50, 101) == 1 and symbol(5, 101) == 1
     assert [x for x in range(101) if x*x % 101 == 5] == [45, 56] and 45*45 == 2025 == 20*101+5
     assert symbol(12, 13) == symbol(3, 13) == 1 and symbol(2, 13) == -1 and 3**6 == 729 == 56*13+1 and 4*4 == 13+3

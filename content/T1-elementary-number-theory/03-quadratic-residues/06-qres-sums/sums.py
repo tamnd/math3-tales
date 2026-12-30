@@ -41,6 +41,12 @@ COIN = [_r.random() < .5 for _ in range(100)]
 if __name__ == '__main__':
     print('coin', sum(COIN), pairs(COIN), longest(COIN))
     assert sum(ROW) == 50 and pairs(ROW) == 24 == (101-4-1)//4 and longest(ROW) == 7 and all(ROW[18:25]) and not ROW[17] and not ROW[25]
+    assert [i+1 for i in range(94) if all(ROW[i:i+7])] == [19, 76]
+    signs = [sign(a, 101) for a in range(102)]
+    assert [sum(signs[1:101]), sum(signs[1:100]), sum(signs[2:101]), sum(sign(a*(a+1), 101) for a in range(1, 100))] == [0, -1, -1, -1]
+    assert sum((1+signs[a])*(1+signs[a+1]) for a in range(1, 100)) == 99-1-1-1 == 96 == 4*24 and all(4*a*(a+1) == (2*a+1)**2-1 for a in range(101))
+    assert pairs([_r.random() < .5 for _ in range(100)]) == 39
+    assert len(str(isqrt(10**99*5))) == 50 and int(99.5*.152)+1 == 16 and round(log(10), 1) == 2.3
     small = [p for p in range(3, 1000) if is_prime(p)]
     assert all(pairs([sign(a, p) == 1 for a in range(1, p)]) == (p-4-sign(-1, p))//4 for p in small[:60])
     assert [x*x % 7 for x in range(7)] == [0, 1, 4, 2, 2, 4, 1]

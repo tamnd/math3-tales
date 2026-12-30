@@ -57,6 +57,7 @@ if __name__ == '__main__':
     assert 2*14 == 28 and 28*28 == 784 == 19*41+5 and 41-28 == 13 and 13*13 == 169 == 4*41+5
     assert 2**5 == 32 and SMALL == [1, 32, 40, 9] and pow(32, 4, 41) == 1 and opens(2, 41)
     assert rounds(5, 41, 3) == [(2, 9, 2), (35, 40, 1), (28, 1, 0)]
+    assert [squarings(v, 41) for v in (9, 40, 38, 38*38 % 41, 9*9 % 41)] == [2, 1, 3, 2, 1] and 9*9 == 81 == 41+40
     assert 2*38 == 76 == 41+35 and 35*35 % 41 == 5*40 % 41 == 36 and 35*9 == 315 == 7*41+28
     assert [z for z in range(1, 41) if not opens(z, 41)][:3] == [3, 6, 7] and sum(not opens(z, 41) for z in range(1, 41)) == 20
     assert all(not opens(2, p) for p in range(3, 999) if is_prime(p) and p % 8 in (3, 5)) and 41 % 8 == 1

@@ -35,6 +35,9 @@ if __name__ == '__main__':
         assert len(upper(p)) == h-p//4
     assert factorial(6) == 720 == 55*13+5 and 5*5 == 26-1
     assert prod(range(7, 13)) % 13 == 720 % 13
+    assert sorted(2*k % 13 for k in range(1, 13)) == list(range(1, 13)) and 2*7 % 13 == 1 and [k for k in range(4, 13, 4)] == [4, 8, 12]
+    assert all(len([k for k in range(1, p) if 4*k < p]) == (p-1)//2-len(upper(p)) for p in PRIMES)
+    assert 16901 % 5 == 1 == 16901 % 13
     assert upper(13) == [8, 10, 12] and [13-x for x in upper(13)] == [5, 3, 1]
     assert upper(3) == [2] and upper(5) == [4] and upper(7) == [4, 6] and upper(17) == [10, 12, 14, 16]
     assert upper(11) == [6, 8, 10] and upper(19) == [10, 12, 14, 16, 18]

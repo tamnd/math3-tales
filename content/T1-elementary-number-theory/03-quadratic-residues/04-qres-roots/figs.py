@@ -15,7 +15,7 @@ TEXT = {
                    'The dial of four numbers from an open gate', 'Two rounds of repair', 'The forty gates of the hall of 41', 'The steps of the tale'],
         'hall': 'the hall of 41', 'one': 'eleven make 1', 'whole': 'all twelve make 2', 'half': '2⁶ ≡ 18', 'start': 'end: 1', 'error': 'error factor 9', 'place': 'place',
         'need': '6 steps are missing', 'get': 'the caller gets 3: times 14', 'work': '2 · 14 = 28', 'gate2': 'from gate 2, which is open', 'miss': '1 step is missing, and it has no half',
-        'try': 'try', 'err': 'error', 'sq': 'squarings to 1', 'round': 'round', 'found': 'the caller', 'open': 'open', 'shut': 'shut',
+        'try': 'try', 'err': 'error factor', 'sq': 'squarings to 1', 'round': 'round', 'times': '', 'found': 'the caller', 'open': 'open', 'shut': 'shut',
         'road': [('One more than half', 'cut the power in two'), ('Error factor', 'a try that is wrong by 9'), ('The dial', 'a shut gate draws it'),
                  ('An even place', 'half of the way exists'), ('Rounds', 'one squaring less each time'), ('Luck', 'two tries on average')],
     },
@@ -24,8 +24,8 @@ TEXT = {
                    'Mặt đồng hồ bốn số từ một cổng mở', 'Hai lượt sửa', 'Bốn mươi cánh cổng của gian 41', 'Các bước của câu chuyện'],
         'hall': 'gian 41', 'one': 'mười một thừa số cho 1', 'whole': 'cả mười hai cho 2', 'half': '2⁶ ≡ 18', 'start': 'cuối: 1', 'error': 'thừa số sai lệch 9', 'place': 'vạch',
         'need': 'còn thiếu 6 bước', 'get': 'người gọi nhận 3 bước: nhân 14', 'work': '2 · 14 = 28', 'gate2': 'từ cổng 2, một cổng mở', 'miss': 'còn thiếu 1 bước, không chia đôi được',
-        'try': 'số thử', 'err': 'sai lệch', 'sq': 'số lần bình phương để về 1', 'round': 'lượt', 'found': 'người gọi', 'open': 'mở', 'shut': 'đóng',
-        'road': [('Nửa vòng thêm một', 'chia đôi lũy thừa'), ('Thừa số sai lệch', 'lần thử lệch 9'), ('Mặt đồng hồ', 'do một cổng đóng vẽ ra'),
+        'try': 'số thử', 'err': 'thừa số sai lệch', 'sq': 'còn phải bình phương', 'round': 'lượt', 'times': ' lần', 'found': 'người gọi', 'open': 'mở', 'shut': 'đóng',
+        'road': [('Nửa vòng thêm một', 'chia đôi lũy thừa'), ('Thừa số sai lệch', 'lần thử thừa ra số 9'), ('Mặt đồng hồ', 'do một cổng đóng vẽ ra'),
                  ('Vạch chẵn', 'có nửa quãng đường'), ('Các lượt sửa', 'mỗi lượt bớt một lần'), ('May mắn', 'trung bình hai lần chỉ')],
     },
 }
@@ -36,8 +36,6 @@ def morning(t):
     s.line(14, 266, 686, 266, INK, 2)
     s.text(104, 40, t['hall'], bold=True)
     gate(s, 54, 140, 5, True, 92, 124)
-    for i in range(7):
-        s.line(92+i*7, 262, 98+i*7+(i % 3)*4, 254-(i % 2)*5, '#c79a2b', 2)
     for x, k, n, c, old in ((222, .9, 28, '#cbb497', False), (318, 1.1, 13, '#e6e0d2', True), (410, .8, 2, '#8f8172', False)):
         s.add(goat(x, 266, k, 1, c, old))
         s.line(x+22*k, 266-40*k, x+22*k, 266-32*k, INK, 1.4)
@@ -104,19 +102,18 @@ def four(t):
 
 
 def repair(t):
-    s = Sheet(700, 230)
+    s = Sheet(700, 214)
     for i, (x, e, n) in enumerate(rounds(5, 41, 3)):
-        left = 20+i*236
-        s.rect(left, 30, 188, 166, SAND if i < 2 else PALE, INK, 1.5, 9)
-        s.text(left+94, 62, f"{t['try']} {x}" if i < 2 else f"{t['found']} {x}", BLUE if i == 2 else INK, bold=True, size=18)
-        s.text(left+94, 96, f"{t['err']} {e}", ORANGE if e > 1 else INK, bold=True)
-        s.text(left+94, 134, t['sq'], size=14)
-        s.text(left+94, 176, n, bold=True, size=28)
+        left = 14+i*250
+        s.rect(left, 30, 172, 166, SAND if i < 2 else PALE, INK, 1.5, 9)
+        s.text(left+86, 62, f"{t['try']} {x}" if i < 2 else f"{t['found']} {x}", BLUE if i == 2 else INK, bold=True, size=18)
+        s.text(left+86, 96, f"{t['err']} {e}", ORANGE if e > 1 else INK, bold=True)
+        s.text(left+86, 134, t['sq'], size=14)
+        s.text(left+86, 174, f"{n}{t['times']}", bold=True, size=24)
         if i < 2:
-            s.arrow(left+192, 112, left+232, 112, INK, 2.2)
-            s.text(left+212, 96, i+1, bold=True)
-    s.text(232, 220, f"{t['round']} 1", GREY, size=14)
-    s.text(468, 220, f"{t['round']} 2", GREY, size=14)
+            s.arrow(left+180, 122, left+242, 122, INK, 2.2)
+            s.text(left+211, 108, f'b = {(38, 9)[i]}', BLUE, bold=True, size=15)
+            s.text(left+211, 146, f"{t['round']} {i+1}", GREY, size=14)
     return s
 
 

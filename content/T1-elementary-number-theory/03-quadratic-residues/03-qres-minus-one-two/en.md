@@ -42,27 +42,27 @@ So we only ask whether half of the round is even. In the hall of 13 it is $6$, a
 
 The goats could have waited in the hall of 7 until the hill was worn away.
 
-For the open halls one can even name a caller. In the hall of 13 multiply all twelve numbers. Each number has a partner with which it makes $1$, except $1$ and $12$, which are their own partners. So the whole product is $1\cdot12\equiv-1$. Now write the upper half with a minus: $12$ is $-1$, $11$ is $-2$, and so on down to $7$, which is $-6$. The six minus signs cancel in pairs, and we have
+For the open halls one can even name a caller. In the hall of 13 multiply all twelve numbers. Each number has a partner with which it makes $1$: the twelve multiples of $2$ are all different modulo $13$, so one of them leaves $1$, and it is $2\cdot7=14$. The same goes for every other number. A number that is its own partner is a caller of gate 1, and gate 1 has only the callers $1$ and $12$. All the others stand in pairs. So the whole product is $1\cdot12\equiv-1$. Now write the upper half with a minus: $12$ is $-1$, $11$ is $-2$, and so on down to $7$, which is $-6$. The six minus signs cancel in pairs, and we have
 
 $$-1\equiv(1\cdot2\cdot3\cdot4\cdot5\cdot6)^2\pmod{13}.$$
 
-There is the caller: $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$, and this leaves $5$. If half of the round is odd, as in the hall of 7, one minus sign is left over, and the trick gives nothing. It has nothing to give, because there is no caller.
+There is the caller: $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$, and this leaves $5$. If half of the round is odd, as in the hall of 7, one minus sign is left over, and the trick finds no caller. It cannot find one, because there is none.
 
 ![Figure 3. The twelve numbers of the hall of 13 in two rows. Each number of the lower row is minus the one above it.](figs/03-en.svg)
 
 ## Primes that never run out
 
-The rule for the last gate has a use far away from goats. Do the primes that leave $1$ modulo $4$ ever come to an end? Take the ones that you know, for example $5$ and $13$, and make the number $N=(2\cdot5\cdot13)^2+1=16901$. Let $q$ be any prime that divides $N$. In the hall of $q$ the square of $130$ is $-1$, so the last gate opens, and so $q$ leaves $1$ modulo $4$. But $q$ is not $5$ and not $13$, for they leave $1$ when they divide $N$. So $q$ is a new one. With a longer list it works in the same way, and so there is no last prime of this kind.
+The rule for the last gate has a use far away from goats. Do the primes that leave $1$ modulo $4$ ever come to an end? Take the ones that you know, for example $5$ and $13$, and make the number $N=(2\cdot5\cdot13)^2+1=16901$. Let $q$ be any prime that divides $N$. In the hall of $q$ the square of $130$ is $-1$, so the last gate opens, and so $q$ leaves $1$ modulo $4$. But $q$ is not $5$ and not $13$, because $N$ leaves $1$ when it is divided by $5$ or by $13$. So $q$ is a new one. (Why is there a $2$ in the product? It makes $N$ odd. So $q$ is odd too, and the rule for the last gate holds for the hall of $q$.) With a longer list it works in the same way, and so there is no last prime of this kind.
 
 ## Gate 2, and a fold
 
-For gate 2 Oliver expected the same rule once more. He asked for the remainder by $4$ and looked at the list. The halls 3 and 7 both leave $3$. In the hall of 3 gate 2 is shut, and in the hall of 7 it opens. So the remainder by $4$ does not know enough.
+For gate 2 Oliver expected the same rule once more. He asked for the remainder by $4$ and looked at the list. The halls 3 and 7 both leave $3$. In the hall of 3 gate 2 is shut, and in the hall of 7 it opens. So for gate 2 the remainder by $4$ cannot decide.
 
 The test asks for $2^{(p-1)/2}$. In the hall of 13 that is $2^6$, and there is a way to find it without working it out. Take the lower half of the numbers, $1$ to $6$, and double each of them:
 
 $$2,\;4,\;6,\;8,\;10,\;12.$$
 
-Three of them have landed in the upper half. Now fold the paper in the middle, between $6$ and $7$, so that each number $x$ of the upper half lies on $13-x$. The number $8$ lies on $5$, $10$ on $3$ and $12$ on $1$. After the fold we have $2$, $4$, $6$, $5$, $3$, $1$. These are the numbers from $1$ to $6$ again, each of them once.
+Three of them have landed in the upper half. Now fold the paper in the middle, between $6$ and $7$, so that each number $x$ of the upper half lies on $13-x$. The number $8$ lies on $5$, $10$ on $3$ and $12$ on $1$. After the fold we have $2$, $4$, $6$, $5$, $3$, $1$. These are the numbers from $1$ to $6$ again, each of them once. Each number that changes its place is one fold, and here there are three.
 
 ![Figure 4. The doubles of 1 to 6 in the hall of 13. Three of them are above the fold, and folding brings them to the empty places 5, 3 and 1.](figs/04-en.svg)
 
@@ -70,15 +70,15 @@ A fold is a minus sign, for $13-x\equiv-x$. So let us multiply the six doubles i
 
 $$2^6\equiv(-1)^3=-1\pmod{13}.$$
 
-Gate 2 stays shut in the hall of 13. And we have multiplied nothing. We have only counted the folds.
+Gate 2 stays shut in the hall of 13. To find this for another hall, we need no multiplication at all. We only count the folds.
 
 This is **Gauss's lemma**, and it works for each gate $a$ in the hall of an odd prime $p$ that does not divide $a$. Take $a$ times the numbers of the lower half, and count how many remainders land in the upper half. If the count is even, gate $a$ opens, and if it is odd, the gate stays shut. Why does the fold always give each number of the lower half once? If two numbers $k$ and $m$ landed on the same place, then $ka\equiv ma$ or $ka\equiv-ma$. Divide by $a$: then $k$ and $m$ are equal, or they are mirror images. But two numbers of the lower half are never mirror images.
 
 ## Counting by eights
 
-For gate 2 the counting is short. The doubles are all the even numbers from $2$ to $p-1$, and there are $\frac{p-1}{2}$ of them. How many land in the lower half? As many as there are whole fours in $p$. In the hall of 13 there are $3$ of them, $2$, $4$ and $6$, and $6-3=3$ are folded.
+For gate 2 one counts fast. The doubles are all the even numbers from $2$ to $p-1$, and there are $\frac{p-1}{2}$ of them. How many land in the lower half? The double $2k$ is below the middle $\frac p2$ exactly when $4k$ is smaller than $p$. So we count the multiples of $4$ below $p$. In the hall of 13 these are $4$, $8$ and $12$, that is three, and three doubles stay, $2$, $4$ and $6$. The other $6-3=3$ are folded.
 
-Now let the hall grow by $8$. Then there are $4$ more even numbers, and $2$ of them stay in the lower half. So the number of folds grows by $2$. Whether it is even or odd does not change! The halls 3, 11 and 19 have $1$, $3$ and $5$ folds, and in all of them gate 2 is shut.
+Now let the hall grow by $8$. Then there are $4$ more even numbers. There are also $2$ more multiples of $4$, so $2$ more doubles stay in the lower half, and the other $2$ are folded. The number of folds grows by $2$. Whether it is even or odd does not change! The halls 3, 11 and 19 have $1$, $3$ and $5$ folds, and in all of them gate 2 is shut.
 
 ![Figure 5. The even numbers in the halls 3, 11 and 19. The full ones lie above the middle and are folded. Each time there are two more.](figs/05-en.svg)
 
@@ -97,7 +97,7 @@ So only the remainder by $8$ counts, and four small halls decide for all the oth
 
 And what about gate $p-2$, which is $-2$? Its sign is the product of the two signs that we know. They agree if $p$ leaves $1$ (both open) or $3$ (both shut) by $8$, and then the product is $1$. So $-2$ opens in these halls.
 
-All of this needs a prime. The number $21$ leaves $1$ by $4$, but in the hall of 21 nobody opens the last gate. And $15$ leaves $7$ by $8$, but in the hall of 15 nobody opens gate 2.
+All of this needs a prime, because the test with half of the round holds only for primes. The number $21$ leaves $1$ by $4$, but in the hall of 21 nobody opens the last gate. And $15$ leaves $7$ by $8$, but in the hall of 15 nobody opens gate 2.
 
 ## A factor without a search
 
@@ -126,8 +126,8 @@ Alice told the goats about the hall of 7. They thought it over for one more day.
 |
 | Leaves one, or leaves seven: it opens all right.
 | Leaves three, or leaves five: it will not.
-| So eight is for two, and the four, at first sight,
-| Will tell you if grass can be got.
+| Take eight for the two, and take four for a bite
+| Of grass on the green meadow plot.
 :::
 
 Gunnakarr is content for the moment. He can say in any hall if the last gate opens and if gate 2 opens. But in the hall of 23 gate 2 opens, and he stands there and does not know for whom. How does one get from an echo back to its caller?

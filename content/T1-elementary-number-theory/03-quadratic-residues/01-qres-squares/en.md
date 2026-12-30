@@ -27,11 +27,11 @@ Oliver had expected twelve callers at twelve gates, one for each, as one expects
 
 ![Figure 2. The twelve gates. Under each open gate stand its two callers. The gates 2, 5, 6, 7, 8 and 11 have none.](figs/02-en.svg)
 
-The numbers of the open gates have a name. If $p$ is an odd prime, a remainder other than $0$ that is left by some square is called a **quadratic residue** modulo $p$. (Residue is only a serious word for what is left over, and quadratic means that a square left it.) The remainders that no square leaves are the **quadratic nonresidues**. So modulo $13$ the residues are $1$, $3$, $4$, $9$, $10$ and $12$. The call $13$ has the echo $0$. There is no gate with the number $0$, and $0$ is neither the one nor the other.
+The numbers of the open gates have a name. If $p$ is an odd prime, a remainder other than $0$ that some square leaves when it is divided by $p$ is called a **quadratic residue** modulo $p$. (Modulo $p$ says that we divide by $p$ and look at the remainder only. Residue is only a serious word for what is left over, and quadratic means that a square left it.) The remainders that no square leaves are the **quadratic nonresidues**. So modulo $13$ the residues are $1$, $3$, $4$, $9$, $10$ and $12$. The call $13$ has the echo $0$. There is no gate with the number $0$, and $0$ is neither the one nor the other.
 
 ## Why two callers share a gate
 
-Take the callers $5$ and $8$. They belong together, because $8=13-5$. Now square $8$ in this form:
+Take the callers $5$ and $8$. (A caller is anybody who calls the number, child or goat.) They belong together, because $8=13-5$. Now square $8$ in this form:
 
 $$(13-5)^2=13\cdot13-2\cdot13\cdot5+5^2.$$
 
@@ -45,7 +45,7 @@ There is still a hole in this. Why can two different pairs not have the same ech
 
 $$8^2-5^2=(8-5)\cdot(8+5)=3\cdot13.$$
 
-Now take any two callers $x$ and $y$ with the same echo, $x$ the larger one. Then $13$ divides $(x-y)(x+y)$. And $13$ is a prime. A prime that divides a product divides one of the factors. It cannot divide $x-y$, which is a number from $1$ to $11$. So it divides $x+y$. This sum is less than $26$, and so it is exactly $13$. The other caller can only be the mirror image.
+Now take any two callers $x$ and $y$ with the same echo, $x$ the larger one. Then $13$ divides $(x-y)(x+y)$. And $13$ is a prime. A prime that divides a product divides one of the factors. (This is an old fact about primes. We borrow it here without a proof.) So $13$ divides $x-y$ or $x+y$. It cannot divide $x-y$, which is a number from $1$ to $11$. So it divides $x+y$. This sum is less than $26$, and so it is exactly $13$. The other caller can only be the mirror image.
 
 Two callers for each open gate, and never more: twelve callers open exactly six gates. We used nothing about $13$ except that it is an odd prime. In the hall of 7 three gates open, in the hall of 19 there are nine, and in every hall $p$ it is one half of the $p-1$ gates. To find them, it is enough to call the first half of the numbers.
 
@@ -57,7 +57,7 @@ Two callers for each open gate, and never more: twelve callers open exactly six 
 | For oil on the hinge of the gate number two,
 | For oil on the hinge of the five,
 | For pushing and pulling (it would not go through),
-| For being still barely alive,
+| For getting home barely alive,
 |
 | For six silent gates and a night in the cold:
 | Nine crowns, and the oil can is dry.
@@ -71,34 +71,34 @@ What if the size of the hall is no prime? A little higher on the hill is the hal
 
 Try the argument on $7$ and $2$. The product is $(7-2)(7+2)=5\cdot9=45$, and $15$ divides it. But $15$ divides neither the $5$ nor the $9$. It takes a $5$ out of one factor and a $3$ out of the other. A prime cannot do that, because it does not come in pieces.
 
-| Hall | Callers without a common divisor with the size | Gates that they open | Callers for each of these gates |
+| Hall | Callers that share no divisor with the size except 1 | Gates that they open | Callers for each of these gates |
 |---|---|---|---|
 | 13 | 1 to 12 | 1, 3, 4, 9, 10, 12 | 2 |
 | 15 | 1, 2, 4, 7, 8, 11, 13, 14 | 1, 4 | 4 |
 
-In the hall of 15 these eight callers open only two of the eight gates with their own numbers. That is a quarter and not a half.
+In the hall of 15 these eight callers open only two of the eight gates with their own numbers. That is a quarter and not a half. The other six callers, $3$, $5$, $6$, $9$, $10$ and $12$, share a $3$ or a $5$ with the size. They open the gates 6, 9 and 10, two callers for each, and we leave them aside.
 
-![Figure 5. Eight callers in the hall of 15. Four go to gate 1 and four to gate 4, and the gates 2, 7, 8, 11, 13 and 14 get nobody.](figs/05-en.svg)
+![Figure 5. Eight callers in the hall of 15. Four go to gate 1 and four to gate 4, and the gates 2, 7, 8, 11, 13 and 14 get nobody. The gates that share a divisor with 15 are not in the picture.](figs/05-en.svg)
 
 ## What happens when gates are multiplied
 
 Back in the hall of 13, Oliver wanted to know if a gate can tell something about another one. Gate 3 opens and gate 4 opens. What about gate $3\cdot4=12$? The caller of $3$ is $4$, and the caller of $4$ is $2$. Then $4\cdot2=8$ is a caller of $12$. So **open times open is open**: multiply the callers.
 
-Gate 3 opens and gate 2 does not. What about gate 6? If somebody could open it, one could divide his number by $4$, the caller of $3$, and would have a caller for gate 2. (Modulo $13$ one can divide by $4$, because $4\cdot10=40$ leaves $1$: to divide by $4$, multiply by $10$.) But gate 2 has no caller. So **open times shut is shut**.
+Gate 3 opens and gate 2 does not. What about gate 6? For this we must be able to divide. Modulo $13$ one can divide by $4$, because $4\cdot10=40$ leaves $1$: to divide by $4$, multiply by $10$. Now suppose that somebody could open gate 6. Divide his number by $4$, the caller of $3$. Then the echo $6$ is divided by the echo $3$, and $2$ comes out. We would have a caller for gate 2. But gate 2 has no caller. So **open times shut is shut**.
 
-And shut times shut? Oliver was sure that two bad things make a very bad one. Let us multiply all twelve numbers by $2$, a shut one. No two results are the same, because one can divide by $2$ again. So the twelve numbers only change places. The six open ones go to six shut places, by the last rule, and with that all shut places are taken. For the six shut numbers only the open places are left over.
+And shut times shut? Oliver was sure that two bad things make a very bad one. Let us multiply all twelve numbers by $2$, a shut one. (Every other shut one would do as well.) No two results are the same, because one can divide by $2$ again. So the twelve numbers only change places. Open times shut is shut, so the six open ones land on six shut places. There are only six shut places, and now all of them are taken. For the six shut numbers only the open places are left over.
 
 ![Figure 6. All numbers of the hall of 13 are doubled. The open ones fill all the shut places, and so the shut ones must go to the open places.](figs/06-en.svg)
 
 So **shut times shut is open**, for example $2\cdot5=10$, and $10$ is the echo of $6$. This rule lives on the word "half". In the hall of 15 the open numbers are too few to fill the shut places, and there $2$, $7$ and $2\cdot7=14$ are all shut.
 
-Now double again and again, from $1$ on: $1$, $2$, $4$, $8$, $3$, $6$, $12$, $11$, $9$, $5$, $10$, $7$, and with the next step you are back at $1$. This round visits all twelve numbers. A number that can do this is called a **primitive root**, and every prime has one. Each step is a multiplication by a shut number, and so the gates are open, shut, open, shut, all the way around. The gates that open are the even steps.
+Now double again and again, from $1$ on: $1$, $2$, $4$, $8$, $3$, $6$, $12$, $11$, $9$, $5$, $10$, $7$, and with the next step you are back at $1$. This round visits all twelve numbers. A number that can do this is called a **primitive root**, and every prime has one. (The reason is longer, and we only borrow the fact.) Each step is a multiplication by a shut number, and so the gates are open, shut, open, shut, all the way around. The gates that open are the even steps.
 
 ![Figure 7. The round of the powers of 2 modulo 13. The even steps are the open gates.](figs/07-en.svg)
 
 ## What is it good for?
 
-Gunnakarr sometimes puts his goats in a square, as many in each row as there are rows. He wondered if such a flock could walk through a passage in rows of thirteen and have five goats left over at the end. One can try $9$ goats, then $16$, then $25$, and one can get old over it. But the number $5$ belongs to a shut gate. No square leaves the remainder $5$, however large it is. In signs, the equation $x^2-13y=5$ has no answer in whole numbers. The six open numbers settle a question about endlessly many flocks.
+Gunnakarr sometimes puts his goats in a square, as many in each row as there are rows. He wondered if such a flock could walk through a passage in rows of thirteen and have five goats left over at the end. One can try $9$ goats, then $16$, then $25$, and one can get old over it. But the number $5$ belongs to a shut gate. No square leaves the remainder $5$, however large it is. In signs, with $x$ goats in each row of the square and $y$ full rows of thirteen, the equation $x^2-13y=5$ has no answer in whole numbers. The six open numbers settle a question about endlessly many flocks.
 
 ## The road so far
 
@@ -114,7 +114,7 @@ Gunnakarr sometimes puts his goats in a square, as many in each row as there are
 |
 | The prime that divides what two factors have made
 | Must live in the one or the other.
-| So no one can come, whatever is paid,
+| So nobody comes, neither goat, man nor maid,
 | But five and his mirror-made brother.
 |
 | Six pairs for six gates, and the others stay tight

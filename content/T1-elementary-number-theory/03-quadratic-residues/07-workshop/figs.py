@@ -15,14 +15,14 @@ TEXT = {
                    'Three rows of full and empty fields', 'Two hills with fog between them'],
         'beans': 'beans', 'call': 'goat 5 calls', 'square': '5 · 5 = 25, and 25 leaves 12', 'opens': 'gate 12 opens', 'who': 'callers: 5 and 8', 'open': 'open', 'shut': 'shut',
         'fold': 'the fold', 'half': 'lower half', 'upper': 'beyond the fold: 3 beans', 'row': 'Row',
-        'left': 'Is 5 a square for 41?', 'right': 'Is 41 a square for 5?', 'fog': 'fog',
+        'left': 'Is gate 5 open in the hall of 41?', 'right': 'Is gate 41 open in the hall of 5?', 'fog': 'fog',
     },
     'vi': {
         'titles': ['Alice cầm chìa khóa và túi đậu ở cửa hang', 'Gian 13 khi dê số 5 gọi', 'Sáu hạt đậu trên băng giấy cho cổng 5',
                    'Ba hàng ô đậm và ô trống', 'Hai ngọn đồi với sương mù ở giữa'],
-        'beans': 'đậu', 'call': 'dê số 5 gọi', 'square': '5 · 5 = 25, và 25 có số dư 12', 'opens': 'cổng 12 mở', 'who': 'người gọi: 5 và 8', 'open': 'mở', 'shut': 'đóng',
+        'beans': 'đậu', 'call': 'dê số 5 gọi', 'square': '5 · 5 = 25, và 25 chia 13 dư 12', 'opens': 'cổng 12 mở', 'who': 'người gọi: 5 và 8', 'open': 'mở', 'shut': 'đóng',
         'fold': 'nếp gấp', 'half': 'nửa dưới', 'upper': 'bên kia nếp gấp: 3 hạt', 'row': 'Hàng',
-        'left': '5 có là bình phương đối với 41?', 'right': '41 có là bình phương đối với 5?', 'fog': 'sương mù',
+        'left': 'Cổng 5 có mở trong gian 41 không?', 'right': 'Cổng 41 có mở trong gian 5 không?', 'fog': 'sương mù',
     },
 }
 

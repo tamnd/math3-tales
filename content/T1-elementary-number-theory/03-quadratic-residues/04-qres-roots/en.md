@@ -19,7 +19,7 @@ Oliver took a notebook, for he had read about detectives. He wanted to ask all t
 | "It wasn't me," said number one,
 | "I opened one, and I was done."
 | "It wasn't me," said number two,
-| "I opened four, as twos will do."
+| "My gate was four, the whole night through."
 |
 | "Not I," said three, "I rang for nine."
 | Said four, "Sixteen, that gate was mine."
@@ -33,74 +33,84 @@ Start with the older case, the hall of 23 and the echo $2$. We know from the tes
 
 $$2^{12}\equiv2\pmod{23}.$$
 
-And $12$ is an even number. So $2^{12}$ is the square of $2^6$, and this $2^6$ is a caller. It is $64=2\cdot23+18$. The caller was $18$, or its mirror image $5$. Check it: $18^2=324=14\cdot23+2$.
+And $12$ is an even number. So $2^{12}$ is the square of $2^6$, and this $2^6$ is a caller. It is $64=2\cdot23+18$. The caller was $18$, or its mirror image $5$. Check it: $18^2=324=14\cdot23+2$. Both goats said that they had been asleep.
 
 ![Figure 2. Twelve factors 2 in the hall of 23. Eleven of them make 1, so all twelve make 2. Two equal halves make a square.](figs/02-en.svg)
 
-This is the whole trick. The open gate is worth $a\cdot1$, and we write the $1$ as a high power of $a$, so that the number of factors becomes even. It works in the hall $p$ if one more than half of the round, $\frac{p-1}{2}+1=\frac{p+1}{2}$, can be cut in two. These are the halls that leave $3$ by $4$, and there the caller is $a^{(p+1)/4}$.
+This is the whole trick. An open gate has the number $a$, and $a$ is $a\cdot1$. In the hall this $1$ is a power of $a$, and with it the number of factors becomes even. It works in the hall $p$ if one more than half of the round, $\frac{p-1}{2}+1=\frac{p+1}{2}$, can be cut in two. These are the halls that leave $3$ by $4$, and there the caller is $a^{(p+1)/4}$.
 
 The trick does not notice if the gate is shut. Take $5$ in the hall of 23. The power $5^6$ is $8$, and $8^2=64$ leaves $18$, which is $-5$ and not $5$. So always square the answer and look.
 
 ## A try that is wrong by nine
 
-Now the hall of 41 and the echo $5$. Half of the round is $20$, and one more is $21$. This cannot be cut in two. Oliver put the pencil down, but one can use a shorter piece of the round. Take the $40$ steps of the whole round and halve them as often as it goes: $40$, $20$, $10$, $5$. Five is odd, and one more is $6$. So let us try the half of $6$ and call $x=5^3$.
+Now the hall of 41 and the echo $5$. Half of the round is $20$, and one more is $21$. This cannot be cut in two. Oliver put the pencil down, but perhaps a shorter piece of the round will do. Halve the $40$ steps of the whole round as often as it goes: $40$, $20$, $10$, $5$. We stop at $5$, because $5$ is odd. And one more than an odd number is even, so six factors can be cut into two equal halves. Let us act as if $5^5$ were $1$, and take $x=5^3$. Then
+
+$$x^2=5^6=5\cdot5^5.$$
+
+If $5^5$ were $1$, then $x^2$ would be $5$, and $x$ would be a caller. But $5^5=3125=76\cdot41+9$ leaves $9$. So this is what we have:
 
 $$x=5^3=125\equiv2,\qquad x^2=4\equiv5\cdot9\pmod{41}.$$
 
-We wanted $x^2\equiv5$ and got $5\cdot9$. Oliver wanted to rub it out. But a wrong try is worth keeping if one knows by how much it is wrong. It is wrong by the factor $9$, and we even know where the $9$ comes from: it is $5^5$, the piece of the round that we took for $1$. We call it the **error factor**. If we find a number $u$ with $u^2\cdot9\equiv1$, then $x\cdot u$ is the caller.
+We wanted $x^2\equiv5$ and got $5\cdot9$. Oliver wanted to rub it out. But a wrong try is worth keeping if one knows by how much it is wrong. This one is wrong by the factor $9$, and the $9$ is the power $5^5$ that we took for $1$. We call it the **error factor**. If we find a number $u$ with $9\cdot u^2\equiv1$, then $x\cdot u$ is a caller, because its square is $5\cdot9\cdot u^2\equiv5$.
 
 | Try | Its square | Error factor |
 |---|---|---|
 | 2 | 4 | 9 |
 | 2 · u | 4 · u · u | 9 · u · u, and this should be 1 |
 
-Have we only changed one riddle for another? No, for $9$ is not any number. Square it: $81\equiv-1$. Square again: $1$. It is back at $1$ after a few squarings, because $9^4=5^{20}\equiv1$. Numbers that do this are rare. There are only eight numbers in this hall whose eighth power is $1$, because an equation of degree $8$ has at most $8$ solutions modulo a prime.
+Have we only changed one riddle for another? No, for $9$ is not any number. Square it: $81\equiv-1$. Square again: $1$. It is back at $1$ after a few squarings, because $9^4=5^{20}\equiv1$. Numbers that do this are rare. After three squarings a number has become its eighth power, and an equation of degree $8$ has at most $8$ solutions modulo a prime. So in this hall there are at most eight numbers whose eighth power is $1$, and $9$ is one of them.
 
 ## The gate that never opens helps
 
-To see these eight numbers in order, we need a gate that is shut. Gate 3 is shut in the hall of 41. Raise $3$ to the same power as before, $3^5=243\equiv38$, and let $38$ walk:
+To see these numbers in order, we need a gate that is shut. Gate 3 is shut in the hall of 41. Raise $3$ to the same power as before, $3^5=243\equiv38$, and let $38$ walk:
 
 | Step | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
 | Power of 38 | 1 | 38 | 9 | 14 | 40 | 3 | 32 | 27 | 1 |
 
-After $8$ steps it is back, and not earlier. The reason is that gate 3 is shut. Halfway, after $4$ steps, stands $38^4=3^{20}$, and this is $-1$, because the test gives $-1$ for a shut gate. So the walk makes a dial with eight different places, and there are no other numbers of this kind. The error factor must be on it. There it is, on place $2$.
+After $8$ steps it is back at $1$. It is not back earlier, and the reason is that gate 3 is shut. Halfway, after $4$ steps, stands $38^4=3^{20}$, and this is $-1$, because the test gives $-1$ for a shut gate. Suppose that the walk were back at $1$ after fewer than $8$ steps. Then it would go in equal small rounds, and $8$ steps would be a whole number of them. A small round would have $1$, $2$ or $4$ steps, and in each case the walk would stand at $1$ after $4$ steps. But it stands at $-1$ there.
+
+So the walk makes a dial with exactly eight different places. At most eight numbers have the eighth power $1$, and here are eight of them. There are no others, and so the error factor must be on the dial. There it is, on place $2$.
 
 ![Figure 3. The dial of eight. The error factor 9 stands at place 2. It needs 6 more steps to come to 1, and the caller gets half of them.](figs/03-en.svg)
 
-From place $2$ to the end there are $6$ steps. If the caller is multiplied by $3$ steps, that is by $38^3\equiv14$, his square is multiplied by $6$ steps. And this is what we need:
+From place $2$ to the end there are $6$ steps. Let the try go half of them, $3$ steps. That means: multiply it by $38^3\equiv14$. Then its square goes $6$ steps, and the error factor comes to $1$. The new try is a caller:
 
 $$2\cdot14=28,\qquad28^2=784=19\cdot41+5.$$
 
 The two suspects are $28$ and $41-28=13$. Goat 28 had slept in the village that night. Goat 13, the oldest of all, had a piece of straw in her beard.
 
-What would we have done if the error factor stood on an odd place? Nothing could be cut in half then. But this cannot happen. At place $k$ stands $38^k$, and its fourth power is $(-1)^k$. For the error factor the fourth power is $5^{20}\equiv1$, because gate 5 is open. So $k$ is even. The open gate gives the even place, and the shut gate gives the dial.
+What would we have done if the error factor stood on an odd place? Nothing could be cut in half then. But this cannot happen. At place $k$ stands $38^k$, and its fourth power is $(38^4)^k=(-1)^k$. For the error factor the fourth power is $5^{20}\equiv1$, because gate 5 is open. So $k$ is even. The open gate gives the even place, and the shut gate gives the dial.
 
-With an open gate the dial does not work. Gate 2 is open here, and $2^5=32$ walks $32$, $40$, $9$, $1$. That is a dial with only four places, and on it $9$ stands at place $3$. There is no half of the one step that is missing.
+With an open gate the dial is too small. The test gives $1$ for an open gate, and so its walk is back at $1$ after $4$ steps at the latest. Gate 2 is open here, and $2^5=32$ walks $32$, $40$, $9$, $1$. On this dial $9$ stands at place $3$. One step is missing, and one step cannot be cut in half.
 
 ![Figure 4. The walk of 32 has only four places. The error factor stands at place 3, and the one missing step has no half.](figs/04-en.svg)
 
 ## When the dial is too large to look at
 
-Eight places can be written down. But if $p-1$ can be halved a hundred times, the dial has more places than there are grains of sand on a beach. Then one does not search for the place. One makes the error smaller, step by step.
+Eight places can be written down. But if $p-1$ can be halved a hundred times, the dial has more places than there are grains of sand on a beach. Then one does not search for the place. One repairs the try in rounds, and each round brings the error factor nearer to $1$.
 
-Count how many squarings bring the error factor to $1$. For $9$ it is two: $9$, $-1$, $1$. Now choose a number $b$ from the walk of the shut gate, so that $b^2$ needs exactly two squarings as well. One gets such a number by squaring $38$ often enough. Here it is $b=38$ itself, for $b^2\equiv9$. Both numbers are at $-1$ after one squaring. So their product is at $(-1)\cdot(-1)=1$ after one squaring. The new error factor needs one squaring less, or even fewer. Do this again until it needs none.
+Count how many squarings bring the error factor to $1$. For $9$ it is two: first $-1$, then $1$. The last number before the $1$ is always $-1$, because gate 1 has only the callers $1$ and $-1$.
+
+Now we look for a helper on the walk of the shut gate. We want a number $b$ whose square $b^2$ also needs exactly two squarings. The number $38$ needs three, for it goes to $9$, to $-1$ and to $1$. So we take $b=38$, and $b^2\equiv9$ needs two. The new try is $x\cdot b$. Its square is $x^2\cdot b^2$, and so the new error factor is the old one times $b^2$.
+
+Why is the new error factor better? Square it once. The old error factor goes to $-1$, and $b^2$ goes to $-1$ as well. The product goes to $(-1)\cdot(-1)=1$. So the new error factor needs one squaring at most, and the old one needed two. Then we do the same again, with a new $b$. Now $b^2$ must need one squaring, so $b$ must need two, and $38^2\equiv9$ is such a number. We stop when the error factor is $1$.
 
 | Round | Take $b$ | Try $x$ | Error factor | Squarings to 1 |
 |---|---|---|---|---|
 | start | | 2 | 9 | 2 |
-| 1 | 38 | 2 · 38 ≡ 35 | 9 · 9 ≡ 40 | 1 |
-| 2 | 9 | 35 · 9 ≡ 28 | 40 · 40 ≡ 1 | 0 |
+| 1 | 38, and b · b ≡ 9 | 2 · 38 ≡ 35 | 9 · 9 ≡ 40 | 1 |
+| 2 | 9, and b · b ≡ 40 | 35 · 9 ≡ 28 | 40 · 40 ≡ 1 | 0 |
 
-![Figure 5. The two rounds. Each one takes at least one squaring away from the error, and at 0 the caller is found.](figs/05-en.svg)
+![Figure 5. The two rounds. Each one multiplies the try by b and the error factor by b · b. It takes at least one squaring away from the error, and at 0 the caller is found.](figs/05-en.svg)
 
-This is the **Tonelli-Shanks algorithm**. If $p-1$ can be halved $s$ times, then $s-1$ rounds are enough, because the error factor of an open gate starts with at most $s-1$ squarings. For a prime with hundreds of digits a computer needs a moment.
+This is the **Tonelli-Shanks algorithm**. If $p-1$ can be halved $s$ times, then $s-1$ rounds are enough. The error factor is $a^q$, and $q$ is the odd part of $p-1$. After $s-1$ squarings it has become $a$ to half of the round, and for an open gate this is $1$. So it needs at most $s-1$ squarings at the start, and each round saves at least one. In the hall of 41, $s$ is $3$, and there were two rounds. For a prime with hundreds of digits a computer needs a moment.
 
 ## A little luck
 
 One thing is still missing. Who tells us a shut gate? By the last tale, gate 2 is shut if $p$ leaves $3$ or $5$ by $8$. But $41$ leaves $1$, and gate 2 is open.
 
-Oliver closed his eyes and pointed at a gate. That is the whole method, and it is a good one. Half of all gates are shut, and the test of the second tale says in a moment which kind it is. On average one needs two tries. To miss twenty times in a row happens about once in a million.
+Oliver closed his eyes and pointed at a gate. He meant it as a joke, but this is the method. Half of all gates are shut, and the test of the second tale says in a moment which kind it is. On average one needs two tries. It is like a coin: a hundred throws show heads about fifty times, and that is one time in two throws. To miss twenty times in a row happens about once in a million.
 
 ![Figure 6. The forty gates of the hall of 41. Half of them are shut, so a finger on any place finds a shut gate every second time on average.](figs/06-en.svg)
 
@@ -116,12 +126,12 @@ It is a strange place for luck. The question has nothing to do with chance, and 
 | A try that is wrong is a try you should keep,
 | It's out by a factor of nine.
 | A gate that stays shut, where a goat cannot sleep,
-| Will draw you a dial so fine.
+| Will help you to put it in line.
 |
-| The nine has an even place there, it is two,
+| The shut gate's own dial has the nine at place two,
 | And six more will bring it to one.
-| So three for the caller is all you must do,
-| And square it, and look: it is done.
+| The caller goes three, which is half, and you're through:
+| Now square it, and look: it is done.
 |
 | And if the great dial's too large to be seen,
 | Take some of the trouble away,
