@@ -1,67 +1,56 @@
-"""Check the numbers of tale 9.6: the bridge in the wind, the buckets, the table, the puzzles and the play."""
+"""The numbers of A1 9.6: a street after a brass band, a door with a damper, and two sums that must come to rest."""
+from cmath import exp as cexp
 from cmath import sqrt as csqrt
-from math import e, exp, isclose, log, pi, sqrt
+from math import cos, e, exp, hypot, log, sin, sqrt
 
-WIND, BUCKET = 1.1, 0.9          # what one swing of four seconds makes of the last one
-SLOW, FAST = 4, 3                # seconds for one swing, before and after the ropes are pulled tight
-
-
-def grow(buckets=0, wind=WIND):
-    """The number a, so that the swing changes like e^(at)."""
-    return (log(wind) + buckets * log(BUCKET)) / SLOW
+LAMP, RIPPLE, POT, RUMOUR = complex(-.1, 2), -.5, 0, log(1.2)
+DAMP = (0, .4, 2, 5)
+CLOSED = {.4: 14, 2: 5, 5: 15}  # from this second on the gap is less than 1/20
+TEA, STEP = -.3, 10
+SIGN = ((-1, 20), (0, -1))
 
 
-def roots(m):
-    (p, q), (r, s) = m
-    tr, det = p + s, p * s - q * r
-    d = csqrt(tr * tr - 4 * det)
-    return sorted([(tr + d) / 2, (tr - d) / 2], key=lambda z: z.real)
+def eigen(tr, det):
+    r = csqrt(tr * tr / 4 - det)
+    return tr / 2 + r, tr / 2 - r
 
 
-# the wind alone: 10, 11, 12.1, and more than a metre at the twenty-fifth swing
-assert [round(10 * WIND**n, 1) for n in range(3)] == [10, 11, 12.1]
-assert 10 * WIND**24 < 100 < 10 * WIND**25 and 25 * SLOW == 100
-# the tight ropes: a smaller step in each swing, but the same after a minute
-tight = exp(grow() * FAST)
-assert [round(10 * tight**n, 1) for n in range(3)] == [10, 10.7, 11.5]
-assert 60 // SLOW == 15 and 60 // FAST == 20
-assert round(10 * WIND**15) == round(10 * tight**20) == 42
-# the buckets
-assert isclose(10 * WIND * BUCKET, 9.9) and round(10 * (WIND * BUCKET)**2, 1) == 9.8
-three = WIND * BUCKET**3
-assert [round(10 * three**n, 1) for n in range(4)] == [10, 8, 6.4, 5.2]
-assert round(three, 1) == 0.8 and 10 * three**15 < 0.5
-# after a quarter of an hour with one bucket the swing is still more than a centimetre
-assert 10 * (WIND * BUCKET)**(15 * 15) > 1
-# from sixty-one buckets on there is no swing at all: c * c > 4k
-k = (2 * pi / SLOW)**2 + grow()**2
-assert next(n for n in range(100) if -2 * grow(n) > 2 * sqrt(k)) == 61
+def door(c, t):
+    """The place of the door from 1 and at rest: x'' + c x' + x = 0."""
+    if c == 2:
+        return (1 + t) * exp(-t)
+    p, q = eigen(-c, 1)
+    return ((p * cexp(q * t) - q * cexp(p * t)) / (p - q)).real
 
-# the matrix of the bridge: trace -c, determinant k, real part -c/2
-for n in (0, 1, 3):
-    c = -2 * grow(n)
-    z = roots(((0, 1), (-k, -c)))[0]
-    assert isclose(z.real, grow(n), abs_tol=1e-9) and abs(z.imag) > 1
-assert all(abs(z.imag) < 1e-9 and z.real < 0 for z in roots(((0, 1), (-k, 2 * grow(70)))))
 
-# the clock of the last morning: 11.00 and 41 minutes, and 19 minutes are left
-assert 41 + 19 == 60
+def euler(k, h=STEP, start=(80, 20)):
+    """The two vessels after k steps of h minutes on Oliver's paper."""
+    out = [start]
+    for _ in range(k):
+        a, b = out[-1]
+        move = .15 * h * (a - b)
+        out.append((a - move, b + move))
+    return out
 
-# puzzle 1: a wind of a fifth
-assert 1.2 * 0.9 > 1 and round(1.2 * 0.9 * 0.9, 3) == 0.972
-# puzzle 3: the same four numbers as a speed and as a stroke
-assert [z.real for z in roots(((-2, 1), (1, -2)))] == [-3, -1]
-x = (1, 0)
-seen = []
-for _ in range(3):
-    x = (-2 * x[0] + x[1], x[0] - 2 * x[1])
-    seen.append(x)
-assert seen == [(-2, 1), (5, -4), (-14, 13)]
-# puzzle 4: stable, and still large on the way
-assert round(20 / e, 1) == 7.4 and 20 * 10 * exp(-10) < 0.01
-assert max(range(1, 100), key=lambda t: 20 * t / 10 * exp(-t / 10)) == 10
 
-# the play: the smallest number of buckets that brings 10 cm under 1 cm in a minute
-need = {w: next(n for n in range(9) if 10 * (w * BUCKET**n)**15 <= 1) for w in (1.05, 1.1, 1.2)}
-assert need == {1.05: 2, 1.1: 3, 1.2: 4}, need
-print('fine')
+def awning(t):
+    """The awning and the bell from (0, 1): the large one goes up first."""
+    return 20 * t * exp(-t), exp(-t)
+
+
+if __name__ == '__main__':
+    assert round(RUMOUR, 2) == .18 and [round(10 * 1.2 ** k) for k in (1, 3, 12, 24)] == [12, 17, 89, 795]
+    assert round(abs(cexp(LAMP * 30)), 2) == .05 and round(exp(RIPPLE * 6), 2) == .05
+    for c in DAMP:
+        h = 1e-4
+        x, y, z = (door(c, 1 + k * h) for k in (-1, 0, 1))
+        assert abs((z - 2 * y + x) / h ** 2 + c * (z - x) / (2 * h) + y) < 1e-5
+    for c, sec in CLOSED.items():
+        assert all(abs(door(c, k / 20)) < .05 for k in range(20 * sec, 1200)) and any(abs(door(c, k / 20)) > .05 for k in range(20 * sec - 20, 20 * sec))
+    assert [round(v.imag, 2) for v in eigen(-.4, 1)] == [.98, -.98] and [round(v.real, 2) for v in eigen(-5, 1)] == [-.21, -4.79]
+    assert [tuple(round(v) for v in p) for p in euler(3)] == [(80, 20), (-10, 110), (170, -70), (-190, 290)]
+    assert 1 + STEP * TEA == -2 and round(2 / .3, 2) == 6.67 and 1 + 2 * TEA == .4
+    assert [tuple(round(v, 1) for v in p) for p in euler(3, 2)] == [(80, 20), (62, 38), (54.8, 45.2), (51.9, 48.1)]
+    assert round(awning(1)[0], 1) == 7.4 == round(20 / e, 1) and awning(8)[0] < .06
+    assert abs(abs(cexp(2 * LAMP)) - exp(-.2)) < 1e-12 and hypot(.6, .8) == 1
+    assert round(sqrt(.5 ** 2 + (sqrt(3) / 2) ** 2), 9) == 1 and cos(0) + sin(0) == 1
