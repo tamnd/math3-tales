@@ -114,14 +114,17 @@ end
 
 -- A table that is too wide for the page gets columns with a width, so that the text in it breaks into lines. All other
 -- tables get their natural width, also those with a long line in the source, to which pandoc gives equal columns.
--- LINE is the number of letters of the small type that fit into one line, and GAP is the space between two columns.
-local LINE, GAP = 70, 2.9
+-- LINE is the number of letters of the small type that fit into one line, GAP is the space between two columns, and
+-- BOLD is the width of a letter in the head row, which has bold type.
+local LINE, GAP, BOLD = 68, 2.7, 1.13
 
--- The length of a cell and of its longest word, in letters. A command of a formula counts as one letter.
+-- The length of a cell and of its longest word, in letters. A command of a formula counts as one letter, and a sign
+-- with space around it, such as "=" or "+", counts as two.
 local function size(cell)
   local text = pandoc.utils.stringify(pandoc.Div(cell.contents):walk({
     Math = function(math)
       local short = math.text:gsub('\\[a-z]*frac', ''):gsub('\\math%a+', ''):gsub('\\%a+', 'x'):gsub('[{}^_ \\]', '')
+      short = short:gsub('.[=+<>-]', '%0x')
       return pandoc.Str(short)
     end,
   }))
@@ -134,17 +137,17 @@ local function widths(tbl)
   local n = #tbl.colspecs
   local width, word = {}, {}
   for i = 1, n do width[i], word[i] = 1, 1 end
-  local function measure(rows)
+  local function measure(rows, letter)
     for _, row in ipairs(rows) do
       for i, cell in ipairs(row.cells) do
         if cell.col_span ~= 1 then return end
         local all, longest = size(cell)
-        width[i], word[i] = math.max(width[i], all), math.max(word[i], longest)
+        width[i], word[i] = math.max(width[i], all * letter), math.max(word[i], longest * letter)
       end
     end
   end
-  measure(tbl.head.rows)
-  for _, body in ipairs(tbl.bodies) do measure(body.body) end
+  measure(tbl.head.rows, BOLD)
+  for _, body in ipairs(tbl.bodies) do measure(body.body, 1) end
   local room, total = LINE - GAP * (n - 1), 0
   for i = 1, n do total = total + width[i] end
   if total <= room then
