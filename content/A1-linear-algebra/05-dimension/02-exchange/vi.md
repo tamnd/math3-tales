@@ -141,7 +141,7 @@ Vậy lẽ ra Oliver có thể đưa cho bà khách chìa đông hoặc chìa b�
 | Chìa sau chỉ ghép từ ngần ấy thôi.
 :::
 
-Tối ấy bác Edmund lau tấm bảng, trên đó không móc nào trống, cũng không chiếc chìa nào thừa. Có một ông khách ở xa vừa gửi thư đặt đúng một bộ như thế, đóng vào hộp, và muốn được chắc chắn là bộ chìa đầy đủ. Làm sao biết trong hộp không thiếu chiếc nào mà cũng không thừa chiếc nào?
+Tối ấy bác Edmund lau tấm bảng, trên đó không móc nào trống, cũng không chiếc chìa nào thừa. Có một vị khách ở xa vừa gửi thư đặt đúng một bộ như thế, đóng vào hộp, và muốn được chắc chắn là bộ chìa đầy đủ. Làm sao biết trong hộp không thiếu chiếc nào mà cũng không thừa chiếc nào?
 
 ## Bí mật toán học
 

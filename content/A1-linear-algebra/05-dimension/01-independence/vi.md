@@ -139,9 +139,9 @@ Bây giờ thì trả lời được mẩu giấy. Có thể để một chiếc
 **Trước khi lên đường**
 
 | Chốt đi một chuyến lại về,
-| Những chìa có góp, chớ hề ngại chi:
-| Cứ cho một chiếc nghỉ đi,
-| Mấy chìa còn lại làm gì cũng xong.
+| Chìa nào có góp, hãy đề tên ra.
+| Cho một chiếc nghỉ ở nhà,
+| Những chìa còn lại vẫn là đủ công.
 | Chìa không góp sức, đừng mong
 | Chắc ai thay được, giữ trong túi mình.
 | Chỉ khi cả bọn lặng thinh

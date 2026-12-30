@@ -3,7 +3,7 @@ title: Một ngày vắng bác Edmund
 form: 2
 ---
 
-Tìm kính suốt ba ngày không thấy, bác Edmund kết luận rằng cặp kính không lạc mà đã bỏ bác đi hẳn, và bác đáp chuyến tàu sớm lên tỉnh mua cặp khác. Chìa khóa cửa hàng bác giao tận tay Alice. Oliver thì được một mẩu giấy, trong đó dặn rằng thứ gì cũng được sờ vào, chỉ không được bán thứ gì cho người đội mũ cao.
+Tìm kính suốt ba ngày không thấy, bác Edmund kết luận rằng cặp kính không lạc mà đã bỏ bác đi hẳn, và bác đáp chuyến tàu sớm lên tỉnh mua cặp khác. Chìa khóa cửa hàng bác giao tận tay Alice. Oliver thì được một mẩu giấy, trong đó dặn rằng thứ gì cũng được sờ vào, trừ chiếc mũ cao treo cạnh tấm bảng, vì chiếc mũ ấy bác thắng cược đàng hoàng mới có.
 
 Thế là trọn một ngày, cửa hàng thuộc về hai bạn ấy, và về cả bạn nữa. Có ba thí nghiệm để thử và chín câu đố khách để quên trên quầy. Vài câu cần đến bút chì, còn có một thí nghiệm cần một hạt đậu.
 

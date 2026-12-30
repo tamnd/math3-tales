@@ -73,4 +73,4 @@ The guest is Edmund. In 5.5 the guest is Thomas the postman, and Edmund is not i
 
 ## The workshop
 
-The play is the counter of Edmund: a new key comes in, and the player pays with an old one. The kitchen experiment makes round trips with spoons on a table. The third experiment builds a picture from nine lamps. The poem and the last lines lead to the gate in the wall of the shop, and to chapter 6.
+Edmund is away for one day, and Oliver and Alice keep the shop. The play is the board with three old keys: a customer brings a new key, and the player pays with an old one or refuses. In the kitchen experiment a pea walks along a knife, a fork and a spoon and must come home. The third experiment sends a picture of nine lamps by telephone, with as few numbers as possible. The poem and the last lines lead to the hum behind the largest cupboard, where the gate of chapter 6 is.

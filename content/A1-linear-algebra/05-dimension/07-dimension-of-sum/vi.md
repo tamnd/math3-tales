@@ -109,7 +109,7 @@ Nếu phần chung chỉ có $\mathbf 0$ thì chẳng phải bớt gì, và tổ
 
 ![Hình 6. Ba con đường đi qua một điểm. Hai đường nào cũng chỉ chung nhau điểm ấy, mà cả ba cùng nằm trong một mặt phẳng.](figs/06-vi.svg)
 
-Đường thứ ba không gặp riêng đường nào trong hai đường kia, nhưng nó nằm trong tổng của chúng, và so từng cặp thì không thể thấy điều đó. Phải đi từng bước. Trước hết gộp hai đường đầu thành một không gian, sau đó dùng quy tắc cho không gian này và đường thứ ba: $2+1-1=2$.
+Với từng đường trong hai đường kia, đường thứ ba chỉ có chung hòn đá, nhưng nó lại nằm trong tổng của chúng, và so từng cặp thì không thể thấy điều đó. Phải đi từng bước. Trước hết gộp hai đường đầu thành một không gian, sau đó dùng quy tắc cho không gian này và đường thứ ba: $2+1-1=2$.
 
 ## Con đường đã đi
 

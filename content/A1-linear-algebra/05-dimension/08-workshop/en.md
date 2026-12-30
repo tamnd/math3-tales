@@ -3,9 +3,9 @@ title: A Day Without Edmund
 form: 2
 ---
 
-After three days of looking, Edmund decided that his spectacles were not lost but had left him, and he took the early train to town to buy others. He put the keys of the shop into Alice's hand and wrote a note for Oliver. It said that everything might be touched, and that nothing might be sold to a person in a tall hat.
+After three days of looking, Edmund decided that his spectacles were not lost but had left him, and he took the early train to town to buy others. He put the keys of the shop into Alice's hand and wrote a note for Oliver. It said that everything might be touched except the tall hat beside the board, which had been won in a fair fight.
 
-So for one whole day the shop belongs to the two of them, and to you. There are three things to try, and nine puzzles that customers have left on the counter. For some of them you need a pencil, for one of them a pea.
+So for one whole day the shop belongs to the two of them, and to you. There are three things to try, and nine puzzles that customers have left on the counter. You will need a pencil now and then, and once a pea.
 
 ## The laboratory
 

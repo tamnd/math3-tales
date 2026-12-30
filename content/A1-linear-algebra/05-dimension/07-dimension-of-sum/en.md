@@ -109,7 +109,7 @@ While they were still counting, a third ambassador came up the steps, and Oliver
 
 ![Figure 6. Three roads through one point. Any two have only the point in common, and all three lie in one plane.](figs/06-en.svg)
 
-The third road meets neither of the others, but it lies in the sum of the two, and no comparison of pairs can show that. One must go step by step. First make one space of the first two, and then use the rule for this space and the third: $2+1-1=2$.
+The third road has only the stone in common with each of the others, but it lies in the sum of the two, and no comparison of pairs can show that. One must go step by step. First make one space of the first two, and then use the rule for this space and the third: $2+1-1=2$.
 
 ## The road so far
 
