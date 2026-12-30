@@ -1,257 +1,169 @@
 ---
 title: The Cork and the Stopwatch
+form: 2
+quote: "The cork was seen at every place on the channel. It denies having stayed at any of them."
+by: "The stopwatch, as a witness"
 ---
 
-::: riddle
-| I am so much way in so much time.
-| Make the time as short as you dare.
-| The way runs out, and the time runs out,
-| and I am still standing there.
+The letter had two pages. On the first, the wheelwright asked after the miller, after her mule, and after a cake that he had been given last winter. On the second he asked one question. The old mill wheel had gone to pieces, he was making a new one, and a wheel is made for one speed. *How fast is the water at the instant when it reaches the wheel? Not on average, please. I have begun to saw.*
 
-*Chapter 7. The Question in the Letter*
+The miller, a broad woman with flour in her eyebrows, read this aloud to her three guests. Then she gave Alice the pen. Alice wrote "Dear Sir, the speed is", and there she stopped, and the ink dried. In one instant a drop of water is in one place. It does not go anywhere. How can it be fast there?
+
+## Ten metres, one metre, a hand's breadth
+
+One can measure, at least. The water comes down a straight channel of planks, ten metres long from the gate to the place of the wheel. The wheel is gone now, so nothing is in the way, and behind its place the channel goes on. The miller pulled up the gate, a cork rode on the first water, and Oliver ran beside it with a piece of chalk. Alice held a stopwatch and called out each full second, and at each call he marked the place of the cork.
+
+| Seconds | 0 | 1 | 2 | 3 | 5 | 9 | 10 | 11 | 12 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Metres | 0 | 0.1 | 0.4 | 0.9 | 2.5 | 8.1 | 10 | 12.1 | 14.4 |
+
+![Figure 1. The channel and the marks of the first ten seconds. The cork needs exactly ten seconds to the place of the wheel.](figs/01-en.svg)
+
+All the marks obey one rule: after $t$ seconds the cork is $\frac{t^2}{10}$ metres from the gate. We take it that the rule also holds between the marks. Call the way $f(t)$, so $f(t)=\frac{t^2}{10}$, and $f(10)=10$ is the place of the wheel.
+
+An **average speed** is a way divided by the time for it. For the whole channel it is ten metres in ten seconds, $1$ metre a second. But in the first seconds the cork had crept, and at the end Oliver had to run. So this number is too small for the end, and the wheel stands at the end. It is better to take only the last second, or the last tenth of a second, or a hundredth. Nobody's thumb is so quick, but the rule is.
+
+| Time for it | Way before the wheel | Average | Way behind the wheel | Average |
+|---|---:|---:|---:|---:|
+| 1 second | 1.9 m | 1.9 | 2.1 m | 2.1 |
+| 1 tenth | 0.199 m | 1.99 | 0.201 m | 2.01 |
+| 1 hundredth | 0.01999 m | 1.999 | 0.02001 m | 2.001 |
+
+![Figure 2. The averages before the wheel come up to 2, and the averages behind it come down to 2. The heights are not to scale.](figs/02-en.svg)
+
+Now one can see it coming. From both sides the averages close in on one number, and that number is $2$. We call it the speed of the cork *at the instant* $10$.
+
+## The shortest time of all
+
+Oliver had an idea that would save the rest of the table. If a short time is good and a shorter time is better, then the best time is none at all. He pressed the two buttons of the watch together. Way: nothing. Time: nothing. He divided the one by the other, and then he reported that the cork had stood still.
+
+::: {.verse}
+**The Quickest Thumb**
+
+| He pressed for start, he pressed for stop
+| As fast as thumbs can go.
+| The cork had passed one water drop.
+| "That's still too long! Too slow!"
+|
+| He pressed them both in one great press,
+| And nothing lay between.
+| No way, no time. And who can guess
+| What speed the watch has seen?
 :::
 
-::: sofar
-**The story so far.** Oliver has a letter in his pocket, and it is as soft as a handkerchief by now. *How fast does it flow at one instant?* it says, and *I shall be at the source.* So Alice, Oliver, Professor Abel and the cat Euclid are going up the river. On the ridge above the last hut they looked down into the next valley, and there the big wheel of a mill stood still.
+But $\frac00$ is not $0$. A fraction $\frac wz$ asks for the number that gives $w$ when we multiply it by $z$. For $\frac00$ this can be $0$, or $2$, or seventeen, because each of them times $0$ is $0$. At the instant itself the division gives no answer.
+
+So we must stay away from the instant, but we may come as near as we like. Let $h$ be a time that is not $0$. If $h$ is positive we look at the time after the instant $10$, and if it is negative, at the time before. The average from $10$ to $10+h$ is
+
+$$\frac{f(10+h)-f(10)}h=\frac{\frac{(10+h)^2}{10}-10}h=\frac{2h+\frac{h^2}{10}}h=2+\frac h{10}.$$
+
+In the last step we divided by $h$, and for that $h$ must not be $0$. Now the whole table is in one short term. For no $h$ do we get $2$, and yet we lose no bet about it. The miller says how near it has to be, for example within one thousandth. Alice answers with a time: each $h$ that is less than one hundredth in size, on either side. Such an answer exists for each distance that the miller can name. In Chapter 5 that was the meaning of a **limit**.
+
+Such an average, the change of the way divided by the change of the time, is called a **difference quotient**. The number on which the difference quotients close in for $h\to0$ is the **derivative** of $f$ at $10$. We write $f'(10)=2$ and say "f prime of ten".
+
+Before the instant and after it, both sides must agree on the same number. Suppose somebody holds a board into the channel just behind the place of the wheel, and at the instant $10$ the cork hits it and stays there. Then the averages before are still $1.9$, $1.99$ and $1.999$, but after it they are all $0$. There is no number for both sides, and so the derivative at $10$ does not exist. If it exists, $f$ is called **differentiable** at this place.
+
+## A slope and a second curve
+
+Draw the way of the cork upwards and the time to the right. A difference quotient is then the slope of the straight line through two points of the curve: so much up, divided by so much to the right. When the second point slides towards the first, the line turns, and it settles on a last position. This last line goes through the point and has the slope $f'(10)$. It is the **tangent line**.
+
+![Figure 3. Lines through the point of the instant 10 and a second point. The nearer the second point, the nearer the line comes to the tangent, which has the slope 2.](figs/03-en.svg)
+
+At $10$ the tangent is $y=10+2\,(t-10)$. This is how the cork would go on if from now on it kept its speed: after $12$ seconds it would be at $14$ metres. In truth it is at $14.4$, because it goes on getting faster.
+
+Nothing in the calculation was special about the ten. At any instant $a$ the quotient is $\frac a5+\frac h{10}$, so
+
+$$f'(a)=\frac a5.$$
+
+At $5$ seconds the cork has the speed $1$ metre a second, and at $12$ seconds $2.4$. So each instant now has its own number, and the derivative is a function itself. We can draw it below the first curve. Where the upper curve is steep, the lower one is high.
+
+![Figure 4. Above, the way of the cork. Below, its derivative. The slope of the upper curve at a time is the height of the lower one at the same time.](figs/04-en.svg)
+
+The cork is not the only thing that changes. For six functions the division can be done in the same way, and what is left is easy to read when $h$ goes to $0$.
+
+| Function | Difference quotient at $a$ | Derivative at $a$ |
+|---|---|---|
+| a number $c$ | $0$ | $0$ |
+| $mx$ | $m$ | $m$ |
+| $x^2$ | $2a+h$ | $2a$ |
+| $x^3$ | $3a^2+3ah+h^2$ | $3a^2$ |
+| $\frac1x$, with $a\ne0$ | $-\frac1{a(a+h)}$ | $-\frac1{a^2}$ |
+| $\sqrt x$, with $a>0$ | $\frac1{\sqrt{a+h}+\sqrt a}$ | $\frac1{2\sqrt a}$ |
+
+What stands still has the speed $0$. What goes evenly has the same speed everywhere. For $\frac1x$ the minus sign says that it gets smaller. In the last row there was a trick: one multiplies the top and the bottom of the quotient by the sum of the two roots, and then the top is just $h$.
+
+## Once is not a rule
+
+At school one draws a tangent to a circle, and it touches the circle once. Oliver concluded that this is what a tangent is. The third power does not play along. At $1$ its derivative is $3$, so the tangent is $y=3x-2$. It touches the curve at $1$, runs on, and at $-2$ it goes straight through the same curve again. And at $0$ the tangent is the level line, for $3\cdot0^2=0$, and there the curve does not even stay on one side. It crosses its own tangent at the very point where they touch.
+
+![Figure 5. The third power. On the left its tangent at 1 meets the curve again. On the right its tangent at 0 crosses the curve.](figs/05-en.svg)
+
+A tangent is known by its slope at one place. What it does elsewhere is not its business.
+
+Everybody who reads a speed uses this. A bicycle computer measures how long the wheel takes for one turn, and divides. That is an average over about two metres. The shorter the piece, the better the number on the little screen agrees with the derivative, and the rider hardly ever asks which of the two she is looking at.
+
+## The road so far
+
+![Figure 6. From the marks of chalk to the answer.](figs/06-en.svg)
+
+::: {.verse}
+**What the Wheelwright Asked**
+
+| An instant holds no inch of way,
+| It holds no bit of time.
+| So hear what its two neighbours say.
+| One number likes to climb,
+|
+| The other number likes to fall,
+| And both come near to two.
+| They never stand on it at all,
+| But nothing else will do.
 :::
 
-One of the paddles was lying in the kitchen, on two chairs, like somebody who has fainted. It was as long as Oliver, and it had broken straight across.
+Alice finished the sentence: "Dear Sir, the speed is $2$ metres a second." The miller counted the words and sent the mule to the post.
 
-"Saturday," said the miller. "Fourteen minutes past nine." She pointed at the clock. It hung on the shaft of the mill, and when the shaft stopped, it had stopped too. "I'd shut the gate, because of the ice. When the ice was out, I pulled it up again. Then I count. At ten the water is at the wheel. Seven, eight, nine, ten, crack."
-
-She was a broad woman with flour in her eyebrows, and she counted everything aloud, even the stairs. On Sunday she had counted her guests, and had given each of them a blanket. The cat had got one too.
-
-"And how fast was the water?" asked Alice.
-
-"Slow enough!" The miller banged a book on the table, so that the flour jumped out of it. "Here. Forty-three thousand two hundred metres of water in a day. I've got it for each day of the winter. That's half a metre in each second. And that wheel was made for one and a half!"
-
-Beside the stove sat a very old man with a pencil behind his ear. He was the wheelwright. "I made it," he said. "For one and a half it holds. I'll make a new one by Saturday. For what?"
-
-"About one and a half," said the miller, "or a bit..."
-
-"I don't make wheels for *about*," said the wheelwright. "I need a number. How fast was the water when it hit the wheel?"
-
-"On Saturday morning," said Oliver.
-
-"At fourteen minutes past nine," said the wheelwright. "Not in the morning. Not on Saturday. *Then.*"
-
-Nobody said anything. Oliver's hand had gone to his pocket, where the letter was.
-
-"And if you get the wrong number?" asked Alice.
-
-"Then it breaks," said the wheelwright. "And below the mountain they've got flour until Sunday."
-
-## Ten hands and a hundred
-
-They could not have Saturday back, but they could have the water. The race was a straight channel of planks, ten metres long from the gate to the wheel, and then it ran on for as many again. Now the wheel was gone. Nothing was in the way.
-
-The miller pulled the cork out of the vinegar jug and laid it into the wet channel, close to the gate. Then she took hold of the lever and pulled, as on Saturday, with everything that she had. "One!" she shouted. "Two! Three!"
-
-The cork rode on the first water, and Oliver ran along the race with a piece of chalk. At each number he made a mark on the plank beside the cork. At first he had to wait for it. At five he walked, at ten he ran, and at twelve he was at the end of the planks and nearly in the river.
-
-They did it four times. The marks were always in the same places. The miller had been counting for thirty years.
-
-Then Alice measured from the gate. She had no ruler, but her hand was exactly ten centimetres wide.
-
-| Count | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Hands from the gate | 1 | 4 | 9 | 16 | 25 | 36 | 49 | 64 | 81 | 100 | 121 | 144 |
-
-"A hundred hands at ten. That's ten metres in ten seconds," said Oliver. "A metre every second! I've said so from the start!"
-
-"That's in a *second*," said Alice. "It says at one *instant*." She had said that to him once before, on the day when the letter came.
-
-"One is less than one and a half," said the wheelwright. "At one it would have held."
-
-![Figure 1. The cork in the race. Each mark is one second later than the one before it, and the gaps get longer and longer. The wheel used to stand at 10.](figs/1-race.svg)
-
-Alice walked along the planks. The first two marks were so close that she could cover the gap with a shoe. The last two were further apart than she was tall. "It isn't *going* a metre every second," she said. "It's only that it comes out like that, if you mix the slow beginning with the fast end. The wheel wasn't hit by the beginning."
-
-"Then take the last second," said Oliver. "From 81 to 100. Nineteen hands. One point nine metres!"
-
-"That's before the wheel. In the next one it's twenty-one."
-
-"One point nine or two point one," said the wheelwright. "Which?"
-
-"In between," said Oliver.
-
-"I don't make wheels for *in between*."
-
-## The hand's breadth
-
-"A second is far too long, that's all," said Oliver. "I need a better watch."
-
-In this land one never had to wait long for that. A man was coming up the road through the snow, and he was ticking. *Edmund & Sons*, it said on his tray, *Stopwatches by the Half Hour*.
-
-"Two crowns for each half hour that has begun," said Edmund. "This is our best one. It shows tenths of a second."
-
-Oliver knelt down where the wheel had been, and he laid his own hand flat on the plank. He would time the cork only on its way past his hand. Ten centimetres, right at the place. The miller pulled and counted, the cork came shooting along, and he pressed twice, as fast as he could.
-
-The watch showed *0.0*.
-
-"Ten centimetres in no time at all," said Alice. "That's quick."
-
-He did it again. This time it showed *0.1*, and that made one metre a second, and so the wheel had not broken. The third time it was *0.0* once more.
-
-"It's too slow," said Oliver. "The watch."
-
-"We have a brass one that shows hundredths," said Edmund. "Four crowns."
-
-"Then I take one centimetre," said Oliver, "and it shows nought again. Then I need thousandths. And a thinner finger." He sat down on his heels. "And at *one instant*, what does the cork do then? It doesn't go anywhere. It takes no time, and it goes no way. Nought metres in nought seconds. What's nought divided by nought?"
-
-"What would you like it to be?" asked the professor. "Three? Three times nought is nought. Seven will do as well."
-
-"So the watch isn't too slow," said Alice slowly. "There's nothing there for it to *see*."
-
-![Figure 2. The best watch of Edmund. For ten metres it shows ten seconds. For a hand's breadth at the wheel it shows whatever it likes, and for one instant there is nothing to show.](figs/2-watch.svg)
-
-Edmund wrote down the time and sat on a flour sack. It was warm in the mill, and he was paid for sitting.
-
-Here you can stop as well, it costs nothing. In one instant the cork goes no way, and it takes no time. Does it have a speed there all the same? And if you say yes, how would you find out the number, without a better watch?
-
-## From both sides
-
-Oliver was looking at the hands that Alice had written down. One, four, nine, sixteen. He had been looking at them for some time.
-
-"Those are squares," he said. "Count times count, in hands. And in metres it's a tenth of that." And he wrote on the plank, with the rest of his chalk: *t times t, divided by 10.* "I don't need any watch! I can *work out* where it is. Say any time you like!"
-
-"Ten and a tenth," said Alice.
-
-He wrote for a while. "Ten metres, twenty centimetres and one millimetre. So in this tenth of a second it goes 0.201 metres. Per second that is 2.01!"
-
-"And a tenth *before* ten?"
-
-"9.801 metres. So 0.199 are missing. That's 1.99!"
-
-"A hundredth?"
-
-"2.001. And before it 1.999."
-
-Alice wrote them one below the other, and she kept the two sides apart.
-
-| Time | 1 s | 0.5 s | 0.1 s | 0.01 s |
-|---|---|---|---|---|
-| before ten | 1.9 | 1.95 | 1.99 | 1.999 |
-| after ten | 2.1 | 2.05 | 2.01 | 2.001 |
-
-"It's getting to two," said Oliver, "but it never *is* two. There's always some rubbish behind it."
-
-"It's always the same rubbish," said Alice. "Look. It's a tenth of the time that you took. You took a tenth of a second, and you're off by a hundredth. So it's my game again! You name how near to two, and I name how short!"
-
-"A hundredth!"
-
-"Any time shorter than a tenth of a second. Before or after, as you like."
-
-"A millionth!"
-
-"Shorter than a hundred thousandth. You can't name anything that I can't do."
-
-The wheelwright had stood up. "And if I say it's a little more than two?" he said. "Two point nought nought nought five?"
-
-"Then you're out," said Alice. "Take a thousandth of a second after ten, and it's only 2.0001. And before ten it's less than two, always. The ones before push from below, and the ones after push from above. And there's just *one* number that nobody can push away."
-
-"Even though it never comes out," said Oliver.
-
-"It doesn't have to come out. It only has to be the last one there."
-
-The wheelwright took the pencil from behind his ear. He wrote a *2* on the broken paddle, and he drew a ring round it.
-
-![Figure 3. Between 1.9 and 2.1 it gets narrower and narrower. Each picture is one tenth of the one above it, and in the middle there is always the same number.](figs/3-sides.svg)
-
-"That is called the derivative," said the professor. He said it only now, and he said it in a low voice, as one tells the name of somebody who is already sitting at the table. "The speed at one instant. It is not a way divided by a time. It is what the ways divided by the times are aiming at."
-
-::: {.play #which-number-stays}
-![](figs/play-still.svg)
-
-**Which number stays?** Choose a stretch of time, before the instant or after it, and look at the average. Then name the speed at the instant itself. A wrong number is pushed away by some short stretch, and you will see by which. You may also press nought. In the last round another cork runs by another rule. On paper, one player keeps a rule secret and gives only averages. The other one asks for stretches and names the number after five questions.
-:::
+Two days later the wheelwright's answer was there. It was friendly, but he had thought about the matter. "At the instant ten it is two, and just before and just after it is something else," he wrote. "So your number is right for no time at all. My wheel has to turn for longer than that. How long may I trust it?"
 
 ## The mathematical secret
 
-> **The derivative.** The derivative of $f$ at $a$ is the number $\displaystyle f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}$, if this limit exists. Then $f$ is called differentiable at $a$.
+> **Difference quotient.** For a function $f$ on an open interval that contains $a$, and for $h\ne0$ so small that $a+h$ lies in it too, this is $\frac{f(a+h)-f(a)}h$, the slope of the line through two points of the graph.
+>
+> **Derivative.** If the limit
+> $$f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h=\lim_{x\to a}\frac{f(x)-f(a)}{x-a}$$
+> exists and is a number, then $f$ is differentiable at $a$, and $f'(a)$ is the derivative of $f$ at $a$.
+>
+> **Tangent.** It is the line $y=f(a)+f'(a)\,(x-a)$.
+>
+> **On an interval.** If $f$ has a derivative at each point, then $f'$ is a function too. At an end point of a closed interval one uses the limit from one side.
 
-The fraction is an average speed over a time $h$. The time may be negative, and then it lies before $a$. It must never be nought. For the cork $f(t)=t^2/10$, and at $a=10$
+The limit asks about all small $h$, positive and negative, but never about $h=0$. In the second form $x$ takes the place of $a+h$. One also writes $\frac{dy}{dx}$ for $f'(x)$ if $y=f(x)$. This is one sign, not a fraction, but it reminds us of the quotients from which it came.
 
-$$\frac{(10+h)^2/10-10}{h}=\frac{2h+h^2/10}{h}=2+\frac{h}{10}.$$
+## Alice's notebook
 
-You divide by $h$ as long as $h$ is not nought. Only then do you ask where the rest is going, and it goes to $2$. In the same way one gets $f'(a)=a/5$ for each instant $a$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Difference quotient | The cork between two calls | The average speed, the slope between two points |
+| $\frac00$ | Both buttons in one press | A warning: the instant alone gives no answer |
+| Derivative | Two rows of numbers that close in on 2 | The speed at one instant |
+| Tangent | The way of the cork if it kept its speed | A straight line for a crooked one |
+| $f'$ as a function | The second curve below the first | All the speeds at once |
 
-| Count $a$ | 0 | 1 | 5 | 10 |
-|---|---|---|---|---|
-| Speed $a/5$, in metres a second | 0 | 0.2 | 1 | 2 |
+## Think about it
 
-So at the start the cork stands, and only at the count of five does it go at the metre a second that Oliver gave it for the whole way.
+1. A stone falls $5t^2$ metres in $t$ seconds. How fast is it after $2$ seconds? How do you check your answer without the table of the six functions?
+2. The miller says: "In the hundredth of a second before the wheel, the average was $1.999$. So the true speed is $1.999$, and you are rounding." What do you answer?
+3. At which places has the third power the slope $3$? What do the tangents at these places have in common?
 
-If you draw $f$ as a line, the derivative is a slope. The straight line through the point $(a,f(a))$ with the slope $f'(a)$ is the *tangent*. Many people say that a tangent touches the curve only once. This is not what the word means. The tangent of $x^3$ at the place $1$ has the slope $3$, and it cuts the same curve again at $-2$.
-
-## Puzzles
-
-1. The miller wants to put a smaller wheel at the mark of the count of five. How far is that from the gate, and for what speed must it be made?
-2. A sledge goes 100 metres in 20 seconds. How fast is it after 10 seconds?
-3. Find the derivative of $x^3$ at the place $1$.
-
-::: answers
-**1.** It is 2.5 metres from the gate. From 5 to $5+h$ the average is $1+h/10$, so the speed is 1 metre a second. **2.** Nobody can say. Its average is 5 metres a second, but after 10 seconds it may just have been standing still, because the pony saw a carrot. **3.** $\frac{(1+h)^3-1}{h}=3+3h+h^2$, and this goes to $3$.
+::: {.answers}
+**Answers.** 1. The difference quotient at $2$ is $\frac{5(2+h)^2-20}h=20+5h$, so the speed is $20$ metres a second. A check, for example, is $h=0.1$ with $20.5$ and $h=-0.1$ with $19.5$. 2. In the hundredth after the wheel the average was $2.001$, and with the same right that would be the true speed. Shorter times give still other averages, all different. The number $2$ is not one of them. It is the only number to which all of them come as near as we like, from both sides. 3. From $3a^2=3$ it follows that $a=1$ or $a=-1$. The two tangents have the same slope, so they are parallel.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real water does not run by such a neat rule. The first wave in a dry channel rubs on the wood, and the cork would dance, turn round and lag behind. A cork that is let down a smooth slope comes closer to the squares, and best of all a ball of iron.
+**Quantities that flow.** Isaac Newton wrote a tract on this subject in October 1666. He thought of a point that draws a curve while two moving lines give its coordinates. The two coordinates were flowing quantities, and he called them *fluents*. Their speeds were the *fluxions*. The slope of the tangent was then one fluxion divided by the other. The tract was not printed at the time, but many mathematicians saw it. A larger work on fluxions from 1671 also stayed unprinted until John Colson published it in English in 1736. In its title, as in the wheelwright's letter, there is something that flows.
 
-And nobody hits a count so well that the marks sit on the centimetre, not even after thirty years. From marks alone one can never be sure of the rule. One can only see that it fits.
+*Source: J. J. O'Connor and E. F. Robertson, "The rise of calculus" and "Isaac Newton", MacTutor.*
 
-## On the landing
+**Ghosts.** What is an increase that is already gone but still has a speed? The philosopher George Berkeley asked this about the fluxions. He quoted the answer that they are the velocities of vanishing increments, and went on: these are neither finite quantities, nor infinitely small ones, nor yet nothing. "May we not call them ghosts of departed quantities?" MacTutor says that his criticism was well founded and important, because it made mathematicians look for a clear foundation. In the definition of today no increment vanishes: $h$ is never $0$.
 
-In the evening the miller stood in the race with a broom and swept the ice out. She was counting again. Alice sat on the edge with the cork in her hand, and she had something to put to it.
-
-::: verse
-| One, and the cork is a hand from the gate.
-| Two, and it's four. And at three is it eight?
-| No, it is nine. And at four it's sixteen,
-| and five is the quickest it ever has been.
-|
-| Six, and it's quicker. At seven, once more.
-| Eight, and the hands are now sixty and four.
-| Nine, eighty-one. And at ten it is here.
-| Ask it how fast, and it's no longer near.
-:::
-
-"So now we can answer the letter," said Oliver. He had it on his knee. "Two."
-
-"Two *when*?" said Alice. "And where? That's fourteen minutes past nine in a mill. The letter doesn't say which instant."
-
-Oliver folded it up again.
-
-The wheelwright was still in the kitchen, in front of the broken paddle. He had not put the pencil back. He looked at his *2* as one looks at a horse that is too cheap.
-
-"It was at two *then*," he said. "And a moment before it wasn't, and a moment after it wasn't any more. What good is a number to me that is true for no time at all?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Neither before nor after**
-
-Isaac Newton knew Oliver's doubt. In his *Principia* he lets somebody object that a body which comes to a place and stops there has no last velocity. Before it is there, it is not the last one, and when it is there, there is none. Newton answers that the word means the velocity "with which the body is moved, neither before it arrives at its last place and the motion ceases, nor after, but at the very instant it arrives". Then he compares it with a limit, which the motion may reach at the end but not pass.
-
-*Source: Isaac Newton, "The Mathematical Principles of Natural Philosophy", Book I, Section I, Scholium, translated by Andrew Motte, New York edition of 1846.*
-:::
-
-::: card
-**How it happened · The wheel that asks the water**
-
-In 1759 John Smeaton told the Royal Society in London what he had found out with a small model of a water mill. He needed "the real velocity of the water at the instant that it strikes the wheel". So he hung a weight on the axle, which turned the wheel without water. He changed the weight until the wheel turned just as fast with the water as without it. Then the water neither pushed nor held the paddles, and so the rim went as fast as the water. He also warned his readers that a thing may do well in a model and fail in large.
-
-*Source: John Smeaton, "Experimental Enquiry concerning the Natural Powers of Water and Wind to turn Mills", read in May 1759, edition of 1794.*
-:::
-
-::: links
-**Next tale:** 7.2, *Under the Strong Glass*. Is a number good for anything if it is true for no time?
-
-**Look back:** 5.1, *The Hole in the Sheet*. There Alice bet how near the ink comes to noon. Now a speed comes out of the same bet.
-
-**A postcard from the station P1** (The Kingdom of Chance): *"Dear Alice, here the chance that a cork comes at exactly ten seconds is nought, and still it comes. So we divide as you do, a small chance by a short time. Edmund & Sons, Branch for Luck."*
-
-**In the Math3 Handbook:** N1, section 7.1, definitions `def:derivative`, `def:differentiable-at`, `def:tangent-line` and `def:differentiable-on`, example `ex:der-from-definition`, pitfall `pit:der-tangent-touch`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "George Berkeley", MacTutor.*

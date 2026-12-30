@@ -1,89 +1,50 @@
 # Plan: The Question in the Letter
 
-N1, Chapter 7, sections 7.1 to 7.6. This page is for writers. It tells the end.
+N1, Chapter 7, sections 7.1 to 7.6 and the workshop. This page is for writers. The place is a mill at the upper end of the Long River. Water runs down a channel of planks and drives a wheel. The only guest is the miller, a broad woman with flour in her eyebrows, who counts everything aloud. She has no name. A wheelwright in the town writes letters, but he never comes. The question of the chapter: what is a speed at one instant, and how do the rules of the derivative come from it?
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The wheel of the mill broke on Saturday at 9.14. All the figures of the miller say that the water was slow enough. A new wheel is being made, and it is made for one number: the speed of the water at the instant when it hit the wheel |
-| Clock | On Saturday the new wheel goes in. The town below the mountain has bread for one week more. If the number is wrong, the new wheel breaks as well |
-| Mystery | Why does a wheel break when every figure is small enough? And why does an old drum in the shape of a lemon hang in the loft? |
-| Low point | 7.3. The number is right, and the first new paddle breaks all the same. The wheel stood still, and then it had to have two metres a second at once. Its line has a corner, and at a corner there is no speed |
-| Rescue | A gate that opens by gears (7.4), and a drum that begins with nothing and ends with nothing (7.6) |
-| Tool | The speed at one instant is the number on which all the averages round the instant close in |
-| Door riddle | It is printed over 7.1. The answer is a speed |
-| Way out | On Saturday at 9.14 the wheel turns, and the miller's cup does not lose a drop. Oliver writes the answer to the letter. He takes the miller's sledge to post it, and he drives fast. This opens Chapter 8 |
+## The knowledge list
 
-## The cork
-
-The race is a straight channel of planks. It is ten metres long from the gate to the wheel, and it goes on for another ten behind the place of the wheel. The miller pulls up the gate, counts to ten, and at ten the water is at the wheel. On Monday the wheel is out, and the race is free. They pull the gate as on Saturday, and a cork rides on the first water.
-
-| Seconds after the gate | 0 | 1 | 2 | 3 | 5 | 9 | 10 | 11 | 12 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| The cork, in metres | 0 | 0.1 | 0.4 | 0.9 | 2.5 | 8.1 | 10 | 12.1 | 14.4 |
-
-The rule is $t^2/10$ metres after $t$ seconds. The gate was pulled ten seconds before 9.14, so the cork is at the wheel at $t=10$. From $10$ to $10+h$ the average is $2+h/10$ metres a second, also when $h$ is negative. So the answer at 9.14 is two metres a second.
-
-| Stretch | Average in metres a second |
-| --- | --- |
-| The whole day, 43,200 metres | 0.5 |
-| The whole race | 1 |
-| The last second | 1.9 |
-| The next second | 2.1 |
-| The last tenth, the next tenth | 1.99 and 2.01 |
-
-The old wheel was made for one and a half metres a second.
-
-## The gate
-
-A crank turns once a second. A small wheel with 12 teeth drives a wheel with 24, and on its axle sits a drum. The drum winds the rope. Twenty centimetres of rope lift the gate by one centimetre. After ten seconds the drum has turned five times, two metres of rope are on it, and the gate is up by ten centimetres. Then it stops.
-
-| Drum | One turn takes | The gate rises by | The wheel's speed | The wheel's way in ten seconds |
-| --- | --- | --- | --- | --- |
-| The round one | always 40 cm | 1 cm a second | $t/5$ | $t^2/10$, so 10 m |
-| The lemon | $48u-9.6u^2$ cm after $u$ turns, 60 cm at the waist | $0.6t-0.06t^2$ cm a second | $0.06t^2-0.004t^3$ | $0.02t^3-0.001t^4$, so 10 m |
-
-The rim of the wheel makes two metres a second when the gate is up by ten centimetres, and it goes in proportion to the gate. At five seconds the opening is 40 cm wide and 5 cm high. A side board makes it wider by 1 cm a second. The pit takes no more than 60 square centimetres more in each second. The round drum gives $40\cdot1+5\cdot1=45$. The lemon gives $40\cdot1.5+5\cdot1=65$, so on Thursday it goes back to its nail. On Saturday the side board is frozen in, and the lemon gives $60$.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 7.1 The Cork and the Stopwatch | The day average says 0.5, the race says 1, and the stopwatch says whatever it likes. Oliver finds the rule of the cork. Alice asks the seconds before and after, and only one number is left between them | so the wheelwright has his number, two. But he asks what a speed is good for that is true for no time at all |
-| Tuesday | 7.2 Under the Strong Glass | They bend a lath round nails and look at the line through stronger and stronger glasses. It gets straight. Two rulers go through the same point, and only one of them is still right under the strongest glass | so a paddle that runs at two is good for a third of a second, and that is enough. The first paddle is made |
-| Wednesday | 7.3 The Corner on the Wheel | They try the paddle. It breaks at ten. The number was right, but the wheel had none: before ten it stood, after ten it ran. It is a loss | so the wheel must get its speed bit by bit. The gate has to open slowly, and it weighs as much as three men |
-| Thursday | 7.4 The Wheels That Drive Wheels | They build a train of gears for the gate. Oliver multiplies the speeds, and he is right. Then he multiplies the speeds of the two boards of the opening, and he is wrong | so the round drum is good, and the lemon from the loft gives five too many |
-| Friday | 7.5 The Miller Reads It Backwards | Edmund waits ten minutes with his sledge, and no longer. Is that enough for one more sack? The miller lays her flour book on its side. Oliver reads the slope at the wrong place | so she knows from which sack on the sledge may wait. The wheel goes in at night |
-| Saturday | 7.6 How Fast the Fast Gets Faster | The wheel turns with the round drum, and nothing breaks. But the cup on the stone slops over, once at the start and once at ten. The speed has a corner. With the lemon the cup keeps still | so the letter can be answered. The stake says 1,024, and Oliver drives off |
-
-The batons are a cork (7.1), a lath (7.2), a broken paddle (7.3), a wooden lemon (7.4), a book of flour (7.5) and a cup (7.6).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 7.1 | Oliver the rule, Alice the number between both sides | Oliver, who wants a faster watch |
-| 7.2 | Oliver, that the gap must be compared with the time | Alice, who lays the ruler by eye |
-| 7.3 | Nobody in time. Oliver reads the two speeds afterwards | Alice, who trusts a line without a jump. It is a loss |
-| 7.4 | Oliver the chain, Alice the two strips | Oliver, who multiplies once too often |
-| 7.5 | The miller, and Alice, who finds the place where it does not go | Oliver, who takes the slope at four hours in place of four sacks |
-| 7.6 | Oliver, that the speed has a speed too | The wheelwright, who is content too soon |
-
-## People
-
-- **The miller**, a woman who counts everything aloud, up to ten. She has no name in the tales. The number of searches was used up on the day of writing, so nobody could check one.
-- **The wheelwright**, an old man who makes wheels for a number. He does not like the words "about" and "between". He has no name either.
-- **Edmund** of this land takes two crowns for each half hour that has begun. In 7.1 he rents out stopwatches, in 7.2 magnifying glasses. In 7.5 he has a sledge that waits. The first ten minutes are free.
-- **The pony** of the miller. It goes slowly for everybody until the last scene.
+| 7.1 | An average speed is a way divided by a time. It is the slope of a line through two points of the graph | One average is enough | The cork on the channel, ten metres in ten seconds |
+| 7.1 | At one instant the quotient is 0/0 and says nothing | The shortest measurement is the best | Oliver presses the stopwatch twice at once |
+| 7.1 | The derivative is the limit of the difference quotients, from both sides | The speed is one of the averages | 1.9, 1.99, 1.999 and 2.1, 2.01, 2.001 |
+| 7.1 | The derivatives of a constant, a line, the square, the cube, 1/t and the root, each with its quotient | Each function needs a trick of its own | A table with the quotients |
+| 7.1 | The derivative is a function too, a second graph under the first | A speed is one number | The speed of the cork at each second |
+| 7.1 | The tangent line. It may meet the curve again, and it may cross it at the point | A tangent touches once | The cube |
+| 7.2 | Near the point, f(a) + f'(a)h plus an error that is small compared with h | An error that goes to 0 is good enough | The weevil under the glass |
+| 7.2 | Such a line exists exactly when the derivative exists, and it is only one | Many lines are as good | The ruler with slope 2.1 |
+| 7.2 | It gives fast estimates, and it fails far away | The line is the curve | The side of a sieve, 4.1 and 9 |
+| 7.2 | A corner stays a corner under each glass | Under a strong glass everything is straight | The graph of the absolute value |
+| 7.2 | One product form without a division, with a continuous factor | The rest must be thrown away | The slope from the fixed point to each other point |
+| 7.3 | Where there is a derivative there is no jump, with the proof as a product | It is only plausible | The mill cat on the shelf |
+| 7.3 | The converse is false: a corner with two one-sided slopes | A line without a jump has a speed | The new wheel at the count of ten |
+| 7.3 | The converse is false: a vertical tangent, and a trembling line with no limit | A corner is the only trouble | The cube root, the needle between two boards |
+| 7.3 | Damping by the square helps | Trembling always wins | The needle between two curves |
+| 7.3 | A line without a jump can have a corner everywhere (on trust, Chapter 14) | Corners are rare exceptions | A mention |
+| 7.4 | Sum and constant factor | | Two hoppers |
+| 7.4 | Product: two strips and a small corner | The derivative of a product is the product of the derivatives | Dough that grows on the table |
+| 7.4 | Quotient, from 1/g | | Dough per guest |
+| 7.4 | Chain: the factors multiply, each at its own place | The second factor is taken at the first place | The gear and the two snail wheels |
+| 7.4 | The proof goes by the straight line of 7.2, because the middle wheel may stand still | One may cancel the middle | A stopped wheel |
+| 7.5 | Inverse function: the graph is turned over, so the slope is turned over | | The second book of the miller |
+| 7.5 | The slope is taken at a = g(b) | One puts b into f' | Nine sacks, six hours |
+| 7.5 | Conditions: one direction, no jump, slope not 0, and the reason for each | | The start of the day, a day on which sacks go back |
+| 7.5 | Roots and powers with a fraction. It also works without a formula for the inverse | One needs the formula of the inverse | The book of the grandmother, t + t³ |
+| 7.6 | The derivative of the derivative, acceleration | The speed is the whole story | The cup of tea on the sledge |
+| 7.6 | Higher derivatives of polynomials, 1/x, the product | | The cork, a table |
+| 7.6 | The classes C¹, C² and so on, a ladder with real steps | Smooth once is smooth for ever | Three starts of the sledge |
+| 7.6 | At a joint each order needs its own check with the quotient | The two formulas agree at the joint, so all is well | The third start and the fourth |
+| Workshop | The two sides of an instant, a strip of paper as a tangent, the skin of a square of butter, and cups of water | | The day after |
 
 ## Things that must agree
 
-- The wheel broke on Saturday of week 6 at 9.14, a week before the last scene. The clock of the mill hangs on the shaft, so it stopped at 9.14.
-- The letter says: *How fast does it flow at one instant?* and *I shall be at the source.* In A1 14.6 Oliver said "A metre every second". In 7.1 this is the average of the race, and it is wrong again.
-- The letter is answered only in 7.6. In 7.1 they know the number for one instant, and the letter does not say which one.
-- Nobody is hurt. When a gate is tried, everybody stands behind the rope.
-- 7.1 speaks of averages, 7.2 of the straight line, 7.3 of corners. That a speed has a speed is said for the first time in 7.6.
-- How far one gets with a given speed is the business of Chapters 10 and 11. Largest and smallest values are the business of Chapter 8. Nobody asks for either of them here.
-- A line that has a corner everywhere is kept for 14.6.
-- The number on the stake is said only in the last scene.
-- On the road to the town there are two posts, and at each of them a clerk writes down the time. The miller says so in 7.6. Oliver drives alone.
-- It is winter. The silver key does nothing in this chapter.
+- The cork: after t seconds it is t²/10 metres from the gate, also behind the place of the wheel. The wheel stands ten metres from the gate, so the water reaches it after ten seconds, with 2 metres a second. This is a rule for the marks at the full seconds. We take it as the rule in between.
+- Day 1 (7.1): the letter, the answer 2. Day 2 (7.2): the wheelwright asks how long he may trust it. The graph hangs on the kitchen door.
+- Some weeks later (7.3): the wheel is there. Its rim stands still until the count of ten, and then it runs at 2 metres a second. This is a model: in truth the start takes a few hundredths of a second. Eleven plates fall.
+- 7.4: gears between the wheel and the stone, 48 teeth to 12, then 36 to 12, so 12 turns for one. The two snail wheels are x² and y³. The dough is 40 by 30 centimetres, and it grows by 1 and by 2 centimetres a second. Its area grows by 110 square centimetres a second.
+- 7.5: after t hours the miller has t²/4 sacks, so t = 2√s. After six hours it is nine sacks, and the next sack takes about 20 minutes. The sledge waits 25 minutes.
+- 7.6: the sledge starts at 0. The four starts are 2t, t², t³/3 and the glued one. The cup shows the speed of the speed: the tea stands slantwise while the sledge gets faster.
+- The answer goes to the wheelwright on this sledge. There are two posts on the road, and a clerk writes the time at each. This opens Chapter 8.
+- Largest values are for Chapter 8 and Chapter 9. How far one gets with a given speed is for Chapters 10 and 11.
+- In Vietnamese the guest is "bà thợ xay" and the wheelwright "bác thợ đóng bánh xe". The channel is "máng nước", the cork "nút bấc", the sledge "xe trượt".
