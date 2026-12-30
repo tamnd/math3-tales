@@ -1,216 +1,167 @@
 ---
 title: You Cannot Land in Two Harbours
+form: 2
+quote: "We have not spoken to the other harbour for sixty years. We only play louder."
+by: "The trombone player of the west harbour"
 ---
 
-::: sofar
-**The story so far.** The mail boat is on her way through the fog to the locks. She has to be there on Saturday at dusk. At the inn Oliver has lost a bet against Alice, who had a rope for each nearness that he named. He has not said much since then, and in his pocket there is a poppy seed. In the evening Palsev has tied the boat to a tall post beside an old quay. The two sailors have gone ashore with a hammer each.
+There were two harbours at the inn, six metres apart, and each had a red carpet, a flag and a brass band. The west harbour was at 12 metres along the quay, measured from the door of the inn. The east harbour was at 18 metres. A goat lived in a shed between them and had an opinion on trombones.
+
+Both harbours were waiting for the mail boat. She hung on a long rope in the current and swung along the quay, and each evening one could write down the place of her mast. The harbour master in the west had already painted a sign: *She comes to us.* The harbour master in the east had painted the same sign, larger.
+
+Oliver had washed forty plates because of the bet on the wall, so he knew what such a sign means. From some evening on, the boat must be as near to the harbour as anybody asks, and always. This is what "she goes to 12" says, and it is also what "she goes to 18" says. Can both be true?
+
+![Figure 1. Two harbours, 12 and 18 metres along the quay. The mast of the boat is what we measure.](figs/01-en.svg)
+
+He thought it could, if the boat was long enough, with the bow in one harbour and the stern in the other. But the bet speaks of the mast, and she had only one.
+
+## What each of them had seen
+
+The harbour masters were not liars. Each kept a list, and each list was correct.
+
+| Evening | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Place of the mast | 2 | 20 | 10 | 17 | 11.6 | 16 | 12.3 | 15.5 |
+
+The man in the west came to the quay on odd evenings only, because on even evenings he played cards. He had seen 2, 10, 11.6, 12.3. The woman in the east came on even evenings. She had seen 20, 17, 16, 15.5, and she was not worried yet.
+
+![Figure 2. The place of the mast on the first evenings. The two harbour masters each saw half of the points.](figs/02-en.svg)
+
+We could now wait and see. But the evenings have no end, and Alice did not want to wait. She wanted to know whether two such promises can live together at all, for any boat and any quay.
+
+## The later day
+
+She took the two promises seriously and asked both for the same nearness: 3 metres. That is half of the way from one harbour to the other.
+
+The west harbour had to name a day. "From day 100," said the harbour master. The east harbour had to name one too. "From day 130," said his neighbour. They were very proud of these numbers.
+
+What must be true on day 130? The promise of the west holds from day 100 on, so it holds on day 130 as well. The mast is less than 3 metres from 12, so it is **below 15**. The promise of the east begins on day 130. The mast is less than 3 metres from 18, so it is **above 15**. A mast that is below 15 and above 15 on the same evening does not exist. At least one of the signs is wrong.
+
+![Figure 3. Each promise has its own first day. From the later one on, both have to hold.](figs/03-en.svg)
+
+The days 100 and 130 did no work in this argument. If the harbour masters had said 7 and 9 million, we would look at day 9 million. All that we use is that the **later** of two days comes after both. The distance of 3 metres did work. With 5 metres nothing would follow, because a mast at 15 is less than 5 metres from both harbours. The bands have to be so narrow that they do not meet.
+
+![Figure 4. The two bands of 3 metres do not share a point. From the later day on, the mast would have to be in both.](figs/04-en.svg)
+
+So take any two different places $L$ and $M$. The distance between them is $|L-M|$, and half of it is our $\varepsilon$. The bands round $L$ and round $M$ then have no point in common. If a sequence went to both, there would be a day from which it is in the first band and a day from which it is in the second, and on the later one it would have to be in both. That cannot be. This proves:
+
+**A sequence has at most one limit.**
+
+Because of this we may say **the** limit, as one says "the" harbour, and give it a name of its own:
+
+$$\lim_{n\to\infty}a_n=L.$$
+
+It is read "the limit of $a_n$, as $n$ goes to infinity, is $L$". Before today this name would have been a risk. A name that could belong to two numbers is of no use in a calculation.
+
+::: {.verse}
+**Two Harbours**
+
+| Two harbours had a carpet each,
+| A band, a flag, a printed speech.
+| "She comes to twelve!" "She comes to me!"
+| And both had sworn it solemnly.
+|
+| But when the later day was due,
+| She could not keep so near the two.
+| She lay between them, by the goat,
+| Who ate the speeches, not the boat.
 :::
 
-It is hard to sleep when two people are hammering. It is harder when they do not hammer in time.
+## The goat wins
 
-A little before midnight Oliver put his coat on over his pyjamas and climbed up on deck. The fog had a yellow spot on the left and a yellow spot on the right. He held the lantern up. In front of him was a long wall of stone, and somebody had painted a mark on it for each metre. At mark 12 the long sailor was nailing down a gangplank. At mark 18 the short sailor was nailing down a gangplank.
+At most one: this can also be none of the two. Alice wrote the list as a formula. On evening $n$ the mast is at
 
-"What do you need two for?" called Oliver.
+$$a_n=14+\frac{12\cdot(-1)^n}{n}.$$
 
-"We don't," said the long sailor. "We need mine."
+On odd evenings something is taken away from 14, and on even evenings something is added. The distance to 14 is $\frac{12}{n}$ each time, and we know from the lamps that such a fraction gets below each $\varepsilon$: take $n$ above $\frac{12}{\varepsilon}$. So the boat goes to 14, and 14 metres along the quay is the shed of the goat.
 
-"He has got it wrong," said the short one. "She comes to rest here. I swear it."
+The goat had no carpet, no flag and no band. It looked at the mail boat, and then it began to eat the nearer of the two speeches.
 
-"She comes to rest *here*," said the long one. "I swear it too, and I'm the elder."
+## One carpet for all evenings
 
-It was about the boat. She hung by one line from the post in the river, and the current pushed her along the wall, and then the slack water pushed her back again, and she did not know yet what she wanted. Sooner or later she would lie still. Then there had to be a gangplank exactly in front of her door, for in the morning all the sacks had to go ashore. They had to be weighed there. And whoever had built his plank in the wrong place had to carry all forty-one of them.
+It is hard to be angry with a goat, so the harbour masters became angry with the costs. If the boat was going to swing in front of the quay for ever, they could at least share a carpet. It should be so long that the mast is in front of it on each evening, the first, the hundredth, and all others. How long is that?
 
-"*How near* does she come to you?" asked Oliver.
+Oliver was afraid of an endless carpet. There are endlessly many evenings, and who knows what the boat will do on evening 5,000? But the limit knows something about evening 5,000. Ask for a nearness of 1 metre. Since $\frac{12}{n}$ is less than 1 for $n$ above 12, the mast is between 13 and 15 from evening 13 on. That is 2 metres of carpet for endlessly many evenings.
 
-It had slipped out. He noticed it himself.
+What is left? The evenings 1 to 12. The boat went far on them, but there are only twelve. Among twelve numbers there is a smallest and a largest, and one finds them by looking: 2 on evening 1, and 20 on evening 2. So a carpet from 2 to 20 is enough for all evenings together.
 
-The two looked at each other. "As near as you like," said the long sailor.
+![Figure 5. Twelve evenings, one by one, and then the band for all the rest. A carpet from 2 to 20 is long enough for ever.](figs/05-en.svg)
 
-"To me too," said the short one. "Just wait long enough."
+A sequence that has such a carpet is called **bounded**. This means that there are two numbers with all terms between them. The argument did not need the number 12, or the boat. Each sequence with a limit stays within 1 of the limit from some day $N$ on, and before $N$ there are only finitely many terms. Therefore:
 
-## One mark for each bell
+**A sequence that converges is bounded.**
 
-On this boat one of them rings the bell each hour in fog, so that others know that there is somebody. Oliver took over the night watch. He would not have slept anyhow. At each stroke of the bell he held the lantern to the wall, looked at which mark the door stood, and wrote it into Alice's notebook.
+The word "finitely" does the work here. A finite list has a largest number, but an endless list need not have one. The list 1, 2, 3, ... has none. Even the list $\frac12,\frac23,\frac34,\ldots$ has none, although all its numbers are less than 1: after each of them comes a larger one. That is why we could not say at once "take the largest of all places".
 
-At midnight she was at 22.
+## The carpet does not make a harbour
 
-At one o'clock she was at 10.
+Oliver asked whether it works the other way round. If the carpet is long enough for ever, does the boat come to rest somewhere? He could answer this himself. The jumping lamps 12, 28, 12, 28, ... have a carpet from 12 to 28, and they have no limit. To be kept in is not the same as to settle down, as every goat knows.
 
-"See?" said the long sailor. "Past you and over to me."
+But the sentence is useful from its other end. On the third day a raft came down the river without a rope. It drifted 2 metres along the quay each day: 2, 4, 6, 8, .... No carpet is long enough for it. If somebody lays out 1,000 metres, the raft is beyond the end on day 501. So it has no limit, and we do not have to try one place after the other. If it had one, it would have a carpet.
 
-At two o'clock she was at 16. "See?" said the short one. "Back again."
+| Sequence | Is there a carpet? | Is there a limit? |
+|---|---|---|
+| the mail boat, $14+\frac{12\cdot(-1)^n}{n}$ | yes, from 2 to 20 | yes, 14 |
+| the jumping lamps, 12, 28, 12, 28, ... | yes, from 12 to 28 | no |
+| the raft, 2, 4, 6, 8, ... | no | no, and this follows at once |
 
-At three she was at 13, and at four at 14.5. The two of them had stopped hammering. They sat on their planks, let their legs hang down and drank tea out of the same can. At each bell one of them said "See?", and neither of them ever doubted anything.
+The fourth case is missing in the table, and it always will be: a limit without a carpet.
 
-![Figure 1. The quay in the night. The two planks are nailed down at 12 and at 18, and Oliver stands in the middle. The numbers in the circles tell at which bell the door of the boat was there.](figs/1-quay.svg)
+![Figure 6. Three sequences and their carpets. Only the first one has a limit. The raft leaves every carpet, so it cannot have one.](figs/06-en.svg)
 
-At five o'clock she was at 13.75. Oliver looked at the six numbers. Twenty-two, ten, sixteen, thirteen, fourteen and a half, thirteen and three quarters. He no longer knew what to think of them, and it made him cross, because there were two people who knew.
+## The road so far
 
-He climbed down to the quay with the lantern and walked from one plank to the other. It was six metres. In the middle he stopped. Mark 15.
+![Figure 7. From two promises to one limit, and from the limit to the carpet.](figs/07-en.svg)
 
-"If I stand here," he said slowly, "then each of you is three metres away from me."
+From the later of two days both promises must hold, so no sequence goes to two places. After the day for the nearness 1 only finitely many terms are left over, so a sequence with a limit is bounded.
 
-"So what?" said the long sailor.
-
-"You swear that she comes as near to you as I like. Then I say: three metres. *Nearer* than three metres, please, and from some bell on always."
-
-"She'll do that with her eyes shut."
-
-"Then from that bell on she's on *your* side of me. She can't be here where I stand, for that's three metres already." He turned round. "And you swear the same. So from some bell on she is on your side of me. Always."
-
-"Naturally," said the short sailor.
-
-"One of the two bells comes later," said Oliver. "When it has rung, you both want to be right. So what about the next one? *Where is she then?*"
-
-Which of the two sailors is right, the one at 12 or the one at 18? You know the six marks. Decide it before you read on.
-
-Nobody said anything. One heard the water. It is a strange thing to see two people understand at the same moment that they have only one boat.
-
-"She'd have to be there and there," said the long sailor.
-
-"She can't do that," said Oliver. "Nobody can. It doesn't matter what she does all night. She can't come to rest in two places."
-
-It was the first thing for a day and a half that he had found out by himself. He would have liked to tell somebody. But only Euclid was awake, and he was sitting on mark 14 and washing himself.
-
-![Figure 2. The boat at the bells 1 to 10, and the two strips of three metres on each side of 12 and of 18. They touch at 15 and have no point in common. From some bell on she would have to be in both.](figs/2-strips.svg)
-
-## Not him either
-
-"So one of them is lying," said Alice. She had come up with a blanket round her shoulders.
-
-"*At least* one," said a voice from inside the blanket behind her. It was the professor. He had been listening for quite a while, and he had enjoyed it.
-
-Since three o'clock the boat had been on the side of the long sailor each time. He pointed this out to them. He had already begun to stack the sacks for the short one. "That's me, then," he said.
-
-"How near does she come to you?" asked Oliver.
-
-"I've told you. As near as..."
-
-"One metre," said Oliver.
-
-They waited for the next bell and for the one after that. At six o'clock she was at 14.125, and at seven at 13.94. The swings were getting so small that one had to look for them, and each was half as wide as the one before. She did not come within a metre of twelve again. She was coming to rest, that was true. She was doing it at mark 14, between the two of them, in front of nobody's plank. Euclid had to get up.
-
-The two sailors looked at the cat with some bitterness.
-
-So each of them carried twenty sacks. The forty-first was carried by the long sailor and the short sailor together, and one could hear them quarrel all the way about who was walking in front.
-
-## Straw for every bell
-
-It had become light in the meantime, or at least white. Palsev came out, and the first thing she saw was a long scratch on her boat.
-
-"The wall has done that," she said. "I want straw mats on it. At each place where she can come with her door, for as long as she's hanging here. How many metres?"
-
-"But she never stops," said Oliver. "Not quite. She swings less and less, but there's a bell every hour, and if nobody stops ringing, that makes infinitely many. She might need infinitely many mats."
-
-Alice counted something on her fingers. She used up only three.
-
-"No," she said. "You've got it in the notebook. She goes to fourteen. So name something. Two metres. From the bell at three o'clock on she's always nearer than two metres. That's all the bells there are, for ever, and they all fit between 12 and 16."
-
-"And before that?"
-
-"Before that there are only *three*. Twenty-two, ten and sixteen. You can walk to three places and look at them." She drew a line from 10 to 22. "Twelve metres of straw. That's enough until the end of the world."
-
-![Figure 3. All the bells together. From the fourth one on they fit into the green strip, and before that there are only three. So one piece of straw from 10 to 22 is enough for all of them.](figs/3-straw.svg)
-
-Oliver thought about it. The last bells are infinitely many, but the limit holds them together. The first ones are held together by nothing, but one can count them. It was a little like packing for a journey with a very large family.
-
-::: {.play #two-planks}
-![](figs/play-still.svg)
-
-**Where will she rest?** Nail down two planks and ring the bell. The two coloured strips reach up to the middle between the planks. Can you find places so that from some bell on both sailors are right? Then lay the straw: it must cover every place where the door ever comes, also at the bells that you have not heard. There are four boats, and one of them never comes to rest. On paper you need a ruler, a coin for the boat and somebody who secretly has a rule for the row.
-:::
+The bands were paid and went home, in opposite directions. The harbour masters rolled up one carpet each. But the mail in the boat was too heavy for the shallow water by the goat's shed, and half of it had to go into a second boat. A rope was tied between the two, and the landlady looked at the rope and thought of her washing. If each of two boats comes to rest, what does the rope between them do?
 
 ## The mathematical secret
 
-A sequence cannot have two limits. This is the proof, and Oliver has already given it on the quay. Suppose that $a_n\to L$ and $a_n\to M$, and that $L$ and $M$ are different. Name half of their distance:
+> **The limit is unique.** If $a_n\to L$ and $a_n\to M$, then $L=M$. The limit is written $\displaystyle\lim_{n\to\infty}a_n$.
+>
+> A sequence is **bounded** when there is a number $B$ with $|a_n|\le B$ for all $n$.
+>
+> **Each convergent sequence is bounded.** So a sequence that is not bounded diverges. A bounded sequence can diverge too.
 
-$$\varepsilon=\frac{|L-M|}{2}.$$
+How to read the signs: $\lim$ is short for "limit". The words $n\to\infty$ below it say that $n$ runs through 1, 2, 3, ... without end. The sign $\infty$ is no number here, and lamp $\infty$ does not exist. The number $B$ is a carpet from $-B$ to $B$. If all terms are between two numbers, such a $B$ exists: for the boat, $B=20$.
 
-From some index on $|a_n-L|<\varepsilon$. From some index on $|a_n-M|<\varepsilon$. From the later one of the two on, both hold. But then one could walk from $L$ to $a_n$ and from there to $M$, and
+**Proof that the limit is unique.** Suppose $L\ne M$, and let $\varepsilon=\frac12|L-M|$. From some $N_1$ on we have $|a_n-L|<\varepsilon$, and from some $N_2$ on we have $|a_n-M|<\varepsilon$. Let $n$ be the larger of $N_1$ and $N_2$. The way from $L$ to $M$ is not longer than the way from $L$ over $a_n$ to $M$, so
 
 $$|L-M|\le|L-a_n|+|a_n-M|<\varepsilon+\varepsilon=|L-M|.$$
 
-A number would be less than itself. So there is only one limit, and for this reason one may write $\lim a_n=L$ with an equals sign, as if it were a number like any other one. Uniqueness says "at most one". It does not say that there is one.
+A number is not less than itself. So $L\ne M$ was wrong.
 
-The second thing is the straw. A sequence is **bounded** if there is one number $M$ with $|a_n|\le M$ for all $n$.
+**Proof that $(a_n)$ is bounded when $a_n\to L$.** Take $\varepsilon=1$ and its index $N$. For $n\ge N$ we have $|a_n|<|L|+1$. So the largest of the numbers $|a_1|,\ |a_2|,\ \ldots,\ |a_{N-1}|$ and $|L|+1$ is a $B$ that works. There is a largest one, because the list is finite.
 
-> Each convergent sequence is bounded.
+## Alice's notebook
 
-Take $\varepsilon=1$. From some index $N$ on all the terms lie between $L-1$ and $L+1$. Only $a_1,\ldots,a_{N-1}$ are left. They are finitely many, so one of them is the largest and one of them is the smallest. One interval holds them all.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| At most one limit | Two harbours and one mast | Say "the limit" and calculate with it |
+| The later of two days | Day 130, when both signs must be true | Use two promises at the same time |
+| Half of the distance | Two bands that do not meet | Keep two places apart |
+| Bounded | A carpet that is long enough for ever | Know that no term runs away |
+| Finite and endless lists | Twelve evenings, and then the band | Know when there is a largest number |
+| Unbounded | The raft without a rope | See at once that there is no limit |
 
-It does not work the other way round. The west arm behind the inn, 10, 30, 10, 30, is bounded and goes nowhere. But one can use the sentence to say no. If a row has no straw that is long enough, it has no limit, and one need not look for it.
+## Think about it
 
-## Puzzles
+1. A third harbour opens at 14.1 metres. Which nearness shows that the boat does not go there, and from which evening on?
+2. The first twelve evenings of the boat are changed: on evening 7 she is suddenly 3,000 metres away. Is the sequence still bounded? Does it still go to 14?
+3. A sequence is not bounded, but every second term is 5. Can it have a limit?
 
-1. The door of another boat stands at $a_n=1+\dfrac{6(-1)^n}{n}$. Where does it come to rest? From which place to which place must the straw go?
-2. A third sailor comes and swears on mark 14.01. How near do you name for him?
-3. A boat stands at mark 5 at almost every bell. Only at each tenth bell she is at the mark that has the number of the bell: at 10, then at 20, then at 30. Is there enough straw? Does the row have a limit?
-
-::: answers
-**1.** It rests at 1. The bells begin with $-5$, 4, $-1$, 2.5, $-0.2$, 2, and from the seventh one on the door is nearer than one metre to 1. So the straw goes from $-5$ to 4. **2.** Name half a centimetre. From some bell on she is nearer than half a centimetre to 14, and then she is farther than half a centimetre from 14.01. It does not help the sailor that nobody can see it. **3.** No, no straw is long enough, and so the row has no limit. It does not matter that she rests at 5 nine times out of ten. Behind each bell there is another one at which she is far away.
+::: {.answers}
+**Answers.** 1. The two places are 0.1 metres apart, so take half of this, 0.05. The boat is within 0.05 of 14 when $\frac{12}{n}<0.05$, which is from evening 241 on. From then on she is never within 0.05 of 14.1. 2. Yes, and yes. The carpet must now reach to 3,000, but it still has an end. The limit does not care about finitely many terms. 3. No. A sequence with a limit is bounded, so this one has none. The fives do not help: they are only visits.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real boat has no rule. Wind and current push her, and no swing is exactly half of the last one. After a few hours one can also no longer see her move, and then for a sailor she is at rest. Our boat never lies exactly at 14. She only goes there, as the lamps go to twenty. Besides, the boat also moves between two bells, and at these moments nobody wrote anything down. At midnight she was at 22, but she may have been a little farther out before that. The straw of the tale covers the bells. For the time between them one needs a rule for each moment, and rules of this kind come later in this volume.
+**A buoy has a carpet and no fixed place.** On a sea chart a buoy is printed as one point. The rules of the United States say that this point is only approximate. A buoy hangs on a mooring line, and it moves with the wind and the current. The length of the line gives a "watch circle", and the buoy can be expected to move within this circle. So its place is bounded, but nobody promises that it settles down. A careful sailor does not rely on the buoy alone and also takes bearings from beacons or landmarks on shore.
 
-## On the landing
+*Source: Code of Federal Regulations, Title 33, § 62.23, "Beacons and buoys", Legal Information Institute, Cornell Law School.*
 
-While they were laying the mats the two sailors sang. It was the first thing they had agreed on since Monday, and it was about themselves.
+**Who drew the arrow?** Karl Weierstrass wrote $\lim$ in the 1850s, but with $x=c$ below it, and not with an arrow. The arrow came with John Gaston Leathem, in a small book on integrals in physics from 1905. Three years later two well-known textbooks, by Bromwich and by Hardy, used it, and it spread. In 1925 Leathem complained in a preface that the arrow had been credited to another writer, who had used it without saying where it came from. So even the arrow had two harbours that claimed it.
 
-::: verse
-| Two sailors swore by plank and nail
-| that she would rest with each.
-| One boat can never lie at rest
-| at two ends of a beach.
-| Stand in the middle with a lamp
-| and watch her, late and long.
-| If she stays here, then he was wrong.
-| If there, the other's wrong.
-:::
-
-"And if she stays with neither?" asked the professor, who was holding a mat the wrong way round.
-
-"Then the song would be longer," said the short sailor.
-
-Palsev had the sacks on the scales. She was not singing. She wrote down a number, and she crossed it out and weighed everything again.
-
-"Too heavy," she said. "Behind the next bend the storm has put sand into the river. There's a shallow reach of four kilometres. With all this in her she'll sit on the bottom." She looked along the quay. At its end there lay an old barge that had once carried stone for the locks. It had no mast and no wheel, but it had no hole either. "She takes one half, and that thing takes the other."
-
-"And how do we get across?" asked Alice.
-
-They all looked at the plank that was left over. The long sailor stood in front of it and spread his arms.
-
-"Mine isn't left over," he said. "Mine is only *two metres wrong*."
-
-In the end they took both. One went to mark 14, and the other one became a bridge to the second boat.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the sign comes from · A small arrow with an owner**
-
-We write $a_n\to L$. The arrow for "tends to" is not old. John Leathem used it in 1905 in a small book on surface and volume integrals. In 1908 it appeared in two books that many people read, one by Bromwich and one by Hardy, and so it spread. In a later book of Leathem one can read what he thought of this. The arrow had been "erroneously attributed to another writer owing to its use, with inadvertent omission of acknowledgment, in an important book published three years later." He does not say which book. Three years after 1905 is 1908.
-
-*Source: Jeff Miller, "Earliest Uses of Symbols of Calculus", MacTutor, University of St Andrews.*
-:::
-
-::: card
-**At work today · A circle in the law**
-
-A buoy in the sea does not lie still. It hangs on a chain, and the chain has a length. So there is a circle that it does not leave as long as the chain holds. In the United States this circle has a name in the law: "The mooring lengths define a 'watch circle', and buoys can be expected to move within this circle." The same paragraph warns that the place of a buoy on the chart is only approximate. Nobody promises a sailor where the buoy is at this moment. The law only says where to expect it.
-
-*Source: Code of Federal Regulations of the United States, title 33, section 62.23, "Beacons and buoys".*
-:::
-
-::: links
-**Next tale:** 2.4, *Two Boats on One Rope*. Two boats swing, a rope hangs between them, and Oliver fears for the lanterns on it.
-
-**Look back:** 2.2, *Name How Near*. There Oliver named the nearness and lost. Here he names it again.
-
-**A postcard from the station S23** (The Harbour Compass): *"Dear Oliver, here a needle also swings past the north and back. We have never seen it stop at two norths. We have seen two captains. Edmund & Sons, Harbour Branch."*
-
-**In the Math3 Handbook:** N1, section 2.3, theorem `thm:limit-unique`, definition `def:bounded-sequence`, proposition `prop:convergent-bounded`, example `ex:seq-bound-numbers`.
-:::
+*Source: J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics Archive, University of St Andrews.*

@@ -1,216 +1,167 @@
 ---
 title: Không thể cập hai bến
+form: 2
+quote: "Sáu mươi năm nay chúng tôi không nói với bến bên kia câu nào. Chúng tôi chỉ thổi to hơn thôi."
+by: "Người thổi trombone của bến tây"
 ---
 
-::: sofar
-**Chuyện đã qua.** Con thuyền thư đang đi trong sương mù lên các cửa âu, và chập tối thứ Bảy nó phải có mặt ở đó. Ở quán trọ, Oliver đã thua cá Alice, vì cậu nói gần bao nhiêu thì cô cũng có một sợi thừng cho nó. Từ lúc ấy cậu ít nói hẳn, và trong túi cậu có một hạt anh túc. Chập tối, bác Palsev buộc thuyền vào một cái cọc cao cạnh một bến đá cũ. Hai người thủy thủ, mỗi người một cái búa, đã lên bờ.
+Bên quán trọ có hai cái bến, cách nhau sáu mét, và bến nào cũng có một tấm thảm đỏ, một lá cờ, một ban kèn đồng. Bến tây ở mét 12 dọc theo bờ kè, đo từ cửa quán. Bến đông ở mét 18. Giữa hai bến là chuồng của một chú dê, và chú dê này có chính kiến riêng về kèn trombone.
+
+Cả hai bến đều đang đợi thuyền thư. Thuyền buộc vào một sợi dây dài giữa dòng nước, đung đưa dọc bờ kè, và tối nào người ta cũng ghi lại được chỗ của cột buồm. Ông trưởng bến tây đã sơn sẵn một tấm biển: *Thuyền sẽ về bến này.* Bà trưởng bến đông cũng sơn một tấm y như thế, nhưng to hơn.
+
+Oliver đã phải rửa bốn mươi cái đĩa vì lời đánh cược trên tường, nên cậu hiểu tấm biển ấy nghĩa là gì. Từ một tối nào đó trở đi, thuyền phải luôn ở gần bến đến mức ai đòi bao nhiêu cũng được. Câu "thuyền về mét 12" nói đúng điều đó, mà câu "thuyền về mét 18" cũng vậy. Cả hai câu có thể cùng đúng không?
+
+![Hình 1. Hai bến, ở mét 12 và mét 18 dọc bờ kè. Ta đo chỗ của cột buồm.](figs/01-vi.svg)
+
+Cậu nghĩ là được, miễn thuyền đủ dài, mũi ở bến này còn đuôi ở bến kia. Nhưng lời cược nói về cột buồm, mà thuyền chỉ có một cột.
+
+## Mỗi người đã thấy gì
+
+Hai vị trưởng bến không nói dối. Mỗi người giữ một bản ghi, và bản nào cũng chính xác.
+
+| Tối thứ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Chỗ của cột buồm | 2 | 20 | 10 | 17 | 11,6 | 16 | 12,3 | 15,5 |
+
+Ông trưởng bến tây chỉ ra bờ kè vào những tối lẻ, vì tối chẵn ông bận đánh bài. Ông đã thấy 2; 10; 11,6; 12,3. Bà trưởng bến đông thì ra vào những tối chẵn. Bà đã thấy 20; 17; 16; 15,5, và bà vẫn chưa lo gì cả.
+
+![Hình 2. Chỗ của cột buồm trong những tối đầu. Mỗi vị trưởng bến chỉ nhìn thấy một nửa số điểm.](figs/02-vi.svg)
+
+Ta có thể ngồi chờ xem sao. Nhưng tối này rồi lại đến tối khác, không có tối cuối cùng, mà Alice thì không muốn chờ. Cô bé muốn biết hai lời hứa như thế có sống chung được với nhau không, dù là thuyền nào, dù là bến nào.
+
+## Ngày muộn hơn
+
+Cô coi cả hai lời hứa là thật, rồi yêu cầu hai bên cùng một độ gần: 3 mét. Đó là một nửa quãng đường từ bến này sang bến kia.
+
+Bến tây phải nêu một ngày. "Từ ngày 100," ông trưởng bến nói. Bến đông cũng phải nêu một ngày. "Từ ngày 130," bà hàng xóm đáp. Cả hai đều rất tự hào về con số của mình.
+
+Vào ngày 130 thì điều gì phải đúng? Lời hứa của bến tây có hiệu lực từ ngày 100, nên ngày 130 vẫn còn hiệu lực. Cột buồm cách mét 12 chưa đến 3 mét, tức là ở **trước mét 15**. Lời hứa của bến đông bắt đầu từ ngày 130. Cột buồm cách mét 18 chưa đến 3 mét, tức là ở **sau mét 15**. Không có cột buồm nào trong cùng một tối vừa ở trước mét 15 vừa ở sau mét 15. Vậy ít nhất một trong hai tấm biển là sai.
+
+![Hình 3. Mỗi lời hứa có ngày bắt đầu của mình. Kể từ ngày muộn hơn, cả hai lời hứa đều phải giữ.](figs/03-vi.svg)
+
+Hai con số 100 và 130 chẳng góp công gì trong lập luận này. Nếu hai vị trưởng bến nói 7 và 9 triệu, ta sẽ nhìn vào ngày 9 triệu. Ta chỉ dùng một điều: **ngày muộn hơn** trong hai ngày thì không sớm hơn ngày nào cả. Còn con số 3 mét thì có góp công. Với 5 mét sẽ chẳng suy ra được gì, vì cột buồm ở mét 15 cách cả hai bến chưa đến 5 mét. Hai dải phải hẹp đến mức không chạm vào nhau.
+
+![Hình 4. Hai dải rộng 3 mét mỗi phía không có điểm nào chung. Kể từ ngày muộn hơn, cột buồm sẽ phải nằm trong cả hai dải.](figs/04-vi.svg)
+
+Giờ hãy lấy hai nơi khác nhau bất kỳ là $L$ và $M$. Khoảng cách giữa hai nơi là $|L-M|$, và ta chọn $\varepsilon$ bằng một nửa số đó. Khi ấy dải quanh $L$ và dải quanh $M$ không có điểm chung. Nếu một dãy đi về cả hai nơi, sẽ có một ngày mà từ đó dãy ở trong dải thứ nhất, và một ngày mà từ đó dãy ở trong dải thứ hai. Đến ngày muộn hơn, dãy phải ở trong cả hai dải. Điều đó không thể xảy ra. Ta đã chứng minh:
+
+**Một dãy số có nhiều nhất một giới hạn.**
+
+Nhờ thế ta được phép gọi đó là giới hạn **của dãy**, như người ta gọi "cái bến ấy" khi chỉ có một bến, và đặt cho giới hạn một ký hiệu riêng:
+
+$$\lim_{n\to\infty}a_n=L.$$
+
+Ký hiệu này đọc là "giới hạn của $a_n$ khi $n$ tiến ra vô cực bằng $L$". Trước hôm nay, dùng ký hiệu ấy là liều. Một cái tên có thể thuộc về hai con số thì không đem vào phép tính được.
+
+::: {.verse}
+**Hai bến một thuyền**
+
+| Hai bên hai thảm đỏ au,
+| Hai ban kèn thổi tranh nhau đón thuyền.
+| Bên nào cũng hứa thề liền:
+| Từ ngày ấy sẽ nằm yên bến nhà.
+|
+| Đến ngày muộn nhất, hóa ra
+| Gần hai bến ấy thuyền ta chịu rồi.
+| Thuyền nằm trước chú dê thôi,
+| Diễn văn dê xực, kèn ngồi ngó nhau.
 :::
 
-Nghe hai người đóng đinh thì khó ngủ. Nghe hai người đóng đinh mà không cùng nhịp thì còn khó hơn.
+## Chú dê thắng cuộc
 
-Gần nửa đêm, Oliver khoác áo ra ngoài bộ đồ ngủ rồi trèo lên boong. Trong sương mù có một đốm vàng bên trái và một đốm vàng bên phải. Cậu giơ đèn lên. Trước mặt cậu là một bức tường đá dài, trên đó có ai đã sơn từng vạch, mỗi mét một vạch. Ở vạch 12, người thủy thủ cao đang đóng một tấm ván cầu. Ở vạch 18, người thủy thủ thấp cũng đang đóng một tấm ván cầu.
+Nhiều nhất một, nghĩa là cũng có thể chẳng bến nào trong hai bến ấy. Alice viết bản ghi thành công thức. Vào tối thứ $n$, cột buồm ở mét
 
-"Sao phải cần đến hai tấm ạ?" Oliver gọi.
+$$a_n=14+\frac{12\cdot(-1)^n}{n}.$$
 
-"Có cần đâu," người thủy thủ cao nói. "Chỉ cần tấm của tôi thôi."
+Tối lẻ thì 14 bị bớt đi một ít, tối chẵn thì được thêm một ít. Khoảng cách tới 14 lần nào cũng là $\frac{12}{n}$, và nhờ những ngọn đèn ta đã biết phân số như thế rồi sẽ nhỏ hơn mọi $\varepsilon$: chỉ cần $n$ lớn hơn $\frac{12}{\varepsilon}$. Vậy thuyền đi về 14, mà mét 14 dọc bờ kè chính là chuồng dê.
 
-"Lão nhầm đấy," người thủy thủ thấp nói. "Nó sẽ nghỉ ở đây. Tôi thề."
+Chú dê không có thảm, không có cờ, cũng không có ban kèn. Chú nhìn chiếc thuyền thư một lúc, rồi quay sang nhai bài diễn văn nào nằm gần hơn.
 
-"Nó sẽ nghỉ ở *đây*," người cao nói. "Tôi cũng thề, mà tôi lại nhiều tuổi hơn."
+## Một tấm thảm cho mọi buổi tối
 
-Họ đang nói về con thuyền. Nó chỉ mắc bằng một sợi dây vào cái cọc giữa sông. Dòng nước đẩy nó đi dọc bức tường, rồi nước quẩn lại đẩy nó về, và nó chưa biết mình muốn gì. Sớm muộn gì nó cũng sẽ nằm yên. Lúc ấy phải có một tấm ván cầu ở ngay trước cửa thuyền, vì sáng ra mọi bao thư đều phải lên bờ để cân. Ai đóng ván sai chỗ thì người ấy phải vác cả bốn mươi mốt bao.
+Giận một con dê thì khó, nên hai vị trưởng bến quay ra giận chi phí. Nếu thuyền cứ đung đưa trước bờ kè mãi, ít ra hai bên có thể dùng chung một tấm thảm. Thảm phải đủ dài để tối nào cột buồm cũng ở trước thảm, tối đầu tiên, tối thứ một trăm và mọi tối khác. Vậy thảm dài bao nhiêu?
 
-"Nó đến gần các bác *bao nhiêu* ạ?" Oliver hỏi.
+Oliver sợ phải cần một tấm thảm dài vô tận. Có vô số buổi tối, và ai biết được tối thứ 5000 thuyền sẽ giở trò gì? Nhưng giới hạn thì biết được đôi điều về tối thứ 5000. Hãy đòi độ gần 1 mét. Vì $\frac{12}{n}$ nhỏ hơn 1 khi $n$ lớn hơn 12, nên từ tối thứ 13 trở đi cột buồm nằm giữa mét 13 và mét 15. Vô số buổi tối mà chỉ cần 2 mét thảm.
 
-Câu ấy buột ra khỏi miệng. Chính cậu cũng nhận thấy.
+Còn lại những tối nào? Từ tối 1 đến tối 12. Những tối ấy thuyền chạy khá xa, nhưng chỉ có mười hai tối. Trong mười hai con số luôn có số nhỏ nhất và số lớn nhất, cứ nhìn là thấy: 2 vào tối 1, và 20 vào tối 2. Vậy một tấm thảm từ mét 2 đến mét 20 là đủ cho tất cả các buổi tối.
 
-Hai người nhìn nhau. "Gần bao nhiêu tùy cậu," người thủy thủ cao nói.
+![Hình 5. Mười hai buổi tối xét từng tối một, rồi một dải cho tất cả các tối còn lại. Tấm thảm từ mét 2 đến mét 20 đủ dài cho mãi mãi.](figs/05-vi.svg)
 
-"Với tôi cũng thế," người thấp nói. "Cứ đợi cho đủ lâu là được."
+Dãy nào có một tấm thảm như thế thì gọi là dãy **bị chặn**. Nói cách khác, có hai con số sao cho mọi số hạng đều nằm giữa hai số ấy. Lập luận vừa rồi không cần đến số 12, cũng không cần đến con thuyền. Dãy nào có giới hạn thì kể từ một ngày $N$ nào đó đều cách giới hạn chưa đến 1, còn trước $N$ chỉ có hữu hạn số hạng. Vì thế:
 
-## Mỗi tiếng chuông một vạch
+**Dãy hội tụ thì bị chặn.**
 
-Trên con thuyền này, những hôm sương mù cứ mỗi giờ lại có người rung chuông, để thuyền khác biết ở đây có người. Oliver nhận phiên trực đêm. Đằng nào cậu cũng chẳng ngủ được. Mỗi lần chuông kêu, cậu giơ đèn về phía bức tường, xem cửa thuyền đang ở vạch nào, rồi ghi vào quyển sổ của Alice.
+Chữ "hữu hạn" ở đây gánh hết phần việc. Danh sách hữu hạn thì có số lớn nhất, còn danh sách vô hạn thì chưa chắc. Dãy 1, 2, 3, ... không có số lớn nhất. Ngay cả dãy $\frac12,\frac23,\frac34,\ldots$ cũng không có, tuy mọi số trong đó đều nhỏ hơn 1: sau mỗi số lại có một số lớn hơn. Đó là lý do ta không thể nói ngay từ đầu "hãy lấy chỗ xa nhất trong tất cả".
 
-Nửa đêm, cửa thuyền ở vạch 22.
+## Có thảm chưa chắc đã có bến
 
-Một giờ, nó ở vạch 10.
+Oliver hỏi chiều ngược lại có đúng không. Thảm đủ dài cho mãi mãi thì thuyền có dừng lại ở đâu đó không? Cậu tự trả lời được. Hàng đèn nhảy 12, 28, 12, 28, ... có tấm thảm từ 12 đến 28, mà không có giới hạn. Bị nhốt trong hàng rào không có nghĩa là chịu nằm yên, chuyện này con dê nào cũng biết.
 
-"Thấy chưa?" người thủy thủ cao nói. "Đi qua chỗ chú mà sang với tôi."
+Nhưng câu trên lại có ích khi đọc từ đầu kia. Đến ngày thứ ba, có một chiếc bè không buộc dây trôi xuống theo dòng sông. Mỗi ngày bè trôi thêm 2 mét dọc bờ kè: 2, 4, 6, 8, .... Không tấm thảm nào đủ dài cho bè. Có ai trải hẳn 1000 mét thì đến ngày 501 bè cũng đã qua khỏi đầu kia. Vậy dãy này không có giới hạn, và ta chẳng phải đem từng nơi ra thử. Giả sử có giới hạn thì đã phải có thảm.
 
-Hai giờ, nó ở vạch 16. "Thấy chưa?" người thấp nói. "Lại về rồi."
+| Dãy số | Có thảm không? | Có giới hạn không? |
+|---|---|---|
+| thuyền thư, $14+\frac{12\cdot(-1)^n}{n}$ | có, từ 2 đến 20 | có, là 14 |
+| hàng đèn nhảy, 12, 28, 12, 28, ... | có, từ 12 đến 28 | không |
+| chiếc bè, 2, 4, 6, 8, ... | không | không, và biết được ngay |
 
-Ba giờ, nó ở vạch 13, và bốn giờ ở 14,5. Hai người đã thôi đóng đinh. Họ ngồi trên hai tấm ván của mình, buông chân đung đưa, và uống trà chung một cái bình. Cứ mỗi tiếng chuông lại có một người nói "Thấy chưa?", và chẳng ai trong hai người mảy may nghi ngờ điều gì.
+Bảng này thiếu một trường hợp thứ tư, và sẽ thiếu mãi: có giới hạn mà không có thảm.
 
-![Hình 1. Bến đá trong đêm. Hai tấm ván cầu đã được đóng ở 12 và 18, còn Oliver đứng ở chính giữa. Số trong các vòng tròn cho biết cửa thuyền ở đấy vào tiếng chuông thứ mấy.](figs/1-quay.svg)
+![Hình 6. Ba dãy số và thảm của chúng. Chỉ dãy đầu có giới hạn. Chiếc bè vượt ra khỏi mọi tấm thảm nên không thể có giới hạn.](figs/06-vi.svg)
 
-Năm giờ, nó ở 13,75. Oliver nhìn sáu con số. Hai mươi hai, mười, mười sáu, mười ba, mười bốn rưỡi, mười ba phẩy bảy lăm. Cậu không còn biết nghĩ thế nào về chúng nữa, và cậu bực, vì ở đây có tới hai người biết chắc.
+## Con đường đã đi
 
-Cậu cầm đèn trèo xuống bến, đi từ tấm ván này sang tấm ván kia. Sáu mét. Đến chính giữa thì cậu dừng lại. Vạch 15.
+![Hình 7. Từ hai lời hứa đến một giới hạn, rồi từ giới hạn đến tấm thảm.](figs/07-vi.svg)
 
-"Nếu cháu đứng đây," cậu nói chậm rãi, "thì mỗi bác cách cháu ba mét."
+Kể từ ngày muộn hơn, cả hai lời hứa đều phải giữ, vì vậy không dãy nào đi về hai nơi. Sau ngày ứng với độ gần 1, chỉ còn sót lại hữu hạn số hạng, vì vậy dãy có giới hạn thì bị chặn.
 
-"Thì sao?" người thủy thủ cao hỏi.
-
-"Bác thề là nó đến gần bác bao nhiêu tùy cháu. Vậy cháu nói: ba mét. *Gần hơn* ba mét, và từ một tiếng chuông nào đó trở đi thì luôn luôn như thế."
-
-"Nó nhắm mắt cũng làm được."
-
-"Vậy từ tiếng chuông ấy trở đi nó ở phía *bác*. Nó không thể ở chỗ cháu đứng, vì chỗ này đã là ba mét rồi." Cậu quay lại. "Còn bác này cũng thề y như thế. Vậy từ một tiếng chuông nào đó trở đi nó ở phía bác. Luôn luôn."
-
-"Đương nhiên," người thủy thủ thấp nói.
-
-"Trong hai tiếng chuông ấy có một tiếng đến sau," Oliver nói. "Khi nó đã kêu rồi thì cả hai bác đều đòi mình đúng. Thế còn tiếng kế tiếp? *Lúc ấy thuyền ở đâu ạ?*"
-
-Ai đúng đây, người ở vạch 12 hay người ở vạch 18? Bạn đã biết sáu cái vạch. Hãy quyết định rồi hẵng đọc tiếp.
-
-Không ai nói gì. Chỉ nghe tiếng nước. Kể cũng lạ, khi được thấy hai người cùng một lúc hiểu ra rằng họ chỉ có một con thuyền.
-
-"Thế thì nó phải vừa ở đằng ấy vừa ở đằng này," người thủy thủ cao nói.
-
-"Nó không làm được đâu ạ," Oliver nói. "Chẳng ai làm được. Suốt đêm nó có làm gì cũng thế thôi. Nó không thể nghỉ ở hai chỗ."
-
-Suốt một ngày rưỡi nay, đây là điều đầu tiên cậu tự tìm ra. Cậu muốn kể cho ai đó quá. Nhưng chỉ có Euclid còn thức, mà nó thì đang ngồi ở vạch 14 liếm lông.
-
-![Hình 2. Con thuyền ở các tiếng chuông từ 1 đến 10, cùng hai dải rộng ba mét về mỗi bên của 12 và của 18. Chúng chạm nhau ở 15 và không có điểm chung nào. Từ một tiếng chuông nào đó trở đi, thuyền sẽ phải ở trong cả hai.](figs/2-strips.svg)
-
-## Cũng không phải bác ấy
-
-"Vậy là một trong hai bác nói sai," Alice nói. Cô vừa lên boong, vai quấn chăn.
-
-"*Ít nhất* một," một giọng nói vọng ra từ cái chăn đằng sau cô. Đó là giáo sư. Ông đã nghe được một lúc lâu, và ông thích lắm.
-
-Từ lúc ba giờ, tiếng chuông nào thuyền cũng ở phía người thủy thủ cao. Bác ta chỉ cho mọi người thấy điều ấy. Bác ta đã bắt đầu xếp các bao thư cho người thấp vác. "Vậy tức là tôi," bác ta nói.
-
-"Nó đến gần bác bao nhiêu ạ?" Oliver hỏi.
-
-"Tôi nói rồi mà. Gần bao nhiêu tùy..."
-
-"Một mét," Oliver nói.
-
-Họ đợi tiếng chuông sau, rồi tiếng sau nữa. Sáu giờ, thuyền ở 14,125, và bảy giờ ở 13,94. Nó lắc nhẹ đến nỗi phải để ý mới thấy, và lần nào cũng chỉ rộng bằng nửa lần trước. Nó không trở lại gần vạch mười hai dưới một mét nữa. Đúng là nó đang dần nằm yên. Nhưng nó nằm ở vạch 14, giữa hai người, chẳng trước tấm ván của ai cả. Euclid đành phải đứng dậy.
-
-Hai người thủy thủ nhìn con mèo với vẻ cay đắng.
-
-Thế là mỗi người vác hai mươi bao. Bao thứ bốn mươi mốt thì người cao và người thấp cùng khiêng, và suốt dọc đường người ta nghe họ cãi nhau xem ai được đi trước.
-
-## Rơm cho mọi tiếng chuông
-
-Trong lúc ấy trời đã sáng, hay ít ra cũng đã trắng. Bác Palsev bước ra, và thứ đầu tiên bác thấy là một vết xước dài trên thuyền của mình.
-
-"Bức tường làm đấy," bác nói. "Tôi muốn trải nệm rơm lên đó. Trải ở mọi chỗ mà cửa thuyền có thể đến, trong suốt thời gian nó còn mắc ở đây. Hết bao nhiêu mét?"
-
-"Nhưng nó có dừng đâu ạ," Oliver nói. "Không dừng hẳn. Nó lắc càng lúc càng ít, nhưng giờ nào cũng có một tiếng chuông, và nếu không ai thôi rung thì sẽ có vô hạn tiếng chuông. Biết đâu lại cần vô hạn tấm nệm."
-
-Alice đếm gì đó trên đầu ngón tay. Cô chỉ dùng hết ba ngón.
-
-"Không đâu," cô nói. "Anh ghi cả trong sổ rồi còn gì. Thuyền đi về mười bốn. Vậy anh cứ nói một số đi. Hai mét. Từ tiếng chuông lúc ba giờ trở đi, lúc nào nó cũng gần hơn hai mét. Đấy là tất cả các tiếng chuông, mãi mãi, và tất cả đều nằm gọn giữa 12 và 16."
-
-"Thế còn trước đó?"
-
-"Trước đó chỉ có *ba* tiếng thôi. Hai mươi hai, mười và mười sáu. Có ba chỗ thì mình đi đến tận nơi mà xem được." Cô kẻ một vạch từ 10 đến 22. "Mười hai mét rơm. Đủ dùng cho đến ngày tận thế."
-
-![Hình 3. Tất cả các tiếng chuông. Từ tiếng thứ tư trở đi, chúng nằm gọn trong dải xanh, còn trước đó chỉ có ba tiếng. Vậy một dải rơm từ 10 đến 22 là đủ cho tất cả.](figs/3-straw.svg)
-
-Oliver ngẫm nghĩ. Những tiếng chuông về sau thì vô hạn, nhưng đã có giới hạn giữ chúng lại với nhau. Những tiếng đầu thì chẳng có gì giữ, nhưng lại đếm được. Cũng hơi giống như xếp hành lý đi chơi với một gia đình rất đông.
-
-::: {.play #two-planks}
-![](figs/play-still.svg)
-
-**Thuyền sẽ nghỉ ở đâu?** Hãy đóng hai tấm ván rồi rung chuông. Hai dải màu kéo đến chính giữa hai tấm ván. Bạn có tìm được chỗ để từ một tiếng chuông nào đó trở đi cả hai người thủy thủ cùng đúng không? Rồi hãy trải rơm: rơm phải phủ mọi chỗ mà cửa thuyền từng đến, kể cả ở những tiếng chuông bạn chưa nghe. Có bốn con thuyền, và một con không bao giờ nghỉ. Trên giấy, bạn cần một cái thước, một đồng xu làm thuyền, và một người giữ kín quy tắc của dãy.
-:::
+Hai ban kèn nhận tiền rồi ra về, mỗi ban một hướng. Mỗi vị trưởng bến cuộn lại một tấm thảm. Nhưng chỗ nước trước chuồng dê nông quá mà thuyền thư lại chở nặng, nên phải sang bớt một nửa số thư qua chiếc thuyền thứ hai. Người ta căng một sợi dây giữa hai thuyền, và bà chủ quán nhìn sợi dây mà nghĩ đến chậu quần áo của mình. Nếu thuyền nào cũng nằm yên dần, thì sợi dây ở giữa sẽ ra sao?
 
 ## Bí mật toán học
 
-Một dãy không thể có hai giới hạn. Đây là chứng minh, và Oliver đã nói nó ra trên bến rồi. Giả sử $a_n\to L$ và $a_n\to M$, mà $L$ và $M$ khác nhau. Hãy nói ra một nửa khoảng cách giữa chúng:
+> **Giới hạn là duy nhất.** Nếu $a_n\to L$ và $a_n\to M$ thì $L=M$. Giới hạn ấy được viết là $\displaystyle\lim_{n\to\infty}a_n$.
+>
+> Dãy số **bị chặn** khi có một số $B$ sao cho $|a_n|\le B$ với mọi $n$.
+>
+> **Mọi dãy hội tụ đều bị chặn.** Do đó dãy không bị chặn thì phân kỳ. Dãy bị chặn cũng có thể phân kỳ.
 
-$$\varepsilon=\frac{|L-M|}{2}.$$
+Cách đọc ký hiệu: $\lim$ là viết tắt của "limit", nghĩa là giới hạn. Mấy chữ $n\to\infty$ bên dưới cho biết $n$ chạy qua 1, 2, 3, ... không dừng. Dấu $\infty$ ở đây không phải là một số, và không có đèn số $\infty$. Số $B$ là một tấm thảm kéo từ $-B$ đến $B$. Nếu mọi số hạng nằm giữa hai con số thì luôn tìm được một $B$ như vậy: với thuyền thư, $B=20$.
 
-Từ một chỉ số nào đó trở đi, $|a_n-L|<\varepsilon$. Từ một chỉ số nào đó trở đi, $|a_n-M|<\varepsilon$. Từ chỉ số đến sau trong hai chỉ số ấy, cả hai điều cùng đúng. Nhưng khi ấy ta có thể đi từ $L$ đến $a_n$ rồi từ đó đến $M$, và
+**Chứng minh giới hạn là duy nhất.** Giả sử $L\ne M$, và đặt $\varepsilon=\frac12|L-M|$. Từ một $N_1$ nào đó trở đi ta có $|a_n-L|<\varepsilon$, và từ một $N_2$ nào đó trở đi ta có $|a_n-M|<\varepsilon$. Lấy $n$ là số lớn hơn trong hai số $N_1$ và $N_2$. Đi thẳng từ $L$ đến $M$ không dài hơn đi từ $L$ qua $a_n$ rồi đến $M$, nên
 
 $$|L-M|\le|L-a_n|+|a_n-M|<\varepsilon+\varepsilon=|L-M|.$$
 
-Thế là một số lại bé hơn chính nó. Vậy chỉ có một giới hạn, và nhờ thế ta được viết $\lim a_n=L$ với dấu bằng, như với mọi con số khác. Tính duy nhất nói "nhiều nhất là một". Nó không nói rằng có một.
+Không số nào nhỏ hơn chính số ấy. Vậy điều giả sử $L\ne M$ là sai.
 
-Điều thứ hai là chuyện rơm. Một dãy là **bị chặn** nếu có một số $M$ sao cho $|a_n|\le M$ với mọi $n$.
+**Chứng minh $(a_n)$ bị chặn khi $a_n\to L$.** Lấy $\varepsilon=1$ và chỉ số $N$ tương ứng. Với $n\ge N$, ta có $|a_n|<|L|+1$. Vậy số lớn nhất trong các số $|a_1|,\ |a_2|,\ \ldots,\ |a_{N-1}|$ và $|L|+1$ là một số $B$ dùng được. Số lớn nhất ấy tồn tại vì danh sách này hữu hạn.
 
-> Mọi dãy hội tụ đều bị chặn.
+## Sổ tay của Alice
 
-Hãy lấy $\varepsilon=1$. Từ một chỉ số $N$ nào đó trở đi, mọi số hạng nằm giữa $L-1$ và $L+1$. Chỉ còn lại $a_1,\ldots,a_{N-1}$. Chúng chỉ có hữu hạn, nên trong đó có một số lớn nhất và một số nhỏ nhất. Một khoảng là đủ chứa tất cả.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nhiều nhất một giới hạn | Hai bến và một cột buồm | Được viết $\lim$ và đem ra tính toán |
+| Ngày muộn hơn trong hai ngày | Ngày 130, khi cả hai tấm biển đều phải đúng | Dùng hai lời hứa cùng một lúc |
+| Một nửa khoảng cách | Hai dải không chạm nhau | Tách riêng hai nơi |
+| Bị chặn | Tấm thảm đủ dài cho mãi mãi | Biết không số hạng nào chạy mất |
+| Danh sách hữu hạn và vô hạn | Mười hai buổi tối, rồi đến cả dải | Biết khi nào thì có số lớn nhất |
+| Không bị chặn | Chiếc bè không buộc dây | Thấy ngay là không có giới hạn |
 
-Chiều ngược lại thì không đúng. Nhánh tây sau quán trọ, 10, 30, 10, 30, bị chặn mà chẳng đi về đâu. Nhưng ta dùng được câu ấy để nói không. Dãy nào mà rơm dài mấy cũng không đủ thì không có giới hạn, và ta khỏi phải tìm.
+## Thử nghĩ xem
 
-## Câu đố
+1. Một bến thứ ba mở ra ở mét 14,1. Độ gần nào cho thấy thuyền không về bến ấy, và từ tối thứ mấy?
+2. Mười hai tối đầu của thuyền bị sửa lại: tối 7 thuyền bỗng ở cách xa 3000 mét. Dãy còn bị chặn không? Dãy còn đi về 14 không?
+3. Một dãy không bị chặn, nhưng cứ hai số hạng thì có một số bằng 5. Dãy ấy có thể có giới hạn không?
 
-1. Cửa của một con thuyền khác ở $a_n=1+\dfrac{6(-1)^n}{n}$. Nó nghỉ ở đâu? Phải trải rơm từ chỗ nào đến chỗ nào?
-2. Một người thủy thủ thứ ba đến và thề cho vạch 14,01. Bạn sẽ nói gần bao nhiêu với người ấy?
-3. Một con thuyền gần như tiếng chuông nào cũng ở vạch 5. Chỉ ở mỗi tiếng chuông thứ mười, nó ở vạch mang đúng số của tiếng chuông: 10, rồi 20, rồi 30. Có đủ rơm không? Dãy ấy có giới hạn không?
-
-::: answers
-**1.** Nó nghỉ ở 1. Các tiếng chuông bắt đầu bằng $-5$; 4; $-1$; 2,5; $-0{,}2$; 2, và từ tiếng thứ bảy trở đi cửa thuyền cách 1 chưa đến một mét. Vậy rơm trải từ $-5$ đến 4. **2.** Hãy nói nửa xăng-ti-mét. Từ một tiếng chuông nào đó trở đi, thuyền cách 14 chưa đến nửa xăng-ti-mét, và khi ấy nó cách 14,01 hơn nửa xăng-ti-mét. Mắt không ai thấy được điều đó, nhưng người thủy thủ cũng chẳng nhờ thế mà đúng. **3.** Không, rơm dài mấy cũng không đủ, và vì thế dãy không có giới hạn. Mười lần thì chín lần nó nằm ở 5, nhưng điều ấy không giúp được gì. Sau tiếng chuông nào cũng còn một tiếng chuông mà nó ở tận đằng xa.
+::: {.answers}
+**Lời giải.** 1. Hai nơi cách nhau 0,1 mét, nên ta lấy một nửa là 0,05. Thuyền cách 14 dưới 0,05 khi $\frac{12}{n}<0{,}05$, tức là từ tối 241 trở đi. Kể từ đó thuyền không bao giờ cách 14,1 dưới 0,05 nữa. 2. Còn, cả hai. Tấm thảm bây giờ phải kéo đến 3000, nhưng vẫn có điểm cuối. Giới hạn không bận tâm đến hữu hạn số hạng. 3. Không thể. Dãy có giới hạn thì bị chặn, nên dãy này không có giới hạn. Những số 5 không cứu được gì: đó chỉ là những lần ghé qua.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một con thuyền thật thì không theo quy tắc nào. Gió và nước đẩy nó, và chẳng lần lắc nào bằng đúng nửa lần trước. Sau vài giờ thì mắt cũng không thấy nó động đậy nữa, và với người đi thuyền thế là nó đã nghỉ. Con thuyền của chúng ta không bao giờ nằm đúng ở 14. Nó chỉ đi về đó, như những ngọn đèn đi về hai mươi. Thêm nữa, giữa hai tiếng chuông thuyền vẫn đi, và những lúc ấy không ai ghi gì cả. Nửa đêm nó ở 22, nhưng có thể trước đó nó còn ra xa hơn một chút. Rơm trong truyện đủ cho các tiếng chuông. Muốn đủ cho cả khoảng giữa thì cần một quy tắc cho từng khoảnh khắc, và những quy tắc như thế sẽ đến sau, trong chính tập này.
+**Phao có thảm mà không có chỗ cố định.** Trên hải đồ, mỗi chiếc phao được in thành một điểm. Quy định của Hoa Kỳ ghi rõ điểm ấy chỉ là gần đúng. Phao buộc vào một dây neo và di chuyển theo gió, theo dòng nước. Độ dài dây neo tạo ra một "vòng canh", và có thể tin rằng phao di chuyển trong vòng ấy. Vậy vị trí của phao bị chặn, nhưng không ai hứa rằng phao sẽ nằm yên. Người đi biển cẩn thận không chỉ dựa vào phao mà còn ngắm hướng theo các cột tiêu hay vật mốc trên bờ.
 
-## Trên bến tàu
+*Nguồn: Code of Federal Regulations, Title 33, § 62.23, "Beacons and buoys", Legal Information Institute, Cornell Law School.*
 
-Trong lúc trải nệm rơm, hai người thủy thủ hát. Từ thứ Hai đến giờ đó là việc đầu tiên họ đồng ý với nhau, và bài hát nói về chính họ.
+**Ai đã vẽ mũi tên?** Vào những năm 1850, Karl Weierstrass đã viết $\lim$, nhưng bên dưới là $x=c$ chứ chưa có mũi tên. Mũi tên đến cùng John Gaston Leathem, trong một cuốn sách mỏng về tích phân dùng trong vật lý, in năm 1905. Ba năm sau, hai cuốn giáo trình nổi tiếng của Bromwich và của Hardy dùng mũi tên ấy, và từ đó ký hiệu này lan rộng. Năm 1925, trong một lời tựa, Leathem phàn nàn rằng người ta đã gán mũi tên cho một tác giả khác, người đã dùng mũi tên mà không cho biết lấy từ đâu. Hóa ra ngay cả mũi tên cũng có hai bến cùng nhận.
 
-::: verse
-| Hai anh thề bến của ta,
-| một con thuyền nhỏ sao mà cập đôi.
-| Đứng ngay chính giữa mà coi,
-| thuyền sang bên nọ thì thôi bên này.
-| Đã về một bến từ rày,
-| bến kia có đợi suốt ngày cũng không.
-| Nhưng mà chớ vội mừng lòng:
-| hai anh có thể đều trông nhầm thuyền.
-:::
-
-"Thế ai mới trông đúng?" giáo sư hỏi. Ông đang cầm ngược một tấm nệm.
-
-"Con mèo," người thủy thủ thấp nói.
-
-Bác Palsev đã đặt các bao thư lên cân. Bác không hát. Bác ghi một con số, gạch đi, rồi cân lại từ đầu.
-
-"Nặng quá," bác nói. "Sau khúc quanh tới, trận bão đã dồn cát vào lòng sông. Có một quãng cạn dài bốn cây số. Chở hết chỗ này thì thuyền sẽ ngồi xuống đáy." Bác nhìn dọc bến. Ở cuối bến có một chiếc sà lan cũ, ngày trước chở đá xây âu. Nó không có cột buồm, cũng không có tay lái, nhưng nó cũng không có lỗ thủng nào. "Thuyền tôi chở một nửa, cái của kia chở một nửa."
-
-"Thế làm sao đi từ bên này sang bên kia ạ?" Alice hỏi.
-
-Mọi người cùng nhìn tấm ván thừa. Người thủy thủ cao đứng chắn trước nó, dang hai tay.
-
-"Tấm của tôi không thừa," bác ta nói. "Tấm của tôi chỉ *sai có hai mét*."
-
-Cuối cùng họ dùng cả hai. Một tấm dời đến vạch 14, còn tấm kia thành cây cầu bắc sang con thuyền thứ hai.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Một mũi tên nhỏ có chủ**
-
-Ta viết $a_n\to L$. Mũi tên chỉ sự "tiến tới" chưa lâu đời lắm. John Leathem dùng nó năm 1905, trong một cuốn sách nhỏ về tích phân mặt và tích phân khối. Năm 1908 nó xuất hiện trong hai cuốn sách được nhiều người đọc, một của Bromwich và một của Hardy, và từ đó nó lan ra. Trong một cuốn sách về sau, Leathem cho biết ông nghĩ gì về chuyện này. Ông viết rằng mũi tên đã bị gán nhầm cho một tác giả khác, vì một cuốn sách quan trọng in ba năm sau đó có dùng nó mà vô ý quên ghi lời cảm ơn. Ông không nói là cuốn nào. Ba năm sau 1905 là 1908.
-
-*Nguồn: Jeff Miller, "Earliest Uses of Symbols of Calculus", MacTutor, Đại học St Andrews.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Một vòng tròn trong luật**
-
-Phao trên biển không nằm yên. Nó mắc vào một sợi xích, và sợi xích có độ dài của nó. Vậy có một vòng tròn mà phao không ra khỏi, chừng nào xích còn giữ được. Ở Hoa Kỳ, vòng tròn ấy có tên trong luật: *watch circle*, tạm dịch là "vòng canh". Luật viết rằng độ dài dây neo quyết định vòng ấy, và có thể trông đợi phao di chuyển ở trong đó. Cũng đoạn ấy nhắc rằng chỗ của phao trên hải đồ chỉ là gần đúng. Không ai hứa với người đi biển rằng lúc này phao ở đâu. Luật chỉ nói nên trông đợi nó ở chỗ nào.
-
-*Nguồn: Bộ Pháp điển các Quy định Liên bang Hoa Kỳ, quyển 33, mục 62.23, "Beacons and buoys".*
-:::
-
-::: links
-**Truyện sau:** 2.4, *Hai con thuyền chung một dây*. Hai con thuyền cùng lắc, giữa chúng có một sợi dây treo đèn, và Oliver lo cho những ngọn đèn ấy.
-
-**Quay lại:** 2.2, *Cứ nói gần bao nhiêu*. Ở đó Oliver nói gần bao nhiêu và thua. Ở đây cậu lại nói lần nữa.
-
-**Bưu thiếp từ ga S23** (La bàn bến cảng): *"Oliver thân mến, ở đây có cây kim cũng lắc qua lắc lại quanh hướng bắc. Chúng tôi chưa thấy nó dừng ở hai hướng bắc bao giờ. Hai ông thuyền trưởng thì thấy rồi. Edmund & Sons, chi nhánh Bến Cảng."*
-
-**Trong Math3 Handbook:** N1, mục 2.3, định lý `thm:limit-unique`, định nghĩa `def:bounded-sequence`, mệnh đề `prop:convergent-bounded`, ví dụ `ex:seq-bound-numbers`.
-:::
+*Nguồn: J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics Archive, University of St Andrews.*
