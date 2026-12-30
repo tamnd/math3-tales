@@ -9,8 +9,8 @@ TEXT = {
     'en': dict(
         plate=['The tip goes at right', 'angles to the hand.', 'In one hour: as far', 'as the hand is long.'], speed='speed of the tip', cross='Oliver’s cross',
         moon='moon', tide='high tide', day='day',
-        steps=['1 step', '2 steps', '4 steps', '12 steps'], start='start', end='after 1.2 hours',
-        zero=['the true matrix', 'the key e^x on each number'],
+        steps=['1 step', '2 steps', '4 steps', '12 steps'], start='start', end='after 1.2 hours', true='true path of the tip', dayno='4',
+        zero=['the true matrix', 'the key eˣ on each number'],
         first='first vessel', second='second vessel', degrees='degrees', at0='start', at5='minute 5',
         harbour=['before', 'first B, then A', 'first A, then B', 'both together'],
         road=[('The plate', 'x′ = Ax'), ('One short step', 'I + hA'), ('Many steps', 'powers of one matrix'),
@@ -24,10 +24,10 @@ TEXT = {
                 'Six steps: plate, short step, many steps, limit, any start, any time']),
     'vi': dict(
         plate=['Đầu kim đi vuông góc', 'với kim. Trong một giờ:', 'một quãng bằng', 'chiều dài của kim.'], speed='tốc độ đầu kim', cross='dấu của Oliver',
-        moon='trăng', tide='nước lên', day='thứ',
-        steps=['1 bước', '2 bước', '4 bước', '12 bước'], start='xuất phát', end='sau 1,2 giờ',
-        zero=['ma trận đúng', 'bấm phím e^x cho từng số'],
-        first='bình thứ nhất', second='bình thứ hai', degrees='độ', at0='lúc đầu', at5='phút thứ 5',
+        moon='trăng', tide='nước lên', day='ngày trong tuần',
+        steps=['1 bước', '2 bước', '4 bước', '12 bước'], start='xuất phát', end='sau 1,2 giờ', true='đường đi đúng của đầu kim', dayno='thứ 4',
+        zero=['ma trận đúng', 'bấm phím eˣ cho từng số'],
+        first='bình thứ nhất', second='bình thứ hai', degrees='độ', at0='lúc đầu', at5='lúc 5 phút',
         harbour=['lúc đầu', 'B trước, A sau', 'A trước, B sau', 'cả hai cùng lúc'],
         road=[('Tấm biển', 'x′ = Ax'), ('Một bước ngắn', 'I + hA'), ('Nhiều bước', 'lũy thừa một ma trận'),
               ('Giới hạn', 'e mũ tA, một chuỗi'), ('Mọi điểm xuất phát', 'chỉ nhân một lần'), ('Mọi thời điểm', 'cả tới lẫn lui')],
@@ -35,7 +35,7 @@ TEXT = {
                 'Bốn phần tư đường tròn. Đường đi 1 bước ra xa đường tròn, đường đi 2, 4 và 12 bước ở gần hơn',
                 'Sáu mũi tên nối đuôi nhau, sang phải, lên, sang trái, xuống, sang phải, lên, ngắn dần, và dừng trên đường tròn',
                 'Hai mặt đồng hồ ở thời điểm 0. Bên trái kim chỉ số ba. Bên phải kim chếch lên và dài hơn',
-                'Hai cột cho hai bình lúc đầu, 80 và 20, và hai cột ở phút thứ năm, mỗi cột có một phần cam và một phần xanh',
+                'Hai cột cho hai bình lúc đầu, 80 và 20, và hai cột lúc 5 phút, mỗi cột có một phần cam và một phần xanh',
                 'Bến cảng trong một ô vuông và ba bản bị kéo nghiêng. Hải đăng ở (1; 1), (3; 2), (2; 3) và (2,72; 2,72)',
                 'Sáu bước: tấm biển, bước ngắn, nhiều bước, giới hạn, mọi điểm xuất phát, mọi thời điểm']),
 }
@@ -65,7 +65,7 @@ def clock(t, num):
         s.rect(x + dx - 24, y + 28, 48, 24, SAND, GREY, 1, 5)
         s.text(x + dx, y + (72 if k != 1 else 88), t[word], size=14)
     s.add(f'<circle cx="{x - 52}" cy="{y + 40}" r="8" fill="#f2d98a" stroke="{INK}" stroke-width="1"/>')
-    s.text(x, y + 46, '4', size=15, bold=True)
+    s.text(x, y + 46, t['dayno'], size=15 if t['dayno'] == '4' else 14, bold=True)
     s.path(f'M{x + 34} {y + 42}q9 -9 18 0t18 0', stroke=BLUE, width=2.5)
     s.arrow(x, y, x + r, y, INK, 5, head=18)
     s.dot(x, y, INK, 7)
@@ -98,6 +98,8 @@ def steps(t, num):
     s.text(24 + r, 252, t['start'], size=14)
     cross(s, 212, 247, BLUE, 6)
     s.text(228, 252, t['end'], at='start', size=14)
+    s.line(388, 247, 418, 247, GREY, 2)
+    s.text(428, 252, t['true'], at='start', size=14)
     return s
 
 
@@ -117,6 +119,7 @@ def pieces(t, num):
     s.text(p(1, .6)[0] + 12, p(1, .6)[1], num(1.2, 1), BLUE, 'start', 16, True)
     s.text(p(.64, 1.2)[0], p(.64, 1.2)[1] - 12, num(.72, 2), ORANGE, size=16, bold=True)
     s.text(p(.28, 1.05)[0] - 10, p(.28, 1.05)[1] + 5, num(.288, 3), GREEN, 'end', 16, True)
+    s.text(p(.36, .912)[0], p(.36, .912)[1] + 19, num(.086, 3), at='middle', size=14, bold=True)
     e = p(cos(1.2), sin(1.2))
     s.text(e[0] + 14, e[1] - 38, f"{t['end']}:", at='start', size=15)
     s.text(e[0] + 14, e[1] - 17, num(cos(1.2), 3) + ('; ' if num(.5) == '0,5' else ', ') + num(sin(1.2), 3), at='start', size=15, bold=True)

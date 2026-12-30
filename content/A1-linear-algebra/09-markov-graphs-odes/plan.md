@@ -57,7 +57,7 @@ The question of the chapter: what happens in a city where the same machine runs 
 | --- | --- | --- | --- |
 | 9.1 | Three squares that each believe that they are the middle | A paper tree goes out of the café, and two false coins | If places can share chances, can people share fame? |
 | 9.2 | Three winners of one poll | Oliver has nine cups of tea with two sisters | What does a map with no arrows on it know? |
-| 9.3 | Four islands without a word for "bridge" | A bridge that grumbles | What happens between two ticks of the clock? |
+| 9.3 | Four islands (Heron, Goose, Reed, Onion) that each call themselves the mainland | A bridge that grumbles | What happens between two ticks of the clock? |
 | 9.4 | Two vessels that cannot keep a secret | Oliver waits for exactly fifty degrees | Is there one machine that jumps to any minute? |
 | 9.5 | A clock that is right about everything but the time | The clock that jumps before it is started | What will come back to rest? |
 | 9.6 | A brass band | A rumour grows from a puppy to a lion, and a sum freezes the tea | Try it at the kitchen table |

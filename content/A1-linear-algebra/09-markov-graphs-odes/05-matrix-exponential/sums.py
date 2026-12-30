@@ -80,6 +80,7 @@ if __name__ == '__main__':
     assert rounded(dot(tea(5), (80, 20)), 1) == (56.7, 43.3) and rounded(dot(tea(5), (90, 10)), 1) == (58.9, 41.1)
     assert rounded(dot(tea(-1), (80, 20)), 1) == (90.5, 9.5) and near(mul(tea(-1), tea(1)), ONE)
     assert rounded(power(tea(5), 2)[0], 3) == (.525, .475) and rounded(dot(tea(10), (80, 20)), 1) == (51.5, 48.5)
+    assert round(exp(-1.5), 3) == .223 and round(30 * exp(-1.5), 1) == 6.7 and hypot(*terms(count=11)[9]) < 2e-5
     assert expm(TROLLEY, 3) == ((1, 3), (0, 1))
     assert dot(FIRST_B, (1, 1)) == (3, 2) and dot(FIRST_A, (1, 1)) == (2, 3) and rounded(dot(BOTH, (1, 1)), 2) == (2.72, 2.72)
     assert near(BOTH, ((cosh(1), sinh(1)), (sinh(1), cosh(1)))) and round(e, 2) == 2.72

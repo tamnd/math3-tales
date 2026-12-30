@@ -3,11 +3,11 @@ title: The Clock That Was Right About Everything but the Time
 form: 2
 ---
 
-Professor Abel owned a clock that was right about everything but the time. It knew the day of the week, the age of the moon, and the hour of high tide in a harbour that nobody in the house had ever seen. It had only one hand, and this had pointed to three o'clock for as long as anybody remembered. When the professor wished to know the time, he looked at the clock with respect and then asked his watch.
+Professor Abel owned a clock that was right about everything but the time. It knew the day of the week, the age of the moon, and the hour of high tide in a harbour that nobody in the house had ever seen. It had only one hand, and this moved only when somebody wound it up. Nobody had done so for years, and it pointed to three o'clock. When the professor wished to know the time, he looked at the clock with respect and then asked his watch.
 
-On the back there was a handle, and next to it a brass plate. The maker had put on the plate how the hand moves: *The tip goes at right angles to the hand. In one hour it would go as far as the hand is long, if it went straight on.* A small arrow showed the direction, and it was the wrong way round. After this it was easier to understand why nobody asked the clock for the time.
+The handle for it was on the back, and next to it a brass plate. The maker had put on the plate how the hand moves: *The tip goes at right angles to the hand. In one hour it would go as far as the hand is long, if it went straight on.* A small arrow showed the direction, and it was the wrong way round. After this it was easier to understand why nobody asked the clock for the time.
 
-That evening the professor had to give a lecture in one hour and twelve minutes. He turned the handle, the clock began to tick, and he asked Oliver to put a chalk cross where the tip of the hand would be when he had to leave. Oliver measured and calculated and made his cross. It was on the wallpaper, some way outside the clock.
+One evening the professor had to leave for a lecture in one hour and twelve minutes. He turned the handle, the hand began to move, and he asked Oliver to put a chalk cross where its tip would be when it was time to go. Oliver measured and calculated and made his cross. It was on the wallpaper, some way outside the clock.
 
 ## One step and many steps
 
@@ -19,7 +19,7 @@ At the start this speed is $(0,1)$, straight up. Oliver went on with it for $1.2
 
 ![Figure 1. The old clock and its plate. The tip moves at right angles to the hand. Oliver's cross is on the wallpaper.](figs/01-en.svg)
 
-The speed that he used was right for the first moment and wrong for all the others, because the hand turns, and the arrow must turn with it. Alice wiped off the cross and took a shorter step. Then she looked at the plate again, and took the next. In a step of length $h$ the point $\mathbf x$ goes to $\mathbf x+hA\mathbf x$. With $I$, the matrix that changes nothing, this is $(I+hA)\mathbf x$. One step is one matrix, and $n$ equal steps are this matrix taken $n$ times.
+The speed that he used was right for the first moment and wrong for all the others, because the hand turns, and the arrow must turn with it. Alice wiped off the cross and took a shorter step. Then she looked at the plate again, and took the next. In a step of length $h$ the point $\mathbf x$ goes to $\mathbf x+hA\mathbf x$. With the identity matrix $I$, which changes nothing, this is $(I+hA)\mathbf x$. So $n$ equal steps are this matrix taken $n$ times.
 
 | Steps | Length of one step | Tip of the hand | How long the hand must be |
 |---:|---:|---:|---:|
@@ -29,13 +29,13 @@ The speed that he used was right for the first moment and wrong for all the othe
 | 12 | 6 minutes | (0.389, 0.988) | 1.062 |
 | 72 | 1 minute | (0.366, 0.941) | 1.010 |
 
-![Figure 2. The same time in 1, 2, 4 and 12 steps. The path with short steps stays near the circle.](figs/02-en.svg)
+![Figure 2. The same time in 1, 2, 4 and 12 steps. The blue cross is the true place. The path with short steps stays near the circle.](figs/02-en.svg)
 
 The rows come nearer and nearer to one place, and behind the rows the matrices come nearer to one matrix. This happens with every square matrix $A$ and every time $t$. The matrix at the end is called the **matrix exponential** and is written $e^{tA}$:
 
 $$\Bigl(I+\frac tnA\Bigr)^n\longrightarrow e^{tA}\qquad\text{when }n\text{ grows}.$$
 
-It has this name because ordinary numbers do the same. For a number $x$ the product $\bigl(1+\frac xn\bigr)^n$ comes nearer and nearer to $e^x$. And it is the machine that one wishes for when many guests bring many starts. The start stands nowhere in it. If a state follows the rule $\mathbf x'=A\mathbf x$, then after the time $t$ it is $e^{tA}\mathbf x(0)$, whatever $\mathbf x(0)$ was.
+It has this name because ordinary numbers do the same. For a number $x$ the product $\bigl(1+\frac xn\bigr)^n$ comes nearer and nearer to $e^x$. With $x=-0.3$ and $n=1000$ this was the $0.9997^{1000}$ of the last tale. And it is the machine that one wishes for when many guests bring many starts, because it does not ask for the start. If a state follows the rule $\mathbf x'=A\mathbf x$, then after the time $t$ it is $e^{tA}\mathbf x(0)$, whatever $\mathbf x(0)$ was.
 
 ## A walk that has no last step
 
@@ -43,23 +43,23 @@ But nobody can take infinitely many steps before a lecture. So Alice multiplied 
 
 $$\Bigl(I+\frac t2A\Bigr)^2=I+tA+\frac{t^2}4A^2.$$
 
-With $n$ steps the beginning $I+tA$ is always the same. To get $A^2$, one must choose two of the $n$ brackets. That can be done in $\frac{n(n-1)}2$ ways, and each way brings $\frac{t^2}{n^2}A^2$. When $n$ is large, this makes $\frac12t^2A^2$ in all. For $A^3$ the number in front comes to $\frac16$, for $A^4$ to $\frac1{24}$, with the products $1\cdot2$, $1\cdot2\cdot3$ and $1\cdot2\cdot3\cdot4$ under the line. So
+With $n$ steps the beginning $I+tA$ is always the same. To get $A^2$, one must choose two of the $n$ brackets. That can be done in $\frac{n(n-1)}2$ ways, and each way brings $\frac{t^2}{n^2}A^2$. When $n$ is large, this makes very nearly $\frac12t^2A^2$ in all. For $A^3$ one takes three brackets, one after the other, in $n(n-1)(n-2)$ ways. But three brackets can be taken in $1\cdot2\cdot3=6$ orders, and it is the same three each time. So the number in front comes to $\frac16$, and for $A^4$ to $\frac1{24}$, with $1\cdot2\cdot3\cdot4$ under the line. The more steps, the nearer one comes to
 
 $$e^{tA}=I+tA+\frac{t^2}2A^2+\frac{t^3}6A^3+\frac{t^4}{24}A^4+\cdots$$
 
-Does this sum obey the plate? The speed of $t$ is $1$, the speed of $\frac{t^2}2$ is $t$, and the speed of $\frac{t^3}6$ is $\frac{t^2}2$. So each piece changes with the speed $A$ times the piece before it, and the whole sum with the speed $A$ times the whole sum. That is what the rule $\mathbf x'=A\mathbf x$ demands. At time $0$ all the pieces are gone except $I$, and the hand is still at its start.
+Does this sum obey the plate? Think of a square with the side $t$. If $t$ grows by a little, the square gets a thin strip on two sides, each $t$ long. So $t^2$ grows with the speed $2t$, and $\frac{t^2}2$ with the speed $t$. A cube gets a thin layer on three faces, so $t^3$ grows with $3t^2$, and $\frac{t^3}6$ with $\frac{t^2}2$. In this way each piece changes with the speed $A$ times the piece before it, and the whole sum with the speed $A$ times the whole sum. That is what the rule $\mathbf x'=A\mathbf x$ demands. At time $0$ only the piece $I$ is there, and the hand is at its start.
 
-For the clock the pieces are arrows. The matrix $A$ turns an arrow to the left by a right angle. The first arrow is the hand itself. The second goes up and is $1.2$ long. The third goes left with $0.72$, the fourth down with $0.288$, the fifth right with $0.0864$. Then they become too small for chalk.
+For the clock the pieces are arrows. The matrix $A$ turns an arrow to the left by a right angle. The first arrow is the hand itself. The second goes up and is $1.2$ long. The third goes left with $0.72$, the fourth down with $0.288$, the fifth right with $0.086$. The sixth is $0.02$ long, and no chalk is so thin.
 
-![Figure 3. The pieces of the sum, laid end to end. Each turns by a right angle. They end on the circle.](figs/03-en.svg)
+![Figure 3. The pieces of the sum, laid end to end. Each turns by a right angle. The sixth can hardly be seen. They end very near the circle.](figs/03-en.svg)
 
 ::: {.verse}
 **The Endless Walk**
 
 | It took a step, it turned a square,
-|     It took a step again,
-| And finer than a mouse's hair
-|     Was every step from ten.
+|     It stepped and turned again.
+| Step nine was finer than a hair,
+|     And no one saw step ten.
 |
 | "My steps are endless," it would boast,
 |     And endless they may be.
@@ -67,7 +67,7 @@ For the clock the pieces are arrows. The matrix $A$ turns an arrow to the left b
 |     A little more than three.
 :::
 
-A little more than three hands, $3.32$ to be exact. The products under the line grow faster than any powers of $t$ above it, so for each matrix and each time the sum arrives somewhere. Here it arrives at $(0.362,\,0.932)$, and there Alice made her cross, on the glass.
+The steps together are $3.32$ times as long as the hand. And it is like this for each matrix and each time. The powers of $tA$ may grow too, but from piece to piece only by some fixed factor at most. Under the line the tenth step brings a factor $10$ and the hundredth a factor $100$, and in the end this wins. So the sum always arrives somewhere. Here it arrives at $(0.362,\,0.932)$, and there Alice made her cross, on the glass.
 
 The cosine and the sine of $t$ are the two coordinates of a point that starts at $(1,0)$ and walks the way $t$ along a circle of radius $1$. That is what the tip does here. So the pieces that go right and left add up to the cosine of $t$, and those that go up and down to the sine. So for this $A$
 
@@ -83,23 +83,27 @@ At time $0$ all four numbers of $tA$ are $0$, and $e^0=1$. So Oliver's matrix wa
 
 $$\begin{pmatrix}1&1\\1&1\end{pmatrix}.$$
 
-It sends $(1,0)$ to $(1,1)$. The hand jumps up and becomes longer before anybody has started the clock, and a hand that pointed to twelve would land in the same place. The true matrix at time $0$ is $I$. The powers of $A$ are products of matrices, and in a product the numbers do not mind only their own business.
+It sends $(1,0)$ to $(1,1)$. The hand jumps up and becomes longer before anybody has started the clock. The true matrix at time $0$ is $I$. The powers of $A$ are products of matrices, and in such a product no number minds only its own business.
 
 ![Figure 4. The time is 0. With the true matrix the hand stays at three. With Oliver's keys it jumps.](figs/04-en.svg)
 
-There is one case in which the key is allowed. If $D$ has numbers only on its diagonal, then its powers are taken number by number. So $e^{tD}$ has $e^{\lambda t}$ in each place of the diagonal where $D$ has $\lambda$, and the zeros outside stay zeros.
+There is one case in which the key is allowed. If $D$ has numbers only on its main diagonal, then its powers are taken number by number. So $e^{tD}$ has $e^{\lambda t}$ in each place of the main diagonal where $D$ has $\lambda$, and the zeros outside stay zeros.
 
 ## Tea for every guest
 
-This case helps with many others. Clara, who makes lamps, has two vessels of tea with a copper rod between them. In a minute the rod carries $0.15$ of the difference from the warm one to the cold one. For her matrix
+This case helps with many others. Take the two vessels of Clara, the lamp maker, with the copper rod between them. For their matrix
 
 $$A=\begin{pmatrix}-0.15&0.15\\0.15&-0.15\end{pmatrix}$$
 
-the arrow $(1,1)$ is an eigenvector with the eigenvalue $0$, and $(1,-1)$ is one with $-0.3$. Put the two arrows as columns into a matrix $P$ and the eigenvalues into a diagonal matrix $D$. Then $A=PDP^{-1}$. In $A^2=PDP^{-1}PDP^{-1}$ the middle goes away and leaves $PD^2P^{-1}$, and so it is in each piece of the sum. Therefore
+the arrow $(1,1)$ is an eigenvector with the eigenvalue $0$, and $(1,-1)$ is one with $-0.3$. Put the two arrows as columns into a matrix $P$ and the eigenvalues into a diagonal matrix $D$. (These are the $P$ and the $D$ of Chapter 8, and have nothing to do with coins and bridges.) Then $A=PDP^{-1}$, and one reads it from the right: $P^{-1}$ divides a state into its two parts, $D$ treats each part by itself, and $P$ puts them together. In $A^2=PDP^{-1}PDP^{-1}$ the middle goes away and leaves $PD^2P^{-1}$, and so it is in each piece of the sum. So in $e^{tA}$ only $D$ changes to $e^{tD}$. For five minutes $e^{-0.3\cdot5}\approx0.223$, and the tea goes this way:
+
+$$\begin{pmatrix}80\\20\end{pmatrix}\;\xrightarrow{P^{-1}}\;\begin{pmatrix}50\\30\end{pmatrix}\;\xrightarrow{e^{5D}}\;\begin{pmatrix}50\\6.7\end{pmatrix}\;\xrightarrow{P}\;\begin{pmatrix}56.7\\43.3\end{pmatrix}.$$
+
+The three steps can be multiplied into one matrix:
 
 $$e^{tA}=P\,e^{tD}\,P^{-1}\qquad\text{and for the tea}\qquad e^{5A}\approx\begin{pmatrix}0.612&0.388\\0.388&0.612\end{pmatrix}.$$
 
-This is minute five, for everybody. Read a row: after five minutes the first vessel has $0.612$ of its own temperature and $0.388$ of the other. From $80$ and $20$ degrees that makes $56.7$ and $43.3$. The next guest brought $90$ and $10$, and Alice had only to multiply once: $58.9$ and $41.1$.
+This is minute five, for everybody. Read a row: after five minutes the first vessel has $0.612$ of its own temperature and $0.388$ of the other. The next guest brought $90$ and $10$, and Alice had only to multiply once: $58.9$ and $41.1$.
 
 ![Figure 5. Minute five as a matrix. Each vessel at minute five is a mixture of the two vessels at the start.](figs/05-en.svg)
 
@@ -107,7 +111,7 @@ Some matrices have too few eigenvectors for a $P$. Take a tea trolley that rolls
 
 $$A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad A^2=\begin{pmatrix}0&0\\0&0\end{pmatrix},\qquad e^{tA}=I+tA=\begin{pmatrix}1&t\\0&1\end{pmatrix}.$$
 
-The sum stops after two pieces, and it says something that every waiter knows: the new place is the old place and $t$ times the speed. The sum needs no eigenvectors. It works for each square matrix.
+The sum stops after two pieces, and it says something that every waiter knows: the new place is the old place and $t$ times the speed. It works for each square matrix, with or without eigenvectors.
 
 ## The handle goes both ways
 
@@ -115,25 +119,27 @@ An hour and then twelve minutes are the same as twelve minutes and then an hour,
 
 $$e^{sA}\,e^{tA}=e^{(s+t)A}.$$
 
-Now let $s$ be $-t$. The two times cancel, and $e^{0A}=I$ is left. So $e^{tA}$ always has an inverse, and it is $e^{-tA}$: turn the handle back by the same time. With it one can ask the tea about yesterday. If Clara's vessels of $80$ and $20$ degrees had already stood there for a minute, they must have begun with $90.5$ and $9.5$.
+Now let $s$ be $-t$. The two times cancel, and $e^{0A}=I$ is left. So $e^{tA}$ always has an inverse, and it is $e^{-tA}$: turn the handle back by the same time. With it one can ask the tea about the past. If Clara's vessels of $80$ and $20$ degrees had already stood there for a minute, they must have begun with $90.5$ and $9.5$.
 
-But two different matrices need care. On the back of the clock there were two cranks for a picture of a harbour, painted on something that stretches. Crank $A$ pushes each point sideways, the higher the faster, $x'=y$. Crank $B$ pushes it up, the farther to the right the faster, $y'=x$. The lighthouse stood at $(1,1)$, and each crank was to be turned once.
+But two different matrices need care. The clock had a picture of its harbour, painted on rubber, with two cranks to pull it. Crank $A$ pushes each point sideways, the higher the faster, $x'=y$. Crank $B$ pushes it up, the farther to the right the faster, $y'=x$. The lighthouse stood at $(1,1)$, and one turn of a crank is the time $1$.
 
 | What Oliver did | Where the lighthouse went |
-|---|---:|
-| First $B$, then $A$ | (3, 2) |
-| First $A$, then $B$ | (2, 3) |
-| Both at the same time | (2.72, 2.72) |
+|---|---|
+| First $B$, then $A$ | (1, 1), (1, 2), (3, 2) |
+| First $A$, then $B$ | (1, 1), (2, 1), (2, 3) |
+| Both at the same time | (1, 1), straight to (2.72, 2.72) |
 
 ![Figure 6. The harbour before, and after three ways to turn the same two cranks. The dot is the lighthouse.](figs/06-en.svg)
 
-With numbers, $e^{a+b}=e^ae^b$. With matrices this is certain only if $AB=BA$. In $e^Ae^B$ each $A$ stands to the left of each $B$. But $(A+B)^2$ is $A^2+AB+BA+B^2$, and there both orders appear. If the order makes no difference, one may sort them. Here it does make a difference.
+In the last row the speed at $(1,1)$ is $(1,1)$. So the lighthouse keeps its direction, and in the time $1$ it is multiplied by $e\approx2.72$.
+
+With numbers, $e^{a+b}=e^ae^b$. With matrices this is certain only if $AB=BA$. In $e^Ae^B$ the right factor acts first, so this is the first row of the table, and each $A$ stands to the left of each $B$. But $(A+B)^2$ is $A^2+AB+BA+B^2$, and there both orders appear. One may sort them only if the order makes no difference, and here it does.
 
 ## The road so far
 
 ![Figure 7. From the plate to every time.](figs/07-en.svg)
 
-Alice cleaned the brass plate and found some lines under the dust. The maker had needed them for his own use, she thought.
+Alice cleaned the brass plate and found some lines under the dust.
 
 ::: {.verse}
 **On the Back of the Clock**
@@ -144,9 +150,9 @@ Alice cleaned the brass plate and found some lines under the dust. The maker had
 |     Who ask like that get there.
 |
 | Turn back, and you will find the start.
-|     Turn on, and times will add.
+|     All hours add up with me.
 | Two cranks at once, two cranks apart
-|     Need not agree, my lad.
+|     Need not at all agree.
 :::
 
 The professor came to fetch his hat. The tip of the hand stood behind the chalk cross, and he was in time for his lecture.
@@ -161,7 +167,7 @@ Oliver stayed with the handle. One can put any time into the matrix, and he put 
 >
 > **Rules:** $e^{0A}=I$, $e^{sA}e^{tA}=e^{(s+t)A}$ and $(e^{tA})^{-1}=e^{-tA}$. If $AB=BA$, then $e^{A+B}=e^Ae^B$.
 >
-> **With eigenvectors:** if $A=PDP^{-1}$ and $D$ is diagonal, then $e^{tA}=Pe^{tD}P^{-1}$, and $e^{tD}$ has the numbers $e^{\lambda_it}$ on its diagonal.
+> **With eigenvectors:** if $A=PDP^{-1}$ and $D$ is diagonal, then $e^{tA}=Pe^{tD}P^{-1}$, and $e^{tD}$ has the numbers $e^{\lambda_it}$ on its main diagonal.
 
 The sign $\sum$ says that one adds the pieces for $k=0,1,2$ and so on. The number $k!$ is $1\cdot2\cdots k$, with $0!=1$, and $A^0$ is $I$. Why is there only one solution? Take any solution and turn its state at the time $t$ back by $t$, which gives $e^{-tA}\mathbf x(t)$. The two speeds cancel, so this never changes and is always the start $\mathbf x_0$.
 
@@ -192,6 +198,6 @@ The sign $\sum$ says that one adds the pieces for $k=0,1,2$ and so on. The numbe
 
 *Source: J. J. O'Connor and E. F. Robertson, "Nicole-Reine Etable de Labrière Lepaute", MacTutor.*
 
-**Fifty-nine pieces and a wrong sign.** In 1978 Cleve Moler and Charles Van Loan compared nineteen ways to calculate $e^A$, and they called all of them dubious. In one example they added the pieces of the sum on a computer that kept few digits. It took $59$ pieces, and two of the four numbers came out with the wrong sign, because on the way there were pieces of more than a million that had to cancel. If the matrix is large, one uses the first rule instead: take a very short time, where few pieces are enough, and double it again and again.
+**Fifty-nine pieces and a wrong sign.** In 1978 Cleve Moler and Charles Van Loan compared nineteen ways to calculate $e^A$, and they called all of them dubious. In one example they added the pieces of the sum on a computer that kept few digits. It took $59$ pieces, and two of the four numbers came out with the wrong sign, because on the way there were pieces of more than a million that had to cancel. If the matrix is large, one uses $e^{sA}e^{tA}=e^{(s+t)A}$ instead: take a very short time, where few pieces are enough, and double it again and again.
 
 *Source: C. Moler and C. Van Loan, "Nineteen Dubious Ways to Compute the Exponential of a Matrix, Twenty-Five Years Later", SIAM Review 45, 2003.*
