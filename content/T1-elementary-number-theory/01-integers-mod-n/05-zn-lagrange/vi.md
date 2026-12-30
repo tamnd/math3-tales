@@ -1,216 +1,156 @@
 ---
-title: Khách không nhiều hơn ghế
+title: Hai chiếc đĩa cho bốn người khách
+form: 2
+quote: "Hai đĩa, tôi đã bảo mà. Trên đầu câu hỏi có con số hai bé tí, và tôi đã tin nó."
+by: "Domgrun, đầu bếp, tay ngập trong chậu rửa đến tận khuỷu"
 ---
 
-::: sofar
-**Chuyện đã qua.** Oliver và Alice đã hỏi bốn quả chuông xem ngày trọng đại còn dư lại bao nhiêu, và trong 420 ngày chỉ còn đúng một ngày. Đó là ngày 83, ngày ghi trên vé của họ. Còn bảy quả chuông nữa họ chưa được nghe. Oliver thua cược nên phải rửa bát đến Chủ nhật. Và tối thứ Năm này, bà Domgrun đã đóng một tờ giấy lên cửa phòng ăn, rồi bày hai cái đĩa lên một chiếc bàn có tám ghế.
+Một chiếc đĩa chưa ai dùng tới thì vẫn phải rửa, vì nó đã nằm trên khay và biết đâu có người đã thở vào. Bà Domgrun nghĩ như vậy. Bà là đầu bếp của ngọn tháp, thấy cái gì cũng đem chia, và không đời nào bà chịu bưng thừa một chiếc đĩa lên cầu thang.
+
+Chủ nhật nào cũng có bánh mận, nhưng chỉ một số khách được ăn. Quy tắc đã có từ lâu. *Hãy lấy số ghế của mình nhân với chính nó. Ai đến được ghế 1 thì có bánh.* Viết bằng ký hiệu của chương này, bánh dành cho những ghế $x$ có $x^2\equiv1$. Ở chiếc bàn tròn bảy ghế, đó là ghế $1$ và ghế $6$, vì $6\cdot6=36=5\cdot7+1$. Bà Domgrun đã thử với bàn năm ghế, mười một ghế và mười ba ghế. Lần nào cũng có đúng hai người khách.
+
+Chủ nhật ấy mọi người ngồi ở chiếc bàn tám ghế. Bà bưng lên hai chiếc đĩa, và bốn người khách cùng nhìn bà. Một câu hỏi có $x^2$ sao lại có bốn lời đáp, và ở đâu thì ta chắc chắn được là nhiều nhất chỉ có hai?
+
+## Người khách thứ ba
+
+Cô bé Alice đi một vòng quanh bàn và tính cho từng ghế.
+
+| Ghế $x$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $x^2$ | 0 | 1 | 4 | 9 | 16 | 25 | 36 | 49 |
+| đến ghế | 0 | 1 | 4 | 1 | 0 | 1 | 4 | 1 |
+
+![Hình 1. Ai được ăn bánh? Bên trái: bảy ghế, hai người khách. Bên phải: tám ghế, bốn người khách. Số ghi ở vòng ngoài là bình phương.](figs/01-vi.svg)
+
+Ghế $1$ và ghế cuối cùng thì lúc nào cũng có bánh, vì ghế cuối là lùi lại một bước, và $(-1)\cdot(-1)=1$. Nhưng hai người ngồi ghế $3$ và ghế $5$ thì sao? Hãy xem ghế $3$. Nói $x^2$ đến ghế $1$ cũng là nói $x^2-1$ đến ghế $0$. Mà $x^2-1$ là một tích:
+
+$$x^2-1=(x-1)\cdot(x+1)$$
+
+Với $x=3$ thì đó là $2\cdot4=8$, vừa trọn một vòng. Số $2$ không trọn vòng, số $4$ cũng không, vậy mà nhân với nhau thì trọn. Chúng là ước của 0, như trong truyện đầu tiên. Bàn bảy ghế không có ước của 0, vì $7$ là số nguyên tố. Ở đó, tích chỉ bằng $0$ khi có một thừa số bằng $0$. Thế thì $x-1$ bằng $0$ hoặc $x+1$ bằng $0$, và chỉ có hai ghế như vậy, không có ghế thứ ba.
+
+## Tách ra từng nghiệm một
+
+Chuyện chiếc bánh mới là mở đầu. Một biểu thức như $x^2-1$ hay $5x^3+x+2$, ghép từ các lũy thừa của $x$ và các số cố định, được gọi là **đa thức**. Số mũ lớn nhất trong đó là **bậc** của đa thức. Những số làm cho đa thức bằng $0$ là các **nghiệm**. Vậy câu hỏi về mấy chiếc đĩa của bà Domgrun là thế này: một đa thức bậc $d$ có thể có bao nhiêu nghiệm?
+
+Lấy $x^3-1$ ở bàn bảy ghế. Đa thức này có ba nghiệm là $1$, $2$ và $4$. Từ nghiệm $1$ ta tách ra được một thừa số, vì
+
+$$x^3-1=(x-1)(x^2+x+1)$$
+
+đúng với mọi số. Bây giờ cho $x$ là một nghiệm khác. Tích bằng $0$ mà thừa số thứ nhất thì không. Ở bàn bảy ghế, thừa số thứ hai khi ấy phải bằng $0$. Thế là mọi nghiệm còn lại đều là nghiệm của $x^2+x+1$, và bậc đã giảm đi một. Đến lượt nghiệm $2$. Ở bàn bảy ghế ta có $x^2+x+1\equiv(x-2)(x-4)$, vì $(x-2)(x-4)=x^2-6x+8$. Còn lại $x-4$ với nghiệm $4$, và sau đó chỉ còn số $1$, không có nghiệm nào nữa.
+
+![Hình 2. Tách các nghiệm của một đa thức ở bàn bảy ghế. Mỗi nghiệm mang đi một bậc. Sau ba nghiệm chỉ còn lại số 1.](figs/02-vi.svg)
+
+Có phải nghiệm nào cũng tách ra được không? Gọi $a$ là một nghiệm của $f(x)$. Trong $f(x)-f(a)$, các số cố định triệt tiêu, còn lại những phần như $x^3-a^3$ và $x^2-a^2$. Phần nào cũng chứa thừa số $x-a$, chẳng hạn $x^3-a^3=(x-a)(x^2+ax+a^2)$. Mà $f(a)$ bằng $0$. Do đó $f(x)\equiv(x-a)g(x)$, với $g$ là một đa thức có bậc kém đi một.
+
+Mỗi nghiệm lấy mất một bậc, nên đa thức bậc $d$ chỉ đủ bậc cho nhiều nhất $d$ nghiệm. Đó là **định lý Lagrange** về đa thức. Định lý đúng khi số ghế là số nguyên tố. Ở bàn tám ghế, bước thứ nhất vẫn đúng, nhưng bước thứ hai thì hỏng: tích có thể bằng $0$ mà không thừa số nào bằng $0$.
+
+::: {.verse}
+**Hai chiếc đĩa**
+
+| Bình phương thì có hai người:
+| Ghế đầu, ghế cuối, bà cười bưng ra.
+| Bàn năm, bàn bảy, mười ba,
+| Lần nào cũng đúng, có là bao đâu.
+| Hôm nay bàn tám, trước sau
+| Bốn người khách đến, nhìn nhau ngỡ ngàng.
+| Trên khay hai đĩa sẵn sàng,
+| Còn hai người nữa đứng hàng cửa bên.
 :::
 
-Trên tờ giấy viết thế này:
+## Nhiều nhất chưa phải là đúng bằng
 
-*Bữa tối nhỏ. Mời rút một cái thìa trong hũ. Ai có số trên thìa mà nhân với chính nó thì ngồi vào ghế 1, xin mời vào.*
+Oliver kết luận rằng khi số ghế là số nguyên tố thì câu hỏi nào có $x^2$ cũng cần hai chiếc đĩa. Alice liền nối từng số của bàn bảy ghế với bình phương của số ấy.
 
-Cái hũ đặt trên bậc cửa. Trong hũ có tám cái thìa gỗ, và trên mỗi cán thìa có người đã khắc nung một con số, từ 0 đến 7.
+![Hình 3. Bảy ghế, mỗi số có một mũi tên đi đến bình phương của mình. Hai mũi tên đến 1, hai đến 2 và hai đến 4. Không mũi tên nào đến 3, 5 hay 6.](figs/03-vi.svg)
 
-"Sẽ có hai người vào," bà Domgrun nói. "Người đầu và người cuối. Tôi nấu cho hai người." Bà có một con gà quay, và bà đã chia xong. Nó nằm trên đĩa lớn thành hai nửa bằng nhau đến mức có thể đem ra mà thử gương.
+Câu hỏi $x^2\equiv2$ có hai lời đáp là $3$ và $4$. Câu hỏi $x^2\equiv0$ chỉ có một. Còn $x^2\equiv3$ thì không có lời đáp nào, dù $7$ là số nguyên tố. Định lý nói "nhiều nhất". Nhờ định lý, bà đầu bếp không lo có quá nhiều khách, nhưng chẳng ai hứa với bà là sẽ có người đến.
 
-"Sao bà biết là hai ạ?" Alice hỏi.
+Cái bẫy thứ hai nằm ngay ở chữ bậc. Ở bàn bảy ghế, $7x^3+x^2-1$ cũng chính là $x^2-1$, vì $7x^3$ luôn ngồi ghế $0$. Bậc là số mũ lớn nhất mà số đứng trước không biến mất theo môđun.
 
-Bà Domgrun rút trong tạp dề ra một cuốn sổ đen. "Mỗi tháng một lần, ba mươi năm nay. Bảy ghế thì số 1 và số 6. Mười một ghế thì số 1 và số 10. Mười ba ghế thì số 1 và số 12." Bà lật một trang, rồi một trang nữa. "Bao giờ cũng người đầu với người cuối. Bao giờ cũng hai. Ai chưa thấy cuốn sổ này thì bảo là may."
+Định lý này còn giúp sửa những tin nhắn bị hỏng. Giả sử Alice muốn báo cho bà Domgrun hai con số $3$ và $2$ qua chiếc ống nói thông từ phòng ăn xuống bếp. Cô không đọc hai số ấy. Cô đọc các giá trị của $3x+2$ tại $x=0,1,2,3,4$, tính theo bảy ghế: $2,5,1,4,0$. Ống nói kêu rè rè, và bà Domgrun nghe thành $2,5,6,4,0$.
 
-"Nhưng tối nay có tám ghế mà."
+![Hình 4. Năm giá trị bà Domgrun nghe được. Bốn giá trị theo đúng quy tắc 3x + 2 ở bàn bảy ghế, một giá trị thì không. Vòng nét đứt là chỗ đúng của giá trị ấy.](figs/04-vi.svg)
 
-"Tối nay tôi tự thưởng cho mình," bà Domgrun nói. "Cháu đã thử chia *bảy* cái ghế bao giờ chưa? Hay mười một? Ba mươi năm nay lúc nào tôi cũng thừa ra một cái ghế. Tám! Một nửa là bốn, một nửa nữa là hai, một nửa nữa là một." Bà nói câu ấy như người khác nói về biển.
+Một quy tắc bậc $1$ khác chỉ trùng với $3x+2$ ở nhiều nhất một chỗ, vì hiệu của hai quy tắc có nhiều nhất một nghiệm. Nếu trong năm giá trị chỉ có một giá trị sai thì chỉ có duy nhất một quy tắc đi qua được bốn giá trị, và bà tìm ra ngay. Đĩa nhạc bị xước hay ô mã vuông bị bẩn trên tấm vé cũng được đọc theo cách ấy, với những số lớn hơn và bậc cao hơn.
 
-## Bốn người ở cửa
+## Tích của tất cả các ghế
 
-Loáng một cái đã hết thìa. Oliver được số 4. Bốn nhân bốn là mười sáu, là hai vòng tám trọn vẹn, vậy là ghế 0. Cậu cũng chẳng mong gì nhiều. Cậu tựa vào khung cửa, để ít ra cũng được ngửi con gà ở gần.
+Ăn bánh xong, bà Domgrun còn phải dọn chiếc bàn mười ba ghế. "Cháu nhân hết các số từ $1$ đến $12$ đi," bà bảo Oliver, "rồi cho bà biết chia cho mười ba thì còn dư mấy." Tích ấy viết là $12!$, đọc là "mười hai giai thừa", và bằng $479\,001\,600$. Oliver bắt tay vào nhân. Alice thì chỉ đi tìm những cặp gỡ được cho nhau.
 
-Người đưa tin có râu của đồi thứ chín được số 1. "Một lần một là một," ông ta nói, bước vào, và ngồi xuống trước nửa con gà thứ nhất.
+![Hình 5. Mười ba ghế. Mỗi đoạn thẳng nối hai số có tích bằng 1. Chỉ 1 và 12 không có bạn nào ngoài chính mình.](figs/05-vi.svg)
 
-Giáo sư được số 7. "Bốn mươi chín," ông nói. "Sáu lần tám, còn dư một. Hay quá." Ông treo mũ lên lưng ghế rồi ngồi xuống trước nửa kia.
+Ta có $2\cdot7=14$, $3\cdot9=27$, $4\cdot10=40$, $5\cdot8=40$ và $6\cdot11=66$, tích nào cũng hơn một bội của $13$ đúng $1$ đơn vị. Còn lại những ai? Số tự gỡ được cho mình thì có $x^2\equiv1$. Đó lại là câu hỏi chia bánh, và với số nguyên tố thì chỉ có $1$ và $12$. Do đó $12!\equiv1\cdot12=12\equiv-1\pmod{13}$. Lập luận y như thế cho ta $(p-1)!\equiv-1\pmod p$ với mọi số nguyên tố $p$. Đó là **định lý Wilson**.
 
-"Chào hai vị," bà Domgrun nói, và định đóng cửa.
+| Số ghế $n$ | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Số dư của $(n-1)!$ | 2 | 4 | 0 | 6 | 0 | 0 | 0 | 10 | 0 | 12 |
 
-"Cháu được số 3 ạ," Alice nói.
+"Vậy là có cách thử rồi," Oliver nói. "Ra ghế cuối cùng thì số ấy nguyên tố, không ra thì không phải." Cậu nói đúng, đúng cả hai chiều. Nếu $n$ có một ước $d$ nằm giữa $1$ và $n$ thì $d$ là một trong các thừa số của $(n-1)!$. Khi ấy tích là bội của $d$, còn $-1$ thì không, nên không bao giờ ra ghế cuối cùng.
 
-"Thế thì cháu giúp tôi bưng đĩa."
+Cậu đi thử số $101$. Việc ấy mất gần một trăm phép nhân. Alice đem $101$ chia cho $2$, $3$, $5$, $7$, không thấy chia hết, và biết ngay đó là số nguyên tố, vì nếu $101$ là tích của hai số lớn hơn $1$ thì một trong hai phải nhỏ hơn $11$. Có những phép thử lần nào cũng đúng mà vẫn vô ích với người muốn uống trà khi còn nóng.
 
-"Ba nhân ba là chín. Là tám với *một*."
+## Con đường đã đi
 
-Không ai nói gì. Sau lưng Alice, trên đầu ngón chân, là người đưa tin của đồi thứ hai. Anh giơ cái thìa lên cho mọi người cùng thấy. Trên thìa có số 5. Năm nhân năm là hai mươi lăm.
+![Hình 6. Từ miếng bánh đến định lý Wilson.](figs/06-vi.svg)
 
-"Ba lần tám là hai mươi bốn," Alice nói. "Anh ấy cũng được vào."
+Bà Domgrun lấy thêm hai chiếc đĩa nữa. Bực mình quá, trước khi bưng lên bà rửa chúng hai lần.
 
-Bà Domgrun nhìn con gà. Bà nhìn bốn người, ai cũng đúng cả. Rồi bà gỡ tờ giấy trên cửa xuống, đọc to lên, thật chậm, để tìm xem ai đã sửa nó. Chẳng ai sửa gì.
+::: {.verse}
+**Hai người còn lại**
 
-"Ba mươi năm," bà nói.
-
-Cái gì hỏng ở đây, câu hỏi hay cái bàn? Trước khi đọc tiếp, bạn hãy thử làm người gác cửa. Thử bảy ghế, rồi tám ghế, rồi vài bàn khác.
-
-::: {.play #dinner-spoons}
-![](figs/play-still.svg)
-
-**Những cái thìa trong hũ.** Chọn xem có bao nhiêu ghế, và chọn câu hỏi. Rồi chạm vào những số được vào, và khi nào đủ thì nói. Câu "nhân chính nó" có hai cái đĩa, câu "nhân chính nó hai lần" có ba. Ở những bàn nào thì đủ đĩa? Nếu chơi trên giấy, hãy viết các số từ 0 đến ghế cuối cùng, và dưới mỗi số ghi xem bình phương của nó ngồi ghế nào.
+| Số hai cặp với bảy,
+| Chín đã có ba mời,
+| Mười thì theo số bốn,
+| Tám với năm sánh đôi.
+|
+| Sáu nắm tay mười một,
+| Còn lại hai người thôi:
+| Một và mười hai đó,
+| Mình với mình, cũng vui.
 :::
 
-## Hai người bên cạnh
-
-Cả bốn cùng ngồi xuống. Không phải là có ai cho phép. Nhưng giáo sư đã đẩy đĩa của ông ra giữa bàn và bắt đầu cắt đôi cái nửa của mình, mà đã thế thì ai còn đứng mới là bất lịch sự.
-
-Alice không ăn. Cô xin một lát bánh mì, rồi cắt nó ra thành những ô vuông nhỏ.
-
-"Năm nhân năm," cô nói, và xếp thành hàng, năm hàng năm. "Đây là anh ấy." Người đưa tin của đồi thứ hai ngồi trên ghế mà cúi chào. "Anh ấy được vào nếu dư ra một. Vậy cháu bỏ một miếng đi." Cô ăn miếng ở góc. "Chỗ còn lại phải là những vòng trọn vẹn. Tờ giấy chỉ đòi có thế. Chỗ còn lại phải là không."
-
-Chỗ còn lại trông chẳng giống số không chút nào. Nó giống một hình vuông vừa có chuột ghé qua. Hàng ngắn ở mép giờ chỉ còn bốn miếng, và cô thấy ngứa mắt. Cô đẩy nó ra, xoay lại, dựng nó sang bên cạnh, và ở đấy thì nó vừa khít. Bốn hàng. Mỗi hàng sáu miếng.
-
-"Bốn nhân sáu," Alice nói. "Ơ. Đấy là hai người *bên cạnh* anh ấy."
-
-![Hình 1. Bánh mì của Alice. Lấy năm nhân năm bớt đi một, xoay hàng ngắn lại rồi dựng sang bên. Bây giờ nó là bốn nhân sáu.](figs/1-bread.svg)
-
-Cô làm với số của mình, chín miếng, ăn một, được hai nhân bốn. Số của giáo sư thì cô nhẩm trong đầu. Sáu nhân tám.
-
-"Chẳng cần nhìn khách làm gì," cô nói. "Phải nhìn hai người ngồi bên trái và bên phải. Nếu hai người ấy nhân với nhau thành không thì khách được vào. Số 1 thì dễ, vì ngay cạnh là số 0. Ghế cuối cùng cũng thế, ở phía bên kia." Cô chỉ con dao về phía giáo sư, người có số 0 ngồi cạnh và có vẻ hài lòng về điều đó. "Đấy là người đầu và người cuối của bà. Bàn *nào* họ cũng đến. Ngay bên cạnh họ có sẵn số không rồi."
-
-"Thì tôi vẫn bảo thế mà," bà Domgrun nói.
-
-"Nhưng bên cạnh cháu là 2 và 4. Chẳng ai là số không cả."
-
-"Anh là bốn," Oliver nói từ ngoài cửa.
-
-"Còn tôi là hai," người đưa tin của đồi thứ ba nói. Ông ta cũng còn đứng đấy, vì con gà.
-
-Họ nhìn nhau, rồi nhìn thìa của mình.
-
-"Hai nhân bốn là tám," Oliver nói chậm rãi. "Vậy cả hai gộp lại thì là không. Nhưng anh thì không phải. Bác ấy cũng không." Cậu xoay cái thìa. "Trong số tám có ba con số hai. Anh góp hai con. Bác ấy góp một. Bọn anh *góp chung!*"
-
-"Đúng thế đấy," Alice nói. "Số tám thì hai người trả chung được. Người này một ít, người kia phần còn lại. Nhưng số bảy thì không! Chẳng ai bỏ ra được nửa số bảy. Phải có một người có nguyên cả số bảy, không thì thôi. Mà trên các ghế, người duy nhất có nguyên cả số bảy là số 0. Nên với bảy ghế thì một trong hai người bên cạnh phải chính là số 0. Mười một cũng vậy, mười ba cũng vậy." Cô đặt con dao xuống. "Không phải tại câu hỏi. Tại số tám dễ chia quá."
-
-Điều này làm bà Domgrun đau lòng. Trông là biết. Bà nhìn dọc theo tám cái ghế, một nửa là bốn, một nửa nữa là hai, như nhìn một người bạn vừa lấy trộm thứ gì trong bếp.
-
-![Hình 2. Khách của câu hỏi "nhân với chính nó thì ngồi vào ghế 1", ở các bàn từ 5 đến 24 ghế. Những bàn màu đỏ thì không chia được. Ở đó không bao giờ có quá hai người.](figs/2-tables.svg)
-
-## Nhân nữa, và nhân nữa
-
-"Thế còn bánh ngọt?" giáo sư hỏi, một lúc sau.
-
-Có bánh ngọt thật. Nó để dành cho tháng sau, và bà Domgrun đã nghĩ sẵn cho nó một câu hỏi mới. *Nhân với chính nó, rồi lại nhân với chính nó.* Lần ấy bà muốn có ba người, bà nói, và từ mùa xuân đến giờ bà ngủ không ngon vì chuyện này.
-
-"Với bảy ghế," Oliver nói. Từ hôm thứ Hai cậu rất thạo số bảy. "Một thì rõ rồi. Hai, bốn, tám. Là một! Số hai được vào. Ba... hai mươi bảy, dư sáu, không được. Bốn. Mười sáu, sáu mươi tư. Sáu mươi ba là chín lần bảy. Được vào. Năm thì không. Sáu thì không." Cậu đếm trên cái thìa. "Ba người. 1, 2 và 4."
-
-"Mười một ghế thì chỉ có số 1," Alice vừa viết vừa nói. "Mười ba ghế thì 1, 3 và 9. Vậy là có khi ít hơn."
-
-"Ít hơn thì tốt," bà Domgrun nói. "Hôm sau còn có cái mà ăn. Nhưng nhiều hơn? Có khi nào *nhiều hơn* không?"
-
-Oliver nghĩ đến lúc bốn người đi vào cửa, người nọ sau người kia. "Câu hỏi cũng có ghế," cậu nói. "Số của mình đứng trong ấy ba lần. Là ba cái ghế. Số 1 vào thì ngồi mất một cái, thế là hết cái ấy. Giống như chỗ bánh mì. Cái còn nằm đó là người bên cạnh nó, nhân với một cái gì, và *cái gì* ấy ngắn đi một ghế. Ai vào sau thì phải vừa với *cái gì* ấy, vì ở cái bàn không ai góp chung được thì một trong hai bên phải tự mình là số không. Rồi người ấy cũng ngồi xuống. Rồi người thứ ba lấy nốt cái ghế cuối." Cậu nhìn vào cái hũ rỗng. "Sau đó thì chẳng còn câu hỏi nào nữa. Chỉ còn trơ một con số, nó khác không, và ai đứng ngoài cửa nó cũng mặc."
-
-"Khách không nhiều hơn ghế," Alice nói. "Là *những cái ghế ấy*."
-
-"Ở bàn bảy ghế," bà Domgrun vừa nói vừa viết. "Mười một. Mười ba. Tám thì không." Chữ cuối bà gạch dưới hai lần. Rồi bà gấp sổ lại, đưa cho Oliver một cái thìa không có số, và cậu được ăn bánh ngọt thỏa thích, bằng sức một người lát nữa còn phải rửa bốn cái đĩa, hai cái đĩa lớn và một cái hũ.
-
-::: verse
-| Bình phương về ghế số một
-| thì hai người đến là xong đủ rồi,
-| miễn sao số ghế để ngồi
-| đừng ai góp lại thành đôi mà bằng.
-| Tám thì hai bốn chung phần,
-| ngoài hiên khách lại rần rần kéo vô.
-:::
+Có một người khách đến xin bánh theo một câu hỏi khác. Câu của ông là $x^2\equiv2$, ghế của ông là ghế $3$, và ở bàn bảy ghế thì ông đúng, vì $9$ là $2$ cộng một vòng. "Thế nếu bàn có bốn mươi chín ghế?" giáo sư hỏi, dù ông chỉ tình cờ đi ngang qua. Ở bàn ấy $9$ vẫn là $9$, và ông khách sai mất bảy ghế. Nhưng ông cũng không sai nhiều lắm. Một lời đáp gần đúng, liệu có sửa cho đúng hẳn được không?
 
 ## Bí mật toán học
 
-Câu hỏi của bà Domgrun là một **đồng dư thức đa thức**. Bà tìm mọi $x$ trên vòng $n$ ghế sao cho $f(x)\equiv 0 \pmod n$, và ở đây $f(x)=x^2-1$. Quy tắc của bà đúng với mọi đa thức, nếu số ghế là một số nguyên tố $p$:
+> **Bậc.** Bậc của một đa thức modulo $n$ là số mũ lớn nhất có hệ số khác $0$ modulo $n$.
+>
+> **Tách nghiệm.** Nếu $f(a)\equiv0\pmod n$ thì có đa thức $g$ bậc nhỏ hơn một đơn vị sao cho $f(x)\equiv(x-a)g(x)\pmod n$.
+>
+> **Định lý Lagrange về đa thức.** Cho $p$ là số nguyên tố. Một đa thức bậc $d$ modulo $p$ có nhiều nhất $d$ nghiệm modulo $p$.
+>
+> **Tất cả các ghế cùng lúc.** Theo định lý Fermat nhỏ, $x^{p-1}-1$ có các nghiệm $1,2,\dots,p-1$, nhiều đến mức tối đa. Do đó $x^{p-1}-1\equiv(x-1)(x-2)\cdots(x-(p-1))\pmod p$. Thay $x=0$, ta lại được định lý Wilson.
+>
+> **Định lý Wilson.** Với $n\ge2$, $(n-1)!\equiv-1\pmod n$ khi và chỉ khi $n$ là số nguyên tố.
 
-> Một đa thức bậc $d$ có hệ số cao nhất khác $0$ theo môđun $p$ thì có nhiều nhất $d$ nghiệm theo môđun $p$.
+Cách đọc các ký hiệu: $f(x)$ đọc là "f của x" và chỉ một đa thức, còn $f(a)$ là giá trị của đa thức khi thay $x$ bằng $a$. Hệ số là con số đứng trước một lũy thừa. Ký hiệu $n!$ là tích $1\cdot2\cdots n$, và các dấu chấm cho biết mọi số ở giữa cũng là thừa số.
 
-Đó là **định lý Lagrange**, và Oliver đã kể xong phần chứng minh. Nếu $a$ là một nghiệm thì ta tách ra được một nhân tử:
+## Sổ tay của Alice
 
-$$f(x)\equiv (x-a)\,g(x) \pmod p$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nhiều nhất $d$ nghiệm | Bà Domgrun và hai chiếc đĩa | Biết khi nào không còn lời đáp nào nữa |
+| Tách nghiệm | Mỗi nghiệm mang đi một bậc | Hiểu vì sao đếm đến đó là hết |
+| Ước của 0 | Người khách thứ ba ở bàn tám ghế | Thấy định lý dừng lại ở đâu |
+| Ít giá trị cũng đủ định ra quy tắc | Chiếc ống nói kêu rè rè | Sửa một tin nhắn hỏng |
+| Định lý Wilson | Một và mười hai không có bạn | Biết tích của tất cả các ghế |
 
-Ở đây $g$ có bậc $d-1$. Một nghiệm khác $b$ làm cho tích bằng 0, mà $b-a$ thì khác 0. Trên bàn nguyên tố, tích chỉ bằng 0 khi có một thừa số bằng 0. Vậy $g(b)\equiv 0$, và $b$ là khách của câu hỏi ngắn hơn. Sau nhiều nhất $d$ vị khách thì chỉ còn lại một hằng số. Ở bàn tám ghế, chỗ gãy là bước "chỉ khi có một thừa số bằng 0", vì $2\cdot 4\equiv 0$.
+## Thử nghĩ xem
 
-Định lý này còn cho thêm một món quà. Sang Chương 2 ta sẽ thấy rằng với $p$ ghế thì số nào khác 0 cũng vừa với câu hỏi $x^{p-1}\equiv 1$. Đó là $p-1$ vị khách cho bậc $p-1$, vậy là nhà kín chỗ, và ta biết hết các nhân tử: $x^{p-1}-1\equiv (x-1)(x-2)\cdots(x-(p-1))$. Thay $x=0$ vào. Với số nguyên tố lẻ, còn lại $(p-1)!\equiv -1 \pmod p$, và đó là **định lý Wilson**. Với bảy ghế, $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$, mà 721 là 103 vòng trọn.
+1. Tìm mọi nghiệm của $x^2+x$ ở bàn bảy ghế và ở bàn sáu ghế. Vì sao ở bàn sáu ghế có nhiều hơn hai nghiệm?
+2. Ở bàn sáu ghế, những $x$ nào có $x^3\equiv x$? Điều này có trái với định lý Lagrange không?
+3. Chia $18!$ cho $19$ thì dư mấy? Còn $17!$ thì sao?
 
-## Thử tại nhà: hình vuông mất một góc
-
-Xếp 49 đồng xu hay cúc áo thành hình vuông, bảy hàng bảy. Bỏ cái ở góc đi. Rồi xoay hàng ngắn lại và dựng nó sang bên cạnh, như Alice làm. Bạn được sáu nhân tám. Thử với những hình vuông khác, bạn sẽ thấy lần nào cũng được.
-
-Mẹo này dùng để tính nhẩm được. 19 nhân 21 là bao nhiêu? Hai số ấy ngồi hai bên số 20, mà 20 nhân 20 là 400. Bớt một, 399. Hãy bảo ai đó hỏi bạn 29 nhân 31, và trả lời trước khi người ấy tìm được bút chì.
-
-## Câu đố
-
-1. Bàn hai mươi tư ghế, số nhân với chính nó phải ngồi vào ghế 1, thì có mấy vị khách? Bà Domgrun nên ngồi xuống trước khi nghe.
-2. Số mười chia được, thành hai nhân năm. Vậy mà ở bàn mười ghế vẫn chỉ có hai khách, 1 và 9. Vì sao không có hai người bên cạnh nào khác góp chung được?
-3. Bảy ghế. Nhân các số từ 1 đến 6 với nhau, nhưng đừng tính ra 720. Hãy tìm những cặp nhân nhau thành 1. Hai số nào không có bạn, và còn lại gì? Với mười một ghế thì sao?
-
-::: answers
-**1.** Tám người: 1, 5, 7, 11, 13, 17, 19 và 23. **2.** Hai người bên cạnh $x$ cách nhau hai chỗ, nên cả hai cùng chẵn hoặc cùng lẻ. Muốn trả đủ số mười thì phải có người góp số 2, vậy cả hai đều chẵn. Phải có người góp số 5, mà người ấy cũng chẵn, nên một mình người ấy có cả số mười và ngồi ghế 0. **3.** $2\cdot4$ và $3\cdot5$ thành 1. Chỉ có 1 và 6 là vừa câu "nhân với chính nó", nên chúng không có bạn. Còn lại $1\cdot 6=6$, ghế cuối cùng. Với mười một ghế, các cặp là 2 và 6, 3 và 4, 5 và 9, 7 và 8, và lại còn ghế cuối cùng, 10.
+::: {.answers}
+**Lời giải.** 1. $x^2+x=x(x+1)$. Ở bàn bảy ghế, tích này bằng $0$ khi $x$ là $0$ và $6$. Ở bàn sáu ghế, tích bằng $0$ khi $x$ là $0$, $2$, $3$ và $5$, vì $2\cdot3=6$, $3\cdot4=12$ và $5\cdot6=30$ đều trọn vòng. Sáu không phải số nguyên tố, nên tích có thể bằng $0$ mà không thừa số nào bằng $0$. 2. Cả sáu số. Đa thức $x^3-x$ có bậc $3$ và có sáu nghiệm. Điều này không trái với định lý, vì định lý chỉ nói về số nguyên tố. 3. $19$ là số nguyên tố, nên $18!\equiv-1\equiv18$. Vì $18!=17!\cdot18$ và $18\equiv-1$ nên $-17!\equiv-1$, tức là $17!\equiv1$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Quy tắc của bà Domgrun bảo là "không bao giờ nhiều hơn". Nó không bảo là bao nhiêu. Với mười một ghế thì chỉ có một khách ăn bánh ngọt, với mười ba ghế lại có ba. Bà phải đợi đến quả đồi thứ hai. Ở đó có một trường dạy múa, và ở đó người ta biết khi nào thì đĩa nào cũng có người dùng.
+**Định lý và ông thẩm phán.** John Wilson là sinh viên giỏi nhất khóa của mình ở Cambridge. Về sau ông theo nghề luật và trở thành thẩm phán. Người đầu tiên công bố định lý mang tên ông là Edward Waring. Waring ghi Wilson là tác giả và không đưa ra chứng minh. Gần như chắc chắn Wilson chỉ đoán ra từ một số ví dụ. Năm 1773 Lagrange chứng minh được định lý, và ông chỉ ra luôn chiều ngược lại mà Oliver đã nhận thấy: ra ghế cuối cùng thì số ấy nguyên tố. Có vẻ Leibniz còn biết kết quả này trước tất cả những người kia. Thành ra định lý mang tên một người không biết cách chứng minh.
 
-Lại có một câu hỏi mà ai cũng đến được, ngay cả ở bàn bảy ghế: "bảy lần số của bạn ngồi vào ghế 0". Nhưng đó đâu phải là câu hỏi. Ở bàn ấy mọi con số trong nó đều bằng 0, và chính vì thế định lý mới phải nói đến hệ số cao nhất.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "John Wilson", MacTutor History of Mathematics Archive.*
 
-## Trên bến tàu
+**Khi chia hết tới hai lần.** Với số nguyên tố $p$, số $(p-1)!+1$ là bội của $p$. Thỉnh thoảng số ấy còn là bội của $p\cdot p$, và khi đó $p$ được gọi là số nguyên tố Wilson. Số đầu tiên là $5$, vì $4!+1=25$. Hai số tiếp theo là $13$ và $563$. Năm 2012, Edgar Costa, Robert Gerbicz và David Harvey công bố kết quả dò tìm qua mọi số nguyên tố cho đến $20\,000\,000\,000\,000$. Họ không gặp số thứ tư. Có số thứ tư hay không thì lúc ấy chưa ai biết, và dò đến một giới hạn nào đó thì không trả lời được câu hỏi này.
 
-Trên máng nước trời đã tối. Bốn vị khách cùng đi ra, rồi còn đứng quanh đó một lát, như những người vừa ăn chung một con gà.
-
-"Chỗ chúng tôi cũng có một cái vòng," người đưa tin của đồi thứ hai nói. Đó là câu đầu tiên anh nói với bọn trẻ, và anh nói khẽ đến nỗi giáo sư phải thu dây câu lại. "Mười hai chỗ. Nhưng không ai ngồi cả."
-
-"Thế người ta làm gì ở đấy ạ?" Alice hỏi.
-
-"Đếm," anh nói. Anh đỏ mặt, đặt một ngón tay lên môi, rồi nhón chân đi về phía nhà kho.
-
-Oliver bưng đĩa vào. Ông Karrdom vẫn còn ngồi trong phòng ăn. Ông ăn ở sát tường, như mọi khi, vì chẳng có cái ghế nào cho một người như ông. Ông ngồi trên một cái rương. Đó là một cái rương thấp, góc bịt sắt, và từ hôm thứ Hai Oliver đã đặt lên nó cả trăm cái nồi mà chẳng nhìn đến nó. Bây giờ trong tay cậu có cái khăn ướt, đang lau dở thì cậu lau luôn, và ở giữa hai chiếc ủng của ông Karrdom có cái gì động đậy.
-
-Đó là bốn bánh xe nhỏ bằng đồng, nằm cạnh nhau. Trên mỗi bánh có các số từ 0 đến 6. Phía trên, có người đã khắc vào sắt một dòng chữ rất nhỏ.
-
-*Số của tôi nhân với chính nó là hai. Tôi đếm theo số bảy.*
-
-"Con dấu ở trong đó," ông Karrdom nói. "Con dấu đóng lên thư. Không có dấu thì chẳng ai tin người đưa tin cả."
-
-"Thế số ấy là số nào ạ?"
-
-"Ta quên rồi."
-
-"Hai," bà Domgrun nói vọng ra từ bếp. "Câu ấy thì có hai người đến. Ba với bốn." Cứ ở bàn bảy ghế là bà lại vững dạ. Ba nhân ba là chín, bốn nhân bốn là mười sáu.
-
-Oliver vặn bánh xe cuối cùng đến số 3. Trong rương có tiếng *tách*.
-
-Rồi cậu nhìn sang ba bánh xe còn lại.
-
-![Hình 3. Khuya thứ Năm. Ông Karrdom ngồi trên rương, và Oliver đã tìm thấy những bánh xe.](figs/3-chest.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Định lý này của ai? · Tên một ông quan tòa**
-
-Năm 1761, John Wilson là sinh viên giỏi nhất khóa ở Cambridge. Ông dạy ở đó một thời gian ngắn, rồi làm luật sư, về sau làm quan tòa. Định lý mang tên ông do Edward Waring in ra lần đầu, không kèm chứng minh. MacTutor viết rằng "gần như chắc chắn" đó là một lời đoán từ một số ví dụ, mà cả hai người đều không biết chứng minh. Lagrange chứng minh nó lần đầu vào đầu những năm 1770. Nhưng quy tắc này cổ hơn nhiều. Ibn al-Haytham, người đã ở Ai Cập năm 1038, dùng nó để tìm một số chia cho hai, ba, bốn, năm, sáu đều dư 1, còn chia cho bảy thì không dư. Một trong các lời đáp của ông là $1\cdot2\cdot3\cdot4\cdot5\cdot6+1$.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "John Wilson" và "Abu Ali al-Hasan ibn al-Haytham", MacTutor History of Mathematics Archive.*
-:::
-
-::: card
-**Chưa ai biết · Năm, mười ba, năm trăm sáu mươi ba**
-
-Theo định lý Wilson, số nguyên tố $p$ bao giờ cũng là ước của $(p-1)!+1$. Thỉnh thoảng nó chia hết đến hai lần. Với số 5 thì ta được 25, tức là năm nhân năm. Những số nguyên tố như thế gọi là số nguyên tố Wilson. Người ta mới biết ba số: 5, 13 và 563. Năm 2012, Edgar Costa, Robert Gerbicz và David Harvey báo cáo về một cuộc tìm kiếm qua mọi số nguyên tố đến 20.000.000.000.000, và mô tả mấy cách tính mới dùng cho việc ấy. Người ta đoán rằng có vô số số nguyên tố Wilson, nhưng chúng thưa vô cùng. Chưa ai thấy số thứ tư.
-
-*Nguồn: The Prime Glossary, "Wilson prime", PrimePages; E. Costa, R. Gerbicz và D. Harvey, "A search for Wilson primes", arXiv:1209.3436.*
-:::
-
-::: links
-**Truyện sau:** 1.6, *Từ bảy lên bốn mươi chín*, nơi còn lại ba bánh xe, mà thử cho hết thì mất bốn mươi tiếng.
-
-**Quay lại:** 1.1, *Ngọn tháp có chiếc bàn tròn*, nơi người ta tìm ra những cái lỗ trong bảng nhân. Hai nhân bốn ở bàn tám ghế là một trong số đó.
-
-**Bưu thiếp từ ga C9** (Mật mã): *"Alice thân mến, khách hàng mang đến cho chúng tôi những số rất lớn và hỏi chúng có nguyên tố không. Chúng tôi đi tìm vị khách thứ ba. Nếu với câu 'nhân chính nó là một' mà có người thứ ba đến thì số ấy chia được, và chúng tôi gửi trả lại. Edmund & Sons, chi nhánh Sổ Khách."*
-
-**Bưu thiếp từ ga A5** (Lý thuyết Galois): *"Oliver thân mến, ở đây câu hỏi bậc ba bao giờ cũng đủ ba khách, kể cả ở bàn bảy ghế. Thiếu người nào thì chúng tôi đóng thêm ghế mới, đến khi người ấy ngồi được mới thôi. Edmund & Sons, chi nhánh Thợ Mộc."*
-
-**Trong Math3 Handbook:** T1, mục 1.5, định nghĩa `def:zn-polynomial-congruence`, định lý `thm:zn-lagrange`, mệnh đề `prop:zn-fermat-factor`, định lý `thm:zn-wilson`.
-:::
+*Nguồn: Edgar Costa, Robert Gerbicz và David Harvey, "A search for Wilson primes", arXiv 1209.3436, 2012.*
