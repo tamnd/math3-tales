@@ -3,7 +3,7 @@ title: The Machines That Bring the Books Home
 form: 2
 ---
 
-Two machines did and two did not, and on the first evening nobody would have guessed which. They stood in the cellar of the library, and all four had the same work. On the endless line lives one reader at each number. The reader at $x$ throws a book into the machine, and the machine puts it on the shelf at the place $f(x)$. The shelf is an endless line too.
+One machine did and three did not, and on the first evening nobody would have guessed which. They stood in the cellar of the library, and all four had the same work. On the endless line lives one reader at each number. The reader at $x$ throws a book into the machine, and the machine puts it on the shelf at the place $f(x)$. The shelf is an endless line too.
 
 The first machine squares, the second takes $2$ to the power of $x$, the third puts the book at $\frac{1}{1+x^2}$, and the fourth, a machine of simple tastes, puts every book at the place $5$. All of them are continuous: who lives near to one another, finds the books near to one another.
 

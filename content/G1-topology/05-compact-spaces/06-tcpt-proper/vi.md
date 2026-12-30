@@ -3,7 +3,7 @@ title: Những cỗ máy đưa sách về nhà
 form: 2
 ---
 
-Hai cỗ thì có, hai cỗ thì không, và tối đầu tiên chẳng ai đoán nổi là cỗ nào. Cả bốn đứng dưới hầm thư viện và làm cùng một việc. Trên đường thẳng vô tận, ở mỗi con số có một độc giả. Độc giả ở $x$ ném một cuốn sách vào máy, và máy đặt cuốn ấy lên kệ ở chỗ $f(x)$. Cái kệ cũng là một đường thẳng vô tận.
+Một cỗ thì có, ba cỗ thì không, và tối đầu tiên chẳng ai đoán nổi là cỗ nào. Cả bốn đứng dưới hầm thư viện và làm cùng một việc. Trên đường thẳng vô tận, ở mỗi con số có một độc giả. Độc giả ở $x$ ném một cuốn sách vào máy, và máy đặt cuốn ấy lên kệ ở chỗ $f(x)$. Cái kệ cũng là một đường thẳng vô tận.
 
 Cỗ thứ nhất bình phương, cỗ thứ hai lấy $2$ lũy thừa $x$, cỗ thứ ba đặt sách ở $\frac{1}{1+x^2}$, còn cỗ thứ tư, một cỗ máy có sở thích giản dị, đặt mọi cuốn sách vào chỗ số $5$. Cả bốn đều liên tục: ai ở gần nhau thì sách cũng nằm gần nhau.
 
