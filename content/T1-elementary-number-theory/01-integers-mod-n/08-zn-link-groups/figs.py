@@ -14,14 +14,14 @@ def place(cx, cy, r, k, n):
 TEXT = {
     'en': dict(t0='Who is let in', round='20 chairs', one='changes nobody', unit='can be undone', out='stays outside',
                t1='The club of five', times='times', inside='a member', outside='not invited', t2='The units of twenty in rows', club='the club', by='times {}', four='4 · 2 = 8', two='2 · 4 = 8',
-               t3='Eight shuffles', shuffle='each arrow is one shuffle: times 2 at 51', t4='Two clubs of four', c12='12 chairs', c5='5 chairs', t5='The road of this tale',
+               t3='Eight shuffles', shuffle='each arrow is one shuffle: times 2 at 51', t4='Two clubs of four', c12='everybody undoes himself', c5='3 and 7 undo each other', t5='The road of this tale',
                road=[('Three rules', 'eight units are let in'), ('A club of four', 'nobody comes out'), ('Rows', 'nobody is left over'), ('The salt', '48 divides 96'), ('Eight shuffles', '8 divides 32'),
                      ('Same size', 'and not the same club')]),
-    'vi': dict(t0='Ai được vào', round='20 ghế', one='không làm ai thay đổi', unit='gỡ lại được', out='ở ngoài',
+    'vi': dict(t0='Ai được vào', round='20 ghế', one='nhân vào không đổi ai', unit='gỡ lại được', out='ở ngoài',
                t1='Hội năm người', times='nhân', inside='thành viên', outside='chưa được mời', t2='Các số khả nghịch của hai mươi xếp thành hàng', club='hội', by='nhân {}', four='4 · 2 = 8', two='2 · 4 = 8',
-               t3='Tám lần tráo', shuffle='mỗi mũi tên là một lần tráo: nhân 2 modulo 51', t4='Hai hội bốn người', c12='12 ghế', c5='5 ghế', t5='Con đường của truyện này',
-               road=[('Ba quy tắc', 'tám số được vào'), ('Hội bốn người', 'không ai ra ngoài'), ('Xếp hàng', 'không hở, không thừa'), ('Lọ muối', '48 là ước của 96'), ('Tám lần tráo', '8 là ước của 32'),
-                     ('Cùng số người', 'mà khác hội')]),
+               t3='Tám lần tráo', shuffle='mỗi mũi tên là một lần tráo: nhân 2 modulo 51', t4='Hai hội bốn người', c12='ai cũng tự gỡ cho mình', c5='3 và 7 gỡ cho nhau', t5='Con đường của truyện này',
+               road=[('Ba quy tắc', 'tám số được vào'), ('Hội bốn người', 'không ai ra ngoài'), ('Xếp hàng', 'không ai bị thừa'), ('Lọ muối', '48 là ước của 96'), ('Tám lần tráo', '8 là ước của 32'),
+                     ('Cùng số thành viên', 'mà khác kiểu hội')]),
 }
 
 
@@ -98,9 +98,8 @@ def draw(lang, t, num):
     s.save('04', lang, t['t3'])
 
     s = Sheet(700, 266)
-    looks = ((ORANGE, 1, '#fff'), (SAND, .5, INK), (BLUE, .3, INK), (BLUE, 1, '#fff'))
-    for x0, members, n, words in ((30, (1, 5, 7, 11), 12, t['c12']), (380, (1, 2, 4, 3), 5, t['c5'])):
-        table(s, x0, 10, 56, 42, members, n, lambda v, m=members: looks[m.index(v)], t['times'])
+    for x0, members, words in ((30, (1, 9, 11, 19), t['c12']), (380, SMALL, t['c5'])):
+        table(s, x0, 10, 56, 42, members, 20, lambda v: (ORANGE, 1, '#fff') if v == 1 else (SAND, .5, INK), t['times'])
         s.text(x0 + 168, 250, words, bold=True)
     s.save('05', lang, t['t4'])
 

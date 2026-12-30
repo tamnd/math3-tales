@@ -55,6 +55,7 @@ if __name__ == '__main__':
     assert 10 * 10 % 97 == 3 and order(3, 97) == 48 and [pow(3, k, 97) for k in (16, 24, 48)] == [61, 96, 1]
     salt = {pow(3, k, 97) for k in range(48)}
     assert salt & {5 * a % 97 for a in salt} == set() and len(salt | {5 * a % 97 for a in salt}) == 96
+    assert 61 * 62 == 3782 == 38 * 97 + 96 and pow(3, 8, 97) == 62 and all(16 % k == 0 or 24 % k == 0 for k in range(1, 48) if 48 % k == 0)
     # the cards
     deck = list(range(52))
     d = shuffle(deck)
@@ -62,7 +63,12 @@ if __name__ == '__main__':
     for _ in range(7):
         d = shuffle(d)
     assert d == deck and order(2, 51) == 8 and WALK == [1, 2, 4, 8, 16, 32, 13, 26] and len(units(51)) == 32 and 256 == 5 * 51 + 1
-    # two clubs of four
+    assert [k for k in range(52) if d[k] == shuffle(d)[k]] == [0, 51]
+    # two clubs of four at twenty
+    assert all(a * a % 20 == 1 for a in (1, 9, 11, 19)) and [pow(3, k, 20) for k in range(4)] == [1, 3, 9, 7]
+    assert [a for a in SMALL if a * a % 20 == 1] == [1, 9]
+    name = {1: 1, 9: 5, 11: 7, 19: 11}
+    assert all(name[a * b % 20] == name[a] * name[b] % 12 for a in name for b in name)
     assert units(12) == [1, 5, 7, 11] and all(a * a % 12 == 1 for a in units(12)) and [pow(2, k, 5) for k in range(4)] == [1, 2, 4, 3]
     assert max(order(a, 20) for a in units(20)) == 4
     # the questions
