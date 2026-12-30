@@ -9,12 +9,12 @@ KINDS = ['setosa', 'setosa', 'versicolor', 'virginica', 'virginica']
 TEXT = {
     'en': dict(
         f=['Sepal length', 'Sepal width', 'Petal length', 'Petal width'], sepal='sepal', petal='petal', flower='Flower', length='length', width='width',
-        scale='1 cm', x='petal length (cm)', y='sepal length (cm)', mean='average', row='one row = one flower', col='one column = one feature',
+        scale='1 cm', x='petal length (cm)', y='sepal length (cm)', mean='average', alike='alike', unlike='different', petal_axis='petal length', sepal_axis='sepal length', row='one row = one flower', col='one column = one feature',
         label='species', label2='(label, kept apart)', near='short petals', far='long petals', sum='sum', comma=',',
         left='total below: 2.28 + 2.28 = 4.56', right='total above: 1.02 + 1.42 + 2.12 = 4.56', before='Before centring', after='After centring',
         less='smaller than average', more='larger than average', panels=['All in cm', 'Sepal width in mm', 'Standardized'],
         road=[('Notebook', 'only numbers'), ('Matrix X', 'a row is a flower'), ('Subtract average', 'cloud to origin'),
-              ('Divide by std dev', 'units drop out'), ('Compare', 'near means alike')],
+              ('Divide by std dev', 'only if units differ'), ('Compare', 'near means alike')],
         titles=['An iris with three sepals and three petals, and the four measurements of flower 3',
                 'A sepal and a petal of each of the five flowers at the same scale: the petals of flowers 1 and 2 are short and narrow',
                 'The data matrix with five rows and four columns. One row and one column have a frame',
@@ -25,14 +25,14 @@ TEXT = {
                 'Three groups of bars: the variances in centimetres, with one column in millimetres, and standardized',
                 'Five steps: notebook, matrix, subtract the average, divide by the standard deviation, compare']),
     'vi': dict(
-        f=['Dài đài hoa', 'Rộng đài hoa', 'Dài cánh hoa', 'Rộng cánh hoa'], sepal='đài hoa', petal='cánh hoa', flower='Bông', length='dài', width='rộng',
-        scale='1 cm', x='dài cánh hoa (cm)', y='dài đài hoa (cm)', mean='trung bình', row='một hàng = một bông hoa', col='một cột = một đặc điểm',
+        f=['Đài: dài', 'Đài: rộng', 'Cánh: dài', 'Cánh: rộng'], sepal='đài hoa', petal='cánh hoa', flower='Bông', length='dài', width='rộng',
+        scale='1 cm', x='chiều dài cánh (cm)', y='chiều dài đài (cm)', mean='trung bình', alike='giống nhau', unlike='khác nhau', petal_axis='chiều dài cánh', sepal_axis='chiều dài đài', row='một hàng = một bông hoa', col='một cột = một đặc điểm',
         label='tên loài', label2='(nhãn, để riêng)', near='nhóm cánh ngắn', far='nhóm cánh dài', sum='tổng', comma=';',
-        left='tổng phần kém: 2,28 + 2,28 = 4,56', right='tổng phần hơn: 1,02 + 1,42 + 2,12 = 4,56', before='Trước khi định tâm', after='Sau khi định tâm',
-        less='nhỏ hơn trung bình', more='lớn hơn trung bình', panels=['Tất cả bằng cm', 'Rộng đài hoa bằng mm', 'Đã chuẩn hóa'],
-        road=[('Cuốn sổ', 'những con số'), ('Ma trận X', 'hàng: bông hoa'), ('Trừ trung bình', 'đám mây về gốc'),
-              ('Chia độ lệch chuẩn', 'hết phụ thuộc đơn vị'), ('So sánh', 'gần nhau: giống nhau')],
-        titles=['Một bông diên vĩ có ba đài hoa và ba cánh hoa, cùng bốn số đo của bông số 3',
+        left='tổng phần thiếu: 2,28 + 2,28 = 4,56', right='tổng phần thừa: 1,02 + 1,42 + 2,12 = 4,56', before='Trước khi định tâm', after='Sau khi định tâm',
+        less='nhỏ hơn trung bình', more='lớn hơn trung bình', panels=['Tất cả bằng cm', 'Chiều rộng đài bằng mm', 'Đã chuẩn hóa'],
+        road=[('Cuốn sổ', 'những con số'), ('Ma trận X', 'mỗi hàng một bông'), ('Trừ trung bình', 'đám mây về gốc'),
+              ('Chia cho độ lệch chuẩn', 'chỉ khi khác đơn vị'), ('So sánh', 'ở gần là giống')],
+        titles=['Một bông diên vĩ có ba đài hoa và ba cánh hoa, bên cạnh là một cánh và một đài của bông số 3 với bốn số đo',
                 'Một đài hoa và một cánh hoa của mỗi bông theo cùng một tỉ lệ: cánh của bông 1 và 2 ngắn và hẹp',
                 'Ma trận dữ liệu có năm hàng và bốn cột. Một hàng và một cột được đóng khung',
                 'Năm điểm trên mặt phẳng: bông 1 và 2 ở bên trái, bông 3, 4 và 5 ở bên phải',
@@ -50,25 +50,31 @@ def leaf(s, x, y, length, width, turn, colour, opacity=.35):
            colour, colour, opacity=opacity, extra=f'transform="translate({x} {y}) rotate({turn})"')
 
 
+def measured(s, num, t, x, y, k, length, width, colour):
+    """One leaf that lies flat, with its length below it and its width on its right side. No line crosses the leaf."""
+    long, half, widest = length * k, width * k / 2, x + .556 * length * k
+    leaf(s, x, y, long, 2 * half, 0, colour)
+    s.size(x, y + half + 18, x + long, y + half + 18)
+    s.text(x + long / 2, y + half + 40, f"{t['length']} {num(length)} cm")
+    for side in (-half, half):
+        s.line(widest, y + side, x + long + 26, y + side, GREY, 1.2, '3 4')
+    s.size(x + long + 26, y - half, x + long + 26, y + half)
+    s.text(x + long + 38, y + 5, f"{t['width']} {num(width)} cm", at='start')
+
+
 def anatomy(t, num):
-    s, k, cx, cy = Sheet(700, 400), 27, 350, 170
+    s, k, cx, cy = Sheet(700, 390), 20, 150, 190
     sl, sw, pl, pw = (v * k for v in FIVE[2])
-    for turn in (-30, 210):
+    for turn in (-30, 210, 90):
         leaf(s, cx, cy, sl, sw, turn, SEPAL)
-    for turn in (30, 150):
+    for turn in (30, 150, -90):
         leaf(s, cx, cy, pl, pw, turn, PETAL)
-    leaf(s, cx, cy, sl, sw, 90, SEPAL)
-    leaf(s, cx, cy, pl, pw, -90, PETAL)
-    s.dot(cx, cy, '#e8c24a', 9)
-    s.size(cx + 34, cy, cx + 34, cy - pl)
-    s.text(cx + 46, 52, f"{t['length']} {num(4.7)} cm", at='start')
-    s.text(cx - 24, 24, t['petal'], at='end', size=17, bold=True)
-    s.text(cx - 24, 46, f"{t['width']} {num(1.6)} cm", at='end')
-    s.size(cx + 62, cy, cx + 62, cy + sl)
-    s.text(cx + 74, 300, f"{t['length']} {num(6.3)} cm", at='start')
-    s.size(cx - sw / 2, 362, cx + sw / 2, 362)
-    s.text(cx, 390, f"{t['width']} {num(3.3)} cm")
-    s.text(cx - 60, 300, t['sepal'], at='end', size=17, bold=True)
+    s.dot(cx, cy, '#e8c24a', 8)
+    sl, sw, pl, pw = FIVE[2]
+    s.text(320, 32, t['petal'], at='start', size=17, bold=True)
+    measured(s, num, t, 320, 84, 38, pl, pw, PETAL)
+    s.text(320, 188, t['sepal'], at='start', size=17, bold=True)
+    measured(s, num, t, 320, 268, 38, sl, sw, SEPAL)
     return s
 
 
@@ -136,33 +142,39 @@ def cloud(t, num):
 
 
 def journeys(t, num):
-    s, w, h, x0, y0 = Sheet(700, 300), 100, 42, 150, 50
+    s, w, h, x0, y0 = Sheet(700, 340), 100, 42, 150, 50
     for i in range(5):
         s.text(x0 + i * (w + 4) + w / 2, y0 - 14, f"{t['flower']} {i + 1}", size=15)
         s.text(x0 - 14, y0 + i * (h + 4) + 27, f"{t['flower']} {i + 1}", at='end', size=15)
         for j in range(5):
             v = D[i][j]
             s.cell(x0 + j * (w + 4), y0 + i * (h + 4), w, h, '0' if i == j else num(v, 2), BLUE, .07 + .88 * v / 5.1, '#fff' if v > 2.5 else INK)
+    s.text(x0 + 130, 318, t['alike'], at='end', size=15)
+    for i in range(5):
+        s.rect(x0 + 142 + i * 34, 304, 34, 18, BLUE, opacity=.07 + .88 * i / 4)
+    s.text(x0 + 324, 318, t['unlike'], at='start', size=15)
     return s
 
 
 def plank(t, num):
-    s, u, ox, y = Sheet(700, 270), 92, 70, 150
+    s, u, ox, y = Sheet(700, 290), 92, 70, 170
     middle = ox + M[2] * u
     s.rect(ox, y, 6.3 * u, 7, '#b9a27e')
     s.poly([(middle, y + 7), (middle - 24, y + 50), (middle + 24, y + 50)], BLUE)
     for i in range(7):
         s.line(ox + i * u, y, ox + i * u, y + 7, INK, 1)
-        s.text(ox + i * u + (14 if i == 4 else 0), y + 26, i, '#666', size=14)
+        s.text(ox + i * u, y + 26, i, '#666', size=14)
     for k, row in enumerate(FIVE):
         s.dot(ox + row[2] * u, y - (41 if k == 1 else 13), r=13, label=k + 1)
     s.text(middle, y + 72, f"{t['mean']} {num(M[2], 2)}", bold=True)
     s.text(ox + 3.15 * u, y + 100, t['x'], size=15)
-    s.text(20, 40, t['left'], at='start', size=15)
-    s.text(680, 40, t['right'], at='end', size=15)
-    s.arrow(middle, 64, ox + 1.4 * u, 64, INK, 1.5, head=9)
-    s.arrow(middle, 64, ox + 5.8 * u, 64, INK, 1.5, head=9)
-    s.line(middle, 56, middle, y, GREY, 1.5, '5 5')
+    s.text(20, 30, t['left'], at='start', size=15)
+    s.text(680, 30, t['right'], at='end', size=15)
+    for n, (k, colour) in enumerate(((0, BLUE), (1, BLUE), (3, ORANGE), (4, ORANGE), (2, ORANGE))):
+        height, end, away = 60 + 17 * (n if n < 2 else n - 2), ox + FIVE[k][2] * u, Z[k][2]
+        s.arrow(middle, height, end, height, colour, 2, head=9)
+        s.text(end + (8 if away > 0 else -8), height + 5, num(abs(away), 2), at='start' if away > 0 else 'end', size=14)
+    s.line(middle, 50, middle, y, GREY, 1.5, '5 5')
     return s
 
 
@@ -203,6 +215,10 @@ def moved(t, num):
     s.arrow(35, 358, 336, 358, INK, 1.5, head=9)
     s.arrow(35, 358, 35, 60, INK, 1.5, head=9)
     s.text(185, 22, t['before'], bold=True)
+    s.text(336, 380, t['petal_axis'], at='end', size=14)
+    s.text(26, 48, t['sepal_axis'], at='start', size=14)
+    s.text(665, 262, t['petal_axis'], at='end', size=14)
+    s.text(522, 54, t['sepal_axis'], at='start', size=14)
     s.text(21, 378, 0, '#666', size=14)
     x, y = cloud_at(lambda a, b: (35 + a * u, 358 - b * u))
     s.text(x + 4, y + 52, f"{t['mean']} ({num(M[2], 2)}{t['comma']} {num(M[0], 2)})", size=15)
