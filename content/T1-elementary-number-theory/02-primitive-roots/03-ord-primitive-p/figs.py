@@ -12,7 +12,7 @@ TEXT = {
     'en': dict(dancer='dancer', clean='{} stones swept', dirty='{} stones dirty', beat='beat', stone='stone', twenty='home at beat 20', eight='home at beat 8', only='in neither field',
                sweeps='sweeps everything', double='beats times 2',
                self='stone times itself', five='5 hours at a time', three='3 hours at a time', all='dancer 6: all 12', four='dancer 8: only 4',
-               first='first sweeper', dials='dials', join='16 + 4 = 20',
+               first='first sweeper', dials='dials', none='none', join='16 + 4 = 20',
                t1='Two dials with thirteen stones. After dancer 3 three stones are swept, after dancer 2 all twelve', t2='The divisors of 40 in two rows, with the field of beat 20 and the field of beat 8',
                t3='The stones 6, 36, 25, 10, 18 at the beats 1, 2, 4, 8, 16, and stone 40 at beat 20', t4='The step clock of dancer 2 twice, with jumps of five hours and with jumps of three hours',
                t5='The primes from 3 to 97 piled up by their least primitive root 2, 3, 5, 6 or 7', t6='The road of the tale in six boxes',
@@ -21,7 +21,7 @@ TEXT = {
     'vi': dict(dancer='vũ công số', clean='{} phiến đã quét', dirty='{} phiến còn bẩn', beat='nhịp', stone='phiến', twenty='ở nhà vào nhịp 20', eight='ở nhà vào nhịp 8', only='nằm ngoài cả hai vùng',
                sweeps='quét hết sân', double='số nhịp gấp đôi',
                self='phiến nhân với chính nó', five='mỗi nhịp 5 giờ', three='mỗi nhịp 3 giờ', all='vũ công số 6: đủ 12', four='vũ công số 8: chỉ có 4',
-               first='người đầu tiên', dials='mặt số', join='16 + 4 = 20',
+               first='người đầu tiên', dials='mặt số', none='không có', join='16 + 4 = 20',
                t1='Hai mặt số mười ba phiến đá. Vũ công số 3 quét được ba phiến, vũ công số 2 quét được cả mười hai', t2='Các ước của 40 xếp hai hàng, với vùng của nhịp 20 và vùng của nhịp 8',
                t3='Các phiến 6, 36, 25, 10, 18 ở nhịp 1, 2, 4, 8, 16, và phiến 40 ở nhịp 20', t4='Đồng hồ đếm bước của vũ công số 2 vẽ hai lần, nhảy năm giờ một và nhảy ba giờ một',
                t5='Các số nguyên tố từ 3 đến 97 xếp chồng theo căn nguyên thủy nhỏ nhất 2, 3, 5, 6 hoặc 7', t6='Con đường của câu chuyện trong sáu ô',
@@ -31,7 +31,7 @@ TEXT = {
 
 
 def first(t, num):
-    s = Sheet(700, 398)
+    s = Sheet(700, 412)
     for x, a in ((180, 3), (520, 2)):
         ring = way(a, 13)
         d = Dial(s, x, 212, 128, 13)
@@ -43,7 +43,7 @@ def first(t, num):
                     s.add(f'<ellipse cx="{px - 9 + 9 * i:.1f}" cy="{py + 5 * (i % 2) - 2:.1f}" rx="5" ry="2.8" fill="{LEAF}" transform="rotate({40 * i - 30} {px - 9 + 9 * i:.1f} {py:.1f})"/>')
         d.way(ring + [1], BLUE, 2)
         s.text(x, 24, f'{t["dancer"]} {a}', bold=True)
-        s.text(x, 386, t['clean'].format(len(ring)) + (', ' + t['dirty'].format(12 - len(ring)) if len(ring) < 12 else ''), size=15)
+        s.text(x, 402, t['clean'].format(len(ring)) + (', ' + t['dirty'].format(12 - len(ring)) if len(ring) < 12 else ''), size=15)
     return s
 
 
@@ -115,10 +115,11 @@ def fifth(t, num):
             s.text(x, 323 - 26 * k, p, size=15)
         s.text(x, 362, g, ORANGE if g == 4 else INK, size=20, bold=True)
         if g == 4:
-            s.text(x, 322, '0', ORANGE, bold=True)
+            s.text(x, 322, t['none'], ORANGE, bold=True, size=15)
     s.line(20, 336, 680, 336, INK, 2)
     s.text(20, 362, t['first'], at='start', size=15)
-    s.text(20, 322, t['dials'], at='start', size=15)
+    s.text(20, 180, t['dials'], at='start', size=15)
+    s.line(96, 40, 96, 326, GREY, 1.5)
     return s
 
 

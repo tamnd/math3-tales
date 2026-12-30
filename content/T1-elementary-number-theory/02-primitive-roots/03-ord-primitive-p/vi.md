@@ -1,19 +1,19 @@
 ---
-title: Vũ công ghé thăm tất cả
+title: Vũ công ghé đủ mọi phiến đá
 form: 2
 quote: "Chỗ nào tôi cũng đã qua, và qua chỗ nào tôi cũng quét."
-by: "Cây chổi, nói với cây phất trần mới chỉ biết có chiếc đàn"
+by: "Cây chổi, nói với cây phất trần cả đời mới phủi có mỗi chiếc đàn"
 ---
 
-Thứ bảy là ngày sân trường dạy nhảy được quét bằng cách nhảy. Một vũ công cầm chổi, xuất phát từ phiến đá số 1, bước đến phiến nào thì quét phiến ấy. Về đến nhà là xong việc và có súp.
+Cứ thứ bảy, trường dạy nhảy quét sân bằng cách khiêu vũ. Một vũ công cầm chổi, xuất phát từ phiến đá số 1, bước đến phiến nào thì quét phiến ấy. Về đến nhà là xong việc và có súp.
 
-Bà Lennadom, bà chủ trường cao và thẳng, sáng nào cũng chỉ hỏi một câu: hôm nay ai cầm chổi? Vũ công số 3 đã giành lấy từ lúc nào. Mỗi nhịp anh nhân với 3 như mọi ngày, bỏ đi các vòng mười ba. Anh quét phiến 1, phiến 3, phiến 9. Rồi $9\cdot3=27$, mà 27 trên mặt số này là 1, thế là anh cúi chào, dựa chổi vào cửa bếp. Cả buổi quét sân kéo dài ba nhịp trống. Chín phiến đá vẫn bẩn y như cũ.
+Sáng nay vũ công số 3 nhanh tay giành được chổi trước. Mỗi nhịp anh nhân với 3 như mọi ngày, bỏ đi các vòng mười ba. Anh quét phiến 1, phiến 3, phiến 9. Rồi $9\cdot3=27$, mà 27 trên mặt số này là 1, thế là anh cúi chào, dựa chổi vào cửa bếp. Cả buổi quét sân kéo dài ba nhịp trống. Chín phiến đá vẫn bẩn y như cũ.
 
 Thứ bảy tuần sau đến lượt vũ công số 2. Anh quét 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10 và 7, xong hết mới về đến nhà. Mười hai phiến đá không còn một chiếc lá. Còn trên phiến 0 thì mèo Euclid nằm ngủ, và mèo thì không ai quét.
 
 ![Hình 1. Bên trái là sân sau khi vũ công số 3 quét, bên phải là sau khi vũ công số 2 quét. Phiến xanh đã sạch, phiến xám còn bẩn.](figs/01-vi.svg)
 
-Số bước cho đến khi một vũ công về nhà là **cấp** của người ấy. Vũ công số 2 cần mười hai bước, và trước lúc về không giẫm lại phiến nào. Mười hai phiến khác nhau tức là tất cả rồi, vì phiến 0 không ai tới được. Vậy ai có cấp lớn nhất có thể thì quét hết sân. Một số như thế có tên riêng: 2 là một **căn nguyên thủy** modulo 13. Trên mặt số $n$ phiến đá, các phần tử khả nghịch, tức là những số gỡ lại được, có tất cả $\varphi(n)$ số, và
+Số bước cho đến khi một vũ công về nhà là **cấp** của người ấy. Vũ công số 2 cần mười hai bước, và trước lúc về không giẫm lại phiến nào. Mười hai phiến khác nhau tức là tất cả rồi. Còn phiến 0 thì không ai tới được: 13 là số nguyên tố, nên tích của hai số từ 1 đến 12 không bao giờ là bội của 13. Vậy ai có cấp lớn nhất có thể thì quét hết sân. Một số như thế có tên riêng: 2 là một **căn nguyên thủy** modulo 13. Trên mặt số $n$ phiến đá, các phần tử khả nghịch, tức là những số gỡ lại được, có tất cả $\varphi(n)$ số, và
 
 $$g\text{ là căn nguyên thủy modulo }n\text{ khi và chỉ khi }\operatorname{ord}_n(g)=\varphi(n).$$
 
@@ -28,22 +28,22 @@ Hai chữ "nguyên thủy" làm Oliver hiểu nhầm ngay. Cậu tưởng đó l
 | Súp vẫn còn bốc hơi.
 |
 | Lá vàng nằm khắp chỗ,
-| Từ phiến Bốn, phiến Hai.
+| Phiến Bốn rồi phiến Hai.
 | Anh dựa chổi, bưng súp:
-| "Tuần sau tôi quét tài!"
+| "Còn lại để ngày mai!"
 :::
 
 ## Bốn mươi phiến đá, hai lần ngó
 
 Mặt số nào cũng có một vũ công như thế chăng? Nếu số phiến đá là một số nguyên tố $p$ thì có. Ta đã đếm điều này trong phòng treo áo: có đúng $\varphi(p-1)$ vũ công cần đủ $p-1$ bước, và con số ấy không bao giờ bằng 0. Nhưng phòng treo áo không cho biết đó là ai.
 
-Dạo ấy trường mới mua thêm một cái sân lớn có 41 phiến đá. Phải quét bốn mươi phiến. Muốn thử một vũ công thì phải cầm danh sách chạy theo người ấy đến bốn mươi nhịp, mà trời đã sẩm tối.
+Dạo ấy trường mới mua thêm một cái sân lớn có 41 phiến đá. Phải quét bốn mươi phiến. Muốn thử một vũ công thì phải chạy theo người ấy đến bốn mươi nhịp, mà trời đã sẩm tối.
 
 Alice nghĩ theo lối khác. Trên mặt số nguyên tố, cấp của mỗi vũ công là một ước của $p-1$, ở đây là 40. Vậy cấp chỉ có thể là 1, 2, 4, 5, 8, 10, 20 hoặc 40. Ai không quét hết sân thì có một trong bảy cấp đầu. Mà người ấy đâu chỉ về nhà một lần, người ấy ở nhà vào mọi nhịp là bội của cấp. Thế thì có thể bắt quả tang muộn hơn cũng được.
 
 Oliver hiểu ngay phải làm gì, hay đúng hơn là hiểu gần hết. Cậu bảo ai về nhà quá sớm thì đến nửa buổi cũng đang ở nhà, nên cứ đợi nhịp 20 rồi ra ngó một lần là đủ.
 
-Đến nhịp 20, họ ra ngó. Vũ công số 2 đứng trên phiến 1, thế là lộ. Vũ công số 3 đứng trên phiến 40, cách nhà rất xa, nên Oliver trao chổi cho anh. Đến tối, sân sạch được tám phiến.
+Đến nhịp 20, họ ra ngó. Vũ công số 2 đứng trên phiến 1, thế là lộ. Vũ công số 3 đứng trên phiến 40, chưa về nhà, nên Oliver trao chổi cho anh. Đến tối, sân sạch được tám phiến.
 
 | Vũ công | Phiến đá ở nhịp 8 | Phiến đá ở nhịp 20 | Ta biết được gì |
 |---:|---:|---:|---|
@@ -53,29 +53,31 @@ Oliver hiểu ngay phải làm gì, hay đúng hơn là hiểu gần hết. Cậ
 | 5 | 18 | **1** | về nhà quá sớm |
 | 6 | 10 | 40 | quét hết sân |
 
-Vũ công số 3 có cấp 8. Anh ở nhà vào các nhịp 8, 16, 24, 32 và 40, nhưng không ở nhà vào nhịp 20. Ngó lúc nửa buổi thì không bắt được anh. Vậy phải ngó những lúc nào mới đủ?
+Vũ công số 3 đi 1, 3, 9, 27, 40, 38, 32, 14, rồi $14\cdot3=42$ là 1. Cấp của anh là 8. Anh ở nhà vào các nhịp 8, 16, 24, 32 và 40, nhưng không ở nhà vào nhịp 20. Ngó lúc nửa buổi thì không bắt được anh. Vậy phải ngó những lúc nào mới đủ?
 
-Lấy một cấp $d$ quá nhỏ bất kỳ. Nó là ước của 40, và $40:d$ là một số nguyên lớn hơn 1. Vậy $40:d$ chia hết cho một số nguyên tố, mà trong $40=2\cdot2\cdot2\cdot5$ chỉ có hai số nguyên tố là 2 và 5. Nếu đó là 2 thì $d$ vẫn là ước của một nửa bốn mươi, và người ấy ở nhà vào nhịp $40:2=20$. Nếu đó là 5 thì $d$ là ước của một phần năm bốn mươi, và người ấy ở nhà vào nhịp $40:5=8$. Không còn trường hợp thứ ba. Ai vắng nhà ở cả hai nhịp ấy thì có cấp 40.
+Trong bốn mươi nhịp, vũ công số 3 đi được $40:8=5$ vòng. Một phần năm của bốn mươi nhịp là đúng một vòng, nên anh ở nhà vào nhịp $40:5=8$. Vũ công số 4 có cấp 10, đi được $40:10=4$ vòng. Một nửa của bốn mươi nhịp là đúng hai vòng, nên anh ở nhà vào nhịp $40:2=20$.
+
+Ai về nhà quá sớm thì cũng như vậy. Trong bốn mươi nhịp, người ấy đi được nhiều hơn một vòng, chẳng hạn $r$ vòng, và $r$ là ước của 40. Trong $40=2\cdot2\cdot2\cdot5$ chỉ có hai số nguyên tố là 2 và 5, nên $r$ chia hết cho 2 hoặc cho 5. Nếu $r$ chia hết cho 2 thì một nửa số nhịp cũng là những vòng trọn vẹn, và người ấy ở nhà vào nhịp 20. Nếu $r$ chia hết cho 5 thì một phần năm số nhịp cũng là những vòng trọn vẹn, và người ấy ở nhà vào nhịp 8. Không còn trường hợp thứ ba. Ai vắng nhà ở cả hai nhịp ấy thì chỉ đi có một vòng, tức là có cấp 40.
 
 ![Hình 2. Tám ước của 40. Ai ở nhà vào nhịp 20 thì nằm trong vùng xanh, ai ở nhà vào nhịp 8 thì nằm trong vùng cam. Chỉ có 40 nằm ngoài cả hai.](figs/02-vi.svg)
 
 Với số phần tử khả nghịch nào cũng làm được như vậy: mỗi số nguyên tố là ước của $\varphi(n)$ thì cần một lần ngó. Với 40, ta ngó hai lần thay vì chạy theo bốn mươi nhịp.
 
-Mà cũng không cần chờ đến nhịp 20. Nếu sau một số nhịp, vũ công đứng trên phiến $s$, thì sau số nhịp gấp đôi người ấy đứng trên phiến $s\cdot s$. Với vũ công số 6, nhịp 2 là phiến 36, nhịp 4 là phiến 25, nhịp 8 là phiến 10, nhịp 16 là phiến 18. Nhịp 20 là nhịp 16 thêm bốn nhịp nữa: $18\cdot25=450$, tức là $410+40$, phiến 40. Năm phép nhân là xong, và trời vẫn còn sáng.
+Mà cũng không cần chờ đến nhịp 20. Nếu sau một số nhịp, vũ công đứng trên phiến $s$, thì sau số nhịp gấp đôi người ấy đứng trên phiến $s\cdot s$. Với vũ công số 6, nhịp 2 là phiến 36, nhịp 4 là phiến 25, nhịp 8 là phiến 10, nhịp 16 là phiến 18. Nhịp 20 là nhịp 16 thêm bốn nhịp nữa: $18\cdot25=450$, tức là $410+40$, phiến 40. Tất cả chỉ có năm phép nhân.
 
 ![Hình 3. Vũ công số 6 trên mặt số 41 phiến đá. Mỗi mũi tên làm số nhịp tăng gấp đôi, còn nhịp 20 thì ghép từ 16 và 4.](figs/03-vi.svg)
 
-Cách này có một chỗ yếu. Phải biết trong $p-1$ có những số nguyên tố nào. Với bốn mươi thì dễ. Với một số có hàng trăm chữ số thì đó có khi lại là phần khó nhất của cả công việc. Vì vậy, ai cần một mặt số lớn như thế sẽ chọn nó cho khéo, chẳng hạn chọn sao cho $p-1$ bằng hai lần một số nguyên tố. Khi ấy ngó hai lần là đủ.
+Cách này có một chỗ yếu. Phải biết trong $p-1$ có những số nguyên tố nào. Với bốn mươi thì dễ, nhưng với một số có hàng trăm chữ số thì đó có khi lại là phần khó nhất của cả công việc.
 
 ## Biết một người là biết những người kia
 
 Trở về sân mười ba phiến. Vũ công số 2 quét hết sân. Còn bao nhiêu người làm được như anh, và có phải thử lại từng người không?
 
-Không phải thử. Vũ công số 2 đến phiến nào cũng được, nên mỗi vũ công khác chỉ là vũ công số 2 đi một số bước cố định trong mỗi nhịp. Ta viết mười hai phiến đá lên đồng hồ đếm bước của anh, theo thứ tự anh ghé qua. Vũ công số 6 nằm ở giờ thứ 5, vì $2^5=32$, tức là 6. Vậy vũ công số 6 chính là vũ công số 2 đi năm bước mỗi nhịp. Anh có gặp đủ các giờ trên đồng hồ không? Năm bước, mười bước, mười lăm bước tức là ba, rồi tiếp nữa: có gặp đủ, vì 5 và 12 không có ước chung nào ngoài 1. Còn vũ công số 8 nằm ở giờ thứ 3. Đi mỗi nhịp ba bước, chị chỉ gặp các giờ 3, 6, 9, 0, và sau bốn nhịp đã về đến nhà.
+Không phải thử. Vũ công số 2 đến phiến nào cũng được, nên mỗi vũ công khác chỉ là vũ công số 2 đi một số bước cố định trong mỗi nhịp. Ta viết mười hai phiến đá lên đồng hồ đếm bước của anh, theo thứ tự anh ghé qua. Vũ công số 6 nằm ở giờ thứ 5, vì $2^5=32$, tức là 6. Vậy vũ công số 6 chính là vũ công số 2 đi năm bước mỗi nhịp. Anh có gặp đủ các giờ trên đồng hồ không? Quy tắc bước nhảy ở truyện đầu trả lời là có: trong số 5 không có thừa số 2, cũng không có thừa số 3, nên phải đủ mười hai nhịp thì tổng số bước mới chia hết cho $12=2\cdot2\cdot3$. Còn vũ công số 8 nằm ở giờ thứ 3. Đi mỗi nhịp ba bước, anh chỉ gặp các giờ 3, 6, 9, 0, và sau bốn nhịp đã về đến nhà.
 
 ![Hình 4. Đồng hồ đếm bước của vũ công số 2, giờ ghi bên ngoài, phiến đá ghi bên trong. Nhảy năm giờ một thì gặp đủ các phiến, nhảy ba giờ một thì chỉ gặp bốn phiến.](figs/04-vi.svg)
 
-Những kiểu nhảy tốt là 1, 5, 7 và 11, và những người quét hết sân là $2^1=2$, $2^5=6$, $2^7=11$ và $2^{11}=7$. Ở sân lớn, ta bắt đầu từ vũ công số 6 để tìm ra những người khác, chẳng hạn $6^3=216$, ở đó là 11. Tất cả có $\varphi(40)=16$ người quét hết được bốn mươi phiến đá, gần bằng một nửa số vũ công. Ai đang phải tìm người đầu tiên nghe vậy cũng yên lòng.
+Những kiểu nhảy tốt là 1, 5, 7 và 11, và những người quét hết sân là $2^1=2$, $2^5=6$, $2^7=11$ và $2^{11}=7$. Ở sân lớn, ta bắt đầu từ vũ công số 6 để tìm ra những người khác, chẳng hạn $6^3=216$, ở đó là 11. Tất cả có $\varphi(40)=16$ người quét hết được bốn mươi phiến đá, tức là cứ năm vũ công thì có hai người. Vậy tìm cũng không lâu.
 
 ## Ai là người đầu tiên?
 
@@ -104,11 +106,11 @@ Tính đến 1000 phiến đá, lần tìm lâu nhất dừng ở vũ công số
 
 | Chạy theo từng bước làm chi,
 | Bốn mươi nhịp ấy, ai đi cho cùng.
-| Nhịp hai mươi, ngó một vòng,
-| Nhịp thứ tám nữa là xong việc rồi.
-| Phiến Một có kẻ đứng chơi
+| Nhịp hai mươi ngó một vòng,
+| Thêm lần nhịp Tám là xong việc rồi.
+| Nhà mà có kẻ đứng chơi
 | Thì xin lại chổi, mời ngồi nghỉ chân.
-| Phiến Một vắng cả hai lần,
+| Nhược bằng vắng cả hai lần,
 | Yên tâm người ấy quét sân sạch làu.
 :::
 
@@ -148,10 +150,10 @@ Hai số nguyên tố cùng nhau không có ước chung nào ngoài 1, còn gcd
 
 ## Ghi chú lịch sử
 
-**Chỗ nhiều gai.** Cái tên này do Leonhard Euler đặt, và Carl Friedrich Gauss giữ lại trong cuốn "Disquisitiones Arithmeticae" năm 1801. Ở điều 56, Gauss vừa lịch sự vừa nghiêm khắc: trước Euler chưa ai thử chứng minh rằng những số như thế tồn tại, còn chứng minh của chính Euler thì hở hai chỗ. Ở điều 73, ông kể rằng Euler thấy việc tìm ra chúng khó vô cùng và xếp nó vào những chỗ nhiều gai nhất của lý thuyết số. Rồi Gauss chỉ cách tìm bằng cách thử, với số nguyên tố 73 làm ví dụ. Ông bắt đầu từ số 2, và số 2 về nhà sau chín bước. Vậy là chính Gauss lần đầu cũng trao chổi nhầm người.
+**Chỗ nhiều gai.** Cái tên này do Leonhard Euler đặt, và Carl Friedrich Gauss giữ lại trong cuốn "Disquisitiones Arithmeticae" năm 1801. Ở điều 56, Gauss vừa lịch sự vừa nghiêm khắc: trước Euler chưa ai thử chứng minh rằng những số như thế tồn tại, còn chứng minh của chính Euler thì hở hai chỗ. Ở điều 73, ông kể rằng Euler thấy việc tìm ra chúng khó vô cùng và xếp nó vào những chỗ nhiều gai nhất của lý thuyết số. Rồi Gauss chỉ cách tìm bằng cách thử, với số nguyên tố 73 làm ví dụ. Ông bắt đầu từ số 2, và số 2 về nhà sau chín bước.
 
 *Nguồn: C. F. Gauss, "Disquisitiones Arithmeticae", 1801, các điều 56, 57, 73 và 74, bản dịch tiếng Anh trên Wikisource.*
 
-**Khúc nhạc không có gì lặp lại.** Đàn dương cầm có 88 phím, mà 89 là số nguyên tố. Nhà toán học Scott Rickard bèn thả vũ công số 3 lên đàn: bắt đầu từ phím 1, nhân với 3 hết lần này đến lần khác, số lớn quá thì bớt đi 89. Phím nào cũng được gõ đúng một lần, và quan hệ giữa hai nốt bất kỳ luôn khác nhau, nên trong khúc nhạc không có gì lặp lại. Ý tưởng này bắt nguồn từ John Costas, một kỹ sư ở thập niên 1960 cần một mẫu như vậy cho máy dò âm thanh của tàu biển. Michael Linville là người chơi khúc nhạc lần đầu, và Rickard giới thiệu nó là bản nhạc dở nhất thế giới. Chơi xong, chắc chắn cây đàn không còn phím nào dính bụi.
+**Khúc nhạc không có gì lặp lại.** Đàn dương cầm có 88 phím, mà 89 là số nguyên tố. Nhà toán học Scott Rickard bèn thả vũ công số 3 lên đàn: bắt đầu từ phím 1, nhân với 3 hết lần này đến lần khác, số lớn quá thì cứ bớt 89 cho đến khi vừa. Phím nào cũng được gõ đúng một lần. Lấy hai nốt bất kỳ, ta đếm được chúng cách nhau mấy nhịp và mấy phím, và không có hai nốt nào khác cách nhau đúng ngần ấy nhịp và ngần ấy phím. Vì thế trong khúc nhạc không có gì lặp lại. Ý tưởng này bắt nguồn từ John Costas, một kỹ sư ở thập niên 1960 cần một mẫu như vậy cho sonar, tức là máy định vị bằng sóng âm của tàu. Michael Linville là người chơi khúc nhạc lần đầu, và Rickard giới thiệu nó là bản nhạc khó nghe nhất thế giới.
 
-*Nguồn: S. Rickard, bài nói chuyện TED về toán học đằng sau bản nhạc dở nhất thế giới, 2012.*
+*Nguồn: S. Rickard, bài nói chuyện TED về toán học đằng sau bản nhạc khó nghe nhất thế giới, 2012.*

@@ -28,25 +28,25 @@ We know the other row. On the dial of thirteen stones each dancer multiplies by 
 | 6 | $\frac16,\ \frac56$ | 2 | 4 and 10 |
 | 12 | $\frac1{12},\ \frac5{12},\ \frac7{12},\ \frac{11}{12}$ | 4 | 2, 6, 7 and 11 |
 
-A cake and a dance have no business with each other. Oliver suggested that the dancers had been told about the cake. But the cook had chalked up the soup a week before she bought the flour.
+What has a cake to do with a dance? Oliver suggested that the dancers had been told about the cake. But the cook had chalked up the soup a week before she baked.
 
-Let us first understand the cake alone. Why do its flags have a pattern at all? A fraction in lowest terms has an upper number $j$ and a lower number $d$ with no common divisor except 1. How many such $j$ are there from 1 to $d$? We have met this number: it is $\varphi(d)$, read "phi of $d$". For $d=4$ they are 1 and 3, so $\varphi(4)=2$. For $d=12$ they are 1, 5, 7 and 11, so $\varphi(12)=4$.
+Let us first understand the cake alone. Why do its flags have a pattern at all? A fraction in lowest terms has an upper number $j$ and a lower number $d$ with no common divisor except 1. How many such $j$ are there from 1 to $d$? We have met this number: it is $\varphi(d)$, read "phi of $d$". For $d=1$ the only flag is $\frac11$, the whole cake, so $\varphi(1)=1$. For $d=4$ they are 1 and 3, so $\varphi(4)=2$. For $d=12$ they are 1, 5, 7 and 11, so $\varphi(12)=4$.
 
 Each flag has a divisor of 12 below. And no fraction of this kind is missing: $\frac34$ is on the cake, because $\frac34=\frac9{12}$, and in the same way each quarter, each sixth and each third is a number of twelfths. So the groups of flags have $\varphi(1)$, $\varphi(2)$, $\varphi(3)$, $\varphi(4)$, $\varphi(6)$ and $\varphi(12)$ members, and together they are the twelve flags. A cake with $n$ slices gives for the same reason
 
 $$\sum_{d\mid n}\varphi(d)=n.$$
 
-The large sign says: add up $\varphi(d)$ for all divisors $d$ of $n$. For ten slices it is $1+1+4+4=10$. No cake can refuse.
+The large sign says: add up $\varphi(d)$ for all divisors $d$ of $n$. For ten slices the divisors are 1, 2, 5 and 10, and the sum is $1+1+4+4=10$.
 
 ![Figure 2. The twelve flags, sorted by the lower number. The towers have the heights 1, 1, 2, 2, 2 and 4.](figs/02-en.svg)
 
 ::: {.verse}
 **Only a Quarter**
 
-| "I ate one thing," said Oliver,
-| "And one is hardly any.
-| The flag said one, I will not stir,
-| And one is not too many."
+| Said Oliver, "I took just one,
+| And one is hardly any.
+| The flag says one, so I have done
+| No harm, for one's not many."
 |
 | The cook looked at the empty plate,
 | And at the crumbs beside it.
@@ -58,11 +58,13 @@ The large sign says: add up $\varphi(d)$ for all divisors $d$ of $n$. For ten sl
 
 Now the dancers. Two of them need four steps, 5 and 8. Why are there two, and why not five or none?
 
-Dancer 5 has the way 1, 5, 12, 8 and then 1 again. These are the powers $5^0$, $5^1$, $5^2$ and $5^3$. Suppose that the number on one of these four stones is sewn on a back. After four beats such a dancer is home, for one step of his is some steps of dancer 5, and four times that many steps are full rounds. So all four numbers solve the equation
+Dancer 5 has the way 1, 5, 12, 8 and then 1 again. These are the powers $5^0$, $5^1$, $5^2$ and $5^3$. Now take a number from one of these four stones and sew it on a back, say the 8. Since $8=5^3$, one step of dancer 8 is three steps of dancer 5. After four beats he has done $4\cdot3=12$ steps of dancer 5, and that is three full rounds. So he is home. With 12, which is $5^2$, it is $4\cdot2=8$ steps, two full rounds. In this way all four numbers solve the equation
 
 $$x^4\equiv1\pmod{13}.$$
 
-Here a fact from Chapter 1 does the work. On a dial with a prime number of stones, an equation of degree $d$ has at most $d$ solutions. This one has the degree 4, and we already have four solutions. The list is full. Anybody who is home after four beats is on the ring of dancer 5, and there is no second ring in some corner of the yard.
+Here a fact from Chapter 1 does the work. The degree of an equation is its highest exponent, here 4. On a dial with a prime number of stones, an equation of degree $d$ has at most $d$ solutions. For each solution $s$ takes a factor $x-s$ out of the equation, degree $d$ has room for only $d$ such factors, and on a prime dial a product is 0 only if one of its factors is 0.
+
+We already have four solutions. The list is full. Anybody who is home after four beats is on the ring of dancer 5, and there is no second ring in some corner of the yard.
 
 So to find all dancers of order 4, we only look at one ring.
 
@@ -73,7 +75,7 @@ So to find all dancers of order 4, we only look at one ring.
 | $5^3=8$ | 3 steps at a time | 1, 8, 12, 5 | 4 |
 | $5^4=1$ | 4 steps at a time | 1 | 1 |
 
-With two steps at a time one skips every second stone and is home too early, because 2 and 4 have a common divisor. The jumps that visit all the four stones are 1 and 3. And these are the upper numbers of the flags with a 4 below, $\frac14$ and $\frac34$. That is how the cake got into the dance: both ask which numbers from 1 to 4 have no common divisor with 4.
+With two steps at a time one skips every second stone and is home too early, because 2 and 4 have a common divisor. By the jump rule of the last tale, the jumps that visit all four stones are 1 and 3. And these are the upper numbers of the flags with a 4 below, $\frac14$ and $\frac34$. That is how the cake got into the dance: both ask which numbers from 1 to 4 have no common divisor with 4.
 
 ![Figure 3. The ring of dancer 5 with jumps of one, two and three steps. A jump of two steps misses half of the ring.](figs/03-en.svg)
 
@@ -83,7 +85,7 @@ If there is one. We have not shown that there is one. Perhaps on some prime dial
 
 ## The cloakroom
 
-Lennadom, the tall mistress of the school, settled this with coats. In her cloakroom each number of steps has a board with its own hooks: one hook on the board "1 step", one on the board "2 steps", two on the board "3 steps", and on each board $d$ as many hooks as $\varphi(d)$. Each dancer hangs up his coat on the board with his order.
+Lennadom settled this with coats. In her cloakroom each number of steps has a board with its own hooks: one hook on the board "1 step", one on the board "2 steps", two on the board "3 steps", and on each board $d$ as many hooks as $\varphi(d)$. Each dancer hangs up his coat on the board with his order.
 
 How many hooks are there? The cake has told us: twelve. How many coats are there? Twelve, one for each stone from 1 to 12. Does each coat find its board? Yes, for the order divides 12, and each divisor of 12 has a board. Can there be more coats on a board than hooks? No, we have just seen that a board gets either $\varphi(d)$ coats or none.
 
@@ -91,7 +93,7 @@ Now let one board be empty, say the board "4 steps" with its two hooks. Then onl
 
 ![Figure 4. Above, the full cloakroom. Below, what would happen if the board "4 steps" stayed empty: two coats have no hook.](figs/04-en.svg)
 
-Look at what Lennadom did not do. She did not watch a single dance. She counted the same twelve in two ways, and from this she knows that there is somebody of each length, although she cannot say who.
+Lennadom has not watched a single dance. She counted the same twelve in two ways, and from this she knows that there is somebody of each length, although she cannot say who.
 
 The same goes for a dial that nobody has built yet. Take 31 stones. It is a prime, and $30$ has eight divisors.
 
@@ -109,9 +111,9 @@ Then came the coats. Dancer 1 needs one step. But $3\cdot3=9$, $5\cdot5=25$ and 
 
 ![Figure 5. The boards of the dial with eight stones. The hooks and the coats are both four in number, and still it goes wrong.](figs/05-en.svg)
 
-What broke? The cake is still right: $1+1+2=4$. The fault is in the other half. The equation $x^2\equiv1$ has the degree 2, but here it has four solutions, 1, 3, 5 and 7. Eight is not a prime, and it is a product of smaller numbers. For $x=3$ the product $(x-1)(x+1)$ is $2\cdot4=8$, which is 0 on this dial, although neither 2 nor 4 is 0. On a dial with a prime number of stones a product is 0 only if one of its factors is 0, and the short list of solutions depends on this.
+What broke? The cake is still right: $1+1+2=4$. The fault is in the other half. The equation $x^2\equiv1$ has the degree 2, but here it has four solutions, 1, 3, 5 and 7. Eight is not a prime. For $x=3$ the product $(x-1)(x+1)$ is $2\cdot4=8$, which is 0 on this dial, although neither 2 nor 4 is 0. On a dial with a prime number of stones a product is 0 only if one of its factors is 0, and that was the reason for the short list of solutions.
 
-So the boards promise something for prime dials. On other dials the count may be right, as it is on the dial with nine stones, but one must look.
+So the boards promise something only for prime dials. On other dials one must look. With nine stones the count happens to be right: the six units there need 1, 2, 3, 3, 6 and 6 steps.
 
 ## The road so far
 
@@ -169,6 +171,6 @@ Here $\varphi(d)$ is the number of integers $j$ from 1 to $d$ whose only common 
 
 ## History notes
 
-**A name for the count.** The number $\varphi(n)$ got its English name late. In 1879 J. J. Sylvester proposed one in the second volume of the American Journal of Mathematics. The function "of any number I shall here and hereafter designate as its $\tau$ function and call its *Totient*", he wrote. The letter was not taken up, but the word was: in English $\varphi(n)$ is called "totient" to this day. So the cook could say that a board with the number $d$ has as many hooks as the totient of $d$. She prefers to say "hooks".
+**A name for the count.** The number $\varphi(n)$ got its English name late. In 1879 J. J. Sylvester proposed one in the second volume of the American Journal of Mathematics. The function "of any number I shall here and hereafter designate as its $\tau$ function and call its *Totient*", he wrote. The letter was not taken up, but the word was: in English $\varphi(n)$ is called "totient" to this day.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (T)", MacTutor History of Mathematics Archive, entry "Totient".*

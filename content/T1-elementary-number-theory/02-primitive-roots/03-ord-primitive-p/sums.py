@@ -51,5 +51,9 @@ if __name__ == '__main__':
     assert [a for a in range(1, 7) if order(a, 7) == 6] == [3, 5]
     assert 2 ** 14 == 565 * 29 - 1 and 2 ** 4 == 16 and pow(2, 14, 29) == 28 and passes(2, 29)
     assert [a for a in range(1, 17) if order(a, 17) == 16] == [3, 5, 6, 7, 10, 11, 12, 14] and pow(3, 8, 17) == 16
-    assert order(3, 89) == 88
+    assert way(3, 41) == [1, 3, 9, 27, 40, 38, 32, 14] and 40 // 8 == 5 and 40 // 10 == 4
+    tune = way(3, 89)  # the piece for the piano: each key once, and no two notes with the same distances as two others
+    assert sorted(tune) == list(range(1, 89))
+    apart = [(j - i, tune[j] - tune[i]) for i in range(88) for j in range(i + 1, 88)]
+    assert len(apart) == len(set(apart))
     print('ok')
