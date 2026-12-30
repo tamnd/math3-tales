@@ -143,7 +143,7 @@ Vậy căn bậc hai của một ma trận là một nửa đi kèm ảnh trong 
 > **Phân rã Cholesky.** Cho $A$ là ma trận thực, đối xứng và xác định dương. Khi đó có đúng một ma trận tam giác dưới $L$ với các số dương trên đường chéo sao cho
 > $$A=LL^{\mathsf T}$$
 > Các cột của $L$ được tìm lần lượt với $j=1,\dots,n$:
-> $$\begin{gathered}\ell_{jj}=\sqrt{a_{jj}-\ell_{j1}^2-\dots-\ell_{j,j-1}^2}\\[6pt]\ell_{ij}=\frac{a_{ij}-\ell_{i1}\ell_{j1}-\dots-\ell_{i,j-1}\ell_{j,j-1}}{\ell_{jj}}\quad(i>j)\end{gathered}$$
+> $$\begin{gathered}\ell_{jj}=\sqrt{a_{jj}-\ell_{j1}^2-\dots-\ell_{j,j-1}^2}\\[6pt]\ell_{ij}=\dfrac{a_{ij}-\ell_{i1}\ell_{j1}-\dots-\ell_{i,j-1}\ell_{j,j-1}}{\ell_{jj}}\quad(i>j)\end{gathered}$$
 > Nếu $A$ đối xứng mà không xác định dương thì với một $j$ nào đó, số dưới dấu căn bằng $0$ hoặc âm.
 >
 > Để giải $A\mathbf x=\mathbf b$, giải $L\mathbf y=\mathbf b$ rồi giải $L^{\mathsf T}\mathbf x=\mathbf y$.

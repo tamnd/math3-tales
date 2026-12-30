@@ -147,7 +147,7 @@ Frederick kept the jug with two half mouths. It stands in the window, and people
 > **Cholesky factorization.** Let $A$ be a symmetric positive definite matrix of real numbers. Then there is exactly one lower triangular matrix $L$ with positive numbers on its diagonal and
 > $$A=LL^{\mathsf T}$$
 > The columns of $L$ are found one after the other, for $j=1,\dots,n$:
-> $$\begin{gathered}\ell_{jj}=\sqrt{a_{jj}-\ell_{j1}^2-\dots-\ell_{j,j-1}^2}\\[6pt]\ell_{ij}=\frac{a_{ij}-\ell_{i1}\ell_{j1}-\dots-\ell_{i,j-1}\ell_{j,j-1}}{\ell_{jj}}\quad(i>j)\end{gathered}$$
+> $$\begin{gathered}\ell_{jj}=\sqrt{a_{jj}-\ell_{j1}^2-\dots-\ell_{j,j-1}^2}\\[6pt]\ell_{ij}=\dfrac{a_{ij}-\ell_{i1}\ell_{j1}-\dots-\ell_{i,j-1}\ell_{j,j-1}}{\ell_{jj}}\quad(i>j)\end{gathered}$$
 > If $A$ is symmetric and not positive definite, then for some $j$ the number under the root is $0$ or negative.
 >
 > $A\mathbf x=\mathbf b$ is solved by $L\mathbf y=\mathbf b$ and then $L^{\mathsf T}\mathbf x=\mathbf y$.
