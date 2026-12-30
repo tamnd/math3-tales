@@ -1,239 +1,190 @@
 ---
 title: Con hải âu luôn quay lại
+form: 2
+quote: "Tôi để đĩa bên trái thì nó sang phải. Tôi để bên phải thì nó lao vào cái mũ của tôi."
+by: "Ông Kolumm, tay vẫn còn bưng đĩa"
 ---
 
-::: sofar
-**Chuyện đã qua.** Nước trong âu 2 dừng ở con số $e$, và đó là con số đầu tiên viết bằng mực trên tờ mẫu của ông Kolumm. Oliver đã thua cược và chở bốn mươi thùng nước đá lên bờ tường cạnh âu 6. Cậu để cái cờ lê nhỏ bằng đồng lên tường một lát, và một con hải âu đã ngậm nó đi. Không cái cờ lê nào khác vừa với những cái chạc, mà không có chạc thì không cửa âu nào mở. Hôm nay là thứ Ba, và tàu khởi hành lúc tám giờ sáng thứ Bảy.
+Thứ Hai con hải âu cướp mất cái bánh mì kẹp của ông Kolumm, thứ Ba nó cướp cái nữa, và thứ Tư ông mua một đĩa cá. Hải âu mà thấy cá ở ngay gần thì sẽ để yên cho cái bánh. Đĩa chỉ có một cái đinh vít. Vặn vào chỗ nào trên tường thì đĩa nằm luôn chỗ ấy. Vấn đề là gắn ở đâu.
+
+Con hải âu sống phía trên âu thứ sáu. Bức tường ở đó dài bốn mét, chính giữa có một cây đèn. Mỗi giờ chuông lại làm nó giật mình bay lên, rồi nó đáp xuống một chỗ khác trên tường. Ông Kolumm đã ghi thành danh sách. Danh sách ấy là một dãy số, như các vạch phấn ở âu thứ nhất: mỗi hồi chuông một số, và không có hồi cuối. Ông đo bằng mét, tính từ cây đèn: sang phải là số dương, sang trái là số âm.
+
+| Hồi chuông $n$ | Chỗ đậu $a_n$ (m) | Phía |
+|---:|---:|---|
+| 1 | −1,500 | trái |
+| 2 | 1,000 | phải |
+| 3 | −0,833 | trái |
+| 4 | 0,750 | phải |
+| 5 | −0,700 | trái |
+| 6 | 0,667 | phải |
+| 7 | −0,643 | trái |
+
+Hồi ấy con hải âu có quy tắc hẳn hoi. Hồi chuông lẻ nó đậu bên trái, hồi chuông chẵn nó đậu bên phải, và lần nào cũng cách cây đèn $\frac12+\frac1n$ mét. Danh sách này không dừng ở đâu cả, con chim cứ bay qua bay lại. Có vẻ như chẳng có chỗ nào cho cái đĩa. Nhưng ông Kolumm có đòi con chim ở yên đâu. Ông chỉ mong nó *hết lần này đến lần khác* quay về gần cái đĩa, dù muộn đến mấy.
+
+![Hình 1. Bức tường ở âu thứ sáu, cây đèn ở giữa, và chỗ đậu của mười hồi chuông đầu tiên. Từ hồi 7 đến hồi 10, chim đậu sát các chỗ của hồi 5 và hồi 6 nên tranh không ghi số.](figs/01-vi.svg)
+
+## Những dòng được giữ lại
+
+Ông Kolumm lấy thước gạch bỏ hết các hồi chuông chẵn. Phần còn lại thì nền nếp hẳn.
+
+| Dòng thứ $k$ còn lại | Hồi chuông $n_k$ | Chỗ đậu (m) | Cách $-\frac12$ (m) |
+|---:|---:|---:|---:|
+| 1 | 1 | −1,500 | 1 |
+| 2 | 3 | −0,833 | 1/3 |
+| 3 | 5 | −0,700 | 1/5 |
+| 4 | 7 | −0,643 | 1/7 |
+| $k$ | $2k-1$ | | $\frac1{2k-1}$ |
+
+Một danh sách như thế gọi là **dãy con**. Ta gạch bao nhiêu dòng cũng được, miễn là còn lại vô hạn dòng. Thứ tự giữ nguyên, và không dòng nào được dùng hai lần. Ký hiệu nhỏ $n_k$ là số của hồi chuông nằm ở dòng thứ $k$ trong phần còn lại. Ở đây $n_1=1$, $n_2=3$, $n_3=5$. Còn $a_2,a_1,a_3,\ldots$ không phải là dãy con, vì đã đổi thứ tự. Danh sách $a_1,a_1,a_2,a_2,\ldots$ cũng không.
+
+Các hồi chuông lẻ tiến đến $-\frac12$, các hồi chuông chẵn tiến đến $\frac12$. Đĩa có thể gắn cách cây đèn nửa mét về bên trái. Gắn cách nửa mét về bên phải cũng tốt như vậy. Con hải âu không bao giờ đậu *đúng* vào một trong hai chỗ ấy. Nó chỉ đến gần, rồi lần sau gần hơn.
+
+"Thì mua thêm một cái đĩa nữa," Oliver nói. Cả buổi sáng hôm đó không ai nói được câu nào hay hơn. Một danh sách có thể có hai chỗ như vậy, hoặc nhiều hơn nữa, và mỗi chỗ một cái đĩa là một kế hoạch rất ổn.
+
+![Hình 2. Vẫn những chỗ đậu ấy, xếp theo hồi chuông, phía phải vẽ lên trên. Các dòng được giữ, màu cam, tiến đến −½, các dòng kia tiến đến ½.](figs/02-vi.svg)
+
+::: {.verse}
+**Ông Kolumm và cái đĩa**
+
+| Đĩa vừa để ở bên này,
+| Chim nghe chuông điểm, vụt bay mất rồi.
+| Ông bưng đĩa chạy tới nơi,
+| Chim quay bên cũ, đậu chơi một mình.
+| Thôi thì đĩa cứ đứng rình:
+| Chuông kêu, chim lại thình lình dừng chân.
+| Bay đi rồi lại bao lần,
+| Lần sau đậu lại càng gần đĩa hơn.
 :::
 
-Có một cuốn sổ viết về con hải âu. Sổ có mười một tập.
+## Hai chỗ thì không có giới hạn
 
-Sáng thứ Ba, ông Kolumm chở cả bộ đến bằng xe trượt, trong khi mọi người đứng trước bức tường cạnh âu 6 và ngước nhìn lên. Bức tường dài 64 mét. Nó xây bằng đá cũ, giữa các viên đá có những khe nứt, và khe nào cũng đủ chỗ cho một cái cờ lê.
+Có hai chỗ như vậy là đã chứng minh được một điều. Giả sử cả danh sách hội tụ đến $L$. Bạn nói phải gần bao nhiêu, thì từ một hồi chuông $N$ trở đi mọi chỗ đậu đều gần $L$ đến mức ấy. Bây giờ ta gạch bớt dòng. Dòng thứ hai còn lại sớm nhất cũng là hồi $2$, dòng thứ ba sớm nhất cũng là hồi $3$, dòng thứ $k$ sớm nhất cũng là hồi $k$. Vì thế từ dòng thứ $N$ trở đi, mọi chỗ đậu còn lại đều thuộc hồi $N$ hoặc các hồi sau đó, và cũng gần $L$ đến mức ấy.
 
-"Nó không ăn những thứ nó lấy," ông Kolumm nói. "Nó cất đi. Năm thứ hai là cái khuy cổ áo của tôi. Năm thứ năm là cái dây kéo chuông."
+*Dãy con của một dãy hội tụ thì tiến đến cùng giới hạn đó.* Danh sách của con hải âu lại có hai dãy con tiến đến hai chỗ khác nhau. Do đó cả danh sách không có giới hạn. Muốn chỉ ra nhanh rằng một dãy không dừng lại ở đâu, ta có cách này: tìm trong đó hai dãy con tiến đến hai chỗ khác nhau.
 
-"Thế bác có lấy lại được không?" Alice hỏi.
+## Con hải âu không theo quy tắc
 
-"Tôi đã ghi vào sổ," ông Kolumm nói.
+Sang thứ Năm thì quy tắc biến mất. Con hải âu đậu bên trái, lại bên trái, rồi gần cây đèn, rồi tít đầu tường, và chẳng ai đoán được lần sau. Chỉ có một điều chắc chắn: nó không rời bức tường. Danh sách **bị chặn**, mọi số trong đó đều nằm giữa $-2$ và $2$.
 
-Vậy là họ đi tìm. Họ bắt đầu từ đầu bên trái, với nến và những sợi dây thép dài, và đến lúc trời tối thì tìm được hai cái cúc, một cái càng cua và một mẩu pho mát đã qua thời đẹp đẽ. Họ làm xong năm mét.
+Còn có chỗ nào cho cái đĩa không? Ai cũng muốn nói rằng với con chim như thế thì đừng trông mong gì. Giáo sư Abel cầm viên phấn, vạch một đường ngay giữa tường.
 
-"Thế thì mười ba ngày nữa là xong," Oliver nói, giọng như vừa cắn phải sợi dây thép.
+Con hải âu đậu vô hạn lần ở nửa nào? Có khi ở cả hai nửa. Nhưng ít ra cũng phải có một nửa. Nếu nó chỉ đến nửa trái $300$ lần và nửa phải năm triệu lần, thì tất cả có năm triệu ba trăm lần đậu, đến đó là danh sách hết. Mà danh sách này không hết. *Có ít nhất một nửa được đậu vô hạn lần.* Ta lấy nửa ấy.
 
-Con hải âu ngồi suốt trên cột đèn. Nó nhìn xuống họ, trước bằng mắt này, rồi bằng mắt kia.
+Nửa ấy dài hai mét. Lại chia đôi, và cũng vì lẽ đó, một trong hai phần được đậu vô hạn lần. Lấy phần ấy, chia tiếp. Đoạn sau bao giờ cũng ngắn bằng nửa đoạn trước, và bao giờ cũng được đậu vô hạn lần.
 
-## Cuốn sổ về con hải âu
+| Đã chia mấy lần | Độ dài của đoạn | Số lần đậu trong đoạn |
+|---:|---:|---|
+| 0 | 4 m | vô hạn |
+| 1 | 2 m | vô hạn |
+| 2 | 1 m | vô hạn |
+| 5 | 12,5 cm | vô hạn |
+| 10 | khoảng 4 mm | vô hạn |
 
-Thứ Tư trời lạnh đến mức không ai muốn cầm dây thép. Họ ngồi trong nhà thuyền với mười một tập sổ.
+Đoạn nào cũng nằm trong đoạn trước nó, và độ dài tiến đến $0$. Mỗi đoạn đều tính cả hai đầu, và $[a,b]$ là đoạn từ $a$ đến $b$ kể cả $a$ và $b$. Chương 1 đã kể chuyện gì xảy ra khi ấy: đây là một dãy đoạn lồng nhau, và các đoạn như vậy có chung một số, bởi trục số không có kẽ hở. Gọi số ấy là $x$. Đĩa cá gắn vào đó.
 
-"Ai cất giữ cái gì thì cũng hay đến xem nó còn đó không," Alice nói. "Vậy mình không cần biết nó giấu ở đâu. Mình chỉ cần tìm chỗ mà nó quay lại!"
+Để kiểm tra cách này, ta thử với danh sách của thứ Tư, vì ở đó đã biết đáp số. Trên bức tường ấy nửa nào cũng được đậu vô hạn lần. Gặp trường hợp như thế thì lấy nửa nào cũng được, và ở đây ta luôn lấy nửa bên trái.
 
-"Nó chẳng quay lại chỗ nào cả," ông Kolumm nói.
+![Hình 3. Bức tường hôm thứ Tư, chia năm lần. Đoạn màu cam luôn được đậu vô hạn lần và khép dần vào −½. Bên phải ghi hồi chuông được chọn.](figs/03-vi.svg)
 
-Ông mở tập đầu tiên. Suốt mười một năm, ông ghi từng lần nó đậu xuống tường. Mỗi lần đậu có số thứ tự, có ngày, có khoảng cách tính từ đầu bên trái, và tất cả đều viết bằng mực. Tính ra là chừng mười hai nghìn lần.
+Các đoạn lần lượt là $[-2,0]$, $[-1,0]$, rồi $\left[-1,-\frac12\right]$, và khép dần vào $-\frac12$. Nếu ngay lần chia đầu ta lấy nửa bên phải thì các đoạn khép vào $\frac12$. Chỗ ta tìm được có thể chỉ là một trong nhiều chỗ.
 
-"Đến năm thứ tư tôi phải đổi từ xăng-ti-mét sang mi-li-mét," ông nói. "Nó dùng hết những xăng-ti-mét tốt rồi. Mà tôi đã so. Không có hai lần nào giống nhau. Nó chưa bao giờ đậu hai lần ở cùng một chỗ." Ông tự hào về nó. "Khi nào nó hết mi-li-mét thì tôi dùng đến phần mười."
+Giờ chỉ còn thiếu dãy con, và ta chọn từng chỗ đậu một. Trong đoạn thứ nhất lấy một chỗ đậu tùy ý, chẳng hạn ở hồi chuông $1$. Trong đoạn thứ hai lấy một chỗ đậu ở hồi *muộn hơn*. Chắc chắn có, vì đoạn ấy được đậu vô hạn lần, mà từ đầu đến giờ chuông mới điểm một số hữu hạn lần. Sang đoạn thứ ba lại lấy một hồi muộn hơn nữa, rồi tiếp tục. Với danh sách của thứ Tư, có thể chọn được các hồi $1,3,5,7,9$. Chỗ đậu chọn ở lần thứ $k$ là $a_{n_k}$, nằm trong đoạn có được sau $k$ lần chia. Số $x$ cũng nằm trong đoạn ấy, mà đoạn ấy dài $4$ mét chia cho $2^k$. Vì thế
 
-![Hình 1. Bức tường cạnh âu 6. Mỗi nét phía trên tường là một lần đậu ghi trong sổ. Không có hai lần nào ở cùng một chỗ.](figs/1-wall.svg)
+$$|a_{n_k}-x|\le\frac4{2^k},$$
 
-Alice đọc hết một trang, rồi một trang nữa. 29,870. 17,406. 5,112. Các con số chạy qua chạy lại trên tường như ruồi trên cái bánh.
+và vế phải tiến đến $0$. Trong suốt lập luận này không chỗ nào cần đến quy tắc bay. Con hải âu ở lại trên tường là đủ.
 
-"Vậy thì đúng là nó không cần quay lại đâu cả," cô nói chậm rãi. "Giữa hai chỗ lúc nào cũng còn một chỗ nữa. Anh Oliver, đơn giản lắm! Chỗ thì không bao giờ hết. Nó có thể cứ thế một nghìn năm, lần nào cũng ở chỗ mới, và chẳng bao giờ quay lại đâu."
+Đó là **định lý Bolzano-Weierstrass**: mọi dãy bị chặn đều có một dãy con hội tụ.
 
-"Thì cứ hy vọng thế," ông Kolumm nói. Ông đang nghĩ đến những mi-li-mét.
+## Nửa nào?
 
-Nghe đúng đến nỗi không ai cãi lại. Cả giáo sư cũng gật, có điều đầu ông hơi nghiêng sang một bên.
+Ông Kolumm đứng nghe, một tay bưng đĩa, tay kia cầm tua vít. Ông bước đến chỗ vạch phấn. "Nửa nào?"
 
-## Hai tấm ván
+Ít nhất một trong hai nửa, Giáo sư đáp.
 
-Oliver đã chở bốn mươi thùng dọc bức tường này, và cậu biết từng mét của nó. Cậu chẳng thích mét nào.
+Ông Kolumm hỏi lại: *nửa nào*?
 
-"Nhưng nó có sáu mươi tư mét thôi mà," cậu nói.
+Nhìn danh sách thì không biết được. Một trăm lần đậu bên trái chẳng cho biết gì về những hồi chuông chưa điểm. Chứng minh cho thấy trong hai nửa có một nửa dùng được. Nhưng tìm ra nửa ấy bằng cách nào thì chứng minh không nói. Với con hải âu hôm thứ Tư, ta biết quy tắc nên quyết định được. Với con hải âu hôm thứ Năm, ngồi canh bao lâu cũng không đủ. Có một chỗ như thế, mà không ai chỉ tay vào được. Trong lúc mọi người giảng giải cho ông Kolumm, con hải âu đã ăn hết cá.
 
-"Thế là đủ cho bao nhiêu chỗ cũng được."
+![Hình 4. Thứ Năm: bốn mươi lần đậu không theo quy tắc. Nửa nào cũng đã có nhiều, nhưng nhìn vậy không biết nửa nào sẽ được đậu vô hạn lần.](figs/04-vi.svg)
 
-"Bao nhiêu *chỗ* thì được. Nhưng đâu có đủ cho những chỗ cách xa nhau! Anh không nói là nó quay lại đúng một chấm. Anh nói là quay lại *gần*. Rồi gần hơn nữa." Cậu nhăn trán, vì ý nghĩ ấy không chịu đứng yên. Rồi cậu đi ra ngoài, và mọi người nghe tiếng cậu kéo lê cái gì trên tuyết. Đó là một tấm ván trong hầm tàu *Early Bird*. Cậu dựng nó vào chính giữa bức tường, ở mét thứ 32. "Bác Kolumm ơi. Sổ của bác có trang cuối cùng không ạ?"
+::: {.verse}
+**Nửa nào?**
 
-"Năm nào tôi cũng mua cuốn mới," ông Kolumm nói, rất trang trọng.
-
-"Vậy là không có lần đậu cuối cùng. Nó cứ đậu mãi. Tốt. Bây giờ mình có hai bức tường, một bên trái, một bên phải." Cậu đi qua đi lại trước tấm ván. "Giả sử bên trái có lần đậu cuối cùng. Sau lần ấy nó không bao giờ đến đó nữa. Rồi giả sử bên phải cũng có lần đậu cuối cùng. Thế thì cháu lấy lần muộn hơn trong hai lần. Và sau lần ấy..."
-
-"Nó không đậu xuống đâu nữa cả," Alice nói.
-
-Mọi người ngước lên. Con hải âu dang cánh, lượn một vòng trên âu, rồi nhún một cái đậu xuống tường. Ông Kolumm ghi lại.
-
-"Vậy *cả hai* bên không thể cùng có lần cuối," Oliver nói. "Ít nhất một nửa có số lần đậu không bao giờ hết. Và cháu giữ lấy nửa ấy!"
-
-"Còn tấm ván thì sao?" Alice hỏi. "Nếu nó đậu đúng chỗ ấy?"
-
-"Tấm ván thuộc cả hai bên," Oliver nói ngay. "Từ nay anh không làm gì mà thiếu ván chặn đầu nữa. Vụ mấy cái hộp là anh chừa rồi."
-
-![Hình 2. Nếu nửa nào cũng có lần đậu cuối cùng thì lần muộn hơn sẽ là lần cuối của tất cả. Nhưng con hải âu vẫn còn bay. Vậy ít nhất một nửa có số lần đậu không bao giờ hết.](figs/2-halves.svg)
-
-## Nhiều thì chưa đủ
-
-"Thế thì là nửa bên phải," Alice nói, và với tay lấy mấy tập sổ. Trong lúc cậu đi qua đi lại, cô đã đếm. "Anh xem này. Bên trái nó đậu bốn nghìn một trăm lần, còn bên phải bảy nghìn chín trăm lần. Gần gấp đôi!"
-
-"Lần cuối ở bên phải là hôm nào?" Oliver hỏi.
-
-Ông Kolumm lật sổ. Ông lật khá lâu. "Ngày mười sáu tháng Mười," ông nói. "Mùa hè, thuyền của người bán bánh mì đậu ở đó. Ông ấy hào phóng với vụn bánh lắm. Đến tháng Mười thì ông ấy về nhà."
-
-"Còn từ hôm đó?"
-
-"Không một lần nào."
-
-Alice nhìn hai con số của mình. "Bảy nghìn chín trăm," cô nói. "Mà *hết rồi*." Cô gạch nó đi, không bực bội gì. "Vậy nhiều hay ít không quan trọng. Chỉ quan trọng là còn lần nữa hay không."
-
-"Nhưng làm sao các cháu biết được?" ông Kolumm hỏi. "Tháng Năm người bán bánh mì lại đến."
-
-Câu hỏi ấy rất đúng. Oliver mở miệng ra, rồi lại ngậm vào.
-
-"Không ai đọc được trong một cuốn sổ cái gì nằm sau trang cuối của nó," giáo sư nói. "Không ai làm được. Nếu muốn chặt chẽ, Oliver ạ, thì cháu biết rằng ít nhất một nửa không bao giờ hết. Cháu không biết là nửa nào."
-
-"Đúng thế ạ," Oliver nói. "Cháu chỉ biết là *có* một nửa như vậy." Cậu nghĩ một lát, rồi cậu cười toe. "Nhưng cháu có định chứng minh cái cờ lê đâu. Cháu muốn *tìm* nó. Mà nó lấy cờ lê từ hôm thứ Hai. Vậy mình lấy nửa mà nó vẫn còn đến."
-
-Họ lấy nửa bên trái. Vào chính giữa nửa ấy, ở mét thứ 16, Oliver đặt tấm ván thứ hai.
-
-Bây giờ đến lượt bạn, trước khi cậu làm tiếp. Lần này có thể nào cả hai mảnh đều có lần đậu cuối cùng không? Và có thể nào chẳng mảnh nào có không?
-
-Chuyện thứ nhất thì không thể, cũng vì lý do lúc nãy. Chuyện thứ hai thì có thể. Và đúng là như thế thật. Mấy tuần gần đây, nó đã đậu cả bên này lẫn bên kia tấm ván.
-
-"Bây giờ thì sao?" ông Kolumm hỏi. Ông cầm bút chờ trên hai dòng còn trống.
-
-"Thì mình được chọn," Oliver nói. "Bên nào cũng tốt. Cháu lấy bên phải." Và cậu chuyển ván.
-
-Họ chia ở mét 24, và giữ mảnh bên trái. Họ chia ở mét 20, và giữ mảnh bên phải. Lần nào ông Kolumm cũng đọc to mấy trang cuối, và mỗi lần lại có ít thứ để đọc hơn. Sau bảy tấm ván, mảnh còn lại dài nửa mét, từ mét 21 đến mét 21 rưỡi.
-
-"Nếu có tấm ván mỏng hơn thì cháu cứ thế làm mãi được," Oliver nói. "*Lúc nào* cũng có một nửa không bao giờ hết. Các mảnh nằm lồng trong nhau, mảnh sau dài bằng nửa mảnh trước, và cuối cùng còn lại đúng một chỗ. Đó là chỗ nó quay lại. Muốn gần bao nhiêu cũng được, muốn bao nhiêu lần cũng được."
-
-"Những chiếc hộp khép dần," Alice nói.
-
-"Có ván chặn đầu hẳn hoi," Oliver nói.
-
-![Hình 3. Bảy lần chia. Lần nào cũng giữ lại một nửa có số lần đậu không bao giờ hết, và sáu mươi tư mét biến thành nửa mét.](figs/3-planks.svg)
-
-Họ ra ngoài với một cây nến và một sợi dây thép. Giữa mét 21 và mét 21 rưỡi, trên tường có một khe nứt sâu. Trước khe nứt, trên tuyết, là Euclid. Nó đã ngồi đó từ sáng. Tuyết quanh nó đã tan.
-
-"Mày *nói* một tiếng thì có sao đâu," Oliver nói.
-
-Euclid nhìn cái khe.
-
-![Hình 4. Cái khe giữa mét 21 và mét 21 rưỡi. Đã có người tìm ra nó từ trước.](figs/4-crack.svg)
-
-## Những dòng gạch đỏ
-
-Trong khe có cái cờ lê, và bên cạnh nó là cái dây kéo chuông của năm thứ năm, một cây bút mà ông Kolumm đã nghi cho thuyền trưởng, và một cái thìa có huy hiệu của Sở Đường sông.
-
-"Nhưng không có khuy cổ áo," ông Kolumm nói.
-
-Alice vẫn kẹp tập sổ cuối dưới cánh tay. Có điều gì đó làm cô chưa yên. "Khe nứt ở mét 21,333," cô nói. "Có bao giờ nó đậu đúng vào đấy không ạ?"
-
-Ông Kolumm không cần tra. "Chưa bao giờ."
-
-"Thế mà nó quay lại đó." Cô ngồi xuống một thùng nước đá và lấy cây bút chì đỏ. Trong mảnh thứ nhất, cô chọn một lần đậu và gạch dưới. Trong mảnh thứ hai cô cũng chọn một lần, và phải là lần muộn hơn. Rồi một lần trong mảnh thứ ba, lại muộn hơn nữa. Lúc nào cũng có lần muộn hơn, vì mảnh nào cũng có số lần đậu không bao giờ hết.
-
-| Mảnh, tính bằng mét | 0 đến 32 | 16 đến 32 | 16 đến 24 | 20 đến 24 | 20 đến 22 | 21 đến 22 | 21 đến 21,5 |
-|---|---|---|---|---|---|---|---|
-| Lần đậu số | 11.204 | 11.310 | 11.466 | 11.702 | 11.815 | 11.940 | 11.987 |
-| Khoảng cách | 29,870 | 17,406 | 23,115 | 20,482 | 21,790 | 21,121 | 21,341 |
-
-"Đọc hết thì lộn xộn lắm," cô nói. "Nhưng thử đọc mỗi dòng đỏ xem! Chúng dừng lại. Chúng làm y như một cái âu." Cô giơ trang sổ ra xa một chút. "Sáng nay em sai rồi. Nó không bao giờ quay lại cùng một chỗ, *và* nó luôn quay lại một chỗ. Cả hai đều đúng."
-
-"Nếu chỉ đọc những dòng đỏ," giáo sư nói, "thì đây là một con chim rất đáng tin. Người ta gọi đó là một dãy con."
-
-"Còn những lần kia?" ông Kolumm hỏi.
-
-"Những lần kia là những lần kia ạ," Alice nói.
-
-Ông Kolumm nhìn bức tường rất lâu. "Ở mét mười sáu," ông nói, "có hai mảnh không bao giờ hết. Cậu đã lấy mảnh bên phải."
-
-"Vâng?" Oliver nói.
-
-"Vậy cái khuy cổ áo của tôi ở mảnh bên trái," ông Kolumm nói. Ông kẹp mỗi bên nách một tấm ván rồi đi dọc bức tường. Trước giờ họ chưa thấy ông đi nhanh như thế.
-
-::: {.play #no-last}
-![](figs/play-still.svg)
-
-**Tìm một chỗ mà nó quay lại.** Chọn một nửa và giữ lấy. Các con số cho biết đến giờ nó đã đậu bao nhiêu lần ở mỗi nửa, và lần gần nhất là khi nào. Hãy để thời gian trôi, rồi xem ở nửa nào con số vẫn còn tăng. Nếu bạn giữ phải một mảnh đã hết, hãy lùi lại một bước. Khi mảnh của bạn dài nửa mét, bạn được nhìn vào khe. Trên bức tường này có hơn một đường đi đúng. Trên giấy, lấy một dải dài 16 ô vuông và tung xúc xắc để chọn chỗ đậu.
+| Cắt đôi bức tường nhé,
+| Nửa nào chim về chơi?
+| Bên trái hay bên phải,
+| Chẳng ai đáp một lời.
+|
+| Cắt nữa, rồi cắt nữa,
+| Đoạn còn lại ngắn dần,
+| Đến chỉ bằng hạt đậu,
+| Chim vẫn về bao lần.
 :::
+
+## Chỗ canh, và biển khơi
+
+Còn một con đường thứ hai đến định lý này, và nó đi qua âu thứ nhất. Ta gọi một chỗ đậu là *chỗ canh* nếu sau đó không còn lần đậu nào ở xa hơn về bên phải. Có hai trường hợp.
+
+*Có vô hạn chỗ canh.* Ta giữ lại đúng các chỗ ấy. Hôm thứ Tư, đó là các chỗ đậu bên phải: $1$; $0{,}75$; $0{,}667$; $0{,}625$ và tiếp nữa. Sau một chỗ canh không còn chỗ nào xa hơn về bên phải, nên chỗ canh kế tiếp cũng không xa hơn. Các chỗ giữ lại giảm dần.
+
+*Đến lúc nào đó hết chỗ canh, hoặc không có chỗ nào.* Thử lấy một con hải âu mỗi lần đậu xa thêm một chút: $-0{,}5$; $1$; $-1{,}167$; $1{,}25$; $-1{,}3$; $1{,}333$. Nó không có chỗ canh nào, nên ta bắt đầu từ chỗ đậu đầu tiên. Còn danh sách nào có vài chỗ canh thì bắt đầu ngay sau chỗ canh cuối cùng. Từ đấy trở đi không chỗ đậu nào là chỗ canh, nên sau mỗi chỗ đều có một lần đậu xa hơn về bên phải. Ta sang chỗ ấy, rồi từ chỗ ấy lại sang một chỗ xa hơn nữa. Ở đây ta được $-0{,}5$; $1$; $1{,}25$; $1{,}333$ và tiếp nữa. Các chỗ giữ lại tăng dần.
+
+Đằng nào cũng có một dãy con *đơn điệu*. Dãy số nào cũng làm được như thế. Nếu dãy còn bị chặn nữa thì định lý hội tụ đơn điệu ở âu thứ nhất lo nốt phần còn lại.
+
+![Hình 5. Hai danh sách, phía phải vẽ lên trên. Danh sách đầu có vô hạn chỗ canh. Về sau không điểm nào nằm trên đường chấm của một chỗ canh. Danh sách sau không có chỗ canh nào, và lúc nào cũng trèo lên tiếp được.](figs/05-vi.svg)
+
+Không có bức tường thì hỏng cả. Thử lấy một con hải âu bay thẳng ra biển, mỗi hồi chuông xa thêm một mét: $a_n=n$. Gạch bớt dòng kiểu gì thì phần còn lại cũng bay ra biển. Chứng minh tắc ngay ở bước đầu, vì không có tường để chia.
+
+Định lý này dùng vào việc gì? Có người đi tìm chỗ cao nhất trên con đường nối hai ngôi làng. Người ấy cắm một lá cờ, rồi cắm một lá ở chỗ cao hơn, và tiếp tục sao cho độ cao của các lá cờ tiến đến cận trên đúng. Các lá cờ có thể nhảy từ đầu này sang đầu kia con đường. Nhưng con đường thì bị chặn, nên trong đó có một dãy con các lá cờ tiến đến một chỗ. Chương 5 sẽ cho thấy không chỗ nào trên đường cao hơn chỗ ấy. Có thể còn những chỗ khác cao ngang như vậy.
+
+## Con đường đã đi
+
+![Hình 6. Từ một danh sách không chịu dừng đến một chỗ cho cái đĩa.](figs/06-vi.svg)
+
+Rốt cuộc ông Kolumm gắn cái đĩa ngay cạnh cây đèn, chính giữa tường, vì ở đó đinh vít bám chắc nhất. Chỗ ấy tốt nhất cho cái đinh vít và dở nhất cho cái đĩa. Theo quy tắc hôm thứ Tư, con hải âu lần nào cũng đậu cách cây đèn hơn nửa mét.
+
+Trên đường về ông nghĩ đến âu thứ tám. Các vạch phấn ở đó cũng nhảy lên nhảy xuống như con hải âu, nhưng bước nhảy ngày càng ngắn, và ông có cảm giác nước ở đó chỉ có *một* chỗ để về. Chỉ nhìn các vạch phấn mà chưa biết chỗ ấy ở đâu, liệu có biết chắc được điều này không?
 
 ## Bí mật toán học
 
-Một **dãy con** giữ lại một số số hạng của dãy và bỏ những số hạng khác, nhưng giữ nguyên thứ tự. Nếu $n_1<n_2<n_3<\cdots$ thì $a_{n_1},a_{n_2},a_{n_3},\dots$ là một dãy con của $(a_n)$. Những dòng gạch đỏ của Alice là một dãy con.
+> **Dãy con.** Nếu $n_1<n_2<n_3<\cdots$ là các số tự nhiên thì $a_{n_1},a_{n_2},a_{n_3},\ldots$ là một dãy con của dãy $(a_n)$. Khi đó $n_k\ge k$.
+>
+> **Cùng giới hạn.** Nếu $a_n\to L$ thì mọi dãy con cũng tiến đến $L$. Vì thế dãy nào có hai dãy con với giới hạn khác nhau thì phân kỳ.
+>
+> **Bolzano-Weierstrass.** Mọi dãy số thực bị chặn đều có một dãy con hội tụ.
+>
+> **Dãy con đơn điệu.** Mọi dãy số thực đều có một dãy con đơn điệu.
 
-> **Định lý Bolzano-Weierstrass.** Mỗi dãy số thực bị chặn đều có một dãy con hội tụ.
+Ký hiệu $(a_n)$ chỉ cả dãy $a_1,a_2,a_3,\ldots$, còn $a_n\to L$ là cách viết gọn của "hội tụ đến $L$". Dãy không có giới hạn gọi là dãy phân kỳ.
 
-Chứng minh chính là những tấm ván của Oliver. Bức tường chứa vô hạn số hạng. Nếu bạn chia đôi một mảnh chứa vô hạn số hạng thì ít nhất một nửa cũng chứa vô hạn. Giữ lấy nửa ấy. Như vậy bạn có những đoạn đóng lồng trong nhau, đoạn sau dài bằng nửa đoạn trước, và theo những chiếc hộp của 1.6 chúng có đúng một điểm chung $x$. Lấy một số hạng trong đoạn thứ nhất, một số hạng muộn hơn trong đoạn thứ hai, và cứ thế. Số hạng thứ $k$ được chọn cách $x$ nhiều nhất là độ dài của đoạn thứ $k$, và các độ dài này đi về 0.
+## Sổ tay của Alice
 
-Định lý nói rằng *có* một chỗ như thế. Nó không chỉ cách tìm, vì không ai nhìn một danh sách hữu hạn mà biết được nửa nào không bao giờ hết. Và có thể có nhiều chỗ, như trên bức tường. Nếu dãy hội tụ thì chỉ có một chỗ: khi ấy mọi dãy con đều đi về cùng một giới hạn. Vậy một dãy có hai chỗ thì không hội tụ về đâu cả.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Dãy con | Những dòng bị gạch bằng thước | Chỉ nhìn phần nền nếp |
+| Hai chỗ thì không có giới hạn | Đĩa bên trái, đĩa bên phải | Chỉ ra nhanh rằng một dãy phân kỳ |
+| Ít nhất một nửa | Hữu hạn cộng hữu hạn vẫn là hữu hạn | Bước không cần quy tắc nào |
+| Chia đôi mãi | Đoạn tường nhỏ bằng hạt đậu | Vây một chỗ từ bên ngoài |
+| Chỗ canh | Về sau không ai đậu xa hơn về bên phải | Dãy nào cũng có dãy con đơn điệu |
+| "Có" và "ở đây này" | Ông Kolumm hỏi nửa nào | Biết một chứng minh cho ta điều gì và không cho điều gì |
 
-Tất cả đều cần đến hai đầu của bức tường. Một con hải âu bay dọc một bờ biển vô tận, mỗi ngày xa thêm một ki-lô-mét, thì chẳng quay lại đâu.
+## Thử nghĩ xem
 
-## Câu đố
+1. Đâu là dãy con của $a_1,a_2,a_3,\ldots$? Danh sách một: $a_1,a_4,a_9,a_{16},\ldots$ Danh sách hai: $a_2,a_2,a_3,a_3,\ldots$ Danh sách ba: $a_5,a_4,a_6,a_7,\ldots$
+2. Một con hải âu lần lượt đậu ở $1$, $2$, $\frac13$, $4$, $\frac15$, $6$, $\frac17$ và tiếp tục như vậy. Danh sách này không bị chặn. Liệu vẫn có chỗ cho cái đĩa không? Dãy có hội tụ không?
+3. Trong danh sách $a_n=\frac1n$, những chỗ đậu nào là chỗ canh? Còn trong danh sách $a_n=n$?
 
-1. Ông Kolumm ghi tròn đến mi-li-mét, và bức tường dài 64 mét. Vì sao trong sổ của ông, sẽ có ngày con hải âu phải đậu hai lần ở cùng một số? Điều này khác điều Oliver tìm ra ở chỗ nào?
-2. Con hải âu của một bức tường khác đậu ở $(-1)^n\left(1+\frac1n\right)$. Nó quay lại những chỗ nào? Với mỗi chỗ, hãy chỉ ra một dãy con.
-3. Gọi một lần đậu là một **đỉnh** nếu không lần nào sau đó ở xa hơn về bên phải. Chứng minh rằng dãy nào cũng có một dãy con chỉ giảm (hoặc đứng yên) hoặc một dãy con chỉ tăng. Cùng với 3.1, điều này chứng minh lại định lý như thế nào?
-
-::: answers
-**1.** Có khoảng 64.000 số cho các chỗ đậu. Sau từng ấy lần thì số nào cũng đã dùng, và lần tiếp theo phải lấy một số cũ. Khi chỉ có hữu hạn chỗ, sẽ có con số trở lại đúng y như cũ. Trên bức tường thật thì không chỗ nào buộc phải trở lại, và định lý chỉ cho sự gần nhau. **2.** Về 1 và về $-1$. Những lần chẵn là $\frac32,\frac54,\frac76,\dots$ và đi về 1, những lần lẻ đi về $-1$. **3.** Nếu có vô hạn đỉnh, hãy lấy tất cả: không đỉnh nào ở xa về bên phải hơn đỉnh trước nó. Nếu chỉ có hữu hạn đỉnh, hãy bắt đầu sau đỉnh cuối cùng. Ở đó, lần đậu nào cũng có một lần sau ở xa hơn về bên phải, và từ lần ấy bạn lại đi tiếp như thế. Vậy bạn có một dãy chỉ tăng hoặc không bao giờ tăng. Bức tường là nắp và là đáy của nó, nên theo 3.1 nó hội tụ.
+::: {.answers}
+**Lời giải.** 1. Chỉ có danh sách một. Danh sách hai dùng mỗi dòng hai lần, danh sách ba đổi thứ tự. 2. Có, ở $0$: các hồi chuông lẻ cho $1,\frac13,\frac15,\frac17$, và dãy này tiến đến $0$. Định lý hứa có một chỗ khi có tường. Không có tường thì vẫn có thể gặp may. Dãy không hội tụ, vì các hồi chuông chẵn cho $2,4,6$ rồi vượt qua mọi số. 3. Với $\frac1n$ thì chỗ nào cũng là chỗ canh, vì mọi chỗ về sau đều nằm xa hơn về bên trái. Với $a_n=n$ thì không có chỗ canh nào, vì chỗ kế tiếp luôn xa hơn về bên phải.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hải âu không sống mãi, và sẽ có ngày cuốn sổ của ông Kolumm có trang cuối cùng. Khi ấy cả hai nửa đều có lần đậu cuối, và lập luận của Oliver cũng hết. Con hải âu đứng thay cho một dãy số, mà dãy số thì không có số hạng cuối cùng.
+**Hai người trong một cái tên.** Bernard Bolzano sống ở Praha. Năm 1817 ông in một bài viết để khái niệm giới hạn không còn phải dựa vào hình vẽ. Theo MacTutor, phải đến sau khi ông mất, các ý tưởng của ông mới được nhiều người biết. Theo Encyclopedia of Mathematics, ông đã chứng minh định lý về chỗ của con hải âu, còn Karl Weierstrass về sau tự mình tìm ra định lý ấy. Tên của định lý vì thế ghép hai người không hề làm việc cùng nhau.
 
-Oliver cũng có ăn gian một chút, và chính cậu nói ra. Cậu tra sổ để xem nó còn đến chỗ nào. Muốn tìm cờ lê thì đó là cách hay, nhưng đó không phải là chứng minh. Chứng minh nói "một trong hai nửa", và không nói là nửa nào.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Bernard Bolzano", MacTutor. "Bolzano-Weierstrass theorem", Encyclopedia of Mathematics.*
 
-## Trên bến tàu
+**Sư tử, chó sói và lỗi chương trình.** Năm 1982, Edward Gauss mô tả một cách tìm lỗi trong chương trình máy tính và đặt tên là "hàng rào chó sói". Ông cho biết cách này phát triển từ phương pháp "Sư tử ở Nam Phi" mà ông đã dạy từ thời máy tính còn chạy bằng đèn điện tử. Nói theo câu chuyện của ta thì chương trình là bức tường, lỗi nằm ở đâu đó trên tường, và ta chia đôi. Người lập trình có thể cho chạy một nửa để xem lỗi có ở trong đó không. Ông Kolumm thì khác: ông không có cách nào hỏi bức tường xem là nửa nào.
 
-Trời tối thì ông Kolumm về. Ông có khuy cổ áo, và đang cài nó.
-
-Ông ghi cái cờ lê vào cột "Đã trả lại". Đó là dòng đầu tiên của cột này, và ông ngắm nó một lúc. Rồi ông lấy một cái chạc trên tường xuống và đội mũ lên.
-
-"Âu 5," ông nói. "Tôi để mắt đến nó từ hôm qua. Bốn mươi giờ nay nó không nhúc nhích. Một sợi tóc cũng không."
-
-"Một sợi tóc cũng không ạ?" Oliver hỏi.
-
-"Như thế tôi gọi là đã dừng," ông Kolumm nói.
-
-Alice thấy câu ấy có chỗ nào không ổn. Nhưng bên bếp lò ấm quá, thuyền trưởng lại đang cắt xúc xích, và ý nghĩ ấy bay đi mất. Ngoài kia, con hải âu đậu xuống tường, khi chỗ này, khi chỗ khác. Giáo sư đứng bên cửa sổ và đọc khẽ theo nhịp của nó.
-
-::: verse
-| Hải âu đậu chẳng trùng đâu,
-| tường kia có hạn, bắc cầu chia đôi.
-| Nửa này đã hết thì thôi,
-| nửa kia còn mãi, ta ngồi chia thêm.
-| Chia hoài cho đến khi êm,
-| có con mèo đợi bên thềm đá kia.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đang làm việc hôm nay · Con sói ở Alaska**
-
-Năm 1982, E. J. Gauss viết một bài ngắn trên một tạp chí cho người làm máy tính. Bài nói về cách tìm một lỗi duy nhất trong một chương trình dài. "Ở Alaska có một con sói; làm sao tìm ra nó? Trước hết hãy dựng một hàng rào chạy giữa bang, đợi con sói hú, rồi xem nó ở phía nào của hàng rào." Sau đó lại làm như thế, chỉ ở phía ấy, cho đến khi nhìn thấy con sói. Cách làm này có tên là hàng rào sói. Có một điều khác với con hải âu: con sói biết hú, nên ta biết được nó ở phía nào.
-
-*Nguồn: E. J. Gauss, "The 'Wolf Fence' Algorithm for Debugging", Communications of the ACM, 1982, dẫn theo Benjamin Brewster, "Solving Problems & Debugging", bài giảng.*
-:::
-
-::: card
-**Người ấy là ai? · Người đặt câu hỏi cho hải âu**
-
-Nikolaas Tinbergen thích hải âu từ một bầy nhỏ sống gần The Hague. Về sau ông đặt câu hỏi cho chúng. Ông làm những cái mỏ giả, và đo xem điều gì ở mỏ hải âu khiến chim con mổ vào đó để xin ăn: hình dạng, màu sắc hay độ tương phản. Khi ông làm quá lên đúng điều cần làm, chim con xin ăn trước mỏ giả còn hăng hơn trước mỏ thật. Năm 1953 ông ra cuốn sách *The Herring Gull's World*. Năm 1973 ông nhận giải Nobel Sinh lý học hoặc Y học, cùng với Karl von Frisch và Konrad Lorenz.
-
-*Nguồn: nobelprize.org, thông cáo báo chí năm 1973 và bài Tinbergen tự kể về đời mình.*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Chúng xích lại gần nhau*. Âu 5 không nhúc nhích suốt bốn mươi giờ. Ông Kolumm gọi thế là đã dừng.
-
-**Quay lại:** 1.6, *Những chiếc hộp khép dần*, để xem những tấm ván chặn đầu. Và 3.1, *Mực nước không bao giờ tràn*, cho câu đố thứ ba.
-
-**Bưu thiếp từ ga N10** (Hệ động lực): *"Alice thân mến, mặt trăng của chúng tôi đi vòng quanh đây đã lâu lắm rồi mà chưa bao giờ ở đúng một chỗ hai lần. Dù vậy tối nào chúng tôi cũng bày cho nó một cái đĩa. Nó đến đủ gần. Edmund & Sons, chi nhánh Buổi Tối."*
-
-**Trong Math3 Handbook:** N1, mục 3.3, định nghĩa `def:subsequence`, định lý `thm:bolzano-weierstrass`, và các mệnh đề `prop:cpl-subsequence-limit`, `prop:cpl-monotone-subsequence`.
-:::
+*Nguồn: E. J. Gauss, "The 'Wolf Fence' algorithm for debugging", Communications of the ACM 25 (1982), tr. 780 (phần tóm tắt).*
