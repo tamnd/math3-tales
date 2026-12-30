@@ -3,7 +3,7 @@ title: The Machine with Two Slots
 form: 2
 ---
 
-In forty years the largest machine in the library had swallowed eleven thousand numbers, two pencils and a sandwich. The numbers were its proper food. For the rest Ascoli blamed the visitors.
+In forty years the largest machine in the library had swallowed eleven thousand numbers, two pencils and a sandwich. The numbers were what it was built for. For the rest Ascoli blamed the visitors.
 
 It had two slots. The one on the side was narrow, for a number. The one on the top was so wide that Oliver could have put his arm in, and this slot was for a machine. He lifted the square machine into it and dropped a $3$ into the narrow one. There was a rattling inside, and the window showed $9$. Then he took the square machine out, put the doubling machine in, and dropped another $3$. The window showed $6$.
 
@@ -43,11 +43,11 @@ Oliver tried small changes. He took a machine that gives the square and $0.01$ m
 | square and 0.01 more | 3 | 9.01 |
 | square and 0.01 more | 3.01 | 9.0701 |
 
-He was satisfied. A small push at one slot moves the answer a little, a small push at the other slot does the same, and so nothing can happen if one pushes at both. That is what he believed until lunch.
+He was satisfied. A small push at one slot moves the answer a little, a small push at the other slot does the same, and so small pushes at both can do no great harm either. That is what he believed until lunch.
 
 ## Riding on the top of the mountain
 
-After lunch Alice put the moving mountain into the wide slot. We know it from the King's tide tables. This time the inputs run from $0$ to $1$. Machine $n$ has a mountain of height $1$ with its top at $\frac1n$, and from $\frac2n$ on its answer is $0$. At each single input the answers are $0$ in the end. So by the cards of Tale 12.1, which make single tests, this row goes to the machine that always says $0$.
+After lunch Alice put the moving mountain into the wide slot. We know it from the King's tide tables. This time the inputs run from $0$ to $1$. Machine $n$ has a mountain of height $1$ with its top at $\frac1n$, and from $\frac2n$ on its answer is $0$. At each single input the answers are $0$ in the end. So by the slips of Tale 12.1, which test single inputs, this row goes to the machine that always says $0$.
 
 At the same time she let the number in the narrow slot move to $0$: first $1$, then $\frac12$, $\frac13$ and so on.
 
@@ -64,7 +64,7 @@ In the wide slot the machines go to the machine $0$. In the narrow slot the numb
 
 ![Figure 2. The top of the mountain and the number in the narrow slot move to 0 together. The height of the rider never changes.](figs/02-en.svg)
 
-So with pointwise nearness the big machine tears. Each slot is fine if the other one is held still, and still the two together make a jump. Oliver said that this was not a fair number to choose. But a continuous machine has to stand every choice, the unfair ones too.
+So with pointwise nearness the big machine is not continuous. Each slot alone is fine. If the machine in the wide slot stays, only its input moves, and each of our machines is continuous. If the number stays, the answers settle, for that is what pointwise nearness promises. And still the two together make a jump. Oliver said that this was not a fair number to choose. Ascoli shook his head: whoever says "continuous" has promised it for every choice.
 
 ## A gate helps both slots
 
@@ -76,21 +76,23 @@ Say the square machine is in the wide slot and $3$ in the narrow one. Somebody d
 
 The mountains cannot play their trick any more. Over the stretch from $0$ to $0.1$ put a gate that lets answers between $-\frac12$ and $\frac12$ pass. From machine $10$ on, all of them have their top in this stretch, and none gets through.
 
-What did we need? A stretch round $3$ that is compact, so that it may carry a gate, and that has room on both sides of $3$, so that the number may move. A place in which each point has such a compact region round it is called **locally compact**; the word is from Chapter 5. We also want two different points to have separate neighbourhoods, which is the Hausdorff property of Chapter 6. **If $X$ is locally compact and Hausdorff, evaluation is continuous in both slots together.**
+What did we need? A stretch round $3$ that is compact, so that it may carry a gate, and that has room on both sides of $3$, so that the number may move. A place in which each point has such a compact region round it is called **locally compact**; the word is from Chapter 5. The region must also be small, or the squares on it do not stay between $8$ and $10$. For this we ask that two different points have separate neighbourhoods, the Hausdorff property of Chapter 6. Then each point of a locally compact place has compact regions as small as we like. **If $X$ is locally compact and Hausdorff, evaluation is continuous in both slots together.**
 
 ## Where even gates do not help
 
 Is this condition only there to make the proof comfortable? Oliver asked for a place where it fails, and Alice remembered the Kingdom of Fractions from Chapter 11. There the inputs are only the fractions. The root of $2$ is missing, and between any two fractions there is a hole of this kind.
 
-A compact set in that kingdom cannot contain all fractions of any stretch. Near a hole one can lay rugs that come closer and closer to the hole without reaching it, and finitely many of them are never enough. So take any card with finitely many gates that the machine $0$ passes. The compact sets under the gates, all together, are still compact. However near to $0$ we look, there is a fraction $q$ that no gate watches.
+The plan is short. We look for a fraction beside $0$ that no gate watches, and build a mountain there.
 
-![Figure 4. In the Kingdom of Fractions each stretch has fractions that no gate watches. A mountain fits in there.](figs/04-en.svg)
+A compact set in that kingdom cannot contain all fractions of a stretch, not even of a tiny one. For each stretch has a hole, and round the hole one can lay rugs that come closer and closer to it without reaching it. Finitely many of them always leave out some fractions beside the hole. Now take any slip with finitely many gates that the machine $0$ passes. The compact sets under the gates make one compact set together, since finitely many rugs for each are finitely many for all. So this set too misses a fraction in each stretch, and however near to $0$ we look, there is a fraction $q$ that no gate watches.
 
-On that fraction one can build a mountain so narrow that it is $0$ under every gate. This machine passes the whole card, its input $q$ is as near to $0$ as we like, and its answer is $1$. Evaluation tears again. The condition is really needed.
+![Figure 4. In the Kingdom of Fractions the gates watch some of the fractions (blue), and in each stretch others are left over (grey). On one of them, q, a mountain fits in.](figs/04-en.svg)
+
+On $q$ one can build a mountain so narrow that it is $0$ under every gate. This machine passes the whole slip, its input $q$ is as near to $0$ as we like, and its answer is $1$. So evaluation jumps again, and the condition is needed.
 
 ## A machine that makes machines
 
-The narrow slot had made Alice think of the scales in the kitchen. If you put an empty bowl on them and press the button, they forget the bowl. From then on they are a new pair of scales that shows only the flour. The first input has turned the scales into another machine.
+What does a machine with two slots do if one fills only the first? Alice knew it from the scales in the kitchen. Put an empty bowl on them and press the button, and from then on they show only the flour. The first input has turned them into another machine.
 
 Take a machine with two number slots, $F(x,y)=x^2+y$. Put $3$ into the first slot and leave the second one empty. What you have now is not a number. It is a machine that waits for $y$ and adds $9$ to it.
 
@@ -107,23 +109,23 @@ So the machine with two slots is also a factory. It takes a number and delivers 
 
 Nothing is lost when we go from one to the other. For a small check let the first slot take $2$ different things and the second $3$, and let there be $2$ possible answers. There are $6$ pairs of inputs, so there are $2^6=64$ machines with two slots. A factory chooses, for each of $2$ inputs, one of the $2^3=8$ machines with three inputs, and that makes $8\cdot8=64$ as well. In signs $2^{3\cdot2}=(2^3)^2$, a rule for powers that you may know from school, and so this is called the **exponential law**.
 
-The law keeps continuity too. If the machine with two slots is continuous, so is the factory, for the topology of gates. For the way back the second slot must belong to a locally compact Hausdorff space, since then one puts the delivered machine into Ascoli's big machine and evaluation does the rest.
+The law keeps continuity too. If the machine with two slots is continuous, so is the factory, for the topology of gates. For the way back the second slot must belong to a locally compact Hausdorff space. Then we can go in two steps. The factory turns $x$ into the machine $\hat F(x)$. This machine goes into Ascoli's wide slot, $y$ goes into the narrow one, and the window shows $\hat F(x)(y)$, which is $F(x,y)$. Both steps are continuous, and so is the whole.
 
 People who write computer programs use the factory every day. A shop has a rule that takes a customer and a price and gives the bill. When the customer is known, the program keeps a smaller rule that waits for prices only.
 
 ## The film of a rope
 
-One more thing comes out of this factory. Lay a closed rope on the ground. The rope is a function: for each point of a circle it says where on the ground this point of the rope lies. Now pull the rope slowly into another shape while the time $t$ runs from $0$ to $1$. This is a machine with two slots, $H(x,t)$, one for the point $x$ of the rope and one for the time.
+One more thing comes out of this factory. Lay a closed rope on the ground. The rope is a function: for each point of a circle it says where on the ground this point of the rope lies. Now pull the rope slowly into another shape while the time $t$ runs from $0$ to $1$. It must lie flat all the time; nobody may lift it. This is a machine with two slots, $H(x,t)$, one for the point $x$ of the rope and one for the time.
 
-![Figure 6. Five pictures of the film from a circle to an ellipse, at the times 0, 1/4, 1/2, 3/4 and 1. At the time 1/2 the rope is halfway: 1.25 wide and 0.75 high from the middle.](figs/06-en.svg)
+![Figure 6. Five pictures of the film from a circle to an ellipse, at the times 0, 1/4, 1/2, 3/4 and 1. Measured from the middle, the rope is 1 wide and 1 high at first, 1.25 and 0.75 at the time 1/2, and 1.5 and 0.5 at the end.](figs/06-en.svg)
 
-Now make a factory of it, with the time as the first input. For each moment it delivers one whole rope $H_t$. So the time walks from $0$ to $1$, and a single point walks through the space of all ropes. A deformation of curves is nothing new. **It is a path, and the place where it runs is a space of functions.**
+Now make a factory of it, with the time as the first input. For each moment it delivers one whole rope $H_t$. So the time walks from $0$ to $1$, and a single point walks through the space of all ropes. **The slow change of a curve is a path in a space of functions,** and paths we have known since Chapter 4.
 
 Such a continuous deformation is called a **homotopy**, and two functions are homotopic if a homotopy leads from one to the other. In the plane there is always one: every point goes straight from $f(x)$ to $g(x)$, and at the time $t$ it is at $(1-t)f(x)+t\,g(x)$. That is how a computer fills in the pictures between two drawings of a cartoon.
 
-But put a post into the ground, inside the ring of rope, and forbid the rope to pass through it. The straight way out runs into the post. No other way leads out either, although this needs a proof that we do not have yet. So in the plane with a post, the space of ropes has pieces that no path connects.
+But put a post into the ground, inside the ring of rope. The rope may not pass through the post, and as it stays flat on the ground, nobody can lift it over the top. The straight way out runs into the post. No other way leads out either, although this needs a proof that we do not have yet. So in the plane with a post, the space of ropes has pieces that no path connects.
 
-![Figure 7. A ring of rope round a post. The rope that lies outside is in another piece of the space of ropes.](figs/07-en.svg)
+![Figure 7. The ground seen from above. The blue rope lies round the post, and the orange one is in another piece of the space of ropes.](figs/07-en.svg)
 
 ## The road so far
 
@@ -135,9 +137,9 @@ Before they went, Oliver wanted to know whether the big machine could swallow it
 **The Rope and the Post**
 
 | At one o'clock the ring was round,
-|     At two o'clock half flat,
-| At three it lay along the ground
-|     As narrow as a cat.
+|     At two a little thin,
+| At three it was so flat I found
+|     No room to sit within.
 |
 | Each moment had a ring to show,
 |     Each ring was near the last.
@@ -146,8 +148,8 @@ Before they went, Oliver wanted to know whether the big machine could swallow it
 |
 | But put a post inside the ring
 |     And pull and push and shout:
-| It turns, it folds, the silly thing,
-|     And never will get out.
+| It turns and folds, the silly thing,
+|     But no way leads it out.
 :::
 
 One point walks through the library, and it is a film. What about a whole crowd of machines? In Chapter 5 an infinite crowd of points sometimes fitted into a suitcase, and then some of them had to crowd together at a point. Which crowds of machines can be packed?
@@ -166,7 +168,7 @@ One point walks through the library, and it is a film. What about a whole crowd 
 
 How to read the signs: $C(X,Y)\times X$ is the product of Chapter 3, so its points are pairs of a function and an input. The hat in $\hat F$ says that the first slot has been filled and the second one is still open.
 
-The proof of the first theorem is Figure 3. If $f(x)$ lies in the open set $W$, choose an open $V$ round $x$ whose closure $K$ is compact and has $f(K)\subseteq W$. Then every $g\in V(K,W)$ and every $y\in V$ give $g(y)\in W$. The first half of the exponential law needs no condition on $Y$; it rests on the tube lemma of Chapter 5, which says that an open set round a compact fibre contains a whole tube round it.
+The proof of the first theorem is Figure 3. If $f(x)$ lies in the open set $W$, choose an open $V$ round $x$ whose closure $K$ is compact and has $f(K)\subseteq W$. Then every $g\in V(K,W)$ and every $y\in V$ give $g(y)\in W$. The first half of the exponential law needs no condition on $Y$; it rests on the tube lemma of Chapter 5, which says this: if an open set in the product contains all pairs $(x,y)$ with $x$ fixed and $y$ in a compact set $K$, it also contains all pairs $(x',y)$ with $y$ in $K$ and $x'$ near enough to $x$.
 
 ## Alice's notebook
 
@@ -181,11 +183,11 @@ The proof of the first theorem is Figure 3. If $f(x)$ lies in the open set $W$, 
 ## Think about it
 
 1. The mountain fooled the big machine. Can the row $x$, $x^2$, $x^3$ do it as well, if the inputs run from $0$ up to but not including $1$ and nearness is measured with gates?
-2. Why does the first slot of a factory need no compactness, when we go from the machine with two slots to the factory with only one number at a time?
+2. Going from a machine with two slots to its factory, the theorem asks nothing of the space of the first slot, and nothing of the second either. Yet the proof uses a compact set. Where does it come from?
 3. Let $\gamma(t)$ be the machine that multiplies by $t$, for inputs on the whole number line. As $t$ runs from $0$ to $1$, is this a path for the topology of gates? And for the strict ruler of Tale 12.2, which looks at all inputs at once?
 
 ::: {.answers}
-**Answers.** 1. No. Each number below $1$ lies in a compact stretch with room round it, so evaluation is continuous there. If the machines go to $0$ for the gates and the numbers $x_n$ go to a number below $1$, then $x_n^n$ goes to $0$. The numbers that would fool the machine run to $1$, and $1$ is not an input. 2. The test for the delivered machine is a gate over a compact set $K$ in the second slot. All of the compactness that the proof uses is in this $K$. The first input only has to move a little, and for that an open neighbourhood is enough. 3. For the gates it is a path: on a stretch from $-R$ to $R$ the machines for $t$ and $s$ differ by at most $|t-s|R$, which is small when $t$ and $s$ are near. For the strict ruler it is not. On the whole line the gap $|t-s|\cdot|x|$ has no bound as soon as $t\neq s$.
+**Answers.** 1. No. Each number below $1$ lies in a compact stretch with room round it, so evaluation is continuous there. If the machines go to $0$ for the gates and the numbers $x_n$ go to a number below $1$, then $x_n^n$ goes to $0$. The numbers that would fool the machine run to $1$, and $1$ is not an input. 2. From the gate. The delivered machines are tested with gates, and each gate stands over a compact set $K$ of the second slot. So the compact set comes with the test, and we need not ask the spaces for it. 3. For the gates it is a path: on a stretch from $-R$ to $R$ the machines for $t$ and $s$ differ by at most $|t-s|R$, which is small when $t$ and $s$ are near. For the strict ruler it is not. On the whole line the gap $|t-s|\cdot|x|$ has no bound as soon as $t\neq s$.
 :::
 
 ## History notes

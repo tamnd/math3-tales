@@ -8,24 +8,24 @@ from sums import FRAMES, axes
 BRASS, DARK = '#d8b25c', '#8a6a24'
 TEXT = {
     'en': dict(
-        wide='wide slot: a machine', narrow='narrow slot: a number', answer='answer', sq='x · x', gate='stretch with a gate', watch='watched by gates', q='q', frac='the fractions near 0',
-        two='two slots', factory='factory', add='add 9', first='x', second='y', post='post', pull='every way out hits the post', other='another piece', time='t =',
-        road=[('Two slots', 'a machine, a number'), ('The rider', 'pointwise it tears'), ('Gate', 'it holds both slots'),
+        wide='wide slot: a machine', narrow='narrow slot: a number', answer='answer', sq='x · x', gate='stretch with a gate', watch='watched by a gate', q='q', frac='watched by no gate',
+        two='two slots', factory='factory', add='add 9', first='x', second='y', post='post', pull='flat on the ground, it cannot leave the post', other='another piece', above='seen from above', time='t =',
+        road=[('Two slots', 'a machine, a number'), ('The rider', 'pointwise it jumps'), ('Gate', 'it holds both slots'),
               ('Factory', 'machines make machines'), ('Film', 'one rope per moment'), ('Path', 'in a space of functions')],
         titles=['Oliver beside a large machine with a wide slot on the top, in which there is a small machine, and a narrow slot on the side with a 3. The window shows 9',
                 'Four mountains of height 1 with the tops at 1, 1/2, 1/5 and 1/10, and a rider on each top', 'The graph of the squares near 3 and another graph, both inside the opening from 8 to 10 over the stretch from 2.9 to 3.1',
-                'A line of dots with bars that mark the watched parts, and a narrow mountain over a dot between the bars', 'Above a machine with the inputs 3 and 5 and the answer 14, below a factory that turns 3 into the machine add 9, which turns 5 into 14',
-                'Five closed curves from a circle to a flat ellipse', 'A ring of rope round a post, and a second ring beside it',
+                'A line of grey and blue dots. The blue ones are watched. A narrow mountain stands on a grey dot', 'Above a machine with the inputs 3 and 5 and the answer 14, below a factory that turns 3 into the machine add 9, which turns 5 into 14',
+                'Five closed curves from a circle to a flat ellipse', 'Seen from above: a ring of rope round a post, and a second ring beside it. The way from the one to the other is crossed out',
                 'Six steps: two slots, the rider, gate, factory, film, path']),
     'vi': dict(
-        wide='khe rộng: một cỗ máy', narrow='khe hẹp: một con số', answer='câu trả lời', sq='x · x', gate='đoạn có cổng', watch='chỗ có cổng canh', q='q', frac='các phân số ở gần 0',
-        two='hai khe', factory='nhà máy', add='cộng 9', first='x', second='y', post='cây cột', pull='đường nào ra cũng vướng cột', other='một mảnh khác', time='t =',
-        road=[('Hai khe', 'một máy, một số'), ('Người cưỡi núi', 'từng điểm thì rách'), ('Cánh cổng', 'giữ được cả hai khe'),
+        wide='khe rộng: một cỗ máy', narrow='khe hẹp: một con số', answer='câu trả lời', sq='x · x', gate='đoạn có cổng', watch='có cổng canh', q='q', frac='không cổng nào canh',
+        two='hai khe', factory='nhà máy', add='cộng 9', first='x', second='y', post='cây cột', pull='nằm sát đất thì không rời được cột', other='một mảnh khác', above='nhìn từ trên xuống', time='t =',
+        road=[('Hai khe', 'một máy, một số'), ('Người cưỡi núi', 'từng điểm: có cú nhảy'), ('Cánh cổng', 'giữ được cả hai khe'),
               ('Nhà máy', 'máy làm ra máy'), ('Cuốn phim', 'mỗi lúc một sợi dây'), ('Con đường', 'trong không gian hàm')],
         titles=['Oliver đứng cạnh một cỗ máy lớn có khe rộng trên nóc, trong khe là một cỗ máy nhỏ, và khe hẹp bên hông có số 3. Ô cửa hiện số 9',
-                'Bốn ngọn núi cao 1 có đỉnh ở 1, 1/2, 1/5 và 1/10, trên mỗi đỉnh có một người cưỡi', 'Đồ thị bình phương ở gần 3 và một đồ thị khác, cả hai nằm trong khoảng trống từ 8 đến 10 trên đoạn từ 2,9 đến 3,1',
-                'Một hàng chấm với các thanh đánh dấu chỗ được canh, và một ngọn núi hẹp dựng trên một chấm ở giữa các thanh', 'Bên trên là cỗ máy nhận 3 và 5 và đáp 14, bên dưới là nhà máy biến 3 thành máy cộng 9, máy này biến 5 thành 14',
-                'Năm đường cong khép kín từ đường tròn đến đường elip dẹt', 'Một vòng dây quanh cây cột và một vòng dây thứ hai ở bên cạnh',
+                'Bốn ngọn núi cao 1 có đỉnh ở 1, 1/2, 1/5 và 1/10, trên mỗi đỉnh có một người cưỡi', 'Đồ thị bình phương ở gần 3 và một đồ thị khác, cả hai nằm trong lòng cổng từ 8 đến 10 trên đoạn từ 2,9 đến 3,1',
+                'Một hàng chấm xám và xanh. Chấm xanh là chỗ được canh. Một ngọn núi hẹp dựng trên một chấm xám', 'Bên trên là cỗ máy nhận 3 và 5 và đáp 14, bên dưới là nhà máy biến 3 thành máy cộng 9, máy này biến 5 thành 14',
+                'Năm đường cong khép kín từ đường tròn đến đường elip dẹt', 'Nhìn từ trên xuống: một vòng dây quanh cây cột và một vòng dây thứ hai ở bên cạnh. Lối đi từ vòng này sang vòng kia bị gạch chéo',
                 'Sáu bước: hai khe, người cưỡi núi, cánh cổng, nhà máy, cuốn phim, con đường']),
 }
 
@@ -107,26 +107,23 @@ def four(t, num):
     s = Sheet(700, 290)
     base = 190
     s.line(40, base, 660, base, '#dcdcdc', 1.2)
-    for i in range(78):
-        s.dot(48 + i * 7.9, base, INK, 2.2)
-    q = 48 + 45 * 7.9
+    # the watched fractions come in groups that thin out towards a hole, and in each stretch some are left over
+    free = {3, 4, 5, 8, 11, 12, 13, 16, 20, 21, 22, 23, 26, 29, 30, 31, 32, 35, 39, 40, 41, 44, 47, 48, 52, 53, 54, 58, 59}
+    q = 48 + 31 * 10
+    for i in range(1, 62):
+        s.dot(48 + i * 10, base, GREY if i in free else BLUE, 3 if i in free else 4)
     s.dot(48, base, INK, 6)
     s.text(48, base + 32, '0')
-    for a, b in ((92, 150), (178, 214), (262, 380), (430, 474), (510, 640)):
-        s.line(a, base + 12, b, base + 12, BLUE, 7)
-        s.line(a, base - 10, a, base + 12, BLUE, 2.5)
-        s.line(b, base - 10, b, base + 12, BLUE, 2.5)
-    s.poly([(q - 14, base), (q, 60), (q + 14, base)], ORANGE, ORANGE, 2.5, .3)
+    s.poly([(q - 13, base), (q, 60), (q + 13, base)], ORANGE, ORANGE, 2.5, .3)
     s.dot(q, base, ORANGE, 6)
     s.line(q, 60, 70, 60, GREY, 1.2, '4 6')
     s.text(60, 65, '1', at='end')
     s.text(q, base + 32, t['q'], italic=True, bold=True, size=18)
-    s.line(74, 252, 108, 252, BLUE, 7)
-    s.text(118, 257, t['watch'], at='start')
-    s.dot(400, 252, INK, 2.2)
-    s.dot(408, 252, INK, 2.2)
-    s.dot(416, 252, INK, 2.2)
-    s.text(428, 257, t['frac'], at='start')
+    for i in range(3):
+        s.dot(88 + 10 * i, 252, BLUE, 4)
+        s.dot(398 + 10 * i, 252, GREY, 3)
+    s.text(120, 257, t['watch'], at='start')
+    s.text(430, 257, t['frac'], at='start')
     return s
 
 
@@ -164,7 +161,7 @@ def ring_points(cx, cy, a, b, k=100):
 
 
 def six(t, num):
-    s = Sheet(700, 190)
+    s = Sheet(700, 214)
     names = ('0', '1/4', '1/2', '3/4', '1')
     for i, (time, name) in enumerate(zip(FRAMES, names, strict=True)):
         cx = 75 + i * 137.5
@@ -174,22 +171,29 @@ def six(t, num):
         s.dot(cx, 77, GREY, 2.5)
         k = pi / 3
         s.dot(cx + 38 * float(a) * cos(k), 77 - 38 * float(b) * sin(k), ORANGE, 6)
-        s.text(cx, 168, f"{t['time']} {name}")
+        s.text(cx, 164, f"{t['time']} {name}")
+        if i in (0, 2, 4):
+            s.text(cx, 192, f'{num(float(a))} × {num(float(b))}', size=14, colour=GREY)
     return s
 
 
 def seven(t, num):
     s = Sheet(700, 300)
-    s.ring(230, 170, 150, 74, colour=BLUE, width=6, dash='')
-    s.path('M218 60V176A12 5 0 0 0 242 176V60z', '#b07a45', '#6b4423', 2)
-    s.ring(230, 60, 12, 5, colour='#6b4423', width=2, dash='')
-    s.text(256, 74, t['post'], at='start')
-    s.ring(560, 170, 76, 50, colour=ORANGE, width=6, dash='')
-    s.arrow(384, 170, 470, 170, GREY, 2.5, '6 6')
-    s.line(414, 156, 440, 184, '#c0392b', 4)
-    s.line(440, 156, 414, 184, '#c0392b', 4)
-    s.text(300, 280, t['pull'])
-    s.text(560, 256, t['other'])
+    s.rect(20, 16, 660, 240, '#e4eedb', '#b9cda6', 1.5, r=8)
+    s.text(34, 40, t['above'], at='start', size=15)
+    s.curve(ring_points(230, 140, 130, 84), BLUE, 6)
+    # the top of the post, with its tree rings
+    s.dot(230, 140, '#6b4423', 20)
+    s.dot(230, 140, '#c99a63', 17)
+    s.ring(230, 140, 11, 11, colour='#8a5a2b', width=1.5, dash='')
+    s.ring(230, 140, 5, 5, colour='#8a5a2b', width=1.5, dash='')
+    s.text(260, 146, t['post'], at='start')
+    s.curve(ring_points(560, 140, 74, 60), ORANGE, 6)
+    s.arrow(372, 140, 474, 140, GREY, 2.5, '6 6')
+    s.line(410, 126, 436, 154, '#c0392b', 4)
+    s.line(436, 126, 410, 154, '#c0392b', 4)
+    s.text(230, 284, t['pull'])
+    s.text(560, 284, t['other'])
     return s
 
 
