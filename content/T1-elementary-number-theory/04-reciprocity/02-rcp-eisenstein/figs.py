@@ -1,4 +1,4 @@
-"""The six pictures of T1 4.2: the path in the fog, the table in even and odd, the ways home, the steps of two, the slate."""
+"""The six pictures of T1 4.2: the path in the fog, the ways home, the table in even and odd, the steps of two, the slate."""
 from math import cos, hypot, radians, sin
 
 import kit
@@ -10,28 +10,28 @@ STONE, MARSH = '#efece4', '#c9b98f'
 EVEN, ODD = '#cfe0f2', '#f6d3b0'
 TEXT = {
     'en': dict(
-        marsh='marsh', far='far half', near='near half', bell='bell', kitchen='kitchen', gate='gate',
+        marsh='marsh', far='far half', near='near half', bell='bell', kitchen='kitchen',
         head=['walk', 'strokes', 'way home', 'muddy', 'sum'], all='all', even='even', odd='odd',
         walks='walk', home='way home', clean='clean', muddy='muddy', stop='stops at', silent='no stroke', two='steps of 2',
         x='walk', y='strokes', line='height 7k/11',
         road=[('Five walks', 'steps of 7, half the way'), ('Mud', 'counts the far half'), ('Ways home', '1 to 5, shuffled'),
               ('Bell', 'counts full rounds'), ('Even or odd', 'mud + bell is even'), ('Dots', 'below a line')],
         titles=['A round path of eleven stones in the fog. A bell hangs over stone 0, and stones 6 to 10 lie in a marsh. Oliver walks. Alice with a brush and Quennadom stand by the house',
-                'A table with the five walks. The cells are blue for even and orange for odd numbers. The first and the last cell of each row have the same colour',
                 'Five arrows from the walks 1 to 5 to the ways home 4, 3, 1, 5, 2. The arrows of the walks 1, 3 and 4 are orange',
+                'A table with the five walks. The cells are blue for even and orange for odd numbers. The first and the last cell of each row have the same colour',
                 'A path of eleven stones with five walks to the stones 2, 4, 6, 8 and 10. The last three are in the marsh, and no walk reaches stone 0 again',
                 'Dots below a slanted line: none above 1, one above 2 and 3, two above 4, three above 5',
                 'Six steps: five walks, mud, ways home, bell, even or odd, dots']),
     'vi': dict(
-        marsh='đầm lầy', far='nửa xa', near='nửa gần', bell='chuông', kitchen='bếp', gate='cổng',
+        marsh='đầm lầy', far='nửa xa', near='nửa gần', bell='chuông', kitchen='bếp',
         head=['chuyến', 'tiếng chuông', 'đường về', 'lấm bùn', 'tổng'], all='tất cả', even='chẵn', odd='lẻ',
         walks='chuyến', home='đường về', clean='sạch', muddy='lấm bùn', stop='dừng ở', silent='chuông không kêu', two='bước dài 2',
         x='chuyến', y='tiếng chuông', line='độ cao 7k/11',
         road=[('Năm chuyến đi', 'bước dài 7, đi một nửa'), ('Bùn', 'đếm nửa xa'), ('Đường về', 'từ 1 đến 5, xáo thứ tự'),
               ('Chuông', 'đếm số vòng'), ('Chẵn hay lẻ', 'bùn + chuông là số chẵn'), ('Những chấm', 'dưới một đường xiên')],
         titles=['Con đường tròn mười một phiến đá trong sương. Chuông treo trên phiến 0, các phiến 6 đến 10 nằm trong đầm lầy. Oliver đang đi. Alice cầm bàn chải và bà Quennadom đứng cạnh nhà',
-                'Bảng năm chuyến đi. Ô xanh là số chẵn, ô cam là số lẻ. Ô đầu và ô cuối của mỗi hàng cùng màu',
                 'Năm mũi tên nối các chuyến từ 1 đến 5 với các đường về 4, 3, 1, 5, 2. Mũi tên của chuyến 1, 3 và 4 màu cam',
+                'Bảng năm chuyến đi. Ô xanh là số chẵn, ô cam là số lẻ. Ô đầu và ô cuối của mỗi hàng cùng màu',
                 'Con đường mười một phiến đá với năm chuyến đi tới các phiến 2, 4, 6, 8 và 10. Ba phiến cuối ở trong đầm lầy, không chuyến nào trở lại phiến 0',
                 'Các chấm nằm dưới một đường xiên: trên 1 không có, trên 2 và 3 có một, trên 4 có hai, trên 5 có ba',
                 'Sáu bước: năm chuyến đi, bùn, đường về, chuông, chẵn hay lẻ, những chấm']),
@@ -167,7 +167,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for k, make in enumerate((fog, parity, shuffle, two, slate, road)):
+    for k, make in enumerate((fog, shuffle, parity, two, slate, road)):
         make(t, num).save(f'{k + 1:02d}', lang, t['titles'][k])
 
 
