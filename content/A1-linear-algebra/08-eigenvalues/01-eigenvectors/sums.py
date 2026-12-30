@@ -1,42 +1,53 @@
-"""Every number of A1 8.1 that a reader can check."""
-from fractions import Fraction as F
-from math import atan2, cos, degrees, radians, sin
+"""The numbers of A1 8.1: a map on rubber, five arrows, and the arrows that do not turn."""
+from math import atan2, cos, degrees, hypot, radians, sin
+
+A = ((2, 1), (1, 2))
+TOWN = {'bakery': (1, 0), 'post': (0, 1), 'pond': (2, 1), 'station': (1, 1), 'bridge': (1, -1)}
+MIRROR, SHADOW, PUSH, TURN = ((1, 0), (0, -1)), ((1, 0), (0, 0)), ((1, 1), (0, 1)), ((0, -1), (1, 0))
 
 
-def machine(v):
-    return (2 * v[0] + v[1], v[0] + 2 * v[1])
+def go(m, v):
+    return tuple(sum(a * x for a, x in zip(row, v, strict=True)) for row in m)
 
 
 def angle(v):
     return degrees(atan2(v[1], v[0]))
 
 
-assert machine((1, 0)) == (2, 1) and machine((0, 1)) == (1, 2)
-assert machine((1, 1)) == (3, 3) and machine((1, -1)) == (1, -1)
+def circle(m, n=360):
+    """The images of n unit arrows, one for each step of the circle."""
+    return [go(m, (cos(radians(360 * k / n)), sin(radians(360 * k / n)))) for k in range(n)]
 
-v, row = (1, 0), []
-for _ in range(6):
-    row.append(round(angle(v), 1))
-    v = machine(v)
-assert row == [0, 26.6, 38.7, 42.9, 44.3, 44.8]
 
-v = (cos(radians(-44)), sin(radians(-44)))          # one degree away from the red arrow
-turns = [angle(v)]
-for _ in range(7):
-    v = machine(v)
-    turns.append(angle(v))
-assert 1.9 < turns[1] - turns[0] < 2.1
-assert 0 < 45 - turns[7] < 2
+def lines(m, n=1800):
+    """The angles from 0 to 180 degrees, in steps of a tenth, at which the line of the arrow is kept or the arrow is destroyed."""
+    out = []
+    for k in range(n):
+        v = cos(radians(k / 10)), sin(radians(k / 10))
+        w = go(m, v)
+        if abs(v[0] * w[1] - v[1] * w[0]) < 1e-9:
+            out.append(k / 10)
+    return out
 
-v = (1, 0)
-for _ in range(10):
-    v = machine(v)
-assert 3**10 == 59049 and v == (29525, 29524)
-assert (F(3**10 + 1, 2), F(3**10 - 1, 2)) == v
 
-slide = [(1, 0), (1, 1), (0, 1), (-1, 1), (-1, 0), (-1, -1), (0, -1), (1, -1)]
-kept = [p for p in slide if p[0] * p[1] == (p[0] + F(4, 5) * p[1]) * p[1]]
-assert kept == [(1, 0), (-1, 0)]
-# four of the twenty-four arrows stay on their roads: two roads, two arrows on each
-stay = [k for k in range(24) if abs((lambda x, y: x * (x + 2 * y) - y * (2 * x + y))(cos(radians(15 * k)), sin(radians(15 * k)))) < 1e-9]
-assert [15 * k for k in stay] == [45, 135, 225, 315]
+if __name__ == '__main__':
+    image = {k: go(A, v) for k, v in TOWN.items()}
+    assert image == {'bakery': (2, 1), 'post': (1, 2), 'pond': (5, 4), 'station': (3, 3), 'bridge': (1, -1)}
+    assert image['bakery'] == TOWN['pond']  # the way to the bakery on the rubber map ends in the pond
+    turned = {k: round(angle(image[k]) - angle(v), 1) for k, v in TOWN.items()}
+    assert turned == {'bakery': 26.6, 'post': -26.6, 'pond': 12.1, 'station': 0, 'bridge': 0}
+    assert hypot(*image['bridge']) == hypot(*TOWN['bridge'])
+    # the test: both entries must grow by the same factor
+    assert (5 / 2, 4 / 1) == (2.5, 4) and go(A, (2, 2)) == (6, 6) and go(A, (-2, -2)) == (-6, -6)
+    # among all directions, only two lines are kept
+    assert lines(A) == [45, 135]
+    assert lines(MIRROR) == [0, 90] == lines(SHADOW) and lines(PUSH) == [0] and lines(TURN) == []
+    assert go(MIRROR, (0, 1)) == (0, -1) and go(SHADOW, (0, 1)) == (0, 0) and go(PUSH, (0, 1)) == (1, 1)
+    # the same arrow in other machines
+    twice = tuple(go(A, c) for c in A)  # A is symmetric, so its rows are its columns
+    assert twice == ((5, 4), (4, 5)) and go(twice, (1, 1)) == (9, 9) and go(((3, 1), (1, 3)), (1, 1)) == (4, 4)
+    back = ((2 / 3, -1 / 3), (-1 / 3, 2 / 3))
+    assert all(abs(x - 1 / 3) < 1e-12 for x in go(back, (1, 1))) and all(abs(x - y) < 1e-12 for x, y in zip(go(back, (5, 4)), (2, 1), strict=True))
+    # think about it: the machine 5I keeps every line, and the bridge under two maps
+    assert len(lines(((5, 0), (0, 5)))) == 1800 and go(twice, (1, -1)) == (1, -1)
+    print('ok')

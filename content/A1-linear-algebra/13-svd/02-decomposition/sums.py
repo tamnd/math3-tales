@@ -1,69 +1,86 @@
-"""The numbers of A1 13.2: three machines in a row, turn, stretch, turn, and what they make of the plate.
+"""The numbers of A1 13.2: a turn, a stretch and a turn, for each machine."""
+from math import atan2, cos, degrees, hypot, isclose, radians, sin, sqrt
 
-A turn to the left is positive. The first number goes to the right and the second goes up, to the door.
-"""
-from math import atan2, cos, degrees, isclose, radians, sin, sqrt
-
-GATE = ((3, 4), (0, 5))  # the rows
-
-
-def mul(*ms):
-    out = ((1, 0), (0, 1))
-    for m in ms:
-        out = tuple(tuple(sum(out[i][k]*m[k][j] for k in range(2)) for j in range(2)) for i in range(2))
-    return out
+A = ((3, 0), (4, 5))
+B = ((1, 1), (0, 1), (1, 0))      # two numbers go in, three come out
+SLANT = ((1, 2), (0, 1))
+QUARTER = ((0, -1), (1, 0))
+SWAP = ((0, 1), (1, 0))
 
 
-def turn(f):
-    c, s = cos(radians(f)), sin(radians(f))
+def mul(p, q):
+    return tuple(tuple(sum(a * b for a, b in zip(row, col, strict=True)) for col in zip(*q, strict=True)) for row in p)
+
+
+def turn(degree):
+    c, s = cos(radians(degree)), sin(radians(degree))
     return ((c, -s), (s, c))
 
 
-def three(right, wide, high, left):
-    """The first machine turns to the right, the second stretches, the third turns to the left."""
-    return mul(turn(left), ((wide, 0), (0, high)), turn(-right))
+def go(m, p):
+    return tuple(sum(a * x for a, x in zip(row, p, strict=True)) for row in m)
 
 
-def near(m, n, e=1e-9):
-    return all(abs(m[i][j]-n[i][j]) < e for i in range(2) for j in range(2))
+def flip(m):
+    return tuple(zip(*m, strict=True))
 
 
-long, short = 3*sqrt(5), sqrt(5)
-first = degrees(atan2(3, 1))
-assert round(first, 1) == 71.6 and round(long, 2) == 6.71 and round(short, 2) == 2.24 and isclose(long, sqrt(45))
+def close(p, q, tol=1e-9):
+    return all(isclose(a, b, abs_tol=tol) for r, s in zip(p, q, strict=True) for a, b in zip(r, s, strict=True))
 
-# Alice's setting is the gate, and half a turn more on both turners is the gate again. Half a turn on one of them is not.
-assert near(three(first, long, short, 45), GATE)
-assert near(three(first+180, long, short, 225), GATE)
-assert near(three(first+180, long, short, 45), ((-3, -4), (0, -5)))
-assert near(three(71.6, 6.7, 2.2, 45), GATE, .05)  # the marks on the dials
 
-# Oliver's setting: the same egg, another cat.
-O = three(0, long, short, 45)
-print('Oliver', O)
-assert [round(x, 1) for r in O for x in r] == [4.7, -1.6, 4.7, 1.6]
-T = lambda m: ((m[0][0], m[1][0]), (m[0][1], m[1][1]))
-assert near(mul(O, T(O)), mul(GATE, T(GATE))) and mul(GATE, T(GATE)) == ((25, 20), (20, 25))
+S = ((sqrt(45), 0), (0, sqrt(5)))
+V = turn(45)
+IN, OUT = 45, degrees(atan2(3, 1))        # the first machine turns back by IN, the last one turns by OUT
+U = turn(OUT)
+LAZY = mul(U, S)                          # Oliver's two machines, without the first
+STEPS = {p: (p, go(flip(V), p), go(mul(S, flip(V)), p), go(A, p)) for p in ((1, 0), (0, 1), (1, 1))}
 
-# The other gates of the hall: the leaning gate, the stretching gate, the flat gate, a quarter turn.
-g = (1+sqrt(5))/2
-lean = degrees(atan2(g, 1))
-print('lean', lean, g, 1/g)
-assert near(three(lean, g, g-1, 90-lean), ((1, 1), (0, 1)))
-assert round(lean, 1) == 58.3 and round(90-lean, 1) == 31.7 and round(g, 3) == 1.618 and round(g-1, 3) == .618
-assert near(three(0, 2, 1, 0), ((2, 0), (0, 1))) and near(three(0, 1, 0, 0), ((1, 0), (0, 0)))
-assert near(three(0, 1, 1, 90), ((0, -1), (1, 0))) and near(three(-20, 1, 1, 70), ((0, -1), (1, 0)))
+r2, r3, r6 = sqrt(2), sqrt(3), sqrt(6)
+UB = ((2 / r6, 0, 1 / r3), (1 / r6, 1 / r2, -1 / r3), (1 / r6, -1 / r2, -1 / r3))
+SB = ((r3, 0), (0, 1), (0, 0))
 
-# After the break the small wheel stands at nought: all comes out on the rising line.
-D = three(first, long, 0, 45)
-assert near(D, ((1.5, 4.5), (1.5, 4.5)))
+# the dials: first turn to the right, two stretches, last turn to the left
+DIALS = {A: (45, sqrt(45), sqrt(5), OUT), SLANT: (67.5, 1 + r2, r2 - 1, 22.5), QUARTER: (0, 1, 1, 90), ((2, 0), (0, 0)): (0, 2, 0, 0)}
 
-# The secret, checked with whole numbers: half of the product of the three tables.
-assert mul(((1, -1), (1, 1)), ((3, 9), (-3, 1))) == ((6, 8), (0, 10))
-assert isclose(3*sqrt(5)/sqrt(20), 3/2) and isclose(sqrt(5)/sqrt(20), 1/2)
-
-# Puzzles.
-assert near(three(0, 3, 2, 90), ((0, -2), (3, 0)))
-assert near(three(30, 2, 2, 50), mul(((2, 0), (0, 2)), turn(20))) and near(three(0, 2, 2, 20), three(30, 2, 2, 50))
-assert near(three(first-90, short, long, -45), GATE) and round(90-first, 1) == 18.4
-print('ok')
+if __name__ == '__main__':
+    assert close(mul(mul(U, S), flip(V)), A) and round(OUT, 1) == 71.6
+    for m, (first, a, b, last) in DIALS.items():
+        assert close(mul(mul(turn(last), ((a, 0), (0, b))), turn(-first)), m), m
+    assert [round(x, 2) for x in DIALS[SLANT][1:3]] == [2.41, 0.41]
+    show = {p: [tuple(round(x, 2) for x in q) for q in steps] for p, steps in STEPS.items()}
+    assert show[1, 0] == [(1, 0), (.71, -.71), (4.74, -1.58), (3, 4)]
+    assert show[0, 1] == [(0, 1), (.71, .71), (4.74, 1.58), (0, 5)]
+    assert show[1, 1] == [(1, 1), (1.41, 0), (9.49, 0), (3, 9)]
+    # the wrong biscuit: the same rim, because a turned circle is a circle, but other places
+    assert [round(x, 2) for x in go(LAZY, (1, 0))] == [2.12, 6.36] and [round(x, 2) for x in go(LAZY, (0, 1))] == [-2.12, .71]
+    assert close(mul(LAZY, flip(LAZY)), mul(A, flip(A)))      # equal ellipses
+    # U and V from the cross: u = Av / sigma
+    for k, s in ((0, sqrt(45)), (1, sqrt(5))):
+        v = tuple(row[k] for row in V)
+        assert all(isclose(x / s, row[k]) for x, row in zip(go(A, v), U, strict=True))
+    assert [round(x, 2) for x in (*U[0], *U[1])] == [.32, -.95, .95, .32]
+    assert [round(x, 2) for x in (*flip(V)[0], *flip(V)[1])] == [.71, .71, -.71, .71]
+    # the wrong order
+    assert not close(mul(mul(flip(V), S), U), A)
+    # the machine with three numbers behind
+    assert mul(flip(B), B) == ((2, 1), (1, 2)) and go(B, (1, 0)) == (1, 0, 1) and go(B, (0, 1)) == (1, 1, 0)
+    assert close(mul(mul(UB, SB), flip(V)), B) and close(mul(flip(UB), UB), ((1, 0, 0), (0, 1, 0), (0, 0, 1)))
+    assert round(r3, 2) == 1.73
+    after = go(mul(SB, flip(V)), (1, 1))
+    assert [round(x, 2) for x in after] == [2.45, 0, 0] and go(B, (1, 1)) == (2, 1, 1) and round(sqrt(6), 2) == 2.45
+    # signs go in pairs
+    minus = ((-1, 0), (0, 1))
+    assert close(mul(mul(mul(U, minus), S), flip(mul(V, minus))), A)
+    # equal stretches leave a choice: turn by 90 is also 20 back and 110, and so on
+    assert close(mul(turn(110), turn(-20)), QUARTER)
+    # a mirror: 0 1 / 1 0 has the determinant -1 and pulls nothing
+    assert SWAP[0][0] * SWAP[1][1] - SWAP[0][1] * SWAP[1][0] == -1 and close(mul(flip(SWAP), SWAP), ((1, 0), (0, 1)))
+    # the calculator with eight places: 1 1 / 0 0.00001
+    tiny = 1e-5
+    top = 2 + tiny ** 2
+    big = sqrt((top + sqrt(top * top - 4 * tiny ** 2)) / 2)
+    assert round(1 + tiny ** 2, 8) == 1 and round(tiny / big, 6) == 0.000007
+    # think about it
+    assert hypot(*go(U, (3, 4))) - 5 < 1e-9
+    assert close(mul(mul(QUARTER, ((3, 0), (0, 2))), ((1, 0), (0, 1))), ((0, -2), (3, 0)))

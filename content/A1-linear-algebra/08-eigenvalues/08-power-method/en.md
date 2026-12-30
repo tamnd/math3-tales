@@ -1,256 +1,211 @@
 ---
-title: The Arrow That Wins after a Thousand Times
+title: The Crate That Was Fed Its Own Slips
+form: 2
 ---
 
-::: sofar
-**The story so far.** It is Saturday evening, and the regatta starts tomorrow at noon. A dozen small boats have been out in the bay since the storm, and each day their row is a little straighter. Alice has written down six times where the red one lay. The last time, she wrote it down before she looked. There must be a machine that moves the boats, but she does not know what it is, or where. Under the pier, the water is running out.
+The crate had been nailed shut in seven places, tied with wire, and sealed with red wax by a man who took sealing seriously. On the left side it had a slot marked IN, and on the right side a slot marked OUT. If you pushed in a slip of paper with two numbers on it, something inside turned over with a grunt, and another slip with two numbers came out.
+
+On the lid there was a printed notice. The crate must not be opened. The crate must not be shaken. And before it may travel, the largest eigenvalue of the machine inside must be painted on the lid. In small print it said that largest means largest in size, so that $-5$ beats $3$. The train left at six minutes past six.
+
+Oliver pushed in a slip with $(1,0)$, and he got back $(2,1)$. His had been the last clean slip in the factory. So he took the slip that had just come out, and pushed it in again.
+
+How can the largest eigenvalue be found, if nobody may see the machine?
+
+![Figure 1. The sealed crate. A slip goes in on the left and comes out on the right.](figs/01-en.svg)
+
+## What comes out goes in again
+
+An eigenvector, you will remember, is an arrow that the machine only makes longer or shorter, and the eigenvalue $\lambda$ is the number by which its length is multiplied: $A\mathbf v=\lambda\mathbf v$. Here nobody knows the numbers of the machine $A$. We have a grunt and some paper.
+
+Oliver went on pushing. In the third column Alice wrote what you get when the second number is divided by the first.
+
+| Pass | Slip that came out | Second divided by first | First number, times as large as before |
+|---:|---:|---:|---:|
+| start | (1, 0) | 0 | |
+| 1 | (2, 1) | 0.5 | 2 |
+| 2 | (5, 4) | 0.8 | 2.5 |
+| 3 | (14, 13) | 0.929 | 2.8 |
+| 4 | (41, 40) | 0.976 | 2.929 |
+| 5 | (122, 121) | 0.992 | 2.976 |
+
+The slips themselves grow fast. But look at the other two columns. The two numbers on a slip become nearly equal, so the arrow turns towards the direction of $(1,1)$. And each slip is nearly three times as large as the one before.
+
+![Figure 2. The first five slips as arrows, all drawn with the same length. They turn towards the dashed line of (1, 1), and each step is smaller than the one before.](figs/02-en.svg)
+
+This is called the **power method**, because after $k$ passes the slip is $A^k\mathbf x_0$, a power of the machine applied to the first slip $\mathbf x_0$. The arrow turns towards the **strongest eigenvector**, the one whose eigenvalue is largest in size, whatever its sign. And the growth from slip to slip comes close to this eigenvalue. So it looks like a $3$. But why should the arrow go there?
+
+::: {.verse}
+**What the Crate Thought of It**
+
+| They fed me one, they fed me nought.
+|     I gave them two and one.
+| They fed me that. I'd rather thought
+|     My working day was done.
+|
+| I chewed it well, I pushed it out,
+|     They pushed it in once more.
+| It had grown long, it had grown stout,
+|     It leaned more than before.
+|
+| A cook may stir from nine to nine
+|     And send his soup away.
+| But I must eat each soup of mine
+|     And cook the next. Good day!
 :::
 
-It ran out further than they had ever seen it. Below the pier, the old stone stood dry, and there were letters in it.
+## A race of two parts
 
-*Turned was the tide, untroubled the track.*
+Let us look into the crate for once, since the notice forbids it to Oliver and not to us. The machine is the one with the rows $(2,1)$ and $(1,2)$. It makes $(1,1)$ three times as long and leaves $(1,-1)$ as it is. Every slip can be split into a part along $(1,1)$ and a part along $(1,-1)$. Oliver's first slip takes one half of each:
 
-Under the letters somebody had cut a small gate.
+$$\begin{pmatrix}1\\0\end{pmatrix}=\tfrac12\begin{pmatrix}1\\1\end{pmatrix}+\tfrac12\begin{pmatrix}1\\-1\end{pmatrix}$$
 
-"I know that gate," said Alice. She opened the old chart. In the middle, at the point from which she had counted her squares all week, was the same little sign. "I thought it was a decoration."
+The machine does not mix the two parts. Each pass multiplies the first one by $3$ and the second one by $1$. After $k$ passes the slip is
 
-"There's an iron post out there," said Sorrel, who had come with the lamp. "I've tied my boat to it for thirty years, and I never asked what it was for." She held the lamp nearer to the stone. "My grandmother used to say that there was a gate at the bottom of the bay. In her time it was shut. I suppose that a storm could open such a thing. Then each night the whole ebb goes through it, and everything that swims goes with it."
+$$\tfrac12\cdot3^k\begin{pmatrix}1\\1\end{pmatrix}+\tfrac12\cdot1^k\begin{pmatrix}1\\-1\end{pmatrix}$$
 
-"So *that's* the machine," said Oliver.
+Oliver supposed that the second part had been eaten. It is as large as on the first slip, which is why the two numbers on every slip still differ by exactly $1$. But divide the second part by the first. That gives $1$ at the start, then $\tfrac13$, then $\tfrac19$. Let us call this quotient the **share** of the second part. The smaller it is, the less the second part can turn the arrow away from $(1,1)$. So the arrow comes as near as you like to the line of $(1,1)$ and never lies on it.
 
-But Sorrel had lifted her nose. "Fog," she said. "By midnight. And it will stay until noon."
+![Figure 3. The two parts after each pass. The blue part triples. The orange part stays as it is, so its share gets smaller.](figs/03-en.svg)
 
-Nobody spoke. At noon, before the big ships, the children of the town sail their own race. They sail it in twelve small boats. Sorrel had wanted to fetch them at sunrise, when you could see them.
+A machine with more numbers has more parts, one for each eigenvector, if it has enough of them (see tale 8.4). The part whose eigenvalue is largest in size leaves the others behind.
 
-## No drawing
+## Cutting the slip
 
-"We know where the red one is," said Oliver.
+By pass 40 each number on the slip would have nineteen digits, and the slot is only as wide as a thumb. A computer has the same trouble, for its numbers are written in boxes of a fixed size. But only the direction of the arrow matters, and a direction does not change when both numbers are divided by the same number. So after each pass Alice divided the slip by its larger number. Instead of $(5,4)$ she wrote $(1,\ 0.8)$ on the back and put that in, and instead of $(14,13)$ it was $(1,\ 0.929)$. This is called **normalizing**. The race is the same, but it is run on the spot.
 
-"And the other eleven?" asked Alice. "I only wrote down the red one."
+## One fair number
 
-If they had the four numbers of the gate, they could find its roads. If they had its roads, they might understand the row. So they took the harbour office apart. They found the drawing of the great winch, the drawing of the lighthouse stairs, and the drawing of a machine that dries herrings. At ten o'clock there was only the wastepaper basket left, and the cat was in it.
+Now for the paint. When $(2,1)$ goes in, $(5,4)$ comes out. The first number has become $2.5$ times as large, the second $4$ times. For a perfect eigenvector the two would agree. This arrow is not one yet, so its two numbers disagree about $\lambda$.
 
-"No drawing, no numbers," said Alice. "No numbers, no equation. No equation, no road. We've learned the whole week for nothing."
+We want one number $r$ for both. So let us ask which multiple $r\,(2,1)$ comes closest to $(5,4)$. Drop a perpendicular from the tip of $(5,4)$ to the line of $(2,1)$. At its foot, what is left over, $(5-2r,\ 4-r)$, stands at a right angle to $(2,1)$. So their dot product, the sum of the products of numbers in the same place, is zero (see tale 1.4):
 
-"What did you want the road for?" asked the professor.
+$$2\,(5-2r)+1\,(4-r)=0,\qquad\text{so}\quad r=\frac{2\cdot5+1\cdot4}{2\cdot2+1\cdot1}=\frac{14}{5}=2.8$$
 
-"To know where the boats go!"
+Look at the fraction. On top is the slip that went in, times the slip that came out. Below is the slip that went in, times itself. The same calculation works for any slip $\mathbf x$, and the number has a name, the **Rayleigh quotient**:
 
-Oliver was too tired to search any more. He had Alice's notebook on his knees, and only because his hands wanted something to do, he worked out in which direction the red boat had been each evening, seen from the middle of the chart.
+$$R(\mathbf x)=\frac{\mathbf x\cdot A\mathbf x}{\mathbf x\cdot\mathbf x}$$
 
-| Evening | Mon | Tue | Wed | Thu | Fri | Sat |
-|---|---|---|---|---|---|---|
-| East, north | $6,\,0$ | $5,\,1$ | $4\tfrac12,\,1\tfrac12$ | $4\tfrac14,\,1\tfrac34$ | $4\tfrac18,\,1\tfrac78$ | $4\tfrac1{16},\,1\tfrac{15}{16}$ |
-| Direction (degrees) | 0 | 11.3 | 18.4 | 22.4 | 24.4 | 25.5 |
+If $\mathbf x$ is an eigenvector, the tip of $A\mathbf x$ lies on the line already, nothing is left over, and the quotient is exactly $\lambda$.
 
-He looked at the last row. Then he turned back the pages so fast that one of them tore. On Monday, before breakfast, he had put an arrow through the rubber sheet, and what came out he had put in again. Alice had written the directions down for him: 0, 26.6, 38.7, 42.9, 44.3, 44.8.
+![Figure 4. The slip x = (2, 1) and its result Ax = (5, 4). The best multiple of x is 2.8 times x, at the foot of the perpendicular.](figs/04-en.svg)
 
-"It's my game!" he shouted. "Alice, it's *my game!* What comes out goes in again. The gate has been playing it all week, with the red boat!"
+| Slip that goes in | (1, 0) | (2, 1) | (5, 4) | (14, 13) | (41, 40) | (122, 121) |
+|---|---:|---:|---:|---:|---:|---:|
+| Rayleigh quotient | 2 | 2.8 | 2.975610 | 2.997260 | 2.999695 | 2.999966 |
 
-"And on Monday," said Alice slowly, "your arrow ran to the strongest road."
+After five passes the quotient says $3$ and is wrong only in the fifth decimal place.
 
-"On Monday we found the road first, and then we knew where my arrow was going. But you can read it backwards! We don't have to know the road to know where the boat goes. The boat goes there, and *that's how we know the road!*"
+## How long must you turn?
 
-![Figure 1. The red boat from Monday to Saturday, seen from the middle of the old chart. Nobody has a drawing of the gate, but the six arrows show where its strongest road is.](figs/1-chart.svg)
+That depends on the share of the wrong part. Let it be $1$ at the start, so that both parts are equally long. In our crate the share is multiplied by $\tfrac13$ in each pass. In general it is multiplied by $|\lambda_2/\lambda_1|$, where $\lambda_1$ is the eigenvalue of largest size and $\lambda_2$ comes next.
 
-Where would it end? Each night the boat moved half as far as the night before. It still had a sixteenth of a square to go to the west and a sixteenth to the north, and not a hair more. That was four east and two north. Two squares east for each square north.
+| The two largest eigenvalues | Quotient | Share left after 5 passes | Passes until less than 1 % is left |
+|---|---:|---:|---:|
+| 3 and 1 | 0.333 | 0.4 % | 5 |
+| 5 and 4 | 0.8 | 32.8 % | 21 |
+| 1.01 and 0.99 | 0.980 | 90.5 % | 231 |
 
-"And there it stops," said Oliver. "So the number of the road is one. If it were larger, the boat would be out at sea by now."
+![Figure 5. The share of the wrong part after each pass, for the three machines of the table.](figs/05-en.svg)
 
-Now Alice was on her feet too. "It isn't the road of the red boat! It's the road of the *gate*. All twelve go through the same gate. Whatever is on the strongest road stays, and whatever isn't gets halved, every night." She stopped. "Oliver. What did I say on Monday, when we saw them?"
+In the last machine the arrow turns so slowly that it seems to stand still. Someone in a hurry will stop far too early.
 
-"That somebody had tidied them."
+## The arrow that stood still
 
-"They lie in a row because the row *is* the road."
+At a quarter to six Oliver wanted to do it all again with a start of his own choice. He wrote $(1,-1)$ on the back of a used slip and put it in. Out came $(1,-1)$. He put it in again, and again it came back the same.
 
-## Two east, one north
+"It has stopped at once!" he cried. "The number is one!" And he painted a neat $1$ on the lid.
 
-On Sunday morning, the end of the pier could not be seen from the middle of the pier.
+The arrow stood still, that is true, and so it is an eigenvector, and $1$ is an eigenvalue. But it is not the largest. His slip had no part along $(1,1)$ at all, and three times nothing is nothing. The strongest runner cannot win a race that he has not entered. So standing still proves only that an arrow is an eigenvector.
 
-Nell rowed. Oliver sat in the bow with a compass that Edmund had lent him, after he had weighed it twice. Alice counted. Nell's boat was four steps long, and with each pull at the oars it moved by its own length. A square on the chart is a hundred steps wide. Behind them, Sorrel stood on the pier and shouted "HERE!" once a minute, and no foghorn in the world could have done it better.
+There is a cheap remedy. Start with numbers thrown by dice, and do it twice. Even a crumb of the strong part is enough, for the crumb is tripled each time.
 
-They began at the iron post, because that is the middle. They could see five steps, and after that the world was white.
+Two other crates spoil the game in a different way. In both of them no runner is ever in front.
 
-"And if you're wrong by a little?" asked Nell.
+![Figure 6. Three ways to fail. On the left the start has no strong part. In the middle and on the right two eigenvalues have the same size.](figs/06-en.svg)
 
-"On Monday the red one was two squares too far to the east and two too far to the south, and hardly any was worse than that," said Alice. "Since then it has been halved six times. Two hundred steps, a hundred, fifty, twenty-five." She went on counting on her fingers. "Three. It's three steps too far. We'll bump into it."
+The one in the middle exchanges the two numbers on the slip. Its eigenvalues are $1$ and $-1$, equal in size, so the arrow jumps to and fro for ever. The one on the right makes a quarter turn. Its eigenvalues $i$ and $-i$ (see tale 8.6) both have the size $1$, and the arrow goes round for ever. A negative eigenvalue alone does no harm. With $-3$ and $1$ the arrow turns to face the other way in every pass, but its line still comes to rest.
 
-"Two east, one north," said Oliver. "Go."
+## Finding the others
 
-After a hundred and eighty steps, something yellow came out of the fog on the left. It had a mast and a wet sail, and it turned a little, as if it had been expecting them. Oliver tied it on behind.
+Is the smaller eigenvalue lost, then? No. Subtract three times the slip that went in from the slip that came out. That is the machine $A-3I$, and you can use it without breaking the seal. Every eigenvector keeps its line, and its number is $3$ smaller: $3-3=0$ and $1-3=-2$. The old winner is out of the race, the new one shows $-2$, and $-2+3=1$.
 
-![Figure 2. Sunday morning in the bay. You can see five steps, and that is enough, because the boats lie on a road.](figs/2-fog.svg)
+When the machine is open there is an even faster way. Choose a number $\sigma$ (say "sigma") near the eigenvalue you want, and use the inverse of $A-\sigma I$, the machine that undoes it (see tale 3.3). What was multiplied by $\lambda-\sigma$ is now divided by it, so the eigenvalues are $1/(\lambda-\sigma)$. With $\sigma=0.9$ our $1$ turns into $1/0.1=10$ and our $3$ into $1/2.1\approx0.476$. Now the old loser is far in front. Let us make two passes with $(1,0)$ and cut the slip each time:
 
-The next one was green. The fourth was the red one, and Alice said good morning to it. She felt that they knew each other. They kept two east and one north, and one boat after the other came out of the white, some on the left and some on the right, and none more than five steps away. Oliver began to sing, in time with the oars.
+$$(A-0.9\,I)^{-1}\approx\begin{pmatrix}5.238&-4.762\\-4.762&5.238\end{pmatrix},\qquad\begin{pmatrix}1\\0\end{pmatrix}\to\begin{pmatrix}1\\-0.909\end{pmatrix}\to\begin{pmatrix}1\\-0.995\end{pmatrix}$$
 
-::: verse
-| You need no drawing of the gate.
-| Send something through, and through, and wait.
-| The strongest road will win them all,
-| the fat, the thin, the great, the small!
+After two passes this is nearly $(1,-1)$. The method is called **inverse iteration**.
+
+## Who needs a sealed crate?
+
+"You could have read the machine from two slips," the professor remarked. "Put in $(1,0)$ and $(0,1)$, and you have its two columns."
+
+He was right. A crate with two numbers on each slip has no secrets worth this trouble. But there are machines with a million numbers on each slip. The full table would have a million times a million entries, and nobody can write down its characteristic polynomial, let alone solve it. Often almost all the entries are zero. If there are ten others in each row, one pass costs only ten million multiplications, and a computer does them in the time you need to blink. Such a machine is never taken apart. It is only fed. The web is one. Each page has a number on the slip, its importance, and a page is important when important pages point to it. So the machine makes each number out of the numbers of other pages, and we look for the slip that comes out in the same proportions as it went in. That is an eigenvector, and we shall meet it in Chapter 9.
+
+## The road so far
+
+![Figure 7. The way to the strongest eigenvalue of a machine that nobody has opened. The last box is the check.](figs/07-en.svg)
+
+Oliver scraped off the $1$ and painted a $3$. There was a little paint left, so he added in small letters, for the next person with a locked machine:
+
+::: {.verse}
+**Rule for a Locked Machine**
+
+| Put in an arrow, any one,
+|     And put in what comes out.
+| The strongest part will soon outrun
+|     The rest that crawl about.
+|
+| The slip grows long? Then cut it small.
+|     Its line is what you need.
+| Divide what's out by in, that's all:
+|     The number's there to read.
+|
+| But if it stands at once stock-still,
+|     Don't paint. Begin anew.
+| The strongest cannot win until
+|     It's in the running too.
 :::
 
-At nine hundred and twenty steps they had eleven. After that came only water. Nell rowed until they were off the edge of the chart, and then she turned round.
-
-## Nobody asked us
-
-At eleven o'clock there were twelve crews on the pier, and eleven of them cheered. The twelfth crew stood at the back. It was a boy of six and his sister of five, and their boat was the smallest of all. It was called the *Button*.
-
-"It must be further out," said Oliver. "Or we've rowed past it."
-
-"It was at White Rock," said the girl.
-
-Everybody turned round.
-
-"On Monday. In the evening. We can see it from our window," said the boy. "Nobody asked us."
-
-White Rock was on the old chart. It was four squares west of the middle, and four north. On that side of the bay they had not been at all.
-
-"Then it has gone to the row by now, like the others," said Oliver. "Or hasn't it?"
-
-They had one hour. Where would you look? In this bay you may put a boat where you like. This page knows the four numbers of the gate. Alice does not.
-
-::: {.play #old-gate}
-![](figs/play-still.svg)
-
-**The old gate.** Move the boat to its place on Monday evening, and then let the ebb run through the gate, night after night. Most boats go to the dotted road. Can you find a place from which a boat never gets there? On paper: from $x$ squares east and $y$ north, the gate brings a boat to $\tfrac16(5x+2y)$ east and $\tfrac16(x+4y)$ north.
-:::
-
-"Wait," said Alice. She had not looked at the places of the red boat this time, but at its *steps*. One west and one north. Half west and half north. A quarter and a quarter. "It always went to the northwest. Always! The part on the strongest road stands still, so what moves is only the rest. The rest has a road too. It runs to the northwest, and on that road everything is halved."
-
-She laid the ruler on the chart, through the middle and up to the northwest. It went straight across White Rock.
-
-"The *Button* was on the weak road," she said. "Exactly on it. It has nothing of the strong one, not even a crumb. So nothing calls it to the row. It's only halved, and halved again. Four squares, two, one, a half, a quarter, an eighth, a sixteenth."
-
-"A sixteenth of a square," said Oliver, "is six steps. Six steps west and six north."
-
-"Of what?" asked Nell.
-
-"Of the middle."
-
-Nell put her hand over her eyes. "That's the *post*," she said. "We sat beside it for five minutes this morning, while you cleaned the compass."
-
-The *Button* lay nine steps from the iron post, and it was very wet. On its mast sat a gull that had not expected any more visitors. It was twenty minutes to twelve.
-
-And because there was a little time on the way back, the last line of the song had to go.
-
-> *If nobody will open a machine for you, send something through it, again and again. In the end it shows you its strongest road.*
-
-That is what the professor wrote in the notebook. Then he gave the pencil to Alice, and she wrote below it: *But ask the smallest boat too.*
+The crate caught the train. All that anybody knew about it was one number and one direction, and nobody had touched the wax. Alice put the used slips in her pocket. But what if there is no machine in the house? How many eigenvectors can you find at home, with a stocking, a pen and three pots of beans?
 
 ## The mathematical secret
 
-The game has a name. It is called the **power method**. Take any arrow $\mathbf x_0$ and send it through the machine again and again:
+> Let the $n\times n$ matrix $A$ have $n$ independent eigenvectors $\mathbf v_1,\dots,\mathbf v_n$ with the eigenvalues $\lambda_1,\dots,\lambda_n$, and let one of them be strictly the largest in size: $|\lambda_1|>|\lambda_2|\ge\dots\ge|\lambda_n|$. Let $\mathbf x_0=c_1\mathbf v_1+\dots+c_n\mathbf v_n$ with $c_1\ne0$.
+>
+> **Power method:** the direction of $A^k\mathbf x_0$ goes to the line of $\mathbf v_1$, because
+>
+> $$A^k\mathbf x_0=\lambda_1^k\Bigl(c_1\mathbf v_1+c_2\Bigl(\frac{\lambda_2}{\lambda_1}\Bigr)^k\mathbf v_2+\dots+c_n\Bigl(\frac{\lambda_n}{\lambda_1}\Bigr)^k\mathbf v_n\Bigr)$$
+>
+> **Eigenvalue:** the Rayleigh quotient $R(\mathbf x)=\dfrac{\mathbf x\cdot A\mathbf x}{\mathbf x\cdot\mathbf x}$ of these arrows goes to $\lambda_1$.
+>
+> **Speed:** the error of the direction is multiplied by about $|\lambda_2/\lambda_1|$ in each pass.
 
-$$\mathbf x_1=A\mathbf x_0,\qquad \mathbf x_2=A\mathbf x_1,\qquad \mathbf x_3=A\mathbf x_2,\qquad\ldots$$
+In the long bracket each quotient is smaller than $1$ in size, so its powers die away and only $c_1\mathbf v_1$ is left. The factor $\lambda_1^k$ in front changes the length and perhaps the sense of the arrow, but not its line. If an eigenvalue is complex, read $|\lambda|$ as its modulus.
 
-You can see why it works if you split the red boat into its parts on the two roads. The strong part is multiplied by 1 each night, and the weak part by one half:
+## Alice's notebook
 
-$$(6,0)=2\,(2,1)+2\,(1,-1)\qquad\text{after }k\text{ nights: }\ 2\,(2,1)+\frac{2}{2^k}\,(1,-1)$$
-
-After six nights the weak part is $\tfrac1{32}$, and after a thousand it is smaller than anything that you could measure. But look at the first number, the 2 in front of $(2,1)$. For the *Button* it is zero, and zero stays zero.
-
-![Figure 3. The twelve boats on Monday evening and on Sunday morning. The dotted road is the strongest one. The small purple boat started on the other road, so it went to the middle.](figs/3-twelve.svg)
-
-If the strongest number is not 1, the arrows become too long or too short. That does not matter. After each round you may shrink the arrow to a comfortable length, because only its direction counts. And when it has nearly stopped turning, you also get its number: compare the arrow before and after the machine. The best way to compare is the **Rayleigh quotient**:
-
-$$\lambda\approx\frac{\mathbf x\cdot A\mathbf x}{\mathbf x\cdot\mathbf x}$$
-
-For Oliver's game on the rubber sheet, it gives 2, then 2.8, then 2.976, 2.997, 2.9997. The number was 3.
-
-How long must you wait? In each round, the weak part loses ground by the quotient of the two numbers, $|\lambda_2/\lambda_1|$. So all the machines of this week can run in one race:
-
-| Machine | Its numbers | How much of the wrong part is left after 5 rounds |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| The rubber sheet (8.1) | 3 and 1 | 0.4 % |
-| Edmund's rabbits (8.7) | 1.618 and −0.618 | 0.8 % |
-| Nell's pattern board (8.2) | 5 and 2 | 1 % |
-| The old gate | 1 and ½ | 3 % |
-| The great winch (8.4) | 1.01 and 0.99 | 90 % |
-| The weathervane (8.6) | $i$ and $-i$ | 100 %, for ever |
+| Power method | The slip that goes in again | Find the strongest eigenvector without the matrix |
+| The reason | Two runners, one of whom triples | See that the others only lose their share |
+| Normalizing | The slip cut to the width of the slot | Keep the numbers at a useful size |
+| Rayleigh quotient | The foot of a perpendicular | Read the eigenvalue from an arrow that is nearly right |
+| Speed $\lvert\lambda_2/\lambda_1\rvert$ | How far the second runner is behind | Know how many passes you need |
+| A second start | A runner who had not entered | Do not trust an arrow that stands still at once |
+| A shifted machine | The old winner is sent home | Find the other eigenvalues |
 
-The weathervane never decides, because its two numbers have the same size. And there is one more way to fail, which is to start without any share of the strongest road. In a computer this hardly happens. You start with numbers thrown by dice, and the smallest crumb is enough.
+## Think about it
 
-Why would anybody do this, if there is an equation? Because the equation is good for four numbers and bad for four billion. There are machines so large that nobody can write them down, and all that you can do is send an arrow through. In Chapter 9 you will meet one that knows all the pages of the web.
+1. The machine with the rows $(4,1)$ and $(2,3)$ gets the slip $(1,0)$. Make three passes. Which line does the arrow seem to approach? Test it with one more multiplication.
+2. A machine doubles the first number and leaves the second as it is. After how many passes has the second part of the slip $(1,1)$ less than one hundredth of the first? And what happens to the slip $(0,1)$?
+3. Oliver finds that his arrow has not changed for ten passes, at least not in the first three decimal places. Name two reasons why he may still not have the largest eigenvalue.
 
-## Puzzles
-
-1. Another boat lay one square east and five squares north of the middle on Monday. Where does it lie in the end? Look at the steps of the red boat first. What do they never change?
-2. Oliver says that three evenings are enough to find the four numbers of the gate, without any drawing. The boat went from $(6,0)$ to $(5,1)$ to $(4\tfrac12,1\tfrac12)$. Is he right?
-3. A machine doubles everything towards the east and leaves everything towards the north as it is. You start with $(1,1)$. After how many rounds is your arrow less than one degree away from the strongest road? And if you start with $(0,1)$?
-4. Write the numbers 1, 1, 1 in a row. Halve the last one, and call it $a$. Add the second one to $a$, and call it $b$. Add the first one to $b$, and call it $c$. The new row is $c$, $c+b$, $c+b+a$. Do this three times, and then divide the row by its last number. Do you know the three numbers that you get?
-
-::: answers
-**1.** Each step goes as far to the west as to the north, so east and north together stay the same. Here they make 6, as for the red boat, and so this one also ends at $(4,2)$. It comes from the other side. **2.** Yes. The first step gives $6a=5$ and $6c=1$, so $a=\tfrac56$ and $c=\tfrac16$. The second gives $5a+b=4\tfrac12$ and $5c+d=1\tfrac12$, so $b=\tfrac13$ and $d=\tfrac23$. For that he needed exact numbers. The game also works with bad ones. **3.** After 6 rounds: the arrow is $(64,1)$. From $(0,1)$ it never comes nearer at all. **4.** You get 0.501, 0.867 and 1. They are nearly the sines of 30°, 60° and 90°. One of the cards below tells you who found this.
+::: {.answers}
+**Answers.** 1. The slips are $(4,2)$, $(18,14)$ and $(86,78)$. They approach the line of $(1,1)$, and the machine sends $(1,1)$ to $(5,5)$, so the eigenvalue is $5$. 2. After $7$ passes, because $2^6=64$ and $2^7=128$. The slip $(0,1)$ comes back unchanged for ever, since it has no part along $(1,0)$. 3. The arrow may move so slowly that three decimals do not show it, as with $1.01$ and $0.99$. Or the start had no part along the strongest eigenvector. He should print more decimals and try a second start.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real bay is not a machine with four numbers. The tide comes and goes twice in a day, the wind has its own opinion, and a boat is never *exactly* on the weak road. A real *Button* would have a crumb of the strong road from the beginning, and because nothing makes that crumb smaller, it would end a little way along the row. And nobody should row out in a fog where you can see five steps, not even with a compass and a good theory. If you are ever in a boat when fog comes, stay where you are and make a noise.
+**The instrument maker who only added and halved.** On 22 July 1592 the Swiss instrument maker Jost Bürgi gave Emperor Rudolf II in Prague a handwritten book. It showed how to make a table of sines without any geometry. A sine tells how high a point of a circle lies when you go up by a given angle, and astronomers needed these numbers every day. Write down a column of numbers, nearly any numbers, then add and halve them by a fixed rule, and do the same with the result again and again. Very soon the numbers of the column stand in the same proportions as the sines of equally spaced angles. Some days later the emperor gave him 3,000 taler. Bürgi did not say why the method worked. The authors of the paper named below print a modern proof: his rule is a matrix, and the sines are the eigenvector of its largest eigenvalue.
 
-## On the landing
-
-At noon the fog lifted, all at once, like a cloth from a birthday table. There lay the bay. There were thirty ships, and in front of them twelve small boats in a row.
-
-The iron pin was in its place between the hooks, and Alice had her hand on it. She did not pull.
-
-"You found the road," she said to Oliver.
-
-"You found the *Button*."
-
-It was a long pin. There was room on it for two hands.
-
-![Figure 4. Sunday, twelve o'clock.](figs/4-start.svg)
-
-The starting sail fell, red and white, and it took a long time to fall, and then everything on the water leaned over to one side and began to run. The *Button* came in ninth. Its crew have told everybody about it ever since.
-
-In the evening they climbed the tower of the great winch, because from there you can see the whole town. Oliver had written down the song with its new last line.
-
-::: verse
-| You need no drawing of the gate.
-| Send something through, and through, and wait.
-| The strongest road will win it all,
-| unless it had no share at all.
-:::
-
-On the first page of Alice's notebook there was a verse too. It had been there since Monday. *Find all of us, and you can tell where everything will go.* She read it now, and there was nothing in it that she did not know.
-
-"Look at that man," said Oliver.
-
-Below them lay the three squares of the town, with a lamp in each. In one of them stood a man with a suitcase. He tossed a coin, looked at it, and walked over to the next square. There he tossed the coin again, and stayed where he was. Then he tossed it once more.
-
-"He doesn't know himself where he's going," said Alice.
-
-"No," said Oliver. "But if he does it all night..." He held out his hand for the notebook. "Where is he in the end?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The watchmaker's secret**
-
-Jost Bürgi, born in 1552, built clocks for the court in Kassel, and he had never learned Latin. In 1592 he gave the emperor in Prague a handwritten book. It showed how to find sines by arithmetic alone. Write down some numbers, nearly any numbers, and then only add and halve, again and again. After four rounds, his example has sin 10° right to six places. He took care that the method stayed a secret, and Kepler looked for it in vain. Only in our time was the book found, in a library in Wrocław. The sines are the strongest road of his table.
-
-*Source: Menso Folkerts, Dieter Launert and Andreas Thom, "Jost Bürgi's Method for Calculating Sines", 2015.*
-:::
-
-::: card
-**Who was it? · Hilda Geiringer**
-
-In 1929 Hilda Geiringer and Richard von Mises described this method in a paper on the practical solution of equations. She taught in Berlin and was bringing up her daughter alone. In 1933 she lost the right to teach because of her Jewish family. In Istanbul she learned Turkish for her lectures. In 1939 she went to America. One college wrote to her: "I am sure that our President would not approve of a woman." So she taught at a college, and did her research besides. "I never stopped it since my student days," she wrote in 1953, "it is the deepest need of my life."
-
-*Source: MacTutor, "Hilda Geiringer von Mises"; Zeitschrift für Angewandte Mathematik und Mechanik 9, 1929.*
-:::
-
-::: links
-**Next tale:** 9.1, *The Traveller Who Chose His Road with a Coin*. Three squares, one coin, and a question that you can already answer.
-
-**Look back:** 8.1, *The Arrow That Would Not Turn*, where Oliver plays the game for the first time, and 8.4, *The Machine Becomes Simple*, where an arrow is split into its parts.
-
-**A postcard from the station S19** (The Tide Wheel): *"Dear Alice, our wheel goes up and down with the sea, and nothing in it ever becomes smaller. So we never find out who wins. We like it that way. Edmund & Sons, Seaside Branch."*
-
-**A postcard from the station P1** (The Kingdom of Chance): *"Dear Oliver, the man with the suitcase is one of our customers. He does not know where he will sleep. We do, on average. Edmund & Sons, Coin Branch."*
-
-**In the Math3 Handbook:** A1, section 8.8, definition `def:eig-rayleigh`, algorithm `alg:power-method` and proposition `prop:power-method`.
-:::
+*Source: Menso Folkerts, Dieter Launert and Andreas Thom, "Jost Bürgi's Method for Calculating Sines", arXiv 1510.03180.*

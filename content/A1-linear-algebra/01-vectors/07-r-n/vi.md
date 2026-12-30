@@ -1,271 +1,209 @@
 ---
 title: Sinh vật sống trong một trăm chiều
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Con mèo Euclid ở trong khu vườn khóa kín bên kia sông từ hôm thứ Hai. Hai đêm liền, ngọn đèn bên ấy gửi sang một trăm tia chớp, cái ngắn cái dài. Alice có hai trang giấy đầy số không và số một, khác nhau ở chín chỗ. Cái bàn của giáo sư cuối cùng cũng chịu đứng yên. Một chiếc cúc trắng vẫn chưa tìm thấy. Hôm nay là thứ Bảy, và đúng trưa thì sông cấm thuyền cho đến ngày cuối cùng của mùa hè.
+Từ sau bữa tối, Oliver đi tìm chiều thứ tư, và cậu đã lục cả phía sau ghế sô pha. Không phải chiều thứ Tư trong tuần đâu, chiều ấy cứ ngồi chờ là tới. Trong căn phòng, ba con số cho biết một vật ở đâu: tới trước bao nhiêu, sang ngang bao nhiêu, lên cao bao nhiêu. Vậy con số thứ tư, cậu nghĩ, phải là một lối đi thứ tư, và ai đó đã cất ở chỗ chẳng mấy khi quét bụi. Cậu chui ra với một chiếc khuy áo, nửa cái bánh quy và con mèo.
+
+Cậu có lý do để vội. Sáng nay giáo sư Abel đã bắt tay một sinh vật sống trong một trăm chiều, và nó vẫn còn ở trong nhà. Giáo sư có một tờ giấy ghi đủ một trăm con số của nó, và cô bé Alice ngồi bên lò sưởi đọc to lên. Số thứ nhất là 138, chiều cao tính bằng xentimét. Số thứ hai là 34, cỡ giày. Số thứ ba là 4, số miếng bánh ngọt ăn lúc uống trà. Số thứ tư là 1, số cái bàn làm đổ trong tuần. Số thứ năm là 26, số răng trong miệng. Oliver từ từ quay sang nhìn tấm gương trên lò sưởi.
+
+![Hình 1. Cuộc tìm kiếm sau ghế sô pha, và tờ giấy có một trăm con số.](figs/01-vi.svg)
+
+::: {.verse}
+**Phía sau ghế sô pha**
+
+| Tìm hoài chiều thứ tư đâu,
+|     Chui gầm, lật thảm, bò sâu cả giờ.
+| Chiếc khuy, nửa bánh còn trơ,
+|     Con mèo phủ bụi lơ mơ chui ra.
+|
+| Trỏ lên, trỏ xuống, trỏ xa,
+|     Ngón tay hết chỗ để mà trỏ sang.
+| Chiều kia nằm ở cuối hàng,
+|     Là thêm một số, dễ dàng thế thôi.
 :::
 
-Sáng thứ Bảy, dòng sông biến mất.
+Vậy sinh vật ấy chính là Oliver. Nhưng nếu không ai chỉ tay được về hướng thứ tư thì hướng ấy dùng để làm gì? Và những mũi tên chẳng ai vẽ nổi thì có cộng, có đo, có so sánh được không?
 
-Nó chẳng đi đâu xa, vì người ta vẫn nghe thấy nó. Đêm qua đám mây đã từ trên đồi bò xuống và nằm ườn trên mặt nước, như con mèo nằm trên chiếc áo vừa giặt. Đứng trên bến chỉ thấy con thuyền, thấy hai mét dây đầu tiên, rồi không thấy gì nữa.
+## Bộ số có n thành phần
 
-"Không ai chèo đến một cái cổng mà không ai nhìn thấy," bà Sorrel nói. Bà coi bến cảng, nên bà ngồi luôn lên sợi dây. "Bao giờ tan mây thì đi."
+Alice lấy một quả táo trong bát và tả bằng năm con số:
 
-Họ đợi. Oliver kẹp dưới nách một con cá gói trong giấy báo. Mười giờ, mây vẫn còn đó. Mười một giờ, con cá đã thấm qua tờ báo. Đúng trưa, trời đổ mưa, một hồi tù và vang lên từ phía cối xay, và dòng sông đổi giọng. Cả tuần nay nó chỉ lẩm bẩm một mình. Bây giờ nó đang nói với ai đó, mà nói rất to.
+| | Khối lượng (g) | Bề ngang (cm) | Đường (g) | Độ chua, 0 đến 10 | Độ đỏ, 0 đến 100 |
+|---|---:|---:|---:|---:|---:|
+| Quả táo | 150 | 7 | 12 | 3 | 80 |
 
-Bà Sorrel đứng dậy, kéo thuyền lên bờ rồi về nhà ăn trưa.
+Đó là bộ số $(150;7;12;3;80)$. Tập hợp mọi bộ $n$ số thực, xếp theo một thứ tự cố định, ký hiệu là $\mathbb R^n$, còn $n$ gọi là **số chiều** của $\mathbb R^n$. Quả táo, tả như trên, là một điểm trong $\mathbb R^5$. Tờ giấy là $\mathbb R^2$, căn phòng là $\mathbb R^3$, vì ở đó hai hay ba con số là đủ để biết một điểm nằm đâu.
 
-"Đến ngày cuối cùng của mùa hè," Oliver nói.
+Vậy số chiều chỉ đếm xem một bộ có bao nhiêu con số. Trong $\mathbb R^3$ của căn phòng, ba con số là ba lối đi. Nhưng con số thứ tư của quả táo là độ chua, mà chẳng ai lấy ngón tay chỉ vào độ chua được. Oliver lục khắp căn phòng để tìm con số thứ tư, mà con số ấy nằm ngay ở cột thứ tư của một cái bảng.
 
-Alice nắm lấy bàn tay kia của cậu, bàn tay không cầm cá.
+Một bức ảnh đen trắng nhỏ, có 100 hàng, mỗi hàng 100 chấm, cho ta một con số về độ sáng của từng chấm. Cả bức ảnh là một vector trong $\mathbb R^{10\,000}$. Chỉ cần mọi người thống nhất với nhau về thứ tự các chấm.
 
-## Tấm thảm trước lò sưởi
+Cùng một bộ số, có lúc ta gọi là điểm, có lúc gọi là vector. Gọi là điểm khi bộ số cho biết một vật nằm ở đâu, gọi là vector khi ta đem cộng, đem nhân hay dùng làm một bước đi.
 
-Buổi chiều, họ ngồi bên lò sưởi nhà giáo sư. Mưa chảy ròng ròng trên cửa kính. Oliver đã đặt con cá lên bệ lò sưởi, vì chẳng biết để nó vào đâu, rồi ngồi quay lưng về cái góc có chiếc ổ mèo. Alice để hai trang giấy trên đầu gối và dò tìm chín lỗi của mình. Không ai động đến hộp cúc.
+![Hình 2. Bức hình con mèo có 8 hàng, mỗi hàng 8 chấm, là một bộ 64 con số.](figs/02-vi.svg)
 
-"Giáo sư ơi," mãi sau Oliver mới hỏi, "có thể tồn tại một thế giới có bốn chiều không ạ? Không chỉ trái phải, trước sau, trên dưới. Thêm một chiều nữa ấy."
+"Ở ngoài sông, bộ số nào cũng là một mũi tên," Alice nói. "Mũi tên là cách đầu tiên giúp ta hình dung một vector. Hình vẽ dừng ở đâu thì bộ số đi tiếp từ đó."
 
-"Dùng toán học thì xây được một thế giới như thế," giáo sư nói.
+## Những tờ giấy đi chợ
 
-"Ở đấy người ta có thể đi *vòng* qua một con sông ạ? Cả một bức tường không có chỗ kết thúc nữa?"
+Bộ số có thể có rất nhiều thành phần, nhưng có tính toán được như với mũi tên không? Giáo sư còn giữ giấy đi chợ của ba ngày. Mỗi tờ là một vector trong $\mathbb R^4$, và thứ tự lúc nào cũng là táo, bánh mì, pho mát, sữa:
 
-"Mà không ướt giày."
+| | Táo (quả) | Bánh mì (ổ) | Pho mát (miếng) | Sữa (chai) | Số tiền |
+|---|---:|---:|---:|---:|---:|
+| Giá mỗi thứ | 0,50 | 2 | 4,50 | 1,25 | |
+| Thứ Hai | 4 | 1 | 2 | 3 | 16,75 |
+| Thứ Ba | 6 | 0 | 1 | 2 | 10,00 |
+| Thứ Tư | 3 | 2 | 2 | 5 | 20,75 |
+| Cả ba ngày | 13 | 3 | 5 | 10 | 47,50 |
 
-"Thế năm chiều thì sao ạ?"
+Muốn cộng hai bộ số, ta cộng từng chỗ một. Muốn nhân với một số, ta nhân từng thành phần. Vẫn là quy tắc của mũi tên có hai thành phần. **Tích vô hướng** cũng giữ nguyên: nhân các thành phần cùng chỗ rồi cộng tất cả lại. Lấy bảng giá nhân với tờ giấy ngày thứ Hai, ta được
 
-"Năm cũng được."
+$$0{,}50\cdot4+2\cdot1+4{,}50\cdot2+1{,}25\cdot3=16{,}75$$
 
-"Một trăm chiều?"
+Đó là tiền chợ ngày thứ Hai. Vậy tích vô hướng không chỉ dùng cho góc vuông. Mỗi thành phần của bộ này cho biết thành phần cùng chỗ của bộ kia được coi trọng đến mức nào.
 
-"Chẳng ai ngăn cản chúng ta cả."
+Tiền của ba ngày cộng lại là $16{,}75+10+20{,}75=47{,}50$. Cộng ba tờ giấy trước rồi mới tính tiền, ta cũng được 47,50. Đây không phải chuyện tình cờ. Ở mỗi chỗ là giá nhân với tổng của ba con số, và ở đó ta khai triển dấu ngoặc như xưa nay vẫn làm. Cũng theo cách ấy, mọi quy tắc cũ về phép cộng, phép nhân với một số và tích vô hướng đều theo ta sang $\mathbb R^n$. Chứng minh của chúng xét lần lượt từng thành phần và chỉ dùng quy tắc tính với các con số. Không chỗ nào hỏi có tất cả bao nhiêu thành phần.
 
-Oliver nhắm mắt lại và đi tìm một hướng không phải trái, không phải phải, không trước, không sau, không lên cũng không xuống. Cậu cố hết sức. Lúc mở mắt ra, cậu thấy mình đang nằm trên tấm thảm.
+![Hình 3. Cộng ba bộ số, theo từng chỗ một.](figs/03-vi.svg)
 
-"Cháu tìm nó ở trong căn phòng này," giáo sư nói. Ông lấy trong túi ra một quả táo và đặt lên bàn. "Alice, cháu kể cho ông nghe về quả táo này nhé. Nhưng chỉ được dùng con số thôi."
+## Độ dài và góc khi không có hình vẽ
 
-Alice mừng vì được nhìn sang thứ khác. Cô nhấc nhấc quả táo trong tay rồi áp thước vào nó. Cô cắn một miếng. "Một trăm năm mươi gam," cô nói. "Bảy xăng-ti-mét. Đường thì chắc mười hai gam. Độ chua ba trên mười, còn độ đỏ tám mươi trên một trăm." Cô ghi lại đúng như cách cô vẫn ghi mọi thứ từ hôm thứ Hai, có dấu ngoặc hẳn hoi.
+Trong mặt phẳng, độ dài của mũi tên tính theo định lý Pythagoras. Trong căn phòng, ta dùng Pythagoras hai lần: lần đầu cho đường chéo của sàn nhà, lần sau cho đường chéo ấy và chiều cao. Với bốn con số, không ai vẽ được tam giác tiếp theo. Vì thế người ta giữ nguyên quy tắc và gọi kết quả là **độ dài**:
 
-$$(150;\;7;\;12;\;3;\;80)$$
+$$\|\mathbf x\|=\sqrt{x_1^2+x_2^2+\dots+x_n^2}$$
 
-"Hôm thứ Hai, hai con số là đủ cho đường đến cánh cổng," giáo sư nói. "Hôm thứ Năm thì ba, cho một con đường trên trời."
+Mũi tên $(1;1;1;1)$ có độ dài $\sqrt4=2$. Khoảng cách giữa hai bộ số là độ dài của hiệu hai bộ ấy.
 
-"Cái này có năm," Oliver nói từ dưới thảm. "Nhưng quả táo làm gì có năm chiều! Nó có ba chiều thôi, như anh."
+**Góc** thì lấy từ tích vô hướng, như trong mặt phẳng:
 
-"*Quả táo* có ba chiều," Alice nói chậm rãi. "*Danh sách* có năm."
+$$\cos\theta=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$$
 
-![Hình 1. Một con số là một chỗ trên đường thẳng. Hai con số là một chỗ trên bản đồ, ba con số là một chỗ trong căn phòng. Sau đó thì hết vẽ được, nhưng danh sách vẫn cứ dài ra.](figs/1-dims.svg)
+Cả hai bộ số đều phải khác $\mathbf 0$, vì không chia cho 0 được. Còn một điều nữa phải cẩn thận. Côsin không bao giờ lớn hơn 1 hay nhỏ hơn −1, mà chưa có gì bảo đảm rằng phân số của ta cũng thế khi bộ số có bốn hay một trăm thành phần. Điều bảo đảm chính là bất đẳng thức Cauchy-Schwarz, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$.
 
-Từ đó mọi chuyện đi rất nhanh. Thời tiết của một buổi sáng là danh sách có bốn số, tính cả gió. Một bức ảnh có một trăm hàng, mỗi hàng một trăm chấm, là danh sách có mười nghìn số. Còn với một cuốn sách, người ta có thể đếm xem mỗi từ xuất hiện mấy lần, và được một danh sách rất dài, trong đó chữ "và" to đùng.
+Hãy xem thử với ngày thứ Hai, $\mathbf x=(4;1;2;3)$, và ngày thứ Tư, $\mathbf y=(3;2;2;5)$. Bình phương hai độ dài là 30 và 42, còn tích vô hướng là 33. Như với sợi dây và cái bóng, ta bớt khỏi $\mathbf x$ cái bóng của $\mathbf x$ trên $\mathbf y$. Bóng ấy là $t\,\mathbf y$ với $t=\frac{33}{42}$, phần còn lại là $\mathbf x-t\,\mathbf y$. Nhân vô hướng phần còn lại với chính phần ấy rồi khai triển:
 
-Rồi Alice ngừng bặt. Cô nhìn hai trang giấy trên đầu gối.
+$$30-2t\cdot33+t^2\cdot42=30-2\cdot\frac{33^2}{42}+\frac{33^2}{42}=30-\frac{33^2}{42}\approx4{,}07$$
 
-"Anh Oliver," cô nói. "Không phải một trăm tia chớp đâu."
+Đây là bình phương của một độ dài. Tổng các bình phương không bao giờ âm, nên $\frac{33^2}{42}$ không thể lớn hơn 30, và $33^2$ không thể lớn hơn $30\cdot42$. Quả thật, $1089$ nhỏ hơn $1260$.
 
-"Em đếm rồi mà. Cô Clara cũng đếm rồi."
+Viết bằng chữ thì vẫn là dòng tính ấy. Với $\mathbf y\neq\mathbf 0$, ta lấy $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$ và được
 
-"Là *một* thôi. Một mũi tên, có một trăm con số. Nó là *một* thứ." Cô giơ hai trang giấy lên, mỗi tay một trang. "Và em có hai mũi tên như thế."
+$$0\le\|\mathbf x\|^2-2t\,(\mathbf x\cdot\mathbf y)+t^2\|\mathbf y\|^2=\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$$
 
-## Ba
+Vậy $(\mathbf x\cdot\mathbf y)^2$ không bao giờ lớn hơn $\|\mathbf x\|^2\|\mathbf y\|^2$, và lấy căn hai vế thì được bất đẳng thức. Nếu $\mathbf y=\mathbf 0$ thì hai vế đều bằng 0. Không bước nào cần biết bộ số có bao nhiêu thành phần, nên bất đẳng thức đúng trong mọi $\mathbb R^n$.
 
-Oliver ngồi bật dậy. Nếu là mũi tên thì mũi tên làm được gì, chúng cũng làm được nấy.
+Bây giờ có thể nói đến góc giữa ngày thứ Hai và ngày thứ Tư. Côsin là $33/\sqrt{30\cdot42}\approx0{,}93$, và góc khoảng 22°. Góc nhỏ cho biết hai ngày ấy mua các thứ theo tỉ lệ gần giống nhau, dù một giỏ có thể đầy hơn. Hai giỏ $(4;0;2;0)$ và $(0;1;0;3)$ thì chẳng có món nào chung. Tích vô hướng của chúng bằng 0, và hai bộ số ấy vuông góc.
 
-"Vậy thì đo được từ cái này đến cái kia bao xa," cậu nói. "Như giữa hai chiếc thuyền ấy. Lấy cái này trừ cái kia, bình phương hết lên, cộng lại, rồi lấy căn."
+Nếu hai bộ số không cùng phương thì mọi tổ hợp của chúng làm thành một mặt phẳng, như với hai ngọn đèn, và tổng của chúng là một trong những tổ hợp ấy. Trong mặt phẳng này, ta đo đạc như trên giấy. Vì vậy, dù bộ số có bao nhiêu thành phần, ta vẫn vẽ được hai mũi tên và góc giữa chúng:
 
-"Một trăm lần á?"
+![Hình 4. Ngày thứ Hai và ngày thứ Tư, vẽ trong mặt phẳng chứa cả hai.](figs/04-vi.svg)
 
-"Chín mươi mốt lần là số không. Chính em bảo thế mà! Ở đấy hai bên giống nhau. Còn ở chín chỗ kia thì là một, hoặc trừ một, đằng nào bình phương lên cũng là một." Cậu chẳng cần đến bút chì. "Chín. Căn của chín là ba. Alice, hai trang cách nhau có *ba* thôi."
+Nhưng đừng tin hình vẽ trong mọi chuyện. Trong hình vuông, đường chéo tạo với cạnh một góc 45°. Trong $\mathbb R^4$, đường chéo $(1;1;1;1)$ có độ dài 2. Tích vô hướng của đường chéo với cạnh $(1;0;0;0)$ là 1, nên côsin bằng $\tfrac12$ và góc bằng 60°. Trong $\mathbb R^{100}$, đường chéo có độ dài 10, côsin bằng $\tfrac1{10}$ và góc khoảng 84°. Ở đó bình phương của đường chéo là 100, mà mỗi cạnh trong một trăm cạnh chỉ góp vào có 1. Vì thế một cạnh riêng lẻ gần như chẳng dính dáng gì đến đường chéo, và góc giữa hai bên gần bằng góc vuông.
 
-"Thế là nhiều hay ít?"
+![Hình 5. Đường chéo và một cạnh khi có 2, 3, 4 và 100 chiều. Con số ở đầu mũi tên là độ dài đường chéo khi cạnh bằng 1. Đường chéo cuối cùng chỉ vẽ một đoạn.](figs/05-vi.svg)
 
-Cậu cũng không biết. Thế là họ đo xem riêng trang thứ nhất dài bao nhiêu. Trên đó có năm mươi số một, và căn của năm mươi thì hơn bảy một tí.
+## Thế nào là gần?
 
-Nãy giờ giáo sư cứ tung một đồng xu vào chiếc mũ của ông. Mỗi lần tung, ông ghi một số một hoặc một số không, và bây giờ ông đẩy tờ giấy sang bên kia bàn. "Đây là trang thứ ba," ông nói. "Chẳng ai gửi nó cả."
+Bây giờ Oliver muốn biết trong bát, quả nào giống quả táo của cậu nhất. Alice tả thêm hai quả nữa rồi tính khoảng cách:
 
-Alice dò, mỗi trang một ngón tay. "Năm mươi hai chỗ," cô nói. "Nó khác những *năm mươi hai chỗ*. Thế là hơn bảy!"
+| | Bộ số | Khoảng cách đến quả táo | Khi khối lượng tính bằng kg |
+|---|---|---:|---:|
+| Quả táo | $(150;7;12;3;80)$ | 0 | 0 |
+| Quả táo khác | $(220;8;12;3;75)$ | 70 | 5 |
+| Quả chanh vàng | $(150;6;3;9;20)$ | 61 | 61 |
 
-"Nếu hôm thứ Năm cháu chỉ chép bậy," Alice nói, "thì trang của cháu phải nằm tít đằng kia, cùng với đồng xu." Cô đặt hai trang của mình chồng lên nhau. "Hai trang này là một nhà. Gần như cùng một thứ, hai lần."
+Tính bằng gam thì quả chanh gần quả táo hơn cả quả táo kia. Oliver cắn thử quả chanh cho chắc, rồi im lặng một lúc lâu. Phép tính không sai. Nhưng trong đó, nặng hơn 70 gam bị tính ngang với đỏ hơn 70 bậc. Đổi sang kilôgam, chừng ấy chỉ còn là 0,07, và khi đó quả táo kia mới là quả gần nhất.
 
-"Nhưng là thứ *gì* mới được chứ?" Oliver nói, và cậu dốc ngược hộp cúc.
+![Hình 6. Vẫn ba quả ấy, với hai đơn vị khối lượng.](figs/06-vi.svg)
 
-## Xếp hàng
+Khoảng cách giữa hai bộ số phụ thuộc vào đơn vị đo. Trước khi so sánh, ta phải quyết định mỗi thành phần được coi trọng đến mức nào. Làm xong việc ấy thì khoảng cách rất có ích. Máy tính tìm những bức ảnh, bài hát, văn bản giống nhau theo cách này: mỗi thứ là một bộ rất nhiều con số, và máy tìm những bộ số có khoảng cách nhỏ hoặc góc nhỏ.
 
-Đen là dài, trắng là ngắn. Cái bàn dài như con thuyền và đứng vững như tảng đá. Alice đọc trang của đêm thứ Tư, còn Oliver xếp. Cậu xếp mỗi hàng hai mươi chiếc, vì bàn còn rộng chán. Đến chỗ cuối cùng thì hết cúc trắng.
+## Mọi giỏ có giá 10
 
-![Hình 2. Tin nhắn đêm thứ Tư, mỗi hàng hai mươi chiếc. Chỗ cuối cùng cũng là ngắn, và nó đành bỏ trống.](figs/2-twenty.svg)
+Những giỏ nào có giá đúng bằng 10? Ta tìm các bộ số $\mathbf x$ trong $\mathbb R^4$ thỏa
 
-"Một bữa dã ngoại," Oliver nói khi đã xếp xong. "Có kiến."
-
-Bạn có thấy gì hơn cậu không? Cúc xếp đúng cả, đúng từng chiếc một, thế mà vẫn có gì đó sai. Sai ở đâu thì đã có người nói với bạn rồi, ngay trang đầu của chương này, từ trước khi truyện thứ nhất bắt đầu. Bạn có muốn lật lại xem trước khi đọc tiếp không?
-
-"Hôm qua nó vừa mới bắt đầu giống một cái gì đó," Alice nói. "Mới có hai mươi ba chiếc thôi."
-
-"Hôm qua là *em* xếp. Em xếp mỗi hàng mấy chiếc?"
-
-"Mười. Đếm thì ai chẳng đếm từng mười." Nói đến đó thì cô cứ há miệng ra.
-
-"*Xếp mười hàng một cho quen!*" Oliver nói.
-
-Họ gạt bữa dã ngoại vào một đống và làm lại từ đầu. Lần này Alice xếp còn Oliver đọc, mỗi lần mười số. Sau hàng thứ hai, cậu bảo đó là hai cái tháp. Sau hàng thứ ba, đó là vương miện. Sau hàng thứ tư, vương miện có hai cái lỗ nằm cạnh nhau, và Oliver bắt đầu đọc nhanh hơn. Đến chỗ cuối cùng, giáo sư lục túi áo gi-lê và đưa cho họ một viên kẹo bạc hà.
-
-Rồi họ lùi lại một bước.
-
-![Hình 3. Vẫn một trăm chiếc cúc ấy, mỗi hàng mười chiếc, với một viên kẹo bạc hà thay cho chiếc cúc bị mất.](figs/3-cat.svg)
-
-Nó ngồi đó và nhìn họ.
-
-"Euclid," Alice thì thầm.
-
-"*Trăm điều nho nhỏ*," Oliver nói, "*gọi tên một điều*."
-
-## Chín lỗi
-
-"Bây giờ đến các lỗi của em," Oliver nói. "Em đọc trang thứ Năm đi. Chỗ nào khác thì anh mới đổi."
-
-Chỗ đầu tiên nằm ngay giữa mặt. Một chiếc cúc trắng phải đi, một chiếc cúc đen vào thay. "Thế là em chọc mù mắt nó rồi," Alice rầu rĩ nói. Bù lại, bây giờ thừa ra một chiếc cúc trắng, nên không cần đến viên kẹo bạc hà nữa. Giáo sư ăn nó ngay lập tức.
-
-Hàng tiếp theo có hai chỗ. Ở mép phải, một chiếc cúc đen phải đi, còn ở mép trái, một chiếc cúc đen phải đến. Hàng dưới nữa cũng thế, hàng dưới nữa cũng thế, và hàng dưới nữa vẫn thế.
-
-"Mất luôn cả đuôi," Alice nói. "Em làm *hỏng* nó rồi."
-
-Oliver vừa đặt xong chiếc cúc cuối cùng, và cậu chưa nhấc ngón tay lên.
-
-"Cái đuôi," cậu nói. "Alice, nó sang bên kia rồi! Em có chép sai chỗ nào đâu. Nó *ngoe nguẩy* đấy!"
-
-![Hình 4. Thứ Tư và thứ Năm. Chín chỗ khác nhau được khoanh tròn. Tám chỗ là cái đuôi.](figs/4-nights.svg)
-
-"Thế mới có tám," Alice nói. "Còn con mắt?"
-
-Họ nhìn con mèo, và con mèo nhìn họ, bằng một con mắt.
-
-"Nó nháy mắt," Oliver nói.
-
-Căn phòng im đi một lúc. Đã có ai đó ngồi trong khu vườn ấy suốt hai buổi tối, ngắm một con mèo đen, rồi kể nó cho màn đêm nghe, từng chiếc cúc một.
-
-"Vậy là nó vẫn khỏe," Oliver nói. "Tốt quá." Giọng cậu nghe là lạ. "Tốt quá rồi. Đến ngày cuối cùng của mùa hè là anh được sang thăm nó." Cậu quay phắt đi khỏi cái bàn, để không ai nhìn thấy mặt mình. Và thế là, lần đầu tiên trong ngày, cậu nhìn vào góc nhà cạnh lò sưởi.
-
-Cái ổ nhìn lại cậu.
-
-Rồi nó ngáp. Một cái ngáp rất dài, có đủ tất cả các răng. Một con mèo đen đứng dậy trong bóng tối của cái ổ, duỗi hai chân trước, duỗi hai chân sau, rồi bước ra tấm thảm. Một vật trắng trắng từ bộ lông của nó rơi xuống và lăn trên sàn một lúc. Đó là một chiếc cúc áo.
-
-![Hình 5. Thứ Bảy, khoảng năm giờ chiều. Chẳng có ai chèo thuyền cả.](figs/5-hearth.svg)
-
-Không ai nói tiếng nào. Alice quỳ xuống, đặt tay lên lưng con mèo. Mưa vẫn chảy ròng ròng trên cửa kính, dòng sông gầm lên sau những ngôi nhà, và trên sông không có lấy một chiếc thuyền.
-
-"Nó *khô*," cô nói.
-
-Nó khô như bánh quy. Trên lưng nó dính một cánh hoa diên vĩ, xanh như mực.
-
-"Nó nằm trong đó từ bao giờ?" Oliver hỏi. Không ai biết. Có ai nhìn đâu mà biết. Tất cả quay sang giáo sư, còn giáo sư thì nhìn cánh cửa, cửa đang đóng, rồi nhìn cửa sổ, cửa sổ cũng đang đóng.
-
-"Hừm," ông nói.
-
-Euclid ngồi xuống trước lò sưởi và ngước nhìn lên bệ. Nó đang nghĩ đến con cá.
+$$0{,}50\,x_1+2\,x_2+4{,}50\,x_3+1{,}25\,x_4=10$$
+
+Giỏ ngày thứ Ba là một giỏ như thế, năm ổ bánh mì cũng vậy. Trong $\mathbb R^2$, một phương trình kiểu này cho một đường thẳng, trong $\mathbb R^3$ cho một mặt phẳng. Trong $\mathbb R^n$, tập hợp ấy gọi là **siêu phẳng**. Bảng giá là vector pháp tuyến của siêu phẳng. Thật vậy, nếu hai giỏ có cùng giá thì hiệu của chúng có giá bằng 0, nên hiệu ấy vuông góc với bảng giá. Siêu phẳng còn chứa cả những bộ có số âm. Chúng vẫn thỏa phương trình, chỉ là không ai xách được giỏ như thế về nhà.
+
+## Phép nhân ở lại nhà
+
+Có một thứ không đi theo được. Tích có hướng lấy hai mũi tên không cùng phương trong $\mathbb R^3$ và cho một mũi tên vuông góc với cả hai. Trong $\mathbb R^3$, mọi mũi tên vuông góc với cả hai đều nằm trên một đường thẳng. Diện tích tấm thảm và bàn tay phải chọn ra một mũi tên trên đó. Trong $\mathbb R^4$, cả $(0;0;1;0)$ lẫn $(0;0;0;1)$ đều vuông góc với $(1;0;0;0)$ và với $(0;1;0;0)$, mọi tổ hợp của chúng cũng thế. Những mũi tên ấy làm thành cả một mặt phẳng, và chẳng có gì cho biết nên chọn mũi tên nào làm tích.
+
+## Con đường đã đi
+
+![Hình 7. Từ một bộ số đến siêu phẳng.](figs/07-vi.svg)
+
+Con mèo đã chui về phía sau ghế sô pha. Alice viết lên mặt sau tờ giấy có một trăm con số:
+
+::: {.verse}
+**Những gì đi theo**
+
+| Bộ số như đoàn tàu,
+| Trăm toa chạy trong đêm.
+| Toa nào cộng toa nấy,
+| Có nối dài cũng êm.
+|
+| Bình phương rồi cộng hết,
+| Lấy căn, được độ dài.
+| Góc nhờ tích vô hướng,
+| Trăm chiều vẫn không sai.
+|
+| Riêng tích có hướng ấy
+| Ở lại với ba chiều.
+| Bốn chiều thì rộng quá,
+| Mũi vuông góc thật nhiều.
+|
+| Gam hay là kilô,
+| Hỏi trước rồi hãy so.
+| Chanh gần hay chanh xa
+| Là tùy theo cách đo.
+:::
+
+Giáo sư Abel bắt tay sinh vật ấy một lần nữa, tay nó vẫn còn dính chút nước chanh. Rồi ông hẹn hai bạn nhỏ sáng mai lên gác xép. Ở đó có ba ngọn đèn, một con kiến và một cây đèn pin, và mọi điều đã học về mũi tên đều có thể tự tay làm thử. Liệu tất cả có đúng không?
 
 ## Bí mật toán học
 
-Một **vector** có $n$ thành phần là một danh sách gồm $n$ con số theo một thứ tự đã định. Tất cả những danh sách như thế gộp lại được gọi là $\mathbb{R}^n$. Tấm bản đồ là $\mathbb{R}^2$, căn phòng là $\mathbb{R}^3$, quả táo của Alice sống trong $\mathbb{R}^5$, còn mỗi trang giấy của cô là đúng một điểm trong $\mathbb{R}^{100}$. Chẳng cần đến một trăm hướng làm gì. Một trăm chỗ trên trang giấy là đủ.
+> **Không gian** $\mathbb R^n$ là tập hợp mọi bộ $\mathbf x=(x_1;\dots;x_n)$ gồm $n$ số thực. **Số chiều** của $\mathbb R^n$ là $n$.
+>
+> **Tổng, tích với một số và tích vô hướng:** $\mathbf x+\mathbf y=(x_1+y_1;\dots;x_n+y_n)$, $c\,\mathbf x=(cx_1;\dots;cx_n)$ và $\mathbf x\cdot\mathbf y=x_1y_1+\dots+x_ny_n$. Chúng có cùng các quy tắc như trong mặt phẳng.
+>
+> **Độ dài, khoảng cách và góc:** $\|\mathbf x\|=\sqrt{\mathbf x\cdot\mathbf x}$, khoảng cách là $\|\mathbf x-\mathbf y\|$, và $\cos\theta=\dfrac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$ khi $\mathbf x\neq\mathbf 0$ và $\mathbf y\neq\mathbf 0$. Định nghĩa góc như vậy được là nhờ **bất đẳng thức Cauchy-Schwarz** $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$.
+>
+> **Siêu phẳng:** mọi $\mathbf x$ trong $\mathbb R^n$ thỏa $\mathbf n\cdot\mathbf x=d$, trong đó vector pháp tuyến $\mathbf n$ khác $\mathbf 0$.
+>
+> **Tích có hướng** của hai vector, như ta đã biết, chỉ có trong $\mathbb R^3$.
 
-Mọi thứ chúng ta đã làm với mũi tên trong chương này, làm từng chỗ một, đều cứ thế mà làm tiếp:
+Chữ $n$ chỉ một số nguyên bất kỳ từ 1 trở lên. Dấu ba chấm nghĩa là "cứ thế cho đến thành phần cuối cùng". Chữ $n$ mảnh là một con số, còn chữ $\mathbf n$ đậm là một vector, vector pháp tuyến.
 
-$$\mathbf{a}+\mathbf{b}=(a_1+b_1;\ldots;a_n+b_n)$$
+## Sổ tay của Alice
 
-$$\mathbf{a}\cdot\mathbf{b}=a_1b_1+a_2b_2+\cdots+a_nb_n$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $\mathbb R^n$ | Đoàn tàu có n toa | Tả quả táo, bức ảnh hay một con người bằng một vector |
+| Số chiều | Bộ số có bao nhiêu con số | Biết rằng đó không phải một chỗ trong phòng |
+| Tích vô hướng | Bảng giá và tờ giấy đi chợ | Tính tiền, hoặc coi trọng mỗi thành phần một mức khác nhau |
+| Độ dài và góc | Pythagoras với nhiều bình phương hơn | So sánh hai bộ số |
+| Đơn vị đo | Quả chanh tính bằng gam và bằng kilôgam | Quyết định trước mỗi thành phần được coi trọng đến mức nào |
+| Siêu phẳng | Mọi giỏ có giá 10 | Nhìn một phương trình như một tập hợp có vector pháp tuyến |
 
-Độ dài là $\lVert\mathbf{a}\rVert=\sqrt{\mathbf{a}\cdot\mathbf{a}}$, và khoảng cách giữa hai danh sách là độ dài của hiệu, $\lVert\mathbf{a}-\mathbf{b}\rVert$. Trong mặt phẳng, chúng ta nhìn thấy góc trước rồi mới tìm ra công thức. Trong $\mathbb{R}^{100}$ thì chẳng có gì để nhìn, nên chính công thức phải nói góc là gì:
+## Thử nghĩ xem
 
-$$\cos\theta=\frac{\mathbf{a}\cdot\mathbf{b}}{\lVert\mathbf{a}\rVert\,\lVert\mathbf{b}\rVert}$$
+1. Một trạm khí tượng cứ mỗi giờ lại ghi nhiệt độ, sức gió, lượng mưa và áp suất không khí. Bộ số của cả một ngày nằm trong $\mathbb R^n$ nào?
+2. Hai tờ giấy đi chợ tạo với nhau góc 0°. Chúng giống nhau ở điểm nào, và có thể khác nhau ở điểm nào?
+3. Khoảng cách từ $(1;2;3;4)$ đến $(1;2;3;9)$ là bao nhiêu? Vì sao nhìn là biết, chẳng cần lấy căn?
 
-Làm thế được là nhờ bất đẳng thức Cauchy-Schwarz ở truyện 1.4, vốn đúng với danh sách dài bao nhiêu cũng được. Phân số kia không bao giờ ra khỏi khoảng từ $-1$ đến $1$.
-
-| | Thứ Tư $\mathbf{w}$ và thứ Năm $\mathbf{t}$ |
-|---|---|
-| Độ dài | $\sqrt{50}\approx7{,}07$ và $\sqrt{51}\approx7{,}14$ |
-| Khoảng cách | $\sqrt{9}=3$ |
-| Tích vô hướng | 46, là số chỗ đen trong cả hai đêm |
-| Góc | $\cos\theta\approx0{,}911$, tức là khoảng 24,4 độ |
-
-![Hình 6. Không ai vẽ nổi một trăm chiều. Nhưng hai mũi tên thì bao giờ cũng nằm trong một mặt phẳng, nên tam giác này là đúng. Các cạnh của nó dài 7,07, 7,14 và 3.](figs/6-triangle.svg)
-
-Có một thứ không đi theo được. Tích có hướng của chiếc đinh vít gỗ chỉ sống trong $\mathbb{R}^3$. Trong $\mathbb{R}^4$ có quá nhiều hướng vuông góc với hai mũi tên, và không ngón tay cái nào chọn nổi.
-
-::: {.play #button-table}
-![Hai danh sách, mỗi danh sách một trăm chiếc cúc](figs/play-still.svg)
-
-**Bàn cúc áo.** Hãy đổi độ dài của các hàng cho đến khi có ai đó nhìn bạn. Rồi đổi thứ Tư thành thứ Năm, mỗi lần một chiếc cúc, và để ý khoảng cách. Cuối cùng, cái bàn là của bạn. Trên giấy, bạn lấy giấy kẻ ô, đánh dấu mười nhân mười ô, và tô đen một ô cho mỗi tia chớp dài. Tin nhắn đêm thứ Tư nằm ở Hình 2, bạn đọc lần lượt từng hàng.
+::: {.answers}
+**Lời giải.** 1. Mỗi giờ có 4 con số, một ngày có 24 giờ, tất cả là 96 con số. Bộ số nằm trong $\mathbb R^{96}$, nếu thứ tự đã cố định. 2. Tờ này là bội dương của tờ kia. Tỉ lệ các món giống nhau, nhưng một giỏ có thể đầy hơn, chẳng hạn gấp đôi. 3. Khoảng cách là 5. Hai bộ số chỉ khác nhau ở chỗ cuối, và căn của $5^2$ là 5.
 :::
 
-## Thử tại nhà: con mèo qua điện thoại
+## Ghi chú lịch sử
 
-Bạn cần hai người, hai cây bút chì và giấy kẻ ô. Mỗi người khoanh một khung mười nhân mười ô. Người thứ nhất tô đen vài ô thành một bức tranh và không cho ai xem. Rồi người ấy đọc bức tranh lên, chỉ bằng "một" và "không", lần lượt từng hàng, bắt đầu từ góc trên bên trái. Người thứ hai chép các con số thành một hàng dài rồi đi tìm bức tranh.
+**Em bé có $30\,976$ con số.** Năm 1957, Russell Kirsch cùng các đồng nghiệp ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ đưa một bức ảnh vào máy tính. Trong ảnh là Walden, con trai của Kirsch, mới ba tháng tuổi. Một cỗ máy có trống quay đọc bức ảnh theo từng chấm. Mỗi cạnh có 176 chấm, tất cả là $176\cdot176=30\,976$. Với máy tính, bức ảnh là một bộ số, và thế là em bé trở thành một vector trong không gian $30\,976$ chiều.
 
-Sau đó đổi năm ô và đọc lại. Bây giờ khoảng cách là bao nhiêu? Và người kia có nói được chuyện gì vừa xảy ra trong tranh, trước khi có ai vẽ ra không?
+*Nguồn: National Institute of Standards and Technology, Fiftieth Anniversary of First Digital Image Marked, 2007.*
 
-## Câu đố
+**Bộ số gửi cho người ở rất xa.** Ngày 16 tháng 11 năm 1974, kính thiên văn vô tuyến ở Arecibo gửi một thông điệp về phía một cụm sao cách ta khoảng $25\,000$ năm ánh sáng. Đó là một bộ số có 1679 thành phần, mỗi thành phần là 0 hoặc 1. Ai nhận được cũng chỉ biết thứ tự của chúng. Nhưng $1679=23\cdot73$, và cả hai đều là số nguyên tố. Vì vậy không có mấy cách xếp bộ số thành hình chữ nhật, và khi xếp mỗi hàng 23 số thì hiện ra một bức hình, trong đó có một con người nhỏ xíu. Thế là bức hình được gửi đi dưới dạng một bộ số, và ai tìm ra con số 23 thì ghép lại được bức hình.
 
-1. Mũi tên $(1;-1;1;-1;2)$ dài bao nhiêu? Còn $(1;2;-1;0)$ có vuông góc với $(2;0;2;7)$ không?
-2. Ở cửa hàng ông Edmund, một quả táo giá 0,50, một ổ bánh mì 2,00, một miếng pho mát 4,50 và một chai sữa 1,25. Hôm thứ Hai ông bán được $(4;1;2;3)$, theo đúng thứ tự ấy. Trong ngăn kéo có bao nhiêu tiền?
-3. Trong hình vuông cạnh 1, đường đi từ một góc đến góc đối diện là $(1;1)$. Trong hình lập phương, đó là $(1;1;1)$. Trong bốn chiều đường ấy dài bao nhiêu, và trong một trăm chiều? Trong một trăm chiều, nó tạo với một cạnh góc bao nhiêu độ?
-
-::: answers
-**1.** Cộng các bình phương được $1+1+1+1+4=8$, nên độ dài là $\sqrt{8}\approx2{,}83$. Tích vô hướng là $2+0-2+0=0$, vậy hai mũi tên trực giao. **2.** Đây là một tích vô hướng, giá nhân với số lượng: $2+2+9+3{,}75=16{,}75$. Hai danh sách trong $\mathbb{R}^4$ cho ra một con số. **3.** Trong bốn chiều là $\sqrt{4}=2$, còn trong một trăm chiều là $\sqrt{100}=10$. Côsin của góc với một cạnh là $1/10$, tức là khoảng 84,3 độ. Trong hình vuông, góc ấy là 45 độ. Không ai hình dung nổi chuyện này, nhưng ai cũng tính ra được.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Khoảng cách giữa hai bức tranh không phải lúc nào cũng giống điều con mắt nói. Bạn thử đẩy cả con mèo sang trái một chiếc cúc. Ai nhìn cũng thấy vẫn con mèo ấy, thế mà trang giấy khác đi ở 38 chỗ, và khoảng cách là hơn 6. Chương trình nào muốn nhận ra một con mèo thì cần những danh sách tốt hơn thế này. Danh sách của quả táo cũng có một cái bẫy. Nó trộn gam với xăng-ti-mét, và giả sử Alice ghi khối lượng bằng ki-lô-gam thì khoảng cách giữa hai quả táo sẽ thành một số khác. Trước khi đo bằng một danh sách như thế, người ta phải đưa các con số về cùng một thang. Còn có nơi nào thật sự có một căn phòng nhiều hơn ba chiều hay không thì chúng ta không biết. Giáo sư không nói là có. Ông nói là xây được.
-
-## Trên bến tàu
-
-Buổi tối, rốt cuộc họ vẫn ra bến tàu, cả bốn người dưới một chiếc ô. Cô Clara đã nhận lại chiếc cúc trắng và ngắm nghía nó cả hai mặt. Dòng sông chạy qua trong bóng tối, rất nhanh. Ngọn đèn trong vườn không sáng, và tối hôm sau nó cũng không sáng.
-
-"Vậy là bên ấy có người biết vẽ," Alice nói.
-
-"Và có ai đó biết đường sang," Oliver nói. "Mà không cần thuyền."
-
-Cả hai cùng nhìn Euclid, lúc này đang nằm trong áo khoác của giáo sư. Nó thơm mùi cá. Nó nhìn về phía khác, về phía quảng trường có những cửa hàng.
-
-::: verse
-| Trăm chiếc cúc tròn xếp rõ ràng,
-| chiếc đen chiếc trắng bước nghênh ngang.
-| Nhìn riêng từng chiếc: không gì cả.
-| Nhìn dọc nhìn ngang: kiến lạc đàng.
-| Xếp mười hàng một, lùi vài bước:
-| trăm chiếc thành mèo, ngó cửa hàng.
-:::
-
-Trước khi đi ngủ, Alice mở trang đầu tiên của cuốn sổ, nơi phía trên dòng sông vẫn còn một khoảng trống. Cô viết: *Không phải mọi vector đều là mũi tên. Mũi tên chỉ là cách đầu tiên chúng ta học để nhìn thấy vector.*
-
-Trời mưa suốt đêm, mà mưa thì làm gì cũng kỹ. Nó thử từng mái nhà trong làng, hết mái này đến mái khác. Đến cửa hàng ông Edmund, nó tìm thấy một cái lỗ.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Em bé làm bằng con số**
-
-Năm 1957, nhà tiên phong về máy tính người Mỹ Russell Kirsch hỏi: chuyện gì sẽ xảy ra nếu máy tính biết nhìn tranh ảnh? Cùng các đồng nghiệp, ông làm một máy quét có trống quay cho chiếc máy tính SEAC, và bức ảnh đầu tiên đi qua đó là ảnh cậu con trai Walden mới ba tháng tuổi. Kết quả là một bức ảnh rộng năm xăng-ti-mét, cao năm xăng-ti-mét. Mỗi cạnh có 176 chấm, vậy nó là một danh sách gồm 30.976 con số. Đó là bức ảnh số đầu tiên được làm ra trên máy tính.
-
-*Nguồn: National Institute of Standards and Technology, "Fiftieth Anniversary of First Digital Image Marked", 2007.*
-:::
-
-::: card
-**Có thật đấy · 1.679 tia chớp**
-
-Ngày 16 tháng 11 năm 1974, kính thiên văn vô tuyến Arecibo ở Puerto Rico gửi một tin nhắn đến một cụm sao. Tin nhắn dài 1.679 số không và số một, phát trong khoảng ba phút. Ai nhận được thì phải tự tìm xem mỗi hàng dài bao nhiêu. Chính con số ấy có thể giúp họ, vì $1{.}679=23\cdot73$, và cả hai số này đều là số nguyên tố. Xếp thành 73 hàng, mỗi hàng 23, người ta thấy một con người, Mặt Trời cùng các hành tinh, và chiếc kính thiên văn. Cụm sao ấy cách ta khoảng 25.000 năm ánh sáng, nên câu trả lời còn phải đợi một chút.
-
-*Nguồn: Bill Steele, Cornell Chronicle, ngày 12 tháng 11 năm 1999; Viện SETI, "Arecibo".*
-:::
-
-::: links
-**Truyện sau:** 2.1, *Hai cách nhìn cùng một bí mật*, nơi ba chiếc cân biết thở, và có ai đó ngồi trước một cánh cửa nhỏ.
-
-**Quay lại:** 1.1, *Con thuyền đi về đâu?*, nơi một mũi tên biến thành danh sách. Cả 1.4, *Người kéo xe vô ích*, nơi tích vô hướng đo xem hai danh sách hợp nhau đến đâu.
-
-**Bưu thiếp từ ga C5** (Phân tích dữ liệu): *"Alice thân mến, ở đây mỗi bông hoa là một danh sách bốn con số, và hoa cùng họ thì đứng gần nhau. Chúng tôi có một nghìn bông. Mùi hương thì rơi mất dọc đường. Edmund & Sons, chi nhánh Hoa ép khô."*
-
-**Bưu thiếp từ ga P5** (Lý thuyết thông tin): *"Oliver thân mến, đêm thứ hai, bạn của cháu gửi một trăm tia chớp để kể có chín điều. Ở chỗ chúng tôi, người ta tính tiền theo từng tia. Edmund & Sons, chi nhánh Điện báo ngắn."*
-
-**Trong Math3 Handbook:** A1, mục 1.7, với một tuần buôn bán trong `ex:shop-week`. Các quy tắc cho danh sách dài bao nhiêu cũng được nằm ở định nghĩa `def:dot-product`, định nghĩa `def:angle` và định lý `thm:cauchy-schwarz`.
-:::
+*Nguồn: Cornell Chronicle, ngày 12 tháng 11 năm 1999, về thông điệp Arecibo.*

@@ -1,254 +1,209 @@
 ---
-title: Mũi tên bước vào thế giới số ảo
+title: Con mèo ra cổng thì quay ngang
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Chiếc sà lan đã nổi, cánh buồm xuất phát đã nằm trên móc. Nhưng cái tời thứ hai chỉ có một con đường, và Oliver đã thua cược. Cái chốt của cánh buồm xuất phát nằm trong túi Alice. "Có cỗ máy nào chẳng có con đường nào không ạ?" cậu hỏi lúc rạng đông. Giáo sư nhìn lên mái nhà mình, nơi chiếc chong chóng quay suốt từ thứ hai, mà trời thì lặng gió.
+Con mèo Euclid chui vào cổng tròn, mặt hướng về đĩa sữa, và chui ra, mặt hướng vào tường. Nó ngắm bức tường một lúc, làm như đấy đúng là thứ nó muốn ngắm. Rồi nó vòng ra trước cổng, chui lần nữa, và bây giờ nó quay lưng về đĩa sữa. Đến lần thứ tư thì sữa lại ở ngay trước mũi, và nó uống với vẻ của một kẻ chưa bao giờ tính sai.
+
+Mỗi cái cổng sau nhà ga đều mang một cái nhãn ghi một phương trình, và nghiệm của phương trình là những con số của cổng, tức là các trị riêng. Nhãn của cổng tròn ghi $\lambda^2+1=0$. Phương trình ấy đòi một số mà bình phương lên thì được $-1$. Cô bé Alice thử $1$, được $1$. Cô thử $-1$, cũng được $1$. Chẳng lẽ cái cổng không có con số nào? Mà nếu không có, sao Euclid cứ qua bốn lần là chắc chắn thấy lại đĩa sữa?
+
+![Hình 1. Euclid nhìn từ trên xuống, trước khi qua cổng và sau một, hai, ba, bốn lần. Sữa luôn ở phía bắc, tường luôn ở phía tây.](figs/01-vi.svg)
+
+::: {.verse}
+**Euclid qua cổng tròn**
+
+| Mèo ta bước vào cổng,
+| Mắt chỉ nhìn sữa thôi.
+| Sao ra ngoài lại trống,
+| Chỉ có bức tường vôi?
+|
+| Lần hai, sữa sau lưng.
+| Lần ba, gió đông lạnh.
+| Lần tư, mèo bỗng dừng:
+| Sữa ngay kia, sóng sánh.
+|
+| Mèo liếm sữa, thong dong
+| Như quan ăn cỗ vậy:
+| "Tại cổng quay lòng vòng,
+| Chứ tôi đi thẳng đấy!"
 :::
 
-Cơn bão đã tan năm ngày rồi, nhưng nó vẫn chưa ra khỏi nhà giáo sư Abel.
+## Không ai giữ được đường của mình
 
-Hai anh em ngủ đến ba giờ chiều, rồi cùng ông đi xem. Ngay dưới mái nhà, giữa ống khói và mấy cái giá để táo, có một căn phòng nhỏ mà hai đứa trẻ chưa từng biết. Ở đó có một cái bàn tròn, trên mặt vẽ biển, vẽ bờ, và ghi tên các ngọn gió. Trên bàn là một cái cúc bằng đồng. Hai thanh sắt giữ lấy cái cúc, một thanh lo đông tây, một thanh lo nam bắc, và cả hai chạy xuyên qua trần lên tận chiếc chong chóng.
+Cổng tròn quay mọi mũi tên sang trái một phần tư vòng. Bước về phía đông biến thành bước về phía bắc, bước về phía bắc biến thành bước về phía tây:
 
-"Đây là bàn gió của ông," giáo sư nói. "Gió đẩy cái cúc. Gió càng mạnh, cái cúc càng ra xa. Trên kia, mũi tên chỉ đúng về phía ấy. Rồi cứ mỗi phút, một bộ máy đồng hồ lại kéo cái cúc về phía giữa bàn, một nửa quãng đường, để cái bàn quên cơn gió cũ đi mà đón cơn gió mới."
+$$R=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad R\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}-y\\x\end{pmatrix}$$
 
-Trời không có gió. Cái cúc nằm gần sát mép bàn, ở phía đông. Bộ máy kêu tích một tiếng. Cái cúc sang phía bắc. Lại tích một tiếng nữa, và cái cúc sang phía tây.
+Muốn là vector riêng thì vào theo đường thẳng nào phải ra theo đúng đường thẳng ấy. Quay một phần tư vòng rồi, không mũi tên nào làm được thế. Phương trình cũng nói vậy, vì bình phương của một số không bao giờ âm. Oliver ghi vào danh sách trị riêng hai chữ "không có" rồi gấp sổ lại. Với những con số cậu dùng từ đầu đến giờ, cậu ghi đúng.
 
-Euclid ngồi cạnh bàn và dõi theo nó, như những con mèo khác dõi theo con chuột.
+Bây giờ hãy xét hai lần qua cổng liền nhau. Hai lần là nửa vòng, mà quay nửa vòng thì mũi tên $\mathbf v$ nào cũng thành $-\mathbf v$. Việc này thì có con số hẳn hoi, dùng chung cho mọi mũi tên, là $-1$. Vậy qua cổng hai lần chính là số $-1$. Nếu qua cổng một lần cũng là một con số, thì con số ấy nhân hai lần liền phải thành $-1$. Cái nhãn đòi đúng điều đó.
 
-![Hình 1. Nhà giáo sư chiều thứ sáu. Hai thanh sắt nối cái cúc đồng trên bàn gió với mũi tên trên mái nhà. Ngoài khơi, khách đang chờ.](figs/1-house.svg)
+## Một bước phía trên số $0$
 
-"Nó đi vòng tròn," Oliver nói.
+Một số như thế nằm ở đâu? Hãy vẽ trục số quen thuộc và đặt ngón tay lên số $1$. Nhân với $-1$ thì ngón tay sang đến số $-1$. Muốn sang đó, ngón tay có thể quay nửa vòng quanh số $0$, mà nửa vòng thì chia làm hai lượt được. Hết lượt đầu, ngón tay đã rời trục số và ở phía trên số $0$ một bước. Con số ở chỗ ấy tên là $i$.
 
-"Nó đi vòng tròn từ đêm chủ nhật. Đó là cơn gió cuối cùng của trận bão. Nó vào được mà không ra được."
+![Hình 2. Nhân với i là quay một phần tư vòng quanh số 0. Nhân hai lần thì từ 1 đến −1, nhân bốn lần thì về lại 1.](figs/02-vi.svg)
 
-Ngoài cầu thang vang lên tiếng của một người bé nhỏ có giọng nói rất to.
+Từ số $1$, quay một phần tư vòng thì tới $i$, thêm một phần tư vòng nữa thì tới $-1$, vậy $i^2=-1$. Ta chỉ thôi bắt các con số phải đứng cả trên một đường thẳng. Một **số phức** $a+bi$ là một điểm trên mặt phẳng, đi sang phải $a$ bước rồi đi lên $b$ bước. Cứ tính như thường, gặp $i^2$ ở đâu thì viết $-1$ vào đó. Chẳng hạn $i\cdot(3+2i)=3i+2i^2=-2+3i$. Điểm $(3;2)$ đã sang $(-2;3)$, đúng là một phần tư vòng.
 
-"Ba mươi cánh buồm!" bà Sorrel kêu, và bà đã đứng trong phòng. "Từ chín bến cảng! Họ đến đua thuyền, thế mà họ nằm ngoài cửa vịnh, nhất định không vào, chỉ vì *cái kia*!" Bà chỉ lên trần nhà. "Dọc cả bờ biển này, mũi tên quay tròn nghĩa là gió lốc, chớ vào. Họ ở xa quá, bà gọi không tới, mà chuyện ấy thì chẳng mấy khi bà phải nói ra. Từ giờ đến lúc mặt trời lặn, thủy triều còn đưa họ vào. Mặt trời lặn rồi, nó sẽ đưa họ về nhà."
+| Số lần qua cổng | Euclid nhìn về đâu | Tích các con số từ đầu |
+|---:|---|---:|
+| 0 | phía bắc, thấy sữa | $1$ |
+| 1 | phía tây, thấy tường | $i$ |
+| 2 | phía nam | $-1$ |
+| 3 | phía đông | $-i$ |
+| 4 | phía bắc, thấy sữa | $1$ |
 
-Còn hai mươi phút nữa là mặt trời lặn.
+Vậy là cái cổng có con số của nó. Thật ra phương trình có hai nghiệm, $i$ và $-i$, vì $(-i)^2$ cũng bằng $-1$.
 
-## Chẳng có gì để tìm
+## Hai mũi tên đổi chỗ cho nhau
 
-Hai thanh sắt đã nhảy chéo sang chỗ của nhau, rồi gỉ cứng ở đó. Bây giờ thanh đông đẩy cái cúc lên phía bắc, còn thanh bắc đẩy nó sang phía tây. Chưa ai kịp nhờ, Oliver đã viết ra.
+Thế còn vector riêng? Alice tìm một mũi tên $(x;y)$ sao cho $R(x;y)=i(x;y)$, tức là $-y=ix$ và $x=iy$. Cô chọn $x=1$ thì được $y=-i$. Thử lại thấy đúng:
 
-$$R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\qquad\begin{pmatrix}1\\0\end{pmatrix}\mapsto\begin{pmatrix}0\\1\end{pmatrix}\mapsto\begin{pmatrix}-1\\0\end{pmatrix}\mapsto\begin{pmatrix}0\\-1\end{pmatrix}\mapsto\begin{pmatrix}1\\0\end{pmatrix}$$
+$$R\begin{pmatrix}1\\-i\end{pmatrix}=\begin{pmatrix}i\\1\end{pmatrix}=i\begin{pmatrix}1\\-i\end{pmatrix}$$
 
-"Tìm cái gì không quay," cậu nói. "Cả tuần nay mình toàn nhờ câu ấy."
+Mũi tên có chữ $i$ bên trong là thứ gì? Lấy phấn vẽ lên sàn thì không được. Nhưng có thể tách ra thành hai mũi tên vẽ được bằng phấn, một mũi tên thường và một mũi tên đi kèm chữ $i$:
 
-"Nhưng cái gì cũng quay," Alice nói. "Một phần tư vòng tròn, mũi tên nào cũng thế. Chẳng cần tính cũng thấy." Tuy vậy cô vẫn tính.
+$$\begin{pmatrix}1\\-i\end{pmatrix}=\mathbf p+i\,\mathbf q,\qquad\mathbf p=\begin{pmatrix}1\\0\end{pmatrix},\quad\mathbf q=\begin{pmatrix}0\\-1\end{pmatrix}$$
 
-$$\det(R-\lambda I)=\lambda^2+1=0\qquad\lambda^2=-1$$
+Cổng tác động lên cả hai phần, thành $R\mathbf p+i\,R\mathbf q$. Còn nhân với $i$ thì được $i\mathbf p+i^2\mathbf q$. Hai kết quả ấy phải bằng nhau:
 
-"Một số nhân với chính nó thì không bao giờ nhỏ hơn không. Vậy là không có số, không có ngăn kéo, không có con đường. Sáng nay anh hỏi câu gì thì đây là câu trả lời, Oliver ạ. Có những cỗ máy chẳng có con đường nào, và đây là một. Chẳng có gì để tìm đâu."
+$$R\mathbf p+i\,R\mathbf q=-\mathbf q+i\,\mathbf p$$
 
-Cô nói đúng đến quá nửa. Và vì hôm thứ năm cô vừa thắng, cô dừng lại ở đó.
+Phần không chứa $i$ ở hai bên phải bằng nhau, phần chứa $i$ cũng thế. Vậy $R\mathbf p=-\mathbf q$ và $R\mathbf q=\mathbf p$, hai điều rất bình thường về hai mũi tên vẽ bằng phấn. Hai mũi tên cứ thế nhường chỗ cho nhau. Một vector riêng phức là một cặp mũi tên thực đi liền với nhau. Hai mũi tên ấy tạo thành một mặt phẳng mà cỗ máy giữ nguyên, dù trong mặt phẳng đó không đường thẳng nào được giữ nguyên.
 
-"Thế thì mình làm không cần số," cô nói. Cô cầm cái cúc bằng hai ngón tay, đẩy nó vào chính giữa bàn, rồi buông ra. Bộ máy kêu tích. Cái cúc nằm yên.
+![Hình 3. Hai mũi tên thực nằm trong vector riêng phức. Qua cổng một lần, q đến đúng chỗ của p, còn p đến chỗ đối diện với q lúc trước.](figs/03-vi.svg)
 
-"Chỗ chính giữa thì không quay," Alice nói.
+Với số $-i$ thì cũng vậy, chỉ quay theo chiều ngược lại, và mũi tên là $(1;i)$. Hai trị riêng khác nhau nên hai vector riêng độc lập tuyến tính, vậy cái cổng chéo hóa được nếu ta cho phép dùng số phức. Hãy đưa vào một mũi tên thực, chẳng hạn $(1;0)$. Mũi tên được tách thành hai phần phức, một phần nhân với $i$, phần kia nhân với $-i$, rồi ghép lại:
 
-Bà Sorrel chạy ra cửa sổ, hít một hơi thật sâu để báo tin cho cả thị trấn. Đúng lúc ấy Euclid thò một bàn chân đen ra, khều cái cúc. Nó nhích đi chừng một ngón tay cái. *Tích.* Nó ở phía bắc. *Tích.* Nó ở phía tây. Trên mái nhà, mũi tên lại bắt đầu quay.
+$$\begin{pmatrix}1\\0\end{pmatrix}=\tfrac12\begin{pmatrix}1\\-i\end{pmatrix}+\tfrac12\begin{pmatrix}1\\i\end{pmatrix}\quad\longrightarrow\quad\tfrac i2\begin{pmatrix}1\\-i\end{pmatrix}-\tfrac i2\begin{pmatrix}1\\i\end{pmatrix}=\begin{pmatrix}0\\1\end{pmatrix}$$
 
-"Gió thoảng một cái, ruồi đậu một cái, là nó lại thế," giáo sư nói. "Nó chẳng quên gì cả. Mà đã là bàn gió thì phải biết quên."
+Hàng trên là $\tfrac i2-\tfrac i2=0$, hàng dưới là $\tfrac12+\tfrac12=1$. Các số hạng chứa $i$ triệt tiêu hết, và đi ra là mũi tên thực chỉ về phía bắc.
 
-## Hai lần
+## Những cái cổng vừa quay vừa kéo giãn
 
-Oliver không nhìn Alice, cũng không nhìn con mèo. Cậu đang nhìn cái cúc.
+Trong thị trấn còn mấy cái cổng tròn nữa, có cái làm người ta to ra hay nhỏ đi. Chúng có dạng sau, với hai số thực $a$ và $b$:
 
-Đêm thứ năm cậu đã học được rằng một phương trình có thể nói nhiều hơn những gì có thật. Vậy biết đâu, cậu nghĩ, nó cũng có thể nói ít hơn. Cậu giơ hai ngón tay và đếm theo: đông, *tích*, *tích*, tây. Bắc, *tích*, *tích*, nam.
+$$C=\begin{pmatrix}a&-b\\b&a\end{pmatrix}$$
 
-"Anh không biết một tiếng tích thì nó làm gì," cậu nói chậm rãi. "Nhưng *hai* tiếng thì anh biết. Nó quay ngược mũi tên lại, mũi tên nào cũng thế. Đấy là một con đường! Đường nào cũng là một con đường. Trong hai tiếng tích nó có cả một bức tường, và con số là âm một."
+Phương trình trên nhãn là $(\lambda-a)^2+b^2=0$. Vậy $\lambda-a$ là số có bình phương bằng $-b^2$, tức là $bi$ hoặc $-bi$. Hai trị riêng là $a+bi$ và $a-bi$, viết gọn là $a\pm bi$.
 
-$$R^2=\begin{pmatrix}-1&0\\0&-1\end{pmatrix}=-I$$
+Mũi tên $(1;0)$ đi đến $(a;b)$, đúng chỗ của số $a+bi$ trên mặt phẳng. Khoảng cách từ đó đến số $0$ là $r=\sqrt{a^2+b^2}$, gọi là **môđun** của số phức. Góc hợp với tia đi từ $0$ qua $1$ là $\theta$. Mũi tên $(0;1)$ đi đến $(-b;a)$, tức là $(a;b)$ quay thêm một phần tư vòng. Vậy hai mũi tên ngắn ấy vẫn vuông góc và vẫn dài bằng nhau. Cả hình vuông giữa chúng quay đi một góc $\theta$ và to ra $r$ lần mà không méo, nên mũi tên nào cũng quay và dài ra như thế.
 
-![Hình 2. Một tiếng tích là một phần tư vòng, và không mũi tên nào giữ được đường của mình. Hai tiếng tích thì mũi tên nào cũng quay ngược lại, và đó là số −1.](figs/2-twice.svg)
+| Cổng | Trị riêng | $r$ | $\theta$ | Độ dài 1 sau tám lần qua cổng |
+|---|---|---:|---:|---:|
+| Cổng làm to | $1\pm i$ | 1,414 | 45° | 16 |
+| Đu quay | $0{,}8\pm0{,}6i$ | 1 | 36,9° | 1 |
+| Cổng làm nhỏ | $0{,}6\pm0{,}6i$ | 0,849 | 45° | 0,27 |
 
-"Hai tiếng thì được," Alice nói. "Nhưng mình hỏi về một tiếng cơ mà."
+![Hình 4. Đường đi của mũi tên (1; 0) qua ba cái cổng, mỗi cổng tám lần. Mũi tên xoáy ra ngoài khi r lớn hơn 1, xoáy vào trong khi r nhỏ hơn 1, và ở mãi trên đường tròn khi r bằng 1. Đường tròn nét đứt có bán kính 1, nên hình bên trái được vẽ thu nhỏ rất nhiều.](figs/04-vi.svg)
 
-"Một là nửa của hai. Nếu hai tiếng tích là số âm một, thì một tiếng tích là một con số nào đấy, phải lấy *hai lần* mới ra âm một."
+Oliver cứ tưởng hễ trị riêng là số phức thì cỗ máy đưa ta đi vòng tròn. Chỉ khi $r=1$ mới thế. Người ta mời Euclid chui qua cổng làm nhỏ, bên kia để sẵn một con cá, nhưng nó từ chối.
 
-"Làm gì có số nào như thế."
+## Lúc nào cũng có đôi
 
-"Trên cái thước thì không có," Oliver nói. "Nhưng cái cúc có nằm trên thước đâu. Nó nằm trên bàn!"
+Vì sao có $a+bi$ là lại có $a-bi$? Hãy xem cổng làm to. Nhãn cổng ghi $\lambda^2-2\lambda+2=0$. Thay $1+i$ vào thì được $2i-2-2i+2=0$. Thay $1-i$ vào thì được đúng dòng ấy, chỉ có mỗi $i$ đổi thành $-i$, tức là $-2i-2+2i+2$, và cũng bằng $0$. Cỗ máy thực nào cũng thế. Trên nhãn chỉ có số thực, còn khi tính ta chỉ dùng đến $i^2=-1$, mà $-i$ cũng có tính chất ấy. Vậy nếu $a+bi$ là nghiệm thì ảnh trong gương của số ấy, $a-bi$, cũng là nghiệm. Hai số ấy gọi là hai số phức liên hợp.
 
-Căn phòng dưới mái nhà lặng đi. Alice nhìn cái cúc ở phía đông, chỗ của số 1. Cô nhìn sang phía tây, chỗ của số âm một. Có thể đi từ chỗ này đến chỗ kia bằng hai bước dài như nhau, miễn là đừng đi qua giữa bàn mà đi vòng.
+![Hình 5. Trị riêng của ba cái cổng. Số nào cũng có người anh em sinh đôi ở bên dưới trục số, và đường tròn nét đứt ngăn đôi vùng làm to với vùng làm nhỏ.](figs/05-vi.svg)
 
-"Nó đứng bên cạnh cái thước," cô nói. "Con số của anh ấy. Cách số một đúng một phần tư vòng."
+Nếu cỗ máy hai hàng có một cặp như thế thì tổng của cặp số là $2a$, tích là $a^2+b^2$. Vậy cứ xem vết và định thức là tìm được cả hai.
 
-"Nó có tên không ạ?" Oliver hỏi.
+## Vì sao quả bóng nào cũng có trục
 
-"Tên nó là $i$," giáo sư nói. "Suốt một thời gian dài, người ta nghĩ nó không phải là số thật, nên người ta gọi nó là số *ảo*. Ông vẫn hay thấy thương nó. Nó chỉ làm được mỗi một việc, nhưng việc ấy thì không số nào làm giỏi bằng."
+Có số phức rồi thì không trị riêng nào bị thiếu nữa. Cỗ máy $n$ hàng nào cũng có đúng $n$ trị riêng, miễn là nghiệm bội được tính đủ số lần. Chứng minh điều này là chuyện của một cuốn sách khác, nhưng ta rút ra được một điều hay. Nếu số hàng là số lẻ thì xếp cặp thế nào cũng không hết. Ít nhất một trị riêng phải đứng một mình, và trị riêng ấy là số thực. Bây giờ bạn cứ xoay quả bóng tùy thích.
 
-$$i\cdot i=-1$$
+1. Ma trận của phép quay có ba hàng, nên có ba trị riêng: một cặp và một số thực.
+2. Nhân cả ba thì được định thức (xem mục 8.2). Với phép quay, định thức là $1$, vì thể tích không đổi và quả bóng không bị lật ngược như trong gương.
+3. Cặp số có tích $a^2+b^2=r^2$. Phép quay chẳng làm gì dài ra hay ngắn lại, nên $r=1$, và tích ấy cũng bằng $1$.
+4. Vậy trị riêng thứ ba là $1$. Mũi tên nào nằm trên đường thẳng ứng với nó cũng ở yên, và đường thẳng ấy là trục quay.
 
-## Con đường không chiếc giày nào đi được
+Khi quay đúng nửa vòng, cặp số là $-1$ và $-1$, hai số thực, nhưng tích vẫn bằng $1$.
 
-"Đã là số," Alice nói, "thì phải có ngăn kéo." Đó là cách cô nói rằng mình đã sai, và Oliver hiểu. Cô cầm lấy bút chì và làm đúng việc cả tuần nay hai anh em vẫn làm. Cô lấy $i$ ra khỏi đường dốc.
+## Một phép quay cải trang
 
-$$R-iI=\begin{pmatrix}-i&-1\\1&-i\end{pmatrix}\qquad\text{vậy}\qquad y=-ix$$
+Không phải cỗ máy quay nào trông cũng giống $C$. Cỗ máy này chỉ có mấy số nguyên nhỏ, chẳng thấy bóng dáng đường tròn nào:
 
-"Một bước sang đông," cô đọc, "và âm $i$ bước lên bắc." Cô đặt ngón tay lên bàn và không biết đưa nó đi đâu. "Chỗ ấy là chỗ nào ạ?"
+$$L=\begin{pmatrix}1&-2\\1&-1\end{pmatrix}$$
 
-"Không có trên bàn của ông đâu," giáo sư nói.
+Vết của nó là $0$, định thức là $-1+2=1$, nên nhãn ghi $\lambda^2+1=0$, y như nhãn của cổng tròn. Hãy đi theo mũi tên $(1;0)$. Nó sang $(1;1)$, rồi $(-1;0)$, rồi $(-1;-1)$, và sau bốn lần thì về đến nhà.
 
-"Nhưng có đúng không?" bà Sorrel hỏi. Bà đã bắt đầu đếm từng phút.
+![Hình 6. Cỗ máy L đưa mũi tên (1; 0) đi một vòng trong bốn lần. Đường đi là một đường tròn bị kéo xiên.](figs/06-vi.svg)
 
-Họ cho mũi tên ấy đi qua cỗ máy, tính bằng tay, như với bất cứ mũi tên nào khác.
+Cùng nhãn chưa chắc đã cùng cỗ máy, như hai thùng hàng ở mục 8.5. Nhưng nhãn này cho hai con số khác nhau, $i$ và $-i$. Hai trị riêng khác nhau thì có hai vector riêng độc lập, nên $L$ và $R$ có cùng dạng đường chéo. Ta còn nhìn thấy được cái cổng ở bên trong $L$. Vector riêng $(2;1-i)$ ứng với $i$, và hai phần của vector này là $\mathbf p=(2;1)$ và $\mathbf q=(0;-1)$. Cỗ máy đưa $(2;1)$ đến $(0;1)$, rồi đưa $(0;1)$ đến $(-2;-1)$. Cổng tròn cũng làm đúng như thế với $(1;0)$ và $(0;1)$. Vậy $L$ chính là cổng tròn nhìn qua một ô kính méo.
 
-$$\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}1\\-i\end{pmatrix}=\begin{pmatrix}i\\1\end{pmatrix}=i\begin{pmatrix}1\\-i\end{pmatrix}$$
+Cỗ máy thực hai hàng nào có cặp trị riêng phức cũng làm được như vậy. Cứ đo theo $\mathbf p$ và $-\mathbf q$ thì thấy cỗ máy quay một góc $\theta$ và kéo giãn $r$ lần.
 
-Nó ra khỏi máy trên đúng con đường của nó, và dài gấp $i$ lần. Với $-i$ thì có con đường thứ hai, là $(1,i)$. Cỗ máy không có con đường nào hóa ra có hai. Chẳng chiếc giày nào đi được trên đó, nhưng chúng vẫn ở đó, và phép tính vẫn khớp.
+## Chiếc xích đu dừng dần
 
-"Thế chúng bảo mình cái gì?" bà Sorrel kêu. "Còn mười phút nữa là mặt trời lặn!"
+Một vật đung đưa nhè nhẹ là một cỗ máy loại này. Chiếc xích đu có vị trí và có tốc độ. Ở điểm thấp nhất, tốc độ lớn nhất mà độ lệch bằng $0$. Lát sau, độ lệch lớn nhất mà tốc độ bằng $0$. Vậy cặp (vị trí; tốc độ) cứ quay vòng vòng, và vì không khí cản lại nên cũng nhỏ dần. Giả sử với đơn vị đo chọn cho tiện, mỗi giây cặp số ấy đi qua cỗ máy này một lần:
 
-Alice nhìn con số. Hôm thứ năm, cái tời lớn quay một trăm vòng thì gần hai phần ba chỗ xiên lệch bị ăn mòn mất, chỉ vì con số của phần xiên lệch nhỏ hơn một chút xíu.
+$$\begin{pmatrix}0&0{,}95\\-0{,}95&0\end{pmatrix},\qquad\lambda=\pm0{,}95\,i$$
 
-"Nó lớn chừng nào?" cô hỏi. "Từ giữa bàn đến $i$ thì bao xa?"
+Thế thì mỗi giây là một phần tư vòng, đu qua đu lại đủ một lượt mất bốn giây, và sau lượt ấy xích đu chỉ còn văng xa bằng khoảng $0{,}81$ lần lúc trước, vì $0{,}95^4\approx0{,}81$.
 
-"Một bước," Oliver nói. "Y như số một."
+![Hình 7. Độ lệch của xích đu theo từng giây. Góc quay cho biết một lượt đu mất bao lâu, môđun cho biết xích đu dừng nhanh hay chậm.](figs/07-vi.svg)
 
-"Thế thì vì vậy đấy! Sau một trăm tiếng tích nó vẫn là một bước. Nó không lớn lên, cũng không tắt đi. Vì thế mà cơn bão vẫn ở đây." Cô đặt bút xuống. "Mình không cần bắt cái cúc dừng lại. Mình chỉ cần làm cho con số *nhỏ đi*."
+Dây đàn ghi-ta cũng vậy, chỉ nhanh hơn nhiều. Ở đó, góc quay quyết định nốt cao hay thấp, còn môđun quyết định tiếng ngân dài hay ngắn. Người xây cầu cũng tính những cặp số như thế, và giữ cho mọi môđun đều không quá $1$, vì lớn hơn $1$ thì cầu sẽ rung càng lúc càng mạnh.
 
-## Hai con ốc
+## Con đường đã đi
 
-Bên cạnh bàn có hai con ốc bằng đồng thau. Đã nhiều năm giáo sư không động đến.
+![Hình 8. Phải làm gì khi nhãn không có nghiệm thực.](figs/08-vi.svg)
 
-Con ốc thứ nhất chỉnh xem mỗi thanh sắt đẩy *thẳng* bao nhiêu, về đúng phía của mình. Trận bão đã vặn nó về 0. Con ốc thứ hai chỉnh xem hai thanh đẩy *chéo* bao nhiêu. Nó đang ở số 1 và gỉ hết cả. Oliver dùng cả hai tay, dồn cả người vào, mới vặn được nó xuống 0,6, rồi nó kẹt cứng ở đó.
+Oliver mở sổ ra, gạch hai chữ "không có" và viết "$i$ và $-i$". Trên trụ cổng, ngang tầm một con mèo, có ai đã khắc mấy dòng:
 
-"Giờ mở con ốc đi thẳng ra, mở hết cỡ!" bà Sorrel nói. "Thanh nào phải làm lại việc của thanh ấy. Trên bến tàu, muốn có trật tự là phải thế."
+::: {.verse}
+**Lời của cái cổng**
 
-Nghe hợp lý quá nên họ làm theo. Họ vặn con ốc đi thẳng lên 0,8. Cái cúc rời mép bàn, không còn nhảy mỗi lần một phần tư vòng nữa mà ít hơn nhiều, và nó đi vòng, rồi lại vòng, và vẫn cách giữa bàn đúng bằng lúc trước.
-
-"Tám phần mười thẳng, sáu phần mười chéo," Alice nói. "Con số là $0{,}8+0{,}6i$. Tức là tám bước nhỏ sang đông, sáu bước nhỏ lên bắc, rồi từ đó về giữa bàn..."
-
-"Mười," Oliver rên lên. "Ba, bốn, năm. Lại là *một*!"
-
-"Thêm điều tốt vào," bà Sorrel nói, "mà chẳng tốt lên à?"
-
-Bộ máy kêu tích. Qua cửa sổ, họ thấy mặt trời đã ngồi xuống mép biển. Năm phút nữa là nó lặn hẳn.
-
-Năm phút là năm tiếng tích. Cái cúc đang ở mép bàn, cách giữa bàn một bước, và mũi tên trên mái nhà chỉ chịu buông ra khi cái cúc cách giữa bàn chưa đến một phần mười bước. Bạn tự vặn ốc đi.
-
-::: {.play #storm-dial}
-![](figs/play-still.svg)
-
-**Cơn gió cuối cùng.** Vặn hai con ốc, rồi để bộ máy kêu tích. Sau năm tiếng, cái cúc phải nằm trong vòng tròn nhỏ. Con ốc gỉ không xuống dưới 0,6 được. Trên giấy: với $a$ phần đi thẳng và $b$ phần đi chéo, mỗi tiếng tích đưa cái cúc từ $(x,y)$ đến $(ax-by,\ bx+ay)$. Bắt đầu từ $(1,0)$.
+| Tìm ta trên trục, ích gì?
+|     Hai lần qua cổng, mặt thì ra sau.
+| Một lần là nửa, về đâu?
+|     Số $i$ đứng đó, trên đầu trục ngang.
+| Trừ $i$ phía dưới, nhìn sang:
+|     Máy toàn số thực, hai chàng có đôi.
+| Góc: quay nhanh, chậm đấy thôi.
+|     Môđun hơn một, xa rồi xa thêm.
+| Kém thì nhỏ lại êm êm,
+|     Bằng thì quay mãi, ngày đêm một vòng.
 :::
 
-"Đóng lại," Oliver nói. "Con ốc đi thẳng ấy. Đóng hẳn."
-
-"Nhưng thế thì *chẳng* cái gì đi đúng chỗ của nó nữa!" bà Sorrel kêu.
-
-"Nó đâu cần đi đúng chỗ ạ. Nó chỉ cần về nhà thôi."
-
-Họ đóng con ốc đi thẳng lại. *Tích.* Cái cúc nhảy lên phía bắc, nhưng rơi xuống ở sáu phần mười. *Tích.* Nó ở phía tây, và gần hơn. Lần nào nó cũng vẫn đi một phần tư vòng, như con chó xoay mấy vòng trước khi nằm xuống.
-
-$$1\longmapsto0{,}6\longmapsto0{,}36\longmapsto0{,}216\longmapsto0{,}1296\longmapsto0{,}07776$$
-
-Đến tiếng tích thứ năm, nó nằm xuống.
-
-Trên mái nhà, mũi tên đứng yên, lần đầu tiên kể từ chủ nhật. Rồi họ nghe thấy một âm thanh mà chưa ai trong phòng từng nghe. Nó đến từ biển, lúc đầu còn nhỏ. Ba mươi con thuyền đang rung chuông, và họ đang vào bến.
-
-Giáo sư viết câu của ông vào quyển sổ nằm gần nhất, và đó là sổ của Alice:
-
-> *Cỗ máy không giữ con đường nào vẫn có những con số của nó. Hãy hỏi xem chúng lớn chừng nào, và cháu sẽ biết chuyện kết thúc ra sao.*
+Vậy là cái cổng vẫn có những con số của mình, và vì $i^4=1$ nên cứ bốn lần là Euclid có sữa. Một bác nông dân tên Edmund đứng đợi sau con mèo từ nãy, tay kẹp cuốn sổ. Bác kể rằng lúc đầu bác chỉ có một đôi thỏ, còn bây giờ có bao nhiêu thì bác không dám chắc. Ở đây có cỗ máy nào tính được một năm nữa bác sẽ có mấy đôi không?
 
 ## Bí mật toán học
 
-Số $i$ có bình phương bằng $-1$. Một số có dạng $a+bi$ gọi là **số phức**. Bạn có thể vẽ nó thành điểm $(a,b)$ trên mặt bàn: những số bình thường nằm trên đường thẳng từ tây sang đông, còn $i$ đứng ở phía bắc, cách giữa bàn một bước. **Độ lớn** của số phức là khoảng cách từ nó đến giữa bàn:
+> **Số phức** là số có dạng $a+bi$, với $a$, $b$ là số thực và $i^2=-1$. **Môđun** của số ấy là $r=\sqrt{a^2+b^2}$.
+>
+> **Quay và kéo giãn:** ma trận $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ có các trị riêng $a\pm bi$, với các vector riêng $(1;\mp i)$. Ma trận này quay một góc $\theta$, là góc của $a+bi$, và kéo giãn $r$ lần.
+>
+> **Có đôi:** nếu $a+bi$ là trị riêng của một ma trận thực thì $a-bi$ cũng vậy. Ma trận thực có số hàng lẻ thì có ít nhất một trị riêng thực.
+>
+> **Đếm:** ma trận cỡ $n\times n$ có đúng $n$ trị riêng phức, tính cả bội.
 
-$$|a+bi|=\sqrt{a^2+b^2}$$
+Dấu $\pm$ nghĩa là có hai số, một số lấy dấu cộng, một số lấy dấu trừ. Trong $(1;\mp i)$ thì thứ tự dấu ngược lại: mũi tên $(1;-i)$ đi với $a+bi$, mũi tên $(1;i)$ đi với $a-bi$. Thứ tự này đúng khi $b$ khác $0$.
 
-Nhân với $a+bi$ tức là quay đi một góc bằng góc của nó, và kéo giãn ra theo độ lớn của nó. Bàn gió làm đúng việc ấy. Cỗ máy đẩy thẳng $a$ phần, đẩy chéo $b$ phần có hai trị riêng là $a+bi$ và $a-bi$, và độ lớn của chúng quyết định số phận của một cơn gió.
+## Sổ tay của Alice
 
-$$\begin{pmatrix}a&-b\\b&a\end{pmatrix}\qquad(\lambda-a)^2+b^2=0\qquad\lambda=a\pm bi$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Không có vector riêng thực | Euclid không bao giờ ra thẳng | Nhận ra một cỗ máy biết quay |
+| $i^2=-1$ | Một nửa của nửa vòng | Đặt được con số cho phép quay |
+| Vector riêng phức | Hai mũi tên đổi chỗ cho nhau | Tìm mặt phẳng mà cỗ máy quay trong đó |
+| $r$ và $\theta$ | Ba đường xoáy | Biết mũi tên dài ra, giữ nguyên hay ngắn dần |
+| $a+bi$ đi với $a-bi$ | Cặp sinh đôi trên và dưới trục số | Tìm một số thì có luôn số kia |
+| Số hàng lẻ | Trục của quả bóng | Chắc chắn có một trị riêng thực |
+| Dao động | Chiếc xích đu trong vườn | Đọc nhịp và độ tắt từ một con số |
 
-| Đi thẳng | Đi chéo | Con số | Độ lớn | Mỗi tiếng tích quay | Cơn gió |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 1 | $i$ | 1 | 90° | quay mãi |
-| 0,8 | 0,6 | $0{,}8+0{,}6i$ | 1 | khoảng 37° | quay mãi |
-| 0,9 | 0,6 | $0{,}9+0{,}6i$ | khoảng 1,08 | khoảng 34° | lớn lên |
-| 0 | 0,6 | $0{,}6i$ | 0,6 | 90° | tắt dần |
+## Thử nghĩ xem
 
-![Hình 3. Cùng một cơn gió với ba cách vặn ốc. Độ lớn nhỏ hơn 1 đưa cái cúc về nhà, độ lớn bằng 1 giữ nó trên một vòng tròn, độ lớn quá 1 đẩy nó ra ngoài.](figs/3-three-fates.svg)
+1. Một cái cổng có ma trận $\begin{pmatrix}3&-2\\4&-1\end{pmatrix}$. Hãy tìm các trị riêng từ vết và định thức. Mũi tên sẽ xoáy ra hay xoáy vào?
+2. Qua cổng có trị riêng $1\pm i$ mấy lần thì mũi tên lại chỉ đúng hướng cũ, và lúc ấy mũi tên dài gấp mấy lần?
+3. Một ma trận thực hai hàng có định thức âm thì có thể có trị riêng phức mà không phải số thực không?
 
-Nếu mọi con số trong cỗ máy đều là số thực thì các trị riêng phức của nó đi thành đôi, $a+bi$ và $a-bi$, như mũi tên và bóng của nó dưới mặt nước lặng. Cỗ máy phẳng nào không có con đường thực cũng chính là một cái bàn gió mà ai đó vẽ trên tấm bản đồ xiên: trên tấm bản đồ đúng, nó chỉ quay và kéo giãn, không làm gì khác.
-
-Bây giờ câu hỏi của Oliver có hai câu trả lời. Trong những mũi tên bình thường, có những cỗ máy không giữ con đường nào. Nhưng nếu cho phép dùng $i$, phương trình của cỗ máy $n$ hàng luôn có đúng $n$ nghiệm, nếu mỗi nghiệm được đếm đủ số lần nó được gọi. Vậy cỗ máy nào cũng có ít nhất một con đường. Điều này dựa vào một định lý nổi tiếng, định lý cơ bản của đại số, và ga N5 là nơi xem rõ nhất vì sao nó đúng.
-
-Còn một điều bất ngờ nữa. Trong không gian, cỗ máy ba hàng gồm toàn số thực luôn giữ một con đường thực, vì các nghiệm phức đi thành đôi, mà ba là số lẻ. Bạn cầm một quả bóng và xoay nó trong tay, xoay kiểu gì cũng được, thì vẫn có một đường thẳng xuyên qua quả bóng nằm lại đúng chỗ cũ.
-
-## Câu đố
-
-1. Cái cúc của giáo sư bắt đầu ở phía đông, hai con ốc ở số 0 và số 1. Sau 99 tiếng tích thì nó ở đâu?
-2. Cỗ máy $\begin{pmatrix}3&-2\\4&-1\end{pmatrix}$ không có con đường thực nào. Tìm hai con số của nó và độ lớn của chúng. Một cơn gió sẽ ra sao? Và sẽ ra sao nếu có người nhân mọi số trong cỗ máy với 0,42?
-3. Con ốc gỉ nằm ở 0,6. Con ốc đi thẳng phải vặn thế nào để cơn gió cuối cùng cũng tắt, dù mất cả đêm?
-4. Một cỗ máy phẳng gồm toàn số thực có định thức nhỏ hơn không. Alice nói ngay: "Cỗ này giữ hai con đường." Sao cô biết?
-
-::: answers
-**1.** Bốn tiếng tích là một vòng tròn, và $99=4\cdot24+3$. Vậy nó đi thêm ba phần tư vòng kể từ phía đông, tức là đang ở phía nam. **2.** Đường dốc cộng lại bằng 2 và định thức bằng 5, nên $\lambda^2-2\lambda+5=0$ và $\lambda=1\pm2i$. Độ lớn là $\sqrt5$, khoảng 2,24, nên cơn gió lớn lên. Nhân với 0,42 thì độ lớn còn khoảng 0,94, và cơn gió tắt chậm chậm theo một đường xoắn ốc. **3.** Vặn chỗ nào dưới 0,8 cũng được, vì $a^2+0{,}36$ phải nhỏ hơn 1. **4.** Định thức là tích của hai trị riêng. Một đôi $a+bi$, $a-bi$ có tích là $a^2+b^2$, không bao giờ nhỏ hơn không. Vậy cả hai trị riêng đều là số thực. Một số dương, một số âm, nên chúng khác nhau, mà những con số khác nhau thì mang đến những con đường khác nhau.
+::: {.answers}
+**Lời giải.** 1. Vết là $2$, định thức là $-3+8=5$, nên $a=1$ và $a^2+b^2=5$, suy ra trị riêng là $1\pm2i$. Môđun là $\sqrt5\approx2{,}24$, lớn hơn $1$, nên mũi tên xoáy ra. 2. Tám lần, vì $8\cdot45°=360°$. Lúc ấy mũi tên dài gấp $(\sqrt2)^8=16$ lần. 3. Không. Tích của một cặp là $a^2+b^2$, không bao giờ âm. Vậy định thức âm thì cả hai trị riêng đều là số thực.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Bàn gió có thanh nối lên mái nhà thì từng có thật, nhưng chưa bộ máy đồng hồ nào giữ được một cơn bão trong nhà suốt năm ngày. Ma sát sẽ bắt cái cúc dừng lại ngay từ sáng thứ hai. Cách cứu nguy này cũng có giá của nó. Với hai con ốc ở 0 và 0,6, cái bàn đứng yên khi trời lặng gió, nhưng khi gió thổi đều thì cái cúc nằm lệch khoảng 31 độ so với hướng gió thật. Rồi vẫn phải có người đi cạo gỉ cho hai thanh sắt. Còn chuyện rung chuông: ba mươi thủy thủ đoàn chắc sẽ nhìn mũi tên đến hai lần rồi mới dám tin.
-
-## Trên bến tàu
-
-Tối nay bến tàu là nóc nhà. Hai anh em ngồi hai bên mũi tên, ngắm đèn của những người khách đi vào bến. Lẽ ra không được trèo lên đây, nhưng chính giáo sư đã mang đệm lên cho hai đứa.
-
-"Em bảo là chẳng có gì để tìm," Alice nói.
-
-"Trên bàn thì đúng là chẳng có gì," Oliver nói. "Em đúng, nếu chỉ tính cái bàn."
-
-Cậu đã vui trở lại. Cậu lấy sổ ra, và viết bên dưới câu có mấy chữ bị gạch:
-
-::: verse
-| Quay hoài trên nóc nhà ta,
-| tìm đâu một lối gọi là của tôi.
-| Hai lần, quay ngược lại rồi:
-| một lần là số nào, người biết không?
-:::
-
-Alice đang tìm chiếc thuyền đỏ. Cô thấy nó trong chút nắng cuối cùng, và viết: bốn ô một phần tám về phía đông, một ô bảy phần tám về phía bắc. Hôm qua nó dịch sang tây một phần tư ô, hôm nay một phần tám. Đến lúc này thì cô có thể viết ra trước cả khi nhìn. Cô vừa định nói điều ấy.
-
-"Ông Edmund có hàng rào không nhỉ?" Oliver hỏi.
-
-"Quanh đàn thỏ thì có. Sao ạ?"
-
-"Vì nó đang nằm dưới đất."
-
-Cô quay lại. Bên kia đồi, chỗ trang trại, cỏ đang lay động. Khắp nơi đều lay động, mà trời thì vẫn lặng gió. Và trên con đường dốc, ông Edmund đang chạy lên, ông Edmund xưa nay chẳng chạy bao giờ. Đầu ông không đội mũ, và ông giơ một quyển sổ lên cao quá đầu.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Người đo đất nước Đan Mạch**
-
-Caspar Wessel sinh năm 1745 ở Vestby, Na Uy, là con thứ sáu trong mười bốn người con. Ông làm nghề đo đạc, và đến năm 1796 thì hoàn thành mạng lưới tam giác cho tấm bản đồ thật sự chính xác đầu tiên của Đan Mạch. Người vẽ bản đồ quen coi hướng và khoảng cách là một thứ. Năm 1797, một bài viết của ông được đọc trước viện hàn lâm Đan Mạch ở Copenhagen. Trong đó, những mũi tên như thế được cộng và nhân với nhau, và con số có bình phương bằng âm một có chỗ đứng trên trang giấy, vuông góc với số một. Bài viết được in năm 1799, và hầu như chẳng ai để ý. Argand tìm ra cùng ý tưởng ấy năm 1806, còn Gauss viết về nó năm 1831. Đến năm 1895 người ta mới tìm lại được bài của Wessel. Năm 1815 ông được phong tước hiệp sĩ, vì những tấm bản đồ.
+**Người đo đất tìm ra chỗ của số i.** Caspar Wessel là người Na Uy, làm nghề đo đất và vẽ bản đồ cho Viện Hàn lâm Đan Mạch. Cả đời ông viết đúng một bài báo toán. Bài được đọc trước Viện ngày 10 tháng 3 năm 1797, mà không phải do ông đọc, vì ông không phải là viện sĩ, rồi được in năm 1799. Theo trang MacTutor, đó là lần đầu tiên số phức có một ý nghĩa hình học. Năm 1806, Jean Robert Argand tìm lại được ý ấy, và vì người ta đọc bài của Argand nên mặt phẳng số phức mang tên ông này. Mãi đến năm 1895 mới có người để ý đến bài của Wessel. Vậy là cái nấc phía trên số $0$ đã có người vẽ gần một trăm năm mà chẳng ai cảm ơn. Ông tìm được chỗ ấy nhờ nghề đo đất.
 
 *Nguồn: MacTutor, "Caspar Wessel".*
-:::
-
-::: card
-**Đến mà xem · Ngọn gió trên tường**
-
-Trong phòng tranh của nhà vua ở cung điện Kensington, London, phía trên lò sưởi, có treo một mặt đồng hồ gió làm năm 1694. Chính giữa là tấm bản đồ vùng tây bắc châu Âu, và một cây kim chạy trên tấm bản đồ ấy. Dây xích và ròng rọc nối cây kim với chong chóng trên mái nhà. Robert Morden làm nó cho vua William III. Đứng trong phòng, nhà vua biết gió đang thổi hướng nào, và do đó biết hải quân của mình có lẽ đang đi về đâu, bao giờ thì thư đến. Năm 2013, một người đến xem viết rằng cây kim đã được tháo rời khỏi chong chóng cho an toàn. Vậy là lúc ấy nó làm được điều mà cái bàn của giáo sư không làm được: đứng yên.
-
-*Nguồn: Historic Royal Palaces, sách hướng dẫn King's State Apartments, 2018; Discovering Clocks, "Kensington Palace Part II", 2013.*
-:::
-
-::: links
-**Truyện sau:** 8.7, *Đàn thỏ của nhà toán học Fibonacci*. Hàng rào đã đổ, và ông Edmund đặt mua quá ít bắp cải.
-
-**Quay lại:** 8.1, *Mũi tên không chịu đổi phương*, nơi chiếc chong chóng bắt đầu quay, và 8.4, *Cỗ máy trở nên đơn giản*, nơi một con số chỉ kém một chút xíu làm việc suốt một trăm vòng.
-
-**Bưu thiếp từ ga S23** (La bàn bến cảng): *"Oliver thân mến, ở đây chúng tôi dạy con số của cháu, trước mấy cái tời những hai năm. Cháu đã gặp nó từ phía khó. Hãy đến và quay nó bằng tay. Edmund & Sons, chi nhánh La Bàn."*
-
-**Bưu thiếp từ ga N5** (Mặt phẳng của những con số biết quay): *"Alice thân mến, trên mặt phẳng của chúng tôi, phương trình nào cũng có đủ nghiệm, và chứng minh điều đó chỉ mất một buổi chiều. Đừng mang thước. Edmund & Sons, chi nhánh Một Phần Tư Vòng."*
-
-**Trong Math3 Handbook:** A1, mục 8.6, định lý `thm:trace-det-eigenvalues` và hai mệnh đề `prop:eig-conjugate`, `prop:eig-real-form`.
-:::

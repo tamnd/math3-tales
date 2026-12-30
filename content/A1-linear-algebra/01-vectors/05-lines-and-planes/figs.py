@@ -1,112 +1,260 @@
-"""The pictures of A1 1.5. The roads start at two windows 45 metres above the river, 10 metres apart, and are computed from the numbers of the two tubes."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+"""The eight pictures of A1 1.5: the umbrella, the map, the side view, four cases, a path, two ways to hold a plane, the roof, the way."""
+from math import cos, hypot, radians, sin
 
-NIGHT, HILL, STONE, ROOM, BRASS = '#1d2a44', '#101a2e', '#e9e2d2', '#cdbf9f', '#c9a045'
-HENRY = ('abel', dict(coat='#3d5a66', hair='#4a3a2c', h=158))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import FLY_A, FLY_B, FOOT, GAP, LAMP, NORMAL, ROOF, START, STEP, A, B, at, minus, size
 
-
-def glow(x, y, r=3.5, c='#ffe9a8'):
-    return f'<circle cx="{x}" cy="{y}" r="{r*4}" fill="{c}" opacity=".16"/><circle cx="{x}" cy="{y}" r="{r*2.2}" fill="{c}" opacity=".3"/><circle cx="{x}" cy="{y}" r="{r}" fill="#fff8dc"/>'
-
-
-def star(x, y, r=7):
-    return f'<path d="M{x-r} {y} H{x+r} M{x} {y-r} V{y+r}" stroke="#ffe9a8" stroke-width="1.3" stroke-linecap="round"/><circle cx="{x}" cy="{y}" r="2.8" fill="#fff8dc"/>'
-
-
-def window(x, y, w, h, inside, name):
-    """A window with a round top; (x, y) is the middle of its sill."""
-    p = f'M{x-w/2} {y} V{y-h+w/2} A{w/2} {w/2} 0 0 1 {x+w/2} {y-h+w/2} V{y} Z'
-    g = f'<clipPath id="{name}"><path d="{p}"/></clipPath><g clip-path="url(#{name})"><rect x="{x-w/2}" y="{y-h}" width="{w}" height="{h}" fill="{NIGHT}"/>{inside}</g>'
-    return g+f'<path d="{p}" fill="none" stroke="{PAPER}" stroke-width="7"/><rect x="{x-w/2-9}" y="{y-2}" width="{w+18}" height="9" fill="{PAPER}"/>'
-
-
-def tube(x1, y1, x2, y2):
-    return line(x1, y1, x2, y2, INK, 13)+line(x1, y1, x2, y2, BRASS, 10)+f'<circle cx="{(x1+x2)/2}" cy="{(y1+y2)/2}" r="4" fill="{INK}"/>'
-
-
-# ---- 1: two windows, two tubes and two lights
-SILL = 268
-b = [f'<rect width="760" height="430" fill="{ROOM}"/>', '<path d="M0 0 H760 V70 C560 6 200 6 0 70 Z" fill="#4f7266"/>', '<rect y="352" width="760" height="78" fill="#a98a62"/>', '<path d="M0 378 H760 M0 404 H760" stroke="#8d7150" stroke-width="1.4"/>']
-low = f'<path d="M100 204 Q160 190 220 200 T320 196 V280 H100 Z" fill="{HILL}"/><path d="M120 250 q14 -12 28 0 q14 -12 28 0 q14 -12 28 0 q14 -12 28 0 V280 H120 Z" fill="#27402f"/>'+glow(206, 256)
-high = f'<path d="M530 204 Q590 192 640 204 T760 200 V280 H530 Z" fill="{HILL}"/><path d="M548 256 q14 -12 28 0 q14 -12 28 0 q14 -12 28 0 q14 -12 28 0 V280 H548 Z" fill="#27402f"/>'+star(584, 172)
-b += [window(180, SILL, 116, 170, low, 'a'), window(580, SILL, 116, 170, high, 'b')]
-b += [line(350, 384, 380, 250, INK, 6), line(410, 384, 380, 250, INK, 6), line(380, 392, 380, 250, INK, 6), line(322, 300, 446, 158, INK, 34), line(322, 300, 446, 158, BRASS, 29), line(314, 309, 326, 296, INK, 18)]
-b += [person(HENRY, 492, 404, 1, -1, 32), f'<rect x="447" y="298" width="7" height="24" fill="{PAPER}" stroke="{INK}"/>', glow(450.5, 292, 3)]
-b += [f'<path d="M58 346 H142 V404 H58 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>', line(58, 366, 142, 366, '#7c5d38'), line(58, 386, 142, 386, '#7c5d38')]
-b += [person('alice', 98, 346, 1.12, 1, 24), tube(126, 240, 176, 252), person('oliver', 672, 404, 1.12, -1, 42), tube(632, 268, 596, 238)]
-b += [person('clara', 268, 408, 1, 1, 24), f'<path d="M303 324 h18 l-3 15 h-12 Z" fill="{BLUE}" stroke="{INK}"/>']
-save('1-windows.svg', 760, 430, b, 'A round room at night. Alice aims a brass tube out of the left window at a lamp low beside a hedge. Oliver aims out of the right window at a light above the far hills. Henry with a candle and Clara with her cup stand beside the telescope')
-
-# ---- 2: the map. Forward is to the right, and the way to the right goes down the page, six times larger
-LW, RW, AD, OD = (0, 0, 45), (10, 0, 45), (1, 10, -2), (1, 20, 1)
+SKY, HILL, GLASS, SHADE = '#cfe3f0', '#b9c99a', '#bcdcea', '#555555'
+TEXT = {
+    'en': dict(
+        c=',', d='.', east='km to the east', north='km to the north', high='height in km', plane='aeroplane', gap='1 km', only='The axis of the heights is stretched.', minutes='minutes',
+        cases=[('They cross', 'one common point'), ('Parallel', 'no common point'), ('The same line', 'all points common'), ('Skew', 'no common point')],
+        path='x + 2y = 7', two='two pens', one='one pencil', lamp='lamp', roof='roof', side='seen from the side', dist='distance', points='x, y and z in metres',
+        road=[('A line', 'a point and an arrow'), ('Two lines', 'cross, parallel, skew'), ('An equation', 'and its normal'), ('A plane', 'two pens or one pencil'), ('A distance', 'along the normal')],
+        titles=['Oliver stands on a tree stump with a saucepan on his head and an umbrella, and two white trails cross above the observatory', 'The map of two flight lines: both go through (24, 10), A after 2 minutes and B after 3 minutes',
+                'From the side, A flies at 9 kilometres and B at 10 kilometres above the same place of the map', 'Four small pictures: two lines that cross, two parallel lines, one line with two names, a road under a bridge',
+                'The line x + 2y = 7 with the step (2, -1) and the normal (1, 2) at a right angle', 'A sheet with two pens in it, and a sheet with a pencil that stands upright on it',
+                'The glass roof through three points on the axes, with a lamp above it, and the distance 0.71 metres along the normal', 'Five steps: a line, two lines, an equation, a plane, a distance']),
+    'vi': dict(
+        c=';', d=',', east='km về phía đông', north='km về phía bắc', high='độ cao (km)', plane='máy bay', gap='1 km', only='Trục độ cao vẽ giãn ra cho dễ nhìn.', minutes='phút',
+        cases=[('Cắt nhau', 'một điểm chung'), ('Song song', 'không có điểm chung'), ('Trùng nhau', 'mọi điểm đều chung'), ('Chéo nhau', 'không có điểm chung')],
+        path='x + 2y = 7', two='hai cây bút mực', one='một cây bút chì', lamp='đèn', roof='mái kính', side='nhìn từ bên cạnh', dist='khoảng cách', points='x, y và z tính bằng mét',
+        road=[('Đường thẳng', 'một điểm, một mũi tên'), ('Hai đường', 'cắt, song song, chéo'), ('Phương trình', 'và pháp tuyến'), ('Mặt phẳng', 'bút mực hoặc bút chì'), ('Khoảng cách', 'theo pháp tuyến')],
+        titles=['Oliver đứng trên gốc cây cụt, đầu đội nồi, tay cầm ô, hai vệt trắng cắt nhau phía trên đài thiên văn', 'Bản đồ hai đường bay: cả hai đi qua (24; 10), A sau 2 phút và B sau 3 phút',
+                'Nhìn từ bên cạnh, A bay ở độ cao 9 kilômét và B ở 10 kilômét phía trên cùng một chỗ của bản đồ', 'Bốn hình nhỏ: hai đường cắt nhau, hai đường song song, một đường có hai tên, con đường dưới cây cầu',
+                'Đường thẳng x + 2y = 7 với bước (2; -1) và vector pháp tuyến (1; 2) vuông góc với nó', 'Một tờ giấy có hai cây bút mực nằm trong, và một tờ giấy có cây bút chì đứng vuông góc trên đó',
+                'Mái kính đi qua ba điểm trên ba trục, ngọn đèn phía trên, và khoảng cách 0,71 mét theo pháp tuyến', 'Năm bước: đường thẳng, hai đường, phương trình, mặt phẳng, khoảng cách']),
+}
 
 
-def on(p, d, t):
-    return tuple(u+t*v for u, v in zip(p, d, strict=True))
+def pair(t, v):
+    return '(' + (t['c'] + ' ').join(str(x).replace('-', '−') for x in v) + ')'
 
 
-def m(p):
-    return 70+2.2*p[1], 58+7*p[0]
+def corner(s, x, y, a, b, k=13):
+    """A right angle at (x, y); a and b are the directions of its sides in degrees, seen on the sheet."""
+    p, q = (k * cos(radians(a)), -k * sin(radians(a))), (k * cos(radians(b)), -k * sin(radians(b)))
+    s.poly([(x + p[0], y + p[1]), (x + p[0] + q[0], y + p[1] + q[1]), (x + q[0], y + q[1])], stroke=INK, width=1.5, closed=False)
 
 
-def dots(p, d, n, c, view, r=2.6):
-    return ''.join(f'<circle cx="{view(on(p, d, t))[0]:.1f}" cy="{view(on(p, d, t))[1]:.1f}" r="{r}" fill="{c}"/>' for t in range(1, n))
+def umbrella(t, num):
+    s = Sheet(700, 420)
+    s.rect(0, 0, 700, 420, SKY)
+    for x1, y1, x2, y2 in ((90, 150, 520, 40), (170, 24, 600, 138)):
+        s.line(x1, y1, x2, y2, '#ffffff', 9)
+        k = hypot(x2 - x1, y2 - y1)
+        c, d = (x2 - x1) / k, (y2 - y1) / k
+        s.poly([(x2 + 34 * c, y2 + 34 * d), (x2 - 6 * d, y2 + 6 * c), (x2 + 6 * d, y2 - 6 * c)], '#ffffff', INK, 1.5)
+        for w in (-1, 1):
+            s.poly([(x2 + 18 * c, y2 + 18 * d), (x2 + 2 * c - 24 * w * d, y2 + 2 * d + 24 * w * c), (x2 + 8 * c, y2 + 8 * d)], '#ffffff', INK, 1.5)
+    s.path('M0 330Q190 296 360 304T700 322V420H0Z', HILL)
+    s.rect(500, 238, 116, 82, SAND, INK, 2)
+    s.path('M494 238A64 58 0 0 1 622 238Z', '#c7ccd1', INK, 2)
+    s.poly([(552, 184), (566, 181), (574, 238), (556, 238)], '#4a5560')
+    s.rect(545, 276, 26, 44, '#9a7b4f', INK, 1.5)
+    s.path('M218 378L226 334H274L284 378Z', '#8a6a45', INK, 2)
+    s.add(f'<ellipse cx="250" cy="334" rx="24" ry="7" fill="#d9bd8c" stroke="{INK}" stroke-width="1.5"/>')
+    s.add(kit.person('oliver', 250, 336, .9, 1, 60))
+    # the saucepan sits on the hair, which is 118 * .9 above the feet
+    s.path('M228 236H272V216Q250 208 228 216Z', '#7d8790', INK, 2)
+    s.line(228, 224, 196, 218, '#7d8790', 6)
+    s.line(270, 262, 316, 176, INK, 3)
+    s.path('M268 172Q290 120 356 158Q350 164 338 168Q326 162 312 174Q296 160 268 172Z', ORANGE, INK, 2)
+    s.add(kit.person('alice', 390, 372, .9, -1, 10), kit.person('abel', 460, 386, .9, -1))
+    return s
 
 
-X, Y = m((20, 200, 0))
-b = ['<rect width="720" height="300" fill="#efe6d0"/>', '<path d="M0 0 H54 Q78 80 58 160 T64 300 H0 Z" fill="#c9cfa8"/>', '<path d="M150 0 Q176 90 152 170 T170 300 H236 Q222 210 240 140 T226 0 Z" fill="#bcd3dd"/>']
-b += [f'<path d="M262 22 H700 V282 H262 Z" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>']
-for p, d, n, c in ((LW, AD, 26, GOLD), (RW, OD, 13, BLUE)):
-    b += [line(*m(p), *m(on(p, d, n)), c, 3), dots(p, d, n, c, m), f'<circle cx="{m(p)[0]}" cy="{m(p)[1]}" r="7" fill="{c}" stroke="{INK}" stroke-width="1.6"/>']
-b += [line(X-13, Y-13, X+13, Y+13, RED, 5), line(X-13, Y+13, X+13, Y-13, RED, 5), text(X, Y+40, '(20, 200)', 17, RED), text(40, 62, '(0, 0)', 14), text(38, 146, '(10, 0)', 14), text(300, 98, '(1, 10)', 15, '#8d6a14'), text(300, 200, '(1, 20)', 15, BLUE)]
-save('2-map.svg', 720, 300, b, 'The map from above. Two straight roads start at two windows, cross the river and the wall, and cross each other inside the white garden at the point (20, 200)')
+def the_map(t, num):
+    s = Sheet(700, 556)
+    p = s.plane(90, 260, 10.4, (0, 50), (-26, 22), grid=False, numbers=False, num=num)
+    for x in (12, 24, 36, 48):
+        s.line(*p(x, -.6), *p(x, .6), INK, 1.5)
+        s.text(p(x, 0)[0] + (0 if x != 12 else 14), p(x, 0)[1] + 20, x, size=14)
+    for y in (-20, -10, 10, 20):
+        s.line(*p(-.6, y), *p(.6, y), INK, 1.5)
+        s.text(p(0, y)[0] - 12, p(0, y)[1] + 5, num(y), at='end', size=14)
+    s.text(690, p(0, 0)[1] + 42, t['east'], at='end', size=15)
+    s.text(104, 28, t['north'], at='start', size=15)
+    x, y = p(24, 10)
+    s.ring(x, y, 17, 17, INK, 2, '4 4')
+    s.text(x - 20, y - 16, pair(t, (24, 10)), at='end', bold=True, size=17)
+    for q, v, colour, side in ((A, FLY_A, BLUE, 1), (B, FLY_B, ORANGE, -1)):
+        s.line(*p(*q[:2]), *p(*at(q, v, 4)[:2]), colour, 3)
+        for k in range(5):
+            a, b = p(*at(q, v, k)[:2])
+            s.dot(a, b, colour, 6)
+            if side == 1:
+                s.text(a + (14 if k == 2 else 4), b + (34 if k == 2 else 24), k, colour, bold=True) if k else s.text(a + 16, b - 12, k, colour, bold=True)
+            else:
+                s.text(a + (18 if k == 3 else 16), b + (-20 if k == 3 else 8), k, colour, at='start', bold=True)
+    e, f = p(48, 20)
+    s.text(e, f - 14, f"{t['plane']} A", BLUE, bold=True)
+    e, f = p(29, 22)
+    s.text(e - 14, f + 2, f"{t['plane']} B", ORANGE, at='end', bold=True)
+    return s
 
 
-# ---- 3: the same two roads in space, with their shadows on the map
-def sp(p):
-    return 60+2.35*p[1]+4.2*p[0], 330+4.2*p[0]-4.6*p[2]
+def from_side(t, num):
+    s = Sheet(700, 310)
+
+    def p(x, z):
+        return 100 + 11 * x, 60 + 100 * (10 - z)
+    s.line(100, 24, 100, 230, INK, 1.8)
+    s.line(100, 230, 680, 230, INK, 1.8)
+    s.line(92, 218, 108, 206, INK, 1.8)
+    s.line(92, 210, 108, 198, INK, 1.8)
+    s.text(112, 30, t['high'], at='start', size=15)
+    s.text(680, 272, t['east'], at='end', size=15)
+    for z in (9, 10):
+        s.text(86, p(0, z)[1] + 5, z, at='end')
+    for x in (0, 12, 24, 36, 48):
+        s.line(p(x, 9)[0], 226, p(x, 9)[0], 234, INK, 1.5)
+        s.text(p(x, 9)[0], 252, x, size=14)
+    x = p(24, 9)[0]
+    s.line(x, 68, x, 152, INK, 2, '5 5')
+    s.text(x - 10, 116, t['gap'], at='end', bold=True)
+    for q, v, colour, name in ((A, FLY_A, BLUE, 'A'), (B, FLY_B, ORANGE, 'B')):
+        z = q[2]
+        s.line(*p(q[0], z), *p(q[0] + 4 * v[0], z), colour, 3)
+        for k in range(5):
+            a, b = p(q[0] + k * v[0], z)
+            s.dot(a, b, colour, 6)
+            s.text(a + (10 if a < 110 else 0), b + (24 if name == 'A' else -13), k, colour, bold=True)
+        a, b = p(q[0] + 4 * v[0], z)
+        s.text(*((a - 4, b - 14, f"{t['plane']} {name}") if name == 'A' else (a + 14, b + 6, f"{t['plane']} {name}")), colour, at='end' if name == 'A' else 'start', bold=True)
+    s.text(100, 298, t['only'], at='start', size=15)
+    return s
 
 
-b = ['<rect width="760" height="440" fill="#f3f5f8"/>', f'<polygon points="{" ".join(f"{u:.1f},{v:.1f}" for u, v in map(sp, ((-5, -10, 0), (-5, 245, 0), (25, 245, 0), (25, -10, 0))))}" fill="#fffef9" stroke="#cfc8b6"/>']
-for p, d, n in ((LW, AD, 22), (RW, OD, 11)):
-    q, e = on(p, d, 0), on(p, d, n)
-    b += [line(*sp((q[0], q[1], 0)), *sp((e[0], e[1], 0)), '#b9b3a6', 4), line(*sp((q[0], q[1], 0)), *sp(q), SOFT, 2, 'stroke-dasharray="4 5"')]
-u, v, g = sp((20, 200, 5)), sp((20, 200, 55)), sp((20, 200, 0))
-b += [line(*g, *v, RED, 2.4, 'stroke-dasharray="6 6"')]
-for p, d, n, c in ((LW, AD, 22, GOLD), (RW, OD, 11, BLUE)):
-    b += [line(*sp(p), *sp(on(p, d, n)), c, 4), dots(p, d, n, c, sp, 3.4), f'<circle cx="{sp(p)[0]}" cy="{sp(p)[1]}" r="7" fill="{c}" stroke="{INK}" stroke-width="1.6"/>']
-b += [line(g[0]-9, g[1]-7, g[0]+9, g[1]+7, RED, 3.4), line(g[0]-12, g[1]+3, g[0]+12, g[1]-3, RED, 3.4), f'<circle cx="{u[0]}" cy="{u[1]}" r="7" fill="{GOLD}" stroke="{INK}"/><circle cx="{v[0]}" cy="{v[1]}" r="7" fill="{BLUE}" stroke="{INK}"/>']
-b += [text(u[0]+14, u[1]-10, '5', 20, '#8d6a14', 'start'), text(v[0]+14, v[1]-12, '55', 20, BLUE, 'start'), text((u[0]+v[0])/2+12, (u[1]+v[1])/2+6, '50', 20, RED, 'start'), text(sp(LW)[0]-12, sp(LW)[1]-12, '45', 17)]
-save('3-space.svg', 760, 440, b, 'The two roads in space. One falls from 45 metres to 5 and the other rises to 55. Straight below them their grey shadows cross on the map, and at the crossing the roads are 50 metres apart')
-
-# ---- 4: the experiment with two pencils under a lamp
-def pencil(x1, y1, x2, y2, c):
-    return line(x1, y1, x2, y2, INK, 11)+line(x1, y1, x2, y2, c, 8)+arrow(x2-(x2-x1)*.02, y2-(y2-y1)*.02, x2+(x2-x1)*.07, y2+(y2-y1)*.07, INK, 3, 14)
-
-
-b = ['<rect width="600" height="330" fill="#f6efe0"/>', '<path d="M60 236 L470 206 L570 300 L130 322 Z" fill="#fffef9" stroke="#cfc8b6" stroke-width="1.5"/>']
-b += [line(190, 286, 440, 236, '#a49d90', 9), line(230, 234, 420, 296, '#a49d90', 9)]
-b += ['<path d="M270 0 H350 L372 34 H248 Z" fill="#4d7c5a" stroke="#3b3a36" stroke-width="1.6"/>', f'<circle cx="310" cy="38" r="13" fill="#fff3b8" stroke="{GOLD}"/>', '<path d="M250 40 L150 330 H500 L370 40 Z" fill="#fff3b8" opacity=".22"/>']
-b += [pencil(190, 214, 420, 168, GOLD), pencil(232, 90, 404, 146, BLUE)]
-b += [line(317, 118, 317, 189, RED, 2, 'stroke-dasharray="5 5"'), line(317, 194, 317, 260, SOFT, 2, 'stroke-dasharray="5 5"')]
-save('4-pencils.svg', 600, 330, b, 'Two pencils under a lamp, one a hand above the other. They do not touch, and their shadows on the paper cross')
-
-# ---- 5: the cloud on the hill
-b = [f'<rect width="760" height="380" fill="{NIGHT}"/>']+[star(x, y, 4) for x, y in ((60, 50), (150, 96), (262, 40), (610, 46), (700, 110), (520, 84))]
-b += ['<path d="M0 380 V330 C160 320 240 190 380 176 C520 190 600 320 760 330 V380 Z" fill="#20342c"/>']
-b += [f'<rect x="330" y="112" width="100" height="70" fill="{STONE}"/><path d="M324 114 A56 50 0 0 1 436 114 Z" fill="#4f7266"/><path d="M352 170 v-22 a9 9 0 0 1 18 0 v22 Z M390 170 v-22 a9 9 0 0 1 18 0 v22 Z" fill="#ffd97a"/>']
-puff = ((250, 186, 62), (318, 208, 70), (400, 202, 74), (480, 204, 66), (546, 214, 52), (200, 222, 48), (360, 160, 42), (430, 158, 44), (290, 160, 40))
-b += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#c3c9d2" opacity=".93"/>' for x, y, r in puff]+['<rect x="160" y="212" width="432" height="58" rx="29" fill="#c3c9d2"/>', '<path d="M352 170 v-22 a9 9 0 0 1 18 0 v22 Z M390 170 v-22 a9 9 0 0 1 18 0 v22 Z" fill="#ffd97a" opacity=".35"/>']
-save('5-cloud.svg', 760, 380, b, 'Night. A grey cloud sits on the hill like a hen, and only the cap of the observatory and two weak yellow windows can be seen')
+def cases(t, num):
+    s = Sheet(700, 250)
+    for i, (word, more) in enumerate(t['cases']):
+        x = 12 + 173 * i
+        s.rect(x, 12, 157, 160, PALE, INK, 1.2, 8)
+        m = x + 78
+        if i == 0:
+            s.line(x + 22, 140, x + 135, 50, BLUE, 4)
+            s.line(x + 22, 60, x + 135, 130, ORANGE, 4)
+            # the common point of both
+            u = (140 - 60) / (90 / 113 + 70 / 113)
+            s.dot(x + 22 + u, 140 - u * 90 / 113, INK, 6)
+        elif i == 1:
+            s.line(x + 22, 120, x + 120, 40, BLUE, 4)
+            s.line(x + 42, 150, x + 140, 70, ORANGE, 4)
+        elif i == 2:
+            s.line(x + 22, 140, x + 135, 48, BLUE, 9)
+            s.line(x + 22, 140, x + 135, 48, ORANGE, 4, '12 10')
+        else:
+            s.poly([(x + 30, 160), (x + 74, 160), (x + 108, 30), (x + 92, 30)], '#e2d3ad')
+            s.line(x + 52, 158, x + 100, 34, BLUE, 4)
+            for u in (24, 128):
+                s.rect(x + u, 92, 10, 58, '#9a9a94')
+            s.poly([(x + 10, 80), (x + 150, 80), (x + 150, 96), (x + 10, 96)], '#c4c4bd', INK, 1.2)
+            s.line(x + 10, 85, x + 150, 85, ORANGE, 4)
+        s.text(m, 200, word, bold=True)
+        s.text(m, 224, more, size=14)
+    return s
 
 
-# ---- the still picture of the play: the eye half way down
-def pv(p, e=.7):
-    return 26+1.62*p[1], 60*e+200*(1-e*e)**.5+6*p[0]*e-3.2*p[2]*(1-e*e)**.5
+def path(t, num):
+    s = Sheet(700, 370)
+    p = s.plane(130, 320, 66, (-1, 7), (0, 4), num=num, names=('x', 'y'))
+    s.line(*p(-.6, 3.8), *p(7.2, -.1), GREY, 7)
+    a = at(START, STEP, 0)
+    s.arrow(*p(*a), *p(*at(START, STEP, 1)), BLUE, 4, head=15)
+    foot = at(START, STEP, 2)
+    s.arrow(*p(*foot), *p(foot[0] + NORMAL[0], foot[1] + NORMAL[1]), ORANGE, 4, head=15)
+    corner(s, *p(*foot), 63.43, 153.43, 14)
+    s.dot(*p(*a), INK, 6)
+    s.dot(*p(*foot), INK, 6)
+    s.text(p(*a)[0] + 8, p(*a)[1] - 14, pair(t, a), at='start', bold=True)
+    s.text(p(*foot)[0] - 6, p(*foot)[1] + 26, pair(t, foot), at='end', bold=True)
+    s.text(p(2.2, 2.4)[0] + 14, p(2.2, 2.4)[1] - 10, 'v = ' + pair(t, STEP), BLUE, at='start', bold=True, size=17)
+    s.text(p(6, 3)[0] + 10, p(6, 3)[1] - 2, 'n = ' + pair(t, NORMAL), ORANGE, at='start', bold=True, size=17)
+    s.text(p(6.6, .2)[0] + 10, p(6.6, .2)[1] - 18, t['path'], at='start', bold=True)
+    return s
 
 
-b = ['<rect width="460" height="300" fill="#f3f5f8"/>']
-for p, d, n, c, k in ((LW, AD, 26, GOLD, 20), (RW, OD, 13, BLUE, 10)):
-    b += [line(*pv(p), *pv(on(p, d, n)), c, 3.4), dots(p, d, n, c, pv, 2.4), f'<circle cx="{pv(p)[0]:.1f}" cy="{pv(p)[1]:.1f}" r="6" fill="{c}" stroke="{INK}"/>', glow(*[round(z, 1) for z in pv(on(p, d, k))], 4, c)]
-b += [line(*pv(on(LW, AD, 20)), *pv(on(RW, OD, 10)), RED, 2, 'stroke-dasharray="5 5"')]
-save('play-still.svg', 460, 300, b, 'Two roads seen half from above. A dashed red line joins the two lamps on them')
+def hold(t, num):
+    s = Sheet(700, 300)
+    for x, name in ((20, 'two'), (370, 'one')):
+        s.poly([(x, 224), (x + 220, 224), (x + 310, 116), (x + 90, 116)], '#fffdf6', INK, 2)
+        s.text(x + 150, 270, t[name], bold=True, size=17)
+        m, n = x + 118, 184
+        if name == 'two':
+            s.arrow(m, n, m + 104, n, BLUE, 7, head=18)
+            s.arrow(m, n, m + 42, n - 50, ORANGE, 7, head=18)
+            s.text(m + 112, n + 6, 'u', BLUE, at='start', bold=True, size=18)
+            s.text(m + 52, n - 44, 'v', ORANGE, at='start', bold=True, size=18)
+        else:
+            for a, b in ((92, 0), (38, -45), (-62, 18)):
+                s.arrow(m + 30, n, m + 30 + a, n + b, GREY, 3, head=12)
+            s.poly([(m + 30, n), (m + 23, n - 20), (m + 37, n - 20)], '#e9c79a', INK, 1.5)
+            s.rect(m + 23, n - 124, 14, 104, ORANGE, INK, 1.5)
+            s.rect(m + 23, n - 134, 14, 11, '#e7a0a0', INK, 1.5)
+            s.poly([(m + 37, n - 12), (m + 53, n - 12), (m + 53, n)], stroke=INK, width=1.5, closed=False)
+            s.text(m + 50, n - 100, 'n', ORANGE, at='start', bold=True, size=18)
+            m += 30
+        s.dot(m, n, INK, 6)
+        s.text(m - 12, n + 24, 'p', bold=True, size=18)
+    return s
+
+
+def roof(t, num):
+    s, u = Sheet(700, 370), 88
+
+    def p(x, y, z):
+        return 160 + u * y - .5 * u * x, 190 - 1.25 * u * z + .42 * u * x
+    for e, name in (((3.5, 0, 0), 'x'), ((0, 2.45, 0), 'y'), ((0, 0, 1.4), 'z')):
+        s.arrow(*p(0, 0, 0), *p(*e), INK, 1.8, head=9)
+        a, b = p(*e)
+        s.text(a + (-12 if name != 'y' else 12), b + 6, name, italic=True)
+    s.poly([p(*q) for q in ROOF], GLASS, BLUE, 2.5, .72)
+    # the pole goes straight up from the glass, where z = 1/6
+    s.line(*p(1, 1, 1 / 6), *p(*LAMP), '#8a6a45', 5)
+    s.line(*p(*LAMP), *p(*FOOT), ORANGE, 4)
+    s.dot(*p(*FOOT), INK, 4)
+    s.dot(*p(*LAMP), '#e0b400', 9)
+    s.text(p(*LAMP)[0] + 16, p(*LAMP)[1] - 10, f"{t['lamp']} {pair(t, LAMP)}", at='start', bold=True)
+    for q, dx, dy, side in zip(ROOF, (14, 0, 14), (20, 26, -4), ('start', 'middle', 'start'), strict=True):
+        s.dot(*p(*q), BLUE, 5)
+        s.text(p(*q)[0] + dx, p(*q)[1] + dy, pair(t, q), BLUE, at=side, bold=True, size=15)
+    s.text(190, 354, t['points'], size=15)
+    # the side view keeps true lengths: 105 for one metre, in the plane of the lamp, its foot and (3, 0, 0)
+    k, x, y, a = 105, 405, 262, 16
+    long = hypot(*minus(FOOT, ROOF[0]))
+    assert abs(hypot(long, GAP) - size(minus(LAMP, ROOF[0]))) < 1e-9
+    c, d = cos(radians(a)), sin(radians(a))
+
+    def q(m, n):
+        return x + k * (m * c - n * d), y - k * (m * d + n * c)
+    s.line(*q(-.25, 0), *q(2.7, 0), GLASS, 12)
+    s.line(*q(-.25, 0), *q(2.7, 0), BLUE, 2.5)
+    s.arrow(*q(0, 0), *q(long, GAP), GREY, 3, '7 5', head=13)
+    s.line(*q(long, 0), *q(long, GAP), ORANGE, 5)
+    corner(s, *q(long, 0), a + 90, a + 180, 13)
+    s.dot(*q(long, GAP), '#e0b400', 9)
+    s.dot(*q(0, 0), BLUE, 5)
+    s.text(q(0, 0)[0] + 2, q(0, 0)[1] + 28, pair(t, ROOF[0]), BLUE, bold=True, size=15)
+    s.text(q(long, GAP)[0], q(long, GAP)[1] - 16, t['lamp'], bold=True)
+    s.text(q(1.0, GAP / 2)[0] - 6, q(1.0, GAP / 2)[1] - 14, pair(t, minus(LAMP, ROOF[0])), SHADE, bold=True, size=15)
+    s.text(q(long, .3)[0] + 10, q(long, .3)[1] + 2, '5/7', ORANGE, at='start', bold=True, size=18)
+    s.text(q(1.3, 0)[0] + 6, q(1.3, 0)[1] + 30, t['roof'], BLUE, bold=True)
+    s.text(540, 354, t['side'], size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (umbrella, the_map, from_side, cases, path, hold, roof, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
