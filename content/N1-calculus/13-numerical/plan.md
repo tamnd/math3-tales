@@ -1,6 +1,6 @@
 # Plan: A Number before Noon
 
-N1, Chapter 13, sections 13.1 to 13.6 and the workshop. This page is for writers. The place is a sluice on the Long River: a house, a pool, an iron gate and a brass machine with a crank. The only guest is the keeper of the sluice, a thin man with an oil can, who has no name. In Vietnamese he is always "bác giữ cống". At noon he rings a bell and turns the gate to the number that he has, right or wrong. So each morning of one week needs a number before noon. The tales share the house and the bell, and each has its own number. There is no plot across them.
+N1, Chapter 13, sections 13.1 to 13.6 and the workshop. This page is for writers. The place is a sluice on the Long River: a house, a pool, an iron gate and a brass machine with a crank. The only guest is the keeper of the sluice, a thin man with an oil can, who has no name. In Vietnamese he is always "bác giữ cống". The gate slides sideways, and the sill of the gate leaks. At noon he rings a bell and turns the gate to the number that he has, right or wrong. So each morning of one week needs a number before noon. The tales share the house and the bell, and each has its own number. There is no plot across them.
 
 The first question comes from Chapter 12: and if there is no formula at all, and the number is needed before noon? The question of the chapter is: how does one get a number without a formula, and how does one know how wrong it is? The last question goes to Chapter 14: each model is smooth, so can the last one have a cliff?
 
@@ -21,7 +21,7 @@ The shared numbers: the machine has four windows, so it keeps four digits. The b
 | 13.2 | The bound is regular, the true error is not. A middle can be better than the next one | Each step is nearer than the last | 1.125 is nearer than the two middles after it |
 | 13.2 | It needs a change of sign and no jump | Halving finds each root | A curve that only touches, and a curve with a jump |
 | 13.2 | It ends where the machine ends, so count the steps | Longer is always better | Between 1.134 and 1.135 there is no window |
-| 13.3 | A fixed point can be found by putting the answer in again | The question must be solved for x first | The gate that shall just touch the water |
+| 13.3 | A fixed point can be found by putting the answer in again | The question must be solved for x first | The gate that shall stand as far open as the water is deep |
 | 13.3 | The same equation can be written in two ways. One settles, the other flies apart | Each form with the right fixed point works | Oliver's rule makes the gate bang, open and shut |
 | 13.3 | It settles if the rule pulls all pairs together by one factor below 1. The slope tells the factor | The fixed point is there, so one gets there | Two runs whose distance shrinks to at most 0.65 of itself |
 | 13.3 | The length of the last move bounds the error, without knowing the answer | One cannot know the error without the truth | When may the keeper take his hand off the wheel? |
