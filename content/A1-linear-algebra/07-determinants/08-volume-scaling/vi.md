@@ -1,252 +1,188 @@
 ---
 title: Khi cả thế giới co lại
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Tờ giấy đất nằm trên chiếc bàn gấp của cô Gwen, và hai con số bị ngỗng ăn mất đã trở về chỗ cũ. Thửa ruộng rộng năm ô và có hai con dấu. Ông Gregory đã ký lúc giữa trưa. Nhưng rồi con ngỗng đi bơi, và bà Queenie đặt bút xuống, vì trong giấy không có cái ao nào. Ông thư ký ngồi chờ trên thành giếng. Ông sẽ chờ đến khi mặt trời lặn, và không thêm một phút nào.
+Thị trấn nằm trên một tấm ván dài bằng cái giường, và nhà thờ của nó cao bằng cái ấm trà. Giáo sư dựng nó vào một mùa đông ông tìm mãi không ra cặp kính, nên phố xá hơi xiêu vẹo, còn tiệm bánh thì có đến hai cửa trước. Thứ gì ở đây cũng được đo vừa khít. Quanh quảng trường quấn một dải ruy băng, mái tiệm bánh mới sơn, và trong lò có một cái khuôn đựng đúng một thìa bột.
+
+Cái núm bên mép ván đang chỉ số $1$. Oliver chưa ăn sáng. Cậu nhìn ổ bánh, rồi vặn núm sang số $2$. Lập tức thị trấn dài gấp đôi, rộng gấp đôi, cao gấp đôi, và không còn nhét vừa cái tủ nữa. Chỉ có ruy băng, sơn và bột là không lớn lên, vì chúng được lấy từ căn bếp thật. Thế là phải đặt mua lại. Thị trấn gấp đôi, Oliver ghi, vậy ruy băng gấp đôi, sơn gấp đôi, bột gấp đôi. Khi cả thế giới quanh nó to gấp đôi thì một vật to lên bao nhiêu?
+
+![Hình 1. Một đoạn ruy băng, một mảng mái và một ổ bánh, khi núm ở số 1 và khi núm ở số 2.](figs/01-vi.svg)
+
+## Ruy băng, sơn và bột
+
+Ruy băng thì đúng. Dải ruy băng chỉ có chiều dài, mà chiều dài đã tăng gấp đôi.
+
+Sơn thì mới được nửa mái đã hết. Mái nhà có cả dài lẫn rộng. Đặt mái cũ lên mái mới, ta thấy bên cạnh còn chỗ cho một mái nữa, và phía sau còn chỗ cho hai mái nữa. Vậy cần bốn lon sơn.
+
+Bột còn thiếu nhiều hơn. Khuôn mới chứa được tám ổ bánh cũ: bốn ổ ở lớp dưới, bốn ổ ở lớp trên.
+
+::: {.verse}
+**Bác thợ bánh tính nhầm**
+
+| Thị trấn to gấp đôi,
+| Bác thợ bánh cười khà:
+| "Ruy băng, sơn và bột,
+| Cứ gấp đôi thôi mà!"
+|
+| Ruy băng quấn vừa khít,
+| Mái nhà sơn dở dang:
+| Hai lon còn thiếu nửa,
+| Bốn lon mới đàng hoàng.
+|
+| Hai thìa bột trong khuôn
+| Nằm lọt thỏm, buồn thay:
+| Phải thêm sáu thìa nữa
+| Bánh mới đầy khuôn này.
 :::
 
-"Cái ao kia," ông thư ký nói, tay lật một trang trong sổ của những Người Đo Đất Đầu Tiên. "Nó ở đấy từ bao giờ?"
+Cổng nào kéo mọi chiều theo cùng một hệ số $s$ thì có ma trận $sI$: trên đường chéo chính là $s$, các chỗ khác là $0$. Theo truyện 7.3, định thức của nó là tích các số trên đường chéo, và mỗi chiều góp một thừa số $s$:
 
-"Từ xưa," ông Gregory nói.
+$$\det(sI_n)=s^n$$
 
-"Nó khoét vào đá, y như cái giếng," bà Queenie nói. "Đất trôi thì trôi, nó không trôi. Mà hình nó như quả trứng."
+Ở đây $I_n$ là ma trận đơn vị có $n$ hàng, mỗi chiều một hàng.
 
-"Trong sổ không có quả trứng nào."
+| Núm vặn | Ruy băng, $s$ | Sơn, $s^2$ | Bột, $s^3$ |
+|---:|---:|---:|---:|
+| 1/2 | 1/2 | 1/4 | 1/8 |
+| 1 | 1 | 1 | 1 |
+| 2 | 2 | 4 | 8 |
+| 3 | 3 | 9 | 27 |
 
-Mọi người cùng cúi xuống trang sổ. Có hình vuông, có hai mũi tên, bên cạnh là con số năm nhỏ bằng đồng. Ngoài ra chẳng có gì, trừ một cái vòng màu nâu ở góc dưới bên phải.
+Cho nên nói "to gấp đôi" thì chưa nói được gì, chừng nào chưa biết ta đang đo cái gì. Cũng vì thế mà chân voi không giống chân chuột. Một con vật to gấp đôi theo mọi chiều thì nặng gấp tám, nhưng nếu cưa ngang xương chân, vết cưa chỉ rộng gấp bốn. Con vật lớn phải có chân to hơn hẳn chân chuột soi qua kính lúp.
 
-"Cái ấy là ông nội tôi," ông Gregory nói và đỏ mặt. "Cụ uống trà, cứ tiện đâu là đặt chén xuống đấy."
+## Chín phần mười của mọi thứ
 
-Alice nhìn cái vòng. Rồi cô nhìn ra ngọn đồi.
+Ai cắt đi một phần mười cái bánh thì còn lại chín phần mười. Bác đo đất cho rằng tính bánh như thế là đủ. Nhưng cái núm không cắt bánh thành miếng. Ở số $0{,}9$, nó làm cái bánh ngắn đi, hẹp đi và thấp đi, chiều nào cũng bớt một phần mười, và bánh chỉ còn $0{,}9^3=0{,}729$. Hơn một phần tư đã biến mất.
 
-"Ông Gregory ơi," cô nói, "cháu nghĩ đấy không phải vết chén đâu ạ."
+Một danh sách có một trăm con số là một mũi tên có một trăm chiều. Không ai nướng được cái bánh nhiều chiều đến thế, nhưng người làm việc với những danh sách dài thì ngày nào cũng gặp nó trên giấy. Bớt mỗi chiều một phần mười, ta còn lại
 
-![Hình 1. Trang sổ, và thửa ruộng trên đồi. Con ngỗng thì xem trước rồi.](figs/1-ring.svg)
+$$0{,}9^{100}\approx0{,}000027$$
 
-## Trong sổ thì tròn
+Như vậy là chưa đến ba phần nghìn của một phần trăm. Hầu như mọi thứ trong cái hộp ấy đều nằm sát vách. Ai chỉ gọt đi một lớp mỏng ở mọi phía thì đã vứt gần hết cả hộp.
 
-Cô Gwen đo trên trang sổ. Tới tâm cái vòng, phải đi bảy phần mười cạnh xanh và ba phần mười cạnh đỏ. Rồi cô xuất phát từ hòn đá góc, đi bảy phần mười bức tường, và ba phần mười hàng rào ngày xưa. Cô bị ướt chân.
+![Hình 2. Phần còn lại khi mỗi chiều giữ chín phần mười. Đường cong xuống sát số 0.](figs/02-vi.svg)
 
-"Họ có vẽ nó vào đây," cô quay lại nói. "Thế mà sáu mươi năm nay mình cứ lấy giẻ lau."
+## Cái ao không có cạnh
 
-Cái vòng thì dễ đo. Nó là hình tròn, bề ngang hơn mười bước một chút, mà với hình tròn thì Oliver có sẵn quy tắc. "Bán kính nhân bán kính nhân pi. Tám mươi bước vuông ạ." Cả ô vuông trong sổ là hai mươi nhân hai mươi, tức bốn trăm. Vậy cái vòng chiếm một phần năm ô.
+Bác đo đất chẳng để ý gì đến tiệm bánh. Bác đứng trước cái ao. Ao tròn vành vạnh, bán kính một gang, và theo công thức hình tròn thì diện tích là $\pi\approx3{,}14$ gang vuông. Bác muốn cho ao đi qua cánh cổng
 
-"Mà con số bằng đồng là năm," cô Gwen nói. "Vậy cái ao trên đồi rộng năm lần tám mươi. Bốn trăm. Đúng một ô."
+$$A=\begin{pmatrix}2&1\\0{,}5&1{,}5\end{pmatrix},\qquad\det A=2\times1{,}5-1\times0{,}5=2{,}5$$
 
-"Một con ngỗng," ông Gregory nói.
+và ở bên kia hiện ra một cái ao hình bầu dục, tức là một hình elip. Con số $2{,}5$ vốn nói về một ô vuông biến thành hình bình hành. Nó lấy quyền gì mà nói về ao?
 
-"Khoan," bà Queenie nói. "Con số của các người là để cho *hình vuông*. Hình vuông trong sổ thành thửa ruộng, chuyện ấy tôi hiểu rồi. Nhưng cái này tròn! Mà ra ngoài kia nó còn chẳng tròn nữa, nó là quả trứng. Ai bảo tôi rằng số năm của các người đúng cho cả trứng?"
+Alice giăng lên mặt ao một tấm lưới ô vuông nhỏ. Mỗi ô nhỏ chỉ là ô vuông đơn vị vẽ bé lại và đặt ở chỗ khác. Cổng làm với ô nào cũng như nhau: mỗi ô thành một hình bình hành nhỏ, và các hình bình hành ấy bằng nhau cả. Mỗi hình rộng gấp $2{,}5$ lần ô vuông của mình. Vì thế gộp tất cả các ô nằm trọn trong nước, ta cũng được gấp $2{,}5$ lần, và gộp tất cả các ô có chạm vào nước cũng vậy. Diện tích ao nằm giữa hai tổng ấy, trước cổng cũng thế mà sau cổng cũng thế.
 
-Không ai bảo được. Ba điều luật không có lấy một chữ nào về trứng.
+![Hình 3. Tấm lưới đi qua cổng cùng với cái ao. Ô đậm nằm trọn trong nước, ô nhạt bị bờ ao cắt ngang.](figs/03-vi.svg)
 
-Bạn nghĩ sao? Cái ao rộng đúng gấp năm lần cái vòng, hay hơn một chút, hay kém một chút? Hãy nói ra đi đã, rồi hãy xem.
+| Cạnh của ô nhỏ | Ao tròn: ít nhất, nhiều nhất | Elip: ít nhất, nhiều nhất |
+|---:|---:|---:|
+| 1/2 | 1 đến 4 | 2,5 đến 10 |
+| 1/5 | 2,40 đến 3,52 | 6,00 đến 8,80 |
+| 1/10 | 2,76 đến 3,44 | 6,90 đến 8,60 |
+| 1/50 | 3,06 đến 3,21 | 7,64 đến 8,02 |
 
-::: {.play #pond-maker}
-![](figs/play-still.svg)
+Lưới càng mau thì hai con số càng sát nhau. Chỉ có một số nằm giữa chúng với mọi tấm lưới, dù mau đến đâu. Với hình elip, số ấy là $2{,}5\times\pi\approx7{,}85$. Cách này dùng được cho mọi cái ao mà ta kẹp được bờ giữa những ô nhỏ như vậy, và cho cả mảnh đất có hàng rào ngoằn ngoèo. Truyện 7.1 đã hứa điều này. Mỗi cổng chỉ cần một con số cho mọi mảnh đất, vì mảnh đất nào cũng ghép từ những ô nhỏ.
 
-**Cái ao rộng ra bao nhiêu?** Bên trái là trang sổ, có cái vòng rộng 80 bước vuông. Bên phải là thứ mà cánh cổng làm ra từ nó. Trước hết hãy đoán cái ao trên đồi rộng bao nhiêu bước vuông. Rồi hãy chia trang sổ thành những ô nhỏ hơn và đếm. Mảnh sẫm nằm trọn trong nước, mảnh nhạt thì bị bờ ao cắt. Có năm cánh cổng. Nếu chơi trên giấy, hãy vẽ một hình tròn lên giấy kẻ ô, rồi đếm những ô trọn vẹn và những ô bị cắt.
+Nếu định thức âm, thị trấn hiện ra như trong gương. Khi ấy kim đồng hồ nhà thờ quay ngược, nhưng cái ao chỉ có độ lớn chứ không có dấu. Vậy ta bỏ dấu trừ đi: $\operatorname{area}(A(S))=|\det A|\operatorname{area}(S)$. Ở đây $S$ là một mảnh đất bất kỳ, $A(S)$ là cái hiện ra sau cổng, và $\operatorname{area}$ là diện tích. Trong không gian, thể tích cũng theo đúng công thức ấy.
+
+## Điều con số không nói
+
+Trong tủ có ba cánh cổng cùng mang số $4$. Hai cổng chỉ kéo dọc theo các trục, một cổng kéo $2$ và $2$, cổng kia kéo $4$ và $1$. Người ta viết các ma trận ấy là $\operatorname{diag}(2,2)$ và $\operatorname{diag}(4,1)$: các số này nằm trên đường chéo chính, chỗ khác là $0$. Cổng thứ ba có hai hàng $(1,3)$ và $(0,4)$. Oliver cho cái ao tròn đi qua cả ba, và cậu chờ ba cái ao giống hệt nhau.
+
+![Hình 4. Ba cánh cổng cùng số 4, và cái ao tròn sau khi qua từng cổng.](figs/04-vi.svg)
+
+Cổng thứ nhất cho một hình tròn lớn hơn, cổng thứ hai cho một con mương, cổng thứ ba cho một hình elip nằm nghiêng. Cả ba có diện tích mặt nước bằng nhau. Định thức là một con số tính ra từ bốn con số, nên không thể nhớ hết cả bốn. Nó cho biết nhiều hay ít, và hình có bị lật hay không. Nó không cho biết hình dạng.
+
+Khi bằng $0$, nó cũng không cho biết còn lại cái gì. Giáo sư bấm nút, và cổng $\operatorname{diag}(2,3,0)$ lấy mất chiều cuối cùng của thị trấn. Nhà thờ, tiệm bánh và ổ bánh thành một tấm bản đồ phố. Định thức là $2\times3\times0=0$, và đúng là trên tờ giấy chẳng còn chút bột nào. Nhưng bản thân tờ giấy lại rộng gấp $6$ lần tấm ván lúc trước. Số $0$ chỉ nói về thể tích. Diện tích thì vẫn có thể còn.
+
+![Hình 5. Thị trấn thành một tờ giấy. Thể tích bằng 0, nhưng tờ giấy vẫn có diện tích.](figs/05-vi.svg)
+
+## Cánh cổng cong
+
+Từ đầu đến giờ, qua cổng nào thì phố thẳng vẫn thẳng, và những ô bằng nhau vẫn thành những hình bằng nhau. Cánh cổng cuối cùng trong tủ thì khác. Nó giữ nguyên bề ngang $x$ và bình phương độ cao:
+
+$$F(x,y)=(x,y^2)\qquad\text{với }y\ge0$$
+
+Những con phố ở độ cao $0$, $1$, $2$ và $3$ chuyển đến độ cao $0$, $1$, $4$ và $9$. Khu nhà giữa hai phố đầu giữ nguyên diện tích, còn khu nhà giữa hai phố cuối rộng gấp $5$ lần. Không con số nào đúng cho cả thị trấn.
+
+![Hình 6. Những khu nhà bằng nhau hiện ra to nhỏ khác nhau.](figs/06-vi.svg)
+
+Nhưng ta thử nhìn một ô vuông thật nhỏ ở độ cao $y$, cạnh $h$. Bề ngang của ô vẫn là $h$. Chiều cao thành $(y+h)^2-y^2=2yh+h^2$. Vậy ô ấy rộng gấp $2y+h$ lần, và khi $h$ bé tí thì con số này gần bằng $2y$.
+
+| Độ cao $y$ | Hệ số khi cạnh $0{,}1$ | Hệ số khi cạnh $0{,}01$ | $2y$ |
+|---:|---:|---:|---:|
+| 0,5 | 1,1 | 1,01 | 1 |
+| 1 | 2,1 | 2,01 | 2 |
+| 2 | 4,1 | 4,01 | 4 |
+| 3 | 6,1 | 6,01 | 6 |
+
+Ở gần mỗi chỗ, cổng cong làm gần giống một cổng có ma trận, ở đây là ma trận có $1$ và $2y$ trên đường chéo chính. Định thức của ma trận này, $2y$, là con số của riêng chỗ ấy. Tên của nó là **định thức Jacobi**. Điều kiện $y\ge0$ là cần thiết: nếu có cả độ cao âm thì phố ở $-1$ và phố ở $1$ cùng rơi vào độ cao $1$, và thị trấn chồng lên chính mình.
+
+Bạn đã gặp một cánh cổng như vậy trên tường lớp học. Tấm bản đồ phẳng của trái đất tròn không thể giữ đúng cả độ lớn lẫn hình dạng. Bản đồ đi biển thường dùng giữ hình dạng của những vùng nhỏ và để cho diện tích phình ra. Ở vĩ độ bốn mươi lăm, con số của nó là $2$, còn ở vĩ độ sáu mươi là $4$. Vậy một nước ở đó được vẽ rộng gấp bốn lần một nước bằng nó nằm ở xích đạo. Biết con số của từng nơi, ta chỉ việc chia.
+
+![Hình 7. Ba nước rộng bằng nhau, và hình của chúng trên bản đồ đi biển.](figs/07-vi.svg)
+
+## Con đường đã đi
+
+![Hình 8. Một ý tưởng, năm bước.](figs/08-vi.svg)
+
+Buổi tối, Oliver vặn núm về số $1$. Thị trấn lại chui vào tủ. Bột thì không co lại theo, và bác thợ bánh, với tám thìa bột trong cái khuôn một thìa, có bánh mì dính lên tận trần nhà. Mặt trong cánh cửa tủ, giáo sư đã viết sẵn:
+
+::: {.verse}
+**Viết trên cửa tủ**
+
+| Vặn cho dài rộng gấp đôi,
+| Mái thì gấp bốn, nồi xôi tám lần.
+| Mỗi chiều chỉ bớt một phần,
+| Trăm chiều gộp lại còn gần như không.
+| Ao tròn chia nhỏ mà trông,
+| Ô sao ao vậy, khỏi mong khác gì.
+| Số không, mọi thứ phẳng lì,
+| Thành tờ giấy mỏng, bột mì còn đâu.
+| Cổng cong, số chẳng như nhau,
+| Phố nào số ấy, trước sau rạch ròi.
 :::
 
-## Cái ao làm bằng ô vuông
-
-Alice đã mượn giấy kẻ ô của giáo sư và đang ướm nó lên cái vòng. Cô vẫn còn nghĩ đến món mộc qua đóng bánh của bà Queenie. Bánh ấy làm bằng các lát. Thế ao thì làm bằng gì?
-
-"Cháu cắt nó ra được không ạ?" cô nói.
-
-"Cắt cái ao?" ông thư ký hỏi.
-
-"Cắt cái vòng thôi ạ." Cô kẻ ngang trang sổ, hai mươi hàng, hai mươi cột, cho đến khi mỗi ô nhỏ là một bước nhân một bước. "Nhìn này. Ô này nằm trong nước, ngay giữa. Nó là hình vuông. Nó có tròn chút nào đâu."
-
-"Vuông tí tẹo," bà Queenie nói.
-
-"Nhưng cánh cổng có chê bé đâu ạ! Nó biến ô ấy thành một thửa ruộng nghiêng nhỏ, rộng gấp năm. Ô bên cạnh cũng thế. Ô *nào* cũng rộng gấp năm." Cô đặt ngón tay lên hết ô này đến ô khác. "Sáu mươi ô nằm trọn trong nước. Vậy trên đồi có ít nhất ba trăm bước ao."
-
-"Thế còn chỗ bờ?" bà Queenie hỏi. "Chỗ ấy cháu cắt ngang nó rồi."
-
-Đúng thế thật. Bốn mươi tư ô nửa ướt nửa khô. Cho chắc, Alice đếm luôn cả chúng. "Một trăm linh tư. Vậy nhiều nhất là năm trăm hai mươi."
-
-"Ba trăm hay năm trăm hai mươi," ông thư ký nói. "Thế thì tôi viết sao được."
-
-"Thì cháu cắt nhỏ nữa," Alice nói.
-
-Cô chia đôi mọi ô. Bây giờ cái ao rộng ít nhất 355 bước và nhiều nhất 460. Cô chia đôi lần nữa, và nó nằm giữa 375 và 426. Dải nhạt màu dọc bờ mỗi lúc một mỏng, và thứ gì đã kẹt giữa hai con số ấy thì không chạy đi đâu được nữa. Trong cái vòng, nó là tám mươi. Trên đồi, nó là năm lần tám mươi.
-
-"Tròn hay không thì cũng thế thôi," Alice nói. "Miễn là ô đủ nhỏ, *cái gì* cũng làm bằng ô vuông. Cả quả trứng cũng vậy."
-
-![Hình 2. Mỗi ô nhỏ thành một thửa ruộng nhỏ, rộng gấp năm. Vì thế cả cái ao cũng vậy.](figs/2-squares.svg)
-
-Bà Queenie nhìn cái vòng rất lâu. "Trong bản vẽ của *tôi*, con số là trừ năm," bà nói. "Thế ao của tôi còn ít hơn cả không có gì à?"
-
-"Không đâu ạ," Oliver nói. "Dấu trừ chỉ bảo là trang sổ bị lật lại. Nhìn nước từ phía sau thì nước có vơi đi đâu."
-
-"Bốn trăm," ông thư ký viết. "Nghĩa là một." Rồi ông đậy nắp bút. "Bây giờ phải đưa nó vào ngôi làng đã."
-
-## Ngôi làng trên bàn
-
-Ngôi làng nằm trong tòa tháp của lâu đài, tòa tháp phải chui qua tủ áo mới vào được. Nó nằm trên một cái bàn. Đủ cả, bến tàu với mười ba bậc đá, cửa hàng của Edmund, mái nhà giáo sư có chiếc chong chóng. Ba trăm năm nay, mỗi đời thư ký đẽo một ngôi nhà. Ở mép bàn có cái núm bằng đồng, đang chỉ vào số 1.
-
-"Cái này để làm nó to ra hay nhỏ đi," ông thư ký nói. "Dùng khi khám mái nhà."
-
-Ông lấy thìa khoét một chỗ trũng trên đồi, dài dài như quả trứng, và Oliver cầm bình rót nước vào. Ao đầy. Vừa đúng một bình.
-
-"Giờ thì vặn sang hai cho dễ nhìn," ông thư ký nói và xoay cái núm.
-
-Tiếng ù ù vang lên. Ngôi làng lớn dần, con đường nào cũng dài gấp đôi, ống khói nào cũng cao gấp đôi. Một bình nước lúc nãy nằm dưới tận đáy ao như một vũng con.
-
-"To gấp đôi," Oliver nói. "Thế thì thêm một bình nữa."
-
-Máy bơm ở trong gian bếp nằm trong gian bếp kia, xuống bốn tầng cầu thang. Cậu lấy thêm một bình. Vũng nước trông chẳng khác gì mấy. Cậu lấy thêm một bình nữa. Sau bình thứ năm thì cậu thôi không nói gì. Đến lúc ao đầy, trong ao có tám bình nước, còn Oliver nằm dài trên sàn.
-
-"To *gấp đôi* cơ mà," cậu nói với trần nhà.
-
-"Dài gấp đôi," Alice nói. "Rộng cũng gấp đôi. Sâu cũng gấp đôi." Cô đưa cậu cái khăn tay. "Hai nhân hai nhân hai. Mái nhà thì chỉ có hai lần hai thôi. Sơn mái nhà thì tốn gấp bốn."
-
-![Hình 3. Núm chỉ vào một, và núm chỉ vào hai. Số bình nước do Oliver đếm.](figs/3-village.svg)
-
-"Mùa đông thì phải đậy nắp," ông thư ký nói. "Muốn đậy được thì phải nhỏ hơn một chút xíu. Chín phần mười."
-
-"Lần này cháu làm đúng cho xem," Oliver nói và ngồi dậy. Ông thư ký vặn núm về một, chỗ nước thừa chảy đi theo một cái ống nhỏ. Bây giờ trong ao có mười cốc nước. "Cái gì cũng nhỏ đi một phần mười. Vậy trong ao thừa một phần mười." Cậu múc ra một cốc, ngắm nghía cẩn thận, rồi uống luôn. "Vặn đi ạ."
-
-Ông thư ký vặn. Tiếng ù ù vang lên, và gần hai cốc nước tràn qua mép bàn vào đôi giày đẹp của ông.
-
-Trong tháp im phăng phắc.
-
-"Chín phần mười," Oliver chậm rãi nói. "Rồi chín phần mười của *chỗ ấy*. Rồi lại chín phần mười *nữa*." Cậu lấy ngón tay viết lên mặt bàn ướt.
-
-$$0{,}9\cdot0{,}9\cdot0{,}9=0{,}729$$
-
-"Chỉ còn chỗ cho hơn bảy cốc một chút. Mất hơn một phần tư rồi! Mà không ai thấy, vì nhà nào trông cũng vẫn đâu vào đấy."
-
-"Đấy là có ba phương," giáo sư Abel đứng ở cửa nói. Ông vừa chui qua tủ áo lên, trên vai còn mắc một cái móc áo. "Thử tưởng tượng một thế giới có một trăm phương xem."
-
-Oliver ngồi tính, và phải viết hết cả mép bàn. Mỗi cạnh chỉ ngắn đi có một phần mười. Thế mà mười cốc nước chỉ còn lại đúng một giọt.
-
-"May mà cháu không phải đổ đầy cái ao đó," cậu nói.
-
-## Con số cuối cùng
-
-Họ chạy xuống đồi. Mặt trời đã treo ngay trên mặt nước, đỏ như quả mộc qua trong mứt.
-
-*Trong ruộng có một cái ao, ở trong sổ là hình tròn. Ao rộng một ô. Còn lại là cỏ và mộc qua, bốn ô, mỗi bên hai ô.*
-
-"Thế còn cái ao?" ông Gregory hỏi.
-
-"Ao là của con ngỗng," bà Queenie nói, và ký tên.
-
-Ông thư ký hà hơi vào con dấu rồi ấn xuống. Đúng lúc ấy mặt trời chạm mặt nước. Bà Queenie vào nhà, mang ra một đĩa mộc qua đóng bánh mời tất cả, và đưa lát đầu tiên cho ông Gregory. Lát ấy cắt thẳng, không nghiêng.
-
-![Hình 4. Chiều tối Chủ nhật. Giấy đã ký.](figs/4-evening.svg)
-
-Oliver không ăn. Cậu đứng đó, tay cầm lát bánh, mắt nhìn cái ao.
-
-"Đi vào là một thứ tròn," cậu nói. "Đi ra là một quả trứng."
-
-"Mình vừa nói xong còn gì," Alice nói.
-
-"Không. Ở *đại sảnh* cơ! Trên cánh cổng cuối cùng ấy. Bài thơ ở đó nói về một thứ tròn và một quả trứng. Bên cạnh có con số bằng đồng, treo cao tít, mà chẳng ai biết nó là số *của cái gì*." Cậu quay sang giáo sư. "Nó không phải số thứ tự của cánh cổng đâu ạ. Có ai đánh số ở đấy đâu. Nó nói quả trứng rộng gấp mấy lần thứ tròn kia!"
-
-Giáo sư đang định châm tẩu. Ông quên luôn. "Vậy nó là số mấy?" ông hỏi.
-
-"Cháu không biết," Oliver nói. "Nó đen quá. Nhưng bây giờ cháu biết nếu đọc được thì mình đọc được điều gì."
-
-"Thế có mở được cổng không ạ?" Alice hỏi.
-
-Mọi người nghĩ một lúc. Con số nói quả trứng rộng bao nhiêu. Nó không nói quả trứng dài bao nhiêu, hẹp bao nhiêu, cũng không nói quả trứng nằm quay về đâu.
-
-"Không," giáo sư nói. "Muốn thế thì phải biết chuyện gì xảy ra với các *phương*." Ông tìm quyển sổ tay và ghi vài chữ, giữa hai trang sổ có một cánh hoa xanh ép khô. "Chắc tối nay ông thức muộn thêm một chút. Nhà mình còn tấm cao su ấy không nhỉ?"
+Vậy là một con số đã đủ cho khu vườn, kho thóc, ngọn tháp, bãi cỏ và cái ao, và từ nay chương nào nó cũng sẽ đi cùng chúng ta. Giáo sư đi ngủ, để lại trên bàn chiếc chìa khóa của gian nhà lớn. Bên cạnh là một cỗ bài, bốn cọng rơm và mấy chữ cho bọn trẻ: trước khi mở một cánh cổng, các cháu có nói được nó sẽ làm gì không?
 
 ## Bí mật toán học
 
-Cánh cổng $A$ biến mỗi ô nhỏ của trang sổ thành một thửa ruộng nhỏ, và thửa nào cũng rộng gấp $|\det A|$ lần. Hình nào có diện tích thì cũng lấp được bằng những ô nhỏ, và phần còn sót ở mép muốn nhỏ bao nhiêu cũng được. Vì thế điều này đúng với mọi hình $S$, tròn hay không tròn, và trong không gian thì đúng với thể tích:
+> **Độ co giãn thể tích.** Cho ma trận thực $A$ cỡ $n\times n$ và tập hợp $S$ trong $\mathbb R^n$ có thể tích. Khi đó $\operatorname{vol}(A(S))=|\det A|\operatorname{vol}(S)$. Nói riêng, $\det(sI_n)=s^n$. Với $n=2$, thể tích được hiểu là diện tích.
+>
+> **Dấu.** Nếu $\det A>0$ thì ánh xạ giữ nguyên hướng. Nếu $\det A<0$ thì ánh xạ đảo hướng.
+>
+> **Ánh xạ cong.** Nếu ánh xạ trơn $F$ của $\mathbb R^n$ có ma trận các hệ số góc $J_F(\mathbf p)$ ở gần điểm $\mathbf p$ thì $|\det J_F(\mathbf p)|$ là hệ số thể tích tại $\mathbf p$.
 
-$$\operatorname{vol}A(S)=|\det A|\cdot\operatorname{vol}S$$
+$\mathbb R^n$ là tập hợp mọi mũi tên có $n$ con số, $\operatorname{vol}$ là thể tích, còn $A(S)$ là tập hợp mọi mũi tên $A\mathbf x$ với $\mathbf x$ thuộc $S$. Muốn chứng minh trọn vẹn cho tập hợp có bờ cong, trước hết phải nói rõ thể tích là gì. Việc ấy thuộc về lý thuyết độ đo, ở một tập sau của bộ sách. Truyện này đã cho thấy ý chính, là hai tổng ô vuông nhỏ kẹp lấy cái ao. Ma trận không vuông, chẳng hạn ma trận đặt một tờ giấy vào không gian, thì không có định thức. Các cột của nó vẫn dựng nên một diện tích, và Chương 11 có đồ nghề để tính.
 
-Dấu của con số không tính vào độ lớn. Nó cho biết hình có bị lật lại như trong gương hay không. Trong không gian, khi ấy bàn tay phải thành bàn tay trái.
+## Sổ tay của Alice
 
-Nếu theo cả $n$ phương mọi thứ đều dài gấp $s$ lần, thì $A=sI$, và con số là $\det(sI)=s^n$.
-
-| Số phương | Núm ở 2 | Núm ở 0,9 |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| 1, hàng rào | 2 | 0,9 |
-| 2, mái nhà | 4 | 0,81 |
-| 3, cái ao | 8 | 0,729 |
-| 10 | 1.024 | khoảng 0,349 |
-| 100 | khoảng $1{,}27\cdot10^{30}$ | khoảng 0,0000266 |
+| $s^n$ | Bốn mái nhỏ trên một mái lớn, tám ổ bánh trong một khuôn | Đặt đúng lượng vật liệu cho mô hình to hơn hay nhỏ hơn |
+| Nhiều chiều | Gần hết cái bánh nằm ở lớp ngoài | Cẩn thận với chữ "gần hết" trong những danh sách dài |
+| Mọi hình | Tấm lưới ô nhỏ qua cổng cùng cái ao | Tính diện tích hình elip và những mảnh đất méo mó |
+| Cùng số, khác cổng | Ba cái ao có mặt nước rộng bằng nhau | Biết định thức không nói được điều gì |
+| Thể tích bằng 0 | Tấm bản đồ phố của thị trấn | Thấy rằng số chiều thấp hơn có thể vẫn còn |
+| Định thức Jacobi | Mỗi con phố có con số riêng | Xét ánh xạ cong từng mẩu một |
 
-Trong một căn phòng có một trăm phương, gần như mọi thứ đều nằm sát tường. Ai làm việc với những danh sách số thật dài thì phải sống trong những căn phòng như thế.
+## Thử nghĩ xem
 
-## Thử tại nhà: con cá nghiêng
+1. Một chiếc xe mô hình được làm to gấp $1{,}5$ lần theo mọi chiều. Cần sơn gấp mấy lần, và kim loại gấp mấy lần nếu xe đặc ruột?
+2. Cổng $\operatorname{diag}(2,3)$ biến cái ao tròn bán kính $1$ thành hình elip. Diện tích của nó là bao nhiêu? Cổng $\operatorname{diag}(-2,3)$ thì làm gì?
+3. Hai cổng biến cái ao tròn thành hai cái ao có diện tích bằng nhau. Oliver kết luận rằng hai cổng là một, hay ít ra định thức của chúng bằng nhau. Cậu có đúng không?
 
-Hãy vẽ một con cá lên giấy kẻ ô, góc nào cũng nằm đúng chỗ hai đường kẻ cắt nhau. Rồi vẽ bên cạnh một trang thứ hai gồm những thửa ruộng nghiêng. Mỗi thửa có một cạnh sang phải hai ô, cạnh kia sang phải một ô và lên một ô. Bây giờ hãy chép con cá sang từng ô một, như người ta phóng to một bức tranh.
-
-![Hình 5. Cùng một con cá trên hai trang giấy. Một ô nhỏ đã thành hai.](figs/5-fish.svg)
-
-Con số của trang này là $2\cdot1-1\cdot0=2$. Vậy con cá thứ hai tốn gấp đôi màu, dù chưa ai đo nó. Hãy đếm ô của cả hai con, hai nửa ô thì ghép thành một. Con thứ nhất có 7 ô. Con thứ hai có mấy ô?
-
-## Câu đố
-
-1. Trong sổ có một cái bánh quy tròn rộng nửa ô. Cánh cổng có hai cột $(2,0)$ và $(1,3)$. Ở phía bên kia, cái bánh rộng bao nhiêu?
-2. Rốt cuộc cô Gwen vẫn đo cái ao. Nó dài 36,5 bước và rộng 14 bước. Quả trứng kiểu này là một hình tròn bị kéo ra. Diện tích của nó bằng $\pi$ nhân nửa chiều dài nhân nửa chiều rộng. Tờ giấy đất ghi có đúng không?
-3. Có một quả cam hình lập phương, chỉ lần này thôi. Cạnh nào cũng dài 10 xen-ti-mét, vỏ dày 1 xen-ti-mét. Vỏ chiếm bao nhiêu phần quả cam?
-
-::: answers
-**1.** Con số của cánh cổng là $2\cdot3-1\cdot0=6$, vậy cái bánh rộng 3 ô. **2.** Đúng. $\pi\cdot18{,}25\cdot7$ xấp xỉ 401, mà số bước thì đã làm tròn. **3.** Phần ruột mỗi cạnh chỉ còn 8 xen-ti-mét, vì đầu nào cũng có vỏ. Nó chứa $8^3=512$ trong số 1.000 khối nhỏ. Vậy 488 khối là vỏ, gần một nửa.
+::: {.answers}
+**Lời giải.** 1. Sơn phủ một diện tích: gấp $1{,}5^2=2{,}25$ lần. Kim loại lấp đầy một thể tích: gấp $1{,}5^3=3{,}375$ lần. 2. Diện tích là $6\pi\approx18{,}85$. Cổng thứ hai có định thức $-6$. Hình elip vẫn thế, diện tích vẫn thế, nhưng mọi thứ trong đó hiện ra như trong gương. 3. Sai cả hai. Ba cánh cổng cùng số $4$ là ba cổng khác nhau. Còn định thức thì có thể trái dấu, chẳng hạn $6$ và $-6$. Chỉ có $|\det A|$ là phải bằng nhau.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Alice cắt nhỏ thêm hai lần rồi tin luôn. Muốn chứng minh thì phải chỉ ra rằng dải nhạt màu muốn mỏng bao nhiêu cũng được, và trước đó phải nói diện tích là gì đã. Với cái ao có bờ gọn gàng thì làm được. Có những hình tua tủa đến mức chẳng có diện tích nào cả.
+**Ngôi làng trong vườn.** Ở Bourton-on-the-Water, nước Anh, năm 1936, một ông chủ quán trọ dựng mô hình cả ngôi làng trong vườn nhà mình để hút khách. Mọi chiều dài đều bằng một phần chín chiều dài thật. Thành ra mỗi bức tường ở đó chỉ có $1/81$ diện tích, và mỗi ngôi nhà chỉ có $1/729$ thể tích. Trong hai nhà thờ nhỏ có tiếng hát thánh ca. Và vì mô hình nằm trong làng, nên trong mô hình phải có mô hình của chính nó. Quả là có thật.
 
-Con số bằng đồng cũng chỉ đúng ở khắp trang sổ vì cánh cổng giữ hai quy tắc của nó. Phép biến đổi mà uốn cong thì mỗi chỗ có một con số khác. Và quả trứng của ta cũng không phải quả trứng, vì trứng gà có một đầu nhọn hơn. Tên đúng của nó là *hình elip*.
+*Nguồn: The Model Village, Bourton-on-the-Water, trang của ngôi làng. Hai con số 81 và 729 là chúng tôi tự tính.*
 
-## Trên bến tàu
+**Bữa ăn cho người khổng lồ.** Trong "Gulliver du ký" của Jonathan Swift, chàng thủy thủ Gulliver lạc đến xứ sở của những người tí hon. Các nhà toán học ở đó đo được rằng chàng cao gấp mười hai lần họ. Vì hai cơ thể đồng dạng, họ kết luận chàng cần lượng thức ăn của $1.724$ người. Cách nghĩ ấy giống chuyện khuôn bánh: gấp mười hai theo mỗi chiều trong ba chiều. Chỉ có điều con số chưa đúng hẳn, vì $12^3=1.728$. Thiếu mất bốn suất ăn, và cuốn sách không nói ai đã ăn.
 
-Hai anh em đi dọc bến tàu về nhà. Mười ba bậc đá nằm trong bóng tối, và bậc thứ mười ba ướt nước. Những con thuyền giật giật dây neo. Chưa thấy gió, nhưng trên vịnh có mây, cao ngất, và đang kéo lại gần.
-
-Alice đọc thơ, còn Oliver đếm những giọt nước bắt đầu rơi.
-
-::: verse
-| Trong trang sổ, một ao tròn,
-| qua khung cổng ấy hóa con cá dài.
-| Muốn hay nước rộng một hai,
-| đem con số nhỏ nhân hoài chẳng sai.
-:::
-
-"Thuyền buộc chưa anh?" Alice hỏi.
-
-"Buộc hai lần," Oliver nói. "Một lần từ bên trái, một lần từ bên phải."
-
-Phía sau họ, trên đồi, một con ngỗng kêu. Rồi cơn gió đầu tiên ập tới, và trên mái nhà giáo sư Abel, chiếc chong chóng bắt đầu quay.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Ngôi làng trong vườn quán trọ**
-
-Ở Bourton-on-the-Water, nước Anh, năm 1936 người chủ quán Old New Inn cho dựng lại chính ngôi làng của mình trong vườn nhà, bằng thứ đá của vùng ấy. Mọi thứ đều ngắn hơn bên ngoài chín lần. Người ta đi được trong các con phố, và từ hai nhà thờ nhỏ có tiếng hợp xướng vọng ra. Mái nhà ở đó tốn ít sơn hơn mái nhà thật 81 lần, còn căn phòng chứa ít không khí hơn 729 lần. Trong ngôi làng thu nhỏ còn có cả mô hình của chính nó, vì dù sao nó cũng là một phần của làng.
-
-*Nguồn: The Old New Inn, "The Model Village", Bourton-on-the-Water. Số 81 và 729 là do chúng tôi tự tính.*
-:::
-
-::: card
-**Có người đã nhầm · Thiếu bốn suất ăn**
-
-Trong một quyển sách nổi tiếng của Jonathan Swift, Gulliver lạc đến xứ Lilliput, nơi người ta thấp hơn ông mười hai lần. Một vị khách như thế ăn bao nhiêu? Các nhà toán học của hoàng đế không nói mười hai. Họ đo chiều cao của ông và kết luận rằng thân thể ông phải bằng ít nhất 1724 người của họ, và ông được cấp bấy nhiêu thức ăn. Ý ấy đúng, và cũng là ý của truyện này. Chỉ có con số là lạ. Mười hai nhân mười hai nhân mười hai là 1728. Trong bản sách chúng tôi mở ra, thiếu mất bốn suất ăn, mà cả triều đình chẳng ai kêu ca.
-
-*Nguồn: Jonathan Swift, Gulliver's Travels, phần I, chương 3, Project Gutenberg, eBook 829.*
-:::
-
-::: links
-**Truyện sau:** 8.1, *Mũi tên không chịu đổi phương*. Sáng ra có cả chục chiếc thuyền nằm trong vịnh, gần như thẳng hàng.
-
-**Quay lại:** 7.1, *Thửa ruộng biến thành hình bình hành*, nơi một ô trong sổ nuôi được một con ngỗng.
-
-**Bưu thiếp từ ga N2** (Dãy núi đổi thay): *"Alice thân mến, ở đây mỗi chỗ có một con số bằng đồng riêng, vì đường nào cũng cong. Chúng tôi cắt đất nhỏ đến mức chẳng ai nhận ra chỗ cong. Nhớ mang theo con dao nhỏ. Edmund & Sons, chi nhánh Núi."*
-
-**Bưu thiếp từ ga G4** (Những người làm tập bản đồ): *"Oliver thân mến, trang nào của chúng tôi cũng phẳng, mà cả quyển thì là quả địa cầu. Chỗ hai trang chồng lên nhau, chúng tôi ghi con số bên cạnh. Greenland gửi lời chào, và nó không to đến thế đâu. Edmund & Sons, chi nhánh Bản đồ."*
-
-**Trong Math3 Handbook:** A1, mục 7.8, định lý `thm:det-volume` và nhận xét `rem:orientation`. Với bảng không vuông, hãy xem cái bẫy `pit:volume-not-dimension`.
-:::
+*Nguồn: J. Swift, "Gulliver's Travels", phần I, chương 3, Project Gutenberg, eBook 829.*
