@@ -32,7 +32,7 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | 1.4 | The second demand carries it, and it does not ask for a tile that is exactly the overlap | The overlap must be a tile | Closed tiles that touch in one point |
 | 1.4 | Two bases give the same topology if each tile has room for one of the other | Another shape gives another space | Round tiles and square tiles |
 | 1.4 | Countably many tiles are enough for the line. A finite town has one smallest basis, so towns are counted by it | A smaller basis is a smaller space | Tiles with fractions at the ends |
-| 1.4 | Finer and coarser. Half open tiles give more open sets than the usual ones | Two lists can always be compared | Tiles with one glued edge |
+| 1.4 | Finer and coarser. Half open tiles give more open sets than the usual ones | Two lists can always be compared | Tiles with one edge |
 | 1.5 Subbases | Each family gives a topology: overlaps of finitely many, then unions | A family must obey the laws first | Two rolls of clear paper |
 | 1.5 | It is the coarsest topology that has the family | One can add too few or too many | Three wishes become nine districts |
 | 1.5 | The order topology comes from the strips to the left and to the right | Order says nothing about near | A queue in front of an office |
@@ -50,7 +50,7 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | 1.1 | A shop with forty kinds of string | The map is made of rubber | A gate says that it is open and closed |
 | 1.2 | Three painters of one sign | Two rubber stamps that stop after 14 sheets | Can one come nearer to a house if near has no number? |
 | 1.3 | A birthday with an invitation that helps nobody | A walk that arrives at each house of a street | Who can hand over a list that nobody can finish? |
-| 1.4 | A cart that sells holes with a rim | A square floor made of round tiles | What can one build from any heap of scraps? |
+| 1.4 | A cart with round tiles for a square floor | A guest from the left who never arrives | What can one build from any heap of scraps? |
 | 1.5 | The builder comes on foot | A wish list that grows by night | What has been in Oliver's pocket all week? |
 | 1.6 | The ruler looks out of the pocket | Euclid eats a square dinner in a round lawn | Can one try this at the kitchen table? |
 | Workshop | A table with seven cups | A town with seven districts that nobody can build | How can a clay cup become a ring? |
