@@ -50,7 +50,7 @@ Dưới đây là vài trường hợp và kết quả. Hãy che lại cho đế
 
 Gần cổng, mép đất gần như nằm ngang, nên dải rộng ở đó chẳng gây hại bao nhiêu. Ở đầu kia mép đất dốc, nên dải phải hẹp. Dòng thứ hai là cách tốt nhất nếu chỉ được cắm cọc ở những mét chẵn. Một chiếc máy tính đã thử hết mọi cách giúp chúng ta. Điều bất ngờ là cách tốt nhất ấy giúp được quá ít: tính toán mãi chỉ bớt được khoảng $178$ mét vuông. Thêm một cọc nữa để có sáu dải *bằng nhau* thì phần còn ngờ chỉ khoảng $1667$, mà chẳng ai phải nghĩ ngợi gì.
 
-Dòng thứ ba là cách tệ nhất. Bốn cọc đứng sát cổng để lại một dải rộng $96$ mét, và dải ấy gánh gần hết chỗ chênh nhau về chiều sâu.
+Dòng thứ ba là cách tệ nhất, nếu không cắm hai cọc vào cùng một lỗ. Bốn cọc đứng sát cổng để lại một dải rộng $96$ mét, và dải ấy gánh gần hết chỗ chênh nhau về chiều sâu.
 
 ### 3. Gạo trong khuôn bánh mì
 

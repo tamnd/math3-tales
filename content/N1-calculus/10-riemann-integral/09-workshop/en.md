@@ -50,7 +50,7 @@ Here are some cases with their answers. Cover them until you have tried.
 
 Near the gate the edge is almost flat, and a wide strip does little harm there. At the far end it is steep, so the strips should be narrow. The second row is the best that one can do with posts at whole metres. A computer has tried all the cases for us. The surprise is how little it helps: all this care saves about $178$ square metres. With one post more and six *equal* strips the doubt is about $1667$, and nobody has to think.
 
-The third row is the worst. Four posts near the gate leave a strip of $96$ metres, and it carries almost the whole difference in depth.
+The third row is the worst, as long as no two posts share a hole. Four posts near the gate leave a strip of $96$ metres, and it carries almost the whole difference in depth.
 
 ### 3. Rice in the loaf tin
 

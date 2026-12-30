@@ -184,7 +184,7 @@ Lý lẽ trên còn một chỗ hổng. Ta mới chỉ ra rằng: *nếu* cánh 
 3. Có một con sông khác, ở cổng cách đường $20$ mét, ở đầu kia cách đường $5$ mét, và cứ thế gần lại dần. Bây giờ lấy vải trừ ván thì còn lại tấm vải nào và tấm ván nào?
 
 ::: {.answers}
-**Lời giải.** 1. Không. Ở nửa trái của dải, tấm ván vẫn như cũ. Ở nửa phải, chỗ nào cũng sâu ít nhất bằng trước, nên tấm ván ở đó có thể dài hơn. 2. Lớn hơn $\frac1{600}$ mét vuông. Chỉ nhìn bảng thì ta mới biết diện tích ít nhất là $5328{,}335$ và nhiều nhất là $5338{,}335$. Muốn biết đó là $5333\frac13$ thì cần một lý do đúng với mọi số dải, và đó là mẹo với hình lập phương. 3. Bây giờ tấm vải sâu bằng dải đất ở cọc bên trái, tấm ván sâu bằng dải đất ở cọc bên phải. Tấm vải đầu tiên và tấm ván cuối cùng không có cặp. Phần còn ngờ là $15$ mét nhân với bề rộng một dải.
+**Lời giải.** 1. Không. Ở nửa trái của dải, tấm ván vẫn như cũ. Ở nửa phải, chỗ nào cũng sâu ít nhất bằng trước, nên tấm ván ở đó có thể dài hơn. 2. Số ở giữa lớn hơn diện tích đúng, và chỉ hơn $\frac1{600}$ mét vuông. Chỉ nhìn bảng thì ta mới biết diện tích ít nhất là $5328{,}335$ và nhiều nhất là $5338{,}335$. Muốn biết đó là $5333\frac13$ thì cần một lý do đúng với mọi số dải, và đó là mẹo với hình lập phương. 3. Bây giờ tấm vải sâu bằng dải đất ở cọc bên trái, tấm ván sâu bằng dải đất ở cọc bên phải. Tấm vải đầu tiên và tấm ván cuối cùng không có cặp. Phần còn ngờ là $15$ mét nhân với bề rộng một dải.
 :::
 
 ## Ghi chú lịch sử

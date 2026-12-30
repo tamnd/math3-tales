@@ -81,7 +81,7 @@ Vậy với mọi mảnh đất có tích phân, **hàng cọc nào có độ m�
 | Dải này cạnh bụi gai non,
 | dải kia gốc mát, dải còn đá trơ.
 | Đo đâu cũng chẳng vu vơ,
-| ván trong vải ngoài, đứng chờ hai bên.
+| ván trong, ngoài vải, đứng chờ hai bên.
 |
 | Nghìn cây cọc đóng kề nhau
 | mà chừa dải rộng phía sau thì hoài.
