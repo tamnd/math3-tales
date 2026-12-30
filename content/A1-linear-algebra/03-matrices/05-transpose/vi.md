@@ -146,7 +146,7 @@ Không cuốn sổ nào sai, và cửa hàng cần cả hai: một cuốn cho h�
 | Buồn thiu cả hai bên.
 :::
 
-Ông Edmund muốn dứt điểm chuyện cãi vã này. Ông đã đặt làm một cỗ máy lớn, làm luôn việc của cả hai thư ký lẫn cái cân. Ngay chiều hôm ấy, xe chở máy đến, và Alice với Oliver đi theo xe về nhà kho gạch đỏ, nơi các cỗ máy ở. Cỗ máy rộng hơn cửa. Phải làm sao với một ma trận không lọt qua cửa?
+Ông Edmund muốn dứt điểm chuyện cãi vã này. Ông đã đặt làm một cỗ máy biết tính phải lấy mỗi kệ bao nhiêu, mà tính một lần cho cả hai làng, làng của ông và làng trên núi. Ngay chiều hôm ấy, xe chở máy đến, và Alice với Oliver đi theo xe về nhà kho gạch đỏ. Cỗ máy rộng hơn cửa. Phải làm sao với một ma trận không lọt qua cửa?
 
 ## Bí mật toán học
 

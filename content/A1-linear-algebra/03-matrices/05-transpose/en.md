@@ -146,7 +146,7 @@ Neither book was wrong, and the shop needs both: one for the goods that go out, 
 | That the other was right, and he hasn't smiled yet.
 :::
 
-Edmund had hoped to end the quarrel once and for all. He had ordered one large machine that would do the work of both clerks and of the scales too. It came the same afternoon on a cart, and Alice and Oliver went along to the red brick shed, where all the machines live. The machine was wider than the door. What do you do with a matrix that does not go through the door?
+Edmund had hoped to end the quarrel once and for all. He had ordered a machine that says what must be fetched from the shelves, and it does so for two villages at once, his own and the one on the mountain. It came the same afternoon on a cart, and Alice and Oliver went along to the red brick shed, where all the machines are kept. The machine was wider than the door. What do you do with a matrix that does not go through the door?
 
 ## The mathematical secret
 

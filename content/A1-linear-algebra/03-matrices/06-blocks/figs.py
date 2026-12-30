@@ -7,31 +7,31 @@ TINT = {'A': (BLUE, .3), 'B': (ORANGE, .32), '0': (PALE, .7), 'D': (GREEN, .32)}
 TEXT = {
     'en': dict(
         goods=['honey', 'cheese', 'tea', 'sugar'], small='small', large='large', upper='upper village', lower='lower village',
-        no='does not fit', yes='fits', machine='machine', paper='paper', parcels='parcels', store=['honey, cheese', 'tea, sugar'], none='no arrow: 0',
-        back=['tea, sugar', 'honey, cheese'], take='take away', rest='the rest', rows='by rows', tiles='by tiles', trips='trips', first='first table', second='second table',
+        no='does not fit', yes='fits', machine='machine', paper='paper', parcels='parcels', store=['honey, cheese', 'tea, sugar'], none='dashed: no influence',
+        back=['tea, sugar', 'honey, cheese'], take='take away', rest='the rest', rows='by rows', tiles='by tiles', trips='trips', first='first matrix', second='second matrix',
         need='needed for one step',
         road=[('Cut', 'blocks'), ('Add in parts', 'Ax + By'), ('Cuts that match', 'then like numbers'), ('Zero block', 'no influence'),
               ('Way back', 'begin at the bottom'), ('Tiles', 'fewer trips')],
         titles=['The table with four rows and four columns, cut into the blocks A, B, 0 and D',
                 'The row 2, 1, 1, 0 and the order 3, 1, 2, 4, cut in the middle: 7 plus 2 is 9',
                 'On the left the machine is cut 2 and 2 and the paper 1 and 3. On the right both are cut 2 and 2',
-                'Arrows A, B and D lead from the parcels to the goods. No arrow leads from the upper village to tea and sugar',
+                'Arrows A, B and D lead from the parcels to the goods. Only a dashed line with a 0 leads from the upper village to tea and sugar',
                 'From tea 6 and sugar 10 come 2 and 4. They used 2 and 8, so 7 and 4 are left, and from these come 3 and 1',
-                'By rows, one row needs the whole second table, 32 trips. By tiles, one tile needs one tile, 8 trips',
+                'By rows, one row needs the whole second matrix, 32 trips. By tiles, one tile needs one tile, 8 trips',
                 'Six steps: cut, add in parts, cuts that match, zero block, way back, tiles']),
     'vi': dict(
         goods=['mật ong', 'phô mai', 'trà', 'đường'], small='nhỏ', large='lớn', upper='Làng Trên', lower='Làng Dưới',
-        no='không khớp', yes='khớp', machine='cỗ máy', paper='tờ đơn', parcels='gói của', store=['mật ong, phô mai', 'trà, đường'], none='không có mũi tên: 0',
-        back=['trà, đường', 'mật ong, phô mai'], take='bớt đi', rest='còn lại', rows='theo hàng', tiles='theo ô gạch', trips='chuyến', first='bảng thứ nhất', second='bảng thứ hai',
+        no='không khớp', yes='khớp', machine='cỗ máy', paper='tờ đơn', parcels='gói của', store=['mật ong, phô mai', 'trà, đường'], none='nét đứt: không ảnh hưởng',
+        back=['trà, đường', 'mật ong, phô mai'], take='bớt đi', rest='còn lại', rows='theo hàng', tiles='theo ô gạch', trips='chuyến', first='ma trận thứ nhất', second='ma trận thứ hai',
         need='cần cho một bước',
-        road=[('Cắt', 'thành khối'), ('Cộng từng phần', 'Ax + By'), ('Nhát cắt khớp', 'rồi coi như số'), ('Khối 0', 'không ảnh hưởng'),
+        road=[('Cắt', 'thành khối'), ('Cộng từng phần', 'Ax + By'), ('Nhát cắt khớp', 'nhân khối như nhân số'), ('Khối 0', 'không ảnh hưởng'),
               ('Đường về', 'bắt đầu từ dưới'), ('Ô gạch', 'bớt số chuyến')],
         titles=['Bảng bốn hàng bốn cột được cắt thành các khối A, B, 0 và D',
                 'Hàng 2, 1, 1, 0 và đơn hàng 3, 1, 2, 4 được cắt ở giữa: 7 cộng 2 bằng 9',
                 'Bên trái máy cắt 2 và 2 còn giấy cắt 1 và 3. Bên phải cả hai đều cắt 2 và 2',
-                'Các mũi tên A, B và D đi từ các gói đến món hàng. Không có mũi tên từ Làng Trên đến trà và đường',
+                'Các mũi tên A, B và D đi từ các gói đến món hàng. Từ Làng Trên đến trà và đường chỉ có nét đứt với số 0',
                 'Từ 6 trà và 10 đường suy ra 2 và 4. Chúng dùng hết 2 và 8, còn lại 7 và 4, từ đó suy ra 3 và 1',
-                'Theo hàng thì mỗi hàng cần cả bảng thứ hai, 32 chuyến. Theo ô gạch thì mỗi ô cần một ô, 8 chuyến',
+                'Theo hàng thì mỗi hàng cần cả ma trận thứ hai, 32 chuyến. Theo ô gạch thì mỗi ô cần một ô, 8 chuyến',
                 'Sáu bước: cắt, cộng từng phần, nhát cắt khớp, khối 0, đường về, ô gạch']),
 }
 
@@ -46,7 +46,7 @@ def which(i, j):
 
 def cuts(t, num):
     s = Sheet(700, 330)
-    x, y, gap = 190, 84, 18
+    x, y, gap = 240, 84, 18
     for j, word in enumerate((t['small'], t['large']) * 2):
         s.text(x + 34 + j * 72 + (gap if j > 1 else 0), y - 12, word, size=15)
     s.text(x + 70, y - 42, t['upper'], BLUE, bold=True)
@@ -58,8 +58,11 @@ def cuts(t, num):
             s.cell(x + j * 72 + (gap if j > 1 else 0), yy, 68, 46, num(v), *which(i, j))
     s.line(x + 142 + gap / 2, y - 4, x + 142 + gap / 2, y + 222, INK, 2, dash='8 5')
     s.line(x - 4, y + 98 + gap / 2, x + 310, y + 98 + gap / 2, INK, 2, dash='8 5')
-    for word, xx, yy, c in (('A', 550, 122, BLUE), ('B', 625, 122, ORANGE), ('0', 550, 240, '#666'), ('D', 625, 240, GREEN)):
-        s.text(xx, yy + 20, word, c, size=30, bold=True)
+    for word, xx, yy, c in (('A', 0, 0, BLUE), ('B', 1, 0, ORANGE), ('0', 0, 1, '#666'), ('D', 1, 1, GREEN)):
+        xx, yy = x + 70 + xx * (144 + gap), y + 48 + yy * (100 + gap)
+        s.dot(xx, yy, c, 17)
+        s.dot(xx, yy, '#fff', 15)
+        s.text(xx, yy + 7, word, c, size=20, bold=True)
     return s
 
 
@@ -102,7 +105,7 @@ def match(t, num):
 
 
 def influence(t, num):
-    s = Sheet(700, 250)
+    s = Sheet(700, 266)
     for y, left, right, c in ((30, t['upper'], t['store'][0], BLUE), (160, t['lower'], t['store'][1], GREEN)):
         s.rect(24, y, 190, 62, c, c, 1.5, r=8, opacity=.18)
         s.text(119, y + 26, t['parcels'], size=15)
@@ -114,8 +117,10 @@ def influence(t, num):
     s.arrow(222, 168, 476, 86, ORANGE, 4)
     s.text(330, 50, 'A', BLUE, size=20, bold=True)
     s.text(330, 216, 'D', GREEN, size=20, bold=True)
-    s.text(392, 142, 'B', ORANGE, size=20, bold=True)
-    s.text(222, 112, t['none'], '#666', at='start', size=15, italic=True)
+    s.line(222, 86, 476, 168, '#888', 2, dash='7 6')
+    s.text(262, 142, 'B', ORANGE, size=20, bold=True)
+    s.text(456, 150, '0', '#666', size=20, bold=True)
+    s.text(349, 252, t['none'], '#666', size=15)
     return s
 
 
@@ -159,7 +164,7 @@ def tiles(t, num):
                 s.line(x - 4, 60 + 4 * c - 1, x + 8 * c + 2, 60 + 4 * c - 1, INK, 1.5)
             s.text(x + 4 * c, 48, name, size=14)
         s.text(x0 + 152, 22, word, bold=True, size=17)
-        s.text(x0 + 232, 234, f'{num(trips)} {t["trips"]}', ORANGE, bold=True, size=19)
+        s.text(x0 + 304, 234, f'{t["second"]}: {num(trips)} {t["trips"]}', ORANGE, at='end', bold=True, size=17)
     s.line(350, 14, 350, 240, PALE, 2)
     s.rect(24, 246, 16, 16, BLUE, r=2, opacity=.55)
     s.rect(44, 246, 16, 16, ORANGE, r=2, opacity=.55)

@@ -5,7 +5,7 @@ form: 2
 
 The sparrows were the first to notice that the new machine was not coming in. It stood in front of the red brick shed like a cow that has changed its mind. Edmund measured the door twice, and it was the same width both times. Then he measured the machine. It had sixteen windows, four rows of four.
 
-He had ordered it for two of his shops. One is in the upper village, on the mountain, where there are bees and goats. The other is in the lower village, by the river. From the numbers of parcels it works out what must be fetched from the stores.
+He had ordered it for two villages. The shop that we know is in the lower one, by the river. In the upper one, on the mountain, where there are bees and goats, his cousin sells parcels for him, and for these the clerks have packed new ones. The machine does what the first clerk does. It is told how many parcels each village wants, and it says what must be fetched from the shelves.
 
 | | Upper village, small parcels | Upper village, large parcels | Lower village, small parcels | Lower village, large parcels |
 |---|---:|---:|---:|---:|
@@ -64,15 +64,17 @@ If the cuts match, you may treat blocks as if they were numbers. Two block matri
 
 $$\begin{pmatrix}A&B\\C&D\end{pmatrix}\begin{pmatrix}P&Q\\R&S\end{pmatrix}=\begin{pmatrix}AP+BR&AQ+BS\\CP+DR&CQ+DS\end{pmatrix}$$
 
+What are all these letters good for? Suppose that the order slip has several days on it, one column for each day, and we cut it after the second day. Then $P$ is what the upper village ordered on the first days, and $R$ is what the lower village ordered on the same days. $AP$ is the honey and cheese for the one, $BR$ is the honey and cheese for the other, and $AP+BR$ is what must be fetched for both. $Q$ and $S$ say the same for the last days. So each place on the right is only our sum in two parts, for some goods and some days.
+
 In one respect blocks are not like numbers. They are matrices, so their order counts. It must be $AP$ and never $PA$.
 
 ## The piece that weighed nothing
 
 Three of the pieces were in the shed. Oliver carried in the fourth one with great care and had already put it down when he noticed that he could have carried it on one finger. All its windows showed 0. He thought that Edmund had been cheated.
 
-But what does this block say? Its rows are tea and sugar, its columns are the parcels of the upper village. No parcel for the upper village has tea or sugar in it, because the people up there drink milk with honey. A **zero block** means that one group has no influence on another one. However many parcels they order on the mountain, the store of tea does not notice.
+But what does this block say? Its rows are tea and sugar, its columns are the parcels of the upper village. No parcel for the upper village has tea or sugar in it, because the people up there drink milk with honey. A **zero block** means that one group has no influence on another one. However many parcels they order on the mountain, the tea on the shelf stays as it is.
 
-![Figure 4. Who has an influence on what. From the upper village to tea and sugar there is no arrow, and that is the zero block.](figs/04-en.svg)
+![Figure 4. Who has an influence on what. The dashed line from the upper village to tea and sugar stands for no influence at all, and that is the zero block.](figs/04-en.svg)
 
 Nobody needs to work with a zero block. One must only remember where it was. So it was put out into the garden, and the sparrows moved in.
 
@@ -82,11 +84,11 @@ In winter it gets better still. The road over the mountain is closed, and the pa
 |---|---|---|
 | $\begin{pmatrix}A&0\\0&D\end{pmatrix}$ block diagonal | The groups have nothing to do with each other | Solve two small problems at the same time |
 | $\begin{pmatrix}A&B\\0&D\end{pmatrix}$ block triangular | The influence goes one way only | Solve the lower part first, then the upper part |
-| $\begin{pmatrix}A&B\\C&D\end{pmatrix}$ no zero block | Each group has an influence on the other | Multiply by blocks, but you cannot separate the groups |
+| $\begin{pmatrix}A&B\\C&D\end{pmatrix}$ no zero block | Each group has an influence on the other | Multiply by blocks. To solve, first remove one group by elimination |
 
 ## The way back begins at the bottom
 
-One evening the two shops had lost their order slips. They only knew what had been taken from the stores: 9 honey, 12 cheese, 6 tea, 10 sugar. How many parcels had it been? That is four equations with four unknown numbers. But the lower two contain only the parcels of the lower village, so Alice began there and used the inverse of the small machine $D$:
+One evening the order slips of both villages were gone. One could only see what was missing on the shelves: 9 honey, 12 cheese, 6 tea, 10 sugar. How many parcels had it been? That is four equations with four unknown numbers. But the lower two contain only the parcels of the lower village, so Alice began there and used the inverse of the small machine $D$:
 
 $$\begin{pmatrix}2&-1\\-1&1\end{pmatrix}\begin{pmatrix}6\\10\end{pmatrix}=\begin{pmatrix}2\\4\end{pmatrix}$$
 
@@ -94,19 +96,27 @@ So 2 small and 4 large ones went to the lower village. These parcels had used 2 
 
 ![Figure 5. First the lower village, then take its honey and cheese away, then the upper village.](figs/05-en.svg)
 
-Oliver wanted to build this way back as one machine. He took the inverse of each block and put it where the block had been. For $A$ and $D$ that was right. For $B$ it was wrong. His machine said that 3 small and 13 large parcels had gone up the mountain, and the goats could not have eaten so many. $B$ is not there to be undone by itself. What must be undone is the amount that the lower village has taken from the upper store, and on this way one first goes back through $D$, then through $B$, then takes away, and then goes back through $A$:
+Oliver wanted to build this way back as one machine, which takes all four numbers at once. He took the inverse of each block and put it where the block had been. For $A$ and $D$ that was right. For $B$ it was wrong. His machine said that 3 small and 13 large parcels had gone up the mountain, and the goats could not have eaten so many.
+
+So let us follow the numbers of that evening. The 6 and the 10 went back through $D$ and became 2 and 4. These went forwards through $B$, and that made 2 and 8, the honey and cheese that had to be taken away. Alice took them away first and then used $A^{-1}$. But the inverse is a matrix, and a matrix does not mind whether one takes away before it or after it:
+
+$$A^{-1}\begin{pmatrix}9\\12\end{pmatrix}-A^{-1}\begin{pmatrix}2\\8\end{pmatrix}=\begin{pmatrix}-3\\15\end{pmatrix}-\begin{pmatrix}-6\\14\end{pmatrix}=\begin{pmatrix}3\\1\end{pmatrix}$$
+
+The 9 and the 12 need only $A^{-1}$. The 6 and the 10 must go through three machines, $D^{-1}$, then $B$, then $A^{-1}$, and what comes out is taken away. This is what belongs in the corner of the great machine for the way back:
 
 $$M^{-1}=\begin{pmatrix}A^{-1}&-A^{-1}BD^{-1}\\0&D^{-1}\end{pmatrix}$$
 
-Read the corner from the right, and you find Alice's steps in it. With the numbers of that evening, $D^{-1}$ makes 2 and 4 from the 6 and the 10, $B$ makes 2 and 8 from these, and $A^{-1}$ makes $-6$ and 14. From the 9 and the 12, $A^{-1}$ alone makes $-3$ and 15. Take away what the corner found, and there remain $-3+6=3$ and $15-14=1$, as before. The formula works if the square blocks $A$ and $D$ have an inverse, and only then. The block $B$ may be anything, it does not even need to be square.
+The corner is read from the right, as always, because the machine on the right works first. The formula works if the square blocks $A$ and $D$ have an inverse, and only then. The block $B$ may be anything, it does not even need to be square.
 
 ## Oliver and the cellar stairs
 
-Blocks also help where nothing is zero. A computer keeps its many numbers in a large memory that is slow, and only a few of them in a small one that is fast. We can try this at home. The large memory is the cellar. The small one is the kitchen table. Between them are the stairs, and on the stairs is Oliver with a tray that holds 16 numbers.
+Blocks also help where nothing is zero. A computer keeps its many numbers in a large memory that is slow, and only a few of them in a small one that is fast. We can try this at home. The large memory is the cellar. The small one is the kitchen table. Between them are the stairs, and on the stairs is Oliver with a tray that holds 16 numbers. There is room on the table for three trays: one with numbers from the first matrix, one with numbers from the second, and one for the result.
 
-Two tables with 8 rows and 8 columns are to be multiplied. If you work row by row, each row of the first table needs the *whole* second table, which is 64 numbers or four trays. There is no room to keep them on the kitchen table, so the next row needs them again. That makes $8\cdot4=32$ trips for the second table alone. Now cut both tables into tiles of $4\times4$. A tile is just one tray. The rule for blocks gives 8 products of tiles, and each of them needs one tile of the second table. That makes 8 trips.
+Two matrices with 8 rows and 8 columns are to be multiplied. If you work row by row, each row of the first needs the *whole* second matrix, which is 64 numbers or four trays. Only one of these trays has room on the table, so for the next row all four must come up again. That makes $8\cdot4=32$ trips for the second matrix. The first one comes up once, in 4 trays, and the result goes down in 4 trays. Together there are 40 trips.
 
-![Figure 6. The same product, once by rows and once by tiles. The number of multiplications is the same. The number of trips is not.](figs/06-en.svg)
+Now cut both matrices into tiles of $4\times4$. A tile is just one tray. The result has 4 tiles too, and by the rule for blocks each of them is a sum of two products, like $AP+BR$. So there are 8 products of tiles, and each needs one tile of the first matrix and one of the second. That makes $8+8$ trips, and 4 more for the result, together 20.
+
+![Figure 6. The same product, once by rows and once by tiles. The colours show what is needed for one step. The numbers below count the trips for the second matrix.](figs/06-en.svg)
 
 Each time there were $8\cdot8\cdot8=512$ multiplications. Oliver, who had expected fewer sums, was at first disappointed, and then he sat down, because for that there was time now. Programs that multiply large matrices work with tiles for this reason.
 
@@ -114,7 +124,7 @@ Each time there were $8\cdot8\cdot8=512$ multiplications. Oliver, who had expect
 
 ![Figure 7. From the first cut to the tiles.](figs/07-en.svg)
 
-A matrix may be cut, and nothing is lost, if the cuts match and the order stays. The pieces are easier to carry. More than that, they show what depends on what.
+A matrix may be cut, and nothing is lost, if the cuts match and the order stays. In the pieces one can see what depends on what.
 
 ::: {.verse}
 **Oliver and the Tray**
@@ -122,15 +132,15 @@ A matrix may be cut, and nothing is lost, if the cuts match and the order stays.
 | The numbers lived down in the cellar, in rows,
 | And Oliver carried them up on his toes.
 | For each single row he went down for the lot,
-| And thirty-two times was the number he got.
+| And forty times down was the number he got.
 |
 | Then Alice cut both of the tables in squares,
-| And eight was the number of times on the stairs.
+| And twenty the number of times on the stairs.
 | The sums were the same, to the last little bit.
 | The difference was only how long he could sit.
 :::
 
-The machine now stood in the shed, in three pieces, and Edmund was so pleased that he told everybody about it. On the next morning a hundred orders lay on the mat. They were all for the same machine, and only the numbers at the end were different. Must one really begin again from the beginning a hundred times?
+The machine now stood in the shed, in three pieces, and Edmund was so pleased that he told everybody about it. That was how the people far away heard of him, and they wanted to order by post. On the next morning a hundred slips lay on the mat. For these there was another table, a small one with three rows, and it was the same for all the slips. Only the numbers that people had written down were different. Must one really begin again from the beginning a hundred times?
 
 ## The mathematical secret
 
@@ -172,8 +182,8 @@ Capital letters are blocks here. The letters $\mathbf x$ and $\mathbf y$ are the
 
 ## History notes
 
-**Sixty-four thousand people who count.** In 1922 Lewis Fry Richardson imagined a factory for the weather. It is a hall like a theatre, with a map of the globe on its walls. In it sit 64,000 people, and each group works out the weather for its own piece of the map. On a tall pillar stands the man in charge. He turns a beam of rosy light on a region that is ahead of the rest, and a beam of blue light on those who are behind. This is a calculation in blocks, long before there was a computer that could do it.
+**Sixty-four thousand people who count.** In 1922 Lewis Fry Richardson imagined a factory for the weather. It is a hall like a theatre, with a map of the globe on its walls. In it sit 64,000 people, and each group works out the weather for its own piece of the map. On a tall pillar stands the man in charge. He turns a beam of rosy light on a region that is ahead of the rest, and a beam of blue light on those who are behind. The groups are not quite alone, for at the edge of its piece each one must read the numbers of its neighbours. Richardson gave them small lamps for this. So the map is cut into blocks, and what goes from one block to the next is small.
 
-**Fewer trips.** The LAPACK Users' Guide has a table of measured speeds. On one computer of its time, with matrices of order 1000, the product of a matrix and a vector ran at 210 million steps in a second. The product of two matrices, where blocks can be used, ran at 555 million. The limit, says the guide, is how fast numbers move between the levels of the memory. Oliver could have told them.
+**Fewer trips.** The LAPACK Users' Guide has a table of measured speeds. On one computer of its time, with matrices of 1000 rows and 1000 columns, the product of a matrix and a vector ran at 210 million additions and multiplications in a second. The product of two matrices, where blocks can be used, ran at 555 million. The limit, says the guide, is how fast numbers move between the levels of the memory.
 
 *Source: L. F. Richardson, Weather Prediction by Numerical Process, 1922, pp. 219 and 220. LAPACK Users' Guide, "The BLAS as the Key to Portability", Table 3.1.*

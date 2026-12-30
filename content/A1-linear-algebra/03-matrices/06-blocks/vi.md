@@ -3,9 +3,9 @@ title: Cỗ máy không lọt cửa
 form: 2
 ---
 
-Lũ chim sẻ là những kẻ đầu tiên nhận ra cỗ máy mới không chịu vào nhà. Máy đứng trước cửa nhà kho gạch đỏ như con bò giữa đường đổi ý. Ông Edmund đo cái cửa hai lần, cả hai lần cửa vẫn rộng chừng ấy. Rồi ông đo cỗ máy. Máy có mười sáu ô cửa sổ, bốn hàng, mỗi hàng bốn ô.
+Lũ chim sẻ biết trước nhất: cỗ máy mới không chịu vào nhà. Máy đứng trước cửa nhà kho gạch đỏ như con bò giữa đường đổi ý. Ông Edmund đo cái cửa hai lần, cả hai lần cửa vẫn rộng chừng ấy. Rồi ông đo cỗ máy. Máy có mười sáu ô cửa sổ, bốn hàng, mỗi hàng bốn ô.
 
-Ông đặt làm máy này cho hai trong số các cửa hàng của mình. Một cửa hàng ở Làng Trên, trên núi, nơi người ta nuôi ong và nuôi dê. Cửa hàng kia ở Làng Dưới, bên bờ sông. Biết mỗi làng đặt bao nhiêu gói, máy tính ra phải lấy những gì trong kho.
+Ông đặt làm máy này cho hai làng. Cửa hàng ta đã biết nằm ở Làng Dưới, bên bờ sông. Còn ở Làng Trên, trên núi, nơi người ta nuôi ong và nuôi dê, có người em họ bán gói quà giúp ông, và hai thầy ký đã soạn những loại gói mới. Máy làm đúng việc của người thư ký thứ nhất: biết mỗi làng đặt bao nhiêu gói, máy tính ra phải lấy những gì trên kệ.
 
 | | Làng Trên, gói nhỏ | Làng Trên, gói lớn | Làng Dưới, gói nhỏ | Làng Dưới, gói lớn |
 |---|---:|---:|---:|---:|
@@ -14,7 +14,7 @@ Lũ chim sẻ là những kẻ đầu tiên nhận ra cỗ máy mới không ch�
 | Trà | 0 | 0 | 1 | 1 |
 | Đường | 0 | 0 | 1 | 2 |
 
-"Hay là cưa ra," Oliver nói. Mọi người nhìn cậu, rồi nhìn cái cưa của ông Edmund. Có thể cắt một ma trận thành nhiều mảnh, dùng từng mảnh một, mà vẫn được kết quả như khi còn nguyên không?
+"Hay là cưa ra," cậu bé Oliver nói. Mọi người nhìn cậu, rồi nhìn cái cưa của ông Edmund. Có thể cắt một ma trận thành nhiều mảnh, dùng từng mảnh một, mà vẫn được kết quả như khi còn nguyên không?
 
 ## Nhát cưa đầu tiên
 
@@ -37,7 +37,7 @@ Mỗi mảnh gọi là một **khối**, và ma trận viết theo cách này g�
 | Ông Edmund đi tới,
 | Mang cưa, thước, bút chì.
 | Đo đi rồi đo lại,
-| Cưa bốn, lọt tức thì.
+| Cưa tư, lọt tức thì.
 :::
 
 ## Vì sao dùng từng mảnh vẫn đủ
@@ -56,7 +56,7 @@ Nếu gọi hai nửa của đơn hàng là $\mathbf x$ và $\mathbf y$ thì đ�
 
 Oliver cũng có giúp một tay. Trong lúc mọi người bận với cái cưa, cậu đem tờ đơn hàng ra cắt, và cắt ngay sau con số đầu tiên. Một mảnh giấy có số 3, mảnh kia có 1, 2 và 4. Cậu đưa mảnh thứ nhất vào khe của máy $A$. Máy $A$ chờ. Máy có hai cột nên cần hai con số, và cứ đứng đó kêu ro ro, cho đến khi cô bé Alice dán tờ giấy lại rồi cắt đúng chỗ giữa.
 
-Quy tắc là thế, và cũng chỉ có một quy tắc: **các cột của máy và các hàng của thứ đưa vào phải được cắt ở cùng những chỗ như nhau.** Còn các hàng của máy cắt ở đâu cũng được. Nhát cắt ấy chỉ quyết định kết quả được chia ra thế nào.
+Quy tắc là thế, và cũng chỉ có một quy tắc: **các cột của máy cắt ở đâu thì các hàng của thứ đưa vào cũng phải cắt đúng ở đó.** Còn các hàng của máy cắt ở đâu cũng được. Nhát cắt ấy chỉ quyết định kết quả được chia ra thế nào.
 
 ![Hình 3. Bên trái, tờ giấy bị cắt sau số đầu tiên nên các mảnh không khớp. Bên phải, hai nhát cắt khớp nhau.](figs/03-vi.svg)
 
@@ -64,15 +64,17 @@ Khi các nhát cắt đã khớp, ta được phép coi các khối như những
 
 $$\begin{pmatrix}A&B\\C&D\end{pmatrix}\begin{pmatrix}P&Q\\R&S\end{pmatrix}=\begin{pmatrix}AP+BR&AQ+BS\\CP+DR&CQ+DS\end{pmatrix}$$
 
+Ngần ấy chữ để làm gì? Giả sử tờ đơn ghi cho nhiều ngày, mỗi ngày một cột, và ta cắt tờ đơn sau ngày thứ hai. Khi ấy $P$ là những gì Làng Trên đặt trong hai ngày đầu, $R$ là những gì Làng Dưới đặt cũng trong hai ngày ấy. $AP$ là mật ong và phô mai cho Làng Trên, $BR$ là mật ong và phô mai cho Làng Dưới, còn $AP+BR$ là số phải lấy cho cả hai làng. $Q$ và $S$ cũng thế, cho những ngày sau. Vậy mỗi ô ở vế phải vẫn là tổng tính làm hai phần, chỉ khác món hàng và khác ngày.
+
 Chỉ có một điều khối không giống số. Khối là ma trận, nên phải giữ thứ tự. Phải viết $AP$, không được đổi thành $PA$.
 
 ## Mảnh nhẹ tênh
 
 Ba mảnh đã vào nhà kho. Oliver hết sức cẩn thận bê mảnh thứ tư, đặt xuống rồi mới nhận ra là mình có thể nhấc mảnh ấy bằng một ngón tay. Ô cửa sổ nào cũng ghi số 0. Cậu nghĩ ông Edmund bị người ta lừa.
 
-Nhưng khối này nói gì? Hai hàng là trà và đường, hai cột là các gói của Làng Trên. Gói của Làng Trên không có trà cũng không có đường, vì trên ấy người ta uống sữa với mật ong. Một **khối 0** nghĩa là nhóm này không ảnh hưởng gì đến nhóm kia. Trên núi có đặt bao nhiêu gói đi nữa thì kho trà cũng chẳng vơi đi hộp nào.
+Nhưng khối này nói gì? Hai hàng là trà và đường, hai cột là các gói của Làng Trên. Gói của Làng Trên không có trà cũng không có đường, vì trên ấy người ta uống sữa với mật ong. Một **khối 0** nghĩa là nhóm này không ảnh hưởng gì đến nhóm kia. Trên núi có đặt bao nhiêu gói đi nữa thì kệ trà cũng chẳng vơi đi hộp nào.
 
-![Hình 4. Ai ảnh hưởng đến cái gì. Từ Làng Trên không có mũi tên nào sang trà và đường, đó là khối 0.](figs/04-vi.svg)
+![Hình 4. Ai ảnh hưởng đến cái gì. Đường đứt nét từ Làng Trên sang trà và đường nghĩa là không có ảnh hưởng gì, đó là khối 0.](figs/04-vi.svg)
 
 Khối 0 thì chẳng ai phải tính. Chỉ cần nhớ trước đây khối ấy nằm ở đâu. Vậy là mảnh thứ tư được đem ra vườn, và lũ chim sẻ dọn vào ở.
 
@@ -82,11 +84,11 @@ Mùa đông thì còn dễ hơn nữa. Đường qua núi bị đóng, các gói
 |---|---|---|
 | $\begin{pmatrix}A&0\\0&D\end{pmatrix}$ chéo khối | Hai nhóm không dính dáng gì đến nhau | Giải hai bài toán nhỏ cùng một lúc |
 | $\begin{pmatrix}A&B\\0&D\end{pmatrix}$ tam giác khối | Ảnh hưởng chỉ đi một chiều | Giải phần dưới trước, phần trên sau |
-| $\begin{pmatrix}A&B\\C&D\end{pmatrix}$ không có khối 0 | Nhóm nào cũng ảnh hưởng đến nhóm kia | Nhân theo khối được, nhưng không tách rời hai nhóm được |
+| $\begin{pmatrix}A&B\\C&D\end{pmatrix}$ không có khối 0 | Nhóm nào cũng ảnh hưởng đến nhóm kia | Nhân theo khối. Muốn giải thì trước hết phải khử đi một nhóm |
 
 ## Đường về bắt đầu từ dưới
 
-Một buổi tối, cả hai cửa hàng làm mất hết đơn. Họ chỉ còn biết đã lấy gì trong kho: 9 mật ong, 12 phô mai, 6 trà, 10 đường. Vậy đã gửi đi bao nhiêu gói? Đó là bốn phương trình với bốn ẩn. Nhưng hai phương trình dưới chỉ có các gói của Làng Dưới, nên Alice bắt đầu từ đó và dùng nghịch đảo của cỗ máy nhỏ $D$:
+Một buổi tối, đơn hàng của cả hai làng thất lạc hết. Nhìn lên kệ thì chỉ biết đã vơi đi những gì: 9 mật ong, 12 phô mai, 6 trà, 10 đường. Vậy đã gửi đi bao nhiêu gói? Đó là bốn phương trình với bốn ẩn. Nhưng hai phương trình dưới chỉ có các gói của Làng Dưới, nên Alice bắt đầu từ đó và dùng nghịch đảo của cỗ máy nhỏ $D$:
 
 $$\begin{pmatrix}2&-1\\-1&1\end{pmatrix}\begin{pmatrix}6\\10\end{pmatrix}=\begin{pmatrix}2\\4\end{pmatrix}$$
 
@@ -94,19 +96,27 @@ Vậy Làng Dưới đã nhận 2 gói nhỏ và 4 gói lớn. Nhìn khối $B$ 
 
 ![Hình 5. Tính Làng Dưới trước, bớt mật ong và phô mai của làng ấy, rồi mới đến Làng Trên.](figs/05-vi.svg)
 
-Oliver muốn ghép đường về này thành một cỗ máy. Cậu lấy nghịch đảo của từng khối rồi đặt vào chỗ cũ của khối ấy. Với $A$ và $D$ thì đúng. Với $B$ thì sai. Máy của cậu bảo Làng Trên đã nhận 3 gói nhỏ và 13 gói lớn, mà chừng ấy thì cả đàn dê cũng ăn không xuể. Không ai cần xóa riêng việc của $B$. Cái cần xóa là phần Làng Dưới đã lấy ở kho trên. Muốn thế phải đi ngược qua $D$, đi tiếp qua $B$, trừ đi, rồi đi ngược qua $A$:
+Oliver muốn ghép đường về này thành một cỗ máy nhận cả bốn số cùng lúc. Cậu lấy nghịch đảo của từng khối rồi đặt vào chỗ cũ của khối ấy. Với $A$ và $D$ thì đúng. Với $B$ thì sai. Máy của cậu bảo Làng Trên đã nhận 3 gói nhỏ và 13 gói lớn, mà chừng ấy thì cả đàn dê cũng ăn không xuể.
+
+Ta hãy đi theo những con số của tối hôm ấy. Số 6 và số 10 đi ngược qua $D$, thành 2 và 4. Hai số này đi xuôi qua $B$, thành 2 và 8, tức là phần mật ong và phô mai phải bớt đi. Alice bớt trước rồi mới dùng $A^{-1}$. Nhưng nghịch đảo cũng là một ma trận, mà với ma trận thì bớt trước khi vào máy hay bớt sau khi ra khỏi máy, kết quả vẫn như nhau:
+
+$$A^{-1}\begin{pmatrix}9\\12\end{pmatrix}-A^{-1}\begin{pmatrix}2\\8\end{pmatrix}=\begin{pmatrix}-3\\15\end{pmatrix}-\begin{pmatrix}-6\\14\end{pmatrix}=\begin{pmatrix}3\\1\end{pmatrix}$$
+
+Số 9 và số 12 chỉ cần đi qua $A^{-1}$. Số 6 và số 10 phải đi qua ba máy, $D^{-1}$ rồi $B$ rồi $A^{-1}$, và kết quả thì đem trừ đi. Đó là thứ phải nằm ở góc trên của cỗ máy đi về:
 
 $$M^{-1}=\begin{pmatrix}A^{-1}&-A^{-1}BD^{-1}\\0&D^{-1}\end{pmatrix}$$
 
-Hãy đọc góc trên từ phải sang trái, bạn sẽ gặp lại từng bước của Alice. Với những con số tối hôm ấy, $D^{-1}$ đổi 6 và 10 thành 2 và 4, $B$ đổi tiếp thành 2 và 8, rồi $A^{-1}$ đổi thành $-6$ và 14. Riêng 9 và 12 thì $A^{-1}$ đổi thành $-3$ và 15. Lấy hai số sau trừ hai số trước, ta được $-3+6=3$ và $15-14=1$, đúng như Alice đã tính. Công thức này dùng được khi hai khối vuông $A$ và $D$ khả nghịch, và chỉ khi đó thôi. Còn khối $B$ thì thế nào cũng được, thậm chí không cần vuông.
+Góc ấy vẫn đọc từ phải sang trái, vì máy đứng bên phải làm trước. Công thức này dùng được khi và chỉ khi hai khối vuông $A$ và $D$ khả nghịch. Còn khối $B$ thì thế nào cũng được, thậm chí chẳng cần vuông.
 
 ## Oliver và cầu thang xuống hầm
 
-Khối có ích cả khi trong bảng chẳng có số 0 nào. Máy tính cất rất nhiều số trong một bộ nhớ lớn nhưng chậm, và chỉ giữ được một ít số trong bộ nhớ nhỏ nhưng nhanh. Ta thử chuyện này ở nhà. Bộ nhớ lớn là hầm nhà. Bộ nhớ nhỏ là cái bàn bếp. Giữa hai nơi là cầu thang, và trên cầu thang là Oliver với một cái khay chở được 16 con số.
+Khối có ích cả khi trong bảng chẳng có số 0 nào. Máy tính cất rất nhiều số trong một bộ nhớ lớn nhưng chậm, và chỉ giữ được một ít số trong bộ nhớ nhỏ nhưng nhanh. Ta thử chuyện này ở nhà. Bộ nhớ lớn là hầm nhà. Bộ nhớ nhỏ là cái bàn bếp. Giữa hai nơi là cầu thang, và trên cầu thang là Oliver với một cái khay chở được 16 con số. Mặt bàn đặt vừa ba khay: một khay số của ma trận thứ nhất, một khay của ma trận thứ hai, một khay cho kết quả.
 
-Cần nhân hai bảng, mỗi bảng 8 hàng 8 cột. Nếu làm từng hàng một thì mỗi hàng của bảng thứ nhất cần đến *cả* bảng thứ hai, tức là 64 con số, bốn khay. Bàn bếp không đủ chỗ để giữ cả bảng lại, nên đến hàng sau lại phải bưng lên lần nữa. Riêng bảng thứ hai đã mất $8\cdot4=32$ chuyến. Bây giờ cắt cả hai bảng thành những ô gạch $4\times4$. Mỗi ô gạch vừa đúng một khay. Quy tắc nhân khối cho 8 phép nhân ô gạch, mỗi phép cần một ô gạch của bảng thứ hai. Vậy là 8 chuyến.
+Cần nhân hai ma trận, mỗi ma trận 8 hàng 8 cột. Nếu làm từng hàng một thì mỗi hàng của ma trận thứ nhất cần đến *cả* ma trận thứ hai, tức là 64 con số, bốn khay. Trên bàn chỉ có chỗ cho một trong bốn khay ấy, nên sang hàng sau lại phải bưng cả bốn khay lên lần nữa. Riêng ma trận thứ hai đã mất $8\cdot4=32$ chuyến. Ma trận thứ nhất chỉ bưng lên một lượt, 4 khay, và kết quả bưng xuống cũng 4 khay. Tất cả là 40 chuyến.
 
-![Hình 6. Cùng một phép nhân ma trận, làm theo hàng và làm theo ô gạch. Số phép nhân như nhau, số chuyến thì khác.](figs/06-vi.svg)
+Bây giờ cắt cả hai ma trận thành những ô gạch $4\times4$. Mỗi ô gạch vừa đúng một khay. Kết quả cũng gồm 4 ô gạch, và theo quy tắc nhân khối, mỗi ô là tổng của hai tích, giống như $AP+BR$. Vậy có 8 phép nhân ô gạch, mỗi phép cần một ô của ma trận thứ nhất và một ô của ma trận thứ hai. Thế là $8+8$ chuyến, thêm 4 chuyến cho kết quả, tất cả là 20.
+
+![Hình 6. Cùng một phép nhân ma trận, làm theo hàng và làm theo ô gạch. Màu tô cho biết một bước cần những số nào. Con số bên dưới là số chuyến dành cho ma trận thứ hai.](figs/06-vi.svg)
 
 Lần nào cũng có $8\cdot8\cdot8=512$ phép nhân. Oliver cứ mong được làm ít phép tính hơn, nên lúc đầu cậu hơi thất vọng. Rồi cậu ngồi xuống nghỉ, vì bây giờ đã có thì giờ để ngồi. Các chương trình nhân những ma trận lớn đều chia ô gạch vì lý do này.
 
@@ -114,20 +124,20 @@ Lần nào cũng có $8\cdot8\cdot8=512$ phép nhân. Oliver cứ mong được 
 
 ![Hình 7. Từ nhát cưa đầu tiên đến những ô gạch.](figs/07-vi.svg)
 
-Có thể cắt một ma trận mà không mất gì, miễn là các nhát cắt khớp nhau và thứ tự được giữ nguyên. Các mảnh thì dễ mang hơn, lại còn cho thấy cái gì phụ thuộc vào cái gì.
+Có thể cắt một ma trận mà không mất gì, miễn là các nhát cắt khớp nhau và thứ tự vẫn giữ nguyên. Nhìn vào các mảnh, ta thấy cái gì phụ thuộc vào cái gì.
 
 ::: {.verse}
-**Tám chuyến cầu thang**
+**Hai mươi chuyến cầu thang**
 
 | Số nằm dưới đáy hầm sâu,
-| Mỗi hàng, cậu lại từ đầu xuống bưng.
-| Ba hai lượt, mỏi cái lưng,
+| Cứ sang hàng mới, từ đầu lại bưng.
+| Bốn mươi chuyến, mỏi cái lưng,
 | Cắt thành ô nhỏ, bưng từng ô thôi.
-| Đếm xem mấy lượt? Tám rồi!
+| Đếm xem mấy chuyến? Hai mươi!
 | Phép nhân vẫn thế, được ngồi lâu hơn.
 :::
 
-Cỗ máy giờ nằm trong nhà kho, chia làm ba mảnh. Ông Edmund thích quá, gặp ai cũng kể. Sáng hôm sau, trên tấm thảm trước cửa có một trăm đơn hàng. Tất cả đều dùng cùng một cỗ máy, chỉ khác nhau ở những con số cuối cùng. Chẳng lẽ phải làm lại từ đầu đủ một trăm lần?
+Cỗ máy giờ nằm trong nhà kho, chia làm ba mảnh. Ông Edmund thích quá, gặp ai cũng kể. Thế là người ở xa cũng nghe tiếng và muốn đặt hàng qua bưu điện. Sáng hôm sau, trên tấm thảm trước cửa có một trăm tờ phiếu. Các phiếu này dùng một bảng khác, nhỏ thôi, chỉ có ba hàng, và phiếu nào cũng dùng chung bảng ấy, chỉ khác số lượng khách ghi. Chẳng lẽ phải làm lại từ đầu đủ một trăm lần?
 
 ## Bí mật toán học
 
@@ -143,7 +153,7 @@ Cỗ máy giờ nằm trong nhà kho, chia làm ba mảnh. Ông Edmund thích qu
 >
 > **Chéo khối:** nếu $B$ cũng bằng $0$ thì hai phần là hai bài toán riêng.
 
-Ở đây chữ hoa là các khối. Hai chữ $\mathbf x$ và $\mathbf y$ là hai phần của thứ đưa vào, $\mathbf f$ và $\mathbf g$ là phần trên và phần dưới của kết quả. Số 0 là một khối toàn số 0.
+Ở đây chữ hoa là các khối. Hai chữ $\mathbf x$ và $\mathbf y$ là hai phần của thứ đưa vào, $\mathbf f$ và $\mathbf g$ là phần trên và phần dưới của kết quả. Số 0 to đứng thay cho cả một khối toàn số 0.
 
 ## Sổ tay của Alice
 
@@ -169,8 +179,8 @@ Cỗ máy giờ nằm trong nhà kho, chia làm ba mảnh. Ông Edmund thích qu
 
 ## Ghi chú lịch sử
 
-**Sáu mươi tư nghìn người ngồi tính.** Năm 1922, Lewis Fry Richardson tưởng tượng ra một nhà máy thời tiết. Đó là một gian phòng như nhà hát, trên tường vẽ bản đồ địa cầu. Trong phòng có $64\,000$ người ngồi tính, mỗi nhóm lo thời tiết trên mảnh bản đồ của mình. Người chỉ huy đứng trên một cây cột cao. Vùng nào tính nhanh hơn những vùng khác, ông rọi vào đó một luồng sáng hồng. Vùng nào chậm, ông rọi một luồng sáng xanh. Đây chính là tính toán theo khối, từ thời chưa có máy tính nào làm nổi việc này.
+**Sáu mươi tư nghìn người ngồi tính.** Năm 1922, Lewis Fry Richardson tưởng tượng ra một nhà máy thời tiết. Đó là một gian phòng như nhà hát, trên tường vẽ bản đồ địa cầu. Trong phòng có $64\,000$ người ngồi tính, mỗi nhóm lo thời tiết trên mảnh bản đồ của mình. Người chỉ huy đứng trên một cây cột cao. Vùng nào tính nhanh hơn những vùng khác, ông rọi vào đó một luồng sáng hồng. Vùng nào chậm, ông rọi một luồng sáng xanh. Các nhóm không hẳn làm một mình, vì ở mép mảnh của mình, nhóm nào cũng phải đọc số của nhóm bên cạnh. Richardson cho họ những bảng đèn nhỏ để làm việc ấy. Vậy là bản đồ được cắt thành khối, và chỉ có ít số phải đi từ khối này sang khối kia.
 
-**Bớt đi lại.** Trong sách hướng dẫn dùng LAPACK có một bảng đo tốc độ. Trên một máy tính thời ấy, với ma trận cấp 1000, việc nhân một ma trận với một vector đạt 210 triệu phép tính mỗi giây. Việc nhân hai ma trận, vốn chia khối được, đạt 555 triệu. Theo cuốn sách, tốc độ bị giới hạn bởi việc chuyển số giữa các tầng bộ nhớ. Chuyện này thì Oliver cũng nói được.
+**Bớt đi lại.** Trong sách hướng dẫn dùng LAPACK có một bảng đo tốc độ. Trên một máy tính thời ấy, với ma trận 1000 hàng 1000 cột, việc nhân một ma trận với một vector đạt 210 triệu phép cộng và nhân mỗi giây. Việc nhân hai ma trận, vốn chia khối được, đạt 555 triệu. Theo cuốn sách, tốc độ bị giới hạn bởi việc chuyển số giữa các tầng bộ nhớ.
 
 *Nguồn: L. F. Richardson, Weather Prediction by Numerical Process, 1922, trang 219 và 220. LAPACK Users' Guide, mục "The BLAS as the Key to Portability", bảng 3.1.*

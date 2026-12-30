@@ -27,6 +27,8 @@ CORNER = tuple(tuple(-v for v in row) for row in product(product(back(A), B), ba
 N, TILE = 8, 4
 BY_ROWS = N * (N * N // TILE**2)
 BY_TILES = (N // TILE) ** 3
+ALL_ROWS = 2 * N * N // TILE**2 + BY_ROWS  # the first table once, the result once, and the second table for each row
+ALL_TILES = 2 * BY_TILES + N * N // TILE**2  # one tile of each table for each product, and the result
 
 if __name__ == '__main__':
     assert M == ((2, 1, 1, 0), (1, 1, 2, 1), (0, 0, 1, 1), (0, 0, 1, 2))
@@ -47,7 +49,12 @@ if __name__ == '__main__':
     assert product(M, wrong) != unit
     assert product(wrong, UPPER + LOWER) == ((3,), (13,), (2,), (4,))  # Oliver's machine: 13 large parcels in place of 1
     assert product(back(A), UPPER) == ((-3,), (15,)) and product(back(A), product(B, y)) == ((-6,), (14,))
-    assert (BY_ROWS, BY_TILES) == (32, 8)
+    assert (BY_ROWS, BY_TILES, ALL_ROWS, ALL_TILES) == (32, 8, 40, 20)
+    # one column for each day, cut after the second day
+    days = ((3, 0, 1), (1, 2, 1), (2, 1, 0), (4, 0, 5))
+    p, q, r, s = (tuple(row[a:b] for row in days[c:d]) for c, d in ((0, 2), (2, 4)) for a, b in ((0, 2), (2, 3)))
+    top = tuple(m + n for m, n in zip(plus(product(A, p), product(B, r)), plus(product(A, q), product(B, s)), strict=True))
+    assert product(M, days) == top + product(D, days[2:])
     # the questions
     q = ((1, 2, 0), (3, 4, 0), (0, 0, 5))
     r = ((-2, 1, 0), (1.5, -.5, 0), (0, 0, .2))
