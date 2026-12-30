@@ -53,10 +53,11 @@
 \AtBeginEnvironment{longtable}{\small}
 \renewcommand{\arraystretch}{1.2}
 % blocks.lua puts these rules into each table: a tinted row for the heads, and a thin line between two rows
+% In a longtable, a rule of booktabs reads a "(" after it as its own option. The empty () stops this when a cell starts with "(2, 1)".
 \newcommand\taletop{\rowcolor{tint}}
-\newcommand\talemid{\arrayrulecolor{accent}\specialrule{0.6pt}{0pt}{2.5pt}}
-\newcommand\talehair{\arrayrulecolor{rule}\specialrule{0.3pt}{1.5pt}{2.5pt}}
-\newcommand\talebottom{\arrayrulecolor{rule}\specialrule{0.6pt}{2.5pt}{0pt}}
+\newcommand\talemid{\arrayrulecolor{accent}\specialrule{0.6pt}{0pt}{2.5pt}()}
+\newcommand\talehair{\arrayrulecolor{rule}\specialrule{0.3pt}{1.5pt}{2.5pt}()}
+\newcommand\talebottom{\arrayrulecolor{rule}\specialrule{0.6pt}{2.5pt}{0pt}()}
 \newsavebox\pandocbox
 \newcommand\pandocbounded[1]{%
   \sbox\pandocbox{#1}%
