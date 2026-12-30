@@ -39,7 +39,7 @@ What Oliver had been looking for was a number $x$ of pulls with $14x\equiv20\pmo
 | Nought, fourteen, twenty-eight went by,
 |     Then seven, twenty-one.
 | The notch he wanted oiled stayed dry,
-|     And there came up the sun.
+|     And then the night was done.
 :::
 
 ## Seven times notch twenty-one
@@ -50,13 +50,15 @@ Notch $21$ had come after four pulls. It had also come after nine, and after fou
 
 After $35$ pulls the drum has turned by fourteen whole rounds, so one has to look at the numbers $x$ from $0$ to $34$ only. Among them there are seven answers of $14x\equiv21\pmod{35}$, and the next one always comes five pulls later: $4,9,14,19,24,29,34$.
 
-A question of this kind can have no answer, and it can have seven. Can it also have three? To see this, make the drum smaller. The numbers $14$, $21$ and $35$ are all multiples of $7$. So glue seven notches together to one broad field. Then the drum has $5$ fields, one pull turns it by $2$ fields, and one wants field $3$.
+A question of this kind can have no answer, and it can have seven. Can it also have three? To see this, make the drum smaller. The numbers $14$, $21$ and $35$ are all multiples of $7$. So glue the notches together by sevens to broad fields, and let each field have its first notch at the front edge. These front notches are $0,7,14,21,28$, the only ones that ever come to the window. Notch $20$ sits inside the field that begins with $14$, and there it stays hidden. This is why one must first ask whether the wanted number is a multiple of $7$ at all. For $21$ it is. Then the drum has $5$ fields, one pull turns it by $2$ fields, and one wants field $3$.
 
-![Figure 3. Seven notches make one field. The large drum of 35 notches becomes a small drum of 5 fields, and a pull turns it by 2.](figs/03-en.svg)
+![Figure 3. Seven notches make one field. The large drum of 35 notches becomes a small drum of 5 fields, and a pull turns it by 2. Notch 21 is the front edge of field 3.](figs/03-en.svg)
 
-Nothing has been lost. The sentence "$14x-21$ is a multiple of $35$" says the same as "$2x-3$ is a multiple of $5$", because one may divide the whole equation $14x-21=35k$ by $7$. At five fields $2$ is a unit, that is, a step that can be undone, since $2$ and $5$ have no common divisor except $1$. It is undone by $3$, because $3\cdot2=6\equiv1$. So there is exactly one answer:
+For $21$ nothing has been lost. The sentence "$14x-21$ is a multiple of $35$" says the same as "$2x-3$ is a multiple of $5$", because one may divide the whole equation $14x-21=35k$ by $7$, where $k$ counts the rounds, and multiply by $7$ again. At five fields $2$ is a unit, that is, a step that can be undone, since $2$ and $5$ have no common divisor except $1$. It is undone by $3$, as one finds by trying, because $3\cdot2=6\equiv1$. So multiply both sides by $3$. On the left $x$ alone is left, on the right there is $9$, and that is $4$. There is exactly one answer:
 
-$$14x\equiv21\pmod{35}\quad\Longrightarrow\quad2x\equiv3\pmod5\quad\Longrightarrow\quad x\equiv9\equiv4\pmod5$$
+$$14x\equiv21\pmod{35}\quad\Longleftrightarrow\quad2x\equiv3\pmod5\quad\Longleftrightarrow\quad x\equiv9\equiv4\pmod5$$
+
+The arrows have two heads, because each step can also be taken back. No answer gets lost on the way, and no false one comes in.
 
 One answer at five fields means the pulls $4$, $4+5$, $4+10$ and so on. Up to $35$ there is room for $35:5=7$ of them. This is why there are seven, and three is not possible here.
 
@@ -75,7 +77,7 @@ Oliver had done something similar on the wall, and it had come out differently. 
 
 He had kept the $35$. Whole rounds of $35$ notches are only rounds of $5$ fields once seven notches are one field. If one divides the step and the goal and leaves the round as it was, one asks for more than before, and six good answers do not pass. All three numbers must be divided.
 
-The same happens in a shop. Suppose that somebody has only coins of $14$, and the shopkeeper has only notes of $35$ to give back. A cheese for $21$ can be paid: four coins are $56$, and one note comes back. For a cheese at $20$ they can stand there till evening, since all that goes over the counter in either direction is a multiple of $7$. It is the drum again. Coins are pulls, and notes are whole rounds.
+The same happens in a shop. Suppose that somebody has only coins of $14$, and the shopkeeper has only notes of $35$ to give back. A cheese for $21$ can be paid: four coins are $56$, and one note comes back. For a cheese at $20$ they can stand there till evening, since all that goes over the counter in either direction is a multiple of $7$. Coins are pulls here, and notes are whole rounds.
 
 ![Figure 4. A cheese for 21 is paid with four coins of 14, and one note of 35 comes back.](figs/04-en.svg)
 
@@ -85,15 +87,15 @@ The small bell has a finer drum, with $133$ notches and $91$ for a pull, and its
 
 $$\begin{gathered}133=1\cdot91+42\\91=2\cdot42+7\\42=6\cdot7\end{gathered}$$
 
-A number that divides $133$ and $91$ also divides $42$, and then $7$. The other way round, $7$ divides them all. So the last remainder that is not $0$ is the greatest common divisor. This method is called **Euclid's algorithm**. Since $7$ divides $35$, there are seven answers. Divided by $7$ the question is $13x\equiv5\pmod{19}$. The step $13$ is undone by $3$, because $39=2\cdot19+1$, and so $x\equiv15$. The pulls are $15,34,53,72,91,110,129$. Oliver did fifteen, and the squeak was gone.
+A number that divides $133$ and $91$ also divides $42$, and then $7$. The other way round, $7$ divides them all. So the last remainder that is not $0$ is the greatest common divisor. This method is called **Euclid's algorithm**. Since $7$ divides $35$, there are seven answers. Divided by $7$ the question is $13x\equiv5\pmod{19}$. Which number undoes the step $13$? Alice tried $1$, $2$ and $3$, and the $3$ was right, because $39=2\cdot19+1$. So $x\equiv3\cdot5=15$. The pulls are $15,34,53,72,91,110,129$. Oliver did fifteen, and the squeak was gone. In the silence one could now hear a third one, much smaller.
 
-## Two ropes at once
+## One drop for two drums
 
-In the corner stand two old drums with $11$ notches each, and two ropes that got mixed up long ago. A pull on the left rope turns the first drum by $1$ and the second by $3$. A pull on the right rope turns them by $2$ and by $4$. Karrdom wants notch $5$ on the first and notch $1$ on the second. If $x$ and $y$ are the numbers of pulls, then
+It came from the corner, where two old drums with $11$ notches each stand side by side behind one window. Their two ropes got mixed up long ago. A pull on the left rope turns the first drum by $1$ and the second by $3$. A pull on the right rope turns them by $2$ and by $4$. The rust is at notch $5$ of the first drum and at notch $1$ of the second, and there was one drop of oil left. It has to fall when both notches stand in the window together. If $x$ and $y$ are the numbers of pulls, then
 
 $$x+2y\equiv5,\qquad3x+4y\equiv1\pmod{11}$$
 
-One does with it what one does with two ordinary equations. Twice the first one is $2x+4y\equiv10$. Taken away from the second one, it leaves $x\equiv-9\equiv2$. Then $2y\equiv3$. At $11$ the $2$ is undone by $6$, so $y\equiv18\equiv7$.
+One does with it what one does with two ordinary equations. Twice the first one is $2x+4y\equiv10$. Taken away from the second one, it leaves $x\equiv-9\equiv2$. Then $2y\equiv3$. At $11$ the $2$ is undone by $6$, because $12\equiv1$, so $y\equiv18\equiv7$. Two pulls on the left, seven on the right, one drop, and the tower was quiet.
 
 ![Figure 5. Circles: the pairs that are right for the first drum. Squares: the pairs that are right for the second. Only the pair 2 and 7 is right for both.](figs/05-en.svg)
 
@@ -114,9 +116,9 @@ Notch $20$ was still dry. Karrdom looked at it for some time in the morning ligh
 |     And get some sleep. Please do.
 |
 | If it is there, divide all three.
-|     The small drum gives you one.
-| The large one gives, spread evenly,
-|     All seven in its run.
+|     One answer then is found.
+| Walk on by small rounds patiently,
+|     And stop at one large round.
 :::
 
 When Oliver woke in the afternoon, it was silent above him, and he did not know what day it was. In this tower no calendar hangs anywhere. Two of the bells keep their own count, the one in threes and the other in fours. Each of them knows only a small remainder. What do two small dials know together that neither knows alone?
@@ -131,9 +133,9 @@ When Oliver woke in the afternoon, it was silent above him, and he did not know 
 >
 > **Whole numbers.** The equation $ax-ny=b$ has an answer in whole numbers $x$ and $y$ exactly when $\gcd(a,n)$ divides $b$.
 >
-> **Systems.** One may add and subtract congruences modulo $n$, and multiply one by a unit, without gaining or losing answers.
+> **Systems.** Take two congruences modulo $n$. If one adds the first to the second, or takes it away, and *keeps the first*, no answer is gained or lost. The same holds if one multiplies a congruence by a unit. The pair $ax+by\equiv e$, $cx+dy\equiv f$ has exactly one answer when $ad-bc$ is a unit. For the two drums, $1\cdot4-2\cdot3=-2$ is a unit at $11$.
 
-How to read the signs: $a'$ is said "a prime" and is only another letter. The mark is there to recall that the number comes from $a$. The sign $(a')^{-1}$ is the inverse of $a'$ modulo $n'$, the number that undoes the step. An arrow $\Longrightarrow$ is said "from this it follows that".
+How to read the signs: $a'$ is said "a dash" and is only another letter. The dash is there to recall that the number comes from $a$. The sign $(a')^{-1}$ is the inverse of $a'$ modulo $n'$, the number that undoes the step. The double arrow $\Longleftrightarrow$ is said "exactly when": each side follows from the other.
 
 ## Alice's notebook
 
@@ -157,6 +159,6 @@ How to read the signs: $a'$ is said "a prime" and is only another letter. The ma
 
 ## History notes
 
-**The pulveriser.** Aryabhata finished his book, the *Aryabhatiya*, in the year 499 in India. It has a method for finding whole numbers $x$ and $y$ in equations such as $by=ax+c$, which is the shop with the coins and the notes. The method is called *kuttaka*, and the word means to pulverise. One breaks the problem into new problems in which the numbers in front of $x$ and $y$ are smaller and smaller. It is essentially the algorithm of Euclid. Such equations came from astronomy, where one wanted to know the periods of the planets. A planet that comes back after a fixed time is a drum with a fixed number of notches.
+**The pulveriser.** Aryabhata finished his book, the *Aryabhatiya*, in the year 499 in India. It has a method for finding whole numbers $x$ and $y$ in equations such as $by=ax+c$, which is the shop with the coins and the notes. The method is called *kuttaka*, and the word means to pulverise. One breaks the problem into new problems in which the numbers in front of $x$ and $y$ are smaller and smaller. It is essentially the algorithm of Euclid. Such equations came from astronomy, where one wanted to know the periods of the planets.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Aryabhata the Elder", MacTutor History of Mathematics Archive.*

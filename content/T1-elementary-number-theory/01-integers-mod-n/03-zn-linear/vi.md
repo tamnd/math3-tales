@@ -1,15 +1,15 @@
 ---
 title: Câu hỏi không có lời đáp, hoặc có bảy
 form: 2
-quote: "Cái cháu cần là số hai mươi. Cháu đã nói với cái trống như thế, mà nói to hẳn hoi."
+quote: "Cháu cần số hai mươi cơ mà. Cháu bảo cái trống rồi, bảo to hẳn hoi."
 by: "Oliver, lúc bốn giờ sáng"
 ---
 
-Quả chuông lớn của ngọn tháp treo ở đầu một sợi dây, sợi dây quấn quanh một cái trống gỗ, còn cái trống thì kêu cót két. Ai ngủ dưới đó hai tầng ắt sẽ nhận ra. Oliver ngủ dưới đó hai tầng. Thế là một buổi tối cậu xỏ dép, cầm lọ dầu và trèo lên chỗ bác Karrdom, người trông coi mọi sợi dây trong tháp, người to bề ngang bao nhiêu thì chậm rãi bấy nhiêu.
+Quả chuông lớn của ngọn tháp treo ở đầu một sợi dây, sợi dây quấn quanh một cái trống gỗ, còn cái trống thì kêu cót két. Ai ngủ dưới đó hai tầng ắt sẽ nhận ra. Oliver ngủ dưới đó hai tầng. Thế là một buổi tối cậu xỏ dép, cầm lọ dầu và trèo lên chỗ bác Karrdom, người trông coi mọi sợi dây trong tháp. Bác to bề ngang bao nhiêu thì chậm rãi bấy nhiêu.
 
 Vành trống có $35$ nấc, đánh số từ $0$ đến $34$. Trước trống có tấm ván khoét một ô cửa nhỏ, và chỉ nấc nào nằm đúng ô cửa mới tra dầu được. Lúc đầu, nấc nằm ở ô cửa là nấc $0$. Kéo dây một cái thì trống quay đi $14$ nấc. Bác Karrdom áp tai vào gỗ nghe, rồi bảo chỗ gỉ nằm ở nấc $20$ và nấc $21$. Bác lấy một chiếc tất bọc quả lắc chuông lại, chúc Oliver ngủ ngon, rồi đi ngủ.
 
-Oliver kéo để tìm nấc $20$ trước. Cậu kéo cho tới lúc người ta mang sữa đến. Phải kéo mấy cái thì một nấc mới ra tới ô cửa? Và nếu đã kéo suốt cả đêm mà vẫn chưa thấy thì sao?
+Oliver kéo để tìm nấc $20$ trước. Cậu kéo cho tới lúc trời sáng. Phải kéo mấy cái thì một nấc mới ra tới ô cửa? Và nếu đã kéo suốt cả đêm mà vẫn chưa thấy thì sao?
 
 ## Năm nấc trong ô cửa
 
@@ -24,9 +24,9 @@ Kéo năm cái thì trống đã quay trọn hai vòng, và mọi thứ lặp l�
 
 ![Hình 1. Cái trống có 35 nấc. Mỗi lần kéo trống quay 14 nấc. Chỉ năm nấc được đánh dấu mới có lúc ra tới ô cửa.](figs/01-vi.svg)
 
-"Vậy là nó chậm thôi," Oliver nói. "Rồi hai mươi cũng tới." Nhưng nấc $20$ sẽ không tới. Số $14$ là bội của $7$, mà một vòng trọn $35$ cũng là bội của $7$. Bắt đầu từ $0$, cứ cộng thêm mười bốn rồi bớt đi ba mươi lăm, ta chỉ gặp toàn bội của $7$. Số $20$ không nằm trong đó. Muốn đợi nấc $20$ thì có kéo một trăm năm cũng thế.
+"Chỉ là chậm thôi," Oliver nói. "Rồi hai mươi cũng tới." Nhưng nấc $20$ sẽ không tới. Số $14$ là bội của $7$, mà một vòng trọn $35$ cũng là bội của $7$. Bắt đầu từ $0$, cứ cộng thêm mười bốn rồi bớt đi ba mươi lăm, ta chỉ gặp toàn bội của $7$. Số $20$ không nằm trong đó. Muốn đợi nấc $20$ thì có kéo một trăm năm cũng thế.
 
-Điều Oliver đi tìm là số lần kéo $x$ sao cho $14x\equiv20\pmod{35}$. Đó gọi là một **phương trình đồng dư bậc nhất**. Số chưa biết chỉ có mặt một lần, nhân với một hệ số, không bình phương hay lũy thừa nào cao hơn. Và phương trình này không có nghiệm, tức là không có số $x$ nào thỏa mãn.
+Điều Oliver đi tìm là số lần kéo $x$ sao cho $14x\equiv20\pmod{35}$. Đó gọi là một **phương trình đồng dư bậc nhất**. Số chưa biết chỉ có mặt một lần, nhân với một hệ số, không bình phương hay lũy thừa nào cao hơn. Lời đáp của một phương trình gọi là **nghiệm**, và phương trình này không có nghiệm nào.
 
 ::: {.verse}
 **Nấc hai mươi**
@@ -36,8 +36,8 @@ Kéo năm cái thì trống đã quay trọn hai vòng, và mọi thứ lặp l�
 | Năm nấc cũ đi qua,
 | Vẫn năm con số ấy.
 |
-| Không, mười bốn, hai tám,
-| Rồi bảy, hai mươi mốt.
+| Mười bốn rồi hai tám,
+| Số bảy, hai mươi mốt.
 | Nấc hai mươi vẫn khô,
 | Mặt trời lên đỏ chót.
 :::
@@ -48,15 +48,17 @@ Nấc $21$ đã tới sau bốn lần kéo. Sau chín lần, nấc ấy lại t�
 
 ![Hình 2. Mỗi chấm là một số lần kéo cùng với nấc nằm ở ô cửa lúc ấy. Ở độ cao 20 không có chấm nào, ở độ cao 21 có bảy chấm.](figs/02-vi.svg)
 
-Sau $35$ lần kéo, trống đã quay mười bốn vòng trọn, nên ta chỉ cần xét các số $x$ từ $0$ đến $34$. Trong đó $14x\equiv21\pmod{35}$ có bảy nghiệm, cứ cách năm lần kéo lại gặp một nghiệm: $4,9,14,19,24,29,34$.
+Sau $35$ lần kéo, trống đã quay mười bốn vòng trọn, nên ta chỉ cần xét các số $x$ từ $0$ đến $34$. Ở cái trống này, $14x\equiv21\pmod{35}$ có bảy nghiệm, cứ cách năm lần kéo lại gặp một nghiệm: $4,9,14,19,24,29,34$.
 
-Một câu hỏi kiểu này có khi không có lời đáp, có khi có bảy. Liệu có khi nào có ba không? Muốn biết, ta hãy làm cho cái trống nhỏ lại. Cả $14$, $21$ và $35$ đều là bội của $7$. Vậy cứ dán bảy nấc liền nhau thành một ô rộng. Khi ấy trống có $5$ ô, mỗi lần kéo quay đi $2$ ô, và ta cần tới ô số $3$.
+Một phương trình kiểu này có khi không có nghiệm, có khi có bảy. Liệu có khi nào có ba không? Muốn biết, ta hãy làm cho cái trống nhỏ lại. Cả $14$, $21$ và $35$ đều là bội của $7$. Vậy cứ dán bảy nấc liền nhau thành một ô rộng, và nấc đầu tiên của mỗi ô nằm ở mép trước. Các nấc mép ấy là $0,7,14,21,28$, đúng những nấc có lúc ra tới ô cửa. Nấc $20$ nằm lọt bên trong ô bắt đầu từ $14$, nên cứ khuất mãi. Bởi thế trước hết phải hỏi xem con số cần tìm có là bội của $7$ hay không. Số $21$ thì có. Khi ấy trống có $5$ ô, mỗi lần kéo quay đi $2$ ô, và ta cần tới ô số $3$.
 
-![Hình 3. Bảy nấc gộp thành một ô. Trống lớn 35 nấc trở thành trống nhỏ 5 ô, và mỗi lần kéo quay 2 ô.](figs/03-vi.svg)
+![Hình 3. Bảy nấc gộp thành một ô. Trống lớn 35 nấc trở thành trống nhỏ 5 ô, và mỗi lần kéo quay 2 ô. Nấc 21 là mép trước của ô 3.](figs/03-vi.svg)
 
-Chẳng có gì bị mất đi cả. Nói "$14x-21$ là bội của $35$" cũng như nói "$2x-3$ là bội của $5$", vì ta chia được cả đẳng thức $14x-21=35k$ cho $7$. Với năm ô thì $2$ khả nghịch, nghĩa là bước $2$ gỡ lại được, vì $2$ và $5$ không có ước chung nào ngoài $1$. Số gỡ là $3$, bởi $3\cdot2=6\equiv1$. Vì thế có đúng một nghiệm:
+Với nấc $21$ thì chẳng có gì bị mất đi cả. Nói "$14x-21$ là bội của $35$" cũng như nói "$2x-3$ là bội của $5$", vì ta chia được cả đẳng thức $14x-21=35k$ cho $7$, trong đó $k$ là số vòng, rồi lại nhân với $7$ để quay về. Với năm ô thì $2$ khả nghịch, nghĩa là bước $2$ gỡ lại được, vì $2$ và $5$ không có ước chung nào ngoài $1$. Thử vài số là thấy $3$ gỡ được $2$, bởi $3\cdot2=6\equiv1$. Vậy ta nhân cả hai vế với $3$. Vế trái chỉ còn $x$, vế phải là $9$, tức là $4$. Có đúng một nghiệm:
 
-$$14x\equiv21\pmod{35}\quad\Longrightarrow\quad2x\equiv3\pmod5\quad\Longrightarrow\quad x\equiv9\equiv4\pmod5$$
+$$14x\equiv21\pmod{35}\quad\Longleftrightarrow\quad2x\equiv3\pmod5\quad\Longleftrightarrow\quad x\equiv9\equiv4\pmod5$$
+
+Mũi tên có hai đầu, vì bước nào cũng đi ngược lại được. Dọc đường không nghiệm nào bị mất, cũng không nghiệm giả nào lọt vào.
 
 Một nghiệm trên năm ô nghĩa là các lần kéo thứ $4$, $4+5$, $4+10$ và cứ thế tiếp. Trong $35$ lần kéo có chỗ cho $35:5=7$ số như vậy. Thế nên mới có bảy, và ở đây không thể có ba.
 
@@ -75,9 +77,9 @@ Oliver cũng đã tính gần giống như thế trên tường, nhưng ra kết
 
 Cậu đã để nguyên số $35$. Một khi bảy nấc đã gộp thành một ô thì vòng $35$ nấc chỉ còn là vòng $5$ ô. Chia bước đi và đích đến mà để nguyên cả vòng thì hóa ra ta đòi hỏi nhiều hơn trước, và sáu nghiệm tốt bị loại oan. Phải chia cả ba số.
 
-Ngoài cửa hàng cũng gặp chuyện như vậy. Giả sử có người chỉ mang toàn đồng xu $14$, còn chủ hàng chỉ có tờ $35$ để thối lại. Miếng phô mai giá $21$ thì mua được: bốn đồng xu là $56$, thối lại một tờ. Còn miếng giá $20$ thì hai người có đứng đến tối cũng không xong, vì mọi thứ đi qua quầy theo chiều nào cũng là bội của $7$. Vẫn là cái trống ấy: mỗi đồng xu là một lần kéo, mỗi tờ tiền là một vòng trọn.
+Ngoài cửa hàng cũng gặp chuyện như vậy. Giả sử có người chỉ mang toàn đồng xu $14$, còn chủ hàng chỉ có tờ $35$ để trả lại. Miếng phô mai giá $21$ thì mua được: bốn đồng xu là $56$, trả lại một tờ. Còn miếng giá $20$ thì hai người có đứng đến tối cũng không xong, vì tiền trao hay tiền trả đều là bội của $7$. Ở đây mỗi đồng xu là một lần kéo, mỗi tờ tiền là một vòng trọn.
 
-![Hình 4. Trả miếng phô mai giá 21 bằng bốn đồng xu 14, thối lại một tờ 35.](figs/04-vi.svg)
+![Hình 4. Trả miếng phô mai giá 21 bằng bốn đồng xu 14, trả lại một tờ 35.](figs/04-vi.svg)
 
 ## Quả chuông có những con số lớn hơn
 
@@ -85,15 +87,15 @@ Quả chuông nhỏ có cái trống chia nấc dày hơn: $133$ nấc, mỗi l�
 
 $$\begin{gathered}133=1\cdot91+42\\91=2\cdot42+7\\42=6\cdot7\end{gathered}$$
 
-Số nào chia hết $133$ và $91$ thì cũng chia hết $42$, rồi chia hết $7$. Ngược lại, $7$ chia hết tất cả các số ấy. Vì thế số dư cuối cùng khác $0$ chính là ước chung lớn nhất. Cách làm này gọi là **thuật toán Euclid**. Do $7$ chia hết $35$ nên có bảy nghiệm. Chia hết cho $7$, câu hỏi trở thành $13x\equiv5\pmod{19}$. Bước $13$ được gỡ bằng $3$, vì $39=2\cdot19+1$, thế là $x\equiv15$. Các lần kéo cần tìm là $15,34,53,72,91,110,129$. Oliver kéo mười lăm cái, và tiếng cót két im hẳn.
+Số nào chia hết $133$ và $91$ thì cũng chia hết $42$, rồi chia hết $7$. Ngược lại, $7$ chia hết tất cả các số ấy. Vì thế số dư cuối cùng khác $0$ chính là ước chung lớn nhất. Cách làm này gọi là **thuật toán Euclid**. Do $7$ chia hết $35$ nên có bảy nghiệm. Chia cả ba số cho $7$, câu hỏi trở thành $13x\equiv5\pmod{19}$. Số nào gỡ được bước $13$? Alice thử $1$, $2$, rồi $3$, và $3$ là đúng, vì $39=2\cdot19+1$. Thế là $x\equiv3\cdot5=15$. Các lần kéo cần tìm là $15,34,53,72,91,110,129$. Oliver kéo mười lăm cái, và tiếng cót két im hẳn. Trong cảnh im ắng ấy mới nghe ra còn một tiếng thứ ba, nhỏ hơn nhiều.
 
-## Kéo hai sợi dây cùng lúc
+## Một giọt dầu cho hai cái trống
 
-Trong góc có hai cái trống cũ, mỗi cái $11$ nấc, cùng hai sợi dây bị mắc lẫn vào nhau từ thuở nào. Kéo dây bên trái một cái thì trống thứ nhất quay $1$ nấc, trống thứ hai quay $3$ nấc. Kéo dây bên phải một cái thì hai trống quay $2$ và $4$ nấc. Bác Karrdom cần nấc $5$ ở trống thứ nhất và nấc $1$ ở trống thứ hai. Gọi $x$ và $y$ là số lần kéo hai dây, ta có
+Tiếng ấy từ trong góc, nơi có hai cái trống cũ, mỗi cái $11$ nấc, đứng cạnh nhau sau cùng một ô cửa. Hai sợi dây của chúng bị mắc lẫn vào nhau từ thuở nào. Kéo dây bên trái một cái thì trống thứ nhất quay $1$ nấc, trống thứ hai quay $3$ nấc. Kéo dây bên phải một cái thì hai trống quay $2$ và $4$ nấc. Chỗ gỉ nằm ở nấc $5$ của trống thứ nhất và nấc $1$ của trống thứ hai, mà trong lọ chỉ còn một giọt dầu. Phải nhỏ đúng lúc cả hai nấc cùng ra tới ô cửa. Gọi $x$ và $y$ là số lần kéo hai dây, ta có
 
 $$x+2y\equiv5,\qquad3x+4y\equiv1\pmod{11}$$
 
-Cứ làm như với một hệ hai phương trình thường gặp. Nhân đôi phương trình đầu được $2x+4y\equiv10$. Lấy phương trình thứ hai trừ đi, còn lại $x\equiv-9\equiv2$. Khi ấy $2y\equiv3$. Với $11$ nấc, số $2$ được gỡ bằng $6$, nên $y\equiv18\equiv7$.
+Cứ làm như với một hệ hai phương trình thường gặp. Nhân đôi phương trình đầu được $2x+4y\equiv10$. Lấy phương trình thứ hai trừ đi, còn lại $x\equiv-9\equiv2$. Khi ấy $2y\equiv3$. Với $11$ nấc thì lấy $6$ mà gỡ số $2$, vì $12\equiv1$, nên $y\equiv18\equiv7$. Hai cái dây trái, bảy cái dây phải, một giọt dầu, và cả ngọn tháp yên tĩnh.
 
 ![Hình 5. Vòng tròn: các cặp đúng với trống thứ nhất. Ô vuông: các cặp đúng với trống thứ hai. Chỉ cặp 2 và 7 đúng với cả hai.](figs/05-vi.svg)
 
@@ -110,11 +112,11 @@ Nấc $20$ vẫn khô. Bác Karrdom đứng ngắm cái trống một lúc lâu 
 
 | Bước chân với cả vòng quay
 | Có chung ước số, đích này phải theo.
-| Không chung thì chớ trèo leo,
+| Đích không chia hết, chớ leo,
 | Tắt đèn đi ngủ, trăng treo ngoài thềm.
-| Có chung, chia cả ba thêm:
+| Đích theo, chia cả ba thêm:
 | Trống con một nghiệm, êm đềm nhận ra.
-| Trống to, bảy nghiệm rải xa,
+| Trống to, thêm nghiệm rải xa,
 | Cách nhau đều đặn, đếm qua là vừa.
 :::
 
@@ -130,9 +132,9 @@ Buổi chiều Oliver thức dậy, phía trên đầu im ắng, và cậu chẳ
 >
 > **Nghiệm nguyên.** Phương trình $ax-ny=b$ có nghiệm nguyên $x$, $y$ khi và chỉ khi $\gcd(a,n)$ chia hết $b$.
 >
-> **Hệ phương trình.** Ta có thể cộng, trừ các phương trình đồng dư modulo $n$ và nhân một phương trình với một số khả nghịch mà không thêm hay mất nghiệm.
+> **Hệ phương trình.** Cho hai phương trình đồng dư modulo $n$. Nếu cộng phương trình thứ nhất vào phương trình thứ hai, hoặc trừ đi, mà *vẫn giữ phương trình thứ nhất*, thì không thêm hay mất nghiệm nào. Nhân một phương trình với một số khả nghịch cũng vậy. Hệ $ax+by\equiv e$, $cx+dy\equiv f$ có đúng một nghiệm khi $ad-bc$ khả nghịch. Với hai cái trống, $1\cdot4-2\cdot3=-2$ khả nghịch modulo $11$.
 
-Cách đọc các ký hiệu: $a'$ đọc là "a phẩy", đó chỉ là một chữ khác, dấu phẩy nhắc ta rằng số này lấy từ $a$ mà ra. $(a')^{-1}$ là nghịch đảo của $a'$ modulo $n'$, tức là số gỡ được bước $a'$. Mũi tên $\Longrightarrow$ đọc là "suy ra".
+Cách đọc các ký hiệu: $a'$ đọc là "a phẩy", đó chỉ là một chữ khác, dấu phẩy nhắc ta rằng số này lấy từ $a$ mà ra. $(a')^{-1}$ là nghịch đảo của $a'$ modulo $n'$, tức là số gỡ được bước $a'$. Mũi tên hai đầu $\Longleftrightarrow$ đọc là "khi và chỉ khi": từ vế này suy ra vế kia và ngược lại.
 
 ## Sổ tay của Alice
 
@@ -147,15 +149,15 @@ Cách đọc các ký hiệu: $a'$ đọc là "a phẩy", đó chỉ là một c
 ## Thử nghĩ xem
 
 1. Tìm mọi $x$ từ $0$ đến $29$ sao cho $12x\equiv18\pmod{30}$. Với $12x\equiv20$ thì sao?
-2. Một ngọn đèn cứ $10$ phút lại nháy một lần, lần đầu vào đúng nửa đêm. Có khi nào đèn nháy lúc $6$ phút sau giờ chẵn không? Còn lúc $20$ phút sau giờ chẵn?
+2. Một ngọn đèn cứ $10$ phút lại nháy một lần, lần đầu vào đúng nửa đêm. Có khi nào đồng hồ chỉ một giờ nào đó $6$ phút mà đèn nháy không? Còn một giờ nào đó $20$ phút?
 3. Một cái trống có $14$ nấc, mỗi lần kéo quay $9$ nấc. Vì sao nấc nào cũng có lúc ra tới ô cửa? Phải kéo mấy cái để có nấc $5$?
 
 ::: {.answers}
-**Lời giải.** 1. Ước chung lớn nhất của $12$ và $30$ là $6$. Số ấy chia hết $18$ nên có sáu nghiệm: từ $2x\equiv3\pmod5$ được $x\equiv4\pmod5$, đó là $4,9,14,19,24,29$. Còn $20$ không phải bội của $6$, nên khi ấy không có $x$ nào. 2. Câu hỏi là $10x\equiv6\pmod{60}$. Ước chung lớn nhất là $10$, không chia hết $6$, vậy là không bao giờ. Nhưng $10$ chia hết $20$, nên giờ nào đèn cũng nháy lúc $20$ phút. 3. Hai số $9$ và $14$ không có ước chung nào ngoài $1$. Bước $9$ được gỡ bằng $11$, vì $99=7\cdot14+1$. Do đó $x\equiv11\cdot5=55\equiv13$. Phải kéo $13$ cái.
+**Lời giải.** 1. Ước chung lớn nhất của $12$ và $30$ là $6$. Số ấy chia hết $18$ nên có sáu nghiệm: từ $2x\equiv3\pmod5$ được $x\equiv4\pmod5$, đó là $4,9,14,19,24,29$. Còn $20$ không phải bội của $6$, nên khi ấy không có $x$ nào. 2. Câu hỏi là $10x\equiv6\pmod{60}$. Ước chung lớn nhất là $10$, không chia hết $6$, vậy là không bao giờ. Nhưng $10$ chia hết $20$, nên giờ nào đèn cũng nháy lúc $20$ phút. 3. Hai số $9$ và $14$ không có ước chung nào ngoài $1$. Lấy $11$ mà gỡ bước $9$, vì $99=7\cdot14+1$. Do đó $x\equiv11\cdot5=55\equiv13$. Phải kéo $13$ cái.
 :::
 
 ## Ghi chú lịch sử
 
-**Phép nghiền vụn.** Aryabhata viết xong cuốn *Aryabhatiya* vào năm 499 ở Ấn Độ. Trong sách có một phương pháp tìm các số nguyên $x$ và $y$ thỏa mãn những phương trình như $by=ax+c$, tức là chuyện cửa hàng với đồng xu và tờ tiền ở trên. Phương pháp ấy tên là *kuttaka*, nghĩa là nghiền vụn. Người ta chia bài toán thành những bài toán mới, trong đó các số đứng trước $x$ và $y$ cứ nhỏ dần đi. Về thực chất, đó là thuật toán Euclid. Những phương trình như vậy nảy sinh từ thiên văn học, khi người ta muốn biết chu kỳ của các hành tinh. Một hành tinh cứ sau một thời gian cố định lại trở về chỗ cũ cũng giống như một cái trống có số nấc cố định.
+**Phép nghiền vụn.** Aryabhata viết xong cuốn *Aryabhatiya* vào năm 499 ở Ấn Độ. Trong sách có một phương pháp tìm các số nguyên $x$ và $y$ thỏa mãn những phương trình như $by=ax+c$, tức là chuyện cửa hàng với đồng xu và tờ tiền ở trên. Phương pháp ấy tên là *kuttaka*, nghĩa là nghiền vụn. Người ta chia bài toán thành những bài toán mới, trong đó các số đứng trước $x$ và $y$ cứ nhỏ dần đi. Về thực chất, đó là thuật toán Euclid. Những phương trình như vậy nảy sinh từ thiên văn học, khi người ta muốn biết chu kỳ của các hành tinh.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Aryabhata the Elder", MacTutor History of Mathematics Archive.*

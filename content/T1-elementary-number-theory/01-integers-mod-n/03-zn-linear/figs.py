@@ -29,10 +29,10 @@ TEXT = {
                t4='Two drums, one pair', first='x + 2y ≡ 5', second='3x + 4y ≡ 1', both='x = 2, y = 7', mod='modulo 11',
                t5='The road of this tale', road=[('One pull', 'a step of a notches'), ('Common divisor d', 'only multiples come'), ('d divides b?', 'if not, no answer'),
                                                  ('Divide all three', 'the step is a unit'), ('d answers', 'n/d apart'), ('Two unknowns', 'multiply by units only')]),
-    'vi': dict(t1='Cái trống và ô cửa', window='ô cửa', pull='một lần kéo: 14 nấc', come=['Thứ tự ở ô cửa:', '0, 14, 28, 7, 21, rồi lại 0'], never='20 không bao giờ tới',
+    'vi': dict(t1='Cái trống và ô cửa', window='ô cửa', pull='một lần kéo: 14 nấc', come=['Thứ tự ở ô cửa:', '0, 14, 28, 7, 21, rồi lại 0'], never='không bao giờ gặp 20',
                t2='Một đêm bên sợi dây', x='số lần kéo x', y='nấc ở ô cửa', none='20: không có chấm', seven='21: bảy chấm',
                t3='Bảy nấc gộp thành một ô', big=['35 nấc', 'mỗi lần kéo: 14', 'cần tìm: 21'], small=['5 ô', 'mỗi lần kéo: 2', 'cần tìm: 3'], by=': 7',
-               t45='Miếng phô mai, đồng xu và tờ tiền', pay='bạn trả', get='bạn nhận', note='tờ 35', cheese='phô mai giá 21', sevens='56 = 35 + 21, phần nào cũng là bội của 7',
+               t45='Miếng phô mai, đồng xu và tờ tiền', pay='bạn trả', get='bạn nhận', note='tờ tiền 35', cheese='phô mai giá 21', sevens='56 = 35 + 21, phần nào cũng là bội của 7',
                t4='Hai cái trống, một cặp số', first='x + 2y ≡ 5', second='3x + 4y ≡ 1', both='x = 2, y = 7', mod='modulo 11',
                t5='Con đường của truyện này', road=[('Một lần kéo', 'một bước dài a nấc'), ('Ước chung d', 'chỉ gặp bội của d'), ('d chia hết b?', 'nếu không thì vô nghiệm'),
                                                     ('Chia cả ba số', 'bước đi khả nghịch'), ('d nghiệm', 'cách nhau n/d'), ('Hai ẩn', 'chỉ nhân số khả nghịch')]),
@@ -86,10 +86,11 @@ def draw(lang, t, num):
     for cx, n, words in ((170, 35, t['big']), (530, 5, t['small'])):
         cy = 146
         for f in range(5):
-            field(s, cx, cy, 86, 122, f * n / 5, (f + 1) * n / 5, n, (ORANGE if f == 3 else BLUE if f % 2 else SAND), .75 if f == 3 else .28 if f % 2 else 1)
+            field(s, cx, cy, 86, 122, f * n / 5, (f + 1) * n / 5, n, ORANGE if f == 3 else SAND, .45 if f == 3 else 1)
         for k in range(n):
             p, q = place(cx, cy, 86 if k % (n // 5) == 0 else 108, k, n), place(cx, cy, 122, k, n)
-            s.line(*p, *q, INK, 1.2)
+            front = k % (n // 5) == 0
+            s.line(*p, *q, ORANGE if k * 35 // n == 21 else INK, 6 if k * 35 // n == 21 else 3 if front else 1.2)
         for f in range(5):
             x, y = place(cx, cy, 98 if n == 35 else 104, (f + (.0 if n == 35 else .5)) * n / 5, n)
             if n == 35:
