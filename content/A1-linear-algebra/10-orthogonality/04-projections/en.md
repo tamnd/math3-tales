@@ -17,7 +17,7 @@ So for once he was in favour of measuring first. There are stones along the road
 
 ![Figure 1. The old road with its stones, the tower, and three ways through the nettles.](figs/01-en.svg)
 
-"Stone two," said Oliver, and he painted a small pot on it. But the road does not consist of stones. There are places before stone $2$ and behind it, and at every one of them a cart can stop. Nobody can try them all, not even with new knees.
+"Stone two," said Oliver, and he painted a small pot on it. But the road does not consist of stones. There are places before stone $2$ and behind it, and at every one of them a cart can stop. Nobody can try them all.
 
 ## A shadow for each hour
 
@@ -41,20 +41,20 @@ The pebble lies at $2.2\cdot(2,1)=(4.4,\ 2.2)$. From there the way to the tower 
 
 ![Figure 3. The tower is a part along the road and a part square to the road. The foot of the square part is the pebble.](figs/03-en.svg)
 
-The place $\mathbf p=c\,\mathbf a$ is called the **orthogonal projection** of $\mathbf b$ on the road. "Projection" is the word for a thrown shadow, and "orthogonal" says which light is meant: the one that comes square to the road. For the light of the afternoon the formula would be wrong. The way that is left over, $\mathbf e=\mathbf b-\mathbf p$, is called the **error**, although nobody has made a mistake.
+The place $\mathbf p=c\,\mathbf a$ is called the **orthogonal projection** of $\mathbf b$ on the road. "Projection" is the word for a thrown shadow, and "orthogonal" says which light is meant: the one that comes square to the road. For the light of the afternoon the formula would be wrong. The rest of the way, $\mathbf e=\mathbf b-\mathbf p$, is called the **error**, although nobody has made a mistake.
 
 ## Why no place is nearer
 
-Now let the cart stop at some other place, for example at stone $3$. Tower, pebble and stone $3$ make a triangle with its right angle at the pebble. The way through the nettles is its longest side, and Pythagoras splits the square of it into two parts. One part, $0.8$, belongs to the way from pebble to tower. The other part belongs to the piece of road between pebble and stone.
+Now let the cart stop at some other place, for example at stone $3$. Tower, pebble and stone $3$ make a triangle with its right angle at the pebble. The way through the nettles is its longest side, and Pythagoras splits the square of it into two parts. One part, $0.8$, is the square of the way from pebble to tower. The other part is the square of the piece of road between pebble and stone, here $3.2$. The way itself is $2$ long, and $2^2=4=0.8+3.2$. All numbers in the next table are squares of lengths.
 
-| Stop at | Square of the way | From pebble to tower | From pebble to stop |
+| Stop at | Square of the way | Square from pebble to tower | Square from pebble to stop |
 |---|---:|---:|---:|
 | stone 1 | 8 | 0.8 | 7.2 |
 | stone 2 | 1 | 0.8 | 0.2 |
 | the pebble | 0.8 | 0.8 | 0 |
 | stone 3 | 4 | 0.8 | 3.2 |
 
-![Figure 4. Whoever stops at stone 3 pays for the pebble's way and for the piece of road as well.](figs/04-en.svg)
+![Figure 4. From stone 3 the square of the way is the square from the pebble and the square of the piece of road together.](figs/04-en.svg)
 
 In every row the $0.8$ is there. You can never get rid of it, and the second part is a square, which is never less than $0$. It is $0$ only at the pebble. So the pebble is the nearest place of the whole road, among all the places that nobody has tried, and there is no second one that is just as near.
 
@@ -63,10 +63,10 @@ In every row the $0.8$ is there. You can never get rid of it, and the second par
 
 | Don't cross the field on any slant:
 | Each extra step's a stinging plant.
-| Look for the place along the lane
-| Where road and path stand square and plain.
-| You'll find the shortest way is there,
-| And nothing shorter anywhere.
+| Go down the road and stop just where
+| The path and road are standing square.
+| You'll find no shorter way than this,
+| And many nettles you will miss.
 | And if your knees should burn and smart,
 | Then blame the place you stopped the cart.
 :::
@@ -79,9 +79,11 @@ $$P=\frac15\begin{pmatrix}4&2\\2&1\end{pmatrix},\qquad P\begin{pmatrix}4\\3\end{
 
 What happens if we put the pebble into $P$? It lies on the road already, and the nearest place to it is itself. A second time changes nothing: $P^2=P$.
 
-The matrix is also symmetric: the two numbers beside the diagonal are equal, so $P^{\mathsf T}=P$. This is the mark of the square light. The number in the first row, on the right, is the product of $(1,0)$ with the shadow of $(0,1)$. Take $(1,0)$ apart into its own shadow and a rest. The rest is square to the road and adds nothing. So only the product of the two shadows is left, $\tfrac25\cdot\tfrac15\cdot5=\tfrac25$. The number in the second row, on the left, is the product of the same two shadows in the other order.
+The matrix is also symmetric: the two numbers beside the diagonal are equal, so $P^{\mathsf T}=P$. This is the mark of the square light. Each of the two numbers is the product of the two shadows with each other, $\langle\tfrac25\mathbf a,\tfrac15\mathbf a\rangle=\tfrac25\cdot\tfrac15\cdot\langle\mathbf a,\mathbf a\rangle$, and with $\langle\mathbf a,\mathbf a\rangle=5$ this is $\tfrac25$. A product does not mind which of the two comes first, so both places get the same number.
 
-The noon light, which falls straight down the map, takes $(x,y)$ to $(x,\tfrac x2)$. Its matrix has the rows $(1,0)$ and $(\tfrac12,0)$. A second time changes nothing there either, but it is not symmetric, and its place, stone $2$, is not the nearest.
+Why the product of the shadows? The number in the first row, on the right, is the first number of the shadow of $(0,1)$, and that is the product of $(1,0)$ with this shadow. Now $(1,0)$ is its own shadow and a rest. The rest is square to the road and adds nothing, so its shadow does as well as $(1,0)$ itself.
+
+The noon light falls straight down the map until it meets the road. The first number stays, and on the road the second number is always half of the first. So this light takes $(x,y)$ to $(x,\tfrac x2)$. Its matrix has the rows $(1,0)$ and $(\tfrac12,0)$. A second time changes nothing there either, but it is not symmetric, and its place, stone $2$, is not the nearest.
 
 There is one thing that $P$ cannot do. The cat had meanwhile sat down behind the tower, at $(3.4,\ 4.2)$. His shadow is $(4.4,\ 2.2)$, the same as that of the tower. From the pebble alone nobody can say whether a tower or a cat has thrown it, and so $P$ has no inverse, no matrix that could undo it. What it forgets is the part square to the road. This is the splitting of the fly from the library: $P\mathbf b$ is the part in the world $W$, and $\mathbf b-P\mathbf b$ is the part in $W^\perp$.
 
@@ -99,11 +101,17 @@ $$2x_1+x_2=4,\qquad x_1+2x_2=5$$
 
 These are called the **normal equations**, and "normal" here means square. The $1$ in each of them is the product of the two beams, the thing that Oliver had left out. The first equation gives $x_2=4-2x_1$. Put this into the second, and $8-3x_1=5$ is left. So $x_1=1$ and $x_2=2$, the place is $(1,3,2)$, and the error is $(1,-1,1)$, square to both beams and $\sqrt3\approx1.73$ long. There sat the cat.
 
-![Figure 6. The sparrow, the cloth and the nearest place on it.](figs/06-en.svg)
+![Figure 6. The sparrow above the cloth, and the nearest place on it. The error is square to both beams.](figs/06-en.svg)
 
-![Figure 7. The cloth seen from straight above. The two shadows on the beams, added, go too far.](figs/07-en.svg)
+![Figure 7. The cloth, looked at squarely from the side of the sparrow. The two shadows on the beams, added, go too far.](figs/07-en.svg)
 
-Why is it the nearest place? For the same reason as the pebble: from any other place of the cloth, the square of the way is $3$ and something more. There is only one nearest place, and if neither beam is a multiple of the other, there is only one mixture of beams that reaches it. Then the two equations have exactly one solution. If both beams ran along one line, they would carry no roof, but only a clothes line.
+Why is it the nearest place? For the same reason as the pebble: from any other place of the cloth, the square of the way is $3$ and something more. There is only one nearest place. If neither beam is a multiple of the other, the beams are independent, and then only one mixture of them reaches it (Chapter 5). So the two equations have exactly one solution. If both beams ran along one line, they would carry no roof, but only a clothes line.
+
+For a shed with many beams one puts the beams into a matrix $A$, one in each column. Then $A^{\mathsf T}\mathbf b$ is the list of the products with the sparrow, here $4$ and $5$, and $A^{\mathsf T}A$ is the table of the products of the beams with each other, here with the rows $(2,1)$ and $(1,2)$. The two equations become one, and it can be solved with an inverse matrix, the one that undoes another (Chapter 3):
+
+$$A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b,\qquad\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b,\qquad\mathbf p=A\hat{\mathbf x}=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$$
+
+Everything that stands before $\mathbf b$ at the end is the machine $P$ for this cloth. If the beams had length $1$ and stood at right angles, $A^{\mathsf T}A$ would be the identity matrix, and only $AA^{\mathsf T}$ would be left of it.
 
 ## The road so far
 
@@ -111,7 +119,7 @@ Why is it the nearest place? For the same reason as the pebble: from any other p
 
 The cart stops at the white pebble now. The soup arrives hotter than before, and the knees of Oliver are getting better, although he shows them to everybody who asks. The keeper sent his thanks and two spoons.
 
-What did all this need? One right angle, and no trying. The same sum finds the nearest place on a road, on a roof, or in a world of a hundred dimensions, and in the next chapter it will find the best answer when no answer is right. Only the equations were a nuisance, and they came from the beams that lean towards each other. On beams at a right angle, Oliver could simply have added his shadows. Can one straighten slanted beams, without losing the roof?
+What did all this need? A right angle and a few products, and nobody had to try one place after another. The same condition finds the nearest place on a road, on a roof, or in a world of a hundred dimensions, and in the next chapter it will find the best answer when no answer is right. Only the equations were a nuisance, and they came from the beams that lean towards each other. On beams at a right angle, Oliver could simply have added his shadows. Can one straighten slanted beams, without losing the roof?
 
 ## The mathematical secret
 
@@ -154,7 +162,7 @@ The columns of $A$ are the beams, so $A^{\mathsf T}A$ is the table of their prod
 
 ## History notes
 
-**Shadow after shadow.** In 1937 the Polish mathematician Stefan Kaczmarz printed a method for large systems of equations. Start anywhere, and project on the first equation, then on the second, and so on, again and again, and the places come closer to the solution. Methods of this kind have been useful in modern imaging, where a picture is computed from many measurements. Kaczmarz himself did not see this. In September 1939 he left Lwów by train as a soldier, sent his wife a postcard from the town of Nisko the next evening, and nothing more was heard from him. He was a tall, quiet man who loved to walk in the mountains.
+**Shadow after shadow.** In 1937 the Polish mathematician Stefan Kaczmarz printed a method for large systems of equations. All the places that satisfy one equation make a line or a plane, or something like it in more dimensions. Start anywhere, and project on the first of these, then on the second, and so on, again and again, and you come closer to the solution. Methods of this kind have been useful in modern imaging, where a picture is computed from many measurements. Kaczmarz himself did not see this. In September 1939 he left Lwów by train as a soldier, sent his wife a postcard from the town of Nisko the next evening, and nothing more was heard from him. He was a tall, quiet man who loved to walk in the mountains.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Stefan Marian Kaczmarz", MacTutor, University of St Andrews.*
 

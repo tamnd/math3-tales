@@ -1,5 +1,5 @@
 """The eight pictures of A1 10.4: the old road, the tower, the nettles, and a sparrow over a cloth."""
-from math import hypot, sqrt
+from math import cos, hypot, radians, sin, sqrt
 
 from kit import cat, person
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         stone='stone', road='the old road', tower='tower', pebble='pebble', nettles='nettles', north='north', ways=('2.83', '1', '2'),
         hours=('morning', 'square', 'noon', 'afternoon'), a='a = (2, 1)', b='b = (4, 3)', p='p = 2.2 a', e='e is square to the road', cat='cat', one='one shadow for both', stop='stop',
-        beam1='beam a₁', beam2='beam a₂', cloth='cloth', sparrow='sparrow (2, 2, 3)', near='cat (1, 3, 2)', err='error, 1.73', far='2.55', right='right: 1a₁ + 2a₂', wrong='too far: 2a₁ + 2.5a₂', s1='shadow 2a₁', s2='shadow 2.5a₂', short='0.8', way='4 = 0.8 + 3.2',
+        beam1='beam a₁', beam2='beam a₂', cloth='cloth', sparrow='sparrow (2, 2, 3)', near='cat (1, 3, 2)', err='error, 1.73', far='2.55', right='right: 1a₁ + 2a₂'.split(': '), wrong='too far: 2a₁ + 2.5a₂', s1='shadow 2a₁', s2='shadow 2.5a₂', short='square 0.8', side='square 3.2', way='square 4 = 0.8 + 3.2', under='under the sparrow',
         road_=[('The condition', 'error square to W'), ('On a line', 'one division'), ('Nearest', 'by Pythagoras'), ('The matrix P', 'twice is like once'), ('Two beams', 'two equations'), ('Next question', 'straight beams?')],
         titles=['A straight road with stones 1, 2 and 3, a tower in a field of nettles, and three ways from the stones to the tower, 2.83, 1 and 2 long',
                 'The shadow of the tower crosses the road at stone 3 in the morning, at stone 2 at noon and at stone 1 in the afternoon. In between it lies once at a right angle to the road',
@@ -18,20 +18,20 @@ TEXT = {
                 'A right triangle with the corners tower, pebble and stone 3. The squares of the sides are 0.8, 3.2 and 4',
                 'The tower and the cat stand on one line that is square to the road, and both have the pebble as their shadow',
                 'Two beams from one corner carry a cloth. A sparrow is above it, a cat sits on the cloth, and the line between them is square to both beams',
-                'The cloth from straight above. The sum of the shadows on the two beams lies farther out than the true nearest place',
+                'The cloth, looked at squarely, with the sparrow above the nearest place. The sum of the shadows on the two beams lies farther out than the true nearest place',
                 'Six steps: the condition, on a line, nearest, the matrix P, two beams, the next question']),
     'vi': dict(
-        stone='cột', road='con đường cũ', tower='tháp', pebble='viên sỏi', nettles='tầm ma', north='bắc', ways=('2,83', '1', '2'),
+        stone='mốc', road='con đường cũ', tower='tháp', pebble='viên sỏi', nettles='tầm ma', north='bắc', ways=('2,83', '1', '2'),
         hours=('buổi sáng', 'vuông góc', 'giữa trưa', 'buổi chiều'), a='a = (2; 1)', b='b = (4; 3)', p='p = 2,2 a', e='e vuông góc với đường', cat='mèo', one='hai bên chung một bóng', stop='chỗ dừng',
-        beam1='thanh xà a₁', beam2='thanh xà a₂', cloth='tấm bạt', sparrow='chim sẻ (2; 2; 3)', near='mèo (1; 3; 2)', err='sai số, 1,73', far='2,55', right='đúng: 1a₁ + 2a₂', wrong='quá xa: 2a₁ + 2,5a₂', s1='hình chiếu 2a₁', s2='hình chiếu 2,5a₂', short='0,8', way='4 = 0,8 + 3,2',
+        beam1='thanh xà a₁', beam2='thanh xà a₂', cloth='tấm bạt', sparrow='chim sẻ (2; 2; 3)', near='mèo (1; 3; 2)', err='sai số, 1,73', far='2,55', right='đúng: 1a₁ + 2a₂'.split(': '), wrong='quá xa: 2a₁ + 2,5a₂', s1='hình chiếu 2a₁', s2='hình chiếu 2,5a₂', short='bình phương 0,8', side='bình phương 3,2', way='bình phương 4 = 0,8 + 3,2', under='ngay dưới chim sẻ',
         road_=[('Điều kiện', 'sai số vuông góc với W'), ('Trên đường thẳng', 'một phép chia'), ('Gần nhất', 'nhờ Pythagoras'), ('Ma trận P', 'hai lần như một lần'), ('Hai thanh xà', 'hai phương trình'), ('Câu hỏi tiếp', 'chỉnh thẳng thanh xà?')],
-        titles=['Con đường thẳng có cột 1, 2 và 3, ngọn tháp giữa cánh đồng tầm ma, và ba lối đi từ các cột tới tháp dài 2,83, 1 và 2',
-                'Bóng tháp cắt đường ở cột 3 vào buổi sáng, ở cột 2 giữa trưa và ở cột 1 buổi chiều. Có một lúc bóng nằm vuông góc với con đường',
+        titles=['Con đường thẳng có mốc 1, 2 và 3, ngọn tháp giữa cánh đồng tầm ma, và ba lối đi từ các mốc tới tháp dài 2,83, 1 và 2',
+                'Bóng tháp cắt đường ở mốc 3 vào buổi sáng, ở mốc 2 giữa trưa và ở mốc 1 buổi chiều. Có một lúc bóng nằm vuông góc với con đường',
                 'Mũi tên b tới ngọn tháp gồm phần p dọc theo đường, bằng 2,2 lần a, và phần e vuông góc với đường',
-                'Tam giác vuông có ba đỉnh là ngọn tháp, viên sỏi và cột 3. Bình phương các cạnh là 0,8, 3,2 và 4',
+                'Tam giác vuông có ba đỉnh là ngọn tháp, viên sỏi và mốc 3. Bình phương các cạnh là 0,8, 3,2 và 4',
                 'Ngọn tháp và con mèo ở trên cùng một đường vuông góc với con đường, và cùng có hình chiếu là viên sỏi',
                 'Hai thanh xà từ một góc đỡ tấm bạt. Chim sẻ ở phía trên, mèo ngồi trên bạt, và đoạn nối chúng vuông góc với cả hai thanh xà',
-                'Tấm bạt nhìn thẳng từ trên xuống. Tổng hai hình chiếu trên hai thanh xà nằm xa hơn chỗ gần nhất thật sự',
+                'Tấm bạt nhìn vuông góc, chim sẻ ở ngay trên điểm gần nhất. Tổng hai hình chiếu trên hai thanh xà nằm xa hơn điểm gần nhất thật sự',
                 'Sáu bước: điều kiện, trên đường thẳng, gần nhất, ma trận P, hai thanh xà, câu hỏi tiếp theo']),
 }
 
@@ -81,7 +81,7 @@ def nettles(t, num):
     tower(s, *foot)
     s.text(foot[0] - 28, foot[1] - 60, t['tower'], at='end', size=16, bold=True)
     s.text(60, 40, t['nettles'], GREEN, at='start', size=16, bold=True)
-    s.text(*at((.95, .05)), t['road'], '#7a6a4c', size=15)
+    s.text(*at((1.3, -.02)), t['road'], '#7a6a4c', size=15)
     s.add(person('oliver', 590, 392, .95, look=-1))
     return s
 
@@ -112,7 +112,7 @@ def hours(t, num):
     s.text(*at((2.1, 1.75)), a, BLUE, size=16, bold=True)
     s.arrow(660, 330, 660, 385, INK, 2)
     s.text(660, 408, t['north'], size=15)
-    s.text(*at((.95, .05)), t['road'], '#7a6a4c', size=15)
+    s.text(*at((1.3, -.02)), t['road'], '#7a6a4c', size=15)
     return s
 
 
@@ -148,7 +148,7 @@ def triangle(t, num):
     s.line(*foot, *c, INK, 3, '8 6')
     corner(s, p, c, foot, 15)
     s.text((foot[0] + p[0]) / 2 - 12, (foot[1] + p[1]) / 2 + 12, t['short'], RED, at='end', size=18, bold=True)
-    s.text((p[0] + c[0]) / 2 + 12, (p[1] + c[1]) / 2 + 30, num(3.2, 1), BLUE, at='start', size=18, bold=True)
+    s.text((p[0] + c[0]) / 2 + 12, (p[1] + c[1]) / 2 + 30, t['side'], BLUE, at='start', size=18, bold=True)
     s.text((foot[0] + c[0]) / 2 + 30, foot[1] - 14, t['way'], size=18, bold=True)
     s.rect(c[0] - 9, c[1] - 9, 18, 18, SAND, INK, 1.8, 3)
     s.text(c[0] + 22, c[1] + 32, f"{t['stone']} 3", size=16)
@@ -170,39 +170,40 @@ def shadows(t, num):
     s.text(foot[0] + 22, foot[1] - 26, t['tower'], at='start', size=16, bold=True)
     s.text(c[0] - 36, c[1] - 10, t['cat'], at='end', size=16, bold=True)
     s.text(p[0] + 8, p[1] + 34, t['one'], RED, at='start', size=16, bold=True)
-    s.text(*at((.95, .05)), t['road'], '#7a6a4c', size=15)
+    s.text(*at((1.4, -.02)), t['road'], '#7a6a4c', size=15)
     return s
 
 
 def roof(t, num):
     s = Sheet(700, 460)
-    right, up = (-.3085, .9512, 0), (-.29103, -.09439, .95205)
+    turn, up = radians(-45), radians(15)
 
     def at(v):
-        return 150 + 128 * sum(a * b for a, b in zip(right, v, strict=True)), 345 - 128 * sum(a * b for a, b in zip(up, v, strict=True))
-    o, one, two, b, p = at((0, 0, 0)), at(mix(1.85, 0)), at(mix(0, 2.25)), at(SPARROW), at(NEAR)
-    s.poly([o, one, at(mix(1.85, 2.25)), two], fill='#f3e3c3', stroke=GREY, width=1.5)
+        along, out = (v[0] + v[1]) / sqrt(2), (v[0] - v[1]) / sqrt(2)  # the third number is the height above the ground
+        return 80 + 125 * (along * cos(turn) + out * sin(turn)), 380 - 125 * (v[2] * cos(up) - (out * cos(turn) - along * sin(turn)) * sin(up))
+    o, one, two, b, p = at((0, 0, 0)), at(mix(2.2, 0)), at(mix(0, 2.35)), at(SPARROW), at(NEAR)
+    s.poly([o, one, at(mix(2.2, 2.35)), two], fill='#f3e3c3', stroke=GREY, width=1.5)
     for v, end in ((ONE, one), (TWO, two)):
         s.line(*o, *end, INK, 9)
         s.line(*o, *end, WOOD, 6)
         x, y = at(v)
         s.dot(x, y, '#fff', 4)
     s.line(*b, *p, RED, 3, '8 6')
-    q1, q2 = at(mix(.86, 2)), at(mix(1, 1.86))
-    corner(s, p, (p[0] + (q2[0] - p[0]) * 9, p[1] + (q2[1] - p[1]) * 9), b, 14)
-    corner(s, p, (p[0] + (q1[0] - p[0]) * 9, p[1] + (q1[1] - p[1]) * 9), b, 14)
+    for v, c in ((ONE, .17), (TWO, -.17)):  # a small square in space for each beam: along the beam, then along the error
+        u, w = tuple(q + c * d for q, d in zip(NEAR, v, strict=True)), tuple(.14 * (q - r) for q, r in zip(SPARROW, NEAR, strict=True))
+        s.poly([at(u), at(tuple(q + r for q, r in zip(u, w, strict=True))), at(tuple(q + r for q, r in zip(NEAR, w, strict=True)))], stroke=INK, width=1.6, closed=False)
     s.line(b[0] - 40, b[1] - 34, b[0], b[1] + 6, INK, 2)
     x, y = b
     s.add(f'<g transform="translate({x:.1f} {y:.1f})"><ellipse rx="13" ry="9" fill="#a9855f" stroke="{INK}" stroke-width="1.500"/><circle cx="11" cy="-8" r="6.500" fill="#a9855f" stroke="{INK}" stroke-width="1.500"/>'
           f'<path d="M17 -9l7 2l-7 2z" fill="{ORANGE}"/><path d="M-12 -1l-11 -5l3 8z" fill="#7d5f41"/><circle cx="12.500" cy="-9.500" r="1.300" fill="{INK}"/></g>')
-    s.add(cat(p[0] + 4, p[1] + 5, .8, look=-1))
-    s.text(b[0] - 26, b[1] + 26, t['sparrow'], at='end', size=16, bold=True)
-    s.text(p[0] + 6, p[1] + 26, t['near'], at='middle', size=16, bold=True)
-    s.text((b[0] + p[0]) / 2 + 46, (b[1] + p[1]) / 2 - 22, t['err'], RED, at='start', size=16, bold=True)
-    s.text(one[0] - 74, one[1] - 8, t['beam1'], '#7a5a30', at='end', size=16, bold=True)
+    s.add(cat(p[0] + 38, p[1] + 5, .8, look=-1))
+    s.text(b[0] - 50, b[1] - 6, t['sparrow'], at='end', size=16, bold=True)
+    s.text(p[0] + 52, p[1] + 30, t['near'], at='middle', size=16, bold=True)
+    s.text(b[0] + 42, b[1] + 2, t['err'], RED, at='start', size=16, bold=True)
+    s.text((o[0] + one[0]) / 2 - 10, (o[1] + one[1]) / 2 + 30, t['beam1'], '#7a5a30', at='middle', size=16, bold=True)
     x, y = at(mix(0, 1.3))
     s.text(x - 18, y - 10, t['beam2'], '#7a5a30', at='end', size=16, bold=True)
-    s.text(*at(mix(1.1, .9)), t['cloth'], '#8a7a5c', size=16)
+    s.text(*at(mix(1.3, .8)), t['cloth'], '#8a7a5c', size=16)
     return s
 
 
@@ -226,7 +227,9 @@ def above(t, num):
     s.line(*at(0, 2.5), *w, RED, 1.8, '5 5')
     s.dot(*w, RED, 8)
     s.dot(*p, INK, 8)
-    s.text(p[0] + 6, p[1] + 30, t['right'], at='start', size=16, bold=True)
+    s.text(p[0] + 14, p[1] - 8, t['right'][0] + ':', at='start', size=16, bold=True)
+    s.text(p[0] + 14, p[1] + 13, t['right'][1], at='start', size=16, bold=True)
+    s.text(p[0] - 12, p[1] + 26, t['under'], at='end', size=15)
     s.text(w[0] - 4, w[1] - 18, t['wrong'], RED, size=16, bold=True)
     x, y = at(2, 0)
     s.text(x, y + 32, t['s1'], BLUE, size=16, bold=True)
