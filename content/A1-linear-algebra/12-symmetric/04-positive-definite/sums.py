@@ -61,6 +61,10 @@ if __name__ == '__main__':
         return form(BOWL, v) / 2 - dot(B, v)
     low = height(LOWEST)
     assert low == -7 and all(height((1 + x, 2 + y)) == low + form(BOWL, (x, y)) / 2 for x, y in grid)
+    # one variable first: half of 2x² minus 4x, and every step h from the place with 2x = 4
+    assert all(x * x - 4 * x == (x - 2) ** 2 - 4 for x in range(-5, 9)) and all(2 * 2 * h - 4 * h + h * h == h * h for h in range(-4, 5))
+    # elimination leaves the pivots 2 and 3/2, and the corners are their products
+    assert BOWL[1][1] - BOWL[1][0] / BOWL[0][0] * BOWL[0][1] == 1.5 and 2 * 1.5 == det(BOWL)
     # the way down
     assert len(way_down(FLAT)) - 1 == 4 and len(way_down(NARROW)) - 1 == 35
     # think about it

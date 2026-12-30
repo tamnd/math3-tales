@@ -3,7 +3,7 @@ title: The Bowl That Brings the Marble Home
 form: 2
 ---
 
-The only critic whom Frederick trusts is a marble. When a new bowl comes off the wheel, he puts the marble in somewhere near the rim and lets it go. It has no opinion about colour or fashion. If it comes home to the bottom, the bowl is good. If it does not come home, there is nothing to discuss.
+The only critic whom Frederick trusts is a marble. When a new bowl comes off the wheel, he puts the marble in somewhere near the rim and lets it go. If it comes home to the bottom, the bowl is good. If not, the bowl goes back into the clay.
 
 The plate from the second crate was thrown exactly as the card asked. At the point $(x,y)$ its clay stands at the height
 
@@ -27,24 +27,24 @@ The soup needed no table. It found the direction $(1,-1)$ at once, ran down ther
 **Soup**
 
 | The plate went up to left and right,
-|     The plate went up before me.
-| I poured the soup. It was a sight
-|     To see that plate ignore me.
+|     And up in front of me.
+| I filled it to the brim. A sight!
+|     The soup went running free.
 |
-| For on the slant between the two
-|     There was a way to wander.
-| It found that way, as soups will do,
-|     And I was sitting yonder.
+| For on the slant, between the two,
+|     A narrow way went down.
+| The soup knew what it had to do.
+|     My trousers now are brown.
 |
 | So test each way before you pour,
-|     And not just two at leisure.
-| One road that leads down to the floor
-|     Will empty any measure.
+|     And not just two or three.
+| One way that leads down to the floor
+|     Will get there over me.
 :::
 
 ## Bowl, trough and saddle
 
-The height is a quadratic form, $\mathbf x\cdot A\mathbf x$, and in the last tale we saw that on its own axes it is $\lambda_1u^2+\lambda_2v^2$. The plate has the matrix $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ with the eigenvalues $3$ and $-1$. That is what the minus sign does: along one axis the clay goes down instead of up. The surface is called a **saddle**, because the legs of a rider hang down on both sides, and there is a rise in front and behind.
+The height is a quadratic form, $\mathbf x\cdot A\mathbf x$, and in the last tale we saw that on its own axes it is $\lambda_1u^2+\lambda_2v^2$. The plate has the matrix $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ with the eigenvalues $3$ and $-1$. That is what the minus sign does: along one axis the clay goes down instead of up. The surface is called a **saddle**, because the legs of a rider hang down on both sides, and there is a rise in front and behind. The matrix of a saddle is called **indefinite**: its form has positive and negative values.
 
 If all eigenvalues are positive, each step away from the middle goes up. Then the symmetric matrix $A$ is called **positive definite**. In one line: $\mathbf x\cdot A\mathbf x>0$ for every arrow $\mathbf x$ except the zero arrow. Between the bowl and the saddle stands the **trough**. It goes down nowhere, but it is level along one line. Its matrix is only **positive semidefinite**: the value is never negative, but it can be $0$ away from the middle.
 
@@ -65,13 +65,17 @@ There are infinitely many directions, and nobody can walk them all. Fortunately 
 
 1. **Every direction.** Write the form as squares: $2x^2+2xy+2y^2=x^2+y^2+(x+y)^2$. This is more than $0$, except for $x=y=0$.
 2. **Eigenvalues.** They are $3$ and $1$. All are positive.
-3. **A matrix times its mirror image.** $A=R^{\mathsf T}R$, where $R$ has the three rows $(1,0)$, $(0,1)$ and $(1,1)$. Then $\mathbf x\cdot A\mathbf x$ is the square of the length of $R\mathbf x$, and a length is not negative. It is $0$ only if $R\mathbf x$ is the zero arrow, so the columns of $R$ must be independent: only $\mathbf x=\mathbf 0$ may be sent to zero.
+3. **A matrix times its mirror image.** The three numbers under the squares of the first door are $x$, $y$ and $x+y$. A matrix $R$ with the rows $(1,0)$, $(0,1)$ and $(1,1)$ makes them out of $\mathbf x$. So the form is the square of the length of $R\mathbf x$, which is $\mathbf x\cdot R^{\mathsf T}R\,\mathbf x$, and $A=R^{\mathsf T}R$. It is $0$ only if $R\mathbf x$ is the zero arrow. For a bowl only $\mathbf x=\mathbf 0$ may be sent there, so the columns of $R$ must be independent.
 4. **Corner determinants.** Cut squares from the top left corner, of size $1$, then $2$, and so on, and take the determinant of each. Here they are $2$ and $2\cdot2-1\cdot1=3$. All are positive.
 5. **Pivots.** Take $x$ out by completing the square: $2\left(x+\tfrac12y\right)^2+\tfrac32y^2$. The numbers $2$ and $\tfrac32$ in front of the squares are the **pivots**, the same ones that elimination puts on the diagonal. All are positive.
 
 ![Figure 3. The five tests with the numbers of a bowl and of the soup plate. For each matrix they all give the same answer.](figs/03-en.svg)
 
-These are not five kinds of bowl. They are five doors to the same room, and whoever gets through one of them could have taken any other. The corners work because a part of a bowl is a bowl. If you allow only points with $y=0$, the marble must come home there too, and that is the form of the smaller square. The determinant of each such square is the product of its eigenvalues, so it must be positive. It works the other way round too, because each pivot is one corner determinant divided by the one before it. Here $\tfrac32$ is $3$ divided by $2$. If all corners are positive, so are all pivots, and then the form is a sum of squares with positive numbers in front.
+All five doors lead into the same room, and a bowl that gets through one of them gets through the others too. The first two we know already. From the eigenvalues you can also build a matrix $R$ for the third door. On its own axes the form is $\lambda_1u^2+\lambda_2v^2$, and this is the sum of the squares of $\sqrt{\lambda_1}\,u$ and $\sqrt{\lambda_2}\,v$. Let $R$ make these two numbers. It needs the roots, so no eigenvalue may be negative.
+
+The corners work because a part of a bowl is a bowl. If you allow only points with $y=0$, the marble must come home there too, and that is the form of the smaller square. The determinant of each such square is the product of its eigenvalues, so it must be positive.
+
+From the corners you get to the pivots. Elimination takes a multiple of one row from a row below it, and this changes no corner determinant. At the end there are only zeros below the pivots, and each corner determinant is the product of the pivots in it: $2$, and $2\cdot\tfrac32=3$. So each pivot is one corner determinant divided by the one before it. If all corners are positive, so are all pivots, and then the form is a sum of squares with positive numbers in front. That is the first door again.
 
 ![Figure 4. The corner squares of a matrix with three rows. Their determinants are 2, 3 and 4, so this matrix is positive definite.](figs/04-en.svg)
 
@@ -79,7 +83,7 @@ Which door you take depends on the size. For two rows, the determinants are quic
 
 ## Take care at zero
 
-It seems natural that a trough passes the same tests, if you allow $0$ as well. For the eigenvalues this is right. For the corners it is wrong. Take the matrix $\begin{pmatrix}0&0\\0&-1\end{pmatrix}$. Its corner determinants are $0$ and $0$, and neither is negative. But its form is $-y^2$, and that goes down on both sides, like a roof. The first corner says nothing if it is $0$, and what comes after it can hide.
+It seems natural that a trough passes the same tests, if you allow $0$ as well. For the eigenvalues this is right. For the corners it is wrong. Take the matrix $\begin{pmatrix}0&0\\0&-1\end{pmatrix}$. Its corner determinants are $0$ and $0$, and neither is negative. But its form is $-y^2$, and that goes down on both sides, like a roof. The first corner is $0$, and so the second one is $0$ too, whatever stands in the last place. The $-1$ stays hidden.
 
 | Matrix | Corner determinants | Eigenvalues | What it is |
 |---|---|---|---|
@@ -90,22 +94,28 @@ So if a zero turns up in a corner, go back to the eigenvalues.
 
 ## Why the best answer exists
 
-In the last chapter we looked for the best answer to equations that contradict each other, and the matrix $A^{\mathsf T}A$ did the work. Now it is plain what kind of matrix this is. By the third door, its form is the square of the length of $A\mathbf x$. It is always a bowl or a trough, and never a saddle. Therefore the error of an answer cannot go down for ever. There is a lowest place, and if the columns of $A$ are independent there is only one.
+A bowl can also have its lowest point somewhere else on the table. Look at one variable first. The curve $x^2-4x$ is $(x-2)^2-4$, so it is lowest at $x=2$. It has the form $\tfrac12ax^2-bx$ with $a=2$ and $b=4$, and $2$ is the solution of $ax=b$. This is always so if $a$ is positive. Go a step $h$ away from the place with $ax=b$, and the height changes by $axh-bh+\tfrac12ah^2$. The first two parts cancel. What is left is $\tfrac12ah^2$, and that goes up on both sides.
 
-A bowl can also stand somewhere else on the table. Then its height is $\tfrac12\,\mathbf x\cdot A\mathbf x-\mathbf b\cdot\mathbf x$, and its lowest point is exactly the $\mathbf x$ with $A\mathbf x=\mathbf b$. For $\mathbf b=(4,5)$ and Alice's matrix, this is $(1,2)$. Move away from it by an arrow $\mathbf h$, and the height grows by $\tfrac12\,\mathbf h\cdot A\mathbf h$, which is positive for a bowl. So a marble that rolls to the bottom solves a system of equations, though it has never been to school.
+With a matrix it is the same sum. The height is $\tfrac12\,\mathbf x\cdot A\mathbf x-\mathbf b\cdot\mathbf x$. Go an arrow $\mathbf h$ away from the place with $A\mathbf x=\mathbf b$, and the height changes by
+
+$$\mathbf h\cdot A\mathbf x-\mathbf h\cdot\mathbf b+\tfrac12\,\mathbf h\cdot A\mathbf h=\tfrac12\,\mathbf h\cdot A\mathbf h$$
+
+For a bowl this is positive. So the lowest point is the solution of $A\mathbf x=\mathbf b$, and a marble that rolls to the bottom solves a system of equations. For $\mathbf b=(4,5)$ and Alice's matrix it comes to rest at $(1,2)$.
 
 ![Figure 5. A bowl seen from above, as a map with lines of equal height. Its lowest point (1, 2) solves the two equations.](figs/05-en.svg)
 
+In the last chapter we looked for the best answer to equations $A\mathbf x=\mathbf b$ that contradict each other. The error was the square of the length of $A\mathbf x-\mathbf b$. Multiply it out, and the part with two $\mathbf x$ in it is $\mathbf x\cdot A^{\mathsf T}A\,\mathbf x$, the square of the length of $A\mathbf x$. By the third door this is a bowl or a trough, and never a saddle. If the columns of $A$ are independent, it is a bowl, and there is exactly one best answer.
+
 ## How quickly does it get home?
 
-A computer that looks for a lowest point often works like a very tired marble. It goes in the steepest direction, straight on, until the way would go up again. There it stops, looks for the new steepest direction, and goes on. In a nearly round bowl this is quick. In a long narrow bowl the steepest direction points across the valley and not along it, and the marble goes to and fro between the walls.
+A computer that looks for a lowest point often works like a marble that cannot steer. It finds the direction that goes down most steeply from where it is, and runs along this straight line as long as the line goes down. There it stops, finds the steepest direction again, and runs on. In a nearly round bowl this is quick. In a long narrow bowl the steepest direction points across the valley and not along it, and the marble goes to and fro between the walls.
 
 | Bowl | Eigenvalues | Steps from $(10,1)$ until it is $0.01$ from the bottom |
 |---|---|---|
 | $x^2+2y^2$ | $1$ and $2$ | $4$ |
 | $x^2+10y^2$ | $1$ and $10$ | $35$ |
 
-![Figure 6. The way of the tired marble in two bowls, seen from above. In the narrow bowl it needs many short steps.](figs/06-en.svg)
+![Figure 6. The way of the marble from (10, 1) to the bottom in two bowls, seen from above. In the narrow bowl it needs many short steps.](figs/06-en.svg)
 
 It is the ratio of the largest to the smallest eigenvalue that counts. Computers that learn go down such slopes, with millions of variables. Their surfaces are no single bowls. But near a place where the ground is level, the surface looks almost like a quadratic form. If its matrix is positive definite, the place is a lowest point of its surroundings. If it has eigenvalues of both signs, it is a saddle, and there is a way down. If one of them is $0$ and the others are positive, the matrix cannot tell, and you must look more closely.
 
@@ -113,7 +123,7 @@ It is the ratio of the largest to the smallest eigenvalue that counts. Computers
 
 ![Figure 7. Five doors into one room, and what a bowl is good for.](figs/07-en.svg)
 
-So you need not pour soup in every direction. Look at a few numbers. Alice wrote the five questions on the lid of the marble's box, in verse, because the marble cannot read tables.
+So you need not pour soup in every direction. Look at a few numbers. Alice wrote the five questions in verse on the lid of the marble's box.
 
 ::: {.verse}
 **Is It a Bowl?**
@@ -128,11 +138,11 @@ So you need not pour soup in every direction. Look at a few numbers. Alice wrote
 | In order, all give more than none.
 | Is it a bowl? The pivots stand
 | All positive, on every hand.
-| Five doors there are, and one small floor
-| Where marbles rest, behind each door.
+| Five doors there are, one room, one floor.
+| The marble rests there. Shut the door.
 :::
 
-Oliver wrote an angry letter to the museum about the plate. The answer came by return of post. Nobody there had ever wanted to eat from it. The museum had a stone horse, and the thing was its saddle. Frederick was content, for his clay had been right. But he had kept thinking about the third door. If every bowl is made of a matrix and its mirror image, a potter would like to cast it in two halves that match. Professor Abel said that people had wanted this for ordinary numbers too, and had called it a root. How do you find the root of a matrix?
+Oliver wrote an angry letter to the museum about the plate. The answer came by return of post. Nobody there had ever wanted to eat from it. The museum had a stone horse, and the thing was its saddle. Frederick was content, for his clay had been right. But he had kept thinking about the third door. If every bowl is made of a matrix and its mirror image, a potter would like to cast it in two halves that match. Professor Abel said that people had wanted this for ordinary numbers too, and had called it a root. How do you find something like a root for a matrix?
 
 ## The mathematical secret
 
@@ -155,7 +165,7 @@ $\mathbf 0$ is the zero arrow, and $\ne$ means "not equal to". The form is alway
 |---|---|---|
 | Positive definite | A bowl that brings the marble home | Know that there is one lowest point |
 | Semidefinite | A trough with a level line | Know that the lowest point may not be the only one |
-| Indefinite | A saddle, with one way down | Know that you can still go lower |
+| Indefinite | A saddle, where soup runs off | Know that you can still go lower |
 | The five tests | Five doors into one room | Choose the cheapest one |
 | Lowest point of a bowl | A marble at rest at $A\mathbf x=\mathbf b$ | Turn equations into a way down |
 | Ratio of the eigenvalues | A round bowl and a narrow bowl | Guess how long the way down takes |

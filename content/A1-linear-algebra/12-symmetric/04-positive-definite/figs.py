@@ -10,7 +10,7 @@ TEXT = {
         c=',', walks=['left and right', 'front and back', 'slant', 'the other slant'], middle='middle', height='The height above or below the middle, seen from the side. One dot for each step.',
         kinds=['bowl', 'trough', 'saddle'], definite=['positive definite', 'semidefinite', 'indefinite'], values='eigenvalues', to='and',
         tests=['every direction', 'eigenvalues', 'A = RᵀR', 'corner determinants', 'pivots'], good=['x² + y² + (x + y)²', '3 and 1', 'R has 3 rows', '2 and 3', '2 and 3/2'],
-        bad=['−2 at (1, −1)', '3 and −1', 'no such R', '1 and −3', '1 and −3'], bowl='the bowl', plate='the soup plate', low='lowest point', heights='height above the lowest point', steps='steps', det='determinant',
+        bad=['−2 at (1, −1)', '3 and −1', 'no such R', '1 and −3', '1 and −3'], bowl='the bowl', plate='the soup plate', low='lowest point', start='start', bottom='bottom', heights='The numbers on the lines:\nheight above the lowest point', steps='steps', det='determinant',
         boxes=[('A form as a height', 'bowl, trough, saddle'), ('Signs of λ', 'all must be positive'), ('Five doors', 'take the cheapest'), ('Zero in a corner', 'go back to λ'), ('Lowest point', 'it solves Ax = b'), ('The way down', 'slow if narrow')],
         titles=['Four curves of the height of the plate: along x, along y and along one diagonal they open upwards, and along the other diagonal the curve opens downwards',
                 'A round bowl with a marble at the bottom, a trough with a marble on its level line, and a saddle with a marble that runs down at the side',
@@ -22,9 +22,9 @@ TEXT = {
     'vi': dict(
         c=';', walks=['trái và phải', 'trước và sau', 'đường chéo', 'đường chéo kia'], middle='chính giữa', height='Độ cao so với giữa đĩa, nhìn từ bên cạnh. Mỗi chấm là một bước.',
         kinds=['bát', 'máng', 'yên ngựa'], definite=['xác định dương', 'nửa xác định dương', 'không xác định dấu'], values='trị riêng', to='và',
-        tests=['mọi hướng', 'trị riêng', 'A = RᵀR', 'định thức con chính', 'phần tử trụ'], good=['x² + y² + (x + y)²', '3 và 1', 'R có 3 hàng', '2 và 3', '2 và 3/2'],
-        bad=['−2 tại (1; −1)', '3 và −1', 'không có R', '1 và −3', '1 và −3'], bowl='chiếc bát', plate='đĩa xúp', low='điểm thấp nhất', heights='cao hơn điểm thấp nhất', steps='bước', det='định thức',
-        boxes=[('Dạng là độ cao', 'bát, máng, yên ngựa'), ('Dấu của λ', 'phải dương tất cả'), ('Năm cánh cửa', 'chọn cửa đỡ tốn công'), ('Số không ở góc', 'quay về tính λ'), ('Điểm thấp nhất', 'là nghiệm của Ax = b'), ('Đường đi xuống', 'bát hẹp thì lâu')],
+        tests=['mọi hướng', 'trị riêng', 'A = RᵀR', 'định thức con chính\ngóc trái', 'phần tử trụ'], good=['x² + y² + (x + y)²', '3 và 1', 'R có 3 hàng', '2 và 3', '2 và 3/2'],
+        bad=['−2 tại (1; −1)', '3 và −1', 'không có R', '1 và −3', '1 và −3'], bowl='chiếc bát', plate='đĩa xúp', low='điểm thấp nhất', start='chỗ xuất phát', bottom='đáy', heights='Số ghi trên các đường:\nđộ cao so với điểm thấp nhất', steps='bước', det='định thức',
+        boxes=[('Dạng là độ cao', 'bát, máng, yên ngựa'), ('Dấu của λ', 'phải dương tất cả'), ('Năm cánh cửa', 'chọn cửa đỡ tốn công'), ('Số 0 ở góc', 'quay về tính λ'), ('Điểm thấp nhất', 'là nghiệm của Ax = b'), ('Đường đi xuống', 'bát hẹp thì lâu')],
         titles=['Bốn đường cong độ cao của chiếc đĩa: theo x, theo y và theo một đường chéo thì cong lên, theo đường chéo kia thì cong xuống',
                 'Chiếc bát tròn có viên bi ở đáy, chiếc máng có viên bi trên đường nằm ngang, và yên ngựa có viên bi đang lăn xuống bên sườn',
                 'Bảng năm cách kiểm tra: chiếc bát qua được cả năm, đĩa xúp trượt cả năm',
@@ -81,6 +81,24 @@ def surface(s, cx, cy, one, two, k=88, rise=30, turn=28, tilt=32, narrow=1):
     return place
 
 
+def gutter(s, cx, cy, one, k=70, rise=26, turn=52, tilt=36, half=.95, long=1.25):
+    """The surface one·u² over a strip, drawn from the back to the front, so that the trough has straight edges. It returns the place of a point on the sheet."""
+    a, e = radians(turn), radians(tilt)
+
+    def place(u, v, up=0):
+        return cx + k * (u * cos(a) - v * sin(a)), cy - k * (u * sin(a) + v * cos(a)) * sin(e) - (rise * one * u * u + up) * cos(e)
+
+    tiles = []
+    for i in range(-7, 7):
+        for j in range(-6, 6):
+            u1, u2, v1, v2 = half * i / 7, half * (i + 1) / 7, long * j / 6, long * (j + 1) / 6
+            light = .62 + .42 / sqrt(1 + (.9 * one * (u1 + u2) / 2 - .35) ** 2 + .04)
+            tiles.append(((u1 + u2) * sin(a) + (v1 + v2) * cos(a), ((u1, v1), (u2, v1), (u2, v2), (u1, v2)), light))
+    for _, corners, light in sorted(tiles, key=lambda q: -q[0]):
+        s.poly([place(*p) for p in corners], '#' + ''.join(f'{min(255, int(q * light)):02x}' for q in SHELL), '#a89a78', .7)
+    return place
+
+
 def three(t, num):
     s = Sheet(700, 330)
     for i, (one, two) in enumerate(((3, 1), (2, 0), (3, -1))):
@@ -88,9 +106,12 @@ def three(t, num):
         s.text(cx, 26, t['kinds'][i], bold=True, size=18)
         s.text(cx, 48, t['definite'][i], '#555', size=15)
         # the rim of the bowl is level, because its oval is the curve 3u² + v² = 1
-        place = surface(s, cx, 200, one, two, rise=62, k=96, narrow=1 / sqrt(3)) if i == 0 else surface(s, cx, 200, one, two)
+        if i == 0:
+            place = surface(s, cx, 200, one, two, rise=62, k=96, narrow=1 / sqrt(3))
+        else:
+            place = gutter(s, cx, 200, one) if i == 1 else surface(s, cx, 200, one, two)
         if i == 1:
-            s.curve([place(0, v / 10) for v in range(-10, 11)], ORANGE, 3)
+            s.curve([place(0, v / 8) for v in range(-10, 11)], ORANGE, 3)
         if i == 2:
             s.curve([place(0, -v / 10) for v in range(11)], ORANGE, 3)
         x, y = place(0, (0, .45, -.8)[i], 9)
@@ -109,7 +130,11 @@ def doors(t, num):
         y = 86 + 50 * i
         s.rect(12, y, 676, 42, '#fbf9f4', '#cbbf9f', 1.2, 6)
         s.dot(36, y + 21, INK, 12, str(i + 1))
-        s.text(60, y + 27, test, at='start', bold=True)
+        if '\n' in test:
+            for line, up in zip(test.split('\n'), (18, 35), strict=True):
+                s.text(60, y + up, line, at='start', bold=True, size=14.5)
+        else:
+            s.text(60, y + 27, test, at='start', bold=True)
         s.path(f'M252 {y + 21}l6 7l11 -15', stroke=BLUE, width=3.5)
         s.text(282, y + 27, good, at='start')
         s.path(f'M480 {y + 14}l13 13m0 -13l-13 13', stroke=ORANGE, width=3.5)
@@ -133,24 +158,22 @@ def level_map(t, num):
     s = Sheet(700, 400)
     p = s.plane(110, 352, 74, (0, 3), (0, 4), names=('x', 'y'))
     assert LOWEST == (1, 2)
-    for h, words in ((.25, ''), (1, '1'), (2, '2')):
+    for h, words in ((.25, '¼'), (1, '1'), (2, '2')):
         # half of 3u² + v² is h, with u along (1, 1) and v along (1, −1)
         a, b = sqrt(2 * h / 3), sqrt(2 * h)
         pts = [(1 + (a * cos(w) + b * sin(w)) / sqrt(2), 2 + (a * cos(w) - b * sin(w)) / sqrt(2)) for w in (i * pi / 60 for i in range(121))]
         assert all(abs(form(BOWL, (x - 1, y - 2)) / 2 - h) < 1e-9 for x, y in pts)
         s.curve([p(*q) for q in pts], BLUE, 2.4)
-        if words:
-            x, y = p(1 + b / sqrt(2), 2 - b / sqrt(2))
-            s.rect(x - 10, y - 11, 20, 20, '#fff')
-            s.text(x, y + 5, words, BLUE, bold=True, size=15)
+        x, y = p(1 + b / sqrt(2), 2 - b / sqrt(2))
+        s.rect(x - 10, y - 11, 20, 20, '#fff')
+        s.text(x, y + 5, words, BLUE, bold=True, size=15)
     s.dot(*p(1, 2), ORANGE, 7)
     s.line(p(1, 2)[0] + 9, p(1, 2)[1] - 3, 410, 130, GREY, 1.3)
     s.text(418, 126, f"{t['low']} (1{t['c']} 2)", ORANGE, 'start', bold=True)
     for i, (row, b) in enumerate(zip((('2x + y'), ('x + 2y')), B, strict=True)):
         s.text(418, 160 + 28 * i, f'{row} = {b}', at='start', size=17)
-    s.rect(418, 240, 28, 20, '#fff')
-    s.text(430, 256, '1, 2'.replace(', ', f"{t['c']} "), BLUE, bold=True, size=15)
-    s.text(452, 256, t['heights'], '#555', 'start', size=14)
+    for i, line in enumerate(t['heights'].split('\n')):
+        s.text(418, 246 + 22 * i, line, BLUE, 'start', size=15)
     return s
 
 
@@ -167,12 +190,17 @@ def ways_down(t, num):
             for part in ([q for q in keep if q[1] >= cy], [q for q in keep if q[1] <= cy]):
                 s.curve(part, PALE, 1.6)
             assert half
-        s.line(cx, cy, cx + 610, cy, GREY, 1, '4 5')
+        s.arrow(cx, cy, cx + 640, cy, GREY, 1.2, head=8)
+        s.arrow(cx, cy + 74, cx, cy - 78, GREY, 1.2, head=8)
+        s.text(cx + 644, cy + 20, 'x', '#555', italic=True)
+        s.text(cx - 14, cy - 66, 'y', '#555', italic=True)
         pts = [(cx + kx * (x - x0), cy - kx * y) for x, y in way]
         s.curve(pts, ORANGE, 2.6)
         for q in pts[:12] if i else pts:
             s.dot(*q, ORANGE, 3.6)
         s.dot(*pts[0], BLUE, 7)
+        s.text(cx + 640, cy - 72, f"{t['start']} (10{t['c']} 1)", BLUE, 'end', bold=True, size=15)
+        s.text(cx + 10, cy - 14, t['bottom'], '#555', 'start', size=14)
         s.dot(cx, cy, INK, 6)
         s.text(cx + 200, cy + 66, words, bold=True, size=17)
         s.text(cx + 340, cy + 66, f"{len(way) - 1} {t['steps']}", ORANGE, bold=True, size=17)

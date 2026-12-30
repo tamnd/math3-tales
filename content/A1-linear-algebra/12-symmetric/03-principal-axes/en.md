@@ -7,7 +7,7 @@ The egg arrived by post, without the egg. There was a crate as big as a cupboard
 
 $$5x^2+6xy+5y^2=8$$
 
-On the back of the card it said that the egg lies on a table, that $x$ is counted to the right and $y$ to the top of the paper, and that the unit is a hand's width. It is not like a hen's egg, which has a pointed end. It is equally round at both ends.
+On the back of the card it said that this is the outline of the egg on the table, seen from above, that $x$ is counted to the right and $y$ to the top of the paper, that the unit is a hand's width, and that the egg is two hands high. It is not like a hen's egg, which has a pointed end. It is equally round at both ends.
 
 Frederick had made boxes for many things, but always with the thing in front of him. He gave the card to Alice and spread a large sheet of paper on the floor. How long is this egg, how wide is it, and which way does it lie?
 
@@ -39,23 +39,23 @@ $$5x^2+6xy+5y^2=\mathbf x\cdot A\mathbf x\qquad\text{with}\qquad A=\begin{pmatri
 
 Oliver would have put the whole six into one place and a zero into the other. The values would be the same. But the matrix would not be symmetric, and everything that we know about square corners holds only for symmetric matrices. With two threes we may use all of it.
 
-So here is the answer to Frederick's thumb. A symmetric table of numbers has a shape: the curve of all points where $\mathbf x\cdot A\mathbf x$ has one chosen value.
+Frederick had run his thumb along the paper with the springs' numbers and asked whether a table of numbers has a shape. A symmetric table has one: the curve of all points where $\mathbf x\cdot A\mathbf x$ has one chosen value.
 
 ## The axes of the egg
 
-A symmetric matrix has perpendicular directions in which it only stretches. For this one they are $(1,1)$ with the eigenvalue $8$, and $(1,-1)$ with the eigenvalue $2$. Alice drew both lines through the middle of the paper and measured along them instead of along $x$ and $y$. Let $u$ be the distance along the first line, and $v$ the distance along the second one. Then the long expression becomes
+A symmetric matrix has perpendicular directions in which it only stretches. This one sends $(1,1)$ to $(5+3,3+5)=(8,8)$ and $(1,-1)$ to $(5-3,3-5)=(2,-2)$. So the eigenvalue is $8$ in the first direction and $2$ in the second. Alice drew both lines through the middle of the paper and measured along them instead of along $x$ and $y$. Let $u$ be the distance along the first line, and $v$ the distance along the second one. Then the long expression becomes
 
 $$5x^2+6xy+5y^2=8u^2+2v^2$$
 
-The mixed part has gone. Why? Split $\mathbf x$ into its two shadows on these lines. The matrix multiplies one of them by $8$ and the other by $2$. Then comes the dot product with $\mathbf x$. Each shadow meets itself and gives $8u^2$ and $2v^2$. The two shadows also meet each other, but they are perpendicular, and that gives $0$.
+The mixed part has gone. Why? Split $\mathbf x$ into its two shadows on these lines. The matrix multiplies one of them by $8$ and the other by $2$. Then comes the dot product with $\mathbf x$. The first shadow has the length $u$, so $8$ times this shadow, times the shadow itself, is $8u^2$. In the same way the second one gives $2v^2$. A product of the first shadow with the second is $0$, because they are perpendicular.
 
-These lines are the **principal axes** of the egg. The part $6xy$ was never a property of the egg. It only said that the egg does not lie along the edges of the paper. Turn the paper, and it is gone, while the egg has not moved.
+These lines are the **principal axes** of the egg. The part $6xy$ was never a property of the egg. It only said that the egg does not lie along the edges of the paper. Turn the paper under the egg, and the part is gone.
 
 ![Figure 3. Left: the egg on the paper, with the axes of the paper. Right: the same egg, and the paper has been turned. Now the equation has no mixed part.](figs/03-en.svg)
 
 ## The box
 
-Oliver had seen the numbers $8$ and $2$ and was already sawing. Eight is more than two, so he made the box long in the direction $(1,1)$ and narrow in the direction $(1,-1)$. Then they cut an egg out of cardboard, to try it. It stuck out on both sides, like a guest who has been put to bed across the mattress.
+Oliver had seen the numbers $8$ and $2$ and was already sawing. Eight is more than two, so he made the box long in the direction $(1,1)$ and narrow in the direction $(1,-1)$. Then they cut an egg out of cardboard, to try it. It stuck out on both sides, by a whole hand each time.
 
 What went wrong? Walk from the middle along the first line. The value there is $8u^2$. It climbs steeply and reaches $8$ after one hand, for $u=1$. On the other line the value is $2v^2$. It climbs slowly and reaches $8$ only after two hands, for $v=2$. A large eigenvalue means a steep way, and on a steep way you reach the rim soon.
 
@@ -97,11 +97,11 @@ Was it luck that the axes lay exactly between $x$ and $y$? Yes. It comes from th
 
 Professor Abel looked at the crate and said that the museum had been lucky. There are cards of the same kind for which nobody can make a box.
 
-On its own axes each quadratic form is $\lambda_1u^2+\lambda_2v^2$. So only the signs of the two eigenvalues decide what kind of curve it is. If both are positive, the value climbs on all sides, and the rim goes round: an **ellipse**, or a circle if the two are equal. If one is negative, the value falls along that axis for ever. The curve never comes back, and it has two branches: a **hyperbola**. If one is $0$, nothing changes along that axis, and the curve is a pair of parallel lines. And if both are negative, no point at all has a positive value.
+On its own axes each quadratic form is $\lambda_1u^2+\lambda_2v^2$. Suppose that the number on the right of the equation is positive, as on our cards. Then the signs of the two eigenvalues decide what kind of curve it is. If both are positive, the value climbs on all sides, and the rim goes round: an **ellipse**, or a circle if the two are equal. If one is negative, the value falls along that axis for ever. The curve never comes back, and it has two branches: a **hyperbola**. If one is $0$ and the other is positive, nothing changes along the axis of the $0$, and the curve is a pair of parallel lines. And if both are negative, no point at all has a positive value.
 
 ![Figure 6. Five symmetric matrices and the points where the form has the value 1, with the two eigenvalues below. The last sheet stays empty.](figs/06-en.svg)
 
-You can often see the signs without the eigenvalues. For two rows, the **determinant** $ac-b^2$ of $\begin{pmatrix}a&b\\b&c\end{pmatrix}$ is the product of the two eigenvalues, and $a+c$ is their sum.
+You can often see the signs without the eigenvalues. For two rows, the **determinant** $ac-b^2$ of $\begin{pmatrix}a&b\\b&c\end{pmatrix}$ is the product of the two eigenvalues, and $a+c$ is their sum. That was in 8.2, *The Equation That Finds the Special Arrows*.
 
 | $ac-b^2$ | Signs of the eigenvalues | Curve with a positive value |
 |---|---|---|
@@ -112,17 +112,17 @@ You can often see the signs without the eigenvalues. For two rows, the **determi
 
 For the egg we get $5\cdot5-3^2=16$ and $5+5=10$. It is an ellipse, and Frederick could have known that before he bought the wood.
 
-There is one more way to get it wrong. The matrix $A$ can also be used as a machine that moves points, and then it turns a circle into an ellipse too. That ellipse is long in the direction $(1,1)$, because the machine stretches there by $8$. Our egg is short in this direction. The one picture shows where the points go. The other shows which points have the value $8$. They have the same axes and opposite proportions.
+Be careful with one more thing. The matrix $A$ can also be used as a machine that moves points, and then it turns a circle into an ellipse too. That ellipse is long in the direction $(1,1)$, because the machine stretches there by $8$. Our egg is short in this direction. The first picture shows where the points go, and the second shows which points have the value $8$. The axes are the same, but where one ellipse is long, the other is short.
 
-![Figure 7. The same matrix, used in two ways. Left: where it sends the points of a circle, drawn smaller. Right: the points with the value 8.](figs/07-en.svg)
+![Figure 7. The same matrix, used in two ways. Left: where it sends the points of the small circle, and by how much it stretches along each axis. Right: the points with the value 8, and the two half axes.](figs/07-en.svg)
 
-A real egg of stone also has a height. Then $\mathbf x$ has three coordinates, the matrix has three rows, and there are three perpendicular axes, each with its own half axis $\sqrt{c/\lambda}$. The rule does not change with the number of dimensions. For this reason it is used where nobody can draw any more. In Chapter 14 a crowd of measured flowers gets its principal axes in the same way.
+The egg of stone also has a height. With $z$ for the way up from its middle, the whole egg is $5x^2+6xy+5y^2+8z^2=8$. Now $\mathbf x$ has three coordinates, the matrix has three rows, and there are three perpendicular axes, each with its own half axis $\sqrt{c/\lambda}$. The third one is $\sqrt{8/8}=1$, so the egg is $2$ hands high, as the card said. The rule does not change with the number of dimensions. For this reason it is used where nobody can draw any more. In Chapter 14 a crowd of measured flowers gets its principal axes in the same way.
 
 ## The road so far
 
 ![Figure 8. From the equation to the box. The first line of each box is the thing, and the second line is what you do with it.](figs/08-en.svg)
 
-The box went to the museum: $4$ hands long, $2$ hands wide, and with an arrow on the lid that points from the upper left to the lower right. That is how this egg likes to lie. Oliver wrote the instructions.
+The box went to the museum: $4$ hands long, $2$ hands wide, $2$ hands high, and with an arrow on the lid that points from the upper left to the lower right. That is how this egg likes to lie. Oliver wrote the instructions.
 
 ::: {.verse}
 **A Table and Its Shape**
@@ -130,7 +130,7 @@ The box went to the museum: $4$ hands long, $2$ hands wide, and with an arrow on
 | Within a table made of numbers
 | An egg, or something like it, slumbers.
 | Its axes are the lines that stay
-| When all the table has its way.
+| While other arrows swing away.
 | The larger number, steep and proud,
 | Is where less room will be allowed.
 | The other number, mild and slow,
@@ -138,7 +138,7 @@ The box went to the museum: $4$ hands long, $2$ hands wide, and with an arrow on
 | But if one minus comes to sit,
 | The curve runs off, no end to it.
 | And if one number drops to nought,
-| Two lines run on, and can't be caught.
+| Two lines are left. No box is bought.
 :::
 
 In the same week the museum sent another crate. This time a plate was ordered, for soup, and again there was only a card in the straw. Alice worked out the two numbers. One was $3$, and the other had a minus sign. Frederick had already put the clay on the wheel. What does a minus sign do to a plate of soup?
@@ -171,7 +171,7 @@ $u_i$ is the coordinate of the point along the axis number $i$, so $u_1$ and $u_
 3. The museum writes that the egg of the tale has the equation $5x^2+6xy+5y^2=32$ after all. What happens to the box?
 
 ::: {.answers}
-**Answers.** 1. The matrix is $\begin{pmatrix}3&-1\\-1&3\end{pmatrix}$. It has the eigenvalue $2$ on $(1,1)$ and the eigenvalue $4$ on $(1,-1)$. The egg is long in the direction $(1,1)$, with the half axes $\sqrt{8/2}=2$ and $\sqrt{8/4}\approx1.41$. 2. A hyperbola, because $1\cdot1-3^2=-8$ is negative, so the two eigenvalues have different signs. 3. The value is four times as large, so each distance doubles. The box must be $8$ hands long and $4$ hands wide. The direction stays.
+**Answers.** 1. The matrix is $\begin{pmatrix}3&-1\\-1&3\end{pmatrix}$. It has the eigenvalue $2$ on $(1,1)$ and the eigenvalue $4$ on $(1,-1)$. The egg is long in the direction $(1,1)$, with the half axes $\sqrt{8/2}=2$ and $\sqrt{8/4}\approx1.41$. 2. A hyperbola, because $1\cdot1-3^2=-8$ is negative, so the two eigenvalues have different signs. 3. The value is four times as large, so each distance doubles. The box must be $8$ hands long and $4$ hands wide, and the egg lies in the same direction.
 :::
 
 ## History notes

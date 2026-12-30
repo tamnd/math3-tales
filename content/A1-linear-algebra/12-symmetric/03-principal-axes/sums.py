@@ -39,6 +39,9 @@ if __name__ == '__main__':
     # the whole rim lies between the distances 1 and 2
     far = [sqrt(LEVEL / form(EGG, (cos(t), sin(t)))) for t in (k * pi / 360 for k in range(720))]
     assert isclose(min(far), 1) and isclose(max(far), 2)
+    # the whole egg, with its height as the third axis
+    whole = [[5, 3, 0], [3, 5, 0], [0, 0, 8]]
+    assert times(whole, (0, 0, 1)) == (0, 0, 8) and form(whole, (0, 0, 1)) == LEVEL and 2 * half_axis(8, 8) == 2
     # the second egg
     assert times(SECOND, (2, 1)) == (12, 6) and times(SECOND, (-1, 2)) == (-1, 2)
     assert half_axis(6, 6) == 1 and round(half_axis(1, 6), 2) == 2.45

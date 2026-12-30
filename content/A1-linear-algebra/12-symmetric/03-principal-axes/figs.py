@@ -8,7 +8,7 @@ STEEP, GENTLE, SHELL = ORANGE, BLUE, '#efe3c8'
 TEXT = {
     'en': dict(
         c=',', inside='less than 8: inside', outside='more than 8: outside', mixed='6 for x with y', half='3 and 3', paper='the paper', turned='the paper, turned', value='value', distance='distance from the middle, in hands',
-        rim='the rim: 8', wrong='the box of Oliver', fits='the box that fits', long='4 hands', wide='2 hands', moves='where the points go', level='points with the value 8',
+        rim='the rim: 8', wrong='the box of Oliver', fits='the box that fits', long='4 hands', wide='2 hands', hands=('1 hand', '2 hands'), moves='where the points go', level='points with the value 8',
         names=dict(ellipse='ellipse', circle='circle', hyperbola='hyperbola', lines='two lines', nothing='no point'), values='eigenvalues', to='and',
         boxes=[('The equation', 'ask it at each point'), ('Symmetric matrix', 'halve the mixed number'), ('Eigenvectors', 'draw the two axes'), ('Eigenvalues', 'look at their signs'), ('Half axes', 'take the root of c/λ'), ('The box', 'long where λ is small')],
         titles=['A grid of points with the values of the expression. The points with values below 8 lie in a slanted oval',
@@ -20,8 +20,8 @@ TEXT = {
                 'Two ellipses: the first is long to the upper right, and the second is long to the lower right',
                 'The road from the equation over the matrix, its eigenvectors, its eigenvalues and the half axes to the box']),
     'vi': dict(
-        c=';', inside='nhỏ hơn 8: bên trong', outside='lớn hơn 8: bên ngoài', mixed='6 cho x với y', half='3 và 3', paper='tờ giấy', turned='tờ giấy đã xoay', value='giá trị', distance='khoảng cách từ tâm, tính bằng gang tay',
-        rim='vành: 8', wrong='hộp của Oliver', fits='hộp vừa khít', long='4 gang', wide='2 gang', moves='nơi các điểm đi đến', level='những điểm có giá trị 8',
+        c=';', inside='nhỏ hơn 8: bên trong', outside='lớn hơn 8: bên ngoài', mixed='số 6 của xy', half='3 và 3', paper='tờ giấy', turned='tờ giấy đã xoay', value='giá trị', distance='khoảng cách từ tâm, tính bằng gang tay',
+        rim='vành: 8', wrong='hộp của Oliver', fits='hộp vừa khít', long='4 gang', wide='2 gang', hands=('1 gang', '2 gang'), moves='nơi các điểm đi đến', level='những điểm có giá trị 8',
         names=dict(ellipse='đường elip', circle='đường tròn', hyperbola='đường hypebol', lines='hai đường thẳng', nothing='không có điểm'), values='trị riêng', to='và',
         boxes=[('Phương trình', 'thử tại từng điểm'), ('Ma trận đối xứng', 'chia đôi số trước xy'), ('Vector riêng', 'vẽ hai trục'), ('Trị riêng', 'xem dấu của chúng'), ('Bán trục', 'lấy căn của c/λ'), ('Chiếc hộp', 'dài ở nơi λ nhỏ')],
         titles=['Lưới điểm cùng giá trị của biểu thức. Những điểm có giá trị nhỏ hơn 8 nằm trong một hình bầu dục nghiêng',
@@ -145,7 +145,7 @@ def boxes(t, num):
 
 
 def shelf(t, num):
-    s = Sheet(700, 270)
+    s = Sheet(700, 278)
     for i, (key, (m, (one, two))) in enumerate(SHELF.items()):
         x0 = 8 + 138 * i
         cx, cy, k = x0 + 66, 116, 34
@@ -166,9 +166,9 @@ def shelf(t, num):
         a, b, c = m[0][0], 2 * m[0][1], m[1][1]
         words = {'ellipse': '2x² + 2xy + 2y²', 'circle': 'x² + y²', 'hyperbola': 'x² + 4xy + y²', 'lines': 'x² + 2xy + y²', 'nothing': '−x² − y²'}[key]
         assert (a, b, c) == {'ellipse': (2, 2, 2), 'circle': (1, 0, 1), 'hyperbola': (1, 4, 1), 'lines': (1, 2, 1), 'nothing': (-1, 0, -1)}[key]
-        s.text(cx, 206, words, size=14)
-        s.text(cx, 256, f"{num(one, 0)} {t['to']} {num(two, 0)}", STEEP, bold=True)
-    s.text(14, 232, t['values'] + ':', '#666', 'start', size=14)
+        s.text(cx, 207, words, size=15.5)
+        s.text(cx, 264, f"{num(one, 0)} {t['to']} {num(two, 0)}", STEEP, bold=True, size=17)
+    s.text(14, 238, t['values'] + ':', '#666', 'start', size=16)
     return s
 
 
@@ -186,8 +186,9 @@ def two_uses(t, num):
         q = k / sqrt(2)
         s.arrow(cx, cy, cx + q * along, cy - q * along, STEEP, 3)
         s.arrow(cx, cy, cx + q * across, cy + q * across, GENTLE, 3)
-        s.text(cx + q * along + (8 if along == 8 else 12), cy - q * along + (22 if along == 8 else -4), num(along, 0), STEEP, 'start', bold=True)
-        s.text(cx + q * across + 8, cy + q * across + 20, num(across, 0), GENTLE, 'start', bold=True)
+        words = ('× 8', '× 2') if along == 8 else t['hands']
+        s.text(cx + q * along + (8 if along == 8 else 12), cy - q * along + (22 if along == 8 else -4), words[0], STEEP, 'start', bold=True)
+        s.text(cx + q * across + (10 if along == 8 else -20), cy + q * across + (18 if along == 8 else 30), words[1], GENTLE, 'start', bold=True)
         s.text(cx, 28, word, bold=True)
     return s
 
