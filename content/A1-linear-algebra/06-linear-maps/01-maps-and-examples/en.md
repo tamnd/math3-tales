@@ -11,7 +11,7 @@ Behind the door was a hall with a floor of white stone, ruled into squares one s
 
 Edmund knew at once what to do with a hall like that. He put up a notice: *One push, one penny.*
 
-Oliver had two arrows that he wanted to send through, and he had one penny. He turned the penny over, in case there was another one on the back.
+Two children were in the shop on most afternoons: Oliver, who tried things, and Alice, who drew them. Oliver had two arrows that he wanted to send through, and he had one penny. He turned the penny over, in case there was another one on the back.
 
 "If I tie the two arrows together and push once," he asked, "is that the same as pushing them one by one?"
 
@@ -21,7 +21,7 @@ Edmund did not know. He weighed the penny twice while he thought about it. For s
 
 In front of each gate there was a brass nail in the floor, and behind it there was another one. An arrow lay with its tail on the nail. Its tip was so many steps to the right and so many steps forward, and these two numbers say everything about it. The arrow $(3,2)$ goes three steps to the right and two forward. A minus sign means to the left, or backward. A list of numbers like this is a **vector**. The arrow $(0,0)$ has no length at all. It is the nail itself, and it is called the **zero vector**, $\mathbf 0$.
 
-The first gate doubled the first number and left the second one in peace. We call the gate $T$ and write its habit in one line:
+The first gate doubled the first number and left the second one in peace. In this tale we call the gate $T$ and write its habit in one line. (Later tales use the letter $T$ for whichever gate they look at.)
 
 $$T(x,y)=(2x,y)$$
 
@@ -60,7 +60,7 @@ A gate that keeps both rules for all arrows and all numbers is called a **linear
 
 $$T(5\mathbf u-2\mathbf v)=5\,T(\mathbf u)-2\,T(\mathbf v)=5(2,2)-2(6,1)=(-2,8)$$
 
-Two pennies had bought the answer for every arrow that can be made from $\mathbf u$ and $\mathbf v$ by stretching and adding. This is what the two rules are for. A few answers, honestly paid for, give all the others.
+Two pennies had bought the answer for every arrow that can be made from $\mathbf u$ and $\mathbf v$ by stretching and adding. On this floor that is every arrow, because $\mathbf u$ and $\mathbf v$ do not lie on one line. This is what the two rules are for. A few answers, honestly paid for, give all the others.
 
 ## The red gate
 
@@ -68,7 +68,7 @@ At the end of the row stood a red gate. It took whatever you gave it and set it 
 
 $$F(x,y)=(x+1,\ y)$$
 
-Oliver said that this was the only decent gate in the hall. The others pulled wheels into eggs and squashed cubes. This one bent nothing and stretched nothing, so if any gate was linear, it was the red one. To prove it, he borrowed a tray from Edmund and put nothing on it. He carried the nothing to the nail, taking care not to spill it, and pushed it through. The nothing came out one step to the right of the other nail.
+Oliver said that this was the only decent gate in the hall. The others pulled wheels into eggs and squashed cubes. This one bent nothing and stretched nothing, so if any gate was linear, it was the red one. To prove it, he borrowed a tray from Edmund and put nothing on it. He carried the nothing to the nail and pushed it through. From the far side Alice called that it had come out one step to the right of the other nail.
 
 ::: {.verse}
 **Nothing on a Tray**
@@ -85,13 +85,13 @@ Oliver said that this was the only decent gate in the hall. The others pulled wh
 |
 | So push a Nothing through a door
 |     Before you trust the rest:
-| If it comes out as something more,
+| If Nothing moves across the floor,
 |     The gate has failed the test.
 :::
 
 The verse has a reason behind it. Stretch any arrow $0$ times, and only the nail is left. If the second rule holds, then $T(\mathbf 0)=T(0\,\mathbf u)=0\,T(\mathbf u)=\mathbf 0$. So a linear map always leaves zero at zero, and the red gate does not.
 
-It breaks the first rule too, and one can see how. Each push adds one step. Two pushes add two steps, and one push for the bundle adds only one:
+It breaks the first rule too. Oliver's two arrows come out as $F(1,2)=(2,2)$ and $F(3,1)=(4,1)$, and together that is $(6,3)$. The bundle $(4,3)$ comes out as $(5,3)$. Each push adds one step, so two pushes add two steps, and one push for the bundle adds only one:
 
 ![Figure 5. The red gate with Oliver's two arrows. Added after the gate they reach (6, 3). Added before it they reach (5, 3).](figs/05-en.svg)
 
@@ -103,15 +103,15 @@ Is a gate linear if it leaves zero alone? Oliver, who had learned his lesson, no
 
 ![Figure 6. The bending gate keeps the zero vector where it is, but a straight broomstick comes out curved.](figs/06-en.svg)
 
-This gate pushes everything forward by a quarter of the square of its first number: $B(x,y)=(x,\ y+x^2/4)$. The arrow $(2,0)$ comes out as $(2,1)$. The arrow twice as long, $(4,0)$, ought to come out as $(4,2)$, but it comes out as $(4,4)$. So the tray can catch a cheat, but it cannot prove that a gate is honest.
+This gate pushes everything forward by a quarter of the square of its first number: $B(x,y)=(x,\ y+x^2/4)$. The arrow $(2,0)$ comes out as $(2,1)$. The arrow twice as long, $(4,0)$, ought to come out as $(4,2)$, but it comes out as $(4,4)$. So a gate that moves the zero vector is not linear, but a gate that keeps it may still break the rules.
 
-The broomstick is a better test. On a straight stick you get from place to place by adding pieces of one arrow, and a linear map turns them into pieces of one other arrow. So a straight line comes out as a straight line. Only if that arrow is squashed to zero does the whole line become a point. Lines with the same direction come out with the same direction as well.
+The broomstick is a better test, because a linear map keeps straight lines straight. Take a stick through the places $(0,1)$, $(1,2)$ and $(2,3)$. To get from one place to the next, you add the arrow $(1,1)$ each time. The stretch gate sends the three places to $(0,1)$, $(2,2)$ and $(4,3)$, and now you add $(2,1)$ each time. That is $T(1,1)$, as the first rule says. By the second rule, half of $(1,1)$ becomes half of $(2,1)$, and so on for every piece of the stick. So all places of the stick come out on one straight line. There is one exception: if the arrow along the stick comes out as zero, the whole stick becomes a point. Lines with the same direction come out with the same direction as well.
 
 The last gate was sulky. It let an arrow through unchanged if the arrow lay exactly along the row of tiles to the right or left. Everything else it swallowed, and gave back $\mathbf 0$. Stretch an arrow, and it still lies flat or still does not, so the second rule holds. But the first rule fails. Sent one by one, $(1,0)$ comes out as $(1,0)$ and $(0,1)$ comes out as nothing, which makes $(1,0)$ together. Tied together they are $(1,1)$, and the gate swallows the bundle whole. So a gate can keep one rule and break the other, and we must ask for both.
 
 ## Honest gates outside the hall
 
-The two rules speak only of adding and stretching. So they make sense for everything that can be added and stretched, and there are maps of this kind in places where nobody has seen an arrow.
+The two rules speak only of adding and stretching. So they make sense for everything that can be added and stretched, and there are maps of this kind in places where nobody has seen an arrow. The first two in the table are at work next door, where a baker turns shopping lists into bills.
 
 | What goes in | What comes out | The two rules |
 |---|---|---|
@@ -120,7 +120,7 @@ The two rules speak only of adding and stretching. So they make sense for everyt
 | A curve | Its slope at each place | Kept. The slope of a sum is the sum of the slopes |
 | The side of a square | Its area | Broken. Sides $1$ and $1$ have areas $1$ and $1$, but side $2$ has area $4$ |
 
-The slope is the derivative of school, and it is a linear map. The delivery charge is the red gate in an apron.
+The slope of a curve at a place says how steeply it climbs there: how many steps up for one step to the right. In school it is called the derivative, and taking it is a linear map. The delivery charge does what the red gate does. It is added once for each push, however much is in the bundle.
 
 ## The road so far
 
@@ -132,7 +132,7 @@ So Oliver has his answer. If the gate is linear, one push for the bundle is as g
 **The Two Rules**
 
 | Join two and push, or push and join,
-| You end the same and save a coin.
+| The place is one, so save a coin.
 | Stretch first or last, by three or ten,
 | The far side finds them equal then.
 | A shift is out, though straight and neat:
@@ -157,7 +157,7 @@ Meanwhile Oliver had stood his umbrella upright in front of the third gate, the 
 
 Read $T:V\to W$ as "$T$ takes things from the space $V$ and gives things in the space $W$". A vector space is any collection of things that can be added and stretched by the usual laws: arrows, lists, curves. The sign $\mapsto$ stands between what goes in and what comes out.
 
-The first rule gives the second one for whole numbers and for fractions, because $3\mathbf u$ is $\mathbf u+\mathbf u+\mathbf u$. For a number like $\sqrt2$ it does not, so the definition asks for both.
+The first rule gives the second one for whole numbers, because $3\mathbf u$ is $\mathbf u+\mathbf u+\mathbf u$. It gives it for fractions too: two halves of $\mathbf u$ make $\mathbf u$, so $T(\frac12\mathbf u)$ taken twice is $T(\mathbf u)$, and $T(\frac12\mathbf u)$ must be half of $T(\mathbf u)$. But $\sqrt2$ is not a fraction, and no such adding of equal parts reaches it. So the definition asks for both rules.
 
 ## Alice's notebook
 
@@ -166,7 +166,7 @@ The first rule gives the second one for whole numbers and for fractions, because
 | Map | One thing goes into a gate, one thing comes out | Say exactly what depends on what |
 | First rule | Two roads that meet at $(8,3)$ | Push a sum in one go |
 | Second rule | Three times as long, before or after | Know all lengths from one |
-| Zero stays | Nothing on a tray | Reject a gate quickly |
+| Zero stays | Nothing on a tray | A quick first test: a gate that moves zero is not linear |
 | Lines stay lines | A broomstick | See with your eyes that a gate cheats |
 | Affine map | One step on top for each push | Shifts, and bills with a delivery charge |
 
@@ -186,6 +186,6 @@ The first rule gives the second one for whole numbers and for fractions, because
 
 *Source: J. J. O'Connor and E. F. Robertson, "Abstract linear spaces", MacTutor History of Mathematics Archive.*
 
-**Long letters on the road.** A British manual for road markings says how to paint the word SLOW. The capitals are enlarged and, where appropriate, stretched to one of two standard sizes: 1,600 millimetres where the speed limit is 40 miles per hour or less, and 2,800 millimetres on faster roads. From a driver's seat the road is seen at a flat angle and everything on it looks short, so a long letter looks nearly right. Stretching in one direction only is the work of the first gate in Edmund's hall.
+**Long letters on the road.** A British manual for road markings says how to paint the word SLOW. The capitals are enlarged and, where appropriate, stretched to one of two standard sizes: 1,600 millimetres where the speed limit is 40 miles per hour or less, and 2,800 millimetres on faster roads. From a driver's seat the road is seen at a flat angle and everything on it looks short, so a long letter looks nearly right. Stretching in one direction only is the work of the first gate in Edmund's hall, except that his gate makes things wider and the painters make them longer.
 
 *Source: "Traffic Signs Manual", chapter 5, Road Markings, 2003, sections 22.2 and 22.45, Wikisource.*

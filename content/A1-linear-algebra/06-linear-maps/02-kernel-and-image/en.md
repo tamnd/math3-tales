@@ -11,15 +11,15 @@ So Oliver borrowed Edmund's own umbrella, laid it down on the floor before the g
 
 ## A gate that asks two questions
 
-The hall is a room and not a sheet of paper, so an arrow in it needs three numbers: steps to the right, steps forward, and steps up. The flattening gate writes down the first two and does not ask for the third.
+The hall is a room and not a sheet of paper, so an arrow in it needs three numbers: steps to the right, steps forward, and steps up. The flattening gate, which is our $T$ in this tale, writes down the first two and does not ask for the third.
 
 $$T(x,y,z)=(x,y)$$
 
-An umbrella two steps long that lies along the floor is the arrow $(2,0,0)$. It comes out as $(2,0)$, and nothing is missing. An umbrella that stands upright is the arrow $(0,0,2)$. All it has is height, and the gate does not ask for height. It comes out as $(0,0)$.
+An arrow always starts at the nail. An umbrella two steps long that lies on the floor with one end at the nail is the arrow $(2,0,0)$. It comes out as $(2,0)$, and nothing is missing. An umbrella that stands upright on the nail is the arrow $(0,0,2)$. All it has is height, and the gate does not ask for height. It comes out as $(0,0)$.
 
 ![Figure 1. Two umbrellas of the same length. Lying down it comes through whole, and standing up it leaves only a dot.](figs/01-en.svg)
 
-Alice made a list of all that comes out as the zero vector: a candle, a flagpole, a rope down a well, and an umbrella of any length, as long as it stands exactly upright. The list is the whole upright line through the nail, all arrows $(0,0,z)$. This is the **kernel** of the gate, and it is written $\ker T$. The kernel is everything that goes in and comes out as zero.
+Alice made a list of all that comes out as the zero vector: a candle on the nail, a flagpole on the nail, a rope that hangs from it down a well, and an umbrella of any length, as long as it stands there exactly upright. The list is the whole upright line through the nail, all arrows $(0,0,z)$. This is the **kernel** of the gate, and it is written $\ker T$. The kernel is everything that goes in and comes out as zero.
 
 Then she turned to the other side and asked what can come out at all. Here it is the whole floor, because the thing that lies at $(x,y)$ comes out at $(x,y)$. All that can come out is called the **image**, $\operatorname{im}T$.
 
@@ -37,7 +37,7 @@ Neither of them is just any heap. If two arrows come out as zero, their sum come
 
 ## The cat on the shelf
 
-Three steps to the right and one step forward stood a tall shelf. Euclid was asleep on it, five steps up. Below him, on the floor, a mouse was busy with a crumb, and it had good reason to be quiet. A lamp stood on the board between them. Oliver pushed the shelf through the gate with everything in it. Cat, lamp and mouse arrived on the same spot, to the embarrassment of all of them.
+Three steps to the right of the nail and one step forward stood a tall shelf. Euclid, the black cat of the shop, was asleep on it, five steps up. Below him, on the floor, a mouse was busy with a crumb, and it had good reason to be quiet. A lamp stood on the board between them. None of the three stood on the nail. For a thing that is somewhere else, one takes the arrow from the nail to its place. So the cat is at $(3,1,5)$ and the mouse is at $(3,1,0)$. Oliver pushed the shelf through the gate with everything in it. Cat, lamp and mouse arrived on the same spot, $(3,1)$.
 
 ![Figure 3. The cat, the lamp and the mouse have different heights. Behind the gate all three are at (3, 1).](figs/03-en.svg)
 
@@ -51,11 +51,11 @@ Three steps to the right and one step forward stood a tall shelf. Euclid was asl
 |
 | It wrote how far right, and it wrote how far on,
 | And the height off the floor was quite suddenly gone.
-| So up came the cat, and the mouse he sat down,
-| With nothing between them in all of the town.
+| So down came the cat to the mouse and the crumb,
+| And neither could tell from what height it had come.
 :::
 
-What lies between a cat at $(3,1,5)$ and a mouse at $(3,1,0)$? Subtract, and you get $(0,0,5)$, an upright arrow. It belongs to the kernel. That is the whole story of things that come out alike. If $T(\mathbf u)=T(\mathbf v)$, then $T(\mathbf u-\mathbf v)=T(\mathbf u)-T(\mathbf v)=\mathbf 0$, so their difference vanishes at the gate. And if the difference vanishes, they come out alike.
+How does the cat's place differ from the mouse's? Subtract $(3,1,0)$ from $(3,1,5)$, and you get $(0,0,5)$, an upright arrow. It belongs to the kernel. This is so whenever two things come out alike. If $T(\mathbf u)=T(\mathbf v)$, then $T(\mathbf u-\mathbf v)=T(\mathbf u)-T(\mathbf v)=\mathbf 0$, so their difference vanishes at the gate. And if the difference vanishes, they come out alike.
 
 So the kernel tells you what a gate cannot see. To find everything that lands on the spot $(3,1)$, take one thing that lands there, the mouse for example, and add each arrow of the kernel to it. You get the whole upright line through the mouse.
 
@@ -63,7 +63,7 @@ So the kernel tells you what a gate cannot see. To find everything that lands on
 
 Edmund had scales with a single pan. He put two apples on it, and the pointer stood at $300$ grams. He weighed them twice, and it stood at $300$ grams again. Now he wanted to know how heavy each of them was.
 
-The scales are a gate too. Two numbers go in and one comes out, $S(x,y)=x+y$, and it keeps both rules. Oliver said that $300$ grams for two apples makes $150$ for each, and he was already writing it down. But the pointer says no such thing:
+The scales are a gate too, and we call it $S$. Two numbers go in and one comes out, $S(x,y)=x+y$, and it keeps both rules. Oliver said that $300$ grams for two apples makes $150$ for each, and he was already writing it down. But the pointer says no such thing:
 
 | First apple | Second apple | Pointer | Difference from $(150,150)$ |
 |---:|---:|---:|---|
@@ -82,9 +82,9 @@ In the picture each reading has its own street. The scales can tell the streets 
 
 ## When nothing is confused, and when nothing is missed
 
-A gate is called **injective** if different things always come out different. For most maps you would have to compare all pairs. For a linear map you need to look at one place only: it is injective exactly when its kernel is $\{\mathbf 0\}$. We have seen the reason. Two things that come out alike differ by an arrow of the kernel, and if the only such arrow is $\mathbf 0$, they were the same thing.
+A gate is called **injective** if different things always come out different. For most maps you would have to compare all pairs. For a linear map you need to look at one place only: it is injective exactly when its kernel is $\{\mathbf 0\}$. The reason has two halves. First, let the kernel be $\{\mathbf 0\}$. Two things that come out alike differ by an arrow of the kernel, and the only such arrow is $\mathbf 0$, so they were the same thing. Second, let there be another arrow in the kernel, such as the upright umbrella. It comes out as $\mathbf 0$, and the nail does too. So two different things come out alike, and the gate is not injective.
 
-Note that the kernel is never empty. The nail itself always comes out as the nail. A kernel with nothing but $\mathbf 0$ in it is the smallest there is, and it is good news.
+Note that the kernel is never empty. The nail itself always comes out as the nail. A kernel with nothing but $\mathbf 0$ in it is the smallest there is.
 
 A gate is called **surjective** if everything in the target space can come out, which means that the image is the whole target. The two words are about two sides, so one can hold without the other:
 
@@ -95,7 +95,7 @@ A gate is called **surjective** if everything in the target space can come out, 
 | Drawing laid on the floor, $(x,y)\mapsto(x,y,0)$ | Only $\mathbf 0$ | Yes | The floor, not the room | No |
 | Stretching, $(x,y)\mapsto(2x,y)$ | Only $\mathbf 0$ | Yes | Whole plane | Yes |
 
-Only the last gate can be undone for each arrow on its far side. If a gate is not injective, you cannot know what went in. If it is not surjective, there are places from which nobody ever came.
+Only the last gate can be undone for each arrow on its far side. If a gate is not injective, you cannot know what went in. If it is not surjective, there are places on the far side where nothing arrives, and for them there is nothing to give back.
 
 ## What a slope forgets
 
@@ -167,10 +167,10 @@ The sign $\in$ means "is in". The curly brackets hold a collection. Read the fir
 
 ## History notes
 
-**Asking from many sides.** On an X-ray picture, says the press release for the Nobel Prize in Medicine of 1979, "the dimension of depth is lost", and all the details in the path of the rays lie on top of each other. The prize went to Allan Cormack and Godfrey Hounsfield for computer-assisted tomography. In their method the rays sweep through a thin slice of the body in many directions. A computer then rebuilds the slice, by solving a large number of equations with as many unknowns. One direction alone has a large kernel. Many directions together leave little room to hide.
+**Asking from many sides.** On an X-ray picture, says the press release for the Nobel Prize in Medicine of 1979, "the dimension of depth is lost", and all the details in the path of the rays lie on top of each other. The prize went to Allan Cormack and Godfrey Hounsfield for computer-assisted tomography. In their method the rays sweep through a thin slice of the body in many directions. A computer then rebuilds the slice, by solving a large number of equations with as many unknowns. One direction alone has a large kernel. The more directions are asked, the smaller the kernel of all of them together becomes.
 
 *Source: "The Nobel Prize in Physiology or Medicine 1979", press release, 11 October 1979, NobelPrize.org.*
 
-**Two kernels in one language.** Kernel is an old word for the seed inside a nut. In 1903 Ivar Fredholm used the French word for it, *noyau*, for a function inside an integral equation, and David Hilbert wrote *Kern* in German a year later. The kernel of this tale seems to have no connection with theirs. Lev Pontrjagin used it in 1931 in algebra, and a later English translation of his book says that it is the set of all elements "which go into the identity". For arrows the identity is $\mathbf 0$, and that brings us back to the dot on the floor.
+**Two kernels in one language.** Kernel is an old word for the seed inside a nut. In 1903 Ivar Fredholm used the French word for it, *noyau*, for something else: a function that stands under the integral sign in a certain kind of equation. David Hilbert wrote *Kern* in German a year later. The kernel of this tale seems to have no connection with theirs. Lev Pontrjagin used it in 1931 in algebra, and a later English translation of his book says that it is the set of all elements "which go into the identity". The identity is the element that changes nothing. When arrows are added, that is $\mathbf 0$.
 
 *Source: Jeff Miller and others, "Earliest Known Uses of Some of the Words of Mathematics (K)", MacTutor History of Mathematics Archive.*

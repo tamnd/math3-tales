@@ -10,7 +10,7 @@ TEXT = {
         inn='before the gate', out='after the gate', right='steps to the right', fwd='steps forward', push='push', shapes=['a square', 'a wheel', 'a cube'],
         outs=['a rectangle', 'an oval', 'a flat square'], gate='gate', add='add', two=['u and v', 'u + v', 'T(u) and T(v)', 'the same arrow'],
         skip='a quick look first', oliver='Oliver pushes once', alice='Alice pushes twice', stretch='3 times', once='added after the gate', bundle='added before the gate', missing='one step is missing',
-        stick='broomstick', twice='twice (2, 1)', really='what (4, 0) becomes', nail='nail', nothing='Nothing',
+        stick='broomstick', twice=['twice', '(2, 1)'], really='what (4, 0) becomes', nail='nail', nothing='Nothing',
         road=[('Zero', 'does it stay zero?'), ('Rule 1', 'add before = after'), ('Rule 2', 'stretch before = after'), ('Linear', 'pushes for free')], fail='not linear', no='no', yes='yes',
         titles=['Three brass gates turn a square into a rectangle, a wheel into an oval and a cube into a flat square',
                 'Three arrows before the stretch gate and the same arrows after it, twice as wide and just as high',
@@ -23,8 +23,8 @@ TEXT = {
         inn='trước cổng', out='sau cổng', right='số bước sang phải', fwd='số bước lên trước', push='đẩy', shapes=['miếng gỗ vuông', 'bánh xe', 'khối lập phương'],
         outs=['hình chữ nhật', 'hình bầu dục', 'hình vuông bẹp'], gate='cổng', add='cộng', two=['u và v', 'u + v', 'T(u) và T(v)', 'cùng một mũi tên'],
         skip='thử nhanh trước', oliver='Oliver đẩy một lần', alice='Alice đẩy hai lần', stretch='gấp 3', once='cộng sau khi qua cổng', bundle='cộng trước khi qua cổng', missing='thiếu mất một bước',
-        stick='cán chổi', twice='gấp đôi (2, 1)', really='(4, 0) thật ra thành', nail='đinh', nothing='Cái không',
-        road=[('Vector không', 'có đứng yên không?'), ('Điều 1', 'cộng trước = sau'), ('Điều 2', 'kéo trước = sau'), ('Tuyến tính', 'đỡ tốn lần đẩy')], fail='không tuyến tính', no='không', yes='có',
+        stick='cán chổi', twice=['gấp đôi', '(2, 1)'], really='(4, 0) thật ra thành', nail='đinh', nothing='Cái không',
+        road=[('Vector 0', 'có đứng yên không?'), ('Điều 1', 'cộng trước = sau'), ('Điều 2', 'kéo trước = sau'), ('Tuyến tính', 'đỡ phải đẩy nhiều')], fail='không tuyến tính', no='không', yes='có',
         titles=['Ba cánh cổng đồng biến miếng gỗ vuông thành hình chữ nhật, bánh xe thành hình bầu dục, khối lập phương thành hình vuông bẹp',
                 'Ba mũi tên trước cổng kéo giãn và chính ba mũi tên ấy sau cổng, rộng gấp đôi mà cao như cũ',
                 'Sơ đồ hai lối đi từ hai mũi tên u, v đến mũi tên (8, 3)',
@@ -130,10 +130,10 @@ def two_roads(t, num):
 
 def rule_two(t, num):
     s = Sheet(700, 262)
-    p = floor(s, 40, 204, 32, (0, 7), (0, 4), t['inn'], t, num)
-    q = floor(s, 372, 204, 24, (0, 13), (0, 4), t['out'], t, num)
-    arch(s, 312, 204, 50, 100)
-    s.text(312, 230, 'T', size=18, bold=True)
+    p = floor(s, 36, 204, 25, (0, 7), (0, 4), t['inn'], t, num)
+    q = floor(s, 346, 204, 25, (0, 13), (0, 4), t['out'], t, num)
+    arch(s, 280, 204, 50, 100)
+    s.text(280, 230, 'T', size=18, bold=True)
     for f, w in ((p, W), (q, T(W))):
         big = times(3, w)
         s.arrow(*f(0, 0), *f(*big), ORANGE, 2.5)
@@ -178,7 +178,7 @@ def red_gate(t, num):
 def bending(t, num):
     s = Sheet(700, 280)
     p = floor(s, 150, 224, 29, (-4, 4), (0, 4), t['inn'], t, num)
-    q = floor(s, 530, 224, 29, (-4, 4), (0, 4), t['out'], t, num)
+    q = floor(s, 512, 224, 29, (-4, 4), (0, 4), t['out'], t, num)
     arch(s, 340, 224, 56, 118)
     s.text(340, 250, 'B', size=18, bold=True)
     s.line(*p(-4, 0), *p(4, 0), ORANGE, 7)
@@ -191,7 +191,8 @@ def bending(t, num):
     s.text(q(2, 1)[0] + 12, q(2, 1)[1] + 18, pt(B((2, 0))), BLUE, size=14, at='start')
     s.text(q(4, 4)[0] - 14, q(4, 4)[1] + 6, pt(B((4, 0))), BLUE, size=14, at='end')
     s.ring(*q(4, 2), 6, colour=INK, dash='', width=2)
-    s.text(696, q(4, 2)[1] + 24, t['twice'], INK, size=14, at='end')
+    for k, word in enumerate(t['twice']):
+        s.text(q(4, 2)[0] + 14, q(4, 2)[1] + 2 + 18 * k, word, INK, size=14, at='start')
     return s
 
 

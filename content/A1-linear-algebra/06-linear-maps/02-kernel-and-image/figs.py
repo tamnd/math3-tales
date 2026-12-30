@@ -9,7 +9,7 @@ TEXT = {
         inn='before the gate', out='after the gate', height='steps up', right='steps to the right', lying='(2, 0, 0) lying', standing='(0, 0, 2) upright', whole='(2, 0) whole', dot='(0, 0) a dot',
         ker='kernel: (0, 0, z)', im='image: the whole floor', room='the room', floor='the floor', nail='nail',
         things=['the cat', 'the lamp', 'the mouse'], up='steps up', shelf='3 to the right, 1 forward', all3='all three',
-        a='first apple (g)', b='second apple (g)', reads='pointer', kernel='kernel', change='(50, −50), in the kernel',
+        a='first apple (g)', b='second apple (g)', reads='pointer', kernel='kernel', change='(−50, 50), in the kernel',
         x='place x', y='height', low='y = x²', high='y = x² + 3', diff='always 3', slope='slope 2 at x = 1, both',
         zero='0', start='start space', target='target space', same='differ by the kernel', one='one place', img='image', miss='nothing comes here',
         titles=['An umbrella that lies down passes the gate whole, an umbrella that stands upright becomes a dot',
@@ -22,7 +22,7 @@ TEXT = {
         inn='trước cổng', out='sau cổng', height='số bước lên cao', right='số bước sang phải', lying='(2, 0, 0) nằm', standing='(0, 0, 2) đứng', whole='(2, 0) còn nguyên', dot='(0, 0) dấu chấm',
         ker='hạt nhân: (0, 0, z)', im='ảnh: cả mặt sàn', room='căn phòng', floor='mặt sàn', nail='đinh',
         things=['con mèo', 'cái đèn', 'con chuột'], up='số bước lên cao', shelf='3 sang phải, 1 lên trước', all3='cả ba',
-        a='quả thứ nhất (g)', b='quả thứ hai (g)', reads='kim chỉ', kernel='hạt nhân', change='(50, −50), thuộc hạt nhân',
+        a='quả thứ nhất (g)', b='quả thứ hai (g)', reads='kim chỉ', kernel='hạt nhân', change='(−50, 50), thuộc hạt nhân',
         x='vị trí x', y='độ cao', low='y = x²', high='y = x² + 3', diff='luôn cách 3', slope='độ dốc 2 tại x = 1, cả hai',
         zero='0', start='không gian nguồn', target='không gian đích', same='chênh nhau một vector của hạt nhân', one='một chỗ', img='ảnh', miss='không vật nào tới đây',
         titles=['Cái ô nằm qua cổng còn nguyên, cái ô đứng qua cổng thành dấu chấm',
@@ -60,13 +60,13 @@ def umbrellas(t, num):
     s.dot(50, y, INK, 5)
     umbrella(s, 50, y - 4, 2 * u, True, ORANGE)
     s.text(74, 100, t['standing'], ORANGE, at='start', size=15)
-    umbrella(s, 170, y - 12, 2 * u, False, BLUE)
-    s.text(230, y + 28, t['lying'], BLUE, size=15)
+    umbrella(s, 50, y - 6, 2 * u, False, BLUE)
+    s.text(110, y + 28, t['lying'], BLUE, size=15)
     arch(s, 350, y, 66, 140)
-    s.dot(440, y, INK, 7)
-    s.text(440, y + 28, t['dot'], ORANGE, size=15)
-    umbrella(s, 540, y - 12, 2 * u, False, BLUE)
-    s.text(600, y + 28, t['whole'], BLUE, size=15)
+    umbrella(s, 480, y - 6, 2 * u, False, BLUE)
+    s.dot(480, y - 2, ORANGE, 8)
+    s.text(480, y - 34, t['dot'], ORANGE, size=15)
+    s.text(540, y + 28, t['whole'], BLUE, size=15)
     return s
 
 
@@ -81,10 +81,10 @@ def two_sides(t, num):
     slab(s, 30, 90, 170, 70, 'none', PALE)
     for a, b in ((30, 230), (200, 230), (270, 174), (100, 174)):
         s.line(a, b, a, b - 140, PALE)
-    s.line(150, 60, 150, 260, ORANGE, 5)
+    s.line(150, 32, 150, 260, ORANGE, 5)
     s.dot(150, 202, INK, 6)
     s.text(140, 218, t['nail'], at='end', size=14)
-    s.text(162, 74, t['ker'], ORANGE, at='start', size=16, bold=True)
+    s.text(150, 22, t['ker'], ORANGE, size=16, bold=True)
     s.text(120, 288, t['room'] + ', ' + t['inn'], GREY, size=14)
     arch(s, 350, 240, 60, 120)
     s.text(350, 268, 'T', size=18, bold=True)
@@ -146,7 +146,7 @@ def streets(t, num):
     for i, (c, word) in enumerate(((BLUE, f"{t['reads']} 300"), (GREY, f"{t['reads']} 100, 500"), (ORANGE, f"{t['reads']} 0: {t['kernel']}"))):
         s.line(450, 120 + 28 * i, 486, 120 + 28 * i, c, 4)
         s.text(496, 125 + 28 * i, word, c, at='start', size=15)
-    s.arrow(*p(100, 200), *p(145, 155), ORANGE, 3)
+    s.arrow(*p(146, 154), *p(105, 195), ORANGE, 3)
     s.arrow(450, 204, 486, 204, ORANGE, 3)
     s.text(496, 209, t['change'], ORANGE, at='start', size=15)
     return s
@@ -154,7 +154,8 @@ def streets(t, num):
 
 def hills(t, num):
     s = Sheet(700, 330)
-    p = s.plane(300, 280, 62, (-2, 2), (0, 7), step=1, unit_y=33, num=num)
+    p = s.plane(300, 280, 62, (-2, 2), (0, 7), step=1, unit_y=33, num=lambda k: '' if k == 3 else num(k))
+    s.text(290, p(0, 3)[1] - 5, '3', GREY, at='end', size=14)
     s.text(300, 322, t['x'], GREY, size=14)
     s.text(312, p(0, 7)[1] - 16, t['y'], GREY, at='start', size=14)
     xs = [x / 20 for x in range(-38, 39)]
@@ -178,14 +179,14 @@ def eggs(t, num):
     s.text(165, 26, t['start'], size=16, bold=True)
     s.text(555, 26, t['target'], size=16, bold=True)
     s.add(f'<ellipse cx="165" cy="222" rx="80" ry="34" fill="{ORANGE}" fill-opacity=".3" stroke="{ORANGE}" stroke-width="2"/>')
-    s.text(165, 214, t['kernel'], ORANGE, size=16, bold=True)
+    s.text(150, 214, t['kernel'], ORANGE, size=16, bold=True)
     s.dot(165, 236, INK, 5)
     s.add(f'<ellipse cx="555" cy="188" rx="86" ry="74" fill="{BLUE}" fill-opacity=".22" stroke="{BLUE}" stroke-width="2"/>')
     s.text(555, 166, t['img'], BLUE, size=16, bold=True)
     s.dot(540, 236, INK, 5)
     s.text(554, 241, t['zero'], at='start', size=16)
     s.text(555, 84, t['miss'], GREY, size=14)
-    for x, y in ((222, 206), (172, 236), (205, 246)):
+    for x, y in ((234, 206), (172, 236), (205, 246)):
         s.dot(x - 7, y, ORANGE if y != 236 else INK, 4)
         s.arrow(x, y, 528, 236, ORANGE, 2)
     for x in (120, 210):

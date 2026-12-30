@@ -48,6 +48,10 @@ if __name__ == '__main__':
     assert F(U) == (2, 2) and F(V) == (4, 1) and add(F(U), F(V)) == (6, 3) and F(add(U, V)) == (5, 3) and F(O) == (1, 0)
     # the bending gate keeps zero and breaks the second rule
     assert B(O) == O and B((2, 0)) == (2, 1) and B((4, 0)) == (4, 4) != times(2, B((2, 0))) == (4, 2) and B((-4, 0)) == (-4, 4)
+    # the broomstick stays straight behind the stretch gate
+    stick = [(0, 1), (1, 2), (2, 3)]
+    assert [T(v) for v in stick] == [(0, 1), (2, 2), (4, 3)] and T((1, 1)) == (2, 1)
+    assert all(add(p, (1, 1)) == q and add(T(p), (2, 1)) == T(q) for p, q in zip(stick, stick[1:], strict=False))
     # the sulky gate keeps the second rule and breaks the first
     for v in ((1, 0), (0, 1), (2, 3), (-2, 0)):
         for c in (-2, 0, .5, 3):
